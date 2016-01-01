@@ -39,9 +39,11 @@ language_status: "official"
 
 **Umsetzung von Unionsrecht**
 § 1c. Durch dieses Bundesgesetz werden umgesetzt:
-- 1. die Richtlinie 89/105/EWG betreffend die Transparenz von Maßnahmen zur Regelung der Preisfestsetzung bei Arzneimitteln für den menschlichen Gebrauch und ihre Einbeziehung in die staatlichen Krankenversicherungssysteme, ABl. Nr. L 40 vom 11.02.1989 S. 8,
-- 2. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/25/EU, ABl. Nr. L 158 vom 10.06.2013 S. 368 sowie
-- 3. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 04.04.2011 S. 45.
+- 1. die Richtlinie 89/105/EWG betreffend die Transparenz von Maßnahmen zur Regelung der Preisfestsetzung bei Arzneimitteln für den menschlichen Gebrauch und ihre Einbeziehung in die staatlichen Krankenversicherungssysteme, ABl. Nr. L 40 vom 11.02.1989 S. 8;
+- 2. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/25/EU, ABl. Nr. L 158 vom 10.06.2013 S. 368;
+- 3. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 04.04.2011 S. 45;
+- 4. die Richtlinie 2010/41/EU zur Verwirklichung des Grundsatzes der Gleichbehandlung von Männern und Frauen, die eine selbständige Erwerbstätigkeit ausüben, und zur Aufhebung der Richtlinie 86/613/EWG, ABl. Nr. L 180 vom 15.07.2010 S. 1;
+- 5. die anderen im § 3b ASVG genannten Richtlinien, sofern sie auch auf den Geltungsbereich dieses Bundesgesetzes anwendbar sind.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40178507","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
@@ -62,7 +64,7 @@ soweit diese neben einer die Pflichtversicherung begründenden Betriebsführung 
 - 2. die Kinder, Enkel, Wahl- und Stiefkinder sowie die Schwiegerkinder einer in Z. 1 genannten Person, alle diese, wenn sie hauptberuflich in diesem Betrieb beschäftigt sind (Abs. 7);
 - 3. der/die im land(forst)wirtschaftlichen Betrieb seiner Ehegattin/ihres Ehegatten oder seines eingetragenen Partners/ihrer eingetragenen Partnerin hauptberuflich beschäftigte Ehegatte/Ehegattin oder eingetragener Partner/eingetragene Partnerin, sofern keine Betriebsführung auf gemeinsame Rechnung und Gefahr der Eheleute oder eingetragenen PartnerInnen vorliegt und er/sie nicht auf Grund dieser Beschäftigung nach § 4 ASVG pflichtversichert ist;
 - 4. die (der) nach erfolgter Übergabe im land-(forst-)wirtschaftlichen Betrieb des Betriebsführers verbleibenden (verbleibende) Eltern(teil), Großeltern(teil), Wahl-, Stief- und Schwiegereltern(teil), wenn sie (er) hauptberuflich in diesem Betrieb beschäftigt sind (ist) und nicht bereits auf Grund dieser oder einer anderen Tätigkeit der Pflichtversicherung in der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz unterliegen (unterliegt); für Zwecke der Sozialversicherung nach diesem Bundesgesetz bleibt das Verhältnis der Schwägerschaft auch nach dem Tod jener Person, die dieses Verhältnis begründet hat, bestehen.
-(2) Die Pflichtversicherung besteht für die im Abs. 1 Z 1 genannten Personen nur, wenn der nach dem Bewertungsgesetz 1955 festgestellte Einheitswert des land(forst)wirtschaftlichen Betriebes den Betrag von 1 500 € erreicht oder übersteigt. Handelt es sich jedoch um einen land(forst)wirtschaftlichen Betrieb, dessen Einheitswert den Betrag von 1 500 € nicht erreicht oder für den von den Finanzbehörden ein Einheitswert des land(forst)wirtschaftlichen Vermögens gemäß den §§ 29 bis 50 BewG 1955 nicht festgestellt wird, so besteht die Pflichtversicherung für die betreffenden Personen, vorausgesetzt, dass sie aus dem Ertrag des Betriebes überwiegend ihren Lebensunterhalt bestreiten. § 23 Abs. 3 und 5 ist entsprechend anzuwenden. Für die Pflichtversicherung der in den §§ 2a und 2b angeführten Eheleute oder eingetragenen PartnerInnen ist jeweils der gesamte Einheitswert des Betriebes maßgeblich.
+(2) Die Pflichtversicherung besteht für die im Abs. 1 Z 1 genannten Personen nur, wenn der nach dem Bewertungsgesetz 1955 festgestellte Einheitswert des land(forst)wirtschaftlichen Betriebes den Betrag von 1 500 € erreicht oder übersteigt. Handelt es sich jedoch um einen land(forst)wirtschaftlichen Betrieb, dessen Einheitswert den Betrag von 1 500 € nicht erreicht oder für den von den Finanzbehörden ein Einheitswert des land(forst)wirtschaftlichen Vermögens gemäß den §§ 29 bis 50 BewG 1955 nicht festgestellt wird, so besteht die Pflichtversicherung für die betreffenden Personen, vorausgesetzt, dass sie aus dem Ertrag des Betriebes überwiegend ihren Lebensunterhalt bestreiten. § 23 Abs. 3, 3a und 5 ist entsprechend anzuwenden. Für die Pflichtversicherung der in den §§ 2a und 2b angeführten Eheleute oder eingetragenen PartnerInnen ist jeweils der gesamte Einheitswert des Betriebes maßgeblich.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 139/1997)
 (4) Die Pflichtversicherung besteht
 - a) in der Krankenversicherung für die im Abs. 1 Z. 2,
@@ -191,7 +193,7 @@ wenn sie zuletzt nach diesem Bundesgesetz, nicht jedoch nach dem ASVG, GSVG oder
 **Freiwillige Versicherung**
 **Weiterversicherung in der Krankenversicherung**
 § 8. (1) Personen, die aus der Pflichtversicherung nach diesem Bundesgesetz ausscheiden, können sich, solange sie ihren Wohnsitz im Inland haben und nicht nach diesem oder einem anderen Bundesgesetz in der Krankenversicherung pflichtversichert sind, weiterversichern, wenn sie in den vorangegangenen zwölf Monaten mindestens 26 Wochen oder unmittelbar vorher mindestens sechs Wochen nach diesem oder einem anderen Bundesgesetz krankenversichert waren. Die Frist von zwölf Monaten verlängert sich um die Zeiten, während derer der Versicherte
-- a) auf Rechnung eines Versicherungsträgers Anstaltspflege erhält oder auf Rechnung eines Versicherungsträgers in einem Genesungs-, Erholungs- oder Kurheim oder in einer Sonderkrankenanstalt untergebracht ist,
+- a) auf Rechnung eines Versicherungsträgers Anstaltspflege erhält oder auf Rechnung eines Versicherungsträgers in einem Kurheim oder in einer Sonderkrankenanstalt untergebracht ist,
 - b) Anspruch auf Pflegegebührenersatz einem Versicherungsträger gegenüber hat,
 - c) Präsenz- oder Ausbildungsdienst auf Grund des Wehrgesetzes 2001 leistet, sofern infolge dieser Zeiten nicht schon Pflichtversicherung in der Krankenversicherung nach diesem Bundesgesetz besteht.
 (2) Das Recht auf Weiterversicherung ist binnen sechs Monaten nach dem Ausscheiden aus der Pflichtversicherung geltend zu machen. Die Frist beginnt jedoch,
@@ -357,7 +359,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 2. deren Beitragsgrundlage nach § 23 Abs. 4b bis 4e zu bilden ist, die Einnahmen, die sich aus den Aufzeichnungen nach § 20a ergeben, bis spätestens 30. April des dem Beitragsjahr folgenden Kalenderjahres bekannt zu geben.
 (3) Kommt eine im Abs. 1 und 2 genannte Person ihrer Verpflichtung zur Vorlage des Einkommensteuerbescheides und der sonstigen Einkommensnachweise oder einer Aufforderung zur Vorlage von sonstigen Bescheiden der Finanzbehörden nicht rechtzeitig nach oder vereitelt sie die Prüfung von Unterlagen durch Bedienstete des Versicherungsträgers an ihrem Betriebssitz oder an einem gemeinsam vereinbarten Ort, so hat sie, solange sie dieser Pflicht nicht nachkommt, unbeschadet der Bestimmungen des Abs. 4 einen von der Höchstbeitragsgrundlage (§ 23 Abs. 9) zu bemessenden Beitrag zu leisten. Die Höhe der Beitragsgrundlage gemäß § 23 wird hiedurch nicht berührt.
 (4) Bei nachträglicher Erfüllung der Vorlage- und Auskunftspflicht ermäßigt sich der Beitrag gemäß Abs. 3 auf jenen Betrag, der bei rechtzeitiger Erfüllung der Vorlage- und Auskunftspflicht zu leisten gewesen wäre.
-(5) Fehlen die Unterlagen, sind sie unvollständig oder wird ihre Vorlage verweigert, so ist der Versicherungsträger berechtigt, die für das Versicherungsverhältnis maßgebenden Umstände auf Grund anderer Ermittlungen oder unter Heranziehung der Daten gleichgelagerter oder ähnlicher Betriebe (Versicherungsverhältnisse) festzustellen.
+(5) Fehlen die Unterlagen, sind sie unvollständig oder wird ihre Vorlage verweigert, so ist der Versicherungsträger berechtigt, die für das Versicherungsverhältnis maßgebenden Umstände auf Grund anderer Ermittlungen oder unter Heranziehung der Daten gleichgelagerter oder ähnlicher Betriebe (Versicherungsverhältnisse) festzustellen. Die Berechtigung des Versicherungsträgers erstreckt sich auch auf jene Fälle, in denen für Teilflächen eines land(forst)wirtschaftlichen Betriebes ein Einheitswert des land(forst)wirtschaftlichen Vermögens nach dem BewG 1955 nicht festgestellt ist.
 (6) Der Versicherungsträger ist berechtigt, die zuständigen Behörden zu verständigen, wenn er im Rahmen seiner Tätigkeit zu dem begründeten Verdacht gelangt, daß eine Übertretung arbeitsrechtlicher, gewerberechtlicher oder steuerrechtlicher Vorschriften vorliegt.
 (7) Die Versicherten sind verpflichtet, dem Versicherungsträger über alle für die Einhebung des Zusatzbeitrages für Angehörige (§ 24b) maßgebenden Umstände Auskunft zu erteilen.
 (7a) Die Versicherten sind verpflichtet, dem Versicherungsträger über alle für die Einhebung der Beiträge in der Krankenversicherung von ausländischen Renten (§ 26a) maßgebenden Umstände Auskunft zu erteilen.
@@ -439,8 +441,9 @@ Diese Hundertsätze sind mit Wirksamkeit ab 1. Jänner eines jeden Jahres, mit A
 - g) im Falle der gesetzlichen Vermutung gemäß § 2 Abs. 1 Z 1 der anteilsmäßige Ertragswert der Waldfläche;
 - h) wenn der land(forst)wirtschaftliche Betrieb in der Betriebsform einer Gesellschaft bürgerlichen Rechts geführt wird und nicht alle GesellschafterInnen MiteigentümerInnen des auf gemeinsame Rechnung und Gefahr geführten land(forst)wirtschaftlichen Betriebes (lit. b) sind, der im Verhältnis der GesellschafterInnen geteilte Einheitswert.
 Eine Teilung des Einheitswertes gemäß lit. b und e findet jedoch nicht statt, wenn Ehegatten ein und denselben land(forst)land(forst)wirtschaftlichen Betrieb auf gemeinsame Rechnung und Gefahr führen. Wenn ein Ehegatte vom anderen Ehegatten oder wenn Kinder (§ 2 Abs. 1 Z 2) und Eltern (Großeltern, Wahleltern, Stiefeltern, Schwiegereltern) voneinander land(forst)wirtschaftliche Flächen bzw. land(forst)wirtschaftliche Betriebe gepachtet haben, ist dem Pächter, abweichend von lit. d und e, der volle Ertragswert der gepachteten Flächen (des gepachteten Betriebes) anzurechnen. Die sich gemäß lit. a bis f ergebenden Einheitswerte (Summe der Einheitswerte) sind auf volle hundert Euro abzurunden.
-(3a) Abs. 3 ist sinngemäß auch auf eingetragene PartnerInnen nach dem EPG anzuwenden.
-(4) Kann ein Versicherungswert im Sinne des Abs. 2 nicht ermittelt werden oder handelt es sich um Personen nach § 2 Abs. 1 Z 1a oder ist eine Beitragsgrundlagenoption gemäß Abs. 1a oder eine Antragstellung nach Abs. 1b erfolgt, so sind für die Ermittlung der Beitragsgrundlage die im jeweiligen Kalenderjahr auf einen Kalendermonat im Durchschnitt entfallenden Einkünfte aus einer Erwerbstätigkeit, die die Pflichtversicherung nach diesem Bundesgesetz begründet, heranzuziehen; als Einkünfte gelten die Einkünfte im Sinne des Einkommensteuergesetzes 1988. Im Falle einer Beitragsgrundlagenoption nach Abs. 1a ist dem Vorliegen eines Einkommensteuerbescheides die Mitteilung der Abgabenbehörde gleichzuhalten, dass keine für die Einkommensteuer maßgeblichen Einkünfte aus einer Erwerbstätigkeit, die die Pflichtversicherung nach diesem Bundesgesetz begründet, vorliegen. Umfasst der Einkommensteuerbescheid auch Zeiträume, denen eine Vollpauschalierung zu Grunde liegt, so sind diese bei der Durchschnittsbetrachtung nicht zu berücksichtigen. Beitragsgrundlage ist der ermittelte Betrag,
+(3a) Werden dem Versicherungsträger (Teil)Flächen eines land(forst)wirtschaftlichen Betriebes im Rahmen der Datenübermittlung nach § 217 Abs. 2c bekannt, so besteht bei Verletzung der Melde- oder Auskunftspflicht die Vermutung, dass diese ab dem Ersten des Kalendermonates, in dem der Antrag bei der „Agrarmarkt Austria“ gestellt wurde, auf eigene Rechnung und Gefahr bewirtschaftet werden. In diesem Fall ist der Versicherungsträger berechtigt, den anteiligen Ertragswert der (Teil)Flächen nach Maßgabe des § 20 Abs. 5 unter Anwendung des eigenen Hektarsatzes der betriebsführenden (förderungswerbenden) Person für die Bildung des Versicherungswertes zu berechnen. Diese Vermutung gilt bis zum Ersten des Kalendermonates, in dem die förderungswerbende Person nachweist, dass die Flächen auf Rechnung und Gefahr einer anderen Person bewirtschaftet werden.
+(3b) Abs. 3 ist sinngemäß auch auf eingetragene PartnerInnen nach dem EPG anzuwenden.
+(4) Kann ein Versicherungswert im Sinne des Abs. 2 – gegebenenfalls unter Anwendung des § 20 Abs. 5 – nicht ermittelt werden oder handelt es sich um Personen nach § 2 Abs. 1 Z 1a oder ist eine Beitragsgrundlagenoption gemäß Abs. 1a oder eine Antragstellung nach Abs. 1b erfolgt, so sind für die Ermittlung der Beitragsgrundlage die im jeweiligen Kalenderjahr auf einen Kalendermonat im Durchschnitt entfallenden Einkünfte aus einer Erwerbstätigkeit, die die Pflichtversicherung nach diesem Bundesgesetz begründet, heranzuziehen; als Einkünfte gelten die Einkünfte im Sinne des Einkommensteuergesetzes 1988. Im Falle einer Beitragsgrundlagenoption nach Abs. 1a ist dem Vorliegen eines Einkommensteuerbescheides die Mitteilung der Abgabenbehörde gleichzuhalten, dass keine für die Einkommensteuer maßgeblichen Einkünfte aus einer Erwerbstätigkeit, die die Pflichtversicherung nach diesem Bundesgesetz begründet, vorliegen. Umfasst der Einkommensteuerbescheid auch Zeiträume, denen eine Vollpauschalierung zu Grunde liegt, so sind diese bei der Durchschnittsbetrachtung nicht zu berücksichtigen. Beitragsgrundlage ist der ermittelte Betrag,
 - 1. zuzüglich der vom Versicherungsträger im Beitragsjahr im Durchschnitt der Monate der Erwerbstätigkeit vorgeschriebenen Beiträge zur Kranken- und Pensionsversicherung nach diesem oder einem anderen Bundesgesetz; letztere nur so weit sie als Betriebsausgaben im Sinne des § 4 Abs. 4 Z 1 lit. a EStG 1988 gelten;
 - 2. vermindert um die auf Veräußerungsgewinne nach den Vorschriften des EStG 1988 entfallenden Beträge im Durchschnitt der Monate der Erwerbstätigkeit.
 (4a) Bis zur endgültigen Feststellung der Beitragsgrundlage gilt als vorläufige Beitragsgrundlage im Falle
@@ -459,7 +462,7 @@ Im Falle einer Beitragsgrundlagenoption nach Abs. 1a ist dem Vorliegen eines Ein
 - b) bei Vorliegen eines rechtskräftigen Einkommensteuerbescheides für ein vorangegangenes Kalenderjahr jener Teil der Beitragsgrundlage nach Abs. 4, der sich auf diese Tätigkeit bezieht, mindestens jedoch die Beitragsgrundlage nach Abs. 10a.
 Die Mitteilung der Abgabenbehörde, dass kein Einkommensteuerbescheid ergangen ist, ist dem Vorliegen eines Einkommensteuerbescheides gleichzuhalten. Diesfalls gilt die vorläufige Beitragsgrundlage als endgültige.
 (4e) Im Falle einer Mitteilung der Abgabenbehörde im Sinne des Abs. 4d vorletzter Satz ist bei Antragstellung nach Abs. 1b bis zum Vorliegen eines neuerlichen Einkommensteuerbescheides die Beitragsgrundlage nach Abs. 10a maßgeblich.
-(5) Änderungen des Einheitswertes gemäß Abs. 3 lit. b, c, d und f sowie durch sonstige Flächenänderungen werden mit dem ersten Tag des Kalendermonates wirksam, der der Änderung folgt. Sonstige Änderungen des Einheitswertes werden mit dem ersten Tag des Kalendervierteljahres wirksam, das der Zustellung des Bescheides der Finanzbehörde erster Instanz folgt. Eine entgegen § 16 Abs. 2 nicht gemeldete Flächenänderung ist für die Dauer ihrer Nichtmeldung einer sonstigen Änderung gleichzuhalten. Im übrigen ist Abs. 3 entsprechend anzuwenden.
+(5) Änderungen des Einheitswertes gemäß Abs. 3 lit. b, c, d und f sowie durch sonstige Flächenänderungen werden mit dem ersten Tag des Kalendermonates wirksam, der der Änderung folgt. Eine entgegen § 16 Abs. 2 nicht gemeldete Flächenänderung ist für die Dauer ihrer Nichtmeldung einer sonstigen Änderung gleichzuhalten. Im übrigen ist Abs. 3 entsprechend anzuwenden. Sonstige Änderungen des Einheitswertes werden mit dem ersten Tag des Kalendervierteljahres wirksam, das der Zustellung des Bescheides der Finanzbehörde erster Instanz folgt.
 (6) Beitragsgrundlage ist
 - 1. für die gemäß § 2 Abs. 1 Z 2 Pflichtversicherten ein Drittel der gemäß Abs. 1 ermittelten Beitragsgrundlage, die für den von den Eltern bzw. Groß-, Wahl-, Stief- oder Schwiegereltern des Pflichtversicherten geführten land(forst)wirtschaftlichen Betrieb, in dem diese Pflichtversicherten hauptberuflich beschäftigt sind, ermittelt wird,
 - 2. für Ehegatten oder eingetragene PartnerInnen, von denen beide nach § 2a Abs. 2 bzw. § 2b Abs. 2 als Kind bzw. Schwiegerkind auf Grund einer Beschäftigung im selben land(forst)wirtschaftlichen Betrieb pflichtversichert sind, jeweils ein Sechstel der Beitragsgrundlage, die für den land(forst)wirtschaftlichen Betrieb ermittelt wird, zuzüglich der Einkünfte nach Abs. 4, 4a und 4b,
@@ -490,9 +493,9 @@ Weist eine pflichtversicherte Person mit Beitragsgrundlagenoption nach Abs. 1a w
 (11) Als Beitragsmonat gilt jeweils der Kalendermonat, für den Beiträge zu entrichten sind.
 (12) Die vorläufigen Beitragsgrundlagen nach den Abs. 4a und 4d, die zum Stichtag (§ 104 Abs. 2) noch nicht nachbemessen sind, gelten als endgültig.
 (______________________
-Anm. 1: zu den Prozentsätzen vgl. BGBl. II Nr. 289/2014
-Anm. 2: gemäß BGBl. II Nr. 288/2014 für 2015: 749,17 €
-Anm. 3: für 2015: 1 407,77 €)
+Anm. 1: zu den Prozentsätzen vgl. BGBl. II Nr. 417/2015
+Anm. 2: gemäß BGBl. II Nr. 417/2015 für 2016: 767,15 €
+Anm. 3: für 2016: 1 441,56 €)
 
 ## § 23a
 <!-- {"label":"§ 23a","id":"NOR40176671","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
@@ -586,9 +589,9 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 - – der Verordnungen (EG) Nr. 883/2004 zur Koordinierung der Systeme der sozialen Sicherheit und 987/2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 oder
 - – der Verordnungen (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und deren Familien, die innerhalb der Gemeinschaft zu- und abwandern und 574/72 über die Durchführung der Verordnung (EWG) Nr. 1408/71 oder
 - – eines auch Regelungen über die Krankenversicherung beinhaltenden bilateralen Abkommens über die soziale Sicherheit
-erfasst ist, so ist, wenn ein Anspruch des Beziehers/der Bezieherin der ausländischen Rente auf Leistungen der Krankenversicherung besteht, auch von dieser ausländischen Rente ein Krankenversicherungsbeitrag nach § 26 Abs. 1 und 1a zu entrichten. Dieser Beitrag ist in dem Zeitpunkt fällig, in dem die ausländische Rente ausgezahlt wird.
+erfasst ist, so ist, wenn ein Anspruch des Beziehers/der Bezieherin der ausländischen Rente auf Leistungen der Krankenversicherung besteht, auch von dieser ausländischen Rente ein Krankenversicherungsbeitrag nach § 26 Abs. 1 zu entrichten. Dieser Beitrag ist in dem Zeitpunkt fällig, in dem die ausländische Rente, unbeschadet allfälliger individueller Vereinbarungen mit dem ausländischen Träger über Modalitäten des Rententransfers, nach den gesetzlichen Bestimmungen auszuzahlen ist.
 (2) Der Versicherungsträger hat in regelmäßigen Abständen zu ermitteln, ob eine Rente nach Abs. 1 bezogen wird. Er hat deren Höhe, deren Leistungsbestandteile, die auszahlende Stelle einschließlich allfälliger Veränderungen festzustellen sowie zu ermitteln, in welcher Höhe Beiträge von der ausländischen Rente zu entrichten sind. Der Versicherungsträger hat über die Beitragspflicht auf Antrag des Leistungsbeziehers mit Bescheid abzusprechen (§ 182 iVm §§ 409 ff. ASVG). Werden eine oder mehrere ausländische Renten bezogen, so ist jener Pensionsversicherungsträger zuständig, bei welchem die Eigenpension fällig wurde. Kommen danach noch mehrere Pensionsversicherungsträger in Betracht, so sind nacheinander die Versicherungsträger nach dem ASVG, dem GSVG und dem BSVG zuständig.
-(3) Wird die ausländische Rente gleichzeitig mit einer inländischen Pension bezogen, ist der für die ausländische Rente zu entrichtende Krankenversicherungsbeitrag nach Abs. 1 und 2 von der inländischen Pension einzubehalten.
+(3) Wird die ausländische Rente gleichzeitig mit einer inländischen Pension bezogen, ist der für die ausländische Rente zu entrichtende Krankenversicherungsbeitrag nach Abs. 1 und 2 von der inländischen Pension einzubehalten. Gleiches gilt auch für anfallende Krankenversicherungsbeiträge aus Vormonaten bis zu einer Höhe von insgesamt zehn Euro. Wird dieser Betrag überschritten, so sind die Krankenversicherungsbeiträge aus Vormonaten vom zuständigen Krankenversicherungsträger vorzuschreiben.
 (4) Übersteigt der von einer ausländischen Rente zu entrichtende Krankenversicherungsbeitrag nach Abs. 1 die Höhe der gleichzeitig bezogenen inländischen Pension, so ist, außer die ausländische Rente ist vom Geltungsbereich der Verordnungen (EWG) Nr. 1408/71 und 574/72 erfasst, dem/der Versicherten der Restbetrag vorzuschreiben.
 (5) Wird neben der ausländischen Rente keine inländische Pension bezogen, so ist der von der ausländischen Rente zu entrichtende Krankenversicherungsbeitrag nach Abs. 1 vorzuschreiben und vom/von der Versicherten einzuheben. Der Versicherungsträger ist berechtigt, zur Vereinfachung der Verwaltung, insbesondere bei geringfügigen Beträgen, die Vorschreibung in längeren Abständen, mindestens jedoch einmal jährlich, vorzunehmen. Die für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, soweit nichts anderes bestimmt wird, auf die Krankenversicherungsbeiträge nach Abs. 1 anzuwenden.
 
@@ -1209,7 +1212,7 @@ gewährt werden.
 
 **Organspende**
 § 76a. (1) Einer Krankheit im Sinne des § 76 Z 1 ist gleichzuhalten, wenn ein Versicherter/eine Versicherte (Angehöriger/Angehörige) in nicht auf Gewinn gerichteter Absicht einen Teil seines/ihres Körpers zur Übertragung in den Körper eines anderen Menschen spendet. Der Versicherungsfall der Krankheit gilt mit dem Zeitpunkt als eingetreten, in dem die erste ärztliche Maßnahme gesetzt wird, die der späteren Entnahme des Körperteiles voranzugehen hat. Der Versicherungsfall umfasst auch die Nachkontrolle nach § 9 Organtransplantationsgesetz OTPG, BGBl. I Nr. 107/2012.
-(2) In grenzüberschreitenden Fällen, in denen weder nach dem Gemeinschaftsrecht oder einem von Österreich geschlossenen Abkommen noch nach den jeweiligen ausländischen Rechtsvorschriften eine Erstattung der Kosten der Spende durch den ausländischen Träger vorgesehen ist, hat der Träger der Krankenversicherung der Empfängerin/des Empfängers die mit der Spende notwendig verbundenen Sachleistungen für die Spenderin/den Spender wie für eine/n eigene/n Versicherte/n zu erbringen.
+(2) In grenzüberschreitenden Fällen, in denen weder nach dem Unionsrecht oder einem von Österreich geschlossenen Abkommen noch nach den jeweiligen ausländischen Rechtsvorschriften eine Erstattung der Kosten der Spende durch den ausländischen Träger vorgesehen ist, hat der Träger der Krankenversicherung der Empfängerin/des Empfängers die mit der Spende notwendig verbundenen Sachleistungen für die Spenderin/den Spender wie für eine/n eigene/n Versicherte/n zu erbringen.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40110713","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
@@ -1242,7 +1245,7 @@ Die ständige Hausgemeinschaft im Sinne der Z. 5 besteht weiter, wenn sich das K
 - 2. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z. 1 genannten Zeitraumes
   - a) infolge Krankheit oder Gebrechen erwerbsunfähig sind oder
   - b) erwerbslos sind;
-- 3. an einem Programm der Europäischen Gemeinschaften zur Förderung der Mobilität junger Menschen teilnehmen, längstens bis zur Vollendung des 27. Lebensjahres.
+- 3. an einem Programm der Europäischen Union zur Förderung der Mobilität junger Menschen teilnehmen, längstens bis zur Vollendung des 27. Lebensjahres.
 Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für die Dauer von 24 Monaten ab den in Z 2 genannten Zeitpunkten gewahrt.
 (5) Kommt eine mehrfache Angehörigeneigenschaft nach diesem und einem anderen Bundesgesetz in Betracht, so wird die Leistung nur einmal gewährt. Leistungspflichtig ist der Versicherungsträger bei dem die Leistung zuerst in Anspruch genommen wird.
 (6) Eine im Abs. 2 Z 1, Abs. 6a, 6b und 7 genannte Person gilt nur als Angehöriger, soweit es sich nicht um eine Person handelt, die
@@ -1356,7 +1359,7 @@ gemäß BGBl. II Nr. 391/2016 für 2017: 9,61 €)
   - b) logopädisch-phoniatrisch-audiologische oder
   - c) ergotherapeutische
 Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelung der gehobenen medizinisch-technischen Dienste, BGBl. Nr. 460/1992, zur freiberuflichen Ausübung des physiotherapeutischen Dienstes, des logopädisch-phoniatrisch-audiologischen Dienstes bzw. des ergotherapeutischen Dienstes berechtigt sind;
-- 2. eine auf Grund ärztlicher Verschreibung oder psychotherapeutischer Zuweisung erforderliche diagnostische Leistung eines klinischen Psychologen (einer klinischen Psychologin) gemäß § 12 Abs. 1 Z 2 des Psychologengesetzes, BGBl. Nr. 360/1990, der (die) zur selbständigen Ausübung des psychologischen Berufes gemäß § 10 Abs. 1 des Psychologengesetzes berechtigt ist;
+- 2. eine auf Grund ärztlicher Verschreibung oder psychotherapeutischer Zuweisung erforderliche diagnostische Leistung eines klinischen Psychologen oder einer klinischen Psychologin nach § 29 Abs. 1 des Psychologengesetzes 2013, BGBl. I Nr. 182/2013;
 - 3. eine psychotherapeutische Behandlung durch Personen, die gemäß § 11 des Psychotherapiegesetzes, BGBl. Nr. 361/1990, zur selbständigen Ausübung der Psychotherapie berechtigt sind, wenn nachweislich vor oder nach der ersten, jedenfalls vor der zweiten psychotherapeutischen Behandlung innerhalb desselben Abrechnungszeitraumes eine ärztliche Untersuchung (§ 2 Abs. 2 Z 1 des Ärztegesetzes 1998) stattgefunden hat;
 - 4. eine auf Grund ärztlicher Verschreibung erforderliche Leistung eines Heilmasseurs, der nach § 46 des Medizinischer Masseur- und Heilmasseurgesetzes, BGBl. I Nr. 169/2002, zur freiberuflichen Berufsausübung berechtigt ist.
 (2) In der Regel soll die Auswahl zwischen mindestens zwei zur Behandlung berufenen, für den Erkrankten in angemessener Zeit erreichbaren Ärzten oder Gruppenpraxen freigestellt sein. Hat der Versicherungsträger eigene Einrichtungen für die Gewährung der ärztlichen Hilfe oder wird diese durch Vertragseinrichtungen gewährt, muß die Wahl der Behandlung zwischen einer dieser Einrichtungen und einem oder mehreren Vertragsärzten (Wahlärzten) bzw. einer oder mehreren Vertrags-Gruppenpraxen (Wahl-Gruppenpraxen) unter gleichen Bedingungen freigestellt sein. Insoweit Zuzahlungen zu den Leistungen vorgesehen sind, müssen diese in den Ambulatorien, bei den freiberuflich tätigen Vertragsärzten und in den Vertrags-Gruppenpraxen gleich hoch sein.
@@ -1427,7 +1430,7 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 6,10 €)
 - c) wenn der Erkrankte wiederholt den Bestimmungen der Krankenordnung zuwidergehandelt hat, oder
 - d) wenn es sich um eine ansteckende Krankheit handelt.
 (3) Ist die Anstaltspflege oder die medizinische Hauskrankenpflege nicht durch die Notwendigkeit ärztlicher Behandlung bedingt, so wird sie nicht gewährt.
-(4) Als Anstaltspflege gilt nicht die Unterbringung in einem Heim für Genesende, die ärztlicher Behandlung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 3 des Bundesgesetzes über Krankenanstalten und Kuranstalten – KAKuG, BGBl. Nr. 1/1957), in einer Pflegeanstalt für chronisch Kranke, die ärztlicher Betreuung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 4 KAKuG), oder in einer Sonderkrankenanstalt, die vorwiegend der Rehabilitation von Versicherten dient.
+(4) Als Anstaltspflege gilt nicht die Unterbringung in einer Pflegeanstalt für chronisch Kranke, die ärztlicher Betreuung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z 4 KAKuG), oder in einer Sonderkrankenanstalt, die vorwiegend der Rehabilitation von Versicherten dient.
 (5) Sofern der körperliche Zustand des Erkrankten oder die Entfernung seines Wohnsitzes seine Beförderung in die oder aus der Anstalt erfordert, sind auch die notwendigen Kosten einer solchen Beförderung vom Versicherungsträger unter Bedachtnahme auf § 85 Abs. 4 zu übernehmen.
 
 ## § 90
@@ -1573,7 +1576,7 @@ für 2019: 20,31 €)
 (4) Ärztlicher Beistand, Hebammenbeistand und Beistand durch diplomierte Kinderkranken- und Säuglingsschwestern werden in entsprechender Anwendung der §§ 84, 85 und 88 gewährt.
 (5) Heilmittel und Heilbehelfe werden in entsprechender Anwendung der §§ 86 bis 88 gewährt.
 (6) Als freiwillige Leistungen können vom Versicherungsträger auch Behelfe zur Mutter- und Säuglingspflege (Windeln, Einschlagtücher, wasserundurchlässige Einlagen, Hautpuder und dergleichen) beigestellt werden.
-(7) Für die Entbindung ist Pflege in einer Krankenanstalt (auch in einem Entbindungsheim) längstens für zehn Tage zu gewähren; die Bestimmungen der §§ 90 bis 93 sind hiebei entsprechend anzuwenden. Wenn es der Zustand der Wöchnerin oder die Entfernung ihres Wohnsitzes erfordert, sind auch die Beförderungskosten in die oder aus der Anstalt zu übernehmen.
+(7) Für die Entbindung ist Pflege in einer Krankenanstalt längstens für zehn Tage zu gewähren; die Bestimmungen der §§ 90 bis 93 sind hiebei entsprechend anzuwenden. Wenn es der Zustand der Wöchnerin oder die Entfernung ihres Wohnsitzes erfordert, sind auch die Beförderungskosten in die oder aus der Anstalt zu übernehmen.
 (8) Betriebshilfe oder Wochengeld (§ 98) gebühren weiblichen Personen, die auf Grund einer Erwerbstätigkeit nach diesem Bundesgesetz in der Krankenversicherung pflichtversichert sind.
 
 ## § 98
@@ -1616,12 +1619,11 @@ gemäß BGBl. II Nr. 590/2021 für 2022: 57,89 €)
 § 100. (1) Der Versicherungsträger als Krankenversicherungsträger kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft sowie unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit Maßnahmen zur Festigung der Gesundheit gewähren.
 (2) Als Maßnahmen im Sinne des Abs. 1 kommen insbesondere in Betracht:
 - 1. Landaufenthalt sowie Aufenthalt in Kurorten;
-- 2. Unterbringung in Genesungs- und Erholungsheimen;
-- 3. Unterbringung in Kuranstalten zur Verhinderung
+- 2. Unterbringung in Kuranstalten zur Verhinderung
   - a) einer unmittelbar drohenden Krankheit,
   - b) der Verschlimmerung einer bestehenden Krankheit;
-- 4. die Übernahme der Reisekosten in den Fällen der Z 1 bis 3 nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen;
-- 5. Übernahme von Kosten für Betriebshelfer und Haushaltshelferinnen.
+- 3. die Übernahme der Reisekosten in den Fällen der Z 1 bis 3 nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen;
+- 4. Übernahme von Kosten für Betriebshelfer und Haushaltshelferinnen.
 (3) Werden Versicherte (Angehörige) für Rechnung des Versicherungsträgers als Krankenversicherungsträger in einer der in Abs. 2 Z 1 bis 3 angeführten Einrichtungen (ausgenommen die Fälle der Zuschussgewährung durch den Versicherungsträger als Krankenversicherungsträger) untergebracht, so haben diese eine Zuzahlung zu leisten, deren Höhe sich nach § 96a Abs. 7 zweiter bis vierter Satz richtet. Sie ist sogleich bei Antritt des Aufenthaltes im Voraus an den Versicherungsträger als Krankenversicherungsträger zu leisten.
 (4) Die Maßnahmen zur Festigung der Gesundheit können auch nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 28 des Allgemeinen Sozialversicherungsgesetzes) durch Gewährung von Zuschüssen für Landaufenthalt und Aufenthalt in Kurorten bzw. Kuranstalten erbracht werden.
 
@@ -1690,6 +1692,7 @@ gemäß BGBl. II Nr. 590/2021 für 2022: 57,89 €)
 § 106. (1) Als Beitragszeiten sind anzusehen:
 - 1. Zeiten einer die Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz oder nach dem Bauern-Pensionsversicherungsgesetz begründenden selbständigen Erwerbstätigkeit oder Beschäftigung, wenn die Beiträge wirksam (§ 109) entrichtet worden sind;
 - 2. Zeiten einer die Pflichtversicherung nach dem Landwirtschaftlichen Zuschußrentenversicherungsgesetz begründenden selbständigen Erwerbstätigkeit oder Beschäftigung, wenn die Beiträge wirksam (§ 109) entrichtet worden sind;
+- 2a. Zeiten einer Pflichtversicherung in der Pensionsversicherung nach § 4a, für die der Bund, das Bundesministerium für Landesverteidigung und Sport oder ein öffentlicher Fonds Beiträge zu zahlen hat;
 - 3. Zeiten einer freiwilligen Versicherung, wenn die Beiträge innerhalb von zwölf Monaten nach Ablauf des Kalendermonates, für den sie gelten sollen, oder auf Grund einer nachträglichen Selbstversicherung nach § 10a wirksam (§ 109) entrichtet worden sind;
 - 4. Zeiten einer Weiterversicherung nach dem Bauern-Pensionsversicherungsgesetz bzw. einer Weiter- und Selbstversicherung nach dem Landwirtschaftlichen Zuschußrentenversicherungsgesetz, wenn die Beiträge innerhalb von zwei Jahren nach Ablauf des Kalenderjahres, für das sie gelten sollen, wirksam entrichtet worden sind;
 - 5. Zeiten, für die ein Überweisungsbetrag oder erstattete Beiträge gemäß § 167 dieses Bundesgesetzes bzw. gemäß § 99d des Bauern-Pensionsversicherungsgesetzes, gemäß § 311 des Allgemeinen Sozialversicherungsgesetzes bzw. gemäß § 175 des Gewerblichen Sozialversicherungsgesetzes bzw. gemäß § 101d des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes zurückgezahlt worden sind, sofern diese Zeiten in dem Überweisungsbetrag bzw. bei der Erstattung der Beiträge als Beitragszeiten im Sinne dieses Bundesgesetzes berücksichtigt worden waren;
@@ -2131,7 +2134,7 @@ für 2016: 2 335,81 €)
 - 2. Monate des Bezuges von Rehabilitationsgeld nach § 143a ASVG oder von Umschulungsgeld nach § 39b AlVG, so verlängert sich der genannte Zeitraum um höchstens 60 dieser Monate;
 (2a) Auf das Erfordernis der Ausübung einer selbständigen Erwerbstätigkeit nach Abs. 2 erster Satz ist eine gleichartige unselbständige Erwerbstätigkeit in den letzten 180 Kalendermonaten vor dem Stichtag im Ausmaß von höchstens 60 Kalendermonaten anzurechnen.
 (3) Wurden dem (der) Versicherten Maßnahmen der Rehabilitation gewährt, durch die das im § 150 Abs. 3 angestrebte Ziel erreicht worden ist, so gilt er (sie) auch als erwerbsunfähig, wenn seine (ihre) persönliche Arbeitsleistung zur Aufrechterhaltung des Betriebes notwendig war und er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, jener selbständigen Erwerbstätigkeit nachzugehen, zu der die Rehabilitation den Versicherten (die Versicherte) befähigt hat und die er (sie) zuletzt durch mindestens 36 Kalendermonate ausgeübt hat. Hiebei sind, soweit nicht ganze Kalendermonate dieser Erwerbstätigkeit vorliegen, jeweils 30 Kalendertage zu einem Kalendermonat zusammenzufassen.
-(4) Als erwerbsunfähig gilt der (die) Versicherte auch dann, wenn er (sie) bereits vor der erstmaligen Aufnahme einer die Pflichtversicherung begründenden Erwerbstätigkeit infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außer Stande war, einem regelmäßigen Erwerb nachzugehen (Abs. 1), dennoch aber mindestens 120 Beitragsmonate der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz erworben hat.
+(4) Als erwerbsunfähig gilt der (die) Versicherte auch dann, wenn er (sie) bereits vor der erstmaligen Aufnahme einer die Pflichtversicherung begründenden Erwerbstätigkeit infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außer Stande war, einem regelmäßigen Erwerb nachzugehen (Abs. 1), dennoch aber mindestens 120 Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit nach diesem oder einem anderen Bundesgesetz erworben hat.
 
 ## § 124a
 <!-- {"label":"§ 124a","id":"NOR40066241","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
@@ -2553,7 +2556,7 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
   - i) Integritätsabgeltung (§ 149m).
 - 2. im Falle des durch einen Arbeitsunfall oder eine Berufskrankheit verursachten Todes des Versicherten:
   - a) Hilfe wegen durch den Todesfall entstandener besonderer Belastungen (§ 149n);
-  - b) Hinterbliebenenrenten (§§ 149o bis 149s).
+  - b) Hinterbliebenenrenten (§§ 149o bis 149t).
 
 ## § 148b
 <!-- {"label":"§ 148b","id":"NOR40006201","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
@@ -3186,11 +3189,9 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 **Gesundheitsvorsorge des Versicherungsträgers**
 § 161. (1) Der Versicherungsträger kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft, unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit und auf die Auslastung der zur Verfügung stehenden Einrichtungen Versicherten und Pensionisten geeignete Maßnahmen der Gesundheitsvorsorge gewähren.
 (2) Als Maßnahmen im Sinne des Abs. 1 kommen insbesondere in Frage
-- 1. Fürsorge für Genesende (z. B. durch Unterbringung in einem Genesungsheim);
-- 2. Unterbringung in einem Erholungsheim;
-- 3. Aufenthalt in Kurorten bzw. Kuranstalten oder Zuschüsse zu einem solchen nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 28 des Allgemeinen Sozialversicherungsgesetzes);
-- 4. Unterbringung in Krankenanstalten, die vorwiegend der Rehabilitation dienen;
-- 5. die Übernahme der Reise- und Transportkosten in den Fällen der Z 1 bis 4 nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen.
+- 1. Aufenthalt in Kurorten bzw. Kuranstalten oder Zuschüsse zu einem solchen nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 28 des Allgemeinen Sozialversicherungsgesetzes);
+- 2. Unterbringung in Krankenanstalten, die vorwiegend der Rehabilitation dienen;
+- 3. die Übernahme der Reise- und Transportkosten in den Fällen der Z 1 bis 4 nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen.
 § 100 Abs. 3 gilt entsprechend.
 (3) Der Versicherungsträger kann Krankenanstalten, die vorwiegend der Rehabilitation dienen, für diagnostische Zwecke zugänglich machen.
 (4) Der Versicherungsträger kann Maßnahmen der Gesundheitsvorsorge auch Angehörigen (§ 151) eines Versicherten gewähren, sofern die Gefahr einer tuberkulösen Erkrankung besteht.
@@ -3352,7 +3353,7 @@ Diese Beiträge sind dem (der) Versicherten auf Antrag auch dann zu erstatten, w
 ## § 170a
 <!-- {"label":"§ 170a","id":"NOR40178525","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
-**Belastungsausgleich für den Aufwand für Anstalts(Entbindungsheim)pflege**
+**Belastungsausgleich für den Aufwand für Anstaltspflege**
 § 170a. Für den Ausgleich der sich aus der Durchführung der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens ergebenden unterschiedlichen Belastungen der Krankenversicherungsträger ist § 322a des Allgemeinen Sozialversicherungsgesetzes entsprechend anzuwenden.
 
 ## § 171
@@ -3764,16 +3765,17 @@ soweit nicht die Besorgung darauf Bezug nehmender bestimmter laufender Angelegen
 <!-- {"label":"§ 206","id":"NOR40178526","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Vermögensanlage**
-§ 206. (1) Die zur Anlage verfügbaren Mittel des Versicherungsträgers sind zinsenbringend anzulegen. Sie dürfen unbeschadet des Abs. 3 und des § 207 nur angelegt werden:
-- 1. in verzinslichen Wertpapieren, die in Euro von Mitgliedstaaten des EWR begeben wurden, deren Bonität als zweifelsfrei vorhanden erachtet wird, oder
-- 2. in verzinslichen Wertpapieren, die in Euro von Kreditinstituten begeben wurden, deren Bonität als zweifelsfrei vorhanden erachtet wird, oder
-- 3. in auf Euro lautenden Einlagen bei Kreditinstituten, deren Bonität als zweifelsfrei vorhanden erachtet wird, oder
-- 4. in Fonds, ausgenommen Immobilienfonds, unter den Beschränkungen nach den Z 1 bis 3 und nach Abs. 2 oder
-- 5. in Immobilienfonds.
-Für die Beurteilung der Bonität von Mitgliedstaaten des EWR sowie von Kreditinstituten können Mindest-Ratings der vom Markt anerkannten Rating-Agenturen herangezogen werden. Veranlagungen in Aktien und Aktienfonds sind nicht zulässig.
-(2) Der Einsatz derivativer Instrumente im Sinne der besonderen außerbilanzmäßigen Geschäfte nach Z 1 der Anlage 2 zu § 22 des Bankwesengesetzes ist zulässig, wenn er nachweislich zur Absicherung bestehender Positionen nach Abs. 1 dient.
-(3) Beschlüsse der Verwaltungskörper über Vermögensanlagen, die von den Vorschriften der Abs. 1 und 2 abweichen, bedürfen zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz und dem Bundesminister für Finanzen. Gegenstand solcher Beschlüsse können sowohl konkrete Vermögensanlagen in einem einzelnen Fall als auch durch gemeinsame Gruppenmerkmale gekennzeichnete und voraussichtlich vorzunehmende Vermögensanlagen sein; letzterenfalls sind die wesentlichen Gruppenmerkmale (zB die Art und die sonstigen näheren Umstände der beabsichtigten Vermögensanlagen, insbesondere auch der vorzusehende Mindestertrag) im Beschlusswortlaut festzulegen.
-(4) Der Versicherungsträger hat dafür Sorge zu tragen, dass die Veranlagung durch Personen erfolgt, die dafür fachlich geeignet sind und eine entsprechende Berufserfahrung nachweisen können. Für jede Vermögensanlage ist begleitend ein Risikomanagement durchzuführen.
+§ 206. (1) Die zur Anlage verfügbaren Mittel des Versicherungsträgers sind grundsätzlich zinsenbringend anzulegen. Anlagesicherheit und Liquidität haben Vorrang gegenüber der Erzielung eines angemessenen Ertrages. Die Mittel dürfen im Sinne der Anlagesicherheit unbeschadet des Abs. 3 und des § 207 nur angelegt werden:
+- 1. in verzinslichen Schuldverschreibungen (verzinslichen Wertpapieren), die in Euro von Mitgliedstaaten (bzw. deren Teilstaaten, Bundesländern, Provinzen) des EWR begeben wurden, deren Bonität als zweifelsfrei vorhanden erachtet wird, oder
+- 2. in verzinslichen Schuldverschreibungen, die in Euro von Kreditinstituten begeben wurden, deren Bonität als zweifelsfrei vorhanden erachtet wird und die ihren Sitz in einem Mitgliedstaat des EWR haben, oder
+- 3. in auf Euro lautenden Einlagen bei Kreditinstituten, deren Bonität als zweifelsfrei vorhanden erachtet wird und die ihren Sitz in einem Mitgliedstaat des EWR haben, oder
+- 4. in verzinslichen Schuldverschreibungen (Emissionen), deren Bonität als zweifelsfrei vorhanden erachtet wird und die von Emittenten/Emittentinnen mit Sitz in einem Mitgliedstaat des EWR begeben wurden, oder
+- 5. in Unternehmensanleihen von Emittenten/Emittentinnen, deren Bonität als zweifelsfrei vorhanden erachtet wird und die ihren Sitz in einem Mitgliedstaat des EWR haben, oder
+- 6. in Fonds im Sinne des Investmentfondsgesetzes 2011, BGBl. I Nr. 77/2011, die den Kriterien nach den Z 1 bis 5 entsprechen.
+Für die Beurteilung der Bonität können Mindest-Ratings der vom Markt anerkannten Rating-Agenturen herangezogen werden. Veranlagungen in nachrangige Schuldverschreibungen (nachrangige Wertpapiere) sind nicht zulässig.
+(2) Der Einsatz derivativer Instrumente im Sinne der Arten von Derivatgeschäften nach Anhang II Abs. 1 lit. a bis d der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 646/2012, ABl. Nr. L 176 vom 27.06.2013 S 1, zuletzt geändert durch die Delegierte Verordnung (EU) 2015/1556, ABl. Nr. L 244 vom 19.09.2015 S. 9, ist zulässig, wenn er nachweislich zur Absicherung bestehender Positionen nach Abs. 1 dient.
+(3) Beschlüsse der Verwaltungskörper über Vermögensveranlagungen, die in den Abs. 1 und 2 nicht erwähnt sind, bedürfen zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Gesundheit im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz und dem Bundesminister für Finanzen. Kriterien für die Genehmigung der beabsichtigten Vermögensveranlagung sind jedenfalls Anlagensicherheit, Liquidität und Ertragsangemessenheit. Gegenstand solcher Beschlüsse können sowohl konkrete Vermögensanlagen in einem einzelnen Fall als auch durch gemeinsame Gruppenmerkmale gekennzeichnete und voraussichtlich vorzunehmende Vermögensanlagen sein.
+(4) Der Versicherungsträger hat dafür zu sorgen, dass die Veranlagung durch Personen erfolgt, die dafür fachlich geeignet sind und eine entsprechende Berufserfahrung nachweisen können. Für jede Vermögensanlage ist begleitend ein Risikomanagement durchzuführen. Eine angemessene Funktionstrennung zwischen der Veranlagung und dem Risikomanagement ist zu gewährleisten.
 
 ## § 206a
 <!-- {"label":"§ 206a","id":"NOR40061348","since":"2005-01-01"} -->
@@ -3893,10 +3895,16 @@ Für die Beurteilung der Bonität von Mitgliedstaaten des EWR sowie von Kreditin
 
 **Mitwirkung von Behörden und gesetzlichen beruflichen Vertretungen**
 § 217. (1) Die Finanzämter, die Behörden der Kriegsopferversorgung und die gesetzlichen beruflichen Vertretungen der nach diesem Bundesgesetz Pflichtversicherten haben dem Versicherungsträger die für die Leistungsansprüche der einzelnen Versicherten bedeutenden, von diesen Stellen im Rahmen ihres Wirkungsbereiches festgestellten Tatsachen bekanntzugeben. Die Auskunftspflicht der Finanzämter erstreckt sich nicht auf Tatsachen, die aus finanzbehördlichen Bescheiden ersichtlich sind.
-(2) Die Abgabenbehörden des Bundes haben dem Versicherungsträger nach Maßgabe des Abs. 4 folgende Daten von land(forst)wirtschaftlichem Vermögen (§ 29 des Bewertungsgesetzes) zu übermitteln:
+(2) Die Abgabenbehörden des Bundes haben dem Versicherungsträger nach Maßgabe des Abs. 4 die für die Vollziehung dieses Bundesgesetzes erforderlichen Daten von land(forst)wirtschaftlichem Vermögen (§ 29 des Bewertungsgesetzes) zu übermitteln:
 - 1. Ordnungsbegriff und Lagebeschreibung der wirtschaftlichen Einheit,
-- 2. Name (Familien- oder Nachname und Vorname) des Eigentümers der wirtschaftlichen Einheit mit Geburtsdatum und Anschrift sowie dessen Eigentumsanteil an der wirtschaftlichen Einheit,
+- 1a. Grundstücksnummern, Einlagezahlen, Katastralgemeindenummern und Grundbuchsnummern der in der wirtschaftlichen Einheit bewerteten Flächen,
+- 1b. Flächenausmaß der wirtschaftlichen Einheit, gegliedert nach Unterarten (§ 29 BewG 1955) des land(forst)wirtschaftlichen Vermögens sowie allfällige Nutzungen des landwirtschaftlichen Vermögens (§ 39 Abs. 2 Z 1 BewG 1955),
+- 1c. bei Zuschlägen nach § 40 BewG 1955 das im Bescheid angeführte Ausmaß der betroffenen Flächen,
+- 2. Name (Familien- oder Nachname und Vorname) des Eigentümers der wirtschaftlichen Einheit mit Geburtsdatum und Anschrift, Versicherungsnummer sowie dessen Eigentumsanteil an der wirtschaftlichen Einheit,
 - 3. Ausmaß des Einheitswertes und die im Bescheid ausgewiesenen Berechnungsgrundlagen,
+- 3a. Ausmaß und Zurechnung der Zuschläge nach § 35 BewG 1955,
+- 3b. Ausmaß und Art der Zuschläge oder Abschläge nach § 40 BewG 1955 und der Zuschläge nach § 48 Abs. 4 Z 3 BewG 1955,
+- 3c. Berechnungsgrundlagen der Zuschläge für Dauerkulturen (Sonder- und Obstkulturen nach § 32 Abs. 4 in Verbindung mit § 40 BewG 1955),
 - 4. Art und Rechtsgrundlage der Änderung des Einheitswertes, Stichtag der Rechtswirksamkeit sowie Ausfertigungsdatum des Bescheides,
 - 5. Name und Anschrift eines allfälligen Zustellungsbevollmächtigten;
 - 6. Berechnungsgrundlagen bei Gesamtflächenänderungen, die gemäß § 21 Abs. 1 Z 1 lit. a des Bewertungsgesetzes zu keiner Wertfortschreibung führen,
@@ -5719,7 +5727,7 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 <!-- {"label":"§ 349","id":"NOR40178531","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 79/2015**
-§ 349. Die §§ 23 Abs. 10 und 123 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2015 treten mit 1. Jänner 2017 in Kraft.
+§ 349. Die §§ 23 Abs. 10 und 123 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2015 treten gleichzeitig mit den in § 689 Abs. 1a ASVG genannten Bestimmungen in Kraft.
 
 ## § 350
 <!-- {"label":"§ 350","id":"NOR40174421","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
