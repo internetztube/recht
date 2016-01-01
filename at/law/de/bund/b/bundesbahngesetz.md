@@ -380,10 +380,11 @@ Für den von der Sonderzahlung zu entrichtenden Pensionssicherungsbeitrag gilt d
 - 4. Annäherung des Berechnungssystems der Nebengebühren bei der Pension an jenes der Bundesbeamten durch schrittweise Anhebung des pauschalierten Nebengebührendurchschnittssatzes von 10% auf 15% und schrittweiser Anhebung der fixen Obergrenze um 25%.
 
 ## § 52a
-<!-- {"label":"§ 52a","id":"NOR40124730","since":"2012-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 52a","id":"NOR40171221","since":"2016-01-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Administrative Durchführung der Pensionsangelegenheiten**
-§ 52a. Die ÖBBHolding AG oder eine von dieser beauftragte Gesellschaft oder Einrichtung führt die Pensionsangelegenheiten aller Personen, die Anspruch auf Leistungen nach dem Bundesbahn-Pensionsgesetz haben, administrativ durch.
+§ 52a. (1) Die ÖBBHolding AG oder eine von dieser beauftragte Gesellschaft oder Einrichtung führt die Pensionsangelegenheiten aller Personen, die Anspruch auf Leistungen nach dem Bundesbahn-Pensionsgesetz haben, administrativ durch.
+(2) Für die in § 1 Abs. 12 BB-PG genannten Bediensteten erfolgt die Berechnung – ausgenommen die Höhe von Eigenpensionen zum Stichtag – und Verrechnung ihrer Pensionsansprüche durch die Versicherungsanstalt öffentlich Bediensteter (BVA) im übertragenen Wirkungsbereich des Bundes in entsprechender Anwendung von § 1 Abs. 2 und der §§ 2, 4 bis 6 und 8 des Bundesgesetzes über die Übertragung der Aufgaben des Bundespensionsamtes an die Versicherungsanstalt öffentlich Bediensteter (Bundespensionsamtübertragungs-Gesetz – BPAÜG), BGBl. I Nr. 89/2006; die Höhe der Eigenpensionen zum Stichtag hat die gemäß Abs. 1 zuständige Stelle zu berechnen und zu vertreten. Die ÖBB-Holding AG und die BVA sind zum gegenseitigen Austausch der jeweiligen für die Wahrnehmung der Aufgaben notwendigen Daten verpflichtet. Die Kosten für die Wahrnehmung dieser Aufgabe werden zwischen ÖBB-Holding AG und der BVA im Einvernehmen mit dem Bundesministerium für Finanzen festgelegt und verrechnet.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40048021","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
@@ -425,10 +426,10 @@ erteilt.
 (4) Verweise in sonstigen Rechtsvorschriften des Bundes auf die Bestimmungen der §§ 21 und 22 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 gelten als Verweise auf §§ 52 und 53 dieses Bundesgesetzes. Verweise in sonstigen Rechtsvorschriften des Bundes auf die Bestimmungen des § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 gelten als Verweis auf § 48 dieses Bundesgesetzes.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40110043","since":"2009-08-19","amended_by":"BGBl. I Nr. 95/2009"} -->
+<!-- {"label":"§ 55","id":"NOR40171222","since":"2016-01-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Vollziehung**
-§ 55. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 42 Abs. 3, § 47 Abs. 1 und § 48 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 47 Abs. 2, § 50, § 50a, und § 52 Abs. 1a bis 1c der Bundesminister für Finanzen, hinsichtlich § 52 Abs. 2 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz, hinsichtlich der übrigen Bestimmungen der Bundesminister für Verkehr, Innovation und Technologie betraut.
+§ 55. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 42 Abs. 3, § 47 Abs. 1 und § 48 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 47 Abs. 2, § 50, § 50a, § 52 Abs. 1a bis 1c und § 52a Abs. 2 der Bundesminister für Finanzen, hinsichtlich § 52 Abs. 2 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz, hinsichtlich der übrigen Bestimmungen der Bundesminister für Verkehr, Innovation und Technologie betraut.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40171223","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
