@@ -121,7 +121,7 @@ litten oder leiden;
 (2) Unter besonderen Umständen können einzelne Spenden von Spendern nach ärztlicher Entscheidung zugelassen werden, die die in Abs. 1 genannten Ausschlussgründe erfüllen. Solche Spenden sind sorgfältig zu dokumentieren und unterliegen ebenso dem Qualitätsmanagement und den entsprechenden Transportrichtlinien.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40099381","since":"2008-06-21","amended_by":"BGBl. II Nr. 217/2008"} -->
+<!-- {"label":"§ 6","id":"NOR40178845","since":"2016-01-01","amended_by":"BGBl. II Nr. 461/2015"} -->
 
 **Zeitlich begrenzte Ausschlussgründe von der Gewinnung (Rückstellung)**
 § 6. (1) Von der Gewinnung sind Personen, die das 18. Lebensjahr nicht vollendet haben, ausgeschlossen.
@@ -164,7 +164,7 @@ bis zum Ablauf der nach dieser Verordnung vorgesehenen Schutzfrist oder wenn ein
 - 31. Personen, die in kombinierender oder alternierender Form Blut oder Blutbestandteile spenden: bis zum Ablauf der nach dieser Verordnung vorgesehenen Schutzfrist oder wenn eine solche nicht angegeben ist, bis zum Ablauf der sonst nach dem Stand der medizinischen Wissenschaft zu beachtenden Schutzfrist,
 - 32. Personen, die an Osteomyelitis erkrankt waren: für die Dauer von zwei Jahren nach ihrer bestätigten Heilung,
 - 33. Personen, die an rheumatischem Fieber erkrankt waren: für die Dauer von zwei Jahren nach dem Verschwinden der Symptome, außer bei Anhaltspunkten für eine chronische Erkrankung,
-- 34. Personen, die sich West-Nil-Virus Endemiegebieten aufgehalten haben: für die Dauer von 28 Tagen nach Verlassen des West-Nil-Virus Endemiegebietes,
+- 34. Personen, die sich in einem Risikogebiet mit lokaler Transmission des West-Nil-Virus aufgehalten haben: für die Dauer von 28 Tagen nach Verlassen dieses Gebietes, sofern kein negatives Ergebnis eines individuellen Nukleinsäuretests (Nucleic Acid Test – NAT) vorliegt,
 - 35. Personen, die an Q-Fieber erkrankt waren: für die Dauer von zwei Jahren nach ihrer bestätigten Heilung,
 - 36. Personen, die an Syphilis erkrankt waren: für die Dauer von einem Jahr nach ihrer bestätigten Heilung.
 (3) In den in Abs. 2 Z 6, 7, 8, 9, 10, 11, 12, 14, 15, 16 und 20 genannten Fällen kann eine reduzierte Ausschlussdauer von vier Monaten akzeptiert werden, sofern ein NAT-Test auf Hepatitis C negativ ausfällt.
@@ -269,12 +269,13 @@ ___________________
 1) Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG des Europäischen Parlaments und des Rates vom 22. Juni 1998, Richtlinie, die das 83/189/EWG-Verfahren auf dem Gebiet der Normen und technischen Vorschriften in der Fassung der Richtlinien 88/182/EWG und 94/10/EG der Europäischen Kommission kodifiziert, unter Notifikationsnummer 98/536/A notifiziert.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40114881","since":"2010-01-15","amended_by":"BGBl. II Nr. 17/2010"} -->
+<!-- {"label":"§ 14","id":"NOR40178847","since":"2016-01-01","amended_by":"BGBl. II Nr. 461/2015"} -->
 
-§ 14. Durch diese Verordnung werden nachstehende Richtlinien der Europäischen Gemeinschaft umgesetzt:
+§ 14. Durch diese Verordnung werden nachstehende Richtlinien der Europäischen Union umgesetzt:
 - 1. Richtlinie 2002/98/EG des Europäischen Parlaments und des Rates vom 27. Jänner 2003 hinsichtlich bestimmter technischer Anforderungen für Blut und Blutbestandteile und zur Änderung der Richtlinie 2001/83/EG (ABl. Nr. L 033 vom 8.2.2002, S 0030-0040),
-- 2. Richtlinie 2004/33/EG der Kommission vom 22. März 2004 zur Durchführung der Richtlinie 2002/98/EG des Europäischen Parlaments und des Rates hinsichtlich bestimmter technischer Anforderungen für Blut und Blutbestandteile und zur Änderung der Richtlinie 2001/83/EG (ABl. Nr. L 091 vom 30.3.2004, S 0025-0039) und
-- 3. Richtlinie 2009/135/EG der Kommission vom 3. November 2009 mit vorübergehenden Ausnahmeregelungen für bestimmte Eignungskriterien für die Spender von Vollblut und Blutbestandteilen in Anhang III der Richtlinie 2004/33/EG im Zusammenhang mit der Gefahr eines durch die Influenza-A(H1N1)-Pandemie verursachten Versorgungsengpasses (ABl. Nr. L 288 vom 4.11.2009, S 0007-0009).
+- 2. Richtlinie 2004/33/EG der Kommission vom 22. März 2004 zur Durchführung der Richtlinie 2002/98/EG des Europäischen Parlaments und des Rates hinsichtlich bestimmter technischer Anforderungen für Blut und Blutbestandteile und zur Änderung der Richtlinie 2001/83/EG (ABl. Nr. L 091 vom 30.3.2004, S 0025-0039),
+- 3. Richtlinie 2009/135/EG der Kommission vom 3. November 2009 mit vorübergehenden Ausnahmeregelungen für bestimmte Eignungskriterien für die Spender von Vollblut und Blutbestandteilen in Anhang III der Richtlinie 2004/33/EG im Zusammenhang mit der Gefahr eines durch die Influenza-A(H1N1)-Pandemie verursachten Versorgungsengpasses (ABl. Nr. L 288 vom 4.11.2009, S 0007-0009) und
+- 4. Richtlinie 2014/110/EU zur Änderung der Richtlinie 2004/33/EG bezüglich der Rückstellkriterien für Fremdblutspender, ABl. Nr. L 366 vom 20.12.2014 S. 81.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40149134","since":"2005-06-23","amended_by":"BGBl. II Nr. 188/2005"} -->
