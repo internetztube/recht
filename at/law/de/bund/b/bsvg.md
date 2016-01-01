@@ -519,27 +519,20 @@ gemäß BGBl. II Nr. 288/2014 für 2015: 1 694,39 €)
 <!-- {"label":"§ 24","id":"NOR40174413","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Beiträge zur Pflichtversicherung in der Krankenversicherung und Pensionsversicherung**
-§ 24. (1) Die in der Krankenversicherung Pflichtversicherten haben, sofern sich nicht aus den Abs. 3 und 4 etwas anderes ergibt, für die Dauer der Beitragspflicht (§ 32) als Beitrag 7,05% der Beitragsgrundlage zu leisten.
+§ 24. (1) Die in der Krankenversicherung Pflichtversicherten haben, sofern sich nicht aus den Abs. 3 und 4 etwas anderes ergibt, für die Dauer der Beitragspflicht (§ 32) als Beitrag 7,65% der Beitragsgrundlage zu leisten.
 (2) Die in der Pensionsversicherung Pflichtversicherten haben für die Dauer der Pflichtversicherung als Beitrag 22,8% der Beitragsgrundlage zu leisten. Dieser Beitrag wird aufgebracht
 - 1. durch Leistungen der Pflichtversicherten in der Höhe folgender Prozentsätze der Beitragsgrundlage:
-– ab 1. Juli 2012 16 %,
-– ab 1. Juli 2013 16,5 %,
-– ab 1. Jänner 2015 17 %;
+  - – ab 1. Juli 2012 16 %,
+  - – ab 1. Juli 2013 16,5 %,
+  - – ab 1. Jänner 2015 17 %;
 - 2. durch eine Leistung aus dem Steueraufkommen der Pflichtversicherten in der Höhe folgender Prozentsätze der Beitragsgrundlage:
-– ab 1. Juli 2012 6,8 %,
-– ab 1. Juli 2013 6,3 %,
-– ab 1. Jänner 2015 5,8 %.
+  - – ab 1. Juli 2012 6,8 %,
+  - – ab 1. Juli 2013 6,3 %,
+  - – ab 1. Jänner 2015 5,8 %.
 Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträger monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
 (3) Für die gemäß § 2 Abs. 1 Z. 2 Pflichtversicherten, die das 18. Lebensjahr noch nicht vollendet haben, ist die Hälfte des sich gemäß Abs. 1 bzw. gemäß Abs. 2 Z 1 ergebenden Beitrages zu leisten. Der Prozentsatz nach Abs. 2 Z 2 ist diesfalls so zu erhöhen, dass insgesamt 22,8% erreicht werden.
 (4) In den Fällen des § 2 Abs. 5 ist für alle gemäß § 2 Abs. 1 Z. 1 als pflichtversichert geltenden Personen ein Beitrag zur Krankenversicherung in dem Ausmaß zu leisten, in dem er zuletzt für den verstorbenen Pflichtversicherten fällig wurde. Für die weiterhin als gemäß § 2 Abs. 1 Z. 2 pflichtversichert geltenden Angehörigen sind die Beiträge im gleichen Ausmaß zu leisten, in dem sie vor dem Tod des gemäß § 2 Abs. 1 Z. 1 Pflichtversicherten fällig wurden. Ändert sich dadurch der Prozentsatz nach Abs. 2 Z 1, so ist der Prozentsatz nach Abs. 2 Z 2 so zu erhöhen, dass insgesamt 22,8% erreicht werden.
 (5) Der Beitrag gemäß den Abs. 1 bis 3 ist auf Cent zu runden.
-
-## § 24a
-<!-- {"label":"§ 24a","id":"NOR40006036","since":"1992-01-01"} -->
-
-**Zusatzbeitrag in der Krankenversicherung**
-§ 24a. (1) Die in der Krankenversicherung Pflichtversicherten haben für die Dauer der Beitragspflicht (§ 32) einen Zusatzbeitrag in der Krankenversicherung im Ausmaß von 0,5 vH der Beitragsgrundlage zu leisten. § 24 Abs. 3 gilt entsprechend.
-(2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
 
 ## § 24b
 <!-- {"label":"§ 24b","id":"NOR40110710","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
@@ -560,13 +553,6 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 **Zusatzbeitrag in der Kranken-, Unfall- und Pensionsversicherung im Falle einer Beitragsgrundlagenoption**
 § 24c. (1) Pflichtversicherte, deren Beitragsgrundlage auf Grund einer Beitragsgrundlagenoption nach § 23 Abs. 1a gebildet wird, haben einen Zusatzbeitrag im Ausmaß von 3% der Summe der von ihnen zu entrichtenden Beiträge zu leisten.
 (2) Alle für die Beiträge zur Pflichtversicherung geltenden Rechtsvorschriften sind auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
-
-## § 24d
-<!-- {"label":"§ 24d","id":"NOR40174420","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
-
-**Ergänzungsbeitrag zur Finanzierung unfallbedingter Leistungen der Krankenversicherung**
-§ 24d. (1) Die in der Krankenversicherung pflichtversicherten Erwerbstätigen und Pensionisten sowie die Bezieher von Übergangsgeld nach § 156 und freiwillig Versicherte haben einen Ergänzungsbeitrag im Ausmaß von 0,1% der Beitragsgrundlage zur Finanzierung unfallbedingter Leistungen der Krankenversicherung zu entrichten.
-(2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind auf den Ergänzungsbeitrag nach Abs. 1 anzuwenden.
 
 ## § 24e
 <!-- {"label":"§ 24e","id":"NOR40176672","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
@@ -590,9 +576,9 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 <!-- {"label":"§ 26","id":"NOR40174415","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Beiträge in der Krankenversicherung für Pensionisten (Übergangsgeldbezieher)**
-§ 26. (1) Von jeder an eine der im § 4 Abs. 1 genannten Personen zur Auszahlung gelangenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen wie auch von jedem Übergangsgeld, das an eine der im § 4 Z 1 genannten Personen ausgezahlt wird, ist ein Betrag von 5% einzubehalten, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält und nicht gemäß § 5 Abs. 1 oder 2 von der Pflichtversicherung ausgenommen ist. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
-(1a) Zuzüglich zu den nach Abs. 1 einzubehaltenden Beiträgen ist ein Ergänzungsbeitrag zur Finanzierung unfallbedingter Leistungen der Krankenversicherung (§ 24d) im Ausmaß von 0,1% einzubehalten.
-(2) Als Beitrag für die Pensionisten (Übergangsgeldbezieher) hat der Versicherungsträger als Träger der Pensionsversicherung nach diesem Bundesgesetz 397% der gemäß Abs. 1 einbehaltenen Beträge an die von ihm durchgeführte Krankenversicherung nach diesem Bundesgesetz zu überweisen. Ebenso sind die nach Abs. 1a einbehaltenen Beiträge zu überweisen.
+§ 26. (1) Von jeder an eine der im § 4 Abs. 1 genannten Personen zur Auszahlung gelangenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen wie auch von jedem Übergangsgeld, das an eine der im § 4 Z 1 genannten Personen ausgezahlt wird, ist ein Betrag von 5,1% einzubehalten, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält und nicht gemäß § 5 Abs. 1 oder 2 von der Pflichtversicherung ausgenommen ist. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
+(Anm.: Abs. 1a aufgehoben durch BGBl. I Nr. 118/2015)
+(2) Als Beitrag für die Pensionisten (Übergangsgeldbezieher) hat der Versicherungsträger als Träger der Pensionsversicherung nach diesem Bundesgesetz 387% der gemäß Abs. 1 einbehaltenen Beträge an die von ihm durchgeführte Krankenversicherung nach diesem Bundesgesetz zu überweisen.
 
 ## § 26a
 <!-- {"label":"§ 26a","id":"NOR40178513","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
@@ -622,7 +608,7 @@ soweit dies nach den wirtschaftlichen Verhältnissen der/des Versicherten oder i
 - 1. während des Bestandes der Ehe oder eingetragenen Partnerschaft anzunehmen, dass eine Herabsetzung in den wirtschaftlichen Verhältnissen des/der Versicherten nicht gerechtfertigt erscheint,
 - 2. nach Scheidung der Ehe oder Auflösung der eingetragenen Partnerschaft anzunehmen, dass die Höhe der monatlichen Unterhaltsverpflichtung 25 % der monatlichen Höchstbeitragsgrundlage nach § 23 Abs. 9 lit. a beträgt.
 Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung, wenn die berechnete Unterhaltsforderung der Höhe nach trotz durchgeführter Zwangsmaßnahmen einschließlich gerichtlicher Exekutionsführung uneinbringlich oder die Verfolgung eines Unterhaltsanspruches in dieser Höhe offenbar aussichtslos ist.
-(4) Die Weiterversicherten haben einen Beitrag (Zusatz- und Ergänzungsbeitrag) zu entrichten, der mit dem für Pflichtversicherte geltenden Beitragssatz (Zusatz- und Ergänzungsbeitragssatz) zu bemessen ist. Die §§ 24 und 24a sind entsprechend anzuwenden.
+(4) Die Weiterversicherten haben einen Beitrag zu entrichten, der mit dem für die Pflichtversicherten geltenden Beitragssatz zu bemessen ist.
 
 ## § 27a
 <!-- {"label":"§ 27a","id":"NOR40125263","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -5374,7 +5360,7 @@ Die Höchstgrenzen von 30 und 60 Versicherungsmonaten dürfen auch bei Vorliegen
 **Pensionsanpassung, Anpassung der Renten aus der Unfallversicherung und Vervielfachung der Ausgleichszulagen-Richtsätze für das Jahr 2009**
 § 309. (1) Es treten in Kraft:
 - 1. mit 1. Jänner 2008 die §§ 24 Abs. 1 in der Fassung der Z 1, 26 Abs. 1 in der Fassung der Z 3, 77 Abs. 1 und 2, 84 Abs. 2, 86 Abs. 6, 141 Abs. 1, 284 Abs. 5 sowie 297 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007;
-- 2. mit dem nach § 675 Abs. 3 ASVG durch Verordnung des Bundesministers für Gesundheit festgestellten Zeitpunkt die §§ 24 Abs. 1 in der Fassung der Z 2 sowie 26 Abs. 1 in der Fassung der Z 4 und Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007.
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 118/2015)
 (2) § 298 Abs. 3 tritt mit Ablauf des 31. Dezember 2007 außer Kraft.
 (3) Im Jahr 2008 kommt es abweichend von § 26 Abs. 1 in der Fassung der Z 3 nicht zur Beitragserhöhung, wenn die Versicherungspflicht im Jahr 2007 eingetreten ist und nach § 46 Abs. 1 keine Anpassung erfolgt ist.
 (4) Die Richtsätze nach § 141 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007 sind abweichend von § 141 Abs. 2 in Verbindung mit § 47 für das Kalenderjahr 2008 nicht zu vervielfachen.
