@@ -253,6 +253,12 @@ bei eingetragenen Personengesellschaften außerdem:
 (4) Das Gericht kann anstelle der Androhung einer Zwangsstrafe (Abs. 3) mit Zwangsstrafverfügung im Bereich des für den Pflichtverstoß vorgesehenen Strafrahmens vorgehen, wenn der Pflichtverstoß anhand der Umstände naheliegt; diesfalls sind die Bestimmungen des § 283 Abs. 2 und 3 UGB sinngemäß anzuwenden.
 (5) Kommen die gesetzlichen Vertreter einer mittelgroßen (§ 221 Abs. 2 UGB) Kapitalgesellschaft ihren Verpflichtungen auch nach Verhängung einer weiteren Zwangsstrafe nicht nach, so beträgt der Höchstbetrag nach Abs. 2 das Dreifache, kommen die gesetzlichen Vertreter einer großen (§ 221 Abs. 3 UGB) Kapitalgesellschaft ihren Verpflichtungen auch nach Verhängung einer weiteren Zwangsstrafe nicht nach, beträgt dieser Höchstbetrag das Sechsfache. Als Grundlage für die Größenklasse kann der zuletzt vorgelegte Jahresabschluss herangezogen werden. Eine verhängte Zwangsstrafe ist auch dann zu vollstrecken, wenn der gerichtlichen Anordnung nachgekommen wurde oder deren Erfüllung unmöglich geworden ist.
 
+## § 25
+<!-- {"label":"§ 25","id":"NOR40177119","since":"2016-01-01","amended_by":"BGBl. I Nr. 156/2015"} -->
+
+**Diakritische Zeichen**
+§ 25. Entspricht eine am 1. Jänner 2016 im Firmenbuch aktuell eingetragene Schreibweise mangels Verwendung diakritischer Zeichen nicht der tatsächlichen Schreibweise, so ist die Schreibweise auf Antrag zu berichtigen. Solche Anträge sowie Anträge auf Änderung der Firma, die ausschließlich die Aufnahme diakritischer Zeichen zur Anpassung an eine tatsächliche Schreibweise betreffen, können als vereinfachte Anmeldungen im Sinn des § 11 erfolgen und sind von Gerichtsgebühren befreit, wenn sie bis zum 31. Dezember 2018 gestellt werden, keine anderen Anträge enthalten und auf die Inanspruchnahme der Gebührenbefreiung nach dieser Bestimmung hingewiesen wird.
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12035652","since":"1991-01-01"} -->
 
@@ -316,7 +322,7 @@ bei eingetragenen Personengesellschaften außerdem:
 **Firmenbuchabfrage**
 § 34. (1) Nach Maßgabe der technischen und personellen Möglichkeiten ist jedermann zur Einzelabfrage aus dem Firmenbuch mittels automationsunterstützter Datenübermittlung befugt.
 (1a) Elektronische Auszüge aus der Datenbank des Firmenbuchs sind zu beglaubigen. Der Beglaubigungsvermerk besteht darin, dass mit der elektronischen Signatur der Justiz (§ 89c Abs. 3 GOG) bestätigt wird, dass die Urkunde mit den in der Firmenbuchdatenbank gespeicherten Daten übereinstimmt.
-(2) Firmenbuchabfragen, die sich auf sämtliche Eintragungen aller Firmenbuchgerichte oder zumindest eines Firmenbuchgerichtes beziehen (Sammelabfragen), können nach Maßgabe der technischen und personellen Möglichkeiten durch Übermittlung eines Sammelauszugs auf einem besonderen Datenträger erledigt werden. Die Sammelabfrage ist bei einem Firmenbuchgericht schriftlich einzubringen. Die Eintragungen, die der Sammelauszug enthalten soll, sind dabei durch Angabe eines Stichtages, wenn sich die Abfrage aber auf die während eines bestimmten Zeitraums (bestimmter Zeiträume) geänderten und neu hinzugekommenen Eintragungen bezieht, durch Angabe der Stichtage für Beginn und Ende des Zeitraums zu bezeichnen.
+(2) Firmenbuchabfragen, die sich auf den gesamten Datenbestand des Firmenbuchs, auf Veränderungen desselben oder auf beides beziehen, können vom Bundesminister für Justiz nach den Bestimmungen des Informationsweiterverwendungsgesetzes, BGBl. I Nr. 135/2005 in der jeweils geltenden Fassung, lizenziert werden; die Lizenz darf in Ansehung personenbezogener Daten nur eine Verwendung im Zusammenhang mit den Zwecken des Firmenbuchs erlauben.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40070266","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
