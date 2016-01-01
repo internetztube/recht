@@ -13,7 +13,7 @@ language_status: "official"
 # Umgründungssteuergesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40178736","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40178737","since":"2016-01-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **1. TEIL**
 **UMGRÜNDUNGSSTEUERGESETZ**
@@ -25,7 +25,7 @@ language_status: "official"
 § 1. (1) Verschmelzungen im Sinne dieses Bundesgesetzes sind
 - 1. Verschmelzungen auf Grund gesellschaftsrechtlicher Vorschriften,
 - 2. Verschmelzungen im Sinne gesellschaftsrechtlicher Vorschriften auf Grund anderer Gesetze,
-- 3. Vermögensübertragungen im Sinne des § 236 des Aktiengesetzes und des § 60 des Versicherungsaufsichtsgesetzes und
+- 3. Vermögensübertragungen im Sinne des § 236 des Aktiengesetzes und
 - 4. Verschmelzungen ausländischer Körperschaften im Ausland auf Grund vergleichbarer Vorschriften.
 (2) Abs. 1 Z 1 bis 4 findet nur insoweit Anwendung, als das Besteuerungsrecht der Republik Österreich hinsichtlich der stillen Reserven einschließlich eines allfälligen Firmenwertes bei der übernehmenden Körperschaft nicht eingeschränkt wird. Soweit bei der Verschmelzung auf eine übernehmende
 - – in der Anlage genannte Gesellschaft eines Mitgliedstaates der Europäischen Union oder
