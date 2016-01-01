@@ -378,12 +378,11 @@ und kein Leistungsanspruch gegenüber einer Krankenvorsorgeeinrichtung ihrer ges
 <!-- {"label":"§ 14f","id":"NOR40174386","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Beitragssatz**
-§ 14f. (1) Für die Dauer der Versicherung in der Krankenversicherung haben die Versicherten
-- 1. gemäß den §§ 14a Abs. 1 Z 1, Abs. 3 und 4 sowie 14b Abs. 1 und Abs. 3 als Beitrag 7,05%,
-- 2. gemäß den §§ 14a Abs. 1 Z 2, 14a Abs. 5 und 14b Abs. 2, sofern sie auf Grund ihrer freiberuflichen Erwerbstätigkeit auch von der Pensionsversicherung gemäß § 5 ausgenommen waren, als Beitrag 7,05%, in allen übrigen Fällen 6,4% und
-- 3. gemäß § 14a Abs 2 als Beitrag 6,4%
+§ 14f. Für die Dauer der Versicherung in der Krankenversicherung haben die Versicherten
+- 1. gemäß den §§ 14a Abs. 1 Z 1, Abs. 3 und 4 sowie 14b Abs. 1 und Abs. 3 als Beitrag 7,65%,
+- 2. gemäß den §§ 14a Abs. 1 Z 2, 14a Abs. 5 und 14b Abs. 2, sofern sie auf Grund ihrer freiberuflichen Erwerbstätigkeit auch von der Pensionsversicherung gemäß § 5 ausgenommen waren, als Beitrag 7,65%, in allen übrigen Fällen 7% und
+- 3. gemäß § 14a Abs. 2 als Beitrag 7%
 der Beitragsgrundlage zu leisten.
-(2) In den Fällen des Abs. 1 sind die §§ 27a und 27d anzuwenden.
 
 ## § 14g
 <!-- {"label":"§ 14g","id":"NOR12117776","since":"1999-07-01","amended_by":"BGBl. I Nr. 175/1999"} -->
@@ -569,7 +568,7 @@ gemäß BGBl. II Nr. 391/2016 für2017: 1 776,70 €)
 
 **Beiträge zur Pflichtversicherung**
 § 27. (1) Die Pflichtversicherten nach § 2 Abs. 1 haben für die Dauer der Pflichtversicherung
-- 1. als Beitrag zur Krankenversicherung 7,05%,
+- 1. als Beitrag zur Krankenversicherung 7,65%,
 - 2. als Beitrag zur Pensionsversicherung 22,8%
 der Beitragsgrundlage zu leisten. Zahlungen, die von einer Einrichtung zur wirtschaftlichen Selbsthilfe auf Grund einer Vereinbarung mit dem Versicherungsträger oder aus Mitteln des Künstler-Sozialversicherungsfonds geleistet werden, sind auf den Beitrag anzurechnen.
 (2) Der Beitrag zur Pensionsversicherung nach Abs. 1 Z 2 wird aufgebracht
@@ -580,13 +579,6 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 (4) Beginnt in den Fällen der Fortführung des Betriebes durch die Witwe (den Witwer) die Berechtigung zur Fortführung der Erwerbstätigkeit des verstorbenen Ehegatten (der verstorbenen Ehegattin) oder das Gesellschaftsverhältnis der Witwe (des Witwers) bereits im Monat des Ablebens des Ehegatten (der Ehegattin), so beginnt die Beitragspflicht in der Pensionsversicherung mit dem auf das Ableben des versicherten Ehegatten (der versicherten Ehegattin) folgenden Monatsersten, sofern für den verstorbenen Ehegatten (die verstorbene Ehegattin) im Monat des Ablebens Beitragspflicht bestanden hat. Dies gilt entsprechend für die Fälle des § 115 Abs. 4. Die Beitragspflicht in der Kranken- und Pensionsversicherung endet mit dem Ende der Pflichtversicherung gemäß § 7.
 (4a) Abs. 4 ist sinngemäß auch auf eingetragene PartnerInnen nach dem EPG anzuwenden.
 (5) Kommt der Pflichtversicherte seiner Auskunftspflicht gemäß § 22 nicht rechtzeitig nach, so hat er, solange er dieser Pflicht nicht nachkommt, einen von der Höchstbeitragsgrundlage (§ 25 Abs. 5) bemessenen Beitrag zu leisten. Bei nachträglicher Erfüllung der Auskunftspflicht ändert sich der Beitrag auf jenen Betrag, der bei ihrer rechtzeitigen Erfüllung anzuwenden gewesen wäre.
-
-## § 27a
-<!-- {"label":"§ 27a","id":"NOR12098497","since":"1992-01-01"} -->
-
-**Zusatzbeitrag in der Krankenversicherung**
-§ 27a. (1) Die in der Krankenversicherung Pflichtversicherten haben für die Dauer der Pflichtversicherung einen Zusatzbeitrag in der Krankenversicherung im Ausmaß von 0,5 vH der Beitragsgrundlage (§ 25) zu leisten.
-(2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
 
 ## § 27c
 <!-- {"label":"§ 27c","id":"NOR40110434","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
@@ -600,13 +592,6 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 - 3. wenn und solange der (die) Angehörige Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze hat.
 (Anm.: Z 4 aufgehoben durch BGBl. I Nr. 84/2009)
 (4) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 16a ASVG) von der Einhebung des Zusatzbeitrages nach Abs. 1 abzusehen oder diesen herabzusetzen. Eine besondere soziale Schutzbedürftigkeit liegt jedenfalls dann vor, wenn das Nettoeinkommen im Sinne des § 149 des (der) Versicherten den Richtsatz nach § 150 Abs. 1 lit. a sublit. aa nicht übersteigt.
-
-## § 27d
-<!-- {"label":"§ 27d","id":"NOR40043292","since":"2004-01-01"} -->
-
-**Ergänzungsbeitrag zur Finanzierung unfallbedingter Leistungen der Krankenversicherung**
-§ 27d. (1) Die in der Krankenversicherung pflichtversicherten Erwerbstätigen und Pensionisten sowie die Bezieher von Übergangsgeld nach § 164 und die freiwillig Versicherten haben einen Ergänzungsbeitrag im Ausmaß von 0,1% der Beitragsgrundlage zur Finanzierung unfallbedingter Leistungen der Krankenversicherung zu entrichten.
-(2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind auf den Ergänzungsbeitrag nach Abs. 1 anzuwenden.
 
 ## § 27e
 <!-- {"label":"§ 27e","id":"NOR40151027","since":"2013-07-01","amended_by":"BGBl. I Nr. 86/2013"} -->
@@ -629,9 +614,9 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 <!-- {"label":"§ 29","id":"NOR40174390","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Beiträge in der Krankenversicherung für Pensionisten (Übergangsgeldbezieher)**
-§ 29. (1) Von jeder an eine der im § 3 Abs. 1 Z 1 genannten Personen zur Auszahlung gelangenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen wie auch von jedem Übergangsgeld, das an eine der im § 3 Abs. 1 Z 1 genannten Personen ausgezahlt wird, ist ein Betrag von 5% einzubehalten, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält und nicht gemäß § 4 Abs. 1 oder 2 von der Pflichtversicherung ausgenommen ist. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
-(1a) Zuzüglich zu den nach Abs. 1 einzubehaltenden Beiträgen ist ein Ergänzungsbeitrag zur Finanzierung unfallbedingter Leistungen der Krankenversicherung (§ 27d) im Ausmaß von 0,1 % einzubehalten.
-(2) Als Beitrag für die Pensionisten (Übergangsgeldbezieher) hat der Versicherungsträger als Träger der Pensionsversicherung nach diesem Bundesgesetz 201% der gemäß Abs. 1 einbehaltenen Beträge, soweit diese Beträge nicht von gemäß § 8 Abs. 1 Z 1 lit. d des Allgemeinen Sozialversicherungsgesetzes pflichtversicherten Pensionisten (Übergangsgeldbezieher) einbehalten werden, an die von ihm durchgeführte Krankenversicherung nach diesem Bundesgesetz zu überweisen. Ebenso sind die nach Abs. 1a einbehaltenen Beiträge zu überweisen.
+§ 29. (1) Von jeder an eine der im § 3 Abs. 1 Z 1 genannten Personen zur Auszahlung gelangenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen wie auch von jedem Übergangsgeld, das an eine der im § 3 Abs. 1 Z 1 genannten Personen ausgezahlt wird, ist ein Betrag von 5,1% einzubehalten, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält und nicht gemäß § 4 Abs. 1 oder 2 von der Pflichtversicherung ausgenommen ist. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
+(Anm.: Abs. 1a aufgehoben durch BGBl. I Nr. 118/2015)
+(2) Als Beitrag für die Pensionisten (Übergangsgeldbezieher) hat der Versicherungsträger als Träger der Pensionsversicherung nach diesem Bundesgesetz 196% der gemäß Abs. 1 einbehaltenen Beträge, soweit diese Beträge nicht von gemäß § 8 Abs. 1 Z 1 lit. d des Allgemeinen Sozialversicherungsgesetzes pflichtversicherten Pensionisten (Übergangsgeldbezieher) einbehalten werden, an die von ihm durchgeführte Krankenversicherung nach diesem Bundesgesetz zu überweisen.
 
 ## § 29a
 <!-- {"label":"§ 29a","id":"NOR40178452","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
@@ -661,7 +646,7 @@ soweit dies nach den wirtschaftlichen Verhältnissen des/der Versicherten oder i
 - a) während des Bestandes der Ehe anzunehmen, daß eine Herabsetzung in den wirtschaftlichen Verhältnissen des Versicherten nicht gerechtfertigt erscheint,
 - b) nach Scheidung der Ehe anzunehmen, daß die Höhe der monatlichen Unterhaltsverpflichtung 25 vH der monatlichen Höchstbeitragsgrundlage gemäß § 25 Abs. 5 beträgt.
 Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung, wenn die berechnete Unterhaltsforderung der Höhe nach trotz durchgeführter Zwangsmaßnahmen einschließlich gerichtlicher Exekutionsführung uneinbringlich oder die Verfolgung eines Unterhaltsanspruches in dieser Höhe offenbar aussichtslos ist.
-(4) Die Weiterversicherten haben für die Dauer der Versicherung einen Beitrag (Zusatz- und Ergänzungsbeitrag) zu entrichten, der mit dem für Pflichtversicherte geltenden Beitragssatz (Zusatz- und Ergänzungsbeitragssatz) zu bemessen ist.
+(4) Die Weiterversicherten haben für die Dauer der Versicherung einen Beitrag zu entrichten, der mit dem für die Pflichtversicherten geltenden Beitragssatz zu bemessen ist.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40146858","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
@@ -683,7 +668,7 @@ gemäß BGBl. II Nr. 417/2015 für 2016: 1 202,10 €)
 (2) Der Beitrag gemäß Abs. 1 beträgt für Familienangehörige im Sinne des § 10 Abs. 1 und für eingetragene Partner/eingetragene Partnerinnen im Sinne des § 11a
 - a) vor Vollendung des 18. Lebensjahres 25 vH,
 - b) nach Vollendung des 18. Lebensjahres 100 vH,
-des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind für pflichtversicherte Pensionisten (§ 3 Abs. 1) die für Pflichtversicherte nach den §§ 27 Abs. 1 Z 1, 27a und 27d geltenden Beitragshundertsätze auf die Pension einschließlich der Zuschüsse und Ausgleichszulagen anzuwenden.
+des jeweiligen Beitrages des Pflichtversicherten. Hierbei sind für pflichtversicherte Pensionisten/Pensionistinnen (§ 3 Abs. 1) die für Pflichtversicherte nach § 27 Abs. 1 Z 1 geltenden Beitragshundertsätze auf die Pension einschließlich der Zuschüsse und Ausgleichszulagen anzuwenden.
 
 ## § 32a
 <!-- {"label":"§ 32a","id":"NOR40125174","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -4972,7 +4957,7 @@ Die Höchstgrenzen von 30 und 60 Versicherungsmonaten dürfen auch bei Vorliegen
 **Schlussbestimmungen zu Art. 5 des Bundesgesetzes BGBl. I Nr. 101/2007 (33. Novelle)**
 § 319. (1) Es treten in Kraft:
 - 1. mit 1. Jänner 2008 die §§ 14f Abs. 1 Z 1 und 2 in der Fassung der Z 1 und 3, 27 Abs. 1 Z 1 in der Fassung der Z 5, 29 Abs. 1 in der Fassung der Z 7, 82 Abs. 4 und 6, 92 Abs. 6, 150 Abs. 1 sowie 308 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007;
-- 2. mit dem nach § 675 Abs. 3 ASVG durch Verordnung des Bundesministers für Gesundheit festgestellten Zeitpunkt die §§ 14f Abs. 1 Z 1 und 2 in der Fassung der Z 2 und 4, 27 Abs. 1 Z 1 in der Fassung der Z 6 sowie 29 Abs. 1 in der Fassung der Z 8 und Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007.
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 118/2015)
 (2) § 309 Abs. 3 tritt mit Ablauf des 31. Dezember 2007 außer Kraft.
 (3) Im Jahr 2008 kommt es abweichend von § 29 Abs. 1 in der Fassung der Z 7 nicht zur Beitragserhöhung, wenn die Versicherungspflicht im Jahr 2007 eingetreten ist und nach § 50 Abs. 1 keine Anpassung erfolgt ist.
 (4) Die Richtsätze nach § 150 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007 sind abweichend von § 150 Abs. 2 in Verbindung mit § 51 für das Kalenderjahr 2008 nicht zu vervielfachen.
@@ -5157,13 +5142,13 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 - 1. mit Ablauf des 31. Dezember 2010 § 157 Abs. 2;
 (Anm.: Z 2 aufgehoben durch BGBl. I Nr. 35/2012)
 (3) § 27e Z 2 ist für die Kalenderjahre 2011 bis 2015 so anzuwenden, dass an die Stelle des Prozentsatzes von 75 der Prozentsatz von 72 tritt.
-(4) § 29 Abs. 2 ist für die Kalenderjahre 2011 bis 2016 so anzuwenden, dass an die Stelle des Prozentsatzes von 201 (203) folgende Prozentsätze treten:
+(4) § 29 Abs. 2 ist für die Kalenderjahre 2011 bis 2015 so anzuwenden, dass an die Stelle des Prozentsatzes von 201 (203) folgende Prozentsätze treten:
 - 1. im Jahr 2011 der Prozentsatz von 185,
 - 2. im Jahr 2012 der Prozentsatz von 176,
 - 3. im Jahr 2013 der Prozentsatz von 175,
 - 4. im Jahr 2014 der Prozentsatz von 175,
-- 5. im Jahr 2015 der Prozentsatz von 197 und
-- 6. im Jahr 2016 der Prozentsatz von 197.
+- 5. im Jahr 2015 der Prozentsatz von 197.
+(Anm.: Z 6 aufgehoben durch BGBl. I Nr. 118/2015)
 (5) Die §§ 32a Abs. 1 und 116 Abs. 9 in der am 31. Dezember 2010 geltenden Fassung sind weiterhin anzuwenden, wenn der Antrag auf Beitragsentrichtung vor Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 111/2010 gestellt wird.
 (6) Abweichend von § 50 Abs. 1 erster Satz sind im Kalenderjahr 2011 nur jene Pensionen, die den Betrag von 2 310 € monatlich nicht übersteigen, zu erhöhen. Beträgt die Pension monatlich
 - 1. nicht mehr als 2 000 €, so ist sie mit dem Anpassungsfaktor zu vervielfachen;
