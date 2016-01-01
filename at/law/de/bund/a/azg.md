@@ -219,13 +219,17 @@ im Durchschnitt 40 Stunden bzw. die durch Kollektivvertrag festgelegte Normalarb
 (Anm.: Abs. 8 bis 10 aufgehoben durch BGBl. I Nr. 94/2014)
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12113701","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+<!-- {"label":"§ 12","id":"NOR40177198","since":"2016-01-01","amended_by":"BGBl. I Nr. 152/2015"} -->
 
 **Ruhezeiten**
 § 12. (1) Nach Beendigung der Tagesarbeitszeit ist den Arbeitnehmern eine ununterbrochene Ruhezeit von mindestens elf Stunden zu gewähren.
 (2) Der Kollektivvertrag kann die ununterbrochene Ruhezeit auf mindestens acht Stunden verkürzen. Solche Verkürzungen der Ruhezeit sind innerhalb der nächsten zehn Kalendertage durch entsprechende Verlängerung einer anderen täglichen oder wöchentlichen Ruhezeit auszugleichen. Eine Verkürzung auf weniger als zehn Stunden ist nur zulässig, wenn der Kollektivvertrag weitere Maßnahmen zur Sicherstellung der Erholung der Arbeitnehmer vorsieht.
-(2a) Bei Arbeiten, die werktags und sonntags einen ununterbrochenen Fortgang mit Schichtwechsel erfordern, kann die tägliche Ruhezeit einmal im Schichtturnus bei Schichtwechsel auf eine Schichtlänge, jedoch auf nicht weniger als acht Stunden verkürzt werden. Innerhalb des Schichtturnusses ist eine andere tägliche Ruhezeit entsprechend zu verlängern.
-(2b) Beträgt die tägliche Normalarbeitszeit gemäß § 5a mehr als zwölf Stunden, ist abweichend von Abs. 1 eine ununterbrochene Ruhezeit von mindestens 23 Stunden zu gewähren.
+(2a) Im Gast-, Schank- und Beherbergungsgewerbe kann der Kollektivvertrag abweichend von Abs. 2 für vollzeitbeschäftigte Arbeitnehmerinnen und Arbeitnehmer in Küche und Service von Saisonbetrieben eine Verkürzung der täglichen Ruhezeit während der Saison auf mindestens acht Stunden unter der Voraussetzung zulassen, dass die Verkürzungen nach Möglichkeit während der Saison, jedenfalls aber im Anschluss an die Saison auszugleichen sind. Der Kollektivvertrag hat vorzusehen, dass die Ruhezeitverkürzungen in einem eigenen Ruhezeitkonto zu erfassen sind, und die nähere Form des Ausgleichs im Sinne einer Sicherstellung der Erholung der Arbeitnehmerinnen und Arbeitnehmer zu regeln.
+(2b) Saisonbetriebe im Sinne des Abs. 2a sind Betriebe, die aufgrund des Jahreszeitenwechsels
+- 1. nur zu bestimmten Zeiten im Jahr offen haben und die übrigen Zeiten geschlossen halten, oder
+- 2. höchstens ein- oder zweimal im Jahr eine gegenüber den übrigen Zeiten deutlich verstärkte Geschäftstätigkeit entfalten, wodurch eine zusätzliche Personalaufnahme notwendig ist.
+(2c) Bei Arbeiten, die werktags und sonntags einen ununterbrochenen Fortgang mit Schichtwechsel erfordern, kann die tägliche Ruhezeit einmal im Schichtturnus bei Schichtwechsel auf eine Schichtlänge, jedoch auf nicht weniger als acht Stunden verkürzt werden. Innerhalb des Schichtturnusses ist eine andere tägliche Ruhezeit entsprechend zu verlängern.
+(2d) Beträgt die tägliche Normalarbeitszeit gemäß § 5a mehr als zwölf Stunden, ist abweichend von Abs. 1 eine ununterbrochene Ruhezeit von mindestens 23 Stunden zu gewähren.
 (3) Den Arbeitnehmern gebührt wöchentlich eine ununterbrochene Wochenruhe von mindestens sechsunddreißig Stunden. Hievon kann in den Fällen der Schichtarbeit gemäß § 11 Abs. 3 nur insoweit abgewichen werden, als dies zur Ermöglichung des Schichtwechsels erforderlich ist.
 (4) Wenn es aus betrieblichen Gründen notwendig ist, können durch Verordnung für bestimmte Arten oder Gruppen von Betrieben oder im Einzelfall durch Bewilligung des Arbeitsinspektorates Ausnahmen von der Bestimmung des Abs. 3 zugelassen werden.
 
@@ -347,10 +351,11 @@ zu unterbrechen. Die Ruhepause ist spätestens nach sechs Stunden einzuhalten.
 (3) Bei Unterbrechung der täglichen Ruhezeit bei kombinierter Beförderung beginnt eine neue tägliche Lenkzeit nach Ablauf der gesamten Ruhezeit.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40080996","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
+<!-- {"label":"§ 15","id":"NOR40177199","since":"2016-01-01","amended_by":"BGBl. I Nr. 152/2015"} -->
 
 **Lenkpausen**
 § 15. (1) Nach einer Lenkzeit von höchstens vier Stunden ist eine Lenkpause von mindestens 30 Minuten einzulegen.
+(1a) Der Kollektivvertrag kann zulassen, dass anstelle der Lenkpause nach Abs. 1 eine Lenkpause nach Art. 7 der Verordnung (EG) Nr. 561/2006 einzulegen ist.
 (2) Zeiten, die der Lenker im fahrenden Fahrzeug verbringt, ohne es zu lenken, können auf Lenkpausen angerechnet werden. Andere Arbeiten dürfen nicht ausgeübt werden.
 (3) Lenkpausen dürfen nicht auf die tägliche Ruhezeit angerechnet werden.
 
@@ -387,14 +392,15 @@ zu unterbrechen. Die Ruhepause ist spätestens nach sechs Stunden einzuhalten.
 § 15c. Lenker dürfen nicht nach Maßgabe der zurückgelegten Strecke oder der Menge der beförderten Güter entlohnt werden, auch nicht in Form von Prämien oder Zuschlägen für diese Fahrtstrecken oder Gütermengen, es sei denn, dass diese Entgelte nicht geeignet sind, die Sicherheit im Straßenverkehr zu beeinträchtigen oder Verstöße gegen dieses Bundesgesetz zu begünstigen.
 
 ## § 15d
-<!-- {"label":"§ 15d","id":"NOR40081000","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
+<!-- {"label":"§ 15d","id":"NOR40177200","since":"2016-01-01","amended_by":"BGBl. I Nr. 152/2015"} -->
 
 **Abweichungen**
-§ 15d. Wenn es mit der Sicherheit im Straßenverkehr vereinbar ist, kann der Lenker, um einen geeigneten Halteplatz zu erreichen, von den §§ 14a, 15, 15a und 15b sowie einer Verordnung gemäß § 15e abweichen, soweit dies erforderlich ist, um die Sicherheit der Fahrgäste, des Fahrzeugs oder seiner Ladung zu gewährleisten. Art und Grund der Abweichung sind zu vermerken
+§ 15d. (1) Wenn es mit der Sicherheit im Straßenverkehr vereinbar ist, kann der Lenker, um einen geeigneten Halteplatz zu erreichen, von den §§ 14a, 15, 15a und 15b sowie einer Verordnung gemäß § 15e abweichen, soweit dies erforderlich ist, um die Sicherheit der Fahrgäste, des Fahrzeugs oder seiner Ladung zu gewährleisten. Art und Grund der Abweichung sind zu vermerken
 - 1. auf dem Schaublatt, wenn das Fahrzeug mit einem analogen Kontrollgerät ausgerüstet ist,
 - 2. auf dem Ausdruck des Kontrollgeräts, wenn das Fahrzeug mit einem digitalen Kontrollgerät ausgerüstet ist,
 - 3. im Arbeitszeitplan in den Fällen des Art. 16 Abs. 1 der Verordnung (EG) Nr. 561/2006,
 - 4. in den Arbeitszeitaufzeichnungen in den übrigen Fällen.
+(2) Für Lenkerinnen und Lenker, die als gemäß § 97 Abs. 2 der Straßenverkehrsordnung 1960, BGBl. Nr. 159/1960, beeidete Straßenaufsichtsorgane mit der Begleitung von Sondertransporten beauftragt werden, sind Abweichungen nach Abs. 1 auch zulässig, wenn dies für die Sicherheit der Ladung des Sondertransportes erforderlich ist.
 
 ## § 15e
 <!-- {"label":"§ 15e","id":"NOR40114804","since":"2010-01-01","amended_by":"BGBl. I Nr. 149/2009"} -->
@@ -679,11 +685,12 @@ zu unterbrechen.
 (3) Von Abs. 2 Z 2 kann abgewichen werden, wenn dies in unvorhersehbaren Fällen zur Verhinderung eines unverhältnismäßigen wirtschaftlichen Nachteils erforderlich ist und andere Maßnahmen nicht zumutbar sind. Durch Normen der kollektiven Rechtsgestaltung können wegen tätigkeitsspezifischer Erfordernisse von Abs. 2 Z 2 abweichende Regelungen getroffen werden.
 
 ## § 19d
-<!-- {"label":"§ 19d","id":"NOR40090341","since":"2008-01-01","amended_by":"BGBl. I Nr. 61/2007"} -->
+<!-- {"label":"§ 19d","id":"NOR40177202","since":"2016-01-01","amended_by":"BGBl. I Nr. 152/2015"} -->
 
 **Teilzeitarbeit**
 § 19d. (1) Teilzeitarbeit liegt vor, wenn die vereinbarte Wochenarbeitszeit die gesetzliche Normalarbeitszeit oder eine durch Normen der kollektiven Rechtsgestaltung festgelegte kürzere Normalarbeitszeit im Durchschnitt unterschreitet. Einer Norm der kollektiven Rechtsgestaltung ist gleichzuhalten, wenn eine durch Betriebsvereinbarung festgesetzte kürzere Normalarbeitszeit mit anderen Arbeitnehmern, für die kein Betriebsrat errichtet ist, einzelvertraglich vereinbart wird.
 (2) Ausmaß und Lage der Arbeitszeit und ihre Änderung sind zu vereinbaren, sofern sie nicht durch Normen der kollektiven Rechtsgestaltung festgesetzt werden. Die Änderung des Ausmaßes der regelmäßigen Arbeitszeit bedarf der Schriftform. § 19c Abs. 2 und 3 sind anzuwenden. Eine ungleichmäßige Verteilung der Arbeitszeit auf einzelne Tage und Wochen kann im Vorhinein vereinbart werden.
+(2a) Die Arbeitgeberin/der Arbeitgeber hat teilzeitbeschäftigte Arbeitnehmerinnen/Arbeitnehmer bei Ausschreibung von im Betrieb frei werdenden Arbeitsplätzen, die zu einem höheren Arbeitszeitausmaß führen können, zu informieren. Die Information kann auch durch allgemeine Bekanntgabe an einer geeigneten, für die Teilzeitbeschäftigten leicht zugänglichen Stelle im Betrieb, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel erfolgen.
 (3) Teilzeitbeschäftigte Arbeitnehmer sind zur Arbeitsleistung über das vereinbarte Arbeitszeitausmaß (Mehrarbeit) nur insoweit verpflichtet, als
 - 1. gesetzliche Bestimmungen, Normen der kollektiven Rechtsgestaltung oder der Arbeitsvertrag dies vorsehen,
 - 2. ein erhöhter Arbeitsbedarf vorliegt oder die Mehrarbeit zur Vornahme von Vor- und Abschlußarbeiten (§ 8) erforderlich ist, und
@@ -730,12 +737,12 @@ Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 § 19g. Die dem Arbeitnehmer auf Grund dieses Abschnittes zustehenden Rechte können durch Arbeitsvertrag weder aufgehoben noch beschränkt werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40101169","since":"2008-07-16","amended_by":"BGBl. I Nr. 124/2008"} -->
+<!-- {"label":"§ 20","id":"NOR40177203","since":"2016-01-01","amended_by":"BGBl. I Nr. 152/2015"} -->
 
-**Abschnitt 7**
+**ABSCHNITT 7**
 **Ausnahmen**
 **Außergewöhnliche Fälle**
-§ 20. (1) In außergewöhnlichen Fällen finden die Bestimmungen der §§ 3 bis 5a, 7 bis 9, 11, 12, 12a Abs. 4 bis 6, 13b bis 15b, 15e, 16, 18, 18a, 18b Abs. 1, 18c Abs. 1, 18d, 18e, 18g bis 18i, 19d Abs. 3 Z 1 und 2, 20a und 20b Abs. 3 bis 5 keine Anwendung auf vorübergehende und unaufschiebbare Arbeiten, die
+§ 20. (1) In außergewöhnlichen Fällen finden die Bestimmungen der §§ 3 bis 5a, 7 bis 9, 11, 12, 12a Abs. 4 bis 6, 13b bis 15b, 15e, 16, 18, 18a, 18b Abs. 1, 18c Abs. 1, 18d, 18e, 18g bis 18i, 19d Abs. 3 Z 1 und 2, 20a und 20b Abs. 3 bis 6 keine Anwendung auf vorübergehende und unaufschiebbare Arbeiten, die
 - a) zur Abwendung einer unmittelbaren Gefahr für die Sicherheit des Lebens oder für die Gesundheit von Menschen oder bei Notstand sofort vorgenommen werden müssen, oder
 - b) zur Behebung einer Betriebsstörung oder zur Verhütung des Verderbens von Gütern oder eines sonstigen unverhältnismäßigen wirtschaftlichen Sachschadens erforderlich sind, wenn unvorhergesehene und nicht zu verhindernde Gründe vorliegen und andere zumutbare Maßnahmen zur Erreichung dieses Zweckes nicht getroffen werden können.
 (2) Der Arbeitgeber hat die Vornahme von Arbeiten auf Grund des Abs. 1 ehestens, längstens jedoch binnen vier Tagen nach Beginn der Arbeiten dem Arbeitsinspektorat schriftlich anzuzeigen. Die Anzeige hat die Gründe der Arbeitszeitverlängerung sowie die Anzahl der zur Mehrarbeit herangezogenen Arbeitnehmer zu enthalten. Die Aufgabe der Mitteilung bei der Post gilt als Erstattung der Anzeige.
@@ -750,14 +757,15 @@ Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 - 2. die tägliche Ruhezeit unterbrochen werden, wenn innerhalb von zwei Wochen eine andere tägliche Ruhezeit um vier Stunden verlängert wird. Ein Teil der Ruhezeit muß mindestens acht Stunden betragen.
 
 ## § 20b
-<!-- {"label":"§ 20b","id":"NOR12113716","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+<!-- {"label":"§ 20b","id":"NOR40177204","since":"2016-01-01","amended_by":"BGBl. I Nr. 152/2015"} -->
 
 **Reisezeit**
-§ 20b. (1) Reisezeit liegt vor, wenn der Arbeitnehmer über Auftrag des Arbeitgebers vorübergehend seinen Dienstort (Arbeitsstätte) verläßt, um an anderen Orten seine Arbeitsleistung zu erbringen, sofern der Arbeitnehmer während der Reisebewegung keine Arbeitsleistung zu erbringen hat.
+§ 20b. (1) Reisezeit im Sinne der Abs. 2 bis 5 liegt vor, wenn der Arbeitnehmer über Auftrag des Arbeitgebers vorübergehend seinen Dienstort (Arbeitsstätte) verläßt, um an anderen Orten seine Arbeitsleistung zu erbringen, sofern der Arbeitnehmer während der Reisebewegung keine Arbeitsleistung zu erbringen hat.
 (2) Durch Reisezeiten können die Höchstgrenzen der Arbeitszeit überschritten werden.
 (3) Bestehen während der Reisezeit ausreichende Erholungsmöglichkeiten, kann die tägliche Ruhezeit verkürzt werden. Durch Kollektivvertrag kann festgelegt werden, in welchen Fällen ausreichende Erholungsmöglichkeiten bestehen.
 (4) Bestehen während der Reisezeit keine ausreichenden Erholungsmöglichkeiten, kann die tägliche Ruhezeit durch Kollektivvertrag höchstens auf acht Stunden verkürzt werden. Ergibt sich dabei am nächsten Arbeitstag ein späterer Arbeitsbeginn als in der Vereinbarung gemäß § 19c Abs. 1 vorgesehen, ist die Zeit zwischen dem vorgesehenen und dem tatsächlichen Beginn auf die Arbeitszeit anzurechnen.
 (5) Verkürzungen der täglichen Ruhezeit nach Abs. 3 und 4 sind nur zweimal pro Kalenderwoche zulässig.
+(6) Verlässt die Arbeitnehmerin/der Arbeitnehmer über Auftrag der Arbeitgeberin/des Arbeitgebers ihren/seinen Arbeitsort, um an anderen Orten ihre/seine Arbeitsleistung zu erbringen, wird aber während der Reisebewegung durch das angeordnete Lenken eines Fahrzeugs eine Arbeitsleistung erbracht, die nicht eine Haupttätigkeit der Arbeitnehmerin/des Arbeitnehmers darstellt, darf die tägliche Arbeitszeit durch die Reisebewegung auf bis zu zwölf Stunden ausgedehnt werden.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12095940","since":"1970-01-05"} -->
@@ -805,11 +813,14 @@ aufzulegen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Abl
 (3) Ist die Lage der Ruhepausen generell festgesetzt, ist diese in den Aushang aufzunehmen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40166349","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
+<!-- {"label":"§ 26","id":"NOR40177206","since":"2016-01-01","amended_by":"BGBl. I Nr. 152/2015"} -->
 
 **Aufzeichnungs- und Auskunftspflicht**
 § 26. (1) Der Arbeitgeber hat zur Überwachung der Einhaltung der in diesem Bundesgesetz geregelten Angelegenheiten in der Betriebsstätte Aufzeichnungen über die geleisteten Arbeitsstunden zu führen. Der Beginn und die Dauer eines Durchrechnungszeitraumes sind festzuhalten.
 (2) Ist insbesondere bei gleitender Arbeitszeit vereinbart, daß die Arbeitszeitaufzeichnungen vom Arbeitnehmer zu führen sind, so hat der Arbeitgeber den Arbeitnehmer zur ordnungsgemäßen Führung dieser Aufzeichnungen anzuleiten. Nach Ende der Gleitzeitperiode hat der Arbeitgeber sich diese Aufzeichnungen aushändigen zu lassen und zu kontrollieren. Werden die Aufzeichnungen vom Arbeitgeber durch Zeiterfassungssystem geführt, so ist dem Arbeitnehmer nach Ende der Gleitzeitperiode auf Verlangen eine Abschrift der Arbeitszeitaufzeichnungen zu übermitteln, andernfalls ist ihm Einsicht zu gewähren.
+(2a) Wird eine Verkürzung der Ruhezeit im Sinne des § 12 Abs. 2a in Anspruch genommen, ist die Führung der Arbeitszeitaufzeichnungen durch die Arbeitnehmerin/den Arbeitnehmer nach Abs. 2 nicht zulässig. Die Arbeitgeberin/der Arbeitgeber hat
+- 1. in den Arbeitszeitaufzeichnungen die Inanspruchnahme des § 12 Abs. 2a sowie den Beginn und das Ende der Saison zu vermerken und
+- 2. ein eigenes Konto über die Ruhezeitverkürzungen und deren Ausgleich zu führen.
 (3) Für Arbeitnehmerinnen/Arbeitnehmer, die die Lage ihrer Arbeitszeit und ihren Arbeitsort weitgehend selbst bestimmen können oder ihre Tätigkeit überwiegend in ihrer Wohnung ausüben, sind ausschließlich Aufzeichnungen über die Dauer der Tagesarbeitszeit zu führen.
 (4) Durch Betriebsvereinbarungen kann festgesetzt werden, daß Arbeitnehmer gemäß Abs. 3 die Aufzeichnungen selbst zu führen haben. In diesem Fall hat der Arbeitgeber den Arbeitnehmer zur ordnungsgemäßen Führung der Aufzeichnungen anzuleiten, sich die Aufzeichnungen regelmäßig aushändigen zu lassen und zu kontrollieren.
 (5) Die Verpflichtung zur Führung von Aufzeichnungen über die Ruhepausen gemäß § 11 entfällt, wenn
@@ -826,28 +837,29 @@ aufzulegen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Abl
 - 2. wenn wegen des Fehlens von Aufzeichnungen über die geleisteten Arbeitsstunden die Feststellung der tatsächlich geleisteten Arbeitszeit unzumutbar ist.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40149440","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
+<!-- {"label":"§ 27","id":"NOR40177207","since":"2016-01-01","amended_by":"BGBl. I Nr. 152/2015"} -->
 
 **Behördenzuständigkeit und Verfahrensvorschriften**
 § 27. (1) Die nach den Bestimmungen dieses Bundesgesetzes den Arbeitsinspektoraten zustehenden Aufgaben und Befugnisse sind in den vom Wirkungsbereich der Arbeitsinspektion ausgenommenen Betrieben von den zur Wahrung des Arbeitnehmerschutzes sonst berufenen Behörden wahrzunehmen.
 (2) Bescheide nach den Bestimmungen dieses Bundesgesetzes sind zu widerrufen, wenn die entsprechenden Voraussetzungen weggefallen sind.
-(3) Meldungen nach §§ 7 Abs. 4, 11 Abs. 8, 17 Abs. 4 und § 20 Abs. 2 sind von Stempel- und Rechtsgebühren des Bundes befreit.
+(3) Meldungen nach § 7 Abs. 4 und § 20 Abs. 2 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40166351","since":"2014-12-17","amended_by":"BGBl. I Nr. 94/2014"} -->
+<!-- {"label":"§ 28","id":"NOR40180125","since":"2016-01-01","amended_by":"BGBl. I Nr. 152/2015"} -->
 
 **Strafbestimmungen**
 § 28. (1) Arbeitgeber, die
 - 1. zusätzliche Ruhezeiten nach § 12a Abs. 4 bis 6 nicht gewähren;
 - 2. Arbeitnehmer entgegen § 19a Abs. 7 zur Ruferreichbarkeit oder § 20a Abs. 1 zur Rufbereitschaft heranziehen oder entgegen § 19a Abs. 9 beschäftigen;
-- 3. die Meldepflichten an das Arbeitsinspektorat gemäß § 7 Abs. 4, § 11 Abs. 8 oder 10 oder § 20 Abs. 2, die Auskunfts- und Einsichtspflichten gemäß § 26 Abs. 6, die Aufbewahrungspflichten gemäß § 18k verletzen, oder die Aufzeichnungen gemäß § 18b Abs. 2, § 18c Abs. 2 sowie § 26 Abs. 1 bis 5 mangelhaft führen;
-- 4. die Verpflichtungen betreffend besondere Untersuchungen gemäß § 12b Abs. 1 verletzen, oder
-- 5. Bescheide gemäß § 4 Abs. 2, § 5 Abs. 3 oder § 12 Abs. 4 nicht einhalten,
+- 3. die Meldepflichten an das Arbeitsinspektorat gemäß § 7 Abs. 4 oder § 20 Abs. 2, die Auskunfts- und Einsichtspflichten gemäß § 26 Abs. 6, die Aufbewahrungspflichten gemäß § 18k verletzen, oder die Aufzeichnungen gemäß § 18b Abs. 2, § 18c Abs. 2 sowie § 26 Abs. 1 bis 5 mangelhaft führen;
+- 4. die Verpflichtungen betreffend besondere Untersuchungen gemäß § 12b Abs. 1 verletzen;
+- 5. Bescheide gemäß § 4 Abs. 2, § 5 Abs. 3 oder § 12 Abs. 4 nicht einhalten;
+- 6. die Informationspflicht gemäß § 19d Abs. 2a nicht einhalten,
 sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 20 Euro bis 436 Euro zu bestrafen.
 (2) Arbeitgeber, die
-- 1. Arbeitnehmer über die Höchstgrenzen der täglichen oder wöchentlichen Arbeitszeit gemäß § 2 Abs. 2, § 7, § 8 Abs. 1, 2 oder 4, § 9, § 12a Abs. 5, § 18 Abs. 2 oder 3, § 19a Abs. 2 oder 6 oder § 20a Abs. 2 Z 1 hinaus einsetzen;
+- 1. Arbeitnehmer über die Höchstgrenzen der täglichen oder wöchentlichen Arbeitszeit gemäß § 2 Abs. 2, § 7, § 8 Abs. 1, 2 oder 4, § 9, § 12a Abs. 5, § 18 Abs. 2 oder 3, § 19a Abs. 2 oder 6, § 20a Abs. 2 Z 1 oder § 20b Abs. 6 hinaus einsetzen;
 - 2. Ruhepausen oder Kurzpausen gemäß § 11 Abs. 1, 3, 4 oder 5, § 18 Abs. 4, § 18d, § 18h oder § 19a Abs. 4 nicht gewähren;
-- 3. die tägliche Ruhezeit gemäß § 12 Abs. 1 bis 2b, § 18a, § 18b Abs. 1, § 18c Abs. 1, § 18d, § 18g, § 19a Abs. 8, § 20a Abs. 2 Z 2 oder § 20b Abs. 4 oder Ruhezeitverlängerungen gemäß § 19a Abs. 4, 5 oder 8 oder § 20a Abs. 2 Z 1 nicht gewähren;
+- 3. die tägliche Ruhezeit, den Ausgleich für Ruhezeitverkürzungen sowie sonstige vorgeschriebene Ausgleichsmaßnahmen gemäß § 12 Abs. 1 bis 2d, § 18a, § 18b Abs. 1, § 18c Abs. 1, § 18d, § 18g, § 19a Abs. 8, § 20a Abs. 2 Z 2 oder § 20b Abs. 4 oder Ruhezeitverlängerungen gemäß § 19a Abs. 4, 5 oder 8 oder § 20a Abs. 2 Z 2 nicht gewähren;
 - 4. Arbeitnehmer über die Höchstgrenzen der Fahrzeit gemäß § 18i hinaus einsetzen;
 - 5. Verordnungen gemäß § 12 Abs. 4, § 21 oder § 23 übertreten;
 - 6. Bescheide gemäß § 11 Abs. 1, 5 und 6 nicht einhalten, oder
