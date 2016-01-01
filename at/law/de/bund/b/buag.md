@@ -221,7 +221,7 @@ tätig sind, gebührt für je acht Wochen Schichtarbeit innerhalb der Anwartscha
 (2) Die in Abs. 1 genannten Urlaubsentgelte bilden im Insolvenzverfahren eine Sondermasse. Aus dieser Sondermasse ist der Rückzahlungsanspruch der Urlaubs- und Abfertigungskasse auf diese Urlaubsentgelte zu berichtigen.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40163623","since":"2014-07-01","amended_by":"BGBl. I Nr. 68/2014"} -->
+<!-- {"label":"§ 13a","id":"NOR40177174","since":"2016-01-01","amended_by":"BGBl. I Nr. 152/2015"} -->
 
 **ABSCHNITT III**
 **ABFERTIGUNGSBESTIMMUNGEN**
@@ -265,7 +265,7 @@ ihren vorzeitigen Austritt aus dem Arbeitsverhältnis erklären. Bei Inanspruchn
 (9) Beschäftigungszeiten nach diesem Bundesgesetz, die nicht gemäß § 23 Abs. 1 Angestelltengesetz für eine Abfertigung berücksichtigt werden, sind einem Anspruch auf Abfertigung nach diesem Bundesgesetz zugrunde zu legen. Die Übernahme in ein dem Angestelltengesetz unterliegendes Beschäftigungsverhältnis gilt als Beendigung im Sinne des § 13a Abs. 1 Z 6.
 
 ## § 13c
-<!-- {"label":"§ 13c","id":"NOR40163624","since":"2014-07-01","amended_by":"BGBl. I Nr. 68/2014"} -->
+<!-- {"label":"§ 13c","id":"NOR40177175","since":"2016-01-01","amended_by":"BGBl. I Nr. 152/2015"} -->
 
 § 13c. (1) Erfüllt ein Arbeitnehmer die Voraussetzungen des § 13b, so sind für den Erwerb eines Abfertigungsanspruches anzurechnen
 - 1. die Beschäftigungszeiten nach § 13b,
@@ -536,7 +536,7 @@ erhöhte kollektivvertragliche Stundenlohn zu Grunde zu legen, der sich für den
 § 21b. Der gesamte Verwaltungsaufwand der Urlaubs- und Abfertigungskasse mit Ausnahme des Sachbereichs Schlechtwetter, ist, soweit er nicht auf Grund von vertraglichen Verpflichtungen von dritter Seite erstattet wird, im Verhältnis des jeweiligen Leistungsvolumens auf die Sachbereiche gemäß den §§ 13k, 13p und 21 aufzuteilen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40153945","since":"2014-01-01","amended_by":"BGBl. I Nr. 137/2013"} -->
+<!-- {"label":"§ 22","id":"NOR40173985","since":"2016-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
 
 **ABSCHNITT V**
 **VERFAHRENSVORSCHRIFTEN**
@@ -547,7 +547,7 @@ erhöhte kollektivvertragliche Stundenlohn zu Grunde zu legen, der sich für den
 (2a) Der Arbeitgeber hat der Urlaubs- und Abfertigungskasse jede Beendigung des Arbeitsverhältnisses unverzüglich zu melden.
 (3) Beschäftigt der Arbeitgeber keine Arbeitnehmer im Sinne des § 1 Abs. 1 mehr, so hat er diesen Umstand der Urlaubs- und Abfertigungskasse bekanntzugeben. Werden nur saisonbedingt vorübergehend keine Arbeitnehmer mehr beschäftigt, so besteht die Verpflichtung zur Meldung gemäß Abs. 2 in Form einer Leermeldung bis zur Dauer von vier Zuschlagszeiträumen weiter.
 (4) Der Zuschlagszeitraum umfasst jeweils einen Kalendermonat.
-(5) Die Urlaubs- und Abfertigungskasse hat für den Zuschlagszeitraum die Zuschlagsleistungen auf Grund der Meldung des Arbeitgebers zu errechnen. Bei Nichteinhaltung der Meldepflicht kann die Urlaubs- und Abfertigungskasse die Zuschlagsleistungen des Arbeitgebers unter Zugrundelegung der letzten erstatteten Meldung oder auf Grund eigener Ermittlungen errechnen.
+(5) Die Urlaubs- und Abfertigungskasse hat für den Zuschlagszeitraum die Zuschlagsleistungen auf Grund der Meldung des Arbeitgebers oder, wenn sich auf Grund eigener Erhebungen (§ 23d) anderes ergibt, auf Grund dieser Erhebungen zu errechnen zu errechnen. Bei Nichteinhaltung der Meldepflicht kann die Urlaubs- und Abfertigungskasse die Zuschlagsleistungen des Arbeitgebers unter Zugrundelegung der letzten erstatteten Meldung oder auf Grund eigener Ermittlungen errechnen.
 (6) Der Arbeitgeber hat sich der automationsunterstützten Webanwendungen der Urlaubs- und Abfertigungskasse zu bedienen.
 
 ## § 23
@@ -566,12 +566,23 @@ erhöhte kollektivvertragliche Stundenlohn zu Grunde zu legen, der sich für den
 (3) Die Bediensteten der Urlaubs- und Abfertigungskasse sind berechtigt, von allen auf der Baustelle anwesenden Personen, die mit Arbeiten an der Baustellen beschäftigt sind, die zur Durchführung ihrer Aufgaben erforderlichen Auskünfte einzuholen. Die Arbeitnehmer sind verpflichtet, auf Verlangen der Bediensten der Urlaubs- und Abfertigungskasse ihre Ausweise oder sonstige Unterlagen zur Feststellung ihrer Identität vorzuzeigen. Der Arbeitgeber oder sein Bevollmächtigter ist verpflichtet, den Bediensteten der Urlaubs- und Abfertigungskasse die zur Durchführung ihrer Aufgaben erforderlichen Auskünfte zu erteilen und Einsicht in die erforderlichen Unterlagen zu gewähren. Erforderliche Auskünfte und Unterlagen sind Informationen über die dem BUAG unterliegenden Arbeitnehmer, deren Arbeitsverhältnisse, die Art der Beschäftigung und alle sonstigen Angaben, die die Anwendung des BUAG auf das Arbeitsverhältnis feststellen lassen. Zu diesen Unterlagen zählen auch die Lohnunterlagen nach § 7d AVRAG. Der Arbeitgeber hat dafür zu sorgen, dass bei seiner Abwesenheit von der Baustelle eine dort anwesende Person den Bediensteten der Urlaubs- und Abfertigungskasse die erforderlichen Auskünfte erteilt und Einsicht in die dafür erforderlichen Unterlagen gewährt.
 
 ## § 23b
-<!-- {"label":"§ 23b","id":"NOR40130020","since":"2011-08-01","amended_by":"BGBl. I Nr. 51/2011"} -->
+<!-- {"label":"§ 23b","id":"NOR40173986","since":"2016-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
 
 **Auskunftspflicht**
 § 23b. (1) Arbeitgeber im Sinne § 8 Abs. 8 erster Satz haben der Urlaubs- und Abfertigungskasse auf deren Verlangen bekannt zu geben, auf welchen Baustellen welche Arbeitnehmer für welche Dauer beschäftigt sind.
 (2) Bei gänzlicher oder teilweiser Weitergabe von Bauleistungen im Sinne des § 19 des Umsatzsteuergesetzes 1994 (UStG 1994), BGBl. Nr. 663/1994, durch ein Unternehmen an ein anderes Unternehmen hat der Auftraggeber der Urlaubs- und Abfertigungskasse auf Verlangen Auskünfte darüber zu erteilen, an welches Unternehmen welche Bauleistungen weitergegeben wurden. Die erteilten Auskünfte haben jedenfalls die vollständige Angabe zumindest der Unternehmensbezeichnung (Firma) und der Geschäftsanschrift des Auftragnehmers, gegebenenfalls auch die Angabe seiner Firmenbuchnummer und seines Sitzes sowie eine genaue Beschreibung der Art der weitergegebenen Arbeiten zu umfassen. Auf Verlangen der Urlaubs- und Abfertigungskasse sind die erteilten Auskünfte durch Unterlagen, wie beispielsweise Auftragsschreiben und (Teil)Rechnungen zu belegen.
 (3) Bei der Überlassung von Arbeitskräften im Sinne des § 3 AÜG zur Verrichtung von Bauleistungen im Sinne des § 19 UStG 1994 hat der Beschäftiger der Urlaubs- und Abfertigungskasse auf Verlangen Auskünfte über die Identität der überlassenen Arbeitnehmer, der von diesen im Rahmen der Überlassung ausgeübten Tätigkeit und über den Überlasserbetrieb zu erteilen. Die erteilten Auskünfte haben jedenfalls die vollständige Angabe von Vor- und Zunamen, der Sozialversicherungsnummer und des Sozialversicherungsträgers des überlassenen Arbeitnehmers zu umfassen und die im Beschäftigerbetrieb ausgeübte Tätigkeit zu beschreiben. Auf Verlangen der Urlaubs- und Abfertigungskasse sind die erteilten Auskünfte durch Unterlagen, wie beispielsweise Überlassungsverträge und (Teil)Rechnungen zu belegen.
+(4) Arbeitgeber, gegen die ein rechtskräftiger Bescheid über das Vorliegen eines Scheinunternehmens nach § 8 Sozialbetrugsbekämpfungsgesetz – SBBG, BGBl. 113/2015, erlassen wurde, haben der Urlaubs- und Abfertigungskasse auf deren Verlangen Auskünfte über Name und Anschrift ihres Auftraggebers zu erteilen und die im Rahmen des Auftrags beschäftigten Arbeitnehmer durch Angabe des Namens, der Sozialversicherungsnummer und des Beschäftigungsausmaßes bekanntzugeben. Diese Angaben sind auf Verlangen durch Unterlagen, wie die schriftliche Auftragserteilung, zu belegen.
+
+## § 23c
+<!-- {"label":"§ 23c","id":"NOR40173990","since":"2016-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
+
+§ 23c. Arbeitnehmer haben auf Verlangen der Urlaubs- und Abfertigungskasse Auskünfte über das Vorliegen eines Arbeitsverhältnisses und über die für die Berechnung der Zuschläge maßgebenden Angaben zu erteilen sowie diese durch Unterlagen zu belegen.
+
+## § 23d
+<!-- {"label":"§ 23d","id":"NOR40173991","since":"2016-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
+
+§ 23d. Zur Erfüllung ihrer Aufgaben ist die Urlaubs- und Abfertigungskasse ermächtigt, die Angaben nach den §§ 22 Abs. 1 bis 3, 23b, 23c sowie Angaben über zu korrigierende Beschäftigungszeiten zu überprüfen und durch eigene Erhebungen abzuändern oder zu ergänzen.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40166371","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
@@ -669,10 +680,16 @@ erhöhte kollektivvertragliche Stundenlohn zu Grunde zu legen, der sich für den
 (4) Die Finanzstraf- und Abgabenbehörden sind für Zwecke der Erhebungen nach Artikel III des Sozialbetrugsgesetzes sowie nach § 7b AVRAG berechtigt, in die Arbeitnehmer- und Betriebsauskunft der Bauarbeiter-Urlaubs- und Abfertigungskasse Einsicht zu nehmen und dabei folgende Daten abzufragen: Betriebsdaten (Firmenname und –adresse, Firmenbuchnummer) sowie die Daten der bei einem Betrieb beschäftigten Arbeitnehmer über Beschäftigungsverhältnisse (Name, Geburtsdatum, Sozialversicherungsnummer, ausgeübte Tätigkeit, Entgelthöhe, Beschäftigungsdauer, Beschäftigungsort), Entrichtung der Zuschläge nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz. Diese Einsichts- und Abfrageberechtigung kommt auch der IEF-Service GmbH zum Zwecke der Beurteilung des Vorliegens eines gesicherten Anspruchs im Sinne des Insolvenz-Entgeltsicherungsgesetzes (IESG), BGBl. Nr. 324/1977 zu. Diese Einsichts- und Abfrageberechtigung kommt auch den zuständigen Krankenversicherungsträgern zum Zwecke der Beitragsprüfung sowie dem Arbeitsmarktservice zum Zwecke der Beurteilung des Vorliegens von Ansprüchen nach dem Arbeitslosenversicherungsgesetz 1977 – AlVG, BGBl Nr. 609/1977 zu.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR40144379","since":"2013-01-01","amended_by":"BGBl. I Nr. 117/2012"} -->
+<!-- {"label":"§ 31a","id":"NOR40173987","since":"2016-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
 
 **Baustellendatenbank**
 § 31a. (1) Die Urlaubs- und Abfertigungskasse hat zum Zweck des Erfassens und der erleichterten Kontrolle von Baustellen eine Baustellendatenbank zu errichten. Zu diesem Zweck ist sie berechtigt, die in den Meldungen nach § 6 des Bauarbeitenkoordinationsgesetzes (BauKG), BGBl. I Nr. 37/1999, und des § 97 Abs. 1 ArbeitnehmerInnenschutzgesetzes, BGBl. Nr. 450/1994 in Verbindung mit § 3 Abs. 1 bis 4 und 6 der Bauarbeiterschutzverordnung (BauV), BGBl. Nr. 340/1995, in der Fassung der Verordnung BGBl. II Nr. 33/2012, enthaltenen Daten sowie die bei Baustellenkontrollen erhobenen Daten zu verarbeiten. Die Urlaubs- und Abfertigungskasse hat zur Erstattung der Meldung eine Webanwendung zur Verfügung zu stellen. Hinsichtlich der Baustellendatenbank sind die Urlaubs- und Abfertigungskasse und die Arbeitsinspektion gemeinsamer Auftraggeber gemäß § 4 Z 4 des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999.
+(1a) Die Urlaubs- und Abfertigungskasse ist ermächtigt, alle nach dem Bundesvergabegesetz 2006, BGBl. I Nr. 17/2006, in der Baustellendatenbank zu erfassenden Daten zu verarbeiten. Diese Ermächtigung umfasst
+- 1. Name, Anschrift, Befugnis(se) oder Unternehmensgegenstand des Auftragnehmers;
+- 2. Auftragssumme, Kurzbeschreibung des Auftragsgegenstandes, Ausführungsort und voraussichtlichen Ausführungsbeginn sowie voraussichtliche Ausführungsdauer des Bauauftrages;
+- 3. Name, Anschrift, Befugnis(se) oder Unternehmensgegenstand der bei der Ausführung des Auftrages (tatsächlich) eingesetzten Subunternehmer, Auftragssumme, Kurzbeschreibung des Auftragsgegenstandes, Ausführungsort, voraussichtlichen Ausführungsbeginn sowie voraussichtliche Ausführungsdauer des jeweiligen Auftragsteiles;
+- 4. Kennzahl des Auftrages.
+Die Urlaubs- und Abfertigungskasse gilt für die in Z 1 bis 4 genannten Daten als Auftraggeber gemäß § 4 Z 4 DSG 2000.
 (2) Zum Zweck der Kontrolle von Baustellen sind die Abgabenbehörden des Bundes und die Krankenversicherungsträger berechtigt, in die Baustellendatenbank auf automationsunterstütztem Weg Einsicht zu nehmen. Diese Einsichtsberechtigung kommt auch der Allgemeinen Unfallversicherungsanstalt zum Zwecke der Prävention von Arbeitsunfällen zu.
 
 ## § 32
@@ -786,10 +803,10 @@ zu übermitteln.
 (5) Der Arbeitgeber hat sich der automationsunterstützten Webanwendungen der Urlaubs- und Abfertigungskasse zu bedienen.
 
 ## § 33h
-<!-- {"label":"§ 33h","id":"NOR40144381","since":"2013-01-01","amended_by":"BGBl. I Nr. 117/2012"} -->
+<!-- {"label":"§ 33h","id":"NOR40173988","since":"2016-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
 
 **Entrichtung der Zuschläge**
-§ 33h. (1) Für die Entrichtung der Zuschläge gelten die §§ 21a, 22 Abs. 4 bis 5, 23, 23a, 23b Abs. 2 und 3, 25 Abs. 1 und 2 mit der Maßgabe, dass als gesetzliche Normalarbeitszeit oder durch Normen der kollektiven Rechtsgestaltung festgelegte kürzere Normalarbeitszeit im Sinne des § 21a Abs. 4 die nach dem Arbeitsvertragsstatut auf das jeweilige Arbeitsverhältnis anzuwendende Normalarbeitszeit gilt.
+§ 33h. (1) Für die Entrichtung der Zuschläge gelten die §§ 21a, 22 Abs. 4 bis 5, 23, 23a, § 23b Abs. 2 bis 4, 25 Abs. 1 und 2 mit der Maßgabe, dass als gesetzliche Normalarbeitszeit oder durch Normen der kollektiven Rechtsgestaltung festgelegte kürzere Normalarbeitszeit im Sinne des § 21a Abs. 4 die nach dem Arbeitsvertragsstatut auf das jeweilige Arbeitsverhältnis anzuwendende Normalarbeitszeit gilt. Des Weiteren gelten die §§ 23c und 23d.
 (1a) Hat der Arbeitgeber dem Arbeitnehmer nachweislich bereits vor dem Beginn der Beschäftigung in Österreich für das laufende Kalenderjahr Urlaub gewährt und wurden damit auch Urlaubstage, die während der Zeit der Beschäftigung in Österreich entstanden wären, abgegolten, so ist das dem Arbeitnehmer für diese Urlaubstage nachweislich tatsächlich geleistete Urlaubsentgelt auf die während der Beschäftigung in Österreich bis zum jeweiligen Zeitpunkt der Anrechnung zu entrichtenden Zuschläge anzurechnen. Auf den Anspruch des Arbeitnehmers auf bezahlten Urlaub, der gemäß § 33e und § 33f während der Zeit der Beschäftigung in Österreich entsteht, sind die nach dem ersten Satz abgegoltenen Urlaubstage anzurechnen.
 (2) Kommt der Arbeitgeber der Verpflichtung zur Zuschlagsentrichtung nicht nach, so hat die Urlaubs- und Abfertigungskasse die offenen Zuschläge im Gerichtsweg einzuklagen. Die Urlaubs- und Abfertigungskasse ist berufen, alle zur Einbringung der Zuschlagsleistungen erforderlichen und zweckmäßigen Maßnahmen zu treffen.
 (2a) Hat die Urlaubs- und Abfertigungskasse die Zuschlagsleistung wegen der Nichteinhaltung der Meldepflicht auf Grund eigener Ermittlungen nach § 22 Abs. 5 zweiter Satz errechnet, so schuldet der Arbeitgeber die so errechneten Zuschläge.
