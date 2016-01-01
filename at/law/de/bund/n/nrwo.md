@@ -407,12 +407,12 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (3) Fallen bei einem Wahlberechtigten nachträglich die Voraussetzungen für die Inanspruchnahme einer Wahlkarte aus Gründen des Abs. 2 weg, so hat er die Gemeinde, in deren Bereich er sich aufgehalten hat, rechtzeitig vor dem Wahltag zu verständigen, daß er auf einen Besuch durch eine gemäß § 73 eingerichtete besondere Wahlbehörde verzichtet.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40152574","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"§ 39","id":"NOR40177074","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
 
 **Ausstellung der Wahlkarte**
-§ 39. (1) Die Ausstellung der Wahlkarte ist bei der Gemeinde, von der der Wahlberechtigte in das Wählerverzeichnis eingetragen wurde, beginnend mit dem Tag der Wahlausschreibung schriftlich oder mündlich unter Angabe des Grundes gemäß § 38 Abs. 1 zu beantragen. Eine telefonische Beantragung ist nicht zulässig. Der Antrag kann schriftlich bis spätestens am vierten Tag vor dem Wahltag gestellt werden. Mündlich kann der Antrag bis spätestens am zweiten Tag vor dem Wahltag, 12.00 Uhr, gestellt werden. Ebenfalls bis zum letztgenannten Zeitpunkt kann ein Antrag schriftlich gestellt werden, wenn eine persönliche Übergabe der Wahlkarte an eine vom Antragsteller bevollmächtigte Person möglich ist. Im Ausland kann die Ausstellung und Ausfolgung der Wahlkarte auch im Weg einer österreichischen Vertretungsbehörde beantragt werden. Beim mündlich gestellten Antrag ist die Identität durch ein Dokument glaubhaft zu machen. Beim schriftlich gestellten Antrag kann die Identität, sofern der Antragsteller nicht amtsbekannt ist oder der Antrag im Fall einer elektronischen Einbringung nicht mit einer qualifizierten elektronischen Signatur versehen ist, auch auf andere Weise, insbesondere durch Angabe der Passnummer, durch Vorlage der Ablichtung eines amtlichen Lichtbildausweises oder einer anderen Urkunde glaubhaft gemacht werden. Die Gemeinde ist ermächtigt, die Passnummer im Weg einer Passbehörde und Lichtbildausweise oder andere Urkunden im Weg der für die Ausstellung dieser Dokumente zuständigen Behörde zu überprüfen. Im Fall des § 38 Abs. 2 hat der Antrag das ausdrückliche Ersuchen um den Besuch durch eine besondere Wahlbehörde gemäß § 73 Abs. 1 und die genaue Angabe der Räumlichkeiten, wo der Antragsteller den Besuch durch eine besondere Wahlbehörde erwartet, zu enthalten. Bei Personen, die sich in öffentlichem Gewahrsam befinden, hat der Antrag eine behördliche Bestätigung über die Unterbringung aufzuweisen.
+§ 39. (1) Die Ausstellung der Wahlkarte ist bei der Gemeinde, von der der Wahlberechtigte in das Wählerverzeichnis eingetragen wurde, beginnend mit dem Tag der Wahlausschreibung schriftlich oder mündlich unter Angabe des Grundes gemäß § 38 Abs. 1 zu beantragen. Eine telefonische Beantragung ist nicht zulässig. Der Antrag muss spätestens am vierten Tag vor dem Wahltag bei der zuständigen Behörde einlangen. Mündlich kann der Antrag bis spätestens am zweiten Tag vor dem Wahltag, 12.00 Uhr, gestellt werden. Ebenfalls bis zum letztgenannten Zeitpunkt kann ein Antrag schriftlich gestellt werden, wenn eine persönliche Übergabe der Wahlkarte an eine vom Antragsteller bevollmächtigte Person möglich ist. Im Ausland kann die Ausstellung und Ausfolgung der Wahlkarte auch im Weg einer österreichischen Vertretungsbehörde beantragt werden. Beim mündlich gestellten Antrag ist die Identität, sofern der Antragsteller nicht amtsbekannt ist, durch ein Dokument glaubhaft zu machen. Beim schriftlich gestellten Antrag kann die Identität, sofern der Antragsteller nicht amtsbekannt ist oder der Antrag im Fall einer elektronischen Einbringung nicht mit einer qualifizierten elektronischen Signatur versehen ist, auch auf andere Weise, insbesondere durch Angabe der Passnummer, durch Vorlage der Ablichtung eines amtlichen Lichtbildausweises oder einer anderen Urkunde glaubhaft gemacht werden. Die Gemeinde ist ermächtigt, die Passnummer im Weg einer Passbehörde und Lichtbildausweise oder andere Urkunden im Weg der für die Ausstellung dieser Dokumente zuständigen Behörde zu überprüfen. Sofern die technischen Voraussetzungen gegeben sind, ist die Gemeinde auch ermächtigt, die Passnummer selbstständig anhand der zentralen Evidenz gemäß § 22b des Passgesetzes 1992, BGBl. Nr. 839/1992, zu überprüfen. Im Fall des § 38 Abs. 2 hat der Antrag das ausdrückliche Ersuchen um den Besuch durch eine besondere Wahlbehörde gemäß § 73 Abs. 1 und die genaue Angabe der Räumlichkeiten, wo der Antragsteller den Besuch durch eine besondere Wahlbehörde erwartet, zu enthalten. Bei Personen, die sich in öffentlichem Gewahrsam befinden, hat der Antrag eine behördliche Bestätigung über die Unterbringung aufzuweisen.
 (2) Ein Wahlberechtigter mit Hauptwohnsitz im Ausland, der in die Wählerevidenz (§ 2a des Wählerevidenzgesetzes 1973) eingetragen ist, ist, sofern seine Wohnadresse in der Wählerevidenz erfasst ist, von der Gemeinde, von der er in die Wählerevidenz eingetragen wurde, umgehend nach Ausschreibung der Wahl des Nationalrats im Postweg über die Möglichkeit der Ausübung des Wahlrechts im Weg der Briefwahl zu verständigen. Hierbei ist er über die Möglichkeiten zur Antragstellung, gegebenenfalls auch über eine Antragstellung per Internet, in Kenntnis zu setzen. Die Verständigung kann per E-Mail erfolgen, wenn der Gemeinde eine E-Mail-Adresse bekannt ist. An Personen, die eine amtswegige Ausstellung der Wahlkarte gemäß § 2a Abs. 6 oder § 9 Abs. 4 des Wählerevidenzgesetzes 1973 beantragt haben, sind Wahlkarten zu übermitteln, sobald der Gemeinde die entsprechenden Vordrucke sowie die amtlichen Stimmzettel zur Verfügung stehen.
-(3) Die Wahlkarte ist als verschließbarer Briefumschlag herzustellen und hat die in der Anlage 3 ersichtlichen Aufdrucke zu tragen. Durch entsprechende technische Vorkehrungen ist sicherzustellen, dass die den Wahlberechtigten betreffenden persönlichen Daten, insbesondere dessen Unterschrift, vor Weiterleitung an die Bezirkswahlbehörde, durch eine verschließbare Lasche abgedeckt sind und dass es nach Verschließen der Wahlkarte durch entsprechende Perforation möglich ist, die persönlichen Daten des Wählers sowie dessen eidesstattliche Erklärung bei der Bezirkswahlbehörde sichtbar zu machen, ohne dass dadurch die Wahlkarte bereits geöffnet wird. Die Lasche hat entsprechend der technischen Beschaffenheit der Wahlkarte Aufdrucke mit Hinweisen zu ihrer Handhabung im Fall der Stimmabgabe mittels Briefwahl sowie zur Weiterleitung der Wahlkarte zu tragen. Das Anbringen eines Barcodes durch die Gemeinde ist zulässig. Wahlkarten für Wahlberechtigte mit Hauptwohnsitz im Ausland sind in der entsprechenden Rubrik zu kennzeichnen. Bei Wahlkarten, die mittels automationsunterstützter Datenverarbeitung ausgestellt werden, genügt anstelle der Unterschrift des Bürgermeisters die Beisetzung seines Namens; eine Beglaubigung durch die Kanzlei ist nicht erforderlich. Die Wahlkarten-Formulare sind den für die Ausstellung der Wahlkarten zuständigen Behörden aufgrund einer regelmäßig durchzuführenden Bedarfserhebung in ausreichendem Maß zur Verfügung zu stellen.
+(3) Die Wahlkarte ist als verschließbarer Briefumschlag herzustellen und hat die in der Anlage 3 ersichtlichen Aufdrucke zu tragen. Durch entsprechende technische Vorkehrungen ist sicherzustellen, dass die den Wahlberechtigten betreffenden persönlichen Daten, insbesondere dessen Unterschrift, vor Weiterleitung an die Bezirkswahlbehörde, durch eine verschließbare Lasche abgedeckt sind und dass es nach Verschließen der Wahlkarte durch entsprechende Perforation möglich ist, die persönlichen Daten des Wählers sowie dessen eidesstattliche Erklärung bei der Bezirkswahlbehörde sichtbar zu machen, ohne dass dadurch die Wahlkarte bereits geöffnet wird. Die Lasche hat entsprechend der technischen Beschaffenheit der Wahlkarte Aufdrucke mit Hinweisen zu ihrer Handhabung im Fall der Stimmabgabe mittels Briefwahl sowie zur Weiterleitung der Wahlkarte zu tragen. Das Anbringen eines Barcodes oder QR-Codes durch die Gemeinde ist zulässig. Wahlkarten für Wahlberechtigte mit Hauptwohnsitz im Ausland sind in der entsprechenden Rubrik zu kennzeichnen. Wahlkarten, die mittels automationsunterstützter Datenverarbeitung ausgestellt werden, können anstelle der Unterschrift des Bürgermeisters mit einer Amtssignatur gemäß §§ 19 und 20 des Bundesgesetzes über Regelungen zur Erleichterung des elektronischen Verkehrs mit öffentlichen Stellen (E-Government-Gesetz – E-GovG), BGBl. I Nr. 10/2004, versehen werden, wobei § 19 Abs. 3 zweiter Satz E-GovG nicht anzuwenden ist. Die Wahlkarten-Formulare sind den für die Ausstellung der Wahlkarten zuständigen Behörden aufgrund einer regelmäßig durchzuführenden Bedarfserhebung in ausreichendem Maß zur Verfügung zu stellen.
 (4) Wird dem Antrag auf Ausstellung einer Wahlkarte stattgegeben, so sind neben der Wahlkarte auch ein amtlicher Stimmzettel und ein verschließbares Wahlkuvert, auf dem die Nummer des Landeswahlkreises aufgedruckt ist, auszufolgen. Letztere sind in den im Abs. 3 genannten Briefumschlag zu legen. Der Briefumschlag ist dem Antragsteller auszufolgen. Der Antragsteller hat den Briefumschlag bis zur Stimmabgabe sorgfältig zu verwahren. Mit dem Briefumschlag sind auch eine Aufstellung gemäß § 49 Abs. 8 sowie eine Aufstellung gemäß § 106 Abs. 7 auszufolgen. Im Fall einer postalischen Versendung ist das Kuvert, in dem sich die Wahlkarte befindet, mit dem Vermerk „Wahlkarte für die Nationalratswahl XXXX“ zu kennzeichnen.
 (5) Für die Ausfolgung oder die Übermittlung beantragter Wahlkarten gilt:
 - 1. Im Fall der persönlichen Ausfolgung einer Wahlkarte hat der Antragsteller eine Übernahmebestätigung zu unterschreiben. Ist der Antragsteller hierzu nicht in der Lage, so ist hierüber ein Aktenvermerk aufzunehmen.
@@ -601,11 +601,11 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 § 59. Der Beginn und die Dauer der Stimmabgabe (Wahlzeit) ist unter Beachtung des § 52 Abs. 2 so festzusetzen, daß die Ausübung des Wahlrechts für alle Wähler gesichert wird.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40129357","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 60","id":"NOR40177075","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
 
 **Vorgang bei der Briefwahl**
-§ 60. (1) Das Wahlrecht kann von denjenigen Wählern, denen entsprechend den §§ 38 und 39 Wahlkarten ausgestellt wurden, auch im Weg der Übersendung der verschlossenen Wahlkarte an die zuständige Bezirkswahlbehörde ausgeübt werden (Briefwahl). Die Stimmabgabe mittels Briefwahl kann unmittelbar nach Erhalt der Wahlkarte erfolgen.
-(2) Hierzu hat der Wähler den von ihm ausgefüllten amtlichen Stimmzettel in das beige-farbene Wahlkuvert zu legen, dieses zu verschließen und in die Wahlkarte zu legen. Sodann hat er auf der Wahlkarte durch eigenhändige Unterschrift eidesstattlich zu erklären, dass er den amtlichen Stimmzettel persönlich, unbeobachtet und unbeeinflusst ausgefüllt hat. Anschließend hat er die Wahlkarte zu verschließen. Die Wahlkarte ist entweder so rechtzeitig an die Bezirkswahlbehörde zu übermitteln, dass die Wahlkarte dort spätestens am Wahltag, 17.00 Uhr, einlangt, oder am Wahltag in einem Wahllokal des Stimmbezirks der Bezirkswahlbehörde während der Öffnungszeiten des Wahllokals abzugeben. Wahlkarten, die bei einer Stimmabgabe im Ausland bei einer österreichischen Vertretungsbehörde oder einer österreichischen Einheit bis zum sechsten Tag vor dem Wahltag, bei einer Vertretungsbehörde außerhalb des Europäischen Wirtschaftsraums oder außerhalb der Schweiz bis zum neunten Tag vor dem Wahltag, einlangen, sind von der Vertretungsbehörde oder der österreichischen Einheit an die zuständige Bezirkswahlbehörde weiterzuleiten. Die Weiterleitung einer nach dem sechsten Tag vor dem Wahltag, in Vertretungsbehörden außerhalb des Europäischen Wirtschaftsraums oder außerhalb der Schweiz nach dem neunten Tag vor dem Wahltag, einlangenden Wahlkarte durch eine österreichische Vertretungsbehörde oder eine österreichische Einheit an die zuständige Bezirkswahlbehörde ist zulässig, wenn gewährleistet erscheint, dass die Wahlkarte dennoch rechtzeitig bei der zuständigen Bezirkswahlbehörde einlangen kann, oder der Wahlberechtigte in Kenntnis gesetzt wird, dass ein Einlangen möglicherweise nicht mehr rechtzeitig gewährleistet ist. Die Kosten für eine Übermittlung der Wahlkarte an die Bezirkswahlbehörde im Postweg hat der Bund zu tragen.
+§ 60. (1) Das Wahlrecht kann von denjenigen Wählern, denen entsprechend den §§ 38 und 39 Wahlkarten ausgestellt wurden, auch im Weg der Übermittlung der verschlossenen Wahlkarte an eine zur Entgegennahme berechtigte Wahlbehörde ausgeübt werden (Briefwahl). Die Stimmabgabe mittels Briefwahl kann unmittelbar nach Erhalt der Wahlkarte erfolgen.
+(2) Hierzu hat der Wähler den von ihm ausgefüllten amtlichen Stimmzettel in das beige-farbene Wahlkuvert zu legen, dieses zu verschließen und in die Wahlkarte zu legen. Sodann hat er auf der Wahlkarte durch eigenhändige Unterschrift eidesstattlich zu erklären, dass er den amtlichen Stimmzettel persönlich, unbeobachtet und unbeeinflusst ausgefüllt hat. Anschließend hat er die Wahlkarte zu verschließen. Die Wahlkarte ist entweder so rechtzeitig an die zuständige Bezirkswahlbehörde zu übermitteln, dass die Wahlkarte dort spätestens am Wahltag, 17.00 Uhr, einlangt, oder am Wahltag in einem Wahllokal während der Öffnungszeiten oder bei einer Bezirkswahlbehörde bis 17.00 Uhr abzugeben. Eine Abgabe durch einen Überbringer ist zulässig. Wahlkarten, die bei einer Stimmabgabe im Ausland bei einer österreichischen Vertretungsbehörde oder einer österreichischen Einheit bis zum sechsten Tag vor dem Wahltag, bei einer Vertretungsbehörde außerhalb des Europäischen Wirtschaftsraums oder außerhalb der Schweiz bis zum neunten Tag vor dem Wahltag, einlangen, sind von der Vertretungsbehörde oder der österreichischen Einheit an die zuständige Bezirkswahlbehörde weiterzuleiten. Die Weiterleitung einer nach dem sechsten Tag vor dem Wahltag, in Vertretungsbehörden außerhalb des Europäischen Wirtschaftsraums oder außerhalb der Schweiz nach dem neunten Tag vor dem Wahltag, einlangenden Wahlkarte durch eine österreichische Vertretungsbehörde oder eine österreichische Einheit an die zuständige Bezirkswahlbehörde ist zulässig, wenn gewährleistet erscheint, dass die Wahlkarte dennoch rechtzeitig bei der zuständigen Bezirkswahlbehörde einlangen kann, oder der Wahlberechtigte in Kenntnis gesetzt wird, dass ein Einlangen möglicherweise nicht mehr rechtzeitig gewährleistet ist. Die Kosten für eine Übermittlung der Wahlkarte an die Bezirkswahlbehörde im Postweg hat der Bund zu tragen.
 (3) Die Stimmabgabe im Weg der Briefwahl ist nichtig, wenn
 - 1. die eidesstattliche Erklärung auf der Wahlkarte nicht oder nachweislich nicht durch den Wahlberechtigten abgegeben wurde,
 - 2. die Wahlkarte kein Wahlkuvert enthält,
@@ -614,9 +614,9 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 - 5. das Wahlkuvert, abgesehen vom Aufdruck der Nummer des Landeswahlkreises, beschriftet ist,
 - 6. die Prüfung auf Unversehrtheit (§ 90 Abs. 1) ergeben hat, dass die Wahlkarte derart beschädigt ist, dass ein vorangegangenes missbräuchliches Entnehmen oder Zurücklegen des inliegenden Wahlkuverts nicht ausgeschlossen werden kann,
 - 7. aufgrund eines Verklebens der unter der Lasche gelegenen Felder der Wahlkarte die Daten oder die Unterschrift des Wählers nicht mehr sichtbar gemacht werden können oder
-- 8. die Wahlkarte nicht spätestens am Wahltag, 17.00 Uhr, bei der zuständigen Bezirkswahlbehörde eingelangt oder bis zu diesem Zeitpunkt in einem Wahllokal des Stimmbezirks abgegeben worden ist.
-(4) Nach Einlangen der für eine Stimmabgabe mittels Briefwahl verwendeten Wahlkarten bei der Bezirkswahlbehörde sind die unter den Laschen befindlichen Daten nach deren Sichtbarmachung zu erfassen und die Wahlkarten anschließend bis zur Auszählung (§ 90 Abs. 1) amtlich unter Verschluss zu verwahren.
-(5) Am Wahltag sowie am Tag vor der Wahl hat die Bezirkswahlbehörde jeweils von 8.00 bis 17.00 Uhr für die Entgegennahme von Wahlkarten aus dem eigenen Stimmbezirk, die zur Stimmabgabe mittels Briefwahl verwendet worden sind, Sorge zu tragen. Vor der Entgegennahme einer Wahlkarte hat sie zu überprüfen, ob es sich bei dieser um eine Wahlkarte des eigenen Stimmbezirks handelt.
+- 8. die Wahlkarte nicht spätestens am Wahltag, 17.00 Uhr, bei einer Bezirkswahlbehörde eingelangt oder bis zu diesem Zeitpunkt in einem Wahllokal abgegeben worden ist.
+(4) Nach Einlangen einer für eine Stimmabgabe mittels Briefwahl verwendeten Wahlkarte bei der Bezirkswahlbehörde hat diese nach Sichtbarmachung der unter der Lasche befindlichen Daten zumindest die in den Feldern „fortlaufende Zahl im Wählerverzeichnis“, „Gemeinde“ sowie „Auslandsösterreicherin o. Auslandsösterreicher“ enthaltenen Daten zu erfassen. Eine Erfassung anhand eines allenfalls auf der Wahlkarte aufscheinenden Barcodes oder QR-Codes ist zulässig. Anschließend ist die Wahlkarte bis zur Auszählung (§ 90 Abs. 1) amtlich unter Verschluss zu verwahren.
+(5) Am Wahltag hat die Bezirkswahlbehörde von 8.00 bis 17.00 Uhr für die Entgegennahme von Wahlkarten Sorge zu tragen. Gegebenenfalls hat die Bezirkswahlbehörde am Tag vor der Wahl für eine Entgegennahme von im Postweg übermittelten Wahlkarten Sorge zu tragen. Wahlkarten aus dem eigenen Stimmbezirk sind nach den Vorgaben des Abs. 4 zu erfassen.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40136997","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
@@ -701,12 +701,12 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (2) Die fortlaufende Zahl des Abstimmungsverzeichnisses wird von dem zweiten Beisitzer in der Rubrik „Abgegebene Stimme“ des Wählerverzeichnisses an entsprechender Stelle (männliche, weibliche Wahlberechtigte) vermerkt.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40129358","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 70","id":"NOR40177076","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
 
 **Vorgang bei Wahlkartenwählern**
 § 70. (1) Wähler, denen eine Wahlkarte ausgestellt wurde, haben neben der Wahlkarte auch noch eine der im § 67 Abs. 2 angeführten Urkunden oder amtlichen Bescheinigungen vorzuweisen, aus der sich die Identität mit der in der Wahlkarte bezeichneten Person ergibt. Die Namen von Wahlkartenwählern sind, sofern es sich nicht um Wahlkartenwähler nach Abs. 2 handelt, am Schluß des Wählerverzeichnisses unter fortlaufenden Zahlen einzutragen und in der Niederschrift über den Wahlvorgang anzumerken. Die Wahlkarte ist dem Wähler abzunehmen, mit der fortlaufenden Zahl des Wählerverzeichnisses zu versehen und der Niederschrift anzuschließen. Wurde ein Wahllokal nur für Wahlkartenwähler bestimmt, so ist die fortlaufende Zahl des Abstimmungsverzeichnisses auf der Wahlkarte zu vermerken. In einem solchen Wahllokal hat der Austausch der Wahlkuverts (§ 68 Abs. 1 vierter und fünfter Satz) zu unterbleiben.
 (2) Erscheint ein Wahlkartenwähler vor der nach seiner ursprünglichen Eintragung im Wählerverzeichnis zuständigen Wahlbehörde, um sein Wahlrecht auszuüben, so hat er unter Verwendung des ihm bereits mit der Wahlkarte ausgefolgten Stimmzettels und unter Beachtung der übrigen Bestimmungen dieses Bundesgesetzes seine Stimme abzugeben, nachdem er die Wahlkarte der Wahlbehörde übergeben hat.
-(3) In jedem Wahllokal sind während der Öffnungszeiten Wahlkarten des eigenen Stimmbezirks, die zur Stimmabgabe mittels Briefwahl verwendet worden sind, zum Zweck der Weiterleitung an die Bezirkswahlbehörde (§ 85 Abs. 3 lit. k) entgegenzunehmen.
+(3) In jedem Wahllokal sind während der Öffnungszeiten Wahlkarten, die zur Stimmabgabe mittels Briefwahl verwendet worden sind, zum Zweck der Weiterleitung an die übergeordnete Bezirkswahlbehörde (§ 85 Abs. 3 lit. k) entgegenzunehmen. Dies gilt auch für Wahlsprengel, die gemäß § 72 Abs. 1 eingerichtet sind, sowie für Wahlbehörden, die gemäß § 73 Abs. 1 eingerichtet sind.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR40088053","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
@@ -858,7 +858,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (7) Handelt es sich um ein Wahllokal, das nur für Wahlkartenwähler bestimmt ist, so entfallen alle erforderlichen Tätigkeiten und Feststellungen, die blaue Wahlkuverts betreffen, insbesondere die Überprüfung von Stimmzetteln.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40129359","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 85","id":"NOR40177077","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
 
 **Niederschrift**
 § 85. (1) Die Wahlbehörde hat hierauf den Wahlvorgang und das örtliche Wahlergebnis in einer Niederschrift zu beurkunden.
@@ -873,31 +873,31 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 - h) die Beschlüsse der Wahlbehörde über die Zulassung oder Nichtzulassung von Wählern zur Stimmabgabe (§ 71);
 - i) sonstige Beschlüsse der Wahlbehörde, die während der Wahlhandlung gefasst wurden (zB Unterbrechung der Wahlhandlung);
 - j) die Feststellungen der Wahlbehörden nach § 84 Abs. 3 und 4, wobei, wenn ungültige Stimmen festgestellt wurden, auch der Grund der Ungültigkeit anzuführen ist;
-- k) die Zahl der gemäß § 70 Abs. 3 entgegengenommenen Wahlkarten des eigenen Stimmbezirks, die zur Stimmabgabe mittels Briefwahl verwendet worden sind.
+- k) die Zahl der gemäß § 70 Abs. 3 entgegengenommenen Wahlkarten, die zur Stimmabgabe mittels Briefwahl verwendet worden sind, getrennt nach Stimmbezirken.
 (3) Der Niederschrift sind anzuschließen:
 - a) das Wählerverzeichnis;
 - b) das Abstimmungsverzeichnis;
-- c) die Wahlkarten der Wahlkartenwähler;
+- c) die den Wählern gemäß § 70 Abs. 1 oder Abs. 2 abgenommenen Wahlkarten;
 - d) die Empfangsbestätigung über die Anzahl der übernommenen amtlichen Stimmzettel;
 - e) die ungültigen Stimmzettel, die in abgesonderten Umschlägen mit entsprechenden Aufschriften zu verpacken sind;
 - f) die gültigen Stimmzettel, die je nach den Listennummern der Parteien und innerhalb dieser Reihenfolge nach Stimmzetteln mit und ohne vergebene Vorzugsstimmen in abgesonderten Umschlägen mit entsprechenden Aufschriften zu verpacken sind;
 - g) die nicht zur Ausgabe gelangten amtlichen Stimmzettel, die ebenfalls in abgesonderten Umschlägen mit entsprechenden Aufschriften zu verpacken sind;
 - h) die gemäß § 84 Abs. 6 ausgefüllten Vorzugsstimmenprotokolle
-- i) die von den Wahlkartenwählern aus anderen Regionalwahlkreisen abgegebenen Wahlkuverts in dem besonders gekennzeichneten und versiegelten Umschlag (§ 84 Abs. 3 zweiter Satz), falls diese nicht schon gemäß § 89 Abs. 2 gesondert an die Landeswahlbehörde weitergeleitet wurden;
+- i) die von den Wahlkartenwählern aus anderen Regionalwahlkreisen abgegebenen Wahlkuverts in dem besonders gekennzeichneten und versiegelten Umschlag (§ 84 Abs. 3 zweiter Satz), falls diese nicht schon gemäß § 89 Abs. 2 gesondert weitergeleitet wurden;
 - j) gegebenenfalls Unterlagen gemäß § 39 Abs. 6 und Abs. 7 sowie nicht behobene Wahlkarten gemäß § 39 Abs. 8;
-- k) die gemäß § 70 Abs. 3 entgegengenommenen Wahlkarten des eigenen Stimmbezirks, die zur Stimmabgabe mittels Briefwahl verwendet worden sind.
+- k) die gemäß § 70 Abs. 3 entgegengenommenen und gezählten Wahlkarten, die zur Stimmabgabe mittels Briefwahl verwendet worden sind, in Umschlägen verpackt.
 (4) Die Niederschrift ist hierauf von den Mitgliedern der Wahlbehörde zu unterfertigen. Wird sie nicht von allen Mitgliedern unterschrieben, so ist der Grund hierfür anzugeben.
 (5) Auf Wunsch hat der Wahlleiter allenfalls anwesenden Wahlbeobachtern (§ 20a Abs. 3) eine von ihm unterfertigte Zusammenstellung des Stimmenergebnisses der örtlichen Wahlbehörde auszufolgen.
 (6) Damit ist die Wahlhandlung beendet.
 (7) Die Niederschrift samt ihren Beilagen bildet den Wahlakt der Wahlbehörde.
 (8) Handelt es sich um ein Wahllokal, das nur für Wahlkartenwähler bestimmt ist, so entfallen alle erforderlichen Tätigkeiten und Feststellungen, die blaue Wahlkuverts betreffen, insbesondere die Überprüfung von Stimmzetteln.
-(9) Die gemäß § 70 Abs. 3 entgegengenommenen Wahlkarten des eigenen Stimmbezirks, die zur Stimmabgabe mittels Briefwahl verwendet worden sind, sind vorab an die Bezirkswahlbehörde zu übermitteln, wenn nicht sichergestellt ist, dass sie am ersten Tag nach dem Wahltag vor 9.00 Uhr mit der Niederschrift einlangen.
+(9) Die gemäß § 70 Abs. 3 entgegengenommenen Wahlkarten, die zur Stimmabgabe mittels Briefwahl verwendet worden sind, sind unverzüglich an die Gemeindewahlbehörde, in Städten mit eigenem Statut an die Bezirkswahlbehörde zu übermitteln, wenn nicht sichergestellt ist, dass sie noch am Wahltag mit der Niederschrift weitergeleitet werden können.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40148880","since":"2013-04-18","amended_by":"BGBl. I Nr. 66/2013"} -->
+<!-- {"label":"§ 86","id":"NOR40177078","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
 
 **Zusammenrechnung der Sprengelergebnisse außerhalb von Wien**
-§ 86. (1) In Gemeinden außerhalb von Wien, die in Wahlsprengel eingeteilt sind, haben die Gemeindewahlbehörden die ihnen von den Sprengelwahlbehörden gemäß § 84 Abs. 5 bekanntgegebenen Ergebnisse für den Gesamtbereich der Gemeinde zusammenzurechnen und die so ermittelten Feststellungen der Bezirkswahlbehörde unverzüglich auf die schnellste Art, gegebenenfalls durch Boten, bekanntzugeben (Sofortmeldung).
+§ 86. (1) In Gemeinden außerhalb von Wien, die in Wahlsprengel eingeteilt sind, haben die Gemeindewahlbehörden die ihnen von den Sprengelwahlbehörden gemäß § 84 Abs. 5 bekanntgegebenen Ergebnisse für den Gesamtbereich der Gemeinde zusammenzurechnen und die so ermittelten Feststellungen der Bezirkswahlbehörde unverzüglich auf die schnellste Art bekanntzugeben (Sofortmeldung).
 (2) Die Sprengelwahlbehörden in den im Abs. 1 bezeichneten Gemeinden haben die Wahlakten, verschlossen und womöglich im versiegelten Umschlag, der Gemeindewahlbehörde zu übermitteln. Die Gemeindewahlbehörden haben die von den Sprengelwahlbehörden gemäß § 84 Abs. 3 und 4 vorgenommenen Feststellungen auf Grund der Niederschriften rechnerisch zu überprüfen, für den gesamten Bereich der Gemeinde zusammenzurechnen und in einer Niederschrift zu beurkunden. Hierbei haben sie aufgrund der Vorzugsstimmenprotokolle der Sprengelwahlbehörden für jeden Bewerber auf den Parteilisten eines im Landeswahlkreis veröffentlichten Landeswahlvorschlages und für jeden Bewerber auf einer Bundesparteiliste die auf ihn jeweils entfallenden Vorzugsstimmen zu ermitteln und für den Bereich der Gemeinde in Vorzugsstimmenprotokollen festzuhalten. Für die Niederschrift gelten die Bestimmungen des § 85 Abs. 2 lit. a bis f, i, j und k sinngemäß. Die Niederschrift hat insbesondere das Gesamtergebnis der Wahl für den Bereich der Gemeinde in der in § 84 Abs. 3 und 4 gegliederten Form zu enthalten.
 (3) Den Niederschriften der im Abs. 1 bezeichneten Gemeindewahlbehörden sind die Wahlakten der Sprengelwahlbehörden als Beilage anzuschließen. Sie bilden in diesen Gemeinden den Wahlakt der Gemeindewahlbehörde.
 (4) Die Niederschrift ist von den Mitgliedern der Gemeindewahlbehörde zu unterfertigen. Wird sie nicht von allen Mitgliedern unterschrieben, so ist der Grund hierfür anzugeben.
@@ -911,35 +911,36 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (3) Hatte die Stimmabgabe bereits begonnen, so sind die Wahlakten und die Wahlurne mit den darin enthaltenen Wahlkuverts und Stimmzetteln von der Wahlbehörde bis zur Fortsetzung der Wahlhandlung unter Verschluß zu legen und sicher zu verwahren.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40129361","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 88","id":"NOR40177079","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
 
 **Zusammenrechnung der örtlichen Wahlergebnisse durch die Bezirkswahlbehörde**
-§ 88. (1) Die Bezirkswahlbehörde hat die ihr mitgeteilten Wahlergebnisse der Gemeindewahlbehörden, in Wien der Sprengelwahlbehörden, im Stimmbezirk zusammenzurechnen und die so ermittelten Feststellungen der Landeswahlbehörde unverzüglich auf die schnellste Art, gegebenenfalls durch Boten, bekanntzugeben (Sofortmeldung).
-(2) Am Wahltag um 17.00 Uhr hat die Bezirkswahlbehörde der Landeswahlbehörde die Zahl der rechtzeitig eingelangten Wahlkarten, die im Stimmbezirk zur Stimmabgabe mittels Briefwahl verwendet worden sind, unverzüglich auf die schnellste Art, gegebenenfalls durch Boten, bekanntzugeben (Sofortmeldung). Am Tag nach dem Wahltag hat die Bezirkswahlbehörde diese Zahl um die Zahl der im Stimmbezirk gemäß § 70 Abs. 3 entgegengenommenen Wahlkarten zu ergänzen und der Landeswahlbehörde ebenfalls auf die schnellste Art, gegebenenfalls durch Boten, bekanntzugeben (Sofortmeldung).
+§ 88. (1) Die Bezirkswahlbehörde hat die ihr mitgeteilten Wahlergebnisse der Gemeindewahlbehörden, in Wien der Sprengelwahlbehörden, im Stimmbezirk zusammenzurechnen und die so ermittelten Feststellungen der Landeswahlbehörde unverzüglich auf die schnellste Art bekanntzugeben (Sofortmeldung).
+(2) Am Wahltag um 17.00 Uhr hat die Bezirkswahlbehörde der Landeswahlbehörde die Zahl der bei der Bezirkswahlbehörde rechtzeitig eingelangten Wahlkarten, die zur Stimmabgabe mittels Briefwahl verwendet worden sind, gegebenenfalls getrennt nach Wahlkarten des eigenen Regionalwahlkreises und Wahlkarten aus anderen Regionalwahlkreisen, unverzüglich auf die schnellste Art bekanntzugeben (Sofortmeldung). Sobald alle gemäß § 70 Abs. 3 in den Wahllokalen des Stimmbezirks entgegengenommenen Wahlkarten eingelangt sind, hat die Bezirkswahlbehörde die Zahl der am Wahltag, 17.00 Uhr, eingelangten Wahlkarten um die Zahl der gemäß § 70 Abs. 3 hinzugekommenen Wahlkarten entsprechend zu ergänzen und auf die schnellste Art bekanntzugeben (Sofortmeldung).
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR12013986","since":"1993-05-01"} -->
+<!-- {"label":"§ 89","id":"NOR40177080","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
 
 **Übermittlung der Wahlakten der Gemeindewahlbehörden, in Wien der Sprengelwahlbehörden, an die Bezirkswahlbehörde**
-§ 89. (1) Die Wahlakten der Gemeindewahlbehörden, in Wien die Wahlakten der Sprengelwahlbehörden, sind nach Feststellung des örtlichen Wahlergebnisses unverzüglich der zuständigen Bezirkswahlbehörde verschlossen und womöglich im versiegelten Umschlag durch Boten zu übermitteln.
-(2) Die Gemeindewahlbehörden, die ihre Wahlakten nicht mehr am Wahltag der Bezirkswahlbehörde übermitteln können, haben jedenfalls die von den Wahlkartenwählern aus anderen Regionalwahlkreisen abgegebenen Wahlkuverts unverzüglich nach der gemäß § 84 Abs. 3 vorgenommenen Zählung gesondert an die Bezirkswahlbehörde weiterzuleiten. Von dieser sind sie unverzüglich der Landeswahlbehörde zu übermitteln.
+§ 89. (1) Die Wahlakten der Gemeindewahlbehörden, in Wien die Wahlakten der Sprengelwahlbehörden, sind nach Feststellung des örtlichen Wahlergebnisses unverzüglich der zuständigen Bezirkswahlbehörde verschlossen und womöglich im versiegelten Umschlag zu übermitteln.
+(2) Die Gemeindewahlbehörden, die ihre Wahlakten nicht mehr am Wahltag der Bezirkswahlbehörde übermitteln können, haben jedenfalls die von den Wahlkartenwählern aus anderen Regionalwahlkreisen abgegebenen Wahlkuverts unverzüglich nach der gemäß § 84 Abs. 3 vorgenommenen Zählung gesondert an die Bezirkswahlbehörde weiterzuleiten. Gleichzeitig sind die Wahlkarten gemäß § 70 Abs. 3 zu zählen und an die Bezirkswahlbehörde weiterzuleiten.
+(3) Die Bezirkswahlbehörde hat zunächst die von Wahlkartenwählern aus anderen Regionalwahlkreisen abgegebenen Wahlkuverts sowie die gemäß § 70 Abs. 3 entgegengenommenen Wahlkarten aus anderen Regionalwahlkreisen nach Landeswahlkreisen zu ordnen und zu zählen. Anschließend sind diese Wahlkuverts gemeinsam mit den Wahlkarten zu verpacken und unverzüglich der Landeswahlbehörde zu übermitteln.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40148881","since":"2013-04-18","amended_by":"BGBl. I Nr. 66/2013"} -->
+<!-- {"label":"§ 90","id":"NOR40177081","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
 
 **Feststellung des Wahlergebnisses im Stimmbezirk und Übermittlung der Wahlakten an die Landeswahlbehörde**
-§ 90. (1) Am Tag nach der Wahl, 9.00 Uhr, prüft der Bezirkswahlleiter unter Beobachtung durch die anwesenden Beisitzer die gemäß § 60 im Weg der Briefwahl bis zum Wahltag, 17.00 Uhr, eingelangten sowie die allenfalls gemäß § 70 Abs. 3 von den örtlichen Wahlbehörden entgegengenommenen und an die Bezirkswahlbehörde weitergeleiteten Wahlkarten auf die Unversehrtheit des Verschlusses sowie auf Sichtbarkeit der Daten und der Unterschrift des Wählers. Anschließend prüft er, ob die auf den Wahlkarten aufscheinenden eidesstattlichen Erklärungen (§ 60 Abs. 2) vorliegen. Wahlkarten, die diese Voraussetzungen nicht erfüllen, dürfen in die Ergebnisermittlung nicht miteinbezogen werden. Danach öffnet der Bezirkswahlleiter die Wahlkarten, entnimmt die darin enthaltenen miteinzubeziehenden beige-farbenen Wahlkuverts und legt diese in ein hierfür vorbereitetes Behältnis. Wahlkarten, bei denen ein Nichtigkeitsgrund gemäß § 60 Abs. 3 Z 2 bis 5 vorliegt, dürfen in die Ergebnisermittlung ebenfalls nicht miteinbezogen werden. Nicht miteinzubeziehende Wahlkarten sind dem Wahlakt unter Verschluss beizufügen. Die Gründe für das Nicht-Miteinbeziehen der Wahlkarten sind in einer Niederschrift festzuhalten. Nach gründlichem Mischen der miteinzubeziehenden Wahlkuverts hat die Bezirkswahlbehörde diese zu öffnen, die amtlichen Stimmzettel zu entnehmen, deren Gültigkeit zu überprüfen, die ungültigen amtlichen Stimmzettel mit fortlaufender Nummer zu versehen und für die mittels Briefwahl abgegebenen Stimmen festzustellen:
+§ 90. (1) Am Tag nach der Wahl, 9.00 Uhr, prüft der Bezirkswahlleiter unter Beobachtung durch die anwesenden Beisitzer die gemäß § 60 im Weg der Briefwahl bis zum Wahltag, 17.00 Uhr, eingelangten sowie die gemäß § 70 Abs. 3 von den örtlichen Wahlbehörden entgegengenommenen und an die Bezirkswahlbehörde weitergeleiteten Wahlkarten des eigenen Regionalwahlkreises auf die Unversehrtheit des Verschlusses sowie auf Sichtbarkeit der Daten und der Unterschrift des Wählers. Anschließend prüft er, ob die auf den Wahlkarten aufscheinenden eidesstattlichen Erklärungen (§ 60 Abs. 2) vorliegen. Wahlkarten, die diese Voraussetzungen nicht erfüllen, dürfen in die Ergebnisermittlung nicht miteinbezogen werden. Danach öffnet der Bezirkswahlleiter die Wahlkarten, entnimmt die darin enthaltenen miteinzubeziehenden beige-farbenen Wahlkuverts und legt diese in ein hierfür vorbereitetes Behältnis. Wahlkarten, bei denen ein Nichtigkeitsgrund gemäß § 60 Abs. 3 Z 2 bis 5 vorliegt, dürfen in die Ergebnisermittlung ebenfalls nicht miteinbezogen werden. Nicht miteinzubeziehende Wahlkarten sind dem Wahlakt unter Verschluss beizufügen. Die Gründe für das Nicht-Miteinbeziehen der Wahlkarten sind in einer Niederschrift festzuhalten. Nach gründlichem Mischen der miteinzubeziehenden Wahlkuverts hat die Bezirkswahlbehörde diese zu öffnen, die amtlichen Stimmzettel zu entnehmen, deren Gültigkeit zu überprüfen, die ungültigen amtlichen Stimmzettel mit fortlaufender Nummer zu versehen und für die mittels Briefwahl abgegebenen Stimmen festzustellen:
 - 1. die Gesamtsumme der abgegebenen gültigen und ungültigen Stimmen;
 - 2. die Summe der abgegebenen ungültigen Stimmen;
 - 3. die Summe der abgegebenen gültigen Stimmen;
 - 4. die auf die einzelnen Parteien entfallenden abgegebenen gültigen Stimmen (Parteisummen).
-(2) Sodann hat die Bezirkswahlbehörde für den Bereich des Stimmbezirks die Wahlergebnisse der mittels Briefwahl abgegebenen Stimmen mit den Wahlergebnissen gemäß § 88 Abs. 1 zusammenzurechnen, unverzüglich, auf die schnellste Art der zuständigen Landeswahlbehörde bekanntzugeben (Sofortmeldung) und in einer Niederschrift festzuhalten. Die Ergebnisse der mittels Briefwahl abgegebenen Stimmen sind getrennt auszuweisen. Anschließend hat die Bezirkswahlbehörde für die mittels Briefwahl abgegebenen Stimmen die für jeden Bewerber auf den Parteilisten entfallenden Vorzugsstimmen zu ermitteln und in Vorzugsstimmenprotokolle einzutragen.
+(2) Sodann hat die Bezirkswahlbehörde die Wahlergebnisse gemäß § 90 mit den Wahlergebnissen gemäß § 88 Abs. 1 zusammenzurechnen, unverzüglich, auf die schnellste Art der zuständigen Landeswahlbehörde bekanntzugeben (Sofortmeldung) und in einer Niederschrift festzuhalten. Die Ergebnisse der mittels Briefwahl abgegebenen Stimmen sind getrennt auszuweisen. Anschließend hat die Bezirkswahlbehörde für die mittels Briefwahl abgegebenen Stimmen die für jeden Bewerber auf den Parteilisten entfallenden Vorzugsstimmen zu ermitteln und in Vorzugsstimmenprotokolle einzutragen.
 (3) Sobald bei den Bezirkswahlbehörden alle Wahlakten der Gemeindewahlbehörden, in Wien der Sprengelwahlbehörden, eingelangt sind, sind diese von den Bezirkswahlbehörden außerhalb Wiens alphabetisch nach Gemeinden, in Wien nach Wahlsprengeln, zu ordnen und die örtlichen Wahlergebnisse auf etwaige Irrtümer in den zahlenmäßigen Ergebnissen zu überprüfen und diese erforderlichenfalls richtigzustellen. Sodann hat die Bezirkswahlbehörde für den Bereich des Stimmbezirks die endgültigen örtlichen Wahlergebnisse zusammenzurechnen und in einer Niederschrift festzuhalten.
 (4) Schließlich hat die Bezirkswahlbehörde auf Grund der ihr vorliegenden Vorzugsstimmenprotokolle der Gemeinden sowie auf Grund der Vorzugsstimmenprotokolle gemäß Abs. 2 letzter Satz für jeden Bewerber auf den Parteilisten eines im Landeswahlkreis veröffentlichten Landeswahlvorschlages und für jeden Bewerber einer Bundesparteiliste die jeweils auf ihn entfallenden Vorzugsstimmen gemäß § 91 zu ermitteln und für den Bereich des Stimmbezirks in Vorzugsstimmenprotokollen festzuhalten.
 (5) Die Niederschriften gemäß Abs. 1, 2 und 3 sowie die Vorzugsstimmenprotokolle gemäß Abs. 4 bilden den Wahlakt der Bezirkswahlbehörde. Diesem sind die Wahlakten der Gemeindewahlbehörden, in Wien der Sprengelwahlbehörden, sowie die Unterlagen, mit denen die Wahlkartenwähler entsprechend § 60 Abs. 4 erfasst worden sind, als Beilagen anzuschließen und umgehend verschlossen, womöglich im versiegelten Umschlag, der zuständigen Landeswahlbehörde zu übermitteln.
 (6) In Städten mit eigenem Statut haben die Sprengelwahlbehörden ihre Berichte unmittelbar an die Bezirkswahlbehörde zu erstatten. Auch die Wahlakten sind von den Sprengelwahlbehörden unmittelbar an die Bezirkswahlbehörde zu übersenden. Die Abs. 3 bis 5 und die §§ 86 bis 89 sind mit der Maßgabe anzuwenden, dass die Zusammenrechnung der örtlichen Wahlergebnisse und die Feststellung des Wahlergebnisses im Stimmbezirk der Bezirkswahlbehörde obliegt.
 (7) Auf Wunsch hat der Bezirkswahlleiter allenfalls anwesenden Wahlbeobachtern (§ 20a Abs. 1) eine von ihm unterfertigte Zusammenstellung des Stimmenergebnisses der Wahlbehörde auszufolgen.
-(8) Am vierzehnten Tag nach dem Wahltag hat die Bezirkswahlbehörde die Zahl der bis dahin verspätet eingelangten Wahlkarten festzustellen und der Bundeswahlbehörde im Weg der Landeswahlbehörden bekanntzugeben. Weiters hat sie für eine Vernichtung der ungeöffneten Wahlkarten zum Zeitpunkt, zu dem das Ergebnis der Wahl unanfechtbar feststeht, Sorge zu tragen.
+(8) Am fünfzehnten Tag nach dem Wahltag hat die Bezirkswahlbehörde die Zahl der bis dahin verspätet eingelangten Wahlkarten festzustellen und der Bundeswahlbehörde im Weg der Landeswahlbehörden bekanntzugeben. Weiters hat sie für eine Vernichtung der ungeöffneten Wahlkarten zum Zeitpunkt, zu dem das Ergebnis der Wahl unanfechtbar feststeht, Sorge zu tragen.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12013988","since":"1993-05-01"} -->
@@ -949,14 +950,14 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (2) Die Gesamtzahl der auf einen Bewerber entfallenen Vorzugsstimmen wird, getrennt nach Landesparteiliste und Regionalparteiliste, für den Bereich des Stimmbezirkes durch die Bezirkswahlbehörde, für die Bereiche des Landeswahlkreises und aller Regionalwahlkreise des Landeswahlkreises von der Landeswahlbehörde ermittelt.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40129363","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 92","id":"NOR40177082","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
 
 **V. HAUPTSTÜCK**
 **Ermittlungsverfahren**
 **1. Abschnitt**
 **Vorläufiges Wahlergebnis**
 **Feststellung der Zahl der von Wahlkartenwählern im Inland außerhalb des eigenen Regionalwahlkreises abgegebenen Wahlkuverts, Bericht an die Bundeswahlbehörde**
-§ 92. Jede Landeswahlbehörde hat zunächst, sobald bei ihr alle gemäß § 88 zu erstattenden Berichte eingelangt sind, umgehend die Gesamtzahl der in ihrem Bereich von Wahlkartenwählern außerhalb des eigenen Regionalwahlkreises abgegebenen Wahlkuverts sowie die Gesamtzahl der in den Stimmbezirken rechtzeitig eingelangten Wahlkarten, die zur Stimmabgabe mittels Briefwahl verwendet worden sind, festzustellen und diese Zahlen unverzüglich der Bundeswahlbehörde auf die schnellste Art bekanntzugeben (Sofortmeldung). Am Tag nach dem Wahltag hat die Landeswahlbehörde diese Zahlen um die Zahlen der in den Stimmbezirken gemäß § 70 Abs. 3 entgegengenommenen Wahlkarten zu ergänzen und der Bundeswahlbehörde ebenfalls auf die schnellste Art bekanntzugeben (Sofortmeldung).
+§ 92. Jede Landeswahlbehörde hat zunächst, sobald bei ihr alle gemäß § 88 zu erstattenden Berichte eingelangt sind, umgehend die Gesamtzahl der in ihrem Bereich von Wahlkartenwählern außerhalb des eigenen Regionalwahlkreises abgegebenen Wahlkuverts sowie die Gesamtzahl der in den Stimmbezirken rechtzeitig eingelangten Wahlkarten, die zur Stimmabgabe mittels Briefwahl verwendet worden sind, getrennt nach Wahlkarten des eigenen Regionalwahlkreises und Wahlkarten aus anderen Regionalwahlkreisen, festzustellen und diese Zahlen unverzüglich der Bundeswahlbehörde auf die schnellste Art bekanntzugeben (Sofortmeldung). Am Tag nach dem Wahltag hat die Landeswahlbehörde diese Zahlen um die Zahlen der in den Stimmbezirken gemäß § 70 Abs. 3 entgegengenommenen Wahlkarten, aufgeschlüsselt nach gemäß § 90 Abs. 1 auszuwertenden Wahlkarten und gemäß § 89 Abs. 3 weiterzuleitenden Wahlkarten, zu ergänzen und der Bundeswahlbehörde ebenfalls auf die schnellste Art bekanntzugeben (Sofortmeldung).
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR40129364","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
@@ -972,40 +973,43 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (4) Auf Wunsch hat der Landeswahlleiter allenfalls anwesenden Wahlbeobachtern (§ 20a Abs. 1) eine von ihm unterfertigte Zusammenstellung des Stimmenergebnisses der Wahlbehörde auszufolgen.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40129365","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 94","id":"NOR40177083","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
 
 **Behandlung übermittelter Wahlkuverts von Wahlkartenwählern im Inland. Bericht an die Bundeswahlbehörde**
-§ 94. (1) Nachdem sämtliche von den Bezirkswahlbehörden gemäß § 89 Abs. 2 übermittelte Wahlkuverts von Wahlkartenwählern bei der Landeswahlbehörde eingelangt sind und überdies auf Grund der Bekanntgabe gemäß § 88 Abs. 1 feststeht, daß weitere derartige Wahlkuverts nicht mehr einlangen werden, ist die Zahl der für jeden Landeswahlkreis bei den Gemeinde- und Sprengelwahlbehörden im Bereich der Landeswahlbehörde abgegebenen Wahlkuverts festzustellen. Die Landeswahlbehörde hat sodann die Wahlkuverts von Wahlkartenwählern des eigenen Landeswahlkreises auszusondern.
+§ 94. (1) Nachdem sämtliche von den Bezirkswahlbehörden gemäß § 89 Abs. 3 übermittelte Wahlkuverts von Wahlkartenwählern sowie die gemäß § 85 Abs. 3 lit. k eingelangten Wahlkarten bei der Landeswahlbehörde eingelangt sind und überdies auf Grund der Bekanntgabe gemäß § 88 Abs. 1 feststeht, dass weitere derartige Wahlkuverts sowie Wahlkarten nicht mehr einlangen werden, ist die Zahl der für jeden Landeswahlkreis bei den Gemeinde- und Sprengelwahlbehörden im Bereich der Landeswahlbehörde abgegebenen Wahlkuverts sowie Wahlkarten, aufgegliedert nach Landeswahlkreisen, festzustellen. Die Landeswahlbehörde hat sodann die Wahlkuverts von Wahlkartenwählern sowie die gemäß § 85 Abs. 3 lit. k eingelangten Wahlkarten des eigenen Landeswahlkreises auszusondern.
 (2) Die nach Abs. 1 getroffenen Feststellungen sind von der Landeswahlbehörde unverzüglich auf die schnellste Art der Bundeswahlbehörde bekanntzugeben (Sofortmeldung). Falls bei einem Landeswahlkreis solche Feststellungen mangels Stimmabgabe durch Wahlkartenwähler nicht vorgenommen wurden, ist auch dies mitzuteilen.
-(3) Jede Landeswahlbehörde hat die von Wahlkartenwählern aus anderen Landeswahlkreisen abgegebenen Wahlkuverts nach den acht anderen Landeswahlkreisen zu ordnen und für jeden der Landeswahlkreise die Feststellungen nach Abs. 1 in einer gesonderten Niederschrift zu beurkunden. Diese Niederschriften sind von den Mitgliedern der Landeswahlbehörde zu unterfertigen und mit den zugehörigen Wahlkuverts den zuständigen Landeswahlbehörden in einem versiegelten Umschlag auf die schnellstmögliche Art nachweislich zu übermitteln. Eine Durchschrift dieser Niederschrift verbleibt bei der Landeswahlbehörde. Abs. 2 zweiter Satz gilt sinngemäß.
+(3) Jede Landeswahlbehörde hat die von Wahlkartenwählern aus anderen Landeswahlkreisen abgegebenen Wahlkuverts sowie die gemäß § 85 Abs. 3 lit. k eingelangten Wahlkarten nach den acht anderen Landeswahlkreisen zu ordnen und für jeden der Landeswahlkreise die Feststellungen nach Abs. 1 in einer gesonderten Niederschrift zu beurkunden. Diese Niederschriften sind von den Mitgliedern der Landeswahlbehörde zu unterfertigen und mit den zugehörigen Wahlkuverts und Wahlkarten den zuständigen Landeswahlbehörden in versiegelten Umschlägen auf die schnellstmögliche Art nachweislich so zu übermitteln, dass diese spätestens am dritten Tag nach dem Wahltag, 12.00 Uhr, einlangen. Eine Durchschrift dieser Niederschrift verbleibt bei der Landeswahlbehörde. Abs. 2 zweiter Satz gilt sinngemäß.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40088066","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
+<!-- {"label":"§ 95","id":"NOR40177084","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
 
 **Ermittlung des vorläufigen Wahlergebnisses durch die Bundeswahlbehörde**
-§ 95. (1) Die Bundeswahlbehörde hat auf Grund der bei ihr von den Landeswahlbehörden gemäß § 93 Abs. 2 und § 94 Abs. 2 einlangenden Berichte zunächst für jeden der dreiundvierzig Regionalwahlkreise, der neun Landeswahlkreise und das gesamte Bundesgebiet vorläufig festzustellen:
+§ 95. (1) Die Bundeswahlbehörde hat auf Grund der bei ihr von den Landeswahlbehörden gemäß § 93 Abs. 2 und § 94 Abs. 2 einlangenden Berichte zunächst für jeden der neununddreißig Regionalwahlkreise, der neun Landeswahlkreise und das gesamte Bundesgebiet vorläufig festzustellen:
 - a) die Gesamtsumme der gültigen und ungültigen Stimmen;
 - b) die Summe der ungültigen Stimmen;
 - c) die Summe der gültigen Stimmen;
 - d) die auf die einzelnen Parteien entfallenden gültigen Stimmen (Parteisummen).
-(2) Hierauf hat die Bundeswahlbehörde unter sinngemäßer Anwendung der Bestimmungen der §§ 96 Abs. 4, 97, 100, 101 sowie 107 die nach den vorläufigen Wahlergebnissen auf die einzelnen Parteien vorläufig entfallenden Mandate zu ermitteln.
+(2) Hierauf hat die Bundeswahlbehörde unter sinngemäßer Anwendung der Bestimmungen der §§ 96 Abs. 7, 97, 100, 101 sowie 107 die nach den vorläufigen Wahlergebnissen auf die einzelnen Parteien vorläufig entfallenden Mandate zu ermitteln.
 (3) Auf Wunsch hat der Bundeswahlleiter allenfalls anwesenden Wahlbeobachtern (§ 20a Abs. 1) eine von ihm unterfertigte Zusammenstellung des Stimmenergebnisses der Wahlbehörde auszufolgen.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40148882","since":"2013-04-18","amended_by":"BGBl. I Nr. 66/2013"} -->
+<!-- {"label":"§ 96","id":"NOR40177085","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
 
 **2. Abschnitt**
 **Ermittlungen der Landeswahlbehörde**
 **Stimmenprotokoll mit Wahlzahl**
-§ 96. (1) Am vierten Tag nach dem Wahltag hat die Landeswahlbehörde unter Beachtung der §§ 78 bis 83 die gemäß § 94 Abs. 1 ausgesonderten Wahlkuverts sowie die gemäß § 94 Abs. 3 von den anderen Landeswahlbehörden übermittelten Wahlkuverts zu öffnen, die Stimmzettel zu entnehmen, deren Gültigkeit zu überprüfen, die ungültigen Stimmzettel mit fortlaufenden Nummern zu versehen und festzustellen:
+§ 96. (1) Nach Einlangen der gemäß § 94 Abs. 3 von den anderen Landeswahlbehörden weitergeleiteten Wahlkarten hat die Landeswahlbehörde nach Sichtbarmachung der unter der Lasche befindlichen Daten zumindest die in den Feldern „fortlaufende Zahl im Wählerverzeichnis“, „Gemeinde“ sowie „Auslandsösterreicher(in)“ enthaltenen Daten zu erfassen. Eine Erfassung anhand eines allenfalls auf der Wahlkarte aufscheinenden Barcodes oder QR-Codes ist zulässig. Anschließend ist die Wahlkarte bis zur Auszählung (Abs. 2) amtlich unter Verschluss zu verwahren.
+(2) Am vierten Tag nach dem Wahltag, 9.00 Uhr, prüft der Landeswahlleiter unter Beobachtung durch die anwesenden Beisitzer die gemäß § 94 Abs. 3 von den anderen Landeswahlbehörden weitergeleiteten Wahlkarten auf die Unversehrtheit des Verschlusses sowie auf Sichtbarkeit der Daten und der Unterschrift des Wählers. Anschließend prüft er, ob die auf den Wahlkarten aufscheinenden eidesstattlichen Erklärungen (§ 60 Abs. 2) vorliegen. Wahlkarten, die diese Voraussetzungen nicht erfüllen, dürfen in die Ergebnisermittlung nicht miteinbezogen werden. Danach öffnet der Landeswahlleiter die Wahlkarten, entnimmt die darin enthaltenen miteinzubeziehenden beige-farbenen Wahlkuverts und legt diese in ein hierfür vorbereitetes Behältnis. Wahlkarten, bei denen ein Nichtigkeitsgrund gemäß § 60 Abs. 3 Z 2 bis 5 vorliegt, dürfen in die Ergebnisermittlung ebenfalls nicht miteinbezogen werden. Nicht miteinzubeziehende Wahlkarten hat die Landeswahlbehörde dem Wahlakt unter Verschluss beizufügen.
+(3) Danach hat die Landeswahlbehörde die gemäß § 94 Abs. 1 vom eigenen Landeswahlkreis ausgesonderten Wahlkuverts sowie die gemäß § 94 Abs. 3 von den anderen Landeswahlbehörden übermittelten Wahlkuverts dem Behältnis hinzuzufügen.
+(4) Danach hat die Landeswahlbehörde die im Behältnis befindlichen Wahlkuverts nach gründlichem Mischen zu öffnen, die Stimmzettel zu entnehmen, unter Beachtung der §§ 78 bis 83 deren Gültigkeit zu überprüfen, die ungültigen Stimmzettel mit fortlaufenden Nummern zu versehen und festzustellen:
 - 1. die Gesamtsumme der abgegebenen gültigen und ungültigen Stimmen;
 - 2. die Summe der abgegebenen ungültigen Stimmen;
 - 3. die Summe der abgegebenen gültigen Stimmen;
 - 4. die auf die einzelnen Parteien entfallenden abgegebenen gültigen Stimmen (Parteisummen);
 - 5. die Summe der ungültigen und nicht zuordenbaren Stimmen aus Wahlkuverts, die keinen amtlichen Stimmzettel enthalten haben.
-(2) Danach hat die Landeswahlbehörde die gemäß Abs. 1 getroffenen Ermittlungen und die gemäß § 90 Abs. 2 übermittelten Berichte zusammenzufassen und unverzüglich der Bundeswahlbehörde bekanntzugeben. Anschließend hat die Landeswahlbehörde die auf die Bewerber der Bundesparteiliste entfallenden Vorzugsstimmen aufgrund der von den Bezirkswahlbehörden gemäß § 90 Abs. 4 übermittelten Vorzugsstimmenprotokolle zu ermitteln und in einem eigenen Vorzugsstimmenprotokoll festzuhalten.
-(3) Die Landeswahlbehörde hat auf Grund der ihr gemäß § 90 Abs. 5 übermittelten Wahlakten die von den Bezirkswahlbehörden festgestellten Wahlergebnisse der Stimmbezirke auf etwaige Irrtümer in den zahlenmäßigen Ergebnissen zu überprüfen, diese erforderlichenfalls richtigzustellen und unter Einbeziehung der gemäß Abs. 1 getroffenen Feststellung die von der Bundeswahlbehörde für die Regionalwahlkreise und den Landeswahlkreis gemäß § 95 nur vorläufig getroffenen Feststellungen nunmehr endgültig zu ermitteln.
-(4) Die Gesamtsumme der im Landeswahlkreis für die Parteien abgegebenen gültigen Stimmen wird anschließend durch die Anzahl der im Landeswahlkreis zu vergebenden Mandate geteilt. Die so gewonnene und in jedem Fall auf die nächstfolgende ganze Zahl zu erhöhende Zahl ist die Wahlzahl. Das Stimmenergebnis im Landeswahlkreis und die Wahlzahl sind in einem Stimmenprotokoll festzuhalten.
+(5) Danach hat die Landeswahlbehörde die gemäß Abs. 4 getroffenen Ermittlungen und die gemäß § 90 Abs. 2 übermittelten Berichte zusammenzufassen und unverzüglich der Bundeswahlbehörde bekanntzugeben. Anschließend hat die Landeswahlbehörde die auf die Bewerber der Bundesparteiliste entfallenden Vorzugsstimmen aufgrund der von den Bezirkswahlbehörden gemäß § 90 Abs. 4 übermittelten Vorzugsstimmenprotokolle zu ermitteln und in einem eigenen Vorzugsstimmenprotokoll festzuhalten.
+(6) Die Landeswahlbehörde hat auf Grund der ihr gemäß § 90 Abs. 5 übermittelten Wahlakten die von den Bezirkswahlbehörden festgestellten Wahlergebnisse der Stimmbezirke auf etwaige Irrtümer in den zahlenmäßigen Ergebnissen zu überprüfen, diese erforderlichenfalls richtigzustellen und unter Einbeziehung der gemäß Abs. 1 getroffenen Feststellung die von der Bundeswahlbehörde für die Regionalwahlkreise und den Landeswahlkreis gemäß § 95 nur vorläufig getroffenen Feststellungen nunmehr endgültig zu ermitteln.
+(7) Die Gesamtsumme der im Landeswahlkreis für die Parteien abgegebenen gültigen Stimmen wird anschließend durch die Anzahl der im Landeswahlkreis zu vergebenden Mandate geteilt. Die so gewonnene und in jedem Fall auf die nächstfolgende ganze Zahl zu erhöhende Zahl ist die Wahlzahl. Das Stimmenergebnis im Landeswahlkreis und die Wahlzahl sind in einem Stimmenprotokoll festzuhalten.
 
 ## § 97
 <!-- {"label":"§ 97","id":"NOR12013994","since":"1993-05-01"} -->
@@ -1015,17 +1019,17 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 § 97. Jede Partei erhält so viele Mandate, wie die Wahlzahl in ihrer Parteisumme im Regionalwahlkreis enthalten ist.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40148883","since":"2013-04-18","amended_by":"BGBl. I Nr. 66/2013"} -->
+<!-- {"label":"§ 98","id":"NOR40177086","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
 
 **Zuweisung der Mandate an die Regionalbewerber der Regionalparteilisten nach Maßgabe der Vorzugsstimmen, Reihung der nicht gewählten Regionalbewerber**
 § 98. (1) Die den Regionalbewerbern einer Partei gemäß § 97 vorbehaltenen Mandate werden nach den Vorschriften der Abs. 3 und 4 zugewiesen.
-(2) Zu diesem Zweck ermittelt die Landeswahlbehörde auf Grund der Vorzugsstimmenprotokolle der Bezirkswahlbehörden (§ 90 Abs. 4) und der Stimmzettel aus den ihr gemäß § 94 Abs. 3 übermittelten Wahlkuverts sowie der Stimmzettel aus den gemäß § 94 Abs. 1 ausgesonderten Wahlkuverts die Gesamtsumme der Vorzugsstimmen, die auf jeden der auf dem Stimmzettel angeführten Regionalbewerber der gewählten Parteiliste in den Regionalwahlkreisen des Landeswahlkreises entfallen sind. § 91 gilt sinngemäß. Das Ergebnis dieser Ermittlung ist für jeden Regionalwahlkreis in einem Vorzugsstimmenprotokoll festzuhalten.
+(2) Zu diesem Zweck ermittelt die Landeswahlbehörde auf Grund der Vorzugsstimmenprotokolle der Bezirkswahlbehörden (§ 90 Abs. 4) und der gemäß § 96 Abs. 4 ausgezählten Stimmzettel die Gesamtsumme der Vorzugsstimmen, die auf jeden der auf dem Stimmzettel angeführten Regionalbewerber der gewählten Parteiliste in den Regionalwahlkreisen des Landeswahlkreises entfallen sind. § 91 gilt sinngemäß. Das Ergebnis dieser Ermittlung ist für jeden Regionalwahlkreis in einem Vorzugsstimmenprotokoll festzuhalten.
 (3) Die zu vergebenden Mandate werden zunächst der Reihe nach jenen Regionalbewerbern zugewiesen, die Vorzugsstimmen im Ausmaß von mindestens 14 % der auf ihre Partei im Regionalwahlkreis entfallenden gültigen Stimmen erzielt haben. Die Reihenfolge der Zuweisung der Mandate richtet sich hierbei nach der Reihenfolge der Vorzugsstimmenzahlen eines jeden Regionalbewerbers, wobei die Reihenfolge mit der Höchstzahl der Vorzugsstimmen beginnt, der jeweils die nächstniedrigere Anzahl der Vorzugsstimmen folgt. Hätten Regionalbewerber auf die Zuweisung eines Mandates den gleichen Anspruch, so sind die Reihungsvermerke der Regionalbewerber auf der Regionalparteiliste maßgebend.
 (4) Mandate einer Partei, die auf Grund der Vorzugsstimmen nicht oder nicht zur Gänze an Regionalbewerber vergeben werden können, sind den Regionalbewerbern in der Reihenfolge zuzuweisen, in der sie auf der Regionalparteiliste angeführt sind. Hierbei bleiben Regionalbewerber außer Betracht, die bereits auf Grund ihrer Vorzugsstimmen ein Mandat zugewiesen erhalten haben.
 (5) Nicht gewählte Regionalbewerber sind für den Fall, dass ein Mandat ihrer Liste erledigt wird, zu berücksichtigen. Hierbei sind die Abs. 3 und 4 sinngemäß anzuwenden. Ist die Liste durch Tod oder durch Streichung (§ 111 Abs. 4) erschöpft, so hat die für die Berufung zuständige Landeswahlbehörde den zustellungsbevollmächtigten Vertreter der Partei, die den Landeswahlvorschlag eingebracht hat, aufzufordern, binnen 14 Tagen bekanntzugeben, welche von den auf den übrigen Regionalparteilisten des Landeswahlvorschlages aufscheinenden zu berücksichtigenden Wahlwerber im Fall der Erledigung von Mandaten von der Landeswahlbehörde auf freiwerdende Mandate zu berufen sind.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40148884","since":"2013-04-18","amended_by":"BGBl. I Nr. 66/2013"} -->
+<!-- {"label":"§ 99","id":"NOR40177087","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
 
 **Niederschrift über das erste Ermittlungsverfahren**
 § 99. (1) Die Landeswahlbehörde hat das Ergebnis des ersten Ermittlungsverfahrens in einer Niederschrift zu verzeichnen.
@@ -1033,7 +1037,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 - a) die Bezeichnung der Regionalwahlkreise, den Ort und die Zeit der Amtshandlung;
 - b) die Namen der an- und abwesenden Mitglieder der Landeswahlbehörde sowie der Vertrauenspersonen gemäß § 15 Abs. 4;
 - c) die Namen der anwesenden oder anwesend gewesenen akkreditierten Personen (§ 20a Abs. 3);
-- d) die allfälligen Feststellungen gemäß § 96 Abs. 1;
+- d) die Feststellungen gemäß § 96 Abs. 4;
 - e) das endgültig ermittelte Stimmenergebnis in den Regionalwahlkreisen in der im § 93 Abs. 2 gegliederten Form;
 - f) die Namen der von jeder Regionalparteiliste gewählten Regionalbewerber in der Reihenfolge ihrer Berufung, zutreffendenfalls unter Beifügung der Anzahl der auf sie entfallenden Vorzugsstimmen;
 - g) die Namen der zugehörigen nicht gewählten Regionalbewerber in der im § 98 Abs. 5 bezeichneten Reihenfolge.
@@ -1042,12 +1046,12 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (5) Auf Wunsch hat der Landeswahlleiter allenfalls anwesenden Wahlbeobachtern (§ 20a Abs. 1) eine von ihm unterfertigte Zusammenstellung des Stimmenergebnisses der Wahlbehörde auszufolgen.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40129368","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 100","id":"NOR40177088","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
 
 **Zweites Ermittlungsverfahren**
 **Feststellung und Bekanntgabe der Parteien, die am zweiten Ermittlungsverfahren teilnehmen**
 § 100. (1) Im zweiten Ermittlungsverfahren nehmen Parteien teil, die im ersten Ermittlungsverfahren zumindest in einem der Regionalwahlkreise ein Mandat oder im gesamten Bundesgebiet mindestens 4% der abgegebenen gültigen Stimmen erzielt haben.
-(2) Nach Einlangen aller gemäß § 96 Abs. 2 übermittelten Berichte der Landeswahlbehörden hat die Bundeswahlbehörde jene Parteien zu ermitteln, die die Voraussetzungen für die Teilnahme am zweiten Ermittlungsverfahren gemäß Abs. 1 erfüllen.
+(2) Nach Einlangen aller gemäß § 96 Abs. 5 übermittelten Berichte der Landeswahlbehörden hat die Bundeswahlbehörde jene Parteien zu ermitteln, die die Voraussetzungen für die Teilnahme am zweiten Ermittlungsverfahren gemäß Abs. 1 erfüllen.
 (3) Die nach Abs. 2 getroffenen Feststellungen sind allen Landeswahlbehörden unverzüglich auf die schnellste Art bekanntzugeben (Sofortmeldung).
 
 ## § 101
@@ -1057,17 +1061,17 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 § 101. Die im Landeswahlkreis zu vergebenden Mandate sind auf die gemäß § 100 Abs. 3 von der Bundeswahlbehörde bekanntgegebenen Parteien zu verteilen. Jede Partei erhält so viele Mandate, wie die Wahlzahl in ihrer Parteisumme im Landeswahlkreis enthalten ist, abzüglich allenfalls im ersten Ermittlungsverfahren erzielter Mandate.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR40148885","since":"2013-04-18","amended_by":"BGBl. I Nr. 66/2013"} -->
+<!-- {"label":"§ 102","id":"NOR40177089","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
 
 **Zuweisung der Mandate an die Bewerber der Landesparteilisten nach Maßgabe der Vorzugsstimmen, Reihung der nicht gewählten Bewerber**
 § 102. (1) Die den Bewerbern einer Partei gemäß § 101 vorbehaltenen Mandate werden nach den Vorschriften der Abs. 3 und 4 zugewiesen. Hierbei bleiben Bewerber außer Betracht, die bereits im ersten Ermittlungsverfahren ein Mandat zugewiesen erhalten haben.
-(2) Zu diesem Zweck ermittelt die Landeswahlbehörde auf Grund der Vorzugsstimmenprotokolle der Bezirkswahlbehörden (§ 90 Abs. 4) und der Stimmzettel aus den gemäß § 94 Abs. 1 ausgesonderten Wahlkuverts sowie der Stimmzettel aus den ihr gemäß § 94 Abs. 3 von den anderen Landeswahlbehörden übermittelten Wahlkuverts die Gesamtsumme der Vorzugsstimmen, die auf jeden der auf dem Stimmzettel angeführten Bewerber der gewählten Landesparteiliste im Landeswahlkreis entfallen sind. § 91 gilt sinngemäß. Das Ergebnis dieser Ermittlung ist in einem Vorzugsstimmenprotokoll festzuhalten.
+(2) Zu diesem Zweck ermittelt die Landeswahlbehörde auf Grund der Vorzugsstimmenprotokolle der Bezirkswahlbehörden (§ 90 Abs. 4) und der gemäß § 96 Abs. 4 ausgezählten Stimmzettel die Gesamtsumme der Vorzugsstimmen, die auf jeden der auf dem Stimmzettel angeführten Bewerber der gewählten Landesparteiliste im Landeswahlkreis entfallen sind. § 91 gilt sinngemäß. Das Ergebnis dieser Ermittlung ist in einem Vorzugsstimmenprotokoll festzuhalten.
 (3) Die zu vergebenden Mandate werden zunächst der Reihe nach jenen Bewerbern zugewiesen, die mindestens so viele Vorzugsstimmen, wie die Wahlzahl beträgt, oder Vorzugsstimmen im Ausmaß von mindestens 10 % der auf ihre Partei im Landeswahlkreis entfallenden gültigen Stimmen erzielt haben. Die Reihenfolge der Zuweisung der Mandate richtet sich hierbei nach der Reihenfolge der Vorzugsstimmenzahlen eines jeden Bewerbers, wobei die Reihenfolge mit der Höchstzahl der Vorzugsstimmen beginnt, der jeweils die nächstniedrigere Anzahl der Vorzugsstimmen folgt. Hätten Bewerber auf die Zuweisung eines Mandates den gleichen Anspruch, so sind die Reihungsvermerke der Bewerber auf der Landesparteiliste maßgebend.
 (4) Mandate einer Partei, die auf Grund der Vorzugsstimmen nicht oder nicht zur Gänze an Bewerber vergeben werden können, sind den Bewerbern in der Reihenfolge zuzuweisen, in der sie auf der Landesparteiliste angeführt sind. Hierbei bleiben Bewerber außer Betracht, die bereits auf Grund ihrer Vorzugsstimmen ein Mandat zugewiesen erhalten haben.
 (5) Nicht gewählte Bewerber sind für den Fall, daß ein Mandat ihrer Liste erledigt wird, zu berücksichtigen. Hierbei sind die Abs. 3 und 4 sinngemäß anzuwenden.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40148886","since":"2013-04-18","amended_by":"BGBl. I Nr. 66/2013"} -->
+<!-- {"label":"§ 103","id":"NOR40177090","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
 
 **Niederschrift über das zweite Ermittlungsverfahren**
 § 103. (1) Die Landeswahlbehörde hat das Ergebnis des zweiten Ermittlungsverfahrens in einer Niederschrift zu verzeichnen.
@@ -1075,11 +1079,11 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 - a) die Bezeichnung des Landeswahlkreises, den Ort und die Zeit der Amtshandlung;
 - b) die Namen der an- und abwesenden Mitglieder der Landeswahlbehörde sowie der Vertrauenspersonen gemäß § 15 Abs. 4;
 - c) die Namen der anwesenden oder anwesend gewesenen akkreditierten Personen (§ 20a Abs. 3);
-- d) die allfälligen Feststellungen gemäß § 96 Abs. 1;
+- d) die Feststellungen gemäß § 96 Abs. 4;
 - e) das endgültig ermittelte Stimmenergebnis im Landeswahlkreis in der im § 93 Abs. 2 gegliederten Form;
 - f) die Namen der von jeder Landesparteiliste gewählten Bewerber in der Reihenfolge ihrer Berufung, zutreffendenfalls unter Beifügung der Anzahl der auf sie entfallenden Vorzugsstimmen;
 - g) die Namen der zugehörigen nicht gewählten Bewerber in der im § 102 Abs. 5 bezeichneten Reihenfolge.
-(3) Der Niederschrift der Landeswahlbehörde über das zweite Ermittlungsverfahren sind die Niederschrift über das erste Ermittlungsverfahren, das Vorzugsstimmenprotokoll des Landeswahlkreises sowie das Vorzugsstimmenprotokoll gemäß § 96 Abs. 2 anzuschließen. Sie bildet samt ihren Beilagen den Wahlakt über das zweite Ermittlungsverfahren.
+(3) Der Niederschrift der Landeswahlbehörde über das zweite Ermittlungsverfahren sind die Niederschrift über das erste Ermittlungsverfahren, das Vorzugsstimmenprotokoll des Landeswahlkreises sowie das Vorzugsstimmenprotokoll gemäß § 96 Abs. 4 anzuschließen. Sie bildet samt ihren Beilagen den Wahlakt über das zweite Ermittlungsverfahren.
 (4) Die Niederschrift ist von den Mitgliedern der Landeswahlbehörde zu unterfertigen. Wird sie nicht von allen Mitgliedern unterfertigt, so ist der Grund hierfür anzugeben.
 (5) Auf Wunsch hat der Landeswahlleiter allenfalls anwesenden Wahlbeobachtern (§ 20a Abs. 1) eine von ihm unterfertigte Zusammenstellung des Stimmenergebnisses der Wahlbehörde auszufolgen.
 
@@ -1090,11 +1094,11 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 § 104. Hierauf hat die Landeswahlbehörde der Bundeswahlbehörde die endgültig ermittelten Ergebnisse in den Regionalwahlkreisen in der nach § 99 Abs. 2 lit. e und f sowie im Landeswahlkreis in der nach § 103 Abs. 2 lit. e und f bezeichneten Form unverzüglich bekanntzugeben (Sofortmeldung).
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40116272","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
+<!-- {"label":"§ 105","id":"NOR40177091","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
 
 **Verlautbarung der Wahlergebnisse, Übermittlung der Wahlakten**
 § 105. (1) Die Landeswahlbehörde hat sodann die endgültig ermittelten Stimmenergebnisse im Landeswahlkreis und in den Regionalwahlkreisen, die Namen der gewählten und nicht gewählten Bewerber der Landesparteiliste und der Regionalparteilisten sowie die Zahl der nicht zugewiesenen Mandate zu verlautbaren. Die Verlautbarung hat an der Amtstafel des Amtes der Landesregierung und im Internet zu erfolgen. Die Verlautbarung hat auch den Zeitpunkt zu enthalten, an dem sie an der Amtstafel angeschlagen wurde.
-(2) Die Wahlakten der Landeswahlbehörde sind hierauf unverzüglich der Bundeswahlbehörde unter Verschluß einzusenden oder mit Boten zu übermitteln.
+(2) Die Wahlakten der Landeswahlbehörde sind hierauf unverzüglich der Bundeswahlbehörde unter Verschluss zu übermitteln.
 
 ## § 106
 <!-- {"label":"§ 106","id":"NOR40148887","since":"2013-04-18","amended_by":"BGBl. I Nr. 66/2013"} -->
@@ -1129,10 +1133,10 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (8) Übersteigt die so für eine Partei ermittelte Gesamtmandatszahl die Summe der dieser Partei im ersten und im zweiten Ermittlungsverfahren zugefallenen Mandate, so erhält sie soviele weitere Mandate zugewiesen, wie dieser Differenz entspricht.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40148888","since":"2013-04-18","amended_by":"BGBl. I Nr. 66/2013"} -->
+<!-- {"label":"§ 108","id":"NOR40177092","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
 
 **Zuweisung an die Bewerber, Niederschrift, Verlautbarung**
-§ 108. (1) Die Bundeswahlbehörde hat zunächst die auf die Bewerber der Bundeswahlvorschläge entfallenden Vorzugsstimmen aufgrund der von den Landeswahlbehörden gemäß § 96 Abs. 2 übermittelten Vorzugsstimmenprotokolle zu ermitteln und in einem eigenen Vorzugsstimmenprotokoll festzuhalten.
+§ 108. (1) Die Bundeswahlbehörde hat zunächst die auf die Bewerber der Bundeswahlvorschläge entfallenden Vorzugsstimmen aufgrund der von den Landeswahlbehörden gemäß § 96 Abs. 5 übermittelten Vorzugsstimmenprotokolle zu ermitteln und in einem eigenen Vorzugsstimmenprotokoll festzuhalten.
 (2) Die im dritten Ermittlungsverfahren zugeteilten Mandate (§ 107) werden zunächst der Reihe nach jenen Bewerbern zugewiesen, die im Bundesgebiet Vorzugsstimmen im Ausmaß von mindestens 7 % der auf ihre Partei entfallenden gültigen Stimmen erzielt haben. Die Reihenfolge der Zuweisung der Mandate richtet sich hierbei nach der Reihenfolge der Vorzugsstimmenzahlen eines jeden Bewerbers, wobei die Reihenfolge mit der Höchstzahl der Vorzugsstimmen beginnt, der jeweils die nächstniedrigere Anzahl der Vorzugsstimmen folgt. Hätten Bewerber auf die Zuweisung eines Mandates den gleichen Anspruch, so sind die Reihungsvermerke der Bewerber auf der Bundesparteiliste maßgebend.
 (3) Mandate einer Partei, die auf Grund der Vorzugsstimmen nicht oder nicht zur Gänze an Bewerber vergeben werden können, werden den Bewerbern der Parteien in der Reihenfolge der Bundesparteiliste zugewiesen. Hierbei bleiben Bewerber außer Betracht, die bereits auf Grund ihrer Vorzugsstimmen ein Mandat zugewiesen erhalten haben. Nicht gewählte Bewerber sind für den Fall, dass ein Mandat ihrer Liste auf dem Bundeswahlvorschlag erledigt wird, zu berücksichtigen. Hierbei bestimmt sich die Reihenfolge ihrer Berufung nach der Reihenfolge auf der Bundesparteiliste.
 (4) Die Bundeswahlbehörde hat das Ergebnis ihrer Feststellungen im dritten Ermittlungsverfahren wie folgt zusammenzufassen:
@@ -1153,11 +1157,11 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 § 109. Ist ein Bewerber auf mehreren Wahlvorschlägen (Landeswahlvorschläge, Bundeswahlvorschlag) gewählt, so hat er sich binnen 48 Stunden nach der letzten Verlautbarung des Wahlergebnisses (§§ 105 Abs. 1 und 108 Abs. 4), aus der sich seine Doppelwahl ergibt, bei der Bundeswahlbehörde schriftlich zu erklären, für welchen Wahlvorschlag er sich entscheidet. Trifft innerhalb der obigen Frist eine Erklärung des Doppeltgewählten nicht ein, so entscheidet für ihn die Bundeswahlbehörde. Die von der Entscheidung berührten Wahlbehörden sind hiervon in Kenntnis zu setzen.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR12014007","since":"1993-05-01"} -->
+<!-- {"label":"§ 110","id":"NOR40177093","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
 
 **4. Abschnitt**
 **Einsprüche gegen ziffernmäßige Ermittlungen**
-§ 110. (1) Dem zustellungsbevollmächtigten Vertreter einer Partei steht es frei, gegen die ziffernmäßigen Ermittlungen einer Landeswahlbehörde innerhalb von drei Tagen nach der gemäß § 105 Abs. 1 erfolgten Verlautbarung, gegen die ziffernmäßigen Ermittlungen der Bundeswahlbehörde innerhalb von drei Tagen nach der gemäß § 108 Abs. 4 erfolgten Verlautbarung bei der Bundeswahlbehörde schriftlich Einspruch zu erheben.
+§ 110. (1) Dem zustellungsbevollmächtigten Vertreter einer Partei steht es frei, gegen die ziffernmäßigen Ermittlungen einer Landeswahlbehörde innerhalb von drei Tagen nach der gemäß § 105 Abs. 1 erfolgten Verlautbarung, gegen die ziffernmäßigen Ermittlungen der Bundeswahlbehörde innerhalb von drei Tagen nach der gemäß § 108 Abs. 6 erfolgten Verlautbarung bei der Bundeswahlbehörde schriftlich Einspruch zu erheben.
 (2) In den Einsprüchen ist hinreichend glaubhaft zu machen, warum und inwiefern die ziffernmäßigen Ermittlungen der Landeswahlbehörde oder der Bundeswahlbehörde nicht den Bestimmungen dieses Bundesgesetzes entsprechen. Fehlt diese Begründung, so kann der Einspruch ohne weitere Überprüfung abgewiesen werden.
 (3) Wird ein hinlänglich begründeter Einspruch erhoben, so überprüft die Bundeswahlbehörde auf Grund der ihr vorliegenden Schriftstücke das Wahlergebnis. Ergibt sich aus diesen Schriftstücken die Unrichtigkeit der Ermittlung, so hat die Bundeswahlbehörde sofort das Ergebnis der betroffenen Ermittlungen richtigzustellen, die Verlautbarung der Landeswahlbehörde und der Bundeswahlbehörde zu widerrufen und das richtige Ergebnis zu verlautbaren.
 (4) Gibt die Überprüfung keinen Anlaß zur Richtigstellung der Ermittlungen, so hat die Bundeswahlbehörde den Einspruch abzuweisen.
@@ -1243,14 +1247,14 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 § 119. Gibt ein Wahlkartenwähler vor einer der im § 118 Abs. 2 angeführten Wahlbehörden seine Stimme ab, so hat der Wahlleiter dem Wahlkartenwähler neben dem amtlichen Stimmzettel das in der Wahlkarte befindliche Wahlkuvert zu übergeben und den Wahlkartenwähler auf die bei der Stimmabgabe zu beachtenden Vorschriften des § 68 aufmerksam zu machen. Für die Stimmabgabe im Ausland ist § 60 sinngemäß anzuwenden.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40129371","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 120","id":"NOR40177094","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
 
 **Übermittlung der Stimmen von Wahlkartenwählern**
 § 120. (1) Die Sprengel- und Gemeindewahlbehörden haben in den Wahlkreisen, in denen das Wahlverfahren nicht aufgehoben wurde, die Namen der Wahlkartenwähler im Abstimmungsverzeichnis und die Zahl der von Wahlkartenwählern abgegebenen Wahlkuverts, geordnet nach den Wahlkreisen, aus denen die Wahlkuverts stammen, in einer Niederschrift festzuhalten. Die Wahlkuverts der Wahlkartenwähler sind der Niederschrift ungeöffnet anzuschließen. Die Niederschrift bildet mit dem Abstimmungsverzeichnis und den Wahlkuverts der Wahlkartenwähler den Wahlakt der örtlichen Wahlbehörde.
 (2) Die im Abs. 1 angeführten Sprengelwahlbehörden außerhalb von Wien haben den Sprengelwahlakt der Gemeindewahlbehörde zu übermitteln. Die zuständige Gemeindewahlbehörde hat die in den Sprengelwahlakten und in ihrem Wahlakt enthaltenen Wahlkuverts zu entnehmen, sie nach Wahlkreisen zu ordnen und in einer Niederschrift die Anzahl der für jeden Wahlkreis abgegebenen Wahlkuverts zu beurkunden. Die Wahlkuverts sind sodann ungeöffnet mit einem Schreiben, in dem die Anzahl der übermittelten Wahlkuverts anzuführen ist, der Landeswahlbehörde, aus deren Bereich die Wahlkuverts stammen, in einem versiegelten Umschlag auf die schnellstmögliche Art nachweislich zu übermitteln.
 (3) Die Sprengelwahlbehörden in Wien, in denen das Wahlverfahren nicht aufgehoben wurde, haben die Wahlkuverts von Wahlkartenwählern an die gemäß Abs. 2 zuständige Landeswahlbehörde in einem versiegelten Umschlag zu übersenden. Die Übermittlung hat an die Landeswahlbehörde in Wien im Weg des Magistrates der Stadt Wien, an die übrigen Landeswahlbehörden auf die schnellstmögliche Art nachweislich zu erfolgen.
 (4) Die vorstehenden Bestimmungen finden nur dann Anwendung, wenn bei einer in den Abs. 1 bis 3 angeführten örtlichen Wahlbehörde Wahlkartenwähler ihr Wahlrecht ausgeübt haben. Wurde während der Wahlzeit von Wahlkartenwählern kein Wahlkuvert abgegeben, so ist dies in einer Niederschrift festzuhalten.
-(5) Für die Behandlung der Wahlkuverts von Wahlkartenwählern aus dem Ausland durch die Landeswahlbehörden ist § 96 Abs. 1 sinngemäß anzuwenden.
+(5) Für die Behandlung der Wahlkuverts von Wahlkartenwählern aus dem Ausland durch die Landeswahlbehörden ist § 96 Abs. 2 sinngemäß anzuwenden.
 (6) Die Landeswahlbehörden, in deren Bereich das Wahlverfahren aufgehoben wurde, haben zunächst die Zahl der ihnen von den örtlichen Wahlbehörden übermittelten Wahlkuverts von Wahlkartenwählern aus anderen Wahlkreisen, geordnet nach den Wahlkreisen, aus denen die Wahlkuverts stammen, in einer Niederschrift zu beurkunden. Die Wahlkuverts dieser Wahlkartenwähler sind sodann ungeöffnet mit einem Schreiben, in dem die Anzahl der übermittelten Wahlkuverts anzuführen ist, der Landeswahlbehörde, aus deren Bereich die Wahlkuverts stammen, in einem versiegelten Umschlag auf dem schnellsten Weg zu übersenden.
 
 ## § 121
@@ -1319,6 +1323,12 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 **Verweisungen**
 § 127a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
+## § 127b
+<!-- {"label":"§ 127b","id":"NOR40177097","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
+
+**Übergangsbestimmung**
+§ 127b. Ergeben sich aus § 14 Abs. 3 Änderungen in der Zusammensetzung von Wahlbehörden, so ist analog zu § 19 Abs. 6 vorzugehen.
+
 ## § 128
 <!-- {"label":"§ 128","id":"NOR40129377","since":"2011-07-08","amended_by":"BGBl. I Nr. 43/2011"} -->
 
@@ -1326,7 +1336,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 § 128. Mit der Vollziehung des § 1 Abs. 2 und 3 ist die Bundesregierung, mit der Vollziehung des § 20a Abs. 1, 2, 3 und 8 ist der Bundesminister für europäische und internationale Angelegenheiten, hinsichtlich des Abs. 8 im Einvernehmen mit dem Bundesminister für Inneres, und mit der Vollziehung des § 125 ist der Bundesminister für Finanzen betraut. Mit der Vollziehung der übrigen Bestimmungen ist der Bundesminister für Inneres, hinsichtlich des § 22 im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich der §§ 20a Abs. 4, 39 Abs. 1, 52 Abs. 7, 76 Abs. 3 und 87 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und hinsichtlich des § 60 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung und Sport betraut.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR40166614","since":"2014-12-30","amended_by":"BGBl. I Nr. 101/2014"} -->
+<!-- {"label":"§ 129","id":"NOR40177095","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
 
 **Inkrafttreten**
 § 129. (1) Dieses Bundesgesetz tritt mit 1. Mai 1993 in Kraft.
@@ -1343,6 +1353,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 (5) Die §§ 39 Abs. 3 und 4, 42 Abs. 1, 46 Abs. 2 und 3, 47, 48 Abs. 1 und 2, 49 Abs. 1, 3 und 8, 50 Abs. 1 und 2, 54, 75 Abs. 1 und 2, 76 Abs. 1, 79 Abs. 1 und 2, 81 Abs. 1 Z 7 und 8, 82 Abs. 2, 83 Abs. 1 Z 5 und 6, 84 Abs. 6, 86 Abs. 2, 90 Abs. 4, 96 Abs. 2, 98 Abs. 3, 99 Abs. 2 lit. f, 102 Abs. 3, 103 Abs. 2 lit. f und Abs. 3, 106 Abs. 2, 106 Abs. 6, 7 und 8, 108 sowie die Anlagen 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2013 treten mit XX.XX.201X in Kraft.
 (6) Die § 12 Abs. 5, § 20a Z 5 (Anm.: richtig: § 20a Abs. 4 Z 5), § 25 Abs. 2 bis 5, § 26 Abs. 1, das Wort „Berichtigungsanträge“ in der Überschrift zu § 28, § 28, § 29, die Wortfolge „Entscheidung über Berichtigungsanträge“ in der Überschrift zu § 30, § 30, das Wort „Beschwerden“ in der Überschrift zu § 32, § 32, die Wortfolge „Behandlung der nach dem Wählerevidenzgesetz 1973 erhobenen Berichtigungsanträge und Beschwerden“ in der Überschrift zu § 33, § 33, § 34 Abs. 1 und § 35 Abs. 2 in der Fassung BGBl. I Nr. 115/2013 treten mit 1. Jänner 2014 in Kraft.
 (7) § 1 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2014 tritt mit 1. Jänner 2015 in Kraft.
+(8) Die §§ 39 Abs. 1 und 3, 60, 70 Abs. 3, 85 Abs. 2 lit. k, 85 Abs. 3 lit. c, i und k, 85 Abs. 9, 86 Abs. 1, 88, 89, 90 Abs. 1, 2 und 8, 92, 94 Abs. 1 und 3, 95 Abs. 1 und 2, 96, 98 Abs. 2, 99 Abs. 2 lit. d, 100 Abs. 2, 102 Abs. 2, 103 Abs. 2 lit. d, 103 Abs. 3, 105 Abs. 2, 108 Abs. 1, 110 Abs. 1, 120 Abs. 5, 127b samt Überschrift, 129 Abs. 8 sowie die Anlage 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2015 treten mit 1. Jänner 2016 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40143425","since":"2013-01-01","amended_by":"BGBl. I Nr. 106/2012"} -->
@@ -1396,12 +1407,12 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 /Dokumente/Bundesnormen/NOR40129375/image001.jpg
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40152592","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"Anl. 3","id":"NOR40177098","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
 
-**Anlage 3, Vorderseite Papierfarbe: weiß**
-/Dokumente/Bundesnormen/NOR40152592/image001.png
-**Anlage 3, Rückseite**
-/Dokumente/Bundesnormen/NOR40152592/image002.png
+| Anlage 3, Vorderseite | Papierfarbe: weiß |
+/Dokumente/Bundesnormen/NOR40177098/image001.png
+| Anlage 3, Rückseite | Papierfarbe: weiß |
+/Dokumente/Bundesnormen/NOR40177098/image002.png
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40116280","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
