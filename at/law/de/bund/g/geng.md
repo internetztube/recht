@@ -588,12 +588,6 @@ Mitglieder des Vorstandes und Liquidatoren, welche den Vorschriften der §§. 79
 (1) (Aufgehoben durch BGBl. Nr. 10/1991, Art. V Z 10.)
 (2) Die Nichtbefolgung der in den §§. 14, 22 (3. Absatz), 34 (2. Absatz), 35 (1. Absatz). 49, 61-69, 71 und 77 (3. Absatz) dieses Gesetzes enthaltenen Vorschriften, sowie Unrichtigkeiten in den durch dieses Gesetz angeordneten Nachweisungen und Mittheilungen sind von dem Handelsgerichte an den Mitgliedern des Vorstandes und Aufsichtsrathes, beziehungsweise den Liquidatoren mit Ordnungsstrafen bis zu 3 500 Euro zu ahnden. Auch diese Ordnungsstrafen gleichwie die im §. 29 und im §. 35 (2. Absatz) erwähnten Geldstrafen fließen in den Armenfond des Ortes, an welchem die Genossenschaft ihren Sitz hat und können nicht in Arreststrafen umgeändert werden.
 
-## § 89
-<!-- {"label":"§ 89","id":"NOR40078743","since":"2006-08-18"} -->
-
-§ 89. (1) Mitglieder des Vorstandes und des Aufsichtsrates, ferner Liquidatoren und sonstige Beauftragte der Genossenschaft, welche in den Generalversammlungsprotokollen, in den Rechnungsabschlüssen, Bilanzen und Geschäftsberichten, in dem Register der Mitglieder (§ 14), sowie in den durch § 35 angeordneten Mitteilungen falsche oder in irreführender Weise unzureichende Angaben machen oder bestätigen, sind, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(2) Das Strafverfahren obliegt den Gerichtshöfen erster Instanz.
-
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12019953","since":"1873-07-01"} -->
 
