@@ -1,0 +1,319 @@
+---
+title: "Kleine Versicherungsvereine Rechnungslegungsverordnung"
+short: "kV-RLV"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 168/2015"
+source_id: "20009217"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Kleine Versicherungsvereine Rechnungslegungsverordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40172029","since":"2016-01-01"} -->
+
+**Jahresabschluss**
+§ 1. (1) Der Jahresabschluss hat bei kleinen Versicherungsvereinen gemäß § 5 Z 4 VAG 2016,
+- 1. die ausschließlich den Betrieb der Tierversicherung zum Gegenstand haben, aus der Vermögensübersicht und der Erfolgsrechnung, und bei jenen,
+- 2. die nicht unter Z 1 fallen, aus der Bilanz und der Gewinn- und Verlustrechnung
+zu bestehen.
+(2) Der Jahresabschluss ist unter Beachtung der in der Anlage enthaltenen Formblätter zu erstellen. Sind für den Jahresabschluss amtliche Nachweisungen aufgelegt, so sind diese zu verwenden.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40172030","since":"2016-01-01"} -->
+
+**Feststellung des Jahresabschlusses und Verteilung des Jahresüberschusses**
+§ 2. (1) Die Verhandlung des obersten Organs über den Jahresabschluss ist mit der Verhandlung über die Verteilung des Jahresüberschusses und über die Entlastung der Mitglieder des Vorstands und, wenn ein solcher bestellt ist, des Aufsichtsrates zu verbinden.
+(2) Der Vorstand hat dem obersten Organ einen Vorschlag über die Verteilung des Jahresüberschusses vorzulegen (§ 47 VAG 2016). Das oberste Organ hat in den ersten fünf Monaten des Geschäftsjahres über die Verteilung eines sich aus dem vorangegangenen Geschäftsjahr ergebenden Jahresüberschusses zu beschließen. Weicht der Beschluss des obersten Organs vom Vorschlag des Vorstands ab, so hat dieser eine dadurch erforderliche Änderung des Jahresabschlusses vorzunehmen.
+(3) Über die Versammlung des obersten Organs, die die Verhandlung des Jahresabschlusses zum Gegenstand hat, ist eine Niederschrift aufzunehmen, die
+- 1. das Datum und den Ort der Versammlung;
+- 2. die Feststellung der Beschlussfähigkeit;
+- 3. die Tagesordnungspunkte;
+- 4. den Lagebericht und den Bericht der Prüfer, wenn diese mündlich erstattet wurden;
+- 5. den wesentlichen Inhalt der Beratung über die Tagesordnungspunkte und die hierüber gefassten Beschlüsse;
+- 6. außerhalb der Tagesordnung von den Mitgliedern des obersten Organs vorgebrachte Wünsche, Anregungen und Beschwerden
+zu enthalten hat.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40172031","since":"2016-01-01"} -->
+
+**Prämienüberträge**
+§ 3. (1) Bei der Ermittlung der Prämienüberträge gemäß § 151 VAG 2016 stellt die Methode, die annimmt, dass die Prämien jeweils monatsmittig fällig sind (1/24 Methode), ein gemäß § 151 Abs. 2 VAG 2016 zulässiges Näherungsverfahren dar.
+(2) Als Anteil der Rückversicherer an den Prämienüberträgen ist derjenige Teil der abgegebenen Prämien auszuweisen, der sich auf einen nach dem Ende des Geschäftsjahres liegenden Zeitraum bezieht. Falls sich bei zeitlicher Abgrenzung dieser Prämien ein höherer Anteil der Rückversicherer an den Prämienüberträgen ergibt, ist dieser nur anzusetzen, wenn die Auflösung des Rückversicherungsvertrags im Zeitpunkt der Bilanzerstellung bereits feststeht.
+(3) Kostenabschläge von den Prämienüberträgen sind zulässig, dürfen jedoch höchstens 15% betragen. Darüber hinaus ist eine weitere Aktivierung von Aufwendungen für den Versicherungsabschluss unzulässig.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40172032","since":"2016-01-01"} -->
+
+**Rückstellung für schwebende (offene) Versicherungsleistungen**
+§ 4. (1) Die Rückstellung für schwebende (offene) Versicherungsleistungen hat auch die nach Erfahrungswerten gebildeten Rückstellungen für die dem Geschäftsjahr bedingungsgemäß zuzuordnenden Versicherungsfälle zu umfassen, wenn damit zu rechnen ist, dass diese zu einem späteren Zeitpunkt zu einer Leistungsverpflichtung führen werden.
+(2) Wenn im Fall der Einzelbewertung auf Grund von Erfahrungswerten Anlass zur Annahme besteht, dass die im Zeitpunkt der Erstellung des Jahresabschlusses vorliegenden Informationen nicht ausreichen, um alle größeren Schäden erfassen zu können, so ist die Rückstellung für noch nicht abgewickelte Versicherungsfälle um einen pauschalen Sicherheitszuschlag für nicht erkannte größere Schäden zu ergänzen.
+(3) Die Rückstellung für schwebende (offene) Versicherungsleistungen für übernommenes Mitversicherungsgeschäft ist grundsätzlich nach den Meldungen des führenden Versicherers zu bilden. Liegen keine ausreichenden Meldungen vor, ist die Rückstellung unter Beachtung von Erfahrungswerten zu schätzen. Die vom führenden Versicherer gemeldeten Rückstellungsbeträge sind um Sicherheitszuschläge zu ergänzen, wenn auf Grund von Erfahrungswerten Anlass zur Annahme besteht, dass die gemeldeten Beträge nicht ausreichen, um alle bis zum Bilanzstichtag entstandenen Schäden einschließlich der Spätschäden zu decken.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40172033","since":"2016-01-01"} -->
+
+**Rückstellung für erfolgsabhängige Prämienrückerstattung**
+§ 5. In der Rückstellung für erfolgsabhängige Prämienrückerstattung sind die nach der Satzung oder nach den Versicherungsbedingungen für Begünstigte zu Lasten des Geschäftsjahresergebnisses für diesen Zweck rückzustellenden Beträge auszuweisen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40172034","since":"2016-01-01"} -->
+
+**Rückstellung für erfolgsunabhängige Prämienrückerstattung**
+§ 6. (1) In der Rückstellung für erfolgsunabhängige Prämienrückerstattung sind die Rückstellungen für die vertraglich eingeräumten Prämienrückerstattungen auszuweisen, soweit diese eine Teilrückerstattung von Prämien auf Grund des Verlaufes einzelner Verträge darstellen.
+(2) In dieser Rückstellung sind nicht nur die Rückgewährbeträge, die im Geschäftsjahr nach dem Abschlussstichtag auszuzahlen oder gegen Prämien zu verrechnen sind, sondern auch Anwartschaften auf Rückgewährbeträge, die auf Grund des Schadenverlaufes vor dem Bilanzstichtag in späteren Jahren bei Fortdauer des guten Schadenverlaufs zu vergüten sein werden, zu berücksichtigen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40172035","since":"2016-01-01"} -->
+
+**Abgegrenzte Versicherungsleistungen und Aufwendungen für Versicherungsfälle**
+§ 7. (1) Die abgegrenzten Versicherungsleistungen haben die Schadenzahlungen einschließlich Erhebung und Abwehr abzüglich Regresseingänge und andere Erstattungsleistungen sowie die Veränderung der Rückstellung für schwebende (offene) Versicherungsleistungen im Geschäftsjahr zu umfassen.
+(2) Die Aufwendungen für Versicherungsfälle haben die Schadenzahlungen einschließlich Erhebung und Abwehr abzüglich Regresseingänge und andere Erstattungsleistungen, die Veränderung der Rückstellung für schwebende (offene) Versicherungsleistungen im Geschäftsjahr sowie die Aufwendungen für die Regulierung und Verhütung der Versicherungsfälle zu umfassen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40172036","since":"2016-01-01"} -->
+
+**Abgegrenzte Prämien**
+§ 8. (1) Die abgegrenzten Prämien haben den verrechneten Prämien unter Berücksichtigung der Veränderung durch Prämienabgrenzung zu entsprechen.
+(2) Die verrechneten Prämien haben die vorgeschriebenen Prämien ohne Einbeziehung der Versicherungs- und Feuerschutzsteuer zuzüglich der Nebenleistungen der Versicherungsnehmer, vermindert um die im Geschäftsjahr stornierten Prämien zu umfassen. Kostenersätze, die von den Aufwendungen für den Versicherungsbetrieb abzusetzen sind, zählen nicht zu den Nebenleistungen der Versicherungsnehmer.
+(3) Im Mitversicherungsgeschäft haben die verrechneten Prämien den von den führenden Versicherern mitgeteilten Prämien zu entsprechen.
+(4) Die Veränderung durch Prämienabgrenzung hat sich aus folgenden Bestandteilen zusammenzusetzen:
+- 1. Veränderung der Prämienüberträge;
+- 2. Veränderung des Aktivums für noch nicht verrechnete Prämien im Falle von Prämien, die das Geschäftsjahr betreffen, jedoch erst im kommenden Geschäftsjahr vorgeschrieben werden, und
+- 3. Veränderung der Stornorückstellung.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40172037","since":"2016-01-01"} -->
+
+**Ausweis bestimmter Vertragsverhältnisse**
+§ 9. (1) Versicherungsverhältnisse, die im Verhältnis der Versicherer untereinander gleich der Mitversicherung gestaltet sind, ohne gegenüber dem Versicherungsnehmer als solche ausgewiesen zu werden („Anteil indirekte wie direkte Beteiligung“), sind für Zwecke der Rechnungslegung wie Rückversicherungsverhältnisse zu behandeln. Ein gesonderter Ausweis unter „Anteil indirekte wie direkte Beteiligung“ ist vorzunehmen, wenn dieser Posten in den Formblättern angeführt ist.
+(2) Abweichend von Abs. 1 sind indirekte wie direkte Beteiligungen für Zwecke der Rechnungslegung wie Mitversicherungsverhältnisse zu behandeln, wenn schriftlich vereinbart ist, dass
+- 1. für den Fall der Insolvenz des führenden Versicherungsunternehmens alle mitbeteiligten Versicherungsunternehmen dem Versicherten einen Direktanspruch eingeräumt und sich zur entsprechenden Information der Versicherten bei Insolvenz des führenden Versicherungsunternehmens verpflichtet haben und
+- 2. sich alle mitbeteiligten Versicherungsunternehmen verpflichtet haben, der Masse des führenden Versicherungsunternehmens die von diesem erbrachte Versicherungsleistung entsprechend den vereinbarten Beteiligungsquoten zu ersetzen.
+Der einzuräumende Direktanspruch hat den jeweiligen Mitversicherungsanteil abzüglich des gegenüber der Masse zu leistenden Betrages zu umfassen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40172038","since":"2016-01-01"} -->
+
+**Lagebericht**
+§ 10. (1) Im Lagebericht sind die Entwicklung der Prämien, der Versicherungsleistungen und der übrigen Aufwendungen, die Rückversicherungsverhältnisse sowie die finanziellen Verhältnisse des kleinen Versicherungsvereins darzustellen.
+(2) Der Lagebericht kann mündlich an die Versammlung des obersten Organs, die die Verhandlung des Jahresabschlusses zum Gegenstand hat, erstattet werden, sofern nicht durch die Satzung anderes bestimmt ist.
+(3) Der Bericht der Rechnungsprüfer über die Tätigkeit und die getroffenen Feststellungen ist an den Lagebericht anzuschließen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40172039","since":"2016-01-01"} -->
+
+**Bericht an die FMA**
+§ 11. Der FMA sind vorzulegen:
+- 1. der Jahresabschluss, versehen mit der eigenhändigen Unterschrift sämtlicher Mitglieder des Vorstands,
+- 2. der Lagebericht und der Bericht der Prüfer, sofern diese nicht mündlich erstattet wurden,
+- 3. das Protokoll über die Versammlung des obersten Organs, in der der Jahresabschluss verhandelt wurde, versehen mit der eigenhändigen Unterschrift des Vorsitzenden und
+- 4. Bestätigungen der Kreditinstitute über die zum Ende des Geschäftsjahres bestehenden Guthaben und Wertpapierdepots des kleinen Versicherungsvereins.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40172040","since":"2016-01-01"} -->
+
+§ 12. (1) Der FMA sind vorzulegen:
+- 1. Aufgliederungen und Nachweisungen über die einzelnen Posten der Aktiv- und Passivseite, Prämien, die Versicherungsleistungen und den Finanzerfolg,
+- 2. statistische Angaben über die Anzahl der Mitglieder, die Anzahl der Versicherungsverträge, die Gesamtversicherungssumme, die Löhne und Gehälter, die Provisionen, die Anzahl der erledigten und nichterledigten Versicherungsfälle und
+- 3. die Ermittlung des Eigenmittelerfordernisses, Einzelheiten zur Sicherheitsrücklage und zu anderen Eigenmittelbestandteilen.
+(2) Die Meldungen sind unter Einhaltung der von der FMA aufgelegten Datenliste elektronisch zu übermitteln. Dabei sind die amtlich festgelegten Datenmerkmale einschließlich des Datensatzaufbaues zu beachten.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40172041","since":"2016-01-01"} -->
+
+§ 13. (1) Das Geschäftsjahr der kleinen Versicherungsvereine entspricht dem Kalenderjahr. Das Geschäftsjahr der kleinen Versicherungsvereine, die ausschließlich die Tierversicherung zum Gegenstand haben, kann vom Kalenderjahr abweichen und am 31. Oktober enden.
+(2) Die Vorlage der in den §§ 11 und 12 angeführten Berichtsteile hat grundsätzlich unverzüglich,
+- 1. bei kleinen Versicherungsvereinen, die ausschließlich die Tierversicherung zum Gegenstand haben und deren Geschäftsjahr am 31. Oktober endet, spätestens jedoch am 15. Mai des dem Geschäftsjahr folgenden Jahres,
+- 2. bei kleinen Versicherungsvereinen, deren Geschäftsjahr am 31. Dezember endet, spätestens jedoch am 15. Juli des dem Geschäftsjahr folgenden Jahres
+zu erfolgen.
+(3) Auf Antrag kann die FMA in begründeten Fällen die Fristen gemäß Abs. 2 erstrecken.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40172042","since":"2016-01-01"} -->
+
+**Inkrafttreten**
+§ 14. Diese Verordnung tritt mit 1. Jänner 2016 in Kraft und ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40172043","since":"2016-01-01"} -->
+
+**Anlage**
+**Formblatt 1**
+**(Bilanz von kleinen Versicherungsvereinen gemäß § 1 Abs. 1 Z 2)**
+**BILANZ**
+Aktivseite
+- 1. Kassenbestand und Schecks
+- 2. Kapitalanlagen
+  - 2.1 Guthaben bei Kreditinstituten
+  - 2.2 Schuldverschreibungen und andere Geld- und Kapitalmarktpapiere
+  - 2.3 Aktien und andere Anteile mit schwankendem Ertrag
+  - 2.4 Anteile an OGAW und anderen gemeinschaftlichen Kapitalanlagen
+  - 2.5 Darlehensforderungen
+  - 2.6 Grundstücke und Bauten (nicht eigengenutzt)
+  - 2.7 Grundstücke und Bauten (eigengenutzt)
+  - 2.8 Sonstige Kapitalanlagen
+Summe Kapitalanlagen
+- 3. Forderungen
+  - 3.1 an Mitglieder
+    - 3.1.1 Prämienforderungen
+    - 3.1.2 Nachschussforderungen
+  - 3.2 an Versicherungsunternehmen
+    - 3.2.1 aus Forderungen aus dem Rückversicherungsgeschäft
+    - 3.2.2 aus indirekter wie direkter Beteiligung
+    - 3.2.3 aus echter Mitversicherung
+  - 3.3 Sonstige Forderungen
+Summe Forderungen
+- 4. Andere Vermögenswerte
+  - 4.1 Betriebs- und Geschäftsausstattung
+  - 4.2 Sonstige Aktiva
+Summe andere Vermögenswerte
+- 5. Rechnungsabgrenzungsposten
+Gesamtsumme der Aktivseite
+Passivseite
+- 1. Rücklagen
+  - 1.1 Sicherheitsrücklage
+  - 1.2 Risikorücklage
+  - 1.3 Sonstige Rücklagen
+Summe Rücklagen
+- 2. Versicherungstechnische Rückstellungen
+  - 2.1 Prämienüberträge
+Anteil der Rückversicherer
+Eigenbehalt
+  - 2.2 Rückstellung für schwebende (offene) Versicherungsleistungen
+Anteil der Rückversicherer
+Eigenbehalt
+  - 2.3 Rückstellung für Prämienrückerstattung
+Anteil der Rückversicherer
+Eigenbehalt
+Summe versicherungstechnische Rückstellungen im Eigenbehalt
+- 3. Andere Rückstellungen
+  - 3.1 Vorsorge für Abfertigungen
+  - 3.2 Vorsorge für Pensionen
+  - 3.3 Sonstige Rückstellungen
+Summe andere Rückstellungen
+- 4. Verbindlichkeiten
+  - 4.1 gegenüber Mitgliedern aus Prämienvorauszahlungen
+  - 4.2 gegenüber Versicherungsunternehmen
+    - 4.2.1 aus dem Rückversicherungsgeschäft
+    - 4.2.2 aus indirekter wie direkter Beteiligung
+    - 4.2.3 aus echter Mitversicherung
+  - 4.3 Sonstige Verbindlichkeiten
+Summe Verbindlichkeiten
+- 5. Rechnungsabgrenzungsposten
+Gesamtsumme der Passivseite
+**Formblatt 2**
+**(Gewinn- und Verlustrechnung von kleinen Versicherungsvereinen gemäß § 1 Abs. 1 Z 2)**
+**GEWINN- UND VERLUSTRECHNUNG**
+- 1. Prämien
+  - 1.1 Abgegrenzte Prämien (einschließlich Nebenleistungen)
+  - 1.2 Anteil indirekte wie direkte Beteiligung
+  - 1.3 Anteil echte Mitversicherung
+  - 1.4 Anteil der Rückversicherer
+Abgegrenzte Eigenbehaltsprämien
+- 2. Versicherungsleistungen
+  - 2.1 Abgegrenzte Versicherungsleistungen (einschließlich Erhebung und Abwehr, Schadenbearbeitung sowie Schadenverhütung)
+  - 2.2 Anteil indirekte wie direkte Beteiligung
+  - 2.3 Anteil echte Mitversicherung
+  - 2.4 Anteil der Rückversicherer
+Abgegrenzte Versicherungsleistungen im Eigenbehalt
+- 3. Feuerschutzsteuer – Anteil des kleinen Versicherungsvereins
+- 4. Aufwendungen für den Versicherungsbetrieb
+- 5. Sonstige Erträge und Aufwendungen aus Rückversicherungsabgaben
+  - 5.1 Sonstige Erträge aus Rückversicherungsabgaben
+  - 5.2 Sonstige Aufwendungen für Rückversicherungsabgaben
+Saldo
+- 6. Technische sonstige Erträge und Aufwendungen
+  - 6.1 Technische sonstige Erträge
+  - 6.2 Technische sonstige Aufwendungen
+Saldo
+- 7. Technischer Erfolg (Eigenbehalt)
+- 8. Finanzerfolg
+  - 8.1 Erträge aus der Finanzgebarung
+  - 8.2 Aufwendungen für die Finanzgebarung
+Saldo
+- 9. Nichttechnische sonstige Erträge und Aufwendungen
+  - 9.1 Nichttechnische sonstige Erträge
+  - 9.2 Nichttechnische sonstige Aufwendungen
+Saldo
+- 10. Jahreserfolg vor Steuern und Rücklagenveränderungen
+- 11. Steuern vom Einkommen und vom Ertrag
+- 12. Jahreserfolg nach Steuern
+- 13. Zuführung zur Risikorücklage
+- 14. Zuführung zur Sicherheitsrücklage
+- 15. Zuführung zu sonstigen Rücklagen
+- 16. Zuführung zur Rückstellung für Prämienrückerstattung
+- 17. Auflösung der Risikorücklage
+- 18. Auflösung der Sicherheitsrücklage
+- 19. Auflösung der sonstigen Rücklagen
+**Formblatt 3**
+**(Vermögensübersicht von kleinen Versicherungsvereinen, die gemäß § 1 Abs. 1 Z 1 ausschließlich die Tierversicherung zum Gegenstand haben)**
+**VERMÖGENSÜBERSICHT**
+Aktivseite
+- 1. Kassenbestand
+- 2. Kapitalanlagen
+  - 2.1 Guthaben bei Kreditinstituten
+  - 2.2 Schuldverschreibungen
+  - 2.3 sonstige Kapitalanlagen
+- 3. Forderungen
+  - 3.1 Prämienforderungen an Mitglieder
+  - 3.2 Nachschussforderungen an Mitglieder
+  - 3.3 Forderungen aus dem Rückversicherungsgeschäft
+  - 3.4 Sonstige Forderungen
+- 4. Andere Vermögenswerte
+  - 4.1 Betriebs- und Geschäftsausstattung
+  - 4.2 Sonstige Vermögenswerte
+Gesamtsumme der Aktivseite
+Passivseite
+- 1. Sicherheitsrücklage
+  - 1.1 Sicherheitsrücklage am Beginn des Geschäftsjahres
+  - 1.2 zuzüglich Gewinnzuführung zur Sicherheitsrücklage
+  - 1.3 abzüglich Verlustabdeckung aus der Sicherheitsrücklage
+  - 1.4 Sicherheitsrücklage am Ende des Geschäftsjahres
+- 2. Risikorücklage
+  - 2.1 Risikorücklage am Beginn des Geschäftsjahres
+  - 2.2 zuzüglich Gewinnzuführung zur Risikorücklage
+  - 2.3 abzüglich Verlustabdeckung aus der Risikorücklage
+  - 2.4 Risikorücklage am Ende des Geschäftsjahres
+- 3. Verbindlichkeiten
+  - 3.1 Prämienvorauszahlungen von Mitgliedern
+  - 3.2 Verbindlichkeiten aus dem Rückversicherungsgeschäft
+  - 3.3 Rückständige Versicherungsleistungen
+  - 3.4 Sonstige Schulden
+Gesamtsumme der Passivseite
+**Formblatt 4**
+**(Erfolgsrechnung von kleinen Versicherungsvereinen, die gemäß § 1 Abs. 1 Z 1 ausschließlich die Tierversicherung zum Gegenstand haben)**
+**ERFOLGSRECHNUNG**
+- 1. verrechnete Prämien (einschließlich Nebenleistungen der Mitglieder)
+- 2. abzüglich Prämienrückerstattungen
+- 3. Rückversicherungsprämien
+- 4. Zwischensumme
+- 5. Nachschüsse
+- 6. Erlöse aus der Tierverwertung
+- 7. Sonstige versicherungstechnische Einnahmen
+- 8. Versicherungstechnische Einnahmen (Summe 4 bis 7)
+- 9. Schadenzahlungen (für Tierverlust)
+- 10. Tierarztvergütungen
+- 11. Schadenerhebungskosten
+- 12. Schadenaufwandssumme (Summe 9 bis 11)
+- 13. abzüglich Schadenvergütung der Rückversicherer
+- 14. Summe des eigenen Schadenaufwandes
+- 15. Zwischensumme (8 abzüglich 14)
+- 16. Verwaltungskosten
+- 17. Steuern
+- 18. Sonstige Ausgaben
+- 19. Summe der Ausgaben (Summe 16 bis 18)
+- 20. Technisches Ergebnis (15 abzüglich 19)
+- 21. Zinsenerträge
+- 22. Sonstige nichttechnische Erträge
+- 23. Summe der nichttechnischen Erträge
+(Summe 21 und 22)
+- 24. Gesamtergebnis (Überschuss/Abgang)
+(Summe 20 und 23)
+- 25. Zuführung zur Risikorücklage
+- 26. Zuführung zur Sicherheitsrücklage
+- 27. Auflösung der Risikorücklage
+- 28. Auflösung der Sicherheitsrücklage
