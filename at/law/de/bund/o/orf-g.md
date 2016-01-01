@@ -1191,15 +1191,6 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 **Verfahren**
 § 42. Soweit in diesem Bundesgesetz nichts anderes bestimmt ist, verhandelt und entscheidet über Angelegenheiten, die in diesem Bundesgesetz dem Gericht zugewiesen sind, das Handelsgericht Wien nach den Bestimmungen der Zivilprozessordnung.
 
-## § 43
-<!-- {"label":"§ 43","id":"NOR40019635","since":"2002-01-01","amended_by":"BGBl. I Nr. 83/2001"} -->
-
-**Strafbestimmungen**
-§ 43. Mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen ist vom Gericht zu bestrafen, wer als Mitglied eines Stiftungsorgans oder als Beauftragter
-- 1. in Darstellungen oder in Übersichten über den Vermögensstand der Stiftung, insbesondere in Jahresabschlüssen, die Verhältnisse der Stiftung unrichtig wiedergibt oder erhebliche Umstände verschweigt;
-- 2. in Auskünften, die nach § 272 UGB den Mitgliedern der Prüfungskommission oder den sonstigen Prüfern der Stiftung zu geben sind, erhebliche Umstände verschweigt, die Verhältnisse der Stiftung unrichtig wiedergibt oder sonst falsche Angaben macht oder
-- 3. über die im Anhang (§§ 236 bis 239 UGB) oder im Lagebericht (§ 243 UGB) anzugebenden Tatsachen falsche Angaben macht oder erhebliche Umstände verschweigt.
-
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40019636","since":"2001-08-01","amended_by":"BGBl. I Nr. 83/2001"} -->
 
