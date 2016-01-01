@@ -718,12 +718,12 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 (3) Vor Gericht geschlossene Vereinbarungen über die Höhe gesetzlicher Unterhaltsleistungen bedürfen zur ihrer Rechtswirksamkeit keiner gerichtlichen Genehmigung und sind für den Unterhaltsverpflichteten verbindlich.
 
 ## § 191
-<!-- {"label":"§ 191","id":"NOR40146803","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 191","id":"NOR40168274","since":"2016-01-01","amended_by":"BGBl. I Nr. 25/2015"} -->
 
 **Sechster Abschnitt**
 **Annahme an Kindesstatt**
 § 191. (1) Eigenberechtigte Personen können an Kindesstatt annehmen. Durch die Annahme an Kindesstatt wird die Wahlkindschaft begründet.
-(2) Die Annahme eines Wahlkindes durch mehr als eine Person, sei es gleichzeitig, sei es, solange die Wahlkindschaft besteht, nacheinander, ist nur zulässig, wenn die Annehmenden miteinander verheiratet sind. Ehegatten dürfen in der Regel nur gemeinsam annehmen. Ausnahmen sind zulässig, wenn das leibliche Kind des anderen Ehegatten angenommen werden soll, wenn ein Ehegatte nicht annehmen kann, weil er die gesetzlichen Voraussetzungen hinsichtlich der Eigenberechtigung oder des Alters nicht erfüllt, wenn sein Aufenthalt seit mindestens einem Jahr unbekannt ist, wenn die Ehegatten seit mindestens drei Jahren die eheliche Gemeinschaft aufgegeben haben oder wenn ähnliche und besonders gewichtige Gründe die Annahme durch nur einen der Ehegatten rechtfertigen.
+(2) Ehegatten dürfen in der Regel nur gemeinsam annehmen. Ausnahmen sind zulässig, wenn das leibliche Kind des anderen Ehegatten angenommen werden soll, wenn ein Ehegatte nicht annehmen kann, weil er die gesetzlichen Voraussetzungen hinsichtlich der Eigenberechtigung oder des Alters nicht erfüllt, wenn sein Aufenthalt seit mindestens einem Jahr unbekannt ist, wenn die Ehegatten seit mindestens drei Jahren die eheliche Gemeinschaft aufgegeben haben oder wenn ähnliche und besonders gewichtige Gründe die Annahme durch nur einen der Ehegatten rechtfertigen.
 (3) Personen, denen die Sorge für das Vermögen des anzunehmenden Wahlkindes durch gerichtliche Verfügung anvertraut ist, können dieses so lange nicht annehmen, als sie nicht von dieser Pflicht entbunden sind. Sie müssen vorher Rechnung gelegt und die Bewahrung des anvertrauten Vermögens nachgewiesen haben.
 
 ## § 192
@@ -734,7 +734,7 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 (2) Das nicht eigenberechtigte Wahlkind schließt den Vertrag durch seinen gesetzlichen Vertreter, dieser bedarf hiezu keiner gerichtlichen Genehmigung. Verweigert der gesetzliche Vertreter seine Einwilligung, so hat das Gericht sie auf Antrag des Annehmenden oder des Wahlkindes zu ersetzen, wenn keine gerechtfertigten Gründe für die Weigerung vorliegen.
 
 ## § 193
-<!-- {"label":"§ 193","id":"NOR40146805","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 193","id":"NOR40168299","since":"2016-01-01","amended_by":"BGBl. I Nr. 29/2015"} -->
 
 **Alter**
 § 193. (1) Die Wahleltern müssen das fünfundzwanzigste Lebensjahr vollendet haben.
