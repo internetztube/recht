@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitslosenversicherungsgesetz 1977
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40163664","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2014"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40176617","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Artikel I**
 **Umfang der Versicherung**
@@ -88,7 +88,7 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 (3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Arbeit und Soziales betraut.
 
 ## Art. 2 § 6
-<!-- {"label":"Art. 2 § 6","id":"NOR40153986","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"Art. 2 § 6","id":"NOR40174002","since":"2016-01-01","amended_by":"BGBl. I Nr. 106/2015"} -->
 
 **ARTIKEL II**
 **Leistungen**
@@ -99,6 +99,7 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 - 4. Weiterbildungsgeld;
 - 5. Bildungsteilzeitgeld;
 - 6. Altersteilzeitgeld;
+- 6a. Teilpension – erweiterte Altersteilzeit;
 - 7. Übergangsgeld nach Altersteilzeit;
 - 8. Übergangsgeld;
 - 9. Umschulungsgeld.
@@ -234,7 +235,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 (8) Sonstige Zeiten der Versicherung in der Arbeitslosenversicherung gemäß Abs. 4 lit. a sind auf die Anwartschaft nur anzurechnen, soweit für diese Beiträge entrichtet wurden.
 
 ## Art. 2 § 15
-<!-- {"label":"Art. 2 § 15","id":"NOR40153988","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"Art. 2 § 15","id":"NOR40176618","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 § 15. (1) Die Rahmenfrist (§ 14 Abs. 1 bis 3) verlängert sich um höchstens fünf Jahre um Zeiträume, in denen der Arbeitslose im Inland
 - 1. in einem arbeitslosenversicherungsfreien Dienstverhältnis gestanden ist;
@@ -267,7 +268,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 (9) Die Rahmenfrist verlängert sich um Zeiträume der Ausübung einer öffentlichen Funktion und um Zeiträume einer Bezugsfortzahlung nach dem Ende einer öffentlichen Funktion.
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR40163666","since":"2015-01-01","amended_by":"BGBl. I Nr. 68/2014"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR40178436","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Ruhen des Arbeitslosengeldes**
 § 16. (1) Der Anspruch auf Arbeitslosengeld ruht während
@@ -401,7 +402,7 @@ beendet wurde.
 (3) Der Ausschluss des Anspruches gemäß Abs. 1 gilt auch bei Bezug vergleichbarer ausländischer Leistungen oder Leistungen internationaler Organisationen, wenn diese hinsichtlich der Zuerkennung einer Ausgleichszulage inländischen Leistungen gleich gestellt sind oder diese (insgesamt) monatlich mindestens die Höhe des Ausgleichszulagenrichtsatzes gemäß § 293 Abs. 1 lit. a ASVG erreichen.
 
 ## Art. 2 § 23
-<!-- {"label":"Art. 2 § 23","id":"NOR40163668","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2014"} -->
+<!-- {"label":"Art. 2 § 23","id":"NOR40174003","since":"2016-01-01","amended_by":"BGBl. I Nr. 106/2015"} -->
 
 **Bevorschussung von Leistungen aus der Pensionsversicherung**
 § 23. (1) Arbeitslosen, die die Zuerkennung
@@ -412,7 +413,7 @@ beantragt haben, kann bis zur Entscheidung über ihren Antrag auf diese Leistung
 - 1. abgesehen von der Arbeitsfähigkeit, Arbeitswilligkeit und Arbeitsbereitschaft gemäß § 7 Abs. 3 Z 1 die übrigen Voraussetzungen für die Inanspruchnahme dieser Leistungen vorliegen,
 - 2. im Hinblick auf die vorliegenden Umstände mit der Zuerkennung der Leistungen aus der Sozialversicherung zu rechnen ist und
 - 3. im Fall des Abs. 1 Z 2 überdies eine Bestätigung des Pensionsversicherungsträgers vorliegt, dass voraussichtlich eine Leistungspflicht dem Grunde nach binnen zwei Monaten nach dem Stichtag für die Pension nicht festgestellt werden kann.
-(3) Mit der Zuerkennung der Leistungen aus der Sozialversicherung im Sinne des Abs. 2 Z 2 ist nur zu rechnen, wenn die jeweils erforderliche Wartezeit erfüllt ist und im Fall einer Leistung aus dem Versicherungsfall der geminderten Arbeitsfähigkeit oder der Erwerbsunfähigkeit überdies ein Gutachten zur Beurteilung der Arbeitsfähigkeit im Wege der Pensionsversicherungsanstalt erstellt wurde und auf Grund dieses Gutachtens anzunehmen ist, dass Arbeitsfähigkeit nicht vorliegt.
+(3) Mit der Zuerkennung der Leistungen aus der Sozialversicherung im Sinne des Abs. 2 Z 2 ist nur zu rechnen, wenn die jeweils erforderliche Wartezeit erfüllt ist und im Fall einer Leistung aus dem Versicherungsfall der geminderten Arbeitsfähigkeit oder der Erwerbsunfähigkeit überdies ein Gutachten zur Beurteilung der Arbeitsfähigkeit im Wege der Pensionsversicherungsanstalt erstellt wurde und auf Grund dieses oder eines späteren gerichtlichen Gutachtens anzunehmen ist, dass Arbeitsfähigkeit nicht vorliegt.
 (4) Der Anspruch kann auch durch eine Vertreterin oder einen Vertreter geltend gemacht werden und ruht entgegen § 16 Abs. 1 lit. c nicht während der Unterbringung in einer Heil- oder Pflegeanstalt und entgegen § 16 Abs. 1 lit. g nicht während des der regionalen Geschäftsstelle gemeldeten Aufenthaltes im Ausland. Bei Personen, die aus einem aufrechten Dienstverhältnis keinen Entgeltanspruch mehr haben und deren Anspruch auf Krankengeld erschöpft ist, ist bei Beantragung einer Leistung nach Abs. 1 Z 1 Arbeitslosigkeit anzunehmen. Bei Personen, die nach dem vorigen Satz als arbeitslos gelten, und bei Personen, deren Anspruch auf Arbeitslosengeld (Notstandshilfe) wegen der Unterbringung in einer Heil- oder Pflegeanstalt ruht und deren Anspruch auf Krankengeld erschöpft ist, ist unter der Voraussetzung, dass sich die betroffene Person so rasch wie möglich der Begutachtung unterzieht, bis zum Vorliegen des entsprechenden Gutachtens gemäß Abs. 3 davon auszugehen, dass Arbeitsfähigkeit nicht vorliegt.
 (5) Der Vorschuss ist in der Höhe des gebührenden Arbeitslosengeldes (der gebührenden Notstandshilfe) zu gewähren. Sofern der regionalen Geschäftsstelle des Arbeitsmarktservice auf Grund einer schriftlichen Mitteilung des Sozialversicherungsträgers bekannt ist, dass die zu erwartende Leistung niedriger sein wird, ist die Vorschussleistung entsprechend zu vermindern. Der Vorschuss ist im Falle des Abs. 1 Z 2 rückwirkend ab dem Stichtag für die Pension zu gewähren, sofern der Pensionswerber den Antrag binnen 14 Tagen nach Ausstellung der Bestätigung gemäß Abs. 2 Z 3 gestellt hat.
 (6) Hat eine regionale Geschäftsstelle einen Vorschuss nach Abs. 1 oder Arbeitslosengeld oder Notstandshilfe oder eine sonstige Leistung nach diesem Bundesgesetz gewährt, so geht ein Anspruch des Arbeitslosen auf eine Leistung gemäß Abs. 1 Z 1 oder Abs. 1 Z 2 oder auf Rehabilitationsgeld für denselben Zeitraum auf den Bund zugunsten der Gebarung Arbeitsmarktpolitik in der Höhe der von der regionalen Geschäftsstelle gewährten Leistung, mit Ausnahme der Krankenversicherungsbeiträge, über, sobald die regionale Geschäftsstelle beim Träger der Sozialversicherung den Übergang des Anspruches geltend macht (Legalzession). Der Übergang des Anspruches wird nur bis zur Höhe der nachzuzahlenden Beträge wirksam und ist vorrangig zu befriedigen.
@@ -427,9 +428,9 @@ beantragt haben, kann bis zur Entscheidung über ihren Antrag auf diese Leistung
 (2) Wenn die Zuerkennung des Arbeitslosengeldes gesetzlich nicht begründet war, ist die Zuerkennung zu widerrufen. Wenn die Bemessung des Arbeitslosengeldes fehlerhaft war, ist die Bemessung rückwirkend zu berichtigen. Ist die fehlerhafte Zuerkennung oder Bemessung auf ein Versehen der Behörde zurückzuführen, so ist der Widerruf oder die Berichtigung nach Ablauf von fünf Jahren nicht mehr zulässig.
 
 ## Art. 2 § 25
-<!-- {"label":"Art. 2 § 25","id":"NOR40095444","since":"2008-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
+<!-- {"label":"Art. 2 § 25","id":"NOR40174004","since":"2016-01-01","amended_by":"BGBl. I Nr. 106/2015"} -->
 
-§ 25. (1) Bei Einstellung, Herabsetzung, Widerruf oder Berichtigung einer Leistung ist der Empfänger des Arbeitslosengeldes zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn er den Bezug durch unwahre Angaben oder durch Verschweigung maßgebender Tatsachen herbeigeführt hat oder wenn er erkennen mußte, daß die Leistung nicht oder nicht in dieser Höhe gebührte. Die Verpflichtung zum Ersatz des empfangenen Arbeitslosengeldes besteht auch dann, wenn im Falle des § 12 Abs. 8 das Weiterbestehen des Beschäftigungsverhältnisses festgestellt wurde, sowie in allen Fällen, in denen rückwirkend das Bestehen eines Beschäftigungsverhältnisses festgestellt oder vereinbart wird. Der Empfänger einer Leistung nach diesem Bundesgesetz ist auch dann zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn sich ohne dessen Verschulden auf Grund eines nachträglich vorgelegten Einkommensteuer- oder Umsatzsteuerbescheides ergibt, daß die Leistung nicht oder nicht in diesem Umfang gebührte; in diesem Fall darf jedoch der Rückforderungsbetrag das erzielte Einkommen nicht übersteigen. Ebenso ist der Empfänger des Arbeitslosengeldes (der Notstandshilfe) zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn nachträglich festgestellt wird, daß auf Grund einer Anrechnung von Einkommen aus vorübergehender Erwerbstätigkeit gemäß § 21a keine oder nur eine niedrigere Leistung gebührt. Die Verpflichtung zum Rückersatz besteht auch hinsichtlich jener Leistungen, die wegen Zuerkennung der aufschiebenden Wirkung eines Rechtsmittels weiter gewährt wurden, wenn das Verfahren mit der Entscheidung geendet hat, daß die Leistungen nicht oder nicht in diesem Umfang gebührten.
+§ 25. (1) Bei Einstellung, Herabsetzung, Widerruf oder Berichtigung einer Leistung ist der Empfänger des Arbeitslosengeldes zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn er den Bezug durch unwahre Angaben oder durch Verschweigung maßgebender Tatsachen herbeigeführt hat oder wenn er erkennen mußte, daß die Leistung nicht oder nicht in dieser Höhe gebührte. Die Verpflichtung zum Ersatz des empfangenen Arbeitslosengeldes besteht auch dann, wenn im Falle des § 12 Abs. 8 das Weiterbestehen des Beschäftigungsverhältnisses festgestellt wurde, sowie in allen Fällen, in denen rückwirkend das Bestehen eines Beschäftigungsverhältnisses festgestellt oder vereinbart wird. Der Empfänger einer Leistung nach diesem Bundesgesetz ist auch dann zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn sich ohne dessen Verschulden auf Grund eines nachträglich vorgelegten Einkommensteuer- oder Umsatzsteuerbescheides ergibt, daß die Leistung nicht oder nicht in diesem Umfang gebührte; in diesem Fall darf jedoch der Rückforderungsbetrag das erzielte Einkommen nicht übersteigen. Ebenso ist der Empfänger des Arbeitslosengeldes (der Notstandshilfe) zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn nachträglich festgestellt wird, daß auf Grund einer Anrechnung von Einkommen aus vorübergehender Erwerbstätigkeit gemäß § 21a keine oder nur eine niedrigere Leistung gebührt. Die Verpflichtung zum Rückersatz besteht auch hinsichtlich jener Leistungen, die wegen der aufschiebenden Wirkung eines Rechtsmittels oder auf Grund einer nicht rechtskräftigen Entscheidung des Bundesverwaltungsgerichtes gewährt wurden, wenn das Verfahren mit der Entscheidung geendet hat, dass die Leistungen nicht oder nicht in diesem Umfang gebührten.
 (2) Wird ein Empfänger von Arbeitslosengeld (Notstandshilfe) bei einer Tätigkeit gemäß § 12 Abs. 3 lit. a, b oder d durch öffentliche Organe, insbesondere Organe von Behörden oder Sozialversicherungsträgern oder Exekutivorgane, betreten, die er nicht unverzüglich der zuständigen regionalen Geschäftsstelle angezeigt hat (§ 50), so gilt die unwiderlegliche Rechtsvermutung, daß diese Tätigkeit über der Geringfügigkeitsgrenze entlohnt ist. Das Arbeitslosengeld (die Notstandshilfe) für zumindest vier Wochen ist rückzufordern. Erfolgte in einem solchen Fall keine zeitgerechte Meldung durch den Dienstgeber an den zuständigen Träger der Krankenversicherung, so ist dem Dienstgeber von der regionalen Geschäftsstelle des Arbeitsmarktservice ein Sonderbeitrag in der doppelten Höhe des Dienstgeber- und des Dienstnehmeranteiles zur Arbeitslosenversicherung (§ 2 des Arbeitsmarktpolitik-Finanzierungsgesetzes, BGBl. Nr. 315/1994) für die Dauer von sechs Wochen vorzuschreiben. Als Bemessungsgrundlage dient der jeweilige Kollektivvertragslohn bzw., falls kein Kollektivvertrag gilt, der Anspruchslohn. Die Vorschreibung gilt als vollstreckbarer Titel und ist im Wege der gerichtlichen Exekution eintreibbar.
 (3) Wenn eine dritte Person eine ihr nach diesem Bundesgesetz obliegende Anzeige vorsätzlich oder aus grober Fahrlässigkeit unterlassen oder falsche Angaben gemacht und hiedurch einen unberechtigten Bezug verursacht hat, kann sie zum Ersatz verpflichtet werden.
 (4) Rückforderungen, die gemäß Abs. 1 vorgeschrieben wurden, können auf die zu erbringenden Leistungen aus der Arbeitslosenversicherung mit der Maßgabe aufgerechnet werden, daß dem Leistungsbezieher die Hälfte des Leistungsbezuges freibleiben muß; sie vermindern den Anspruch auf die zu erbringenden Leistungen, auch wenn er gepfändet ist. Die regionalen Geschäftsstellen können anläßlich der Vorschreibung von Rückforderungen Ratenzahlungen gewähren, wenn auf Grund der wirtschaftlichen Verhältnisse des Schuldners die Hereinbringung der Forderung in einem Betrag nicht möglich ist. Die Höhe der Raten ist unter Berücksichtigung der wirtschaftlichen Verhältnisse des Schuldners festzusetzen.
@@ -439,7 +440,7 @@ beantragt haben, kann bis zur Entscheidung über ihren Antrag auf diese Leistung
 (Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 77/2004)
 
 ## Art. 2 § 26
-<!-- {"label":"Art. 2 § 26","id":"NOR40154003","since":"2013-07-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"Art. 2 § 26","id":"NOR40178437","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Abschnitt 2**
 **Leistungen zur Beschäftigungsförderung**
@@ -459,7 +460,7 @@ beantragt haben, kann bis zur Entscheidung über ihren Antrag auf diese Leistung
 (8) Das Weiterbildungsgeld gilt als Ersatzleistung gemäß § 3 Abs. 1 Z 5 lit. a des Einkommensteuergesetzes 1988, BGBl. Nr. 400.
 
 ## Art. 2 § 26a
-<!-- {"label":"Art. 2 § 26a","id":"NOR40154004","since":"2013-07-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"Art. 2 § 26a","id":"NOR40178438","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Bildungsteilzeitgeld**
 § 26a. (1) Personen, die eine Bildungsteilzeit gemäß § 11a AVRAG in Anspruch nehmen und die Anwartschaft auf Arbeitslosengeld erfüllen, gebührt für die vereinbarte Dauer ein Bildungsteilzeitgeld bei Erfüllung der nachstehenden Voraussetzungen:
@@ -482,7 +483,7 @@ bereits in Bildungsteilzeit befinden und Bildungsteilzeitgeld beziehen, besteht 
 (5) § 26 Abs. 2 und 5 bis 8 gilt mit der Maßgabe, dass an die Stelle des Weiterbildungsgeldes das Bildungsteilzeitgeld tritt.
 
 ## Art. 2 § 27
-<!-- {"label":"Art. 2 § 27","id":"NOR40138035","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"Art. 2 § 27","id":"NOR40174005","since":"2016-01-01","amended_by":"BGBl. I Nr. 106/2015"} -->
 
 **Altersteilzeitgeld**
 § 27. (1) Ein Arbeitgeber, der ältere ArbeitnehmerInnen beschäftigt, die ihre Arbeitszeit verringern, und diesen einen Lohnausgleich gewährt, hat Anspruch auf Altersteilzeitgeld.
@@ -493,7 +494,7 @@ bereits in Bildungsteilzeit befinden und Bildungsteilzeitgeld beziehen, besteht 
   - a) bis zur Höchstbeitragsgrundlage gemäß § 45 ASVG einen Lohnausgleich in der Höhe von mindestens 50 vH des Unterschiedsbetrages zwischen dem im letzten Jahr (bei kürzerer Beschäftigungszeit in einem neuen Betrieb während dieser kürzeren, mindestens drei Monate betragenden Zeit) vor der Herabsetzung der Normalarbeitszeit durchschnittlich gebührenden Entgelt und dem der verringerten Arbeitszeit entsprechenden Entgelt erhalten und
   - b) für die der Arbeitgeber die Sozialversicherungsbeiträge entsprechend der Beitragsgrundlage vor der Herabsetzung der Normalarbeitszeit entrichtet und
 - 4. auf Grund eines Kollektivvertrages, einer Betriebsvereinbarung oder einer vertraglichen Vereinbarung Anspruch auf Berechnung einer zustehenden Abfertigung auf der Grundlage der Arbeitszeit vor der Herabsetzung der Normalarbeitszeit haben; für die Berechnung einer Abfertigung nach dem BUAG gilt § 13d Abs. 3 BUAG.
-(3) Für Personen, die eine Leistung aus der gesetzlichen Pensionsversicherung aus einem Versicherungsfall des Alters, ein Sonderruhegeld nach dem Nachtschwerarbeitsgesetz, BGBl. Nr. 354/1981, oder einen Ruhegenuss aus einem Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft beziehen oder das gesetzliche Pensionsalter vollendet haben und die Anspruchsvoraussetzungen für eine derartige Leistung erfüllen, gebührt kein Altersteilzeitgeld. Für Personen, die Altersteilzeit auf Grund einer Blockzeitvereinbarung leisten, gebührt auch dann kein Altersteilzeitgeld, wenn diese die Anspruchsvoraussetzungen für eine der im ersten Satz genannten Leistungen vor dem gesetzlichen Pensionsalter erfüllen. Die Erfüllung der Anspruchsvoraussetzungen für den Bezug einer Korridorpension gemäß § 4 Abs. 2 APG steht jedoch dem Anspruch auf Altersteilzeitgeld für den Zeitraum von einem Jahr, längstens bis zur Erreichung der Anspruchsvoraussetzungen für eine vorzeitige Alterspension bei langer Versicherungsdauer, nicht entgegen.
+(3) Für Personen, die eine Leistung aus der gesetzlichen Pensionsversicherung aus einem Versicherungsfall des Alters, ein Sonderruhegeld nach dem Nachtschwerarbeitsgesetz, BGBl. Nr. 354/1981, oder einen Ruhegenuss aus einem Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft beziehen, gebührt kein Altersteilzeitgeld. Für Personen, die das Regelpensionsalter vollendet haben und die Anspruchsvoraussetzungen für eine derartige Leistung erfüllen, gebührt kein Altersteilzeitgeld. Für Personen, die Altersteilzeit auf Grund einer Blockzeitvereinbarung leisten, gebührt auch dann kein Altersteilzeitgeld, wenn diese das Regelpensionsalter noch nicht vollendet haben und keine der im ersten Satz genannten Leistungen beziehen, aber die Anspruchsvoraussetzungen dafür erfüllen, wobei jedoch die Erfüllung der Anspruchsvoraussetzungen für eine Korridorpension gemäß § 4 Abs. 2, ausgenommen Z 2, APG dem Anspruch auf Altersteilzeitgeld für den Zeitraum von einem Jahr, längstens bis zur Erreichung der Anspruchsvoraussetzungen für eine vorzeitige Alterspension bei langer Versicherungsdauer, nicht entgegen steht.
 (4) Das Altersteilzeitgeld hat dem Arbeitgeber einen Anteil des zusätzlichen Aufwandes, der durch einen Lohnausgleich bis zur Höchstbeitragsgrundlage in der Höhe von 50 vH des Unterschiedsbetrages zwischen dem im gemäß Abs. 2 Z 3 lit. a maßgeblichen Zeitraum vor der Herabsetzung der Normalarbeitszeit gebührenden Entgelt und dem der verringerten Arbeitszeit entsprechenden Entgelt sowie durch die Entrichtung der Sozialversicherungsbeiträge entsprechend der Beitragsgrundlage vor der Herabsetzung der Normalarbeitszeit in Höhe des Unterschiedsbetrages zwischen den entsprechend der Beitragsgrundlage vor der Herabsetzung der Normalarbeitszeit entrichteten Dienstgeber- und Dienstnehmerbeiträgen zur Sozialversicherung (Pensions-, Kranken-, Unfall- und Arbeitslosenversicherung einschließlich IESG-Zuschlag) und den dem Entgelt (einschließlich Lohnausgleich) entsprechenden Dienstgeber- und Dienstnehmerbeiträgen zur Sozialversicherung entsteht, abzugelten. Die Abgeltung hat in monatlichen Teilbeträgen gleicher Höhe unter anteiliger Berücksichtigung der steuerlich begünstigten Sonderzahlungen zu erfolgen. Lohnerhöhungen sind durch Anpassung der monatlichen Teilbeträge zu berücksichtigen. Kollektivvertragliche Lohnerhöhungen sind ab 2010 entsprechend dem Tariflohnindex zu berücksichtigen. Darüber hinausgehende Lohnerhöhungen sind nach entsprechender Mitteilung zu berücksichtigen, sofern der Unterschied zwischen dem tatsächlichen Lohn und dem der Altersteilzeitgeldberechnung zu Grunde gelegten indexierten Lohn mehr als 20 € monatlich beträgt. Der abzugeltende Anteil beträgt 90 vH des zusätzlichen Aufwandes bei kontinuierlicher Arbeitszeitverkürzung und 50 vH bei Blockzeitvereinbarungen. Als kontinuierliche Arbeitszeitzeitvereinbarungen gelten Vereinbarungen, wenn die Schwankungen der Arbeitszeit in einem Durchrechnungszeitraum von längstens einem Jahr ausgeglichen werden oder die Abweichungen jeweils nicht mehr als 20 vH der Normalarbeitszeit betragen und insgesamt ausgeglichen werden. Als Blockzeitvereinbarungen gelten Vereinbarungen, wenn der Durchrechnungszeitraum mehr als ein Jahr beträgt oder die Abweichungen mehr als 20 vH der Normalarbeitszeit betragen. Zeiträume einer Kurzarbeit (§ 37b und § 37c AMSG) sind bei der Beurteilung der Voraussetzungen für das Altersteilzeitgeld und des Entgeltes entsprechend der für den jeweiligen Zeitraum vereinbarten Normalarbeitszeit zu betrachten. Wird der Anspruch auf Altersteilzeitgeld erst nach Beginn der Altersteilzeitbeschäftigung geltend gemacht, so gebührt das Altersteilzeitgeld rückwirkend bis zum Höchstausmaß von drei Monaten.
 (5) Sieht die Vereinbarung über die Altersteilzeitarbeit unterschiedliche wöchentliche Normalarbeitszeiten oder eine unterschiedliche Verteilung der wöchentlichen Normalarbeitszeit vor, so ist die Voraussetzung nach Abs. 2 Z 2 auch dann erfüllt, wenn
 - 1. die wöchentliche Normalarbeitszeit in einem Durchrechnungszeitraum im Durchschnitt die vereinbarte verringerte Arbeitszeit nicht überschreitet,
@@ -501,7 +502,26 @@ bereits in Bildungsteilzeit befinden und Bildungsteilzeitgeld beziehen, besteht 
 - 3. eine Blockzeitvereinbarung vorliegt und die Freizeitphase nicht mehr als zweieinhalb Jahre beträgt sowie spätestens ab Beginn der Freizeitphase zusätzlich nicht nur vorübergehend eine zuvor arbeitslose Person über der Geringfügigkeitsgrenze versicherungspflichtig beschäftigt oder zusätzlich ein Lehrling ausgebildet und im Zusammenhang mit dieser Maßnahme vom Dienstgeber kein Dienstverhältnis aufgelöst wird.
 (6) Der Arbeitgeber hat jede für das Bestehen oder für das Ausmaß des Anspruches auf Altersteilzeitgeld maßgebliche Änderung unverzüglich der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice anzuzeigen.
 (7) Das Altersteilzeitgeld stellt kein Entgelt im Sinne des Umsatzsteuergesetzes 1994 (UStG 1994), BGBl. Nr. 663, dar.
-(8) Wenn eine der Voraussetzungen für den Anspruch auf Altersteilzeitgeld wegfällt, ist es einzustellen; wenn sich eine für das Ausmaß des Altersteilzeitgeldes maßgebende Voraussetzung ändert, ist es neu zu bemessen. Wenn sich die Zuerkennung oder die Bemessung des Altersteilzeitgeldes als gesetzlich nicht begründet herausstellt, ist die Zuerkennung zu widerrufen oder die Bemessung rückwirkend zu berichtigen. Bei Einstellung, Herabsetzung, Widerruf oder Berichtigung einer Leistung ist der Empfänger des Altersteilzeitgeldes zum Ersatz des unberechtigt Empfangenen zu verpflichten. Die Verpflichtung zum Rückersatz besteht auch hinsichtlich jener Leistungen, die wegen Zuerkennung der aufschiebenden Wirkung eines Rechtsmittels weiter gewährt wurden, wenn das Verfahren mit der Entscheidung geendet hat, dass die Leistungen nicht oder nicht in diesem Umfang gebührten.
+(8) Wenn eine der Voraussetzungen für den Anspruch auf Altersteilzeitgeld wegfällt, ist es einzustellen; wenn sich eine für das Ausmaß des Altersteilzeitgeldes maßgebende Voraussetzung ändert, ist es neu zu bemessen. Wenn sich die Zuerkennung oder die Bemessung des Altersteilzeitgeldes als gesetzlich nicht begründet herausstellt, ist die Zuerkennung zu widerrufen oder die Bemessung rückwirkend zu berichtigen. Bei Einstellung, Herabsetzung, Widerruf oder Berichtigung einer Leistung ist der Empfänger des Altersteilzeitgeldes zum Ersatz des unberechtigt Empfangenen zu verpflichten. Die Verpflichtung zum Rückersatz besteht auch hinsichtlich jener Leistungen, die wegen der aufschiebenden Wirkung eines Rechtsmittels oder auf Grund einer nicht rechtskräftigen Entscheidung des Bundesverwaltungsgerichtes gewährt wurden, wenn das Verfahren mit der Entscheidung geendet hat, dass die Leistungen nicht oder nicht in diesem Umfang gebührten.
+
+## Art. 2 § 27a
+<!-- {"label":"Art. 2 § 27a","id":"NOR40174013","since":"2016-01-01","amended_by":"BGBl. I Nr. 106/2015"} -->
+
+**Teilpension – erweiterte Altersteilzeit**
+§ 27a. (1) Ein Arbeitgeber, der ältere Personen, die die Anspruchsvoraussetzungen für eine Korridorpension gemäß § 4 Abs. 2, ausgenommen Z 2, APG erfüllen, beschäftigt und diesen bei kontinuierlicher Verringerung ihrer Arbeitszeit auf Grund einer Teilpensionsvereinbarung einen Lohnausgleich gewährt, hat bei Erfüllung der nachstehend genannten Voraussetzungen Anspruch auf eine Abgeltung seiner zusätzlichen Aufwendungen in Form einer Teilpension.
+(2) Eine Teilpension gebührt für Personen, die
+- 1. in den letzten 25 Jahren vor der Geltendmachung des Anspruches (Rahmenfrist) 780 Wochen arbeitslosenversicherungspflichtig beschäftigt waren, wobei auf die Anwartschaft anzurechnende Zeiten gemäß § 14 Abs. 4 und 5 berücksichtigt und die Rahmenfrist um arbeitslosenversicherungsfreie Zeiten der Betreuung von Kindern bis zur Vollendung des 15. Lebensjahres erstreckt werden,
+- 2. auf Grund einer vertraglichen Vereinbarung ihre Normalarbeitszeit, die im letzten Jahr der gesetzlichen oder kollektivvertraglich geregelten Normalarbeitszeit entsprochen oder diese höchstens um 40 vH unterschritten hat, kontinuierlich auf 40 bis 60 vH verringert haben,
+- 3. auf Grund eines Kollektivvertrages, einer Betriebsvereinbarung oder einer vertraglichen Vereinbarung
+  - a) bis zur Höchstbeitragsgrundlage gemäß § 45 ASVG einen Lohnausgleich in der Höhe von mindestens 50 vH des Unterschiedsbetrages zwischen dem im letzten Jahr (bei kürzerer Beschäftigungszeit in einem neuen Betrieb während dieser kürzeren, mindestens drei Monate betragenden Zeit) vor der Herabsetzung der Normalarbeitszeit durchschnittlich gebührenden Entgelt und dem der verringerten Arbeitszeit entsprechenden Entgelt erhalten und
+  - b) für die der Arbeitgeber die Sozialversicherungsbeiträge entsprechend der Beitragsgrundlage vor der Herabsetzung der Normalarbeitszeit entrichtet und
+- 4. auf Grund eines Kollektivvertrages, einer Betriebsvereinbarung oder einer vertraglichen Vereinbarung Anspruch auf Berechnung einer zustehenden Abfertigung auf der Grundlage der Arbeitszeit vor der Herabsetzung der Normalarbeitszeit haben; für die Berechnung einer Abfertigung nach dem BUAG gilt § 13d Abs. 3 BUAG.
+(3) Für Personen, die eine Leistung aus der gesetzlichen Pensionsversicherung aus einem Versicherungsfall des Alters, ein Sonderruhegeld nach dem Nachtschwerarbeitsgesetz, BGBl. Nr. 354/1981, oder einen Ruhegenuss aus einem Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft beziehen oder das Regelpensionsalter vollendet haben und die Anspruchsvoraussetzungen für eine derartige Leistung erfüllen, gebührt keine Teilpension.
+(4) Die Teilpension hat dem Arbeitgeber den zusätzlichen Aufwand, der durch einen Lohnausgleich bis zur Höchstbeitragsgrundlage in der Höhe von 50 vH des Unterschiedsbetrages zwischen dem im gemäß Abs. 2 Z 3 lit. a maßgeblichen Zeitraum vor der Herabsetzung der Normalarbeitszeit gebührenden Entgelt und dem der verringerten Arbeitszeit entsprechenden Entgelt sowie durch die Entrichtung der Sozialversicherungsbeiträge entsprechend der Beitragsgrundlage vor der Herabsetzung der Normalarbeitszeit in Höhe des Unterschiedsbetrages zwischen den entsprechend der Beitragsgrundlage vor der Herabsetzung der Normalarbeitszeit entrichteten Dienstgeber- und Dienstnehmerbeiträgen zur Sozialversicherung (Pensions-, Kranken-, Unfall- und Arbeitslosenversicherung einschließlich IESG-Zuschlag) und den dem Entgelt (einschließlich Lohnausgleich) entsprechenden Dienstgeber- und Dienstnehmerbeiträgen zur Sozialversicherung entsteht, abzugelten. Die Abgeltung hat in monatlichen Teilbeträgen gleicher Höhe unter anteiliger Berücksichtigung der steuerlich begünstigten Sonderzahlungen zu erfolgen. Lohnerhöhungen sind durch Anpassung der monatlichen Teilbeträge zu berücksichtigen. Kollektivvertragliche Lohnerhöhungen sind entsprechend dem Tariflohnindex zu berücksichtigen. Darüber hinausgehende Lohnerhöhungen sind nach entsprechender Mitteilung zu berücksichtigen, sofern der Unterschied zwischen dem tatsächlichen Lohn und dem der Teilpensionsberechnung zu Grunde gelegten indexierten Lohn mehr als 20 € monatlich beträgt. Im Rahmen einer kontinuierlichen Verringerung der Arbeitszeit auf Grund einer Teilpensionsvereinbarung sind Schwankungen der Arbeitszeit, die in einem Durchrechnungszeitraum von längstens einem Jahr ausgeglichen werden oder wenn die Abweichungen nicht mehr als 20 vH der Normalarbeitszeit betragen, zulässig. Zeiträume einer Kurzarbeit (§ 37b und § 37c AMSG) sind bei der Beurteilung der Voraussetzungen für die Teilpension entsprechend der für den jeweiligen Zeitraum vereinbarten Normalarbeitszeit zu betrachten. Wird der Anspruch auf Teilpension erst nach Beginn der Teilpensionsvereinbarung geltend gemacht, so gebührt die Teilpension rückwirkend bis zum Höchstausmaß von drei Monaten.
+(5) Der Arbeitgeber hat jede für das Bestehen oder für das Ausmaß des Anspruches auf Teilpension maßgebliche Änderung unverzüglich der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice anzuzeigen.
+(6) Die Teilpension stellt kein Entgelt im Sinne des Umsatzsteuergesetzes 1994 (UStG 1994), BGBl. Nr. 663, dar.
+(7) Wenn eine der Voraussetzungen für den Anspruch auf Teilpension wegfällt, ist sie einzustellen; wenn sich eine für das Ausmaß der Teilpension maßgebende Voraussetzung ändert, ist sie neu zu bemessen. Wenn sich die Zuerkennung oder die Bemessung der Teilpension als gesetzlich nicht begründet herausstellt, ist die Zuerkennung zu widerrufen oder die Bemessung rückwirkend zu berichtigen. Bei Einstellung, Herabsetzung, Widerruf oder Berichtigung einer Leistung ist der Empfänger der Teilpension zum Ersatz des unberechtigt Empfangenen zu verpflichten. Die Verpflichtung zum Rückersatz besteht auch hinsichtlich jener Leistungen, die wegen der aufschiebenden Wirkung eines Rechtsmittels oder auf Grund einer nicht rechtskräftigen Entscheidung des Bundesverwaltungsgerichtes gewährt wurden, wenn das Verfahren mit der Entscheidung geendet hat, dass die Leistungen nicht oder nicht in diesem Umfang gebührten.
+(8) Für Personen, für die der Arbeitgeber bereits Altersteilzeitgeld gemäß § 27 bezogen hat, gelten die Voraussetzungen gemäß Abs. 2 Z 2 auch als erfüllt, wenn die kontinuierliche Herabsetzung der Arbeitszeit mit Beginn der Altersteilzeit erfolgte und seither ununterbrochen vorliegt. Grundlage für die Bemessung der Teilpension ist in diesem Fall das zuletzt bezogene Altersteilzeitgeld mit der Maßgabe dass der abzugeltende Aufwand statt 90 vH nunmehr 100 vH beträgt. Eine Teilpension kann in diesem Fall jedoch nur für die auf die Höchstdauer von fünf Jahren gemäß § 27 Abs. 2 noch fehlende Zeit bezogen werden. Für Personen, für die bereits Altersteilzeitgeld auf Grund einer Blockzeitvereinbarung bezogen wurde, besteht kein Anspruch auf eine Teilpension.
 
 ## Art. 2 § 28
 <!-- {"label":"Art. 2 § 28","id":"NOR12117822","since":"2000-01-01","amended_by":"BGBl. I Nr. 179/1999"} -->
@@ -798,10 +818,10 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (7) Ist der regionalen Geschäftsstelle das Ende des Unterbrechungs- oder Ruhenszeitraumes im Vorhinein bekannt und überschreitet die Unterbrechung oder das Ruhen den Zeitraum von 62 Tagen nicht, so ist von der regionalen Geschäftsstelle ohne gesonderte Geltendmachung und ohne Wiedermeldung über den Anspruch zu entscheiden. Die arbeitslose Person ist in diesem Fall im Sinne des § 50 Abs. 1 verpflichtet, den Eintritt in ein Arbeitsverhältnis oder sonstige maßgebende Änderungen, die im Unterbrechungs- oder Ruhenszeitraum eintreten, der regionalen Geschäftsstelle zu melden. In allen übrigen Fällen ist der Anspruch neuerlich geltend zu machen.
 
 ## Art. 3 § 47
-<!-- {"label":"Art. 3 § 47","id":"NOR12113799","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
+<!-- {"label":"Art. 3 § 47","id":"NOR40174006","since":"2016-01-01","amended_by":"BGBl. I Nr. 106/2015"} -->
 
 § 47. (1) Wird der Anspruch auf Arbeitslosengeld bzw. Notstandshilfe anerkannt, so ist dem Leistungsbezieher eine Mitteilung auszustellen, aus der insbesondere Beginn, Ende und Höhe des Leistungsanspruches hervorgehen. Wird der Anspruch nicht anerkannt, so ist darüber dem Antragsteller ein Bescheid auszufolgen. Ausfertigungen, die im Wege der automationsunterstützten Datenverarbeitung erstellt wurden, bedürfen weder einer Unterschrift noch einer Beglaubigung.
-(2) Personen, die Kontrollmeldungen einzuhalten haben, ist von der regionalen Geschäftsstelle eine Meldekarte auszustellen, in der insbesondere die Zahl, die Zeit und der Ort der einzuhaltenden Kontrollmeldungen anzugeben sowie die eingehaltenen Kontrollmeldungen zu bestätigen sind.
+(2) Personen, die Kontrollmeldungen einzuhalten haben, sind von der regionalen Geschäftsstelle in geeigneter Weise darüber zu informieren. Insbesondere muss jeweils die Zeit und der Ort der einzuhaltenden Kontrollmeldungen eindeutig bekannt gegeben werden.
 
 ## Art. 3 § 48
 <!-- {"label":"Art. 3 § 48","id":"NOR40149279","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
@@ -810,10 +830,10 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (2) Die Entscheidung nach Abs. 1 ist von der regionalen Geschäftsstelle ihrer Entscheidung über den Leistungsanspruch zugrunde zu legen.
 
 ## Art. 3 § 49
-<!-- {"label":"Art. 3 § 49","id":"NOR40013503","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"Art. 3 § 49","id":"NOR40174007","since":"2016-01-01","amended_by":"BGBl. I Nr. 106/2015"} -->
 
 **Kontrollmeldungen**
-§ 49. (1) Zur Sicherung des Anspruches auf den Bezug von Arbeitslosengeld bzw. Notstandshilfe hat sich der Arbeitslose wöchentlich mindestens einmal bei der nach seinem Wohnort zuständigen regionalen Geschäftsstelle unter Vorweisung der Meldekarte persönlich zu melden. Je nach der Situation auf dem Arbeitsmarkt kann die regionale Geschäftsstelle die Einhaltung von Kontrollmeldungen gänzlich nachsehen, die Zahl der einzuhaltenden Kontrollmeldungen herabsetzen oder öftere Kontrollmeldungen vorschreiben. Die regionale Geschäftsstelle kann auch öftere Kontrollmeldungen vorschreiben, wenn der begründete Verdacht besteht, daß das Arbeitslosengeld bzw. die Notstandshilfe nicht gebührt. Die näheren Bestimmungen über die Kontrollmeldungen trifft die Landesgeschäftsstelle. Die Landesgeschäftsstelle kann auch andere Stellen als Meldestellen bezeichnen.
+§ 49. (1) Zur Sicherung des Anspruches auf den Bezug von Arbeitslosengeld bzw. Notstandshilfe hat sich der Arbeitslose wöchentlich mindestens einmal bei der nach seinem Wohnort zuständigen regionalen Geschäftsstelle persönlich zu melden. Je nach der Situation auf dem Arbeitsmarkt kann die regionale Geschäftsstelle die Einhaltung von Kontrollmeldungen gänzlich nachsehen, die Zahl der einzuhaltenden Kontrollmeldungen herabsetzen oder öftere Kontrollmeldungen vorschreiben. Die regionale Geschäftsstelle kann auch öftere Kontrollmeldungen vorschreiben, wenn der begründete Verdacht besteht, daß das Arbeitslosengeld bzw. die Notstandshilfe nicht gebührt. Die näheren Bestimmungen über die Kontrollmeldungen trifft die Landesgeschäftsstelle. Die Landesgeschäftsstelle kann auch andere Stellen als Meldestellen bezeichnen.
 (2) Ein Arbeitsloser, der trotz Belehrung über die Rechtsfolgen eine Kontrollmeldung unterläßt, ohne sich mit triftigen Gründen zu entschuldigen, verliert vom Tage der versäumten Kontrollmeldung an bis zur Geltendmachung des Fortbezuges den Anspruch auf Arbeitslosengeld bzw. Notstandshilfe. Liegen zwischen dem Tag der versäumten Kontrollmeldung und der Geltendmachung mehr als 62 Tage, so erhält er für den übersteigenden Zeitraum kein Arbeitslosengeld bzw. keine Notstandshilfe. Der Zeitraum des Anspruchsverlustes verkürzt sich um die Tage einer arbeitslosenversicherungspflichtigen Beschäftigung, die er in diesem Zeitraum ausgeübt hat. Ist die Frage strittig, ob ein triftiger Grund für die Unterlassung der Kontrollmeldung vorliegt, so ist der Regionalbeirat anzuhören.
 
 ## Art. 3 § 50
@@ -824,12 +844,12 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (2) Die regionale Geschäftsstelle ist berechtigt, das Vorliegen der Anspruchsvoraussetzungen durch zweckdienliche Erhebungen zu überprüfen.
 
 ## Art. 3 § 51
-<!-- {"label":"Art. 3 § 51","id":"NOR40066216","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"Art. 3 § 51","id":"NOR40174008","since":"2016-01-01","amended_by":"BGBl. I Nr. 106/2015"} -->
 
 **Auszahlung der Leistungen**
 § 51. (1) Die Mitwirkung bei der Berechnung und die Zahlbarstellung der Leistungen nach diesem Bundesgesetz (§ 6 Abs. 1) obliegen nach Maßgabe des § 2 Abs. 1 bis 4 des Bundesgesetzes über die Bundesrechenzentrum GmbH, BGBl. Nr. 757/1996, der Bundesrechenzentrum GmbH. Generelle Änderungen in der Höhe dieser Leistungen sind auf Mitteilung des Arbeitsmarktservice von der Bundesrechenzentrum GmbH vorzunehmen, sofern sie automationsunterstützt durchführbar sind.
-(2) Die Auszahlung der Leistungen nach diesem Bundesgesetz erfolgt jeweils an einem bestimmten Tag im Monat für einen Monat im Nachhinein über die Österreichische Postsparkasse auf ein Scheckkonto des Leistungsbeziehers bei der Österreichischen Postsparkasse oder auf ein Girokonto des Leistungsbeziehers bei einer anderen inländischen Kreditunternehmung. Ist die Überweisung auf ein Konto nicht möglich, so erfolgt die Auszahlung der Leistungen jeweils an einem bestimmten Tag im Monat für einen Monat bar im Nachhinein über die Österreichische Postsparkasse. In besonders berücksichtigungswürdigen Fällen kann die regionale Geschäftsstelle jeweils eine Sonder- oder Zwischenauszahlung veranlassen.
-(3) In besonders berücksichtigungswürdigen Fällen, wie zB im Falle einer besonderen finanziellen Notlage oder einer Rückbuchung, kann die regionale Geschäftsstelle eine Barauszahlung unter Bedachtnahme auf die vorliegenden Anspruchstage vornehmen. Diese kann auch vor der Zuerkennung des Anspruches erfolgen, sofern mit der Zuerkennung gerechnet werden kann. Eine wiederholte Barauszahlung ist jedoch nicht vorzunehmen, wenn sie in der Absicht begehrt wird, die im Abs. 2 festgelegte monatliche Auszahlung zu umgehen.
+(2) Die Auszahlung der Leistungen nach diesem Bundesgesetz erfolgt jeweils an einem bestimmten Tag im Monat für einen Monat im Nachhinein über die Österreichische Postsparkasse auf ein Konto des Leistungsbeziehers bei einer Kreditunternehmung im Inland, in einem anderen Mitgliedstaat des Europäischen Wirtschaftsraums oder in der Schweiz. Ist die Überweisung auf ein Konto nicht möglich, so hat die Auszahlung der Leistungen in einer anderen geeigneten Weise zu erfolgen. In besonders berücksichtigungswürdigen Fällen kann die regionale Geschäftsstelle jeweils eine Sonder- oder Zwischenauszahlung veranlassen.
+(3) In besonders berücksichtigungswürdigen Fällen, wie zB im Falle einer besonderen finanziellen Notlage oder einer Rückbuchung, kann die regionale Geschäftsstelle eine vorzeitige Auszahlung unter Bedachtnahme auf die vorliegenden Anspruchstage vornehmen. Diese kann auch vor der Zuerkennung des Anspruches erfolgen, sofern mit der Zuerkennung gerechnet werden kann. Eine wiederholte vorzeitige Auszahlung ist jedoch nicht vorzunehmen, wenn sie in der Absicht begehrt wird, die im Abs. 2 festgelegte monatliche Auszahlung zu umgehen.
 (4) Die von den Leistungsbeziehern zu entrichtende Gebühr für Krankenscheine (§ 135 Abs. 3 ASVG) und Zahnbehandlungsscheine (§ 153 Abs. 4 ASVG) sowie das Service-Entgelt (§ 31c Abs. 2 ASVG) sind vom auszuzahlenden Betrag einzubehalten. Das Service-Entgelt ist höchstens bis zur Höhe der für den Monat November gebührenden Leistung Anfang Dezember an die Krankenkassen abzuführen. Der Hauptverband hat dem Arbeitsmarktservice alle zur Einhebung des Service-Entgelts notwendigen Daten jeweils bis 20. November eines Jahres elektronisch zur Verfügung zu stellen.
 
 ## Art. 3 § 52
@@ -850,11 +870,11 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 § 54. Die näheren Bestimmungen über die Auszahlung der Leistungen nach diesem Bundesgesetz werden durch Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen erlassen.
 
 ## Art. 3 § 55
-<!-- {"label":"Art. 3 § 55","id":"NOR12109085","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"Art. 3 § 55","id":"NOR40174009","since":"2016-01-01","amended_by":"BGBl. I Nr. 106/2015"} -->
 
 **Mitwirkung der Gemeinden**
 § 55. (1) Die Gemeinden sind auf Verlangen der Landesgeschäftsstelle verpflichtet, bei der Geltendmachung des Anpruches, bei der Kontrollmeldung und bei der Auszahlung des Arbeitslosengeldes mitzuwirken.
-(2) Den Gemeinden kann der ihnen aus der Mitwirkung nach Abs. 1 erwachsende Verwaltungsmehraufwand vergütet werden. Das gleiche gilt, wenn Gemeinden zu Zahlstellen im Sinne des § 51 Abs. 1 bestellt werden. Das Ausmaß der Vergütung bestimmt der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen.
+(2) Den Gemeinden kann der ihnen aus der Mitwirkung nach Abs. 1 erwachsende Verwaltungsmehraufwand vergütet werden. Das Ausmaß der Vergütung bestimmt der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## Art. 3 § 56
 <!-- {"label":"Art. 3 § 56","id":"NOR40168302","since":"2015-01-24","amended_by":"BGBl. I Nr. 28/2015"} -->
@@ -916,13 +936,12 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (5) Die gemäß Abs. 1 bis 4 gegenüber den regionalen Geschäftsstellen bestehenden Verpflichtungen bestehen auch gegenüber dem Bundesverwaltungsgericht, soweit die entsprechenden Daten eine wesentliche Voraussetzung zur Erfüllung seiner Aufgaben bilden.
 
 ## Art. 6 § 70
-<!-- {"label":"Art. 6 § 70","id":"NOR12098238","since":"1977-12-22"} -->
+<!-- {"label":"Art. 6 § 70","id":"NOR40174010","since":"2016-01-01","amended_by":"BGBl. I Nr. 106/2015"} -->
 
 **Stempel- und Gebührenfreiheit**
 § 70. (1) Die im Verfahren nach diesem Bundesgesetz erforderlichen Eingaben und deren Beilagen, Ausfertigungen, Niederschriften, Entscheidungen, Vollmachten und Zeugnisse sind von den Stempel- und Rechtsgebühren befreit.
 (BGBl. Nr. 261/1967, Art. I Z. 13)
-(2) Die §§ 76 bis 78 des AVG 1950 und die auf Grund dieser Bestimmungen erlassenen Verordnungen sind im Verfahren nach diesem Bundesgesetz nicht anzuwenden.
-(BGBl. Nr. 92/1959, Art. 6 lit. d)
+(2) Die §§ 76, 77 und 78 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 – AVG, BGBl. Nr. 51/1991, und die auf Grund dieser Bestimmungen erlassenen Verordnungen sind im Verfahren nach diesem Bundesgesetz nicht anzuwenden.
 
 ## Art. 6 § 71
 <!-- {"label":"Art. 6 § 71","id":"NOR40053750","since":"2005-01-01","amended_by":"BGBl. I Nr. 77/2004"} -->
@@ -992,11 +1011,10 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (2) Die gemäß Abs. 1 Z. 1 außer Kraft getretenen reichsrechtlichen Vorschriften werden durch Kundmachung des Bundesministers für soziale Verwaltung verlautbart.
 
 ## Art. 7 § 78
-<!-- {"label":"Art. 7 § 78","id":"NOR12098247","since":"1984-01-01","amended_by":"BGBl. Nr. 617/1983"} -->
+<!-- {"label":"Art. 7 § 78","id":"NOR40174011","since":"2016-01-01","amended_by":"BGBl. I Nr. 106/2015"} -->
 
 **Vollziehung**
-§ 78. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für soziale Verwaltung betraut.
-(2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
+§ 78. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
 <!-- {"label":"Art. 7 § 79","id":"NOR40178439","since":"2015-12-29","amended_by":"BGBl. I Nr. 162/2015"} -->
@@ -1219,6 +1237,12 @@ nach dem 31. Dezember 2001, ist der gemäß § 21 Abs. 3 in der Fassung des Bund
 (4) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat dafür zu sorgen, dass die Auswirkungen des mit 1. Jänner 2013 eingeführten Zusatzbetrages gemäß § 20 Abs. 6 nach zwei Jahren evaluiert werden.
 (5) Das Arbeitsmarktservice Österreich hat die Auswirkungen und die Entwicklung der Inanspruchnahme des Umschulungsgeldes (§ 39b) zu evaluieren und dem Bundesminister für Arbeit, Soziales und Konsumentenschutz bis zum 30. September eines jeden Kalenderjahres über die Ergebnisse zu berichten. Der Bericht ist erstmals im Kalenderjahr 2015 zu übermitteln.
 (6) Das Arbeitsmarktservice Österreich hat die Auswirkungen und die Entwicklung der Inanspruchnahme des mit 1. Juli 2013 eingeführten Bildungsteilzeitgeldes gemäß § 26a im Jahr 2014 zu evaluieren und dem Bundesminister für Arbeit, Soziales und Konsumentenschutz über die Ergebnisse zu berichten.
+
+## Art. 7 § 84
+<!-- {"label":"Art. 7 § 84","id":"NOR40174014","since":"2016-01-01","amended_by":"BGBl. I Nr. 106/2015"} -->
+
+**Verweisungen**
+§ 84. Soweit in diesem Gesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR12161615","since":"1997-04-25","amended_by":"BGBl. I Nr. 47/1997"} -->
