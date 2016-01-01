@@ -159,7 +159,7 @@ anzusetzen.
 (8) Bei Entsendung gemäß § 1 Abs. 1 Z 3 und 4 gebührt der Funktionszuschlag in halber Höhe.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40134222","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 10","id":"NOR40185839","since":"2016-01-01","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Gefahrenzuschlag**
 § 10. Der Gefahrenzuschlag beträgt für Personen, die in einem Einsatz überwiegend und unmittelbar
@@ -167,7 +167,8 @@ anzusetzen.
 - 2. mit der Beseitigung von gefährlichen radioaktiven oder chemischen Stoffen oder der Überwachung dieser Tätigkeiten beauftragt sind 3 Werteinheiten,
 - 3. mit dem Suchen und Retten von Personen aus Vertrümmerungen, Verschüttungen und Einschließungen in gefährdeten Räumen, insbesondere im urbanen Bereich beauftragt sind 3 Werteinheiten,
 - 4. mit der Bekämpfung von Seuchen beauftragt sind ............................................... 4 Werteinheiten,
-- 5. mit Aufgaben der Spezialaufklärung beauftragt sind, sofern diese Aufgaben mit einer außergewöhnlichen Gefährdung für Leib und Leben verbunden ist und nicht durch § 1 Abs. 4 abgegolten wird......................................................... 4 Werteinheiten.
+- 5. mit Aufgaben der Spezialaufklärung beauftragt sind, sofern diese Aufgaben mit einer außergewöhnlichen Gefährdung für Leib und Leben verbunden ist und nicht durch § 1 Abs. 4 abgegolten wird......................................................... 4 Werteinheiten,
+- 6. mit Aufgaben und Tätigkeiten der Militärpolizei beauftragt sind 2 Werteinheiten.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40048745","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
