@@ -35,9 +35,9 @@ language_status: "official"
 (2) Wenn sich der Versicherer auf die Unwirksamkeit einer nicht in Schriftform abgegebenen Erklärung berufen will, so hat er dies dem Erklärenden unverzüglich nach dem Zugang der Erklärung mitzuteilen. Dem Empfänger steht es frei, das Formgebrechen sodann binnen 14 Tagen durch Absendung einer schriftlichen Erklärung fristwahrend zu beseitigen.
 
 ## § 1c
-<!-- {"label":"§ 1c","id":"NOR40144623","since":"2012-12-21","amended_by":"BGBl. I Nr. 12/2013"} -->
+<!-- {"label":"§ 1c","id":"NOR40168839","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
 
-§ 1c. Der Faktor Geschlecht darf – vorbehaltlich des § 18f Abs. 7 VAG – nicht zu unterschiedlichen Prämien oder Leistungen für Frauen und Männer führen.
+§ 1c. Der Faktor Geschlecht darf – vorbehaltlich des § 93 Abs. 7 des Versicherungsaufsichtsgesetzes 2016 (VAG 2016), BGBl. I Nr. 34/2015 – nicht zu unterschiedlichen Prämien oder Leistungen für Frauen und Männer führen.
 
 ## § 1d
 <!-- {"label":"§ 1d","id":"NOR40144624","since":"2013-01-01","amended_by":"BGBl. I Nr. 12/2013"} -->
@@ -78,14 +78,14 @@ language_status: "official"
 (4) Eine Vereinbarung, durch welche der Versicherungsnehmer darauf verzichtet, den Vertrag wegen Irrtums anzufechten, ist unwirksam.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40138475","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
+<!-- {"label":"§ 5a","id":"NOR40168840","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 § 5a. (1) Die Vereinbarung der elektronischen Kommunikation bedarf der ausdrücklichen Zustimmung des Versicherungsnehmers, die gesondert erklärt werden muss. Sie kann von jeder der Vertragsparteien jederzeit widerrufen werden. Auf dieses Recht ist der Versicherungsnehmer vor Einholung seiner Zustimmung hinzuweisen.
 (2) Bei Vereinbarung der elektronischen Kommunikation können sich die Vertragsparteien die Schriftform nur für Erklärungen, die Bestand oder Inhalt des Versicherungsverhältnisses betreffen, ausbedingen, sofern dies aus Gründen der Rechtssicherheit sachlich gerechtfertigt und für den Versicherungsnehmer nicht gröblich benachteiligend ist. Eine solche Vereinbarung der Schriftform bedarf der ausdrücklichen Zustimmung des Versicherungsnehmers, die gesondert erklärt werden muss.
 (3) Bei Vereinbarung der elektronischen Kommunikation kann der Versicherer Versicherungsbedingungen, Versicherungsscheine nach Maßgabe des § 3 Abs. 1, Erklärungen und andere Informationen, der Versicherungsnehmer Erklärungen und andere Informationen elektronisch übermitteln.
 (4) Auch bei Vereinbarung der elektronischen Kommunikation haben die Vertragsparteien das Recht, ihre Erklärungen und Informationen auf Papier zu übermitteln. Macht der Versicherer davon oder vom Recht des Widerrufs dieser Vereinbarung Gebrauch, so muss er den Versicherungsnehmer rechtzeitig elektronisch davon verständigen und ihn dabei auf die Rechtsfolgen des § 10 hinweisen.
 (5) Hat der Versicherungsnehmer Versicherungsbedingungen, Versicherungsscheine, Erklärungen oder andere Informationen nur elektronisch erhalten, so kann er jederzeit – jeweils einmalig kostenfrei – auch deren Ausfolgung auf Papier oder in einer anderen von ihm gewünschten und vom Versicherer allgemein zur Auswahl gestellten Art verlangen. Auf dieses Recht ist der Versicherungsnehmer vor Einholung seiner Zustimmung zur elektronischen Kommunikation hinzuweisen.
-(6) Von der Vereinbarung der elektronischen Kommunikation bleibt die Erfüllung der Informationspflichten nach den §§ 9a, 18b und 75 VAG unberührt.
+(6) Von der Vereinbarung der elektronischen Kommunikation bleibt die Erfüllung der Informationspflichten nach den gemäß § 252, § 253, § 254 und § 255 VAG 2016 unberührt.
 (7) Bei elektronischer Übermittlung von vertragsrelevanten Inhalten ist der Versicherungsnehmer klar und deutlich darauf hinzuweisen, dass die Sendung einen Versicherungsschein oder eine bestimmte andere vertragsrelevante Information betrifft.
 (8) Die elektronische Übermittlung erfordert, dass
 - 1. die Vereinbarung über die elektronische Kommunikation die Übermittlungsart sowie die Verpflichtung beider Vertragspartner enthält, Angaben über ihren Zugang zum Internet zu machen und eine Änderung dieser Daten bekanntzugeben;
@@ -99,25 +99,25 @@ language_status: "official"
 (11) Die Abs. 1 bis 9 gelten auch für die elektronische Kommunikation zwischen dem Versicherer und einem Versicherten oder einem sonstigen Dritten.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR40138450","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
+<!-- {"label":"§ 5b","id":"NOR40168841","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 § 5b. (1) Gibt der Versicherungsnehmer seine Vertragserklärung dem Versicherer oder seinem Beauftragten persönlich ab, so hat dieser ihm unverzüglich eine Kopie dieser Vertragserklärung auszuhändigen.
 (2) Der Versicherungsnehmer kann binnen zweier Wochen vom Vertrag zurücktreten, sofern er
 - 1. entgegen Abs. 1 keine Kopie seiner Vertragserklärung erhalten hat,
 - 2. die Versicherungsbedingungen einschließlich der Bestimmungen über die Festsetzung der Prämie, soweit diese nicht im Antrag bestimmt ist, und über vorgesehene Änderungen der Prämie nicht vor Abgabe seiner Vertragserklärung erhalten hat oder
-- 3. die in den §§ 9a und 18b VAG und, sofern die Vermittlung durch einen Versicherungsvermittler in der Form „Versicherungsagent“ erfolgte, die in den §§ 137f Abs. 7 bis 8 und 137g GewO 1994 unter Beachtung des § 137h GewO 1994 vorgesehenen Mitteilungen nicht erhalten hat.
+- 3. die in den § 252, § 253 und § 255 VAG 2016 und, sofern die Vermittlung durch einen Versicherungsvermittler in der Form „Versicherungsagent“ erfolgte, die in den §§ 137f Abs. 7 bis 8 und 137g GewO 1994 unter Beachtung des § 137h GewO 1994 vorgesehenen Mitteilungen nicht erhalten hat.
 (3) Dem Versicherer obliegt der Beweis, daß die in Abs. 2 Z 1 und 2 angeführten Urkunden rechtzeitig ausgefolgt und die in Abs. 2 Z 3 angeführten Mitteilungspflichten rechtzeitig erfüllt worden sind.
 (4) Die Frist zum Rücktritt nach Abs. 2 beginnt erst zu laufen, wenn die in Abs. 2 Z 3 angeführten Mitteilungspflichten erfüllt worden sind, dem Versicherungsnehmer der Versicherungsschein und die Versicherungsbedingungen ausgefolgt worden sind und er über sein Rücktrittsrecht belehrt worden ist.
 (5) Der Rücktritt bedarf zu seiner Rechtwirksamkeit der geschriebenen Form; es genügt, wenn die Erklärung innerhalb der Frist abgesendet wird. Das Rücktrittsrecht erlischt spätestens einen Monat nach Zugang des Versicherungsscheins einschließlich einer Belehrung über das Rücktrittsrecht. Hat der Versicherer vorläufige Deckung gewährt, so gebührt ihm hiefür die ihrer Dauer entsprechende Prämie.
 (6) Das Rücktrittsrecht gilt nicht, wenn die Vertragslaufzeit weniger als sechs Monate beträgt.
 
 ## § 5c
-<!-- {"label":"§ 5c","id":"NOR40138476","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
+<!-- {"label":"§ 5c","id":"NOR40168842","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 § 5c. (1) Ist der Versicherungsnehmer Verbraucher (§ 1 Abs. 1 Z 2 KSchG), so kann er vom Versicherungsvertrag oder seiner Vertragserklärung ohne Angabe von Gründen binnen 14 Tagen in geschriebener Form zurücktreten. Hat der Versicherer dem Versicherungsnehmer vorläufige Deckung gewährt, so gebührt ihm dafür die ihrer Dauer entsprechende Prämie.
 (2) Die Frist zur Ausübung des Rücktrittsrechts beginnt mit dem Tag zu laufen, an dem dem Versicherungsnehmer
 - 1. der Versicherungsschein und die Versicherungsbedingungen einschließlich der Bestimmungen über die Prämienfestsetzung oder änderung,
-- 2. die in §§ 9a und 18b VAG sowie in den §§ 137f Abs. 7 und 8 und 137g in Verbindung mit § 137h GewO 1994 vorgesehenen Informationen und
+- 2. die in § 252, § 253 und § 255 VAG 2016 sowie in den §§ 137f Abs. 7 und 8 und 137g in Verbindung mit § 137h GewO 1994 vorgesehenen Informationen und
 - 3. eine Belehrung über das Rücktrittsrecht
 zugegangen sind.
 (3) Das Rücktrittsrecht nach Abs. 1 steht dem Versicherungsnehmer nicht zu, wenn die Vertragslaufzeit weniger als sechs Monate beträgt. Es erlischt spätestens einen Monat nach dem Zugang des Versicherungsscheins und einer Belehrung über das Rücktrittsrecht.
@@ -204,9 +204,9 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 (2) Der Versicherer hat auf Verlangen des Versicherungsnehmers oder jedes Versicherten Auskunft über und Einsicht in Gutachten zu geben, die auf Grund einer ärztlichen Untersuchung eines Versicherten erstattet worden sind, wenn die untersuchte Person der Auskunftserteilung oder Einsichtgewährung zustimmt. Auf Verlangen sind den auskunftsberechtigten Personen gegen Aufwandersatz auch Abschriften dieser Gutachten zur Verfügung zu stellen.
 
 ## § 11d
-<!-- {"label":"§ 11d","id":"NOR40138479","since":"2012-10-01","amended_by":"BGBl. I Nr. 34/2012"} -->
+<!-- {"label":"§ 11d","id":"NOR40168843","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
 
-§ 11d. Nach den §§ 11a und 11b erhobene Gesundheitsdaten unterliegen dem besonderen Geheimnisschutz des § 108a VAG mit der Maßgabe, dass das Vorliegen eines berechtigten privaten Interesses an der Weitergabe außerhalb der Fälle der §§ 11a und 11c ausgeschlossen ist. Derartige Daten sind umgehend zu löschen, sobald sie nicht mehr für einen rechtlich zulässigen Zweck aufbewahrt werden; dies gilt insbesondere im Zusammenhang mit Gesundheitsdaten, die in Vorbereitung eines nicht zustande gekommenen Versicherungsvertrags erhoben wurden.
+§ 11d. Nach den §§ 11a und 11b erhobene Gesundheitsdaten unterliegen dem besonderen Geheimnisschutz des § 321 VAG 2016 mit der Maßgabe, dass das Vorliegen eines berechtigten privaten Interesses an der Weitergabe außerhalb der Fälle der §§ 11a und 11c ausgeschlossen ist. Derartige Daten sind umgehend zu löschen, sobald sie nicht mehr für einen rechtlich zulässigen Zweck aufbewahrt werden; dies gilt insbesondere im Zusammenhang mit Gesundheitsdaten, die in Vorbereitung eines nicht zustande gekommenen Versicherungsvertrags erhoben wurden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40138454","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
@@ -1215,12 +1215,12 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 § 158i. Der Versicherer hat dem Versicherungsnehmer auf Verlangen unter Angabe der Versicherungssumme zu bescheinigen, daß eine der zu bezeichnenden Rechtsvorschrift entsprechende Haftpflichtversicherung besteht.
 
 ## § 158j
-<!-- {"label":"§ 158j","id":"NOR12037697","since":"1995-01-01","amended_by":"BGBl. Nr. 509/1994"} -->
+<!-- {"label":"§ 158j","id":"NOR40168844","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **Siebentes Kapitel**
 **Rechtsschutzversicherung**
 § 158j. (1) Bei der Rechtsschutzversicherung sorgt der Versicherer für die Wahrnehmung der rechtlichen Interessen des Versicherungsnehmers in den im Vertrag umschriebenen Bereichen und trägt die dem Versicherungsnehmer dabei entstehenden Kosten. Wenn sich aus dem Vertrag nichts anderes ergibt, umfaßt die Versicherung sowohl die Wahrnehmung der Interessen in einem gerichtlichen oder sonstigen behördlichen Verfahren als auch außerhalb eines solchen.
-(2) Werden Gefahren aus dem Bereich der Rechtsschutzversicherung neben anderen Gefahren versichert, so müssen im Versicherungsschein der Umfang der Deckung in der Rechtsschutzversicherung und die hiefür zu entrichtende Prämie gesondert ausgewiesen werden. Beauftragt der Versicherer mit der Schadenregulierung ein anderes Unternehmen (§ 12 Abs. 1 Z 2 des Versicherungsaufsichtsgesetzes), so ist dieses im Versicherungsschein zu bezeichnen.
+(2) Werden Gefahren aus dem Bereich der Rechtsschutzversicherung neben anderen Gefahren versichert, so müssen im Versicherungsschein der Umfang der Deckung in der Rechtsschutzversicherung und die hiefür zu entrichtende Prämie gesondert ausgewiesen werden. Beauftragt der Versicherer mit der Schadenregulierung ein anderes Unternehmen (§ 99 Abs. 1 Z 2 VAG 2016), so ist dieses im Versicherungsschein zu bezeichnen.
 
 ## § 158k
 <!-- {"label":"§ 158k","id":"NOR12026592","since":"1994-01-01","amended_by":"BGBl. Nr. 90/1993"} -->
@@ -1307,10 +1307,10 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 (2) Ist eine Kapitalversicherung für den Todesfall in der Art genommen, daß der Eintritt der Verpflichtung des Versicherers zur Zahlung des vereinbarten Kapitals gewiß ist, so steht das Kündigungsrecht dem Versicherungsnehmer auch dann zu, wenn die Prämie in einer einmaligen Zahlung besteht.
 
 ## § 165a
-<!-- {"label":"§ 165a","id":"NOR40138469","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
+<!-- {"label":"§ 165a","id":"NOR40168845","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 § 165a. (1) Der Versicherungsnehmer ist berechtigt, binnen 30 Tagen nach seiner Verständigung vom Zustandekommen des Vertrags von diesem zurückzutreten. Hat der Versicherer vorläufige Deckung gewährt, so gebührt ihm hiefür die ihrer Dauer entsprechende Prämie.
-(2) Hat der Versicherer der Verpflichtung zur Bekanntgabe seiner Anschrift (§ 9a Abs. 1 Z 1 VAG) nicht entsprochen, so beginnt die Frist zum Rücktritt nach Abs. 1 nicht zu laufen, bevor dem Versicherungsnehmer diese Anschrift bekannt wird.
+(2) Hat der Versicherer der Verpflichtung zur Bekanntgabe seiner Anschrift (§ 252 Abs. 1 Z 1 VAG 2016) nicht entsprochen, so beginnt die Frist zum Rücktritt nach Abs. 1 nicht zu laufen, bevor dem Versicherungsnehmer diese Anschrift bekannt wird.
 (2a) Ist der Versicherungsnehmer Verbraucher (§ 1 Abs. 1 Z 2 KSchG), so beginnt die Frist zum Rücktritt nach Abs. 1 und 2 erst dann zu laufen, wenn er auch über dieses Rücktrittsrecht belehrt worden ist.
 (3) Die vorstehenden Absätze gelten nicht für Gruppenversicherungsverträge und für Verträge mit einer Laufzeit von höchstens sechs Monaten.
 
