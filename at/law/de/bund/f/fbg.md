@@ -61,6 +61,7 @@ language_status: "official"
 - 14. Eintragungen im Insolvenzverfahren gemäß § 77a Abs.1 IO;
 (Anm.: Z 14a aufgehoben durch BGBl. I Nr. 58/2010)
 - 15. Vorgänge, durch die ein Betrieb oder Teilbetrieb übertragen wird sowie deren Rechtsgrund; die Eintragungen sind sowohl beim Erwerber als auch beim Veräußerer vorzunehmen;
+- 15a. die Feststellung, dass der Rechtsträger als Scheinunternehmen gilt (§ 8 SBBG);
 - 16. sonstige Eintragungen, die gesetzlich vorgesehen sind.
 (2) Bei der Eintragung natürlicher Personen ist auch deren Anschrift ersichtlich zu machen.
 (3) Wenn ein Rechtsträger dies beantragt, ist auch die Adresse seiner Internetseite einzutragen.
