@@ -158,19 +158,19 @@ für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 180 Stun
 (7) Liegen zusätzliche Behinderungen vor, so ist der Pflegebedarf gemäß § 4 festzustellen. Ergibt diese Beurteilung eine höhere Einstufung, so gebührt das entsprechende Pflegegeld.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40124693","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 5","id":"NOR40168008","since":"2016-01-01","amended_by":"BGBl. I Nr. 12/2015"} -->
 
 **3. ABSCHNITT**
 **Pflegegeld**
 **Höhe des Pflegegeldes**
 § 5. Das Pflegegeld gebührt zwölf Mal jährlich und beträgt monatlich
-| in Stufe 1 | 154,20 Euro, |
-| in Stufe 2 | 284,30 Euro, |
-| in Stufe 3 | 442,90 Euro, |
-| in Stufe 4 | 664,30 Euro, |
-| in Stufe 5 | 902,30 Euro, |
-| in Stufe 6 | 1 260,00 Euro und |
-| in Stufe 7 | 1 655,80 Euro. |
+in Stufe 1 157,30 Euro
+in Stufe 2 290,00 Euro,
+in Stufe 3 451,80 Euro,
+in Stufe 4 677,60 Euro,
+in Stufe 5 920,30 Euro,
+in Stufe 6 1285,20 Euro und
+in Stufe 7 1688,90 Euro.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40154073","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
@@ -730,7 +730,7 @@ Solche Projekte sind insbesondere:
 (2) Allen am 1. Juli 1993 noch nicht rechtskräftig abgeschlossenen Verfahren sind für die Zeit bis zum 30. Juni 1993 die bis zu diesem Zeitpunkt jeweils für die Beurteilung des Anspruches geltenden Bestimmungen der im § 3 genannten Normen zugrunde zu legen; § 38 Abs. 1 erster Satz und Abs. 2 gelten sinngemäß. Dies gilt auch für gerichtliche Verfahren.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40102039","since":"2009-01-01","amended_by":"BGBl. I Nr. 128/2008"} -->
+<!-- {"label":"§ 44","id":"NOR40168013","since":"2016-01-01","amended_by":"BGBl. I Nr. 12/2015"} -->
 
 § 44. (1) Ab 1. Juli 1993 ist ein Ausgleich zu leisten, wenn
 - 1. das Pflegegeld gemäß § 38 oder § 40 betragsmäßig geringer ist als die bisherige pflegebezogene Geldleistung (einschließlich allfälliger Sonderzahlungsanteile),
@@ -746,6 +746,7 @@ Der Ausgleich nach Z 1 und 2 ist in Höhe des Unterschiedsbetrages zwischen dem 
 - 2. bei einem Anspruch auf ein Pflegegeld der Stufen 3 bis 5 um 5% und
 - 3. bei einem Anspruch auf ein Pflegegeld der Stufen 6 oder 7 um 6%.
 Der Vervielfachung sind die für das Jahr 2008 gebührenden Beträge zugrunde zu legen.
+(7) Die Ausgleiche gemäß Abs. 1 sind mit Wirkung vom 1. Jänner 2016 von Amts wegen um 2% zu erhöhen und gemäß § 18 Abs. 4 auf Beträge von vollen 10 Cent zu runden. Der Vervielfachung sind die für das Jahr 2015 gebührenden Beträge zugrunde zu legen.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12109806","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
