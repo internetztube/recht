@@ -337,19 +337,9 @@ Ab 1.1.2015 beträgt die Höchstbeitragsgrundlage 4 650,00 € vgl. BGBl. II Nr.
 <!-- {"label":"§ 20","id":"NOR40174439","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Allgemeine Beiträge**
-§ 20. (1) Als allgemeiner Beitrag sind, sofern sich nicht aus Abs. 2 etwas anderes ergibt, 6,72 % der Beitragsgrundlage (§ 19) zu leisten.
+§ 20. (1) Als allgemeiner Beitrag sind, sofern sich nicht aus Abs. 2 etwas anderes ergibt, 7,305% der Beitragsgrundlage (§ 19) zu leisten.
 (2) Versicherte gemäß § 1 Abs. 1 Z 7, 12 und 14 lit. b haben zusätzlich 0,8 % der Beitragsgrundlage (Abs. 1) als Beitrag zu leisten.
-(3) Der monatliche Beitrag für Selbstversicherte nach § 7a beträgt hinsichtlich der Krankenversicherung 16,24 €; die §§ 20a und 20c sind nicht anzuwenden. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachte Betrag.
-
-## § 20a
-<!-- {"label":"§ 20a","id":"NOR12095483","since":"1992-01-01"} -->
-
-**Zusatzbeitrag in der Krankenversicherung**
-§ 20a. (1) Für in der Krankenversicherung versicherte Personen ist ein Zusatzbeitrag in der Krankenversicherung im Ausmaß von 0,5 vH der Beitragsgrundlage (§ 19) zu leisten. Von diesem Zusatzbeitrag entfallen
-- 1. auf den Versicherten 0,25 vH,
-- 2. auf dessen Dienstgeber 0,25 vH
-der Beitragsgrundlage.
-(2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, soweit nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
+(3) Der monatliche Beitrag für Selbstversicherte nach § 7a beträgt hinsichtlich der Krankenversicherung 16,24 Euro. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2016, der unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachte Betrag.
 
 ## § 20b
 <!-- {"label":"§ 20b","id":"NOR40110470","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
@@ -364,18 +354,11 @@ der Beitragsgrundlage.
 (Anm.: Z 4 aufgehoben durch BGBl. I Nr. 84/2009)
 (4) Die Versicherungsanstalt hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 16a ASVG) von der Einhebung des Zusatzbeitrages nach Abs. 1 abzusehen oder diesen herabzusetzen. Eine besondere soziale Schutzbedürftigkeit liegt jedenfalls dann vor, wenn das Nettoeinkommen im Sinne des § 292 ASVG des (der) Versicherten den Richtsatz nach § 293 Abs. 1 lit. a aa ASVG nicht übersteigt.
 
-## § 20c
-<!-- {"label":"§ 20c","id":"NOR40043418","since":"2004-01-01"} -->
-
-**Ergänzungsbeitrag zur Finanzierung unfallbedingter Leistungen der Krankenversicherung**
-§ 20c. (1) Für in der Krankenversicherung pflichtversicherte und Versicherte nach § 1 Abs. 1 Z 7, 12, 14 lit. b und 18 sowie § 7 Abs. 2 Z 3 ist ein Ergänzungsbeitrag im Ausmaß von 0,1% der Beitragsgrundlage (des Ruhegenusses) zur Finanzierung unfallbedingter Leistungen der Krankenversicherung zu entrichten. Dieser Beitrag entfällt zur Gänze auf den (die) Versicherte(n).
-(2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind auf den Ergänzungsbeitrag nach Abs. 1 anzuwenden.
-
 ## § 20d
 <!-- {"label":"§ 20d","id":"NOR40174440","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Beiträge für Versicherte, die geringfügige Tätigkeiten ausüben**
-§ 20d. (1) Versicherte, die auch eine oder mehrere geringfügige Tätigkeiten nach § 1 ausüben, haben hinsichtlich dieser Tätigkeiten einen Pauschalbeitrag zu leisten. Für jeden Kalendermonat beträgt dieser Pauschalbeitrag 4,00% (allgemeiner Beitrag 3,75% und Zusatzbeitrag 0,25%) der allgemeinen Beitragsgrundlage nach § 19a.
+§ 20d. (1) Versicherte, die auch eine oder mehrere geringfügige Tätigkeiten nach § 1 ausüben, haben hinsichtlich dieser Tätigkeiten einen Pauschalbeitrag zu leisten. Für jeden Kalendermonat beträgt dieser Pauschalbeitrag 4,00% der allgemeinen Beitragsgrundlage nach § 19a.
 (2) Beiträge nach Abs. 1 sind nur so weit vorzuschreiben, als die Summe der allgemeinen Beitragsgrundlagen aus allen Tätigkeiten im Kalendermonat die Höchstbeitragsgrundlage nicht überschreitet.
 
 ## § 21
@@ -383,13 +366,13 @@ der Beitragsgrundlage.
 
 **Sonderbeiträge**
 § 21. (1) Von den Sonderzahlungen, das sind Zahlungen, die in größeren Zeiträumen als Kalendermonaten gewährt werden, wie zum Beispiel ein 13. oder 14. Monatsbezug, Weihnachts- oder Urlaubsgeld, Gewinnanteile oder Bilanzgeld, sind unbeschadet der Bestimmung des § 19 Abs. 3 Beiträge mit dem gleichen Hundertsatz wie für die allgemeinen Beiträge (§ 20) zu leisten. Hiebei sind die in einem Kalenderjahr fällig werdenden Sonderzahlungen bis zum doppelten Betrag der für Jänner dieses Jahres geltenden Höchstbeitragsgrundlage (§ 19 Abs. 6) zu berücksichtigen. § 19 Abs. 7 gilt entsprechend.
-(2) Der Zusatzbeitrag nach § 20a sowie der Pauschalbeitrag nach § 20d sind unter Bedachtnahme auf Abs. 1 auch von den Sonderzahlungen zu leisten.
+(2) Der Pauschalbeitrag nach § 20d ist unter Bedachtnahme auf Abs. 1 auch von den Sonderzahlungen zu leisten.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40174443","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Aufteilung der Beitragslast**
-§ 22. (1) Von den nach den §§ 20 Abs. 1 und 21 festgesetzten Beiträgen entfallen auf den Versicherten 3,75% der Beitragsgrundlage und auf den Dienstgeber 2,97 % der Beitragsgrundlage. ist die Beitragsgrundlage ein Waisenversorgungsgenuß, so hat der Dienstgeber den Beitrag zur Gänze allein zu tragen.
+§ 22. (1) Von den nach den §§ 20 Abs. 1 und 21 festgesetzten Beiträgen entfallen auf den Versicherten 4,1% der Beitragsgrundlage und auf den Dienstgeber 3,205% der Beitragsgrundlage; ist die Beitragsgrundlage ein Waisenversorgungsgenuss, so hat der Dienstgeber den Beitrag zur Gänze allein zu tragen.
 (2) In den Fällen des § 7 Abs. 2 Z. 1 und 3 sind die Beiträge zur Gänze vom Versicherten, in den Fällen des § 7 Abs. 2 Z. 2 zur Gänze vom Dienstgeber zu tragen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 101/2007)
 (4) Bei Kürzung oder teilweisem oder gänzlichem Entfall der Bezüge – mit Ausnahme einer Verminderung der Bezüge auf Grund einer Herabsetzung der Dienstzeit (Teilzeitbeschäftigung) – hat der Dienstgeber den Beitrag, der auf den Unterschiedsbetrag zwischen dem Bezug des Versicherten und der letzten unmittelbar vor der Herabsetzung der Bezüge bestandenen Beitragsgrundlage (§ 19 Abs. 5) entfällt, zur Gänze allein zu tragen. Dies gilt auch bei teilweisem oder gänzlichem Verzicht auf die Bezüge.
@@ -412,7 +395,7 @@ der Beitragsgrundlage.
 - – der Verordnungen (EG) Nr. 883/2004 zur Koordinierung der Systeme der sozialen Sicherheit und 987/2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 oder
 - – der Verordnungen (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und deren Familien, die innerhalb der Gemeinschaft zu- und abwandern und 574/72 über die Durchführung der Verordnung (EWG) Nr. 1408/71 oder
 - – eines auch Regelungen über die Krankenversicherung beinhaltenden bilateralen Abkommens über die soziale Sicherheit
-erfasst ist, so ist, wenn ein Anspruch des Beziehers/der Bezieherin der ausländischen Rente auf Leistungen der Krankenversicherung besteht, auch von dieser ausländischen Rente der Dienstnehmeranteil des nach § 20 Abs. 1 iVm den §§ 22 Abs. 1, 20 Abs. 2, 20a Abs. 1 Z 1 und 20c Abs. 1 zu entrichtenden Krankenversicherungsbeitrages zu entrichten. Dieser Beitrag ist in dem Zeitpunkt fällig, in dem die ausländische Rente ausgezahlt wird.
+erfasst ist, so ist, wenn ein Anspruch des Beziehers/der Bezieherin der ausländischen Rente auf Leistungen der Krankenversicherung besteht, auch von dieser ausländischen Rente der Dienstnehmeranteil des nach § 20 Abs. 1 iVm den §§ 22 Abs. 1 und 20 Abs. 2 zu entrichtenden Krankenversicherungsbeitrages zu entrichten. Dieser Beitrag ist in dem Zeitpunkt fällig, in dem die ausländische Rente ausgezahlt wird.
 (2) Die Versicherungsanstalt hat in regelmäßigen Abständen zu ermitteln, ob eine Rente nach Abs. 1 bezogen wird. Sie hat deren Höhe, deren Leistungsbestandteile, die auszahlende Stelle – einschließlich allfälliger Veränderungen – festzustellen sowie zu ermitteln, in welcher Höhe Beiträge von der ausländischen Rente zu entrichten sind und dies der pensionsauszahlenden Stelle zwecks Einbehalt mitzuteilen. Im Falle eines/einer nach diesem Bundesgesetz Versicherten, der/die Bezieher/in einer Pension nach dem ASVG ist, obliegen diese Aufgaben der Pensionsversicherungsanstalt. Die Versicherungsanstalt hat über die Beitragspflicht auf Antrag des Leistungsbeziehers mit Bescheid abzusprechen (§ 129 iVm §§ 409 ff. ASVG). Bei Zusammentreffen einer oder mehreren ausländische Renten mit einem Ruhegenuss oder einer auf Grund einer nach diesem Bundesgesetz versicherten Tätigkeit zu gewährenden Pension nach dem ASVG mit einer Hinterbliebenenpension, ist die Versicherungsanstalt bzw. die Pensionsversicherungsanstalt zuständig; bei Zusammentreffen eines Ruhegenusses mit einer Eigenpension, die auf Grund einer anderen als nach diesem Bundesgesetz versicherten Tätigkeit erworben wurde, ist jener Versicherungsträger zuständig, bei dem die höhere Leistung gebührt.
 (3) Wird die ausländische Rente gleichzeitig mit einem Ruhe- oder Versorgungsbezug oder einer inländischen Pension bezogen, hat die die inländische Pensionsleistung auszahlende Stelle den für die ausländische Rente zu entrichtenden Krankenversicherungsbeitrag nach Abs. 1 und 2 vom Ruhe- oder Versorgungsgenuss oder von der inländischen Pension einzubehalten und unmittelbar an die Versicherungsanstalt abzuführen.
 (4) Übersteigt der von einer ausländischen Rente zu entrichtende Krankenversicherungsbeitrag nach Abs. 1 die Höhe der gleichzeitig bezogenen inländischen Pensionsleistung, so ist, außer die ausländische Rente ist vom Geltungsbereich der Verordnungen (EWG) Nr. 1408/71 und 574/72 erfasst, dem/der Versicherten der Restbetrag von der Versicherungsanstalt vorzuschreiben.
