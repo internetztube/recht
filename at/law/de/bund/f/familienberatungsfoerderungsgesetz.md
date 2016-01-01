@@ -48,12 +48,12 @@ language_status: "official"
 - 4. deren ordnungsgemäße Geschäftsführung gewährleistet ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40148907","since":"2013-04-18","amended_by":"BGBl. I Nr. 61/2013"} -->
+<!-- {"label":"§ 4","id":"NOR40148911","since":"2016-01-01","amended_by":"BGBl. I Nr. 61/2013"} -->
 
 § 4. (1) Förderungsmittel dürfen nur für die Beratungsstelle gewährt werden, für deren Betrieb der Förderungswerber das Vorliegen eines regionalen oder lokalen Bedarfes glaubhaft macht.
 (2) Der Förderungsbetrag für eine Beratungsstelle ist so zu bemessen, daß er die Kosten für die von einem Rechtsträger betriebene Beratungsstelle, ausgenommen Raum- und Einrichtungskosten, nicht übersteigt. Eine Obergrenze für die Honorarsätze der jeweils anfallenden Beratungsstunden kann mittels Verordnung im Einvernehmen mit dem Bundesminister für Finanzen festgelegt werden.
 (3) Die zugesagten Beträge sind vierteljährlich auszubezahlen.
-(4) Abweichend von Abs. 2 und entsprechend § 8 Abs. 3 Bundes-Behindertengleichstellungsgesetz, BGBl. I Nr. 82/2005, in der jeweils geltenden Fassung, können Kosten für Maßnahmen zur Beseitigung von baulichen und sonstigen Barrieren zusätzlich in die Bemessung der Förderung einbezogen werden.
+(Anm.: Abs. 4 mit Ablauf des 31.12.2015 außer Kraft getreten)
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12097217","since":"1989-01-01","amended_by":"BGBl. Nr. 734/1988"} -->
