@@ -21,7 +21,7 @@ language_status: "official"
 (2) Suchtmittel im Sinne dieses Bundesgesetzes sind Suchtgifte und psychotrope Stoffe.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40103049","since":"2008-12-20","amended_by":"BGBl. I Nr. 143/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40176814","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 § 2. (1) Suchtgifte im Sinne dieses Bundesgesetzes sind Stoffe und Zubereitungen, die durch die Einzige Suchtgiftkonvention vom 30. März 1961 zu New York, BGBl. Nr. 531/1978, in der Fassung des Protokolls vom 25. März 1972 zu Genf, BGBl. Nr. 531/1978, Beschränkungen hinsichtlich der Erzeugung (Gewinnung und Herstellung), des Besitzes, Verkehrs, der Ein-, Aus- und Durchfuhr, der Gebarung oder Anwendung unterworfen und mit Verordnung des der Bundesministerin für Gesundheit, Familie und Jugend als Suchtgifte bezeichnet sind.
 (2) Als Suchtgifte im Sinne dieses Bundesgesetzes gelten ferner Stoffe und Zubereitungen, die durch das Übereinkommen der Vereinten Nationen über psychotrope Stoffe vom 21. Februar 1971 zu Wien, BGBl. III Nr. 148/1997, Beschränkungen im Sinne des Abs. 1 unterworfen, in den Anhängen I und II dieses Übereinkommens enthalten und im Hinblick darauf, dass sie auf Grund ihrer Wirkung und Verbreitung ein den Suchtgiften im Sinne des Abs. 1 vergleichbares Gefährdungspotential aufweisen, mit Verordnung der Bundesministerin für Gesundheit, Familie und Jugend Suchtgiften gleichgestellt sind.
@@ -29,13 +29,13 @@ language_status: "official"
 (4) Nach Maßgabe der Einzigen Suchtgiftkonvention und dieses Bundesgesetzes unterliegen auch Mohnstroh und die Cannabispflanze den im Abs. 1 angeführten Beschränkungen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40103050","since":"2008-12-20","amended_by":"BGBl. I Nr. 143/2008"} -->
+<!-- {"label":"§ 3","id":"NOR40176815","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 § 3. (1) Psychotrope Stoffe im Sinne dieses Bundesgesetzes sind Stoffe und Zubereitungen, die durch das Übereinkommen der Vereinten Nationen über psychotrope Stoffe Beschränkungen im Sinne des § 2 Abs. 1 unterworfen, in den Anhängen III und IV dieses Übereinkommens enthalten und mit Verordnung der Bundesministerin für Gesundheit, Familie und Jugend als psychotrope Stoffe bezeichnet sind.
 (2) Weitere Stoffe und Zubereitungen können mit Verordnung der Bundesministerin für Gesundheit, Familie und Jugend psychotropen Stoffen gleichgestellt werden, wenn sie auf Grund ihrer Wirkung und Verbreitung ein den psychotropen Stoffen im Sinne des Abs. 1 vergleichbares Gefährdungspotential aufweisen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40103051","since":"2008-12-20","amended_by":"BGBl. I Nr. 143/2008"} -->
+<!-- {"label":"§ 4","id":"NOR40176816","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 § 4. Drogenausgangsstoffe im Sinne dieses Bundesgesetzes sind jene Stoffe, die im Anhang 1 der Verordnung (EG) Nr. 273/2004 betreffend Drogenausgangsstoffe, ABl. Nr. L 47 vom 18. Februar 2004, sowie im Anhang der Verordnung (EG) Nr. 111/2005 zur Festlegung von Vorschriften für die Überwachung des Handels mit Drogenausgangsstoffen zwischen der Gemeinschaft und Drittländern, ABl. Nr. L 22 vom 26. Jänner 2005, erfasst sind.
 
@@ -51,7 +51,7 @@ language_status: "official"
 (2) Suchtgifte gemäß § 2 Abs. 2 und 3, die nicht im Anhang I des Übereinkommens über psychotrope Stoffe enthalten sind, und psychotrope Stoffe dürfen überdies nach Maßgabe des § 6 Abs. 5 auch für die Herstellung von Erzeugnissen, die keine psychotrope Wirkung entfalten, erworben, besessen, erzeugt, verarbeitet, befördert sowie eingeführt werden. Die sonstigen für die Herstellung solcher Erzeugnisse maßgeblichen Vorschriften bleiben unberührt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40128104","since":"2011-01-01","amended_by":"BGBl. I Nr. 21/2011"} -->
+<!-- {"label":"§ 6","id":"NOR40176817","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Erzeugung, Verarbeitung, Umwandlung, Erwerb und Besitz**
 § 6. (1) Die Erzeugung, Verarbeitung, Umwandlung, der Erwerb und Besitz von Suchtmitteln ist, sofern im folgenden nicht anderes bestimmt ist, nur gestattet
@@ -106,7 +106,7 @@ language_status: "official"
 (3) Der Arzt, Amtsarzt, Apotheker, Bewährungshelfer, klinische Psychologe, Psychotherapeut oder die Person, die in einer Einrichtung gemäß § 15 gesundheitsbezogene Maßnahmen bei dem Patienten durchführt, hat im Fall des Abs. 2 Z 1 die ausdrückliche Zustimmung des Patienten, im Fall des Abs. 2 Z 2 die Gründe, weshalb die ausdrückliche Zustimmung nicht rechtzeitig eingeholt werden konnte, zu dokumentieren.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12141018","since":"1998-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40176818","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Sicherungsmaßnahmen**
 § 9. (1) Die nach § 6 Abs. 1 bis 6 zum Besitz von Suchtmitteln Berechtigten, die Krankenanstalten sowie alle anderen Einrichtungen, die über ein Arzneimitteldepot verfügen, haben ihren Suchtmittelvorrat durch geeignete, den jeweiligen Umständen entsprechende Maßnahmen gegen unbefugte Entnahme zu sichern. Suchtgifte sind gesondert aufzubewahren.
@@ -114,7 +114,7 @@ language_status: "official"
 (3) Die Anordnung von Sicherungsmaßnahmen betreffend die Sanitätseinrichtungen des Bundesheeres (§ 6 Abs. 4) obliegt dem Bundesminister für Landesverteidigung.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40103178","since":"2008-12-20","amended_by":"BGBl. I Nr. 143/2008"} -->
+<!-- {"label":"§ 10","id":"NOR40176819","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Verordnung**
 § 10. (1) Soweit dies zur Abwehr der durch den Missbrauch von Suchtmitteln für das Leben oder die Gesundheit von Menschen drohenden Gefahren und zur Überwachung des geordneten Verkehrs und der Gebarung mit Suchtmitteln geboten ist, hat die Bundesministerin für Gesundheit, Familie und Jugend mit Verordnung nähere Vorschriften zu erlassen über
@@ -143,13 +143,14 @@ durch qualifizierte und mit Fragen des Suchtgiftmißbrauchs hinreichend vertraut
 (3) Für die Durchführung gesundheitsbezogener Maßnahmen gemäß Abs. 2 Z 3 bis 5 sind insbesondere die Einrichtungen und Vereinigungen gemäß § 15 heranzuziehen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12141021","since":"1998-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40173752","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
 
 § 12. (1) Ist auf Grund bestimmter Tatsachen anzunehmen, daß eine Person Suchtgift mißbraucht, so hat sie die Bezirksverwaltungsbehörde als Gesundheitsbehörde der Begutachtung durch einen mit Fragen des Suchtgiftmißbrauchs hinreichend vertrauten Arzt, der erforderlichenfalls mit zur selbständigen Berufsausübung berechtigten Angehörigen des klinisch-psychologischen oder psychotherapeutischen Berufes zusammenzuarbeiten hat, zuzuführen. Die Person hat sich den hiefür notwendigen Untersuchungen zu unterziehen.
 (2) Ergibt die Begutachtung, daß eine gesundheitsbezogene Maßnahme gemäß § 11 Abs. 2 notwendig ist, so hat die Bezirksverwaltungsbehörde als Gesundheitsbehörde darauf hinzuwirken, daß sich die Person einer solchen zweckmäßigen, ihr nach den Umständen möglichen und zumutbaren und nicht offenbar aussichtslosen Maßnahme unterzieht. Bei der Wahl der gesundheitsbezogenen Maßnahme ist das Wohl der Person, insbesondere der therapeutische Nutzen der Maßnahme, zu beachten. Dabei sind die Kosten im Verhältnis zum Erfolg bei Wahrung der Qualität der Therapie möglichst gering zu halten. Bei mehreren gleichwertig geeigneten Alternativen ist die ökonomisch günstigste zu wählen.
+(3) Die Bezirksverwaltungsbehörde als Gesundheitsbehörde kann von der Person, die sich einer gesundheitsbezogenen Maßnahme nach Abs. 2 unterzieht, verlangen, Bestätigungen über Beginn und Verlauf der Maßnahme vorzulegen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12142285","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 13","id":"NOR40176820","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 § 13. (1) Ist auf Grund bestimmter Tatsachen anzunehmen, daß ein Schüler Suchtgift mißbraucht, so hat ihn der Leiter der Schule einer schulärztlichen Untersuchung zuzuführen. Der schulpsychologische Dienst ist erforderlichenfalls beizuziehen. Ergibt die Untersuchung, daß eine gesundheitsbezogene Maßnahme gemäß § 11 Abs. 2 notwendig ist und ist diese nicht sichergestellt, oder wird vom Schüler, den Eltern oder anderen Erziehungsberechtigten die schulärztliche Untersuchung oder die Konsultierung des schulpsychologischen Dienstes verweigert, so hat der Leiter der Schule anstelle einer Strafanzeige davon die Bezirksverwaltungsbehörde als Gesundheitsbehörde zu verständigen. Schulen im Sinne dieser Bestimmungen sind die öffentlichen und privaten Schulen gemäß Schulorganisationsgesetz, BGBl. Nr. 242/1962, die öffentlichen land- und forstwirtschaftlichen Schulen sowie alle anderen Privatschulen.
 (2) Ergibt
@@ -160,14 +161,14 @@ Grund zur Annahme eines Suchtgiftmißbrauchs, so hat die Stellungskommisssion od
 (3) Die Bezirksverwaltungsbehörde als Gesundheitsbehörde hat in den vorstehend bezeichneten Fällen nach § 12 vorzugehen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40103121","since":"2008-12-20","amended_by":"BGBl. I Nr. 143/2008"} -->
+<!-- {"label":"§ 14","id":"NOR40176821","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 § 14. (1) Steht eine Person, die Suchtgift missbraucht, im Verdacht, eine Straftat nach § 27 Abs. 1 oder 2 begangen zu haben, so hat die Bezirksverwaltungsbehörde nur dann Strafanzeige zu erstatten, wenn sich die Person den notwendigen, zweckmäßigen, ihr nach den Umständen möglichen und zumutbaren und nicht offenbar aussichtslosen gesundheitsbezogenen Maßnahmen gemäß § 11 Abs. 2 nicht unterzieht. Besteht Grund zur Annahme, dass die Voraussetzungen des § 35 vorliegen, so hat sie statt einer Strafanzeige sogleich eine Stellungnahme nach § 35 Abs. 3 Z 2 zu erstatten.
 (2) Die Sicherheitsbehörden haben der Bezirksverwaltungsbehörde als Gesundheitsbehörde die von ihnen wegen des Verdachts einer Straftat nach den §§ 27, 28 oder 28a an die Staatsanwaltschaft erstatteten Berichte unverzüglich mitzuteilen.
 (3) Eine Anzeige oder Stellungnahme gemäß § 14 Abs. 1 ist nicht zu erstatten, wenn der Verdacht sich ausschließlich auf eine Meldung gemäß § 8a Abs. 1 gründet.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40103123","since":"2008-12-20","amended_by":"BGBl. I Nr. 143/2008"} -->
+<!-- {"label":"§ 15","id":"NOR40176822","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **3. Abschnitt**
 **Einrichtungen und Vereinigungen mit Betreuungsangebot für Personen im Hinblick auf Suchtgiftmissbrauch**
@@ -206,7 +207,7 @@ Grund zur Annahme eines Suchtgiftmißbrauchs, so hat die Stellungskommisssion od
 § 18. Wirtschaftsbeteiligte haben den Sicherheitsbehörden auf Verlangen alle Auskünfte zu erteilen, soweit dies zur Verhütung und Verfolgung der unerlaubten Herstellung von Suchtmitteln und der damit im Zusammenhang stehenden Straftaten erforderlich ist.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40103129","since":"2008-12-20","amended_by":"BGBl. I Nr. 143/2008"} -->
+<!-- {"label":"§ 19","id":"NOR40176823","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Überwachung**
 § 19. (1) Die gemäß § 23 Abs. 2 für die Überwachung des Verkehrs und der Gebarung mit Drogenausgangsstoffen zuständigen Behörden sind befugt, bei den Wirtschaftsbeteiligten
@@ -236,7 +237,7 @@ Grund zur Annahme eines Suchtgiftmißbrauchs, so hat die Stellungskommisssion od
 § 22. Das Chemikaliengesetz, BGBl. I Nr. 53/1997, bleibt von den Bestimmungen dieses Bundesgesetzes unberührt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40103134","since":"2008-12-20","amended_by":"BGBl. I Nr. 143/2008"} -->
+<!-- {"label":"§ 23","id":"NOR40176824","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **4. Hauptstück**
 **Überwachung des Verkehrs und der Gebarung mit Suchtmitteln und Drogenausgangsstoffen, Suchtmittel-Datenevidenz und Information**
@@ -267,7 +268,7 @@ Grund zur Annahme eines Suchtgiftmißbrauchs, so hat die Stellungskommisssion od
 (8) Die zur Anwendung dieses Bundesgesetzes erforderlichen Daten dürfen zum Zweck des automationsunterstützten Datenverkehrs ermittelt und verarbeitet werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40103135","since":"2008-12-20","amended_by":"BGBl. I Nr. 143/2008"} -->
+<!-- {"label":"§ 24","id":"NOR40176825","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Suchtmittel-Datenevidenz**
 § 24. Die Bundesministerin für Gesundheit, Familie und Jugend hat
@@ -276,7 +277,7 @@ Grund zur Annahme eines Suchtgiftmißbrauchs, so hat die Stellungskommisssion od
 - 3. zur Gewinnung von Erkenntnissen für die Prävention jene Todesfälle zu erfassen und zu analysieren, die in einem kausalen Zusammenhang mit dem Konsum von Suchtgift stehen.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR40103136","since":"2008-12-20","amended_by":"BGBl. I Nr. 143/2008"} -->
+<!-- {"label":"§ 24a","id":"NOR40176826","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Meldungen an das Suchtmittelregister**
 § 24a. (1) Dem Suchtmittelregister sind zu melden
@@ -328,7 +329,7 @@ Grund zur Annahme eines Suchtgiftmißbrauchs, so hat die Stellungskommisssion od
 - 8. die meldende Behörde.
 
 ## § 24b
-<!-- {"label":"§ 24b","id":"NOR40103137","since":"2008-12-20","amended_by":"BGBl. I Nr. 143/2008"} -->
+<!-- {"label":"§ 24b","id":"NOR40176827","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Meldungen an das bundesweite Substitutionsregister**
 § 24b. (1) Dem bundesweiten Substitutionsregister sind von der Bezirksverwaltungsbehörde als Gesundheitsbehörde alle Personen zu melden, die sich wegen ihrer Gewöhnung an Suchtgift einer Substitutionsbehandlung unterziehen. Die Meldung hat in der von der Bundesministerin für Gesundheit, Familie und Jugend vorgegebenen Form zu erfolgen und zu enthalten
@@ -346,7 +347,7 @@ für statistische und wissenschaftliche Analysen und Untersuchungen über die Su
 (3) Als Beginn der Behandlung im Sinne des Abs. 1 Z 3 gilt das Datum jenes Tages, an dem der Arzt für einen Patienten, erstmals, oder, im Falle einer Behandlungsunterbrechung bei diesem Arzt, erstmals nach der Unterbrechung ein Rezept für ein Substitutionsmittel ausstellt oder ein Substitutionsmittel an den Patienten abgibt oder beim Patienten anwendet. Für den Fall, dass der Patient ohne Abmachung nicht mehr bei dem Arzt erscheint, gilt ein Nichterscheinen von drei Monaten als Behandlungsunterbrechung. Als Ende der Behandlung im Sinne des Abs. 1 Z 4 gilt das Datum jenes Tages, an dem der Arzt für diesen Patienten letztmals, oder, im Falle einer Behandlungsunterbrechung bei diesem Arzt, letztmals vor der Unterbrechung ein Rezept für ein Substitutionsmittel ausgestellt oder ein Substitutionsmittel an den Patienten abgegeben oder beim Patienten angewendet hat. Für den Fall, dass der Patient ohne Abmachung beim Arzt nicht mehr erscheint, gilt ein Nichterscheinen von drei Monaten als Behandlungsunterbrechung. In diesem Fall gilt das Datum des letzten Rezepts vor der Behandlungsunterbrechung als Behandlungsende.
 
 ## § 24c
-<!-- {"label":"§ 24c","id":"NOR40128105","since":"2011-04-29","amended_by":"BGBl. I Nr. 21/2011"} -->
+<!-- {"label":"§ 24c","id":"NOR40176828","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Meldungen und Übermittlungen betreffend suchtgiftbezogene Todesfälle**
 § 24c. (1) Dem Bundesministerium für Gesundheit, Familie und Jugend sind unverzüglich zu melden oder übermitteln
@@ -371,13 +372,13 @@ für statistische und wissenschaftliche Analysen und Untersuchungen über die Su
 (3) Die Meldungen und Übermittlungen gemäß Abs. 1 und 2 haben auf elektronischem Weg zu erfolgen und können auch online erfolgen.
 
 ## § 24d
-<!-- {"label":"§ 24d","id":"NOR40103139","since":"2008-12-20","amended_by":"BGBl. I Nr. 143/2008"} -->
+<!-- {"label":"§ 24d","id":"NOR40176829","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Datenverwendung für statistische und wissenschaftliche Untersuchungen**
 § 24d. Das Bundesministerium für Gesundheit, Familie und Jugend darf die ihm gemäß den §§ 24a, 24b oder 24c gemeldeten Daten zum Zweck der Gewinnung von Erkenntnissen über den missbräuchlichen Umgang mit Suchtmitteln, die Durchführung gesundheitsbezogener Maßnahmen bei Suchtgiftmissbrauch einschließlich der Substitutionsbehandlung und die mit dem Konsum von Suchtgift im Zusammenhang stehenden Todesfälle für statistische und wissenschaftliche Analysen und Untersuchungen, die keine personenbezogenen Ergebnisse zum Ziel haben, verwenden. § 46 Abs. 5 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, ist anzuwenden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40103143","since":"2008-12-20","amended_by":"BGBl. I Nr. 143/2008"} -->
+<!-- {"label":"§ 25","id":"NOR40176830","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Einrichtung und Betrieb des Suchtmittelregisters und des bundesweiten Substitutionsregisters**
 § 25. (1) Das Bundesministerium für Gesundheit, Familie und Jugend hat das Suchtmittelregister und das bundesweite Substitutionsregister jeweils als elektronisches Register einzurichten und zu betreiben und ist Auftraggeber und Betreiber dieser Register. Das Bundesministerium für Gesundheit, Familie und Jugend hat im Hinblick auf die im § 24 Z 1 und 2 genannten Zwecke
@@ -429,7 +430,7 @@ die diesen Behandelten betreffenden Daten aus dem bundesweiten Substitutionsregi
 (14) Die Verpflichtung zur Löschung gemäß Abs. 11 bis 13 besteht nicht, soweit die Daten für die Auswertung gemäß § 24d erforderlich sind und ausschließlich in pseudonymisierter Form verarbeitet werden. Zu diesem Zweck ist ein eigenes Statistik-Register mit ausschließlich pseudonymisierten Daten zu führen, in das die Daten der Register gemäß §§ 24a und 24b nach der Ersetzung der Identifikationsdaten durch das nicht-rückführbar verschlüsselte bereichsspezifische Personenkennzeichen des Eingetragenen zu übernehmen sind. Nicht der Pseudonymisierung unterliegen das Geschlecht, Geburtsjahr, der Geburtsstaat, die Staatsbürgerschaft und der Bezirk, in dem der Eingetragene gemeldet ist. Das Bundesministerium für Gesundheit, Familie und Jugend hat für alle Auswertungen aus dem Statistik-Register eigens einen Dienstleister heranzuziehen, dem unter keinen Umständen Zugriff auf die Register gemäß §§ 24a oder 24b eingeräumt werden darf. Der Dienstleister stellt dem Bundesministerium für Gesundheit, Familie und Jugend ausschließlich die anonymisierten Auswertungsergebnisse zur Verfügung.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40176831","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 26","id":"NOR40176842","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Datenübermittlung**
 § 26. (1) Das Bundesministerium für Gesundheit, Familie und Jugend darf die nach § 24a an das Suchtmittelregister gemeldeten Daten einschließlich personenbezogener Daten nur übermitteln an
@@ -452,7 +453,7 @@ gesundheitsbezogenen Maßnahme bedarf,
 (5) Eine Übermittlung der aus dem Suchtmittelregister oder aus dem bundesweiten Substitutionsregister erhaltenen Daten durch die im Abs. 1 oder 4 genannten Stellen an Dritte ist unzulässig, soweit sich aus diesem Bundesgesetz nichts anderes ergibt.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR40103147","since":"2008-12-20","amended_by":"BGBl. I Nr. 143/2008"} -->
+<!-- {"label":"§ 26a","id":"NOR40176832","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Information**
 § 26a. Die Bundesministerin für Gesundheit, Familie und Jugend hat für die Bereitstellung einer nationalen Kontaktstelle im Informationsnetz der Europäischen Beobachtungsstelle für Drogen und Drogensucht sowie für die hinsichtlich der Gesundheit der Bevölkerung erforderliche Information auf dem Gebiet der Suchtprävention einschließlich der Information über die Beratungs- und Betreuungseinrichtungen Sorge zu tragen.
@@ -477,7 +478,7 @@ ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagess�
 (5) Wer jedoch an Suchtmittel gewöhnt ist und eine Straftat nach Abs. 3 oder Abs. 4 Z 2 vorwiegend deshalb begeht, um sich für seinen persönlichen Gebrauch Suchtmittel oder Mittel zu deren Erwerb zu verschaffen, ist nur mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40093184","since":"2008-01-01","amended_by":"BGBl. I Nr. 110/2007"} -->
+<!-- {"label":"§ 28","id":"NOR40176833","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Vorbereitung von Suchtgifthandel**
 § 28. (1) Wer vorschriftswidrig Suchtgift in einer die Grenzmenge (§ 28b) übersteigenden Menge mit dem Vorsatz erwirbt, besitzt oder befördert, dass es in Verkehr gesetzt werde, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Ebenso ist zu bestrafen, wer die in § 27 Abs. 1 Z 2 genannten Pflanzen zum Zweck der Gewinnung einer solchen Menge Suchtgift anbaut.
@@ -502,7 +503,7 @@ ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagess�
 (5) Mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe ist zu bestrafen, wer eine Straftat nach Abs. 1 begeht und in einer Verbindung einer größeren Zahl von Menschen zur Begehung solcher Straftaten führend tätig ist.
 
 ## § 28b
-<!-- {"label":"§ 28b","id":"NOR40093186","since":"2008-01-01","amended_by":"BGBl. I Nr. 110/2007"} -->
+<!-- {"label":"§ 28b","id":"NOR40176834","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Grenzmenge für Suchtgifte**
 § 28b. Die Bundesministerin für Gesundheit, Familie und Jugend hat im Einvernehmen mit der Bundesministerin für Justiz mit Verordnung für die einzelnen Suchtgifte, bezogen auf die Reinsubstanz des Wirkstoffes, die Untergrenze jener Menge festzusetzen, die geeignet ist, in großem Ausmaß eine Gefahr für das Leben oder die Gesundheit von Menschen herbeizuführen (Grenzmenge). Dabei ist auch auf die Eignung von Suchtgiften, Gewöhnung hervorzurufen, sowie auf das Gewöhnungsverhalten von an einer solchen Sucht Erkrankten Bedacht zu nehmen.
@@ -539,7 +540,7 @@ enthalten, sofern es sich nicht um eine die Grenzmenge (§ 31b) übersteigende M
 (4) Unter den in § 27 Abs. 5 genannten Voraussetzungen ist der Täter jedoch im Fall des Abs. 1 nur mit Freiheitsstrafe bis zu einem Jahr, im Fall des Abs. 2 nur mit Freiheitsstrafe bis zu drei Jahren und im Fall des Abs. 3 nur mit Freiheitsstrafe bis zu fünf Jahren zu bestrafen.
 
 ## § 31b
-<!-- {"label":"§ 31b","id":"NOR40093190","since":"2008-01-01","amended_by":"BGBl. I Nr. 110/2007"} -->
+<!-- {"label":"§ 31b","id":"NOR40176835","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Grenzmenge für psychotrope Stoffe**
 § 31b. Die Bundesministerin für Gesundheit, Familie und Jugend hat im Einvernehmen mit der Bundesministerin für Justiz mit Verordnung für die einzelnen psychotropen Stoffe, bezogen auf die Reinsubstanz des Wirkstoffes, die Untergrenze jener Menge festzusetzen, die geeignet ist, in großem Ausmaß eine Gefahr für das Leben oder die Gesundheit von Menschen herbeizuführen (Grenzmenge). § 28b zweiter Satz gilt dem Sinn nach.
@@ -570,7 +571,7 @@ enthalten, sofern es sich nicht um eine die Grenzmenge (§ 31b) übersteigende M
 (2) Über Suchtmittel und in § 27 Abs. 1 Z 2 und 3 genannte Pflanzen und Pilze, die sichergestellt wurden und nicht für Beweiszwecke benötigt werden, kann die Staatsanwaltschaft nach Durchführung des in § 445a Abs. 1 der Strafprozessordnung, BGBl. 631/1975, vorgesehenen Verfahrens die Einziehung anordnen. Verlangt der Beschuldigte oder ein Haftungsbeteiligter die Entscheidung des Gerichts, so hat der Ankläger einen selbständigen Antrag auf Einziehung zu stellen, über den der Einzelrichter des Landesgerichts im Ermittlungsverfahren mit Beschluss zu entscheiden hat.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40176836","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 35","id":"NOR40176843","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Vorläufiger Rücktritt von der Verfolgung durch die Staatsanwaltschaft**
 § 35. (1) Die Staatsanwaltschaft hat unter den in den Abs. 3 bis 7 genannten Voraussetzungen und Bedingungen von der Verfolgung einer Straftat nach den §§ 27 Abs. 1 und 2 oder 30, die ausschließlich für den eigenen persönlichen Gebrauch oder den persönlichen Gebrauch eines anderen begangen worden ist, ohne dass der Beschuldigte daraus einen Vorteil gezogen hat, unter Bestimmung einer Probezeit von einem Jahr bis zu zwei Jahren vorläufig zurückzutreten.
@@ -607,13 +608,16 @@ Eine Stellungnahme ist jedoch einzuholen, wenn gegen den Beschuldigten innerhalb
 § 37. Nach Einbringen der Anklage hat das Gericht die §§ 35 und 36 sinngemäß anzuwenden und das Verfahren unter den für die Staatsanwaltschaft geltenden Voraussetzungen bis zum Schluss der Hauptverhandlung mit Beschluss einzustellen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40093197","since":"2008-01-01","amended_by":"BGBl. I Nr. 110/2007"} -->
+<!-- {"label":"§ 38","id":"NOR40173757","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
 
 **Nachträgliche Fortsetzung des Strafverfahrens, endgültiger Rücktritt von der Verfolgung und endgültige Einstellung des Strafverfahrens**
 § 38. (1) Das Strafverfahren ist fortzusetzen, wenn vor Ablauf der Probezeit
 - 1. gegen den Beschuldigten (Angeklagten) wegen einer weiteren Straftat nach diesem Bundesgesetz oder wegen einer im Zusammenhang mit seiner Gewöhnung an Suchtmittel begangenen Straftat ein Strafantrag gestellt wird,
 - 2. der Beschuldigte (Angeklagte) sich beharrlich der gesundheitsbezogenen Maßnahme (§ 35 Abs. 6 erster Satz) oder dem Einfluss des Bewährungshelfers (§ 35 Abs. 7) entzieht oder übernommene Pflichten (§ 35 Abs. 6 zweiter Satz) nicht hinreichend erfüllt und die Fortsetzung des Verfahrens geboten erscheint, um den Beschuldigten (Angeklagten) von Straftaten nach diesem Bundesgesetz abzuhalten, oder
 - 3. der Beschuldigte (Angeklagte) einen Antrag auf Fortsetzung des Strafverfahrens stellt.
+(1a) Ist die Staatsanwaltschaft von der Verfolgung nach § 35 Abs. 9 zurückgetreten, so ist das Strafverfahren nur fortzusetzen, wenn binnen eines Jahres
+- 1. die Bezirksverwaltungsbehörde als Gesundheitsbehörde mitteilt, dass sich der Beschuldigte der ärztlichen Begutachtung oder den gesundheitsbezogenen Maßnahmen nicht unterzieht (§ 14 Abs. 1), oder
+- 2. der Beschuldigte einen Antrag auf Fortsetzung des Strafverfahrens stellt.
 (2) Im Fall des Abs. 1 Z 1 ist jedoch neuerlich von der Verfolgung zurückzutreten oder das Strafverfahren neuerlich einzustellen, wenn das wegen der weiteren Straftat geführte Strafverfahren auf andere Weise als durch einen Schuldspruch beendet wird.
 (3) Sofern das Strafverfahren nicht nachträglich fortzusetzen ist, hat die Staatsanwaltschaft nach Ablauf der Probezeit und Erfüllung allfälliger Pflichten von der Verfolgung endgültig zurückzutreten. Das Gericht hat in diesem Fall das Strafverfahren mit Beschluss endgültig einzustellen.
 
@@ -640,7 +644,7 @@ und der Vollzug der Freiheitsstrafe geboten erscheint, um den Verurteilten von d
 (3) Bei einer Entscheidung über den Widerruf der bedingten Strafnachsicht (§ 53 StGB) kann das Gericht vom Widerruf ganz oder zum Teil absehen, wenn sich der Verurteilte einer gesundheitsbezogenen Maßnahme unterzogen hat, die ihn in seiner selbstbestimmten Lebensführung erheblich beschränkt hat.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40124592","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 41","id":"NOR40176837","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Kostentragung**
 § 41. (1) Der Bund hat die Kosten gesundheitsbezogener Maßnahmen gemäß § 11 Abs. 2 Z 1 bis 4 in den Fällen der §§ 35 bis 37 und 39 dieses Bundesgesetzes und des § 173 Abs. 5 Z 9 StPO sowie die Kosten einer Entwöhnungsbehandlung, sonst einer medizinischen oder einer psychotherapeutischen Behandlung (§ 51 Abs. 1 und 3 StGB) eines Rechtsbrechers, dem aus Anlass einer mit seiner Gewöhnung an Suchtmittel im Zusammenhang stehenden Verurteilung die Weisung erteilt worden ist, sich einer solchen Behandlung zu unterziehen, zu übernehmen, wenn
@@ -670,7 +674,7 @@ und der Vollzug der Freiheitsstrafe geboten erscheint, um den Verurteilten von d
 (5) Wenn sich im Rahmen der Verpflichtungen der Zollorgane, an der Vollziehung von Verboten und Beschränkungen des Besitzes, der Verbringung oder der Verwendung von Waren im Verkehr über die Grenzen des Anwendungsgebietes (§ 3 des Zollrechts-Durchführungsgesetzes, BGBl. Nr. 659/1994) mitzuwirken, der Verdacht einer Straftat nach diesem Bundesgesetz ergibt, sind diese Organe ermächtigt, für Sicherheitsbehörden Personen festzunehmen (§§ 170 bis 172 StPO) und eine körperliche Untersuchung mit bildgebenden Verfahren zu veranlassen (Abs. 2 und 3) sowie Suchtmittel vorläufig sicherzustellen, sofern diese Maßnahmen keinen Aufschub dulden. Die Zollorgane haben dabei die Befugnisse und Verpflichtungen von Organen des öffentlichen Sicherheitsdienstes. Sie haben die zuständige Sicherheitsbehörde unverzüglich von den getroffenen Maßnahmen in Kenntnis zu setzen; festgenommene Personen sowie sichergestellte Sachen sind ohne Verzug der Sicherheitsbehörde oder dem Gericht zu übergeben.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40103154","since":"2008-12-20","amended_by":"BGBl. I Nr. 143/2008"} -->
+<!-- {"label":"§ 44","id":"NOR40176838","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **6. Abschnitt**
 **Verwaltungsstrafbestimmungen**
@@ -711,7 +715,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (5) Wer eine Verwaltungsübertretung gemäß Abs. 1 bis 4 begeht, ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 36 300 Euro, im Nichteinbringungsfall mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Im Straferkenntnis gemäß Abs. 1 Z 1 kann auf den Verfall der den Gegenstand der strafbaren Handlung bildenden Sachen erkannt werden. In berücksichtigungswürdigen Fällen ist der Erlös der für verfallen erklärten Sachen dem Eigentümer auszufolgen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12141054","since":"1998-01-01"} -->
+<!-- {"label":"§ 45","id":"NOR40176839","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **6. Hauptstück**
 **Schluß-, Inkrafttretens- und Übergangsbestimmungen**
