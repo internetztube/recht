@@ -19,14 +19,13 @@ language_status: "official"
 **Umfang der Versicherung**
 § 1. (1) Für den Fall der Arbeitslosigkeit versichert (arbeitslosenversichert) sind
 - a) Dienstnehmer, die bei einem oder mehreren Dienstgebern beschäftigt sind,
-- b) Lehrlinge im letzten Lehrjahr der vorgeschriebenen oder vereinbarten Lehrzeit sowie Lehrlinge, die auf Grund eines Kollektivvertrages Anspruch auf eine Lehrlingsentschädigung mindestens in der Höhe des niedrigsten Hilfsarbeiterlohnes haben,
+- b) Lehrlinge,
 - c) Heimarbeiter,
 - d) Personen, die zum Zwecke der vorgeschriebenen Ausbildung für den künftigen, abgeschlossene Hochschulbildung erfordernden Beruf nach Abschluß dieser Hochschulbildung beschäftigt sind, wenn die Ausbildung nicht im Rahmen eines Dienst- oder Lehrverhältnisses erfolgt, jedoch mit Ausnahme der Volontäre, die kein Entgelt beziehen,
 - e) Personen, die österreichische Staatsbürger oder diesen gleichzustellen sind (wie Staatsangehörige eines Mitgliedstaates des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz) und gemäß dem Entwicklungshelfergesetz, BGBl. Nr. 574/1983, von einer Entwicklungshilfeorganisation im Rahmen der Entwicklungshilfe als Entwicklungshelfer oder Experten beschäftigt oder ausgebildet werden,
 - f) selbständige Pecher, das sind Personen, die, ohne auf Grund eines Dienst- oder Lehrverhältnisses beschäftigt zu sein, durch Gewinnung von Harzprodukten in fremden Wäldern eine saisonmäßig wiederkehrende Erwerbstätigkeit ausüben, sofern sie dieser Erwerbstätigkeit in der Regel ohne Zuhilfenahme familienfremder Arbeitskräfte nachgehen,
 - g) Personen, die an einem Verwaltungspraktikum im Sinne des Abschnittes Ia des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, teilnehmen,
-- h) Zeitsoldaten, soweit sie Anspruch auf berufliche Bildung haben (§ 63 des Wehrgesetzes 2001, BGBl. I Nr. 146), im letzten Jahr ihres Wehrdienstes als Zeitsoldaten,
-- i) Personen, die in einem Ausbildungsverhältnis zur Evangelischen Kirche A. B. oder zur Evangelischen Kirche H. B. stehen (Lehrvikare und Pfarramtskandidaten), sowie nicht definitiv bestellt geistliche Amtsträger dieser Kirchen,
+- h) Personen, die in einem Ausbildungsverhältnis zur Evangelischen Kirche A. B. oder zur Evangelischen Kirche H. B. stehen (Lehrvikare und Pfarramtskandidaten), sowie nicht definitiv bestellt geistliche Amtsträger dieser Kirchen,
 soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflichtversichert sind oder Anspruch auf Leistungen einer Krankenfürsorgeanstalt haben und nicht nach Maßgabe der folgenden Bestimmungen versicherungsfrei sind.
 (2) Ausgenommen von der Arbeitslosenversicherungspflicht sind
 - a) Personen, die die allgemeine Schulpflicht noch nicht beendet haben, sowie Personen, die der allgemeinen Schulpflicht nicht unterliegen oder von ihr befreit sind, bis zum 1. Juli des Kalenderjahres, in dem sie das 15. Lebensjahr vollenden;
@@ -34,7 +33,8 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 - c) Personen, die nach § 2 Abs. 1 Z 2 des Bauern-Sozialversicherungsgesetzes, BGBl. Nr. 559/1978, pflichtversichert sind.
 - d) Dienstnehmer, Heimarbeiter und selbständige Pecher, die nach der Höhe des Entgelts geringfügig beschäftigt sind;
 - e) Personen, denen eine im § 22 Abs. 1 genannte Leistung zuerkannt wurde oder welche die Anspruchsvoraussetzungen für eine im § 22 Abs. 1 genannte Leistung, ausgenommen die Korridorpension, erfüllen, oder die jenes Lebensalter, das ein Jahr nach dem gesetzlichen Mindestalter für eine Korridorpension liegt, vollendet haben, ab dem Beginn des folgenden Kalendermonats;
-- f) Teilnehmerinnen und Teilnehmer am Freiwilligen Sozialjahr, am Freiwilligen Umweltschutzjahr, am Gedenkdienst oder am Friedens- und Sozialdienst im Ausland nach dem Freiwilligengesetz, BGBl. I Nr. 17/2012, hinsichtlich dieser gemäß § 4 Abs. 1 Z 11 ASVG versicherten Tätigkeit.
+- f) Teilnehmerinnen und Teilnehmer am Freiwilligen Sozialjahr, am Freiwilligen Umweltschutzjahr, am Gedenkdienst oder am Friedens- und Sozialdienst im Ausland nach dem Freiwilligengesetz, BGBl. I Nr. 17/2012, hinsichtlich dieser gemäß § 4 Abs. 1 Z 11 ASVG versicherten Tätigkeit;
+- g) Teilnehmerinnen und Teilnehmer am Integrationsjahr nach dem Freiwilligengesetz, BGBl. I Nr. 17/2012, hinsichtlich dieser gemäß § 8 Abs. 1 Z 4a ASVG versicherten Tätigkeit.
 (3) Die Versicherungsfreiheit nach Abs. 2 ist bei Dienstnehmern, die bei demselben Dienstgeber zu versicherungspflichtiger und versicherungsfreier Beschäftigung herangezogen werden, nur dann gegeben, wenn sie überwiegend in versicherungsfreier Beschäftigung tätig sind.
 (4) Bei der Beurteilung der Frage, ob eine Beschäftigung als geringfügig gilt, ist § 5 Abs. 2 ASVG sinngemäß anzuwenden. Eine Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes, BGBl. Nr. 16/1970, gilt jedoch dann als geringfügig, wenn das Entgelt die im § 5 Abs. 2 ASVG angeführten Beträge nicht überschreitet.
 (5) Abs. 4 erster Satz gilt sinngemäß für Heimarbeiter und selbständige Pecher.
@@ -249,7 +249,8 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 - 9. auf behördliche Anordnung angehalten worden ist;
 - 10. bei Sterbebegleitung eines nahen Verwandten oder bei Begleitung eines schwersterkrankten Kindes gemäß § 29 oder § 32 krankenversichert war oder im Sinne des § 31 Anspruch auf Leistungen der Krankenfürsorge hatte;
 - 11. am Freiwilligen Sozialjahr, am Freiwilligen Umweltschutzjahr, am Gedenkdienst oder am Friedens- und Sozialdienst im Ausland nach dem Freiwilligengesetz teilnimmt und gemäß § 4 Abs. 1 Z 11 ASVG versichert ist;
-- 12. Pflegekarenzgeld bezogen hat.
+- 12. am Integrationsjahr nach dem Freiwilligengesetz, BGBl. I Nr. 17/2012, teilnimmt und gemäß § 8 Abs. 1 Z 4a ASVG versichert ist;
+- 13. Pflegekarenzgeld bezogen hat.
 (2) Die Rahmenfrist verlängert sich um höchstens fünf Jahre um Zeiträume, in denen der Arbeitslose im Ausland
 - 1. sich einer Ausbildung unterzogen hat, durch die er überwiegend in Anspruch genommen wurde;
 - 2. eine der in Abs. 1 angeführten vergleichbaren Leistungen wegen Arbeitslosigkeit oder Kindererziehung bezogen hat, soweit mit dem betreffenden Staat zwischenstaatliche Regelungen über Arbeitslosenversicherung getroffen wurden oder dies in internationalen Verträgen festgelegt ist.
@@ -266,6 +267,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 (7) Zeiten, die gemäß § 14 anwartschaftsbegründend sind, können zur Rahmenfristerstreckung nicht mehr herangezogen werden.
 (8) Die Rahmenfrist verlängert sich um Zeiträume einer Erwerbstätigkeit im Ausland, die auf Grund eines zwischenstaatlichen Abkommens in der Pensionsversicherung zu berücksichtigen sind, wenn davor mindestens fünf Jahre arbeitslosenversicherungspflichtiger Beschäftigung liegen. In den übrigen Fällen verlängert sich die Rahmenfrist um höchstens fünf Jahre um Zeiträume einer Erwerbstätigkeit im Ausland, die auf Grund eines zwischenstaatlichen Abkommens in der Pensionsversicherung zu berücksichtigen sind.
 (9) Die Rahmenfrist verlängert sich um Zeiträume der Ausübung einer öffentlichen Funktion und um Zeiträume einer Bezugsfortzahlung nach dem Ende einer öffentlichen Funktion.
+(10) Die Rahmenfrist verlängert sich um Zeiträume eines Aufenthaltes im Ausland als Ehegatte, Ehegattin, eingetragener Partner, eingetragene Partnerin oder minderjähriges Kind von in einem Dienstverhältnis zu einer Körperschaft des öffentlichen Rechts stehenden österreichischen Staatsangehörigen im Sinne des § 26 Abs. 3 der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961, sofern diese gemeinsam in dauernder Hausgemeinschaft leben oder als minderjährige Kinder zu deren Haushalt gehören.
 
 ## Art. 2 § 16
 <!-- {"label":"Art. 2 § 16","id":"NOR40178436","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
