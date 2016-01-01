@@ -618,16 +618,16 @@ für die die Marke betreffenden Angelegenheiten als Wohnsitz oder Niederlassung 
 (3) Zuständige Behörde für Verfahren nach Art. 51 Abs. 3 der Verordnung (EU) Nr. 1151/2012 ist das Patentamt.
 
 ## § 68c
-<!-- {"label":"§ 68c","id":"NOR40152737","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+<!-- {"label":"§ 68c","id":"NOR40175750","since":"2016-01-01","amended_by":"BGBl. I Nr. 130/2015"} -->
 
 § 68c. (1) Auf Anträge zur Änderung der Spezifikation gemäß Art. 53 Abs. 2 1. Satz der Verordnung (EU) Nr. 1151/2012 ist das Verfahren gemäß § 68 Abs. 3 und 4 sowie § 68a entsprechend anzuwenden.
-(2) Auf Anträge auf Löschung einer eingetragenen Bezeichnung gemäß Art. 54 Abs. 1 der Verordnung (EU) Nr. 1151/2012 ist das Verfahren gemäß § 68 Abs. 3 und 4 sowie § 68a Abs. 1 bis 5, 7 und 8 entsprechend anzuwenden.
+(2) Anträge auf Änderung der Produktspezifikation können nur von der in der Spezifikation genannten antragstellenden Vereinigung oder deren Rechtsnachfolgerin gestellt werden, sofern sie die Anforderungen gemäß § 15 des EU-Qualitätsregelungen-Durchführungsgesetz – EU-QuaDG, BGBl. I Nr. 130/2015, erfüllt. Andernfalls können Anträge auch von anderen Vereinigungen im Sinne von Art. 3 Abs. 2 der Verordnung (EU) Nr. 1151/2012, gestellt werden.
+(3) Auf Anträge auf Löschung einer eingetragenen Bezeichnung gemäß Art. 54 Abs. 1 der Verordnung (EU) Nr. 1151/2012 ist das Verfahren gemäß § 68 Abs. 3 und 4 sowie § 68a Abs. 1 bis 5, 7 und 8 entsprechend anzuwenden.
 
 ## § 68d
-<!-- {"label":"§ 68d","id":"NOR40092088","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
+<!-- {"label":"§ 68d","id":"NOR40175751","since":"2016-01-01","amended_by":"BGBl. I Nr. 130/2015"} -->
 
-§ 68d. (1) In Verfahren nach diesem Abschnitt kann das Patentamt Stellungnahmen insbesondere von Bundesministerien, Gebietskörperschaften sowie von Verbänden, Organisationen und Institutionen der Wirtschaft einholen.
-(2) In Fragen betreffend die namhaft zu machenden Kontrollstellen und deren besondere Aufgaben ist das Einvernehmen mit dem Bundesminister für Gesundheit, Familie und Jugend herzustellen.
+§ 68d. In Verfahren nach diesem Abschnitt kann das Patentamt Stellungnahmen insbesondere von Bundesministerien, Gebietskörperschaften sowie von Verbänden, Organisationen und Institutionen der Wirtschaft einholen.
 
 ## § 68e
 <!-- {"label":"§ 68e","id":"NOR12041111","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
