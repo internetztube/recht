@@ -376,15 +376,6 @@ language_status: "official"
 **Gericht, Verfahren**
 § 40. Über Angelegenheiten, die in diesem Bundesgesetz dem Gericht zugewiesen sind, verhandelt und entscheidet, sofern es sich nicht um Angelegenheiten handelt, die dem Prozeßgericht zugewiesen sind, der für den Sitz der Privatstiftung zuständige, zur Ausübung der Gerichtsbarkeit in Handelssachen berufene Gerichtshof erster Instanz im Verfahren außer Streitsachen.
 
-## § 41
-<!-- {"label":"§ 41","id":"NOR12037047","since":"1993-09-01"} -->
-
-**Strafbestimmung**
-§ 41. Mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen ist vom Gericht zu bestrafen, wer als Mitglied des Stiftungsvorstands oder des Aufsichtsrats, als Beauftragter oder Abwickler
-- 1. in Darstellungen oder in Übersichten über den Vermögensstand der Privatstiftung, insbesondere in Jahresabschlüssen, die Verhältnisse der Privatstiftung unrichtig wiedergibt oder erhebliche Umstände verschweigt,
-- 2. in Auskünften, die nach § 272 HGB einem Stiftungsprüfer oder die sonstigen Prüfern der Privatstiftung zu geben sind, erhebliche Umstände verschweigt, die Verhältnisse der Privatstiftung unrichtig wiedergibt oder sonst falsche Angaben macht oder
-- 3. über die im Anhang (§§ 236 bis 239 HGB) oder im Lagebericht (§ 243 HGB) anzugebenden Tatsachen falsche Angaben macht oder erhebliche Umstände verschweigt.
-
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40124541","since":"2011-04-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
