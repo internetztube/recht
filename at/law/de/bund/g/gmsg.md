@@ -1027,4 +1027,4 @@ macht sich eines Finanzvergehens schuldig und ist mit Geldstrafe bis zu 200 000 
 <!-- {"label":"§ 117","id":"NOR40178820","since":"2016-01-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Inkrafttreten**
-§ 117. Dieses Bundesgesetz tritt mit xx. xx 20xx in Kraft.
+§ 117. Dieses Bundesgesetz tritt mit 1. Jänner 2016 in Kraft.
