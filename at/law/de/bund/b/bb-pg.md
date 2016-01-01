@@ -139,7 +139,7 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 (4) Die Beitragsgrundlage für Kalendermonate, in denen Pflegeteilzeit in Anspruch genommen wird, erhöht sich um die Beitragsgrundlage gemäß § 44 Abs. 1 Z 19 ASVG, sofern ein aliquotes Pflegekarenzgeld nach § 21c des Bundespflegegeldgesetzes – BPGG, BGBl. Nr. 110/1993, bezogen wird.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40146269","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40146274","since":"2016-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Ruhegenussbemessungsgrundlage**
 § 5. (1) 83% der Ruhegenussberechnungsgrundlage bilden die volle Ruhegenussbemessungsgrundlage.
@@ -1100,10 +1100,13 @@ der Vollpension nicht überschreiten.
 - 4. § 14 Abs. 3, § 16 Abs. 9, § 32 Abs. 4 und § 66 Abs. 4 sowie der Entfall des § 66 Abs. 6 mit dem der Kundmachung folgenden Tag.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40020668","since":"2000-10-01"} -->
+<!-- {"label":"§ 63","id":"NOR40172018","since":"2016-01-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Vollziehung**
-§ 63. Dieses Bundesgesetz ist vom Bundesminister für Verkehr, Innovation und Technologie zu vollziehen. Die Österreichischen Bundesbahnen haben bei der Bemessung und Auszahlung der nach diesem Bundesgesetz gebührenden Leistungen mitzuwirken. Gegenüber dem Bund besteht kein Anspruch auf Ersatz des durch die Mitwirkung entstehenden Aufwandes.
+§ 63. Mit der Vollziehung dieses Bundesgesetzes sind betraut
+- 1. hinsichtlich der in § 1 genannten Personengruppe – mit Ausnahme der in § 1 Abs. 12 angeführten Bediensteten – die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie;
+- 2. hinsichtlich der in § 1 Abs. 12 genannten Bediensteten die Bundesministerin oder der Bundesminister für Finanzen.
+Die Österreichischen Bundesbahnen haben bei der Bemessung und Auszahlung der nach diesem Bundesgesetz gebührenden Leistungen mitzuwirken. Gegenüber dem Bund besteht kein Anspruch auf Ersatz des durch die Mitwirkung entstehenden Aufwandes.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40058621","since":"2004-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
