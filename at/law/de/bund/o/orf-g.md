@@ -49,7 +49,7 @@ dient und einer Sendung oder einem Angebot gegen Entgelt oder eine ähnliche Geg
 - 11. Sponsoring, wenn ein nicht im Bereich der Bereitstellung von audiovisuellen Mediendiensten, in der Produktion von audiovisuellen Werken oder von Hörfunkprogrammen oder sendungen tätiges öffentliches oder privates Unternehmen einen Beitrag zur Finanzierung solcher Werke mit dem Ziel leistet, den Namen, die Marke, das Erscheinungsbild, die Tätigkeit oder die Leistungen des Unternehmens zu fördern.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40119443","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40172752","since":"2016-01-01","amended_by":"BGBl. I Nr. 86/2015"} -->
 
 **Unternehmensgegenstand und Finanzierung der Tätigkeiten**
 § 2. (1) Der Unternehmensgegenstand des Österreichischen Rundfunks umfasst, soweit in diesem Bundesgesetz nicht Anderes bestimmt ist,
@@ -58,7 +58,7 @@ dient und einer Sendung oder einem Angebot gegen Entgelt oder eine ähnliche Geg
 - 3. den Betrieb von technischen Einrichtungen, die für die Veranstaltung von Rundfunk und Teletext oder die Bereitstellung von Online-Angeboten notwendig sind,
 - 4. alle Geschäfte und Maßnahmen, die für die Tätigkeiten nach Z 1 bis 3 oder die Vermarktung dieser Tätigkeiten geboten sind.
 (2) Der Österreichische Rundfunk ist zur Errichtung von Zweigniederlassungen im In- und Ausland sowie zur Gründung von Tochtergesellschaften und zur Beteiligung an anderen Unternehmen im In- und Ausland berechtigt, sofern diese den gleichen Unternehmensgegenstand haben oder der Unternehmensgegenstand gemäß Abs. 1 dies erfordert. Zur Vermögensveranlagung ist dem Österreichischen Rundfunk auch die Beteiligung an Unternehmen mit anderem Unternehmensgegenstand gestattet, sofern die Beteiligung an diesen Unternehmen 25% nicht übersteigt.
-(3) Auf die Tätigkeit von Tochtergesellschaften des Österreichischen Rundfunks und von mit ihm verbundenen Unternehmen finden die Bestimmungen dieses Bundesgesetzes Anwendung, soweit nicht ausdrücklich etwas Anderes bestimmt ist. Keine Anwendung finden die Bestimmungen der §§ 27, 39 bis 39c und 40 Abs. 1 bis 4 und 6 auf Tochtergesellschaften oder verbundene Unternehmen, die keine Tätigkeiten wahrnehmen, die im öffentlich-rechtlichen Auftrag liegen.
+(3) Auf die Tätigkeit von Tochtergesellschaften des Österreichischen Rundfunks und von mit ihm verbundenen Unternehmen finden die Bestimmungen dieses Bundesgesetzes Anwendung, soweit nicht ausdrücklich etwas Anderes bestimmt ist. Keine Anwendung finden die Bestimmungen der §§ 27, 39 bis 39c und 40 Abs. 1 bis 4 und 6 auf Tochtergesellschaften oder verbundene Unternehmen, die keine Tätigkeiten wahrnehmen, die im Zusammenhang mit dem öffentlich-rechtlichen Auftrag stehen.
 (4) Die vertragliche Zusammenarbeit des Österreichischen Rundfunks mit anderen Unternehmen hat zu nichtdiskriminierenden Bedingungen zu erfolgen.
 
 ## § 3
@@ -1192,7 +1192,7 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 § 42. Soweit in diesem Bundesgesetz nichts anderes bestimmt ist, verhandelt und entscheidet über Angelegenheiten, die in diesem Bundesgesetz dem Gericht zugewiesen sind, das Handelsgericht Wien nach den Bestimmungen der Zivilprozessordnung.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40089234","since":"2007-08-01"} -->
+<!-- {"label":"§ 43","id":"NOR40019635","since":"2002-01-01","amended_by":"BGBl. I Nr. 83/2001"} -->
 
 **Strafbestimmungen**
 § 43. Mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen ist vom Gericht zu bestrafen, wer als Mitglied eines Stiftungsorgans oder als Beauftragter
