@@ -37,14 +37,14 @@ language_status: "official"
 - 11. „öffentlicher Ort“ jeder Ort, der von einem nicht von vornherein beschränkten Personenkreis ständig oder zu bestimmten Zeiten betreten werden kann einschließlich der nicht ortsfesten Einrichtungen des öffentlichen und privaten Bus-, Schienen-, Flug- und Schiffsverkehrs.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40100917","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40167565","since":"2016-01-01","amended_by":"BGBl. I Nr. 5/2015"} -->
 
 **Verbot des Inverkehrbringens**
 § 2. (1) Das Inverkehrbringen von Tabakerzeugnissen,
 - 1. die den §§ 3 bis 7 oder auf ihrer Grundlage erlassenen Verordnungen nicht entsprechen oder
 - 2. die für einen anderen oralen Gebrauch als den im Rauchen oder Kauen bestehenden bestimmt sind,
 ist verboten.
-(2) Das In-Verkehr-Bringen von Einzelzigaretten, unverpackten Zigaretten oder Zigarettenpackungen unter einer Mindestgröße von 20 Stück ist verboten.
+(2) Das In-Verkehr-Bringen von Einzelzigaretten, unverpackten Zigaretten oder Zigarettenpackungen in einer anderen Packungsgröße als 20 oder 25 Stück ist verboten.
 (3) Verbote des In-Verkehr-Bringens von Tabakerzeugnissen auf Grund anderer Rechtsvorschriften bleiben unberührt.
 (4) Die Bundesministerin für Gesundheit, Familie und Jugend wird im Einvernehmen mit dem Bundesminister für Finanzen ermächtigt, im Interesse der Tabakprävention zur Sicherstellung eines Mindestpreisniveaus den Mindestkleinverkaufspreis für Tabakerzeugnisse durch Verordnung festzusetzen. Das Inverkehrbringen von Tabakerzeugnissen unter dem Mindestkleinverkaufspreis ist verboten.
 
