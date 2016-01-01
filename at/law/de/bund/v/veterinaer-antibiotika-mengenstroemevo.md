@@ -49,31 +49,39 @@ language_status: "official"
 (2) Der Bericht über die Auswertung der Daten ist von der durchführenden Stelle dem Bundesminister für Gesundheit zu übermitteln. Die Ergebnisse dieses Berichts werden vom Bundesminister für Gesundheit auf der Homepage des Bundesministeriums für Gesundheit veröffentlicht.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40161976","since":"2014-04-15"} -->
+<!-- {"label":"§ 5","id":"NOR40178860","since":"2016-01-01","amended_by":"BGBl. II Nr. 5/2016"} -->
 
 **Fristen und Sanktionen**
 § 5. (1) Die zur Übermittlung verpflichteten natürlichen und juristischen Personen (§§ 6 und 7) haben dafür zu sorgen, dass den in einem Kalenderjahr entstandenen Meldepflichten bis zum 31. März des folgenden Kalenderjahres entsprochen wird und bis zu diesem Zeitpunkt die Meldungen bei der durchführenden Stelle eingelangt sind.
-(2) Wer den Meldepflichten nach Abs. 1 nicht oder nicht zeitgerecht nachkommt, begeht einen Verstoß gegen § 8 Abs. 4 des Tierarzneimittelkontrollgesetzes (TAKG), BGBl. I Nr. 28/2002, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 36/2008, der nach § 13 Abs. 1 Z 10 TAKG zu ahnden ist.
+(2) Wer den Meldepflichten nach Abs. 1 schuldhaft nicht oder nicht zeitgerecht nachkommt, begeht einen Verstoß gegen § 8 Abs. 4 des Tierarzneimittelkontrollgesetzes (TAKG), BGBl. I Nr. 28/2002, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 36/2008, der nach § 13 Abs. 1 Z 10 TAKG zu ahnden ist.
 (3) Verstöße gegen die Meldeverpflichtung gemäß §§ 6 und 7 sind von der durchführenden Stelle an die zuständige Behörde zu melden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40161977","since":"2014-04-15"} -->
+<!-- {"label":"§ 6","id":"NOR40178861","since":"2016-01-01","amended_by":"BGBl. II Nr. 5/2016"} -->
 
 **2. Abschnitt**
 **Meldeverpflichtungen**
 **Verpflichtungen des Vertriebs**
-§ 6. (1) Die Vertriebsmengenerfassung ist als Vollerhebung bei den in Österreich tätigen Herstellern, Zulassungsinhabern (Depositeuren) und Arzneimittel-Großhändlern durchzuführen. Eine Liste dieser natürlichen oder juristischen Personen wird vom Bundesminister für Gesundheit stets auf dem aktuellen Stand gehalten und in den „Amtlichen Veterinärnachrichten“ veröffentlicht.
+§ 6. (1) Die Vertriebsmengenerfassung ist als Vollerhebung bei den in Österreich tätigen Herstellern, Zulassungsinhabern (Depositeuren) und Arzneimittel-Großhändlern durchzuführen und umfasst die an folgende Stellen vertriebenen Mengen:
+- 1. tierärztliche Hausapotheken,
+- 2. öffentliche Apotheken,
+- 3. Anstaltsapotheke der Veterinärmedizinischen Universität Wien,
+- 4. Apotheke(n) des Österreichischen Bundesheeres,
+- 5. sonstige bezugsberechtigte Stellen, für die das Bundesministerium für Gesundheit eine ID-Nummer vergibt.
 (2) Der Erfassungszeitraum hat jeweils das vorangegangene Kalenderjahr vollständig zu enthalten. Die Vertriebsmengen sind einmal jährlich nach der vom Bundesminister für Gesundheit in den „Amtlichen Veterinärnachrichten“ veröffentlichten Vorgangsweise zu erfassen.
 (3) Die Meldungen sind nach den in Anhang 2 angeführten Datensätzen zu formatieren.
 (4) Die Qualitätskontrolle der von den in Österreich tätigen Herstellern, Zulassungsinhabern (Depositeuren) und Arzneimittel-Großhändlern übermittelten Daten und die Datenauswertung für den Vertrieb von Antibiotika in Österreich hat durch die durchführende Stelle zu erfolgen.
 (5) Die Rückübermittlung der Daten aus der Vertriebsmengenerfassung an die EMA hat durch die durchführende Stelle zu erfolgen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40161978","since":"2014-04-15"} -->
+<!-- {"label":"§ 7","id":"NOR40178862","since":"2016-01-01","amended_by":"BGBl. II Nr. 5/2016"} -->
 
 **Verpflichtungen hausapothekenführender Tierärztinnen und Tierärzte**
-§ 7. (1) Die Überwachung des Verbrauchs von Antibiotika hat unter Verwendung der Daten, die gemäß § 60a Abs. 4 Apothekenbetriebsordnung 2005 – ABO 2005, BGBl. II Nr. 65/2005, zuletzt geändert durch BGBl. II Nr. 83/2014, von den hausapothekenführenden Tierärztinnen und Tierärzten elektronisch aufzuzeichnen sind, zu erfolgen.
-(2) Die nach § 60a ABO 2005 hierzu verpflichteten Personen, die Antibiotika in ihrer tierärztlichen Hausapotheke vorrätig halten, anwenden bzw. zur Anwendung abgeben, haben Daten über die Abgabe von Antibiotika zur Anwendung an Tieren, die in § 1 der 1. Tierhaltungsverordnung, BGBl. II Nr. 285/2004, zuletzt geändert durch BGBl. II Nr. 61/2012, gelistet sind, der durchführenden Stelle zur Verfügung zu stellen.
+§ 7. (1) Die Überwachung des Verbrauchs von Antibiotika hat unter Verwendung der Daten, die gemäß § 60a Abs. 3 Apothekenbetriebsordnung 2005 – ABO 2005, BGBl. II Nr. 65/2005, zuletzt geändert durch BGBl. II Nr. 83/2014, von den hausapothekenführenden Tierärztinnen und Tierärzten elektronisch aufzuzeichnen sind, zu erfolgen.
+(2) Die nach § 60a ABO 2005 hierzu verpflichteten Personen, die Antibiotika in ihrer tierärztlichen Hausapotheke vorrätig halten, anwenden bzw. zur Anwendung abgeben, haben Daten über die Abgabe von Antibiotika zur Anwendung an
+- 1. Rindern, Schafen, Schweinen und Ziegen sowie
+- 2. sonstigen Wiederkäuern, Schwielensohlern, Vögeln, Hausgeflügel, Kaninchen und Tieren der Aquakultur, sofern sie zur Gewinnung von Lebensmitteln oder von anderen zur Anwendung am oder im Menschen dienenden Produkten vorgesehen sind,
+der durchführenden Stelle zur Verfügung zu stellen.
 (3) Der Erfassungszeitraum hat jeweils das vorangegangene Kalenderjahr vollständig zu enthalten. Die Mengen sind einmal jährlich nach der vom Bundesminister für Gesundheit in den „Amtlichen Veterinärnachrichten“ veröffentlichten Vorgangsweise zu erfassen und unter Einhaltung der Frist des § 5 Abs. 1 unter Verwendung der in Anhang 3 beschriebenen Datensätze im festgelegten Datenformat elektronisch an die durchführende Stelle zu übermitteln.
 (4) Zur Übermittlung von Meldungen gemäß Abs. 2 können sich Tierärztinnen und Tierärzte anerkannter Meldestellen bedienen. Der Bundesminister für Gesundheit kann derartige Meldestellen durch Kundmachung in den „Amtlichen Veterinärnachrichten“ als anerkannte Meldestellen festlegen, wenn dies den Grundsätzen der Zweckmäßigkeit und Raschheit des Meldeverfahrens entspricht und die Meldestellen die Voraussetzungen des Abs. 5 erfüllen. Tierärztinnen und Tierärzte, die von dieser Möglichkeit Gebrauch machen, müssen sich der Meldestelle gegenüber schriftlich verpflichten, dass alle Meldungen gemäß Abs. 2 – unbeschadet der Bestimmungen des § 9 – über diese Meldestelle gemeldet werden.
 (5) Anerkannte Meldestellen müssen die weiter zu meldenden Daten plausibilisieren und für die Meldungen über funktionierende elektronische Schnittstellen verfügen, über die die Daten an die durchführende Stelle gemäß den Vorgaben des Anhang 3 übermittelt werden. Eine Veröffentlichung als anerkannte Meldestelle setzt das Vorliegen dieser Möglichkeiten sowie den erfolgreichen Abschluss eines Testlaufs zur Überprüfung der Schnittstelle (Übermittlung eines Musterdatensatzes an die durchführende Stelle) voraus. Liegen diese Möglichkeiten nicht mehr vor, erlischt die Anerkennung. Das Erlöschen der Anerkennung wird vom Bundesminister für Gesundheit in den „Amtlichen Veterinärnachrichten“ veröffentlicht.
@@ -90,12 +98,13 @@ language_status: "official"
 (2) Der Erfassungszeitraum der freiwilligen Meldungen hat jeweils das vorangegangene Kalenderjahr vollständig zu enthalten. Die Meldungen sind bis zum 31. März des Folgejahres an die durchführende Stelle zu übermitteln.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40161980","since":"2014-04-15"} -->
+<!-- {"label":"§ 9","id":"NOR40178863","since":"2016-01-01","amended_by":"BGBl. II Nr. 5/2016"} -->
 
 **Bündler**
 § 9. (1) Zur Übermittlung von Meldungen gemäß § 8 haben sich Tierhalterinnen und Tierhalter sowie Tierärztinnen und Tierärzte sogenannter Bündler zu bedienen. Der Bundesminister für Gesundheit kann derartige Stellen durch Kundmachung in den „Amtlichen Veterinärnachrichten“ als Bündler festlegen, wenn dies den Grundsätzen der Zweckmäßigkeit und Raschheit des Meldeverfahrens entspricht und die Meldestellen die Voraussetzungen des Abs. 2 sowie des § 7 Abs. 5 erfüllen. Tierärztinnen und Tierärzte, die von dieser Möglichkeit Gebrauch machen, müssen sich dem Bündler gegenüber schriftlich verpflichten, dass alle Meldungen gemäß § 8 – bei tierartspezifischen Bündlern alle Meldungen der betreffenden Tierart – über diesen Bündler gemeldet werden.
-(2) Bündler müssen weiter zu meldende Daten plausibilisieren und für die Meldungen über funktionierende elektronische Schnittstellen verfügen, über die die Daten unter Einhaltung der in Anhang 4 angeführten Datensatzbeschreibungen anonymisiert an die durchführende Stelle übermittelt werden.
-(3) Weiters müssen Bündler in der Lage sein, sämtliche Meldungen einer Tierärztin bzw. eines Tierarztes dieselbe Tierart betreffend gemäß den Vorgaben des Anhang 3 entgegenzunehmen und weiterzuleiten und sohin gleichzeitig als anerkannte Meldestelle im Sinne des § 7 für die betreffende Tierart zu fungieren. Bei Inanspruchnahme des Bündlers zur Übermittlung von Pflichtmeldungen gemäß § 7 gilt die Verpflichtung des § 7 hinsichtlich der betroffenen Tierart als erfüllt.
+(2) Bündler müssen weiter zu meldende Daten plausibilisieren und für die Meldungen über funktionierende elektronische Schnittstellen verfügen, über die die Daten unter Einhaltung der in Anhang 4 angeführten Datensatzbeschreibungen gemäß den Bestimmungen des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2013, anonymisiert an die durchführende Stelle übermittelt werden.
+(3) Weiters müssen Bündler in der Lage sein, sämtliche Abgabemeldungen einer Tierärztin bzw. eines Tierarztes dieselbe Tierart betreffend entgegenzunehmen, zu bearbeiten und als Jahresmeldung weiterzuleiten, sohin gleichzeitig als anerkannte Meldestelle im Sinne des § 7 für die betreffende Tierart zu fungieren. Handelt es sich bei diesen Datenübermittlungen um solche nach § 7 Abs. 2 (Pflichtmeldungen von Tierärztinnen und Tierärzten), müssen Bündler in der Lage sein, die Datensätze bereits beim Einlangen auf die Daten nach Anhang 3 zu reduzieren und darüber hinausgehende Informationen zu löschen sowie aus den im Verlauf des Erfassungszeitraums eingelangten Datenübermittlungen die Jahresmeldung nach § 7 Abs. 2 zu generieren und diese der durchführenden Stelle zu übersenden.
+(3a) Bei Inanspruchnahme eines Bündlers zur Übermittlung von Pflichtmeldungen gemäß § 7 gilt die Verpflichtung des § 7 der Tierärztin bzw. des Tierarztes hinsichtlich der betroffenen Tierart als erfüllt.
 (4) Eine Veröffentlichung als Bündler setzt das Vorliegen dieser Möglichkeiten sowie den erfolgreichen Abschluss eines Testlaufs zur Überprüfung der Schnittstelle (Übermittlung eines Musterdatensatzes an die durchführende Stelle) voraus. Liegen diese Möglichkeiten nicht mehr vor, erlischt die Anerkennung. Das Erlöschen der Anerkennung wird vom Bundesminister für Gesundheit in den „Amtlichen Veterinärnachrichten“ veröffentlicht.
 
 ## § 10
@@ -178,7 +187,7 @@ Anmerkung: Die detaillierte technische Spezifikation ist auf der Homepage der du
 | Antibiotika Mengenstromverordnung | Nein | Boolean |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40161983","since":"2014-04-15"} -->
+<!-- {"label":"Anl. 2","id":"NOR40178865","since":"2016-01-01","amended_by":"BGBl. II Nr. 5/2016"} -->
 
 **Anhang 2**
 **Daten der Vertriebsfirmen**
@@ -187,11 +196,12 @@ Anmerkung: Die detaillierte technische Spezifikation ist auf der Homepage der du
 | Art der Meldung | Katalog | Ja | Art der Meldung: „Verkauf“ |
 | Firmenbuchnummer* | Text | Ja | Firmenbuchnummer der Vertriebsfirma |
 | Firmenname | Text | Nein | Name der Vertriebsfirma |
-| Hapo_Id** | Text | Ja | Identifikationsnummer der tierärztlichen Hausapotheke an die die Arzneispezialität abgegeben wurde |
+| Hapo_Id** | Text | Ja | Identifikationsnummer der tierärztlichen Hausapotheke an die die Arzneispezialität abgegeben wurde ODER die für öffentliche Apotheken und sonstige bezugsberechtigte Stellen vom BMG vergebene ID-Nummer an die die Arzneispezialität abgegeben wurde. |
 | Zulassungsnummer*** | Text | Ja | Zulassungsnummer der abgegebenen Arzneispezialität |
 | Packungsgröße | Zahl | Ja | Packungsgröße bezogen auf die Packungseinheit |
-| Einheit der Packungsgröße | Katalog | ja | Einheit der Packungsgröße der verkauften Arzneispezialität (z.B. in „ml“, „l“, „g“, „kg“, „stk“) |
-| Jahressumme in Packungen | Zahl | ja | Jahressumme der verkauften Packungen |
+| Einheit der Packungsgröße | Katalog | Ja | Einheit der Packungsgröße der verkauften Arzneispezialität (z. B. in „ml“, „l“, „g“, „kg“, „stk“) |
+| Jahressumme in Packungen | Zahl | Ja | Jahressumme der verkauften Packungen |
+_________________
 * Format der Firmenbuchnummer: FN[Leerzeichen][bis zu sechs Ziffern][Prüfbuchstabe]
 ** Wartung der Liste durch ÖTK
 *** gemäß der veröffentlichten Liste(n) der durchführenden Stelle
