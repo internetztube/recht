@@ -68,13 +68,13 @@ language_status: "official"
 § 7. Die eingetragenen Partner behalten ihren bisherigen Namen bei.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40154955","since":"2013-08-01","amended_by":"BGBl. I Nr. 179/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40168273","since":"2016-01-01","amended_by":"BGBl. I Nr. 25/2015"} -->
 
 **Rechte und Pflichten**
 § 8. (1) Die persönlichen Rechte und Pflichten der eingetragenen Partner im Verhältnis zueinander sind, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, gleich.
 (2) Die eingetragenen Partner sind einander zur umfassenden partnerschaftlichen Lebensgemeinschaft und Vertrauensbeziehung, besonders zum gemeinsamen Wohnen, zur anständigen Begegnung und zum Beistand, verpflichtet.
 (3) Die eingetragenen Partner sollen ihre Lebensgemeinschaft unter Rücksichtnahme aufeinander mit dem Ziel voller Ausgewogenheit ihrer Beiträge einvernehmlich gestalten. Von einer einvernehmlichen Gestaltung kann ein eingetragener Partner abgehen, wenn dem nicht ein wichtiges Anliegen des anderen entgegensteht oder, auch wenn ein solches Anliegen vorliegt, persönliche Gründe des einen Partners als gewichtiger anzusehen sind.
-(4) Die eingetragenen Partner dürfen nicht gemeinsam ein Kind an Kindesstatt oder die Wahlkinder des jeweils anderen an Kindesstatt annehmen.
+(Anm.: Abs. 4 aufgehoben durch VfGH, BGBl. I Nr. 25/2015)
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40112710","since":"2010-01-01"} -->
