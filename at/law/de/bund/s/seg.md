@@ -576,7 +576,7 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 (2) Wird der Verwaltungsrat von der Hauptversammlung ermächtigt, über die bedingte Kapitalerhöhung für die Einräumung von Aktienoptionen an leitende Angestellte und geschäftsführende Direktoren gemäß § 159 Abs. 3 AktG zu entscheiden, so hat der Verwaltungsrat hierüber einen Bericht gemäß § 159 Abs. 2 Z 3 AktG vor Zustandekommen des Beschlusses des Verwaltungsrats zu veröffentlichen.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40070326","since":"2007-01-01"} -->
+<!-- {"label":"§ 64","id":"NOR40053104","since":"2004-10-08"} -->
 
 **5. Hauptstück**
 **Strafbestimmungen und Zwangsstrafen**
@@ -591,8 +591,10 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 (3) Das Strafverfahren obliegt den Gerichtshöfen erster Instanz.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40167771","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
+<!-- {"label":"§ 65","id":"NOR40198775","since":"2016-01-01"} -->
 
+**5. Hauptstück**
+**Strafbestimmungen und Zwangsstrafen**
 **Zwangsstrafen**
 § 65. (1) Die Vorstandsmitglieder, die Verwaltungsratsmitglieder oder die geschäftsführenden Direktoren oder die Abwickler einer Europäischen Gesellschaft (SE), im Fall einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen unternehmensrechtlichen Vorschriften, zur Befolgung der §§ 33 Abs. 3, 65a Abs. 3, 81, 89 Abs. 1, 95 Abs. 2 und 3, 96 Abs. 1 und 3, 104 Abs. 1, 2 und 4, 105 Abs. 2, 108 Abs. 3 bis 5, 110 Abs. 1, 118 Abs. 1, 128 Abs. 2, 133 Abs. 1 bis 3, 174 Abs. 2, 197 Abs. 5, 207 Abs. 1, 211 Abs. 1 und 2, 214 Abs. 2, 225k Abs. 1 AktG und der §§ 15 Abs. 5, 24 Abs. 5, 27 Abs. 5, 36, 39 Abs. 4, 41 Abs. 5, 42, 47 Abs. 1 und 58 dieses Bundesgesetzes vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 24 Abs. 2 bis 5 FBG ist sinngemäß anzuwenden.
 (2) Die Anmeldungen zum Firmenbuch nach den §§ 28, 45, 46, 148 Abs. 1, §§ 151, 155, 162, 176, 192 Abs. 4, §§ 215, 225 Abs. 1 erster Satz, § 233 Abs. 5, §§ 240, 248 AktG sowie den §§ 15 Abs. 1, 16 Abs. 1, 24 Abs. 1, 27 Abs. 1, 28 Abs. 1 und 32 dieses Bundesgesetzes werden nicht erzwungen.
