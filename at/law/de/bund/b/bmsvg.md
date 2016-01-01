@@ -191,7 +191,7 @@ ist als Bemessungsgrundlage das für den Kalendermonat vor dem Beschäftigungsve
 (2) Der Anwartschaftsberechtigte kann die BV-Kasse einmalig anweisen, die Durchführung von Verfügungen nach § 17 Abs. 1 Z 1, 3 oder 4 oder Abs. 2a ein bis sechs ganze Monate nach Fälligkeit vorzunehmen. An eine solche Anweisung ist die BV-Kasse nur dann gebunden, wenn sie spätestens 14 Tage vor Fälligkeit gemäß Abs. 1 bei ihr einlangt. Im Aufschubzeitraum ist die Abfertigung im Rahmen der Veranlagungsgemeinschaft weiter zu veranlagen. Mit dem Ende des letzten vollen Monats des Aufschubzeitraumes ist eine ergänzende Ergebniszuweisung vorzunehmen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40162574","since":"2014-06-13","amended_by":"BGBl. I Nr. 42/2014"} -->
+<!-- {"label":"§ 17","id":"NOR40168637","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **Verfügungsmöglichkeiten des Anwartschaftsberechtigten über die Abfertigung**
 § 17. (1) Nach Beendigung des Arbeitsverhältnisses kann der Anwartschaftsberechtigte, ausgenommen in den in § 14 Abs. 2 genannten Fällen,
@@ -199,7 +199,7 @@ ist als Bemessungsgrundlage das für den Kalendermonat vor dem Beschäftigungsve
 - 2. die Weiterveranlagung der gesamten Abfertigung bis zum Vorliegen der Voraussetzungen des Abs. 3 weiterhin in der BV-Kasse verlangen;
 - 3. die Übertragung der gesamten Abfertigung in die BV-Kasse des neuen Arbeitgebers oder in eine für die Selbständigenvorsorge ausgewählte BV-Kasse verlangen;
 - 4. die Überweisung der gesamten Abfertigung
-  - a) an ein Versicherungsunternehmen, bei dem der Arbeitnehmer bereits Versicherter im Rahmen einer betrieblichen Kollektivversicherung (§ 18f des Versicherungsaufsichtgesetzes, BGBl. Nr. 569/1978) ist oder an ein Versicherungsunternehmen seiner Wahl als Einmalprämie für eine vom Anwartschaftsberechtigten nachweislich abgeschlossene Pensionszusatzversicherung (§ 108b des Einkommensteuergesetzes 1988 – EStG 1988, BGBl. Nr. 400) oder
+  - a) an ein Versicherungsunternehmen, bei dem der Arbeitnehmer bereits Versicherter im Rahmen einer betrieblichen Kollektivversicherung (§ 93 des Versicherungsaufsichtsgesetzes 2016 – VAG 2016, BGBl. I Nr. 34/2015) ist oder an ein Versicherungsunternehmen seiner Wahl als Einmalprämie für eine vom Anwartschaftsberechtigten nachweislich abgeschlossene Pensionszusatzversicherung (§ 108b des Einkommensteuergesetzes 1988 – EStG 1988, BGBl. Nr. 400) oder
   - b) an eine Pensionskasse oder an eine Einrichtung im Sinne des § 5 Z 4 des Pensionskassengesetzes (PKG), BGBl. Nr. 281/1990, bei der der Anwartschaftsberechtigte bereits Berechtigter im Sinne des § 5 PKG ist, als Beitrag gemäß § 15 Abs. 3 Z 10 PKG oder an eine Einrichtung der zusätzlichen Pensionsversicherung nach § 479 ASVG, in der der Anwartschaftsberechtige versichert ist,
 verlangen.
 (2) Gibt der Anwartschaftsberechtigte die Erklärung über die Verwendung des Abfertigungsbetrages nicht binnen sechs Monaten nach Beendigung des Arbeitsverhältnisses oder nach den sich aus § 14 Abs. 4 Z 2 oder 3 ergebenden Zeitpunkten ab, ist der Abfertigungsbetrag weiter zu veranlagen. Im Falle eines innerhalb der Verfügungsfrist eingeleiteten arbeitsgerichtlichen Verfahrens über abfertigungsrelevante Umstände (etwa Entgeltansprüche oder die Art der Beendigung des Arbeitsverhältnisses) kann der Arbeitnehmer entweder innerhalb der Frist nach dem ersten Satz oder innerhalb von sechs Monaten nach dem Eintritt der Rechtskraft des Gerichtsurteils verfügen.
