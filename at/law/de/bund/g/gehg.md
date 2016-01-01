@@ -1078,51 +1078,51 @@ Es gebührt die jeweils höchste Funktionsstufe, zumindest aber die Funktionsstu
 
 **Verwendungszulage**
 § 34. (1) Der Beamtin oder dem Beamten des Allgemeinen Verwaltungsdienstes gebührt eine ruhegenussfähige Verwendungszulage, wenn sie oder er dauernd auf einem Arbeitsplatz der nächsthöheren Verwendungsgruppe verwendet wird, ohne in diese Verwendungsgruppe ernannt zu sein. Die Verwendungszulage bemisst sich nach der Verwendungsgruppe, in welche die Beamtin oder der Beamte ernannt ist, sowie ihrer oder seiner Gehaltsstufe und beträgt
-| in der Gehalts- stufe | in der Verwendungsgruppe |
+| in der Gehalts-stufe | in der Verwendungsgruppe |
 | A 2 | A 3 | A 4 | A 5 | A 6 | A 7 |
 | Euro |
-| 1 | 215,6 | 86,5 | 16,4 | 14,9 | 15,2 | 15,4 |
-| 2 | 192,8 | 90,6 | 20,9 | 16,4 | 17,8 | 17,7 |
-| 3 | 197,9 | 94,8 | 25,6 | 17,9 | 20,3 | 20,2 |
-| 4 | 212,0 | 99,3 | 30,1 | 19,5 | 22,6 | 22,7 |
-| 5 | 238,4 | 103,8 | 34,7 | 21,0 | 25,2 | 25,0 |
-| 6 | 295,8 | 108,6 | 39,3 | 22,0 | 28,3 | 27,4 |
-| 7 | 328,2 | 133,7 | 46,6 | 22,5 | 31,9 | 29,9 |
-| 8 | 348,9 | 178,6 | 57,0 | 23,0 | 35,5 | 32,3 |
-| 9 | 370,0 | 223,0 | 67,2 | 24,0 | 38,8 | 34,8 |
-| 10 | 391,8 | 267,2 | 77,1 | 25,4 | 41,8 | 37,6 |
-| 11 | 414,0 | 310,9 | 87,1 | 26,9 | 45,0 | 40,2 |
-| 12 | 430,6 | 356,0 | 99,2 | 28,5 | 48,0 | 42,6 |
-| 13 | 445,2 | 402,8 | 113,5 | 28,9 | 52,4 | 45,0 |
-| 14 | 481,5 | 431,5 | 131,4 | 27,8 | 58,3 | 47,3 |
-| 15 | 524,6 | 442,6 | 143,3 | 26,1 | 74,1 | 49,9 |
-| 16 | 567,4 | 453,3 | 146,3 | 23,5 | 100,1 | 52,8 |
-| 17 | 610,5 | 463,3 | 149,9 | 20,7 | 126,3 | 55,5 |
-| 18 | 636,8 | 502,2 | 163,9 | 19,3 | 140,7 | 58,5 |
-| 19 | 642,0 | 536,0 | 176,1 | 19,1 | 142,0 | 60,1 |
+| 1 | 222,9 | 90,2 | 17,2 | 16,2 | 16,2 | 16,2 |
+| 2 | 199,6 | 94,2 | 22,3 | 17,2 | 19,2 | 19,2 |
+| 3 | 204,6 | 98,3 | 27,4 | 19,2 | 21,3 | 21,3 |
+| 4 | 218,8 | 103,3 | 31,4 | 20,3 | 24,3 | 24,3 |
+| 5 | 246,2 | 107,4 | 36,5 | 22,3 | 26,3 | 26,3 |
+| 6 | 305,9 | 112,4 | 40,5 | 23,3 | 29,4 | 28,4 |
+| 7 | 339,4 | 138,8 | 48,6 | 23,3 | 33,4 | 31,4 |
+| 8 | 360,6 | 184,4 | 59,8 | 24,3 | 37,5 | 33,4 |
+| 9 | 381,9 | 230,0 | 69,9 | 25,3 | 40,5 | 36,5 |
+| 10 | 404,2 | 275,5 | 80,0 | 26,3 | 43,6 | 39,5 |
+| 11 | 427,5 | 321,1 | 90,2 | 28,4 | 46,6 | 41,5 |
+| 12 | 444,7 | 367,7 | 102,3 | 30,4 | 49,6 | 44,6 |
+| 13 | 459,9 | 415,3 | 117,5 | 30,4 | 54,7 | 46,6 |
+| 14 | 497,4 | 445,7 | 135,7 | 29,4 | 60,8 | 49,6 |
+| 15 | 540,9 | 456,9 | 147,9 | 27,4 | 77,0 | 51,7 |
+| 16 | 585,5 | 468,0 | 150,9 | 24,3 | 103,3 | 54,7 |
+| 17 | 630,1 | 478,1 | 155,0 | 22,3 | 130,7 | 57,7 |
+| 18 | 657,4 | 518,7 | 169,2 | 20,3 | 145,9 | 60,8 |
+| 19 | 662,5 | 553,1 | 182,3 | 20,3 | 146,9 | 62,8 |
 (1a) Abweichend von Abs. 1 beträgt die Verwendungszulage bei einer Beamtin oder einem Beamten, die oder der nach § 169c Abs. 1 übergeleitet wurde, bis zum Erreichen der Zielstufe
 | in der Gehalts- stufe | in der Verwendungsgruppe |
 | A 2 | A 3 | A 4 | A 5 | A 6 | A 7 |
 | Euro |
-| 1 | 209,9 | 88,6 | 18,6 | 15,7 | 16,5 | 16,7 |
-| 2 | 187,1 | 92,6 | 23,3 | 17,1 | 19,1 | 18,8 |
-| 3 | 201,6 | 97,0 | 27,8 | 18,8 | 21,4 | 21,6 |
-| 4 | 215,5 | 101,6 | 32,4 | 20,3 | 23,9 | 23,9 |
-| 5 | 246,0 | 106,1 | 37,0 | 21,8 | 26,6 | 26,2 |
-| 6 | 312,4 | 111,1 | 41,6 | 22,2 | 30,1 | 28,7 |
-| 7 | 333,4 | 156,3 | 51,6 | 22,8 | 33,7 | 31,2 |
-| 8 | 354,1 | 200,9 | 62,4 | 23,3 | 37,3 | 33,4 |
-| 9 | 375,3 | 245,2 | 72,1 | 24,8 | 40,3 | 36,2 |
-| 10 | 397,4 | 289,2 | 82,1 | 26,1 | 43,4 | 39,0 |
-| 11 | 419,6 | 332,7 | 92,1 | 27,7 | 46,6 | 41,5 |
-| 12 | 434,3 | 379,4 | 106,4 | 29,4 | 49,5 | 43,8 |
-| 13 | 448,9 | 426,2 | 120,7 | 28,4 | 55,3 | 46,2 |
-| 14 | 492,3 | 436,9 | 142,2 | 27,3 | 61,3 | 48,4 |
-| 15 | 535,3 | 448,3 | 144,4 | 24,9 | 86,9 | 51,4 |
-| 16 | 578,1 | 458,3 | 148,2 | 22,1 | 113,2 | 54,2 |
-| 17 | 621,3 | 468,4 | 151,7 | 19,4 | 139,4 | 56,8 |
-| 18 | 642,0 | 536,0 | 176,1 | 19,1 | 142,0 | 60,1 |
-| 19 | 642,0 | 536,0 | 176,1 | 19,1 | 142,0 | 60,1 |
+| 1 | 216,8 | 92,2 | 19,2 | 16,2 | 17,2 | 17,2 |
+| 2 | 193,5 | 96,2 | 24,3 | 18,2 | 20,3 | 20,3 |
+| 3 | 208,7 | 100,3 | 29,4 | 20,3 | 22,3 | 22,3 |
+| 4 | 222,9 | 105,4 | 33,4 | 21,3 | 25,3 | 25,3 |
+| 5 | 254,3 | 109,4 | 38,5 | 23,3 | 28,4 | 27,4 |
+| 6 | 322,1 | 115,5 | 43,6 | 23,3 | 31,4 | 30,4 |
+| 7 | 344,4 | 162,1 | 53,7 | 24,3 | 35,5 | 32,4 |
+| 8 | 365,7 | 207,7 | 64,8 | 24,3 | 38,5 | 34,4 |
+| 9 | 387,0 | 253,3 | 75,0 | 26,3 | 42,5 | 37,5 |
+| 10 | 410,3 | 298,8 | 85,1 | 27,4 | 45,6 | 40,5 |
+| 11 | 433,6 | 343,4 | 95,2 | 29,4 | 48,6 | 43,6 |
+| 12 | 447,7 | 392,0 | 110,4 | 30,4 | 51,7 | 45,6 |
+| 13 | 462,9 | 439,6 | 124,6 | 29,4 | 57,7 | 48,6 |
+| 14 | 508,5 | 450,8 | 146,9 | 28,4 | 63,8 | 50,7 |
+| 15 | 552,1 | 462,9 | 148,9 | 26,3 | 90,2 | 53,7 |
+| 16 | 596,7 | 473,1 | 153,0 | 23,3 | 117,5 | 56,7 |
+| 17 | 641,2 | 483,2 | 157,0 | 20,3 | 143,8 | 58,8 |
+| 18 | 662,5 | 553,1 | 182,3 | 20,3 | 146,9 | 62,8 |
+| 19 | 662,5 | 553,1 | 182,3 | 20,3 | 146,9 | 62,8 |
 (2) Übersteigt die Funktionszulage der Beamtin oder des Beamten jene Funktionszulage, die ihr oder ihm gebühren würde, wenn sie oder er in die Verwendungsgruppe des höherwertigen Arbeitsplatzes ernannt worden wäre, so vermindert sich die Verwendungszulage um die Hälfte dieser Differenz.
 (3) Wird die Beamtin oder der Beamte auf einem Arbeitsplatz verwendet, der einer noch höheren Verwendungsgruppe als der nächsthöheren Verwendungsgruppe zugeordnet ist, so gebühren ihr oder ihm als Verwendungszulage zusätzlich zum Betrag nach Abs. 1 oder Abs. 1a die in derselben Gehaltsstufe angeführten Beträge jener Verwendungsgruppen, die höher als die Verwendungsgruppe der Beamtin oder des Beamten und zugleich niedriger als die Verwendungsgruppe des Arbeitsplatzes sind.
 (4) Ist der Arbeitsplatz, auf dem der Beamte gemäß Abs. 1 verwendet wird, der Funktionsgruppe 7, 8 oder 9 der Verwendungsgruppe A 1 zugeordnet, so gebührt dem Beamten abweichend vom Abs. 1 eine ruhegenußfähige Verwendungszulage in der Höhe von 50% des Unterschiedsbetrages von seinem Gehalt (zuzüglich einer allfälligen Funktionszulage und der nach § 12b Abs. 3 zu berücksichtigenden Zulagen) und dem für diesen Arbeitsplatz vorgesehenen höheren Fixgehalt.
@@ -1453,41 +1453,41 @@ in dem Ausmaß, das der Wochendienstzeit entspricht. Diese Verringerung der Verg
 (2) Der Universitätsassistentin oder dem Universitätsassistenten, die oder der eine tatsächliche Verwendungsdauer von mehr als sechs Jahren als Universitätsassistentin oder Universitätsassistent aufweist, gebührt eine ruhegenussfähige Dienstzulage. In diese Frist sind Zeiten als Vertragsassistentin oder Vertragsassistent bei Vollbeschäftigung zur Gänze und bei Teilbeschäftigung zu 75 v.H. einzurechnen. Ab Erlangung der Lehrbefugnis als Universitätsdozent oder in jenen Fächern, in denen eine Habilitation nicht möglich ist, ab der Erlangung einer gleichzuwertenden Befähigung, gebührt eine erhöhte Dienstzulage. Die Dienstzulage beträgt
 | in der Gehaltsstufe | ohne Lehrbefugnis | mit Lehrbefugnis oder gleichzuwertender Befähigung |
 | Euro |
-| 1 | 82,8 | 298,9 |
-| 2 | 125,9 | 396,9 |
-| 3 | 180,5 | 451,8 |
-| 4 | 181,0 | 452,2 |
-| 5 | 180,6 | 452,9 |
-| 6 | 181,1 | 454,6 |
-| 7 | 182,4 | 455,7 |
-| 8 | 182,2 | 455,5 |
-| 9 | 182,2 | 455,5 |
-| 10 | 182,2 | 455,7 |
-| 11 | 182,3 | 455,9 |
-| 12 | 182,4 | 465,1 |
-| 13 | 182,5 | 509,4 |
-| 14 | 200,4 | 579,9 |
-| 15 | 253,0 | 632,5 |
-| 16 | 253,0 | 632,5 |
+| 1 | 86,1 | 309,0 |
+| 2 | 130,7 | 409,3 |
+| 3 | 186,4 | 466,0 |
+| 4 | 187,4 | 467,0 |
+| 5 | 186,4 | 467,0 |
+| 6 | 187,4 | 469,0 |
+| 7 | 188,4 | 470,0 |
+| 8 | 188,4 | 470,0 |
+| 9 | 188,4 | 470,0 |
+| 10 | 188,4 | 470,0 |
+| 11 | 188,4 | 470,0 |
+| 12 | 188,4 | 480,2 |
+| 13 | 188,4 | 525,7 |
+| 14 | 206,7 | 598,7 |
+| 15 | 261,4 | 652,4 |
+| 16 | 261,4 | 652,4 |
 (2a) Abweichend von Abs. 2 beträgt die Dienstzulage bei einer Universitätsassistentin oder einem Universitätsassistenten, die oder der nach § 169c Abs. 1 übergeleitet wurde, bis zum Erreichen der Zielstufe
 | in der Gehaltsstufe | ohne Lehrbefugnis | mit Lehrbefugnis oder gleichzuwertender Befähigung |
 | Euro |
-| 1 | 107,8 | 378,7 |
-| 2 | 180,3 | 451,7 |
-| 3 | 181,1 | 452,1 |
-| 4 | 180,6 | 452,5 |
-| 5 | 180,7 | 454,2 |
-| 6 | 182,4 | 455,7 |
-| 7 | 182,2 | 455,5 |
-| 8 | 182,2 | 455,5 |
-| 9 | 182,2 | 455,6 |
-| 10 | 182,2 | 455,8 |
-| 11 | 182,4 | 456,2 |
-| 12 | 182,4 | 491,7 |
-| 13 | 182,8 | 562,3 |
-| 14 | 253,0 | 632,5 |
-| 15 | 253,0 | 632,5 |
-| 16 | 253,0 | 632,5 |
+| 1 | 111,4 | 391,0 |
+| 2 | 186,4 | 466,0 |
+| 3 | 187,4 | 467,0 |
+| 4 | 186,4 | 467,0 |
+| 5 | 186,4 | 469,0 |
+| 6 | 188,4 | 470,0 |
+| 7 | 188,4 | 470,0 |
+| 8 | 188,4 | 470,0 |
+| 9 | 188,4 | 470,0 |
+| 10 | 188,4 | 470,0 |
+| 11 | 188,4 | 471,0 |
+| 12 | 188,4 | 507,5 |
+| 13 | 189,4 | 580,4 |
+| 14 | 261,4 | 652,4 |
+| 15 | 261,4 | 652,4 |
+| 16 | 261,4 | 652,4 |
 
 ## § 49a
 <!-- {"label":"§ 49a","id":"NOR40168436","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
@@ -1652,11 +1652,11 @@ bei der Anwendung des § 12a Abs. 4 und 5 als Hochschullehrpersonen, die eine Ho
 
 **Dienstzulagen**
 § 54c. (1) Der Hochschullehrperson gebührt eine ruhegenussfähige Dienstzulage. Sie beträgt
-- 1. in der Verwendungsgruppe PH 1: 459,1 €,
-- 2. in den übrigen Verwendungsgruppen: 255,1 €.
+- 1. in der Verwendungsgruppe PH 1: 474,1 €,
+- 2. in den übrigen Verwendungsgruppen: 263,4 €.
 71,35% der Dienstzulage gelten als Abgeltung für zeitliche Mehrleistungen.
 (2) Durch das Gehalt und die Dienstzulage gemäß Abs. 1 sind alle Mehrleistungen in zeitlicher und mengenmäßiger Hinsicht abgegolten. Auf Hochschullehrpersonen sind die §§ 16 bis 18 nicht anzuwenden.
-(3) Der Hochschullehrperson, die mit der Leitung eines Instituts einer Pädagogischen Hochschule betraut ist, gebührt eine ruhegenussfähige Dienstzulage in der Höhe von 569,2 €.
+(3) Der Hochschullehrperson, die mit der Leitung eines Instituts einer Pädagogischen Hochschule betraut ist, gebührt eine ruhegenussfähige Dienstzulage in der Höhe von 587,5 €.
 (4) Hochschullehrpersonen der Verwendungsgruppen PH 3, die die Ernennungserfordernisse für die Verwendungsgruppe PH 2 gemäß Anlage 1 Z 22b BDG 1979 erfüllen, gebührt eine ruhegenussfähige Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Gehalt und dem Gehalt der Verwendungsgruppe PH 2 in der Gehaltsstufe, die sich im Falle einer Überstellung in diese Verwendungsgruppe ergeben würde. § 59e ist für die Bemessung der Differenzzulagen sinngemäß anzuwenden.
 (5) Während der Dauer einer Dienstzuteilung gemäß § 200c Abs. 2 BDG 1979 ruht der Anspruch auf Dienstzulage gemäß Abs. 1 und sind die für Lehrpersonen geltenden besoldungsrechtlichen Bestimmungen (Abschnitt V) anzuwenden.
 
@@ -2369,15 +2369,15 @@ des Referenzbetrages gemäß § 3 Abs. 4 je betreuter Arbeit. Dabei ist der Geha
 (2) Die Abgeltung für die Betreuung der abschließenden Arbeiten gemäß Abs. 1 gebührt im Fall des Betreuungswechsels der zunächst betreuenden und der die Betreuung fortsetzenden Lehrperson in Abhängigkeit vom jeweiligen Zeitraum ihrer aufrechten Bestellung zur Betreuerin bzw. zum Betreuer (Bestellungszeitraum) in der Betreuungsphase. Als Betreuungsphase gelten die Kalendermonate September bis April des Schuljahres, in dessen Verlauf die Betreuung stattzufinden hat. Für jeden vom Bestellungszeitraum erfassten Kalendermonat in der Betreuungsphase gebührt je ein Achtel der Abgeltung gemäß Abs. 1. Im Falle des Wechsels während eines Monats gebührt der auf diesen Monat entfallende Betrag den beiden Lehrpersonen anteilig entsprechend der jeweiligen Betreuungsdauer. Einer Lehrperson, welche die Betreuung der abschließenden Arbeit deshalb nicht weiterführen kann, weil eine Schülerin oder ein Schüler diese abbricht, gebührt die anteilige Abgeltung für die Kalendermonate bis zum Abbruch der Arbeit; erfolgt der Abbruch während eines Kalendermonats gebührt der auf diesen Monat entfallende Betrag aliquot.
 (3) Der Lehrperson, die gemäß den geltenden Prüfungsordnungen mit der Abhaltung von Unterrichtseinheiten im Rahmen von Arbeitsgruppen zur Vorbereitung auf die mündliche Prüfung der Abschlussprüfung, der teilzentralen Reifeprüfung oder der teilzentralen Reife- und Diplomprüfung betraut ist, gebührt für jede gehaltene Unterrichtseinheit eine Abgeltung in Höhe von 2,5 von Hundert des Referenzbetrages gemäß § 3 Abs. 4. Arbeitsgruppen dürfen pro Prüfungsgebiet der mündlichen Reifeprüfung oder Reife- und Diplomprüfung zum jeweiligen Haupttermin in der Anzahl gebildet werden, die dem Ergebnis der Teilung der Gesamtzahl der im Prüfungsgebiet zu betreuenden Prüfungskandidatinnen und Prüfungskandidaten durch 20, gegebenenfalls aufgerundet auf die nächste ganze Zahl, entspricht. Die Arbeitsgruppen dürfen im Umfang von bis zu vier Unterrichtseinheiten geführt werden.
 (4) Für die Vorbereitung von Prüfungskandidatinnen und Prüfungskandidaten auf die mündliche Prüfung nach der Klausurprüfung im Rahmen einer Reifeprüfung (Reife- und Diplomprüfung) an Schulen für Berufstätige (Prüfungsordnung AHS-B, BGBl. II Nr. 400/1999, sowie Prüfungsordnung Kollegs und Sonderformen für Berufstätige an BMHS, BGBl. II Nr. 70/2000, in der Fassung der Verordnung BGBl. II Nr. 160/2015), einer Diplomprüfung an der Bildungsanstalt für Kindergartenpädagogik – Kolleg oder einer Diplomprüfung an der Bildungsanstalt für Sozialpädagogik – Kolleg (Prüfungsordnung Kollegs und Sonderformen für Berufstätige an Bildungsanstalten, BGBl. II Nr. 58/2000, in der Fassung der Verordnung BGBl. II Nr. 160/2015) gebührt
-- 1. Lehrpersonen der Verwendungsgruppen L PH oder L 1 eine Abgeltung von 209,0 € und
-- 2. Lehrpersonen der übrigen Verwendungsgruppen eine Abgeltung von 182,0 €
+- 1. Lehrpersonen der Verwendungsgruppen L PH oder L 1 eine Abgeltung von 211,7 € und
+- 2. Lehrpersonen der übrigen Verwendungsgruppen eine Abgeltung von 184,4 €
 für jede Monatswochenstunde je Klasse im Höchstausmaß der vor der Klausurprüfung für sie an dieser Klasse vorgesehenen einschlägigen Unterrichtsstunden. Im Fall einer Unterschreitung des Ausmaßes einer Monatswochenstunde gebührt die Abgeltung im aliquoten Ausmaß entsprechend dem Anteil der tatsächlichen zeitlichen Betreuung.
 (5) War in der für die Zulassung zur Prüfung maßgebenden Klasse der betreffende Unterrichtsgegenstand nicht stundenplanmäßig zu unterrichten, ist bei der Anwendung des Abs. 4 von der Zahl der Monatswochenstunden auszugehen, die für diesen Gegenstand stundenplanmäßig in jener Klasse vorgesehen waren, in dem dieser Gegenstand zuletzt unterrichtet worden ist.
 (6) Sind für die gemäß Abs. 4 für eine Klasse vorgesehene Prüfung mehrere Prüfungstermine vorgesehen, gebührt die Abgeltung nach Abs. 4 ausschließlich für einen Prüfungstermin.
 (7) Hatte die Lehrperson in einem bestimmten Unterrichtsgegenstand eine Gruppe von Schülerinnen und Schülern verschiedener Klassen stundenplanmäßig gemeinsam zu unterrichten, zählt diese Gruppe für die Lehrperson bei der Anwendung der Abs. 4 bis 6 als eine einzelne Klasse.
 (8) Die Abgeltung nach Abs. 4 erhöht sich
-- 1. für Lehrpersonen der Verwendungsgruppen L PH und L 1 um 26,2 € und
-- 2. für Lehrpersonen der übrigen Verwendungsgruppen um 22,9 €
+- 1. für Lehrpersonen der Verwendungsgruppen L PH und L 1 um 27,4 € und
+- 2. für Lehrpersonen der übrigen Verwendungsgruppen um 24,3 €
 für jede vorzubereitende Kandidatin oder jeden vorzubereitenden Kandidaten. Abs. 4 letzter Satz ist anzuwenden.
 
 ## § 63c
@@ -2522,24 +2522,24 @@ für jede vorzubereitende Kandidatin oder jeden vorzubereitenden Kandidaten. Abs
 | in der Ver- | in der | in der Funktionsstufe |
 | wendungs- | Funktions- | 1 | 2 | 3 | 4 |
 | gruppe | gruppe | Euro |
-| E 1 | 1 | 63,7 | 74,5 | 85,0 | 95,9 |
-| 2 | 74,5 | 95,9 | 116,9 | 159,6 |
-| 3 | 180,9 | 255,5 | 372,2 | 744,8 |
-| 4 | 234,1 | 319,2 | 510,6 | 1 010,7 |
-| 5 | 255,5 | 340,5 | 553,2 | 1 085,1 |
-| 6 | 319,2 | 425,5 | 744,8 | 1 255,3 |
-| 7 | 372,2 | 478,7 | 797,6 | 1 382,8 |
-| 8 | 750,2 | 1 000,4 | 1 500,9 | 2 101,2 |
-| 9 | 800,2 | 1 100,7 | 1 650,8 | 2 501,2 |
-| 10 | 950,8 | 1 200,5 | 1 800,8 | 3 101,4 |
-| 11 | 1 200,5 | 1 400,6 | 2 001,1 | 3 401,7 |
-| E 2a | 1 | 63,7 | 74,5 | 85,0 | 95,9 |
-| 2 | 74,5 | 95,9 | 116,9 | 138,3 |
-| 3 | 106,4 | 159,6 | 212,7 | 265,9 |
-| 4 | 159,6 | 212,7 | 265,9 | 319,2 |
-| 5 | 212,7 | 265,9 | 425,5 | 648,9 |
-| 6 | 265,9 | 319,2 | 531,8 | 691,3 |
-| 7 | 319,2 | 425,5 | 638,2 | 851,1 |
+| E 1 | 1 | 65,8 | 77,0 | 88,1 | 99,3 |
+| 2 | 77,0 | 99,3 | 120,5 | 165,1 |
+| 3 | 187,4 | 264,4 | 383,9 | 767,9 |
+| 4 | 242,1 | 329,2 | 526,8 | 1 042,4 |
+| 5 | 264,4 | 351,5 | 570,3 | 1 119,4 |
+| 6 | 329,2 | 439,6 | 767,9 | 1 294,6 |
+| 7 | 383,9 | 494,3 | 822,6 | 1 426,3 |
+| 8 | 773,9 | 1 032,2 | 1 547,9 | 2 166,8 |
+| 9 | 825,6 | 1 135,6 | 1 702,9 | 2 579,1 |
+| 10 | 980,6 | 1 237,9 | 1 856,8 | 3 198,0 |
+| 11 | 1 237,9 | 1 444,5 | 2 063,5 | 3 507,0 |
+| E 2a | 1 | 65,8 | 77,0 | 88,1 | 99,3 |
+| 2 | 77,0 | 99,3 | 120,5 | 142,8 |
+| 3 | 110,4 | 165,1 | 219,8 | 274,5 |
+| 4 | 165,1 | 219,8 | 274,5 | 329,2 |
+| 5 | 219,8 | 274,5 | 439,6 | 669,6 |
+| 6 | 274,5 | 329,2 | 549,0 | 713,2 |
+| 7 | 329,2 | 439,6 | 658,5 | 878,3 |
 (2) Ab Erreichen des angeführten Besoldungsdienstalters gebührt
 - 1. die Funktionsstufe 4 nach 39 Jahren,
 - 2. die Funktionsstufe 3 nach 29 Jahren, sowie
@@ -2550,7 +2550,7 @@ Es gebührt die jeweils höchste Funktionsstufe, zumindest aber die Funktionsstu
 - 2. außerhalb des Exekutivdienstes bei einer inländischen Gebietskörperschaft eine Funktion ausgeübt hat, die einer der angeführten Funktionsgruppen zugeordnet oder diesen Funktionen gleichwertig ist.
 (3a) Erfüllt ein Beamter des Exekutivdienstes mit Anspruch auf eine Funktionszulage der Funktionsstufe 3 der Funktionsgruppe 9, 10 oder 11 der Verwendungsgruppe E 1 außerdem alle zeitlichen Voraussetzungen für den Anfall der Funktionszulage der Funktionsstufe 4 einer niedrigeren im Abs. 3 angeführten Funktionsgruppe, so gebührt ihm anstelle seiner Funktionszulage die betraglich höhere Funktionszulage der Funktionsstufe 4 dieser niedrigeren Funktionsgruppe. Erfüllt der Beamte die zeitlichen Voraussetzungen für die Funktionsstufe 4 von mehreren dieser niedrigeren Funktionsgruppen, so gebührt ihm anstelle seiner Funktionszulage die Funktionszulage der Funktionsstufe 4 der höchsten dieser Funktionsgruppen.
 (4) Durch die für die Funktionsgruppen 8, 9, 10 und 11 der Verwendungsgruppe E 1 vorgesehene Funktionszulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
-(4a) Beamtinnen und Beamte der Funktionsgruppen 8, 9, 10 und 11 der Verwendungsgruppe E 1 können bis 30. Juni 2015 durch schriftliche Erklärung die Anwendbarkeit des Abs. 4 für ein Kalenderjahr ausschließen. Eine solche schriftliche Erklärung ist rechtsunwirksam, wenn ihr eine Bedingung beigefügt wird.
+(4a) Beamtinnen und Beamte der Funktionsgruppen 8, 9, 10 und 11 der Verwendungsgruppe E 1 können bis 31. März 2016 durch schriftliche Erklärung die Anwendbarkeit des Abs. 4 für ein Kalenderjahr ausschließen. Eine solche schriftliche Erklärung ist rechtsunwirksam, wenn ihr eine Bedingung beigefügt wird.
 (4b) Hat die Beamtin oder der Beamte eine solche schriftliche Erklärung gemäß Abs. 4a abgegeben, so reduziert sich die Funktionszulage um 30,89%. In diesem Fall ist die Anordnung von Mehrdienstleistungen und allenfalls die Pauschalierung von Überstunden im Ausmaß von bis zu 40 Stunden pro Monat zulässig. Zeiten darüber hinausgehender Diensterbringung sind keine Überstunden und sind ausschließlich im Verhältnis 1:1 in Freizeit auszugleichen.
 (5) Ist ein Beamter des Exekutivdienstes einer niedrigeren Verwendungsgruppe dauernd mit der Ausübung einer Funktion einer höheren Verwendungsgruppe betraut, gebührt ihm die für diese Funktion in der höheren Verwendungsgruppe vorgesehene Funktionszulage anstelle der in seiner Verwendungsgruppe vorgesehenen Funktionszulage. Ist jedoch letztere höher, so gebührt sie anstelle der in der höheren Verwendungsgruppe vorgesehenen Funktionszulage. Die gebührende Funktionsstufe bemisst sich dabei stets anhand der Verwendungsgruppe, in welche die Beamtin oder der Beamte ernannt ist.
 
@@ -2579,51 +2579,51 @@ Es gebührt die jeweils höchste Funktionsstufe, zumindest aber die Funktionsstu
 
 **Verwendungszulage**
 § 75. (1) Der Beamtin oder dem Beamten des Exekutivdienstes gebührt eine ruhegenussfähige Verwendungszulage, wenn sie oder er dauernd auf einem Arbeitsplatz der nächsthöheren Verwendungsgruppe verwendet wird, ohne in diese Verwendungsgruppe ernannt zu sein. Die Verwendungszulage bemisst sich nach der Verwendungsgruppe, in welche die Beamtin oder der Beamte ernannt ist, sowie ihrer oder seiner Gehaltsstufe und beträgt
-| in der Gehalts- stufe | in der Verwendungsgruppe |
-| E 2a | E 2b | E 2c |
-| Euro |
-| 1 | 101,2 | 38,6 | 49,0 |
-| 2 | 97,3 | 50,4 | 52,4 |
-| 3 | 104,7 | 60,5 | 66,8 |
-| 4 | 127,3 | 55,4 | 79,9 |
-| 5 | 134,7 | 73,9 | 83,9 |
-| 6 | 142,9 | 91,6 | 87,1 |
-| 7 | 167,1 | 93,2 | 90,4 |
-| 8 | 191,0 | 94,5 | 90,4 |
-| 9 | 239,3 | 95,8 | -- |
-| 10 | 312,3 | 84,4 | -- |
-| 11 | 359,8 | 63,0 | -- |
-| 12 | 371,5 | 67,4 | -- |
-| 13 | 387,7 | 90,4 | -- |
-| 14 | 408,5 | 96,3 | -- |
-| 15 | 417,8 | 91,0 | -- |
-| 16 | 425,8 | 87,2 | -- |
-| 17 | 433,9 | 83,5 | -- |
-| 18 | 480,8 | 81,8 | -- |
-| 19 | 523,7 | 81,9 | -- |
+| in der | in der Verwendungsgruppe |
+| Gehalts- | E 2a | E 2b | E 2c |
+| stufe | Euro |
+| 1 | 104,3 | 40,5 | 50,7 |
+| 2 | 101,3 | 52,7 | 54,7 |
+| 3 | 108,4 | 62,8 | 68,9 |
+| 4 | 131,7 | 57,7 | 83,1 |
+| 5 | 139,8 | 77,0 | 87,1 |
+| 6 | 147,9 | 95,2 | 90,2 |
+| 7 | 173,2 | 96,2 | 94,2 |
+| 8 | 197,5 | 98,3 | 94,2 |
+| 9 | 247,2 | 99,3 | -- |
+| 10 | 322,1 | 87,1 | -- |
+| 11 | 371,8 | 65,8 | -- |
+| 12 | 383,9 | 69,9 | -- |
+| 13 | 400,1 | 94,2 | -- |
+| 14 | 421,4 | 100,3 | -- |
+| 15 | 431,5 | 94,2 | -- |
+| 16 | 439,6 | 90,2 | -- |
+| 17 | 447,7 | 86,1 | -- |
+| 18 | 496,4 | 85,1 | -- |
+| 19 | 539,9 | 85,1 | -- |
 (1a) Abweichend von Abs. 1 beträgt die Verwendungszulage bei einer Beamtin oder einem Beamten des Exekutivdienstes, die oder der nach § 169c Abs. 1 übergeleitet wurde, bis zum Erreichen der Zielstufe
-| in der Gehalts- stufe | in der Verwendungsgruppe |
-| E 2a | E 2b | E 2c |
-| Euro |
-| 1 | 101,2 | 33,5 | 48,9 |
-| 2 | 93,4 | 67,3 | 56,0 |
-| 3 | 116,0 | 53,7 | 77,6 |
-| 4 | 138,6 | 57,1 | 82,3 |
-| 5 | 130,8 | 90,7 | 85,5 |
-| 6 | 155,1 | 92,5 | 88,7 |
-| 7 | 179,1 | 93,9 | 92,0 |
-| 8 | 202,9 | 95,2 | 92,0 |
-| 9 | 275,8 | 96,5 | -- |
-| 10 | 348,7 | 72,3 | -- |
-| 11 | 370,9 | 53,6 | -- |
-| 12 | 372,2 | 81,3 | -- |
-| 13 | 403,2 | 99,6 | -- |
-| 14 | 413,8 | 93,0 | -- |
-| 15 | 421,8 | 89,1 | -- |
-| 16 | 429,9 | 85,3 | -- |
-| 17 | 437,9 | 81,7 | -- |
-| 18 | 523,7 | 81,9 | -- |
-| 19 | 523,7 | 81,9 | -- |
+| in der | in der Verwendungsgruppe |
+| Gehalts- | E 2a | E 2b | E 2c |
+| stufe | Euro |
+| 1 | 104,3 | 35,5 | 50,7 |
+| 2 | 97,2 | 69,9 | 57,7 |
+| 3 | 120,5 | 55,7 | 80,0 |
+| 4 | 143,8 | 59,8 | 85,1 |
+| 5 | 135,7 | 94,2 | 89,1 |
+| 6 | 160,1 | 96,2 | 92,2 |
+| 7 | 185,4 | 97,2 | 95,2 |
+| 8 | 209,7 | 98,3 | 95,2 |
+| 9 | 284,7 | 100,3 | -- |
+| 10 | 359,6 | 75,0 | -- |
+| 11 | 382,9 | 55,7 | -- |
+| 12 | 383,9 | 84,1 | -- |
+| 13 | 416,3 | 103,3 | -- |
+| 14 | 427,5 | 96,2 | -- |
+| 15 | 435,6 | 92,2 | -- |
+| 16 | 443,7 | 88,1 | -- |
+| 17 | 451,8 | 85,1 | -- |
+| 18 | 539,9 | 85,1 | -- |
+| 19 | 539,9 | 85,1 | -- |
 (2) Übersteigt die Funktionszulage der Beamtin oder des Beamten jene Funktionszulage, die ihr oder ihm gebühren würde, wenn sie oder er in die Verwendungsgruppe des höherwertigen Arbeitsplatzes ernannt worden wäre, so vermindert sich die Verwendungszulage um die Hälfte dieser Differenz.
 (3) Wird die Beamtin oder der Beamte auf einem Arbeitsplatz verwendet, der einer noch höheren Verwendungsgruppe als der nächsthöheren Verwendungsgruppe zugeordnet ist, so gebühren ihr oder ihm als Verwendungszulage zusätzlich zum Betrag nach Abs. 1 oder Abs. 1a die in derselben Gehaltsstufe angeführten Beträge jener Verwendungsgruppen, die höher als die Verwendungsgruppe der Beamtin oder des Beamten und zugleich niedriger als die Verwendungsgruppe des Arbeitsplatzes sind.
 (4) Abweichend von den Abs. 1 bis 3 gebührt die Verwendungszulage auch, wenn
@@ -3003,33 +3003,31 @@ des für den letzten Monat des Dienstverhältnisses gebührenden Monatsbezuges.
 
 **Funktionszulage**
 § 91. (1) Militärpersonen gebührt eine ruhegenußfähige Funktionszulage, wenn sie dauernd mit einem Arbeitsplatz betraut sind, der nach § 147 BDG 1979 einer der nachstehend angeführten Funktionsgruppen zugeordnet ist. Die Funktionszulage beträgt
-| in der Ver- | in der | in der Funktionsstufe |
-| wendungs- | Funktions- | 1 | 2 | 3 | 4 |
-| gruppe | gruppe | Euro |
-| 1 | 53,3 | 159,6 | 297,9 | 340,5 |
-| M BO 1 | 2 | 265,9 | 425,5 | 957,5 | 1 595,7 |
-| und | 3 | 287,4 | 526,5 | 1 153,3 | 1 908,6 |
-| M ZO 1 | 4 | 306,4 | 670,2 | 1 254,9 | 2 012,9 |
-| 5 | 703,9 | 1 237,0 | 2 208,3 | 3 009,0 |
-| 6 | 848,3 | 1 429,7 | 2 420,3 | 3 201,3 |
-| 1 | 63,7 | 74,5 | 85,0 | 95,9 |
-| 2 | 74,5 | 95,9 | 116,9 | 159,6 |
-| M BO 2, | 3 | 180,9 | 255,5 | 372,2 | 744,8 |
-| M ZO 2 | 4 | 234,1 | 319,2 | 510,6 | 1 010,7 |
-| und | 5 | 255,5 | 340,5 | 553,2 | 1 085,1 |
-| M ZO 3 | 6 | 319,2 | 425,5 | 744,8 | 1 255,3 |
-| 7 | 372,2 | 478,7 | 797,6 | 1 382,8 |
-| 8 | 750,2 | 1 000,4 | 1 500,9 | 2 101,2 |
-| 9 | 800,2 | 1 100,7 | 1 650,8 | 2 501,2 |
-| 1 | 31,9 | 42,7 | 53,3 | 63,7 |
-| 2 | 53,3 | 69,2 | 85,0 | 106,4 |
-| M BUO 1 | 3 | 85,0 | 127,7 | 212,7 | 372,2 |
-| und | 4 | 116,9 | 159,6 | 265,9 | 425,5 |
-| M ZUO 1 | 5 | 159,6 | 212,7 | 319,2 | 478,7 |
-| 6 | 212,7 | 265,9 | 372,2 | 531,8 |
-| 7 | 265,9 | 319,2 | 446,6 | 585,1 |
-| M BUO 2 | 1 | 31,9 | 42,7 | 53,3 | 63,7 |
-| und M ZUO 2 | 2 | 85,0 | 127,7 | 168,9 | 250,5 |
+| in der Verwendungs-gruppe | in der | in der Funktionsstufe |
+| Funktions- | 1 | 2 | 3 | 4 |
+| gruppe | Euro |
+| 1 | 55,7 | 165,1 | 308,0 | 351,5 |
+| M BO 1 | 2 | 274,5 | 439,6 | 987,7 | 1 645,1 |
+| und | 3 | 296,8 | 543,0 | 1 189,3 | 1 968,3 |
+| M ZO 1 | 4 | 316,1 | 691,9 | 1 294,6 | 2 075,6 |
+| 5 | 726,3 | 1 275,4 | 2 277,2 | 3 102,8 |
+| 6 | 875,2 | 1 474,9 | 2 496,0 | 3 300,4 |
+| 1 | 65,8 | 77,0 | 88,1,0 | 99,3 |
+| 2 | 77,0 | 99,3 | 120,5 | 165,1 |
+| M BO 2, | 3 | 187,4 | 264,4 | 383,9 | 767,9 |
+| M ZO 2 | 4 | 242,1 | 329,2 | 526,8 | 1 042,4 |
+| und | 5 | 264,4 | 351,5 | 570,3 | 1 119,4 |
+| M ZO 3 | 6 | 329,2 | 439,6 | 767,9 | 1 294,6 |
+| 7 | 383,9 | 494,3 | 822,6 | 1 426,3 |
+| 8 | 773,9 | 1 032,2 | 1 547,9 | 2 166,8 |
+| 9 | 825,6 | 1 135,6 | 1 702,9 | 2 579,1 |
+| 1 | 33,4 | 44,6 | 55,7 | 65,8 |
+| 2 | 55,7 | 71,9 | 88,1 | 110,4 |
+| M BUO 1 | 3 | 88,1 | 131,7 | 219,8 | 383,9 |
+| und | 4 | 120,5 | 165,1 | 274,5 | 439,6 |
+| M ZUO 1 | 5 | 165,1 | 219,8 | 329,2 | 494,3 |
+| 6 | 219,8 | 274,5 | 383,9 | 549 |
+| 7 | 274,5 | 329,2 | 460,9 | 603,7 |
 (2) Ab Erreichen des angeführten Besoldungsdienstalters gebührt
 - 1. die Funktionsstufe 4 in den Verwendungsgruppen
   - a) M BO 1 und M ZO 1 nach 35 Jahren und sechs Monaten,
@@ -3055,7 +3053,7 @@ Es gebührt die jeweils höchste Funktionsstufe, zumindest aber die Funktionsstu
 - 2. der Funktionsgruppe 9 der Verwendungsgruppe M BO 2
 außerdem alle zeitlichen Voraussetzungen für den Anfall der Funktionszulage der Funktionsstufe 4 der nächstniedrigeren Funktionsgruppe der betreffenden Verwendungsgruppe, so gebührt ihr anstelle ihrer Funktionszulage die betraglich höhere Funktionszulage der Funktionsstufe 4 dieser niedrigeren Funktionsgruppe.
 (4) Durch die für die Funktionsgruppen 5 und 6 der Verwendungsgruppen M BO 1 oder M ZO 1 und die Funktionsgruppen 8 und 9 der Verwendungsgruppen M BO 2 oder M ZO 2 vorgesehene Funktionszulage gelten alle Mehrleistungen der Militärperson in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
-(4a) Beamtinnen und Beamte der Funktionsgruppen 5 und 6 der Verwendungsgruppen M BO 1 oder M ZO 1 und der Funktionsgruppen 8 und 9 der Verwendungsgruppen M BO 2 oder M ZO 2 oder M ZO 3 können bis 30. Juni 2015 durch schriftliche Erklärung die Anwendbarkeit des Abs. 4 für ein Kalenderjahr ausschließen. Eine solche schriftliche Erklärung ist rechtsunwirksam, wenn ihr eine Bedingung beigefügt wird.
+(4a) Beamtinnen und Beamte der Funktionsgruppen 5 und 6 der Verwendungsgruppen M BO 1 oder M ZO 1 und der Funktionsgruppen 8 und 9 der Verwendungsgruppen M BO 2 oder M ZO 2 können bis 31. März 2016 durch schriftliche Erklärung die Anwendbarkeit des Abs. 4 für ein Kalenderjahr ausschließen. Eine solche schriftliche Erklärung ist rechtsunwirksam, wenn ihr eine Bedingung beigefügt wird.
 (4b) Hat die Beamtin oder der Beamte eine solche schriftliche Erklärung gemäß Abs. 4a abgegeben, so reduziert sich die Funktionszulage um 30,89%. In diesem Fall ist die Anordnung von Mehrdienstleistungen und allenfalls die Pauschalierung von Überstunden im Ausmaß von bis zu 40 Stunden pro Monat zulässig. Zeiten darüber hinausgehender Diensterbringung sind keine Überstunden und sind ausschließlich im Verhältnis 1:1 in Freizeit auszugleichen.
 (5) Ist eine Militärperson einer niedrigeren Verwendungsgruppe dauernd mit der Ausübung einer Funktion einer höheren Verwendungsgruppe betraut, gebührt ihr die für diese Funktion in der höheren Verwendungsgruppe vorgesehene Funktionszulage anstelle der in ihrer Verwendungsgruppe vorgesehenen Funktionszulage. Ist jedoch letztere höher, so gebührt sie anstelle der in der höheren Verwendungsgruppe vorgesehenen Funktionszulage. Die gebührende Funktionsstufe bemisst sich dabei stets anhand der Verwendungsgruppe, in welche die Beamtin oder der Beamte ernannt ist.
 
@@ -3065,51 +3063,53 @@ außerdem alle zeitlichen Voraussetzungen für den Anfall der Funktionszulage de
 **Verwendungszulage**
 § 92. (1) Der Militärperson gebührt eine ruhegenussfähige Verwendungszulage, wenn sie dauernd auf einem Arbeitsplatz der nächsthöheren Verwendungsgruppe verwendet wird, ohne in diese Verwendungsgruppe ernannt zu sein. Die Verwendungszulage bemisst sich nach der Verwendungsgruppe, in welche die Militärperson ernannt ist, sowie ihrer Gehaltsstufe und beträgt
 | in der Gehalts- stufe | in der Verwendungsgruppe |
-| M BO 2 und M ZO 2 | M ZO 3 | M BUO 1 und M ZUO 1 | M BUO 2 und M ZUO 2 | M ZCh |
+| M BO 2 und | M ZO 3 | M BUO 1 und | M BUO 2 und | M ZCh |
+| M ZO 2 | M ZUO 1 | M ZUO 2 |
 | Euro |
-| 1 | 121,3 | 132,7 | 111,9 | 60,6 | 64,3 |
-| 2 | 153,6 | 117,0 | 106,1 | 64,1 | 68,8 |
-| 3 | 174,0 | 140,2 | 108,5 | 59,7 | 73,2 |
-| 4 | 209,1 | 161,7 | 110,9 | 55,1 | 77,8 |
-| 5 | 251,2 | 190,4 | 115,7 | 58,6 | 82,3 |
-| 6 | 293,6 | 230,1 | 134,0 | 61,7 | 87,3 |
-| 7 | 329,0 | 272,5 | 161,5 | 68,6 | 92,9 |
-| 8 | 344,2 | 314,7 | 184,8 | 79,6 | 98,5 |
-| 9 | 370,3 | 336,5 | 221,5 | 90,9 | 104,1 |
-| 10 | 422,7 | 352,2 | 271,4 | 102,6 | 109,7 |
-| 11 | 458,6 | 398,5 | 301,1 | 114,0 | 115,4 |
-| 12 | 488,3 | 442,9 | 316,2 | 127,6 | -- |
-| 13 | 538,3 | -- | 346,1 | 142,1 | -- |
-| 14 | 584,2 | -- | 367,1 | 158,7 | -- |
-| 15 | 627,7 | -- | 372,6 | 168,4 | -- |
-| 16 | 663,3 | -- | 381,2 | 168,4 | -- |
-| 17 | 672,2 | 390,7 | 169,2 | -- |
-| 18 | -- | 433,6 | 181,8 | -- |
-| 19 | -- | 471,8 | 194,1 | -- |
+| 1 | 125,6 | 137,8 | 115,5 | 62,8 | 66,9 |
+| 2 | 159,0 | 121,6 | 109,4 | 66,9 | 71,9 |
+| 3 | 180,3 | 144,9 | 112,4 | 61,8 | 76,0 |
+| 4 | 215,8 | 167,1 | 114,5 | 57,7 | 81,0 |
+| 5 | 259,3 | 196,5 | 119,5 | 60,8 | 85,1 |
+| 6 | 302,9 | 238,1 | 138,8 | 63,8 | 90,2 |
+| 7 | 339,4 | 281,6 | 167,1 | 70,9 | 96,2 |
+| 8 | 355,6 | 325,2 | 191,5 | 83,1 | 102,3 |
+| 9 | 381,9 | 347,5 | 228,9 | 94,2 | 107,4 |
+| 10 | 436,6 | 363,7 | 280,6 | 106,4 | 113,5 |
+| 11 | 473,1 | 411,3 | 311,0 | 118,5 | 119,5 |
+| 12 | 503,5 | 456,9 | 326,2 | 131,7 | -- |
+| 13 | 555,1 | -- | 357,6 | 146,9 | -- |
+| 14 | 602,7 | -- | 378,9 | 164,1 | -- |
+| 15 | 647,3 | -- | 384,9 | 174,2 | -- |
+| 16 | 684,8 | -- | 393,0 | 174,2 | -- |
+| 17 | 693,9 | -- | 403,2 | 175,2 | -- |
+| 18 | -- | -- | 447,7 | 188,4 | -- |
+| 19 | -- | -- | 487,3 | 200,6 | -- |
 In der Verwendungsgruppe M ZO 3 gilt ausschließlich die Verwendungsgruppe M ZO 1 als höhere Verwendungsgruppe. Bei den Verwendungsgruppen M BUO 1 und M ZUO 1 gelten die Verwendungsgruppen M BO 2 und M ZO 2 als nächsthöhere Verwendungsgruppen.
 (1a) Abweichend von Abs. 1 beträgt die Verwendungszulage bei einer Militärperson, die nach § 169c Abs. 1 übergeleitet wurde, bis zum Erreichen der Zielstufe
 | in der Gehalts- stufe | in der Verwendungsgruppe |
-| M BO 2 | M ZO 3 | M BUO 1 und M ZUO 1 | M BUO 2 und M ZUO 2 | M ZCh |
+| M BO 2 | M ZO 3 | M BUO 1 und | M BUO 2 und | M ZCh |
+| M ZUO 1 | M ZUO 2 |
 | Euro |
-| 1 | 149,6 | 132,7 | 103,8 | 62,3 | 66,7 |
-| 2 | 165,8 | 111,8 | 108,5 | 66,0 | 70,9 |
-| 3 | 198,7 | 149,6 | 108,5 | 53,3 | 75,5 |
-| 4 | 240,6 | 165,8 | 113,3 | 56,8 | 80,1 |
-| 5 | 283,1 | 198,7 | 118,1 | 60,3 | 84,6 |
-| 6 | 325,2 | 240,6 | 149,9 | 63,1 | 90,0 |
-| 7 | 340,3 | 283,1 | 173,0 | 74,1 | 95,7 |
-| 8 | 356,2 | 325,2 | 196,5 | 85,1 | 101,3 |
-| 9 | 412,6 | 340,3 | 246,4 | 96,8 | 106,9 |
-| 10 | 453,0 | 356,2 | 296,4 | 108,3 | 112,5 |
-| 11 | 475,6 | 412,6 | 305,7 | 119,8 | 118,2 |
-| 12 | 526,6 | 453,0 | 326,7 | 135,5 | 118,2 |
-| 13 | 573,4 | -- | 365,4 | 148,7 | -- |
-| 14 | 616,8 | -- | 368,7 | 168,8 | -- |
-| 15 | 660,4 | -- | 376,5 | 168,1 | -- |
-| 16 | 672,2 | -- | 386,0 | 168,7 | -- |
-| 17 | 672,2 | -- | 395,5 | 169,6 | -- |
-| 18 | -- | -- | 471,8 | 194,1 | -- |
-| 19 | -- | -- | 471,8 | 194,1 | -- |
+| 1 | 155,0 | 137,8 | 107,4 | 64,8 | 68,9 |
+| 2 | 171,2 | 115,5 | 112,4 | 68,9 | 73,9 |
+| 3 | 205,6 | 155,0 | 112,4 | 55,7 | 78,0 |
+| 4 | 248,2 | 171,2 | 117,5 | 58,8 | 83,1 |
+| 5 | 292,8 | 205,6 | 122,6 | 62,8 | 88,1 |
+| 6 | 335,3 | 248,2 | 155,0 | 65,8 | 93,2 |
+| 7 | 351,5 | 292,8 | 179,3 | 77,0 | 99,3 |
+| 8 | 367,7 | 335,3 | 202,6 | 88,1 | 105,4 |
+| 9 | 425,5 | 351,5 | 254,3 | 100,3 | 110,4 |
+| 10 | 468,0 | 367,7 | 305,9 | 112,4 | 116,5 |
+| 11 | 491,3 | 425,5 | 316,1 | 123,6 | 122,6 |
+| 12 | 543,0 | 468,0 | 337,3 | 139,8 | 122,6 |
+| 13 | 591,6 | -- | 376,8 | 154,0 | -- |
+| 14 | 636,2 | -- | 380,9 | 174,2 | -- |
+| 15 | 681,7 | -- | 389,0 | 174,2 | -- |
+| 16 | 693,9 | -- | 398,1 | 174,2 | -- |
+| 17 | 693,9 | -- | 408,2 | 175,2 | -- |
+| 18 | -- | -- | 487,3 | 200,6 | -- |
+| 19 | -- | -- | 487,3 | 200,6 | -- |
 (2) Übersteigt die Funktionszulage der Militärperson jene Funktionszulage, die ihr gebühren würde, wenn sie in die Verwendungsgruppe des höherwertigen Arbeitsplatzes ernannt worden wäre, so vermindert sich die Verwendungszulage um die Hälfte dieser Differenz.
 (3) Wird die Militärperson auf einem Arbeitsplatz verwendet, der einer noch höheren Verwendungsgruppe als der nächsthöheren Verwendungsgruppe zugeordnet ist, so gebühren ihr als Verwendungszulage zusätzlich zum Betrag nach Abs. 1 oder Abs. 1a die in derselben Gehaltsstufe angeführten Beträge jener Verwendungsgruppen, die höher als die Verwendungsgruppe der Militärperson und zugleich niedriger als die Verwendungsgruppe des Arbeitsplatzes sind.
 (4) Ist der Arbeitsplatz, auf dem die Militärperson gemäß Abs. 1 verwendet wird, der Funktionsgruppe 7, 8 oder 9 der Verwendungsgruppe M BO 1 zugeordnet, so gebührt der Militärperson eine ruhegenußfähige Verwendungszulage in der Höhe von 50% des Unterschiedsbetrages von ihrem Gehalt (zuzüglich einer allfälligen Funktionszulage und der nach § 12b Abs. 3 zu berücksichtigenden Zulagen) und dem für diesen Arbeitsplatz vorgesehenen höheren Fixgehalt.
@@ -4149,44 +4149,44 @@ Für den Anfall der Zulagenstufen gelten die Bestimmungen des § 105 Abs. 2 sinn
 | in der Gehalts- stufe | in der Verwendungsgruppe |
 | PF 6 | PF 5 | PF 4 | PF 3 | PF 2 |
 | Euro |
-| 1 | 0,0 | 95,1 | 0,0 | 0,0 | 160,6 |
-| 2 | 18,0 | 87,0 | 0,0 | 0,0 | 140,6 |
-| 3 | 30,7 | 85,5 | 0,4 | 0,0 | 156,1 |
-| 4 | 21,3 | 106,9 | 1,7 | 16,6 | 166,2 |
-| 5 | 14,2 | 126,9 | 3,6 | 22,8 | 185,2 |
-| 6 | 9,2 | 145,3 | 6,7 | 24,2 | 207,6 |
-| 7 | 6,3 | 161,8 | 10,5 | 26,8 | 228,1 |
-| 8 | 5,5 | 176,5 | 15,0 | 30,4 | 246,6 |
-| 9 | 6,8 | 189,2 | 20,4 | 35,1 | 263,1 |
-| 10 | 10,4 | 199,5 | 26,9 | 40,9 | 277,9 |
-| 11 | 16,4 | 207,4 | 34,4 | 47,4 | 291,2 |
-| 12 | 24,6 | 213,3 | 42,7 | 55,5 | 302,5 |
-| 13 | 35,2 | 217,0 | 51,9 | 64,7 | 312,1 |
-| 14 | 47,9 | 219,1 | 61,8 | 75,1 | 319,5 |
-| 15 | 62,5 | 219,8 | 72,8 | 87,0 | 324,3 |
-| 16 | 79,4 | 218,8 | 85,1 | 99,9 | 327,0 |
-| 17 | 88,4 | 217,8 | 88,2 | 103,2 | 327,6 |
+| 1 | 0,0 | 98,3 | 0,0 | 0,0 | 166,1 |
+| 2 | 19,2 | 90,2 | 0,0 | 0,0 | 145,9 |
+| 3 | 32,4 | 89,1 | 1,0 | 0,0 | 161,1 |
+| 4 | 22,3 | 110,4 | 2,0 | 17,2 | 172,2 |
+| 5 | 15,2 | 131,7 | 4,1 | 24,3 | 191,5 |
+| 6 | 10,1 | 149,9 | 7,1 | 25,3 | 214,8 |
+| 7 | 7,1 | 167,1 | 11,1 | 28,4 | 236,0 |
+| 8 | 6,1 | 182,3 | 16,2 | 31,4 | 254,3 |
+| 9 | 7,1 | 195,5 | 21,3 | 36,5 | 271,5 |
+| 10 | 11,1 | 206,7 | 28,4 | 42,5 | 286,7 |
+| 11 | 17,2 | 214,8 | 36,5 | 49,6 | 300,9 |
+| 12 | 26,3 | 220,8 | 44,6 | 57,7 | 312,0 |
+| 13 | 36,5 | 223,9 | 53,7 | 66,9 | 322,1 |
+| 14 | 49,6 | 225,9 | 63,8 | 78,0 | 330,2 |
+| 15 | 64,8 | 226,9 | 76,0 | 90,2 | 335,3 |
+| 16 | 82,1 | 225,9 | 88,1 | 103,3 | 337,3 |
+| 17 | 91,2 | 224,9 | 91,2 | 107,4 | 338,3 |
 (1a) Abweichend von Abs. 1 beträgt die Verwendungszulage bei einer Beamtin oder einem Beamten, die oder der nach § 169c Abs. 1 übergeleitet wurde, bis zum Erreichen der Zielstufe
 | in der Gehalts- stufe | in der Verwendungsgruppe |
 | PF 6 | PF 5 | PF 4 | PF 3 | PF 2 |
 | Euro |
-| 1 | 0,0 | 99,7 | 0,0 | 0,0 | 156,3 |
-| 2 | 36,1 | 74,4 | 0,0 | 0,0 | 135,4 |
-| 3 | 25,3 | 96,6 | 0,5 | 0,0 | 163,0 |
-| 4 | 17,3 | 117,1 | 2,0 | 22,2 | 167,2 |
-| 5 | 11,1 | 136,6 | 4,2 | 23,0 | 191,2 |
-| 6 | 7,3 | 153,9 | 7,6 | 24,7 | 213,1 |
-| 7 | 5,3 | 169,6 | 11,4 | 27,5 | 233,1 |
-| 8 | 5,6 | 183,3 | 16,3 | 31,3 | 251,2 |
-| 9 | 8,0 | 195,0 | 21,8 | 36,4 | 267,1 |
-| 10 | 12,8 | 204,0 | 28,6 | 42,4 | 281,6 |
-| 11 | 19,9 | 210,9 | 36,3 | 49,1 | 294,4 |
-| 12 | 29,3 | 215,7 | 44,9 | 57,6 | 305,3 |
-| 13 | 41,1 | 218,4 | 54,3 | 67,1 | 314,4 |
-| 14 | 54,6 | 219,9 | 64,4 | 77,8 | 321,3 |
-| 15 | 70,3 | 219,8 | 75,6 | 90,1 | 325,3 |
-| 16 | 88,4 | 217,8 | 88,2 | 103,2 | 327,6 |
-| 17 | 88,4 | 217,8 | 88,2 | 103,2 | 327,6 |
+| 1 | 0,0 | 103,3 | 0,0 | 0,0 | 162,1 |
+| 2 | 37,5 | 77,0 | 0,0 | 0,0 | 139,8 |
+| 3 | 26,3 | 100,3 | 1,0 | 0,0 | 168,2 |
+| 4 | 18,2 | 121,6 | 3,0 | 23,3 | 173,2 |
+| 5 | 12,2 | 141,8 | 5,1 | 24,3 | 197,5 |
+| 6 | 8,1 | 159,0 | 8,1 | 26,3 | 219,8 |
+| 7 | 6,1 | 175,2 | 12,2 | 28,4 | 241,1 |
+| 8 | 6,1 | 189,4 | 17,2 | 32,4 | 259,3 |
+| 9 | 9,1 | 201,6 | 23,3 | 38,5 | 275,5 |
+| 10 | 14,2 | 210,7 | 30,4 | 44,6 | 290,7 |
+| 11 | 21,3 | 217,8 | 37,5 | 50,7 | 303,9 |
+| 12 | 30,4 | 222,9 | 46,6 | 59,8 | 315,0 |
+| 13 | 42,5 | 225,9 | 56,7 | 69,9 | 324,2 |
+| 14 | 56,7 | 226,9 | 66,9 | 81,0 | 331,3 |
+| 15 | 72,9 | 226,9 | 78,0 | 93,2 | 336,3 |
+| 16 | 91,2 | 224,9 | 91,2 | 107,4 | 338,3 |
+| 17 | 91,2 | 224,9 | 91,2 | 107,4 | 338,3 |
 (1b) Übersteigt bei einer dauernden Verwendung in der Verwendungsgruppe PF 2 die Funktionszulage der Beamtin oder des Beamten jene Funktionszulage, die ihr oder ihm gebühren würde, wenn sie oder er in die Verwendungsgruppe des höherwertigen Arbeitsplatzes ernannt worden wäre, so vermindert sich die Verwendungszulage um die Hälfte dieser Differenz.
 (2) Wird die Beamtin oder der Beamte auf einem Arbeitsplatz verwendet, der einer noch höheren Verwendungsgruppe als der nächsthöheren Verwendungsgruppe zugeordnet ist, so gebühren ihr oder ihm als Verwendungszulage zusätzlich zum Betrag nach Abs. 1 oder Abs. 1a die in derselben Gehaltsstufe angeführten Beträge jener Verwendungsgruppen, die höher als die Verwendungsgruppe der Beamtin oder des Beamten und zugleich niedriger als die Verwendungsgruppe des Arbeitsplatzes sind.
 (3) Abs. 1 ist auf Beamte, die solche Tätigkeiten mindestens durch 29 aufeinanderfolgende Kalendertage ausüben, ohne in die betreffende Funktionsgruppe ernannt zu sein, mit der Maßgabe anzuwenden, daß hiefür anstelle der Verwendungszulage eine nicht ruhegenußfähige Verwendungsabgeltung in derselben Höhe gebührt. Die Verwendungsabgeltung vermindert sich um die Hälfte der Funktionszulage und einer allfällig gebührenden Verwendungszulage, die der Beamtin oder dem Beamten gebührt.
