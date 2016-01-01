@@ -174,7 +174,7 @@ language_status: "official"
 (8) Wird das Dienstverhältnis während einer Teilzeitbeschäftigung wegen der Geburt eines Kindes nach VKG oder LAG infolge Kündigung durch den Arbeitgeber, unverschuldeter Entlassung, begründetem vorzeitigen Austritt oder einvernehmlich beendet, so ist bei Ermittlung des Entgelts (Abs. 1) die frühere Normalarbeitszeit des Dienstnehmers zugrunde zu legen.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40111615","since":"2009-11-18","amended_by":"BGBl. I Nr. 116/2009"} -->
+<!-- {"label":"§ 22a","id":"NOR40177172","since":"2016-01-01","amended_by":"BGBl. I Nr. 152/2015"} -->
 
 § 22a. (1) Der Anspruch auf Abfertigung besteht auch dann, wenn das Dienstverhältnis
 - 1. mindestens zehn Jahre ununterbrochen gedauert hat und
@@ -186,6 +186,8 @@ language_status: "official"
 - 2. wegen Inanspruchnahme einer
   - a) Pension aus einem Versicherungsfall der geminderten Arbeitsfähigkeit aus einer gesetzlichen Pensionsversicherung oder
   - b) vorzeitigen Alterspension wegen geminderter Arbeitsfähigkeit aus einer gesetzlichen Pensionsversicherung
+- 3. wegen Feststellung einer voraussichtlich mindestens sechs Monate andauernden Berufsunfähigkeit oder Invalidität durch den Versicherungsträger gemäß § 367 Abs. 4 ASVG
+- 4. im Fall der Arbeitsverhinderung gemäß § 8 Abs. 1 und 2 oder § 2 EFZG nach Ende des Anspruchs auf Entgeltfortzahlung und nach Beendigung des Krankengeldanspruches gemäß § 138 ASVG während eines anhängigen Leistungsstreitverfahrens gemäß § 354 ASVG über Berufsunfähigkeit (§ 273 ASVG) oder Invalidität (§ 255 ASVG).
 durch Kündigung seitens des Dienstnehmers endet. Die Abfertigung gebührt in den Fällen der Z 1 lit. c auch dann, wenn das Dienstverhältnis mit einem im § 253c Abs. 2 ASVG genannten verminderten Arbeitszeitausmaß fortgesetzt wird.
 (1a) Der Anspruch auf Abfertigung nach Abs. 1 Z 1 lit. c entsteht, wenn das Dienstverhältnis bei demselben Dienstgeber fortgesetzt wird, mit dem Zeitpunkt der Herabsetzung der Arbeitszeit auf ein im § 253c Abs. 2 ASVG genanntes Ausmaß. Die Inanspruchnahme der Gleitpension ist hinsichtlich der Abfertigungsansprüche, die auf Kollektivvertrag beruhen, der Inanspruchnahme einer vorzeitigen Alterspension bei langer Versicherungsdauer gleichzuhalten. Hat der Dienstnehmer bei Inanspruchnahme der Gleitpension einen Abfertigungsanspruch im Höchstausmaß der auf Grund Gesetz, Normen der kollektiven Rechtsgestaltung oder Einzelarbeitsvertrag gebührenden Abfertigung erhalten, so entsteht während des bei demselben Dienstgeber mit verminderter Arbeitszeit fortgesetzten Dienstverhältnisses kein weiterer Abfertigungsanspruch. Sofern der Dienstnehmer bei Inanspruchnahme einer Gleitpension im Zeitpunkt der Herabsetzung der Arbeitszeit auf ein im § 253c Abs. 2 ASVG genanntes Ausmaß eine Abfertigung erhalten hat, sind die bis zu diesem Zeitpunkt zurückgelegten Dienstzeiten für einen weiteren Abfertigungsanspruch nicht zu berücksichtigen.
 (2) Eine nach den Abs. 1 und 1a gebührende Abfertigung kann in gleichen monatlichen Teilbeträgen gezahlt werden. Die Zahlung beginnt mit dem auf das Ende des Dienstverhältnisses folgenden Monatsersten, bei Fortsetzung des Dienstverhältnisses unter Inanspruchnahme einer Gleitpension mit dem Monatsersten, welcher der Herabsetzung der Arbeitszeit (Abs. 1a Satz 1) folgt. Eine Rate darf die Hälfte des der Bemessung der Abfertigung zugrunde liegenden Monatsentgeltes nicht unterschreiten.
