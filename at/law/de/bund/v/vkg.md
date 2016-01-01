@@ -13,7 +13,7 @@ language_status: "official"
 # Väter-Karenzgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40052583","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"§ 1","id":"NOR40178149","since":"2016-01-01","amended_by":"BGBl. I Nr. 149/2015"} -->
 
 **Abschnitt 1**
 **Geltungsbereich**
@@ -22,12 +22,13 @@ language_status: "official"
 - 2. Beschäftigungsverhältnisse, auf die das Heimarbeitsgesetz 1960, BGBl. Nr. 105/1961, anzuwenden ist,
 - 3. öffentlich-rechtliche Dienstverhältnisse zum Bund,
 - 4. Dienstverhältnisse gem. Art. 14 Abs. 2 und Art. 14a Abs. 3 B-VG, die gesetzlich vom Bund zu regeln sind.
+(1a) Dieses Bundesgesetz gilt sinngemäß auch für das Arbeitsverhältnis einer Frau, die gemäß § 144 Abs. 2 und 3 des Allgemeinen bürgerlichen Gesetzbuches, JGS Nr. 946/1811, Elternteil ist.
 (2) Ausgenommen sind
 - 1. Arbeitsverhältnisse der land- und forstwirtschaftlichen Arbeiter im Sinne des Landarbeitsgesetzes 1984, BGBl. Nr. 287,
 - 2. Dienstverhältnisse zu einem Land, einem Gemeindeverband oder einer Gemeinde, soweit sie nicht gesetzlich vom Bund zu regeln sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40111592","since":"2009-11-18","amended_by":"BGBl. I Nr. 116/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40178150","since":"2016-01-01","amended_by":"BGBl. I Nr. 149/2015"} -->
 
 **Abschnitt 2**
 **Karenz**
@@ -36,7 +37,7 @@ language_status: "official"
 (2) Hat die Mutter einen Anspruch auf Karenz, beginnt die Karenz des Arbeitnehmers frühestens mit dem Ablauf eines Beschäftigungsverbotes der Mutter nach Geburt eines Kindes (§ 5 Abs. 1 des Mutterschutzgesetzes 1979, BGBl. Nr. 221, gleichartige österreichische Rechtsvorschriften oder gleichartige Rechtsvorschriften der Mitgliedstaaten des Europäischen Wirtschaftsraumes).
 (3) Hat die Mutter keinen Anspruch auf Karenz, beginnt die Karenz des Arbeitnehmers frühestens mit dem Ablauf von acht bzw. bei Früh-, Mehrlings- oder Kaiserschnittgeburten zwölf Wochen nach der Geburt. Bezieht die Mutter Betriebshilfe (Wochengeld) nach § 102a Gewerbliches Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978, oder nach § 98 Bauern-Sozialversicherungsgesetz (BSVG), BGBl. Nr. 559/1978, und verkürzt sich die Achtwochenfrist vor der Entbindung, so beginnt die Karenz frühestens mit dem in den §§ 102a Abs. 1 Satz 4 GSVG und 98 Abs. 1 Satz 4 BSVG genannten Zeitpunkt.
 (4) Die Karenz muss mindestens zwei Monate betragen.
-(5) Nimmt der Arbeitnehmer Karenz zum frühest möglichen Zeitpunkt (Abs. 2 oder 3) in Anspruch, hat er seinem Arbeitgeber spätestens acht Wochen nach der Geburt Beginn und Dauer der Karenz bekannt zu geben. Der Arbeitnehmer kann seinem Arbeitgeber spätestens drei Monate, dauert die Karenz jedoch weniger als drei Monate, spätestens zwei Monate vor dem Ende seiner Karenz, bekannt geben, dass er die Karenz verlängert und bis wann. Unbeschadet des Ablaufs dieser Fristen kann Karenz nach Abs. 1 vereinbart werden.
+(5) Nimmt der Arbeitnehmer Karenz zum frühestmöglichen Zeitpunkt (Abs. 2 oder 3) in Anspruch, hat er seinem Arbeitgeber spätestens acht Wochen nach der Geburt des Kindes Beginn und Dauer der Karenz bekannt zu geben. Der Arbeitnehmer kann seinem Arbeitgeber spätestens drei Monate, dauert die Karenz jedoch weniger als drei Monate, spätestens zwei Monate vor dem Ende seiner Karenz, bekannt geben, dass er die Karenz verlängert und bis wann. Hat die Mutter keinen Anspruch auf Karenz, kann der Arbeitnehmer Karenz auch zu einem späteren Zeitpunkt in Anspruch nehmen. In diesem Fall hat er seinem Arbeitgeber Beginn und Dauer der Karenz spätestens drei Monate vor dem Antritt der Karenz bekannt zu geben. Unbeschadet des Ablaufs dieser Fristen kann Karenz nach Abs. 1 vereinbart werden.
 (6) Der Arbeitgeber ist verpflichtet, seinem Arbeitnehmer auf dessen Verlangen jeweils eine Bestätigung über Beginn und Dauer der Karenz auszustellen. Die Bestätigung ist vom Arbeitnehmer mit zu unterfertigen. Derartige Bestätigungen sind von Stempelgebühren und Bundesverwaltungsabgaben befreit.
 (7) Der Arbeitnehmer hat seinem Arbeitgeber den Wegfall des gemeinsamen Haushaltes mit dem Kind unverzüglich bekannt zu geben und über Verlangen des Arbeitgebers seinen Dienst wieder anzutreten.
 (8) Die Karenz endet vorzeitig, wenn der gemeinsame Haushalt mit dem Kind aufgehoben wird und der Arbeitgeber den vorzeitigen Antritt des Dienstes begehrt.
@@ -63,7 +64,7 @@ language_status: "official"
 (7) Im Übrigen gilt § 2 Abs. 6 bis 8.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40154098","since":"2013-08-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40178159","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Karenz des Adoptiv- oder Pflegevaters**
 § 5. (1) Anspruch auf Karenz unter den in §§ 2, 3 und 4 genannten Voraussetzungen und Bedingungen hat, sofern im Folgenden nicht anderes bestimmt ist, auch ein Arbeitnehmer, der ein Kind, welches das zweite Lebensjahr noch nicht vollendet hat,
@@ -121,47 +122,49 @@ language_status: "official"
 § 7c. Für den Anspruch auf sonstige, insbesondere einmalige Bezüge (§ 67 Abs. 1 des Einkommensteuergesetzes 1988) und für Rechtsansprüche des Arbeitnehmers, die sich nach der Dauer der Dienstzeit richten, gilt § 15f Abs. 1 MSchG, für den Urlaubsanspruch § 15f Abs. 2 MSchG und für den Anspruch auf eine Dienstwohnung gilt während der Dauer seines Kündigungs- und Entlassungsschutzes § 16 MSchG.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40052588","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"§ 8","id":"NOR40178152","since":"2016-01-01","amended_by":"BGBl. I Nr. 149/2015"} -->
 
 **Abschnitt 3**
 **Teilzeitbeschäftigung und Änderung der Lage der Arbeitszeit**
 **Anspruch auf Teilzeitbeschäftigung**
 § 8. (1) Der Arbeitnehmer hat einen Anspruch auf Teilzeitbeschäftigung längstens bis zum Ablauf des siebenten Lebensjahres oder einem späteren Schuleintritt des Kindes, wenn
-- 1. das Arbeitsverhältnis zum Zeitpunkt des Antritts der Teilzeitbeschäftigung ununterbrochen drei Jahre gedauert hat und
-- 2. der Arbeitnehmer zu diesem Zeitpunkt in einem Betrieb (§ 34 Arbeitsverfassungsgesetz – ArbVG, BGBl. Nr. 22/1974, oder § 139 Landarbeitsgesetz 1984 LAG) mit mehr als 20 Arbeitnehmern und Arbeitnehmerinnen beschäftigt ist.
-Beginn, Dauer, Ausmaß und Lage der Teilzeitbeschäftigung sind mit dem Arbeitgeber zu vereinbaren, wobei die betrieblichen Interessen und die Interessen des Arbeitnehmers zu berücksichtigen sind. Arbeitnehmer haben während eines Lehrverhältnisses keinen Anspruch auf Teilzeitbeschäftigung.
+- 1. das Arbeitsverhältnis zum Zeitpunkt des Antritts der Teilzeitbeschäftigung ununterbrochen drei Jahre gedauert hat,
+- 2. der Arbeitnehmer zu diesem Zeitpunkt in einem Betrieb (§ 34 Arbeitsverfassungsgesetz – ArbVG, BGBl. Nr. 22/1974, oder § 139 Landarbeitsgesetz 1984 – LAG) mit mehr als 20 Arbeitnehmern und Arbeitnehmerinnen beschäftigt ist und
+- 3. die wöchentliche Normalarbeitszeit um mindestens 20 vH reduziert wird und zwölf Stunden nicht unterschreitet (Bandbreite).
+Beginn, Dauer, Ausmaß und Lage der Teilzeitbeschäftigung sind mit dem Arbeitgeber zu vereinbaren, wobei die betrieblichen Interessen und die Interessen des Arbeitnehmers zu berücksichtigen sind. Arbeit-nehmer haben während eines Lehrverhältnisses keinen Anspruch auf Teilzeitbeschäftigung.
 (2) Alle Zeiten, die der Arbeitnehmer in unmittelbar vorausgegangenen Arbeitsverhältnissen zum selben Arbeitgeber zurückgelegt hat, sind bei der Berechnung der Mindestdauer des Arbeitsverhältnisses nach Abs. 1 Z 1 zu berücksichtigen. Ebenso zählen Zeiten von unterbrochenen Arbeitsverhältnissen, die auf Grund von Wiedereinstellungszusagen oder Wiedereinstellungsvereinbarungen beim selben Arbeitgeber fortgesetzt werden, für die Mindestdauer des Arbeitsverhältnisses. Zeiten einer Karenz nach diesem Bundesgesetz werden abweichend von § 7c iVm § 15f Abs. 1 dritter Satz auf die Mindestdauer des Arbeitsverhältnisses angerechnet.
 (3) Für die Ermittlung der Arbeitnehmerzahl nach Abs. 1 Z 2 ist maßgeblich, wie viele Arbeitnehmer und Arbeitnehmerinnen regelmäßig im Betrieb beschäftigt werden. In Betrieben mit saisonal schwankender Arbeitnehmerzahl gilt das Erfordernis der Mindestanzahl der Arbeitnehmer und der Arbeitnehmerinnen als erfüllt, wenn die Arbeitnehmerzahl im Jahr vor dem Antritt der Teilzeitbeschäftigung durchschnittlich mehr als 20 Arbeitnehmer und Arbeitnehmerinnen betragen hat.
 (4) In Betrieben mit bis zu 20 Arbeitnehmern und Arbeitnehmerinnen kann in einer Betriebsvereinbarung im Sinne des § 97 Abs. 1 Z 25 ArbVG oder § 202 Abs. 1 Z 24 LAG insbesondere festgelegt werden, dass die Arbeitnehmer einen Anspruch auf Teilzeitbeschäftigung nach Abs. 1 haben. Auf diese Teilzeitbeschäftigung sind sämtliche Bestimmungen anzuwenden, die für eine Teilzeitbeschäftigung nach Abs. 1 gelten. Die Kündigung einer solchen Betriebsvereinbarung ist nur hinsichtlich der Arbeitsverhältnisse jener Arbeitnehmer wirksam, die zum Kündigungstermin keine Teilzeitbeschäftigung nach der Betriebsvereinbarung schriftlich bekannt gegeben oder angetreten haben.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40052589","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"§ 8a","id":"NOR40178153","since":"2016-01-01","amended_by":"BGBl. I Nr. 149/2015"} -->
 
 **Vereinbarte Teilzeitbeschäftigung**
-§ 8a. Der Arbeitnehmer, der keinen Anspruch auf Teilzeitbeschäftigung nach § 8 Abs. 1 oder 4 hat, kann mit dem Arbeitgeber eine Teilzeitbeschäftigung einschließlich Beginn, Dauer, Ausmaß und Lage längstens bis zum Ablauf des vierten Lebensjahres des Kindes vereinbaren.
+§ 8a. Der Arbeitnehmer, der keinen Anspruch auf Teilzeitbeschäftigung nach § 8 Abs. 1 oder 4 hat, kann mit dem Arbeitgeber eine Teilzeitbeschäftigung einschließlich Beginn, Dauer, Ausmaß und Lage längstens bis zum Ablauf des vierten Lebensjahres des Kindes vereinbaren, bei der die wöchentliche Normalarbeitszeit um mindestens 20 vH reduziert wird und zwölf Stunden nicht unterschreitet (Bandbreite).
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR40154100","since":"2013-07-31","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 8b","id":"NOR40178154","since":"2016-01-01","amended_by":"BGBl. I Nr. 149/2015"} -->
 
 **Gemeinsame Bestimmungen zur Teilzeitbeschäftigung**
 § 8b. (1) Voraussetzung für die Inanspruchnahme einer Teilzeitbeschäftigung nach den §§ 8 und 8a ist, dass der Arbeitnehmer mit dem Kind im gemeinsamen Haushalt lebt oder eine Obsorge nach den §§ 177 Abs. 4 oder 179 des Allgemeinen bürgerlichen Gesetzbuchs, JGS Nr. 946/1811, gegeben ist und sich die Mutter nicht gleichzeitig in Karenz befindet.
-(2) Der Arbeitnehmer kann die Teilzeitbeschäftigung für jedes Kind nur einmal in Anspruch nehmen. Die Teilzeitbeschäftigung muss mindestens zwei Monate dauern.
+(2) Der Arbeitnehmer kann die Teilzeitbeschäftigung für jedes Kind nur einmal in Anspruch nehmen. Dieses Recht wird durch das Zurückziehen eines Teilzeitantrages nach § 8 Abs. 1 oder § 8a nicht verwirkt. Die Teilzeitbeschäftigung muss mindestens zwei Monate dauern.
 (3) Die Teilzeitbeschäftigung kann frühestens
 - 1. mit dem Ablauf eines Beschäftigungsverbotes der Mutter nach der Geburt eines Kindes (§ 5 Abs. 1 MSchG oder gleichartige österreichische Rechtsvorschriften, gleichartige Rechtsvorschriften der Mitgliedstaaten des Europäischen Wirtschaftsraumes) oder
 - 2. mit dem Ablauf von acht bzw. bei Früh-, Mehrlings- oder Kaiserschnittgeburten zwölf Wochen nach der Geburt, wenn die Mutter nicht Arbeitnehmerin ist (Fälle des § 2 Abs. 1 Z 2),
 angetreten werden. In diesem Fall hat der Arbeitnehmer dies dem Arbeitgeber einschließlich Dauer, Ausmaß und Lage der Teilzeitbeschäftigung schriftlich spätestens acht Wochen nach der Geburt des Kindes bekannt zu geben. § 2 Abs. 3 zweiter Satz ist anzuwenden.
 (4) Beabsichtigt der Arbeitnehmer den Antritt der Teilzeitbeschäftigung zu einem späteren Zeitpunkt, hat er dies dem Arbeitgeber einschließlich Beginn, Dauer, Ausmaß und Lage der Teilzeitbeschäftigung schriftlich spätestens drei Monate vor dem beabsichtigten Beginn bekannt zu geben. Beträgt jedoch der Zeitraum zwischen dem Ende der Frist gemäß Abs. 3 und dem Beginn der beabsichtigten Teilzeitbeschäftigung weniger als drei Monate, so hat der Arbeitnehmer die Teilzeitbeschäftigung schriftlich spätestens acht Wochen nach der Geburt des Kindes bekannt zu geben.
-(5) Der Arbeitnehmer kann sowohl eine Änderung der Teilzeitbeschäftigung (Verlängerung, Änderung des Ausmaßes oder der Lage) als auch eine vorzeitige Beendigung jeweils nur einmal verlangen. Er hat dies dem Arbeitgeber schriftlich spätestens drei Monate, dauert die Teilzeitbeschäftigung jedoch weniger als drei Monate, spätestens zwei Monate vor der beabsichtigten Änderung oder Beendigung bekannt zu geben.
-(6) Der Arbeitgeber kann sowohl eine Änderung der Teilzeitbeschäftigung (Änderung des Ausmaßes oder der Lage) als auch eine vorzeitige Beendigung jeweils nur einmal verlangen. Er hat dies dem Arbeitnehmer schriftlich spätestens drei Monate, dauert die Teilzeitbeschäftigung jedoch weniger als drei Monate, spätestens zwei Monate vor der beabsichtigten Änderung oder Beendigung bekannt zu geben.
+(5) Der Arbeitnehmer kann sowohl eine Änderung der Teilzeitbeschäftigung (Verlängerung, Änderung des Ausmaßes oder der Lage) innerhalb der Bandbreite nach § 8 Abs. 1 Z 3 oder § 8a als auch eine vorzeitige Beendigung jeweils nur einmal verlangen. Er hat dies dem Arbeitgeber schriftlich spätestens drei Monate, dauert die Teilzeitbeschäftigung jedoch weniger als drei Monate, spätestens zwei Monate vor der beabsichtigten Änderung oder Beendigung bekannt zu geben.
+(6) Der Arbeitgeber kann sowohl eine Änderung der Teilzeitbeschäftigung (Änderung des Ausmaßes oder der Lage) innerhalb der Bandbreite nach § 8 Abs. 1 Z 3 oder § 8a als auch eine vorzeitige Beendigung jeweils nur einmal verlangen. Er hat dies dem Arbeitnehmer schriftlich spätestens drei Monate, dauert die Teilzeitbeschäftigung jedoch weniger als drei Monate, spätestens zwei Monate vor der beabsichtigten Änderung oder Beendigung bekannt zu geben.
 (7) Fallen in ein Kalenderjahr auch Zeiten einer Teilzeitbeschäftigung, gebühren dem Arbeitnehmer sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 EStG 1988 in dem der Vollzeit- und Teilzeitbeschäftigung entsprechenden Ausmaß im Kalenderjahr.
 (8) Der Arbeitgeber ist verpflichtet, seinem Arbeitnehmer auf dessen Verlangen eine Bestätigung über Beginn und Dauer der Teilzeitbeschäftigung oder die Nichtinanspruchnahme der Teilzeitbeschäftigung auszustellen. Diese Bestätigung ist vom Arbeitnehmer mit zu unterfertigen. Derartige Bestätigungen sind von Stempelgebühren und Bundesverwaltungsabgaben befreit.
 (9) Die Teilzeitbeschäftigung des Arbeitnehmers endet vorzeitig mit der Inanspruchnahme einer Karenz oder Teilzeitbeschäftigung nach diesem Bundesgesetz für ein weiteres Kind.
+(10) Kommt es zu einer Vereinbarung über ein Teilzeitmodell außerhalb der Bandbreite, liegt dennoch eine Teilzeitbeschäftigung im Sinne des § 8 oder § 8a vor.
 
 ## § 8c
-<!-- {"label":"§ 8c","id":"NOR40052591","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"§ 8c","id":"NOR40178155","since":"2016-01-01","amended_by":"BGBl. I Nr. 149/2015"} -->
 
 **Verfahren beim Anspruch auf Teilzeitbeschäftigung**
-§ 8c. (1) In Betrieben, in denen ein für den Arbeitnehmer zuständiger Betriebsrat errichtet ist, ist dieser auf Verlangen des Arbeitnehmers den Verhandlungen über Beginn, Dauer, Ausmaß oder Lage der Teilzeitbeschäftigung beizuziehen. Kommt binnen zwei Wochen ab Bekanntgabe keine Einigung zu Stande, können im Einvernehmen zwischen Arbeitnehmer und Arbeitgeber Vertreter der gesetzlichen Interessenvertretungen der Arbeitnehmer und der Arbeitgeber den Verhandlungen beigezogen werden. Der Arbeitgeber hat das Ergebnis der Verhandlungen schriftlich aufzuzeichnen. Diese Ausfertigung ist sowohl vom Arbeitgeber als auch vom Arbeitnehmer zu unterzeichnen; eine Ablichtung ist dem Arbeitnehmer auszuhändigen.
+§ 8c. (1) In Betrieben, in denen ein für den Arbeitnehmer zuständiger Betriebsrat errichtet ist, ist dieser auf Verlangen des Arbeitnehmers den Verhandlungen über Beginn, Dauer, Ausmaß oder Lage der Teilzeitbeschäftigung nach § 8 Abs. 1 beizuziehen. Kommt binnen zwei Wochen ab Bekanntgabe keine Einigung zu Stande, können im Einvernehmen zwischen Arbeitnehmer und Arbeitgeber Vertreter der gesetzlichen Interessenvertretungen der Arbeitnehmer und der Arbeitgeber den Verhandlungen beigezogen werden. Der Arbeitgeber hat das Ergebnis der Verhandlungen schriftlich aufzuzeichnen. Diese Ausfertigung ist sowohl vom Arbeitgeber als auch vom Arbeitnehmer zu unterzeichnen; eine Ablichtung ist dem Arbeitnehmer auszuhändigen.
 (2) Kommt binnen vier Wochen ab Bekanntgabe keine Einigung über Beginn, Dauer, Ausmaß oder Lage der Teilzeitbeschäftigung zu Stande, kann der Arbeitnehmer die Teilzeitbeschäftigung zu den von ihm bekannt gegebenen Bedingungen antreten, sofern der Arbeitgeber nicht binnen zwei Wochen beim zuständigen Arbeits- und Sozialgericht einen Antrag nach § 433 Abs. 1 ZPO zur gütlichen Einigung gegebenenfalls im Rahmen eines Gerichtstages stellt. Dem Antrag ist das Ergebnis der Verhandlungen nach Abs. 1 anzuschließen.
 (3) Kommt binnen vier Wochen ab Einlangen des Antrags beim Arbeits- und Sozialgericht keine gütliche Einigung zu Stande, hat der Arbeitgeber binnen einer weiteren Woche dem Arbeitnehmer auf Einwilligung in die von ihm vorgeschlagenen Bedingungen der Teilzeitbeschäftigung beim zuständigen Arbeits- und Sozialgericht zu klagen, andernfalls kann der Arbeitnehmer die Teilzeitbeschäftigung zu den von ihm bekannt gegebenen Bedingungen antreten. Findet der Vergleichsversuch erst nach Ablauf von vier Wochen statt, beginnt die Frist für die Klagseinbringung mit dem auf den Vergleichsversuch folgenden Tag. Das Arbeits- und Sozialgericht hat der Klage des Arbeitgebers dann stattzugeben, wenn die betrieblichen Erfordernisse die Interessen des Arbeitnehmers überwiegen. Gibt das Arbeits- und Sozialgericht der Klage des Arbeitgebers nicht statt, wird die vom Arbeitnehmer beabsichtigte Teilzeitbeschäftigung mit der Rechtskraft des Urteils wirksam.
 (4) Beabsichtigt der Arbeitnehmer eine Änderung oder vorzeitige Beendigung der Teilzeitbeschäftigung, ist Abs. 1 anzuwenden. Kommt binnen vier Wochen ab Bekanntgabe keine Einigung zu Stande, kann der Arbeitgeber binnen einer weiteren Woche dagegen Klage beim zuständigen Arbeits- und Sozialgericht erheben. Bringt der Arbeitgeber keine Klage ein, wird die vom Arbeitnehmer bekannt gegebene Änderung oder vorzeitige Beendigung der Teilzeitbeschäftigung wirksam. Das Arbeits- und Sozialgericht hat der Klage dann stattzugeben, wenn die betrieblichen Erfordernisse gegenüber den Interessen des Arbeitnehmers im Hinblick auf die beabsichtigte Änderung oder vorzeitige Beendigung überwiegen.
@@ -169,10 +172,10 @@ angetreten werden. In diesem Fall hat der Arbeitnehmer dies dem Arbeitgeber eins
 (6) In Rechtsstreitigkeiten nach Abs. 3 bis 5 steht keiner Partei ein Kostenersatzanspruch an die andere zu. Gegen ein Urteil des Gerichtes erster Instanz ist eine Berufung nicht zulässig und sind – unabhängig vom Wert des Streitgegenstandes – Beschlüsse des Gerichtes erster Instanz nur aus den Gründen des § 517 Abs. 1 Z 1, 4 und 6 ZPO anfechtbar.
 
 ## § 8d
-<!-- {"label":"§ 8d","id":"NOR40052592","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"§ 8d","id":"NOR40178156","since":"2016-01-01","amended_by":"BGBl. I Nr. 149/2015"} -->
 
 **Verfahren bei der vereinbarten Teilzeitbeschäftigung**
-§ 8d. (1) In Betrieben, in denen ein für den Arbeitnehmer zuständiger Betriebsrat errichtet ist, ist dieser auf Verlangen des Arbeitnehmers den Verhandlungen über die Teilzeitbeschäftigung, deren Beginn, Dauer, Lage und Ausmaß beizuziehen.
+§ 8d. (1) In Betrieben, in denen ein für den Arbeitnehmer zuständiger Betriebsrat errichtet ist, ist dieser auf Verlangen des Arbeitnehmers den Verhandlungen über die Teilzeitbeschäftigung nach § 8a, deren Beginn, Dauer, Lage und Ausmaß beizuziehen.
 (2) Kommt binnen zwei Wochen ab Bekanntgabe keine Einigung zu Stande, so kann der Arbeitnehmer den Arbeitgeber auf Einwilligung in eine Teilzeitbeschäftigung einschließlich deren Beginn, Dauer, Lage und Ausmaß klagen. Das Gericht hat die Klage insoweit abzuweisen, als der Arbeitgeber aus sachlichen Gründen die Einwilligung in die begehrte Teilzeitbeschäftigung verweigert hat.
 (3) Beabsichtigt der Arbeitnehmer eine Änderung oder vorzeitige Beendigung der Teilzeitbeschäftigung, ist Abs. 1 anzuwenden. Kommt binnen zwei Wochen ab Bekanntgabe keine Einigung zu Stande, kann der Arbeitnehmer binnen einer weiteren Woche Klage auf eine Änderung oder vorzeitige Beendigung der Teilzeitbeschäftigung beim zuständigen Arbeits- und Sozialgericht erheben. Das Arbeits- und Sozialgericht hat die Klage dann abzuweisen, wenn die betrieblichen Erfordernisse gegenüber den Interessen des Arbeitnehmers im Hinblick auf die beabsichtigte Änderung oder vorzeitige Beendigung überwiegen.
 (4) Beabsichtigt der Arbeitgeber eine Änderung der Teilzeitbeschäftigung oder eine vorzeitige Beendigung, ist Abs. 1 anzuwenden. Kommt binnen zwei Wochen ab Bekanntgabe keine Einigung zu Stande, kann der Arbeitgeber binnen einer weiteren Woche Klage auf eine Änderung oder vorzeitige Beendigung beim zuständigen Arbeits- und Sozialgericht erheben, andernfalls die Teilzeitbeschäftigung unverändert bleibt. Das Arbeits- und Sozialgericht hat der Klage dann stattzugeben, wenn die betrieblichen Erfordernisse gegenüber den Interessen des Arbeitnehmers im Hinblick auf die beabsichtigte Änderung oder vorzeitige Beendigung überwiegen.
@@ -223,7 +226,7 @@ angetreten werden. In diesem Fall hat der Arbeitnehmer dies dem Arbeitgeber eins
 § 9a. Der Arbeitnehmer kann bei Inanspruchnahme einer Karenz nach §§ 2, 3, 5, 6 oder 9 bis spätestens drei Monate vor Ende der Karenz seinen vorzeitigen Austritt aus dem Arbeitsverhältnis erklären. Dauert die Karenz weniger als drei Monate hat der Arbeitnehmer seinen vorzeitigen Austritt spätestens zwei Monate vor dem Ende der Karenz zu erklären.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40172064","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 10","id":"NOR40178157","since":"2016-01-01","amended_by":"BGBl. I Nr. 149/2015"} -->
 
 **Abschnitt 5**
 **Sonderbestimmungen für Bedienstete des öffentlichen Dienstes**
@@ -256,19 +259,20 @@ liegen.
 - 7. Die Dienstbehörde kann auf Antrag des Beamten eine Änderung des Ausmaßes oder die vorzeitige Beendigung der Teilzeitbeschäftigung verfügen, wenn keine wichtigen dienstlichen Interessen entgegenstehen.
 - 8. Auf Landeslehrer, die Teilzeitbeschäftigung in Anspruch nehmen, ist § 47 Abs. 3 und 3a LDG 1984 anzuwenden.
 (11) Lassen bei den in Abs. 10 angeführten Beamten die besonderen Umstände des Dienstes eine genaue Einhaltung eines ganzzahligen Ausmaßes an Stunden (bei Lehrern an Unterrichtsstunden) nicht zu, so ist es so weit zu überschreiten, als es nötig ist, um seine Unterschreitung zu vermeiden.
+(11a) Die Bestimmungen über die Bandbreite bei der Teilzeitbeschäftigung sind auf Vertragslehrpersonen nach dem VBG, Landesvertragslehrpersonen nach dem Landesvertragslehrpersonengesetz 1966 – LVG, BGBl. Nr. 172/1966, und dem Land- und forstwirtschaftlichen Landesvertragslehrpersonengesetz – LLVG, BGBl. Nr. 244/1969, mit der Maßgabe anzuwenden, dass die für eine Vollbeschäftigung vorgesehene Lehrverpflichtung bzw. Jahresnorm um mindestens 20 vH reduziert wird und 30 vH nicht unterschreitet.
 (12) Ein im Abs. 10 angeführter Beamter kann über die für ihn maßgebende Wochendienstzeit hinaus zur Dienstleistung nur herangezogen werden, wenn die Dienstleistung zur Vermeidung eines Schadens unverzüglich notwendig ist und ein Bediensteter, dessen Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm) nicht herabgesetzt ist, nicht zur Verfügung steht. Die Zeit einer solchen zusätzlichen Dienstleistung ist entweder durch Freizeit auszugleichen oder nach den besoldungsrechtlichen Vorschriften abzugelten. Bei Lehrern ist ein solcher Freizeitausgleich unzulässig. Der erste Satz ist auf Lehrer nicht anzuwenden, deren Lehrverpflichtung um höchstens 25% herabgesetzt ist.
 (12a) Abs. 12 ist auf Vertragsbedienstete und auf Landesvertragslehrpersonen nach dem Landesvertragslehrpersonengesetz 1966 (LVG), BGBl. Nr. 172 und dem Land- und forstwirtschaftlichen Landesvertragslehrpersonengesetz (LLVG), BGBl. Nr. 244/1969 sinngemäß anzuwenden.
 (13) § 8 Abs. 1 ist auf Richteramtsanwärter und Richter mit der Maßgabe anzuwenden, dass sie Anspruch auf Teilzeitbeschäftigung längstens bis zum Ablauf des siebenten Lebensjahres oder einem späteren Schuleintritt des Kindes haben. Die Bestimmungen des § 8 Abs. 1 betreffend Ausmaß der Teilzeitbeschäftigung und des § 8b Abs. 5 und 6 sind auf Richteramtsanwärter und Richter mit folgenden Abweichungen anzuwenden:
 - 1. An die Stelle der Teilzeitbeschäftigung tritt die Teilauslastung. Unter Teilauslastung ist eine Ermäßigung des regelmäßigen Dienstes bis auf die Hälfte zu verstehen.
 - 2. Für die vorzeitige Beendigung einer Teilauslastung gilt § 76c RStDG.
-(14) Auf die übrigen von Abs. 8, 10 und 13 nicht erfassten Bediensteten ist § 8f Abs. 2 letzter Satz nicht und §§ 8 und 8a mit der Maßgabe anzuwenden, dass
+(14) Auf die übrigen von Abs. 8, 10 und 13 nicht erfassten Bediensteten ist § 8f Abs. 2 letzter Satz nicht und §§ 8, 8a und 8b Abs. 10 mit der Maßgabe anzuwenden, dass
 - 1. eine Teilzeitbeschäftigung jedenfalls nicht zulässig ist, wenn der Bedienstete infolge der Teilzeitbeschäftigung aus wichtigen dienstlichen Gründen weder im Rahmen seines bisherigen Arbeitsplatzes noch auf einem anderen seiner dienstrechtlichen Stellung zumindest entsprechenden Arbeitsplatz verwendet werden könnte, und
 - 2. § 8f mit den Änderungen anzuwenden ist, die sich aus den §§ 20 bis 22 MSchG ergeben.
 (15) § 7b Abs. 2 ist auf Richter nicht anzuwenden.
 (16) § 9a ist nicht anzuwenden auf
 - 1. öffentlich-rechtliche Dienstnehmer und
 - 2. Vertragsbedienstete, deren Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz des Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetzes (BMSVG), BGBl. I Nr. 100/2002, etwas anderes angeordnet wird.
-(17) §§ 8a, 8c, 8f Abs. 2 letzter Satz und 8h sind auf öffentlich-rechtliche Dienstnehmer nicht anzuwenden.
+(17) §§ 8a, 8b Abs. 10, 8c, 8f Abs. 2 letzter Satz und 8h sind auf öffentlich-rechtliche Dienstnehmer nicht anzuwenden.
 (18) §§ 8c Abs. 1 und 8d Abs. 1 sind für Dienststellen, die nicht unter den II. Teil des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, fallen, mit der Maßgabe anzuwenden, dass an die Stelle des Betriebsrates die Personalvertretung tritt.
 (19) § 8e ist auf Beamte mit der Maßgabe anzuwenden, dass bei Ablehnung der Teilzeitbeschäftigung durch die Dienstbehörde gemäß Abs. 10 Z 3 der Dienstnehmer an Stelle der Teilzeitbeschäftigung oder bis zur rechtskräftigen Bescheiderlassung Karenz beanspruchen kann. Wurde die Teilzeitbeschäftigung rechtskräftig abgelehnt, kann der Beamte binnen einer Woche nach Rechtskraft bekannt geben, dass er Karenz längstens bis zum Ablauf des zweiten Lebensjahres des Kindes in Anspruch nimmt.
 
