@@ -336,60 +336,36 @@ der Entlohnungsgruppe p4 die Entlohnungsgruppe gh4
 der Entlohnungsgruppe p5 die Entlohnungsgruppe gh5.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40009720","since":"2009-01-01","amended_by":"LGBl. Nr. 76/2009"} -->
+<!-- {"label":"§ 33","id":"LBG40016559","since":"2016-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
 
 **III. Teil**
 **Gemeindeverbände**
 **§ 33**
-**Bildung, Änderung und Auflösung**
-(1) Die Landesregierung kann zur gemeinsamen Anstellung von Gemeindebeamtinnen und Gemeindebeamten und Gemeindevertragsbediensteten, zur Besorgung der dienstrechtlichen Maßnahmen hinsichtlich der zu einem Gemeindeverband im Dienstverhältnis stehenden Gemeindebediensteten, sowie zur Bereitstellung der erforderlichen Sachmittel durch Verordnung aus Gemeinden desselben politischen Bezirkes Gemeindeverbände bilden. Hiebei ist auf die Bevölkerungszahl, die Flächenausdehnung der Gemeinden, die wirtschaftlichen Verhältnisse und auf die von ihnen zu erfüllenden Aufgaben Bedacht zu nehmen.
-(2) In der Verordnung ist unter Bedachtnahme auf die wirtschaftliche Bedeutung, die aufgrund der letzten Volkszählung kundgemachte Volkszahl und Verkehrslage der beteiligten Gemeinden zu bestimmen, in welcher verbandsangehörigen Gemeinde der Gemeindeverband seinen Sitz hat.
-(3) Der Gemeindeverband ist aufzulösen oder zu ändern, wenn er den Bedingungen seines Bestandes (Abs. 1) nicht mehr entspricht.
-(4) Vor Bildung, Änderung oder Auflösung von Gemeindeverbänden sind die Gemeinderäte der zu einem Gemeindeverband zusammenzuschließenden bzw. zusammengeschlossenen Gemeinden und, wenn hiebei eine Gemeinde einem Gemeindeverband angehört, die Gemeinderäte sämtlicher diesem Gemeindeverband angehörigen Gemeinden zu hören.
+(Anm.: entfallen laut LGBl. Nr. 43/2014)
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG40008430","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
+<!-- {"label":"§ 34","id":"LBG40016560","since":"2016-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
 
 **§ 34**
-**Organe des Gemeindeverbandes**
-(1) Die Organe des Gemeindeverbandes sind der Gemeindeverbandsausschuß und die Obfrau oder der Obmann des Gemeindeverbandsausschusses.
-(2) Der Gemeindeverbandsausschuß faßt seine Beschlüsse in Sitzungen, die in der Sitzgemeinde (§ 33 Abs. 2) des Gemeindeverbandes abzuhalten sind. Er tritt hiezu nach Bedarf, mindestens jedoch einmal im Jahr zusammen.
-(3) Auf die Sitzungen und Beschlüsse des Gemeindeverbandsausschusses sind die Bestimmungen der §§ 36 - 42 und 44 Abs. 1 - 6 der Bgld. Gemeindeordnung sinngemäß anzuwenden; hiebei tritt an die Stelle des Gemeinderates der Gemeindeverbandsausschuß und an die Stelle der Bürgermeisterin oder des Bürgermeisters die Obfrau oder der Obmann des Gemeindeverbandsausschusses.
+(Anm.: entfallen laut LGBl. Nr. 43/2014)
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40009721","since":"2009-01-01","amended_by":"LGBl. Nr. 76/2009"} -->
+<!-- {"label":"§ 35","id":"LBG40016561","since":"2016-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
 
 **§ 35**
-**Mitglieder des Gemeindeverbandsausschusses**
-(1) Die Mitglieder des Gemeindeverbandsausschusses werden von den verbandsangehörigen Gemeinden entsendet. Der Gemeinderat jeder verbandsangehörigen Gemeinde hat binnen sechs Wochen nach seiner konstituierenden Sitzung aus seiner Mitte nach den Grundsätzen der Verhältniswahl die in Abs. 2 festgesetzte Anzahl von Mitgliedern des Gemeindeverbandsausschusses und deren Ersatzmänner zu wählen.
-(2) Die Zahl der von einem Gemeinderat zu wählenden Mitglieder des Gemeindeverbandsausschusses richtet sich nach der Volkszahl der Gemeinde; die Volkszahl bestimmt sich nach dem auf Grund der letzten Volkszählung festgestellten Ergebnis und hat für Gemeinden
-mit höchstens 1000 Einwohnern 2
-mit 1001 bis 1500 Einwohnern 3
-mit 1501 bis 2000 Einwohnern 4
-mit 2001 bis 3000 Einwohnern 5
-und mit mehr als 3000 Einwohnern 6
-zu betragen.
-(3) Die Mitglieder (Ersatzmitglieder) des Gemeindeverbandsausschusses werden für die Funktionsdauer des Gemeinderates gewählt. Nach Ablauf der Funktionsdauer des Gemeinderates oder nach dessen Auflösung bleiben sie bis zur Durchführung der Neuwahl durch den Gemeinderat im Amt.
-(4) Scheidet ein Mitglied (Ersatzmitglied) vor Ablauf seiner Amtsdauer aus dem Gemeindeverbandsausschuß aus, ist für den Rest der Amtsdauer eine Nachfolgerin oder ein Nachfolger zu wählen.
-(5) Das Amt des Mitgliedes des Gemeindeverbandsausschusses ist ein Ehrenamt. Den Mitgliedern des Gemeindeverbandsausschusses gebührt aus Mitteln der Gemeinde, die sie in den Gemeindeverbandsausschuß entsendet hat, die Vergütung der mit der Ausübung ihres Amtes verbundenen baren Auslagen sowie der Ersatz des tatsächlich entgangenen Arbeitsverdienstes. Im Streitfalle entscheidet der Gemeinderat.
+(Anm.: entfallen laut LGBl. Nr. 43/2014)
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40008889","since":"2007-01-01","amended_by":"LGBl. Nr. 88/2008"} -->
+<!-- {"label":"§ 36","id":"LBG40016562","since":"2016-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
 
 **§ 36**
-**Wahl der Obfrau oder des Obmannes**
-(1) Die Mitglieder des Gemeindeverbandsausschusses sind zur ersten Sitzung von der Bürgermeisterin oder vom Bürgermeister der Sitzgemeinde (§ 33 Abs. 2) ohne unnötigen Aufschub einzuberufen.
-(2) In seiner ersten Sitzung hat der Gemeindeverbandsausschuß aus seiner Mitte die Obfrau oder den Obmann sowie eine Stellvertreterin oder einen Stellvertreter für diese Funktion zu wählen. Bis zur Wahl der Obfrau oder des Obmannes führt die Bürgermeisterin oder der Bürgermeister der Sitzgemeinde den Vorsitz.
+(Anm.: entfallen laut LGBl. Nr. 43/2014)
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG40009722","since":"2009-01-01","amended_by":"LGBl. Nr. 76/2009"} -->
+<!-- {"label":"§ 37","id":"LBG40016563","since":"2016-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
 
 **§ 37**
-**Aufbringung der Mittel**
-(1) Von dem von den Gemeindeverbänden nach Maßgabe des I. und II. Teiles dieses Gesetzes zu tragenden Aufwand einschließlich des Beitrages zum Pensionsaufwand für Gemeindebeamtinnen und Gemeindebeamte (§ 22 Abs. 4) haben ein Viertel vorweg die Gemeinden zu tragen, in welchen sich der Sitz des Gemeindeverbandes befindet. Die anderen drei Viertel tragen alle Gemeinden des Gemeindeverbandes einschließlich der Sitzgemeinde nach Maßgabe ihrer Volkszahl. Diese Volkszahl (Wohnbevölkerung) bestimmt sich ab dem Jahr 2009 nach dem von der Bundesanstalt Statistik Österreich in der Statistik des Bevölkerungsstands festgestellten Ergebnis zum Stichtag 31. Oktober, das auf der Internet-Homepage der Bundesanstalt Statistik Österreich bis zum November des dem Stichtag nächstfolgenden Kalenderjahres kundgemacht wird, und wirkt mit dem Beginn des dem Stichtag folgenden übernächsten Kalenderjahres, hinsichtlich der ersten Statistik des Bevölkerungsstands zum Stichtag 31. Oktober 2008 jedoch für die Jahre 2009 und 2010. Im Jahr 2009 bestimmt sich die Volkszahl bis zur Kundmachung der Statistik des Bevölkerungsstands zum Stichtag 31. Oktober 2008 nach einer vorläufigen Wohnbevölkerung auf Basis der der Bundesanstalt Statistik Österreich im November 2008 zur Verfügung stehenden Daten. Der Ausgleich für das Jahr 2009 hat bei der auf das Feststehen der endgültigen Volkszahl zum Stichtag 31. Oktober 2008 folgenden Jahresabrechnung zu erfolgen.
-(2) Abweichungen von dem im Absatz 1 festgelegten Kostenteilungsschlüssel können durch übereinstimmende Gemeinderatsbeschlüsse der verbandsangehörigen Gemeinden verfügt werden.
-(3) Die Obfrauen und die Obmänner der Gemeindeverbandsausschüsse haben den von den Gemeindeverbänden voraussichtlich zu tragenden Aufwand den verbandsangehörigen Gemeinden halbjährlich zur Zahlung innerhalb eines Monates vorzuschreiben. Rückstände können im Verwaltungswege eingebracht werden (§ 1 Abs. 1 Z 3 VVG).
-(4) Für die Haushaltsführung der Gemeindeverbände gelten sinngemäß die Bestimmungen des 4. Hauptstücks der Burenländischen Gemeindeordnung 2003; hiebei tritt an die Stelle des Gemeinderates der Gemeindeverbandsausschuß und an die Stelle der Bürgermeisterin oder des Bürgermeisters die Obfrau oder der Obmann des Gemeindeverbandsausschusses.
+(Anm.: entfallen laut LGBl. Nr. 43/2014)
 
 ## § 38
 <!-- {"label":"§ 38","id":"LBG40016564","since":"2015-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
