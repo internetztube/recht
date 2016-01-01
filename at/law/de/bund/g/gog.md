@@ -382,7 +382,7 @@ Die gerichtliche Beglaubigung ämtlicher Unterschriften zum Zwecke der Legalisir
 § 42. Der Präsident leitet das Oberlandesgericht, übt die Dienstaufsicht über das gesamte Personal des Oberlandesgerichtes sowie der unterstellten Gerichte aus und führt die anderen Justizverwaltungsgeschäfte für den Gerichtshof, soweit diese nicht auf Grund des Gesetzes durch Senate zu erledigen sind. Insbesondere nimmt er auch die ihm übertragenen dienstbehördlichen Aufgaben wahr. Die Dienstaufsicht des Präsidenten erstreckt sich unbeschadet der §§ 25 Abs. 1 und 31 Abs. 1 auch auf die unterstellten Gerichtshöfe erster Instanz und Bezirksgerichte.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40134432","since":"2012-01-01","amended_by":"BGBl. I Nr. 136/2011"} -->
+<!-- {"label":"§ 43","id":"NOR40172778","since":"2016-01-01","amended_by":"BGBl. I Nr. 94/2015"} -->
 
 § 43. (1) Der Präsident wird bei seinen Aufgaben nach Maßgabe der von ihm zu erlassenden Geschäftseinteilung für Justizverwaltungssachen durch den Vizepräsidenten (beim Oberlandesgericht Wien durch die beiden Vizepräsidenten) sowie auch durch Senatspräsidenten und/oder andere Richter unterstützt und vertreten. Für die Mitarbeit von Senatspräsidenten und Richtern des Oberlandesgerichtes sind Planstellen des Oberlandesgerichtes im Ausmaß von 1 vH der dem Oberlandesgerichtssprengel zugewiesenen Richterplanstellen (ohne Planstellen mit besonderer gesetzlicher Zweckwidmung) gebunden.
 (2) Die Einbeziehung der Senatspräsidenten und der Richter des Oberlandesgerichtes in die Geschäftseinteilung für Justizverwaltungssachen bedarf der Zustimmung dieser Richter. Soweit nicht genügend Zustimmungserklärungen vorliegen, hat der Personalsenat beim Oberlandesgericht ernannte Richter in einem solchen Ausmaß für die Mitarbeit in Justizverwaltungssachen zu bestimmen, daß die im Abs. 1 vorgesehene Arbeitskapazität erreicht wird.
@@ -789,7 +789,7 @@ Zustellungen in Angelegenheiten der Gerichtsbarkeit außer Streitsachen sowie im
 (2) Die nähere Vorgangsweise bei der elektronischen Übermittlung von Eingaben, Beilagen und Erledigungen ist durch Verordnung des Bundesministers für Justiz zu regeln. Dazu gehören insbesondere die zulässigen elektronischen Formate und Signaturen, die Regelungen für die Ausgestaltung der automationsunterstützt hergestellten Ausfertigungen einschließlich der technischen Vorgaben für die elektronische Signatur der Justiz (§ 89c Abs. 3) und deren Überprüfung (§ 89c Abs. 4). In der Regelung kann vorgeschrieben werden, dass sich der Einbringer einer Übermittlungsstelle zu bedienen hat.
 
 ## § 89c
-<!-- {"label":"§ 89c","id":"NOR40152366","since":"2014-01-01","amended_by":"BGBl. I Nr. 119/2013"} -->
+<!-- {"label":"§ 89c","id":"NOR40168755","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 § 89c. (1) Für Eingaben im elektronischen Rechtsverkehr gelten die Bestimmungen über den Inhalt schriftlicher Eingaben; sie bedürfen keiner Gleichschriften und Rubriken. Soweit solche benötigt werden, hat das Gericht die entsprechenden Ausdrucke herzustellen. Eingaben im elektronischen Rechtsverkehr entfalten auch die Rechtswirkungen der Schriftlichkeit im Sinne des § 886 ABGB; § 4 Abs. 2 SigG ist insoweit nicht anzuwenden.
 (2) Soweit dies in der Verordnung nach § 89b Abs. 2 angeordnet ist,
@@ -802,7 +802,7 @@ Zustellungen in Angelegenheiten der Gerichtsbarkeit außer Streitsachen sowie im
 - 1. Rechtsanwältinnen und Rechtsanwälte sowie Verteidigerinnen und Verteidiger in Strafsachen,
 - 2. Notarinnen und Notare,
 - 3. Kredit- und Finanzinstitute (§ 1 Abs. 1 und 2 BWG),
-- 4. inländische Versicherungsunternehmen (§ 1 Abs. 1 VAG),
+- 4. Unternehmen gemäß § 1 Abs. 1 Z 1, 2, 4, 6, 7 und 8 des Versicherungsaufsichtsgesetzes 2016 (VAG 2016), BGBl. I Nr. 34/2015,
 - 5. Sozialversicherungsträger (§§ 23 bis 25 ASVG, § 15 GSVG, § 13 BSVG, § 9 B-KUVG, § 4 NVG 1972),
 - 6. Pensionsinstitute (§ 479 ASVG), die Bauarbeiter-Urlaubs- und Abfertigungskasse (§ 14 BUAG), die Pharmazeutische Gehaltskasse (§ 1 Gehaltskassengesetz 2002), der Insolvenz-Entgelt-Fonds (§ 13 IESG) und die IEF-Service GmbH (§ 1 IEFG),
 - 7. der Hauptverband der österreichischen Sozialversicherungsträger (§ 31 ASVG),
@@ -810,7 +810,7 @@ Zustellungen in Angelegenheiten der Gerichtsbarkeit außer Streitsachen sowie im
 - 9. die Rechtsanwaltskammern
 zur Teilnahme am elektronischen Rechtsverkehr verpflichtet.
 (6) Ein Verstoß gegen Abs. 5 ist wie ein Formmangel zu behandeln, der zu verbessern ist.
-(7) (Anm.: Tritt mit Ablauf des 30.9.2012 außer Kraft)
+(Anm.: Abs. 7 tritt mit Ablauf des 30.9.2012 außer Kraft)
 
 ## § 89d
 <!-- {"label":"§ 89d","id":"NOR40137951","since":"2012-05-01","amended_by":"BGBl. I Nr. 26/2012"} -->
