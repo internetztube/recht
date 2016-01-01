@@ -222,10 +222,10 @@ language_status: "official"
 - 4. die Rechtsanwaltsprüfungskommission beim Oberlandesgericht Innsbruck für Bewerber aus dem Königreich Belgien, dem Großherzogtum Luxemburg, dem Königreich der Niederlande, der Tschechischen Republik, dem Fürstentum Liechtenstein und der Schweizerischen Eidgenossenschaft.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40007644","since":"2000-05-24"} -->
+<!-- {"label":"§ 27","id":"NOR40177149","since":"2016-01-01","amended_by":"BGBl. I Nr. 156/2015"} -->
 
 **Zulassung zur Eignungsprüfung**
-§ 27. Über die Zulassung zur Eignungsprüfung entscheidet auf Antrag des Bewerbers der Präses der Rechtsanwaltsprüfungskommission im Einvernehmen mit der Rechtsanwaltskammer am Sitz des Oberlandesgerichts spätestens vier Monate nach Vorlage der vollständigen Unterlagen durch den Bewerber.
+§ 27. Über die Zulassung zur Eignungsprüfung entscheidet auf Antrag des Bewerbers der Präses der Rechtsanwaltsprüfungskommission im Einvernehmen mit der Rechtsanwaltskammer am Sitz des Oberlandesgerichts spätestens vier Monate nach Vorlage der vollständigen Unterlagen durch den Bewerber. Der Antrag auf Zulassung zur Prüfung kann auch bei der Rechtsanwaltskammer eingebracht werden. Diese hat den Antrag mit sämtlichen vorgelegten Unterlagen umgehend an die zuständige Rechtsanwaltsprüfungskommission weiterzuleiten.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40007645","since":"2000-05-24"} -->
@@ -302,18 +302,24 @@ language_status: "official"
 § 36. Bei dem nach § 7 der Rechtsanwaltsordnung vor Eintragung in die Liste der Rechtsanwälte abzulegenden Gelöbnis entfallen für Personen ohne österreichische Staatsangehörigkeit der Hinweis auf die staatsbürgerliche Ehre sowie das Treuegelöbnis auf die Republik Österreich. Dies gilt auch für die Eintragung in die Liste der niedergelassenen europäischen Rechtsanwälte.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40094953","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 37","id":"NOR40177150","since":"2016-01-01","amended_by":"BGBl. I Nr. 156/2015"} -->
 
 **4. Teil**
 **Zusammenarbeit, Verkehr mit zuständigen Stellen, Bezeichnungen**
 **Zusammenarbeit mit den zuständigen Stellen in anderen Staaten**
-§ 37. Die Rechtsanwaltskammern haben Amtshilfe zu leisten, wenn die zuständige Stelle des Herkunftsstaats hierum unter Berufung auf die Richtlinie 98/5/EG, auf die Richtlinie 77/249/EWG, auf die Richtlinie 2005/36/EG, auf die Richtlinie 2005/60/EG oder auf die Richtlinie 2006/123/EG ersucht.
+§ 37. (1) Die Rechtsanwaltskammern haben Amtshilfe zu leisten, wenn die zuständige Stelle des Herkunftsstaats hierum unter Berufung auf die Richtlinie 98/5/EG, auf die Richtlinie 77/249/EWG, auf die Richtlinie 2005/36/EG, auf die Richtlinie 2005/60/EG oder auf die Richtlinie 2006/123/EG ersucht.
+(2) Im Fall eines von der zuständigen Stelle des Herkunftsstaats im Weg des Internal Market Information Systems (§ 2 Z 1 IMI-Gesetz) an die Rechtsanwaltsprüfungskommission gestellten Ersuchens um Verwaltungszusammenarbeit hat das Bundesministerium für Justiz die Rechtsanwaltsprüfungskommission bei der technischen Abwicklung zu unterstützen.
 
 ## § 37a
-<!-- {"label":"§ 37a","id":"NOR40094955","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 37a","id":"NOR40177151","since":"2016-01-01","amended_by":"BGBl. I Nr. 156/2015"} -->
 
 **Ansprechpartner**
-§ 37a. Rechtsanwälte, die eine Dienstleistung im Sinn des 2. Teils oder eine Niederlassung im Sinn des 3. Teils in Österreich anstreben, haben sich im Zusammenhang mit der Abwicklung von Verfahren und Formalitäten, die für die Aufnahme und Ausübung der Tätigkeit als Rechtsanwalt erforderlich sind, an die für die in Aussicht genommenen Vertretungshandlungen oder den Kanzleisitz zuständige Rechtsanwaltskammer zu wenden, die als Ansprechpartner im Sinn der Richtlinien 98/5/EG und 77/249/EWG die erforderlichen Maßnahmen zu treffen hat. Die Kontaktaufnahme mit dem Ansprechpartner kann per Email erfolgen.
+§ 37a. (1) Rechtsanwälte, die eine Dienstleistung im Sinn des 2. Teils oder eine Niederlassung im Sinn des 3. Teils in Österreich anstreben, haben sich im Zusammenhang mit der Abwicklung von Verfahren und Formalitäten, die für die Aufnahme und Ausübung der Tätigkeit als Rechtsanwalt erforderlich sind, an die für die in Aussicht genommenen Vertretungshandlungen oder den Kanzleisitz zuständige Rechtsanwaltskammer zu wenden, die als Ansprechpartner im Sinn der Richtlinien 98/5/EG und 77/249/EWG die erforderlichen Maßnahmen zu treffen hat. Die Kontaktaufnahme mit dem Ansprechpartner kann elektronisch erfolgen.
+(2) Die Rechtsanwaltskammer hat darüber hinaus sicherzustellen, dass über ihre Website Informationen über
+- 1. die Voraussetzungen für die Ausübung der Rechtsanwaltschaft,
+- 2. Rechte und Pflichten der Rechtsanwälte einschließlich der sich aus diesem Bundesgesetz ergebenden Besonderheiten sowie
+- 3. die Eignungsprüfung nach dem 3. Teil 3. Hauptstück des EIRAG einschließlich damit im Zusammenhang stehender Rechtsbehelfe und zu entrichtender Gebühren
+elektronisch zugänglich sind und in regelmäßigen Abständen aktualisiert werden.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40094954","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
