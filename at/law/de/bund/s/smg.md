@@ -23,21 +23,21 @@ language_status: "official"
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40176814","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
-§ 2. (1) Suchtgifte im Sinne dieses Bundesgesetzes sind Stoffe und Zubereitungen, die durch die Einzige Suchtgiftkonvention vom 30. März 1961 zu New York, BGBl. Nr. 531/1978, in der Fassung des Protokolls vom 25. März 1972 zu Genf, BGBl. Nr. 531/1978, Beschränkungen hinsichtlich der Erzeugung (Gewinnung und Herstellung), des Besitzes, Verkehrs, der Ein-, Aus- und Durchfuhr, der Gebarung oder Anwendung unterworfen und mit Verordnung des der Bundesministerin für Gesundheit, Familie und Jugend als Suchtgifte bezeichnet sind.
-(2) Als Suchtgifte im Sinne dieses Bundesgesetzes gelten ferner Stoffe und Zubereitungen, die durch das Übereinkommen der Vereinten Nationen über psychotrope Stoffe vom 21. Februar 1971 zu Wien, BGBl. III Nr. 148/1997, Beschränkungen im Sinne des Abs. 1 unterworfen, in den Anhängen I und II dieses Übereinkommens enthalten und im Hinblick darauf, dass sie auf Grund ihrer Wirkung und Verbreitung ein den Suchtgiften im Sinne des Abs. 1 vergleichbares Gefährdungspotential aufweisen, mit Verordnung der Bundesministerin für Gesundheit, Familie und Jugend Suchtgiften gleichgestellt sind.
+§ 2. (1) Suchtgifte im Sinne dieses Bundesgesetzes sind Stoffe und Zubereitungen, die durch die Einzige Suchtgiftkonvention vom 30. März 1961 zu New York, BGBl. Nr. 531/1978, in der Fassung des Protokolls vom 25. März 1972 zu Genf, BGBl. Nr. 531/1978, Beschränkungen hinsichtlich der Erzeugung (Gewinnung und Herstellung), des Besitzes, Verkehrs, der Ein-, Aus- und Durchfuhr, der Gebarung oder Anwendung unterworfen und mit Verordnung des Bundesministers oder der Bundesministerin für Gesundheit als Suchtgifte bezeichnet sind.
+(2) Als Suchtgifte im Sinne dieses Bundesgesetzes gelten ferner Stoffe und Zubereitungen, die durch das Übereinkommen der Vereinten Nationen über psychotrope Stoffe vom 21. Februar 1971 zu Wien, BGBl. III Nr. 148/1997, Beschränkungen im Sinne des Abs. 1 unterworfen, in den Anhängen I und II dieses Übereinkommens enthalten und im Hinblick darauf, dass sie auf Grund ihrer Wirkung und Verbreitung ein den Suchtgiften im Sinne des Abs. 1 vergleichbares Gefährdungspotential aufweisen, mit Verordnung des Bundesministers oder der Bundesministerin für Gesundheit Suchtgiften gleichgestellt sind.
 (3) Weitere Stoffe und Zubereitungen können mit Verordnung der Bundesministerin für Gesundheit, Familie und Jugend Suchtgiften gleichgestellt werden, wenn sie auf Grund ihrer Wirkung und Verbreitung ein den Suchtgiften im Sinne des Abs. 1 vergleichbares Gefährdungspotential aufweisen.
 (4) Nach Maßgabe der Einzigen Suchtgiftkonvention und dieses Bundesgesetzes unterliegen auch Mohnstroh und die Cannabispflanze den im Abs. 1 angeführten Beschränkungen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40176815","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
-§ 3. (1) Psychotrope Stoffe im Sinne dieses Bundesgesetzes sind Stoffe und Zubereitungen, die durch das Übereinkommen der Vereinten Nationen über psychotrope Stoffe Beschränkungen im Sinne des § 2 Abs. 1 unterworfen, in den Anhängen III und IV dieses Übereinkommens enthalten und mit Verordnung der Bundesministerin für Gesundheit, Familie und Jugend als psychotrope Stoffe bezeichnet sind.
-(2) Weitere Stoffe und Zubereitungen können mit Verordnung der Bundesministerin für Gesundheit, Familie und Jugend psychotropen Stoffen gleichgestellt werden, wenn sie auf Grund ihrer Wirkung und Verbreitung ein den psychotropen Stoffen im Sinne des Abs. 1 vergleichbares Gefährdungspotential aufweisen.
+§ 3. (1) Psychotrope Stoffe im Sinne dieses Bundesgesetzes sind Stoffe und Zubereitungen, die durch das Übereinkommen der Vereinten Nationen über psychotrope Stoffe Beschränkungen im Sinne des § 2 Abs. 1 unterworfen, in den Anhängen III und IV dieses Übereinkommens enthalten und mit Verordnung des Bundesministers oder der Bundesministerin für Gesundheit als psychotrope Stoffe bezeichnet sind.
+(2) Weitere Stoffe und Zubereitungen können mit Verordnung des Bundesministers oder der Bundesministerin für Gesundheit psychotropen Stoffen gleichgestellt werden, wenn sie auf Grund ihrer Wirkung und Verbreitung ein den psychotropen Stoffen im Sinne des Abs. 1 vergleichbares Gefährdungspotential aufweisen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40176816","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
-§ 4. Drogenausgangsstoffe im Sinne dieses Bundesgesetzes sind jene Stoffe, die im Anhang 1 der Verordnung (EG) Nr. 273/2004 betreffend Drogenausgangsstoffe, ABl. Nr. L 47 vom 18. Februar 2004, sowie im Anhang der Verordnung (EG) Nr. 111/2005 zur Festlegung von Vorschriften für die Überwachung des Handels mit Drogenausgangsstoffen zwischen der Gemeinschaft und Drittländern, ABl. Nr. L 22 vom 26. Jänner 2005, erfasst sind.
+§ 4. Drogenausgangsstoffe im Sinne dieses Bundesgesetzes sind jene Stoffe, die im Anhang 1 der Verordnung (EG) Nr. 273/2004 betreffend Drogenausgangsstoffe, ABl. Nr. L 47 vom 18. Februar 2004, sowie im Anhang der Verordnung (EG) Nr. 111/2005 zur Festlegung von Vorschriften für die Überwachung des Handels mit Drogenausgangsstoffen zwischen der Union und Drittländern, ABl. Nr. L 22 vom 26. Jänner 2005, erfasst sind.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40103052","since":"2008-12-20","amended_by":"BGBl. I Nr. 143/2008"} -->
@@ -55,7 +55,7 @@ language_status: "official"
 
 **Erzeugung, Verarbeitung, Umwandlung, Erwerb und Besitz**
 § 6. (1) Die Erzeugung, Verarbeitung, Umwandlung, der Erwerb und Besitz von Suchtmitteln ist, sofern im folgenden nicht anderes bestimmt ist, nur gestattet
-- 1. den Gewerbetreibenden mit einer Berechtigung zur Herstellung von Arzneimitteln und Giften und zum Großhandel mit Arzneimitteln und Giften gemäß § 94 Z 32 der Gewerbeordnung 1994 nach Maßgabe einer Bewilligung der Bundesministerin für Gesundheit, Familie und Jugend; sofern es sich um Suchtgifte handelt, darf die Bewilligung nur unter Festsetzung einer Höchstmenge erteilt werden, den zum Großhandel mit Arzneimitteln Berechtigten überdies nur, wenn sie ein Detailgeschäft überhaupt nicht oder doch räumlich vollkommen getrennt führen;
+- 1. den Gewerbetreibenden mit einer Berechtigung zur Herstellung von Arzneimitteln und Giften und zum Großhandel mit Arzneimitteln und Giften gemäß § 94 Z 32 der Gewerbeordnung 1994 nach Maßgabe einer Bewilligung des Bundesministers oder der Bundesministerin für Gesundheit; sofern es sich um Suchtgifte handelt, darf die Bewilligung nur unter Festsetzung einer Höchstmenge erteilt werden, den zum Großhandel mit Arzneimitteln Berechtigten überdies nur, wenn sie ein Detailgeschäft überhaupt nicht oder doch räumlich vollkommen getrennt führen;
 - 2. wissenschaftlichen Instituten oder öffentlichen Lehr-, Versuchs-, Untersuchungs- oder sonstigen Fachanstalten nach Maßgabe einer Bestätigung der zuständigen Aufsichtsbehörde, daß sie die Suchtmittel zur Erfüllung ihrer Aufgaben benötigen.
 (2) Der Anbau von Pflanzen zwecks Gewinnung von Suchtgift ist verboten, ausgenommen
 - 1. durch die im Abs. 1 Z 2 genannten Institute und Anstalten für wissenschaftliche Zwecke sowie
@@ -64,7 +64,7 @@ language_status: "official"
 (4) Den Sanitätseinrichtungen des Bundesheeres ist die Verarbeitung, der Erwerb und Besitz von Suchtmitteln auch ohne Bewilligung insoweit gestattet, als sie diese für die ärztliche oder zahnärztliche Versorgung der Angehörigen des Bundesheeres benötigen oder es für die veterinärmedizinische Behandlung sowie für die Ausbildung der im Bundesheer in Verwendung stehenden Tiere notwendig ist.
 (4a) Den organisierten Notarztdiensten ist die Verarbeitung, der Erwerb und Besitz von Suchtmitteln auch ohne Bewilligung insoweit gestattet, als sie diese für die notärztliche Tätigkeit benötigen.
 (4b) Den Einrichtungen und Behörden des Strafvollzuges (§ 8 des Strafvollzugsgesetzes – StVG, BGBl. Nr. 144/1969) sowie des Vollzuges der mit Freiheitsentzug verbundenen vorbeugenden Maßnahmen (§§ 158 bis 160 StVG) ist der Erwerb, die Verarbeitung und der Besitz von Suchtmitteln auch ohne Bewilligung insoweit gestattet, als sie diese für die gesetzlich vorgesehene ärztliche Betreuung von angehaltenen Beschuldigten, Strafgefangenen oder Untergebrachten benötigen.
-(5) Personen, die zur Herstellung von Erzeugnissen, die keine psychotrope Wirkung entfalten, berechtigt sind und zur Herstellung dieser Erzeugnisse ein Suchtmittel gemäß § 5 Abs. 2 benötigen, ist die Erzeugung, Verarbeitung, der Erwerb, Besitz und die Einfuhr dieses Suchtmittels nur nach Maßgabe einer Bewilligung der Bundesministerin für Gesundheit, Familie und Jugend gestattet.
+(5) Personen, die zur Herstellung von Erzeugnissen, die keine psychotrope Wirkung entfalten, berechtigt sind und zur Herstellung dieser Erzeugnisse ein Suchtmittel gemäß § 5 Abs. 2 benötigen, ist die Erzeugung, Verarbeitung, der Erwerb, Besitz und die Einfuhr dieses Suchtmittels nur nach Maßgabe einer Bewilligung des Bundesministers oder der Bundesministerin für Gesundheit gestattet.
 (6) Die nach Abs. 1 Z 1 Berechtigten dürfen Suchtmittel nur an die nach Abs. 1, 3, 4, 4a oder 4b Berechtigten sowie an öffentliche Apotheken und Anstaltsapotheken abgeben, Suchtmittel gemäß § 5 Abs. 2 überdies auch an die nach Abs. 5 Berechtigten.
 (7) Den nach Abs. 5 Berechtigten ist nicht gestattet
 - 1. das Inverkehrsetzen von Suchtmitteln gemäß § 5 Abs. 2 und
@@ -111,13 +111,13 @@ language_status: "official"
 **Sicherungsmaßnahmen**
 § 9. (1) Die nach § 6 Abs. 1 bis 6 zum Besitz von Suchtmitteln Berechtigten, die Krankenanstalten sowie alle anderen Einrichtungen, die über ein Arzneimitteldepot verfügen, haben ihren Suchtmittelvorrat durch geeignete, den jeweiligen Umständen entsprechende Maßnahmen gegen unbefugte Entnahme zu sichern. Suchtgifte sind gesondert aufzubewahren.
 (2) Die Bezirksverwaltungsbehörde hat mit Bescheid Sicherungsmaßnahmen anzuordnen, die sich nach der Art und Menge sowie dem Gefährdungsgrad der Suchtmittel richten, wenn Umstände vorliegen, die die Annahme rechtfertigen, daß ein Suchtmittelvorrat nicht gemäß Abs. 1 aufbewahrt oder nicht gegen unbefugte Entnahme gesichert wird.
-(3) Die Anordnung von Sicherungsmaßnahmen betreffend die Sanitätseinrichtungen des Bundesheeres (§ 6 Abs. 4) obliegt dem Bundesminister für Landesverteidigung.
+(3) Die Anordnung von Sicherungsmaßnahmen betreffend die Sanitätseinrichtungen des Bundesheeres (§ 6 Abs. 4) obliegt dem Bundesminister oder der Bundesministerin für Landesverteidigung und Sport.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40176819","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Verordnung**
-§ 10. (1) Soweit dies zur Abwehr der durch den Missbrauch von Suchtmitteln für das Leben oder die Gesundheit von Menschen drohenden Gefahren und zur Überwachung des geordneten Verkehrs und der Gebarung mit Suchtmitteln geboten ist, hat die Bundesministerin für Gesundheit, Familie und Jugend mit Verordnung nähere Vorschriften zu erlassen über
+§ 10. (1) Soweit dies zur Abwehr der durch den Missbrauch von Suchtmitteln für das Leben oder die Gesundheit von Menschen drohenden Gefahren und zur Überwachung des geordneten Verkehrs und der Gebarung mit Suchtmitteln geboten ist, hat der Bundesminister oder die Bundesministerin für Gesundheit mit Verordnung nähere Vorschriften zu erlassen über
 - 1. die Ein-, Aus- und Durchfuhr von Suchtmitteln, der Cannabispflanze und von Mohnstroh,
 - 2. die Erzeugung und Verarbeitung von Suchtmitteln einschließlich der Beschränkung der Erzeugung auf bestimmte Mengen und Bezugsquellen,
 - 3. die Erteilung von Bezugsbewilligungen sowie die Ausstellung von Bedarfsbestätigungen für Suchtmittel,
@@ -125,7 +125,7 @@ language_status: "official"
 - 5. die Verschreibung, Abgabe und Verwendung von Suchtmitteln einschließlich der Rahmenbedingungen, Qualitätssicherung und Kontrolle der Substitutionsbehandlung,
 - 6. den sonstigen Verkehr und die Gebarung mit Suchtmitteln,
 - 7. die Kontrolle des Anbaus von Pflanzen der Gattung Cannabis zwecks Gewinnung von Suchtgift für die Herstellung von Arzneimitteln.
-(2) Die Bundesministerin für Gesundheit, Familie und Jugend hat durch Verordnung Regelungen über die Ausstellung sowie über die behördliche Beglaubigung von Bescheinigungen im Sinne des Artikels 75 des Schengener Durchführungsübereinkommens von 1990 zu treffen. Sie kann die Gesundheitsbehörden ermächtigen, Ärzte, soweit sie zur Verschreibung suchtmittelhaltiger Arzneimittel befugt sind, mit der Berechtigung zur behördlichen Beglaubigung solcher Bescheinigungen zu beleihen.
+(2) Der Bundesminister oder die Bundesministerin für Gesundheit hat durch Verordnung Regelungen über die Ausstellung sowie über die behördliche Beglaubigung von Bescheinigungen im Sinne des Artikels 75 des Schengener Durchführungsübereinkommens von 1990 zu treffen. Sie kann die Gesundheitsbehörden ermächtigen, Ärzte, soweit sie zur Verschreibung suchtmittelhaltiger Arzneimittel befugt sind, mit der Berechtigung zur behördlichen Beglaubigung solcher Bescheinigungen zu beleihen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12141020","since":"1998-01-01"} -->
@@ -157,14 +157,16 @@ durch qualifizierte und mit Fragen des Suchtgiftmißbrauchs hinreichend vertraut
 - 1. die Stellungsuntersuchung bei Wehrpflichtigen oder
 - 2. eine allfällige ärztliche Untersuchung von Frauen bei der Annahme einer freiwilligen Meldung zum Ausbildungsdienst oder
 - 3. eine militärärztliche Untersuchung bei Soldaten, die Präsenz- oder Ausbildungsdienst leisten,
-Grund zur Annahme eines Suchtgiftmißbrauchs, so hat die Stellungskommisssion oder das Heeresgebührenamt oder der Kommandant der militärischen Dienststelle, bei der der Soldat Wehrdienst leistet, an Stelle einer Strafanzeige diesen Umstand der Bezirksverwaltungsbehörde als Gesundheitsbehörde mitzuteilen.
-(3) Die Bezirksverwaltungsbehörde als Gesundheitsbehörde hat in den vorstehend bezeichneten Fällen nach § 12 vorzugehen.
+Grund zur Annahme eines Suchtgiftmißbrauchs, so hat die Stellungskommisssion oder das Heerespersonalamt oder der Kommandant der militärischen Dienststelle, bei der der Soldat Wehrdienst leistet, an Stelle einer Strafanzeige diesen Umstand der Bezirksverwaltungsbehörde als Gesundheitsbehörde mitzuteilen.
+(2a) Wird einer Behörde oder öffentlichen Dienststelle der Anfangsverdacht (§ 1 Abs. 3 der Strafprozessordnung 1975 – StPO, BGBl. Nr. 631/1975) bekannt, dass eine Person eine Straftat nach §§ 27 Abs. 1 und 2 ausschließlich für den eigenen persönlichen Gebrauch oder den persönlichen Gebrauch eines anderen begangen habe, ohne dass diese Person daraus einen Vorteil gezogen habe, so hat die Behörde oder öffentliche Dienststelle an Stelle einer Strafanzeige (§ 78 StPO) diesen Umstand der Bezirksverwaltungsbehörde als Gesundheitsbehörde mitzuteilen.
+(2b) Ergeben Ermittlungen der Kriminalpolizei ausschließlich den in Abs. 2a umschriebenen Verdacht, so hat sie diesen auf dem in § 24a Abs. 1 vorgegebenen Weg der Bezirksverwaltungsbehörde als Gesundheitsbehörde mitzuteilen sowie der Staatsanwaltschaft darüber zu berichten (Abtretungsbericht).
+(3) Die Bezirksverwaltungsbehörde als Gesundheitsbehörde hat in den vorstehend bezeichneten Fällen nach § 12 vorzugehen, soweit es sich nicht bloß um einen in § 35 Abs. 4 genannten Fall handelt.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40176821","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
-§ 14. (1) Steht eine Person, die Suchtgift missbraucht, im Verdacht, eine Straftat nach § 27 Abs. 1 oder 2 begangen zu haben, so hat die Bezirksverwaltungsbehörde nur dann Strafanzeige zu erstatten, wenn sich die Person den notwendigen, zweckmäßigen, ihr nach den Umständen möglichen und zumutbaren und nicht offenbar aussichtslosen gesundheitsbezogenen Maßnahmen gemäß § 11 Abs. 2 nicht unterzieht. Besteht Grund zur Annahme, dass die Voraussetzungen des § 35 vorliegen, so hat sie statt einer Strafanzeige sogleich eine Stellungnahme nach § 35 Abs. 3 Z 2 zu erstatten.
-(2) Die Sicherheitsbehörden haben der Bezirksverwaltungsbehörde als Gesundheitsbehörde die von ihnen wegen des Verdachts einer Straftat nach den §§ 27, 28 oder 28a an die Staatsanwaltschaft erstatteten Berichte unverzüglich mitzuteilen.
+§ 14. (1) Steht eine Person, die Suchtgift missbraucht, im Verdacht, eine Straftat nach § 27 Abs. 1 oder 2 begangen zu haben, so hat die Bezirksverwaltungsbehörde nur dann Strafanzeige zu erstatten, wenn sich die Person den notwendigen, zweckmäßigen, ihr nach den Umständen möglichen und zumutbaren und nicht offenbar aussichtslosen gesundheitsbezogenen Maßnahmen gemäß § 11 Abs. 2 nicht unterzieht. Eine Strafanzeige ist von der Bezirksverwaltungsbehörde auch dann zu erstatten, wenn sich die betreffende Person der notwendigen Untersuchung gemäß § 12 Abs. 1 nicht unterzieht. Ist der Staatsanwaltschaft der Verdacht bereits bekannt (Abtretungsbericht, § 13 Abs. 2b), so sind ihr derartige Weigerungen lediglich mitzuteilen. Besteht Grund zur Annahme, dass die Voraussetzungen des § 35 vorliegen, so hat die Bezirksverwaltungsbehörde statt einer Strafanzeige oder Mitteilung sogleich eine Stellungnahme nach § 35 Abs. 3 Z 2 zu erstatten.
+(2) Die Kriminalpolizei hat der Bezirksverwaltungsbehörde als Gesundheitsbehörde die von ihnen wegen des Verdachts einer Straftat nach den §§ 27, 28 oder 28a an die Staatsanwaltschaft erstatteten Berichte auf dem in § 24a Abs. 1 vorgegebenen Weg unverzüglich mitzuteilen.
 (3) Eine Anzeige oder Stellungnahme gemäß § 14 Abs. 1 ist nicht zu erstatten, wenn der Verdacht sich ausschließlich auf eine Meldung gemäß § 8a Abs. 1 gründet.
 
 ## § 15
@@ -172,15 +174,15 @@ Grund zur Annahme eines Suchtgiftmißbrauchs, so hat die Stellungskommisssion od
 
 **3. Abschnitt**
 **Einrichtungen und Vereinigungen mit Betreuungsangebot für Personen im Hinblick auf Suchtgiftmissbrauch**
-§ 15. (1) Die Bundesministerin für Gesundheit, Familie und Jugend hat unter Berücksichtigung regionaler Erfordernisse für die Durchführung gesundheitsbezogener Maßnahmen im Hinblick auf Suchtgiftmissbrauch gemäß den §§ 11, 12, 35, 37 und 39 dieses Bundesgesetzes dafür zur Verfügung stehende Einrichtungen und Vereinigungen in ausreichender Zahl im Bundesgesetzblatt kundzumachen.
+§ 15. (1) Der Bundesminister oder die Bundesministerin für Gesundheit hat unter Berücksichtigung regionaler Erfordernisse für die Durchführung gesundheitsbezogener Maßnahmen im Hinblick auf Suchtgiftmissbrauch gemäß den §§ 11, 12, 35, 37 und 39 dieses Bundesgesetzes dafür zur Verfügung stehende Einrichtungen und Vereinigungen in ausreichender Zahl im Bundesgesetzblatt kundzumachen.
 (2) Einrichtungen und Vereinigungen gemäß Abs. 1 müssen
 - 1. bei ihrer Behandlungs-, Beratungs- und Betreuungstätigkeit im Rahmen von Maßnahmen gemäß § 11 Abs. 2 die Abstinenz von Suchtgift und die soziale Reintegration des Suchtkranken zum Ziel haben,
 - 2. über einen mit Fragen des Suchtgiftmissbrauchs hinreichend vertrauten Arzt verfügen und
 - 3. nach Maßgabe ihres Betreuungsangebots alle oder einzelne der im § 11 Abs. 2 Z 3 bis 5 genannten Maßnahmen durch entsprechend qualifiziertes und mit Fragen des Suchtgiftmissbrauchs hinreichend vertrautes Personal sicherstellen.
-(3) Einrichtungen und Vereinigungen gemäß Abs. 1 haben der Bundesministerin für Gesundheit, Familie und Jugend Unterlagen über ihr Betreuungsangebot vorzulegen und eine Besichtigung an Ort und Stelle zu gestatten.
-(4) Jede Änderung bei den im Abs. 2 genannten Erfordernissen ist der Bundesministerin für Gesundheit, Familie und Jugend unverzüglich anzuzeigen.
+(3) Einrichtungen und Vereinigungen gemäß Abs. 1 haben dem Bundesminister oder der Bundesministerin für Gesundheit Unterlagen über ihr Betreuungsangebot vorzulegen und eine Besichtigung an Ort und Stelle zu gestatten.
+(4) Jede Änderung bei den im Abs. 2 genannten Erfordernissen ist dem Bundesminister oder der Bundesministerin für Gesundheit unverzüglich anzuzeigen.
 (5) Die in Einrichtungen und Vereinigungen gemäß Abs. 1 beschäftigten Personen sind, soweit nicht § 8a anzuwenden ist, zur Verschwiegenheit über das, was ihnen im Rahmen dieser Tätigkeit bekannt geworden ist, verpflichtet. Im Falle von Maßnahmen gemäß den §§ 11, 12, 35, 37 oder 39 sind auf Verlangen des Betreuten Bestätigungen über Beginn und Verlauf der gesundheitsbezogenen Maßnahme unverzüglich auszustellen. Auf schriftliches Verlangen des Betreuten können Bestätigungen auch an die Bezirksverwaltungsbehörde als Gesundheitsbehörde, das Gericht oder die Staatsanwaltschaft übermittelt werden.
-(6) Die Einrichtungen und Vereinigungen gemäß Abs. 1 haben ihre Tätigkeit laufend zu dokumentieren und der Bundesministerin für Gesundheit, Familie und Jugend bis zum 30. April jeden Jahres in der hiefür vom Bundesministerium für Gesundheit, Familie und Jugend vorgesehenen Form einen schriftlichen Bericht über ihre Tätigkeit während des Vorjahres vorzulegen.
+(6) Die Einrichtungen und Vereinigungen gemäß Abs. 1 haben ihre Tätigkeit laufend zu dokumentieren und dem Bundesminister oder der Bundesministerin für Gesundheit bis zum 30. April jeden Jahres in der hiefür vom Bundesministerium für Gesundheit vorgesehenen Form einen schriftlichen Bericht über ihre Tätigkeit während des Vorjahres vorzulegen.
 (7) Die Einrichtungen und Vereinigungen gemäß Abs. 1 haben Personen, die ihre Tätigkeit in Anspruch nehmen, über bestehende Beratungs- und Betreuungseinrichtungen im Hinblick auf AIDS zu informieren.
 
 ## § 16
@@ -212,10 +214,10 @@ Grund zur Annahme eines Suchtgiftmißbrauchs, so hat die Stellungskommisssion od
 **Überwachung**
 § 19. (1) Die gemäß § 23 Abs. 2 für die Überwachung des Verkehrs und der Gebarung mit Drogenausgangsstoffen zuständigen Behörden sind befugt, bei den Wirtschaftsbeteiligten
 - 1. in Räumlichkeiten und Einrichtungen, insbesondere auch Beförderungsmitteln, in oder mit denen der Verkehr mit Drogenausgangsstoffen durchgeführt wird, jederzeit Nachschau zu halten sowie
-- 2. alle Auskünfte und Unterlagen, die zur Überwachung des Verkehrs und der Gebarung mit Drogenausgangsstoffen erforderlich sind, zu verlangen sowie die nach der gemäß § 22 erlassenen Verordnung oder den einschlägigen, unmittelbar anwendbaren Rechtsakten der Europäischen Gemeinschaft zu führenden Unterlagen und Aufzeichnungen einzusehen und hieraus Abschriften oder Ablichtungen anzufertigen oder Ausdrucke von automationsunterstützt verarbeiteten Daten zu verlangen.
+- 2. alle Auskünfte und Unterlagen, die zur Überwachung des Verkehrs und der Gebarung mit Drogenausgangsstoffen erforderlich sind, zu verlangen sowie die nach den einschlägigen, unmittelbar anwendbaren Rechtsakten der Europäischen Union zu führenden Unterlagen und Aufzeichnungen einzusehen und hieraus Abschriften oder Ablichtungen anzufertigen oder Ausdrucke von automationsunterstützt verarbeiteten Daten zu verlangen.
 (2) Soweit es zur Überwachung des Verkehrs und der Gebarung mit Drogenausgangsstoffen erforderlich ist, sind die mit der Überwachung beauftragten Organe befugt, Proben nach ihrer Auswahl zum Zwecke der Untersuchung zu fordern oder zu entnehmen. Soweit nicht ausdrücklich darauf verzichtet wird, ist ein Teil der Probe, oder sofern die Probe nicht oder ohne Gefährdung des Untersuchungszwecks nicht in Teile von gleicher Qualität teilbar ist, ein zweites Stück der gleichen Art wie das als Probe entnommene zurückzulassen.
 (3) Zurückzulassende Proben sind amtlich zu verschließen oder zu versiegeln. Sie sind mit dem Datum der Probenahme zu versehen.
-(4) Die Überwachung der Ein-, Aus- und Durchfuhr von Drogenausgangsstoffen obliegt den Zollbehörden. Diese haben die Annahme der Zollanmeldung abzulehnen, wenn gegen die einschlägigen, die Ein-, Aus- und Durchfuhr von Drogenausgangsstoffen regelnden, unmittelbar anwendbaren Rechtsakte der Europäischen Gemeinschaft verstoßen wird. In diesem Fall darf über den Drogenausgangsstoff nur mit Zustimmung der Zollbehörde verfügt werden.
+(4) Die Überwachung der Ein-, Aus- und Durchfuhr von Drogenausgangsstoffen obliegt den Zollbehörden. Diese haben die Annahme der Zollanmeldung abzulehnen, wenn gegen die einschlägigen, die Ein-, Aus- und Durchfuhr von Drogenausgangsstoffen regelnden, unmittelbar anwendbaren Rechtsakte der Europäischen Union verstoßen wird. In diesem Fall darf über den Drogenausgangsstoff nur mit Zustimmung der Zollbehörde verfügt werden.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40103130","since":"2008-12-20","amended_by":"BGBl. I Nr. 143/2008"} -->
@@ -242,37 +244,33 @@ Grund zur Annahme eines Suchtgiftmißbrauchs, so hat die Stellungskommisssion od
 **4. Hauptstück**
 **Überwachung des Verkehrs und der Gebarung mit Suchtmitteln und Drogenausgangsstoffen, Suchtmittel-Datenevidenz und Information**
 **Überwachung des Verkehrs und der Gebarung mit Suchtmitteln und Drogenausgangsstoffen**
-§ 23. (1) Der Bundesministerin für Gesundheit, Familie und Jugend obliegt die Besorgung der Geschäfte einer besonderen Verwaltungsdienststelle zur Überwachung des Verkehrs und der Gebarung mit Suchtmitteln nach Art. 17 der Einzigen Suchtgiftkonvention und Art. 6 des Übereinkommens über psychotrope Stoffe einschließlich der Evidenthaltung der dafür erforderlichen Daten. Bundesgesetzliche Bestimmungen, mit denen Aufgaben der Überwachung im Hinblick auf Suchtmittel anderen Behörden übertragen werden, bleiben unberührt.
-(2) Der Bundesministerin für Gesundheit, Familie und Jugend obliegt ferner die Überwachung des Verkehrs und der Gebarung mit Drogenausgangsstoffen. Bundesgesetzliche Bestimmungen, mit denen Aufgaben der Überwachung im Hinblick auf Drogenausgangsstoffe anderen Behörden übertragen werden, bleiben unberührt. Die Bezirksverwaltungsbehörden haben über Ersuchen des Bundesministeriums für Gesundheit, Familie und Jugend bei der Überwachung des Verkehrs und der Gebarung mit Drogenausgangsstoffen gemäß den §§ 19 bis 21 mitzuwirken.
+§ 23. (1) Dem Bundesminister oder der Bundesministerin für Gesundheit obliegt die Besorgung der Geschäfte einer besonderen Verwaltungsdienststelle zur Überwachung des Verkehrs und der Gebarung mit Suchtmitteln nach Art. 17 der Einzigen Suchtgiftkonvention und Art. 6 des Übereinkommens über psychotrope Stoffe einschließlich der Evidenthaltung der dafür erforderlichen Daten. Bundesgesetzliche Bestimmungen, mit denen Aufgaben der Überwachung im Hinblick auf Suchtmittel anderen Behörden übertragen werden, bleiben unberührt.
+(2) Dem Bundesminister oder der Bundesministerin für Gesundheit obliegt ferner die Überwachung des Verkehrs und der Gebarung mit Drogenausgangsstoffen. Bundesgesetzliche Bestimmungen, mit denen Aufgaben der Überwachung im Hinblick auf Drogenausgangsstoffe anderen Behörden übertragen werden, bleiben unberührt. Die Bezirksverwaltungsbehörden haben über Ersuchen des Bundesministeriums für Gesundheit, Familie und Jugend bei der Überwachung des Verkehrs und der Gebarung mit Drogenausgangsstoffen gemäß den §§ 19 bis 21 mitzuwirken.
 (3) Die Geschäfte der zuständigen nationalen Behörde nach der Verordnung (EG) Nr. 273/2004 betreffend Drogenausgangsstoffe obliegen
-- 1. hinsichtlich Art. 3 Abs. 1, 2, 4 und 5 bis 7, Art. 8 Abs. 2, Art. 11 Abs. 1 und 2, Art. 13 sowie Art. 16 in Verbindung mit Art. 12 der Bundesministerin für Gesundheit, Familie und Jugend,
-- 2. hinsichtlich Art. 4 Abs. 3 sowie Art. 9 Abs. 3 in seinem jeweiligen Wirkungsbereich dem Bundesminister für Finanzen oder für Inneres,
-- 3. hinsichtlich Art. 5 Abs. 5 sowie Art. 10 Abs. 2 im jeweiligen Wirkungsbereich der Bundesministerin für Gesundheit, Familie und Jugend oder dem Bundesminister für Finanzen oder für Inneres,
-- 4. hinsichtlich Art. 8 Abs. 1 dem Bundesminister für Inneres,
-- 5. hinsichtlich Art. 16 in Verbindung mit Art. 10 der Bundesministerin für Gesundheit, Familie und Jugend im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Inneres.
-(4) Die Geschäfte der zuständigen nationalen Behörde nach der Verordnung (EG) Nr. 111/2005 zur Festlegung von Vorschriften für die Überwachung des Handels mit Drogenausgangsstoffen zwischen der Gemeinschaft und Drittländern obliegen
-- 1. hinsichtlich Art. 4 sowie Art. 26 Abs. 1 im jeweiligen Wirkungsbereich der Bundesministerin für Gesundheit, Familie und Jugend, dem Bundesminister für Finanzen oder für Inneres,
-- 2. hinsichtlich Art. 6 Abs. 1 und 2, Art. 7 Abs. 1, Art. 11 Abs. 1 bis 3, Art. 12 Abs. 2, Art. 13 Abs. 2, Art. 16, Art. 17, Art. 19, Art. 20, Art. 21 Abs. 2, Art. 24, Art. 26 Abs. 5 und Art. 27 der Bundesministerin für Gesundheit, Familie und Jugend,
-- 3. hinsichtlich Art. 8 Abs. 1 und 2 sowie Art. 10 Abs. 3 im jeweiligen Wirkungsbereich dem Bundesminister für Finanzen oder für Inneres,
-- 4. hinsichtlich Art. 9 Abs. 1 dem Bundesminister für Inneres,
-- 5. hinsichtlich Art. 9 Abs. 2 im jeweiligen Wirkungsbereich der Bundesministerin für Gesundheit, Familie und Jugend oder dem undesminister für Finanzen,
-- 6. hinsichtlich Art. 26 Abs. 2 und 4 im jeweiligen Wirkungsbereich dem Bundesminister für Finanzen oder für Inneres,
-- 7. hinsichtlich Art. 32 der Bundesministerin für Gesundheit, Familie und Jugend im Einvernehmen mit dem Bundesminister für Finanzen und für Inneres.
-(5) Die Geschäfte der zuständigen nationalen Behörde im Sinne der Verordnung (EG) Nr. 1277/2005, ABl. Nr. L 202 vom 3. August 2005, zur Durchführung der Verordnungen (EG) Nr. 273/2004 sowie Nr. 111/2005 obliegen
-- 1. hinsichtlich Art. 3 der Bundesministerin für Gesundheit, Familie und Jugend,
-- 2. hinsichtlich Art. 5 Abs. 1 sowie Art. 16 im jeweiligen Wirkungsbereich der Bundesministerin für Gesundheit, Familie und Jugend, dem Bundesminister für Finanzen oder für Inneres,
-- 3. hinsichtlich Art. 12 sowie Art. 13 im jeweiligen Wirkungsbereich dem Bundesminister für Finanzen oder für Inneres,
-- 4. hinsichtlich der übrigen Artikel der Bundesministerin für Gesundheit, Familie und Jugend.
-(6) Die Bundesminister für Inneres und für Finanzen haben der Bundesministerin für Gesundheit, Familie und Jugend die im Art. 29 Abs. 1 lit. a und b der Verordnung (EG) Nr. 1277/2005 bezeichneten Informationen über die ihnen im Inland bekannt gewordenen Sicherstellungen bis zum 10. Jänner, 10. April, 10. Juli und 10. Oktober für das jeweils vorausgegangene Kalendervierteljahr zu melden.
-(7) Die Bundesministerin für Gesundheit, Familie und Jugend hat Formblätter für die Aus- und Einfuhrgenehmigung von Drogenausgangsstoffen aufzulegen.
+- 1. hinsichtlich Art. 3 Abs. 1, 2, 4, 5, 6, 6b, 6c und 7, Art. 8 Abs. 2, Art. 11 Abs. 1 und 2, Art. 13 bis 13b sowie Art. 16 in Verbindung mit Art. 12, Art. 13 bis 13b sowie Art. 16 dem Bundesminister oder der Bundesministerin für Gesundheit,
+- 2. hinsichtlich Art. 4 Abs. 3 in seinem jeweiligen Wirkungsbereich dem Bundesminister oder der Bundesministerin für Finanzen oder für Inneres,
+- 3. hinsichtlich Art. 5 Abs. 5, Art. 8 Abs. 4, Art. 9 Abs. 3 sowie Art. 10 im jeweiligen Wirkungsbereich dem Bundesminister oder der Bundesministerin für Gesundheit, für Finanzen oder für Inneres,
+- 4. hinsichtlich Art. 8 Abs. 1 dem Bundesminister oder der Bundesministerin für Inneres.
+Der Bundesminister oder die Bundesministerin für Finanzen und für Inneres haben dem Bundesminister oder der Bundesministerin für Gesundheit alle für die Vollziehung des Art. 16 Abs. 1 erforderlichen Informationen zu übermitteln.
+(4) Die Geschäfte der zuständigen nationalen Behörde nach der Verordnung (EG) Nr. 111/2005 zur Festlegung von Vorschriften für die Überwachung des Handels mit Drogenausgangsstoffen zwischen der Union und Drittländern obliegen
+- 1. hinsichtlich Art. 4, Art. 10 Abs. 1 und. 3, Art. 26 Abs. 1 und 3a sowie Art. 27 im jeweiligen Wirkungsbereich dem Bundesminister oder der Bundesministerin für Gesundheit, für Finanzen oder für Inneres,
+- 2. hinsichtlich Art. 6 Abs. 1 und 2, Art. 7 Abs. 1 und 2, Art. 9 Abs. 2, Art. 11, Art. 12, Art. 13 Abs. 2, Art. 16, Art. 19, Art. 21 Abs. 2, Art. 24, Art. 26 Abs. 5, Art. 32, Art. 32a sowie Art. 33 dem Bundesminister oder der Bundesministerin für Gesundheit,
+- 3. hinsichtlich Art. 8 Abs. 1 sowie Art. 26 Abs. 2 im jeweiligen Wirkungsbereich dem Bundesminister oder der Bundesministerin für Finanzen oder für Inneres,
+- 4. hinsichtlich Art. 9 Abs. 1 dem Bundesminister oder der Bundesministerin für Inneres,
+- 5. hinsichtlich Art. 14 Abs. 1 und 2 dem Bundesminister oder der Bundesministerin für Finanzen.
+Der Bundesminister oder die Bundesministerin für Finanzen und der Bundesminister oder die Bundesministerin für Inneres haben dem Bundesminister oder der Bundesministerin für Gesundheit alle für die Vollziehung des Art. 32 erforderlichen Informationen zu übermitteln.
+(5) Die Geschäfte der zuständigen nationalen Behörde im Sinne der Delegierten Verordnung (EU) 2015/1011 der Kommission, ABl. Nr. L 162/12 vom 27.6.2015, zur Ergänzung der Verordnungen (EG) Nr. 273/2004 sowie Nr. 111/2005 obliegen, soweit darin nicht auf die sich bereits aus Abs. 3 oder 4 ergebenden Zuständigkeiten Bezug genommen wird, dem Bundesminister oder der Bundesministerin für Gesundheit. Der Bundesminister oder die Bundesministerin für Inneres und der Bundesminister oder die Bundesministerin für Finanzen haben dem Bundesminister oder der Bundesministerin für Gesundheit die im Art. 13 bezeichneten Informationen über die Anwendung von Überwachungsmaßnahmen in ihrem jeweiligen Wirkungsbereich bis zum 10. Jänner, 10. April, 10. Juli und 10. Oktober jedes Jahres für das jeweils vorausgegangene Kalendervierteljahr zu melden.
+(6) Die Geschäfte der zuständigen nationalen Behörde im Sinne der Durchführungsverordnung (EU) 2015/1013 der Kommission, ABl. Nr. L 162/33 vom 27.6.2015 obliegen, soweit darin nicht auf die sich bereits aus Abs. 3 oder 4 ergebenden Zuständigkeiten Bezug genommen wird, dem Bundesminister oder der Bundesministerin für Gesundheit.
+(7) Der Bundesminister oder die Bundesministerin für Gesundheit hat Formblätter für die Aus- und Einfuhrgenehmigung von Drogenausgangsstoffen aufzulegen.
 (8) Die zur Anwendung dieses Bundesgesetzes erforderlichen Daten dürfen zum Zweck des automationsunterstützten Datenverkehrs ermittelt und verarbeitet werden.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40176825","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Suchtmittel-Datenevidenz**
-§ 24. Die Bundesministerin für Gesundheit, Familie und Jugend hat
-- 1. zur Evidenthaltung der wegen Verstößen gegen dieses Bundesgesetz anhängigen Verfahren, der Verurteilungen und Straferkenntnisse, der über beschlagnahmte oder eingezogene Vorräte an Suchtmitteln oder Drogenausgangsstoffen getroffenen Entscheidungen und Verfügungen sowie der gesundheitsbehördlichen Begutachtungen wegen Suchtgiftmissbrauchs ein Suchtmittelregister und
+§ 24. Der Bundesminister oder die Bundesministerin für Gesundheit hat
+- 1. zur Überwachung des vorschriftsmäßigen Verkehrs und der Gebarung mit Suchtmitteln und Drogenausgangsstoffen ein Register über die wegen Übertretung von Bestimmungen dieses Bundesgesetzes, die den Verkehr und die Gebarung mit Suchtmitteln und Drogenausgangsstoffen regeln, ergangenen Verwaltungsstraferkenntnisse einschließlich der über beschlagnahmte oder für verfallen erklärte Vorräte an Suchtmitteln oder Drogenausgangsstoffen getroffenen Entscheidungen und Verfügungen, und
+- 1a. zur Gewinnung von Erkenntnissen über Suchtgiftmissbrauch und über den Bedarf an gesundheitsbezogenen Maßnahmen ein Register über die Ergebnisse der gesundheitsbehördlichen Begutachtungen,
 - 2. zur Verhinderung von Mehrfachbehandlungen mit Substitutionsmitteln ein bundesweites Substitutionsregister zu führen und
 - 3. zur Gewinnung von Erkenntnissen für die Prävention jene Todesfälle zu erfassen und zu analysieren, die in einem kausalen Zusammenhang mit dem Konsum von Suchtgift stehen.
 
@@ -280,41 +278,24 @@ Grund zur Annahme eines Suchtgiftmißbrauchs, so hat die Stellungskommisssion od
 <!-- {"label":"§ 24a","id":"NOR40176826","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Meldungen an das Suchtmittelregister**
-§ 24a. (1) Dem Suchtmittelregister sind zu melden
-- 1. vom Bundesministerium für Inneres alle von den nachgeordneten Sicherheitsbehörden wegen des Verdachtes einer Straftat nach den §§ 27 bis 32 an die Staatsanwaltschaft erstatteten Berichte nach § 100 Abs. 2 Z 4 der Strafprozessordnung,
-- 2. von den zuständigen Behörden alle wegen des Verdachtes einer Straftat nach den §§ 27 bis 32 an die Staatsanwaltschaft erstatteten Anzeigen,
-- 3. von den Staatsanwaltschaften jeder Rücktritt oder vorläufige Rücktritt von der Verfolgung einer Straftat nach den §§ 27 bis 32,
-- 4. von den Gerichten alle Ergebnisse (Verurteilungen, Einstellungen und Freisprüche) der wegen einer Straftat nach diesem Bundesgesetz geführten Strafverfahren sowie die über den Aufschub des Strafvollzugs und über beschlagnahmte oder eingezogene Vorräte an Suchtmitteln oder Drogenausgangsstoffen getroffenen Entscheidungen und Verfügungen,
-- 5. von den Bezirksverwaltungsbehörden alle rechtskräftigen Straferkenntnisse nach § 44 sowie die über beschlagnahmte Vorräte an Suchtmitteln oder Drogenausgangsstoffen getroffenen Verfügungen.
-(2) Die Meldung hat in der von der Bundesministerin für Gesundheit, Familie und Jugend im Einvernehmen mit jenem Bundesminister, dessen Wirkungsbereich die Vollziehung der Meldepflicht nach Abs. 1 jeweils unterliegt, vorgegebenen Form zu erfolgen und zu enthalten
-- 1. die zur Identifikation der Person des Beschuldigten, Angeklagten, Verurteilten, Freigesprochenen oder Bestraften erforderlichen Daten (Vorname, Familienname, Geschlecht, Geburtsdatum, Geburtsort, Staatsbürgerschaft, Meldeadresse),
-- 2. die Straftat, die Gegenstand der Anzeige, des Berichts, des Rücktritts oder vorläufigen Rücktritts von der Verfolgung, der Einstellung oder vorläufigen Einstellung des Strafverfahrens, der Anklage, der Verurteilung, des Freispruchs oder des Straferkenntnisses ist,
-- 3. die Rechtsnormen, die Grundlage der Anzeige, des Berichts, der Entscheidung oder der Verfügung sind,
-- 4. das Datum der Anzeige, des Berichts, der Entscheidung oder Verfügung, ferner
-- 5. im Fall einer Anzeige oder eines Berichts die Art und Menge aller sichergestellten Suchtmittel oder Drogenausgangsstoffe, die Gegenstand des Verdachts einer Straftat sind und die Mitteilung ob Hinweise vorliegen, dass der Angezeigte Suchtgift missbraucht,
-- 6. im Fall eines vorläufigen Rücktritts von der Verfolgung oder vorläufigen Einstellung des Strafverfahrens
-  - a) ob eine Stellungnahme der Bezirksverwaltungsbehörde als Gesundheitsbehörde eingeholt wurde,
-  - b) ob die Bezirksverwaltungsbehörde als Gesundheitsbehörde festgestellt hat, dass der Beschuldigte einer zweckmäßigen, ihm nach den Umständen möglichen und zumutbaren und nicht offenbar aussichtslosen gesundheitsbezogenen Maßnahme gemäß § 11 Abs. 2 bedarf, und gegebenenfalls, welcher gesundheitsbezogenen Maßnahme er bedarf,
-  - c) ob der vorläufige Rücktritt von der Verfolgung oder die vorläufige Einstellung des Strafverfahrens davon abhängig gemacht worden ist, dass sich der Beschuldigte einer zweckmäßigen, ihm nach den Umständen möglichen, zumutbaren und nicht offenbar aussichtslosen gesundheitsbezogenen Maßnahme gemäß § 11 Abs. 2 unterzieht, und gegebenenfalls, um welche gesundheitsbezogene Maßnahme es sich handelt,
-  - d) ob sich der Beschuldigte einer gesundheitsbezogenen Maßnahme gemäß § 11 Abs. 2 bereits unterzieht,
-  - e) ob der vorläufige Rücktritt von der Verfolgung oder die vorläufige Einstellung des Strafverfahrens davon abhängig gemacht worden ist, dass sich der Beschuldigte durch einen Bewährungshelfer betreuen lässt oder bereits betreut wird,
-  - f) die Dauer der Probezeit,
-- 7. im Fall der vorläufigen Einstellung eines Strafverfahrens, ob die Einstellung davon abhängig gemacht worden ist, dass der Beschuldigte einer Weisung des Gerichtes nachkommt, und um welche Weisung es sich handelt,
-- 8. im Fall einer Verurteilung
-  - a) die Art und das Ausmaß der Strafe,
-  - b) ob die Unterbringung des Verurteilten in einer Anstalt gemäß §§ 21 bis 23 des Strafgesetzbuches verfügt wurde,
-  - c) ob der Vollzug der Strafe aufgeschoben wurde, und gegebenenfalls die Dauer eines Strafaufschubs,
-  - d) ob der Strafaufschub davon abhängig gemacht worden ist, dass der Verurteilte sich einer gesundheitsbezogenen Maßnahme gemäß § 11 Abs. 2 unterzieht oder in eine gemäß § 15 im Bundesgesetzblatt kundgemachte Einrichtung oder Vereinigung stationär aufgenommen wird,
-  - e) ob der Aufschub des Strafvollzugs widerrufen wurde,
-  - f) ob die Strafe, nachdem sich der Verurteilte mit Erfolg einer gesundheitsbezogenen Maßnahme unterzogen hat, für die Dauer einer Probezeit bedingt nachgesehen wurde und die Dauer der Probezeit,
-- 9. im Fall einer gerichtlichen oder verwaltungsstrafbehördlichen Entscheidung oder Verfügung über Suchtmittel oder Drogenausgangsstoffe die Art und Menge der Suchtmittel oder Drogenausgangsstoffe, die Gegenstand dieser Entscheidung oder Verfügung sind,
-- 10. die Aktenzahl der Anzeige, des Berichts, der Entscheidung oder Verfügung sowie die darauf Bezug habenden Aktenzahlen der vorangegangenen behördlichen oder gerichtlichen Verfahrensschritte,
-- 11. das Datum der Meldung,
-- 12. die meldende Behörde,
-- 13. im Falle einer Anzeige oder eines Berichts ferner
-  - a) die Behörde, die den Verdacht bei der Staatsanwaltschaft angezeigt oder die dieser berichtet hat,
-  - b) die Staatsanwaltschaft, an die die Anzeige oder der Bericht erstattet worden ist.
-(3) Unbeschadet des Abs. 1 sind dem Suchtmittelregister von der Bezirksverwaltungsbehörde als Gesundheitsbehörde alle Personen zu melden, deren Begutachtung gemäß § 12 ergeben hat, dass sie Suchtgift missbrauchen. Die Meldung hat in der von der Bundesministerin für Gesundheit, Familie und Jugend vorgegebenen Form zu erfolgen und zu enthalten
+§ 24a. (1) Mitteilungen und Berichte der Kriminalpolizei an die Bezirksverwaltungsbehörden als Gesundheitsbehörden (§ 13 Abs. 2b, § 14 Abs. 2) sind elektronisch im Wege des Bundesministeriums für Inneres zu erstatten, das sie unverzüglich an das Suchtmittelregister zu melden hat. Das Bundesministerium für Gesundheit hat die zuständige Bezirksverwaltungsbehörde als Gesundheitsbehörde unverzüglich nach Einlangen der Mitteilung oder des Berichts in Kenntnis zu setzen.
+(2) Die Meldung gemäß Abs. 1 erster Satz hat in der vom Bundesminister oder von der Bundesministerin für Gesundheit im Einvernehmen mit dem Bundesminister oder der Bundesministerin für Inneres vorgegebenen Form zu erfolgen und zu enthalten
+- 1. die zur Identifikation der Person, über die Mitteilung oder Bericht erstattet wird, erforderlichen Daten (Vorname, Familienname, Geschlecht, Geburtsdatum, Geburtsort, Staatsbürgerschaft, Meldeadresse),
+- 2. die Straftat, die Gegenstand des Anfangsverdachtes oder des Verdachtes ist,
+- 3. der Ort der Begehung der Straftat gemäß Z 2,
+- 4. die Rechtsnormen, die Grundlage der Mitteilung oder des Berichts sind,
+- 5. die Art und Menge sichergestellter Suchtmittel und die Mitteilung ob Hinweise vorliegen, dass und in welcher Form die betreffende Person Suchtmittel missbraucht hat, und um welche Suchtmittel es sich dabei handelt,
+- 6. das Datum der Mitteilung oder des Berichts,
+- 7. die Behörde, von der die Mitteilung oder der Bericht stammt.
+(2a) Dem Suchtmittelregister sind von den Bezirksverwaltungsbehörden als Verwaltungsstrafbehörden alle rechtskräftigen Straferkenntnisse nach § 44 Abs. 1 Z 1 und 3, Abs. 2 bis 4 sowie die über beschlagnahmte Vorräte an Suchtmitteln oder Drogenausgangsstoffen getroffenen Verfügungen zu melden. Die Meldung hat in der vom Bundesminister oder von der Bundesministerin für Gesundheit vorgegebenen Form zu erfolgen und zu enthalten
+- 1. die zur Identifikation der bestraften Person erforderlichen Daten (Vorname, Familienname, Geschlecht, Geburtsdatum, Geburtsort, Staatsbürgerschaft, Meldeadresse),
+- 2. die Straftat, die Gegenstand des Verwaltungsstraferkenntnisses ist,
+- 3. die Rechtsnormen, die Grundlage des Verwaltungsstraferkenntnisses sind,
+- 4. das Datum des Verwaltungsstraferkenntnisses,
+- 5. die Art und Menge beschlagnahmter sowie für verfallen erklärter Suchtmittel oder Drogenausgangsstoffe,
+- 6. das Datum des Verwaltungsstraferkenntnisses,
+- 7. die Behörde, von der das Verwaltungsstraferkenntnis stammt.
+(3) Dem Suchtmittelregister sind von der Bezirksverwaltungsbehörde als Gesundheitsbehörde alle Personen zu melden, deren Begutachtung gemäß § 12 oder § 35 Abs. 3 Z 2 ergeben hat, dass sie Suchtgift missbrauchen. Die Meldung hat in der vom Bundesminister oder von der Bundesministerin für Gesundheit vorgegebenen Form zu erfolgen und zu enthalten
 - 1. die zur Identifikation der begutachteten Person erforderlichen Daten (Vorname, Familienname, Geschlecht, Geburtsdatum, Geburtsort, Staatsbürgerschaft, Meldeadresse),
 - 2. das missbrauchte Suchtgift oder die missbrauchten Suchtgifte und die Einnahmeform,
 - 3. gegebenenfalls sonstige missbräuchlich verwendete Substanzen,
@@ -332,7 +313,7 @@ Grund zur Annahme eines Suchtgiftmißbrauchs, so hat die Stellungskommisssion od
 <!-- {"label":"§ 24b","id":"NOR40176827","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Meldungen an das bundesweite Substitutionsregister**
-§ 24b. (1) Dem bundesweiten Substitutionsregister sind von der Bezirksverwaltungsbehörde als Gesundheitsbehörde alle Personen zu melden, die sich wegen ihrer Gewöhnung an Suchtgift einer Substitutionsbehandlung unterziehen. Die Meldung hat in der von der Bundesministerin für Gesundheit, Familie und Jugend vorgegebenen Form zu erfolgen und zu enthalten
+§ 24b. (1) Dem bundesweiten Substitutionsregister sind von der Bezirksverwaltungsbehörde als Gesundheitsbehörde alle Personen zu melden, die sich wegen ihrer Gewöhnung an Suchtgift einer Substitutionsbehandlung unterziehen. Die Meldung hat in der vom Bundesminister oder von der Bundesministerin für Gesundheit vorgegebenen Form zu erfolgen und zu enthalten
 - 1. die zur Identifikation des Behandelten erforderlichen Daten (Vorname, Familienname, Geschlecht, Geburtsdatum, Geburtsort, Staatsbürgerschaft, Meldeadresse),
 - 2. die zur Identifikation und Kontaktierung des behandelnden Arztes erforderlichen Daten (Vorname, Familienname, Anschrift der Ordination, Krankenanstalt oder sonstigen Einrichtung),
 - 3. den Beginn und
@@ -350,13 +331,13 @@ für statistische und wissenschaftliche Analysen und Untersuchungen über die Su
 <!-- {"label":"§ 24c","id":"NOR40176828","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Meldungen und Übermittlungen betreffend suchtgiftbezogene Todesfälle**
-§ 24c. (1) Dem Bundesministerium für Gesundheit, Familie und Jugend sind unverzüglich zu melden oder übermitteln
+§ 24c. (1) Dem Bundesministerium für Gesundheit sind unverzüglich zu melden oder übermitteln
 - 1. vom Bundesministerium für Inneres die ihm bekannt gewordenen Todesfälle, bei denen Hinweise vorliegen, dass der Tod in einem unmittelbaren oder mittelbaren kausalen Zusammenhang mit dem Konsum von Suchtmitteln steht,
 - 2. eine Gleichschrift des Ergebnisses der Leichenbeschau oder im Falle einer Obduktion des Befundes und Gutachtens samt den Ergebnissen einer allfälligen chemisch-toxikologischen Untersuchung, wenn der Todesfall in einem unmittelbaren oder mittelbaren kausalen Zusammenhang mit dem Konsum von Suchtmitteln steht,
 - a) vom Leiter der Universitätseinheit für gerichtliche Medizin oder dem Sachverständigen aus dem Fachgebiet der Gerichtsmedizin, der kein Angehöriger des wissenschaftlichen Personals einer solchen Einrichtung ist, die oder der eine Leichenbeschau oder Obduktion nach den Bestimmungen der Strafprozessordnung vornimmt,
 - b) vom Leiter der Einrichtung, die eine Leichenbeschau oder Obduktion nach den sanitätspolizeilichen Bestimmungen oder eine Obduktion nach den Bestimmungen des Krankenanstaltenrechts vornimmt,
 - 3. von der Statistik Österreich eine Gleichschrift des Totenbeschauscheins, wenn sich daraus ein Hinweis ergibt, dass der Todesfall in einem unmittelbaren oder mittelbaren kausalen Zusammenhang mit dem Konsum von Suchtmitteln steht.
-(2) Die Meldung gemäß Abs. 1 Z 1 hat in der von der Bundesministerin für Gesundheit, Familie und Jugend im Einvernehmen mit dem Bundesminister für Inneres vorgegebenen Form zu erfolgen und alle vorliegenden, für den in § 24 Z 3 genannten Zweck in Betracht kommenden Hinweise zu enthalten, insbesondere
+(2) Die Meldung gemäß Abs. 1 Z 1 hat in der vom Bundesminister oder von der Bundesministerin für Gesundheit im Einvernehmen mit dem Bundesminister oder der Bundesministerin für Inneres vorgegebenen Form zu erfolgen und alle vorliegenden, für den in § 24 Z 3 genannten Zweck in Betracht kommenden Hinweise zu enthalten, insbesondere
 - 1. die zur Identifizierung der verstorbenen Person erforderlichen Daten (Vorname, Familienname, Geschlecht, Geburtsdatum, Geburtsort, Staatsbürgerschaft, Meldeadresse),
 - 2. den Tag und Ort des Todes,
 - 3. den Tag und Ort der Auffindung des Verstorbenen,
@@ -375,30 +356,27 @@ für statistische und wissenschaftliche Analysen und Untersuchungen über die Su
 <!-- {"label":"§ 24d","id":"NOR40176829","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Datenverwendung für statistische und wissenschaftliche Untersuchungen**
-§ 24d. Das Bundesministerium für Gesundheit, Familie und Jugend darf die ihm gemäß den §§ 24a, 24b oder 24c gemeldeten Daten zum Zweck der Gewinnung von Erkenntnissen über den missbräuchlichen Umgang mit Suchtmitteln, die Durchführung gesundheitsbezogener Maßnahmen bei Suchtgiftmissbrauch einschließlich der Substitutionsbehandlung und die mit dem Konsum von Suchtgift im Zusammenhang stehenden Todesfälle für statistische und wissenschaftliche Analysen und Untersuchungen, die keine personenbezogenen Ergebnisse zum Ziel haben, verwenden. § 46 Abs. 5 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, ist anzuwenden.
+§ 24d. Das Bundesministerium für Gesundheit darf die ihm gemäß den §§ 24a, 24b oder 24c gemeldeten Daten zum Zweck der Gewinnung von Erkenntnissen über den missbräuchlichen Umgang mit Suchtmitteln, die Durchführung gesundheitsbezogener Maßnahmen bei Suchtgiftmissbrauch einschließlich der Substitutionsbehandlung und die mit dem Konsum von Suchtgift im Zusammenhang stehenden Todesfälle für statistische und wissenschaftliche Analysen und Untersuchungen, die keine personenbezogenen Ergebnisse zum Ziel haben, verwenden. § 46 Abs. 5 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, ist anzuwenden.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40176830","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Einrichtung und Betrieb des Suchtmittelregisters und des bundesweiten Substitutionsregisters**
-§ 25. (1) Das Bundesministerium für Gesundheit, Familie und Jugend hat das Suchtmittelregister und das bundesweite Substitutionsregister jeweils als elektronisches Register einzurichten und zu betreiben und ist Auftraggeber und Betreiber dieser Register. Das Bundesministerium für Gesundheit, Familie und Jugend hat im Hinblick auf die im § 24 Z 1 und 2 genannten Zwecke
-- 1. die nach § 24a Abs. 2 und Abs. 3 Z 1 bis 4 und 6 bis 8 gemeldeten Daten in das Suchtmittelregister,
+§ 25. (1) Das Bundesministerium für Gesundheit hat das Suchtmittelregister und das bundesweite Substitutionsregister jeweils als elektronisches Register einzurichten und zu betreiben und ist Auftraggeber und Betreiber dieser Register. Das Bundesministerium für Gesundheit hat im Hinblick auf die im § 24 Z 1 bis 2 genannten Zwecke
+- 1. die nach § 24a Abs. 2 und 2a sowie Abs. 3 Z 1 bis 4 und 6 bis 8 gemeldeten Daten in das Suchtmittelregister,
 - 2. die nach § 24b Abs. 1 gemeldeten Daten in das bundesweite Substitutionsregister
 einzutragen und für Zwecke der Auskunfterteilung gemäß § 26 evident zu halten. Soweit Daten ausschließlich für statistische und wissenschaftliche Untersuchungen erforderlich sind (§ 24a Abs. 3 Z 5, § 24b Abs. 2), sind diese unmittelbar nach erfolgter Meldung in das Statistik-Register (Abs. 14) überzuführen und ist jeder direkte oder indirekte Personenbezug aus dem Suchtmittelregister oder dem bundesweiten Substitutionsregister zu löschen.
-(2) Das Bundesministerium für Gesundheit, Familie und Jugend kann das Suchtmittelregister oder das bundesweite Substitutionsregister jeweils in Form eines Informationsverbundsystems (§ 4 Z 13 des Datenschutzgesetzes 2000) einrichten und betreiben (Abs. 3 und 4) und ist auch in diesem Fall Auftraggeber und Betreiber der Register. Im Fall des Informationsverbundes sind weitere Auftraggeber jene Behörden oder Gerichte, die dem Register Daten online überlassen oder daraus Daten online abfragen. Das sind
+(2) Das Bundesministerium für Gesundheit kann das Suchtmittelregister oder das bundesweite Substitutionsregister jeweils in Form eines Informationsverbundsystems (§ 4 Z 13 des Datenschutzgesetzes 2000) einrichten und betreiben (Abs. 3 und 4) und ist auch in diesem Fall Auftraggeber und Betreiber der Register. Im Fall des Informationsverbundes sind weitere Auftraggeber jene Behörden, die dem Register Daten online überlassen oder daraus Daten online abfragen. Das sind
 - 1. hinsichtlich des Suchtmittelregisters
-  - a) die Staatsanwaltschaften und Gerichte bezüglich der Daten gemäß § 24a Abs. 1 Z 1 bis 4,
-  - b) die Bezirksverwaltungsbehörden als Gesundheitsbehörden bezüglich der Daten gemäß § 24a Abs. 3;
+  - a) die Bezirksverwaltungsbehörden als Verwaltungsstrafbehörden bezüglich der Daten gemäß § 24a Abs. 2a, und
+  - b) die Bezirksverwaltungsbehörden als Gesundheitsbehörden bezüglich der Daten gemäß § 24a Abs. 2 und 3,
 - 2. hinsichtlich des bundesweiten Substitutionsregisters die Bezirksverwaltungsbehörden als Gesundheitsbehörden bezüglich der Daten gemäß § 24b.
 Das Bundesministerium für Gesundheit, Familie und Jugend trifft für alle Auftraggeber die Meldepflicht gemäß den §§ 17f des Datenschutzgesetzes 2000, die Wahrnehmung der Informationspflichten und der Rechte Betroffener gemäß §§ 24ff des Datenschutzgesetzes 2000 sowie, unbeschadet der Verantwortung auch des jeweiligen Auftraggebers gemäß Z 1 oder 2, die Verantwortung hinsichtlich der für die Datenanwendung gemäß § 6 Abs. 1 des Datenschutzgesetzes geltenden Grundsätze.
-(3) Die Bundesministerin für Gesundheit, Familie und Jugend kann mit Verordnung bestimmen:
-- 1. die Online-Überlassung der Daten gemäß § 24a Abs. 1 Z 1 bis 5 durch die meldepflichtigen Behörden und Gerichte, hinsichtlich der Daten nach § 24a Abs. 1 Z 1 bis 4 im Einvernehmen mit jenem Bundesminister, dessen Wirkungsbereich die Vollziehung der Meldepflicht jeweils unterliegt,
-- 2. die Online-Überlassung der Daten gemäß § 24a Abs. 3 oder 24b durch die meldepflichtigen Bezirksverwaltungsbehörden als Gesundheitsbehörden.
-(4) Die Bundesministerin für Gesundheit, Familie und Jugend kann, in den Fällen der Z 1 im Einvernehmen mit der Bundesministerin für Justiz, mit Verordnung bestimmen, dass die Übermittlung von Daten aus dem
-- 1. Suchtmittelregister an die Staatsanwaltschaften und Gerichte gemäß § 26 Abs. 2 Z 1,
-- 2. bundesweiten Substitutionsregister an die Bezirksverwaltungsbehörden als Gesundheitsbehörden gemäß § 26 Abs. 4,
-dadurch erfolgt, dass den Behörden oder Gerichten der Online-Zugriff auf die im betreffenden Register gespeicherten Daten gewährt wird (Online-Abfrage).
-(5) Der Online-Zugriff darf den Staatsanwaltschaften, Gerichten oder Bezirksverwaltungsbehörden als Gesundheitsbehörden auf das Suchtmittelregister oder den Bezirksverwaltungsbehörden als Gesundheitsbehörden auf das bundesweite Substitutionsregister nur unter der Voraussetzung eingeräumt werden, dass die betreffende Behörde oder das Gericht
+(3) Das Bundesministerium für Gesundheit kann die Online-Überlassung der Daten
+- 1. gemäß § 24a Abs. 2a durch die meldepflichtigen Bezirksverwaltungsbehörden als Verwaltungsstrafbehörden,
+- 2. gemäß § 24a Abs. 3 oder § 24b durch die meldepflichtigen Bezirksverwaltungsbehörden als Gesundheitsbehörden bestimmen.
+(4) Das Bundesministerium für Gesundheit kann bestimmen, dass die Übermittlung von Daten aus den in Abs. 1 genannten Registern an die Bezirksverwaltungsbehörden als Gesundheitsbehörden (§ 26 Abs. 2 Z 1, Abs. 4) dadurch erfolgt, dass den Behörden der Online-Zugriff auf die im betreffenden Register gespeicherten Daten gewährt wird (Online-Abfrage).
+(5) Der Online-Zugriff darf den Bezirksverwaltungsbehörden als Gesundheitsbehörden auf das Suchtmittelregister oder auf das bundesweite Substitutionsregister nur unter der Voraussetzung eingeräumt werden, dass die betreffende Behörde
 - 1. sämtliche Anforderungen an die Identifikation, Authentifizierung und Autorisierung (Abs. 6) der Person, die die online Daten überlassen oder abfragen soll, nachgewiesen hat,
 - 2. den Namen und die Rolle der Person, die online Daten überlässt oder abfragt, und den Zeitpunkt des Online-Vorgangs mitprotokolliert,
 - 3. die Online-Überlassung oder Online-Abfrage erst nach eindeutiger Identifikation jener Person, deren Daten überlassen oder abgefragt werden, auf Grund eines bereichsspezifischen Personenkennzeichens (§§ 9 und 13 Abs. 2 des EGovernment-Gesetzes, BGBl. I Nr. 10/2004) erfolgt.
@@ -406,28 +384,25 @@ dadurch erfolgt, dass den Behörden oder Gerichten der Online-Zugriff auf die im
 - 1. Identifikation der Vorgang gemäß § 2 Abs. Z 4 E-GovG,
 - 2. Authentifizierung der Vorgang gemäß § 2 Abs. Z 6 E-GovG,
 - 3. Autorisierung das von der auf das Suchtmittelregister oder das bundesweite Substitutionsregister zugriffsberechtigten Behörde oder Stelle, die der zugreifenden Person Zugriffsrechte auf bestimmte Datenanwendungen einräumt, für den Zugriff auf das betreffende Register bestätigte Rechteprofil der zugreifenden Person.
-(7) Die Bundesministerin für Gesundheit, Familie und Jugend hat sicherzustellen, dass
+(7) Der Bundesminister oder die Bundesministerin für Gesundheit hat sicherzustellen, dass
 - 1. alle durchgeführten Verwendungsvorgänge, wie insbesondere Dateneintragungen, änderungen, –zugriffe und abfragen, nachvollziehbar sind,
 - 2. ein Zugriff unbefugter Personen auf die Register und die darin erfassten Daten ausgeschlossen ist,
 - 3. Zugriffsberechtigungen zu den Registern nur in jenem Umfang gewährt werden, als dies für Zwecke der Überlassung von Daten oder des Zugriffs auf Daten notwendig ist, und
 - 4. Rollen festzulegen die sicherstellen, dass die auf das Register zugreifende Person nur zu den für den Zweck des Datenzugriffs relevanten Teilen des Registers Zugang erlangt.
 (8) Personen, die auf personenbezogene Daten zugreifen, haben sich von der Übereinstimmung zwischen der Person, über die Daten abgefragt werden sollen, und der Person, auf deren Daten im jeweiligen Register zugegriffen wird, zu überzeugen.
-(9) Das Bundesministerium für Gesundheit, Familie und Jugend darf den Behörden gemäß § 26 Abs. 1 Z 3 und 4 sowie den Behörden gemäß § 26 Abs. 1 Z 5 keinen Online-Zugriff auf das Suchtmittelregister einräumen. Es darf aber die Daten gemäß § 26 Abs. 2 Z 3 an die Behörden gemäß § 26 Abs. 1 Z 3 und 4 sowie die Daten gemäß § 26 Abs. 2 Z 4 an die Behörden gemäß § 26 Abs. 1 Z 5 auch online übermitteln, wenn sie das Vorliegen der im § 26 Abs. 1 Z 3 oder 4 oder 5 genannten Voraussetzungen im Einzelfall glaubhaft gemacht haben. Die Anforderungen der Abs. 5 bis 8 gelten auch in diesen Fällen.
-(10) Das Bundesministerium für Gesundheit, Familie und Jugend darf auf die direkt personenbezogenen Daten des Suchtmittelregisters und des bundesweiten Substitutionsregisters zugreifen, soweit dies
+(Anm.: Abs. 9 aufgehoben durch BGBl. I Nr. 144/2015)
+(10) Das Bundesministerium für Gesundheit darf auf die direkt personenbezogenen Daten des Suchtmittelregisters und des bundesweiten Substitutionsregisters zugreifen, soweit dies
 - 1. zur Wahrnehmung der Verantwortung hinsichtlich der für die Datenanwendung gemäß § 6 Abs. 1 des Datenschutzgesetzes 2000 geltenden Grundsätze oder der sich aus den §§ 24ff des Datenschutzgesetzes 2000 ergebenden Informationspflichten oder Rechte Betroffener, oder,
-- 2. im Falle des bundesweiten Substitutionsregisters, zur Datenübermittlung im Rahmen eines Ersuchens der gemäß § 26 Abs. 4 berechtigten Bezirksverwaltungsbehörde als Gesundheitsbehörde erforderlich ist.
+- 2. , zur Datenübermittlung im Rahmen eines Ersuchens der gemäß § 26 Abs. 2 Z 1 und Abs. 4 berechtigten Bezirksverwaltungsbehörde als Gesundheitsbehörde erforderlich ist,
+- 3. im Falle der Meldungen gemäß § 24a Abs. 2a zur Vollziehung der den Verkehr und die Gebarung mit Suchtmitteln und Drogenausgangsstoffen regelnden Vorschriften erforderlich ist.
 Die Absätze 5 bis 8 sind anzuwenden.
-(11) Das Bundesministerium für Gesundheit, Familie und Jugend hat, soweit Abs. 12 nicht anderes bestimmt, die eine bestimmte Person betreffenden Daten längstens nach Ablauf von fünf Jahren, soweit es sich um Daten gemäß § 24a Abs. 3 handelt, längstens nach Ablauf von einem Jahr ab Einlangen der Daten aus dem Suchtmittelregister zu löschen.
-(12) Das Bundesministerium für Gesundheit, Familie und Jugend hat nach Einlangen einer Meldung, dass
-- 1. von der Verfolgung einer Person endgültig zurückgetreten,
-- 2. das Strafverfahren endgültig eingestellt, oder
-- 3. eine Person vom Verdacht einer Straftat nach diesem Bundesgesetz freigesprochen worden ist,
-die sich auf dieses Verfahren beziehenden, diese bestimmte Person betreffenden Daten unverzüglich aus dem Suchtmittelregister zu löschen.
-(13) Das Bundesministerium für Gesundheit, Familie und Jugend hat
+(11) Das Bundesministerium für Gesundheit hat die eine bestimmte Person betreffenden Daten längstens nach Ablauf von fünf Jahren ab Einlangen der Daten aus dem Suchtmittelregister zu löschen.
+(Anm.: Abs. 12 aufgehoben durch BGBl. I Nr. 144/2015)
+(13) Das Bundesministerium für Gesundheit hat
 - 1. nach Einlangen einer Meldung, wonach die Behandlung einer Person bei einem Arzt beendet worden ist, oder
 - 2. nach Bekanntwerden des Todes der Behandelten,
 die diesen Behandelten betreffenden Daten aus dem bundesweiten Substitutionsregister zu löschen. Die Löschung hat im Fall der Z 1 längstens nach Ablauf von sechs Monaten ab Einlangen der Meldung über die Beendigung der Behandlung zu erfolgen, sofern nicht innerhalb dieser Frist eine Meldung einlangt, dass die Behandlung durch einen anderen Arzt fortgesetzt wird. Im Fall der Z 2 sind die Daten unverzüglich nach Bekanntwerden des Todes des Behandelten zu löschen.
-(14) Die Verpflichtung zur Löschung gemäß Abs. 11 bis 13 besteht nicht, soweit die Daten für die Auswertung gemäß § 24d erforderlich sind und ausschließlich in pseudonymisierter Form verarbeitet werden. Zu diesem Zweck ist ein eigenes Statistik-Register mit ausschließlich pseudonymisierten Daten zu führen, in das die Daten der Register gemäß §§ 24a und 24b nach der Ersetzung der Identifikationsdaten durch das nicht-rückführbar verschlüsselte bereichsspezifische Personenkennzeichen des Eingetragenen zu übernehmen sind. Nicht der Pseudonymisierung unterliegen das Geschlecht, Geburtsjahr, der Geburtsstaat, die Staatsbürgerschaft und der Bezirk, in dem der Eingetragene gemeldet ist. Das Bundesministerium für Gesundheit, Familie und Jugend hat für alle Auswertungen aus dem Statistik-Register eigens einen Dienstleister heranzuziehen, dem unter keinen Umständen Zugriff auf die Register gemäß §§ 24a oder 24b eingeräumt werden darf. Der Dienstleister stellt dem Bundesministerium für Gesundheit, Familie und Jugend ausschließlich die anonymisierten Auswertungsergebnisse zur Verfügung.
+(14) Die Verpflichtung zur Löschung gemäß Abs. 11 bis 13 besteht nicht, soweit die Daten für die Auswertung gemäß § 24d erforderlich sind und ausschließlich in pseudonymisierter Form verarbeitet werden. Zu diesem Zweck ist ein eigenes Statistik-Register mit ausschließlich pseudonymisierten Daten zu führen, in das die Daten der Register gemäß §§ 24a und 24b nach der Ersetzung der Identifikationsdaten durch das nicht-rückführbar verschlüsselte bereichsspezifische Personenkennzeichen des Eingetragenen zu übernehmen sind. Nicht der Pseudonymisierung unterliegen das Geschlecht, Geburtsjahr, der Geburtsstaat, die Staatsbürgerschaft und der Bezirk, in dem der Eingetragene gemeldet ist. Das Bundesministerium für Gesundheit hat für alle Auswertungen aus dem Statistik-Register eigens einen Dienstleister heranzuziehen, dem unter keinen Umständen Zugriff auf die Register gemäß §§ 24a oder 24b eingeräumt werden darf. Der Dienstleister stellt dem Bundesministerium für Gesundheit ausschließlich die anonymisierten Auswertungsergebnisse zur Verfügung.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40176842","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
@@ -456,7 +431,7 @@ gesundheitsbezogenen Maßnahme bedarf,
 <!-- {"label":"§ 26a","id":"NOR40176832","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Information**
-§ 26a. Die Bundesministerin für Gesundheit, Familie und Jugend hat für die Bereitstellung einer nationalen Kontaktstelle im Informationsnetz der Europäischen Beobachtungsstelle für Drogen und Drogensucht sowie für die hinsichtlich der Gesundheit der Bevölkerung erforderliche Information auf dem Gebiet der Suchtprävention einschließlich der Information über die Beratungs- und Betreuungseinrichtungen Sorge zu tragen.
+§ 26a. Der Bundesminister oder die Bundesministerin für Gesundheit hat für die Bereitstellung einer nationalen Kontaktstelle im Informationsnetz der Europäischen Beobachtungsstelle für Drogen und Drogensucht sowie für die hinsichtlich der Gesundheit der Bevölkerung erforderliche Information auf dem Gebiet der Suchtprävention einschließlich der Information über die Beratungs- und Betreuungseinrichtungen Sorge zu tragen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40093183","since":"2008-01-01","amended_by":"BGBl. I Nr. 110/2007"} -->
@@ -481,7 +456,7 @@ ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagess�
 <!-- {"label":"§ 28","id":"NOR40176833","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Vorbereitung von Suchtgifthandel**
-§ 28. (1) Wer vorschriftswidrig Suchtgift in einer die Grenzmenge (§ 28b) übersteigenden Menge mit dem Vorsatz erwirbt, besitzt oder befördert, dass es in Verkehr gesetzt werde, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Ebenso ist zu bestrafen, wer die in § 27 Abs. 1 Z 2 genannten Pflanzen zum Zweck der Gewinnung einer solchen Menge Suchtgift anbaut.
+§ 28. (1) Wer vorschriftswidrig Suchtgift in einer die Grenzmenge (§ 28b) übersteigenden Menge mit dem Vorsatz erwirbt, besitzt oder befördert, dass es in Verkehr gesetzt werde, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Ebenso ist zu bestrafen, wer die in § 27 Abs. 1 Z 2 genannten Pflanzen zum Zweck der Gewinnung einer solchen Menge Suchtgift mit dem Vorsatz anbaut, dass dieses in Verkehr gesetzt werde.
 (2) Mit Freiheitsstrafe bis zu fünf Jahren ist zu bestrafen, wer die Straftat nach Abs. 1 in Bezug auf Suchtgift in einer das Fünfzehnfache der Grenzmenge (§ 28b) übersteigenden Menge (großen Menge) begeht.
 (3) Mit Freiheitsstrafe von einem Jahr bis zu zehn Jahren ist zu bestrafen, wer die Straftat nach Abs. 1 als Mitglied einer kriminellen Vereinigung begeht.
 (4) Unter den in § 27 Abs. 5 genannten Voraussetzungen ist der Täter jedoch im Fall des Abs. 1 nur mit Freiheitsstrafe bis zu einem Jahr, im Fall des Abs. 2 nur mit Freiheitsstrafe bis zu drei Jahren und im Fall des Abs. 3 nur mit Freiheitsstrafe bis zu fünf Jahren zu bestrafen.
@@ -506,7 +481,7 @@ ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagess�
 <!-- {"label":"§ 28b","id":"NOR40176834","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Grenzmenge für Suchtgifte**
-§ 28b. Die Bundesministerin für Gesundheit, Familie und Jugend hat im Einvernehmen mit der Bundesministerin für Justiz mit Verordnung für die einzelnen Suchtgifte, bezogen auf die Reinsubstanz des Wirkstoffes, die Untergrenze jener Menge festzusetzen, die geeignet ist, in großem Ausmaß eine Gefahr für das Leben oder die Gesundheit von Menschen herbeizuführen (Grenzmenge). Dabei ist auch auf die Eignung von Suchtgiften, Gewöhnung hervorzurufen, sowie auf das Gewöhnungsverhalten von an einer solchen Sucht Erkrankten Bedacht zu nehmen.
+§ 28b. Der Bundesminister oder die Bundesministerin für Gesundheit hat im Einvernehmen mit dem Bundesminister oder der Bundesministerin für Justiz mit Verordnung für die einzelnen Suchtgifte, bezogen auf die Reinsubstanz des Wirkstoffes, die Untergrenze jener Menge festzusetzen, die geeignet ist, in großem Ausmaß eine Gefahr für das Leben oder die Gesundheit von Menschen herbeizuführen (Grenzmenge). Dabei ist auch auf die Eignung von Suchtgiften, Gewöhnung hervorzurufen, sowie auf das Gewöhnungsverhalten von an einer solchen Sucht Erkrankten Bedacht zu nehmen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40093187","since":"2008-01-01","amended_by":"BGBl. I Nr. 110/2007"} -->
@@ -543,7 +518,7 @@ enthalten, sofern es sich nicht um eine die Grenzmenge (§ 31b) übersteigende M
 <!-- {"label":"§ 31b","id":"NOR40176835","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Grenzmenge für psychotrope Stoffe**
-§ 31b. Die Bundesministerin für Gesundheit, Familie und Jugend hat im Einvernehmen mit der Bundesministerin für Justiz mit Verordnung für die einzelnen psychotropen Stoffe, bezogen auf die Reinsubstanz des Wirkstoffes, die Untergrenze jener Menge festzusetzen, die geeignet ist, in großem Ausmaß eine Gefahr für das Leben oder die Gesundheit von Menschen herbeizuführen (Grenzmenge). § 28b zweiter Satz gilt dem Sinn nach.
+§ 31b. Der Bundesminister oder die Bundesministerin für Gesundheit hat im Einvernehmen mit dem Bundesminister oder der Bundesministerin für Justiz mit Verordnung für die einzelnen psychotropen Stoffe, bezogen auf die Reinsubstanz des Wirkstoffes, die Untergrenze jener Menge festzusetzen, die geeignet ist, in großem Ausmaß eine Gefahr für das Leben oder die Gesundheit von Menschen herbeizuführen (Grenzmenge). § 28b zweiter Satz gilt dem Sinn nach.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40093191","since":"2008-01-01","amended_by":"BGBl. I Nr. 110/2007"} -->
@@ -652,7 +627,7 @@ und der Vollzug der Freiheitsstrafe geboten erscheint, um den Verurteilten von d
 - 2. der Rechtsbrecher nicht Anspruch auf entsprechende Leistungen auf Grund von Gesetzen der Länder oder aus einer gesetzlichen Sozialversicherung hat und
 - 3. durch die Verpflichtung zur Zahlung der Kosten sein Fortkommen erschwert würde.
 (2) Der Bund trägt die Kosten jedoch nur bis zu dem Ausmaß, in dem die Versicherungsanstalt öffentlich Bediensteter für die Kosten aufkäme, wenn der Rechtsbrecher in der Krankenversicherung öffentlich Bediensteter versichert wäre. Anstelle des Behandlungsbeitrags (§ 63 Abs. 4 des Beamten-Kranken- und Unfallversicherungsgesetzes, BGBl. Nr. 200/1967) ist dem Rechtsbrecher für die Kosten der Maßnahme ein Pauschalkostenbeitrag aufzuerlegen, soweit dadurch nicht der zu einer einfachen Lebensführung notwendige Unterhalt des Rechtsbrechers und der Personen, zu deren Unterhalt er verpflichtet ist, gefährdet wäre. Für die Bemessung des Kostenbeitrags gilt § 381 Abs. 3 und Abs. 5 StPO sinngemäß mit der Maßgabe, dass die Art der Maßnahme, deren Notwendigkeit, ihre Dauer und Erfolg sowie im Fall des § 39 auch ein dem Verurteilten auferlegter Kostenersatz angemessen zu berücksichtigen sind.
-(3) Die Bundesministerin für Justiz kann mit Einrichtungen und Vereinigungen gemäß § 15 über die Höhe der nach Abs. 1 vom Bund zu übernehmenden Kosten Verträge nach bürgerlichem Recht abschließen. Die Vereinbarung von Pauschalbeträgen ist zulässig. Die Bundesministerin für Justiz kann die Grundsätze der Pauschalierung im Einvernehmen mit der Bundesministerin für Gesundheit, Familie und Jugend mit Verordnung festlegen. Dabei ist insbesondere das Betreuungsangebot der Einrichtung oder Vereinigung zu berücksichtigen.
+(3) Der Bundesminister oder die Bundesministerin für Justiz kann mit Einrichtungen und Vereinigungen gemäß § 15 über die Höhe der nach Abs. 1 vom Bund zu übernehmenden Kosten Verträge nach bürgerlichem Recht abschließen. Die Vereinbarung von Pauschalbeträgen ist zulässig. Der Bundesminister oder die Bundesministerin für Justiz kann die Grundsätze der Pauschalierung im Einvernehmen mit dem Bundesminister oder der Bundesministerin für Gesundheit mit Verordnung festlegen. Dabei ist insbesondere das Betreuungsangebot der Einrichtung oder Vereinigung zu berücksichtigen.
 (4) Die vom Bund zu übernehmenden Kosten hat das Gericht, das im Fall des § 35 im Ermittlungsverfahren zuständig wäre, das Strafverfahren nach § 37 vorläufig eingestellt, die Weisung im Sinne des Abs. 1 oder nach § 173 Abs. 5 Z 9 StPO erteilt oder den Strafvollzug nach § 39 aufgeschoben hat, mit Beschluss zu bestimmen und anzuweisen. Gegen diesen Beschluss steht dem Beschuldigten (Verurteilten), der Staatsanwaltschaft und der Einrichtung oder Vereinigung die binnen 14 Tagen einzubringende Beschwerde an das übergeordnete Gericht zu.
 
 ## § 42
@@ -683,43 +658,56 @@ und der Vollzug der Freiheitsstrafe geboten erscheint, um den Verurteilten von d
 - 2. den §§ 15 Abs. 5 erster Satz oder 16 Abs. 5 hinsichtlich der Verschwiegenheitspflicht, oder
 - 3. den §§ 18 oder 20 oder 25 Abs. 8 oder 26 Abs. 5 zuwiderhandelt,
 begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung.
-(2) Wer der VO (EG) Nr. 273/2004 zuwiderhandelt, indem er
-- 1. der Meldepflicht gemäß Art. 3 Abs. 1 nicht vor in Verkehrbringen eines Drogenausgangsstoffes der Kategorie 1 oder 2 des Anhangs I nachkommt,
-- 2. entgegen Art. 3 Abs. 2 einen Drogenausgangsstoff der Kategorie 1 des Anhangs I ohne Erlaubnis oder ohne Sondererlaubnis besitzt oder in Verkehr bringt,
-- 3. entgegen Art. 3 Abs. 3 einen Drogenausgangsstoff der Kategorie 1 des Anhangs I an Unbefugte abgibt,
-- 4. entgegen Art. 3 Abs. 6 einen Drogenausgangsstoff der Kategorie 2 des Anhangs ohne Registrierung oder ohne Sonderregistrierung in Verkehr bringt,
-- 5. die Dokumentationspflicht gemäß Art. 4 hinsichtlich der Kundenerklärung verletzt,
-- 6. die Dokumentationspflicht gemäß Art. 5 hinsichtlich eines Vorgangs, der zum In-Verkehr-Bringen eines Drogenausgangsstoffes der Kategorie 1 oder 2 des Anhangs I führt, verletzt,
-- 7. die Kennzeichnungspflicht gemäß Art. 7 hinsichtlich eines Drogenausgangsstoffes der Kategorie 1 oder 2 des Anhangs I verletzt,
-- 8. die Meldepflicht gemäß Art. 8 Abs. 1 hinsichtlich ungewöhnlicher Bestellungen von Drogenausgangsstoffen verletzt,
-- 9. die Auskunftspflicht gemäß Art. 8 Abs. 2 in Verbindung mit Art. 17 oder 19 der Verordnung (EG) Nr. 1277/2005 über Vorgänge mit Drogenausgangsstoffen verletzt,
+(2) Wer der Verordnung (EG) Nr. 273/2004 zuwiderhandelt, indem er
+- 1. entgegen Art. 3 Abs. 1 dem Bundesministerium für Gesundheit keinen Verantwortlichen benennt, obwohl er beabsichtigt, einen Drogenausgangsstoff der Kategorie 1 des Anhangs I in Verkehr zu bringen,
+- 2. ohne dass die Voraussetzungen gemäß Art. 6 vorliegen, entgegen Art. 3 Abs. 1 dem Bundesministerium für Gesundheit keinen Verantwortlichen benennt, obwohl er beabsichtigt, einen Drogenausgangsstoff der Kategorie 2 des Anhangs I in Verkehr zu bringen,
+- 3. entgegen Art. 3 Abs. 2 einen Drogenausgangsstoff der Kategorie 1 des Anhangs I ohne Erlaubnis oder ohne Sondererlaubnis besitzt oder in Verkehr bringt,
+- 4. entgegen Art. 3 Abs. 3 einen Drogenausgangsstoff der Kategorie 1 des Anhangs I an eine Person abgibt, die nicht über eine Erlaubnis zum Besitz dieses Drogenausgangsstoffes verfügt oder keine Kundenerklärung nach Art. 4 Abs. 1 unterzeichnet hat,
+- 5. entgegen Art. 3 Abs. 6 ohne vorherige Registrierung oder Sonderregistrierung einen Drogenausgangsstoff der Kategorie 2 des Anhangs I in Verkehr bringt,
+- 6. entgegen Art. 3 Abs. 6 ohne vorherige Registrierung oder Sonderregistrierung einen Drogenausgangsstoff der Unterkategorie 2A des Anhangs I zur Verwendung in Besitz nimmt,
+- 7. entgegen Art. 3 Abs. 6a einen Drogenausgangsstoff der Unterkategorie 2A des Abhangs I an eine Person abgibt, die nicht beim Bundesministerium für Gesundheit registriert ist oder die keine Kundenerklärung nach Art. 4 Abs. 1 unterzeichnet hat,
+- 8. bei der Belieferung mit einem Drogenausgangsstoff der Kategorie 1 oder 2 des Anhangs I
+  - a) keine Kundenerklärung gemäß Art. 4 Abs. 1 oder 2 einholt oder
+  - b) eine Kundenerklärung gemäß Art. 4 Abs. 2 akzeptiert, ohne dass die Voraussetzungen dafür vorliegen,
+- 9. hinsichtlich Drogenausgangsstoffen der Kategorie 1 des Anhangs 1 Transportvorgänge entgegen Art. 4 Abs. 3 veranlasst
+- 10. die Dokumentationspflicht gemäß Art. 5 hinsichtlich eines Vorgangs, der zum Inverkehrbringen eines Drogenausgangsstoffes der Kategorie 1 oder 2 des Anhangs I führt, verletzt,
+- 11. die Kennzeichnungspflicht gemäß Art. 7 hinsichtlich eines Drogenausgangsstoffes der Kategorie 1 oder 2 des Anhangs I verletzt,
+- 12. die Meldepflicht hinsichtlich ungewöhnlicher Bestellungen von Drogenausgangsstoffen gemäß Art. 8 Abs. 1 verletzt,
+- 13. die Auskunftspflicht über die Vorgänge mit Drogenausgangsstoffen gemäß Art. 8 Abs. 2 in Verbindung mit Art. 9 Abs. 1 der Delegierten Verordnung (EU) 2015/1011 verletzt oder dieser Auskunftspflicht entgegen Art. 10 Abs. 1 oder 3 der Durchführungsverordnung (EU) 2015/1013 nicht fristgerecht nachkommt,
+- 14. personenbezogene Daten entgegen Art. 8 Abs. 4 offenlegt,
 begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung.
 (3) Wer der Verordnung (EG) Nr. 111/2005 zuwiderhandelt, indem er
-- 1. die Dokumentationspflicht gemäß Art. 3 oder 4 im Zusammenhang mit der Einfuhr, Ausfuhr oder einem Vermittlungsgeschäft mit einem Drogenausgangsstoff verletzt,
+- 1. die Dokumentationspflicht gemäß Art. 3 oder 4 im Zusammenhang mit der Einfuhr oder Ausfuhr eines Drogenausgangsstoffes oder einem Vermittlungsgeschäft mit einem solchen verletzt,
 - 2. die Kennzeichnungspflicht gemäß Art. 5 hinsichtlich eines Drogenausgangsstoffes verletzt,
-- 3. entgegen Art. 6 in Verbindung mit Art. 5 Abs. 2 der Verordnung (EG) Nr. 1277/2005 einen Drogenausgangsstoff der Kategorie 1 des Anhangs ohne Erlaubnis ein- oder ausführt oder damit ein Vermittlungsgeschäft betreibt,
-- 4. entgegen Art. 7 Abs. 1 in Verbindung mit Art. 14 der Verordnung (EG) Nr. 1277/2005 einen Drogenausgangsstoff der Kategorie 2 des Anhangs ohne Registrierung ein- oder ausführt oder damit ein Vermittlungsgeschäft betreibt,
-- 5. entgegen Art. 7 Abs. 1 in Verbindung mit Art. 14 der Verordnung (EG) Nr. 1277/2005 einen Drogenausgangsstoff der Kategorie 3 des Anhangs ohne Registrierung ausführt,
-- 6. der Nachweispflicht gemäß Art. 8 Abs. 1 in Verbindung mit Art. 16 der Verordnung (EG) Nr. 1277/2005 im Zusammenhang mit der Durchfuhrkontrolle eines Drogenausgangsstoffes nicht nachkommt,
-- 7. die Meldepflicht gemäß Art. 9 Abs. 1 hinsichtlich ungewöhnlicher Bestellungen von Drogenausgangsstoffen verletzt,
-- 8. die Auskunftspflicht gemäß Art. 9 Abs. 2 in Verbindung mit Art. 18 oder 19 der Verordnung (EG) Nr. 1277/2005 über Aus-, Einfuhr- oder Vermittlungstätigkeiten mit Drogenausgangsstoffen verletzt,
-- 9. einen Drogenausgangsstoff entgegen Art. 12 in Verbindung mit Art. 5 Abs. 2 der Verordnung (EG) Nr. 1277/2005 ohne Ausfuhrgenehmigung ausführt,
+- 3. entgegen Art. 6 Abs. 1 einen Drogenausgangsstoff der Kategorie 1 des Anhangs ohne Erlaubnis ein- oder ausführt oder damit ein Vermittlungsgeschäft betreibt,
+- 4. entgegen Art. 7 Abs. 1 einen Drogenausgangsstoff der Kategorie 2 des Anhangs ohne Registrierung ein- oder ausführt oder damit ein Vermittlungsgeschäft betreibt,
+- 5. entgegen Art. 7 Abs. 1 einen Drogenausgangsstoff der Kategorie 3 des Anhangs ohne Registrierung ausführt,
+- 6. der Nachweispflicht gemäß Art. 8 Abs. 1 oder der Auskunftspflicht gemäß Art. 8 Abs. 1 der Delegierten Verordnung (EU) 2015/1011 im Zusammenhang mit der Durchfuhrkontrolle eines Drogenausgangsstoffes nicht nachkommt,
+- 7. die Meldepflicht hinsichtlich ungewöhnlicher Bestellungen oder Vorgänge gemäß Art. 9 Abs. 1 verletzt,
+- 8. die Auskunftspflicht betreffend die Ausfuhr und Einfuhr von Drogenausgangsstoffen sowie Vermittlungsgeschäfte mit solchen gemäß Art. 9 Abs. 2 in Verbindung mit Art. 9 Abs. 2 bis 5 der Delegierten Verordnung (EU) 2015/1011 verletzt oder dieser Auskunftspflicht entgegen Art. 10 Abs. 2 oder 3 der Durchführungsverordnung (EU) 2015/1013 nicht fristgerecht nachkommt,
+- 9. einen Drogenausgangsstoff entgegen Art. 12 ohne Ausfuhrgenehmigung ausführt,
 - 10. einen Drogenausgangsstoff der Kategorie 1 des Anhangs entgegen Art. 20 ohne Einfuhrgenehmigung einführt,
 begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung.
-(4) Wer der Verordnung (EG) Nr. 1277/2005 zuwiderhandelt, indem er
-- 1. der Meldepflicht gem. Art. 3 nicht vor Ein- oder Ausfuhr oder Tätigung eines Vermittlungsgeschäftes mit einem Drogenausgangsstoff der Kategorie 1 oder 2,
-- 2. der Auskunftspflicht an die zuständigen Behörden gemäß Art. 5,
-- 3. der Mitteilungspflicht gemäß Art. 15 oder
-- 4. der Mitwirkungspflicht gemäß Art. 27 im Rahmen des vereinfachten Ausfuhrverfahrens nicht nachkommt,
+(4) Wer der Delegierten Verordnung (EU) 2015/1011 zuwiderhandelt, indem er
+- 1. als Wirtschaftsbeteiligter entgegen Art. 3 Abs. 1 oder Art. 5 Abs. 1
+  - a) der Verpflichtung zur Änderungsmeldung in Bezug auf den verantwortlichen Beauftragten nicht nachkommt oder
+  - b) den verantwortlichen Beauftragten nicht mit der zur Erfüllung seiner Aufgaben erforderlichen Befugnis zur Vertretung und Entscheidung betraut,
+- 2. als verantwortlicher Beauftragter seinen Aufgaben gemäß Art. 3 oder Abs. 5 nicht nachkommt,
 begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung.
-(5) Wer eine Verwaltungsübertretung gemäß Abs. 1 bis 4 begeht, ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 36 300 Euro, im Nichteinbringungsfall mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Im Straferkenntnis gemäß Abs. 1 Z 1 kann auf den Verfall der den Gegenstand der strafbaren Handlung bildenden Sachen erkannt werden. In berücksichtigungswürdigen Fällen ist der Erlös der für verfallen erklärten Sachen dem Eigentümer auszufolgen.
+(4a) Wer der Durchführungsverordnung (EU) 2015/1013 zuwiderhandelt, indem er
+- 1. entgegen Art. 6 als Inhaber einer Erlaubnis gemäß Art. 6 Abs. 1 der Verordnung (EG) Nr. 111/2005 im Falle nachträglicher Änderungen hinsichtlich der im Erlaubnisantrag genannten Informationen seiner Verpflichtung zur Meldung der Änderungen nicht fristgerecht nachkommt,
+- 2. als Inhaber einer Erlaubnis gemäß Art. 6 Abs. 1 der Verordnung (EG) Nr. 111/2005 nach Ablauf ihrer Gültigkeit oder nach ihrem Widerruf entgegen Art. 7 Abs. 1 der Verpflichtung zur Rückgabe der Erlaubnis an das Bundesministerium für Gesundheit nicht nachkommt,
+- 3. als Ausführer von Drogenausgangsstoffen, für die eine Ausfuhrgenehmigung erforderlich ist, seiner Verpflichtung zur Aufbewahrung der Ausfuhrgenehmigung gemäß Art. 11 Abs. 2 oder seiner Verpflichtung zur Rückübermittlung der Ausfuhrgenehmigung gemäß Art. 11 Abs. 10 nicht nachkommt,
+- 4. als Einführer von Drogenausgangsstoffen, für die eine Einfuhrgenehmigung erforderlich ist, seiner Verpflichtung zur Rückübermittlung oder zur Aufbewahrung der Einfuhrgenehmigung gemäß Art. 11 Abs. 3 nicht nachkommt,
+begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung.
+(5) Wer eine Verwaltungsübertretung gemäß Abs. 1 bis 4a begeht, ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 36 300 Euro, im Nichteinbringungsfall mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Im Straferkenntnis gemäß Abs. 1 Z 1 kann auf den Verfall der den Gegenstand der strafbaren Handlung bildenden Sachen erkannt werden. In berücksichtigungswürdigen Fällen ist der Erlös der für verfallen erklärten Sachen dem Eigentümer auszufolgen.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40176839","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **6. Hauptstück**
 **Schluß-, Inkrafttretens- und Übergangsbestimmungen**
-§ 45. Soweit dieses Bundesgesetz auf andere Bundesgesetze oder unmittelbar anwendbare Rechtsakte der Europäischen Gemeinschaft verweist, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+§ 45. Soweit dieses Bundesgesetz auf andere Bundesgesetze oder unmittelbar anwendbare Rechtsakte der Europäischen Union verweist, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12141055","since":"1998-01-01"} -->
