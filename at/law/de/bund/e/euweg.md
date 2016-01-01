@@ -78,11 +78,11 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (5) Unionsbürger, die die förmliche Erklärung, wonach sie bei Wahlen zum Europäischen Parlament die Mitglieder im Sinne des Art. 23a B-VG wählen wollen, schriftlich widerrufen, sind aus der Europa-Wählerevidenz zu streichen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12015764","since":"1996-03-15"} -->
+<!-- {"label":"§ 6","id":"NOR40177112","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
 
 **Einsichtnahme in die Europa-Wählerevidenz**
 § 6. (1) In die Europa-Wählerevidenz kann jeder Unionsbürger Einsicht nehmen. Die in allgemeinen Vertretungskörpern der Europäischen Union vertretenen Parteien können sich überdies aus der Europa-Wählerevidenz an Ort und Stelle Abschriften selbst anfertigen oder nach Maßgabe der vorhandenen technischen Möglichkeiten auf ihre Kosten Kopien anfertigen lassen.
-(2) Die für die Einsichtnahme bestimmten Tagesstunden und die Bezeichnung der Amtsstelle, bei der Einsprüche gegen die Europa-Wählerevidenz eingebracht werden können, sowie den Wortlaut des Abs. 1 und des § 7 hat der Bürgermeister an der Amtstafel zu verlautbaren.
+(2) Die für die Einsichtnahme bestimmten Tagesstunden und die Bezeichnung der Amtsstelle, bei der Berichtigungsanträge gegen die Europa-Wählerevidenz eingebracht werden können, sowie den Wortlaut des Abs. 1 und des § 7 hat der Bürgermeister an der Amtstafel zu verlautbaren.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40152910","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
@@ -117,10 +117,10 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (3) Die Bestimmungen des § 7 Abs. 3 und 4 und des § 9 Abs. 2 und 3 sind anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40152914","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"§ 11","id":"NOR40177113","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
 
 **Behörden im Einspruchsverfahren**
-§ 11. Die gemäß § 9 mit dem Berichtigungsverfahren befassten, nach der Nationalrats-Wahlordnung 1992 - NRWO, BGBl. Nr. 471/1992, gebildeten Gemeindewahlbehörden und Bezirkswahlbehörden sind von ihren Vorsitzenden zur Entscheidung über die eingelangten Einsprüche mindestens einmal in jedem Kalendervierteljahr einzuberufen, sofern Berichtigungsanträge zur Entscheidung vorliegen.
+§ 11. (1) Die gemäß § 9 mit dem Berichtigungsverfahren befassten, nach der Nationalrats-Wahlordnung 1992 – NRWO, BGBl. Nr. 471/1992, gebildeten Gemeindewahlbehörden und Bezirkswahlbehörden sind von ihren Vorsitzenden zur Entscheidung über die eingelangten Einsprüche mindestens einmal in jedem Kalendervierteljahr einzuberufen, sofern Berichtigungsanträge zur Entscheidung vorliegen.
 (2) Wird eine erfasste Person aus der Europa-Wählerevidenz wegen Verlustes des Wahlrechts gestrichen, so ist sie hiervon binnen zwei Wochen ab dem Tag der Streichung zu verständigen.
 
 ## § 12
@@ -134,19 +134,17 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (Anm.: Abs. 5 bis 10 aufgehoben durch BGBl. I Nr. 28/2007)
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40104430","since":"2009-03-07","amended_by":"BGBl. I Nr. 11/2009"} -->
+<!-- {"label":"§ 13","id":"NOR40177114","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
 
 **Zentrale Europa-Wählerevidenz**
 § 13. (1) Der Bundesminister für Inneres ist ermächtigt, zum Zweck des Austausches von Informationen mit den nach den nationalen Rechtsordnungen der Mitgliedstaaten der Europäischen Union für den Informationsaustausch jeweils zuständigen Behörden eine zentrale Europa-Wählerevidenz zu führen. Der Informationsaustausch betrifft
 - 1. die Ausübung des Wahlrechts durch Österreicher mit Hauptwohnsitz in anderen Mitgliedstaaten der Europäischen Union,
 - 2. die Ausübung des Wahlrechts durch Unionsbürger mit Hauptwohnsitz in Österreich, die nicht die österreichische Staatsbürgerschaft haben.
-(2) Zu diesem Zweck haben die Gemeinden die Informationen gemäß Abs. 1 einmal jährlich zum Stichtag 31. Dezember, zusätzlich unmittelbar nach dem Stichtag einer Wahl zum Europäischen Parlament dem Land zu übermitteln. Sollten sich nach Abschluß der Wählerverzeichnisse (§ 22 EuWO) Änderungen in der Europa-Wählerevidenz ergeben, sind diese dem Land unverzüglich bekanntzugeben.
-(3) Gemeinden, die ihre Europa-Wählerevidenz automationsunterstützt führen oder hierfür bei Dienstleistungen im Datenverkehr andere Rechtsträger in Anspruch nehmen, haben diese Daten (Abs. 2) mittels maschinell lesbarer Datenträger oder im Weg der Datenfernverarbeitung zu übermitteln. Hierbei sind Informationen gemäß Abs. 1 als solche zu kennzeichnen.
-(4) Gemeinden, die ihre Europa-Wählerevidenz nicht automationsunterstützt führen und auch bei Dienstleistungen im Datenverkehr hierfür nicht andere Rechtsträger in Anspruch nehmen, haben die Daten der unter Abs. 1 Z 1 und Z 2 angeführten Personengruppen getrennt voneinander zu übermitteln.
-(5) Die Länder haben die Daten der Gemeinden dem Bundesminister für Inneres jeweils zum 15. Jänner, zusätzlich zu den sich aus Abs. 2 ergebenden Zeitpunkten mittels Datenfernverarbeitung zu übermitteln.
-(6) Der Datensatz einer erfassten Person in der zentralen Europa-Wählerevidenz hat sämtliche in § 1 Abs. 2 aufgezählten Daten zu enthalten. Die Auswählbarkeit dieser Daten aus der Gesamtmenge der gespeicherten Daten darf nur nach Namen oder Staatsangehörigkeit vorgesehen sein.
-(7) Der Bundesminister für Inneres hat allen nach den nationalen Rechtsordnungen der Mitgliedstaaten der Europäischen Union für den Informationsaustausch jeweils zuständigen Behörden rechtzeitig vor jeder Wahl zum Europäischen Parlament die in der Europa-Wählerevidenz gespeicherten Daten ihrer Staatsangehörigen im Weg des Bundesministeriums für europäische und internationale Angelegenheiten zu übermitteln. Darüber hinaus ist die Übermittlung von Daten einschließlich solcher an andere Mitgliedstaaten nur zum Zweck des Informationsaustausches gemäß Abs. 1 zulässig.
-(8) Die Daten der zentralen Europa-Wählerevidenz dürfen mit den Daten des zentralen Wählerevidenzregisters (§ 3 Abs. 4 des Wählerevidenzgesetzes 1973) verknüpft werden.
+(2) Zu diesem Zweck haben die Gemeinden die Informationen gemäß Abs. 1 einmal jährlich zum Stichtag 31. Dezember, spätestens am 15. Jänner, zusätzlich unmittelbar nach dem Stichtag einer Wahl zum Europäischen Parlament dem Bundesminister für Inneres mittels Datenfernverarbeitung zu übermitteln. Sollten sich nach Abschluss der Wählerverzeichnisse (§ 22 EuWO) Änderungen in der Europa-Wählerevidenz ergeben, sind diese dem Bundesminister für Inneres unverzüglich bekanntzugeben. Hierbei sind Informationen gemäß Abs. 1 als solche zu kennzeichnen.
+(3) Zur Überprüfung der Plausibilität und der Richtigkeit der Eintragungen dürfen die Gemeinden ihre Europa-Wählerevidenzen dem Bundesminister für Inneres überlassen, der als Dienstleister diese Daten für die jeweilige Gemeinde mit dem Zentralen Melderegister abgleichen darf, um über fehlerhafte oder nicht plausible Eintragungen zu verständigen. Der Bundesminister für Inneres ist überdies ermächtigt, die übermittelten Daten der Europa-Wählerevidenzen zur Überprüfung von Wahlvorschlägen zu verwenden.
+(4) Der Datensatz einer erfassten Person in der zentralen Europa-Wählerevidenz hat sämtliche in § 1 Abs. 2 aufgezählten Daten zu enthalten. Die Auswählbarkeit dieser Daten aus der Gesamtmenge der gespeicherten Daten darf nur nach Namen oder Staatsangehörigkeit vorgesehen sein.
+(5) Der Bundesminister für Inneres hat allen nach den nationalen Rechtsordnungen der Mitgliedstaaten der Europäischen Union für den Informationsaustausch jeweils zuständigen Behörden rechtzeitig vor jeder Wahl zum Europäischen Parlament die in der Europa-Wählerevidenz gespeicherten Daten ihrer Staatsangehörigen im Weg des Bundesministeriums für europäische und internationale Angelegenheiten zu übermitteln. Darüber hinaus ist die Übermittlung von Daten einschließlich solcher an andere Mitgliedstaaten nur zum Zweck des Informationsaustausches gemäß Abs. 1 zulässig.
+(6) Die Daten der zentralen Europa-Wählerevidenz dürfen mit den Daten des zentralen Wählerevidenzregisters (§ 3 Abs. 4 des Wählerevidenzgesetzes 1973) verknüpft werden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12015772","since":"1996-03-15"} -->
@@ -184,7 +182,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 § 19. Mit der Vollziehung des Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 3 im Einvernehmen mit dem Bundesminister für Justiz und hinsichtlich der §§ 5 und 13 Abs. 7 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten betraut. Die Vollziehung des § 16 Abs. 2 fällt in die Zuständigkeit des Bundesministers für Finanzen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40152916","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"§ 20","id":"NOR40177116","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
 
 **Inkrafttreten**
 § 20. (1) Die §§ 7 Abs. 4 und 12 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001, treten mit 1. Jänner 2002 in Kraft.
@@ -196,6 +194,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (7) § 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2012 tritt mit Ablauf des 31. Dezember 2012 außer Kraft.
 (8) Die Wortfolge „§ 20. Inkrafttreten“ im Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2012 tritt mit 1. März 2010 in Kraft. Die Wortfolge „§ 18. Übergangsbestimmung“ im Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2012 tritt mit 1. Oktober 2011 in Kraft und mit Ablauf des 31. Dezember 2012 außer Kraft. Die §§ 16 Abs. 1 und 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2012 treten mit 1. April 2012 in Kraft.
 (9) Die Bezeichnung „Berichtigungsanträge“, die Wortfolge „Verständigung der von Berichtigungsanträgen betroffenen Personen“, die Wortfolge „Entscheidung über Berichtigungsanträge“, die Wortfolge „Beschwerden gegen Entscheidungen über Berichtigungsanträge“ und die Wortfolge „Behörden im Einspruchsverfahren“ im Inhaltsverzeichnis, § 4 Abs. 3 bis 7, § 5 Abs. 4, § 6 Abs. 3 (Anm.: richtig: Abs. 2), das Wort „Berichtigungsanträge“ in der Überschrift zu § 7, § 7, die Wortfolge „Verständigung der von Berichtigungsanträgen betroffenen Personen“ in der Überschrift zu § 8, § 8, die Wortfolge „Entscheidung über Berichtigungsanträge“ in der Überschrift zu § 9, § 9, die Wortfolge „Beschwerden gegen Entscheidungen über Berichtigungsanträge“ in der Überschrift zu § 10, § 10, die Wortfolge „Behörden im Berichtigungsverfahren“ (Anm.: richtig: „Behörden im Einspruchsverfahren“) in der Überschrift zu § 11 und § 11 in der Fassung BGBl. I Nr. 115/2013 treten mit 1. Jänner 2014 in Kraft.
+(10) Die §§ 6 Abs. 2, 11 Abs. 1, 13 sowie 20 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2015 treten mit 1. Jänner 2016 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40116136","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
