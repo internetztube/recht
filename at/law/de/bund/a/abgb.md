@@ -738,7 +738,7 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 
 **Alter**
 § 193. (1) Die Wahleltern müssen das fünfundzwanzigste Lebensjahr vollendet haben.
-(2) Wahlvater und Wahlmutter müssen mindestens sechzehn Jahre älter als das Wahlkind sein.
+(2) Wahlvater und Wahlmutter müssen älter als das Wahlkind sein.
 
 ## § 194
 <!-- {"label":"§ 194","id":"NOR40146806","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
