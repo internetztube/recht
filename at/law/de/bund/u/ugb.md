@@ -1582,10 +1582,14 @@ davon aus verbundenen Unternehmen;
 § 234. Im Posten „Steuern vom Einkommen und vom Ertrag“ sind die Beträge auszuweisen, die das Unternehmen als Steuerschuldner vom Einkommen und Ertrag zu entrichten hat. Gesellschaften, die nicht klein sind, haben Erträge aus Steuergutschriften und aus der Auflösung von nicht bestimmungsgemäß verwendeten Steuerrückstellungen gesondert auszuweisen, soweit sie wesentlich (§ 189a Z 10) sind.
 
 ## § 235
-<!-- {"label":"§ 235","id":"NOR40167662","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
+<!-- {"label":"§ 235","id":"NOR40178733","since":"2016-01-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Beschränkung der Ausschüttung**
-§ 235. (1) Gewinne dürfen nicht ausgeschüttet werden, soweit sie aus der Auflösung von Kapitalrücklagen entstanden sind, die durch Umgründungen unter Ansatz des beizulegenden Wertes in Höhe des Unterschiedsbetrags zwischen dem Buchwert und dem höheren beizulegenden Wert entstanden sind. Dieser Betrag vermindert sich insoweit, als der Unterschiedsbetrag in der Folge insbesondere durch planmäßige oder außerplanmäßige Abschreibungen gemäß den §§ 204 und 207 oder durch Buchwertabgänge unabhängig von der Auflösung der zugrunde liegenden Kapitalrücklage vermindert wird.
+§ 235. (1) Gewinne dürfen nicht ausgeschüttet werden, soweit sie durch Umgründungen unter Ansatz des beizulegenden Wertes entstanden sind und
+- 1. aus der Auflösung von Kapitalrücklagen stammen,
+- 2. nicht als Kapitalrücklage ausgewiesen werden können, oder
+- 3. der beizulegende Wert für eine Gegenleistung angesetzt wurde.
+Dies gilt sinngemäß für einen Übergang des Gesellschaftsvermögens gemäß § 142. Die ausschüttungsgesperrten Beträge vermindern sich insoweit, als der Unterschiedsbetrag zwischen Buchwert und dem höheren beizulegenden Wert in der Folge insbesondere durch planmäßige oder außerplanmäßige Abschreibungen gemäß den §§ 204 und 207 oder durch Buchwertabgänge vermindert wird. Dies gilt unabhängig von der Auflösung einer zugrunde liegenden Kapitalrücklage.
 (2) Bei Aktivierung latenter Steuern gemäß § 198 Abs. 9 dürfen außerdem Gewinne nur ausgeschüttet werden, soweit die danach verbleibenden jederzeit auflösbaren Rücklagen zuzüglich eines Gewinnvortrags und abzüglich eines Verlustvortrags dem aktivierten Betrag mindestens entsprechen.
 
 ## § 236
