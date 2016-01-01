@@ -520,14 +520,15 @@ Verordnungen auf Grund dieses Gesetzes dürfen auch rückwirkend, frühestens je
 Soweit in diesem Gesetz personenbezogene Ausdrücke in geschlechtsspezifischer Form verwendet werden, gelten sie auch für Personen des jeweils anderen Geschlechts. Sie können, soweit dies sprachlich möglich ist, von Frauen in weiblicher Form geführt werden.
 
 ## § 49
-<!-- {"label":"§ 49","id":"LBG40005235","since":"2005-06-01","amended_by":"LGBl. Nr. 36/2005"} -->
+<!-- {"label":"§ 49","id":"LBG40017521","since":"2016-01-01","amended_by":"LGBl. Nr. 53/2015"} -->
 
 **§ 49**
 **Verweisung auf andere Gesetze**
-Soweit in diesem Gesetz auf andere Gesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Gesetze in der nachstehend angeführten Fassung und mit dem nachstehend angeführten Titel anzuwenden:
-- 1. Burgenländische Gemeindeordnung 2003, LGBl. Nr. 55, in der jeweils geltenden Fassung;
-- 2. Landesbeamten-Dienstrechtsgesetz 1997 - LBDG 1997, LGBl. Nr. 17/1998, in der jeweils geltenden Fassung;
-- 3. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 119/2004;
-- 4. Verwaltungsvollstreckungsgesetz 1991 - VVG, BGBl. Nr. 53/1991, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 137/2001;
-- 5. Wehrgesetz 2001 - WG 2001, BGBl. I Nr. 146, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 137/2003;
-- 6. Zivildienstgesetz 1986, BGBl. Nr. 679, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 121/2004.
+Soweit in diesem Gesetz auf andere Gesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in der nachstehend angeführten Fassung und mit dem nachstehend angeführten Titel anzuwenden:
+- 1. Burgenländische Gemeindeordnung 2003 - Bgld. GemO 2003, LGBl. Nr. 55/2003, in der jeweils geltenden Fassung,
+- 2. Landesbeamten-Dienstrechtsgesetz 1997 - LBDG 1997, LGBl. Nr. 17/1998, in der jeweils geltenden Fassung,
+- 3. Landesbeamten-Pensionsgesetz 2002, LGBl. Nr. 103/2002, in der jeweils geltenden Fassung,
+- 4. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015,
+- 5. Verwaltungsvollstreckungsgesetz 1991 - VVG, BGBl. Nr. 53/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2013,
+- 6. Wehrgesetz 2001 - WG 2001, BGBl. I Nr. 146/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015,
+- 7. Zivildienstgesetz 1986, BGBl. Nr. 679/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2013.
