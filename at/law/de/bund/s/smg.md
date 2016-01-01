@@ -408,21 +408,11 @@ die diesen Behandelten betreffenden Daten aus dem bundesweiten Substitutionsregi
 <!-- {"label":"§ 26","id":"NOR40176842","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Datenübermittlung**
-§ 26. (1) Das Bundesministerium für Gesundheit, Familie und Jugend darf die nach § 24a an das Suchtmittelregister gemeldeten Daten einschließlich personenbezogener Daten nur übermitteln an
-- 1. die Staatsanwaltschaften und Gerichte, soweit für diese die Daten im Einzelfall zur Wahrnehmung der ihnen im Zusammenhang mit der Ahndung von Verstößen gegen dieses Bundesgesetz gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bilden,
-- 2. die Bezirksverwaltungsbehörden, soweit für diese die Daten im Einzelfall zur Wahrnehmung der ihnen nach diesem Bundesgesetz übertragenen Aufgaben eine wesentliche Voraussetzung bilden,
-- 3. das Bundesministerium für Landesverteidigung, die zuständigen Militärkommanden und das Heerespersonalamt, soweit für diese die Daten im Einzelfall zur Feststellung der Eignung eines Wehrpflichtigen oder einer Frau zum Wehrdienst und ihrer Dienstfähigkeit während des Präsenz- oder Ausbildungsdienstes erforderlich sind,
-- 4. das Bundesministerium für Inneres, soweit für dieses die Daten im Einzelfall zur Feststellung der Eignung eines Zivildienstpflichtigen zur Leistung des Zivildienstes und seiner Dienstfähigkeit erforderlich sind,
-- 5. die Bezirksverwaltungsbehörde als Gewerbebehörde und das Bundesministerium für Wirtschaft und Arbeit, soweit für diese die Daten im Einzelfall zur Vollziehung der gewerberechtlichen Vorschriften erforderlich sind.
+§ 26. (1) Das Bundesministerium für Gesundheit darf die nach § 24a an das Suchtmittelregister gemeldeten Daten einschließlich personenbezogener Daten nur an die Bezirksverwaltungsbehörden übermitteln, soweit für diese die Daten im Einzelfall zur Wahrnehmung der ihnen nach diesem Bundesgesetz übertragenen Aufgaben eine wesentliche Voraussetzung bilden.
 (2) Soweit die Übermittlung von Daten aus dem Suchtmittelregister nach Abs. 1 gestattet ist, darf sie umfassen
-- 1. im Falle der Staatsanwaltschaften und Gerichte die gemäß § 24a Abs. 1 Z 1 bis 4 gemeldeten Daten,
+- 1. im Falle der Bezirksverwaltungsbehörden als Gesundheitsbehörden die gemäß § 24a Abs. 2 und 3 gemeldeten Daten,
 - 2. im Falle der Bezirksverwaltungsbehörden als Verwaltungsstrafbehörden die gemäß § 24a Abs. 2a gemeldeten Daten.
-- 3. im Falle des Bundesministeriums für Landesverteidigung, der zuständigen Militärkommanden, des Heerespersonalamtes oder des Bundesministeriums für Inneres nur die Mitteilung, ob wegen des Verdachtes einer Straftat nach den §§ 27 bis 32
-  - a) die Erstattung eines Berichts (§ 100 Abs. 2 der Strafprozessordnung) oder einer Anzeige an die Staatsanwaltschaft, oder
-  - b) die Verurteilung wegen einer solchen Straftat gemeldet worden ist. Zugleich mit der Mitteilung gemäß lit. a ist bekannt zu geben, ob eine gemäß § 35 Abs. 3 Z 2 bei der Bezirksverwaltungsbehörde als Gesundheitsbehörde eingeholte Stellungnahme ergeben hat, dass die Person einer
-gesundheitsbezogenen Maßnahme bedarf oder dass sie keiner
-gesundheitsbezogenen Maßnahme bedarf,
-- 4. im Falle der Bezirksverwaltungsbehörde als Gewerbebehörde und des Bundesministeriums für Wirtschaft und Arbeit nur die Mitteilung, ob wegen einer Straftat nach den §§ 27 bis 32 eine Verurteilung gemeldet worden ist.
+(Anm.: Z 3 und 4 aufgehoben durch BGBl. I Nr. 144/2015)
 (3) Nicht der Übermittlung unterliegen die Daten gemäß § 24a Abs. 3 Z 5 und 6.
 (4) Das Bundesministerium für Gesundheit darf die gemäß § 24b Abs. 1 an das bundesweite Substitutionsregister gemeldeten Daten einschließlich personenbezogener Daten nur übermitteln an die Bezirksverwaltungsbehörden als Gesundheitsbehörden, soweit für diese die Daten im Einzelfall zur Vollziehung der ihnen im Rahmen dieses Bundesgesetzes oder einer gemäß § 10 erlassenen Verordnung eine wesentliche Voraussetzung bilden. Nicht der Übermittlung unterliegen die für statistische und wissenschaftliche Untersuchungen erforderlichen Daten gemäß § 24b Abs. 2. Die Bezirksverwaltungsbehörde als Gesundheitsbehörde darf, nach Maßgabe der Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 über die örtliche Zuständigkeit, die nach Z 1 erhaltenen Daten nur an andere Bezirksverwaltungsbehörden als Gesundheitsbehörden sowie an Ärzte oder Apotheker übermitteln, soweit dies im Einzelfall zur Hintanhaltung der Mehrfachbehandlung eines Suchtkranken erforderlich ist.
 (5) Eine Übermittlung der aus dem Suchtmittelregister oder aus dem bundesweiten Substitutionsregister erhaltenen Daten durch die im Abs. 1 oder 4 genannten Stellen an Dritte ist unzulässig, soweit sich aus diesem Bundesgesetz nichts anderes ergibt.
@@ -549,14 +539,14 @@ enthalten, sofern es sich nicht um eine die Grenzmenge (§ 31b) übersteigende M
 <!-- {"label":"§ 35","id":"NOR40176843","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Vorläufiger Rücktritt von der Verfolgung durch die Staatsanwaltschaft**
-§ 35. (1) Die Staatsanwaltschaft hat unter den in den Abs. 3 bis 7 genannten Voraussetzungen und Bedingungen von der Verfolgung einer Straftat nach den §§ 27 Abs. 1 und 2 oder 30, die ausschließlich für den eigenen persönlichen Gebrauch oder den persönlichen Gebrauch eines anderen begangen worden ist, ohne dass der Beschuldigte daraus einen Vorteil gezogen hat, unter Bestimmung einer Probezeit von einem Jahr bis zu zwei Jahren vorläufig zurückzutreten.
+§ 35. (1) Die Staatsanwaltschaft hat unter den in den Abs. 3 bis 7 genannten Voraussetzungen und Bedingungen von der Verfolgung einer Straftat nach den §§ 27 Abs. 1 oder 2 oder 30, die ausschließlich für den eigenen persönlichen Gebrauch oder den persönlichen Gebrauch eines anderen begangen worden ist, ohne dass der Beschuldigte daraus einen Vorteil gezogen hat, unter Bestimmung einer Probezeit von einem Jahr bis zu zwei Jahren vorläufig zurückzutreten.
 (2) Die Staatsanwaltschaft hat unter den Voraussetzungen und Bedingungen der Abs. 3 bis 7 auch von der Verfolgung einer anderen Straftat nach den §§ 27 oder 30 bis 31a, einer Straftat nach den §§ 28 oder 28a, sofern der Beschuldigte an Suchtmittel gewöhnt ist, oder einer im Zusammenhang mit der Beschaffung von Suchtmitteln begangenen Straftat unter Bestimmung einer Probezeit von einem Jahr bis zu zwei Jahren vorläufig zurückzutreten, wenn
 - 1. die Straftat nicht in die Zuständigkeit des Schöffen- oder Geschworenengerichts fällt,
 - 2. die Schuld des Beschuldigten nicht als schwer anzusehen wäre und
 - 3. der Rücktritt nicht weniger als eine Verurteilung geeignet erscheint, den Beschuldigten von solchen Straftaten abzuhalten.
 Ebenso ist vorzugehen, wenn der Beschuldigte wegen einer während der Probezeit nach Abs. 1 begangenen weiteren Straftat im Sinne des Abs. 1 verfolgt wird.
 (3) Ein vorläufiger Rücktritt von der Verfolgung setzt voraus, dass
-- 1. eine Auskunft des Bundesministeriums für Gesundheit, Familie und Jugend im Sinne des § 26 und
+(Anm.: Z 1 aufgehoben durch BGBl. I Nr. 144/2015)
 - 2. eine Stellungnahme einer geeigneten ärztlichen Einrichtung der Justiz oder, sofern diese nicht zur Verfügung steht, der Bezirksverwaltungsbehörde als Gesundheitsbehörde darüber eingeholt worden sind, ob der Beschuldigte einer gesundheitsbezogenen Maßnahme gemäß § 11 Abs. 2 bedarf, um welche Maßnahme es sich gegebenenfalls handeln soll, ob eine solche Maßnahme zweckmäßig, ihm nach den Umständen möglich und zumutbar und nicht offenbar aussichtslos ist.
 (4) Die Staatsanwaltschaft hat von der Einholung einer Stellungnahme gemäß Abs. 3 Z 2 abzusehen, wenn der Beschuldigte ausschließlich deshalb verfolgt wird, weil er
 - 1. Stoffe oder Zubereitungen aus der Cannabispflanze, die in § 27 Abs. 1 Z 3 genannten Pilze oder einen psychotropen Stoff zum ausschließlich persönlichen Gebrauch erworben, besessen, erzeugt, befördert, eingeführt oder ausgeführt oder einem anderen ausschließlich für dessen persönlichen Gebrauch angeboten, überlassen oder verschafft habe, ohne daraus einen Vorteil zu ziehen, oder
