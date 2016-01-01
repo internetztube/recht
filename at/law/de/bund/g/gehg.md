@@ -1754,36 +1754,36 @@ Die §§ 8 und 10 sind sinngemäß anzuwenden.
 | 1 | 2 | 3 |
 | Euro |
 | a) in der Verwendungsgruppe L PH |
-| I | 858,5 | 917,4 | 974,1 |
-| II | 772,3 | 826,3 | 876,7 |
-| III | 686,4 | 733,9 | 779,2 |
-| IV | 600,3 | 642,1 | 682,7 |
-| V | 515,0 | 549,8 | 583,8 |
+| I | 885,4 | 946,1 | 1004,9 |
+| II | 796,2 | 851,9 | 904,6 |
+| III | 708,1 | 756,7 | 803,3 |
+| IV | 618,9 | 662,5 | 704,0 |
+| V | 531,8 | 567,3 | 602,7 |
 | b) in der Verwendungsgruppe L 1 |
-| I | 765,5 | 818,3 | 868,6 |
-| II | 688,8 | 737,1 | 781,9 |
-| III | 612,0 | 655,2 | 695,0 |
-| IV | 535,2 | 572,8 | 608,4 |
-| V | 459,4 | 490,5 | 521,0 |
+| I | 790,1 | 843,8 | 895,5 |
+| II | 710,1 | 760,8 | 806,3 |
+| III | 631,1 | 675,7 | 717,2 |
+| IV | 552,1 | 590,6 | 628,1 |
+| V | 474,1 | 506,5 | 537,9 |
 | c) in der Verwendungsgruppe L 2a 2 |
-| I | 349,9 | 378,4 | 407,5 |
-| II | 287,1 | 309,6 | 333,3 |
-| III | 230,7 | 248,1 | 265,5 |
-| IV | 192,9 | 206,9 | 221,2 |
-| V | 160,6 | 172,3 | 184,2 |
+| I | 361,6 | 391,0 | 420,4 |
+| II | 296,8 | 320,1 | 344,4 |
+| III | 238,1 | 256,3 | 274,5 |
+| IV | 199,6 | 213,7 | 228,9 |
+| V | 166,1 | 178,3 | 190,4 |
 | d) in den Verwendungsgruppen L 2a 1 und L 2b 1 |
-| I | 272,3 | 297,5 | 320,4 |
-| II | 229,7 | 249,3 | 266,1 |
-| III | 191,7 | 207,3 | 221,6 |
-| IV | 159,9 | 173,9 | 184,2 |
-| V | 115,3 | 124,3 | 132,6 |
+| I | 281,6 | 306,9 | 331,3 |
+| II | 237,0 | 257,3 | 274,5 |
+| III | 198,5 | 213,7 | 228,9 |
+| IV | 165,1 | 179,3 | 190,4 |
+| V | 119,5 | 128,7 | 136,8 |
 | e) in der Verwendungsgruppe L 3 |
-| I | 216,0 | 220,4 | 234,7 |
-| II | 159,9 | 165,7 | 177,6 |
-| III | 150,0 | 153,4 | 162,9 |
-| IV | 107,8 | 110,8 | 117,6 |
-| V | 75,2 | 76,7 | 80,8 |
-| VI | 52,3 | 55,0 | 59,7 |
+| I | 222,9 | 227,9 | 242,1 |
+| II | 165,1 | 171,2 | 183,4 |
+| III | 155,0 | 159,0 | 168,2 |
+| IV | 111,4 | 114,5 | 121,6 |
+| V | 78,0 | 80,0 | 84,1 |
+| VI | 54,7 | 56,7 | 61,8 |
 (2a) Ab Erreichen des angeführten Besoldungsdienstalters gebührt
 - 1. die Dienstzulagenstufe 3 in den Verwendungsgruppen
   - a) L PH, L 1 und L 2a nach 21 Jahren und sechs Monaten,
@@ -2928,14 +2928,14 @@ in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verminderung wird für den
 § 87. (1) Der Berufsmilitärperson der Funktionsgruppe 7, 8 oder 9 der Verwendungsgruppe M BO 1 gebührt anstelle des Gehaltes nach § 85, einer allfälligen Dienstalterszulage nach § 86 und einer Funktionszulage ein Gehalt (Fixgehalt) nach Abs. 2.
 (2) Das Fixgehalt beträgt für Berufsmilitärpersonen
 - 1. in der Funktionsgruppe 7
-- a) für die ersten fünf Jahre 8 244,2 €,
-- b) ab dem sechsten Jahr 8 736,3 €,
+- a) für die ersten fünf Jahre 8 500,1 €,
+- b) ab dem sechsten Jahr 9 006,6 €,
 - 2. in der Funktionsgruppe 8
-- a) für die ersten fünf Jahre 8 827,4 €,
-- b) ab dem sechsten Jahr 9 319,5 €,
+- a) für die ersten fünf Jahre 9 100,8 €,
+- b) ab dem sechsten Jahr 9 608,3 €,
 - 3. in der Funktionsgruppe 9
-- a) für die ersten fünf Jahre 9 319,5 €,
-- b) ab dem sechsten Jahr 10 003,5 €.
+- a) für die ersten fünf Jahre 9 608,3 €,
+- b) ab dem sechsten Jahr 10 313,4 €.
 (3) Für die Vorrückung in das höhere Fixgehalt der betreffenden Funktionsgruppe sind
 - 1. § 10 anzuwenden und
 - 2. Zeiten einzurechnen, die
