@@ -80,17 +80,18 @@ language_status: "official"
 (3) Ist der Täter zur Zeit der Tat zwar 14, aber noch nicht 18 Jahre alt, so ist er nicht strafbar, wenn er aus bestimmten Gründen noch nicht reif genug ist, das Unrecht der Tat einzusehen oder nach dieser Einsicht zu handeln.
 
 ## Art. 1 § 8
-<!-- {"label":"Art. 1 § 8","id":"NOR12043039","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 8","id":"NOR40173948","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Vorsatz, Fahrlässigkeit.**
 § 8. (1) Vorsätzlich handelt, wer einen Sachverhalt verwirklichen will, der einem gesetzlichen Tatbild entspricht; dazu genügt es, daß der Täter diese Verwirklichung ernstlich für möglich hält und sich mit ihr abfindet.
 (2) Fahrlässig handelt, wer die Sorgfalt außer acht läßt, zu der er nach den Umständen verpflichtet und nach seinen geistigen und körperlichen Verhältnissen befähigt ist und die ihm zuzumuten ist, und deshalb nicht erkennt, daß er einen Sachverhalt verwirklichen könne, der einem gesetzlichen Tatbild entspricht. Fahrlässig handelt auch, wer es für möglich hält, daß er einen solchen Sachverhalt verwirkliche, ihn aber nicht herbeiführen will.
+(3) Grob fahrlässig handelt, wer ungewöhnlich und auffallend sorgfaltswidrig handelt, sodass der Eintritt eines dem gesetzlichen Tatbild entsprechenden Sachverhaltes als geradezu wahrscheinlich vorhersehbar war.
 
 ## Art. 1 § 9
-<!-- {"label":"Art. 1 § 9","id":"NOR12043040","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 9","id":"NOR40173949","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Schuldausschließungsgründe und Rechtfertigungsgründe.**
-§ 9. Dem Täter wird weder Vorsatz noch Fahrlässigkeit zugerechnet, wenn ihm bei einer Tat ein entschuldbarer Irrtum unterlief, der ihn das Vergehen oder das darin liegende Unrecht nicht erkennen ließ; ist der Irrtum unentschuldbar, so ist dem Täter Fahrlässigkeit zuzurechnen. Dem Täter wird Fahrlässigkeit auch dann nicht zugerechnet, wenn ihm bei der Tat eine entschuldbare Fehlleistung unterlief.
+§ 9. Dem Täter wird weder Vorsatz noch Fahrlässigkeit zugerechnet, wenn ihm bei einer Tat ein entschuldbarer Irrtum unterlief, der ihn das Vergehen oder das darin liegende Unrecht nicht erkennen ließ; ist der Irrtum unentschuldbar, so ist dem Täter grobe Fahrlässigkeit zuzurechnen. Dem Täter wird Fahrlässigkeit auch dann nicht zugerechnet, wenn ihm bei der Tat eine entschuldbare Fehlleistung unterlief.
 
 ## Art. 1 § 10
 <!-- {"label":"Art. 1 § 10","id":"NOR12043041","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -202,7 +203,7 @@ Hiebei genügt es, wenn der Vorwurf zwar nicht den Eigentümer des Gegenstands, 
 (4) Ist die Zusatzstrafe (Abs. 3) im verwaltungsbehördlichen Finanzstrafverfahren zu verhängen, so ist es ohne Einfluß, ob die vorangegangene Bestrafung durch eine Finanzstrafbehörde anderer sachlicher oder örtlicher Zuständigkeit oder durch das Gericht erfolgt ist. Wird die Zusatzstrafe durch ein Gericht verhängt, so hat dieses auch die vorangegangene Bestrafung durch eine Finanzstrafbehörde zu berücksichtigen.
 
 ## Art. 1 § 22
-<!-- {"label":"Art. 1 § 22","id":"NOR40123211","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 22","id":"NOR40178603","since":"2016-01-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 § 22. (1) Hat jemand durch eine Tat oder durch mehrere selbständige Taten Finanzvergehen und strafbare Handlungen anderer Art begangen und wird über diese vom Gericht gleichzeitig erkannt, so sind die Strafen für die Finanzvergehen nach Maßgabe des § 21 gesondert von den Strafen für die anderen strafbaren Handlungen zu verhängen.
 (2) Ist ein Finanzvergehen auf betrügerische Weise oder durch Täuschung begangen worden, so ist die Tat ausschließlich nach diesem Bundesgesetz zu ahnden.
@@ -365,13 +366,12 @@ bewirkt und dies nicht nur für möglich, sondern für gewiß hält.
 (6) Betrifft die Abgabenhinterziehung eine Verbrauchsteuer, so ist auf Verfall nach Maßgabe des § 17 zu erkennen. Der Verfall umfaßt auch die Rohstoffe, Hilfsstoffe, Halbfabrikate, Geräte und Vorrichtungen.
 
 ## Art. 1 § 34
-<!-- {"label":"Art. 1 § 34","id":"NOR40123219","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 34","id":"NOR40173950","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
-**Fahrlässige Abgabenverkürzung.**
-§ 34. (1) Der fahrlässigen Abgabenverkürzung macht sich schuldig, wer die im § 33 Abs. 1 bezeichnete Tat fahrlässig begeht; § 33 Abs. 3 gilt entsprechend.
-(2) Der fahrlässigen Abgabenverkürzung macht sich auch schuldig, wer die im § 33 Abs. 4 bezeichnete Tat fahrlässig begeht.
-(3) Macht sich ein Notar, ein Rechtsanwalt oder ein Wirtschaftstreuhänder in Ausübung seines Berufes bei der Vertretung oder Beratung in Abgabensachen einer fahrlässigen Abgabenverkürzung schuldig, so ist er nur dann strafbar, wenn ihn ein schweres Verschulden trifft.
-(4) Die fahrlässige Abgabenverkürzung wird mit einer Geldstrafe bis zum Einfachen des maßgeblichen Verkürzungsbetrages (der ungerechtfertigten Abgabengutschrift) geahndet. § 33 Abs. 5 zweiter Satz ist sinngemäß anzuwenden.
+**Grob fahrlässige Abgabenverkürzung**
+§ 34. (1) Der grob fahrlässigen Abgabenverkürzung macht sich schuldig, wer die im § 33 Abs. 1 bezeichnete Tat grob fahrlässig begeht; § 33 Abs. 3 gilt entsprechend.
+(2) Der grob fahrlässigen Abgabenverkürzung macht sich auch schuldig, wer die im § 33 Abs. 4 bezeichnete Tat grob fahrlässig begeht.
+(3) Die grob fahrlässige Abgabenverkürzung wird mit einer Geldstrafe bis zum Einfachen des maßgeblichen Verkürzungsbetrages (der ungerechtfertigten Abgabengutschrift) geahndet. § 33 Abs. 5 zweiter Satz ist sinngemäß anzuwenden.
 
 ## Art. 1 § 35
 <!-- {"label":"Art. 1 § 35","id":"NOR40123220","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
@@ -386,12 +386,12 @@ bewirkt und dies nicht nur für möglich, sondern für gewiß hält.
 (5) Umsatz- und Verbrauchsteuern sind mit jenen Beträgen dem strafbestimmenden Wertbetrag zugrunde zu legen, die bei Entstehung der Steuerschuld im Inland anzusetzen wären, es sei denn, der Beschuldigte weist deren Höhe durch einen rechtskräftigen Bescheid des zur Abgabenerhebung zuständigen anderen Mitgliedstaates der Europäischen Union nach.
 
 ## Art. 1 § 36
-<!-- {"label":"Art. 1 § 36","id":"NOR40123221","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 36","id":"NOR40173951","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
-**Verzollungsumgehung; fahrlässige Verkürzung von Eingangs- oder Ausgangsabgaben.**
-§ 36. (1) Der Verzollungsumgehung macht sich schuldig, wer die im § 35 Abs. 1 bezeichnete Tat fahrlässig begeht.
-(2) Der fahrlässigen Verkürzung von Eingangs- oder Ausgangsabgaben macht sich schuldig, wer die im § 35 Abs. 2 und 3 bezeichneten Taten fahrlässig begeht.
-(3) Die Verzollungsumgehung wird mit einer Geldstrafe bis zum Einfachen des auf die Ware entfallenden Abgabenbetrages, die fahrlässige Verkürzung von Eingangs- oder Ausgangsabgaben mit einer Geldstrafe bis zum Einfachen des Verkürzungsbetrages geahndet. § 35 Abs. 4 zweiter Satz und § 35 Abs. 5 sind anzuwenden.
+**Verzollungsumgehung; grob fahrlässige Verkürzung von Eingangs- oder Ausgangsabgaben.**
+§ 36. (1) Der Verzollungsumgehung macht sich schuldig, wer die im § 35 Abs. 1 bezeichnete Tat grob fahrlässig begeht.
+(2) Der grob fahrlässigen Verkürzung von Eingangs- oder Ausgangsabgaben macht sich schuldig, wer die im § 35 Abs. 2 und 3 bezeichneten Taten grob fahrlässig begeht.
+(3) Die Verzollungsumgehung wird mit einer Geldstrafe bis zum Einfachen des auf die Ware entfallenden Abgabenbetrages, die grob fahrlässige Verkürzung von Eingangs- oder Ausgangsabgaben mit einer Geldstrafe bis zum Einfachen des Verkürzungsbetrages geahndet. § 35 Abs. 4 zweiter Satz und § 35 Abs. 5 sind anzuwenden.
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 681/1994)
 
 ## Art. 1 § 37
@@ -407,7 +407,7 @@ bewirkt und dies nicht nur für möglich, sondern für gewiß hält.
 (5) Die Abgabenhehlerei ist auch dann strafbar, wenn die Person, die den Schmuggel, die Verzollungsumgehung oder die Verkürzung von Verbrauchsteuern oder von Eingangs- oder Ausgangsabgaben begangen hat, nicht bestraft werden kann.
 
 ## Art. 1 § 38
-<!-- {"label":"Art. 1 § 38","id":"NOR40143681","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"Art. 1 § 38","id":"NOR40178605","since":"2016-01-01"} -->
 
 **Strafe bei gewerbsmäßiger Tatbegehung**
 § 38. (1) Mit Geldstrafe bis zum Dreifachen des Betrages, nach dem sich sonst die Strafdrohung richtet, ist zu bestrafen, wer, ohne den Tatbestand des § 38a oder des § 39 zu erfüllen, die Abgabenhinterziehung, den Schmuggel, die Hinterziehung von Eingangs- oder Ausgangsabgaben oder die Abgabenhehlerei nach § 37 Abs. 1 begeht, wobei es ihm darauf ankommt, sich durch die wiederkehrende Begehung eine fortlaufende Einnahme zu verschaffen (gewerbsmäßige Begehung). Daneben ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu drei Jahren, bei einem strafbestimmenden Wertbetrag von mehr als 500 000 Euro auf Freiheitsstrafe bis zu fünf Jahren zu erkennen. Außerdem sind die Bestimmungen der §§ 33, 35 und 37 über den Verfall anzuwenden; der Verfall umfasst auch die Beförderungsmittel im Sinne des § 17 Abs. 2 lit. c Z 3.
@@ -428,12 +428,13 @@ Außerdem sind die Bestimmungen der §§ 33, 35 und 37 über den Verfall anzuwen
 (3) Die Strafdrohung gilt nur für diejenigen Beteiligten, deren Vorsatz die im Abs. 1 bezeichneten erschwerenden Umstände umfasst.
 
 ## Art. 1 § 39
-<!-- {"label":"Art. 1 § 39","id":"NOR40143683","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"Art. 1 § 39","id":"NOR40173952","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Abgabenbetrug**
 § 39. (1) Des Abgabenbetruges macht sich schuldig, wer ausschließlich durch das Gericht zu ahndende Finanzvergehen der Abgabenhinterziehung, des Schmuggels, der Hinterziehung von Eingangs- oder Ausgangsabgaben oder der Abgabenhehlerei nach § 37 Abs. 1
 - a) unter Verwendung falscher oder verfälschter Urkunden, falscher oder verfälschter Daten oder anderer solcher Beweismittel mit Ausnahme unrichtiger nach abgaben-, monopol- oder zollrechtlichen Vorschriften zu erstellenden Abgabenerklärungen, Anmeldungen, Anzeigen, Aufzeichnungen und Gewinnermittlungen oder
-- b) unter Verwendung von Scheingeschäften oder anderen Scheinhandlungen (§ 23 BAO)
+- b) unter Verwendung von Scheingeschäften oder anderen Scheinhandlungen (§ 23 BAO) oder
+- c) unter Verwendung automatisationsunterstützt erstellter, aufgrund abgaben- oder monopolrechtlicher Vorschriften zu führender Bücher oder Aufzeichnungen, welche durch Gestaltung oder Einsatz eines Programms, mit dessen Hilfe Daten verändert, gelöscht oder unterdrückt werden können, beeinflusst wurden
 begeht.
 (2) Eines Abgabenbetruges macht sich auch schuldig, wer ohne den Tatbestand des Abs. 1 zu erfüllen, durch das Gericht zu ahndende Finanzvergehen der Abgabenhinterziehung dadurch begeht, dass er Vorsteuerbeträge geltend macht, denen keine Lieferungen oder sonstigen Leistungen zugrunde liegen, um dadurch eine Abgabenverkürzung zu bewirken.
 - (3) a) Wer einen Abgabenbetrug begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Neben der Freiheitsstrafe kann eine Geldstrafe bis zu einer Million Euro verhängt werden. Verbände sind mit einer Verbandsgeldbuße bis zu 2,5 Millionen Euro zu bestrafen.
@@ -544,16 +545,23 @@ vorsätzlich oder fahrlässig unrichtige oder unvollständige Angaben macht oder
 (2) Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 5 000 Euro geahndet.
 
 ## Art. 1 § 51
-<!-- {"label":"Art. 1 § 51","id":"NOR40143685","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"Art. 1 § 51","id":"NOR40173953","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 § 51. (1) Einer Finanzordnungswidrigkeit macht sich schuldig, wer, ohne hiedurch den Tatbestand eines anderen Finanzvergehens zu erfüllen, vorsätzlich
 - a) eine abgaben- oder monopolrechtliche Anzeige-, Offenlegungs- oder Wahrheitspflicht verletzt,
 - b) eine abgaben- oder monopolrechtliche Verwendungspflicht verletzt,
-- c) eine abgaben- oder monopolrechtliche Pflicht zur Führung oder Aufbewahrung von Büchern oder sonstigen Aufzeichnungen verletzt,
+- c) eine abgaben- oder monopolrechtliche Pflicht zur Führung oder Aufbewahrung von Büchern oder sonstigen Aufzeichnungen oder zur Einrichtung technischer Sicherheitsvorkehrungen verletzt,
 - d) eine abgaben- oder monopolrechtliche Pflicht zur Ausstellung oder Aufbewahrung von Belegen verletzt,
 - e) Maßnahmen der in den Abgaben- oder Monopolvorschriften vorgesehenen Zollaufsicht oder sonstigen amtlichen oder abgabenbehördlichen Aufsicht und Kontrolle erschwert oder verhindert oder die Pflicht, an solchen Maßnahmen mitzuwirken, verletzt,
-- f) eine zollrechtliche Gestellungspflicht verletzt.
+- f) eine zollrechtliche Gestellungspflicht verletzt oder
+- g) wer ein abgabenrechtliches Verbot zur Leistung oder Entgegennahme von Barzahlungen verletzt.
 (2) Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 5 000 Euro geahndet.
+
+## Art. 1 § 51a
+<!-- {"label":"Art. 1 § 51a","id":"NOR40173955","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
+
+§ 51a. (1) Einer Finanzordnungswidrigkeit macht sich schuldig, wer, ohne hiedurch den Tatbestand eines anderen Finanzvergehens zu erfüllen, vorsätzlich abgaben- oder monopolrechtlich zu führende Bücher, Aufzeichnungen oder Aufzeichnungssysteme, die automatisationsunterstützt geführt werden, durch Gestaltung oder Einsatz eines Programms, mit dessen Hilfe Daten verändert, gelöscht oder unterdrückt werden können, verfälscht.
+(2) Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 25 000 Euro geahndet.
 
 ## Art. 1 § 52
 <!-- {"label":"Art. 1 § 52","id":"NOR40093327","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
@@ -771,6 +779,24 @@ diese Spruchsenate bestehen auch als Organe des Finanzamtes für Gebühren, Verk
 (3) In allen übrigen Fällen ist die Ablehnung spätestens vor Beginn der Amtshandlung, durch die sich der Beschuldigte oder Nebenbeteiligte wegen Befangenheit des Organes beschwert erachtet, und zwar im Verfahren bei der Finanzstrafbehörde bei deren Vorstand, im Verfahren beim Bundesfinanzgericht bei dessen Präsidenten geltend zu machen. Die Entscheidung obliegt im Verfahren bei der Finanzstrafbehörde deren Vorstand, im Verfahren beim Bundesfinanzgericht dessen Präsidenten. Wird der Vorstand der Finanzstrafbehörde abgelehnt, entscheidet das Bundesministerium für Finanzen. Wird der Präsident des Bundesfinanzgerichtes abgelehnt, so entscheidet die gemäß § 5 Abs. 3 BFGG berufene Vertretung.
 (4) Gegen die gemäß Abs. 1 bis 3 über die Ablehnung ergehenden Entscheidungen ist ein abgesondertes Rechtsmittel nicht zulässig. Wird die Ablehnung als begründet anerkannt, so hat sich der Abgelehnte von diesem Zeitpunkt an der Ausübung seines Amtes zu enthalten.
 
+## Art. 1 § 74a
+<!-- {"label":"Art. 1 § 74a","id":"NOR40173956","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
+
+**D. Rechtsschutzbeauftragter**
+§ 74a. (1) Zur Wahrnehmung des besonderen Rechtsschutzes im verwaltungsbehördlichen Finanzstrafverfahren ist beim Bundesminister für Finanzen ein Rechtsschutzbeauftragter mit zwei Stellvertretern eingerichtet. Sie sind bei der Besorgung der ihnen nach dem Finanzstrafgesetz zukommenden Aufgaben unabhängig und weisungsfrei. Sie unterliegen der Amtsverschwiegenheit und der abgabenrechtlichen Geheimhaltungspflicht (§ 48a BAO).
+(2) Der Rechtsschutzbeauftragte und seine Stellvertreter müssen besondere Kenntnisse und Erfahrungen auf dem Gebiet der Grund- und Freiheitsrechte aufweisen und mindestens fünf Jahre in einem Beruf tätig gewesen sein, in dem der Abschluss des Studiums der Rechtswissenschaften Berufsvoraussetzung ist. Beamte des Dienststandes und Vertragsbedienstete des Bundesministeriums für Finanzen sowie dessen nachgeordneter Dienststellen, Richter und Staatsanwälte des Dienststandes, Rechtsanwälte, die in die Liste der Rechtsanwälte eingetragen sind, und andere Personen, die vom Amt eines Geschworenen oder Schöffen ausgeschlossen oder zu diesem nicht zu berufen sind (§§ 2 und 3 des Geschworenen- und Schöffengesetzes 1990) dürfen nicht bestellt werden.
+(3) Die Bestellung des Rechtsschutzbeauftragten und seiner Stellvertreter erlischt bei Verzicht, im Todesfall oder mit Wirksamkeit der Neu- oder Wiederbestellung. Bei Vorliegen von Befangenheitsgründen im Sinne des § 72 Abs. 1 hat sich der Rechtsschutzbeauftragte von dem Zeitpunkt, zu dem ihm der Grund bekannt geworden ist, des Einschreitens in der Sache zu enthalten.
+(4) Der Rechtsschutzbeauftragte und seine Stellvertreter haben gleiche Rechte und Pflichten. Sie werden vom Bundesminister für Finanzen nach Anhörung der Präsidenten des Nationalrates sowie der Präsidenten des Verfassungsgerichtshofes und des Verwaltungsgerichtshofes auf die Dauer von fünf Jahren bestellt. Wiederbestellungen sind zulässig.
+(5) Der Bundesminister für Finanzen stellt dem Rechtsschutzbeauftragten die zur Bewältigung der administrativen Tätigkeit notwendigen Personal- und Sacherfordernisse zur Verfügung. Dem Rechtsschutzbeauftragten und seinen Stellvertretern gebührt für die Erfüllung ihrer Aufgaben eine Entschädigung. Der Bundesminister für Finanzen ist ermächtigt, mit Verordnung Pauschalsätze für die Bemessung dieser Entschädigung festzusetzen.
+
+## Art. 1 § 74b
+<!-- {"label":"Art. 1 § 74b","id":"NOR40173957","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
+
+§ 74b. (1) Die Finanzstrafbehörden sind verpflichtet, den Rechtsschutzbeauftragten über Auskunftsverlangen (§ 99 Abs. 3a) und die Information Betroffener darüber ehestmöglich zu informieren. Dem Rechtschutzbeauftragten obliegt die Prüfung der nach diesem Absatz erstatteten Meldungen. Dem Rechtsschutzbeauftragten steht gegen die Anordnung nach § 99 Abs. 3a Beschwerde an das Bundesfinanzgericht zu; dieses Recht erlischt mit dem Ablauf der Beschwerdefrist des Beschuldigten.
+(2) Wurde gemäß § 99 Abs. 6 die Zustellung an den Beschuldigten und die Verfügungsberechtigten vorläufig aufgeschoben, ist dies dem Rechtsschutzbeauftragten unter Anschluss der Anordnung samt Auskunftsersuchen unverzüglich mitzuteilen. Dem Rechtsschutzbeauftragten steht in diesem Fall gegen die Anordnung nach § 99 Abs. 6 erster Satz Beschwerde an das Bundesfinanzgericht zu. Die Beschwerde-frist (§ 150 Abs. 2) beginnt mit dem Einlangen der Mitteilung zu laufen.
+(3) Die Finanzstrafbehörden haben dem Rechtsschutzbeauftragten bei der Wahrnehmung seiner Aufgaben jederzeit Einblick in alle erforderlichen Unterlagen und Aufzeichnungen zu gewähren, ihm auf Verlangen Abschriften (Ablichtungen) einzelner Aktenstücke unentgeltlich auszufolgen und alle erforderlichen Auskünfte zu erteilen; insofern kann ihm gegenüber die Amtsverschwiegenheit und die abgabenrechtliche Geheimhaltungspflicht nicht geltend gemacht werden.
+(4) Der Rechtsschutzbeauftragte erstattet dem Bundesminister für Finanzen jährlich bis spätestens 31. März des Folgejahres einen Bericht über seine Tätigkeit und Wahrnehmungen im Rahmen seiner Aufgabenerfüllung nach dem Finanzstrafgesetz.
+
 ## Art. 1 § 75
 <!-- {"label":"Art. 1 § 75","id":"NOR12043106","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
 
@@ -837,10 +863,10 @@ diese Spruchsenate bestehen auch als Organe des Finanzamtes für Gebühren, Verk
 - e) wenn die Tat im Ausland begangen und der Täter dafür schon im Ausland gestraft worden ist und nicht anzunehmen ist, daß die Finanzstrafbehörde eine strengere Strafe verhängen werde.
 
 ## Art. 1 § 83
-<!-- {"label":"Art. 1 § 83","id":"NOR40144896","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 83","id":"NOR40173954","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 § 83. (1) Die Einleitung des Strafverfahrens ist aktenkundig zu machen.
-(2) Von der Einleitung des Strafverfahrens ist der Verdächtige unter Bekanntgabe der zur Last gelegten Tat sowie der in Betracht kommenden Strafbestimmung unverzüglich zu verständigen. In den Fällen der §§ 85 und 93 kann die Verständigung auch anläßlich der ersten Vernehmung durch die Finanzstrafbehörde erfolgen. Die Verständigung bedarf eines Bescheides, wenn das Strafverfahren wegen Verdachts eines vorsätzlichen Finanzvergehens, ausgenommen einer Finanzordnungswidrigkeit, eingeleitet wird. Gegen diesen Bescheid ist ein abgesondertes Rechtsmittel nicht zulässig.
+(2) Von der Einleitung des Strafverfahrens ist der Verdächtige unter Bekanntgabe der zur Last gelegten Tat sowie der in Betracht kommenden Strafbestimmung unverzüglich zu verständigen. In den Fällen der §§ 85 und 93 kann die Verständigung auch anläßlich der ersten Vernehmung durch die Finanzstrafbehörde erfolgen.
 (3) Der Einleitung eines Strafverfahrens ist die erste Vernehmung einer Person als Beschuldigter durch eine andere Dienststelle der Finanzverwaltung als durch die Finanzstrafbehörde gleichzuhalten.
 
 ## Art. 1 § 84
@@ -1002,14 +1028,20 @@ Die Anwendung gelinderer Mittel ist aufzuheben, sobald ihre Voraussetzungen nich
 (5) Die Kriminalpolizei, Staatsanwaltschaften und Gerichte sind unter den Bedingungen des § 76 Abs. 4 erster und zweiter Satz StPO ermächtigt, nach der StPO erlangte personenbezogene Daten, die für die Durchführung eines Finanzstrafverfahrens erforderlich sind, den Finanzstrafbehörden für Zwecke der Finanzstrafrechtspflege zu übermitteln.
 
 ## Art. 1 § 99
-<!-- {"label":"Art. 1 § 99","id":"NOR40166769","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"Art. 1 § 99","id":"NOR40173959","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 § 99. (1) Die Finanzstrafbehörde ist berechtigt, von jedermann Auskunft für Zwecke des Finanzstrafverfahrens zu verlangen. Die Auskunft ist wahrheitsgemäß nach bestem Wissen und Gewissen zu erteilen. Die Verpflichtung zur Auskunftserteilung schließt die Verbindlichkeit in sich, Urkunden, Daten in allgemein lesbarer Form und andere Unterlagen, die für das Finanzstrafverfahren von Bedeutung sind, vorzulegen oder die Einsichtnahme in diese zu gestatten. Im übrigen gelten die §§ 102 bis 106 und § 108 sinngemäß. Soweit dies der zur Auskunft verpflichteten Person zumutbar ist, sind elektronische Daten in einem allgemein gebräuchlichen Dateiformat in strukturierter Form so zu übermitteln, dass diese elektronisch weiterverarbeitet werden können.
 (2) Die Finanzstrafbehörde ist auch befugt, zur Klärung des Sachverhaltes Nachschauen und Prüfungen im Sinne der Abgaben- oder Monopolvorschriften anzuordnen. Die einschränkenden Bestimmungen des § 148 Abs. 3 und 5 BAO gelten für solche Prüfungen nicht. Die mit einer solchen Maßnahme betrauten Organe haben insoweit auch die Befugnisse der Organe der Finanzstrafbehörden.
 (3) Die Finanzstrafbehörde ist ferner berechtigt, für Zwecke des Finanzstrafverfahrens von den Betreibern öffentlicher Telekommunikationsdienste Auskunft über Namen, Anschrift und Teilnehmernummer eines bestimmten Anschlusses zu verlangen. Die ersuchte Stelle ist verpflichtet, diese Auskunft unverzüglich und kostenlos zu erteilen.
-(4) Die Finanzstrafbehörde ist weiters berechtigt, für Zwecke des Finanzstrafverfahrens von den Betreibern von Postdiensten Auskünfte über Postsendungen zu verlangen. Die ersuchte Stelle ist verpflichtet, diese Auskunft unverzüglich und kostenlos zu erteilen.
-(5) Die Finanzstrafbehörden sind berechtigt, zur Identitätsfeststellung einer Person, die eines Finanzvergehens verdächtig ist oder als Zeuge (Auskunftsperson) in Betracht kommt, deren Namen, Geburtsdatum, Geburtsort, Beruf und Wohnanschrift zu ermitteln. Sie ist auch befugt, deren Größe festzustellen und sie zu fotografieren, soweit dies zur Identitätsfeststellung erforderlich ist. Jede Person ist verpflichtet, in angemessener Weise an der Feststellung ihrer Identität mitzuwirken. Auf Aufforderung ist ihr der Anlass der Identitätsfeststellung mitzuteilen.
-(6) Ersuchen um Auskünfte im Sinne des § 38 Abs. 2 Z 1 BWG sind in Bescheidform an Kredit- oder Finanzinstitute zu richten. In diesem Bescheid ist auch zu verfügen, dass das Auskunftsbegehren und alle damit verbundenen Tatsachen und Vorgänge gegenüber Kunden und Dritten geheim zu halten sind, wenn andernfalls der Erfolg der Ermittlungen gefährdet wäre. Das Kredit- oder Finanzinstitut und dessen Mitarbeiter sind verpflichtet, die verlangten Auskünfte zu erteilen sowie Urkunden und Unterlagen einsehen zu lassen und herauszugeben. Dies hat auf einem elektronischen Datenträger in einem allgemein gebräuchlichen Dateiformat in strukturierter Form so zu erfolgen, dass die Daten elektronisch weiterverarbeitet werden können. Erklärt das Kredit- oder Finanzinstitut gegen den Bescheid Beschwerde zu erheben, so sind Aufzeichnungen, Datenträger und sonstige Unterlagen unter Siegel zu nehmen und mit der Beschwerde dem Bundesfinanzgericht vorzulegen. Dieses hat in der Beschwerdeentscheidung auch festzustellen, ob diese Beweismittel der Beschlagnahme unterliegen.
+(3a) Bei Verdacht auf ein gemäß § 58 Abs. 2 lit. a in die Zuständigkeit des Spruchsenates fallendes vorsätzliches Finanzvergehen, ausgenommen Finanzordnungswidrigkeiten, ist die Finanzstrafbehörde auf Anordnung des Vorsitzenden des Spruchsenates, dem gemäß § 58 Abs. 2 die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegen würde, berechtigt, von Betreibern öffentlicher Telekommunikationsdienste (§ 92 Abs. 3 Z 1 Telekommunikationsgesetz 2003 – TKG 2003, BGBl. I Nr. 70/2003) und sonstigen Diensteanbietern (§ 3 Z 2 E-Commerce-Gesetz – ECG, BGBl. I Nr. 152/2001) auch folgende Auskünfte zu verlangen:
+- 1. die Internetprotokolladresse (IP-Adresse) zu einer bestimmten Nachricht und den Zeitpunkt ihrer Übermittlung, soweit dies für eine Auskunft nach Z 2 erforderlich ist;
+- 2. Namen und Anschrift eines Benutzers, dem eine IP-Adresse zu einem bestimmten Zeitpunkt zugewiesen war,
+wenn die dafür erforderlichen Daten zum Zeitpunkt der Anfrage noch rechtmäßig verarbeitet werden. § 99 Abs. 5 TKG 2003 ist sinngemäß anzuwenden.
+Die ersuchte Stelle ist verpflichtet, die Auskunft unverzüglich und kostenlos zu erteilen. Die Anordnung des Vorsitzenden des Spruchsenates hat schriftlich und mit einer Begründung versehen zu ergehen. Nach Beendigung der Ermittlungsmaßnahme hat die Finanzstrafbehörde die Anordnung des Vorsitzenden des Spruchsenates dem Beschuldigten und den von der Durchführung der Ermittlungsmaßnahme Betroffenen unverzüglich zuzustellen. Die Zustellung kann jedoch aufgeschoben werden, solange durch sie der Zweck dieses oder eines damit zusammenhängenden anderen Strafverfahrens gefährdet wäre und dies notwendig und verhältnismäßig ist. Der Beschuldigte und jeder durch die Ermittlungsmaßnahme Betroffene ist berechtigt, gegen die Anordnung Beschwerde an das Bundesfinanzgericht zu erheben.
+(3b) Für Auskünfte gemäß Abs. 3a ist § 94 Abs. 4 TKG 2003 sinngemäß anzuwenden, soweit die auskunftsverpflichtete Stelle über einen technischen Zugang zur zentralen Durchlaufstelle verfügt. Die näheren Bestimmungen im Hinblick auf die zugangsberechtigten Behörden, die Datenfelder sowie die Protokollierung über die Durchlaufstelle sind durch den Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit den Bundesministern für Finanzen, für Inneres und für Justiz in der Datensicherheitsverordnung – TKG-DSVO, BGBl. II Nr. 402/2011, festzusetzen.
+(4) Die Finanzstrafbehörde ist weiters berechtigt, für Zwecke des Finanzstrafverfahrens von den Betreibern von Post- und Paketdiensten Auskünfte über Post- und Paketsendungen zu verlangen. Die ersuchte Stelle ist verpflichtet, diese Auskunft unverzüglich und kostenlos zu erteilen.
+(5) Die Finanzstrafbehörden sind berechtigt, zur Identitätsfeststellung einer Person, die eines Finanzvergehens verdächtig ist oder als Zeuge (Auskunftsperson) in Betracht kommt, deren Namen, Geburtsdatum, Geburtsort, Beruf und Wohnanschrift zu ermitteln. Sie ist auch befugt, deren Größe festzustellen und sie zu fotografieren, soweit dies zur Identitätsfeststellung erforderlich ist. Soweit es für die Aufklärung von gemäß § 58 Abs. 2 lit. a in die Zuständigkeit eines Spruchsenates fallenden Finanzvergehen, deren Verfolgung in die Zuständigkeit der Zollämter fällt, zweckdienlich ist, ist die Finanzstrafbehörde auch befugt, von Beschuldigten, von denen auf Grund bestimmter Tatsachen angenommen werden kann, dass sie Spuren hinterlassen haben, Papillarlinienabdrücke abzunehmen. Deren zwangsweise Durchsetzung unterliegt in besonderem Maße dem Grundsatz der Verhältnismäßigkeit und ist mit möglichster Schonung der Person vorzunehmen. Jede Person ist verpflichtet, in angemessener Weise an der Feststellung ihrer Identität mitzuwirken. Auf Aufforderung ist ihr der Anlass der Identitätsfeststellung mitzuteilen. Ein erkennungsdienstlicher Abgleich der abgenommenen Papillarlinienabdrücke mit Datenbanken ist unzulässig. Nach rechtskräftiger Erledigung des Finanzstrafverfahrens, in dem die nach dieser Bestimmung abgenommenen Papillarlinienabdrücke als Beweismittel dienten, sind diese zu vernichten.
+(6) Ersuchen um Auskünfte im Sinne des § 38 Abs. 2 Z 1 des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, ausgenommen die Einsicht in das Kontenregister (§ 4 Abs. 1 Kontenregister- und Konten-einschaugesetz – KontRegG, BGBl I Nr. 116/2015) bedürfen einer Anordnung des Vorsitzenden des Spruchsenates, dem gemäß § 58 Abs. 2 die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegen würde. Die Anordnung samt Auskunftsersuchen ist dem Kredit- oder Finanzinstitut, dem Beschuldigten sowie den aus der Geschäftsverbindung verfügungsberechtigten Personen zuzustellen, sobald diese der Finanzstrafbehörde bekannt geworden sind. Die Ausfertigung an das Kredit- oder Finanzinstitut hat keine Begründung zu enthalten. Die Zustellung an den Beschuldigten und die Verfügungsberechtigten kann aufgeschoben werden, solange durch sie der Zweck der Ermittlungen gefährdet wäre. Hierüber ist das Kredit- oder Finanzinstitut zu informieren, das die Anordnung und alle mit ihr verbundenen Tatsachen und Vorgänge gegenüber Kunden und Dritten geheim zu halten hat. Kredit- oder Finanzinstitute und deren Mitarbeiter sind verpflichtet, die verlangten Auskünfte zu erteilen sowie Urkunden und Unterlagen einsehen zu lassen und herauszugeben. Dies hat auf einem elektronischen Datenträger in einem allgemein gebräuchlichen Dateiformat in strukturierter Form so zu erfolgen, dass die Daten elektronisch weiterverarbeitet werden können. Gegen die Anordnung des Vorsitzenden des Spruchsenates steht dem Beschuldigten und den aus der Geschäftsverbindung verfügungsberechtigten Personen das Rechtsmittel der Beschwerde zu. Insoweit das Bundesfinanzgericht die Unzulässigkeit der Anordnung feststellt, unterliegen die dadurch erlangten Auskünfte dem Verwertungsverbot im Sinne des § 98 Abs. 4.
 
 ## Art. 1 § 100
 <!-- {"label":"Art. 1 § 100","id":"NOR12043130","since":"1959-01-01"} -->
@@ -1158,11 +1190,11 @@ Die Anwendung gelinderer Mittel ist aufzuheben, sobald ihre Voraussetzungen nich
 § 119. Zur Untersuchung des Sachverhaltes kann die Finanzstrafbehörde Ermittlungen und Beweisaufnahmen jeder Art selbst durchführen oder andere Dienststellen der Bundesfinanzverwaltung um deren Durchführung ersuchen.
 
 ## Art. 1 § 120
-<!-- {"label":"Art. 1 § 120","id":"NOR40166770","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"Art. 1 § 120","id":"NOR40173960","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
-§ 120. (1) Die Finanzstrafbehörde ist berechtigt, zur Durchführung der Finanzstrafrechtspflege mit allen Dienststellen der Gebietskörperschaften einschließlich jener der Post- und Telegraphenverwaltung, ferner mit anderen Körperschaften des öffentlichen Rechtes und mit der Oesterreichischen Nationalbank in ihrer Eigenschaft als Überwachungsstelle für die Devisenbewirtschaftung unmittelbares Einvernehmen durch Ersuchschreiben zu pflegen. Derartige Ersuchschreiben sind mit möglichster Beschleunigung zu beantworten oder es sind die entgegenstehenden Hindernisse sogleich bekanntzugeben; erforderlichenfalls ist Akteneinsicht zu gewähren.
-(2) Die Beantwortung von Ersuchschreiben gemäß Abs. 1, die sich auf Straftaten einer bestimmten Person beziehen, darf mit dem Hinweis auf bestehende gesetzliche Verpflichtungen zur Verschwiegenheit oder darauf, daß es sich um automationsunterstützt verarbeitete personenbezogene Daten handelt, nur dann abgelehnt werden, wenn diese Verpflichtungen Abgabenbehörden gegenüber ausdrücklich auferlegt sind oder wenn der Beantwortung überwiegende öffentliche Interessen entgegenstehen, die im einzelnen anzuführen und zu begründen sind.
-(3) Die im § 158 Abs. 4 BAO den Abgabenbehörden eingeräumten Befugnisse stehen auch den Finanzstrafbehörden für Zwecke des Finanzstrafverfahrens zu.
+§ 120. (1) Die Finanzstrafbehörde ist berechtigt, zum Zwecke der Finanzstrafrechtspflege die Unterstützung aller Behörden und öffentlichen Dienststellen des Bundes, der Länder und der Gemeinden sowie anderer durch Gesetz eingerichteter Körperschaften und Anstalten des öffentlichen Rechts sowie der Oesterreichischen Nationalbank in Bezug auf ihre Aufgaben nach dem Devisengesetz 2004, BGBl. I Nr. 123/2003, unmittelbar in Anspruch zu nehmen. Solchen Ersuchen ist ehest möglich zu entsprechen oder es sind entgegenstehende Hindernisse unverzüglich bekannt zu geben. Erforderlichenfalls ist Akteneinsicht zu gewähren.
+(2) Ersuchen der Finanzstrafbehörde, die sich auf Straftaten einer bestimmten Person beziehen, dürfen mit dem Hinweis auf bestehende gesetzliche Verpflichtungen zur Verschwiegenheit oder darauf, daß es sich um automationsunterstützt verarbeitete personenbezogene Daten handelt, nur dann abgelehnt werden, wenn diese Verpflichtungen Abgabenbehörden gegenüber ausdrücklich auferlegt sind oder wenn der Beantwortung überwiegende öffentliche Interessen entgegenstehen, die im einzelnen anzuführen und zu begründen sind.
+(3) Die im § 158 Abs. 4 BAO den Abgabenbehörden eingeräumten Befugnisse stehen auch den Finanzstrafbehörden für Zwecke des Finanzstrafverfahrens zu. Darüber hinaus sind die Finanzstrafbehörden berechtigt, die gemäß § 57 Abs. 1 Z 1 bis 6, 10 bis 11 und 12 des Sicherheitspolizeigesetzes – SPG, BGBl. Nr. 566/1991, die zur Sachenfahndung gemäß § 57 Abs. 2 SPG, die gemäß § 22b Abs. 2 des Passgesetzes 1992, BGBl. Nr. 839/1992 sowie die gemäß § 55 Abs. 4 des Waffengesetzes 1996 – WaffG, BGBl. I Nr. 12/1997, soweit Waffenverbote betroffen sind, verarbeiteten Daten für Zwecke der Finanzstrafrechtspflege einzusehen, soweit dies für die Durchführung eines Finanzstrafverfahrens wegen des Verdachtes auf ein gemäß § 58 Abs. 2 lit. a in die Zuständigkeit eines Spruchsenates fallendes Finanzvergehen erforderlich ist. Die Einsichtnahme hat zu unterbleiben, wenn im Einzelfall schutzwürdige Geheimhaltungsinteressen (§§ 1 Abs. 1, 8 und 9 DSG 2000) die mit der Einsichtnahme verfolgten Zwecke überwiegen.
 (4) Auf den Verkehr mit ausländischen Behörden sind völkerrechtliche Verträge, unmittelbar wirksame Rechtsvorschriften der Europäischen Union, das EU-Amtshilfegesetz (EU-AHG), BGBl. I Nr. 112/2012, das Zollrechts-Durchführungsgesetz (ZollR-DG), BGBl. Nr. 659/1994 sowie das EU-Finanzstrafzusammenarbeitsgesetz (EU-FinStrZG), BGBl. I Nr. 105/2014 anzuwenden.
 
 ## Art. 1 § 121
