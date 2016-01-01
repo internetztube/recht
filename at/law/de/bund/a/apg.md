@@ -86,14 +86,12 @@ nicht übersteigt;
 (4) Bei einem Pensionsantritt nach dem Monatsersten nach der Erreichung des Regelpensionsalters (§§ 4 Abs. 1 und 16 Abs. 6) erhöht sich der nach Abs. 1 ermittelte Wert frühestens ab dem Vorliegen der Mindestversicherungszeit um 0,35% für jeden Monat des späteren Pensionsantrittes, höchstens jedoch um 12,6% der Leistung. Abs. 2 letzter Satz ist anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40167870","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
+<!-- {"label":"§ 6","id":"NOR40167869","since":"2016-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Invaliditäts-, Berufsunfähigkeits- und Erwerbsunfähigkeitspension, Ausmaß**
-§ 6. (1) Wird die Invaliditäts- oder Berufsunfähigkeits- oder Erwerbsunfähigkeitspension nach Vollendung des 60. Lebensjahres in Anspruch genommen, so bestimmt sich das Ausmaß der Leistung nach § 5, wobei das Höchstausmaß der Verminderung bei einem Pensionsantritt vor dem Regelpensionsalter
-- 1. 13,8 % dieser Leistung beträgt oder
-- 2. 11 % dieser Leistung beträgt, wenn mindestens 120 Schwerarbeitsmonate innerhalb der letzten 240 Kalendermonate vor dem Stichtag vorliegen.
+§ 6. (1) Wird die Invaliditäts- oder Berufsunfähigkeits- oder Erwerbsunfähigkeitspension nach Vollendung des 60. Lebensjahres in Anspruch genommen, so bestimmt sich das Ausmaß der Leistung nach § 5,, wobei das Höchstausmaß der Verminderung bei einem Pensionsantritt vor dem Regelpensionsalter 13,8 % dieser Leistung beträgt.
 (2) Wird die Invaliditäts- oder Berufsunfähigkeits- oder Erwerbsunfähigkeitspension vor Vollendung des 60. Lebensjahres in Anspruch genommen, so sind zu ermitteln:
-- 1. die Leistung nach § 5 unter Anwendung des Abs. 1 Z 1 und 2, wobei die Z 2 nur auf Personen anzuwenden ist, die das 57. Lebensjahr vollendet haben;
+- 1. die Leistung nach § 5 unter Anwendung des Abs. 1 letzter Halbsatz;
 - 2. die Zahl der Monate ab dem Stichtag (§ 223 Abs. 2 ASVG) bis zum Monatsersten nach Vollendung des 60. Lebensjahres (Zurechnungsmonate); fällt der Zeitpunkt der Vollendung des 60. Lebensjahres selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Halbsatzes.
 Das Ausmaß der Leistung ergibt sich aus der Leistung nach Z 1, wenn die Zahl der Versicherungsmonate den Wert von 476 Monaten übersteigt, sonst aus der Vervielfachung der Leistung nach Z 1 mit der Summe aus den Versicherungsmonaten und Zurechnungsmonaten, die den Wert von 476 Monaten nicht übersteigen darf, geteilt durch die Zahl der Versicherungsmonate.
 (3) Liegen ausschließlich Versicherungsmonate nach diesem Bundesgesetz vor, so sind bei der Anwendung des Abs. 2 jene Teilgutschriften, die bis zum Ablauf des Kalenderjahres der Vollendung des 18. Lebensjahres erworben wurden, sowie die darauf entfallenden Versicherungszeiten nur dann zu berücksichtigen, wenn dies für die versicherte Person günstiger ist.
