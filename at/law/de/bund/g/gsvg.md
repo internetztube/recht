@@ -79,7 +79,7 @@ aus, so erstreckt sich ihre Pflichtversicherung in der Kranken- und Pensionsvers
   - a) Präsenz- oder Ausbildungsdienst leisten, ausgenommen die in lit. b genannten Personen,
   - b) Ausbildungsdienst leisten, ab dem 13. Monat des Ausbildungsdienstes,
 wenn sie zuletzt nach dem GSVG oder FSVG, nicht jedoch nach dem ASVG pensionsversichert waren;
-- 2. Personen, die auf Grund des Zivildienstgesetzes ordentlichen oder außerordentlichen Zivildienst oder einen Auslandsdienst nach § 12b des Zivildienstgesetzes leisten, wenn sie zuletzt nach dem GSVG oder FSVG, nicht jedoch nach dem ASVG, pensionsversichert waren;
+- 2. Personen, die auf Grund des Zivildienstgesetzes ordentlichen oder außerordentlichen Zivildienst leisten, wenn sie zuletzt nach dem GSVG oder FSVG, nicht jedoch nach dem ASVG, pensionsversichert waren;
 - 3. Personen, die Übergangsgeld aus der Pensionsversicherung nach diesem Bundesgesetz beziehen, wenn sie nicht nach § 3 Abs. 5 pflichtversichert sind;
 - 3a. Personen, die Wochengeld nach diesem Bundesgesetz beziehen, soweit sie nicht nach Z 4 oder § 2 pflichtversichert sind;
 - 4. Personen, die ihr Kind (§ 116a Abs. 2) in den ersten 48 Kalendermonaten nach der Geburt oder im Fall einer Mehrlingsgeburt ihre Kinder in den ersten 60 Kalendermonaten nach der Geburt tatsächlich und überwiegend im Sinne des § 116a Abs. 4 bis 7 im Inland erziehen, wenn sie zuletzt nach dem GSVG oder FSVG, nicht jedoch nach dem ASVG, pensionsversichert waren.
@@ -433,7 +433,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (3) Die Meldepflichten für die im § 3 Abs. 2 und 5 genannten Pflichtversicherten obliegen dem Träger der Einrichtung, in der die Ausbildung erfolgt.
 (3a) Die Meldepflichten obliegen
 - 1. für die nach § 3 Abs. 3 Z 1 pflichtversicherten Präsenz- oder Ausbildungsdienst Leistenden dem Bundesministerium für Landesverteidigung;
-- 2. für die nach § 3 Abs. 3 Z 2 pflichtversicherten Zivil- oder Auslandsdienstleistenden dem Bundesministerium für Inneres;
+- 2. für die nach § 3 Abs. 3 Z 2 pflichtversicherten Zivildienstleistenden dem Bundesministerium für Inneres;
 - 3. für die nach § 3 Abs. 3 Z 3 pflichtversicherten BezieherInnen von Übergangsgeld dem Pensionsversicherungsträger;
 - 4. für die nach § 3 Abs. 3 Z 4 pflichtversicherten Erziehenden dem Krankenversicherungsträger;
 - 5. für die nach § 3 Abs. 3 Z 3a pflichtversicherten Bezieherinnen von Wochengeld dem Krankenversicherungsträger.
@@ -1372,7 +1372,7 @@ festzusetzen, wobei der Kostenanteil 30% der dem Versicherungsträger erwachsend
 § 88. (1) Der Versicherungsträger hat die bei ihm pflichtversicherten Jugendlichen zwecks Überwachung ihres Gesundheitszustandes jährlich mindestens einmal einer ärztlichen Untersuchung zu unterziehen. Für die Durchführung der Untersuchungen kommen insbesondere Vertragsärzte, Einrichtungen der Vertragsärzte und sonstiger Vertragspartner, Vertrags-Gruppenpraxen sowie eigene Einrichtungen in Betracht.
 (2) Als Jugendliche im Sinne des Abs. 1 gelten Personen nach Vollendung des 15. Lebensjahres, soweit sie aber das 15. Lebensjahr vor Beendigung der allgemeinen Schulpflicht vollendet haben, nach dem Ablauf des letzten Schuljahres, alle diese, solange sie das 18. Lebensjahr noch nicht vollendet haben.
 (3) Der Versicherungsträger hat dem Jugendlichen die im Zusammenhang mit der Untersuchung entstehenden Fahrtkosten nach Maßgabe der Bestimmungen des § 103 zu ersetzen.
-(4) Der Bund ersetzt dem Versicherungsträger 50 v. H. der tatsächlich entstandenen, nachgewiesenen Untersuchungskosten gemäß Abs. 1 sowie 60 v. H. des Aufwandes gemäß Abs. 3. Wenn dies der Verwaltungsvereinfachung dient, kann der Ersatz des Bundes durch einen Pauschbetrag abgegolten werden, der vom Bundesminister für soziale Verwaltung unter Bedachtnahme auf die Zahl der vom Versicherungsträger vorzunehmenden Untersuchungen, die durchschnittlichen Kosten der Untersuchungen und die durchschnittliche Höhe der entstehenden Fahrtkosten festzusetzen ist.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 144/2015)
 
 ## § 89
 <!-- {"label":"§ 89","id":"NOR12098566","since":"1990-07-01","amended_by":"BGBl. Nr. 295/1990"} -->
