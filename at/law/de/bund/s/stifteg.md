@@ -13,7 +13,7 @@ language_status: "official"
 # Stiftungseingangssteuergesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40178354","since":"2015-12-29","amended_by":"BGBl. I Nr. 160/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40178356","since":"2016-01-01","amended_by":"BGBl. I Nr. 160/2015"} -->
 
 § 1. (1) Der Stiftungseingangssteuer nach diesem Bundesgesetz unterliegen unentgeltliche Zuwendungen an eine privatrechtliche Stiftung oder an damit vergleichbare Vermögensmassen.
 (2) Die Steuerpflicht ist gegeben, wenn
@@ -24,7 +24,7 @@ im Zeitpunkt der Zuwendung einen Wohnsitz, den gewöhnlichen Aufenthalt, den Sit
 (4) Die Steuerschuld entsteht im Zeitpunkt der Zuwendung. Bei Zuwendungen, die bereits vor der Entstehung der privatrechtlichen Stiftung oder der damit vergleichbaren Vermögensmasse geleistet werden, entsteht die Steuerschuld erst mit der Entstehung der Körperschaft.
 (5) Die Steuer ist vom zugewendeten Vermögen nach Abzug von Schulden und Lasten, die in wirtschaftlicher Beziehung zum zugewendeten Vermögen stehen, zu berechnen. Für die Wertermittlung ist der Zeitpunkt des Entstehens der Steuerschuld maßgeblich. Die Bewertung richtet sich nach den Vorschriften des Ersten Teiles des Bewertungsgesetzes (Allgemeine Bewertungsvorschriften).
 (6) Steuerfrei bleiben
-- 1. Zuwendungen unter Lebenden von körperlichen beweglichen Sachen und Geldforderungen an
+- 1. Zuwendungen an
   - – inländische juristische Personen, die gemeinnützige, mildtätige oder kirchliche Zwecke verfolgen,
   - – inländische Institutionen gesetzlich anerkannter Kirchen und Religionsgesellschaften, wenn diese eine Stiftung oder vergleichbare Vermögensmasse sind,
   - – vergleichbare ausländische juristische Personen aus dem EU/EWR-Raum, die die Verfolgung gemeinnütziger, mildtätiger oder kirchlicher Zwecke durch Vorlage eines jährlichen Tätigkeitsberichts und eines Jahresabschlusses nachweisen;
