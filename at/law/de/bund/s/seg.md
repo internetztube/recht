@@ -575,21 +575,6 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 § 63. (1) Wird der Verwaltungsrat von der Hauptversammlung ermächtigt, über den Ausschluss des Bezugsrechts gemäß § 170 Abs. 2 AktG zu entscheiden, so hat der Verwaltungsrat hierüber in sinngemäßer Anwendung des § 153 Abs. 4 zweiter Satz AktG spätestens zwei Wochen vor Zustandekommen des Beschlusses des Verwaltungsrats einen Bericht zu veröffentlichen.
 (2) Wird der Verwaltungsrat von der Hauptversammlung ermächtigt, über die bedingte Kapitalerhöhung für die Einräumung von Aktienoptionen an leitende Angestellte und geschäftsführende Direktoren gemäß § 159 Abs. 3 AktG zu entscheiden, so hat der Verwaltungsrat hierüber einen Bericht gemäß § 159 Abs. 2 Z 3 AktG vor Zustandekommen des Beschlusses des Verwaltungsrats zu veröffentlichen.
 
-## § 64
-<!-- {"label":"§ 64","id":"NOR40053104","since":"2004-10-08"} -->
-
-**5. Hauptstück**
-**Strafbestimmungen und Zwangsstrafen**
-**Strafbestimmungen**
-§ 64. (1) Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen ist vom Gericht zu bestrafen, wer als Mitglied des Vorstands, des Aufsichtsrats oder des Verwaltungsrats oder als geschäftsführender Direktor, Beauftragter oder Abwickler einer Europäischen Gesellschaft (SE)
-- 1. in Berichten, Darstellungen und Übersichten betreffend die Gesellschaft oder mit ihr verbundene Unternehmen, die an die Öffentlichkeit oder an die Gesellschafter gerichtet sind, wie insbesondere Jahresabschluss (Konzernabschluss) und Lagebericht (Konzernlagebericht),
-- 2. in einer öffentlichen Aufforderung zur Beteiligung an der Gesellschaft,
-- 3. in Vorträgen oder Auskünften in der Hauptversammlung,
-- 4. in Auskünften, die nach § 272 UGB einem Abschlussprüfer oder die sonstigen Prüfern der Gesellschaft zu geben sind, oder
-- 5. in Berichten, Darstellungen und Übersichten an den Aufsichtsrat, den Verwaltungsrat oder deren Vorsitzende die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erhebliche Umstände, auch wenn sie nur einzelne Geschäftsfälle betreffen, unrichtig wiedergibt, verschleiert oder verschweigt.
-(2) Ebenso ist zu bestrafen, wer als Mitglied des Vorstands, als geschäftsführender Direktor oder als Abwickler einen gemäß § 81 Abs. 1 AktG oder gemäß § 58 Abs. 1 angesichts einer drohenden Gefährdung der Liquidität der Europäischen Gesellschaft (SE) gebotenen Sonderbericht nicht erstattet.
-(3) Das Strafverfahren obliegt den Gerichtshöfen erster Instanz.
-
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40198775","since":"2016-01-01"} -->
 
