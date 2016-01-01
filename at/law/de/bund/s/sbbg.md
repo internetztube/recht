@@ -1,0 +1,170 @@
+---
+title: "Sozialbetrugsbekämpfungsgesetz"
+short: "SBBG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 113/2015"
+source_id: "20009245"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Sozialbetrugsbekämpfungsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40173935","since":"2016-01-01"} -->
+
+**1. Abschnitt**
+**Allgemeine Bestimmungen**
+**Zweck des Gesetzes**
+§ 1. Zweck des Gesetzes ist die Verstärkung der Abwehr, Verhinderung und Verfolgung von Sozialbetrug (Sozialbetrugsbekämpfung) und damit die Sicherstellung, dass selbständige und unselbständige Erwerbstätigkeiten zu vorschriftsgemäßen Bedingungen im Sinne des Schutzes der Arbeitnehmer/innen, des Sozialsystems und des fairen Wettbewerbs ausgeübt werden. Illegale Verhaltensweisen insbesondere in Verbindung mit Erwerbstätigkeiten – entsprechend ihren wirtschaftlichen und sozialen Folgen – sollen durch verbesserte Koordination und wirksame Kontrollen der zuständigen Behörden und Einrichtungen bekämpft werden.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40173936","since":"2016-01-01"} -->
+
+**Anwendungsbereich**
+§ 2. Sozialbetrug im Sinne dieses Bundesgesetzes bezeichnet alle Verhaltensweisen, die eine Verletzung von Pflichten zum Gegenstand haben, die Dienstnehmern/Dienstnehmerinnen, Dienstgebern/Dienstgeberinnen versicherungspflichtigen Selbständigen im Zusammenhang mit der Erbringung oder Ausführung von Dienst- oder Werkleistungen und Beziehern/Bezieherinnen von Versicherungs-, Sozial- oder sonstige Transferleistungen auferlegt sind und die der Sicherung des Sozialversicherungsbeitrags-, des Steuer- sowie des Zuschlagsaufkommens nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetzes (BUAG), BGBl. Nr. 414/1972, und dem Insolvenz-Entgeltsicherungsgesetz 1977 (IESG), BGBl. Nr. 324/1977, und dem Bezug von Versicherungs-, Sozial- oder sonstige Transferleistungen dienen, insbesondere, wenn
+- 1. der/die Dienstgeber/in vorsätzlich Beiträge eines/einer Dienstnehmers/in zur Sozialversicherung dem berechtigten Versicherungsträger vorenthält, oder
+- 2. jemand die Anmeldung einer Person zur Sozialversicherung in dem Wissen, dass die in Folge der Anmeldung auflaufenden Sozialversicherungsbeiträge nicht vollständig geleistet werden sollen, vornimmt, vermittelt oder in Auftrag gibt, oder
+- 3. jemand die Meldung einer Person zur Bauarbeiter-Urlaubs- und Abfertigungskasse (BUAK) in dem Wissen, dass die in Folge der Meldung auflaufenden Zuschläge nicht vollständig geleistet werden sollen, vornimmt, vermittelt oder in Auftrag gibt, oder
+- 4. Personen gewerbsmäßig zur selbstständigen oder unselbstständigen Erwerbstätigkeit ohne die erforderliche Anmeldung zur Sozialversicherung oder ohne die erforderliche Gewerbeberechtigung angeworben, vermittelt oder überlassen werden, oder
+- 5. eine größere Zahl illegal erwerbstätiger Personen (Z 4) beschäftigt oder mit der selbstständigen Durchführung von Arbeiten beauftragt wird, oder
+- 6. Personen zur Sozialversicherung mit dem Vorsatz angemeldet werden, Versicherungs-, Sozial- oder sonstige Transferleistungen zu beziehen, obwohl diese keine unselbstständige Erwerbstätigkeit aufnehmen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40173937","since":"2016-01-01"} -->
+
+**2. Abschnitt**
+**Behördenkooperation**
+**Kooperations- und Informationsstellen**
+§ 3. (1) Die Sozialbetrugsbekämpfung obliegt den in diesem Gesetz aufgezählten Behörden oder Einrichtungen (im Folgenden Kooperations- und Informationsstellen genannt) im Rahmen ihres gesetzmäßigen Wirkungsbereichs.
+(2) Als Kooperationsstellen im Sinne dieses Bundesgesetzes gelten
+- 1. die Finanzstraf- und Abgabenbehörden des Bundes,
+- 2. die Träger der Krankenversicherung ausgenommen die Betriebskrankenkassen im Sinne des § 23 Abs. 1 Z 2 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955 (im Folgenden Träger der Krankenversicherung),
+- 3. die Bauarbeiter-Urlaubs- und Abfertigungskasse,
+- 4. die Insolvenz-Entgelt-Fonds-Service GmbH und
+- 5. die Sicherheitsbehörden
+(3) Als Informationsstellen im Sinne dieses Bundesgesetzes gelten
+- 1. die Bezirksverwaltungsbehörden,
+- 2. die Gewerbebehörden,
+- 3. die Arbeitsinspektion und
+- 4. das Arbeitsmarktservice.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40173938","since":"2016-01-01"} -->
+
+**Zusammenarbeit**
+§ 4. (1) Die Kooperations- und Informationsstellen haben im Rahmen ihres gesetzmäßigen Wirkungsbereichs zur Sozialbetrugsbekämpfung zusammenzuwirken und sich gegenseitig zu unterstützen.
+(2) Die Kooperations- und Informationsstellen sind verpflichtet,
+- 1. einen Verdacht auf Sozialbetrug den zuständigen Kooperationsstellen möglichst frühzeitig zu melden,
+- 2. für den regelmäßigen Informations- und Erfahrungsaustausch mit anderen Kooperations- und Informationsstellen zu sorgen, und
+- 3. ihre Ermittlungen und Amtshandlungen bei der Verfolgung von Verstößen nach Möglichkeit aufeinander abzustimmen sowie bei Sachverhaltsermittlungen und Kontrollen koordiniert vorzugehen.
+(3) Zur Erleichterung der Kontaktaufnahme und der Umsetzung der in Abs. 2 genannten Verpflichtungen haben die Abgabenbehörden, die Träger der Krankenversicherung, die Bauarbeiter-Urlaubs- und Abfertigungskasse und die Sicherheitsbehörden jeweils einen/eine Sozialbetrugsbekämpfungsbeauftragte/n für jedes Bundesland zu bestellen.
+(4) Für Zwecke der Sozialbetrugsbekämpfung wird ein Beirat unter der Leitung des Bundesministeriums für Arbeit, Soziales und Konsumentenschutz eingerichtet, dem jeweils ein/e Vertreter/in des Bundesministeriums für Finanzen, des Bundesministeriums für Inneres, des Bundesministeriums für Justiz, des Bundesministeriums für Gesundheit, des Bundesministeriums für Wissenschaft, Forschung und Wirtschaft, des Hauptverbands der österreichischen Sozialversicherungsträger, der Bauarbeiter-Urlaubs- und Abfertigungskasse und die Insolvenz-Entgelt-Fonds-Service GmbH angehören.
+(5) Aufgabe des Beirats ist die Verbesserung der Bekämpfung des Sozialbetrugs. Dazu zählen insbesondere:
+- 1. Diskussion allgemeiner Probleme im Zusammenhang mit der Sozialbetrugsbekämpfung,
+- 2. Erörterung von Trends und Entwicklungen sowie Erarbeitung und Bewertung möglicher Maßnahmen zur Verbesserung der Sozialbetrugsbekämpfung (wie etwa eine Weiterentwicklung von Ermittlungsmethoden)
+- 3. Festlegung gemeinsamer Prioritäten in der Sozialbetrugsbekämpfung; Entwicklung eines gemeinsamen Aktionsplans zur verbesserten Bekämpfung von Sozialbetrug,
+- 4. Festlegung von Empfehlungen für den Aufgabenbereich der Sozialbetrugsbekämpfungsbeauftragten gemäß Abs. 3,
+- 5. Festlegung von Handlungsleitfäden sowie Ablaufbeschreibungen, um die Zusammenarbeitsverpflichtungen des Abs. 2 in spezifischen Konstellationen zu konkretisieren.
+(6) Der Beirat hat jährlich mindestens zweimal zusammenzutreten. Er ist vom/von der Vorsitzenden des Beirates einzuberufen. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat den Beirat innerhalb von sechs Monaten nach Inkrafttreten des Bundesgesetzes einzuberufen und den Vorsitz zu führen.
+(7) Beschlüsse sind mit der absoluten Mehrheit der Stimmen aller Mitglieder des Beirates zu fassen. Bei Stimmengleichheit entscheidet die Stimme des/der Vorsitzenden. Das Nähere über die Sitzungen und die Beschlussfassung hat die vom Beirat zu beschließende Geschäftsordnung zu bestimmen. Für die Beschlussfassung der Geschäftsordnung und jede ihrer Änderungen ist eine Mehrheit von mindestens zwei Dritteln der Stimmen aller Mitglieder des Beirates erforderlich.
+(8) Der Beirat kann Vertreter/innen der Bundesarbeitskammer, der Wirtschaftskammer Österreich und des Österreichischen Gewerkschaftsbundes und der Vereinigung der Österreichischen Industrie sowie andere Experten/Expertinnen anhören. Für die im Abs. 5 Z 3 genannten Aufgaben des Beirates haben die angeführten Interessenvertretungen ein Anhörungsrecht.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40173939","since":"2016-01-01"} -->
+
+**Datenaustausch; Informationsverbundsystem**
+§ 5. (1) Zur Bekämpfung von Sozialbetrug im Sinne der §§ 153c bis 153e des Strafgesetzbuches (StGB), BGBl. Nr. 60/1974, haben bei Vorliegen eines Sozialbetrugsverdachts nach diesen Bestimmungen die Kooperationsstellen und die Staatsanwaltschaften einander alle für dessen Prüfung erforderlichen Informationen und Daten zur Verfügung zu stellen, soweit deren Kenntnis für die Erfüllung der gesetzmäßigen Aufgaben der jeweiligen Kooperationsstelle oder Staatsanwaltschaft im Rahmen ihrer gesetzmäßigen Zuständigkeit erforderlich ist. Der Datenaustausch hat über die Datenbank gemäß Abs. 2 zu erfolgen und ist auf die im Abs. 2 genannten Datenarten beschränkt.
+(2) Das Bundesministerium für Finanzen hat zum Zweck des Erfassens und der erleichterten Ermittlung von Sozialbetrugsfällen nach den §§ 153c bis 153e StGB eine Sozialbetrugsdatenbank zu führen. In dieser Datenbank werden die Daten über natürliche und juristische Personen verarbeitet, wenn sich Anhaltspunkte für das Vorliegen von Sozialbetrug im Sinne der §§ 153c bis 153e StGB ergeben. Die in Frage kommenden Datenarten sind:
+- 1. (früherer) Familienname oder Nachname, Geburtsname, Vornamen, Sozialversicherungsnummer und Geburtsdatum, Geburtsort, Geschlecht, Staatsangehörigkeit, Aufenthalts- und Arbeitsberechtigungen, ausgeübte Tätigkeit sowie Entlohnung,
+- 2. bei Unternehmen Firmennamen und Betriebsnamen, Firmensitz, Betriebssitz und Betriebsstätten, Struktur des Betriebes (zB Konzern-, Stamm-, Filialbetrieb), Betriebsgegenstand, Branchenzugehörigkeit, sowie Name und Wohnsitz der Person, bei der Anhaltspunkte für das Vorliegen von Sozialbetrug bestehen,
+- 3. die Abgabenbehörde, die die Überprüfung durchgeführt hat,
+- 4. die Darlegung der Anhaltspunkte für das Vorliegen von Sozialbetrug,
+- 5. Schriftverkehr mit den Kooperationsstellen sowie weiteren Personen, Unternehmen und Behörden in Zusammenhang mit Ermittlungen sowie Zeitpunkt der Einleitung und der Zeitpunkt der Erledigung des Verfahrens durch die Abgabenbehörden und Zeitpunkt und die Art der Erledigung durch das Gericht oder die Staatsanwaltschaft,
+- 6. sonstige erfoderliche Beweismittel (Niederschriften mit Zeugen, Beschuldigten, Dokumente, Rechnungen)
+- 7. Daten zu den einschlägigen Straftatbeständen sowie Höhe der nicht entrichteten Lohn- und Sozialabgaben, Zeitraum der Beschäftigung oder der sich aus der Sozialversicherungsanmeldung ergebende Beschäftigungszeitraum.
+(3) Die Datenbank gemäß Abs. 2 wird als Informationsverbundsystem im Sinne des § 4 Z 13 des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, geführt. Die Bundesrechenzentrum GmbH wird mit dem Betrieb der Datenbank gemäß Abs. 2 betraut. Das Bundesministerium für Finanzen übt sowohl die Funktion des Betreibers gemäß § 50 DSG 2000 als auch die des Dienstleisters gemäß § 4 Z 5 DSG 2000 aus. Das Bundesministerium für Finanzen trifft die Verpflichtung zur Vornahme der Meldung nach den §§ 17 und 19 DSG 2000 für die im § 3 Abs. 2 genannten Kooperationsstellen und die Staatsanwaltschaften als datenschutzrechtliche Auftraggeber/innen. Die Datenbank ist derart auszugestalten, dass eine Weitergabe von Daten gemäß Abs. 2 auf konkrete Kooperationsstellen und Staatsanwaltschaften beschränkt werden kann und den Anforderungen des § 14 Abs. 2 DSG 2000, insbesondere betreffend Zutritts- und Zugriffsberechtigungen, Protokollierungen und Dokumentationen, entspricht.
+(4) Der Zeitpunkt der Aufnahme der Datenbank gemäß Abs. 2 sowie Näheres über die Vorgangsweise bei dem in den Abs. 1 und 2 sowie 5 und 6 vorgesehenen Verwenden von Daten im Hinblick auf die für die jeweilige Datenverwendung notwendigen Datensicherheitsmaßnahmen sind vom Bundesminister für Finanzen durch Verordnung festzulegen. Für das Verwenden von Daten gemäß den Abs. 1 und 2 sowie 5 und 6 hat die Verordnung Regelungen im Sinne des § 14 Abs. 2 DSG 2000, insbesondere über Zutritts- und Zugriffsberechtigungen, Protokollierungen und Dokumentationen, vorzusehen.
+(5) Der Informations- und Datenaustausch erfolgt zwischen den Kooperationsstellen und den Staatsanwaltschaften über die Datenbank gemäß Abs. 2. Dabei haben die einzelnen Kooperationsstellen und die einzelnen Staatsanwaltschaften im Zusammenhang mit dem Erfassen der Daten und der dem Erfassen gleich zu haltenden Verarbeitung unter Berücksichtigung der Erforderlichkeit nach Abs. 1 die Entscheidung zu treffen, welche Daten an welche andere Kooperationsstelle oder Staatsanwaltschaft weitergeben wird. Zum Zwecke der Durchführung von konkreten Ermittlungen, Amtshandlungen und Maßnahmen bei der Bekämpfung von Sozialbetrug im Sinne der §§ 153c bis 153e StGB sind die Kooperationsstellen und die Staatsanwaltschaften berechtigt, in die Sozialbetrugsdatenbank auf automationsunterstütztem Weg Einsicht zu nehmen.
+(6) In der Datenbank gemäß Abs. 2 verarbeitete personenbezogene Daten eines konkreten Sozialbetrugsverdachts sind nach Ablauf von fünf Jahren nach der Verarbeitung des ersten Datums in der Sozialbetrugsdatenbank zu löschen. Personenbezogene Daten von nach den §§ 153c bis 153e StGB Verurteilten sind nach Ablauf von zehn Jahren ab der Verurteilung zu löschen. Sofern ersichtlich ist, dass sich der Sozialbetrugsverdacht nicht bestätigt, sind die Daten unverzüglich zu löschen. Diese Löschungsverpflichtungen gelten auch für die bei den Kooperationsstellen direkt verwendeten Daten. Die den Kooperationsstellen in anderen Rechtsvorschriften eingeräumten datenschutzrechtlichen Ermächtigungen und auferlegten datenschutzrechtlichen Pflichten werden jedoch nicht berührt.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40173940","since":"2016-01-01"} -->
+
+**Ermittlungsbefugnisse der Finanzstraf- und Abgabenbehörden und ihrer Organe**
+§ 6. (1) Die Staatsanwaltschaft kann bei der Verfolgung von Straftaten nach den §§ 153c bis 153e StGB die Hilfe der Finanzstraf- und Abgabenbehörden des Bundes und ihrer Organe in Anspruch nehmen.
+(2) Die im Abs. 1 genannten Behörden und Organe der Bundesfinanzverwaltung sind im Rahmen ihrer Aufgaben verpflichtet, Ermittlungen zu jedem ihnen zur Kenntnis gelangten Anfangsverdacht betreffend Straftaten nach den §§ 153c bis 153e StGB zu führen. In diesem Umfang werden sie im Dienste der Strafrechtspflege (Art. 10 Abs. 1 Z 6 B-VG) tätig und haben die in der Strafprozessordnung den Sicherheitsbehörden zukommenden Aufgaben und Befugnisse unter sinngemäßer Anwendung des § 196 Abs. 4 des Finanzstrafgesetzes, BGBl. Nr. 129/1958, wahrzunehmen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40173941","since":"2016-01-01"} -->
+
+**Privatbeteiligung**
+§ 7. Den Trägern der Krankenversicherung und den Abgabenbehörden des Bundes kommen im Ermittlungsverfahren sowie im Haupt- und Rechtsmittelverfahren nach den §§ 153c bis 153e StGB kraft Gesetzes im Rahmen ihres jeweiligen Zuständigkeitsbereichs die Stellung eines Privatbeteiligten zu.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40173942","since":"2016-01-01"} -->
+
+**3. Abschnitt**
+**Maßnahmen gegen Scheinunternehmen**
+**Verfahren zur Feststellung des Scheinunternehmens**
+§ 8. (1) Scheinunternehmen ist ein Unternehmen, das vorrangig darauf ausgerichtet ist,
+- 1. Lohnabgaben, Beiträge zur Sozialversicherung, Zuschläge nach dem BUAG oder Entgeltansprüche von Arbeitnehmer/inne/n zu verkürzen, oder
+- 2. Personen zur Sozialversicherung anzumelden, um Versicherungs-, Sozial- oder sonstige Transferleistungen zu beziehen, obwohl diese keine unselbstständige Erwerbstätigkeit aufnehmen.
+(2) Ein Verdacht auf Vorliegen eines Scheinunternehmens ist gegeben, wenn die Anhaltspunkte bei einer Gesamtbetrachtung ihrem Gewicht, ihrer Bedeutung und ihrem wahren wirtschaftlichen Gehalt nach berechtigte Zweifel begründen, ob
+- 1. die Anmeldung zur Sozialversicherung oder die Meldung bei der Bauarbeiter-Urlaubs- und Abfertigungskasse vom Vorsatz getragen ist, die in Folge der Anmeldung oder Meldung auflaufenden Lohn- und Sozialabgaben oder Zuschläge nach dem BUAG zur Gänze zu entrichten, oder
+- 2. die Anmeldung zur Sozialversicherung vom Vorsatz getragen ist, dass die angemeldeten Personen eine unselbstständige Erwerbstätigkeit aufnehmen.
+Die Abgabenbehörden des Bundes haben die Ermittlungen hinsichtlich des Verdachtes auf Vorliegen eines Scheinunternehmens im Sinne dieser Bestimmung durchzuführen.
+(3) Anhaltspunkte für einen Verdacht auf Vorliegen eines Scheinunternehmens sind insbesondere:
+- 1. Auffälligkeiten im Rahmen einer Risiko- und Auffälligkeitsanalyse nach § 42b ASVG oder vergleichbaren Instrumenten,
+- 2. Unauffindbarkeit von für das Unternehmen tätigen Personen, die dem angegebenen Geschäftszweig entsprechen, an der der Abgabenbehörde oder dem Träger der Krankenversicherung nach dem ASVG zuletzt bekannt gegebenen Adresse oder der im Firmenbuch eingetragenen Geschäftsanschrift,
+- 3. Unmöglichkeit des Herstellens eines persönlichen Kontakts zu dem/der Rechtsträger/in oder dessen/deren organschaftlichen Vertreters/Vertreterin über die im Firmenbuch eingetragenen Geschäftsanschrift oder die der Abgabenbehörde oder dem Träger der Krankenversicherung nach dem ASVG zuletzt bekannt gegebene Adresse,
+- 4. Verwendung falscher oder verfälschter Urkunden oder Beweismittel durch die dem Unternehmen zuzurechnenden Personen,
+- 5. Nichtvorhandensein von dem angegebenen Geschäftszweig angemessenen Betriebsmitteln oder Betriebsvermögen,
+- 6. Vorliegen nicht bloß geringer Rückstände an Sozialversicherungsbeiträgen im Zeitpunkt einer Anmeldung des/der Dienstnehmers/Dienstnehmerin zur Sozialversicherung.
+(4) Die für die Feststellung der Scheinunternehmerschaft zuständige Abgabenbehörde ist das Finanzamt der Betriebsstätte (§ 81 Einkommensteuergesetz 1988 – EStG 1988, BGBl. Nr. 400/1988), dem die Wahrnehmung der Angelegenheiten des vom betroffenen Unternehmen vorzunehmenden Steuerabzuges vom Arbeitslohn obliegt. Besteht ein Verdacht auf Vorliegen eines Scheinunternehmens, ist dieser dessen Rechtsträger/in durch die Abgabenbehörde schriftlich mitzuteilen. Zum Zwecke der Klärung des Sachverhalts nach § 7 Abs. 1a Insolvenz-Entgeltsicherungsgesetz (IESG), BGBl. Nr. 324/1977, hat die Abgabenbehörde die IEF-Service GmbH über das Bestehen eines Verdachts im Sinne des ersten Satzes schriftlich zu informieren.
+(5) Die Zustellung dieser Mitteilung hat nach dem 3. Abschnitt des Zustellgesetzes (ZustG), BGBl. Nr. 200/1982, elektronisch ohne Zustellnachweis zu erfolgen. Dabei gelten außerdem § 35 Abs. 6 zweiter Satz ZustG sowie, soweit er sich auf das Einlangen der elektronischen Verständigung bezieht, § 35 Abs. 8 ZustG und, soweit er sich auf eine elektronische Zustelladresse bezieht, § 37 ZustG nicht.
+(6) Ist die elektronische Zustellung nicht möglich, hat die physische Zustellung an die der Abgabenbehörde zuletzt bekannt gegebene Adresse und an eine allfällig im Firmenbuch eingetragene Geschäftsanschrift, die als Abgabestellen im Sinne des § 2 Z 4 ZustG gelten, ohne Zustellnachweis zu erfolgen. Die physische Zustellung wird auch dann bewirkt, wenn die Voraussetzungen des ZustG in Bezug auf die Anwesenheit des/der Empfängers/Empfängerin oder eines/einer Vertreters/Vertreterin nicht vorliegen oder das Dokument – insbesondere wegen Unauffindbarkeit des/der Empfängers/Empfängerin – nicht in eine für die Abgabestelle bestimmte Abgabeeinrichtung eingelegt oder an der Abgabestelle zurückgelassen werden konnte. Bei Zustellung durch einen Zustelldienst oder ein Organ einer Gemeinde gilt die Zustellung am dritten Werktag nach Übergabe an den Zustelldienst oder die Gemeinde als bewirkt. § 26 Abs. 2 zweiter Satz ZustG ist nicht anzuwenden.
+(7) Gegen den mitgeteilten Verdacht kann binnen einer Woche ab Zustellung Widerspruch bei der Abgabenbehörde erhoben werden. Der Widerspruch kann nur durch persönliche Vorsprache des/der Rechtsträgers/Rechtsträgerin oder dessen/deren organschaftlichen Vertreters/Vertreterin erfolgen.
+(8) Wird kein Widerspruch erhoben, hat die Abgabenbehörde mit Bescheid festzustellen, dass das Unternehmen, hinsichtlich dessen ein Verdacht nach Abs. 2 vorliegt, als Scheinunternehmen gilt. Für die Zustellung dieses Bescheids gelten die Abs. 5 und 6. Der rechtskräftige Bescheid ist allen Kooperationsstellen, der Gewerbebehörde und dem Auftragnehmerkataster Österreich zu übermitteln; dasselbe gilt für allfällige spätere Änderungen betreffend die Feststellung als Scheinunternehmen.
+(9) Wird Widerspruch erhoben, hat die Abgabenbehörde nach Durchführung eines Ermittlungsverfahrens mit Bescheid festzustellen, ob das Unternehmen, hinsichtlich dessen ein Verdacht nach Abs. 2 vorliegt, als Scheinunternehmen gilt. Die Feststellung als Scheinunternehmen gilt als wichtiger Grund im Sinne des § 102 der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961. Für die Zustellung dieses Bescheids gilt die der Abgabenbehörde zuletzt bekannt gegebene Adresse als Abgabestelle im Sinne des § 2 Z 4 ZustG. Die physische Zustellung wird auch dann bewirkt, wenn die Voraussetzungen des ZustG in Bezug auf die Anwesenheit des/der Empfängers/Empfängerin oder eines/einer Vertreters/Vertreterin nicht vorliegen oder die schriftliche Verständigung von der Hinterlegung – insbesondere wegen Unauffindbarkeit des/der Empfängers/Empfängerin – nicht in eine für die Abgabestelle bestimmte Abgabeeinrichtung eingelegt, an der Abgabestelle zurückgelassen oder an der Eingangstüre angebracht werden konnte. Der rechtskräftige Bescheid oder das Erkenntnis des Verwaltungsgerichts ist allen Kooperationsstellen, der Gewerbebehörde und dem Auftragnehmerkataster Österreich zu übermitteln; dasselbe gilt für allfällige spätere Änderungen betreffend die Feststellung als Scheinunternehmen.
+(10) Das Bundesministerium für Finanzen hat eine Liste der rechtskräftig festgestellten Scheinunternehmen im Internet zu veröffentlichen (Identität, Firmenbuchnummer und Geschäftsanschrift des Scheinunternehmens).
+(11) Handelt es sich beim Scheinunternehmen um einen im Firmenbuch eingetragene/n Rechtsträger/in, so ist der rechtskräftige Bescheid oder das Erkenntnis des Verwaltungsgerichts von der Abgabenbehörde auch dem zuständigen Firmenbuchgericht zu übermitteln; dasselbe gilt für allfällige spätere Änderungen betreffend die Feststellung als Scheinunternehmen. Das Gericht hat aufgrund einer solchen Mitteilung von Amts wegen die Eintragung gemäß § 3 Abs. 1 Z 15a des Firmenbuchgesetzes (FBG), BGBl. Nr. 10/1991, vorzunehmen oder zu löschen. Handelt es sich beim Scheinunternehmen um eine Kapitalgesellschaft, so hat die Abgabenbehörde beim zuständigen Firmenbuchgericht gegebenenfalls auch einen Antrag auf Löschung der Gesellschaft wegen Vermögenslosigkeit gemäß § 40 FBG zu stellen.
+(12) Auf das Verfahren sind die Vorschriften der BAO sinngemäß mit den vorgenannten und folgenden Besonderheiten anzuwenden:
+- 1. Für die Mitteilung nach Abs. 4 gilt § 93 Abs. 3 bis 6 BAO sinngemäß. Weiters ist darauf hinzuweisen, dass im Falle der Erhebung des Widerspruchs das ordentliche Verfahren eingeleitet wird.
+- 2. Die Frist für die Einbringung einer Beschwerde nach § 243 BAO beträgt eine Woche. § 245 Abs. 3 BAO gilt nicht.
+- 3. Die Frist für den Antrag auf Wiedereinsetzung nach § 308 Abs. 3 BAO beträgt zwei Wochen. Soweit die Frist zur Erhebung des Widerspruchs gegen den mitgeteilten Verdacht nach Abs. 7 versäumt wurde, hat die persönliche Vorsprache innerhalb der Frist für den Antrag auf Wiedereinsetzung zu erfolgen. Die Frist nach § 309 BAO beträgt sechs Wochen.
+- 4. Beschwerden gegen Bescheide nach den Abs. 8 und 9 sind an das Bundesfinanzgericht zu richten.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40173943","since":"2016-01-01"} -->
+
+**Haftung für Entgelt**
+§ 9. Ab der rechtskräftigen Feststellung des Scheinunternehmens haftet der/die Auftrag gebende Unternehmer/in, wenn er/sie zum Zeitpunkt der Auftragserteilung wusste oder wissen musste, dass es sich beim Auftrag nehmenden Unternehmen um ein Scheinunternehmen nach § 8 handelt, zusätzlich zum Scheinunternehmen als Bürg/e/in und Zahler/in nach § 1357 des Allgemeinen Bürgerlichen Gesetzbuches (ABGB), JGS Nr. 946/1811, für Ansprüche auf das gesetzliche, durch Verordnung festgelegte oder kollektivvertragliche Entgelt für Arbeitsleistungen im Rahmen der Beauftragung der beim Scheinunternehmen beschäftigten Arbeitnehmer/innen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40173944","since":"2016-01-01"} -->
+
+**4. Abschnitt**
+**Schlussbestimmungen**
+**Verweisungen**
+§ 10. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40173945","since":"2016-01-01"} -->
+
+**Vollziehung**
+§ 11. Mit der Vollziehung dieses Bundesgesetzes sind betraut, hinsichtlich
+- 1. der §§ 1, 2, 3, 4, 5 Abs. 1 und 3 der Bundesminister für Arbeit, Soziales und Konsumentenschutz, der Bundesminister für Finanzen, die Bundesministerin für Inneres, der Bundesminister für Justiz, die Bundesministerin für Gesundheit und der Bundesminister für Wissenschaft, Forschung und Wirtschaft,
+- 2. des § 5 Abs. 2 der Bundesminister für Finanzen,
+- 3. des § 6 der Bundesminister für Finanzen und der Bundesminister für Justiz,
+- 4. des § 7 der Bundesminister für Justiz,
+- 5. des § 8 der Bundesminister für Finanzen und der Bundesminister für Arbeit, Soziales, und Konsumentenschutz und
+- 6. des § 9 der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40173946","since":"2016-01-01"} -->
+
+**Inkrafttreten**
+§ 12. Dieses Bundesgesetz tritt mit 1. Jänner 2016 in Kraft.
