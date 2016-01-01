@@ -146,7 +146,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 (5) Bei Eintritt des Ausnahmegrundes nach § 2 Abs. 1 Z 5 endet die Krankenversicherung mit Ablauf des Kalendermonates, in dem dieser Ausnahmegrund eingetreten ist. Tritt der Ausnahmegrund am ersten eines Kalendermonates ein, endet die Krankenversicherung mit Ablauf des vorhergehenden Kalendermonates.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40125160","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 7","id":"NOR40178543","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Unterbrechung der Versicherung**
 § 7. (1) Die Versicherung wird für die Zeit eines Urlaubes gegen Einstellung der Bezüge (Karenzurlaub) unterbrochen.
@@ -184,7 +184,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 (5) Abs. 1 gilt entsprechend für den Antrag eines vermeintlich Versicherungsberechtigten auf Selbstversicherung. Die Abs. 2 und 3 sind mit der Maßgabe anzuwenden, dass die Formalversicherung auch dann endet, wenn die Person ihre Mitteilung widerruft.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12095349","since":"1977-01-01","amended_by":"BGBl. Nr. 707/1976"} -->
+<!-- {"label":"§ 9","id":"NOR40178544","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **ABSCHNITT II**
 **Versicherungsträger**
@@ -291,7 +291,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 18. Die Mittel zur Bestreitung der Aufwendungen in der Krankenversicherung nach diesem Bundesgesetz werden, soweit sie nicht durch sonstige Einnahmen gedeckt sind, durch Beiträge der Dienstgeber und der Dienstnehmer aufgebracht.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40146679","since":"2012-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+<!-- {"label":"§ 19","id":"NOR40178546","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Beitragsgrundlage**
 § 19. (1) Grundlage für die Bemessung der allgemeinen Beiträge ist
@@ -334,7 +334,7 @@ Ab 1.1.2015 beträgt die Höchstbeitragsgrundlage 4 650,00 € vgl. BGBl. II Nr.
 (3) Weist der Versicherte/die Versicherte für die geringfügige Tätigkeit bis zum 30. Juni des Kalenderjahres, das dem Jahr der Beitragsgrundlagenbildung gemäß den Abs. 1 und 2 folgt, die tatsächlichen allgemeinen monatlichen Beitragsgrundlagen für die einzelnen Kalendermonate nach, so sind diese für die Feststellung der Vollversicherungspflicht und für die Bemessung der Beiträge maßgeblich.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40165651","since":"2015-01-01","amended_by":"BGBl. II Nr. 288/2014"} -->
+<!-- {"label":"§ 20","id":"NOR40174439","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Allgemeine Beiträge**
 § 20. (1) Als allgemeiner Beitrag sind, sofern sich nicht aus Abs. 2 etwas anderes ergibt, 6,72 % der Beitragsgrundlage (§ 19) zu leisten.
@@ -372,21 +372,21 @@ der Beitragsgrundlage.
 (2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind auf den Ergänzungsbeitrag nach Abs. 1 anzuwenden.
 
 ## § 20d
-<!-- {"label":"§ 20d","id":"NOR40066231","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 20d","id":"NOR40174440","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Beiträge für Versicherte, die geringfügige Tätigkeiten ausüben**
 § 20d. (1) Versicherte, die auch eine oder mehrere geringfügige Tätigkeiten nach § 1 ausüben, haben hinsichtlich dieser Tätigkeiten einen Pauschalbeitrag zu leisten. Für jeden Kalendermonat beträgt dieser Pauschalbeitrag 4,00% (allgemeiner Beitrag 3,75% und Zusatzbeitrag 0,25%) der allgemeinen Beitragsgrundlage nach § 19a.
 (2) Beiträge nach Abs. 1 sind nur so weit vorzuschreiben, als die Summe der allgemeinen Beitragsgrundlagen aus allen Tätigkeiten im Kalendermonat die Höchstbeitragsgrundlage nicht überschreitet.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40094916","since":"2006-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 21","id":"NOR40174441","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Sonderbeiträge**
 § 21. (1) Von den Sonderzahlungen, das sind Zahlungen, die in größeren Zeiträumen als Kalendermonaten gewährt werden, wie zum Beispiel ein 13. oder 14. Monatsbezug, Weihnachts- oder Urlaubsgeld, Gewinnanteile oder Bilanzgeld, sind unbeschadet der Bestimmung des § 19 Abs. 3 Beiträge mit dem gleichen Hundertsatz wie für die allgemeinen Beiträge (§ 20) zu leisten. Hiebei sind die in einem Kalenderjahr fällig werdenden Sonderzahlungen bis zum doppelten Betrag der für Jänner dieses Jahres geltenden Höchstbeitragsgrundlage (§ 19 Abs. 6) zu berücksichtigen. § 19 Abs. 7 gilt entsprechend.
 (2) Der Zusatzbeitrag nach § 20a sowie der Pauschalbeitrag nach § 20d sind unter Bedachtnahme auf Abs. 1 auch von den Sonderzahlungen zu leisten.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40161887","since":"2014-01-01","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 22","id":"NOR40174443","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Aufteilung der Beitragslast**
 § 22. (1) Von den nach den §§ 20 Abs. 1 und 21 festgesetzten Beiträgen entfallen auf den Versicherten 3,75% der Beitragsgrundlage und auf den Dienstgeber 2,97 % der Beitragsgrundlage. ist die Beitragsgrundlage ein Waisenversorgungsgenuß, so hat der Dienstgeber den Beitrag zur Gänze allein zu tragen.
@@ -405,7 +405,7 @@ der Beitragsgrundlage.
 (3) Die Abs. 1 und 2 sind auf nach § 8 Abs. 1 Z 1 lit. e ASVG Teilversicherte nicht anzuwenden.
 
 ## § 22b
-<!-- {"label":"§ 22b","id":"NOR40134484","since":"2012-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
+<!-- {"label":"§ 22b","id":"NOR40174444","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Beiträge in der Krankenversicherung von mit inländischen Pensionsleistungen (Ruhe- und Versorgungsbezüge) vergleichbaren ausländischen Renten**
 § 22b. (1) Wird eine ausländische Rente bezogen, die vom Geltungsbereich
@@ -450,7 +450,7 @@ erfasst ist, so ist, wenn ein Anspruch des Beziehers/der Bezieherin der ausländ
 § 25. Die Mittel zur Bestreitung der Aufwendungen in der Unfallversicherung werden, soweit sie nicht durch sonstige Einnahmen gedeckt sind, durch Beiträge der Dienstgeber aufgebracht.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40120565","since":"2008-10-01","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 26","id":"NOR40178547","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Beitragsgrundlage**
 § 26. (1) Grundlage für die Bemessung der Beiträge ist (sind)
@@ -470,7 +470,7 @@ erfasst ist, so ist, wenn ein Anspruch des Beziehers/der Bezieherin der ausländ
 (4) Grundlage für die Bemessung der Beiträge bildet in den Fällen des § 7 Abs. 3 die letzte unmittelbar vor der Karenzierung bestandene Beitragsgrundlage, wobei sich diese jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz erhöht, um den sich bei Bundesbeamten des Dienststandes das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956 einschließlich einer allfälligen Teuerungszulage ändert.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR40021442","since":"2002-01-01","amended_by":"BGBl. I Nr. 102/2001"} -->
+<!-- {"label":"§ 26a","id":"NOR40178548","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Beiträge**
 § 26a. (1) Für jeden in § 26 genannten Versicherten ist ein Beitrag zu entrichten, dessen Höhe mit einem Hundertsatz der Beitragsgrundlage (§ 26), höchstens mit 0,5 v. H. dieser Grundlage, durch die Satzung der Versicherungsanstalt öffentlich Bediensteter festzusetzen ist. Der Hundertsatz darf durch die Satzung nicht höher festgesetzt werden, als dies zur Erfüllung der Aufgaben der Unfallversicherung notwendig ist.
@@ -726,7 +726,7 @@ Vergütung für die Mitwirkung an fremden Aufgaben gemäß § 82.
 (2) Wird wahrgenommen, daß Waisenrenten oder Kinderzuschüsse vom Zahlungsempfänger nicht zugunsten des Kindes verwendet werden, so kann die Versicherungsanstalt mit Zustimmung des Pflegschafts(Vormundschafts)gerichtes einen anderen Zahlungsempfänger bestellen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12095519","since":"1986-01-01","amended_by":"BGBl. Nr. 115/1986"} -->
+<!-- {"label":"§ 49","id":"NOR40178549","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Rückforderung zu Unrecht erbrachter Leistungen**
 § 49. (1) Zu Unrecht erbrachte Geldleistungen sowie der Aufwand für zu Unrecht erbrachte Sachleistungen sind von der Versicherungsanstalt zurückzufordern, wenn der Empfänger die Gewährung der Leistung durch bewußt unwahre Angaben, bewußte Verschweigung maßgebender Tatsachen oder Verletzung der Meldevorschriften (§ 15) herbeigeführt hat oder wenn der Empfänger erkennen mußte, daß die Leistung nicht oder nicht in dieser Höhe gebührte.
@@ -794,7 +794,7 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 - 3. im Versicherungsfall der Mutterschaft mit dem Beginn der achten Woche vor der voraussichtlichen Entbindung; wenn aber die Entbindung vor diesem Zeitpunkt erfolgt, mit der Entbindung; ist der Tag der voraussichtlichen Entbindung nicht festgestellt worden, mit dem Beginn der achten Woche vor der Entbindung. Darüber hinaus gilt der Versicherungsfall der Mutterschaft bei Dienstnehmerinnen in jenem Zeitpunkt und für jenen Zeitraum als eingetreten, in dem diese auf Grund besonderer Vorschriften des Mutterschutzrechtes im Einzelfall auf Grund des Zeugnisses eines Arbeitsinspektionsarztes oder eines Amtsarztes nicht beschäftigt werden dürfen, weil Leben oder Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung oder Aufnahme einer Beschäftigung gefährdet wäre.
 
 ## § 53a
-<!-- {"label":"§ 53a","id":"NOR40144719","since":"2012-12-14","amended_by":"BGBl. I Nr. 107/2012"} -->
+<!-- {"label":"§ 53a","id":"NOR40178550","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Organspende**
 § 53a. (1) Einer Krankheit im Sinne des § 53 Z 1 ist gleichzuhalten, wenn ein Versicherter/eine Versicherte (Angehöriger/Angehörige) in nicht auf Gewinn gerichteter Absicht einen Teil seines/ihres Körpers zur Übertragung in den Körper eines anderen Menschen spendet. Der Versicherungsfall der Krankheit gilt mit dem Zeitpunkt als eingetreten, in dem die erste ärztliche Maßnahme gesetzt wird, die der späteren Entnahme des Körperteiles voranzugehen hat. Der Versicherungsfall umfasst auch die Nachkontrolle nach § 9 Organtransplantationsgesetz OTPG, BGBl. I Nr. 108/2012.
@@ -829,7 +829,7 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 (4) Tritt im Falle des – gemäß § 84 anzuwendenden – § 134 Abs. 2 und 3 ASVG während der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit eine Änderung in der Versicherungszuständigkeit ein, so geht die Leistungszuständigkeit auf den versicherungszuständig gewordenen Träger der Krankenversicherung über. Dies gilt auch, wenn die Versicherungszuständigkeit auf den Träger einer nach einem anderen Bundesgesetz geregelten Krankenversicherung übergeht, mit der Maßgabe, daß die Leistungen vom versicherungszuständig gewordenen Träger der Krankenversicherung nach den für ihn geltenden Vorschriften weiter zu gewähren sind.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40154143","since":"2013-08-01","amended_by":"BGBl. I Nr. 139/2013"} -->
+<!-- {"label":"§ 56","id":"NOR40178551","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Anspruchsberechtigung der Angehörigen**
 § 56. (1) Angehörige haben Anspruch auf die Leistungen, wenn sie ihren gewöhnlichen Aufenthalt im Inland haben und weder nach den Vorschriften dieses Bundesgesetzes noch nach anderer gesetzlicher Vorschrift krankenversichert sind und für sie auch seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers Krankenfürsorge nicht vorgesehen ist. Der gewöhnliche Aufenthalt im Inland ist auch dann anzunehmen, wenn sich der (die) Angehörige
@@ -944,7 +944,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (6) Die Versicherungsanstalt hat die für eine Organtransplantation notwendigen Anmelde- und Registrierungskosten als Leistung der Krankenbehandlung zu übernehmen. Der entsprechende Betrag wird an den gezahlt, der diese Kosten getragen hat. Das Nähere wird unter Bedachtnahme auf die im Einzelfall vorliegenden besonderen Erfordernisse des Anmelde- und Registrierungsverfahrens in der Satzung geregelt; dabei kann die Versicherungsanstalt unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit auch eine Obergrenze für die Übernahme der Anmelde- und Registrierungskosten vorsehen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40137791","since":"2012-05-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 63","id":"NOR40178552","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Ärztliche Hilfe**
 § 63. (1) Die ärztliche Hilfe wird durch Vertragsärzte und Vertrags-Gruppenpraxen, durch Wahlärzte und Wahl-Gruppenpraxen (§ 59 Abs. 1) sowie durch Ärzte in eigenen Einrichtungen (oder Vertragseinrichtungen) der Versicherungsanstalt gewährt. Im Rahmen der Krankenbehandlung (§ 62 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
@@ -1057,7 +1057,7 @@ für 2019: 20,31 €)
 (3) Die Versicherungsanstalt kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß sie sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 ist anzuwenden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40120572","since":"2003-12-31","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 66","id":"NOR40178553","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Gewährung der Anstaltspflege oder der medizinischen Hauskrankenpflege**
 § 66. (1) Wenn und solange es die Art der Krankheit erfordert, ist Pflege in einer Krankenanstalt zu gewähren. Wenn und solange es die Art der Krankheit zuläßt, ist anstelle von Anstaltspflege medizinische Hauskrankenpflege zu gewähren. Die Anstaltspflege ist auch zu gewähren, wenn die Möglichkeit einer medizinischen Hauskrankenpflege nicht gegeben ist.
@@ -1076,11 +1076,11 @@ für 2019: 20,31 €)
 § 67. Wird der Erkrankte bei der Gewährung der Anstaltspflege gemäß § 66 in einer Krankenanstalt, mit der die Versicherungsanstalt in einem Vertragsverhältnis steht, aufgenommen, so hat die Krankenanstalt die Aufnahme binnen acht Tagen der Versicherungsanstalt anzuzeigen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40114683","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
+<!-- {"label":"§ 68","id":"NOR40174445","since":"2016-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
 
 **Beziehungen zu den Krankenanstalten**
 § 68. (1) (Grundsatzbestimmung) Für die Regelung der Beziehungen der Versicherungsanstalt zu den landesgesundheitsfondsfinanzierten Krankenanstalten sind die Bestimmungen des § 148 des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe anzuwenden, daß die Krankenanstalten verpflichtet sind, die gemäß § 66 anspruchsberechtigten Erkrankten in die allgemeine Gebührenklasse aufzunehmen und die Versicherungsanstalt abweichend von § 148 Z 10 dritter Satz des Allgemeinen Sozialversicherungsgesetzes berechtigt ist, vertragliche Vereinbarungen über Leistungen im Sinne des § 59 Abs. 1 zweiter Satz zu treffen.
-(2) (Grundsatzbestimmung) Die Verträge mit anderen als in Abs. 1 genannten Krankenanstalten bedürfen zu ihrer Rechtsgültigkeit der schriftlichen Form und haben insbesondere nähere Bestimmungen über die Einweisung, die im Zweifelsfall vorzunehmende Überprüfung der Identität des/der Patienten/Patientin und die rechtmäßige Verwendung der ecard, die Einsichtnahme in alle Unterlagen für die Beurteilung des Krankheitsfalles, wie zB in die Krankengeschichte, Röntgenaufnahmen, Laboratoriumsbefunde, ferner über die ärztliche Untersuchung durch einen von der Versicherungsanstalt beauftragten Facharzt in der Anstalt im Einvernehmen mit dieser zu enthalten. Die Krankenanstalten sind verpflichtet, die ecard und die ecard-Infrastruktur nach Maßgabe der technischen Verfügbarkeit zu verwenden.
+(2) (Grundsatzbestimmung) Die Verträge mit den in Abs. 1 genannten Krankenanstalten bedürfen zu ihrer Rechtsgültigkeit der schriftlichen Form und haben insbesondere nähere Bestimmungen über die Einweisung, die Überprüfung der Identität des Patienten/der Patientin und die rechtmäßige Verwendung der ecard, die Einsichtnahme in alle Unterlagen für die Beurteilung des Krankheitsfalles, wie zB in die Krankengeschichte, Röntgenaufnahmen, Laboratoriumsbefunde, ferner über die ärztliche Untersuchung durch einen vom Versicherungsträger beauftragten Facharzt/eine vom Versicherungsträger beauftragte Fachärztin in der Anstalt im Einvernehmen mit dieser zu enthalten. Die Überprüfung der Identität ist für Patienten/Patientinnen bis zum vollendeten 14. Lebensjahr nur im Zweifelsfall vorzunehmen. Die Krankenanstalten sind verpflichtet, die ecard und die ecard-Infrastruktur nach Maßgabe der technischen Verfügbarkeit zu verwenden.
 (3) Für Krankenanstalten nach Abs. 2 ist § 149 Abs. 3, 3a, 3b, 4 und 6 ASVG mit der Maßgabe anzuwenden, dass die Versicherungsanstalt berechtigt ist, vertragliche Vereinbarungen über Leistungen im Sinne des § 59 Abs. 1 zweiter Satz zu treffen und die Höhe der Zahlungen und die Zahlungsbedingungen hiefür festzulegen.
 
 ## § 68a
@@ -1118,7 +1118,7 @@ für 2019: 20,31 €)
 § 70. Die Versicherungsanstalt kann unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit gemäß den §§ 70a und 70b Maßnahmen zur Festigung der Gesundheit und Maßnahmen der erweiterten Rehabilitation gewähren.
 
 ## § 70a
-<!-- {"label":"§ 70a","id":"NOR40125166","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 70a","id":"NOR40178554","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Maßnahmen zur Festigung der Gesundheit**
 § 70a. (1) Die Versicherungsanstalt kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft sowie nach Maßgabe des § 70 Maßnahmen zur Festigung der Gesundheit gewähren.
@@ -1325,7 +1325,7 @@ Wochengeld gemäß den §§ 162 sowie 165 bis 168.
 (3) Eine Krankheit, die ihrer Art nach nicht in Anlage 1 zum Allgemeinen Sozialversicherungsgesetz im Sinne des Abs. 1 oder 2 enthalten ist, gilt im Einzelfall als Berufskrankheit, wenn die Versicherungsanstalt auf Grund gesicherter wissenschaftlicher Erkenntnisse feststellt, daß diese Krankheit ausschließlich oder überwiegend durch die Verwendung schädigender Stoffe oder Strahlen bei einer vom Versicherten ausgeübten Beschäftigung oder bei einem Auslandseinsatz (§ 91 Abs. 2) entstanden ist; diese Feststellung bedarf zu ihrer Wirksamkeit der Zustimmung des Bundesministeriums für soziale Verwaltung.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40120574","since":"2004-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 93","id":"NOR40178555","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Bemessungsgrundlage**
 § 93. (1) Bemessungsgrundlage ist unbeschadet der Bestimmungen der Abs. 2, 3, 3a und 3b das Gehalt (der sonstige monatliche Bezug) bzw. die Entschädigung des Versicherten im Zeitpunkt des Eintrittes des Versicherungsfalles einschließlich der ruhegenußfähigen (pensionsfähigen) Zulagen, der Zulagen, die Anspruch auf eine Zulage zum Ruhegenuß (zur Pension) begründen, allfällige Teuerungszulagen und finanzielle Zuwendungen einer (ausgegliederten) Einrichtung, ausgenommen die anspruchsbegründenden Nebengebühren im Sinne des Pensionsgesetzes 1965. Kürzungen des Gehaltes (des sonstigen monatlichen Bezuges) im Einzelfall auf Grund dienstrechtlicher Vorschriften bleiben außer Betracht.
@@ -1564,7 +1564,7 @@ erreicht, so sind solche Versicherungsfälle nach diesem Bundesgesetz auf Antrag
 (7) Werden laufende Unterhaltsleistungen bzw. Einkünfte im Sinne des Abs. 6 bereits im Zeitpunkt des Wiederauflebens des Versorgungsbezuges bezogen, wird die Anrechnung ab diesem Zeitpunkt wirksam, in allen anderen Fällen mit dem Beginn des Kalendermonates, der auf den Eintritt des Anrechnungsgrundes folgt.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40154144","since":"2013-08-01","amended_by":"BGBl. I Nr. 139/2013"} -->
+<!-- {"label":"§ 113","id":"NOR40178556","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Rente der früheren Ehefrau (des früheren Ehemannes)**
 § 113. (1) Die Bestimmungen über den Anspruch auf Witwen(Witwer)rente und das Ausmaß der Witwen(Witwer)rente – ausgenommen die Bestimmungen des § 112 Abs. 3 und 4 – gelten, soweit im folgenden nichts anderes bestimmt ist, sinngemäß für die frühere Ehefrau (den früheren Ehemann) des (der) verstorbenen Versicherten, wenn dieser (diese) zur Zeit seines (ihres) Todes aufgrund eines gerichtlichen Urteiles, eines gerichtlichen Vergleiches oder einer vor der Auflösung oder Nichtigerklärung der Ehe schriftlich eingegangenen Verpflichtung für den Lebensunterhalt seiner früheren Ehefrau (ihres früheren Ehemannes) aufzukommen oder dazu beizutragen hatte.
@@ -1609,7 +1609,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 § 116. Die Hinterbliebenenrenten nach Empfängern von Versehrtenrenten dürfen zusammen das Ausmaß der Versehrtenrente (zuzüglich einer allfälligen Zusatzrente) nicht übersteigen. Alle Hinterbliebenenrenten dürfen zusammen 80. v. H. der Bemessungsgrundlage nicht übersteigen. Sie sind innerhalb des Höchstausmaßes verhältnismäßig zu kürzen.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR12095603","since":"1977-01-01"} -->
+<!-- {"label":"§ 117","id":"NOR40211637","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Ersatzleistung des Bundes**
 § 117. Der Bund ersetzt der Versicherungsanstalt die Aufwendungen für Leistungen, die auf Grund von Dienstunfällen im Sinne des § 91 Abs. 2 und von Berufskrankheiten im Sinne des § 92 Abs. 2 gewährt werden. Fließen der Versicherungsanstalt als Folge dieser Versicherungsfälle Zahlungen auf Grund des § 125 zu, so sind sie auf die Ersatzleistung des Bundes anzurechnen.
@@ -1628,7 +1628,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 (4) Die Ersatzansprüche sind vom jeweils ersatzberechtigten Versicherungsträger bei sonstigem Verlust des Anspruches binnen sechs Jahren von dem Tag an geltend zu machen, an dem die letzte Leistung, auf die sich der Ersatzanspruch gründet, erbracht wurde.
 
 ## § 118a
-<!-- {"label":"§ 118a","id":"NOR40062265","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 118a","id":"NOR40178557","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Belastungsausgleich für den Aufwand für Anstalts(Entbindungsheim)pflege**
 § 118a. Für den Ausgleich der sich aus der Durchführung der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens ergebenden unterschiedlichen Belastungen der Krankenversicherungsträger ist § 322a des Allgemeinen Sozialversicherungsgesetzes entsprechend anzuwenden.
@@ -2054,7 +2054,7 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 (5) Die Versicherungsanstalt hat die von der Generalversammlung beschlossene Erfolgsrechnung binnen vier Monaten nach der Beschlußfassung im Internet zu verlautbaren.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR40134487","since":"2012-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
+<!-- {"label":"§ 152","id":"NOR40178558","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Vermögensanlage**
 § 152. (1) Die zur Anlage verfügbaren Mittel des Versicherungsträgers sind zinsenbringend anzulegen. Sie dürfen unbeschadet des Abs. 3 und des § 153 nur angelegt werden:
@@ -2878,7 +2878,7 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 - 3. rückwirkend mit 1. Jänner 2014 § 85 samt Überschrift.
 
 ## § 241
-<!-- {"label":"§ 241","id":"NOR40172686","since":"2015-07-10","amended_by":"BGBl. I Nr. 79/2015"} -->
+<!-- {"label":"§ 241","id":"NOR40178559","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 79/2015**
 § 241. Die §§ 2 Abs. 1 Z 5, 8 Abs. 4, 12 samt Überschrift, 15a Abs. 1 und 19 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2015 treten mit 1. Jänner 2017 in Kraft.
