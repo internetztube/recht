@@ -217,29 +217,13 @@ verfügt werden. Abschnitt VI ist anzuwenden, § 14 hingegen nicht.
 § 12a. (1) Zivildienstpflichtige sind zur Leistung des ordentlichen Zivildienstes nicht mehr heranzuziehen, wenn sie im Ausland mindestens zwei Jahre Entwicklungshilfedienst im Sinne des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983, geleistet haben und ihnen dies von dem für Angelegenheiten der Entwicklungszusammenarbeit zuständigen Bundesminister bestätigt wird.
 (2) Zivildienstpflichtige, die neben der österreichischen Staatsbürgerschaft auch die Staatsangehörigkeit eines anderen Staates besitzen und in dem anderen Staat ihren Wehr- oder Zivildienst (Wehrersatzdienst) abgeleistet haben, sind – unbeschadet bestehender zwischenstaatlicher Vereinbarungen – zur Leistung des ordentlichen Zivildienstes nicht mehr heranzuziehen.
 
-## § 12b
-<!-- {"label":"§ 12b","id":"NOR40068157","since":"2006-01-01"} -->
-
-§ 12b. (1) (Verfassungsbestimmung) Zivildienstpflichtige, die sich vor Zuweisung zum ordentlichen Zivildienst einem anerkannten Träger (Abs. 4) vertraglich zur unentgeltlichen Leistung eines durchgehend mindestens 12 Monate dauernden Dienstes im Ausland verpflichtet haben, werden bis zur Vollendung ihres 28. Lebensjahres nicht zum Antritt des ordentlichen Zivildienstes herangezogen.
-(2) Die Träger sind verpflichtet, dem Bundesminister für Inneres den Abschluß eines Vertrages gemäß Abs. 1 mit einem Zivildienstpflichtigen sowie die Auflösung eines solchen Vertrages anzuzeigen.
-(3) (Verfassungsbestimmung) Zivildienstpflichtige, die bis zur Vollendung des 30. Lebensjahres nachweisen, daß sie Dienst von der in Abs. 1 genannten Art und Mindestdauer an einem anerkannten Dienstplatz geleistet haben, sind zur Leistung des ordentlichen Zivildienstes nicht mehr heranzuziehen. Wird der Dienst aus Gründen, die der Zivildienstpflichtige nicht zu vertreten hat, vorzeitig beendet, so ist die im Dienst zurückgelegte Zeit, soweit sie zwei Monate übersteigt, auf den ordentlichen Zivildienst anzurechnen.
-(4) Als Träger eines Dienstes können auf deren Antrag juristische Personen mit Sitz im Inland anerkannt werden, die nicht auf Gewinn berechnet sind, soweit sie Gewähr dafür bieten, daß der Einsatz Zivildienstpflichtiger den Interessen der Republik Österreich dient. Der Dienst kann nur in Einrichtungen zum Gedenken der Opfer des Nationalsozialismus (Gedenkdienst) oder im Rahmen von Vorhaben geleistet werden, die der Erreichung oder Sicherung des Friedens im Zusammenhang mit bewaffneten Konflikten (Friedensdienst) oder der wirtschaftlichen und sozialen Entwicklung eines Landes (Sozialdienst) dienen. Die Anerkennung wird für bestimmte Dienstplätze ausgesprochen, wenn erwartet werden kann, daß Zivildienstpflichtige dort einer dem Wesen eines solchen Dienstes entsprechenden Auslastung unterliegen. Sie ist für Vorhaben im Friedens- und Sozialdienst mit deren voraussichtlichen Dauer zu befristen.
-(5) Über die Anerkennung eines Trägers entscheidet der Bundesminister für Inneres, der hinsichtlich der Dienstplätze das Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten herzustellen hat; dieser hat hiebei darauf Bedacht zu nehmen, daß das Vorhaben im außenpolitischen Interesse der Republik Österreich liegt.
-(6) Die Anerkennung kann auch mit Auflagen verbunden werden. Für Einrichtungen des Gedenkdienstes ist die Anerkennung mit der Auflage der Einhaltung eines vom Träger mit dem Antrag vorzulegenden „Dienstplanes für Gedenkdiener“ zu verbinden, der insbesondere die gebotene zeitliche Inanspruchnahme der Gedenkdiener sowie deren Verpflichtung zur schriftlichen Berichterstattung an den Bundesminister für Inneres im Wege der zuständigen österreichischen Vertretungsbehörde regelt.
-(7) Die Anerkennung ist zu widerrufen, wenn eine der in Abs. 4 genannten Voraussetzungen nicht vorgelegen hat oder nicht mehr vorliegt. Sie kann auch aus anderen wichtigen Gründen widerrufen werden, insbesondere wenn eine Auflage nicht oder nicht innerhalb einer gesetzten Frist erfüllt worden ist.
-(8) Der Bundesminister für Inneres ist ermächtigt, namens des Bundes einen gemeinnützigen, nicht auf Gewinn gerichteten Verein zu gründen und zu unterstützen. Ziel dieses Vereins ist es, die Auslandsdienste insbesondere finanziell zu fördern. Mitglieder können ausschließlich Gebietskörperschaften, gesetzliche Interessenvertretungen sowie gesetzlich anerkannte Kirchen und Religionsgesellschaften werden.
-(9) Zur Durchführung seiner Aufgaben verfügt der Verein insbesondere über
-- 1. Zuwendungen, die nach Maßgabe des jährlichen Bundesfinanzgesetzes vom Bund zu gewähren sind,
-- 2. Zuwendungen anderer Gebietskörperschaften und von gesetzlichen Interessensvertretungen nach Maßgabe der Beschlüsse ihrer zuständigen Organe und
-- 3. sonstige Zuwendungen.
-(10) Zuwendungen gemäß Abs. 9 Z 1 und 2 an den Verein sind mit der Auflage verbunden, dass Zuwendungen des Vereines an Träger von Auslandsdiensten ihrerseits mit der Auflage verbunden werden, dem Verein Rechenschaftsberichte vorzulegen.
-(11) Die österreichischen Vertretungsbehörden im Ausland haben ihre Wahrnehmungen über den Auslandsdienst dem Verein mitzuteilen. Ebenso haben ihn die Auslandsdiener über ihre Tätigkeiten zu informieren.
-(12) Der Verein hat dem Bundesminister für Inneres über seine Gebarung, seine Tätigkeiten und seine Wahrnehmungen jährlich zu berichten und entsprechende Vorschläge, insbesondere auch im Zusammenhang mit § 12b Abs. 7 zu erstatten.
-
 ## § 12c
-<!-- {"label":"§ 12c","id":"NOR40154846","since":"2013-10-01","amended_by":"BGBl. I Nr. 163/2013"} -->
+<!-- {"label":"§ 12c","id":"NOR40176866","since":"2016-01-01","amended_by":"BGBl. I Nr. 146/2015"} -->
 
-§ 12c. (Verfassungsbestimmung) (1) Zivildienstpflichtige, die vor der Zuweisung zum ordentlichen Zivildienst mit einem nach dem Freiwilligengesetz – FreiwG, BGBl. I Nr. 17/2012, anerkannten Träger eine Vereinbarung über die Teilnahme an einem durchgehend 12 Monate dauernden Freiwilligen Sozialjahr, Freiwilligen Umweltschutzjahr oder einem nicht unter § 12b fallenden Gedenkdienst, Friedens- und Sozialdienst im Ausland geschlossen und diese der Zivildienstserviceagentur vorgelegt haben, werden bis zur Vollendung ihres 28. Lebensjahres nicht zum Antritt des ordentlichen Zivildienstes herangezogen.
+§ 12c. (Verfassungsbestimmung) (1) Zivildienstpflichtige werden bis zur Vollendung des 28. Lebensjahres nicht zum Antritt des ordentlichen Zivildienstes herangezogen, wenn sie der Zivildienstserviceagentur vor der Zuweisung zum ordentlichen Zivildienst
+- 1. eine Vereinbarung mit einem nach dem Freiwilligengesetz, BGBl. I Nr. 17/2012, anerkannten Träger über die Teilnahme an einem durchgehend mindestens zehn Monate dauernden Freiwilligen Sozialjahr, Freiwilligen Umweltschutzjahr oder Gedenkdienst, Friedens- oder Sozialdienst im Ausland oder
+- 2. eine Vereinbarung nach der Verordnung (EU) Nr. 1288/2013 zur Einrichtung von „Erasmus+“, ABl. Nr. L 347 vom 20.12.2013 S. 50 über die Teilnahme an einem durchgehend mindestens zehn Monate dauernden Freiwilligendienst im Ausland
+vorgelegt haben.
 (2) Zivildienstpflichtige, die bis zur Vollendung des 30. Lebensjahres anhand des vom Träger ausgestellten Zertifikats nachweisen, dass sie eine Tätigkeit von der in Abs. 1 genannten Art und Mindestdauer ausgeübt haben, sind zur Leistung des ordentlichen Zivildienstes nicht mehr heranzuziehen. Wird die Tätigkeit aus Gründen, die der Zivildienstpflichtige nicht zu vertreten hat, vorzeitig beendet, so ist die zurückgelegte Zeit, soweit sie zwei Monate übersteigt, auf den ordentlichen Zivildienst anzurechnen.
 
 ## § 13
@@ -1043,7 +1027,7 @@ Sofern diesen Empfängern eine Abfragemöglichkeit im Wege des Datenfernverkehrs
 § 76e. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich, soweit dies inhaltlich in Betracht kommt, auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40154860","since":"2013-10-01","amended_by":"BGBl. I Nr. 163/2013"} -->
+<!-- {"label":"§ 77","id":"NOR40176868","since":"2016-01-01","amended_by":"BGBl. I Nr. 146/2015"} -->
 
 § 77. (1) Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich
 - 1. des § 10 Abs. 3, § 37a Abs. 3, § 44, § 45, § 47, § 52 Abs. 2 sowie § 54 Abs. 1 die Bundesregierung;
@@ -1051,7 +1035,7 @@ Sofern diesen Empfängern eine Abfragemöglichkeit im Wege des Datenfernverkehrs
 - 3. des § 5a Abs. 3 Z 1 der Bundesminister für Landesverteidigung im Einvernehmen mit dem Bundesminister für Inneres,
 - 4. des § 38 Abs. 4 der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Arbeit und Soziales,
 - 5. des § 12a Abs. 1 der Bundesminister für Inneres im Einvernehmen mit dem Bundeskanzler,
-- 5a. des § 12b Abs. 5 der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten.
+(Anm.: Z 5a aufgehoben durch BGBl. I Nr. 146/2015)
 - 6. der §§ 5a Abs. 2, 24, 42, 58 bis 60 und 71 der Bundesminister für Justiz.
 - 7. der §§ 33 und 35 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Inneres,
 - 8. des § 55 Abs. 2 der Bundesminister für Arbeit und Soziales oder für öffentliche Wirtschaft und Verkehr, je nach Art der Einrichtung,
