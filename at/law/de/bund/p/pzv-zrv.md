@@ -1,0 +1,72 @@
+---
+title: "Prämienbegünstigte Zukunftsvorsorge-Zusatzrückstellungs-Verordnung"
+short: "PZV-ZRV"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 297/2015"
+source_id: "20009299"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Prämienbegünstigte Zukunftsvorsorge-Zusatzrückstellungs-Verordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40175067","since":"2016-01-01"} -->
+
+**Anwendungsbereich**
+§ 1. Für Verträge der prämienbegünstigten Zukunftsvorsorge gemäß den §§ 108g bis 108i des Einkommensteuergesetzes 1988 – EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 (PZV), ist eine zusätzliche Rückstellung mindestens in der Höhe gemäß § 5 zu bilden, soweit die der prämienbegünstigten Zukunftsvorsorge zugeordneten Vermögenswerte einen nicht abgesicherten Aktienanteil beinhalten.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40175068","since":"2016-01-01"} -->
+
+**Begriffsbestimmungen**
+§ 2. (1) Die abgelaufene Vertragsdauer von Vertrag k bis zum aktuellen Bilanzstichtag, zu dem die in dieser Verordnung geregelten Berechnungen durchzuführen sind, wird mit tk bezeichnet.
+(2) Die Mindestbindefrist des Vertrages k wird mit nk bezeichnet. Nach Ablauf der Mindestbindefrist und Weiterbestehen des Vertrages ist nk = tk + 1 zu setzen.
+(3) Der Marktwert des gesamten Portfolios der prämienbegünstigten Zukunftsvorsorge zum Bilanzstichtag, zu dem die zusätzliche Rückstellung zu bilden ist, wird mit W bezeichnet.
+(4) Der Marktwert des nicht abgesicherten Aktienanteils des gesamten Portfolios der prämienbegünstigten Zukunftsvorsorge zum Bilanzstichtag, zu dem die zusätzliche Rückstellung zu bilden ist, wird mit
+/Dokumente/Bundesnormen/NOR40175068/image001.png
+bezeichnet.
+(5) Zur Bestimmung des Abzinsungsfaktors ist ein Zinssatz von maximal i = 1,75% zulässig.
+(6) Die j-te Prämieneinzahlung bei Vertrag k wird mit Pj, k bezeichnet.
+(7) Sigma
+/Dokumente/Bundesnormen/NOR40175068/image002.png
+bezeichnet die Jahres-Volatilität (in Prozent) eines anerkannten Aktien-Index jener Börse, an welcher der größte Anteil des Portfolios im Jahresdurchschnitt des Geschäftsjahres angelegt ist, zu dessen Ende die zusätzliche Rückstellung zu bilden ist. Für die Ermittlung des Jahresdurchschnitts sind die Zeitwerte der Vermögenswerte an den Monatsenden des Geschäftsjahres heranzuziehen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40175069","since":"2016-01-01"} -->
+
+**Berechnung des maximalen Verlustes**
+§ 3. Der maximale Verlust L zum Bilanzstichtag ist das Minimum, also der kleinere Wert von
+/Dokumente/Bundesnormen/NOR40175069/image001.png
+und
+/Dokumente/Bundesnormen/NOR40175069/image002.png
+/Dokumente/Bundesnormen/NOR40175069/image003.png
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40175070","since":"2016-01-01"} -->
+
+**Berechnung des Garantiebetrages**
+§ 4. (1) Der Garantiebetrag G zum Bilanzstichtag, zu dem die zusätzliche Rückstellung zu bilden ist, wird jeweils aus der abgezinsten Summe der bisherigen Prämieneinzahlungen ermittelt, wobei Jk die Anzahl der bisherigen Prämieneinzahlungen von Vertrag k und K die Gesamtanzahl der Verträge der prämienbegünstigten Zukunftsvorsorge angeben:
+/Dokumente/Bundesnormen/NOR40175070/image001.png
+(2) Zusätzliche Garantiebeträge bzw. während der Laufzeit zugeteilte Gewinnanteile sind dem Garantiebetrag gemäß Abs. 1 hinzuzurechnen, wobei der Zeitpunkt des Entstehens des Anspruchs auf die jeweilige Leistung zu berücksichtigen ist.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40175071","since":"2016-01-01"} -->
+
+**Berechnung der zusätzlichen Rückstellung**
+§ 5. Der Mindestbetrag der zusätzlichen Rückstellung Vzus ergibt sich aus dem Maximum des Verlustes L gemäß § 3 zuzüglich des Garantiebetrags G gemäß § 4 abzüglich des Marktwertes des gesamten Portfolios W gemäß § 2 Abs. 3 und null:
+/Dokumente/Bundesnormen/NOR40175071/image001.png
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40175072","since":"2016-01-01"} -->
+
+**Bedeckung der zusätzlichen Rückstellung**
+§ 6. Die zusätzliche Rückstellung gemäß § 5 ist im Deckungsstock gemäß § 300 Abs. 1 Z 1 VAG 2016 zu bedecken.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40175073","since":"2016-01-01"} -->
+
+**Inkrafttreten**
+§ 7. Diese Verordnung tritt mit 1. Jänner 2016 in Kraft.
