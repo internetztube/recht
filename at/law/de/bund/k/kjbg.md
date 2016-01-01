@@ -13,7 +13,7 @@ language_status: "official"
 # Kinder- und Jugendlichen-Beschäftigungsgesetz 1987
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40122531","since":"2010-11-30","amended_by":"BGBl. I Nr. 93/2010"} -->
+<!-- {"label":"§ 1","id":"NOR40177214","since":"2016-01-01","amended_by":"BGBl. I Nr. 152/2015"} -->
 
 **Abschnitt 1**
 **Geltungsbereich**
@@ -27,7 +27,7 @@ language_status: "official"
 (3) Dieses Bundesgesetz ist nicht anzuwenden auf die Beschäftigung von
 - 1. Kindern und Jugendlichen, für die das Landarbeitsgesetz 1984, BGBl. Nr. 287, gilt;
 - 2. Jugendlichen in privaten Haushalten.
-(4) Auf die Beschäftigung von Jugendlichen, für die das Bäckereiarbeiter/innengesetz 1996 (BäckAG 1996), BGBl. Nr. 410/1996, gilt, sind die §§ 11 Abs. 1 bis 3, 15, 17 Abs. 2 und 27 Abs. 2 nicht anzuwenden.
+(4) Auf die Beschäftigung von Jugendlichen, für die das Bäckereiarbeiter/innengesetz 1996 (BäckAG 1996), BGBl. Nr. 410/1996, gilt, sind die §§ 11 Abs. 1 bis 3a, 15, 17 Abs. 2 und 27 Abs. 2 nicht anzuwenden.
 (5) Soweit in diesem Bundesgesetz personen- oder funktionsbezogene Bezeichnungen noch nicht geschlechtsneutral formuliert sind, gilt die gewählte Form für beide Geschlechter.
 
 ## § 2
@@ -137,7 +137,7 @@ Die Verwendung von Kindern in Varietes, Kabaretts, Bars, Sexshops, Tanzlokalen, 
 (3) Im Falle des Abs. 2 ist der Jugendliche verpflichtet, jedem seiner Dienstgeber mitzuteilen, in welchem Ausmaß er jeweils in den einzelnen Betrieben beschäftigt ist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12113238","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
+<!-- {"label":"§ 11","id":"NOR40177215","since":"2016-01-01","amended_by":"BGBl. I Nr. 152/2015"} -->
 
 § 11. (1) Die tägliche Arbeitszeit der Jugendlichen darf acht Stunden, ihre Wochenarbeitszeit 40 Stunden nicht überschreiten, soweit im folgenden nicht anderes bestimmt wird.
 (2) Die nach Abs. 1 zulässige Wochenarbeitszeit kann zur Erreichung einer längeren Freizeit, die mit der Wochenfreizeit zusammenhängen muß, abweichend von der nach Abs. 1 zulässigen täglichen Arbeitszeit verteilt werden. Der Kollektivvertrag kann zulassen, daß die nach Abs. 1 zulässige Wochenarbeitszeit auf die Werktage abweichend von der nach Abs. 1 zulässigen täglichen Arbeitszeit aufgeteilt wird.
@@ -147,6 +147,7 @@ Die Verwendung von Kindern in Varietes, Kabaretts, Bars, Sexshops, Tanzlokalen, 
 - 3. eine abweichende Arbeitszeiteinteilung für Jugendliche dem Arbeitgeber nicht zugemutet werden kann.
 (2b) Fällt in Verbindung mit Feiertagen die Arbeitszeit an Werktagen aus, um den Jugendlichen eine längere zusammenhängende Freizeit zu ermöglichen, so kann die ausfallende Normalarbeitszeit auf die übrigen Werktage von höchstens sieben, die Ausfallstage einschließenden Wochen verteilt werden. Der Einarbeitungszeitraum kann durch Betriebsvereinbarung auf höchstens 13 Wochen verlängert werden.
 (3) Bei einer Verteilung der Arbeitszeit nach Abs. 2 bis 2b darf die Tagesarbeitszeit neun Stunden und die Arbeitszeit in den einzelnen Wochen des Durchrechnungs- bzw. Einarbeitungszeitraumes 45 Stunden nicht überschreiten.
+(3a) Reisezeit liegt vor, wenn die/der Jugendliche über Auftrag der Arbeitgeberin/des Arbeitgebers vorübergehend ihren/seinen Dienstort (Arbeitsstätte) verlässt, um an anderen Orten ihre/seine Arbeitsleistung zu erbringen, sofern während der Reisebewegung keine Arbeitsleistung erbracht wird. Durch Reisezeiten kann die Tagesarbeitszeit auf bis zu zehn Stunden ausgedehnt werden, wenn die/der Jugendliche in einem Lehr- oder sonstigen Ausbildungsverhältnis steht und das 16. Lebensjahr vollendet hat.
 (4) Den Jugendlichen ist die zur Erfüllung der gesetzlichen Berufsschulpflicht erforderliche Zeit freizugeben. Für die Unterrichtszeit ist der Lohn (Lehrlingsentschädigung) weiterzuzahlen.
 (5) Die Unterrichtszeit in der Berufsschule, zu deren Besuch der Jugendliche gesetzlich verpflichtet ist, ist auf die Dauer der wöchentlichen Arbeitszeit anzurechnen.
 (6) In die Unterrichtszeit im Sinne der Abs. 4 und 5 sind einzurechnen:
