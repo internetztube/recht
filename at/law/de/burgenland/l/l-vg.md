@@ -766,12 +766,12 @@ Die Zuständigkeit der bundesgesetzlich eingerichteten Volksanwaltschaft erstrec
 (4) Der Landesamtsdirektor hat für einen gesetzmäßigen, einheitlichen und geregelten Geschäftsgang in sämtlichen Geschäften des Amtes der Landesregierung zu sorgen. Er ist auch in den Angelegenheiten der mittelbaren Bundesverwaltung das Hilfsorgan des Landeshauptmannes.
 
 ## Art. 74
-<!-- {"label":"Art. 74","id":"LBG40015253","since":"2013-12-18","amended_by":"LGBl. Nr. 75/2013"} -->
+<!-- {"label":"Art. 74","id":"LBG40016837","since":"2016-01-01","amended_by":"LGBl. Nr. 64/2014"} -->
 
 **F. GEBARUNGSKONTROLLE**
 **Artikel 74**
 **Aufgaben des Landes-Rechnungshofs**
-(1) Der Burgenländische Landes-Rechnungshof ist zur Unterstützung des Landtages bei der dem Landtag obliegenden Gebarungskontrolle des Landes berufen. Der Landes-Rechnungshof ist (unbeschadet des Absatz 3) ein Organ des Landtages und als solches bei Erfüllung der ihm zukommenden Aufgaben an keine Weisungen von Organen der staatlichen Verwaltung gebunden und unmittelbar nur dem Landtag verantwortlich.
+(1) Der Burgenländische Landes-Rechnungshof ist zur Unterstützung des Landtages bei der dem Landtag obliegenden Gebarungskontrolle des Landes sowie zur Gebarungskontrolle der Gemeinden und anderer durch Gesetz bestimmter Rechtsträger berufen. Der Landes-Rechnungshof ist (unbeschadet des Absatz 3) ein Organ des Landtages und als solches bei Erfüllung der ihm zukommenden Aufgaben an keine Weisungen von Organen der staatlichen Verwaltung gebunden und unmittelbar nur dem Landtag verantwortlich.
 (2) Der Landes-Rechnungshof hat folgende Aufgaben:
 - 1. die Prüfung der Gebarung des Landes;
 - 2. die Prüfung der Gebarung
@@ -784,14 +784,22 @@ Voraussetzungen zutreffen, wobei dieses Beteiligungsverhältnis jeweils von eine
 Förderungen, einschließlich der vom Land übernommenen Haftungen für den Bereich der Haftung;
 - 6. die Erstellung von - für die Aufsichtsbehörde nicht verbindlichen - Gutachten über die Gebarung der Gemeinden und Gemeindeverbände über Auftrag der Landesregierung nach Maßgabe des Absatz 3;
 - 7. die Mitwirkung an der Beurteilung der finanziellen Auswirkungen von Gesetzesvorhaben des Landes auf Ersuchen des Landtages oder eines seiner Ausschüsse;
-- 8. die Mitwirkung an der gemeinschaftsrechtlichen Finanzkontrolle.
+- 8. die Mitwirkung an der gemeinschaftsrechtlichen Finanzkontrolle;
+- 9. die Prüfung der Gebarung der Gemeinden mit weniger als 10 000 Einwohnern;
+- 10. die Prüfung der Gebarung von Stiftungen, Fonds und Anstalten, die von Organen einer Gemeinde mit weniger als 10 000 Einwohnern oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen einer Gemeinde mit weniger als 10 000 Einwohnern bestellt sind;
+- 11. die Prüfung der Gebarung von Unternehmungen, an denen einer Gemeinde mit weniger als 10 000 Einwohnern allein oder gemeinsam mit anderen der Zuständigkeit des Landes-Rechnungshofes unterliegenden Rechtsträgern finanzielle Anteile zu mehr als 50% zustehen oder die eine solche Gemeinde allein oder gemeinsam mit anderen solchen Rechtsträgern betreibt. Einer solchen finanziellen Beteiligung ist die Beherrschung von Unternehmungen durch andere finanzielle oder sonstige Maßnahmen gleichzuhalten. Die Zuständigkeit des Landes-Rechnungshofes erstreckt sich auch auf Unternehmungen jeder weiteren Stufe, bei denen die vorangeführten Voraussetzungen zutreffen, wobei dieses Beteiligungsverhältnis jeweils von einer Stufe zur nächsten zu prüfen ist;
+- 12. die Prüfung der Gebarung öffentlich-rechtlicher Körperschaften mit Mitteln einer Gemeinde mit weniger als 10 000 Einwohnern;
+- 13. die Prüfung der Gebarung der Gemeinden mit mindestens 10 000 Einwohnern;
+- 14. die Prüfung der Gebarung von Stiftungen, Fonds und Anstalten, die von Organen einer Gemeinde mit mindestens 10 000 Einwohnern oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen einer Gemeinde mit mindestens 10 000 Einwohnern bestellt sind;
+- 15. die Prüfung der Gebarung von Unternehmungen, an denen einer Gemeinde mit mindestens 10 000 Einwohnern allein oder gemeinsam mit anderen der Zuständigkeit des Landes-Rechnungshofes unterliegenden Rechtsträgern finanzielle Anteile zu mehr als 50% zustehen oder die eine solche Gemeinde allein oder gemeinsam mit anderen solchen Rechtsträgern betreibt. Einer solchen finanziellen Beteiligung ist die Beherrschung von Unternehmungen durch andere finanzielle oder sonstige Maßnahmen gleichzuhalten. Die Zuständigkeit des Landes-Rechnungshofes erstreckt sich auch auf Unternehmungen jeder weiteren Stufe, bei denen die vorangeführten Voraussetzungen zutreffen, wobei dieses Beteiligungsverhältnis jeweils von einer Stufe zur nächsten zu prüfen ist;
+- 16. die Prüfung der Gebarung öffentlich-rechtlicher Körperschaften mit Mitteln einer Gemeinde mit mindestens 10 000 Einwohnern.
 (3) Bei der Erfüllung von Aufträgen gemäß Absatz 2 Z 6 gilt der Landes-Rechnungshof als eine dem Amt der Landesregierung einbezogene Einrichtung zur Erstellung von Gutachten über die Gebarung der genannten Rechtsträger für die Ausübung der Aufsicht nach den gemeinderechtlichen Vorschriften und ist nicht Organ des Landtages gemäß Absatz 1. Die Landesregierung hat die Präsidentin oder den Präsidenten des Landtages von solchen Prüfungsaufträgen in Kenntnis zu setzen. Der Landes-Rechnungshof ist bei Erstellung von Gutachten gemäß Absatz 2 Z 6 unabhängig und an keine Weisungen gebunden.
 (4) Weitere Aufgaben können dem Landes-Rechnungshof nur mit Landesgesetz übertragen werden.
 (5) Der Landes-Rechnungshof hat - unbeschadet einer allfälligen Einschränkung des Umfangs der Prüfung aufgrund eines Verlangens gemäß Artikel 74a Absatz 1 Z 1 bis 7 - die ihm obliegenden Prüfungs- und Begutachtungsaufgaben dahingehend auszuüben, ob und allenfalls inwieweit die betreffende Gebarung ziffernmäßig richtig ist, mit den bestehenden Rechtsvorschriften übereinstimmt sowie den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit entspricht.
 (6) Entstehen zwischen dem Landes-Rechnungshof und einem seiner Prüfungsbefugnis unterliegenden Rechtsträger Meinungsverschiedenheiten über die Auslegung der Bestimmungen, die die Zuständigkeit des Landes-Rechnungshofes regeln, so entscheidet darüber auf Antrag der Landesregierung oder des Landes-Rechnungshofes der Verfassungsgerichtshof.
 
 ## Art. 74a
-<!-- {"label":"Art. 74a","id":"LBG40015254","since":"2013-12-18","amended_by":"LGBl. Nr. 75/2013"} -->
+<!-- {"label":"Art. 74a","id":"LBG40016838","since":"2016-01-01","amended_by":"LGBl. Nr. 64/2014"} -->
 
 **Artikel 74a**
 **Verfahren des Landes-Rechnungshofes**
@@ -804,11 +812,17 @@ Förderungen, einschließlich der vom Land übernommenen Haftungen für den Bere
 - 6. der Landesregierung oder
 - 7. eines Mitgliedes der Landesregierung im Rahmen des den Mitgliedern der Landesregierung in der Geschäftsordnung der Landesregierung (Referatseinteilung) zugewiesenen sachlichen Aufgabenbereichs (einmal je Kalenderjahr)
 durchzuführen.
-(2) Der Landes-Rechnungshof hat dem Landtag das Ergebnis einer von Amts wegen eingeleiteten Prüfung (Absatz 1) unverzüglich nach Abschluss der Prüfung in einem schriftlichen Bericht mitzuteilen. Gleichzeitig ist ein solcher Bericht vom Landes-Rechnungshof der geprüften Stelle sowie der Landesregierung zur Kenntnis zu bringen. Im Falle einer Befassung des Landes-Rechnungshofes gemäß Artikel 74 Absatz 2 Z 8 hat der Landes-Rechnungshof den demgemäß erstatteten schriftlichen Bericht unverzüglich nach Abschluss der Prüfung der antragstellenden und der geprüften Stelle, dem Landtag und der Landesregierung zur Kenntnis zu bringen. Nach Durchführung dieser Maßnahmen hat der Landes-Rechnungshof derartige Berichte in geeigneter Weise zu veröffentlichen.
-(3) Der Landes-Rechnungshof hat der Stelle, die das Verlangen auf die entsprechende Prüfung gestellt hat, das Ergebnis einer auf Verlangen eingeleiteten Prüfung (Absatz 1 Z 1 bis 7) unverzüglich nach Abschluss der Prüfung in einem schriftlichen Bericht mitzuteilen. Gleichzeitig ist ein solcher Bericht vom Landes-Rechnungshof
+(1a) Der Landes-Rechnungshof hat Prüfungen im Sinne des Artikels 74 Absatz 2 Z 9 bis 12 von Amts wegen durchzuführen.
+(1b) Der Landes-Rechnungshof hat Prüfungen im Sinne des Artikels 74 Absatz 2 Z 13 bis 16
+- 1. auf begründetes Ersuchen der Landesregierung oder
+- 2. auf Beschluss des Landtages
+durchzuführen. In jedem Jahr dürfen nur zwei Ersuchen gemäß Z 1 sowie zwei Anträge gemäß Z 2 gestellt werden. Ersuchen der Landesregierung gemäß Z 1 sind nur hinsichtlich jener Gemeinden zulässig, die im Vergleich mit anderen Gemeinden über eine auffällige Entwicklung bei Schulden oder Haftungen verfügen. Dies gilt auch für Beschlüsse des Landtages gemäß Z 2.
+(2) Der Landes-Rechnungshof hat dem Landtag das Ergebnis einer von Amts wegen eingeleiteten Prüfung (Absatz 1 und Absatz 1a) unverzüglich nach Abschluss der Prüfung in einem schriftlichen Bericht mitzuteilen. Gleichzeitig ist ein solcher Bericht vom Landes-Rechnungshof der geprüften Stelle, der Landesregierung sowie im Falle einer Prüfung gemäß Absatz 1a dem Gemeinderat und dem Bürgermeister der betreffenden Gemeinde zur Kenntnis zu bringen. Im Falle einer Befassung des Landes-Rechnungshofes gemäß Artikel 74 Absatz 2 Z 8 hat der Landes-Rechnungshof den demgemäß erstatteten schriftlichen Bericht unverzüglich nach Abschluss der Prüfung der antragstellenden und der geprüften Stelle, dem Landtag und der Landesregierung zur Kenntnis zu bringen. Nach Durchführung dieser Maßnahmen hat der Landes-Rechnungshof derartige Berichte in geeigneter Weise zu veröffentlichen.
+(3) Der Landes-Rechnungshof hat der Stelle, die das Verlangen auf die entsprechende Prüfung gestellt hat, das Ergebnis einer auf Verlangen eingeleiteten Prüfung (Absatz 1 Z 1 bis 7 und Absatz 1b) unverzüglich nach Abschluss der Prüfung in einem schriftlichen Bericht mitzuteilen. Gleichzeitig ist ein solcher Bericht vom Landes-Rechnungshof
 - 1. der geprüften Stelle,
-- 2. dem Landtag und
-- 3. im Fall einer Prüfung gemäß Absatz 1 Z 1 bis 5 und 7 der Landesregierung
+- 2. dem Landtag,
+- 3. im Fall einer Prüfung gemäß Absatz 1 Z 1 bis 5 und 7 der Landesregierung und
+- 4. im Falle einer Prüfung gemäß Absatz 1b dem Gemeinderat und dem Bürgermeister der betreffenden Gemeinde
 zur Kenntnis zu bringen. Danach hat der Landes-Rechnungshof derartige Berichte in geeigneter Weise zu veröffentlichen.
 (4) Der Landes-Rechnungshof hat Gutachten gemäß Artikel 74 Absatz 2 Z 6 der Landesregierung sowie Stellungnahmen gemäß Artikel 74 Absatz 2 Z 7 der Präsidentin oder dem Präsidenten des Landtages unverzüglich nach Abschluss der Prüfung schriftlich zu übermitteln.
 (5) Der Landes-Rechnungshof hat dem Landtag jeweils bis spätestens 31. März einen zusammenfassenden schriftlichen Bericht über seine Tätigkeit im vorangegangenen Kalenderjahr (Tätigkeitsbericht) zu übermitteln.
