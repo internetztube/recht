@@ -2873,7 +2873,7 @@ in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verminderung wird für den
 <!-- {"label":"§ 83c","id":"NOR40178975","since":"2016-01-01"} -->
 
 **Ausgleichsmaßnahme für entgangenes Schmerzensgeld**
-§ 83c. Dem Beamten des Exekutivdienstes, der die Voraussetzungen des § 4 Abs. 1 Z 1 und 2 des Wachebediensteten-Hilfeleistungsgesetzes, BGBl. Nr. 177/1992, erfüllt, kann, wenn eine gerichtliche Entscheidung über den geltend gemachten Schmerzensgeldbetrag nicht zulässig ist oder nicht erfolgen kann, eine einmalige Geldaushilfe bis zur Höhe des vierfachen Referenzbetrages gemäß § 3 Abs. 4 gewährt werden. Abweichend von § 1 gilt dies auch für im Exekutivdienst verwendete Vertragsbedienstete.
+§ 83c. Dem Beamten des Exekutivdienstes, der die Voraussetzungen des § 4 Abs. 1 Z 1 und 2 des Wachebediensteten-Hilfeleistungsgesetzes, BGBl. Nr. 177/1992, erfüllt, kann, wenn eine gerichtliche Entscheidung über den geltend gemachten Schmerzensgeldbetrag nicht zulässig ist oder nicht erfolgen kann, eine einmalige Geldaushilfe bis zur Höhe des fünffachen Referenzbetrages gemäß § 3 Abs. 4 gewährt werden. Abweichend von § 1 gilt dies auch für im Exekutivdienst verwendete Vertragsbedienstete.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40178976","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
@@ -4085,36 +4085,6 @@ nicht anzuwenden.
 **UNTERABSCHNITT C**
 **Beamte des Post- und Fernmeldewesens**
 § 117. Wird ein Beamter gemäß § 249 BDG 1979 in die Besoldungsgruppe der Beamten des Post- und Fernmeldewesens übergeleitet, so gebührt ihm die besoldungsrechtliche Stellung, die sich aus der Anwendung des § 107 ergibt. § 12b Abs. 3 ist mit der Maßgabe anzuwenden, daß auch eine allfällige Verwendungszulage und eine allfällige Dienstzulage nach § 105 bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen sind.
-
-## § 117a
-<!-- {"label":"§ 117a","id":"NOR40185688","since":"2016-11-27","amended_by":"BGBl. I Nr. 64/2016"} -->
-
-**Unterabschnitt D**
-**Beamte der Post- und Fernmeldehoheitsverwaltung**
-**Anwendungsbereich und Gehalt**
-§ 117a. (1) Dieser Abschnitt ist auf die Beamten in der Post- und Fernmeldehoheitsverwaltung anzuwenden. Der Begriff „Post- und Fernmeldehoheitsverwaltung“ umfaßt alle Verwendungen bei der Obersten Post- und Fernmeldebehörde, in den nachgeordneten Fernmeldebüros, im Frequenz- und Zulassungsbüro sowie im Postbüro.
-(2) Das Gehalt des Beamten der Post- und Fernmeldehoheitsverwaltung wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt und beträgt:
-| in der | in der Verwendungsgruppe |
-| Gehalts- | PF 6 | PF 5 | PF 4 | PF 3 | PF 2 | PF 1 |
-| stufe | Euro |
-| 1 | 1 619 | 1 619 | 1 818 | 1 818 | 1 818 | 2 272 |
-| 2 | 1 637 | 1 673 | 1 858 | 1 858 | 1 858 | 2 384 |
-| 3 | 1 660 | 1 722 | 1 905 | 1 906 | 1 906 | 2 502 |
-| 4 | 1 689 | 1 731 | 1 959 | 1 962 | 1 995 | 2 627 |
-| 5 | 1 722 | 1 750 | 2 019 | 2 027 | 2 072 | 2 757 |
-| 6 | 1 761 | 1 779 | 2 087 | 2 100 | 2 149 | 2 894 |
-| 7 | 1 806 | 1 818 | 2 161 | 2 182 | 2 235 | 3 037 |
-| 8 | 1 857 | 1 868 | 2 241 | 2 271 | 2 332 | 3 187 |
-| 9 | 1 914 | 1 927 | 2 328 | 2 368 | 2 439 | 3 343 |
-| 10 | 1 977 | 1 997 | 2 420 | 2 473 | 2 555 | 3 506 |
-| 11 | 2 045 | 2 078 | 2 518 | 2 587 | 2 682 | 3 675 |
-| 12 | 2 120 | 2 169 | 2 622 | 2 708 | 2 819 | 3 851 |
-| 13 | 2 200 | 2 270 | 2 732 | 2 836 | 2 966 | 4 033 |
-| 14 | 2 286 | 2 382 | 2 849 | 2 973 | 3 123 | 4 173 |
-| 15 | 2 377 | 2 502 | 2 973 | 3 118 | 3 292 | -- |
-| 16 | 2 473 | 2 632 | 3 102 | 3 272 | 3 472 | -- |
-| 17 | 2 523 | 2 699 | 3 135 | 3 311 | 3 518 | -- |
-(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 32/2015)
 
 ## § 117b
 <!-- {"label":"§ 117b","id":"NOR40178992","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
