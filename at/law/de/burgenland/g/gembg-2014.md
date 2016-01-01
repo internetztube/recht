@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländisches Gemeindebedienstetengesetz 2014
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40016360","since":"2015-01-01"} -->
+<!-- {"label":"§ 1","id":"LBG40017466","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **I. HAUPTSTÜCK**
 **Allgemeine Bestimmungen**
@@ -22,10 +22,9 @@ language_status: "official"
 **§ 1**
 **Anwendungsbereich**
 (1) Dieses Gesetz ist, soweit Abs. 2 und das Gemeindebediensteten-Überleitungsgesetz 2014 - GemBÜG 2014, LGBl. Nr. 44/2014, nicht anderes bestimmen, auf Personen anzuwenden, die in einem privatrechtlichen Dienstverhältnis zu einer Gemeinde, einem Gemeindeverband einer Verwaltungsgemeinschaft oder einer Stadt mit eigenem Statut stehen (Gemeindebedienstete).
-(2) Dieses Gesetz ist, unbeschadet der Bestimmung des Abs. 3 und des § 159, nicht anzuwenden
-- 1. auf Personen, deren Dienstverhältnis durch das Bgld. Kindergarten- und Hortedienstrechtsgesetz, LGBl. Nr. 30/1993, geregelt wird,
-- 2. auf Lehrlinge,
-- 3. auf die Magistratsdirektorin oder den Magistratsdirektor der Freistädte Eisenstadt und Rust.
+(2) Dieses Gesetz ist, unbeschadet der Bestimmung des Abs. 3, nicht anzuwenden
+- 1. auf Lehrlinge,
+- 2. auf die Magistratsdirektorin oder den Magistratsdirektor der Freistädte Eisenstadt und Rust.
 (3) Die in Abs. 1 angeführten Dienstgeberinnen und Dienstgeber dürfen kein öffentlich-rechtliches Dienstverhältnis begründen. Ein Bescheid, mit dem dennoch ein öffentlich-rechtliches Dienstverhältnis begründet wird, ist unwirksam. Dies gilt nicht für die Begründung eines öffentlich-rechtlichen Dienstverhältnisses mit den in Abs. 2 Z 3 angeführten Personen.
 
 ## § 2
@@ -174,15 +173,16 @@ beinhalten.
 (2) Sonderverträge, die unter Nichteinhaltung der Formvorschriften des Abs. 1 oder der Zuständigkeitsvorschrift des § 134 Z 2 lit. e zustande kommen, sind gemäß § 879 Abs. 1 ABGB absolut nichtig. Forderungen der Gemeinden auf Rückzahlung von Leistungen, die auf Grund des nichtigen Sondervertrags erbracht wurden, kann die Einrede des gutgläubigen Verbrauchs (§ 72 Abs. 1) nicht entgegengehalten werden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40016374","since":"2015-01-01"} -->
+<!-- {"label":"§ 15","id":"LBG40017467","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **4. Abschnitt**
 **Ausbildung der Gemeindebediensteten**
 **§ 15**
 **Dienstliche Ausbildung**
 (1) Die dienstliche Ausbildung der Gemeindebediensteten richtet sich nach den nach Maßgabe der Absätze 2 bis 5 und der §§ 16 und 17 sinngemäß anzuwendenden Bestimmungen des 4. Abschnittes des 1. Hauptstückes des Landesbeamten-Dienstrechtsgesetzes 1997 - LBDG 1997, LGBl. Nr. 17/1998.
-(2) Soweit Abs. 6 nicht anderes bestimmt, sind die Gemeindebediensteten der Entlohnungsgruppen gv1, gv2, gv3 und gv4 verpflichtet, innerhalb von vier Jahren nach Beginn des Dienstverhältnisses eine Grundausbildung zu absolvieren. Aus berücksichtigungswürdigen Gründen kann diese Frist im Dienstvertrag oder in einem Nachtrag zum Dienstvertrag erstreckt werden.
+(2) Soweit Abs. 6 nicht anderes bestimmt, sind die Gemeindebediensteten der Entlohnungsgruppen gv1, gv2, gv3 und gv4 verpflichtet, innerhalb von vier Jahren nach Beginn des Dienstverhältnisses oder nach der Überstellung in eine dieser Entlohnungsgruppen eine Grundausbildung zu absolvieren. Aus berücksichtigungswürdigen Gründen kann diese Frist im Dienstvertrag oder in einem Nachtrag zum Dienstvertrag erstreckt werden.
 (3) Die Grundausbildung ist durch Verordnung der Landesregierung zu regeln. In dieser Verordnung ist bei der Festlegung der Gegenstände des Ausbildungslehrganges und der Prüfungsgegenstände auf die von der Gemeinde zu vollziehenden Rechtsvorschriften besonders Bedacht zu nehmen. Vor Erlassung dieser Verordnung sind die Interessensvertretungen der Gemeinden und der Gemeindebediensteten zu hören.
+(3a) Soweit dies die Erreichung des Ausbildungszweckes nicht gefährdet, kann in der Grundausbildungsverordnung (Abs. 3) vorgesehen werden, dass der erfolgreiche Abschluss der Grundausbildung für eine Entlohnungsgruppe auch als erfolgreicher Abschluss der Grundausbildung für andere Entlohnungsgruppen gilt oder zumindest teilweise angerechnet werden kann.
 (4) Die Gemeinden haben dafür zu sorgen, dass den Gemeindebediensteten der Entlohnungsgruppe gv1, gv2, gv3 und gv4 die Grundausbildung so rechtzeitig vermittelt wird, dass sie die Dienstprüfung innerhalb der gesetzlichen oder vertraglichen Frist ablegen können.
 (5) Die Frist zur Absolvierung der Grundausbildung nach Abs. 2 verlängert sich um
 - 1. höchstens drei Jahre
@@ -191,7 +191,7 @@ beinhalten.
 - 2. höchstens zwei Jahre
   - a) um Zeiten der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes,
   - b) um Zeiten eines Karenzurlaubs nach § 106 der zur Ausbildung der Gemeindebediensteten für ihre dienstliche Verwendung gewährt worden ist.
-(6) Die Abs. 1 bis 5 und die §§ 16 und 60 sind auf Gemeindebedienstete, die in Kinderbetreuungseinrichtungen einschließlich der schulischen Tagesbetreuung verwendet werden, nicht anzuwenden.
+(6) Die Abs. 1 bis 5 und die §§ 16 und 60 sind auf Helferinnen und Helfer in Kinderbetreuungseinrichtungen nicht anzuwenden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"LBG40016375","since":"2015-01-01"} -->
@@ -212,7 +212,7 @@ beinhalten.
 (3) Sofern dem nicht wichtige dienstliche Interessen entgegenstehen, ist seitens der Gemeinde sicherzustellen, dass Gemeindebedienstete des Entlohnungsschemas I an mindestens drei Fortbildungsveranstaltungen pro Jahr teilnehmen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40017420","since":"2015-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 18","id":"LBG40017468","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **5. Abschnitt**
 **Leiterin oder Leiter des Gemeindeamtes**
@@ -705,7 +705,7 @@ der Verwendungsgruppe P4 die Entlohnungsgruppe gh4,
 der Verwendungsgruppe P5 die Entlohnungsgruppe gh5.
 
 ## § 57
-<!-- {"label":"§ 57","id":"LBG40017439","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 57","id":"LBG40018058","since":"2016-01-01","amended_by":"LGBl. Nr. 52/2016"} -->
 
 **§ 57**
 **Monatsentgelt des Entlohnungsschemas I**
@@ -726,7 +726,7 @@ Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungssch
 | 12 | - | 3.616,00 | 2.557,50 | 2.199,60 | 2.070,40 |
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40017440","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 58","id":"LBG40018059","since":"2016-01-01","amended_by":"LGBl. Nr. 52/2016"} -->
 
 **§ 58**
 **Monatsentgelt des Entlohnungsschemas II**
@@ -782,7 +782,7 @@ Nicht vollbeschäftigte Gemeindebedienstete erhalten den ihrer Arbeitszeit entsp
 (5) Die Gemeindebediensteten sind verpflichtet, alle Tatsachen, die für den Anfall, die Änderung oder die Einstellung der Kinderzulage von Bedeutung sind, binnen einem Monat nach dem Eintritt der Tatsache, wenn sie aber nachweisen, dass sie von dieser Tatsache erst später Kenntnis erlangt haben, binnen einem Monat nach Kenntnis, ihrer Gemeinde zu melden.
 
 ## § 62
-<!-- {"label":"§ 62","id":"LBG40017435","since":"2015-03-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 62","id":"LBG40018060","since":"2016-01-01","amended_by":"LGBl. Nr. 52/2016"} -->
 
 **§ 62**
 **Funktionszulage**
@@ -1121,7 +1121,7 @@ Nach Maßgabe der vorhandenen Mittel können Gemeindebediensteten für besondere
 (2) Die Fehlgeldentschädigung ist unter Zugrundelegung von Erfahrungswerten nach Billigkeit zu bemessen.
 
 ## § 87
-<!-- {"label":"§ 87","id":"LBG40016446","since":"2015-01-01"} -->
+<!-- {"label":"§ 87","id":"LBG40019171","since":"2016-01-01","amended_by":"LGBl. Nr. 32/2017"} -->
 
 **§ 87**
 **Vergütung nach § 23 des Volksgruppengesetzes**
@@ -1204,10 +1204,10 @@ so gebührt ein Erholungsurlaub, soweit er noch nicht verbraucht worden ist, in 
 (7) Ist dem Dienstverhältnis ein Dienst-, Ausbildungs- oder Lehrverhältnis zum Land, zu einer Gemeinde oder zu einem Gemeindeverband unmittelbar vorangegangen, ist bei der Anwendung des Abs. 2 so vorzugehen, als ob das Dienstverhältnis mit dem ersten Tag des früheren Dienst-, Ausbildungs- oder Lehrverhältnisses begonnen hätte. Der im vorangegangenen Dienst-, Ausbildungs- oder Lehrverhältnis zum Land, zu einer Gemeinde oder zu einem Gemeindeverband verbrauchte Erholungsurlaub oder vergleichbare Freistellungsanspruch ist vom gesamten Urlaubsanspruch abzuziehen.
 
 ## § 93
-<!-- {"label":"§ 93","id":"LBG40016452","since":"2015-01-01"} -->
+<!-- {"label":"§ 93","id":"LBG40017469","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **§ 93**
-**Erhöhung des Urlaubsausmaßes für Behinderte**
+**Erhöhung des Urlaubsausmaßes für Menschen mit Behinderung**
 (1) Gemeindebedienstete haben Anspruch auf Erhöhung des ihnen gemäß § 92 gebührenden Urlaubsausmaßes um 2 Arbeitstage, wenn am 1. Juli des jeweiligen Kalenderjahres eine der folgenden Voraussetzungen gegeben ist:
 - 1. Bezug einer Rente auf Grund des Kriegsopferversorgungsgesetzes 1957, des Opferfürsorgegesetzes oder des Heeresversorgungsgesetzes wegen Minderung der Erwerbsfähigkeit;
 - 2. Bezug einer Rente als Folge eines Dienstunfalls oder einer Berufskrankheit im Dienste einer Gebietskörperschaft oder eines Gemeindeverbandes;
@@ -1551,7 +1551,7 @@ Die Kinderzulage gebührt in ungekürzter Höhe.
 (4) Wird das Sabbatical vorzeitig beendet, sind die während des abgelaufenen Teiles der Rahmenzeit gebührenden Bezüge unter Berücksichtigung der bis zur Beendigung tatsächlich erbrachten Dienstleistung neu zu berechnen. Eine sich daraus allenfalls ergebende Forderung der Gemeinde ist, sofern möglich, durch Abzug von den Bezügen der Gemeindebediensteten hereinzubringen; gegen eine solche Forderung kann Verbrauch in gutem Glauben nicht eingewendet werden. Besteht wegen Karenz kein Anspruch auf Bezüge, ist die Forderung der Gemeinde auf Antrag bis zum Wiederantritt des Dienstes zu stunden.
 
 ## § 118
-<!-- {"label":"§ 118","id":"LBG40017426","since":"2015-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 118","id":"LBG40017470","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **§ 118**
 **Dienstbefreiung - Kuraufenthalt**
@@ -1874,6 +1874,13 @@ Zuständiges Organ zur Vertretung der Gemeinde in Dienstrechtsangelegenheiten de
 (3) Die Funktionszulage ist in einem Prozentsatz des Referenzbetrags gemäß § 4 Abs. 4 LBBG 2001 zu bemessen. Sie darf 50% dieses Gehaltes nicht übersteigen. Innerhalb dieser Grenze ist die Funktionszulage nach dem Grad der höheren Verantwortung zu bemessen.
 (4) Bei der Gewährung der Funktionszulage kann auch festgelegt werden, dass mit der Funktionszulage alle Mehrleistungen der oder des Gemeindebediensteten-Eisenstadt, Rust in zeitlicher und mengenmäßiger Hinsicht als abgegolten gelten. In diesem Fall ist bei der Bemessung der Funktionszulage auch auf die von der oder dem Gemeindebediensteten-Eisenstadt, Rust in zeitlicher oder mengenmäßiger Hinsicht zu erbringenden Mehrleistungen Bedacht zu nehmen.
 
+## § 139a
+<!-- {"label":"§ 139a","id":"LBG40017475","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+
+**§ 139a**
+**Beendigung des Dienstverhältnisses**
+Das Dienstverhältnis der Gemeindebediensteten-Eisenstadt, Rust endet auch durch Übernahme in ein öffentlich-rechtliches Dienstverhältnis zur Freistadt Eisenstadt oder zur Freistadt Rust als Magistratsdirektorin oder als Magistratsdirektor.
+
 ## § 140
 <!-- {"label":"§ 140","id":"LBG40016499","since":"2015-01-01"} -->
 
@@ -1900,7 +1907,7 @@ Hinsichtlich der Gemeindebediensteten-Eisenstadt, Rust richtet sich die Organzus
 Die Betreuungspersonen sind in das Entlohnungsschema IL einzureihen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"LBG40016502","since":"2015-01-01"} -->
+<!-- {"label":"§ 143","id":"LBG40017471","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **§ 143**
 **Entlohnungsgruppen des Entlohnungsschemas IL**
@@ -1912,14 +1919,14 @@ Die Betreuungspersonen sind in das Entlohnungsschema IL einzureihen.
 (3) Voraussetzung für die Einreihung in die Entlohnungsgruppe l3 ist
 - 1. die Verwendung als Freizeitpädagogin oder Freizeitpädagoge im Freizeitteil ganztägiger Schulformen und
 - 2. der erfolgreiche Abschluss des Hochschullehrganges für Freizeitpädagogik gemäß dem Hochschulgesetz 2005.
-(4) Die Nichterfüllung des Erfordernisses nach Abs. 3 Z 2 kann aus dienstlichen Gründen nachgesehen werden, wenn eine gleichgeeignete Bewerberin oder ein gleichgeeigneter Bewerber, die oder der allen Erfordernissen entspricht, nicht vorhanden ist.
+(4) Die Nichterfüllung des Erfordernisses nach Abs. 3 Z 2 kann aus dienstlichen Gründen nachgesehen werden, wenn eine gleichgeeignete Bewerberin oder ein gleichgeeigneter Bewerber, die oder der allen Erfordernissen entspricht, nicht vorhanden ist. In diesem Fall ist das Dienstverhältnis auf längstens zwei Jahre zu befristen. Nach Erfüllung des Erfordernisses gemäß Abs. 3 Z 2 kann das Dienstverhältnis in ein unbefristetes umgewandelt oder als befristetes unter Beachtung des § 145 Abs. 3 fortgesetzt werden.
 (5) Für von § 6 Abs. 1 Z 1 lit. b erfasste Personen mit einem Ausbildungsnachweis, der zum unmittelbaren Zugang zu einem solchen Beruf im öffentlichen Dienst des Herkunftslandes berechtigt, der einer der in den Abs. 2 und 3 angeführten Verwendungen im Wesentlichen entspricht, gilt zusätzlich folgendes:
 - 1. Im Fall des Abs. 2 Z 2 lit. a ist ein Bescheid gemäß Artikel I Abs. 11 der Anlage zum LDG 1984 vorzulegen.
 - 2. Im Fall des Abs. 2 Z 2 lit. b ist ein Bescheid gemäß § 3 Abs. 8 des Gesetzes über die fachlichen Anstellungserfordernisse für Kindergärtner(innen) und Erzieher(innen), LGBl. Nr. 1/1998, vorzulegen.
 - 3. Im Fall des Abs. 3 Z 2 ist § 5 Bgld. LVBG 2013 mit der Maßgabe sinngemäß anzuwenden, dass für die Anerkennung die Bürgermeisterin oder der Bürgermeister zuständig ist.
 
 ## § 144
-<!-- {"label":"§ 144","id":"LBG40017454","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 144","id":"LBG40018066","since":"2016-01-01","amended_by":"LGBl. Nr. 52/2016"} -->
 
 **§ 144**
 **Monatsentgelt**
@@ -1948,6 +1955,15 @@ Die Betreuungspersonen sind in das Entlohnungsschema IL einzureihen.
 | 19 | 3.508,10 | 2.846,70 |
 (2) Abweichend von § 66 Abs. 2 beträgt der Vorrückungszeitraum zwei Jahre.
 
+## § 144a
+<!-- {"label":"§ 144a","id":"LBG40017476","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+
+**§ 144a**
+**Dienstliche Ausbildung, Ausbildungsphase**
+(1) § 17 ist auch auf Betreuungspersonen anzuwenden.
+(2) Soweit im Folgenden nichts anderes bestimmt ist, sind die §§ 15, 16 und 60 auf Betreuungspersonen nicht anzuwenden.
+(3) § 60 Abs. 1 ist auf Freizeitpädagoginnen und Freizeitpädagogen mit der Maßgabe anzuwenden, dass als Ausbildungsphase die Zeit vom Beginn des Dienstverhältnisses bis zur Erfüllung des Erfordernisses gemäß § 143 Abs. 3 Z 2 gilt.
+
 ## § 145
 <!-- {"label":"§ 145","id":"LBG40016504","since":"2015-01-01"} -->
 
@@ -1968,11 +1984,11 @@ In die im § 145 Abs. 2 und 3 und im § 151 angeführte Gesamtverwendungsdauer s
 - 3. Zeiten eines Präsenz- oder Ausbildungs- oder Zivildienstes.
 
 ## § 147
-<!-- {"label":"§ 147","id":"LBG40016506","since":"2015-01-01"} -->
+<!-- {"label":"§ 147","id":"LBG40017472","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **§ 147**
 **Verwendung**
-(1) Die dienstvertraglich vereinbarte Verwendung als Kindergärtnerin (Kindergartenleiterin) oder Kindergärtner (Kindergartenleiter) oder als Horterzieherin (Hortleiterin) oder Horterzieher (Hortleiter) umfasst auch die Verwendung als Betreuungsperson und die dienstvertraglich vereinbarte Verwendung als Betreuungsperson umfasst auch die Verwendung als Kindergärtnerin oder Kindergärtner oder als Horterzieherin oder Horterzieher, wenn die oder der Gemeindebedienstete die Erfordernisse für die jeweils andere Verwendung erfüllt.
+(1) Die dienstvertraglich vereinbarte Verwendung als Betreuungsperson umfasst auch die Verwendung als pädagogische Fachkraft (VIIa. Hauptstück), wenn die oder der Gemeindebedienstete die Erfordernisse für die Verwendung als pädagogische Fachkraft erfüllt.
 (2) Umfasst die dienstvertraglich vereinbarte Verwendung Aufgaben unterschiedlichen Inhalts oder unterschiedlicher Wertigkeit (Abs. 1), so richtet sich die dienst- und besoldungsrechtliche Behandlung nicht nach dem Überwiegen, sondern es ist jede Verwendung getrennt dienst- und besoldungsrechtlich zu behandeln.
 
 ## § 148
@@ -2008,6 +2024,95 @@ In die im § 145 Abs. 2 und 3 und im § 151 angeführte Gesamtverwendungsdauer s
 **§ 151**
 **Kündigung**
 Bei Betreuungspersonen mit einer Gesamtverwendungsdauer von weniger als fünf Jahren ist der Kündigungsgrund des § 127 Abs. 3 auch dann erfüllt, wenn die Betreuungsperson wegen Wegfalls von Stunden (§ 145 Abs. 2) nicht mehr innerhalb der Gemeinde an einer Kinderbetreuungseinrichtung (Schule, Kindergarten usw.) zumindest im Ausmaß einer Wochenstunde beschäftigt werden kann. Die im § 127 Abs. 3 enthaltene Kündigungsbeschränkung ist auch in diesem Fall anzuwenden.
+
+## § 151a
+<!-- {"label":"§ 151a","id":"LBG40017477","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+
+**VIIa. Hauptstück**
+**Sonderbestimmungen für Gemeindebedienstete in Kinderbetreuungseinrichtungen**
+**§ 151a**
+**Anwendungsbereich**
+(1) Die Bestimmungen dieses Hauptstückes gelten für Gemeindebedienstete, die in einer Kinderbetreuungseinrichtung als pädagogische Fachkräfte im Sinne des § 2 Abs. 1 Z 12 des Burgenländischen Kinderbildungs- und -betreuungsgesetzes 2009 - Bgld. KBBG 2009, LGBl. Nr. 7/2009, verwendet werden. Diese Personen werden im Folgenden als „pädagogische Fachkräfte“ bezeichnet.
+(2) Auf pädagogische Fachkräfte sind die Hauptstücke I. bis VI. und die Hauptstücke IX. und X. anzuwenden, soweit das VIIa. Hauptstück nicht anderes bestimmt. Nicht anzuwenden sind jedoch jene Bestimmungen, die sich ausdrücklich auf Gemeindebedienstete anderer Entlohnungsschemata beziehen.
+
+## § 151b
+<!-- {"label":"§ 151b","id":"LBG40017484","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+
+**§ 151b**
+**Anstellungserfordernisse, Anerkennung von Ausbildungsnachweisen**
+Auf pädagogische Fachkräfte sind die Aufnahmevoraussetzungen des § 6 Abs. 1 und 3 sowie das Gesetz über die fachlichen Anstellungserfordernisse für Kindergärtner(innen) und Erzieher(innen), LGBl. Nr. 1/1998, anzuwenden.
+
+## § 151c
+<!-- {"label":"§ 151c","id":"LBG40017485","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+
+**§ 151c**
+**Einstufung**
+(1) Die pädagogischen Fachkräfte, die die Anstellungserfordernisse des § 1 Abs. 1 des Gesetzes über die fachlichen Anstellungserfordernisse für Kindergärtner(innen) und Erzieher(innen) erfüllen, sind in die Entlohnungsgruppe l2b1 (§ 144) einzustufen. Die pädagogischen Fachkräfte, die diese Anstellungserfordernisse nicht erfüllen, sind bis zur Erfüllung dieser Erfordernisse in die Entlohnungsgruppe l3 (§ 144) einzustufen.
+(2) Im Dienstvertrag ist die Anzahl der Stunden
+- 1. der gesicherten Verwendung und
+- 2. der nicht gesicherten Verwendung
+getrennt festzulegen.
+(3) § 145 Abs. 2 ist mit der Maßgabe anzuwenden, dass nur die Stunden der nicht gesicherten Verwendung ohne Zustimmung der pädagogischen Fachkraft in Wegfall gebracht werden können.
+(4) Als nicht gesicherte Verwendung gilt
+- 1. eine Verwendung zur Vertretung einer konkret bestellten Person (konkret bestellter Personen) oder
+- 2. eine sonstige Verwendung, die als solche aus wichtigen organisatorischen Gründen nur für einen von vornherein begrenzten Zeitraum vorgesehen ist.
+(5) Auf pädagogische Fachkräfte, die ausschließlich in nicht gesicherter Verwendung stehen, sind § 145 Abs. 3 und § 146 anzuwenden. In diesen Fällen ist im Dienstvertrag anzugeben, für welche der in Abs. 4 angeführten Verwendungen das Dienstverhältnis eingegangen wird.
+
+## § 151d
+<!-- {"label":"§ 151d","id":"LBG40017486","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+
+**§ 151d**
+**Vertretung**
+(1) Eine Vertretung gemäß § 151c Abs. 4 Z 1 liegt vor, wenn die vertretene Person
+- 1. zur Gänze abwesend oder deren regelmäßige Wochendienstzeit herabgesetzt ist oder diese Person eine Teilzeitbeschäftigung nach dem Bgld. MVKG ausübt oder
+- 2. einen Teil oder alle der ursprünglich für sie in Betracht gekommenen Stunden keine Gruppenarbeit verrichtet, weil sie ihrerseits eine Vertretung nach Z 1 oder eine Vertretung übernommen hat, die durch einen solchen Vertretungsfall oder durch mehrere solcher Vertretungsfälle erforderlich geworden ist.
+(2) Der Dienstvertrag hat den Namen der vertretenen Person (die Namen der vertretenen Personen) zu enthalten.
+
+## § 151f
+<!-- {"label":"§ 151f","id":"LBG40017482","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+
+**§ 151f**
+**Verwendung**
+Die dienstvertraglich vereinbarte Verwendung als pädagogische Fachkraft umfasst auch die Verwendung als Betreuungsperson (VII. Hauptstück), wenn die oder der Gemeindebedienstete die Erfordernisse für die Verwendung als Betreuungsperson erfüllt. § 147 Abs. 2 ist anzuwenden.
+
+## § 151g
+<!-- {"label":"§ 151g","id":"LBG40017487","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+
+**§ 151g**
+**Dienstzeit**
+(1) Von der regelmäßigen Wochendienstzeit von 40 Stunden (§ 33 Abs. 2) entfallen 32 Stunden - bei Sonderkindergärtnerinnen und -kindergärtnern sowie Erzieherinnen und Erziehern an Sonderhorten 28 Stunden - auf die Führung oder Betreuung einer Kindergruppe. Die restlichen 8 Stunden - bei Sonderkindergärtnerinnen und -kindergärtnern sowie Erzieherinnen und Erziehern an Sonderhorten 12 Stunden - pro Woche dienen für jeweils erforderliche Vorbereitungsarbeiten, Koordinierungsgespräche und Elternberatung. Bei Leiterinnen und Leitern von Kinderbetreuungseinrichtungen (§ 18 Abs. 2 Bgld. KBBG 2009) verringert sich die wöchentliche Arbeitszeit für die Führung oder Betreuung einer Kindergruppe um eine weitere Stunde pro Woche für jede Gruppe der Kinderbetreuungseinrichtung.
+(2) Bei teilbeschäftigten pädagogischen Fachkräften verringert sich die Gruppenarbeit und die übrige Zeit der Dienstverpflichtung entsprechend dem Ausmaß der Teilbeschäftigung.
+(3) § 148 Abs. 1 zweiter Satz und Abs. 2 zweiter Satz ist mit der Maßgabe anzuwenden, dass an die Stelle des Schuljahres das Kindergartenjahr (§ 16 Abs. 1 Bgld. KBBG 2009) tritt.
+
+## § 151h
+<!-- {"label":"§ 151h","id":"LBG40017481","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+
+**§ 151h**
+**Erholungsurlaub**
+(1) § 149 Abs. 1 ist mit der Maßgabe anzuwenden, dass an die Stelle des Schuljahres das Kindergartenjahr (§ 16 Abs. 1 Bgld. KBBG 2009) tritt.
+(2) Die pädagogischen Fachkräfte gelten während der Kindergartenferien (§ 16 Abs. 3 Bgld. KBBG 2009) insoweit als beurlaubt, als das in § 149 Abs. 1 angeführte Urlaubsausmaß nicht überschritten wird.
+
+## § 151i
+<!-- {"label":"§ 151i","id":"LBG40017480","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+
+**§ 151i**
+**Aus- und Fortbildung, Ausbildungsphase**
+(1) Die §§ 15, 16 und 60 sind auf pädagogische Fachkräfte nicht anzuwenden.
+(2) Pädagogische Fachkräfte sind nach Maßgabe der angebotenen Fortbildungsveranstaltungen (§ 32 Bgld. KBBG 2009) im Ausmaß von drei Tagen pro Jahr zur Fortbildung verpflichtet.
+
+## § 151j
+<!-- {"label":"§ 151j","id":"LBG40017479","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+
+**§ 151j**
+**Sabbatical**
+§ 116 ist auf pädagogische Fachkräfte mit der Maßgabe anzuwenden, dass die Rahmenzeit und die Freistellung grundsätzlich volle Kindergartenjahre zu umfassen haben. Als Kindergartenjahr gilt dabei jeweils der Zeitraum vom 1. September bis zum 31. August.
+
+## § 151k
+<!-- {"label":"§ 151k","id":"LBG40017478","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+
+**§ 151k**
+**Kündigung**
+Bei pädagogischen Fachkräften mit einer Gesamtverwendungsdauer von weniger als fünf Jahren ist der Kündigungsgrund des § 127 Abs. 3 auch dann erfüllt, wenn die pädagogische Fachkraft wegen Wegfalls von Stunden (§ 151c Abs. 3) nicht mehr innerhalb der Gemeinde an einer Kinderbetreuungseinrichtung (§ 18 Abs. 2 Bgld. KBBG 2009) oder als Betreuungsperson an einer Schule (§ 151f) zumindest im Ausmaß ihrer gesicherten Stunden beschäftigt werden kann. Die im § 127 Abs. 3 enthaltene Kündigungsbeschränkung ist auch in diesem Fall anzuwenden.
 
 ## § 152
 <!-- {"label":"§ 152","id":"LBG40016511","since":"2015-01-01"} -->
@@ -2149,7 +2254,7 @@ Auf die am 31. Oktober 2015 in einem Dienstverhältnis der Gemeinde stehenden Ge
 Auf die am 31. Oktober 2015 in einem Dienstverhältnis zur Gemeinde stehenden Gemeindebediensteten sind die Bestimmungen über das Ausmaß des Erholungsurlaubs (§ 92) mit der Maßgabe anzuwenden, dass an die Stelle des Erfordernisses eines Besoldungsdienstalters von 25 Jahren das Erfordernis des Erreichens jenes Tages tritt, der 28 Jahre, in den Fällen des § 155 Abs. 11 in der bis zum Inkrafttreten des Gesetzes LGBl. Nr. 48/2015 geltenden Fassung 25 Jahre, nach dem bereits von der Gemeinde ermittelten Stichtag liegt.
 
 ## § 157f
-<!-- {"label":"§ 157f","id":"LBG40018079","since":"2015-11-01","amended_by":"LGBl. Nr. 52/2016"} -->
+<!-- {"label":"§ 157f","id":"LBG40019186","since":"2016-01-01","amended_by":"LGBl. Nr. 32/2017"} -->
 
 **§ 157f**
 **Übergangsbestimmungen zur Novelle LGBl. Nr. 48/2015**
@@ -2158,60 +2263,52 @@ Auf die am 31. Oktober 2015 in einem Dienstverhältnis zur Gemeinde stehenden Ge
 (3) § 143 Abs. 4 und § 144a Abs. 3, jeweils in der Fassung des Gesetzes LGBl. Nr. 48/2015, sind auf Freizeitpädagoginnen und Freizeitpädagogen (VII. Hauptstück), deren Dienstverhältnis zur Gemeinde bereits vor dem 1. Jänner 2016 begonnen hat, nicht anzuwenden.
 
 ## § 158
-<!-- {"label":"§ 158","id":"LBG40016517","since":"2015-01-01"} -->
+<!-- {"label":"§ 158","id":"LBG40017473","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **X. HAUPTSTÜCK**
 **Schlussbestimmungen**
 **§ 158**
 **Verweise**
 (1) Soweit in diesem Gesetz auf andere Landesgesetze verwiesen wird und nicht ausdrücklich etwas anderes bestimmt wird, sind diese Landesgesetze in der jeweils geltenden Fassung anzuwenden.
-(2) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird und nicht ausdrücklich etwas anderes bestimmt wird, sind diese in der nachstehend angeführten Fassung anzuwenden:
-- 1. Allgemeines Hochschul-Studiengesetz, BGBl. Nr. 177/1966, in der Fassung des Bundesgesetzes BGBl. I Nr. 48/1997,
-- 2. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2014,
-- 3. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013,
-- 4. Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2014,
-- 5. Arbeitsmarktförderungsgesetz, BGBl. Nr. 31/1969, in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013,
-- 6. Arbeitsplatz-Sicherungsgesetz 1991, BGBl. Nr. 683/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013,
-- 7. Arbeitsvertragsrechts-Anpassungsgesetz, BGBl. Nr. 459/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013,
-- 8. Ärztegesetz 1998, BGBl. I Nr. 169/1998, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2014,
-- 9. Behinderteneinstellungsgesetz, BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013,
-- 10. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013,
-- 11. Gesetz über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung - BAK-G, BGBl. I Nr. 72/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2013,
-- 12. Bundespflegegeldgesetz, BGBl. Nr. 110/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2014,
-- 13. Einkommensteuergesetz 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2014,
-- 14. Eingetragene Partnerschaft-Gesetz - EPG, BGBl. I Nr. 135/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 179/2013,
-- 15. Entwicklungshelfergesetz, BGBl. Nr. 574/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 187/2013,
-- 16. Fachhochschul-Studiengesetz - FHStG, BGBl. Nr. 340/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2014,
-- 17. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2014,
-- 18. Forschungsorganisationsgesetz, BGBl. Nr. 341/1981, in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2004,
-- 19. Gehaltsgesetz 1956 - GehG, BGBl. Nr. 54/1956, in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2014,
-- 20. Heeresversorgungsgesetz, BGBl. Nr. 27/1964, in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013,
-- 21. Hochschulgesetz 2005, BGBl. I Nr. 30/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2013,
-- 22. Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013,
-- 23. Landeslehrer-Dienstrechtsgesetz 1984 - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2014,
-- 24. Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013,
-- 25. Opferfürsorgegesetz, BGBl. Nr. 183/1947, in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013,
-- 26. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2014,
-- 27. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2014,
-- 28. Strafprozeßordnung 1975 - StPO, BGBl. Nr. 631/1975, in der Fassung der Kundmachung BGBl. I Nr. 71/2014,
-- 29. Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2013,
-- 30. Universitätsgesetz 2002, BGBl. I Nr. 120/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2014,
-- 31. Universitäts-Studiengesetz (UniStG), BGBl. I Nr. 48/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2008,
-- 32. Unterrichtspraktikumsgesetz, BGBl. Nr. 145/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013,
-- 33. Unvereinbarkeits- und Transparenz-Gesetz - Unv-Transparenz-G, BGBl. Nr. 330/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2013,
-- 34. Vertragsbedienstetengesetz 1948 (VBG), BGBl. Nr. 86/1948, in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2014,
-- 35. Volksgruppengesetz, BGBl. Nr. 396/1976, in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2013,
-- 36. Wehrgesetz 2001, BGBl. I Nr. 146/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 181/2013,
-- 37. Zivildienstgesetz 1986, BGBl. Nr. 679/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2013,
-- 38. Zustellgesetz, BGBl. Nr. 200/1982, in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2013.
+(2) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in der nachstehend angeführten Fassung anzuwenden:
+- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015,
+- 2. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013,
+- 3. Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2014 und der Kundmachung BGBl. I Nr. 28/2015,
+- 4. Arbeitsplatz-Sicherungsgesetz 1991, BGBl. Nr. 683/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013,
+- 5. Arbeitsvertragsrechts-Anpassungsgesetz, BGBl. Nr. 459/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2014,
+- 6. Behinderteneinstellungsgesetz, BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015,
+- 7. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015,
+- 8. Gesetz über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung - BAK-G, BGBl. I Nr. 72/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2015,
+- 9. Bundespflegegeldgesetz, BGBl. Nr. 110/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2015,
+- 10. Einkommensteuergesetz 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015,
+- 11. Eingetragene Partnerschaft-Gesetz - EPG, BGBl. I Nr. 135/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2015,
+- 12. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2015,
+- 13. Gehaltsgesetz 1956 - GehG, BGBl. Nr. 54/1956, in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015,
+- 14. Heeresversorgungsgesetz, BGBl. Nr. 27/1964, in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015,
+- 15. Hochschulgesetz 2005, BGBl. I Nr. 30/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2015,
+- 16. Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015,
+- 17. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015,
+- 18. Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015,
+- 19. Opferfürsorgegesetz, BGBl. Nr. 183/1947, in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015,
+- 20. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2015,
+- 21. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2015,
+- 22. Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2015,
+- 23. Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, in der Fassung der Kundmachung BGBl. I Nr. 112/2015,
+- 24. Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2014,
+- 25. Universitätsgesetz 2002, BGBl. I Nr. 120/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2015,
+- 26. Unvereinbarkeits- und Transparenz-Gesetz (Unv-Transparenz-G), BGBl. Nr. 330/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2013,
+- 27. Vertragsbedienstetengesetz 1948 - VBG, BGBl. Nr. 86/1948, in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015,
+- 28. Volksgruppengesetz, BGBl. Nr. 396/1976, in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2013,
+- 29. Wehrgesetz 2001, BGBl. I Nr. 146/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015,
+- 30. Zivildienstgesetz 1986, BGBl. Nr. 679/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2013,
+- 31. Zustellgesetz, BGBl. Nr. 200/1982, in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2013.
 
 ## § 159
-<!-- {"label":"§ 159","id":"LBG40016518","since":"2015-01-01"} -->
+<!-- {"label":"§ 159","id":"LBG40017474","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
 
 **§ 159**
 **Verweisung in anderen Landesgesetzen**
-(1) Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 Bezug genommen oder verwiesen oder dieses Gesetz für anwendbar erklärt wird, treten an die Stelle der oder zusätzlich zu den bezogenen oder verwiesenen Bestimmungen die Bestimmungen dieses Gesetzes.
-(2) Auf die in einem privatrechtlichen Dienstverhältnis zum Land, zu einer Gemeinde, einem Gemeindeverband oder zu den Freistädten Eisenstadt oder Rust stehenden Personen, die in den Anwendungsbereich des Bgld. Kindergarten- und Hortedienstrechtsgesetzes, LGBl. Nr. 30/1993, fallen, sind - abweichend von § 1 Abs. 2 Z 1 des Bgld. Kindergarten- und Hortedienstrechtsgesetzes - das VII. Hauptstück mit den aus dem Bgld. Kindergarten- und Hortedienstrechtsgesetz sich ergebenden Abweichungen sinngemäß anzuwenden. Anstelle der §§ 142, 143 Abs. 2 und 3, §§ 145, 146, 148 und 149 sind die §§ 39, 42b, 42c, 42d, 42e, 42f, 42g, 43, 44, 44d und 46 des Vertragsbedienstetengesetzes 1948 (VBG) sinngemäß anzuwenden.
+Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 Bezug genommen oder verwiesen oder dieses Gesetz für anwendbar erklärt wird, treten an die Stelle der oder zusätzlich zu den bezogenen oder verwiesenen Bestimmungen die Bestimmungen dieses Gesetzes.
 
 ## § 160
 <!-- {"label":"§ 160","id":"LBG40017459","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
