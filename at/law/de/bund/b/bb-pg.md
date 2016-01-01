@@ -147,7 +147,7 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 (3) Bei einer Ruhestandsversetzung nach § 2a beträgt das Ausmaß der Kürzung abweichend von Abs. 2 0,15% pro Monat, bei einer Ruhestandsversetzung nach § 2b 0,525% pro Monat.
 (4) Bleibt der Beamte nach Vollendung seines 65. Lebensjahres im Dienststand, so ist der Ruhebezug für jeden vollen Monat, der zwischen dem auf die Vollendung des 65. Lebensjahres folgenden Monatsletzten und dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand liegt, um 0,35% zu erhöhen. Die Erhöhung darf insgesamt 12,6% nicht überschreiten.
 (5) Abs. 2 ist nur auf Beamte anzuwenden, die nach dem 31. Dezember 1954 geboren sind.
-(6) Bei ab 1. Jänner 1955 geborenen Beamtinnen und Beamten beträgt das Ausmaß der Kürzung bei einer Versetzung in den Ruhestand wegen Dienstunfähigkeit nach dem vollendeten 57. Lebensjahr maximal 11%, wenn innerhalb der letzten 240 Kalendermonate vor dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand mindestens 120 Schwerarbeitsmonate (§ 2a Abs. 2) vorliegen.
+(Anm.: Abs. 6 tritt mit Ablauf des 31.12.2015 außer Kraft.)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40020565","since":"2000-10-01"} -->
