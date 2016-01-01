@@ -2782,21 +2782,21 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 
 (2) Auf Antrag des ausländischen Insolvenzverwalters ist vom Handelsgericht Wien die Fortführung des Unternehmens öffentlich bekannt zu machen.
 
 ## § 243
-<!-- {"label":"§ 243","id":"NOR40166915","since":"2015-01-01","amended_by":"BGBl. I Nr. 98/2014"} -->
+<!-- {"label":"§ 243","id":"NOR40168778","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **Drittes Hauptstück**
 **Sonderbestimmungen für Kreditinstitute und Versicherungsunternehmen**
 **Erster Abschnitt**
 **Grenzüberschreitende österreichische Insolvenzverfahren**
 **Anwendungsbereich**
-§ 243. (1) §§ 244 und 246 bis 251 sind auf Kreditinstitute, die in einem Vertragsstaat des Europäischen Wirtschaftsraums (EWR-Staat) gemäß Art. 4 bis 11 der Richtlinie 2000/12/EG, und Versicherungsunternehmen, die in einem EWR-Staat gemäß Art. 6 der Richtlinie 73/239/EWG oder Art. 4 der Richtlinie 2002/83/EG zugelassen wurden, anzuwenden. Unter den Begriff des Kreditinstitutes fallen auch die Wertpapierfirmen im Sinne von Art. 4 Abs. 1 Nr. 2 der Verordnung (EU) Nr. 575/2013 und deren in einem anderen Mitgliedstaat als ihrem Sitz-Mitgliedstaat errichteten Zweigstellen.
+§ 243. (1) §§ 244 und 246 bis 251 sind auf Kreditinstitute, die in einem Vertragsstaat des Europäischen Wirtschaftsraums (EWR-Staat) gemäß Art. 4 bis 11 der Richtlinie 2000/12/EG, und Versicherungsunternehmen, die in einem EWR-Staat gemäß Art. 14 der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und Rückversicherungstätigkeit (Solvabilität II) (Neufassung), ABl. Nr. L 335 vom 17.12.2009 S. 1, zuletzt geändert durch die Richtlinie 2014/51/EU, ABl. Nr. L 153 vom 22.05.2014 S. 1, zugelassen wurden, anzuwenden. Unter den Begriff des Kreditinstitutes fallen auch die Wertpapierfirmen im Sinne von Art. 4 Abs. 1 Nr. 2 der Verordnung (EU) Nr. 575/2013 und deren in einem anderen Mitgliedstaat als ihrem Sitz-Mitgliedstaat errichteten Zweigstellen.
 (2) Auf Kreditinstitute und Versicherungsunternehmen mit Sitz außerhalb des EWR sind §§ 244 bis 251 dann anzuwenden, wenn in zumindest einem EWR-Staat eine Zweigstelle oder eine Zweigniederlassung besteht.
 
 ## § 244
-<!-- {"label":"§ 244","id":"NOR40118542","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 244","id":"NOR40168779","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **Internationale Zuständigkeit**
-§ 244. (1) Zur Eröffnung des Insolvenzverfahrens über das Vermögen von im EWR zugelassenen Kreditinstituten oder im EWR zugelassenen Versicherungsunternehmen sind die österreichischen Gerichte nur dann zuständig, wenn die Kreditinstitute gemäß § 1 Abs. 1 BWG bzw. die Versicherungsunternehmen gemäß § 1 Abs. 1 VAG in Österreich zugelassen sind.
+§ 244. (1) Zur Eröffnung des Insolvenzverfahrens über das Vermögen von im EWR zugelassenen Kreditinstituten oder im EWR zugelassenen Versicherungsunternehmen sind die österreichischen Gerichte nur dann zuständig, wenn die Kreditinstitute gemäß § 1 Abs. 1 BWG bzw. die Versicherungsunternehmen gemäß § 6 Abs. 1 des Versicherungsaufsichtsgesetzes 2016, BGBl. I Nr. 34/2015, in Österreich zugelassen sind.
 (2) Zur Eröffnung des Insolvenzverfahrens über das Vermögen von Kreditinstituten und Versicherungsunternehmen mit Sitz außerhalb des EWR sind die österreichischen Gerichte nur dann zuständig, wenn eine Zweigstelle oder eine Zweigniederlassung in Österreich besteht.
 
 ## § 245
@@ -2806,12 +2806,12 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 
 § 245. Wird sowohl in Österreich das Insolvenzverfahren als auch in einem anderen EWR-Staat ein Liquidationsverfahren über das Vermögen eines Kreditinstitutes oder Versicherungsunternehmens mit Sitz außerhalb des EWR eröffnet, von dem in beiden EWR-Staaten Zweigstellen oder Zweigniederlassungen bestehen, so haben das österreichische Insolvenzgericht und der Insolvenzverwalter ihr Vorgehen mit den ausländischen Behörden, Gerichten und Liquidatoren abzustimmen.
 
 ## § 246
-<!-- {"label":"§ 246","id":"NOR40166916","since":"2014-12-30","amended_by":"BGBl. I Nr. 98/2014"} -->
+<!-- {"label":"§ 246","id":"NOR40168780","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **Zustellung des Insolvenzediktes**
-§ 246. (1) Eine Ausfertigung des Insolvenzediktes ist unverzüglich auch der Finanzmarktaufsichtsbehörde (FMA) zuzustellen. Die FMA hat bei einem Insolvenzverfahren über das Vermögen eines Versicherungsunternehmens unverzüglich die Aufsichtsbehörden (Art. 2 lit. h der Richtlinie 2001/17/EG) aller anderen EWR-Staaten, bei einem Insolvenzverfahren über das Vermögen eines Kreditinstitutes unverzüglich die zuständigen Behörden (Art. 2 4. Teilstrich der Richtlinie 2001/24/EG) jener EWR-Staaten, in denen das Kreditinstitut eine Zweigstelle hat oder eine Dienstleistung erbringt, von der Eröffnung des Insolvenzverfahrens und den Wirkungen des Insolvenzverfahrens zu unterrichten. Bei einem Insolvenzverfahren über das Vermögen eines Kreditinstituts mit Sitz außerhalb des EWR sind jedoch nur die zuständigen Behörden jener EWR-Staaten, in denen das Kreditinstitut eine Zweigstelle hat, zu verständigen.
+§ 246. (1) Eine Ausfertigung des Insolvenzediktes ist unverzüglich auch der Finanzmarktaufsichtsbehörde (FMA) zuzustellen. Die FMA hat bei einem Insolvenzverfahren über das Vermögen eines Versicherungsunternehmens unverzüglich die Aufsichtsbehörden (Art. 13 Nr. 10 der Richtlinie 2009/138/EG) aller anderen EWR-Staaten, bei einem Insolvenzverfahren über das Vermögen eines Kreditinstitutes unverzüglich die zuständigen Behörden (Art. 2 4. Teilstrich der Richtlinie 2001/24/EG) jener EWR-Staaten, in denen das Kreditinstitut eine Zweigstelle hat oder eine Dienstleistung erbringt, von der Eröffnung des Insolvenzverfahrens und den Wirkungen des Insolvenzverfahrens zu unterrichten. Bei einem Insolvenzverfahren über das Vermögen eines Kreditinstituts mit Sitz außerhalb des EWR sind jedoch nur die zuständigen Behörden jener EWR-Staaten, in denen das Kreditinstitut eine Zweigstelle hat, zu verständigen.
 (2) Den bekannten Gläubigern, die ihren gewöhnlichen Aufenthalt, ihren Wohnsitz oder ihren Sitz in einem anderen EWR-Staat haben, ist – selbst wenn die Voraussetzungen des § 257 Abs. 3 vorliegen – eine Ausfertigung des Insolvenzedikts zuzustellen. Dem Insolvenzedikt ist eine Belehrung anzuschließen, die in sämtlichen Amtssprachen des EWR mit den Worten „Aufforderung zur Anmeldung einer Forderung. Fristen beachten!“ überschrieben sein muss und in der anzugeben ist, ob die bevorrechteten oder dinglich gesicherten Gläubiger ihre Forderungen anmelden müssen. Die Belehrung hat weiters einen Hinweis auf die Insolvenzdatei zu enthalten.
-(3) Ist der Gläubiger Inhaber einer Versicherungsforderung, so hat die Belehrung in der Amtssprache des EWR-Staats zu erfolgen, in dem der Gläubiger seinen gewöhnlichen Aufenthalt, seinen Wohnsitz oder seinen Sitz hat, und auch Angaben zu den allgemeinen Wirkungen des Insolvenzverfahrens auf die Versicherungsverträge zu enthalten. Insbesondere hat sie den Zeitpunkt anzugeben, ab dem Versicherungsverträge oder geschäfte keine Rechtswirkung mehr entfalten, und die Rechte und Pflichten des Versicherten in Bezug auf den betreffenden Vertrag bzw. das betreffende Geschäft zu nennen.
+(3) Ist der Gläubiger Inhaber einer Versicherungsforderung, so hat die Belehrung in der Amtssprache des EWR-Staats zu erfolgen, in dem der Gläubiger seinen gewöhnlichen Aufenthalt, seinen Wohnsitz oder seinen Sitz hat, und auch Angaben zu den allgemeinen Wirkungen des Insolvenzverfahrens auf die Versicherungsverträge zu enthalten. Insbesondere hat sie den Zeitpunkt anzugeben, ab dem Versicherungsverträge oder -geschäfte keine Rechtswirkung mehr entfalten, und die Rechte und Pflichten des Versicherten in Bezug auf den betreffenden Vertrag bzw. das betreffende Geschäft zu nennen.
 
 ## § 247
 <!-- {"label":"§ 247","id":"NOR40166917","since":"2014-12-30","amended_by":"BGBl. I Nr. 98/2014"} -->
