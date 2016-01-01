@@ -54,14 +54,16 @@ language_status: "official"
 (2) Die Bezeichnung des Rechtsanwaltsunternehmens, das in Form einer Rechtsanwalts-Partnerschaft oder einer Gesellschaft mit beschränkter Haftung fortgesetzt wird, darf – jedoch nur mit einem die neue Rechtsform andeutenden Zusatz – weitergeführt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40154305","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40177132","since":"2016-01-01","amended_by":"BGBl. I Nr. 156/2015"} -->
 
-§. 2.
+**§. 2.**
 (1) Die zur Ausübung der Rechtsanwaltschaft erforderliche praktische Verwendung hat in der rechtsberuflichen Tätigkeit bei Gericht oder einer Staatsanwaltschaft und bei einem Rechtsanwalt zu bestehen; sie kann außerdem in der rechtsberuflichen Tätigkeit bei einem Notar oder, wenn die Tätigkeit für die Ausübung der Rechtsanwaltschaft dienlich ist, bei einer Verwaltungsbehörde, an einer Hochschule oder bei einem Wirtschaftsprüfer oder Steuerberater bestehen. Die Tätigkeit bei der Finanzprokuratur ist der bei einem Rechtsanwalt gleichzuhalten. Die praktische Verwendung bei einem Rechtsanwalt ist nur anrechenbar, soweit diese Tätigkeit hauptberuflich und ohne Beeinträchtigung durch eine andere berufliche Tätigkeit ausgeübt wird; anrechenbar sind insoweit auch Zeiten des gesetzlichen Urlaubs oder der Verhinderung wegen Krankheit, Unfalls oder eines Beschäftigungsverbots nach dem Mutterschutzgesetz. In den Fällen der Herabsetzung der Normalarbeitszeit nach den §§ 14a und 14b AVRAG oder nach dem Behinderteneinstellungsgesetz für begünstigte Behinderte sowie in den Fällen einer Teilzeitbeschäftigung nach dem Mutterschutzgesetz oder dem Väter-Karenzgesetz ist die Ausbildungszeit anzurechnen, auf die die Normalarbeitszeit herabgesetzt wurde.
 (2) Die praktische Verwendung im Sinn des Abs. 1 hat fünf Jahre zu dauern. Hievon sind im Inland mindestens fünf Monate bei Gericht oder einer Staatsanwaltschaft und mindestens drei Jahre bei einem Rechtsanwalt zu verbringen.
 (3) Auf die Dauer der praktischen Verwendung, die nicht zwingend bei Gericht, einer Staatsanwaltschaft oder einem Rechtsanwalt im Inland zu verbringen ist, sind auch anzurechnen:
 - 1. Zeiten einer an ein Studium des österreichischen Rechts (§ 3) anschließenden universitären Ausbildung bis zum Höchstausmaß von sechs Monaten, wenn damit im Zusammenhang ein weiterer rechtswissenschaftlicher akademischer Grad erlangt wurde;
-- 2. eine im Sinn des Abs. 1 gleichartige praktische Verwendung im Ausland, wenn diese Tätigkeit für die Ausübung der Rechtsanwaltschaft dienlich gewesen ist.
+- 2. eine im Sinn des Abs. 1 gleichartige praktische Verwendung im Ausland, wenn diese Tätigkeit für die Ausübung der Rechtsanwaltschaft dienlich gewesen ist;
+- 3. eine sonstige praktische rechtsberufliche Tätigkeit im In- oder Ausland, wenn diese Tätigkeit für die Ausübung der Rechtsanwaltschaft dienlich gewesen und sie unter der Verantwortung einer entsprechend qualifizierten Person oder Stelle erfolgt ist.
+Der Ausschuss der Rechtsanwaltskammer hat Leitlinien dazu zu beschließen, unter welchen Voraussetzungen und in welchem Ausmaß praktische Verwendungen im Sinn der Z 2 und 3 angerechnet werden; diese Leitlinien haben insbesondere auch Angaben dazu zu enthalten, welche Anforderungen von jener Stelle oder Person, bei der die praktische Verwendung absolviert oder von der diese überwacht wird, zu erfüllen und in welcher Form die erforderlichen Nachweise über Art und Inhalt der praktischen Verwendung zu erbringen sind. Die Leitlinien sind auf der Website der Rechtsanwaltskammer zu veröffentlichen und dort dauerhaft bereitzustellen.
 (4) Die praktische Verwendung kann frühestens vom erfolgreichen Abschluss eines Studiums des österreichischen Rechts (§ 3) an gerechnet werden. Eine mehrfache Berücksichtigung von Zeiten nach Abs. 1 bis 3 ist ausgeschlossen.
 
 ## § 3
@@ -498,22 +500,22 @@ in den Ausschuss zu wählen sind.
 (6) Die Geschäftsordnungen der Rechtsanwaltskammern und der Ausschüsse sowie die Satzungen der Versorgungseinrichtungen bedürfen zu ihrer Rechtswirksamkeit der Genehmigung durch den Bundesminister für Justiz. Sie sind diesem innerhalb eines Monats nach der Beschlußfassung vorzulegen. Die Genehmigung ist zu erteilen, wenn die Geschäftsordnungen und die Satzungen dem Gesetz entsprechen. Wird die Genehmigung nicht innerhalb von drei Monaten versagt, so gilt sie als erteilt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40114095","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+<!-- {"label":"§ 28","id":"NOR40177133","since":"2016-01-01","amended_by":"BGBl. I Nr. 156/2015"} -->
 
 § 28. (1) Zu dem Wirkungskreise des Ausschusses gehören:
-  - a) die Führung der Rechtsanwaltsliste (§§ 1 und 5 ff), insbesondere die Entscheidung über die Eintragung in dieselbe, sowie über die Resignation eines Mitgliedes, die Ausstellung der Ausweiskarte für die elektronische Anwaltssignatur (amtliche Lichtbildausweise), die Überwachung der Rückstellungspflichten in Ansehung der Ausweiskarte und die Führung der Liste der Rechtsanwalts-Gesellschaften, insbesondere die Entscheidung über die Verweigerung der Eintragung oder die Streichung einer Gesellschaft;
-  - b) die Führung der Liste der Rechtsanwaltsanwärter, die Bestätigung der Rechtsanwaltspraxis, sowie die Ausfertigung der Legitimation zur Substituirung an dieselben und der Beglaubigungsurkunde für Kanzleibeamte (§ 31 Abs. 3 ZPO);
-  - c) die Ausführung der Beschlüsse der Rechtsanwaltskammer;
-  - d) die Besorgung der ökonomischen Geschäfte der Rechtsanwaltskammer und Einbringung der Jahresbeiträge;
-  - e) der Verkehr mit den Behörden und den außerhalb der Kammer stehenden Personen;
-  - f) die Erstattung von Gutachten über die Angemessenheit des Honorars und Vergütung für Dienstleistungen des Rechtsanwalts, sowie die angesuchte gütliche Beilegung des Streites über selbe (§. 19);
-  - g) die Vermittlung bei Meinungsverschiedenheiten im Rahmen der Berufsausübung zwischen Mitgliedern der Kammer;
-  - h) die Bestellung eines mittlerweiligen Stellvertreters in den von diesem Gesetz oder dem Disziplinarstatut angeordneten Fällen;
-  - i) die Bestellung eines Rechtsanwalts nach den §§ 45 oder 45a und die Entscheidung über Ansprüche nach § 16 Abs. 4;
-  - k) die Einberufung der ordentlichen und außerordentlicher Plenarversammlungen der Rechtsanwaltskammer;
-  - l) bezogen auf das Bundesland, für das die Rechtsanwaltskammer errichtet wurde, die Erstattung von Gesetzvorschlägen und Gutachten über Gesetzentwürfe, von Berichten über den Zustand der Rechtspflege sowie von Mitteilungen über Mängel und Wünsche, die mit der Rechtspflege zusammenhängen; bezogen auf andere Bundesländer bzw. das ganze Bundesgebiet die Erstattung derartiger Äußerungen an den Österreichischen Rechtsanwaltskammertag;
-  - m) die Durchführung, gegebenenfalls die Anerkennung von für Rechtsanwaltsanwärter verbindlichen Ausbildungsveranstaltungen gemäß den vom Österreichischen Rechtsanwaltskammertag erlassenen Richtlinien;
-  - n) die Festsetzung einer angemessenen Vergütung für die Erstattung von Gutachten über die Angemessenheit des Honorars insbesondere in Gerichtsverfahren.
+- a) die Führung der Rechtsanwaltsliste (§§ 1 und 5 ff), insbesondere die Entscheidung über die Eintragung in dieselbe, sowie über die Resignation eines Mitgliedes, die Ausstellung der Ausweiskarte für die elektronische Anwaltssignatur (amtliche Lichtbildausweise), die Überwachung der Rückstellungspflichten in Ansehung der Ausweiskarte und die Führung der Liste der Rechtsanwalts-Gesellschaften, insbesondere die Entscheidung über die Verweigerung der Eintragung oder die Streichung einer Gesellschaft;
+- b) die Führung der Liste der Rechtsanwaltsanwärter, die Erlassung von Leitlinien gemäß § 2 Abs. 3, die Bestätigung der Rechtsanwaltspraxis, sowie die Ausfertigung der Legitimation zur Substituirung an dieselben und der Beglaubigungsurkunde für Kanzleibeamte (§ 31 Abs. 3 ZPO);
+- c) die Ausführung der Beschlüsse der Rechtsanwaltskammer;
+- d) die Besorgung der ökonomischen Geschäfte der Rechtsanwaltskammer und Einbringung der Jahresbeiträge;
+- e) der Verkehr mit den Behörden und den außerhalb der Kammer stehenden Personen;
+- f) die Erstattung von Gutachten über die Angemessenheit des Honorars und Vergütung für Dienstleistungen des Rechtsanwalts, sowie die angesuchte gütliche Beilegung des Streites über selbe (§. 19);
+- g) die Vermittlung bei Meinungsverschiedenheiten im Rahmen der Berufsausübung zwischen Mitgliedern der Kammer;
+- h) die Bestellung eines mittlerweiligen Stellvertreters in den von diesem Gesetz oder dem Disziplinarstatut angeordneten Fällen;
+- i) die Bestellung eines Rechtsanwalts nach den §§ 45 oder 45a und die Entscheidung über Ansprüche nach § 16 Abs. 4;
+- k) die Einberufung der ordentlichen und außerordentlicher Plenarversammlungen der Rechtsanwaltskammer;
+- l) bezogen auf das Bundesland, für das die Rechtsanwaltskammer errichtet wurde, die Erstattung von Gesetzvorschlägen und Gutachten über Gesetzentwürfe, von Berichten über den Zustand der Rechtspflege sowie von Mitteilungen über Mängel und Wünsche, die mit der Rechtspflege zusammenhängen; bezogen auf andere Bundesländer bzw. das ganze Bundesgebiet die Erstattung derartiger Äußerungen an den Österreichischen Rechtsanwaltskammertag;
+- m) die Durchführung, gegebenenfalls die Anerkennung von für Rechtsanwaltsanwärter verbindlichen Ausbildungsveranstaltungen gemäß den vom Österreichischen Rechtsanwaltskammertag erlassenen Richtlinien;
+- n) die Festsetzung einer angemessenen Vergütung für die Erstattung von Gutachten über die Angemessenheit des Honorars insbesondere in Gerichtsverfahren.
 (2) Dem Ausschuß obliegen außerdem alle Aufgaben, die nicht durch Gesetz einem anderen Organ zugewiesen sind.
 (3) Eine außerordentliche Plenarversammlung ist einzuberufen, wenn es der Ausschuß beschließt oder wenn es ein Zehntel der Kammermitglieder verlangt.
 
