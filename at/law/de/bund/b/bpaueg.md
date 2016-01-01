@@ -48,13 +48,13 @@ zu vollziehen.
 § 4. Für die Zuständigkeiten und zur Erfüllung der Aufgaben gemäß § 1 gilt die Übertragung der Anordnungsbefugnisse nach § 7 Abs. 2 Z 5 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, vom jeweiligen Leiter der haushaltsführenden Stelle an den Obmann der Versicherungsanstalt als erteilt. Der Obmann kann diese Anordnungsbefugnisse im Interesse einer raschen und zweckmäßigen Geschäftsbehandlung dem leitenden Angestellten gemäß § 159 BKUVG übertragen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40172020","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 5","id":"NOR40172021","since":"2016-01-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Erbringung von Leistungen für die Versicherungsanstalt**
 § 5. (1) Im Rahmen der Befugnisse nach § 4 hat sich der Obmann der Versicherungsanstalt und im Falle der Delegation gemäß § 4 der leitende Angestellte der Buchhaltungsagentur des Bundes gegen Entgelt zu bedienen.
-(2) Die Versicherungsanstalt hat im Rahmen ihrer Zuständigkeiten gemäß § 1 die vom Bundesminister für Finanzen zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes festgelegten IT-Systeme und Unterstützungseinrichtungen gegen Entgelt in Anspruch zu nehmen. Die Versicherungsanstalt ist berechtigt, die Inanspruchnahme dieser IT-Systeme mit Ablauf eines Kalenderjahres zu beenden. Sie hat dies dem Bundesminister für Finanzen mindestens zwölf Monate davor schriftlich bekannt zu geben. Darüber hinaus ist die Versicherungsanstalt berechtigt, IT-Systeme und Unterstützungseinrichtungen der Bundesrechenzentrum Gesellschaft mit beschränkter Haftung gegen Entgelt in Anspruch zu nehmen.
+(2) Die Versicherungsanstalt hat im Rahmen ihrer Zuständigkeiten gemäß § 1 sowie bei der Vollziehung weiterer ihr in entsprechender Anwendung dieses Bundesgesetzes übertragenen Aufgaben die IKT-Lösungen und IT-Verfahren für das Personalmanagement des Bundes, die zum Zeitpunkt des Inkrafttretens des BGBl I Nr. 65/2015 bei der Vollziehung der übertragenen Wirkungsbereiche von der BVA verwendet werden oder deren Verwendung danach mit der Bundesministerin oder dem Bundesminister für Finanzen vereinbart wurde, zu nutzen. § 44a des Bundesgesetzes über die Führung des Bundeshaushaltes (Bundeshaushaltsgesetz 2013 – BHG 2013), BGBl. I Nr. 139/2009, gilt mit der Maßgabe, dass eine Beendigung der Inanspruchnahme dieser IKT-Lösungen und IT-Systeme aus gewichtigen Gründen im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen unter Beachtung einer fünfjährigen Kündigungsfrist zum Ende eines Kalenderjahres möglich ist.
 (2a) Die Versicherungsanstalt ist berechtigt, über die IKT-Lösungen und IT-Systeme gemäß Abs. 2 hinaus IT-Systeme und Unterstützungseinrichtungen der Bundesrechenzentrum Gesellschaft mit beschränkter Haftung gegen Entgelt in Anspruch zu nehmen.
-(3) Die Versicherungsanstalt ist berechtigt, sich im Rahmen ihrer Zuständigkeiten gemäß § 1 von der Finanzprokuratur gegen Entgelt rechtlich beraten und vertreten zu lassen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 65/2015)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40078338","since":"2007-01-01"} -->
