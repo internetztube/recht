@@ -96,7 +96,7 @@ language_status: "official"
 (7) (Anm.: aufgehoben durch BGBl. I Nr. 59/2001)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40161353","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 6","id":"NOR40168832","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **Steuersatz**
 § 6. (1) Die Steuer beträgt:
@@ -106,10 +106,10 @@ language_status: "official"
     - – von weniger als fünfzehn Jahren ab Vertragsabschluss in allen anderen Fällen,
 wenn keine laufende, im Wesentlichen gleichbleibende Prämienzahlung vereinbart ist. Ist der Versicherungsnehmer keine natürliche Person, gilt das Erfordernis der Vollendung des 50. Lebensjahres nur für die versicherten Personen.
   - b) 4 vH des Versicherungsentgeltes in allen übrigen Fällen,
-- 2. bei der Alters-, Hinterbliebenen- und Invaliditätsversorgung im Sinne des Pensionskassengesetzes und bei ausländischen Einrichtungen im Sinne des § 5 Z 4 des Pensionskassengesetzes, bei der betrieblichen Kollektivversicherung im Sinne des § 18f des Versicherungsaufsichtsgesetzes sowie bei der Pensionszusatzversicherung im Sinne des § 108b des Einkommensteuergesetzes 1988 2,5 vH der Beiträge,
+- 2. bei der Alters-, Hinterbliebenen- und Invaliditätsversorgung im Sinne des Pensionskassengesetzes und bei ausländischen Einrichtungen im Sinne des § 5 Z 4 des Pensionskassengesetzes, bei der betrieblichen Kollektivversicherung im Sinne des § 93 des Versicherungsaufsichtsgesetzes 2016 (VAG 2016), BGBl. I Nr. 34/2015, sowie bei der Pensionszusatzversicherung im Sinne des § 108b des Einkommensteuergesetzes 1988 2,5 vH der Beiträge,
 - 3. bei der Krankenversicherung 1 v. H. des Versicherungsentgeltes,
 - 4. bei den anderen Versicherungen mit Ausnahme der im Abs. 2 bezeichneten Versicherungen 11 vH des Versicherungsentgeltes,
-- 5. bei der Überweisung des Deckungserfordernisses gemäß § 48 des Pensionskassengesetzes oder § 18i des Versicherungsaufsichtsgesetzes oder bei Leistung von Übertragungsbeträgen an ausländische Einrichtungen im Sinne des § 5 Z 4 des Pensionskassengesetzes
+- 5. bei der Überweisung des Deckungserfordernisses gemäß § 48 des Pensionskassengesetzes oder § 96 VAG 2016 oder bei Leistung von Übertragungsbeträgen an ausländische Einrichtungen im Sinne des § 5 Z 4 des Pensionskassengesetzes
   - – 2,5 vH des Deckungserfordernisses oder Übertragungsbetrages, wenn die Leistungszusage (§ 1 BPG) allen oder bestimmten Gruppen von bei diesen Unternehmen Beschäftigten gewährt wurde. Die Mitglieder von Vertretungsorganen juristischer Personen stellen allein jedenfalls keine bestimmte Gruppe von Beschäftigten dar.
   - – 4 vH des Deckungserfordernisses oder Übertragungsbetrages, wenn die Leistungszusage (§ 1 BPG) nicht allen oder bestimmten Gruppen von Beschäftigten eines Unternehmens gewährt wurde.
 (1a) Bei Lebensversicherungen unterliegt das gezahlte Versicherungsentgelt nachträglich einer weiteren Steuer von 7 v. H., wenn
@@ -147,11 +147,11 @@ mindestens um 6,20 Euro, bei anderen Kraftfahrzeugen als Personenkraftwagen und 
 (5) (Anm.: aufgehoben durch BGBl. I Nr. 33/2003)
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40161354","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 7","id":"NOR40168833","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **Steuerschuldner**
 § 7. (1) Steuerschuldner ist der Versicherungsnehmer. Für die Steuer haftet der Versicherer. Er hat die Steuer für Rechnung des Versicherungsnehmers zu entrichten. Ist die Steuerentrichtung einem zur Entgegennahme des Versicherungsentgeltes Bevollmächtigten übertragen, so haftet auch der Bevollmächtigte für die Steuer. Hat der Versicherer im Inland keinen Wohnsitz (Sitz), kann der Versicherungsnehmer unmittelbar in Anspruch genommen werden, wenn die Steuer vom Versicherer nicht dem Gesetz entsprechend entrichtet wurde.
-(1a) Versicherer mit Sitz in einem Mitgliedstaat der Europäischen Union oder einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum außerhalb Österreichs, die im Dienstleistungsverkehr (§ 14 Abs. 1 Versicherungsaufsichtsgesetz, BGBl. Nr. 569/1978, in der jeweils geltenden Fassung) Versicherungsverträge abschließen, für die die Zahlung des Versicherungsentgeltes der Steuer gemäß § 1 Abs. 2 unterliegt, können einen Bevollmächtigten (Fiskalvertreter), der auch Zustellungsbevollmächtigter sein muss, beauftragen und haben diesen dem Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel bekanntzugeben. Der Fiskalvertreter hat die abgabenrechtlichen Pflichten zu erfüllen, die dem von ihm Vertretenen obliegen. Er ist befugt, die dem Versicherer zustehenden Rechte wahrzunehmen. Als Fiskalvertreter können nur Wirtschaftstreuhänder, Rechtsanwälte und Notare mit Wohnsitz oder Sitz im Inland sowie inländische Versicherungsunternehmen (§ 1 Abs. 1 Versicherungsaufsichtsgesetz, BGBl. Nr. 569/1978, in der jeweils geltenden Fassung) bestellt werden. Der Versicherer ist verpflichtet, dem Fiskalvertreter den Abschluß von Versicherungsverträgen gemäß dem ersten Satz unter Angabe aller für die Erhebung der Versicherungssteuer bedeutsamen Umstände unverzüglich bekanntzugeben.
+(1a) Versicherer mit Sitz in einem Mitgliedstaat der Europäischen Union oder einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum außerhalb Österreichs, die im Dienstleistungsverkehr (§ 5 Z 13 VAG 2016, in der jeweils geltenden Fassung) Versicherungsverträge abschließen, für die die Zahlung des Versicherungsentgeltes der Steuer gemäß § 1 Abs. 2 unterliegt, können einen Bevollmächtigten (Fiskalvertreter), der auch Zustellungsbevollmächtigter sein muss, beauftragen und haben diesen dem Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel bekanntzugeben. Der Fiskalvertreter hat die abgabenrechtlichen Pflichten zu erfüllen, die dem von ihm Vertretenen obliegen. Er ist befugt, die dem Versicherer zustehenden Rechte wahrzunehmen. Als Fiskalvertreter können nur Wirtschaftstreuhänder, Rechtsanwälte und Notare mit Wohnsitz oder Sitz im Inland sowie Versicherungsunternehmen gemäß § 1 Abs. 1 Z 1 VAG 2016, in der jeweils geltenden Fassung, bestellt werden. Der Versicherer ist verpflichtet, dem Fiskalvertreter den Abschluß von Versicherungsverträgen gemäß dem ersten Satz unter Angabe aller für die Erhebung der Versicherungssteuer bedeutsamen Umstände unverzüglich bekanntzugeben.
 (2) Hat der Versicherer in einem Mitgliedstaat der Europäischen Union oder einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum keinen Wohnsitz (Sitz), ist aber ein Bevollmächtigter zur Entgegennahme des Versicherungsentgeltes bestellt, so haftet auch dieser für die Steuer. In diesem Fall hat der Bevollmächtigte die Steuer für Rechnung des Versicherungsnehmers zu entrichten.
 (3) Hat der Versicherer in einem Mitgliedstaat der Europäischen Union oder einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum weder seinen Wohnsitz (Sitz) noch einen Bevollmächtigten zur Entgegennahme des Versicherungsentgeltes, so hat der Versicherungsnehmer die Steuer zu entrichten.
 (4) Im Verhältnis zwischen dem Versicherer und dem Versicherungsnehmer gilt die Steuer als Teil des Versicherungsentgeltes, insbesondere soweit es sich um dessen Einziehung und Geltendmachung im Rechtsweg handelt. Zahlungen des Versicherungsnehmers auf das Versicherungsentgelt gelten als verhältnismäßig auf die Steuer und die dem Versicherer sonst zustehenden Forderungen (§ 3 Abs. 1) geleistet. Der Versicherungsnehmer hat die motorbezogene Versicherungssteuer entsprechend der für das Versicherungsentgelt vereinbarten Zahlungsweise an den Versicherer zu zahlen. Für vom Versicherungsnehmer nicht vollständig gezahlte motorbezogene Versicherungssteuer besteht keine Haftung des Versicherers (§ 7 Abs. 1) oder des Bevollmächtigten (§ 7 Abs. 1 und 2), wenn dieser die ihm zumutbaren Schritte zur Geltendmachung seines Anspruches unternommen hat.
@@ -187,7 +187,7 @@ mindestens um 6,20 Euro, bei anderen Kraftfahrzeugen als Personenkraftwagen und 
 (2) Der Steueraufsicht unterliegen auch diejenigen Personen und Personenvereinigungen, die Versicherungsverträge im Sinne des § 2 Abs. 1 geschlossen haben.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40168834","since":"2015-02-21","amended_by":"BGBl. I Nr. 34/2015"} -->
+<!-- {"label":"§ 12","id":"NOR40168837","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **Vollziehung und Aufhebung bisher geltender Rechtsvorschriften**
 § 12. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.

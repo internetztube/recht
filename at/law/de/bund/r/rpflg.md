@@ -244,7 +244,7 @@ language_status: "official"
 (2) Der Wirkungskreis in Schiffsregistersachen umfaßt die Geschäfte des Seeschiffahrts-, Binnenschiffahrts- und Schiffbauregisters.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40091653","since":"2007-12-15","amended_by":"BGBl. I Nr. 72/2007"} -->
+<!-- {"label":"§ 22","id":"NOR40168814","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **Wirkungskreis in Sachen des Firmenbuchs**
 § 22. (1) Der Wirkungskreis in Sachen des Firmenbuchs umfaßt alle mit seiner Führung zusammenhängenden Geschäfte.
@@ -262,8 +262,8 @@ language_status: "official"
   - a) gesetzlichen Vertretern, besonderen Vertretern und Aufsichtsratsmitgliedern;
   - b) Gründungs-, Stiftungs-, Sonder- oder Abschlußprüfern, Stiftungskuratoren, Revisoren und Abwicklern (Liquidatoren), wenn die Entscheidung nicht ausschließlich die Auswahl einer bestimmten Person betrifft;
 - 4. Maßnahmen auf Grund von Anmeldungen auf Eintragung in das Firmenbuch im Zusammenhang mit
-  - a) Verschmelzungen und Vermögensübertragungen nach dem neunten und zehnten Teil des AktG, nach § 96 GmbHG, nach dem Genossenschaftsverschmelzungsgesetz, nach den §§ 59, 60, 61f VAG, nach § 27c SpG und nach dem EU-VerschG,
-  - b) Umwandlungen nach dem elften Teil des AktG, nach dem Bundesgesetz über die Umwandlung von Handelsgesellschaften, nach §§ 61, 61e VAG und nach § 27a SpG,
+  - a) Verschmelzungen und Vermögensübertragungen nach dem neunten und zehnten Teil des AktG, nach § 96 GmbHG, nach dem Genossenschaftsverschmelzungsgesetz, nach § 60 und § 66 des Versicherungsaufsichtsgesetzes 2016 (VAG 2016), BGBl. I Nr. 34/2015,, nach § 27c SpG und nach dem EU-VerschG,
+  - b) Umwandlungen nach dem elften Teil des AktG, nach dem Bundesgesetz über die Umwandlung von Handelsgesellschaften, nach § 61 und § 66 VAG 2016 und nach § 27a SpG,
   - c) Angelegenheiten nach dem Artikel I (SpaltG) und Artikel V Z 1 lit. b (§ 3 Z 15 FBG) des GesRÄG 1993;
 - 5. Angelegenheiten nach dem EWIVG;
 - 6. Angelegenheiten nach dem SEG und dem SCEG, ausgenommen Beschlüsse über Eintragungen nach § 3 Z 8 und § 5a Z 3 FBG;
