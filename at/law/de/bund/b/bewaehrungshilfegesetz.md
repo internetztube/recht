@@ -350,6 +350,13 @@ Ein Rechtsanspruch auf Gewährung einer Förderung besteht nicht.
 (3) Vor Gewährung von Zuschüssen hat sich der Förderungswerber dem Bund gegenüber zu verpflichten, über die widmungsgemäße Verwendung der Zuschüsse alljährlich Bericht zu erstatten, Rechnung zu legen und zum Zweck der Überwachung der widmungsgemäßen Verwendung der Zuschüsse Organen des Bundes die Überprüfung der Durchführung durch Einsicht in die Bücher und Belege sowie durch Besichtigung an Ort und Stelle zu gestatten und ihnen die erforderlichen Auskünfte zu erteilen. Ferner hat sich der Förderungswerber zu verpflichten, bei nicht widmungsgemäßer Verwendung von Zuschüssen oder Nichteinhaltung der im Vorstehenden angeführten Verpflichtungen diese dem Bund zurückzuzahlen, wobei der zurückzuzahlende Betrag für die Zeit von der Auszahlung bis zur Rückzahlung mit 3 vH über den Basiszinssatz pro Jahr zu verzinsen ist.
 (4) Die Förderung erstreckt sich nicht auf allfällige Tätigkeiten der in Abs. 1 bezeichneten Stellen, die diese gegenüber Personen nach Ablauf des ersten auf den Tag der letzten Entlassung folgenden Jahres entfalten.
 
+## § 29e
+<!-- {"label":"§ 29e","id":"NOR40177273","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
+
+**ACHTER ABSCHNITT**
+**Sozialnetzkonferenz**
+§ 29e. In den gesetzlich vorgesehenen Fällen kann eine Sozialnetzkonferenz durchgeführt werden, die darauf abzielt, das soziale Umfeld eines Beschuldigten, Angeklagten oder Verurteilten bei der Überwindung seiner Krise und der Bearbeitung seiner Konflikte einzubinden und ihm dabei zu einer Lebensführung zu verhelfen, die diesen in Zukunft von der Begehung mit Strafe bedrohter Handlungen abzuhalten vermag.
+
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40177272","since":"2015-12-29","amended_by":"BGBl. I Nr. 154/2015"} -->
 
