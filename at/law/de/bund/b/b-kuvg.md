@@ -1591,12 +1591,6 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 **Höchstausmaß der Hinterbliebenenrente**
 § 116. Die Hinterbliebenenrenten nach Empfängern von Versehrtenrenten dürfen zusammen das Ausmaß der Versehrtenrente (zuzüglich einer allfälligen Zusatzrente) nicht übersteigen. Alle Hinterbliebenenrenten dürfen zusammen 80. v. H. der Bemessungsgrundlage nicht übersteigen. Sie sind innerhalb des Höchstausmaßes verhältnismäßig zu kürzen.
 
-## § 117
-<!-- {"label":"§ 117","id":"NOR40211637","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
-
-**Ersatzleistung des Bundes**
-§ 117. Der Bund ersetzt der Versicherungsanstalt die Aufwendungen für Leistungen, die auf Grund von Dienstunfällen im Sinne des § 91 Abs. 2 und von Berufskrankheiten im Sinne des § 92 Abs. 2 gewährt werden. Fließen der Versicherungsanstalt als Folge dieser Versicherungsfälle Zahlungen auf Grund des § 125 zu, so sind sie auf die Ersatzleistung des Bundes anzurechnen.
-
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12095604","since":"1980-01-01","amended_by":"BGBl. Nr. 534/1979"} -->
 
