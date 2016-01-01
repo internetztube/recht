@@ -367,7 +367,7 @@ zugestellt, beendet die Zustellung die Hemmung der Fristen zur gerichtlichen Gel
 (4) Ansprüche nach § 26, die neben einem in diesem Bundesgesetz erfassten Diskriminierungsgrund auch auf den Diskriminierungsgrund der Behinderung gestützt werden, können nur nach vorheriger Durchführung eines Schlichtungsverfahrens beim Bundesamt für Soziales und Behindertenwesen gerichtlich geltend gemacht werden. Für die Geltendmachung dieser Ansprüche gelten die §§ 7k, 7n und 7o Behinderteneinstellungsgesetz, BGBl. Nr. 22/1970.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40126091","since":"2011-03-01","amended_by":"BGBl. I Nr. 7/2011"} -->
+<!-- {"label":"§ 30","id":"NOR40168772","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **III. Teil**
 **Gleichbehandlung ohne Unterschied des Geschlechts oder der ethnischen Zugehörigkeit in sonstigen Bereichen**
@@ -382,7 +382,7 @@ sofern dies in die unmittelbare Regelungskompetenz des Bundes fällt.
 (3) Die Bestimmungen dieses Abschnittes gelten nicht für Rechtsverhältnisse einschließlich deren Anbahnung und Begründung oder für die Inanspruchnahme oder Geltendmachung von Leistungen im Sinne des Abs. 1, die
 - 1. in den Bereich des Privat- und Familienlebens fallen,
 - 2. den Inhalt von Medien und Werbung betreffen.
-(4) Soweit für Versicherungsverträge das Versicherungsvertragsgesetz 1958, BGBl. Nr. 2/1959, und das Versicherungsaufsichtsgesetz, BGBl. Nr. 569/1978, besondere Regelungen enthalten, sind diese anzuwenden.
+(4) Soweit für Versicherungsverträge das Versicherungsvertragsgesetz, BGBl. Nr. 2/1959, und das Versicherungsaufsichtsgesetz 2016, BGBl. I Nr. 34/2015, besondere Regelungen enthalten, sind diese anzuwenden.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40151383","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
