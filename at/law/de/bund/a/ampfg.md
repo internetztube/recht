@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitsmarktpolitik-Finanzierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40176622","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40176625","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Gebarung Arbeitsmarktpolitik**
 § 1. (1) Durch die Einnahmen aus
@@ -46,11 +46,11 @@ language_status: "official"
 (5) Die Mittel der Gebarung Arbeitsmarktpolitik sind insbesondere auch zur Förderung der Beschäftigung älterer Personen mit dem Ziel, eine dem Anteil älterer Personen an der Bevölkerung im erwerbsfähigen Alter entsprechende Beschäftigungsquote älterer Personen zu erreichen, einzusetzen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40138046","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 2","id":"NOR40174090","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Arbeitslosenversicherungsbeitrag**
-§ 2. (1) Zur Finanzierung der Arbeitsmarktpolitik des Bundes wird ein Arbeitslosenversicherungsbeitrag von allen Personen, die der Arbeitslosenversicherungspflicht gemäß § 1 des Arbeitslosenversicherungsgesetzes 1977 (AlVG) oder der Arbeitslosenversicherung gemäß § 3 AlVG unterliegen, und den Dienstgebern pflichtversicherter Personen eingehoben. Der Arbeitslosenversicherungsbeitrag beträgt 6 vH der Beitragsgrundlage. Die Beitragsgrundlage für Pflichtversicherte entspricht der nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, geltenden allgemeinen Beitragsgrundlage bis zur Höhe der gemäß § 45 ASVG festgelegten Höchstbeitragsgrundlage. Beitragsgrundlage für gemäß § 3 Abs. 1 AlVG versicherte Personen ist nach Wahl der versicherten Person ein Viertel, die Hälfte oder drei Viertel der Höchstbeitragsgrundlage gemäß § 48 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978. Liegt für gemäß § 3 Abs. 8 AlVG versicherte Personen kein Entgelt im Sinne des § 49 ASVG vor, so ist der dreifache Betrag des jeweils gemäß § 44 Abs. 6 lit. c ASVG geltenden Betrages als täglicher Arbeitsverdienst anzunehmen.
-(2) Von Sonderzahlungen (§ 49 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes) sind Sonderbeiträge im Ausmaß von 6 vH der Sonderzahlungen zu entrichten. Hiebei sind die in einem Kalenderjahr fällig werdenden Sonderzahlungen bis zu dem in § 54 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes angeführten Betrag der Höchstbeitragsgrundlage in der Pensionsversicherung zu berücksichtigen.
+§ 2. (1) Zur Finanzierung der Arbeitsmarktpolitik des Bundes wird ein Arbeitslosenversicherungsbeitrag von allen Personen, die der Arbeitslosenversicherungspflicht gemäß § 1 des Arbeitslosenversicherungsgesetzes 1977 (AlVG) oder der Arbeitslosenversicherung gemäß § 3 AlVG unterliegen, und den Dienstgebern pflichtversicherter Personen eingehoben. Der Arbeitslosenversicherungsbeitrag beträgt für Lehrlinge 2,4 vH und für die übrigen Versicherten 6 vH der Beitragsgrundlage. Die Beitragsgrundlage für Pflichtversicherte entspricht der nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, geltenden allgemeinen Beitragsgrundlage bis zur Höhe der gemäß § 45 ASVG festgelegten Höchstbeitragsgrundlage. Beitragsgrundlage für gemäß § 3 Abs. 1 AlVG versicherte Personen ist nach Wahl der versicherten Person ein Viertel, die Hälfte oder drei Viertel der Höchstbeitragsgrundlage gemäß § 48 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978. Liegt für gemäß § 3 Abs. 8 AlVG versicherte Personen kein Entgelt im Sinne des § 49 ASVG vor, so ist der dreifache Betrag des jeweils gemäß § 44 Abs. 6 lit. c ASVG geltenden Betrages als täglicher Arbeitsverdienst anzunehmen.
+(2) Von Sonderzahlungen (§ 49 Abs. 2 ASVG) sind Sonderbeiträge in dem nach Abs. 1 zweiter Satz geltenden Ausmaß der Sonderzahlungen zu entrichten. Hiebei sind die in einem Kalenderjahr fällig werdenden Sonderzahlungen bis zu dem in § 54 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes angeführten Betrag der Höchstbeitragsgrundlage in der Pensionsversicherung zu berücksichtigen.
 (3) Der Arbeitslosenversicherungsbeitrag (Sonderbeitrag) ist vom Versicherten und vom Dienstgeber, soweit in den Abs. 4 bis 6 nichts anderes bestimmt ist, zu gleichen Teilen zu tragen. § 53 Abs. 1 ASVG bleibt hiedurch unberührt; § 53 Abs. 4 ASVG gilt sinngemäß.
 (4) Für Versicherte, die nur Anspruch auf Sachbezüge haben oder kein Entgelt erhalten, hat der Dienstgeber auch den auf den Versicherten entfallenden Beitragsteil zu tragen.
 (5) Der Arbeitslosenversicherungsbeitrag ist vom selbständig Erwerbstätigen und von sonstigen gemäß § 3 AlVG Versicherten zur Gänze zu tragen. Dem selbständigen Pecher ist die Hälfte des Beitrages von den Besitzern der Wälder zu erstatten, in denen die Harzprodukte gewonnen werden.
@@ -62,13 +62,14 @@ language_status: "official"
 (Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 35/2012)
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40099661","since":"2008-07-01","amended_by":"BGBl. I Nr. 84/2008"} -->
+<!-- {"label":"§ 2a","id":"NOR40174091","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Arbeitslosenversicherungsbeitrag bei geringem Einkommen**
 § 2a. (1) Bei geringem Entgelt vermindert sich der gemäß § 2 zu entrichtende Arbeitslosenversicherungsbeitrag (Sonderbeitrag) durch eine Senkung des auf den Pflichtversicherten (§ 1 AlVG) entfallenden Anteils. Der vom Pflichtversicherten zu tragende Anteil des Arbeitslosenversicherungsbeitrages (Sonderbeitrages) beträgt bei einer monatlichen Beitragsgrundlage
 - 1. bis 1 100 € 0 vH,
 - 2. über 1 100 bis 1 200 € 1 vH,
 - 3. über 1 200 bis 1 350 € 2 vH.
+Z 3 ist auf Lehrverhältnisse (Lehrlinge) nicht anzuwenden.
 (2) Die Beträge gemäß Abs. 1 Z 1 bis 3 sind jährlich mit der Aufwertungszahl gemäß § 108a ASVG zu vervielfachen und kaufmännisch auf volle Eurobeträge zu runden.
 (3) Der vom Dienstgeber zu tragende Anteil beträgt abweichend von § 2 Abs. 3 die Hälfte des gemäß § 2 Abs. 1 und 2 geltenden Arbeitslosenversicherungsbeitrages (Sonderbeitrages).
 (4) Ergibt sich auf Grund von Nachverrechnungen ein höherer Beitragssatz, ist der Differenzbetrag bei der nächsten Beitragsüberweisung abzuführen.
@@ -252,7 +253,7 @@ für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
 (3) § 1 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 gilt hinsichtlich der nach dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 82/2008 anfallenden Verpflichtungen auf Grund von Vereinbarungen nach dem Jugendausbildungs-Sicherungsgesetz (JASG), BGBl. I Nr. 91/1998, weiter.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40166261","since":"2015-01-01","amended_by":"BGBl. I Nr. 90/2014"} -->
+<!-- {"label":"§ 13","id":"NOR40176624","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Finanzielle Bedeckung bestimmter Beihilfen nach dem AMSG**
 § 13. (1) Beihilfen bei Kurzarbeit gemäß § 37b AMSG und Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG sind in den Jahren 2011 bis 2015 wie Ausgaben nach dem AlVG zu behandeln, wobei im Jahr 2015 eine Obergrenze von 30 Mio. € jährlich gilt. Fachkräftestipendien gemäß § 34b AMSG sind in den Jahren 2013 und 2014 bis zu einer Obergrenze von 25 Mio. € jährlich wie Ausgaben nach dem AlVG zu behandeln.
