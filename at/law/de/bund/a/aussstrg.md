@@ -869,16 +869,6 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 **Vorrang des Völkerrechts**
 § 91d. Die §§ 91a bis 91c sind nicht anzuwenden, soweit nach Völkerrecht Anderes bestimmt ist.
 
-## § 92
-<!-- {"label":"§ 92","id":"NOR40046720","since":"2005-01-01"} -->
-
-**3. Abschnitt**
-**Legitimation durch den Bundespräsidenten**
-§ 92. (1) Die Legitimation durch Entschließung des Bundespräsidenten kann jeder Elternteil oder das Kind beantragen. Ist das Kind minderjährig, so bedarf die Antragstellung der Bewilligung des Pflegschaftsgerichts.
-(2) Das Gericht hat die Lebensverhältnisse des Kindes und der Eltern, die Beziehungen zwischen den Eltern und dem Kind sowie den Grund, aus dem die Eheschließung unterblieben ist, zu erheben, sich zum Antrag zu äußern und diesen unmittelbar dem Bundesminister für Justiz vorzulegen. Findet dieser keine Bedenken gegen die Bewilligung des Gesuches, so hat er dem Bundespräsidenten die Ehelicherklärung des Kindes vorzuschlagen. Der Bundesminister für Justiz und der Bundespräsident können das Gericht um ergänzende Beweisaufnahmen ersuchen.
-(3) Die Entschließung des Bundespräsidenten wird mit dem Tag ihrer Unterfertigung wirksam. Das Gericht hat den Parteien die Ehelicherklärung mitzuteilen.
-(4) In Verfahren über die Legitimation eines minderjährigen Kindes findet ein Kostenersatz nicht statt.
-
 ## § 93
 <!-- {"label":"§ 93","id":"NOR40046721","since":"2005-01-01"} -->
 
