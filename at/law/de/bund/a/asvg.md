@@ -1277,7 +1277,9 @@ Sofern § 1 Z 10 der Ausländerbeschäftigungsverordnung, BGBl. Nr. 609/1990, an
 <!-- {"label":"§ 50","id":"NOR40174278","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Bewertung von Sachbezügen.**
-§ 50. Für die Bewertung der Sachbezüge gilt die Bewertung für Zwecke der Lohnsteuer.
+§ 50. (1) Geldwerte Vorteile aus Sachbezügen (Wohnung, Heizung, Beleuchtung, Kleidung, Kost, Waren, Überlassung von Kraftfahrzeugen zur Privatnutzung und sonstige Sachbezüge) sind mit den um übliche Preisnachlässe verminderten üblichen Endpreisen des Abgabeortes anzusetzen.
+(2) Die im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz zu erlassende Verordnung des Bundesministers für Finanzen nach § 15 Abs. 2 Z 2 EStG 1988, mit der die Höhe geldwerter Vorteile festgelegt wird, gilt für die Bewertung von Sachbezügen.
+(3) Ist die Höhe des geldwerten Vorteils nicht mit Verordnung nach Abs. 2 festgelegt, so ist für MitarbeiterInnenrabatte der geldwerte Vorteil abweichend von Abs. 1 von jenem um übliche Preisnachlässe verminderten Endpreis zu bemessen, zu dem der Dienstgeber Waren oder Dienstleistungen fremden Letztverbraucher/inne/n im allgemeinen Geschäftsverkehr anbietet. Sind die AbnehmerInnen des Dienstgebers keine LetztverbraucherInnen (zum Beispiel Großhandel), so ist der übliche Endpreis des Abgabeortes anzusetzen.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40179032","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
@@ -1318,23 +1320,6 @@ der allgemeinen Beitragsgrundlage.
 § 51a. (1) Für Personen, die in der knappschaftlichen Pensionsversicherung pflichtversichert sind, ist ein Zusatzbeitrag im Ausmaß von 5,5% der allgemeinen Beitragsgrundlage zu leisten. Der Zusatzbeitrag entfällt zur Gänze auf den Dienstgeber.
 (2) Alle für die Beiträge zur Pflichtversicherung in der Pensionsversicherung geltenden Rechtsvorschriften sind, soweit nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
 
-## § 51b
-<!-- {"label":"§ 51b","id":"NOR12093501","since":"1996-07-01"} -->
-
-**Zusatzbeitrag in der Krankenversicherung**
-§ 51b. (1) Für in der Krankenversicherung versicherte Personen ist ein Zusatzbeitrag in der Krankenversicherung im Ausmaß von 0,5 vH der (allgemeinen) Beitragsgrundlage zu leisten. Von diesem Zusatzbeitrag entfallen
-- 1. auf den Pflichtversicherten 0,25 vH,
-- 2. auf dessen Dienstgeber 0,25 vH
-der allgemeinen Beitragsgrundlage.
-(2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, soweit nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
-(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 411/1996)
-
-## § 51c
-<!-- {"label":"§ 51c","id":"NOR12113119","since":"1997-07-01"} -->
-
-**Ergänzungsbeitrag zur Finanzierung der Krankenversicherung der Lehrlinge**
-§ 51c. Für Personen gemäß § 51 Abs. 1 Z 1 lit. a ist ein Ergänzungsbeitrag im Ausmaß von 0,1 vH der allgemeinen Beitragsgrundlage zur Finanzierung der Krankenversicherung der Lehrlinge zu leisten. Dieser Beitrag entfällt zur Gänze auf den Dienstgeber.
-
 ## § 51d
 <!-- {"label":"§ 51d","id":"NOR40110950","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
 
@@ -1347,13 +1332,6 @@ der allgemeinen Beitragsgrundlage.
 - 3. wenn und solange der (die) Angehörige Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze hat.
 (Anm.: Z 4 aufgehoben durch BGBl. I Nr. 84/2009)
 (4) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 16a) von der Einhebung des Zusatzbeitrages nach Abs. 1 abzusehen oder diesen herabzusetzen. Eine besondere soziale Schutzbedürftigkeit liegt jedenfalls dann vor, wenn das Nettoeinkommen im Sinne des § 292 des (der) Versicherten den Richtsatz nach § 293 Abs. 1 lit. a sublit. aa nicht übersteigt.
-
-## § 51e
-<!-- {"label":"§ 51e","id":"NOR40043157","since":"2004-01-01"} -->
-
-**Ergänzungsbeitrag zur Finanzierung unfallbedingter Leistungen der Krankenversicherung**
-§ 51e. (1) Für in der Krankenversicherung pflichtversicherte Erwerbstätige und Pensionisten sowie Bezieher von Übergangsgeld nach § 306 und freiwillig Versicherte – mit Ausnahme der Selbstversicherten nach § 19a – ist ein Ergänzungsbeitrag im Ausmaß von 0,1% der allgemeinen Beitragsgrundlage (Pension) zur Finanzierung unfallbedingter Leistungen der Krankenversicherung zu entrichten. Dieser Beitrag entfällt zur Gänze auf den (die) Versicherte(n).
-(2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind auf den Ergänzungsbeitrag nach Abs. 1 anzuwenden.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40177280","since":"2016-01-01","amended_by":"BGBl. II Nr. 417/2015"} -->
@@ -1394,9 +1372,8 @@ der allgemeinen Beitragsgrundlage.
 (Anm.: Abs. 2 aufgehoben durch VfGH, BGBl. I Nr. 74/2002)
 (3) Vollversicherte, die in einem oder mehreren geringfügigen Beschäftigungsverhältnissen nach diesem Bundesgesetz oder dem Dienstleistungsscheckgesetz stehen, haben hinsichtlich dieser geringfügigen Beschäftigungsverhältnisse einen Pauschalbeitrag zu leisten. Für jeden Kalendermonat beträgt dieser Pauschalbeitrag für die im § 51 Abs. 1 Z 1 lit. a genannten Personen 13,65%, für alle anderen Personen 14,2% der allgemeinen Beitragsgrundlage. Davon entfallen
 - a) auf die Krankenversicherung als allgemeiner Beitrag
-  - – für die im § 51 Abs. 1 Z 1 lit. a genannten Personen 3,15%,
-  - – für alle anderen Personen 3,7%
-und als Zusatzbeitrag 0,25%,
+  - – für die im § 51 Abs. 1 Z 1 lit. a genannten Personen 3,40%,
+  - – für alle anderen Personen 3,95%,
 - b) auf die Pensionsversicherung als allgemeiner Beitrag 9,25% und als Zusatzbeitrag 1%.
 (3a) Für in der Pensionsversicherung teilversicherte Personen nach § 7 Z 4 lit. a bis e, die in einem oder mehreren geringfügigen Beschäftigungsverhältnissen stehen, ist Abs. 3 lit. b entsprechend anzuwenden.
 (4) Beiträge zur Krankenversicherung und zur Pensionsversicherung für Vollversicherte gemäß Abs. 3 oder für Teilversicherte gemäß Abs. 3a sind nur so weit vorzuschreiben, als die Summe der allgemeinen Beitragsgrundlagen aus allen Beschäftigungsverhältnissen im Kalendermonat das Dreißigfache der Höchstbeitragsgrundlage (§ 45 Abs. 1) nicht überschreitet.
@@ -1428,7 +1405,7 @@ und als Zusatzbeitrag 0,25%,
 (2) Der Hauptverband kann mit Zustimmung der zuständigen Interessenvertretungen der Dienstnehmer und Dienstgeber und der zuständigen Krankenversicherungsträger festsetzen, daß die Sonderzahlungen bei bestimmten Gruppen von Versicherten mit einem einheitlichen Hundertsatz der allgemeinen Beitragsgrundlage der Berechnung des Sonderbeitrages zugrunde gelegt werden. § 49 Abs. 4 vorletzter Satz ist entsprechend anzuwenden.
 (3) Die Bestimmungen der §§ 51 bis 53 über die Aufteilung der allgemeinen Beiträge auf den Versicherten und den Dienstgeber gelten entsprechend für die Sonderbeiträge.
 (4) § 44 Abs. 5 gilt entsprechend.
-(5) Der Zusatzbeitrag nach § 51b, der Ergänzungsbeitrag nach § 51c und der Pauschalbeitrag nach § 53a sind unter Bedachtnahme auf Abs. 1, 2 und 4 auch von den Sonderzahlungen zu leisten.
+(5) Der Pauschalbeitrag nach § 53a ist unter Bedachtnahme auf die Abs. 1, 2 und 4 auch von den Sonderzahlungen zu leisten.
 
 ## § 54a
 <!-- {"label":"§ 54a","id":"NOR40023512","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
@@ -1474,12 +1451,6 @@ monatlich für jeden Familienangehörigen gemäß § 123 des im Präsenz- oder A
 **Beitragspflicht während einer Arbeitsunfähigkeit.**
 § 57. (1) Für die Dauer einer durch Krankheit hervorgerufenen gemeldeten Arbeitsunfähigkeit oder eines Anspruches auf Wochengeld sind allgemeine Beiträge nur zu entrichten, wenn und solange der (die) Versicherte während einer solchen Zeit Entgelt im Sinne des § 49 fortbezieht.
 (2) Für Versicherte ohne Entgelt, die nach § 138 Abs. 2 vom Anspruch auf Krankengeld ausgeschlossen sind, sind die allgemeinen Beiträge auch für die Dauer einer durch Krankheit hervorgerufenen Arbeitsunfähigkeit weiter zu entrichten.
-
-## § 57a
-<!-- {"label":"§ 57a","id":"NOR12113121","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
-
-**Beiträge in der Krankenversicherung der Lehrlinge**
-§ 57a. Für Lehrlinge, die sich in einem aufrechten Lehrverhältnis befinden, ist jener Teil des allgemeinen Beitrages nach § 51 Abs. 1 Z 1 und des Zusatzbeitrages nach § 51b Abs. 1, der für die Dauer der ersten zwei Jahre der Lehrzeit auf den Versicherten und auf den Dienstgeber/Dienstgeberin sowie der Ergänzungsbeitrag nach § 51e, der für die Dauer der ersten zwei Jahre der Lehrzeit auf den/die Versicherte/n entfällt, aus Mitteln der Krankenversicherung zu zahlen.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40123292","since":"2011-07-01","amended_by":"BGBl. I Nr. 102/2010"} -->
@@ -1754,11 +1725,11 @@ die Summe aller Beitragsgrundlagen der Pflichtversicherung – einschließlich d
 
 **Beiträge in der Krankenversicherung für Pensionisten (Übergangsgeldbezieher)**
 § 73. (1) Von jeder auszuzahlenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen sowie von jedem auszuzahlenden Übergangsgeld ist, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält, ein Betrag einzubehalten, und zwar
-- 1. bei Personen nach den §§ 8 Abs. 1 Z 1 lit. a, 572 Abs. 4 oder 600 Abs. 5 in der Höhe von 5%,
-- 2. bei Personen nach § 1 Abs. 1 Z 18 B-KUVG oder § 19 Abs. 2 Z 2 B-KUVG in der Höhe von 5%, handelt es sich dabei jedoch um eine Person, die nach § 2 Abs. 1 Z 2 B-KUVG ausgenommen ist, in der nach der jeweiligen landesrechtlichen Bestimmung vorgesehenen Höhe für die Krankenfürsorge
+- 1. bei Personen nach den §§ 8 Abs. 1 Z 1 lit. a, 572 Abs. 4 oder 600 Abs. 5 in der Höhe von 5,1%,
+- 2. bei Personen nach § 1 Abs. 1 Z 18 B-KUVG oder § 19 Abs. 2 Z 2 B-KUVG in der Höhe von 5,1%, handelt es sich dabei jedoch um eine Person, die nach § 2 Abs. 1 Z 2 B-KUVG ausgenommen ist, in der nach der jeweiligen landesrechtlichen Bestimmung vorgesehenen Höhe für die Krankenfürsorge
 der auszuzahlenden Leistung. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
-(1a) Zuzüglich zu den nach Abs. 1 einzubehaltenden Beträgen ist ein Ergänzungsbeitrag zur Finanzierung unfallbedingter Leistungen der Krankenversicherung (§ 51e) im Ausmaß von 0,1 % einzubehalten.
-(2) Als Beitrag für die Pensionisten (Übergangsgeldbezieher), mit Ausnahme der im § 1 Abs. 1 Z 18 B-KUVG oder § 19 Abs. 2 Z 2 B-KUVG genannten Personen, haben die Pensionsversicherungsanstalt und die Sozialversicherungsanstalt der gewerblichen Wirtschaft hinsichtlich der gemäß § 8 Abs. 1 Z 1 lit. d krankenversicherten Personen 180% der gemäß Abs. 1 einbehaltenen Beträge an den Hauptverband der österreichischen Sozialversicherungsträger zu überweisen. Als Beitrag für die im § 1 Abs. 1 Z 18 B-KUVG oder § 19 Abs. 2 Z 2 B-KUVG genannten Personen, mit Ausnahme jener in Abs. 2a genannten Personen hat die Pensionsversicherungsanstalt 173% der gemäß Abs. 1 einbehaltenen Beträge an die Versicherungsanstalt öffentlich Bediensteter zu überweisen. Die Versicherungsanstalt für Eisenbahnen und Bergbau hat 318% der nach Abs. 1 einbehaltenen Beträge an die von ihr durchgeführte Krankenversicherung zu überweisen. Ebenso sind die nach Abs. 1a einbehaltenen Beiträge zu überweisen.
+(Anm.: Abs. 1a aufgehoben durch BGBl. I Nr. 118/2015)
+(2) Als Beitrag für die Pensionisten (Übergangsgeldbezieher), mit Ausnahme der im § 1 Abs. 1 Z 18 B-KUVG oder § 19 Abs. 2 Z 2 B-KUVG genannten Personen, haben die Pensionsversicherungsanstalt und die Sozialversicherungsanstalt der gewerblichen Wirtschaft hinsichtlich der gemäß § 8 Abs. 1 Z 1 lit. d krankenversicherten Personen 178% der gemäß Abs. 1 einbehaltenen Beträge an den Hauptverband der österreichischen Sozialversicherungsträger zu überweisen. Als Beitrag für die im § 1 Abs. 1 Z 18 B-KUVG oder § 19 Abs. 2 Z 2 B-KUVG genannten Personen, mit Ausnahme jener in Abs. 2a genannten Personen hat die Pensionsversicherungsanstalt 171% der gemäß Abs. 1 einbehaltenen Beträge an die Versicherungsanstalt öffentlich Bediensteter zu überweisen. Die Versicherungsanstalt für Eisenbahnen und Bergbau hat 308% der nach Abs. 1 einbehaltenen Beträge an die von ihr durchgeführte Krankenversicherung zu überweisen.
 (2a) Als Beitrag für Personen nach § 1 Abs. 1 Z 18 B-KUVG, die nach § 2 Abs. 1 Z 2 B-KUVG ausgenommen sind, hat die Pensionsversicherungsanstalt die nach Abs. 1 Z 2 einbehaltenen Beträge vervielfacht mit dem im Abs. 2 zweiter Satz genannten Hundertsatz an die jeweilige Krankenfürsorgeeinrichtung zu überweisen. Dabei darf die Differenz zwischen dem so ermittelten Überweisungsbetrag und dem Einbehalt jene Differenz nicht übersteigen, die sich bei Anwendung des Beitragssatzes nach Abs. 1 Z 2 ergeben würde.
 (3) Die Träger der zusätzlichen Pensionsversicherung nach § 479 haben von jeder von ihnen zur Auszahlung gelangenden laufenden Geldleistung und Sonderzahlung, durch die eine Teilversicherung nach § 8 Abs. 1 Z 1 lit. b begründet wird, einen Betrag in der gleichen Höhe einzubehalten, wie er bei den im Abs. 1 genannten Pensionen einzubehalten ist. Abs. 1a ist anzuwenden.
 (4) In der Krankenversicherung der nach § 8 Abs. 1 Z 1 lit. b teilversicherten Bezieher einer laufenden Geldleistung aus der zusätzlichen Pensionsversicherung nach § 479 haben die Träger der zusätzlichen Pensionsversicherung 180% der nach Abs. 3 einbehaltenen Beträge an die Versicherungsanstalt für Eisenbahnen und Bergbau zu überweisen.
@@ -2317,11 +2288,21 @@ Der Hauptverband und die Sozialversicherungsträger sind verpflichtet, die Daten
 **Aufwertung und Anpassung in der Sozialversicherung**
 **1. Unterabschnitt: Grundlagen**
 § 108. (1) Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat jedes Jahr für das folgende Kalenderjahr eine Aufwertungszahl (Abs. 2), eine Höchstbeitragsgrundlage (Abs. 3), Aufwertungsfaktoren (Abs. 4) und die festen Beträge nach diesem Bundesgesetz (Abs. 6) zu ermitteln und kundzumachen.
-(2) Aufwertungszahl: Die Aufwertungszahl beruht auf der Veränderung der durchschnittlichen Beitragsgrundlage in der gesetzlichen Pensionsversicherung vom jeweils drittvorangegangenen Kalenderjahr zum jeweils zweitvorangegangenen Kalenderjahr. Die Aufwertungszahl ist, soweit im Einzelnen nichts anderes angeordnet wird, für die Erhöhung der Höchstbeitragsgrundlage und der festen Beträge, die der Beitragsberechnung dienen, heranzuziehen.
-(3) Höchstbeitragsgrundlage: Im Jahr 2013 beläuft sich die Höchstbeitragsgrundlage für den Kalendertag auf 141 €, vervielfacht mit der Aufwertungszahl für das Jahr 2013 und zuzüglich von 3 €. Für jedes Folgekalenderjahr ergibt sich die Höchstbeitragsgrundlage aus der Vervielfachung der letztgültigen Höchstbeitragsgrundlage mit der Aufwertungszahl des jeweiligen Folgekalenderjahres. Die Höchstbeitragsgrundlage ist auf den vollen Eurobetrag zu runden.
-(4) Aufwertungsfaktoren: Die Aufwertungsfaktoren eines Kalenderjahres errechnen sich durch Vervielfachung der zuletzt in Geltung gestandenen Aufwertungsfaktoren mit dem Anpassungsfaktor des Vorjahres. Sie sind auf drei Dezimalstellen zu runden. Der Reihe dieser Aufwertungsfaktoren ist der Anpassungsfaktor des Vorjahres als Aufwertungsfaktor für die Beitragsgrundlagen des zweitvorangegangenen Kalenderjahres anzufügen. Die Aufwertungsfaktoren sind für die Aufwertung von Beitragsgrundlagen, die zur Bildung der Bemessungsgrundlage verwendet werden, heranzuziehen.
+(2) Aufwertungszahl (Anm. 1): Die Aufwertungszahl beruht auf der Veränderung der durchschnittlichen Beitragsgrundlage in der gesetzlichen Pensionsversicherung vom jeweils drittvorangegangenen Kalenderjahr zum jeweils zweitvorangegangenen Kalenderjahr. Die Aufwertungszahl ist, soweit im Einzelnen nichts anderes angeordnet wird, für die Erhöhung der Höchstbeitragsgrundlage und der festen Beträge, die der Beitragsberechnung dienen, heranzuziehen.
+(3) Höchstbeitragsgrundlage: Im Jahr 2016 beläuft sich die Höchstbeitragsgrundlage für den Kalendertag auf 155 Euro (Anm. 2), vervielfacht mit der Aufwertungszahl für das Jahr 2016 und zuzüglich von 3 Euro. Für jedes Folgekalenderjahr ergibt sich die Höchstbeitragsgrundlage aus der Vervielfachung der letztgültigen Höchstbeitragsgrundlage mit der Aufwertungszahl des jeweiligen Folgekalenderjahres. Die Höchstbeitragsgrundlage ist auf den vollen Eurobetrag zu runden.
+(4) Aufwertungsfaktoren (Anm. 1): Die Aufwertungsfaktoren eines Kalenderjahres errechnen sich durch Vervielfachung der zuletzt in Geltung gestandenen Aufwertungsfaktoren mit dem Anpassungsfaktor des Vorjahres. Sie sind auf drei Dezimalstellen zu runden. Der Reihe dieser Aufwertungsfaktoren ist der Anpassungsfaktor des Vorjahres als Aufwertungsfaktor für die Beitragsgrundlagen des zweitvorangegangenen Kalenderjahres anzufügen. Die Aufwertungsfaktoren sind für die Aufwertung von Beitragsgrundlagen, die zur Bildung der Bemessungsgrundlage verwendet werden, heranzuziehen.
 (5) Anpassungsfaktor: Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat jedes Jahr für das folgende Kalenderjahr den Anpassungsfaktor (§ 108f) bis spätestens 30. November eines jeden Jahres durch Verordnung festzusetzen. Die Verordnung ist der Bundesregierung zur Zustimmung vorzulegen. Der Anpassungsfaktor ist, soweit nichts anderes bestimmt wird, für die Erhöhung der Renten und Pensionen und der leistungsbezogenen festen Beträge in der Sozialversicherung heranzuziehen.
 (6) Anpassung und Aufwertung fester Beträge: Zur Vervielfachung mit der Aufwertungszahl oder mit dem Anpassungsfaktor ist der am 31. Dezember des vorangegangenen Jahres geltende feste Betrag heranzuziehen; wird jedoch der feste Betrag mit 1. Jänner eines Jahres in Geltung gesetzt, so ist dieser Betrag zur Vervielfachung heranzuziehen. Der vervielfachte Betrag ist auf Cent zu runden.
+(___________________
+Anm. 1: Aufwertungszahl und Aufwertungsfaktoren vgl. BGBl. II Nr. 417/2015, BGBl. II Nr. 391/2016, BGBl. II Nr. 339/2017, BGBl. II Nr. 329/2018, BGBl. II Nr. 348/2019, BGBl. II Nr. 576/2020 und BGBl. II Nr. 590/2021
+Anm. 2: tägliche Höchstbeitragsgrundlage
+gemäß BGBl. II Nr. 417/2015 für 2016: 162,00 €
+gemäß BGBl. II Nr. 391/2016 für 2017:166,00 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 171,00 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 174,00 €
+gemäß BGBl. II Nr. 348/2019 für 2020: 179,00 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 185,00 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 189,00 €)
 
 ## § 108a
 <!-- {"label":"§ 108a","id":"NOR40114513","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
@@ -6974,8 +6955,8 @@ Abs. 4a letzter Satz ist anzuwenden.
 | Sozialversicherungsanstalt der Bauern (als Träger der Pensionsversicherung) | 0,00279%. |
 Die Höhe der vorschussweisen Zahlungen sind durch Beschluss der Trägerkonferenz festzulegen.
 (11) Die Mittel für die Überweisungen des Ausgleichsfonds nach Abs. 3 Z 2 werden aufgebracht
-- 1. durch den Zusatzbeitrag in der Krankenversicherung (§ 51b dieses Bundesgesetzes, § 27a GSVG, § 24a BSVG, § 20a BKUVG);
-- 2. soweit die Zusatzbeiträge nach Z 1 nicht ausreichen, durch Überweisungen der Krankenversicherungsträger (§ 31 Abs. 1) nach folgendem Schlüssel:
+- 1. durch Beiträge in der Krankenversicherung in Höhe von 0,5% der allgemeinen Beitragsgrundlage (§§ 44, 44a, 472a Abs. 1, 474 Abs. 1 und 479d dieses Bundesgesetzes, § 25 GSVG, § 23 BSVG, § 19 B-KUVG) und der Beitragsgrundlage für Sonderbeiträge (§§ 49 Abs. 2 und 54 dieses Bundesgesetzes, § 21 B-KUVG);
+- 2. soweit die Beiträge nach Z 1 nicht ausreichen, durch Überweisungen der Krankenversicherungsträger (§ 31 Abs. 1) nach folgendem Schlüssel:
 | Wiener Gebietskrankenkasse | 18,81319 % |
 | Niederösterreichische Gebietskrankenkasse | 11,47897 % |
 | Burgenländische Gebietskrankenkasse | 1,29897 % |
@@ -10082,7 +10063,7 @@ Die Höchstgrenzen von 30 und 60 Versicherungsmonaten dürfen auch bei Vorliegen
 **Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 101/2007 (68. Novelle)**
 § 634. (1) Es treten in Kraft:
 - 1. mit 1. Jänner 2008 die §§ 10 Abs. 2, 12 Abs. 6, 20 Abs. 1, 31 Abs. 5 Z 16, die Überschrift des 4. Unterabschnittes des Abschnittes III Erster Teil, die Überschrift zu § 31a (Anm.: in der Aufzählung fehlt § 31a Abs. 7) sowie §§ 31d, 37, 51 Abs. 1 Z 1 lit. a bis f in der Fassung der Z 10, 12, 14, 16, 18 und 20, 51 Abs. 3 Z 1 lit. a bis c in der Fassung der Z 22, 73 Abs. 1 Z 1 und 2 in der Fassung der Z 24, 74 Abs. 1 Z 1 und Abs. 3 Z 1, 84a Abs. 2 und 4, 120 Abs. 1, 122 Abs. 3a, 130 Abs. 1, 134 Abs. 3, 136 Abs. 6, 139 Abs. 3, 148, 149 Abs. 3 und 3a, 162 Abs. 1, 3 und 3a Z 1, 181 Abs. 1, 293 Abs. 1, 322a Abs. 2 und 4, 322b samt Überschrift, 342 Abs. 1 und 2, 348a Abs. 3, 349 Abs. 5, 351g Abs. 3, 442 Abs. 2, 447a Abs. 10, 447f Abs. 1, 2, 6, 12, 14, 16 und 17, 447h Abs. 3 letzter Satz, 472a Abs. 2 in der Fassung der Z 60, 62 und 64, 474 Abs. 1 zweiter und letzter Satz in der Fassung der Z 66 und 68, 479d Abs. 2 Z 1 und 2 in der Fassung der Z 70 und 72 sowie Abs. 2 letzter Satz, 545 Abs. 7, 617 Abs. 9, 620 Abs. 2 und Abs. 3 Z 2, 625 Abs. 8, 9, 12 Z 1 und 14 sowie 633 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007;
-- 2. mit dem nach § 675 Abs. 3 durch Verordnung des Bundesministers für Gesundheit festgestellten Zeitpunkt die §§ 51 Abs. 1 Z 1 lit. a bis f in der Fassung der Z 11, 13, 15, 17, 19 und 21, 51 Abs. 3 Z 1 lit. a bis c in der Fassung der Z 23, 73 Abs. 1 Z 1 und 2 in der Fassung der Z 25 sowie Abs. 2 und 4, 472a Abs. 2 erster und zweiter Satz in der Fassung der Z 61 und 63, 474 Abs. 1 zweiter und letzter Satz in der Fassung der Z 67 und 69 sowie 479d Abs. 2 Z 1 und 2 in der Fassung der Z 71 und 73 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007;
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 118/2015)
 - 3. rückwirkend mit 1. Oktober 2006 § 447f Abs. 10 und 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007.
 (2) Die §§ 8 Abs. 1 Z 3 lit. b, 138 Abs. 2 lit. f, 472a Abs. 3 und 621 Abs. 3 treten mit Ablauf des 31. Dezember 2007 außer Kraft.
 (3) Personen, die am 31. Dezember 2007 der Pflichtversicherung nach § 8 Abs. 1 Z 3 lit. b unterliegen, gelten mit 1. Jänner 2008 als nach § 8 Abs. 1 Z 3 lit. a versichert.
@@ -10350,14 +10331,14 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 - 1. mit Ablauf des 31. Dezember 2010 die §§ 8 Abs. 1 Z 5, 14 Abs. 1 Z 8, 254 Abs. 2, 271 Abs. 2, 279 Abs. 2 und 300 Abs. 2;
 (Anm.: Z 2 aufgehoben durch BGBl. I Nr. 35/2012)
 (3) § 52 Abs. 4 Z 3 ist für die Kalenderjahre 2011 bis 2015 so anzuwenden, dass an die Stelle des Prozentsatzes von 75 der Prozentsatz von 72 tritt.
-(4) § 73 Abs. 2 ist für die Kalenderjahre 2010 bis 2016 so anzuwenden, dass an die Stelle des Prozentsatzes von 318 (322) folgende Prozentsätze treten:
+(4) § 73 Abs. 2 ist für die Kalenderjahre 2010 bis 2015 so anzuwenden, dass an die Stelle des Prozentsatzes von 318 (322) folgende Prozentsätze treten:
 - 1. im Jahr 2010 der Prozentsatz von 290,
 - 2. im Jahr 2011 der Prozentsatz von 297,
 - 3. im Jahr 2012 der Prozentsatz von 289,
 - 4. im Jahr 2013 der Prozentsatz von 297,
 - 5. im Jahr 2014 der Prozentsatz von 303,
-- 6. im Jahr 2015 der Prozentsatz von 310 und
-- 7. im Jahr 2016 der Prozentsatz von 310.
+- 6. im Jahr 2015 der Prozentsatz von 310.
+(Anm.: Z 7 aufgehoben durch BGBl. I Nr. 118/2015)
 (5) Die §§ 76b Abs. 3 und 227 Abs. 3 in der am 31. Dezember 2010 geltenden Fassung sind weiterhin anzuwenden, wenn der Antrag auf Beitragsentrichtung vor Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 111/2010 gestellt wird.
 (6) Abweichend von § 108h Abs. 1 erster Satz sind im Kalenderjahr 2011 nur jene Pensionen, die den Betrag von 2 310 € monatlich nicht übersteigen, zu erhöhen. Beträgt die Pension monatlich
 - 1. nicht mehr als 2 000 €, so ist sie mit dem Anpassungsfaktor zu vervielfachen;

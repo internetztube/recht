@@ -977,7 +977,7 @@ verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen Bücher zu füh
 § 130. Sonstige Buchführungs- und Aufzeichnungspflichten werden durch die Bestimmungen der §§ 127 bis 129 nicht berührt.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40104656","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 131","id":"NOR40186189","since":"2016-01-01","amended_by":"BGBl. I Nr. 77/2016"} -->
 
 § 131. (1) Bücher, die gemäß den §§ 124 oder 125 zu führen sind oder die ohne gesetzliche Verpflichtung geführt werden, und Aufzeichnungen der in den §§ 126 bis 128 bezeichneten Art dürfen, wenn nicht anderes gesetzlich angeordnet ist, auch im Ausland geführt werden. Derartige Bücher und Aufzeichnungen sind auf Verlangen der Abgabenbehörde innerhalb angemessen festzusetzender Frist in das Inland zu bringen. Den Büchern und Aufzeichnungen zu Grunde zu legende Grundaufzeichnungen sind, wenn sie im Ausland geführt werden, innerhalb angemessener Frist in das Inland zu bringen und im Inland aufzubewahren; diese Verpflichtung entfällt hinsichtlich jener Vorgänge, die einem im Ausland gelegenen Betrieb, einer im Ausland gelegenen Betriebsstätte oder einem im Ausland gelegenen Grundbesitz zuzuordnen sind. Es muss gewährleistet sein, dass auch bei Führung der Bücher und Aufzeichnungen im Ausland die Erforschung der für die Erhebung der Abgaben wesentlichen tatsächlichen und rechtlichen Verhältnisse ohne Erschwernisse möglich ist.
 Die gemäß den §§ 124 oder 125 zu führenden Bücher und Aufzeichnungen sowie die ohne gesetzliche Verpflichtung geführten Bücher sind so zu führen, dass sie einem sachverständigen Dritten innerhalb angemessener Zeit einen Überblick über die Geschäftsvorfälle vermitteln können. Die einzelnen Geschäftsvorfälle sollen sich in ihrer Entstehung und Abwicklung verfolgen lassen. Dabei gelten insbesondere die folgenden Vorschriften:
@@ -1003,6 +1003,25 @@ Die gemäß den §§ 124 oder 125 zu führenden Bücher und Aufzeichnungen sowie
 § 132. (1) Bücher und Aufzeichnungen sowie die zu den Büchern und Aufzeichnungen gehörigen Belege sind sieben Jahre aufzubewahren; darüber hinaus sind sie noch so lange aufzubewahren, als sie für die Abgabenerhebung betreffende anhängige Verfahren von Bedeutung sind, in denen diejenigen Parteistellung haben, für die auf Grund von Abgabenvorschriften die Bücher und Aufzeichnungen zu führen waren oder für die ohne gesetzliche Verpflichtung Bücher geführt wurden. Soweit Geschäftspapiere und sonstige Unterlagen für die Abgabenerhebung von Bedeutung sind, sollen sie sieben Jahre aufbewahrt werden. Diese Fristen laufen für die Bücher und die Aufzeichnungen vom Schluß des Kalenderjahres, für das die Eintragungen in die Bücher oder Aufzeichnungen vorgenommen worden sind, und für die Belege, Geschäftspapiere und sonstigen Unterlagen vom Schluß des Kalenderjahres, auf das sie sich beziehen; bei einem vom Kalenderjahr abweichenden Wirtschaftsjahr laufen die Fristen vom Schluß des Kalenderjahres, in dem das Wirtschaftsjahr endet.
 (2) Hinsichtlich der in Abs. 1 genannten Belege, Geschäftspapiere und sonstigen Unterlagen kann die Aufbewahrung auf Datenträgern geschehen, wenn die vollständige, geordnete, inhaltsgleiche und urschriftgetreue Wiedergabe bis zum Ablauf der gesetzlichen Aufbewahrungsfrist jederzeit gewährleistet ist. Soweit solche Unterlagen nur auf Datenträgern vorliegen, entfällt das Erfordernis der urschriftgetreuen Wiedergabe.
 (3) Wer Aufbewahrungen in Form des Abs. 2 vorgenommen hat, muß, soweit er zur Einsichtgewährung verpflichtet ist, auf seine Kosten innerhalb angemessener Frist diejenigen Hilfsmittel zur Verfügung stellen, die notwendig sind, um die Unterlagen lesbar zu machen, und, soweit erforderlich, ohne Hilfsmittel lesbare, dauerhafte Wiedergaben beibringen. Werden dauerhafte Wiedergaben erstellt, so sind diese auf Datenträgern zur Verfügung zu stellen.
+
+## § 132a
+<!-- {"label":"§ 132a","id":"NOR40173929","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
+
+§ 132a. (1) Unternehmer (§ 2 Abs. 1 UStG 1994) haben unbeschadet anderer gesetzlicher Vorschriften dem die Barzahlung Leistenden einen Beleg über empfangene Barzahlungen für Lieferungen und sonstige Leistungen (§ 1 Abs. 1 Z 1 UStG 1994) zu erteilen. Als Beleg gilt auch ein entsprechender elektronischer Beleg, welcher unmittelbar nach erfolgter Zahlung für den Zugriff durch den die Barzahlung Leistenden verfügbar ist. Erfolgt die Gegenleistung mit Bankomat- oder Kreditkarte oder durch andere vergleichbare elektronische Zahlungsformen, so gilt dies als Barzahlung. Als Barzahlung gilt weiters die Hingabe von Barschecks sowie vom Unternehmer ausgegebener und von ihm an Geldes statt angenommener Gutscheine, Bons, Geschenkmünzen und dergleichen.
+(2) Die Belegerteilungsverpflichtung kann im Falle einer Organschaft (§ 2 Abs. 2 Z 2 UStG 1994) auch von der Organgesellschaft, im Falle der Unternehmereinheit im Sinn des Umsatzsteuerrechtes auch von einer der in der Unternehmereinheit zusammengeschlossenen Personengesellschaften (Personengemeinschaften) erfüllt werden.
+(3) Die Belege haben mindestens folgende Angaben zu enthalten:
+- 1. eine eindeutige Bezeichnung des liefernden oder leistenden Unternehmers oder desjenigen, der gemäß Abs. 2 an Stelle des Unternehmers einen Beleg erteilen kann,
+- 2. eine fortlaufende Nummer mit einer oder mehreren Zahlenreihen, die zur Identifizierung des Geschäftsvorfalles einmalig vergeben wird,
+- 3. den Tag der Belegausstellung,
+- 4. die Menge und die handelsübliche Bezeichnung der gelieferten Gegenstände oder die Art und den Umfang der sonstigen Leistungen und
+- 5. den Betrag der Barzahlung, wobei es genügt, dass dieser Betrag auf Grund der Belegangaben rechnerisch ermittelbar ist.
+(4) Die im Abs. 3 Z 1 und 4 geforderten Angaben können auch durch Symbole oder Schlüsselzahlen ausgedrückt werden, wenn ihre eindeutige Bestimmung aus dem Beleg oder anderen bei dem die Lieferung oder sonstige Leistung erbringenden Unternehmer vorhandenen Unterlagen gewährleistet ist. Die in Abs. 3 Z 4 geforderten Angaben können auch in anderen beim Unternehmer oder Leistungsempfänger, soweit dieser ebenfalls Unternehmer ist, vorhandenen Unterlagen enthalten sein, wenn auf diese Unterlagen im Beleg hingewiesen ist.
+(5) Der Leistungsempfänger oder der an dessen Stelle die Gegenleistung ganz oder teilweise erbringende Dritte hat den Beleg entgegenzunehmen und bis außerhalb der Geschäftsräumlichkeiten mitzunehmen.
+(6)
+- 1. Vom Beleg ist eine Durchschrift oder im selben Arbeitsgang mit der Belegerstellung eine sonstige Zweitschrift anzufertigen und aufzubewahren. Als Zweitschrift im Sinn dieser Bestimmung gilt auch die Speicherung auf Datenträgern, wenn die Geschäftsvorfälle spätestens gleichzeitig mit der Belegerstellung erfasst werden. Die Aufbewahrungsverpflichtung gilt neben Zweitschriften auch für die in Abs. 4 genannten Unterlagen, beginnt mit der Belegerstellung und beträgt sieben Jahre ab Schluss des Kalenderjahres, in dem der Beleg ausgestellt wurde.
+- 2. Die Durchschrift (Zweitschrift) zählt zu den zu den Büchern oder Aufzeichnungen gehörigen Belegen.
+(7) Die Angaben des Abs. 3 Z 2 und 3 sowie die Anfertigung und Aufbewahrung einer Durchschrift (Zweitschrift) können bei Berechtigungsausweisen (insbesondere bei Eintrittskarten und Fahrausweisen) unterbleiben, wenn deren vollständige Erfassung gewährleistet ist.
+(Anm.: Abs. 8 tritt mit 1.4.2017 in Kraft)
 
 ## § 133
 <!-- {"label":"§ 133","id":"NOR40034350","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
@@ -1206,9 +1225,9 @@ Die gemäß den §§ 124 oder 125 zu führenden Bücher und Aufzeichnungen sowie
 (2) Soweit der Abgabepflichtige die von der Abgabenbehörde gemäß Abs. 1 verlangten Angaben verweigert, sind die beantragten Absetzungen nicht anzuerkennen.
 
 ## § 163
-<!-- {"label":"§ 163","id":"NOR40078648","since":"2007-01-01","amended_by":"BGBl. I Nr. 99/2006"} -->
+<!-- {"label":"§ 163","id":"NOR40173932","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
-§ 163. (1) Bücher und Aufzeichnungen, die den Vorschriften des § 131 entsprechen, haben die Vermutung ordnungsmäßiger Führung für sich und sind der Erhebung der Abgaben zugrunde zu legen, wenn nicht ein begründeter Anlass gegeben ist, ihre sachliche Richtigkeit in Zweifel zu ziehen.
+§ 163. (1) Bücher und Aufzeichnungen, die den Vorschriften der §§ 131 und 131b entsprechen, haben die Vermutung ordnungsmäßiger Führung für sich und sind der Erhebung der Abgaben zugrunde zu legen, wenn nicht ein begründeter Anlass gegeben ist, ihre sachliche Richtigkeit in Zweifel zu ziehen.
 (2) Gründe, die nach dem Gesamtbild der Verhältnisse Anlass geben, die sachliche Richtigkeit in Zweifel zu ziehen, liegen insbesondere dann vor, wenn die Bemessungsgrundlagen nicht ermittelt und berechnet werden können oder eine Überprüfung der Richtigkeit und Vollständigkeit wegen Verletzung der Mitwirkungspflicht nicht möglich ist.
 
 ## § 164
@@ -1574,7 +1593,7 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 (2) Bei der Erbschafts- und Schenkungssteuer unterliegenden Erwerben von Todes wegen oder Zweckzuwendungen von Todes wegen beginnt die Verjährung frühestens mit Ablauf des Jahres, in dem die Abgabenbehörde vom Erwerb oder von der Zweckzuwendung Kenntnis erlangt.
 
 ## § 209
-<!-- {"label":"§ 209","id":"NOR40123068","since":"2010-12-15","amended_by":"BGBl. I Nr. 105/2010"} -->
+<!-- {"label":"§ 209","id":"NOR40178362","since":"2016-01-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 § 209. (1) Werden innerhalb der Verjährungsfrist (§ 207) nach außen erkennbare Amtshandlungen zur Geltendmachung des Abgabenanspruches oder zur Feststellung des Abgabepflichtigen (§ 77) von der Abgabenbehörde unternommen, so verlängert sich die Verjährungsfrist um ein Jahr. Die Verjährungsfrist verlängert sich jeweils um ein weiteres Jahr, wenn solche Amtshandlungen in einem Jahr unternommen werden, bis zu dessen Ablauf die Verjährungsfrist verlängert ist. Verfolgungshandlungen (§ 14 Abs. 3 FinStrG, § 32 Abs. 2 VStG) gelten als solche Amtshandlungen.
 (2) Die Verjährung ist gehemmt, solange die Geltendmachung des Anspruches innerhalb der letzten sechs Monate der Verjährungsfrist wegen höherer Gewalt nicht möglich ist.
