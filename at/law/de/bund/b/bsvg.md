@@ -35,7 +35,7 @@ language_status: "official"
 § 1b. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 1c
-<!-- {"label":"§ 1c","id":"NOR40161696","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 1c","id":"NOR40178506","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Umsetzung von Unionsrecht**
 § 1c. Durch dieses Bundesgesetz werden umgesetzt:
@@ -44,7 +44,7 @@ language_status: "official"
 - 3. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 04.04.2011 S. 45.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40167811","since":"2015-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40178507","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **ABSCHNITT II**
 **Umfang der Versicherung**
@@ -120,7 +120,7 @@ Für die Dauer einer Schul- oder Berufsausbildung – mit Ausnahme einer land(fo
 - 3. BezieherInnen von Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2001, wenn nach § 28 KBGG die Sozialversicherungsanstalt der Bauern zuständig ist.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40125257","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 4a","id":"NOR40176667","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Teilversicherung in der Pensionsversicherung**
 § 4a. (1) In der Pensionsversicherung sind überdies pflichtversichert:
@@ -148,7 +148,7 @@ wenn sie zuletzt nach diesem Bundesgesetz, nicht jedoch nach dem ASVG, GSVG oder
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 532/1979)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40060097","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 6","id":"NOR40176668","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Beginn der Pflichtversicherung**
 § 6. (1) Die Pflichtversicherung in der Krankenversicherung beginnt:
@@ -170,7 +170,7 @@ wenn sie zuletzt nach diesem Bundesgesetz, nicht jedoch nach dem ASVG, GSVG oder
 (4) Die Pflichtversicherung in der Unfallversicherung beginnt mit dem Tag der Aufnahme der versicherungspflichtigen Tätigkeit.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40066238","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 7","id":"NOR40176669","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Ende der Pflichtversicherung**
 § 7. (1) Die Pflichtversicherung in der Krankenversicherung endet:
@@ -185,7 +185,7 @@ wenn sie zuletzt nach diesem Bundesgesetz, nicht jedoch nach dem ASVG, GSVG oder
 (4) Die Pflichtversicherung in der Unfallversicherung endet mit dem Ende der die Pflichtversicherung begründenden Tätigkeit.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40114608","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 8","id":"NOR40178508","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **2. Unterabschnitt**
 **Freiwillige Versicherung**
@@ -283,7 +283,7 @@ sowie Personen, die aus der Versicherung gemäß lit. a einen bescheidmäßig zu
 (5) Die Formalversicherung hat die gleichen Rechtswirkungen wie die Pflichtversicherung bzw. die Weiter- oder Selbstversicherung.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40006023","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+<!-- {"label":"§ 13","id":"NOR40178509","since":"2016-01-01"} -->
 
 **ABSCHNITT III**
 **Versicherungsträger**
@@ -310,7 +310,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Der allgemeine Gerichtsstand des Versicherungsträgers ist das sachlich und örtlich zuständige Gericht seines Sitzes.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40110646","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 16","id":"NOR40176670","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **ABSCHNITT IV**
 **Meldungen und Auskunftspflicht**
@@ -348,7 +348,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Der Versicherungsträger hat das Einlangen der Meldung auf Verlangen des Meldepflichtigen zu bestätigen, wenn der Vordruck für die Meldebestätigung vom Meldepflichtigen ordnungsgemäß ausgefüllt und freigemacht vorgelegt wird.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40123269","since":"2010-12-15","amended_by":"BGBl. I Nr. 102/2010"} -->
+<!-- {"label":"§ 20","id":"NOR40178510","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Auskunftspflicht der Versicherten und der Leistungs(Zahlungs)empfängerInnen sowie sonstiger Personen**
 § 20. (1) Die im § 2 Abs. 1 Z 1 und 1a genannten Personen sowie die Leistungsempfänger bzw. Zahlungsempfänger (§ 71), im Falle einer Bevollmächtigung gemäß § 16 Abs. 3 die Bevollmächtigten, haben dem Versicherungsträger auf Anfrage über alle Umstände, die für das Versicherungsverhältnis, die Anspruchsberechtigung sowie die Prüfung und Durchsetzung von Ansprüchen nach den §§ 178 ff. maßgeblich sind, längstens binnen zwei Wochen wahrheitsgemäß Auskunft zu erteilen. Sie haben innerhalb derselben Frist auf Verlangen des Versicherungsträgers auch alle Belege und Aufzeichnungen zur Einsicht vorzulegen oder den gehörig ausgewiesenen Bediensteten des Versicherungsträgers während dessen Amtsstunden Einsicht in alle Geschäftsbücher, Belege und sonstige Aufzeichnungen an ihrem Betriebssitz oder an einem gemeinsam vereinbarten Ort zu gewähren, sofern diese Unterlagen für das Versicherungsverhältnis von Bedeutung sind. Insbesondere haben sie alle für die Feststellung der Beiträge erforderlichen Auskünfte zu erteilen und die darauf bezüglichen Bescheide der Finanzbehörde und sonstige Einkommensnachweise zur Einsicht vorzulegen.
@@ -404,7 +404,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 aufzubringen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40168001","since":"2015-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
+<!-- {"label":"§ 23","id":"NOR40178512","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Beitragsgrundlage**
 § 23. (1) Grundlage für die Bemessung der Beiträge in der Kranken- und Pensionsversicherung ist für die gemäß § 2 Abs. 1 Z 1 und 1a Pflichtversicherten nach Maßgabe der folgenden Bestimmungen
@@ -495,7 +495,7 @@ Anm. 2: gemäß BGBl. II Nr. 288/2014 für 2015: 749,17 €
 Anm. 3: für 2015: 1 407,77 €)
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR40135017","since":"2011-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
+<!-- {"label":"§ 23a","id":"NOR40176671","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Beitragsgrundlage in besonderen Fällen**
 § 23a. Beitragsgrundlage für die nach § 4a Z 1 lit. a, 2 und 4 Pflichtversicherten ist der Betrag von 1 560,98 € (Anm. 1), Beitragsgrundlage für die nach § 4a Z 3 Pflichtversicherten ist das Übergangsgeld. Beitragsgrundlage für die nach § 4a Abs. 1 Z 1 lit. b pflichtversicherten Ausbildungsdienst Leistenden sind 133 % des Monatsgeldes, der Dienstgradzulage, der Anerkennungsprämie, der Monatsprämie, der Einsatzvergütung, der Ausbildungsprämie, der Journaldienstvergütung und der Auslandsübungszulage nach dem Heeresgebührengesetz 2001. An die Stelle des im ersten Satz genannten Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2012, der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag.
@@ -516,7 +516,7 @@ gemäß BGBl. II Nr. 288/2014 für 2015: 1 694,39 €)
 - 3. nach § 2 Abs. 1 Z 4 bis zum Höchstausmaß von 50 % des auf die Nebentätigkeit entfallenden Beitragsgrundlagenteiles zulässig. Die Zurechnung ist hinsichtlich jeder betrieblichen Tätigkeit nur auf jeweils eine Person bis zu deren jeweils maßgeblicher Höchstbeitragsgrundlage zulässig.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40137704","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 24","id":"NOR40174413","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Beiträge zur Pflichtversicherung in der Krankenversicherung und Pensionsversicherung**
 § 24. (1) Die in der Krankenversicherung Pflichtversicherten haben, sofern sich nicht aus den Abs. 3 und 4 etwas anderes ergibt, für die Dauer der Beitragspflicht (§ 32) als Beitrag 7,05% der Beitragsgrundlage zu leisten.
@@ -562,14 +562,14 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 (2) Alle für die Beiträge zur Pflichtversicherung geltenden Rechtsvorschriften sind auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
 
 ## § 24d
-<!-- {"label":"§ 24d","id":"NOR40043367","since":"2004-01-01"} -->
+<!-- {"label":"§ 24d","id":"NOR40174420","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Ergänzungsbeitrag zur Finanzierung unfallbedingter Leistungen der Krankenversicherung**
 § 24d. (1) Die in der Krankenversicherung pflichtversicherten Erwerbstätigen und Pensionisten sowie die Bezieher von Übergangsgeld nach § 156 und freiwillig Versicherte haben einen Ergänzungsbeitrag im Ausmaß von 0,1% der Beitragsgrundlage zur Finanzierung unfallbedingter Leistungen der Krankenversicherung zu entrichten.
 (2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind auf den Ergänzungsbeitrag nach Abs. 1 anzuwenden.
 
 ## § 24e
-<!-- {"label":"§ 24e","id":"NOR40060105","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 24e","id":"NOR40176672","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Beitrag für Teilversicherte in der Pensionsversicherung**
 § 24e. Die Beiträge für Teilversicherte nach § 4a sind mit 22,8% der Beitragsgrundlage (§ 23a) zu bemessen. Diese Beiträge sind zu tragen
@@ -587,7 +587,7 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 (4) Die Abs. 1 und 2 sind auf nach § 8 Abs. 1 Z 1 lit. e ASVG Teilversicherte nicht anzuwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40094904","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 26","id":"NOR40174415","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Beiträge in der Krankenversicherung für Pensionisten (Übergangsgeldbezieher)**
 § 26. (1) Von jeder an eine der im § 4 Abs. 1 genannten Personen zur Auszahlung gelangenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen wie auch von jedem Übergangsgeld, das an eine der im § 4 Z 1 genannten Personen ausgezahlt wird, ist ein Betrag von 5% einzubehalten, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält und nicht gemäß § 5 Abs. 1 oder 2 von der Pflichtversicherung ausgenommen ist. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
@@ -595,7 +595,7 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 (2) Als Beitrag für die Pensionisten (Übergangsgeldbezieher) hat der Versicherungsträger als Träger der Pensionsversicherung nach diesem Bundesgesetz 397% der gemäß Abs. 1 einbehaltenen Beträge an die von ihm durchgeführte Krankenversicherung nach diesem Bundesgesetz zu überweisen. Ebenso sind die nach Abs. 1a einbehaltenen Beiträge zu überweisen.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR40123272","since":"2010-12-15","amended_by":"BGBl. I Nr. 102/2010"} -->
+<!-- {"label":"§ 26a","id":"NOR40178513","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Beiträge in der Krankenversicherung von mit inländischen Pensionsleistungen vergleichbaren ausländischen Renten**
 § 26a. (1) Wird eine ausländische Rente bezogen, die vom Geltungsbereich
@@ -609,7 +609,7 @@ erfasst ist, so ist, wenn ein Anspruch des Beziehers/der Bezieherin der ausländ
 (5) Wird neben der ausländischen Rente keine inländische Pension bezogen, so ist der von der ausländischen Rente zu entrichtende Krankenversicherungsbeitrag nach Abs. 1 vorzuschreiben und vom/von der Versicherten einzuheben. Der Versicherungsträger ist berechtigt, zur Vereinfachung der Verwaltung, insbesondere bei geringfügigen Beträgen, die Vorschreibung in längeren Abständen, mindestens jedoch einmal jährlich, vorzunehmen. Die für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, soweit nichts anderes bestimmt wird, auf die Krankenversicherungsbeiträge nach Abs. 1 anzuwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40114612","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 27","id":"NOR40174417","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Beiträge zur Weiterversicherung in der Krankenversicherung**
 § 27. (1) Beitragsgrundlage für Weiterversicherte in der Krankenversicherung ist die Höchstbeitragsgrundlage (§ 23 Abs. 9).
@@ -1221,7 +1221,7 @@ gewährt werden.
 (Anm.: Z 3 aufgehoben durch BGBl. Nr. 611/1987)
 
 ## § 76a
-<!-- {"label":"§ 76a","id":"NOR40144715","since":"2012-12-14","amended_by":"BGBl. I Nr. 107/2012"} -->
+<!-- {"label":"§ 76a","id":"NOR40178515","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Organspende**
 § 76a. (1) Einer Krankheit im Sinne des § 76 Z 1 ist gleichzuhalten, wenn ein Versicherter/eine Versicherte (Angehöriger/Angehörige) in nicht auf Gewinn gerichteter Absicht einen Teil seines/ihres Körpers zur Übertragung in den Körper eines anderen Menschen spendet. Der Versicherungsfall der Krankheit gilt mit dem Zeitpunkt als eingetreten, in dem die erste ärztliche Maßnahme gesetzt wird, die der späteren Entnahme des Körperteiles voranzugehen hat. Der Versicherungsfall umfasst auch die Nachkontrolle nach § 9 Organtransplantationsgesetz OTPG, BGBl. I Nr. 107/2012.
@@ -1235,7 +1235,7 @@ gewährt werden.
 (2) Über die Bestimmungen des Abs. 1 hinaus sind weiters Leistungen aus dem Versicherungsfall der Krankheit sowie Leistungen der chirurgischen und konservierenden Zahnbehandlung zu gewähren, wenn Versicherungsschutz aufgrund einer Pflichtversicherung oder einer Anspruchsberechtigung als Angehörige/r bestanden hat, die Erkrankung innerhalb von sechs Wochen nach dem Ende der Anspruchsberechtigung eintritt und kein anderer Anspruch auf Leistungen einer gesetzlichen Krankenversicherung oder einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers gegeben ist.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40154186","since":"2013-08-01","amended_by":"BGBl. I Nr. 139/2013"} -->
+<!-- {"label":"§ 78","id":"NOR40178516","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Anspruchsberechtigung für Angehörige**
 § 78. (1) Anspruch auf die Leistungen besteht für Angehörige,
@@ -1318,7 +1318,7 @@ gemäß BGBl. II Nr. 391/2016 für 2017: 9,61 €)
 § 80a. Bei mehrfacher Krankenversicherung nach den Bestimmungen dieses oder eines anderen Bundesgesetzes sind die Sachleistungen (die Erstattung von Kosten anstelle von Sachleistungen) für ein und denselben Versicherungsfall nur einmal zu gewähren, und zwar von dem Versicherungsträger, den die/der Versicherte zuerst in Anspruch nimmt. Die Barleistungen gebühren aus jeder der in Betracht kommenden Versicherungen.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40034966","since":"2002-09-01","amended_by":"BGBl. I Nr. 142/2002"} -->
+<!-- {"label":"§ 81","id":"NOR40176673","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **2. Unterabschnitt**
 **Leistungen der Krankenversicherung im besonderen**
@@ -1363,7 +1363,7 @@ gemäß BGBl. II Nr. 391/2016 für 2017: 9,61 €)
 (3) Wird im Falle des Abs. 2 während der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit der Träger einer nach einem anderen Bundesgesetz geregelten Krankenversicherung versicherungszuständig, so geht die Zuständigkeit zur Erbringung von Leistungen aus dem betreffenden Versicherungsfall auf den versicherungszuständig gewordenen Träger der Krankenversicherung mit der Maßgabe über, daß dieser die Leistungen nach den für ihn geltenden Vorschriften weiterzugewähren hat.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40037371","since":"2006-01-01","amended_by":"BGBl. I Nr. 169/2002"} -->
+<!-- {"label":"§ 85","id":"NOR40178517","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Ärztliche Hilfe**
 § 85. (1) Die ärztliche Hilfe wird durch Vertragsärzte und Vertrags-Gruppenpraxen, durch Wahlärzte und Wahl-Gruppenpraxen (§ 88 Abs. 1) sowie durch Ärzte in eigenen Einrichtungen des Versicherungsträgers und in Vertragseinrichtungen (§ 80) gewährt. Die Satzung kann unter Bedachtnahme auf die finanzielle Leistungsfähigkeit des Versicherungsträgers und das wirtschaftliche Bedürfnis der Versicherten für alle oder bestimmte Gruppen von Versicherten an Stelle der Sachleistungen eine Kostenerstattung vorsehen. Im Rahmen der Krankenbehandlung (§ 83 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
@@ -1433,7 +1433,7 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 6,10 €)
 (5) Ein Kostenzuschuß für die Hilfe eines selbständig tätigen approbierten Arztes (§ 44 Abs. 1 des Ärztegesetzes 1998), der nicht gemäß Artikel 29 der Richtlinie 2005/36/EG das Recht erworben hat, den ärztlichen Beruf als Arzt für Allgemeinmedizin im Rahmen eines Sozialversicherungssystems auszuüben, ist ausgeschlossen.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40120795","since":"2005-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 89","id":"NOR40178518","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Gewährung der Pflege in Krankenanstalten, die über Landesgesundheitsfonds finanziert werden, oder der medizinischen Hauskrankenpflege**
 § 89. (1) Pflege in der allgemeinen Gebührenklasse einer Krankenanstalt, die über Landesgesundheitsfonds finanziert wird (landesgesundheitsfondsfinanzierte Krankenanstalt), ist, sofern im Sprengel der für den Erkrankten zuständigen Landesstelle eine solche Krankenanstalt besteht und der Erkrankte nicht mit seiner Zustimmung in einer anderen Krankenanstalt untergebracht wird, zu gewähren, wenn und solange es die Art der Krankheit erfordert. § 84 gilt entsprechend. Wenn und solange es die Art der Krankheit zuläßt, ist anstelle von Anstaltspflege medizinische Hauskrankenpflege zu gewähren (§ 94). Die Anstaltspflege kann auch gewährt werden, wenn die Möglichkeit einer medizinischen Hauskrankenpflege nicht gegeben ist.
@@ -1460,11 +1460,11 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 6,10 €)
 § 91. (Grundsatzbestimmung) Für die Regelung der Beziehungen des Versicherungsträgers zu den landesgesundheitsfondsfinanzierten Krankenanstalten ist § 148 ASVG anzuwenden.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40114664","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
+<!-- {"label":"§ 92","id":"NOR40174418","since":"2016-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
 
 **Beziehungen zu anderen als in § 91 genannten Krankenanstalten**
 § 92. (1) Der Erkrankte kann auch in eine eigene Krankenanstalt des Versicherungsträgers oder in eine andere als in § 91 genannte Krankenanstalt eingewiesen werden, mit der der Versicherungsträger in einem Vertragsverhältnis steht, wenn im Sprengel der für den Erkrankten zuständigen Landesstelle keine Krankenanstalt im Sinne des § 91 besteht oder der Erkrankte zustimmt. In diesem Fall ist die Pflege in einer solchen Krankenanstalt der Pflege in einer Krankenanstalt im Sinne des § 91 bei der Anwendung der Bestimmungen des § 90 Abs. 2 gleichzuhalten. § 89 Abs. 3 bis 5 dieses Bundesgesetzes sowie § 149 Abs. 3 bis 6 ASVG sind anzuwenden.
-(2) (Grundsatzbestimmung) Die Verträge mit den in Abs. 1 genannten Krankenanstalten bedürfen zu ihrer Rechtsgültigkeit der schriftlichen Form und haben insbesondere nähere Bestimmungen über die Einweisung, die im Zweifelsfall vorzunehmende Überprüfung der Identität des/der Patienten/Patientin und die rechtmäßige Verwendung der ecard, die Einsichtnahme in alle Unterlagen für die Beurteilung des Krankheitsfalles wie zB in die Krankengeschichte, Röntgenaufnahmen, Laboratoriumsbefunde, ferner über die ärztliche Untersuchung durch einen vom Versicherungsträger beauftragten Facharzt in der Anstalt im Einvernehmen mit dieser zu enthalten. Die in Abs. 1 genannten Krankenanstalten sind verpflichtet, die ecard und die ecard-Infrastruktur nach Maßgabe der technischen Infrastruktur zu verwenden.
+(2) (Grundsatzbestimmung) Die Verträge mit den in Abs. 1 genannten Krankenanstalten bedürfen zu ihrer Rechtsgültigkeit der schriftlichen Form und haben insbesondere nähere Bestimmungen über die Einweisung, die Überprüfung der Identität des Patienten/der Patientin und die rechtmäßige Verwendung der ecard, die Einsichtnahme in alle Unterlagen für die Beurteilung des Krankheitsfalles, wie zB in die Krankengeschichte, Röntgenaufnahmen, Laboratoriumsbefunde, ferner über die ärztliche Untersuchung durch einen vom Versicherungsträger beauftragten Facharzt/eine vom Versicherungsträger beauftragte Fachärztin in der Anstalt im Einvernehmen mit dieser zu enthalten. Die Überprüfung der Identität ist für Patienten/Patientinnen bis zum vollendeten 14. Lebensjahr nur im Zweifelsfall vorzunehmen. Die in Abs. 1 genannten Krankenanstalten sind verpflichtet, die ecard und die ecard-Infrastruktur nach Maßgabe der technischen Infrastruktur zu verwenden.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR40022606","since":"2002-01-01","amended_by":"BGBl. I Nr. 101/2001"} -->
@@ -1580,7 +1580,7 @@ für 2019: 20,31 €)
 (3) Der Versicherungsträger als Krankenversicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 ist anzuwenden.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40022608","since":"2001-07-01","amended_by":"BGBl. I Nr. 101/2001"} -->
+<!-- {"label":"§ 97","id":"NOR40178519","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Leistungen aus dem Versicherungsfall der Mutterschaft**
 § 97. (1) Der Versicherungsfall der Mutterschaft umfaßt die Schwangerschaft, die Entbindung und die sich daraus ergebenden Folgen, soweit diese Folgen nicht als Versicherungsfall der Krankheit anzusehen sind.
@@ -1626,7 +1626,7 @@ gemäß BGBl. II Nr. 590/2021 für 2022: 57,89 €)
 § 99b. Der Ausgleichsfonds für Familienbeihilfen leistet der Sozialversicherungsanstalt der Bauern einen Beitrag in der Höhe von 70% der Aufwendungen für die Leistungen nach § 98.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40125269","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 100","id":"NOR40178520","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Maßnahmen zur Festigung der Gesundheit**
 § 100. (1) Der Versicherungsträger als Krankenversicherungsträger kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft sowie unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit Maßnahmen zur Festigung der Gesundheit gewähren.
@@ -1700,7 +1700,7 @@ gemäß BGBl. II Nr. 590/2021 für 2022: 57,89 €)
 § 105. Unter Versicherungszeiten sind die in den §§ 106 und 108 angeführten Beitragszeiten und die in den §§ 107, 107a, 107b und 108 angeführten Ersatzzeiten zu verstehen.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40114621","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 106","id":"NOR40178521","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Beitragszeiten**
 § 106. (1) Als Beitragszeiten sind anzusehen:
@@ -2133,7 +2133,7 @@ für 2015: 2 308,11 €
 für 2016: 2 335,81 €)
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR40167817","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
+<!-- {"label":"§ 124","id":"NOR40178522","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Begriff der Erwerbsunfähigkeit**
 § 124. (1) Als erwerbsunfähig gilt der (die) Versicherte, der (die) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, einem regelmäßigen Erwerb nachzugehen.
@@ -2553,7 +2553,7 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (2) Die Rehabilitation umfaßt die im Rahmen der Unfallheilbehandlung vorgesehenen medizinischen Maßnahmen, berufliche Maßnahmen und, soweit dies zu ihrer Ergänzung erforderlich ist, soziale Maßnahmen mit dem Ziel, Versehrte bis zu einem solchen Grad ihrer Leistungsfähigkeit wiederherzustellen, der sie in die Lage versetzt, im beruflichen und wirtschaftlichen Leben und in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd einnehmen zu können.
 
 ## § 148a
-<!-- {"label":"§ 148a","id":"NOR40006200","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+<!-- {"label":"§ 148a","id":"NOR40178523","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Leistungen**
 § 148a. Als Leistungen der Unfallversicherung werden nach Maßgabe der Bestimmungen dieses Bundesgesetzes gewährt:
@@ -3197,7 +3197,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 § 160. Der Versicherungsträger hat die von ihm jeweils zu treffenden Maßnahmen der Rehabilitation mit den in Frage kommenden Versicherungsträgern und Einrichtungen zu koordinieren und aufeinander abzustimmen. § 307c des Allgemeinen Sozialversicherungsgesetzes gilt entsprechend.
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR40125285","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 161","id":"NOR40178524","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Gesundheitsvorsorge des Versicherungsträgers**
 § 161. (1) Der Versicherungsträger kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft, unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit und auf die Auslastung der zur Verfügung stehenden Einrichtungen Versicherten und Pensionisten geeignete Maßnahmen der Gesundheitsvorsorge gewähren.
@@ -3366,7 +3366,7 @@ Diese Beiträge sind dem (der) Versicherten auf Antrag auch dann zu erstatten, w
 § 170. Ersatzansprüche der Versicherungsträger untereinander sind, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, bei sonstigem Verlust des Anspruches binnen sechs Jahren von dem Tag an, an dem der Versicherungsträger die letzte Leistung erbracht hat, geltend zu machen.
 
 ## § 170a
-<!-- {"label":"§ 170a","id":"NOR40061356","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 170a","id":"NOR40178525","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Belastungsausgleich für den Aufwand für Anstalts(Entbindungsheim)pflege**
 § 170a. Für den Ausgleich der sich aus der Durchführung der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens ergebenden unterschiedlichen Belastungen der Krankenversicherungsträger ist § 322a des Allgemeinen Sozialversicherungsgesetzes entsprechend anzuwenden.
@@ -3777,7 +3777,7 @@ soweit nicht die Besorgung darauf Bezug nehmender bestimmter laufender Angelegen
 (6) Der Versicherungsträger ist ermächtigt, aus der allgemeinen Rücklage der Unfallversicherung jährlich Mittel in die allgemeine Rücklage der Krankenversicherung oder aus der allgemeinen Rücklage der Krankenversicherung jährlich Mittel in die allgemeine Rücklage der Unfallversicherung zu übertragen.
 
 ## § 206
-<!-- {"label":"§ 206","id":"NOR40134386","since":"2012-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
+<!-- {"label":"§ 206","id":"NOR40178526","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Vermögensanlage**
 § 206. (1) Die zur Anlage verfügbaren Mittel des Versicherungsträgers sind zinsenbringend anzulegen. Sie dürfen unbeschadet des Abs. 3 und des § 207 nur angelegt werden:
@@ -3905,7 +3905,7 @@ Für die Beurteilung der Bonität von Mitgliedstaaten des EWR sowie von Kreditin
 (2) Der Bundesminister für soziale Verwaltung hat nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger nähere Vorschriften über den Umfang, den Inhalt und die Form der vom Versicherungsträger zu führenden Aufzeichnungen zu erlassen.
 
 ## § 217
-<!-- {"label":"§ 217","id":"NOR40137711","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 217","id":"NOR40178527","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Mitwirkung von Behörden und gesetzlichen beruflichen Vertretungen**
 § 217. (1) Die Finanzämter, die Behörden der Kriegsopferversorgung und die gesetzlichen beruflichen Vertretungen der nach diesem Bundesgesetz Pflichtversicherten haben dem Versicherungsträger die für die Leistungsansprüche der einzelnen Versicherten bedeutenden, von diesen Stellen im Rahmen ihres Wirkungsbereiches festgestellten Tatsachen bekanntzugeben. Die Auskunftspflicht der Finanzämter erstreckt sich nicht auf Tatsachen, die aus finanzbehördlichen Bescheiden ersichtlich sind.
@@ -5369,7 +5369,7 @@ Die Höchstgrenzen von 30 und 60 Versicherungsmonaten dürfen auch bei Vorliegen
 (4) § 287 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007 ist auf Antrag des Pensionsbeziehers/der Pensionsbezieherin auch auf Alterspensionen mit Stichtag nach dem 31. Dezember 2003 und vor dem 1. Juli 2007 anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
 
 ## § 309
-<!-- {"label":"§ 309","id":"NOR40150978","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
+<!-- {"label":"§ 309","id":"NOR40174419","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Pensionsanpassung, Anpassung der Renten aus der Unfallversicherung und Vervielfachung der Ausgleichszulagen-Richtsätze für das Jahr 2009**
 § 309. (1) Es treten in Kraft:
@@ -5732,7 +5732,7 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 - 2. auf bereits am 31. Dezember 2014 bestehende Pflichtversicherungen nach § 2 Abs. 1 Z 2, und zwar so lange, als sich der maßgebliche Sachverhalt für diese Pflichtversicherungen nicht ändert.
 
 ## § 349
-<!-- {"label":"§ 349","id":"NOR40172577","since":"2015-07-10","amended_by":"BGBl. I Nr. 79/2015"} -->
+<!-- {"label":"§ 349","id":"NOR40178531","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 79/2015**
 § 349. Die §§ 23 Abs. 10 und 123 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2015 treten mit 1. Jänner 2017 in Kraft.
