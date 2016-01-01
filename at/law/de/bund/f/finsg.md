@@ -19,7 +19,7 @@ language_status: "official"
 § 1. Dieses Bundesgesetz regelt die Bestellung und Verwertung von Finanzsicherheiten zwischen bestimmten Finanzmarktteilnehmern.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40155660","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40168742","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 § 2. (1) Dieses Bundesgesetz ist anzuwenden, wenn sowohl der Sicherungsgeber als auch der Sicherungsnehmer einer der folgenden Kategorien angehören:
 - 1. Körperschaften öffentlichen Rechts und diejenigen Rechtsträger, die für die Verwaltung der Schulden der öffentlichen Hand zuständig sind oder daran mitwirken oder die berechtigt sind, Konten für Kunden zu führen, mit Ausnahme von Unternehmen, die mit einer öffentlichen Garantie ausgestattet sind und nicht in den Z 2 bis 5 genannt werden;
@@ -28,7 +28,7 @@ language_status: "official"
   - a) Kreditinstitute gemäß Art. 4 Abs. 1 Nummer 1 der Verordnung (EU) Nr. 575/2013 einschließlich der in Art. 2 Abs. 3 der Richtlinie 2013/36/EU bezeichneten Institute;
   - b) Wertpapierfirmen im Sinne von Art. 4 Abs. 1 Nr. 1 der Richtlinie 2004/39/EG über Märkte für Finanzinstrumente, ABl. Nr. L 145 vom 30. April 2004, S 66,
   - c) Finanzinstitute im Sinne von Art. 4 Abs. 1 Nummer 26 der Verordnung (EU) Nr. 575/2013,
-  - d) Versicherungsunternehmen im Sinne des Art. 1 lit. a der Richtlinie 92/49/EWG zur Koordinierung der Rechts- und Verwaltungsvorschriften für die Direktversicherung (mit Ausnahme der Lebensversicherung), ABl. Nr. L 228 vom 11. August 1992, S 1, und im Sinne des Art. 1 Abs. 1 lit. a der Richtlinie 2002/83/EG über Lebensversicherungen, ABl. Nr. L 345 vom 19. Dezember 2002, S 1,
+  - d) Versicherungsunternehmen im Sinne des Art. 13 Nr. 1 der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und Rückversicherungstätigkeit (Solvabilität II) (Neufassung), ABl. Nr. L 335 vom 17.12.2009 S. 1, zuletzt geändert durch die Richtlinie 2014/51/EU, ABl. Nr. L 153 vom 22.05.2014 S. 1,
   - e) Organismen für gemeinsame Anlagen in Wertpapieren im Sinne des Art. 1 Abs. 2 der Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW), (ABl. L Nr. 302 vom 17.11.2009, S. 32);
   - f) Verwaltungsgesellschaften im Sinne des Art. 2 Abs. 1 lit. b der Richtlinie 2009/65/EG;
 - 4. zentrale Vertragsparteien, Verrechnungsstellen und Clearingstellen im Sinne des Art. 2 lit. c, d und e der Richtlinie 98/26/EG über die Wirksamkeit von Abrechnungen in Zahlungs- sowie Wertpapierliefer- und abrechnungssystemen, ABl. Nr. L 166 vom 11. Juni 1998, S 45, und mit diesen vergleichbare, von der genannten Richtlinie nicht erfasste Einrichtungen, die nach dem Recht eines Mitgliedstaats der Europäischen Gemeinschaften einer Aufsicht unterliegen und für Terminkontrakt-, Options- und Derivatemärkte fungieren;
