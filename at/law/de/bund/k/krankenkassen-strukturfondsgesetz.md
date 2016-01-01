@@ -29,47 +29,51 @@ Anm. 1: „Gebietskrankenkasse“ ab 1.1.2020 ersetzt durch „Österreichische 
 Anm. 1: „Gebietskrankenkasse“ ab 1.1.2020 ersetzt durch „Österreichische Gesundheitskasse“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40106285","since":"2009-06-15"} -->
+<!-- {"label":"§ 3","id":"NOR40174093","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Verwendung der Mittel**
-§ 3. (1) Die Mittel des Fonds sind für Maßnahmen der Ausgabendämpfung im Verantwortungsbereich der Gebietskrankenkassen sowie zur Verbesserung der Versorgung der Versicherten, insbesondere auf den Gebieten der integrierten Versorgung und der Qualitätssicherung, sowie für ein sektorenübergreifendes Nahtstellenmanagement zu verwenden.
-(2) Der Bundesminister für Gesundheit hat jährlich bis 30. September für das Folgejahr im Einvernehmen mit dem Bundesminister für Finanzen Richtlinien für die Mittelverwendung nach Abs. 1 in Form von Zuschüssen festzulegen. Die Richtlinien haben die Kriterien für die Auswahl der Maßnahmen (Mittelverteilung), das Verfahren für die Gewährung der Zuschüsse (Zielerreichung, Mittelvergabe) und die organisatorischen Rahmenbedingungen zu regeln.
-(3) Die Erlassung der Richtlinie hat unter Berücksichtigung eines vom Hauptverband der österreichischen Sozialversicherungsträger (im Folgenden Hauptverband) längstens bis zum 30. Juni 2009 dem Bundesminister für Gesundheit vorzulegenden Sanierungskonzeptes zu erfolgen. Das Sanierungskonzept hat dazu beizutragen, im jeweiligen Verantwortungs- und Zuständigkeitsbereich der Gebietskrankenkassen bestehende Kostendämpfungspotentiale nachhaltig zu realisieren.
+§ 3. (1) Die Mittel des Fonds sind für Maßnahmen der Ausgabendämpfung im Verantwortungsbereich der Gebietskrankenkassen (Anm. 1) sowie zur Verbesserung der Versorgung der Versicherten, insbesondere auf den Gebieten der integrierten Versorgung und der Qualitätssicherung, sowie für ein sektorenübergreifendes Nahtstellenmanagement zu verwenden.
+(2) Der Bundesminister für Gesundheit hat jährlich bis 30. September für das Folgejahr im Einvernehmen mit dem Bundesminister für Finanzen Richtlinien für die Mittelverwendung nach Abs. 1 in Form von Zuschüssen festzulegen. Die Richtlinien haben die Kriterien für die Auswahl der Maßnahmen (Mittelverteilung), das Verfahren für die Gewährung der Zuschüsse (Mittelvergabe) und die organisatorischen Rahmenbedingungen zu regeln. Bei der Mittelverteilung sind die Einhaltung des Ausgabendämpfungspfades nach § 16 des Gesundheits-Zielsteuerungsgesetzes – G-ZG, BGBl. I Nr. 81/2013, in der jeweils geltenden Fassung, die Umsetzung von Maßnahmen der Gesundheitsreform im Sinne des Bundes-Zielsteuerungsvertrages sowie getätigte Aufwendungen im Sinne des § 81 Abs. 2b des Allgemeinen Sozialversicherungsgesetzes – ASVG, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung, zu berücksichtigen.
+(__________________
+Anm. 1: „Gebietskrankenkasse“ ab 1.1.2020 ersetzt durch „Österreichische Gesundheitskasse“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40106286","since":"2009-06-15"} -->
-
-**Koordinierung der Maßnahmen und Ziele**
-§ 4. (1) Zwischen dem Hauptverband und den Gebietskrankenkassen sind Ziele sowie Maßnahmen zur Erreichung dieser Ziele zu vereinbaren, die dem § 3 Abs. 1 und den Richtlinien gemäß § 3 Abs. 2 entsprechen. Auf ein angemessenes Verhältnis zwischen Kosten und Nutzen einer Maßnahme, die Messbarkeit der Ziele und die Evaluationsfähigkeit der Maßnahmen ist Bedacht zu nehmen. Der Hauptverband hat mit den Trägern die Kriterien zu vereinbaren, nach denen die Zielerreichung beurteilt wird. Die Maßnahmen der Gebietskrankenkassen und die Gewährung von Zuschüssen sind durch den Hauptverband zu koordinieren.
-(2) Die vom Hauptverband koordinierten Maßnahmen sind vom Vorsitzenden des Verbandsvorstandes spätestens am 15. Dezember des der Mittelvergabe vorangehenden Jahres, erstmals im Jahr 2009, dem Bundesminister für Gesundheit und dem Bundesminister für Finanzen vorzulegen und mit diesen abzustimmen. Nach erfolgter Abstimmung sind die Mittel des Fonds im Ausmaß der jeweiligen jährlichen Dotierung zur Gänze an den Hauptverband zu überweisen. Diese Mittel sind getrennt vom sonstigen Vermögen des Hauptverbandes zu verwalten.
-(3) Bei der Koordinierung der Maßnahmen hat sich der Hauptverband eines Zielsteuerungssystems im Sinne des § 441e des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955 (ASVG), zu bedienen.
-
-## § 5
-<!-- {"label":"§ 5","id":"NOR40106287","since":"2009-06-15"} -->
+<!-- {"label":"§ 4","id":"NOR40174094","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Evaluierung**
-§ 5. Der Hauptverband hat gemeinsam mit den Gebietskrankenkassen ein begleitendes Monitoring durchzuführen. Dazu hat der Hauptverband in sinngemäßer Anwendung des § 32d ASVG am Ende eines jeden Kalendervierteljahres dem Bundesministerium für Gesundheit sowie dem Bundesministerium für Finanzen einen Evaluierungs- und Monitoringreport über die Erreichung der Ziele und die Auswirkungen der Maßnahmen zu übermitteln. Darüber hinaus kann durch den Bundesminister für Gesundheit eine Evaluierung der Zielerreichung zu einem geeigneten Zeitpunkt in Auftrag gegeben werden. Die Gebietskrankenkassen und der Hauptverband haben hiefür die notwendigen Unterlagen zur Verfügung zu stellen.
+§ 4. Zur Evaluierung ist das in den §§ 25ff G-ZG festgelegte Monitoring und Berichtswesen heranzuziehen. Darüber hinaus kann durch den Bundesminister für Gesundheit eine Berichterstattung zu einem geeigneten Zeitpunkt in Auftrag gegeben werden. Die Gebietskrankenkassen (Anm. 1) und der Hauptverband (Anm. 1) haben hiefür die notwendigen Unterlagen zur Verfügung zu stellen.
+(__________________
+Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“ und „Gebietskrankenkasse“ ab 1.1.2020 ersetzt durch „Österreichische Gesundheitskasse“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
-## § 6
-<!-- {"label":"§ 6","id":"NOR40106288","since":"2009-06-15"} -->
+## § 5
+<!-- {"label":"§ 5","id":"NOR40174095","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Vergabe der Mittel**
-§ 6. (1) Der Hauptverband schlägt die Zuordnung der Mittel auf die erreichten und im Zielsteuerungssystem abgebildeten Maßnahmen und die sich daraus ergebende Aufteilung auf die Gebietskrankenkassen vor. Die Mittelvergabe erfolgt durch Gewährung von Zuschüssen an die Gebietskrankenkassen im Wege des Zielsteuerungssystems.
-(2) Der Bundesminister für Gesundheit hat die Erreichung der Ziele unter Berücksichtigung der Evaluierung nach § 5 zu prüfen und genehmigt die Vergabe der Mittel durch den Hauptverband nach Maßgabe der Zielerreichung. Die Genehmigung bedarf des Einvernehmens mit dem Bundesminister für Finanzen.
-(3) Die Zuordnung der genehmigten Mittel auf die erreichten und im Zielsteuerungssystem abgebildeten Maßnahmen und die sich daraus ergebende Aufteilung auf die Gebietskrankenkassen erfolgt durch Beschluss des Verbandsvorstands. Der Hauptverband hat die gewährten Zuschüsse auf Basis der Beschlussfassung des Verbandsvorstandes an die Gebietskrankenkassen zu überweisen. Mangels Zielerreichung nicht ausgeschüttete Mittel verbleiben beim Hauptverband und werden ins nächste Jahr vorgetragen.
+§ 5. (1) Der Hauptverband (Anm. 1) schlägt die Zuordnung der Mittel auf die einzelnen Maßnahmen und die sich daraus ergebende Aufteilung auf die Gebietskrankenkassen (Anm. 1) vor. Die Mittelvergabe erfolgt durch Gewährung von Zuschüssen an die Gebietskrankenkassen (Anm. 1).
+(2) Die Zuordnung der genehmigten Mittel auf die einzelnen Maßnahmen und die sich daraus ergebende Aufteilung auf die Gebietskrankenkassen (Anm. 1) erfolgt durch Beschluss des Verbandsvorstandes und der Trägerkonferenz. Der Hauptverband hat die gewährten Zuschüsse auf Basis dieser Beschlussfassung an die Gebietskrankenkassen (Anm. 1) zu überweisen. Nicht ausgeschüttete Mittel verbleiben beim Hauptverband (Anm. 1) und werden ins nächste Jahr vorgetragen.
+(__________________
+Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“ und „Gebietskrankenkasse“ ab 1.1.2020 ersetzt durch „Österreichische Gesundheitskasse“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
-## § 7
-<!-- {"label":"§ 7","id":"NOR40162509","since":"2015-01-01","amended_by":"BGBl. I Nr. 40/2014"} -->
+## § 6
+<!-- {"label":"§ 6","id":"NOR40174096","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Mittel des Kassenstrukturfonds**
-§ 7. (1) Der Fonds ist vom Bund jährlich zum 1. Jänner zu dotieren. Für das Jahr 2010 ist der Fonds per 1. Jänner dieses Jahres mit 100 Millionen Euro zu dotieren. In den Jahren 2011 bis 2014 ist der Fonds per 1. Jänner des jeweiligen Jahres mit 40 Millionen Euro zu dotieren.
+§ 6. (1) Der Fonds ist vom Bund jährlich zum 1. Jänner zu dotieren. In den Jahren 2016 bis 2018 ist der Fonds jeweils per 1. Jänner mit 10 Millionen Euro zu dotieren. Im Jahr 2018 hat der Hauptverband der österreichischen Sozialversicherungsträger (Anm. 1) gemeinsam mit dem Bundesministerium für Gesundheit und dem Bundesministerium für Finanzen eine Evaluierung über den Einsatz der Mittel durchzuführen.
 (2) Das Vermögen des Fonds ist getrennt vom sonstigen Vermögen des Bundesministers für Gesundheit zu verwalten. Für jedes Jahr ist bis spätestens 1. Juli des Folgejahres ein Rechnungsabschluss zu erstellen, der jedenfalls aus einer Erfolgsrechnung und einer Schlussbilanz zum Ende des Jahres bestehen muss.
+(__________________
+Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
-## § 8
-<!-- {"label":"§ 8","id":"NOR40106291","since":"2009-06-15"} -->
+## § 7
+<!-- {"label":"§ 7","id":"NOR40174097","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Gebühren- und Abgabenbefreiung**
-§ 8. Die Zuwendungen aus dem Fonds sowie die zur Besorgung der Aufgaben des Fonds erforderlichen Rechtsgeschäfte, Schriften und Eingaben sind von allen bundesgesetzlich geregelten Gebühren und Abgaben befreit.
+§ 7. Die Zuwendungen aus dem Fonds sowie die zur Besorgung der Aufgaben des Fonds erforderlichen Rechtsgeschäfte, Schriften und Eingaben sind von allen bundesgesetzlich geregelten Gebühren und Abgaben befreit.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40174098","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
+
+**Vollziehung**
+§ 8. Mit der Vollziehung dieses Bundesgesetzes ist, soweit im Folgenden nichts anderes bestimmt ist, der Bundesminister für Gesundheit betraut. Mit der Vollziehung des § 3 Abs. 2 ist der Bundesminister für Gesundheit im Einvernehmen mit dem Bundesminister für Finanzen betraut. Mit der Vollziehung der §§ 6 Abs. 1 und 7 ist der Bundesminister für Finanzen betraut.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40174099","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
