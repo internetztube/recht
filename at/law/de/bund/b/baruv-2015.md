@@ -66,6 +66,12 @@ von der Registrierkassenpflicht nach § 131b BAO ausgenommen.
 **Leistungen außerhalb der Betriebsstätte**
 § 7. (1) Unternehmer, die ihre Lieferungen und sonstigen Leistungen außerhalb einer Betriebsstätte erbringen und nach § 131b BAO zur Führung von Registrierkassen verpflichtet sind, müssen diese Umsätze nicht sofort, sondern dürfen diese nach Rückkehr in die Betriebsstätte ohne unnötigen Aufschub in der Registrierkasse erfassen, wenn sie bei Barzahlung dem Leistungsempfänger einen Beleg im Sinn des § 132a Abs. 3 BAO ausfolgen und hiervon eine Durchschrift aufbewahren.
 
+## § 8
+<!-- {"label":"§ 8","id":"NOR40174699","since":"2016-01-01"} -->
+
+**Wegfall der Registrierkassenpflicht**
+§ 8. Werden die Umsatzgrenzen (§ 131b Abs. 1 Z 2 BAO) in einem Folgejahr nicht überschritten und ist aufgrund besonderer Umstände absehbar, dass diese Grenzen auch künftig nicht überschritten werden, so fällt die Verpflichtung zur Losungsermittlung mit elektronischem Aufzeichnungssystem gemäß § 131b BAO mit Beginn des nächstfolgenden Kalenderjahres weg.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40174700","since":"2016-01-01"} -->
 
