@@ -519,9 +519,9 @@ sobald feststeht, dass der jeweilige Anlass die Dauer eines Monats überschreite
 § 22. (1) Für die Nebengebühren, den Fahrtkostenzuschuss und die Jubiläumszuwendung gelten die einschlägigen Bestimmungen für die Bundesbeamten sinngemäß. Die Jubiläumszuwendung für den teilbeschäftigten Vertragsbediensteten ist jedoch nach jenem Teil des seiner Einstufung entsprechenden Monatsentgeltes zu bemessen, der seinem durchschnittlichen Beschäftigungsausmaß in seinem bisherigen Dienstverhältnis entspricht. Dem Übertritt oder der Versetzung in den Ruhestand im Sinne des § 20c GehG ist das Enden des Dienstverhältnisses gleichzuhalten, wenn zum Zeitpunkt des Endens die Anspruchsvoraussetzungen auf eine Pensionsleistung nach § 253 oder § 253b in der am 31. Dezember 2003 geltenden Fassung in Verbindung mit § 607 Abs. 10 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, erfüllt sind. Die §§ 15a, 16 und 17 GehG sind auf alle Fälle von Teilbeschäftigungen anzuwenden. § 20c Abs. 6 des Gehaltsgesetzes 1956 ist auf Vertragsbedienstete nicht anzuwenden.
 (2) Den Vertragsbediensteten des Entlohnungsschemas I und des Entlohnungsschemas II gebührt eine Verwaltungsdienstzulage. Sie beträgt
 | in der Entlohnungsgruppe | Entlohnungsstufe | Euro |
-| p 1 bis p 5, e, d, c, b | 157,9 € |
+| p 1 bis p 5, e, d, c, b | 163,1 € |
 | a | 1 bis 7 (2. Jahr 6. Monat) |
-| a | ab 7 (2. Jahr 7. Monat) | 200,6 € |
+| a | ab 7 (2. Jahr 7. Monat) | 207,7 € |
 (3) Ein Anspruch auf Verwaltungsdienstzulage besteht nicht für Zeiträume, für die ein Anspruch auf die Heeresdienstzulage nach § 85 besteht.
 (4) Für den Anspruch auf Omnibuslenkerzulage, Pflegedienstzulage und Pflegedienst-Chargenzulage gelten die einschlägigen gesetzlichen Bestimmungen für die Bundesbeamten sinngemäß mit der Maßgabe, daß Vertragsbediensteten des Krankenpflegefachdienstes und Hebammen bis zur Entlohnungsstufe 10 die niedrigere und ab der Entlohnungsstufe 11 die höhere Pflegedienstzulage gebührt.
 (Anm.: Abs. 5 mit Ablauf des 31.12.2003 außer Kraft getreten)
@@ -1728,11 +1728,11 @@ gewährt werden. Die Zeit der Freistellung nach Z 2 ist für Rechte, die von der
 - 3. in der Entlohnungsgruppe ph 3 die Bestimmungen des § 90e Abs. 1 über das Monatsentgelt der Entlohnungsgruppe l 2a 2.
 (2) Vertragshochschullehrpersonen in der Funktion Assistenz gebührt abweichend von Abs. 1 ein Fixentgelt im Ausmaß von 80% des Monatsentgelts der Entlohnungsgruppe l 1, Entlohnungsstufe 1. Mit dem Fixentgelt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Die § 16 bis 18 GehG sind nicht anzuwenden.
 (3) Der Vertragshochschullehrperson, auf die Abs. 2 nicht anzuwenden ist, gebührt eine Dienstzulage. Sie beträgt
-- 1. in der Entlohnungsgruppe ph 1: 459,1 €,
-- 2. in den übrigen Entlohnungsgruppen: 255,1 €.
+- 1. in der Entlohnungsgruppe ph 1: 474,1 €,
+- 2. in den übrigen Entlohnungsgruppen: 263,4 €.
 71,35% der Dienstzulage gelten als Abgeltung für zeitliche Mehrleistungen.
 (4) Durch das Monatsentgelt und die Dienstzulage gemäß Abs. 3 sind alle Mehrleistungen in zeitlicher und mengenmäßiger Hinsicht abgegolten. Auf Vertragshochschullehrpersonen sind die §§ 16 bis 18 GehG nicht anzuwenden.
-(5) Der Vertragshochschullehrperson, die mit der Leitung eines Instituts einer Pädagogischen Hochschule betraut ist, gebührt eine Dienstzulage in der Höhe von 569,2 €.
+(5) Der Vertragshochschullehrperson, die mit der Leitung eines Instituts einer Pädagogischen Hochschule betraut ist, gebührt eine Dienstzulage in der Höhe von 587,5 €.
 (6) Vertragshochschullehrpersonen der Entlohnungsgruppe ph 3, die die Anstellungserfordernisse für die Entlohnungsgruppe ph 2 gemäß Anlage 1 Z 22b BDG 1979 erfüllen, gebührt eine Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Monatsentgelt und dem Entgelt der Entlohnungsgruppe ph 2 in der Entlohnungsstufe, die sich im Falle einer Überstellung in diese Entlohnungsgruppe ergeben würde. § 59e GehG ist für die Bemessung der Differenzzulagen sinngemäß anzuwenden.
 (7) Während der Dauer einer Dienstzuteilung gemäß § 48f Abs. 2 ruht der Anspruch auf Dienstzulage gemäß Abs. 3 und sind die für Lehrpersonen geltenden besoldungsrechtlichen Bestimmungen (Abschnitt II) anzuwenden.
 (8) Bei der erstmaligen Einreihung in die Entlohnungsgruppen ph 2 und ph 3 gelten Vertragshochschullehrpersonen, die
@@ -2215,47 +2215,47 @@ beträgt; eine darüber hinausgehende Beauftragung bis zu insgesamt acht Semeste
 aufweist, gebührt eine Dienstzulage, wenn sie oder er das Erfordernis nach § 52 Abs. 2 Z 2 erfüllt. Ab Erlangung der Lehrbefugnis als Universitätsdozentin oder Universitätsdozent oder in jenen Fächern, in denen eine Habilitation nicht möglich ist, ab der Erlangung einer gleichzuwertenden Befähigung, gebührt eine erhöhte Dienstzulage. Die Dienstzulage beträgt
 | in der Entlohnungsstufe | ohne Lehrbefugnis | mit Lehrbefugnis oder gleichzuwertender Befähigung |
 | Euro |
-| 1 | 74,1 | 265,2 |
-| 2 | 103,3 | 369,7 |
-| 3 | 175,5 | 447,7 |
-| 4 | 181,9 | 451,5 |
-| 5 | 180,6 | 450,8 |
-| 6 | 178,0 | 453,9 |
-| 7 | 184,5 | 452,7 |
-| 8 | 183,0 | 444,6 |
-| 9 | 170,5 | 443,8 |
-| 10 | 182,2 | 455,7 |
-| 11 | 182,3 | 455,1 |
-| 12 | 182,4 | 458,4 |
-| 13 | 181,0 | 457,5 |
-| 14 | 190,1 | 406,1 |
-| 15 | 172,9 | 431,8 |
-| 16 | 86,3 | 604,1 |
-| 17 | 345,2 | 863,0 |
-| 18 | 345,2 | 863,0 |
-| 19 | 345,2 | 863,0 |
+| 1 | 77,0 | 273,5 |
+| 2 | 107,4 | 381,9 |
+| 3 | 181,3 | 461,9 |
+| 4 | 188,4 | 466,0 |
+| 5 | 186,4 | 465,0 |
+| 6 | 184,4 | 468,0 |
+| 7 | 190,4 | 467,0 |
+| 8 | 189,4 | 458,9 |
+| 9 | 176,3 | 457,9 |
+| 10 | 188,4 | 470,0 |
+| 11 | 188,4 | 470,0 |
+| 12 | 188,4 | 473,1 |
+| 13 | 187,4 | 472,1 |
+| 14 | 196,5 | 419,4 |
+| 15 | 178,3 | 445,7 |
+| 16 | 89,1 | 623,0 |
+| 17 | 356,6 | 890,4 |
+| 18 | 356,6 | 890,4 |
+| 19 | 356,6 | 890,4 |
 (4a) Abweichend von Abs. 4 beträgt die Dienstzulage bei einer Vertragsassistentin oder einem Vertragsassistenten, die oder der nach § 94a Abs. 1 übergeleitet wurde, bis zum Erreichen der Zielstufe
 | in der Entlohnungsstufe | ohne Lehrbefugnis | mit Lehrbefugnis oder gleichzuwertender Befähigung |
 | Euro |
-| 1 | 80,0 | 344,3 |
-| 2 | 173,3 | 446,2 |
-| 3 | 181,9 | 452,0 |
-| 4 | 182,0 | 449,8 |
-| 5 | 176,2 | 453,6 |
-| 6 | 183,2 | 454,9 |
-| 7 | 188,4 | 446,1 |
-| 8 | 166,6 | 439,9 |
-| 9 | 182,2 | 455,6 |
-| 10 | 182,2 | 455,8 |
-| 11 | 182,4 | 453,1 |
-| 12 | 182,4 | 474,3 |
-| 13 | 176,6 | 407,1 |
-| 14 | 230,5 | 403,1 |
-| 15 | 0,0 | 517,8 |
-| 16 | 345,2 | 863,0 |
-| 17 | 345,2 | 863,0 |
-| 18 | 345,2 | 863,0 |
-| 19 | 345,2 | 863,0 |
+| 1 | 83,1 | 355,6 |
+| 2 | 179,3 | 460,9 |
+| 3 | 188,4 | 467,0 |
+| 4 | 188,4 | 464,0 |
+| 5 | 182,3 | 468,0 |
+| 6 | 189,4 | 469,0 |
+| 7 | 194,5 | 459,9 |
+| 8 | 172,2 | 453,8 |
+| 9 | 188,4 | 470,0 |
+| 10 | 188,4 | 470,0 |
+| 11 | 188,4 | 468,0 |
+| 12 | 188,4 | 489,3 |
+| 13 | 182,3 | 420,4 |
+| 14 | 238,1 | 416,3 |
+| 15 | 0,0 | 533,9 |
+| 16 | 356,6 | 890,4 |
+| 17 | 356,6 | 890,4 |
+| 18 | 356,6 | 890,4 |
+| 19 | 356,6 | 890,4 |
 
 ## § 54b
 <!-- {"label":"§ 54b","id":"NOR12112004","since":"1996-10-01","amended_by":"BGBl. Nr. 375/1996"} -->
@@ -3214,25 +3214,25 @@ aufweisen.
 | Entloh- | Entlohnungsgruppe |
 | nungs- | l ph | l 1 | l 2a 2 | l 2a 1 | l 2b 1 | l 3 |
 | stufe | Euro |
-| 1 | 2 504 | 2 359 | 2 144 | 2 007 | 1 798 | 1 613 |
-| 2 | 2 555 | 2 433 | 2 205 | 2 063 | 1 830 | 1 639 |
-| 3 | 2 762 | 2 536 | 2 265 | 2 120 | 1 864 | 1 665 |
-| 4 | 2 968 | 2 711 | 2 342 | 2 191 | 1 899 | 1 691 |
-| 5 | 3 175 | 2 893 | 2 472 | 2 307 | 1 976 | 1 725 |
-| 6 | 3 383 | 3 074 | 2 619 | 2 426 | 2 069 | 1 777 |
-| 7 | 3 592 | 3 252 | 2 773 | 2 549 | 2 162 | 1 842 |
-| 8 | 3 801 | 3 436 | 2 943 | 2 684 | 2 254 | 1 911 |
-| 9 | 4 010 | 3 619 | 3 114 | 2 821 | 2 346 | 1 982 |
-| 10 | 4 220 | 3 790 | 3 287 | 2 959 | 2 439 | 2 053 |
-| 11 | 4 431 | 3 972 | 3 460 | 3 096 | 2 556 | 2 125 |
-| 12 | 4 641 | 4 154 | 3 633 | 3 234 | 2 683 | 2 196 |
-| 13 | 4 851 | 4 337 | 3 806 | 3 373 | 2 810 | 2 268 |
-| 14 | 5 082 | 4 518 | 3 974 | 3 507 | 2 936 | 2 354 |
-| 15 | 5 371 | 4 708 | 4 130 | 3 630 | 3 052 | 2 452 |
-| 16 | 5 650 | 4 881 | 4 295 | 3 760 | 3 167 | 2 550 |
-| 17 | 5 929 | 4 967 | 4 463 | 3 894 | 3 291 | 2 647 |
-| 18 | 6 137 | 5 226 | 4 582 | 3 988 | 3 409 | 2 745 |
-| 19 | 3 437 | 2 794 |
+| 1 | 2 582,1 | 2 432,2 | 2 210,4 | 2 069,6 | 1 853,8 | 1 663,3 |
+| 2 | 2 634,8 | 2 509,2 | 2 274,2 | 2 127,3 | 1 887,2 | 1 690,7 |
+| 3 | 2 847,5 | 2 614,6 | 2 336,0 | 2 186,1 | 1 921,7 | 1 717,0 |
+| 4 | 3 060,3 | 2 794,9 | 2 415,0 | 2 259,0 | 1 958,1 | 1 743,4 |
+| 5 | 3 274,0 | 2 983,3 | 2 548,7 | 2 378,5 | 2 037,1 | 1 778,8 |
+| 6 | 3 487,8 | 3 169,7 | 2 700,7 | 2 501,1 | 2 133,4 | 1 832,5 |
+| 7 | 3 703,5 | 3 353,0 | 2 859,7 | 2 628,7 | 2 229,6 | 1 899,4 |
+| 8 | 3 919,3 | 3 542,5 | 3 034,9 | 2 767,5 | 2 323,8 | 1 970,3 |
+| 9 | 4 134,1 | 3 731,9 | 3 211,2 | 2 908,3 | 2 419,0 | 2 044,2 |
+| 10 | 4 350,8 | 3 908,2 | 3 389,5 | 3 051,2 | 2 515,3 | 2 117,2 |
+| 11 | 4 568,6 | 4 095,6 | 3 567,8 | 3 192,0 | 2 635,8 | 2 191,1 |
+| 12 | 4 785,4 | 4 283,0 | 3 746,1 | 3 334,8 | 2 766,5 | 2 264,1 |
+| 13 | 5 001,2 | 4 471,4 | 3 924,4 | 3 477,6 | 2 897,2 | 2 339,0 |
+| 14 | 5 239,2 | 4 657,8 | 4 097,6 | 3 616,4 | 3 026,8 | 2 427,1 |
+| 15 | 5 538,1 | 4 854,3 | 4 258,7 | 3 743,0 | 3 147,4 | 2 528,4 |
+| 16 | 5 825,8 | 5 032,6 | 4 428,8 | 3 876,8 | 3 265,9 | 2 629,7 |
+| 17 | 6 112,4 | 5 120,7 | 4 601,0 | 4 014,5 | 3 393,6 | 2 729,0 |
+| 18 | 6 327,2 | 5 388,1 | 4 724,6 | 4 111,8 | 3 515,1 | 2 830,3 |
+| 19 | -- | -- | -- | -- | 3 543,5 | 2 881,0 |
 (2) Den Vertragslehrpersonen des Entlohnungsschemas I L gebühren Dienstzulagen, die Vertretungsabgeltung und die Erzieherzulage im Ausmaß der um 5 vH erhöhten Dienstzulagen bzw. Erzieherzulage oder Vertretungsabgeltung, auf die die vergleichbaren Lehrpersonen, die im öffentlich-rechtlichen Dienstverhältnis stehen, nach den §§ 57 bis 60b GehG, Anspruch haben. Hiebei ist § 60a Abs. 1 Z 2 und Abs. 5 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß die dort angeführte Erziehertätigkeit nicht neben einer unterrichtlichen Verwendung ausgeübt werden muß. § 17 bleibt unberührt. Die Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b oder § 60 Abs. 6 bis 8 des Gehaltsgesetzes 1956 anzuwenden sind, und die Erzieherzulage bleiben vom § 21 unberührt.
 (3) Vertragslehrer des Entlohnungsschemas I L, die an land- und forstwirtschaftlichen Lehranstalten zwar für eine dauernde Beschäftigung aufgenommen werden, aber nur während eines Teiles des Schuljahres zur Unterrichtserteilung herangezogen werden oder deren Beschäftigungsausmaß sich während des Schuljahres ändert, gebührt während der Zeit der Unterrichtserteilung das Monatsentgelt nach dem tatsächlichen Beschäftigungsausmaß. In den Monaten Juli und August gebührt ein Monatsentgelt in der Höhe von je einem Zehntel der Summe der während der Unterrichtserteilung im betreffenden Schuljahr bezogenen Monatsentgelte.
 (4) Den Vertragslehrern des Entlohnungsschemas I L gebühren bei Vorliegen der gesetzlichen Voraussetzungen
