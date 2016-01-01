@@ -13,10 +13,10 @@ language_status: "official"
 # Zustellformularverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40158700","since":"2014-01-01","amended_by":"BGBl. II Nr. 399/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40176869","since":"2016-01-01","amended_by":"BGBl. II Nr. 406/2015"} -->
 
-§ 1. Für Zustellungen im Inland gemäß dem 2. Abschnitt des Zustellgesetzes stehen folgende in der Anlage angeschlossene Formulare zur Verfügung:
-– Formular 1 zu § 17 Abs. 2 des Zustellgesetzes (Verständigung über die Hinterlegung eines Schriftstückes),
+§ 1. (1) Für Zustellungen im Inland gemäß dem 2. Abschnitt des Zustellgesetzes stehen folgende in der Anlage angeschlossene Formulare zur Verfügung:
+– Formular 1 zu § 17 Abs. 2 des Zustellgesetzes (Verständigung über die Hinterlegung eines behördlichen Dokuments),
 – Formular 3/1 zu § 22 des Zustellgesetzes (Rückschein bei Zustellung zu eigenen Handen),
 – Formular 3/2 zu § 22 des Zustellgesetzes (Rückschein bei Zustellung zu eigenen Handen),
 – Formular 3/3 zu § 22 des Zustellgesetzes (Rückschein bei Zustellung zu eigenen Handen),
@@ -25,6 +25,7 @@ language_status: "official"
 – Formular 4/3 zu § 22 des Zustellgesetzes (Rückschein bei gewöhnlicher Zustellung),
 – Formular 5 zu § 22 des Zustellgesetzes (Zustellschein bei Zustellung zu eigenen Handen),
 – Formular 6 zu § 22 des Zustellgesetzes (Zustellschein bei gewöhnlicher Zustellung).
+(2) Soweit die Handhabung der Verwaltungsverfahrensgesetze im behördlichen Verfahren gemäß § 13 Abs. 1 des Volksgruppengesetzes – VoGrG, BGBl. Nr. 396/1976, in der Sprache einer Volksgruppe zu erfolgen hat, stehen für sie die in der Anlage angeschlossenen Formulare 1, 7, 8 und 9 in kroatischer, slowenischer und ungarischer Sprache zur Verfügung.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40158701","since":"2014-01-01","amended_by":"BGBl. II Nr. 399/2013"} -->
@@ -69,10 +70,13 @@ language_status: "official"
 (8) § 1 und die Anlage in der Fassung der Verordnung BGBl. II Nr. 406/2015 treten mit Ablauf des Monats der Kundmachung dieser Verordnung in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40158703","since":"2014-01-01","amended_by":"BGBl. II Nr. 399/2013"} -->
+<!-- {"label":"Anl. 1","id":"NOR40176871","since":"2016-01-01","amended_by":"BGBl. II Nr. 406/2015"} -->
 
 **Anlage**
 Für die Formulare 1 und 9 bestehen folgende technische Spezifikationen:
 - 1. Das Formular hat eine Lochung mit einem Durchmesser von 6 mm (± 0,5 mm) aufzuweisen. Das Lochmittel befindet sich 15 mm (± 1 mm) oberhalb der unteren Papierkante in einem Abstand von 10 mm (± 1 mm) vom linken Papierrand.
 - 2. Der linke Papierrand und die obere Papierkante des Formulars haben eine Abschrägung aufzuweisen. Die Abschrägung ist durch Wegstanzen der linken oberen Ecke des Formulars vorzunehmen, wobei von dieser Ecke jeweils 10 mm nach rechts und nach unten gemessen werden.
+**Formulare in deutscher Sprache**
 (Anm.: Die Formulare 1 – 9 sind als PDF dokumentiert.)
+**Formulare 1, 7, 8 und 9 in kroatischer, slowenischer und ungarischer Sprache**
+(Anm.: Die Formulare in kroatischer, slowenischer und ungarischer Sprache sind als PDF dokumentiert.)
