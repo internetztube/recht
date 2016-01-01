@@ -917,7 +917,7 @@ sind ab dem Zeitpunkt des Ausscheidens Abschnitt II und soweit er sich auf Absch
 (2) § 14 ist in allen Fällen mit der Maßgabe anzuwenden, daß der Fortzahlung der Bezüge und der einmaligen Entschädigung nicht die Bezüge (hinsichtlich der einmaligen Entschädigung auch die Sonderzahlung) nach dem Bundesbezügegesetz zugrunde zu legen sind, sondern die Bezüge (hinsichtlich der einmaligen Entschädigung auch die Sonderzahlung), auf die die betreffende Person jeweils nach diesem Bundesgesetz Anspruch hätte.
 
 ## Art. 8 § 49k
-<!-- {"label":"Art. 8 § 49k","id":"NOR12016245","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"Art. 8 § 49k","id":"NOR40179135","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
 
 **Landeshauptmänner**
 § 49k. (1) Für Landeshauptmänner und deren Hinterbliebene gelten anstelle der §§ 49e bis 49j die nachstehenden Abs. 2 bis 5.
@@ -928,6 +928,7 @@ sind ab dem Zeitpunkt des Ausscheidens Abschnitt II und soweit er sich auf Absch
 bestanden hat.
 (5) Für Landeshauptmänner, bei denen zum Zeitpunkt des Abs. 6 kein Anspruch auf Ruhebezug bestanden hat, hat der Bund innerhalb von drei Monaten den einzelnen Ländern einen Überweisungsbetrag zu leisten. Die Höhe des Überweisungsbetrages bestimmt sich nach den gemäß den §§ 12, 19a oder 23g geleisteten Pensionsbeiträgen.
 (6) Der Bund ersetzt ab dem Zeitpunkt, in dem für das betreffende Land § 32 des Übergangsgesetzes vom 1. Oktober 1920, in der Fassung des BGBl. Nr. 368/1925, außer Kraft tritt, dem jeweiligen Land monatlich im vorhinein den Aufwand für den Bezug und allfälligen Ruhebezug des Landeshauptmannes und einen allfälligen Versorgungsbezug nach dem Landeshauptmann sowie den Bezug für einen (den ersten) Stellvertreter des Landeshauptmannes in der vom Land zu leistenden Höhe.
+(7) Das Land hat das Entstehen oder die Änderung eines Anspruches auf einen Aufwand nach Abs. 6 innerhalb von drei Monaten zu melden. Der Anspruch auf den Ersatz eines Aufwandes verjährt, wenn das Land diesen nicht innerhalb von drei Jahren ab Entstehen des Ersatzanspruches geltend gemacht hat.
 
 ## Art. 8a § 49l
 <!-- {"label":"Art. 8a § 49l","id":"NOR40085968","since":"2007-01-01","amended_by":"BGBl. I Nr. 170/2006"} -->
