@@ -753,7 +753,7 @@ zu verstehen.
 zu entrichten haben.
 (2) Die Verwaltungsabgaben sind von der in der Sache zuständigen Behörde einzuheben und fließen der Gebietskörperschaft, die den Aufwand dieser Behörde zu tragen hat, oder der in § 24 Abs. 3 genannten juristischen Person für deren Tätigkeit zu.
 (3) Die Kosten für die Untersuchung und Begutachtung im Rahmen der in Abs. 1 genannten Kontrolltätigkeit sind gemäß dem Gebührentarif (§ 66) der betreffenden Untersuchungsstelle gemäß §§ 65 oder 72 durch den Unternehmer zu ersetzen. Die Kosten können im Verwaltungsweg eingebracht werden.
-(4) und (5) (Anm.: aufgehoben durch BGBl. I Nr. 95/2010)
+(4) Verwaltungsabgaben gemäß Abs. 1 verändern sich jährlich mit Beginn eines jeden Kalenderjahres in dem Maß, das sich aus der Veränderung des Verbraucherpreisindex 2010 oder des an seine Stelle tretenden Index im Zeitraum von Juni des vorvergangenen Jahres bis Juni des der Valorisierung vorangegangenen Kalenderjahres ergibt, wenn die Indexerhöhung mehr als 2% beträgt. Ist dies nicht der Fall, ist diese Indexerhöhung im Folgejahr bzw. in den Folgejahren dafür, ob und in welcher Höhe eine Änderung gemäß dem ersten Satz eintritt, maßgeblich. Die sich ändernden Beträge sind von der Bundesministerin für Gesundheit auf volle 10 Cent kaufmännisch zu runden und auf der Homepage des Bundesministeriums für Gesundheit kundzumachen. Die kundgemachten Beträge bilden die Ausgangsbasis für die nächste Valorisierung.
 
 ## § 61a
 <!-- {"label":"§ 61a","id":"NOR40176711","since":"2016-01-01"} -->
@@ -768,6 +768,7 @@ zu entrichten haben.
 **Zulassung von Kontrollstellen**
 § 62. (1) Der Bundesminister für Gesundheit hat nach Anhörung der Landeshauptmänner mit Verordnung die Höhe von Verwaltungsabgaben für die Zulassung von Kontrollstellen gemäß § 45 Abs. 4 im Einvernehmen mit dem Bundesminister für Finanzen festzulegen.
 (2) Die Verwaltungsabgaben sind von der in der Sache in erster Instanz zuständigen Behörde einzuheben und fließen der Gebietskörperschaft zu, die den Aufwand dieser Behörde zu tragen hat.
+(3) Verwaltungsabgaben gemäß Abs. 1 verändern sich jährlich mit Beginn eines jeden Kalenderjahres in dem Maß, das sich aus der Veränderung des Verbraucherpreisindex 2010 oder des an seine Stelle tretenden Index im Zeitraum von Juni des vorvergangenen Jahres bis Juni des der Valorisierung vorangegangenen Kalenderjahres ergibt, wenn die Indexerhöhung mehr als 2% beträgt. Ist dies nicht der Fall, ist diese Indexerhöhung im Folgejahr bzw. in den Folgejahren dafür, ob und in welcher Höhe eine Änderung gemäß dem ersten Satz eintritt, maßgeblich. Die sich ändernden Beträge sind von der Bundesministerin für Gesundheit auf volle 10 Cent kaufmännisch zu runden und auf der Homepage des Bundesministeriums für Gesundheit kundzumachen. Die kundgemachten Beträge bilden die Ausgangsbasis für die nächste Valorisierung.
 
 ## § 62a
 <!-- {"label":"§ 62a","id":"NOR40122342","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
@@ -782,6 +783,7 @@ zu entrichten haben.
 § 63. (1) Der Bundesminister für Gesundheit hat mit Verordnung unter Bedachtnahme auf die Rechtsakte der Europäischen Union kostendeckende Gebühren für die Erteilung einer Ausfuhrberechtigung gemäß § 51 Abs. 1 sowie die Höhe von Verwaltungsabgaben für Kontrollen gemäß § 51 Abs. 1 und 3, soweit diese über die normale Kontrolltätigkeit gemäß diesem Bundesgesetz hinausgehen, im Einvernehmen mit dem Bundesminister für Finanzen festzulegen.
 (2) Der Bundesminister für Gesundheit hat im Einvernehmen mit dem Bundesminister für Finanzen mit Verordnung die Höhe von Verwaltungsabgaben für Kontrollen im Hinblick auf die Ausstellung einer Ausfuhrbescheinigung gemäß § 52 Abs. 1 festzulegen.
 (3) Die Verwaltungsabgaben sind von der in der Sache in erster Instanz zuständigen Behörde einzuheben und fließen der Gebietskörperschaft zu, die den Aufwand dieser Behörde zu tragen hat.
+(4) Verwaltungsabgaben gemäß Abs. 1 verändern sich jährlich mit Beginn eines jeden Kalenderjahres in dem Maß, das sich aus der Veränderung des Verbraucherpreisindex 2010 oder des an seine Stelle tretenden Index im Zeitraum von Juni des vorvergangenen Jahres bis Juni des der Valorisierung vorangegangenen Kalenderjahres ergibt, wenn die Indexerhöhung mehr als 2% beträgt. Ist dies nicht der Fall, ist diese Indexerhöhung im Folgejahr bzw. in den Folgejahren dafür, ob und in welcher Höhe eine Änderung gemäß dem ersten Satz eintritt, maßgeblich. Die sich ändernden Beträge sind von der Bundesministerin für Gesundheit auf volle 10 Cent kaufmännisch zu runden und auf der Homepage des Bundesministeriums für Gesundheit kundzumachen. Die kundgemachten Beträge bilden die Ausgangsbasis für die nächste Valorisierung.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40176714","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
@@ -798,6 +800,7 @@ zu entrichten haben.
 - 5. Probenahmen und Untersuchungen der Proben gemäß § 55 Abs. 1 Z 2 unter Berücksichtigung von § 61 Abs. 1 Z 1
 durch Verordnung festzusetzen.
 (5) Die Kosten der in mittelbarer Bundesverwaltung durchzuführenden Untersuchungen und Kontrollen gemäß Abs. 1 und der sich aus den Abschnitten 4 und 5 dieses Hauptstückes ergebenden damit im Zusammenhang stehenden Untersuchungen und Kontrollen sowie die Kosten der Aus- und Weiterbildung gemäß § 29 Abs. 1 und 2 Z 2 der amtlichen Tierärzte und amtlichen Fachassistenten sind vom Land zu tragen.
+(6) Gebühren gemäß Abs. 4 verändern sich jährlich mit Beginn eines jeden Kalenderjahres in dem Maß, das sich aus der Veränderung des Verbraucherpreisindex 2010 oder des an seine Stelle tretenden Index im Zeitraum von Juni des vorvergangenen Jahres bis Juni des der Valorisierung vorangegangenen Kalenderjahres ergibt, wenn die Indexerhöhung mehr als 2% beträgt. Ist dies nicht der Fall, ist diese Indexerhöhung im Folgejahr bzw. in den Folgejahren dafür, ob und in welcher Höhe eine Änderung gemäß dem ersten Satz eintritt, maßgeblich. Die sich ändernden Beträge sind von der Bundesministerin für Gesundheit auf volle 10 Cent kaufmännisch zu runden und auf der Homepage des Bundesministeriums für Gesundheit kundzumachen. Die kundgemachten Beträge bilden die Ausgangsbasis für die nächste Valorisierung.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40122318","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
@@ -814,7 +817,8 @@ durch Verordnung festzusetzen.
 <!-- {"label":"§ 66","id":"NOR40176715","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **Gebührentarif**
-§ 66. Für die Tätigkeiten der Agentur im Rahmen der amtlichen Kontrolle sind von dem Bundesminister für Gesundheit im Einvernehmen mit dem Bundesminister für Finanzen auf Vorschlag der Agentur mit Verordnung Gebühren nach Maßgabe eines Tarifs kostendeckend festzusetzen.
+§ 66. (1) Für die Tätigkeiten der Agentur im Rahmen der amtlichen Kontrolle sind von dem Bundesminister für Gesundheit im Einvernehmen mit dem Bundesminister für Finanzen auf Vorschlag der Agentur mit Verordnung Gebühren nach Maßgabe eines Tarifs kostendeckend festzusetzen.
+(2) Gebühren gemäß Abs. 1 verändern sich jährlich mit Beginn eines jeden Kalenderjahres in dem Maß, das sich aus der Veränderung des Verbraucherpreisindex 2010 oder des an seine Stelle tretenden Index im Zeitraum von Juni des vorvergangenen Jahres bis Juni des der Valorisierung vorangegangenen Kalenderjahres ergibt, wenn die Indexerhöhung mehr als 2% beträgt. Ist dies nicht der Fall, ist diese Indexerhöhung im Folgejahr bzw. in den Folgejahren dafür, ob und in welcher Höhe eine Änderung gemäß dem ersten Satz eintritt, maßgeblich. Die sich ändernden Beträge sind von der Bundesministerin für Gesundheit auf volle 10 Cent kaufmännisch zu runden und auf der Homepage des Bundesministeriums für Gesundheit kundzumachen. Die kundgemachten Beträge bilden die Ausgangsbasis für die nächste Valorisierung.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40106207","since":"2009-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
