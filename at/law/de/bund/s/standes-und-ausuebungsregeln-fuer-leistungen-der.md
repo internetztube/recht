@@ -13,10 +13,10 @@ language_status: "official"
 # Standes- und Ausübungsregeln für Leistungen der Personenbetreuung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40091388","since":"2007-10-15"} -->
+<!-- {"label":"§ 1","id":"NOR40176665","since":"2016-01-02","amended_by":"BGBl. II Nr. 396/2015"} -->
 
 **Ausübungsregeln**
-§ 1. (1) Gewerbetreibende, die das Gewerbe der Personenbetreuung ausüben, haben bei der Ausübung ihrer Tätigkeit das Wohl des zu Betreuenden zu achten und ihre berufliche Stellung nicht zur Erlangung persönlicher Vorteile zu missbrauchen wie zB durch die unaufgeforderte Vermittlung oder den unaufgeforderten Abschluss von Geschäften. Insbesondere ist ihnen untersagt, Leistungen ohne gleichwertige Gegenleistungen entgegenzunehmen.
+§ 1. (1) Gewerbetreibende, die das Gewerbe der Personenbetreuung ausüben, haben bei der Ausübung ihrer Tätigkeit auf das Wohl des zu Betreuenden zu achten und ihre berufliche Stellung nicht zur Erlangung persönlicher Vorteile zu missbrauchen wie zB durch die unaufgeforderte Vermittlung oder den unaufgeforderten Abschluss von Geschäften. Insbesondere ist ihnen untersagt, Leistungen ohne gleichwertige Gegenleistungen entgegenzunehmen.
 (2) Die in Abs. 1 genannten Gewerbetreibenden haben sich bei der Vornahme von Besorgungen für die zu betreuende Person an den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu orientieren.
 (3) Das Aufsuchen von Privatpersonen zum Zwecke des Sammelns von Bestellungen auf Leistungen des Personenbetreuungsgewerbes ist nur auf ausdrückliche, an den zur Ausübung des Betreuungsgewerbes berechtigten Gewerbetreibenden gerichtete Aufforderung gestattet. Die Entgegennahme von Bestellungen auf solche Leistungen ist nur in den Betriebsstätten oder anlässlich des gemäß dem vorherigen Satz zulässigen Aufsuchens gestattet.
 (4) Die erbrachten Leistungen sind ausreichend und regelmäßig zu dokumentieren und beiden Vertragsteilen sowie den Angehörigen der Gesundheitsberufe, die die betreute Person pflegen und behandeln zugänglich zu machen.
@@ -50,15 +50,6 @@ language_status: "official"
 - 3. Zahlungen entgegennehmen ohne hiezu ermächtigt zu sein oder
 - 4. ihnen anvertraute Gegenstände eigenmächtig zurückbehalten oder
 - 5. Empfehlungen ungeeigneter Personen als Betreuer abgeben.
-
-## § 5
-<!-- {"label":"§ 5","id":"NOR40091392","since":"2007-10-15"} -->
-
-**Ausübungsregeln für die Vermittlung von Leistungen der Personenbetreuung**
-§ 5. (1) Für die Vermittlung von Leistungen in der Personenbetreuung gilt § 1 Abs. 3 sinngemäß.
-(2) Vermittler von Leistungen der Personenbetreuung haben vor Abschluss des Vermittlungsvertrages über zulässige Inhalte von Leistungen der Personenbetreuung aufzuklären und den Preis für die Vermittlungstätigkeit anzugeben.
-(3) Der Vermittler hat in seiner Werbung auf seine Vermittlereigenschaft hinzuweisen und den Preis der Vermittlertätigkeit anzugeben.
-(4) Der Vermittlungsvertrag ist in schriftlicher Form abzuschließen und dem Vertragspartner abschriftlich auszufolgen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40176666","since":"2015-12-02","amended_by":"BGBl. II Nr. 396/2015"} -->
