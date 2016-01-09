@@ -147,7 +147,7 @@ language_status: "official"
 § 15. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40170262","since":"2015-05-28","amended_by":"BGBl. I Nr. 61/2015"} -->
+<!-- {"label":"Anl. 1","id":"NOR40173498","since":"2016-01-09","amended_by":"BGBl. I Nr. 105/2015"} -->
 
 **Anhang**
 Richtlinien und Verordnungen nach § 3:
@@ -160,7 +160,9 @@ Richtlinien und Verordnungen nach § 3:
 (Anm.: lit. f) aufgehoben durch BGBl. I Nr. 33/2014)
 - g) Richtlinie 1999/44/EG zu bestimmten Aspekten des Verbrauchsgüterkaufs und der Garantien für Verbrauchsgüter, ABl. Nr. L 171 vom 7. Juli 1999, S. 12;
 - h) Richtlinie 2000/31/EG über bestimmte rechtliche Aspekte der Dienste der Informationsgesellschaft, insbesondere des elektronischen Geschäftsverkehrs, im Binnenmarkt („Richtlinie über den elektronischen Geschäftsverkehr“), ABl. Nr. L 178 vom 17. Juli 2000, S. 1;
-- i) Richtlinie 2002/65/EG über den Fernabsatz von Finanzdienstleistungen an Verbraucher, ABl. Nr. L 271 vom 9. Oktober 2002, S 16.
+- i) Richtlinie 2002/65/EG über den Fernabsatz von Finanzdienstleistungen an Verbraucher, ABl. Nr. L 271 vom 9. Oktober 2002, S 16;
+- j) Artikel 13 der Richtlinie 2013/11/EU über die alternative Beilegung verbraucherrechtlicher Streitigkeiten und zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2009/22/EG (Richtlinie über alternative Streitbeilegung in Verbraucherangelegenheiten), ABl. Nr. L 165 vom 18. Juni 2013, S. 63;
+- k) Artikel 14 der Verordnung (EU) Nr. 524/2013 über die Online-Beilegung verbraucherrechtlicher Streitigkeiten und zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2009/22/EG (Verordnung über Online-Streitbeilegung in Verbraucherangelegenheiten), ABl. Nr. L 165 vom 18. Juni 2013, S. 1.
 2.
 - a) Verordnung (EG) Nr. 261/2004 über eine gemeinsame Regelung für Ausgleichs- und Unterstützungsleistungen für Fluggäste im Falle der Nichtbeförderung und bei Annullierung oder großer Verspätung von Flügen, ABl. Nr. L 46 vom 17. Februar 2004, S. 1.
 - b) Verordnung (EU) Nr. 1177/2010 über die Fahrgastrechte im See- und Binnenschiffsverkehr und zur Änderung der Verordnung (EG) Nr. 2006/2004, ABl. Nr. L 334 vom 17. Dezember 2010, S. 1;
