@@ -108,7 +108,7 @@ der durchführenden Stelle zur Verfügung zu stellen.
 (4) Eine Veröffentlichung als Bündler setzt das Vorliegen dieser Möglichkeiten sowie den erfolgreichen Abschluss eines Testlaufs zur Überprüfung der Schnittstelle (Übermittlung eines Musterdatensatzes an die durchführende Stelle) voraus. Liegen diese Möglichkeiten nicht mehr vor, erlischt die Anerkennung. Das Erlöschen der Anerkennung wird vom Bundesminister für Gesundheit in den „Amtlichen Veterinärnachrichten“ veröffentlicht.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40161981","since":"2014-04-15"} -->
+<!-- {"label":"§ 10","id":"NOR40178864","since":"2016-01-09","amended_by":"BGBl. II Nr. 5/2016"} -->
 
 **4. Abschnitt**
 **Schlussbestimmungen**
@@ -116,6 +116,7 @@ der durchführenden Stelle zur Verfügung zu stellen.
 § 10. (1) Diese Verordnung tritt mit 15. April 2014 in Kraft.
 (2) Die erstmalige Jahresmeldung nach § 6 hat bis zum 31. März 2015 für den Erfassungszeitraum 2014 zu erfolgen.
 (3) Die erstmalige Jahresmeldung nach § 7 hat bis zum 31. März 2016 für den Erfassungszeitraum 2015 zu erfolgen.
+(4) § 5 Abs. 2, § 6 Abs. 1, § 7 Abs. 1 und 2, § 9 Abs. 2, 3 und 3a sowie Anhang 2 in der Fassung BGBl. II Nr. 5/2016 treten mit 1. Jänner 2016 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40161982","since":"2014-04-15"} -->
