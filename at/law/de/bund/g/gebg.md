@@ -541,7 +541,7 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 32. Sind die Gebühren bescheidmäßig festzusetzen, so kann das Finanzamt nach der bei ihm erfolgten Gebührenanzeige auf Grund eines Antrages und nach Rechtsmittelverzicht des Gebührenschuldners den Bescheid mündlich erlassen; die Gebühr wird mit der Bekanntgabe des Bescheides fällig.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40166764","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 33","id":"NOR40173439","since":"2016-01-09","amended_by":"BGBl. I Nr. 105/2015"} -->
 
 § 33. Tarif der Gebühren für Rechtsgeschäfte.
 Tarifpost
@@ -549,12 +549,7 @@ Tarifpost
 (1) Annahmeverträge, das sind Verträge über die Annahme an Kindes statt, wenn der Wert des Vermögens des Annehmenden 22 000 Euro übersteigt, vom Wert des Vermögens 1 vH.
 (2) Gebührenfrei sind Annahmeverträge über die Annahme von Minderjährigen, von Stiefkindern und von eigenen unehelichen Kindern an Kindes statt.
 (3) Die Gebühr ermäßigt sich auf je 1/3 vH des Wertes des Vermögens bei Annahme einer zweiten und jeder weiteren Person an Kindes statt.
-Tarifpost 2
-**Advitalitätsverträge**
-(Anm.: aufgehoben durch Art. I Z 22 BG, BGBl. Nr. 48/1981)
-Tarifpost 3
-**Alimentationsverträge**
-(Anm.: aufgehoben durch Art. I Z 22 BG, BGBl. Nr. 48/1981)
+(Anm.: Tarifpost 2 und 3 aufgehoben durch BGBl. Nr. 48/1981)
 Tarifpost 4
 **Anweisungen**
 (1) Anweisungen, wodurch von dem Anweisenden einem Dritten eine Leistung an eine andere Person aufgetragen wird, vom Werte der Leistung ............................................................................. 2 v.H.
@@ -576,41 +571,29 @@ Tarifpost 5
 (5)
 - 1. Die Hundertsatzgebühr ist vom Bestandgeber, der im Inland einen Wohnsitz, den gewöhnlichen Aufenthalt, seine Geschäftsleitung oder seinen Sitz hat oder eine inländische Betriebsstätte unterhält, selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der Gebührenschuld zweitfolgenden Monats an das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel zu entrichten.
 - 2. Der Bundesminister für Finanzen kann mit Verordnung Ausnahmen von der Verpflichtung zur Selbstberechnung der Gebühr nach Z 1 für atypische oder gemischte Rechtsgeschäfte, für Rechtsgeschäfte, bei denen Leistungen von einem erst in Zukunft ermittelbaren Betrag abhängen, sowie für Bestandgeber, denen eine persönliche Befreiung von den Gebühren zukommt, bestimmen. Für Fälle, in denen die vom Bestandnehmer zu erbringenden Nebenleistungen in der über das Rechtsgeschäft errichteten Urkunde der Höhe nach nicht festgehalten sind, können weiters mit Verordnung des Bundesministers für Finanzen für Gruppen von Bestandobjekten Durchschnittssätze aufgestellt werden; diese sind auf Grund von Erfahrungen über die Höhe der bei der jeweiligen Gruppe von Bestandobjekten üblicherweise anfallenden Kosten festzusetzen.
-- ,3. Der Bestandgeber hat dem Finanzamt über die in einem Kalendermonat abgeschlossenen Bestandverträge eine Anmeldung unter Verwendung eines amtlichen Vordruckes bis zum Fälligkeitstag zu übermitteln, welche die für die Gebührenberechnung erforderlichen Angaben zu enthalten hat; dies gilt als Gebührenanzeige gemäß § 31. Auf den Urkunden ist ein Vermerk über die erfolgte Selbstberechnung anzubringen, der den berechneten Gebührenbetrag, das Datum des Tages der Selbstberechnung und die Unterschrift des Bestandgebers enthält. Eine Anmeldung kann unterbleiben, wenn die Gebührenschuld mit Verrechnungsweisung (§ 214 Abs. 4 BAO) im Wege von FinanzOnline bis zum Fälligkeitstag entrichtet wird.
+- 3. Der Bestandgeber hat dem Finanzamt über die in einem Kalendermonat abgeschlossenen Bestandverträge eine Anmeldung unter Verwendung eines amtlichen Vordruckes bis zum Fälligkeitstag zu übermitteln, welche die für die Gebührenberechnung erforderlichen Angaben zu enthalten hat; dies gilt als Gebührenanzeige gemäß § 31. Auf den Urkunden ist ein Vermerk über die erfolgte Selbstberechnung anzubringen, der den berechneten Gebührenbetrag, das Datum des Tages der Selbstberechnung und die Unterschrift des Bestandgebers enthält. Eine Anmeldung kann unterbleiben, wenn die Gebührenschuld mit Verrechnungsweisung (§ 214 Abs. 4 BAO) im Wege von FinanzOnline bis zum Fälligkeitstag entrichtet wird.
 - 4. Rechtsanwälte, Notare, Wirtschaftstreuhänder sowie Immobilienmakler und Immobilienverwalter im Sinne der Bestimmungen der Gewerbeordnung 1994, BGBl. Nr. 194, in der jeweils geltenden Fassung, (Parteienvertreter) und gemeinnützige Bauvereinigungen im Sinne der Bestimmungen des Wohnungsgemeinnützigkeitsgesetzes 1979, BGBl. Nr. 139, in der jeweils geltenden Fassung, sind befugt, innerhalb der in der Z 1 angeführten Frist die Gebühr für Rechtsgeschäfte gemäß § 33 Tarifpost 5 als Bevollmächtigte des Bestandgebers selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Selbstberechnung erfolgt, zweitfolgenden Monats an das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel zu entrichten. Im Übrigen ist § 3 Abs. 4a, 4b und 4c sinngemäß anzuwenden.
 - 5. Für Bestandgeber, zu deren Geschäftstätigkeit laufend der Abschluss von Rechtsgeschäften im Sinne dieser Tarifpost gehört, sind die Bestimmungen des § 3 Abs. 4a über die Führung von Aufschreibungen und die Entrichtung der Hundertsatzgebühr sowie die Bestimmungen des Abs. 4b sinngemäß anzuwenden.
-Tarifpost 6
-**Bodenzinsverträge**
-(Anm.: aufgehoben durch Art. I Z 22 BG, BGBl. Nr. 48/1981)
+(Anm.: Tarifpost 6 aufgehoben durch BGBl. Nr. 48/1981)
 Tarifpost 7
 **Bürgschaftserklärungen**
 (1) Bürgschaftserklärungen; der Bürgschaftserklärung steht die Erklärung gleich, durch die jemand einer Verbindlichkeit als Mitschuldner beitritt (§ 1347 ABGB), nach dem Werte der verbürgten Verbindlichkeit ........................................................................................................................... 1 vH.
 (2) Der Gebühr unterliegen nicht
 - 1. Bürgschaftserklärungen, die im Strafverfahren und überhaupt zur Sicherung allgemeiner Interessen außer dem öffentlichen Dienst oder einem Vertragsverhältnisse gegeben werden müssen.
 - 2. Bürgschaftserklärungen von Kreditinstituten an Körperschaften des öffentlichen Rechtes sowie an Eisenbahnunternehmungen, die dem öffentlichen Verkehre dienen.
-Tarifpost 8
-**Darlehensverträge**
-(Anm.: aufgehoben durch BGBl. I Nr. 111/2010)
+(Anm.: Tarifpost 8 aufgehoben durch BGBl. I Nr. 111/2010)
 Tarifpost 9
 **Dienstbarkeiten**
 Dienstbarkeiten, wenn jemandem der Titel zur Erwerbung einer Dienstbarkeit entgeltlich eingeräumt oder die entgeltliche Erwerbung von dem Verpflichteten bestätigt wird, von dem Werte des bedungenen Entgeltes .................................................................................................................................... 2 v.H.
-Tarifpost 10
-(Anm.: aufgehoben durch BGBl. Nr. 629/1994)
+(Anm.: Tarifpost 10 aufgehoben durch BGBl. Nr. 629/1994)
 Tarifpost 11
 **Ehepakte**
 (1) Ehepakte, das sind Verträge, die in Absicht auf die eheliche Verbindung geschlossen werden und diesen gleichzuhaltende Verträge eingetragener Partner, nach dem Wert……...1 v.H.
 (2) Als Wert ist das der Gütergemeinschaft bei Lebzeiten (§ 1233 ABGB.) unterzogene Vermögen anzunehmen. Wird durch einen solchen Vertrag das Eigentum (Miteigentum) einer unbeweglichen Sache übertragen, so finden die Bestimmungen des Grunderwerbsteuergesetzes Anwendung.
-Tarifpost 12
-(Anm.: aufgehoben durch BGBl. I Nr. 144/2001)
-Tarifpost 13
-**Erbpachtverträge, Erbzinsverträge,**
-(Anm.: aufgehoben durch Art. I Z 22 BG, BGBl. Nr. 48/1981.)
-Tarifpost 14
-(Anm.: aufgehoben durch BGBl. I Nr. 144/2001)
-Tarifpost 15
-(Anm.: aufgehoben durch BGBl. Nr. 629/1994)
-Tarifpost 16
-(Anm.: aufgehoben durch BGBl. Nr. 629/1994)
+(Anm.: Tarifpost 12 aufgehoben durch BGBl. I Nr. 144/2001)
+(Anm.: Tarifpost 13 aufgehoben durch Art. I Z 22 BG, BGBl. Nr. 48/1981.)
+(Anm.: Tarifpost 14 aufgehoben durch BGBl. I Nr. 144/2001)
+(Anm.: Tarifpost 15 und 16 aufgehoben durch BGBl. Nr. 629/1994)
 17 Glücksverträge
 (1) Glücksverträge, wodurch die Hoffnung eines noch ungewissen Vorteiles versprochen und angenommen wird:
 - 1. Im Inland abgeschlossene Wetten, die nicht dem GSpG unterliegen, wenn zumindest eine der am Rechtsgeschäft mitwirkenden Personen Unternehmer im Sinne des § 2 Abs. 2 GSpG ist, vom Wetteinsatz und, wenn die Wetteinsätze verschieden sind, vom höheren Wetteinsatz 2 vH;
@@ -625,9 +608,7 @@ Tarifpost 18
 **Hypothekarverschreibungen**
 (1) Hypothekarverschreibungen, wodurch zur Sicherstellung einer Verbindlichkeit eine Hypothek bestellt wird, nach dem Werte der Verbindlichkeit, für welche die Hypothek eingeräumt wird ........ 1 v.H.
 (2) Ist die Verbindlichkeit, für welche die Hypothek eingeräumt wird, unbestimmt und kann deren Betrag auch nicht annähernd festgesetzt werden, so hat sich die Gebühr nach dem Werte der Hypothek, soweit dieser nicht durch vorhergehende Hypothekarsicherstellungen erschöpft ist, zu richten.
-Tarifpost 19
-**Kreditverträge**
-(Anm.: aufgehoben durch BGBl. I Nr. 111/2010)
+(Anm.: Tarifpost 19 aufgehoben durch BGBl. I Nr. 111/2010)
 Tarifpost 20
 **Vergleiche (außergerichtliche)**
 (1) Vergleiche (außergerichtliche),
@@ -639,6 +620,7 @@ vom Gesamtwert der von jeder Partei übernommenen Leistungen.
 - 2. Vergleiche mit Versicherungsunternehmungen über Ansprüche aus Kranken- oder Schadensversicherungsverträgen;
 - 3. Vergleiche, die mit einem Sozialhilfeträger über Ersatzansprüche abgeschlossen werden;
 - 4. Vergleiche mit dem Bundesminister für Finanzen namens des Bundes über Ansprüche aus Haftungen nach dem Ausfuhrförderungsgesetz 1981.
+- 5. Vergleiche über Verbraucherstreitigkeiten, die vor einer AS-Stelle gemäß § 4 des Alternative-Streitbeilegung-Gesetzes, BGBl. Nr. 105/2015 (Anm.: richtig: BGBl. I Nr. 105/2015) geschlossen werden.
 Tarifpost 21
 **Zessionen**
 (1) Zessionen oder Abtretungen von Schuldforderungen oder anderen Rechten vom Entgelt . 0,8 v.H.
