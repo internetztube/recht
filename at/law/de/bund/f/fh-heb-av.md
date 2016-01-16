@@ -81,6 +81,11 @@ berücksichtigt.
 - 1. über eine mindestens einjährige facheinschlägige Berufserfahrung in einem für das jeweilige Praktikum relevanten Berufsfeld verfügen und
 - 2. pädagogisch geeignet sind.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR40178913","since":"2016-01-16","amended_by":"BGBl. II Nr. 11/2016"} -->
+
+§ 7. § 2 Abs. 1a und § 3 Abs. 3 Z 3 in der Fassung der Verordnung BGBl. II Nr. 11/2016 treten mit 18. Jänner 2016 in Kraft.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40073700","since":"2006-01-06"} -->
 
