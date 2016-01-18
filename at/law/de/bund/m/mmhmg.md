@@ -29,13 +29,15 @@ geregelt.
 (6) Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter. Die weibliche Form von „medizinischer Masseur“ lautet „medizinische Masseurin“. Die weibliche Form von „Heilmasseur“ lautet „Heilmasseurin“.
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40161809","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 1a","id":"NOR40179780","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Umsetzung von Unionsrecht**
 § 1a. Durch dieses Bundesgesetz werden
-- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/25/EU, ABl. Nr. L 158 vom 10.6.2013 S. 368;
-- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002, S. 6, zuletzt geändert durch den Beschluss Nr. 1/2012, ABl. Nr. L 103 vom 13.04.2012 S. 51;
+- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 305 vom 24.10.2014 S. 115;
+- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, zuletzt geändert durch den Beschluss Nr. 1/2015 des Gemischten Ausschusses, ABl. Nr. L 148 vom 13.06.2015 S. 38;
 - 3. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 4.4.2011 S. 45;
+- 4. die Durchführungsverordnung (EU) 2015/983 betreffend das Verfahren zur Ausstellung des Europäischen Berufsausweises und die Anwendung des Vorwarnmechanismus gemäß der Richtlinie 2005/36/EG, ABl. Nr. L 159 vom 25.06.2015 S. 27;
+- 5. die Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zuletzt geändert durch die Richtlinie 2014/67/EU, ABl. Nr. L 159 vom 28.5.2014 S. 11;
 in österreichisches Recht umgesetzt.
 
 ## § 2
@@ -159,14 +161,14 @@ so hat der medizinische Masseur unverzüglich Meldung an den Dienstgeber zu erst
 - 3. § 27 Abs. 5.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40161810","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 10","id":"NOR40179781","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Qualifikationsnachweis Medizinischer Masseur EWR**
-§ 10. (1) Der Bundesminister für Gesundheit hat Personen, denen von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis als medizinischer Masseur ausgestellt wurde, auf Antrag die Anerkennung als medizinischer Masseur zu erteilen.
+§ 10. (1) Der Bundesminister für Gesundheit hat Personen, denen von einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis als medizinischer Masseur ausgestellt wurde, auf Antrag die Anerkennung als medizinischer Masseur zu erteilen, sofern die erworbene Berufsqualifikation der österreichischen Ausbildung gleichwertig ist.
 (2) Einem Qualifikationsnachweis gemäß Abs. 1 gleichgestellt ist ein außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellter Ausbildungsnachweis als medizinischer Masseur (Drittlanddiplom), sofern sein Inhaber
 - 1. in einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft zur Berufsausübung als medizinischer Masseur berechtigt ist und
 - 2. eine Bescheinigung des Staates gemäß Z 1 darüber vorlegt, dass er drei Jahre den Beruf als medizinischer Masseur im Hoheitsgebiet dieses Staates ausgeübt hat.
-(3) und (4) (Anm.: aufgehoben durch BGBl. I Nr. 32/2014)
+(Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 32/2014)
 (5) Die Anerkennung ist an die Bedingung der erfolgreichen Absolvierung eines höchstens dreijährigen Anpassungslehrgangs oder einer Eignungsprüfung zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der österreichischen Ausbildung als medizinischer Masseur unterscheidet. Die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung steht dem Antragsteller zu.
 (6) Ein Anpassungslehrgang gemäß Abs. 5 ist die Berufsausübung als medizinischer Masseur in Österreich unter der Verantwortung eines qualifizierten Heilmasseurs, eines Angehörigen des physiotherapeutischen Dienstes oder eines entsprechend qualifizierten Arztes, hat mit einer Zusatzausbildung einherzugehen, sofern diese fachlich erforderlich ist, und ist zu bewerten.
 (7) Eine Eignungsprüfung gemäß Abs. 5 ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des Antragstellers betreffende Prüfung, mit der die Fähigkeit des Antragstellers, in Österreich den Beruf als medizinischer Masseur auszuüben, beurteilt wird.
@@ -175,14 +177,17 @@ so hat der medizinische Masseur unverzüglich Meldung an den Dienstgeber zu erst
 - 1. einen Nachweis der Staatsangehörigkeit,
 - 2. den Qualifikationsnachweis, den Nachweis über die Berufsberechtigung im Herkunftsstaat und gegebenenfalls den Nachweis über erworbene Berufserfahrung,
 - 3. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung,
-- 4. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit und
+- 4. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit,
+- 4a. eine Bescheinigung der zuständigen Behörde des Herkunftstaats, dass die Berufsausübung nicht vorübergehend oder endgültig untersagt wurde, und
 - 5. einen Nachweis eines Wohnsitzes oder Zustellungsbevollmächtigten in Österreich
 vorzulegen. Nachweise gemäß Z 3 und 4 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Über eine Änderung des Wohnsitzes oder des Zustellungsbevollmächtigten (Z 5) hat der Antragsteller die Behörde umgehend zu benachrichtigen.
-(10) Der Bundesminister für Gesundheit, Familie und Jugend hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Anerkennung hat innerhalb von vier Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
+(10) Der Bundesminister für Gesundheit, Familie und Jugend hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Anerkennung hat innerhalb von vier Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dienstleistungsgesetz, BGBl. I Nr. 100/2011, ist anzuwenden.
 (11) Werden im Rahmen des Verfahrens wesentliche Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation festgestellt, die gemäß Abs. 5 die Vorschreibung von Ausgleichmaßnahmen erfordern, ist der Antragsteller berechtigt, bis zum Nachholen der fehlenden Ausbildungsinhalte ein Aussetzen des Verfahrens zu beantragen. Das Verfahren ist auf Antrag fortzusetzen. Bei einer Aussetzung des Verfahrens von länger als sechs Monaten sind bei Antragstellung auf Fortsetzung des Verfahrens zusätzlich zu den ergänzenden Qualifikationsnachweisen und Nachweisen über Berufserfahrung
 - 1. neue Nachweise gemäß Abs. 9 Z 3 und 4 und
 - 2. bei Änderungen aktualisierte Nachweise gemäß Abs. 9 Z 1 und 5
 vorzulegen. Unterbleibt ein Antrag auf Fortsetzung des Verfahrens, ist das Anerkennungsverfahren nach Ablauf von zwei Jahren ab Einbringung des Aussetzungsantrags ohne weiteres Verfahren formlos einzustellen.
+(12) Sofern im Rahmen des Verfahrens festgestellt wird, dass der Antragsteller gefälschte Berufsqualifikationsnachweise verwendet hat, hat der Bundesminister für Gesundheit die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger gerichtlicher Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der Berufsangehörige schriftlich zu unterrichten, der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
+(13) Der Bundesminister für Gesundheit hat im Rahmen der Anwendung der Richtlinie 2005/36/EG mit den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft zusammenzuarbeiten, Amtshilfe zu leisten und die erforderlichen Auskünfte unter Sicherstellung der Vertraulichkeit der ausgetauschten Informationen, insbesondere im Wege des Binnenmarktinformationssystems (IMI) im Sinne der IMI-Verordnung, einzuholen und zu erteilen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40097324","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -243,7 +248,7 @@ gelten die Regelungen über die Ausbildung zum medizinischen Masseur.
 erfolgen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40150047","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 15","id":"NOR40179782","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Entziehung der Berufsberechtigung als medizinischer Masseur**
 § 15. (1) Die auf Grund
@@ -255,10 +260,10 @@ eines medizinischen Masseurs zuständige Bezirksverwaltungsbehörde hat die Bere
 - 1. die Voraussetzungen gemäß § 8 Abs. 1 vorliegen und
 - 2. gegen die Wiederaufnahme der Berufsausübung keine Bedenken bestehen,
 ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gemäß Abs. 1 entzogen wurde, durch die auf Grund des Hauptwohnsitzes, dann auf Grund des in Aussicht genommenen Dienstortes zuständige Bezirksverwaltungsbehörde wieder zu erteilen. Die eingezogenen Urkunden sind wieder auszufolgen sowie die Landeshauptmänner und der Bundesminister für soziale Sicherheit und Generationen zu benachrichtigen.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
+(4) Der Bundesminister für Gesundheit hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die Entziehung der Berufsberechtigung gemäß Abs. 1 bzw. über die Wiedererteilung gemäß Abs. 3 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der Berufsangehörige schriftlich zu unterrichten, der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40150048","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 16","id":"NOR40179783","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Einschränkung der Berufsberechtigung als medizinischer Masseur**
 § 16. (1) Die auf Grund
@@ -266,7 +271,7 @@ ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gem
 - 2. dann des Dienstortes
 eines medizinischen Masseurs zuständige Bezirksverwaltungsbehörde hat die Berechtigung zur Berufsausübung auf die Durchführung von klassischer Massage und von Spezialmassagen zu Heilzwecken nach ärztlicher Anordnung unter Anleitung und Aufsicht eines Arztes oder eines Angehörigen des physiotherapeutischen Dienstes einzuschränken, wenn ein medizinischer Masseur erblindet und die sonstigen Voraussetzungen gemäß § 8 Abs. 1 erfüllt sind.
 (2) Von der Einschränkung sind die Landeshauptmänner und der Bundesminister für soziale Sicherheit und Generationen durch die Bezirksverwaltungsbehörde zu benachrichtigen.
-(3) § 15 Abs. 3 ist anzuwenden.
+(3) § 15 Abs. 3 und 4 ist anzuwenden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40037427","since":"2003-04-01"} -->
@@ -518,20 +523,20 @@ zu informieren. Dabei ist sicherzustellen, dass in jedem Fall die der behandelte
 § 38. Als Qualifikationsnachweis gemäß § 36 Z 4 gilt ein Zeugnis gemäß § 54 Abs. 2.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40161813","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 39","id":"NOR40179784","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Qualifikationsnachweis Heilmasseur EWR**
 § 39. (1) Der Bundesminister für Gesundheit hat Personen, denen von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis als Heilmasseur ausgestellt wurde, auf Antrag die Anerkennung als Heilmasseur zu erteilen.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 32/2014)
-(3) § 10 Abs. 2 und 5 bis 11 ist anzuwenden.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 32/2014)
+(3) § 10 Abs. 2 und 5 bis 13 ist anzuwenden.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40161814","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 40","id":"NOR40179785","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Lehraufgaben EWR**
 § 40. (1) Der Bundesminister für Gesundheit hat Personen, denen von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis für Lehraufgaben in der medizinischen Massage ausgestellt wurde, auf Antrag die Berechtigung zur Durchführung von Lehraufgaben zu erteilen. Voraussetzung für eine Anerkennung ist eine Berufsberechtigung als Heilmasseur.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 32/2014)
-(3) § 10 Abs. 2 und 5 bis 11 ist anzuwenden.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 32/2014)
+(3) § 10 Abs. 2 und 5 bis 13 ist anzuwenden.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40097328","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -632,14 +637,15 @@ erfolgen.
 (7) Kommt bei der Überprüfung gemäß Abs. 6 zu Tage, dass Missstände vorliegen, die für das Leben oder die Gesundheit von Patienten eine Gefahr mit sich bringen können, ist die Sperre des Berufssitzes bis zur Behebung dieser Missstände durch die Bezirksverwaltungsbehörde zu verfügen.
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR40150051","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 46a","id":"NOR40179786","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Vorübergehende Erbringung von Dienstleistungen**
 § 46a. (1) Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die den Beruf als Heilmasseur in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft rechtmäßig ausüben, sind berechtigt, von ihrem ausländischen Berufssitz oder Dienstort aus im Rahmen des Dienstleistungsverkehrs vorübergehend Dienstleistungen als Heilmasseur in Österreich zu erbringen.
 (2) Vor der erstmaligen Erbringung einer vorübergehenden Dienstleistung als Heilmasseur in Österreich, die einen vorübergehenden Aufenthalt im Bundesgebiet erfordert, hat der Dienstleistungserbringer dem Landeshauptmann jenes Bundeslandes, in dem die Dienstleistung erbracht werden soll, unter Beifügung folgender Urkunden schriftlich Meldung zu erstatten:
 - 1. Nachweis über die Staatsangehörigkeit,
-- 2. Bescheinigung der zuständigen Behörde des Heimat- oder Herkunftsstaats, aus der hervorgeht, dass der Dienstleistungserbringer den Beruf als Heilmasseur rechtmäßig ausübt und dass ihm die Berufsausübung zum Zeitpunkt der Vorlage der Bescheinigung nicht, auch nicht vorübergehend, untersagt ist, und
-- 3. Qualifikationsnachweis gemäß § 39.
+- 2. Bescheinigung der zuständigen Behörde des Heimat- oder Herkunftsstaats, aus der hervorgeht, dass der Dienstleistungserbringer den Beruf als Heilmasseur rechtmäßig ausübt und dass ihm die Berufsausübung zum Zeitpunkt der Vorlage der Bescheinigung nicht, auch nicht vorübergehend, untersagt ist,
+- 3. Qualifikationsnachweis gemäß § 39,
+- 4. Erklärung über die für die Berufsausübung in Österreich erforderlichen Kenntnisse der deutschen Sprache.
 (3) Die Meldung gemäß Abs. 2 ist einmal jährlich zu erneuern, wenn der Dienstleistungserbringer beabsichtigt, während des betreffenden Jahres vorübergehend Dienstleistungen als Heilmasseur zu erbringen. Bei wesentlichen Änderungen gegenüber dem in den Urkunden gemäß Abs. 2 Z 1 bis 3 bescheinigten Sachverhalt sind die entsprechenden ergänzenden Urkunden vorzulegen.
 (4) Vor Aufnahme der vorübergehenden Dienstleistung hat der Landeshauptmann zur Verhinderung einer schwerwiegenden Beeinträchtigung der Gesundheit des Dienstleistungsempfängers auf Grund mangelnder Berufsqualifikation des Dienstleistungserbringers dessen Qualifikation nachzuprüfen.
 (5) Der Landeshauptmann hat innerhalb eines Monats nach vollständiger Meldung gemäß Abs. 2 den Dienstleistungserbringer über die Entscheidung betreffend die Nachprüfung der Berufsqualifikation gemäß Abs. 4 und deren Ergebnis bzw. bei Verzögerung der Entscheidung über die Gründe für die Verzögerung sowie über den Zeitplan für die Entscheidung zu unterrichten. Die Entscheidung betreffend die Nachprüfung gemäß Abs. 4 hat spätestens innerhalb von zwei Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
@@ -653,7 +659,7 @@ erfolgen.
 - 2. ihm die Berechtigung zur Berufsausübung zum Zeitpunkt der Ausstellung der Bescheinigung nicht entzogen ist.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40150052","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 47","id":"NOR40179787","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Entziehung der Berufsberechtigung als Heilmasseur**
 § 47. (1) Die auf Grund
@@ -668,10 +674,10 @@ einzuziehen sowie die Landeshauptmänner und der Bundesminister für soziale Sic
 - 1. die Voraussetzungen gemäß § 36 vorliegen und
 - 2. gegen die Wiederaufnahme der Berufsausübung keine Bedenken bestehen,
 ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gemäß Abs. 1 entzogen wurde, durch die auf Grund des Wohnsitzes zuständige Bezirksverwaltungsbehörde wieder zu erteilen. Die eingezogenen Urkunden sind wieder auszufolgen sowie die Landeshauptmänner und der Bundesminister für soziale Sicherheit und Generationen zu benachrichtigen.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
+(4) Der Bundesminister für Gesundheit hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die Entziehung der Berufsberechtigung gemäß Abs. 1 bzw. über die Wiedererteilung gemäß Abs. 3 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der Berufsangehörige schriftlich zu unterrichten, der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40150053","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 48","id":"NOR40179788","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Einschränkung der Berufsberechtigung als Heilmasseur**
 § 48. (1) Die auf Grund
@@ -679,7 +685,7 @@ ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gem
 - 2. des Hauptwohnsitzes eines im Dienstverhältnis tätigen Heilmasseurs
 zuständige Bezirksverwaltungsbehörde hat die Berechtigung zur Berufsausübung auf die eigenverantwortliche Durchführung von klassischer Massage und von Spezialmassagen zu Heilzwecken nach ärztlicher Anordnung einzuschränken, wenn ein Heilmasseur erblindet und die sonstigen Voraussetzungen gemäß § 36 erfüllt sind.
 (2) Von der Einschränkung sind die Landeshauptmänner und der Bundesminister für soziale Sicherheit und Generationen durch die Bezirksverwaltungsbehörde zu benachrichtigen.
-(3) § 47 Abs. 3 ist anzuwenden.
+(3) § 47 Abs. 3 und 4 ist anzuwenden.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40037459","since":"2003-04-01"} -->
@@ -875,7 +881,7 @@ ist verboten.
 (4) Heilmasseure mit einer Berechtigung gemäß Abs. 1, 2 oder 2a dürfen die entsprechenden Spezialqualifikationen nach ärztlicher Anordnung eigenverantwortlich durchführen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40168335","since":"2015-09-01","amended_by":"BGBl. I Nr. 33/2015"} -->
+<!-- {"label":"§ 63","id":"NOR40179789","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Spezialqualifikationen – EWR**
 § 63. (1) Der Bundesminister für Gesundheit hat Personen, denen von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis in der Elektrotherapie, in der Hydro- und Balneotherapie oder in der Basismobilisation ausgestellt wurde, auf Antrag die Berechtigung zur Durchführung
@@ -883,8 +889,13 @@ ist verboten.
 - 2. der Spezialqualifikation Hydro- und Balneotherapie oder
 - 3. der Spezialqualifikation Basismobilisation
 zu erteilen. Voraussetzung für eine Anerkennung gemäß Z 1 bis 3 ist eine Berufsberechtigung als medizinischer Masseur oder als Heilmasseur.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 32/2014)
-(3) § 10 Abs. 2 und 5 bis 11 ist anzuwenden.
+(2) Der Bundesminister für Gesundheit hat auf entsprechenden Antrag im Einzelfall Personen, die in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft einen Qualifikationsnachweis in einer Spezialqualifikation gemäß § 60 ohne Qualifikation als medizinischer Masseur oder Heilmasseur erworben haben und in diesem Staat ohne Einschränkung zur Ausübung der beruflichen Tätigkeit der entsprechenden Spezialqualifikation qualifiziert sind, einen partiellen Zugang zu der entsprechenden Spezialqualifikation zu gewähren, wenn folgende Bedingungen erfüllt sind:
+- 1. die Unterschiede zwischen der rechtmäßig ausgeübten Berufstätigkeit im Herkunftsmitgliedstaat und des medizinischen Masseurs einschließlich der entsprechenden Spezialqualifikation nach diesem Bundesgesetz sind so groß, dass die Anwendung von Ausgleichsmaßnahmen der Anforderung an den Antragsteller gleichkäme, das vollständige Ausbildungsprogramm des medizinischen Masseurs in Österreich zu durchlaufen;
+- 2. dem partiellen Zugang stehen keine zwingenden Gründe des Allgemeininteresses entgegen.
+(2a) Personen, denen gemäß Abs. 2 ein partieller Zugang gewährt wurde, haben
+- 1. ihren Beruf unter der Berufsbezeichnung ihres Herkunftsmitgliedstaats sowie erforderlichenfalls zusätzlich unter der im Anerkennungsbescheid festgelegten deutschsprachigen Bezeichnung auszuüben und
+- 2. die betroffenen Patienten, die Dienstgeber bzw. die Dienstleistungsempfänger eindeutig über den Umfang ihrer beruflichen Tätigkeiten zu informieren.
+(3) § 10 Abs. 2 und 5 bis 13 ist anzuwenden.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40097333","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
