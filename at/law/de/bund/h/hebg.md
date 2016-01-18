@@ -215,30 +215,31 @@ zu enthalten.
 Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssicherung und Akkreditierung Austria im Rahmen der kontinuierlichen begleitenden Aufsicht über akkreditierte Fachhochschul-Bachelorstudiengänge mit der Evaluierung der Einhaltung der in der Verordnung gemäß Abs. 3 festgelegten Anforderungen zu beauftragen (§ 3 Abs. 3 Z 5 und 8 Hochschul-Qualitätssicherungsgesetz-HS-QSG, BGBl. I Nr. 74/2011). Bei der Evaluierung sind zwei von der Bundesministerin / vom Bundesminister für Gesundheit nominierte Sachverständige beizuziehen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40156288","since":"2014-01-01","amended_by":"BGBl. I Nr. 197/2013"} -->
+<!-- {"label":"§ 12","id":"NOR40179711","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Qualifikationsnachweis – EWR**
 § 12. (1) Folgende Qualifikationsnachweise, die von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind als Qualifikationsnachweis der Hebamme nach den Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen anzuerkennen:
 - 1. Ausbildungsnachweise der Hebamme gemäß Anhang V Nummer 5.5.2. der Richtlinie 2005/36/EG, die den Modalitäten des Artikels 41 der Richtlinie entsprechen;
 - 2. Ausbildungsnachweise der Hebamme einschließlich einer Bescheinigung gemäß Artikel 23 Abs. 1, 2, 3, 4, 5 oder 6 oder Artikel 43 Abs. 1 oder 2 der Richtlinie 2005/36/EG;
-- 3. polnische bzw. rumänische Ausbildungsnachweise der Hebamme einschließlich einer Bescheinigung gemäß Artikel 43 Abs. 3 oder 4 bzw. Artikel 43a der Richtlinie 2005/36/EG;
+- 3. polnische bzw. rumänische Ausbildungsnachweise der Hebamme einschließlich einer Bescheinigung gemäß Artikel 43 Abs. 4 bzw. Artikel 43a der Richtlinie 2005/36/EG;
 - 4. Ausbildungsnachweise der Hebamme gemäß Artikel 10 lit. b der Richtlinie 2005/36/EG;
 - 5. außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellte Ausbildungsnachweise der Hebamme (Drittlanddiplome) einschließlich einer Bescheinigung gemäß Artikel 3 Abs. 3 der Richtlinie 2005/36/EG.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 197/2013)
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 197/2013)
 (3) Die Bundesministerin/Der Bundesminister für Gesundheit, Familie und Jugend hat durch Verordnung nähere Bestimmungen über die gemäß Abs. 1 Z 1 bis 5 anzuerkennenden Qualifikationsnachweise festzulegen.
 (4) Das Österreichische Hebammengremium hat Personen, denen ein Qualifikationsnachweis gemäß Abs. 1 ausgestellt wurde, auf Antrag die Zulassung zur Berufsausübung als Hebamme zu erteilen.
 (5) Die Antragstellerin/Der Antragsteller hat
 - 1. einen Nachweis der Staatsangehörigkeit,
 - 2. den Qualifikationsnachweis, den Nachweis über die Berufsberechtigung im Herkunftsstaat und gegebenenfalls den Nachweis über erworbene Berufserfahrung,
 - 3. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung,
-- 4. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit und
+- 4. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit,
+- 4a. eine Bescheinigung der zuständigen Behörde des Herkunftstaats, dass die Berufsausübung nicht vorübergehend oder endgültig untersagt wurde, und
 - 5. einen Nachweis eines Wohnsitzes oder einer/eines Zustellungsbevollmächtigten in Österreich
 vorzulegen. Nachweise gemäß Z 3 und 4 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Über eine Änderung des Wohnsitzes oder des Zustellungsbevollmächtigten (Z 5) hat die Antragstellerin/der Antragsteller die Behörde umgehend zu benachrichtigen.
 (6) Das Österreichische Hebammengremium hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Zulassung zur Berufsausübung hat
 - 1. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG eine automatische Anerkennung vorgesehen ist (Abs. 1 Z 1 bis 3) innerhalb von drei Monaten und
 - 2. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG keine automatische Anerkennung vorgesehen ist (Abs. 1 Z 4 und 5), innerhalb von vier Monaten
-nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
-(7) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
+nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dienstleistungsgesetz, BGBl. I Nr. 100/2011, ist anzuwenden.
+(7) Sofern im Rahmen des Verfahrens festgestellt wird, dass die Antragstellerin/der Antragsteller gefälschte Berufsqualifikationsnachweise verwendet hat, hat das Österreichische Hebammengremium die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger gerichtlicher Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist die/der Berufsangehörige schriftlich zu unterrichten, die/der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40129999","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
@@ -299,14 +300,15 @@ erfolgen.
 § 20. Im Zusammenhang mit der freiberuflichen Berufsausübung ist eine dem beruflichen Ansehen abträgliche, insbesondere jede vergleichende, diskriminierende, unsachliche oder marktschreierische Anpreisung oder Werbung verboten.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40150036","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 21","id":"NOR40179712","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
-**Vorübergehende freiberufliche Berufsausübung - EWR**
+**Vorübergehende freiberufliche Berufsausübung – EWR**
 § 21. (1) Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die den Hebammenberuf in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft rechtmäßig ausüben, sind berechtigt, von ihrem ausländischen Berufssitz oder Dienstort aus im Rahmen des Dienstleistungsverkehrs vorübergehend Dienstleistungen der Hebamme in Österreich ohne Eintragung in das Hebammenregister zu erbringen.
 (2) Vor der erstmaligen Erbringung einer vorübergehenden Dienstleistung als Hebamme in Österreich, die einen vorübergehenden Aufenthalt im Bundesgebiet erfordert, hat die Dienstleistungserbringerin/der Dienstleistungserbringer dem Österreichischen Hebammengremium unter Beifügung folgender Urkunden schriftlich Meldung zu erstatten:
 - 1. Nachweis über die Staatsangehörigkeit,
-- 2. Bescheinigung der zuständigen Behörde des Heimat- oder Herkunftsstaats, aus der hervorgeht, dass die Dienstleistungserbringerin/der Dienstleistungserbringer den Hebammenberuf rechtmäßig ausübt und dass ihr/ihm die Berufsausübung zum Zeitpunkt der Vorlage der Bescheinigung nicht, auch nicht vorübergehend, untersagt ist, und
-- 3. Qualifikationsnachweis gemäß § 12.
+- 2. Bescheinigung der zuständigen Behörde des Heimat- oder Herkunftsstaats, aus der hervorgeht, dass die Dienstleistungserbringerin/der Dienstleistungserbringer den Hebammenberuf rechtmäßig ausübt und dass ihr/ihm die Berufsausübung zum Zeitpunkt der Vorlage der Bescheinigung nicht, auch nicht vorübergehend, untersagt ist,
+- 3. Qualifikationsnachweis gemäß § 12,
+- 4. Erklärung über die für die Berufsausübung in Österreich erforderlichen Kenntnisse der deutschen Sprache.
 (3) Die Meldung gemäß Abs. 2 ist einmal jährlich zu erneuern, wenn die Dienstleistungserbringerin/der Dienstleistungserbringer beabsichtigt, während des betreffenden Jahres vorübergehend Dienstleistungen als Hebamme zu erbringen. Bei wesentlichen Änderungen gegenüber dem in den Urkunden gemäß Abs. 2 Z 1 bis 3 bescheinigten Sachverhalt sind die entsprechenden ergänzenden Urkunden vorzulegen.
 (4) Legt eine Dienstleistungserbringerin/ein Dienstleistungserbringer bei der Meldung gemäß Abs. 2 einen Qualifikationsnachweis gemäß § 12 Abs. 1 Z 4 oder 5 vor, hat das Österreichische Hebammengremium vor Aufnahme der vorübergehenden Dienstleistung zur Verhinderung einer schwerwiegenden Beeinträchtigung der Gesundheit der Dienstleistungsempfängerin auf Grund mangelnder Berufsqualifikation der Dienstleistungserbringerin/des Dienstleistungserbringers deren/dessen Qualifikation nachzuprüfen.
 (5) Das Österreichische Hebammengremium hat innerhalb eines Monats nach vollständiger Meldung gemäß Abs. 2 die Dienstleistungserbringerin/den Dienstleistungserbringer über die Entscheidung betreffend die Nachprüfung der Berufsqualifikation gemäß Abs. 4 und deren Ergebnis bzw. bei Verzögerung der Entscheidung über die Gründe für die Verzögerung sowie über den Zeitplan für die Entscheidung zu unterrichten. Die Entscheidung betreffend die Nachprüfung gemäß Abs. 4 hat spätestens innerhalb von zwei Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
@@ -323,7 +325,7 @@ aufgenommen werden.
 - 2. ihr/ihm die Berechtigung zur Berufsausübung zum Zeitpunkt der Ausstellung der Bescheinigung nicht zurückgenommen ist.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40156290","since":"2014-01-01","amended_by":"BGBl. I Nr. 197/2013"} -->
+<!-- {"label":"§ 22","id":"NOR40179713","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Entziehung der Berufsberechtigung**
 § 22. (1) Das Österreichische Hebammengremium hat die Berechtigung zur Berufsausübung zu entziehen, wenn
@@ -334,9 +336,10 @@ aufgenommen werden.
 - 2. der Hebammenausweis einzuziehen und
 - 3. die/der örtlich zuständige Landeshauptfrau/-mann hievon zu verständigen.
 (3) Eine Person, der die Berechtigung zur Berufsausübung gemäß Abs. 1 entzogen worden ist, kann sich neuerlich zur Eintragung in das Hebammenregister gemäß § 42a anmelden, sobald das Vorliegen der Berufsausübungserfordernisse nachgewiesen werden kann. Anlässlich der Eintragung ist der Hebammenausweis wieder auszufolgen.
+(4) Das Österreichische Hebammengremium hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die Entziehung der Berufsberechtigung gemäß Abs. 1 bzw. über die Wiederanmeldung gemäß Abs. 2 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist die/der Berufsangehörige schriftlich zu unterrichten, die/der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40156298","since":"2014-01-01","amended_by":"BGBl. I Nr. 197/2013"} -->
+<!-- {"label":"§ 22a","id":"NOR40179714","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Vorläufige Untersagung der Berufsausübung**
 § 22a. (1) Die/Der Landeshauptfrau/-mann hat Hebammen, gegen die
@@ -357,6 +360,7 @@ in Kenntnis zu setzen.
 unverzüglich bekanntzugeben, soweit Hebammen hievon betroffen sind. Gleiches gilt für die Staatsanwaltschaften in Bezug auf die Einleitung und Beendigung eines Ermittlungsverfahrens gegen eine Hebamme als Beschuldigte (§ 48 Abs. 1 Z 1 StPO).
 (5) Vor einer Untersagung gemäß Abs. 1 oder 2 ist das Österreichische Hebammengremium und bei Hebammen, die ihren Beruf im Rahmen eines Dienstverhältnisses ausüben, auch die vorgesetzte Dienststelle zu hören. Die Untersagung ist dem Österreichischen Hebammengremium sowie der/dem Dienstgeberin/Dienstgeber in jedem Falle mitzuteilen.
 (6) Gegen eine Untersagung gemäß Abs. 1 oder 2 steht der/dem Betroffenen sowie dem Österreichischen Hebammengremium die Beschwerde an das Verwaltungsgericht des Landes offen. Die Beschwerde hat keine aufschiebende Wirkung.
+(7) Die/Der Landeshauptfrau/-mann hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die vorläufige Untersagung gemäß Abs. 1 und 2 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach der Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist die/der Berufsangehörige schriftlich zu unterrichten, die/der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40156291","since":"2013-09-27","amended_by":"BGBl. I Nr. 197/2013"} -->
@@ -420,7 +424,7 @@ wahrzunehmen.
 - 2. öffentliche Daten seiner Mitglieder zu übermitteln.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40156293","since":"2013-10-25","amended_by":"BGBl. I Nr. 197/2013"} -->
+<!-- {"label":"§ 41","id":"NOR40179716","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Informationsrechte und -pflichten**
 § 41. (1) Die Behörden, Kammern und sonstige zur Vertretung von Standesinteressen berufenen Körperschaften öffentlichen Rechts sowie die Träger der Sozialversicherung haben innerhalb ihres Wirkungsbereiches dem Österreichischen Hebammengremium auf Verlangen die zur Erfüllung seiner Obliegenheiten erforderlichen Auskünfte zu erteilen und es in seiner Wirksamkeit zu unterstützen. Das Österreichische Hebammengremium ist gegenüber diesen Einrichtungen zu
@@ -435,10 +439,10 @@ ein Mitglied zu verständigen.
 - 2. von der Einleitung, Fortsetzung und dem Ausgang von Verfahren über die Bestellung einer/eines Sachwalterin/Sachwalters für
 ein Mitglied zu verständigen und ihm eine Ausfertigung des rechtskräftigen Urteils bzw. Beschlusses zu übersenden.
 (5) Die Verwaltungsbehörden sind, soweit es sich um im Zusammenhang mit der Ausübung des Hebammenberufs stehende Verwaltungsübertretungen handelt, verpflichtet, das Österreichische Hebammengremium von der Einleitung und Beendigung eines Verwaltungsstrafverfahrens gegen ein Mitglied zu verständigen und ihm eine Ausfertigung des rechtskräftigen Straferkenntnisses zu übersenden.
-(6) Das Österreichische Hebammengremium hat innerhalb seines Wirkungsbereichs den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft die zur Anwendung
+(6) Das Österreichische Hebammengremium hat innerhalb seines Wirkungsbereichs im Rahmen der Anwendung der
 - 1. der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen sowie
 - 2. der Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung
-erforderlichen Auskünfte gemäß Abs. 7, insbesondere im Wege des Binnenmarktinformationssystems (IMI), zu erteilen.
+mit den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft zusammenzuarbeiten, Amtshilfe zu leisten und die erforderlichen Auskünfte gemäß Abs. 7, insbesondere im Wege des Binnenmarktinformationssystems (IMI) im Sinne der Verordnung (EU) Nr. 1024/2012 („IMI-Verordnung“) einzuholen und zu erteilen.
 (7) Die Auskunftspflicht gemäß Abs. 6 umfasst Informationen betreffend Hebammen,
 - 1. die in Österreich in das Hebammenregister eingetragen sind oder waren, insbesondere über das Vorliegen von strafrechtlichen oder verwaltungsstrafrechtlichen Maßnahmen oder sonstige schwerwiegende, genau bestimmte Sachverhalte, die sich auf die Ausübung des Hebammenberufs auswirken könnten, und
 - 2. die in Österreich den Hebammenberuf ausüben und in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft vorübergehend Dienstleistungen als Hebamme erbringen wollen, über die Rechtmäßigkeit der Berufsausübung der/des Berufsangehörigen in Österreich sowie über die Tatsache, dass keine berufsbezogenen strafrechtlichen Sanktionen vorliegen.
@@ -716,15 +720,15 @@ Der Einhebungsmodus ist in der Beitragsordnung des Österreichischen Hebammengre
 (3) Ergänzungsausbildungen, die gemäß § 14 Abs. 6 in der Fassung vor der Novelle BGBl. I Nr. 57/2008 im Rahmen der Nostrifikation vorgeschrieben wurden, dürfen nach der vor diesem Zeitpunkt geltenden Rechtslage absolviert werden und sind bis spätestens 31. Dezember 2010 abzuschließen.
 
 ## § 61b
-<!-- {"label":"§ 61b","id":"NOR40156301","since":"2013-10-25","amended_by":"BGBl. I Nr. 197/2013"} -->
+<!-- {"label":"§ 61b","id":"NOR40179717","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Umsetzung von Unionsrecht**
 § 61b. Durch dieses Bundesgesetz werden
-- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008 zur Anpassung einiger Rechtsakte, für die das Verfahren des Artikel 251 des Vertrags gilt, an den Beschluss 1999/468/EG des Rates in Bezug auf das Regelungsverfahren mit Kontrolle, ABl. Nr. L 311 vom 21.11.2008 S. 1;
-- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, BGBl. III Nr. 133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei als Vertragsparteien infolge ihres Beitritts zur Europäischen Union, ABl. Nr. L 89 vom 28.03.2006 S. 30, BGBl. III Nr. 162/2006;
+- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 305 vom 24.10.2014 S. 115;
+- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, zuletzt geändert durch den Beschluss Nr. 1/2015 des Gemischten Ausschusses, ABl. Nr. L 148 vom 13.06.2015 S. 38;
 - 3. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 04.04.2011 S. 45;
-- 4. (Anm.: aufgehoben durch BGBl. I Nr. 197/2013)
-- 5. (Anm.: aufgehoben durch BGBl. I Nr. 197/2013)
+- 4. die Durchführungsverordnung (EU) 2015/983 betreffend das Verfahren zur Ausstellung des Europäischen Berufsausweises und die Anwendung des Vorwarnmechanismus gemäß der Richtlinie 2005/36/EG, ABl. Nr. L 159 vom 25.06.2015 S. 27;
+- 5. die Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zuletzt geändert durch die Richtlinie 2014/67/EU, ABl. Nr. L 159 vom 28.5.2014 S. 11;
 in österreichisches Recht umgesetzt.
 
 ## § 61c
