@@ -2606,10 +2606,10 @@ Es beträgt:
 (6) § 175 ist auf Staatsanwälte, die auf Planstellen im Bundesministerium für Justiz ernannt sind, nicht anzuwenden.
 
 ## § 206
-<!-- {"label":"§ 206","id":"NOR40171963","since":"2015-07-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 206","id":"NOR40185753","since":"2016-01-18","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Ergänzende Bestimmungen**
-§ 206. Im Übrigen ist der Allgemeine Teil des BDG 1979 mit Ausnahme des 5. Unterabschnitts und 5a. Unterabschnitts des 6. Abschnitts, des 7. und des 8. Abschnitts sinngemäß anzuwenden. Nicht anzuwenden sind die §§ 4, 4a, 22, 43, 43a, 53a, 65 und 78e BDG 1979.
+§ 206. Im Übrigen ist der Allgemeine Teil des BDG 1979 mit Ausnahme des 5. Unterabschnitts und 5a. Unterabschnitts des 6. Abschnitts, des 7. und des 8. Abschnitts sinngemäß anzuwenden. Nicht anzuwenden sind die §§ 4, 22, 43, 43a, 53a, 65 und 78e BDG 1979.
 
 ## § 207
 <!-- {"label":"§ 207","id":"NOR40159756","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
