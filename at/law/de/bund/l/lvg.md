@@ -45,7 +45,7 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (13) § 6 ist auch auf Landeslehrer gemäß § 1 LDG 1984 und auf Landesvertragslehrpersonen im Sinne des § 26 Abs. 1a anzuwenden, wenn sie der Bestellung zur Mentorin oder zum Mentor zustimmen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40159332","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40185794","since":"2016-01-18","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Zuordnung**
 § 3. (1) Für Vertragsbedienstete im Pädagogischen Dienst (Vertragslehrpersonen) ist die Entlohnungsgruppe pd vorgesehen.
@@ -63,7 +63,7 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (7) Landesvertragslehrpersonen, die nach den am 31. August 2015 in Geltung stehenden Bestimmungen die für ihre Verwendung vorgesehenen Einreihungsvoraussetzungen in die Entlohnungsgruppe l 1 oder in die Entlohnungsgruppe l 2a 2 (Anlage Art. II zum LDG 1984) erfüllen, erfüllen auch die Zuordnungserfordernisse zur Entlohnungsgruppe pd.
 (8) Zuordnungsvoraussetzung für Landesvertragslehrpersonen für Religion ist ergänzend zu Abs. 2 oder 3 die kirchlich oder religionsgesellschaftlich erklärte Befähigung und Ermächtigung für die Erteilung des entsprechenden Unterrichtes an der betreffenden Schulart nach den hiefür geltenden kirchlichen oder religionsgesellschaftlichen Vorschriften.
 (9) Landesvertragslehrpersonen an zweisprachigen Schulen oder Klassen sowie an Schulen oder Klassen mit einer anderen als der deutschen Sprache als Unterrichtssprache haben die der Schulart entsprechende Befähigung zur Erteilung des Unterrichtes auch in der betreffenden Unterrichtssprache nachzuweisen, sofern sie in dieser Unterrichtssprache tatsächlich Unterricht zu erteilen haben. Dies gilt auch für von der Unterrichtsverpflichtung befreite Landesvertragslehrpersonen in der Funktion Schulleitung.
-(10) Die in Anlage Art. I Abs. 6 bis 10 LDG 1984 enthaltenen Bestimmungen gelten als Bestimmungen über die Voraussetzungen für die Zuordnung.
+(10) Die in Anlage Art. I Abs. 6 bis 11c LDG 1984 enthaltenen Bestimmungen gelten als Bestimmungen über die Voraussetzungen für die Zuordnung.
 (11) Solange geeignete Personen, die die für ihre Verwendung vorgeschriebenen Zuordnungsvoraussetzungen erfüllen, trotz Ausschreibung der Planstelle nicht gefunden werden, dürfen auch Personen aufgenommen werden, die den Nachweis der Zuordnungsvoraussetzungen nicht zur Gänze erbringen, wenn zu erwarten ist, dass sie die Zuordnungsvoraussetzungen erfüllen werden.
 (12) Das zur Aufnahme in die Entlohnungsgruppe pd erforderliche Lehramtsstudium hat die in Anlage 2 zum VBG festgelegten Wissensgebiete zu enthalten.
 
