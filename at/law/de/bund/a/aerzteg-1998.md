@@ -52,12 +52,12 @@ wobei ein gleichzeitiges Tätigwerden für mehr als eine Abteilung oder Organisa
 (4) Anderen als den in den Abs. 1 und 3 Genannten ist jede Ausübung des ärztlichen Berufes verboten.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40161720","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 3a","id":"NOR40179646","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **Umsetzung von Unionsrecht**
 § 3a. Durch dieses Bundesgesetz werden
-- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/25/EU, ABl. Nr. L 158 vom 10.6.2013 S. 368,
-- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002, S. 6, zuletzt geändert durch den Beschluss Nr. 1/2012, ABl. Nr. L 103 vom 13.04.2012 S. 51,
+- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 286 vom 15.10.2015 S. 35,
+- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, zuletzt geändert durch den Beschluss Nr. 1/2015 des Gemischten Ausschusses, ABl. Nr. L 148/38 vom 13.06.2015,
 - 3. die Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.01.2004 S. 44,
 - 4. die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77, in der berichtigten Fassung, ABl. Nr. L 204 vom 04.08.2007 S. 28, sowie
 - 5. die Richtlinie 2009/50/EG über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung, ABl. Nr. L 155 vom 18.6.2009 S. 17,
@@ -65,10 +65,12 @@ wobei ein gleichzeitiges Tätigwerden für mehr als eine Abteilung oder Organisa
 - 7. die Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Person mit Anspruch auf internationalem Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 337 vom 20.12.2011 S. 9,
 - 8. die Richtlinie 2011/51/EU zur Änderung der Richtlinie 2003/109/EG zur Erweiterung ihres Anwendungsbereichs auf Personen, die internationalen Schutz genießen, ABl. Nr. L 132 vom 19.5.2011 S. 1,
 - 9. die Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiert eines Mitgliedstaates aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1,
+- 10. die Durchführungsverordnung (EU) 2015/983 betreffend das Verfahren zur Ausstellung des Europäischen Berufsausweises und die Anwendung des Vorwarnmechanismus gemäß der Richtlinie 2005/36/EG, ABl. Nr. L 159/27 vom 25.06.2015,
+- 11. die Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L. 316 vom 14.11.2012 S. 1, zuletzt geändert durch die Richtlinie 2014/67/EU, ABl. Nr. L 159 vom 28.5.2014 S. 11,
 in österreichisches Recht umgesetzt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40170087","since":"2015-07-01","amended_by":"BGBl. I Nr. 56/2015"} -->
+<!-- {"label":"§ 4","id":"NOR40179647","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **Erfordernisse zur Berufsausübung**
 § 4. (1) Zur selbständigen Ausübung des ärztlichen Berufes als approbierter Arzt, als Arzt für Allgemeinmedizin oder als Facharzt bedarf es, unbeschadet der §§ 34 bis 37, des Nachweises der Erfüllung der nachfolgend angeführten allgemeinen und besonderen Erfordernisse sowie der Eintragung in die Ärzteliste.
@@ -84,7 +86,7 @@ in österreichisches Recht umgesetzt.
   - b) zusätzlich zu lit. a ein Qualifikationsnachweis zur Ausübung des zahnärztlichen Berufes nach den Bestimmungen des Zahnärztegesetzes (ZÄG), BGBl. I Nr. 126/2005, im Fall einer angestrebten Berufsberechtigung als Facharzt für Mund-, Kiefer- und Gesichtschirurgie;
 - 2. hinsichtlich der Ausbildung zum Arzt für Allgemeinmedizin oder zum Facharzt ein von der Österreichischen Ärztekammer gemäß § 15 Abs. 1 ausgestelltes Diplom über die besondere Ausbildung in der Allgemeinmedizin oder ein Facharztdiplom, wobei im Fall einer angestrebten Berufsberechtigung als Facharzt für Mund-, Kiefer- und Gesichtschirurgie das Erfordernis gemäß Z 1 lit. b längstens zum Zeitpunkt des Antritts der Facharztprüfung erfüllt sein muss;
 - 3. anstelle der entsprechenden Nachweise gemäß Z 1 und 2 eine entsprechende Berufsqualifikation gemäß § 5 oder § 5a.
-(3a) Näheres über den Nachweis ausreichender Kenntnisse der deutschen Sprache gemäß Abs. 2 Z 4 und über die Organisation und Durchführung der Deutschprüfung, einschließlich eines für die Durchführung der Prüfung zu entrichtenden Prüfungsentgeltes hat die Österreichische Ärztekammer durch Verordnung im übertragenen Wirkungsbereich zu regeln. Bei der Festsetzung des Prüfungsentgeltes ist auf den mit der Organisation und Durchführung der Prüfung verbundenen Zeit- und Sachaufwand Bedacht zu nehmen.
+(3a) Näheres über den Nachweis ausreichender Kenntnisse der deutschen Sprache gemäß Abs. 2 Z 4 und über die Organisation und Durchführung der Deutschprüfung, einschließlich eines für die Durchführung der Prüfung zu entrichtenden Prüfungsentgeltes hat die Österreichische Ärztekammer durch Verordnung im übertragenen Wirkungsbereich zu regeln. Bei der Festsetzung des Prüfungsentgeltes ist auf den mit der Organisation und Durchführung der Prüfung verbundenen Zeit- und Sachaufwand Bedacht zu nehmen. Überprüfungen ausreichender Kenntnisse der deutschen Sprache dürfen erst nach der Anerkennung der Berufsqualifikation vorgenommen werden.
 (4) Zur unselbständigen Ausübung des ärztlichen Berufes als Turnusarzt in Ausbildung zum Arzt für Allgemeinmedizin oder zum Facharzt bedarf es des Nachweises der Erfüllung
 - 1. der allgemeinen Erfordernisse gemäß Abs. 2 und
 - 2. des besonderen Erfordernisses
@@ -97,7 +99,7 @@ in österreichisches Recht umgesetzt.
 (6) Ist die Vorlage aller Nachweise hinsichtlich besonderer Erfordernisse durch Personen, denen der Status eines Asylberechtigten gemäß § 3 AsylG 2005 oder eines subsidiär Schutzberechtigten gemäß § 8 AsylG 2005 oder ein entsprechender Status nach vorherigen asylrechtlichen Bestimmungen zuerkannt worden ist (Begünstigte gemäß Art. 27 Abs. 3 Richtlinie 2004/83/EG), nicht möglich, so ist von der Verpflichtung zur Vorlage abzusehen, wenn innerhalb einer angemessenen Frist vom Antragsteller glaubhaft gemacht wird, dass die betreffenden Nachweise nicht beigebracht werden können und diesen Personen Zugang zur Prüfung zum Arzt für Allgemeinmedizin oder zur Facharztprüfung zu gewähren.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40165437","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
+<!-- {"label":"§ 5","id":"NOR40179648","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **Automatische Anerkennung von EWR-Berufsqualifikationen**
 § 5. Folgende Berufsqualifikationen sind als ärztliche Berufsqualifikationen nach den Bestimmungen der Richtlinie 2005/36/EG automatisch anzuerkennen:
@@ -107,7 +109,7 @@ in österreichisches Recht umgesetzt.
   - b) ein ärztlicher Ausbildungsnachweis einschließlich einer im Hinblick auf die angestrebte Berufsberechtigung als Arzt für Allgemeinmedizin entsprechenden Bescheinigung gemäß Artikel 30 der Richtlinie 2005/36/EG.
 - 3. Für die Erlangung der Berufsberechtigung als Facharzt:
   - a) ein Ausbildungsnachweis für den Facharzt gemäß Anhang V Nummer 5.1.2. der Richtlinie 2005/36/EG für ein in Österreich bestehendes Sonderfach gemäß Anhang V Nummer 5.1.3. der Richtlinie 2005/36/EG oder
-  - b) ein ärztlicher Ausbildungsnachweis einschließlich einer im Hinblick auf die angestrebte Berufsberechtigung als Facharzt für ein in Österreich bestehendes Sonderfach entsprechenden Bescheinigung gemäß Artikel 23 oder Artikel 27 Abs. 1 oder 2 der Richtlinie 2005/36/EG.
+  - b) ein ärztlicher Ausbildungsnachweis einschließlich einer im Hinblick auf die angestrebte Berufsberechtigung als Facharzt für ein in Österreich bestehendes Sonderfach entsprechenden Bescheinigung gemäß Artikel 23 oder Artikel 27 Abs. 1, 2 oder 2a der Richtlinie 2005/36/EG.
 
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR40165359","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
@@ -334,13 +336,13 @@ Gleiches gilt sinngemäß für die Zahl der festgesetzten Ausbildungsstellen.
 (4) Ist das Verfahren gemäß Abs. 1 nicht bis zum Ablauf der Anerkennung oder der Bewilligung bescheidmäßig abgeschlossen, gilt die Anerkennung oder Bewilligung bis zum Ende des Verfahrens weiter.
 
 ## § 13b
-<!-- {"label":"§ 13b","id":"NOR40165447","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
+<!-- {"label":"§ 13b","id":"NOR40179649","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **Verordnung über die Einhebung einer Bearbeitungsgebühr**
 § 13b. Die Österreichische Ärztekammer kann eine Verordnung über die Einhebung einer Bearbeitungsgebühr für die in den Angelegenheiten der
 - 1. § 5a,
 - 2. §§ 6a, 9 und 10 unter Berücksichtigung von § 128a Abs. 5 Z 3 sowie
-- 3. §§ 12, 12a, 13, 13a, 14, 15 Abs. 2, 3 und 5, 27 Abs. 11, 30 Abs. 2, 35, 37, 39 Abs. 2 und 40 Abs. 7
+- 3. §§ 12, 12a, 13, 13a, 14, 15 Abs. 2, 3 und 5, 27 Abs. 11, 28, 30 Abs. 2, 35, 37, 39 Abs. 2 und 40 Abs. 7
 durchzuführenden Verfahren erlassen. Die Höhe der Bearbeitungsgebühr hat sich nach dem mit der Durchführung der Verfahren durchschnittlich verbundenen Personal- und Sachaufwand zu richten.
 
 ## § 14
@@ -417,7 +419,7 @@ Darüber hinaus kann der Bundesminister für Gesundheit hinsichtlich der praktis
 (3) Die Österreichische Ärztekammer hat eine Verordnung über die Ausgestaltung und Form einschließlich der Einführung von Ausbildungsbüchern als integrative Bestandteile der Rasterzeugnisse sowie über die Ausgestaltung der Prüfungszertifikate zu erlassen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40170089","since":"2015-07-01","amended_by":"BGBl. I Nr. 56/2015"} -->
+<!-- {"label":"§ 27","id":"NOR40179650","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **Ärzteliste und Eintragungsverfahren**
 § 27. (1) Die Österreichische Ärztekammer hat in Zusammenarbeit mit den Ärztekammern in den Bundesländern die Anmeldungen für die Ausübung des ärztlichen Berufes entgegenzunehmen und eine Liste der zur Berufsausübung berechtigten Ärzte und Gruppenpraxen (Ärzteliste) jedenfalls mit folgenden Daten zu führen:
@@ -439,7 +441,7 @@ Darüber hinaus kann der Bundesminister für Gesundheit hinsichtlich der praktis
 - 16. Hinweise auf Eröffnung, Erweiterung und Schließung von Ordinationen, Ordinations- und Apparategemeinschaften sowie Hinweise auf Beginn und Ende der Beteiligung an einer solchen sowie
 - 17. Hinweise auf Eröffnung, Erweiterung und Schließung von Gruppenpraxen sowie Beginn und Ende der Beteiligung an einer solchen.
 Die Liste ist hinsichtlich der Daten gemäß Z 1, 2, 5 und 8 bis 13 öffentlich, wobei in Ärzteverzeichnissen und bei Auskünften aus der Ärzteliste von den Ärzten bekannt gegebene medizinische Tätigkeitsbereiche sowie über die Ordinationstelefonnummer hinausgehende Kommunikationseinrichtungen ebenfalls veröffentlicht werden dürfen. Die Einsichtnahme in den öffentlichen Teil der Ärzteliste sowie die Anfertigung von Abschriften ist jedermann gestattet; für Kopien ist ein von der Österreichischen Ärztekammer festzusetzender Kostenersatz zu leisten.
-(2) Personen, die den ärztlichen Beruf als Arzt für Allgemeinmedizin, approbierter Arzt, Facharzt oder Turnusarzt auszuüben beabsichtigen, haben sich vor Aufnahme ihrer ärztlichen Tätigkeit bei der Österreichischen Ärztekammer im Wege der Ärztekammern in den Bundesländern zur Eintragung in die Ärzteliste anzumelden und die erforderlichen Unterlagen (Personal- und Ausbildungsnachweise sowie sonstige Urkunden) zum Nachweis der entsprechenden allgemeinen und besonderen Erfordernisse für die selbständige oder unselbständige Ausübung des ärztlichen Berufes gemäß § 4 vorzulegen. Erforderlichenfalls haben Personen auf Verlangen der Österreichischen Ärztekammer den Ausbildungsnachweisen eine Bescheinigung der zuständigen Behörde des Herkunftsstaates vorzulegen, aus der hervorgeht, dass die vorgelegten Ausbildungsnachweise den in der Richtlinie 2005/36/EG vorgeschriebenen Nachweisen entsprechen. Die für die Eintragung in die Ärzteliste erforderlichen Unterlagen sind im Original oder in beglaubigter Abschrift und fremdsprachige Urkunden erforderlichenfalls in beglaubigter Übersetzung vorzulegen. Im Übrigen ist die Anmeldung zur Eintragung in die Ärzteliste in deutscher Sprache einzubringen. Vor Aufnahme einer unselbständigen Ausübung des ärztlichen Berufes ist vom Dienstgeber auf dieses Erfordernis hinzuweisen.
+(2) Personen, die den ärztlichen Beruf als Arzt für Allgemeinmedizin, Facharzt oder Turnusarzt auszuüben beabsichtigen, haben sich vor Aufnahme ihrer ärztlichen Tätigkeit bei der Österreichischen Ärztekammer im Wege der Ärztekammern in den Bundesländern zur Eintragung in die Ärzteliste anzumelden und die erforderlichen Unterlagen (Personal- und Ausbildungsnachweise sowie sonstige Urkunden) zum Nachweis der entsprechenden allgemeinen und besonderen Erfordernisse für die selbständige oder unselbständige Ausübung des ärztlichen Berufes gemäß § 4 vorzulegen. Erforderlichenfalls haben diese Personen auf Verlangen der Österreichischen Ärztekammer den Ausbildungsnachweisen eine Bescheinigung der zuständigen Behörde des Herkunftsstaates, aus der hervorgeht, dass die vorgelegten Ausbildungsnachweise den in der Richtlinie 2005/36/EG vorgeschriebenen Nachweisen entsprechen, sowie eine Bescheinigung des Herkunftsstaats, dass die Berufsausübung nicht vorübergehend oder endgültig untersagt wurde, vorzulegen. Für Verfahren zur Anerkennung von EWR-Berufsqualifikationen ist § 28 anzuwenden. Die für die Eintragung in die Ärzteliste erforderlichen Unterlagen sind im Original oder in beglaubigter Abschrift und fremdsprachige Urkunden erforderlichenfalls in beglaubigter Übersetzung vorzulegen. Im Übrigen ist die Anmeldung zur Eintragung in die Ärzteliste in deutscher Sprache einzubringen. Vor Aufnahme einer unselbständigen Ausübung des ärztlichen Berufes ist vom Dienstgeber auf dieses Erfordernis hinzuweisen.
 (3) Eintragungswerber gemäß Abs. 2, die die Ausübung des ärztlichen Berufes im Rahmen eines Dienstverhältnisses anstreben und unter die Bestimmungen des Ausländerbeschäftigungsgesetzes (AuslBG), BGBl. Nr. 218/1975, fallen, haben bei der Anmeldung gemäß Abs. 2 zusätzlich die Erfüllung der ausländerbeschäftigungsrechtlichen Voraussetzungen für eine Beschäftigung in Österreich nachzuweisen. Diese gelten als Erfordernisse für die Ausübung des ärztlichen Berufes.
 (4) Der Nachweis der gesundheitlichen Eignung ist vom Eintragungswerber durch ein ärztliches Zeugnis zu erbringen, aus dem hervorgeht, dass er an keinen gesundheitlichen Beeinträchtigungen leidet, die die Erfüllung der Berufspflichten nicht erwarten lassen. Das ärztliche Zeugnis darf zum Zeitpunkt der Anmeldung zur Eintragung nicht älter als drei Monate sein.
 (5) Der Nachweis der Vertrauenswürdigkeit ist vom Eintragungswerber durch
@@ -461,6 +463,28 @@ nach vollständiger Vorlage der Unterlagen zu entscheiden. Diese Frist wird im F
 (12) Die Österreichische Ärztekammer hat jede Eintragung in die Ärzteliste ohne Verzug der nach dem gewählten Berufssitz oder Dienstort oder nach dem Wohnsitz (§ 47) zuständigen Bezirksverwaltungsbehörde sowie dem Landeshauptmann mitzuteilen.
 (13) Gleichzeitig mit den Meldungen zur Sozialversicherung (§ 41 Allgemeines Sozialversicherungsgesetz [ASVG], BGBl. Nr. 189/1955, § 15a Beamten-Kranken- und Unfallversicherungsgesetz [B-KUVG], BGBl. Nr. 200/1967) haben die Dienstgeber die für die Eintragung in die Ärzteliste erforderlichen Daten (§ 27 Abs. 1 Z 2 bis 6, 8 und 10) der bei ihnen als Dienstnehmer beschäftigten Ärzte der Österreichischen Ärztekammer zum Zwecke der ordnungsgemäßen Führung der Ärzteliste bekannt zu geben. Die Österreichische Ärztekammer hat der Bundesministerin für Gesundheit laufend elektronisch die in § 10 Abs. 1 Gesundheitstelematikgesetz 2012 (GTelG 2012), BGBl. I Nr. 111/2012, genannten Daten aus der Ärzteliste gemäß § 27 zu übermitteln. Die Übermittlung hat an Arbeitstagen zu erfolgen.
 
+## § 28
+<!-- {"label":"§ 28","id":"NOR40179655","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
+
+**Anerkennung von EWR-Berufsqualifikationen – Verfahren – Einheitlicher Ansprechpartner**
+§ 28. (1) Der Antragsteller hat der Österreichischen Ärztekammer
+- 1. einen Nachweis der Staatsangehörigkeit,
+- 2. den Qualifikationsnachweis, den Nachweis über die Berufsberechtigung im Herkunftsstaat und gegebenenfalls den Nachweis über erworbene Berufserfahrung,
+- 3. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung,
+- 4. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit,
+- 5. eine Bescheinigung des Herkunftsstaats, dass die Berufsausübung nicht vorübergehend oder endgültig untersagt wurde und keine Vorstrafen vorliegen, und
+- 6. einen Nachweis einer Zustelladresse
+vorzulegen. Nachweise gemäß Z 3 und 4 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Über eine Änderung der Zustellungadresse (Z 6) hat der Antragsteller die Behörde umgehend zu benachrichtigen.
+(2) Der Antrag kann auch in elektronischer Form über den einheitlichen Ansprechpartner (Art. 57a Richtlinie 2005/36/EG) oder die Österreichische Ärztekammer eingebracht werden. Im Fall begründeter Zweifel und soweit unbedingt geboten, können durch die Österreichische Ärztekammer zusätzlich beglaubigte Kopien der Nachweise verlangt werden.
+(3) § 6 Dienstleistungsgesetz, BGBl. I Nr. 100/2011, (Verfahren über den einheitlichen Ansprechpartner) ist entsprechend anzuwenden.
+(4) Die Österreichische Ärztekammer hat im Wege der Ärztekammern in den Bundesländern innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Anerkennung hat
+- 1. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG eine automatische Anerkennung vorgesehen ist (§ 5), innerhalb von drei Monaten und
+- 2. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG keine automatische Anerkennung vorgesehen ist (§ 5a), innerhalb von vier Monaten
+ab Einlangen der vollständigen erforderlichen Dokumente beim einheitlichen Ansprechpartner oder bei der Österreichischen Ärztekammer zu erfolgen. Diese Fristen werden im Falle eines Ersuchens gemäß § 27 Abs. 6 bis zu jenem Zeitpunkt gehemmt, in dem die Auskünfte der ersuchten ausländischen Stelle einlangen. In diesem Fall ist das Verfahren unverzüglich nach Einlangen der Auskünfte oder, sofern die Auskünfte nicht innerhalb von drei Monaten nach Übermittlung des Ersuchens gemäß § 27 Abs. 6 einlangen, nach Ablauf von drei Monaten fortzusetzen. Eine Aufforderung zur Vorlage beglaubigter Kopien gemäß Abs. 2 gilt nicht als Aufforderung zur Vorlage fehlender Dokumente.
+(5) Liegen berechtigte Zweifel hinsichtlich einer vom Eintragungswerber vorgelegten Urkunde vor, so hat die Österreichische Ärztekammer erforderlichenfalls von den zuständigen Stellen des heimat- oder Herkunftsstaates eine Bestätigung über die Authentizität der ausgestellten Urkunde sowie gegebenenfalls eine Bestätigung darüber zu verlangen, dass der Antragsteller die Mindestanforderungen an die entsprechende Ausbildung gemäß Artikel 24, 25 oder 28 der Richtlinie 2005/36/EG erfüllt.
+(6) Die Österreichische Ärztekammer hat Personen auf Antrag eine Bestätigung darüber auszustellen, dass ihre Berufsqualifikation in Österreich anerkannt ist. Für die Ausstellung dieser Bescheinigung kann eine Bearbeitungsgebühr gemäß § 13b eingehoben werden.
+(7) Sofern im Rahmen des Verfahrens zur Anerkennung von Berufsqualifikationen festgestellt wird, dass der Antragsteller gefälschte Berufsqualifikationsnachweise verwendet hat, hat die Österreichische Ärztekammer die zuständigen Behörden der anderen Mitgliedstaaten der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach Einlangen der rechtskräftigen Entscheidung des ordentlichen Gerichts nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Hierüber ist der Antragsteller schriftlich zu unterrichten, der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
+
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40165453","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
 
@@ -479,13 +503,22 @@ nach vollständiger Vorlage der Unterlagen zu entscheiden. Diese Frist wird im F
 (3) Näheres über die Einrichtung der Ärzteliste, über das Verfahren zur Eintragung und Streichung in diese Liste, über Inhalt und Form des Ärzteausweises und über die nach diesem Bundesgesetz an die Behörden und Ärztekammern ergehenden Meldungen ist von der Österreichischen Ärztekammer durch Verordnung zu bestimmen. Dabei ist sicherzustellen, dass das an einer geordneten Erfassung der Ärzte bestehende öffentliche Interesse gewahrt bleibt. Die Verordnung des Bundesministers für Gesundheit und Konsumentenschutz über die Ärzteliste sowie über Inhalt und Form der Ärzteausweise (Ärzteliste-Verordnung), BGBl. Nr. 392/1995, tritt mit In-Kraft-Treten der Ärzteliste-Verordnung der Österreichischen Ärztekammer außer Kraft.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40170090","since":"2015-07-01","amended_by":"BGBl. I Nr. 56/2015"} -->
+<!-- {"label":"§ 30","id":"NOR40179651","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
 
-**Auskünfte mit EWR-Bezug und Disziplinarbescheinigungen**
-§ 30. (1) Die Österreichische Ärztekammer hat innerhalb ihres Wirkungsbereichs den zuständigen Behörden der anderen Mitgliedstaaten der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft auf deren Anfrage die zur Anwendung der Richtlinie 2005/36/EG sowie der Richtlinie 2011/24/EU erforderlichen Auskünfte insbesondere im Wege des Binnenmarktinformationssystems (IMI) gemäß der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, über Personen zu erteilen, die
-- 1. in Österreich in die Ärzteliste eingetragen sind oder waren, insbesondere über das Vorliegen von disziplinarrechtlichen, verwaltungsrechtlichen, verwaltungsstrafrechtlichen oder justizstrafrechtlichen Maßnahmen oder sonstige schwerwiegende, genau bestimmte Sachverhalte, die sich auf die selbständige Ausübung des ärztlichen Berufes auswirken könnten, oder
-- 2. in Österreich den ärztlichen Beruf ausüben und in einem anderen Mitgliedstaat der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder in der Schweizerischen Eidgenossenschaft ärztliche Dienstleistungen erbringen wollen, über die Rechtmäßigkeit der Ausübung des ärztlichen Berufes in Österreich sowie über die Tatsache, dass keine berufsbezogenen Maßnahmen gemäß Z 1 vorliegen.
-(2) Darüber hinaus hat die Österreichische Ärztekammer Personen auf Antrag eine Bescheinigung darüber auszustellen, ob gegen sie im Geltungsbereich dieses Bundesgesetzes eine rechtskräftige Disziplinarstrafe verhängt worden ist.
+**Vorwarnmechanismus, Auskunftspflichten und Bescheinigungen**
+§ 30. (1) Die Österreichische Ärztekammer hat innerhalb ihres Wirkungsbereichs den zuständigen Behörden der anderen Mitgliedstaaten der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft auf deren Anfrage die zur Anwendung der Richtlinie 2005/36/EG sowie der Richtlinie 2011/24/EU erforderlichen Auskünfte im Wege des Binnenmarktinformationssystems (IMI) gemäß der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, über Personen zu erteilen, die
+- 1. in Österreich in die Ärzteliste eingetragen sind oder waren, insbesondere über das Vorliegen von disziplinarrechtlichen, verwaltungsrechtlichen, verwaltungsstrafrechtlichen oder mit gerichtlicher Strafe bedrohten Maßnahmen oder sonstige schwerwiegende, genau bestimmte Sachverhalte, die sich auf die selbständige Ausübung des ärztlichen Berufes auswirken könnten, oder
+- 2. in Österreich den ärztlichen Beruf ausüben und in einem anderen Mitgliedstaat der EU oder einer sonstigen Vertragspartei des EWR-Abkommens ärztliche Dienstleistungen erbringen wollen, über die Rechtmäßigkeit der Ausübung des ärztlichen Berufes in Österreich sowie über die Tatsache, dass keine berufsbezogenen Maßnahmen oder Sachverhalte gemäß Z 1 vorliegen.
+(2) Die Österreichische Ärztekammer hat die zuständigen Behörden der anderen Mitgliedstaaten der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft über das Erlöschen und Ruhen der Berechtigung zur Berufsausübung (§ 59 Abs. 1 Z 1, 2, 4 und 5), die zeitlich beschränkte Untersagung der Berufsausübung (§ 61), die vorläufige Untersagung der Berufsausübung (§ 62) im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach Einlangen der rechtskräftigen Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Wurde die Entscheidung durch die Österreichische Ärztekammer selbst getroffen, hat die Weiterleitung binnen drei Tagen ab Kenntnis der Rechtskraft zu erfolgen. Hierüber ist der Berufsangehörige schriftlich zu unterrichten, der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
+(3) Die Angaben gemäß Abs. 2 beschränken sich auf Folgendes:
+- 1. Identität des Berufsangehörigen,
+- 2. betroffener Beruf,
+- 3. Angaben über die Behörde oder das Gericht, die/das die Entscheidung über die Beschränkung oder Untersagung getroffen hat,
+- 4. Umfang der Beschränkung oder Untersagung,
+- 5. Zeitraum, in dem die Beschränkung oder Untersagung gilt.
+(4) Die Österreichische Ärztekammer hat Personen, die in die Ärzteliste eingetragen sind, auf Antrag eine Bescheinigung darüber auszustellen, ob gegen sie im Geltungsbereich dieses Bundesgesetzes eine rechtskräftige Disziplinarstrafe verhängt worden ist.
+(5) Die Österreichische Ärztekammer kann ausländischen Behörden Auskünfte über anhängige, noch nicht rechtskräftig abgeschlossene, die ärztliche Berufsausübung betreffende Verfahren erteilen.
+(6) Der Bundesminister für Gesundheit oder die Österreichische Ärztekammer haben im Rahmen der Anwendung der Richtlinie 2005/36/EG mit den zuständigen Behörden der anderen Mitgliedstaaten der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft zusammenzuarbeiten, Amtshilfe zu leisten und die erforderlichen Auskünfte unter Sicherstellung der Vertraulichkeit der ausgetauschten Informationen, insbesondere im Wege des Binnenmarktinformationssystems (IMI) im Sinne der IMI-Verordnung, einzuholen und zu erteilen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40106860","since":"2009-07-16","amended_by":"BGBl. I Nr. 62/2009"} -->
@@ -540,16 +573,17 @@ nach vollständiger Vorlage der Unterlagen zu entscheiden. Diese Frist wird im F
 (2) Ärzte gemäß Abs. 1 sind ab dem Tag der Aufnahme der Ausübung des ärztlichen Berufes ordentliche Kammermitglieder jener Ärztekammer, in deren Bereich sie den ärztlichen Beruf ausüben. Sie sind unbeschadet der Nichtanwendung des § 69 verpflichtet, die von der Ärztekammer im Rahmen ihres gesetzlichen Wirkungskreises gefassten Beschlüsse, die das Ansehen der in Österreich tätigen Ärzteschaft oder die Berufspflichten betreffen, zu befolgen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40170128","since":"2015-07-01","amended_by":"BGBl. I Nr. 56/2015"} -->
+<!-- {"label":"§ 37","id":"NOR40179862","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **Freier Dienstleistungsverkehr**
 § 37. (1) Staatsangehörige eines Mitgliedstaates der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft, die den ärztlichen Beruf in einem anderen Mitgliedstaat der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft rechtmäßig ausüben, dürfen von ihrem ausländischen Berufssitz oder Dienstort aus im Rahmen des Dienstleistungsverkehrs in Österreich unter der entsprechenden Berufsbezeichnung gemäß § 43 Abs. 2 ärztlich tätig werden. Die Erbringung einer Dienstleistung im Sinne der folgenden Absätze liegt vor, wenn die ärztliche Tätigkeit vorübergehend und gelegentlich erfolgt, was im Einzelfall, insbesondere anhand der Dauer, der Häufigkeit, der regelmäßigen Wiederkehr und der Kontinuität der Tätigkeit, zu beurteilen ist.
 (2) Der Dienstleistungserbringer unterliegt bei Erbringung der Dienstleistung den Vorschriften über Berufspflichten und dem Disziplinarrecht dieses Bundesgesetzes. Im Sinne des § 49 Abs. 1 hat der Dienstleistungserbringer über die für die gewissenhafte Erbringung der Dienstleistung erforderlichen Sprachkenntnisse zu verfügen. Wenn der Dienstleistungserbringer gegen Vorschriften über Berufspflichten oder das Disziplinarrecht verstößt, hat die Österreichische Ärztekammer dies zusätzlich unverzüglich der zuständigen Behörde des Heimat- oder Herkunftsstaates gemäß Abs. 3 Z 2 anzuzeigen.
 (3) Vor der erstmaligen Erbringung einer Dienstleistung, die einen vorübergehenden Aufenthalt in Österreich erfordert, hat der Dienstleistungserbringer der Österreichischen Ärztekammer im Wege der Ärztekammer jenes Bundeslandes, in dem die Dienstleistung erbracht werden soll, unter Beifügung folgender Urkunden schriftlich Meldung zu erstatten:
 - 1. Nachweis über die Staatsangehörigkeit,
-- 2. Bescheinigung der zuständigen Behörde des Heimat- oder Herkunftsstaates, aus der hervorgeht, dass der Dienstleistungserbringer rechtmäßig zur Ausübung des angestrebten Berufes als approbierter Arzt, Arzt für Allgemeinmedizin oder Facharzt niedergelassen ist und dass ihm die Ausübung des ärztlichen Berufes zum Zeitpunkt der Vorlage der Bescheinigung nicht, auch nicht vorübergehend, untersagt ist,
+- 2. Bescheinigung der zuständigen Behörde des Heimat- oder Herkunftsstaates, dass der Dienstleistungserbringer rechtmäßig zur Ausübung des angestrebten Berufes als Arzt für Allgemeinmedizin oder Facharzt niedergelassen ist und dass ihm die Ausübung des ärztlichen Berufes weder vorübergehend noch endgültig untersagt wurde und keine Vorstrafen vorliegen,
 - 3. Berufsqualifikationsnachweis und
-- 4. Nachweis einer § 52d Abs. 2 entsprechenden Berufshaftpflichtversicherung.
+- 4. Nachweis einer § 52d entsprechenden Berufshaftpflichtversicherung und
+- 5. Erklärung über die Kenntnisse der deutschen Sprache, die für die Berufsausübung notwendig sind.
 Die Urkunden sind im Original oder in beglaubigter Abschrift und fremdsprachige Urkunden erforderlichenfalls in beglaubigter Übersetzung vorzulegen. Die Österreichische Ärztekammer kann von den zuständigen Behörden des Niederlassungsmitgliedstaates für jede Erbringung einer Dienstleistung alle Informationen über die Rechtmäßigkeit der Niederlassung und die Vertrauenswürdigkeit (gute Führung) des Arztes sowie Informationen darüber, ob gegen ihn berufsbezogene Maßnahmen im Sinne des § 30 Abs. 1 Z 1 vorliegen, einholen.
 (4) Die Meldung gemäß Abs. 3 ist einmal jährlich, gerechnet ab dem Datum des Eingangs der Meldung bei der zuständigen Ärztekammer, zu erneuern, wenn der Dienstleistungserbringer weiter beabsichtigt, während des betreffenden Jahres Dienstleistungen in Österreich zu erbringen. Im Fall einer wesentlichen Änderung gegenüber dem in den Urkunden gemäß Abs. 3 Z 1 bis 3 bescheinigten Sachverhalt sind die hiefür erforderlichen Urkunden neuerlich vorzulegen.
 (5) Die Österreichische Ärztekammer hat vor Aufnahme der Dienstleistung in Österreich die ärztliche Qualifikation des Dienstleistungserbringers nachzuprüfen, sofern
@@ -1735,7 +1769,7 @@ Für jeden Rechnungsprüfer ist ein Stellvertreter zu wählen.
 (2) Der Wirkungskreis gemäß Abs. 1 gliedert sich in einen eigenen und einen übertragenen Wirkungsbereich.
 
 ## § 117b
-<!-- {"label":"§ 117b","id":"NOR40170092","since":"2015-07-01","amended_by":"BGBl. I Nr. 56/2015"} -->
+<!-- {"label":"§ 117b","id":"NOR40179653","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **Eigener Wirkungsbereich**
 § 117b. (1) Die Österreichische Ärztekammer ist berufen, im eigenen Wirkungsbereich insbesondere folgende Aufgaben wahrzunehmen:
@@ -1756,7 +1790,7 @@ Für jeden Rechnungsprüfer ist ein Stellvertreter zu wählen.
 - 15. Herausgabe eines offiziellen Publikationsorgans der Standesvertretung zur Information über die berufsrelevanten fachlichen, rechtlichen und standespolitischen Entwicklungen, jedenfalls durch Errichtung und Betreibung einer Homepage im Internet, insbesondere zur allgemein zugänglichen Verlautbarung von Verordnungen,
 - 16. Führung der Ärzteliste hinsichtlich der Kammerangehörigen der Ärztekammern in den Bundesländern,
 - 17. Durchführung von Verfahren betreffend Lehrpraxen und Lehrgruppenpraxen gemäß §§ 12 und 12a,
-- 18. Die Ausstellung von Bestätigungen im Zusammenhang mit der Führung der Ärzteliste, insbesondere der Ärzteausweise, sowie die Besorgung von Verwaltungsangelegenheiten gemäß der Richtlinie 2005/36/EG, einschließlich der Einholung der hiezu erforderlichen Auskünfte im Rahmen der Verwaltungszusammenarbeit und Ausstellung der erforderlichen Bestätigungen,
+- 18. Die Ausstellung von Bestätigungen im Zusammenhang mit der Führung der Ärzteliste, insbesondere der Ärzteausweise, sowie die Besorgung von Verwaltungsangelegenheiten gemäß der Richtlinie 2005/36/EG, einschließlich der Einholung der hiezu erforderlichen Auskünfte im Rahmen der Verwaltungszusammenarbeit und Ausstellung der erforderlichen Bestätigungen sowie der Verfahren zur Anerkennung von Berufsqualifikationen gemäß § 28,
 - 19. Durchführung von Verfahren zur Prüfung der Gleichwertigkeit der ärztlichen Qualifikation,
 - 20. Ausstellung von Diplomen über die erfolgreiche Absolvierung einer praktischen Ausbildung zum Arzt für Allgemeinmedizin oder zum Facharzt,
 - 21. Qualitätssicherung der ärztlichen Fort- und Weiterbildung, insbesondere durch
