@@ -13,26 +13,26 @@ language_status: "official"
 # Gehaltskassengesetz 2002
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40153659","since":"2013-08-07","amended_by":"BGBl. I Nr. 172/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40179723","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **1. Hauptstück**
 **Allgemeine Bestimmungen**
 **Wirkungskreis und Zweck**
-§ 1. (1) Die Pharmazeutische Gehaltskasse für Österreich (Gehaltskasse) ist eine Körperschaft öffentlichen Rechtes und erstreckt ihren Wirkungskreis auf das gesamte Bundesgebiet. Sie hat ihren Sitz in Wien. Die Gehaltskasse ist berechtigt, das Wappen der Republik Österreich mit der Aufschrift “Pharmazeutische Gehaltskasse für Österreich” zu führen.
+§ 1. (1) Die Pharmazeutische Gehaltskasse für Österreich (Gehaltskasse) ist eine Körperschaft öffentlichen Rechtes und erstreckt ihren Wirkungskreis auf das gesamte Bundesgebiet. Sie hat ihren Sitz in Wien. Die Gehaltskasse ist berechtigt, das Wappen der Republik Österreich mit der Aufschrift „Pharmazeutische Gehaltskasse für Österreich“ zu führen.
 (2) Der Gehaltskasse obliegt nach Maßgabe dieses Bundesgesetzes
-- 1. die Bemessung und Auszahlung der Bezüge aller in öffentlichen Apotheken oder in Anstaltsapotheken auf Grund eines Dienstvertrages angestellten allgemein berufsberechtigten Apotheker und Aspiranten, von Personen, die als Ausgleichsmaßnahme gemäß § 3c Abs. 7 des Apothekengesetzes, RGBl. Nr. 5/1907, eine einjährige fachliche Ausbildung in einer öffentlichen Apotheke oder Anstaltsapotheke wählen, sowie von Apothekern, die gemäß § 18 der Pharmazeutischen Fachkräfteverordnung, BGBl. Nr. 40/1930, zuletzt geändert durch die Verordnung BGBl. II Nr. 360/2011, vorübergehend und gelegentlich als Erbringer von Dienstleistungen im Sinne der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.9.2005 S. 22, zuletzt geändert durch die Verordnung (EU) Nr. 623/2012, ABl. Nr. L 180 vom 12.7.2012 S. 9, tätig werden,
+- 1. die Bemessung und Auszahlung der Bezüge aller in öffentlichen Apotheken oder in Krankenhausapotheken auf Grund eines Dienstvertrages angestellten allgemein berufsberechtigten Apotheker und Aspiranten, von Personen, die als Ausgleichsmaßnahme gemäß § 3c Abs. 7 des Apothekengesetzes, RGBl. Nr. 5/1907, eine einjährige fachliche Ausbildung in einer öffentlichen Apotheke oder Krankenhausapotheke absolvieren, sowie von Apothekern, die gemäß § 3g Apothekengesetz vorübergehend und gelegentlich Dienstleistungen im Sinne der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen erbringen,
 - 2. die Errichtung eines Reservefonds zur Sicherstellung der Besoldung,
-- 3. die Verrechnung ärztlicher Verschreibungen (Rezepte), auf Grund deren die öffentlichen Apotheken und die Anstaltsapotheken Arzneimittel für Rechnung der Sozialversicherungsträger und sonstiger juristischer Personen abzugeben haben, denen auf Grund gesetzlicher Vorschriften beim Arzneimittelbezug Nachlässe zu gewähren sind (begünstigte Bezieher),
+- 3. die Verrechnung ärztlicher Verschreibungen (Rezepte), auf Grund deren die öffentlichen Apotheken und die Krankenhausapotheken Arzneimittel für Rechnung der Sozialversicherungsträger und sonstiger juristischer Personen abzugeben haben, denen auf Grund gesetzlicher Vorschriften beim Arzneimittelbezug Nachlässe zu gewähren sind (begünstigte Bezieher),
 - 4. die unentgeltliche, gemeinnützige Stellenvermittlung für Mitglieder und Berufsanwärter sowie
 - 5. die Einrichtung eines Wohlfahrts- und Unterstützungsfonds und die Gewährung von einmaligen und wiederkehrenden Leistungen an Mitglieder und ehemalige Mitglieder, deren Angehörige oder Hinterbliebene sowie an Studierende der Pharmazie aus diesem Fonds.
 (3) Die Gehaltskasse ist berechtigt, sich an Unternehmen zu beteiligen, sofern dies mit ihren Aufgaben (Abs. 2) in Zusammenhang steht und zur Aufgabenerfüllung zweckmäßig ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40026016","since":"2002-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40179724","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **Verhältnis zu den Behörden**
 § 2. (1) Die Behörden, gesetzlichen Interessenvertretungen sowie die Träger der Sozialversicherung haben innerhalb ihres Wirkungskreises der Gehaltskasse auf Verlangen die zur Erfüllung ihrer Obliegenheiten erforderlichen Auskünfte zu erteilen und die Gehaltskasse bei der Erfüllung ihrer Aufgaben zu unterstützen. Zu gleichem Verhalten ist die Gehaltskasse den Behörden, den gesetzlichen Interessenvertretungen sowie den Trägern der Sozialversicherung gegenüber verpflichtet.
-(2) Die Verwaltungsbehörden haben der Gehaltskasse die Erteilung von Apothekenkonzessionen, die Genehmigungen von Anstaltsapotheken, die Bewilligung der Verpachtung einer Apotheke, die Bestellung eines verantwortlichen Leiters sowie die Genehmigung eines Fortbetriebsrechtes nach dem Apothekengesetz, RGBl. Nr. 5/1907, mitzuteilen. Desgleichen obliegt den Verwaltungsbehörden die Mitteilung des Erlöschens dieser auf den Apothekenbetrieb Bezug habenden Berechtigungen sowie die Mitteilung über die Ablehnung entsprechender Anträge.
+(2) Die Verwaltungsbehörden haben der Gehaltskasse die Erteilung von Apothekenkonzessionen, die Genehmigungen von Krankenhausapotheken, die Bewilligung der Verpachtung einer Apotheke, die Bestellung eines verantwortlichen Leiters sowie die Genehmigung eines Fortbetriebsrechtes nach dem Apothekengesetz, RGBl. Nr. 5/1907, mitzuteilen. Desgleichen obliegt den Verwaltungsbehörden die Mitteilung des Erlöschens dieser auf den Apothekenbetrieb Bezug habenden Berechtigungen sowie die Mitteilung über die Ablehnung entsprechender Anträge.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40026017","since":"2002-01-01"} -->
@@ -41,10 +41,10 @@ language_status: "official"
 § 3. Soweit personenbezogene Bezeichnungen in diesem Bundesgesetz nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40153683","since":"2013-08-07","amended_by":"BGBl. I Nr. 172/2013"} -->
+<!-- {"label":"§ 3a","id":"NOR40179725","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
 
-§ 3a. (1) Soweit dieses Bundesgesetz von Aspiranten spricht, sind damit auch Personen, die als Ausgleichsmaßnahme gemäß § 3c Abs. 7 des Apothekengesetzes eine einjährige fachliche Ausbildung in einer öffentlichen Apotheke oder Anstaltsapotheke wählen, gemeint.
-(2) Soweit dieses Bundesgesetz von Apothekern spricht, sind damit auch Apotheker, die gemäß § 18 der Pharmazeutischen Fachkräfteverordnung in der Fassung der Verordnung BGBl. II Nr. 360/2011 vorübergehend und gelegentlich als Erbringer von Dienstleistungen im Sinne der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, tätig werden, gemeint.
+§ 3a. (1) Soweit dieses Bundesgesetz von Aspiranten spricht, sind damit auch Personen, die als Ausgleichsmaßnahme gemäß § 3c Abs. 7 des Apothekengesetzes eine einjährige fachliche Ausbildung in einer öffentlichen Apotheke oder Krankenhausapotheke wählen, gemeint.
+(2) Apotheker im Sinn dieses Bundesgesetzes sind auch Apotheker, die gemäß § 3g Apothekengesetz vorübergehend und gelegentlich Dienstleistungen im Sinne der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen erbringen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40026018","since":"2002-01-01"} -->
@@ -53,11 +53,11 @@ language_status: "official"
 § 4. Soweit durch dieses Bundesgesetz nicht anderes bestimmt wird, beziehen sich Verweisungen auf Bestimmungen anderer Bundesgesetze auf deren jeweils geltende Fassung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40026019","since":"2002-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40179726","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **Datenschutz**
 § 5. (1) Die Gehaltskasse ist im Sinne des Datenschutzgesetzes, BGBl. Nr. 165/1999, zur Verarbeitung und Verwendung von personenbezogenen Daten ermächtigt, soweit dies für die Gehaltskasse eine wesentliche Voraussetzung zur Erfüllung ihrer gesetzlichen Aufgaben ist. Im Rahmen der Verwaltungsgemeinschaft mit der Österreichischen Apothekerkammer gemäß § 66 Abs. 3 ist die Gehaltskasse auch ermächtigt, jene Daten zu ermitteln und zu verarbeiten, die zur Erfüllung der gesetzlichen Aufgaben der Österreichischen Apothekerkammer für diese eine wesentliche Voraussetzung darstellen. Zulässigerweise von der Gehaltskasse verarbeitete Daten dürfen unter Beachtung des Datenschutzgesetzes auch an Dritte übermittelt werden.
-(2) Die Gehaltskasse ist in Erfüllung ihrer Aufgaben gemäß § 1 Abs. 2 Z 1 insbesondere zur Verarbeitung und Verwendung folgender personenbezogener Daten betreffend aller Mitglieder gemäß § 6 ermächtigt: Stammdaten, Daten betreffend Dienstverhältnisse zu öffentlichen Apotheken und Anstaltsapotheken, Daten betreffend die Einstufung, die Vorrückung, gewährte Zulagen sowie Mitgliedsbeiträge an Berufsverbände, sowie alle für die Besoldung relevanten Daten, gewährte Vergütungen und Verrechnungsdaten. Übermittlungen dürfen insbesondere an Sozialversicherungsträger, Gerichte, Ämter und Behörden, mit der Auszahlung befasste Banken, gesetzliche Berufsvertretungen sowie die Österreichische Apothekerkammer erfolgen.
+(2) Die Gehaltskasse ist in Erfüllung ihrer Aufgaben gemäß § 1 Abs. 2 Z 1 insbesondere zur Verarbeitung und Verwendung folgender personenbezogener Daten betreffend aller Mitglieder gemäß § 6 ermächtigt: Stammdaten, Daten betreffend Dienstverhältnisse zu öffentlichen Apotheken und Krankenhausapotheken, Daten betreffend die Einstufung, die Vorrückung, gewährte Zulagen sowie Mitgliedsbeiträge an Berufsverbände, sowie alle für die Besoldung relevanten Daten, gewährte Vergütungen und Verrechnungsdaten. Übermittlungen dürfen insbesondere an Sozialversicherungsträger, Gerichte, Ämter und Behörden, mit der Auszahlung befasste Banken, gesetzliche Berufsvertretungen sowie die Österreichische Apothekerkammer erfolgen.
 (3) Die Gehaltskasse ist in Erfüllung ihrer Aufgaben gemäß § 1 Abs. 2 Z 3 insbesondere zur Verarbeitung und Verwendung jener personenbezogener Daten betreffend alle Apothekenbetriebe, begünstigten Bezieher und Versicherten ermächtigt, die zur Erfüllung der Aufgaben
 - 1. nach der österreichischen Arzneitaxe 1962,
 - 2. auf Grund von mit dem Hauptverband der österreichischen Sozialversicherungsträger abgeschlossenen Gesamtverträgen gemäß § 349 Abs. 3 ASVG,
@@ -67,17 +67,17 @@ notwendig sind, insbesondere Stamm- und Verrechnungsdaten, Verordnungsdaten, zah
 (5) Die Gehaltskasse ist in Erfüllung ihrer Aufgaben gemäß § 1 Abs. 2 Z 5 insbesondere zur Verarbeitung und Verwendung folgender personenbezogener Daten betreffend alle Bezieher von Leistungen aus dem Wohlfahrts- und Unterstützungsfonds ermächtigt: Stammdaten der Leistungsbezieher, Leistungsgrund, Höhe und Art der Leistung, Lohnverrechnungsdaten, geleistete Mitgliedsbeiträge und sonstige zur Verwaltung der gewährten Leistungen notwendige Daten. Übermittlungen dürfen insbesondere an Sozialversicherungsträger, Gerichte, Ämter und Behörden, mit der Auszahlung befasste Banken und den jeweiligen Dienstgeber erfolgen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40153660","since":"2013-08-07","amended_by":"BGBl. I Nr. 172/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40179727","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **Mitgliedschaft**
 § 6. (1) Die Gehaltskasse gliedert sich in die Abteilung der Dienstnehmer und in die Abteilung der Dienstgeber.
 (2) Mitglieder in der Abteilung der Dienstnehmer sind
-- 1. in einer öffentlichen Apotheke oder Anstaltsapotheke tätige Apotheker und Aspiranten,
-- 2. Apotheker, die auf Grund eines Dienstvertrages zu einer öffentlichen Apotheke oder zum Rechtsträger einer Anstaltsapotheke im Auftrag dieser Apotheke in einer Krankenanstalt oder einer vergleichbaren Pflegeeinrichtung als Apotheker tätig sind,
+- 1. in einer öffentlichen Apotheke oder Krankenhausapotheke tätige Apotheker und Aspiranten,
+- 2. Apotheker, die auf Grund eines Dienstvertrages zu einer öffentlichen Apotheke oder zum Rechtsträger einer Krankenhausapotheke im Auftrag dieser Apotheke in einer Krankenanstalt oder einer vergleichbaren Pflegeeinrichtung als Apotheker tätig sind,
 - 3. stellenlos gewordene Apotheker und Aspiranten, welche bei der Stellenvermittlung der Gehaltskasse als stellensuchend gemeldet sowie bereit und in der Lage sind, eine zumutbare Stelle anzunehmen,
 - 4. Apotheker, die durch eine Funktion in einer gesetzlichen Berufsvertretung der Apotheker oder auf Grund eines öffentlichen Mandates an der Ausübung des Apothekerberufes verhindert sind.
 (3) Mitglieder in der Abteilung der Dienstgeber sind
-- 1. alle physischen und juristischen Personen, die nach den Bestimmungen des Apothekengesetzes, RGBl. Nr. 5/1907, die Berechtigung zum Betrieb einer öffentlichen Apotheke oder einer Anstaltsapotheke besitzen und diese Berechtigung auch ausüben,
+- 1. alle physischen und juristischen Personen, die nach den Bestimmungen des Apothekengesetzes, RGBl. Nr. 5/1907, die Berechtigung zum Betrieb einer öffentlichen Apotheke oder einer Krankenhausapotheke besitzen und diese Berechtigung auch ausüben,
 - 2. die Miteigentümer von öffentlichen Apotheken, sofern diese in ihrer Apotheke als Aspirant oder Apotheker tätig sind,
 - 3. im Falle der Verpachtung einer öffentlichen Apotheke an Stelle der Betriebsrechtsinhaber und Miteigentümer jedoch die Pächter.
 (4) Wird die Apotheke gemäß § 17 Abs. 2 Z 4 Apothekengesetz verpachtet, bleibt ein Verpächter für die Dauer der Verpachtung entgegen Abs. 3 Z 3 und Abs. 7 zusätzlich zum Pächter Mitglied in der Abteilung der Dienstgeber. Ist ein sonstiges Mitglied aus der Abteilung der Dienstgeber wegen Ausübung einer Funktion in einer gesetzlichen Berufsvertretung der Apotheker oder auf Grund eines öffentlichen Mandates an der Ausübung des Apothekerberufes verhindert, bleibt dieses entgegen Abs. 3 Z 2 für die Dauer dieser Funktion Mitglied in der Abteilung der Dienstgeber.
@@ -99,18 +99,18 @@ notwendig sind, insbesondere Stamm- und Verrechnungsdaten, Verordnungsdaten, zah
 - 7. Zuwendungen, Zinsen und sonstige Einkünfte.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40049787","since":"2004-02-14","amended_by":"BGBl. I Nr. 5/2004"} -->
+<!-- {"label":"§ 8","id":"NOR40179728","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **Mitgliedsbeiträge**
 § 8. (1) Für die Dauer ihrer Mitgliedschaft haben alle Mitglieder der Gehaltskasse Mitgliedsbeiträge zu entrichten. Die Höhe der Mitgliedsbeiträge ist vom Vorstand nach Maßgabe des Abs. 3 zu beschließen.
-(2) Bei Mitgliedern gemäß § 6 Abs. 2 Z 3 und § 6 Abs. 4 kann der Vorstand - insbesondere unter Berücksichtigung der wirtschaftlichen Situation dieser Mitglieder - beschließen, von der Einhebung von Mitgliedsbeiträgen abzusehen.
+(2) Bei Mitgliedern gemäß § 6 Abs. 2 Z 3 und § 6 Abs. 4 kann der Vorstand – insbesondere unter Berücksichtigung der wirtschaftlichen Situation dieser Mitglieder – beschließen, von der Einhebung von Mitgliedsbeiträgen abzusehen.
 (3) Die Höhe der Mitgliedsbeiträge darf monatlich höchstens betragen:
 - 1. bei Mitgliedern in der Abteilung der Dienstnehmer, die von der Gehaltskasse besoldet werden, 8 vH des ihnen gemäß den Bestimmungen dieses Bundesgesetzes zustehenden Monatsbezuges,
 - 2. bei Miteigentümern, die nicht verantwortliche Leiter einer Apotheke sind sowie bei Riskenausgleichern, 8 vH des Monatsbezuges, der ihnen im Falle der Besoldung durch die Gehaltskasse nach den Bestimmungen dieses Bundesgesetzes zustehen würde,
 - 3. bei Mitgliedern in der Abteilung der Dienstgeber, ausgenommen die Miteigentümer und die Mitglieder gemäß § 6 Abs. 4, 1 vH der für einen im Volldienst stehenden Apotheker monatlich zu entrichtenden Gehaltskassenumlage zuzüglich 8 vH der Umlage, die für jeden in der Apotheke tätigen Apotheker und Aspiranten zu leisten ist; werden keine Apotheker und Aspiranten in der Apotheke beschäftigt, ist an Stelle des Betrages von 1 vH der für einen im Volldienst stehenden Apotheker monatlich zu entrichtenden Gehaltskassenumlage 8 vH dieser Umlage zu entrichten,
 - 4. bei Mitgliedern in der Abteilung der Dienstgeber, ausgenommen die Miteigentümer und die Mitglieder gemäß § 6 Abs. 4, 0,15 vH des Betrages des in ihrer Apotheke im vorangegangenen Kalenderjahr mit den begünstigten Beziehern getätigten Umsatzes zur Erfüllung der gemäß § 1 Abs. 2 Z 3 der Gehaltskasse obliegenden Aufgaben.
 (4) Den durch die Gehaltskasse besoldeten Mitgliedern in der Abteilung der Dienstnehmer werden die Mitgliedsbeiträge von ihrem Gehalt oder von ihrer Entlohnung anlässlich der Bezugsauszahlung von der Gehaltskasse monatlich einbehalten.
-(5) Der Leiter einer öffentlichen Apotheke oder einer Anstaltsapotheke hat die vom Dienstgeber und von den Riskenausgleichern sowie Miteigentümern zu leistenden Beiträge monatlich an die Gehaltskasse abzuführen.
+(5) Der Leiter einer öffentlichen Apotheke oder einer Krankenhausapotheke hat die vom Dienstgeber und von den Riskenausgleichern sowie Miteigentümern zu leistenden Beiträge monatlich an die Gehaltskasse abzuführen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40026023","since":"2002-01-01"} -->
@@ -135,45 +135,45 @@ notwendig sind, insbesondere Stamm- und Verrechnungsdaten, Verordnungsdaten, zah
 (6) Die Gehaltskasse hat die Riskenausgleichsbeiträge bei jeder Änderung der Gehaltskassenumlagen neu zu berechnen und nach den Bestimmungen dieses Bundesgesetzes kundzumachen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40119907","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 11","id":"NOR40179729","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **Zahlung der Gehaltskassenumlagen und der Riskenausgleichsbeiträge**
-§ 11. (1) Die Gehaltskasse hat zu Beginn eines jeden Monats dem Leiter einer öffentlichen Apotheke oder einer Anstaltsapotheke die nach den Bestimmungen dieses Bundesgesetzes von ihm abzuführenden Mitgliedsbeiträge, Gehaltskassenumlagen und Riskenausgleichsbeiträge vorzuschreiben.
+§ 11. (1) Die Gehaltskasse hat zu Beginn eines jeden Monats dem Leiter einer öffentlichen Apotheke oder einer Krankenhausapotheke die nach den Bestimmungen dieses Bundesgesetzes von ihm abzuführenden Mitgliedsbeiträge, Gehaltskassenumlagen und Riskenausgleichsbeiträge vorzuschreiben.
 (2) Auf Antrag des Dienstgebers ist ein Vorschreibungsbescheid zu erlassen; der Antrag ist längstens bis zum Ablauf des der Vorschreibung (Abs. 1) folgenden Monats zu stellen.
-(3) Der Leiter einer öffentlichen Apotheke oder einer Anstaltsapotheke ist verpflichtet, die gemäß § 8 Abs. 5 abzuführenden Mitgliedsbeiträge sowie die vom Dienstgeber zu leistenden Gehaltskassenumlagen und Riskenausgleichsbeiträge an die Gehaltskasse bis zum 20. eines jeden Monats im vorhinein zu entrichten.
-(4) Die Gehaltskasse ist berechtigt, ihre gemäß Abs. 3 fälligen Forderungen sowie die für Rückstände ihr selbst durch die Säumnis entstandenen Kosten auf Rezeptbeträge, die den säumigen Inhabern öffentlicher Apotheken oder Anstaltsapotheken nach § 43 zustehen, aufzurechnen. Als Inhaber ist derjenige anzusehen, auf dessen Rechnung der Betrieb geführt wird.
+(3) Der Leiter einer öffentlichen Apotheke oder einer Krankenhausapotheke ist verpflichtet, die gemäß § 8 Abs. 5 abzuführenden Mitgliedsbeiträge sowie die vom Dienstgeber zu leistenden Gehaltskassenumlagen und Riskenausgleichsbeiträge an die Gehaltskasse bis zum 20. eines jeden Monats im vorhinein zu entrichten.
+(4) Die Gehaltskasse ist berechtigt, ihre gemäß Abs. 3 fälligen Forderungen sowie die für Rückstände ihr selbst durch die Säumnis entstandenen Kosten auf Rezeptbeträge, die den säumigen Inhabern öffentlicher Apotheken oder Krankenhausapotheken nach § 43 zustehen, aufzurechnen. Als Inhaber ist derjenige anzusehen, auf dessen Rechnung der Betrieb geführt wird.
 (5) Zahlungsrückstände sind gemäß den Bestimmungen des § 3 des Verwaltungsvollstreckungsgesetzes 1991, BGBl. Nr. 53/1991, auf Grund eines Rückstandsausweises einzutreiben.
-(6) Für die Befriedigung der der Gehaltskasse gegen Dienstgeber gesetzlich zustehenden Forderungen im Insolvenzverfahren gelten die Vorschriften des Bundesgesetzes über das Insolvenzverfahren (Insolvenzordnung - IO) über die Steuern und Gebühren.
+(6) Für die Befriedigung der der Gehaltskasse gegen Dienstgeber gesetzlich zustehenden Forderungen im Insolvenzverfahren gelten die Vorschriften des Bundesgesetzes über das Insolvenzverfahren (Insolvenzordnung – IO) über die Steuern und Gebühren.
 (7) Zu Unrecht entrichtete Zahlungen für Vorschreibungen nach Abs. 1 können innerhalb von drei Jahren nach der Zahlung, sofern sie jedoch durch Nichteinhaltung der Meldevorschriften (§ 12 Abs. 1) entstanden sind, innerhalb eines Jahres zurückgefordert werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40026026","since":"2002-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40179730","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **Meldungen**
-§ 12. (1) Der Leiter einer öffentlichen Apotheke oder einer Anstaltsapotheke ist verpflichtet, binnen drei Werktagen die Aufnahme und die Beendigung des Dienstes eines Aspiranten oder Apothekers sowie alle für die Vorschreibung (§ 11 Abs. 1) maßgebenden Tatsachen der Gehaltskasse schriftlich zu melden.
+§ 12. (1) Der Leiter einer öffentlichen Apotheke oder einer Krankenhausapotheke ist verpflichtet, binnen drei Werktagen die Aufnahme und die Beendigung des Dienstes eines Aspiranten oder Apothekers sowie alle für die Vorschreibung (§ 11 Abs. 1) maßgebenden Tatsachen der Gehaltskasse schriftlich zu melden.
 (2) Der Vorstand der Gehaltskasse ist befugt, andere gleichwertige Modalitäten für die Erstattung der Meldungen, insbesondere solche im Wege elektronischer Datenübermittlung, beschlussmäßig zu ermöglichen.
 (3) Die durch Unterlassung einer Meldung oder Erstattung einer dem Dienstausmaß widersprechenden oder sonst unrichtigen Meldung der Gehaltskasse entgangenen Gehaltskassenumlagen, Riskenausgleichsbeiträge und Mitgliedsbeiträge sind nachzuzahlen. Gleichzeitig ist ein Säumniszuschlag zu leisten, der bis zur Hälfte der nachzuzahlenden Beträge betragen kann.
 (4) Der Vorstand hat nähere Regelungen über die Höhe dieser Säumniszuschläge zu beschließen, wobei auf die Dauer der Säumnis Bedacht zu nehmen ist.
 (5) Ansprüche im Sinne des Abs. 3 erlöschen mit Ablauf von drei Jahren nach Kenntnis der die Zahlungspflicht begründenden Umstände.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40026027","since":"2002-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40179731","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **2. Hauptstück**
 **Leistungen der Gehaltskasse**
 **1. Abschnitt**
 **Bemessung und Auszahlung der Bezüge**
 **Gehalt und Entlohnung**
-§ 13. Die Gehaltskasse hat die Bezüge (Gehalt, Entlohnung, Familienzulagen, Sonderzahlungen) aller in öffentlichen Apotheken und in Anstaltsapotheken auf Grund eines Dienstvertrages angestellten Aspiranten und Apotheker nach Maßgabe der folgenden Bestimmungen zu bemessen und auszuzahlen.
+§ 13. Die Gehaltskasse hat die Bezüge (Gehalt, Entlohnung, Familienzulagen, Sonderzahlungen) aller in öffentlichen Apotheken und in Krankenhausapotheken auf Grund eines Dienstvertrages angestellten Aspiranten und Apotheker nach Maßgabe der folgenden Bestimmungen zu bemessen und auszuzahlen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40026028","since":"2002-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40179732","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **Gehaltsschema**
 § 14. (1) Der Bemessung der den angestellten Apothekern gebührenden Bezüge ist ein Gehaltsschema zugrunde zu legen, das 18 Gehaltsstufen zu umfassen hat. Die Entlohnung für Aspiranten hat für die einjährige Dauer der Ausbildung und deren allfällige Verlängerung aus einem einheitlichen Monatsbezug zu bestehen. Das Gehaltsschema, die Höhe der Entlohnung, die Höhe der Familienzulagen sowie die Höhe und die Anzahl der Sonderzahlungen (mindestens zwei pro Kalenderjahr) sind vom Vorstand nach Verhandlungen zwischen den Kollektivvertragspartnern festzusetzen und kundzumachen.
 (2) Der für die niedrigste Gehaltsstufe des Gehaltsschemas für Apotheker festzusetzende Gehalt darf den nach § 118 Abs. 3 des Gehaltsgesetzes 1956, BGBl. Nr. 54, einem Beamten der Verwendungsgruppe A in der ersten Gehaltsstufe der III. Dienstklasse gebührenden Gehalt nicht unterschreiten. Der für die höchste Gehaltsstufe dieses Gehaltsschemas festzusetzende Gehalt darf nicht geringer sein als der nach der vorgenannten Bestimmung des Gehaltsgesetzes einem Beamten in der dritten Gehaltsstufe der VII. Dienstklasse gebührende Gehalt.
 (3) Die einem Aspiranten gebührende Entlohnung ist mit mindestens 20 vH und höchstens 50 vH des Durchschnittes der 18 Gehaltsstufen für Apotheker festzusetzen.
-(4) Die Einreihung in eine Gehaltsstufe hat sich nach den in öffentlichen Apotheken oder in Anstaltsapotheken als Apotheker tatsächlich zurückgelegten und bei der Gehaltskasse gemeldeten Dienstzeiten und nach den für die Vorrückung in höhere Bezüge angerechneten Zeiträumen zu richten.
+(4) Die Einreihung in eine Gehaltsstufe hat sich nach den in öffentlichen Apotheken oder in Krankenhausapotheken als Apotheker tatsächlich zurückgelegten und bei der Gehaltskasse gemeldeten Dienstzeiten und nach den für die Vorrückung in höhere Bezüge angerechneten Zeiträumen zu richten.
 (5) Die Vorrückungsfrist in die nächste Gehaltsstufe hat zwei im Apothekendienst zurückgelegte oder angerechnete Jahre zu betragen.
 
 ## § 15
@@ -208,7 +208,7 @@ notwendig sind, insbesondere Stamm- und Verrechnungsdaten, Verordnungsdaten, zah
 (3) Ebenso sind Ansprüche des Dienstnehmers wegen einer vom Dienstgeber verschuldeten vorzeitigen Beendigung des Dienstverhältnisses einschließlich einer allfälligen Abfertigung sowie Ansprüche wegen einer vom Dienstgeber verschuldeten Verzögerung des Dienstantrittes nur gegen den Dienstgeber geltend zu machen. Dies gilt auch für Ansprüche des Dienstnehmers auf eine allfällige Urlaubsersatzleistung.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40153663","since":"2013-08-07","amended_by":"BGBl. I Nr. 172/2013"} -->
+<!-- {"label":"§ 19","id":"NOR40179733","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **Anspruch auf Anrechnung von Dienstzeiten**
 § 19. (1) Den von der Gehaltskasse zu besoldenden Dienstnehmern sind ohne Ansuchen für die Vorrückung in höhere Bezüge anzurechnen:
@@ -224,8 +224,8 @@ notwendig sind, insbesondere Stamm- und Verrechnungsdaten, Verordnungsdaten, zah
   - a) einer wissenschaftlichen, mit der pharmazeutischen Berufsausbildung zusammenhängenden Lehrtätigkeit an Instituten und Laboratorien der österreichischen Universitäten nach Abschluss des Doktoratstudiums im Höchstausmaß von fünf Jahren,
   - b) einer pharmazeutisch fachlichen Tätigkeit in behördlich autorisierten Untersuchungsanstalten, in der inländischen pharmazeutischen Industrie oder im inländischen pharmazeutischen Großhandel, bis zum Höchstausmaß von zwei Jahren,
   - c) einer Tätigkeit als Angestellter einer Standesvertretung der Apotheker oder des offiziellen Kundmachungsorgans der Gehaltskasse,
-- 5. Zeiten, während derer der Dienstnehmer - sofern er Bürger einer der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft ist - in einem Mitgliedstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweiz als angestellter Apotheker in einer öffentlichen Apotheke oder Anstaltsapotheke beschäftigt war,
-- 6. Zeiten einer Berufstätigkeit als Apotheker in öffentlichen Apotheken oder in Anstaltsapotheken außerhalb des Geltungsbereichs des Abkommens über den Europäischen Wirtschaftsraum und der Schweiz für Staatsangehörige der Staaten, die Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind, oder für Staatsangehörige der Schweizerischen Eidgenossenschaft, sowie Zeiten einer Berufstätigkeit als Apotheker in öffentlichen Apotheken oder in Anstaltsapotheken außerhalb Österreichs für Staatsangehörige von Staaten, die nicht Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum, oder nicht Staatsangehörige der Schweizerischen Eidgenossenschaft sind, jeweils bis zum Höchstausmaß von zwei Jahren,
+- 5. Zeiten, während derer der Dienstnehmer – sofern er Bürger einer der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft ist – in einem Mitgliedstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweiz als angestellter Apotheker in einer öffentlichen Apotheke oder Krankenhausapotheke beschäftigt war,
+- 6. Zeiten einer Berufstätigkeit als Apotheker in öffentlichen Apotheken oder in Krankenhausapotheken außerhalb des Geltungsbereichs des Abkommens über den Europäischen Wirtschaftsraum und der Schweiz für Staatsangehörige der Staaten, die Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind, oder für Staatsangehörige der Schweizerischen Eidgenossenschaft, sowie Zeiten einer Berufstätigkeit als Apotheker in öffentlichen Apotheken oder in Krankenhausapotheken außerhalb Österreichs für Staatsangehörige von Staaten, die nicht Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum, oder nicht Staatsangehörige der Schweizerischen Eidgenossenschaft sind, jeweils bis zum Höchstausmaß von zwei Jahren,
 - 7. Zeiten der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes.
 (3) Bei den Anrechnungsgründen der Abs. 1 und Abs. 2 Z 1 bis 4 sowie 6 und 7 sind für Bürger der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum und der Schweizerischen Eidgenossenschaft die entsprechenden Zeiten in diesen Mitgliedstaaten den jeweiligen österreichischen Zeiten gleichzuhalten.
 
@@ -428,12 +428,12 @@ der Gehaltskassenumlage für einen Apotheker im Volldienst.
 (2) Auf Antrag des Leistungsempfängers ist auch über eine allfällige Änderung in der Leistungshöhe bescheidmäßig abzusprechen. Ein entsprechender Antrag auf Erlassung eines Bescheides ist binnen vier Wochen ab Zustellung der formlosen Verständigung zu stellen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40026057","since":"2002-01-01"} -->
+<!-- {"label":"§ 43","id":"NOR40179734","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **4. Abschnitt**
 **Verrechnung ärztlicher Verschreibungen für Rechnung begünstigter Bezieher**
-§ 43. (1) Alle Forderungen, die den Inhabern von öffentlichen Apotheken und von Anstaltsapotheken aus Lieferungen auf Grund ärztlicher Verschreibungen gegenüber begünstigten Beziehern (§ 1 Abs. 2 Z 3) zustehen, gehen im Zeitpunkt ihrer Entstehung an die Gehaltskasse über und können nur von dieser geltend gemacht werden.
-(2) Die Leiter der öffentlichen Apotheken und der Anstaltsapotheken haben die ärztlichen Verschreibungen (Rezepte), auf Grund deren Lieferungen für Rechnung der begünstigten Bezieher erbracht worden sind, nach Taxierung und Erstellung der Abrechnung bei der Gehaltskasse einzureichen.
+§ 43. (1) Alle Forderungen, die den Inhabern von öffentlichen Apotheken und von Krankenhausapotheken aus Lieferungen auf Grund ärztlicher Verschreibungen gegenüber begünstigten Beziehern (§ 1 Abs. 2 Z 3) zustehen, gehen im Zeitpunkt ihrer Entstehung an die Gehaltskasse über und können nur von dieser geltend gemacht werden.
+(2) Die Leiter der öffentlichen Apotheken und der Krankenhausapotheken haben die ärztlichen Verschreibungen (Rezepte), auf Grund deren Lieferungen für Rechnung der begünstigten Bezieher erbracht worden sind, nach Taxierung und Erstellung der Abrechnung bei der Gehaltskasse einzureichen.
 (3) Die Gehaltskasse hat die auf Grund der Abrechnungen der ärztlichen Verschreibungen sich ergebenden Beträge binnen zwei Wochen nach ihrer Einreichung an den Inhaber der Apotheke, von der die Lieferung erbracht wurde, zu Handen des verantwortlichen Leiters zu bezahlen.
 
 ## § 44
@@ -754,7 +754,7 @@ der Gehaltskassenumlage für einen Apotheker im Volldienst.
 (5) Die Neuwahl des Vorstandes ist spätestens drei Monate nach Ernennung des Verwalters vorzunehmen.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40139473","since":"2012-06-15","amended_by":"BGBl. I Nr. 54/2012"} -->
+<!-- {"label":"§ 74","id":"NOR40179735","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **6. Hauptstück**
 **Übergangs- und Schlussbestimmungen**
@@ -762,7 +762,7 @@ der Gehaltskassenumlage für einen Apotheker im Volldienst.
 (1a) § 33 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 tritt mit 1. Jänner 2003 in Kraft, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz BMVG etwas anderes angeordnet wird.
 (2) Mit In-Kraft-Treten dieses Bundesgesetzes tritt das Gehaltskassengesetz 1959, BGBl. Nr. 254, außer Kraft.
 (3) Bis zur Beschlussfassung des Vorstandes im Sinne der §§ 8 Abs. 1, 9 Abs. 5, 14 Abs. 1, 20 Abs. 2, sowie 66 Abs. 7 dieses Bundesgesetzes gelten die zuletzt in Kraft stehenden Gehaltsschemata, Sonderzahlungen, Familienzulagen, Riskenausgleichsbeiträge, Umlagen, Mitgliedsbeiträge, Dienstzeitanrechnungsbeträge und der Verwaltungskostenschlüssel weiter.
-(4) Sollte nach In-Kraft-Treten dieses Bundesgesetzes ein Dispensant in einer öffentlichen Apotheke oder Anstaltsapotheke tätig werden, so sind die vor In-Kraft-Treten dieses Bundesgesetzes für Dispensanten geltenden Bestimmungen (Mitgliedschaft, Meldeverpflichtung, Mitgliedsbeiträge und Höhe des Gehaltsschemas und der Umlage) auf diese Person sinngemäß anzuwenden.
+(4) Sollte nach In-Kraft-Treten dieses Bundesgesetzes ein Dispensant in einer öffentlichen Apotheke oder Krankenhausapotheke tätig werden, so sind die vor In-Kraft-Treten dieses Bundesgesetzes für Dispensanten geltenden Bestimmungen (Mitgliedschaft, Meldeverpflichtung, Mitgliedsbeiträge und Höhe des Gehaltsschemas und der Umlage) auf diese Person sinngemäß anzuwenden.
 (5) Ebenso gelten alle von der Delegiertenversammlung auf Basis des Gehaltskassengesetzes 1959 beschlossenen Richtlinien bis zu einer Beschlussfassung nach diesem Bundesgesetz weiter.
 (6) Die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes geltende Regelung der dienst-, besoldungs- und pensionsrechtlichen Verhältnisse der Angestellten und sonstigen Hilfskräfte der Gehaltskasse ist bis zu einer Neuregelung im Sinne des § 50 Abs. 1 Z 3 dieses Bundesgesetzes weiter anzuwenden.
 (7) Im Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes in Kraft stehende Bescheide über die Zuerkennung von Kinderzulagen gemäß § 23 Gehaltskassengesetz 1959 gelten als Bescheide über die Zuerkennung von Kinderzulagen gemäß § 27 dieses Bundesgesetzes.
