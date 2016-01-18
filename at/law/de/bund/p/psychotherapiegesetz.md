@@ -20,12 +20,16 @@ language_status: "official"
 (2) Die selbständige Ausübung der Psychotherapie besteht in der eigenverantwortlichen Ausführung der im Abs. 1 umschriebenen Tätigkeiten, unabhängig davon, ob diese Tätigkeiten freiberuflich oder im Rahmen eines Arbeitsverhältnisses ausgeübt werden.
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40161797","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 1a","id":"NOR40179737","since":"2016-01-18"} -->
 
 **Umsetzung von Unionsrecht**
 § 1a. Durch dieses Bundesgesetz werden
-- 1. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl Nr. L 88 vom 4.4.2011 S. 45, sowie
-- 2. die Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Person mit Anspruch auf internationalem Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 337 vom 20.12.2011 S. 9,
+- 1. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 4.4.2011 S. 45,
+- 2. die Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Person mit Anspruch auf internationalen Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 337 vom 20.12.2011 S. 9,
+- 3. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 268 vom 15.10.2015 S. 35,
+- 4. die Durchführungsverordnung (EU) 2015/983 betreffend das Verfahren zur Ausstellung des Europäischen Berufsausweises und die Anwendung des Vorwarnmechanismus gemäß der Richtlinie 2005/36/EG, ABl. Nr. L 159/27 vom 25.06.2015,
+- 5. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, zuletzt geändert durch den Beschluss Nr. 1/2015 des Gemischten Ausschusses, ABl. Nr. L 148/38 vom 13.06.2015,
+- 6. die Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zuletzt geändert durch die Richtlinie 2014/67/EU, ABl. Nr. L 159 vom 28.5.2014 S. 11,
 in österreichisches Recht umgesetzt.
 
 ## § 2
@@ -126,14 +130,14 @@ in österreichisches Recht umgesetzt.
 - 9. einen in Österreich nostrifizierten Abschluß eines ordentlichen Studiums im Sinne der Z 8 an einer ausländischen Universität nachweist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40161839","since":"2014-04-25"} -->
+<!-- {"label":"§ 11","id":"NOR40179738","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **Voraussetzungen für die selbständige Ausübung der Psychotherapie**
 § 11. Zur selbständigen Ausübung der Psychotherapie ist berechtigt, wer
 - 1. das psychotherapeutische Propädeutikum und das psychotherapeutische Fachspezifikum erfolgreich absolviert hat,
 - 2. eigenberechtigt ist,
 - 3. das 28. Lebensjahr vollendet hat,
-- 4. die zur Erfüllung der Berufspflichten erforderliche gesundheitliche Eignung und Vertrauenswürdigkeit nachgewiesen hat und
+- 4. die zur Erfüllung der Berufspflichten erforderliche gesundheitliche Eignung und Vertrauenswürdigkeit sowie die für die Berufsausübung erforderlichen Kenntnisse der deutschen Sprache (§ 17 Abs. 3a) nachgewiesen hat und
 - 5. in die Psychotherapeutenliste nach Anhörung des Psychotherapiebeirates eingetragen worden ist.
 
 ## § 12
@@ -218,14 +222,20 @@ zu übermitteln.
 (6) Der Psychotherapeut hat dem Patienten, dessen gesetzlichen Vertreter oder dessen Vorsorgebevollmächtigten oder Personen, die von der behandelten Person als auskunftsberechtigt benannt wurden, auf Nachfrage Auskunft über die abgeschlossene Berufshaftpflichtversicherung (Abs. 1 bis 3), insbesondere den Versicherer, zu erteilen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40161843","since":"2014-04-25"} -->
+<!-- {"label":"§ 17","id":"NOR40179739","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **Psychotherapeutenliste**
 § 17. (1) Der Bundeskanzler hat zur Wahrung des öffentlichen Interesses an einer geordneten Erfassung eine Liste der zur selbständigen Ausübung der Psychotherapie berechtigten Personen zu führen (Psychotherapeutenliste).
 (2) Die im Abs. 1 genannten Personen haben sich vor Aufnahme der selbständigen Ausübung der Psychotherapie beim Bundeskanzleramt zur Eintragung in die Psychotherapeutenliste anzumelden und die erforderlichen Personal- und Ausbildungsnachweise vorzulegen.
 (3) Der Nachweis der für die Erfüllung der Berufspflichten eines Psychotherapeuten erforderlichen gesundheitlichen Eignung ist durch ein ärztliches Zeugnis zu erbringen. Der Nachweis der Vertrauenswürdigkeit ist durch eine Strafregisterbescheinigung zu erbringen, in der keine Verurteilung aufscheint, die eine verläßliche Berufsausübung nicht erwarten läßt. Das ärztliche Zeugnis und die Strafregisterbescheinigung dürfen im Zeitpunkt der Anmeldung zur Eintragung nicht älter als drei Monate sein.
+(3a) Der Nachweis der für die Berufsausübung erforderlichen Sprachkenntnisse ist durch ein Zertifikat über die erfolgreich abgelegte Sprachprüfung in der deutschen Sprache in der Niveaustufe C2 gemäß dem Gemeinsamen Europäischen Referenzrahmen für Sprachen des Europarats zu erbringen, sofern sich die für die Berufsausübung erforderlichen Kenntnisse der deutschen Sprache nicht nachweislich aus den vorgelegten Personal- und Ausbildungsnachweisen ergeben. Der Nachweis der Sprachkenntnisse kann entfallen, wenn eine der folgenden Voraussetzungen erfüllt ist:
+- 1. erfolgreich abgeschlossene Ausbildung zum Psychotherapeuten in deutscher Sprache in Österreich oder im sonstigen deutschsprachigen Raum,
+- 2. deutschsprachiges Hochschulstudium,
+- 3. erfolgreich absolviertes Studium der deutschen Sprache,
+- 4. deutschsprachige Matura oder ein gleichartiger und gleichwertiger Schulabschluss.
 (4) In der Anmeldung zur Eintragung sind insbesondere die psychotherapeutische Ausbildungseinrichtung, bei der das psychotherapeutische Fachspezifikum absolviert worden ist, im Hinblick auf die Zusatzbezeichnung, der in Aussicht genommene Berufssitz bei freiberuflicher Tätigkeit oder auch der in Aussicht genommene Dienstort bei einer Tätigkeit im Rahmen eines Arbeitsverhältnisses anzuführen.
 (5) Wer zur selbständigen Ausübung der Psychotherapie berechtigt ist, ist vom Bundeskanzler nach Anhörung des Psychotherapiebeirates in die Psychotherapeutenliste als Psychotherapeut einzutragen. Der Bundeskanzler hat Personen, die die Voraussetzungen nicht erfüllen, die Eintragung mit Bescheid zu versagen.
+(6) Der Bundesminister für Gesundheit hat im Rahmen der Anwendung der Richtlinie 2005/36/EG mit den zuständigen Behörden der anderen Mitgliedstaaten der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft zusammenzuarbeiten, Amtshilfe zu leisten und die erforderlichen Auskünfte unter Sicherstellung der Vertraulichkeit der ausgetauschten Informationen, insbesondere im Wege des Binnenmarktinformationssystems (IMI) im Sinne der IMI-Verordnung, einzuholen und zu erteilen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40161844","since":"2014-04-25"} -->
@@ -234,7 +244,7 @@ zu übermitteln.
 (2) Die Psychotherapeutenliste enthält Namen, Berufsbezeichnung, Zusatzbezeichnung, Berufssitz, Dienstort und psychotherapeutische Ausbildungseinrichtung und ist öffentlich. Die Einsichtnahme in die Psychotherapeutenliste sowie die Anfertigung von Abschriften ist jedermann gestattet. Für Kopien ist ein vom Bundeskanzler festzusetzender Kostenersatz zu leisten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40161795","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 19","id":"NOR40179740","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **Erlöschen der Berufsberechtigung**
 § 19. (1) Die Berechtigung zur selbständigen Ausübung der Psychotherapie erlischt:
@@ -243,6 +253,8 @@ zu übermitteln.
 - 3. auf Grund einer länger als fünf Jahre dauernden Einstellung der selbständigen Ausübung der Psychotherapie.
 (2) Der Bundeskanzler hat nach Anhörung des Psychotherapiebeirates in diesen Fällen die Streichung aus der Psychotherapeutenliste vorzunehmen und mit Bescheid festzustellen, daß die Berechtigung zur selbständigen Ausübung der Psychotherapie und zur Führung der Berufsbezeichnung „Psychotherapeut“ oder „Psychotherapeutin“ nicht besteht.
 (3) Der Bundesminister für Gesundheit hat auf Anfrage der zuständigen Behörden anderer Mitgliedstaaten der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft Informationen betreffend Berufsangehörige, die in Österreich in die Psychotherapeutenliste eingetragen sind oder waren, insbesondere über das Vorliegen von strafrechtlichen oder verwaltungsstrafrechtlichen Maßnahmen oder sonstige schwerwiegende, genau bestimmte Sachverhalte, die sich auf die selbständige Ausübung der Psychotherapie auswirken könnten, gemäß der Richtlinie 2011/24/EU insbesondere im Wege des Binnenmarktinformationssystems (IMI) gemäß der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zu erteilen.
+(4) Der Bundesminister für Gesundheit hat die zuständigen Behörden der anderen Mitgliedstaaten der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft über das Erlöschen der Berufsberechtigung und die Streichung aus der Psychotherapeutenliste gemäß Abs. 1 und 2 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Hierüber ist der Berufsangehörige schriftlich zu unterrichten, der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
+(Anm.: Abs. 5 bis 7 treten mit 27.2.2016 in Kraft.)
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40161845","since":"2014-04-25"} -->
