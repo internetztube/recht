@@ -31,14 +31,15 @@ language_status: "official"
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40155710","since":"2014-01-01","amended_by":"BGBl. I Nr. 185/2013"} -->
+<!-- {"label":"§ 2a","id":"NOR40179686","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Umsetzung von Unionsrecht**
 § 2a. Durch dieses Bundesgesetz werden
-- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008 zur Anpassung einiger Rechtsakte, für die das Verfahren des Artikels 251 des Vertrags gilt, an den Beschluss 1999/468/EG des Rates in Bezug auf das Regelungsverfahren mit Kontrolle, ABl. Nr. L 311 vom 21.11.2008 S. 1;
-- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, BGBl. III Nr. 133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei als Vertragsparteien infolge ihres Beitritts zur Europäischen Union, ABl. Nr. L 89 vom 28.03.2006 S. 30, BGBl. III Nr. 162/2006;
+- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 305 vom 24.10.2014 S. 115;
+- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, zuletzt geändert durch den Beschluss Nr. 1/2015 des Gemischten Ausschusses, ABl. Nr. L 148 vom 13.06.2015 S. 38;
 - 3. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 04.04.2011 S. 45;
-- 4. bis 6. (Anm.: aufgehoben durch BGBl I Nr. 185/2013)
+- 4. die Durchführungsverordnung (EU) 2015/983 betreffend das Verfahren zur Ausstellung des Europäischen Berufsausweises und die Anwendung des Vorwarnmechanismus gemäß der Richtlinie 2005/36/EG, ABl. Nr. L 159 vom 25.06.2015 S. 27;
+- 5. die Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zuletzt geändert durch die Richtlinie 2014/67/EU, ABl. Nr. L 159 vom 28.5.2014 S. 11;
 in österreichisches Recht umgesetzt.
 
 ## § 3
@@ -512,43 +513,54 @@ Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssi
 zu enthalten.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40155726","since":"2014-01-01","amended_by":"BGBl. I Nr. 185/2013"} -->
+<!-- {"label":"§ 28a","id":"NOR40179687","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **EWR-Anerkennung**
 § 28a. (1) Der Bundesminister für Gesundheit hat von einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft im gehobenen Dienst für Gesundheits- und Krankenpflege ausgestellte Qualifiaktionsnachweise gemäß §§ 29 oder 30 auf Antrag als Qualifiktionsnachweise im entsprechenden gehobenen Dienst für Gesundheits- und Krankenpflege anzuerkennen.
 (2) Einem Qualifikationsnachweis gemäß Abs. 1 gleichgestellt ist ein außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellter Ausbildungsnachweis im gehobenen Dienst für Gesundheits- und Krankenpflege (Drittlanddiplom), sofern sein Inhaber
 - 1. in einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft zur Ausübung des entsprechenden gehobenen Dienstes für Gesundheits- und Krankenpflege berechtigt ist und
 - 2. eine Bescheinigung des Staates gemäß Z 1 darüber vorlegt, dass er drei Jahre den entsprechenden gehobenen Dienst für Gesundheits- und Krankenpflege im Hoheitsgebiet dieses Staates ausgeübt hat.
-(3) und (4) (Anm.: aufgehoben durch BGBl. I Nr. 185/2013)
+(Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 185/2013)
 (5) Der Antragsteller hat
 - 1. einen Nachweis der Staatsangehörigkeit,
 - 2. den Qualifikationsnachweis, den Nachweis über die Berufsberechtigung im Herkunftsstaat und gegebenenfalls den Nachweis über erworbene Berufserfahrung,
 - 3. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung,
-- 4. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit und
+- 4. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit,
+- 4a. eine Bescheinigung der zuständigen Behörde des Herkunftstaats, dass die Berufsausübung nicht vorübergehend oder endgültig untersagt wurde, und
 - 5. einen Nachweis eines Wohnsitzes oder Zustellungsbevollmächtigten in Österreich
 vorzulegen. Nachweise gemäß Z 3 und 4 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Über eine Änderung des Wohnsitzes oder des Zustellungsbevollmächtigten (Z 5) hat der Antragsteller die Behörde umgehend zu benachrichtigen.
 (6) Der Bundesminister für Gesundheit, Familie und Jugend hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Anerkennung hat
 - 1. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG eine automatische Anerkennung vorgesehen ist (§ 29 Abs. 1 Z 1 bis 3), innerhalb von drei Monaten und
 - 2. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG keine automatische Anerkennung vorgesehen ist (§ 29 Abs. 1 Z 4 bis 6 und § 30), innerhalb von vier Monaten
-nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
+nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dienstleistungsgesetz, BGBl. I Nr. 100/2011, ist anzuwenden.
 (7) Personen, bei denen auf Grund wesentlicher Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation die Anerkennung im gehobenen Dienst für Gesundheits- und Krankenpflege unter der Bedingung der Absolvierung von Ausgleichsmaßnahmen erfolgt, sind berechtigt, innerhalb von zwei Jahre ab Erlassung des Anerkennungsbescheids die Pflegehilfe auszuüben; diese Frist ist nicht verlängerbar.
 (8) In Fällen, in denen auf Grund wesentlicher Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation die Anerkennung an die Bedingung der erfolgreichen Absolvierung einer Ausgleichsmaßnahme geknüpft wird, ist die Erfüllung der vorgeschriebenen Ausgleichsmaßnahme vom Bundesminister für Gesundheit im Anerkennungsbescheid einzutragen. Die Berechtigung zur Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege entsteht erst mit Eintragung.
+(9) Sofern im Rahmen des Verfahrens festgestellt wird, dass der Antragsteller gefälschte Berufsqualifikationsnachweise verwendet hat, hat der Bundesminister für Gesundheit die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger gerichtlicher Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der Berufsangehörige schriftlich zu unterrichten, der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
+(10) Der Bundesminister für Gesundheit hat im Rahmen der Anwendung der Richtlinie 2005/36/EG mit den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft zusammenzuarbeiten, Amtshilfe zu leisten und die erforderlichen Auskünfte unter Sicherstellung der Vertraulichkeit der ausgetauschten Informationen, insbesondere im Wege des Binnenmarktinformationssystems (IMI) im Sinne der IMI-Verordnung, einzuholen und zu erteilen.
+
+## § 28b
+<!-- {"label":"§ 28b","id":"NOR40179698","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+
+**EWR-Anerkennung – Europäischer Berufsausweis**
+§ 28b. (1) Der Bundesminister für Gesundheit hat auf Antrag eine EWR-Anerkennung eines Qualifikationsnachweises gemäß § 29 in der allgemeinen Gesundheits- und Krankenpflege im Wege des Europäischen Berufsausweises nach den Bestimmungen der Artikel 4a ff. der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 durchzuführen.
+(2) Für Personen, die in Österreich die allgemeine Gesundheits- und Krankenpflege rechtmäßig ausüben bzw. in Österreich einen Qualifikationsnachweis in der allgemeinen Gesundheits- und Krankenpflege erworben haben und eine EWR-Anerkennung in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft im Wege des Europäischen Berufsausweises elektronisch beantragen, sind vom Landeshauptmann die für den Herkunftstaat nach den Bestimmungen der Artikel 4a ff. der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zugewiesenen Aufgaben durchzuführen.
+(3) Der Bundesminister für Gesundheit kann durch Verordnung nähere Bestimmungen über das Verfahren gemäß Abs. 1 und 2 festlegen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40097135","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 29","id":"NOR40179688","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **EWR-Qualifikationsnachweise – allgemeine Gesundheits- und Krankenpflege**
 § 29. (1) Als Qualifikationsnachweise in der allgemeinen Gesundheits- und Krankenpflege sind folgende Qualifikationsnachweise gemäß § 28a Abs. 1 und 2 nach den Bestimmungen der Richtlinie 2005/36/EG anzuerkennen:
 - 1. Ausbildungsnachweise der Krankenschwestern und Krankenpfleger, die für die allgemeine Pflege verantwortlich sind, gemäß Anhang V Nummer 5.2.2. der Richtlinie 2005/36/EG;
 - 2. Ausbildungsnachweise der Krankenschwestern und Krankenpfleger, die für die allgemeine Pflege verantwortlich sind, einschließlich einer Bescheinigung gemäß Artikel 23 Abs. 1, 2, 3, 4, 5 oder 6 der Richtlinie 2005/36/EG;
-- 3. polnische bzw. rumänische Ausbildungsnachweise der Krankenschwestern und Krankenpfleger, die für die allgemeine Pflege verantwortlich sind, einschließlich einer Bescheinigung gemäß Artikel 33 Abs. 2 oder 3 bzw. Artikel 33a der Richtlinie 2005/36/EG;
+- 3. polnische bzw. rumänische Ausbildungsnachweise der Krankenschwestern und Krankenpfleger, die für die allgemeine Pflege verantwortlich sind, einschließlich einer Bescheinigung gemäß Artikel 33 Abs. 3 bzw. Artikel 33a der Richtlinie 2005/36/EG;
 - 4. Ausbildungsnachweise der Krankenschwestern und Krankenpfleger, die für die allgemeine Pflege verantwortlich sind, gemäß Artikel 10 lit. b der Richtlinie 2005/36/EG;
 - 5. Ausbildungsnachweise von spezialisierten Krankenschwestern und Krankenpflegern, die keine Ausbildung für die allgemeine Pflege absolviert haben, gemäß Artikel 10 lit. f der Richtlinie 2005/36/EG;
 - 6. Drittlanddiplome in der allgemeinen Gesundheits- und Krankenpflege gemäß § 28a Abs. 2.
 (2) Der Bundesminister für Gesundheit, Familie und Jugend hat durch Verordnung nähere Bestimmungen über die gemäß Abs. 1 Z 1 bis 6 anzuerkennenden Qualifikationsnachweise festzulegen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40155727","since":"2014-01-01","amended_by":"BGBl. I Nr. 185/2013"} -->
+<!-- {"label":"§ 30","id":"NOR40179689","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **EWR-Qualifikationsnachweise – Spezial-, Lehr- und Führungsaufgaben**
 § 30. (1) Als Qualifikationsnachweise
@@ -561,11 +573,24 @@ nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
 - 7. in der Krankenhaushygiene,
 - 8. für Lehraufgaben und
 - 9. für Führungsaufgaben
-sind Qualifikationsnachweise gemäß § 28a Abs. 1 und 2 nach den Bestimmungen der Richtlinie 2005/36/EG anzuerkennen, sofern sie einem Zeugnis oder Diplom gemäß Art. 11 lit. b bis e der Richtlinie 2005/36/EG entsprechen und eine Ausbildung abschließen, die der entsprechenden österreichischen Ausbildung gleichwertig ist.
+sind Qualifikationsnachweise gemäß § 28a Abs. 1 und 2 nach den Bestimmungen der Richtlinie 2005/36/EG anzuerkennen, sofern sie eine Ausbildung abschließen, die der entsprechenden österreichischen Ausbildung gleichwertig ist.
 (2) Die Anerkennung in Spezial-, Lehr- und Führungsaufgaben gemäß § 28a Abs. 1 ist an die Bedingung der erfolgreichen Absolvierung eines höchstens dreijährigen Anpassungslehrgangs oder einer Eignungsprüfung zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der entsprechenden österreichischen Ausbildung unterscheidet. Im Rahmen der Anerkennung in der Kinder- und Jugendlichenpflege und in der psychiatrischen Gesundheits- und Krankenpflege steht dem Antragsteller die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung zu.
 (3) Ein Anpassungslehrgang gemäß Abs. 2 ist die Ausübung der entsprechenden Spezial-, Lehr- oder Führungsaufgaben in Österreich unter der Verantwortung eines qualifizierten Angehörigen des entsprechenden gehobenen Dienstes für Gesundheits- und Krankenpflege, hat mit einer Zusatzausbildung einherzugehen, sofern diese fachlich erforderlich ist, und ist zu bewerten.
 (4) Eine Eignungsprüfung gemäß Abs. 2 ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des Antragstellers betreffende Prüfung, mit der die Fähigkeit des Antragstellers, in Österreich die jeweiligen Spezial-, Lehr- oder Führungsaufgaben auszuüben, beurteilt wird.
 (5) Nähere Vorschriften über die Zulassung zu sowie Durchführung und Bewertung von Anpassungslehrgang und Eignungsprüfung hat der Bundesminister für Gesundheit, Familie und Jugend durch Verordnung festzulegen.
+
+## § 30a
+<!-- {"label":"§ 30a","id":"NOR40179699","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+
+**EWR-Anerkennung – Partieller Zugang**
+§ 30a. (1) Der Bundesminister für Gesundheit hat auf entsprechenden Antrag im Einzelfall Personen, die in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft einen Qualifikationsnachweis in einer Spezialaufgabe ohne Grundausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege erworben haben und in diesem Staat ohne Einschränkung zur Ausübung der beruflichen Tätigkeit qualifiziert sind, einen partiellen Zugang zu einer Berufstätigkeit in der entsprechenden Spezialaufgabe zu gewähren, wenn folgende Bedingungen erfüllt sind:
+- 1. die Unterschiede zwischen der rechtmäßig ausgeübten Berufstätigkeit im Herkunftsmitgliedstaat und der Spezialaufgabe nach diesem Bundesgesetz sind so groß, dass die Anwendung von Ausgleichsmaßnahmen der Anforderung an den Antragsteller gleichkäme, das vollständige Ausbildungsprogramm in Österreich zu durchlaufen, um Zugang zur gesamten Spezialaufgabe in Österreich zu erlangen;
+- 2. die von der erworbenen Qualifikation umfassten Tätigkeiten lassen sich objektiv von anderen von der entsprechenden Spezialaufgabe erfassten Tätigkeiten trennen;
+- 3. dem partiellen Zugang stehen keine zwingenden Gründe des Allgemeininteresses entgegen.
+(2) § 28a Abs. 2, 5, 6 und 8 bis 10 sowie § 30 Abs. 2 bis 5 ist anzuwenden.
+(3) Personen, denen gemäß Abs. 1 ein partieller Zugang gewährt wurde, haben
+- 1. ihren Beruf unter der Berufsbezeichnung ihres Herkunftsmitgliedstaats sowie erforderlichenfalls zusätzlich unter der im Anerkennungsbescheid festgelegten deutschsprachigen Bezeichnung auszuüben und
+- 2. die betroffenen Patienten, Klienten oder pflegebedürftigen Menschen, die Dienstgeber bzw. die Dienstleistungsempfänger eindeutig über den Umfang ihrer beruflichen Tätigkeiten zu informieren.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40097140","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -689,14 +714,15 @@ zu informieren. Im Rahmen der Aufklärung über die Kosten der Betreuung und Pfl
 § 38. Im Zusammenhang mit der freiberuflichen Berufsausübung und der Berufsausübung gemäß § 35 Abs. 1 Z 6 ist eine dem beruflichen Ansehen abträgliche, insbesondere jede vergleichende, diskriminierende oder unsachliche Anpreisung oder Werbung verboten.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40150016","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 39","id":"NOR40179690","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Vorübergehende Erbringung von Dienstleistungen**
 § 39. (1) Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die den gehobenen Dienst für Gesundheits- und Krankenpflege in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft rechtmäßig ausüben, sind berechtigt, von ihrem ausländischen Berufssitz oder Dienstort aus im Rahmen des Dienstleistungsverkehrs vorübergehend Dienstleistungen der Gesundheits- und Krankenpflege in Österreich zu erbringen.
 (2) Vor der erstmaligen Erbringung einer vorübergehenden Dienstleistung der Gesundheits- und Krankenpflege in Österreich, die einen vorübergehenden Aufenthalt im Bundesgebiet erfordert, hat der Dienstleistungserbringer dem Landeshauptmann jenes Bundeslandes, in dem die Dienstleistung erbracht werden soll, unter Beifügung folgender Urkunden schriftlich Meldung zu erstatten:
 - 1. Nachweis über die Staatsangehörigkeit,
-- 2. Bescheinigung der zuständigen Behörde des Heimat- oder Herkunftsstaats, aus der hervorgeht, dass der Dienstleistungserbringer den gehobenen Dienst für Gesundheits- und Krankenpflege rechtmäßig ausübt und dass ihm die Berufsausübung zum Zeitpunkt der Vorlage der Bescheinigung nicht, auch nicht vorübergehend, untersagt ist, und
-- 3. Qualifikationsnachweis gemäß §§ 28a ff.
+- 2. Bescheinigung der zuständigen Behörde des Heimat- oder Herkunftsstaats, aus der hervorgeht, dass der Dienstleistungserbringer den gehobenen Dienst für Gesundheits- und Krankenpflege rechtmäßig ausübt und dass ihm die Berufsausübung zum Zeitpunkt der Vorlage der Bescheinigung nicht, auch nicht vorübergehend, untersagt ist,
+- 3. Qualifikationsnachweis gemäß §§ 28a ff,
+- 4. Erklärung über die für die Berufsausübung in Österreich erforderlichen Kenntnisse der deutschen Sprache.
 (3) Die Meldung gemäß Abs. 2 ist einmal jährlich zu erneuern, wenn der Dienstleistungserbringer beabsichtigt, während des betreffenden Jahres vorübergehend Dienstleistungen der Gesundheits- und Krankenpflege in Österreich zu erbringen. Bei wesentlichen Änderungen gegenüber dem in den Urkunden gemäß Abs. 2 Z 1 bis 3 bescheinigten Sachverhalt sind die entsprechenden ergänzenden Urkunden vorzulegen.
 (4) Legt ein Dienstleistungserbringer bei der Meldung gemäß Abs. 2
 - 1. einen Qualifikationsnachweis in der allgemeinen Gesundheits- und Krankenpflege gemäß § 29 Abs. 1 Z 4 bis 6 oder
@@ -715,8 +741,16 @@ aufgenommen werden.
 - 1. der Betreffende den gehobenen Dienst für Gesundheits- und Krankenpflege in Österreich rechtmäßig ausübt und
 - 2. ihm die Berechtigung zur Berufsausübung zum Zeitpunkt der Ausstellung der Bescheinigung nicht entzogen ist.
 
+## § 39a
+<!-- {"label":"§ 39a","id":"NOR40179700","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+
+**Vorübergehende Erbringung von Dienstleistungen – Europäischer Berufsausweis**
+§ 39a. (1) Der Landeshauptmann hat auf Antrag das Verfahren betreffend die vorübergehende Dienstleistungserbringung gemäß § 39 in der allgemeinen Gesundheits- und Krankenpflege im Wege des Europäischen Berufsausweises nach den Bestimmungen der Artikel 4a ff. der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 durchzuführen.
+(2) Für Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die in Österreich die allgemeine Gesundheits- und Krankenpflege rechtmäßig ausüben und in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft im Wege des Europäischen Berufsausweises die vorübergehende Dienstleistungserbringung elektronisch beantragen, sind vom Landeshauptmann die für den Herkunftstaat nach den Bestimmungen der Artikel 4a ff. der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zugewiesenen Aufgaben durchzuführen.
+(3) Der Bundesminister für Gesundheit kann durch Verordnung nähere Bestimmungen über das Verfahren gemäß Abs. 1 und 2 festlegen.
+
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40155733","since":"2014-01-01","amended_by":"BGBl. I Nr. 185/2013"} -->
+<!-- {"label":"§ 40","id":"NOR40179691","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Entziehung der Berufsberechtigung**
 § 40. (1) Die auf Grund des Berufssitzes oder Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde hat die Berechtigung zur Berufsausübung zu entziehen, wenn die Voraussetzungen gemäß § 27 Abs. 1 bereits anfänglich nicht gegeben waren oder weggefallen sind.
@@ -725,15 +759,16 @@ aufgenommen werden.
 - 1. die Voraussetzungen gemäß § 27 Abs. 1 vorliegen und
 - 2. gegen die Wiederaufnahme der Berufsausübung keine Bedenken mehr bestehen,
 ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gemäß Abs. 1 entzogen wurde, durch die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde wieder zu erteilen. Die Landeshauptmänner und der Bundesminister für Gesundheit sind zu benachrichtigen.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
+(4) Der Bundesminister für Gesundheit hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die Entziehung der Berufsberechtigung gemäß Abs. 1 bzw. über die Wiedererteilung gemäß Abs. 3 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der Berufsangehörige schriftlich zu unterrichten, der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40066079","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
+<!-- {"label":"§ 41","id":"NOR40179692","since":"2016-01-18"} -->
 
 **4. Abschnitt**
 **Ausbildung**
 **Ausbildung in der allgemeinen Gesundheits- und Krankenpflege**
 § 41. (1) Die Ausbildung in der allgemeinen Gesundheits- und Krankenpflege dauert drei Jahre und dient der Vermittlung der zur Ausübung des Berufes erforderlichen theoretischen und praktischen Kenntnisse und Fertigkeiten.
+(1a) Im Rahmen der Ausbildung in der allgemeinen Gesundheits- und Krankenpflege sind die in der Verordnung gemäß § 28 Abs. 3 festgelegten Fachkompetenzen, sozialkommunikativen Kompetenzen und Selbstkompetenzen zu vermitteln.
 (2) Die Ausbildung in der allgemeinen Gesundheits- und Krankenpflege hat mindestens 4 600 Stunden in Theorie und Praxis zu enthalten, wobei mindestens die Hälfte auf die praktische Ausbildung und mindestens ein Drittel auf die theoretische Ausbildung zu entfallen hat.
 (3) Die Ausbildung in der allgemeinen Gesundheits- und Krankenpflege erfolgt an Schulen für allgemeine Gesundheits- und Krankenpflege.
 (4) An oder in Verbindung mit einer Krankenanstalt kann für Personen, die die neunte Schulstufe erfolgreich abgeschlossen haben, eine Vorbereitungsausbildung abgehalten werden, die der Vertiefung der Allgemeinbildung und der Vorbereitung auf die Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege dient und nach den schulrechtlichen Vorschriften zu führen ist.
@@ -1391,15 +1426,15 @@ Nach Maßgabe des § 15 Abs. 6 Z 1 kann die Anordnung auch durch Angehörige des
 - 2. eines Lehrganges für die Ausbildung von Pflegehelfern nach den Bestimmungen des Krankenpflegegesetzes.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40155742","since":"2014-01-01","amended_by":"BGBl. I Nr. 185/2013"} -->
+<!-- {"label":"§ 87","id":"NOR40179693","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
-**Qualifikationsnachweis - EWR**
+**Qualifikationsnachweis – EWR**
 § 87. (1) Der Bundesminister für Gesundheit hat Personen, denen von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis in der Pflegehilfe ausgestellt wurde, auf Antrag den Qualifikationsnachweis in der Pflegehilfe anzuerkennen.
 (2) Der Landeshauptmann hat Personen, denen von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis als
 - 1. Diplom-Sozialbetreuer mit dem Schwerpunkt Altenarbeit, mit dem Schwerpunkt Familienarbeit oder mit dem Schwerpunkt Behindertenarbeit oder
 - 2. Fach-Sozialbetreuer mit dem Schwerpunkt Altenarbeit oder mit dem Schwerpunkt Behindertenarbeit
 ausgestellt wurde, auf Antrag den Qualifikationsnachweis in der Pflegehilfe anzuerkennen.
-(2a) (Anm.: aufgehoben durch BGBl. I Nr. 185/2013)
+(Anm.: Abs. 2a aufgehoben durch BGBl. I Nr. 185/2013)
 (3) Die Anerkennung gemäß Abs. 1 und 2 ist an die Bedingung der erfolgreichen Absolvierung wahlweise eines Anpassungslehrganges oder einer Eignungsprüfung zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der österreichischen Ausbildung in der Pflegehilfe unterscheidet.
 (4) Ein Anpassungslehrgang gemäß Abs. 3 ist die Ausübung der Pflegehilfe in Österreich unter der Verantwortung eines qualifizierten Berufsangehörigen. Der Anpassungslehrgang hat mit einer Zusatzausbildung einherzugehen, sofern diese fachlich erforderlich ist. Der Anpassungslehrgang ist zu bewerten.
 (5) Eine Eignungsprüfung gemäß Abs. 3 ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des Antragstellers betreffende Prüfung, mit der die Fähigkeiten des Antragstellers, in Österreich die Pflegehilfe auszuüben, beurteilt wird.
@@ -1409,6 +1444,11 @@ ausgestellt wurde, auf Antrag den Qualifikationsnachweis in der Pflegehilfe anzu
 - 2. in Fällen des Abs. 2 vom Landeshauptmann
 im Anerkennungsbescheid einzutragen. Die Berechtigung zur Ausübung der Pflegehilfe entsteht erst mit Eintragung.
 (8) Nähere Vorschriften über die Zulassung, die Durchführung und Bewertung der Eignungsprüfung und des Anpassungslehrganges hat der Bundesminister für Arbeit, Gesundheit und Soziales durch Verordnung festzulegen.
+(9) Sofern im Rahmen des Verfahrens festgestellt wird, dass der Antragsteller gefälschte Berufsqualifikationsnachweise verwendet hat, hat
+- 1. in Fällen des Abs. 1 der Bundesminister für Gesundheit und
+- 2. in Fällen des Abs. 2 der Landeshauptmann
+die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger gerichtlicher Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der Berufsangehörige schriftlich zu unterrichten der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
+(10) Der Bundesminister für Gesundheit bzw. der Landeshauptmann hat im Rahmen der Anwendung der Richtlinie 2005/36/EG mit den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft zusammenzuarbeiten, Amtshilfe zu leisten und die erforderlichen Auskünfte unter Sicherstellung der Vertraulichkeit der ausgetauschten Informationen, insbesondere im Wege des Binnenmarktinformationssystems (IMI) im Sinne der IMI-Verordnung, einzuholen und zu erteilen.
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR40097153","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -1459,7 +1499,7 @@ erfolgen.
 - 2. die Pflegequalität und die Pflegekontinuität nach Maßgabe der Struktur der Einrichtung und des Pflege- und Betreuungsbedarfs der Patienten, Klienten oder pflegebedürftigen Menschen gewährleisten.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40155744","since":"2014-01-01","amended_by":"BGBl. I Nr. 185/2013"} -->
+<!-- {"label":"§ 91","id":"NOR40179694","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Entziehung der Berufsberechtigung**
 § 91. (1) Die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde hat die Berechtigung zur Berufsausübung zu entziehen, wenn die Voraussetzungen gemäß § 85 bereits anfänglich nicht gegeben waren oder weggefallen sind.
@@ -1468,7 +1508,7 @@ erfolgen.
 - 1. die Voraussetzungen gemäß § 85 vorliegen und
 - 2. gegen die Wiederaufnahme der Berufsausübung keine Bedenken mehr bestehen,
 ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gemäß Abs. 1 entzogen wurde, durch die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde wieder zu erteilen. Die Landeshauptmänner und der Bundesminister für Gesundheit sind zu benachrichtigen.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
+(4) Der Bundesminister für Gesundheit hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die Entziehung der Berufsberechtigung gemäß Abs. 1 bzw. über die Wiedererteilung gemäß Abs. 3 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der Berufsangehörige schriftlich zu unterrichten, der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR40049986","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
