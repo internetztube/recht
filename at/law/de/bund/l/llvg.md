@@ -45,7 +45,7 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (13) Solange der Bund ganz oder teilweise die Kosten der Besoldung der Landeslehrpersonen trägt (Art. IV des Bundesverfassungsgesetzes vom 28. April 1975, BGBl. Nr. 316/1975), darf den Landesvertragslehrpersonen die Tätigkeit der Landesvertragslehrperson, die mit der verwaltungsmäßigen Unterstützung und Vertretung der Schulleitung betraut ist (§ 8 Abs. 17a) und die Funktion der Abteilungsvorstehung nur im Einvernehmen mit dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft übertragen werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40159383","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40185806","since":"2016-01-18","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Zuordnung**
 § 3. (1) Für Landesvertragslehrpersonen im Pädagogischen Dienst ist die Entlohnungsgruppe pd vorgesehen.
@@ -63,7 +63,7 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (7) Landesvertragslehrpersonen, die nach den am 31. August 2015 in Geltung stehenden Bestimmungen die für ihre Verwendung vorgesehenen Einreihungsvoraussetzungen in die Entlohnungsgruppe l 1 oder in die Entlohnungsgruppe l 2a 2 (Anlage Art. II zum LLDG 1985) erfüllen, erfüllen auch die Zuordnungserfordernisse zur Entlohnungsgruppe pd.
 (8) Zuordnungsvoraussetzung für Landesvertragslehrpersonen für Religion ist ergänzend zu Abs. 2 oder 3 die kirchlich oder religionsgesellschaftlich erklärte Befähigung und Ermächtigung für die Erteilung des entsprechenden Unterrichtes an der betreffenden Schulart nach den hiefür geltenden kirchlichen oder religionsgesellschaftlichen Vorschriften.
 (9) Landesvertragslehrpersonen an zweisprachigen Schulen oder Klassen sowie an Schulen oder Klassen mit einer anderen als der deutschen Sprache als Unterrichtssprache haben die der Schulart entsprechende Befähigung zur Erteilung des Unterrichtes auch in der betreffenden Unterrichtssprache nachzuweisen, sofern sie in dieser Unterrichtssprache tatsächlich Unterricht zu erteilen haben.
-(10) Die in Anlage Art. I Abs. 5 bis 9 LLDG 1985 enthaltenen Bestimmungen gelten als Bestimmungen über die Voraussetzungen für die Zuordnung.
+(10) Die in Anlage Art. I Abs. 5 bis 13 LLDG 1985 enthaltenen Bestimmungen gelten als Bestimmungen über die Voraussetzungen für die Zuordnung.
 (11) Solange geeignete Personen, die die für ihre Verwendung vorgeschriebenen Zuordnungsvoraussetzungen erfüllen, trotz Ausschreibung der Planstelle nicht gefunden werden, dürfen auch Personen aufgenommen werden, die den Nachweis der Zuordnungsvoraussetzungen nicht zur Gänze erbringen, wenn zu erwarten ist, dass sie die Zuordnungsvoraussetzungen erfüllen werden.
 
 ## § 4
