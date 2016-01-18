@@ -53,12 +53,14 @@ nicht berührt.
 § 2. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40161782","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 3","id":"NOR40179762","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Umsetzung von Unionsrecht**
 § 3. Durch dieses Bundesgesetz werden
-- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/25/EU, ABl. Nr. L 158 vom 10.6.2013 S. 368;
-- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, zuletzt geändert durch den Beschluss Nr. 1/2012, ABl. Nr. L 103 vom 13.04.2012 S. 51;
+- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 305 vom 24.10.2014 S. 115;
+- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, zuletzt geändert durch den Beschluss Nr. 1/2015 des Gemischten Ausschusses, ABl. Nr. L 148 vom 13.06.2015 S. 38;
+- 3. die Durchführungsverordnung (EU) 2015/983 betreffend das Verfahren zur Ausstellung des Europäischen Berufsausweises und die Anwendung des Vorwarnmechanismus gemäß der Richtlinie 2005/36/EG, ABl. Nr. L 159 vom 25.06.2015 S. 27;
+- 4. die Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zuletzt geändert durch die Richtlinie 2014/67/EU, ABl. Nr. L 159 vom 28.5.2014 S. 11;
 in österreichisches Recht umgesetzt.
 
 ## § 4
@@ -247,27 +249,30 @@ ist verboten.
 § 15. Als Qualifikationsnachweis in einem medizinischen Assistenzberuf gilt ein Zeugnis über eine mit Erfolg abgeschlossene Ausbildung gemäß § 20 Abs. 1 bis 7 oder ein Diplom über die mit Erfolg abgeschlossene Ausbildung in der medizinischen Fachassistenz (§ 21).
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40161784","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 16","id":"NOR40179763","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Qualifikationsnachweis – EWR**
-§ 16. (1) Der/Die Bundesminister/in für Gesundheit hat Personen, denen von einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis in einem medizinischen Assistenzberuf ausgestellt wurde, auf Antrag die Anerkennung im entsprechenden medizinischen Assistenzberuf zu erteilen.
+§ 16. (1) Der/Die Bundesminister/in für Gesundheit hat Personen, denen von einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis in einem medizinischen Assistenzberuf ausgestellt wurde, auf Antrag die Anerkennung im entsprechenden medizinischen Assistenzberuf zu erteilen, sofern die erworbene Berufsqualifikation der entsprechenden österreichischen Ausbildung gleichwertig ist.
 (2) Einem Qualifikationsnachweis gemäß Abs. 1 gleichgestellt ist ein außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellter Ausbildungsnachweis in einem medizinischen Assistenzberuf (Drittlanddiplom), sofern sein/seine Inhaber/in
 - 1. in einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft zur Ausübung des entsprechenden medizinischen Assistenzberufs berechtigt ist und
 - 2. eine Bescheinigung des Staates gemäß Z 1 darüber vorlegt, dass er/sie drei Jahre den entsprechenden medizinischen Assistenzberuf im Hoheitsgebiet dieses Staates ausgeübt hat.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 32/2014)
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 32/2014)
 (4) Der/Die Antragsteller/in hat
 - 1. einen Nachweis der Staatsangehörigkeit,
 - 2. den Qualifikationsnachweis und gegebenenfalls den Nachweis über die Berufsberechtigung und die erworbene Berufserfahrung,
 - 3. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung,
-- 4. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit und
+- 4. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit,
+- 4a. eine Bescheinigung der zuständigen Behörde des Herkunftstaats, dass die Berufsausübung nicht vorübergehend oder endgültig untersagt wurde, und
 - 5. einen Nachweis eines Wohnsitzes oder Zustellungsbevollmächtigten in Österreich
 vorzulegen. Nachweise gemäß Z 3 und 4 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Über eine Änderung des Wohnsitzes oder des Zustellungsbevollmächtigten (Z 5) hat der/die Antragsteller/in die Behörde umgehend zu benachrichtigen.
-(5) Der/Die Bundesminister/in für Gesundheit hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Anerkennung hat innerhalb von vier Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
+(5) Der/Die Bundesminister/in für Gesundheit hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Anerkennung hat innerhalb von vier Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dienstleistungsgesetz, BGBl. I Nr. 100/2011, ist anzuwenden.
 (6) Die Anerkennung ist an die Bedingung der erfolgreichen Absolvierung einer Ausgleichmaßnahme in Form eines Anpassungslehrgangs (Abs. 7) oder einer Eignungsprüfung (Abs. 8) zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der entsprechenden österreichischen Ausbildung unterscheidet. Dem/Der Antragsteller/in steht die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung zu.
 (7) Ein Anpassungslehrgang ist die Ausübung des entsprechenden medizinischen Assistenzberufs in Österreich unter der Verantwortung eines/einer qualifizierten Berufsangehörigen, hat mit einer Zusatzausbildung einherzugehen, sofern diese fachlich erforderlich ist, und ist zu bewerten.
 (8) Eine Eignungsprüfung ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des/der Antragstellers/-in betreffende Prüfung, mit der die Fähigkeit des/der Antragstellers/-in, in Österreich den entsprechenden medizinischen Assistenzberuf auszuüben, beurteilt wird.
 (9) Nähere Vorschriften über die Zulassung zu sowie Durchführung und Bewertung von Anpassungslehrgang und Eignungsprüfung hat der/die Bundesminister/in für Gesundheit durch Verordnung festzulegen.
 (10) In Fällen, in denen die Anerkennung an die Bedingung der erfolgreichen Absolvierung einer Ausgleichsmaßnahme geknüpft wird, ist die Erfüllung der vorgeschriebenen Ausgleichsmaßnahme vom/von der Bundesminister/in für Gesundheit im Anerkennungsbescheid einzutragen. Die Berechtigung zur Ausübung des medizinischen Assistenzberufs entsteht erst mit Eintragung.
+(11) Sofern im Rahmen des Verfahrens festgestellt wird, dass der/die Antragsteller/in gefälschte Berufsqualifikationsnachweise verwendet hat, hat der/die Bundesminister/in für Gesundheit die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger gerichtlicher Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der/die Berufsangehörige schriftlich zu unterrichten, der/die eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
+(12) Der/Die Bundesminister/in für Gesundheit hat im Rahmen der Anwendung der Richtlinie 2005/36/EG mit den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft zusammenzuarbeiten, Amtshilfe zu leisten und die erforderlichen Auskünfte unter Sicherstellung der Vertraulichkeit der ausgetauschten Informationen, insbesondere im Wege des Binnenmarktinformationssystems (IMI) im Sinne der IMI-Verordnung, einzuholen und zu erteilen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40142490","since":"2013-01-01"} -->
@@ -315,14 +320,15 @@ entsprechend dem jeweiligen Berufsbild erfolgen.
 - 3. die Qualität der Leistungserbringung nach Maßgabe des Bedarfs der Behandlungs- und Betreuungskontinuität der Patienten/-innen und der Struktur und Ausstattung der Einrichtung gewährleistet ist.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40150041","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 19","id":"NOR40179764","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Entziehung der Berufsberechtigung**
 § 19. (1) Die Berechtigung zur Ausübung eines medizinischen Assistenzberufs ist durch die nach dem Hauptwohnsitz, wenn ein solcher in Österreich nicht besteht, nach dem Dienstort des/der Betroffenen zuständigen Bezirksverwaltungsbehörde zu entziehen, wenn eine der Voraussetzungen gemäß § 14 bereits anfänglich nicht gegeben war oder weggefallen ist.
 (2) Anlässlich der Entziehung der Berufsberechtigung gemäß Abs. 1 ist das österreichische Zeugnis oder Diplom (§ 15) oder der Bescheid über die Anerkennung der im Ausland absolvierten Ausbildung (§§ 16 f.) einzuziehen.
 (3) Bestehen gegen die Wiederaufnahme der Berufsausübung durch Personen, deren Berechtigung gemäß Abs. 1 entzogen wurde, keine Bedenken mehr, sind auf Antrag des/der Betroffenen die Berufsberechtigung durch die Bezirksverwaltungsbehörde wiederzuerteilen und die eingezogenen Unterlagen wieder auszufolgen.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 80/2013)
 (5) Bescheide gemäß Abs. 1 und 3 sind dem Bundesminis-terium für Gesundheit nachrichtlich zur Kenntnis zu bringen.
+(6) Der/Die Bundesminister/in für Gesundheit hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die Entziehung der Berufsberechtigung gemäß Abs. 1 bzw. über die Wiedererteilung gemäß Abs. 3 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der/die Berufsangehörige schriftlich zu unterrichten der/die eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40142493","since":"2013-01-01"} -->
