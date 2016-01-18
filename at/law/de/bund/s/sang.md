@@ -33,12 +33,14 @@ language_status: "official"
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40161800","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 2a","id":"NOR40179792","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Umsetzung von Unionsrecht**
 § 2a. Durch dieses Bundesgesetz werden
-- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/25/EU, ABl. Nr. L 158 vom 10.6.2013 S. 368;
-- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, zuletzt geändert durch den Beschluss Nr. 1/2012, ABl. Nr. L 103 vom 13.04.2012 S. 51;
+- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 305 vom 24.10.2014 S. 115;
+- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, zuletzt geändert durch den Beschluss Nr. 1/2015 des Gemischten Ausschusses, ABl. Nr. L 148 vom 13.06.2015 S. 38;
+- 3. die Durchführungsverordnung (EU) 2015/983 betreffend das Verfahren zur Ausstellung des Europäischen Berufsausweises und die Anwendung des Vorwarnmechanismus gemäß der Richtlinie 2005/36/EG, ABl. Nr. L 159 vom 25.06.2015 S. 27;
+- 4. die Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zuletzt geändert durch die Richtlinie 2014/67/EU, ABl. Nr. L 159 vom 28.5.2014 S. 11;
 in österreichisches Recht umgesetzt.
 
 ## § 3
@@ -208,14 +210,14 @@ ausgeübt werden.
 - 2. zum Notfallsanitäter.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40161801","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 18","id":"NOR40179793","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
-**Qualifikationsnachweis - EWR**
-§ 18. (1) Der Bundesminister für Gesundheit hat Personen, denen von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis für den Beruf bzw. die Tätigkeiten als Sanitäter ausgestellt wurde, auf Antrag die Anerkennung als Rettungssanitäter oder Notfallsanitäter zu erteilen.
+**Qualifikationsnachweis – EWR**
+§ 18. (1) Der Bundesminister für Gesundheit hat Personen, denen von einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis für den Beruf bzw. die Tätigkeiten als Sanitäter ausgestellt wurde, auf Antrag die Anerkennung als Rettungssanitäter oder Notfallsanitäter zu erteilen, sofern die erworbene Berufsqualifikation der österreichischen Ausbildung gleichwertig ist.
 (2) Einem Qualifikationsnachweis gemäß Abs. 1 gleichgestellt ist ein außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellter Ausbildungsnachweis als Sanitäter (Drittlanddiplom), sofern sein Inhaber
 - 1. in einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft zur Ausübung von Tätigkeiten als Sanitäter berechtigt ist und
 - 2. eine Bescheinigung des Staates gemäß Z 1 darüber vorlegt, dass er drei Jahre Tätigkeiten als Sanitäter im Hoheitsgebiet dieses Staates ausgeübt hat.
-(3) und (4) (Anm.: aufgehoben durch BGBl. I Nr. 32/2014)
+(Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 32/2014)
 (5) Die Anerkennung ist an die Bedingung der erfolgreichen Absolvierung eines höchstens dreijährigen Anpassungslehrgangs oder einer Eignungsprüfung zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen einer rechtmäßigen Berufserfahrung bzw. Tätigkeit erworbenen Kenntnisse wesentlich von der österreichischen Ausbildung unterscheidet. Die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung steht dem Antragsteller zu.
 (6) Ein Anpassungslehrgang gemäß Abs. 5 ist die Ausübung von Tätigkeiten des Sanitäters in Österreich unter der Verantwortung eines entsprechend qualifizierten Sanitäters, hat mit einer Zusatzausbildung einherzugehen, sofern diese fachlich erforderlich ist, und ist zu bewerten.
 (7) Eine Eignungsprüfung gemäß Abs. 5 ist eine ausschließlich die beruflichen bzw. tätigkeitsrelevanten Kenntnisse und Fertigkeiten des Antragstellers betreffende Prüfung, mit der die Fähigkeit des Antragstellers, in Österreich den Beruf bzw. Tätigkeiten als Sanitäter auszuüben, beurteilt wird.
@@ -224,14 +226,17 @@ ausgeübt werden.
 - 1. einen Nachweis der Staatsangehörigkeit,
 - 2. den Qualifikationsnachweis, den Nachweis über die Berufs- oder Tätigkeitsberechtigung im Herkunftsstaat und gegebenenfalls den Nachweis über erworbene Berufs- oder Tätigkeitserfahrung,
 - 3. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung,
-- 4. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit und
+- 4. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit,
+- 4a. eine Bescheinigung der zuständigen Behörde des Herkunftstaats, dass die Berufsausübung nicht vorübergehend oder endgültig untersagt wurde, und
 - 5. einen Nachweis eines Wohnsitzes oder Zustellungsbevollmächtigten in Österreich
 vorzulegen. Nachweise gemäß Z 3 und 4 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Über eine Änderung des Wohnsitzes oder des Zustellungsbevollmächtigten (Z 5) hat der Antragsteller die Behörde umgehend zu benachrichtigen.
-(10) Der Bundesminister für Gesundheit, Familie und Jugend hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Anerkennung hat innerhalb von vier Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
+(10) Der Bundesminister für Gesundheit, Familie und Jugend hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Anerkennung hat innerhalb von vier Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dienstleistungsgesetz, BGBl. I Nr. 100/2011, ist anzuwenden.
 (11) Werden im Rahmen des Verfahrens wesentliche Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation festgestellt, die gemäß Abs. 5 die Vorschreibung von Ausgleichmaßnahmen erfordern, ist der Antragsteller berechtigt, bis zum Nachholen der fehlenden Ausbildungsinhalte ein Aussetzen des Verfahrens zu beantragen. Das Verfahren ist auf Antrag fortzusetzen. Bei einer Aussetzung des Verfahrens von länger als sechs Monaten sind bei Antragstellung auf Fortsetzung des Verfahrens zusätzlich zu den ergänzenden Qualifikationsnachweisen und Nachweisen über Berufserfahrung
 - 1. neue Nachweise gemäß Abs. 9 Z 3 und 4 und
 - 2. bei Änderungen aktualisierte Nachweise gemäß Abs. 9 Z 1 und 5
 vorzulegen. Unterbleibt ein Antrag auf Fortsetzung des Verfahrens, ist das Anerkennungsverfahren nach Ablauf von zwei Jahren ab Einbringung des Aussetzungsantrags ohne weiteres Verfahren formlos einzustellen.
+(12) Sofern im Rahmen des Verfahrens festgestellt wird, dass der Antragsteller gefälschte Berufsqualifikationsnachweise verwendet hat, hat der Bundesminister für Gesundheit die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger gerichtlicher Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der Berufsangehörige schriftlich zu unterrichten, der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
+(13) Der Bundesminister für Gesundheit hat im Rahmen der Anwendung der Richtlinie 2005/36/EG mit den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft zusammenzuarbeiten, Amtshilfe zu leisten und die erforderlichen Auskünfte unter Sicherstellung der Vertraulichkeit der ausgetauschten Informationen, insbesondere im Wege des Binnenmarktinformationssystems (IMI) im Sinne der IMI-Verordnung, einzuholen und zu erteilen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40097369","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -333,7 +338,7 @@ sofern die Aufsicht durch einen Notarzt oder einen sonstigen fachlich geeigneten
 (4) Der Bundesminister für soziale Sicherheit und Generationen hat nähere Bestimmungen über Form und Inhalt der Berufs- und Tätigkeitsausweise und der Fortbildungspässe durch Verordnung festzulegen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40150027","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 25","id":"NOR40179794","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Entziehung der Berufs- bzw. Tätigkeitsberechtigung**
 § 25. (1) Die Berechtigung zur Ausübung des Berufs bzw. von Tätigkeiten des Sanitäters ist durch die
@@ -353,7 +358,7 @@ in Österreich zuständige Bezirksverwaltungsbehörde wieder zu erteilen.
 - 1. der Einrichtung, in der der Betroffene zuletzt tätig war,
 - 2. den Landeshauptmännern und
 - 3. dem Bundesminister für soziale Sicherheit und Generationen nachrichtlich zur Kenntnis zu bringen.
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
+(5) Der Bundesminister für Gesundheit hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die Entziehung der Berufsberechtigung gemäß Abs. 1 bzw. über die Wiedererteilung gemäß Abs. 3 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der Berufsangehörige schriftlich zu unterrichten, der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40078486","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
