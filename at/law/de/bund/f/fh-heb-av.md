@@ -24,10 +24,11 @@ language_status: "official"
 - 3. wissenschaftliche Kompetenzen gemäß der Anlage 3.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40073695","since":"2006-01-06"} -->
+<!-- {"label":"§ 2","id":"NOR40178911","since":"2016-01-18","amended_by":"BGBl. II Nr. 11/2016"} -->
 
 **Mindestanforderungen an die Hebammenausbildung**
 § 2. (1) Bei der Vermittlung der Kompetenzen gemäß § 1 sind die Mindestinhalte der Hebammenausbildung gemäß der Anlage 4 sowie die Mindestanforderungen an die Hebammenausbildung an den Praktikumsstellen gemäß der Anlage 5 umzusetzen.
+(1a) Die Gesamtdauer der theoretischen und praktischen Hebammenausbildung hat mindestens drei Jahre und ein Stundenausmaß von mindestens 4 600 Stunden zu betragen. Die praktische Ausbildung hat mindestens ein Drittel des Gesamtstundenausmaßes zu betragen. Eine Stunde im Rahmen der theoretischen Ausbildung hat 45 Minuten und eine Praktikumsstunde 60 Minuten zu umfassen.
 (2) In den Mindestinhalten der Hebammenausbildung gemäß der Anlage 4 sind die Inhalte des
 - 1. Anhangs „Studienprogramm für Hebammen“ Teil A der Richtlinie des Rates vom 21. Jänner 1980 zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend die Aufnahme und Ausübung der Tätigkeit der Hebamme (80/155/EWG), ABl. Nr. L 33 vom 11. 2. 1980, zuletzt geändert durch die Richtlinie 2001/19/EG des Europäischen Parlaments und des Rates vom 14. Mai 2001, ABl. Nr. 206 vom 31.7.2001 und
 - 2. Anhangs V Nummer 5.5.1. „Ausbildungsprogramm für Hebammen“ Bereich A der Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen, ABl. Nr. 255 vom 30. 9. 2005
@@ -38,7 +39,7 @@ berücksichtigt.
 berücksichtigt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40073696","since":"2006-01-06"} -->
+<!-- {"label":"§ 3","id":"NOR40178912","since":"2016-01-18","amended_by":"BGBl. II Nr. 11/2016"} -->
 
 **Gestaltung der Hebammenausbildung**
 § 3. (1) Die Hebammenausbildung ist so zu gestalten, dass die Vermittlung theoretischer Ausbildungsinhalte mit der Vermittlung praktischer Fertigkeiten und Fähigkeiten koordiniert, verschränkt und ineinander greifend erfolgt.
@@ -48,7 +49,7 @@ berücksichtigt.
 (3) Bei der Durchführung der Ausbildung an den Praktikumsstellen sind folgende Grundsätze einzuhalten:
 - 1. Die Ausbildung erfolgt patientenorientiert.
 - 2. Die praktische Umsetzung von theoretischen Lehrinhalten wird kontinuierlich und aufbauend an den Praktikumsstellen gefestigt und vertieft.
-- 3. Die Hebammenausbildung an den Praktikumsstellen umfasst mindestens 25% der Arbeitsleistung von drei Ausbildungsjahren (Gesamtarbeitsaufwand) einer/eines Studierenden, um die Durchführung der in Anlage 5 angeführten Praktikumsbereiche sicherzustellen.
+- 3. Die Hebammenausbildung an den Praktikumsstellen umfasst mindestens ein Drittel der Arbeitsleistung von drei Ausbildungsjahren (Gesamtarbeitsaufwand) einer/eines Studierenden, um die Durchführung der in Anlage 5 angeführten Praktikumsbereiche sicherzustellen.
 - 4. Die Durchführung der Hebammenausbildung an den Praktikumsstellen gemäß der Anlage 5 wird von der/vom Studierenden in einem Ausbildungsprotokoll dokumentiert. Dabei werden personenbezogene Daten vermieden und die entsprechenden Maßnahmen in anonymisierter Form dokumentiert.
 - 5. Die Durchführung und Dokumentation der einzelnen Praktika wird beurteilt. Für negativ beurteilte Praktika oder Praktikumsteile sind Wiederholungsmöglichkeiten vorgesehen.
 - 6. Die erfolgreiche Absolvierung der Praktika ist Voraussetzung für die Zulassung zur kommissionellen Bakkalaureatsprüfung.
