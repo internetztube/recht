@@ -22,13 +22,14 @@ language_status: "official"
 § 1. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze Bezug genommen wird, sind diese, sofern nicht anderes bestimmt ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40161818","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 2","id":"NOR40179796","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Umsetzung von Unionsrecht**
 § 2. Durch dieses Bundesgesetz werden
-- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/25/EU, ABl. Nr. L 158 vom 10.6.2013 S. 368;
-- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, zuletzt geändert durch den Beschluss Nr. 1/2012, ABl. Nr. L 103 vom 13.04.2012 S. 51;
+- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 305 vom 24.10.2014 S. 115;
+- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, zuletzt geändert durch den Beschluss Nr. 1/2015 des Gemischten Ausschusses, ABl. Nr. L 148 vom 13.06.2015 S. 38;
 - 3. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 4.4.2011 S. 45;
+- 4. die Durchführungsverordnung (EU) 2015/983 betreffend das Verfahren zur Ausstellung des Europäischen Berufsausweises und die Anwendung des Vorwarnmechanismus gemäß der Richtlinie 2005/36/EG, ABl. Nr. L 159 vom 25.06.2015 S. 27;
 in österreichisches Recht umgesetzt.
 
 ## § 3
@@ -102,7 +103,7 @@ sind, mit Bescheid die Berechtigung zur Führung des Berufstitels „Primarius�
 ist verboten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40135607","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+<!-- {"label":"§ 6","id":"NOR40179798","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **3. Abschnitt**
 **Berufsberechtigung**
@@ -117,6 +118,7 @@ ist verboten.
 (2) Die Vertrauenswürdigkeit im Sinne des Abs. 1 Z 2 liegt jedenfalls nicht vor
 - 1. bei Verurteilung zu einer Freiheitsstrafe wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen, solange die Verurteilung nicht getilgt ist, und
 - 2. wenn nach der Eigenart der strafbaren Handlung die Begehung der gleichen oder einer ähnlichen strafbaren Handlung bei Ausübung des zahnärztlichen Berufs zu befürchten ist.
+(3) Näheres über den Nachweis ausreichender Kenntnisse der deutschen Sprache gemäß Abs. 1 Z 4 und über die Organisation und Durchführung der Deutschprüfung, einschließlich eines für die Durchführung der Prüfung zu entrichtenden Prüfungsentgeltes hat die Österreichische Zahnärztekammer durch Verordnung zu regeln. Bei der Festsetzung des Prüfungsentgeltes ist auf den mit der Organisation und Durchführung der Prüfung verbundenen Zeit- und Sachaufwand Bedacht zu nehmen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40097412","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -142,17 +144,29 @@ erbracht werden.
 gelten als in Österreich nostrifizierte Doktorate der Zahnheilkunde.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40161819","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 9","id":"NOR40179799","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Qualifikationsnachweise – EWR**
-§ 9. (1) Folgende Qualifikationsnachweise sind als zahnärztliche Qualifikationsnachweise nach den Bestimmungen der Richtlinie 2005/36/EG anzuerkennen:
+§ 9. (1) Die Österreichische Zahnärztekammer hat folgende von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellte Qualifikationsnachweise auf Antrag als zahnärztliche Qualifikationsnachweise nach den Bestimmungen der Richtlinie 2005/36/EG anzuerkennen:
 - 1. Ausbildungsnachweise des/der Zahnarztes/Zahnärztin gemäß Anhang V Nummer 5.3.2 in Verbindung mit Artikel 21 Abs. 1 der Richtlinie 2005/36/EG;
 - 2. Ausbildungsnachweise des/der Zahnarztes/Zahnärztin einschließlich einer Bescheinigung gemäß Artikel 23 Abs. 1, 2, 4, 5 oder 6 der Richtlinie 2005/36/EG;
-- 3. Ausbildungsnachweise des/der Arztes/Ärztin einschließlich einer Bescheinigung gemäß Artikel 37 Abs. 1 oder 2 der Richtlinie 2005/36/EG;
+- 3. Ausbildungsnachweise des/der Arztes/Ärztin einschließlich einer Bescheinigung gemäß Artikel 37 Abs. 1, 2 oder 4 der Richtlinie 2005/36/EG;
 - 4. Ausbildungsnachweise des/der Zahnarztes/Zahnärztin gemäß Artikel 10 lit. b der Richtlinie 2005/36/EG;
 - 5. Ausbildungsnachweise des/der Zahnarztes/Zahnärztin gemäß Artikel 10 lit. g einschließlich einer Bescheinigung gemäß Artikel 3 Abs. 3 der Richtlinie 2005/36/EG.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 32/2014)
-(3) Der/Die Bundesminister/Bundesministerin für Gesundheit, Familie und Jugend hat durch Verordnung nähere Bestimmungen über die gemäß Abs. 1 Z 1 bis 5 anzuerkennenden Qualifikationsnachweise festzulegen.
+(2) Der/Die Bundesminister/Bundesministerin für Gesundheit hat durch Verordnung nähere Bestimmungen über die gemäß Abs. 1 anzuerkennenden Qualifikationsnachweise festzulegen.
+(3) Der/Die Antragsteller/Antragstellerin hat
+- 1. einen Nachweis der Staatsangehörigkeit,
+- 2. den Qualifikationsnachweis, den Nachweis über die Berufsberechtigung im Herkunftsstaat und gegebenenfalls den Nachweis über erworbene Berufserfahrung,
+- 3. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung,
+- 4. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit,
+- 5. eine Bescheinigung der zuständigen Behörde des Herkunftstaats, dass die Berufsausübung nicht vorübergehend oder endgültig untersagt wurde, und
+- 6. einen Nachweis eines Wohnsitzes oder einer/eines Zustellungsbevollmächtigten in Österreich
+vorzulegen. Nachweise gemäß Z 3 und 4 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Über eine Änderung des Wohnsitzes oder des Zustellungsbevollmächtigten (Z 6) hat der/die Antragsteller/Antragstellerin die Behörde umgehend zu benachrichtigen.
+(4) Die Österreichische Zahnärztekammer hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Anerkennung hat
+- 1. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG eine automatische Anerkennung vorgesehen ist (Abs. 1 Z 1 bis 3) innerhalb von drei Monaten und
+- 2. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG keine automatische Anerkennung vorgesehen ist (Abs. 1 Z 4 und 5), innerhalb von vier Monaten
+nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dienstleistungsgesetz, BGBl. I Nr. 100/2011, ist anzuwenden.
+(5) Sofern im Rahmen des Verfahrens festgestellt wird, dass der/die Antragsteller/Antragstellerin gefälschte Berufsqualifikationsnachweise verwendet hat, hat die Österreichische Zahnärztekammer die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger gerichtlicher Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der/die Berufsangehörige schriftlich zu unterrichten, der/die eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40097415","since":"2013-01-01","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -510,14 +524,16 @@ ausüben.
 (3) Personen gemäß Abs. 1 unterliegen bei ihrer Tätigkeit im Inland den für Angehörige des zahnärztlichen Berufs, die in die Zahnärzteliste eingetragen sind, geltenden Berufspflichten und Disziplinarvorschriften. Bei einem Verstoß gegen diese Pflichten hat die Österreichische Zahnärztekammer dies unverzüglich der zuständigen Behörde des Herkunftsstaats anzuzeigen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40150086","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 31","id":"NOR40179800","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Freier Dienstleistungsverkehr**
 § 31. (1) Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die den zahnärztlichen Beruf in einem der übrigen EWR-Vertragsstaaten oder der Schweizerischen Eidgenossenschaft rechtmäßig ausüben, dürfen von ihrem ausländischen Berufssitz oder Dienstort aus im Rahmen des Dienstleistungsverkehrs vorübergehend in Österreich ohne Eintragung in die Zahnärzteliste unter der Berufsbezeichnung gemäß § 5 Abs. 1 zahnärztlich tätig werden.
 (2) Vor der erstmaligen Erbringung einer zahnärztlichen Dienstleistung in Österreich, die einen vorübergehenden Aufenthalt im Bundesgebiet erfordert, hat der/die Dienstleistungserbringer/Dienstleistungserbringerin der Österreichischen Zahnärztekammer im Wege der Landeszahnärztekammer jenes Bundeslandes, in dem die Dienstleistung erbracht werden soll, unter Beifügung folgender Urkunden schriftlich Meldung zu erstatten:
 - 1. Nachweis über die Staatsangehörigkeit,
-- 2. Bescheinigung der zuständigen Behörde des Heimat- oder Herkunftsstaats, aus der hervorgeht, dass der/die Dienstleistungserbringer/Dienstleistungserbringerin rechtmäßig zur Ausübung des zahnärztlichen Berufs niedergelassen ist und dass ihm/ihr die Ausübung des zahnärztlichen Berufs zum Zeitpunkt der Vorlage der Bescheinigung nicht, auch nicht vorübergehend, untersagt ist, und
-- 3. Qualifikationsnachweis gemäß § 9.
+- 2. Bescheinigung der zuständigen Behörde des Heimat- oder Herkunftsstaats, aus der hervorgeht, dass der/die Dienstleistungserbringer/Dienstleistungserbringerin rechtmäßig zur Ausübung des zahnärztlichen Berufs niedergelassen ist und dass ihm/ihr die Ausübung des zahnärztlichen Berufs zum Zeitpunkt der Vorlage der Bescheinigung nicht, auch nicht vorübergehend, untersagt ist,
+- 3. Qualifikationsnachweis gemäß § 9,
+- 4. Erklärung über die für die Berufsausübung in Österreich erforderlichen Kenntnisse der deutschen Sprache,
+- 5. Nachweis einer § 26c entsprechenden Berufshaftpflichtversicherung.
 (2a) Die Meldung gemäß Abs. 2 ist einmal jährlich zu erneuern, wenn der/die Dienstleistungserbringer/Dienstleistungserbringerin beabsichtigt, während des betreffenden Jahres vorübergehend zahnärztliche Dienstleistungen in Österreich zu erbringen. Im Fall einer wesentlichen Änderung gegenüber dem in den Urkunden gemäß Abs. 2 Z 1 bis 3 bescheinigten Sachverhalt sind die entsprechenden Urkunden neuerlich vorzulegen.
 (2b) Legt ein/eine
 Dienstleistungserbringer/Dienstleistungserbringerin bei der Meldung gemäß Abs. 2
@@ -666,7 +682,7 @@ In diesem Fall hat die Österreichische Zahnärztekammer die Berufseinstellung m
 zulässig.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40150089","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 45","id":"NOR40179802","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Entziehung der Berufsberechtigung**
 § 45. (1) Die Österreichische Zahnärztekammer hat die Berechtigung zur Ausübung des zahnärztlichen Berufs zu entziehen, wenn
@@ -678,9 +694,10 @@ zulässig.
 - 3. der örtlich zuständige Landeshauptmann hievon zu verständigen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 80/2013)
 (4) Eine Person, der die Berechtigung zur Ausübung des zahnärztlichen Berufs entzogen wurde, kann neuerlich die Berufsausübung gemäß § 12 anmelden, sobald das Vorliegen der Berufsausübungserfordernisse nachgewiesen werden kann.
+(5) Die Österreichische Zahnärztekammer hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die Entziehung der Berufsberechtigung gemäß Abs. 1 bzw. über die Wiederanmeldung gemäß Abs. 4 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der/die Berufsangehörige schriftlich zu unterrichten, der/die eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40150090","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 46","id":"NOR40179803","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Vorläufige Untersagung der Berufsausübung**
 § 46. (1) Der Landeshauptmann hat Angehörigen des zahnärztlichen Berufs, gegen die
@@ -701,9 +718,10 @@ in Kenntnis zu setzen.
 unverzüglich bekanntzugeben, soweit Angehörige des zahnärztlichen Berufs hievon betroffen sind. Gleiches gilt für die Staatsanwaltschaften in Bezug auf die Einleitung und Beendigung eines Ermittlungsverfahrens gegen einen/eine Angehörigen/Angehörige des zahnärztlichen Berufs als Beschuldigten/Beschuldigte (§ 48 Abs. 1 Z 1 StPO).
 (5) Vor einer Untersagung gemäß Abs. 1 oder 2 ist die Österreichische Zahnärztekammer und bei Angehörigen des zahnärztlichen Berufs, die ihren Beruf im Rahmen eines Dienstverhältnisses ausüben, auch die vorgesetzte Dienststelle zu hören. Die Untersagung ist der Österreichischen Zahnärztekammer sowie dem/der Dienstgeber/Dienstgeberin in jedem Falle mitzuteilen.
 (6) Gegen eine Untersagung gemäß Abs. 1 oder 2 steht dem/der Betroffenen sowie der Österreichischen Zahnärztekammer die Beschwerde an das Verwaltungsgericht des Landes offen. Die Beschwerde hat keine aufschiebende Wirkung.
+(7) Der/Die Landeshauptmann/Landeshauptfrau hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die vorläufige Untersagung gemäß Abs. 1 und 2 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach der Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der/die Berufsangehörige schriftlich zu unterrichten, der/die eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40070420","since":"2006-01-01"} -->
+<!-- {"label":"§ 47","id":"NOR40179804","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Befristete Untersagung der Berufsausübung**
 § 47. (1) Wenn einem/einer Angehörigen des zahnärztlichen Berufs die Berufsausübung
@@ -713,16 +731,17 @@ untersagt ist, so ist er/sie für den im Disziplinarerkenntnis oder in der einst
 (2) Vor Wiederaufnahme der Berufsausübung hat die betroffene Person der Österreichischen Zahnärztekammer den Ablauf der zeitlichen Beschränkung nachzuweisen, wobei Zeiten, in denen sie
 - 1. den zahnärztlichen Beruf trotz Untersagung ausgeübt hat bzw.
 - 2. nicht in der Lage war, den zahnärztlichen Beruf auszuüben, die zeitliche Beschränkung entsprechend verlängern.
+(3) Die Österreichische Zahnärztekammer hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die Einschränkung der Berufsausübung gemäß Abs. 1 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der/die Berufsangehörige schriftlich zu unterrichten, der/die eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40150091","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 48","id":"NOR40179805","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Einschränkung der Berufsausübung**
 § 48. (1) Die Österreichische Zahnärztekammer hat Angehörigen des zahnärztlichen Berufs, deren Berufsberechtigung gemäß § 45 ausschließlich auf Grund mangelnder gesundheitlicher Eignung zu entziehen wäre, auf Antrag eine Berechtigung zur Ausübung ausschließlich beratender und gutachterlicher zahnärztlicher Tätigkeiten zu erteilen, sofern der/die Betroffene für die Durchführung dieser Tätigkeiten die erforderliche gesundheitliche Eignung besitzt (Einschränkung der Berufsausübung).
 (2) Im Falle einer Einschränkung der Berufsausübung gemäß Abs. 1 hat die Österreichische Zahnärztekammer
 - 1. dies in der Zahnärzteliste zu vermerken und
 - 2. den örtlich zuständigen Landeshauptmann hievon zu verständigen.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
+(3) Die Österreichische Zahnärztekammer hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die Einschränkung der Berufsausübung gemäß Abs. 1 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der/die Berufsangehörige schriftlich zu unterrichten, der/die eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40097424","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -991,26 +1010,28 @@ erfolgen.
 (2) Einem Qualifikationsnachweis gemäß Abs. 1 gleichgehalten ist die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf „Zahnärztliche Fachassistenz“ nach den Bestimmungen der Zahnärztliche Fachassistenz-Ausbildungsordnung, BGBl. II Nr. 200/2009.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40161824","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 78","id":"NOR40179806","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Qualifikationsnachweis – Ausland**
-§ 78. (1) Der/Die Bundesminister/Bundesministerin für Gesundheit hat Personen, denen von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis in der Zahnärztlichen Assistenz ausgestellt wurde, auf Antrag die Anerkennung in der Zahnärztlichen Assistenz zu erteilen.
+§ 78. (1) Der/Die Bundesminister/Bundesministerin für Gesundheit hat Personen, denen von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis in der Zahnärztlichen Assistenz ausgestellt wurde, auf Antrag die Anerkennung in der Zahnärztlichen Assistenz zu erteilen, sofern die erworbene Berufsqualifikation der österreichischen Ausbildung gleichwertig ist. § 6 Dienstleistungsgesetz, BGBl. I Nr. 100/2011, ist anzuwenden.
 (2) Einem Qualifikationsnachweis gemäß Abs. 1 gleichgestellt ist ein außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellter Ausbildungsnachweis in der Zahnärztlichen Assistenz (Drittlanddiplom), sofern sein/seine Inhaber/Inhaberin
 - 1. in einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft zur Ausübung der Zahnärztlichen Assistenz berechtigt ist und
 - 2. eine Bescheinigung des Staates gemäß Z 1 darüber vorlegt, dass er/sie drei Jahre die Zahnärztliche Assistenz im Hoheitsgebiet dieses Staates ausgeübt hat.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 32/2014)
+(3) Sofern im Rahmen des Verfahrens gemäß Abs. 1 festgestellt wird, dass der/die Antragsteller/Antragstellerin gefälschte Berufsqualifikationsnachweise verwendet hat, hat der Bundesminister für Gesundheit die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger gerichtlicher Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der/die Berufsangehörige schriftlich zu unterrichten, der/die eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
+(3a) Der/Die Bundesminister/Bundesministerin für Gesundheit hat den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft die zur Anwendung der Richtlinie 2005/36/EG erforderlichen Auskünfte unter Sicherstellung der Vertraulichkeit der ausgetauschten Informationen, insbesondere im Wege des Binnenmarktinformationssystems (IMI) im Sinne der IMI-Verordnung, zu erteilen.
 (4) Der/Die Landeshauptmann/Landeshauptfrau hat außerhalb Österreichs ausgestellte Qualifikationsnachweise über eine erfolgreich absolvierte Ausbildung in der Zahnärztlichen Assistenz, die nicht unter Abs. 1 bis 3 fallen, durch Nostrifikation anzuerkennen.
 (5) Der/Die Bundesminister/Bundesministerin für Gesundheit hat nähere Bestimmungen über die Anerkennung gemäß Abs. 1 bis 4 durch Verordnung festzulegen.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40150093","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 79","id":"NOR40179807","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Entziehung der Berufsberechtigung**
 § 79. (1) Die Berechtigung zur Berufsausübung der Zahnärztlichen Assistenz ist durch die nach dem Hauptwohnsitz des/der Betroffenen zuständigen Bezirksverwaltungsbehörde zu entziehen, wenn eine der Voraussetzungen gemäß § 76 bereits anfänglich nicht gegeben war oder weggefallen ist.
 (2) Anlässlich der Entziehung der Berufsberechtigung gemäß Abs. 1 ist das österreichische Zeugnis (§ 77) oder der Bescheid über die Anerkennung der im Ausland absolvierten Ausbildung (§ 78) einzuziehen.
 (3) Bestehen gegen die Wiederaufnahme der Berufsausübung durch eine Person, deren Berechtigung gemäß Abs. 1 entzogen wurde, keine Bedenken mehr, ist auf deren Antrag die Berufsberechtigung durch die Bezirksverwaltungsbehörde wiederzuerteilen und die eingezogenen Unterlagen (Abs. 2) wiederauszufolgen.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 80/2013)
 (5) Dem Bundesministerium für Gesundheit sind Bescheide gemäß Abs. 1 und 3, dem/der Dienstgeber/Dienstgeberin des/der Betroffenen sind Bescheide gemäß Abs. 1 nachrichtlich zur Kenntnis zu bringen.
+(6) Der/Die Bundesminister/Bundesministerin für Gesundheit hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die Entziehung der Berufsberechtigung gemäß Abs. 1 bzw. über die Wiedererteilung gemäß Abs. 3 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der/die Berufsangehörige schriftlich zu unterrichten, der/die eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40135622","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
@@ -1075,7 +1096,7 @@ zur Verfügung stehen.
 nach Maßgabe der Erfordernisse der Berufsausübung in der Zahnärztlichen Assistenz und unter Berücksichtigung methodisch-didaktischer Grundsätze zur Gewährleistung eines bestmöglichen Theorie-Praxis-Transfers und zur Sicherstellung der Ausbildungsqualität durch Verordnung festzulegen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40135626","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+<!-- {"label":"§ 84","id":"NOR40179808","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **3. Abschnitt**
 **Prophylaxeassistenz**
@@ -1087,6 +1108,12 @@ nach Maßgabe der Erfordernisse der Berufsausübung in der Zahnärztlichen Assis
 - 3. eine Weiterbildung in der Prophylaxeassistenz gemäß § 85 erfolgreich absolviert haben.
 (3) Personen, die zur Ausübung der Prophyaxeassistenz berechtigt sind, sind berechtigt, die Berufsbezeichnung „Prophylaxeassistent“/„Prophylaxeassistentin“ zu führen. Hinsichtlich der Führung der Berufs- und Ausbildungsbezeichnung in der Prophylaxeassistenz ist § 80 Abs. 2 und 3 anzuwenden.
 (4) Hinsichtlich der Anerkennung von im Ausland erworbenen Qualifikationsnachweisen in der Prophylaxeassistenz ist § 78 anzuwenden.
+(5) Unbeschadet Abs. 4 hat der/die Bundesminister/Bundesministerin für Gesundheit auf entsprechenden Antrag im Einzelfall Personen, die in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft einen Qualifikationsnachweis in der Prophylaxeassistenz oder Dentalhygiene ohne Qualifikation in der Zahnärztlichen Assistenz erworben haben und in diesem Staat ohne Einschränkung zur Ausübung der beruflichen Tätigkeit der Prophylaxeassistenz oder Dentalhygiene qualifiziert sind, einen partiellen Zugang zur Spezialqualifikation Prophylaxeassistenz zu gewähren, wenn folgende Bedingungen erfüllt sind:
+- 1. die Unterschiede zwischen der rechtmäßig ausgeübten Berufstätigkeit im Herkunftsmitgliedstaat und der Zahnärztlichen Assistenz einschließlich der Spezialqualifikation Prophylaxeassistenz nach diesem Bundesgesetz sind so groß, dass die Anwendung von Ausgleichsmaßnahmen der Anforderung an den/die Antragsteller/Antragstellerin gleichkäme, das vollständige Ausbildungsprogramm der Zahnärztlichen Assistenz in Österreich zu durchlaufen;
+- 2. dem partiellen Zugang stehen keine zwingenden Gründe des Allgemeininteresses entgegen.
+(6) Personen, denen gemäß Abs. 5 ein partieller Zugang gewährt wurde, haben
+- 1. ihren Beruf unter der Berufsbezeichnung ihres Herkunftsmitgliedstaats sowie erforderlichenfalls zusätzlich unter der im Anerkennungsbescheid festgelegten deutschsprachigen Bezeichnung auszuüben und
+- 2. die Dienstgeber eindeutig über den Umfang ihrer beruflichen Tätigkeiten zu informieren.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40150095","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
