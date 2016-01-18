@@ -80,7 +80,7 @@ Die Partieführer sind durch den Bundesminister für Land- und Forstwirtschaft, 
 (5) Die Zuständigkeit der Universitäten und der Universitäten für Künste zur weisungsfreien (autonomen) Besorgung der Dienstrechtsangelegenheiten ihrer Vertragsbediensteten bleibt durch die Abs. 1 bis 4 unberührt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40168524","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40185699","since":"2016-01-18","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Aufnahme**
 § 3. (1) Als Vertragsbedienstete dürfen nur Personen aufgenommen werden, bei denen nachstehende Voraussetzungen zutreffen:
@@ -92,8 +92,8 @@ Die Partieführer sind durch den Bundesminister für Land- und Forstwirtschaft, 
 (1a) Die Voraussetzung der fachlichen Eignung gemäß Abs. 1 Z 3 umfaßt auch die Beherrschung der deutschen Sprache in Wort und Schrift. Bei Verwendungen, für deren Ausübung die Beherrschung der deutschen Sprache in geringerem Umfang genügt, ist ihre Beherrschung in dem für diese Verwendung erforderlichen Ausmaß nachzuweisen.
 (2) Wenn geeignete Bewerber, die das betreffende Erfordernis erfüllen, nicht zur Verfügung stehen, kann der Dienstgeber vom Erfordernis der österreichischen Staatsbürgerschaft in begründeten Ausnahmefällen absehen.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 32/2015)
-(4) Die Personalstelle hat vor jeder Neuaufnahme jedenfalls eine Strafregisterauskunft gemäß § 9 des Strafregistergesetzes 1968, BGBl. Nr. 277, einzuholen. Soll die Verwendung an einer Einrichtung zur Betreuung, Erziehung oder Unterrichtung von Kindern und Jugendlichen erfolgen, hat die Personalstelle zusätzlich eine Auskunft gemäß § 9a Strafregistergesetz 1968 einzuholen.
-(5) Strafregisterauskünfte gemäß Abs. 4 sind nach ihrer Überprüfung von der Dienstbehörde unverzüglich zu löschen.
+(4) Die Personalstelle hat vor jeder Neuaufnahme unverzüglich eine Strafregisterauskunft gemäß § 9 des Strafregistergesetzes 1968, BGBl. Nr. 277, einzuholen. Soll die Verwendung an einer Einrichtung zur Betreuung, Erziehung oder Unterrichtung von Kindern und Jugendlichen erfolgen, hat die Personalstelle zusätzlich eine Auskunft gemäß § 9a Strafregistergesetz 1968 einzuholen sowie umgehend eine Abfrage von Vorwarnungen nach Art. 56a der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt berichtigt durch ABl. Nr. L 305 vom 24.10.2014 S. 115, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, im Binnenmarkt-Informationssystem (IMI) vorzunehmen.
+(5) Strafregisterauskünfte gemäß Abs. 4 sind nach ihrer Überprüfung von der Personalstelle unverzüglich zu löschen.
 (6) Die Abs. 4 und 5 gelten abweichend von § 1 für alle Neuaufnahmen in den Bundesdienst.
 
 ## § 3a
@@ -1191,7 +1191,7 @@ Wenn die Vertragslehrperson bis zum Tag der Wirksamkeit der Überstellung die Ü
 (2) Ist eine Planstelle unvorhergesehen frei geworden und ist sie so rasch zu besetzen, dass zuvor ein Ausschreibungs- und Bewerbungsverfahren nicht mehr durchführbar ist, kann sie bis zum Ende des laufenden Unterrichtsjahres auch ohne Durchführung eines solchen Verfahrens mit einer Vertragslehrperson besetzt werden. Solche Vertragslehrpersonen dürfen jedoch über das Ende des laufenden Unterrichtsjahres hinaus nur aufgrund des Ergebnisses eines Ausschreibungs- und Bewerbungsverfahrens gemäß Abs. 1 verwendet werden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40160592","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 38","id":"NOR40185714","since":"2016-01-18","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Zuordnung**
 § 38. (1) Für Vertragsbedienstete im Pädagogischen Dienst (Vertragslehrpersonen) ist die Entlohnungsgruppe pd vorgesehen.
@@ -1213,7 +1213,7 @@ Wenn die Vertragslehrperson bis zum Tag der Wirksamkeit der Überstellung die Ü
 (7) Vertragslehrpersonen, die nach den am 31. August 2015 in Geltung stehenden Bestimmungen die für ihre Verwendung vorgesehenen Einreihungsvoraussetzungen in die Entlohnungsgruppe l 1 oder in die Entlohnungsgruppe l 2a 2 (§ 90d Abs. 2) erfüllen, erfüllen auch die Zuordnungserfordernisse zur Entlohnungsgruppe pd.
 (8) Zuordnungsvoraussetzung für Vertragslehrpersonen für Religion ist ergänzend zu Abs. 2 oder 3 die kirchlich oder religionsgesellschaftlich erklärte Befähigung und Ermächtigung für die Erteilung des entsprechenden Unterrichtes an der betreffenden Schulart nach den hiefür geltenden kirchlichen oder religionsgesellschaftlichen Vorschriften.
 (9) Vertragslehrpersonen an zweisprachigen Schulen oder Klassen sowie an Schulen oder Klassen mit einer anderen als der deutschen Sprache als Unterrichtssprache haben die der Schulart entsprechende Befähigung zur Erteilung des Unterrichtes auch in der betreffenden Unterrichtssprache nachzuweisen, sofern sie in dieser Unterrichtssprache tatsächlich Unterricht zu erteilen haben.
-(10) Die in § 4a BDG 1979 enthaltenen Bestimmungen gelten als Bestimmungen über die Voraussetzungen für die Zuordnung.
+(10) Die in den §§ 204 bis 206 BDG 1979 enthaltenen Bestimmungen gelten als Bestimmungen über die Voraussetzungen für die Zuordnung.
 (11) Solange geeignete Personen, die die für ihre Verwendung vorgeschriebenen Zuordnungsvoraussetzungen erfüllen, trotz Ausschreibung der Planstelle nicht gefunden werden, dürfen auch Personen aufgenommen werden, die den Nachweis der Zuordnungsvoraussetzungen nicht zur Gänze erbringen, wenn zu erwarten ist, dass sie die Zuordnungsvoraussetzungen erfüllen werden.
 (12) Das zur Aufnahme in die Entlohnungsgruppe pd erforderliche Lehramtsstudium hat die in Anlage 2 festgelegten Wissensgebiete zu enthalten.
 
@@ -1602,12 +1602,12 @@ zugeordnet. Hinsichtlich der zeitlichen Befristung des Dienstverhältnisses trit
 (5) Insoweit in einem Bundesgesetz, einer Verordnung, einem Erlass oder einem Vertrag des Bundes die Entlohnungsgruppe l ph genannt wird, sind die Bestimmungen für die Entlohnungsgruppe ph 1 heranzuziehen.
 
 ## § 48e
-<!-- {"label":"§ 48e","id":"NOR40145426","since":"2013-10-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 48e","id":"NOR40185720","since":"2016-01-18","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Abschnitt IIb**
 **Sonderbestimmungen für Vertragshochschullehrpersonen**
 **Anwendungsbereich**
-§ 48e. (1) Die Gruppe der Vertragshochschullehrpersonen umfasst die Entlohnungsgruppen ph 1, ph 2 und ph 3. Die in den §§ 4a, 200b, 248a Abs. 2 BDG 1979 und in der Anlage 1 zum BDG 1979 enthaltenen Bestimmungen über die Ernennungserfordernisse für Hochschullehrpersonen gelten als Bestimmungen über die Voraussetzungen für die Einreihung in die Entlohnungsgruppen ph 1, ph 2 und ph 3. Hiebei entspricht
+§ 48e. (1) Die Gruppe der Vertragshochschullehrpersonen umfasst die Entlohnungsgruppen ph 1, ph 2 und ph 3. Die in den §§ 200b, 204 bis 206, 248a Abs. 2 BDG 1979 und in der Anlage 1 zum BDG 1979 enthaltenen Bestimmungen über die Ernennungserfordernisse für Hochschullehrpersonen gelten als Bestimmungen über die Voraussetzungen für die Einreihung in die Entlohnungsgruppen ph 1, ph 2 und ph 3. Hiebei entspricht
 der Verwendungsgruppe PH 1 die Entlohnungsgruppe ph 1,
 der Verwendungsgruppe PH 2 die Entlohnungsgruppe ph 2,
 der Verwendungsgruppe PH 3 die Entlohnungsgruppe ph 3.
@@ -3175,11 +3175,11 @@ getrennt festzulegen.
 (3) Bei Vertragslehrpersonen mit einer Gesamtverwendung als Lehrperson an einer inländischen öffentlichen Schule, Universität oder Hochschule, an der Akademie der bildenden Künste, an einer mit Öffentlichkeitsrecht ausgestatteten inländischen privaten Schule, Universität oder Hochschule oder an einer Pädagogischen Hochschule oder der Hochschule für Agrar- und Umweltpädagogik Wien im Ausmaß von weniger als fünf Jahren können die Stunden der nicht gesicherten Verwendung vom Dienstgeber ohne Zustimmung der Dienstnehmerin oder des Dienstnehmers in Wegfall gebracht werden, wobei sich das Monatsentgelt entsprechend ändert.
 
 ## § 90d
-<!-- {"label":"§ 90d","id":"NOR40160553","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 90d","id":"NOR40185723","since":"2016-01-18","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Entlohnungsgruppen des Entlohnungsschemas I L**
 § 90d. (1) Das Entlohnungsschema I L umfasst die Entlohnungsgruppen l ph, l 1, l 2a 2, l 2a 1, l 2b 1 und l 3.
-(2) Die im § 4a, im § 202 BDG 1979 und in der Anlage 1 zum BDG 1979 sowie in den hiezu ergangenen Übergangsregelungen enthaltenen Bestimmungen über die Ernennungserfordernisse für Lehrer gelten als Bestimmungen über die Voraussetzungen für die Einreihung in die Entlohnungsgruppen l ph, l 1, l 2 und l 3. Hiebei entsprechen
+(2) Die in den §§ 202 sowie 204 bis 206 BDG 1979 und in der Anlage 1 zum BDG 1979 sowie in den hiezu ergangenen Übergangsregelungen enthaltenen Bestimmungen über die Ernennungserfordernisse für Lehrer gelten als Bestimmungen über die Voraussetzungen für die Einreihung in die Entlohnungsgruppen l ph, l 1, l 2 und l 3. Hiebei entsprechen
 der Verwendungsgruppe L PH die Entlohnungsgruppe l ph,
 der Verwendungsgruppe L 1 die Entlohnungsgruppe l 1,
 der Verwendungsgruppe L 2a 2 die Entlohnungsgruppe l 2a 2,
