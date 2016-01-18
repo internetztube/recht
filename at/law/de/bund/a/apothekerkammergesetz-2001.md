@@ -23,7 +23,7 @@ language_status: "official"
 (3) Die Apothekerkammer ist berechtigt, das Bundeswappen mit der Aufschrift „Österreichische Apothekerkammer“ zu führen. Die Landesgeschäftsstellen haben in der Aufschrift auf ihren Wirkungsbereich hinzuweisen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40114588","since":"2010-01-01","amended_by":"BGBl. I Nr. 145/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40179679","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **Eigener Wirkungsbereich**
 § 2. (1) Die Apothekerkammer ist berufen, die gemeinsamen beruflichen, wirtschaftlichen und sozialen Belange der selbständigen und angestellten Apotheker wahrzunehmen und zu fördern, die Berufsausübung näher zu regeln, das Standesansehen zu wahren und die Berufspflichten zu überwachen.
@@ -60,24 +60,27 @@ language_status: "official"
 - 8. wissenschaftliche Erhebungen und Untersuchungen, die die Lage der Pharmazie und der Arzneimittelversorgung betreffen, durchzuführen oder daran mitzuwirken,
 - 9. an den Einrichtungen der österreichischen Universitäten zur pharmazeutischen Aus-, Fort- und Weiterbildung mitzuarbeiten,
 - 10. Veranstaltungen zur Fortbildung abzuhalten, Fort- und Weiterbildungsdiplome an Berufsangehörige zu verleihen und im Inland oder Ausland absolvierte fachliche Fort- und Weiterbildungen anzuerkennen,
-- 11. Informationen und Dokumentationen über Arzneimittel und sonstige in Apotheken zu führende Waren, insbesondere hinsichtlich Artikelbezeichnung und nummer, Hersteller beziehungsweise Depositeurfirma, Zulassungsnummer, Zusammensetzung, Inhaltsmenge, Darreichungsform, Anwendungsart, Stärke, Dosierung, Charge, Ablaufdatum und sonstigen Verwendungs- beziehungsweise Warnhinweisen, Wirkung, Neben-, Gegen- und Wechselwirkungen, Abgabebestimmungen jeder Art, Preisen und Synonyma zu erstellen oder erstellen zu lassen und zu verwenden,
-- 12. Verzeichnisse über alle Apotheken sowie Mitglieder zu führen,
+- 11. Informationen und Dokumentationen über Arzneimittel und sonstige in Apotheken zu führende Waren, insbesondere hinsichtlich Artikelbezeichnung und -nummer, Hersteller beziehungsweise Depositeurfirma, Zulassungsnummer, Zusammensetzung, Inhaltsmenge, Darreichungsform, Anwendungsart, Stärke, Dosierung, Charge, Ablaufdatum und sonstigen Verwendungs- beziehungsweise Warnhinweisen, Wirkung, Neben-, Gegen- und Wechselwirkungen, Abgabebestimmungen jeder Art, Preisen und Synonyma zu erstellen oder erstellen zu lassen und zu verwenden,
+- 12. Verzeichnisse über alle Apotheken, Mitglieder der Apothekerkammer sowie grenzüberschreitende Dienstleistungserbringer gemäß § 3g Apothekengesetz zu führen,
 - 13. bei der Beaufsichtigung der Apotheken mitzuwirken,
 - 14. Verfahren auf Grund des § 14 des Bundesgesetzes gegen den unlauteren Wettbewerb, BGBl. Nr. 448/1984, zu führen und
 - 15. gemäß § 85a des Arzneimittelgesetzes, BGBl. Nr. 185/1983, auf Unterlassung zu klagen.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40129919","since":"2011-07-30","amended_by":"BGBl. I Nr. 64/2011"} -->
+<!-- {"label":"§ 2a","id":"NOR40179680","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **Übertragener Wirkungsbereich**
 § 2a. (1) Im übertragenen Wirkungsbereich hat die Apothekerkammer folgende Aufgaben wahrzunehmen:
 - 1. die praktische Ausbildung der Apotheker, insbesondere das Prüfungsverfahren und die Abhaltung der Prüfung für den Apothekerberuf,
+- 1a. die Genehmigung der praktischen Ausbildung der Apotheker im Halbdienst gemäß § 5 Abs. 2 der Pharmazeutischen Fachkräfteverordnung,
+- 1b. die Genehmigung der Unterbrechung der praktischen Ausbildung der Apotheker gemäß § 5 Abs. 6 der Pharmazeutischen Fachkräfteverordnung,
 - 2. die Ausstellung der Apothekerausweise gemäß § 3e Abs. 1 Apothekengesetz, RGBl. Nr. 5/1907,
 - 3. die Verleihung des Staatlichen Apothekerdiploms gemäß § 3a Abs. 2 Apothekengesetz,
 - 4. die Erteilung der allgemeinen Berufsberechtigung gemäß § 3b Abs. 4 Apothekengesetz,
 - 5. die Anerkennung von ausländischen Ausbildungsnachweisen gemäß § 3c Apothekengesetz,
 - 6. die Aberkennung der allgemeinen Berufsberechtigung gemäß § 3d Abs. 1 Apothekengesetz,
-- 6a. Durchführung von Meldeverfahren zur vorübergehenden Dienstleistungserbringung in Österreich nach Artikel 7 der Richtlinie 2005/36/EG,
+- 6a. Durchführung von Meldeverfahren und Nachprüfung von Berufsqualifikationen bei der vorübergehenden Dienstleistungserbringung in Österreich gemäß § 3g und § 3h Apothekengesetz,
+- 6b. die Erteilung und Entgegennahme von Auskünften gemäß Artikel 56a der Richtlinie 2005/36/EG in der jeweils geltenden Fassung,
 - 7. die Erteilung der Konzession zum Betrieb einer bestehenden öffentlichen Apotheke gemäß § 51 Abs. 4 Apothekengesetz,
 - 8. die Erteilung der Bewilligung zum Betrieb einer bestehenden Filialapotheke gemäß §§ 24, 53 iVm § 51 Apothekengesetz,
 - 9. die Genehmigung von Gesellschaftsverträgen sowie deren Änderungen gemäß § 12 Abs. 4 Apothekengesetz,
@@ -89,15 +92,19 @@ language_status: "official"
 - 15. die Genehmigung des Leiters einer Anstaltsapotheke gemäß § 37 Apothekengesetz,
 - 16. die Entgegennahme der Namhaftmachung der Leiterbestellung bei vorübergehender Verhinderung des Konzessionsinhabers, Pächters oder verantwortlichen Leiters gemäß § 17b Apothekengesetz,
 - 17. die Ausstellung von Bestätigungen über erteilte Apothekenbetriebsberechtigungen,
-- 18. die Ausstellung von Bescheinigungen gemäß Artikel 7 Abs. 2 lit. b und Artikel 50 Absatz 1 der Richtlinie 2005/36/EG,
+- 18. die Ausstellung von Bescheinigungen gemäß Artikel 7 Abs. 2 lit. b und Artikel 50 der Richtlinie 2005/36/EG,
+- 18a. Durchführung von Aufgaben in Zusammenhang mit der Ausstellung der Europäischen Berufsausweise gemäß § 3c Abs. 15 bis 18 und § 3h Abs. 2 und 3 Apothekengesetz,
+- 18b. Verwaltungszusammenarbeit und Informationsaustausch mit den zuständigen Behörden der anderen Vertragsparteien des EWR-Abkommens gemäß § 3a Abs. 10a und 18, § 3b Abs. 3b, § 3c Abs. 10a, 13 und 18, § 3d Abs. 5, § 3g Abs. 13, 14 und 16 und § 3h Abs. 3 Apothekengesetz,
 - 19. die Ausstellung von Bestätigungen und Zeugnissen über Art und Dauer der beruflichen Tätigkeit oder fachlichen Verwendung sowie über Arbeitsverhältnisse im Apothekerberuf und von sonstigen Bescheinigungen und
 - 20. die Veröffentlichung der Fachinformationen der Arzneispezialitäten gemäß § 15 Abs. 6 Arzneimittelgesetz.
-(2) Für die in den Angelegenheiten gemäß Abs. 1 Z 2 bis 15 und 17 bis 19 durchzuführenden Verfahren ist, soweit das Apothekengesetz nicht besondere Bestimmungen enthält, das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, anzuwenden.
+(2) Für die in den Angelegenheiten gemäß Abs. 1 Z 1a, 1b, 2 bis 6, 7 bis 15, 17 bis 19 und 21 durchzuführenden Verfahren ist, soweit das Apothekengesetz nicht besondere Bestimmungen enthält, das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, anzuwenden.
 (3) Die Apothekerkammer kann nach Maßgabe einer von der Delegiertenversammlung zu erlassenden Bearbeitungsgebührenverordnung für die Verfahren gemäß Abs. 1 eine Bearbeitungsgebühr einheben.
 (4) Weiters obliegt der Apothekerkammer im übertragenen Wirkungsbereich die Erlassung folgender Vorschriften:
 - 1. ergänzende Richtlinien zur praktischen Ausbildung der Apotheker,
-- 2. Apothekerausweisrichtlinie und
-- 3. Vorschriften über die Einhebung einer Bearbeitungsgebühr, die sich nach dem mit der Durchführung der Verfahren durchschnittlich verbundenen Personal- und Sachaufwand zu richten hat (Bearbeitungsgebührenverordnung).
+- 2. Apothekerausweisrichtlinie,
+- 3. Vorschriften über die Einhebung einer Bearbeitungsgebühr, die sich nach dem mit der Durchführung der Verfahren durchschnittlich verbundenen Personal- und Sachaufwand zu richten hat (Bearbeitungsgebührenverordnung),
+- 4. Verordnung über die Organisation und Durchführung der Prüfung ausreichender Deutschkenntnisse gemäß § 3 Abs. 4 und § 3b Abs. 2a Apothekengesetz, einschließlich eines für die Durchführung der Prüfung zu entrichtenden Prüfungsentgelts und
+- 5. Verordnung über die Organisation und Durchführung der Eignungsprüfung gemäß § 3g Abs. 10 Apothekengesetz, einschließlich eines für die Durchführung der Prüfung zu entrichtenden Prüfungsentgelts.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40023322","since":"2001-09-01"} -->
@@ -147,6 +154,12 @@ language_status: "official"
 (6) Die Abteilungen sind im Rahmen des Wirkungskreises der Apothekerkammer (§ 2) berufen, die besonderen Interessen ihrer Mitglieder wahrzunehmen. Insbesondere obliegt ihnen der Abschluss von Kollektivverträgen.
 (7) Streitigkeiten über die Zugehörigkeit zur Apothekerkammer oder zu einer Abteilung entscheidet das Präsidium.
 
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40179684","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
+
+**Grenzüberschreitende Dienstleistungserbringer**
+§ 7a. Grenzüberschreitende Dienstleistungserbringer gemäß § 3g Apothekengesetz unterliegen nicht der Mitgliedschaft zur Österreichischen Apothekerkammer. Für sie gelten jedoch § 8 Abs. 4, § 8 Abs. 5 sinngemäß sowie hinsichtlich der im Inland begangenen Disziplinarvergehen die §§ 39 bis 70.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40023327","since":"2001-09-01"} -->
 
@@ -176,7 +189,7 @@ language_status: "official"
 (2) Für die Geschäftsführung der Apothekerkammer sind nähere Bestimmungen durch eine Geschäftsordnung zu treffen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40114589","since":"2010-01-01","amended_by":"BGBl. I Nr. 145/2009"} -->
+<!-- {"label":"§ 10","id":"NOR40179681","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **Delegiertenversammlung**
 § 10. (1) Die Delegiertenversammlung besteht aus 72 Delegierten, welche je zur Hälfte von den beiden Abteilungen der Kammer zu wählen sind, sowie aus dem Präsidenten, den beiden Vizepräsidenten und den beiden Obmannstellvertretern.
@@ -196,8 +209,10 @@ language_status: "official"
 - 10. die Errichtung und Förderung gemeinsamer wirtschaftlicher Einrichtungen sowie von Wohlfahrts- und Unterstützungseinrichtungen,
 - 11. die Festsetzung der Höhe der Kammerumlage,
 - 12. die Genehmigung des Jahresvoranschlages und des Rechnungsabschlusses,
-- 13. die Erlassung einer Verordnung über die periodische Feststellung der Mandatszahlen der Abteilungsversammlungen und
-- 14. die Besorgung von Angelegenheiten, die durch Gesetz oder Verordnung ausdrücklich der Delegiertenversammlung übertragen wurden.
+- 13. die Erlassung einer Verordnung über die periodische Feststellung der Mandatszahlen der Abteilungsversammlungen,
+- 14. die Erlassung einer Verordnung über die Organisation und Durchführung der Prüfung ausreichender Deutschkenntnisse gemäß § 2a Abs. 4 Z 4,
+- 15. die Erlassung einer Verordnung über die Organisation und Durchführung der Eignungsprüfung gemäß § 2a Abs. 4 Z 5 und,
+- 16. die Besorgung von sonstigen Angelegenheiten, die durch Gesetz oder Verordnung ausdrücklich der Delegiertenversammlung übertragen wurden.
 (3) Die Delegiertenversammlung ist vom Präsidenten nach Bedarf, mindestens aber einmal jährlich einzuberufen. Weiters ist die Delegiertenversammlung einzuberufen, wenn es mindestens ein Drittel der Delegierten schriftlich unter Angabe des Grundes oder wenn es der Kammervorstand verlangt.
 (4) Den Vorsitz führt der Präsident und im Falle seiner Verhinderung der erste Vizepräsident. Mitglieder können bei ihrer Verhinderung ein anderes Mitglied aus der Abteilung, der das verhinderte Mitglied als selbständiger oder angestellter Apotheker angehört, zur Vertretung bevollmächtigen. Einem Mitglied darf jeweils nur eine Vollmacht erteilt werden.
 (5) Die Delegiertenversammlung ist beschlussfähig, wenn die Mitglieder ordnungsgemäß geladen wurden, der Präsident oder ein Vizepräsident sowie mindestens die Hälfte der Mitglieder der beiden Abteilungsversammlungen anwesend oder vertreten, mindestens jedoch ein Drittel der Stimmberechtigten jeder Abteilung persönlich anwesend sind.
@@ -518,7 +533,7 @@ zu regeln.
 (6) Die disziplinäre Verfolgung wird nicht dadurch ausgeschlossen, dass der dem angelasteten Disziplinarvergehen zugrunde liegende Sachverhalt einen gerichtlichen Straftatbestand oder einen Verwaltungsstraftatbestand bildet.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40095727","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 40","id":"NOR40179682","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **Verjährung**
 § 40. (1) Durch Verjährung wird die disziplinäre Verfolgbarkeit ausgeschlossen, wenn
@@ -529,6 +544,7 @@ Ist ein zum Tatbestand gehörender Erfolg erst nach Beendigung des disziplinäre
 (2) Der Lauf der in Abs. 1 genannten Fristen wird gehemmt, wenn wegen des dem Disziplinarvergehen zugrunde liegenden Sachverhaltes ein Verfahren nach der Strafprozessordnung 1975, BGBl. Nr. 631/1975, (StPO) oder ein Verwaltungsstrafverfahren oder ein Verfahren vor einem anderen Träger der Disziplinargewalt oder vor dem Verfassungs- oder Verwaltungsgerichtshof anhängig ist, für die Dauer dieser Verfahren. Der Lauf der im Abs. 1 Z 1 und 2 genannten Fristen wird durch eine Unterbrechung der Mitgliedschaft zur Apothekerkammer gehemmt.
 (3) Bildet ein Disziplinarvergehen zugleich eine gerichtlich strafbare Handlung und ist die strafrechtliche Verjährungsfrist länger als die im Abs. 1 Z 2 und 3 angeführten Fristen, so tritt an deren Stelle die strafrechtliche Verjährungsfrist.
 (4) Begeht ein Apotheker oder Aspirant innerhalb der Verjährungsfrist neuerlich ein Disziplinarvergehen, so tritt die Verjährung nach Abs. 1 nicht ein, bevor auch für dieses Disziplinarvergehen die Verjährungsfrist abgelaufen ist.
+(5) Scheidet ein Apotheker oder Aspirant nach Begehung eines Disziplinarvergehens aus der Mitgliedschaft zur Österreichischen Apothekerkammer aus, so wird die Verjährung bis zum Zeitpunkt einer allfälligen neuerlichen Mitgliedschaft gehemmt.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40023360","since":"2001-09-01"} -->
