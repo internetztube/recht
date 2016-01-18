@@ -26,6 +26,18 @@ language_status: "official"
 - 6. der logopädisch-phoniatrisch-audiologische Dienst;
 - 7. der orthoptische Dienst.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40179754","since":"2016-01-18"} -->
+
+**Umsetzung von Unionsrecht**
+§ 1a. Durch dieses Bundesgesetz werden
+- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 305 vom 24.10.2014 S. 115;
+- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, zuletzt geändert durch den Beschluss des Gemischten Ausschusses Nr. 1/2015, ABl. Nr. L 148 vom 13.06.2015 S. 38;
+- 3. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 04.04.2011 S. 45;
+- 4. die Durchführungsverordnung (EU) 2015/983 betreffend das Verfahren zur Ausstellung des Europäischen Berufsausweises und die Anwendung des Vorwarnmechanismus gemäß der Richtlinie 2005/36/EG, ABl. Nr. L 159 vom 25.06.2015 S. 27;
+- 5. die Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zuletzt geändert durch die Richtlinie 2014/67/EU, ABl. Nr. L 159 vom 28.5.2014 S. 11;
+in österreichisches Recht umgesetzt.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40141368","since":"2012-09-26"} -->
 
@@ -81,28 +93,31 @@ Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssi
 § 5. Personen, die gemäß § 3 zur Ausübung eines gehobenen medizinisch-technischen Dienstes berechtigt sind, ist über Antrag von der auf Grund des Hauptwohnsitzes zuständigen Bezirksverwaltungsbehörde ein mit einem Lichtbild versehener Berufsausweis, der die betreffende Berufsbezeichnung (§ 10) enthält, auszustellen. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat nähere Bestimmungen über Form und Inhalt der Berufsausweise durch Verordnung festzulegen.
 
 ## § 6b
-<!-- {"label":"§ 6b","id":"NOR40155758","since":"2014-01-01","amended_by":"BGBl. I Nr. 185/2013"} -->
+<!-- {"label":"§ 6b","id":"NOR40179746","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **EWR-Anerkennung**
-§ 6b. (1) Der (Die) Bundesminister(in) für Gesundheit hat von einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft ausgestellte Qualifikationsnachweise in einem gehobenen medizinisch-technischen Dienst, die einem Diplom gemäß Artikel 11 lit. c, d oder e der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen entsprechen, auf Antrag als Qualifikationsnachweis im entsprechenden gehobenen medizinisch-technischen Dienst anzuerkennen.
+§ 6b. (1) Der (Die) Bundesminister(in) für Gesundheit hat von einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft ausgestellte Qualifikationsnachweise in einem gehobenen medizinisch-technischen Dienst, auf Antrag als Qualifikationsnachweis im entsprechenden gehobenen medizinisch-technischen Dienst anzuerkennen, sofern die erworbene Berufsqualifikation der entsprechenden österreichischen Ausbildung gleichwertig ist.
 (2) Einem Qualifikationsnachweis gemäß Abs. 1 gleichgestellt ist ein außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellter Ausbildungsnachweis in einem gehobenen medizinisch-technischen Dienst (Drittlanddiplom), sofern sein(e) Inhaber(in)
 - 1. in einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft zur Ausübung des entsprechenden gehobenen medizinisch-technischen Dienstes berechtigt ist und
 - 2. eine Bescheinigung des Staates gemäß Z 1 darüber vorlegt, dass er (sie) drei Jahre den entsprechenden gehobenen medizinisch-technischen Dienst im Hoheitsgebiet dieses Staates rechtmäßig ausgeübt hat.
-(3) und (4) (Anm.: aufgehoben durch BGBl. I Nr. 185/2013)
-(5) Die Anerkennung ist an die Bedingung der erfolgreichen Absolvierung eines höchstens dreijährigen Anpassungslehrgangs (§ 6c) oder einer Eignungsprüfung (§ 6d) zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der entsprechenden österreichischen Ausbildung unterscheidet. Die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung steht dem (der) Antragsteller(in) zu.
+(Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 185/2013)
+(5) Die Anerkennung ist an die Bedingung der erfolgreichen Absolvierung eines höchstens dreijährigen Anpassungslehrgangs (§ 6c) oder einer Eignungsprüfung (§ 6d) zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der entsprechenden österreichischen Ausbildung unterscheidet. Die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung steht dem (der) Antragsteller(in) zu, ausgenommen der (die) Antragsteller(in) verfügt über eine Berufsqualifikation gemäß Artikel 11 lit. b der Richtlinie 2005/36/EG. Sofern der (die) Antragsteller(in) über eine Berufsqualifikation gemäß Artikel 11 lit. a der Richtlinie 2005/36/EG verfügt, kann die Anerkennung sowohl an die Bedingung der erfolgreichen Absolvierung eines Anpassungslehrgangs als auch einer Eignungsprüfung geknüpft werden.
 (6) Der (Die) Antragsteller(in) hat
 - 1. einen Nachweis der Staatsangehörigkeit,
 - 2. den Qualifikationsnachweis, den Nachweis über die Berufsberechtigung im Herkunftsstaat und gegebenenfalls den Nachweis über erworbene Berufserfahrung,
 - 3. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung,
-- 4. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit und
+- 4. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit,
+- 4a. eine Bescheinigung der zuständigen Behörde des Herkunftstaats, dass die Berufsausübung nicht vorübergehend oder endgültig untersagt wurde, und
 - 5. einen Nachweis eines Wohnsitzes oder eines (einer) Zustellungsbevollmächtigten in Österreich
 vorzulegen. Über eine Änderung des Wohnsitzes oder des (der) Zustellungsbevollmächtigten (Z 5) hat der (die) Antragsteller(in) die Behörde umgehend zu benachrichtigen.
-(7) Der (Die) Bundesminister(in) für Gesundheit, Familie und Jugend hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Anerkennung hat innerhalb von vier Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
+(7) Der (Die) Bundesminister(in) für Gesundheit, Familie und Jugend hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Anerkennung hat innerhalb von vier Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dienstleistungsgesetz, BGBl. I Nr. 100/2011, ist anzuwenden.
 (8) Werden im Rahmen des Verfahrens wesentliche Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation festgestellt, die gemäß Abs. 5 die Vorschreibung von Ausgleichsmaßnahmen erfordern, ist der (die) Antragsteller(in) berechtigt, bis zum Nachholen der fehlenden Ausbildungsinhalte ein Aussetzen des Verfahrens zu beantragen. Das Verfahren ist auf Antrag fortzusetzen. Bei einer Aussetzung des Verfahrens von länger als sechs Monaten sind bei Antragstellung auf Fortsetzung des Verfahrens zusätzlich zu den ergänzenden Qualifikationsnachweisen und Nachweisen über Berufserfahrung
 - 1. neue Nachweise gemäß Abs. 6 Z 3 und 4 und
 - 2. bei Änderungen aktualisierte Nachweise gemäß Abs. 6 Z 1 und 5
 vorzulegen. Unterbleibt ein Antrag auf Fortsetzung des Verfahrens, ist das Anerkennungsverfahren nach Ablauf von zwei Jahren ab Einbringung des Aussetzungsantrags ohne weiteres Verfahren formlos einzustellen.
 (9) In Fällen, in denen auf Grund wesentlicher Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation die Anerkennung an die Bedingung der erfolgreichen Absolvierung einer Ausgleichsmaßnahme geknüpft wird, ist die Erfüllung der vorgeschriebenen Ausgleichsmaßnahme vom (von der) Bundesminister(in) für Gesundheit im Anerkennungsbescheid einzutragen. Die Berechtigung zur Ausübung des entsprechenden gehobenen medizinisch-technischen Dienstes entsteht erst mit Eintragung.
+(10) Sofern im Rahmen des Verfahrens festgestellt wird, dass der (die) Antragsteller(in) gefälschte Berufsqualifikationsnachweise verwendet hat, hat der (die) Bundesminister(in) für Gesundheit die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger gerichtlicher Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der (die) Berufsangehörige schriftlich zu unterrichten, der (die) eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
+(11) Der (Die) Bundesminister(in) für Gesundheit hat im Rahmen der Anwendung der Richtlinie 2005/36/EG mit den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft zusammenzuarbeiten, Amtshilfe zu leisten und die erforderlichen Auskünfte unter Sicherstellung der Vertraulichkeit der ausgetauschten Informationen, insbesondere im Wege des Binnenmarktinformationssystems (IMI) im Sinne der IMI-Verordnung, einzuholen und zu erteilen.
 
 ## § 6c
 <!-- {"label":"§ 6c","id":"NOR40155780","since":"2014-01-01"} -->
@@ -142,6 +157,27 @@ durchzuführen.
 zu beurteilen. Ein Anpassungslehrgang oder eine Eignungsprüfung, der bzw. die mit „nicht bestanden“ beurteilt wird, darf höchstens zweimal wiederholt werden.
 (2) Über den absolvierten Anpassungslehrgang oder die absolvierte Eignungsprüfung ist eine Bestätigung vom jeweiligen Kollegium der Fachhochschule bzw. der Einrichtung zur Durchführung von Fachhochschul-Bachelorstudiengängen auszustellen. Die Bestätigung ist zu unterzeichnen und mit der Stampiglie der Fachhochschule bzw. der Einrichtung zur Durchführung von Fachhochschul-Bachelorstudiengängen zu versehen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 185/2013)
+
+## § 6f
+<!-- {"label":"§ 6f","id":"NOR40179756","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+
+**EWR-Anerkennung – Europäischer Berufsausweis**
+§ 6f. (1) Der (Die) Bundesminister(in) für Gesundheit hat auf Antrag eine EWR-Anerkennung eines Qualifikationsnachweises im physiotherapeutischen Dienst im Wege des Europäischen Berufsausweises nach den Bestimmungen der Artikel 4a ff. der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2005/983 durchzuführen.
+(2) Für Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die in Österreich den physiotherapeutischen Dienst rechtmäßig ausüben bzw. in Österreich einen Qualifikationsnachweis im physiotherapeutischen Dienst erworben haben und eine EWR-Anerkennung in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft im Wege des Europäischen Berufsausweises elektronisch beantragen, sind vom (von der) Landeshauptmann (Landeshauptfrau) die für den Herkunftstaat nach den Bestimmungen der Artikel 4a ff. der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zugewiesenen Aufgaben durchzuführen.
+(3) Der (Die) Bundesminister(in) für Gesundheit kann durch Verordnung nähere Bestimmungen über das Verfahren gemäß Abs. 1 und 2 festlegen.
+
+## § 6g
+<!-- {"label":"§ 6g","id":"NOR40179757","since":"2016-01-18"} -->
+
+**EWR-Anerkennung – Partieller Zugang**
+§ 6g. (1) Der (Die) Bundesminister(in) für Gesundheit hat auf entsprechenden Antrag im Einzelfall Personen, die in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft einen Qualifikationsnachweis in einem Teilgebiet eines gehobenen medizinisch-technischen Dienstes erworben haben und in diesem Staat ohne Einschränkung zur Ausübung der beruflichen Tätigkeit qualifiziert sind, einen partiellen Zugang zu einer Berufstätigkeit in dem entsprechenden gehobenen medizinisch-technischen Dienst zu gewähren, wenn folgende Bedingungen erfüllt sind:
+- 1. die Unterschiede zwischen der rechtmäßig ausgeübten Berufstätigkeit im Herkunftsmitgliedstaat und dem entsprechenden gehobenen medizinisch-technischen Dienst nach diesem Bundesgesetz sind so groß, dass die Anwendung von Ausgleichsmaßnahmen der Anforderung an den (die) Antragsteller(in) gleichkäme, das vollständige Ausbildungsprogramm in Österreich zu durchlaufen, um Zugang zum gesamten gehobenen medizinisch-technischen Dienst in Österreich zu erlangen;
+- 2. die von der erworbenen Qualifikation umfassten Tätigkeiten lassen sich objektiv von anderen vom entsprechenden gehobenen medizinisch-technischen Dienst erfassten Tätigkeiten trennen;
+- 3. dem partiellen Zugang stehen keine zwingenden Gründe des Allgemeininteresses entgegen.
+(2) § 6b Abs. 2 bis 11 ist anzuwenden.
+(3) Personen, denen gemäß Abs. 1 ein partieller Zugang gewährt wurde, haben
+- 1. ihren Beruf unter der Berufsbezeichnung ihres Herkunftsmitgliedstaats sowie erforderlichenfalls zusätzlich unter der im Anerkennungsbescheid festgelegten deutschsprachigen Bezeichnung auszuüben und
+- 2. die betroffenen Patienten (Patientinnen), die Dienstgeber bzw. die Dienstleistungsempfänger(innen) eindeutig über den Umfang ihrer beruflichen Tätigkeiten zu informieren.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40168327","since":"2015-02-21"} -->
@@ -187,14 +223,15 @@ zu informieren. Im Rahmen der Aufklärung über die Kosten der Behandlung ist in
 (7) Für die vorübergehende Erbringung von Dienstleistungen in einem gehobenen medizinisch-technischen Dienst gemäß § 8a ist die Begründung eines Berufssitzes in Österreich nicht erforderlich.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40150072","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 8a","id":"NOR40179748","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Vorübergehende Erbringung von Dienstleistungen**
 § 8a. (1) Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die einen gehobenen medizinisch-technischen Dienst in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft rechtmäßig ausüben, sind berechtigt, von ihrem ausländischen Berufssitz oder Dienstort aus im Rahmen des Dienstleistungsverkehrs vorübergehend Dienstleistungen des entsprechenden gehobenen medizinisch-technischen Dienstes in Österreich zu erbringen.
 (2) Vor der erstmaligen Erbringung einer vorübergehenden Dienstleistung des gehobenen medizinisch-technischen Dienstes in Österreich, die einen vorübergehenden Aufenthalt im Bundesgebiet erfordert, hat der (die) Dienstleistungserbringer(in) dem (der) Landeshauptmann(-frau) jenes Bundeslandes, in dem die Dienstleistung erbracht werden soll, unter Beifügung folgender Urkunden schriftlich Meldung zu erstatten:
 - 1. Nachweis über die Staatsangehörigkeit,
-- 2. Bescheinigung der zuständigen Behörde des Heimat- oder Herkunftsstaats, aus der hervorgeht, dass der (die) Dienstleistungserbringer(in) den gehobenen medizinisch-technischen Dienst rechtmäßig ausübt und dass ihm (ihr) die Berufsausübung zum Zeitpunkt der Vorlage der Bescheinigung nicht, auch nicht vorübergehend, untersagt ist, und
-- 3. Qualifikationsnachweis gemäß § 6b.
+- 2. Bescheinigung der zuständigen Behörde des Heimat- oder Herkunftsstaats, aus der hervorgeht, dass der (die) Dienstleistungserbringer(in) den gehobenen medizinisch-technischen Dienst rechtmäßig ausübt und dass ihm (ihr) die Berufsausübung zum Zeitpunkt der Vorlage der Bescheinigung nicht, auch nicht vorübergehend, untersagt ist,
+- 3. Qualifikationsnachweis gemäß § 6b,
+- 4. Erklärung über die für die Berufsausübung in Österreich erforderlichen Kenntnisse der deutschen Sprache.
 (3) Die Meldung gemäß Abs. 2 ist einmal jährlich zu erneuern, wenn der (die) Dienstleistungserbringer(in) beabsichtigt, während des betreffenden Jahres vorübergehend Dienstleistungen des gehobenen medizinisch-technischen Dienstes zu erbringen. Bei wesentlichen Änderungen gegenüber dem in den Urkunden gemäß Abs. 2 Z 1 bis 3 bescheinigten Sachverhalt sind die entsprechenden ergänzenden Urkunden vorzulegen.
 (4) Vor Aufnahme der vorübergehenden Dienstleistung hat der (die) Landeshauptmann(-frau) zur Verhinderung einer schwerwiegenden Beeinträchtigung der Gesundheit des (der) Dienstleistungsempfängers(-in) auf Grund mangelnder Berufsqualifikation des (der) Dienstleistungserbringers(-in) dessen (deren) Qualifikation nachzuprüfen.
 (5) Der (Die) Landeshauptmann(-frau) hat innerhalb eines Monats nach vollständiger Meldung gemäß Abs. 2 den (die) Dienstleistungserbringer(in) über die Entscheidung betreffend die Nachprüfung der Berufsqualifikation gemäß Abs. 4 und deren Ergebnis bzw. bei Verzögerung der Entscheidung über die Gründe für die Verzögerung sowie über den Zeitplan für die Entscheidung zu unterrichten. Die Entscheidung betreffend die Nachprüfung gemäß Abs. 4 hat spätestens innerhalb von zwei Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
@@ -208,10 +245,18 @@ zu informieren. Im Rahmen der Aufklärung über die Kosten der Behandlung ist in
 - 2. ihm (ihr) die Berechtigung zur Berufsausübung zum Zeitpunkt der Ausstellung der Bescheinigung nicht entzogen ist.
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR40097356","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 8b","id":"NOR40179758","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+
+**Vorübergehende Erbringung von Dienstleistungen – Europäischer Berufsausweis**
+§ 8b. (1) Der (Die) Landeshauptmann (Landeshauptfrau) hat auf Antrag das Verfahren betreffend die vorübergehende Dienstleistungserbringung gemäß § 8a im physiotherapeutischen Dienst im Wege des Europäischen Berufsausweises nach den Bestimmungen der Artikel 4a ff. der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 durchzuführen.
+(2) Für Personen, die in Österreich den physiotherapeutischen Dienst rechtmäßig ausüben und in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft im Wege des Europäischen Berufsausweises die vorübergehende Dienstleistungserbringung elektronisch beantragen, sind vom (von der) Landeshauptmann (Landeshauptfrau) die für den Herkunftstaat nach den Bestimmungen der Artikel 4a ff. der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zugewiesenen Aufgaben durchzuführen.
+(3) Der (Die) Bundesminister(in) für Gesundheit kann durch Verordnung nähere Bestimmungen über das Verfahren gemäß Abs. 1 und 2 festlegen.
+
+## § 8c
+<!-- {"label":"§ 8c","id":"NOR40179749","since":"2016-01-18"} -->
 
 **Unselbständige Berufsausübung**
-§ 8b. (1) Personen, die einen Anpassungslehrgang gemäß § 6c absolvieren, sind nur zur unselbständigen Berufsausübung unter Anleitung und Aufsicht eines (einer) qualifizierten Berufsangehörigen in Österreich befugt.
+§ 8c. (1) Personen, die einen Anpassungslehrgang gemäß § 6c absolvieren, sind nur zur unselbständigen Berufsausübung unter Anleitung und Aufsicht eines (einer) qualifizierten Berufsangehörigen in Österreich befugt.
 (2) Studierende in Ausbildung zu einem gehobenen medizinisch-technischen Dienst sind nur zur unselbständigen Durchführung der entsprechenden fachlich-methodischen Kompetenzen ihres Berufsbildes unter Anleitung und Aufsicht einer fachkompetenten Person berechtigt.
 
 ## § 9
@@ -283,7 +328,7 @@ Einsicht in die Dokumentation zu gewähren und gegen Kostenersatz die Herstellun
 - 3. Mitteilungen des (der) Angehörigen eines gehobenen medizinisch-technischen Dienstes über den (die) Versicherte(n) an Träger der Sozialversicherung und Krankenfürsorgeanstalten zum Zweck der Honorarabrechnung, auch im automationsunterstützten Verfahren, erforderlich sind.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40150074","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 12","id":"NOR40179751","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Entziehung der Berufsberechtigung**
 § 12. (1) Die auf Grund des Berufssitzes oder Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde hat die Berechtigung zur Ausübung des gehobenen medizinisch-technischen Dienstes zu entziehen, wenn eine der in § 3 und § 6b genannten Voraussetzungen bereits anfänglich nicht gegeben war oder nachträglich weggefallen ist.
@@ -294,7 +339,7 @@ Einsicht in die Dokumentation zu gewähren und gegen Kostenersatz die Herstellun
 - 4. der Berufsausweis
 einzuziehen sowie die Landeshauptmänner und der Bundesminister für soziale Sicherheit und Generationen zu benachrichtigen.
 (3) Bestehen gegen die Wiederaufnahme der Berufsausübung durch Personen, deren Berechtigung gemäß Abs. 1 entzogen wurde, keine Bedenken mehr, ist auf Antrag die Berufsberechtigung durch die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde wieder zu erteilen. Die eingezogenen Unterlagen sind wieder auszufolgen sowie die Landeshauptmänner und der Bundesminister für soziale Sicherheit und Generationen zu benachrichtigen.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
+(4) Der (Die) Bundesminister(in) für Gesundheit hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die Entziehung der Berufsberechtigung gemäß Abs. 1 bzw. über die Wiedererteilung gemäß Abs. 3 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der (die) Berufsangehörige schriftlich zu unterrichten, der (die) eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12135894","since":"1992-09-01"} -->
@@ -707,17 +752,6 @@ Kurse einzurichten. Diese Kurse haben je nach Ausbildungsinhalt unter der Leitun
 - 1. hinsichtlich § 3 Abs. 3 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008 der (die) Bundesminister(in) für Wissenschaft und Forschung,
 - 2. im Übrigen der (die) Bundesminister(in) für Gesundheit, Familie und Jugend, hinsichtlich § 3 Abs. 4 bis 6 sowie §§ 6c bis 6e im Einvernehmen mit dem (der) Bundesminister(in) für Wissenschaft und Forschung
 betraut.
-
-## § 35a
-<!-- {"label":"§ 35a","id":"NOR40155795","since":"2014-01-01"} -->
-
-**Umsetzung von Unionsrecht**
-§ 35a. Durch dieses Bundesgesetz werden
-- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008 zur Anpassung einiger Rechtsakte, für die das Verfahren des Artikel 251 des Vertrags gilt, an den Beschluss 1999/468/EG des Rates in Bezug auf das Regelungsverfahren mit Kontrolle, ABl. Nr. L 311 vom 21.11.2008 S. 1;
-- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, BGBl. III Nr. 134/2002, in der Fassung des Beschlusses Nr. 2/2011 des Gemischten Ausschusses EU-Schweiz vom 30. September 2011 über die Änderung von Anhang III (Gegenseitige Anerkennung von Berufsqualifikationen) dieses Abkommens (2011/702/EU), ABl. Nr. L 277 vom 22.10.2011 S. 20;
-- 3. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 04.04.2011 S. 45;
-(Anm.: Z 4 bis 6 aufgehoben durch BGBl. I Nr. 185/2013)
-in österreichisches Recht umgesetzt.
 
 ## § 35b
 <!-- {"label":"§ 35b","id":"NOR40141373","since":"2013-01-01"} -->
