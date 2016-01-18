@@ -78,16 +78,16 @@ Das Auskunftspflichtgesetz, BGBl. Nr. 357/1990, ist anzuwenden.
 zu übermitteln. Die Weitergabe von Daten durch Empfänger gemäß Z 1 und 2 ist nicht zulässig.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40135646","since":"2013-10-25","amended_by":"BGBl. I Nr. 38/2012"} -->
+<!-- {"label":"§ 7","id":"NOR40179831","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Amtshilfe**
 § 7. (1) Die Österreichische Zahnärztekammer und die Landeszahnärztekammern sind gegenüber den Organen des Bundes, der Länder und der Gemeinden im Rahmen ihres gesetzmäßigen Wirkungsbereichs zur Hilfeleistung verpflichtet.
 (2) Die Behörden, gesetzlichen beruflichen Vertretungen sowie die Träger der Sozialversicherung haben innerhalb ihres Wirkungsbereichs der Österreichischen Zahnärztekammer und den Landeszahnärztekammern auf Verlangen die zur Erfüllung ihrer Obliegenheiten erforderlichen Auskünfte zu erteilen und sie in ihrer Wirksamkeit zu unterstützen.
 (3) Die Österreichische Zahnärztekammer und die Landeszahnärztekammern haben innerhalb ihres Wirkungsbereichs den Behörden, gesetzlichen beruflichen Vertretungen, den Trägern der Sozialversicherung, den gesetzlich eingerichteten Patientenanwaltschaften sowie der Volksanwaltschaft auf Verlangen die zur Erfüllung derer Obliegenheiten erforderlichen Auskünfte zu erteilen und sie in ihrer Wirksamkeit zu unterstützen.
-(4) Die Österreichische Zahnärztekammer und die Landeszahnärztekammern haben innerhalb ihres Wirkungsbereichs den zuständigen Behörden der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaaten) und der Schweizerischen Eidgenossenschaft die zur Anwendung
-- 1. der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008 zur Anpassung einiger Rechtsakte, für die das Verfahren des Artikel 251 des Vertrags gilt, an den Beschluss 1999/468/EG des Rates in Bezug auf das Regelungsverfahren mit Kontrolle, ABl. Nr. L 311 vom 21.11.2008 S. 1, sowie
+(4) Die Österreichische Zahnärztekammer und die Landeszahnärztekammern haben innerhalb ihres Wirkungsbereichs im Rahmen der Anwendung der
+- 1. der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 305 vom 24.10.2014 S. 115, sowie
 - 2. der Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 4.4.2011 S. 45,
-erforderlichen Auskünfte gemäß Abs. 5, insbesondere im Wege des Binnenmarktinformationssystems (IMI), zu erteilen.
+mit den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft zusammenzuarbeiten, Amtshilfe zu leisten und die erforderlichen Auskünfte gemäß Abs. 5, insbesondere im Wege des Binnenmarktinformationssystems (IMI), im Sinne der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zuletzt geändert durch die Richtlinie 2014/67/EU, ABl. Nr. L 159 vom 28.5.2014 S. 11, einzuholen und zu erteilen.
 (5) Die Auskunftspflicht gemäß Abs. 4 umfasst Informationen betreffend Angehörige des zahnärztlichen Berufs,
 - 1. die in Österreich in die Zahnärzteliste eingetragen sind oder waren, insbesondere über das Vorliegen von disziplinarrechtlichen, strafrechtlichen oder verwaltungsstrafrechtlichen Maßnahmen oder sonstige schwerwiegende, genau bestimmte Sachverhalte, die sich auf die Ausübung des zahnärztlichen Berufs auswirken könnten, und
 - 2. die in Österreich den zahnärztlichen Beruf ausüben und in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft vorübergehend zahnärztliche Dienstleistungen erbringen wollen, über die Rechtmäßigkeit der Ausübung des zahnärztlichen Berufs des/der Berufsangehörigen in Österreich sowie über die Tatsache, dass keine berufsbezogenen disziplinarrechtlichen oder strafrechtlichen Sanktionen vorliegen.
@@ -268,7 +268,7 @@ in die Zahnärzteliste eintragen lassen.
 - 5. Herausgabe eines offiziellen Publikationsorgans der Standesvertretung zur Kundmachung der von der Österreichischen Zahnärztekammer erlassenen Verordnungen und Richtlinien sowie zur Information der Kammermitglieder über die berufsrelevanten fachlichen, rechtlichen und standespolitischen Entwicklungen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40097451","since":"2013-01-01","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 20","id":"NOR40179832","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Übertragener Wirkungsbereich**
 § 20. (1) Im übertragenen Wirkungsbereich hat die Österreichische Zahnärztekammer folgende Aufgaben wahrzunehmen:
@@ -279,8 +279,7 @@ in die Zahnärzteliste eintragen lassen.
 - 5. Entziehung der Berechtigung zur Ausübung des zahnärztlichen Berufs oder Dentistenberufs;
 - 6. Einschränkung der Ausübung des zahnärztlichen Berufs oder Dentistenberufs;
 - 7. Verleihung und Zurücknahme der Berechtigung zur Führung des Berufstitels „Primarius“/„Primaria“;
-- 7a. (Anm.: Tritt mit Ablauf des 31.12.2012 außer Kraft.)
-- 7b. (Anm.: Tritt mit Ablauf des 31.12.2012 außer Kraft.)
+(Anm.: Z 7a und 7b treten mit Ablauf des 31.12.2012 außer Kraft.)
 - 8. Ausstellung von Bescheinigungen gemäß Artikel 37 der Richtlinie 2005/36/EG (§ 55 Zahnärztegesetz – ZÄG, BGBl. I Nr. 126/2005);
 - 9. Ausstellung von Bescheinigungen über die rechtmäßige Ausübung des zahnärztlichen Berufs in Österreich gemäß § 31 Abs. 4 ZÄG;
 - 10. Entgegennahme von Meldungen über die vorübergehende Erbringung von zahnärztlichen Dienstleistungen gemäß § 31 Abs. 2 und 2a ZÄG;
@@ -292,7 +291,8 @@ in die Zahnärzteliste eintragen lassen.
 (4) Weiters obliegt der Österreichischen Zahnärztekammer im übertragenen Wirkungsbereich die Erlassung folgender Vorschriften:
 - 1. Vorschriften über Form und Inhalt des Zahnärzte- und Dentistenausweises (Zahnärzteausweisverordnung);
 - 2. Vorschriften über die zahnärztliche Qualitätssicherung (Qualitätssicherungsverordnung);
-- 3. Vorschriften über die Einhebung einer Bearbeitungsgebühr, die sich nach dem mit der Durchführung der Verfahren durchschnittlich verbundenen Personal- und Sachaufwand zu richten hat (Bearbeitungsgebührenverordnung).
+- 3. Vorschriften über die Einhebung einer Bearbeitungsgebühr, die sich nach dem mit der Durchführung der Verfahren durchschnittlich verbundenen Personal- und Sachaufwand zu richten hat (Bearbeitungsgebührenverordnung);
+- 4. Vorschriften über die Prüfung ausreichender Kenntnisse der deutschen Sprache (Sprachprüfungsverordnung).
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40071854","since":"2006-01-01"} -->
