@@ -2762,7 +2762,7 @@ und die Österreichische Ärztekammer im Rahmen der gesetzlichen Möglichkeiten 
 § 203. Soweit dieses Bundesgesetz auf andere Bundesgesetze oder Rechtsakte der Europäischen Gemeinschaft verweist, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 204
-<!-- {"label":"§ 204","id":"NOR40072054","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 204","id":"NOR40179654","since":"2016-01-27","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 § 204. Durch dieses Bundesgesetz werden
 - 1. das Zahnärztegesetz – ZÄG, BGBl. I Nr. 126/2005,
@@ -2770,7 +2770,7 @@ und die Österreichische Ärztekammer im Rahmen der gesetzlichen Möglichkeiten 
 - 3. das Hebammengesetz, BGBl. Nr. 310/1994,
 - 4. das Kardiotechnikergesetz, BGBl. I Nr. 96/1998,
 - 5. das MTD-Gesetz, BGBl. Nr. 460/1992,
-- 6. das Bundesgesetz über die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste, BGBl. Nr. 102/1961,
+- 6. das Medizinische Assistenzberufe-Gesetz, BGBl. I Nr. 89/2012,
 - 7. das Sanitätergesetz, BGBl. I Nr. 30/2002,
 - 8. das Medizinischer Masseur- und Heilmasseurgesetz, BGBl. I Nr. 169/2002,
 sowie die den gewerberechtlichen Vorschriften unterliegenden Tätigkeiten nicht berührt.
