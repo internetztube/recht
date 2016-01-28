@@ -116,7 +116,7 @@ Gewebe und Zellen von Spendern mit mehr als 50%-iger Plasmaverdünnung darf nur 
 (15) Für alle Tätigkeiten müssen die Spezifikationen aller kritischen Betriebsmittel und Reagenzien sowie Spezifikationen für das Verpackungsmaterial festgelegt werden. Kritische Betriebsmittel und Reagenzien müssen dokumentierten Anforderungen und Spezifikationen entsprechen und gegebenenfalls den Anforderungen des Medizinproduktegesetzes, BGBl. Nr. 657/1996, zuletzt geändert durch die Bundesgesetze BGBl. I Nr. 153/2005 und BGBl. I Nr. 6/2007, der Richtlinie 93/42/EWG des Rates vom 14. Juni 1993 über Medizinprodukte und der Richtlinie 98/79/EG des Europäischen Parlaments und des Rates vom 27. Oktober 1998 über In-vitro-Diagnostika oder – bei einer Beschaffung in Drittländern – gleichwertige Standards erfüllen. Das gesamte beteiligte Personal ist auf geeignete Weise im Umgang mit kritischen Betriebsmitteln und Reagenzien zu schulen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40162045","since":"2014-04-23","amended_by":"BGBl. II Nr. 87/2014"} -->
+<!-- {"label":"§ 6","id":"NOR40179409","since":"2016-01-28","amended_by":"BGBl. II Nr. 24/2016"} -->
 
 **Dokumentation**
 § 6. (1) Für jeden Spender ist eine Spenderdokumentation mit folgenden Angaben anzulegen:
@@ -135,7 +135,7 @@ Gewebe und Zellen von Spendern mit mehr als 50%-iger Plasmaverdünnung darf nur 
 - 3. Beschreibung und Identifizierung der entnommenen Gewebe bzw. Zellen (einschließlich der zur Testung entnommenen Zellen),
 - 4. Identität der für diese Entnahme zuständigen Person, einschließlich deren Unterschrift,
 - 5. Datum, Uhrzeit (wenn zweckdienlich, Beginn und Ende), Ort der Entnahme und das verwendete Verfahren (SOP), einschließlich etwaiger Zwischenfälle; gegebenenfalls Umgebungsbedingungen in der Entnahmeeinrichtung (Beschreibung des Bereichs, wo die Entnahme stattfand),
-- 6. bei verstorbenen Spenderinnen/Spendern Ort und Zeitpunkt des Todes und Beschreibung der Bedingungen, unter denen die Leiche aufbewahrt wird: gekühlt (oder nicht), Zeitpunkt des Beginns und des Endes der Kühlung,
+- 6. bei verstorbenen Spendern Ort und Zeitpunkt des Todes und Beschreibung der Bedingungen, unter denen die Leiche aufbewahrt wird: gekühlt (oder nicht), Zeitpunkt des Beginns und des Endes der Kühlung,
 - 7. Identifizierung/Chargennummern der verwendeten Reagenzien und Transportlösungen,
 - 8. bei Zellkulturen zur autologen Verwendung auch die Möglichkeit von Arzneimittelallergien des Empfängers und
 - 9. werden Samenzellen außerhalb einer Entnahmeeinrichtung gewonnen, ist dies im Entnahmebericht anzugeben; dieser hat in diesem Falle Datum und Uhrzeit der Spende zu enthalten.
@@ -192,7 +192,7 @@ zu verfügen.
 (2) Die Entnahmeeinrichtung muss weiters über SOPs für die Entnahme, Verpackung, Kennzeichnung und Weitergabe von Geweben und Zellen an die Gewebebank oder, im Falle der Direktverwendung von Geweben und Zellen, an die/den für ihre Verwendung verantwortliche/verantwortlichen Anwenderin/Anwender oder, im Falle von Gewebe- bzw. Zellproben, an das Labor für die Testdurchführung verfügen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40163271","since":"2014-07-04","amended_by":"BGBl. II Nr. 168/2014"} -->
+<!-- {"label":"§ 11","id":"NOR40179410","since":"2016-01-28","amended_by":"BGBl. II Nr. 24/2016"} -->
 
 **Auswahlkriterien für die Spender von Keimzellen**
 § 11. (1) Die Auswahlkriterien gemäß § 3 und Laboruntersuchungen gemäß § 4 gelten nicht für Spender bei der Partnerspende von Keimzellen zur Direktverwendung.
@@ -203,7 +203,7 @@ zu verfügen.
 - 2. Hepatitis B: HBsAg und Anti-HBc,
 - 3. Hepatitis C: Anti-HCV-Ab und
 - 4. Syphilis.
-Darüber hinaus haben Urinproben bei Spenderinnen/Spendern von Keimzellen beim Test auf Chlamydien mittels Nukleinsäure-Amplifikationsverfahren (NAT) negativ zu reagieren.
+Darüber hinaus haben Urinproben bei Spendern von Keimzellen beim Test auf Chlamydien mittels Nukleinsäure-Amplifikationsverfahren (NAT) negativ zu reagieren.
 (5) HTLV-I-Antikörpertests sind bei Spendern vorzunehmen, die in Gebieten mit hoher Prävalenz leben oder aus solchen Gebieten stammen oder deren Sexualpartner oder Eltern aus solchen Gebieten stammen.
 (6) Je nach der Vorgeschichte des Spenders und den Merkmalen der gespendeten Gewebe oder Zellen sind auf Grundlage einer Risikobewertung bei Spendern zusätzliche Tests durchzuführen.
 (7) Die Blutproben zur Testung sind innerhalb von drei Monaten vor der erstmaligen Spende zu entnehmen, wobei das Testergebnis vor der Spende vorzuliegen hat. Weitere Blutproben zur Durchführung der in Abs. 4 genannten Laboruntersuchungen sind spätestens 24 Monate nach der vorherigen Probenahme zu entnehmen.
@@ -216,6 +216,7 @@ Darüber hinaus haben Urinproben bei Spenderinnen/Spendern von Keimzellen beim T
 - 4. Je nach der Vorgeschichte des Spenders und den Merkmalen der gespendeten Gewebe bzw. Zellen sind auf Grundlage einer Risikobewertung zusätzliche Tests durchzuführen.
 - 5. Die Serum- oder Plasmaproben sind zum Zeitpunkt jeder Spende zu entnehmen.
 - 6. Personen mit einem Übertragungsrisiko für in der Familie bekannte Erbkrankheiten sind von der Spende auszuschließen.
+- 7. Spermaspenden sind mindestens 180 Tage unter Quarantänebedingungen aufzubewahren. Der Spender ist anschließend erneut zu testen. Wird die Blutprobe eines Spenders zusätzlich mittels Nukleinsäure-Amplifikationsverfahren (NAT) auf HIV, HBV und HCV getestet, kann der Test einer Wiederholungsblutprobe entfallen. Auch kann der Wiederholungstest entfallen, wenn die Verarbeitung einen Inaktivierungsschritt umfasst, der für die betreffenden Viren validiert worden ist.
 
 ## § 11a
 <!-- {"label":"§ 11a","id":"NOR40162049","since":"2014-04-23","amended_by":"BGBl. II Nr. 87/2014"} -->
@@ -223,11 +224,21 @@ Darüber hinaus haben Urinproben bei Spenderinnen/Spendern von Keimzellen beim T
 § 11a. Für den Umgang mit entwicklungsfähigen Zellen gilt § 9 des Fortpflanzungsmedizingesetzes (FMedG), BGBl. Nr. 275/1992, in der jeweils geltenden Fassung.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40163272","since":"2014-07-04","amended_by":"BGBl. II Nr. 168/2014"} -->
+<!-- {"label":"§ 12","id":"NOR40179412","since":"2016-01-28","amended_by":"BGBl. II Nr. 24/2016"} -->
+
+§ 12. Bei allen in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter, sofern diese als Normadressaten in Frage kommen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40179411","since":"2016-01-28","amended_by":"BGBl. II Nr. 24/2016"} -->
 
 **Bezugnahme auf Rechtsakte der Europäischen Union**
-§ 12. Durch diese Verordnung werden folgende Richtlinien umgesetzt:
+§ 13. Durch diese Verordnung werden folgende Richtlinien umgesetzt:
 - 1. die Richtlinie 2004/23/EG zur Festlegung von Qualitäts- und Sicherheitsstandards für die Spende, Beschaffung, Testung, Verarbeitung, Konservierung, Lagerung und Verteilung von menschlichen Geweben und Zellen, ABl. Nr. L 102 vom 07.04.2004 S. 48,
 - 2. die Richtlinie 2006/17/EG zur Durchführung der Richtlinie 2004/23/EG des Europäischen Parlaments und des Rates hinsichtlich technischer Vorschriften für die Spende, Beschaffung und Testung von menschlichen Geweben und Zellen, ABl. Nr. L 38 vom 09.02.2006 S. 40,
 - 3. die Richtlinie 2006/86/EG zur Umsetzung der Richtlinie 2004/23/EG des Europäischen Parlaments und des Rates hinsichtlich der Anforderungen an die Rückverfolgbarkeit, der Meldung schwerwiegender Zwischenfälle und unerwünschter Reaktionen sowie bestimmter technischer Anforderungen an die Kodierung, Verarbeitung, Konservierung, Lagerung und Verteilung von menschlichen Geweben und Zellen, ABl. Nr. L 294 vom 25.10.2006 S. 32, und
 - 4. die Richtlinie 2012/39/EU zur Änderung der Richtlinie 2006/17/EG hinsichtlich bestimmter technischer Vorschriften für die Testung menschlicher Gewebe und Zellen, ABl. Nr. L 327 vom 26.11.2012 S. 24.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40179413","since":"2016-01-28","amended_by":"BGBl. II Nr. 24/2016"} -->
+
+§ 14. Die §§ 6, 11, 12 und 13 in der Fassung der Verordnung BGBl. II Nr. 24/2016 treten mit dem auf den Tag der Kundmachung dieser Verordnung im Bundesgesetzblatt folgenden Tag in Kraft.
