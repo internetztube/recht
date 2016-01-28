@@ -19,7 +19,7 @@ language_status: "official"
 § 1. Diese Verordnung enthält nähere Bestimmungen zur Umsetzung der Haushaltsziele gemäß § 2 Abs. 4 bis 7 BHG 2013 und ist von allen Organen der Haushaltsführung und der Bundesregierung bei der Erstellung und Beschlussfassung über Entwürfe von Bundesfinanzrahmengesetzen und Bundesfinanzgesetzen anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40148836","since":"2013-03-23"} -->
+<!-- {"label":"§ 2","id":"NOR40179405","since":"2016-01-28","amended_by":"BGBl. II Nr. 23/2016"} -->
 
 **Begriffsbestimmungen**
 § 2. In dieser Verordnung bezeichnet
@@ -29,8 +29,8 @@ language_status: "official"
 - 4. „Produktionslücke“: Differenz zwischen
   - a) dem realen Bruttoinlandsprodukt für das Finanzjahr, für das der strukturelle Haushaltssaldo berechnet werden soll, und
   - b) dem potentiellen Bruttoinlandsprodukt, welches in Übereinstimmung mit dem im Rahmen der EU-Haushaltsüberwachung gemäß Art. 121 und 126 AEUV angewandten Verfahren zu schätzen ist.
-- 5. „Budgetsensibilität“: Faktor, der bei der Berechnung des Konjunktureffektes zu berücksichtigen ist und angibt, in welchem Ausmaß Einnahmen und Ausgaben des österreichischen Staatshaushaltes gemäß Verordnung (EG) Nr. 2223/96 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Gemeinschaft, ABl. Nr. L 310 vom 30.11.1996, S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 715/2010, ABl. Nr. L 210 vom 11.8.2010, S. 1, auf konjunkturelle Schwankungen reagieren.
-- 6. „Haushaltssaldo des Bundes einschließlich der Sozialversicherung“: Haushaltssaldo des Bundes einschließlich der Sozialversicherung unter Berücksichtigung der Verordnung (EG) Nr. 479/2009 über die Anwendung des dem Vertrag zur Gründung der Europäischen Gemeinschaft beigefügten Protokolls über das Verfahren bei einem übermäßigen Defizit, ABl. Nr. L 145 vom 10.6.2009, S. 1, sowie der Verordnung (EG) Nr. 2223/96. Haushaltsergebnisse der Kammern, die gemäß Verordnung (EG) Nr. 2223/96 dem Teilsektor Bundesebene zuzuordnen sind, sind nicht dem Haushaltssaldo des Bundes zuzurechnen.
+- 5. „Budgetsensibilität“: Faktor, der bei der Berechnung des Konjunktureffektes zu berücksichtigen ist und angibt, in welchem Ausmaß Einnahmen und Ausgaben des österreichischen Staatshaushaltes gemäß Verordnung (EU) Nr. 549/2013 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Union, ABl. Nr. L 174 vom 26.6.2013, S. 1, auf konjunkturelle Schwankungen reagieren.
+- 6. „Haushaltssaldo des Bundes einschließlich der Sozialversicherung“: Haushaltssaldo des Bundes einschließlich der Sozialversicherung unter Berücksichtigung der Verordnung (EG) Nr. 479/2009 über die Anwendung des dem Vertrag zur Gründung der Europäischen Gemeinschaft beigefügten Protokolls über das Verfahren bei einem übermäßigen Defizit, ABl. Nr. L 145 vom 10.6.2009, S. 1, zuletzt geändert durch Verordnung (EU) Nr. 220/2014, ABl. Nr. L 69 vom 8.3.2014, S. 101, sowie der Verordnung (EU) Nr. 549/2013. Haushaltsergebnisse der Kammern, die gemäß Verordnung (EU) Nr. 549/2013 dem Teilsektor Bundesebene zuzuordnen sind, sind nicht dem Haushaltssaldo des Bundes zuzurechnen.
 Die in § 2 genannten Größen sind mit Ausnahme der Budgetsensibilität, wenn dies für die Berechnungen gemäß dieser Verordnung zweckmäßig ist, in % des nominellen Bruttoinlandsproduktes auszudrücken.
 
 ## § 3
@@ -65,11 +65,11 @@ Konjunktureffekt = (reales Bruttoinlandsprodukt – potentielles Bruttoinlandspr
 (6) Die unabhängige wissenschaftliche Institution gemäß Abs. 3 bis 5 ist von der Bundesministerin für Finanzen oder vom Bundesminister für Finanzen zu beauftragen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40148840","since":"2013-03-23"} -->
+<!-- {"label":"§ 6","id":"NOR40179406","since":"2016-01-28","amended_by":"BGBl. II Nr. 23/2016"} -->
 
 **Rechtsträger**
-§ 6. (1) Die Abgrenzung des Sektors Staat gegenüber dem privaten Sektor und die Unterteilung in die vier Teilsektoren Bundesebene, Landesebene, Gemeindeebene und Sozialversicherung erfolgen gemäß Verordnung (EG) Nr. 2223/96.
-(2) Jene Rechtsträger, die gemäß Verordnung (EG) Nr. 2223/96 dem Teilsektor Bundesebene zuzuordnen sind (Anlage), sind verpflichtet, auf Ersuchen der Bundesministerin für Finanzen oder des Bundesministers für Finanzen die erforderlichen Daten für die Ermittlung der in dieser Verordnung genannten ökonomischen Größen zu übermitteln.
+§ 6. (1) Die Abgrenzung des Sektors Staat gegenüber dem privaten Sektor und die Unterteilung in die vier Teilsektoren Bundesebene, Landesebene, Gemeindeebene und Sozialversicherung erfolgen gemäß Verordnung (EU) Nr. 549/2013.
+(2) Jene Rechtsträger, die gemäß Verordnung (EU) Nr. 549/2013 dem Teilsektor Bundesebene zuzuordnen sind (Anlage), sind verpflichtet, auf Ersuchen der Bundesministerin für Finanzen oder des Bundesministers für Finanzen die erforderlichen Daten für die Ermittlung der in dieser Verordnung genannten ökonomischen Größen zu übermitteln.
 (3) Dem Teilsektor Bundesebene sind nicht zuzurechnen:
 - 1. Bundeskammer der Architekten und Ingenieurkonsulenten,
 - 2. Kammer der Wirtschaftstreuhänder,
@@ -106,169 +106,241 @@ Konjunktureffekt = (reales Bruttoinlandsprodukt – potentielles Bruttoinlandspr
 (2) Die Ermittlung des tatsächlichen strukturellen Haushaltssaldos des Bundes einschließlich der Sozialversicherung erfolgt jährlich bis spätestens Ende September für das vorangegangene Finanzjahr durch die Bundesanstalt Statistik Österreich. Hiebei sind die gemäß § 5 ermittelten tatsächlichen Werte zu berücksichtigen. Die Bundesministerin für Finanzen oder der Bundesminister für Finanzen hat eine entsprechende Vereinbarung mit der Bundesanstalt Statistik Österreich abzuschließen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40148843","since":"2013-03-23"} -->
+<!-- {"label":"§ 9","id":"NOR40179407","since":"2016-01-28","amended_by":"BGBl. II Nr. 23/2016"} -->
 
 **Inkrafttreten**
-§ 9. Diese Verordnung ist mit Ausnahme des § 7 erstmals bei Erstellung des Entwurfes des Bundesfinanzrahmengesetzes für die Jahre 2014 bis 2017 anzuwenden. § 7 ist erstmals im Jahr 2017 anzuwenden.
+§ 9. (1) Diese Verordnung ist mit Ausnahme des § 7 erstmals bei Erstellung des Entwurfes des Bundesfinanzrahmengesetzes für die Jahre 2014 bis 2017 anzuwenden. § 7 ist erstmals im Jahr 2017 anzuwenden.
+(2) § 2 Z 5 und 6, § 6 Abs. 1 und 2 sowie die Anlage, in der Fassung BGBl. II Nr. 23/2016, treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40148844","since":"2013-03-23"} -->
+<!-- {"label":"Anl. 1","id":"NOR40179408","since":"2016-01-28","amended_by":"BGBl. II Nr. 23/2016"} -->
 
 **Anlage**
-- 1. Agrarmarkt Austria,
-- 2. Agrarmarkt Austria Marketing GmbH,
-- 3. AIT Austrian Institute of Technology GmbH,
-- 4. Akademie der bildenden Künste Wien,
-- 5. Albertina,
-- 6. Allgemeiner Entschädigungsfonds,
-- 7. Arbeitsmarktservice,
-- 8. arsenal research,
-- 9. Ausgleichstaxfonds,
-- 10. Auslandsösterreicher-Fonds,
-- 11. Austrian Business Agency Österreichische Industrieansiedlungs- und WirtschaftswerbungsgmbH,
-- 12. Austrian Development Agency,
-- 13. AustriaTech – Gesellschaft des Bundes für technologiepolitische Maßnahmen GmbH,
-- 14. Bekleidungswirtschaftsfonds der Exekutive Österreichs,
-- 15. Buchhaltungsagentur des Bundes,
-- 16. Bundesanstalt „Statistik Österreich“,
-- 17. Bundesbeschaffung GmbH,
-- 18. Bundesfeuerwehrverband,
-- 19. Bundesforschungs- und Ausbildungszentrum für Wald, Naturgefahren und Landschaft,
-- 20. Bundesgesundheitsagentur,
-- 21. Bundesinstitut für Bildungsforschung, Innovation und Entwicklung des österreichischen Schulwesens,
-- 22. Bundesrechenzentrum Gesellschaft mit beschränkter Haftung,
-- 23. Bundessporteinrichtungen Gesellschaft mbH,
-- 24. Bundesstelle für Sektenfragen,
-- 25. Bundestheater-Holding GmbH,
-- 26. Bundeswohnbaufonds,
-- 27. Campus 02 Fachhochschule der Wirtschaft GmbH,
-- 28. Christian Doppler Forschungsgesellschaft,
-- 29. Diplomatische Akademie Wien – Vienna School of International Studies – Ecole des Hautes Etudes Internationales de Vienne,
-- 30. Energie-Control GmbH,
-- 31. FH Joanneum Gesellschaft mbH,
-- 32. FH OÖ Forschungs- und Entwicklungs GmbH,
-- 33. FH OÖ Immobilien GmbH,
-- 34. FH OÖ Management GesmbH,
-- 35. FH OÖ Studienbetriebs GmbH,
-- 36. FH-Campus Wien – Verein zur Förderung des Fachhochschul-, Entwicklungs- und Forschungszentrums im Süden Wien,
-- 37. FHS Kufstein Tirol Bildungs GmbH,
-- 38. FHW Fachhochschul-Studiengänge Betriebs- und Forschungseinrichtungen der Wiener Wirtschaft GmbH,
-- 39. ERP-Fonds,
-- 40. Fachhochschule Kärnten – gemeinnützige Privatstiftung,
-- 41. Fachhochschule Lauder Business School,
-- 42. Fachhochschule Salzburg GmbH,
-- 43. Fachhochschule St. Pölten GmbH,
-- 44. Fachhochschule Technikum Wien,
-- 45. Fachhochschule Vorarlberg GmbH,
-- 46. Fachhochschule Wiener Neustadt,
-- 47. Fachhochschule des bfi Wien Gesellschaft m.b.H.,
-- 48. Fachhochschulstudiengänge Burgenland GesmbH,
-- 49. Familie Beruf Management GmbH,
-- 50. FIMBAG Finanzmarktbeteiligung Aktiengesellschaft des Bundes,
-- 51. Finanzmarktaufsichtsbehörde,
-- 52. Fonds zur Förderung der wissenschaftlichen Forschung,
-- 53. Fonds zur Mitfinanzierung der In-vitro-Fertilisation,
-- 54. Gendarmeriejubiläumsfonds 1949,
-- 55. Geschäftsstelle der Österreichischen Raumordnungskonferenz,
-- 56. Gesundheit Österreich GmbH,
-- 57. Hilfsfonds (§ 3 Abs.1 Ehrengaben- und Hilfsfondsgesetz, BGBl. Nr. 197/1988),
-- 58. Hochschülerinnen- und Hochschülerschaft an der Medizinischen Universität Wien,
-- 59. Hochschülerinnen- und Hochschülerschaft an der Akademie der bildenden Künste Wien,
-- 60. Hochschülerinnen- und Hochschülerschafte an der Universität Linz,
-- 61. Hochschülerinnen- und Hochschülerschaft an der Universität für künstlerische und industrielle Gestaltung Linz,
-- 62. Hochschülerinnen- und Hochschülerschaft an der Medizinischen Universität Graz,
-- 63. Hochschülerinnen- und Hochschülerschaft an der Medizinischen Universität Innsbruck,
-- 64. Hochschülerinnen- und Hochschülerschaft an der Montanuniversität Leoben,
-- 65. Hochschülerinnen- und Hochschülerschaft an der Universität für Musik und darstellende Kunst Graz,
-- 66. Hochschülerinnen- und Hochschülerschaft an der Universität für Musik und darstellende Kunst Wien,
-- 67. Hochschülerinnen- und Hochschülerschaft an der Technischen Universität Graz,
-- 68. Hochschülerinnen- und Hochschülerschaft an der Technischen Universität Wien,
-- 69. Hochschülerinnen- und Hochschülerschaft an der Universität Graz,
-- 70. Hochschülerinnen- und Hochschülerschaft an der Universität Innsbruck,
-- 71. Hochschülerinnen- und Hochschülerschaft an der Universität Klagenfurt,
-- 72. Hochschülerinnen- und Hochschülerschaft an der Universität Mozarteum Salzburg,
-- 73. Hochschülerinnen- und Hochschülerschaft an der Universität Salzburg,
-- 74. Hochschülerinnen- und Hochschülerschaft an der Universität Wien,
-- 75. Hochschülerinnen- und Hochschülerschaft an der Universität für Bodenkultur Wien,
-- 76. Hochschülerinnen- und Hochschülerschaft an der Universität für angewandte Kunst Wien,
-- 77. Hochschülerinnen- und Hochschülerschaft an der Veterinärmedizinischen Universität Wien,
-- 78. Hochschülerinnen- und Hochschülerschaft an der Wirtschaftsuniversität Wien,
-- 79. IMC Fachhochschule Krems GmbH,
-- 80. Institut für Höhere Studien und wissenschaftliche Forschung (IHS),
-- 81. Institute of Science and Technology – Austria,
-- 82. Justizbetreuungsagentur,
-- 83. KeyKontakt Austria Public Relations GmbH,
-- 84. Klima- und Energiefonds,
-- 85. Kriegsopfer- und Behindertenfonds,
-- 86. KulturKontakt Austria,
-- 87. Kunsthistorisches Museum mit Museum für Völkerkunde und Österreichischem Theatermuseum,
-- 88. Künstler-Sozialversicherungsfonds,
-- 89. Leopold Museum Privatstiftung,
-- 90. LKR Leichtmetallkompetenzzentrum Ranshofen GmbH,
-- 91. Ludwig Boltzmann Gesellschaft GmbH,
-- 92. Ludwig Boltzmann Gesellschaft Verein,
-- 93. MCI Management Center Innsbruck – Internationale Hochschule GmbH,
-- 94. MAK – Österreichisches Museum für angewandte Kunst,
-- 95. Marchfeldschlösser Revitalisierungs- und Betriebsgesellschaft mbH,
-- 96. Marshall-Plan-Stiftung,
-- 97. Medizinische Universität Innsbruck,
-- 98. Medizinische Universität Graz,
-- 99. Medizinische Universität Wien,
-- 100. Montanuniversität Leoben,
-- 101. Museum moderner Kunst Stiftung Ludwig Wien (MUMOK),
-- 102. Museumsquartier-Errichtungs- und Betriebsgesellschaft mit beschränkter Haftung,
-- 103. Nationalfonds der Republik Österreich für Opfer des Nationalsozialismus,
-- 104. Nationalstiftung für Forschung, Technologie Entwicklung,
-- 105. Naturhistorisches Museum,
-- 106. NÖ Bildungsgesellschaft mbH für Fachhochschul- und Universitätswesen,
-- 107. OeAD (Österreichische Austauschdienst)-Gesellschaft mit beschränkter Haftung,
-- 108. Österreichischer Gemeindebund,
-- 109. Österreich Institut G.m.b.H,
-- 110. Österreich Werbung,
-- 111. Österreichische Agentur für Gesundheit und Ernährungssicherheit GmbH (AGES),
-- 112. Österreichische Akademie der Wissenschaften,
-- 113. Österreichische Bibliothekenverbund- und Service Gesellschaft m.b.H,
-- 114. Österreichische Bundesfinanzierungsagentur,
-- 115. Österreichische Fachhochschulkonferenz,
-- 116. Österreichische Forschungsförderungsgesellschaft mbH,
-- 117. Österreichische Galerie Belvedere,
-- 118. Österreichische Nationalbibliothek,
-- 119. Österreichischer Institut für Bautechnik (ÖIB),
-- 120. Österreichischer Institut für Sportmedizin,
-- 121. Österreichischer Integrationsfonds,
-- 122. Österreichisches Filminstitut,
-- 123. Österreichische Hochschülerinnen- und Hochschülerschaft,
-- 124. Österreichisches Institut für Wirtschaftsforschung (WIFO),
-- 125. Österreichischer Städtebund,
-- 126. Rat für Forschung und Technologieentwicklung (FTE-Rat),
-- 127. Rundfunk und Telekom Regulierungs-GmbH (RTR-GmbH),
-- 128. Schienen-Control Österreichische Gesellschaft für Schienenverkehrsmarktregulierung mit beschränkter Haftung,
-- 129. Technische Universität Graz,
-- 130. Technische Universität Wien,
-- 131. Technisches Museum Wien mit Österreichischer Mediathek,
-- 132. Umwelt- und Wasserwirtschaftsfonds,
-- 133. Umweltbundesamt Gesellschaft mit beschränkter Haftung,
-- 134. Universität für angewandte Kunst Wien,
-- 135. Universität für Bodenkultur Wien,
-- 136. Universität Graz,
-- 137. Universität Innsbruck,
-- 138. Universität für künstlerische und industrielle Gestaltung Linz,
-- 139. Universität Linz,
-- 140. Universität für Musik und darstellende Kunst Graz,
-- 141. Universität für Musik und darstellende Kunst Wien,
-- 142. Universität Klagenfurt,
-- 143. Universität Mozarteum Salzburg,
-- 144. Universität Salzburg,
-- 145. Universität Wien,
-- 146. Unterstützungsfonds für Menschen mit Behinderung,
-- 147. Unterstützungsinstitut der Bundespolizei,
-- 148. Verein NEUSTART,
-- 149. Vereinigte Altösterreichische Militärstiftungen,
-- 150. VertretungsNetz – Sachwalterschaft, Patientenanwaltschaft, Bewohnervertretung (VSP),
-- 151. Veterinärmedizinische Universität Wien,
-- 152. via donau – Österreichische Wasserstraßen-Gesellschaft m.b.H,
-- 153. Wiener Stadterweiterungsfonds,
-- 154. Wirtschaftsuniversität Wien,
-- 155. Wohlfahrtsfonds der Bundespolizei,
-- 156. Wohlfahrtsfonds für die Exekutive des Bundes,
-- 157. Zukunftsfonds der Republik Österreich.
+- 1. ABBAG-Abbaubeteiligungsaktiengesellschaft des Bundes
+- 2. Agentur für Qualitätssicherung und Akkreditierung Austria
+- 3. Agrarmarkt Austria
+- 4. Agrarmarkt Austria Marketing GmbH
+- 5. AIT Austrian Institute of Technology GmbH
+- 6. Akademie der bildenden Künste
+- 7. Akademie- Gebäude-Errichtungs- und Instandhaltungs-GmbH
+- 8. Albertina
+- 9. Allgemeiner Entschädigungsfonds
+- 10. Anzengrubergasse Errichtungs- und Verwertungs GmbH
+- 11. Arbeitsmarktservice Österreich
+- 12. ARE Austrian Real Estate Development GmbH
+- 13. ARE Austrian Real Estate GmbH
+- 14. ARE Beteiligungen GmbH
+- 15. ARE Holding GmbH
+- 16. Argentinierstraße 11 GmbH
+- 17. arsenal research
+- 18. ART for ART Kreativ-Werkstätten GmbH
+- 19. ART for ART Theaterservice GmbH
+- 20. AUFLEB Ausbildung und Unterstützung von Arbeitslosen und Bildungsförderung Zeitarbeit
+- 21. Ausgleichstaxfonds
+- 22. Auslandsösterreicherfonds
+- 23. Austria Film und Video GmbH
+- 24. Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung
+- 25. Austrian Business Agency Österreichische Industrieansiedlungs- und WirtschaftswerbungsgmbH
+- 26. Austrian Development Agency
+- 27. AustriaTech – Gesellschaft des Bundes für technologiepolitische Maßnahmen GmbH
+- 28. aws Fondsmanagement GmbH
+- 29. aws Mittelstandsfonds Beteiligungs GmbH Co KG
+- 30. aws Venture Fonds GmbH
+- 31. Bundesaltlastensanierungsges.m.b.H.
+- 32. Beatrixgasse 11-17 GmbH
+- 33. Bekleidungswirtschaftsfonds der Exekutive Österreichs
+- 34. BIG Asperner Flugfeld Süd Holding GmbH
+- 35. BIG Beteiligungs GmbH
+- 36. BIG Liegenschaften Strasshof Verwertung und Entwicklungs GmbH
+- 37. Buchhaltungsagentur des Bundes
+- 38. Bundesanstalt „Statistik Österreich“
+- 39. Bundesbeschaffung GmbH
+- 40. Bundesfeuerwehrverband
+- 41. Bundesforschungs- und Ausbildungszentrum für Wald, Naturgefahren und Landschaft
+- 42. Bundesgesundheitsagentur
+- 43. Bundesimmobiliengesellschaft mbH
+- 44. Bundesinstitut für Bildungsforschung, Innovation und Entwicklung des österreichischen Schulwesens
+- 45. Bundesrechenzentrum Gesellschaft mit beschränkter Haftung
+- 46. Bundesstelle für Sektenfragen
+- 47. Bundestheater-Holding GmbH
+- 48. Bundeswohnbaufonds
+- 49. Burgtheater GmbH
+- 50. CAMPUS 02 Fachhochschule der Wirtschaft GmbH
+- 51. Campus WU GmbH
+- 52. CeMM – Forschungszentrum für Molekulare Medinzin GmbH
+- 53. Christian Doppler Forschungsgesellschaft
+- 54. DHK – Management Gesellschaft m.b.H.
+- 55. Diplomatische Akademie Wien – Vienna School of International Studies – Ecole des Hautes Etudes Internationales de Vienne
+- 56. Energie-Control GmbH
+- 57. Equipment-BOKU Vienna Institute of Bio Technology – GmbH
+- 58. ERP-Fonds
+- 59. Fachhochschule des bfi Wien Gesellschaft m.b.H.
+- 60. Fachhochschule Kärnten – gemeinnützige Privatstiftung
+- 61. Fachhochschule Salzburg GmbH
+- 62. Fachhochschule St.Pölten GmbH
+- 63. Fachhochschule Technikum Wien
+- 64. Fachhochschule Vorarlberg GmbH
+- 65. Fachhochschule Wiener Neustadt
+- 66. Fachhochschulstudiengänge Burgenland GesmbH
+- 67. Familie Beruf Management GmbH
+- 68. FH Campus Wien – Verein zur Förderung des Fachhochschul-, Entwicklungs- und Forschungszentrums im Süden Wiens
+- 69. FH Campus Wien Forschungs- und Entwicklungs GmbH
+- 70. FH Campus Wien Immobilien GmbH
+- 71. FH Campus Wien Planungs-, Finanzierungs- und ErrichtungsgmbH
+- 72. FH JOANNEUM Gesellschaft mbH
+- 73. FH OÖ Forschungs und Entwicklungs GmbH
+- 74. FH OÖ Immobilien GmbH
+- 75. FH OÖ Management GesmbH
+- 76. FH OÖ Studienbetriebs GmbH
+- 77. FHS Kufstein Tirol Bildungs GmbH
+- 78. FHW Fachhochschul-Studiengänge Betriebs- und Forschungseinrichtungen der Wiener Wirtschaft GmbH
+- 79. FIMBAG Finanzmarktbeteiligung Aktiengesellschaft des Bundes
+- 80. Finanzmarktaufsichtsbehörde
+- 81. Fonds zur Förderung der wissenschaftlichen Forschung
+- 82. Fonds zur Instandsetzung der jüdischen Friedhöfe in Österreich
+- 83. Fonds zur Mitfinanzierung der In Vitro-Fertilisation
+- 84. Gendarmeriejubiläumsfonds 1949
+- 85. Geschäftsstelle der Österreichischen Raumordnungskonferenz
+- 86. Gesundheit Österreich Beratungs GmbH
+- 87. Gesundheit Österreich Forschungs- und Planungs GmbH
+- 88. Gesundheit Österreich GmbH
+- 89. GMI – Gregor-Mendel-Institut für Molekulare Pflanzenbiologie GmbH
+- 90. Grutschgasse 1-3 GmbH
+- 91. Güterterminal Werndorf Projekt GmbH
+- 92. HBI-Bundesholding AG
+- 93. Heta Asset Resolution AG
+- 94. Hilfsfonds
+- 95. Hintere Zollamtsstraße 17 GmbH
+- 96. Hochschülerinnen- und Hochschülerschaft an der Akademie der bildenden Künste Wien
+- 97. Hochschülerinnen- und Hochschülerschaft an der Medizinischen Universität Graz
+- 98. Hochschülerinnen- und Hochschülerschaft an der Medizinischen Universität Innsbruck
+- 99. Hochschülerinnen- und Hochschülerschaft an der Medizinischen Universität Wien
+- 100. Hochschülerinnen- und Hochschülerschaft an der Montanuniversität Leoben
+- 101. Hochschülerinnen- und Hochschülerschaft an der Universität für angewandte Kunst Wien
+- 102. Hochschülerinnen- und Hochschülerschaft an der Universität für Bodenkultur Wien
+- 103. Hochschülerinnen- und Hochschülerschaft an der Universität für künstlerische und industrielle Gestaltung Linz
+- 104. Hochschülerinnen- und Hochschülerschaft an der Universität Graz
+- 105. Hochschülerinnen- und Hochschülerschaft an der Universität Innsbruck
+- 106. Hochschülerinnen- und Hochschülerschaft an der Universität Klagenfurt
+- 107. Hochschülerinnen- und Hochschülerschaft an der Universität Linz
+- 108. Hochschülerinnen- und Hochschülerschaft an der Universität für Musik und darstellende Kunst Graz
+- 109. Hochschülerinnen- und Hochschülerschaft an der Universität für Musik und darstellende Kunst Wien
+- 110. Hochschülerinnen- und Hochschülerschaft an der Universität Mozarteum Salzburg
+- 111. Hochschülerinnen- und Hochschülerschaft an der Universität Salzburg
+- 112. Hochschülerinnen- und Hochschülerschaft an der Universität Wien
+- 113. Hochschülerinnen- und Hochschülerschaft an der Technischen Universität Graz
+- 114. Hochschülerinnen- und Hochschülerschaft an der Technischen Universität Wien
+- 115. Hochschülerinnen- und Hochschülerschaft an der Veterinärmedizinischen Universität Wien
+- 116. Hochschülerinnen- und Hochschülerschaft an der Wirtschaftsuniversität Wien
+- 117. ICT Technologiepark Errichtungs- und Verwertungs GmbH
+- 118. IMBA – Institut für Molekulare Biotechnologie GmbH
+- 119. IMC Fachhochschule Krems GmbH
+- 120. Inffeldgasse 25 Forschungs- und Wissenschaftsgebäude Bauträger GmbH
+- 121. Institut für höhere Studien und Wissenschaftliche Forschung (IHS)
+- 122. Institute of Sience and Technology Austria
+- 123. Institutsgebäude Sensengasse 1-3 GmbH
+- 124. JKU-Betriebs- und Vermietungs-GmbH
+- 125. Justizbetreuungsagentur Anstalt öffentlichen Rechts
+- 126. KA Finanz AG
+- 127. Kaarstraße 21 GmbH
+- 128. Key Kontakt Austria Public Relations GmbH
+- 129. Klima- und Energiefonds
+- 130. Künstler-Sozialversicherungsfonds
+- 131. KulturKontakt Austria
+- 132. Kunsthistorisches Museum mit Weltmuseum Wien und Theatermuseum Wien (KHM-Museumsverband),
+- 133. Leopold Museum Privatstiftung
+- 134. Linke Wienzeile 216 GmbH
+- 135. LKR Leichtmetallkompetenzzentrum Ranshofen GmbH
+- 136. Ludwig Boltzmann Gesellschaft GmbH
+- 137. Ludwig Boltzmann Gesellschaft Verein
+- 138. MAK – Österreichisches Museum für angewandte Kunst
+- 139. Marchfeldschlösser Revitalisierungs-und BetriebsGesmbH
+- 140. Marshall-Plan-Stiftung
+- 141. Max F. Perutz Laboratories GmbH
+- 142. MCI Management Center Innsbruck – Internationale Hochschule GmbH
+- 143. Medizinische Universität Innsbruck
+- 144. Medizinische Universität Graz
+- 145. Medizinische Universität Wien
+- 146. Monopolverwaltungsgesellschaft mit beschränkter Haftung
+- 147. Montanuniversität Leoben
+- 148. Montanuniversität Leoben Forschungs- und Infrastruktur GmbH
+- 149. Museum Moderner Kunst Stiftung Ludwig (MUMOK)
+- 150. Museumsquartier-Errichtungs-und BetriebsGesellschaft mit beschränkter Haftung
+- 151. Muthgasse 18 Liegenschaftsverwertung GmbH
+- 152. Nationale Anti Doping Agentur Austria GmbH
+- 153. Nationalfonds der Republik Österreich für Opfer des Nationalsozialismus
+- 154. Nationalstiftung für Forschung, Technologie Entwicklung
+- 155. Naturhistorisches Museum
+- 156. NOE Central St. Pölten Verwertungs GmbH
+- 157. Nuclear Engineering Seibersdorf GmbH
+- 158. Nußdorferstraße 90-92 Liegenschaftsverwertung GmbH
+- 159. OeAD (Österreichische Austauschdienst)-GmbH
+- 160. ÖBB-Infrastruktur Aktiengesellschaft
+- 161. ÖBB-Personenverkehr Aktiengesellschaft
+- 162. Österreich Institut G.m.b.H
+- 163. Österreich Wein Marketing GmbH
+- 164. Österreich Werbung
+- 165. Österreichische Agentur für Gesundheit und Ernährungssicherheit GmbH (AGES)
+- 166. Österreichische Akademie der Wissenschaften
+- 167. Österreichische Bibliothekenverbund- und Service Gesellschaft m.b.H
+- 168. Österreichische Bundesfinanzierungsagentur
+- 169. Österreichische Bundes- und Industriebeteiligungen GmbH
+- 170. Österreichische Fachhochschulkonferenz
+- 171. Österreichische Forschungsförderungsgesellschaft mbH
+- 172. Österreichische Galerie Belvedere
+- 173. Österreichische Hochschülerinnen- und Hochschülerschaft
+- 174. Österreichische Nationalbibliothek
+- 175. Österreichischer Gemeindebund
+- 176. Österreichischer Gemeindebund – Service GmbH
+- 177. Österreichischer Integrationsfonds
+- 178. Österreichischer Städtebund
+- 179. Österreichisches Filminstitut
+- 180. Österreichisches Institut für Bautechnik (ÖIB)
+- 181. Österreichisches Institut für Sportmedizin
+- 182. Österreichisches Institut für Wirtschaftsforschung (WIFO)
+- 183. PEG MedAustron Gesellschaft mbH
+- 184. Rail Test Research Gesellschaft mit beschränkter Haftung
+- 185. Rat für Forschung und Technologieentwicklung (FTE-Rat)
+- 186. Rosenberggürtel Graz GmbH
+- 187. Rundfunk und Telekom Regulierungs-GmbH (RTR-GmbH)
+- 188. Schienen-Control Österreichische Gesellschaft für Schienenverkehrsmarktregulierung mit beschränkter Haftung
+- 189. Schieneninfrastruktur-Dienstleistungsgesellschaft mbH
+- 190. Schottenfeldgasse 34 GmbH
+- 191. Seibersdorf Labor GmbH
+- 192. Seidengasse 20 GmbH
+- 193. SIVBEG – Strategische Immobilien Verwertungs-, Beratungs-, Beratungs- und Entwicklungsgesellschaft m.b.H.
+- 194. Technische Universität Graz
+- 195. Technische Universität Wien
+- 196. Technisches Museum Wien mit Österreichischer Mediathek
+- 197. TU Wien Großgeräte-Investitions und Betriebs GmbH
+- 198. Umwelt- und Wasserwirtschaftsfonds
+- 199. Umweltbundesamt Gesellschaft mit beschränkter Haftung
+- 200. Universität für angewandte Kunst Wien
+- 201. Universität für Bodenkultur Wien
+- 202. Universität für künstlerische und industrielle Gestaltung Linz
+- 203. Universität für Musik und darstellende Kunst Graz
+- 204. Universität für Musik und darstellende Kunst Wien
+- 205. Universität Graz
+- 206. Universität Innsbruck
+- 207. Universität Klagenfurt
+- 208. Universität Linz
+- 209. Universität Mozarteum Salzburg
+- 210. Universität Salzburg
+- 211. Universität Wien
+- 212. Universitätsklinik für Zahn, Mund- und Kieferheilkunde GmbH
+- 213. Unterstützungsfonds für Menschen mit Behinderung
+- 214. Unterstützungsinstitut der Bundespolizei
+- 215. Verein NEUSTART
+- 216. Vereinigte Altösterreichische Militärstiftungen
+- 217. VertretungsNetz – Sachwalterschaft, Patientenanwaltschaft, Bewohnervertretung (VSP)
+- 218. Veterinärmedizinische Universität Wien
+- 219. via donau – Österreichische Wasserstraßen-Gesellschaft m.b.H
+- 220. Volksoper Wien GmbH
+- 221. Wiener Staatsoper GmbH
+- 222. Wiener Stadterweiterungsfonds
+- 223. Wildgarten Entwicklungsgesellschaft m.b.H.
+- 224. Wimmergasse 17 und 21 GmbH
+- 225. Wirtschaftsuniversität Wien
+- 226. Wohlfahrtsfonds der Bundespolizei
+- 227. Wohlfahrtsfonds für die Exekutive des Bundes
+- 228. Zukunftsfonds der Republik Österreich
