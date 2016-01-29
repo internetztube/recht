@@ -13,20 +13,21 @@ language_status: "official"
 # Erstellung von Indizes der Preisentwicklung von Importen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40164182","since":"2014-08-05","amended_by":"BGBl. II Nr. 191/2014"} -->
+<!-- {"label":"§ 1","id":"NOR40179446","since":"2016-01-29","amended_by":"BGBl. II Nr. 27/2016"} -->
 
 **Anordnung zur Erstellung von Preisindizes**
 § 1. Die Bundesanstalt Statistik Österreich (Bundesanstalt) hat zur Erfüllung der Verpflichtungen Österreichs auf Grund
-- 1. der Verordnung (EG) Nr. 1165/98 über Konjunkturstatistiken und
-- 2. der Verordnung (EU) Nr. 549/2013 zum Europäischen System Volkswirtschaftlicher Gesamt-rechnungen auf nationaler und regionaler Ebene in der Europäischen Union
+- 1. der Verordnung (EG) Nr. 1165/98 über Konjunkturstatistiken über Konjunkturstatistiken, ABl. Nr. L 162 vom 05.06.1998 S. 1;
+- 2. der Verordnung (EG) Nr. 657/2007 zur Durchführung der Verordnung (EG) Nr. 1165/98 des Rates über Konjunkturstatistiken im Hinblick auf die Aufstellung von europäischen Stichprobenplänen, ABl. L 155 vom 15.6.2007, S. 7 und
+- 3. der Verordnung (EU) Nr. 549/2013 zum Europäischen System Volkswirtschaftlicher Gesamt-rechnungen auf nationaler und regionaler Ebene in der Europäischen Union, ABl. Nr. L 174 vom 26.06.2013 S. 1,
 Preiserhebungen durchzuführen und Indizes der Importpreise zu erstellen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40109672","since":"2009-09-01","amended_by":"BGBl. II Nr. 276/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40179447","since":"2016-01-29","amended_by":"BGBl. II Nr. 27/2016"} -->
 
 **Periodizität, Erhebungsstichtag**
 § 2. (1) Es sind zu erheben:
-- 1. die Importpreise und die damit zusammenhängenden Erhebungsmerkmale (§ 4 Abs. 1 Z 2) für folgende Klassen der ÖCPA 2008 monatlich: 16.10 (Holz, gesägt und gehobelt), 23.13 (Hohlglas), 25.11 (Metallkonstruktionen), 25.94 (Schrauben, Nieten, Ketten, Federn), 26.20 (Datenverarbeitungsgeräte und periphere Geräte), 26.30 (Geräte und Einrichtungen der Telekommunikationstechnik), 28.11 (Verbrennungsmotoren und Turbinen [ohne Motoren für Luft- und Straßenfahrzeuge]), 28.92 (Bergwerks-, Bau- und Baustoffmaschinen) und 35.11 (Elektrischer Strom);
+- 1. die Importpreise und die damit zusammenhängenden Erhebungsmerkmale (§ 4 Abs. 1 Z 2) für folgende Klassen der ÖCPA 2008 monatlich: 06.10 (Erdöl), 21.10 (Pharmazeutische Grundstoffe), 21.20 (Pharmazeutische Spezialitäten und sonstige pharmazeutische Erzeugnisse), 24.41 (Edelmetalle und Halbzeug daraus), 26.20 (Datenverarbeitungsgeräte und periphere Geräte), 26.30 (Geräte und Einrichtungen der Telekommunikationstechnik), 29.10 (Kraftwagen und Kraftwagenmotoren) und 29.32 (Andere Teile und anderes Zubehör für Kraftwagen);
 - 2. die Importpreise und die damit zusammenhängenden Erhebungsmerkmale (§ 4 Abs. 1 Z 2) für Güter der Abschnitte A (Erzeugnisse der Landwirtschaft, Forstwirtschaft und Fischerei), B (Bergbauerzeugnisse; Steine und Erden), C (Hergestellte Waren) und D (Energie und Dienstleistungen der Energieversorgung) der ÖCPA 2008 vierteljährlich;
 - 3. die produktspezifischen Strukturdaten gemäß § 4 Abs. 1 Z 2 jährlich.
 (2) Die Erhebungen gemäß Abs. 1 haben stichtagsbezogen zu erfolgen. Der Stichtag ist
@@ -128,17 +129,18 @@ die Tätigkeiten gemäß Abs. 2 verrichten.
 § 13. Soweit in dieser Verordnung personenbezogene Bezeichnungen verwendet werden, gilt die gewählte Form für beide Geschlechter.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40164184","since":"2014-08-05","amended_by":"BGBl. II Nr. 191/2014"} -->
+<!-- {"label":"§ 14","id":"NOR40179448","since":"2016-01-29","amended_by":"BGBl. II Nr. 27/2016"} -->
 
 **Verweisungen**
 § 14. Soweit in dieser Verordnung auf andere Rechtvorschriften verwiesen wird, sind diese in folgender Fassung anzuwenden:
 - 1. Verordnung (EG) Nr. 1165/98 über Konjunkturstatistiken, ABl. Nr. L 162 vom 05.06.1998 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 461/2012, ABl. Nr. L 142 vom 01.06.2012 S. 26;
-- 2. Verordnung (EU) Nr. 549/2013 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Union, ABl. Nr. L 174 vom 26.06.2013 S. 1;
+- 2. Verordnung (EU) Nr. 549/2013 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Union, ABl. Nr. L 174 vom 26.06.2013 S. 1, in der Fassung der Delegierten Verordnung (EU) 2015/1342, ABl. Nr. L 207 vom 04.08.2015 S. 35;
 - 3. Verordnung (EWG) Nr. 696/93 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft, ABl. Nr. L 76 vom 30.03.1993 S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1;
-- 4. Verordnung (EWG) Nr. 2658/87 über die zolltarifliche und statistische Nomenklatur sowie den Gemeinsamen Zolltarif, ABl. Nr. L 256 vom 07.09.1987 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 1326/2013, ABl. Nr. L 334 vom 13.12.2013 S. 4;
+- 4. Verordnung (EWG) Nr. 2658/87 über die zolltarifliche und statistische Nomenklatur sowie den Gemeinsamen Zolltarif, ABl. Nr. L 256 vom 07.09.1987 S. 1, zuletzt geändert durch die Durchführungsverordnung (EU) 2015/390, ABl. Nr. L 65 vom 10.03.2015 S. 13;
 - 5. Verordnung (EG) Nr. 1503/2006 zur Durchführung und Änderung der Verordnung (EG) Nr. 1165/98 des Rates über Konjunkturstatistiken im Hinblick auf die Definition der Variablen, die Liste der Variablen und die Häufigkeit der Datenerstellung, ABl. Nr. L 281 vom 12.10.2006 S. 15, zuletzt geändert durch die Verordnung (EU) Nr. 461/2012, ABl. Nr. L 142 vom 01.06.2012 S. 26;
-- 6. Körperschaftsteuergesetz 1988, BGBl. Nr. 401/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014;
-- 7. Handelsstatistisches Gesetz 1995 – HStG 1995, BGBl. Nr. 173, in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2004.
+- 6. Verordnung (EG) Nr. 657/2007 zur Durchführung der Verordnung (EG) Nr. 1165/98 des Rates über Konjunkturstatistiken im Hinblick auf die Aufstellung von europäischen Stichprobenplänen, ABl. Nr. L 155 vom 15.06.2007 S. 7, zuletzt geändert durch die Verordnung (EU) 2015/458, ABl. Nr. L 76 vom 20.03.2015 S. 3;
+- 7. Körperschaftsteuergesetz 1988, BGBl. Nr. 401/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015;
+- 8. Handelsstatistisches Gesetz 1995 – HStG 1995, BGBl. Nr. 173/1995, in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2004.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40109678","since":"2009-09-01","amended_by":"BGBl. II Nr. 276/2009"} -->
