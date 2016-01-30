@@ -80,10 +80,10 @@ mindestens 10 mm.
 (3) Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG, ABl. Nr. L 204 vom 21. Juli 1998, S 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 5. August 1998, S 18, notifiziert (Notifikationsnummer 2001/191/A).
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40080363","since":"2006-10-30","amended_by":"BGBl. II Nr. 274/2006"} -->
+<!-- {"label":"§ 8","id":"NOR40179560","since":"2016-01-30","amended_by":"BGBl. II Nr. 31/2016"} -->
 
 § 8. (1) Schankgefäße, die bis zum 30. Oktober 2016 erstmalig in den Verkehr gebracht werden oder erstmalig verwendet werden, müssen hinsichtlich ihrer messtechnischen Anforderungen entweder den Bestimmungen der §§ 2 bis 7 oder den Bestimmungen nach Anlage entsprechen.
-(2) Ab dem 31. Oktober 2016 dürfen nur mehr Schankgefäße erstmalig in den Verkehr gebracht werden und/oder erstmalig verwendet werden, die hinsichtlich ihrer messtechnischen Anforderungen der Anlage I entsprechen.
+(2) Ab dem 31. Oktober 2016 dürfen nur mehr Schankgefäße erstmalig in den Verkehr gebracht werden und/oder erstmalig verwendet werden, die hinsichtlich ihrer messtechnischen Anforderungen der Anlage entsprechen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40080365","since":"2006-07-22","amended_by":"BGBl. II Nr. 274/2006"} -->
@@ -91,10 +91,10 @@ mindestens 10 mm.
 § 9. § 8 und die Anlage in der Fassung der Verordnung BGBl. II Nr. 274/2006 treten mit 30. Oktober 2006 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40080367","since":"2006-10-30","amended_by":"BGBl. II Nr. 274/2006"} -->
+<!-- {"label":"Anl. 1","id":"NOR40179561","since":"2016-01-30","amended_by":"BGBl. II Nr. 31/2016"} -->
 
 **Anlage**
-Die maßgeblichen grundlegenden Anforderungen des Anhanges I der Messgeräteverordnung, BGBl. II Nr. 274/2006, und die dort in der Anlage II angeführten Konformitätsbewertungsverfahren sowie die spezifischen Anforderungen dieser Anlage gelten für die nachstehend definierten Ausschankmaße. Die Anforderung hinsichtlich der Beifügung einer Kopie der Konformitätserklärung kann jedoch in der Weise ausgelegt werden, dass sie nicht für jedes Einzelgerät gilt, sondern für ein Los oder eine Sendung. Die Anforderung, wonach das Gerät Angaben zu seiner Genauigkeit aufweisen muss, gilt ebenfalls nicht.
+Die maßgeblichen grundlegenden Anforderungen des Anhanges I der Messgeräteverordnung, BGBl. II Nr. 31/2016, und die dort in der Anlage II angeführten Konformitätsbewertungsverfahren sowie die spezifischen Anforderungen dieser Anlage gelten für die nachstehend definierten Ausschankmaße. Die Anforderung hinsichtlich der Beifügung einer Kopie der Konformitätserklärung kann jedoch in der Weise ausgelegt werden, dass sie nicht für jedes Einzelgerät gilt, sondern für ein Los oder eine Sendung. Die Anforderung, wonach das Gerät Angaben zu seiner Genauigkeit aufweisen muss, gilt ebenfalls nicht.
 BEGRIFFSBESTIMMUNGEN
 Ausschankmaß
 Ein Hohlmaß (beispielsweise ein Maß in Form eines Trinkglases, Kruges oder Bechers), das für die Bestimmung eines festgelegten Volumens einer zum sofortigen Verbrauch verkauften Flüssigkeit (ausgenommen Arzneimittel) ausgelegt ist.
@@ -109,27 +109,19 @@ Das Fassungsvermögen ist bei Randmaßen das Innenvolumen bzw. bei Strichmaßen 
 SPEZIFISCHE ANFORDERUNGEN
 1. Referenzbedingungen
 1.1. Temperatur: Die Referenztemperatur für die Messung des Fassungsvermögens beträgt 20°C.
-1.2. Lage für korrekte Anzeige: Freistehend auf ebener Fläche.
+1.2. Lage für korrekte Anzeige: Freistehend auf waagrechter Fläche.
 2. Fehlergrenzen
-__________________________________________________
-Strichmaß Randmaß
-__________________________________________________
-Füllmaß
-__________________________________________________
-100 ml +-2 ml -0
-+4 ml
-__________________________________________________
-≥100 ml +-3% -0
-+6%
-__________________________________________________
-Ausschankmaß
-__________________________________________________
-200 ml +-5% -0
-+10%
-__________________________________________________
-≥200 ml +-5 ml + 2,5% -0
-+10 ml + 5%
-__________________________________________________
+| Strichmaß | Randmaß |
+| Füllmaß |
+| 100 ml | /Dokumente/Bundesnormen/NOR40179561/image001.png 2 ml | -0 |
+| +4 ml |
+| ≥100 ml | /Dokumente/Bundesnormen/NOR40179561/image001.png 3% | -0 |
+| +6% |
+| Ausschankmaß |
+| 200 ml | /Dokumente/Bundesnormen/NOR40179561/image001.png 5% | -0 |
+| +10% |
+| ≥200 ml | /Dokumente/Bundesnormen/NOR40179561/image001.png (5 ml + 2,5 %) | -0 |
+| +10 ml + 5% |
 Tabelle 1
 3. Werkstoffe
 3.1. Ausschankmaße müssen aus einem Werkstoff bestehen, der ausreichend formstabil und maßhaltig ist, damit das Fassungsvermögen die Fehlergrenzen nicht überschreitet.

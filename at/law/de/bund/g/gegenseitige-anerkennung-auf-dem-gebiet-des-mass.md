@@ -13,22 +13,19 @@ language_status: "official"
 # Gegenseitige Anerkennung auf dem Gebiet des Maß- und Eichwesens
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40080387","since":"2006-07-22","amended_by":"BGBl. II Nr. 274/2006"} -->
+<!-- {"label":"§ 1","id":"NOR40179594","since":"2016-01-30","amended_by":"BGBl. II Nr. 31/2016"} -->
 
-§ 1. Die Gegenseitigkeit und Gleichwertigkeit betreffend die Zulassung von Herstellerzeichen für Maßbehältnisse sowie die zur Kontrolle der Richtigkeit von Maßbehältnissen durchzuführenden Prüfungen wird, sofern sie auf der Richtlinie 75/107/EWG des Rates der Europäischen Gemeinschaften vom 19. Dezember 1974 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Flaschen als Maßbehältnisse (ABl. Nr. L 42 vom 15. Februar 1975, S. 14) beruhen, für die in der Anlage angegebenen Staaten festgestellt (Anhang II, IX. Meßgeräte, Pkt. 13 des EWR-Abkommens).
+§ 1. Die Gegenseitigkeit und Gleichwertigkeit betreffend Bestimmungen über Flaschen als Maßbehältnisse wird, sofern sie auf der Richtlinie 75/107/EWG zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Flaschen als Maßbehältnisse, ABl. Nr. L 42 vom 15.2.1975 S. 14, beruhen, für die in der Anlage angegebenen Staaten festgestellt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40080388","since":"2006-07-22","amended_by":"BGBl. II Nr. 274/2006"} -->
+<!-- {"label":"§ 2","id":"NOR40179595","since":"2016-01-30","amended_by":"BGBl. II Nr. 31/2016"} -->
 
-§ 2. Die Gegenseitigkeit und Gleichwertigkeit betreffend die durchgeführten Füllmengenkontrollen von Fertigpackungen wird, sofern sie
-- 1. auf der Richtlinie 75/106/EWG des Rates der Europäischen Gemeinschaften vom 19. Dezember 1974 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Abfüllung bestimmter Flüssigkeiten nach Volumen in Fertigpackungen (ABl. Nr. L 42 vom 15.2.1975, S. 1, berichtigt im ABl. Nr. 324 vom 16. Dezember 1975, S. 31), geändert durch Richtlinie 78/891/EWG (ABl. Nr. L 311 vom 4. November 1978, S. 21), Richtlinie 79/1005/EWG (ABl. Nr. L 308 vom 4. Dezember 1979, S. 25), Richtlinie 85/10/EWG (ABl. Nr. L 4 vom 5. Jänner 1985, S. 20), Richtlinie 88/316/EWG (ABl. Nr. L 143 vom 10. Juni 1988, S. 26), Richtlinie 89/676/EWG (ABl. Nr. L 398 vom 30. Dezember 1989, S. 18) und das Abkommen über den Europäischen Wirtschaftsraum (Anhang II, IX. Meßgeräte, Pkt. 12),
-- 2. der Richtlinie 76/211/EWG des Rates vom 20. Jänner 1976 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Abfüllung bestimmter Erzeugnisse nach Gewicht oder Volumen in Fertigpackungen (ABl. Nr. L 46 vom 21. Februar 1976, S. 1; Anhang II, IX. Meßgeräte, Pkt. 15 des EWR-Abkommens), geändert durch Richtlinie 78/891/EWG (ABl. Nr. L 311 vom 4. November 1978, S. 21), sowie
-- 3. der Richtlinie 80/232/EWG des Rates der Europäischen Gemeinschaften vom 15. Jänner 1980 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die zulässigen Reihen von Nennfüllmengen und Nennvolumen von Behältnissen für bestimmte Erzeugnisse in Fertigpackungen (ABl. Nr. L 51 vom 25. Februar 1980, S. 1), geändert durch Richtlinie 86/96/EWG (ABl. Nr. L 80 vom 25. März 1986, S. 55), Richtlinie 87/356/EWG (ABl. Nr. L 192 vom 11. Juli 1987, S. 48) und das EWR-Abkommen (Anhang II, IX. Meßgeräte, Pkt. 25), beruhen, für die in der Anlage angegebenen Staaten festgestellt.
+§ 2. Die Gegenseitigkeit und Gleichwertigkeit betreffend die durchgeführten Füllmengenkontrollen von Fertigpackungen wird, sofern sie auf der Richtlinie 76/211/EWG des Rates vom 20. Jänner 1976 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Abfüllung bestimmter Erzeugnisse nach Gewicht oder Volumen in Fertigpackungen (ABl. Nr. L 46 vom 21. Februar 1976, S. 1; Anhang II, IX. Messgeräte, Pkt. 15 des EWR-Abkommens), geändert durch Richtlinie 78/891/EWG (ABl. Nr. L 311 vom 4. November 1978, S. 21), geändert durch die Richtlinie 2007/45 zur Festlegung von Nennfüllmengen für Erzeugnisse in Fertigpackungen, zur Aufhebung der Richtlinien 75/106/EWG und 80/232/EWG des Rates und zur Änderung der Richtlinie 76/211/EWG des Rates, ABl. Nr. L 247 vom 21.09.2007 S 17, für die in der Anlage angegebenen Staaten festgestellt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40080392","since":"2006-10-30","amended_by":"BGBl. II Nr. 274/2006"} -->
+<!-- {"label":"§ 3","id":"NOR40179596","since":"2016-01-30","amended_by":"BGBl. II Nr. 31/2016"} -->
 
-§ 3. Die Gegenseitigkeit und Gleichwertigkeit betreffend die EWG-Zulassung und die EWG-Ersteichung wird, sofern sie auf der Richtlinie 71/316/EWG des Rates der Europäischen Gemeinschaften vom 26. Juli 1971 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten betreffend gemeinsame Vorschriften über Meßgeräte sowie über Meß- und Prüfverfahren (ABl. Nr. L 202 vom 6. September 1971, S. 1), geändert durch die Akte über die Beitrittsbedingungen und die Anpassungen der Verträge – Beitritt des Königreichs Dänemark, Irlands und des Vereinigten Königreiches Großbritannien und Nordirland zu den Europäischen Gemeinschaften (ABl. Nr. L 73 vom 27. März 1972, S. 118), Richtlinie 72/427/EWG (ABl. Nr. L 291 vom 28. Dezember 1972, S. 156), die Akte über die Beitrittsbedingungen und die Anpassungen der Verträge – Beitritt der Republik Griechenland zu den Europäischen Gemeinschaften (ABl. Nr. L 291 vom 19. November 1979, S. 109), Richtlinie 84/575/EWG (ABl. Nr. L 332 vom 28. November 1983, S. 43), die Akte über die Beitrittsbedingungen und die Anpassungen der Verträge – Beitritt des Königreichs Spanien und der Portugiesischen Republik zu den Europäischen Gemeinschaften (ABl. Nr. L 302 vom 15. November 1985, S. 212), Richtlinie 87/354/EWG (ABl. Nr. L 192 vom 11. Juli 1987, S. 43), Richtlinie 88/665/EWG (ABl. Nr. L 382 vom 31. Dezember 1988, S. 42) und das EWR-Abkommen (Anhang II, IX. Meßgeräte, Pkt. 1), beruhen, für die in der Anlage angegebenen Staaten für folgende Richtlinien festgestellt:
+§ 3. Die Gegenseitigkeit und Gleichwertigkeit betreffend die EG-Zulassung und die EG-Ersteichung wird, sofern sie auf der Richtlinie 2009/34/EG betreffend gemeinsame Vorschriften über Messgeräte sowie über Mess- und Prüfverfahren (Neufassung), ABl. Nr. L 106 vom 28.04.2009 S 7, beruhen, für die in der Anlage angegebenen Staaten für folgende Richtlinien festgestellt:
 - 1. Blockgewichte und zylindrische Gewichtsstücke:
 Richtlinie 71/317/EWG des Rates vom 26. Juli 1971 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Blockgewichte der mittleren Fehlergrenzenklasse von 5 bis 50 kg und über zylindrische Gewichtsstücke der mittleren Fehlergrenzenklasse von 1 g bis 10 kg (ABl. Nr. L 202 vom 6. September 1971, S. 14; Anhang II, IX. Meßgeräte, Pkt. 2 des EWR-Abkommens);
 - 2. Volumengaszähler:
@@ -42,7 +39,7 @@ Richtlinie 71/348/EWG des Rates vom Dezember Oktober 1971 zur Angleichung der Re
 S. 119; Anhang II, IX. Meßgeräte, Pkt. 6 des EWR-Abkommens), die Akte über die Beitrittsbedingungen und die Anpassungen der Verträge – Beitritt der Republik Griechenland zu den Europäischen Gemeinschaften (ABl. Nr. L 291 vom 19. November 1979, S. 109), die Akte über die Beitrittsbedingungen und die Anpassungen der Verträge – Beitritt des Königreichs Spanien und der Portugiesischen Republik zu den Europäischen Gemeinschaften (ABl. Nr. L 302 vom 15. November 1985, S. 212) und das EWR-Abkommen;
 - 6. Vermessung von Schiffsbehältern:
 Richtlinie 71/349/EWG des Rates vom 12. Oktober 1971 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Vermessung von Schiffsbehältern (ABl. Nr. L 239 vom 25. Oktober 1971, S. 15; Anhang II, IX. Meßgeräte, Pkt. 7 des EWR-Abkommens);
-- 7. nichtselbsttätige Waagen: Richtlinie 90/384/EWG, ABl. Nr. L 189 vom 20.07.1990 S. 1, berichtigt im ABl. Nr. L 258 vom 22.09.1990 S. 35, sowie Anhang II, IX. Messgeräte Pkt. 27 des EWR-Abkommens;
+(Anm.: Z 7 aufgehoben durch BGBl. II Nr. 31/2016)
 - 8. verkörperte Längenmaße:
 Richtlinie 73/362/EWG des Rates vom 19. November 1973 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über verkörperte Längenmaße (ABl. Nr. L 335 vom 5. Dezember 1973, S. 56; Anhang II, IX. Meßgeräte, Pkt. 9 des EWR-Abkommens), geändert durch Richtlinie 78/629/EWG (ABl. Nr. L 206 vom 29. Juli 1978, S. 8) und Richtlinie 85/146/EWG (ABl. Nr. L 54 vom 23. Februar 1985, S. 29);
 - 9. Wägestücke:
@@ -72,14 +69,16 @@ Anhang II, IX. Meßgeräte, Pkt. 23 des EWR-Abkommens);
 Richtlinie 86/217/EWG des Rates vom 26. Mai 1986 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Luftdruckmeßgeräte für Kraftfahrzeugreifen (ABl. Nr. L 152 vom 6. Juni 1986, S. 48; Anhang II, IX. Meßgeräte, Pkt. 26 des EWR-Abkommens).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40080395","since":"2006-10-30","amended_by":"BGBl. II Nr. 274/2006"} -->
+<!-- {"label":"§ 4","id":"NOR40179597","since":"2016-01-30","amended_by":"BGBl. II Nr. 31/2016"} -->
 
-§ 4. (1) Die Anerkennung der Zulassungen von Herstellerzeichen gemäß § 1 wird mit 30. Oktober 2006 aufgehoben.
+§ 4. (1) Die Anerkennung der Zulassungen gemäß § 3 und damit verbundene Z 1, 4, 9, 12 und 18 wird mit 30. November 2015 aufgehoben.
 (2) Schankgefäße dürfen ab 30. Oktober 2006 mit bereits zugelassenen Herstellerzeichen versehen werden und bis 30. Oktober 2016 erstmalig in den Verkehr gebracht werden. Eine Verwendung im Rahmen der Bestimmungen des MEG ist zulässig.
 (3) Die Anerkennung der Zulassungen gemäß § 3 und damit verbundenen Z 2, 3, 5, 8, 11, 14, 15, 16, 17 und 18 wird mit 30. Oktober 2006 aufgehoben.
-(4) Die Anerkennung der Zulassungen gemäß § 3 und damit verbundene Z 10 wird mit 30. Oktober 2006 aufgehoben, sofern es sich um Wasserzähler handelt, die für die Volumenmessung von sauberem Kalt- und Warmwasser bestimmt sind.
-(5) Messgeräte gemäß Abs. 3 und 4, die am 30. Oktober 2006 eine bestehende EWG-Zulassung zur Eichung besitzen, dürfen noch bis 30. Oktober 2016 erstmalig in den Verkehr gebracht und/oder in Betrieb genommen werden. Sind diese Messgeräte geeicht, ist eine Verwendung oder Bereithaltung im Rahmen der Bestimmungen des MEG zulässig.
+(4) Die Anerkennung der Zulassungen gemäß § 3 und damit verbundene Z 10 wird mit 30. November 2015 aufgehoben.
+(5) Messgeräte gemäß Abs. 3 und 4, die am 30. Oktober 2006 eine bestehende EG-Zulassung zur Eichung besitzen, dürfen noch bis 30. Oktober 2016 erstmalig in den Verkehr gebracht und/oder in Betrieb genommen werden. Sind diese Messgeräte geeicht, ist eine Verwendung oder Bereithaltung im Rahmen der Bestimmungen des MEG zulässig.
 (6) Für die Nacheichung bzw. Neueichung sind die entsprechenden Anforderungen, die in den Eichvorschriften festgelegt sind, zu erfüllen.
+(7) Die Anerkennung der Zulassung gemäß § 3 und damit verbundene Z 6 wird aufgehoben.
+(8) Für Messgeräte gemäß Abs. 1 und 4 gelten die zum 30. November 2015 ausgestellten EG-Zulassungen bis zum Ablauf ihrer Gültigkeit weiter.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40080394","since":"2006-10-30","amended_by":"BGBl. II Nr. 274/2006"} -->
@@ -90,8 +89,7 @@ ___________________
 *) Die Kundmachung des Abkommens und seines Inkrafttreten wird zu einem späteren Zeitpunkt erfolgen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40080397","since":"2006-10-30","amended_by":"BGBl. II Nr. 274/2006"} -->
+<!-- {"label":"Anl. 1","id":"NOR40179598","since":"2016-01-30","amended_by":"BGBl. II Nr. 31/2016"} -->
 
 **Anlage**
--------
-Mitgliedstaaten der Europäischen Union, Vertragsstaaten des EWR und die Schweiz
+Mitgliedstaaten der Europäischen Union, Vertragsstaaten des EWR, die Schweiz und die Türkei
