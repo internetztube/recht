@@ -13,21 +13,21 @@ language_status: "official"
 # Eich-Zulassungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40080369","since":"2006-10-30","amended_by":"BGBl. II Nr. 274/2006"} -->
+<!-- {"label":"§ 1","id":"NOR40179548","since":"2016-01-30","amended_by":"BGBl. II Nr. 31/2016"} -->
 
 **Abschnitt I**
 **Definitionen**
 § 1. (1) Unter Meßgeräten im Sinne dieser Verordnung sind sowohl einzelne Geräte oder Maßverkörperungen als auch Vorrichtungen oder Anlagen zur Messung zu verstehen.
 (2) Unter Meßgeräteteilen im Sinne dieser Verordnung sind einzelne, meßtechnisch bedeutsame Teile oder Zusatzeinrichtungen zu verstehen, die bei mehreren Meßgeräten Verwendung finden können.
-(3) Dem Begriff „Inland“ sind die Mitgliedstaaten der Europäischen Union, die Vertragsstaaten des EWR und die Schweiz gleichzusetzen.
+(3) Dem Begriff „Inland“ sind die Mitgliedstaaten der Europäischen Union, die Vertragsstaaten des EWR, die Schweiz und die Türkei gleichzusetzen.
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40080370","since":"2006-10-30","amended_by":"BGBl. II Nr. 274/2006"} -->
+<!-- {"label":"§ 1a","id":"NOR40179549","since":"2016-01-30","amended_by":"BGBl. II Nr. 31/2016"} -->
 
-§ 1a. Diese Verordnung gilt für Zulassungen zur Eichung, für die eine Konformitätsbewertung gemäß der Verordnung zur Festlegung von Konformitätsfeststellungsverfahren betreffend Nichtselbsttätige Waagen, BGBl. Nr. 751/1994, oder der Messgeräteverordnung, BGBl. II Nr. 274/2006, nicht vorgesehen ist.
+§ 1a. Diese Verordnung gilt für Zulassungen zur Eichung, für die eine Konformitätsbewertung gemäß der Verordnung zur Festlegung von Konformitätsfeststellungsverfahren betreffend Nichtselbsttätige Waagen, BGBl. II Nr. 30/2016, oder der Messgeräteverordnung 2016, BGBl. II Nr. 31/2016, nicht vorgesehen ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12153418","since":"1994-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40179550","since":"2016-01-30","amended_by":"BGBl. II Nr. 31/2016"} -->
 
 **Abschnitt II**
 **Arten der Zulassung**
@@ -35,11 +35,11 @@ language_status: "official"
 (2) Die Zulassung durch Bescheid (Besondere Zulassung) kann ausgesprochen werden
 - 1. für eine Bauart von Meßgeräten oder Meßgeräteteilen oder
 - 2. für einzelne Meßgeräte oder Meßgeräteteile.
-(3) Die Zulassung durch Bescheid wird als „Ausnahmsweise Zulassung“ bezeichnet, wenn die Voraussetzungen des § 18a Abs. 2 oder des § 40 Z 1 bis Z 3 des MEG gegeben sind.
-(4) Die EWG-Bauartzulassung ist die Zulassung von Meßgerätebauarten zur EWG-Ersteichung und zur innerstaatlichen Eichung. Eine EWG-Bauartzulassung kann nur erteilt werden, wenn der Rat der Europäischen Gemeinschaften für die betreffende Meßgeräteart eine Richtlinie erlassen hat, die die Bauartzulassung vorsieht und die Bauart den Anforderungen dieser Richtlinie entspricht.
+(3) Die Zulassung durch Bescheid wird als „Ausnahmsweise Zulassung“ bezeichnet, wenn die Voraussetzungen des § 40 Z 1 bis 2 des MEG gegeben sind.
+(4) Die EWG-Bauartzulassung ist die Zulassung von Meßgerätebauarten zur EG-Ersteichung und zur innerstaatlichen Eichung. Eine EG-Bauartzulassung kann nur erteilt werden, wenn der Rat der Europäischen Gemeinschaften für die betreffende Meßgeräteart eine Richtlinie erlassen hat, die die Bauartzulassung vorsieht und die Bauart den Anforderungen dieser Richtlinie entspricht.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12153419","since":"1994-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40179551","since":"2016-01-30","amended_by":"BGBl. II Nr. 31/2016"} -->
 
 **Abschnitt III**
 **Antrag auf Zulassung**
@@ -48,10 +48,10 @@ language_status: "official"
 - 1. für eine Bauart von Meßgeräten oder Meßgeräteteilen ist vom Hersteller einzubringen, wenn der Hersteller seinen Sitz im Inland hat;
 - 2. für eine Bauart von Meßgeräten oder Meßgeräteteilen ist, wenn der Hersteller seinen Sitz im Ausland hat, von seinem Beauftragten mit Sitz im Inland einzubringen, der damit auch Antragsteller ist;
 - 3. einzelner Meßgeräte oder Meßgeräteteile kann von jedem, der seinen Sitz im Inland hat, eingebracht werden.
-(3) Der Antrag auf eine EWG-Bauartzulassung kann nur vom Hersteller oder seinem in den EWR-Staaten ansässigen Beauftragten gestellt werden.
+(3) Der Antrag auf eine EG-Bauartzulassung kann nur vom Hersteller oder seinem in den EWR-Staaten ansässigen Beauftragten gestellt werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12153420","since":"1994-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40179552","since":"2016-01-30","amended_by":"BGBl. II Nr. 31/2016"} -->
 
 § 4. (1) Der Antrag hat zu enthalten:
 - 1. Name und Anschrift des Antragstellers;
@@ -63,7 +63,7 @@ language_status: "official"
 - 7. eine Erklärung des Antragstellers, daß er mit Eingriffen in das Gerät im Rahmen des Erprobungsverfahrens sowie zu Meßzwecken bei Eichungen bei Geräten besonderer Bauweise einverstanden ist;
 - 8. eine Erklärung des Antragstellers, daß er dafür sorgt, daß fehlerhaft gewordene Meßgeräte oder Meßgeräteteile zweckentsprechend und in angemessener Frist instandgesetzt werden können oder eine Erklärung, daß es sich um nicht reparierbare Meßgeräte oder Meßgeräteteile handelt;
 - 9. Prüfzeugnisse, Berichte und Ergebnisse über die durchgeführte eingehende physikalisch-technische Untersuchung;
-- 10. eine Erklärung des Antragstellers, ob eine innerstaatliche Zulassung oder eine EWG-Zulassung beantragt wird.
+- 10. eine Erklärung des Antragstellers, ob eine innerstaatliche Zulassung oder eine EG-Zulassung beantragt wird.
 (2) Hat der Hersteller seinen Sitz im Ausland, so hat der Antrag zusätzlich zu enthalten:
 - 1. eine Vollmacht des ausländischen Herstellers, die dieser einer inländischen physischen Person erteilt (Beauftragter);
 - 2. eine Erklärung des Antragstellers, für sämtliche Kosten des Zulassungsverfahrens aufzukommen.
@@ -224,65 +224,69 @@ Das Bundesamt für Eich- und Vermessungswesen hat die Ordnungszahlen festzulegen
 § 21. Die Größe der Stempel, die nach dem jeweiligen Verwendungszweck in Frage kommenden Arten ihrer Ausführung sowie die Größe und Form der Ziffern sind vom Bundesamt für Eich- und Vermessungswesen festzusetzen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12153312","since":"1994-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40179553","since":"2016-01-30","amended_by":"BGBl. II Nr. 31/2016"} -->
 
 **Abschnitt IX**
 **EWG-Zulassungsbezeichnungen und EWG-Eichstempel**
-§ 22. Die EWG-Zulassungsbezeichnungen haben das folgende Aussehen:
-- 1. Das Zeichen für die EWG-Bauartzulassung hat die Form eines stilisierten „Epsilon”. Es enthält für die vom Bundesamt für Eich- und Vermessungswesen zugelassenen Meßgeräte im oberen Teil den Buchstaben „A” sowie die letzten zwei Ziffern des Zulassungsjahres (JJ). Die Kennzeichnung im unteren Teil weist auf die Art oder Bauart des Meßgerätes oder Meßgeräteteiles hin:
-(Anm.: Zeichen nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen.)
-- 2. Bei einer beschränkten EWG-Bauartzulassung wird vor das Zeichen nach Z 1 der Buchstabe „P” von gleicher Größe gesetzt:
-(Anm.: Zeichen nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen.)
-- 3. Das Zeichen für allgemein zur EWG-Ersteichung zugelassene Meßgeräte hat die Form eines stilisierten spiegelbildlichen „Epsilon”:
-(Anm.: Zeichen nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen.)
-- 4. Das EWG-Zulassungszeichen eines Meßgerätes, für das keine EWG-Ersteichung vorgeschrieben ist, besteht aus dem Zeichen nach Z 1 in einem Sechseck:
-(Anm.: Zeichen nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen.)
+§ 22. Die EG-Zulassungsbezeichnungen haben das folgende Aussehen:
+- 1. Das Zeichen für die EG-Bauartzulassung hat die Form eines stilisierten „
+/Dokumente/Bundesnormen/NOR40179553/image001.png
+  “. Es enthält für die vom Bundesamt für Eich- und Vermessungswesen zugelassenen Meßgeräte im oberen Teil den Buchstaben „A“ sowie die letzten zwei Ziffern des Zulassungsjahres (JJ). Die Kennzeichnung im unteren Teil weist auf die Art oder Bauart des Meßgerätes oder Meßgeräteteiles hin:
+/Dokumente/Bundesnormen/NOR40179553/image002.png
+- 2. Bei einer beschränkten EG-Bauartzulassung wird vor das Zeichen nach Z 1 der Buchstabe „P“ von gleicher Größe gesetzt:
+/Dokumente/Bundesnormen/NOR40179553/image003.png
+- 3. Das Zeichen für allgemein zur EG-Ersteichung zugelassene Meßgeräte hat die Form eines stilisierten spiegelbildlichen „
+/Dokumente/Bundesnormen/NOR40179553/image001.png
+  “:
+/Dokumente/Bundesnormen/NOR40179553/image004.png
+- 4. Das EG-Zulassungszeichen eines Meßgerätes, für das keine EG-Ersteichung vorgeschrieben ist, besteht aus dem Zeichen nach Z 1 in einem Sechseck:
+/Dokumente/Bundesnormen/NOR40179553/image005.png
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12153313","since":"1994-01-01"} -->
+<!-- {"label":"§ 23","id":"NOR40179554","since":"2016-01-30","amended_by":"BGBl. II Nr. 31/2016"} -->
 
-§ 23. Der EWG-Eichstempel besteht aus dem Eichzeichen (gleichzeitig Sicherungszeichen) und dem Jahreszeichen. Diese haben folgendes Aussehen:
-- 1. Das Eichzeichen für die EWG-Ersteichung besteht aus einem stilisierten „e”. Es enthält in der oberen Hälfte das Kennzeichen „A” sowie in der unteren Hälfte die Ordnungszahlen der prüfenden Eichbehörde gemäß § 19 Abs. 2 Z 2:
-(Anm.: Eichzeichen nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen.)
-- 2. Das Jahreszeichen für die EWG-Ersteichung besteht aus den beiden letzten Ziffern des Jahres der Eichung (JJ) in einer sechseckigen Umrandung:
-(Anm.: Jahreszeichen nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen.)
-- 3. Eichstempel für die EWG-Ersteichung von Längenmaßen, der an Stelle des Zeichens nach Z 1 und 2 verwendet werden kann:
-(Anm.: Eichstempel nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen.)
+§ 23. Der EG-Eichstempel besteht aus dem Eichzeichen (gleichzeitig Sicherungszeichen) und dem Jahreszeichen. Diese haben folgendes Aussehen:
+- 1. Das Eichzeichen für die EG-Ersteichung besteht aus einem stilisierten „e“. Es enthält in der oberen Hälfte das Kennzeichen „A“ sowie in der unteren Hälfte die Ordnungszahlen der prüfenden Eichbehörde gemäß § 19 Abs. 2 Z 2:
+/Dokumente/Bundesnormen/NOR40179554/image001.png
+- 2. Das Jahreszeichen für die EG-Ersteichung besteht aus den beiden letzten Ziffern des Jahres der Eichung (JJ) in einer sechseckigen Umrandung:
+/Dokumente/Bundesnormen/NOR40179554/image002.png
+- 3. Eichstempel für die EG-Ersteichung von Längenmaßen, der an Stelle des Zeichens nach Z 1 und 2 verwendet werden kann:
+/Dokumente/Bundesnormen/NOR40179554/image003.png
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR40098598","since":"2008-05-28","amended_by":"BGBl. II Nr. 172/2008"} -->
+<!-- {"label":"§ 23a","id":"NOR40179556","since":"2016-01-30","amended_by":"BGBl. II Nr. 31/2016"} -->
 
-§ 23a. Die Ausführungsform des in den §§ 22 und 23 genannten Buchstabens und Kennzeichens „A“ ist durch den Anhang zur Richtlinie 2007/13/EG zur Änderung von Anhang II der Richtlinie 71/316/EWG des Rates zur Angleichung der Rechtsvorschriften der Mitgliedstaaten betreffend gemeinsame Vorschriften über Messgeräte sowie über Mess- und Prüfverfahren, ABl. Nr. L 73 vom 13. 3.2007 S. 10, gegeben.
+§ 23a. Die Ausführungsform des in den §§ 22 und 23 genannten Buchstabens und Kennzeichens „A“ ist durch den Anhang zur Richtlinie 2007/13/EG zur Änderung von Anhang II der Richtlinie 71/316/EG des Rates zur Angleichung der Rechtsvorschriften der Mitgliedstaaten betreffend gemeinsame Vorschriften über Messgeräte sowie über Mess- und Prüfverfahren, ABl. Nr. L 73 vom 13. 3.2007 S. 10, gegeben.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12153314","since":"1994-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR40179557","since":"2016-01-30","amended_by":"BGBl. II Nr. 31/2016"} -->
 
-§ 24. (1) Die EWG-Ersteichung kann in einem oder mehreren Vorgängen erfolgen.
+§ 24. (1) Die EG-Ersteichung kann in einem oder mehreren Vorgängen erfolgen.
 (2) Wenn in den Eichvorschriften nichts anderes festgelegt ist,
-- 1. erfolgt die EWG-Ersteichung in einem einzigen Vorgang bei Meßgeräten, die beim Verlassen des Herstellungsbetriebs ein einheitliches Ganzes darstellen, dh. die grundsätzlich ohne vorherige Zerlegung an den Gebrauchsort überführt werden können;
-- 2. erfolgt die EWG-Ersteichung in zwei oder mehr Vorgängen bei Meßgeräten, deren ordnungsgemäße Arbeitsweise von den Einbau- bzw. Verwendungsbedingungen abhängt.
-Dabei soll der erste Teil des Eichvorgangs ermöglichen, vor allem die Übereinstimmung des Meßgerätes mit der zugelassenen Bauart oder - bei nicht bauartzulassungspflichtigen Geräten - mit den einschlägigen Vorschriften zu gewährleisten.
+- 1. erfolgt die EG-Ersteichung in einem einzigen Vorgang bei Meßgeräten, die beim Verlassen des Herstellungsbetriebs ein einheitliches Ganzes darstellen, dh. die grundsätzlich ohne vorherige Zerlegung an den Gebrauchsort überführt werden können;
+- 2. erfolgt die EG-Ersteichung in zwei oder mehr Vorgängen bei Meßgeräten, deren ordnungsgemäße Arbeitsweise von den Einbau- bzw. Verwendungsbedingungen abhängt.
+Dabei soll der erste Teil des Eichvorgangs ermöglichen, vor allem die Übereinstimmung des Meßgerätes mit der zugelassenen Bauart oder – bei nicht bauartzulassungspflichtigen Geräten – mit den einschlägigen Vorschriften zu gewährleisten.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12153315","since":"1994-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR40179558","since":"2016-01-30","amended_by":"BGBl. II Nr. 31/2016"} -->
 
-§ 25. (1) Ist in den Eichvorschriften der Ort der EWG-Ersteichung nicht festgelegt, so erfolgt bei den in einem Vorgang geprüften Meßgeräten die Eichung an dem von der Eichbehörde hierfür bestimmten Ort.
+§ 25. (1) Ist in den Eichvorschriften der Ort der EG-Ersteichung nicht festgelegt, so erfolgt bei den in einem Vorgang geprüften Meßgeräten die Eichung an dem von der Eichbehörde hierfür bestimmten Ort.
 (2) Bei den in zwei oder mehr Vorgängen geprüften Meßgeräten hat der letzte Eichvorgang am Aufstellungsort zu erfolgen.
 (3) Insbesondere dann, wenn die Eichung nicht in ständigen Amtsstellen vorgenommen wird, kann die Eichbehörde vom Antragsteller verlangen,
 - 1. ihm die Normalgeräte sowie die angemessenen Prüfungshilfsmittel und das fachkundige Personal zur Verfügung zu stellen, die für die Eichung erforderlich sind,
-- 2. eine Ausfertigung der EWG-Zulassungsbescheinigung vorzulegen.
+- 2. eine Ausfertigung der EG-Zulassungsbescheinigung vorzulegen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40080383","since":"2006-07-22","amended_by":"BGBl. II Nr. 274/2006"} -->
+<!-- {"label":"§ 26","id":"NOR40179559","since":"2016-01-30","amended_by":"BGBl. II Nr. 31/2016"} -->
 
 **Abschnitt X**
 **Übergangs- und Schlußbestimmungen**
-§ 26. (1) Die Verordnung tritt - mit Ausnahme der in Abs. 2 genannten Bestimmungen - mit 1. Jänner 1993 in Kraft. Gleichzeitig treten
+§ 26. (1) Die Verordnung tritt – mit Ausnahme der in Abs. 2 genannten Bestimmungen – mit 1. Jänner 1993 in Kraft. Gleichzeitig treten
 - 1. die Verordnung des Bundesministeriums für Handel und Wiederaufbau betreffend die Zulassung von Meßgeräten zur Eichung (Eich-Zulassungsverordnung), BGBl. Nr. 162/1953, und
 - 2. die Verordnung des Bundesministeriums für Handel und Wiederaufbau über die Ausführung der bei der Eichung zu verwendenden Stempel (Eichstempelverordnung), BGBl. Nr. 239/1950, außer Kraft.
-(2) Die Bestimmungen des § 2 Abs. 4, § 3 Abs. 3, § 4 Abs. 1 lit. 9 sowie der Abschnitt IX treten mit dem Übereinkommen über den Europäischen Wirtschaftsraum (EWR-Abkommen) *1) in Kraft.
+(2) Die Bestimmungen des § 2 Abs. 4, § 3 Abs. 3, § 4 Abs. 1 lit. 9 sowie der Abschnitt IX treten mit dem Übereinkommen über den Europäischen Wirtschaftsraum (EWR-Abkommen) in Kraft.
 (3) Eine Erteilung von innerstaatlichen Zulassungen sowie EWG-Zulassungen für die in § 1 Abs. 1 der Messgeräteverordnung, BGBl. II Nr. 274/2006, angeführten Messgeräte ist ab dem 30.Oktober 2006 unzulässig.
 (4) § 23 Z 3 tritt mit 30. Oktober 2016 außer Kraft.
 (5) § 1 Abs. 3 und 4 und § 1a in der Fassung der Verordnung BGBl. II Nr. 274/2006 treten mit 30. Oktober 2006 in Kraft.
----------------------------------------------------------------------
-*1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+(6) Eine Erteilung von EG-Bauartzulassungen ist ab dem 30. November 2015 unzulässig.
+(7) Wird die Gültigkeit der EG-Bauartzulassung nicht verlängert, so gilt diese Zulassung jedoch weiterhin für Messgeräte, die bereits in Gebrauch sind.
