@@ -27,18 +27,18 @@ S. 1, erhalten können und nicht in den Wirkungsbereich dieser Richtlinie fallen
 (2) Die Prüfergebnisse müssen dem Bundesamt für Eich- und Vermessungswesen zur Verfügung gestellt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40008051","since":"2000-06-17"} -->
+<!-- {"label":"§ 2","id":"NOR40179600","since":"2016-01-30","amended_by":"BGBl. II Nr. 31/2016"} -->
 
 § 2. (1) Die von einer Stelle – nachfolgend eichtechnische Stelle genannt – durchgeführte Prüfung gilt als gleichwertig, wenn die eichtechnische Stelle ihre Kompetenz mittels einer Akkreditierung durch eine Akkreditierungsstelle nachweist und die Akkreditierungsstelle
 - 1. entweder das Multilaterale Übereinkommen (MLA) der European Cooperation for Accreditation (EA) auf dem Gebiet der Kalibrierstellen unterzeichnet hat oder
-- 2. seitens der österreichischen Akkreditierungsstelle (§ 58 MEG) im Einzelfall hinsichtlich der Qualifikation gemäß den Anforderungen des Akkreditierungsgesetzes, BGBl. Nr. 486/1992, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 430/1996, anerkannt wurde.
+- 2. seitens der österreichischen Akkreditierungsstelle im Einzelfall hinsichtlich der Qualifikation gemäß den Anforderungen des Akkreditierungsgesetzes 2012, BGBl. I Nr. 28/2012, in der Fassung BGBl. I Nr. 40/2014, anerkannt wurde.
 (2) Der Nachweis der Kompetenz der eichtechnischen Stelle kann auch auf andere Weise erfolgen. Er ist gegenüber einer unabhängigen dritten Stelle, die hinsichtlich der von der eichtechnischen Stelle beabsichtigten Prüfungen zur Abgabe von Beurteilungen berechtigt ist, zu führen. Diese dritte Stelle hat zu sein:
 - 1. eine Akkreditierungsstelle, die seitens der österreichischen Akkreditierungsstelle noch nicht anerkannt wurde;
 - 2. ein nationales Metrologie-Institut;
 - 3. eine staatliche Stelle, die sich mit gesetzlichem Messwesen befasst;
 - 4. eine staatliche oder private Stelle, die Berechtigungen auf dem Gebiet des gesetzlichen Messwesens ausspricht.
 (3) Der Nachweis der Kompetenz muss die verwendeten Messverfahren und die Rückführbarkeit der Messungen auf nationale und internationale Normale enthalten und ist in schriftlicher Form dem Bundesamt für Eich- und Vermessungswesen zu übermitteln.
-(4) Wenn eine Feststellung der Kompetenz durch eine Stelle gemäß Abs. 1 bzw. Abs. 2 nicht nachgewiesen wird, kann die österreichische Akkreditierungsstelle (§ 58 MEG) die Feststellung der Kompetenz vornehmen.
+(4) Wenn eine Feststellung der Kompetenz durch eine Stelle gemäß Abs. 1 bzw. Abs. 2 nicht nachgewiesen wird, kann die österreichische Akkreditierungsstelle die Feststellung der Kompetenz vornehmen.
 (5) Das zu prüfende Messgerät muss in dem Staat, in dem die eichtechnische Stelle ihren Sitz hat, einer gesetzlichen Kontrolle unterliegen und auf Grund einer Prüfung dieser Stelle in diesem Staat im Bereich des gesetzlichen Messwesens verwendet werden dürfen.
 (6) Das zu prüfende Messgerät muss
 - 1. in Österreich zur Eichung zugelassen sein,
@@ -46,9 +46,9 @@ S. 1, erhalten können und nicht in den Wirkungsbereich dieser Richtlinie fallen
 - 3. die Aufschriften in deutscher Sprache aufweisen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40008052","since":"2000-06-17"} -->
+<!-- {"label":"§ 3","id":"NOR40179601","since":"2016-01-30","amended_by":"BGBl. II Nr. 31/2016"} -->
 
-§ 3. Von den eichtechnischen Stellen sind Entgelte in der Höhe der Gebühren nach § 14a der Eichgebührenverordnung, BGBl. II Nr. 467/1998, zu entrichten.
+§ 3. Von den eichtechnischen Stellen sind Entgelte in der Höhe der Gebühren gemäß § 14 der Eichgebührenverordnung 2013, BGBl. II Nr. 311/2013, zu entrichten.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40008053","since":"2000-06-17"} -->
@@ -69,3 +69,8 @@ S. 1, erhalten können und nicht in den Wirkungsbereich dieser Richtlinie fallen
 <!-- {"label":"§ 6","id":"NOR40080401","since":"2006-07-22","amended_by":"BGBl. II Nr. 274/2006"} -->
 
 § 6. § 1 Abs. 1 Z 1 in der Fassung der Verordnung BGBl. II Nr. 274/2006 tritt mit 30. Oktober 2006 in Kraft.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40179602","since":"2016-01-30","amended_by":"BGBl. II Nr. 31/2016"} -->
+
+§ 7. § 1 Abs. 1 Z 1 in der Fassung der Verordnung BGBl. II Nr. 31/2016 tritt mit 20. April 2016 in Kraft.
