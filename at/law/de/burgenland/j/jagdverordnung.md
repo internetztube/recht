@@ -139,13 +139,13 @@ Der Wahlkommission obliegt:
 (3) Jeder Einspruch darf sich nur auf eine einzelne Person beziehen und ist zu begründen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40007605","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
+<!-- {"label":"§ 15","id":"LBG40017653","since":"2016-02-01","amended_by":"LGBl. Nr. 3/2016"} -->
 
 **§ 15**
 **Entscheidung über Einsprüche; Abschluss der Wahlliste**
 (1) Die Einsprüche sind von der Bürgermeisterin oder dem Bürgermeister einzeln mit allen für die Entscheidung erforderlichen Belegen unverzüglich der Bezirksverwaltungsbehörde vorzulegen.
 (2) Personen, gegen deren Aufnahme in die Wahlliste (Gesamtwahlliste) Einspruch erhoben wurde, hat die Bürgermeisterin oder der Bürgermeister sofort von dem eingelangten Einspruch mit einer zu eigenen Handen zuzustellenden Aufforderung zu verständigen, allfällige Einwendungen gegen den Einspruch binnen einer Woche nach Erhalt dieser Verständigung schriftlich bei der Bezirksverwaltungsbehörde vorzubringen, widrigenfalls ohne Berücksichtigung später eingebrachter Einwendungen über den erhobenen Einspruch entschieden werden würde.
-(3) Über die Einsprüche hat die Bezirksverwaltungsbehörde nach Ablauf der im Abs. 2 festgesetzten Frist und nach beschleunigter Durchführung eines zum Zwecke der Feststellung des maßgebenden Sachverhaltes allfällig erforderlichen Ermittlungsverfahrens ungesäumt zu entscheiden. Diese Entscheidung ist derjenigen Person, die den Einspruch erhoben hat, sowie der vom Einspruch betroffenen Person schriftlich zuzustellen und von der Bürgermeisterin oder dem Bürgermeister sofort in der Wahlliste (Gesamtwahlliste) ersichtlich zu machen. Außerdem hat die Bürgermeisterin oder der Bürgermeister die Namen der durch die Entscheidung Betroffenen durch öffentlichen Anschlag kundzumachen. Gegen die Entscheidung der Bezirksverwaltungsbehörde ist ein weiterer Einspruch nicht zulässig.
+(3) Über die Einsprüche hat die Bezirksverwaltungsbehörde nach Ablauf der im Abs. 2 festgesetzten Frist und nach beschleunigter Durchführung eines zum Zwecke der Feststellung des maßgebenden Sachverhaltes allfällig erforderlichen Ermittlungsverfahrens ungesäumt zu entscheiden. Diese Entscheidung ist derjenigen Person, die den Einspruch erhoben hat, sowie der vom Einspruch betroffenen Person schriftlich zuzustellen und von der Bürgermeisterin oder dem Bürgermeister sofort in der Wahlliste (Gesamtwahlliste) ersichtlich zu machen. Außerdem hat die Bürgermeisterin oder der Bürgermeister die Namen der durch die Entscheidung Betroffenen durch öffentlichen Anschlag kundzumachen.
 (4) Bei Städten mit eigenem Statut entscheidet über Einsprüche gegen die Wahlliste die Landesregierung.
 (5) Nach Abschluss des Einspruchsverfahrens hat die Bürgermeisterin oder der Bürgermeister die Wahlliste (Gesamtwahlliste) richtig zu stellen und abzuschließen, zu datieren, zu fertigen und mit dem Gemeindesiegel zu versehen.
 (6) An der Wahl dürfen nur Wahlberechtigte teilnehmen, deren Namen in der richtig gestellten und abgeschlossenen Wahlliste (Gesamtwahlliste) enthalten sind.
@@ -287,25 +287,24 @@ Jede wahlwerbende Gruppe, deren Wahlvorschlag zugelassen wurde, ist befugt, der 
 (3) Das Wahlergebnis ist von der oder dem Vorsitzenden durch Anschlag an der Amtstafel der Gemeinde, in der das Genossenschaftsjagdgebiet liegt, bei einem gemeinschaftlichen Genossenschaftsjagdgebiet in jenen Gemeinden, auf deren Gebiet sich das gemeinschaftliche Genossenschaftsjagdgebiet erstreckt, zu verlautbaren.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG40005076","since":"2005-02-01"} -->
+<!-- {"label":"§ 29","id":"LBG40017654","since":"2016-02-01","amended_by":"LGBl. Nr. 3/2016"} -->
 
 **§ 29**
 **Anfechtung**
 (1) Das Wahlergebnis kann von den zustellungsbevollmächtigten Vertreterinnen oder Vertretern jedes Wahlvorschlages sowie von jedem wahlberechtigten Mitglied der Jagdgenossenschaft sowohl wegen behaupteter Unrichtigkeit der Ermittlung, als auch wegen angeblich gesetzwidriger Vorgänge im Wahlverfahren, die auf das Ergebnis von Einfluss waren, angefochten werden.
 (2) Die Beschwerden sind innerhalb von zwei Wochen nach Verlautbarung des Wahlergebnisses bei der Bürgermeisterin oder dem Bürgermeister schriftlich einzubringen. Über die Beschwerde entscheidet die Bezirksverwaltungsbehörde, in den Städten mit eigenem Statut die Landesregierung.
-(3) Gegen die Entscheidung der Bezirksverwaltungsbehörde ist innerhalb von zwei Wochen die Berufung an die Landesregierung zulässig. Die Berufung ist bei der Bezirksverwaltungsbehörde einzubringen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG40005077","since":"2005-02-01"} -->
+<!-- {"label":"§ 30","id":"LBG40017655","since":"2016-02-01","amended_by":"LGBl. Nr. 3/2016"} -->
 
 **§ 30**
 **Ausschreibung einer neuen Wahl**
 (1) Binnen vier Wochen nach dem Eintritt der Rechtskraft des Bescheides, mit welchem die Wahl eines Jagdausschusses als ungültig erklärt wurde, hat die Bürgermeisterin oder der Bürgermeister eine neue Wahl des Jagdausschusses auszuschreiben.
-(2) Ist eine Person als Mitglied oder Ersatzmitglied des Jagdausschusses gewählt worden, die zur Zeit der Wahl nicht wählbar war, so hat die Bezirksverwaltungsbehörde die Wahl dieses Mitgliedes (Ersatzmitgliedes) auch dann, wenn diese nicht angefochten wurde, für ungültig zu erklären. Gegen diesen Bescheid steht den betroffenen Personen binnen zwei Wochen nach Zustellung die Berufung an die Landesregierung offen.
+(2) Ist eine Person als Mitglied oder Ersatzmitglied des Jagdausschusses gewählt worden, die zur Zeit der Wahl nicht wählbar war, so hat die Bezirksverwaltungsbehörde die Wahl dieses Mitgliedes (Ersatzmitgliedes) auch dann, wenn diese nicht angefochten wurde, für ungültig zu erklären.
 (3) Betrifft der im Abs. 2 bezogene Fall die Wahl des Jagdausschusses für ein in dem Gebiet einer Stadt mit eigenem Statut gelegenes Genossenschaftsjagdgebiet, so stehen die in diesem Absatz bezeichneten amtswegigen Verfügungen der Landesregierung zu.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40005078","since":"2005-02-01"} -->
+<!-- {"label":"§ 31","id":"LBG40017656","since":"2016-02-01","amended_by":"LGBl. Nr. 3/2016"} -->
 
 **§ 31**
 **Wahl der Obfrau oder des Obmannes und deren oder dessen Stellvertretung des Jagdausschusses**
@@ -313,9 +312,9 @@ Jede wahlwerbende Gruppe, deren Wahlvorschlag zugelassen wurde, ist befugt, der 
 (2) Die Wahl der Obfrau oder des Obmannes und deren oder dessen Stellvertretung hat die Bürgermeisterin oder der Bürgermeister (Abs. 1) zu leiten. Die Wahl ist mit Stimmzetteln vorzunehmen. Leere Stimmzettel oder auf Namen von Personen lautende Stimmzettel, die nicht dem Jagdausschuss angehören, sind ungültig.
 (3) Zur Gültigkeit der Wahl der Obfrau oder des Obmannes und deren oder dessen Stellvertretung ist die Anwesenheit von wenigstens fünf Ausschussmitgliedern erforderlich. Sind weniger als fünf Ausschussmitglieder zur Wahl erschienen, so hat die Bürgermeisterin oder der Bürgermeister die Mitglieder des Jagdausschusses binnen vier Tagen neuerlich zur Wahl der Obfrau oder des Obmannes des Jagdausschusses und deren oder dessen Stellvertretung einzuberufen, welche sodann ohne Rücksicht auf die Zahl der Erschienenen gültig vollzogen wird. Zwischen dem Zeitpunkt der Einberufung und jenem der Sitzung darf jedoch ein Zeitraum von einer Woche nicht unterschritten werden.
 (4) Zuerst findet die Wahl der Obfrau oder des Obmannes des Jagdausschusses statt. Gewählt ist jenes Mitglied des Jagdausschusses, auf das die Mehrheit der abgegebenen gültigen Stimmen entfällt. Bei Stimmengleichheit entscheidet das Los. Das Los ist durch das an Jahren jüngste Mitglied des Jagdausschusses zu ziehen. Nach der Wahl der Obfrau oder des Obmannes des Jagdausschusses wird auf die gleiche Weise deren oder dessen Stellvertretung des Jagdausschusses gewählt.
-(5) Über Beschwerden gegen die Wahl der Obfrau oder des Obmannes des Jagdausschusses oder deren oder dessen Stellvertretung die binnen zwei Wochen nach der Wahl bei der Bürgermeisterin oder dem Bürgermeister schriftlich einzubringen sind, entscheidet die Bezirksverwaltungsbehörde. Gegen den Bescheid der Bezirksverwaltungsbehörde kann binnen zwei Wochen nach Zustellung die Berufung an die Landesregierung eingebracht werden. Die Berufung ist bei der Bezirksverwaltungsbehörde einzubringen. Die Anfechtung der Wahl hat keine aufschiebende Wirkung.
+(5) Über Beschwerden gegen die Wahl der Obfrau oder des Obmannes des Jagdausschusses oder deren oder dessen Stellvertretung die binnen zwei Wochen nach der Wahl bei der Bürgermeisterin oder dem Bürgermeister schriftlich einzubringen sind, entscheidet die Bezirksverwaltungsbehörde. Die Anfechtung der Wahl hat keine aufschiebende Wirkung.
 (6) Werden Beschwerden gegen die Wahl der Obfrau oder des Obmannes eines Jagdausschusses oder deren oder dessen Stellvertretung für ein in dem Gebiet einer Stadt mit eigenem Statut gelegenes Genossenschaftsjagdgebiet eingebracht, so hat die Bürgermeisterin oder der Bürgermeister dieser Stadt die Beschwerden unter Anschluss aller gegenständlichen Amtsschriften der Landesregierung zur Entscheidung vorzulegen, die hierüber entscheidet.
-(7) Beschwerden gegen die Wahl der Obfrau oder des Obmannes eines Jagdausschusses oder deren oder dessen Stellvertretung sowie Berufungen gegen den auf Grund einer solchen Beschwerde ergangenen Bescheid der Bezirksverwaltungsbehörde können nur von den Mitgliedern des Jagdausschusses eingebracht werden. Eine Anfechtung der Wahl ist sowohl wegen behaupteter Unrichtigkeit der Ermittlung, als auch wegen angeblicher gesetzwidriger Vorgänge im Wahlverfahren, die auf das Ergebnis von Einfluss waren, zulässig.
+(7) Beschwerden gegen die Wahl der Obfrau oder des Obmannes eines Jagdausschusses oder deren oder dessen Stellvertretung sowie Beschwerden gegen den auf Grund einer solchen Beschwerde ergangenen Bescheid der Bezirksverwaltungsbehörde können nur von den Mitgliedern des Jagdausschusses eingebracht werden. Eine Anfechtung der Wahl ist sowohl wegen behaupteter Unrichtigkeit der Ermittlung, als auch wegen angeblicher gesetzwidriger Vorgänge im Wahlverfahren, die auf das Ergebnis von Einfluss waren, zulässig.
 
 ## § 32
 <!-- {"label":"§ 32","id":"LBG40005079","since":"2005-02-01"} -->
@@ -397,14 +396,14 @@ Die Prüfung zum Nachweis der jagdlichen Eignung bei erstmaliger Bewerbung um ei
 (4) Für Ansuchen um Zulassung zur Prüfung kann das Formular nach dem Muster der Anlage 17 verwendet werden.
 
 ## § 41
-<!-- {"label":"§ 41","id":"LBG40005088","since":"2005-02-01"} -->
+<!-- {"label":"§ 41","id":"LBG40017657","since":"2016-02-01","amended_by":"LGBl. Nr. 3/2016"} -->
 
 **§ 41**
 **Ansuchen um Zulassung zur Prüfung**
 Dem Ansuchen um Zulassung zur Prüfung sind anzuschließen:
 - 1. Meldezettel;
 - 2. Geburtsurkunde;
-- 3. ärztliche Bescheinigung darüber, dass der Prüfungswerber nicht durch ein körperliches Gebrechen unfähig ist, mit einer Jagdwaffe sachgemäß umzugehen, und nicht an einer psychischen Krankheit leidet oder geistig behindert ist;
+- 3. ärztliche Bescheinigung darüber, dass der Prüfungswerber nicht durch eine körperliche Behinderung unfähig ist, mit einer Jagdwaffe sachgemäß umzugehen, und nicht an einer psychischen Krankheit leidet oder geistig behindert ist;
 - 4. Strafregisterbescheinigung;
 - 5. Bestätigung über den Besuch eines Erste-Hilfe-Kurses oder Nachweis, dass die Person bereits auf Grund einer beruflichen Ausbildung ausreichende Kenntnisse in Erster Hilfe hat.
 
@@ -770,7 +769,7 @@ Die im § 73 Abs. 1 genannte Bescheinigung wird ersetzt durch:
 - 13. eine Bescheinigung des Johanniterordens über die Teilnahme an einem Kurs in Erste Hilfe.
 
 ## § 76
-<!-- {"label":"§ 76","id":"LBG40007607","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
+<!-- {"label":"§ 76","id":"LBG40017658","since":"2016-02-01","amended_by":"LGBl. Nr. 3/2016"} -->
 
 **8. Abschnitt**
 **Schonvorschriften**
@@ -795,7 +794,6 @@ Die im § 73 Abs. 1 genannte Bescheinigung wird ersetzt durch:
 | g) | Feldhase | vom 1. Jänner bis 30. September |
 | h) | Baum- oder Edelmarder | vom 1. April bis 30. Juni |
 | i) | Dachs | vom 16. März bis 31. Mai |
-| j) | Steppeniltis | vom 16. März bis 31. Mai |
 | 2. | Federwild: |
 | a) | Rebhuhn | vom 1. Dezember bis 15. September |
 | b) | Fasane: |
@@ -809,7 +807,7 @@ Die im § 73 Abs. 1 genannte Bescheinigung wird ersetzt durch:
 | Ringel- und Türkentaube | vom 16. April bis 30. Juni |
 | Turteltaube | vom 1. November bis 30. Juni |
 | f) | Schnepfen: |
-| Waldschnepfe | vom 1. Jänner bis 28. Feber und vom 16. April bis 30. September |
+| Waldschnepfe | vom 1. Jänner bis 30. September |
 | Bekassine | vom 1. Dezember bis 15. August |
 | g) | Wildgänse: |
 | Saatgans, Graugans, Kanadagans | vom 1. Feber bis 31. Juli |
@@ -834,16 +832,17 @@ Die im § 73 Abs. 1 genannte Bescheinigung wird ersetzt durch:
   - j) Altersklasse II: Widder im 2., 3. und 4. Lebensjahr.
 (3) Der Anfangs- und Schlusstag der Schonzeit wird in diese eingerechnet.
 (4) Außerhalb der Schonzeit darf die Jagd auf die im Abs. 1 angeführten Tiere im Rahmen der jagdgesetzlichen Vorschriften ausgeübt werden.
+(5) Als fiktiver Setztermin für alle Schalenwildarten mit Ausnahme von Schwarzwild gilt der 31. März. Das laufende Lebensjahr gilt zu diesem Termin als vollendet.
 
 ## § 77
-<!-- {"label":"§ 77","id":"LBG40010685","since":"2010-10-30","amended_by":"LGBl. Nr. 58/2010"} -->
+<!-- {"label":"§ 77","id":"LBG40017659","since":"2016-02-01","amended_by":"LGBl. Nr. 3/2016"} -->
 
 **§ 77**
 **Ganzjährig geschontes Wild; Wild, das keine Schonzeit genießt**
 (1) Folgende jagdbare Tiere dürfen während des ganzen Jahres weder verfolgt noch gefangen noch erlegt werden:
 - 1. Haarwild:
 Schalenwild
-  - a) Schwarzwild (führende Bache)
+  - a) Schwarzwild (säugende Bache; eine Bache gilt solange als säugend, solange sie gestreifte Frischlinge führt)
   - b) Elchwild
 Raubwild
   - c) Braunbär
@@ -854,6 +853,7 @@ Raubwild
 Rotwild
   - h) beidseitige Kronenhirsche der Altersklasse II (§ 76 Abs. 2 Z 1 lit. b)
   - i) Kronenspießer, Hochgabler, Spießer mit einer Stangenlänge von mehr als 1,5-facher Lauscherhöhe (ab 35 cm) im 2. Lebensjahr (Schmalspießer) sowie alle mehr als 8-endigen Hirsche der Altersklasse III (§ 76 Abs. 2 Z 1 lit. c)
+  - j) Steppeniltis
 - 2. Federwild:
   - a) Trappen
   - b) Auerwild
@@ -875,7 +875,7 @@ Rotwild
   - r) Elster
   - s) Doppelschnepfe
 (2) Keine Schonzeit genießen:
-- 1. Schwarzwild (ausgenommen führende Bache)
+- 1. Schwarzwild (ausgenommen säugende Bache)
 - 2. Wildkaninchen
 - 3. Waschbär
 - 4. Marderhund
@@ -984,11 +984,11 @@ Die Bezirksverwaltungsbehörde hat der Halterin oder dem Halter von Greifvögeln
 (4) Die oder der Jagdausübungsberechtigte hat zur Erstellung des Abschussplanes ausschließlich das in der Anlage 25 angeführte Muster zu verwenden und in jeder der fünf Ausfertigungen des Abschussplanes die Richtigkeit der darin enthaltenen Angaben durch eigenhändige Unterschrift zu bescheinigen.
 
 ## § 87
-<!-- {"label":"§ 87","id":"LBG40007608","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
+<!-- {"label":"§ 87","id":"LBG40017660","since":"2016-02-01","amended_by":"LGBl. Nr. 3/2016"} -->
 
 **§ 87**
 **Genehmigung des Abschussplanes**
-(1) Die Genehmigung des Abschussplanes ist in Anpassung an den gegebenen Wildstand, an den daraus zu erwartenden Zuwachs und unter Rücksichtnahme auf den für das betreffende Jagdgebiet anzustrebenden Wildstand zu erteilen. Bei den der Genehmigung zugrunde zu legenden Erwägungen sind insbesondere auch das im Jagdgebiet bestehende Geschlechterverhältnis sowie die dem Wildstand durch Wildseuchen, Naturkatastrophen oder sonstige Ursachen bereits zugefügten oder drohenden Verluste zu berücksichtigen. Ist auf Grund eines forstlichen, landwirtschaftlichen oder jagdfachlichen Gutachtens eine Anpassung des Wildstandes oder ein Ausgleich des Geschlechterverhältnisses notwendig, ist dafür ein mehrjähriger Zeitraum vorzusehen. Anzustreben ist ein Geschlechterverhältnis 1:1 und ein biologisch günstiger Altersklassenaufbau.
+(1) Die Genehmigung des Abschussplanes ist in Anpassung an den ermittelten Wildstand, an den daraus zu erwartenden Zuwachs und unter Rücksichtnahme auf den für das betreffende Jagdgebiet anzustrebenden Wildstand zu erteilen. Die Ermittlung des Wildstandes kann durch Zählung oder auch auf Grund von Rückschlüssen auf die erfolgten Abschüsse der letzten drei Jahre erfolgen. Bei den der Genehmigung zugrunde zu legenden Erwägungen sind insbesondere auch das im Jagdgebiet bestehende Geschlechterverhältnis sowie die dem Wildstand durch Wildseuchen, Naturkatastrophen oder sonstige Ursachen bereits zugefügten oder drohenden Verluste zu berücksichtigen. Ist auf Grund eines forstlichen, landwirtschaftlichen oder jagdfachlichen Gutachtens eine Anpassung des Wildstandes oder ein Ausgleich des Geschlechterverhältnisses notwendig, ist dafür ein mehrjähriger Zeitraum vorzusehen. Anzustreben ist ein Geschlechterverhältnis 1:1 und ein biologisch günstiger Altersklassenaufbau. Die Ermittlung des Wildstandes kann durch Zählung oder auch auf Grund von Rückschlüssen auf die erfolgten Abschüsse der letzten drei Jahre erfolgen.
 (2) Beim Rotwild gilt als kleinste Planungseinheit der Hegering. Auf einen allenfalls den Hegering überschreitenden Lebensraum des Rotwildes ist Bedacht zu nehmen.
 (3) Bei Vorliegen eines Geschlechterverhältnisses 1:1 und eines biologisch günstigen Altersklassenaufbaus sind bei Rotwild folgende Hundertsätze zu bewilligen:
 30 % Hirsche
@@ -1019,11 +1019,11 @@ Sind beim Rehwild diese Voraussetzungen nicht gegeben, so ist zur Herstellung ei
 (9) Die oder der Jagdausübungsberechtigte hat die genehmigten Abschusspläne in dem Jagdjahr, für das sie gültig sind, und im darauf folgenden Jagdjahr aufzubewahren und auf Verlangen der Bezirksverwaltungsbehörde zur Einsichtnahme vorzulegen.
 
 ## § 88
-<!-- {"label":"§ 88","id":"LBG40005135","since":"2005-02-01"} -->
+<!-- {"label":"§ 88","id":"LBG40017661","since":"2016-02-01","amended_by":"LGBl. Nr. 3/2016"} -->
 
 **§ 88**
 **Erfüllung des Abschussplanes**
-(1) Der Abschussplan ist in Zahl und Gliederung zu erfüllen (§ 90 Abs. 1 Bgld. Jagdgesetz 2004).
+(1) Der Abschussplan ist in Zahl und Gliederung zu erfüllen (§ 90 Abs. 1 Bgld. Jagdgesetz 2004). Jede Unterschreitung des Abschussplanes ist zu begründen und bei der Erstellung der darauf folgenden Abschusspläne zu berücksichtigen.
 (2) Verantwortlich für die Erfüllung des Abschussplanes ist die jagdausübungsberechtigte Person, der es auch obliegt, sowohl ihre Jagdaufseherinnen und Jagdaufseher, als auch ihre Jagdgäste dementsprechend zu unterrichten und anzuweisen.
 
 ## § 89
@@ -1545,15 +1545,16 @@ Der Landesjagdverband hat die aus der Jagdabgabe stammenden Mittel zur Erhaltung
 Antragstellerinnen und Antragsteller, die in Revieren Vorhaben nach § 122 planen, können mit Mitteln aus der Jagdabgabe unterstützt werden, wenn die Vorhaben beim Landesjagdverband eingebracht, diese von einer vom Vorstand nominierten, im Jagdwesen ausgebildeten Person positiv beurteilt wurden und die Antragstellerin oder der Antragsteller mindestens 20 % der erforderlichen Kosten trägt. Die Beschlussfassung erfolgt durch den Vorstand. Bei Projekten, die vom Vorstand wegen ihrer Bedeutung für die Jagd als Sonderprojekte anerkannt wurden, ist eine finanzielle Beteiligung der Antragstellerin oder des Antragstellers nicht erforderlich.
 
 ## § 124
-<!-- {"label":"§ 124","id":"LBG40007619","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
+<!-- {"label":"§ 124","id":"LBG40017662","since":"2016-02-01","amended_by":"LGBl. Nr. 3/2016"} -->
 
 **20. Abschnitt**
 **Schlussbestimmungen**
 **§ 124**
-**In-Kraft-Treten; Außer Kraft treten**
+**Inkrafttreten, Außerkrafttreten**
 (1) Diese Verordnung tritt mit 1. Feber 2005 in Kraft.
-(2) Mit dem In-Kraft-Treten dieser Verordnung tritt die Burgenländische Jagdverordnung, LGBl. Nr. 24/1989, zuletzt geändert durch die Verordnung LGBl. Nr. 83/2002, außer Kraft.
+(2) Mit dem Inkrafttreten dieser Verordnung tritt die Burgenländische Jagdverordnung, LGBl. Nr. 24/1989, zuletzt geändert durch die Verordnung LGBl. Nr. 83/2002, außer Kraft.
 (3) Die Änderungen der Verordnung in der Fassung der Novelle LGBl. Nr. 7/2007 treten mit 1. Februar 2007 in Kraft.
+(4) Der Eintrag im Inhaltsverzeichnis zu § 124, § 15 Abs. 3, § 30 Abs. 2, § 31 Abs. 5 und 7, §§ 41, 76 Abs. 1 und 5, § 77 Abs. 1 und 2, § 87 Abs. 1, § 88 Abs. 1, die Überschrift zu § 124 und § 124 Abs. 2 treten mit 1. Februar 2016 in Kraft, gleichzeitig entfällt § 29 Abs. 3.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40013886","since":"2006-01-18","amended_by":"LGBl. Nr. 2/2006"} -->
