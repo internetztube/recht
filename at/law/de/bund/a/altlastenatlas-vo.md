@@ -339,7 +339,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 1.1.2014 |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40170539","since":"2015-07-01","amended_by":"BGBl. II Nr. 110/2015"} -->
+<!-- {"label":"Anl. 3","id":"NOR40178915","since":"2016-02-01","amended_by":"BGBl. II Nr. 12/2016"} -->
 
 **Anhang 3**
 | Niederösterreich |
@@ -821,8 +821,8 @@ language_status: "official"
 | Grundstücksnummern: | 199/9 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 1.11.2006 |
-| Prioritätenklasse: | 2 |
-| Datum der Prioritätenklassifizierung: | 1.11.2006 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 1.2.2016 |
 | ALTLAST N60: Lackfabrik Eisenstädter – Teilbereich Ost |
 | Bezirk: | Mödling |
 | Gemeinde: | Vösendorf |
@@ -939,7 +939,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 15.2.2015 |
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40170540","since":"2015-07-01","amended_by":"BGBl. II Nr. 110/2015"} -->
+<!-- {"label":"Anl. 4","id":"NOR40178916","since":"2016-02-01","amended_by":"BGBl. II Nr. 12/2016"} -->
 
 **Anhang 4**
 | Oberösterreich |
@@ -1369,18 +1369,18 @@ language_status: "official"
 | Bezirk: | Braunau am Inn |
 | Gemeinde: | Lengau |
 | Katastralgemeinde: | Krenwald (40114) |
-| Grundstücksnummern: | 470/1, 523/5, 604/3, 956, 985/4, 986/7 |
+| Grundstücksnummern: | 470/1, 470/28, 523/5, 604/3, 956, 986/7 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 21.8.2001 |
-| Prioritätenklasse: | 3 |
-| Datum der Prioritätenklassifizierung: | 15.9.2004 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 1.2.2016 |
 | ALTLAST O51: Hausmülldeponie Hollaberergraben |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Linz Linz Lustenau (45204) 658/1, 658/2, 658/4, 658/5, 658/6, 691/1, 979/1, 979/2, 1450/3, 1462/4, 1464/1, 1464/6, 1464/7, 1464/8, 1464/14, 1464/15, 1464/16, 1465/1 |
 | Art der Altlast: | Altablagerung |
 | Datum der Altlastausweisung: | 8.10.2001 |
 | Prioritätenklasse: | 2 |
 | Datum der Prioritätenklassifizierung: | 15.3.2010 |
-| ALTLAST 052: (Anm.: aufgehoben durch BGBl. II Nr. 73/2006) |
+| (Anm.: ALTLAST 052 aufgehoben durch BGBl. II Nr. 73/2006) |
 | ALTLAST O53: Deponie Gusswerkstraße |
 | Bezirk: | Steyr-Stadt |
 | Gemeinde: | Steyr |
@@ -1550,11 +1550,11 @@ language_status: "official"
 | Bezirk: | Urfahr-Umgebung |
 | Gemeinde: | Gallneukirchen |
 | Katastralgemeinde: | Gallneukirchen (45624) |
-| Grundstücksnummern: | 120/3 |
+| Grundstücksnummern: | 120/3, .312, 1564 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 1.11.2006 |
-| Prioritätenklasse: | 1 |
-| Datum der Prioritätenklassifizierung: | 1.11.2006 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 1.2.2016 |
 | ALTLAST O74: Klärschlammteiche Regionalkläranlage Asten |
 | Bezirk: | Linz-Land |
 | Gemeinde: | Asten |
@@ -1925,7 +1925,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 15.2.2015 |
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40143198","since":"2012-11-01","amended_by":"BGBl. II Nr. 360/2012"} -->
+<!-- {"label":"Anl. 7","id":"NOR40178917","since":"2016-02-01","amended_by":"BGBl. II Nr. 12/2016"} -->
 
 **Anhang 7**
 **Tirol**
@@ -2029,6 +2029,15 @@ language_status: "official"
 | Datum der Altlastausweisung: | 10.4.2009 |
 | Prioritätenklasse: | 3 |
 | Datum der Prioritätenklassifizierung: | 10.4.2009 |
+| ALTLAST T17: Pochergraben Schwaz |
+| Bezirk: | Schwaz |
+| Gemeinde: | Schwaz, Buch in Tirol |
+| Katastralgemeinde: | Schwaz (87007) |
+| Grundstücksnummern: Kastastralgemeinde: Grundstücksnummern: | 1030/1, 1030/3, 1030/5, 1031, 1033/8, 1033/9, 1043, 1044, 1047, 1048, 1053, 1055/1, 1055/2, 1055/3, 1055/5, 1055/6, 1055/7, 1055/8, 1055/9, 1055/10, 1055/11, 1055/12, 1055/13, 1062/1, 1062/7, 1066/1, 1066/2, 1067/1, 1067/2, 1067/3, 1067/4, 1067/5, 1067/6, 1078, 1120, 1122/1, 1122/2, 373/1, 2380, 2381, 2382 Buch (87002) 2, 7/2, 7/4, 14/1, 14/2, 15, 16/1, 16/2, 17, 21/1, 21/2, 71, 72, 79/1, 80/2, 81/2, 82/3, 83/1, 83/2, 1207, 1208/1, 1208/2, 1299, 1305 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 1.2.2016 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 1.2.2016 |
 
 ## Anl. 8
 <!-- {"label":"Anl. 8","id":"NOR40164049","since":"2014-07-25","amended_by":"BGBl. II Nr. 188/2014"} -->
@@ -2055,7 +2064,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 1.8.2014 |
 
 ## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR40170541","since":"2015-07-01","amended_by":"BGBl. II Nr. 110/2015"} -->
+<!-- {"label":"Anl. 9","id":"NOR40178918","since":"2016-02-01","amended_by":"BGBl. II Nr. 12/2016"} -->
 
 **Anhang 9**
 | Wien |
@@ -2098,12 +2107,11 @@ language_status: "official"
 | Prioritätenklasse: | gesichert |
 | Datum der Prioritätenklassifizierung: | 1.11.2012 |
 | ALTLAST W7: SHELL – Pilzgasse |
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Floridsdorf Wien, Floridsdorf Donaufeld (1603) 95, 96, 97, 98, 1422/3, 1422/4, 1428/3, 1428/6, 1428/7, 1428/8, 1428/9, 1428/10, 1461/6, 1461/7, 1461/8, 1461/9, 1461/10, 1461/11, 1461/12, 1461/13, 1461/14, 1461/15, 1461/16, 1461/17, 1461/18, 1461/19, 1461/20, 1461/21, 1461/26, 1461/27, 1461/32, 1461/33, 1461/36, 1461/37, 1500/1, 1500/14, 1500/15, 1542/1, 1595, 1598 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Floridsdorf Wien, Floridsdorf Donaufeld (1603) 105/6, 1320/25, 1331/1, 1331/2, 1333/1, 1346/1, 1346/3, 1404, 1405/1, 1406/5, 1418/3, 1418/4, 1422/3, 1422/4, 1428/3, 1428/6, 1428/7, 1428/8, 1428/9, 1428/10, 1461/7, 1461/8, 1461/9, 1461/10, 1461/11, 1461/12, 1461/13, 1461/14, 1461/15, 1461/16, 1461/18, 1461/19, 1461/20, 1461/21, 1461/26, 1461/27, 1461/32, 1461/33, 1461/37, 1500/1, 1542/1, 1595, 1596/1, 1596/3, 1598 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 6.3.1990 |
-| Prioritätenklasse: | 1 |
-| Datum der Prioritätenklassifizierung: | 5.7.1990 |
-| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 84, 88, 89, 90/1, 90/2, 92, 93, 1428/1, 1428/2, 1428/4, 1428/5 wurden gestrichen, die Grundstücksnummern 1428/9, 1428/10, 1461/19, 1461/20, 1461/21, 1461/26, 1461/27, 1461/32, 1461/33, 1461/36, 1461/37, 1542/1, 1595, 1598 wurden ergänzt. |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 1.2.2016 |
 | ALTLAST W8: Siebenhirten |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Liesing Wien, Liesing Liesing (01805) 144/2, 156/1, 162/1, 162/6, 162/7, 162/8, 164/2, 164/4, 164/5, 164/6, 164/8, 164/9, 219/6, 232, 233, 234, 235, 236, 239, 245/1, 245/3, 246, 247/2, 248/1, 249/1, 249/2, 249/4, 249/5, 249/6, 249/7, 249/8, 249/9, 249/10, 249/11, 249/14, 249/15, 249/16, 249/21, 249/23, 249/24, 249/25, 249/26, 249/27, 249/30, 249/31, 249/32, 249/33, 249/34, 249/35, 249/38, 249/39, 249/41, 249/46, 249/47, 249/48, 249/49, 249/50, 249/51, 249/52, 254/1, 254/2, 254/3, 255/3, 256/4, 256/5, 256/6, 256/7, 256/8, 275/2, 275/3, 655/3, 655/7, 655/8, 656/2, 656/3, 661/1, 661/4, 662/1, 662/4, 662/5, 662/6, 662/10, 662/11, 662/13, 662/14, 668/2, 670, 674, 682/1, 682/9 |
 | Katastralgemeinde: Grundstücksnummern: | Atzgersdorf (01801) 414/3, 1145/1 |
@@ -2234,3 +2242,9 @@ language_status: "official"
 | Datum der Altlastausweisung: | 15.2.2015 |
 | Prioritätenklasse: | 3 |
 | Datum der Prioritätenklassifizierung: | 15.2.2015 |
+| ALTLAST W28: Frachtenbahnhof Penzing – Umschlagplatz Kunststoffchemie |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummer: Katastralgemeinde: Grundstrücksnummer: | Penzing Wien, Penzing Penzing (01210) 555/6 Unterbaumgarten (01214) 279/1 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 1.2.2016 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 1.2.2016 |
