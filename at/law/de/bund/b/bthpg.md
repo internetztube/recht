@@ -614,13 +614,13 @@ beim Ausmaß des Ruhegenusses zu veranschlagen. Ausschließlich durch arbeitsfre
 § 18m. § 5b Abs. 2a gilt auch für Personen, die am 30. Juni 2007 Anspruch auf wiederkehrende Leistungen nach diesem Bundesgesetz haben.
 
 ## § 18n
-<!-- {"label":"§ 18n","id":"NOR40172008","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 18n","id":"NOR40220095","since":"2016-02-01","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Versetzung in den Ruhestand von nach 1953 geborenen Bundestheaterbediensteten mit langer beitragsgedeckter Gesamtdienstzeit**
 § 18n. (1) § 2b Abs. 1 und 2 Z 3 ist – auch nach seinem Außerkrafttreten – auf nach dem 31. Dezember 1953 geborene Bundestheaterbedienstete weiterhin mit der Maßgabe anzuwenden, dass eine Versetzung in den Ruhestand auf Antrag oder von Amts wegen frühestens mit Ablauf des Monats erfolgen kann, in dem die oder der Bundestheaterbedienstete ihr oder sein 62. Lebensjahr vollendet, wenn sie oder er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine beitragsgedeckte Gesamtdienstzeit von 42 Jahren aufweist.
 (2) Zur beitragsgedeckten Gesamtdienstzeit im Sinne des Abs. 1 zählen
 - 1. die anrechenbare Dienstzeit nach § 7 Abs. 1 Z 1 und Abs. 2 bis 6,
-- 2. bedingt oder unbedingt als Ruhegenussvordienstzeiten angerechnete Zeiten einer Erwerbstätigkeit, für die ein Überweisungsbetrag nach § 308 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, nach § 172 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder nach § 164 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, in Höhe von 7% der Berechnungsgrundlage nach § 308 Abs. 6 ASVG, § 172 Abs. 6 GSVG oder § 164 Abs. 6 BSVG zu leisten war oder ist oder für die die oder der Bundestheaterbedienstete einen besonderen Pensionsbeitrag geleistet oder noch zu leisten hat,
+- 2. bedingt oder unbedingt als Ruhegenussvordienstzeiten angerechnete Zeiten einer Erwerbstätigkeit, für die ein Überweisungsbetrag nach § 308 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, nach § 172 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder nach § 164 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, in Höhe von mindestens 7% der Berechnungsgrundlage nach § 308 Abs. 6 ASVG, § 172 Abs. 6 GSVG oder § 164 Abs. 6 BSVG zu leisten war oder ist oder für die die oder der Bundestheaterbedienstete einen besonderen Pensionsbeitrag geleistet oder noch zu leisten hat,
 - 3. Zeiten des Präsenz- oder Zivildienstes bis zum Höchstausmaß von 30 Monaten,
 - 4. Zeiten der Beschäftigung als Komparse, Statist, Kleindarsteller, Orchestersubstitut oder Zusatzchorsänger bei den Österreichischen Bundestheatern,
 - 5. Zeiten der Kindererziehung im Sinne der §§ 8 Abs. 1 Z 2 lit. g bzw. 227a ASVG, soweit sich diese Zeiten nicht mit Zeiten nach Z 1 bis 3 und 6 decken, bis zum Höchstausmaß von 60 Monaten; dieses Höchstausmaß verkürzt sich um beitragsfrei zur ruhegenussfähigen Bundesdienstzeit zählende Zeiten einer Karenz nach dem MSchG oder dem VKG oder entsprechenden Bestimmungen,
