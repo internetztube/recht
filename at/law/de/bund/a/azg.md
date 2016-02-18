@@ -906,7 +906,7 @@ sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unt
 zu bestrafen.
 (7) Arbeitgeber, die den Bestimmungen
 - 1. des § 18e Abs. 2,
-- 2. des Abschnittes Q der EU-OPS einschließlich österreichischer Durchführungsvorschriften, oder
+- 2. der EU-Teilabschnitte FTL oder Q einschließlich österreichischer Durchführungsvorschriften, oder
 - 3. der Anhänge 1 und 2 der AOCV 2008 einschließlich österreichischer Durchführungsvorschriften
 zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 218 Euro bis 2 180 Euro, im Wiederholungsfall von 360 Euro bis 3 600 Euro, zu bestrafen.
 (8) Auch Verstöße gegen die Aufzeichnungspflichten gemäß § 18b Abs. 2, § 18c Abs. 2 sowie § 26 Abs. 1 bis 5 sind hinsichtlich jedes einzelnen Arbeitnehmers gesondert zu bestrafen, wenn durch das Fehlen der Aufzeichnungen die Feststellung der tatsächlich geleisteten Arbeitszeit unmöglich oder unzumutbar wird.
