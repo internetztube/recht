@@ -547,21 +547,25 @@ auch wenn sie kurzfristig andere Tätigkeiten ausüben.
 § 18d. Für Arbeitnehmer gemäß § 18 Abs. 1 Z 6 kann durch Kollektivvertrag zugelassen werden, dass die gemäß § 12 zustehende tägliche Ruhezeit auf mindestens zehn Stunden verkürzt wird, wenn in der unmittelbar auf diese verkürzte Ruhezeit folgenden Arbeitszeit spätestens nach sechs Stunden neben der Ruhepause gemäß § 11 zusätzlich eine Ruhepause von 30 Minuten gewährt wird. § 12 Abs. 2 bleibt unberührt.
 
 ## § 18e
-<!-- {"label":"§ 18e","id":"NOR40101161","since":"2008-07-16","amended_by":"BGBl. I Nr. 124/2008"} -->
+<!-- {"label":"§ 18e","id":"NOR40177201","since":"2016-02-18","amended_by":"BGBl. I Nr. 152/2015"} -->
 
 **Fliegendes Personal**
 § 18e. (1) Soweit in diesem Bundesgesetz
-- 1. auf die EU-OPS verwiesen wird, ist dies ein Verweis auf Anhang III der Verordnung (EG) Nr. 3922/91 des Rates vom 16. Dezember 1991 zur Harmonisierung der technischen Vorschriften und der Verwaltungsverfahren in der Zivilluftfahrt, ABl. Nr. 373 vom 31.12.1991, S. 4, in der jeweils geltenden Fassung;
+- 1. auf den EU-Teilabschnitt FTL verwiesen wird, ist dies ein Verweis auf den Teilabschnitt FTL im Anhang III der Verordnung (EU) Nr. 965/2012 zur Festlegung technischer Vorschriften und von Verwaltungsverfahren in Bezug auf den Flugbetrieb gemäß der Verordnung (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates, ABl. Nr. L 296 vom 25.10.2012, S. 1, in der jeweils geltenden Fassung;
+- 1a. auf den EU-Teilabschnitt Q verwiesen wird, ist dies ein Verweis auf den Teilabschnitt Q im Anhang III der Verordnung (EG) Nr. 3922/91 des Rates vom 16. Dezember 1991 zur Harmonisierung der technischen Vorschriften und der Verwaltungsverfahren in der Zivilluftfahrt, ABl. Nr. L 373 vom 31.12.1991, S. 4, in der jeweils geltenden Fassung;
 - 2. auf die AOCV 2008 verwiesen wird, ist dies ein Verweis auf die Verordnung des Bundesministers für Verkehr, Innovation und Technologie betreffend die Voraussetzungen für die Erteilung des Luftverkehrsbetreiberzeugnisses (AOCV 2008), BGBl. II Nr. 254/2008, in der jeweils geltenden Fassung;
 - 3. der Begriff „Blockzeit“ verwendet wird, bezeichnet dies die Zeit zwischen der ersten Bewegung eines Luftfahrzeugs aus seiner Parkposition zum Zweck des Startens bis zum Stillstand an der zugewiesenen Parkposition und bis alle Triebwerke abgestellt sind;
 - 4. der Begriff „Blockzeit“ für Hubschrauber verwendet wird, bezeichnet dies die Zeit vom Beginn des Drehens der Rotoren zum Zweck des Startens bis zum Stillstand.
 (2) Für das fliegende Personal von Luftfahrtunternehmen sind der Abschnitt 2, mit Ausnahme des § 2, und der Abschnitt 3 sowie die §§ 12a Abs. 4 bis 6, 20a und 20b nicht anzuwenden. Für diese Arbeitnehmer darf
-- 1. die Blockzeit 900 Stunden pro Jahr und
-- 2. die Jahresarbeitszeit 2000 Stunden
+- 1. die Blockzeit 900 Stunden pro Kalenderjahr und
+- 2. die Arbeitszeit pro Kalenderjahr 2 000 Stunden
 nicht überschreiten. Die Jahresarbeitszeit ist möglichst gleichmäßig zu verteilen. Die Organisation des Arbeitsrhythmus durch den Arbeitgeber hat den allgemeinen Grundsatz zu berücksichtigen, dass die Arbeit dem Arbeitnehmer angepasst sein muss.
-(3) Für Arbeitnehmer, die unter den Geltungsbereich der EU-OPS fallen, sind überdies die Bestimmungen des Abschnittes Q der EU-OPS einschließlich österreichischer Durchführungsvorschriften anzuwenden.
-(4) Für Arbeitnehmer, die nicht unter den Geltungsbereich der EU-OPS fallen, sind überdies die Anhänge 1 und 2 der AOCV 2008 einschließlich österreichischer Durchführungsvorschriften anzuwenden.
-(5) § 26 gilt unbeschadet der in der EU-OPS oder in der AOCV 2008 vorgesehenen Aufzeichnungspflichten.
+(3) Für das fliegende Personal von Luftfahrtunternehmen sind überdies folgende Bestimmungen anzuwenden:
+- 1. bei Flügen gemäß Art. 8 Z 1 der Verordnung (EU) Nr. 965/2012 der EU-Teilabschnitt FTL,
+- 2. bei Flügen gemäß Art. 8 Z 2 der Verordnung (EU) Nr. 965/2012 der EU-Teilabschnitt Q,
+- 3. bei allen anderen Flügen die Anhänge 1 und 2 der AOCV 2008
+jeweils einschließlich österreichischer Durchführungsvorschriften.
+(4) § 26 gilt unbeschadet der in den EU-Teilabschnitten FTL oder Q oder in der AOCV 2008 vorgesehenen Aufzeichnungspflichten.
 
 ## § 18f
 <!-- {"label":"§ 18f","id":"NOR40101163","since":"2008-07-16","amended_by":"BGBl. I Nr. 124/2008"} -->
@@ -790,7 +794,7 @@ Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 § 23. Wenn es das öffentliche Interesse infolge besonders schwerwiegender Umstände erfordert, können durch Verordnung für einzelne Arten oder Gruppen von Betrieben Ausnahmen von den Bestimmungen der §§ 3, 4, 9, 11, 12, 12a Abs. 4 bis 6, 13b bis 15e, 16, 18, 18a, 18b Abs. 1, 18c Abs. 1, 18d, 18e sowie 18g bis 18i zugelassen oder abweichende Regelungen hinsichtlich der Dauer der Ruhepausen getroffen werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40101172","since":"2008-07-16","amended_by":"BGBl. I Nr. 124/2008"} -->
+<!-- {"label":"§ 24","id":"NOR40177205","since":"2016-02-18","amended_by":"BGBl. I Nr. 152/2015"} -->
 
 **ABSCHNITT 8**
 **Gemeinsame Vorschriften**
@@ -800,7 +804,7 @@ Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 - 2. der auf Grund dieses Bundesgesetzes erlassenen Verordnungen oder Regierungsübereinkommen,
 - 3. der Verordnung (EG) Nr. 561/2006,
 - 4. der Verordnung (EWG) Nr. 3821/85,
-- 5. des Abschnittes Q der EU-OPS oder
+- 5. der EU-Teilabschnitte FTL oder Q oder
 - 6. der Anhänge 1 und 2 der AOCV 2008
 aufzulegen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen.
 
@@ -845,7 +849,7 @@ aufzulegen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Abl
 (3) Meldungen nach § 7 Abs. 4 und § 20 Abs. 2 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40180125","since":"2016-01-01","amended_by":"BGBl. I Nr. 152/2015"} -->
+<!-- {"label":"§ 28","id":"NOR40180126","since":"2016-02-18","amended_by":"BGBl. I Nr. 152/2015"} -->
 
 **Strafbestimmungen**
 § 28. (1) Arbeitgeber, die

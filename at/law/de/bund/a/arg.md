@@ -254,7 +254,7 @@ notwendig sind. In den Fällen der Z 1, 4 und 5 ist die Beschäftigung von Arbei
 (2) Für den Verkauf des Sortiments von Zollfreiläden auf Flughäfen dürfen Arbeitnehmer auch während der Wochenend- und Feiertagsruhe beschäftigt werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40101186","since":"2008-07-16","amended_by":"BGBl. I Nr. 124/2008"} -->
+<!-- {"label":"§ 19","id":"NOR40177211","since":"2016-02-18","amended_by":"BGBl. I Nr. 152/2015"} -->
 
 **5. ABSCHNITT**
 **Sonderbestimmungen**
@@ -275,10 +275,13 @@ kann durch Kollektivvertrag die wöchentliche Ruhezeit und die Ruhezeit an Feier
 - 2. Die Lage der Ersatzruhe kann abweichend von § 6 festgelegt werden.
 - 3. In Fällen des besonderen Bedarfes kann zur Aufrechterhaltung des Verkehrs durch Betriebe im Sinne des Abs. 1 eine finanzielle Abgeltung der Ersatzruhe vorgesehen werden.
 (3) In Betrieben von Gebietskörperschaften können dienstrechtliche Vorschriften, die den wesentlichen Inhalt des Arbeitsverhältnisses zwingend festlegen, Regelungen im Sinne der Abs. 1 und 2 treffen.
-(3a) Soweit in diesem Bundesgesetz auf die EU-OPS verwiesen wird, ist dies ein Verweis auf Anhang III der Verordnung (EG) Nr. 3922/91 des Rates vom 16. Dezember 1991 zur Harmonisierung der technischen Vorschriften und der Verwaltungsverfahren in der Zivilluftfahrt, ABl. Nr. 373 vom 31.12.1991, S. 4, in der jeweils geltenden Fassung.
-(4) Arbeitnehmern, die im Rahmen des fliegenden Personals von Luftfahrtunternehmen beschäftigt werden, sind zu gewähren:
-- 1. sofern sie unter den Geltungsbereich der EU-OPS fallen, mindestens wöchentliche Ruhezeiten im Sinne der Bestimmungen des Abschnittes Q der EU-OPS einschließlich österreichischer Durchführungsvorschriften,
-- 2. im Übrigen jedoch in einem Durchrechnungszeitraum von einem Jahr pro Kalendermonat durchschnittlich mindestens acht, in jedem Monat jedoch mindestens sieben arbeitsfreie Kalendertage am Wohnsitzort. Arbeitsfreie Kalendertage sind den Arbeitnehmern zehn Tage im Voraus bekannt zu geben. Fallen diese in eine wöchentliche Ruhezeit, sind sie anzurechnen.
+(3a) Soweit in diesem Bundesgesetz
+- 1. auf den EU-Teilabschnitt FTL verwiesen wird, ist dies ein Verweis auf den Teilabschnitt FTL im Anhang III der Verordnung (EU) Nr. 965/2012, zur Festlegung technischer Vorschriften und von Verwaltungsverfahren in Bezug auf den Flugbetrieb gemäß der Verordnung (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates, ABl. Nr. L 296 vom 25.10.2012, S. 1, in der jeweils geltenden Fassung;
+- 2. auf den EU-Teilabschnitt Q verwiesen wird, ist dies ein Verweis auf den Teilabschnitt Q im Anhang III der Verordnung (EG) Nr. 3922/91 des Rates vom 16. Dezember 1991 zur Harmonisierung der technischen Vorschriften und der Verwaltungsverfahren in der Zivilluftfahrt, ABl. Nr. L 373 vom 31.12.1991, S. 4, in der jeweils geltenden Fassung.
+(4) Dem fliegenden Personal von Luftfahrtunternehmen sind zu gewähren:
+- 1. bei Flügen gemäß Art. 8 Z 1 der Verordnung (EU) Nr. 965/2012 mindestens wöchentliche Ruhezeiten im Sinne der Bestimmungen des EU-Teilabschnittes FTL einschließlich österreichischer Durchführungsvorschriften,
+- 2. bei Flügen gemäß Art. 8 Z 2 der Verordnung (EU) Nr. 965/2012 mindestens wöchentliche Ruhezeiten im Sinne der Bestimmungen des EU-Teilabschnittes Q einschließlich österreichischer Durchführungsvorschriften,
+- 3. bei allen Flügen jedenfalls in einem Durchrechnungszeitraum von einem Kalenderjahr pro Kalendermonat durchschnittlich mindestens acht, in jedem Kalendermonat jedoch mindestens sieben arbeitsfreie Kalendertage am Wohnsitzort. Arbeitsfreie Kalendertage sind den Arbeitnehmern und Arbeitnehmerinnen zehn Tage im Voraus bekannt zu geben. Fallen diese in eine wöchentliche Ruhezeit, sind sie anzurechnen.
 (5) Auf Arbeitnehmer gemäß Abs. 4, für die kollektivvertragliche Regelungen über die wöchentliche Ruhezeit gelten, sind die Abschnitte 2 bis 4 dieses Bundesgesetzes nicht anzuwenden.
 
 ## § 19a
@@ -403,12 +406,12 @@ es sei denn, dass diese Verstöße auf den Eintritt des Schadens oder die Schade
 (3) Anzeigen gemäß § 10 Abs. 2, § 11 Abs. 2 und 4 und § 12 Abs. 3 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40115234","since":"2010-01-01","amended_by":"BGBl. I Nr. 149/2009"} -->
+<!-- {"label":"§ 27","id":"NOR40177212","since":"2016-02-18","amended_by":"BGBl. I Nr. 152/2015"} -->
 
 **Strafbestimmungen**
 § 27. (1) Arbeitgeber, die den §§ 3, 4, 5 Abs. 1 und 2, §§ 6, 6a, 7, 8 und 9 Abs. 1 bis 3 und 5 oder den §§ 10 bis 22b, 22c zweiter Satz, 22f sowie 24 bis 25a zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 72 Euro bis 2 180 Euro, im Wiederholungsfall von 145 Euro bis 2 180 Euro zu bestrafen.
 (2) Ebenso sind Arbeitgeber zu bestrafen, die die wöchentliche Ruhezeit gemäß Art. 8 Abs. 6 bis 7 oder Art. 12 Satz 2 der Verordnung (EG) Nr. 561/2006 nicht gewähren.
-(2a) Ebenso sind Arbeitgeber zu bestrafen, die in Bezug auf wöchentliche Ruhezeiten den Bestimmungen des Abschnittes Q der EU-OPS einschließlich österreichischer Durchführungsvorschriften zuwiderhandeln.
+(2a) Ebenso sind Arbeitgeberinnen und Arbeitgeber zu bestrafen, die in Bezug auf wöchentliche Ruhezeiten den Bestimmungen der EU-Teilabschnitte FTL oder Q einschließlich österreichischer Durchführungsvorschriften zuwiderhandeln.
 (2b) Abweichend von Abs. 1 sind Arbeitgeber, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde im Wiederholungsfall mit einer Geldstrafe von 218 Euro bis 3 600 Euro zu bestrafen, wenn die wöchentliche Ruhezeit weniger als 24 Stunden betragen hat, soweit nicht eine kürzere Ruhezeit zulässig ist.
 (2c) Sind Übertretungen gemäß Abs. 2 nach Anhang III der Richtlinie 2006/22/EG als
 - 1. leichte Übertretungen eingestuft oder in diesem Anhang nicht erwähnt, sind die Arbeitgeberinnen und Arbeitgeber mit einer Geldstrafe von 72 Euro bis 1 815 Euro, im Wiederholungsfall von 145 Euro bis 1 815 Euro;
