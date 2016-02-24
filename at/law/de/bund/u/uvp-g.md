@@ -13,7 +13,7 @@ language_status: "official"
 # Umweltverträglichkeitsprüfungsgesetz 2000
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40151790","since":"2014-01-01","amended_by":"BGBl. I Nr. 95/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40179811","since":"2016-02-24","amended_by":"BGBl. I Nr. 4/2016"} -->
 
 **1. ABSCHNITT**
 **Aufgabe von Umweltverträglichkeitsprüfung und Bürgerbeteiligung**
@@ -27,7 +27,7 @@ hat oder haben kann, wobei Wechselwirkungen mehrerer Auswirkungen untereinander 
 - 2. Maßnahmen zu prüfen, durch die schädliche, belästigende oder belastende Auswirkungen des Vorhabens auf die Umwelt verhindert oder verringert oder günstige Auswirkungen des Vorhabens vergrößert werden,
 - 3. die Vor- und Nachteile der vom Projektwerber/von der Projektwerberin geprüften Alternativen sowie die umweltrelevanten Vor- und Nachteile des Unterbleibens des Vorhabens darzulegen und
 - 4. bei Vorhaben, für die gesetzlich die Möglichkeit einer Enteignung oder eines Eingriffs in private Rechte vorgesehen ist, die umweltrelevanten Vor- und Nachteile der vom Projektwerber/von der Projektwerberin geprüften Standort- oder Trassenvarianten darzulegen.
-(2) Durch dieses Bundesgesetz wird die Richtlinie 2011/92/EU über die Umweltverträglichkeitsprüfung bei bestimmten öffentlichen und privaten Projekten, ABl. Nr. L 26 vom 28.1.2012 S. 1, umgesetzt.
+(2) Durch dieses Bundesgesetz wird die Richtlinie 2011/92/EU über die Umweltverträglichkeitsprüfung bei bestimmten öffentlichen und privaten Projekten, ABl. Nr. L 26 vom 28.1.2012 S. 1, umgesetzt und werden begleitende Bestimmungen zur Verordnung (EU) Nr. 347/2013 zu Leitlinien für die transeuropäische Energieinfrastruktur und zur Aufhebung der Entscheidung Nr. 1364/2006/EG und zur Änderung der Verordnung (EG) Nr. 713/2009, (EG) Nr. 714/2009 und (EG) Nr. 715/2009, ABl. Nr. L115 vom 25.4.2013, S. 39, erlassen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40108717","since":"2009-08-19","amended_by":"BGBl. I Nr. 87/2009"} -->
@@ -43,7 +43,7 @@ hat oder haben kann, wobei Wechselwirkungen mehrerer Auswirkungen untereinander 
 (5) Kapazität ist die genehmigte oder beantragte Größe oder Leistung eines Vorhabens, die bei Angabe eines Schwellenwertes im Anhang 1 in der dort angegebenen Einheit gemessen wird. Anlage ist in diesem Zusammenhang eine örtlich gebundene Einrichtung oder eine in engem räumlichen und sachlichen Zusammenhang stehende Gesamtheit solcher Einrichtungen, die einem im Anhang 1 angeführten Zweck dient.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40151791","since":"2014-01-01","amended_by":"BGBl. I Nr. 95/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40179812","since":"2016-02-24","amended_by":"BGBl. I Nr. 4/2016"} -->
 
 **Gegenstand der Umweltverträglichkeitsprüfung**
 § 3. (1) Vorhaben, die in Anhang 1 angeführt sind, sowie Änderungen dieser Vorhaben sind nach Maßgabe der folgenden Bestimmungen einer Umweltverträglichkeitsprüfung zu unterziehen. Für Vorhaben, die in Spalte 2 und 3 des Anhanges 1 angeführt sind, ist das vereinfachte Verfahren durchzuführen. Im vereinfachten Verfahren sind § 3a Abs. 2, § 6 Abs. 1 Z 1 lit. d und f, § 7 Abs. 2, § 12, § 13 Abs. 2, § 16 Abs. 2, § 20 Abs. 5 und § 22 nicht anzuwenden, stattdessen sind die Bestimmungen des § 3a Abs. 3, § 7 Abs. 3, § 12a und § 19 Abs. 2 anzuwenden.
@@ -58,7 +58,7 @@ Die Einzelfallprüfung entfällt, wenn der Projektwerber/die Projektwerberin die
 (5) Der Bundesminister/die Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann mit Verordnung nähere Einzelheiten über die Durchführung der Einzelfallprüfung gemäß Abs. 4 und gemäß § 3a Abs. 1 Z 2 sowie Abs. 2 und 3 regeln.
 (6) Vor Abschluss der Umweltverträglichkeitsprüfung oder der Einzelfallprüfung dürfen für Vorhaben, die einer Prüfung gemäß Abs. 1, 2 oder 4 unterliegen, Genehmigungen nicht erteilt werden und kommt nach Verwaltungsvorschriften getroffenen Anzeigen vor Abschluss der Umweltverträglichkeitsprüfung keine rechtliche Wirkung zu. Entgegen dieser Bestimmung erteilte Genehmigungen können von der gemäß § 39 Abs. 3 zuständigen Behörde innerhalb einer Frist von drei Jahren als nichtig erklärt werden.
 (7) Die Behörde hat auf Antrag des Projektwerbers/der Projektwerberin, einer mitwirkenden Behörde oder des Umweltanwaltes festzustellen, ob für ein Vorhaben eine Umweltverträglichkeitsprüfung nach diesem Bundesgesetz durchzuführen ist und welcher Tatbestand des Anhanges 1 oder des § 3a Abs. 1 bis 3 durch das Vorhaben verwirklicht wird. Diese Feststellung kann auch von Amts wegen erfolgen. Der Projektwerber/die Projektwerberin hat der Behörde Unterlagen vorzulegen, die zur Identifikation des Vorhabens und zur Abschätzung seiner Umweltauswirkungen ausreichen. Hat die Behörde eine Einzelfallprüfung nach diesem Bundesgesetz durchzuführen, so hat sie sich dabei hinsichtlich Prüftiefe und Prüfumfang auf eine Grobprüfung zu beschränken. Die Entscheidung ist innerhalb von sechs Wochen mit Bescheid zu treffen. Parteistellung und das Recht, Beschwerde an das Bundesverwaltungsgericht zu erheben, haben der Projektwerber/die Projektwerberin, der Umweltanwalt und die Standortgemeinde. Vor der Entscheidung sind die mitwirkenden Behörden und das wasserwirtschaftliche Planungsorgan zu hören. Die Entscheidung ist von der Behörde in geeigneter Form kundzumachen und der Bescheid jedenfalls zur öffentlichen Einsichtnahme aufzulegen und auf der Internetseite der UVP-Behörde, auf der Kundmachungen gemäß § 9 Abs. 4 erfolgen, zu veröffentlichen; der Bescheid ist als Download für sechs Wochen bereitzustellen. Die Standortgemeinde kann gegen die Entscheidung des Bundesverwaltungsgerichts Revision an den Verwaltungsgerichtshof erheben. Der Umweltanwalt und die mitwirkenden Behörden sind von der Verpflichtung zum Ersatz von Barauslagen befreit.
-(7a) Stellt die Behörde gemäß Abs. 7 fest, dass für ein Vorhaben keine Umweltverträglichkeitsprüfung nach diesem Bundesgesetz durchzuführen ist, ist eine gemäß § 19 Abs. 7 anerkannte Umweltorganisation berechtigt, Beschwerde an das Bundesverwaltungsgericht zu erheben. Ab dem Tag der Veröffentlichung im Internet ist einer solchen Umweltorganisation Einsicht in den Verwaltungsakt zu gewähren. Für die Beschwerdelegitimation ist der im Anerkennungsbescheid gemäß § 19 Abs. 7 ausgewiesene örtliche Zulassungsbereich maßgeblich.
+(7a) Stellt die Behörde gemäß Abs. 7 fest, dass für ein Vorhaben keine Umweltverträglichkeitsprüfung durchzuführen ist, ist eine gemäß § 19 Abs. 7 anerkannte Umweltorganisation oder ein Nachbar/eine Nachbarin gemäß § 19 Abs. 1 Z 1 berechtigt, Beschwerde an das Bundesverwaltungsgericht zu erheben. Ab dem Tag der Veröffentlichung im Internet ist einer solchen Umweltorganisation oder einem solchen Nachbarn/ einer solchen Nachbarin Einsicht in den Verwaltungsakt zu gewähren. Für die Beschwerdelegitimation der Umweltorganisation ist der im Anerkennungsbescheid gemäß § 19 Abs. 7 ausgewiesene Zulassungsbereich maßgeblich.
 (8) Der Bundesminister/die Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann durch Verordnung jene Gebiete (Kategorie D des Anhanges 2) des jeweiligen Bundeslandes festlegen, in denen die Immissionsgrenzwerte des Immissionsschutzgesetzes-Luft, BGBl. I Nr. 115/1997, wiederholt oder auf längere Zeit überschritten werden.
 
 ## § 3a
@@ -81,6 +81,13 @@ und die Behörde im Einzelfall feststellt, dass durch die Änderung mit erheblic
 (6) Bei Änderungen von Vorhaben des Anhanges 1, die die in Abs. 1 bis 5 angeführten Schwellenwerte nicht erreichen oder Kriterien nicht erfüllen, die aber mit anderen Vorhaben in einem räumlichen Zusammenhang stehen und mit diesen gemeinsam den jeweiligen Schwellenwert oder das Kriterium des Anhanges 1 erreichen oder erfüllen, hat die Behörde im Einzelfall festzustellen, ob auf Grund einer Kumulierung der Auswirkungen mit erheblichen schädlichen, belästigenden oder belastenden Auswirkungen auf die Umwelt zu rechnen und daher eine Umweltverträglichkeitsprüfung für die geplante Änderung durchzuführen ist. Eine Einzelfallprüfung ist nicht durchzuführen, wenn das beantragte Vorhaben eine Kapazität von weniger als 25% des Schwellenwertes aufweist. Bei der Entscheidung im Einzelfall sind die Kriterien des § 3 Abs. 4 Z 1 bis 3 zu berücksichtigen, § 3 Abs. 7 ist anzuwenden. Die Umweltverträglichkeitsprüfung ist im vereinfachten Verfahren durchzuführen.
 (7) Die Genehmigung der Änderung hat auch das bereits genehmigte Vorhaben soweit zu umfassen, als es wegen der Änderung zur Wahrung der in § 17 Abs. 1 bis 5 angeführten Interessen erforderlich ist.
 (Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 95/2013)
+
+## § 3b
+<!-- {"label":"§ 3b","id":"NOR40179823","since":"2016-02-24","amended_by":"BGBl. I Nr. 4/2016"} -->
+
+**Sachverständige, Kosten**
+§ 3b. (1) Die Beiziehung von nicht amtlichen Sachverständigen in Verfahren nach diesem Bundesgesetz ist auch ohne das Vorliegen der Voraussetzungen des § 52 Abs. 2 und 3 AVG zulässig. Es können auch fachlich einschlägige Anstalten, Institute oder Unternehmen als Sachverständige bestellt werden.
+(2) Kosten, die der Behörde bei der Durchführung der Verfahren nach diesem Bundesgesetz erwachsen, wie Gebühren oder Honorare für Sachverständige, sind vom Projektwerber/von der Projektwerberin zu tragen. Die Behörde kann dem Projektwerber/der Projektwerberin durch Bescheid auftragen, diese Kosten nach Prüfung der sachlichen und rechnerischen Richtigkeit durch die Behörde, direkt zu bezahlen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40108720","since":"2009-08-19","amended_by":"BGBl. I Nr. 87/2009"} -->
@@ -174,28 +181,26 @@ Der Termin der mündlichen Verhandlung (§ 16) kann in einem mit dem Vorhaben ku
 (8) Besondere staatsvertragliche Regelungen bleiben unberührt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40108724","since":"2009-08-19","amended_by":"BGBl. I Nr. 87/2009"} -->
+<!-- {"label":"§ 12","id":"NOR40179813","since":"2016-02-24","amended_by":"BGBl. I Nr. 4/2016"} -->
 
 **Umweltverträglichkeitsgutachten**
 § 12. (1) Für Vorhaben der Spalte 1 des Anhanges 1 hat die Behörde Sachverständige der betroffenen Fachgebiete mit der Erstellung eines Umweltverträglichkeitsgutachtens zu beauftragen. Im Umweltverträglichkeitsgutachten sind auch abweichende Auffassungen von mitwirkenden Sachverständigen festzuhalten.
-(2) Die Beiziehung von nicht amtlichen Sachverständigen ist auch ohne das Vorliegen der Voraussetzungen des § 52 Abs. 2 und 3 AVG zulässig. Es können auch fachlich einschlägige Anstalten, Institute oder Unternehmen als Sachverständige bestellt werden.
-(3) Kosten, die der Behörde bei der Durchführung der Verfahren nach diesem Bundesgesetz erwachsen, wie Gebühren oder Honorare für Sachverständige oder Koordinatoren/Koordinatorinnen, sind vom Projektwerber/von der Projektwerberin zu tragen. Die Behörde kann dem Projektwerber/der Projektwerberin durch Bescheid auftragen, diese Kosten nach Prüfung der sachlichen und rechnerischen Richtigkeit durch die Behörde, direkt zu bezahlen.
-(4) Die vom Projektwerber/der Projektwerberin im Rahmen der Umweltverträglichkeitserklärung oder im Verfahren vorgelegten oder sonstige der Behörde zum selben Vorhaben oder zum Standort vorliegende Gutachten und Unterlagen sind bei der Erstellung des Umweltverträglichkeitsgutachtens mit zu berücksichtigen.
-(5) Das Umweltverträglichkeitsgutachten hat
+(2) Die vom Projektwerber/der Projektwerberin im Rahmen der Umweltverträglichkeitserklärung oder im Verfahren vorgelegten oder sonstige der Behörde zum selben Vorhaben oder zum Standort vorliegende Gutachten und Unterlagen sind bei der Erstellung des Umweltverträglichkeitsgutachtens mit zu berücksichtigen.
+(3) Das Umweltverträglichkeitsgutachten hat
 - 1. die zur Beurteilung der Auswirkungen des Vorhabens vorgelegte Umweltverträglichkeitserklärung und andere relevante vom Projektwerber/von der Projektwerberin vorgelegte Unterlagen gemäß § 1 nach dem Stand der Technik und dem Stand der sonst in Betracht kommenden Wissenschaften in einer umfassenden und zusammenfassenden Gesamtschau und unter Berücksichtigung der Genehmigungskriterien des § 17 aus fachlicher Sicht zu bewerten und allenfalls zu ergänzen,
 - 2. sich mit den gemäß § 5 Abs. 3 und 4, § 9 Abs. 5 und § 10 vorgelegten Stellungnahmen fachlich auseinander zu setzen, wobei gleichgerichtete oder zum gleichen Themenbereich eingelangte Stellungnahmen zusammen behandelt werden können,
 - 3. Vorschläge für Maßnahmen gemäß § 1 Abs. 1 Z 2 auch unter Berücksichtigung des Arbeitnehmer/innen/schutzes zu machen,
 - 4. Darlegungen gemäß § 1 Abs. 1 Z 3 und 4 zu enthalten und
 - 5. fachliche Aussagen zu den zu erwartenden Auswirkungen des Vorhabens auf die Entwicklung des Raumes unter Berücksichtigung öffentlicher Konzepte und Pläne und im Hinblick auf eine nachhaltige Nutzung von Ressourcen zu enthalten.
-(6) Weiters sind Vorschläge zur Beweissicherung, zur begleitenden und zur nachsorgenden Kontrolle nach Stilllegung zu machen.
-(7) Das Umweltverträglichkeitsgutachten hat eine allgemein verständliche Zusammenfassung zu enthalten.
-(8) Der Projektwerber/die Projektwerberin hat der Behörde und den Sachverständigen alle für die Erstellung der Gutachten erforderlichen Auskünfte zu erteilen.
+(4) Weiters sind Vorschläge zur Beweissicherung, zur begleitenden und zur nachsorgenden Kontrolle nach Stilllegung zu machen.
+(5) Das Umweltverträglichkeitsgutachten hat eine allgemein verständliche Zusammenfassung zu enthalten.
+(6) Der Projektwerber/die Projektwerberin hat der Behörde und den Sachverständigen alle für die Erstellung der Gutachten erforderlichen Auskünfte zu erteilen.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40108725","since":"2009-08-19","amended_by":"BGBl. I Nr. 87/2009"} -->
+<!-- {"label":"§ 12a","id":"NOR40179814","since":"2016-02-24","amended_by":"BGBl. I Nr. 4/2016"} -->
 
 **Zusammenfassende Bewertung der Umweltauswirkungen**
-§ 12a. Für Vorhaben, die in Spalte 2 oder 3 des Anhanges 1 angeführt sind, hat die Behörde, aufbauend auf den im Rahmen der Umweltverträglichkeitserklärung oder im Verfahren erstellten oder vorgelegten oder sonstigen der Behörde zum selben Vorhaben oder zum Standort vorliegenden Gutachten und Unterlagen sowie den eingelangten Stellungnahmen und unter Berücksichtigung der Genehmigungskriterien des § 17 eine zusammenfassende Bewertung der Umweltauswirkungen vorzunehmen. § 12 Abs. 2, 3 und 8 ist mit der Maßgabe anzuwenden, dass an Stelle eines Umweltverträglichkeitsgutachtens eine zusammenfassende Bewertung erstellt wird.
+§ 12a. Für Vorhaben, die in Spalte 2 oder 3 des Anhanges 1 angeführt sind, hat die Behörde, aufbauend auf den im Rahmen der Umweltverträglichkeitserklärung oder im Verfahren erstellten oder vorgelegten oder sonstigen der Behörde zum selben Vorhaben oder zum Standort vorliegenden Gutachten und Unterlagen sowie den eingelangten Stellungnahmen und unter Berücksichtigung der Genehmigungskriterien des § 17 eine zusammenfassende Bewertung der Umweltauswirkungen vorzunehmen. § 12 Abs. 6 ist mit der Maßgabe anzuwenden, dass an Stelle eines Umweltverträglichkeitsgutachtens eine zusammenfassende Bewertung erstellt wird.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40108726","since":"2009-08-19","amended_by":"BGBl. I Nr. 87/2009"} -->
@@ -321,7 +326,7 @@ Die Behörde hat dabei das Ermittlungsverfahren und die Umweltverträglichkeitsp
 (2) Die Eigentümer/innen der Liegenschaften, die Betreiber/innen oder ihre Vertreter/innen haben die Kontrollen nach Abs. 1 zu dulden, die zur Durchführung von Kontrollen erforderlichen Auskünfte zu erteilen und erforderliche Unterlagen zur Verfügung zu stellen.
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR40058744","since":"2005-01-01","amended_by":"BGBl. I Nr. 153/2004"} -->
+<!-- {"label":"§ 23a","id":"NOR40179815","since":"2016-02-24","amended_by":"BGBl. I Nr. 4/2016"} -->
 
 **3. ABSCHNITT**
 **UMWELTVERTRÄGLICHKEITSPRÜFUNG FÜR BUNDESSTRASSEN UND HOCHLEISTUNGSSTRECKEN**
@@ -333,7 +338,16 @@ Die Behörde hat dabei das Ermittlungsverfahren und die Umweltverträglichkeitsp
 (2) Für folgende Vorhaben von Bundesstraßen ist eine Umweltverträglichkeitsprüfung (§ 1) im vereinfachten Verfahren nach diesem Abschnitt durchzuführen:
 - 1. Neubau zusätzlicher Anschlussstellen, wenn auf allen Rampen insgesamt eine durchschnittliche tägliche Verkehrsbelastung (DTV) von mindestens 8 000 KFZ in einem Prognosezeitraum von fünf Jahren zu erwarten ist;
 - 2. Vorhaben des Abs. 1 Z 2 oder 3 unter 10 km Länge, wenn gemeinsam mit daran unmittelbar anschließenden, noch nicht oder in den letzten 10 Jahren dem Verkehr freigegebenen Teilstücken eine durchgehende Länge von mindestens 10 km erreicht wird;
-- 3. Ausbaumaßnahmen sonstiger Art an Bundesstraßen, wenn ein schutzwürdiges Gebiet der Kategorien A, B, C, D oder E des Anhanges 2 berührt wird und im Einzelfall zu erwarten ist, dass unter Berücksichtigung des Ausmaßes und der Nachhaltigkeit der Umweltauswirkungen der schützenswerte Lebensraum (Kategorie B des Anhanges 2) oder der Schutzzweck, für den das schutzwürdige Gebiet (Kategorien A, C, D und E des Anhanges 2) festgelegt wurde, wesentlich beeinträchtigt wird; ausgenommen ist die Berührung von schutzwürdigen Gebieten ausschließlich durch Schutzbauten zur Beseitigung von Gefahrenbereichen oder durch auf Grund von Katastrophenfällen oder durch Brückenneubauten bedingte Umlegungen von bestehenden Trassen, die Errichtung zusätzlicher Parkplätze mit weniger als 750 Stellplätzen, die Errichtung zusätzlicher Betriebe gemäß § 27 des Bundesstraßengesetzes 1971 mit einer Flächeninanspruchnahme von weniger als 5 ha, die Zulegung von Kriechspuren, Rampenverlegungen, die Errichtung von zusätzlichen Einzelrampen bei bestehenden Knoten oder Anschlussstellen, oder Änderungen der Straßenachse oder der Nivelette um weniger als 5 m, Anlagen für den Straßenbetrieb und Umweltschutzmaßnahmen.
+- 3. Ausbaumaßnahmen sonstiger Art an Bundesstraßen, wenn ein schutzwürdiges Gebiet der Kategorien A, B, C, D oder E des Anhanges 2 berührt wird und im Einzelfall zu erwarten ist, dass unter Berücksichtigung des Ausmaßes und der Nachhaltigkeit der Umweltauswirkungen der schützenswerte Lebensraum (Kategorie B des Anhanges 2) oder der Schutzzweck, für den das schutzwürdige Gebiet (Kategorien A, C, D und E des Anhanges 2) festgelegt wurde, wesentlich beeinträchtigt wird; ausgenommen sind
+  - a) der Neubau von Anschlussstellen, die ein schutzwürdiges Gebiet der Kategorie E berühren,
+  - b) die Berührung von schutzwürdigen Gebieten ausschließlich durch Schutzbauten zur Beseitigung von Gefahrenbereichen oder durch auf Grund von Katastrophenfällen oder durch Brückenneubauten bedingte Umlegungen von bestehenden Trassen,
+  - c) die Errichtung zusätzlicher Parkplätze mit weniger als 750 Stellplätzen,
+  - d) die Errichtung zusätzlicher Betriebe gemäß § 27 des Bundesstraßengesetzes 1971 mit einer Flächeninanspruchnahme von weniger als 5 ha,
+  - e) die Zulegung von Kriechspuren und Rampenverlegungen,
+  - f) die Errichtung von zusätzlichen Einzelrampen bei bestehenden Knoten oder Anschlussstellen,
+  - g) Änderungen der Straßenachse oder der Nivelette um weniger als 5 m,
+  - h) Anlagen für den Straßenbetrieb und Umweltschutzmaßnahmen und
+  - i) sonstige bauliche Maßnahmen an bestehenden Bundesstraßen, durch die im Vergleich zum Bestand die Verkehrsrelationen nicht erweitert werden.
 Bei der Entscheidung im Einzelfall ist § 24 Abs. 5 anzuwenden.
 
 ## § 23b
@@ -356,7 +370,7 @@ Bei der Entscheidung im Einzelfall ist § 24 Abs. 5 anzuwenden.
 (4) Bedingt der Bau einer Hochleistungsstrecke, für die keine Umweltverträglichkeitsprüfung nach Abs. 1 oder 2 durchzuführen ist, eine im Anhang 1 angeführte Begleitmaßnahme, die mit diesem Vorhaben in einem räumlichen und sachlichen Zusammenhang steht, so ist für das Gesamtvorhaben (Hochleistungsstrecke und Begleitmaßnahme) eine Umweltverträglichkeitsprüfung nach den Bestimmungen dieses Abschnittes durchzuführen. Ist für die Begleitmaßnahme das vereinfachte Verfahren vorgesehen, so ist dieses Verfahren anzuwenden. Für alle nachfolgenden Genehmigungsverfahren ist keine neuerliche Umweltverträglichkeitsprüfung durchzuführen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40151795","since":"2014-01-01","amended_by":"BGBl. I Nr. 95/2013"} -->
+<!-- {"label":"§ 24","id":"NOR40179816","since":"2016-02-24","amended_by":"BGBl. I Nr. 4/2016"} -->
 
 **Verfahren, Behörde**
 § 24. (1) Wenn ein Vorhaben gemäß § 23a oder § 23b einer Umweltverträglichkeitsprüfung zu unterziehen ist, hat der Bundesminister/die Bundesministerin für Verkehr, Innovation und Technologie die Umweltverträglichkeitsprüfung und ein teilkonzentriertes Genehmigungsverfahren durchzuführen. In diesem Genehmigungsverfahren sind alle vom Bund zu vollziehenden, für die Ausführung des Vorhabens erforderlichen materiellen Genehmigungsbestimmungen anzuwenden, auch soweit sie in den eigenen Wirkungsbereich der Gemeinden fallen. Der Landeshauptmann kann mit der Durchführung der Umweltverträglichkeitsprüfung, des teilkonzentrierten Genehmigungsverfahrens und der Entscheidung ganz oder teilweise betraut werden, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
@@ -364,7 +378,7 @@ Bei der Entscheidung im Einzelfall ist § 24 Abs. 5 anzuwenden.
 (3) Die Landesregierung hat ein teilkonzentriertes Genehmigungsverfahren durchzuführen, in dem sie alle vom Land zu vollziehenden, für die Ausführung des Vorhabens erforderlichen Genehmigungsbestimmungen, auch soweit sie in den eigenen Wirkungsbereich der Gemeinde fallen, anzuwenden hat. Die Bezirksverwaltungsbehörde kann mit der Durchführung des teilkonzentrierten Genehmigungsverfahrens und der Entscheidung ganz oder teilweise betraut werden, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
 (4) Die Zuständigkeit nach Abs. 1 und 3 erstreckt sich auf alle Ermittlungen, Entscheidungen und Überwachungen nach den im teilkonzentrierten Genehmigungsverfahren jeweils betroffenen Verwaltungsvorschriften und auf Änderungen gemäß § 24g. Sie beginnt mit Antragstellung gemäß § 24a. Ab diesem Zeitpunkt ist in den Angelegenheiten gemäß Abs. 1 und 3 die Zuständigkeit der nach den Verwaltungsvorschriften sonst zuständigen Behörden auf die Mitwirkung an der Vollziehung dieses Bundesgesetzes eingeschränkt. Die Zuständigkeit nach Abs. 1 und 3 endet zu dem in § 24h Abs. 3 bezeichneten Zeitpunkt. Besteht der Verdacht einer Übertretung gemäß § 45 Z 2 lit. a oder b, hat die Behörde nach Abs. 1 die in § 360 Abs. 1 der Gewerbeordnung 1994 genannten Maßnahmen zu treffen.
 (5) Die Behörde nach Abs. 2 hat auf Antrag des Projektwerbers/der Projektwerberin, einer mitwirkenden Behörde, des Umweltanwaltes oder einer Standortgemeinde festzustellen, ob für ein Vorhaben eine Umweltverträglichkeitsprüfung nach diesem Bundesgesetz durchzuführen ist und welcher Tatbestand der §§ 23a oder 23b durch das Vorhaben verwirklicht wird. Diese Feststellung kann auch von Amts wegen erfolgen. Der Projektwerber/die Projektwerberin hat der Behörde Unterlagen vorzulegen, die zur Identifikation des Vorhabens und zur Abschätzung seiner Auswirkungen gemäß § 23a Abs. 2 oder § 23b Abs. 2 ausreichen. Die Entscheidung ist innerhalb von acht Wochen mit Bescheid zu treffen. Die Antragsberechtigten haben Parteistellung und das Recht, Beschwerde an das Bundesverwaltungsgericht, die Standortgemeinde auch Revision an den Verwaltungsgerichtshof zu erheben. Vor der Entscheidung ist das wasserwirtschaftliche Planungsorgan zu hören. Die Entscheidung ist von der Behörde in geeigneter Form kundzumachen und der Bescheid jedenfalls zur öffentlichen Einsichtnahme aufzulegen und auf der Internetseite der UVP-Behörde, auf der Kundmachungen gemäß § 9 Abs. 4 erfolgen, zu veröffentlichen; der Bescheid ist als Download für sechs Wochen bereitzustellen. Der Umweltanwalt und die mitwirkenden Behörden sind von der Verpflichtung zum Ersatz von Barauslagen befreit.
-(5a) Stellt die Behörde gemäß Abs. 5 fest, dass für ein Vorhaben keine Umweltverträglichkeitsprüfung nach diesem Bundesgesetz durchzuführen ist, ist eine gemäß § 19 Abs. 7 anerkannte Umweltorganisation berechtigt, Beschwerde an das Bundesverwaltungsgericht zu erheben. Ab dem Tag der Veröffentlichung im Internet ist einer solchen Umweltorganisation Einsicht in den Verfahrensakt zu gewähren. Für die Beschwerdelegitimation ist der im Anerkennungsbescheid gemäß § 19 Abs. 7 ausgewiesene örtliche Zulassungsbereich maßgeblich.
+(5a) Stellt die Behörde gemäß Abs. 5 fest, dass für ein Vorhaben keine Umweltverträglichkeitsprüfung durchzuführen ist, ist eine gemäß § 19 Abs. 7 anerkannte Umweltorganisation oder ein Nachbar/eine Nachbarin gemäß § 19 Abs. 1 Z 1 berechtigt, Beschwerde an das Bundesverwaltungsgericht zu erheben. Ab dem Tag der Veröffentlichung im Internet ist einer solchen Umweltorganisation oder einem solchen Nachbarn/ einer solchen Nachbarin Einsicht in den Verwaltungsakt zu gewähren. Für die Beschwerdelegitimation der Umweltorganisation ist der im Anerkennungsbescheid gemäß § 19 Abs. 7 ausgewiesene Zulassungsbereich maßgeblich.
 (6) Bei der Prüfung gemäß § 23a Abs. 2 Z 3 sowie § 23b Abs. 2 Z 2 und 3 sind schutzwürdige Gebiete der Kategorien A, C, D und E nur zu berücksichtigen, wenn sie am Tag der Antragstellung ausgewiesen oder in die Liste der Gebiete mit gemeinschaftlicher Bedeutung (Kategorie A des Anhanges 2) aufgenommen sind.
 (7) Soweit in den folgenden Bestimmungen dieses Abschnittes nicht anderes geregelt ist, sind im Verfahren nach Abs. 1 anzuwenden: § 2 (Begriffsbestimmungen) mit der Maßgabe, dass auch die Behörde nach Abs. 3 zu den mitwirkenden Behörden zählt; § 4 (Vorverfahren und Investorenservice); § 6 (Umweltverträglichkeitserklärung) mit der Maßgabe, dass die Behörde festlegen kann, dass bestimmte Angaben und Unterlagen, soweit sie nicht für eine Abschätzung der Umweltauswirkungen in diesem Verfahrensstadium notwendig sind, erst in einem späteren Genehmigungsverfahren vorzulegen sind; § 10 Abs. 1 bis 6 und 8 (grenzüberschreitende Auswirkungen); § 16 (mündliche Verhandlung und weiteres Verfahren).
 (8) § 9 (öffentliche Auflage) ist mit der Maßgabe anzuwenden, dass auf die Partei- oder Beteiligtenstellung der Bürgerinitiativen in den Genehmigungsverfahren hinzuweisen ist. Für die Entstehung der Bürgerinitiative gilt § 19 Abs. 4.
@@ -391,28 +405,26 @@ Bei der Entscheidung im Einzelfall ist § 24 Abs. 5 anzuwenden.
 (2) Die Behörde hat über den Genehmigungsantrag gemäß § 24a ohne unnötigen Aufschub, spätestens jedoch innerhalb von 12 Monaten zu entscheiden.
 
 ## § 24c
-<!-- {"label":"§ 24c","id":"NOR40108737","since":"2009-08-19","amended_by":"BGBl. I Nr. 87/2009"} -->
+<!-- {"label":"§ 24c","id":"NOR40179817","since":"2016-02-24","amended_by":"BGBl. I Nr. 4/2016"} -->
 
 **Umweltverträglichkeitsgutachten**
 § 24c. (1) Für Vorhaben, für die eine Umweltverträglichkeitsprüfung nach diesem Abschnitt durchzuführen ist, hat die nach § 24 Abs. 1 zuständige Behörde Sachverständige der betroffenen Fachgebiete mit der Erstellung eines Umweltverträglichkeitsgutachtens zu beauftragen, sofern nicht ein vereinfachtes Verfahren durchzuführen ist. Im Umweltverträglichkeitsgutachten sind auch abweichende Auffassungen von mitwirkenden Sachverständigen fest zu halten.
-(2) Die Beiziehung von nicht amtlichen Sachverständigen oder Koordinatoren/Koordinatorinnen ist auch ohne das Vorliegen der Voraussetzungen des § 52 Abs. 2 und 3 AVG zulässig. Es können auch fachlich einschlägige Anstalten, Institute oder Unternehmen als Sachverständige bestellt werden.
-(3) Kosten, die der Behörde bei der Durchführung der Verfahren nach diesem Bundesgesetz erwachsen, wie Gebühren oder Honorare für Sachverständige oder Koordinatoren/Koordinatorinnen, sind vom Projektwerber/von der Projektwerberin zu tragen. Die Behörde kann dem Projektwerber/der Projektwerberin durch Bescheid auftragen, diese Kosten, nach Prüfung der sachlichen und rechnerischen Richtigkeit durch die Behörde, direkt zu bezahlen.
-(4) Die vom Projektwerber/der Projektwerberin im Rahmen der Umweltverträglichkeitserklärung oder im Verfahren vorgelegten oder sonstige der Behörde zum selben Vorhaben oder zum Standort der Behörde vorliegende Gutachten und Unterlagen sind bei der Erstellung des Umweltverträglichkeitsgutachtens mitzuberücksichtigen.
-(5) Das Umweltverträglichkeitsgutachten hat
+(2) Die vom Projektwerber/der Projektwerberin im Rahmen der Umweltverträglichkeitserklärung oder im Verfahren vorgelegten oder sonstige der Behörde zum selben Vorhaben oder zum Standort der Behörde vorliegende Gutachten und Unterlagen sind bei der Erstellung des Umweltverträglichkeitsgutachtens mitzuberücksichtigen.
+(3) Das Umweltverträglichkeitsgutachten hat
 - 1. die zur Beurteilung der Auswirkungen des Vorhabens gemäß § 1 Abs. 1 vorgelegte Umweltverträglichkeitserklärung und andere relevante vom Projektwerber/von der Projektwerberin vorgelegte Unterlagen nach dem Stand der Technik und dem Stand der sonst in Betracht kommenden Wissenschaften in einer umfassenden und integrativen Gesamtschau und unter Berücksichtigung der Genehmigungskriterien des § 24f aus fachlicher Sicht zu bewerten und allenfalls zu ergänzen,
 - 2. sich mit den gemäß § 9 Abs. 5, § 10 und § 24a vorgelegten Stellungnahmen fachlich auseinander zu setzen, wobei gleichgerichtete oder zum gleichen Themenbereich eingelangte Stellungnahmen zusammen behandelt werden können,
 - 3. Vorschläge für Maßnahmen gemäß § 1 Abs. 1 Z 2 zu machen,
 - 4. Darlegungen gemäß § 1 Abs. 1 Z 3 und 4 zu enthalten und
 - 5. fachliche Aussagen zu den zu erwartenden Auswirkungen des Vorhabens auf die Entwicklung des Raumes unter Berücksichtigung öffentlicher Konzepte und Pläne und im Hinblick auf eine nachhaltige Nutzung von Ressourcen zu enthalten.
-(6) Weiters sind Vorschläge zur Beweissicherung und zur begleitenden Kontrolle zu machen.
-(7) Das Umweltverträglichkeitsgutachten hat eine allgemeinverständliche Zusammenfassung zu enthalten.
-(8) Der Projektwerber/die Projektwerberin hat der Behörde und den Sachverständigen alle für die Erstellung der Gutachten erforderlichen Auskünfte zu erteilen.
+(4) Weiters sind Vorschläge zur Beweissicherung und zur begleitenden Kontrolle zu machen.
+(5) Das Umweltverträglichkeitsgutachten hat eine allgemeinverständliche Zusammenfassung zu enthalten.
+(6) Der Projektwerber/die Projektwerberin hat der Behörde und den Sachverständigen alle für die Erstellung der Gutachten erforderlichen Auskünfte zu erteilen.
 
 ## § 24d
-<!-- {"label":"§ 24d","id":"NOR40108738","since":"2009-08-19","amended_by":"BGBl. I Nr. 87/2009"} -->
+<!-- {"label":"§ 24d","id":"NOR40179818","since":"2016-02-24","amended_by":"BGBl. I Nr. 4/2016"} -->
 
 **Zusammenfassende Bewertung der Umweltauswirkungen**
-§ 24d. Für Vorhaben, für die eine Umweltverträglichkeitsprüfung im vereinfachten Verfahren nach diesem Abschnitt durchzuführen ist, hat die nach § 24 Abs. 1 zuständige Behörde, aufbauend auf den im Rahmen der Umweltverträglichkeitserklärung oder im Verfahren erstellten oder vorgelegten oder sonstigen zum selben Vorhaben oder zum Standort der Behörde vorliegenden Gutachten und Unterlagen sowie den eingelangten Stellungnahmen und unter Berücksichtigung der Genehmigungskriterien des § 24f, eine zusammenfassende Bewertung der Umweltauswirkungen vorzunehmen. § 24c Abs. 2, 3 und 8 gilt mit der Maßgabe, dass an Stelle eines Umweltverträglichkeitsgutachtens eine zusammenfassende Bewertung erstellt wird.
+§ 24d. Für Vorhaben, für die eine Umweltverträglichkeitsprüfung im vereinfachten Verfahren nach diesem Abschnitt durchzuführen ist, hat die nach § 24 Abs. 1 zuständige Behörde, aufbauend auf den im Rahmen der Umweltverträglichkeitserklärung oder im Verfahren erstellten oder vorgelegten oder sonstigen zum selben Vorhaben oder zum Standort der Behörde vorliegenden Gutachten und Unterlagen sowie den eingelangten Stellungnahmen und unter Berücksichtigung der Genehmigungskriterien des § 24f, eine zusammenfassende Bewertung der Umweltauswirkungen vorzunehmen. § 24c Abs. 6 gilt mit der Maßgabe, dass an Stelle eines Umweltverträglichkeitsgutachtens eine zusammenfassende Bewertung erstellt wird.
 
 ## § 24e
 <!-- {"label":"§ 24e","id":"NOR40108739","since":"2009-08-19","amended_by":"BGBl. I Nr. 87/2009"} -->
@@ -422,7 +434,7 @@ Bei der Entscheidung im Einzelfall ist § 24 Abs. 5 anzuwenden.
 (2) Das Umweltverträglichkeitsgutachten (§ 24c) ist unverzüglich bei der Behörde und in der Standortgemeinde mindestens vier Wochen lang zur öffentlichen Einsicht aufzulegen. Diese Auflage ist in geeigneter Form kundzumachen. § 9 Abs. 2 und § 44b Abs. 2 zweiter bis vierter Satz AVG sind anzuwenden.
 
 ## § 24f
-<!-- {"label":"§ 24f","id":"NOR40151796","since":"2014-01-01","amended_by":"BGBl. I Nr. 95/2013"} -->
+<!-- {"label":"§ 24f","id":"NOR40179819","since":"2016-02-24","amended_by":"BGBl. I Nr. 4/2016"} -->
 
 **Entscheidung**
 § 24f. (1) Genehmigungen (Abs. 6) dürfen nur erteilt werden, wenn im Hinblick auf eine wirksame Umweltvorsorge zu den anzuwendenden Verwaltungsvorschriften zusätzlich nachstehende Voraussetzungen erfüllt sind:
@@ -439,7 +451,7 @@ Bei der Entscheidung im Einzelfall ist § 24 Abs. 5 anzuwenden.
 (5) In der Genehmigung können angemessene Fristen für die Fertigstellung des Vorhabens, einzelner Teile davon oder für die Inanspruchnahme von Rechten festgesetzt werden. Die Behörde kann diese Fristen aus wichtigen Gründen verlängern, wenn der Projektwerber/die Projektwerberin dies vor Ablauf beantragt. In diesem Fall ist der Ablauf der Frist bis zur rechtskräftigen Entscheidung oder zur Entscheidung des Verwaltungsgerichtshofes oder Verfassungsgerichtshofes über die Abweisung des Verlängerungsantrages gehemmt. Im Rahmen eines Berufungsverfahrens oder gemäß § 24g können die Fristen von Amts wegen geändert werden.
 (6) Die nach § 24 Abs. 1 und 3 zuständigen Behörden haben die Abs. 1 bis 5, 13 und 14 anzuwenden, soweit sie für ihren Wirkungsbereich maßgeblich sind.
 (7) Die nach § 24 Abs. 1 zuständige Behörde hat die Genehmigungsverfahren mit der nach § 24 Abs. 3 zuständigen Behörde zu koordinieren. Insbesondere ist abzustimmen, wie die Ergebnisse der Umweltverträglichkeitsprüfung in den einzelnen Genehmigungen berücksichtigt werden und auf eine Kontinuität der Sachverständigen im gesamten Verfahren hinzuwirken.
-(8) In den Genehmigungsverfahren nach Abs. 6 haben die nach den anzuwendenden Verwaltungsvorschriften und die vom jeweiligen Verfahrensgegenstand betroffenen Personen gemäß § 19 Abs. 1 Z 1 Parteistellung. Die im § 19 Abs. 1 Z 3 bis 6 angeführten Personen haben Parteistellung nach Maßgabe des § 19 mit der Berechtigung, die Einhaltung von Umweltschutzvorschriften als subjektives Recht im Verfahren wahrzunehmen und Beschwerde an das Bundesverwaltungsgericht sowie Revision an den Verwaltungsgerichtshof, Bürgerinitiativen auch Beschwerde an den Verfassungsgerichtshof zu erheben. Personen gemäß § 19 Abs. 1 Z 7 und § 19 Abs. 11 haben Parteistellung nach Maßgabe des § 19 mit der Berechtigung, die Einhaltung von Umweltschutzvorschriften im Verfahren wahrzunehmen und Beschwerde an das Bundesverwaltungsgericht sowie Revision an den Verwaltungsgerichtshof zu erheben. Wurde eine Umweltverträglichkeitsprüfung im vereinfachten Verfahren durchgeführt, so können Bürgerinitiativen gemäß § 19 Abs. 4 an den Verfahren als Beteiligte mit dem Recht auf Akteneinsicht teilnehmen. Für die Genehmigungsverfahren nach Abs. 6 und die Koordination nach Abs. 7 gilt § 24c Abs. 2 und 3.
+(8) In den Genehmigungsverfahren nach Abs. 6 haben die nach den anzuwendenden Verwaltungsvorschriften und die vom jeweiligen Verfahrensgegenstand betroffenen Personen gemäß § 19 Abs. 1 Z 1 Parteistellung. Die im § 19 Abs. 1 Z 3 bis 6 angeführten Personen haben Parteistellung nach Maßgabe des § 19 mit der Berechtigung, die Einhaltung von Umweltschutzvorschriften als subjektives Recht im Verfahren wahrzunehmen und Beschwerde an das Bundesverwaltungsgericht sowie Revision an den Verwaltungsgerichtshof, Bürgerinitiativen auch Beschwerde an den Verfassungsgerichtshof zu erheben. Personen gemäß § 19 Abs. 1 Z 7 und § 19 Abs. 11 haben Parteistellung nach Maßgabe des § 19 mit der Berechtigung, die Einhaltung von Umweltschutzvorschriften im Verfahren wahrzunehmen und Beschwerde an das Bundesverwaltungsgericht sowie Revision an den Verwaltungsgerichtshof zu erheben. Wurde eine Umweltverträglichkeitsprüfung im vereinfachten Verfahren durchgeführt, so können Bürgerinitiativen gemäß § 19 Abs. 4 an den Verfahren als Beteiligte mit dem Recht auf Akteneinsicht teilnehmen.
 (9) Im Verfahren nach § 24 Abs. 1 und 3 kann die Behörde auf Antrag des Projektwerbers/der Projektwerberin zunächst über alle Belange absprechen, die zur Beurteilung der grundsätzlichen Zulässigkeit des Vorhabens erforderlich sind. Diesfalls sind nur die zur Beurteilung der grundsätzlichen Zulässigkeit notwendigen Unterlagen vorzulegen. In der grundsätzlichen Genehmigung ist auch darüber abzusprechen, welchen Bereichen Detailgenehmigungen vorbehalten bleiben.
 (10) Die grundsätzliche Genehmigung in Verfahren nach § 24 Abs. 1 hat jedenfalls über die für die Trassenentscheidung nach dem Bundesstraßengesetz 1971 und dem Hochleistungsstreckengesetz vorgesehenen Genehmigungsvoraussetzungen abzusprechen. In Verwaltungsvorschriften und in Abs. 15 vorgesehene Zwangsrechte können ab Rechtswirksamkeit der Grundsatzgenehmigung in Anspruch genommen werden, soweit darin die Ergebnisse der Umweltverträglichkeitsprüfung nach Abs. 3 und 4 ausreichend berücksichtigt und soweit Gegenstand, Umfang und Notwendigkeit des Zwangsrechtes der grundsätzlichen Genehmigung zu entnehmen sind.
 (11) Auf der Grundlage der bereits ergangenen grundsätzlichen Genehmigung hat die Behörde über die Detailgenehmigungen nach Vorlage der hiefür erforderlichen weiteren Unterlagen im Detailverfahren unter Anwendung der Genehmigungsvoraussetzungen gemäß Abs. 1 bis 5 zu entscheiden. § 16 ist in den Detailverfahren nicht anzuwenden. Die vom Detailprojekt betroffenen Parteien bzw. Beteiligten gemäß Abs. 8 und mitwirkenden Behörden sind beizuziehen. Änderungen des grundsätzlich genehmigten Vorhabens können in der Detailgenehmigung insoweit vorgenommen werden, als die Kriterien des § 24g Abs. 1 erfüllt sind und die von der Änderung betroffenen Beteiligten gemäß Abs. 8 Gelegenheit hatten, ihre Interessen wahrzunehmen.
@@ -447,7 +459,7 @@ Bei der Entscheidung im Einzelfall ist § 24 Abs. 5 anzuwenden.
 (13) Genehmigungsbescheide nach Abs. 6 sind jedenfalls bei der bescheiderlassenden Behörde und in der Standortgemeinde mindestens acht Wochen zur öffentlichen Einsicht aufzulegen. Sie haben die Entscheidungsgründe sowie Angaben über die Beteiligung der Öffentlichkeit und eine Beschreibung der wichtigsten Maßnahmen, mit denen erhebliche nachteilige Auswirkungen vermieden, verringert und, soweit möglich, ausgeglichen werden, zu enthalten. Die Auflage ist in geeigneter Form, jedenfalls auch im Internet kundzumachen.
 (14) Erfolgt die Zustellung behördlicher Schriftstücke gemäß § 44f AVG durch Edikt, so ist die öffentliche Auflage abweichend von § 44f Abs. 2 AVG bei der zuständigen Behörde und in der Standortgemeinde vorzunehmen.
 (15) Für die Durchführung von Maßnahmen, die nach den Ergebnissen der Umweltverträglichkeitsprüfung eine Voraussetzung für die Genehmigungsfähigkeit eines Vorhabens bilden, kann das Eigentum an Liegenschaften, die dauernde oder zeitweilige Einräumung, Einschränkung und Aufhebung von dinglichen und obligatorischen Rechten (insbesondere Nutzungs- und Bestandsrechten) an solchen im Wege der Enteignung in Anspruch genommen werden. Dies gilt jedoch nur insoweit, als nicht andere Bundes- oder Landesgesetze eine Enteignung für diesen Zweck vorsehen. Auf Vorhaben des § 23a sind die Bestimmungen der §§ 18 bis 20a des Bundesstraßengesetzes 1971, auf Vorhaben des § 23b die Bestimmungen des Eisenbahn-Enteignungsentschädigungsgesetzes anzuwenden.
-(16) (Anm.: aufgehoben durch BGBl. I Nr. 77/2012)
+(Anm.: Abs. 16 aufgehoben durch BGBl. I Nr. 77/2012)
 
 ## § 24g
 <!-- {"label":"§ 24g","id":"NOR40141177","since":"2012-08-03","amended_by":"BGBl. I Nr. 77/2012"} -->
@@ -461,7 +473,7 @@ Die Behörde hat dabei notwendige Ergänzungen des Ermittlungsverfahrens zu vorz
 (3) Für Vorhaben nach § 23a gilt darüber hinaus: Immissionsneutrale Änderungen zur Anpassung an den Stand der Technik, immissionsneutrale Änderungen der technischen Ausführung sowie Änderungen der Bauabwicklung mit irrelevanten Auswirkungen sind nicht genehmigungspflichtig, wenn die Genehmigungsvoraussetzungen nach § 24f Abs. 1 eingehalten werden. § 24f Abs. 1 Z 2 lit. a gilt in Bezug auf das Eigentum oder sonstige dingliche Rechte der Nachbarn/Nachbarinnen auch als eingehalten, wenn die von der Änderung betroffenen Nachbarn/Nachbarinnen dieser nachweislich zugestimmt haben. Der Projektwerber/Die Projektwerberin hat über das Vorliegen der oben angeführten Voraussetzungen eine im Rahmen seiner Befugnis ausgestellte Bestätigung eines Ziviltechnikers oder Ingenieurbüros einzuholen und der Behörde auf Verlangen vorzulegen. Eine Auflistung der auf Grund dieser Bestimmung vorgenommenen Änderungen ist der Fertigstellungsanzeige gemäß § 24h Abs. 1 anzufügen.
 
 ## § 24h
-<!-- {"label":"§ 24h","id":"NOR40108753","since":"2009-08-19","amended_by":"BGBl. I Nr. 87/2009"} -->
+<!-- {"label":"§ 24h","id":"NOR40179820","since":"2016-02-24","amended_by":"BGBl. I Nr. 4/2016"} -->
 
 **Fertigstellung, Zuständigkeitsübergang, Kontrollen**
 § 24h. (1) Die Fertigstellung des Vorhabens ist den Behörden vor der Inbetriebnahme vom Projektwerber/von der Projektwerberin anzuzeigen. Sollen Teile des Vorhabens in Betrieb genommen werden, so ist deren Fertigstellung anzuzeigen.
@@ -470,7 +482,7 @@ Die Behörde hat dabei notwendige Ergänzungen des Ermittlungsverfahrens zu vorz
 (4) Die Zuständigkeit zur Vollziehung und Überwachung der Einhaltung der Genehmigungsbescheide richtet sich ab dem Zuständigkeitsübergang gemäß Abs. 3 nach den angewendeten Verwaltungsvorschriften und § 24f Abs. 6.
 (5) Die Behörde gemäß § 24 Abs. 1 hat gemeinsam mit den mitwirkenden Behörden das Vorhaben frühestens drei Jahre, spätestens fünf Jahre nach Verkehrsfreigabe daraufhin zu überprüfen, ob die Genehmigungsbescheide eingehalten werden und ob die Annahmen und Prognosen der Umweltverträglichkeitsprüfung mit den tatsächlichen Auswirkungen des Vorhabens auf die Umwelt übereinstimmen. Die Ergebnisse der Nachkontrolle sind den mitwirkenden Behörden und dem Bundesminister/der Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu übermitteln.
 (6) Die zuständigen Behörden haben die Beseitigung von im Rahmen der Überprüfung nach Abs. 2 oder der Nachkontrolle wahrgenommenen Mängeln und Abweichungen zu veranlassen.
-(7) Für die Verfahren nach Abs. 2 und 5 gelten § 23 und § 24c Abs. 2 und 3.
+(7) Für die Verfahren nach Abs. 2 und 5 gilt § 23
 
 ## § 24i
 <!-- {"label":"§ 24i","id":"NOR40058755","since":"2005-01-01","amended_by":"BGBl. I Nr. 153/2004"} -->
@@ -560,10 +572,56 @@ Die Behörde hat dabei notwendige Ergänzungen des Ermittlungsverfahrens zu vorz
 **Verschwiegenheitspflichten**
 § 29. Die Mitglieder des Umweltrates und die nach § 28 Abs. 2 zu den Beratungen zugezogenen Personen sind zur Verschwiegenheit über alle ihnen ausschließlich aus ihrer Tätigkeit im Umweltrat bekannt gewordenen Tatsachen verpflichtet, sofern die Geheimhaltung im öffentlichen Interesse oder im Interesse einer Partei geboten ist.
 
-## § 39
-<!-- {"label":"§ 39","id":"NOR40151800","since":"2014-01-01","amended_by":"BGBl. I Nr. 95/2013"} -->
+## § 30
+<!-- {"label":"§ 30","id":"NOR40179824","since":"2016-02-24","amended_by":"BGBl. I Nr. 4/2016"} -->
 
-**6. ABSCHNITT**
+**6. Abschnitt**
+**Besondere Bestimmungen für Vorhaben von gemeinsamem Interesse**
+**Vorhaben von gemeinsamem Interesse**
+§ 30. (1) Die Bestimmungen dieses Abschnittes gelten für UVP-pflichtige Vorhaben, die nach Art. 2 Z 4 der Verordnung (EU) Nr. 347/2013 (TEN-E-VO) Vorhaben von gemeinsamem Interesse (PCI) sind.
+(2) Verfahren über Vorhaben von gemeinsamem Interesse sind von der Behörde prioritär zu behandeln und es ist für eine effiziente Durchführung Sorge zu tragen.
+(3) Die Energie-Infrastrukturbehörde gemäß § 6 des Bundesgesetz zur Durchführung der Verordnung (EU) Nr. 347/2013 zur Leitlinien für die europäische Infrastruktur (Energie-Infrastrukturgesetz – E-InfrastrukturG), BGBl. I Nr. 4/2016, unterstützt und koordiniert die gemäß Kapitel III der TEN-E-VO erforderlichen Aufgaben der Behörde.
+(4) Sind für ein Vorhaben von gemeinsamem Interesse mehrere UVP-Behörden zuständig, unterstützt und koordiniert die Energie-Infrastrukturbehörde die Durchführung der Verfahren nach diesem Abschnitt. Dazu hat die Energie-Infrastrukturbehörde folgende Aufgaben und Befugnisse:
+- 1. Unterstützung der UVP-Behörden im Vorantragsabschnitt und im UVP-Verfahren;
+- 2. Einsetzung einer Arbeitsgruppe zur Koordination der effizienten Verfahrensabwicklung;
+- 3. Koordination der Erstellung abgestimmter Zeitpläne für den Vorantragsabschnitt und das UVP-Verfahren, wobei für den Vorantragsabschnitt längstens zwei Jahre und für das UVP-Verfahren bis zur Entscheidung längstens ein Jahr und sechs Monate vorzusehen sind;
+- 4. Kontrolle der Einhaltung des Zeitplans;
+- 5. Einholung von Informationen und Berichten über den Fortgang des Verfahrens einschließlich Akteneinsicht.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR40179825","since":"2016-02-24","amended_by":"BGBl. I Nr. 4/2016"} -->
+
+**Vorantragsabschnitt**
+§ 31. (1) Der Projektwerber/die Projektwerberin eines Vorhabens von gemeinsamem Interesse hat die Durchführung eines Vorantragsabschnitts nach Art. 10 der TEN-E-VO zu beantragen. Dem Antrag sind eine Darlegung der Grundzüge des Vorhabens, ein Konzept für die Umweltverträglichkeitserklärung, eine Übersicht über die wichtigsten anderen vom Projektwerber/von der Projektwerberin geprüften Lösungsmöglichkeiten mit einer Begründung der Wahl des beantragten Vorhabens und eine Konzept für die Beteiligung der Öffentlichkeit, einschließlich eines Berichts über allfällige bereits erfolgte Informationen und Anhörungen der Öffentlichkeit, anzuschließen.
+(2) Die Behörde hat die in Abs. 1 genannten Unterlagen der Energie-Infrastrukturbehörde, den mitwirkenden Behörden, dem Bundesminister/der Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und dem Umweltanwalt zur Stellungnahme, ob die Unterlagen reif für den Beginn des Vorantragsabschnitt sind, zu übermitteln. Unter Berücksichtigung der eingelangten Stellungnahmen teilt die Behörde dem Projektwerber/der Projektwerberin spätestens drei Monate nach Antragstellung mit, ob die Unterlagen reif für den Beginn des Vorantragsabschnitts sind oder begründet, dass offensichtliche Mängel des Vorhabens oder der Unterlagen bestehen, die einen Beginn des Vorantragsabschnitts nicht erlauben.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR40179826","since":"2016-02-24","amended_by":"BGBl. I Nr. 4/2016"} -->
+
+**Beteiligung im Vorantragsabschnitt**
+§ 32. (1) Im Vorantragsabschnitt ist die Energie-Infrastrukturbehörde miteinzubeziehen und die mitwirkenden Behörden, der Bundesminister/die Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, der Umweltanwalt, die Standortgemeinde(n) und gemäß § 19 Abs. 7 anerkannte Umweltorganisationen, deren Berechtigungsbereich sich auf das Bundesland des Standortes erstreckt, sind zum Vorhaben und den vorgelegten Unterlagen anzuhören und können eine Stellungnahme abgeben. Die Unterlagen sind auf der Internetseite der Behörde bereitzustellen.
+(2) Die Behörde hat eine öffentliche Erörterung nach § 44c Abs. 1 und 2 AVG an dem Ort abzuhalten, der der Sachlage nach am zweckmäßigsten erscheint. Die Erörterung ist unter Beiziehung der Energie-Infrastrukturbehörde, der mitwirkenden Behörden und anderer Legalparteien und Amtsstellen, die nach den im UVP-Verfahren mitanzuwendenden Verwaltungsvorschriften zu beteiligen sind, vorzunehmen. Bei der öffentlichen Erörterung hat der Projektwerber/die Projektwerberin die Grundzüge des Vorhabens und die wichtigsten anderen vom ihm/ihr geprüften Lösungsmöglichkeiten mit der Begründung der Wahl des beantragten Vorhabens darzulegen. Über die öffentliche Erörterung ist eine Niederschrift zu erstellen, die auf der Internetseite der Behörde zu veröffentlichen ist.
+(3) Kann ein Vorhaben von gemeinsamem Interesse voraussichtlich erhebliche Umweltauswirkungen auf einen anderen Staat haben, ist der betroffene Staat, in sinngemäßer Anwendung des § 10, über das Vorhaben und die möglichen grenzüberschreitenden Auswirkungen bereits im Vorantragsabschnitt und über die öffentliche Erörterung zu informieren und ist dem betroffenen Staat die Möglichkeit zur Stellungnahme einzuräumen.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR40179827","since":"2016-02-24","amended_by":"BGBl. I Nr. 4/2016"} -->
+
+**Zeitplan, Mitteilung**
+§ 33. (1) Die Behörde erstellt in Zusammenarbeit mit dem Projektwerber/der Projektwerberin und der Energie-Infrastrukturbehörde in sinngemäßer Anwendung des § 7 Abs. 1 einen Zeitplan, der für die weiteren Schritte des Vorantragsabschnitts und für das UVP-Verfahren einen straffen Ablauf vorsieht. Dabei sind für den Vorantragsabschnitt längstens zwei Jahre und für das Genehmigungsverfahren bis zur Entscheidung (§ 17) längsten ein Jahr und sechs Monate vorzusehen. Verzögerungen bei der Erstellung der Einreichunterlagen sind vom Projektwerber/der Projektwerberin der Behörde und der Energie-Infrastrukturbehörde, Verzögerungen im Verfahren sind von der Behörde der Energie-Infrastrukturbehörde mitzuteilen und zu begründen.
+(2) Spätestens sechs Monate nach dem Antrag gemäß § 31 Abs. 1 legt die Behörde in Zusammenarbeit mit der Energie-Infrastrukturbehörde, den mitwirkenden Behörden, dem Bundesminister/der Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unter Berücksichtigung der eingelangten Stellungnahmen und der Ergebnisse der öffentlichen Erörterung, die Unterlagen und den Detailierungsgrad der Informationen fest, die vom Projektwerber/der Projektwerberin für die Einleitung der Umweltverträglichkeitsprüfung (§ 5) voraussichtlich benötigt werden und teilt mit, welche Aspekte bei der Ausarbeitung des Detailprojekts zu beachten sind.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR40179828","since":"2016-02-24","amended_by":"BGBl. I Nr. 4/2016"} -->
+
+**Beteiligung der Energie-Infrastrukturbehörde**
+§ 34. (1) Die Energie-Infrastrukturbehörde ist im UVP-Verfahren wie eine mitwirkende Behörde einzubinden und darüber hinaus regelmäßig über den Fortgang des Verfahrens und allfällige Probleme bei der Durchführung zu informieren. Der Energie-Infrastrukturbehörde sind die Entscheidungen gemäß §§ 17 bis 18b zu übermitteln.
+(2) In Verfahren nach § 10 bezüglich möglicher grenzüberschreitender Auswirkungen ist die Energie-Infrastrukturbehörde zu beteiligen.
+(3) Die Behörde hat der Energie-Infrastrukturbehörde die notwendigen Informationen zur Erfüllung der in der TEN-E-VO vorgesehenen Berichtspflichten zu übermitteln.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR40179829","since":"2016-02-24","amended_by":"BGBl. I Nr. 4/2016"} -->
+
+**7. ABSCHNITT**
 **GEMEINSAME BESTIMMUNG**
 **Behörden und Zuständigkeit**
 § 39. (1) Für die Verfahren nach dem ersten und zweiten Abschnitt ist die Landesregierung zuständig. Die Zuständigkeit der Landesregierung erstreckt sich auf alle Ermittlungen, Entscheidungen und Überwachungen nach den gemäß § 5 Abs. 1 betroffenen Verwaltungsvorschriften und auf Änderungen gemäß 18b. Sie erfasst auch die Vollziehung der Strafbestimmungen. Die Landesregierung kann die Zuständigkeit zur Durchführung des Verfahrens, einschließlich der Verfahren gemäß Abs. 4 und § 45, und zur Entscheidung ganz oder teilweise der Bezirksverwaltungsbehörde übertragen. Gesetzliche Mitwirkungs- und Anhörungsrechte werden dadurch nicht berührt.
@@ -630,7 +688,7 @@ Die Behörde hat dabei notwendige Ergänzungen des Ermittlungsverfahrens zu vorz
   - d) entgegen § 23 Abs. 1 und 2 Erhebungen, Kontrollen oder Probenahmen nicht ermöglicht oder behindert oder Auskünfte nicht erteilt oder verlangte Unterlagen nicht zur Verfügung stellt.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40161424","since":"2014-03-13","amended_by":"BGBl. I Nr. 14/2014"} -->
+<!-- {"label":"§ 46","id":"NOR40179821","since":"2016-02-24","amended_by":"BGBl. I Nr. 4/2016"} -->
 
 **Inkrafttreten, Außerkraftreten, Übergangsbestimmungen**
 § 46. (1) Dieses Bundesgesetz tritt, sofern im folgenden nichts anderes bestimmt wird, am 1. Juli 1994 in Kraft.
@@ -684,15 +742,18 @@ Die Behörde hat dabei notwendige Ergänzungen des Ermittlungsverfahrens zu vorz
 - 3. Die § 3 Abs. 3, § 4 Abs. 2 und 4, sowie § 6 Abs. 2 und 4 des Verwaltungsgerichtsbarkeits-Übergangsgesetzes gelten sinngemäß.
 - 4. Verfahren, die mit Ablauf des 31. Dezember 2013 beim Umweltsenat auf Grund eines Devolutionsantrages gemäß § 73 Abs. 2 AVG anhängig sind, sind vom Bundesverwaltungsgericht als Säumnisbeschwerdeverfahren weiterzuführen.
 - 5. Beschwerden gegen Entscheidungen von Verwaltungsbehörden über Vorhaben nach den §§ 23a oder 23b, die nach dem 31. Dezember 2013 getroffen werden, in Verfahren, die vor dem 31. Dezember 2012 eingeleitet wurden und gegen die nach der bis zum 31. Dezember 2013 geltenden Rechtslage kein ordentliches Rechtsmittel zulässig gewesen wäre, kommt keine aufschiebende Wirkung zu. § 30 Abs. 2 und 3 VwGG gilt sinngemäß.
+(25) Die Bestimmungen des neu eingefügten 6. Abschnittes sind auf Vorhaben nicht anzuwenden, für die ein UVP-Verfahren gemäß § 5 oder ein Vorverfahren gemäß § 4 unter direkter Anwendung des Art. 10 der TEN-E-VO vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 4/2016 eingeleitet wurde.
+(26) § 3 Abs. 7a i.d.F. BGBl. I Nr. 4/2016 gilt auch für jene Fälle, in denen der Bescheid vor Inkrafttreten dieser Novelle erlassen wurde und die Beschwerdefrist noch nicht abgelaufen ist. In diesen Fällen beginnt die Beschwerdefrist für die Nachbarinnen/Nachbarn gegen den Feststellungsbescheid mit dem Tag des Inkrafttretens dieser Novelle zu laufen. Für Vorhaben, bei denen am 15. April 2015 noch nicht alle nach den Verwaltungsvorschriften erforderlichen Genehmigungen oder erforderlichen Zwangsrechte rechtskräftig erteilt oder bei denen am 15. April 2015 gegen Genehmigungen oder Zwangsrechte eine Revision beim Verwaltungsgerichtshof oder eine Beschwerde beim Verfassungsgerichtshof anhängig sind, gilt für den Fall der Aufhebung oder Nichtigerklärung aus dem Grund, weil darin eine nach dem Urteil des Gerichtshofes der Europäischen Union vom 16. April 2015, C-570/13, als unionsrechtswidrig beurteilte bindende Wirkung von Feststellungsbescheiden nach § 3 Abs. 7 oder § 24 Abs. 5 angenommen wird, § 42a mit der Maßgabe, dass bis zur Rechtskraft des Ersatzbescheides oder Ersatzurteils, längstens jedoch drei Jahre ab der Zustellung der die Genehmigung aufhebenden oder als nichtig erklärenden Entscheidung an den Projektwerber/die Projektwerberin, das Recht zur Errichtung und zum Betrieb des Vorhabens weiter ausgeübt werden kann.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40058763","since":"2005-01-01","amended_by":"BGBl. I Nr. 153/2004"} -->
+<!-- {"label":"§ 47","id":"NOR40179822","since":"2016-02-24","amended_by":"BGBl. I Nr. 4/2016"} -->
 
 **Vollziehung**
 § 47. (1) Für die Vollziehung dieses Bundesgesetzes ist, soweit sie dem Bund zukommt und die Abs. 2 bis 4 nicht anderes bestimmen, der/die Bundesminister/in für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, ansonsten die Landesregierung zuständig.
 (2) Für die Vollziehung der §§ 23a bis 24h und des § 45 in Bezug auf diese Bestimmungen ist der/die Bundesminister/in für Verkehr, Innovation und Technologie zuständig, soweit Genehmigungsverfahren jedoch von anderen Behörden durchzuführen sind, die jeweils mit der Vollziehung der darauf anzuwendenden Verwaltungsvorschriften betrauten Bundesminister/innen.
 (3) Für die Vollziehung der §§ 21, 22 und 23 sind, soweit sie dem Bund zukommt, die jeweils mit der Vollziehung dieser Verwaltungsvorschriften betrauten Bundesminister/innen zuständig.
 (4) Für die Vollziehung des § 19 Abs. 7 und die Erlassung eines Bescheides gemäß Abs. 9 ist der Bundesminister/die Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister/der Bundesministerin für Wirtschaft und Arbeit zuständig.
+(5) Für die Vollziehung der Aufgaben der Energie-Infrastrukturbehörde nach dem 6. Abschnitt ist der Bundesminister/die Bundesministerin für Wissenschaft, Forschung und Wirtschaft zuständig.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40141179","since":"2012-08-03","amended_by":"BGBl. I Nr. 77/2012"} -->
