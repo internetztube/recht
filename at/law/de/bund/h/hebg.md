@@ -24,7 +24,7 @@ language_status: "official"
 (3) Die Führung einer Berufs- oder Ausbildungsbezeichnung gemäß Abs. 1 und 2 oder die Führung anderer verwechselbarer Berufs- und Ausbildungsbezeichnungen durch hiezu nicht berechtigte Personen ist verboten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40156283","since":"2013-09-27","amended_by":"BGBl. I Nr. 197/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40179710","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Tätigkeitsbereich**
 § 2. (1) Der Hebammenberuf umfaßt die Betreuung, Beratung und Pflege der Schwangeren, Gebärenden und Wöchnerin, die Beistandsleistung bei der Geburt sowie die Mitwirkung bei der Mutterschafts- und Säuglingsfürsorge.
@@ -50,7 +50,7 @@ language_status: "official"
 - 6. MTD-Gesetz, BGBl. Nr. 460/1992,
 - 7. MTF-SHD-G, BGBl. Nr. 102/1961,
 - 7a. Musiktherapiegesetz – MuthG, BGBl. I Nr. 93/2008,
-- 8. Psychologengesetz, BGBl. Nr. 360/1990,
+- 8. Psychologengesetz 2013, BGBl. I Nr. 182/2013,
 - 9. Psychotherapiegesetz, BGBl. Nr. 361/1990,
 - 10. Sanitätergesetz – SanG, BGBl. I Nr. 30/2002,
 - 11. Zahnärztegesetz – ZÄG, BGBl. I Nr. 126/2005,
@@ -399,14 +399,15 @@ eingerichtet werden.
 (3) Die Landesgeschäftsstellen des Österreichischen Hebammengremiums haben in ihre Aufschrift einen auf ihren Wirkungskreis hinweisenden Zusatz aufzunehmen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40156299","since":"2013-10-25","amended_by":"BGBl. I Nr. 197/2013"} -->
+<!-- {"label":"§ 40","id":"NOR40179715","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Wirkungskreis**
 § 40. (1) Das Österreichische Hebammengremium nimmt die gemeinsamen beruflichen, sozialen und wirtschaftlichen Belange der in Österreich tätigen Hebammen wahr, überwacht die Erfüllung der Berufspflichten der Hebammen und sorgt für die Wahrung des Berufsansehens des Hebammenstandes.
 (2) Das Österreichische Hebammengremium hat insbesondere folgende Aufgaben:
 - 1. Führen eines Verzeichnisses aller zur Berufsausübung in Österreich berechtigten Hebammen (Hebammenregister);
 - 2. Ausstellen von Hebammenausweisen gemäß § 16;
-- 3. Zulassung zur Berufsausübung gemäß § 12, Entgegennahme von Meldungen und Ausstellung von Bescheinigungen gemäß § 21;
+- 2a. Entziehung der Berufsberechtigung gemäß § 22, Versagung der Eintragung in das Hebammenregister gemäß § 42b;
+- 3. Anerkennung von Berufsqualifikationen gemäß § 12, Entgegennahme von Meldungen und Ausstellung von Bescheinigungen gemäß § 21;
 - 4. Erstellen von Richtlinien für die Veranstaltung von Fortbildungskursen gemäß § 37 sowie Sorgetragung für deren Durchführung;
 - 5. Erstellen von Dokumentationsrichtlinien für freiberuflich tätige Hebammen;
 - 6. Zurverfügungstellen von Informationen über sanitätsrechtliche Vorschriften an Hebammen aus dem Europäischen Wirtschaftsraum, die ihren Beruf in Österreich ausüben;
@@ -749,7 +750,7 @@ in österreichisches Recht umgesetzt.
 (6) § 54a Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2002 tritt mit 1. Jänner 2003 in Kraft.
 
 ## § 62a
-<!-- {"label":"§ 62a","id":"NOR40156296","since":"2013-09-27","amended_by":"BGBl. I Nr. 197/2013"} -->
+<!-- {"label":"§ 62a","id":"NOR40179718","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 § 62a. (1) Mit 1. Juni 2002 treten
 - 1. § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2002 sowie
@@ -766,10 +767,11 @@ in Kraft.
 - 2. Das Inhaltsverzeichnis, § 22, § 22a und § 42d Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 197/2013 treten mit 1. Jänner 2014 in Kraft.
 - 3. § 9 Abs. 1 und 2, § 9a, § 12 Abs. 1 und Abs. 4, § 12 Abs. 5 Z 1, § 40 Abs. 2 Z 8a, § 41 Abs. 6 und § 61b Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 197/2013 treten mit 25. Oktober 2013 in Kraft; gleichzeitig tritt § 12 Abs. 2 außer Kraft.
 - 4. § 2 Abs. 3 Z 4a und Z 7a, § 5 Abs. 2, § 11 Abs. 4 Z 3, § 40 Abs. 4, § 50a und die Überschrift zu § 61b in der Fassung des Bundesgesetzes BGBl. I Nr. 197/2013 treten mit Ablauf des Tages der Kundmachung in Kraft; gleichzeitig treten der 4. Abschnitt, § 37 Abs. 2 und 3 und § 61b Z 4 und 5 außer Kraft. Ausbildungen an Hebammenakademien, die vor diesem Zeitpunkt begonnen worden sind, sind nach den bis zu diesem Zeitpunkt geltenden Bestimmungen fortzusetzen und abzuschließen.
-(7) (Anm.: wurde nicht vergeben)
+(Anm.: Abs. 7 wurde nicht vergeben)
 (8) Mit 1. Jänner 2014 treten
 - 1. § 12 Abs. 2 Z 3 und § 42b in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 in Kraft sowie
 - 2. § 12 Abs. 7, § 17 Abs. 4, § 21 Abs. 6 letzter Satz, § 38 Abs. 3 und § 42b Abs. 2 außer Kraft.
+(9) Mit 18. Jänner 2016 treten § 12 Abs. 1 Z 3, Abs. 5 Z 4 und 4a, Abs. 6 und 7, § 21 Abs. 2 Z 2 bis 4, § 22 Abs. 4, § 22a Abs. 7, § 41 Abs. 6 und § 61b Z 1, 2, 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2016 in Kraft.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40097202","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
