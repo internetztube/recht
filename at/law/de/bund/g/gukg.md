@@ -127,6 +127,12 @@ im Einzelfall ausgeübt werden, sofern die Person gemäß Abs. 1 dauernd oder zu
 (4) Die Anordnung ist nach Maßgabe pflegerischer und qualitätssichernder Notwendigkeiten befristet, höchstens aber für die Dauer des Betreuungsverhältnisses, zu erteilen. Sie ist schriftlich zu widerrufen, wenn dies aus Gründen der Qualitätssicherung oder auf Grund der Änderung des Zustandsbildes der betreuten Person erforderlich ist; in begründeten Fällen und, sofern die Eindeutigkeit und Zweifelsfreiheit sichergestellt sind, kann der Widerruf mündlich erfolgen. In diesen Fällen ist dieser unverzüglich, längstens innerhalb von 24 Stunden, schriftlich zu dokumentieren.
 (5) Die Person gemäß Abs. 1 ist verpflichtet, der anordnenden Person unverzüglich alle Informationen zu erteilen, die für die Anordnung von Bedeutung sein könnten, insbesondere Veränderung des Zustandsbilds der betreuten Person oder Unterbrechung der Betreuungstätigkeit.
 
+## § 3d
+<!-- {"label":"§ 3d","id":"NOR40179697","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
+
+**Pflegepraktikum von Studierenden**
+§ 3d. Studierende einer Ausbildung in einem Gesundheitsberuf sind berechtigt, im Rahmen eines in den Studienvorschriften vorgesehenen Pflegepraktikums unterstützende Tätigkeiten bei der Basisversorgung gemäß Anlage 2 Punkt 3 der Vereinbarung über Sozialbetreuungsberufe unter Anleitung und Aufsicht eines Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege durchzuführen, sofern sie die theoretische Ausbildung des Ausbildungsmoduls „Unterstützung bei der Basisversorgung“ gemäß GuK-BAV, eine gleichwertige theoretische Ausbildung oder eine Ausbildung in einem Gesundheitsberuf erfolgreich absolviert haben. Die berufsmäßige Ausübung dieser Tätigkeiten ist untersagt.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12140575","since":"1997-09-01"} -->
 
@@ -1708,7 +1714,7 @@ innerhalb von jeweils fünf Jahren Fortbildungen in der Dauer von mindestens 40 
 (2) Über den Besuch einer Fortbildung ist eine Bestätigung auszustellen.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40097155","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 105","id":"NOR40179695","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **4. Hauptstück**
 **Strafbestimmungen**
@@ -1716,7 +1722,7 @@ innerhalb von jeweils fünf Jahren Fortbildungen in der Dauer von mindestens 40 
 - 1. eine Tätigkeit des gehobenen Dienstes für Gesundheits- und Krankenpflege oder der Pflegehilfe ausübt, ohne hiezu durch dieses Bundesgesetz oder eine andere gesetzliche Vorschrift berechtigt zu sein, oder
 - 2. jemanden, der hiezu durch dieses Bundesgesetz oder eine andere gesetzliche Vorschrift nicht berechtigt ist, zu einer Tätigkeit des gehobenen Dienstes für Gesundheits- und Krankenpflege oder der Pflegehilfe heranzieht oder
 - 3. eine Tätigkeit unter einer der in diesem Bundesgesetz festgelegten Berufsbezeichnungen (§§ 12 und 83) ausübt, ohne hiezu berechtigt zu sein, oder
-- 4. einer oder mehreren in § 3b Abs. 3, 4 und 6, § 3c Abs. 2, 3 und 5, § 4 Abs. 3, § 6, § 12 Abs. 6, § 35, § 36 Abs. 1 und 4, § 37 Abs. 2 bis 4, § 38, § 39 Abs. 2 und 3, § 50 Abs. 1, § 52 Abs. 3, § 64 Abs. 3, § 65 Abs. 5, § 83 Abs. 3, § 90, § 96 Abs. 1 oder § 104a Abs. 3 enthaltenen Anordnungen oder Verboten zuwiderhandelt oder
+- 4. einer oder mehreren in § 3b Abs. 3, 4 und 6, § 3c Abs. 2, 3 und 5, § 4 Abs. 3, § 6, § 12 Abs. 6, § 30a Abs. 3, § 35, § 36 Abs. 1 und 4, § 37 Abs. 2 bis 4, § 38, § 39 Abs. 2 und 3, § 50 Abs. 1, § 52 Abs. 3, § 64 Abs. 3, § 65 Abs. 5, § 83 Abs. 3, § 90, § 96 Abs. 1 oder § 104a Abs. 3 enthaltenen Anordnungen oder Verboten zuwiderhandelt oder
 - 5. Anordnungen oder Verboten zuwiderhandelt, die in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthalten sind.
 (2) Der Versuch ist strafbar.
 
@@ -1855,7 +1861,7 @@ unterbrochen haben, sind unter der Voraussetzung der erfolgreichen Absolvierung 
 (3) Für Personen, die vor dem 1. Jänner 2014 die Aussetzung des Verfahrens gemäß § 28a Abs. 7 in der Fassung vor der Novelle BGBl. I Nr. 185/2013 beantragt haben, gilt § 28 Abs. 7 zweiter bis vierter Satz in der Fassung vor der Novelle BGBl. I Nr. 185/2013.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40155749","since":"2013-08-08","amended_by":"BGBl. I Nr. 185/2013"} -->
+<!-- {"label":"§ 117","id":"NOR40179696","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Inkrafttreten**
 § 117. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
@@ -1887,6 +1893,7 @@ in Kraft.
 (18) Mit 1. Juli 2015 treten
 - 1. der Eintrag zu § 65c im Inhaltsverzeichnis, § 65a Abs. 1, die Überschrift zu § 65c und § 65c Abs. 1, 2, 4 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/2013 in Kraft sowie
 - 2. der Eintrag zu § 65b im Inhaltsverzeichnis und § 65b samt Überschrift außer Kraft.
+(19) Mit 18. Jänner 2016 treten das Inhaltsverzeichnis, § 2a Z 1, 2, 4 und 5, § 28a Abs. 5 Z 4 und 4a, Abs. 6, 9 und 10, § 28b samt Überschrift, § 29 Abs. 1 Z 3, § 30 Abs. 1, § 30a samt Überschrift, § 39 Abs. 2 Z 2 bis 4, § 39a samt Überschrift, § 40 Abs. 4, § 41 Abs. 1a, § 87 Abs. 9 und 10 und § 91 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2016 in Kraft.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12140689","since":"1997-09-01"} -->
