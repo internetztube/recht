@@ -155,7 +155,7 @@ vorzusehen.
 § 11. Der Bundesminister (Die Bundesministerin) für Gesundheit, Familie und Jugend hat erforderlichenfalls nähere Bestimmungen über die Kompetenzen, die im Rahmen der Ausbildung für die mitverantwortliche und eigenverantwortliche Berufsausübung der Musiktherapie erworben werden müssen, einschließlich der Mindestanforderungen an die Ausbildungen, durch Verordnung festzulegen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40179903","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 12","id":"NOR40179918","since":"2016-02-27","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **4. Abschnitt**
 **Berufsberechtigung**
@@ -173,7 +173,7 @@ vorzusehen.
   - c) ein Diplom über eine absolvierte musiktherapeutische Ausbildung an einer in- oder ausländischen postsekundären Bildungseinrichtung, sofern diese von einer österreichischen Universität oder österreichischen Fachhochschule, die eine Ausbildung für die eigenverantwortliche Berufsausübung der Musiktherapie anbietet, als dieser gleichwertig anerkannt wurde.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40179946","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 13","id":"NOR40179904","since":"2016-02-27","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **Voraussetzungen für die mitverantwortliche Berufsausübung der Musiktherapie**
 § 13. (1) Zur mitverantwortlichen Berufsausübung der Musiktherapie bedarf es des Nachweises der Erfüllung der nachfolgend angeführten allgemeinen und besonderen Voraussetzungen sowie der Eintragung in die Musiktherapeutenliste, erforderlichenfalls nach Anhörung von Sachverständigen.
@@ -189,7 +189,7 @@ vorzusehen.
   - c) ein Diplom über eine absolvierte musiktherapeutische Ausbildung an einer in- oder ausländischen postsekundären Bildungseinrichtung, sofern diese von einer österreichischen Universität oder österreichischen Fachhochschule, die eine Ausbildung für die mitverantwortliche Berufsausübung der Musiktherapie anbietet, als dieser gleichwertig anerkannt wurde.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40179947","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 14","id":"NOR40179905","since":"2016-02-27","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **Musiktherapeutische Qualifikationsnachweise aus dem EWR**
 § 14. (1) Der Bundesminister (Die Bundesministerin) für Gesundheit hat Qualifikationsnachweise für den reglementierten Beruf des Musiktherapeuten (der Musiktherapeutin) in Form der
@@ -310,14 +310,8 @@ Sofern eine vorherige Anzeige aus Gründen der Dringlichkeit, insbesondere im Fa
 - 2. ihm (ihr) die Berechtigung zur Berufsausübung zum Zeitpunkt der Ausstellung der Bescheinigung nicht, auch nicht vorübergehend, entzogen ist.
 (10) Der Bundesminister (Die Bundesministerin) für Gesundheit übermittelt Informationen gemäß Abs. 8 und 9 erforderlichenfalls an die zuständigen Behörden der anderen Mitgliedstaaten der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft vorrangig im Wege des IMI.
 
-## § 16
-<!-- {"label":"§ 16","id":"NOR40161759","since":"2014-04-25"} -->
-
-**EWR-Musiktherapie-Verordnung**
-§ 16. Der Bundesminister (Die Bundesministerin) für Gesundheit, Familie und Jugend hat Näheres über die musiktherapeutischen Qualifikationsnachweise aus der EU oder dem EWR und der Schweizerischen Eidgenossenschaft, insbesondere über die Durchführung der Prüfung der Gleichwertigkeit der fachlichen Qualifikation und die Festlegung von Ausgleichsmaßnahmen, durch Verordnung festzulegen.
-
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40099600","since":"2009-07-01"} -->
+<!-- {"label":"§ 17","id":"NOR40179907","since":"2016-02-27","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **Erlöschen der Berufsberechtigung**
 § 17. (1) Die Berechtigung zur Berufsausübung der Musiktherapie erlischt
@@ -325,7 +319,7 @@ Sofern eine vorherige Anzeige aus Gründen der Dringlichkeit, insbesondere im Fa
 - 2. wenn hervorkommt, dass eine für die Berufsausübung der Musiktherapie erforderliche Voraussetzung schon ursprünglich nicht bestanden hat, oder
 - 3. auf Grund einer länger als fünf Jahre dauernden Unterbrechung der Berufsausübung der Musiktherapie oder
 - 4. auf Grund von Verzicht auf die Berufsausübung der Musiktherapie.
-(2) Der Bundesminister (Die Bundesministerin) für Gesundheit, Familie und Jugend hat, erforderlichenfalls nach Einholung eines Gutachtens von Sachverständigen, in den Fällen des Abs. 1 sowie im Fall des Todes des Musiktherapeuten (der Musiktherapeutin) die Streichung aus der Musiktherapeutenliste vorzunehmen und in den Fällen des Abs. 1 mit Bescheid festzustellen, dass die Berechtigung zur Berufsausübung der Musiktherapie und zur Führung der entsprechenden Berufs- und Zusatzbezeichnung nicht besteht. In diesem Zusammenhang ist auch festzustellen, zu welchem Zeitpunkt die Berufsberechtigung erloschen ist oder, falls dieser nicht festgestellt werden kann, zu welchem Zeitpunkt die Berufsberechtigung als erloschen angenommen wird. Im Fall der Streichung ist der bisherige Eintrag in Evidenz zu halten. Eine allfällige Wiedereintragung ist bei Erfüllung der entsprechenden allgemeinen und besonderen Voraussetzungen möglich.
+(2) Der Bundesminister (Die Bundesministerin) für Gesundheit, Familie und Jugend hat, erforderlichenfalls nach Einholung eines Gutachtens von Sachverständigen, in den Fällen des Abs. 1 sowie im Fall des Todes des Musiktherapeuten (der Musiktherapeutin) die Streichung aus der Musiktherapeutenliste vorzunehmen und in den Fällen des Abs. 1 mit Bescheid festzustellen, dass die Berechtigung zur Berufsausübung der Musiktherapie und zur Führung der entsprechenden Berufs- und Zusatzbezeichnung nicht besteht. In diesem Zusammenhang ist auch festzustellen, zu welchem Zeitpunkt die Berufsberechtigung erloschen ist oder, falls dieser nicht festgestellt werden kann, zu welchem Zeitpunkt die Berufsberechtigung als erloschen angenommen wird. Im Fall der Streichung ist der bisherige Eintrag in Evidenz zu halten. Eine allfällige Wiedereintragung ist bei Erfüllung der entsprechenden allgemeinen und besonderen Voraussetzungen möglich. Eine Beschwerde gegen den Bescheid des Bundesministers (der Bundesministerin) für Gesundheit hat keine aufschiebende Wirkung.
 (3) Die Vertrauenswürdigkeit fällt insbesondere dann weg, wenn
 - 1. der Musiktherapeut (die Musiktherapeutin) seine (ihre) Berufspflichten gröblich verletzt oder trotz Mahnung wiederholt gegen seine (ihre) Berufspflichten verstoßen hat und,
 - 2. sofern die Vertrauenswürdigkeit durch ein Verhalten gemäß Z 1 nicht gänzlich beseitigt ist, keine geeigneten Maßnahmen getroffen hat, die für die Zukunft eine verlässliche Berufsausübung erwarten lassen.
@@ -574,7 +568,7 @@ insofern Auskünfte über die Behandlung zu erteilen, als diese das Vertrauensve
 (6) Der geschädigte Dritte kann den ihm zustehenden Schadenersatzanspruch im Rahmen des betreffenden Versicherungsvertrages auch gegen den Versicherer geltend machen. Der Versicherer und der ersatzpflichtige Versicherte haften als Gesamtschuldner.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40099618","since":"2009-07-01"} -->
+<!-- {"label":"§ 35","id":"NOR40179911","since":"2016-02-27","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **7. Abschnitt**
 **Strafbestimmungen**
@@ -588,7 +582,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 2. der Täter (die Täterin) bereits zweimal wegen unbefugter berufsmäßiger Ausübung der Musiktherapie oder unbefugter Heranziehung zur berufsmäßigen Ausübung der Musiktherapie bestraft worden ist,
 ist der Täter (die Täterin) mit einer Geldstrafe bis zu 25 000 Euro zu bestrafen.
 (3) Wer den
-- 1. in den §§ 15 Abs. 2 und 3, 20 Abs. 2, 22 Abs. 4, 24 Abs. 1, 26 Abs. 1, 2 und 4, 27, 28, 29, 30, 31, 32 Abs. 1, 33, 34, 36 Abs. 4 und 5 sowie 37 Abs. 4 und 5 enthaltenen Anordnungen oder Verboten oder
+- 1. in den §§ 14e, 15 Abs. 2 und 3, 20 Abs. 2, 22 Abs. 4, 24 Abs. 1, 26 Abs. 1, 2 und 4, 27, 28, 29, 30, 31, 32 Abs. 1, 33, 34, 36 Abs. 4 und 5 sowie 37 Abs. 4 und 5 enthaltenen Anordnungen oder Verboten oder
 - 2. in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthaltenen Anordnungen oder Verboten
 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 2 500 Euro zu bestrafen.
 (4) Auch der Versuch ist strafbar.
@@ -651,8 +645,9 @@ absolviert wurden,
 § 38. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister (die Bundesministerin) für Gesundheit, Familie und Jugend betraut.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40099622","since":"2009-07-01"} -->
+<!-- {"label":"§ 39","id":"NOR40179912","since":"2016-02-27","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **Inkrafttreten**
 § 39. (1) Dieses Bundesgesetz tritt mit 1. Juli 2009 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit 1. Juli 2009 in Kraft gesetzt werden.
+(3) § 3 Z 1, 2, 9 und 10, § 12 Abs. 2 Z 2, § 12 Abs. 3 Z 2, § 13 Abs. 2 Z 2, § 14 Abs. 1, 1a, 1b, 1c, und 1d, § 14 Abs. 2a, §§ 14a bis 14e, § 15 Abs. 2 Z 2 und 3, § 15 Abs. 4, 6, 8, 9 und 10, § 18 Abs. 8 § 20 Abs. 4a sowie § 25 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2016 treten mit 18. Jänner 2016 in Kraft.
