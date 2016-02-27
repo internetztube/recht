@@ -827,7 +827,7 @@ in österreichisches Recht umgesetzt.
 Dieses Gesetz tritt mit dem Tage der Kundmachung in Wirksamkeit.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR40161740","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 68a","id":"NOR40179707","since":"2016-02-27","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 § 68a. (1) § 2, § 3 Abs. 1 bis 6, § 3a Abs. 2 und 3, § 4, § 17b Abs. 2, § 20 Abs. 2, § 22 Abs. 2 und § 38 in der Fassung des Bundesgesetzes BGBl. Nr. 96/1993 treten mit Inkrafttreten des EWR-Abkommens *) für Österreich in Kraft. § 8 Abs. 2 und Abs. 5a sowie § 36 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2002 treten einen Monat nach dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 33/2002 folgenden Monatsersten in Kraft.
 § 36 Abs. 3 tritt zum gleichen Zeitpunkt außer Kraft.
@@ -837,6 +837,7 @@ Dieses Gesetz tritt mit dem Tage der Kundmachung in Wirksamkeit.
 § 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2004 tritt mit 1. Jänner 2003 in Kraft. Im Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 5/2004 anhängige Verfahren auf Verleihung des staatlichen Apothekerdiploms und Verfahren zur Erteilung einer Konzession zum Betrieb einer bestehenden öffentlichen Apotheke sind nach der vor diesem Zeitpunkt in Kraft gestandenen Rechtslage durchzuführen.
 (5) § 45, § 51 Abs. 3 und § 68a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 tritt mit 1. Jänner 2014 in Kraft.
 (6) Konzessionsinhaber, Pächter oder Leiter, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2014 eine öffentliche Apotheke leiten, haben den Nachweis einer Berufshaftpflichtversicherung nach § 4a Abs. 1 längstens bis 30. Juni 2014 zu erbringen.
+(7) § 3 Abs. 1 Z 1 und 2, Abs. 4, 6 und 7, § 3a Abs. 1a und 1b, § 3b Abs. 2, 2a, 3a und 3b, § 3c Abs. 2, 3, 4 Z 2, 5 bis 7, 7a bis 7d, 8, 8a, 9, 10a, und 14 bis 19, § 3d Abs. 1a, 3 und 5, § 3g und 3h samt Überschriften sowie § 67a Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2016 treten mit 18. Jänner 2016 in Kraft.
 ___________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
