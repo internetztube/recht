@@ -268,7 +268,7 @@ in die Zahnärzteliste eintragen lassen.
 - 5. Herausgabe eines offiziellen Publikationsorgans der Standesvertretung zur Kundmachung der von der Österreichischen Zahnärztekammer erlassenen Verordnungen und Richtlinien sowie zur Information der Kammermitglieder über die berufsrelevanten fachlichen, rechtlichen und standespolitischen Entwicklungen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40179832","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 20","id":"NOR40179834","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Übertragener Wirkungsbereich**
 § 20. (1) Im übertragenen Wirkungsbereich hat die Österreichische Zahnärztekammer folgende Aufgaben wahrzunehmen:
@@ -1398,7 +1398,7 @@ sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzusch
 § 125. Für Disziplinarvergehen von Angehörigen des zahnärztlichen Berufs, hinsichtlich derer mit Ablauf des 31. Dezember 2005 keine Verfolgungshandlung gesetzt oder kein Einleitungsbeschluss gefasst wurde, wird der Fortlauf der Verjährungsfrist gemäß § 56 Abs. 1 vom 1. Jänner 2006 bis zur Konstituierung der Disziplinarorgane erster Instanz nach den Bestimmungen dieses Bundesgesetzes, spätestens bis 30. Juni 2006, gehemmt.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40163058","since":"2014-07-10","amended_by":"BGBl. I Nr. 46/2014"} -->
+<!-- {"label":"§ 126","id":"NOR40179833","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **2. Abschnitt**
 **Schlussbestimmungen**
@@ -1416,6 +1416,7 @@ sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzusch
 - 1. das Inhaltsverzeichnis, § 35 Abs. 3, § 53 Abs. 1, § 57 Abs. 5, § 61 samt Überschrift, § 62 Abs. 1, § 63 samt Überschrift, § 68 samt Überschrift, §§ 69 bis 77, § 79 Abs. 2, § 79a samt Überschrift, § 80, § 81, § 83, 85a samt Überschrift, die Überschrift des 5. Abschnitts des 5. Hauptstücks, § 86 samt Überschrift, § 96 Abs. 3 und 5, § 97 Abs. 2, § 98, § 98a samt Überschrift, § 100 Abs. 3, § 105 Abs. 5 bis 7 und § 109 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 in Kraft sowie
 - 2. § 13 Abs. 5 zweiter Satz, §§ 65 bis 67 samt Überschriften, §§ 87 bis 94 samt Überschriften und der 8. Abschnitt der 5. Hauptstücks außer Kraft.
 (9) Die §§ 32 und 49 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 treten mit 1. Jänner 2015 in Kraft.
+(10) Mit 18. Jänner 2016 treten § 7 Abs. 4 und § 20 Abs. 4 Z 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2016 in Kraft.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR40097463","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
