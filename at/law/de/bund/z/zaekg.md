@@ -282,8 +282,8 @@ in die Zahnärzteliste eintragen lassen.
 (Anm.: Z 7a und 7b treten mit Ablauf des 31.12.2012 außer Kraft.)
 - 8. Ausstellung von Bescheinigungen gemäß Artikel 37 der Richtlinie 2005/36/EG (§ 55 Zahnärztegesetz – ZÄG, BGBl. I Nr. 126/2005);
 - 9. Ausstellung von Bescheinigungen über die rechtmäßige Ausübung des zahnärztlichen Berufs in Österreich gemäß § 31 Abs. 4 ZÄG;
-- 10. Entgegennahme von Meldungen über die vorübergehende Erbringung von zahnärztlichen Dienstleistungen gemäß § 31 Abs. 2 und 2a ZÄG;
-- 11. Entscheidung über die Nachprüfung der Qualifikation von Dienstleistungserbringern/Dienstleistungserbringerinnen sowie die Untersagung der vorübergehenden Erbringung von zahnärztlichen Dienstleistungen gemäß § 31 Abs. 2b bis 2d ZÄG.
+- 10. Anerkennung von Berufsqualifikationen gemäß § 9 ZÄG;
+- 11. Durchführung von Verfahren betreffend die vorübergehende Dienstleistungserbringung gemäß § 31 ZÄG;
 (2) Für die in den Angelegenheiten gemäß Abs. 1 durchzuführenden Verfahren
 - 1. ist das Allgemeine Verwaltungsverfahrensgesetz 1991 – AVG, BGBl. Nr. 51, anzuwenden und
 - 2. kann die Österreichische Zahnärztekammer nach den Bestimmungen der Bearbeitungsgebührenverordnung (Abs. 4 Z 3) eine Bearbeitungsgebühr einheben.
@@ -292,7 +292,7 @@ in die Zahnärzteliste eintragen lassen.
 - 1. Vorschriften über Form und Inhalt des Zahnärzte- und Dentistenausweises (Zahnärzteausweisverordnung);
 - 2. Vorschriften über die zahnärztliche Qualitätssicherung (Qualitätssicherungsverordnung);
 - 3. Vorschriften über die Einhebung einer Bearbeitungsgebühr, die sich nach dem mit der Durchführung der Verfahren durchschnittlich verbundenen Personal- und Sachaufwand zu richten hat (Bearbeitungsgebührenverordnung);
-- 4. Vorschriften über die Prüfung ausreichender Kenntnisse der deutschen Sprache (Sprachprüfungsverordnung).
+- 4. Vorschriften über die Prüfung ausreichender Kenntnisse der deutschen Sprache (Sprachprüfungsverordnung)
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40071854","since":"2006-01-01"} -->
