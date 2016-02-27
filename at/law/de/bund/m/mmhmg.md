@@ -1106,7 +1106,7 @@ beantragt werden. Die Bewilligung ist durch den Landeshauptmann zu erteilen, wen
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40097335","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 78","id":"NOR40179790","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **6. Hauptstück**
 **Strafbestimmungen, gewerberechtliche Bestimmungen sowie Übergangs- und Schlussbestimmungen**
@@ -1116,8 +1116,8 @@ beantragt werden. Die Bewilligung ist durch den Landeshauptmann zu erteilen, wen
 § 78. (1) Wer
 - 1. berufsmäßig eine unter dieses Bundesgesetz fallende Tätigkeit ausübt, ohne hiezu berechtigt zu sein, oder jemanden, der hiezu nicht berechtigt ist, zu einer derartigen Tätigkeit heranzieht oder
 - 2. eine Tätigkeit unter einer unter der in diesem Bundesgesetz festgelegten Berufsbezeichnung ausübt, ohne hiezu berechtigt zu sein, oder
-- 3. einer oder mehreren in § 1 Abs. 2, § 2, § 3, § 4, § 6 Abs. 3, § 31 Abs. 4, § 32, § 33, § 34, § 35 Abs. 1, § 44, § 46 Abs. 4, 5 oder 6 oder, § 46a Abs. 2 oder 3 § 61 Abs. 4
-enthaltenen Anordnungen oder Verboten zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 5 000 Euro zu bestrafen. Der Versuch ist strafbar.
+- 3. einer oder mehreren in § 1 Abs. 2, § 2, § 3, § 4, § 6 Abs. 3, § 31 Abs. 4, § 32, § 33, § 34, § 35 Abs. 1, § 44, § 46 Abs. 4, 5 oder 6, § 46a Abs. 2 oder 3, § 61 Abs. 4 oder § 63 Abs. 2a enthaltenen Anordnungen oder Verboten zuwiderhandelt,
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 5 000 Euro zu bestrafen. Der Versuch ist strafbar.
 (2) Wer den Anordnungen zuwiderhandelt, die in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthalten sind, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 5 000 Euro zu bestrafen. Der Versuch ist strafbar.
 
 ## § 80
@@ -1228,7 +1228,7 @@ festzulegen.
 § 88. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für soziale Sicherheit und Generationen betraut.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40168339","since":"2015-02-21","amended_by":"BGBl. I Nr. 33/2015"} -->
+<!-- {"label":"§ 89","id":"NOR40179791","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **In-Kraft-Treten**
 § 89. (1) Dieses Bundesgesetz, mit Ausnahme der §§ 11 Abs. 2, 41 Abs. 2 und 64 Abs. 3, tritt mit 1. März 2003, jedoch nicht vor dem vierten der Kundmachung folgenden Monatsersten, in Kraft.
@@ -1241,3 +1241,4 @@ festzulegen.
 - 2. § 15 Abs. 4, § 44 Abs. 7, § 46 Abs. 3, § 46a Abs. 6 letzter Satz, § 47 Abs. 4, § 67 Abs. 4, § 73 Abs. 3, § 74 Abs. 3, § 75 Abs. 3, § 76 Abs. 3, § 77 Abs. 3 und § 83 Abs. 4 außer Kraft.
 (7) § 26 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2015 ist auf Ausbildungen anzuwenden, die ab 1. März 2015 begonnen werden.
 (8) Das Inhaltsverzeichnis, § 26 Abs. 1 Z 1, § 60 Abs. 1 und Abs. 4, § 61 Abs. 2a und 3, § 62 Abs. 2a, 3 und 4, § 63 Abs. 1, § 68 Abs. 1 sowie § 70a in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2015 treten mit 1. September 2015 in Kraft.
+(9) Mit 18. Jänner 2016 treten § 1a Z 1, 2, 4 und 5, § 10 Abs. 1, Abs. 9 Z 4 und 4a, Abs. 10, 12 und 13, § 15 Abs. 4, § 16 Abs. 3, § 39 Abs. 3, § 40 Abs. 3, § 46a Abs. 2 Z 2 bis 4, § 47 Abs. 4, § 48 Abs. 3 und § 63 Abs. 2, 2a und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2016 in Kraft.
