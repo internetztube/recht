@@ -33,7 +33,7 @@ language_status: "official"
 in österreichisches Recht umgesetzt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40135606","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+<!-- {"label":"§ 3","id":"NOR40179797","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Geltungsbereich**
 § 3. (1) Der zahnärztliche Beruf darf nur nach Maßgabe dieses Bundesgesetzes ausgeübt werden.
@@ -51,7 +51,7 @@ in österreichisches Recht umgesetzt.
 - 8. MTD-Gesetz, BGBl. Nr. 460/1992,
 - 9. MTF-SHD-G, BGBl. Nr. 102/1961,
 - 10. Musiktherapiegesetz – MuthG, BGBl. I Nr. 93/2008,
-- 11. Psychologengesetz, BGBl. Nr. 360/1990,
+- 11. Psychologengesetz 2013, BGBl. I Nr. 182/2013,
 - 12. Psychotherapiegesetz, BGBl. Nr. 361/1990,
 - 13. Sanitätergesetz – SanG, BGBl. I Nr. 30/2002,
 nicht berührt.
@@ -652,7 +652,7 @@ schriftlich erklärt hat, dass die Vergleichsverhandlungen als gescheitert anges
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40150088","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 43","id":"NOR40179801","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **7. Abschnitt**
 **Beendigung der Berufsausübung**
@@ -661,7 +661,7 @@ schriftlich erklärt hat, dass die Vergleichsverhandlungen als gescheitert anges
 (1a) Eine Berufseinstellung liegt auch dann vor, wenn der/die Angehörige des zahnärztlichen Berufs
 - 1. die Berufsausübung in Österreich tatsächlich eingestellt hat und
 - 2. trotz dreimaliger Aufforderung keine entsprechende Mitteilung an die Österreichische Zahnärztekammer gemacht hat.
-In diesem Fall hat die Österreichische Zahnärztekammer die Berufseinstellung mit Bescheid festzustellen. Gegen diesen Bescheid steht die Beschwerde an das Verwaltungsgericht des Landes offen, in dem der/die Angehörige des zahnärztlichen Berufs zuletzt seinen/ihren Berufssitz, Dienstort oder Wohnsitz hatte.
+In diesem Fall hat die Österreichische Zahnärztekammer die Berufseinstellung mit Bescheid festzustellen.
 (1b) Im Fall des Abs. 1a können, wenn der Aufenthalt des/der Betroffenen unbekannt ist oder er/sie sich nicht bloß vorübergehend im Ausland aufhält und keine zustellungsbevollmächtigte Person im Inland namhaft gemacht hat, Zustellungen gemäß Abs. 1a an diesen/diese solange rechtswirksam an die zuständige Landeszahnärztekammer vorgenommen werden, bis dieser/diese seinen/ihren Aufenthalt im Inland bekannt gibt oder eine zustellungsbevollmächtigte Person namhaft macht.
 (2) Im Falle einer Berufseinstellung gemäß Abs. 1 oder 1a hat die Österreichische Zahnärztekammer
 - 1. die Streichung aus der Zahnärzteliste durchzuführen und
@@ -1182,7 +1182,7 @@ sind zur Ausübung der Prophylaxeassistenz berechtigt.
 Der/Die Landeshauptmann/Landeshauptfrau hat anlässlich der Meldung und der Vorlage der Unterlagen gemäß Z 1 und 2 die Voraussetzungen für die Abhaltung einer Weiterbildung in der Prophylaxeassistenz gemäß § 85 zu prüfen. Die Abhaltung der Weiterbildung ist zu versagen, sofern die Voraussetzungen gemäß § 85 nicht nachgewiesen werden.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40135631","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+<!-- {"label":"§ 89","id":"NOR40179809","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **4. Hauptstück**
 **Straf- und Schlussbestimmungen**
@@ -1201,13 +1201,13 @@ ist der/die Täter/Täterin mit einer Geldstrafe bis zu 25 000 Euro zu bestrafen
 - 2. jemanden, der hiezu durch dieses Bundesgesetz oder eine andere gesetzliche Vorschrift nicht berechtigt ist, zu einer Tätigkeit der Zahnärztlichen Assistenz oder Prophylaxeassistenz heranzieht.
 (5) Wer
 - 1. eine Tätigkeit unter einer der in diesem Bundesgesetz festgelegten Berufsbezeichnungen (§§ 5, 54, 59, 80 und 84 Abs. 3) ausübt, ohne hiezu berechtigt zu sein,
-- 2. den in § 5 Abs. 5, § 12 Abs. 1 und 7 zweiter Satz, § 14 Abs. 1, § 16, § 17 Abs. 1, § 18 Abs. 1, 2, 3 und 5, § 19, § 20, § 21 Abs. 1, § 22 Abs. 1, § 23, § 24, § 25, § 26, § 27 Abs. 2 bis 4, § 28 Abs. 2, § 29, § 30, § 31 Abs. 2, 2a und 3 erster Satz, § 33, § 34 Abs. 2, § 35 Abs. 1 bis 4, § 36 Abs. 1, § 37, § 38, § 39, § 43 Abs. 1, § 44 Abs. 1, § 49 Abs. 1, § 50a Abs. 2, § 50e Abs. 1 bis 4, § 54 Abs. 2 und 3, § 59 Abs. 2, § 62, § 74, § 75, § 80 Abs. 3, § 82 Abs. 2 und § 85 Abs. 3 enthaltenen Anordnungen oder Verboten oder
+- 2. den in § 5 Abs. 5, § 12 Abs. 1 und 7 zweiter Satz, § 14 Abs. 1, § 16, § 17 Abs. 1, § 18 Abs. 1, 2, 3 und 5, § 19, § 20, § 21 Abs. 1, § 22 Abs. 1, § 23, § 24, § 25, § 26, § 27 Abs. 2 bis 4, § 28 Abs. 2, § 29, § 30, § 31 Abs. 2, 2a und 3 erster Satz, § 33, § 34 Abs. 2, § 35 Abs. 1 bis 4, § 36 Abs. 1, § 37, § 38, § 39, § 43 Abs. 1, § 44 Abs. 1, § 49 Abs. 1, § 50a Abs. 2, § 50e Abs. 1 bis 4, § 54 Abs. 2 und 3, § 59 Abs. 2, § 62, § 74, § 75, § 80 Abs. 3, § 82 Abs. 2, § 84 Abs. 6 und § 85 Abs. 3 enthaltenen Anordnungen oder Verboten oder
 - 3. den in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthaltenen Anordnungen oder Verboten
 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 4 000 Euro zu bestrafen.
 (6) Auch der Versuch gemäß Abs. 1 bis 5 ist strafbar.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40150098","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 90","id":"NOR40179810","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Inkrafttreten**
 § 90. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
@@ -1226,6 +1226,7 @@ außer Kraft.
 (7) Mit 1. Jänner 2014 treten
 - 1. § 13 Abs. 2, § 26b Abs. 4, § 43 Abs. 1a, § 46 Abs. 6, § 55 Abs. 4, § 79 Abs. 5, § 87 Abs. 5 und § 88 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 in Kraft sowie
 - 2. § 5 Abs. 4, § 26b Abs. 8, § 31 Abs. 2d letzter Satz, § 42 Abs. 5, § 45 Abs. 3, § 48 Abs. 3, § 79 Abs. 4, § 82 Abs. 4 und § 85 Abs. 5 außer Kraft.
+(8) Mit 18. Jänner 2016 treten § 2 Z 1,2 und 4, § 6 Abs. 3, § 9, § 31 Abs. 2 Z 2 bis 5, § 45 Abs. 5, § 46 Abs. 7, § 47 Abs. 3, § 48 Abs. 3, § 78 Abs. 1, 3 und 3a, § 79 Abs. 6 und § 84 Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2016 in Kraft.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR40135633","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
