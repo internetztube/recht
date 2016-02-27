@@ -780,10 +780,11 @@ der Gehaltskassenumlage für einen Apotheker im Volldienst.
 § 75. Die im Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bestehenden Organe der Gehaltskasse bleiben bis zum Ablauf der Funktionsperiode der Delegiertenversammlung der Österreichischen Apothekerkammer, die bei Wirksamkeitsbeginn dieses Bundesgesetzes tätig ist, in ihrem Amt.
 
 ## § 75a
-<!-- {"label":"§ 75a","id":"NOR40150100","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 75a","id":"NOR40179736","since":"2016-02-27","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 § 75a. (1) § 19 Abs. 2 Z 5 und 6 sowie § 19 Abs. 3 in der Fassung des Bundesgesetzes, BGBl. I Nr. 5/2004 treten mit 1. Juni 2002 in Kraft.
 (2) § 44 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 tritt mit 1. Jänner 2014 in Kraft.
+(3) § 1 Abs. 2 Z 1 und 3, § 2 Abs. 2, § 3a Abs. 1 und 2, § 5 Abs. 2, § 6 Abs. 2 Z 1 und 2, § 6 Abs. 3 Z 1, § 8 Abs. 5, § 11 Abs. 1, 3 und 4, § 12 Abs. 1, § 13 Abs. 1, § 14 Abs. 4, § 19 Abs. 2 Z 5 und 6, § 43 Abs. 1 und 2 sowie § 74 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2016 treten mit 18. Jänner 2016 in Kraft.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40026090","since":"2002-01-01"} -->
