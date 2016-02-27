@@ -419,7 +419,7 @@ Darüber hinaus kann der Bundesminister für Gesundheit hinsichtlich der praktis
 (3) Die Österreichische Ärztekammer hat eine Verordnung über die Ausgestaltung und Form einschließlich der Einführung von Ausbildungsbüchern als integrative Bestandteile der Rasterzeugnisse sowie über die Ausgestaltung der Prüfungszertifikate zu erlassen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40179650","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 27","id":"NOR40179657","since":"2016-02-27","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **Ärzteliste und Eintragungsverfahren**
 § 27. (1) Die Österreichische Ärztekammer hat in Zusammenarbeit mit den Ärztekammern in den Bundesländern die Anmeldungen für die Ausübung des ärztlichen Berufes entgegenzunehmen und eine Liste der zur Berufsausübung berechtigten Ärzte und Gruppenpraxen (Ärzteliste) jedenfalls mit folgenden Daten zu führen:
@@ -573,7 +573,7 @@ ab Einlangen der vollständigen erforderlichen Dokumente beim einheitlichen Ansp
 (2) Ärzte gemäß Abs. 1 sind ab dem Tag der Aufnahme der Ausübung des ärztlichen Berufes ordentliche Kammermitglieder jener Ärztekammer, in deren Bereich sie den ärztlichen Beruf ausüben. Sie sind unbeschadet der Nichtanwendung des § 69 verpflichtet, die von der Ärztekammer im Rahmen ihres gesetzlichen Wirkungskreises gefassten Beschlüsse, die das Ansehen der in Österreich tätigen Ärzteschaft oder die Berufspflichten betreffen, zu befolgen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40179862","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 37","id":"NOR40179652","since":"2016-02-27","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **Freier Dienstleistungsverkehr**
 § 37. (1) Staatsangehörige eines Mitgliedstaates der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft, die den ärztlichen Beruf in einem anderen Mitgliedstaat der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft rechtmäßig ausüben, dürfen von ihrem ausländischen Berufssitz oder Dienstort aus im Rahmen des Dienstleistungsverkehrs in Österreich unter der entsprechenden Berufsbezeichnung gemäß § 43 Abs. 2 ärztlich tätig werden. Die Erbringung einer Dienstleistung im Sinne der folgenden Absätze liegt vor, wenn die ärztliche Tätigkeit vorübergehend und gelegentlich erfolgt, was im Einzelfall, insbesondere anhand der Dauer, der Häufigkeit, der regelmäßigen Wiederkehr und der Kontinuität der Tätigkeit, zu beurteilen ist.
@@ -3016,10 +3016,10 @@ in Lehrpraxen oder Lehrgruppenpraxen niedergelassener Ärzte sowie in Lehrambula
 (13) Bestehende oder erworbene Bewilligungen oder Berechtigungen zur Ausübung des ärztlichen Berufes gemäß den Bestimmungen des Ärztegesetzes 1998 in der Fassung BGBl. I Nr. 46/2014 bleiben unberührt.
 
 ## § 236
-<!-- {"label":"§ 236","id":"NOR40170097","since":"2015-05-21","amended_by":"BGBl. I Nr. 56/2015"} -->
+<!-- {"label":"§ 236","id":"NOR40179656","since":"2016-02-27","amended_by":"BGBl. I Nr. 9/2016"} -->
 
-**Inkrafttreten des Bundesgesetzes BGBl. I Nr. 56/2015**
-§ 236. Die §§ 4 Abs. 3 Z 2, 14 Abs. 1 und 3, 27 Abs. 10, 30 Abs. 1, 37 Abs. 3 Z 4, 59 Abs. 3, 117b Abs. 1 Z 18, 117c Abs. 1 Z 6 und 7, 122 Z 6 und 125 Abs. 4 zweiter Satz treten mit 1. Juli 2015 in Kraft.
+**Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 9/2016**
+§ 236. § 3a Z 1, 2, 10 und 11, § 4 Abs. 3a, § 5 Z 3 lit. b, § 13b Z 3, § 27 Abs. 2, § 28, § 30, § 37 Abs. 3 Z 2, 4 und 5, § 37 Abs. 10a sowie § 117b Abs. 1 Z 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2016 treten mit 18. Jänner 2016 in Kraft.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40094009","since":"2007-12-29"} -->
