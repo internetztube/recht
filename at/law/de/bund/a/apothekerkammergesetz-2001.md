@@ -67,7 +67,7 @@ language_status: "official"
 - 15. gemäß § 85a des Arzneimittelgesetzes, BGBl. Nr. 185/1983, auf Unterlassung zu klagen.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40179680","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 2a","id":"NOR40179685","since":"2016-02-27","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **Übertragener Wirkungsbereich**
 § 2a. (1) Im übertragenen Wirkungsbereich hat die Apothekerkammer folgende Aufgaben wahrzunehmen:
@@ -894,7 +894,7 @@ Im Fall der Z 4 hat der Bundesminister für Gesundheit einen Regierungskommissä
 § 80. Der Schriftwechsel der Apothekerkammer sowie ihrer Organe mit öffentlichen Behörden und Ämtern ist von den Stempel- und Rechtsgebühren befreit.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40163062","since":"2014-07-10","amended_by":"BGBl. I Nr. 46/2014"} -->
+<!-- {"label":"§ 81","id":"NOR40179683","since":"2016-02-27","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **8. Abschnitt**
 **Schluss- und Übergangsbestimmungen**
@@ -916,6 +916,7 @@ Im Fall der Z 4 hat der Bundesminister für Gesundheit einen Regierungskommissä
 (12) Die §§ 23 Abs. 1 und 2, 37 Abs. 2, 38 Abs. 2, § 81 Abs. 5a und Abs. 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2010 treten mit 1. Jänner 2011 in Kraft.
 (13) § 7 Abs. 7, § 9 Abs. 1, § 13 Abs. 1 Z 1, § 17 Abs. 4, § 32 Abs. 6, § 43 Abs. 2, § 45 Abs. 4, § 47 Abs. 3, § 48 Abs. 2 und 3, § 50, § 57 samt Überschrift, § 66 Abs. 2 und 3, § 68 Abs. 1, 3 und 4, § 69, § 70 Abs. 2 und 3, § 74 Abs. 4, § 79b Abs. 2, § 79c Abs. 7 und § 82 Z 2 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 treten mit 1. Jänner 2014 in Kraft. Die §§ 58 bis 65 samt Überschrift und § 75 samt Überschrift treten mit Ablauf des 31.12.2013 außer Kraft.
 (14) § 73 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 tritt mit 1. Jänner 2015 in Kraft.
+(15) § 2 Abs. 4 Z 12, § 2a Abs. 1 Z 1a und 1b, 6a und 6b, 18, 18a und 18b, § 2a Abs. 2 und 4 Z 2 bis 5, § 7a samt Überschrift, § 10 Abs. 2 Z 13 bis 16 sowie § 40 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2016 treten mit 18. Jänner 2016 in Kraft.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40150130","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
