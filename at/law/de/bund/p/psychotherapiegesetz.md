@@ -244,7 +244,7 @@ zu übermitteln.
 (2) Die Psychotherapeutenliste enthält Namen, Berufsbezeichnung, Zusatzbezeichnung, Berufssitz, Dienstort und psychotherapeutische Ausbildungseinrichtung und ist öffentlich. Die Einsichtnahme in die Psychotherapeutenliste sowie die Anfertigung von Abschriften ist jedermann gestattet. Für Kopien ist ein vom Bundeskanzler festzusetzender Kostenersatz zu leisten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40179740","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 19","id":"NOR40179759","since":"2016-02-27","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **Erlöschen der Berufsberechtigung**
 § 19. (1) Die Berechtigung zur selbständigen Ausübung der Psychotherapie erlischt:
@@ -312,12 +312,12 @@ zu übermitteln.
 § 23. Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3 600 Euro zu bestrafen, wer die in diesem Bundesgesetz geschützte Berufsbezeichnung entgegen den Bestimmungen des § 13 unbefugt führt, den Bestimmungen des § 13 Abs. 3, des § 14, des § 16, des § 16a, des § 17 Abs. 2 oder des § 18 Abs. 1 zuwiderhandelt oder die Verschwiegenheitspflicht des § 15 verletzt.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40161848","since":"2014-04-25"} -->
+<!-- {"label":"§ 24","id":"NOR40179741","since":"2016-02-27"} -->
 
 **Verhältnis zu anderen Vorschriften**
 § 24. (1) Die Gewerbeordnung 1973, BGBl. Nr. 50/1974, ist auf die Tätigkeit der zur selbständigen Ausübung der Psychotherapie berechtigten Personen nicht anzuwenden.
 (2) Die Ausübung der Psychotherapie ist keine nach den Bestimmungen des Ärztegesetzes 1984, BGBl. Nr. 373, ausschließlich Ärzten vorbehaltene Tätigkeit.
-(3) Durch dieses Bundesgesetz werden die gesetzlichen Bestimmungen über die Führung der Berufsbezeichnung „Psychologe“ oder „Psychologin“ und über die Ausübung des psychologischen Berufes im Bereich des Gesundheitswesens, Psychologengesetz, BGBl. Nr. 360/1990, nicht berührt.
+(3) Durch dieses Bundesgesetz werden die gesetzlichen Bestimmungen über die Führung der Bezeichnung „Psychologin“ oder „Psychologe“ und über die Ausübung der Gesundheitspsychologie und der Klinischen Psychologie gemäß Psychologengesetz 2013, BGBl. I Nr. 182/2013, nicht berührt.
 (4) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 25
@@ -361,8 +361,9 @@ zu übermitteln.
 (4) Die im Abs. 1 und 2 genannten Personen sind nach Eintragung in die Psychotherapeutenliste zur selbständigen Ausübung der Psychotherapie berechtigt. Für die Führung der Berufsbezeichnung „Psychotherapeut“ oder „Psychotherapeutin“ gilt § 13, für das Erlöschen der Berufsberechtigung § 19.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40161803","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 27","id":"NOR40179742","since":"2016-02-27","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 § 27. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler, hinsichtlich des § 4 Abs. 1 und 5 und des § 7 Abs. 1 und 6 im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung betraut.
 (2) Dieses Bundesgesetz tritt mit 1. Jänner 1991 in Kraft.
 (3) Der Abschluss einer Berufshaftpflichtversicherung gemäß § 16b hat durch Berufsangehörige, die zum Zeitpunkt des Inkrafttretens dieser Bestimmung in die Psychotherapeutenliste eingetragen sind, bis längstens 31. Dezember 2015 zu erfolgen.
+(4) § 1a, § 11 Z 4, § 17 Abs. 3a und Abs. 6 sowie § 19 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2016 treten mit 18. Jänner 2016 in Kraft.
