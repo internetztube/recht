@@ -164,7 +164,8 @@ vorzusehen.
 (2) Allgemeine Voraussetzungen im Sinne des Abs. 1 sind
 - 1. die Eigenberechtigung,
 - 2. die zur Erfüllung der Berufspflichten erforderliche gesundheitliche Eignung,
-- 3. die zur Erfüllung der Berufspflichten erforderliche Vertrauenswürdigkeit.
+- 3. die zur Erfüllung der Berufspflichten erforderliche Vertrauenswürdigkeit,
+- 4. die für die Berufsausübung erforderlichen Kenntnisse der deutschen Sprache.
 (3) Besondere Voraussetzungen im Sinne des Abs. 1 sind
 - 1. die erfolgreiche Absolvierung der Ausbildung für die eigenverantwortliche Berufsausübung der Musiktherapie und die Ausstellung der diesbezüglichen Urkunde über die Verleihung des akademischen Grades (die diesbezüglichen Urkunden über die Verleihung der akademischen Grade) oder
 - 2. der Erwerb eines der Z 1 gleichzuhaltenden Ausbildungsnachweises:
@@ -180,7 +181,8 @@ vorzusehen.
 (2) Allgemeine Voraussetzungen im Sinne des Abs. 1 sind:
 - 1. die Eigenberechtigung,
 - 2. die zur Erfüllung der Berufspflichten erforderliche gesundheitliche Eignung,
-- 3. die zur Erfüllung der Berufspflichten erforderliche Vertrauenswürdigkeit.
+- 3. die zur Erfüllung der Berufspflichten erforderliche Vertrauenswürdigkeit,
+- 4. die für die Berufsausübung erforderlichen Kenntnisse der deutschen Sprache.
 (3) Besondere Voraussetzungen im Sinne des Abs. 1 sind
 - 1. die erfolgreiche Absolvierung der Ausbildung für die mitverantwortliche Berufsausübung der Musiktherapie und die Ausstellung der diesbezüglichen Urkunde über die Verleihung des akademischen Grades oder
 - 2. der Erwerb eines der Z 1 gleichzuhaltenden Ausbildungsnachweises:
@@ -191,7 +193,7 @@ vorzusehen.
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40179905","since":"2016-02-27","amended_by":"BGBl. I Nr. 9/2016"} -->
 
-**Musiktherapeutische Qualifikationsnachweise aus dem EWR**
+**Musiktherapeutische Qualifikationsnachweise aus dem EWR – EWR-Anerkennung**
 § 14. (1) Der Bundesminister (Die Bundesministerin) für Gesundheit hat Qualifikationsnachweise für den reglementierten Beruf des Musiktherapeuten (der Musiktherapeutin) in Form der
 - 1. eigenverantwortlichen Berufsausübung der Musiktherapie oder
 - 2. mitverantwortlichen Berufsausübung der Musiktherapie,
@@ -204,8 +206,7 @@ Die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung steht dem Antr
 (1c) Bei der Vorschreibung eines Anpassungslehrganges oder einer Eignungsprüfung (Abs. 1a) ist der Grundsatz der Verhältnismäßigkeit zu beachten. Insbesondere ist zu prüfen, ob die vom Antragsteller (von der Antragstellerin) im Rahmen seiner (ihrer) Berufspraxis oder durch lebenslanges Lernen in einem Mitgliedstaat der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft oder einem Drittland erworbenen Kenntnisse, Fertigkeiten und Kompetenzen, die hiefür von einer einschlägigen Stelle formell als gültig anerkannt wurden, den wesentlichen Unterschied ganz oder teilweise ausgleichen können.
 (1d) Einem Qualifikationsnachweis gemäß Abs. 1 gleichgestellt ist ein außerhalb der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft ausgestellter Qualifikationsnachweis für den reglementierten Beruf des Musiktherapeuten (der Musiktherapeutin) in Form der eigenverantwortlichen oder mitverantwortlichen Berufsausübung der Musiktherapie (Drittlanddiplom), sofern die betreffende Person
 - 1. in einem Mitgliedstaat der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft zur Ausübung des Berufs des Musiktherapeuten (der Musiktherapeutin) in Form der eigenverantwortlichen oder mitverantwortlichen Berufsausübung der Musiktherapie berechtigt ist und
-- 2. eine Bescheinigung des Staates gemäß Z 1 darüber vorlegt, dass er (sie) drei Jahre den Beruf des Musiktherapeuten (der Musiktherapeutin) in Form der eigenverantwortlichen oder mitverantwortlichen Berufsausübung der Musiktherapie im Hoheitsgebiet dieses Staates rechtmäßig ausgeübt hat.
-(2) Personen, die nicht Staatsangehörige eines Mitgliedstaates der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft sind, sind Staatsangehörigen eines Mitgliedstaates der EU oder einer sonstigen Vertragspartei des EWR-Abkommens in Bezug auf die Anwendung der Richtlinie 2005/36/EG gleichgestellt.
+- 2. eine Bescheinigung des Staates gemäß Z 1 darüber vorlegt, dass er (sie) drei Jahre den Beruf des Musiktherapeuten (der Musiktherapeutin) in Form der eigenverantwortlichen oder mitverantwortlichen Berufsausübung der Musiktherapie im Hoheitsgebiet dieses Staates rechtmäßig ausgeübt hat.(2) Personen, die nicht Staatsangehörige eines Mitgliedstaates der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft sind, sind Staatsangehörigen eines Mitgliedstaates der EU oder einer sonstigen Vertragspartei des EWR-Abkommens in Bezug auf die Anwendung der Richtlinie 2005/36/EG gleichgestellt.
 (2a) Ist der Beruf des Musiktherapeuten (der Musiktherapeutin) in Form der eigenverantwortlichen oder mitverantwortlichen Berufsausübung der Musiktherapie in einem Mitgliedstaat der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft nicht reglementiert, sind die von den zuständigen Behörden ausgestellten Befähigungs- oder Ausbildungsnachweise für die Ausübung dieses Berufs den Qualifikationsnachweisen gemäß Abs. 1 gleichgestellt, sofern der Beruf des Musiktherapeuten (der Musiktherapeutin) in Form der eigenverantwortlichen oder mitverantwortlichen Berufsausübung der Musiktherapie vollzeitlich ein Jahr lang oder während einer entsprechender Gesamtdauer in Teilzeit in den vorhergehenden zehn Jahren in dem Mitgliedstaat ausgeübt worden ist. Das Erfordernis der einjährigen Berufsausübung entfällt, sofern die Befähigungs- oder Ausbildungsnachweise eine reglementierte Ausbildung bestätigen.
 (3) Der Bundesminister (Die Bundesministerin) für Gesundheit, Familie und Jugend hat Staatsangehörigen eines Mitgliedstaats der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft, die die Musiktherapie berufsmäßig in Österreich ausüben, zum Zweck der Dienstleistungserbringung in einem anderen Mitgliedstaat der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft auf Antrag eine Bescheinigung darüber auszustellen, dass der (die) Betreffende
 - 1. die Musiktherapie berufsmäßig in Österreich rechtmäßig ausübt und
