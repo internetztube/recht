@@ -13,7 +13,7 @@ language_status: "official"
 # Medizinische Assistenzberufe-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40142474","since":"2013-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40179761","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **1. Hauptstück**
 **Allgemeine Bestimmungen**
@@ -40,7 +40,7 @@ language_status: "official"
 - 7. MTD-Gesetz, BGBl. Nr. 460/1992,
 - 8. MTF-SHD-G, BGBl. Nr. 102/1961,
 - 9. Musiktherapiegesetz – MuthG, BGBl. I Nr. 93/2008,
-- 10. Psychologengesetz, BGBl. Nr. 360/1990,
+- 10. Psychologengesetz 2013, BGBl. I Nr. 182/2013,
 - 11. Psychotherapiegesetz, BGBl. Nr. 361/1990,
 - 12. Sanitätergesetz – SanG, BGBl. I Nr. 30/2002,
 - 13. Zahnärztegesetz – ZÄG, BGBl. I Nr. 126/2005,
@@ -358,17 +358,17 @@ im Gesamtausmaß von mindestens 2500 Stunden.
 - 2. eine Ausbildung in der Pflegehilfe gemäß GuKG oder als medizinische/r Masseur/in gemäß MMHmG sowie mindestens eine Ausbildung in einem medizinischen Assistenzberuf gemäß § 20.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40150042","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 22","id":"NOR40179765","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Schule für medizinische Assistenzberufe**
 § 22. (1) Ausbildungen in der medizinischen Fachassistenz sind an Schulen für medizinische Assistenzberufe durchzuführen. Eine Schule für medizinische Assistenzberufe hat mindestens drei Ausbildungen in medizinischen Assistenzberufen gemäß § 20 anzubieten.
-(2) Sofern von einer Ausbildungseinrichtung auch eine Ausbildung in der Pflegehilfe gemäß GuKG oder eine Ausbildung zum/zur medizinischen Masseur/in gemäß MMHmG angeboten wird, kann diese als Schule für medizinische Assistenzberufe bewilligt werden, wenn sie mindestens zwei Ausbildungen in medizinischen Assistenzberufen anbietet, wovon zumindest eine davon eine Ausbildung in der Labor- oder Radiologieassistenz ist.
+(2) Sofern von einer Ausbildungseinrichtung auch eine Ausbildung in der Pflegehilfe gemäß GuKG oder eine Ausbildung zum/zur medizinischen Masseur/in gemäß MMHmG angeboten wird, kann diese als Schule für medizinische Assistenzberufe bewilligt werden, wenn sie mindestens zwei Ausbildungen in medizinischen Assistenzberufen anbietet, wovon zumindest eine davon eine Ausbildung in der Laborassistenz oder Röntgenassistenz ist.
 (3) Eine Schule für medizinische Assistenzberufe darf nur auf Grund einer Bewilligung des/der Landeshauptmanns/Landeshauptfrau geführt werden. Eine Bewilligung ist zu erteilen, wenn nachgewiesen wird, dass
 - 1. die für die Abhaltung des theoretischen und praktischen Unterrichts erforderlichen Räumlichkeiten und Lehrmittel sowie Sozialräume zur Verfügung stehen,
 - 2. die für die theoretische und praktische Ausbildung erforderlichen Lehr- und Fachkräfte, welche hiezu fachlich und pädagogisch geeignet sind und über die notwendige Berufserfahrung verfügen, vorhanden sind und
 - 3. die Durchführung der praktischen Ausbildung unter Anleitung und Aufsicht der entsprechenden Fachkräfte gewährleistet ist.
-(4) Der/Der Landeshauptmann/Landeshauptfrau hat regelmäßig das Vorliegen der Voraussetzungen gemäß Abs. 2 zu überprüfen. Liegen diese nicht oder nicht mehr vor, ist die Bewilligung nach erfolglosem Verstreichen einer zur Behebung der Mängel gesetzten angemessenen Frist zurückzunehmen.
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
+(4) Der/Der Landeshauptmann/Landeshauptfrau hat regelmäßig das Vorliegen der Voraussetzungen gemäß Abs. 3 zu überprüfen. Liegen diese nicht oder nicht mehr vor, ist die Bewilligung nach erfolglosem Verstreichen einer zur Behebung der Mängel gesetzten angemessenen Frist zurückzunehmen.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40150043","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
@@ -497,7 +497,7 @@ vorzulegen.
 (5) Die Mitglieder des Trainingstherapiebeirats üben ihre Aufgaben gemäß Abs. 1 ehrenamtlich aus.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40142505","since":"2012-09-26"} -->
+<!-- {"label":"§ 32","id":"NOR40179766","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Liste der zur Ausübung der Trainingstherapie berechtigten Sportwissenschafter/innen**
 § 32. (1) Der/Die Bundesminister/in für Gesundheit hat zur Wahrung des öffentlichen Interesses an einer geordneten Erfassung eine elektronische Liste der zur Ausübung der Trainingstherapie berechtigten Sportwissenschafter/innen zu führen, die folgende Daten zu enthalten hat:
@@ -515,7 +515,7 @@ vorzulegen.
 - 12. Beendigung der Berufsausübung in der Trainingstherapie.
 (2) Die gemäß Abs. 1 Z 1 bis 3, 10 bis 12 angeführten Daten sind öffentlich und in geeigneter Weise im Internet allgemein zugänglich kundzumachen.
 (3) Sportwissenschafter/innen, die Tätigkeiten in der Trainingstherapie ausüben, haben sich vor Aufnahme der Tätigkeit beim/bei der Bundesminister/in für Gesundheit zur Eintragung in die Liste der zur Ausübung der Trainingstherapie berechtigten Sportwissenschafter/innen anzumelden und die erforderlichen Nachweise gemäß § 28 Abs. 1 Z 1 bis 3 vorzulegen.
-(3) Der Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung ist durch ein ärztliches Zeugnis zu erbringen. Der Nachweis der Vertrauenswürdigkeit ist durch Vorlage einer Strafregisterauskunft zu erbringen. Das ärztliche Zeugnis und die Strafregisterauskunft dürfen im Zeitpunkt der Anmeldung zur Eintragung nicht älter als drei Monate sein.
+(3a) Der Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung ist durch ein ärztliches Zeugnis zu erbringen. Der Nachweis der Vertrauenswürdigkeit ist durch Vorlage einer Strafregisterauskunft zu erbringen. Das ärztliche Zeugnis und die Strafregisterauskunft dürfen im Zeitpunkt der Anmeldung zur Eintragung nicht älter als drei Monate sein.
 (4) Wer die Voraussetzungen des § 28 Abs. 1 Z 1 bis 3 erfüllt, ist vom/von der Bundesminister/in für Gesundheit in die Liste der zur Ausübung der Trainingstherapie berechtigten Sportwissenschafter einzutragen. Personen, die sich gemäß Abs. 2 zur Eintragung angemeldet haben und diese Voraussetzungen nicht erfüllen, ist die Eintragung durch den/die Bundesminister/in für Gesundheit mit Bescheid zu versagen.
 (5) Die Aufnahme der Tätigkeiten in der Trainingstherapie darf erst nach Eintragung in die Liste der zur Ausübung der Trainingstherapie berechtigten Sportwissenschafter/innen aufgenommen werden.
 
@@ -684,7 +684,7 @@ zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zustän
 (3) Auch der Versuch gemäß Abs. 1 und 2 ist strafbar.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40150046","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 42","id":"NOR40179767","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Inkrafttreten**
 § 42. (1) Dieses Bundesgesetz mit Ausnahme der §§ 27 bis 34 sowie 40 tritt mit 1. Jänner 2013 in Kraft.
@@ -692,6 +692,7 @@ zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zustän
 (3) Mit 1. Jänner 2014 treten
 - 1. § 16 Abs. 3 Z 3, § 19 Abs. 5 und § 23 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 in Kraft sowie
 - 2. § 19 Abs. 4, § 22 Abs. 5, § 36 Abs. 4 und § 38 Abs. 2 letzter Satz, Abs. 4 letzter Satz und Abs. 5 letzter Satz außer Kraft.
+(4) Mit 18. Jänner 2016 treten § 3, § 16 Abs. 1, Abs. 4 Z 4 und 4a, Abs. 5, 11 und 12 und § 19 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2016 in Kraft.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40142516","since":"2013-01-01"} -->
