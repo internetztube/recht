@@ -463,12 +463,13 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 haben binnen sechs Monaten ab Inkrafttreten dieses Bundesgesetzes eine kommissionelle Diplomprüfung gemäß § 29 Abs. 5 vor dem Kardiotechnikerbeirat abzulegen. Die Berufsberechtigung wird erst durch Eintragung in die Kardiotechnikerliste erlangt. Bei Vorliegen rechtfertigender Gründe kann die Frist zur Ablegung der kommissionellen Diplomprüfung durch den Bundesminister für Arbeit, Gesundheit und Soziales erstreckt werden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40097311","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 36","id":"NOR40179722","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Inkrafttreten**
 § 36. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1999 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden. Sie treten frühestens mit Inkrafttreten dieses Bundesgesetzes in Kraft.
 (3) Mit 20. Oktober 2007 treten §§ 11, 12 und 13 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008 in Kraft.
+(4) Mit 18. Jänner 2016 treten § 2a Z 1, 2, 4, und 5, § 11 Abs. 1 und 5, Abs. 9 Z 4 und 4a, Abs. 10, 12 und 13 und § 16 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2016 in Kraft.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12142445","since":"1999-01-01"} -->
