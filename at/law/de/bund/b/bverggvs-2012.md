@@ -1769,7 +1769,7 @@ Dies gilt auch für die in § 139 Abs. 3 genannten Ansprüche sowie für Ansprü
 (2) Verwaltungsstrafen gemäß Abs. 1 sind von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, zu verhängen.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR40150673","since":"2013-07-12","amended_by":"BGBl. I Nr. 128/2013"} -->
+<!-- {"label":"§ 145","id":"NOR40180239","since":"2016-02-27","amended_by":"BGBl. I Nr. 7/2016"} -->
 
 **Inkrafttretens- und Übergangsvorschriften**
 § 145. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung zweitfolgenden Monatsersten in Kraft.
@@ -1780,6 +1780,9 @@ Dies gilt auch für die in § 139 Abs. 3 genannten Ansprüche sowie für Ansprü
 - 2. Der Eintrag zur Überschrift des 3. Teiles im Inhaltsverzeichnis, § 3 Z 37, die Überschrift des 3. Teiles, die §§ 136 und 137 samt Überschriften, § 142 Abs. 2 Schlussteil, § 142 Abs. 4 und § 143 treten mit 1. Jänner 2014 in Kraft.
 - 3. Die im Zeitpunkt des Inkrafttretens gemäß Z 2 laufenden Entscheidungsfristen nach dem 3. Teil dieses Bundesgesetzes in Verfahren vor dem Bundesvergabeamt, deren Zuständigkeit zur Weiterführung gemäß Art. 151 Abs. 51 Z 8 B-VG mit Ablauf des 31. Dezember 2013 auf das Bundesverwaltungsgericht übergeht, beginnen mit 1. Jänner 2014 neu zu laufen.
 - 4. Enthält oder enthielt im Zeitpunkt des Inkrafttretens gemäß Z 2 eine Ausschreibung die Angabe, dass das Bundesvergabeamt die zuständige Vergabekontrollbehörde ist, ist der Antrag auch dann fristgerecht gestellt, wenn er an das Bundesvergabeamt adressiert und unter Nachweis des Versuches der fristgerechten Einbringung beim Bundesvergabeamt unverzüglich beim Bundesverwaltungsgericht eingebracht wurde.
+(5) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 7/2016 neu gefassten Bestimmungen gilt Folgendes:
+- 1. Die Neufassung des Eintrages zu Anhang V im Inhaltsverzeichnis, § 3 Z 32 und 32a, § 9 Abs. 1 Z 3, § 12 Abs. 3 dritter Satz, § 13 Abs. 4 dritter Satz, § 14 Abs. 5 dritter Satz, § 41 Abs. 2, § 47 Abs. 5 erster Satz, § 48 Abs. 1, in § 60 die Absatzbezeichnung des Abs. 1, § 60 Abs. 2, § 61 Abs. 1 zweiter und dritter Satz, § 62 Abs. 1 und Abs. 3 zweiter und dritter Satz, § 68 Abs. 2, § 150 Z 4 und die Überschrift zu Anhang V treten mit 1. März 2016 in Kraft.
+- 2. Die im Zeitpunkt des In- bzw. Außerkrafttretens gemäß Z 1 bereits eingeleiteten Vergabeverfahren sind nach der zum Zeitpunkt der Einleitung des jeweiligen Vergabeverfahrens geltenden Rechtslage zu Ende zu führen. Die im Zeitpunkt des In- bzw. Außerkrafttretens gemäß Z 1 beim Bundesverwaltungsgericht anhängigen Verfahren sind vom Bundesverwaltungsgericht nach der zum Zeitpunkt der Einleitung des jeweiligen Vergabeverfahrens geltenden Rechtslage fortzuführen. Hinsichtlich der Vergabeverfahren, die zum Zeitpunkt gemäß Z 1 bereits beendet sind, richtet sich die Durchführung von Feststellungsverfahren nach der zum Zeitpunkt der Einleitung des jeweiligen Vergabeverfahrens geltenden Rechtslage.
 
 ## § 146
 <!-- {"label":"§ 146","id":"NOR40136498","since":"2012-04-01"} -->
