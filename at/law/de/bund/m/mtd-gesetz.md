@@ -38,6 +38,27 @@ language_status: "official"
 - 5. die Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zuletzt geändert durch die Richtlinie 2014/67/EU, ABl. Nr. L 159 vom 28.5.2014 S. 11;
 in österreichisches Recht umgesetzt.
 
+## § 1b
+<!-- {"label":"§ 1b","id":"NOR40179755","since":"2016-02-27"} -->
+
+**Verweisungen**
+§ 1b. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze Bezug genommen wird, sind diese, sofern nicht anderes bestimmt ist, in ihrer jeweils geltenden Fassung anzuwenden.
+(2) Durch dieses Bundesgesetz werden das
+- 1. Apothekengesetz, RGBl. Nr. 5/1907,
+- 2. Ärztegesetz 1998 (ÄrzteG 1998), BGBl. I Nr. 169,
+- 3. Gesundheits- und Krankenpflegegesetz (GuKG), BGBl. I Nr. 108/1997,
+- 4. Hebammengesetz (HebG), BGBl. Nr. 310/1994,
+- 5. Kardiotechnikergesetz (KTG), BGBl. I Nr. 96/1998,
+- 6. Medizinische Assistenzberufe-Gesetz (MABG), BGBl. I Nr. 89/2012,
+- 7. Medizinischer Masseur- und Heilmasseurgesetz (MMHmG), BGBl. I Nr. 169/2002,
+- 8. MTF-SHD-G, BGBl. Nr. 102/1961,
+- 9. Musiktherapiegesetz (MuthG), BGBl. I Nr. 93/2008,
+- 10. Psychologengesetz 2013, BGBl. I Nr. 182/2013,
+- 11. Psychotherapiegesetz, BGBl. Nr. 361/1990,
+- 12. Sanitätergesetz (SanG), BGBl. I Nr. 30/2002,
+- 13. Zahnärztegesetz (ZÄG), BGBl. I Nr. 126/2005,
+nicht berührt.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40141368","since":"2012-09-26"} -->
 
@@ -51,7 +72,7 @@ in österreichisches Recht umgesetzt.
 (7) Der orthoptische Dienst umfaßt die eigenverantwortliche Ausführung von vorbeugenden Maßnahmen sowie die Untersuchung, Befunderhebung und Behandlung von Sehstörungen, Schielen, Schwachsichtigkeit und Bewegungsstörungen der Augen nach ärztlicher Anordnung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40155754","since":"2013-10-25","amended_by":"BGBl. I Nr. 185/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40179744","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Berufsberechtigung**
 § 3. (1) Zur berufsmäßigen Ausübung eines bestimmten in diesem Bundesgesetz geregelten gehobenen medizinisch-technischen Dienstes ist berechtigt, wer
@@ -64,7 +85,7 @@ in österreichisches Recht umgesetzt.
 - 2. wenn nach der Eigenart der strafbaren Handlung und nach der Persönlichkeit des Verurteilten die Begehung der gleichen oder einer ähnlichen strafbaren Handlung bei Ausübung des gehobenen medizinisch-technischen Dienstes zu befürchten ist.
 (3) Einem Diplom gemäß Abs. 1 Z 3 ist gleichgehalten:
 - 1. ein Diplom über eine erfolgreich abgeschlossene Ausbildung an einer medizinisch-technischen Schule für den entsprechenden gehobenen medizinisch-technischen Dienst nach den vor Inkrafttreten dieses Bundesgesetzes geltenden Regelungen des Bundesgesetzes betreffend die Regelung des Krankenpflegefachdienstes, der medizinisch-technischen Dienste und der Sanitätshilfsdienste, BGBl. Nr. 102/1961 (in der Folge: Krankenpflegegesetz), oder
-- 2. eine im Ausland erworbene Urkunde über eine erfolgreich absolvierte Ausbildung im entsprechenden gehobenen medizinisch-technischen Dienst, wenn der an einer ausländischen Fachhochschule oder einer vergleichbaren postsekundären oder tertiären Bildungseinrichtung erworbene Grad als an einem Fachhochschul-Bachelorstudiengang gemäß Abs. 4 erworbener akademischer Grad gemäß § 5 Abs. 4 FHStG nostrifiziert wurde, oder
+- 2. eine im Ausland erworbene Urkunde über eine erfolgreich absolvierte Ausbildung im entsprechenden gehobenen medizinisch-technischen Dienst, wenn der an einer ausländischen Fachhochschule oder einer vergleichbaren postsekundären oder tertiären Bildungseinrichtung erworbene Grad als an einem Fachhochschul-Bachelorstudiengang gemäß Abs. 4 erworbener akademischer Grad gemäß § 6 Abs. 6 FHStG nostrifiziert wurde, oder
 - 2a. eine im Ausland erworbene Urkunde über eine erfolgreich absolvierte Ausbildung im entsprechenden gehobenen medizinisch-technischen Dienst, wenn die Gleichwertigkeit der Urkunde gemäß § 6 dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. I Nr. 57/2008 oder gemäß den vor Inkrafttreten dieses Bundesgesetzes geltenden Regelungen des Krankenpflegegesetzes mit einem österreichischen Diplom festgestellt und die im Nostrifikationsbescheid vorgeschriebenen Bedingungen erfüllt sind, oder
 - 3. eine von einem Staatsangehörigen eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft in einem anderen EWR-Vertragsstaat oder in der Schweizerischen Eidgenossenschaft erworbene Urkunde über eine erfolgreich absolvierte Ausbildung in einem gehobenen medizinisch-technischen Dienst, wenn die Zulassung zur Berufsausübung gemäß § 6b erteilt wurde und die allenfalls vorgeschriebenen Bedingungen erfüllt wurden.
 (4) Einem Diplom gemäß Abs. 1 Z 3 ist eine Urkunde über einen an einer österreichischen fachhochschulischen Einrichtung erfolgreich abgeschlossenen Fachhochschul-Bachelorstudiengang gemäß Fachhochschul-Studiengesetz – FHStG, BGBl. Nr. 340/1993, in der jeweils geltenden Fassung, für den entsprechenden gehobenen medizinisch-technischen Dienst gleichgehalten, sofern dieser
@@ -714,14 +735,14 @@ Kurse einzurichten. Diese Kurse haben je nach Ausbildungsinhalt unter der Leitun
 - 2. Lehrgänge gemäß § 40a leg. cit. den gemäß § 32 Abs. 1 eingerichteten Sonderausbildungskursen gleichgehalten sind, sofern sie die Vermittlung einer Ausbildung gewährleisten, die die jeweiligen Berufserfordernisse ausreichend berücksichtigt.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40097357","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 33","id":"NOR40179752","since":"2016-02-27"} -->
 
 **4. Abschnitt**
 **Strafbestimmungen**
 § 33. Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3 600 Euro zu bestrafen, wer
 - 1. eine Tätigkeit in den gehobenen medizinisch-technischen Diensten im Bereich der Humanmedizin ausübt, ohne hiezu berechtigt zu sein oder jemanden der hiezu nicht berechtigt ist zu einer derartigen Tätigkeit heranzieht;
 - 2. eine Tätigkeit unter der in diesem Bundesgesetz festgelegten Berufsbezeichnung (§ 10 Abs. 1) ausübt oder eine solche Berufsbezeichnung führt, ohne hiezu berechtigt zu sein;
-- 3. den Bestimmungen des § 7b, § 8 Abs. 4, § 8a Abs. 2 oder 3, § 10 Abs. 4, § 11, § 11a, § 11b oder § 11c zuwiderhandelt.
+- 3. den Bestimmungen des § 6g Abs. 3, § 7b, § 8 Abs. 4, § 8a Abs. 2 oder 3, § 10 Abs. 4, § 11, § 11a, § 11b oder § 11c zuwiderhandelt.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12135915","since":"1992-09-01"} -->
@@ -753,27 +774,8 @@ Kurse einzurichten. Diese Kurse haben je nach Ausbildungsinhalt unter der Leitun
 - 2. im Übrigen der (die) Bundesminister(in) für Gesundheit, Familie und Jugend, hinsichtlich § 3 Abs. 4 bis 6 sowie §§ 6c bis 6e im Einvernehmen mit dem (der) Bundesminister(in) für Wissenschaft und Forschung
 betraut.
 
-## § 35b
-<!-- {"label":"§ 35b","id":"NOR40141373","since":"2013-01-01"} -->
-
-**Verweisungen**
-§ 35b. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze Bezug genommen wird, sind diese, sofern nicht anderes bestimmt ist, in ihrer jeweils geltenden Fassung anzuwenden.
-(2) Durch dieses Bundesgesetz werden das 1. Apothekengesetz, RGBl. Nr. 5/1907,
-- 2. Ärztegesetz 1998 – ÄrzteG 1998, BGBl. I Nr. 169,
-- 3. Gesundheits- und Krankenpflegegesetz – GuKG, BGBl. I Nr. 108/1997,
-- 4. Hebammengesetz – HebG, BGBl. Nr. 310/1994,
-- 5. Kardiotechnikergesetz – KTG, BGBl. I Nr. 96/1998,
-- 5a. Medizinische Assistenzberufe-Gesetz – MABG, BGBl. I Nr. 89/2012,
-- 6. Medizinischer Masseur- und Heilmasseurgesetz – MMHmG, BGBl. I Nr. 169/2002,
-- 7. MTF-SHD-G, BGBl. Nr. 102/1961,
-- 8. Psychologengesetz, BGBl. Nr. 360/1990,
-- 9. Psychotherapiegesetz, BGBl. Nr. 361/1990,
-- 10. Sanitätergesetz – SanG, BGBl. I Nr. 30/2002,
-- 11. Zahnärztegesetz – ZÄG, BGBl. I Nr. 126/2005,
-nicht berührt.
-
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40168329","since":"2015-02-21","amended_by":"BGBl. I Nr. 33/2015"} -->
+<!-- {"label":"§ 36","id":"NOR40179753","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Inkrafttreten**
 § 36. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -807,3 +809,6 @@ Ergänzungsausbildung und prüfung“ außer Kraft.
 - 1. die Einträge zu §§ 3 und 4 und §§ 11d und 11e im Inhaltsverzeichnis, § 3 Abs. 1 Z 3 bis 5, § 6b Abs. 6 Z 3 und 4, § 8a Abs. 9, §§ 11d und 11e samt Überschriften, § 12 Abs. 2 und 3 sowie § 34c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 185/2013 in Kraft,
 - 2. die Einträge zu §§ 6 und 6a im Inhaltsverzeichnis, § 5 und § 11 Abs. 2 außer Kraft sowie
 - 3. § 6b Abs. 9 zweiter Satz außer Kraft.
+(19) Mit 18. Jänner 2016 treten
+- 1. das Inhaltsverzeichnis, § 1a samt Überschrift, § 6b Abs. 1 und 5, Abs. 6 Z 4 und 4a, Abs. 7, 10 und 11, §§ 6f und 6g samt Überschriften, § 8a Abs. 2 Z 2 bis 4, § 8b samt Überschrift; § 8c und § 12 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2016 in Kraft und
+- 2. § 35a samt Überschrift außer Kraft.
