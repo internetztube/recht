@@ -1083,7 +1083,7 @@ im Amt; die Hauptversammlung gilt als Delegiertenversammlung, für Abstimmungen 
 § 85. Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes geltende Vorschriften der Tierärztekammer, die nunmehr nach § 12 Abs. 3 zu erlassen sind, bleiben bis zur Erlassung entsprechender Vorschriften gemäß § 12 Abs. 3, längstens jedoch bis zum Ablauf des 31. Dezember 2013, in Kraft. Ihre Vollziehung hat durch die nunmehr in diesem Bundesgesetz vorgesehenen Organe zu erfolgen.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40150284","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 86","id":"NOR40179659","since":"2016-02-27","amended_by":"BGBl. I Nr. 9/2016"} -->
 
 **3. Abschnitt**
 **Schlussbestimmungen**
@@ -1091,6 +1091,7 @@ im Amt; die Hauptversammlung gilt als Delegiertenversammlung, für Abstimmungen 
 § 86. (1) Dieses Bundesgesetz – ausgenommen § 31 – tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (2) § 31 dieses Bundesgesetzes tritt mit Angelobung der gemäß § 83 Abs. 1 gewählten Delegiertenversammlung, spätestens aber mit 1. Juli 2013 in Kraft. Ein Inkrafttreten vor dem 1. Juli 2013 ist von der Bundesministerin bzw. dem Bundesminister für Gesundheit im Bundesgesetzblatt Teil II kundzumachen.
 (3) Das Inhaltsverzeichnis, § 9 Abs. 8, § 35 Abs. 4, § 37 Abs. 7, § 38 Abs. 7, § 39 Abs. 8, § 42 Abs. 3, § 63 Abs. 5, § 66 Abs. 2, 4 und 5, § 67 Abs. 3 Z 3, § 68 Abs. 2, § 69 Abs. 1, 2 und 6, § 74 Abs. 3, § 75 Abs.3, § 76 Abs. 3 sowie § 87 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 treten mit 1. Jänner 2014 in Kraft.
+(4) § 4 Abs. 4 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2016 tritt mit 18. Jänner 2016 in Kraft.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR40150285","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
