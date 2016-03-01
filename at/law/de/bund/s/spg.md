@@ -162,11 +162,12 @@ language_status: "official"
 § 13. Die formale Behandlung der von den Landespolizeidirektionen zu besorgenden Geschäfte ist vom Bundesminister für Inneres jeweils in einer einheitlichen Kanzleiordnung festzulegen. Für die Landespolizeidirektion Wien können, soweit dies wegen der Größe dieser Behörde erforderlich ist, Abweichungen von der sonst für die Landespolizeidirektionen geltenden Kanzleiordnung vorgesehen werden.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40136971","since":"2014-01-01","amended_by":"BGBl. I Nr. 13/2012"} -->
+<!-- {"label":"§ 13a","id":"NOR40179864","since":"2016-03-01","amended_by":"BGBl. I Nr. 5/2016"} -->
 
 **Dokumentation**
 § 13a. (1) Die Sicherheitsbehörden sind ermächtigt, sich bei der Dokumentation aller Amtshandlungen und Verwaltung von Dienststücken im Rahmen der Wahrnehmung gesetzlich übertragener Aufgaben der automationsunterstützten Datenverarbeitung zu bedienen. Die Löschung der Daten erfolgt nach Maßgabe der gesetzlichen Aufbewahrungs- oder sonstigen Skartierungspflichten.
 (2) Die Akten im Dienste der Strafrechtspflege sind getrennt vom restlichen Aktenbestand zu führen, die Verwendung der kriminalpolizeilichen Daten ist nur nach Maßgabe der Strafprozessordnung 1975, BGBl. Nr. 631/1975, und für sicherheitspolizeiliche Zwecke gemäß § 53 Abs. 2 zulässig. Die Daten sind um Verständigungen zu Einstellungen, Freisprüchen und diversionellen Entscheidungen zu aktualisieren.
+(3) Zum Zweck der Dokumentation von Amtshandlungen, bei denen die Organe des öffentlichen Sicherheitsdienstes Befehls- und Zwangsgewalt ausüben, ist der offene Einsatz von Bild- und Tonaufzeichnungsgeräten, sofern gesetzlich nicht anderes bestimmt ist, nach Maßgabe der Bestimmungen dieses Absatzes zulässig. Vor Beginn der Aufzeichnung ist der Einsatz auf solche Weise anzukündigen, dass er dem Betroffenen bekannt wird. Die auf diese Weise ermittelten personenbezogenen Daten dürfen nur zur Verfolgung von strafbaren Handlungen, die sich während der Amtshandlung ereignet haben, sowie zur Kontrolle der Rechtmäßigkeit der Amtshandlung ausgewertet werden. Bis zu ihrer Auswertung und Löschung sind die Aufzeichnungen gemäß den Bestimmungen des § 14 DSG 2000 vor unberechtigter Verwendung, insbesondere durch Protokollierung jedes Zugriffs und Verschlüsselung der Daten, zu sichern. Sie sind nach sechs Monaten zu löschen; kommt es innerhalb dieser Frist wegen der Amtshandlung zu einem Rechtsschutzverfahren, so sind die Aufzeichnungen erst nach Abschluss dieses Verfahrens zu löschen. Bei jeglichem Einsatz von Bild- und Tonaufzeichnungsgeräten ist besonders darauf zu achten, dass Eingriffe in die Privatsphäre der Betroffenen die Verhältnismäßigkeit (§ 29) zum Anlass wahren.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40139186","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
@@ -242,19 +243,20 @@ handelt.
 (4) Die erste allgemeine Hilfeleistungspflicht der Sicherheitsbehörden besteht ungeachtet der Zuständigkeit einer anderen Behörde zur Abwehr der Gefahr; sie endet mit dem Einschreiten der zuständigen Behörde, der Rettung oder der Feuerwehr.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12063322","since":"1993-05-01"} -->
+<!-- {"label":"§ 20","id":"NOR40179865","since":"2016-03-01","amended_by":"BGBl. I Nr. 5/2016"} -->
 
 **2. Hauptstück**
 **Aufrechterhaltung der öffentlichen Sicherheit**
 **Aufgaben im Rahmen der Aufrechterhaltung der öffentlichen Sicherheit**
-§ 20. Die Aufrechterhaltung der öffentlichen Sicherheit umfaßt die Gefahrenabwehr, den vorbeugenden Schutz von Rechtsgütern, die Fahndung, die kriminalpolizeiliche Beratung und die Streitschlichtung.
+§ 20. Die Aufrechterhaltung der öffentlichen Sicherheit umfaßt die Gefahrenabwehr, den vorbeugenden Schutz von Rechtsgütern, die Fahndung, die sicherheitspolizeiliche Beratung und die Streitschlichtung.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40136942","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
+<!-- {"label":"§ 21","id":"NOR40179866","since":"2016-03-01","amended_by":"BGBl. I Nr. 5/2016"} -->
 
 **Gefahrenabwehr**
 § 21. (1) Den Sicherheitsbehörden obliegt die Abwehr allgemeiner Gefahren.
 (2) Die Sicherheitsbehörden haben gefährlichen Angriffen unverzüglich ein Ende zu setzen. Hiefür ist dieses Bundesgesetz auch dann maßgeblich, wenn bereits ein bestimmter Mensch der strafbaren Handlung verdächtig ist.
+(2a) Den Sicherheitsbehörden obliegen die Abwehr und Beendigung von gefährlichen Angriffen gegen Leben, Gesundheit, Freiheit oder Eigentum auch an Bord von Zivilluftfahrzeugen, soweit sich ihre Organe auf begründetes Ersuchen des Luftfahrzeughalters oder zur Erfüllung gesetzlicher Aufgaben an Bord befinden und Völkerrecht dem nicht entgegensteht.
 (3) Den Sicherheitsbehörden obliegt die erweiterte Gefahrenerforschung; das ist die Beobachtung
 - 1. einer Person, die
   - a) sich öffentlich oder in schriftlicher oder elektronischer Kommunikation für Gewalt gegen Menschen, Sachen oder die verfassungsmäßigen Einrichtungen ausspricht, oder
@@ -303,9 +305,9 @@ besteht. § 5 Abs. 3 StPO bleibt unberührt.
 (2) Den Sicherheitsbehörden obliegt das Aufsuchen von Gegenständen, die einem Menschen durch einen gefährlichen Angriff gegen das Vermögen entzogen worden sind oder die für die Klärung eines gefährlichen Angriffes (§ 22 Abs. 3) benötigt werden (Sachenfahndung).
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40077322","since":"2006-07-01","amended_by":"BGBl. I Nr. 56/2006"} -->
+<!-- {"label":"§ 25","id":"NOR40179867","since":"2016-03-01","amended_by":"BGBl. I Nr. 5/2016"} -->
 
-**Kriminalpolizeiliche Beratung**
+**Sicherheitspolizeiliche Beratung**
 § 25. (1) Den Sicherheitsbehörden obliegt zur Vorbeugung gefährlicher Angriffe gegen Leben, Gesundheit und Vermögen von Menschen die Förderung der Bereitschaft und Fähigkeit des Einzelnen, sich über eine Bedrohung seiner Rechtsgüter Kenntnis zu verschaffen und Angriffen entsprechend vorzubeugen.
 (2) Darüber hinaus obliegt es den Sicherheitsbehörden, Vorhaben, die der Vorbeugung gefährlicher Angriffe auf Leben, Gesundheit oder Vermögen von Menschen dienen, zu fördern.
 (3) Der Bundesminister für Inneres ist ermächtigt, bewährte geeignete Opferschutzeinrichtungen vertraglich damit zu beauftragen, Menschen, die von Gewalt einschließlich beharrlicher Verfolgung (§ 107a StGB) bedroht sind, zum Zwecke ihrer Beratung und immateriellen Unterstützung anzusprechen (Interventionsstellen). Sofern eine solche Opferschutzeinrichtung überwiegend der Beratung und Unterstützung von Frauen dient, ist der Vertrag gemeinsam mit dem Bundesminister für Gesundheit und Frauen abzuschließen, sofern eine solche Einrichtung überwiegend der Beratung und Unterstützung von Kindern dient, gemeinsam mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz.
@@ -773,7 +775,7 @@ sowie tat- und fallbezogene Informationen und Verwaltungsdaten verarbeiten, auch
 § 53b. Die Fundbehörde ist ermächtigt, alle für die Ausfolgung des Fundes an den Eigentümer oder rechtmäßigen Besitzer oder allenfalls an den Finder maßgeblichen personenbezogenen Daten zu ermitteln und weiterzuverarbeiten.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40136947","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
+<!-- {"label":"§ 54","id":"NOR40179870","since":"2016-03-01","amended_by":"BGBl. I Nr. 5/2016"} -->
 
 **Besondere Bestimmungen für die Ermittlung**
 § 54. (1) Sollen personenbezogene Daten durch Einholen von Auskünften ermittelt werden, so haben die Sicherheitsbehörden auf den amtlichen Charakter sowie auf die Freiwilligkeit der Mitwirkung hinzuweisen. Der Hinweis kann unterbleiben, wenn wegen wiederholter Kontakte über diese Umstände kein Zweifel besteht.
@@ -788,7 +790,7 @@ sowie tat- und fallbezogene Informationen und Verwaltungsdaten verarbeiten, auch
 - 2. mit Bildaufzeichnungsgeräten, um nichtöffentliches und nicht im Wahrnehmungsbereich eines Ermittelnden erfolgendes Verhalten aufzuzeichnen.
 (4a) Die verdeckte Ermittlung (Abs. 3) und der Einsatz von Bild- und Tonaufzeichnungsgeräten (Abs. 4) sind zur Abwehr einer kriminellen Verbindung nur zulässig, wenn die Begehung von mit beträchtlicher Strafe bedrohten Handlungen (§ 17) zu erwarten ist. Bei jeglichem Einsatz von Bild- und Tonaufzeichnungsgeräten ist besonders darauf zu achten, dass Eingriffe in die Privatsphäre der Betroffenen die Verhältnismäßigkeit (§ 29) zum Anlass wahren.
 (4b) Die Sicherheitsbehörden sind ermächtigt, verdeckt mittels Einsatz von Kennzeichenerkennungsgeräten personenbezogene Daten für Zwecke der Fahndung (§ 24 SPG) zu verarbeiten. Der Einsatz ist auf maximal einen Monat zu beschränken. Die Daten sind zu löschen, sobald sie für Zwecke der konkreten Fahndung nicht mehr benötigt werden.
-(5) Ist zu befürchten, daß es bei einer Zusammenkunft zahlreicher Menschen zu gefährlichen Angriffen gegen Leben, Gesundheit oder Eigentum von Menschen kommen werde, so dürfen die Sicherheitsbehörden zur Vorbeugung solcher Angriffe personenbezogene Daten Anwesender mit Bild- und Tonaufzeichnungsgeräten ermitteln; sie haben dies jedoch zuvor auf solche Weise anzukündigen, daß es einem möglichst weiten Kreis potentieller Betroffener bekannt wird. Die auf diese Weise ermittelten Daten dürfen auch zur Abwehr und Aufklärung gefährlicher Angriffe, die sich während der Zusammenkunft ereignen, verarbeitet werden.
+(5) Ist zu befürchten, daß es bei oder im Zusammenhang mit einer Zusammenkunft zahlreicher Menschen zu gefährlichen Angriffen gegen Leben, Gesundheit oder Eigentum von Menschen kommen werde, so dürfen die Sicherheitsbehörden zur Vorbeugung solcher Angriffe personenbezogene Daten Anwesender mit Bild- und Tonaufzeichnungsgeräten ermitteln; sie haben dies jedoch zuvor auf solche Weise anzukündigen, daß es einem möglichst weiten Kreis potentieller Betroffener bekannt wird. Die auf diese Weise ermittelten Daten dürfen auch zur Abwehr und Verfolgung gefährlicher Angriffe sowie zur Verfolgung strafbarer Handlungen in Angelegenheiten der Sicherheitsverwaltung, nach Art. III Abs. 1 Z 4 EGVG, § 3 AbzeichenG sowie § 3 Symbole-Gesetz, BGBl. I Nr. 103/2014, die sich im Zusammenhang mit oder während der Zusammenkunft ereignen, verwendet werden.
 (6) Ist auf Grund bestimmter Tatsachen, insbesondere wegen vorangegangener gefährlicher Angriffe, zu befürchten, dass es an öffentlichen Orten (§ 27 Abs. 2) zu gefährlichen Angriffen gegen Leben, Gesundheit oder Eigentum von Menschen kommen wird, dürfen die Sicherheitsbehörden zur Vorbeugung solcher Angriffe personenbezogene Daten Anwesender mit Bild- und Tonaufzeichnungsgeräten ermitteln. Sie haben dies jedoch zuvor auf solche Weise anzukündigen, dass es einem möglichst weiten Kreis potentieller Betroffener bekannt wird. Die auf diese Weise ermittelten Daten dürfen auch zur Abwehr und Aufklärung gefährlicher Angriffe, die sich an diesen öffentlichen Orten ereignen, sowie für Zwecke der Fahndung (§ 24) verwendet werden. Soweit diese Aufzeichnungen nicht zur weiteren Verfolgung auf Grund eines Verdachts strafbarer Handlungen (§ 22 Abs. 3) erforderlich sind, sind sie nach längstens 48 Stunden zu löschen.
 (7) Die Sicherheitsbehörden sind ermächtigt, an öffentlichen Orten (§ 27 Abs. 2) personenbezogene Daten mittels Bild- und Tonaufzeichnungsgeräten zu ermitteln, wenn an diesen Orten oder in deren unmittelbarer Nähe nationale oder internationale Veranstaltungen unter Teilnahme von besonders zu schützenden Vertretern ausländischer Staaten, internationaler Organisationen oder anderer Völkerrechtssubjekte (§ 22 Abs. 1 Z 3) stattfinden. Diese Maßnahme darf nur in unmittelbarem zeitlichen Zusammenhang mit der Veranstaltung und bei Vorliegen einer Gefährdungssituation gesetzt werden und ist auf eine Weise anzukündigen, dass sie einem möglichst weiten Kreis potentiell Betroffener bekannt wird. Die ermittelten Daten dürfen auch zur Abwehr und Aufklärung gefährlicher Angriffe und zur Abwehr krimineller Verbindungen sowie für Zwecke der Fahndung (§ 24) verwendet werden. Soweit sie nicht zur weiteren Verfolgung aufgrund eines Verdachts strafbarer Handlungen erforderlich sind, sind sie nach längstens 48 Stunden zu löschen.
 (8) Die Sicherheitsbehörden sind ermächtigt, zur Echtzeitüberwachung Bildübertragungsgeräte einzusetzen, sofern sie zum Einsatz von Bildaufzeichnungsgeräten befugt sind oder dies zur Erfüllung einer sicherheitspolizeilichen Aufgabe oder zur Unterstützung des Streifendienstes erforderlich ist.
@@ -931,11 +933,11 @@ Nach Ablauf von zwei weiteren Jahren sind die Daten auch physisch zu löschen. W
 10. Abschnitt des Strafgesetzbuches sind auf jenen Personenkreis einzuschränken, der mit der Bearbeitung dieser strafbaren Handlungen befasst ist. Die Daten sind nach 18 Monaten zu löschen.
 
 ## § 58b
-<!-- {"label":"§ 58b","id":"NOR40154250","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 58b","id":"NOR40179871","since":"2016-03-01","amended_by":"BGBl. I Nr. 5/2016"} -->
 
 **Vollzugsverwaltung**
 § 58b. (1) Die Sicherheitsbehörden sind ermächtigt, sich für die Administration des Vollzugs und die Evidenthaltung der in Hafträumen der Landespolizeidirektionen oder Bezirksverwaltungsbehörden angehaltenen Menschen der automationsunterstützten Datenverarbeitung zu bedienen. Zu diesen Zwecken dürfen die zuständigen Stellen auch Daten über angehaltene Menschen einschließlich eines anlässlich der Aufnahme anzufertigenden Lichtbildes in einem vom Bundesminister für Inneres betriebenen Informationsverbundsystem automationsunterstützt verwenden, soweit sie sich auf strafbare Handlungen oder auch für den Vollzug relevante Lebensumstände einschließlich ihres Gesundheitszustandes und ihrer ethnischen oder religiösen Zugehörigkeit beziehen.
-(2) Die Übermittlung von Daten ist an das Bundesamt für Fremdenwesen und Asyl und das Bundesverwaltungsgericht zur Durchführung von Asylverfahren, an Fremdenpolizeibehörden zur Durchführung fremdenpolizeilicher Verfahren, an Sicherheitsbehörden für Aufgaben der Sicherheitspolizei und im Dienste der Strafjustiz, an Staatsanwaltschaften und ordentliche Gerichte für Zwecke der Strafrechtspflege und an Justizanstalten nach Maßgabe des Strafvollzugsgesetzes oder der sonst für Anhaltung in der Justizanstalt maßgeblichen gesetzlichen Bestimmungen zulässig. Anderen Behörden ist Auskunft zu erteilen, ob sich ein bestimmter Mensch in Haft befindet, wenn dies eine wesentliche Voraussetzung für die Wahrnehmung einer diesen gesetzlich übertragenen Aufgabe ist. Nahen Angehörigen und Lebensgefährten, die persönlich vorsprechen und ihre Identität nachweisen, ist neben der Tatsache der Anhaltung auch der Betrag einer allenfalls ausständigen Geldstrafe bekanntzugeben; im Übrigen sind Übermittlungen nur zulässig, wenn hierfür eine ausdrückliche gesetzliche Ermächtigung besteht.
+(2) Die Übermittlung von Daten ist an das Bundesamt für Fremdenwesen und Asyl und das Bundesverwaltungsgericht zur Durchführung von Verfahren nach § 3 BFA-Verfahrensgesetz – BFA-VG, BGBl. I Nr. 87/2012, an Fremdenpolizeibehörden zur Durchführung fremdenpolizeilicher Verfahren, an Sicherheitsbehörden für Aufgaben der Sicherheitspolizei und im Dienste der Strafjustiz, an Staatsanwaltschaften und ordentliche Gerichte für Zwecke der Strafrechtspflege und an Justizanstalten nach Maßgabe des Strafvollzugsgesetzes oder der sonst für Anhaltung in der Justizanstalt maßgeblichen gesetzlichen Bestimmungen zulässig. Anderen Behörden ist Auskunft zu erteilen, ob sich ein bestimmter Mensch in Haft befindet, wenn dies eine wesentliche Voraussetzung für die Wahrnehmung einer diesen gesetzlich übertragenen Aufgabe ist. Nahen Angehörigen und Lebensgefährten, die persönlich vorsprechen und ihre Identität nachweisen, ist neben der Tatsache der Anhaltung auch der Betrag einer allenfalls ausständigen Geldstrafe bekanntzugeben; im Übrigen sind Übermittlungen nur zulässig, wenn hierfür eine ausdrückliche gesetzliche Ermächtigung besteht.
 (3) Bei der Überstellung eines Menschen von einer Justizanstalt in einen Haftraum der Landespolizeidirektion oder Bezirksverwaltungsbehörde hat die Justizanstalt den Sicherheitsbehörden alle Daten zu übermitteln, die für den Vollzug benötigt werden.
 (4) Lichtbilder sind bei Entlassung des Betroffenen zu löschen. Daten von Häftlingen, die nach dem Verwaltungsstrafgesetz oder wegen eines Finanzvergehens angehalten werden, sind nach Ablauf von zwei Jahren ab Entlassung des Betroffenen zu löschen. Alle anderen Daten sind nach Ablauf von drei Jahren ab Entlassung für Zugriffe der Behörden zu sperren. Nach Ablauf von zwei weiteren Jahren sind die Daten auch physisch zu löschen.
 
@@ -972,11 +974,11 @@ Darüber hinaus dürfen tat- und fallbezogene Daten inklusive Spuren, Beziehungs
 (3) Die Daten von Vermissten sind zu löschen, wenn der Grund für ihre Speicherung weggefallen ist, längstens aber nach 20 Jahren. Daten von Opfern sind längstens 20 Jahre, von Verdächtigen längstens 30 Jahre nach Aufnahme in die Datei zu löschen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40071709","since":"2006-01-01","amended_by":"BGBl. I Nr. 158/2005"} -->
+<!-- {"label":"§ 59","id":"NOR40179872","since":"2016-03-01","amended_by":"BGBl. I Nr. 5/2016"} -->
 
 **Richtigstellung, Aktualisierung und Protokollierung von Daten der Zentralen Informationssammlung und der übrigen Informationsverbundsysteme**
 § 59. (1) Die Sicherheitsbehörden haben die von ihnen in der Zentralen Informationssammlung und den übrigen Informationsverbundsystemen verarbeiteten Daten unter den Voraussetzungen der §§ 61 und 63 Abs. 1 zu aktualisieren oder richtig zu stellen. Eine Aktualisierung oder Richtigstellung von Namen, Geschlecht, früheren Namen, Staatsangehörigkeit, Geburtsdatum, Geburtsort und Wohnanschrift, Namen der Eltern und Aliasdaten darf auch jede andere Sicherheitsbehörde vornehmen. Hievon ist jene Sicherheitsbehörde, die die Daten verarbeitet hat, zu informieren. Bei Einstellung von Ermittlungen oder Beendigung eines Verfahrens einer Staatsanwaltschaft oder eines Strafgerichtes hat die Sicherheitsbehörde die Daten, die sie verarbeitet hat, durch Anmerkung der Einstellung oder Verfahrensbeendigung und des bekannt gewordenen Grundes zu aktualisieren.
-(2) Jede Abfrage und Übermittlung personenbezogener Daten aus der Zentralen Informationssammlung und den übrigen Informationsverbundsystemen ist so zu protokollieren, dass eine Zuordnung der Abfrage oder Übermittlung zu einem bestimmten Organwalter möglich ist. Die Protokollaufzeichnungen sind drei Jahre aufzubewahren und danach zu löschen. Von der Protokollierung ausgenommen sind automatisierte Abfragen gemäß § 54 Abs. 4b, es sei denn, es handelt sich um einen Treffer.
+(2) Jede Abfrage und Übermittlung personenbezogener Daten aus der Zentralen Informationssammlung und den übrigen Informationsverbundsystemen ist so zu protokollieren, dass eine Zuordnung der Abfrage oder Übermittlung zu einem bestimmten Organwalter möglich ist. Die Zuordnung zu einem bestimmten Organwalter ist bei automatisierten Abfragen nicht erforderlich. Von der Protokollierung gänzlich ausgenommen sind automatisierte Abfragen gemäß § 54 Abs. 4b, es sei denn, es handelt sich um einen Treffer. Die Protokollaufzeichnungen sind drei Jahre aufzubewahren und danach zu löschen.
 (3) Erweisen sich aus der Zentralen Informationssammlung und den übrigen Informationsverbundsystemen übermittelte personenbezogene Daten im Nachhinein als unvollständig oder unrichtig, so ist die Richtigstellung oder Aktualisierung in allen Auskünften, die nach der Richtigstellung oder Aktualisierung erfolgen, zu kennzeichnen.
 
 ## § 60
@@ -1124,11 +1126,12 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 (3) Erkennungsdienstliche Daten, die gemäß § 68 Abs. 1, 3 oder 4 ermittelt wurden, sind auf Antrag des Betroffenen zu löschen; Abbildungen können dem Betroffenen ausgefolgt werden.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40136957","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
+<!-- {"label":"§ 75","id":"NOR40179874","since":"2016-03-01","amended_by":"BGBl. I Nr. 5/2016"} -->
 
 **Zentrale erkennungsdienstliche Evidenz**
 § 75. (1) Die Sicherheitsbehörden sind ermächtigt, die von ihnen gemäß den §§ 65 Abs. 1, 65a, 66 Abs. 1, 67 Abs. 1 erster Satz und Abs. 1a sowie § 68 Abs. 1 ermittelten erkennungsdienstlichen Daten, die allenfalls vorhandenen erkennungsdienstlichen Identitätsdaten (§ 65 Abs. 6) und den für die Ermittlung maßgeblichen Grund im Rahmen einer Zentralen erkennungsdienstlichen Evidenz zu verarbeiten. Personenbezogene Daten, die Sicherheitsbehörden nach anderen Bestimmungen rechtmäßig ermittelt haben, dürfen sie in der zentralen erkennungsdienstlichen Evidenz weiterverarbeiten, wenn deren Ermittlung und Verarbeitung für sicherheitspolizeiliche Zwecke zu dem Zeitpunkt zulässig wäre, in dem die Daten verwendet werden sollen.
-(2) Die Sicherheitsbehörden sind ermächtigt, die von ihnen in der Zentralen erkennungsdienstlichen Evidenz gespeicherten Daten zu benützen. Übermittlungen der gemäß Abs. 1 verarbeiteten Daten sind an Behörden für Zwecke der Sicherheitspolizei, der Strafrechtspflege und in anderen Aufgabenbereichen der Sicherheitsverwaltung, soweit dies für Zwecke der Wiedererkennung erforderlich ist, zulässig. Im Übrigen sind Übermittlungen zulässig, wenn hierfür eine ausdrückliche gesetzliche Ermächtigung besteht.
+(1a) Die Sicherheitsbehörden sind ermächtigt, eine nach den Bestimmungen der StPO ermittelte Spur, die einer Person, die im Verdacht steht, eine mit gerichtlicher Strafe bedrohte vorsätzliche Handlung begangen zu haben, zugehört oder zugehören dürfte, und deren Ermittlung durch erkennungsdienstliche Maßnahmen erfolgen könnte (§ 64 Abs. 2), zum Zweck ihrer Zuordnung zu einer Person in der Zentralen erkennungsdienstlichen Evidenz zu verarbeiten. Zur Spur dürfen auch Verwaltungsdaten verarbeitet werden. Die Daten sind zu löschen, wenn der für die Speicherung maßgebliche Verdacht nicht mehr besteht oder der bezughabende Akt im Dienste der Strafrechtspflege zu löschen ist (§ 13a Abs. 2).
+(2) Die Sicherheitsbehörden sind ermächtigt, die von ihnen in der Zentralen erkennungsdienstlichen Evidenz gespeicherten Daten zu benützen und zu vergleichen. Abfragen und Übermittlungen der gemäß Abs. 1 und 1a verarbeiteten Daten sind an Behörden für Zwecke der Sicherheitspolizei, der Strafrechtspflege und in anderen Aufgabenbereichen der Sicherheitsverwaltung, soweit dies für Zwecke der Wiedererkennung erforderlich ist, zulässig. Im Übrigen sind Übermittlungen zulässig, wenn hierfür eine ausdrückliche gesetzliche Ermächtigung besteht.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40153731","since":"2013-09-24","amended_by":"BGBl. I Nr. 195/2013"} -->
@@ -1165,10 +1168,11 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 (2) Hinsichtlich der verarbeiteten erkennungsdienstlichen Daten besteht außerhalb der im Abs. 1 genannten Verfahren kein Recht auf Akteneinsicht.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40139193","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 80","id":"NOR40179875","since":"2016-03-01","amended_by":"BGBl. I Nr. 5/2016"} -->
 
 **Auskunftsrecht**
 § 80. (1) Für das Recht auf Auskunft über erkennungsdienstliche Daten gilt § 26 Datenschutzgesetz 2000 mit der Maßgabe, dass die Sicherheitsbehörde für die Auskunft einen pauschalierten Kostenersatz verlangen darf. Der Bundesminister für Inneres hat die Höhe des Kostenersatzes mit Verordnung gemäß dem durchschnittlichen Aufwand der Sicherheitsbehörde für Erteilung der Auskunft festzusetzen.
+(1a) Sofern Auskunft über die gemäß § 75 Abs. 1a verarbeiteten Daten begehrt wird, sind die Sicherheitsbehörden ermächtigt, gegen Kostenersatz (Abs. 1 letzter Satz) vom Auskunftswerber Abbildungen oder Papillarlinienabdrücke herzustellen oder seine DNA zu ermitteln, und diese Daten mit den gemäß § 75 Abs. 1a verarbeiteten Daten zu vergleichen. Von der Erteilung der Auskunft ist abzusehen, wenn der Auskunftswerber an der Ermittlung dieser Daten nicht mitgewirkt oder er den Kostenersatz nicht geleistet hat. Die aus Anlass des Auskunftsverlangens ermittelten Daten über den Auskunftswerber sind gesondert zu verwahren und dürfen innerhalb eines Zeitraums von einem Jahr, im Falle der Erhebung einer Beschwerde gemäß § 31 DSG 2000 an die Datenschutzbehörde bis zum rechtskräftigen Abschluss des Verfahrens, nicht vernichtet werden.
 (2) Die Auskunft ist von jener Landespolizeidirektion zu erteilen, in deren Wirkungsbereich die erkennungsdienstlichen Daten verarbeitet werden, wurden die Daten vom Bundesminister für Inneres verarbeitet, von diesem.
 
 ## § 81
