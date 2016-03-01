@@ -36,7 +36,7 @@ language_status: "official"
 (3) Die Entscheidung über die Vergabe eines einzigen Vertrages darf nicht mit der Zielsetzung erfolgen, die Anwendung des BVergG 2006 oder dieses Bundesgesetzes zu umgehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40150666","since":"2014-01-01","amended_by":"BGBl. I Nr. 128/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40180227","since":"2016-03-01","amended_by":"BGBl. I Nr. 7/2016"} -->
 
 **Begriffsbestimmungen**
 § 3. Im Geltungsbereich dieses Bundesgesetzes sind folgende Begriffsbestimmungen maßgebend:
@@ -94,7 +94,8 @@ language_status: "official"
 - 29. Schriftlich bedeutet jede aus Wörtern und Ziffern bestehende Darstellung, die gelesen, reproduziert und mitgeteilt werden kann. Darin können auch elektronisch übermittelte und gespeicherte Informationen enthalten sein. Sofern in diesem Bundesgesetz das Erfordernis der Schriftlichkeit vorgesehen ist, wird diesem Erfordernis auch durch elektronische Form entsprochen.
 - 30. Sensible Ausrüstung, sensible Bau- oder Dienstleistungen sind Ausrüstung, Bau- oder Dienstleistungen für Sicherheitszwecke, bei denen Verschlusssachen verwendet werden oder die Verschlusssachen erfordern und/oder beinhalten.
 - 31. Sicheres Verketten ist die Verknüpfung eines Angebotsbestandteiles in elektronischer Form mit dem Angebotshauptteil durch Eintragung des jeweiligen Dateinamens und des aus dieser Datei gebildeten Hashwertes im Angebotsinhaltsverzeichnis und nachfolgendes sicheres elektronisches Signieren des Angebotshauptteiles.
-- 32. Subauftrag ist ein zwischen einem erfolgreichen Bieter und einem oder mehreren Unternehmern geschlossener entgeltlicher Vertrag über die Ausführung eines Auftrages oder Teile desselben.
+- 32. Subauftrag ist ein entgeltlicher Vertrag über die Ausführung eines Teiles des an den Auftragnehmer erteilten Auftrages.
+- 32a. Subunternehmer ist ein Unternehmer, der Teile des an den Auftragnehmer erteilten Auftrages ausführt. Die bloße Lieferung von Waren oder Bestandteilen, die zur Erbringung einer Leistung erforderlich sind, ist keine Subunternehmerleistung.
 - 33. Technische Bezugsgröße ist jeder Bezugsrahmen, der keine offizielle Norm ist und von den europäischen Normungsgremien nach den an die Bedürfnisse des Marktes angepassten Verfahren erarbeitet wurde.
 - 34. Technische Spezifikationen:
   - a) Technische Spezifikationen sind bei Bauaufträgen sämtliche, insbesondere in den Ausschreibungsunterlagen enthaltene technische Anforderungen an eine Bauleistung, ein Material, ein Erzeugnis oder eine Lieferung, mit deren Hilfe die Bauleistung, das Material, das Erzeugnis oder die Lieferung so bezeichnet werden können, dass sie ihren durch den Auftraggeber festgelegten Verwendungszweck erfüllen. Zu diesen technischen Anforderungen gehören Umweltleistungsstufen, die Konzeption für alle Anforderungen (einschließlich des Zuganges für Menschen mit Behinderung) sowie Konformitätsbewertung, Vorgaben für die Gebrauchstauglichkeit, Sicherheit oder Abmessungen, einschließlich Konformitätsbewertungsverfahren, Terminologie, Symbole, Versuchs- und Prüfmethoden, Verpackung, Kennzeichnung und Beschriftung, Gebrauchsanleitungen sowie Produktionsprozesse und methoden. Außerdem gehören dazu auch die Vorschriften für die Planung und die Berechnung von Bauwerken, die Bedingungen für die Prüfung, Inspektion und Abnahme von Bauwerken, die Konstruktionsmethoden oder verfahren und alle anderen technischen Anforderungen, die der Auftraggeber für fertige Bauwerke oder der dazu notwendigen Materialien oder Teile durch allgemeine oder spezielle Vorschriften anzugeben in der Lage ist.
@@ -166,13 +167,13 @@ ist.
 (3) Entgeltliche Aufträge, die sowohl prioritäre Dienstleistungen gemäß Anhang III als auch nicht prioritäre Dienstleistungen gemäß Anhang IV umfassen, gelten als prioritäre Dienstleistungsaufträge, wenn der Wert der Dienstleistungen gemäß Anhang III größer ist als derjenige der Dienstleistungen gemäß Anhang IV. Ist der Wert der Dienstleistungen gemäß Anhang IV größer als derjenige der Dienstleistungen gemäß Anhang III, so gelten die Aufträge als nicht prioritäre Dienstleistungsaufträge.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40136361","since":"2012-04-01"} -->
+<!-- {"label":"§ 9","id":"NOR40180228","since":"2016-03-01","amended_by":"BGBl. I Nr. 7/2016"} -->
 
 **Vom Geltungsbereich des Gesetzes ausgenommene Vergabeverfahren**
 § 9. (1) Dieses Bundesgesetz gilt nicht
 - 1. für Aufträge auf die die Ausnahmebestimmungen der Art. 36, 51, 52, 62 oder 346 des Vertrages über die Arbeitsweise der Europäischen Union (AEUV) Anwendung finden,
 - 2. für Aufträge, die besonderen Verfahrensregeln einer internationalen Organisation unterliegen, oder für Aufträge, die auf Grund des besonderen Verfahrens einer internationalen Organisation vergeben werden,
-- 3. für Aufträge, die besonderen Verfahrensregeln unterliegen und die auf Grund einer zwischen der Republik Österreich und einem anderen Mitgliedstaat der Europäischen Union und einer oder mehreren Drittstaaten abgeschlossenen (internationalen) Übereinkunft oder Vereinbarung vergeben werden,
+- 3. für Aufträge, die besonderen Verfahrensregeln unterliegen und die auf Grund einer zwischen der Republik Österreich und einem oder mehreren anderen Mitgliedstaaten der Europäischen Union und einem oder mehreren Drittstaaten abgeschlossenen (internationalen) Übereinkunft oder Vereinbarung oder auf Grund einer zwischen der Republik Österreich und einem oder mehreren Drittstaaten abgeschlossenen (internationalen) Übereinkunft oder Vereinbarung vergeben werden,
 - 4. für Aufträge, die besonderen Verfahrensregeln unterliegen und die auf Grund einer internationalen Übereinkunft oder Vereinbarung im Zusammenhang mit dem Aufenthalt von Truppen, die Unternehmen eines Mitgliedstaates der Europäischen Union oder eines Drittstaates betrifft, vergeben werden,
 - 5. für Aufträge, bei denen die Anwendung der Vorschriften dieses Bundesgesetzes den Bund oder ein Land zwingen würde, Auskünfte zu erteilen, deren Preisgabe seines Erachtens nach seinen wesentlichen Sicherheitsinteressen widerspricht,
 - 6. für Aufträge für die Zwecke nachrichtendienstlicher Tätigkeiten,
@@ -237,16 +238,16 @@ ab 1.1.2026: 5 404 000 Euro)
 (5) Ein Bauvorhaben oder ein Beschaffungsvorhaben mit dem Ziel, eine bestimmte Menge von Waren und/oder Dienstleistungen zu beschaffen, darf nicht in im Wesentlichen identische Teilaufträge unterteilt oder anderweitig zu dem Zwecke aufgeteilt werden, das Vorhaben der Anwendung dieses Bundesgesetzes zu entziehen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40136364","since":"2012-04-01"} -->
+<!-- {"label":"§ 12","id":"NOR40180229","since":"2016-03-01","amended_by":"BGBl. I Nr. 7/2016"} -->
 
 **Berechnung des geschätzten Auftragswertes bei Bauaufträgen**
 § 12. (1) Besteht ein Bauvorhaben aus mehreren Losen, für die jeweils ein gesonderter Auftrag vergeben wird, so ist als geschätzter Auftragswert der geschätzte Gesamtwert aller dieser Lose anzusetzen. Als Lose im Sinne dieses Bundesgesetzes gelten auch gewerbliche Tätigkeiten im Sinne des Anhanges II (Gewerke).
 (2) Bei der Berechnung des geschätzten Auftragswertes von Bauaufträgen ist neben dem Auftragswert der Bauleistungen auch der geschätzte Gesamtwert aller für die Ausführung der Bauleistungen erforderlichen Waren einzubeziehen, die dem Unternehmer vom Auftraggeber zur Verfügung gestellt werden.
-(3) Erreicht oder übersteigt der kumulierte Wert der Lose den in § 10 Abs. 1 Z 2 genannten Schwellenwert, so gelten die Bestimmungen dieses Bundesgesetzes für die Vergabe von Bauaufträgen im Oberschwellenbereich für die Vergabe aller Lose. Dies gilt nicht für jene Lose, deren geschätzter Auftragswert weniger als 1 Million Euro beträgt, sofern der kumulierte Wert der vom Auftraggeber ausgewählten Lose 20 vH des kumulierten Wertes aller Lose nicht übersteigt. Für die Vergabe dieser Lose gelten die Bestimmungen dieses Bundesgesetzes für die Vergabe von Bauaufträgen im Unterschwellenbereich.
+(3) Erreicht oder übersteigt der kumulierte Wert der Lose den in § 10 Abs. 1 Z 2 genannten Schwellenwert, so gelten die Bestimmungen dieses Bundesgesetzes für die Vergabe von Bauaufträgen im Oberschwellenbereich für die Vergabe aller Lose. Dies gilt nicht für jene Lose, deren geschätzter Auftragswert weniger als 1 Million Euro beträgt, sofern der kumulierte Wert der vom Auftraggeber ausgewählten Lose 20 vH des kumulierten Wertes aller Lose nicht übersteigt. Für die Vergabe dieser Lose gelten die Bestimmungen dieses Bundesgesetzes für die Vergabe von Bauaufträgen im Unterschwellenbereich; für die Wahl des Verfahrens gilt als geschätzter Auftragswert der Wert des einzelnen Loses.
 (4) Erreicht oder übersteigt der kumulierte Wert der Lose den in § 10 Abs. 1 Z 2 genannten Schwellenwert nicht, so gelten die Bestimmungen dieses Bundesgesetzes für die Vergabe von Bauaufträgen im Unterschwellenbereich für die Vergabe aller Lose. Für die Wahl des Verfahrens zur Vergabe von Aufträgen im Unterschwellenbereich gilt als geschätzter Auftragswert der Wert des einzelnen Gewerkes.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40136365","since":"2012-04-01"} -->
+<!-- {"label":"§ 13","id":"NOR40180230","since":"2016-03-01","amended_by":"BGBl. I Nr. 7/2016"} -->
 
 **Berechnung des geschätzten Auftragswertes bei Lieferaufträgen**
 § 13. (1) Bei Lieferaufträgen ist als geschätzter Auftragswert anzusetzen:
@@ -257,11 +258,11 @@ ab 1.1.2026: 5 404 000 Euro)
 - 1. der tatsächliche Gesamtwert der entsprechenden aufeinander folgenden Aufträge im vorangegangenen Finanz- bzw. Haushaltsjahr oder in den vorangegangenen zwölf Monaten, nach Möglichkeit unter Berücksichtigung der voraussichtlichen Änderungen bei Mengen oder Kosten während der auf den ursprünglichen Auftrag folgenden zwölf Monate, oder
 - 2. der geschätzte Gesamtwert der aufeinander folgenden Aufträge, die während der auf die erste Lieferung folgenden zwölf Monate oder des auf die erste Lieferung folgenden Finanz- bzw. Haushaltsjahres, soweit dieses länger als zwölf Monate ist, vergeben werden.
 (3) Besteht eine Lieferung aus der Beschaffung gleichartiger Lieferleistungen in mehreren Losen, für die jeweils ein gesonderter Auftrag vergeben wird, so ist als geschätzter Auftragswert der geschätzte Gesamtwert aller dieser Lose anzusetzen.
-(4) Erreicht oder übersteigt der kumulierte Wert der Lose den in § 10 Abs. 1 Z 1 genannten Schwellenwert, so gelten die Bestimmungen dieses Bundesgesetzes für die Vergabe von Lieferaufträgen im Oberschwellenbereich für die Vergabe aller Lose. Dies gilt nicht für jene Lose, deren geschätzter Auftragswert weniger als 80 000 Euro beträgt, sofern der kumulierte Wert der vom Auftraggeber ausgewählten Lose 20 vH des kumulierten Wertes aller Lose nicht übersteigt. Für die Vergabe dieser Lose gelten die Bestimmungen dieses Bundesgesetzes für die Vergabe von Lieferaufträgen im Unterschwellenbereich.
+(4) Erreicht oder übersteigt der kumulierte Wert der Lose den in § 10 Abs. 1 Z 1 genannten Schwellenwert, so gelten die Bestimmungen dieses Bundesgesetzes für die Vergabe von Lieferaufträgen im Oberschwellenbereich für die Vergabe aller Lose. Dies gilt nicht für jene Lose, deren geschätzter Auftragswert weniger als 80 000 Euro beträgt, sofern der kumulierte Wert der vom Auftraggeber ausgewählten Lose 20 vH des kumulierten Wertes aller Lose nicht übersteigt. Für die Vergabe dieser Lose gelten die Bestimmungen dieses Bundesgesetzes für die Vergabe von Lieferaufträgen im Unterschwellenbereich; für die Wahl des Verfahrens gilt als geschätzter Auftragswert der Wert des einzelnen Loses.
 (5) Erreicht oder übersteigt der kumulierte Wert der Lose den in § 10 Abs. 1 Z 1 genannten Schwellenwert nicht, so gelten die Bestimmungen dieses Bundesgesetzes für die Vergabe von Lieferaufträgen im Unterschwellenbereich für die Vergabe aller Lose. Lose, deren geschätzter Auftragswert weniger als 75 000 Euro beträgt, können im Wege der Direktvergabe vergeben werden, sofern der kumulierte Wert der vom Auftraggeber ausgewählten Lose 40 vH des kumulierten Wertes aller Lose nicht übersteigt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40136366","since":"2012-04-01"} -->
+<!-- {"label":"§ 14","id":"NOR40180231","since":"2016-03-01","amended_by":"BGBl. I Nr. 7/2016"} -->
 
 **Berechnung des geschätzten Auftragswertes bei Dienstleistungsaufträgen**
 § 14. (1) Bei Aufträgen über die folgenden Dienstleistungen ist als geschätzter Auftragswert anzusetzen:
@@ -274,7 +275,7 @@ ab 1.1.2026: 5 404 000 Euro)
 - 1. der tatsächliche Gesamtwert der entsprechenden aufeinander folgenden Aufträge im vorangegangenen Finanz- bzw. Haushaltsjahr oder in den vorangegangenen zwölf Monaten, nach Möglichkeit unter Berücksichtigung der voraussichtlichen Änderungen bei Mengen oder Kosten während der auf den ursprünglichen Auftrag folgenden zwölf Monate, oder
 - 2. der geschätzte Gesamtwert der aufeinander folgenden Aufträge, die während der auf die erste Dienstleistungserbringung folgenden zwölf Monate oder des auf die erste Dienstleistungserbringung folgenden Finanz- bzw. Haushaltsjahres, soweit dieses länger als zwölf Monate ist, vergeben werden.
 (4) Besteht eine Dienstleistung aus der Erbringung gleichartiger Leistungen in mehreren Losen, für die jeweils ein gesonderter Auftrag vergeben wird, so ist als geschätzter Auftragswert der geschätzte Gesamtwert aller dieser Lose anzusetzen.
-(5) Erreicht oder übersteigt der kumulierte Wert der Lose den in § 10 Abs. 1 Z 1 genannten Schwellenwert, so gelten die Bestimmungen dieses Bundesgesetzes für die Vergabe von Dienstleistungsaufträgen im Oberschwellenbereich für die Vergabe aller Lose. Dies gilt nicht für jene Lose, deren geschätzter Auftragswert weniger als 80 000 Euro beträgt, sofern der kumulierte Wert der vom Auftraggeber ausgewählten Lose 20 vH des kumulierten Wertes aller Lose nicht übersteigt. Für die Vergabe dieser Lose gelten die Bestimmungen dieses Bundesgesetzes für die Vergabe von Dienstleistungsaufträgen im Unterschwellenbereich.
+(5) Erreicht oder übersteigt der kumulierte Wert der Lose den in § 10 Abs. 1 Z 1 genannten Schwellenwert, so gelten die Bestimmungen dieses Bundesgesetzes für die Vergabe von Dienstleistungsaufträgen im Oberschwellenbereich für die Vergabe aller Lose. Dies gilt nicht für jene Lose, deren geschätzter Auftragswert weniger als 80 000 Euro beträgt, sofern der kumulierte Wert der vom Auftraggeber ausgewählten Lose 20 vH des kumulierten Wertes aller Lose nicht übersteigt. Für die Vergabe dieser Lose gelten die Bestimmungen dieses Bundesgesetzes für die Vergabe von Dienstleistungsaufträgen im Unterschwellenbereich; für die Wahl des Verfahrens gilt als geschätzter Auftragswert der Wert des einzelnen Loses.
 (6) Erreicht oder übersteigt der kumulierte Wert der Lose den in § 10 Abs. 1 Z 1 genannten Schwellenwert nicht, so gelten die Bestimmungen dieses Bundesgesetzes für die Vergabe von Dienstleistungsaufträgen im Unterschwellenbereich für die Vergabe aller Lose. Lose, deren geschätzter Auftragswert weniger als 75 000 Euro beträgt, können im Wege der Direktvergabe vergeben werden, sofern der kumulierte Wert der vom Auftraggeber ausgewählten Lose 40 vH des kumulierten Wertes aller Lose nicht übersteigt.
 
 ## § 15
@@ -564,11 +565,11 @@ nicht erreicht.
 (2) Das Beschafferprofil kann Bekanntmachungen, Angaben über laufende Vergabeverfahren, geplante Aufträge, vergebene Aufträge, widerrufene Verfahren sowie alle sonstigen Informationen betreffend ein Vergabeverfahren oder Informationen von allgemeinem Interesse wie Kontaktstelle, Telefon- oder Faxnummer, Postanschrift und elektronische Adresse enthalten.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40136393","since":"2012-04-01"} -->
+<!-- {"label":"§ 41","id":"NOR40180232","since":"2016-03-01","amended_by":"BGBl. I Nr. 7/2016"} -->
 
 **Freiwillige Bekanntmachungen auf Unionsebene**
 § 41. (1) Der Auftraggeber kann Bekanntmachungen und Mitteilungen, die nicht einer Bekanntmachungsverpflichtung gemäß diesem Bundesgesetz unterliegen, der Kommission unter Verwendung allenfalls existierender einschlägiger Standardformulare für Bekanntmachungen übermitteln.
-(2) Wenn ein Vergabeverfahren ohne vorherige Bekanntmachung im Oberschwellenbereich durchgeführt wurde, kann der Auftraggeber der Kommission unter Verwendung des einschlägigen Standardformulars für Bekanntmachungen die Entscheidung bekannt geben, welchem Bieter der Zuschlag erteilt werden soll.
+(2) Sofern ein Auftraggeber der Ansicht ist, dass die Durchführung eines Vergabeverfahrens ohne vorherige Bekanntmachung im Oberschwellenbereich zulässig ist, kann der Auftraggeber der Kommission unter Verwendung des einschlägigen Standardformulars für Bekanntmachungen die Entscheidung bekannt geben, welchem Bieter der Zuschlag erteilt werden soll.
 (3) Die Übermittlung der Bekanntmachungen und Mitteilungen gemäß Abs. 1 und 2 hat auf elektronischem Weg nach den vom Bundeskanzler gemäß § 42 kundgemachten Verfahren für die Übermittlung von Bekanntmachungen und Mitteilungen zu erfolgen. Der Auftraggeber muss den Tag der Absendung der Bekanntmachung nachweisen können.
 
 ## § 42
@@ -617,7 +618,7 @@ Die Vorinformation ist so bald als möglich nach Genehmigung des Vorhabens für 
 (3) Der Auftraggeber kann der Kommission einen Auftrag, den er in einem Vergabeverfahren ohne vorherige Bekanntmachung vergeben hat, oder eine Rahmenvereinbarung, die er nach Durchführung eines Vergabeverfahrens ohne vorherige Bekanntmachung abgeschlossen hat, unter Verwendung des einschlägigen Standardformulars für Bekanntmachungen im Oberschwellenbereich bekannt geben. Darin sind Name und Anschrift des Auftraggebers und des erfolgreichen Bieters, eine Beschreibung des Auftragsgegenstandes, der Gesamtpreis sowie die für die Durchführung eines Vergabeverfahrens ohne vorherige Bekanntmachung maßgeblichen Gründe festzuhalten.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40136399","since":"2012-04-01"} -->
+<!-- {"label":"§ 47","id":"NOR40180233","since":"2016-03-01","amended_by":"BGBl. I Nr. 7/2016"} -->
 
 **3. Unterabschnitt**
 **Besondere Bekanntmachungsbestimmungen für den Unterschwellenbereich**
@@ -626,18 +627,18 @@ Die Vorinformation ist so bald als möglich nach Genehmigung des Vorhabens für 
 (2) Die Auftraggeber haben Bekanntmachungen im Unterschwellenbereich jedenfalls in dem gemäß § 44 Abs. 1 für den jeweiligen Vollziehungsbereich festgelegten Publikationsmedium zu veröffentlichen.
 (3) Die Verfügbarkeit der Inhalte von Bekanntmachungen gemäß Abs. 2 und von gemäß Abs. 1 elektronisch unmittelbar abrufbaren Ausschreibungsunterlagen muss zumindest bis zum Ablauf der Bewerbungs- oder Angebotsfrist gewährleistet sein.
 (4) Weitere Bekanntmachungen in sonstigen geeigneten Publikationsmedien stehen den Auftraggebern frei.
-(5) Wenn ein Vergabeverfahren ohne vorherige Bekanntmachung im Unterschwellenbereich durchgeführt wurde, kann der Auftraggeber die Entscheidung, welchem Bieter der Zuschlag erteilt werden soll, in dem gemäß § 44 Abs. 1 für den jeweiligen Vollziehungsbereich festgelegten Publikationsmedium bekanntmachen. In dieser Bekanntmachung sind jedenfalls der Name und die Anschrift des Auftraggebers, eine Beschreibung des Auftragsgegenstandes, Name und Anschrift des erfolgreichen Bieters sowie die für die Durchführung eines Vergabeverfahrens ohne vorherige Bekanntmachung maßgeblichen Gründe festzuhalten.
+(5) Sofern ein Auftraggeber der Ansicht ist, dass die Durchführung eines Vergabeverfahrens ohne vorherige Bekanntmachung im Unterschwellenbereich zulässig ist, kann der Auftraggeber die Entscheidung, welchem Bieter der Zuschlag erteilt werden soll, in dem gemäß § 44 Abs. 1 für den jeweiligen Vollziehungsbereich festgelegten Publikationsmedium bekanntmachen. In dieser Bekanntmachung sind jedenfalls der Name und die Anschrift des Auftraggebers, eine Beschreibung des Auftragsgegenstandes, Name und Anschrift des erfolgreichen Bieters sowie die für die Durchführung eines Vergabeverfahrens ohne vorherige Bekanntmachung maßgeblichen Gründe festzuhalten.
 (6) Der Auftraggeber kann einen Auftrag, den er in einem Vergabeverfahren ohne vorherige Bekanntmachung vergeben hat, oder eine Rahmenvereinbarung, die er nach Durchführung eines Vergabeverfahrens ohne vorherige Bekanntmachung abgeschlossen hat, in dem gemäß § 44 Abs. 1 für den jeweiligen Vollziehungsbereich festgelegten Publikationsmedium bekanntmachen. In dieser Bekanntmachung sind Name und Anschrift des Auftraggebers und des erfolgreichen Bieters bzw. der erfolgreichen Bieter, eine Beschreibung des Auftragsgegenstandes, der Gesamtpreis sowie die für die Durchführung eines Vergabeverfahrens ohne vorherige Bekanntmachung maßgeblichen Gründe festzuhalten.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40136400","since":"2012-04-01"} -->
+<!-- {"label":"§ 48","id":"NOR40180234","since":"2016-03-01","amended_by":"BGBl. I Nr. 7/2016"} -->
 
 **3. Abschnitt**
 **Fristen**
 **1. Unterabschnitt**
 **Allgemeine Bestimmungen über Fristen**
 **Berechnung der Fristen**
-§ 48. (1) Unbeschadet der auf die Fristen im Nachprüfungs- und Feststellungsverfahren anzuwendenden Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG), BGBl. Nr. 51, finden auf Fristen im Sinne dieses Bundesgesetzes § 903 des Allgemeinen Bürgerlichen Gesetzbuches (ABGB), JGS Nr. 946/1811, und das Bundesgesetz über die Hemmung des Fristenlaufs durch Samstage und den Karfreitag, BGBl. Nr. 37/1961, Anwendung.
+§ 48. (1) Unbeschadet der auf die Fristen im Nachprüfungs- und Feststellungsverfahren anzuwendenden Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG), BGBl. Nr. 51/1991, findet auf die Fristen im Sinne dieses Bundesgesetzes § 903 des Allgemeinen Bürgerlichen Gesetzbuches (ABGB), JGS Nr. 946/1811, Anwendung.
 (2) Als Arbeitstage gelten alle Tage außer Samstagen, Sonntagen und gesetzlichen Feiertagen.
 (3) Fristen, die in Tagen, ausgedrückt sind, beginnen um 00.00 Uhr des Tages, an dem die Frist zu laufen beginnt. Ist für den Beginn einer nach Tagen bemessenen Frist der Zeitpunkt maßgebend, in welchem ein Ereignis eintritt oder eine Handlung vorgenommen wird, so wird bei der Berechnung dieser Frist der Tag nicht mitgerechnet, in den dieses Ereignis oder diese Handlung fällt. Eine nach Tagen bemessene Frist endet mit Ablauf der letzten Stunde des letzten Tages der Frist.
 (4) Fristen, die in Wochen, Monaten oder Jahren ausgedrückt sind, beginnen um 00.00 Uhr des Tages, an dem die Frist zu laufen beginnt. Eine nach Wochen, Monaten oder Jahren bemessene Frist endet an dem Tag der letzten Woche, des letzten Monats oder des letzten Jahres der Frist, der dem Tag, an dem die Frist zu laufen beginnt, nach seiner Bezeichnung oder nach seiner Zahl entspricht. Wenn ein entsprechender Tag bei einer nach Monaten bemessenen Frist fehlt, endet die Frist am letzten Tag des letzten Monats. Fristen, die in Wochen, Monaten oder Jahren ausgedrückt sind, enden um 24.00 Uhr des Tages, an dem die Frist abläuft.
@@ -759,18 +760,19 @@ zu belegen haben. Nachweise dürfen nur so weit festgelegt werden, wie es durch 
 (6) Im Falle der Angebotslegung durch eine Arbeitsgemeinschaft oder eine Bietergemeinschaft hat jedes Mitglied die Befugnis für den ihm konkret zufallenden Leistungsteil nach Maßgabe der Abs. 2 und 3 nachzuweisen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40136412","since":"2012-04-01"} -->
+<!-- {"label":"§ 60","id":"NOR40180235","since":"2016-03-01","amended_by":"BGBl. I Nr. 7/2016"} -->
 
 **Nachweis der Befugnis**
-§ 60. Der Auftraggeber hat als Nachweis für das Vorliegen der einschlägigen Befugnis gemäß § 59 Abs. 1 Z 1, dass der Unternehmer nach den Vorschriften seines Herkunftslandes befugt ist, die konkrete Leistung zu erbringen, festzulegen:
+§ 60. (1) Der Auftraggeber hat als Nachweis für das Vorliegen der einschlägigen Befugnis gemäß § 59 Abs. 1 Z 1, dass der Unternehmer nach den Vorschriften seines Herkunftslandes befugt ist, die konkrete Leistung zu erbringen, festzulegen:
 - 1. nach Maßgabe der Vorschriften des Herkunftslandes des Unternehmers eine Urkunde über die Eintragung im betreffenden in Anhang V angeführten Berufs- oder Handelsregister des Herkunftslandes oder die Vorlage der betreffenden in Anhang V genannten Bescheinigung oder eine eidesstattlichen Erklärung, oder
 - 2. im Falle eines Dienstleistungsauftrages die Vorlage der im Herkunftsland des Unternehmers zur Ausführung der betreffenden Dienstleistung erforderlichen Berechtigung oder eine Urkunde betreffend die im Herkunftsland des Unternehmers zur Ausführung der betreffenden Dienstleistung erforderliche Mitgliedschaft zu einer bestimmten Organisation.
+(2) Der Auftraggeber hat überdies über für die Zuschlagserteilung in Betracht kommende Bewerber, Bieter und deren Subunternehmer eine Auskunft aus der Verwaltungsstrafevidenz der Wiener Gebietskrankenkasse als Kompetenzzentrum Lohn und Sozialdumping Bekämpfung (Kompetenzzentrum LSDB) gemäß § 7n des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, einzuholen, ob diesen eine rechtskräftige Entscheidung gemäß § 7k AVRAG zuzurechnen ist. Diese Auskunft darf nicht älter als sechs Monate sein.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40136413","since":"2012-04-01"} -->
+<!-- {"label":"§ 61","id":"NOR40180236","since":"2016-03-01","amended_by":"BGBl. I Nr. 7/2016"} -->
 
 **Nachweis der beruflichen Zuverlässigkeit**
-§ 61. (1) Der Auftraggeber hat als Nachweis für die berufliche Zuverlässigkeit gemäß § 59 Abs. 1 Z 2 festzulegen, dass die Unternehmer zu belegen haben, dass kein Ausschlussgrund gemäß § 57 Abs. 1 vorliegt. Der Auftraggeber hat überdies von für die Zuschlagserteilung in Betracht kommenden Bewerbern, Bietern und deren Subunternehmern eine Auskunft aus der zentralen Verwaltungsstrafevidenz des Bundesministers für Finanzen gemäß § 28b des Ausländerbeschäftigungsgesetzes (AuslBG), BGBl. Nr. 218/1975, einzuholen, ob diesen eine rechtskräftige Bestrafung gemäß § 28 Abs. 1 Z 1 AuslBG zuzurechnen ist. Diese Auskunft darf nicht älter als sechs Monate sein.
+§ 61. (1) Der Auftraggeber hat als Nachweis für die berufliche Zuverlässigkeit gemäß § 59 Abs. 1 Z 2 festzulegen, dass die Unternehmer zu belegen haben, dass kein Ausschlussgrund gemäß § 57 Abs. 1 vorliegt. Der Auftraggeber hat überdies über für die Zuschlagserteilung in Betracht kommende Bewerber, Bieter und deren Subunternehmer eine Auskunft aus der zentralen Verwaltungsstrafevidenz des Bundesministers für Finanzen gemäß § 28b des Ausländerbeschäftigungsgesetzes (AuslBG), BGBl. Nr. 218/1975, und eine Auskunft aus der Verwaltungsstrafevidenz des Kompetenzzentrums LSDB gemäß § 7n AVRAG einzuholen, ob diesen eine rechtskräftige Bestrafung gemäß § 28 Abs. 1 Z 1 AuslBG oder gemäß § 7i Abs. 4 oder 5 AVRAG zuzurechnen ist. Diese Auskünfte dürfen nicht älter als sechs Monate sein.
 (2) Der Nachweis kann für Ausschlussgründe
 - 1. gemäß § 57 Abs. 1 Z 1 bis 4 durch Vorlage eines Auszuges aus einem in Anhang V angeführten Berufs- oder Handelsregister, dem Strafregister oder einer gleichwertigen Bescheinigung einer Gerichts- oder Verwaltungsbehörde des Herkunftslandes des Unternehmers, aus der hervorgeht, dass diese Ausschlussgründe nicht vorliegen, sowie
 - 2. gemäß § 57 Abs. 1 Z 7 durch Vorlage des letztgültigen Kontoauszuges der zuständigen Sozialversicherungsanstalt oder die letztgültige Rückstandsbescheinigung gemäß § 229a Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961, oder gleichwertiger Dokumente der zuständigen Behörden des Herkunftslandes des Unternehmers
@@ -779,15 +781,15 @@ erbracht werden.
 (4) Die Behörden und Stellen, welche Bescheinigungen gemäß Abs. 2 und 3 ausstellen, sind vom Bundesminister für Wirtschaft, Familie und Jugend dem Bundesminister für europäische und internationale Angelegenheiten zur Weiterleitung an die Kommission, die anderen Mitgliedstaaten der EU und die sonstigen Vertragspartei des EWR-Abkommens bekannt zu geben. Der Bundesminister für Wirtschaft, Familie und Jugend hat den Bundeskanzler über den Inhalt dieses Schreibens zu informieren.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40136414","since":"2012-04-01"} -->
+<!-- {"label":"§ 62","id":"NOR40180237","since":"2016-03-01","amended_by":"BGBl. I Nr. 7/2016"} -->
 
 **Beurteilung der beruflichen Zuverlässigkeit**
-§ 62. (1) Der Auftraggeber hat der Beurteilung der Zuverlässigkeit des Unternehmers insbesondere die gemäß § 61 Abs. 2 verlangten Nachweise und die gemäß § 61 Abs. 1 zweiter Satz eingeholte Auskunft zugrunde zu legen. Ergibt sich aus diesen Bescheinigungen, dass ein rechtskräftiges Urteil im Sinne des § 57 Abs. 1 Z 1 oder 4 vorliegt oder stellt der Auftraggeber aufgrund dieser Bescheinigungen eine Verfehlung im Sinne des § 57 Abs. 1 Z 5 nachweislich fest oder erlangt der Auftraggeber auf andere Weise von einem solchen Urteil oder einer solchen Verfehlung nachweislich Kenntnis, so ist bei diesem Unternehmer die geforderte Zuverlässigkeit nicht gegeben, es sei denn, er macht glaubhaft, dass er trotz dieses Umstandes zuverlässig ist.
+§ 62. (1) Der Auftraggeber hat der Beurteilung der Zuverlässigkeit des Unternehmers insbesondere die gemäß § 61 Abs. 2 verlangten Nachweise und die gemäß § 61 Abs. 1 zweiter Satz eingeholten Auskünfte zugrunde zu legen. Ergibt sich aus diesen Bescheinigungen, dass ein rechtskräftiges Urteil im Sinne des § 57 Abs. 1 Z 1 oder 4 vorliegt oder stellt der Auftraggeber aufgrund dieser Bescheinigungen eine Verfehlung im Sinne des § 57 Abs. 1 Z 5 nachweislich fest oder erlangt der Auftraggeber auf andere Weise von einem solchen Urteil oder einer solchen Verfehlung nachweislich Kenntnis, so ist bei diesem Unternehmer die geforderte Zuverlässigkeit nicht gegeben, es sei denn, er macht glaubhaft, dass er trotz dieses Umstandes zuverlässig ist.
 (2) Zur Glaubhaftmachung im Sinne des Abs. 1 zweiter Satz letzter Halbsatz hat der Unternehmer darzulegen, dass er konkrete technische, organisatorische oder personelle Maßnahmen getroffen hat, die geeignet sind, das nochmalige Setzen der betreffenden strafbaren Handlungen bzw. Verfehlungen zu verhindern. Als derartige Maßnahmen gelten etwa
 - 1. die Einführung eines qualitativ hochwertigen Berichts- und Kontrollwesens,
 - 2. die Einschaltung eines Organs der inneren Revision zur regelmäßigen Überprüfung der Einhaltung der maßgeblichen Vorschriften,
 - 3. die Einführung von internen Haftungs- und Schadenersatzregelungen zur Einhaltung der maßgeblichen Vorschriften.
-(3) Der Auftraggeber hat das Vorbringen des Unternehmers zu prüfen und bei der Beurteilung der Zuverlässigkeit die vom Unternehmer gesetzten Maßnahmen in ein Verhältnis zur Anzahl und zur Schwere der begangenen strafbaren Handlungen bzw. Verfehlungen zu setzen. Bei der Beurteilung der Schwere der rechtskräftigen Bestrafung gemäß § 28 Abs. 1 Z 1 AuslBG ist insbesondere die Zahl der illegal beschäftigten Arbeitnehmer und die Dauer der illegalen Beschäftigung zu berücksichtigen. Liegen mehr als zwei rechtskräftige Bestrafungen gemäß § 28 Abs. 1 Z 1 AuslBG vor oder erfolgten zwei rechtskräftige Bestrafungen gemäß § 28 Abs. 1 Z 1 AuslBG in kurzen Zeitabständen, ist ein strengerer Maßstab anzulegen.
+(3) Der Auftraggeber hat das Vorbringen des Unternehmers zu prüfen und bei der Beurteilung der Zuverlässigkeit die vom Unternehmer gesetzten Maßnahmen in ein Verhältnis zur Anzahl und zur Schwere der begangenen strafbaren Handlungen bzw. Verfehlungen zu setzen. Bei der Beurteilung der Schwere der rechtskräftigen Bestrafung gemäß § 28 Abs. 1 Z 1 AuslBG ist insbesondere die Anzahl der betroffenen Arbeitnehmer und die Dauer der illegalen Beschäftigung und bei der Beurteilung der Schwere der rechtskräftigen Bestrafung gemäß § 7i Abs. 4 oder 5 AVRAG ist insbesondere das Ausmaß der Unterentlohnung zu berücksichtigen. Liegen mehr als zwei rechtskräftige Bestrafungen gemäß § 28 Abs. 1 Z 1 AuslBG oder gemäß § 7i Abs. 4 oder 5 AVRAG vor oder erfolgten zwei rechtskräftige Bestrafungen innerhalb der letzten zwölf Monate, ist ein strengerer Maßstab anzulegen.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40136415","since":"2012-04-01"} -->
@@ -873,11 +875,11 @@ erbracht werden.
 (6) Sofern die vergebende Stelle über die technischen und sonstigen Voraussetzungen verfügt, sind die Ausschreibungsunterlagen und alle sonstigen für die Erstellung der Angebote erforderlichen Unterlagen ausschließlich elektronisch zur Verfügung zu stellen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40136420","since":"2012-04-01"} -->
+<!-- {"label":"§ 68","id":"NOR40180238","since":"2016-03-01","amended_by":"BGBl. I Nr. 7/2016"} -->
 
 **Inhalt der Ausschreibungsunterlagen**
 § 68. (1) In den Ausschreibungsunterlagen oder in der Bekanntmachung ist der Auftraggeber oder der Auftraggeber und die vergebende Stelle genau zu bezeichnen sowie anzugeben, ob die Vergabe der ausgeschriebenen Leistung nach den Bestimmungen dieses Bundesgesetzes für den Ober- oder den Unterschwellenbereich und der dazu ergangenen Verordnungen erfolgt und welche Vergabekontrollbehörde für die Kontrolle dieses Vergabeverfahrens zuständig ist.
-(2) In die Ausschreibungsunterlagen sind die als erforderlich erachteten oder die auf Aufforderung durch den Auftraggeber nachzureichenden Nachweise gemäß den §§ 60, 61, 63 und 64 aufzunehmen, soweit sie nicht bereits in der Bekanntmachung angeführt waren.
+(2) In die Ausschreibungsunterlagen sind die als erforderlich erachteten oder die auf Aufforderung durch den Auftraggeber nachzureichenden Nachweise gemäß den §§ 60 Abs. 1, 61, 63 und 64 aufzunehmen, soweit sie nicht bereits in der Bekanntmachung angeführt waren.
 (3) Im Oberschwellenbereich kann der Auftraggeber den Zuschlag dem technisch und wirtschaftlich günstigsten Angebot oder dem Angebot mit dem niedrigsten Preis erteilen. Soll der Auftrag dem technisch und wirtschaftlich günstigsten Angebot erteilt werden, so hat der Auftraggeber in der Bekanntmachung oder in den Ausschreibungsunterlagen alle Zuschlagskriterien, deren Verwendung er vorsieht, im Verhältnis der ihnen zuerkannten Bedeutung anzugeben. Diese Angabe kann auch im Wege der Festlegung einer Marge, deren größte Bandbreite angemessen sein muss, erfolgen. Ist die Festlegung der Zuschlagskriterien im Verhältnis der ihnen zuerkannten Bedeutung aus nachvollziehbaren Gründen nach Ansicht des Auftraggebers nicht möglich, so hat der Auftraggeber in der Bekanntmachung oder in den Ausschreibungsunterlagen alle Zuschlagskriterien, deren Verwendung er vorsieht, in der Reihenfolge der ihnen zuerkannten Bedeutung anzugeben. Sofern in der Bekanntmachung oder in den Ausschreibungsunterlagen keine Festlegung betreffend das Zuschlagsprinzip erfolgt, ist der Zuschlag dem Angebot mit dem niedrigsten Preis zu erteilen.
 (4) Die Ausschreibungsunterlagen haben technische Spezifikationen zu enthalten.
 (5) Der Auftraggeber kann in die Ausschreibungsunterlagen Bedingungen aufnehmen, die während der Erbringung der Leistungen zu erfüllen sind. Diese Bedingungen können insbesondere sozialen oder ökologischen Inhaltes sein, die Vergabe von Subaufträgen betreffen (§ 74) oder darauf abzielen, die Erfüllung der vom Auftraggeber in Bezug auf die Sicherheit von Verschlusssachen und die Versorgungssicherheit festgelegten Anforderungen zu gewährleisten.
@@ -1821,13 +1823,14 @@ betraut.
 (2) Alle in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40136502","since":"2012-04-01"} -->
+<!-- {"label":"§ 150","id":"NOR40180240","since":"2016-03-01","amended_by":"BGBl. I Nr. 7/2016"} -->
 
 **Bezugnahme auf Rechtsakte der Union**
 § 150. Durch dieses Bundesgesetz werden folgende Rechtsakte der Europäischen Union umgesetzt bzw. berücksichtigt:
 - 1. Richtlinie 2009/81/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Koordinierung der Verfahren zur Vergabe bestimmter Bau-, Liefer- und Dienstleistungsaufträge in den Bereichen Verteidigung und Sicherheit und zur Änderung der Richtlinien 2004/17/EG und 2004/18/EG, ABl. Nr. L 216 vom 20. August 2009 S. 76.
 - 2. Verordnung (EG) Nr. 1177/2009 zur Änderung der Richtlinien 2004/17/EG, 2004/18/EG und 2009/81/EG im Hinblick auf die Schwellenwerte für Auftragsvergabeverfahren, ABl. Nr. L 314 vom 01.12.2009 S. 64.
 - 3. Durchführungsverordnung (EU) Nr. 842/2011 zur Einführung von Standardformularen für die Veröffentlichung von Vergabebekanntmachungen auf dem Gebiet der öffentlichen Aufträge und zur Aufhebung der Verordnung (EG) Nr. 1564/2005, ABl. Nr. L 222 vom 27. August 2011 S. 1.
+- 4. Richtlinie 2013/16/EU des Rates vom 13. Mai 2013 zur Anpassung einiger Richtlinien im Bereich der Vergabe öffentlicher Aufträge aufgrund des Beitritts der Republik Kroatien, ABl. Nr. L 158 vom 10.06.2013, S. 184.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40170166","since":"2015-05-05","amended_by":"BGBl. II Nr. 96/2015"} -->
@@ -1956,10 +1959,10 @@ __________________
 1) Mit Ausnahme von Arbeitsverträgen.
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40150674","since":"2013-07-12","amended_by":"BGBl. I Nr. 128/2013"} -->
+<!-- {"label":"Anl. 5","id":"NOR40180241","since":"2016-03-01","amended_by":"BGBl. I Nr. 7/2016"} -->
 
 **Anhang V**
-**Liste der einschlägigen Berufs- und Handelsregister bzw. Bescheinigungen und eidesstattlichen Erklärungen gemäß den §§ 60 Z 1 und 61 Abs. 2 Z 1 *)**
+**Liste der einschlägigen Berufs- und Handelsregister bzw. Bescheinigungen und eidesstattlichen Erklärungen gemäß den §§ 60 Abs. 1 Z 1 und 61 Abs. 2 Z 1 *)**
 **A. Für Bauaufträge:**
 - – für Belgien das „Registre du Commerce“ – „Handelsregister“;
 - – für Bulgarien das „Търговски регистър“;
