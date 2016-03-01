@@ -85,12 +85,12 @@ zu veröffentlichen, die zu enthalten hat:
 (2) Auf Grund der Feststellungen nach Abs. 1 und allfällig notwendiger Ergänzungen hat der Dienststellenwahlausschuß die Wählerliste zu verfassen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG12001202","since":"1967-09-30"} -->
+<!-- {"label":"§ 8","id":"LBG40017757","since":"2016-03-01","amended_by":"LGBl. Nr. 15/2016"} -->
 
 **§ 8**
 (1) Die Wählerliste ist spätestens vier Wochen vor dem (ersten) Wahltage aufzulegen (§ 20 Abs. 2 zweiter Satz des Bundes-Personalvertretungsgesetzes). Einwendungen gegen die Wählerliste sind beim Vorsitzenden des Dienststellenwahlausschusses einzubringen. Verspätet eingebrachte Einwendungen haben unberücksichtigt zu bleiben.
 (2) Der Dienststellenwahlausschuß hat seine Entscheidung über Einwendungen dem Bediensteten, der die Einwendungen erhoben hat und dem Bediensteten, auf den sich die Einwendung bezieht, schriftlich zuzustellen. Erachtet der Dienststellenwahlausschuß die Einwendung als begründet, so hat er die Wählerliste unter Beisetzung des Datums der Entscheidung unverzüglich richtigzustellen.
-(3) Das Recht der Berufung gegen die Entscheidung des Dienststellenwahlausschusses steht dem Bediensteten, der die Einwendung erhoben hat und dem Bediensteten, der durch die Entscheidung betroffen ist, innerhalb von drei Arbeitstagen ab der Zustellung der Entscheidung zu. Das Rechtsmittel ist schriftlich oder telegrafisch einzubringen, zu begründen und an den Dienststellenwahlausschuß zu richten. Der Dienststellenwahlausschuß hat die Berufung unverzüglich dem Zentralwahlausschuß, in dessen Wirkungsbereich die Dienststelle fällt, vorzulegen, welcher über die Berufung so rechtzeitig vor dem (ersten) Wahltage zu entscheiden hat, daß die Entscheidung vom Dienststellenwahlausschuß noch beachtet werden kann.
+(3) Das Recht der Beschwerde gegen die Entscheidung des Dienststellenwahlausschusses steht dem Bediensteten, der die Einwendung erhoben hat und dem Bediensteten, der durch die Entscheidung betroffen ist, innerhalb von drei Arbeitstagen ab der Zustellung der Entscheidung zu. Das Rechtsmittel ist schriftlich oder telegrafisch einzubringen, zu begründen und an den Dienststellenwahlausschuß zu richten. Der Dienststellenwahlausschuss hat die Beschwerde unverzüglich dem Landesverwaltungsgericht vorzulegen.
 (4) Der Dienststellenwahlausschuß ist berechtigt, offensichtliche Irrtümer in der Wählerliste bis zum Wahltage auch ohne Antrag zu berichtigen.
 
 ## § 9
@@ -104,7 +104,7 @@ zu veröffentlichen, die zu enthalten hat:
 (4) Die Verbindung (Koppelung) von Wahlvorschlägen ist unzulässig.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40010279","since":"1987-03-19","amended_by":"LGBl. Nr. 22/1987"} -->
+<!-- {"label":"§ 10","id":"LBG40017758","since":"2016-03-01","amended_by":"LGBl. Nr. 15/2016"} -->
 
 **§ 10**
 (1) Der Dienststellenwahlausschuß hat die innerhalb der Einreichungsfrist (§ 20 Abs. 3 des Bundes-Personalvertretungsgesetzes) überreichten Wahlvorschläge zu prüfen und festgestellte Mängel umgehend dem Vertreter des Wahlvorschlages mit der Aufforderung mitzuteilen, diese innerhalb von drei Arbeitstagen zu beheben. Wahlwerber, deren Unterschrift im Wahlvorschlag fehlt oder denen die Wählbarkeit (§ 15 Abs. 5 und 6 des Bundes-Personalvertretungsgesetzes) fehlt, sind vom Dienststellenwahlausschuß aus dem Wahlvorschlag zu streichen.
@@ -112,7 +112,8 @@ zu veröffentlichen, die zu enthalten hat:
 (3) Der Dienststellenwahlausschuß darf einem Wahlvorschlag nur dann die Zulassung verweigern, wenn er
 - a) nicht innerhalb der Einreichungsfrist (§ 20 Abs. 3 des Bundes-Personalvertretungsgesetzes) überreicht wurde;
 - b) nicht die erforderliche Anzahl von Unterschriften (§ 20 Abs. 3 des Bundes-Personalvertretungsgesetzes) trägt;
-- c) nicht mindestens einen wählbaren Wahlwerber (§ 15 Abs. 5 und 6 des Bundes-Personalvertretungsgesetzes) enthält.
+- c) nicht mindestens einen wählbaren Wahlwerber (§ 15 Abs. 5 und 6 des Bundes-Personalvertretungsgesetzes) enthält;
+- d) die vom Dienststellenwahlausschuss festgestellten Mängel im Sinne des Abs. 2 trotz Aufforderung zur Behebung innerhalb von drei Arbeitstagen nach wie vor aufweist.
 (4) Die Wählergruppe (§ 20 Abs. 5 des Bundes-Personalvertretungsgesetzes) ist berechtigt, innerhalb der Einreichungsfrist Änderungen am Wahlvorschlag vorzunehmen oder den Wahlvorschlag zurückzuziehen, jedoch muß eine solche Änderung oder Zurückziehung von sämtlichen Bediensteten unterschrieben sein, die den seinerzeitigen Wahlvorschlag unterfertigt haben.
 (5) Eine Zurückziehung einzelner Unterschriften auf dem Wahlvorschlag nach dessen Einlangen beim Dienststellenwahlausschuß ist vom Dienststellenwahlausschuß nicht zur Kenntnis zu nehmen, es sei denn, daß dem Dienststellenwahlausschuß glaubhaft gemacht wird, daß ein Unterzeichner des Wahlvorschlages durch einen wesentlichen Irrtum oder durch arglistige Täuschung oder Drohung zur Leistung der Unterschrift bestimmt worden ist und die Zurückziehung der Unterschrift spätestens am zehnten Tage vor dem (ersten) Wahltage erfolgt ist.
 (6) Die Entscheidung des Dienststellenwahlausschusses über die Zulassung des Wahlvorschlages kann nur im Zuge der Wahlanfechtung (§ 20 Abs. 13 des Bundes-Personalvertretungsgesetzes) bekämpft werden.
@@ -141,10 +142,10 @@ zu veröffentlichen, die zu enthalten hat:
 (3) Die Wahlhandlung hat zu der gemäß § 20 Abs. 4 des Bundes-Personalvertretungsgesetzes bestimmten Zeit an dem gemäß § 20 Abs. 4 des Bundes-Personalvertretungsgesetzes bestimmten Orte stattzufinden. Der Wahlort muß für die Durchführung der Wahl geeignet sein und soll möglichst in der Dienststelle liegen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40010281","since":"1996-03-21","amended_by":"LGBl. Nr. 29/1996"} -->
+<!-- {"label":"§ 13","id":"LBG40017759","since":"2016-03-01","amended_by":"LGBl. Nr. 15/2016"} -->
 
 **§ 13**
-Der Dienststellenwahlausschuß hat dafür zu sorgen, daß eine, im Bedarfsfalle mehrere Wahlzellen am Wahlorte vorhanden sind. Als Wahlzelle genügt jede Absonderungsvorrichtung am Wahlorte, die ein Beobachten des Wählers bei der Stimmabgabe verhindert. Im übrigen gelten für die Einrichtung der Wahlzelle die Bestimmungen des § 57 der Nationalrats-Wahlordnung 1972, BGBl. Nr. 471, zuletzt geändert mit Bundesgesetz BGBl. Nr. 18/1995, sinngemäß.
+Der Dienststellenwahlausschuß hat dafür zu sorgen, daß eine, im Bedarfsfalle mehrere Wahlzellen am Wahlorte vorhanden sind. Als Wahlzelle genügt jede Absonderungsvorrichtung am Wahlorte, die ein Beobachten des Wählers bei der Stimmabgabe verhindert. Im übrigen gelten für die Einrichtung der Wahlzelle die Bestimmungen des § 57 der Nationalrats-Wahlordnung 1991 - NRWO, BGBl. Nr. 471/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2015, sinngemäß.
 
 ## § 14
 <!-- {"label":"§ 14","id":"LBG12001207","since":"1967-09-30"} -->
@@ -153,13 +154,13 @@ Der Dienststellenwahlausschuß hat dafür zu sorgen, daß eine, im Bedarfsfalle 
 Für die Wahlberechtigten sind undurchsichtige Wahlkuverts vorzubereiten. Die Anbringung von Worten, Bemerkungen oder Zeichen auf den Wahlkuverts ist verboten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG12001208","since":"1967-09-30"} -->
+<!-- {"label":"§ 15","id":"LBG40017760","since":"2016-03-01","amended_by":"LGBl. Nr. 15/2016"} -->
 
 **§ 15**
 **Stimmzettel**
 (1) Die Wahl der Mitglieder des Dienststellenausschusses hat mittels amtlich aufzulegender Stimmzettel zu erfolgen.
 (2) Der amtliche Stimmzettel ist aus weißem Papier im Ausmaß von ungefähr 14 1/2 bis 15 1/2 cm in der Breite und 20 bis 22 cm in der Länge herzustellen und hat auf einer Seite sämtliche Wählergruppen einschließlich allfälliger Kurzbezeichnungen und vor jeder Wählergruppe einen Kreis zu enthalten. Der amtliche Stimmzettel darf nur auf Anordnung des Zentralwahlausschusses hergestellt werden.
-(3) Die amtlichen Stimmzettel sind vom Zentralwahlausschuß entsprechend der Zahl der Wahlberechtigten zusätzlich einer Reserve von höchstens 50 v.H. dem Dienststellenwahlausschuß zu übermitteln. Die Stimmzettel sind gegen eine Empfangsbestätigung auszufolgen. Die Empfangsbestätigung ist zweifach auszufertigen; eine Ausfertigung ist dem Übernehmer auszufolgen, die zweite Ausfertigung verbleibt beim Zentralwahlausschuß.
+(3) Die amtlichen Stimmzettel sind vom Zentralwahlausschuß entsprechend der Zahl der Wahlberechtigten zusätzlich einer Reserve von höchstens 50 % dem Dienststellenwahlausschuß zu übermitteln. Die Stimmzettel sind gegen eine Empfangsbestätigung auszufolgen. Die Empfangsbestätigung ist zweifach auszufertigen; eine Ausfertigung ist dem Übernehmer auszufolgen, die zweite Ausfertigung verbleibt beim Zentralwahlausschuß.
 (4) Der Zentralwahlausschuß kann die Eintragung der Wählergruppen einschließlich allfälliger Kurzbezeichnungen auf den Stimmzetteln dem Dienststellenwahlausschuß überlassen. In diesem Falle hat der Dienststellenwahlausschuß vorzusorgen, daß aus der Eintragung der Wählergruppen (deren Kurzbezeichnung) keine Kennzeichnung des Stimmzettels entsteht.
 
 ## § 16
@@ -402,3 +403,10 @@ Für die Wahl der Vertrauenspersonen sind amtliche Stimmzettel aus blauem Papier
 (1) Die Wahlausschüsse sind von den Leitern der Dienststellen im Sinne des § 34 Abs. 2 des Bundes-Personalvertretungsgesetzes spätestens acht Wochen vor dem (ersten) Wahltage der erstmaligen Wahl der Personalvertretungen (§ 33 des Bundes-Personalvertretungsgesetzes) zu bestellen.
 (2) Der Bescheid über die Bestellung eines Bediensteten zum Mitglied eines Wahlausschusses ist diesem Bediensteten schriftlich zuzustellen. Der Bescheid hat die Namen und Geburtsdaten auch der anderen Mitglieder des Wahlausschusses zu enthalten.
 (3) Jede wahlwerbende Gruppe ist berechtigt, ab dem Tage der Zulassung ihres Wahlvorschlages (§ 10) einen Vertreter in den Wahlausschuß zu entsenden. Dieser Vertreter ist im Wahlvorschlag zu nennen; er hat sich durch ein Schreiben des Zustellungsbevollmächtigten der wahlwerbenden Gruppe (§ 9 Abs. 2) auszuweisen. Der Vertreter hat im Wahlausschuß Stimmrecht. Wird der Wahlvorschlag zurückgezogen (§ 10 Abs. 4), so verliert der Vertreter das Recht der Teilnahme an den Sitzungen des Wahlausschusses.
+
+## § 46
+<!-- {"label":"§ 46","id":"LBG40017765","since":"2016-03-01","amended_by":"LGBl. Nr. 15/2016"} -->
+
+**§ 46**
+**Inkrafttreten**
+§ 8 Abs. 3, § 10 Abs. 3, §§ 13 und 15 Abs. 3 in der Fassung der Verordnung LGBl. Nr. 15/2016 treten mit 1. März 2016 in Kraft.
