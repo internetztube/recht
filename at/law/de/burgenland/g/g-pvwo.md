@@ -73,13 +73,13 @@ schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Diensts
 (2) Auf Grund der Feststellungen nach Abs. 1 und allfällig notwendiger Ergänzungen hat der Dienststellenwahlausschuss die Wählerliste zu verfassen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40000554","since":"2000-06-01"} -->
+<!-- {"label":"§ 6","id":"LBG40017761","since":"2016-03-01","amended_by":"LGBl. Nr. 16/2016"} -->
 
 **§ 6**
 **Auflegen der Wählerliste; Einwendungen gegen die Wählerliste**
 (1) Die Wählerliste ist spätestens sechs Wochen vor dem Wahltag in jeder Dienststelle im Sinne des § 4 Bgld. G-PVG, die in den Wirkungsbereich des zu wählenden Personalvertreterausschusses fällt, aufzulegen (§ 19 Abs. 2 zweiter Satz Bgld. G-PVG). Einwendungen gegen die Wählerliste sind beim Vorsitzenden des Personalvertreterwahlausschusses einzubringen. Verspätet eingebrachte Einwendungen haben unberücksichtigt zu bleiben.
 (2) Der Personalvertreterwahlausschuss hat seine Entscheidung über Einwendungen dem Bediensteten, der die Einwendungen erhoben hat, und dem Bediensteten, auf den sich die Einwendung bezieht, schriftlich zuzustellen. Erachtet der Personalvertreterwahlausschuss die Einwendung als begründet, so hat er die Wählerliste unter Beisetzung des Datums der Entscheidung unverzüglich richtig zu stellen.
-(3) Das Recht der Berufung gegen die Entscheidung des Personalvertreterwahlausschusses steht dem Bediensteten, der die Einwendung erhoben hat, und dem Bediensteten, der durch die Entscheidung betroffen ist, innerhalb von drei Arbeitstagen ab der Zustellung der Entscheidung zu. Das Rechtsmittel ist schriftlich oder telegrafisch einzubringen, zu begründen und an den Personalvertreterwahlausschuss zu richten. Der Personalvertreterwahlausschuss hat die Berufung unverzüglich dem Zentralwahlausschuss vorzulegen, welcher über die Berufung so rechtzeitig vor dem Wahltag zu entscheiden hat, dass die Entscheidung vom Personalvertreterwahlausschuss noch beachtet werden kann.
+(3) Das Recht der Beschwerde gegen die Entscheidung des Personalvertreterwahlausschusses steht dem Bediensteten, der die Einwendung erhoben hat, und dem Bediensteten, der durch die Entscheidung betroffen ist, innerhalb von drei Arbeitstagen ab der Zustellung der Entscheidung zu. Das Rechtsmittel ist schriftlich oder telegrafisch einzubringen, zu begründen und an den Personalvertreterwahlausschuss zu richten. Der Personalvertreterwahlausschuss hat die Beschwerde unverzüglich dem Landesverwaltungsgericht vorzulegen.
 (4) Der Personalvertreterwahlausschuss ist berechtigt, offensichtliche Irrtümer in der Wählerliste bis zum Wahltag auch ohne Antrag zu berichtigen.
 
 ## § 7
@@ -93,7 +93,7 @@ schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Diensts
 (4) Die Verbindung (Koppelung) von Wahlvorschlägen ist unzulässig.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40000556","since":"2000-06-01"} -->
+<!-- {"label":"§ 8","id":"LBG40017762","since":"2016-03-01","amended_by":"LGBl. Nr. 16/2016"} -->
 
 **§ 8**
 **Entscheidung über die Zulassung der Wahlvorschläge**
@@ -101,7 +101,8 @@ schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Diensts
 (2) Der Personalvertreterwahlausschuss darf einem Wahlvorschlag nur dann die Zulassung verweigern, wenn er
 - 1. nicht innerhalb der Einreichungsfrist (§ 19 Abs. 3 Bgld. G-PVG) überreicht wurde;
 - 2. nicht die erforderliche Anzahl von Unterschriften (§ 19 Abs. 3 Bgld. G-PVG) trägt;
-- 3. nicht mindestens einen wählbaren Wahlwerber (§ 15 Abs. 4 und 5 Bgld. G-PVG) enthält.
+- 3. nicht mindestens einen wählbaren Wahlwerber (§ 15 Abs. 4 und 5 Bgld. G-PVG) enthält;
+- 4. die vom Personalvertreterwahlausschuss festgestellten Mängel im Sinne des Abs. 2 trotz Aufforderung zur Behebung innerhalb von drei Arbeitstagen nach wie vor aufweist.
 (3) Die Wählergruppe (§ 19 Abs. 5 Bgld. G-PVG) ist berechtigt, innerhalb der Einreichungsfrist Änderungen am Wahlvorschlag vorzunehmen oder den Wahlvorschlag zurückzuziehen, jedoch muss eine solche Änderung oder Zurückziehung von sämtlichen Bediensteten unterschrieben sein, die den seinerzeitigen Wahlvorschlag unterfertigt haben.
 (4) Eine Zurückziehung einzelner Unterschriften auf dem Wahlvorschlag nach dessen Einlangen beim Personalvertreterwahlausschuss ist vom Personalvertreterwahlausschuss nicht zur Kenntnis zu nehmen, es sei denn, dass dem Personalvertreterwahlausschuss glaubhaft gemacht wird, dass ein Unterzeichner des Wahlvorschlages durch einen wesentlichen Irrtum oder durch arglistige Täuschung oder Drohung zur Unterschrift bestimmt worden ist.
 (5) Die Entscheidung des Personalvertreterwahlausschusses über die Zulassung des Wahlvorschlages kann nur im Zuge der Wahlanfechtung (§ 19 Abs. 12 Bgld. G-PVG) bekämpft werden.
@@ -130,11 +131,11 @@ schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Diensts
 (3) Die Wahlhandlung hat zu der gemäß § 19 Abs. 4 Bgld. G-PVG bestimmten Zeit an dem gemäß § 19 Abs. 4 Bgld. G-PVG bestimmten Ort stattzufinden. Der Wahlort muss für die Durchführung der Wahl geeignet sein und soll möglichst in der Dienststelle liegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40000559","since":"2000-06-01"} -->
+<!-- {"label":"§ 11","id":"LBG40017763","since":"2016-03-01","amended_by":"LGBl. Nr. 16/2016"} -->
 
 **§ 11**
 **Wahlzelle**
-Der Personalvertreterwahlausschuss hat dafür zu sorgen, dass eine, im Bedarfsfall mehrere Wahlzellen am Wahlort vorhanden sind. Als Wahlzelle genügt jede Absonderungsvorrichtung am Wahlort, die ein Beobachten des Wählers bei der Stimmabgabe verhindert. Im Übrigen gelten für die Einrichtung der Wahlzelle die Bestimmungen des § 44 der Landtagswahlordnung 1995, LGBl. Nr. 4/1996, sinngemäß.
+Der Personalvertreterwahlausschuss hat dafür zu sorgen, dass eine, im Bedarfsfall mehrere Wahlzellen am Wahlort vorhanden sind. Als Wahlzelle genügt jede Absonderungsvorrichtung am Wahlort, die ein Beobachten des Wählers bei der Stimmabgabe verhindert. Im Übrigen gelten für die Einrichtung der Wahlzelle die Bestimmungen des § 44 der Landtagswahlordnung 1995, LGBl. Nr. 4/1996, in der jeweils geltenden Fassung, sinngemäß.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG40000560","since":"2000-06-01"} -->
@@ -352,8 +353,9 @@ Jede für die Wahl der Vertrauensperson kandidierende Wählergruppe hat das Rech
 (3) Jede wahlwerbende Gruppe ist berechtigt, ab dem Tag der Zulassung ihres Wahlvorschlages (§ 8) einen Vertreter in den Wahlausschuss zu entsenden. Zur Entsendung eines Vertreters in den Zentralwahlausschuss ist auch eine wahlwerbende Gruppe berechtigt, die nicht für die Wahl aller Personalvertreterausschüsse Wahlvorschläge eingebracht hat. Der Vertreter ist im Wahlvorschlag zu nennen; er hat sich durch ein Schreiben des Zustellungsbevollmächtigten der wahlwerbenden Gruppe (§ 7 Abs. 2) auszuweisen. Der Vertreter hat im Wahlausschuss Stimmrecht. Wird der Wahlvorschlag zurückgezogen (§ 8 Abs. 3), so verliert der Vertreter das Recht der Teilnahme an den Sitzungen des Wahlausschusses.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40000583","since":"2000-06-01"} -->
+<!-- {"label":"§ 35","id":"LBG40017764","since":"2016-03-01","amended_by":"LGBl. Nr. 16/2016"} -->
 
 **§ 35**
 **Inkrafttreten**
-Diese Verordnung tritt mit dem auf die Kundmachung folgenden Monatsersten in Kraft.
+(1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Monatsersten in Kraft.
+(2) § 6 Abs. 3, § 8 Abs. 2 und § 11 in der Fassung der Verordnung LGBl. Nr. 16/2016 treten mit 1. März 2016 in Kraft.
