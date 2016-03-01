@@ -66,12 +66,12 @@ schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Diensts
 (2) Auf Grund der Feststellungen nach Abs. 1 und allfällig notwendiger Ergänzungen hat der Dienststellenwahlausschuß die Wählerliste zu verfassen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40011857","since":"2011-03-01","amended_by":"LGBl. Nr. 81/2010"} -->
+<!-- {"label":"§ 6","id":"LBG40017752","since":"2016-03-01","amended_by":"LGBl. Nr. 14/2016"} -->
 
 **§ 6**
 (1) Die Wählerliste ist spätestens fünf Wochen vor dem (ersten) Wahltag aufzulegen (§ 18) Abs. 2 zweiter Satz des Burgenländischen Landes-Personalvertretungsgesetzes). Einwendungen gegen die Wählerliste sind beim Vorsitzenden des Dienststellenwahlausschusses einzubringen. Verspätet eingebrachte Einwendungen haben unberücksichtigt zu bleiben.
 (2) Der Dienststellenwahlausschuß hat seine Entscheidung über Einwendungen dem Bediensteten, der die Einwendungen erhoben hat und dem Bediensteten, auf den sich die Einwendung bezieht, schriftlich zuzustellen. Erachtet der Dienststellenwahlausschuß die Einwendung als begründet, so hat er die Wählerliste unter Beisetzung des Datums der Entscheidung unverzüglich richtigzustellen.
-(3) Das Recht der Berufung gegen die Entscheidung des Dienststellenwahlausschusses steht dem Bediensteten, der die Einwendung erhoben hat, und dem Bediensteten, der durch die Entscheidung betroffen ist, innerhalb von drei Arbeitstagen ab der Zustellung der Entscheidung zu. Das Rechtsmittel ist schriftlich einzubringen, zu begründen und an den Dienststellenwahlausschuss zu richten. Der Dienststellenwahlausschuß hat die Berufung unverzüglich dem Landeswahlausschuß vorzulegen, welcher über die Berufung so rechtzeitig vor dem (ersten) Wahltag zu entscheiden hat, daß die Entscheidung vom Dienststellenwahlausschuß noch beachtet werden kann.
+(3) Das Recht der Beschwerde gegen die Entscheidung des Dienststellenwahlausschusses steht dem Bediensteten, der die Einwendung erhoben hat, und dem Bediensteten, der durch die Entscheidung betroffen ist, innerhalb von drei Arbeitstagen ab der Zustellung der Entscheidung zu. Das Rechtsmittel ist schriftlich einzubringen, zu begründen und an den Dienststellenwahlausschuss zu richten. Der Dienststellenwahlausschuss hat die Beschwerde unverzüglich dem Landesverwaltungsgericht vorzulegen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"LBG12002628","since":"1981-02-19"} -->
@@ -83,7 +83,7 @@ schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Diensts
 (4) Die Verbindung (Koppelung) von Wahlvorschlägen ist unzulässig.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG12002629","since":"1981-02-19"} -->
+<!-- {"label":"§ 8","id":"LBG40017753","since":"2016-03-01","amended_by":"LGBl. Nr. 14/2016"} -->
 
 **§ 8**
 (1) Der Dienststellenwahlausschuß hat die innerhalb der Einreichungsfrist (§ 18 Abs. 3 des Burgenländischen Landes-Personalvertretungsgesetzes) überreichten Wahlvorschläge zu prüfen und festgestellte Mängel umgehend dem Vertreter des Wahlvorschlages mit der Aufforderung mitzuteilen, diese innerhalb von drei Arbeitstagen zu beheben. Wahlwerber, deren Unterschrift im Wahlvorschlag auch noch nach Ablauf der Frist für die Mängelbehebung fehlt oder denen die Wählbarkeit (§ 13 Abs. 5 und 6 des Burgenländischen Landes-Personalvertretungsgesetzes) fehlt, sind vom Dienststellenwahlausschuß aus dem Wahlvorschlag zu streichen.
@@ -91,8 +91,8 @@ schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Diensts
 (3) Der Dienststellenwahlausschuß darf einem Wahlvorschlag nur dann die Zulassung verweigern, wenn er
 - a) nicht innerhalb der Einreichfrist (§ 18 Abs. 3 des Burgenländischen Landes-Personalvertretungsgesetzes) überreicht wurde;
 - b) nicht die erforderliche Anzahl von Unterschriften (§ 18 Abs. 3 des Burgenländischen Landes-Personalvertretungsgesetzes) trägt;
-- c) nicht mindestens einen wählbaren Wahlwerber (§ 13 Abs. 5 und 6
-des Burgenländischen Landes-Personalvertretungsgesetzes) enthält.
+- c) nicht mindestens einen wählbaren Wahlwerber (§ 13 Abs. 5 und 6 des Burgenländischen Landes-Personalvertretungsgesetzes) enthält;
+- d) die vom Dienststellenwahlausschuss festgestellten Mängel im Sinne des Abs. 2 trotz Aufforderung zur Behebung innerhalb von drei Arbeitstagen nach wie vor aufweist.
 (4) Die Wählergruppe (§ 18 Abs. 5 des Burgenländischen Landes-Personalvertretungsgesetzes) ist berechtigt, innerhalb der Einreichfrist Änderungen am Wahlvorschlag vorzunehmen oder den Wahlvorschlag zurückzuziehen, jedoch muß eine solche Änderung oder Zurückziehung von sämtlichen Bediensteten unterschrieben sein, die den seinerzeitigen Wahlvorschlag unterfertigt haben.
 (5) eine Zurückziehung einzelner Unterschriften auf dem Wahlvorschlag nach dessen Einlangen beim Dienststellenwahlausschuß ist vom Dienststellenwahlausschuß nicht zur Kenntnis zu nehmen, es sei denn, daß dem Dienststellenwahlausschuß glaubhaft gemacht wird, daß ein Unterzeichner des Wahlvorschlages durch einen wesentlichen Irrtum oder durch arglistige Täuschung oder Drohung zur Unterschrift bestimmt worden ist und die Zurückziehung der Unterschrift spätestens am zehnten Tag vor dem (ersten) Wahltag erfolgt ist.
 (6) Die Entscheidung des Dienststellenwahlausschusses über die Zulassung des Wahlvorschlages kann nur im Zuge der Wahlanfechtung (§ 18 Abs. 13 des Burgenländischen Landes-Personalvertretungsgesetzes) bekämpft werden.
@@ -120,10 +120,10 @@ des Dienststellenwahlausschusses sowie mit dem Vor- und Zunamen des Wahlberechti
 (3) Die Wahlhandlung hat zu der gemäß §18 Abs.4 des Burgenländischen Landes-Personalvertretungsgesetzes bestimmten Zeit an dem gemäß §18 Abs.4 des Burgenländischen Landes-Personalvertretungsgesetzes bestimmten Ort stattzufinden. Der Wahlort muß für die Durchführung der Wahl geeignet sein und soll möglichst in der Dienststelle liegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40011858","since":"2011-03-01","amended_by":"LGBl. Nr. 81/2010"} -->
+<!-- {"label":"§ 11","id":"LBG40017754","since":"2016-03-01","amended_by":"LGBl. Nr. 14/2016"} -->
 
 **§ 11**
-Der Dienststellenwahlausschuss hat dafür zu sorgen, daß eine, im Bedarfsfall mehrere Wahlzellen am Wahlort vorhanden sind. Als Wahlzelle genügt jede Absonderungsvorrichtung am Wahlort, die ein Beobachten des Wählers bei der Stimmabgabe verhindert. Im übrigen gelten für die Einrichtung der Wahlzelle die Bestimmungen des § 60 der Nationalrats-Wahlordnung 1971, BGBl. Nr. 391/1970, sinngemäß.
+Der Dienststellenwahlausschuss hat dafür zu sorgen, daß eine, im Bedarfsfall mehrere Wahlzellen am Wahlort vorhanden sind. Als Wahlzelle genügt jede Absonderungsvorrichtung am Wahlort, die ein Beobachten des Wählers bei der Stimmabgabe verhindert. Im übrigen gelten für die Einrichtung der Wahlzelle die Bestimmungen des § 57 der Nationalrats-Wahlordnung 1991 - NRWO, BGBl. Nr. 471/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2015, sinngemäß.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG12002633","since":"1981-02-19"} -->
@@ -132,12 +132,12 @@ Der Dienststellenwahlausschuss hat dafür zu sorgen, daß eine, im Bedarfsfall m
 Für die Wahlberechtigten sind undurchsichtige Wahlkuverts vorzubereiten. Die Anbringung von Worten, Bemerkungen oder Zeichen auf den Wahlkuverts ist verboten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG12002634","since":"1981-02-19"} -->
+<!-- {"label":"§ 13","id":"LBG40017755","since":"2016-03-01","amended_by":"LGBl. Nr. 14/2016"} -->
 
 **§ 13**
 (1) Die Wahl der Mitglieder des Dienststellenausschusses hat mittels amtlich aufzuliegender Stimmzettel zu erfolgen.
 (2) Der amtliche Stimmzettel ist aus weißem Papier herzustellen und hat auf einer Seite sämtliche Wählergruppen einschließlich allfälliger Kurzbezeichnungen und vor jeder Wählergruppe einen Kreis zu enthalten. Der amtliche Stimmzettel darf nur auf Anordnung des Landeswahlausschusses hergestellt werden.
-(3) Die amtlichen Stimmzettel sind vom Landeswahlausschuß entsprechend der Zahl der Wahlberechtigten zusätzlich einer Reserve von höchstens 50 v.H. dem Dienststellenwahlausschuß zu übermitteln. Die Stimmzettel sind gegen eine Empfangsbestätigung auszufolgen. Die Empfangsbestätigung ist zweifach auszufertigen; eine Ausfertigung ist dem Übernehmer auszufolgen, die zweite Ausfertigung verbleibt beim Landeswahlausschuß.
+(3) Die amtlichen Stimmzettel sind vom Landeswahlausschuß entsprechend der Zahl der Wahlberechtigten zusätzlich einer Reserve von höchstens 50 % dem Dienststellenwahlausschuß zu übermitteln. Die Stimmzettel sind gegen eine Empfangsbestätigung auszufolgen. Die Empfangsbestätigung ist zweifach auszufertigen; eine Ausfertigung ist dem Übernehmer auszufolgen, die zweite Ausfertigung verbleibt beim Landeswahlausschuß.
 (4) Der Landeswahlausschuß kann die Eintragung der Wählergruppen einschließlich allfälliger Kurzbezeichnungen auf den Stimmzetteln dem Dienststellenwahlausschuß überlassen. In diesem Fall hat der Dienststellenwahlausschuß vorzusorgen, daß aus der Eintragung der Wählergruppen (deren Kurzbezeichnung) keine Kennzeichnung des Stimmzettels entsteht.
 
 ## § 14
@@ -373,9 +373,10 @@ Für die Wahl der Vertrauenspersonen sind amtliche Stimmzettel aus blauem Papier
 (3) Jede wahlwerbende Gruppe ist berechtigt, ab dem Tag der Zulassung ihres Wahlvorschlages (§8) einen Vertreter in den Wahlausschuß zu entsenden. Dieser Vertreter ist im Wahlvorschlag zu nennen; er hat sich durch ein Schreiben des Zustellungsbevollmächtigten der wahlwerbenden Gruppe (§7 Abs.2) auszuweisen. Der Vertreter hat im Wahlausschuß Stimmrecht. Wird der Wahlvorschlag zurückgegeben (§8 Abs.4), so verliert der Vertreter das Recht der Teilnahme an den Sitzungen des Wahlausschusses.
 
 ## § 43
-<!-- {"label":"§ 43","id":"LBG40011860","since":"2010-12-24","amended_by":"LGBl. Nr. 81/2010"} -->
+<!-- {"label":"§ 43","id":"LBG40017756","since":"2016-03-01","amended_by":"LGBl. Nr. 14/2016"} -->
 
 **Abschnitt VI**
 **Schlussbestimmungen**
 **§ 43**
-§ 4 Abs. 1, 2 und 3, § 5 Abs. 1, § 6 Abs. 3, §§ 11 und 16 in der Fassung der Verordnung LGBl. Nr. 81/2010 treten mit 1. März 2011 in Kraft.
+(1) § 4 Abs. 1, 2 und 3, § 5 Abs. 1, § 6 Abs. 3, §§ 11 und 16 in der Fassung der Verordnung LGBl. Nr. 81/2010 treten mit 1. März 2011 in Kraft.
+(2) § 6 Abs. 3, § 8 Abs. 3, §§ 11 und 13 Abs. 3 in der Fassung der Verordnung LGBl. Nr. 14/2016 treten mit 1. März 2016 in Kraft.
