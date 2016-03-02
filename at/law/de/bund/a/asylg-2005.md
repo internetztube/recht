@@ -356,7 +356,7 @@ Der Verlust des Aufenthaltsrechtes ist dem Asylwerber mit Verfahrensanordnung (�
 § 21. Gemäß § 15 Abs. 1 Z 5 übergebene Dokumente und Gegenstände sind dem Asylwerber so schnell wie möglich zurückzustellen, wenn sie für das Verfahren nach diesem Bundesgesetz, in einem Verfahren nach einem Vertrag über die Zuständigkeit zur Prüfung des Asylantrags oder des Antrages auf internationalen Schutz oder der Dublin Verordnung nicht mehr benötigt werden. Die Sicherstellung nach anderen Bundesgesetzen bleibt unberührt. Die Beweismittel sind erforderlichenfalls der zuständigen Behörde oder dem zuständigen Gericht zu übergeben. Dem Betroffenen ist über Verlangen Auskunft zu geben und die Übergabe nach Satz 3 zu bestätigen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40148962","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 22","id":"NOR40180248","since":"2016-03-02","amended_by":"BGBl. I Nr. 10/2016"} -->
 
 **Entscheidungen**
 § 22. (Anm.: Abs. 1 bis Abs. 5 aufgehoben durch BGBl. I Nr. 87/2012)
@@ -366,7 +366,7 @@ Der Verlust des Aufenthaltsrechtes ist dem Asylwerber mit Verfahrensanordnung (�
 (Anm.: Abs. 9 aufgehoben durch BGBl. I Nr. 87/2012)
 (10) Entscheidungen des Bundesamtes über die Aufhebung des Abschiebeschutzes gemäß § 12a Abs. 2 ergehen mündlich in Bescheidform. Die Beurkundung gemäß § 62 Abs. 2 AVG gilt auch als schriftliche Ausfertigung gemäß § 62 Abs. 3 AVG. Die Verwaltungsakten sind dem Bundesverwaltungsgericht unverzüglich zur Überprüfung gemäß § 22 BFA-VG zu übermitteln. Diese gilt als Beschwerde an das Bundesverwaltungsgericht; dies ist in der Rechtsmittelbelehrung anzugeben. Über die Rechtmäßigkeit der Aufhebung des Abschiebeschutzes hat das Bundesverwaltungsgericht im Rahmen der Überprüfung gemäß § 22 BFA-VG mit Beschluss zu entscheiden.
 (Anm.: Abs. 11 aufgehoben durch BGBl. I Nr. 87/2012)
-(12) Eine Beschwerde gegen eine zurückweisende Entscheidung und einer damit verbundenen Rückkehrentscheidung oder Anordnung zur Außerlandesbringung gemäß dem 8. Hauptstück des FPG ist binnen einer Woche einzubringen.
+(Anm.: Abs. 12 aufgehoben durch VfGH, BGBl. I Nr. 10/2016)
 (Anm.: Abs. 13 aufgehoben durch BGBl. I Nr. 87/2012)
 
 ## § 24
