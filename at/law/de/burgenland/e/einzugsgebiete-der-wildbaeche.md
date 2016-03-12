@@ -26,7 +26,14 @@ Als Einzugsgebiete von Wildbächen im Land Burgenland werden die im Anhang zu di
 **Geltungsbereich**
 Der örtliche Geltungsbereich dieser Verordnung umfaßt das Land Burgenland.
 
+## § 3
+<!-- {"label":"§ 3","id":"LBG40017726","since":"2016-03-12","amended_by":"LGBl. Nr. 9/2016"} -->
+
+**§ 3**
+**Inkrafttreten**
+Der Anhang in der Fassung der Verordnung LGBl. Nr. 9/2016 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG12007385","since":"1999-06-15"} -->
+<!-- {"label":"Anl. 1","id":"LBG40017725","since":"2016-03-12","amended_by":"LGBl. Nr. 9/2016"} -->
 
 **Anhang**
