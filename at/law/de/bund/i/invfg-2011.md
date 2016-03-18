@@ -32,7 +32,7 @@ language_status: "official"
 (3) Ein OGAW kann sich aus verschiedenen Teilfonds zusammensetzen; für die Zwecke des 2. Teiles 3. Hauptstück 3. Abschnitt gilt jeder Teilfonds eines OGAW als eigener OGAW. Für die Zwecke des 2. Teiles 3. Hauptstück 6. Abschnitt und 4. Hauptstück schließt ein OGAW die dazugehörigen Teilfonds ein. Für jeden Teilfonds ist ein eigenes KID zu erstellen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40155674","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40173441","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
 
 **Begriffsbestimmungen**
 § 3. (1) Auf den Inhalt der in diesem Bundesgesetz verwendeten Begriffe sind, soweit in diesem Bundesgesetz nicht eigene Begriffsbestimmungen festgelegt sind, die Begriffsbestimmungen des Bankwesengesetzes – BWG (BGBl. Nr. 532/1993), des Kapitalmarktgesetzes – KMG (BGBl. Nr. 625/1991) sowie der Verordnung (EU) Nr. 583/2010, der Verordnung (EU) Nr. 584/2010 und der Verordnung (EU) Nr. 575/2013 anzuwenden.
@@ -81,7 +81,8 @@ nach Maßgabe von § 69 mit Ausnahme der in § 73 genannten Techniken und Instru
 - 30. Investmentfonds: OGAW unabhängig von ihrer Rechtsform und AIF gemäß Z 31;
 - 31. Alternative Investmentfonds (AIF): Organismen für gemeinsame Anlagen, die gemäß dem 3. Teil 1. Hauptstück als Sondervermögen gebildet werden und bewilligt sind, in gleiche, in Wertpapieren verkörperte Anteile zerfallen und im Miteigentum der Anteilinhaber stehen;
 - 32. Indexfonds: ein OGAW, dessen Fondsbestimmungen ausdrücklich vorsehen, als Ziel seiner Anlagestrategie einen bestimmten, von der Finanzmarktaufsichtsbehörde (FMA) anerkannten Aktien- oder Schuldtitelindex nachzubilden;
-- 33. Kundeninformationsdokument (KID): Dokument mit wesentlichen Anlegerinformationen gemäß Art. 3 der Verordnung (EU) Nr. 583/2010.
+- 33. Kundeninformationsdokument (KID): Dokument mit wesentlichen Anlegerinformationen gemäß Art. 3 der Verordnung (EU) Nr. 583/2010;
+- 34. Finanzinstrument: ein Finanzinstrument gemäß § 1 Z 6 WAG 2007.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40130753","since":"2011-09-01"} -->
@@ -90,7 +91,7 @@ nach Maßgabe von § 69 mit Ausnahme der in § 73 genannten Techniken und Instru
 § 4. Dürfen die Anteile gemäß den Fondsbestimmungen oder der Satzung nur an das Publikum in Drittstaaten vertrieben werden, oder die Anteile nicht an das Publikum in Österreich oder in anderen Mitgliedstaaten vertrieben werden, so findet der 2. Teil dieses Bundesgesetzes keine Anwendung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40163786","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
+<!-- {"label":"§ 5","id":"NOR40173442","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
 
 **2.Teil**
 **Verwaltung und Beaufsichtigung von OGAW**
@@ -121,7 +122,7 @@ nach Maßgabe von § 69 mit Ausnahme der in § 73 genannten Techniken und Instru
   - b) Verwahrung und technische Verwaltung in Bezug auf die Anteile von OGA.
 (3) Die ausschließliche Erbringung von Dienstleistungen gemäß Abs. 2 Z 3 und 4 oder die Erbringung von Nebendienstleistungen gemäß Abs. 2 Z 4, ohne Berechtigung zur Erbringung von Dienstleistungen gemäß Abs. 2 Z 3 ist im Rahmen der Konzession als Verwaltungsgesellschaft nicht zulässig. § 1 Abs. 3 BWG gilt für Verwaltungsgesellschaften nicht.
 (4) Die unter Abs. 2 Z 3 und 4 angeführten Dienstleistungen beziehen sich nicht auf Dienstleistungen, die von einer Gegenpartei dem Staat, der Zentralbank eines Mitgliedstaates oder anderen nationalen Einrichtungen mit ähnlichen Aufgaben im Rahmen der Geld-, Wechselkurs-, Staatsschuld- oder Reservepolitik des betreffenden Mitgliedstaates erbracht werden.
-(5) Verwaltungsgesellschaften, die ausschließlich von der FMA bewilligte OGAW und gegebenenfalls AIF verwalten, können Aufgaben gemäß Abs. 2 Z 1 lit. b sublit. cc bis hh hinsichtlich der verwalteten OGAW an die Depotbank übertragen, wenn dies im Prospekt vorgesehen ist.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 115/2015)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40163787","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
@@ -176,7 +177,7 @@ nach Maßgabe von § 69 mit Ausnahme der in § 73 genannten Techniken und Instru
 § 9. Der Bundesminister für Finanzen hat bei jeder Verwaltungsgesellschaft einen Staatskommissär und dessen Stellvertreter für eine Funktionsperiode von längstens fünf Jahren zu bestellen; die Wiederbestellung ist zulässig. Die Staatskommissäre und deren Stellvertreter handeln als Organe der FMA und sind in dieser Funktion ausschließlich deren Weisungen unterworfen. § 76 Abs. 2 bis 9 BWG ist anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40174378","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
+<!-- {"label":"§ 10","id":"NOR40174379","since":"2016-03-18","amended_by":"BGBl. I Nr. 117/2015"} -->
 
 **Allgemeine organisatorische Anforderungen**
 § 10. (1) Eine Verwaltungsgesellschaft hat
@@ -197,24 +198,25 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäftstätigkeit der 
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 59/2014)
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40130760","since":"2011-07-01"} -->
+<!-- {"label":"§ 11","id":"NOR40173444","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
 
 **Anlegerbeschwerden**
 § 11. (1) Die Verwaltungsgesellschaft hat wirksame und transparente Verfahren für die angemessene und prompte Bearbeitung von Anlegerbeschwerden zu schaffen, anzuwenden und aufrechtzuerhalten. Jede Beschwerde und alle zu deren Beilegung getroffenen Maßnahmen müssen aufgezeichnet und aufbewahrt werden.
 (2) Die Anleger müssen kostenlos Beschwerde einlegen können. Informationen über die in Abs. 1 genannten Verfahren sind den Anlegern kostenlos zur Verfügung zu stellen.
 (3) Falls der von der Verwaltungsgesellschaft verwaltete OGAW in einem anderen Mitgliedstaat bewilligt wurde, hat die Verwaltungsgesellschaft Maßnahmen gemäß § 141 Abs. 1 zu ergreifen und geeignete Verfahren und Vorkehrungen vorzusehen, um einen ordnungsgemäßen Umgang mit Anlegerbeschwerden zu gewährleisten, und um sicherzustellen, dass es für Anleger keine Einschränkungen in Bezug auf die Wahrnehmung ihrer Rechte gibt. Diese Maßnahmen müssen es den Anlegern ermöglichen, Beschwerden in der Amtssprache oder einer der Amtssprachen des Herkunftmitgliedstaates und gegebenenfalls des Aufnahmemitgliedstaates des OGAW einzureichen.
 (4) Die Verwaltungsgesellschaft hat ferner geeignete Verfahren und Vorkehrungen vorzusehen, um Informationen auf Antrag der Anleger, sonst interessierter Personen oder Stellen oder der zuständigen Behörden des Herkunftmitgliedstaats des OGAW, insbesondere auch Informationen im Sinne von § 38 Abs. 1 für zuständige Behörden, bereitzustellen.
+(5) Die FMA kann unter Bedachtnahme auf die Leitlinien und Empfehlungen der Europäischen Wertpapier- und Marktaufsichtsbehörde – ESMA (Verordnung (EU) Nr. 1095/2010) mittels Verordnung festlegen, welche Kriterien wirksame und transparente Verfahren gemäß Abs. 1 im Hinblick auf die Beschwerdemanagementfunktion der Verwaltungsgesellschaft und die interne Weiterverfolgung der Beschwerdebearbeitung jedenfalls zu erfüllen haben.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40130761","since":"2011-07-01"} -->
+<!-- {"label":"§ 12","id":"NOR40173445","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
 
 **Elektronische Aufzeichnungen**
 § 12. (1) Die Verwaltungsgesellschaft hat angemessene Vorkehrungen für geeignete elektronische Systeme zu treffen, um eine zeitnahe und ordnungsgemäße Aufzeichnung jedes Portfoliogeschäfts und jedes Zeichnungs- oder Rücknahmeauftrags und damit die Einhaltung der §§ 19, 20 und 31 bis 33 zu ermöglichen.
 (2) Die Verwaltungsgesellschaft hat bei der elektronischen Datenverarbeitung für ein hohes Maß an Sicherheit und für die Integrität und vertrauliche Behandlung der aufgezeichneten Daten zu sorgen. Die datenschutzrechtlich relevanten Bestimmungen (§14 DSG 2000-Datensicherheitsmaßnahmen) sind einzuhalten.
-(3) Für den Fall, dass die Verwaltungsgesellschaft gemäß § 5 Abs. 5 die Depotbank mit den Aufgaben der Ausgabe und Rücknahme von Anteilen beauftragt hat, sind die Pflichten gemäß Abs. 1 und 2 im Hinblick auf § 20 von der Depotbank einzuhalten.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 115/2015)
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40130762","since":"2011-07-01"} -->
+<!-- {"label":"§ 13","id":"NOR40173446","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
 
 **Rechnungslegung der Verwaltungsgesellschaft**
 § 13. (1) Die Verwaltungsgesellschaft hat zum Schutz der Anteilinhaber Rechnungslegungsgrundsätze und -methoden festzulegen, umzusetzen und laufend aufrechtzuerhalten, die es ihr ermöglichen, der FMA auf Verlangen rechtzeitig Abschlüsse vorzulegen, die ein den tatsächlichen Verhältnissen entsprechendes Bild ihrer Vermögens- und Finanzlage vermitteln und mit allen geltenden Rechnungslegungsstandards und -vorschriften in Einklang stehen. Die Angemessenheit und Wirksamkeit dieser Grundsätze und Methoden und Vorkehrungen sind von der Verwaltungsgesellschaft zu überwachen, regelmäßig zu bewerten und die zur Behebung etwaiger Mängel erforderlichen Maßnahmen sind zu ergreifen.
@@ -224,7 +226,7 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäftstätigkeit der 
   - b) sicherzustellen, dass Zeichnungs- und Rücknahmeaufträge zu diesem Nettoinventarwert ordnungsgemäß ausgeführt werden können;
 - 2. angemessene Verfahren zu schaffen, um eine ordnungsgemäße und präzise Bewertung der Vermögenswerte und Verbindlichkeiten des OGAW in Einklang mit § 57 zu gewährleisten.
 Dabei ist die Rechnungslegung des OGAW so auszugestalten, dass alle Vermögenswerte und Verbindlichkeiten des OGAW jederzeit direkt ermittelt werden können. Hat ein OGAW mehrere Teilfonds, so sind für jeden dieser Teilfonds getrennte Konten zu führen. Im Hinblick auf von der FMA bewilligte OGAW ist dabei § 49 zu berücksichtigen.
-(3) Für den Fall, dass die Verwaltungsgesellschaft gemäß § 5 Abs. 5 die Depotbank mit den Aufgaben der Rechnungslegung beauftragt hat, sind die Pflichten gemäß Abs. 1 und 2 von der Depotbank einzuhalten.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 115/2015)
 (4) Mit dem Jahresabschluss der Verwaltungsgesellschaft sind auch die von der Verwaltungsgesellschaft für die Anteilinhaber verwalteten OGAW und die Höhe ihres Fondsvermögens zu veröffentlichen.
 
 ## § 14
@@ -285,7 +287,7 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäfte sowie der Art 
 (5) Die Innenrevision hat einen jährlichen Revisionsplan aufzustellen und die Prüfungen danach durchzuführen. Sie hat weiters anlassbezogen ungeplante Prüfungen vorzunehmen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40130766","since":"2011-07-01"} -->
+<!-- {"label":"§ 17","id":"NOR40173448","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
 
 **Risikomanagement**
 § 17. (1) Die Verwaltungsgesellschaft hat eine ständige Risikomanagement-Funktion dauerhaft einzurichten, die – soweit dies angesichts der Art, des Umfangs und der Komplexität der Geschäfte und der von der Verwaltungsgesellschaft verwalteten OGAW angemessen und verhältnismäßig ist – von den operativen Abteilungen hierarchisch und funktionell unabhängig ist.
@@ -299,8 +301,52 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäfte sowie der Art 
   - b) Einhaltung der jeweiligen Risikolimits durch die einzelnen verwalteten OGAW;
   - c) Angemessenheit und Wirksamkeit des Risikomanagement-Prozesses, wobei insbesondere angegeben wird, ob bei eventuellen Mängeln angemessene Abhilfemaßnahmen eingeleitet wurden;
 - 5. der Geschäftsleitung regelmäßig über den aktuellen Risikostand bei jedem verwalteten OGAW und jede tatsächliche oder vorhersehbare Überschreitung der für den jeweiligen OGAW geltenden Limits Bericht zu erstatten, um zu gewährleisten, dass umgehend angemessene Maßnahmen eingeleitet werden können;
-- 6. die in § 92 dargelegten Vorkehrungen und Verfahren für die Bewertung von OTC-Derivaten, im Falle des § 5 Abs. 5 in Zusammenarbeit mit der Depotbank, zu überprüfen und gegebenenfalls zu verstärken.
+- 6. die in § 92 dargelegten Vorkehrungen und Verfahren für die Bewertung von OTC-Derivaten zu überprüfen und gegebenenfalls zu verstärken.
 (4) Die ständige Risikomanagement-Funktion hat über die notwendige Autorität und über Zugang zu allen relevanten Informationen zu verfügen, die zur Erfüllung der in Abs. 3 genannten Aufgaben erforderlich sind.
+
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR40173487","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
+
+**Vergütungspolitik und –praxis**
+§ 17a. (1) Die Verwaltungsgesellschaft hat für Kategorien von Mitarbeitern, einschließlich der Geschäftsleiter, Risikoträger, Mitarbeitern mit Kontrollfunktionen und Mitarbeiter, die sich aufgrund ihrer Gesamtvergütung in derselben Einkommensstufe befinden wie die Geschäftsleiter und Risikoträger, deren Tätigkeiten einen wesentlichen Einfluss auf die Risikoprofile der Verwaltungsgesellschaften oder der von ihnen verwalteten OGAW haben, eine Vergütungspolitik und -praxis festzulegen. Die Vergütungspolitik und -praxis muss mit einem soliden und wirksamen Risikomanagement vereinbar und diesem förderlich sein und darf weder zur Übernahme von Risiken ermutigen, die mit den Risikoprofilen oder Fondsbestimmungen der von ihnen verwalteten OGAW nicht vereinbar sind, noch die Verwaltungsgesellschaft daran hindern, pflichtgemäß im besten Interesse des OGAW zu handeln.
+(2) Die Vergütungspolitik und -praxis hat feste und variable Bestandteile der Gehälter und freiwillige Altersversorgungsleistungen zu umfassen.
+
+## § 17b
+<!-- {"label":"§ 17b","id":"NOR40173488","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
+
+**Vergütungsausschuss**
+§ 17b. (1) In Verwaltungsgesellschaften, welche anhand ihrer Größe, der Größe der von ihnen verwalteten OGAW, ihrer internen Organisation und der Art, dem Umfang und der Komplexität ihrer Geschäfte von erheblicher Bedeutung sind, ist vom Aufsichtsrat ein Vergütungsausschuss einzurichten. Der Vergütungsausschuss muss so eingerichtet sein, dass er kompetent und unabhängig über die Vergütungspolitik und -praxis sowie über die für das Risikomanagement geschaffenen Anreize urteilen kann. Zu den Aufgaben des Vergütungsausschusses gehört die Vorbereitung von Beschlüssen zum Thema Vergütung, einschließlich solcher, die sich auf Risiko und Risikomanagement der Verwaltungsgesellschaft oder der betreffenden OGAW auswirken und vom Aufsichtsrat zu fassen sind sowie die Überprüfung der Vergütung höherer Führungskräfte in den Bereichen Risikomanagement und Compliance.
+(2) Die Zusammensetzung des Vergütungsausschusses hat eine unabhängige und integre Beurteilung der Festlegung und Anwendung der Vergütungspolitik und -praxis zu ermöglichen. Der Vergütungsausschuss besteht aus mindestens drei Mitgliedern des Aufsichtsrates, wobei zumindest eine Person über Fachkenntnis und praktische Erfahrung im Bereich der Vergütungspolitik zu verfügen hat (Vergütungsexperte). Für den Fall, dass gemäß § 110 Arbeitsverfassungsgesetz (ArbVG), BGBl. Nr. 22/1974, ein oder mehrere Arbeitnehmervertreter im Aufsichtsrat der Verwaltungsgesellschaft mitzuwirken haben, so hat dem Vergütungsausschuss zumindest ein Mitglied aus dem Kreis der Arbeitnehmervertreter anzugehören.
+(3) Der Vergütungsausschuss hat zumindest eine Sitzung im Jahr abzuhalten.
+
+## § 17c
+<!-- {"label":"§ 17c","id":"NOR40173489","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
+
+**Grundsätze der Vergütungspolitik**
+§ 17c. (1) Bei der Festlegung und Anwendung der in § 17a Abs. 1 und 2 genannten Vergütungspolitik hat die Verwaltungsgesellschaft folgende Grundsätze in einer Art und einem Ausmaß anzuwenden, die ihrer Größe, ihrer internen Organisation und der Art, dem Umfang und der Komplexität ihrer Geschäfte angemessen sind:
+- 1. Die Vergütungspolitik ist mit einem soliden und wirksamen Risikomanagement vereinbar und diesem förderlich und ermutigt zu keiner Übernahme von Risiken, die mit den Risikoprofilen, Fondsbestimmungen oder Satzungen der von der Verwaltungsgesellschaft verwalteten OGAW nicht vereinbar sind;
+- 2. die Vergütungspolitik steht im Einklang mit Geschäftsstrategie, Zielen, Werten und Interessen der Verwaltungsgesellschaft und der von ihr verwalteten OGAW und der Anteilinhaber solcher OGAW und umfasst Maßnahmen zur Vermeidung von Interessenkonflikten;
+- 3. die Vergütungspolitik wird vom Aufsichtsrat der Verwaltungsgesellschaft beschlossen; dieser legt die allgemeinen Grundsätze der Vergütungspolitik fest, überprüft sie mindestens einmal jährlich und ist für ihre Umsetzung und für die Überwachung in diesem Bereich verantwortlich;
+- 4. mindestens einmal jährlich wird im Rahmen einer zentralen und unabhängigen internen Überprüfung festgestellt, ob die Vergütungspolitik gemäß den vom Aufsichtsrat festgelegten Vergütungsvorschriften und -verfahren umgesetzt wurde;
+- 5. Mitarbeiter mit Kontrollfunktionen werden je nach Erreichung der mit ihren Aufgaben verbundenen Ziele entlohnt, und zwar unabhängig von der Perfomance der von ihnen kontrollierten Geschäftsbereiche;
+- 6. bei erfolgsabhängiger Vergütung basiert die Gesamtvergütung auf einer Bewertung sowohl der Leistung des betreffenden Mitarbeiters und seiner Abteilung oder des betreffenden OGAW sowie deren Risiken als auch des Gesamtergebnisses der Verwaltungsgesellschaft, und es werden bei der Bewertung der individuellen Leistung finanzielle und nicht finanzielle Kriterien berücksichtigt;
+- 7. die Leistungsbewertung erfolgt in einem mehrjährigen Rahmen, der der Haltedauer, die den Anteilinhabern des von der Verwaltungsgesellschaft verwalteten OGAW empfohlen wurde, angemessen ist, um zu gewährleisten, dass die Bewertung auf die längerfristige Leistung des OGAW und seiner Anlagerisiken abstellt und die tatsächliche Auszahlung erfolgsabhängiger Vergütungskomponenten über denselben Zeitraum verteilt ist;
+- 8. eine garantierte variable Vergütung wird nur ausnahmsweise bei der Einstellung neuer Mitarbeiter gezahlt und ist auf das erste Jahr ihrer Beschäftigung beschränkt;
+- 9. die festen und variablen Bestandteile der Gesamtvergütung stehen in einem angemessenen Verhältnis zueinander, wobei der Anteil des festen Bestandteils an der Gesamtvergütung hoch genug ist, um in Bezug auf die variablen Vergütungskomponenten völlige Flexibilität zu bieten, einschließlich der Möglichkeit, auf die Zahlung einer variablen Komponente zu verzichten;
+- 9. Zahlungen im Zusammenhang mit der vorzeitigen Beendigung eines Vertrags spiegeln den Erfolg im Laufe der Zeit wider und sind so gestaltet, dass sie Versagen nicht belohnen;
+- 10. die Erfolgsmessung, anhand deren variable Vergütungskomponenten oder Pools von variablen Vergütungskomponenten berechnet werden, schließt einen umfassenden Berichtigungsmechanismus für alle Arten laufender und künftiger Risiken ein;
+- 11. je nach rechtlicher Struktur des OGAW und seinen Fondsbestimmungen muss ein erheblicher Anteil, mindestens jedoch 50 vH der variablen Vergütungskomponente aus Anteilen des betreffenden OGAW, gleichwertigen Beteiligungen oder mit Anteilen verknüpften Instrumenten oder gleichwertigen unbaren Instrumenten mit Anreizen bestehen, die gleichermaßen wirksam sind wie jedwedes der in dieser Bestimmung genannten Instrumente; der Mindestwert von 50 vH kommt nicht zur Anwendung, wenn weniger als 50 vH des von der Verwaltungsgesellschaft verwalteten Gesamtportfolios auf OGAW entfallen;
+- 12. für die unter Z 11 genannten Instrumente gilt eine geeignete Zurückstellungspolitik, die darauf abstellt, die Anreize an den Interessen der Verwaltungsgesellschaft und der von ihr verwalteten OGAW sowie den Interessen der Anteilinhaber auszurichten;
+- 13. ein wesentlicher Anteil, mindestens jedoch 40 vH der variablen Vergütungskomponente wird über einen Zeitraum zurückgestellt, der angesichts der Haltedauer, die den Anteilinhabern des betreffenden OGAW empfohlen wurde, angemessen und korrekt auf die Art der Risiken dieses OGAW ausgerichtet ist;
+- 14. der Zeitraum gemäß Z 13 beträgt mindestens drei Jahre; die im Rahmen von Regelungen zur Rückstellung der Vergütungszahlung zu zahlende Vergütung wird nicht rascher als auf anteiliger Grundlage erworben; macht die variable Komponente einen besonders hohen Betrag aus, so wird die Auszahlung von mindestens 60 vH des Betrags zurückgestellt;
+- 15. die variable Vergütung, einschließlich des zurückgestellten Anteils, wird nur dann ausgezahlt oder verdient, wenn sie angesichts der Finanzlage der Verwaltungsgesellschaft insgesamt tragbar und aufgrund der Leistung der betreffenden Geschäftsabteilung, des OGAW und der betreffenden Person gerechtfertigt ist;
+- 16. ein schwaches oder negatives finanzielles Ergebnis der Verwaltungsgesellschaft oder des betreffenden OGAW führt generell zu einer erheblichen Absenkung der gesamten variablen Vergütung, wobei sowohl laufende Kompensationen als auch Verringerungen bei Auszahlungen von zuvor erwirtschafteten Beträgen, auch durch Malus- oder Rückforderungsvereinbarungen, berücksichtigt werden;
+- 17. die Altersversorgungsregelungen stehen mit Geschäftsstrategie, Zielen, Werten und langfristigen Interessen der Verwaltungsgesellschaft und des von ihr verwalteten OGAW in Einklang;
+- 18. verlässt der Mitarbeiter die Verwaltungsgesellschaft vor Eintritt in den Ruhestand, so werden freiwillige Altersversorgungsleistungen von der Verwaltungsgesellschaft fünf Jahre lang in Form der unter Z 11 genannten Instrumente zurückbehalten. Tritt ein Mitarbeiter in den Ruhestand, werden die freiwilligen Altersversorgungsleistungen dem Mitarbeiter nach einer Wartezeit von fünf Jahren in Form der unter Z 11 genannten Instrumente ausgezahlt;
+- 19. die Mitarbeiter müssen sich verpflichten, keine persönlichen Hedging-Strategien oder vergütungs- und haftungsbezogenen Versicherungen einzusetzen, um die in ihren Vergütungsregelungen verankerten risikoorientierten Effekte zu unterlaufen;
+- 20. die variable Vergütung wird nicht in Form von Instrumenten oder Verfahren gezahlt, die eine Umgehung der Anforderungen dieses Bundesgesetzes erleichtern.
+(2) Die in Abs. 1 festgelegten Grundsätze gelten für jede Art von Leistung, die von der Verwaltungsgesellschaft gewährt wird, für jeden direkt von dem OGAW selbst gezahlten Betrag, einschließlich Anlageerfolgsprämien (performance fees), und für jede Übertragung von Anteilen des OGAW zugunsten von Mitarbeiterkategorien, einschließlich Geschäftsleitung, Risikoträgern, Mitarbeitern mit Kontrollfunktionen und aller Mitarbeiter, die sich aufgrund ihrer Gesamtvergütung in derselben Einkommensstufe befinden wie Geschäftsleitung und Risikoträger, deren Tätigkeiten einen wesentlichen Einfluss auf ihr Risikoprofil oder das Risikoprofil der von ihnen verwalteten OGAW haben.
+(3) Die FMA kann mittels Verordnung unter Bedachtnahme auf die europäischen Gepflogenheiten nähere Kriterien im Hinblick auf die Mitarbeiterkategorien gemäß § 17a Abs. 1, auf welche die Vergütungspolitik und -praxis jedenfalls anzuwenden ist, die Kriterien zur Prüfung der erheblichen Bedeutung einer Verwaltungsgesellschaft sowie die in § 17c Abs. 1 genannten Grundsätze der Vergütungspolitik festlegen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40130767","since":"2011-07-01"} -->
@@ -342,7 +388,7 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäfte sowie der Art 
 (3) Unter einem Ausführungsplatz gemäß Abs. 2 Z 9 ist ein geregelter Markt im Sinne von § 1 Abs. 2 BörseG, ein multilaterales Handelssystem im Sinne von § 1 Z 9 WAG 2007, ein systematischer Internalisierer im Sinne von § 1 Z 10 WAG 2007 oder ein Market Maker (§ 56 Abs. 1 BörseG), ein sonstiger Liquiditätsgeber oder eine Einrichtung, die in einem Drittland eine ähnliche Funktion erfüllt, zu verstehen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40130769","since":"2011-07-01"} -->
+<!-- {"label":"§ 20","id":"NOR40173449","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
 
 **Aufzeichnung von Zeichnungs- und Rücknahmeaufträgen**
 § 20. (1) Die Verwaltungsgesellschaft hat angemessene Vorkehrungen zu treffen, um zu gewährleisten, dass die eingegangenen OGAW-Zeichnungs- und -Rücknahmeaufträge unmittelbar nach ihrem Eingang zentral erfasst und aufgezeichnet werden.
@@ -358,10 +404,10 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäfte sowie der Art 
 - 9. Zeichnungs- oder Rücknahmepreis für jeden Anteil;
 - 10. Gesamtzeichnungs- oder -rücknahmewert der Anteile;
 - 11. Bruttowert des Auftrags einschließlich Zeichnungsgebühren oder Nettobetrag nach Abzug von Rücknahmegebühren.
-(3) Für den Fall, dass die Verwaltungsgesellschaft gemäß § 5 Abs. 5 die Depotbank mit den Aufgaben der Ausgabe und Rücknahme von Anteilen beauftragt hat, sind die Pflichten gemäß Abs. 1 und 2 von der Depotbank einzuhalten.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 115/2015)
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40130770","since":"2011-07-01"} -->
+<!-- {"label":"§ 21","id":"NOR40173450","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
 
 **Aufbewahrungspflichten**
 § 21. (1) Die Verwaltungsgesellschaft hat die in den §§ 19 und 20 genannten Aufzeichnungen für einen Zeitraum von mindestens fünf Jahren aufzubewahren.
@@ -372,7 +418,7 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäfte sowie der Art 
 - 1. Die FMA muss ohne weiteres auf die Aufzeichnungen zugreifen und jede maßgebliche Stufe der Bearbeitung jedes einzelnen Portfoliogeschäfts rekonstruieren können;
 - 2. jede Korrektur oder sonstige Änderung sowie der Inhalt der Aufzeichnungen vor einer solchen Korrektur oder sonstigen Änderung müssen leicht feststellbar sein;
 - 3. die Aufzeichnungen dürfen nicht anderweitig manipulierbar oder zu verändern sein.
-(6) Für den Fall, das die Verwaltungsgesellschaft gemäß § 5 Abs. 5 die Depotbank mit den Aufgaben der Ausgabe und Rücknahme von Anteilen beauftragt hat, sind die Pflichten gemäß Abs. 1 bis 5 im Hinblick auf § 20 von der Depotbank einzuhalten.
+(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 115/2015)
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40130771","since":"2011-07-01"} -->
@@ -453,14 +499,14 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäfte sowie der Art 
 (2) Die Pflichten der Verwaltungsgesellschaft sowie die Pflichten der Depotbank gemäß diesem Bundesgesetz werden durch eine solche Übertragung nicht berührt. Die Verwaltungsgesellschaft haftet zwingend für das Verhalten des Dritten wie für ihr eigenes Verhalten. Die Verwaltungsgesellschaft darf ihre Aufgaben nicht in einem Umfang übertragen, der sie zu einer Briefkastenfirma werden lässt; von einem Briefkastenunternehmen ist dann auszugehen, wenn die Verwaltungsgesellschaft ihre Geschäftstätigkeit weitgehend auf Dritte überträgt. Die datenschutzrechtlich relevanten Bestimmungen (§§ 10 ff DSG 2000) sind einzuhalten.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40130778","since":"2011-07-01"} -->
+<!-- {"label":"§ 29","id":"NOR40173451","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
 
 **Pflicht, im besten Interesse der OGAW und ihrer Anteilinhaber zu handeln**
 § 29. (1) Die Verwaltungsgesellschaft hat Anteilinhaber von verwalteten OGAW gleich zu behandeln und die Interessen einer bestimmten Gruppe von Anteilinhabern nicht über die Interessen einer anderen Gruppe von Anteilinhabern zu stellen.
 (2) Die Verwaltungsgesellschaft hat angemessene Grundsätze und Verfahren zur Verhinderung von unzulässigen Praktiken sowie von Praktiken anzuwenden, von denen üblicherweise eine Beeinträchtigung der Finanzmarktstabilität oder -integrität zu erwarten wäre.
-(3) Im Rahmen ihrer Pflicht, im besten Interesse der Anteilinhaber zu handeln, hat die Verwaltungsgesellschaft sicherzustellen, dass für die von ihnen verwalteten OGAW faire, korrekte und transparente Kalkulationsmodelle und Bewertungssysteme verwendet werden und zu verhindern, dass den OGAW und ihren Anteilinhabern unverhältnismäßig hohe Kosten in Rechnung gestellt werden. Die Verwaltungsgesellschaft, im Falle einer Übertragung gemäß § 5 Abs. 5 an die Depotbank jedoch diese, muss nachweisen können, dass die OGAW-Portfolios präzise bewertet wurden. Verwaltet die Verwaltungsgesellschaft in Österreich aufgelegte OGAW, so sind die §§ 57 bis 59 einzuhalten. Die Verwaltungsgesellschaft hat sich um die Vermeidung von Interessenkonflikten zu bemühen und dafür zu sorgen, dass bei unvermeidbaren Interessenkonflikten die von ihr verwalteten Fonds nach Recht und Billigkeit behandelt werden.
+(3) Im Rahmen ihrer Pflicht, im besten Interesse der Anteilinhaber zu handeln, hat die Verwaltungsgesellschaft sicherzustellen, dass für die von ihnen verwalteten OGAW faire, korrekte und transparente Kalkulationsmodelle und Bewertungssysteme verwendet werden und zu verhindern, dass den OGAW und ihren Anteilinhabern unverhältnismäßig hohe Kosten in Rechnung gestellt werden. Die Verwaltungsgesellschaft hat sicherzustellen, dass die OGAW-Portfolios präzise bewertet werden. Verwaltet die Verwaltungsgesellschaft in Österreich aufgelegte OGAW, so sind die §§ 57 bis 59 einzuhalten. Die Verwaltungsgesellschaft hat sich um die Vermeidung von Interessenkonflikten zu bemühen und dafür zu sorgen, dass bei unvermeidbaren Interessenkonflikten die von ihr verwalteten Fonds nach Recht und Billigkeit behandelt werden.
 (4) Die Verwaltungsgesellschaft ist für die Annahme und Umsetzung sämtlicher Vereinbarungen und organisatorischer Entscheidungen verantwortlich, die erforderlich sind, um den Bedingungen in Bezug auf die Gründung und die Arbeitsweise des OGAW und den in den Fondsbestimmungen oder in der Satzung enthaltenen Verpflichtungen sowie den im Prospekt enthaltenen Verpflichtungen nachzukommen.
-(5) Die Verwaltungsgesellschaft hat bei der Wahrnehmung ihrer Aufgaben unabhängig und ausschließlich im Interesse der Anteilinhaber zu handeln.
+(5) Die Verwaltungsgesellschaft hat bei der Wahrnehmung ihrer Aufgaben ehrlich, redlich, professionell, unabhängig und ausschließlich im Interesse des OGAW und seiner Anteilinhaber zu handeln.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40153824","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
@@ -473,7 +519,7 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäfte sowie der Art 
 (5) Die Verwaltungsgesellschaft hat geeignete und dokumentierte Verfahren und Vorkehrungen vorzusehen, die für den Fall, dass die Depotbank die Erfüllung ihrer Aufgaben nicht mehr gewährleisten kann, einen raschen Wechsel der Depotbank ermöglichen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40130780","since":"2011-07-01"} -->
+<!-- {"label":"§ 31","id":"NOR40173452","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
 
 **Bearbeitung von Zeichnungs- und Rücknahmeaufträgen und Mitteilungspflichten**
 § 31. (1) Die Verwaltungsgesellschaft hat einem Anteilinhaber, dessen Zeichnungs- oder Rücknahmeauftrag sie ausgeführt hat, diese Ausführung schnellstmöglich, spätestens jedoch am ersten Geschäftstag nach Auftragsausführung oder – sofern die Verwaltungsgesellschaft die Bestätigung von einem Dritten erhält – spätestens am ersten Geschäftstag nach Eingang der Bestätigung des Dritten auf einem dauerhaften Datenträger gemäß § 133 zu bestätigen. Besteht bereits eine Verpflichtung einer anderen Person, dem Anteilinhaber diese Informationen unverzüglich zuzusenden, so kann die Bestätigungsmitteilung der Verwaltungsgesellschaft unterbleiben.
@@ -491,7 +537,7 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäfte sowie der Art 
 - 11. Summe der in Rechnung gestellten Provisionen und Auslagen sowie auf Wunsch des Anlegers Aufschlüsselung nach Einzelposten.
 (3) Bei regelmäßiger Auftragsausführung für einen Anteilinhaber hat die Verwaltungsgesellschaft die in Abs. 2 genannten Informationen dem Anteilinhaber entweder gemäß Abs. 1 oder mindestens alle sechs Monate über die diesen Zeitraum betreffenden Geschäfte zu übermitteln.
 (4) Die Verwaltungsgesellschaft hat dem Anteilinhaber auf Wunsch Informationen über den Status seines Auftrags gemäß § 133 zu übermitteln.
-(5) Für den Fall, dass die Verwaltungsgesellschaft gemäß § 5 Abs. 5 die Depotbank mit den Aufgaben der Ausgabe und Rücknahme von Anteilen beauftragt hat, sind die Pflichten gemäß Abs. 1 bis 4 von der Depotbank einzuhalten.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 115/2015)
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40130781","since":"2011-07-01"} -->
@@ -512,13 +558,13 @@ und hat dabei alle angemessenen Maßnahmen zu ergreifen, um das bestmögliche Er
 (6) Die Verwaltungsgesellschaft muss nachweisen können, dass sie im Fall des Abs. 1 Z 1 Aufträge für OGAW gemäß ihren Grundsätzen für die Auftragsausführung ausgeführt hat und im Fall des Abs. 1 Z 2 die Aufträge für OGAW gemäß den nach Abs. 3 festgelegten Grundsätzen platziert hat.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40130782","since":"2011-07-01"} -->
+<!-- {"label":"§ 33","id":"NOR40173453","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
 
 **Allgemeine Grundsätze für die Bearbeitung von Aufträgen im Rahmen der kollektiven Portfolioverwaltung**
 § 33. (1) Die Verwaltungsgesellschaft hat Verfahren und Vorkehrungen festzulegen und umzusetzen, die eine umgehende, redliche und zügige Ausführung der für OGAW getätigten Portfoliogeschäfte gewährleisten und folgende Voraussetzungen erfüllen:
 - 1. Sie gewährleisten, dass für OGAW ausgeführte Aufträge umgehend und korrekt aufgezeichnet und dem jeweiligen OGAW zugewiesen werden;
 - 2. ansonsten vergleichbare OGAW-Aufträge werden der Reihe nach umgehend ausgeführt, es sei denn, die Merkmale des Auftrags oder die herrschenden Marktbedingungen machen dies unmöglich oder die Interessen des OGAW verlangen etwas anderes.
-(2) Finanzinstrumente oder Gelder, die zur Abwicklung der ausgeführten Aufträge eingegangen sind, sind von der Verwaltungsgesellschaft, oder für den Fall, dass die Verwaltungsgesellschaft gemäß § 5 Abs. 5 die Depotbank mit den Aufgaben der Kontraktabrechnung beauftragt hat, von der Depotbank umgehend und korrekt auf dem Konto des betreffenden OGAW zu verbuchen.
+(2) Die Verwaltungsgesellschaft hat zu gewährleisten, dass die Finanzinstrumente oder Gelder, die zur Abwicklung der ausgeführten Aufträge eingegangen sind, umgehend und korrekt auf dem Konto des betreffenden OGAW verbucht werden.
 (3) Die Verwaltungsgesellschaft darf Informationen im Zusammenhang mit laufenden OGAW-Aufträgen nicht missbrauchen und hat alle angemessenen Maßnahmen zu treffen, um den Missbrauch derartiger Informationen durch ihre relevanten Personen zu verhindern.
 
 ## § 34
@@ -546,7 +592,7 @@ und hat dabei alle angemessenen Maßnahmen zu ergreifen, um das bestmögliche Er
 (3) Die Verwaltungsgesellschaft darf für die Zwecke von Abs. 2 Z 2 lit. a, die wesentlichen Bestimmungen der Vereinbarungen über Gebühren, Provisionen und nicht in Geldform angebotene Zuwendungen in zusammengefasster Form offenlegen. Die Verwaltungsgesellschaft hat auf Wunsch des Anteilinhabers weitere Einzelheiten offenzulegen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40130785","since":"2011-07-01"} -->
+<!-- {"label":"§ 36","id":"NOR40173454","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
 
 **3. Abschnitt**
 **Niederlassungsfreiheit und freier Dienstleistungsverkehr**
@@ -557,7 +603,7 @@ und hat dabei alle angemessenen Maßnahmen zu ergreifen, um das bestmögliche Er
 (4) Verwaltungsgesellschaften, die Tätigkeiten in Österreich über eine Zweigstelle ausüben, haben die §§ 10 bis 35, die Bestimmungen des 4. Hauptstückes, die §§ 151 bis 153 dieses Bundesgesetzes sowie die §§ 40 bis 41 BWG einzuhalten. Verwaltungsgesellschaften, die Tätigkeiten der kollektiven Portfolioverwaltung in Österreich über eine Zweigstelle ausüben, haben weiters die Bestimmungen des 3. Hauptstückes sowie die in den Fondsbestimmungen und im Prospekt des OGAW enthaltenen Verpflichtungen einzuhalten. Verwaltungsgesellschaften, die Tätigkeiten der kollektiven Portfolioverwaltung in Österreich im Rahmen der Dienstleistungsfreiheit ausüben, haben die §§ 10 bis 28, die Bestimmungen des 3. und 4. Hauptstückes sowie die §§ 151 bis 153 dieses Bundesgesetzes sowie die §§ 40 bis 41 BWG und die in den Fondsbestimmungen und im Prospekt des OGAW enthaltenen Verpflichtungen einzuhalten.
 (5) Die Verwaltungsgesellschaft hat der FMA jede Änderung der nach § 37 Abs. 1 übermittelten Angaben mindestens einen Monat vor deren Vornahme und jede Änderung der gemäß § 37 Abs. 5 übermittelten Angaben vor deren Vornahme schriftlich mitzuteilen, damit die FMA eine Entscheidung zu jeder Änderung betreffend Angaben gemäß § 36 Abs. 2 treffen kann.
 (6) Falls die kollektive Portfolioverwaltung eines in Österreich bewilligten OGAW beabsichtigt wird, hat die Verwaltungsgesellschaft dies bei der FMA gemäß § 50 zu beantragen und folgende Unterlagen vorzulegen:
-- 1. Die schriftliche Vereinbarung mit der Verwahrstelle gemäß den Artikeln 23 und 33 der Richtlinie 2009/65/EG und
+- 1. Den schriftlichen Vertrag mit der Verwahrstelle gemäß Artikel 22 Abs. 2 der Richtlinie 2009/65/EG und
 - 2. Angaben über Übertragungsvereinbarungen bezüglich der Aufgaben des Portfoliomanagements und der Verwaltung gemäß § 5 Abs. 2 Z 1 lit. a und b.
 Verwaltet die Verwaltungsgesellschaft bereits OGAW der gleichen Art in Österreich, so reicht der Hinweis auf die bereits vorgelegten Unterlagen aus.
 (7) Die FMA kann, falls dies zur Gewährleistung der Einhaltung der in ihrer Verantwortung liegenden Vorschriften erforderlich ist, von den zuständigen Behörden des Herkunftmitgliedstaats der Verwaltungsgesellschaft Erläuterungen und Informationen über die Unterlagen nach Abs. 6 sowie auf der Grundlage der in § 37 Abs. 2 und 6 genannten Bescheinigung Auskünfte darüber anfordern, inwieweit die Art des OGAW, für den eine Bewilligung beantragt wird, vom Konzessionsumfang der Verwaltungsgesellschaft umfasst ist.
@@ -568,7 +614,7 @@ Verwaltet die Verwaltungsgesellschaft bereits OGAW der gleichen Art in Österrei
 (9) Die Verwaltungsgesellschaft hat der FMA alle künftigen sachlichen Änderungen an den Unterlagen nach Abs. 6 mitzuteilen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40130786","since":"2011-09-01"} -->
+<!-- {"label":"§ 37","id":"NOR40173455","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
 
 **Österreichische Verwaltungsgesellschaften in Mitgliedstaaten**
 § 37. (1) Jede Verwaltungsgesellschaft gemäß § 5 Abs. 1, die eine Zweigstelle im Hoheitsgebiet eines anderen Mitgliedstaats errichten möchte, hat dies zuvor der FMA schriftlich anzuzeigen und dabei folgende Angaben zu übermitteln:
@@ -581,7 +627,7 @@ Verwaltet die Verwaltungsgesellschaft bereits OGAW der gleichen Art in Österrei
 (4) Nach Einlangen einer Mitteilung der zuständigen Behörde des Aufnahmemitgliedstaates oder bei deren Nichtäußerung spätestens zwei Monate nach Eingang der Unterlagen gemäß Abs. 1 bei der zuständigen Behörde des Aufnahmemitgliedstaates kann die Zweigstelle errichtet werden.
 (5) Jede Verwaltungsgesellschaft gemäß § 5 Abs. 1, die Tätigkeiten gemäß § 5 Abs. 2 erstmals im Hoheitsgebiet eines anderen Mitgliedstaates im Wege des freien Dienstleistungsverkehrs ausüben möchte, hat dies der FMA vorher schriftlich anzuzeigen und folgende Angaben zu übermitteln:
 - 1. den Mitgliedstaat, in dessen Hoheitsgebiet die Verwaltungsgesellschaft ihre Tätigkeit ausüben möchte, und
-- 2. den Geschäftsplan, in dem die geplanten Tätigkeiten und Dienstleistungen gemäß § 5 Abs. 2 angegeben sind und der eine Beschreibung des Risikomanagement-Verfahrens zu umfassen hat, das von der Verwaltungsgesellschaft eingerichtet wurde, und der ferner eine Beschreibung der Verfahren und Vereinbarungen gemäß § 11 Abs. 3 und 4 sowie gemäß § 141 Abs. 1 zu beinhalten hat.
+- 2. den Geschäftsplan, in dem die geplanten Tätigkeiten und Dienstleistungen gemäß § 5 Abs. 2 angegeben sind und der eine Beschreibung des Risikomanagement-Verfahrens zu umfassen hat, das von der Verwaltungsgesellschaft eingerichtet wurde, und der ferner eine Beschreibung der Verfahren und Vereinbarungen gemäß § 11 Abs. 3 und 4 zu beinhalten hat.
 (6) Die FMA hat der zuständigen Behörde des Aufnahmemitgliedstaates der Verwaltungsgesellschaft die Informationen gemäß Abs. 5 sowie, sofern die Verwaltungsgesellschaft die Tätigkeit der kollektiven Portfolioverwaltung gemäß § 5 Abs. 2 Z 1 lit. a ausüben möchte, eine Bescheinigung über die Zulassung der Verwaltungsgesellschaft gemäß der Richtlinie 2009/65/EG sowie eine Beschreibung des Umfangs der Zulassung und gegebenenfalls Einzelheiten in Bezug auf Beschränkungen der Arten von OGAW, für deren Verwaltung die Verwaltungsgesellschaft eine Zulassung erhalten hat, innerhalb eines Monates nach deren Eingang bei der FMA zu übermitteln. Ferner hat die FMA Einzelheiten zu etwaigen Entschädigungssystemen zu übermitteln, die den Schutz der Anleger sicherstellen sollen. Vorbehaltlich einer für die kollektive Portfolioverwaltung erforderlichen Bewilligung der zuständigen Behörde des Herkunftmitgliedstaates des OGAW und § 139 kann die Verwaltungsgesellschaft ab Information der FMA über die Weiterleitung, spätestens aber ein Monat nach Eingang der Angaben gemäß Abs. 5 bei der FMA die Tätigkeit im Aufnahmemitgliedstaat aufnehmen.
 (7) Der bloße Vertrieb von Anteilen des von der Verwaltungsgesellschaft verwalteten OGAW in einem anderen Mitgliedstaat, der nicht der Herkunftmitgliedstaat des OGAW ist, ohne eine Zweigstelle zu errichten und ohne weitere Tätigkeiten oder Dienste anzubieten, bedarf keiner Anzeige gemäß Abs. 1 oder 5; es findet lediglich das Verfahren gemäß § 139 Anwendung.
 (8) Sofern die Verwaltungsgesellschaft die Verwaltung eines in einem anderen Mitgliedstaat bewilligten OGAW beabsichtigt, hat sie die Unterlagen gemäß § 36 Abs. 6 direkt bei der zuständigen Behörde des Herkunftmitgliedstaates des OGAW vorzulegen. Erhält die FMA in diesem Zusammenhang ein Auskunftsersuchen der zuständigen Behörde des Herkunftmitgliedstaates des OGAW im Sinne von § 36 Abs. 7, so hat die FMA ihre Stellungnahme binnen zehn Arbeitstagen nach Erhalt des ursprünglichen Auskunftsersuchens abzugeben.
@@ -613,10 +659,11 @@ Jede Maßnahme gemäß diesem Absatz ist zu begründen und der Verwaltungsgesell
 (2) Die Anteilscheine sind vor ihrer Ausgabe der Depotbank in Verwahrung zu geben. Diese darf sie nur ausgeben, wenn ihr der Gegenwert gemäß § 55 Abs. 1 ohne jede Beschränkung zur Verfügung gestellt worden ist. Die Depotbank hat den empfangenen Gegenwert unverzüglich dem Fondsvermögen zuzuführen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40130789","since":"2011-09-01"} -->
+<!-- {"label":"§ 40","id":"NOR40173456","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
 
 **Aufgaben der Depotbank**
-§ 40. (1) Die Verwaltungsgesellschaft hat mit der Verwahrung der zu einem OGAW (§ 50) gehörigen Wertpapiere und mit der Führung der zum OGAW gehörigen Konten eine Depotbank, die die Anforderungen des § 41 erfüllt, zu beauftragen.
+§ 40. (1) Die Verwaltungsgesellschaft hat mit der Verwahrung der zu einem OGAW (§ 50) gehörigen Wertpapiere und mit der Führung der zum OGAW gehörigen Konten eine einzige Depotbank, die die Anforderungen des § 41 erfüllt, zu beauftragen.
+(1a) Die Bestellung der Depotbank bedarf zu ihrer Wirksamkeit eines schriftlichen Vertrages. Dieser Vertrag hat unter anderem auch den Informationsaustausch zu regeln, der erforderlich ist, damit die Depotbank ihren Aufgaben gemäß der Richtlinie 2009/65/EG, diesem Bundesgesetz sowie den gemäß diesem Bundesgesetz von der FMA erlassenen Verordnungen für jene OGAW, für welche sie bestellt wurde, nachkommen kann.
 (2) Die Depotbank hat zu gewährleisten, dass
 - 1. der Verkauf, die Ausgabe, die Rücknahme, die Auszahlung und die Aufhebung der Anteile, die für Rechnung des OGAW oder durch die Verwaltungsgesellschaft vorgenommen werden, gemäß den Bestimmungen dieses Bundesgesetzes und den Fondsbestimmungen im Interesse der Anteilinhaber erfolgt;
 - 2. die Berechnung des Wertes der Anteile gemäß den Bestimmungen dieses Bundesgesetzes und den Fondsbestimmungen im Interesse der Anteilinhaber erfolgt;
@@ -626,56 +673,87 @@ Jede Maßnahme gemäß diesem Absatz ist zu begründen und der Verwaltungsgesell
 (4) Die Depotbank ist berechtigt und verpflichtet, im eigenen Namen gemäß § 37 EO durch Klage Widerspruch zu erheben, wenn auf einen zu einem OGAW gehörigen Vermögenswert Exekution geführt wird, sofern es sich nicht um eine gemäß §§ 80 bis 84 begründete Forderung gegen den OGAW handelt.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40130790","since":"2011-09-01"} -->
+<!-- {"label":"§ 41","id":"NOR40173457","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
 
 **Anforderungen an die Depotbank**
 § 41. (1) Als Depotbank kann nur ein Kreditinstitut, das zum Betrieb des Depotgeschäftes (§ 1 Abs. 1 Z 5 BWG) berechtigt ist, oder eine gemäß § 9 Abs. 4 BWG errichtete inländische Zweigstelle eines EWR-Kreditinstitutes bestellt werden. Die Bestellung bedarf der Bewilligung der FMA. Sie darf nur erteilt werden, wenn anzunehmen ist, dass das Kreditinstitut die Erfüllung der Aufgaben der Depotbank gewährleistet. Die Bestellung der Depotbank ist zu veröffentlichen; die Veröffentlichung hat den Bewilligungsbescheid anzuführen.
 (2) Im Rahmen des Verfahrens zur Bewilligung der Depotbank hat die FMA auch zu prüfen, ob die Geschäftsleiter der Depotbank eine ausreichende Erfahrung in Bezug auf den Typ des zu verwahrenden OGAW haben.
 (3) Die Depotbank hat sicherzustellen, dass die FMA oder die zuständige Behörde des Herkunftmitgliedstaates des OGAW auf Verlangen alle Informationen erhält, die die Depotbank bei der Wahrnehmung ihrer Aufgaben erhalten hat und die die FMA zur Überwachung der Einhaltung der Bestimmungen dieses Bundesgesetzes, des BWG und der EU-Verordnungen zur Durchführung der Richtlinie 2009/65/EG benötigt.
-(4) Wird der OGAW von einer Verwaltungsgesellschaft gemäß § 36 verwaltet, oder verwaltet eine Verwaltungsgesellschaft mit Sitz in Österreich einen OGAW in einem anderen Mitgliedstaat, so haben die Depotbank und die Verwaltungsgesellschaft gemäß § 36 oder die Verwaltungsgesellschaft gemäß § 5 Abs. 1 mit der Verwahrstelle im Herkunftmitgliedstaat des OGAW eine schriftliche Vereinbarung über den Informationsaustausch zu unterzeichnen, der für erforderlich erachtet wird, damit die Verwahrstelle ihren Aufgaben gemäß § 40 und gemäß anderen für Verwahrstellen im Herkunftmitgliedstaat des OGAW einschlägigen Rechts- und Verwaltungsvorschriften nachkommen kann. Die Vereinbarung hat zumindest die in § 42 festgelegten Bestimmungen zu beinhalten.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 115/2015)
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40130791","since":"2011-09-01"} -->
+<!-- {"label":"§ 42","id":"NOR40173458","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
 
-**Inhalt der Vereinbarung zwischen Verwaltungsgesellschaft und Verwahrstelle**
-§ 42. (1) Die in § 41 Abs. 4 genannte Vereinbarung hat im Hinblick auf die von den Vereinbarungsparteien einzuhaltenden Verfahren und zu erbringenden Dienstleistungen zumindest Folgendes zu beinhalten:
-- 1. Beschreibung der Verfahren, die unter anderem bei der Verwahrung für die einzelnen Arten von Vermögenswerten des OGAW, die der Verwahrstelle anvertraut werden, festzulegen sind;
-- 2. Beschreibung der Verfahren, die einzuhalten sind, wenn die Verwaltungsgesellschaft die Fondsbestimmungen oder den Prospekt des OGAW ändern will, wobei auch festzulegen ist, wann die Verwahrstelle informiert werden sollte oder die Änderung die vorherige Zustimmung der Verwahrstelle erfordert;
-- 3. Beschreibung der Mittel und Verfahren, mit denen die Verwahrstelle der Verwaltungsgesellschaft alle einschlägigen Informationen übermittelt, die diese zur Erfüllung ihrer Aufgaben benötigt, einschließlich einer Beschreibung der Mittel und Verfahren für die Ausübung etwaiger mit Finanzinstrumenten verbundener Rechte sowie der Mittel und Verfahren, die angewandt werden, damit die Verwaltungsgesellschaft und der OGAW Zugang zu zeitnahen und genauen Informationen über die Konten des OGAW haben;
-- 4. Beschreibung der Mittel und Verfahren, mit denen die Verwahrstelle Zugang zu allen einschlägigen Informationen erhält, die sie zur Erfüllung ihrer Aufgaben benötigt;
-- 5. Beschreibung der Verfahren, mit denen die Verwahrstelle die Möglichkeit hat, Nachforschungen zum Wohlverhalten der Verwaltungsgesellschaft anzustellen und die Qualität der übermittelten Informationen zu bewerten, unter anderem durch Besuche vor Ort;
-- 6. Beschreibung der Verfahren, mit denen die Verwaltungsgesellschaft die Leistung der Verwahrstelle in Bezug auf deren vertragliche Verpflichtungen überprüfen kann.
-(2) Weiters hat die in § 41 Abs. 4 genannte Vereinbarung im Hinblick auf den Informationsaustausch und die Pflichten in Bezug auf Geheimhaltung und Geldwäsche zumindest Folgendes zu beinhalten:
-- 1. Auflistung aller Informationen, die in Bezug auf Zeichnung, Rücknahme, Ausgabe, Annullierung und Rückkauf von Anteilen des OGAW zwischen dem OGAW, seiner Verwaltungsgesellschaft und der Verwahrstelle ausgetauscht werden müssen;
-- 2. für die Vereinbarungsparteien geltende Geheimhaltungspflichten;
-- 3. Informationen über die Aufgaben und Zuständigkeiten der Vereinbarungsparteien hinsichtlich der Pflichten in Bezug auf die Bekämpfung von Geldwäsche und Terrorismusfinanzierung, sofern anwendbar.
-Die in Z 2 genannten Pflichten sind so zu formulieren, dass weder die zuständigen Behörden des Herkunftmitgliedstaats der Verwaltungsgesellschaft noch die zuständigen Behörden des Herkunftmitgliedstaats des OGAW daran gehindert werden, sich Zugang zu einschlägigen Dokumenten und Informationen zu verschaffen.
-(3) Weiters hat die in § 41 Abs. 4 genannte Vereinbarung, sofern die Verwahrstelle oder die Verwaltungsgesellschaft beabsichtigen, Dritte mit der Ausführung ihrer jeweiligen Aufgaben zu beauftragen, zumindest Folgendes zu beinhalten:
-- 1. Eine Verpflichtung beider Vereinbarungsparteien, regelmäßig Einzelheiten zu etwaigen Dritten zu übermitteln, die die Verwahrstelle oder die Verwaltungsgesellschaft mit der Ausführung ihrer jeweiligen Aufgaben beauftragt haben;
-- 2. eine Verpflichtung, dass auf Antrag einer Partei die jeweils andere Informationen darüber erteilt, nach welchen Kriterien der Dritte ausgewählt wurde und welche Schritte unternommen wurden, um dessen Tätigkeit zu überwachen;
-- 3. eine Erklärung, wonach die gemäß § 43 dieses Bundesgesetzes beziehungsweise in Artikel 24 und Artikel 34 der Richtlinie 2009/65/EG vorgesehene Haftung der Verwahrstelle davon unberührt bleibt, dass sie die von ihr verwahrten Vermögenswerte ganz oder teilweise einem Dritten anvertraut hat.
-(4) Weiters hat die in § 41 Abs. 4 genannte Vereinbarung zumindest folgende Bestimmungen zu etwaigen Änderungen und zur Beendigung der Vereinbarung zu beinhalten:
-- 1. Laufzeit der Vereinbarung;
-- 2. Voraussetzungen, unter denen die Vereinbarung geändert oder beendet werden kann;
-- 3. Voraussetzungen, die notwendig sind, um den Wechsel zu einer anderen Verwahrstelle zu erleichtern, und Verfahren, nach dem die Verwahrstelle der anderen Verwahrstelle in einem solchen Falle alle einschlägigen Informationen übermittelt.
-(5) Die Verwahrstelle und die Verwaltungsgesellschaft haben in der Vereinbarung festzulegen, dass die Vereinbarung dem Recht des Herkunftmitgliedstaats der OGAW unterliegt.
-(6) Wird in der Vereinbarung eine elektronische Übermittlung der zwischen den Vertragsparteien ausgetauschten Informationen zur Gänze oder teilweise vorgesehen, so hat die Vereinbarung auch Bestimmungen zu enthalten, die sicherstellen, dass die entsprechenden Informationen aufgezeichnet werden.
-(7) Soll die Vereinbarung für mehr als einen von der Verwaltungsgesellschaft verwalteten OGAW gelten, so sind in der Vereinbarung die in ihren Geltungsbereich fallenden OGAW anzuführen.
-(8) Die Einzelheiten der in Abs. 1 Z 3 und 4 genannten Mittel und Verfahren sind entweder in der gemäß § 41 Abs. 4 vorgesehenen Vereinbarung oder in einer gesonderten schriftlichen Vereinbarung zu regeln.
+**Pflichten der Depotbank**
+§ 42. (1) Die Depotbank hat die Cashflows des OGAW ordnungsgemäß zu überwachen und insbesondere zu gewährleisten, dass sämtliche bei der Zeichnung von Anteilen eines OGAW von Anteilinhabern oder im Namen von Anteilinhabern geleistete Zahlungen entgegengenommen und dass sämtliche Gelder des OGAW auf Geldkonten verbucht wurden, die
+- 1. auf den Namen des OGAW, auf den Namen der für den OGAW handelnden Verwaltungsgesellschaft oder auf den Namen der für den OGAW handelnden Depotbank eröffnet werden,
+- 2. bei einer in § 31 Abs. 1 Z 1 bis 3 WAG 2007 genannten Stelle eröffnet werden und
+- 3. gemäß den in § 29 WAG 2007 festgelegten Grundsätzen geführt werden.
+Werden die Geldkonten auf den Namen der für den OGAW handelnden Verwahrstelle geführt, so werden auf solchen Konten weder Gelder der in Z 2 genannten Stelle noch Gelder der Depotbank selbst verbucht.
+(2) Das Vermögen des OGAW wird der Depotbank wie folgt zur Verwahrung anvertraut:
+- 1. Für Finanzinstrumente, die in Verwahrung genommen werden können, hat die Depotbank
+  - a) sämtliche Finanzinstrumente, die im Depot auf einem Konto für Finanzinstrumente verbucht werden können und sämtliche Finanzinstrumente, die der Verwahrstelle physisch übergeben werden können, zu verwahren und
+  - b) sicherzustellen, dass Finanzinstrumente, die im Depot auf einem Konto für Finanzinstrumente verbucht werden können, gemäß den in § 29 WAG 2007 festgelegten Grundsätzen in den Büchern der Verwahrstelle auf gesonderten Konten registriert werden, die auf den Namen des OGAW oder der für den OGAW handelnden Verwaltungsgesellschaft eröffnet wurden, so dass die Finanzinstrumente jederzeit eindeutig als gemäß geltendem Recht im Eigentum des OGAW befindliche Instrumente identifiziert werden können.
+- 2. Für andere Vermögenswerte hat die Depotbank
+  - a) zu prüfen, ob der OGAW oder die für den OGAW handelnde Verwaltungsgesellschaft Eigentümer der betreffenden Vermögenswerte ist, indem sie auf der Grundlage der vom OGAW oder der Verwaltungsgesellschaft vorgelegten Informationen und Unterlagen und, soweit verfügbar, anhand externer Nachweise feststellt, ob der OGAW oder die für den OGAW handelnde Verwaltungsgesellschaft Eigentümer ist und
+  - b. Aufzeichnungen über jene Vermögenswerte, bei denen sie sich vergewissert hat, dass der OGAW oder die für den OGAW handelnde Verwaltungsgesellschaft Eigentümer ist, zu führen und ihre Aufzeichnungen auf dem neuesten Stand zu halten.
+(3) Die Depotbank hat der Verwaltungsgesellschaft regelmäßig eine umfassende Aufstellung sämtlicher Vermögenswerte des OGAW zu übermitteln.
+(4) Die von der Depotbank verwahrten Vermögenswerte dürfen von der Depotbank oder einem Dritten, dem die Verwahrfunktion übertragen wurde, nicht für eigene Rechnung wiederverwendet werden. Als Wiederverwendung gilt jede Transaktion verwahrter Vermögenswerte, darunter Übertragung, Verpfändung, Verkauf und Leihe.
+(5) Die von der Depotbank verwahrten Vermögenswerte dürfen nur wiederverwendet werden, sofern
+- 1. die Wiederverwendung der Vermögenswerte für Rechnung des OGAW erfolgt,
+- 2. die Depotbank den Weisungen der im Namen des OGAW handelnden Verwaltungsgesellschaft Folge leistet,
+- 3. die Wiederverwendung dem OGAW zugute kommt sowie im Interesse der Anteilinhaber liegt und
+- 4. die Transaktion durch liquide Sicherheiten hoher Qualität gedeckt ist, die der OGAW gemäß einer Vereinbarung über eine Vollrechtsübertragung erhalten hat;
+der Verkehrswert der Sicherheiten muss jederzeit mindestens so hoch sein wie der Verkehrswert der wiederverwendeten Vermögenswerte zuzüglich eines Zuschlags.
+
+## § 42a
+<!-- {"label":"§ 42a","id":"NOR40173490","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
+
+**Übertragung von Aufgaben der Depotbank an Dritte**
+§ 42a. (1) Die Depotbank darf die Aufgaben gemäß § 40 Abs. 2 und § 42 Abs. 1 nicht auf Dritte übertragen.
+(2) Die Depotbank darf die Aufgaben gemäß § 42 Abs. 2 nur unter folgenden Bedingungen auf Dritte übertragen:
+- 1. Die Aufgaben werden nicht in der Absicht übertragen, die Bestimmungen dieses Bundesgesetzes oder der Richtlinie 2009/65/EG zu umgehen,
+- 2. die Depotbank muss in der Lage sein, die Übertragung mit einem objektiven Grund zu rechtfertigen,
+- 3. die Depotbank geht bei der Auswahl und Bestellung eines Dritten, dem sie Teile ihrer Aufgaben übertragen möchte, mit der gebotenen Sachkenntnis, Sorgfalt und Gewissenhaftigkeit vor und
+- 4. die Depotbank geht bei der regelmäßigen Überprüfung und laufenden Kontrolle von Dritten, denen sie Teile ihrer Aufgaben übertragen hat, und von Vereinbarungen des Dritten hinsichtlich der ihm übertragenen Aufgaben weiterhin mit der gebotenen Sachkenntnis, Sorgfalt und Gewissenhaftigkeit vor.
+(3) Die Depotbank darf die Aufgaben gemäß § 42 Abs. 2 nur auf Dritte übertragen, die während des gesamten Zeitraums der Ausübung der auf sie übertragenen Aufgaben
+- 1. über Organisationsstrukturen und Fachkenntnisse verfügen, die angesichts der Art und Komplexität der ihr anvertrauten Vermögenswerte des OGAW oder der für den OGAW handelnden Verwaltungsgesellschaft angemessen und geeignet sind;
+- 2. hinsichtlich der in § 42 Abs. 2 Z 1 und 2 genannten Depotbankfunktionen
+  - a) einer wirksamen aufsichtlichen Regulierung, einschließlich Mindestkapitalanforderungen, und einer Aufsicht im betreffenden Rechtskreis unterliegen und
+  - b) einer regelmäßigen externen Buchprüfung unterliegen, durch die gewährleistet wird, dass sich die Finanzinstrumente in ihrem Besitz befinden;
+- 3. die Vermögenswerte der Kunden der Depotbank von ihren eigenen Vermögenswerten und von den Vermögenswerten der Depotbank in einer Weise trennen, die gewährleistet, dass diese jederzeit eindeutig als Eigentum von Kunden einer bestimmten Depotbank identifiziert werden können;
+- 4. alle notwendigen Schritte unternehmen, um zu gewährleisten, dass im Falle der Insolvenz des Dritten die vom Dritten verwahrten Vermögenswerte des OGAW nicht an die Gläubiger des Dritten ausgeschüttet oder zu deren Gunsten verwendet werden können, und
+- 5. § 40 Abs. 1a, § 42 Abs. 2 und 4 und § 44 einhalten.
+(4) Soferne die Rechtsvorschriften eines Drittlandes vorschreiben, dass bestimmte Finanzinstrumente von einer in diesem Drittland ansässigen Einrichtung verwahrt werden müssen und keine in Betracht kommende Einrichtung die Anforderungen des Abs. 3 Z 2 lit. a erfüllt, darf die Depotbank die Aufgaben gemäß § 42 Abs. 2 nur insoweit übertragen, als dies die Rechtsvorschriften des Drittlandes vorschreiben, solange es keine in diesem Drittland ansässige Einrichtung gibt, die die Anforderungen dieses Bundesgesetzes erfüllt und folgende Bedingungen erfüllt werden:
+- 1. Die Anteilinhaber des betreffenden OGAW werden vor Tätigung ihrer Anlage ordnungsgemäß über die Notwendigkeit einer solchen Übertragung aufgrund zwingender Rechtsvorschriften des Drittlandes, über die Umstände, die die Übertragung rechtfertigen, und über die Risiken, die mit einer solchen Übertragung verbunden sind, unterrichtet und
+- 2. die im Namen des OGAW handelnde Verwaltungsgesellschaft hat die Depotbank angewiesen, die Verwahrung dieser Finanzinstrumente auf eine solche im Drittland ansässige Einrichtung zu übertragen.
+(5) Der von der Depotbank mit Aufgaben gemäß § 42 Abs. 2 beauftrage Dritte kann diese Aufgaben seinerseits unter den gleichen Bedingungen weiter übertragen. § 43 ist auf alle Beteiligten anzuwenden.
+(6) Die Erbringung von Dienstleistungen im Sinne der Richtlinie 98/26/EG durch für die Zwecke der Richtlinie 98/26/EG benannte Wertpapierliefer- und -abrechnungssysteme oder die Erbringung vergleichbarer Dienstleistungen durch Wertpapierliefer- und -abrechnungssysteme eines Drittlands wird für die Zwecke der Abs. 1 bis 5 nicht als Übertragung der Verwahrfunktionen betrachtet.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40130792","since":"2011-09-01"} -->
+<!-- {"label":"§ 43","id":"NOR40173459","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
 
 **Haftung der Depotbank**
-§ 43. (1) Die Depotbank haftet gegenüber der Verwaltungsgesellschaft und den Anteilinhabern für jede Schädigung, die durch ihre schuldhafte Pflichtverletzung verursacht worden ist.
-(2) Die Haftung der Depotbank gemäß Abs. 1 wird nicht dadurch berührt, dass sie sämtliche oder einen Teil der Vermögensgegenstände, deren Verwahrung sie übernommen hat, einem Dritten überträgt.
+§ 43. (1) Die Depotbank haftet gegenüber der Verwaltungsgesellschaft und den Anteilinhabern für den Verlust durch die Depotbank oder einen Dritten, dem die Verwahrung von gemäß § 42 Abs. 2 Z 1 und 2 verwahrten Finanzinstrumenten übertragen wurde. Die Depotbank hat bei Verlust eines verwahrten Finanzinstruments dem OGAW oder der für den OGAW handelnden Verwaltungsgesellschaft unverzüglich ein Finanzinstrument gleicher Art zurückzugeben oder einen entsprechenden Betrag zu erstatten. Die Depotbank haftet nicht, wenn sie nachweisen kann, dass der Verlust auf äußere Ereignisse, die nach vernünftigem Ermessen nicht kontrolliert werden können und deren Konsequenzen trotz aller angemessenen Anstrengungen nicht hätten vermieden werden können, zurückzuführen ist.
+(2) Die Haftung der Depotbank gilt auch für sämtliche Verluste, die infolge einer fahrlässigen oder vorsätzlichen Nichterfüllung von Verpflichtungen gemäß diesem Bundesgesetz oder der Richtlinie 2009/65/EG durch die Depotbank resultieren.
+(3) Die Haftung der Depotbank gemäß Abs. 1 oder 2 wird nicht dadurch berührt, dass sie sämtliche oder einen Teil der Vermögensgegenstände, deren Verwahrung sie übernommen hat, einem Dritten überträgt.
+(4) Die Haftung der Depotbank gemäß Abs. 1 oder 2 kann bei sonstiger Nichtigkeit nicht vertraglich ausgeschlossen oder begrenzt werden.
+(5) Anteilinhaber des OGAW können die Haftung der Depotbank unmittelbar oder mittelbar über die Verwaltungsgesellschaft oder die Investmentgesellschaft geltend machen, vorausgesetzt, dass dies weder zur Verdopplung von Regressansprüchen noch zur Ungleichbehandlung der Anteilinhaber führt.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40130793","since":"2011-09-01"} -->
+<!-- {"label":"§ 44","id":"NOR40173460","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
 
 **Unabhängigkeit der Depotbank**
 § 44. (1) Die Aufgaben der Verwaltungsgesellschaft und der Depotbank oder Verwahrstelle dürfen nicht von ein und derselben Gesellschaft wahrgenommen werden. § 6 Abs. 2 Z 8 und 9 findet auch auf die Depotbank Anwendung.
-(2) Die Depotbank hat bei der Wahrnehmung ihrer Aufgaben unabhängig und ausschließlich im Interesse der Anteilinhaber zu handeln.
+(2) Die Depotbank hat bei der Wahrnehmung ihrer Aufgaben ehrlich, redlich, professionell, unabhängig und ausschließlich im Interesse der Anteilinhaber zu handeln.
+(3) Die Depotbank darf in Bezug auf den OGAW oder die für den OGAW handelnde Verwaltungsgesellschaft keine Aufgaben wahrnehmen, die Interessenkonflikte zwischen dem OGAW, den Anteilinhabern des OGAW, der Verwaltungsgesellschaft und ihr selbst schaffen könnten, außer wenn eine funktionale und hierarchische Trennung der Ausführung ihrer Aufgaben als Depotbank von ihren potenziell dazu in Konflikt stehenden Aufgaben gegeben ist und die potenziellen Interessenkonflikte ordnungsgemäß ermittelt, gesteuert, beobachtet und den Anteilinhabern des OGAW gegenüber offengelegt werden.
+
+## § 44a
+<!-- {"label":"§ 44a","id":"NOR40173491","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
+
+**Informationspflichten der Depotbank**
+§ 44a. (1) Die Depotbank stellt der FMA auf Anfrage alle Informationen zur Verfügung, die sie in Ausübung ihrer Pflichten erhalten hat.
+(2) Ist die FMA nicht zugleich zuständige Behörde des OGAW oder der Verwaltungsgesellschaft, hat die FMA die von der Depotbank erhaltenen Informationen unverzüglich der zuständigen Behörde des OGAW und der Verwaltungsgesellschaft zu übermitteln.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40130794","since":"2011-09-01"} -->
@@ -821,12 +899,12 @@ Im Fall der Rücknahme der Bewilligung gemäß Z 1, 2 oder 3 hat die Depotbank g
 (2) Die Verwaltungsgesellschaft hat die Anleger durch öffentliche Bekanntmachung gemäß § 136 Abs. 4 über das Unterbleiben der Rücknahme der Anteilscheine und die Wiederaufnahme der Rücknahme der Anteilscheine zu unterrichten und gleichzeitig der FMA diese Tatsache gemäß § 151 mitzuteilen. Werden die Anteilscheine in einem anderen Mitgliedstaat vertrieben, so hat die Verwaltungsgesellschaft diese Information unverzüglich dessen zuständigen Stellen bekannt zu geben.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40130806","since":"2011-07-01"} -->
+<!-- {"label":"§ 57","id":"NOR40173462","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
 
 **Errechnung des Anteilswertes; Ausgabepreis**
-§ 57. (1) Der Wert eines Anteiles ergibt sich aus der Teilung des Gesamtwertes des OGAW einschließlich der Erträgnisse durch die Zahl der Anteile. Der Gesamtwert des OGAW ist nach den Fondsbestimmungen aufgrund der jeweiligen Kurswerte der zu ihm gehörenden Wertpapiere, Geldmarktinstrumente und Bezugsrechte zuzüglich des Wertes der zum OGAW gehörenden liquiden Finanzanlagen gemäß § 67 Abs. 1, Geldbeträge, Guthaben, Forderungen und sonstigen Rechte, abzüglich Verbindlichkeiten von der Verwaltungsgesellschaft oder, sofern die Verwaltungsgesellschaft diese Aufgaben gemäß § 5 Abs. 5 an die Depotbank übertragen hat, der Depotbank zu ermitteln. Ist für ein Wertpapier kein oder kein aktueller Börsenkurs verfügbar, so ist der Verkehrswert, der bei sorgfältiger Einschätzung unter Berücksichtigung der Gesamtumstände angemessen ist, heranzuziehen.
+§ 57. (1) Der Wert eines Anteiles ergibt sich aus der Teilung des Gesamtwertes des OGAW einschließlich der Erträgnisse durch die Zahl der Anteile. Der Gesamtwert des OGAW ist nach den Fondsbestimmungen aufgrund der jeweiligen Kurswerte der zu ihm gehörenden Wertpapiere, Geldmarktinstrumente und Bezugsrechte zuzüglich des Wertes der zum OGAW gehörenden liquiden Finanzanlagen gemäß § 67 Abs. 1, Geldbeträge, Guthaben, Forderungen und sonstigen Rechte, abzüglich Verbindlichkeiten von der Verwaltungsgesellschaft zu ermitteln. Ist für ein Wertpapier kein oder kein aktueller Börsenkurs verfügbar, so ist der Verkehrswert, der bei sorgfältiger Einschätzung unter Berücksichtigung der Gesamtumstände angemessen ist, heranzuziehen.
 (2) Der Ausgabepreis eines Anteiles hat seinem errechneten Wert zu entsprechen. Dem errechneten Wert kann zur Deckung der Ausgabekosten der Verwaltungsgesellschaft ein in den Fondsbestimmungen (§ 53) festgesetzter Aufschlag zugerechnet werden.
-(3) Die Verwaltungsgesellschaft oder, sofern die Verwaltungsgesellschaft diese Aufgaben gemäß § 5 Abs. 5 an die Depotbank übertragen hat, die Depotbank hat den Ausgabe- und den Rücknahmepreis der Anteile jedes Mal dann zu veröffentlichen, wenn eine Ausgabe oder eine Rücknahme der Anteile stattfindet, mindestens aber zweimal im Monat.
+(3) Die Verwaltungsgesellschaft hat den Ausgabe- und den Rücknahmepreis der Anteile jedes Mal dann zu veröffentlichen, wenn eine Ausgabe oder eine Rücknahme der Anteile stattfindet, mindestens aber zweimal im Monat.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40173463","since":"2015-01-01","amended_by":"BGBl. I Nr. 115/2015"} -->
@@ -1720,7 +1798,7 @@ sein. Insbesondere darf eine Werbung, die eine Aufforderung zum Erwerb von Antei
 (2) Verwaltungsgesellschaften aus einem EWR-Mitgliedstaat dürfen für die Ausübung ihrer Tätigkeit im Rahmen des 2. Teiles 1. Hauptstück 3. Abschnitt dieselben allgemeinen Bezeichnungen führen, die sie in ihrem Sitzstaat führen. Sie müssen jedoch solchen Bezeichnungen geeignete klarstellende Zusätze beifügen, wenn die Gefahr der Irreführung besteht.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40130880","since":"2011-07-01"} -->
+<!-- {"label":"§ 131","id":"NOR40173468","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
 
 **2. Abschnitt**
 **Prospekt und Informationen für die Anleger**
@@ -1739,7 +1817,10 @@ sein. Insbesondere darf eine Werbung, die eine Aufforderung zum Erwerb von Antei
 - 8. eine Auflistung der gemäß § 28 übertragenen Aufgaben;
 - 9. Berechnungsmethode des Gesamtrisikos;
 - 10. gegebenenfalls die erwartete Höhe des Hebels beim Einsatz von Derivaten und die Möglichkeit von höheren Werten;
-- 11. gegebenenfalls Informationen über das verwendete Referenzvermögen.
+- 11. gegebenenfalls Informationen über das verwendete Referenzvermögen;
+- 12. Angaben zur Vergütungspolitik, wobei entweder die Angaben gemäß lit. a oder die Angaben gemäß lit. b aufzunehmen sind:
+  - a) Die Einzelheiten der aktuellen Vergütungspolitik, darunter eine Beschreibung darüber, wie die Vergütung und die sonstigen Zuwendungen berechnet werden, und die Identität der für die Zuteilung der Vergütung und sonstigen Zuwendungen zuständigen Personen, einschließlich der Zusammensetzung des Vergütungsausschusses, falls es einen solchen Ausschuss gibt, oder
+  - b) eine Zusammenfassung der Vergütungspolitik und eine Erklärung darüber, dass die Einzelheiten der aktuellen Vergütungspolitik, darunter eine Beschreibung, wie die Vergütung und die sonstigen Zuwendungen berechnet werden, und die Identität der für die Zuteilung der Vergütung und sonstigen Zuwendungen zuständigen Personen, einschließlich der Zusammensetzung des Vergütungsausschusses, falls es einen solchen Ausschuss gibt, über eine Website zugänglich sind, einschließlich der Angabe dieser Website, und dass auf Anfrage kostenlos eine Papierversion zur Verfügung gestellt wird.
 (5) Die von der FMA bewilligten Fondsbestimmungen sind Bestandteil des Prospekts und diesem beizufügen. Die Beifügung kann unterbleiben, wenn der Anleger davon unterrichtet wird, dass er sie auf Verlangen erhalten oder auf Anfrage erfahren kann, an welcher Stelle er sie in jedem Mitgliedstaat, in dem die Anteile vertrieben werden, einsehen kann. Davon bleibt die Hinterlegung der Fondsbestimmungen gemäß § 129 Abs. 2 unberührt.
 (6) Änderungen von Angaben nach Abs. 1 bis 4, die geeignet sind, die Beurteilung der Anteile an OGAW zu beeinflussen, müssen als Nachtrag in den Prospekt aufgenommen werden und sind unverzüglich zu veröffentlichen.
 (7) Im Falle eines Angebotes von Anteilscheinen ohne eine vorhergehende Veröffentlichung des Prospektes ist § 5 Abs. 1 und 3 bis 6 KMG sinngemäß anzuwenden. Im Falle der Veröffentlichung von Änderungen gemäß Abs. 6 findet § 6 Abs. 2 KMG sinngemäß Anwendung.
@@ -1784,18 +1865,19 @@ sein. Insbesondere darf eine Werbung, die eine Aufforderung zum Erwerb von Antei
 (5) Das KID ist in allen Mitgliedstaaten, in denen der Vertrieb der OGAW-Anteile gemäß § 139 notifiziert wurde, abgesehen von der Übersetzung, ohne Änderungen oder Ergänzungen zu verwenden.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR40130884","since":"2011-07-01"} -->
+<!-- {"label":"§ 135","id":"NOR40173469","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
 
 **Inhalt des KID**
 § 135. (1) Das KID hat geeignete Angaben zu den wesentlichen Merkmalen des betreffenden OGAW zu enthalten und soll die Anleger in die Lage versetzen, Art und Risiken des angebotenen Anlageprodukts zu verstehen und auf dieser Grundlage eine fundierte Anlageentscheidung zu treffen.
 (2) Das KID hat Angaben zu folgenden wesentlichen Elementen des betreffenden OGAW zu enthalten:
-- 1. Identität des OGAW,
+- 1. Identität des OGAW und der zuständigen Behörde des OGAW,
 - 2. eine kurze Beschreibung der Anlageziele und der Anlagestrategie,
 - 3. Darstellung der bisherigen Wertentwicklung oder gegebenenfalls Performance-Szenarien,
 - 4. Kosten und Gebühren, und
 - 5. Risiko-/Renditeprofil der Anlage, einschließlich angemessener Hinweise auf die mit der Anlage in den betreffenden OGAW verbundenen Risiken und entsprechender Warnhinweise.
 Diese wesentlichen Elemente muss der Anleger verstehen können, ohne dass hierfür zusätzliche Dokumente herangezogen werden müssen.
 (3) Das KID muss eindeutige Angaben darüber enthalten, wo und wie zusätzliche Informationen über die vorgeschlagene Anlage eingeholt werden können, einschließlich der Angabe, wo und wie der Prospekt und die Rechenschaftsberichte und Halbjahresberichte jederzeit auf Anfrage kostenlos erhältlich sind und in welcher Sprache diese Informationen verfügbar sind.
+(3a) Das KID muss auch eine Erklärung darüber enthalten, dass die Einzelheiten der aktuellen Vergütungspolitik, darunter eine Beschreibung, wie die Vergütung und die sonstigen Zuwendungen berechnet werden, und die Identität der für die Zuteilung der Vergütung und sonstigen Zuwendungen zuständigen Personen, einschließlich der Zusammensetzung des Vergütungsausschusses, falls es einen solchen Ausschuss gibt, über eine Website zugänglich sind, einschließlich der Angabe dieser Website, und dass auf Anfrage kostenlos eine Papierversion zur Verfügung gestellt wird.
 (4) Hinsichtlich der genauen Ausgestaltung des KID im Sinne der Abs. 1 bis 3 ist die Verordnung (EU) Nr. 583/2010 maßgeblich.
 
 ## § 136
@@ -2017,12 +2099,21 @@ Die FMA kann bei der Übermittlung der Informationen darauf hinweisen und im Fal
 (2) Ergibt sich für die FMA bei der Wahrnehmung ihrer Aufgaben der Verdacht, dass eine Transaktion der Geldwäscherei oder der Terrorismusfinanzierung dient, so hat sie die Geldwäschemeldestelle (§ 4 Abs. 2 des Bundeskriminalamt-Gesetzes, BGBl. I Nr. 22/2002) hievon unverzüglich in Kenntnis zu setzen. § 41 Abs. 6 BWG ist anzuwenden.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40155681","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 150","id":"NOR40173473","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
 
 **Veröffentlichungen**
-§ 150. (1) Die FMA kann zur Abwendung einer Gefahr für die finanziellen Belange der Anteilinhaber eines OGAW gemäß § 50 oder der Kunden einer Verwaltungsgesellschaft gemäß § 5 Abs. 1 im Zusammenhang mit deren Tätigkeit von ihr getroffene Maßnahmen nach § 148 Abs. 1, 2 und 5 durch Kundmachung im Internet, Abdruck im „Amtsblatt zur Wiener Zeitung“ oder in einer Zeitung mit Verbreitung im gesamten Bundesgebiet oder durch Aushang an geeigneter Stelle in den Geschäftsräumlichkeiten der Verwaltungsgesellschaft (§ 5) bekannt machen. Veröffentlichungen von Maßnahmen oder Sanktionen dürfen jedoch nur vorgenommen werden, wenn dies nach Art und Schwere des Verstoßes zur Information der Öffentlichkeit erforderlich ist, die Stabilität der Finanzmärkte nicht ernstlich gefährdet ist, nicht nachteilig für die Interessen der Anleger ist und im Hinblick auf mögliche Nachteile des Betroffenen verhältnismäßig ist. Diese Veröffentlichungsmaßnahmen können auch kumulativ getroffen werden. Die FMA kann weiters jede Maßnahme oder Sanktion wegen einer Verletzung dieses Bundesgesetzes, des BWG, der Verordnung (EU) Nr. 575/2013 oder auf Grund dieses Bundesgesetzes oder des BWG ergangener Verordnungen oder von zur Richtlinie 2009/65/EG erlassenen EU-Verordnungen bekannt machen, sofern eine solche Bekanntgabe die Stabilität der Finanzmärkte nicht ernstlich gefährdet, nachteilig für die Interessen der Anleger wäre oder den Beteiligten keinen unverhältnismäßig hohen Schaden zufügt. Diese Veröffentlichungsmaßnahmen können auch kumulativ getroffen werden.
-(2) Die FMA kann durch Kundmachung im Internet, Abdruck im „Amtsblatt zur Wiener Zeitung“ oder in einer Zeitung mit Verbreitung im gesamten Bundesgebiet die Öffentlichkeit informieren, dass eine namentlich genannte natürliche oder juristische Person (Person) zur Ausgabe von OGAW-Anteilen (§ 50 Abs. 1), zur Verwaltung von Investmentfonds (§ 1 Abs. 1 Z 13 BWG in Verbindung mit § 5 Abs. 2 Z 1 und 2 dieses Bundesgesetzes) oder zur Anlageberatung oder Verwahrung (§ 5 Abs. 2 Z 4) nicht berechtigt ist, sofern diese Person dazu Anlass gegeben hat und eine Information der Öffentlichkeit nach Art und Schwere des Verstoßes erforderlich ist, die Stabilität der Finanzmärkte nicht ernstlich gefährdet ist, nicht nachteilig für die Interessen der Anleger ist und im Hinblick auf mögliche Nachteile des Betroffenen verhältnismäßig ist. Diese Veröffentlichungsmaßnahmen können auch kumulativ getroffen werden. Diese Person muss in der Veröffentlichung eindeutig identifizierbar sein; zu diesem Zweck können, soweit der FMA bekannt, auch Geschäftsanschrift oder Wohnanschrift und Firmenbuchnummer, Internetadresse, Telefonnummer und Telefaxnummer angegeben werden.
-(3) Der von der Veröffentlichung Betroffene kann eine Überprüfung der Rechtmäßigkeit der Veröffentlichung gemäß Abs. 1 oder 2 in einem bescheidmäßig zu erledigenden Verfahren bei der FMA beantragen. Die FMA hat diesfalls die Einleitung eines solchen Verfahrens in gleicher Weise bekannt zu machen. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Veröffentlichung festgestellt, so hat die FMA die Veröffentlichung richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen. Wird einer Beschwerde gegen einen Bescheid, der gemäß Abs. 1 bekannt gemacht worden ist, in einem Verfahren vor den Gerichtshöfen öffentlichen Rechts aufschiebende Wirkung zuerkannt, so hat die FMA dies in gleicher Weise bekannt zu machen. Die Veröffentlichung ist richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen, wenn der Bescheid aufgehoben wird.
+§ 150. (1) Soferne es sich nicht um Maßnahmen mit Ermittlungscharakter handelt, hat die FMA rechtskräftig angeordnete Maßnahmen nach § 148 Abs. 1, 2 und 5 mitsamt der Identität der betroffenen Personen und den Informationen zu Art und Charakter des zu Grunde liegenden Verstoßes umgehend im Internet bekannt zu machen, nachdem die betreffende Person über die Entscheidung, mit der die Maßnahme verhängt wurde, unterrichtet wurde. Die Veröffentlichung ist auch um jede gerichtliche dem Grunde nach bestätigende Entscheidung zu ergänzen.
+(2) Rechtskräftig verhängte Geldstrafen wegen Verstößen gemäß § 190 und § 190a sind von der FMA mitsamt der Identität der sanktionierten Person und den Informationen zu Art und Charakter des zu Grunde liegenden Verstoßes umgehend im Internet bekannt zu machen, nachdem die betreffende Person über die Entscheidung, mit der die Sanktion verhängt wurde, unterrichtet wurde. Die Veröffentlichung ist auch um jede gerichtliche dem Grunde nach bestätigende Entscheidung zu ergänzen.
+(3) Ist die FMA nach einer fallbezogenen Bewertung der Verhältnismäßigkeit der Bekanntmachung der betreffenden Angaben zu der Ansicht gelangt, dass die Bekanntmachung der Identität der juristischen Personen oder der personenbezogenen Daten der natürlichen Personen unverhältnismäßig wäre, oder würde die Bekanntmachung die Stabilität der Finanzmärkte oder laufende Ermittlungen gefährden, so kann die FMA
+- 1. die Entscheidung, mit der die Sanktion oder Maßnahme verhängt wird, erst dann bekanntmachen, wenn die Gründe für ihre Nichtbekanntmachung weggefallen sind; oder
+- 2. die Entscheidung, mit der die Sanktion oder Maßnahme verhängt wird, im Einklang mit dem nationalen Recht in anonymisierter Form bekanntmachen, wenn diese anonymisierte Bekanntmachung einen wirksamen Schutz der personenbezogenen Daten gewährleistet; oder
+- 3. davon absehen, die Entscheidung, mit der die Sanktion oder Maßnahme verhängt wird, bekanntzumachen, wenn die Möglichkeiten nach Z 1 oder 2 ihrer Ansicht nach nicht ausreichen, um zu gewährleisten, dass
+  - a) die Stabilität der Finanzmärkte nicht gefährdet wird oder
+  - b) bei Maßnahmen, die als geringfügig angesehen werden, bei einer Bekanntmachung solcher Entscheidungen die Verhältnismäßigkeit gewahrt ist.
+Wird entschieden, eine Sanktion oder eine Maßnahme in anonymisierter Form bekanntzumachen, kann die Bekanntmachung der einschlägigen Angaben um einen angemessenen Zeitraum aufgeschoben werden, wenn davon auszugehen ist, dass die Gründe für eine anonymisierte Bekanntmachung im Laufe dieses Zeitraums wegfallen werden.
+(4) Die FMA kann durch Kundmachung im Internet, Abdruck im „Amtsblatt zur Wiener Zeitung“ oder in einer Zeitung mit Verbreitung im gesamten Bundesgebiet die Öffentlichkeit informieren, dass eine namentlich genannte natürliche oder juristische Person (Person) zur Ausgabe von OGAW-Anteilen (§ 50 Abs. 1), zur Verwaltung von Investmentfonds (§ 1 Abs. 1 Z 13 BWG in Verbindung mit § 5 Abs. 2 Z 1 und 2 dieses Bundesgesetzes) oder zur Anlageberatung oder Verwahrung (§ 5 Abs. 2 Z 4) nicht berechtigt ist, sofern diese Person dazu Anlass gegeben hat und eine Information der Öffentlichkeit nach Art und Schwere des Verstoßes erforderlich ist, die Stabilität der Finanzmärkte nicht ernstlich gefährdet ist, nicht nachteilig für die Interessen der Anleger ist und im Hinblick auf mögliche Nachteile des Betroffenen verhältnismäßig ist. Diese Veröffentlichungsmaßnahmen können auch kumulativ getroffen werden. Diese Person muss in der Veröffentlichung eindeutig identifizierbar sein; zu diesem Zweck können, soweit der FMA bekannt, auch Geschäftsanschrift oder Wohnanschrift und Firmenbuchnummer, Internetadresse, Telefonnummer und Telefaxnummer angegeben werden.
+(5) Der von einer Veröffentlichung Betroffene kann eine Überprüfung der Rechtmäßigkeit der Veröffentlichung gemäß Abs. 1, 2, 3 oder 4 in einem bescheidmäßig zu erledigenden Verfahren bei der FMA beantragen. Die FMA hat in diesem Falle die Einleitung eines solchen Verfahrens in gleicher Weise bekannt zu machen. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Veröffentlichung festgestellt, so hat die FMA die Veröffentlichung richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen. Wird einem Rechtsmittel gegen eine Maßnahme oder Sanktion, die gemäß Abs. 1, 2, 3 oder 4 bekannt gemacht worden ist, in einem Verfahren vor den Gerichtshöfen öffentlichen Rechts aufschiebende Wirkung zuerkannt, so hat die FMA dies in gleicher Weise bekannt zu machen. Die Veröffentlichung ist richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen, wenn die Maßnahme oder Sanktion aufgehoben wird.
+(6) Ist eine Veröffentlichung gemäß Abs. 1, 2 oder 3 nicht aufgrund einer Entscheidung gemäß Abs. 5 zu widerrufen oder aus dem Internetauftritt zu entfernen, so ist sie für mindestens fünf Jahre aufrecht zu erhalten. Dabei ist die Veröffentlichung personenbezogener Daten jedoch nur so lange aufrecht zu erhalten, so lange nicht eines der Kriterien gemäß Abs. 3 erster Satz erfüllt werden würde.
 
 ## § 151
 <!-- {"label":"§ 151","id":"NOR40173474","since":"2015-09-01","amended_by":"BGBl. I Nr. 115/2015"} -->
@@ -2224,7 +2315,7 @@ Die Informationen gemäß Z 2 sind auch dem ESRB im Einklang mit Art. 15 der Ver
 (2) Im Falle des Erwerbes von Anteilscheinen durch eine natürliche Person beträgt die Mindestinvestitionssumme 250 000 Euro. Als ein solcher Anteilinhaber gilt auch eine Gruppe von Anteilinhabern, sofern sämtliche Rechte dieser Anteilinhaber im Verhältnis zur Verwaltungsgesellschaft einheitlich durch einen gemeinsamen Vertreter ausgeübt werden. Die Mindestinvestitionssumme muss von jeder natürlichen Person in einer Gruppe von Anteilinhabern erreicht werden. Die Fondsbestimmungen haben eine Regelung darüber zu enthalten, dass eine Übertragung der Anteilscheine von den Anteilinhabern nur mit Zustimmung der Verwaltungsgesellschaft erfolgen darf. Spezialfonds sind keine OGAWs gemäß Art. 1 Abs. 2 der Richtlinie 2009/65/EG. Bei Spezialfonds genügen die Verwaltungsgesellschaften den Veröffentlichungspflichten nach diesem Bundesgesetz dadurch, dass sie alle Anteilinhaber jeweils nachweislich schriftlich oder auf eine andere mit den jeweiligen Anteilinhabern ausgehandelte Art informieren.
 
 ## § 164
-<!-- {"label":"§ 164","id":"NOR40130913","since":"2011-09-01"} -->
+<!-- {"label":"§ 164","id":"NOR40173475","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
 
 **Anwendbare Bestimmungen**
 § 164. (1) Ein Spezialfonds darf nur von einer Verwaltungsgesellschaft gemäß § 5 Abs. 1 verwaltet werden. Die Bestimmungen des 2. Teiles 1. Hauptstück 1. und 2. Abschnitt sind dabei anzuwenden, wobei § 28 Abs. 1 Z 1 bis 8 und Z 10 sowie Abs. 2 mit der Maßgabe anzuwenden ist, dass von der Anwendung des Abs. 1 Z 3 und 5 abgesehen werden kann, sofern dazu ein schriftlicher Auftrag der Anleger vorliegt.
@@ -2238,7 +2329,7 @@ Die Informationen gemäß Z 2 sind auch dem ESRB im Einklang mit Art. 15 der Ver
 - 6. §§ 58 bis 60 sowie 61 und 62 finden mit der Maßgabe Anwendung, dass die Übertragung der Verwaltung auf eine andere Verwaltungsgesellschaft nicht der Bewilligung der FMA, sondern der unverzüglichen Anzeige an die FMA bedarf;
 - 7. § 65 findet mit der Maßgabe Anwendung, dass im Fall eines Vertriebes von Spezialfonds im Ausland die jeweils zuständige Aufsichtsbehörde sowie die Anteilinhaber über die erfolgte Abspaltung zu informieren sind.
 - 8. Spezialfonds können auch in der Form von „Anderen Sondervermögen“ aufgelegt werden. §§ 166, 167 Abs. 2 Z 1, Abs. 3 bis 5 sowie Abs. 7 und 8 sind anwendbar.“
-(4) Die Bestimmungen der §§ 66 bis 83 finden mit der Maßgabe Anwendung, dass die in den §§ 66 Abs. 2, 67 Abs. 4, 71 Abs. 1, 74 Abs. 1, 3 bis 7, 76 Abs. 1 und 2, 77 Abs. 1 und 2, 78 Abs. 2 festgelegten Anlagegrenzen um 100 vH überschritten werden können, wenn dies die Fondsbestimmungen ausdrücklich vorsehen und § 84 mit der Maßgabe, dass die Grenze von 30 vH für Spezialfonds nicht anwendbar ist, wenn der Anteilinhaber ein Kreditinstitut im Sinne des § 1 Abs. 1 BWG ist oder die Anteilinhaber Kreditinstitute im Sinne des § 1 Abs. 1 BWG sind und der Entleiher die verliehenen Wertpapiere als Sicherheiten im Rahmen von Refinanzierungsgeschäften mit der Europäischen Zentralbank, mit einer Zentralbank eines Mitgliedstaates des EWR, der Schweizerischen Nationalbank oder mit der US Federal Reserve, welche er für den Anteilinhaber abschließt, einsetzt und alle Anteilinhaber ausdrücklich zustimmen.
+(4) Die Bestimmungen der §§ 66 bis 83 finden mit der Maßgabe Anwendung, dass die in den §§ 66 Abs. 2, 67 Abs. 4, 71 Abs. 1, 74 Abs. 1, 3 bis 7, 76 Abs. 1 und 2, 77 Abs. 1 und 2, 78 Abs. 2 festgelegten Anlagegrenzen um 100 vH überschritten werden können, wenn dies die Fondsbestimmungen ausdrücklich vorsehen und § 84 mit der Maßgabe, dass die Grenze von 30 vH für Spezialfonds nicht anwendbar ist, wenn der Anteilinhaber ein Kreditinstitut im Sinne des § 1 Abs. 1 BWG ist oder die Anteilinhaber Kreditinstitute im Sinne des § 1 Abs. 1 BWG sind und der Entleiher die verliehenen Wertpapiere als Sicherheiten im Rahmen von Refinanzierungsgeschäften mit der Europäischen Zentralbank, mit einer Zentralbank eines Mitgliedstaates des EWR, der Schweizerischen Nationalbank oder mit der US Federal Reserve, welche er für den Anteilinhaber abschließt, einsetzt und alle Anteilinhaber ausdrücklich zustimmen. In Bezug auf solche Wertpapierleihgeschäfte findet § 42 Abs. 5 mit der Maßgabe Anwendung, dass der Verkehrswert der im Rahmen eines Wertpapierleihgeschäfts gemäß § 84 übertragenen Sicherheiten auch niedriger sein kann als der Verkehrswert der wiederverwendeten Vermögenswerte.
 (5) Die Bestimmungen über Master-Feeder-Strukturen (§§ 93 bis 113) finden mit der Maßgabe Anwendung, dass anstelle des Wortteiles „OGAW“ der Wortteil „Spezialfonds“ tritt und die Pflicht zur Bewilligung der FMA in den §§ 95, 101 bis 106 entfällt; stattdessen haben die Anteilinhaber zuvor nachweislich zuzustimmen und muss die Verwaltungsgesellschaft dies der FMA unverzüglich vor Wirksamwerden der Änderung anzeigen. Die Zustimmung der Anteilinhaber ist für die Wirksamkeit der Maßnahmen erforderlich.
 (6) Die Bestimmungen der §§ 114 bis 127 sind mit der Maßgabe anzuwenden, dass grenzüberschreitende Verschmelzungen nicht zulässig sind und die Verschmelzung eines Spezialfonds mit einem anderen Kapitalanlagefonds, der kein Spezialfonds ist, nicht zulässig ist. Weiters entfällt für Spezialfonds das Erfordernis der Bewilligung durch die FMA; stattdessen sind die Anteilinhaber nachweislich zu informieren. Die Information der Anteilinhaber ist für die Wirksamkeit der Verschmelzung erforderlich.
 (7) Die Bestimmungen der §§ 128, 132, 133, 137 und 138 sind mit der Maßgabe anzuwenden, dass die Bestimmungen betreffend Prospekt und KID keine Anwendung finden.
@@ -2412,7 +2503,7 @@ durch Verordnung näher zu regeln.
 (2) Abs. 1 gilt nicht für Veranlagungsgemeinschaften in Immobilien im Sinne des § 42 des Immobilien-Investmentfondsgesetzes.
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR40153840","since":"2013-07-22","amended_by":"BGBl. I Nr. 135/2013"} -->
+<!-- {"label":"§ 189","id":"NOR40173478","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
 
 **5. Teil**
 **Strafbestimmungen, Übergangs- und Schlussbestimmungen**
@@ -2420,8 +2511,7 @@ durch Verordnung näher zu regeln.
 **Strafbestimmungen**
 **Gerichtliche Strafen**
 § 189. (1) Wer im Zusammenhang mit einem öffentlichen Angebot von ausländischen Investmentfondsanteilen solche Anteile im Inland anbietet, obwohl
-- 1. (Anm.: aufgehoben durch BGBl. I Nr. 135/2013)
-- 2. (Anm.: aufgehoben durch BGBl. I Nr. 135/2013)
+(Anm.: Z 1 und 2 aufgehoben durch BGBl. I Nr. 135/2013)
 - 3. die FMA die Aufnahme des Vertriebes untersagt hat, oder
 - 4. die FMA den weiteren Vertrieb untersagt hat, oder
 wer im Zusammenhang mit einem öffentlichen Angebot von inländischen Investmentfondsanteilen solche Anteile im Inland anbietet, obwohl der in Österreich aufgelegte Fonds nicht gemäß § 50 oder § 95 von der FMA bewilligt worden ist,
@@ -2429,23 +2519,24 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 (2) Ebenso ist zu bestrafen, wer in einem veröffentlichten Prospekt oder in einem Kundeninformationsdokument eines in- oder ausländischen Investmentfonds oder in einer einen solchen Prospekt ändernden oder ergänzenden Angabe oder in einem Rechenschafts- oder Halbjahresbericht eines in- oder ausländischen Investmentfonds oder im Rahmen der Information gemäß § 120 über erhebliche Umstände unrichtige vorteilhafte Angaben macht oder nachteilige Tatsachen verschweigt.
 (3) Nach Abs. 1 ist nicht zu bestrafen, wer freiwillig, bevor die für den Erwerb erforderliche Leistung erbracht worden ist, den Erwerb der Fondsanteile verhindert. Der Täter ist auch dann nicht zu bestrafen, wenn die Leistung ohne sein Zutun nicht erbracht wird, er sich jedoch in Unkenntnis dessen freiwillig und ernsthaft bemüht, sie zu verhindern.
 (4) Die Strafbarkeit nach Abs. 2 wird unter den Voraussetzungen des § 167 StGB durch tätige Reue aufgehoben, sofern sich die Schadensgutmachung auf die gesamte für den Erwerb erforderliche Leistung einschließlich der damit verbundenen Nebenkosten bezieht.
-(5) Die FMA ist von der Einleitung und der Beendigung eines gerichtlichen Strafverfahrens nach Abs. 1 oder 2 zu verständigen.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 115/2015)
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR40155683","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 190","id":"NOR40173479","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
 
 **Verwaltungsstrafen**
-§ 190. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen, wer
+§ 190. (1) Wer
 - 1. in einem veröffentlichten Prospekt oder in einem Kundeninformationsdokument eines Investmentfonds oder in einer einen solchen Prospekt ändernden oder ergänzenden Angabe oder in einem Rechenschafts- oder Halbjahresbericht eines Investmentfonds oder im Rahmen der Information gemäß § 120 über erhebliche Umstände unrichtige vorteilhafte Angaben macht oder die Angabe nachteiliger Tatsachen unterlässt;
 - 2. sonst gegen die Vorschrift des § 129 verstößt;
 - 3. entgegen § 128 ohne einen veröffentlichten Prospekt oder ein verfügbares KID für einen OGAW wirbt,
 - 4. in der Werbung für einen OGAW die in § 128 genannte Inhalte unterlässt;
-- 5. sonst gegen die §§ 132, 133, 136, 138, 140, 141 oder 142 dieses Bundesgesetzes oder gegen die Art. 3 bis 5 oder 7 bis 36 oder 38 der Verordnung (EU) Nr. 583/2010 oder gegen Art. 1 der Verordnung (EU) Nr. 584/2010 verstößt;
-- 6. ohne hiezu berechtigt zu sein, die Bezeichnungen „Kapitalanlagegesellschaft“, „Kapitalanlagefonds“, „Investmentfondsgesellschaft“, „Investmentfonds“, „Miteigentumsfonds“, „Wertpapierfonds“, „Aktienfonds“, „Obligationenfonds“, „Investmentanteilscheine“, „Investmentzertifikate“, „Pensionsinvestmentfonds“, „Spezialfonds“, „Indexfonds“, „Anleihefonds“, „Rentenfonds“, „Dachfonds“, „thesaurierende Kapitalanlagefonds“, „Geldmarktfonds“, „Geldmarktfonds mit kurzer Laufzeitstruktur“, „OGAW-ETF“, „UCITS-ETF“, „ETF“, „Exchange-Traded-Fund“, den Zusatz „mündelsicher“ oder gleichbedeutende Bezeichnungen oder Abkürzungen von solchen Bezeichnungen entgegen § 130 führt.
-(2) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen, wer als Verantwortlicher (§ 9 VStG) einer Kapitalanlagegesellschaft oder einer Verwaltungsgesellschaft,
+- 5. sonst gegen die §§ 132, 133, 136, 138, 139, 140, 141 oder 142 dieses Bundesgesetzes oder gegen die Art. 3 bis 5 oder 7 bis 36 oder 38 der Verordnung (EU) Nr. 583/2010 oder gegen Art. 1 der Verordnung (EU) Nr. 584/2010 verstößt;
+- 6. ohne hiezu berechtigt zu sein, die Bezeichnungen „Kapitalanlagegesellschaft“, „Kapitalanlagefonds“, „Investmentfondsgesellschaft“, „Investmentfonds“, „Miteigentumsfonds“, „Wertpapierfonds“, „Aktienfonds“, „Obligationenfonds“, „Investmentanteilscheine“, „Investmentzertifikate“, „Pensionsinvestmentfonds“, „Spezialfonds“, „Indexfonds“, „Anleihefonds“, „Rentenfonds“, „Dachfonds“, „thesaurierende Kapitalanlagefonds“, „Geldmarktfonds“, „Geldmarktfonds mit kurzer Laufzeitstruktur“, „OGAW-ETF“, „UCITS-ETF“, „ETF“, „Exchange-Traded-Fund“, den Zusatz „mündelsicher“ oder gleichbedeutende Bezeichnungen oder Abkürzungen von solchen Bezeichnungen entgegen § 130 führt,
+begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen.
+(2) Wer als Verantwortlicher (§ 9 VStG) einer Kapitalanlagegesellschaft oder einer Verwaltungsgesellschaft,
 - 1. die Anzeigepflichten gemäß §§ 37, 113 Abs. 1, 125 Abs. 3, 137 oder 151 verletzt;
 - 2. die Meldepflichten gemäß §§ 152 oder 153 verletzt;
-- 3. die Pflichten gemäß §§ 10 bis 35, 39 Abs. 1, 41 Abs. 4, 42 oder 45 verletzt;
+- 3. die Pflichten gemäß §§ 10 bis 35, 39 Abs. 1, 42 oder 45 verletzt;
 - 4. die §§ 46 Abs. 2 und 3, 47 Abs. 1 und 2, 49, 52, 53 Abs. 4, 57, 59, 60 Abs. 1 oder 2, 61, 63 oder 65 verletzt;
 - 5. die Rücknahme oder Auszahlung von Anteilen gemäß § 55 ohne Vorliegen außergewöhnlicher Gründe im Sinne des § 56 Abs. 1 aussetzt oder die Pflicht zur Information der Anleger oder der Behörden in anderen Mitgliedstaaten gemäß § 56 Abs. 2 verletzt;
 - 6. die Veranlagungsbestimmungen der §§ 66 bis 84 oder die Bestimmungen über das Risikomanagement der §§ 85 bis 92 verletzt;
@@ -2455,36 +2546,95 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 - 10. die Bestimmungen der §§ 168 bis 174 verletzt;
 - 11. im Rahmen der Erbringung der Dienstleistungen gemäß § 5 Abs. 2 Z 3 und 4 die §§ 17 bis 26 und 29 bis 57 sowie 58 Abs. 4, 60 Abs. 3 oder 4 oder §§ 73 oder 74 WAG 2007 verletzt;
 - 12. gegen die von der FMA bewilligten Fondsbestimmungen verstößt;
-- 13. gegen eine gemäß diesem Bundesgesetz von der FMA erlassene Verordnung verstößt.
-(3) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen, wer als Verantwortlicher (§ 9 VStG) einer Verwaltungsgesellschaft aus einem anderen Mitgliedstaat gemäß § 36
+- 13. gegen eine gemäß diesem Bundesgesetz von der FMA erlassene Verordnung verstößt,
+begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen.
+(2a) Wer als Verantwortlicher (§ 9 VStG) einer Kapitalanlagegesellschaft oder einer Verwaltungsgesellschaft die Konzessionserteilung nach § 5 Abs. 1 durch unrichtige Angaben oder durch täuschende Handlungen herbeigeführt oder anderweitig erschlichen hat, begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu fünf Millionen Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
+(3) Wer als Verantwortlicher (§ 9 VStG) einer Verwaltungsgesellschaft aus einem anderen Mitgliedstaat gemäß § 36
 - 1. im Rahmen der Tätigkeit der kollektiven Portfolioverwaltung die §§ 10 bis 28 oder 36 Abs. 1 bis 6 und 9 verletzt;
 - 2. im Rahmen der kollektiven Portfolioverwaltung die §§ 46 Abs. 2 und 3, 47 Abs. 1 und 2, 49, 52, 53 Abs. 4, 57, 59, 60, 61, 63 Abs. 1 bis 3 oder 65 verletzt;
 - 3. die Rücknahme oder Auszahlung von Anteilen gemäß § 55 ohne Vorliegen außergewöhnlicher Gründe im Sinne des § 56 Abs. 1 aussetzt oder die Pflicht zur Information der Anleger oder der Behörden in anderen Mitgliedstaaten gemäß § 56 Abs. 2 verletzt;
 - 4. im Rahmen der Tätigkeit der kollektiven Portfolioverwaltung die Veranlagungsbestimmungen der §§ 66 bis 92 verletzt;
-- 5. im Rahmen der Tätigkeit der kollektiven Portfolioverwaltung gegen die §§ 96 bis 106, 107 Abs. 2, 111, 112, 113 Abs. 2 und 3 verstößt.
-- 6. im Rahmen der Erbringung der Dienstleistungen gemäß § 5 Abs. 2 Z 3 und 4 die §§ 17 bis 26 und 29 bis 57 sowie 58 Abs. 4, 60 Abs. 3 oder 4 oder §§ 73 oder 74 WAG 2007 verletzt.
-(4) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen, wer als Verantwortlicher (§ 9 VStG) einer Zweigstelle einer Verwaltungsgesellschaft aus einem anderen Mitgliedstaat gemäß § 36
+- 5. im Rahmen der Tätigkeit der kollektiven Portfolioverwaltung gegen die §§ 96 bis 106, 107 Abs. 2, 111, 112, 113 Abs. 2 und 3 verstößt;
+- 6. im Rahmen der Erbringung der Dienstleistungen gemäß § 5 Abs. 2 Z 3 und 4 die §§ 17 bis 26 und 29 bis 57 sowie 58 Abs. 4, 60 Abs. 3 oder 4 oder §§ 73 oder 74 WAG 2007 verletzt,
+begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen.
+(4) Wer als Verantwortlicher (§ 9 VStG) einer Zweigstelle einer Verwaltungsgesellschaft aus einem anderen Mitgliedstaat gemäß § 36
 - 1. im Rahmen der Tätigkeit der kollektiven Portfolioverwaltung die §§ 10 bis 35 oder 36 Abs. 1 bis 6 und 9 verletzt;
 - 2. die §§ 46 Abs. 2 und 3, 47 Abs. 1 und 2, 49, 52, 53 Abs. 4, 57, 59, 60, 61, 63 Abs. 1 bis 3 oder 65 verletzt;
 - 3. die Rücknahme oder Auszahlung von Anteilen gemäß § 55 ohne Vorliegen außergewöhnlicher Gründe im Sinne des § 56 Abs. 1 aussetzt oder die Pflicht zur Information der Anleger oder der Behörden in anderen Mitgliedstaaten gemäß § 56 Abs. 2 verletzt;
 - 4. im Rahmen der Tätigkeit der kollektiven Portfolioverwaltung die Veranlagungsbestimmungen der §§ 66 bis 92 verletzt;
 - 5. im Rahmen der Tätigkeit der kollektiven Portfolioverwaltung gegen die §§ 96 bis 106, 107 Abs. 2, 111, 112, 113 Abs. 2 und 3 verstößt;
-- 6. im Rahmen der Erbringung der Dienstleistungen gemäß § 5 Abs. 2 Z 3 und 4 die §§ 17 bis 26 und 29 bis 57 sowie 58 Abs. 4, 60 Abs. 3 oder 4 oder §§ 73 oder 74 WAG 2007 verletzt.
-(5) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen, wer als Verantwortlicher (§ 9 VStG) einer Depotbank
-- 1. gegen die §§ 39 Abs. 2, 40 Abs. 2 bis 4, 41 Abs. 3 und 4, 42, 44, 45 verstößt,
-- 2. sofern der Depotbank die entsprechenden Aufgaben gemäß § 5 Abs. 5 übertragen worden sind, die §§ 12, 13, 20, 21 Abs. 6, 31, 57, 63, 64 verletzt,
-- 3. gegen § 107 Abs. 1, 3, 4 oder 5 oder § 108 verstößt, oder
-- 4. wider besseres Wissen die Ordnungsmäßigkeit gemäß § 118 bestätigt;
-(6) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen, wer als Abschlussprüfer eines OGAW,
+- 6. im Rahmen der Erbringung der Dienstleistungen gemäß § 5 Abs. 2 Z 3 und 4 die §§ 17 bis 26 und 29 bis 57 sowie 58 Abs. 4, 60 Abs. 3 oder 4 oder §§ 73 oder 74 WAG 2007 verletzt,
+begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen.
+(5) Wer als Verantwortlicher (§ 9 VStG) einer Depotbank
+- 1. gegen die §§ 39 Abs. 2, 40 Abs. 2 bis 4, 41 Abs. 3, 42, 42a, 44, 45 verstößt,
+- 2. gegen § 107 Abs. 1, 3, 4 oder 5 oder § 108 verstößt, oder
+- 3. wider besseres Wissen die Ordnungsmäßigkeit gemäß § 118 bestätigt,
+begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen.
+(6) Wer als Abschlussprüfer eines OGAW,
 - 1. gegen die §§ 109 oder 110 verstößt; oder
-- 2. wider besseres Wissen eine Bestätigung gemäß § 119 Abs. 1 vornimmt.
-(7) Bei Verletzung einer Verpflichtung gemäß § 151 Z 1 hinsichtlich Satzungsänderungen, Z 4, Z 7 und Z 9 hat die FMA von der Einleitung und Durchführung eines Verwaltungsstrafverfahrens abzusehen, wenn die nicht ordnungsgemäß erstattete Anzeige nachgeholt wurde, bevor die FMA Kenntnis von dieser Übertretung erlangt hat.
+- 2. wider besseres Wissen eine Bestätigung gemäß § 119 Abs. 1 vornimmt,
+begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen.
+(7) Bei Verletzung einer Verpflichtung gemäß § 151 Z 1 hinsichtlich Satzungsänderungen, Z 4, Z 7, Z 9 und Z 13 hinsichtlich der Beendigung der Übertragung hat die FMA von der Einleitung und Durchführung eines Verwaltungsstrafverfahrens abzusehen, wenn die nicht ordnungsgemäß erstattete Anzeige nachgeholt wurde, bevor die FMA Kenntnis von dieser Übertretung erlangt hat.
+
+## § 190a
+<!-- {"label":"§ 190a","id":"NOR40173492","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
+
+**Strafbestimmungen betreffend juristische Personen**
+§ 190a. (1) Die FMA kann Geldstrafen gegen juristische Personen verhängen, wenn Personen, die entweder allein oder als Teil eines Organs der juristischen Person gehandelt haben und eine Führungsposition innerhalb der juristischen Person aufgrund
+- 1. der Befugnis zur Vertretung der juristischen Person,
+- 2. der Befugnis, Entscheidungen im Namen der juristischen Person zu treffen, oder
+- 3. einer Kontrollbefugnis innerhalb der juristischen Person
+innehaben, gegen die in § 190 Abs. 1, 2, 2a, 3, 4, jedoch jeweils nicht im Hinblick auf § 14, und § 190 Abs. 5 angeführten Verpflichtungen verstoßen haben.
+(2) Juristische Personen können wegen Verstößen gegen die in § 190 Abs. 1, 2, 2a, 3, 4, jedoch jeweils nicht im Hinblick auf § 14, und § 190 Abs. 5 angeführten Pflichten auch verantwortlich gemacht werden, wenn mangelnde Überwachung oder Kontrolle durch eine in Abs. 1 genannte Person die Begehung dieser Verstöße durch eine für die juristische Person tätige Person ermöglicht hat.
+(3) Die Geldstrafe gemäß Abs. 1 und 2 beträgt bis zu 5 vH des jährlichen Gesamtnettoumsatzes, bei einem Verstoß gemäß § 190 Abs. 2a jedoch bis zu 10 vH des jährlichen Gesamtnettoumsatzes oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt.
+(4) Der jährliche Gesamtnettoumsatz ist bei Verwaltungsgesellschaften der Gesamtbetrag aller in Z 1 bis 7 der Anlage 2 zu § 43 BWG angeführten Erträge abzüglich der dort angeführten Aufwendungen; handelt es sich bei dem Unternehmen um eine Tochtergesellschaft, ist auf den jährlichen Gesamtnettoumsatz abzustellen, der im vorangegangenen Geschäftsjahr im konsolidierten Abschluss der Muttergesellschaft an der Spitze der Gruppe ausgewiesen ist. Bei sonstigen juristischen Personen ist der jährliche Gesamtumsatz maßgeblich. Soweit die FMA die Grundlagen für den Gesamtumsatz nicht ermitteln oder berechnen kann, hat sie diese zu schätzen. Dabei sind alle Umstände zu berücksichtigen, die für die Schätzung von Bedeutung sind.
+(5) Die FMA kann von der Bestrafung eines Verantwortlichen gemäß § 9 VStG absehen, wenn für denselben Verstoß bereits eine Verwaltungsstrafe gegen die juristische Person verhängt wird und keine besonderen Umstände vorliegen, die einem Absehen von der Bestrafung entgegenstehen.
+
+## § 190b
+<!-- {"label":"§ 190b","id":"NOR40173493","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
+
+**Wirksame Ahndung von Gesetzesverstößen**
+§ 190b. Die FMA hat bei der Festsetzung der Art der Sanktion oder Maßnahme wegen Verstößen gegen die Bestimmungen dieses Bundesgesetzes oder gegen auf Grund dieses Bundesgesetzes erlassene Verordnungen oder Bescheide sowie bei der Bemessung der Höhe einer Geldstrafe, soweit angemessen, insbesondere folgende Umstände zu berücksichtigen:
+- 1. Die Schwere und Dauer des Verstoßes;
+- 2. den Grad der Verantwortung der verantwortlichen natürlichen oder juristischen Person;
+- 3. die Finanzkraft der verantwortlichen natürlichen oder juristischen Person, wie sie sich beispielweise aus dem Gesamtumsatz der verantwortlichen juristischen Person oder den Jahreseinkünften der verantwortlichen natürlichen Person ablesen lässt;
+- 4. die Höhe der von der verantwortlichen natürlichen oder juristischen Person erzielten Gewinne oder verhinderten Verluste, sofern diese sich beziffern lassen;
+- 5. den Schaden, der Dritten durch den Verstoß zugefügt wurde, sofern sich dieser beziffern lässt;
+- 6. den Schaden, der dem Funktionieren der Märkte oder der Wirtschaft allgemein zugefügt wurde, sofern sich dieser beziffern lässt;
+- 7. die Bereitschaft der verantwortlichen natürlichen oder juristischen Person zu Zusammenarbeit mit der zuständigen Behörde;
+- 8. frühere Verstöße der verantwortlichen natürlichen oder juristischen Person sowie
+- 9. nach dem Verstoß getroffene Maßnahmen der für den Verstoß verantwortlichen natürlichen oder juristischen Person zur Verhinderung einer Wiederholung dieses Verstoßes.
+Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
+
+## § 190c
+<!-- {"label":"§ 190c","id":"NOR40173494","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
+
+**Verwendung von eingenommenen Geldstrafen**
+§ 190c. Die von der FMA gemäß § 190 Abs. 2a und § 190a verhängten Geldstrafen fließen dem Bund zu.
+
+## § 190d
+<!-- {"label":"§ 190d","id":"NOR40173495","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
+
+**Meldungen an ESMA**
+§ 190d. (1) Die FMA hat jährlich eine Zusammenfassung aller Sanktionen wegen Verstößen gemäß § 190 und § 190a und aller angeordneten Maßnahmen gemäß § 148 Abs. 1, 2 und 5 an ESMA zu melden.
+(2) Die FMA hat jede gemäß § 150 veröffentlichte verwaltungsrechtliche Sanktion und Maßnahme an ESMA zu melden. Die FMA hat ebenso jede verwaltungsrechtliche Sanktion, die zwar verhängt, gemäß § 150 Abs. 3 Z 3 jedoch nicht bekanntgegeben wurde, sowie alle Rechtsmittel im Zusammenhang mit diesen Sanktionen und die Ergebnisse der Rechtsmittelverfahren an ESMA zu melden.
+
+## § 190e
+<!-- {"label":"§ 190e","id":"NOR40173496","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
+
+**Zusammenarbeit mit zuständigen Behörden in anderen Mitgliedstaaten**
+§ 190e. (1) Bei der Ausübung ihrer Sanktionsbefugnisse gemäß § 190 und § 190a hat die FMA mit den zuständigen Behörden in anderen Mitgliedstaaten eng zusammenzuarbeiten, um sicherzustellen, dass die Aufsichts- und Ermittlungsbefugnisse gemäß § 148 sowie die verwaltungsrechtlichen Sanktionen wirksam angeordnet oder verhängt werden können. Ferner koordiniert die FMA ihre Maßnahmen, um Doppelarbeit und Überschneidungen in Fällen zu vermeiden, in denen die FMA ihre Aufsichts- und Ermittlungsbefugnisse grenzübergreifend wahrnimmt und in diesem Rahmen verwaltungsrechtliche Sanktionen und Maßnahmen verhängt.
+(2) Die FMA darf ein Auskunftsersuchen oder ein Ersuchen auf Zusammenarbeit bei einer Ermittlung einer zuständigen Behörde in einem anderen Mitgliedstaat nur dann verweigern, wenn
+- 1. die Weitergabe einschlägiger Informationen die nationale Sicherheit beeinträchtigen könnte, insbesondere die Bekämpfung von Terrorismus und anderen schwerwiegenden Straftaten;
+- 2. dadurch wahrscheinlich ihre eigenen Ermittlungen, Durchsetzungsmaßnahmen oder strafrechtliche Ermittlungen beeinträchtigt werden;
+- 3. aufgrund derselben Tat und gegen dieselben Personen bereits ein Verfahren vor einem nationalen Gericht anhängig ist oder
+- 4. wenn gegen diese Personen aufgrund derselben Tat bereits ein rechtskräftiges Urteil ergangen ist.
 
 ## § 191
-<!-- {"label":"§ 191","id":"NOR40155684","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 191","id":"NOR40173480","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
 
 **Verstöße gegen das BWG**
-§ 191. Die §§ 96, 97, 98 Abs. 1, Abs. 1a, Abs. 2 Z 4a, 5, 8, 10 und 11 im Hinblick auf § 44 BWG, § 98 Abs. 3 Z 10, 11a, 12, § 98 Abs. 5a Z 1 bis 3 und 6 sowie § 99 Abs. 1 Z 3 bis 10, 15 und 16 und Abs. 2 sowie die §§ 99a, 99b, 100 und 101 BWG sind auf Verwaltungsgesellschaften anzuwenden.
+§ 191. Die §§ 96, 97, 98 Abs. 1, Abs. 1a, Abs. 2 Z 4a, 5, 8, 10 und 11 im Hinblick auf § 44 BWG, § 98 Abs. 3 Z 10, § 98 Abs. 5a Z 1 bis 3 und 6 sowie § 99 Abs. 1 Z 3 bis 8, 10 und 15 und Abs. 2 sowie die §§ 99a, 99b, 99c, 99d, 100 und 101 BWG sind auf Verwaltungsgesellschaften anzuwenden.
 
 ## § 192
 <!-- {"label":"§ 192","id":"NOR40130941","since":"2011-09-01"} -->
@@ -2493,12 +2643,14 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 § 192. Verletzt eine Depotbank Bestimmungen dieses Bundesgesetzes oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung oder eines Bescheides, so sind die §§ 70 Abs. 4 und 96 BWG mit der Maßgabe anzuwenden, dass an die Stelle des Konzessionsentzuges gemäß § 70 Abs. 4 Z 3 BWG die Rücknahme der Bewilligung gemäß § 50 Abs. 2 Z 3 tritt.
 
 ## § 193
-<!-- {"label":"§ 193","id":"NOR40149125","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
+<!-- {"label":"§ 193","id":"NOR40173481","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
 
 **Verfahren und Schlichtungsstelle**
 § 193. (1) Für die Verhängung von Verwaltungsstrafen gemäß §§ 190 bis 191 sowie von Zwangsstrafen gemäß § 192 ist in erster Instanz die FMA zuständig.
 (2) Bei Verwaltungsübertretungen gemäß den §§ 190 bis 191 gilt anstelle der Verjährungsfrist des § 31 Abs. 1 VStG eine Verjährungsfrist von 18 Monaten.
 (3) Bei der Ermittlung in Verwaltungsstrafverfahren gemäß §§ 190 bis 191 kommen der FMA alle Kompetenzen gemäß den §§ 147 bis 150 zu.
+(3a) Ist ein gerichtliches Strafverfahren wegen einer Tat nach den §§ 189 bis 191 anders als durch Rücktritt von der Verfolgung (Diversion) oder durch rechtskräftigen Schuldspruch beendet worden, so ist dies der FMA mitzuteilen. Die Mitteilung obliegt im Fall der Einstellung des Ermittlungsverfahrens der Staatsanwaltschaft, in allen anderen Fällen dem Gericht.
+(3b) Die Zeit von der Erstattung der Strafanzeige wegen einer Tat nach den §§ 189 bis 191 bis zum Einlangen der Mitteilung gemäß Abs. 3a bei der Behörde ist in die Verjährungsfrist gemäß § 31 Abs. 1 und 2 VStG nicht einzurechnen.
 (4) Die FMA hat Kunden von Verwaltungsgesellschaften oder OGAW, die eine Beschwerde gegen einen Verstoß einer Verwaltungsgesellschaft oder eines OGAW gegen die §§ 10 bis 35 oder gegen eine Bestimmung des 3. oder 4. Hauptstückes zur Anzeige bringen, auf die Möglichkeit einer Beschwerde bei der außergerichtlichen FIN-NET Schlichtungsstelle (§ 3 Z 9 ZaDiG) unter Angabe von deren Sitz und Adresse zu verweisen.
 
 ## § 194
@@ -2528,7 +2680,7 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 - 4. Die Herausgabeansprüche gemäß Z 3 verjähren mit Ablauf des 31. Dezember 2032.
 
 ## § 196
-<!-- {"label":"§ 196","id":"NOR40173483","since":"2015-09-01","amended_by":"BGBl. I Nr. 115/2015"} -->
+<!-- {"label":"§ 196","id":"NOR40173499","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
 
 **Verweise und Verordnungen**
 § 196. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, außer es ist ausdrücklich anderes angeordnet.
@@ -2610,18 +2762,15 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 (18) Das Inhaltsverzeichnis hinsichtlich der §§ 17a bis 17c, 42, 42a, 44a und 190a bis 190e samt Überschriften, § 3 Abs. 2 Z 33 und 34, § 10 Abs. 6, § 11 Abs. 5, § 17 Abs. 3 Z 6, §§ 17a bis 17c samt Überschriften, § 29 Abs. 3 und 5, § 33 Abs. 2, § 36 Abs. 6 Z 1, § 37 Abs. 5 Z 2, § 40 Abs. 1 und 1a, §§ 42 und 42a samt Überschriften, § 43, § 44 Abs. 2 und 3, § 44a samt Überschrift, § 57 Abs. 1 und 3, § 131 Abs. 4 Z 11 und 12, § 135 Abs. 2 Z 1 und Abs. 3a, § 150, § 164 Abs. 4, § 190, §§ 190a bis 190e samt Überschriften, § 191, § 193 Abs. 3a und 3b, § 196 Abs. 2 Z 1, Anlage I Schema A I. Investmentfonds Z 2, Anlage I Schema A II. Verwaltungsgesellschaft Z 2, Anlage I Schema A III. Investmentgesellschaft Z 2 und Anlage I Schema B Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2015 treten mit 18. März 2016 in Kraft. § 5 Abs. 5, § 12 Abs. 3, § 13 Abs. 3, § 20 Abs. 3, § 21 Abs. 6, § 31 Abs. 5, § 41 Abs. 4 und § 189 Abs. 5 treten mit Ablauf des 17. März 2016 außer Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40174377","since":"2015-08-15"} -->
+<!-- {"label":"Art. 1","id":"NOR40173486","since":"2016-03-18"} -->
 
 **Artikel 1**
 **Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 117/2015, zu den §§ 10 und 27, BGBl. I Nr. 77/2011)**
-Mit diesem Bundesgesetz werden
-- 1. die Richtlinie 2014/49/EU über Einlagensicherungssysteme, ABl. Nr. L 173 vom 12.06.2014 S. 149, zuletzt berichtigt durch ABl. Nr. L 309 vom 30.10.2014 S. 37, und
-- 2. die Richtlinie 97/9/EG über Systeme für die Entschädigung der Anleger, ABl. Nr. L 84 vom 26.03.1997 S. 22
-umgesetzt.
+**(Anm.: aus BGBl. I Nr. 115/2015, zu den §§ 3, 5, 10, 11, 12, 13, 14, 17, 17a bis 17c, 20, 21, 29, 31, 33, 36, 37, 40, 41, 42, 42a, 43, 44, 45a, 46, 57, 58, 60, 70, 93, 125, 131, 135, 136, 140, 141, 150, 151, 164, 167, 186, 189, 190, 190a bis 190e, 191, 193, 195, 196 und Anlage 1, BGBl. I Nr. 77/2011)**
+Mit diesem Bundesgesetz wird die Richtlinie 2014/91/EU zur Änderung der Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) im Hinblick auf die Aufgaben der Verwahrstelle, die Vergütungspolitik und Sanktionen, ABl. Nr. L 257 vom 28.08.2014 S. 186, umgesetzt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40130950","since":"2011-09-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40173485","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
 
 **Anlage I zu Art. 2 InvFG 2011**
 **SCHEMA A**
@@ -2654,8 +2803,9 @@ I. Investmentfonds
   - – Angabe von Art, Ort und Häufigkeit der Veröffentlichung dieser Preise
 - 1.18. Angaben über die Methode, die Höhe und die Berechnung der zu Lasten des Investmentfonds gehenden Vergütungen für die Verwaltungsgesellschaft, die Verwahrstelle oder Dritte und der Unkostenerstattungen an die Verwaltungsgesellschaft, die Verwahrstelle oder Dritte durch den Investmentfonds
 - 2. Angaben über die Verwahrstelle:
-  - 2.1. Bezeichnung oder Firma, Rechtsform, Gesellschaftssitz und Ort der Hauptverwaltung, wenn dieser nicht mit dem Gesellschaftssitz zusammenfällt,
-  - 2.2. Haupttätigkeit.
+  - 2.1. Identität der Verwahrstelle des OGAW und Beschreibung ihrer Pflichten sowie der Interessenkonflikte, die entstehen können;
+  - 2.2. Beschreibung sämtlicher von der Verwahrstelle übertragener Verwahrungsfunktionen, Liste der Beauftragten und Unterbeauftragten und Angabe sämtlicher Interessenkonflikte, die sich aus der Aufgabenübertragung ergeben können;
+  - 2.3. Erklärung, dass den Anlegern auf Antrag Informationen auf dem neuesten Stand hinsichtlich der Z 2.1. und 2.2. übermittelt werden.
 - 3. Angaben über die externen Beratungsfirmen oder Anlageberater, wenn ihre Dienste auf Vertragsbasis in Anspruch genommen und die Vergütungen hierfür dem Vermögen des OGAW entnommen werden:
   - 3.1. Name der Firma oder des Beraters,
   - 3.2. Einzelheiten des Vertrags mit der Verwaltungsgesellschaft oder der Investmentaktiengesellschaft, die für die Anteilinhaber von Interesse sind; ausgenommen sind Einzelheiten betreffend die Vergütungen,
@@ -2687,8 +2837,9 @@ II. Verwaltungsgesellschaft
 - 1.17. –
 - 1.18. –
 - 2. Angaben über die Verwahrstelle:
-  - 2.1. Bezeichnung oder Firma, Rechtsform, Gesellschaftssitz und Ort der Hauptverwaltung, wenn dieser nicht mit dem Gesellschaftssitz zusammenfällt,
-  - 2.2. Haupttätigkeit.
+  - 2.1. Identität der Verwahrstelle des OGAW und Beschreibung ihrer Pflichten sowie der Interessenkonflikte, die entstehen können;
+  - 2.2. Beschreibung sämtlicher von der Verwahrstelle übertragener Verwahrungsfunktionen, Liste der Beauftragten und Unterbeauftragten und Angabe sämtlicher Interessenkonflikte, die sich aus der Aufgabenübertragung ergeben können;
+  - 2.3. Erklärung, dass den Anlegern auf Antrag Informationen auf dem neuesten Stand hinsichtlich der Z 2.1. und 2.2. übermittelt werden.
 - 3. Angaben über die externen Beratungsfirmen oder Anlageberater, wenn ihre Dienste auf Vertragsbasis in Anspruch genommen und die Vergütungen hierfür dem Vermögen des OGAW entnommen werden:
   - 3.1. Name der Firma oder des Beraters,
   - 3.2. Einzelheiten des Vertrags mit der Verwaltungsgesellschaft oder der Investmentaktiengesellschaft, die für die Anteilinhaber von Interesse sind; ausgenommen sind Einzelheiten betreffend die Vergütungen,
@@ -2727,8 +2878,9 @@ III. Investmentgesellschaft
   - – Angabe von Art, Ort und Häufigkeit der Veröffentlichung dieser Preise
 - 1.18. Angaben über die Methode, die Höhe und die Berechnung der Vergütungen, die von der Gesellschaft zu zahlen sind an ihre Geschäftsleiter und Mitglieder der Verwaltungs-, Leitungs- und Aufsichtsorgane, an die Verwahrstelle oder an Dritte, und der Unkostenerstattungen an die Geschäftsleiter der Gesellschaft, an die Verwahrstelle oder an Dritte durch die Gesellschaft
 - 2. Angaben über die Verwahrstelle:
-  - 2.1. Bezeichnung oder Firma, Rechtsform, Gesellschaftssitz und Ort der Hauptverwaltung, wenn dieser nicht mit dem Gesellschaftssitz zusammenfällt,
-  - 2.2. Haupttätigkeit.
+  - 2.1. Identität der Verwahrstelle des OGAW und Beschreibung ihrer Pflichten sowie der Interessenkonflikte, die entstehen können;
+  - 2.2. Beschreibung sämtlicher von der Verwahrstelle übertragener Verwahrungsfunktionen, Liste der Beauftragten und Unterbeauftragten und Angabe sämtlicher Interessenkonflikte, die sich aus der Aufgabenübertragung ergeben können;
+  - 2.3. Erklärung, dass den Anlegern auf Antrag Informationen auf dem neuesten Stand hinsichtlich der Z 2.1. und 2.2. übermittelt werden.
 - 3. Angaben über die externen Beratungsfirmen oder Anlageberater, wenn ihre Dienste auf Vertragsbasis in Anspruch genommen und die Vergütungen hierfür dem Vermögen des OGAW entnommen werden:
   - 3.1. Name der Firma oder des Beraters,
   - 3.2. Einzelheiten des Vertrags mit der Verwaltungsgesellschaft oder der Investmentaktiengesellschaft, die für die Anteilinhaber von Interesse sind; ausgenommen sind Einzelheiten betreffend die Vergütungen,
@@ -2779,3 +2931,9 @@ Angabe der Veränderungen in der Zusammensetzung des Wertpapierbestandes währen
   - 8.3. Falls anwendbar, die niedrigste, die höchste und die durchschnittliche Höhe des Value-at-Risk im vergangenen Jahr
   - 8.4. Falls anwendbar, das verwendete Modell und die Inputs, die für die Berechnung des Value-at-Risk verwendet wurden (Kalkulationsmodell, Konfidenzintervall, Halteperiode, Länge der Datenhistorie)
   - 8.5. Bei Verwendung des Value-at-Risk, Höhe des Leverage während der vergangenen Periode, berechnet aus der Summe der Nominalwerte der Derivate
+- 9. Angaben zur Vergütungspolitik:
+  - 9.1. die Gesamtsumme der im abgelaufenen Geschäftsjahr gezahlten Vergütungen, aufgegliedert nach den von der Verwaltungsgesellschaft an ihre Mitarbeiter gezahlten festen und variablen Vergütungen, der Zahl der Begünstigten und gegebenenfalls allen direkt von dem OGAW selbst gezahlten Beträgen, einschließlich Anlageerfolgsprämien (Performance Fees);
+  - 9.2. die Gesamtsumme der gezahlten Vergütungen, aufgegliedert nach den in § 17a Abs. 1 genannten Kategorien von Mitarbeitern oder anderen Beschäftigten;
+  - 9.3. eine Beschreibung darüber, wie die Vergütung und die sonstigen Zuwendungen berechnet wurden;
+  - 9.4. das Ergebnis der in § 17c Abs. 1 Z 3 und 4 genannten Überprüfungen, einschließlich aller aufgetretenen Unregelmäßigkeiten;
+  - 9.5. wesentliche Änderungen an der angenommenen Vergütungspolitik.
