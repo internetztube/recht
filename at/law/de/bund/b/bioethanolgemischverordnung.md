@@ -23,6 +23,7 @@ language_status: "official"
 (3) Der Antrag ist vom Inhaber des Steuerlagers, der die Mineralölsteuer entrichtet hat, bei dem Zollamt, in dessen Bereich sich das Steuerlager befindet, schriftlich einzubringen. Der Antrag ist nur für volle Kalendermonate zulässig und bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Vornahme der Mischung folgenden Kalenderjahres zu stellen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40091121","since":"2007-10-01","amended_by":"BGBl. II Nr. 260/2007"} -->
+<!-- {"label":"§ 2","id":"NOR40180351","since":"2016-03-18","amended_by":"BGBl. II Nr. 63/2016"} -->
 
-§ 2. Diese Verordnung tritt mit 1. Oktober 2007 in Kraft.
+§ 2. (1) Diese Verordnung tritt mit 1. Oktober 2007 in Kraft.
+(2) Die Verordnung in der Fassung des BGBl. II Nr. 63/2016 tritt mit 1. März 2016 in Kraft.
