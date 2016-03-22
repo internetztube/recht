@@ -111,10 +111,11 @@ language_status: "official"
 § 10. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40164121","since":"2014-08-01"} -->
+<!-- {"label":"§ 11","id":"NOR40180176","since":"2016-03-22","amended_by":"BGBl. I Nr. 11/2016"} -->
 
 **Gebühren und Abgaben**
-§ 11. Die zur Durchführung dieses Bundesgesetzes erforderlichen Rechtsgeschäfte, Schriften und Amtshandlungen sind von den bundesgesetzlich geregelten Abgaben, den Bundesverwaltungsabgaben sowie den im Gerichts- und Justizverwaltungsgebührengesetz – GGG 1984, BGBl. Nr. 501/1984, geregelten Gebühren befreit.
+§ 11. (1) Die zur Durchführung dieses Bundesgesetzes erforderlichen Rechtsgeschäfte, Schriften und Amtshandlungen sind von den bundesgesetzlich geregelten Abgaben, den Bundesverwaltungsabgaben sowie den im Gerichts- und Justizverwaltungsgebührengesetz – GGG 1984, BGBl. Nr. 501/1984, geregelten Gebühren befreit.
+(2) Erträge aufgrund des gänzlichen oder teilweisen Herabsetzens von Verbindlichkeiten aufgrund der Anwendung des Instruments der Gläubigerbeteiligung gemäß § 85 des Bundesgesetzes über die Sanierung und Abwicklung von Banken – BaSAG, BGBl. I Nr. 98/2014, sind von der Körperschaftsteuer befreit.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40164122","since":"2014-08-01"} -->
