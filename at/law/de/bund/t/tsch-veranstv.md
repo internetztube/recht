@@ -209,10 +209,11 @@ language_status: "official"
 § 19. Alle in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40059986","since":"2005-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40180431","since":"2016-03-25","amended_by":"BGBl. II Nr. 69/2016"} -->
 
 **In-Kraft-Treten**
-§ 20. Diese Verordnung tritt mit 1. Jänner 2005, jedoch nicht vor Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
+§ 20. (1) Diese Verordnung tritt mit 1. Jänner 2005, jedoch nicht vor Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
+(2) § 2 Abs. 1, 2 und 2a, §§ 17 und 18 sowie die Anlagen 1, 3 4, 5 und 6 in der Fassung der Verordnung BGBl. II Nr. 69/2016 treten mit 1. April 2016 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40059987","since":"2005-01-01"} -->
