@@ -154,17 +154,19 @@ language_status: "official"
 § 10. Alle in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40137009","since":"2012-03-08","amended_by":"BGBl. II Nr. 57/2012"} -->
+<!-- {"label":"§ 11","id":"NOR40180424","since":"2016-03-25","amended_by":"BGBl. II Nr. 68/2016"} -->
 
 **In-Kraft-Treten**
 § 11. (1) Diese Verordnung tritt am 1. Jänner 2005 jedoch nicht vor dem Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
 (2) Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 57/2012 tritt mit 1. März 2012 in Kraft.
+(3) § 2 Abs. 9 sowie die Anlagen 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 68/2016 treten mit 1. April 2016 in Kraft.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40061197","since":"2005-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40180425","since":"2016-03-25","amended_by":"BGBl. II Nr. 68/2016"} -->
 
 **Übergangsbestimmungen**
-§ 12. Ensteht auf Grund dieser Verordnung eine Bewilligungs- oder Anzeigepflicht oder ein Haltungsverbot, so findet § 44 Abs. 8 und 9 TSchG Anwendung.
+§ 12. (1) Ensteht auf Grund dieser Verordnung eine Bewilligungs- oder Anzeigepflicht oder ein Haltungsverbot, so findet § 44 Abs. 8 und 9 TSchG Anwendung.
+(2) Vom Tierhalter/Von der Tierhalterin bereits vor Inkrafttreten der Verordnung BGBl. II Nr. 68/2016 verwendete Boxen für den Transport und die Unterbringung von Schlittenhunden, die den Vorgaben von Anlage 1 Punkt 1.8. Abs. 2 lit. b) nicht entsprechen, dürfen bis zum 31. Dezember 2016 weiter verwendet werden. Vom Tierhalter/Von der Tierhalterin vor Inkrafttreten der Verordnung BGBl. II Nr. 68/2016 verwendete Haltungseinrichtungen für Tauben haben jedenfalls ab 1. Jänner 2017 Anlage 2 Punkt 3 der Verordnung BGBl. II Nr. 68/2016 zu entsprechen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40137170","since":"2012-03-01","amended_by":"BGBl. II Nr. 57/2012"} -->
