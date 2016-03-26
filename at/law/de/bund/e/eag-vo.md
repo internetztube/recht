@@ -44,7 +44,7 @@ handelt. Auf elektrische Glühlampen und In-vitro-Diagnostika sind ab 15. August
 (3) Geräte, Waffen, Munition und Kriegsmaterial, die eigens für militärische Zwecke bestimmt sind und denen Bedeutung für die Wahrung der wesentlichen Sicherheitsinteressen Österreichs zukommt, sind von dieser Verordnung ausgenommen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40164241","since":"2014-07-01","amended_by":"BGBl. II Nr. 193/2014"} -->
+<!-- {"label":"§ 3","id":"NOR40180444","since":"2016-03-26","amended_by":"BGBl. II Nr. 71/2016"} -->
 
 **Begriffsbestimmungen**
 § 3. Im Sinne dieser Verordnung ist oder sind
@@ -53,7 +53,7 @@ handelt. Auf elektrische Glühlampen und In-vitro-Diagnostika sind ab 15. August
   - a) Bauteile,
   - b) Unterbaugruppen und
   - c) Verbrauchsmaterialien, die zum Zeitpunkt der Entledigung Teil des Elektro- oder Elektronikgerätes sind,
-- 3. und (4) (Anm.: aufgehoben durch BGBl. II Nr. 193/2014)
+(Anm.: Z 3 und 4 aufgehoben durch BGBl. II Nr. 193/2014)
 - 5. „Letztvertreiber“ jeder, der Elektro- oder Elektronikgeräte erwerbsmäßig einem Letztverbraucher anbietet,
 - 6. „Letztverbraucher“ jeder, der Elektro- oder Elektronikgeräte zum Gebrauch erwirbt,
 - 7. „Elektro- und Elektronikgeräte für private Haushalte“
@@ -65,15 +65,15 @@ Photovoltaikmodule gelten nicht als Elektro- und Elektronikgeräte für private 
 - 9. „Elektro- und Elektronikgeräte für gewerbliche Zwecke“ Elektro- und Elektronikgeräte, die nicht als Elektro- und Elektronikgeräte für private Haushalte gemäß Z 7 gelten, und Photovoltaikmodule,
 - 10. „Elektro- und Elektronik-Altgeräte aus gewerblichen Zwecken“ Elektro- und Elektronik-Altgeräte, die nicht als Elektro- und Elektronik-Altgeräte aus privaten Haushalten gemäß Z 8 gelten,
 - 11. „gefährliche Stoffe oder Gemische“ Gemische, die im Sinne der Richtlinie 1999/45/EG des Europäischen Parlaments und des Rates vom 31. Mai 1999 zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für die Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen, ABl. L 200 vom 30.7.1999, S. 1, als gefährlich einzustufen sind oder Stoffe, die die Kriterien für eine der folgenden in Anhang I der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. L 353 vom 31.12.2008, S. 1, dargelegten Gefahrenklassen oder –kategorien erfüllen:
-    - i) Gefahrenklassen 2.1 bis 2.4, 2.6 und 2.7, 2.8 Typen A und B, 2.9, 2.10, 2.12, 2.13 Kategorien 1 und 2, 2.14 Kategorien 1 und 2, 2.15 Typen A bis F;
-    - ii) Gefahrenklassen 3.1 bis 3.6, 3.7 Beeinträchtigung der Sexualfunktion und Fruchtbarkeit sowie der Entwicklung, 3.8 ausgenommen narkotisierende Wirkungen, 3.9 und 3.10;
-    - iii) Gefahrenklasse 4.1;
-    - iv) Gefahrenklasse 5.1.
+  - i) Gefahrenklassen 2.1 bis 2.4, 2.6 und 2.7, 2.8 Typen A und B, 2.9, 2.10, 2.12, 2.13 Kategorien 1 und 2, 2.14 Kategorien 1 und 2, 2.15 Typen A bis F;
+  - ii) Gefahrenklassen 3.1 bis 3.6, 3.7 Beeinträchtigung der Sexualfunktion und Fruchtbarkeit sowie der Entwicklung, 3.8 ausgenommen narkotisierende Wirkungen, 3.9 und 3.10;
+  - iii) Gefahrenklasse 4.1;
+  - iv) Gefahrenklasse 5.1.
 - 12. „In-Verkehr-Setzen“ die erwerbsmäßige Übergabe eines Elektro- und Elektronikgerätes an eine andere Rechtsperson,
 - 13. „Sammelstellen“ von
   - a) den Gemeinden oder Gemeindeverbänden gemäß § 28a AWG 2002 oder
   - b) Herstellern von Elektro- und Elektronikgeräten für private Haushalte gemäß § 13a Abs. 1 AWG 2002
-eingerichtete Stellen, bei der Elektro- und Elektronik-Altgeräte aus privaten Haushalten abgegeben werden können,
+eingerichtete Stellen, bei denen Elektro- und Elektronik-Altgeräte aus privaten Haushalten abgegeben werden können,
 - 14. „Massenanteil“ die in Verkehr gesetzten oder zum Eigengebrauch importierten und von einem Sammel- und Verwertungssystem gemeldeten Massen an Elektro- und Elektronikgeräten für private Haushalte im Verhältnis zur insgesamt von Sammel- und Verwertungssystemen gemeldeten Masse an in Verkehr gesetzten Elektro- und Elektronikgeräten für private Haushalte,
 - 15. LED-Lampen mit standardisierter Fassung“ LED-Lampen mit einem Sockel für ein standardisiertes Fassungssystem wie zum Beispiel E27, E14, GU10, GU5.3, G9, die werkzeuglos austauschbar sind
 - 16. „ortsfeste industrielle Großwerkzeuge“ eine groß angelegte Anordnung mehrerer Maschinen, Geräte oder Bauteile, die für eine bestimmte Anwendung gemeinsam eine Funktion erfüllen, die von Fachpersonal dauerhaft an einem bestimmten Ort installiert und abgebaut werden und die von Fachpersonal in einer industriellen Fertigungsanlage oder einer Forschungs- und Entwicklungsanlage eingesetzt und instand gehalten werden,
@@ -90,10 +90,14 @@ eingerichtete Stellen, bei der Elektro- und Elektronik-Altgeräte aus privaten H
 - 27. „mobile Maschinen“ Maschinen mit eigener Energieversorgung, die beim Betrieb entweder beweglich sein müssen oder kontinuierlich oder halbkontinuierlich zu verschiedenen festen Betriebsorten bewegt werden müssen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40143956","since":"2013-01-01","amended_by":"BGBl. II Nr. 397/2012"} -->
+<!-- {"label":"§ 4","id":"NOR40180445","since":"2016-03-26","amended_by":"BGBl. II Nr. 71/2016"} -->
 
 **Stoffverbote und Vermeidung**
-§ 4. (1) Es ist verboten, Elektro- und Elektronikgeräte – einschließlich Kabel und Ersatzteile für die Reparatur, die Wiederverwendung, die Aktualisierung von Funktionen oder die Erweiterung des Leistungsvermögens – in Verkehr zu setzen, die mehr als jeweils 0,1 Gewichtsprozent Blei, Quecksilber, sechswertiges Chrom, polybromiertes Biphenyl (PBB) oder polybromierten Diphenylether (PBDE) je homogenem Werkstoff oder mehr als 0,01 Gewichtsprozent Cadmium je homogenem Werkstoff enthalten.
+§ 4. (1) Es ist verboten, Elektro- und Elektronikgeräte – einschließlich Kabel und Ersatzteile für die Reparatur, die Wiederverwendung, die Aktualisierung von Funktionen oder die Erweiterung des Leistungsvermögens – in Verkehr zu setzen, die mehr als jeweils 0,1 Gewichtsprozent Blei, Quecksilber, sechswertiges Chrom, polybromiertes Biphenyl (PBB), polybromierten Diphenylether (PBDE), Di(2-ethylhexyl)phthalat (DEHP), Butylbenzylphthalat (BBP), Dibutylphthalat (DBP) oder Diisobutylphthalat (DIBP) je homogenem Werkstoff oder mehr als 0,01 Gewichtsprozent Cadmium je homogenem Werkstoff enthalten.
+(1a) Die Beschränkung von DEHP, BBP, DBP und DIBP gilt ab dem 22. Juli 2019, sofern Abs. 1b bis 1d nicht anderes bestimmen.
+(1b) Die Beschränkung von DEHP, BBP, DBP und DIBP gilt für medizinische Geräte, In-vitro-Diagnostika und Überwachungs- und Kontrollinstrumente, einschließlich industrieller Überwachungs- und Kontrollinstrumente, ab dem 22. Juli 2021.
+(1c) Die Beschränkung von DEHP, BBP, DBP und DIBP gilt nicht für Kabel und Ersatzteile für die Reparatur, die Wiederverwendung, die Aktualisierung von Funktionen oder die Erweiterung des Leistungsvermögens von vor dem 22. Juli 2019 in Verkehr gebrachten Elektro- und Elektronikgeräten und von vor dem 22. Juli 2021 in Verkehr gebrachten medizinischen Geräten, In-vitro-Diagnostika und Überwachungs- und Kontrollinstrumenten, einschließlich industrieller Überwachungs- und Kontrollinstrumente.
+(1d) Die Beschränkung von DEHP, BBP und DBP gilt nicht für Spielzeug, das bereits der Beschränkung von DEHP, BBP und DBP durch Eintrag 51 in Anhang XVII der Verordnung (EG) Nr. 1907/2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93, der Verordnung (EG) Nr. 1488/94, der Richtlinie 76/769/EWG sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG, ABl. Nr. L 396 vom 30.12.2006 S 1, unterliegt.
 (2) Abs. 1 gilt nicht für das Inverkehrsetzen von
 - 1. Elektro- und Elektronikgeräten der Gerätekategorien 1 bis 7 und 10 des Anhangs 1 vor dem 22. Juli 2019, sofern diese vor dem 1. Juli 2006 in der Europäischen Union neu in Verkehr gesetzt wurden,
 - 2. Elektro- und Elektronikgeräten, die keiner der in Anhang 1 genannten Kategorien zuzuordnen sind, sofern diese vor dem 22. Juli 2019 in der Europäischen Union neu in Verkehr gesetzt wurden,
@@ -123,7 +127,7 @@ und
 (3) Hersteller dürfen die Wiederverwendung von Elektro- und Elektronik-Altgeräten nicht durch besondere Konstruktionsmerkmale oder Herstellungsprozesse verhindern, es sei denn, dass die Vorteile dieser besonderen Konstruktionsmerkmale oder Herstellungsprozesse überwiegen, zB im Hinblick auf den Umweltschutz oder die Sicherheitsvorschriften.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40143958","since":"2013-01-01","amended_by":"BGBl. II Nr. 397/2012"} -->
+<!-- {"label":"§ 4a","id":"NOR40180446","since":"2016-03-26","amended_by":"BGBl. II Nr. 71/2016"} -->
 
 **Marktüberwachung**
 § 4a. (1) Die Hersteller gemäß § 13a Abs. 1 Z 1 und 2 AWG 2002 haben für jedes von ihnen hergestellte Elektro- und Elektronikgerät
@@ -134,7 +138,7 @@ und
 - 5. – sofern Grund zu der Annahme besteht, dass dieses nicht dem § 4 entspricht – unverzüglich die erforderlichen Korrekturmaßnahmen zu ergreifen, um die Konformität dieses Geräts herzustellen, es gegebenenfalls vom Markt zu nehmen oder zurückzurufen, und haben unverzüglich die zuständigen nationalen Behörden der Mitgliedstaaten, in denen sie die Geräte bereitgestellt haben, darüber zu informieren, wobei sie ausführliche Angaben, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmaßnahmen zu machen haben.
 - 6. der zuständigen nationalen Behörde auf deren begründetes Verlangen alle Informationen und Unterlagen in einer Sprache, die von dieser zuständigen nationalen Behörde leicht verstanden werden kann, zur Verfügung zu stellen, die für den Nachweis der Konformität des Elektro- oder Elektronikgeräts mit § 4 Abs. 1 erforderlich sind, und haben mit dieser Behörde auf deren Verlangen bei allen Maßnahmen, die sicherstellen sollen, dass das von ihnen in Verkehr gebrachte Elektro- oder Elektronikgerät § 4 Abs. 1 einhält, zu kooperieren.
 (2) Die Hersteller gemäß § 13a Abs. 1 Z 1 und 2 AWG 2002 können eine in der Union ansässige natürliche oder juristische Person benennen, die in ihrem Auftrag die Aufgaben gemäß Abs. 1 Z 2 und 6 wahrzunehmen hat.
-(3) Die Hersteller gemäß § 13a Abs. 1 Z 3 AWG 2002, die Elektro- oder Elektronikgeräte aus einem Drittstaat in der Union in Verkehr setzen, haben
+(3) Die Hersteller gemäß § 13a Abs. 1 Z 3 AWG 2002, die Elektro- oder Elektronikgeräte aus einem Drittstaat in die Union einführen, um sie in Verkehr zu setzen, haben
 - 1. sicherzustellen, dass diese Geräte mit § 4 konform sind.
 - 2. sicherzustellen, dass die Anforderungen gemäß Abs. 1 Z 1 bis 3 und Z 5 und 6 erfüllt sind.
 - 3. – sofern Grund zu der Annahme besteht, dass ein Elektro- oder Elektronikgerät § 4 nicht entspricht – dieses Gerät nicht in Verkehr zu setzen und den Hersteller gemäß § 13a Abs. 1 Z 1 und 2 AWG 2002 und die Marktüberwachungsbehörden hiervon zu unterrichten.
@@ -143,6 +147,7 @@ und
 - 6. – sofern Grund zu der Annahme besteht, dass ein Elektro- oder Elektronikgerät § 4 nicht entspricht – unverzüglich die erforderlichen Korrekturmaßnahmen zu ergreifen, um die Konformität dieses Geräts herzustellen, es gegebenenfalls vom Markt zu nehmen oder zurückzurufen und haben unverzüglich die zuständigen nationalen Behörden der Mitgliedstaaten, in denen sie die Geräte bereitgestellt haben, darüber zu informieren, wobei sie ausführliche Angaben, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmaßnahmen, zu machen haben.
 - 7. über einen Zeitraum von zehn Jahren ab dem Inverkehrsetzen des Elektro- oder Elektronikgeräts eine Abschrift der EU-Konformitätserklärung für die Marktüberwachungsbehörden bereit zu halten und dafür zu sorgen, dass diesen Behörden auf Verlangen die technischen Unterlagen vorgelegt werden können.
 - 8. der zuständigen nationalen Behörde auf deren begründetes Verlangen alle Informationen und Unterlagen zur Verfügung zu stellen, die für den Nachweis der Konformität der Elektro- oder Elektronikgeräte mit § 4 erforderlich sind. Dies hat in einer Sprache zu erfolgen, die von dieser zuständigen nationalen Behörde leicht verstanden werden kann. Weiters ist mit dieser Behörde auf deren Verlangen bei allen Maßnahmen, die sicherstellen sollen, dass die Elektro- oder Elektronikgeräte, die sie in Verkehr gebracht haben, § 4 einhalten, zu kooperieren.
+Dies gilt nicht für Geräte, die nachweislich in Drittstaaten exportiert werden.
 (4) Vertreiber haben
 - 1. zu überprüfen, ob die von ihnen in Verkehr gesetzten Elektro- oder Elektronikgeräte mit der CE-Kennzeichnung versehen sind und ob die erforderlichen Unterlagen in einer für den Letztverbraucher verständlichen Sprache vorhanden sind und ob die Hersteller die Anforderungen von Abs. 1 Z 3 und 4 und Abs. 3 Z 4 erfüllt haben.
 - 2. – sofern Grund zu der Annahme besteht, dass ein Elektro- oder Elektronikgerät § 4 nicht entspricht – dieses Gerät nicht in Verkehr zu setzen und den Hersteller und die Marktüberwachungsbehörden hiervon zu unterrichten.
@@ -338,12 +343,12 @@ Werden die Massenanteile auch nach Setzung einer angemessenen Nachfrist nicht er
 (6) Ein Sammel- und Verwertungssystem für Elektro- und Elektronik-Altgeräte darf seinen Betrieb nur zum Ende eines Kalenderquartals beenden, ausgenommen in einem Bescheid gemäß § 31 Abs. 2 Z 5 AWG 2002 wird etwas anderes bestimmt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40164253","since":"2014-07-01","amended_by":"BGBl. II Nr. 193/2014"} -->
+<!-- {"label":"§ 17","id":"NOR40180447","since":"2016-03-26","amended_by":"BGBl. II Nr. 71/2016"} -->
 
 **Eigene Sammelleistung der Sammel- und Verwertungssysteme**
 § 17. (1) Ein Sammel- und Verwertungssystem kann zusätzlich zu den gemäß § 3 Z 13 eingerichteten Sammelstellen weitere Rücknahmemöglichkeiten für Elektro- und Elektronik-Altgeräte aus privaten Haushalten einrichten. Die dort gesammelten Elektro- und Elektronik-Altgeräte sind einer Behandlung gemäß § 11 zuzuführen.
 (2) Sammel- und Verwertungssysteme haben eine Vereinbarung über die Anrechnung der von ihren Teilnehmern im Rahmen von sonstigen Rückgabemöglichkeiten nachweislich gesammelten und gemäß § 11 einer Behandlung zugeführten Massen von Elektro- und Elektronik-Altgeräten aus privaten Haushalten der jeweiligen Sammel- und Behandlungskategorie anzubieten.
-(3) Die gemäß Abs. 1 und 2 und bei Sammelstellen gemäß § 3 Z 13 gesammelten und einer Behandlung gemäß § 11 zugeführten oder noch zuzuführenden Massen von Elektro- und Elektronik-Altgeräten aus privaten Haushalten, die nicht als Abholbedarf gemeldet und über die Koordinierungsstelle an ein Sammel- und Verwertungssystem weitergeleitet werden, sind von der Koordinierungsstelle bei der Ermittlung des Verpflichtungsanteils gemäß Anhang 5 als eigene Sammelleistung des Sammel- und Verwertungssystems zu berücksichtigen, sofern der Koordinierungsstelle jede Übergabe der Elektro- und Elektronik-Altgeräte an eine andere Rechtsperson (an einen beauftragten Übernehmer) unter Angabe folgender Daten im Wege des Registers gemäß § 22 Abs. 1 AWG 2002 vom Sammel- und Verwertungssystem binnen 30 Tagen ab dem der Abholung folgenden Monatsersten gemeldet wird:
+(3) Die gemäß Abs. 1 und 2 und bei Sammelstellen gemäß § 3 Z 13 gesammelten und einer Behandlung gemäß § 11 zugeführten oder noch zuzuführenden Massen von Elektro- und Elektronik-Altgeräten aus privaten Haushalten, die nicht als Abholbedarf gemeldet und über die Koordinierungsstelle an ein Sammel- und Verwertungssystem weitergeleitet werden, sind von der Koordinierungsstelle bei der Ermittlung des Verpflichtungsanteils gemäß Anhang 5 als eigene Sammelleistung des Sammel- und Verwertungssystems zu berücksichtigen, sofern der Koordinierungsstelle jede Übergabe der Elektro- und Elektronik-Altgeräte an eine andere Rechtsperson (an einen beauftragten Übernehmer) unter Angabe folgender Daten vom Sammel- und Verwertungssystem binnen 30 Tagen ab dem der Abholung folgenden Monatsersten gemeldet wird:
 - 1. die Stellen, an denen gesammelt wurde, unter Angabe der Sammel- und Behandlungskategorie und, soweit vorhanden, der GLN für diese Stellen,
 - 2. der beauftragte Übernehmer je Sammel- und Behandlungskategorie,
 - 3. die einer Behandlung zugeführten oder gesammelten und noch zuzuführenden Massen je Sammel- und Behandlungskategorie,
@@ -390,23 +395,23 @@ diese Vergütung haben die Sammel- und Verwertungssysteme entsprechend ihrer Mas
 (4) Die Koordinierungsstelle hat bei der Erfüllung ihrer Aufgaben die in Anhang 5 genannten Vorgaben einzuhalten.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40103554","since":"2008-12-24","amended_by":"BGBl. II Nr. 496/2008"} -->
+<!-- {"label":"§ 20","id":"NOR40180448","since":"2016-03-26","amended_by":"BGBl. II Nr. 71/2016"} -->
 
 **Meldung und Weiterleitung eines Abholbedarfs**
-§ 20. (1) Sammel- und Verwertungssysteme haben entsprechend ihrem Verpflichtungsanteil gemäß Anhang 5 je Sammel- und Behandlungskategorie Elektro- und Elektronik-Altgeräte von Sammelstellen gemäß § 3 Z 13 abzuholen, wenn ihnen die Koordinierungsstelle einen Abholbedarf von Elektro- und Elektronik-Altgeräten aus privaten Haushalten elektronisch im Wege des Registers weiterleitet. Die Weiterleitung des Abholbedarfs hat folgende Angaben zu enthalten:
+§ 20. (1) Sammel- und Verwertungssysteme haben entsprechend ihrem Verpflichtungsanteil gemäß Anhang 5 je Sammel- und Behandlungskategorie Elektro- und Elektronik-Altgeräte von Sammelstellen gemäß § 3 Z 13 abzuholen, wenn ihnen die Koordinierungsstelle einen Abholbedarf von Elektro- und Elektronik-Altgeräten aus privaten Haushalten elektronisch weiterleitet. Die Weiterleitung des Abholbedarfs hat folgende Angaben zu enthalten:
 - 1. GLN der Sammelstelle,
 - 2. Sammel- und Behandlungskategorie,
 - 3. geschätzte Masse und
 - 4. Anzahl, Art, Form und Größe des Sammelbehälters.
-(2) Das Sammel- und Verwertungssystem hat der Koordinierungsstelle unverzüglich die GLN des beauftragten Übernehmers im Wege des Registers zu melden.
-(3) Der beauftragte Übernehmer hat vor der Übernahme von Elektro- und Elektronik-Altgeräten das Datum der Abholung (Datum des Transportbeginns) und die GLN des Standortes, zu dem die Abfälle voraussichtlich gebracht werden, im Wege des Registers der Koordinierungsstelle zu melden.
-(4) (Anm.: aufgehoben durch BGBl. II Nr. 496/2008)
-(5) Der beauftragte Übernehmer hat nach erfolgter Abholung die GLN des Standortes, zu dem die Abfälle gebracht wurden, das Datum des Empfangs und die gewogene Masse im Wege des Registers der Koordinierungsstelle zu melden.
-(6) (Anm.: aufgehoben durch BGBl. II Nr. 496/2008)
+(2) Das Sammel- und Verwertungssystem hat der Koordinierungsstelle unverzüglich die GLN des beauftragten Übernehmers zu melden.
+(3) Der beauftragte Übernehmer hat vor der Übernahme von Elektro- und Elektronik-Altgeräten das Datum der Abholung (Datum des Transportbeginns) und die GLN des Standortes, zu dem die Abfälle voraussichtlich gebracht werden, der Koordinierungsstelle zu melden.
+(Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 496/2008)
+(5) Der beauftragte Übernehmer hat nach erfolgter Abholung die GLN des Standortes, zu dem die Abfälle gebracht wurden, das Datum des Empfangs und die gewogene Masse der Koordinierungsstelle zu melden.
+(Anm.: Abs. 6 aufgehoben durch BGBl. II Nr. 496/2008)
 (7) Sammel- und Verwertungssysteme können die Meldestrukturen gemäß Abs. 1 bis 3 und 5 für die Erfassung eigener Sammelleistungen verwenden. In diesem Fall hat der beauftragte Übernehmer abweichend zu Abs. 2 und 3 das Sammel- und Verwertungssystem, für das die eigene Sammelleistung erfasst werden soll, anzugeben.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40164256","since":"2014-07-01","amended_by":"BGBl. II Nr. 193/2014"} -->
+<!-- {"label":"§ 21","id":"NOR40180449","since":"2016-03-26","amended_by":"BGBl. II Nr. 71/2016"} -->
 
 **Registrierung der Verpflichteten**
 § 21. (1) Hersteller, welche die Verpflichtung zur Rücknahme gemäß § 7 Abs. 2 oder 3 Z 2 oder § 10 erfüllen, haben folgende Daten elektronisch im Register gemäß § 22 Abs. 1 AWG 2002 zu registrieren:
@@ -421,7 +426,7 @@ diese Vergütung haben die Sammel- und Verwertungssysteme entsprechend ihrer Mas
 - 7. für Elektro- und Elektronikgeräte für private Haushalte die Sammelstellen gemäß § 3 Z 13 lit. b durch Angabe der GLN,
 - 8. Angabe des jeweiligen Sammel- und Verwertungssystems sowie
 - 9. für Elektro- und Elektronikgeräte für private Haushalte Angabe, ob im Rahmen des Fernabsatzes (im Sinne des § 5a KSchG) Geräte vertrieben werden.
-Hersteller haben die Daten gemäß Z 1 bis 9 innerhalb eines Monats nach Aufnahme der Tätigkeit an das Register zu übermitteln. Änderungen der Daten gemäß Z 1 bis 9 sind innerhalb eines Monats an das Register zu übermitteln.
+Hersteller haben die Daten gemäß Z 1 bis 9 innerhalb eines Monats nach Aufnahme der Tätigkeit an das Register zu übermitteln. Änderungen der Daten gemäß Z 1 bis 9 sind innerhalb eines Monats an das Register zu übermitteln. Stellt ein Hersteller seine Tätigkeit ein, hat er dies im Wege des Registers mitzuteilen.
 (2) Sammel- und Verwertungssysteme haben auf Verlangen ihrer Teilnehmer die Registrierungsdaten gemäß Abs. 1 Z 1 bis 6 und 8 und –
 sofern der Hersteller lediglich an einem Sammel- und Verwertungssystem teilnimmt – die Registrierungsdaten gemäß Abs. 1 Z 9 an das Register weiterzuleiten.
 (3) Hersteller, welche die Verpflichtung zur Rücknahme individuell gemäß § 7 Abs. 3 Z 1 erfüllen, haben innerhalb von einem Monat nach Kennzeichnung als individueller Rücknehmer folgende Daten an das Register zu übermitteln:
@@ -533,11 +538,11 @@ und
 § 26. Für Meldungen nach dieser Verordnung ist das in der ON-Regel 192150 „Datenstrukturen für den elektronischen Datenaustausch in der Abfallwirtschaft“, ausgegeben am 1. November 2007, definierte Datenmodell (die Datenstruktur, die Datentypdefinitionen und die Feldlängen) zu verwenden. Die daraus abgeleiteten XML-Datenformatstrukturen für einzelne Aufzeichnungsinhalte, Auszüge, Zusammenfassungen und Meldungen, einschließlich Buchungsarten und Prüfregeln, werden auf dem EDM-Portal, edm.gv.at, veröffentlicht. Für die Identifikation von Personen, Standorten, Anlagen und Anlagenteilen sind die im Register gemäß § 22 AWG 2002 enthaltenen Identifikationsnummern zu verwenden. Die auf dem EDM-Portal veröffentlichten Referenztabellen mit Identifikationsnummern und standardisierten Zuordnungen sind zu verwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40164261","since":"2014-07-01","amended_by":"BGBl. II Nr. 193/2014"} -->
+<!-- {"label":"§ 27","id":"NOR40180450","since":"2016-03-26","amended_by":"BGBl. II Nr. 71/2016"} -->
 
 **Umsetzung von Gemeinschaftsrecht**
 § 27. Mit dieser Verordnung werden
-- 1. und 2. (Anm.: aufgehoben durch BGBl. II Nr. 193/2014)
+(Anm.: Z 1 und 2 aufgehoben durch BGBl. II Nr. 193/2014)
 - 3. die Entscheidung 2005/618/EG zur Änderung des Anhangs der Richtlinie 2002/95/EG zwecks Festlegung von Konzentrationshöchstwerten für bestimmte gefährliche Stoffe in Elektro- und Elektronikgeräten, ABl. Nr. L 214 vom 19.08.2005
 S. 65,
 - 4. die Entscheidung 2005/717/EG zur Änderung des Anhangs der Richtlinie 2002/95/EG zwecks Anpassung an den technischen Fortschritt, ABl. Nr. L 271 vom 15.10.2005 S. 48,
@@ -575,8 +580,11 @@ S. 65,
 - 36. die delegierte Richtlinie 2014/73/EU zur Änderung des Anhangs IV der Richtlinie 2011/65/EU hinsichtlich einer Ausnahme für Blei in platinierten Platinelektroden zur Verwendung für Leitfähigkeitsmessungen, ABl. Nr. L 148 vom 20. Mai 2014, S 80,
 - 37. die delegierte Richtlinie 2014/71/EU zur Änderung des Anhangs IV der Richtlinie 2011/65/EU hinsichtlich einer Ausnahme für Blei in Loten in einer Schnittstelle von großflächigen Stacked-Die-Elementen, ABl. Nr. L 148 vom 20. Mai 2014, S 76,
 - 38. die delegierte Richtlinie 2014/70/EU zur Änderung des Anhangs IV der Richtlinie 2011/65/EU hinsichtlich einer Ausnahme für Blei in Mikrokanalplatten (MCP), ABl. Nr. L 148 vom 20. Mai 2014, S 74,
-- 39. die delegierte Richtlinie 2014/69/EU zur Änderung des Anhangs IV der Richtlinie 2011/65/EU hinsichtlich einer Ausnahme für Blei in dielektrischer Keramik in Kondensatoren für eine Nennspannung von weniger als 125 V AC oder 250 V DC für industrielle Überwachungs- und Kontrollinstrumente, ABl. Nr. L 148 vom 20. Mai 2014, S 72 und
-- 40. die delegierte Richtlinie 2014/72/EU zur Änderung des Anhangs III der Richtlinie 2011/65/EU hinsichtlich einer Ausnahme für Blei in Loten und Anschlussbeschichtungen von elektrischen und elektronischen Bauteilen und Beschichtungen von Leiterplatten zur Verwendung in Zündungsmodulen und anderen elektrischen und elektronischen Motorsteuerungssystemen, ABl. Nr. L 148 vom 20. Mai 2014, S 78.
+- 39. die delegierte Richtlinie 2014/69/EU zur Änderung des Anhangs IV der Richtlinie 2011/65/EU hinsichtlich einer Ausnahme für Blei in dielektrischer Keramik in Kondensatoren für eine Nennspannung von weniger als 125 V AC oder 250 V DC für industrielle Überwachungs- und Kontrollinstrumente, ABl. Nr. L 148 vom 20. Mai 2014, S 72,
+- 40. die delegierte Richtlinie 2014/72/EU zur Änderung des Anhangs III der Richtlinie 2011/65/EU hinsichtlich einer Ausnahme für Blei in Loten und Anschlussbeschichtungen von elektrischen und elektronischen Bauteilen und Beschichtungen von Leiterplatten zur Verwendung in Zündungsmodulen und anderen elektrischen und elektronischen Motorsteuerungssystemen, ABl. Nr. L 148 vom 20. Mai 2014, S 78,
+- 41. die delegierte Richtlinie (EU) 2015/573 zur Änderung – zwecks Anpassung an den technischen Fortschritt – des Anhangs IV der Richtlinie 2011/65/EU hinsichtlich einer Ausnahme für Blei in Polyvinylchlorid-Sensoren in medizinischen In-vitro-Diagnostika, ABl. Nr. L 94 vom 10.04.2015 S 4,
+- 42. die delegierte Richtlinie (EU) 2015/574 zur Änderung – zwecks Anpassung an den technischen Fortschritt – des Anhangs IV der Richtlinie 2011/65/EU hinsichtlich einer Ausnahme für Quecksilber in intravaskulären Ultraschallbildgebungssystemen, ABl. Nr. L 94 vom 10.04.2015 S 6, und
+- 43. die delegierte Richtlinie (EU) 2015/863 zur Änderung von Anhang II der Richtlinie 2011/65/EU hinsichtlich der Liste der Stoffe, die Beschränkungen unterliegen, ABl. Nr. L 137 vom 04.06.2015 S 10,
 umgesetzt.
 
 ## § 27a
@@ -587,7 +595,7 @@ umgesetzt.
 (2) Abweichend zu § 23 Abs. 4 und § 24 Abs. 1 entfallen die Meldepflichten betreffend Elektro- und Elektronikgeräte der Sammel- und Behandlungskategorie Photovoltaikmodule für die Kalenderjahre 2014 und 2015.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40164262","since":"2014-08-06","amended_by":"BGBl. II Nr. 193/2014"} -->
+<!-- {"label":"§ 28","id":"NOR40180451","since":"2016-03-26","amended_by":"BGBl. II Nr. 71/2016"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten**
 § 28. (1) Diese Verordnung tritt, sofern Abs. 2 nicht anderes bestimmt, mit dem der Kundmachung folgenden Tag in Kraft.
@@ -601,6 +609,7 @@ umgesetzt.
 (9) § 3 Z 11 und 15, § 5 Abs. 1, § 14, § 23 Abs. 1a und 3, § 27 und die Anhänge 2 und 3 in der Fassung der Verordnung BGBl. II Nr. 166/2011 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (10) § 2 Abs. 2, § 3 Z 15 bis 25, § 4 Abs. 1 bis 2b, die §§ 4a und 4b samt Überschriften, § 27 Z 11 bis 13 und die Anhänge 2 bis 2b in der Fassung der Verordnung BGBl. II Nr. 397/2012 treten mit 1. Jänner 2013 in Kraft.
 (11) Das Inhaltsverzeichnis, § 1 Z 2, § 2 Abs. 1 und 2, § 3, § 5 Abs. 2, § 6 Abs. 6, § 7, § 7a, § 8 Abs. 1, § 9, § 10 Abs. 1 und 2, § 11, § 11a, § 12, § 14, § 15, § 16 Abs. 2a, 3, 3a und 5, § 17 Abs. 1, 2 und 3, § 18 Abs. 1 Z 1, § 19 Abs. 2 Z 2 lit. b und Z 2a, § 21 Abs. 1, 3 und 4, § 21a, § 21b, § 21c, § 22, § 23, § 24, § 25, § 27, § 27a, die Anhänge 1, 1a, 2, 3, Anhang 5 und Anhang 6, in der Fassung der Verordnung BGBl. II Nr. 193/2014 treten mit 1. Juli 2014 in Kraft.
+(12) § 3 Z 13, § 4 Abs. 1 und Abs. 1a bis 1d, § 4a Abs. 3, § 17 Abs. 3, § 20 Abs. 1, 2, 3 und 5, § 21 Abs. 1, § 27, Anhang 2a Z 41 und 42 sowie Anhang 5 Punkt 5. in der Fassung der Verordnung BGBl. II Nr. 71/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40164270","since":"2014-07-01","amended_by":"BGBl. II Nr. 193/2014"} -->
@@ -746,7 +755,7 @@ zB Mobiltelefone, GPS-Geräte, Taschenrechner, Router, PCs, Drucker, Telefone.
 | 41. | Blei in Loten und Anschlussbeschichtungen von elektrischen und elektronischen Bauteilen und Beschichtungen von Leiterplatten zur Verwendung in Zündungsmodulen und anderen elektrischen und elektronischen Motorsteuerungssystemen, die aus technischen Gründen direkt auf dem oder im Kurbelgehäuse oder Zylinder von handgeführten Verbrennungsmotoren (Klassen SH:1, SH:2, SH:3 der Richtlinie 97/68/EG des Europäischen Parlaments und des Rates) angebracht werden müssen | Läuft am 31. Dezember 2018 ab.“ |
 
 ## Anl. 2a
-<!-- {"label":"Anl. 2a","id":"NOR40164272","since":"2014-08-06","amended_by":"BGBl. II Nr. 193/2014"} -->
+<!-- {"label":"Anl. 2a","id":"NOR40180452","since":"2016-03-26","amended_by":"BGBl. II Nr. 71/2016"} -->
 
 **Anhang 2a**
 **Von der Beschränkung gemäß § 4 Abs. 1 ausgenommene Verwendungen in Bezug auf medizinische Geräte und Überwachungs- und Kontrollinstrumente**
@@ -772,7 +781,7 @@ zB Mobiltelefone, GPS-Geräte, Taschenrechner, Router, PCs, Drucker, Telefone.
 - 13. Blei in Gegengewichten
 - 14. Blei in piezoelektrischen Einkristallen für Ultraschallwandler
 - 15. Blei in Verbindungsloten für Ultraschallwandler
-- 16. Quecksilber in Höchstpräzisions-Kapazitäts- und Verlustfaktor-Messbrücken und in Hochfrequenz-RF-Schaltern und Relais in Überwachungs- und Kontrollinstrumenten mit höchstens 20 mg Quecksilber je Schalter bzw. Relais
+- 16. Quecksilber in Höchstpräzisions-Kapazitäts- und Verlustfaktor-Messbrücken und in Hochfrequenz-RF-Schaltern und -Relais in Überwachungs- und Kontrollinstrumenten mit höchstens 20 mg Quecksilber je Schalter bzw. Relais
 - 17. Blei in Loten für tragbare Notfalldefibrillatoren
 - 18. Blei in Loten für Hochleistungs-Infrarot-Bildgebungsmodule zur Detektion im Bereich 8-14 μm
 - 19. Blei in LCoS-Displays (Flüssigkristall auf Silizium)
@@ -828,6 +837,8 @@ Die Ausnahme läuft ab am
 - b) 21. Juli 2023 für medizinische In-vitro-Diagnostika;
 - c) 21. Juli 2024 für industrielle Überwachungs- und Kontrollinstrumente.
 - 40. Blei in dielektrischer Keramik in Kondensatoren für eine Nennspannung von weniger als 125 V AC oder 250 V DC für industrielle Überwachungs- und Kontrollinstrumente. Läuft am 31. Dezember 2020 ab. Verwendung nach diesem Zeitpunkt gestattet in Ersatzteilen für vor dem 1. Jänner 2021 in Verkehr gebrachte industrielle Überwachungs- und Kontrollinstrumente.
+- 41. Blei als thermischer Stabilisator in Polyvinylchlorid (PVC), das als Grundwerkstoff für amperometrische, potentiometrische und konduktometrische elektrochemische Sensoren dient, die in medizinischen In-vitro-Diagnostika für die Analyse von Blut, anderen Körperflüssigkeiten und Körpergasen verwendet werden. Die Ausnahme läuft am 31. Dezember 2018 ab.
+- 42. Quecksilber in Drehübertragern in intravaskulären Ultraschallbildgebungssystemen, die für Betriebsarten mit hoher Betriebsfrequenz ( 50 MHz) geeignet sind. Die Ausnahme läuft am 30. Juni 2019 ab.
 
 ## Anl. 2b
 <!-- {"label":"Anl. 2b","id":"NOR40143963","since":"2013-01-01","amended_by":"BGBl. II Nr. 397/2012"} -->
@@ -939,7 +950,7 @@ Elektro- und Elektronikgeräte sind mit der durchgestrichenen Abfalltonne auf R�
 /Dokumente/Bundesnormen/NOR40063888/image001.png
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40164274","since":"2014-07-01","amended_by":"BGBl. II Nr. 193/2014"} -->
+<!-- {"label":"Anl. 5","id":"NOR40180453","since":"2016-03-26","amended_by":"BGBl. II Nr. 71/2016"} -->
 
 **Anhang 5**
 **Regeln für die Koordinierungsstelle gemäß § 19**
@@ -957,7 +968,7 @@ Für den Fall, dass ein Sammel- und Verwertungssystem seinen Betrieb mit Ende ei
 Berücksichtigt werden nur Elektro- und Elektronik-Altgeräte aus privaten Haushalten derselben Sammlungs- und Behandlungskategorie.
 Die im Rahmen der eigenen Sammelleistung gesammelten Massen werden erst berücksichtigt, wenn eine Meldung entsprechend den Vorgaben des § 17 Abs. 3 erfolgt ist.
 Die Koordinierungsstelle prüft die eingelangten Meldungen gemäß § 17 Abs. 3 unverzüglich auf Plausibilität und berechnet entsprechend den gemeldeten Massen den Verpflichtungsanteil des Sammel- und Verwertungssystems neu.
-(Anm.: Z 3 aufgehoben durch BGBl. II Nr. 193/2014)
+(Anm.: 3 aufgehoben durch BGBl. II Nr. 193/2014)
 **4. Auswahlkriterien für die Weiterleitung eines Abholbedarfs**
 Auswahlkriterium für die Weiterleitung eines Abholbedarfs an ein Sammel- und Verwertungssystem ist der Verpflichtungsanteil, der sich aus dem Massenanteil und dem Abholanteil errechnet:
 4.1. Abholanteil
@@ -981,7 +992,7 @@ Die Ermittlung des laufenden Verpflichtungsanteils eines Systems (VAS) hat auf B
 VAS in % = 100 x MAS/AAS
 Nach Überschreiten eines Kalenderquartals sind bei der Berechnung des Verpflichtungsanteils die jeweils neu ermittelten Massenanteile der Sammel- und Verwertungssysteme heranzuziehen.
 **5. Weiterleitung eines Abholbedarfs an ein Sammel- und Verwertungssystem**
-Die Koordinierungsstelle hat eine Liste aller Sammel- und Verwertungssysteme, gereiht nach der Höhe der sich ergebenden Verpflichtungsanteile zu führen und laufend zu aktualisieren. Diese Liste ist getrennt nach den Sammel- und Behandlungskategorien zu führen und den Sammel- und Verwertungssystemen bekannt zu geben. Die Weiterleitung eines Abholbedarfs an ein Sammel- und Verwertungssystem hat im Wege des Registers wie folgt zu erfolgen:
+Die Koordinierungsstelle hat eine Liste aller Sammel- und Verwertungssysteme, gereiht nach der Höhe der sich ergebenden Verpflichtungsanteile zu führen und laufend zu aktualisieren. Diese Liste ist getrennt nach den Sammel- und Behandlungskategorien zu führen und den Sammel- und Verwertungssystemen bekannt zu geben. Die Weiterleitung eines Abholbedarfs an ein Sammel- und Verwertungssystem hat wie folgt zu erfolgen:
 - a) Die Weiterleitung aufgrund einer freiwilligen Übernahme des Abholbedarfs gemäß § 19 Abs. 2 Z 1 lit. a hat an das Sammel- und Verwertungssystem zu erfolgen, das sich zur freiwillige Übernahme bereit erklärt hat; sofern sich mehrere Systeme zu eine freiwilligen Übernahme bereit erklärt haben, hat die Koordinierungsstelle von diesen Systemen jenes auszuwählen, das den höchsten Verpflichtungsanteil zum Ende der Frist für die Erklärung der freiwilligen Übernahme des Abholbedarfs hat.
 - b) Sofern sich kein System für eine freiwillige Übernahme des Abholbedarfs bereit erklärt hat, hat die Weiterleitung des Abholbedarfs an das Sammel- und Verwertungssystem zu erfolgen, das den höchsten zahlenmäßigen Verpflichtungsanteil zum Zeitpunkt des Einlangens des Abholbedarfs einer Sammelstelle nach § 3 Z 13 aufweist. Für den Fall, dass die Verpflichtungsanteile von zwei oder mehreren Systemen ident sind, ist das System heranzuziehen, das den höheren Massenanteil aufweist.
 Der Zeitpunkt des Einlangens eines Abholbedarfs und das Ende der Frist für die Erklärung der freiwilligen Übernahme sind minutengenau festzustellen. Der Verpflichtungsanteil des zur Abholung verpflichteten Sammel- und Verwertungssystems ist vor der Bearbeitung eines neuen Abholbedarfs neu zu berechnen, wodurch sich eine Neureihung der Verpflichtungsanteile ergibt.
