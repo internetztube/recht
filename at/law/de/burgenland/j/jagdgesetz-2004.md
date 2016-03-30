@@ -1122,12 +1122,11 @@ beauftragen. Die Beauftragung hat auch die Verpflichtung zur Führung von Aufzei
 (6) Die Gemeinde hat eine Zusammenfassung der in ihrem Bereich von den beauftragten Personen erstatteten Meldungen in eine Liste, die das Meldedatum, den Meldezeitraum, die Anzahl der gemeldeten Abschüsse und die Namen der Meldeverpflichteten enthält, einzutragen und diese Zusammenfassung der Landesregierung bis 31. Dezember des laufenden Jahres zu übermitteln.
 
 ## § 89
-<!-- {"label":"§ 89","id":"LBG40004815","since":"2005-02-01"} -->
+<!-- {"label":"§ 89","id":"LBG40017767","since":"2016-03-30","amended_by":"LGBl. Nr. 17/2016"} -->
 
 **§ 89**
 **Sonderbestimmungen für Zugvögel**
-(1) Zu den Zugvögeln zählendes Wild ist auf seinem Rückzug zu den Nistplätzen zu schonen.
-(2) Waldschnepfen dürfen vom 1. März bis 15. April nach der Jagdart „Schnepfenstrich“ bejagt werden.
+Zu den Zugvögeln zählendes Wild ist auf seinem Rückzug zu den Nistplätzen zu schonen.
 
 ## § 90
 <!-- {"label":"§ 90","id":"LBG40004816","since":"2005-02-01"} -->
@@ -1244,7 +1243,7 @@ Die oder der Jagdausübungsberechtigte hat dafür zu sorgen, dass eine der Grö�
 Wahrnehmungen über das Auftreten einer Wildkrankheit sind von der oder dem Jagdausübungsberechtigten sowie von allen in ihrem oder seinem Jagdgebiet verwendeten oder zugelassenen Personen unbeschadet der Bestimmungen des Tierseuchengesetzes unverzüglich der Bezirksverwaltungsbehörde anzuzeigen.
 
 ## § 101
-<!-- {"label":"§ 101","id":"LBG40004827","since":"2005-02-01"} -->
+<!-- {"label":"§ 101","id":"LBG40017768","since":"2016-03-30","amended_by":"LGBl. Nr. 17/2016"} -->
 
 **§ 101**
 **Verbote sachlicher Art**
@@ -1264,7 +1263,7 @@ Wahrnehmungen über das Auftreten einer Wildkrankheit sind von der oder dem Jagd
   - a) künstliche Lichtquellen, Spiegel oder Vorrichtungen zur Beleuchtung der Ziele;
   - b) Schlingen, Netze, Leimruten, Haken, als Lockvögel benutzte geblendete oder verstümmelte lebende Vögel, betäubende Köder, Tonbandgeräte oder elektronische Tonwiedergabegeräte zu verwenden;
 - 8. Personen unter 14 Jahren zur Treibjagd zu verwenden;
-- 9. die Treib-, Drück- und Suchjagd auf Waldschnepfen im Frühjahr auszuüben;
+- 9. (Anm.: entfallen mit LGBl. Nr. 17/2016)
 - 10. Wild zu Einsprüngen anzulocken oder Wild zu Anlockungszwecken in umzäunten Flächen zu halten;
 - 11. ohne Genehmigung der Landesregierung (§ 109 Abs. 5) nicht heimisches Wild auszusetzen;
 - 12. Hochstände und Ansitze in einer geringeren Entfernung als 100 m von der Jagdgebietsgrenze ohne Zustimmung der oder des benachbarten Jagdausübungsberechtigten zu errichten und zu unterhalten, sofern es sich nicht um eine Grenze zu einem anderen Bundesland handelt, in dem keine gleichlautende Bestimmung besteht und keine Gegenseitigkeit vereinbart ist;
@@ -2081,6 +2080,13 @@ Gegen einen Bescheid des Ehrensenates können sowohl die oder der Beschuldigte a
 (4) Die Jagdbeiräte sind in allen wichtigen Fragen, die Angelegenheiten der Jagd berühren, zu hören. Sie sind von behördlichen Verfügungen, die wegen Gefahr im Verzug ohne Anhörung des Jagdbeirates getroffen wurden und denen in jagdlicher Hinsicht größere Bedeutung zukommt, ehestens zu verständigen. Außerdem obliegt ihnen die Unterstützung der Behörde in ihrer Aufsichtstätigkeit. Stellungnahmen und Äußerungen bei den Sitzungen bedürfen der Stimmenmehrheit.
 (5) Die Mitglieder der Jagdbeiräte und deren Ersatzmitglieder sind verpflichtet, bei Erfüllung ihrer Aufgaben mit Gewissenhaftigkeit und Unparteilichkeit vorzugehen und über die in Ausübung ihrer Funktion zu ihrer Kenntnis gelangenden Tatsachen Stillschweigen zu bewahren.
 
+## § 179a
+<!-- {"label":"§ 179a","id":"LBG40017771","since":"2016-03-30","amended_by":"LGBl. Nr. 17/2016"} -->
+
+**§ 179a**
+**Behörde**
+Soweit der Geltungsbereich dieses Gesetzes betroffen ist, ist zuständige Behörde für Maßnahmen nach der Verordnung (EU) Nr. 1143/2014 über die Prävention und das Management der Einbringung und Ausbreitung invasiver gebietsfremder Arten, ABl. Nr. L 317 vom 04.11.2014 S. 35, die Landesregierung. Die Landesregierung kann mit Verordnung einzelne Aufgaben an die Bezirksverwaltungsbehörden delegieren, wenn dies im Interesse der Zweckmäßigkeit, Einfachheit und Sparsamkeit gelegen ist.
+
 ## § 180
 <!-- {"label":"§ 180","id":"LBG40004905","since":"2005-02-01"} -->
 
@@ -2119,7 +2125,7 @@ Die Ausübung des Eigenjagdrechtes (§ 62) und die Pachtung von Jagdeinschlüsse
 (2) Die Organe des öffentlichen Sicherheitsdienstes haben den Jagdschutzorganen über deren Ersuchen zur Sicherung der Ausübung der Befugnisse gemäß den §§ 73 ff im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 
 ## § 184
-<!-- {"label":"§ 184","id":"LBG40008498","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->
+<!-- {"label":"§ 184","id":"LBG40017769","since":"2016-03-30","amended_by":"LGBl. Nr. 17/2016"} -->
 
 **§ 184**
 **Strafbestimmungen**
@@ -2159,7 +2165,8 @@ Die Ausübung des Eigenjagdrechtes (§ 62) und die Pachtung von Jagdeinschlüsse
 - 22. das Auftreten einer Wildkrankheit nicht meldet (§ 100);
 - 23. gegen ein Verbot sachlicher Art gemäß § 101 Abs. 1 Z 5 und 12 bis 15 verstößt oder die örtlichen Beschränkungen bei der Ausübung der Jagd (§ 103) nicht beachtet;
 - 24. ein Jagdgebiet unbefugt mit einem Gewehr, mit Fallen oder anderen Geräten, die zum Fangen oder Töten von Wild gewöhnlich verwendet werden, durchstreift (§ 106 Abs. 1 und 2) oder sich weigert, die Waffen und Geräte den Jagdaufseherinnen und Jagdaufsehern oder den Organen des öffentlichen Sicherheitsdienstes abzugeben;
-- 25. eine jagdliche Beschränkung im Interesse der Landeskultur (§ 109) nicht beachtet.
+- 25. eine jagdliche Beschränkung im Interesse der Landeskultur (§ 109) nicht beachtet;
+- 26. im Rahmen des Geltungsbereiches dieses Gesetzes den Bestimmungen der Verordnung (EU) Nr. 1143/2014 über die Prävention und das Management der Einbringung und Ausbreitung invasiver gebietsfremder Arten, ABl. Nr. L 317 vom 04.11.2014 S. 35, oder den auf Grund dieser Verordnung erlassener Maßnahmen zuwiderhandelt.
 (3) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis 1.100 Euro, im Falle ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen, wer
 - 1. einer in diesem Gesetz verfügten Anzeige- oder Meldepflicht nicht oder nicht fristgerecht nachkommt;
 - 2. verpflichtet ist, Listen oder sonstige Unterlagen zu führen oder der Behörde vorzulegen, diese Unterlagen nicht oder nicht ordnungsgemäß führt oder der Behörde nicht oder nicht ordnungsgemäß oder nicht fristgerecht vorlegt;
@@ -2255,7 +2262,7 @@ zu verwenden.
 (4) Die bis zum Ende der Jagdperiode nicht verbrauchten Mittel sind dem Land abzuführen.
 
 ## § 192
-<!-- {"label":"§ 192","id":"LBG40015478","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 192","id":"LBG40017770","since":"2016-03-30","amended_by":"LGBl. Nr. 17/2016"} -->
 
 **XVI. Hauptstück**
 **Wirksamkeitsbeginn und außer Kraft tretende Vorschriften**
@@ -2265,6 +2272,7 @@ zu verwenden.
 (2) (Verfassungsbestimmung) Mit Inkrafttreten dieses Gesetzes tritt das Bgld. Jagdgesetz 1988, LGBl. Nr. 11/1989, zuletzt geändert mit Landesgesetz LGBl. Nr. 94/2002, außer Kraft.
 (3) Die Änderungen des Inhaltsverzeichnisses und des § 188 Abs. 5, in der Fassung des Gesetzes LGBl. Nr. 10/2010, treten mit 1. Jänner 2010 in Kraft.
 (4) Das Inhaltsverzeichnis, § 26 Abs. 5, § 31 Abs. 2, 8 und 11, § 37 Abs. 2, § 41 Abs. 4, § 43 Abs. 2, § 47 Abs. 5, § 50 Abs. 2, § 56 Abs. 2, § 87 Abs. 9, § 95 Abs. 1, § 119 Abs. 4, § 121 Abs. 1,§§ 126, 127 Abs. 1 und 2, § 129 Abs. 2 Z 4, § 130 Abs. 3, § 135 Abs. 3, § 141 Abs. 1, § 145 Abs. 2, § 148 Abs. 2, § 150 Abs. 3, § 159 Abs. 1 und 2, §§ 162, 163, 166, 169 Abs. 2, die Überschrift zu § 170, § 170 Abs. 12, die Überschrift zu § 172, § 172 Abs. 1 bis 3, §§ 173, 176 Abs. 1 bis 3 und 7, § 177 Abs. 2 und 4, § 178 Abs. 1 und 2 und § 193 Abs. 8 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 29 Abs. 3, § 52 Abs. 4, § 119 Abs. 5, § 129 Abs. 2 Z 5, § 152 Abs. 1 Z 7, §§ 168, 174 und 175.
+(5) Die Änderung des Inhaltsverzeichnisses, §§ 89 und 101 Abs. 1, §§ 179a und 184 Abs. 2 in der Fassung des Gesetzes, LGBl. Nr. 17/2016, treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 193
 <!-- {"label":"§ 193","id":"LBG40015479","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
