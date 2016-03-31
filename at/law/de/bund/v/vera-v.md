@@ -13,10 +13,10 @@ language_status: "official"
 # Vermögens-, Erfolgs- und Risikoausweis-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40085465","since":"2007-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40175142","since":"2016-03-31","amended_by":"BGBl. II Nr. 301/2015"} -->
 
 **Vermögensausweis**
-§ 1. (1) Kreditinstitute haben den Vermögensausweis gemäß § 74 Abs. 1 BWG entsprechend der Anlagen A1a und A1b zu gliedern.
+§ 1. (1) Kreditinstitute haben den Vermögensausweis gemäß § 74 Abs. 1 BWG entsprechend den Anlagen A1a, A1b und A1c zu gliedern.
 (2) Kreditinstitute, die über Zweigstellen in Mitgliedstaaten (§ 10 Abs. 1 BWG) oder über Zweigstellen in Drittländern tätig werden, haben die Meldung gemäß der Anlage A1a zusätzlich bezogen
 - 1. auf das Kreditinstitut einschließlich inländischer Zweigstellen, jedoch unter Ausschluss von Zweigstellen in den Mitgliedstaaten und Drittländern, und
 - 2. auf jeden Mitgliedstaat und jedes Drittland, in dem das Kreditinstitut über eine Zweigstelle tätig wird,
@@ -24,9 +24,9 @@ zu erstatten.
 (3) Kreditinstitute aus Mitgliedstaaten, die in Österreich gemäß § 9 Abs. 1 BWG über eine Zweigstelle tätig werden, haben den Vermögensausweis gemäß § 74 Abs. 1 BWG entsprechend der Anlage A1a zu gliedern.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40085466","since":"2007-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40175143","since":"2016-03-31","amended_by":"BGBl. II Nr. 301/2015"} -->
 
-§ 2. Der Vermögensausweis gemäß der Anlage A1a ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum sechzehnten Bankarbeitstag des Folgemonats zu übermitteln. Der Vermögensausweis gemäß der Anlage A1b (Beteiligungsmeldung) ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum fünfzehnten Bankarbeitstag des Folgemonats zu übermitteln.
+§ 2. Der Vermögensausweis gemäß den Anlagen A1a und A1c ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum sechzehnten Bankarbeitstag des Folgemonats zu übermitteln. Der Vermögensausweis gemäß der Anlage A1b (Beteiligungsmeldung) ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum fünfzehnten Bankarbeitstag des Folgemonats zu übermitteln.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40085467","since":"2007-01-01"} -->
@@ -188,7 +188,7 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 (13) § 6 Abs. 1, § 11 Abs. 1 und § 14b samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 301/2015 treten mit dem der Kundmachung folgenden Tag in Kraft. § 14a samt Überschrift tritt mit 31. Dezember 2015 in Kraft und ist erstmalig auf Meldungen zum Meldestichtag 31. Dezember 2015 anzuwenden. § 1 Abs. 1, § 2 sowie die Anlagen A1a und A1c treten mit 31. März 2016 in Kraft und sind erstmalig auf Meldungen zum Meldestichtag 31. März 2016 anzuwenden. § 5 Abs. 1 Z 1, § 6 Abs. 1 Z 1, § 9 Abs. 1 Z 1 und 3, § 11 Abs. 1 Z 1 und 3, § 13 Abs. 1 Z 1 sowie die Anlagen A3a, B3a, B3c und D3a treten mit Ablauf des 30. Dezember 2015 außer Kraft und sind letztmalig auf Meldungen zum Meldestichtag 30. September 2015 anzuwenden. § 5 Abs. 1 Z 4 und Abs. 2, § 6 Abs. 1 Z 4, § 9 Abs. 1 Z 4, § 11 Abs. 1 Z 4, § 13 Abs. 1 Z 3 sowie die Anlagen A3d, B3d und D3d treten mit Ablauf des 29. September 2016 außer Kraft und sind letztmalig auf Meldungen zum Meldestichtag 30. Juni 2016 anzuwenden.
 
 ## Anl. 1/1a
-<!-- {"label":"Anl. 1/1a","id":"NOR40161215","since":"2014-02-20","amended_by":"BGBl. II Nr. 28/2014"} -->
+<!-- {"label":"Anl. 1/1a","id":"NOR40175150","since":"2016-03-31","amended_by":"BGBl. II Nr. 301/2015"} -->
 
 **Anlage A1a**
 **Vermögensausweis**
@@ -204,6 +204,14 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 **Unkonsolidiert**
 **gemäß § 1 Abs. 1 VERA-V**
 (Anm.: Anlage A1b als PDF dokumentiert)
+
+## Anl. 1/1c
+<!-- {"label":"Anl. 1/1c","id":"NOR40175160","since":"2016-03-31","amended_by":"BGBl. II Nr. 301/2015"} -->
+
+**Anlage A1c**
+**Vermögensausweis gesicherte Einlagen und Wertpapierdienstleistungen**
+**gemäß § 1 Abs. 1 VERA-V**
+(Anm.: Anlage A1c als PDF dokumentiert)
 
 ## Anl. 1/2
 <!-- {"label":"Anl. 1/2","id":"NOR40161214","since":"2014-02-20","amended_by":"BGBl. II Nr. 28/2014"} -->
