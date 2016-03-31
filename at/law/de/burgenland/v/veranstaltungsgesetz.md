@@ -13,7 +13,7 @@ language_status: "official"
 # Bgld. Veranstaltungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40013046","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+<!-- {"label":"§ 1","id":"LBG40017772","since":"2016-03-31","amended_by":"LGBl. Nr. 18/2016"} -->
 
 **I. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -32,10 +32,11 @@ language_status: "official"
 - 7. der Betrieb von Musikautomaten, Billardtischen, Fußballtischen, Kegel- und Bowlingbahnen und Automaten, die ihrer Art und Funktion nach ausschließlich der Unterhaltung von nicht schulpflichtigen Kindern dienen,
 - 8. Veranstaltungen mit Unterhaltungsmusik im Rahmen eines Gastgewerbebetriebes und auf Rechnung und Gefahr des Betriebsinhabers in der betriebseigenen gewerbebehördlich genehmigten gastgewerblichen Betriebsanlage,
 - 9. Veranstaltungen von dem Glücksspielmonopol des Bundes unterliegenden Glücksspielen,
-- 10. Veranstaltungen von Gebietskörperschaften im Rahmen der Hoheitsverwaltung und Veranstaltungen anderer Körperschaften des öffentlichen Rechtes im Rahmen ihres Wirkungsbereiches (z. B. Leistungsbewerbe der Feuerwehren und des Roten Kreuzes),
+- 10. Veranstaltungen von Gebietskörperschaften, von sonstigen Körperschaften des öffentlichen Rechts (wie etwa Feuerwehren im Sinne des Burgenländischen Feuerwehrgesetzes 1994) sowie von anerkannten Rettungsorganisationen im Sinne des Burgenländischen Rettungsgesetzes 1995 im Rahmen ihres Wirkungsbereiches,
 - 11. Veranstaltungen im Rahmen der Wahlwerbung für die Wahl des Bundespräsidenten, für die Wahl zu einem allgemeinen Vertretungskörper oder zu den satzungsgebenden Organen einer gesetzlichen beruflichen Vertretung, sofern die Veranstaltung innerhalb von zehn Wochen vor dem Wahltag durchgeführt wird,
 - 12. Veranstaltungen im Rahmen der Werbung für ein Volksbegehren, eine Volksbefragung oder eine Volksabstimmung, sofern die Veranstaltung während des Einleitungs- oder des Eintragungsverfahrens des Volksbegehrens bzw. innerhalb von zehn Wochen vor dem Tag der Volksbefragung oder der Volksabstimmung durchgeführt wird,
 - 13. Sportveranstaltungen, die eine Gefährdung der Zuschauer nicht erwarten lassen,
+- 13a. Wandertage, die eine Gefährdung der Teilnehmer nicht erwarten lassen,
 - 14. Veranstaltungen in gerichtlichen Gefangenenhäusern,
 - 15. Veranstaltungen, die unter das Burgenländische Lichtspielgesetz 1960, LGBl. Nr. 1/1962, in der jeweils geltenden Fassung, fallen,
 - 16. Theaterveranstaltungen, Konzerte und Ausstellungen in Veranstaltungsstätten gemäß § 12,
@@ -437,7 +438,7 @@ Freispiele, die beim Betrieb solcher Geschicklichkeitsautomaten erzielt werden, 
 (3) Der Bürgermeister hat die örtlich zuständige Bezirkshauptmannschaft, im Gebiet der Landeshauptstadt Eisenstadt und der Freistadt Rust die Landespolizeidirektion, von der Anmeldung unverzüglich in Kenntnis zu setzen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG12005141","since":"1994-02-01"} -->
+<!-- {"label":"§ 10","id":"LBG40017773","since":"2016-03-31","amended_by":"LGBl. Nr. 18/2016"} -->
 
 **§ 10**
 **Anmeldung**
@@ -447,9 +448,10 @@ Freispiele, die beim Betrieb solcher Geschicklichkeitsautomaten erzielt werden, 
 - 2. Name, Wohnsitz, Geburtsdatum und Staatsbürgerschaft des Veranstalters, wenn es sich um eine natürliche Person handelt,
 - 3. Bezeichnung und Sitz des Veranstalters, wenn es sich um eine juristische Person, Personengesellschaft des Handelsrechtes oder eingetragene Erwerbsgesellschaft handelt, sowie die in Z 2 genannten Daten eines verantwortlichen Beauftragten,
 - 4. Ort der Veranstaltung und genaue Bezeichnung der Veranstaltungsstätte sowie Name und Wohnsitz ihres Besitzers,
-- 5. Nachweis einer Veranstaltungsstätte im Sinne des § 12 (z. B. Bewilligungs- und Genehmigungsbescheide),
+- 5. Nachweis einer Veranstaltungsstätte im Sinne des § 12 (z. B. Bewilligungs- und Genehmigungsbescheide, Nachweise im Sinne des § 12 Abs 2 Z 6),
 - 6. die voraussichtliche Zahl der Besucher und
 - 7. Datum und Dauer der Veranstaltung, allenfalls die Anzahl der Veranstaltungen und der dafür notwendigen Zeit im Rahmen des § 9 Abs. 2.
+(2a) Die Landesregierung kann Inhalt und Form der Veranstaltungsanmeldung sowie der beizulegenden Unterlagen durch Verordnung näher festlegen.
 (3) Die Anmeldebehörde hat über die Anmeldung eine Bestätigung auszustellen.
 (4) Die Anmeldebehörde kann dem Veranstalter mit der Ausstellung der Bestätigung oder zu einem späteren Zeitpunkt mit Bescheid Auflagen vorschreiben, die notwendig sind, um eine Verletzung gesundheits-, sittlichkeits- oder sicherheitspolizeilicher Belange auszuschließen.
 (5) Die Anmeldebehörde kann dem Veranstalter zur Sicherung des ordnungsgemäßen Ablaufes von Sportveranstaltungen mit Bescheid insbesondere vorschreiben, daß
@@ -471,20 +473,20 @@ Als Ordner dürfen nur volljährige im Sinne des § 5 Abs. 2 verläßliche Perso
 (10) Der Veranstalter darf mit der Veranstaltung beginnen, wenn diese rechtzeitig angemeldet (Abs. 1) und nicht untersagt (§ 11) wurde.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG12005142","since":"1994-02-01"} -->
+<!-- {"label":"§ 11","id":"LBG40017774","since":"2016-03-31","amended_by":"LGBl. Nr. 18/2016"} -->
 
 **§ 11**
 **Untersagung**
 Die Anmeldebehörde hat die Abhaltung der Veranstaltung zu untersagen, wenn
 - 1. der Veranstalter nicht den Anforderungen des § 5 entspricht,
 - 2. die Veranstaltung einer Bewilligung bedarf,
-- 3. der Veranstalter nicht über eine Veranstaltungsstätte gemäß § 12 für die betreffende Veranstaltung verfügt,
+- 3. der Veranstalter nicht über eine Veranstaltungsstätte gemäß § 12 für die betreffende Veranstaltung verfügt und keine Ausnahme gemäß § 12 Abs. 2 vorliegt,
 - 4. die Veranstaltung unter ein Verbot der §§ 15 und 16 fällt,
 - 5. begründeter Verdacht besteht, daß durch die Veranstaltung gesundheits-, sittlichkeits- oder sicherheitspolizeiliche Belange verletzt werden,
 - 6. der Veranstalter die gemäß § 10 Abs. 2 erforderlichen Daten und Unterlagen der Behörde nicht oder nicht rechtzeitig bekanntgibt bzw. vorlegt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40013071","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+<!-- {"label":"§ 12","id":"LBG40017775","since":"2016-03-31","amended_by":"LGBl. Nr. 18/2016"} -->
 
 **V. Abschnitt**
 **Veranstaltungsstätten**
@@ -496,7 +498,12 @@ Die Anmeldebehörde hat die Abhaltung der Veranstaltung zu untersagen, wenn
 - 2. nach dem Burgenländischen Lichtspielgesetz 1960, LGBl. Nr. 1/1962, in der jeweils geltenden Fassung, genehmigte Lichtspielanlagen, wenn die Veranstaltung ihrer Art nach keine über den Rahmen der Genehmigung hinausgehende bau-, feuer-, sicherheits- oder gesundheitspolizeilichen Vorkehrungen erforderlich macht,
 - 3. nach dem Burgenländischen Baugesetz 1997, LGBl. Nr. 10/1998, in der jeweils geltenden Fassung, genehmigte Räume, die für eine größere Ansammlung von Menschen bestimmt sind, wenn die Veranstaltung ihrer Art nach keine über den Rahmen der Genehmigung hinausgehende bau-, feuer-, sicherheits- oder gesundheitspolizeilichen Vorkehrungen erforderlich macht,
 - 4. nicht standortgebundene betriebstechnische Einrichtungen für Veranstaltungen, die von der zuständigen Behörde eines anderen Bundeslandes unter gleichen oder ähnlichen Vorausetzungen, wie sie dieses Gesetz bestimmt, genehmigt wurden,
-- 5. Veranstaltungsstätten im Freien, wenn keine besonderen der Abhaltung von Veranstaltungen dienenden Anlagen oder betriebstechnische Anlagen vorhanden sind, die geeignet sind, Gefahren für das Leben und die Gesundheit von Menschen oder eine Gefährdung oder Beeinträchtigung der Umgebung, insbesondere durch Lärm, Staub, Abgase, Geruch oder Abwässer, zu verursachen, soferne für entsprechende WC-Anlagen Sorge getragen wird.
+- 5. Veranstaltungsstätten im Freien, wenn keine besonderen der Abhaltung von Veranstaltungen dienenden Anlagen oder betriebstechnische Anlagen vorhanden sind, die geeignet sind, Gefahren für das Leben und die Gesundheit von Menschen oder eine Gefährdung oder Beeinträchtigung der Umgebung, insbesondere durch Lärm, Staub, Abgase, Geruch oder Abwässer, zu verursachen, soferne für entsprechende WC-Anlagen Sorge getragen wird,
+- 6. Veranstaltungsstätten außerhalb von Gebäuden und Bauten für anmeldepflichtige Veranstaltungen im Sinne des § 9, zu denen nicht mehr als 500 gleichzeitig anwesende Personen erwartet werden, wenn der Anmeldung
+  - a. eine Bescheinigung über die Zertifizierung der im Rahmen der Veranstaltung eingesetzten betriebstechnischen Einrichtungen und Zelte durch im EWR akkreditierte Organisation zur Zertifizierung von Produkten (zB TÜV, Austrian Standards Institute) oder
+  - b. eine Bestätigung der sicherheitstechnischen Eignung der eingesetzten betriebstechnischen Einrichtungen und Zelte durch einen Fachkundigen
+beigelegt wird.
+(2a) Die Landesregierung kann durch Verordnung die näheren Erfordernisse gemäß § 12 Abs. 2 Z 6 insbesondere die Anforderungen einer Bescheinigung gemäß Z 6 lit. a sowie einer Bestätigung gemäß Z 6 lit. b bestimmen. Dabei sind hinsichtlich Flucht und Rettung, Fluchtwegkennzeichnung, Notbeleuchtung, Blitzschutz, brandschutz- sowie sicherheitstechnischen Anforderungen erforderliche Mindeststandards festzulegen.
 (3) Veranstaltungsstätten, die nach diesem Gesetz (§ 13) genehmigt wurden oder nach Abs. 2 von der Genehmigungspflicht ausgenommen sind, bedürfen keiner baubehördlichen Bewilligung. Bei Weinkosten und Volksfesten entfällt eine gesonderte baubehördliche Bewilligung nur dann, wenn
 - a) Veranstaltungen nicht mehr als vier Tage in ununterbrochener Reihenfolge hintereinander andauern und
 - b) die Veranstaltungsstätte insgesamt nicht mehr als 20 Tage im Jahr für derartige Zwecke genutzt wird.
@@ -690,7 +697,7 @@ zu bestrafen.
 - 3. Veranstaltungen mit historischem oder traditionellem Charakter.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40015495","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 26","id":"LBG40017776","since":"2016-03-31","amended_by":"LGBl. Nr. 18/2016"} -->
 
 **XI. Abschnitt**
 **§ 26**
@@ -712,6 +719,7 @@ zu bestrafen.
 (5) Die im Gesetz in der Fassung der Novelle LGBl. Nr. 2/2012 vorgesehenen Verpflichtungen im Zusammenhang mit der elektronischen Anbindung an die Bundesrechenzentrum GmbH bestehen erst, wenn seitens der Bundesrechenzentrum GmbH eine Anbindung tatsächlich möglich ist.
 (6) Das Gesetz LGBl. Nr. 2/2012 wurde einem Informationsverfahren im Sinne der Richtlinie 98/34/EG des Europäischen Parlaments und des Rates vom 22. Juni 1998 über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, in der Fassung der Richtlinie 98/48/EG des Europäischen Parlaments und des Rates vom 20. Juli 1998, ABl. Nr. L 217 vom 05.08.1998 S. 18, unterzogen (Notifikationsnummer 2011/303/A).
 (7) § 8j Abs. 7 und § 25 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 8q Abs. 2.
+(8) § 1 Abs. 4 Z 10 und 13a, § 10 Abs. 2 Z 5, § 10 Abs. 2a, § 11 Z 3, § 12 Abs. 2 Z 5 und Z 6 und § 12 Abs. 2a in der Fassung des Gesetzes LGBl. Nr. 18/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 27
 <!-- {"label":"§ 27","id":"LBG40012698","since":"2011-11-10","amended_by":"LGBl. Nr. 59/2011"} -->
