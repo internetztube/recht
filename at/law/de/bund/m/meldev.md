@@ -121,23 +121,24 @@ language_status: "official"
 § 13. Soweit sich aus der Datenverarbeitung selbst oder einen allenfalls beim Datenverkehr mit dem ZMR bekannt zu gebenden Bezug nicht die Nachvollziehbarkeit der Verwendungsvorgänge ergibt, sind Aufzeichnungen zu führen, die die Zulässigkeit der tatsächlich im Bereich des ZMR durchgeführten Verwendungsvorgänge im notwendigen Ausmaß überprüfbar machen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40053363","since":"2004-07-01","amended_by":"BGBl. II Nr. 247/2004"} -->
+<!-- {"label":"§ 14","id":"NOR40180023","since":"2016-04-01","amended_by":"BGBl. II Nr. 50/2016"} -->
 
 **Kosten der Abfrageberechtigung**
-§ 14. (1) Sonstige Abfrageberechtigte haben dem Betreiber für die Eröffnung der Abfrageberechtigung jährlich einen pauschalen Kostenersatz in der Höhe von 1 000 € zu leisten.
+§ 14. (1) Sonstige Abfrageberechtigte haben dem Betreiber für die Eröffnung der Abfrageberechtigung jährlich einen pauschalen Kostenersatz in der Höhe von 1.100 € zu leisten.
 (2) Der Kostenersatz gemäß Abs. 1 entfällt im Falle der Inanspruchnahme eines Dienstleisters (§ 3 Abs. 2), wenn dieser in der Lage ist, diese Dienstleistung für mindestens 100 Auftraggeber gleichzeitig zu erbringen.
 (3) Der Kostenersatz gemäß Abs. 1 ist innerhalb der ersten drei Monate eines jeden Verrechnungsjahres zu entrichten; das erste Verrechnungsjahr beginnt mit Eröffnung der Abfrageberechtigung.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40053365","since":"2005-01-01","amended_by":"BGBl. II Nr. 247/2004"} -->
+<!-- {"label":"§ 15","id":"NOR40180024","since":"2016-04-01","amended_by":"BGBl. II Nr. 50/2016"} -->
 
 **Verwaltungsabgaben**
-§ 15. (1) Für die Erteilung einer Auskunft aus dem ZMR im Wege des Datenfernverkehrs haben abfrageberechtigte Stellen – soweit es sich nicht um die Erfüllung der sich aus § 16a Abs. 9 MeldeG ergebenden Verpflichtungen handelt – eine Verwaltungsabgabe in der Höhe von 1 € an den Betreiber zu entrichten.
-(2) Für die Erteilung einer Auskunft aus dem ZMR im Wege des Datenfernverkehrs haben sonstige Abfrageberechtigte eine Verwaltungsabgabe in der Höhe von 3 € zu entrichten. Sonstigen Abfrageberechtigten, die auch zur Vollziehung von Gesetzen berufen sind (Beliehene), kann über Antrag an Stelle der Vorschreibung der Verwaltungsabgabe in jedem Einzelfall eine Gesamtsumme für alle Abfragen innerhalb eines Quartals vorgeschrieben werden, wobei pro Abfrage ein Rechenwert von 1 € zu veranschlagen ist.
-(3) Für Meldeauskünfte gemäß § 18 Abs. 1 MeldeG und für Meldebestätigungen gemäß § 19 Abs. 2 MeldeG, die unter Inanspruchnahme des ZMR erteilt werden, sind Verwaltungsabgaben in der Höhe von 3 € zu entrichten. Für eine Meldeauskunft gemäß § 18 Abs. 1a MeldeG ist eine Verwaltungsabgabe in der Höhe von 3 € an den Betreiber zu entrichten.
+§ 15. (1) Für die Erteilung einer Auskunft aus dem ZMR im Wege des Datenfernverkehrs haben abfrageberechtigte Stellen – soweit es sich nicht um die Erfüllung der sich aus § 16a Abs. 9 MeldeG ergebenden Verpflichtungen handelt – eine Verwaltungsabgabe in der Höhe von 1,10 € an den Betreiber zu entrichten.
+(2) Für die Erteilung einer Auskunft aus dem ZMR im Wege des Datenfernverkehrs haben sonstige Abfrageberechtigte eine Verwaltungsabgabe in der Höhe von 3,30 € an den Betreiber zu entrichten. Sonstigen Abfrageberechtigten, die auch zur Vollziehung von Gesetzen berufen sind (Beliehene), kann über Antrag an Stelle der Vorschreibung der Verwaltungsabgabe in jedem Einzelfall eine Gesamtsumme für alle Abfragen innerhalb eines Quartals vorgeschrieben werden, wobei pro Abfrage ein Rechenwert von 1,10 € zu veranschlagen ist.
+(3) Für Meldeauskünfte gemäß § 18 Abs. 1 MeldeG und § 18 Abs. 1b MeldeG, die unter Inanspruchnahme des ZMR erteilt werden, sind Verwaltungsabgaben in der Höhe von 3,30 € zu entrichten. Für Meldebestätigungen gemäß § 19 MeldeG, die unter Inanspruchnahme des ZMR erteilt werden, sind Verwaltungsabgaben in der Höhe von 3 € zu entrichten. Für eine Meldeauskunft gemäß § 18 Abs. 1a MeldeG ist eine Verwaltungsabgabe in der Höhe von 3,30 € an den Betreiber zu entrichten.
 (3a) Für eine mit Amtssignatur elektronisch signierte Meldebestätigung gemäß § 17 Abs. 3 Z 2 E-GovG ist eine Verwaltungsabgabe in der Höhe von 3 € an den Betreiber zu entrichten.
 (4) Die in § 16a Abs. 8 MeldeG vorgesehene Befreiung von der Entrichtung der Verwaltungsabgabe gemäß Abs. 1 für Organe der Sicherheitsbehörden und Gemeinden bleibt unberührt.
-(5) Handelt es sich bei abfrageberechtigten Stellen um Organe der Länder fällt die Verwaltungsabgabe gemäß Abs. 1 nicht an, wenn das jeweilige Land an den Betreiber einen Pauschalbetrag entrichtet. Der Betrag beträgt jährlich 0,02 € pro Einwohner des Landes. Die Einwohnerzahl bestimmt sich nach dem Ergebnis der letzten Volkszählung. Der Betrag ist jeweils im ersten Quartal für das laufende Kalenderjahr zu entrichten.
+(5) Handelt es sich bei abfrageberechtigten Stellen um Organe der Länder fällt die Verwaltungsabgabe gemäß Abs. 1 nicht an, wenn das jeweilige Land an den Betreiber einen Pauschalbetrag entrichtet. Der Betrag beträgt jährlich 0,04 € pro Einwohner des Landes. Die Einwohnerzahl bestimmt sich nach dem Ergebnis der letzten Volkszählung. Der Betrag ist jeweils im ersten Quartal für das laufende Kalenderjahr zu entrichten.
+(6) Handelt es sich bei sonstigen Abfrageberechtigten um gesetzlich anerkannte Kirchen oder Religionsgemeinschaften, fällt die Verwaltungsabgabe gemäß Abs. 2 nicht an, wenn die jeweilige Kirche oder Religionsgemeinschaft an den Betreiber einen Pauschalbetrag entrichtet. Dieser beträgt jährlich 0,04 € pro Mitglied der jeweiligen Kirche oder Religionsgemeinschaft. Die Anzahl ihrer Mitglieder ist dem Bundesminister für Inneres von der jeweiligen Kirche oder Religionsgemeinschaft anlässlich der Bekanntgabe der Nutzung dieser Option und nachfolgend jeweils bis zum 1. März glaubhaft zu machen. Der errechnete Betrag ist erstmalig drei Monate nach Aufnahme der Nutzung und danach jeweils im ersten Quartal für das laufende Kalenderjahr zu entrichten.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40028335","since":"2002-03-01"} -->
@@ -163,6 +164,29 @@ language_status: "official"
 (3) Die Bereitstellung von Information über Änderungen von Meldedaten erfolgt durch die tägliche Bereitstellung einer Tabelle über die im ZMR erfolgten Änderungen. Diese enthält die verschlüsselten bereichsspezifischen Personenkennzeichen (bPK-ZP und bPK der teilnehmenden Datenanwendung) jener Datensätze des ZMR, die sich innerhalb des letzten Tages geändert haben.
 (4) Der Bundesminister für Inneres kann die technischen Spezifikationen zur Bereitstellung und Nutzung des Änderungsdienstes in einer technischen Leistungsbeschreibung veröffentlichen. Die Abfrage der geänderten Datensätze hat unter Verwendung des verschlüsselten bPK-ZPs, sowie, um sicherzustellen, dass ein teilnehmendes Register betroffen ist, des Nach- oder Familiennamens innerhalb von 14 Tagen ab Bereitstellung der Tabelle gemäß Abs. 3 in einem Anfrageverfahren entsprechend der technischen Leistungsbeschreibung zu erfolgen.
 
+## § 18
+<!-- {"label":"§ 18","id":"NOR40180027","since":"2016-04-01","amended_by":"BGBl. II Nr. 50/2016"} -->
+
+**Abmeldung unter Verwendung der Funktion Bürgerkarte**
+§ 18. (1) Die Abmeldung volljähriger Menschen von einer Unterkunft (§ 4 Abs. 2a MeldeG) kann unter Verwendung der Funktion Bürgerkarte (§ 4 Abs. 1 E-GovG) im Datenfernverkehr erfolgen.
+(2) Nach erfolgter Authentifizierung des abzumeldenden Menschen unter Verwendung der Funktion Bürgerkarte sind dessen aufrechte Wohnsitze im Zuge einer Abfrage im ZMR so anzuzeigen, dass ein Wohnsitz oder mehrere Wohnsitze ausgewählt werden können. Nach erfolgter Übermittlung der Auswahl im Wege des Datenfernverkehrs an den Betreiber des ZMR hat dieser die Abmeldungen im ZMR für die jeweilige Meldebehörde vorzunehmen und diese davon zu verständigen.
+(3) Der Betreiber hat dem Meldepflichtigen eine Bestätigung über die erfolgte(n) Abmeldung(en) entweder in Form einer Ausfertigung des Gesamtdatensatzes, oder auf Verlangen des Meldepflichtigen in Form einer Ausfertigung der zuletzt geänderten Meldedaten, jeweils mit seiner Amtssignatur versehen, im Wege des Datenfernverkehrs zur Verfügung zu stellen.
+(4) Der gemäß § 4 Abs. 2a MeldeG festzulegende Zeitpunkt, ab dem eine Abmeldung unter Verwendung der Funktion Bürgerkarte nach § 4 Abs. 2a MeldeG vorgenommen werden kann, ist der 1. April 2016.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40180028","since":"2016-04-01","amended_by":"BGBl. II Nr. 50/2016"} -->
+
+**Führung der Gästeverzeichnisse**
+§ 19. (1) Der Beherbergungsbetrieb hat Gästeverzeichnisse gemäß § 10 MeldeG mittels automationsunterstützter Datenverarbeitung (elektronisches Gästeverzeichnis) oder von der Meldebehörde signierter Gästeverzeichnisblattsammlung zu führen.
+(2) Die Einbringung der Daten gemäß § 5 Abs. 1 und 3 MeldeG in ein elektronisches Gästeverzeichnis gemäß Abs. 1 erfolgt bei Unterkunftnahme durch
+- 1. elektronisches Festhalten des Schriftbildes der zum vorgenommenen Meldevorgang verarbeiteten Daten einschließlich der geleisteten Unterschrift (elektronische Einbringung durch Scannen) oder
+- 2. elektronisches Erfassen der Meldedaten und Übernahme der elektronisch erfassten Unterschrift oder
+- 3. elektronische Einbringung mit qualifizierter elektronischer Signatur.
+(3) Eintragungen in elektronische Gästeverzeichnisse haben hinsichtlich des Inhalts dem Muster der Anlage A (Gästeverzeichnisblatt) zu entsprechen. Darüber hinaus haben Gästeverzeichnisblätter sowie Eintragungen in elektronische Gästeverzeichnisse nach Abs. 2 eine laufende, nicht veränderbare Nummerierung aufzuweisen; nach Maßgabe des lokalen Bedarfes kann der Text zusätzlich fremdsprachig abgefasst werden.
+(4) Wird ein Gästeverzeichnis automationsunterstützt geführt, hat der Inhaber des Beherbergungsbetriebes sicherzustellen, dass geeignete, dem jeweiligen Stand der Technik entsprechende Vorkehrungen getroffen werden, um einen Zugriff von unberechtigten Menschen oder Systemen auf die automationsunterstützte Datenverarbeitung und eine Einsicht in diese zu verhindern. Automationsunterstützt verarbeitete Daten sind drei Jahre zu speichern und dürfen darüber hinaus solange aufbewahrt werden, als dies zur Erfüllung gesetzlicher Verpflichtungen notwendig ist. Danach sind sie zu löschen. § 14 DSG 2000 gilt.
+(5) Wird ein Gästeverzeichnis als Gästeverzeichnisblattsammlung geführt, hat der Inhaber des Beherbergungsbetriebes Vorsorge zu treffen, dass den Meldepflichtigen kein anderes, für Dritte ausgefülltes Gästeverzeichnisblatt zugänglich gemacht wird. Gästeverzeichnisblattsammlungen sind drei Jahre ab der letzten Eintragung aufzubewahren und dürfen darüber hinaus solange aufbewahrt werden, als dies zur Erfüllung gesetzlicher Verpflichtungen notwendig ist. Gästeverzeichnisblätter haben dem Muster der Anlage A (Gästeverzeichnisblatt) zu entsprechen, wobei für Mitreisende auch eine dem Inhalt der Anlage A entsprechende Liste beigelegt werden kann.
+(6) Der gemäß § 23 Abs. 12 MeldeG festzulegende Zeitpunkt, ab dem Gästeverzeichnisse nach § 10 MeldeG zu führen sind, ist der 1. April 2016. Zu diesem Zeitpunkt im Beherbergungsbetrieb vorhandene Gästeblätter und elektronische Gästeblattsammlungen die der Anlage B des MeldeG in der Fassung des Bundesgesetzes BGBl I Nr. 50/2012 entsprechen, dürfen bis zum 31. Juli 2017 weiterverwendet werden.
+
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40180025","since":"2016-02-18","amended_by":"BGBl. II Nr. 50/2016"} -->
 
@@ -173,3 +197,10 @@ language_status: "official"
 (4) Die §§ 1 Z 3, 6a, 8 Abs. 4, 14 Abs. 2 und 3, 15 Abs. 2, 3 und 5 in der Fassung der Verordnung BGBl. II Nr. 247/2004 treten mit 1. Juli 2004 in Kraft. § 15 Abs. 3a in der Fassung der Verordnung BGBl. II Nr. 247/2004 tritt mit 1. Jänner 2005 in Kraft.
 (5) Die §§ 14 Abs.1, 15, 18 sowie 19 samt Überschriften in der Fassung der Verordnung BGBl. II Nr. 50/2016 sowie die Anlage A in der Fassung der Verordnung BGBl. II Nr. 50/2016, treten mit 1. April 2016 in Kraft. § 17 in der Fassung der Verordnung BGBl. II Nr. 50/2016, tritt an dem der Kundmachung folgenden Tag in Kraft.
 (Anm.: Abs. 6 bis 8 aufgehoben durch BGBl. II Nr. 65/2010)
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40180029","since":"2016-04-01","amended_by":"BGBl. II Nr. 50/2016"} -->
+
+**Anlage A**
+**Gästeverzeichnisblatt**
+(Anm.: Das Gästeverzeichnisblatt ist als PDF dokumentiert)
