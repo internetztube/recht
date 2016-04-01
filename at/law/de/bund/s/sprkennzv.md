@@ -13,11 +13,12 @@ language_status: "official"
 # Sprengmittelkennzeichnungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40148859","since":"2013-04-05"} -->
+<!-- {"label":"§ 1","id":"NOR40178123","since":"2016-04-01","amended_by":"BGBl. II Nr. 431/2015"} -->
 
 **Eindeutige Kennzeichnung**
 § 1. (1) Die eindeutige Kennzeichnung umfasst
-- 1. den Namen des Herstellers,
+- 1. den Namen, den eingetragenen Handelsnamen oder die eingetragene Handelsmarke und die Postanschrift des Herstellers,
+- 1a. wenn der Hersteller nicht in der Europäischen Union niedergelassen ist, die Angaben zum Hersteller nach Z 1 sowie den Namen, den eingetragenen Handelsnamen oder die eingetragene Handelsmarke und die Postanschrift des Importeurs,
 - 2. die Buchstaben AT zur Kennzeichnung Österreichs als Herstellungs- oder Einfuhrmitgliedstaat,
 - 3. drei Ziffern zur Bezeichnung der Produktionsstätte (§ 11 Abs. 4 SprG),
 - 4. den eindeutigen Produktcode und logistische Informationen, die vom Hersteller anzugeben sind und
@@ -40,6 +41,15 @@ language_status: "official"
 - 5. bei Primern, die nicht unter die Ausnahmebestimmung des § 2 Abs. 7 SprG fallen sowie Boostern mit einem Klebeetikett anzubringen oder direkt auf die Primer und Booster aufzudrucken, wobei ein entsprechendes Etikett auch auf jedem Behälter mit Primern oder Boostern anzubringen ist;
 - 6. bei Sprengschnüren mit einem Klebeetikett auf die Rolle anzubringen oder direkt auf die Rolle aufzudrucken, wobei die eindeutige Kennzeichnung entweder alle fünf Meter auf der äußeren Umhüllung oder auf der gepressten inneren Plastikschicht unmittelbar unter der Außenfaser der Sprengschnüre und ein entsprechendes Etikett auch auf jedem Behälter mit Sprengschnüren anzubringen ist; jede Sprengschnur, die unter die Ausnahmeregelung des § 1 Abs. 4 fällt, ist auf der Rolle oder Spule und gegebenenfalls auch zusätzlich auf der kleinsten Verpackungseinheit mit einer eindeutigen Kennzeichnung zu markieren;
 - 7. bei Dosen und Fässern mit Schieß- und Sprengmitteln mit einem Klebeetikett anzubringen oder ist direkt auf die Dose oder das Fass aufzudrucken.
+
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40178125","since":"2016-04-01","amended_by":"BGBl. II Nr. 431/2015"} -->
+
+**Anbringen des CE-Kennzeichens**
+§ 2a. (1) Die CE-Kennzeichnung hat den allgemeinen Grundsätzen des Artikel 30 der Verordnung (EG) Nr. 765/2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates, ABl. Nr. L 218 vom 13.08.2008 S. 30, zu entsprechen.
+(2) Das CE-Kennzeichen ist auf dem Schieß- und Sprengmittel selbst sichtbar, lesbar und dauerhaft anzubringen. Bei zu kennzeichnenden Schieß- und Sprengmitteln, die aufgrund ihrer Größe, Form oder Gestaltung nicht mit dem CE-Kennzeichen versehen werden können, ist dieses auf jeder kleinsten Verpackungseinheit anzubringen. Diese ist zu versiegeln.
+(3) Zeichen oder Aufschriften, die geeignet sind, Dritte über die Bedeutung und die Form des CE-Kennzeichens irrezuführen, dürfen auf dem Schieß- und Sprengmittel selbst oder der Verpackung nicht angebracht werden. Andere Zeichen dürfen auf dem Schieß- und Sprengmittel selbst oder der Verpackung angebracht werden, wenn Sichtbarkeit und Lesbarkeit des CE-Kennzeichens und anderer verpflichtender Angaben nicht beeinträchtigt werden.
+(4) Wenn in der Phase der Fertigungskontrolle nicht die benannte Stelle tätig war, die die EU-Konformitätsbewertung gemäß § 12f SprG vorgenommen hat, so ist hinter dem CE-Kennzeichen die Kennnummer der weiteren benannten Stelle anzubringen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40148861","since":"2013-04-05"} -->
