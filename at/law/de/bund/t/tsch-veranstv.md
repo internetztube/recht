@@ -31,11 +31,12 @@ language_status: "official"
 (4) Die Betreuung der Tiere hat durch eine im Verhältnis zum Tierbestand ausreichend große Anzahl von geeigneten Betreuungspersonen zu erfolgen aus deren Werdegang oder Tätigkeit glaubhaft ist, dass sie die übliche erforderliche Versorgung der gehaltenen Tierarten sicherstellen und vornehmen können.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40096858","since":"2008-02-23","amended_by":"BGBl. II Nr. 70/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40180428","since":"2016-04-01","amended_by":"BGBl. II Nr. 69/2016"} -->
 
 **Allgemeine Mindestanforderungen**
-§ 2. (1) Für die Haltung von Tieren im Rahmen von Tierausstellungen, Tierschauen, Tiermärkten und Tierbörsen gelten, sofern im Folgenden nichts anderes bestimmt wird, die Mindestanforderungen der 1. Tierhaltungsverordnung, BGBl. II Nr. 485/2004, und der 2. Tierhaltungsverordnung, BGBl. II Nr. 486/2004.
-(2) Wildfänge mit Ausnahme von Fischen dürfen weder ausgestellt noch zum Kauf oder Tausch angeboten werden, soweit dadurch nicht geltenden bereits vor dem 1. Jänner 2005 erlassenen landesgesetzlichen Regelungen widersprochen wird.
+§ 2. (1) Für die Haltung von Tieren im Rahmen von Tierausstellungen, Tierschauen, Tiermärkten und Tierbörsen sind die Mindestanforderungen der 1. Tierhaltungsverordnung, BGBl. II Nr. 485/2004, und der 2. Tierhaltungsverordnung, BGBl. II Nr. 486/2004, jeweils in der geltenden Fassung, einzuhalten, sofern nicht in den Anlagen dieser Verordnung abweichende Bestimmungen vorgesehen sind. Bei Tierbörsen werden Kaufbörsen, bei denen Tiere Besuchern zum Kauf angeboten werden, von Tauschbörsen, bei denen von Tierhaltern und Züchtern ihre Tiere gegen Tiere derselben Tierklasse (Säugetiere, Vögel, Reptilien, Amphibien, Fische) getauscht werden können, unterschieden.
+(2) Wildfänge mit Ausnahme von Fischen dürfen weder ausgestellt noch zum Tausch angeboten werden, soweit dadurch nicht geltenden bereits vor dem 1. Jänner 2005 erlassenen landesgesetzlichen Regelungen widersprochen wird.
+(2a) Kaufbörsen mit Wildtieren sind verboten.
 (3) Es dürfen nur offensichtlich gesunde, unverletzte, gut genährte und in ihrem Verhalten nicht gestörte Tiere in die Veranstaltungsörtlichkeit eingebracht, zur Prämierung zugelassen, zur Schau gestellt oder zum Tausch oder Verkauf angeboten werden.
 (4) Es dürfen nur solche Tiere in die Veranstaltungsörtlichkeit eingebracht werden, die keiner veterinärbehördlichen Verkehrsbeschränkung unterliegen. Vor Einbringung der Tiere in die Veranstaltungsörtlichkeit hat der Aussteller dem Veranstalter gegenüber schriftlich zu bestätigen, dass die eingebrachten Tiere aus Beständen stammen, die nicht wegen einer anzeigepflichtigen Tierseuche gesperrt sind.
 (5) Hochträchtige Säugetiere, die voraussichtlich während oder kurz nach der Veranstaltung gebären werden oder die in einem Zeitraum von sieben Tagen vor der Veranstaltung geboren haben, dürfen nicht an Veranstaltungen teilnehmen. Jungtiere, die noch gesäugt werden, dürfen nur mit ihrem Muttertier ausgestellt werden. Ohne ihr Muttertier dürfen Jungtiere erst dann ausgestellt werden, wenn sie schon zur selbstständigen Futter- und Wasseraufnahme fähig sind.
@@ -183,22 +184,22 @@ language_status: "official"
 (3) Die ununterbrochene Aufenthaltsdauer der Hunde und Katzen in der Ausstellung darf zwölf Stunden nicht überschreiten. Die Tiere dürfen während der Nacht nicht in den Ausstellungsräumen verbleiben.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40059983","since":"2005-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40180429","since":"2016-04-01","amended_by":"BGBl. II Nr. 69/2016"} -->
 
 **4. Abschnitt**
 **Besondere Bestimmungen für Tausch- und Erwerbsbörsen**
-**Allgemeine Mindestanforderungen**
-§ 17. (1) Tausch- und Erwerbsbörsen dürfen einschließlich Einbringung und Abtransport der Tiere höchstens zwölf Stunden dauern.
-(2) Wurde dem Veranstalter eine Dauerbewilligung im Sinne des § 28 Abs. 1 zweiter Satz TSchG erteilt, so ist die Abhaltung von Tausch- und Erwerbsbörsen der Behörde mindestens eine Woche vor Beginn der Veranstaltung anzuzeigen. Diese Anzeige hat Ort, Datum, Beginn und voraussichtliches Ende der Veranstaltung zu beinhalten. Weiters hat der Veranstalter in der Meldung bekannt zu geben, welche Tierklassen (Säugetiere, Vögel, Reptilien, Amphibien, Fische) auf der Tausch- und Erwerbsbörse angeboten werden und in welchem Zeitraum Tiere, die für den Tausch oder Verkauf vorgesehen sind, in die Veranstaltungsstätte eingebracht werden.
-(3) Die für den Tausch und Verkauf vorgesehenen Tiere dürfen erst dann in die Veranstaltungsstätte eingebracht werden, wenn der Veranstalter den Namen und die Adresse des Tierhalters sowie Art und Anzahl der von diesem zum Verkauf oder Tausch vorgesehenen Tiere im Börsenprotokoll gemäß § 18 Abs. 1 schriftlich festgehalten hat.
+**Allgemeine Mindestanforderungen für Tierbörsen**
+§ 17. (1) Tierbörsen dürfen einschließlich Einbringung und Abtransport der Tiere höchstens zwölf Stunden dauern.
+(2) Wurde dem Veranstalter eine Dauerbewilligung im Sinne des § 28 Abs. 1 zweiter Satz TSchG erteilt, so ist die Abhaltung von Tierbörsen der Behörde mindestens zwei Wochen vor Beginn der Veranstaltung anzuzeigen. Diese Anzeige hat Ort, Datum, Beginn und voraussichtliches Ende der Veranstaltung zu beinhalten. Weiters hat der Veranstalter in der Meldung bekannt zu geben, welche Tierklassen (Säugetiere, Vögel, Reptilien, Amphibien, Fische) auf der Börse angeboten werden und in welchem Zeitraum die Tiere in die Veranstaltungsstätte eingebracht werden.
+(3) Die für den Verkauf oder Tausch vorgesehenen Tiere dürfen erst dann in die Veranstaltungsstätte eingebracht werden, wenn der Veranstalter den Namen und die Adresse des Tierhalters sowie Art und Anzahl der von diesem zum Verkauf oder Tausch vorgesehenen Tiere im Börsenprotokoll gemäß § 18 Abs. 1 schriftlich festgehalten hat. Des Weiteren müssen dem Veranstalter vom Tierhalter die Bestätigung über die allenfalls gemäß § 25 TSchG erforderliche Meldung der Haltung sowie gegebenenfalls die Bestätigung der erfolgten Meldung der Zucht gemäß § 31 Abs. 4 TSchG vorgelegt werden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40059984","since":"2005-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40180430","since":"2016-04-01","amended_by":"BGBl. II Nr. 69/2016"} -->
 
-**Besondere Verpflichtungen des Verantwortlichen**
-§ 18. (1) Der Verantwortliche hat über die Personen, die Tiere zum Kauf oder Tausch anbieten, sowie über die Art und Anzahl der angebotenen Tiere ein Börsenprotokoll zu führen.
-(2) Der Verantwortliche hat sicherzustellen, dass das Anbieten von Reptilien den Mindestanforderungen der Anlage 5, das Anbieten von Fischen und Amphibien den Mindestanforderungen der Anlage 6 und das Anbieten von Vögeln den Mindestanforderungen der Anlage 7 entspricht.
-(3) Anbieter, die Tiere in Unterkünften oder unter Bedingungen anbieten, die den Bestimmungen des Tierschutzgesetzes, den Mindestanforderungen der Anlagen 5, 6 oder 7 oder sonstigen Bestimmungen dieser Verordnung nicht entsprechen, sind aus der Tausch- oder Verkaufsbörse auszuschließen.
+**Besondere Verpflichtungen des Verantwortlichen bei Tierbörsen**
+§ 18. (1) Der Verantwortliche hat über die Personen, die Tiere zum Tausch oder Verkauf anbieten, sowie über die Art und Anzahl der angebotenen Tiere ein Börsenprotokoll zu führen.
+(2) Der Verantwortliche hat sicherzustellen, dass das Anbieten von Reptilien, Amphibien und Fischen den Mindestanforderungen der Anlage 5 und das Anbieten von in Anlage 6 genannten Vögeln den in dieser Anlage angeführten Mindestanforderungen entspricht, soweit die dort genannten Anforderungen von den in § 2 Abs. 1 genannten Tierhaltungsverordnungen abweichen.
+(3) Anbieter, die Tiere in Unterkünften oder unter Bedingungen anbieten, die den Bestimmungen des Tierschutzgesetzes, den Bestimmungen dieser Verordnung oder den in den Anlagen festgelegten Mindestanforderungen nicht entsprechen, sind von der Tierbörse auszuschließen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40059985","since":"2005-01-01"} -->
@@ -216,11 +217,11 @@ language_status: "official"
 (2) § 2 Abs. 1, 2 und 2a, §§ 17 und 18 sowie die Anlagen 1, 3 4, 5 und 6 in der Fassung der Verordnung BGBl. II Nr. 69/2016 treten mit 1. April 2016 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40059987","since":"2005-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40180432","since":"2016-04-01","amended_by":"BGBl. II Nr. 69/2016"} -->
 
 **Anlage 1**
 **zu § 7 Abs. 1**
-**Unterkünfte für Kaninchen**
+**Unterkünfte für Hauskaninchen**
 **Käfiggröße mindestens 50 x 50 x 45 cm – jeweils 1 Tier**
 **(Zwergrassen und Kleine Rassen):**
 Kleinwidder, Rhönkaninchen, Kleinchinchilla, Marburger Fehkaninchen, Sachsengold, Deilenaar, Schweizer Fehkaninchen, Luxkaninchen, Kleinsilberkaninchen, Dreifarben Kleinschecken, Englische Scheckenkaninchen, Holländer – Kaninchen, Lohkaninchen, Marderkaninchen, Siamesen, Schwarzgrannen, Hermelin, Zwergschecken-Kaninchen, Farbenzwergkaninchen, Dreifarbenschecken – Rex, Havanna – Rex, Schwarz – Rex, Gelb – Rex, Blaugrauer – Rex, Feh – Rex, Lux – Rex, Loh – Rex, Marder – Rex, Russen – Rex, Rex – Zwerge, Fuchskaninchen, Fuchszwerge
@@ -275,24 +276,29 @@ Voliere: 100 x 200 x 100 cm, 2 Tiere
 Voliere: 200 x 200 x 200 cm, 2 Tiere
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40059989","since":"2005-01-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40180433","since":"2016-04-01","amended_by":"BGBl. II Nr. 69/2016"} -->
 
 **Anlage 3**
 **zu § 10 Abs. 1**
 **Unterkünfte für Haustaubenrassen**
-Kleine Taubenrassen (alle Tümmler und Brieftauben)
-40 x 40 x 40 cm (Länge, Breite, Höhe) - jeweils ein Tier Mittelgroße Taubenrassen (Formentauben, Warzentauben, Huhntauben, Kropftauben, Farbentauben, Trommeltauben, Strukturtauben) 50 x 50 x 50 cm (Länge, Breite, Höhe) - jeweils ein Tier Große Taubenrassen (altdeutsche Kröpfer, ungarische Riesentauben, Römer, Saarlandtauben, Montaubantauben)
-60 x 60 x 60 cm (Länge, Breite, Höhe) - jeweils ein Tier
+Mindestkäfigmaße für jeweils ein Tier:
+Kleine Tauben: 40 x 40 x 40 cm (Länge, Breite, Höhe)
+Aachener Lackschildmövchen, Altdeutsche Mövchen, Altenburger Trommeltauben, Altholländische Kapuziner, Altholländische Mövchen, Altorientalische Mövchen, Altösterreichischer Tümmler, Altstämmer, Altwiener Hochflugtauben, Amsterdamer Bärtchentümmler, Anatolische Mövchen, Anatolische Ringschläger, Antwerpener Smerlen, Arabische Trommeltauben, Arader Tümmler, Barbarisi Mövchen, Batschkaer Langschnäbeliger Tümmler, Bayerischer Hochflieger, Belgische Ringschläger, Berliner Kurze, Berliner Lange, Berner Gugger, Berner Halbschnäbler, Berner Lerche, Berner Rieselkopf, Berner Spiegelschwanz, Berner Weißschwanz, Bernhardiner Schecken, Blagodarer Tümmler, Botoschaner Tümmler, Böhmentauben, Bremer Tümmler, Breslauer Tümmler, Broder Purzler, Brünner Kröpfer, Budapester Hochflieger, Budapester Kiebitze, Budapester Kurze, Bursa Tümmler, Cakalroller, Chinesentaube, Chinesischer Tümmler, Damascener, Dänischer Stieglitz, Dänischer Tümmler, Danziger Hochflieger, Debreciner Roller, Deutsche Farbenschwanz Mövchen, Deutsche Langschnäbelige Tümmler, Deutsche Modeneser, Deutsche Nönnchen, Deutsche Schautippler, Deutsche Schildmövchen, Domestic Show Flight, Dominomövchen, Echterdinger Farbentauben, Eichbühler, Einfarbige Mövchen (African Owls), Einfarbige Schweizertaube, Eisker Doppelkuppige Positurtümmler, Eistauben glattfüßig, Elbinger Weißköpfe, Elsterpurzler, Englische Long Faced Tümmler, Englische Nonnen, Englische Owlmövchen, Englische Short Faced Tümmler, Englische Zwerg Kröpfer, Erlauer Tümmler, Feldfarbentauben, Felegyharzer Tümmler, Figurita Mövchen, Fränkische Feldtauben, Fränkische Herzschecken, Fränkische Samtschildtauben, Gimpeltauben, Glanztauben, Göteburg Tümmler, Griwun Tümmler, Groninger Slenken, Gumbiner Weißköpfe, Habul-Ruman Mövchen, Hamburger Schimmel, Hamburger Sticken, Hamburger Tümmler, Hannoversche Tümmler, Italienische Mövchen, Jassyer Tümmler, Kalotten, Kasaner Tümmler, Kasseler Tümmler, Katalanischer Tümmler, Kiewer Tümmler, Kölner Tümmler glattfüßig, Komorner Tümmler, Königsberger Farbenköpfe, Königsberger Reinaugen, Köröser Tümmler, Krasnodarer Mittelschnäbeliger Tümmler, Lausitzer Purzler, Luzerner Einfarbige, Luzerner Elmer, Luzerner Goldkragen, Luzerner Kupferkragen, Luzerner Rieselkopf, Luzerner Schildtauben, Luzerner Weißschwanz, Mährische Strasser, Märkische Elstern, Memeler Hochflieger, Modena, Mookeetauben, Moskauer Schwarzgeelsterte Tümmler, Münsterländer Feldtauben, Niederländische Hochflieger, Nordkaukasische Positurtümmler, Norwegische Tümmler, Nürnberger Lerchen, Orientalische Mövchen, Orientalische Roller, Österreichische Fischertauben, Österreichischer Weißschwanz, Ostpreußische Werfer, Persische Roller, Polnische Langschnäbelige Tümmler, Polnische Mövchen, Pommersche Schaukappen, Portugiesische Tümmler, Posener Farbenköpfe, Poster, Prachener Kanik, Prager Tümmler, Rakonitzer Tümmler, Regensburger Tümmler, Rheinische Ringschläger, Rostocker Tümmler, Rschewer Sternschwanztümmler, Rumänische Geelsterte Bärtchentümmler, Rumänische Nackthalstümmler, Rumänische Weißschwanztümmler, Schirastümmler, Schlesische Farbenköpfe, Schlesische Mohrenköpfe, Schöneberger Streifige, Schwedische Tümmler, Serbischer Hochflieger, Sibirische Positurtümmler, Siebenbürger Doppelkuppige Tümmler, Sisaker Roller, Speelderken, St. Galler Flügeltaube, Staparer Tümmler, Stargarder Tümmler, Startauben, Stettiner Tümmler, Stralsunder Hochflieger, Südbatschkaer Tümmler, Süddeutsche Blassen glattfüßig, Süddeutsche Kohllerchen, Süddeutsche Latztauben glattfüßig, Süddeutsche Mohrenköpfe, Süddeutsche Mönchtauben glattfüßig, Süddeutsche Schildtauben, Süddeutsche Schnippen, Süddeutsche Tigermohren, Süddeutsche Weißschwänze, Szegediner Hochflieger, Székesfehérvárer Purzler, Szolonoker Tümmler, Taganroger Tümmler, Temeschburger Schecken, Thüringer Brüster, Thüringer Einfarbige glattfüßig, Thüringer Flügeltauben, Thüringer Goldkäfertauben, Thüringer Mäusertauben, Thüringer Mönchtauben, Thüringer Mondtauben, Thüringer Schildtauben, Thüringer Schnippen, Thüringer Schwalben, Thüringer Storchtauben, Thüringer Weißschwänze, Thüringer Weißlätze glattfüßig, Thurgauer Elmer, Thurgauer Mehlfarbige, Thurgauer Mönch, Thurgauer Schild, Thurgauer Weißschwanz, Triganino (Italienische Modeneser), Tulaer Sternschwanztümmler, Turbiteenmövchen, Turbitmövchen, Usbekische Tümmler, Warschauer Schmetterling, West-of-England-Tümmler, Wiener Gansel, Wiener Hochflugtauben, Wiener Kurze, Wiener Röserlscheck, Wiener Tümmler, Wiener Weißschild, Wiggertaler Farbenschwanz, Wolga Positurtümmler, Züricher Weißschwanz.
+Mittelgroße Tauben: 50 x 50 x 50 cm (Länge, Breite, Höhe)
+Aachener Band Kröpfer, Aargauer Weißschwanz, Agarantauben, Ägyptische Segler, Altdeutscher Mohrenkopf, Altholländische Tümmler, Amsterdamer Kröpfer, Armavir Tümmler, Basraer Wammentauben, Bayerische Kröpfer, Beneschauer Taube, Berliner Langlatschige Tümmler, Bernburger Trommeltauben, Bialostocka Kalotten, Böhmische Flügelschecken, Briever Schwarzkopf, Bucharische Trommeltauben, Carneau, Carrier, Cauchois, Coburger Lerchen, Deutsche Gabelschwanz Trommeltauben, Deutsche Schnabelkuppige Trommeltauben, Deutsche Doppelkuppige Trommeltauben, Deutsche Schautauben, Dragoon, Dresdener Trommeltauben, Eistauben belatscht, Elster Kröpfer, Englische Kröpfer, Englische Trommeltauben, Exhibition Homer, Florentiner, Fränkische Bagdetten, Fränkische Trommeltauben, Französische Sottobanca, Französische Bagdetten, Französische Kröpfer, Gelockte Wammentauben, Genter Kröpfer, Genuine Homer, Giant Homer, Giertauben, Hana Kröpfer, Harzburger Trommeltauben, Hessische Kröpfer, Holländische Kröpfer, Huhnschecken, Indianer, Indische Pfautauben, Jiennense Kröpfer, King, Kölner Tümmler belatscht, Lahore, Libanon Tauben, Liller Kröpfer, Lockentauben, Luchstauben, Machenero Kröpfer, Mährische Weißplatten Kröpfer, Malteser, Mittelhäuser, Mondain, Niederbayerischer Kröpfer, Niederländische Schönheitsbrieftaube, Norwich Kröpfer, Nürnberger Bagdetten, Nürnberger Schwalbe, Österreichischer Gansel Kröpfer, Perückentauben, Pfautauben, Pommersche Kröpfer, Rafeno Kröpfer, Romagnoli, Sächsische Brüster, Sächsische Feldfarbentauben, Sächsische Flügeltauben, Sächsische Kröpfer, Sächsische Mönchtauben, Sächsische Mondtauben, Sächsische Paffentauben, Sächsische Schildtauben, Sächsische Schwalben, Sächsische Storchtauben, Sächsische Verkehrtflügeltauben, Sächsischer Weißschwanz, Schlesische Kröpfer, Schmalkadener Mohrenköpfe, Schmöllner Trommeltauben, Schweizer Kröpfer, Seldschukentauben, Sevillano Kröpfer, Show Antwerp, Show Homer, Show Racer, Slowakischer Kröpfer, Soultzer Hauben, Spanier Tauben, Starwitzer Kröpfer, Steiger Kröpfer, Steinheimer Bagdetten, Steller Kröpfer, Strasser, Süddeutsche Blassen belatscht, Süddeutsche Latztauben belatscht, Süddeutsche Mönchtauben belatscht, Syrische Segler, Syrische Wammentauben, Texaner, Thüringer Einfarbige belatscht, Thüringer Kröpfer, Thüringer Weißköpfe, Thüringer Weißlätze belatscht, Tschechischer Eiskröpfer, Ungarische Schautaube, Valencia Kröpfer, Verkehrtflügel Kröpfer, Vogtländer-Weißkopf Trommeltauben, Voorburger Kröpfer, Württemberger Mohrenkopf.
+Große Tauben: 60 x 60 x 60 cm (Länge, Breite, Höhe)
+Altdeutsche Kröpfer, Montauban, Römer, Saarlandtauben, Slowakische Riesentauben, Ungarischer Riesenkröpfer, Ungarische Riesentaube.
+Nicht in der Liste genannte Rassen sind entsprechend ihrer Gesamtlänge und Fußbefiederung vergleichbaren Rassen zuzuordnen.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40059990","since":"2005-01-01"} -->
+<!-- {"label":"Anl. 4","id":"NOR40180434","since":"2016-04-01","amended_by":"BGBl. II Nr. 69/2016"} -->
 
 **Anlage 4**
 **zu § 11 Abs. 1**
 **Tierschauen mit anderen Vögeln als Hausgeflügel und Haustauben**
 **I Haltung in Ausstellungskäfigen (Mindestkäfigmaße, gelten jeweils für einen Vogel)**
 - 1. Ausstellungskäfige für Farbkanarien, Gesangskanarien, Positurkanarien, Mischlinge, Cardueliden sowie in Größe und Verhalten vergleichbare Vögel (zB Sperlinge, Ammern, Laubsänger, etc.)
-Mindestfläche 540 cm², Mindesthöhe 29 cm²
+Mindestfläche 540 cm², Mindesthöhe 29 cm
 - 2. Ausstellungskäfige für rassenspezifische Positurkanarien Positurkanarien der Rassen Yorkshire und Frisé, etc. 28 x 17,6 x 38 cm (L x B x H)
 Positurkanarien der Rasse Border
 30,5 x 12 x 29,5 cm (L x B x H)
@@ -329,9 +335,11 @@ Voliere: 2 x 1 x 2 m od. 4 m³
 **Kakadus (Genus Cacatua) alle Arten bis 38 cm Gesamtlänge**
 Voliere: 1 x 1 x 2 m od. 2 m³
 zB: Goffinikakadu (C. goffini), Kleiner Gelbhaubenkakadu (C.s.sulphurea), Orangehaubenkakadu (C.s.citrinocristata)
-**Kakadus (Genus Cacatua) alle Arten über 38 cm Gesamtlänge Voliere: 2 x 1 x 2 m od. 4 m³**
-z.B.: Molukkenkakadu (C. moluccensis), Großer Gelbhaubenkakadu (C.g.galerita), Tritonkakadu (C. triton), Weißhaubenkakadu (C. alba)
-**Amazonen (Genus Amazona) alle Arten bis 38 cm Gesamtlänge Voliere: 1 x 1 x 2 m od. 2 m³**
+**Kakadus (Genus Cacatua) alle Arten über 38 cm Gesamtlänge**
+Voliere: 2 x 1 x 2 m od. 4 m³
+z. B.: Molukkenkakadu (C. moluccensis), Großer Gelbhaubenkakadu (C.g.galerita), Tritonkakadu (C. triton), Weißhaubenkakadu (C. alba)
+**Amazonen (Genus Amazona) alle Arten bis 38 cm Gesamtlänge**
+Voliere: 1 x 1 x 2 m od. 2 m³
 z.B: Blaustirnamazone (A. aestiva), Venezuelaamazone (A. amazonica)
 **Amazonen (Genus Amazona) alle Arten über 38 cm Gesamtlänge**
 Voliere: 2 x 1 x 2 m od. 4 m³
@@ -344,61 +352,38 @@ Voliere: 2 x 2 x 2 m od. 8 m³
 Voliere: 2,5 x 2 x 2 m od. 10 m³
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40096860","since":"2008-02-23","amended_by":"BGBl. II Nr. 70/2008"} -->
+<!-- {"label":"Anl. 5","id":"NOR40180435","since":"2016-04-01","amended_by":"BGBl. II Nr. 69/2016"} -->
 
 **Anlage 5**
 **zu § 18 Abs. 2**
-**Mindestanforderungen für Tausch- und Erwerbsbörsen mit Reptilien (Reptilienbörsen)**
-1. Anforderungen an Unterkünfte:
-1.1. Für den An- und Abtransport sowie für die zeitweilige Unterbringung von nicht ausgestellten Reptilien und Amphibien sind thermostabile Behältnisse (zB Kühldosen, Styroporboxen oder Ähnliches) zu verwenden; erforderlichenfalls sind sie durch Wärmeakkus oder -flaschen zu temperieren.
-1.2. Als Ausstellungsunterkünfte für Reptilien dürfen außer Terrarien und Aquarien nur Klarsichtboxen, die über eine ausreichende Belüftung verfügen, Verwendung finden.
-1.3. Die Ausstellungsunterkünfte müssen mit einem geeigneten Bodensubstrat zur Aufnahme von Ausscheidungen eingestreut sein.
-1.4. Bei Echsen hat die Seitenlänge der Ausstellungsunterkünfte der Länge des angebotenen Tieres zu entsprechen; bei Schlangen muss eine Seitenlänge der halben Gesamtlänge des Tieres entsprechen.
-1.5. Tiere, die einzeln gehalten werden müssen, müssen auch einzeln zum Verkauf angeboten werden. Tiere, die in einer Gruppe aufgezogen wurden oder in Gruppen leben, dürfen nur als Gruppe verkauft werden und sollen auch zusammen in einer Unterkunft untergebracht werden.
-1.6. Die Unterkünfte müssen sauber gehalten werden.
-1.7. Die Unterkünfte sind in einer Mindesthöhe von 70 cm (Tischhöhe) aufzustellen.
-2. Verbote
-2.1. Das Anbieten und der Verkauf von Chamäleons auf Tausch- und Verkaufsbörsen ist aus Tierschutzgründen verboten.
-2.2. Verboten sind
-2.2.1. das Beklopfen sowie das Schütteln der Käfige und Behälter,
-2.2.2. die Mitnahme von Hunden in die Ausstellungsräume
-(Anm.: 2.2.3. aufgehoben durch BGBl. II Nr. 70/2008)
-2.3. Die Entnahme von Tieren aus den Unterkünften darf ausschließlich durch den Anbieter erfolgen.
-3. Überwachung
-3.1. Die angebotenen Tiere sind ständig durch den Anbieter zu beaufsichtigen. Im Bedarfsfall hat er eine andere Person mit der Überwachung zu beauftragen.
-3.2. Solange die Tierbörse öffentlich zugänglich ist, hat eine qualifizierte und zuverlässige Aufsichtsperson über die Einhaltung dieser Bestimmungen zu wachen.
+**Mindestanforderungen für Tauschbörsen mit Reptilien, Amphibien und Fischen**
+1. Anforderungen an Unterkünfte zusätzlich zu den Bestimmungen der 2. Tierhaltungsverordnung:
+1.1. Für den An- und Abtransport sind thermostabile Behältnisse (z. B. Kühldosen, Styroporboxen oder Ähnliches) zu verwenden; erforderlichenfalls sind sie durch Wärmeakkus oder -flaschen zu temperieren.
+1.2. Die Ausstellungsunterkünfte müssen mit einem geeigneten Bodensubstrat zur Aufnahme von Ausscheidungen eingestreut sein.
+1.3. Für Tiere, die der natürlichen Nahrungskette unterliegen, ist ein Sichtschutz erforderlich.
+1.4. Tiere, die einzeln gehalten werden müssen, müssen auch einzeln zum Tausch angeboten werden. Tiere, die in einer Gruppe aufgezogen wurden oder in Gruppen leben, dürfen nur als Gruppe getauscht werden und sollen auch zusammen in einer Unterkunft untergebracht werden.
+1.5. Die Unterkünfte müssen sauber gehalten werden.
+1.6. Die Unterkünfte sind in einer Mindesthöhe von 70 cm (Tischhöhe) aufzustellen.
+1.7 Eine ausreichende Belüftung der Unterkünfte ist sicherzustellen.
+2. Besondere Bestimmungen für Fische hinsichtlich Wasserbeschaffenheit:
+2.1. Um ein starkes Absinken des Wasserspiegels in den Behältern während der Börse zu verhindern, ist nach Bedarf Wasser nachzufüllen.
+2.2. Die Wassertemperatur und Wasserqualität in den Behältnissen muss während der gesamten Veranstaltungsdauer den Bedürfnissen der jeweils angebotenen Fische entsprechen.
+3. Verbote
+3.1. Das Anbieten von Chamäleons auf Tauschbörsen ist verboten.
+3.2. Verboten sind:
+3.2.1. das Beklopfen sowie das Schütteln der Käfige und Behälter;
+3.2.2. die Mitnahme von Hunden in die Ausstellungsräume.
+3.3. Die Entnahme von Tieren aus den Unterkünften darf ausschließlich durch den Anbieter erfolgen.
+4. Überwachung
+4.1. Die angebotenen Tiere sind ständig durch den Anbieter zu beaufsichtigen. Im Bedarfsfall hat er eine andere Person mit der Überwachung zu beauftragen.
+4.2. Solange die Tierbörse öffentlich zugänglich ist, hat eine qualifizierte und zuverlässige Aufsichtsperson über die Einhaltung dieser Bestimmungen zu wachen.
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40059992","since":"2005-01-01"} -->
+<!-- {"label":"Anl. 6","id":"NOR40180437","since":"2016-04-01","amended_by":"BGBl. II Nr. 69/2016"} -->
 
 **Anlage 6**
 **zu § 18 Abs. 2**
-**Mindestanforderungen für Tausch- und Erwerbsbörsen mit Fischen und Amphibien (Fisch- und Amphibienbörsen)**
-1. Anforderungen an Unterkünfte
-1.1. Für den An- und Abtransport sowie für die zeitweilige Unterbringung von nicht ausgestellten Amphibien und Fischen sind thermostabile Behältnisse (zB Kühldosen, Styroporboxen oder Ähnliches) zu verwenden; erforderlichenfalls sind sie durch Wärmeakkus oder -flaschen zu temperieren.
-1.2. Für Tiere, die der natürlichen Nahrungskette unterliegen, ist ein Sichtschutz ist erforderlich.
-1.3. Als Ausstellungsunterkünfte für Amphibien dürfen nur außer in Terrarien und Aquarien Klarsichtboxen, die über eine ausreichende Belüftung verfügen müssen, verwendet werden.
-1.4. Die Ausstellungsunterkünfte sind erforderlichenfalls mit einem geeigneten Bodensubstrat zur Aufnahme von Ausscheidungen auszustatten.
-1.5. Bei Amphibien hat die Seitenlänge der Ausstellungsunterkunft der eineinhalbfachen Kopf-Rumpflänge des angebotenen Tieres zu entsprechen.
-1.6. Die Ausstellungsunterkünfte für Fische müssen größenmäßig den Anforderungen der angebotenen Tiere entsprechen. Behälter mit einem Wasservolumen von weniger als einem Liter dürfen nicht verwendet werden.
-1.7. Werden Fische in Beuteln angeboten, so müssen diese ausreichend groß sein. Außer bei kleinen Fischen (weniger als fünf cm Körperlänge) muss jedem Fisch ein Wasservolumen von ca. einem Liter zur Verfügung stehen.
-1.8. Das Luftvolumen muss mindestens das Doppelte des Wasservolumens betragen. Die Beutel müssen so aufgestellt werden, dass sie besichtigt werden können, ohne sie anheben zu müssen.
-1.9. Das Anbieten von Fischen in Beuteln darf höchstens zwei Stunden dauern.
-1.10. Die Behältnisse sind in einer Mindesthöhe von 70 cm (Tischhöhe) aufzustellen.
-1.11. Das Beklopfen und das Schütteln der Behälter sind verboten.
-2. Wasserbeschaffenheit
-2.1. Um ein starkes Absinken des Wasserspiegels in den Behältern während der Börse zu verhindern, ist nach Bedarf Wasser nachzufüllen.
-2.2. Die Wassertemperatur und Wasserqualität in den Behältnissen muss während der gesamten Veranstaltungsdauer den Bedürfnissen der jeweils angebotenen Fische entsprechen.
-3. Überwachung
-Die angebotenen Tiere sind ständig durch den Anbieter zu beaufsichtigen. Im Bedarfsfall hat er eine andere Person mit der Überwachung zu beauftragen.
-Solange die Tierbörse öffentlich zugängig ist, hat eine qualifizierte und zuverlässige Aufsichtsperson über die Einhaltung dieser Bestimmungen zu wachen.
-
-## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40059993","since":"2005-01-01"} -->
-
-**Anlage 7**
-**zu § 18 Abs. 2**
-**I. Mindestanforderungen für Tausch- und Erwerbsbörsen mit Vögeln**
+**Mindestanforderungen für Tierbörsen mit Vögeln**
 **Für folgende Vogelarten dürfen die folgenden Mindestabmessungen nicht unterschritten werden:**
 **Haustaubenrassen (maximal zwei Tiere pro Käfig)**
 Kleine Rassen: 40 x 40 x 40 cm
@@ -408,13 +393,12 @@ Werden Tauben in größeren als den angeführten Käfigen untergebracht, so kann
 **Hühnervögel ausgenommen Fasane und Puten (maximal zwei Tiere pro Käfig)**
 Kleine Rassen (sowie Rebhühner und Steinhühner): 50 x 50 x 50 cm Mittelgroße Rassen (sowie Perlhühner): 60 x 60 x 60 cm Große Rassen: 70 x 70 x 70 cm
 **Enten (maximal zwei Tiere pro Käfig): 70 x 70 x 70 cm**
-Gänse, Puten und Fasane (maximal zwei Tiere pro Käfig): 100 x 100 x 100 cm
+**Gänse, Puten und Fasane (maximal zwei Tiere pro Käfig): 100 x 100 x 100 cm**
 Wird Geflügel in größeren als den angeführten Käfigen untergebracht, so kann die Besatzdichte unter Berücksichtigung der Verträglichkeit der Tiere erhöht werden, sofern die halbe Bodenfläche frei bleibt.
 **Pfaue**
 Pfaue sind in verletzungssicheren Transportkisten anzubieten. Die Gesamtverweildauer von Pfauen bei der Veranstaltung darf drei Stunden nicht übersteigen.
 **Wachteln**
-Aufbaumende Wachteln (zB Virginiawachtel) dürfen nur in Käfigen mit den Mindestmaßen 40 x 40 x 40 cm angeboten werden. Es dürfen nicht mehr als zwei Tiere pro Käfig untergebracht werden.
-Für alle anderen Vogelarten gelten die Mindestmaße gemäß Anlage 4.
+Aufbaumende Wachteln (zB Virginiawachtel) dürfen nur in Käfigen mit den Mindestmaßen 40 x 40 x 40 cm angeboten werden. Es dürfen nicht mehr als zwei Tiere pro Käfig untergebracht werden. Für alle anderen Vogelarten gelten die Mindestmaße gemäß Anlage 4.
 **II. Für Tausch- und Erwerbsbörsen mit Vögeln gelten zusätzlich die folgenden Anforderungen:**
 1. Sonstige Anforderungen an Käfige
 1.1. Der Verantwortliche hat sicherzustellen, dass die Vögel nur in gereinigten und desinfizierten Käfigen untergebracht werden.
