@@ -13,14 +13,14 @@ language_status: "official"
 # Meldegesetz 1991
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40016957","since":"2002-03-01","amended_by":"BGBl. I Nr. 28/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40147361","since":"2016-04-01","amended_by":"BGBl. I Nr. 16/2013"} -->
 
 **Begriffsbestimmungen**
 § 1. (1) Unterkünfte sind Räume, die zum Wohnen oder Schlafen benutzt werden.
 (2) Unterkunftgeber ist, wer jemandem, aus welchem Grunde immer, Unterkunft gewährt.
 (3) Beherbergungsbetriebe sind Unterkunftsstätten, die unter der Leitung oder Aufsicht des Unterkunftgebers oder eines von diesem Beauftragten stehen und zur entgeltlichen oder unentgeltlichen Unterbringung von Gästen zu vorübergehendem Aufenthalt bestimmt sind. Beaufsichtigte Camping- oder Wohnwagenplätze sowie Schutzhütten gelten als Beherbergungsbetriebe.
 (4) Wohnungen sind Unterkünfte, soweit es sich nicht um Beherbergungsbetriebe handelt. Fahrzeuge und Zelte gelten dann als Wohnung, wenn sie im Gebiet derselben Gemeinde länger als drei Tage als Unterkunft dienen.
-(5) Meldedaten sind sämtliche auf dem Meldezettel (§ 9), dem Gästeblatt (§ 10) oder der Hauptwohnsitzbestätigung (§ 19a) festgehaltenen personenbezogenen Daten sowie die Melderegisterzahl (ZMR-Zahl), nicht jedoch die Unterschriften.
+(5) Meldedaten sind sämtliche auf dem Meldezettel (§ 9), im Gästeverzeichnis (§ 10) oder auf der Hauptwohnsitzbestätigung (§ 19a) festgehaltenen personenbezogenen Daten sowie die Melderegisterzahl (ZMR-Zahl), nicht jedoch die Unterschriften.
 (5a) Identitätsdaten sind die Namen, das Geschlecht, die Geburtsdaten (Ort, Datum, Bundesland, wenn im Inland gelegen, und Staat, wenn im Ausland gelegen), die Melderegisterzahl (ZMR-Zahl) und die Staatsangehörigkeit, bei Fremden überdies Art, Nummer, Ausstellungsbehörde und Ausstellungsdatum sowie der Staat der Ausstellung ihres Reisedokumentes.
 (6) Ein Wohnsitz eines Menschen ist an einer Unterkunft begründet, an der er sich in der erweislichen oder aus den Umständen hervorgehenden Absicht niedergelassen hat, dort bis auf weiteres einen Anknüpfungspunkt von Lebensbeziehungen zu haben.
 (7) Der Hauptwohnsitz eines Menschen ist an jener Unterkunft begründet, an der er sich in der erweislichen oder aus den Umständen hervorgehenden Absicht niedergelassen hat, diese zum Mittelpunkt seiner Lebensbeziehungen zu machen; trifft diese sachliche Voraussetzung bei einer Gesamtbetrachtung der beruflichen, wirtschaftlichen und gesellschaftlichen Lebensbeziehungen eines Menschen auf mehrere Wohnsitze zu, so hat er jenen als Hauptwohnsitz zu bezeichnen, zu dem er das überwiegende Naheverhältnis hat.
@@ -56,7 +56,7 @@ language_status: "official"
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 16/2013)
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40147362","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
+<!-- {"label":"§ 4","id":"NOR40147363","since":"2016-04-01","amended_by":"BGBl. I Nr. 16/2013"} -->
 
 **Unterkunft in Wohnungen; Abmeldung**
 § 4. (1) Wer seine Unterkunft in einer Wohnung aufgibt, ist innerhalb von drei Tagen davor oder danach bei der Meldebehörde abzumelden.
@@ -66,16 +66,16 @@ language_status: "official"
 (4) Die Meldebehörde hat die Abmeldung auf der schriftlichen Ausfertigung des Gesamtdatensatzes (§ 16) des Betroffenen oder auf dessen Verlangen auf einer Ausfertigung der zuletzt geänderten Meldedaten durch Anbringung des Meldevermerkes zu bestätigen, der dem Meldepflichtigen als Nachweis der Abmeldung zu übergeben ist. Erfolgt eine Abmeldung bei einer gemäß Abs. 2 oder § 3 Abs. 3 zuständigen Meldebehörde, so erfolgt die Berichtigung des Zentralen Melderegisters durch diese; der betroffenen Meldebehörde (Abs. 1) ist im Wege des Zentralen Melderegisters die Möglichkeit zu bieten, sich darüber in Kenntnis zu setzen.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40016968","since":"2002-03-01","amended_by":"BGBl. I Nr. 28/2001"} -->
+<!-- {"label":"§ 4a","id":"NOR40147364","since":"2016-04-01","amended_by":"BGBl. I Nr. 16/2013"} -->
 
 **Vornahme der An- und der Abmeldung**
-§ 4a. (1) Die An- und Abmeldung ist erfolgt, sobald der Meldebehörde der entsprechend vollständig ausgefüllte Meldezettel vorliegt.
-(2) Der An- und der Abmeldevermerk bestehen aus der Amtsstampiglie, dem Datum der Anbringung des Vermerks und der Unterschrift des Amtsorgans.
+§ 4a. (1) Die An- und Abmeldung ist erfolgt, sobald der Meldebehörde der entsprechend vollständig ausgefüllte Meldezettel vorliegt. Im Falle einer Abmeldung gemäß § 4 Abs. 2a ist die Abmeldung erfolgt, wenn der Behörde die dem Meldezettel entsprechenden Daten übermittelt wurden.
+(2) Der An- und der Abmeldevermerk bestehen aus der Amtsstampiglie, dem Datum der Anbringung des Vermerks und der Unterschrift des Amtsorgans. Im Falle einer Abmeldung gemäß § 4 Abs. 2a tritt an die Stelle des Abmeldevermerks die Amtssignatur des Betreibers.
 (3) Die für den Meldepflichtigen bestimmte Ausfertigung der Meldedaten (§§ 3 Abs. 4 sowie 4 Abs. 4) sowie der vorgelegte Meldezettel sind diesem unverzüglich auszufolgen oder zuzuleiten; sie verbleiben bei der Behörde, solange die Identität des zu Meldenden nicht mit der jeweils gebotenen Verlässlichkeit festgestellt ist. Zu Dokumentationszwecken ist die Behörde ermächtigt, eine Ablichtung des Meldezettels aufzubewahren.
 (4) Ist auf Grund eines vollständig ausgefüllten Meldezettels die Unterkunft des Betroffenen in einem Haus mit mehreren Wohnungen nicht eindeutig einer bestimmten Wohnung zuordenbar, ist die Behörde ermächtigt, eine solche Zuordnung von sich aus durch Ergänzungen des Meldezettels hinsichtlich Stiege und Türnummer vorzunehmen; der Meldepflichtige hat die dazu erforderlichen Angaben zu machen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12063631","since":"1992-03-01"} -->
+<!-- {"label":"§ 5","id":"NOR40169880","since":"2016-04-01","amended_by":"BGBl. I Nr. 52/2015"} -->
 
 **Unterkunft in Beherbergungsbetrieben**
 § 5. (1) Wer als Gast in einem Beherbergungsbetrieb Unterkunft nimmt, ist ohne Rücksicht auf die Unterkunftsdauer unverzüglich, jedenfalls aber innerhalb von 24 Stunden nach seinem Eintreffen, durch Eintragung in ein Gästeblatt anzumelden.
@@ -90,7 +90,7 @@ language_status: "official"
 § 6. Fremde, die der Meldepflicht unterliegen und im Bundesgebiet einer Erwerbstätigkeit nachgehen, deren Ausübung an eine behördliche Erlaubnis gebunden ist, sind ungeachtet einer gemäß § 5 bestehenden Meldepflicht auch bei der Meldebehörde an- und abzumelden. Hiefür gelten die Bestimmungen der §§ 3 und 4 sinngemäß.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40147349","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
+<!-- {"label":"§ 7","id":"NOR40147366","since":"2016-04-01","amended_by":"BGBl. I Nr. 16/2013"} -->
 
 **Erfüllung der Meldepflicht**
 § 7. (1) Die Meldepflicht trifft den Unterkunftnehmer.
@@ -114,16 +114,11 @@ language_status: "official"
 § 9. Der Meldezettel hat hinsichtlich Inhalt und Form der Anlage A zu entsprechen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40113339","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 10","id":"NOR40147367","since":"2016-04-01","amended_by":"BGBl. I Nr. 16/2013"} -->
 
-**Gästeblattsammlung**
-§ 10. (1) Die Inhaber von Beherbergungsbetrieben oder deren Beauftragte haben zur Erfüllung der Meldepflicht eine von der Meldebehörde signierte Gästeblattsammlung aufzulegen. Die für die Eintragung der Meldedaten bestimmten Blätter der Gästeblattsammlung haben eine laufende Numerierung aufzuweisen und hinsichtlich Inhalt und Form dem Muster der Anlage B zu entsprechen; nach Maßgabe lokalen Bedarfes kann der Text jedoch zusätzlich fremdsprachig vorgedruckt werden.
-(2) Die Inhaber von Beherbergungsbetrieben oder deren Beauftragte haben Vorsorge zu treffen, daß den Meldepflichtigen kein anderes, für Dritte ausgefülltes Gästeblatt zugänglich gemacht wird. Dies gilt nicht für die Gästeblattsammlung unbewirtschafteter Schutzhütten.
-(3) Die Eintragungen in der Gästeblattsammlung sind fortlaufend und für jeden Gast gesondert vorzunehmen; bei Familien (Ehegatten, Eltern, Kinder) und eingetragenen Partnern, die gleichzeitig Unterkunft nehmen, genügt die gemeinsame Eintragung in ein Gästeblatt, sofern alle Familienmitglieder denselben Familiennamen oder die eingetragenen Partner einen gleichlautenden Nachnamen führen und dieselbe Staatsangehörigkeit besitzen.
-(4) In den Fällen des § 5 Abs. 3 ist im Gästeblatt auch die Gesamtzahl der Mitglieder der Reisegruppe einzutragen. Das Herkunftsland der Reiseteilnehmer ist, zahlenmäßig gegliedert, gesondert anzugeben.
-(5) Der Meldepflichtige, bei einer gemeinsamen Eintragung nach Abs. 3 der Ersteingetragene, hat mit seiner Unterschrift die Richtigkeit der Meldedaten zu bestätigen. Der Reiseleiter hat bei einer Anmeldung nach Abs. 4 mit seiner Unterschrift außerdem die Richtigkeit der Angaben über die Anzahl der Mitglieder der Reisegruppe und über deren Herkunftsland zu bestätigen.
-(6) Die Gästeblattsammlung ist drei Jahre ab dem Zeitpunkt der letzten Eintragung aufzubewahren. Der Meldebehörde und den Organen des öffentlichen Sicherheitsdienstes ist auf Verlangen jederzeit in diese Einsicht zu gewähren.
-(7) Anstelle der Auflegung einer Gästeblattsammlung gemäß Abs. 1 können Inhaber eines Beherbergungsbetriebes die Meldedaten der Gäste automationsunterstützt verarbeiten. Diesfalls erfolgt die Anmeldung gemäß § 5 durch Bekanntgabe der entsprechenden Daten durch den Gast an den Inhaber des Beherbergungsbetriebes; Unterschriftsleistungen gemäß Abs. 5 erfolgen auf schriftlichen Wiedergaben der zum vorgenommenen Meldevorgang verarbeiteten Daten. So gespeicherte Daten sind drei Jahre zu speichern und danach zu löschen und die unterschriebenen schriftlichen Wiedergaben zu vernichten. Der Meldebehörde und den Organen des öffentlichen Sicherheitsdienstes ist auf Verlangen jederzeit Zugriff auf die Daten zu gewähren und erforderlichenfalls sind ihnen schriftliche Wiedergaben der Meldevorgänge auszuhändigen. Der Bundesminister für Inneres kann durch Verordnung Regelungen über Datensicherheitsmaßnahmen bei der automationsunterstützten Verarbeitung von Meldedaten in Beherbergungsbetrieben festlegen.
+**Gästeverzeichnis**
+§ 10. (1) Der Inhaber eines Beherbergungsbetriebes oder dessen Beauftragter hat ein Verzeichnis über die bei ihm untergebrachten Gäste zu führen (Gästeverzeichnis), aus dem die Daten gemäß § 5 Abs. 1 und 3 sowie das Datum der Ankunft und der Abreise ersichtlich sind. Der Bundesminister für Inneres ist ermächtigt, durch Verordnung die näheren Bestimmungen betreffend die Verfahren zur Einbringung der Daten in das Gästeverzeichnis, dessen Form sowie Datensicherheitsmaßnahmen festzulegen.
+(2) Die Aufzeichnungen gemäß Abs. 1 sind drei Jahre ab dem Zeitpunkt der Eintragung aufzubewahren. Der Meldebehörde und den Organen des öffentlichen Sicherheitsdienstes ist auf Verlangen jederzeit in diese Aufzeichnungen Einsicht zu gewähren. Bei automationsunterstützter Verarbeitung sind auf deren Verlangen schriftliche Ausfertigungen aus dem Gästeverzeichnis auszuhändigen oder die Daten im Datenfernverkehr zu übermitteln.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40113340","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
@@ -325,7 +320,7 @@ Anm. 1: Artikel II Z 15 der Novelle BGBl. I Nr. 28/2001 lautet: „In § 20 Abs.
 § 21b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in der männlichen Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40154693","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 22","id":"NOR40147369","since":"2016-04-01","amended_by":"BGBl. I Nr. 16/2013"} -->
 
 **3. ABSCHNITT:**
 **Straf-, Übergangs- und Schlußbestimmungen**
@@ -335,7 +330,7 @@ Anm. 1: Artikel II Z 15 der Novelle BGBl. I Nr. 28/2001 lautet: „In § 20 Abs.
 - 2. eine Anmeldung vornimmt, obwohl keine Unterkunftnahme erfolgt ist oder
 - 3. eine Abmeldung vornimmt, obwohl die Unterkunft nicht aufgegeben werden soll oder
 - 4. bei einer An-, Ab- oder Ummeldung unrichtige Identitätsdaten (§ 1 Abs. 5) angibt oder
-- 5. als Inhaber eines Beherbergungsbetriebes oder als dessen Beauftragter Gästeblätter unvollständig ausfüllt (§ 7 Abs. 5), gegen die Vorschriften des § 10 Abs. 1 oder 6 über die Führung der Gästeblattsammlung verstößt oder der Meldebehörde oder einem Organ des öffentlichen Sicherheitsdienstes trotz Verlangens nicht Einsicht in die Gästeblattsammlung gewährt oder
+- 5. als Inhaber eines Beherbergungsbetriebes oder als dessen Beauftragter das Gästeverzeichnis unvollständig befüllt oder sonst gegen die Vorschriften des § 10 verstößt oder
 - 6. als Meldepflichtiger gegen seine Verpflichtung nach § 12 Abs. 1 verstößt oder
 - 7. als Unterkunftgeber gegen seine Verpflichtung nach § 12 Abs. 2 verstößt oder
 - 8. gegen § 16a Abs. 5a verstößt,
@@ -346,7 +341,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 726 Euro, im W
 - 3. sich als Unterkunftgeber weigert, die ausgefüllten Meldezettel zu unterschreiben oder
 - 4. einen Meldezettel als Unterkunftgeber unterschreibt, obwohl er Grund zur Annahme hat, daß der Betroffene die Unterkunft tatsächlich nicht bezogen hat oder nicht innerhalb einer Woche beziehen wird oder
 - 5. als Unterkunftgeber gegen § 8 Abs. 2 verstößt oder
-- 6. als Inhaber eines Beherbergungsbetriebes oder als dessen Beauftragter gegen seine Verpflichtungen nach § 7 Abs. 6 oder nach § 10 Abs. 2 verstößt,
+- 6. als Inhaber eines Beherbergungsbetriebes oder als dessen Beauftragter gegen seine Verpflichtungen nach § 7 Abs. 6 verstößt,
 begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 360 Euro, im Wiederholungsfall mit Geldstrafe bis zu 1 090 Euro, zu bestrafen.
 (2a) Wer vorsätzlich und gegen Entgelt veranlasst, dass sich ein anderer ohne tatsächlich Unterkunft genommen zu haben an einer Unterkunft anmeldet, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1500 Euro zu bestrafen. Der Versuch ist strafbar.
 (3) Eine Verwaltungsübertretung liegt nicht vor, wenn eine Tat nach dem Abs. 1, 2 oder 2a den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet.
@@ -428,14 +423,6 @@ Die Novellierungsanweisungen Z 31 und 32 der Novelle BGBl. I Nr. 16/2013 konnten
 Aufenthaltsdauer, Lage des Arbeitsplatzes oder der Ausbildungsstätte, Ausgangspunkt des Weges zum Arbeitsplatz oder zur Ausbildungsstätte, Wohnsitz der übrigen, insbesondere der minderjährigen Familienangehörigen und der Ort, an dem sie ihrer Erwerbstätigkeit nachgehen, ausgebildet werden oder die Schule oder den Kindergarten besuchen, Funktionen in öffentlichen und privaten Körperschaften. Der Hauptwohnsitz ist für die Eintragung in die „Wählerevidenz“ sowie für verschiedene andere Rechtsbereiche (z. B. Kfz-Zulassung, waffenrechtliche Urkunden, Sozialhilfe) maßgeblich.
 - 5. Bedenken Sie bitte, dass eine Änderung des Hauptwohnsitzes oder eines weiteren Wohnsitzes auch noch weitere Mitteilungspflichten (z. B. Kfz-Zulassung) begründen kann.
 **Rückseite**
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40113364","since":"2010-01-01"} -->
-
-**Anlage B**
-(Anm.: Die Novellierungsanweisung Z 11 der Novelle BGBl. I Nr. 135/2009 konnte nicht eingearbeitet werden und lautet:
-11. In Anlage B werden nach dem Wort „FAMILIENNAME“ die Wortfolge „oder NACHNAME“ sowie nach dem Wort „EHEGATTE“ die Wortfolge „oder EINGETRAGENER PARTNER“ eingefügt.)
-/Dokumente/Bundesnormen/NOR40113364/hauptdokument.img1is.png
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40147360","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
