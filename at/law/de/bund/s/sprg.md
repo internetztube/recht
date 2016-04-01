@@ -13,7 +13,7 @@ language_status: "official"
 # Sprengmittelgesetz 2010
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40112185","since":"2010-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40175901","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
 
 **1. TEIL**
 **ALLGEMEINER TEIL**
@@ -22,7 +22,7 @@ language_status: "official"
 **1. Abschnitt**
 **Geltungsbereich**
 **Geltungsbereich**
-§ 1. Dieses Bundesgesetz regelt die Herstellung, die Verarbeitung, den Handel, den Erwerb, den Besitz, die Verbringung, die Ein- und Durchfuhr, das Lagern, das Überlassen, das Entsorgen und das Vernichten von Schieß- und Sprengmitteln.
+§ 1. Dieses Bundesgesetz regelt die Herstellung, die Verarbeitung, das Inverkehrbringen, die Bereitstellung, den Handel, den Erwerb, den Besitz, die Verbringung, die Ein- und Durchfuhr, das Lagern, das Überlassen, das Entsorgen und das Vernichten von Schieß- und Sprengmitteln.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40146918","since":"2013-04-05","amended_by":"BGBl. I Nr. 17/2013"} -->
@@ -45,7 +45,7 @@ language_status: "official"
 - 3. Sprengmittel, die am Ort der beabsichtigten Verwendung hergestellt und unverzüglich nach Herstellung geladen werden (In-situ-Produktion).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40112187","since":"2010-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40175902","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
 
 **2. Abschnitt**
 **Begriffsbestimmungen**
@@ -66,6 +66,23 @@ language_status: "official"
 - 6. aus einem Drittstaat durch Österreich in einen anderen EU-Mitgliedstaat.
 (3) Einfuhr ist jedes tatsächliche Verbringen von Schieß- und Sprengmitteln über die Staatsgrenze nach Österreich unmittelbar aus einem Drittstaat.
 (4) Durchfuhr ist das Verbringen von Schieß- und Sprengmitteln über die Staatsgrenzen auf dem Land- oder Wasserweg aus einem Drittstaat durch Österreich in einen Drittstaat ohne das Gebiet eines anderen EU-Mitgliedstaates zu berühren.
+(5) Im Geltungsbereich dieses Bundesgesetzes sind weiters folgende Begriffsbestimmungen maßgebend:
+- 1. Bereitstellung: jede entgeltliche oder unentgeltliche Abgabe eines Schieß- und Sprengmittels zum Zweck des Vertriebs oder der Verwendung dieses Schieß- und Sprengmittels auf dem Unionsmarkt im Rahmen einer Geschäftstätigkeit;
+- 2. Inverkehrbringen: jede erstmalige Bereitstellung eines Schieß- und Sprengmittels auf dem Unionsmarkt;
+- 3. Hersteller: eine natürliche oder juristische Person, die ein Schieß- und Sprengmittel herstellt, entwickeln oder herstellen lässt, um es unter dem eigenen Namen oder der eigenen Marke in Verkehr zu bringen oder für eigene Zwecke zu verwenden;
+- 4. Bevollmächtigter: jede in der Union ansässige natürliche oder juristische Person, die von einem Hersteller schriftlich beauftragt wurde, in seinem Namen bestimmte Aufgaben wahrzunehmen;
+- 5. Importeur: jede in der Union ansässige natürliche oder juristische Person, die ein Schieß- und Sprengmittel aus einem Drittstaat auf dem Unionsmarkt in Verkehr bringt;
+- 6. Händler: jede natürliche oder juristische Person in der Lieferkette außer dem Hersteller oder Importeur, die im Rahmen ihrer Geschäftstätigkeit ein Schieß- und Sprengmittel auf dem Unionsmarkt bereitstellt;
+- 7. Wirtschaftsakteure: Hersteller, Importeure und Händler;
+- 8. Akkreditierung: die Bestätigung durch eine nationale Akkreditierungsstelle, dass eine benannte Stelle die für sie geltenden Anforderungen erfüllt, um eine spezielle Konformitätsbewertungstätigkeit durchzuführen;
+- 9. Akkreditierungsstelle: die Stelle, die Akkreditierungen im Sinne von Art. 2 Z 10 Verordnung (EG) Nr. 765/2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates, ABl. Nr. L 218 vom 13.08.2008 S. 30, durchführt;
+- 10. Konformitätsbewertung: das Verfahren zur Bewertung, ob die wesentlichen Sicherheitsanforderungen der Richtlinie 2014/28/EU zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung auf dem Markt und die Kontrolle von Explosivstoffen für zivile Zwecke (Neufassung), ABl. Nr. L 96 vom 29.03.2014 S. 1, an ein Schieß- und Sprengmittel erfüllt worden sind;
+- 11. Benannte Stellen: jene Einrichtungen, die in der von der Europäischen Kommission veröffentlichten Liste der benannten Stellen unter Angabe ihrer Kennnummer und der ihnen übertragenen Aufgaben gemäß der Richtlinie 2014/28/EU angeführt und damit zur Durchführung der in diesem Bundesgesetz beschriebenen Konformitätsbewertung befugt sind;
+- 12. Konformitätserklärung: die Bestätigung des Herstellers, dass das Schieß- und Sprengmittel den wesentlichen Sicherheitsanforderungen des Anhangs II der Richtlinie 2014/28/EU entspricht;
+- 13. CE-Kennzeichnung: eine Kennzeichnung durch die der Hersteller erklärt, dass das Schieß- und Sprengmittel den geltenden Anforderungen genügt, die in den Harmonisierungsrechtsvorschriften der Union festgelegt sind;
+- 14. Überlassen: jede Abgabe eines Schieß- und Sprengmittels von einer natürlichen Person an eine andere natürliche Person im privaten Bereich;
+- 15. Rückruf: jede Maßnahme, die auf Erwirkung der Rückgabe eines dem Endnutzer bereits bereitgestellten Schieß- und Sprengmittels abzielt;
+- 16. Rücknahme: jede Maßnahme mit der verhindert werden soll, dass ein in der Lieferkette befindliches Schieß- und Sprengmittel auf dem Markt bereitgestellt wird.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40112188","since":"2010-01-01"} -->
@@ -136,27 +153,42 @@ language_status: "official"
 (3) Hersteller von Schieß- und Sprengmitteln dürfen unbrauchbare, mangelhafte oder an sie zurückgegebene Schieß- und Sprengmittel durch Verbrennen vernichten; außerdem dürfen Schießmittel in einzelnen Teilmengen bis zu 200 Gramm durch Verbrennen vernichtet werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40112194","since":"2010-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40175903","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
 
 **2. Abschnitt**
 **Marktüberwachung und Kennzeichnung**
 **Marktüberwachung**
-§ 10. (1) Der Behörde obliegt die Marktüberwachung insbesondere hinsichtlich der Überprüfung der Lagerung (§ 34 Abs. 2) und Gebrauchsfähigkeit von Schieß- und Sprengmitteln. Die Behörde ist ermächtigt, durch Betreten der Lager, durch Ziehen von Stichproben sowie durch Einsichtnahme in die einschlägigen Geschäftsunterlagen und Verzeichnisse sicherzustellen, dass nur Schieß- und Sprengmittel hergestellt und überlassen werden, die die Gesundheit und Sicherheit von Menschen und fremdem Eigentum nicht gefährden. Für die damit betrauten Organe des öffentlichen Sicherheitsdienstes gilt § 50 des Sicherheitspolizeigesetzes – SPG, BGBl. Nr. 566/1991.
-(2) Stellt die Behörde fest, dass bei bestimmungsgemäßer Verwendung der Schieß- und Sprengmittel die Gesundheit und Sicherheit von Menschen oder fremdes Eigentum gefährdet werden kann, hat sie
-- 1. die Herstellung oder Überlassung dieser Schieß- und Sprengmittel bescheidmäßig zu untersagen,
-- 2. dem Hersteller, Importeur oder Händler vorzuschreiben, bereits an Dritte überlassene Schieß- und Sprengmittel zurückzurufen und vom Markt zu nehmen, oder
-- 3. bei Gefahr im Verzug eine Sicherstellung (§ 40) anzuordnen.
-(3) Personen, die gemäß den Bestimmungen dieses Bundesgesetzes Schieß- und Sprengmittel herstellen, verarbeiten, verbringen, ein- oder durchführen oder damit handeln, sind verpflichtet, der Behörde die für die Zwecke der Durchführung der Marktüberwachung erforderlichen Unterlagen, Informationen und Proben unentgeltlich zur Verfügung zu stellen.
-(4) Von den Maßnahmen gemäß Abs. 2 Z 1 und 3 können auch Produkte erfasst werden, deren Überlassung von den Zollbehörden gemäß Art. 27 Abs. 3 der Verordnung (EG) Nr. 765/2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EGW) Nr. 339/93 des Rates ABl. Nr. L 218 vom 13.08.2008 S. 30, ausgesetzt worden ist. Die betreffenden Produkte sind diesfalls in vorübergehender Verwahrung gemäß Art. 50 der Verordnung (EWG) Nr. 2913/92 zur Festlegung des Zollkodex der Gemeinschaften, ABl. Nr. L 302 vom 19.10.1992 S. 23 (Zollkodex), zu belassen.
+§ 10. (1) Der Behörde obliegt die Marktüberwachung hinsichtlich der Überprüfung, ob nur Schieß- und Sprengmittel in Verkehr gebracht und auf dem Markt bereitgestellt werden, die den Anforderungen dieses Bundesgesetzes entsprechen. Sie ist ermächtigt, die hierzu erforderlichen Untersuchungen und Handlungen bei den Wirtschaftsakteuren durchzuführen, wie insbesondere Produktionsstätten, Lager und sonstige Geschäftsräume zu betreten, Stichproben unentgeltlich zu ziehen sowie in die einschlägigen Geschäftsunterlagen Einsicht zu nehmen.
+(2) Die Wirtschaftsakteure haben auf Verlangen der Behörde Stichproben der von ihnen in Verkehr gebrachten oder bereitgestellten Schieß- und Sprengmittel zu ziehen sowie alle Informationen und Unterlagen, die für den Nachweis der Konformität von Schieß- und Sprengmitteln erforderlich sind, zur Verfügung zu stellen. Sie haben bei allen Maßnahmen zur Abwendung von Gefahren, die mit Schieß- und Sprengmitteln verbunden sind, die sie in Verkehr gebracht oder bereitgestellt haben, mitzuwirken.
+(3) Die Wirtschaftsakteure haben der Behörde auf Verlangen jenen Wirtschaftsakteur zu nennen,
+- 1. von dem sie ein Schieß- und Sprengmittel bezogen haben oder
+- 2. an den sie ein Schieß- und Sprengmittel abgegeben haben.
+(4) Die Wirtschaftsakteure müssen die Informationen nach Abs. 3 über einen Zeitraum von zehn Jahren nach Bezug des Schieß- und Sprengmittels sowie über einen Zeitraum von zehn Jahren nach der Abgabe des Schieß- und Sprengmittels vorlegen können.
+(5) Die Behörde hat Aufsichtsmaßnahmen nach § 10a insbesondere dann zu ergreifen, wenn
+- 1. die Wirtschaftsakteure ihren Verpflichtungen nach § 12b Abs. 4, § 12d Abs. 3, und § 12h Abs. 2 nicht unverzüglich und eigenständig nachkommen, oder
+- 2. durch das Inverkehrbringen oder die Bereitstellung von Schieß- und Sprengmitteln Leben, Gesundheit, Eigentum von Menschen oder die öffentliche Sicherheit gefährdet sein könnten.
+Bis zur Herstellung des gesetzmäßigen Zustands darf das Schieß- und Sprengmittel vom Wirtschaftsakteur nicht in Verkehr gebracht oder auf dem Markt bereitgestellt werden. Bei Gefahr in Verzug hat die Behörde eine Sicherstellung des Schieß- und Sprengmittels (§ 40) anzuordnen.
+(6) Von den Maßnahmen gemäß Abs. 5 können auch Produkte erfasst werden, deren Überlassung von den Zollbehörden gemäß Art. 27 Abs. 3 der Verordnung (EG) Nr. 765/2008 ausgesetzt worden ist. Die betreffenden Produkte sind diesfalls in vorübergehender Verwahrung gemäß Art. 50 der Verordnung (EWG) Nr. 2913/92 zur Festlegung des Zollkodex der Gemeinschaften (Zollkodex), ABl. Nr. L 302 vom 19.10.1992 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 952/2013, ABl. Nr. L 269 vom 10.10.2013 S. 1 zu belassen.
+
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR40175907","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
+
+**Aufsichtsmaßnahmen**
+§ 10a. (1) Die Aufsichtsmaßnahmen der Behörde sind Aufträge
+- 1. zur Verbesserung,
+- 2. zur Rücknahme oder
+- 3. zum Rückruf.
+(2) Aufsichtsmaßnahmen gemäß Abs. 1 Z 2 und 3 können von jeder Behörde, in deren örtlichem Wirkungsbereich Schieß- und Sprengmittel in Verkehr gebracht oder bereit gestellt werden, die Gegenstand einer solchen Maßnahme sein sollen, mit Wirkung für die Geschäftstätigkeit des Wirtschaftsakteurs im gesamten Bundesgebiet ergriffen werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40146921","since":"2015-04-05","amended_by":"BGBl. I Nr. 17/2013"} -->
+<!-- {"label":"§ 11","id":"NOR40175904","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
 
 **Kennzeichnungspflicht**
 § 11. (1) Personen, die gemäß den Bestimmungen dieses Bundesgesetzes Schieß- und Sprengmittel herstellen, verarbeiten, nach Österreich verbringen oder einführen, sind verpflichtet, auf Schieß- und Sprengmitteln und auf jeder kleinsten Verpackungseinheit eine eindeutige Kennzeichnung anzubringen.
 (2) Personen, die gemäß den Bestimmungen dieses Bundesgesetzes mit Schieß- und Sprengmitteln handeln und diese umverpacken, sind verpflichtet, eine eindeutige Kennzeichnung auf Schieß- und Sprengmitteln und der kleinsten Verpackungseinheit anzubringen.
 (3) Der Bundesminister für Inneres hat durch Verordnung die genaue Art und Weise der eindeutigen Kennzeichnung und deren Anbringung entsprechend der Richtlinie 2008/43/EG zur Einführung eines Verfahrens zur Kennzeichnung und Rückverfolgung von Explosivstoffen für zivile Zwecke gemäß der Richtlinie 93/15/EWG des Rates, ABl. Nr. L 94 vom 04.04.2008 S. 8, in der Fassung der Richtlinie 2012/4/EU, ABl. Nr. L 50 vom 23.02.2012 S. 18, festzulegen.
 (4) Die Ziffern zur Bezeichnung der Produktionsstätte gemäß Art. 3 Abs. 4 und 5 der Richtlinie 2008/43/EG werden vom Bundesminister für Inneres vergeben.
+(5) Die Kennzeichnungspflicht gilt nicht für Schieß- und Sprengmittel, die unverpackt geliefert oder in Mischladegeräten hergestellt werden und direkt in das Sprengloch ausgeladen oder gepumpt werden sowie für Schieß- und Sprengmittel, die am Sprengort hergestellt und danach sofort geladen werden (Vor-Ort-Herstellung).
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40146917","since":"2015-04-05"} -->
@@ -172,12 +204,103 @@ language_status: "official"
 - 6. sicherzustellen, dass auch außerhalb der üblichen Geschäftszeiten die Informationen gemäß Z 5 durch eine der Behörde gemeldete Person erteilt werden.
 (3) Die erfassten Daten einschließlich der eindeutigen Kennzeichnung (§ 11) sind während eines Zeitraumes von zehn Jahren nach Ablauf des Haltbarkeitsdatums oder, sofern dieses nicht bekannt ist, zehn Jahre nach Überlassung des Schieß- und Sprengmittels aufzubewahren. Die Aufbewahrungspflicht gilt auch für den Fall der Einstellung des Geschäftsbetriebs.
 
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR40175908","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
+
+**1. Hauptstück**
+**Pflichten der Wirtschaftsakteure**
+**Allgemeine Grundsätze**
+§ 12a. (1) Schieß- und Sprengmittel dürfen nur in Verkehr gebracht werden, wenn
+- 1. sie den Sicherheitsanforderungen gemäß Anhang II der Richtlinie 2014/28/EU oder den im Amtsblatt der Europäischen Union veröffentlichten harmonisierten Europäischen Normen entsprechen,
+- 2. ihre Konformität im Sinne der Z 1 von einer benannten Stelle nach Durchführung eines Verfahrens gemäß § 12f bescheinigt und für sie eine EU-Konformitätserklärung ausgestellt wurde,
+- 3. sie mit einem CE-Kennzeichen versehen und gemäß § 11 gekennzeichnet sind,
+- 4. sichergestellt ist, dass sie gemäß § 12 zurückverfolgt werden können, und
+- 5. ihnen eine Gebrauchsanleitung und Sicherheitsinformation in deutscher Sprache beigefügt sind.
+(2) Die Wirtschaftsakteure haben im Rahmen einer besonderen Mitwirkungsverpflichtung der Behörde auf Verlangen alle Informationen und Unterlagen, die für den Nachweis der Konformität von Schieß- und Sprengmitteln erforderlich sind, zur Verfügung zu stellen.
+
+## § 12b
+<!-- {"label":"§ 12b","id":"NOR40175909","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
+
+**Pflichten des Herstellers**
+§ 12b. (1) Der Hersteller darf nur Schieß- und Sprengmittel, die die Anforderungen des § 12a Abs. 1 erfüllen, in Verkehr bringen oder für eigene Zwecke verwenden.
+(2) Insbesondere hat der Hersteller vor dem Inverkehrbringen
+- 1. die technischen Unterlagen gemäß § 12e zu erstellen,
+- 2. die Konformitätsbewertung gemäß § 12f durchführen zu lassen,
+- 3. nach Abschluss des Konformitätsbewertungsverfahrens und Erhalt der Konformitätsbescheinigung von der benannten Stelle eine CE-Kennzeichnung auf das Schieß- und Sprengmittel aufzudrucken oder fest und dauerhaft anzubringen, und
+- 4. eine EU-Konformitätserklärung gemäß § 12g auszustellen.
+(3) Der Hersteller hat die technischen Unterlagen gemäß § 12e und die EU-Konformitätserklärung gemäß § 12g zehn Jahre ab dem Inverkehrbringen der Schieß- und Sprengmittel aufzubewahren. Bei Beendigung seiner Geschäftstätigkeit sind diese Aufzeichnungen an die Behörde zu übermitteln.
+(4) Hat der Hersteller Grund zu der Annahme, dass ein Schieß- und Sprengmittel nicht mehr den Anforderungen des § 12a Abs. 1 entspricht, hat er, soweit zum Schutz der Gesundheit und Sicherheit der Verbraucher erforderlich, umgehend alle Maßnahmen zu ergreifen, insbesondere das betroffene Schieß- und Sprengmittel zurückzunehmen oder zurückzurufen, damit der rechtmäßige Zustand wieder hergestellt wird; er hat unverzüglich die Behörde über die ergriffenen Maßnahmen zu informieren.
+
+## § 12c
+<!-- {"label":"§ 12c","id":"NOR40175910","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
+
+**Bevollmächtigter**
+§ 12c. (1) Ein Hersteller kann schriftlich einen Bevollmächtigten beauftragen, der ihn bei der Wahrnehmung seiner Aufgaben unterstützt. Die Bevollmächtigung muss zumindest umfassen:
+- 1. die Bereithaltung der EU-Konformitätserklärung gemäß § 12g und der technischen Unterlagen gemäß § 12e für die Behörden über einen Zeitraum von zehn Jahren nach Inverkehrbringen des Schieß- und Sprengmittels;
+- 2. die Aushändigung aller erforderlichen Informationen und Unterlagen zum Nachweis der Konformität eines Schieß- und Sprengmittels im Sinne des § 12 Abs. 1 Z 1 auf begründetes Verlangen der Behörde;
+- 3. das Mitwirken bei allen Maßnahmen um Risiken auszuschließen, die mit Schieß- und Sprengmittel verbunden sind.
+(2) Die Herstellerpflichten gemäß § 12b Abs. 1 und Abs. 2 dürfen nicht im Auftrag des Bevollmächtigten enthalten sein.
+
+## § 12d
+<!-- {"label":"§ 12d","id":"NOR40175911","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
+
+**Pflichten des Importeurs**
+§ 12d. (1) Der Importeur darf nur Schieß- und Sprengmittel in Verkehr bringen,
+- 1. die den Anforderungen des § 12a Abs. 1 Z 1 entsprechen,
+- 2. für die das betreffende Konformitätsbewertungsverfahren vom Hersteller durchgeführt und die technischen Unterlagen sowie die EU-Konformitätserklärung erstellt wurden, und
+- 3. die die Voraussetzungen der § 12a Abs. 1 Z 3 bis 5 erfüllen.
+(2) Der Importeur hat eine Abschrift der EU-Konformitätserklärung gemäß § 12g für die Marktüberwachungsbehörden zehn Jahre ab dem Inverkehrbringen aufzubewahren und der Behörde auf Verlangen Einsicht zu gewähren sowie die technischen Unterlagen gemäß § 12e auf Verlangen der Behörde bereitzustellen. Bei Beendigung seiner Geschäftstätigkeit sind die Aufzeichnungen an die Behörde zu übermitteln.
+(3) Hat der Importeur Grund zu der Annahme, dass ein Schieß- und Sprengmittel nicht mehr den Anforderungen des § 12a Abs. 1 entspricht, hat er, soweit zum Schutz der Gesundheit und Sicherheit der Verbraucher erforderlich, umgehend alle Maßnahmen zu ergreifen, insbesondere das betroffene Schieß- und Sprengmittel zurückzunehmen oder zurückzurufen, damit der rechtmäßige Zustand wieder hergestellt wird; er hat unverzüglich die Behörde über die ergriffenen Maßnahmen zu informieren.
+
+## § 12e
+<!-- {"label":"§ 12e","id":"NOR40175912","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
+
+**Technische Unterlagen**
+§ 12e. Die technischen Unterlagen müssen alle sachdienlichen Angaben für eine Bewertung der Übereinstimmung des Schieß- und Sprengmittels mit den Anforderungen des § 12a Abs. 1 Z 1 enthalten. Insbesondere haben sie die in Anhang III der Richtlinie 2014/28/EU beim jeweiligen Modul angeführten Elemente, einschließlich einer angeführten Risikoanalyse und -bewertung, zu enthalten.
+
+## § 12f
+<!-- {"label":"§ 12f","id":"NOR40175913","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
+
+**EU-Konformitätsbewertung**
+§ 12f. (1) Bei der Bewertung der Konformität von Schieß- und Sprengmitteln muss eines der folgenden in Anhang III der Richtlinie 2014/28/EU angeführten Verfahren durchgeführt werden:
+- 1. das EU-Baumusterprüfverfahren (Modul B) und, nach Wahl des Herstellers, entweder
+  - a) das Verfahren zur Prüfung der Bauart auf der Grundlage einer internen Fertigungskontrolle mit überwachten Produktprüfungen in unregelmäßigen Abständen (Modul C2) oder
+  - b) das Verfahren zur Prüfung der Bauart auf der Grundlage einer Qualitätssicherung bezogen auf den Produktionsprozess (Modul D) oder
+  - c) das Verfahren zur Prüfung der Bauart auf der Grundlage der Qualitätssicherung bezogen auf das Produkt (Modul E) oder
+  - d) das Verfahren zur Prüfung der Bauart auf der Grundlage einer Prüfung von Produkten (Modul F); oder
+- 2. das Verfahren auf der Grundlage einer Einzelprüfung (Modul G).
+(2) Nach erfolgreichem Abschluss der Konformitätsbewertung hat der Hersteller das CE-Kennzeichen auf dem Schieß- und Sprengmittel anzubringen. Die genaue Art und Weise der CE-Kennzeichnung und deren Anbringung wird durch Verordnung festgelegt.
+
+## § 12g
+<!-- {"label":"§ 12g","id":"NOR40175914","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
+
+**EU-Konformitätserklärung**
+§ 12g. (1) Der Hersteller hat vor dem Inverkehrbringen durch eine EU-Konformitätserklärung zu bestätigen, dass die in Anhang II der Richtlinie 2014/28/EU angeführten wesentlichen Anforderungen erfüllt sind.
+(2) Die EU-Konformitätserklärung hat in ihrem Aufbau dem Muster in Anhang IV der Richtlinie 2014/28/EU zu entsprechen und die in den Modulen des Anhangs III der Richtlinie 2014/28/EU angegebenen Elemente zu enthalten. Sie ist in deutscher Sprache abzufassen.
+(3) Im Falle, dass ein Schieß- und Sprengmittel mehreren Rechtsvorschriften der Europäischen Union, in denen jeweils eine EU-Konformitätserklärung vorgeschrieben ist, unterliegt, ist nur eine EU-Konformitätserklärung für sämtliche EU-Rechtsvorschriften auszustellen. In dieser Erklärung sind die betroffenen Rechtsvorschriften der Union samt ihrer Fundstelle im Amtsblatt anzugeben.
+
+## § 12h
+<!-- {"label":"§ 12h","id":"NOR40175915","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
+
+**Pflichten des Händlers**
+§ 12h. (1) Der Händler darf nur Schieß- und Sprengmittel bereitstellen, die
+- 1. mit einem CE-Kennzeichen versehen und gemäß § 11 gekennzeichnet und
+- 2. mit einer Gebrauchsanleitung und Sicherheitsinformation in deutscher Sprache versehen sind.
+(2) Hat der Händler Grund zur Annahme, dass ein Schieß- und Sprengmittel nicht mehr den § 12a Abs. 1 Z 1, 3, 4 und 5 entspricht, hat er, soweit zum Schutz der Gesundheit und Sicherheit der Verbraucher erforderlich, umgehend alle Maßnahmen zu ergreifen, insbesondere das betroffene Schieß- und Sprengmittel zurückzunehmen oder zurückzurufen, damit der rechtmäßige Zustand wieder hergestellt wird; er hat über die ergriffenen Maßnahmen unverzüglich die Behörde sowie den Hersteller oder den Importeur zu informieren.
+(3) Sofern der Händler nicht Verzeichnisse gemäß § 33 zu führen hat, muss er Aufzeichnungen über Erwerb, Bereitstellung, Rückgabe, Verwendung oder Vernichtung von Schieß- und Sprengmitteln nach dem Muster der Anlage H führen. § 33 Abs. 4 und 5 gelten sinngemäß.
+
+## § 12i
+<!-- {"label":"§ 12i","id":"NOR40175916","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
+
+**Umstände, unter denen die Pflichten des Herstellers auch für den Importeur und den Händler gelten**
+§ 12i. Bringt ein Importeur ein Schieß- und Sprengmittel unter eigenem Namen oder eigener Marke in Verkehr oder verändert ein Importeur oder ein Händler ein bereits auf dem Markt befindliches Schieß- und Sprengmittel so, dass die Konformität mit den Anforderungen dieses Bundesgesetzes beeinträchtigt werden kann, so gilt er als Hersteller und unterliegt den Verpflichtungen für Hersteller gemäß § 12b.
+
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40112197","since":"2010-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40175905","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
 
 **2.TEIL**
 **BESONDERER TEIL**
-**1. Hauptstück**
+**2. Hauptstück**
 **Herstellung und Verarbeitung**
 **Herstellung und Verarbeitung**
 § 13. (1) Die Herstellung von Schieß- und Sprengmitteln ist nur auf Grund einer behördlichen Bewilligung erlaubt. Die Bewilligung wird von der Behörde durch Ausstellung einer allgemeinen Herstellerbefugnis erteilt.
@@ -233,9 +356,9 @@ language_status: "official"
 (2) Personen, die über eine allgemeine Herstellerbefugnis verfügen, dürfen in chemischen Laboratorien zu den in Abs. 1 genannten Zwecken auch weitere Schieß- und Sprengmittel ohne besondere Erzeugungsgenehmigung erzeugen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40112203","since":"2010-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40175906","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
 
-**2. Hauptstück**
+**3. Hauptstück**
 **Handel**
 **Handel**
 § 19. (1) Der Handel mit Schieß- und Sprengmitteln ist nur auf Grund einer besonderen behördlichen Bewilligung erlaubt. Die Bewilligung wird durch Ausstellung der Handelsbefugnis erteilt.
@@ -256,7 +379,7 @@ language_status: "official"
 (3) Die Handelsbefugnis ist einer juristischen Person oder eingetragenen Personengesellschaft auf Antrag auszustellen, wenn diese über einen Verantwortlichen für den Handel verfügt (§ 21).
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40112205","since":"2010-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40175949","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
 
 **Verantwortlicher für den Handel**
 § 21. (1) Juristische Personen und eingetragene Personengesellschaften, die mit Schieß- und Sprengmitteln handeln wollen, haben einen Verantwortlichen für den Handel zu bestellen und dies der Behörde anzuzeigen.
@@ -266,14 +389,14 @@ language_status: "official"
 - 1. dem zur gesetzlichen Vertretung berufenen Organ der juristischen Person oder eingetragenen Personengesellschaft angehören oder
 - 2. ein mindestens zur Hälfte der wöchentlichen Normalarbeitszeit im Betrieb beschäftigter, nach § 4 ASVG der Vollversicherung unterliegender Arbeitnehmer sein, der über eine Abs. 6 entsprechende, selbstverantwortliche Anordnungsbefugnis verfügt.
 (5) Die Behörde hat die Voraussetzungen des § 20 Abs. 1 Z 2 und 3 zu überprüfen, wenn seit der Erteilung der Bewilligung gemäß Abs. 2 oder der letzten Überprüfung fünf Jahre vergangen sind. Die Behörde hat außerdem die Verlässlichkeit des Verantwortlichen für den Handel zu überprüfen, wenn Anhaltspunkte dafür vorliegen, dass dieser nicht mehr verlässlich ist. Liegen die Voraussetzungen zur Bewilligung der Bestellung des Verantwortlichen für den Handel nicht mehr vor, ist diese zu entziehen.
-(6) Der Verantwortliche für den Handel ist für die Einhaltung der schieß- und sprengmittelrechtlichen Vorschriften verantwortlich. Er gilt als verantwortlicher Beauftragter im Sinne des § 9 VStG.
+(6) Der Verantwortliche für den Handel ist für die Einhaltung der schieß- und sprengmittelrechtlichen Vorschriften, insbesondere jener gemäß § 12h, verantwortlich. Er gilt als verantwortlicher Beauftragter im Sinne des § 9 VStG.
 (7) Scheidet der für den Handel Verantwortliche aus, hat die juristische Person oder eingetragene Personengesellschaft dies unverzüglich der Behörde zu melden, binnen vier Monaten einen neuen Verantwortlichen für den Handel zu bestellen und dies der Behörde anzuzeigen.
 (8) Erlangt die juristische Person oder eingetragene Personengesellschaft davon Kenntnis, dass der Verantwortliche für den Handel eine der Voraussetzungen für seine Bestellung nicht mehr erfüllt, hat sie dies unverzüglich der Behörde zu melden. Abs. 5 letzter Satz gilt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40112206","since":"2010-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40175950","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
 
-**3. Hauptstück**
+**4. Hauptstück**
 **Besitz und Erwerb**
 **Besitz und Erwerb von Sprengmitteln**
 § 22. Besitz und Erwerb von Sprengmitteln sind nur auf Grund einer behördlichen Bewilligung erlaubt. Die Bewilligung wird durch Ausstellung eines Sprengmittelscheines durch die Behörde erteilt. Der Sprengmittelschein hat für natürliche Personen inhaltlich dem Muster der Anlage A, für juristische Personen und eingetragene Personengesellschaften inhaltlich dem Muster der Anlage B zu entsprechen.
@@ -350,16 +473,22 @@ language_status: "official"
 (3) Soweit Schieß- und Sprengmittel durch Feuerwehren erworben werden, hat der Überlasser die in Abs. 2 genannten Daten zu vermerken sowie der Übernehmer die Übernahme der Schieß- und Sprengmittel durch Unterschrift auf dem Schießmittelschein oder Sprengmittelschein zu bestätigen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40112213","since":"2010-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR40175951","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
 
-**4. Hauptstück**
+**5. Hauptstück**
 **Verbringung, Einfuhr und Durchfuhr**
 **1. Abschnitt**
 **Verbringung**
 **Bewilligung der Verbringung nach Österreich**
 § 29. (1) Die Verbringung von Schieß- und Sprengmitteln nach Österreich gemäß § 3 Abs. 2 Z 1 bis 3 ist nur auf Grund einer behördlichen Bewilligung erlaubt. Die Bewilligung wird durch Ausstellung eines Begleitscheines erteilt. Der Begleitschein hat dem Muster der Anlage E zu entsprechen.
-(2) Im Begleitschein müssen jedenfalls der Empfänger, der Absender und der Transporteur ersichtlich sein. Die Verbringung darf nur von dem im Begleitschein genannten Transporteur erfolgen.
-(3) Der Begleitschein ist auf Antrag von der Behörde auszustellen, wenn der Empfänger mit Wohnsitz oder Sitz im Bundesgebiet zum Besitz der Schieß- und Sprengmittel berechtigt ist.
+(2) Im Begleitschein müssen
+- 1. Name und Anschrift des Empfängers, des Absenders und des Transporteurs,
+- 2. Anzahl und Menge der zur Verbringung genehmigten Schieß- und Sprengmittel,
+- 3. Beschreibung der Schieß- und Sprengmittel einschließlich der UN-Nummer,
+- 4. Transportart und -strecke und
+- 5. die Grenzübertrittsstellen zwischen den Mitgliedstaaten der Europäischen Union sowie auf Verlangen der Behörde der vorgesehene Abfahrts- und Ankunftstermin
+ersichtlich sein. Die Verbringung darf nur von dem im Begleitschein genannten Transporteur erfolgen.
+(3) Der Begleitschein ist auf Antrag von der Behörde auszustellen, wenn der Empfänger mit Wohnsitz oder Sitz im Bundesgebiet zum Besitz der Schieß- und Sprengmittel berechtigt ist und es sich dabei um ein Schieß- und Sprengmittel handelt, das mit einem CE-Kennzeichen versehen ist.
 (4) Der Begleitschein ist auf Antrag von der Behörde auszustellen, wenn der Empfänger ohne Wohnsitz oder Sitz im Bundesgebiet (Mitbringer)
 - 1. ein sachlich begründetes Interesse an der Durchführung von Sprengarbeiten oder an der Verwendung von Schießmitteln nachweist,
 - 2. im Herkunftsstaat nachweislich befugt ist, Schieß- und Sprengmittel zu besitzen und
@@ -374,13 +503,21 @@ berechtigt sein.
 - 3. nach dem beabsichtigten Ort der Verbringung.
 Der Begleitschein ist für eine Dauer von höchstens sechs Monaten zu befristen.
 (7) Der Begleitschein stellt den Nachweis des rechtmäßigen Besitzes der darin genannten Schieß- und Sprengmittel dar. Der Begleitschein ist bei der Verbringung mitzuführen und auf Verlangen den Sicherheitsbehörden oder den Organen des öffentlichen Sicherheitsdienstes oder den Zollbehörden und ihren Organen im Rahmen der diesen gemäß § 29 des Bundesgesetzes betreffend ergänzende Regelungen zur Durchführung des Zollrechts der Europäischen Gemeinschaften (Zollrechtsdurchführungsgesetz – ZollR-DG), BGBl. Nr. 659/1994 eingeräumten Befugnissen auszuhändigen.
+(8) Der Empfänger hat eine Kopie des Begleitscheins drei Jahre ab der behördlichen Genehmigung aufzubewahren und der Behörde auf Verlangen zur Einsichtnahme vorzulegen.
+(9) Der Empfänger hat der Behörde auf Verlangen alle ihm zur Verfügung stehenden Informationen über die Verbringung zu übermitteln.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40112214","since":"2010-01-01"} -->
+<!-- {"label":"§ 30","id":"NOR40175952","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
 
 **Bewilligung der Verbringung durch Österreich**
 § 30. (1) Die Verbringung von Schieß- und Sprengmitteln durch Österreich gemäß § 3 Abs. 2 Z 4 bis 6 ist nur auf Grund einer behördlichen Bewilligung erlaubt. Die Bewilligung wird durch Ausstellung eines Begleitscheines erteilt. Der Begleitschein hat dem Muster der Anlage E zu entsprechen.
-(2) Im Begleitschein müssen jedenfalls der Empfänger, der Absender und der Transporteur ersichtlich sein. Die Verbringung darf nur von dem im Begleitschein genannten Transporteur erfolgen.
+(2) Im Begleitschein müssen
+- 1. Name und Anschrift des Empfängers, des Absenders und des Transporteurs,
+- 2. Anzahl und Menge der zur Verbringung genehmigten Schieß- und Sprengmittel,
+- 3. Beschreibung der Schieß- und Sprengmittel einschließlich der UN-Nummer,
+- 4. Transportart und -strecke und
+- 5. die Grenzübertrittsstellen zwischen den Mitgliedstaaten der Europäischen Union sowie auf Verlangen der Behörde der vorgesehene Abfahrts- und Ankunftstermin
+ersichtlich sein. Die Verbringung darf nur von dem im Begleitschein genannten Transporteur erfolgen.
 (3) Der Begleitschein ist auf Antrag auszustellen, wenn keine Tatsachen die Annahme rechtfertigen, dass die Schieß- und Sprengmittel nicht aus dem Bundesgebiet weitertransportiert werden.
 (4) Der Transporteur muss
 - 1. gewerberechtlich zum Transport in Österreich oder
@@ -408,12 +545,12 @@ berechtigt sein.
 (3) Die Durchfuhrgenehmigung stellt den Nachweis des rechtmäßigen Besitzes der darin genannten Schieß- und Sprengmittel dar. Die Durchfuhrgenehmigung bildet eine erforderliche Unterlage zur Zollanmeldung gemäß Art. 62 Abs. 2 des Zollkodex. Die Durchfuhrgenehmigung ist bei der Durchfuhr mitzuführen und auf Verlangen den Sicherheitsbehörden oder Organen des öffentlichen Sicherheitsdienstes auszuhändigen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40112217","since":"2010-01-01"} -->
+<!-- {"label":"§ 33","id":"NOR40175953","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
 
-**5. Hauptstück**
+**6. Hauptstück**
 **Verzeichnisse und Lager**
 **Verzeichnisse**
-§ 33. (1) Besitzer von Schieß- und Sprengmitteln haben über Erwerb und Überlassung, Rückgabe, Verwendung oder Vernichtung vollständige und fortlaufende Verzeichnisse für jedes Lager getrennt nach Sprengstoffen, Schießmitteln und Zündmitteln zu führen. Diese Verzeichnisse haben inhaltlich dem Muster der Anlage H zu entsprechen.
+§ 33. (1) Besitzer von Schieß- und Sprengmitteln haben über Bereitstellung, Erwerb und Überlassung, Rückgabe, Verwendung oder Vernichtung vollständige und fortlaufende Verzeichnisse für jedes Lager getrennt nach Sprengstoffen, Schießmitteln und Zündmitteln zu führen. Diese Verzeichnisse haben inhaltlich dem Muster der Anlage H zu entsprechen.
 (2) Abs. 1 gilt nicht für Besitzer von Schießmitteln, wenn und soweit für die Lagerung keine Bewilligung erforderlich ist.
 (3) Werden Sprengstoffe an der Verwendungsstelle in Mischladegeräten (On-Site Mixing) hergestellt, ist über die Menge, die Art, ihre Zusammensetzung und den Ort der Verwendung ein gesondertes Verzeichnis zu führen.
 (4) Die Verzeichnisse sind mindestens zehn Jahre ab dem letzten Eintrag aufzubewahren. Sie sind im Falle von Gewerbebetrieben bei Endigung der Gewerbeberechtigung (§ 85 GewO 1994) zu schließen und unverzüglich der Behörde zu übergeben.
@@ -438,18 +575,19 @@ berechtigt sein.
 (6) Wird bei einer Überprüfung gemäß Abs. 5 ein Mangel festgestellt, hat die Behörde dem Betroffenen die Herstellung des rechtmäßigen Zustandes binnen angemessener Frist aufzutragen. Wird diesem Auftrag nicht fristgerecht entsprochen, hat die Behörde ein Verfahren zur Entziehung der Lagerbewilligung einzuleiten. Darüber hinaus kann bei Gefahr im Verzug die Sicherstellung der Schieß- und Sprengmittel angeordnet werden, wenn die weitere Lagerung eine unverhältnismäßige Gefährdung der öffentlichen Sicherheit darstellt.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40112220","since":"2010-01-01"} -->
+<!-- {"label":"§ 36","id":"NOR40175954","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
 
-**6. Hauptstück**
+**7. Hauptstück**
 **Besondere Bestimmungen für Mischladegeräte**
 **Herstellung von Sprengstoff mit Mischladegeräten**
 § 36. (1) Die Herstellung von Sprengstoff mit Mischladegeräten ist nur auf Grund einer behördlichen Bewilligung erlaubt.
 (2) Die Bewilligung ist auf Antrag einer natürlichen oder juristischen Person oder eingetragenen Personengesellschaft zu erteilen, die
 - 1. über eine entsprechende Erzeugungsgenehmigung (§ 17) verfügt,
 - 2. nachweist, dass der in der Erzeugungsgenehmigung genannte Sprengstoff für die Erzeugung in diesem Mischladegerät geeignet ist,
+- 2a. über ein für die Herstellung geeignetes Mischladegerät verfügt,
 - 3. nachweist, dass das Trägerfahrzeug und das Mischladegerät den Vorschriften des Gefahrgutbeförderungsgesetzes, BGBl. I Nr. 145/1998, entsprechen, soweit diese über öffentliche Verkehrswege transportiert werden, oder andernfalls glaubhaft macht, dass das Trägerfahrzeug und das Mischladegerät der Betriebs- und Verkehrssicherheit am Ort des Einsatzes entsprechen und
 - 4. im Antrag den Abstellplatz, den Standort und das in Aussicht genommene Einsatzgebiet genau bezeichnet.
-(3) Vor Erteilung der Bewilligung ist ein Ortsaugenschein durchzuführen. In der Bewilligung sind jene Auflagen vorzuschreiben, die für einen sicheren Betrieb des Mischladegerätes und aus Gründen der öffentlichen Sicherheit erforderlich sind.
+(3) Vor Erteilung der Bewilligung ist ein Ortsaugenschein durchzuführen. In der Bewilligung sind jene Auflagen vorzuschreiben, die für einen sicheren Betrieb des Mischladegerätes und aus Gründen der öffentlichen Sicherheit erforderlich sind. Die Behörde hat jährlich zu überprüfen, ob der sichere Betrieb des Mischladegerätes noch gewährleistet ist.
 (4) Zur Erteilung einer Bewilligung gemäß Abs. 1 ist jene Behörde zuständig, in deren örtlichen Wirkungsbereich der in Aussicht genommene Einsatz erfolgen soll.
 
 ## § 37
@@ -464,10 +602,10 @@ berechtigt sein.
 (2) Mischladegeräte müssen im Zusammenwirken von zwei Personen gemäß Abs. 1 bedient werden. Die Bedienung durch eine Person ist zulässig bei Mischladegeräten, die mit einer automatischen Abschaltung des Ladevorgangs ausgerüstet sind.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40154758","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 38","id":"NOR40175955","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
 
-**7. Hauptstück**
-**Behörden, Verfahren und Befugnisse**
+**8. Hauptstück**
+**Behörden, Verfahren, Befugnisse und Notifikation**
 **1. Abschnitt**
 **Behörden und Verfahren**
 **Behörden und Verfahren**
@@ -509,6 +647,54 @@ berechtigt sein.
 (3) Geht gemäß Abs. 2 das Eigentum auf den Bund über und stellt der bisherige Eigentümer binnen sechs Monaten ab Eigentumsübergang einen Antrag auf Entschädigung, gebührt diesem eine angemessene Entschädigung. Die angemessene Entschädigung berechnet sich nach dem Erlös der Verwertung durch die Behörde.
 (4) Hat der Betroffene den Umstand, der zur Entziehung der Berechtigung geführt hat, wenn auch nur fahrlässig, herbeigeführt, gilt dies als Verschulden im Sinne des § 76 Abs. 2 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 – AVG, BGBl. Nr. 51.
 
+## § 42a
+<!-- {"label":"§ 42a","id":"NOR40175956","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
+
+**Übermittlung personenbezogener Daten**
+§ 42a. Die Behörden sind ermächtigt, über Anfrage im Einzelfall von ihnen in Vollziehung dieses Bundesgesetzes verarbeitete Daten an Gerichte, Sicherheitsbehörden und staatsanwaltschaftliche Behörden für deren Tätigkeit im Dienste der Strafrechtspflege sowie an Sicherheitsbehörden in Angelegenheiten der Sicherheitsverwaltung oder an die Europäische Kommission sowie benannte Stellen in Erfüllung unionsrechtlicher Verpflichtungen zu übermitteln, soweit sie diese Daten zur Erfüllung ihrer gesetzmäßigen oder unionsrechtlichen Aufgaben benötigen. Die Daten, die übermittelt werden, können auch personenbezogen sein, sofern dies für die Identifizierung eines Schieß- und Sprengmittels, seine Rückverfolgung in der Vertriebskette und die Risikobewertung erforderlich ist.
+
+## § 42b
+<!-- {"label":"§ 42b","id":"NOR40175957","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
+
+**3. Abschnitt**
+**Notifizierende Behörde und benannte Stellen**
+**Notifizierungsverfahren**
+§ 42b. (1) Der Bundesminister für Inneres entscheidet über Anträge auf Einrichtung als benannte Stelle.
+(2) Eine benannte Stelle muss eine nach österreichischem Recht gegründete juristische Person oder eingetragene Personengesellschaft sein, die
+- 1. sich zur Unabhängigkeit gegenüber Dritten, zur Unparteilichkeit, zum Ausschluss jeglicher Einflussnahme durch Dritte und zur Einhaltung des Berufsgeheimnisses verpflichtet hat,
+- 2. sich zur Einhaltung der nationalen und unionsrechtlichen Vorschriften im Zusammenhang mit ihrer Tätigkeit als benannte Stelle verpflichtet hat,
+- 3. über einen ihrer beabsichtigten Tätigkeit entsprechenden aufrechten Akkreditierungsbescheid verfügt,
+- 4. über die personellen, finanziellen, organisatorischen und technischen Ressourcen verfügt, um die in Anhang III der Richtlinie 2014/28/EU angeführten Konformitätsbewertungstätigkeiten auszuüben, und
+- 5. über eine aufrechte und angemessene, aus ihrer Tätigkeit allenfalls entstehende Personen-, Sach- und Vermögensschäden abdeckende Haftpflichtversicherung verfügt.
+(3) Die Notifizierung der benannten Stellen an die Europäische Kommission erfolgt durch den Bundesminister für Inneres.
+(4) Die Tätigkeit der benannten Stelle darf erst und solange ausgeübt werden, als diese im Verzeichnis der benannten Stellen der Kommission aufscheint.
+
+## § 42c
+<!-- {"label":"§ 42c","id":"NOR40175958","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
+
+**Begutachtung und Überwachung**
+§ 42c. Die Begutachtung und Überwachung der in § 42b angeführten Stellen erfolgt durch die nationale Akkreditierungsstelle nach Maßgabe der Bestimmungen des Akkreditierungsgesetzes 2012, BGBl. I Nr. 28/2012, und im Einklang mit der Verordnung (EG) Nr. 765/2008.
+
+## § 42d
+<!-- {"label":"§ 42d","id":"NOR40175959","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
+
+**Aufgaben der benannten Stelle**
+§ 42d. (1) Die benannte Stelle hat die Konformitätsbewertung gemäß § 12f durchzuführen und bei positiver Bewertung eine Konformitätsbescheinigung auszustellen.
+(2) Stellt die benannte Stelle im Rahmen der Konformitätsbewertung fest, dass Schieß- und Sprengmittel nicht die wesentlichen Sicherheitsanforderungen erfüllen, hat sie den Hersteller aufzufordern, angemessene Korrekturmaßnahmen zu ergreifen und darf keine Konformitätsbescheinigung ausstellen.
+(3) Die benannte Stelle hat die Konformität eines Schieß- und Sprengmittels regelmäßig zu überwachen. Stellt sie im Rahmen einer Überwachung fest, dass das Schieß- und Sprengmittel die Anforderungen nicht mehr erfüllt, hat sie den Hersteller aufzufordern, angemessene Korrekturmaßnahmen zu ergreifen, und eine bereits ausgestellte Bescheinigung falls nötig auszusetzen oder zurückzuziehen.
+(4) Konformitätsbewertungsaufgaben dürfen nach Zustimmung des Auftraggebers nur an Unterauftragnehmer oder an Zweigunternehmen vergeben und übertragen werden, wenn diese die Voraussetzungen des § 42b Abs. 2 erfüllen. Die Verantwortung für die ordnungsgemäße Durchführung des Konformitätsbewertungsverfahrens verbleibt bei der benannten Stelle.
+
+## § 42e
+<!-- {"label":"§ 42e","id":"NOR40175960","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
+
+**Melde- und Auskunftspflichten der benannten Stelle**
+§ 42e. (1) Die benannte Stelle hat dem Bundesminister für Inneres
+- 1. jede Änderung der Akkreditierung und der akkreditierten Verfahren im Tätigkeitsbereich der Benennung,
+- 2. jede Verweigerung, Einschränkung, Aussetzung oder Rücknahme einer Konformitätsbescheinigung und
+- 3. alle Umstände, die Auswirkungen auf den Umfang und Inhalt des Bescheides gemäß § 42b haben könnten,
+zu melden und auf Verlangen Auskünfte über ihre Tätigkeiten, einschließlich grenzüberschreitender Tätigkeiten und der Vergabe von Unteraufträgen, die sie ausgeführt hat, zu geben.
+(2) Die benannte Stelle hat anderen nach der Richtlinie 2014/28/EU benannten Stellen einschlägige Informationen über die negativen und auf Verlangen auch über die positiven Ergebnisse von Konformitätsbewertungen zu übermitteln.
+
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40154759","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
@@ -526,11 +712,11 @@ ist vom ordentlichen Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geld
 (3) Gemäß Abs. 2 übergebene oder auf Grund der Bekanntgabe sichergestellte Schieß- und Sprengmittel gelten als verfallen. § 42 Abs. 3 gilt mit der Maßgabe, dass keine Entschädigung gebührt, wenn sie demjenigen zustehen würde, der das tatbestandsmäßige Verhalten verwirklicht hat oder an diesem beteiligt war.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40154760","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 44","id":"NOR40175980","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
 
 **Verwaltungsübertretungen**
-§ 44. (1) Sofern das Verhalten nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden Handlung bildet, begeht eine Verwaltungsübertretung, wer entgegen diesem Bundesgesetz oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung
-- 1. unbefugt Schießmittel besitzt oder überlässt,
+§ 44. (1) Wer entgegen diesem Bundesgesetz oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung
+- 1. unbefugt Schießmittel herstellt besitzt oder überlässt,
 - 2. die Bestellung und Anzeige oder die Meldung des Ausscheidens eines Verantwortlichen für die Herstellung (§ 16), eines Verantwortlichen für den Handel (§ 21), eines Beauftragten für Schieß- und Sprengmittel (§ 27) nicht vornimmt,
 - 3. eine beabsichtigte Auflösung oder Änderung des Sitzes nicht fristgerecht meldet (§ 27 Abs. 4),
 - 4. nicht fristgerecht die Meldung gemäß § 6 Abs. 1 erstattet,
@@ -543,7 +729,8 @@ ist vom ordentlichen Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geld
 - 11. keine oder eine nicht den Bestimmungen dieses Bundesgesetzes entsprechende eindeutige Kennzeichnung an den Schieß- und Sprengmitteln anbringt,
 - 12. Unterlagen, Informationen und Proben zur Durchführung der Marktüberwachung nicht bereitstellt (§ 10 Abs. 3), oder
 - 13. entgegen den §§ 24 Abs. 4, 29 Abs. 7, 30 Abs. 6, 31 Abs. 3 und 32 Abs. 3 nicht die erforderlichen Bewilligungen mitführt oder diese nicht aushändigt
-und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion mit einer Geldstrafe bis 3 600 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen.
+begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion mit einer Geldstrafe bis 3 600 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen.
+(1a) Eine Verwaltungsstrafe begeht und ist mit einer Geldstrafe bis zu 3600 Euro zu bestrafen, wer gegen dieses Bundesgesetz verstößt, sofern das Verhalten nicht nach § 43 oder § 44 Abs. 1 zu ahnden ist.
 (2) Der Versuch ist strafbar.
 
 ## § 45
@@ -580,7 +767,7 @@ und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das d
 § 47a. Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40112232","since":"2010-01-01"} -->
+<!-- {"label":"§ 48","id":"NOR40175982","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
 
 **Übergangsbestimmungen**
 § 48. (1) Die vor dem Inkrafttreten dieses Bundesgesetzes erteilten Bewilligungen gelten als Bewilligungen nach diesem Bundesgesetz.
@@ -589,13 +776,15 @@ und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das d
 (4) Am 31. Dezember 2009 anhängige Verfahren, die vom Regelungsinhalt dieses Bundesgesetzes, BGBl. I Nr. 121/2009, umfasst sind, sind nach dem Schieß- und Sprengmittelgesetz, BGBl. Nr. 196/1935, zu Ende zu führen.
 (5) Bewilligungen für Lager, die vor dem Inkrafttreten dieses Bundesgesetzes erteilt wurden, dürfen nur geändert werden, wenn die Änderungen den in der Verordnung (§ 35 Abs. 2) des Bundesministers für Inneres festgelegten Sicherheitsstandards entsprechen.
 (6) Bis zum Inkrafttreten einer Verordnung des Bundesministers für Inneres gemäß des § 35 Abs. 2 und 3 sind die Regelungen der Schieß- und Sprengmittelmonopolsverordnung, BGBl. Nr. 204/1935, zuletzt geändert durch BGBl. I Nr. 113/2006, für die Bewilligungen neuer Lager und Änderungen bestehender Lager anzuwenden.
+(7) Sprengmittel, die nach der Sprengmittelverordnung, BGBl. II Nr. 27/2001, geändert durch die Verordnung BGBl. II Nr. 303/2011, vor dem 1. April 2016 in Verkehr gebracht wurden, dürfen weiterhin auf dem Markt bereitgestellt oder verwendet werden. Für sie gelten die Bestimmungen dieses Bundesgesetzes.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40112233","since":"2010-01-01"} -->
+<!-- {"label":"§ 49","id":"NOR40175983","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
 
 **Vollziehung**
-§ 49. (1) Mit der Vollziehung des § 10 Abs. 4 ist der Bundesminister für Finanzen betraut; hinsichtlich der §§ 29 Abs. 7, 30 Abs. 6, 31 Abs. 3 und 32 Abs. 3 im Einvernehmen mit dem Bundesminister für Inneres.
+§ 49. (1) Mit der Vollziehung des § 10 Abs. 7 ist der Bundesminister für Finanzen betraut; hinsichtlich der §§ 29 Abs. 7, 30 Abs. 6, 31 Abs. 3 und 32 Abs. 3 im Einvernehmen mit dem Bundesminister für Inneres.
 (2) Mit der Vollziehung des § 43 ist der Bundesminister für Justiz betraut.
+(2a) Mit der Vollziehung des § 42c ist der Bundesminister für Wissenschaft, Forschung und Wirtschaft betraut.
 (3) Mit der Vollziehung der übrigen Bestimmungen ist der Bundesminister für Inneres betraut.
 
 ## Anl. 1
