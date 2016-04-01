@@ -21,7 +21,7 @@ language_status: "official"
 (3) Grundlegendes Ziel ist es, Tieren in Menschenobhut ein Maximum an artspezifischen Verhaltensweisen nicht nur zu ermöglichen, sondern ein Maximum an artspezifischen Verhaltensweisen auch gezielt zu fördern.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40074591","since":"2006-01-28","amended_by":"BGBl. II Nr. 26/2006"} -->
+<!-- {"label":"§ 2","id":"NOR40180423","since":"2016-04-01","amended_by":"BGBl. II Nr. 68/2016"} -->
 
 **Allgemeine Anforderungen an die Tierhaltung**
 § 2. (1) Bei der Haltung der in der Verordnung genannten Tiere ist eine Überforderung der artspezifisch unterschiedlich vorhandenen Fähigkeiten der Anpassung verboten. Folgenden Kriterien ist hiebei Rechnung zu tragen:
@@ -34,6 +34,7 @@ language_status: "official"
 (6) Die Bodenbeschaffenheit der Haltungseinrichtung muss dem artspezifischen Verhalten Rechnung tragen. Werden Tiere in Stallungen gehalten, müssen diese, sofern in dieser Verordnung nicht anders vorgesehen, über eine geeignete Einstreu verfügen. Gehegeabgrenzungen müssen so beschaffen sein, dass die Tiere sicher verwahrt sind und Schäden an den gehaltenen Tieren durch die Begrenzung oder durch andere Tiere verhindert werden.
 (7) Werden Tiere in Außenanlagen gehalten, muss allen Tieren gleichzeitig ein geeigneter Schutz gegenüber Witterungseinflüssen zur Verfügung stehen, ferner ist in Außenanlagen ein Schutz vor Raubwild zu gewährleisten. Wird Tieren, für die gemäß dieser Verordnung Bestimmungen über die Ausgestaltung einer Außenanlage vorgesehen sind, keine Außenanlage angeboten, so muss die Fläche der bereit gestellten Innenanlage der Summe der Mindestflächen der in der Verordnung angegebenen Außen- und Innenanlage entsprechen.
 (8) Die gehaltenen Tiere sind gemäß § 20 TSchG auf Krankheitsanzeichen und Verletzungen zu kontrollieren. Gegebenenfalls ist gemäß § 15 TSchG ein Tierarzt zu konsultieren. Für Quarantäne- sowie für sonstige aufgrund von tierseuchenrechtlichen Bestimmungen vorgeschriebenen Schutz- und Überwachungsmaßnahmen oder für die Behandlung erkrankter Tiere sind fachlich begründete abweichende Haltungsbedingungen zulässig.
+(9) Von den in den Anlagen 1 bis 5 genannten Mindestanforderungen kann dann abgewichen werden, wenn die Haltung mittels neuartiger technischer Ausrüstungen erfolgt, die, bei projektgemäßer Verwendung, von der gemäß § 18 Abs. 6 TSchG eingerichteten Fachstelle – auch unter Berücksichtigung der unionsrechtlichen Vorschriften – als tierschutzgesetzkonform befunden wurden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40061188","since":"2005-01-01"} -->
@@ -169,7 +170,7 @@ language_status: "official"
 (2) Vom Tierhalter/Von der Tierhalterin bereits vor Inkrafttreten der Verordnung BGBl. II Nr. 68/2016 verwendete Boxen für den Transport und die Unterbringung von Schlittenhunden, die den Vorgaben von Anlage 1 Punkt 1.8. Abs. 2 lit. b) nicht entsprechen, dürfen bis zum 31. Dezember 2016 weiter verwendet werden. Vom Tierhalter/Von der Tierhalterin vor Inkrafttreten der Verordnung BGBl. II Nr. 68/2016 verwendete Haltungseinrichtungen für Tauben haben jedenfalls ab 1. Jänner 2017 Anlage 2 Punkt 3 der Verordnung BGBl. II Nr. 68/2016 zu entsprechen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40137170","since":"2012-03-01","amended_by":"BGBl. II Nr. 57/2012"} -->
+<!-- {"label":"Anl. 1","id":"NOR40180426","since":"2016-04-01","amended_by":"BGBl. II Nr. 68/2016"} -->
 
 **Anlage 1**
 **Mindestanforderungen an die Haltung von Säugetieren**
@@ -214,7 +215,40 @@ language_status: "official"
 (Anm.: aufgehoben durch BGBl. II Nr. 57/2012)
 **1.7. Hundesport**
 (1) Sportausübung ist nur mit Hunden zulässig, die hierfür physiologisch und psychologisch geeignet sind. Durch die Sportausübung darf keine Beeinträchtigung des Gesundheitszustandes des Tieres erfolgen.
-(2) Schlittenhunde dürfen während des Trainings und der Wettkämpfe vorübergehend angebunden werden.
+(Anm.: Abs. 2 aufgehoben durch BGBl. II Nr. 68/2016)
+**1.8. Schlittenhunde bei Sport- und Freizeitaktivitäten**
+(1) Allgemeines:
+- 1. Schlittenhunde dürfen während des Trainings und der Wettkämpfe vorübergehend angebunden werden.
+- 2. Schlittenhunde, die während des Rennens die Leistung verweigern, dürfen, unabhängig von der Ursache, nur mit üblichen Stimmsignalen, jedoch nicht mit Zwang, Druck, physischer Einwirkung, In-Angst-Versetzen oder anderen tierschutzrelevanten Methoden zum Weiterlaufen veranlasst werden.
+- 3. Während des Rennens auffällig gewordene Schlittenhunde sind unverzüglich einer tierärztlichen Untersuchung zu unterziehen.
+(2) Boxen für den Transport und die Unterbringung vor Ort:
+- 1. Größe:
+  - a) Es ist eine Fläche für jeden Schlittenhund erforderlich, die ein entspanntes Liegen, ein Stehen in aufrechter Stellung und ein Drehen des Schlittenhundes ermöglicht. Die Boxen müssen so konstruiert sein, dass die Schlittenhunde ohne Schwierigkeiten herausgenommen werden können. Liegen muss in Seitenlage mit ausgestreckten Gliedmaßen und zusammengerollt möglich sein.
+  - b) Bei einer Veranstaltung von mehr als drei Tagen hat die Größe der Boxen den Mindestmaßen der Tabelle zu entsprechen, wobei eine Abweichung von max. 10% der Fläche oder von max. 5% der Höhe erlaubt ist, wenn die Vorgaben von lit. a) eingehalten sind.
+| Mittlere Widerristhöhe der Tiere (cm) | Länge (cm) | Behältnis Breite (cm) | Höhe (cm) | Fläche je Tier (cm²) |
+| 30 | 55 | 40 | 40 | 2 200 |
+| 40 | 75 | 50 | 55 | 3 750 |
+| 50 | 90 | 55 | 65 | 4 950 |
+| 55 | 95 | 60 | 70 | 5 700 |
+| 60 | 100 | 65 | 75 | 6 500 |
+| 65 | 110 | 70 | 80 | 7 700 |
+| 70 | 130 | 75 | 95 | 9 750 |
+| 85 | 160 | 85 | 115 | 13 600 |
+- 2. Sonstige Anforderungen:
+  - a) Das Boxenmaterial muss wasserdicht sein. Die Boxen müssen Schutz vor Witterung (Regen, Kälte, Hitze, Sonne, Wind etc.) und sonstigen schädlichen Einwirkungen (Abgasen und Streusalz etc.) bieten und müssen so beschaffen sein, dass die Tiere keine Verletzungen, insbesondere durch scharfe Kanten oder Unebenheiten erleiden können. Die Liegefläche in den Boxen muss rutschfest und mit saugfähigem, isolierendem Material versehen sein. Wird Einstreu verwendet, so muss diese hygienisch einwandfrei und von guter Qualität sein.
+  - b) Sowohl am stehenden als auch am fahrenden Fahrzeug muss eine ausreichende Luftzufuhr gewährleistet sein, Luftschlitze müssen im oberen Drittel an allen Seiten vorhanden sein, eine Seite muss mit Gitterstäben offen sein. Die Fläche mit Belüftungsvorrichtungen muss mindestens 16% der Gesamtoberfläche aller vier Seiten ausmachen. Die Belüftung muss dergestalt sein, dass sich nicht übermäßige Wärme aufstauen kann und der Schlittenhund, insbesondere während der Fahrt, keiner Zugluft ausgesetzt wird. Kondenswasserbildung ist zu vermeiden. Für eine ausreichende Be- und Entlüftung ist zu sorgen. Der Schlittenhund darf nicht im Zug liegen, Zuluft muss oberhalb des liegenden Schlittenhundes einströmen.
+  - c) Bei Doppelbelegung dürfen nur verträgliche Schlittenhunde in die Box verbracht werden, die Schlittenhunde dürfen sich nicht gegenseitig behindern.
+  - d) Die Unterbringung in den Boxen darf während der Nachtruhe (z. B. von 22:00 Uhr bis 07:00 Uhr) max. neun Stunden betragen. Unter Tags darf eine Unterbringung in Boxen für längstens drei Stunden durchgehend erfolgen. Die Tiere dürfen unter Tags nicht länger als insgesamt sechs Stunden in Boxen untergebracht werden.
+  - e) Das für die bauliche Ausstattung der Unterkünfte und die Haltungsvorrichtung verwendete Material, mit dem die Tiere in Berührung kommen können, muss für die Tiere ungefährlich sein und sich angemessen reinigen lassen.
+(3) Stake out:
+- 1. Die Schlittenhunde dürfen nicht länger als 90 Minuten unbeschäftigt (ohne direkten Kontakt zum Musher) am Stake-Out befestigt werden.
+- 2. Es ist nach Möglichkeit ein kunststoffummanteltes Edelstahlkabel, möglichst jedoch keine Kette, zu verwenden.
+- 3. Bei Verwendung von Ketten darf von diesen keine Verletzungsgefahr für die Tiere ausgehen.
+- 4. Die Abgänge vom Hauptkabel müssen zumindest 80 cm lang und mit zwei Wirbeln versehen sein. Eine Verwicklung von Nachbarhunden muss ausgeschlossen sein. Die Einzelabgänge sind so zu konzipieren, dass sich der Schlittenhund drehen und strecken, ohne Behinderung durch seine Teamkameraden Futter und Flüssigkeit aufnehmen und auch soziale Kontakte durch Beschnuppern und Berühren pflegen kann. Während der Dauer der Anbindung hat der Musher seine Schlittenhunde zu beaufsichtigen.
+(4) Mindestalter:
+- 1. Die Teilnahme an sogenannten Trainingscamps ist erst erlaubt, wenn die teilnehmenden Tiere mindestens den 12. Lebensmonat vollendet haben.
+- 2. Die Teilnahme an Sprintrennen (6 km bis max. 18 km) ist erst erlaubt, wenn die teilnehmenden Tiere mindestens den 15. Lebensmonat vollendet haben.
+- 3. Die Teilnahme an Mitteldistanzrennen (bis max. 25 km) oder Langdistanzrennen (bis max. 70 km) ist erst erlaubt, wenn die teilnehmenden Tiere mindestens den 18. Lebensmonat vollendet haben.
 **2. Mindestanforderungen für die Haltung von Katzen**
 (1) Katzen dürfen nicht in Käfigen. gehalten werden. Eine Ausnahme stellt die kurzfristige Unterbringung der Tiere zur veterinärmedizinischen Behandlung dar.
 (2) Die Anbindehaltung von Katzen ist auch kurzfristig nicht erlaubt
@@ -225,7 +259,7 @@ language_status: "official"
 (7) Den Katzen muss die Möglichkeit zum Krallenschärfen geboten werden.
 (8) Wohnungskatzen ist Katzengras oder gleichwertiger Ersatz zur Verfügung zu stellen.
 (9) Den Katzen müssen Beschäftigungs- und erhöhte Rückzugsmöglichkeiten geboten werden.
-(10) Werden Katzen mit regelmäßigem Zugang ins Freie gehalten, so sind sie von einem Tierarzt kastrieren zu lassen, sofern diese Tiere nicht zur kontrollierten Zucht verwendet werden oder in bäuerlicher Haltung leben.
+(10) Werden Katzen mit regelmäßigem Zugang ins Freie gehalten, so sind sie von einem Tierarzt kastrieren zu lassen, sofern diese Tiere nicht zur Zucht verwendet werden.
 (11) Werden Tiere in Räumen gehalten, bei denen die Gefahr eines Fenstersturzes besteht, so sind die Fenster oder Balkone mit geeigneten Schutzvorrichtungen zu versehen.
 **3. Mindestanforderungen für die Haltung von Kleinnagern**
 **3.1. Allgemeine Haltungsbedingungen:**
@@ -994,7 +1028,7 @@ Ein ganzjähriger Zugang zur Außenanlage ist zu gewährleisten.
 (5) Den Tieren sind pflanzliche Nahrung in Form von Heu, Grünfutter, Kraftfutter, Obst und Gemüse und Salzlecksteine anzubieten. Laub und Zweige sind ad libitum anzubieten.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40061199","since":"2005-01-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40180427","since":"2016-04-01","amended_by":"BGBl. II Nr. 68/2016"} -->
 
 **Anlage 2**
 **Mindestanforderungen an die Haltung von Vögeln**
@@ -1018,7 +1052,7 @@ Unter der Gesamtlänge eines Vogels ist die Länge von Kopf- bis Schwanzspitze z
 **2. Mindestanforderungen an die Haltung von nicht domestizierten Vögeln der Ordnung Papageien (Psittaciformes)**
 **2.1 Allgemeines**
 (1) Die Mindestanforderungen gelten für Vögel der Ordnung Papageien (Psittaciformes) mit den Familien Loris (Loriidae), Kakadus (Cacatuidae) und eigentliche Papageien (Psittacidae).
-(2)Die Haltung von Wellensittich (Melopsittacus undulatus) und Nymphensittich (Nymphicus hollandicus) ist in Abs. 1 geregelt.
+(2) Die Haltung von Wellensittich (Melopsittacus undulatus) und Nymphensittich (Nymphicus hollandicus) ist in Abs. 1 geregelt.
 (3) Papageien dürfen nicht angekettet oder auf einem Bügel gehalten werden. Flugunfähige Papageien sind auf einer Fläche zu halten, die den Maßen des Käfigs oder der Voliere entspricht und vielfältige Klettermöglichkeiten enthält. Sie müssen jederzeit die Möglichkeit haben ihren Schutzraum aufzusuchen.
 (4) Die angegebenen Maße für Käfige oder Volieren gelten für die paarweise Unterbringung und dürfen auch bei begründeter Einzelhaltung nicht unterschritten werden. Bei Schwarmhaltung ganzjährig in Gruppen oder Kolonien zusammenlebender Arten wie den Mönchssittichen und einigen Agapornis-Arten ist die Grundfläche je weiteres gehaltenes Paar um 50% zu erweitern. Jungvögel bleiben bis zum Sebständigwerden unberücksichtigt.
 (5) Dem ausgeprägten Explorations- und Spielverhalten ist durch abwechslungsreiche Volieren-, Käfig- oder Schutzraumausstattung und Beschäftigungsmöglichkeiten (z. B. mit frischen Zweigen; „Beschäftigungsfutter“, wie zum Beispiel Hirserispen, und anderen geeigneten Objekten) zu entsprechen.
@@ -1075,19 +1109,72 @@ Chalcopsitta, Charmosyna, Eos, Glossopsitta, Lathamus, Loriculus, Lorius, Neopsi
 (5) Die Tiere können in Familienverbänden, Gruppen oder Schwärmen gehalten werden.
 (6) Das für diese Nahrungsspezialisten notwendige Futter muss zweimal täglich frisch zubereitet werden.
 **3. Mindestanforderungen an die Haltung von Tauben**
-(1) Die Mindestanforderungen gelten für Vögel der Ordnung Tauben (Columbiformes) mit der Familie Tauben (Columbidae).
-(2) Die Voliere müssen pro Paar folgende Mindestmaße an Fläche in m2 x Höhe in cm aufweisen:
-| Arten | Maße des Käfigs: Bodenfläche in m2 | Höhe in cm |
-| Kleiner Arten, wie Kaptäubchen (Oena capensis) | 1,6 | 100 |
+Die Mindestanforderungen gelten für Vögel der Ordnung Tauben (Columbiformes) mit der Familie Tauben (Columbidae).
+(1) Mindestanforderungen an die Haltung von Tauben, ausgenommen die domestizierten Formen der Felsentaube (Columba livia):
+- 1. Folgende Maße für Käfige und Volieren dürfen pro Paar der jeweiligen Arten nicht unterschritten werden:
+| Arten | Maße des Käfigs/der Voliere |
+| Bodenfläche in m2 | Höhe in cm |
+| Kleine Arten, wie Kaptäubchen (Oena capensis) | 1,6 | 100 |
 | Mittelgroße Arten, wie Guineataube (Columba guinea) | 3 | 200 |
 | Große Arten, wie Kronentaube (Columba coronata) | 5 | 200 |
-(3) In bepflanzten Volieren sind reichlich Sitzgelegenheiten, Naturboden sowie Gras und Sand vorzusehen. Flache Badebecken und Möglichkeiten zum Sandbaden sind erforderlich. Bei Arten, die ganzjährig im Freien gehalten werden, ist ein überdachter Wind- und Wetterschutz erforderlich. Tropischen und subtropischen Arten ist ein temperierter Innenraum von mindestens 1 m2 Grundfläche für kleinere Arten, und 2 m2 für große Arten einzurichten. Die Temperatur ist je nach Art von frostfrei bis zu mindestens 15°C zu gestalten.
-(4) Allen Tauben sind Körnerfutter, zusätzlich Grünfutter und Grit, zur Nahrungszerkleinerung im Muskelmagen, anzubieten:
-- 1. Großen Tauben, eine Körnermischung aus Getreide (60-70%) und Leguminosen (30-40%)
-- 2. Mittelgroßen Tauben, eine Körnermischung aus Getreide (60-70%) und Leguminosen (30-40%) ohne die größten Körnersorten und ergänzt durch Glanz und Hirse.
-- 3. Kleinen Tauben, kleinere Sämereien wie handelsübliche Wellensittich-, Kanarien- und Waldvogelmischungen.
-- 4. Fruchttauben, Beeren und Früchte, Weichfutter und nur einen geringen Anteil Körnerfutter.
-(5) Tauben sind paarweise zu halten.
+- 2. In bepflanzten Volieren sind ausreichend Sitzgelegenheiten, Naturboden sowie Gras und Sand vorzusehen. Flache Badebecken und Möglichkeiten zum Sandbaden sind erforderlich. Bei Arten, die ganzjährig im Freien gehalten werden, ist ein überdachter Wind- und Wetterschutz erforderlich. Tropischen und subtropischen Arten ist ein temperierter Innenraum von mindestens 1 m2 Grundfläche für kleinere und mittelgroße Arten und 2 m2 für große Arten einzurichten. Die Temperatur ist je nach Art von frostfrei bis zu mindestens 15°C zu gestalten.
+- 3. Allen Tauben sind Körnerfutter, zusätzlich Grünfutter und Grit, zur Nahrungszerkleinerung im Muskelmagen, anzubieten:
+  - a) Großen Tauben: eine Körnermischung aus Getreide (60-70%) und Leguminosen (30-40%),
+  - b) Mittelgroßen Tauben: eine Körnermischung aus Getreide (60-70%) und Leguminosen (30-40%) ohne die größten Körnersorten und ergänzt durch Glanz und Hirse,
+  - c) Kleinen Tauben: kleinere Sämereien wie handelsübliche Wellensittich-, Kanarien- und Waldvogelmischungen,
+  - d) Fruchttauben: Beeren und Früchte, Weichfutter und nur ein geringer Anteil Körnerfutter.
+- 4. Tauben sind paarweise zu halten.
+(2) Mindestanforderungen an die Haltung von den domestizierten Formen der Felsentaube:
+- 1. Die Mindestanforderungen gelten für alle domestizierten Formen der Felsentaube (Columba livia); dies sind z. B. Brieftauben und Rassetauben. Alle domestizierten Formen der Felsentaube gelten als winterhart.
+- 2. Einteilung der Tauben nach Rassen in Größenkategorien:
+  - a) Kleine Rassen: Ringgröße 6 – 9 (bis Brieftaubengröße bzw. bis zu einer Gesamtlänge von 35 cm)
+  - b) Große Rassen: Ringgröße 10 – 15 (größer als Brieftauben bzw. ab einer Gesamtlänge von 35 cm)
+  - c) Rasselose Tauben sind entsprechend ihrer Gesamtlänge der Gruppe der kleinen oder der Gruppe der großen Rassen zuzuordnen.
+- 3. Haltungsformen:
+  - a) Zuchttauben (auch mit Jungtauben) ohne Freiflug
+  - b) Zuchttauben (auch mit Jungtauben) mit täglichem Freiflug
+  - c) Zuchttauben (auch mit Jungtauben) mit permanentem Freiflug
+  - d) Adulte Tauben, die sich nicht in der Zucht befinden und abgesetzte Jungtauben ohne Freiflug
+  - e) Adulte Tauben, die sich nicht in der Zucht befinden und abgesetzte Jungtauben mit täglichem Freiflug
+  - f) Adulte Tauben, die sich nicht in der Zucht befinden und abgesetzte Jungtauben mit permanentem Freiflug.
+- 4. Definitionen:
+  - a) Jungtauben: Tauben bis zum Absetzen oder spätestens bis zum 35. Lebenstag.
+  - b) Adulte Tauben: Tauben ab dem Absetzen oder spätestens ab dem 36. Lebenstag.
+  - c) täglicher Freiflug: Die Tauben müssen mindestens einmal täglich Freiflug erhalten, außer die Witterungsverhältnisse lassen den Freiflug nicht zu.
+  - d) permanenter Freiflug: Den Tauben muss ganzjährig und den ganzen Lichttag lang Freiflug gewährt werden.
+- 5. Außenvoliere
+  - a) Für Anlagen ohne täglichen oder permanenten Freiflug, die nach Inkrafttreten der Verordnung BGBl. II Nr. 68/2016 errichtet werden, ist, ausgenommen für Brief- und Flugtauben, pro Stalleinheit eine Außenvoliere zu errichten.
+  - b) Die Mindestgrundfläche einer Außenvoliere beträgt 3 m2, die Mindesthöhe 1,8 m, wobei die kürzeste Seite mind. 1 m lang sein muss. Die max. Besatzdichte einer derartigen Außenvoliere ist 24 Tauben. Für jede weitere Taube ist die Mindestgrundfläche der Außenvoliere um 0,12 m2 zu vergrößern.
+  - c) Für bereits vor Inkrafttreten der Verordnung BGBl. II Nr. 68/2016 bestehende Anlagen ohne täglichen oder permanenten Freiflug sind vergitterte Offenfronten mit mind. 2 m2 Fläche pro Stalleinheit vorzusehen. Diese müssen über die gesamte Länge mit einer entsprechenden Sitzgelegenheit ausgestattet sein.
+  - d) Bei der Haltung von Brief- und Flugtauben ist den Tauben täglicher Freiflug zu gewähren. Ist kein täglicher Freiflug möglich, so sind auch bei bereits bestehenden Anlagen die Bestimmungen für eine Außenvoliere gemäß lit. b) einzuhalten.
+  - e) Die Außenvoliere darf über max. 1/3 der Grundfläche überdacht ausgeführt sein.
+  - f) Die Außenvoliere ist mit geeigneten Sitzgelegenheiten auszustatten.
+- 6. Stallgröße und Besatzdichte
+  - a) Die Mindeststallgröße beträgt 3 m2. Ein Drittel der Stallfläche muss eine Mindesthöhe von 1,8 m aufweisen. Kurzfristige, für einen Zeitraum von max. zwei Tagen, abweichende Haltungsbedingungen (z. B. beim Verpaaren der Haustauben vor der Zuchtzeit) sind fachlich zu begründen.
+  - b) Folgende Mindestmaße dürfen nicht unterschritten werden:
+Kleine Rassen (Tabelle1)
+| Haltungsvariante | m2 pro Tier |
+| Zuchttauben (auch mit Jungtauben) ohne Freiflug* | 0,3 m2 |
+| Zuchttauben (auch mit Jungtauben) mit täglichem Freiflug* | 0,2 m2 |
+| Adulte Tauben, die sich nicht in der Zucht befinden und abgesetzte Jungtauben ohne Freiflug | 0,2 m2 |
+| Adulte Tauben, die sich nicht in der Zucht befinden und abgesetzte Jungtauben mit täglichem Freiflug | 0,13 m2 |
+* Jungtauben werden nicht gezählt.
+Große Rassen (Tabelle 2)
+| Haltungsvariante | m2 pro Tier |
+| Zuchttauben (auch mit Jungtauben) ohne Freiflug* | 0,4 m2 |
+| Zuchttauben (auch mit Jungtauben) mit täglichem Freiflug* | 0,25 m2 |
+| Adulte Tauben, die sich nicht in der Zucht befinden und abgesetzte Jungtauben ohne Freiflug | 0,25 m2 |
+| Adulte Tauben, die sich nicht in der Zucht befinden und abgesetzte Jungtauben mit täglichem Freiflug | 0,16 m2 |
+* Jungtauben werden nicht gezählt.
+  - c) Für Tauben, denen permanenter Freiflug gewährt wird, sind die genannten Mindestmaße nicht anzuwenden.
+- 7. Weitere Anforderungen:
+  - a) Tauben sind in Schwärmen zu halten, mindestens jedoch zu zweit. Dies gilt grundsätzlich auch für Brief- und Flugtauben während der Flugsaison. Kurzfristige – für einen Zeitraum von max. zwei Tagen – abweichende Haltungsbedingungen sind fachlich zu begründen und entsprechend aktuell zu dokumentieren.
+  - b) Einmal wöchentlich ist den Tauben eine geeignete Badegelegenheit anzubieten.
+  - c) Während der Zuchtzeit ist jedem Zuchtpaar mindestens eine geeignete Nistgelegenheit zur Verfügung zu stellen. Weiters ist geeignetes Nistmaterial in Form von Stroh, Birkenreisig oder Ähnlichem anzubieten.
+  - d) Jeder Taube ist im Stall mindestens eine der Körpergröße der Taube angepasste Sitzgelegenheit zur Verfügung zu stellen. Stehen den Tieren Nistgelegenheiten in Form von Nistzellen oder Nistfächern zur Verfügung, so zählt eine Nistgelegenheit für zwei Sitzgelegenheiten. Die Sitzgelegenheiten sind in verschiedenen Höhen anzubringen. Wenn Laufbretter als Sitzgelegenheit verwendet werden, zählen 0,5 lfm Laufbrett als eine Sitzgelegenheit.
+  - e) Der Boden des Schlages muss leicht zu reinigen sein.
+  - f) Allen Tauben ist geeignetes Körnerfutter und Grit zur Nahrungszerkleinerung im Muskelmagen anzubieten.
+  - g) Es ist ein ständiger Zugang zu Frischwasser zu gewähren.
 **4. Mindestanforderungen an die Haltung von Entenvögeln und Lappentauchern**
 (1) Die Mindestanforderungen gelten für Vögel der Ordnung Entenvögel (Anseriformes) mit den Familien Wehrvögel (Anhimidae) und Entenvögel (Anatidae) und der Ordnung der Lappentaucher (Podicipediformes)
 (2) Die Haltung muss in Außenanlagen mit offenen Wasserflächen und angrenzendem Landteil erfolgen. Kleinere Arten dürfen auch in Volieren gehalten werden, wenn ausreichend Wasserflächen vorhanden sind. Nordische Arten und Arten aus den gemäßigten Breiten sind kälteunempfindlich und dürfen in der Freianlage auf eisfreiem Wasser überwintern. Tropische Arten müssen in frostfreien Innenräumen überwintert werden, der Aufenthalt in geschlossenen Räumen ist so kurz als möglich zu halten. Winterharte Enten tropischer Arten (z. B. Hottentottenenten, Rotschulterenten, Bahamaenten, ..) dürfen bei Gewöhnung auch im Freien überwintern.
@@ -1463,7 +1550,7 @@ Bei ganzjähriger Haltung in Innenräumen ist eine Innenvoliere entsprechend der
 **14. Mindestanforderungen an die Haltung von Sperlingsvögeln (Passeriformes) und Kolibris (Apodiformes)**
 **14.1. Allgemeines**
 (1) Die Mindestanforderungen gelten für Vögel der Ordnung Sperlingsvögel (Passeriformes), wobei hier nur solche Familien berücksichtigt werden, zu welchen handlungsrelevante Gattungen und Arten zugehörig sind. Es sind dies: Schnurrvögel (Pipridae), Lerchen (Alaudidae), Bülbüls (Pycnonotidae), Blattvögel (Irenidae), Drosseln (Turdidae), Timalien (Timaliidae), Meisen (Paridae), Nektarvögel (Nectariniidae), Brillenvögel (Zosteropidae), Ammern (Emberizidae), Finkenvögel (Fringillidae), Prachtfinken (Estrildidae), Webervögel (Ploceidae),Stare (Sturnidae). Weiters gelten diese Mindestanforderungen für die Familie Kolibris (Trochilidae) aus der Ordnung Segler und Kolibris (Apodiformes)
-(2)Die Haltung von domestizierten Formen des Zebrafinken (Taeniopygia guttata), der Reisamadine (Reisfink, Padda oryzivora), des Kanarienvogels (Serinus canaria) oder des Japanischen Mövchens (Lonchura striata), sind geregelt in Punkt 1.
+(2) Die Haltung von domestizierten Formen des Zebrafinken (Taeniopygia guttata), der Reisamadine (Reisfink, Padda oryzivora), des Kanarienvogels (Serinus canaria) oder des Japanischen Mövchens (Lonchura striata), sind geregelt in Punkt 1.
 **14.2. Spezielle Anforderungen**
 (1) Sperlingsvögel und Kolibris sind grundsätzlich paarweise oder in Gruppen als Schwarm zu halten, ausgenommen sind unverträgliche Individuen wie zum Beispiel Schamadrossel und Kolibris während der Revierbildung und kranke Tiere.
 (2) Besondere Sorgfalt ist auf abwechslungsreiches und geeignetes Futter zu verwenden.
