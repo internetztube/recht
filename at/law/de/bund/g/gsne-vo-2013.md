@@ -113,7 +113,7 @@ language_status: "official"
 (10) Im Falle von Einschränkungen der Transportdienstleistung aufgrund von ungeplanten Wartungsarbeiten, die vom Fernleitungsnetzbetreiber nicht gemäß Punkt 3.3 Z 1 lit. g des Anhangs 1 zur Verordnung (EG) Nr. 715/2009 42 Tage im Voraus veröffentlicht wurden, ist dem Netzbenutzer für die Dauer und in dem Umfang der Transporteinschränkung eine Entgeltreduktion zu gewähren. Die Entgeltkürzung innerhalb eines Leistungsmonats wird vom Entgelt für den betreffenden Leistungsmonat abgezogen. Die vom Fernleitungsnetzbetreiber zu gewährende Entgeltkürzung (Ekm) errechnet sich anhand der Formel gemäß Anlage 2. Wird die vom Fernleitungsnetzbetreiber zur Verfügung gestellte Stundenrate vom Netzbenutzer nicht, oder nicht in vollem Umfang genutzt, ist für die Berechnung der Entgeltkürzung die zur Verfügung gestellte Stundenrate maßgeblich.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40178203","since":"2016-01-01","amended_by":"BGBl. II Nr. 427/2015"} -->
+<!-- {"label":"§ 4","id":"NOR40178204","since":"2016-04-01","amended_by":"BGBl. II Nr. 427/2015"} -->
 
 **Netznutzungsentgelt für Speicherunternehmen**
 § 4. (1) Für das Netznutzungsentgelt für die Ausspeisung aus dem Fernleitungsnetz in Speicheranlagen werden Entgelte bestimmt, die, sofern nicht besonders ausgewiesen, in EUR/kWh/h pro Jahr und pro Ausspeisepunkt angegeben werden und in denen die Kosten für Verdichterenergie inkludiert sind. Das Entgelt ist vom jeweiligen Speicherunternehmen auch dann zu entrichten, wenn für gemäß § 16 Gas-Marktmodell-Verordnung 2012 gebuchte Kapazität nicht oder nur teilweise nominiert wird.
@@ -129,23 +129,23 @@ language_status: "official"
 (6) Das Netznutzungsentgelt für die grenzüberschreitende Nutzung einer Speicheranlage im Fernleitungsnetz gemäß Abs. 8 Z 1 wird in Cent/kWh/h pro Tag wie folgt bestimmt:
 - 1. Speicher 7-fields: 1,02
 - 2. Speicher MAB: 0,22
-Die Verrechnung des Netznutzungsentgelts erfolgt auf Basis der Summe der Minima der gemäß Abs. 8 Z 1 ermittelten Kontosaldi der Bilanzgruppen eines Gastages in kWh/h.
+Die Verrechnung des Netznutzungsentgelts erfolgt auf Basis der Summe der Minima der gemäß Abs. 8 Z 1 ermittelten Kontosaldi der Speicherkunden eines Gastages in kWh/h.
 (7) Das Netznutzungsentgelt für die grenzüberschreitende Nutzung einer Speicheranlage im Fernleitungsnetz gemäß Abs. 8 Z 2 wird in Cent/kWh/h pro Tag wie folgt bestimmt:
 - 1. Speicher 7-fields: 0,42
 - 2. Speicher MAB: 0,19
-Die Verrechnung des Netznutzungsentgelts erfolgt auf Basis der Summe der Maxima der gemäß Abs. 8 Z 2 ermittelten Kontosaldi der Bilanzgruppen eines Gastages in kWh/h.
+Die Verrechnung des Netznutzungsentgelts erfolgt auf Basis der Summe der Maxima der gemäß Abs. 8 Z 2 ermittelten Kontosaldi der Speicherkunden eines Gastages in kWh/h.
 (8) Eine grenzüberschreitende Nutzung der Speicheranlage liegt vor, wenn der Kontosaldo auf Stundenbasis gemäß Abs. 10 Z 2 ungleich Null ist.
 - 1. Ist der Kontosaldo auf Stundenbasis negativ liegt eine grenzüberschreitende Nutzung einer Speicheranlage vom Marktgebiet Ost in ein angrenzendes Marktgebiet vor;
 - 2. Ist der Kontosaldo auf Stundenbasis positiv liegt eine grenzüberschreitende Nutzung einer Speicheranlage von einem angrenzenden Marktgebiet in das Marktgebiet Ost vor.
 Die Fernleitungs- und Verteilernetzbetreiber sind verpflichtet sich wechselseitig die entsprechenden Daten gemäß Abs. 9 Z 2 und Z 3 zur Verfügung zu stellen.
-(9) Speicherunternehmen haben gegenüber dem Netzbetreiber, an dessen Netz die Speicheranlage angeschlossen ist, nachzuweisen, dass keine grenzüberschreitende Nutzung der Speicheranlage stattgefunden hat. Sofern eine Speicheranlage an das Fernleitungsnetz und das Verteilernetz angeschlossen ist, hat dieser Nachweis gegenüber dem Verteiler- und Fernleitungsnetzbetreiber zu erfolgen Dazu wird vom Speicherunternehmen ein Speicherstandkonto pro Bilanzgruppe und Marktgebiet eingerichtet, auf dem Ein- und Ausspeisenominierungen gemäß Z 2 und Z 3 sowie Umbuchungen zwischen den Speicherstandkonten der Marktgebiete abgebildet werden. Daher sind vom Speicherunternehmen folgende Daten an die Netzbetreiber zu übermitteln:
-- 1. Stündliche Veränderung des Ist-Werts des Speicherstandkontos pro Bilanzgruppe, wobei ein unabhängiger Wirtschaftsprüfer diese Werte gegenüber den Netzbetreibern bestätigt;
-- 2. Einspeisenominierungen in die Speicheranlage pro Bilanzgruppe auf stündlicher Basis aus dem Fernleitungsnetz und aus dem Verteilernetz, wobei der Verteilergebietsmanager und der Marktgebietsmanager die entsprechenden Werte gegenüber den Netzbetreibern bestätigen;
-- 3. Ausspeisenominierungen aus der Speicheranlage pro Bilanzgruppe auf stündlicher Basis in das Fernleitungsnetz und in das Verteilernetz, wobei der Verteilergebietsmanager und der Marktgebietsmanager die entsprechenden Werte gegenüber den Netzbetreibern bestätigen;
-(10) Der stündliche Saldo des Speicherstandkontos pro Bilanzgruppe (Kontosaldo) wird wie folgt ermittelt:
-- 1. Die stündliche Veränderung des Soll-Werts des Speicherstandkontos pro Bilanzgruppe ergibt sich aus den Einspeisenominierungen (Abs. 9 Z 2) minus den Ausspeisenominierungen (Abs. 9 Z 3) der zu berechnenden Stunde;
-- 2. Der stündliche Saldo des Speicherstandkontos pro Bilanzgruppe (Kontosaldo) ergibt sich aus der stündlichen Veränderung des Ist-Werts des Speicherstandkontos pro Bilanzgruppe (Abs. 9 Z 1) minus der stündlichen Veränderung des Soll-Werts des Speicherstandkontos (Z 1).
-(11) Die Entgelte gemäß Abs. 6 und 7 sind vom Speicherunternehmen monatlich und zusätzlich zum Entgelt gemäß Abs. 2 und 3 sowie § 12 Abs. 2 an den Netzbetreiber, an dessen Netz die Speicheranlage angeschlossen ist, zu entrichten. Ist eine Speicheranlage sowohl an das Fernleitungsnetz als auch das Verteilernetz angeschlossen, ist das Entgelt an den Verteilernetzbetreiber zu entrichten. Die Aufteilung der Erlöse gemäß Abs. 6 zwischen den Netzbetreibern erfolgt je Bilanzgruppe im Verhältnis der im jeweiligen Monat aus der Speicheranlage in das jeweilige Netz eingespeisten Mengen in kWh. Die Aufteilung der Erlöse gemäß Abs. 7 zwischen den Netzbetreibern erfolgt je Bilanzgruppe im Verhältnis der im jeweiligen Monat in die Speicheranlage aus dem jeweiligen Netz ausgespeisten Mengen in kWh.
+(9) Speicherunternehmen haben gegenüber dem Netzbetreiber, an dessen Netz die Speicheranlage angeschlossen ist, nachzuweisen, dass keine grenzüberschreitende Nutzung der Speicheranlage stattgefunden hat. Sofern eine Speicheranlage an das Fernleitungsnetz und das Verteilernetz angeschlossen ist, hat dieser Nachweis gegenüber dem Verteiler- und Fernleitungsnetzbetreiber zu erfolgen. Dazu wird vom Speicherunternehmen ein Speicherstandkonto pro Speicherkunde und Marktgebiet eingerichtet, auf dem Ein- und Ausspeisenominierungen gemäß Z 2 und Z 3 sowie Umbuchungen zwischen den Speicherstandkonten der Marktgebiete abgebildet werden. Daher sind vom Speicherunternehmen folgende Daten an die Netzbetreiber zu übermitteln:
+- 1. Stündliche Veränderung des Ist-Werts des Speicherstandkontos pro Speicherkunde, wobei ein unabhängiger Wirtschaftsprüfer diese Werte gegenüber den Netzbetreibern bestätigt;
+- 2. Einspeisenominierungen in die Speicheranlage pro Speicherkunde und Bilanzgruppe auf stündlicher Basis aus dem Fernleitungsnetz und aus dem Verteilernetz, wobei der Verteilergebietsmanager die entsprechenden Werte gegenüber den Netzbetreibern bestätigt;
+- 3. Ausspeisenominierungen aus der Speicheranlage pro Speicherkunde und Bilanzgruppe auf stündlicher Basis in das Fernleitungsnetz und in das Verteilernetz, wobei der Verteilergebietsmanager die entsprechenden Werte gegenüber den Netzbetreibern bestätigt.
+(10) Der stündliche Saldo des Speicherstandkontos pro Speicherkunde (Kontosaldo) wird wie folgt ermittelt:
+- 1. Die stündliche Veränderung des Soll-Werts des Speicherstandkontos pro Speicherkunde ergibt sich aus den Einspeisenominierungen (Abs. 9 Z 2) minus den Ausspeisenominierungen (Abs. 9 Z 3) der zu berechnenden Stunde;
+- 2. Der stündliche Saldo des Speicherstandkontos pro Speicherkunde (Kontosaldo) ergibt sich aus der stündlichen Veränderung des Ist-Werts des Speicherstandkontos pro Speicherkunde (Abs. 9 Z 1) minus der stündlichen Veränderung des Soll-Werts des Speicherstandkontos (Z 1).
+(11) Die Entgelte gemäß Abs. 6 und 7 sind vom Speicherunternehmen monatlich und zusätzlich zum Entgelt gemäß Abs. 2 und 3 sowie § 12 Abs. 2 an den Netzbetreiber, an dessen Netz die Speicheranlage angeschlossen ist, zu entrichten. Ist eine Speicheranlage sowohl an das Fernleitungsnetz als auch das Verteilernetz angeschlossen, sind die Mengen für die Berechnung des Netznutzungsentgelts für die grenzüberschreitende Speichernutzung vom Fernleitungsnetzbetreiber zu ermitteln. Auf Basis der vom Fernleitungsnetzbetreiber ermittelten Mengen legen der Verteilernetzbetreiber und der Fernleitungsnetzbetreiber separate Rechnungen an das jeweilige Speicherunternehmen. Die Aufteilung der Erlöse gemäß Abs. 6 zwischen den Netzbetreibern erfolgt je Bilanzgruppe im Verhältnis der im jeweiligen Monat aus der Speicheranlage in das jeweilige Netz eingespeisten Mengen in kWh. Die Aufteilung der Erlöse gemäß Abs. 7 zwischen den Netzbetreibern erfolgt je Bilanzgruppe im Verhältnis der im jeweiligen Monat in die Speicheranlage aus dem jeweiligen Netz ausgespeisten Mengen in kWh.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40142403","since":"2013-01-01"} -->
@@ -194,7 +194,7 @@ Die Fernleitungs- und Verteilernetzbetreiber sind verpflichtet sich wechselseiti
 Bereiche Burgenland, Kärnten, Niederösterreich, Oberösterreich, Salzburg, Steiermark, Tirol, Vorarlberg und Wien: 0,-- €
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40178222","since":"2016-01-01","amended_by":"BGBl. II Nr. 427/2015"} -->
+<!-- {"label":"§ 10","id":"NOR40178223","since":"2016-04-01","amended_by":"BGBl. II Nr. 427/2015"} -->
 
 **Netznutzungsentgelt für Endverbraucher und Netzbetreiber**
 § 10. (1) Für das von Endverbrauchern sowie von Netzbetreibern innerhalb von Netzbereichen zu entrichtende Netznutzungsentgelt im Verteilernetz gemäß § 73 Abs. 2 GWG 2011 werden Entgelte, bestimmt, die, sofern nicht besonders ausgewiesen, in Cent/kWh pro Zählpunkt für den Arbeitspreis bzw. Cent/kWh/h pro Jahr und pro Zählpunkt für den Leistungspreis oder als Pauschale in Cent/Monat pro Zählpunkt angegeben werden. Für Anlagen, die an die Netzebene 1 angeschlossen sind, gelten die Entgelte der Netzebene 2.
@@ -202,50 +202,60 @@ Bereiche Burgenland, Kärnten, Niederösterreich, Oberösterreich, Salzburg, Ste
 (3) Wird die verbrauchte Gasmenge im Betriebszustand gemessen, erfolgt die Ermittlung des Normvolumens nach den technischen Methoden der ÖVGW Richtlinie G 0110, Ausgabe Oktober 2015. Der Luftdruck (pamb) in einer zugeordneten Höhenzone ist einmalig zu bestimmen. Die Energiemenge errechnet sich als Produkt aus Normvolumen und Verrechnungsbrennwert gemäß § 2 Abs. 1 Z 13.
 (4) Die Entgelte werden verbrauchs- und leistungsabhängig in Zonen bzw. Staffeln festgelegt. Die Zonen 1-4 sowie die Staffeln 1-4 kommen für nicht leistungsgemessene Anlagen, die Zonen A-F sowie die Staffeln A-F kommen für leistungsgemessene Anlagen zur Anwendung. Der Arbeitspreis wird für die Zonen 1-4 bzw. A-F so festgelegt, dass je nach Jahresverbrauch alle darunter liegenden Zonen durchlaufen werden. Der Leistungspreis wird in den Staffeln A-F bzw. 1-4 festgelegt, wobei der Leistungspreis der Staffel 1-4 als Pauschale bestimmt wird. Die Pauschalen der Staffeln 1-4 sind grundsätzlich auf einen Zeitraum von einem Monat zu beziehen. Ist der Abrechnungszeitraum kürzer oder länger als ein Monat, sind die Pauschalen der Staffeln 1-4 tageweise zu aliquotieren. Es können Zonen bzw. Staffeln zusammengefasst werden, sodass mehrere Zonen bzw. Staffeln denselben Arbeitspreis bzw. denselben Leistungspreis aufweisen können. Die Rechnungslegung hat entsprechend den tatsächlichen Ableseintervallen (§ 15 Abs. 3) zu erfolgen, § 126 Abs. 2 GWG 2011 bleibt davon unberührt.
 (5) Zur Ermittlung der Basis für die monatliche Verrechnung des leistungsbezogenen Anteils des Netznutzungsentgelts für leistungsgemessene Anlagen ist die in der Abrechnungsperiode von einem Monat gemessene höchste stündliche Leistung heranzuziehen und mit dem Zwölftel des verordneten Leistungspreises zu multiplizieren. Bei einer Abrechnungsperiode von einem Jahr ist zur Ermittlung der Basis für die Verrechnung des leistungsbezogenen Anteils des Netznutzungsentgelts das arithmetische Mittel der in der letzten Abrechnungsperiode monatlich gemessenen höchsten stündlichen Leistung heranzuziehen und mit dem verordneten Leistungspreis zu multiplizieren. Unabhängig von der tatsächlich gemessenen höchsten stündlichen Leistung eines Monats ist zur Ermittlung der Basis für die Verrechnung des leistungsbezogenen Anteils des Netznutzungsentgelts jedenfalls die Mindestleistung gemäß § 2 Abs. 1 Z 9 heranzuziehen. Die Verrechnung der Mindestleistung kommt ausschließlich für Endverbraucher zur Anwendung.
-(6) Wird die vertraglich vereinbarte Höchstleistung innerhalb eines Monats pro Zählpunkt überschritten, ist für die Leistungsüberschreitung der doppelte Leistungspreis gemäß Abs. 5 zu verrechnen. Der Verrechnung ist die höchste gemessene stündliche Leistung des Monats zu Grunde zu legen. Der doppelte Leistungspreis kommt bei einer kurzfristigen Leistungsüberschreitung nicht zur Anwendung, die mit dem Verteilernetzbetreiber entsprechend den Allgemeinen Verteilernetzbedingungen mit Endverbrauchern mit einer vereinbarten Höchstleistung pro Zählpunkt von mehr als 50.000 kWh/h und deren Messwerte dem Verteilernetzbetreiber online zur Verfügung stehen, wenn die Leistungsinanspruchnahme aufgrund eines Kapazitätsengpasses im Verteilernetz nur nach Können und Vermögen erfolgen kann, vereinbart werden. Die Verrechnung der Leistungsüberschreitung kommt ausschließlich für Endverbraucher zur Anwendung.
+(6) Wird die vertraglich vereinbarte Höchstleistung innerhalb eines Monats pro Zählpunkt überschritten, ist Endverbrauchern für die Leistungsüberschreitung der fünffache Leistungspreis zu verrechnen. Dieser Verrechnung ist die höchste gemessene stündliche Leistung des Monats zu Grunde zu legen.
+Der fünffache Leistungspreis kommt bei einer kurzfristigen Leistungsüberschreitung nicht zur Anwendung, wenn folgende Voraussetzungen erfüllt sind:
+- 1. die Leistungsinanspruchnahme aufgrund eines vom Verteilergebietsmanager festgestellten Kapazitätsengpasses im Verteilernetz nur nach Können und Vermögen erfolgen kann,
+- 2. die Leistungsüberschreitung zwischen dem Endverbraucher und dem Verteilernetzbetreiber auf Basis der Allgemeinen Verteilernetzbedingungen vereinbart wurde,
+- 3. die vereinbarte Höchstleistung pro Zählpunkt größer als 50.000 kWh/h ist, sowie
+- 4. die Messwerte dem Verteilernetzbetreiber online zur Verfügung stehen.
 (6a) Abweichend von Abs. 5 kann auf Antrag des Endverbrauchers bei Anlagen mit einer vertraglich vereinbarten Höchstleistung pro Zählpunkt von mehr als 400.000 kWh/h, die an die Netzebene 2 angeschlossen sind, zur Ermittlung der Basis für die Verrechnung des leistungsbezogenen Anteils des Netznutzungsentgelts die täglich gemessene höchste stündliche Leistung herangezogen werden. Zur Ermittlung der Basis für die tägliche Verrechnung ist die täglich gemessene höchste stündliche Leistung mit dem gemäß diesem Absatz verordneten Leistungspreis zu multiplizieren. Eine Änderung der Verrechnungsmodalitäten ist einmal innerhalb von zwölf Monaten möglich. Unabhängig von der tatsächlich gemessenen höchsten stündlichen Leistung eines Tages ist zur Ermittlung der Basis für die Verrechnung des leistungsbezogenen Anteils des Netznutzungsentgelts jedenfalls die Mindestleistung gemäß § 2 Abs. 1 Z 9 heranzuziehen.
-(6b) Wird die vertraglich vereinbarte Höchstleistung innerhalb eines Tages pro Zählpunkt überschritten, ist für die Leistungsüberschreitung der doppelte Leistungspreis gemäß Abs. 6a zu verrechnen. Der Verrechnung ist die höchste gemessene stündliche Leistung des Tages zu Grunde zu legen. Der doppelte Leistungspreis kommt bei einer kurzfristigen Leistungsüberschreitung nicht zur Anwendung, die mit dem Verteilernetzbetreiber entsprechend den Allgemeinen Verteilernetzbedingungen mit Endverbrauchern mit einer vereinbarten Höchstleistung pro Zählpunkt von mehr als 50.000 kWh/h und deren Messwerte dem Verteilernetzbetreiber online zur Verfügung stehen, wenn die Leistungsinanspruchnahme aufgrund eines Kapazitätsengpasses im Verteilernetz nur nach Können und Vermögen erfolgen kann, vereinbart werden. Die Verrechnung der Leistungsüberschreitung kommt ausschließlich für Endverbraucher zur Anwendung.
+(6b) Wird die vertraglich vereinbarte Höchstleistung innerhalb eines Tages pro Zählpunkt überschritten, ist Endverbrauchern für die Leistungsüberschreitung der fünffache Leistungspreis gemäß Abs. 6a zu verrechnen. Dieser Verrechnung ist die höchste gemessene stündliche Leistung des Tages zu Grunde zu legen.
+Der fünffache Leistungspreis kommt bei einer kurzfristigen Leistungsüberschreitung nicht zur Anwendung, wenn folgende Voraussetzungen erfüllt sind:
+- 1. die Leistungsinanspruchnahme aufgrund eines vom Verteilergebietsmanager festgestellten Kapazitätsengpasses im Verteilernetz nur nach Können und Vermögen erfolgen kann,
+- 2. die Leistungsüberschreitung zwischen dem Endverbraucher und dem Verteilernetzbetreiber auf Basis der Allgemeinen Verteilernetzbedingungen vereinbart wurde,
+- 3. die vereinbarte Höchstleistung pro Zählpunkt größer als 50.000 kWh/h ist sowie
+- 4. die Messwerte dem Verteilernetzbetreiber online zur Verfügung stehen.
 (6c) Auf Antrag sind Anlagen, die Regelreserve auf Stromregelreservemärkten bereitstellen, an Tagen, an denen der Regelzonenführer gemäß § 23 Abs. 2 Z 6 ElWOG 2010 die angebotene Regelenergie abruft, unter sinngemäßer Anwendung des Abs. 6a abzurechnen. Die gemessene höchste stündliche Leistung der Tage, an denen Regelenergie abgerufen wird, ist bei der Ermittlung der monatlich gemessenen Höchstleistung nach Abs. 5 nicht zu berücksichtigen. Das Leistungsentgelt gem. Abs. 5 ist um jene Tage mit Regelenergieabruf anteilig zu reduzieren. Der Regelzonenführer hat dem Gasverteilernetzbetreiber, an dessen Netz die Anlage angeschlossen ist, die für die Verrechnung notwendigen Daten zu übermitteln.
 (7) Weicht die tatsächliche Abrechnungsperiode von einem Zeitraum von 365 bzw. 366 Tagen ab, sind die gemäß Abs. 4 zu durchlaufenden Zonen spezifisch auf die entsprechende Abrechnungsperiode gemäß dem anhand der Lastprofilverordnung ermittelten Lastprofil zu aliquotieren. Bei jeder Änderung der Netznutzungsentgelte ist eine Zonenaliquotierung und, wenn der Zählerstand nicht bekannt ist, eine rechnerische Verbrauchsabgrenzung vorzunehmen. Die Aliquotierung der Zonen sowie die rechnerische Verbrauchsabgrenzung sind bei der Verrechnung transparent und nachvollziehbar darzustellen. Der Netzbetreiber stellt im Internet ein Modell zur Darlegung der Berechnungsmethodik zur Verfügung, anhand dessen die Zonenaliquotierung und die rechnerische Verbrauchsabgrenzung nachvollzogen werden kann. Auf Kundenwunsch sind die Tages- und/oder Monatsverbräuche der letzten Abrechnungsperiode auf Basis der rechnerischen Verbrauchsabgrenzung elektronisch oder in Papierform dem Kunden zur Verfügung zu stellen.
 (8) Für das von Endverbrauchern sowie von Netzbetreibern innerhalb von Netzbereichen zu entrichtende Netznutzungsentgelt im Verteilernetz gemäß § 73 Abs. 2 GWG 2011 werden folgende Entgelte bestimmt:
 - 1. Netznutzungsentgelt für die Netzebene 2:
   - a) Bereich Burgenland – Netzebene 2:
-/Dokumente/Bundesnormen/NOR40178222/image001.png
+/Dokumente/Bundesnormen/NOR40178223/image001.png
   - b) Bereich Kärnten – Netzebene 2:
-/Dokumente/Bundesnormen/NOR40178222/image002.png
+/Dokumente/Bundesnormen/NOR40178223/image002.png
   - c) Bereich Niederösterreich – Netzebene 2:
-/Dokumente/Bundesnormen/NOR40178222/image003.png
+/Dokumente/Bundesnormen/NOR40178223/image003.png
   - d) Bereich Oberösterreich – Netzebene 2:
-/Dokumente/Bundesnormen/NOR40178222/image004.png
+/Dokumente/Bundesnormen/NOR40178223/image004.png
   - e) Bereich Salzburg – Netzebene 2:
-/Dokumente/Bundesnormen/NOR40178222/image005.png
+/Dokumente/Bundesnormen/NOR40178223/image005.png
   - f) Bereich Steiermark – Netzebene 2:
-/Dokumente/Bundesnormen/NOR40178222/image006.png
+/Dokumente/Bundesnormen/NOR40178223/image006.png
   - g) Bereich Tirol – Netzebene 2:
-/Dokumente/Bundesnormen/NOR40178222/image007.png
+/Dokumente/Bundesnormen/NOR40178223/image007.png
   - h) Bereich Vorarlberg – Netzebene 2:
-/Dokumente/Bundesnormen/NOR40178222/image008.png
+/Dokumente/Bundesnormen/NOR40178223/image008.png
   - i) Bereich Wien – Netzebene 2:
-/Dokumente/Bundesnormen/NOR40178222/image009.png
+/Dokumente/Bundesnormen/NOR40178223/image009.png
 - 2. Netznutzungsentgelt für die Netzebene 3:
   - a) Bereich Burgenland – Netzebene 3:
-/Dokumente/Bundesnormen/NOR40178222/image010.png
+/Dokumente/Bundesnormen/NOR40178223/image010.png
   - b) Bereich Kärnten – Netzebene 3:
-/Dokumente/Bundesnormen/NOR40178222/image011.png
+/Dokumente/Bundesnormen/NOR40178223/image011.png
   - c) Bereich Niederösterreich – Netzebene 3:
-/Dokumente/Bundesnormen/NOR40178222/image012.png
+/Dokumente/Bundesnormen/NOR40178223/image012.png
   - d) Bereich Oberösterreich – Netzebene 3:
-/Dokumente/Bundesnormen/NOR40178222/image013.png
+/Dokumente/Bundesnormen/NOR40178223/image013.png
   - e) Bereich Salzburg – Netzebene 3:
-/Dokumente/Bundesnormen/NOR40178222/image014.png
+/Dokumente/Bundesnormen/NOR40178223/image014.png
   - f) Bereich Steiermark – Netzebene 3:
-/Dokumente/Bundesnormen/NOR40178222/image015.png
+/Dokumente/Bundesnormen/NOR40178223/image015.png
   - g) Bereich Tirol – Netzebene 3:
-/Dokumente/Bundesnormen/NOR40178222/image016.png
+/Dokumente/Bundesnormen/NOR40178223/image016.png
   - h) Bereich Vorarlberg – Netzebene 3:
-/Dokumente/Bundesnormen/NOR40178222/image017.png
+/Dokumente/Bundesnormen/NOR40178223/image017.png
   - i) Bereich Wien – Netzebene 3:
-/Dokumente/Bundesnormen/NOR40178222/image018.png
+/Dokumente/Bundesnormen/NOR40178223/image018.png
 - 3. Netznutzungsentgelt für die Netzebenen 2 und 3 für öffentliche Anlagen, die zum Betanken von erdgasbetriebenen Fahrzeugen dienen in den Netzbereichen Burgenland, Kärnten, Niederösterreich, Oberösterreich, Salzburg, Steiermark, Tirol, Vorarlberg und Wien:
   - a) Pauschale/Jahr: 2.400,-- €/Jahr
   - b) Arbeitspreis: 0,36 ct/kWh
