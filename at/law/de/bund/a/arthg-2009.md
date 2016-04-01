@@ -125,12 +125,12 @@ erkennen und mit Geldstrafe bis zu 1 450 Euro bestrafen. Neben der genannten Str
 (2) Hat jemand durch dieselbe Tat Finanzvergehen im Sinne des Abs. 1 und andere Finanzvergehen gemäß § 8 und geringfügige Finanzvergehen im Sinne des § 146 FinStrG begangen, so kann mit Zustimmung des Beschuldigten über alle Finanzvergehen mit vereinfachter Strafverfügung gemäß § 146 FinStrG erkannt werden. Das im § 146 Abs. 1 FinStrG vorgesehene Höchstausmaß der Geldstrafe kann dabei um die Hälfte überschritten werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40116233","since":"2010-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40178499","since":"2016-04-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Beschlagnahme**
 § 10. Werden Exemplare einer dem Geltungsbereich des Art. 3 der Verordnung (EG) Nr. 338/97 unterliegenden Art an einer Einfuhrstelle ohne eine nach der Verordnung (EG) Nr. 338/97 erforderliche gültige Genehmigung oder Bescheinigung in die Gemeinschaft eingeführt und liegt weder eine gemäß § 7 strafbare Handlung noch ein Finanzvergehen nach § 8 vor, sind die Exemplare
-- 1. bei ungenütztem Verstreichen der Frist nach Art. 49 Zollkodex oder
-- 2. vor Verstreichen der Frist nach Art. 49 Zollkodex wenn die Exemplare zu verenden oder zu verderben drohen
+- 1. bei ungenütztem Verstreichen der Frist nach Art. 149 des Zollkodex oder
+- 2. vor Verstreichen der Frist nach Art. 149 des Zollkodex wenn die Exemplare zu verenden oder zu verderben drohen
 unbeschadet des Art. 16 Abs. 4 der Verordnung (EG) Nr. 338/97 gemäß § 29 Abs. 3 Zollrechts-Durchführungsgesetz zu beschlagnahmen. Die Beschlagnahme ist dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zwecks Durchführung des Verfahrens nach § 11 Abs. 2 unverzüglich anzuzeigen.
 
 ## § 11
