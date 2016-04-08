@@ -93,7 +93,8 @@ die Verordnung (EU) Nr. 1024/2013 über die Übertragung besonderer Aufgaben im 
 die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Berichtigung ABl. Nr. L 321 vom 30.11.2013 S. 6.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40168913","since":"2015-02-17"} -->
+<!-- {"label":"§ 7","id":"NOR40180484","since":"2016-04-08","amended_by":"BGBl. II Nr. 76/2016"} -->
 
 **Inkrafttreten**
-§ 7. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
+§ 7. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(2) §§ 1, 2, 3 Abs. 1 Z 1 lit. b und Abs. 3, § 4 Z 2 sowie § 5 Z 2 in der Fassung der Verordnung BGBl. II Nr. 76/2016 treten mit 15. April 2016 in Kraft.
