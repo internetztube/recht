@@ -51,14 +51,14 @@ language_status: "official"
 (2) Die besondere Zweckbestimmung jedes einzelnen Bundesmuseums (§ 2) ist in der Museumsordnung (§ 6) zu regeln.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40176682","since":"2015-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 5","id":"NOR40180411","since":"2016-04-14","amended_by":"BGBl. I Nr. 20/2016"} -->
 
 § 5. (1) Der Bundesminister für Finanzen ist ermächtigt, im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Wirtschaft, Familie und Jugend die in der Anlage A verzeichneten Immobilien (bzw. Teile von Immobilien) samt Zubehör den Bundesmuseen zum entgeltlichen Gebrauch zu überlassen, wobei sich das Entgelt am Kategoriemietzins D orientiert. Die Überlassung erfolgt auf Grund eines Überlassungsvertrages, der gleichzeitig mit der Erlassung der Museumsordnung des jeweiligen Bundesmuseums abzuschließen ist. Im Überlassungsvertrag ist festzulegen, dass die Erhaltung der Immobilie im Äußeren und in den konstruktiven Teilen vom für den staatlichen Hochbau zuständigen Bundesminister (derzeit Bundesminister für Wirtschaft, Familie und Jugend) wahrgenommen wird; weiters, welche Teile der Liegenschaftsverwaltung vom jeweiligen Museum zu übernehmen sind; weiters Bestimmungen über die Verpflichtungen des jeweiligen Museums zur Erhaltung des betriebsbereiten Zustandes für dessen Zwecke, über das Zustimmungsverfahren des Bundes bei baubewilligungspflichtigen Maßnahmen des Museums und über die Inanspruchnahme technischer Dienstleistungen der Burghauptmannschaft Österreich; weiters unter welchen Bedingungen der Vertrag aufzulösen ist. Weiters ist der Bundesminister für Finanzen ermächtigt, gleichzeitig mit Erlassung der Museumsordnung und im Einvernehmen mit dem Bundeskanzler
 - 1. das bereits vorhandene sowie das vom Bund gemäß § 31a FOG und das gemäß § 4 Abs. 1 erworbene Sammlungsgut dem jeweiligen Bundesmuseum als Leihgabe zu überlassen;
 - 2. die mobile Ausstattung und die Nutzungsrechte an immateriellen Gütern ins Eigentum des jeweiligen Bundesmuseums zu übertragen. Hiezu ist vom Bundesministerium für Finanzen eine Amtsbestätigung auszustellen. Eine solche Amtsbestätigung gilt als Urkunde im Sinne des § 33 des Allgemeinen Grundbuchsgesetzes 1955, BGBl. Nr. 39.
 (2) Ebenso gehen zum selben Zeitpunkt die gemäß § 31a FOG erworbenen sonstigen Vermögenswerte einschließlich aller zugehörenden Rechte, Forderungen und Schulden auf die Bundesmuseen über. Das Bundesmuseum haftet jedoch nur bis zur Höhe des übernommenen Vermögens anteilsmäßig für noch offene in Geld zu entrichtende Verbindlichkeiten der aufgelösten Einrichtungen gemäß § 31a FOG.
 (3) Die Wertansätze für das übergegangene Vermögen und die eingeräumten Rechte sind anlässlich der Eröffnungsbilanzen festzulegen, die binnen sechs Monaten ab dem Vermögensübergang gemäß Abs. 1 zu erstellen sind. Für die Bestimmung der Wertansätze in den Eröffnungsbilanzen besteht keine Bindung an die Anschaffungs- und Herstellungskosten. Die Wertansätze der technischen Einrichtungen und Anlagen sind entsprechend ihrer Nutzungsmöglichkeiten unter Berücksichtigung des gegenwärtigen Standes der Technik festzulegen. Die Eröffnungsbilanzen haben jeweils als Anlage eine zusammenfassende Darstellung der Aktiven und Passiven des Bundesmuseums zu enthalten, die nachvollziehbar und betriebsnotwendig dem jeweiligen Bereich auf Grund der Aufgabenverteilung gemäß § 4 zuzuordnen sind und aus der die übergehenden Gläubiger- und Schuldnerpositionen erkennbar sind. Die Anlagen haben darüber hinaus alle nicht aus der Bilanz ersichtlichen Vermögenswerte und Haftungen zu enthalten, die zu dem jeweiligen Bundesmuseum gehören. Die Wertansätze der Eröffnungsbilanzen sind durch einen gerichtlich bestellten Prüfer zu prüfen und zu bestätigen. Die Eröffnungsbilanzen sind zum Firmenbuch einzureichen. § 10 Abs. 1 HGB ist anzuwenden.
-(4) Der Bund leistet den in § 1 aufgezählten Einrichtungen des Bundes für die Aufwendungen, die ihnen in Erfüllung ihres kulturpolitischen Auftrages entstehen, ab dem 1. Jänner 2014 eine jährliche Basisabgeltung in Höhe von 108,153 Millionen Euro im Verhältnis von 85,0625 Millionen Euro für die Bundesmuseen und von 23,0905 Millionen Euro für die Österreichische Nationalbibliothek. Ergibt sich aus dem Gebarungsvollzug ein vom veranschlagten Saldo abweichender Betrag, so ist dieser bei der Basisabgeltung des jeweils folgenden Finanzjahres gegenzuverrechnen. Die Aufteilung dieser Mittel auf die einzelnen in § 1 aufgezählten Einrichtungen des Bundes obliegt dem Bundeskanzler. Er hat hiebei die besondere Zweckbestimmung der einzelnen in § 1 aufgezählten Einrichtungen des Bundes zu berücksichtigen. Dazu gehören insbesondere der Personalbedarf, der Sachbedarf der wissenschaftlichen Aktivitäten und der Ausstellungen, die Neuerwerbungen sowie die Instandhaltungserfordernisse.
+(4) Der Bund leistet den in § 1 aufgezählten Einrichtungen des Bundes für die Aufwendungen, die ihnen in Erfüllung ihres kulturpolitischen Auftrages entstehen, ab dem 1. Jänner 2014 eine jährliche Basisabgeltung in Höhe von 85,0625 Millionen Euro für die Bundesmuseen und von 23,0905 Millionen Euro für die Österreichische Nationalbibliothek. Die Basisabgeltung für die Österreichische Nationalbibliothek beträgt ab dem 1. Jänner 2016 24,1905 Millionen Euro, ab dem 1. Jänner 2017 24,8905 Millionen Euro und ab dem 1. Jänner 2018 26,6905 Millionen Euro. Ergibt sich aus dem Gebarungsvollzug ein vom veranschlagten Saldo abweichender Betrag, so ist dieser bei der Basisabgeltung des jeweils folgenden Finanzjahres gegenzuverrechnen. Die Aufteilung dieser Mittel auf die einzelnen in § 1 aufgezählten Einrichtungen des Bundes obliegt dem Bundeskanzler. Er hat hiebei die besondere Zweckbestimmung der einzelnen in § 1 aufgezählten Einrichtungen des Bundes zu berücksichtigen. Dazu gehören insbesondere der Personalbedarf, der Sachbedarf der wissenschaftlichen Aktivitäten und der Ausstellungen, die Neuerwerbungen sowie die Instandhaltungserfordernisse.
 (5) Unbeschadet der Verpflichtungen des Überlassers der Immobilien gemäß Abs. 1 kann der Bund nach Maßgabe der budgetären Möglichkeiten den in § 1 aufgezählten Einrichtungen des Bundes einen finanziellen Beitrag für nutzerspezifische bauliche Investitionsvorhaben, Bestandsadaptierungen und technische Sicherheitsmaßnahmen leisten. Die Zuteilung dieser Mittel auf von den in § 1 aufgezählten Einrichtungen des Bundes eingereichte Projekte obliegt dem Bundeskanzler nach Maßgabe der sachlichen und kulturpolitischen Prioritäten unter Berücksichtigung der diesen Einrichtungen sowohl aus eigenen finanziellen Ressourcen als auch durch Sponsoren zur Verfügung stehenden Mittel.
 (6) Der Bund kann von ihm überlassenes Sammlungsgut bzw. Teile davon einem Bundesmuseum zur Abwendung materieller Schäden oder aus zwingenden staatspolitischen Interessen nach vorheriger Rücksprache entziehen. Für durch die Entziehung entstandene Schäden kann der Bund nicht haftbar gemacht werden.
 (7) Der Bundeskanzler schließt mit den in § 1 aufgezählten Einrichtungen des Bundes Rahmenzielvereinbarungen für die Dauer von jeweils drei Jahren ab, durch die der kulturpolitische Auftrag zur Absicherung des Bestandes und der Aktivitäten der Einrichtungen präzisiert wird.
@@ -163,15 +163,16 @@ Anm. 1: Artikel 3 Z 8 der Novelle BGBl. I Nr. 40/2014 lautet: „In § 11 Abs. 1
 (2) Die Beamten gemäß Abs. 1 gehören ab dem 1. Juli 2014 diesem Amt an, solange sie nicht zu einer anderen Bundesdienststelle versetzt werden. In der Zuweisung zur dauernden Dienstleistung zu den Einrichtungen gemäß § 10 Abs. 2, § 11 Abs. 1, § 11a Abs. 2 und zur Österreichischen Nationalbibliothek tritt dadurch keine Änderung ein.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40133367","since":"2012-01-01","amended_by":"BGBl. I Nr. 112/2011"} -->
+<!-- {"label":"§ 13","id":"NOR40180412","since":"2016-04-14","amended_by":"BGBl. I Nr. 20/2016"} -->
 
 **Abschnitt 3**
 **Österreichische Nationalbibliothek**
-§ 13. (1) Die Österreichische Nationalbibliothek ist eine wissenschaftliche Anstalt öffentlichen Rechtes des Bundes, der unbewegliche und bewegliche Denkmale im Besitz des Bundes zur Erfüllung ihres kulturpolitischen und wissenschaftlichen Auftrags als gemeinnützige öffentliche Aufgabe anvertraut sind und die mit In-Kraft-Treten der Bibliotheksordnung (§ 16) eigene Rechtspersönlichkeit erlangt. Sie ist eine Stätte der geistig-kulturellen Identität Österreichs, ein Ort der kulturellen Begegnung und des wissenschaftlichen Diskurses und bewahrt in ihren historischen Sammlungen einmalige Quellen zum Weltkulturerbe.
+§ 13. (1) Die Österreichische Nationalbibliothek ist eine wissenschaftliche Anstalt öffentlichen Rechtes des Bundes mit eigener Rechtspersönlichkeit. Als Nationalbibliothek sind ihr unbewegliche und bewegliche Denkmale im Besitz des Bundes zur Erfüllung ihres kulturpolitischen und wissenschaftlichen Auftrags als gemeinnützige öffentliche Aufgabe anvertraut. Sie ist eine Stätte der geistig-kulturellen Identität Österreichs, ein Ort der kulturellen Begegnung sowie des wissenschaftlichen Diskurses und bewahrt in ihren historischen Sammlungen einmalige Quellen zum Weltkulturerbe.
 (2) Sie trägt Verantwortung für die Bewahrung, den Ausbau, die wissenschaftliche Bearbeitung und die Präsentation des ihr anvertrauten kulturellen Erbes. Als umfassende Bildungseinrichtung entwickelt sie zeitgemäße und innovative Formen der Wissens- und Kulturvermittlung und pflegt den fachlichen Diskurs sowie die Zusammenarbeit mit in- und ausländischen Einrichtungen des Bibliotheks- und Forschungsbereiches.
 (3) Zweck der Österreichischen Nationalbibliothek ist der Ausbau, die wissenschaftliche Bearbeitung und Erschließung, die Bereitstellung und langfristige Erhaltung sowie die Verwaltung des ihr auf Dauer oder bestimmte Zeit sinngemäß nach § 5 Abs. 1 überlassenen oder von ihr erworbenen Sammlungsgutes unter Beachtung der Grundsätze der Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit.
 (4) Die Österreichische Nationalbibliothek kann für sich Rechte und Pflichten begründen; für diese trifft den Bund keine Haftung.
 (5) Aufgaben, die der Österreichischen Nationalbibliothek auf Grund anderer gesetzlicher Vorschriften obliegen, werden durch die Bestimmungen dieses Bundesgesetzes nicht berührt.
+(6) Zusätzlich zu den Aufgaben gemäß Abs. 1 bis 3 führt die Österreichische Nationalbibliothek das Haus der Geschichte Österreich als fachlich eigenständiges Museum. Dieses soll die Zeitgeschichte Österreichs ab der zweiten Hälfte des 19. Jahrhunderts mit thematischen Rückblicken in die Zeit der Aufklärung und davor und einem besonderen Schwerpunkt auf die Zeit von 1918 bis in die Gegenwart in ihrem europäischen und internationalen Kontext vermitteln. Das Haus der Geschichte Österreich soll auch ein aktives und offenes Diskussionsforum für zeithistorische Fragestellungen und Themen der Gegenwartsgeschichte sein und ist zu einer objektiven wissenschaftlichen Darstellung geschichtlicher Entwicklungen und Ereignisse verpflichtet.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40133368","since":"2012-01-01","amended_by":"BGBl. I Nr. 112/2011"} -->
@@ -189,20 +190,63 @@ Anm. 1: Artikel 3 Z 8 der Novelle BGBl. I Nr. 40/2014 lautet: „In § 11 Abs. 1
 § 15. Zusätzlich zu der Abgeltung gemäß § 5 Abs. 4 kann der Bund nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel erhöhte Aufwendungen unter der Voraussetzung vergüten, dass dies trotz zweckmäßiger, wirtschaftlicher und sparsamer Gebarung der Anstalt und unter Bedachtnahme auf Rationalisierungsmaßnahmen erforderlich ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40171007","since":"2015-07-01","amended_by":"BGBl. I Nr. 66/2015"} -->
+<!-- {"label":"§ 16","id":"NOR40180413","since":"2016-04-14","amended_by":"BGBl. I Nr. 20/2016"} -->
 
-§ 16. (1) Die/Der Bundesminister/in für Unterricht, Kunst und Kultur erlässt für die Österreichische Nationalbibliothek bis zum 31. Dezember 2001 mit Wirksamkeit zum 1. Jänner 2002 auf Vorschlag der Österreichischen Nationalbibliothek oder nach deren Anhörung eine Bibliotheksordnung, in der jedenfalls folgende Angelegenheiten zu regeln sind:
-- 1. Gliederung in Sammlungen und Abteilungen;
-- 2. Aufbauorganisation, wobei ein/e Geschäftsführer/in oder zwei Geschäftsführer/innen und ein Kuratorium (§ 7) vorzusehen sind;
-- 3. ein Verzeichnis der der Österreichischen Nationalbibliothek überlassenen bzw. zugeordneten Immobilien mit einer stichtagsbezogenen Zustandsbeschreibung;
-- 4. Verzeichnis der beweglichen Ausstattung (Inventar laut RIM), wobei die Nachschaffung der Österreichischen Nationalbibliothek obliegt;
-- 5. Dokumentation der Sammlung/en und ihrer Bestandteile in sachadäquater Form;
-- 6. Leitlinien für die Zweckbestimmung (§ 13);
-- 7. Grundsätze der strukturellen und Ablauf Organisation der wissenschaftlichen, wirtschaftlichen und technischen Verwaltung und Betreuung der der Österreichischen Nationalbibliothek überlassenen oder von dieser erworbenen Sachen.
-- 8. Rechte und Pflichten des Kuratoriums und des/der Geschäftsführer/in in sinngemäßer Anwendung der den Aufsichtsrat und die Geschäftsführung betreffenden Bestimmungen des GmbH-Gesetzes.
-(2) Die Bibliotheksordnung ist als Verordnung der Bundesministerin/des Bundesministers für Unterricht, Kunst und Kultur kundzumachen.
-(3) Gleichzeitig mit der Erlassung der Bibliotheksordnung hat die/der Bundesminister/in für Unterricht, Kunst und Kultur Geschäftsordnungen für den/die Geschäftsführer/in und für das Kuratorium zu erlassen.
+§ 16. (1) Der Bundeskanzler erlässt für die Österreichische Nationalbibliothek auf deren Vorschlag oder sonst nach deren Anhörung eine Bibliotheks- und Museumsordnung, in der jedenfalls folgende Angelegenheiten zu regeln sind:
+- 1. die Gliederung in Sammlungen und Abteilungen;
+- 2. die Aufbauorganisation, in der ein/e Geschäftsführer/in oder zwei Geschäftsführer/innen und ein Kuratorium (§ 7) vorzusehen sind, wobei die/der jeweilige Vorsitzende des wissenschaftlichen Beirates des Hauses der Geschichte Österreich (Abs. 5) als zusätzliches Mitglied dem Kuratorium angehört;
+- 3. das Verzeichnis der ihr überlassenen bzw. zugeordneten Immobilien mit einer stichtagsbezogenen Zustandsbeschreibung;
+- 4. das Verzeichnis der beweglichen Ausstattung (Inventar entsprechend § 70 Bundeshaushaltsgesetz 2013), wobei die Nachschaffung der Österreichischen Nationalbibliothek obliegt;
+- 5. die Dokumentation der Sammlung/en und ihrer Bestandteile in sachadäquater Form;
+- 6. die Leitlinien für die Zweckbestimmung als Nationalbibliothek (§ 13);
+- 7. die Grundsätze der strukturellen Organisation und der Ablauforganisation der wissenschaftlichen, wirtschaftlichen und technischen Verwaltung und Betreuung der der Österreichischen Nationalbibliothek überlassenen oder von dieser erworbenen Sachen;
+- 8. die Rechte und Pflichten des Kuratoriums und der Geschäftsführung in sinngemäßer Anwendung der den Aufsichtsrat und die Geschäftsführung betreffenden Bestimmungen des GmbH-Gesetzes;
+- 9. für das Haus der Geschichte Österreich insbesondere auch:
+  - a) dessen Aufbauorganisation mit einer/einem fachlich weisungsfreien wissenschaftlichen Direktorin/Direktor, der nach öffentlicher Ausschreibung auf fünf Jahre zu bestellen ist, wobei Wiederbestellungen zulässig sind;
+  - b) die Zusammenarbeit mit dem Österreichischen Staatsarchiv und anderen Einrichtungen des Bundes und der Länder, die über historische Exponate und Expertise verfügen;
+  - c) Festlegung des Budgets (unter Berücksichtigung von Personal-, Betriebs-, In-Kind- und sonstigen Fixkosten) im Rahmen des Budgets der Österreichischen Nationalbibliothek, das dem Haus der Geschichte Österreich zur eigenständigen Verwendung für die Umsetzung des inhaltlichen Konzeptes unter Einhaltung aller internen Regelungen und Kontrolle der Budgeteinhaltung durch die Geschäftsführung und das Kuratorium der Österreichischen Nationalbibliothek zur Verfügung steht;
+  - d) die Angelegenheiten, in denen der wissenschaftliche Beirat gemäß Abs. 5 jedenfalls zu befassen ist, insbesondere die Mitwirkung bei der Bestellung der/des wissenschaftlichen Direktorin/Direktors und bei der fachlichen Ausrichtung des Hauses der Geschichte Österreich entsprechend Abs. 6.
+(2) Die Bibliotheks- und Museumsordnung ist als Verordnung des Bundeskanzlers kundzumachen.
+(3) Gleichzeitig mit der Erlassung der Bibliotheks- und Museumsordnung hat der Bundeskanzler Geschäftsordnungen für das Kuratorium und die Geschäftsführung zu erlassen.
 (4) Geht ein/e öffentlich-rechtlich Bedienstete/r des Bundes als Geschäftsführer/in ein Dienstverhältnis mit der Österreichischen Nationalbibliothek ein, so ist er/sie für die Dauer dieses Dienstverhältnisses gegen Entfall der Bezüge beurlaubt.
+(5) Zur Beratung der/des Direktorin/Direktors des Hauses der Geschichte Österreich in fachlichen Angelegenheiten wird ein wissenschaftlicher Beirat bestehend aus sechs Mitgliedern eingerichtet, dem die/der Generaldirektor/in des Österreichischen Staatsarchivs angehört. Auf die Dauer von drei Jahren werden zwei Mitglieder vom Bundeskanzler und zwei Mitglieder vom Bundesminister für Wissenschaft, Forschung und Wirtschaft bestellt und ein Mitglied gemeinsam von den Ländern entsandt. Diese Mitglieder müssen Erfahrungen aus dem Bereich der Geschichtswissenschaft, der Museumswissenschaft oder einer anderen einschlägigen Wissenschaft aufweisen. Auf eine paritätische Zusammensetzung des Beirates mit Frauen und Männern ist hinzuwirken. Wiederbestellungen sind zulässig. Die Mitglieder wählen eines der beiden vom Bundeskanzler bestellten Mitglieder zur/zum Vorsitzenden und aus den anderen Mitgliedern eine/n stellvertretende/n Vorsitzende/n. Scheidet ein Mitglied vorzeitig aus, ist der Beirat durch Neubestellung für den Rest der Funktionsperiode zu ergänzen. Der Bundeskanzler hat die Geschäftsordnung für den wissenschaftlichen Beirat im Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft zu erlassen. § 7 Abs. 4 ist sinngemäß anzuwenden.
+(6) Die Geschäftsführung der Österreichischen Nationalbibliothek hat die Funktion der/des Direktorin/Direktors des Hauses der Geschichte Österreich in Abstimmung mit dem wissenschaftlichen Beirat gemäß Abs. 5 öffentlich auszuschreiben. Dieser erstattet einen mit den maximal drei am besten geeigneten Kandidatinnen/Kandidaten gereihten Vorschlag an die Geschäftsführung der Österreichischen Nationalbibliothek zur Bestellung der/des wissenschaftlichen Direktorin/Direktors des Hauses der Geschichte Österreich. Spätestens sechs Monate nach ihrer/seiner Bestellung entwickelt die/der wissenschaftliche Direktorin/Direktor in Abstimmung mit dem wissenschaftlichen Beirat im Rahmen der budgetären Festlegungen gemäß § 16 Abs. 1 Z 9 lit. c ein Konzept für die fachliche Ausrichtung des Hauses der Geschichte Österreich, zu dem anschließend das Publikumsforum gemäß Abs. 7 in Anwesenheit der/des Direktorin/Direktors und des wissenschaftlichen Beirats zu hören ist.
+(7) Zur beratenden Einbindung der Zivilgesellschaft in die Aktivitäten des Hauses der Geschichte Österreich wird ein Publikumsforum mit bis zu 34 Mitgliedern aus Angehörigen gesellschaftlicher Gruppen eingerichtet. Das Publikumsforum kann Anregungen in fachlichen Angelegenheiten an den wissenschaftlichen Beirat und die/den Direktorin/Direktor des Hauses der Geschichte Österreich richten, die diese Anregungen zumindest zweimal jährlich gemeinsam mit der/dem Direktorin/Direktor und dem wissenschaftlichen Beirat zu behandeln und darüber einen schriftlichen Bericht zu verfassen haben. Die Tätigkeit im Publikumsforum ist ehrenamtlich. Der Bundeskanzler hat die Geschäftsordnung für das Publikumsforum im Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft zu erlassen. § 7 Abs. 4 ist sinngemäß anzuwenden.
+(8) Die Mitglieder des Publikumsforums werden vom Bundeskanzler auf drei Jahre wie folgt bestellt:
+- 1. je ein Mitglied auf Vorschlag folgender Einrichtungen und Gruppen:
+  - a) Österreichisches Nationalkomitee des International Council of Museums (ICOM);
+  - b) Museumsbund Österreich;
+  - c) Verband Österreichischer Archivarinnen und Archivare;
+  - d) Österreichischer Kunstsenat;
+  - e) Österreichische Akademie der Wissenschaften;
+  - f) Österreichische Universitätenkonferenz;
+  - g) Öffentliche Pädagogische Hochschulen;
+  - h) Verband der österreichischen Volkshochschulen;
+  - i) Österreichische Hochschülerschaft;
+  - j) Österreichischer Verband der Elternvereine an öffentlichen Pflichtschulen;
+  - k) Bundesschülervertretung;
+  - l) Österreichische Kinder- und Jugendvertretung (ÖJV) – Bundesjugendvertretung;
+- 2. je ein Mitglied auf Vorschlag folgender Einrichtungen und Gruppen:
+  - a) Mauthausen Komitee Österreich;
+  - b) Dokumentationsarchiv des Österreichischen Widerstands;
+  - c) Nationalfonds der Republik Österreich für Opfer des Nationalsozialismus;
+  - d) Zukunftsfonds der Republik Österreich;
+  - e) Arbeitsgemeinschaft der NS-Opferverbände und Widerstandskämpfer/innen Österreichs;
+  - f) Volksgruppenbeiräte;
+  - g) Wirtschaftskammer Österreich;
+  - h) Bundesarbeitskammer;
+  - i) Landwirtschaftskammer Österreich;
+  - j) Österreichischer Gewerkschaftsbund;
+  - k) Österreichischer Gemeindebund;
+  - l) Österreichischer Städtebund;
+  - m) Österreichischer Frauenring;
+  - n) Österreichischer Seniorenrat;
+  - o) Österreichischer Integrationsfonds;
+  - p) Kriegsopfer- und Behindertenverband Österreich;
+  - q) Österreichisches Olympisches Comité;
+  - r) Institut für Konfliktforschung;
+- 3. vier Vertreterinnen/Vertreter auf Vorschlag der gesetzlich anerkannten Kirchen und Religionsgesellschaften.
+Die dreijährige Funktionsperiode des Publikumsforums beginnt, wenn zumindest 20 Mitglieder bestellt sind. Auf eine paritätische Zusammensetzung des Publikumsforums mit Frauen und Männern ist hinzuwirken. Die Mitglieder wählen aus ihrer Mitte eine/n Vorsitzende/n und eine/n stellvertretende/n Vorsitzende/n. Scheidet ein Mitglied vorzeitig aus, ist das Publikumsforum durch Neubestellung für den Rest der Funktionsperiode zu ergänzen. Wiederbestellungen sind zulässig.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40027215","since":"2002-01-01"} -->
@@ -249,7 +293,7 @@ Anm. 1: Artikel 3 Z 8 der Novelle BGBl. I Nr. 40/2014 lautet: „In § 11 Abs. 1
 - 10. im Übrigen der Bundeskanzler.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40176683","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 22","id":"NOR40180414","since":"2016-04-14","amended_by":"BGBl. I Nr. 20/2016"} -->
 
 § 22. (1) Dieses Bundesgesetz sowie die Anlage A treten mit 1. Jänner 2002 in Kraft. Das Bundesmuseen-Gesetz, BGBl. I Nr. 115/1998, in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit Ablauf des 31. Dezember 2001 außer Kraft.
 (2) Die §§ 5 Abs. 4 und 15 Abs. 1 sowie die Anlage A in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 treten mit 1. Jänner 2005 in Kraft.
@@ -262,6 +306,7 @@ Anm. 1: Artikel 3 Z 8 der Novelle BGBl. I Nr. 40/2014 lautet: „In § 11 Abs. 1
 (8) § 10 Abs. 12 und 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 tritt mit 1. Jänner 2015 in Kraft.
 (9) § 1 Z 6, § 4 Abs. 1 und § 16 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2015 treten mit 1. Juli 2015 in Kraft.
 (10) § 5 Abs. 4 in der Fassung des Budgetbegleitgesetzes 2016, BGBl. I Nr. 144/2015, tritt mit 1. Jänner 2015 in Kraft.
+(11) § 5 Abs. 4, § 13 Abs. 1 und 6 sowie § 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2016 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft. Ab diesem Zeitpunkt sind alle notwendigen Maßnahmen einschließlich der Vorstudie zu setzen, damit das Haus der Geschichte Österreich so rasch als möglich entsprechend der budgetären Bedeckung seine Tätigkeit aufnehmen kann.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40162295","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
