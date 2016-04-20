@@ -12,6 +12,231 @@ language_status: "official"
 
 # Duale Druckgeräteverordnung
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR40180286","since":"2016-04-20"} -->
+
+**Begriffsbestimmungen**
+§ 2. Im Sinne des 1. Hauptstückes bezeichnet der Ausdruck
+- 1. „Druckgeräte“ Behälter, Rohrleitungen, Ausrüstungsteile mit Sicherheitsfunktion und druckhaltende Ausrüstungsteile, gegebenenfalls einschließlich an drucktragenden Teilen angebrachter Elemente, wie zB Flansche, Stutzen, Kupplungen, Trageelemente, Hebeösen;
+- 2. „Behälter“ ein geschlossenes Bauteil, das zur Aufnahme von unter Druck stehenden Fluiden ausgelegt und gebaut ist, einschließlich der direkt angebrachten Teile bis hin zur Vorrichtung für den Anschluss an andere Geräte; ein Behälter kann mehrere Druckräume aufweisen;
+- 3. „Rohrleitungen“ zur Durchleitung von Fluiden bestimmte Leitungsbauteile, die für den Einbau in ein Drucksystem miteinander verbunden sind; zu Rohrleitungen zählen insbesondere Rohre oder Rohrsysteme, Rohrformteile, Ausrüstungsteile, Ausdehnungsstücke, Schlauchleitungen oder gegebenenfalls andere druckhaltende Teile; Wärmetauscher aus Rohren zum Kühlen oder Erhitzen von Luft sind Rohrleitungen gleichgestellt;
+- 4. „Ausrüstungsteile mit Sicherheitsfunktion“ Einrichtungen, die zum Schutz des Druckgeräts bei einem Überschreiten der zulässigen Grenzen bestimmt sind, einschließlich Einrichtungen zur unmittelbaren Druckbegrenzung wie Sicherheitsventile, Berstscheibenabsicherungen, Knickstäbe, gesteuerte Sicherheitseinrichtungen (CSPRS) und Begrenzungseinrichtungen, die entweder Korrekturvorrichtungen auslösen oder ein Abschalten oder Abschalten und Sperren bewirken wie Druck-, Temperatur- oder Fluidniveauschalter sowie mess- und regeltechnische Schutzeinrichtungen (SRMCR);
+- 5. „druckhaltende Ausrüstungsteile“ Einrichtungen mit einer Betriebsfunktion, die ein druckbeaufschlagtes Gehäuse aufweisen;
+- 6. „Baugruppen“ mehrere Druckgeräte, die von einem Hersteller zu einer zusammenhängenden funktionalen Einheit verbunden werden;
+- 7. „Druck“ den auf den Atmosphärendruck bezogenen Druck, dh. einen Überdruck; demnach wird ein Druck im Vakuumbereich durch einen Negativwert ausgedrückt;
+- 8. „maximal zulässiger Druck (PS)“ den vom Hersteller angegebenen höchsten Druck, für den das Druckgerät ausgelegt ist und der für eine vom Hersteller vorgegebene Stelle festgelegt ist, wobei es sich entweder um die Anschlussstelle der Ausrüstungsteile mit Sicherheitsfunktion oder um den höchsten Punkt des Druckgeräts oder, falls nicht geeignet, um eine andere angegebene Stelle handelt;
+- 9. „zulässige minimale/maximale Temperatur (TS)“ die vom Hersteller angegebene minimale/maximale Temperatur, für die das Gerät ausgelegt ist;
+- 10. „Volumen (V)“ das innere Volumen eines Druckraums einschließlich des Volumens von den Stutzen bis zur ersten Verbindung, aber abzüglich des Volumens fest eingebauter innen liegender Teile;
+- 11. „Nennweite (DN)“ eine numerische Größenbezeichnung, welche für alle Bauteile eines Rohrsystems benutzt wird, für die nicht der Außendurchmesser oder die Gewindegröße angegeben werden; es handelt sich um eine gerundete Zahl, die als Nenngröße dient und nur näherungsweise mit den Fertigungsmaßen in Beziehung steht; die Nennweite wird durch DN, gefolgt von einer Zahl, ausgedrückt;
+- 12. „Fluide“ Gase, Flüssigkeiten und Dämpfe als reine Phase sowie deren Gemische; Fluide können eine Suspension von Feststoffen enthalten;
+- 13. „dauerhafte Verbindungen“ Verbindungen, die nur durch zerstörende Verfahren getrennt werden können;
+- 14. „europäische Werkstoffzulassung“ ein technisches Dokument, in dem die Merkmale von Werkstoffen festgelegt sind, die für eine wiederholte Verwendung zur Herstellung von Druckgeräten bestimmt sind und nicht in einer harmonisierten Norm geregelt werden;
+- 15. „Bereitstellung auf dem Markt“ jede entgeltliche oder unentgeltliche Abgabe eines Druckgeräts oder einer Baugruppe zum Vertrieb, zum Verbrauch oder zur Verwendung auf dem Markt der Europäischen Union im Rahmen einer Geschäftstätigkeit;
+- 16. „Inverkehrbringen“ die erstmalige Bereitstellung eines Druckgeräts oder einer Baugruppe auf dem Markt der Europäischen Union;
+- 17. „Inbetriebnahme“ die erstmalige Verwendung eines Druckgeräts oder einer Baugruppe durch seinen oder ihren Nutzer;
+- 18. „Hersteller“ jede natürliche oder juristische Person, die ein Druckgerät oder eine Baugruppe herstellt oder entwickeln oder herstellen lässt und dieses Druckgerät oder diese Baugruppe unter ihrem eigenen Namen oder ihrer eigenen Handelsmarke vermarktet oder für eigene Zwecke verwendet;
+- 19. „Bevollmächtigter“ jede in der Europäischen Union ansässige natürliche oder juristische Person, die von einem Hersteller schriftlich beauftragt wurde, in seinem Namen bestimmte Aufgaben wahrzunehmen;
+- 20. „Einführer“ jede in der Europäischen Union ansässige natürliche oder juristische Person, die ein Druckgerät oder eine Baugruppe aus einem Drittstaat auf dem Markt der Europäischen Union in Verkehr bringt;
+- 21. „Händler“ jede natürliche oder juristische Person in der Lieferkette, die ein Druckgerät oder eine Baugruppe auf dem Markt bereitstellt, mit Ausnahme des Herstellers oder des Einführers;
+- 22. „Wirtschaftsakteure“ Hersteller, Bevollmächtigte, Einführer und Händler;
+- 23. „technische Spezifikation“ ein Dokument, in dem die technischen Anforderungen vorgeschrieben sind, denen ein Druckgerät oder eine Baugruppe genügen müssen;
+- 24. „harmonisierte Norm“ eine europäische Norm, die auf der Grundlage eines Auftrags der Europäischen Kommission zur Durchführung von Harmonisierungsrechtsvorschriften der Europäischen Union angenommen wurde;
+- 25. „Harmonisierungsrechtsvorschriften der Europäischen Union“ Rechtsvorschriften der Europäischen Union zur Harmonisierung der Bedingungen für die Vermarktung von Produkten.
+- 26. „Konformitätsbewertung“ das Verfahren zur Bewertung, ob die wesentlichen Sicherheitsanforderungen dieser Verordnung an ein Druckgerät oder eine Baugruppe erfüllt worden sind;
+- 27. „Konformitätsbewertungsstelle“ eine Stelle, die Konformitätsbewertungstätigkeiten einschließlich Kalibrierungen, Prüfungen, Zertifizierungen und Inspektionen durchführt;
+- 28. „notifizierte Stelle“ eine Konformitätsbewertungsstelle gemäß Art. 24 der Richtlinie 2014/68/EU zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung von Druckgeräten auf dem Markt (Neufassung), ABl. Nr. L 189 vom 27.06.2014 S. 164, in der Fassung der Berichtigung ABl. Nr. L 157 vom 23.06.2015 S. 112, die der Europäischen Kommission gemäß Art. 20 der Richtlinie 2014/68/EU notifiziert wurde;
+- 29. „anerkannte unabhängige Prüfstelle“ eine Konformitätsbewertungsstelle gemäß Art. 24 der Richtlinie 2014/68/EU, die der Europäischen Kommission gemäß Art. 20 der Richtlinie 2014/68/EU notifiziert wurde;
+- 30. „Betreiberprüfstelle“ eine Konformitätsbewertungsstelle gemäß Art. 25 der Richtlinie 2014/68/EU, die der Europäischen Kommission gemäß Art. 20 der Richtlinie 2014/68/EU notifiziert wurde;
+- 31. „Rückruf“ jede Maßnahme, die auf die Erwirkung der Rückgabe eines Druckgeräts oder einer Baugruppe abzielt, das oder die Verbrauchern oder anderen Nutzern bereits bereitgestellt worden ist;
+- 32. „Rücknahme“ jede Maßnahme, mit der verhindert werden soll, dass ein in der Lieferkette befindliches Druckgerät oder eine in der Lieferkette befindliche Baugruppe auf dem Markt bereitgestellt wird;
+- 33. „CE-Kennzeichnung“ die Kennzeichnung, durch die der Hersteller erklärt, dass das Druckgerät oder die Baugruppe den geltenden Anforderungen genügen, die in den Harmonisierungsrechtsvorschriften der Europäischen Union über ihre Anbringung festgelegt sind;
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR40180310","since":"2016-04-20"} -->
+
+**2. Hauptstück**
+**Einfache Druckbehälter**
+**1. Abschnitt**
+**Allgemeine Bestimmungen**
+**Geltungsbereich**
+§ 26. Das 2. Hauptstück gilt für serienmäßig hergestellte einfache Druckbehälter mit folgenden Merkmalen:
+- 1. Einfache Druckbehälter sind geschweißte Behälter, die dazu bestimmt sind, einem relativen Innendruck von mehr als 0,5 bar ausgesetzt zu sein und Luft oder Stickstoff aufzunehmen, jedoch keiner Flammeneinwirkung ausgesetzt werden.
+- 2. Die drucktragenden Teile und Verbindungen des einfachen Druckbehälters sind entweder aus unlegiertem Qualitätsstahl oder aus unlegiertem Aluminium oder aus nichtaushärtbaren Aluminiumlegierungen hergestellt.
+- 3. Der einfache Druckbehälter besteht aus einem der beiden folgenden Elemente:
+  - a) einem zylindrischen Teil mit rundem Querschnitt, der durch nach außen gewölbte oder flache Böden geschlossen ist, wobei die Umdrehungsachse dieser Böden der des zylindrischen Teils entspricht;
+  - b) zwei gewölbten Böden mit gleicher Umdrehungsachse.
+- 4. Der maximale Betriebsdruck des einfachen Druckbehälters liegt bei 30 bar oder darunter, und das Produkt aus diesem Druck und dem Fassungsvermögen des einfachen Druckbehälters (PS.V) beträgt höchstens 10 000 bar.Liter.
+- 5. Die niedrigste Betriebstemperatur liegt nicht unter -50 °C und die maximale Betriebstemperatur bei einfachen Druckbehältern aus Stahl nicht über 300 °C und bei einfachen Druckbehältern aus Aluminium oder Aluminiumlegierung nicht über 100 °C.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40180311","since":"2016-04-20"} -->
+
+**Begriffsbestimmungen**
+§ 27. Die Begriffsbestimmungen gemäß § 2 gelten auch für die Bestimmungen des 2. Hauptstückes.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR40180312","since":"2016-04-20"} -->
+
+**Ausnahmen vom Geltungsbereich**
+§ 28. Nicht in den Anwendungsbereich des 2. Hauptstückes fallen:
+- 1. Einfache Druckbehälter, die speziell für eine Verwendung in der Kerntechnik vorgesehen sind und bei denen Schäden die Freisetzung radioaktiver Stoffe zur Folge haben können;
+- 2. Einfache Druckbehälter, die speziell zur Ausstattung oder für den Antrieb von Wasserfahrzeugen oder Luftfahrzeugen bestimmt sind;
+- 3. Feuerlöscher.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR40180313","since":"2016-04-20"} -->
+
+**2. Abschnitt**
+**Sicherheitstechnische Bestimmungen**
+**Allgemeine Sicherheitsanforderungen**
+§ 29. Einfache Druckbehälter sind derart zu konstruieren, herzustellen und auszurüsten, dass sie bei ordnungsgemäßer Aufstellung, Anbringung und Wartung sowie bei bestimmungsgemäßem Betrieb die Sicherheit von Menschen sowie von Sachgütern nicht gefährden.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR40180314","since":"2016-04-20"} -->
+
+**Technische Anforderungen an einfache Druckbehälter**
+§ 30. (1) Einfache Druckbehälter, deren Produkt PS.V mehr als 50 bar.Liter beträgt, müssen die wesentlichen Sicherheitsanforderungen des Anhangs V erfüllen.
+(2) Einfache Druckbehälter, deren Produkt PS.V nicht mehr als 50 bar.Liter beträgt, müssen in Übereinstimmung mit der in einem Mitgliedstaat der Europäischen Union geltenden guten Ingenieurpraxis entworfen und hergestellt werden.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR40180315","since":"2016-04-20"} -->
+
+**3. Abschnitt**
+**Verpflichtungen der Wirtschaftsakteure**
+**Pflichten der Wirtschaftsakteure**
+§ 31. Neben den in den §§ 9 bis 16 des Druckgerätegesetzes angeführten Pflichten sind von den betroffenen Wirtschaftakteuren die in den §§ 32 bis 37 näher spezifizierten produktbezogenen Verpflichtungen zu erfüllen.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR40180316","since":"2016-04-20"} -->
+
+**Pflichten der Hersteller**
+§ 32. (1) Wenn die Hersteller ihre einfachen Druckbehälter, deren Produkt PS.V mehr als 50 bar.Liter beträgt, in Verkehr bringen, haben sie zu gewährleisten, dass diese gemäß den wesentlichen Sicherheitsanforderungen von Anhang V entworfen und hergestellt wurden.
+(2) Wenn die Hersteller ihre einfachen Druckbehälter, deren Produkt PS.V nicht mehr als 50 bar.Liter beträgt, in Verkehr bringen, haben sie zu gewährleisten, dass diese in Übereinstimmung mit der in einem Mitgliedstaat der Europäischen Union geltenden guten Ingenieurpraxis entworfen und hergestellt wurden.
+(3) Der Hersteller hat für einfache Druckbehälter, deren Produkt PS.V mehr als 50 bar.Liter beträgt, die technischen Unterlagen nach Anhang VI zu erstellen und das in § 39 genannte Konformitätsbewertungsverfahren durchzuführen oder durchführen zu lassen. Wurde mit diesem Verfahren nachgewiesen, dass ein einfacher Druckbehälter, dessen Produkt PS.V mehr als 50 bar.Liter beträgt, den anwendbaren Anforderungen entspricht, haben die Hersteller eine EU-Konformitätserklärung auszustellen und die CE-Kennzeichnung sowie die in Anhang VII Z 1 genannten Aufschriften anzubringen.
+(4) Die Hersteller haben zu gewährleisten, dass einfache Druckbehälter, deren Produkt PS.V nicht mehr als 50 bar.Liter beträgt, die in Anhang VII Z 1 festgelegten Aufschriften tragen.
+(5) Die Hersteller müssen die technischen Unterlagen und die EU-Konformitätserklärung nach dem Inverkehrbringen des einfachen Druckbehälters 10 Jahre lang für die zuständigen Behörden bereithalten.
+(6) Die Hersteller haben zu gewährleisten, dass dem einfachen Druckbehälter die Betriebsanleitung und die Sicherheitsinformationen gemäß Anhang VII Z 2 beigefügt sind. Diese Betriebsanleitungen und Sicherheitsinformationen sowie alle Kennzeichnungen müssen klar, verständlich und deutlich sein.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR40180317","since":"2016-04-20"} -->
+
+**Bevollmächtigte**
+§ 33. (1) Die Pflichten der Hersteller gemäß § 32 Abs. 1 und 2 sowie die Pflicht zur Erstellung der technischen Unterlagen gemäß § 32 Abs. 3 und 4 dürfen nicht Teil des Auftrags an einen Bevollmächtigten sein.
+(2) Der Bevollmächtigte hat die EU-Konformitätserklärung und die technischen Unterlagen für die Marktüberwachungsbehörden gemäß § 39 Abs. 2 Druckgerätegesetz über einen Zeitraum von 10 Jahren nach Inverkehrbringen des einfachen Druckbehälters bereitzuhalten.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR40180318","since":"2016-04-20"} -->
+
+**Pflichten der Einführer**
+§ 34. (1) Bevor die Einführer einen einfachen Druckbehälter in Verkehr bringen, dessen Produkt PS.V mehr als 50 bar.Liter beträgt, haben sie zu gewährleisten, dass das betreffende in § 39 genannte Konformitätsbewertungsverfahren vom Hersteller durchgeführt wurde. Sie haben zu gewährleisten, dass der Hersteller die technischen Unterlagen erstellt hat, dass der einfache Druckbehälter mit der CE-Kennzeichnung und den Aufschriften gemäß Anhang VII Z 1 versehen ist, dass ihm die erforderlichen Unterlagen beigefügt sind und dass der Hersteller die Anforderungen von § 9 Abs. 6 und 7 Druckgerätegesetz erfüllt hat.
+(2) Ist ein Einführer der Auffassung oder hat er Grund zu der Annahme, dass ein einfacher Druckbehälter, dessen Produkt PS.V mehr als 50 bar.Liter beträgt, nicht mit den wesentlichen Sicherheitsanforderungen nach Anhang V übereinstimmt, darf er diesen einfachen Druckbehälter nicht in Verkehr bringen, bevor seine Konformität hergestellt ist. Wenn mit dem einfachen Druckbehälter ein Risiko verbunden ist, hat der Einführer den Hersteller und die Marktüberwachungsbehörden gemäß § 39 Abs. 2 Druckgerätegesetz hiervon zu unterrichten.
+(3) Bevor die Einführer einen einfachen Druckbehälter in Verkehr bringen, dessen Produkt PS.V nicht mehr als 50 bar.Liter beträgt, haben sie zu gewährleisten, dass er in Übereinstimmung mit der in einem Mitgliedstaat der Europäischen Union geltenden guten Ingenieurpraxis entworfen und hergestellt wurde, die in Anhang VII Z 1.2 festgelegten Aufschriften trägt und dass der Hersteller die Anforderungen von § 9 Abs. 6 und 7 Druckgerätegesetz erfüllt hat.
+(4) Die Einführer haben zu gewährleisten, dass dem einfachen Druckbehälter die Betriebsanleitung und die Sicherheitsinformationen gemäß Anhang VII Z 2 beigefügt sind.
+(5) Solange sich ein einfacher Druckbehälter, dessen Produkt PS.V mehr als 50 bar.Liter beträgt, in ihrer Verantwortung befindet, haben die Einführer zu gewährleisten, dass die Lagerungs- oder Transportbedingungen die Übereinstimmung des einfachen Druckbehälters mit den wesentlichen Sicherheitsanforderungen nach Anhang V nicht beeinträchtigen.
+(6) Die Einführer haben nach Inverkehrbringen von einfachen Druckbehältern, deren Produkt PS.V mehr als 50 bar.Liter beträgt, 10 Jahre lang eine Abschrift der EU-Konformitätserklärung für die Marktüberwachungsbehörden gemäß § 39 Abs. 2 Druckgerätegesetz bereitzuhalten und sorgen dafür, dass sie diesen die technischen Unterlagen auf Verlangen vorlegen können.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR40180319","since":"2016-04-20"} -->
+
+**Pflichten der Händler**
+§ 35. (1) Bevor die Händler einen einfachen Druckbehälter, dessen Produkt PS.V mehr als 50 bar.Liter beträgt, auf dem Markt bereitstellen, haben sie zu überprüfen, ob der einfache Druckbehälter mit der CE-Kennzeichnung und den Aufschriften gemäß Anhang VII Z 1 versehen ist, ob ihm die erforderlichen Unterlagen, die in Anhang VII Z 2 genannte Betriebsanleitung und die dort genannten Sicherheitsinformationen beigefügt sind, und ob der Hersteller und der Einführer die Anforderungen nach § 9 Abs. 6 und 7 Druckgerätegesetz sowie § 11 Abs. 4 Druckgerätegesetz erfüllt haben.
+(2) Ist ein Händler der Auffassung oder hat er Grund zu der Annahme, dass ein einfacher Druckbehälter, dessen Produkt PS.V mehr als 50 bar.Liter beträgt, nicht mit den wesentlichen Sicherheitsanforderungen nach Anhang V übereinstimmt, darf er diesen einfachen Druckbehälter nicht auf dem Markt bereitstellen, bevor seine Konformität hergestellt ist. Wenn mit dem einfachen Druckbehälter ein Risiko verbunden ist, hat der Händler außerdem den Hersteller oder den Einführer sowie die Marktüberwachungsbehörden gemäß § 39 Abs. 2 Druckgerätegesetz darüber zu unterrichten.
+(3) Bevor die Händler einen einfachen Druckbehälter, dessen Produkt PS.V nicht mehr als 50 bar.Liter beträgt, auf dem Markt bereitstellen, haben sie zu überprüfen, dass er die in Anhang VII Z 1.2 festgelegten Aufschriften trägt, dass die in Anhang VII Z 2 genannte Betriebsanleitung und die dort genannten Sicherheitsinformationen beigefügt sind, und ob der Hersteller und der Einführer die Anforderungen nach § 9 Abs. 6 und 7 Druckgerätegesetz sowie § 11 Abs. 4 Druckgerätegesetz erfüllt haben.
+(4) Solange sich ein einfacher Druckbehälter, dessen Produkt PS.V mehr als 50 bar.Liter beträgt, in ihrer Verantwortung befindet, haben die Händler zu gewährleisten, dass die Lagerungs- oder Transportbedingungen die Übereinstimmung des einfachen Druckbehälters mit den wesentlichen Sicherheitsanforderungen nach Anhang V nicht beeinträchtigen.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR40180320","since":"2016-04-20"} -->
+
+**Umstände, unter denen die Pflichten des Herstellers für Einführer und Händler gelten**
+§ 36. Ein Einführer oder Händler gilt im Sinne des 2. Hauptstückes als Hersteller und unterliegt den Pflichten eines Herstellers nach § 32, wenn er einen einfachen Druckbehälter unter seinem eigenen Namen oder seiner eigenen Handelsmarke in Verkehr bringt oder einen bereits auf dem Markt befindlichen einfachen Druckbehälter so verändert, dass dieser den sich aus dem 2. Hauptstück ergebenden Anforderungen nicht mehr entspricht.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR40180321","since":"2016-04-20"} -->
+
+**Identifizierung der Wirtschaftsakteure**
+§ 37. (1) Die Wirtschaftsakteure haben den Marktüberwachungsbehörden gemäß § 39 Abs. 2 Druckgerätegesetz auf Verlangen die Wirtschaftsakteure zu nennen,
+- 1. von denen sie einen einfachen Druckbehälter bezogen haben;
+- 2. an die sie einen einfachen Druckbehälter abgegeben haben.
+(2) Die Wirtschaftsakteure müssen die Informationen nach Abs. 1 für 10 Jahre nach dem Bezug des einfachen Druckbehälters sowie für 10 Jahre nach der Abgabe des einfachen Druckbehälters vorlegen können.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR40180322","since":"2016-04-20"} -->
+
+**4. Abschnitt**
+**Konformität von einfachen Druckbehältern, deren Produkt PS.V mehr als 50 bar.Liter beträgt**
+**Konformitätsvermutung bei einfachen Druckbehältern, deren Produkt PS.V mehr als 50 bar.Liter beträgt**
+§ 38. Bei einfachen Druckbehältern, deren Produkt PS.V mehr als 50 bar.Liter beträgt und die mit harmonisierten Normen oder Teilen davon konform sind, deren Fundstellen im Amtsblatt der Europäischen Union veröffentlicht worden sind, wird die Konformität mit den wesentlichen Sicherheitsanforderungen gemäß Anhang V vermutet, die von den betreffenden Normen oder Teilen davon abgedeckt sind.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR40180323","since":"2016-04-20"} -->
+
+**Konformitätsbewertungsverfahren**
+§ 39. (1) Vor ihrer Herstellung werden einfache Druckbehälter, deren Produkt PS.V mehr als 50 bar.Liter beträgt, wie folgt der EU-Baumusterprüfung (Modul B) gemäß Anhang VI Z 1 unterzogen:
+- 1. Einfache Druckbehälter, die nach den harmonisierten Normen gemäß § 38 hergestellt wurden, hat der Hersteller wahlweise
+  - a) einer Bewertung der Eignung des technischen Entwurfs des einfachen Druckbehälters anhand einer Prüfung der technischen Unterlagen und zusätzlichen Nachweise, ohne Prüfung eines Musters (Modul BEntwurfsmuster)
+  - b) einer Bewertung der Eignung des technischen Entwurfs des einfachen Druckbehälters anhand einer Prüfung der technischen Unterlagen und zusätzlichen Nachweise, sowie einer Prüfung eines für die geplante Produktion repräsentativen Musters des vollständigen einfachen Druckbehälters (Modul BBaumuster)
+zu unterziehen.
+- 2. Bei einfachen Druckbehältern, die unter nur teilweiser Einhaltung oder unter Nichteinhaltung der harmonisierten Normen gemäß § 38 hergestellt werden, hat der Hersteller ein für die geplante Produktion repräsentatives Muster des vollständigen einfachen Druckbehälters sowie die technischen Unterlagen und zusätzlichen Nachweise für die Prüfung und Bewertung der Eignung des technischen Entwurfs des einfachen Druckbehälters (Modul B-Baumuster) zur Prüfung vorzulegen.
+(2) Einfache Druckbehälter sind vor dem Inverkehrbringen folgenden Prüfungen zu unterziehen:
+- 1. wenn das Produkt PS.V mehr als 3000 bar.Liter beträgt: Erklärung der Konformität mit der Bauart auf der Grundlage einer internen Fertigungskontrolle mit überwachten Prüfungen der einfachen Druckbehälter (Modul C1) gemäß Anhang VI Z 2;
+- 2. wenn das Produkt PS.V nicht mehr als 3000 bar.Liter, jedoch mehr als 200 bar.Liter beträgt, nach Wahl des Herstellers gemäß einer der folgenden:
+  - a) Erklärung der Konformität mit der Bauart auf der Grundlage einer internen Fertigungskontrolle mit überwachten Prüfungen der einfachen Druckbehälter (Modul C1) gemäß Anhang VI Z 2;
+  - b) Erklärung der Konformität mit der Bauart auf der Grundlage einer internen Fertigungskontrolle mit überwachten Prüfungen der einfachen Druckbehälter in unregelmäßigen Abständen (Modul C2) gemäß Anhang VI Z 3;
+- 3. wenn das Produkt PS.V nicht mehr als 200 bar.Liter, jedoch mehr als 50 bar.Liter beträgt, nach Wahl des Herstellers gemäß einer der folgenden:
+  - a) Erklärung der Konformität mit der Bauart auf der Grundlage einer internen Fertigungskontrolle mit überwachten Prüfungen der einfachen Druckbehälter (Modul C1) gemäß Anhang VI Z 2;
+  - b) Erklärung der Konformität mit der Bauart auf der Grundlage einer internen Fertigungskontrolle (Modul C) gemäß Anhang VI Z 4.
+(3) Die Aufzeichnungen und der Schriftverkehr betreffend die Konformitätsbewertungsverfahren gemäß Abs. 1 und 2 sind in Deutsch oder in einer anderen von der Konformitätsbewertungsstelle anerkannten Sprache auszuführen.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR40180324","since":"2016-04-20"} -->
+
+**EU-Konformitätserklärung**
+§ 40. (1) Mit der Ausstellung der EU-Konformitätserklärung übernimmt der Hersteller die Verantwortung für die Konformität des Druckbehälters mit den Anforderungen des Druckgerätegesetzes und des 2. Hauptstückes dieser Verordnung sowie für den Nachweis zur Erfüllung der wesentlichen Sicherheitsanforderungen für Druckbehälter nach Anhang V dieser Verordnung.
+(2) Die EU-Konformitätserklärung hat in ihrem Aufbau dem Muster in Anhang VIII zu entsprechen, die in den einschlägigen Modulen des Anhangs VI angegebenen Elemente zu enthalten und ist auf dem neuesten Stand zu halten.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR40180325","since":"2016-04-20"} -->
+
+**Vorschriften und Bedingungen für die Anbringung der CE-Kennzeichnung**
+§ 41. (1) Die CE-Kennzeichnung sowie die in Anhang VII Z 1 bezeichneten Angaben sind gut sichtbar, leserlich und dauerhaft auf dem einfachen Druckbehälter oder seiner Datenplakette anzubringen.
+(2) Die CE-Kennzeichnung ist vor dem Inverkehrbringen des einfachen Druckbehälters anzubringen.
+(3) Hinter der CE-Kennzeichnung steht die Kennnummer der notifizierten Stelle, die in der Phase der Fertigungskontrolle tätig war. Die Kennnummer der notifizierten Stelle ist entweder von der Stelle selbst oder nach ihren Anweisungen durch den Hersteller oder seinen Bevollmächtigten anzubringen.
+(4) Nach der CE-Kennzeichnung und der Kennnummer der notifizierten Stelle kann ein anderes Zeichen stehen, das ein besonderes Risiko oder eine besondere Verwendung des einfachen Druckbehälters angibt.
+(5) Die Abs. 1 bis 4 gelten unbeschadet der allgemeinen Grundsätze gemäß Art. 30 der Verordnung (EG) Nr. 765/2008 oder einer sie ersetzenden Verordnung.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR40180326","since":"2016-04-20"} -->
+
+**Formale Nichtkonformität von einfachen Druckbehältern**
+§ 42. Unbeschadet des Verfahrens zur Behandlung von einfachen Druckbehältern, mit denen ein Risiko verbunden ist, hat die Marktüberwachungsbehörde gemäß § 39 Abs. 2 Druckgerätegesetz den betroffenen Wirtschaftsakteur gemäß § 44 Druckgerätegesetz aufzufordern, die betreffende Nichtkonformität zu korrigieren, falls sie einen der folgenden Fälle feststellt:
+- 1. Die Kennnummer der notifizierten Stelle, die in der Phase der Fertigungskontrolle tätig war, wurde unter Verletzung von § 41 Abs. 3 angebracht oder wurde nicht angebracht.
+- 2. Die Aufschriften nach Anhang VII Z 1 wurden nicht angebracht oder wurden unter Nichteinhaltung von § 41 oder Anhang VII Z 1 angebracht.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR40180327","since":"2016-04-20"} -->
+
+**3. Hauptstück**
+**Gemeinsame Übergangs- und Schlussbestimmungen**
+**Inkrafttreten**
+§ 43. (Anm.: Abs. 1 tritt mit 19. Juli 2016 in Kraft.)
+(2) Die §§ 2, 26 bis 42, 43 Abs. 2, 44 Abs. 4 und 5 sowie 45 Abs. 2 (Anm.: richtig: 45 Z 2) treten am 20. April 2016 in Kraft. Gleichzeitig tritt gemäß § 72 Abs. 2 des Druckgerätegesetzes die Einfache Druckbehälter-Verordnung, BGBl. Nr. 388/1994, außer Kraft.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR40180329","since":"2016-04-20"} -->
+
+**Übergangsbestimmungen**
+§ 44. (Anm.: Abs. 1 bis 3 treten mit 19. Juli 2016 in Kraft.)
+(4) Einfache Druckbehälter, die den Bestimmungen der Einfachen Druckbehälter-Verordnung zum Zeitpunkt ihres Außerkrafttretens entsprochen haben und vor dem 20. April 2016 in Verkehr gebracht wurden, dürfen auf dem Markt bereitgestellt und in Betrieb genommen werden.
+(5) Von Konformitätsbewertungsstellen gemäß der Einfachen Druckbehälter-Verordnung ausgestellte Bescheinigungen bleiben unbeschadet der Bestimmungen des 2. Hauptstückes dieser Verordnung aufrecht.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR40180331","since":"2016-04-20"} -->
+
+**Umsetzung von Rechtsakten der Europäischen Union**
+§ 45. Durch diese Verordnung werden folgende Rechtsvorschriften der Europäischen Union in das österreichische Recht umgesetzt:
+(Anm.: Z 1 tritt mit 19. Juli 2016 in Kraft.)
+- 2. Richtlinie 2014/29/EU zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten betreffend die Bereitstellung einfacher Druckbehälter auf dem Markt (Neufassung), ABl. Nr. L 96 vom 29.03.2014 S. 45. Gemäß Art. 42 Abs. 1 vorletzter Satz der Richtlinie 2014/29/EU gelten Verweise auf die Richtlinie 2009/105/EG über einfache Druckbehälter, ABl. Nr. L 264 vom 08.10.2009 S. 12, in der Fassung der Verordnung (EU) Nr. 1025/2012, ABl. Nr. L 316 vom 14.11.2012 S. 12 und aufgehoben mit Wirkung zum 20.04.2016 durch die Richtlinie 2014/29/EU, ab 20.04.2016 als Verweise auf die Richtlinie 2014/29/EU.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40180333","since":"2016-03-10"} -->
 
