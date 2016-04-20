@@ -722,7 +722,7 @@ betraut.
 **Schlussbestimmungen**
 **Inkrafttreten**
 § 70. (1) Die §§ 18 bis 38, 70 Abs. 1 und Anlage I dieses Bundesgesetzes treten mit dem der Kundmachung folgenden Tag in Kraft.
-(Anm.: Abs. 2 tritt mit 20.4.2016 in Kraft.)
+(2) Die §§ 1 bis 17, 39 bis 69, 70 Abs. 2 bis 76 und Anlage II dieses Bundesgesetzes treten mit 20. April 2016 in Kraft.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR40177637","since":"2016-04-20"} -->
