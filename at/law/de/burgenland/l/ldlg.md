@@ -22,13 +22,13 @@ language_status: "official"
 Dieses Gesetz gilt für Dienstleistungen im Sinne der Dienstleistungsrichtlinie, die im Gebiet des Landes Burgenland von einer oder einem in einem EWR-Staat niedergelassenen Dienstleistungserbringerin oder Dienstleistungserbringer angeboten werden oder angeboten werden sollen, soweit diese Dienstleistungen Angelegenheiten betreffen, die in Gesetzgebung Landessache sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40012900","since":"2011-12-28"} -->
+<!-- {"label":"§ 2","id":"LBG40017861","since":"2016-04-22","amended_by":"LGBl. Nr. 24/2016"} -->
 
 **2. Abschnitt**
 **Einheitlicher Ansprechpartner**
 **§ 2**
 **Verfahren über den einheitlichen Ansprechpartner**
-(1) Für den Anwendungsbereich dieses Landesgesetzes wird beim Amt der Burgenländischen Landesregierung ein einheitlicher Ansprechpartner eingerichtet. Im Verfahren erster Instanz können schriftliche Anbringen auch beim einheitlichen Ansprechpartner eingebracht werden.
+(1) Für den Anwendungsbereich dieses Landesgesetzes wird beim Amt der Burgenländischen Landesregierung ein einheitlicher Ansprechpartner eingerichtet. Im Verfahren der Verwaltungsinstanz können schriftliche Anbringen auch beim einheitlichen Ansprechpartner eingebracht werden.
 (2) § 13 Abs. 2, 5 und 6 sowie § 33 Abs. 3 AVG sind auf Anbringen gemäß Abs. 1 sinngemäß anzuwenden.
 (3) Der einheitliche Ansprechpartner hat Anbringen gemäß Abs. 1 ohne unnötigen Aufschub weiterzuleiten:
 - 1. wenn für die Behandlung des Anbringens eine Behörde sachlich zuständig ist, deren Sprengel sich mit dem Landesgebiet zumindest teilweise deckt, an die zuständige Stelle;
@@ -59,13 +59,13 @@ Dieses Gesetz gilt für Dienstleistungen im Sinne der Dienstleistungsrichtlinie,
 (4) Auf Anfrage hat der einheitliche Ansprechpartner einer Dienstleistungserbringerin oder einem Dienstleistungserbringer den Verfahrensstand bei der Behörde so schnell wie möglich mitzuteilen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40012902","since":"2011-12-28"} -->
+<!-- {"label":"§ 4","id":"LBG40017862","since":"2016-04-22","amended_by":"LGBl. Nr. 24/2016"} -->
 
 **§ 4**
 **Unterstützung des einheitlichen Ansprechpartners**
 (1) Die Landesregierung hat im Rahmen ihres gesetzmäßigen Wirkungsbereiches dem einheitlichen Ansprechpartner die nach § 3 Abs. 1 Z 1 bis 4 erforderlichen Informationen zur Verfügung zu stellen.
 (2) Stellen gemäß § 3 Abs. 1 Z 5, deren Organisation durch Landesgesetz geregelt werden kann, haben dem einheitlichen Ansprechpartner die nach dieser Ziffer erforderlichen Informationen zur Verfügung zu stellen.
-(3) Behörde hat dem einheitlichen Ansprechpartner die nach § 3 Abs. 4 erforderlichen Informationen so schnell wie möglich zur Verfügung zu stellen.
+(3) Die Behörde hat dem einheitlichen Ansprechpartner die nach § 3 Abs. 4 erforderlichen Informationen so schnell wie möglich zur Verfügung zu stellen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"LBG40012903","since":"2011-12-28"} -->
@@ -223,16 +223,16 @@ Die Bestimmungen dieses Abschnitts sind nicht anzuwenden, soweit in Rechtsvorsch
 (4) Die Behörde hat die betroffene Dienstleistungserbringerin oder den betroffenen Dienstleistungserbringer unverzüglich über eine Meldung gemäß Abs. 1 oder 3 zu informieren. Diese oder dieser kann eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren bei der Behörde, die die Meldung erstattet hat, beantragen. Wird im Rahmen einer Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so hat die Behörde die Meldung richtig zu stellen oder zurückzuziehen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40012916","since":"2011-12-28"} -->
+<!-- {"label":"§ 18","id":"LBG40017863","since":"2016-04-22","amended_by":"LGBl. Nr. 24/2016"} -->
 
 **5. Abschnitt**
 **Schlussbestimmungen**
 **§ 18**
 **Verweisungen**
 (1) Die in diesem Gesetz enthaltenen Verweisungen auf bundesrechtliche Vorschriften beziehen sich auf die im Folgenden jeweils angeführte Fassung:
-- 1. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51, in der Fassung des Gesetzes BGBl. I Nr. 111/2010;
-- 2. E-Government-Gesetz - E-GovG, BGBl. I Nr. 10/2004, in der Fassung des Gesetzes BGBl. I Nr. 111/2010;
-- 3. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Gesetzes BGBl. I Nr. 111/2010.
+- 1. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Gesetzes BGBl. I Nr. 161/2013;
+- 2. E-Government-Gesetz - E-GovG, BGBl. I Nr. 10/2004, in der Fassung des Gesetzes BGBl. I Nr. 83/2013;
+- 3. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Gesetzes BGBl. I Nr. 33/2013.
 (2) Die in diesem Gesetz zitierte unionsrechtliche Vorschrift steht derzeit in folgender Fassung in Geltung:
 Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27.12.2006 S. 36.
 
@@ -244,8 +244,9 @@ Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom
 Dieses Gesetz dient der Umsetzung der Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27.12.2006 S. 36.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40012918","since":"2011-12-28"} -->
+<!-- {"label":"§ 20","id":"LBG40017864","since":"2016-04-22","amended_by":"LGBl. Nr. 24/2016"} -->
 
 **§ 20**
 **Inkrafttreten**
-Dieses Gesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(1) Dieses Gesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(2) Die Änderungen des § 2 Abs. 1, § 4 Abs. 3 und § 18 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 24/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
