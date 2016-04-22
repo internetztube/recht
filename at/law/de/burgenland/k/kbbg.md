@@ -206,12 +206,12 @@ Den gesetzlich anerkannten Kirchen und Religionsgesellschaften steht das Besuchs
 (7) In einer Integrationsgruppe dürfen höchstens drei Kinder mit erhöhtem Förderbedarf angemeldet werden. Die Beurteilung obliegt der Fachberatung für Integration gemäß § 6. Eine Überschreitung der Gruppenhöchstzahl ist nicht zulässig.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40016021","since":"2013-12-01","amended_by":"LGBl. Nr. 1/2014"} -->
+<!-- {"label":"§ 14","id":"LBG40017827","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
 
 **§ 14**
 **Personaleinsatz**
 (1) Der Personaleinsatz ist auf das Alter der Kinder, die Gruppengröße und die Gruppenzusammensetzung, bei Integrationsgruppen auch auf die Art und den Grad des erhöhten Förderbedarfs abzustimmen und im pädagogischen Konzept gemäß § 11 darzustellen sowie mit der Landesregierung abzustimmen.
-(2) Der Rechtsträger hat die erforderlichen pädagogischen Fachkräfte, die für die Mitarbeit in der Gruppe erforderlichen Helferinnen oder Helfer, die für die Integration erforderlichen pädagogischen Fachkräfte und das notwendige Hauspersonal zu bestellen. Das Personal muss eigenberechtigt sowie körperlich, persönlich und fachlich für die jeweilige Tätigkeit geeignet sein. Helferinnen oder Helfer haben einen erfolgreichen Abschluss einer facheinschlägigen Grundausbildung von mindestens 200 Stunden oder die Ausbildung zur Tagesmutter oder zum Tagesvater nachzuweisen. Von der Erfüllung dieser Voraussetzung ist abzusehen, wenn Helferinnen oder Helfer am 5. September 2005 das 45. Lebensjahr vollendet und 15 Jahre in einem Dienstverhältnis als Helferin oder Helfer zugebracht haben.
+(2) Der Rechtsträger hat die erforderlichen pädagogischen Fachkräfte, die für die Mitarbeit in der Gruppe erforderlichen Helferinnen oder Helfer, die für die Integration erforderlichen pädagogischen Fachkräfte und das notwendige Hauspersonal zu bestellen. Das Personal muss eigenberechtigt sowie körperlich, persönlich und fachlich für die jeweilige Tätigkeit geeignet sein. Helferinnen oder Helfer haben einen erfolgreichen Abschluss einer facheinschlägigen Ausbildung von mindestens 200 Stunden oder die Ausbildung zur Tagesmutter oder zum Tagesvater nachzuweisen. Von der Erfüllung dieser Voraussetzung ist abzusehen, wenn Helferinnen oder Helfer am 5. September 2005 das 45. Lebensjahr vollendet und 15 Jahre in einem Dienstverhältnis als Helferin oder Helfer zugebracht haben. Die Landesregierung hat die Voraussetzungen über die facheinschlägige Ausbildung von Helferinnen und Helfern mit Verordnung festzulegen.
 (3) In allen Kinderbetreuungseinrichtungen ist zumindest eine pädagogische Fachkraft pro Gruppe einzusetzen.
 (4) In eingruppigen Kindergärten, eingruppigen alterserweiterten Kindergärten sowie eingruppigen Horten ist zusätzlich zur pädagogischen Fachkraft gemäß Abs. 3 mindestens eine Helferin oder ein Helfer für mindestens die Hälfte der Öffnungszeit pro Gruppe einzusetzen. In mehrgruppigen Kindergärten und mehrgruppigen alterserweiterten Kindergärten ist für eine Gruppe zusätzlich zur pädagogischen Fachkraft gemäß Abs. 3 mindestens eine Helferin oder ein Helfer für mindestens die Hälfte der Öffnungszeit pro Gruppe, mindestens aber im Beschäftigungsausmaß von 20 Wochenstunden, einzusetzen; für jede weitere Gruppe sowie jede Gruppe in mehrgruppigen Horten ist zusätzlich zur pädagogischen Fachkraft gemäß Abs. 3 mindestens eine Helferin oder ein Helfer im Beschäftigungsausmaß von mindestens 10 Wochenstunden einzusetzen. Werden in einer ganztägig geführten alterserweiterten Kindergartengruppe sowohl Kinder unter drei Jahren als auch Kinder im Volksschulalter betreut, ist die Helferin oder der Helfer zu etwa gleichen Teilen vormittags und nachmittags einzusetzen.
 (5) In Kinderkrippengruppen ist zusätzlich zur pädagogischen Fachkraft gemäß Abs. 3 mindestens eine Helferin oder ein Helfer für die gesamte Kernzeit gemäß § 17 Abs. 4 einzusetzen.
@@ -228,6 +228,43 @@ Den gesetzlich anerkannten Kirchen und Religionsgesellschaften steht das Besuchs
 - 3. ab einer Wochenöffnungszeit von 45 Stunden 180 Minuten pro Tag
 selbständig zu beaufsichtigen. In Kinderkrippengruppen dürfen in diesen Zeiträumen regelmäßig nicht mehr als sechs Kinder anwesend sein.
 (14) Im Falle der Abwesenheit der pädagogischen Fachkraft infolge Krankheit oder sonstiger triftiger Gründe ist die Helferin oder der Helfer auf Anordnung des Rechtsträgers befugt, für einen Zeitraum von höchstens zehn aufeinander folgenden Tagen die pädagogische Betreuung der Kinder in der betreffenden Gruppe zu übernehmen.
+
+## § 14a
+<!-- {"label":"§ 14a","id":"LBG40017825","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
+
+**§ 14a**
+**Anerkennung von Berufsqualifikationen von Helferinnen und Helfern**
+(1) Die Landesregierung hat auf Antrag einer im Abs. 3 genannten Person eine im Ausland erfolgreich absolvierte Ausbildung nach diesem Gesetz anzuerkennen und die Ausübung des Berufes der Helferin oder des Helfers zu gestatten, wenn diese Ausbildung in einem EU-Mitgliedstaat, in einem anderen Vertragsstaat des EWR-Abkommens oder in der Schweiz, erworben wurde und
+- 1. diese Ausbildung in einem der oben genannten Staaten reglementiert im Sinne des Art. 3 Abs. 1 lit. e der Richtlinie 2005/36/EG ist oder
+- 2. es sich bei der Ausbildung um eine gleichgestellte Ausbildung im Sinne des Art. 12 der Richtlinie 2005/36/EG handelt.
+(2) Die Landesregierung hat auf Antrag einer Person, welche die Voraussetzungen nach Abs. 1 nicht erfüllt, die Ausübung des betreffenden Berufes im Sinne des Abs. 1 anzuerkennen, wenn sie
+- 1. diese Tätigkeit ein Jahr lang in Vollzeit oder während einer entsprechenden Gesamtdauer in Teilzeit in den vorangegangenen zehn Jahren in einem anderen Staat gemäß Abs. 1, in dem dieser Beruf nicht reglementiert ist, ausgeübt hat und
+- 2. für die Ausübung der Tätigkeit eine Ausbildung erfolgreich absolviert hat, die zumindest dem Niveau nach Art. 11 lit. a der Richtlinie 2005/36/EG entspricht.
+(3) Folgende Personen fallen unter den Anwendungsbereich des Abs. 1 und 2, sofern sie unbeschränkten Zugang zum österreichischen Arbeitsmarkt haben:
+- 1. Unionsbürger, Staatsangehörige anderer Vertragsstaaten des EWR-Abkommens oder der Schweiz und deren begünstigte Angehörige,
+- 2. Staatsangehörige anderer Staaten, die Unionsbürgern aufgrund von Rechtsvorschriften und Verträgen im Rahmen der europäischen Integration oder aufgrund von Staatsverträgen hinsichtlich der Anerkennung von Berufsqualifikationen gleichgestellt sind.
+(4) Die in Abs. 1 und 2 genannte Ausbildung ist durch von den nach den Verwaltungsvorschriften des betreffenden Staates zuständigen Behörden ausgestellte Ausbildungs- oder Befähigungsnachweise nachzuweisen. Darin ist zu bescheinigen, dass die Antragstellerin oder der Antragsteller auf die Ausübung des betreffenden Berufes vorbereitet wurde. Die Ausbildung muss überwiegend in einem der in Abs. 1 genannten Staaten absolviert worden sein. Dies gilt nicht, wenn die betreffende Tätigkeit in einem nach Abs. 1 genannten Staat aufgrund einer von diesem anerkannten, in einem Drittstaat absolvierten Ausbildung zumindest drei Jahre lang vollzeitlich bzw. im Fall der Teilzeitbeschäftigung entsprechend länger ausgeübt wurde. Die Ausübung der Tätigkeit ist durch eine Bescheinigung des betreffenden Staates nachzuweisen.
+(5) Die antragstellende Person muss folgende weitere Unterlagen vorlegen:
+- 1. Staatsangehörigkeitsnachweis,
+- 2. Kopie der Befähigungsnachweise oder des Ausbildungsnachweises, der zur Aufnahme des entsprechenden Berufes berechtigt, sowie eine Bescheinigung über die erworbene Berufserfahrung.
+(6) Hat die Landesregierung berechtigte Zweifel an der Echtheit der Unterlagen, kann sie von den zuständigen Behörden des Ausstellungsstaates eine Bestätigung der Authentizität verlangen. Sämtliche Unterlagen sind in deutscher Sprache oder in beglaubigter Übersetzung vorzulegen.
+(7) Die Landesregierung hat über einen Antrag gemäß Abs. 1 ohne unnötigen Aufschub, spätestens jedoch nach vier Monaten zu entscheiden.
+(8) Die Landesregierung darf die Absolvierung eines höchstens sechs Monate dauernden Anpassungslehrganges oder die Ablegung einer Eignungsprüfung vorschreiben, wenn
+- 1. die bisherige Ausbildung sich auf Fächer bezieht, die sich wesentlich von der Ausbildung gemäß dieser Verordnung unterscheiden, oder
+- 2. der Beruf der Helferin oder des Helfers im Herkunftsstaat nicht alle beruflichen Tätigkeiten einer Helferin oder eines Helfers nach diesem Gesetz umfasst, und dieser Unterschied in einer besonderen Ausbildung besteht, die sich auf Fächer bezieht, die sich wesentlich von denen unterscheiden, die von dem Befähigungs- oder Ausbildungsnachweis abgedeckt werden, den die antragstellende Person vorgelegt hat.
+Fächer, die sich wesentlich unterscheiden (Z 1 und 2), sind jene Fächer, deren Kenntnis eine wesentliche Voraussetzung für die Ausübung des Berufes ist und bei denen die bisherige Ausbildung der antragstellenden Person bedeutende Abweichungen hinsichtlich Dauer und Inhalt gegenüber der nach der Verordnung gemäß § 14 Abs. 2 geforderten Ausbildung aufweist.
+(9) Die Landesregierung hat dabei festzulegen,
+- 1. hinsichtlich des Anpassungslehrganges:
+  - a) den Ort,
+  - b) den Inhalt und die Bewertung;
+- 2. hinsichtlich der Eignungsprüfung:
+  - a) die zuständige Prüfungsstelle,
+  - b) die Sachgebiete, die Gegenstand der Prüfung sein dürfen.
+Die Sachgebiete sind aufgrund eines Vergleichs zwischen der Ausbildung nach der Verordnung gemäß § 14 Abs. 2 und der bisherigen Ausbildung der Antragstellerin oder des Antragstellers festzulegen.
+(10) Bei der Vorschreibung eines Anpassungslehrganges oder einer Eignungsprüfung hat die Landesregierung zu prüfen, ob die im Rahmen einer Berufspraxis der antragstellenden Person erworbenen Kenntnisse die für die Ausübung des Berufes wesentlichen Ausbildungsunterschiede ganz oder teilweise ausgleichen können.
+(11) Die antragstellende Person darf zwischen der Absolvierung eines Anpassungslehrganges oder der Ablegung einer Eignungsprüfung wählen.
+(12) Personen, deren Berufsqualifikation anerkannt wird, haben über deutsche Sprachkenntnisse zu verfügen, die für die Ausübung ihrer Berufstätigkeit in Österreich erforderlich sind.
+(13) Die Bestimmungen des Burgenländischen EU-Berufsanerkennungsrahmengesetzes - Bgld. EU-BA-G, LGBl. Nr. 4/2016, sind anzuwenden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"LBG40016022","since":"2013-12-01","amended_by":"LGBl. Nr. 1/2014"} -->
@@ -486,8 +523,15 @@ zu verwenden, sofern diese Daten für die Erfüllung der nach diesem Gesetz obli
 - 5. wer die nach den Bestimmungen dieses Gesetzes zu erstattenden Anzeigen unterlässt.
 (2) Wer als Elternteil gegen die Besuchspflicht seiner Kinder gemäß § 24 verstößt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 100 Euro zu bestrafen.
 
+## § 34a
+<!-- {"label":"§ 34a","id":"LBG40017826","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
+
+**§ 34a**
+**Umsetzungshinweis**
+Mit dem Gesetz LGBl. Nr. 23/2016 wird die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 268 vom 15.10.2015 S. 35, umgesetzt.
+
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40016023","since":"2014-01-01","amended_by":"LGBl. Nr. 1/2014"} -->
+<!-- {"label":"§ 35","id":"LBG40017828","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
 
 **§ 35**
 **In- und Außerkrafttreten und Übergangsbestimmungen**
@@ -509,3 +553,4 @@ zu verwenden, sofern diese Daten für die Erfüllung der nach diesem Gesetz obli
 - 2. § 31 Abs. 5 und 9 mit 1. Jänner 2014.
 (15) § 21 Abs. 1 und 3 sowie § 34 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (16) § 14 Abs. 9 und § 15 in der Fassung des Gesetzes LGBl. Nr. 1/2014 treten mit 1. Dezember 2013 in Kraft.
+(17) Das Inhaltsverzeichnis, § 14 Abs. 2 und die §§ 14a und 34a in der Fassung des Gesetzes LGBl. Nr. 23/2016 treten mit der der Kundmachung folgenden Tag in Kraft.

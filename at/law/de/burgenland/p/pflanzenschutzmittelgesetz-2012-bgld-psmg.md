@@ -104,26 +104,31 @@ language_status: "official"
 (3) Die Landesregierung hat mit Verordnung nähere Vorschriften, insbesondere über das Aussehen und die Beschaffenheit der Ausbildungsbescheinigung, zu erlassen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40016525","since":"2014-11-05","amended_by":"LGBl. Nr. 45/2014"} -->
+<!-- {"label":"§ 7","id":"LBG40017842","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
 
 **§ 7**
 **Anerkennung von Berufsqualifikationen**
 (1) Die Landesregierung hat auf schriftlichen Antrag
-- 1. eines österreichischen Staatsbürgers, eines Staatsangehörigen eines EU-Mitgliedstaates oder EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft oder
-- 2. eines Staatsangehörigen eines Drittstaates, soweit diese hinsichtlich der Anerkennung von Berufsqualifikationen nach dem Recht der Europäischen Union oder auf Grund eines Staatsvertrages gleichzustellen sind,
-auszusprechen, ob und inwieweit seine Qualifikation mit jener nach § 3 gleichwertig ist, wenn diese Person Befähigungs- oder Ausbildungsnachweise eines EU-Mitgliedstaates oder EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft vorlegt, die Art. 13 Abs. 1 oder 2 der Richtlinie 2005/36/EG entsprechen. Das in diesem Gesetz festgelegte Berufsausbildungsniveau entspricht dem Art. 11 lit. a der Richtlinie.
-(2) Sämtliche Unterlagen sind in deutscher Sprache oder in beglaubigter Übersetzung vorzulegen. Hat die Landesregierung berechtigte Zweifel an der Echtheit der Unterlagen, kann sie von den zuständigen Behörden des Ausstellungsstaates eine Bestätigung der Authentizität verlangen.
-(3) Die Landesregierung hat der antragstellenden Person binnen eines Monats den Empfang der Unterlagen gemäß Abs. 2 zu bestätigen und ihr gegebenenfalls mitzuteilen, welche Unterlagen fehlen (§ 13 Abs. 3 AVG).
-(4) Die Landesregierung hat über einen Antrag gemäß Abs. 1 ohne unnötigen Aufschub, längstens jedoch binnen vier Monaten, zu entscheiden. Die Anerkennung gilt von Gesetzes wegen als erteilt, wenn der Bescheid nicht innerhalb von vier Monaten erlassen wurde.
-(5) Die Landesregierung darf die Absolvierung eines höchstens vierstündigen Anpassungslehrganges oder die Ablegung einer Eignungsprüfung vorschreiben, wenn die bisherige Ausbildung sich auf Fächer bezieht, die sich wesentlich von der Ausbildung gemäß § 3 unterscheiden.
-(6) Fächer im Sinne des Abs. 5, die sich wesentlich unterscheiden, sind jene Fächer, deren Kenntnis eine wesentliche Voraussetzung für die Ausübung der Tätigkeit als berufliche Verwenderin oder beruflicher Verwender ist und bei denen die bisherige Ausbildung der antragstellenden Person bedeutende Abweichungen hinsichtlich Dauer und Inhalt gegenüber der nach § 3 geforderten Ausbildung aufweist.
-(7) Die Landesregierung hat bei einer Vorschreibung gemäß Abs. 5 festzulegen,
+- 1. einer österreichischen Staatsbürgerin oder eines österreichischen Staatsbürgers, einer oder eines Staatsangehörigen eines EU-Mitgliedstaats oder EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder als deren begünstigte Angehörige oder
+- 2. einer oder eines Staatsangehörigen eines Drittstaates, soweit diese hinsichtlich der Bedingungen der Niederlassung und der Arbeitsbedingungen sowie der Anerkennung von Berufsqualifikationen Unionsbürgern aufgrund von Rechtsvorschriften und Verträgen im Rahmen der europäischen Integration oder aufgrund eines Staatsvertrages gleichzustellen sind,
+auszusprechen, ob und inwieweit ihre oder seine Qualifikation mit jener nach § 3 gleichwertig ist, wenn diese Person Befähigungs- oder Ausbildungsnachweise eines EU-Mitgliedstaats oder EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder Bescheinigungen gemäß Art. 3 Abs. 3 der Richtlinie 2005/36/EG vorlegt, die Art. 13 Abs. 1 oder 2 der Richtlinie 2005/36/EG entsprechen. Das in diesem Gesetz festgelegte Berufsausbildungsniveau entspricht dem Art. 11 lit. a der Richtlinie.
+(2) Anträge auf Anerkennung sind schriftlich einzubringen. Der Antrag hat die Ausbildung einschließlich allfälliger Zeiten der Berufsausübung, aufgrund deren die Anerkennung vorgenommen werden soll, zu bezeichnen. Dem Antrag sind von den nach den entsprechenden Rechtsvorschriften des betreffenden Staates zuständigen Behörden oder Stellen ausgestellten Befähigungs- oder Ausbildungsnachweise und gegebenenfalls Bescheinigungen über die Berufsausübung anzuschließen. Sämtliche Unterlagen sind in deutscher Sprache oder in beglaubigter Übersetzung vorzulegen. Hat die Landesregierung berechtigte Zweifel an der Echtheit der Unterlagen, kann sie von zuständigen Behörden des Ausstellungsstaates eine Bestätigung der Authentizität verlangen.
+(3) Die Bestimmungen des Burgenländischen EU-Berufsanerkennungsrahmen-Gesetzes - Bgld. EU-BA-G, LGBl. Nr. 4/2016, sind anzuwenden.
+(4) Die Landesregierung hat der antragstellenden Person binnen eines Monats den Empfang der Unterlagen gemäß Abs. 2 zu bestätigen und ihr gegebenenfalls mitzuteilen, welche Unterlagen fehlen (§ 13 Abs. 3 AVG).
+(5) Die Landesregierung hat über einen Antrag gemäß Abs. 1 ohne unnötigen Aufschub, längstens jedoch binnen vier Monaten, zu entscheiden. Die Anerkennung gilt von Gesetzes wegen als erteilt, wenn der Bescheid nicht innerhalb von vier Monaten erlassen wurde.
+(6) Die Landesregierung darf die Absolvierung eines höchstens vierstündigen Anpassungslehrganges oder die Ablegung einer Eignungsprüfung vorschreiben, wenn die bisherige Ausbildung sich auf Fächer bezieht, die sich wesentlich von der Ausbildung gemäß § 3 unterscheiden.
+(7) Der Beschluss zur Auferlegung eines Anpassungslehrganges oder einer Eignungsprüfung muss hinreichend begründet sein. Folgende Informationen sind mitzuteilen:
+- 1. das Niveau der verlangten Berufsqualifikation;
+- 2. die wesentlichen Unterschiede und Gründe, aus denen die Unterschiede nicht durch Kenntnisse, Fähigkeiten und Kompetenzen, die durch lebenslanges Lernen erworben wurden und formell von einer zuständigen Stelle als ungültig anerkannt wurden, ausgeglichen werden kann.
+(8) Fächer im Sinne des Abs. 6, die sich wesentlich unterscheiden, sind jene Fächer, deren Kenntnis eine wesentliche Voraussetzung für die Ausübung der Tätigkeit als berufliche Verwenderin oder beruflicher Verwender ist und bei denen die bisherige Ausbildung der antragstellenden Person bedeutende Abweichungen hinsichtlich Dauer und Inhalt gegenüber der nach § 3 geforderten Ausbildung aufweist.
+(9) Die Landesregierung hat bei einer Vorschreibung gemäß Abs. 6 festzulegen:
 - 1. hinsichtlich des Anpassungslehrganges: den Ort, den Inhalt und die Bewertung,
 - 2. hinsichtlich der Eignungsprüfung: die Sachgebiete, die Gegenstand der Prüfung sein dürfen.
-Die Sachgebiete sind auf Grund eines Vergleichs zwischen der Ausbildung gemäß § 3 und der bisherigen Ausbildung der antragstellenden Person festzulegen. Die Eignungsprüfung ist vor der Landesregierung abzulegen.
-(8) Bei der Vorschreibung eines Anpassungslehrganges oder einer Eignungsprüfung hat die Landesregierung zu prüfen, ob die im Rahmen einer Berufspraxis der antragstellenden Person erworbenen Kenntnisse die für die Ausübung der Tätigkeiten einer beruflichen Verwenderin oder eines beruflichen Verwenders wesentlichen Ausbildungsunterschiede ganz oder teilweise ausgleichen können.
-(9) Die antragstellende Person darf zwischen der Absolvierung eines Anpassungslehrganges oder der Ablegung einer Eignungsprüfung wählen.
-(10) Kann die antragstellende Person keinen entsprechenden Befähigungs- oder Ausbildungsnachweis erbringen, hat sie eine Ausbildung gemäß § 3 zu absolvieren.
+Die Sachgebiete sind aufgrund eines Vergleichs zwischen der Ausbildung gemäß § 3 und der bisherigen Ausbildung der antragstellenden Person festzulegen. Die Eignungsprüfung ist vor der Landesregierung abzulegen.
+(10) Bei der Vorschreibung eines Anpassungslehrganges oder einer Eignungsprüfung hat die Landesregierung zu prüfen, ob die antragstellende Person die im Rahmen einer Berufspraxis oder durch lebenslanges Lernen in einem in Abs. 1 genannten Staat oder einem Drittstaat Kenntnisse, Fähigkeiten und Kompetenzen erworben hat, die für die Ausübung des Berufes wesentlichen Ausbildungsunterschiede ganz oder teilweise ausgleichen werden können.
+(11) Die antragstellende Person darf zwischen der Absolvierung eines Anpassungslehrganges oder der Ablegung einer Eignungsprüfung wählen.
+(12) Bei einer Eignungsprüfung ist sicherzustellen, dass die oder der Betroffene diese innerhalb von sechs Monaten nach Entscheidung, eine derartige Prüfung ablegen zu müssen, absolvieren kann.
+(13) Kann die antragstellende Person keinen entsprechenden Befähigungs- oder Ausbildungsnachweis erbringen, hat sie eine Ausbildung gemäß § 3 zu absolvieren.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG40013479","since":"2012-06-19"} -->
@@ -261,7 +266,7 @@ Die Landesregierung hat den Behörden des Bundes die zur Erfüllung unionsrechtl
 - c) die Kontrolle der Verwendung von Pflanzenschutzmitteln gemäß Art. 68 erster Unterabsatz der Verordnung (EG) Nr. 1107/2009 bis zum 31. Mai nach Abschluss des Jahres, auf das sich der Bericht bezieht.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40016526","since":"2014-11-05","amended_by":"LGBl. Nr. 45/2014"} -->
+<!-- {"label":"§ 17","id":"LBG40017843","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
 
 **§ 17**
 **Verweise**
@@ -280,13 +285,15 @@ Die Landesregierung hat den Behörden des Bundes die zur Erfüllung unionsrechtl
 - 3. Richtlinie 2003/35/EG über die Beteiligung der Öffentlichkeit bei der Ausarbeitung bestimmter umweltbezogener Pläne und Programme und zur Änderung der Richtlinien 85/337/EWG und 96/61/EG des Rates in Bezug auf die Öffentlichkeitsbeteiligung und den Zugang zu Gerichten, ABl. Nr. L 156 vom 25.06.2003 S. 17;
 - 4. Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.01.2004 S. 44, in der Fassung der Änderung durch die Richtlinie 2011/51/EU, ABl. Nr. L 132 vom 19.05.2011 S. 1;
 - 5. Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG, 90/365/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77, in der Fassung der Berichtigung ABl. Nr. L 204 vom 04.08.2007 S. 28;
-- 6. Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, in der Fassung der Änderung durch die Verordnung (EU) Nr. 213/2011, ABl. Nr. L 59 vom 04.03.2011 S. 4, und der Berichtigung ABl. Nr. L 33 vom 03.02.2009 S. 49;
+- 6. Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 268 vom 15.10.2015 S. 35;
 - 7. Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27.12.2006 S. 36;
 - 8. Richtlinie 2009/128/EG über einen Aktionsrahmen der Gemeinschaft für die nachhaltige Verwendung von Pestiziden, ABl. Nr. L 309 vom 24.11.2009 S. 71, in der Fassung der Berichtigung ABl. Nr. L 161 vom 29.06.2010 S. 11;
 - 9. Verordnung (EG) Nr. 1107/2009 über das Inverkehrbringen von Pflanzenschutzmitteln und zur Aufhebung der Richtlinien 79/117/EWG und 91/414/EWG des Rates, ABl. Nr. L 309 vom 24.11.2009 S. 1;
 - 10. Richtlinie 2009/50/EG über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung, ABl. Nr. L 155 vom 18.06.2009 S. 17;
 - 11. Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Personen mit Anspruch auf internationalen Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 337 vom 20.12.2011 S. 9;
-- 12. Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaates aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1.
+- 12. Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaates aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1;
+- 13. Richtlinie 2014/36/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zwecks Beschäftigung als Saisonarbeitnehmer, ABl. Nr. L 94 vom 28.03.2014 S. 375;
+- 14. Richtlinie 2014/66/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen im Rahmen eines unternehmensinternen Transfers, ABl. Nr. L 157 vom 27.05.2015 S. 1.
 
 ## § 18
 <!-- {"label":"§ 18","id":"LBG40015738","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
@@ -308,7 +315,7 @@ Die Landesregierung hat den Behörden des Bundes die zur Erfüllung unionsrechtl
 (4) Die Frist für die Verfolgungsverjährung beträgt ein Jahr.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40016527","since":"2014-11-05","amended_by":"LGBl. Nr. 45/2014"} -->
+<!-- {"label":"§ 19","id":"LBG40017844","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
 
 **§ 19**
 **Umsetzungshinweise**
@@ -323,7 +330,10 @@ Die Landesregierung hat den Behörden des Bundes die zur Erfüllung unionsrechtl
 - 8. Richtlinie 2011/51/EU;
 - 9. Richtlinie 2009/50/EG;
 - 10. Richtlinie 2011/95/EU;
-- 11. Richtlinie 2011/98/EU.
+- 11. Richtlinie 2011/98/EU;
+- 12. Richtlinie 2013/55/EU;
+- 13. Richtlinie 2014/36/EU;
+- 14. Richtlinie 2014/66/EU.
 (2) Dieses Gesetz dient der Vollziehung der Verordnung (EG) Nr. 1107/2009.
 
 ## § 20
@@ -335,7 +345,7 @@ Die Landesregierung hat den Behörden des Bundes die zur Erfüllung unionsrechtl
 (2) Bis 25. November 2015 dürfen Pflanzenschutzmittel von Verwenderinnen oder Verwendern, die sachkundig im Sinne des § 3 Abs. 2 und 3 und § 11 Abs. 1 und 2 des Burgenländischen Pflanzenschutzmittelgesetzes, LGBl. Nr. 32/1995, in der Fassung des Gesetzes LGBl. Nr. 57/2006, sind, ohne Ausbildungsbescheinigung gemäß § 5 verwendet werden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40016528","since":"2014-11-05","amended_by":"LGBl. Nr. 45/2014"} -->
+<!-- {"label":"§ 21","id":"LBG40017845","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
 
 **§ 21**
 **Inkrafttreten, Außerkrafttreten**
@@ -343,3 +353,4 @@ Die Landesregierung hat den Behörden des Bundes die zur Erfüllung unionsrechtl
 (2) Mit Inkrafttreten dieses Gesetzes tritt das Gesetz über die Verwendung von Pflanzenschutzmitteln in der Landwirtschaft (Burgenländisches Pflanzenschutzmittelgesetz), LGBl. Nr. 32/1995, in der Fassung des Gesetzes LGBl. Nr. 57/2006, außer Kraft.
 (3) § 5 Abs. 3 und 7, § 10 Abs. 1, § 11 Abs. 4, § 12 Abs. 4 und § 18 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (4) § 5 Abs. 10, § 7 Abs. 1, § 17 Abs. 2 und 3 und § 19 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 45/2014 treten mit der Kundmachung folgenden Tag in Kraft.
+(5) §§ 7, 17 Abs. 3 und § 19 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 23/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.

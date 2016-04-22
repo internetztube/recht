@@ -670,26 +670,33 @@ Die Prüfungsniederschrift ist bei der land- und forstwirtschaftlichen Lehrlings
 (2) Die in einem anderen Bundesland auf Grund der im Abs. 1 genannten Rechtsvorschriften zurückgelegte Lehrzeit, die Zeit der Verwendung als Facharbeiterin oder Facharbeiter (oder Gehilfin oder Gehilfe) sowie der auf Grund eines solchen Ausführungsgesetzes erfolgte Besuch von gleichwertigen Kursen oder Lehrgängen und der Besuch von Fachschulen sind im Sinne der Bestimmungen dieses Gesetzes gleichwertig. Hierüber hat die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle im Einzelfall zu entscheiden, wobei auf die Kurs- und Ausbildungsinhalte Bedacht zu nehmen ist.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"LBG40010775","since":"2010-11-27","amended_by":"LGBl. Nr. 60/2010"} -->
+<!-- {"label":"§ 30a","id":"LBG40017858","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
 
 **§ 30a**
 **Anerkennung von Ausbildungsnachweisen nach dem Recht der Europäischen Union**
-(1) Unbeschadet des § 29 hat die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle auf Antrag einer im Abs. 3 genannten Person eine im Ausland erfolgreich absolvierte land- und forstwirtschaftliche Berufsausbildung nach diesem Gesetz anzuerkennen und die entsprechenden Berufsbezeichnungen zuzuerkennen, wenn die jeweilige Berufsausbildung, allenfalls in Verbindung mit einer einschlägigen Berufspraxis, diesem Gesetz oder einer Verordnung auf Grund dieses Gesetzes im Wesentlichen entspricht. Die absolvierte Berufsausbildung und allenfalls die Berufspraxis sind durch Befähigungs- bzw. Ausbildungsnachweise der zuständigen Behörde des betreffenden Staates gemäß Abs. 2 nachzuweisen.
-(2) Als Nachweise gemäß Abs. 1 gelten:
-- 1. Ausbildungsnachweise im Sinne von Art. 3 Abs. 1 lit. c oder Art. 3 Abs. 3 der Richtlinie 2005/36/EG, der den Zugang zu entweder einem dem österreichischen Beruf der land- und forstwirtschaftlichen Facharbeiterin oder des land- und forstwirtschaftlichen Facharbeiters oder der land- und forstwirtschaftlichen Meisterin oder des land- und forstwirtschaftlichen Meisters im jeweiligen Fachgebiet gemäß § 3 Abs. 2 des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes entsprechenden Beruf im Herkunftsstaat vermittelt oder
-- 2. Nachweise im Sinne von Art. 13 Abs. 1 und 2 der Richtlinie 2005/36/EG.
-(3) Folgende Personen können Anträge gemäß Abs. 1 stellen:
-- 1. österreichische Staatsbürgerinnen und österreichische Staatsbürger;
-- 2. Staatsangehörige von EU-Mitgliedstaaten und EWR-Vertragsstaaten sowie deren Familienangehörige im Sinne der Richtlinie 2004/38/EG;
-- 3. Staatsangehörige der Schweiz sowie deren Familienangehörige auf Grund des Abkommens zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002, kundgemacht unter BGBl. III Nr. 133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei als Vertragsparteien infolge ihres Beitritts zur Europäischen Union, ABl. Nr. L 89 vom 28.03.2006, kundgemacht unter BGBl. III Nr. 162/2006;
-- 4. Personen mit einer Staatsangehörigkeit eines Drittstaates, soweit diese hinsichtlich der Anerkennung von Berufsqualifikationen nach dem Recht der Europäischen Union oder auf Grund eines Staatsvertrags gleichzustellen sind;
-- 5. langfristig aufenthaltsberechtigte Drittstaatsangehörige im Rahmen der Richtlinie 2003/109/EG, die über einen Aufenthaltstitel mit unbefristetem Niederlassungsrecht gemäß den §§ 45, 48 oder 49 Niederlassungs- und Aufenthaltsgesetz verfügen.
-(4) Ergibt die Prüfung durch die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle, dass die erworbene Ausbildung oder der von der antragstellenden Person ausgeübte Tätigkeitsumfang nicht als gleichwertig im Sinne des Art. 14 der Richtlinie 2005/36/EG anzusehen ist, dann hat die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle die Gleichwertigkeit und das Recht zur Führung der Berufsbezeichnung unter der Bedingung auszusprechen, dass die fehlende Qualifikation von der Antragstellerin oder dem Antragsteller durch den Besuch eines Anpassungslehrganges oder die Ablegung einer Eignungsprüfung nachzuweisen ist. Wird die Absolvierung eines Anpassungslehrganges oder die Ablegung einer Eignungsprüfung verlangt, darf die antragstellende Person zwischen der Absolvierung eines Anpassungslehrganges oder der Ablegung einer Eignungsprüfung wählen.
-(5) Unter Anpassungslehrgängen, Eignungsprüfungen und Berufserfahrungen sind Anpassungslehrgänge, Eignungsprüfungen und Berufserfahrungen im Sinne des Art. 3 lit. f, g und h der Richtlinie 2005/36/EG zu verstehen. Grundlage für die Erlangung der zu ergänzenden Qualifikationen sind die einschlägigen Bestimmungen der jeweils geltenden Ausbildungs- und Prüfungsordnung.
-(6) Vor der Vorschreibung eines Anpassungslehrganges oder einer Eignungsprüfung muss die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle prüfen, ob die im Rahmen einer Berufspraxis der antragstellenden Person erworbenen Kenntnisse die für die Ausübung des Berufs wesentlichen Ausbildungsunterschiede ganz oder teilweise ausgleichen können.
-(7) Es bedarf für die Anerkennung weder der Ablegung einer Ergänzungsprüfung noch der Absolvierung eines Anpassungslehrganges, wenn die Berufsausbildung der antragstellenden Person, allenfalls in Verbindung mit seiner Berufsvorbereitung und der Berufspraxis jene Kriterien erfüllt, die die Europäische Kommission in den nach Art. 15 Abs. 2 der Richtlinie 2005/36/EG im Zusammenhang mit der Vorlage gemeinsamer Plattformen angenommenen Maßnahmen vorgegeben hat.
-(8) Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat der antragstellenden Person den Empfang der Unterlagen gemäß Abs. 2 binnen einem Monat zu bestätigen und ihr gegebenenfalls mitzuteilen, welche Unterlagen fehlen.
-(9) Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat über den Antrag gemäß Abs. 1 ohne unnötigen Aufschub, spätestens jedoch innerhalb von vier Monaten zu entscheiden.
+(1) Unbeschadet des § 29 hat die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle auf Antrag einer im Abs. 3 genannten Person eine im Ausland erfolgreich absolvierte land- und forstwirtschaftliche Berufsausbildung nach diesem Gesetz anzuerkennen und die entsprechenden Berufsbezeichnungen zuzuerkennen, wenn diese die Ausbildung in einem EU-Mitgliedstaat, in einem anderen Vertragsstaat des EWR-Abkommens oder in der Schweiz erworben haben, und
+- 1. diese Ausbildung in einem der oben genannten Staaten reglementiert im Sinne des Art. 3 Abs. 1 lit. e der Richtlinie 2005/36/EG ist oder
+- 2. es sich bei der Ausbildung um eine gleichgestellte Ausbildung im Sinne des Art. 12 der Richtlinie 2005/36/EG handelt.
+(2) Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat auf Antrag einer Person, welche die Voraussetzungen nach Abs. 1 nicht erfüllt, die Ausübung des betreffenden Berufes im Sinne des Abs. 1 anzuerkennen, wenn sie
+- 1. diese Tätigkeit ein Jahr lang in Vollzeit oder während einer entsprechenden Gesamtdauer in Teilzeit in den vorangegangenen zehn Jahren in einem anderen Staat gemäß Abs. 1, in dem dieser Beruf nicht reglementiert ist, ausgeübt hat und
+- 2. für die Ausübung der Tätigkeit eine Ausbildung erfolgreich absolviert hat, die zumindest dem Niveau nach Art. 11 lit. a der Richtlinie 2005/36/EG entspricht.
+(3) Folgende Personen fallen unter den Anwendungsbereich des Abs. 1 und 2:
+- 1. Unionsbürger, Staatsangehörige anderer Vertragsstaaten des EWR-Abkommens oder der Schweiz und deren begünstigte Angehörige,
+- 2. Staatsangehörige anderer Staaten, die Unionsbürgern aufgrund von Rechtsvorschriften und Verträgen im Rahmen der europäischen Integration oder aufgrund von Staatsverträgen hinsichtlich der Anerkennung von Berufsqualifikationen gleichgestellt sind.
+(4) Anträge auf Anerkennung sind schriftlich einzubringen. Der II. und III. Abschnitt des Burgenländischen EU-Berufsanerkennungsrahmen-Gesetzes - Bgld. EU-BA-G, LGBl. Nr. 4/2016, sind anzuwenden. Der Antrag hat die Ausbildung einschließlich allfälliger Zeiten der Berufsausübung, aufgrund deren die Anerkennung vorgenommen werden soll, zu bezeichnen. Dem Antrag sind von den nach den entsprechenden Rechtsvorschriften des betreffenden Staates zuständigen Behörden oder Stellen ausgestellten Befähigungs- oder Ausbildungsnachweise und gegebenenfalls Bescheinigungen über die Berufsausübung im Sinne des Abs. 2 anzuschließen. Sämtliche Unterlagen sind in deutscher Sprache oder in beglaubigter Übersetzung vorzulegen. Die Ausbildung muss überwiegend in einem oder mehreren der im Abs. 1 genannten Staaten absolviert worden sein. Dies gilt nicht, wenn die betreffende Tätigkeit in einem im Abs. 1 genannten Staat aufgrund einer von diesem anerkannten, in einem Drittstaat absolvierten Ausbildung zumindest drei Jahre lang vollzeitlich bzw. im Fall einer Teilzeitbeschäftigung entsprechend länger ausgeübt wurde. Die Ausübung der Tätigkeit ist durch eine Bescheinigung des betreffenden Staates nachzuweisen. Diese Nachweise sind im Original vorzulegen. Hat die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle berechtigte Zweifel an der Echtheit der Unterlagen, kann sie von den zuständigen Behörden und Stellen eine Bestätigung der Authentizität verlangen.
+(5) Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat der antragstellenden Person das Einlangen des Antrages unverzüglich, längstens jedoch innerhalb eines Monats, zu bestätigen. Liegen die erforderlichen Nachweise nicht oder nicht vollständig vor, so ist innerhalb derselben Frist ein Mängelbehebungsauftrag nach § 13 Abs. 3 AVG zu erteilen.
+(6) Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle hat über Anträge auf Anerkennung ohne unnötigen Aufschub, spätestens aber innerhalb von vier Monaten nach Vorliegen der vollständigen Unterlagen zu entscheiden. Die Entscheidung hat mit schriftlichem Bescheid zu erfolgen.
+(7) Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle darf die Absolvierung eines höchstens dreijährigen Anpassungslehrganges für die Meisterin oder den Meister oder eines höchstens zweijährigen Anpassungslehrganges für die Facharbeiterin oder den Facharbeiter oder die Ablegung einer Eignungsprüfung vorschreiben, wenn
+- 1. die bisherige Ausbildung der antragstellenden Person sich hinsichtlich beruflicher Tätigkeit auf Fächer bezieht, die sich wesentlich von der nationalen Ausbildung unterscheidet, oder
+- 2. der Beruf der Facharbeiterin oder des Facharbeiters oder der Meisterin oder des Meisters im Herkunftsstaat der antragstellenden Person nicht alle beruflichen Tätigkeiten nach nationalem Recht umfasst, und dieser Unterschied in einer besonderen Ausbildung besteht, die sich auf Fächer bezieht, die sich wesentlich von denen unterscheiden, die von dem Befähigungs- oder Ausbildungsnachweis abgedeckt werden, den die antragstellende Person vorgelegt hat.
+Unter Fächern im Sinne der Z 1 und 2 sind jene zu verstehen, die Kenntnisse, Fertigkeiten und Kompetenzen vermitteln, die eine wesentliche Voraussetzung für die Ausübung des Berufes sind.
+(8) Bei der Vorschreibung eines Anpassungslehrganges oder einer Eignungsprüfung muss die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle prüfen, ob die im Rahmen einer Berufspraxis oder durch lebenslanges Lernen in einem Abs. 1 genannten Staat oder in einem Drittstaat die antragstellende Person Kenntnisse, Fähigkeiten und Kompetenzen erworben hat, die für die Ausübung des Berufes wesentlichen Ausbildungsunterschiede ganz oder teilweise ausgleichen werden können. Dabei ist nach dem Grundsatz der Verhältnismäßigkeit zu verfahren. Werden diese Unterschiede zur Gänze ausgeglichen, so darf ein Anpassungslehrgang oder eine Eignungsprüfung nicht vorgeschrieben werden.
+(9) Der Beschluss zur Auferlegung eines Anpassungslehrganges oder einer Eignungsprüfung muss hinreichend begründet sein. Folgende Informationen sind mitzuteilen:
+- 1. das Niveau der verlangten Berufsqualifikation,
+- 2. die wesentlichen Unterschiede und Gründe, aus denen diese Unterschiede nicht durch Kenntnisse, Fähigkeiten und Kompetenzen, die durch lebenslanges Lernen erworben wurden und formell von einer zuständigen Stelle als gültig anerkannt wurden, ausgeglichen werden können.
+(10) Die antragstellende Person darf zwischen der Absolvierung eines Anpassungslehrganges oder der Ablegung einer Eignungsprüfung wählen. Bei einer Eignungsprüfung ist sicherzustellen, dass die oder der Betroffene diese innerhalb von sechs Monaten nach der Entscheidung, eine derartige Prüfung ablegen zu müssen, absolvieren kann.
+(11) Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle kann durch Verordnung nähere Bestimmungen darüber erlassen, ob und inwieweit bestimmte Ausbildungen nach Abs. 1 oder 2 Z 2 gegebenenfalls in Verbindung mit der Absolvierung eines Anpassungslehrganges oder einer Eignungsprüfung den in den Ausbildungsverordnungen vorgesehenen Anforderungen gleichwertig sind. Vor Erlassung der Verordnung ist die zuständige Schulbehörde des Bundes zu hören.
+(12) Im Übrigen sind die Bestimmungen des Burgenländischen EU-Berufsanerkennungsrahmen- Gesetzes - Bgld. EU-BA-G, LGBl. Nr. 4/2016, anzuwenden.
 
 ## § 31
 <!-- {"label":"§ 31","id":"LBG40002110","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
@@ -743,7 +750,7 @@ Ansuchen, Bestätigungen, Bescheide oder Zeugnisse auf Grund dieses Gesetzes ode
 (7) Personen, die ab dem Schuljahr 2011/2012 die Berufsbezeichnung „Meisterin der ländlichen Hauswirtschaft“ oder „Meister der ländlichen Hauswirtschaft“ erworben haben, haben die Berufsbezeichnung „Meisterin ländliches Betriebs- und Haushaltsmanagement“ oder „Meister ländliches Betriebs- und Haushaltsmanagement“ zu führen.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"LBG40017563","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
+<!-- {"label":"§ 33a","id":"LBG40017859","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
 
 **§ 33a**
 **Umsetzungshinweise**
@@ -755,13 +762,17 @@ Mit diesem Gesetz werden folgende Richtlinien umgesetzt:
 - 5. Richtlinie 2011/51/EU;
 - 6. Richtlinie 2011/95/EU;
 - 7. Richtlinie 2011/98/EU;
-- 8. Richtlinie 2013/25/EU.
+- 8. Richtlinie 2013/25/EU;
+- 9. Richtlinie 2013/55/EU;
+- 10. Richtlinie 2014/36/EU;
+- 11. Richtlinie 2014/66/EU.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG40017564","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
+<!-- {"label":"§ 34","id":"LBG40017860","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
 
 **§ 34**
 **Inkrafttreten, Außerkrafttreten**
 (1) Mit dem Inkrafttreten dieses Gesetzes tritt die land- und forstwirtschaftliche Berufsausbildungsverordnung 1968, LGBl. Nr. 5/1969, in der Fassung des Landesgesetzes LGBl. Nr. 26/1980, außer Kraft.
 (2) § 23 Abs. 1 und § 25 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (3) Die Änderungen im Inhaltsverzeichnis, § 1 Abs. 1 und 2, §§ 4, 7 Abs. 9, §§ 8, 9 Abs. 1 und 3, § 11a Abs. 1, §§ 11b und 11c, die Überschrift zu § 13, § 13 Abs. 1, §§ 14, 14b Abs. 5, §§ 14c, 15 Abs. 1, 4 und 5, § 18d Abs. 3 bis 6, § 18e Abs. 1 und 2, § 18f Abs. 1, § 18g Abs. 1 und 3, § 18h Abs. 1, §§ 19, 20, 21a, 24 Abs. 1a, § 26 Abs. 2, §§ 32a, 33 Abs. 4 bis 7 und § 33a in der Fassung des Gesetzes LGBl. Nr. 58/2015 treten mit dem auf die Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen § 13 Abs. 4 und § 18j.
+(4) §§ 30a und 33a in der Fassung des Gesetzes LGBl. Nr. 23/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.

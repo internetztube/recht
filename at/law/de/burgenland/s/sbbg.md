@@ -143,17 +143,70 @@ Sie sind insbesondere für folgende Maßnahmen kompetent:
 Ausbildungen oder Teile von Ausbildungen zur Diplom-Sozialbetreuerin oder zum Diplom-Sozialbetreuer mit dem Schwerpunkt Altenarbeit (A), Familienarbeit (F), Behindertenarbeit (BA) und Behindertenbegleitung (BB), zur Fach-Sozialbetreuerin oder zum Fach-Sozialbetreuer mit dem Schwerpunkt Altenarbeit (A), Behindertenarbeit (BA) und Behindertenbegleitung (BB) sowie zur Heimhelferin oder zum Heimhelfer, die nach den Vorschriften einer anderen Vertragspartei der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, LGBl. Nr. 52/2005, erfolgreich abgeschlossen wurden, gelten als gleichwertig.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40011922","since":"2011-03-24","amended_by":"LGBl. Nr. 24/2011"} -->
+<!-- {"label":"§ 7","id":"LBG40017846","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
 
 **§ 7**
 **Anerkennung von Ausbildungen**
-(1) Andere Ausbildungsnachweise als solche nach § 6 sind auf Antrag von der Landesregierung nach Maßgabe der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen als Ersatz für Ausbildungen nach den § 3 Abs. 8, § 4 Abs. 5 oder § 5 Abs. 3 anzuerkennen; die Bestimmungen der Richtlinie 2005/36/EG sind unabhängig von der Staatsangehörigkeit und vom Staat, in dem die Ausbildung absolviert wurde, anzuwenden. Antragsberechtigt sind alle Personen, die die Ausübung eines Sozialbetreuungsberufs und die Führung einer Berufsbezeichnung nach diesem Gesetz im Burgenland beabsichtigen.
-(3) Soweit die Berechtigung zur Berufsausübung in der Pflegehilfe nach dem Gesundheits- und Krankenpflegegesetz - GuKG, BGBl. I Nr. 108/1997, in der Fassung des Gesetzes BGBl. I Nr. 90/2006, nicht nachgewiesen wird, ist der Antrag auf Anerkennung gemeinsam mit einem Antrag auf Zulassung zur Berufsausübung in der Pflegehilfe oder auf Nostrifikation einer ausländischen Ausbildung nach dem genannten Bundesgesetz einzubringen; ausgenommen davon sind Anträge auf Anerkennungen als Diplom-Sozialbetreuerin BB oder Diplom-Sozialbetreuer BB, als Fach-Sozialbetreuerin BB oder Fach-Sozialbetreuer BB sowie als Heimhelferin oder Heimhelfer. Die Verfahren sind zu koordinieren.
-(4) Bestehen wesentliche Unterschiede zu einer Ausbildung gemäß den Verordnungen nach dem § 3 Abs. 8, § 4 Abs. 5 oder § 5 Abs. 3 und sind diese nicht durch Kenntnisse aufgrund einer bereits bestehenden Berufspraxis ausgeglichen, ist der antragstellenden Person entweder ein Anpassungslehrgang oder eine Eignungsprüfung vorzuschreiben, wobei die Wahl zwischen diesen beiden Maßnahmen zu ermöglichen ist. Die Landesregierung hat durch Verordnung entsprechend den Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30. 09. 2005 S. 22, zuletzt geändert durch die Richtlinie 2006/100/EG zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr. L 363 vom 20. 12. 2006 S. 141, die näheren Vorschriften über die Anerkennung von Ausbildungsnachweisen, insbesondere über den Inhalt und die Durchführung von Anpassungslehrgängen und Eignungsprüfungen, zu erlassen.
-(5) Der Eingang eines Antrags nach Abs. 1 ist innerhalb eines Monats zu bestätigen, und es ist dabei gegebenenfalls mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Anerkennung hat binnen kürzester Frist, längstens aber innerhalb von vier Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
-(6) Die Landesregierung kann durch Verordnung festlegen, inwieweit Ausbildungsnachweise gemäß Abs. 1 als Ersatz für Ausbildungen gemäß den Verordnungen nach dem § 3 Abs. 8, § 4 Abs. 5 oder § 5 Abs. 3 gelten.
-(7) Die Anerkennung einer Ausbildung durch eine andere Vertragspartei der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, LGBl. Nr. 52/2005, gilt auch als Anerkennung nach diesem Gesetz.
-(8) Personen, die außerhalb Österreichs zur Ausübung eines Sozialbetreuungsberufs befugt sind, dürfen die dort zulässige Bezeichnung und allenfalls deren Abkürzung führen.
+(1) Andere Ausbildungsnachweise als solche nach § 6 sind auf Antrag von der Landesregierung nach Maßgabe der Richtlinie 2005/36/EG nach den § 3 Abs. 8, § 4 Abs. 5 oder § 5 Abs. 3 anzuerkennen, wenn die Ausbildung in einem EU-Mitgliedstaat, in einem anderen Vertragsstaat des EWR-Abkommens oder in der Schweiz, absolviert wurde und
+- 1. diese Ausbildung der oben genannten Staaten eine im Sinne des Art. 3 Abs. 1 lit. e der Richtlinie 2005/36/EG reglementierte Ausbildung ist oder
+- 2. die Ausbildung im Sinne des Art. 12 der Richtlinie 2005/36/EG gleichgestellt ist.
+(2) Abweichend von Abs. 1 ist eine Ausbildung auch dann anzuerkennen, wenn
+- 1. die Tätigkeit in den letzten zehn Jahren vor der Antragstellung in einem der in Abs. 1 genannten Staaten, in denen die Ausübung der Tätigkeit auch ohne eine bestimmte fachliche Befähigung ausgeübt werden darf, mindestens ein Jahr lang vollzeitlich bzw. im Fall der Teilzeitbeschäftigung entsprechend länger ausgeübt hat, und
+- 2. für die Ausübung zumindest eine nach Art. 11 lit. a der Richtlinie 2005/36/EG entsprechende Ausbildung absolviert wurde.
+Die einjährige Berufserfahrung darf nicht verlangt werden, wenn durch den Ausbildungsnachweis, über den die Antragstellerin oder der Antragsteller verfügt, ein reglementierter Ausbildungsnachweis belegt wird.
+(3) Folgende Personen fallen unter den Anwendungsbereich des Abs. 1 und 2:
+- 1. Unionsbürger, Staatsangehörige anderer Vertragsstaaten des EWR-Abkommens oder der Schweiz und deren begünstigte Angehörige,
+- 2. Staatsangehörige anderer Staaten, die Unionsbürgern aufgrund von Rechtsvorschriften und Verträgen im Rahmen der europäischen Integration oder aufgrund von Staatsverträgen hinsichtlich der Anerkennung von Berufsqualifikationen gleichgestellt sind.
+(4) Die in Abs. 1 und 2 genannte Ausbildung ist durch von den nach den Verwaltungsvorschriften des betreffenden Staates zuständigen Behörden ausgestellte Ausbildungs- oder Befähigungsnachweise nachzuweisen. Darin ist zu bescheinigen, dass die Antragstellerin oder der Antragsteller auf die Ausübung des betreffenden Berufes vorbereitet wurde. Die Ausbildung muss überwiegend in einem der in Abs. 1 genannten Staaten absolviert worden sein. Dies gilt nicht, wenn die betreffende Tätigkeit in einem nach Abs. 1 genannten Staat aufgrund einer von diesem anerkannten, in einem Drittstaat absolvierten Ausbildung zumindest drei Jahre lang vollzeitlich bzw. im Fall der Teilzeitbeschäftigung entsprechend länger ausgeübt wurde. Die Ausübung der Tätigkeit ist durch eine Bescheinigung des betreffenden Staates nachzuweisen.
+(4) Soweit die Berechtigung zur Berufsausübung in der Pflegehilfe nach dem Gesundheits- und Krankenpflegegesetz - GuKG, BGBl. I Nr. 108/1997, in der Fassung des Gesetzes BGBl. I Nr. 185/2013, nicht nachgewiesen wird, ist der Antrag auf Anerkennung gemeinsam mit einem Antrag auf Zulassung zur Berufsausübung in der Pflegehilfe oder auf Nostrifikation einer ausländischen Ausbildung nach dem genannten Bundesgesetz einzubringen; ausgenommen davon sind Anträge auf Anerkennungen als Diplom-Sozialbetreuerin BB oder Diplom-Sozialbetreuer BB, als Fach-Sozialbetreuerin BB oder Fach-Sozialbetreuer BB sowie als Heimhelferin oder Heimhelfer. Die Verfahren sind zu koordinieren.
+
+## § 7a
+<!-- {"label":"§ 7a","id":"LBG40017849","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
+
+**§ 7a**
+**Verfahren zur Anerkennung von Ausbildungen**
+(1) Die Landesregierung hat über Anträge auf Anerkennung mit schriftlichem Bescheid zu entscheiden.
+(2) Die Anerkennung ist unter der aufschiebenden Bedingung auszusprechen, dass die Antragstellerin oder der Antragsteller nach seiner Wahl entweder einen höchstens dreijährigen Anpassungslehrgang oder eine Ergänzungsprüfung ablegt, wenn
+- 1. sich die bisherige Ausbildung der Antragstellerin oder des Antragstellers hinsichtlich der beruflichen Tätigkeit auf theoretische und praktische Ausbildungsinhalte bezieht, die sich wesentlich von denen unterscheiden, die durch den Ausbildungsnachweis in Österreich abgedeckt werden, oder
+- 2. der in diesem Gesetz geregelte Beruf im Burgenland eine oder mehrere reglementierte berufliche Tätigkeiten umfasst, die im Herkunftsstaat der Antragstellerin oder des Antragstellers nicht Bestandteil des entsprechenden reglementierten Berufes sind, und wenn sich die in Österreich geforderte Ausbildung auf theoretische und praktische Ausbildungsinhalte bezieht, die sich wesentlich von denen unterscheiden, die von dem Ausbildungsnachweis der Antragstellerin oder des Antragstellers abgedeckt werden.
+(3) Wesentliche Unterschiede liegen dann vor, wenn Kenntnisse, Fähigkeiten und Kompetenzen eine wesentliche Voraussetzung für die Ausübung des Berufes sind, bei denen die bisherige Ausbildung der Antragstellerin oder des Antragstellers wesentliche Abweichungen hinsichtlich des Inhalts gegenüber der in Österreich geforderten Ausbildung aufweist.
+(4) Anträge auf Anerkennung sind schriftlich einzubringen. Der Antrag hat die Ausbildung einschließlich allfälliger Zeiten der Berufsausübung, aufgrund deren die Anerkennung vorgenommen werden soll, zu bezeichnen. Dem Antrag sind weiters die entsprechenden Urkunden und Befähigungs- und Ausbildungsnachweise und gegebenenfalls die Bescheinigungen über die Berufsausübung gemäß § 7 Abs. 4 anzuschließen. Sämtliche Unterlagen sind in deutscher Sprache oder in beglaubigter Übersetzung vorzulegen. Insbesondere muss die Antragstellerin oder der Antragsteller bei den Unterlagen einen Nachweis beibringen, dass sie oder er der deutschen Sprache für die Ausübung ihres oder seines Berufes ausreichend mächtig ist. Die Behörde hat der Antragstellerin oder dem Antragsteller das Einlangen des Antrages unverzüglich, spätestens binnen eines Monats zu bestätigen. Liegen die erforderlichen Nachweise nicht oder nicht vollständig vor, so ist mittels Mängelbehebungsauftrag nach § 13 Abs. 3 AVG binnen derselben Frist vorzugehen.
+(5) Bestehen berechtigte Zweifel, dass die Ausübung des Berufes durch die Antragstellerin oder den Antragsteller nicht aufgrund eines schwerwiegenden standeswidrigen Verhaltens oder einer Verurteilung wegen strafbarer Handlungen ausgesetzt oder untersagt wurde, kann von der zuständigen Behörde eines Mitgliedstaats eine diesbezügliche Bestätigung dieser Tatsache verlangt werden. Der Informationsaustausch hat dabei über das EU-Binnenmarkt-Informationssystem (IMI) zu erfolgen. Die Bestimmungen des III. Abschnitts des Burgenländischen EU-Berufsanerkennungsrahmen-Gesetzes - Bgld. EU-BA-G, LGBl. Nr. 4/2016, sind anzuwenden.
+(6) Die Behörde hat über Anträge ohne unnötigen Aufschub, spätestens jedoch innerhalb von vier Monaten nach Vorliegen der vollständigen Unterlagen, zu entscheiden.
+
+## § 7b
+<!-- {"label":"§ 7b","id":"LBG40017850","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
+
+**§ 7b**
+**Anpassungslehrgang und Ergänzungsprüfung**
+(1) Der höchstens dreijährige Anpassungslehrgang hat in der Ausübung des betreffenden Berufes unter der unmittelbaren Leitung und Aufsicht einer hierzu befugten Person zu erfolgen. Die Dauer des Ausbildungslehrganges muss kürzer als die Dauer der eigentlichen Ausbildung sein. Die Dauer des Ausbildungslehrganges und gegebenenfalls auch der Umfang sind in der Anerkennung unter Berücksichtigung der der Antragstellerin oder dem Antragsteller fehlenden Fertigkeiten und Kenntnisse festzulegen.
+(2) Die Ergänzungsprüfung hat in der Ablegung einer Prüfung zu bestehen. Der Antragstellerin oder dem Antragsteller ist die Gelegenheit zu geben, die Ergänzungsprüfung innerhalb von sechs Monaten nach der Anerkennung der beruflichen Qualifikation abzulegen. Die Ergänzungsprüfung ist möglichst in das für den jeweiligen Beruf vorgesehene Prüfungswesen zu integrieren. Die Prüfungsgegenstände sind in der Anerkennung unter Berücksichtigung der der Antragstellerin oder dem Antragsteller fehlenden Fertigkeiten und Kenntnisse auf der Grundlage eines Verzeichnisses jener Sachgebiete, auf die sich die Ausbildung nach den jeweiligen landesgesetzlichen Vorschriften bezieht, die jedoch von der Antragstellerin oder vom Antragsteller nicht abgedeckt sind, festzulegen.
+(3) Bei der Festlegung des Umfanges des Anpassungslehrganges oder der Ergänzungsprüfung ist zu berücksichtigen, ob die Antragstellerin oder der Antragsteller im Rahmen einer Berufspraxis oder durch lebenslanges Lernen in einem in § 7 Abs. 1 genannten Staat oder in einem Drittstaat Kenntnisse, Fähigkeiten und Kompetenzen, die von einer einschlägigen Stelle als gültig anerkannt worden sind, erworben hat, die die Unterschiede in der Ausbildung teilweise ausgleichen. Werden diese Unterschiede zur Gänze ausgeglichen, darf ein Anpassungslehrgang oder eine Ergänzungsprüfung nicht vorgeschrieben werden.
+(4) Der Beschluss mit dem ein Anpassungslehrgang oder eine Ergänzungsprüfung vorgeschrieben werden, muss begründet sein. Folgende Informationen sind mitzuteilen:
+- 1. das Niveau der verlangten Berufsqualifikation;
+- 2. die wesentlichen Unterschiede und die Gründe, aus denen diese Unterschiede nicht durch Kenntnisse, Fähigkeiten und Kompetenzen, die durch lebenslanges Lernen erworben wurden und formell von einer zuständigen Stelle als gültig anerkannt werden, ausgeglichen werden.
+(5) Die Absolvierung eines Anpassungslehrganges oder die Absolvierung einer Ergänzungsprüfung hat innerhalb von vier Jahren nach der Anerkennung der Ausbildung zu erfolgen. Wird diese Frist nicht eingehalten, so gilt die Anerkennung als erloschen. Anlässlich der Anerkennung ist auf diese Rechtsfolge hinzuweisen.
+(6) Die näheren Vorschriften über die Absolvierung eines Anpassungslehrganges oder einer Ergänzungsprüfung sind mit Verordnung der Landesregierung festzulegen.
+
+## § 7c
+<!-- {"label":"§ 7c","id":"LBG40017851","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
+
+**§ 7c**
+**Partieller Berufszugang**
+(1) Die Behörde hat auf Antrag eine erfolgreich absolvierte Ausbildung für einen partiellen Zugang zu einem nach landesgesetzlichen Vorschriften geregelten Beruf anzuerkennen, wenn
+- 1. die Antragstellerin oder der Antragsteller in einem im § 7 Abs. 1 genannten Staat sämtliche fachliche Voraussetzungen zur Ausübung der betreffenden beruflichen Tätigkeit erfüllt,
+- 2. die Unterschiede zwischen der betreffenden beruflichen Tätigkeit in jenem Staat und dem nach landesgesetzlichen Vorschriften geregelten Beruf so groß sind, dass die Anerkennung der Ausbildung einen Anpassungslehrgang oder eine Ergänzungsprüfung in einem Umfang erfordern würde, der die oder der nach diesem Gesetz vorgesehene Ausbildung vollständig entspräche und
+- 3. sich die betreffende berufliche Tätigkeit in jenem Staat abhängig davon, ob diese dort eigenständig ausgeübt werden kann, nach objektiven Kriterien von dem nach landesgesetzlichen Vorschriften geregelten Beruf trennen lässt.
+(2) Die Anerkennung ist ungeachtet des Vorliegens der Voraussetzungen nach Abs. 1 zu verweigern, wenn dies durch zwingende Gründe des Allgemeininteresses, denen anderweitig nicht oder nicht ausreichend Rechnung getragen werden kann, gerechtfertigt ist.
+(3) Für Anträge nach Abs. 1 gelten die §§ 7 bis 7b sinngemäß mit der Maßgabe, dass die betreffende berufliche Tätigkeit sowie die hierfür erforderlichen fachlichen Voraussetzungen im Antrag genau zu bezeichnen sind.
+(4) Im Falle eines partiellen Berufszuganges hat die Berufsausübung unter der in jenem Staat vorgesehenen Berufsbezeichnung sowie erforderlichenfalls zusätzlich unter der im Anerkennungsbescheid festgelegten deutschsprachigen Bezeichnung zu erfolgen. Der zulässige Umfang der beruflichen Tätigkeit ist Dritten gegenüber in unmissverständlich erkennbarer Weise ersichtlich zu machen.
+
+## § 7d
+<!-- {"label":"§ 7d","id":"LBG40017852","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
+
+**§ 7d**
+**Anerkennung aufgrund gemeinsamer Ausbildungsrahmen bzw. Ausbildungsprüfungen**
+In den Fällen des § 7a Abs. 2 und 4 bedarf es für die Anerkennung nicht der Absolvierung eines Anpassungslehrganges oder der Ablegung einer Ergänzungsprüfung, wenn die Antragstellerin oder der Antragsteller eine Ausbildung absolviert hat oder eine Prüfung abgelegt hat, die einer oder einem von der Europäischen Kommission nach Art. 49a Abs. 4 der Richtlinie 2005/36/EG festgelegten und von Österreich eingeführten gemeinsamen Ausbildungsrahmen oder Ausbildungsprüfung entspricht.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG40008044","since":"2007-07-01"} -->
@@ -189,14 +242,17 @@ Personen, die eine Berufsbezeichnung nach dem § 3 Abs. 7, § 4 Abs. 4 oder § 5
 (4) Geldstrafen fließen dem Land zu. Die Strafgelder sind für soziale Aufgaben des Landes zu verwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40011923","since":"2011-03-24","amended_by":"LGBl. Nr. 24/2011"} -->
+<!-- {"label":"§ 11","id":"LBG40017847","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
 
 **§ 11**
 **Umsetzungshinweise**
 Durch dieses Gesetz werden folgende Richtlinien der Europäischen Union umgesetzt:
 - 1. Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 016 vom 23. 01. 2004 S. 44;
 - 2. Richtlinie 2004/38/EG betreffend das Recht der Unionsbürger und ihrer Familienangehörigen sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 90/364/EWG, 90/365/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30. 04. 2004 S. 77;
-- 3. Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30. 09. 2005 S. 22, in der Fassung der Richtlinie 2006/100/EG zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr. L 363 vom 20. 12. 2006 S. 141, und der Verordnung (EG) Nr. 279/2009 zur Änderung des Anhangs II der Richtlinie 2005/36/EG, ABl. Nr. L 93 vom 07.04.2009 S. 11.
+- 3. Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 268 vom 15.10.2015 S. 35,
+- 4. Richtlinie 2011/51/EU zur Änderung der Richtlinie 2003/109/EG zur Erweiterung ihres Anwendungsbereichs auf Personen, die internationalen Schutz genießen, ABl. Nr. L 132 vom 19.05.2011 S. 1;
+- 5. Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaats aufzuhalten und zu arbeiten, sowie ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1;
+- 6. Richtlinie 2014/36/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zwecks Beschäftigung als Saisonarbeitnehmer, ABl. Nr. L 94 vom 28.03.2014 S. 375.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG40008048","since":"2007-07-01"} -->
@@ -207,7 +263,7 @@ Durch dieses Gesetz werden folgende Richtlinien der Europäischen Union umgesetz
 (2) Personen, die eine Ausbildung oder Teile von Ausbildungen zur Heimhelferin oder zum Heimhelfer unabhängig von der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, LGBl. Nr. 52/2005, erfolgreich abgeschlossen haben und bereits seit zwei Jahren bei Trägern ambulanter Dienste beschäftigt sind, sind berechtigt, die Berufsbezeichnung „Heimhelferin“ oder „Heimhelfer“ bis zum 30. Juni 2009 zu führen. Ab dem 1. Juli 2009 sind sie nur dann berechtigt, die Berufsbezeichnung „Heimhelferin“ oder „Heimhelfer“ zu führen, wenn sie bis zum 30. Juni 2009 eine Ausbildung über die fehlenden theoretischen Ausbildungsteile sowie eine damit in Zusammenhang stehende zusätzliche praktische Ausbildung gemäß § 5 Abs. 3 erfolgreich absolviert haben.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40015752","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 13","id":"LBG40017848","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
 
 **§ 13**
 **Inkrafttreten**
@@ -215,3 +271,4 @@ Durch dieses Gesetz werden folgende Richtlinien der Europäischen Union umgesetz
 (2) Verordnungen aufgrund dieses Gesetzes können ab dem der Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit diesem Gesetz in Kraft treten.
 (3) § 3 Abs. 8, § 4 Abs. 5, § 5 Abs. 3, § 7 Abs. 1, der Einleitungsteil zu § 11 sowie § 11 Z 3 in der Fassung des Gesetzes LGBl. Nr. 24/2011 treten mit dem auf die Kundmachung folgenden Tag in Kraft; zugleich tritt § 7 Abs. 2 außer Kraft.
 (4) § 9 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 24/2011 tritt mit Ablauf des 31. Dezember 2013 außer Kraft.
+(5) §§ 7, 7a bis 7d und § 11 in der Fassung des Gesetzes LGBl. Nr. 23/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.

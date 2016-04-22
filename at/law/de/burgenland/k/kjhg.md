@@ -124,19 +124,73 @@ Im Sinne dieses Gesetzes bedeuten die Begriffe:
 (8) Supervision ist sowohl in Gruppen als auch bei Bedarf einzeln in ausreichendem Ausmaß sicherzustellen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40014886","since":"2013-12-01"} -->
+<!-- {"label":"§ 8","id":"LBG40017833","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
 
 **§ 8**
-**Anerkennungen von ausländischen Berufsqualifikationen**
-(1) Die Landesregierung muss auf Antrag einer Person mit einem ausländischen Befähigungs- oder Ausbildungsnachweis, der zu einem unmittelbaren Zugang zu einem Beruf im Bereich der Sozialarbeit im Herkunftsland berechtigt, deren Berufsausübung gestatten. Nicht umfasst sind Anerkennungen von Berufsausbildungen, deren Anerkennung bundesgesetzlichen Regelungen unterliegen.
-(2) Folgende Unterlagen sind im Original und - falls erforderlich - in deutscher Übersetzung vorzulegen:
-- 1. Staatsangehörigkeitsnachweis;
-- 2. Befähigungsnachweise oder Ausbildungsnachweise, die zur Aufnahme des entsprechenden Berufs berechtigen sowie eine Bescheinigung über die erworbene Berufserfahrung.
-(3) Hat die Landesregierung berechtigte Zweifel an der Echtheit der Unterlagen, kann sie von den zuständigen Stellen des Ausstellungsstaats eine Bestätigung der Authentizität verlangen.
-(4) Der Eingang eines Antrags nach Abs. 1 ist innerhalb eines Monats zu bestätigen. Es ist dabei gegebenenfalls mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Anerkennung hat binnen kürzester Frist, längstens jedoch innerhalb von vier Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
-(5) Bestehen wesentliche Unterschiede in der Ausbildung und sind diese nicht durch Kenntnisse aufgrund einer bereits bestehenden Berufspraxis ganz oder teilweise ausgeglichen, so hat die Antragstellerin oder der Antragsteller die fehlende Qualifikation nach ihrer oder seiner Wahl entweder durch einen höchstens dreijährigen Anpassungslehrgang oder durch eine Eignungsprüfung nachzuweisen.
-(6) Wesentliche Unterschiede in der Ausbildung sind durch Vergleich der absolvierten Ausbildung mit der in Österreich zu absolvierenden Ausbildung zu eruieren.
-(7) Im Falle der Vorschreibung eines Anpassungslehrgangs hat die Landesregierung die erforderlichen Sachgebiete, im Falle der Vorschreibung einer Eignungsprüfung die erforderlichen Sachgebiete und die zuständige Prüfungsstelle festzulegen.
+**Anerkennung von Ausbildungen**
+(1) Andere Ausbildungsnachweise als solche nach § 7 Abs. 4 sind auf Antrag von der Landesregierung nach Maßgabe der Richtlinie 2005/36/EG anzuerkennen, wenn die Ausbildung in einem EU-Mitgliedstaat, in einem anderen Vertragsstaat des EWR-Abkommens oder in der Schweiz, absolviert wurde und
+- 1. diese Ausbildung der oben genannten Staaten eine im Sinne des Art. 3 Abs. 1 lit. e der Richtlinie 2005/36/EG reglementierte Ausbildung ist oder
+- 2. die Ausbildung im Sinne des Art. 12 der Richtlinie 2005/36/EG gleichgestellt ist.
+(2) Abweichend von Abs. 1 ist eine Ausbildung auch dann anzuerkennen, wenn
+- 1. die Tätigkeit in den letzten zehn Jahren vor der Antragstellung in einem der in Abs. 1 genannten Staaten, in denen die Ausübung der Tätigkeit auch ohne eine bestimmte fachliche Befähigung ausgeübt werden darf, mindestens ein Jahr lang vollzeitlich bzw. im Fall der Teilzeitbeschäftigung entsprechend länger ausgeübt hat, und
+- 2. für die Ausübung zumindest eine nach Art. 11 lit. a der Richtlinie 2005/36/EG entsprechende Ausbildung absolviert hat.
+Die einjährige Berufserfahrung darf nicht verlangt werden, wenn durch den Ausbildungsnachweis, über den die Antragstellerin oder der Antragsteller verfügt, ein reglementierter Ausbildungsnachweis belegt wird.
+(3) Folgende Personen fallen unter den Anwendungsbereich des Abs. 1 und 2, sofern sie unbeschränkten Zugang zum österreichischen Arbeitsmarkt haben:
+- 1. Unionsbürger, Staatsangehörige anderer Vertragsstaaten des EWR-Abkommens oder der Schweiz und deren begünstigte Angehörige,
+- 2. Staatsangehörige anderer Staaten, die Unionsbürgern aufgrund von Rechtsvorschriften und Verträgen im Rahmen der europäischen Integration oder aufgrund von Staatsverträgen hinsichtlich der Anerkennung von Berufsqualifikationen gleichgestellt sind.
+(4) Die in Abs. 1 und 2 genannte Ausbildung ist durch von den nach den Verwaltungsvorschriften des betreffenden Staates zuständigen Behörden ausgestellte Ausbildungs- oder Befähigungsnachweise nachzuweisen. Darin ist zu bescheinigen, dass die Antragstellerin oder der Antragsteller auf die Ausübung des betreffenden Berufes vorbereitet wurde. Die Ausbildung muss überwiegend in einem der in Abs. 1 genannten Staaten absolviert worden sein. Dies gilt nicht, wenn die betreffende Tätigkeit in einem nach Abs. 1 genannten Staat aufgrund einer von diesem anerkannten, in einem Drittstaat absolvierten Ausbildung zumindest drei Jahre lang vollzeitlich bzw. im Fall der Teilzeitbeschäftigung entsprechend länger ausgeübt wurde. Die Ausübung der Tätigkeit ist durch eine Bescheinigung des betreffenden Staates nachzuweisen.
+
+## § 8a
+<!-- {"label":"§ 8a","id":"LBG40017830","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
+
+**§ 8a**
+**Verfahren zur Anerkennung von Ausbildungen**
+(1) Die Landesregierung hat über Anträge auf Anerkennung mit schriftlichem Bescheid zu entscheiden.
+(2) Die Anerkennung ist unter der aufschiebenden Bedingung auszusprechen, dass die Antragstellerin oder der Antragsteller nach ihrer oder seiner Wahl entweder einen höchstens dreijährigen Anpassungslehrgang oder eine Ergänzungsprüfung ablegt, wenn
+- 1. sich die bisherige Ausbildung der Antragstellerin oder des Antragstellers hinsichtlich der beruflichen Tätigkeit auf theoretische und praktische Ausbildungsinhalte bezieht, die sich wesentlich von denen unterscheiden, die durch den Ausbildungsnachweis in Österreich abgedeckt werden, oder
+- 2. der in diesem Gesetz geregelte Beruf im Burgenland eine oder mehrere reglementierte berufliche Tätigkeiten umfasst, die im Herkunftsstaat der Antragstellerin oder des Antragstellers nicht Bestandteil des entsprechenden reglementierten Berufes sind, und wenn sich die in Österreich geforderte Ausbildung auf theoretische und praktische Ausbildungsinhalte bezieht, die sich wesentlich von denen unterscheiden, die von dem Ausbildungsnachweis der Antragstellerin oder des Antragstellers abgedeckt werden.
+(3) Abweichend vom Grundsatz der Wahlfreiheit der Antragstellerin oder des Antragstellers kann die Behörde entweder die Absolvierung eines Anpassungslehrganges oder die Ablegung einer Eignungsprüfung vorschreiben, wenn deren oder dessen Ausbildung
+- 1. dem Qualifikationsniveau nach Art. 11 lit. a der Richtlinie 2005/36/EG entspricht, der betreffende Beruf dagegen dem Qualifikationsniveau nach Art. 11 lit. c der Richtlinie 2005/36/EG entsprechend eingestuft ist,
+- 2. dem Qualifikationsniveau nach Art. 11 lit. b der Richtlinie 2005/36/EG entspricht, der betreffende Beruf dagegen dem Qualifikationsniveau nach Art. 11 lit. d oder e der Richtlinie 2005/36/EG entsprechend eingestuft ist.
+Die Behörde kann der Antragstellerin oder dem Antragsteller die Absolvierung eines Anpassungslehrganges und zusätzlich die Ablegung einer Ergänzungsprüfung vorschreiben, wenn deren oder dessen Qualifikation dem Qualifikationsniveau nach Art. 11 lit. l der Richtlinie 2005/36/EG entspricht, der betreffende Beruf dagegen dem Qualifikationsniveau nach Art. 11 lit. d der Richtlinie 2005/36/EG entsprechend eingestuft ist. Die Behörde hat den Antrag aber abzuweisen, wenn die Ausbildung der Antragstellerin oder des Antragstellers dem Qualifikationsniveau nach Art. 11 lit. a der Richtlinie 2005/36/EG entspricht, der betreffende Beruf dagegen dem Qualifikationsniveau nach Art. 11 lit. e der Richtlinie 2005/36/EG entsprechend eingestuft ist.
+(4) Wesentliche Unterschiede liegen dann vor, wenn Kenntnisse, Fähigkeiten und Kompetenzen eine wesentliche Voraussetzung für die Ausübung des Berufes sind, bei denen die bisherige Ausbildung der Antragstellerin oder des Antragstellers wesentliche Abweichungen hinsichtlich des Inhalts gegenüber der in Österreich geforderten Ausbildung aufweist.
+(5) Anträge auf Anerkennung sind schriftlich einzubringen. Der Antrag hat die Ausbildung einschließlich allfälliger Zeiten der Berufsausübung, aufgrund deren die Anerkennung vorgenommen werden soll, zu bezeichnen. Dem Antrag sind weiters die entsprechenden Urkunden und Befähigungs- und Ausbildungsnachweise und gegebenenfalls die Bescheinigungen über die Berufsausübung gemäß § 8 Abs. 4 anzuschließen. Sämtliche Unterlagen sind in deutscher Sprache oder in beglaubigter Übersetzung vorzulegen. Insbesondere muss die Antragstellerin oder der Antragsteller bei den Unterlagen einen Nachweis beibringen, dass sie oder er der deutschen Sprache für die Ausübung ihres oder seines Berufes ausreichend mächtig ist. Die Behörde hat der Antragstellerin oder dem Antragsteller das Einlangen des Antrages unverzüglich, spätestens binnen eines Monats zu bestätigen. Liegen die erforderlichen Nachweise nicht oder nicht vollständig vor, so ist mittels Mängelbehebungsauftrag nach § 13 Abs. 3 AVG binnen derselben Frist vorzugehen.
+(6) Bestehen berechtigte Zweifel, dass die Ausübung des Berufes durch die Betroffene oder den Betroffenen nicht aufgrund eines schwerwiegenden standeswidrigen Verhaltens oder einer Verurteilung wegen strafbarer Handlungen ausgesetzt oder untersagt wurde, kann von der zuständigen Behörde eines Mitgliedstaats eine diesbezügliche Bestätigung dieser Tatsache verlangt werden. Der Informationsaustausch hat dabei über das EU-Binnenmarkt-Informationssystem (IMI) zu erfolgen. Die Bestimmungen des III. Abschnitts des Burgenländischen EU-Berufsanerkennungsrahmengesetzes - Bgld. EU-BA-G, LGBl. Nr. 4/2016, sind anzuwenden.
+(7) Die Behörde hat über Anträge ohne unnötigen Aufschub, spätestens jedoch innerhalb von vier Monaten nach Vorliegen der vollständigen Unterlagen, zu entscheiden.
+
+## § 8b
+<!-- {"label":"§ 8b","id":"LBG40017831","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
+
+**§ 8b**
+**Anpassungslehrgang und Ergänzungsprüfung**
+(1) Der höchstens dreijährige Anpassungslehrgang hat in der Ausübung des betreffenden Berufes unter der unmittelbaren Leitung und Aufsicht einer hierzu befugten Person zu erfolgen. Die Dauer des Ausbildungslehrganges muss kürzer als die Dauer der eigentlichen Ausbildung sein. Die Dauer des Ausbildungslehrganges und gegebenenfalls auch der Umfang sind in der Anerkennung unter Berücksichtigung der der Antragstellerin oder dem Antragsteller fehlenden Fertigkeiten und Kenntnisse festzulegen.
+(2) Die Ergänzungsprüfung hat in der Ablegung einer Prüfung zu bestehen. Der Antragstellerin oder dem Antragsteller ist die Gelegenheit zu geben, die Ergänzungsprüfung innerhalb von sechs Monaten nach der Anerkennung der beruflichen Qualifikation abzulegen. Die Ergänzungsprüfung ist möglichst in das für den jeweiligen Beruf vorgesehene Prüfungswesen zu integrieren. Die Prüfungsgegenstände sind in der Anerkennung unter Berücksichtigung der der Antragstellerin oder dem Antragsteller fehlenden Fertigkeiten und Kenntnisse auf der Grundlage eines Verzeichnisses jener Sachgebiete, auf die sich die Ausbildung nach den jeweiligen landesgesetzlichen Vorschriften bezieht, die jedoch von der Antragstellerin oder vom Antragsteller nicht abgedeckt sind, festzulegen.
+(3) Bei der Festlegung des Umfanges des Anpassungslehrganges oder der Ergänzungsprüfung ist zu berücksichtigen, ob die Antragstellerin oder der Antragsteller im Rahmen einer Berufspraxis oder durch lebenslanges Lernen in einem in § 8 Abs. 1 genannten Staat oder in einem Drittstaat Kenntnisse, Fähigkeiten und Kompetenzen, die von einer einschlägigen Stelle als gültig anerkannt worden sind, erworben hat, die die Unterschiede in der Ausbildung teilweise ausgleichen. Werden diese Unterschiede zur Gänze ausgeglichen, darf ein Anpassungslehrgang oder eine Ergänzungsprüfung nicht vorgeschrieben werden.
+(4) Der Beschluss mit dem ein Anpassungslehrgang oder eine Ergänzungsprüfung vorgeschrieben werden, muss begründet sein. Folgende Informationen sind mitzuteilen:
+- 1. das Niveau der verlangten Berufsqualifikation;
+- 2. die wesentlichen Unterschiede und die Gründe, aus denen diese Unterschiede nicht durch Kenntnisse, Fähigkeiten und Kompetenzen, die durch lebenslanges Lernen erworben wurden und formell von einer zuständigen Stelle als gültig anerkannt werden, ausgeglichen werden.
+(5) Die Absolvierung eines Anpassungslehrganges oder die Absolvierung einer Ergänzungsprüfung hat innerhalb von vier Jahren nach der Anerkennung der Ausbildung zu erfolgen. Wird diese Frist nicht eingehalten, so gilt die Anerkennung als erloschen. Anlässlich der Anerkennung ist auf diese Rechtsfolge hinzuweisen.
+(6) Die näheren Vorschriften über die Absolvierung eines Anpassungslehrganges oder einer Ergänzungsprüfung sind mit Verordnung der Landesregierung festzulegen.
+
+## § 8c
+<!-- {"label":"§ 8c","id":"LBG40017836","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
+
+**§ 8c**
+**Partieller Berufszugang**
+(1) Die Behörde hat auf Antrag eine erfolgreich absolvierte Ausbildung für einen partiellen Zugang zu einem nach landesgesetzlichen Vorschriften geregelten Beruf anzuerkennen, wenn
+- 1. die Antragstellerin oder der Antragsteller in einem im § 8 Abs. 1 genannten Staat sämtliche fachliche Voraussetzungen zur Ausübung der betreffenden beruflichen Tätigkeit erfüllt,
+- 2. die Unterschiede zwischen der betreffenden beruflichen Tätigkeit in jenem Staat und dem nach landesgesetzlichen Vorschriften geregelten Beruf so groß sind, dass die Anerkennung der Ausbildung einen Anpassungslehrgang oder eine Ergänzungsprüfung in einem Umfang erfordern würde, der oder die der nach diesem Gesetz vorgesehene Ausbildung vollständig entspräche und
+- 3. sich die betreffende berufliche Tätigkeit in jenem Staat abhängig davon, ob diese dort eigenständig ausgeübt werden kann, nach objektiven Kriterien von dem nach landesgesetzlichen Vorschriften geregelten Beruf trennen lässt.
+(2) Die Anerkennung ist ungeachtet des Vorliegens der Voraussetzungen nach Abs. 1 zu verweigern, wenn dies durch zwingende Gründe des Allgemeininteresses, denen anderweitig nicht oder nicht ausreichend Rechnung getragen werden kann, gerechtfertigt ist.
+(3) Für Anträge nach Abs. 1 gelten die §§ 8 bis 8b sinngemäß mit der Maßgabe, dass die betreffende berufliche Tätigkeit sowie die hierfür erforderlichen fachlichen Voraussetzungen im Antrag genau zu bezeichnen sind.
+(4) Im Falle eines partiellen Berufszuganges hat die Berufsausübung unter der in jenem Staat vorgesehenen Berufsbezeichnung sowie erforderlichenfalls zusätzlich unter der im Anerkennungsbescheid festgelegten deutschsprachigen Bezeichnung zu erfolgen. Der zulässige Umfang der beruflichen Tätigkeit ist Dritten gegenüber in unmissverständlich erkennbarer Weise ersichtlich zu machen.
+
+## § 8d
+<!-- {"label":"§ 8d","id":"LBG40017832","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
+
+**§ 8d**
+**Anerkennung aufgrund gemeinsamer Ausbildungsrahmen bzw. Ausbildungsprüfungen**
+In den Fällen des § 8a Abs. 2 und 4 bedarf es für die Anerkennung nicht der Absolvierung eines Anpassungslehrganges oder der Ablegung einer Ergänzungsprüfung, wenn die Antragstellerin oder der Antragsteller eine Ausbildung absolviert hat oder eine Prüfung abgelegt hat, die einem von der Europäischen Kommission nach Art. 49a Abs. 4 der Richtlinie 2005/36/EG festgelegten und von Österreich eingeführten gemeinsamen Ausbildungsrahmen oder einer Ausbildungsprüfung entspricht.
 
 ## § 9
 <!-- {"label":"§ 9","id":"LBG40014887","since":"2013-12-01"} -->
@@ -645,7 +699,7 @@ Alle Eingaben, Amtshandlungen und schriftlichen Ausfertigungen in den Angelegenh
 (2) Verweise in diesem Gesetz auf landesrechtliche Regelungen sind - sofern keine besonderen Anordnungen getroffen wurden - als Verweise auf die jeweils geltende Fassung zu verstehen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40014925","since":"2013-12-01"} -->
+<!-- {"label":"§ 47","id":"LBG40017834","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
 
 **§ 47**
 **Umsetzungshinweise**
@@ -657,7 +711,8 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Gemeinschaft um
 - 5. Richtlinie 2009/50/EG über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung, ABl. Nr. L 155 vom 18.06.2009 S. 17;
 - 6. Richtlinie 2011/36/EU zur Verhütung und Bekämpfung des Menschenhandels und zum Schutz seiner Opfer sowie zur Ersetzung des Rahmenbeschlusses 2002/629/JI, ABl. Nr. L 101 vom 15.04.2011 S. 1;
 - 7. Richtlinie 2011/51/EU zur Änderung der Richtlinie 2003/109/EG zur Erweiterung des Anwendungsbereichs auf Personen, die internationalen Schutz genießen, ABl. Nr. L 132 vom 19.05.2011 S. 1;
-- 8. Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaats aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1.
+- 8. Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaats aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1;
+- 9. Richtlinie 2013/55/EU.
 
 ## § 48
 <!-- {"label":"§ 48","id":"LBG40014926","since":"2013-12-01"} -->
@@ -671,13 +726,14 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Gemeinschaft um
 (5) Der zum Zeitpunkt des Inkrafttretens dieses Gesetzes, LGBl. Nr. 62/2013, gemäß § 11 Abs. 1 Burgenländisches Jugendwohlfahrtsgesetz, LGBl. Nr. 32/1992, in der Fassung des Gesetzes LGBl. Nr. 75/2009, bestellte und im Amt befindliche Kinder- und Jugendanwalt gilt bis zum Ende der Dauer, für die er bestellt ist, als gemäß § 39 Abs. 1 bestellt.
 
 ## § 49
-<!-- {"label":"§ 49","id":"LBG40014927","since":"2013-12-01"} -->
+<!-- {"label":"§ 49","id":"LBG40017835","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
 
 **§ 49**
 **Inkrafttreten**
 (1) Dieses Gesetz tritt mit 1. Dezember 2013 in Kraft.
 (2) (Verfassungsbestimmung) § 39 Abs. 3 tritt mit 1. Dezember 2013 in Kraft.
 (3) Verordnungen auf Grund dieses Gesetzes dürfen rückwirkend in Kraft gesetzt werden.
+(4) §§ 8, 8a bis 8d und § 47 Z 9 und 10 in der Fassung des Gesetzes LGBl. Nr. 23/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 50
 <!-- {"label":"§ 50","id":"LBG40014928","since":"2013-12-01"} -->
