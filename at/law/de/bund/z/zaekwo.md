@@ -150,7 +150,7 @@ Diese haben die Wahlkommissionen bei der Durchführung der Wahlen zu unterstütz
 - 2. bis zu dem die von den wahlberechtigten Personen durch die Post oder per Boten übermittelten, die Stimmzettel enthaltenden Wahlkuverts bei der Kreiswahlkommission eingelangt sein müssen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40127684","since":"2011-03-15","amended_by":"BGBl. II Nr. 91/2011"} -->
+<!-- {"label":"§ 15","id":"NOR40180614","since":"2016-04-22","amended_by":"BGBl. II Nr. 87/2016"} -->
 
 **Wahlkundmachung**
 § 15. (1) In der Wahlkundmachung sind festzulegen:
@@ -161,8 +161,8 @@ Diese haben die Wahlkommissionen bei der Durchführung der Wahlen zu unterstütz
 - 5. die Bestimmung, dass Einsprüche gegen die Wählerlisten schriftlich binnen zwei Wochen nach deren Auflegung bei der Hauptwahlkommission einzubringen sind und dass verspätet eingebrachte Einsprüche unberücksichtigt bleiben;
 - 6. die Aufforderung, dass Wahlvorschläge schriftlich bei der Hauptwahlkommission spätestens sechs Wochen vor dem Wahltag einzureichen sind, widrigenfalls sie nicht berücksichtigt werden;
 - 7. die Bestimmung, dass die Wahlvorschläge
-  - a. für die Funktionen des/der Präsidenten/Präsidentin, des/der Vizepräsidenten/Vizepräsidentin und des/der Finanzreferenten/Finanzreferentin jeweils eine Person und
-  - b. für die übrigen im Wahlkreis zu wählenden Delegierten jeweils zwei Personen enthalten müssen, und dass bei jedem/jeder Bewerber/Bewerberin zu bezeichnen ist, für welche Funktion er/sie kandidiert;
+  - a. für die Funktionen des/der Präsidenten/Präsidentin, des/der Vizepräsidenten/Vizepräsidentin und des/der zweiten Vizepräsidenten/Vizepräsidentin jeweils eine Person und
+  - b. für den/die Finanzreferenten/Finanzreferentin und die übrigen im Wahlkreis zu wählenden Delegierten jeweils zwei Personen enthalten müssen, und dass bei jedem/jeder Bewerber/Bewerberin zu bezeichnen ist, für welche Funktion er/sie kandidiert;
 - 8. die Bestimmung, dass die Wahlvorschläge von einer in § 19 Abs. 2 Z 5 angeführten Mindestanzahl von wahlberechtigten Personen unterzeichnet sein müssen;
 - 9. die Bekanntmachung, wo und innerhalb welcher Zeit die zur Wahlhandlung zugelassenen Wahlvorschläge zur Einsicht der wahlberechtigten Personen aufliegen werden;
 - 10. die Bestimmung, dass Stimmen gültig nur mittels amtlicher Stimmzettel und nur für in verlautbarten Wahlvorschlägen enthaltene Personen abgegeben werden können;
@@ -210,7 +210,7 @@ schriftlich einen begründeten Einspruch gegen die Wählerliste seines Wahlkreis
 (6) Nach Abschluss des Einspruchsverfahrens hat die Hauptwahlkommission die Wählerlisten abzuschließen und den Kreiswahlkommissionen für den jeweiligen Wahlkreis zu übermitteln. Die abgeschlossenen Wählerlisten sind der Wahl zugrundezulegen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40076869","since":"2006-03-28"} -->
+<!-- {"label":"§ 19","id":"NOR40180615","since":"2016-04-22","amended_by":"BGBl. II Nr. 87/2016"} -->
 
 **4. Abschnitt**
 **Wahlvorschläge**
@@ -219,21 +219,21 @@ schriftlich einen begründeten Einspruch gegen die Wählerliste seines Wahlkreis
 (2) Wahlvorschläge haben zu enthalten:
 - 1. eine eindeutig unterscheidbare Bezeichnung der Wählergruppe und eine allfällige Kurzbezeichnung;
 - 2. ein Verzeichnis der wahlwerbenden Personen, das
-  - a. für die Funktionen des/der Präsidenten/Präsidentin, des/der Vizepräsidenten/Vizepräsidentin und des/der Finanzreferenten/Finanzreferentin jeweils eine Person und
-  - b. für die übrigen im jeweiligen Landesausschuss festgelegten Funktionen jeweils eine Person als Delegierter/Delegierte und eine Person als Ersatzperson für den Fall, dass der/die Delegierte die Funktion nicht oder nicht mehr bekleiden kann, (Sukzessor/Sukzessorin)
-unter Angabe der Vor- und Zunamen, der Geburtsdaten und der Anschrift des Berufssitzes, Dienstortes oder Hauptwohnsitzes (§ 10 Abs. 3 ZÄKG) zu enthalten hat;
+  - a. für die Funktionen des/der Präsidenten/Präsidentin, des/der Vizepräsidenten/Vizepräsidentin und des/der zweiten Vizepräsidenten/Vizepräsidentin jeweils eine Person und
+  - b. für den/die Finanzreferenten/Finanzreferentin und die übrigen im jeweiligen Landesausschuss festgelegten Funktionen jeweils eine Person als Delegierter/Delegierte und eine Person als Ersatzperson für den Fall, dass der/die Delegierte die Funktion nicht oder nicht mehr bekleiden kann, (Sukzessor/Sukzessorin)
+unter Angabe der Vor- und Familien- bzw. Nachnamen, der Geburtsdaten und der Anschrift des Berufssitzes, Dienstortes oder Hauptwohnsitzes (§ 10 Abs. 3 ZÄKG) zu enthalten hat;
 - 3. die Bezeichnung der Funktion, für die jede wahlwerbende Person kandidiert oder als Sukzessor/Sukzessorin (Z 2 lit. b) zur Verfügung steht;
 - 4. die eigenhändig unterschriebene Erklärung jeder einzelnen im Wahlvorschlag verzeichneten wahlwerbenden Person, aus der ersichtlich ist, dass sie die Voraussetzungen für die Wählbarkeit erfüllt und mit der Aufnahme in den Wahlvorschlag einverstanden ist;
 - 5. die Unterzeichnung von der nachstehend angeführten Mindestzahl an wahlberechtigten Personen:
-- a. für Wien je 120
-- b. für Niederösterreich je 70
-- c. für Steiermark je 60
-- d. für Oberösterreich je 55
-- e. für Tirol je 40
-- f. für Salzburg je 30
-- g. für Kärnten je 30
-- h. für Vorarlberg je 15
-- i. für Burgenland je 10;
+  - a. für Wien je 120
+  - b. für Niederösterreich je 70
+  - c. für Steiermark je 60
+  - d. für Oberösterreich je 55
+  - e. für Tirol je 40
+  - f. für Salzburg je 30
+  - g. für Kärnten je 30
+  - h. für Vorarlberg je 15
+  - i. für Burgenland je 10;
 - 6. die Bezeichnung des/der Zustellungsbevollmächtigten der Wählergruppe, anderenfalls der/die Erstunterzeichnete als zustellungsbevollmächtigt gilt.
 (3) Zulässig ist
 - 1. die Unterzeichnung eines Wahlvorschlags durch Personen, die auf diesem Wahlvorschlag kandidieren, sowie
@@ -269,7 +269,7 @@ unter Angabe der Vor- und Zunamen, der Geburtsdaten und der Anschrift des Berufs
 (Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 91/2011)
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40076872","since":"2006-03-28"} -->
+<!-- {"label":"§ 22","id":"NOR40180616","since":"2016-04-22","amended_by":"BGBl. II Nr. 87/2016"} -->
 
 **5. Abschnitt**
 **Wahlkuverts, Stimmzettel und Wahllokal**
@@ -281,7 +281,7 @@ unter Angabe der Vor- und Zunamen, der Geburtsdaten und der Anschrift des Berufs
 herzustellen.
 (3) Die amtlichen Stimmzettel (Abs. 2 Z 1) haben dem Muster der Anlage zu entsprechen, wobei
 - 1. die Wahlvorschläge in der Reihenfolge gemäß § 21 Abs. 2 aufzulisten sind,
-- 2. die Namen der wahlwerbenden Personen (Zunamen und diesem vorangestellt der erste Buchstabe des Vornamens) jeweils in gleicher Schriftgröße anzuführen sind und
+- 2. die Namen der wahlwerbenden Personen (Familien- bzw. Nachnamen und diesem vorangestellt der erste Buchstabe des Vornamens) jeweils in gleicher Schriftgröße anzuführen sind und
 - 3. insbesondere für den Fall, dass mehr als die im Muster angeführten Funktionen zu wählen sind, sicherzustellen ist, dass der Stimmzettel eine untrennbare Einheit ist.
 (4) Die Rückkuverts (Abs. 2 Z 2) sind mittels Vordrucks an die jeweilige Kreiswahlkommission zu adressieren und mit dem Absender der jeweiligen wahlberechtigten Person zu versehen.
 
@@ -526,12 +526,12 @@ Die Wahrung des Wahlgeheimnisses ist dabei entsprechend zu beachten.
 (5) Die Nachbesetzung ist unter Angabe der Namen der betroffenen Personen im offiziellen Publikationsorgan der Österreichischen Zahnärztekammer und im Internet (§ 4) zu veröffentlichen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40127695","since":"2011-03-15","amended_by":"BGBl. II Nr. 91/2011"} -->
+<!-- {"label":"§ 41","id":"NOR40180617","since":"2016-04-22","amended_by":"BGBl. II Nr. 87/2016"} -->
 
 **Nachwahlen**
 § 41. (1) Wenn
 - 1. eine Nachbesetzung gemäß § 40 nicht möglich ist oder
-- 2. die als Präsident/Präsidentin, Vizepräsident/Vizepräsidentin oder Landesfinanzreferent/Landesfinanzreferentin gewählte Person nicht mehr Kammermitglied ist (§ 10 Abs. 4 ZÄKG) oder aus sonstigen Gründen ihre Funktion nicht mehr bekleiden kann,
+- 2. die als Präsident/Präsidentin, Vizepräsident/Vizepräsidentin oder zweiter Vizepräsident/zweite Vizepräsidentin gewählte Person nicht mehr Kammermitglied ist (§ 10 Abs. 4 ZÄKG) oder aus sonstigen Gründen ihre Funktion nicht mehr bekleiden kann,
 hat der Landesausschuss für die verbleibende Funktionsperiode unverzüglich eine Nachwahl aus dem Kreis seiner Mitglieder für die jeweilige Funktion durchzuführen.
 (2) Die Nachwahl gemäß Abs. 1 ist für jede nachzuwählende Funktion in getrennten Wahlgängen durchzuführen.
 (3) Die nachgewählte Person ist unverzüglich vom/von der Präsidenten/Präsidentin der Landeszahnärztekammer im Falle von dessen/deren persönlicher Anwesenheit mündlich, ansonsten schriftlich mittels eingeschriebenen Briefes zu informieren. Die Nachwahl gilt als angenommen, wenn sie nicht innerhalb einer Woche nach mündlicher Verständigung bzw. Zustellung der Verständigung schriftlich gegenüber dem/der Präsidenten/Präsidentin der Landeszahnärztekammer abgelehnt wird.
@@ -580,70 +580,43 @@ hat der Landesausschuss für die verbleibende Funktionsperiode unverzüglich ein
 § 47. Spätestens drei Monate nach Verlautbarung der Wahlergebnisse der erstmaligen Wahlen in die Landeszahnärztekammern hat der/die provisorische Präsident/Präsidentin der Österreichischen Zahnärztekammer den Bundesausschuss zur konstituierenden Sitzung einzuberufen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40127696","since":"2011-03-15","amended_by":"BGBl. II Nr. 91/2011"} -->
+<!-- {"label":"§ 48","id":"NOR40180618","since":"2016-04-22","amended_by":"BGBl. II Nr. 87/2016"} -->
 
 **11. Abschnitt**
 **Schlussbestimmungen**
 **Verweise**
 § 48. Sofern in dieser Verordnung auf nachstehende Bundesgesetze verwiesen wird, sind sie in folgender Fassung anzuwenden:
-- 1. Allgemeines Verwaltungsverfahrensgesetz 1991 – AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010,
-- 2. Nationalrats-Wahlordnung 1992, BGBl. Nr. 471, in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2010,
-- 3. Zahnärztegesetz – ZÄG, BGBl. I Nr. 126/2005, in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2010,
-- 4. Zahnärztekammergesetz – ZÄKG, BGBl. I Nr. 154/2005, in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008 und der Bundesministeriengesetz-Novelle 2009, BGBl. I Nr. 3.
+- 1. Allgemeines Verwaltungsverfahrensgesetz 1991 – AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013,
+- 2. Nationalrats-Wahlordnung 1992, BGBl. Nr. 471/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2015,
+- 3. Zahnärztegesetz – ZÄG, BGBl. I Nr. 126/2005, in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2016,
+- 4. Zahnärztekammergesetz – ZÄKG, BGBl. I Nr. 154/2005, in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2016.
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR40180620","since":"2016-04-22","amended_by":"BGBl. II Nr. 87/2016"} -->
+
+**Verwaltungsstrafbestimmung**
+§ 49. (1) Wer dem Werbeverbot gemäß § 25 Abs. 3 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 2 500 Euro zu bestrafen.
+(2) Auch der Versuch ist strafbar.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40076898","since":"2006-03-28"} -->
+<!-- {"label":"Anl. 1","id":"NOR40180619","since":"2016-04-22","amended_by":"BGBl. II Nr. 87/2016"} -->
 
-Anlage
-Amtlicher Stimmzettel
-für die Wahlen in den Landesausschuss
-der Landeszahnärztekammer für .................
-am ...........................
-Wahlkreis ....................
-____________________________________________________________________
-Funktion Wahl- Wahl- Wahl-
-vorschlag 1 vorschlag 2 vorschlag 3
-Bezeichnung Bezeichnung Bezeichnung
-____________________________________________________________________
-Gesamter Wahlvorschlag O O O
-____________________________________________________________________
-Präsident/Präsidentin O N. Name O N. Name O N. Name
-____________________________________________________________________
-Vizepräsident/
-Vizepräsidentin O N. Name O N. Name O N. Name
-____________________________________________________________________
-Finanzreferent/
-Finanzreferentin O N. Name O N. Name O N. Name
-____________________________________________________________________
-Referent/Referentin für N. Name N. Name N. Name
-... O O O
-Sukzessor/Sukzessorin N. Name N. Name N. Name
-____________________________________________________________________
-Referent/Referentin für N. Name N. Name N. Name
-... O O O
-Sukzessor/Sukzessorin N. Name N. Name N. Name
-____________________________________________________________________
-Referent/Referentin für N. Name N. Name N. Name
-... O O O
-Sukzessor/Sukzessorin N. Name N. Name N. Name
-____________________________________________________________________
-Referent/Referentin für N. Name N. Name N. Name
-... O O O
-Sukzessor/Sukzessorin N. Name N. Name N. Name
-____________________________________________________________________
-Referent/Referentin für N. Name N. Name N. Name
-... O O O
-Sukzessor/Sukzessorin N. Name N. Name N. Name
-____________________________________________________________________
-Referent/Referentin für N. Name N. Name N. Name
-... O O O
-Sukzessor/Sukzessorin N. Name N. Name N. Name
-____________________________________________________________________
-Referent/Referentin für N. Name N. Name N. Name
-... O O O
-Sukzessor/Sukzessorin N. Name N. Name N. Name
-____________________________________________________________________
-Referent/Referentin für N. Name N. Name N. Name
-... O O O
-Sukzessor/Sukzessorin N. Name N. Name N. Name
-____________________________________________________________________
+**Anlage**
+**Amtlicher Stimmzettel**
+**für die Wahlen in den Landesausschuss**
+**der Landeszahnärztekammer für ………………….**
+am ..............................................................
+Wahlkreis ...................................................
+| Funktion | Wahlvorschlag 1 Bezeichnung | Wahlvorschlag 2 Bezeichnung | Wahlvorschlag 3 Bezeichnung |
+| Gesamter Wahlvorschlag | O | O | O |
+| Präsident/Präsidentin | O N. Name | O N. Name | O N. Name |
+| Vizepräsident/Vizepräsidentin | O N. Name | O N. Name | O N. Name |
+| Zweiter Vizepräsident/ Zweite Vizepräsidentin | O N. Name | O N. Name | O N. Name |
+| Finanzreferent/Finanzreferentin Sukzessor/Sukzessorin | N. Name O N. Name | N. Name O N. Name | N. Name O N. Name |
+| Referent/Referentin für … Sukzessor/Sukzessorin | N. Name O N. Name | N. Name O N. Name | N. Name O N. Name |
+| Referent/Referentin für … Sukzessor/Sukzessorin | N. Name O N. Name | N. Name O N. Name | N. Name O N. Name |
+| Referent/Referentin für … Sukzessor/Sukzessorin | N. Name O N. Name | N. Name O N. Name | N. Name O N. Name |
+| Referent/Referentin für … Sukzessor/Sukzessorin | N. Name O N. Name | N. Name O N. Name | N. Name O N. Name |
+| Referent/Referentin für … Sukzessor/Sukzessorin | N. Name O N. Name | N. Name O N. Name | N. Name O N. Name |
+| Referent/Referentin für … Sukzessor/Sukzessorin | N. Name O N. Name | N. Name O N. Name | N. Name O N. Name |
+| Referent/Referentin für … Sukzessor/Sukzessorin | N. Name O N. Name | N. Name O N. Name | N. Name O N. Name |
