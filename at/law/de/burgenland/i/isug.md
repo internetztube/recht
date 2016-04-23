@@ -63,7 +63,7 @@ unterliegen.
 (4) Dieses Gesetz gilt auch nicht hinsichtlich jener Umweltauswirkungen, für die eine Genehmigung gemäß § 21a des Immissionsschutzgesetzes-Luft (IG-L), BGBl. I Nr. 115/1997, in der Fassung des Gesetzes BGBl. I Nr. 77/2010, erforderlich ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40016345","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
+<!-- {"label":"§ 3","id":"LBG40017903","since":"2016-04-23","amended_by":"LGBl. Nr. 25/2016"} -->
 
 **§ 3**
 **Begriffsbestimmungen**
@@ -93,14 +93,19 @@ Stand der Technik (beste verfügbare Techniken - BVT): der auf den einschlägige
 - 19. Umweltinspektionen: alle Maßnahmen, einschließlich Besichtigung vor Ort, Überwachung der Emissionen und Überprüfung interner Berichte und Folgedokumente, Überprüfung der Eigenüberwachung, Prüfung der angewandten Techniken und der Eignung des Umweltmanagements der Anlage, die von der zuständigen Behörde zur Prüfung und Förderung der Einhaltung der Genehmigung durch die Anlage und gegebenenfalls zur Überwachung ihrer Auswirkungen auf die Umwelt getroffen werden.
 (3) Im Sinne des 3. Abschnitts dieses Gesetzes bedeutet:
 - 1. Betrieb: der gesamte unter der Aufsicht einer Betriebsinhaberin oder eines Betriebsinhabers (Z 2) stehende Bereich, in dem gefährliche Stoffe in einer oder in mehreren technischen Einheiten des Betriebs einschließlich gemeinsamer oder verbundener Infrastrukturen und Tätigkeiten vorhanden sind;
-- 2. Betriebsinhaberin oder Betriebsinhaber: jede natürliche oder juristische Person, die den Betrieb besitzt oder betreibt oder der die ausschlaggebende wirtschaftliche Verfügungsmacht über den technischen Betrieb des Betriebs übertragen worden ist;
-- 3. Gefährliche Stoffe: Stoffe, Gemische oder Zubereitungen, die in Anhang 2 Teil 1 aufgeführt sind oder die die in Anhang 2 Teil 2 festgelegten Kriterien erfüllen und als Rohstoff, Endprodukt, Nebenprodukt, Rückstand oder Zwischenprodukt vorhanden sind, einschließlich derjenigen, bei denen vernünftigerweise davon auszugehen ist, dass sie bei einem Unfall anfallen;
-- 4. Vorhandensein gefährlicher Stoffe: das in einem Betrieb technisch mögliche Vorhandensein eines gefährlichen Stoffes oder das in einem Betrieb bei einem außer Kontrolle geratenen industriell-chemischen Produktionsverfahren mögliche Entstehen eines gefährlichen Stoffes, jeweils in einem mindestens die im Anhang 2 festgelegten Mengenschwellen erreichten Ausmaß;
-- 5. Schwerer Unfall: ein Ereignis - zB eine Emission, ein Brand oder eine Explosion größeren Ausmaßes -, das sich aus unkontrollierten Vorgängen in einem unter den 3. Abschnitt dieses Gesetzes fallenden Betrieb ergibt, das unmittelbar oder später innerhalb oder außerhalb des Betriebs zu einer ernsten Gefahr für die menschliche Gesundheit und/oder die Umwelt führt und bei dem ein oder mehrere gefährliche Stoffe beteiligt sind;
-- 6. Gefahr: das Wesen eines gefährlichen Stoffes oder einer konkreten Situation, das darin besteht, der menschlichen Gesundheit und/oder der Umwelt Schaden zufügen zu können;
-- 7. Risiko: die Wahrscheinlichkeit, dass innerhalb einer bestimmten Zeitspanne oder unter bestimmten Umständen eine bestimmte Wirkung eintritt;
-- 8. Lagerung: das Vorhandensein einer Menge gefährlicher Stoffe zum Zweck der Einlagerung, der Hinterlegung zur sicheren Aufbewahrung oder der Lagerhaltung;
-- 9. Technische Anlage: eine technische Einheit innerhalb eines Betriebs, in der gefährliche Stoffe hergestellt, verwendet, gehandhabt oder gelagert werden.
+- 2. Betrieb der unteren Klasse: ein Betrieb, in dem gefährliche Stoffe in Mengen vorhanden sind, die den in Anhang 2 Teil 1 Spalte 2 oder Anhang 2 Teil 2 Spalte 2 genannten Mengen entsprechen oder darüber, aber unter den in Anhang 2 Teil 1 Spalte 3 oder Anhang 2 Teil 2 Spalte 3 genannten Mengen liegen, wobei gegebenenfalls die Additionsregel gemäß Anhang 2 Anmerkung 4 angewendet wird;
+- 3. Betrieb der oberen Klasse: ein Betrieb, in dem gefährliche Stoffe in Mengen vorhanden sind, die den in Anhang 2 Teil 1 Spalte 3 oder Anhang 2 Teil 2 Spalte 3 genannten Mengen entsprechen oder darüber liegen, wobei gegebenenfalls die Additionsregel gemäß Anhang 2 Anmerkung 4 angewendet wird;
+- 4. Benachbarter Betrieb: ein Betrieb, der sich so nah bei einem anderen Betrieb befindet, dass dadurch das Risiko oder die Folgen eines schweren Unfalls vergrößert werden;
+- 5. Betriebsinhaberin und Betriebsinhaber: jede natürliche oder juristische Person, die den Betrieb besitzt oder betreibt oder der die ausschlaggebende wirtschaftliche Verfügungsmacht über den technischen Betrieb des Betriebs übertragen worden ist;
+- 6. Gefährliche Stoffe: Stoffe, Gemische oder Zubereitungen, die in Anhang 2 Teil 1 aufgeführt sind oder die die in Anhang 2 Teil 2 festgelegten Kriterien erfüllen und als Rohstoff, Endprodukt, Nebenprodukt, Rückstand oder Zwischenprodukt vorhanden sind, einschließlich derjenigen, bei denen vernünftigerweise davon auszugehen ist, dass sie bei einem Unfall anfallen;
+- 7. Gemisch: ein Gemisch oder eine Lösung, die aus zwei oder mehr Stoffen besteht;
+- 8. Vorhandensein gefährlicher Stoffe: das in einem Betrieb technisch mögliche Vorhandensein eines gefährlichen Stoffes oder das in einem Betrieb bei einem außer Kontrolle geratenen industriell-chemischen Produktionsverfahren mögliche Entstehen eines gefährlichen Stoffes, jeweils in einem mindestens die im Anhang 2 festgelegten Mengenschwellen erreichten Ausmaß;
+- 9. Schwerer Unfall: ein Ereignis - zB eine Emission, ein Brand oder eine Explosion größeren Ausmaßes -, das sich aus unkontrollierten Vorgängen in einem unter den 3. Abschnitt dieses Gesetzes fallenden Betrieb ergibt, das unmittelbar oder später innerhalb oder außerhalb des Betriebs zu einer ernsten Gefahr für die menschliche Gesundheit oder die Umwelt führt und bei dem ein oder mehrere gefährliche Stoffe beteiligt sind;
+- 10. Gefahr: das Wesen eines gefährlichen Stoffes oder einer konkreten Situation, das darin besteht, der menschlichen Gesundheit oder der Umwelt Schaden zufügen zu können;
+- 11. Risiko: die Wahrscheinlichkeit, dass innerhalb einer bestimmten Zeitspanne oder unter bestimmten Umständen eine bestimmte Wirkung eintritt;
+- 12. Lagerung: das Vorhandensein einer Menge gefährlicher Stoffe zum Zweck der Einlagerung, der Hinterlegung zur sicheren Aufbewahrung oder der Lagerhaltung;
+- 13. Inspektion: alle Maßnahmen, einschließlich Besichtigungen vor Ort, Überprüfungen von internen Maßnahmen, Systemen und Berichten und Folgedokumenten, und alle notwendigen Folgemaßnahmen, die von der zuständigen Behörde oder in ihrem Namen durchgeführt werden, um die Einhaltung der Bestimmungen dieses Abschnitts durch die Betriebe zu überprüfen und zu fördern;
+- 14. Technische Anlage: eine technische Einheit innerhalb eines Betriebs, in der gefährliche Stoffe hergestellt, verwendet, gehandhabt oder gelagert werden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG40016346","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
@@ -299,39 +304,42 @@ Auf Feuerungsanlagen sind die Bestimmungen des Kapitel III und des Anhangs V der
 (4) Durch einen Wechsel in der Person der auflassenden Anlageninhaberin oder des auflassenden Anlageninhabers wird die Wirksamkeit des bescheidmäßigen Auftrags gemäß Abs. 3 oder 3a nicht berührt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40007531","since":"2007-03-01"} -->
+<!-- {"label":"§ 13","id":"LBG40017904","since":"2016-04-23","amended_by":"LGBl. Nr. 25/2016"} -->
 
 **3. Abschnitt**
-**Verhütung schwerer Unfälle mit gefährlichen Stoffen und Folgenbegrenzung(SEVESO II-Betriebe)**
+**Beherrschung der Gefahren schwerer Unfälle mit gefährlichen Stoffen (Seveso III-Betriebe)**
 **§ 13**
 **Pflichten der Betriebsinhaberin oder des Betriebsinhabers**
 (1) Die Inhaberin oder der Inhaber eines Betriebs im Sinne des § 2 Abs. 2 hat alle nach dem Stand der Technik notwendigen Maßnahmen zu ergreifen, um schwere Unfälle zu verhüten und deren Folgen für Mensch und Umwelt zu begrenzen.
-(2) Spätestens drei Monate vor der Inbetriebnahme des Betriebs, bei Betrieben, die erst zu einem Zeitpunkt nach deren Inbetriebnahme in den Anwendungsbereich dieses Abschnitts fallen, spätestens drei Monate nach diesem Zeitpunkt, hat die Betriebsinhaberin oder der Betriebsinhaber der Behörde mitzuteilen:
+(2) Spätestens drei Monate vor der Inbetriebnahme des Betriebs oder vor einer Änderung, die eine Änderung des Verzeichnisses gefährlicher Stoffe zur Folge hat, bei Betrieben, die erst zu einem Zeitpunkt nach deren Inbetriebnahme in den Anwendungsbereich dieses Abschnitts fallen, spätestens drei Monate nach diesem Zeitpunkt, hat die Betriebsinhaberin oder der Betriebsinhaber der Behörde mitzuteilen:
 - 1. Name, Sitz und Anschrift der Inhaberin oder des Inhabers eines Betriebs sowie vollständige Anschrift der Anlage;
 - 2. Name und Funktion der für den Betrieb verantwortlichen Person;
 - 3. ausreichende Angaben zur Identifizierung oder zur Kategorie gefährlicher Stoffe;
 - 4. Menge und physikalische Form der gefährlichen Stoffe;
 - 5. Ort und Art der Aufbewahrung der gefährlichen Stoffe;
 - 6. die im Betrieb ausgeübten oder beabsichtigten Tätigkeiten;
-- 7. Beschreibung der unmittelbaren Umgebung der Anlage unter Berücksichtigung der Faktoren, die einen schweren Unfall auslösen oder dessen Folgen erhöhen können (Domino-Effekte).
+- 7. Beschreibung der unmittelbaren Umgebung der Anlage unter Berücksichtigung der Faktoren, die einen schweren Unfall auslösen oder dessen Folgen erhöhen können (Domino-Effekte), einschließlich, soweit verfügbar, Einzelheiten zu benachbarten Betrieben sowie zu anderen Betriebsstätten, Bereichen und Entwicklungen, von denen ein schwerer Unfall ausgehen könnte oder die das Risiko oder die Folgen eines schweren Unfalls und von Domino-Effekten vergrößern könnten.
 (3) Die Inhaberin oder der Inhaber eines Betriebs im Sinne des § 2 Abs. 2 hat der Behörde unverzüglich Folgendes mitzuteilen:
 - 1. die wesentliche Vergrößerung der Menge und die wesentliche Änderung der Beschaffenheit oder der physikalischen Form der vorhandenen gefährlichen Stoffe (Abs. 2 Z 4);
 - 2. die Änderung der Verfahren, bei denen gefährliche Stoffe eingesetzt werden;
 - 3. die Änderung des Betriebs oder einer technischen Anlage, aus der sich erhebliche Auswirkungen auf die Gefahren im Zusammenhang mit schweren Unfällen ergeben könnten und
-- 4. die Schließung technischer Anlagen.
+- 4. die Schließung technischer Anlagen;
+- 5. von Änderungen der Informationen gemäß Abs. 2 Z 1 und 2.
 (4) Nach einem schweren Unfall hat die Inhaberin oder der Inhaber eines Betriebs unverzüglich in der am besten geeigneten Weise
 - 1. alle erforderlichen Abhilfe- und Sofortmaßnahmen zu treffen, um die mittel- und langfristigen Unfallfolgen abzumildern;
 - 2. der Behörde die Umstände des Unfalls, die beteiligten gefährlichen Stoffe und deren Menge, die zur Beurteilung der Unfallfolgen für Mensch und Umwelt verfügbaren Daten sowie die eingeleiteten Sofortmaßnahmen mitzuteilen;
 - 3. die Behörde über die Schritte zu unterrichten, die vorgesehen sind, um die mittel- und langfristigen Unfallfolgen abzumildern und eine Wiederholung eines solchen Unfalls zu vermeiden;
 - 4. diese Informationen zu aktualisieren, wenn sich bei einer eingehenderen Untersuchung zusätzliche Fakten ergeben, die eine Änderung dieser Informationen oder der daraus gezogenen Folgerungen erfordern.
+(5) Die Betriebsinhaberin und der Betriebsinhaber hat die sich nach Durchführung einer Inspektion im Sinne des § 14a ergebenden erforderlichen Maßnahmen binnen angemessener Frist einzuleiten und umzusetzen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40007532","since":"2007-03-01"} -->
+<!-- {"label":"§ 14","id":"LBG40017905","since":"2016-04-23","amended_by":"LGBl. Nr. 25/2016"} -->
 
 **§ 14**
 **Sicherheitskonzept, Sicherheitsbericht und interner Notfallplan**
-(1) Die Inhaberin oder der Inhaber eines Betriebs gemäß § 2 Abs. 2 Z 1 hat nach Maßgabe einer Verordnung gemäß Abs. 9 ein Konzept zur Verhütung schwerer Unfälle (Sicherheitskonzept) auszuarbeiten, zu verwirklichen und zur Einsicht der Behörde bereitzuhalten. Die Verwirklichung des Sicherheitskonzepts und gegebenenfalls die Änderung des Sicherheitskonzepts sind nachzuweisen. Falls der Betrieb erst zu einem Zeitpunkt nach dessen Inbetriebnahme in den Anwendungsbereich dieses Abschnitts fällt, hat die Ausarbeitung, Verwirklichung und Bereithaltung des Sicherheitskonzepts spätestens innerhalb von drei Monaten nach diesem Zeitpunkt zu erfolgen.
-(2) Das Sicherheitskonzept hat aus einer Darstellung der Gesamtziele und allgemeinen Grundsätze der Betriebsinhaberin oder des Betriebsinhabers zur Verhütung und Begrenzung der Folgen schwerer Unfälle zu bestehen.
+(1) Die Inhaberin oder der Inhaber eines Betriebs gemäß § 2 Abs. 2 Z 1 hat nach Maßgabe einer Verordnung gemäß Abs. 9 ein Konzept zur Verhütung schwerer Unfälle (Sicherheitskonzept) auszuarbeiten, zu verwirklichen und zur Einsicht der Behörde bereitzuhalten. Die Verwirklichung des Sicherheitskonzepts und gegebenenfalls die Änderung des Sicherheitskonzepts sind nachzuweisen.
+(1a) Bei neuen Betrieben und Änderungen, die eine Änderung des Verzeichnisses gefährlicher Stoffe zur Folge haben, ist das Sicherheitskonzept spätestens drei Monate vor Inbetriebnahme des neuen oder geänderten Betriebs zu erstellen und zur Einsicht bereit zu halten. Falls der Betrieb erst zu einem Zeitpunkt nach dessen Inbetriebnahme in den Anwendungsbereich dieses Abschnitts fällt, hat die Ausarbeitung, Verwirklichung und Bereithaltung des Sicherheitskonzepts spätestens innerhalb von drei Monaten nach diesem Zeitpunkt zu erfolgen.
+(2) Das Sicherheitskonzept hat aus einer Darstellung der Gesamtziele und allgemeinen Grundsätze der Betriebsinhaberin oder des Betriebsinhabers zur Verhütung und Begrenzung der Folgen schwerer Unfälle zu bestehen. Es hat ein hohes Schutzniveau für die menschliche Gesundheit und die Umwelt zu gewährleisten und in angemessenem Verhältnis zu den Gefahren schwerer Unfälle zu stehen.
 (3) Die Inhaberin oder der Inhaber eines Betriebs im Sinne des § 2 Abs. 2 Z 2 ist nach Maßgabe einer Verordnung gemäß Abs. 9 verpflichtet, einen Sicherheitsbericht zu erstellen, in dem dargelegt wird, dass
 - 1. ein Konzept zur Verhütung schwerer Unfälle (Sicherheitskonzept im Sinne des Abs. 2) umgesetzt wurde und ein Sicherheitsmanagementsystem zu seiner Anwendung vorhanden ist,
 - 2. die Gefahren schwerer Unfälle ermittelt und alle erforderlichen Maßnahmen zur Verhütung derartiger Unfälle und zur Begrenzung der Folgen für Mensch und Umwelt ergriffen wurden,
@@ -341,11 +349,19 @@ Auf Feuerungsanlagen sind die Bestimmungen des Kapitel III und des Anhangs V der
 Weist die Inhaberin oder der Inhaber eines Betriebs gemäß § 2 Abs. 2 Z 2 nach, dass von bestimmten Stoffen oder technischen Anlagen keine Gefahr eines schweren Unfalls ausgehen kann, so müssen diese im Sicherheitsbericht nach Maßgabe einer Verordnung gemäß Abs. 9 nicht berücksichtigt werden. Auf Antrag des Betreibers hat die Behörde mit Bescheid über die Zulässigkeit dieser Einschränkung des Sicherheitsberichts abzusprechen.
 (4) Bei Neuerrichtung oder Änderung eines Betriebs gemäß § 2 Abs. 2 Z 2 ist der Behörde mit dem Genehmigungsantrag ein vorläufiger Sicherheitsbericht vorzulegen. Dieser hat jene Teile des Sicherheitsberichts zu umfassen, die die technische Grundkonzeption und Auslegung der Einrichtungen in Bezug auf die im Betrieb vorhandenen gefährlichen Stoffe und die damit verbundene Gefahrenermittlung und -bewertung betreffen. Der vollständige Sicherheitsbericht ist der Behörde binnen angemessener Frist vor Inbetriebnahme zu übermitteln. Die Behörde hat der Betriebsinhaberin oder dem Betriebsinhaber die Ergebnisse ihrer Prüfung des Sicherheitsberichts unverzüglich, jedenfalls vor Inbetriebnahme, mitzuteilen oder den Betrieb gemäß Abs. 9 zu untersagen. Falls der Betrieb erst zu einem Zeitpunkt nach dessen Inbetriebnahme in den Anwendungsbereich dieses Abschnitts fällt, ist dieser unverzüglich, spätestens jedoch innerhalb von drei Monaten nach diesem Zeitpunkt vorzulegen.
 (5) Bei einer Änderung des Betriebs, aus der sich erhebliche Auswirkungen für die Gefahren in Zusammenhang mit schweren Unfällen ergeben können, hat die Inhaberin oder der Inhaber eines Betriebs im Sinne des § 2 Abs. 2 Z 1 das Sicherheitskonzept (Abs. 2), die Betriebsinhaberin oder der Betriebsinhaber im Sinne des § 2 Abs. 2 Z 2 den Sicherheitsbericht (Abs. 3) zu überprüfen und erforderlichenfalls zu ändern. Die Inhaberin oder der Inhaber hat das Sicherheitskonzept oder den Sicherheitsbericht zu überprüfen und zu aktualisieren, wenn geänderte Umstände oder neue sicherheitstechnische Kenntnisse dies erfordern, mindestens jedoch alle fünf Jahre.
-(6) Betriebsinhaberinnen oder Betriebsinhaber haben nach Anhörung des Betriebsrates oder, wenn ein solcher nicht besteht, der Beschäftigten einschließlich des relevanten langfristig beschäftigten Personals von Subunternehmern, einen internen Notfallplan nach Maßgabe einer Verordnung gemäß Abs. 9 für Maßnahmen innerhalb des Betriebs zu erstellen. Dieser interne Notfallplan ist der Behörde vorzulegen. Der interne Notfallplan ist spätestens alle drei Jahre im Hinblick auf Veränderungen im Betrieb und in den Notdiensten sowie auf neue Erkenntnisse und Erfahrungen zu aktualisieren. Falls der Betrieb erst zu einem Zeitpunkt nach dessen Inbetriebnahme in den Anwendungsbereich dieses Abschnitts fällt, ist dieser unverzüglich, spätestens jedoch innerhalb von drei Monaten nach diesem Zeitpunkt vorzulegen.
-(7) Zwischen benachbarten Betrieben im Sinne des § 2 Abs. 2, bei denen auf Grund ihres Standortes und ihrer Nähe zueinander eine erhöhte Wahrscheinlichkeit schwerer Unfälle besteht oder diese Unfälle besonders folgenschwer sein können, hat ein Austausch zweckdienlicher Informationen stattzufinden, die für das Sicherheitskonzept (bei Betrieben im Sinne des § 2 Abs. 2 Z 1) oder für den Sicherheitsbericht und den internen Notfallplan (bei Betrieben im Sinne des § 2 Abs. 2 Z 2) von Bedeutung sind und eine Zusammenarbeit betreffend die Unterrichtung der Öffentlichkeit sowie die Übermittlung von Angaben an die zuständige Behörde im Hinblick auf die Erstellung externer Notfallpläne entsprechend den Vorschriften des Katastrophenhilfegesetzes, LGBl. Nr. 5/1986, in der jeweils geltenden Fassung, zu erfolgen.
+(6) Betriebsinhaberinnen oder Betriebsinhaber haben nach Anhörung des Betriebsrates oder, wenn ein solcher nicht besteht, der Beschäftigten einschließlich des relevanten langfristig beschäftigten Personals von Subunternehmern, einen internen Notfallplan nach Maßgabe einer Verordnung gemäß Abs. 9 für Maßnahmen innerhalb des Betriebs zu erstellen. Dieser interne Notfallplan ist der Behörde spätestens drei Monate vor Inbetriebnahme eines neuen Betriebs oder vor Änderungen, die eine Änderung des Verzeichnisses gefährlicher Stoffe zur Folge haben, vorzulegen. Der interne Notfallplan ist spätestens alle drei Jahre im Hinblick auf Veränderungen im Betrieb und in den Notdiensten sowie auf neue Erkenntnisse und Erfahrungen zu aktualisieren. Falls der Betrieb erst zu einem Zeitpunkt nach dessen Inbetriebnahme in den Anwendungsbereich dieses Abschnitts fällt, ist dieser unverzüglich, spätestens jedoch innerhalb von drei Monaten nach diesem Zeitpunkt vorzulegen.
+(6a) Interne Notfallpläne haben, ungeachtet des Abs. 9 mindestens folgende Angaben zu enthalten:
+- 1. Namen oder betriebliche Stellung der Personen, die zur Einleitung von Notfallmaßnahmen ermächtigt sind, sowie der Person, die für die Durchführung und Koordinierung der Abhilfemaßnahmen auf dem Betriebsgelände verantwortlich ist;
+- 2. Namen oder betriebliche Stellung der Person, die für die Verbindung zu der für den externen Notfallplan zuständigen Behörde verantwortlich ist;
+- 3. für vorhersehbare Umstände oder Vorfälle, die für das Eintreten eines schweren Unfalls ausschlaggebend sein können, in jedem Einzelfall eine Beschreibung der Maßnahmen, die zur Kontrolle dieser Umstände oder dieser Vorfälle sowie zur Begrenzung der Folgen zu treffen sind, einschließlich einer Beschreibung der zur Verfügung stehenden Sicherheitsausrüstungen und Einsatzmittel;
+- 4. Vorkehrungen zur Begrenzung der Risiken für Personen auf dem Betriebsgelände, einschließlich Angaben über die Art der Alarmierung sowie das von den Personen bei Alarm erwartete Verhalten;
+- 5. Vorkehrungen für die frühzeitige Meldung des Unfalls an die für die Durchführung des externen Notfallplans zuständige Behörde, Art der Informationen, die bei der ersten Meldung mitzuteilen sind, sowie Vorkehrungen zur Übermittlung von detaillierteren Informationen, sobald diese verfügbar sind;
+- 6. wenn erforderlich Vorkehrungen zur Ausbildung des Personals in den Aufgaben, deren Wahrnehmung von ihm erwartet wird, sowie gegebenenfalls Koordinierung dieser Ausbildung mit externen Notfall- und Rettungsdiensten;
+- 7. Vorkehrungen zur Unterstützung von Abhilfemaßnahmen außerhalb des Betriebsgeländes.
+(7) Zwischen benachbarten Betrieben im Sinne des § 2 Abs. 2, bei denen auf Grund ihres Standortes und ihrer Nähe zueinander eine erhöhte Wahrscheinlichkeit schwerer Unfälle besteht oder diese Unfälle besonders folgenschwer sein können, hat ein Austausch zweckdienlicher Informationen stattzufinden, die für das Sicherheitskonzept (bei Betrieben im Sinne des § 2 Abs. 2 Z 1) oder für den Sicherheitsbericht und den internen Notfallplan (bei Betrieben im Sinne des § 2 Abs. 2 Z 2) von Bedeutung sind und eine Zusammenarbeit betreffend die Unterrichtung der Öffentlichkeit sowie die Übermittlung von Angaben an die zuständige Behörde im Hinblick auf die Erstellung externer Notfallpläne entsprechend den Vorschriften des Katastrophenhilfegesetzes, LGBl. Nr. 5/1986, in der jeweils geltenden Fassung, zu erfolgen. Sofern die Behörde in diesem Zusammenhang über Informationen verfügt, welche über die Angaben gemäß § 13 Abs. 2 hinausgehen, hat sie diese Informationen den betroffenen Betriebsinhaberinnen und Betriebsinhabern zur Verfügung zu stellen.
 (8) Nach Maßgabe einer Verordnung (Abs. 9) hat die Betreiberin oder der Betreiber einer Anlage gemäß § 2 Abs. 2 Z 2
 - 1. die von einem schweren Unfall einer Anlage möglicherweise betroffenen Personen und die möglicherweise betroffenen Einrichtungen mit Publikumsverkehr, insbesondere Schulen und Krankenhäuser über die Gefahren, die Sicherheitsmaßnahmen und das richtige Verhalten im Fall eines schweren Unfalls längstens alle fünf Jahre zu informieren; diese Informationen sind alle drei Jahre zu überprüfen, erforderlichenfalls zu aktualisieren und der Öffentlichkeit ständig zugänglich zu machen; diese Informationspflicht umfasst auch Personen außerhalb des Bundesgebietes im Falle möglicher grenzüberschreitender Auswirkungen eines schweren Unfalls;
-- 2. der Öffentlichkeit den Sicherheitsbericht und das für eine Anlage im Sinne des § 2 Abs. 2 Z 2 zu erstellende Verzeichnis der gefährlichen Stoffe zugänglich zu machen;
+- 2. der Öffentlichkeit den auf dem aktuellen Stand gehaltenen Sicherheitsbericht und das für eine Anlage im Sinne des § 2 Abs. 2 Z 2 zu erstellende, auf dem aktuellen Stand gehaltene, Verzeichnis der gefährlichen Stoffe zugänglich zu machen;
 Geschäfts- und Betriebsgeheimnisse enthaltende Teile dürfen ausgenommen werden.
 (9) Die Landesregierung kann mit Verordnung nähere Bestimmungen über Inhalt und Form von
 - 1. Sicherheitskonzepten (Abs. 2),
@@ -354,12 +370,34 @@ Geschäfts- und Betriebsgeheimnisse enthaltende Teile dürfen ausgenommen werden
 - 4. Informationen gemäß Abs. 8
 erlassen.
 
+## § 14a
+<!-- {"label":"§ 14a","id":"LBG40017914","since":"2016-04-23","amended_by":"LGBl. Nr. 25/2016"} -->
+
+**§ 14a**
+**Inspektionen**
+(1) Die Landesregierung hat einen Inspektionsplan zu erstellen, der alle in den Anwendungsbereich dieses Abschnitts fallenden Anlagen enthält. Der Inspektionsplan ist regelmäßig zu überprüfen und gegebenenfalls zu aktualisieren.
+(2) Der Inspektionsplan hat zu umfassen:
+- 1. eine allgemeine Beurteilung einschlägiger Sicherheitsfragen;
+- 2. ein Verzeichnis der in den Geltungsbereich des Plans fallenden Anlagen, wobei jene Anlagen gesondert zu kennzeichnen sind, welche mögliche Domino-Effekte erwarten lassen oder in denen besondere externe Risiken oder Gefahrenquellen das Risiko eines schweren Unfalls erhöhen oder die Folgen eines solchen Unfalls verschlimmern können;
+- 3. Verfahren für Routineinspektionen gemäß Abs. 3;
+- 4. Verfahren für nichtroutinemäßige Inspektionen gemäß Abs. 5;
+- 5. gegebenenfalls Bestimmungen für die Zusammenarbeit zwischen verschiedenen Inspektionsbehörden.
+(3) Auf Grundlage des Inspektionsplans hat die Behörde regelmäßig Programme für routinemäßige Inspektionen zu erstellen, in denen auch die Häufigkeit der Vor-Ort-Besichtigungen für die verschiedenen Arten von Anlagen angegeben ist. Der Zeitraum zwischen zwei Vor-Ort-Besichtigungen hat sich nach einer systematischen Beurteilung der mit der Anlage verbundenen Gefahren schwerer Unfälle zu richten und darf ein Jahr bei Anlagen gemäß § 2 Abs. 2 Z 2 und drei Jahre bei Anlagen gemäß § 2 Abs. 2 Z 1 nicht überschreiten. Wird bei einer Inspektion festgestellt, dass eine Anlage in schwerwiegender Weise gegen den Bewilligungskonsens verstößt, so hat innerhalb der nächsten sechs Monate nach dieser Inspektion eine zusätzliche Vor-Ort-Besichtigung zu erfolgen.
+(4) Das Inspektionsprogramm muss für die Überprüfung der betriebstechnischen, organisatorischen und managementspezifischen Systeme des jeweiligen Betriebs geeignet sein, und zwar insbesondere dahingehend, ob
+- 1. die Betriebsinhaberin und der Betriebsinhaber im Zusammenhang mit den betriebsspezifischen Tätigkeiten die zur Verhütung schwerer Unfälle erforderlichen Maßnahmen ergriffen hat,
+- 2. die Betriebsinhaberin und der Betriebsinhaber angemessene Mittel zur Begrenzung der Folgen schwerer Unfälle vorgesehen hat,
+- 3. die im Sicherheitsbericht oder in anderen Berichten enthaltenen Angaben und Informationen die Gegebenheiten in dem Betrieb wiedergeben und
+- 4. bei Betrieben im Sinne des § 2 Abs. 2 Z 2 die in einer Verordnung nach § 14 Abs. 9 genannten Informationen der Öffentlichkeit zugänglich gemacht worden sind.
+(5) Nicht routinemäßige Inspektionen sind ehestmöglich durchzuführen, um schwerwiegende Beschwerden, ernste Unfälle, Zwischenfälle und die Nichteinhaltung von Vorschriften zu untersuchen.
+(6) Im Rahmen einer solchen Überprüfung dürfen Betriebsangehörige über ihre den angewendeten Sicherheitsmanagementsystemen dienenden Tätigkeiten als Auskunftspersonen befragt und Kontrollen des Bestandes an gefährlichen Stoffen vorgenommen werden.
+(7) Nach jeder Vor-Ort-Besichtigung hat die Behörde einen Bericht mit den relevanten Feststellungen bezüglich der Einhaltung des Bewilligungskonsenses durch die betreffende Anlage und Schlussfolgerungen zur etwaigen Notwendigkeit weiterer Maßnahmen zu erstellen. Der Bericht ist der betreffenden Betriebsinhaberin und dem betreffenden Betriebsinhaber der Anlage binnen vier Monaten nach der Vor-Ort-Besichtigung zu übermitteln. Gleichzeitig mit der Übermittlung des Berichts ist eine angemessene Frist zu setzen, innerhalb derer die Betriebsinhaberin und der Betriebsinhaber die weiteren Maßnahmen umzusetzen hat.
+
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40007533","since":"2007-03-01"} -->
+<!-- {"label":"§ 15","id":"LBG40017906","since":"2016-04-23","amended_by":"LGBl. Nr. 25/2016"} -->
 
 **§ 15**
 **Pflichten der Behörde**
-(1) Die Behörde hat der beim Bundesminister für Wirtschaft und Arbeit eingerichteten zentralen Meldestelle für schwere Unfälle folgende Daten zur Verfügung zu stellen:
+(1) Die Behörde hat dem Bundesminister für Wissenschaft, Forschung und Wirtschaft folgende Daten zur Verfügung zu stellen:
 - 1. eine Liste der nach § 13 Abs. 2 gemeldeten Betriebe;
 - 2. nach einem schweren Unfall:
   - a) Datum, Uhrzeit und Ort des Unfalls;
@@ -367,13 +405,8 @@ erlassen.
   - c) Kurzbeschreibung der Umstände sowie Angabe der beteiligten gefährlichen Stoffe und der unmittelbaren Folgen für Mensch und Umwelt;
   - d) Kurzbeschreibung der getroffenen Sofortmaßnahmen und der zur Vermeidung einer Wiederholung eines solchen Unfalls unmittelbar notwendigen Sicherheitsvorkehrungen;
 - 3. eine Ausfertigung eines allfälligen Bescheides gemäß § 14 Abs. 3 letzter Satz.
-(2) Die im Abs. 1 Z 2 genannten Angaben sind erforderlichenfalls nach Durchführung einer Inspektion zu ergänzen und der zentralen Meldestelle zu übermitteln.
-(3) Die Behörde hat für jeden unter diesen Abschnitt fallenden Betrieb ein Inspektionsprogramm (ein der Art des Betriebs angemessenes System von Inspektionen oder sonstigen Kontrollmaßnahmen) zu erstellen und auf der Grundlage dieses Inspektionsprogramms die Einhaltung der Pflichten der Betriebsinhaberin oder des Betriebsinhabers planmäßig und systematisch zu überwachen. Das Inspektionsprogramm muss für die Überprüfung der betriebstechnischen, organisatorischen und managementspezifischen Systeme des jeweiligen Betriebs geeignet sein, und zwar insbesondere dahingehend, ob
-- 1. die Betriebsinhaberin oder der Betriebsinhaber im Zusammenhang mit den betriebsspezifischen Tätigkeiten die zur Verhütung schwerer Unfälle erforderlichen Maßnahmen ergriffen hat,
-- 2. die Betriebsinhaberin oder der Betriebsinhaber angemessene Mittel zur Begrenzung der Folgen schwerer Unfälle vorgesehen hat,
-- 3. die im Sicherheitsbericht oder in anderen Berichten enthaltenen Angaben und Informationen die Gegebenheiten in dem Betrieb wiedergeben und
-- 4. bei Betrieben im Sinne des § 2 Abs. 2 Z 2 die in einer Verordnung nach § 14 Abs. 9 genannten Informationen der Öffentlichkeit zugänglich gemacht worden sind.
-Im Rahmen einer solchen Überprüfung dürfen Betriebsangehörige über ihre den angewendeten Sicherheitsmanagementsystemen dienenden Tätigkeiten als Auskunftspersonen befragt und Kontrollen des Bestandes an gefährlichen Stoffen vorgenommen werden. Betriebe im Sinne des § 2 Abs. 2 Z 2 sind längsten alle zwölf Monate zu überprüfen, die Fristen für die Überprüfung der Betriebe im Sinne des § 2 Abs. 2 Z 1 sind im jeweiligen Inspektionsprogramm festzulegen. Über jede Überprüfung ist eine Niederschrift zu verfassen.
+(2) Die im Abs. 1 Z 2 genannten Angaben sind erforderlichenfalls nach Durchführung einer Inspektion gemäß § 14a zu ergänzen und der zentralen Meldestelle zu übermitteln.
+(3) (Anm.: entfallen mit LGBl. Nr. 25/2016)
 (4) Die Behörde hat die Inbetriebnahme oder das Weiterführen des Betriebs ganz oder teilweise zu untersagen, wenn die von der Betriebsinhaberin oder vom Betriebsinhaber getroffenen Maßnahmen zur Verhütung schwerer Unfälle oder zur Begrenzung von Unfallfolgen nach dem Stand der Technik eindeutig unzureichend sind. Gleiches gilt, wenn die Betriebsinhaberin oder der Betriebsinhaber die nach diesem Abschnitt erforderlichen Mitteilungen, Berichte oder sonstigen Informationen nicht fristgerecht übermittelt und deshalb eine Beurteilung des Betriebs nach dem Stand der Technik nicht gewährleistet ist. Die Untersagung ist aufzuheben, wenn die Voraussetzungen nicht mehr vorliegen.
 (5) Die Behörde hat die internen Notfallpläne den für den Katastrophenschutz zuständigen Behörden zur Verfügung zu stellen.
 (6) Die Behörde hat
@@ -430,20 +463,19 @@ Umweltinformationen sind sämtliche Informationen in schriftlicher, visueller, a
 - 5. den Verbrauch der natürlichen Ressourcen Wasser, Luft oder Boden in aggregierter oder statistisch dargestellter Form.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40007537","since":"2007-03-01"} -->
+<!-- {"label":"§ 19","id":"LBG40017907","since":"2016-04-23","amended_by":"LGBl. Nr. 25/2016"} -->
 
 **§ 19**
 **Mitteilungspflicht**
-(1) Das Begehren auf Mitteilung von Umweltinformationen kann schriftlich - oder soweit es der Natur der Sache nach tunlich erscheint - mündlich gestellt werden. Dies kann in jeder technischen Form geschehen, die die informationspflichtige Stelle zu empfangen in der Lage ist. Geht aus einem angebrachten Begehren der Inhalt oder der Umfang der gewünschten Mitteilung nicht ausreichend klar hervor, ist der oder dem Informationssuchenden innerhalb einer zwei Wochen nicht übersteigenden Frist eine schriftliche Präzisierung des Ansuchens aufzutragen. Die oder der Informationssuchende ist dabei zu unterstützen.
+(1) Das Begehren auf Mitteilung von Umweltinformationen kann schriftlich - oder soweit es der Natur der Sache nach tunlich erscheint - mündlich gestellt werden. Dies kann in jeder technischen Form geschehen, die die informationspflichtige Stelle zu empfangen in der Lage ist. Geht aus einem angebrachten Begehren der Inhalt oder der Umfang der gewünschten Mitteilung nicht ausreichend klar hervor, ist der oder dem Informationssuchenden innerhalb einer zwei Wochen nicht übersteigenden Frist eine schriftliche Präzisierung des Ansuchens aufzutragen. Die oder der Informationssuchende ist dabei zu unterstützen. Bei Entsprechung dieses Präzisierungsauftrags gilt das Begehren als an dem Tag des Einlangens des präzisierten Ansuchens bei der informationspflichtigen Stelle eingebracht.
 (2) Wird das Begehren an eine informationspflichtige Stelle gerichtet, die nicht über die Umweltinformationen verfügt, so hat sie es - falls ihr bekannt ist, dass eine andere informationspflichtige Stelle über die Informationen verfügt - möglichst rasch an diese weiterzuleiten oder die Informationssuchende oder den Informationssuchenden auf andere ihr bekannte informationspflichtige Stellen hinzuweisen, die über diese Informationen verfügen könnten, sofern dies sachlich geboten ist oder im Interesse der oder des Informationssuchenden liegt. Die oder der Informationssuchende ist von der Weiterleitung ihres oder seines Begehrens jedenfalls zu verständigen.
 (3) Die informationspflichtigen Stellen haben Umweltinformationen unter Bedachtnahme auf die Mitteilungsschranken und Ablehnungsgründe (§ 20) sowie in möglichst aktueller, exakter, vergleichbarer und allgemein verständlicher Form mitzuteilen. Auf Antrag teilen die informationspflichtigen Stellen der oder dem Informationssuchenden mit, wo - sofern verfügbar - Informationen über die zur Erhebung der Informationen bezüglich Anfragen gemäß § 16 Z 2 angewandten Messverfahren, einschließlich der Verfahren zur Analyse, Probenahme und Vorbehandlung der Proben, gefunden werden können oder weisen auf ein angewandtes standardisiertes Verfahren hin.
 (4) Die begehrte Mitteilung ist in jener Form zu erteilen, die im Einzelfall von der oder dem Informationssuchenden verlangt wird oder in einer anderen Form, wenn dies zweckmäßig ist, wobei der elektronischen Datenübermittlung, nach Maßgabe vorhandener Mittel, der Vorzug zu geben ist. Insbesondere kann die oder der Informationssuchende auf andere, öffentlich verfügbare Informationen (§ 23), die in einer anderen Form oder einem anderen Format vorliegen, verwiesen werden, sofern diese der oder dem Informationssuchenden leicht zugänglich sind und dadurch der freie Zugang zu den bei den informationspflichtigen Stellen vorhandenen oder für diese bereitgehaltenen Umweltinformationen gewährleistet ist. Die Gründe für die Wahl eines anderen Formates oder einer anderen Form sind anzugeben und der oder dem Informationssuchenden so bald wie möglich, spätestens jedoch innerhalb eines Monats nach Eingang des Antrags bei der informationspflichtigen Stelle mitzuteilen.
 (5) Der Zugang zu öffentlichen Verzeichnissen oder Listen und die Einsichtnahme in die beantragten Umweltinformationen an Ort und Stelle sind unentgeltlich. Kaufpreise oder Schutzgebühren für Publikationen bleiben davon unberührt. Für die Bereitstellung von Umweltinformationen kann die Landesregierung mit Verordnung Kostenersätze festlegen. Kaufpreise, Schutzgebühren und Kostenersätze für die Mitteilung dürfen eine angemessene Höhe nicht überschreiten.
 (6) Dem Begehren ist ohne unnötigen Aufschub unter Berücksichtigung etwaiger von der oder dem Informationssuchenden angegebener Termine, spätestens aber innerhalb eines Monats zu entsprechen. Kann diese Frist auf Grund des Umfangs oder der Komplexität der begehrten Informationen nicht eingehalten werden, besteht die Möglichkeit, diese Frist auf bis zu zwei Monate zu erstrecken. In diesem Fall ist die oder der Informationssuchende von der Verlängerung der Frist unter Angabe von Gründen so bald wie möglich, spätestens jedoch vor Ablauf der einmonatigen Frist zu verständigen.
-(7) Wird dem Begehren nicht entsprochen, ist dies in der Verständigung zu begründen und die oder der Informationssuchende über das Rechtsschutzverfahren (§ 22) zu unterrichten.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40007538","since":"2007-03-01"} -->
+<!-- {"label":"§ 20","id":"LBG40017908","since":"2016-04-23","amended_by":"LGBl. Nr. 25/2016"} -->
 
 **§ 20**
 **Mitteilungsschranken und Ablehnungsgründe**
@@ -453,9 +485,9 @@ Umweltinformationen sind sämtliche Informationen in schriftlicher, visueller, a
 - 3. das Informationsbegehren zu allgemein geblieben ist;
 - 4. das Informationsbegehren Material, das gerade vervollständigt wird, noch nicht abgeschlossene Schriftstücke oder noch nicht aufbereitete Daten betrifft.
 (2) Andere als die in § 18 Abs. 2 genannten Umweltinformationen sind unbeschadet der Mitteilungsschranken des Abs. 1 mitzuteilen, sofern ihre Bekanntgabe keine negativen Auswirkungen hätte auf:
-- 1. die Aufrechterhaltung der öffentlichen Sicherheit oder die umfassende Landesverteidigung;
+- 1. internationale Beziehungen, die Aufrechterhaltung der öffentlichen Sicherheit oder die umfassende Landesverteidigung;
 - 2. den Schutz von Umweltbereichen, auf die sich die Informationen beziehen;
-- 3. die Vertraulichkeit personenbezogener Daten, sofern ein schutzwürdiges Interesse an der Geheimhaltung im Sinne des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, zuletzt geändert durch das Gesetz BGBl. I Nr. 13/2005, besteht;
+- 3. die Vertraulichkeit personenbezogener Daten, sofern ein schutzwürdiges Interesse an der Geheimhaltung im Sinne des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, in der Fassung BGBl. I Nr. 132/2015, besteht;
 - 4. Geschäfts- oder Betriebsgeheimnisse, sofern diese durch innerstaatliches oder gemeinschaftliches Recht geschützt sind, um berechtigte wirtschaftliche Interessen, einschließlich des öffentlichen Interesses an der Wahrung der Geheimhaltung von statistischen Daten und des Steuergeheimnisses, nach Maßgabe des § 21 zu schützen;
 - 5. Rechte an geistigem Eigentum;
 - 6. die Vertraulichkeit der Beratungen von informationspflichtigen Stellen, sofern eine derartige Vertraulichkeit gesetzlich vorgesehen ist;
@@ -475,11 +507,11 @@ Umweltinformationen sind sämtliche Informationen in schriftlicher, visueller, a
 (2) Hat sich die oder der Betroffene gegen eine Mitteilung ausgesprochen und werden die begehrten Informationen nach Prüfung der Begründung des Geheimhaltungsinteresses und Vornahme der Interessenabwägung gemäß § 20 Abs. 2, 3 und 4 mitgeteilt, so ist die oder der Betroffene von der Mitteilung an die oder den Informationssuchenden schriftlich zu verständigen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40015613","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 22","id":"LBG40017909","since":"2016-04-23","amended_by":"LGBl. Nr. 25/2016"} -->
 
 **§ 22**
 **Rechtsschutz**
-(1) Werden die verlangten Umweltinformationen nicht oder nicht im begehrten Umfang mitgeteilt, so ist auf Antrag der oder des Informationssuchenden darüber ein Bescheid zu erlassen. Über gleichgerichtete Anträge kann unter einem abgesprochen werden. Zuständig zur Erlassung des Bescheides ist
+(1) Werden die verlangten Umweltinformationen nicht oder nicht im begehrten Umfang mitgeteilt, so ist hierüber ohne unnötigen Aufschub, spätestens aber zwei Monate nach Einlangen des Informationsbegehrens, ein Bescheid zu erlassen. Über gleichgerichtete Anträge kann unter einem abgesprochen werden. Zuständig zur Erlassung des Bescheides ist
 - 1. wenn die zur Mitteilung zuständige Stelle ein Gemeindeorgan oder eine natürliche oder juristische Person des Privatrechts ist, die der Kontrolle der Gemeinde unterliegt, die Bürgermeisterin oder der Bürgermeister,
 - 2. wenn die zur Mitteilung zuständige Stelle ein Organ eines Gemeindeverbandes oder eine natürliche oder juristische Person des Privatrechts ist, die der Kontrolle des Gemeindeverbandes unterliegt, die Obfrau oder der Obmann des Verbandes,
 - 3. wenn die zur Mitteilung zuständige Stelle ein Organ eines sonstigen Selbstverwaltungskörpers oder eine natürliche oder juristische Person des Privatrechts ist, die der Kontrolle des Selbstverwaltungskörpers unterliegt, das jeweils zur Vertretung nach außen berufene Organ,
@@ -552,7 +584,7 @@ Die Umweltinformationen nach diesem Landesgesetz sind soweit im eigenen Wirkungs
 (3) Die Inhaberin oder der Inhaber einer Anlage im Sinne des § 3 Abs. 2 Z 3 oder eines Betriebs im Sinne des § 3 Abs. 3 Z 1 hat der Behörde unverzüglich alle Störungen und Unfälle mit erheblichen Umweltauswirkungen zu melden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG40016352","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
+<!-- {"label":"§ 29","id":"LBG40017910","since":"2016-04-23","amended_by":"LGBl. Nr. 25/2016"} -->
 
 **§ 29**
 **Strafbestimmungen**
@@ -566,6 +598,7 @@ Die Umweltinformationen nach diesem Landesgesetz sind soweit im eigenen Wirkungs
 - 7. entgegen § 13 Abs. 1 nicht alle nach dem Stand der Technik notwendigen Maßnahmen ergreift, um schwere Unfälle zu verhüten und deren Folgen für Mensch und Umwelt zu begrenzen;
 - 8. entgegen § 13 Abs. 2 der Behörde nicht fristgerecht Mitteilung macht;
 - 9. entgegen § 13 Abs. 3 Mitteilungen an die Behörde unterlässt oder diese nicht aktualisiert;
+- 9a. entgegen § 13 Abs. 5 die Umsetzung der im Rahmen der Inspektionen vorgeschriebenen weiteren Maßnahmen unterlässt;
 - 10. entgegen § 14 Abs. 1 kein Konzept zur Verhütung schwerer Unfälle ausarbeitet, verwirklicht und zur Einsicht der Behörde bereithält oder ein solches bei Änderungen des Betriebs nicht überprüft und erforderlichenfalls aktualisiert;
 - 11. entgegen § 14 Abs. 3 und 4 keinen Sicherheitsbericht erstellt und vorlegt, einen solchen entgegen § 14 Abs. 4 der Behörde nicht binnen angemessener Frist übermittelt oder entgegen § 14 Abs. 5 nicht überprüft oder aktualisiert;
 - 12. entgegen § 14 Abs. 6 keinen internen Notfallplan erstellt oder einen solchen nicht aktualisiert;
@@ -601,13 +634,13 @@ Die Umweltinformationen nach diesem Landesgesetz sind soweit im eigenen Wirkungs
 (6) Bis zum Inkrafttreten einer Verordnung auf Grund des § 14 Abs. 9 Z 2 hat der Sicherheitsbericht (§ 14 Abs. 3) aus einem Sicherheitskonzept im Sinne des § 14 Abs. 2 sowie einer Beschreibung der wichtigsten Tätigkeiten und Produktionen, der sicherheitsrelevanten Betriebsteile, der Ursachen möglicher schwerer Unfälle sowie der Voraussetzungen, unter denen ein schwerer Unfall eintreten kann, sowie der zur Verhütung eines schweren Unfalls vorgesehenen Maßnahmen zu bestehen. Diese Unterlagen hat die Inhaberin oder der Inhaber eines vom ersten Satz erfassten Betriebs gemäß § 2 Abs. 2 Z 2 innerhalb eines Jahres nach Inkrafttreten der Verordnung auf Grund des § 14 Abs. 9 Z 2 um jene Angaben zu ergänzen, die nach dieser Verordnung für den Sicherheitsbericht notwendig sind, aber von der Darstellung im Sinne des ersten Satzes nicht erfasst sind.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40016355","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
+<!-- {"label":"§ 32","id":"LBG40017911","since":"2016-04-23","amended_by":"LGBl. Nr. 25/2016"} -->
 
 **§ 32**
 **Umsetzungshinweise**
 Durch dieses Gesetz werden folgende Richtlinien der Europäischen Gemeinschaften umgesetzt:
 - 1. Richtlinie 2010/75/EU über Industrieemissionen, ABl. Nr. L 334 vom 17.12.2010 S. 17;
-- 2. Richtlinie 1996/82/EG zur Beherrschung der Gefahren bei schweren Unfällen mit gefährlichen Stoffen, ABl. Nr. L 010 vom 14. 01. 1997 S. 13, in der Fassung der Richtlinie 2012/18/EU, ABl. Nr. L 197 vom 27.07.2012;
+- 2. Richtlinie 2012/18/EU zur Beherrschung der Gefahren schwerer Unfälle mit gefährlichen Stoffen, zur Änderung und anschließenden Aufhebung der Richtlinie 96/82/EG, ABl. Nr. L 197 vom 24.07.2012 S. 1;
 - 3. Richtlinie 2003/35/EG über die Beteiligung der Öffentlichkeit bei der Ausarbeitung bestimmter umweltbezogener Pläne und Programme und zur Änderung der Richtlinien 85/337/EWG und 96/61/EG des Rates in Bezug auf die Öffentlichkeitsbeteiligung und den Zugang zu Gerichten, ABl. Nr. L 156 vom 25. 06. 2003 S. 17, zuletzt geändert durch die Verordnung (EG) Nr. 166/2006 vom 18. 01. 2006, ABl. Nr. L 033 vom 04. 02. 2006 S. 1;
 - 4. Richtlinie 2003/87/EG über ein System für den Handel mit Treibhausgasemissionszertifikaten in der Gemeinschaft und zur Änderung der Richtlinie 96/61/EG des Rates, ABl. Nr. L 275 vom 25. 10. 2003 S. 32, zuletzt geändert durch die Verordnung (EG) Nr. 166/2006 vom 18. 01. 2006, ABl. Nr. L 033 vom 04. 02. 2006 S. 1;
 - 5. Richtlinie 2002/49/EG über die Bewertung und Bekämpfung von Umgebungslärm, ABl. Nr. L 189 vom 18. 07. 2002 S. 12;
@@ -617,7 +650,7 @@ Durch dieses Gesetz werden folgende Richtlinien der Europäischen Gemeinschaften
 S. 26.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40016356","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
+<!-- {"label":"§ 33","id":"LBG40017912","since":"2016-04-23","amended_by":"LGBl. Nr. 25/2016"} -->
 
 **§ 33**
 **Inkrafttreten, Außerkrafttreten**
@@ -627,6 +660,7 @@ S. 26.
 - 2. Gesetz über den Zugang zu Informationen über die Umwelt (Burgenländisches Umweltinformationsgesetz 2001 - Bgld. UIG - 2001), LGBl. Nr. 30.
 (3) § 22 Abs. 2 und 3, § 28 Abs. 1 und § 29 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 22 Abs. 4 bis 6 sowie § 27 Abs. 4.
 (4) Das Inhaltsverzeichnis, §§ 2, 2a, 3 Abs. 1 und 2, § 4 Abs. 2, § 7 Abs. 1, 2 und 3, § 8 Abs. 2a, 2b und 4, §§ 8a, 9 Abs. 10, §§ 9a, 9b, 12 Abs. 2 bis 4, § 27 Abs. 1, § 29 Abs. 1, § 30 Abs. 1 und 4 bis 6, §§ 31, 32, die Überschrift zu § 33, § 33 Abs. 2 sowie die Anhänge 1, 2 und 3 in der Fassung des Gesetzes LGBl. Nr. 41/2014 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen § 2 Abs. 5 und § 3 Abs. 2 Z 4.
+(5) Der Kurztitel, das Inhaltsverzeichnis, § 3 Abs. 3, die Überschrift zum 3. Abschnitt, § 13 Abs. 2, 3 und 5, § 14 Abs. 1 und 1a, 2, 6, 6a, 7 und 8, §§ 14a, 15 Abs. 1 und 2, § 19 Abs. 1, § 20 Abs. 2 Z 1 und 3, § 22 Abs. 1, § 29 Abs. 1, § 32 Z 2 sowie Anhang 2 in der Fassung des Gesetzes LGBl. Nr. 25/2016 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen § 15 Abs. 3 und § 19 Abs. 7.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40016357","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
@@ -663,126 +697,166 @@ S. 26.
 - 13. Stoffe die in Anhang X der Richtlinie 2000/60/EG aufgeführt sind
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"LBG40016358","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
+<!-- {"label":"Anl. 2","id":"LBG40017913","since":"2016-04-23","amended_by":"LGBl. Nr. 25/2016"} -->
 
 **Anhang 2**
-**Stoffliste zum 3. Abschnitt**
-**Einleitung**
-- 1. Die für die Anwendung des 3. Abschnitts dieses Landesgesetzes zu berücksichtigenden Mengen sind Höchstmengen, die nach den technischen Möglichkeiten eines Betriebs vorhanden sein können; die in Teil 1 und 2 genannten Mengen gelten pro Betrieb. Mengen bis zu 2 % der jeweiligen Mengenschwelle können unbeschadet des § 12 Abs. 3 unberücksichtigt bleiben, wenn sie auf Grund ihrer Verwahrung oder des Abstandes zu anderen Betriebsteilen nicht als Auslöser eines schweren Unfalls in Frage kommen.
-- 2. Ein Betrieb fällt unter die Bestimmungen dieses Abschnitts, wenn
-  - a) eine Mengenschwelle nach Teil 1 überschritten wird;
-  - b) eine Mengenschwelle nach Teil 2 überschritten wird;
-  - c) eine in Teil 1 genannte die Mengenschwelle nicht erreicht wird, jedoch im Betrieb Stoffe und Zubereitungen der gleichen Kategorie nach Teil 2 vorhanden sind und sich nach der Additionsregel (Z 3) eine Mengenschwellenüberschreitung ergibt;
-  - d) eine in Teil 2 genannte Mengenschwelle nicht erreicht wird, jedoch im Betrieb Stoffe und Zubereitungen nach Z 1, 2 jeweils unterhalb der Mengenschwellen von Teil 2 vorhanden sind und sich für diese gemeinsam nach der Additionsregel (Z 3) eine Mengenschwellenüberschreitung ergibt;
-  - e) eine in Teil 2 genannte Mengenschwelle nicht erreicht wird, jedoch im Betrieb Stoffe und Zubereitungen nach Z 3, 4, 5, 6, 7, 8 und 9 jeweils unterhalb der Mengenschwellen von Teil 2 vorhanden sind und sich für diese gemeinsam nach der Additionsregel eine Mengenschwellenüberschreitung ergibt;
-  - f) eine in Teil 2 genannte Mengenschwelle nicht erreicht wird, jedoch im Betrieb Stoffe und Zubereitungen nach Z 10 und 11 jeweils unterhalb der Mengenschwellen von Teil 2 vorhanden sind und sich für diese gemeinsam nach der Additionsregel eine Mengenschwellenüberschreitung ergibt.
-- 3. In Anwendung von Z 2 lit. c, d, e und f sind die Quotienten aus den Einzelmengen an Stoffen/an Zubereitungen nach Teil 1 oder 2 mit den entsprechenden Mengenschwellen zu bilden. Ein Betrieb fällt unter die Bestimmungen dieses Abschnitts, wenn die Summe dieser Quotienten größer als die Zahl 1 ist.
-- 4. Bei Stoffen und Zubereitungen mit Eigenschaften, die zu mehr als einer Einstufung Anlass geben, gilt der jeweils niedrigste Schwellenwert.
-- 5. Zubereitungen werden als reine Stoffe betrachtet, falls sie nach ihrer Einstufung die gleichen gefährlichen Eigenschaften besitzen, wie der kennzeichnende Reinstoff; ausgenommen sind jene Ziffern in Teil 1 und 2, bei denen eine eigene prozentuale Zusammensetzung oder andere Beschreibung angegeben ist.
-- 6. Für die Einstufung der Stoffe und Zubereitungen sind die einschlägigen chemikalienrechtlichen Vorschriften, insbesondere das Chemikaliengesetz 1996, BGBl. I Nr. 53/1997, zuletzt geändert durch das Gesetz BGBl. I Nr. 13/2006, die Chemikalienverordnung 1999, BGBl. II Nr. 81/2000, in der Fassung der Verordnung BGBl. II Nr. 186/2002 und der Kundmachung BGBl. II Nr. 103/2005 und die Giftliste-Verordnung 2002, BGBl. II Nr. 126/2003, heranzuziehen. Für die Einstufung explosionsfähiger Stoffe nach Z 4 und 5 des Teil 2 ist auch das Europäische Übereinkommen über die internationale Beförderung gefährlicher Güter auf der Straße (UN/ADR), BGBl. Nr. 522/1973, in der Fassung der Verordnung BGBl. III Nr. 156/2004 und der Kundmachung BGBl. III Nr. 53/2005, heranzuziehen. Ist ein Stoff oder eine Zubereitung nach Z 4 und 5 von Teil 2 sowohl nach UN/ADR als auch nach chemikalienrechtlichen Bestimmungen eingestuft, so hat die UN/ADR-Einstufung Vorrang vor der chemikalienrechtlichen Einstufung.
-- 7. Auf Stoffe und Zubereitungen, die nicht als gefährlich gemäß einer in Z 6 zitierten Bestimmungen eingestuft wurden (zB Abfall), aber dennoch in einem Betrieb vorhanden sind oder vorhanden sein könnten und unter den im Betrieb angetroffenen Bedingungen hinsichtlich ihres Potenzials für einen schweren Unfall gleichwertige Eigenschaften besitzen oder besitzen könnten, ist in Anhang B der Chemikalienverordnung 1999, BGBl. II Nr. 81/2000, zuletzt geändert durch die Verordnung BGBl. II Nr. 103/2005, sinngemäß anzuwenden.
-Im Sinne dieser Anlage wird als Gas der Stoff bezeichnet, der bei einer Temperatur von 20° C einen absoluten Dampfdruck von mindestens 101,3 kPa hat. Im Sinne dieser Anlage wird als Flüssigkeit jeder Stoff bezeichnet, der nicht als Gas definiert ist und sich bei einer Temperatur von 20° C und einem Standdruck von 101,3 kPa nicht in festem Zustand befindet.
+**Stoffliste zum 3. Abschnitt Gefährliche Stoffe**
+Auf gefährliche Stoffe, die unter die Gefahrenkategorien des Teil 1 Spalte 1 dieses Anhangs fallen, finden die in den Spalten 2 und 3 des Teil 1 genannten Mengenschwellen Anwendung.
+Sofern ein gefährlicher Stoff unter Teil 1 dieses Anhangs fällt und ebenfalls in Teil 2 aufgeführt ist, finden die in den Spalten 2 und 3 des Teil 2 genannten Mengenschwellen Anwendung.
 **Teil 1**
-**Namentlich genannte Stoffe und Zubereitungen**
-Fällt ein in Teil 1 genannter Stoff oder eine in Teil 1 genannte Zubereitung oder eine in Teil 1 genannte Gruppe von Stoffen oder Zubereitungen auch unter eine oder mehrere Kategorien von in Teil 2 genannten Stoffen oder Zubereitungen, sind die in Teil 1 festgelegten Mengenschwellen anzuwenden.
-| Ziffer | Spalte 1 | Spalte 2 | Spalte 3 |
-| Bezeichnung des gefährlichen Stoffes | Mengenschwellen in Tonnen für die Anwendung von |
-| § 2 Abs. 2 Z 1 | § 2 Abs. 2 Z 2 |
-| 1.1 | Ammoniumnitrat | 5 000 | 10 000 |
-| 1.2 | Ammoniumnitrat | 1 250 | 5 000 |
-| 1.3 | Ammoniumnitrat | 350 | 2 500 |
-| 1.4 | Ammoniumnitrat | 10 | 50 |
-| 2.1 | Kaliumnitrat | 5 000 | 10 000 |
-| 2.2 | Kaliumnitrat | 1 250 | 5 000 |
-| 3 | Arsen(V)oxid, Arsen(V)säure und/oder ihre Salze | 1 | 2 |
-| 4 | Arsen(III)oxid, Arsen(III)säure und ihre Salze | 0,1 |
-| 5 | Brom | 20 | 100 |
-| 6 | Chlor | 10 | 25 |
-| 7 | Atemgängige pulverförmige Nickel- verbindungen (Nickelmonoxid, Nickeldioxid, Nickelsulfid, Trinickeldisulfid, Dinickeltrioxid) | 1 |
-| 8 | Ethylenimin | 10 | 20 |
-| 9 | Fluor | 10 | 20 |
-| 10 | Formaldehyd (Konzentration ≥ 90 %) | 5 | 50 |
-| 11 | Wasserstoff | 5 | 50 |
-| 12 | Chlorwasserstoff (verflüssigtes Gas) | 25 | 250 |
-| 13 | Bleialkyle | 5 | 50 |
-| 14 | Hochentzündliche verflüssigte Gase (einschließlich LPG) und Erdgas | 50 | 200 |
-| 15 | Acetylen | 5 | 50 |
-| 16 | Ethylenoxid | 5 | 50 |
-| 17 | Propylenoxid | 5 | 50 |
-| 18 | Methanol | 500 | 5 000 |
-| 19 | 4,4’-Methylen-bis (2-chloranilin) und seine Salze, pulverförmig | 0,01 |
-| 20 | Methylisocyanat | 0,15 |
-| 21 | Sauerstoff | 200 | 2 000 |
-| 22 | Toluylendiisocyanat | 10 | 100 |
-| 23 | Karbonyldichlorid (Phosgen) | 0,3 | 0,75 |
-| 24 | Arsentrihydrid (Arsin) | 0,2 | 1 |
-| 25 | Phosphortrihydrid (Phosphin) | 0,2 | 1 |
-| 26 | Schwefeldichlorid | 1 | 1 |
-| 27 | Schwefeltrioxid | 15 | 75 |
-| 28 | Polychlordibenzofurane und Polychlordibenzodioxine (einschließlich TCDD), in TCDD-Äquivalenten berechnet | 0,001 |
-| 29 | Folgende krebserzeugende Stoffe bei einer Konzentration von über 5 Gewichtsprozent: 4Aminobiphenyl und/oder seine Salze, Benzotrichlorid, Benzidin und/oder seine Salze, Bis(chlormethyl)ether, Chlormethylmethylether, 1,2Dibromethan, Diethylsulfat, Diemethylsulfat, Dimethyl-carbamoylchlorid, 1,2Dibrom3chlorpropan, 1,2Dimethylhydrazin, Dimethylnitrosamin, Hexamethylphosphortriamid, Hydrazin, 2Naphthylamin und/oder seine Salze, 4Nitrodiphenyl und 1,3Propan-sulton | 0,5 | 2 |
-| 30 | Erdölerzeugnisse: a) Ottokraftstoffe und Naphtha, b) Kerosin (einschließlich Flugturbinen- kraftstoffe), c) Gasöle (einschließlich Dieselkraftstoffe, leichtes Heizöl und Gasölmischströme) d) Schweröle | 2 500 | 25 000 |
-**Anmerkungen zu Teil 1:**
-**Zu Z 1.1:**
-Gilt für Düngemittel, die zu einer selbstunterhaltenden Zersetzung fähig sind; dies sind Ammoniumnitrat-Mischdünger/Volldünger, bei denen der von Ammoniumnitrat abgeleitete Stickstoffgehalt
-- - gewichtsmäßig zwischen 15,75 % und 24,5 % beträgt und die entweder insgesamt höchstens 0,4 % brennbaren organischen Materials enthalten oder die Anforderungen des Anhang III der Verordnung (EG) Nr. 2003/2003 über Düngemittel, ABl. Nr. L 301 vom 21. 11. 2003 S. 1, erfüllen,
-- - gewichtsmäßig höchstens 15,75 % beträgt und brennbares organisches Material keiner Begrenzung unterliegt,
-und die nach der Trogprüfung der Vereinten Nationen zu einer selbstunterhaltenden Zersetzung fähig sind.
-Ein von Ammoniumnitrat abgeleiteter Stickstoffgehalt von gewichtsmäßig 15,75 % entspricht 45 % Ammoniumnitrat. Ein von Ammoniumnitrat abgeleiteter Stickstoffgehalt von 24,5 % entspricht 70 % Ammoniumnitrat.
-Die Bedingungen für die Trogprüfung („trough test“ nach „United Nations Recommendations on the Transport of Dangerous Goods: Manual of Tests and Criteria“, Teil III Abschnitt 38.2) sind im Internet auf der Homepage des Bundesministeriums für Wirtschaft und Arbeit abrufbar.
-**Zu Z 1.2:**
-Gilt für reine Ammoniumnitrat-Düngemittel und für Ammoniumnitrat-Mischdünger/Volldünger, bei denen der von Ammoniumnitrat abgeleitete Stickstoffgehalt
-- - gewichtsmäßig größer als 24,5 % ist, ausgenommen Mischungen von Ammoniumnitrat und Dolomit, Kalkstein und/oder Calciumcarbonat mit einem Reinheitsgrad von mindestens 90 %,
-- - bei Mischungen von Ammoniumnitrat und Ammoniumsulfat gewichtsmäßig größer als 15,75 % ist,
-- - bei Mischungen von Ammoniumnitrat und Dolomit, Kalkstein und/oder Calciumcarbonat mit einem Reinheitsgrad von mindestens 90 % gewichtsmäßig größer als 28 % ist
-und die die Anforderung des Anhang III der Verordnung (EG) Nr. 2003/2003 über Düngemittel erfüllen.
-Ein von Ammoniumnitrat abgeleiteter Stickstoffgehalt von gewichtsmäßig 28 % entspricht 80 % Ammoniumnitrat.
-**Zu Z 1.3:**
-Gilt für Ammoniumnitrat in technischer Qualität, d.h. Ammoniumnitrat und Zubereitungen aus Ammoniumnitrat, bei denen der von Ammoniumnitrat abgeleitete Stickstoffgehalt
-- - gewichtsmäßig zwischen 24,5 % und 28 % beträgt und die höchstens 0,4 % brennbarer Stoffe enthalten,
-- - gewichtsmäßig größer als 28 % ist und die höchstens 0,2 % brennbarer Stoffe enthalten
-und für wässrige Lösungen von Ammoniumnitrat, bei denen die Konzentration von Ammoniumnitrat gewichtsmäßig größer als 80 % ist.
-**Zu Z 1.4:**
-Gilt für nicht spezifikationsgerechtes Material und Düngemittel, die den Detonationstest nicht bestehen; diese Gruppe umfasst
-- - zurückgewiesenes Material aus dem Produktionsprozess und für Ammoniumnitrat und Zubereitungen von Ammoniumnitrat, reine Ammoniumnitrat-Düngemittel und Ammoniumnitrat-Mischdünger/Volldünger gemäß den Anmerkungen zu Z 1.2 und 1.3, die vom Endverbraucher an einen Hersteller, eine Anlage zur vorübergehenden Lagerung oder eine Wiederaufbereitungsanlage zum Zweck der Aufarbeitung, Wiederaufbereitung oder Behandlung zur sicheren Verwendung zurückgegeben werden oder wurden, weil sie die Anforderungen der Z 1.2 oder 1.3 nicht mehr erfüllen, oder
-- - Düngemittel gemäß den Anmerkungen zu Z 1.1 und 1.2, die die Anforderungen der Verordnung (EG) Nr. 2003/2003 über Düngemittel nicht erfüllen.
-**Zu Z 2.1:**
-Gilt für Mehrnährstoffdünger auf der Basis von Kaliumnitrat mit Kaliumnitrat in geprillter oder granulierter Form.
-**Zu Z 2.2:**
-Gilt für Mehrnährstoffdünger auf der Basis von Kaliumnitrat mit Kaliumnitrat in kristalliner Form.
-**Zu Z 28:**
-Die Berechnung der Äquivalenzfaktoren für PCDD und PCDF hat nach dem § 3 Abs. 7 der Luftreinhalteverordnung für Kesselanlagen 1989 - LRV-K 1989, BGBl. Nr. 19, zuletzt geändert durch die Verordnung BGBl. II Nr. 55/2005, zu erfolgen.
-**Zu Z 30 lit. c:**
-Brennbare Flüssigkeiten gemäß UN/ADR-Nr. 1202.
+**Gefahrenkategorie von Gefährlichen Stoffen**
+Dieser Teil umfasst alle gefährlichen Stoffe, die unter die Gefahrenkategorien in Spalte 1 fallen:
+| Spalte 1 | Spalte 2 | Spalte 3 |
+| Gefahrenkategorien | Mengenschwellen in Tonnen des gefährlichen Stoffs im Sinne von § 3 Abs. 3 Z 3 für die Anwendung von |
+| Anforderungen an Betriebe der unteren Klasse | Anforderungen an Betriebe der oberen Klasse |
+| Abschnitt „H“ – GESUNDHEITSGEFAHREN |
+| H1 AKUT TOXISCH Gefahrenkategorie 1, alle Expositionswege | 5 | 20 |
+| H2 AKUT TOXISCH - Gefahrenkategorie 2, alle Expositionswege; - Gefahrenkategorie 3, inhalativer Expositionsweg (siehe Anmerkung 7) | 50 | 200 |
+| H3 STOT SPEZIFISCHE ZIELORGAN-TOXIZITÄT - EINMALIGE EXPOSITION STOT SE Gefahrenkategorie 1 | 50 | 200 |
+| Abschnitt „P“ – PHYSIKALISCHE GEFAHREN |
+| P1a EXPLOSIVE STOFFE (siehe Anmerkung 8) - Instabile explosive Stoffe - Explosive Stoffe, Unterklassen 1.1, 1.2, 1.3, 1.5 oder 1.6 - Stoffe oder Gemische mit explosiven Eigenschaften nach Methode A.14 der Verordnung (EG) Nr. 440/2008 (siehe Anmerkung 9), die nicht den Gefahrenklassen organische Peroxide oder selbstzersetzliche Stoffe und Gemische zuzuordnen sind | 10 | 50 |
+| P1b EXPLOSIVE STOFFE (siehe Anmerkung 8) Explosive Stoffe, Unterklasse 1.4 (siehe Anmerkung 10) | 50 | 200 |
+| P2 ENTZÜNDBARE GASE Entzündbare Gase, Gefahrenkategorie 1 oder 2 | 10 | 50 |
+| P3a ENTZÜNDBARE AEROSOLE (siehe Anmerkung 11.1) „Entzündbares“ Aerosol der Gefahrenkategorie 1 oder 2, umfasst entzündbare Gase der Gefahrenkategorie 1 oder 2 oder entzündbare Flüssigkeiten der Gefahrenkategorie 1 | 150 (netto) | 500 (netto) |
+| P3b ENTZÜNDBARE AEROSOLE (siehe Anmerkung 11.1) „Entzündbares“ Aerosol der Gefahrenkategorie 1 oder 2, umfasst weder entzündbare Gase der Gefahrenkategorie 1 oder 2 noch entzündbare Flüssigkeiten der Gefahrenkategorie 1 (siehe Anmerkung 11.2) | 5 000 (netto) | 50 000 (netto) |
+| P4 ENTZÜNDEND (OXIDIEREND) WIRKENDE GASE Entzündend (oxidierend) wirkende Gase, Gefahrenkategorie 1 | 50 | 200 |
+| P5a ENTZÜNDBARE FLÜSSIGKEITEN - entzündbare Flüssigkeiten der Gefahrenkategorie 1 - entzündbare Flüssigkeiten der Gefahrenkategorie 2 oder 3, die auf einer Temperatur über ihrem Siedepunkt gehalten werden - andere Flüssigkeiten mit einem Flammpunkt von ≤ 60 °C, die auf einer Temperatur über ihrem Siedepunkt gehalten werden (siehe Anmerkung 12) | 10 | 50 |
+| P5b ENTZÜNDBARE FLÜSSIGKEITEN - entzündbare Flüssigkeiten der Gefahrenkategorie 2 oder 3, bei denen besondere Verarbeitungsbedingungen wie hoher Druck oder hohe Temperatur zu Gefahren schwerer Unfälle führen können - andere Flüssigkeiten mit einem Flammpunkt von ≤ 60 °C, bei denen besondere Verarbeitungsbedingungen wie hoher Druck oder hohe Temperatur zu Gefahren schwerer Unfälle führen können (siehe Anmerkung 12) | 50 | 200 |
+| P5c ENTZÜNDBARE FLÜSSIGKEITEN Entzündbare Flüssigkeiten der Gefahrenkategorie 2 oder 3, nicht erfasst unter P5a und P5b | 5000 | 50 000 |
+| P6a SELBSTZERSETZLICHE STOFFE UND GEMISCHE und ORGANISCHE PEROXIDE Selbstzersetzliche Stoffe und Gemische, Typ A oder B Organische Peroxide, Typ A oder B | 10 | 50 |
+| P6b SELBSTZERSETZLICHE STOFFE UND GEMISCHE und ORGANISCHE PEROXIDE Selbstzersetzliche Stoffe und Gemische, Typ C, D, E oder F Organische Peroxide, Typ C, D, E oder F | 50 | 200 |
+| P7 SELBSTENTZÜNDLICHE (PYROPHORE) FLÜSSIGKEITEN UND FESTSTOFFE Selbstentzündliche (pyrophore) Flüssigkeiten der Gefahrenkategorie 1 Selbstentzündliche (pyrophore) Feststoffe der Gefahrenkategorie 1 | 50 | 200 |
+| P8 ENTZÜNDEND (OXIDIEREND) WIRKENDE FLÜSSIGKEITEN UND FESTSTOFFE Entzündend (oxidierend) wirkende Flüssigkeiten der Gefahrenkategorie 1, 2 oder 3 Entzündend (oxidierend) wirkende Feststoffe, Gefahrenkategorie 1, 2 oder 3 | 50 | 200 |
+| Abschnitt „E“ - UMWELTGEFAHREN |
+| E1 Gewässergefährdend, Gefahrenkategorie Akut 1 oder Chronisch 1 | 100 | 200 |
+| E2 Gewässergefährdend, Gefahrenkategorie Chronisch 2 | 200 | 500 |
+| Abschnitt „O“ - ANDERE GEFAHREN |
+| O1 Stoffe oder Gemische mit dem Gefahrenhinweis EUH014 | 100 | 500 |
+| O2 Stoffe und Gemische, die bei Berührung mit Wasser entzündbare Gase entwickeln, Gefahrenkategorie 1 | 100 | 500 |
+| O3 Stoffe oder Gemische mit dem Gefahrenhinweis EUH029 | 50 | 200 |
 **Teil 2**
-**Kategorien von namentlich nicht in Teil 1 genannten Stoffen und Zubereitungen**
-| Ziffer | Spalte 1 | Spalte 2 | Spalte 3 |
-| Bezeichnung des gefährlichen Stoffes | Mengenschwellen in Tonnen des gefährlichen Stoffs im Sinne von § 3 Abs. 3 Z 3 für die Anwednung von |
-| § 2 Abs. 2 Z 1 | § 2 Abs. 2 Z 2 |
-| 1 | SEHR GIFTIG | 5 | 20 |
-| 2 | GIFTIG | 50 | 200 |
-| 3 | OXYDIEREND | 50 | 200 |
-| 4 | EXPLOSIONSGEFÄHRLICH (wenn der Stoff, die Zubereitung oder Der Gegenstand in die UN/ADR-Gefahrenunterklasse 1.4 fällt) | 50 | 200 |
-| 5 | EXPLOSIONSGEFÄHRLICH (wenn der Stoff, die Zubereitung oder Der Gegenstand in die UN/ADR-Gefahrenunterklasse 1.1, 1.2, 1.3, 1.5 oder 1.6 oder unter die Gefahrenhin- weise R 2 oder R 3 fällt) | 10 | 50 |
-| 6 | ENTZÜNDLICH (wenn der Stoff/die Zubereitung unter Die in der Anmerkung gegebene Definition fällt) | 5 000 | 50 000 |
-| 7 | LEICHTENTZÜNDLICH (wenn der Stoff/die Zubereitung unter die in der Anmerkung gegebene Definition fällt) | 50 | 200 |
-| 8 | LEICHTENTZÜNDLICHE Flüssigkeiten (wenn der Stoff/die Zubereitung unter die in der Anmerkung gegebene Definition fällt) | 5 000 | 50 000 |
-| 9 | HOCHENTZÜNDLICH (wenn der Stoff/die Zubereitung unter die in der Anmerkung gegebene Definition fällt) | 10 | 50 |
-| 10 | UMWELTGEFÄHRLICH Gefahrenhinweise: a) R 50: „Sehr giftig für Wasserorganismen“ (einschließlich R 50/53) | 100 | 200 |
-| b) R 51/53: „Giftig für Wasserorganismen; kann in Gewässern langfristig schädliche Wirkungen haben“ | 200 | 500 |
-| 11 | JEDE EINSTUFUNG, soweit nicht oben erfasst, in Verbindung mit Gefahrenhinweis: a) R 14: „Reagiert heftig mit Wasser“ (einschließlich R 14/15) | 100 | 500 |
-| b) R 29: „Entwickelt bei Berührung mit Wasser giftige Gase“ | 50 | 200 |
-**Anmerkungen zu Teil 2:**
-**Zu Z 4 und 5:**
-Als explosionsgefährlich im Sinne des Teils 2 sind auch pyrotechnische Stoffe zu werten, die für die Zwecke dieses Anhangs als ein Stoff (oder ein Stoffgemisch) definiert werden, mit dem Wärme, Licht, Schall, Gas oder Rauch oder eine Kombination dieser Wirkungen durch selbstunterhaltende, exotherme chemische Reaktionen erzielt werden soll. Ist bei Gegenständen, die explosionsgefährliche oder pyrotechnische Stoffe oder Zubereitungen enthalten, die enthaltene Menge des Stoffs oder der Zubereitung bekannt, ist für die Zwecke dieses Anhangs diese Menge maßgebend. Ist die Menge nicht bekannt, ist für die Zwecke dieses Anhangs der gesamte Gegenstand als explosionsgefährlich zu behandeln.
-**Zu Z 6:**
-Entzündliche Stoffe oder Zubereitungen im Sinne der Z 6 sind entzündliche Flüssigkeiten mit einem Flammpunkt von mindestens 21° C und höchstens 55° C (Gefahrenhinweis R 10), und die Verbrennung unterhalten.
-**Zu Z 7:**
-Leicht entzündliche Stoffe und Zubereitungen im Sinne der Z 7 sind leichtentzündliche Flüssigkeiten mit Gefahrenhinweis R 17 oder flüssige Stoffe und Zubereitungen, die einen Flammpunkt unter 55° C haben und die unter Druck in flüssigem Zustand bleiben, sofern bei bestimmten Arten der Behandlung, zB unter hohem Druck und bei hoher Temperatur, das Risiko schwerer Unfälle entstehen kann.
-**Zu Z 8:**
-Leicht entzündliche Stoffe und Zubereitungen im Sinne der Z 8 sind leicht entzündliche Flüssigkeiten, die einen Flammpunkt unter 21° C haben und nicht hochentzündlich sind (Gefahrenhinweis R 11 zweiter Gedankenstrich).
-**Zu Z 9:**
-Hochentzündliche Stoffe und Zubereitungen im Sinne der Z 9 sind Gase und Flüssigkeiten, die einen Flammpunkt unter 0° C haben und deren Siedepunkt (bzw. Anfangssiedepunkt im Falle eines Siedebereichs) bei Normaldruck höchstens 35° C beträgt (Gefahrenhinweis R 12 erster Gedankenstrich) und Gase, die bei Normaldruck in Kontakt mit Luft und Umgebungstemperatur entzündlich sind (Gefahrenhinweis R 12 zweiter Gedankenstrich) und die sich in einem gasförmigen oder überkritischen Zustand befinden, und entzündliche und leicht entzündliche flüssige Stoffe und Zubereitungen, die auf einer Temperatur oberhalb ihres jeweiligen Siedepunkts gehalten werden.
+**Namentlich aufgeführte gefährliche Stoffe**
+| Spalte 1 | CAS-Nr.1 | Spalte 2 | Spalte 3 |
+| Bezeichnung des gefährlichen Stoffes | Mengenschwellen in Tonnen für die Anwendung in |
+| Betrieben der unteren Klasse | Betrieben der oberen Klasse |
+| 1.1. Ammoniumnitrat (siehe Anmerkung 13) | - | 5 000 | 10 000 |
+| 1.2. Ammoniumnitrat (siehe Anmerkung 14) | - | 1 250 | 5 000 |
+| 1.3. Ammoniumnitrat (siehe Anmerkung 15) | - | 350 | 2 500 |
+| 1.4. Ammoniumnitrat (siehe Anmerkung 16) | - | 10 | 50 |
+| 2.1. Kaliumnitrat (siehe Anmerkung 17) | - | 5 000 | 10 000 |
+| 2.2. Kaliumnitrat (siehe Anmerkung 18) | - | 1 250 | 5 000 |
+| 3. Diarsenpentaoxid, Arsen(V)-Säure oder -Salze | 1303-28-2 | 1 | 2 |
+| 4. Diarsentrioxid, Arsen(III)-Säure oder -Salze | 1327-53-3 | 0,1 |
+| 5. Brom | 7726-95-6 | 20 | 100 |
+| 6. Chlor | 7782-50-5 | 10 | 25 |
+| 7. Atemgängige pulverförmige Nickel- verbindungen (Nickelmonoxid, Nickeldioxid, Nickelsulfid, Trinickeldisulfid, Dinickeltrioxid) | - | 1 |
+| 8. Ethylenimin | 151-56-4 | 10 | 20 |
+| 9. Fluor | 7782-41-4 | 10 | 20 |
+| 10. Formaldehyd (Konzentration ≥ 90 %) | 50-00-0 | 5 | 50 |
+| 11. Wasserstoff | 1333-74-0 | 5 | 50 |
+| 12. Chlorwasserstoff (verflüssigtes Gas) | 7647-01-0 | 25 | 250 |
+| 13. Bleialkyle | - | 5 | 50 |
+| 14. Verflüssigte entzündbare Gase, Kategorie 1 oder 2 (einschließlich LPG) und Erdgas (siehe Anmerkung 19) | - | 50 | 200 |
+| 15. Acetylen | 74-86-2 | 5 | 50 |
+| 16. Ethylenoxid | 75-21-8 | 5 | 50 |
+| 17. Propylenoxid | 75-56-9 | 5 | 50 |
+| 18. Methanol | 67-56-1 | 500 | 5 000 |
+| 19. 4,4’-Methylen-bis (2-chloranilin) oder seine Salze, pulverförmig | 101-14-4 | 0,01 |
+| 20. Methylisocyanat | 624-83-9 | 0,15 |
+| 21. Sauerstoff | 7782-44-7 | 200 | 2 000 |
+| 22. 2,4-Toluylendiisocyanat 2,6-Toluylendiisocyanat | 584-84-9 91-08-7 | 10 | 100 |
+| 23. Carbonyldichlorid (Phosgen) | 75-44-5 | 0,3 | 0,75 |
+| 24. Arsin (Arsentrihydrid) | 7784-42-1 | 0,2 | 1 |
+| 25. Phosphin (Phosphortrihydrid) | 7803-51-2 | 0,2 | 1 |
+| 26. Schwefeldichlorid | 10545-99-0 | 1 |
+| 27. Schwefeltrioxid | 7446-11-9 | 15 | 75 |
+| 28. Polychlordibenzofurane und Polychlordibenzodioxine (einschließlich TCDD), in TCDD-Äquivalenten berechnet (siehe Anmerkung 20) | - | 0,001 |
+| 29. Die folgenden KARZINOGENE oder Gemische, die die folgenden Karzinogene in Konzentrationen von über 5 Gewichtsprozent enthalten: 4-Aminobiphenyl oder seine Salze, Benzotrichlorid, Benzidin oder seine Salze, Bis(chlormethyl)ether, Chlormethylmethylether, 1,2-Dibromethan, Diethylsulfat, Dimethylsulfat, Dimethylcarbamoylchlorid, 1,2-Dibrom-3- chlorpropan, 1,2-Dimethylhydrazin, Dimethylnitrosamin, Hexamethylphosphortriamid, Hydrazin, 2-Naphthylamin oder seine Salze, 4-Nitrodiphenyl und 1,3-Propansulton | - | 0,5 | 2 |
+| 30. Erdölerzeugnisse und alternative Kraftstoffe a) Ottokraftstoffe und Naphta b) Kerosine (einschließlich Flugturbinenkraftstoffe) c) Gasöle (einschließlich Dieselkraftstoffe, leichtes Heizöl und Gasölmischströme) d) Schweröle e) alternative Kraftstoffe, die denselben Zwecken dienen und in Bezug auf Entflammbarkeit und Umweltgefährdung ähnliche Eigenschaften aufweisen wie die unter den Buchstaben a bis d genannten Erzeugnisse | - | 2 500 | 25 000 |
+| 31. Ammoniak, wasserfrei | 7664-41-7 | 50 | 200 |
+| 32. Bortrifluorid | 7637-07-2 | 5 | 20 |
+| 33. Schwefelwasserstoff | 7783-06-4 | 5 | 20 |
+| 34. Piperidin | 110-89-4 | 50 | 200 |
+| 35. Bis(2-dimethylaminoethyl)methylamin | 3030-47-5 | 50 | 200 |
+| 36. 3-(2-Ethylhexyloxy)propylamin | 5397-31-9 | 50 | 200 |
+| 37. Natriumhypochlorit-Gemische (*), die als gewässergefährdend - akut 1 [H400] eingestuft sind und weniger als 5 % Aktivchlor enthalten und in keine der anderen Gefahrenkategorien in Anhang 2 Teil 1 eingestuft sind (*) Vorausgesetzt, das Gemisch wäre ohne Natriumhypochlorit nicht als gewässergefährdend - akut 1 [H400] eingestuft. | - | 200 | 500 |
+| 38. Propylamin (siehe Anmerkung 21) | 107-10-8 | 500 | 2 000 |
+| 39. tert-Butylacrylat (siehe Anmerkung 21) | 1663-39-4 | 200 | 500 |
+| 40. 2-Methyl-3-butennitril (siehe Anmerkung 21) | 16529-56-9 | 500 | 2 000 |
+| 41. Tetrahydro-3,5-Dimethyl-1,3,5-thiadiazin-2-thion (Dazomet) (siehe Anmerkung 21) | 533-74-4 | 100 | 200 |
+| 42. Methylacrylat (siehe Anmerkung 21) | 96-33-3 | 500 | 2 000 |
+| 43. 3-Methylpyridin (siehe Anmerkung 21) | 108-99-6 | 500 | 2 000 |
+| 44. 1-Brom-3-chlorpropan (siehe Anmerkung 21) | 109-70-6 | 500 | 2 000 |
+| (1) Die CAS-Nummer wird nur als Hinweis angegeben. |
+Anmerkungen:
+- 1. Die Stoffe und Gemische sind gemäß der Verordnung (EG) Nr. 1272/2008 eingestuft.
+- 2. Gemische werden in der gleichen Weise behandelt wie reine Stoffe, sofern sie die Höchstkonzentrationen nicht überschreiten, die entsprechend ihren Eigenschaften in der Verordnung (EG) Nr. 1272/2008 oder deren letzten Anpassungen an den technischen Fortschritt festgelegt sind, es sei denn, dass eigens eine prozentuale Zusammensetzung oder eine andere Beschreibung angegeben ist.
+- 3. Die vorstehend angegebenen Mengenschwellen gelten je Betrieb.
+Die für die Anwendung der einschlägigen Artikel zu berücksichtigenden Mengen sind die Höchstmengen, die zu irgendeinem Zeitpunkt vorhanden sind oder vorhanden sein können. Gefährliche Stoffe, die in einem Betrieb nur in einer Menge von höchstens 2 % der relevanten Mengenschwelle vorhanden sind, bleiben bei der Berechnung der vorhandenen Gesamtmenge unberücksichtigt, wenn sie sich innerhalb eines Betriebs an einem Ort befinden, an dem sie nicht als Auslöser eines schweren Unfalls an einem anderen Ort des Betriebs wirken können.
+- 4. Soweit zutreffend, gelten die folgenden Regeln für das Addieren von Mengen gefährlicher Stoffe oder von Kategorien gefährlicher Stoffe:
+Bei einem Betrieb, in dem kein einzelner gefährlicher Stoff in einer Menge vorhanden ist, die der jeweiligen Mengenschwelle entspricht oder größer ist, wird zur Feststellung, ob der Betrieb unter die einschlägigen Vorschriften des 3. Abschnitts fällt, folgende Additionsregel angewendet.
+Der 3. Abschnitt ist auf Betriebe der oberen Klasse anzuwenden, wenn die Summe
+q1/QU1 + q2/QU2 + q3/QU3 + q4/QU4 + q5/QU5 + … größer oder gleich 1 ist,
+dabei ist qx die Menge des gefährlichen Stoffes x (oder gefährlicher Stoffe ein und derselben Kategorie), der (die) unter Teil 1 oder Teil 2 dieses Anhangs fällt (fallen),
+und QUX die in Teil 1 Spalte 3 oder Teil 2 Spalte 3 angegebene relevante Mengenschwelle für den gefährlichen Stoff oder die Kategorie x.
+Der 3. Abschnitt ist auf Betriebe der unteren Klasse anzuwenden, wenn die Summe
+q1/QL1 + q2/QL2 + q3/QL3 + q4/QL4 + q5/QL5 + … größer oder gleich 1 ist,
+dabei ist qx die Menge des gefährlichen Stoffes x (oder gefährlicher Stoffe ein und derselben Kategorie), der (die) unter Teil 1 oder 2 dieses Anhangs fällt (fallen), und QLX die in Teil 1 Spalte 2 oder Teil 2 Spalte 2 angegebene relevante Mengenschwelle für den gefährlichen Stoff oder die Kategorie x.
+Diese Regel dient zur Beurteilung der Gesundheitsgefahren, physikalischen Gefahren und Umweltgefahren. Sie ist daher dreimal anzuwenden:
+  - a) für das Addieren von in Teil 2 aufgeführten gefährlichen Stoffen, die unter die Gefahrenkategorien „akute Toxizität 1, 2 oder 3 (Inhalation)“ oder STOT SE Gefahrenkategorie 1 fallen, zu gefährlichen Stoffen, die unter Teil 1 Abschnitt H, Einträge H1 bis H3 fallen,
+  - b) für das Addieren von in Teil 2 aufgeführten gefährlichen Stoffen, die explosive Stoffe, entzündbare Gase, entzündbare Aerosole, entzündend (oxidierend) wirkende Gase, entzündbare Flüssigkeiten, selbstzersetzliche Stoffe und Gemische, organische Peroxide, selbstentzündliche (pyrophore) Flüssigkeiten und Feststoffe, entzündend (oxidierend) wirkende Feststoffe und Flüssigkeiten sind, zu gefährlichen Stoffen, die unter Teil 1 Abschnitt P, Einträge P1 bis P8 fallen,
+  - c) für das Addieren von in Teil 2 aufgeführten gefährlichen Stoffen, die unter „gewässergefährdend - akute Gefahr 1, chronische Gefahr 1 oder chronische Gefahr 2“ fallen, zu gefährlichen Stoffen, die unter Teil 1 Abschnitt E, Einträge E1 und E2 fallen.
+Die einschlägigen Bestimmungen des 3. Abschnitts sind anzuwenden, wenn eine der bei Buchstabe a, b oder c erhaltenen Summen größer oder gleich 1 ist.
+- 5. Gefährliche Stoffe, einschließlich Abfällen, die nicht unter die Verordnung (EG) Nr. 1272/2008 fallen, aber dennoch in einem Betrieb vorhanden sind oder vorhanden sein können und unter den im Betrieb angetroffenen Bedingungen hinsichtlich ihres Unfallpotenzials gleichwertige Eigenschaften besitzen oder besitzen können, werden vorläufig der ähnlichsten Gefahrenkategorie oder dem ähnlichsten namentlich aufgeführten gefährlichen Stoff, die/der in den Anwendungsbereich des 3. Abschnitts fällt, zugeordnet.
+- 6. Bei gefährlichen Stoffen mit Eigenschaften, die zu mehr als einer Einstufung Anlass geben, gelten für Zwecke des 3. Abschnitts die jeweils niedrigsten Mengenschwellen. Bei Anwendung der in Anmerkung 4 festgelegten Additionsregel wird jedoch die niedrigste Mengenschwelle für jede Gruppe von Kategorien in Anmerkung 4 Buchstabe a, Anmerkung 4 Buchstabe b und Anmerkung 4 Buchstabe c, die der jeweiligen Einstufung entspricht, verwendet.
+- 7. Gefährliche Stoffe, die unter akut toxisch, Gefahrenkategorie 3, oral (H 301) fallen, fallen in jenen Fällen, in denen sich weder eine Einstufung in akute Inhalationstoxizität noch eine Einstufung in akute dermale Toxizität ableiten lässt, etwa weil schlüssige Daten zur Inhalations- und zur dermalen Toxizität fehlen, unter den Eintrag H2 AKUT TOXISCH.
+- 8. Die Gefahrenklasse „explosive Stoffe“ umfasst Erzeugnisse mit Explosivstoff (siehe Anhang I Abschnitt 2.1 der Verordnung (EG) Nr. 1272/2008). Ist die Menge des explosiven Stoffs oder explosiven Gemisches in dem Erzeugnis bekannt, ist diese Menge für die Zwecke des 3. Abschnitts zu beachten. Ist die Menge des explosiven Stoffs oder explosiven Gemisches in dem Erzeugnis unbekannt, ist für die Zwecke des 3. Abschnitts das gesamte Erzeugnis als explosiv zu betrachten.
+- 9. Die Prüfung auf explosive Eigenschaften von Stoffen und Gemischen ist nur erforderlich, wenn das Screening- Verfahren nach Anhang 6, Teil 3 der Empfehlungen der Vereinten Nationen für die Beförderung gefährlicher Güter, Handbuch über Prüfungen und Kriterien (im Folgenden „UN-Handbuch über Prüfungen und Kriterien“, siehe auch Beschreibung der Methode A.14 der Verordnung (EG) Nr. 440/2008) bei dem Stoff oder dem Gemisch mögliche explosive Eigenschaften nachweist.
+- 10. Werden explosive Stoffe und Gemische der Unterklasse 1.4 aus ihrer Verpackung entfernt oder wiederverpackt, werden sie unter Eintrag P1a eingestuft, es sei denn, die Gefahr entspricht nachweislich nach wie vor der Unterklasse 1.4 im Sinne der Verordnung (EG) Nr. 1272/2008.
+- 11.1. Entzündbare Aerosole sind im Sinne der Richtlinie 75/324/EWG des Rates vom 20. Mai 1975 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Aerosolpackungen (Richtlinie über Aerosolpackungen) einzustufen. Die Kategorien „extrem brennbar“ und „brennbar“ für Aerosole gemäß Richtlinie 75/324/EWG entsprechen den Gefahrenkategorien „entzündbare Aerosole, Kategorie 1 bzw. 2“ der Verordnung (EG) Nr. 1272/2008.
+- 11.2. Um diesen Eintrag zu nutzen, darf die Aerosolpackung nachweislich weder ein entzündbares Gas der Gefahrenkategorie 1 oder 2 noch eine entzündbare Flüssigkeit der Gefahrenkategorie 1 enthalten.
+- 12. Gemäß Anhang I Abschnitt 2.6.4.5 der Verordnung (EG) Nr. 1272/2008 müssen Flüssigkeiten mit einem Flammpunkt über 35 °C nicht in die Kategorie 3 eingestuft werden, wenn die Prüfung L.2 zur Bestimmung der selbstunterhaltenden Verbrennung nach dem UN-Handbuch über Prüfungen und Kriterien, Teil III Abschnitt 32, negativ ausgefallen ist. Dies gilt allerdings nicht bei veränderten Bedingungen wie einer hohen Temperatur oder Hochdruck, und daher sind solche Flüssigkeiten in diesem Eintrag eingeschlossen.
+- 13. Ammoniumnitrat (5 000/10 000): Düngemittel, die zu einer selbstunterhaltenden Zersetzung fähig sind.
+Dies gilt für Ammoniumnitrat-Mischdünger/Volldünger (Mischdünger/Volldünger enthalten Ammoniumnitrat mit Phosphat oder Pottasche), die nach der Trogprüfung der Vereinten Nationen (siehe „UN-Handbuch über Prüfungen und Kriterien“, Teil III, Unterabschnitt 38.2) zu einer selbstunterhaltenden Zersetzung fähig sind und bei denen der von Ammoniumnitrat abgeleitete Stickstoffgehalt
+  - - gewichtsmäßig zwischen 15,75 % (ein von Ammoniumnitrat abgeleiteter Stickstoffgehalt von gewichtsmäßig 15,75 % entspricht 45 % Ammoniumnitrat) und 24,5 % (ein von Ammoniumnitrat abgeleiteter Stickstoffgehalt von gewichtsmäßig 24,5 % entspricht 70 % Ammoniumnitrat) beträgt und die entweder insgesamt höchstens 0,4 % brennbaren / organischen Materials enthalten oder die Anforderungen des Anhangs III-2 der Verordnung (EG) Nr. 2003/2003 des Europäischen Parlaments und des Rates vom 13. Oktober 2003 über Düngemittel erfüllen;
+  - - gewichtsmäßig höchstens 15,75 % beträgt und brennbares Material keiner Begrenzung unterliegt.
+- 14. Ammoniumnitrat (1 250/5 000): Düngemittelqualität
+Dies gilt für reine Ammoniumnitrat-Düngemittel und für Ammoniumnitrat-Mischdünger/Volldünger, die die Anforderungen des Anhangs III-2 der Verordnung (EG) Nr. 2003/2003 erfüllen und bei denen der von Ammoniumnitrat abgeleitete Stickstoffgehalt
+  - - gewichtsmäßig größer als 24,5 % ist, ausgenommen Gemische von reinen AmmoniumnitratDüngemitteln und Dolomit, Kalkstein oder Calciumcarbonat mit einem Reinheitsgrad von mindestens 90 %;
+  - - bei Gemischen von Ammoniumnitrat und Ammoniumsulfat gewichtsmäßig größer als 15,75 % ist;
+  - - bei Gemischen von reinen Ammoniumnitrat-Düngemitteln und Dolomit, Kalkstein oder Calciumcarbonat mit einem Reinheitsgrad von mindestens 90 % gewichtsmäßig größer als 28 % (ein von Ammoniumnitrat abgeleiteter Stickstoffgehalt von gewichtsmäßig 28 % entspricht 80 % Ammoniumnitrat) ist.
+- 15. Ammoniumnitrat (350/2 500): technische Qualität
+Dies gilt für Ammoniumnitrat und Gemische von Ammoniumnitrat, bei denen der von Ammoniumnitrat abgeleitete Stickstoffgehalt
+  - - gewichtsmäßig zwischen 24,5 % und 28 % beträgt und die höchstens 0,4 % brennbarer Stoffe enthalten;
+  - - gewichtsmäßig größer als 28 % ist und die höchstens 0,2 % brennbarer Stoffe enthalten.
+Es gilt auch für wässrige Lösungen von Ammoniumnitrat, bei denen die Konzentration von Ammoniumnitrat gewichtsmäßig größer als 80 % ist.
+- 16. Ammoniumnitrat (10/50): nicht spezifikationsgerechtes Material („Off-Specs“) und Düngemittel, die den Detonationstest nicht bestehen.
+Dies gilt für
+  - - zurückgewiesenes Material aus dem Produktionsprozess und für Ammoniumnitrat und Gemische von Ammoniumnitrat, reine Ammoniumnitrat-Düngemittel und AmmoniumnitratMischdünger/Volldünger gemäß den Anmerkungen 14 und 15, die vom Endverbraucher an einen Hersteller, eine Anlage zur vorübergehenden Lagerung oder eine Wiederaufarbeitungsanlage zum Zweck der Aufarbeitung, Wiederverwertung oder Behandlung zur sicheren Verwendung zurückgegeben werden oder wurden, weil sie die Anforderungen der Anmerkungen 14 und 15 nicht mehr erfüllen;
+  - - Düngemittel gemäß der Anmerkung 13 erster Gedankenstrich und der Anmerkung 14, die die Anforderungen des Anhangs III-2 der Richtlinie (EG) Nr. 2003/2003 nicht erfüllen.
+- 17. Kaliumnitrat (5 000/10 000)
+Dies gilt für Mehrnährstoffdünger auf der Basis von Kaliumnitrat (in geprillter oder granulierter Form), der dieselben gefährlichen Eigenschaften wie reines Kaliumnitrat hat.
+- 18. Kaliumnitrat (1 250/5 000)
+Dies gilt für Mehrnährstoffdünger auf der Basis von Kaliumnitrat (in kristalliner Form), der dieselben gefährlichen Eigenschaften wie reines Kaliumnitrat hat.
+- 19. Aufbereitetes Biogas
+Aufbereitetes Biogas ist unter Teil 2 Eintrag 18 einzustufen, wenn es nach anwendbaren Standards für gereinigtes und aufbereitetes Biogas aufbereitet wurde, so dass eine Erdgas äquivalente Qualität, einschließlich des Methangehalts, gewährleistet ist, und es höchstens 1 % Sauerstoff enthält.
+- 20. Polychlordibenzofurane und Polychlordibenzodioxine
+Die Berechnung der Mengen von Polychlordibenzofuranen und Polychlordibenzodioxinen erfolgt anhand der nachstehend aufgeführten Äquivalenzfaktoren:
+| WHO-Toxizitätsäquivalenzfaktor (TEF) 2005 |
+| 2,3,7,8-TCDD | 1 | 2,3,7,8-TCDF | 0,1 |
+| 1,2,3,7,8-PeCDD | 1 | 2,3,4,7,8-PeCDF | 0,3 |
+| 1,2,3,7,8-PeCDF | 0,03 |
+| 1,2,3,4,7,8-HxCDD | 0,1 |
+| 1,2,3,6,7,8-HxCDD | 0,1 | 1,2,3,4,7,8-HxCDF | 0,1 |
+| 1,2,3,7,8,9-HxCDD | 0,1 | 1,2,3,7,8,9-HxCDF | 0,1 |
+| 1,2,3,6,7,8-HxCDF | 0,1 |
+| 1,2,3,4,6,7,8-HpCDD | 0,01 | 2,3,4,6,7,8-HxCDF | 0,1 |
+| OCDD | 0,0003 | 1,2,3,4,6,7,8-HpCDF | 0,01 |
+| 1,2,3,4,7,8,9-HpCDF | 0,01 |
+| OCDF | 0,0003 |
+| (T = tetra, P = penta, Hx = hexa, Hp = hepta, O = octa) |
+Referenz - Van den Berg et al: The 2005 World Health Organization Re-evaluation of Human and Mammalian Toxic Equivalency Factors for Dioxins and Dioxin-like Compounds.
+- 21. Wenn dieser gefährliche Stoff auch unter P5a entzündbare Flüssigkeiten oder P5b entzündbare Flüssigkeiten fällt, finden für die Zwecke des 3. Abschnitts die niedrigsten Mengenschwellen Anwendung.
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"LBG40016359","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
