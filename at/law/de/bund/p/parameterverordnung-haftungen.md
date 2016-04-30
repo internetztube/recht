@@ -13,9 +13,9 @@ language_status: "official"
 # Parameterverordnung – Haftungen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40142742","since":"2013-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40186767","since":"2016-04-30","amended_by":"BGBl. II Nr. 253/2016"} -->
 
-§ 1. Der Auszahlungsrahmen der variablen Auszahlungen im Bereich der Haftungen (§ 1 Z 6 der Verordnung der Bundesministerin für Finanzen über die Festlegung der Bereiche, in denen variable Auszahlungsgrenzen zulässig sind, BGBl. II Nr. 325/2012) ändert sich in jenem Ausmaß, in dem Auszahlungen auf Grund der von der Bundesministerin für Finanzen gemäß § 82 BHG 2013 oder besonderen bundesgesetzlichen Ermächtigungen übernommenen Haftungen – mit Ausnahme jener aus Ausfallsbürgschaften (§ 1356 des Allgemeinen Bürgerlichen Gesetzbuches) – sowie auf Grund § 93a Abs. 3 des Bankwesengesetzes notwendig werden.
+§ 1. Der Auszahlungsrahmen der variablen Auszahlungen im Bereich der Haftungen (§ 1 Z 6 der Verordnung der Bundesministerin für Finanzen über die Festlegung der Bereiche, in denen variable Auszahlungsgrenzen zulässig sind, BGBl. II Nr. 325/2012) ändert sich in jenem Ausmaß, in dem Auszahlungen auf Grund der von der Bundesministerin für Finanzen gemäß § 82 BHG 2013 oder besonderen bundesgesetzlichen Ermächtigungen übernommenen Haftungen – mit Ausnahme jener aus Ausfallsbürgschaften (§ 1356 des Allgemeinen Bürgerlichen Gesetzbuches) – notwendig werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40142743","since":"2013-01-01"} -->
