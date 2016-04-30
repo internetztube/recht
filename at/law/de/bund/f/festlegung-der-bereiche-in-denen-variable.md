@@ -13,7 +13,7 @@ language_status: "official"
 # Festlegung der Bereiche, in denen variable Auszahlungsgrenzen zulässig sind
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40142676","since":"2013-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40186769","since":"2016-04-30","amended_by":"BGBl. II Nr. 254/2016"} -->
 
 § 1. Für folgende Bereiche werden variable Auszahlungsgrenzen festgelegt:
 - 1. gesetzliche Pensionsversicherung;
@@ -21,8 +21,9 @@ language_status: "official"
 - 3. Auszahlungen, die auf Grund finanzausgleichsrechtlicher Vorschriften von der Entwicklung des Abgabenaufkommens abhängig sind;
 - 4. Zweckzuschüsse nach dem Bundesgesetz über Krankenanstalten und Kuranstalten, BGBl. Nr. 1/1957 (Krankenanstaltenfinanzierung);
 - 5. Auszahlungen, die von der Europäischen Union im Rahmen der geteilten Haushaltsverwaltung gemäß Art. 53b der Verordnung Nr. 1605/2002 über die Haushaltsordnung für den Gesamthaushaltsplan der Europäischen Gemeinschaften, ABl. L Nr. 248 vom 16.09.2002, S. 1, refundiert werden (EU-Gebarung);
-- 6. Auszahlungen, die auf Grund der von der Bundesministerin für Finanzen übernommenen Haftungen – mit Ausnahme jener aus Ausfallsbürgschaften (§ 1356 des Allgemeinen Bürgerlichen Gesetzbuches) – sowie auf Grund § 93a Abs. 3 des Bankwesengesetzes notwendig sind;
-- 7. Auszahlungen, die auf Grund des Vertrages zur Einrichtung des Europäischen Stabilitätsmechanismus (ESM), BGBl. III Nr. 138/2012, notwendig werden.
+- 6. Auszahlungen, die auf Grund der von der Bundesministerin für Finanzen übernommenen Haftungen – mit Ausnahme jener aus Ausfallsbürgschaften (§ 1356 des Allgemeinen Bürgerlichen Gesetzbuches) – notwendig sind;
+- 7. Auszahlungen, die auf Grund von § 123c des Sanierungs- und Abwicklungsgesetzes (BaSAG) notwendig werden;
+- 8. Auszahlungen, die auf Grund des Vertrages zur Einrichtung des Europäischen Stabilitätsmechanismus (ESM), BGBl. III Nr. 138/2012, notwendig werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40142677","since":"2013-01-01"} -->
