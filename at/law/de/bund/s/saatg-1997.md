@@ -564,7 +564,7 @@ unentgeltlich zu dulden und
 - 2. ab welchen Mengen und mit welchen Angaben das Verbringen und die Einfuhr dem Bundesamt für Ernährungssicherheit anzuzeigen ist.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40033462","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
+<!-- {"label":"§ 37","id":"NOR40178714","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Überwachung**
 § 37. (1) Die Einfuhr einer Saatgutpartie aus Drittstaaten ist nur zulässig, wenn
@@ -579,12 +579,12 @@ unentgeltlich zu dulden und
 - 4. für amtliche oder amtlich beauftragte Prüfungen bestimmt ist oder
 - 5. für Züchtungs-, Forschungs- oder Ausstellungszwecke bestimmt ist oder
 - 6. für den persönlichen Gebrauch bestimmt ist.
-(3) Die Einfuhrbescheinigung oder die mit einem Vermerk über den Bestimmungszweck versehenen Frachtpapiere bilden die bei der zollamtlichen Abfertigung erforderlichen Unterlagen zur Anmeldung gemäß Art. 62 Abs. 2 der Verordnung (EWG) Nr. 2913/92 des Rates (Zollkodex) und Art. 218 Abs. 1 lit. d der Verordnung (EWG) Nr. 2454/93 der Kommission (Zollkodex-Durchführungsverordnung).
+(3) Die Einfuhrbescheinigung oder die mit einem Vermerk über den Bestimmungszweck versehenen Frachtpapiere bilden die bei der zollamtlichen Abfertigung erforderlichen Unterlagen zur Anmeldung gemäß Art. 163 der Verordnung (EU) Nr. 952/2013 zur Festlegung des Zollkodex der Union (Zollkodex), ABl. Nr. L 269 vom 10.10.2013 S. 1, in der Fassung der Berichtigung ABl. Nr. L 287 vom 29.10.2013 S. 90.
 (4) Saatgut unterliegt den Bestimmungen des Abs. 1 jedoch erst im Zeitpunkt, in dem
-- 1. es dem Zollamt zwecks Überführung in den zollrechtlich freien Verkehr oder zwecks Einlagerung in ein Lager des Typs D gestellt wird,
+- 1. es dem Zollamt zwecks Überführung in den zollrechtlich freien Verkehr gestellt wird,
 - 2. dem Zollamt im Fall des Anschreibeverfahrens eine Sammelanmeldung abzugeben ist,
 - 3. über das Saatgut entgegen den Zollvorschriften verfügt wird, es sei denn, diese Verfehlungen haben sich nachweislich auf die ordnungsgemäße Abwicklung des betreffenden Zollverfahrens nicht wirklich ausgewirkt, oder
-- 4. im Falle der vorübergehenden Verwendung die Zollschuld auf andere als die in Art. 201 des Zollkodex beschriebene Art entsteht.
+- 4. im Falle der vorübergehenden Verwendung die Zollschuld auf andere als die in Art. 77 des Zollkodex beschriebene Art entsteht.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40033463","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
