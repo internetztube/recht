@@ -22,28 +22,28 @@ language_status: "official"
 (Anm.: Abs. 3 bis Abs. 5 aufgehoben durch BGBl. I Nr. 151/2009)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12055306","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 2","id":"NOR40178573","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 § 2. (1) Bier im Sinne dieses Bundesgesetzes sind:
 - 1. die Erzeugnisse der Position 2203 der Kombinierten Nomenklatur;
 - 2. Mischungen von nichtalkoholischen Getränken mit Bier im Sinne der Z 1, die der Position 2206 der Kombinierten Nomenklatur zuzuordnen sind.
 (2) Kombinierte Nomenklatur im Sinne dieses Bundesgesetzes ist die Warennomenklatur nach Art. 1 der Verordnung (EWG) Nr. 2658/87 des Rates vom 23. Juli 1987 (ABl. EG Nr. L 256 S. 1) in der Fassung des Anhangs zur Verordnung (EG) Nr. 3009/95 der Kommission vom 22. Dezember 1995 (ABl. EG Nr. L 319 S. 1) und die dazu erlassenen Rechtsvorschriften.
-(3) Werden den Steuergegenstand bestimmende Untergliederungen der Kombinierten Nomenklatur geändert, ohne daß dies Auswirkungen auf den Steuergegenstand hat, beispielsweise durch Einführung zusätzlicher Untergliederungen, so hat der Bundesminister für Finanzen die dadurch bewirkten Änderungen der Bezeichnung des Steuergegenstandes durch Aufnahme in den Gebrauchszolltarif (§ 45 Abs. 1 Zollrechts-Durchführungsgesetz) in Wirksamkeit zu setzen. Der Gebrauchszolltarif ist insoweit verbindlich.
+(3) Werden den Steuergegenstand bestimmende Untergliederungen der Kombinierten Nomenklatur geändert, ohne daß dies Auswirkungen auf den Steuergegenstand hat, beispielsweise durch Einführung zusätzlicher Untergliederungen, so hat der Bundesminister für Finanzen die dadurch bewirkten Änderungen der Bezeichnung des Steuergegenstandes durch Aufnahme in den Gebrauchszolltarif (§ 51 Abs. 1 des Zollrechts-Durchführungsgesetzes, BGBl. Nr. 659/1994) in Wirksamkeit zu setzen. Der Gebrauchszolltarif ist insoweit verbindlich.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40115271","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 2a","id":"NOR40178574","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 § 2a. Im Sinne dieses Bundesgesetzes ist oder sind
 - 1. Systemrichtlinie: Richtlinie 2008/118/EG über das allgemeine Verbrauchsteuersystem und zur Aufhebung der Richtlinie 92/12/EWG (ABl. EG Nr. L 9 vom 14.1.2009, S. 12), in der jeweils geltenden Fassung;
-- 2. Zollkodex: die Verordnung (EWG) Nr. 2913/92 zur Festlegung des Zollkodex der Gemeinschaften (ABl. EG Nr. L 302 vom 19.10.1992, S. 1);
-- 3. Gebiet der Europäischen Gemeinschaft: das Gebiet, auf das die Systemrichtlinie Anwendung findet (EG-Verbrauchsteuergebiet);
-- 4. anderer Mitgliedstaat oder andere Mitgliedstaaten: das EG-Verbrauchsteuergebiet ohne das Steuergebiet;
-- 5. Drittgebiete: die in Art. 5 Abs. 2 der Systemrichtlinie genannten Gebiete, die außerhalb des EG-Verbrauchsteuergebiets liegen, aber zum Zollgebiet der Gemeinschaft gehören, und die in Art. 5 Abs. 3 der Systemrichtlinie genannten Gebiete;
-- 6. Drittländer: Staaten oder Gebiete, auf die der Vertrag zur Gründung der Europäischen Gemeinschaft keine Anwendung findet;
-- 7. Zollgebiet der Gemeinschaft: das Gebiet nach Art. 3 des Zollkodex;
+- 2. Zollkodex: die Verordnung (EU) Nr. 952/2013 zur Festlegung des Zollkodex der Union (ABl. Nr. L 269 vom 10.10.2013 S. 1, in der Fassung der Berichtigung ABl. Nr. L 287 vom 29.10.2013 S. 90);
+- 3. Gebiet der Europäischen Union: das Gebiet, auf das die Systemrichtlinie Anwendung findet (EU-Verbrauchsteuergebiet);
+- 4. anderer Mitgliedstaat oder andere Mitgliedstaaten: das EU-Verbrauchsteuergebiet ohne das Steuergebiet;
+- 5. Drittgebiete: die in Art. 5 Abs. 2 der Systemrichtlinie genannten Gebiete, die außerhalb des EU-Verbrauchsteuergebiets liegen, aber zum Zollgebiet der Europäischen Union gehören, und die in Art. 5 Abs. 3 der Systemrichtlinie genannten Gebiete;
+- 6. Drittländer: Staaten oder Gebiete, auf die der Vertrag über die Arbeitsweise der Europäischen Union keine Anwendung findet;
+- 7. Zollgebiet der Europäischen Union: das Gebiet nach Art. 4 des Zollkodex;
 - 8. Ort der Einfuhr:
-  - a) beim Eingang aus Drittländern der Ort, an dem sich das Bier bei seiner Überführung in den zollrechtlich freien Verkehr nach Art. 79 des Zollkodex befindet;
-  - b) beim Eingang aus Drittgebieten der Ort, an dem das Bier in sinngemäßer Anwendung von Art. 40 des Zollkodex zu gestellen ist.
+  - a) beim Eingang aus Drittländern der Ort, an dem sich das Bier bei seiner Überlassung zum zollrechtlich freien Verkehr nach Art. 201 des Zollkodex befindet;
+  - b) beim Eingang aus Drittgebieten der Ort, an dem das Bier in sinngemäßer Anwendung von Art. 139 des Zollkodex zu gestellen ist.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40115245","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
@@ -64,7 +64,7 @@ des im Abs. 1 angeführten Steuersatzes. Diese Ermäßigungen können nur im Weg
 (8) Die Erstattung der Biersteuer obliegt dem Zollamt Innsbruck. Der Antrag muß alle für die Erstattung maßgeblichen Angaben enthalten. Beizufügen sind die Unterlagen für den Nachweis oder die Glaubhaftmachung der Angaben. Stammt das Bier aus einem Mitgliedstaat oder Drittland, ist eine amtliche Bestätigung über die Gesamtjahreserzeugung der jeweiligen ausländischen Brauerei vorzulegen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40115246","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 4","id":"NOR40178575","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Steuerbefreiungen**
 § 4. (1) Von der Biersteuer ist befreit:
@@ -77,11 +77,11 @@ verwendet wird, sofern diese Verwendung gemäß § 6 Abs. 2 bewilligt wurde (Bie
 - 2. Bier, das für Zwecke des Steuerlagers untersucht und dabei verbraucht wird;
 - 3. Bier, das für Zwecke der amtlichen Aufsicht oder sonstigen behördlichen Aufsicht entnommen wird.
 (2) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung
-- 1. im Falle der Einfuhr von Bier dessen Steuerfreiheit unter den Voraussetzungen anzuordnen, unter denen es nach der Verordnung (EWG) Nr. 918/83 des Rates vom 28. März 1983 über das gemeinschaftliche System der Zollbefreiungen (ABl. EG Nr. L 105 S. 1) und anderen von der Europäischen Gemeinschaft erlassenen Rechtsvorschriften vom Zoll oder den Verbrauchsteuern befreit werden kann,
+- 1. im Falle der Einfuhr von Bier dessen Steuerfreiheit unter den Voraussetzungen anzuordnen, unter denen es nach der Verordnung (EG) Nr. 1186/2009 über das gemeinschaftliche System der Zollbefreiungen, ABl. Nr. L 324 vom 10.12.2009 S. 23, und anderen von der Europäischen Union erlassenen Rechtsvorschriften vom Zoll oder den Verbrauchsteuern befreit werden kann,
 - 2. die steuerfreie Verbringung von Bier aus anderen Mitgliedstaaten in das Steuergebiet unter den Voraussetzungen zu regeln, unter denen eine steuerfreie Einfuhr nach Z 1 erlaubt ist,
 - 3. den steuerfreien Bezug von Bier im Rahmen der diplomatischen und berufskonsularischen Beziehungen sowie zur Durchführung zwischenstaatlicher Verträge und den Bezug von Bier unter Steueraussetzung durch nach Art. 12 Abs. 1 der Systemrichtlinie begünstigte Personen und Einrichtungen zu regeln sowie die dazu notwendigen Verfahrensvorschriften zu erlassen,
 - 4. zur Durchführung insbesondere von Art. 14 und 41 der Systemrichtlinie Unternehmen auf Flughäfen oder an Bord von Flugzeugen oder Schiffen zu gestatten, Bier unversteuert zu beziehen und im grenzüberschreitenden Reiseverkehr steuerfrei zum Verbrauch an Bord oder im Rahmen bestimmter Mengen als Reisebedarf an Reisende abzugeben sowie die dazu notwendigen Verfahrensvorschriften zu erlassen,
-- 5. die Biersteuer von der Eingangsabgabenfreiheit nach § 2 Abs. 1 des Zollrechts-Durchführungsgesetzes auszunehmen, soweit dies zur Umsetzung der von der Europäischen Gemeinschaft erlassenen Rechtsvorschriften oder zur Gewährleistung der Gleichmäßigkeit der Besteuerung erforderlich ist.
+- 5. die Biersteuer von der Eingangsabgabenfreiheit nach § 2 Abs. 1 des Zollrechts-Durchführungsgesetzes auszunehmen, soweit dies zur Umsetzung der von der Europäischen Union erlassenen Rechtsvorschriften oder zur Gewährleistung der Gleichmäßigkeit der Besteuerung erforderlich ist.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40143669","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
@@ -227,7 +227,7 @@ verwendet wird, sofern diese Verwendung gemäß § 6 Abs. 2 bewilligt wurde (Bie
 - 3. zur Erleichterung des Warenverkehrs oder im Interesse der heimischen Wirtschaft mit anderen Mitgliedstaaten Vereinbarungen zu schließen, um in jenen Fällen, in denen Bier häufig und regelmäßig unter Steueraussetzung zwischen zwei oder mehreren Mitgliedstaaten befördert wird, Verfahrensvereinfachungen vorzusehen, wenn durch diese Vereinbarungen die Gegenseitigkeit gewährleistet wird und eine Beeinträchtigung steuerlicher Interessen der Republik Österreich nicht zu befürchten ist.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40115253","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 15","id":"NOR40178576","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Verkehr unter Steueraussetzung im Steuergebiet**
 § 15. (1) Bier darf unter Steueraussetzung befördert werden aus Steuerlagern im Steuergebiet oder von registrierten Versendern (§ 18) vom Ort der Einfuhr im Steuergebiet
@@ -236,11 +236,11 @@ verwendet wird, sofern diese Verwendung gemäß § 6 Abs. 2 bewilligt wurde (Bie
 - 3. soweit die Voraussetzungen für die Steuerfreiheit nach den internationalen Übereinkommen und zwischenstaatlichen Verträgen vorliegen, zu diplomatischen Missionen, konsularischen Vertretungen oder zu den in internationalen Übereinkommen und Amtssitzabkommen vorgesehenen internationalen Einrichtungen
 im Steuergebiet.
 (2) Das Bier ist unverzüglich vom Inhaber des beziehenden Steuerlagers in sein Steuerlager oder vom Inhaber des Bierverwendungsbetriebes in seinen Betrieb aufzunehmen oder von den im Abs. 1 Z 3 genannten Empfängern zu übernehmen.
-(3) In den Fällen des Abs. 1 beginnt die Beförderung unter Steueraussetzung, wenn das Bier das Steuerlager verlässt oder am Ort der Einfuhr in den zollrechtlich freien Verkehr nach Art. 79 des Zollkodex überführt worden ist und endet mit der Aufnahme oder Übernahme des Bieres.
+(3) In den Fällen des Abs. 1 beginnt die Beförderung unter Steueraussetzung, wenn das Bier das Steuerlager verlässt oder am Ort der Einfuhr zum zollrechtlich freien Verkehr nach Art. 201 des Zollkodex überlassen worden ist und endet mit der Aufnahme oder Übernahme des Bieres.
 (4) Der Inhaber des abgebenden Steuerlagers oder der registrierte Versender hat Sicherheit für den Versand in Höhe der Steuer zu leisten, die bei einer Entnahme des Bieres in den freien Verkehr entstehen würde, wenn Anzeichen für eine Gefährdung der Einbringlichkeit der Biersteuer erkennbar sind. Besteht eine ausreichende Lagersicherheit, deckt diese auch den Versand ab. Das Zollamt kann auf Antrag zulassen, dass die Sicherheit durch den Beförderer oder den Empfänger des Bieres geleistet wird.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40115254","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 16","id":"NOR40178577","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Verkehr unter Steueraussetzung mit anderen Mitgliedstaaten**
 § 16. (1) Bier darf unter Steueraussetzung, auch über Drittländer oder Drittgebiete, befördert werden
@@ -261,7 +261,7 @@ Im Falle der Z 2 hat der Inhaber des abgebenden Steuerlagers (Versender) oder de
 - 1. vom Inhaber des abgebenden Steuerlagers oder vom registrierten Versender aus dem Steuergebiet in den anderen Mitgliedstaat zu verbringen,
 - 2. vom Inhaber des beziehenden Steuerlagers in sein Steuerlager oder vom registrierten Empfänger in seinen Betrieb im Steuergebiet aufzunehmen, sofern Abs. 1 Z 1 lit. c (Direktlieferung) keine Anwendung findet,
 - 3. von den in § 15 Abs. 1 Z 3 genannten Empfängern zu übernehmen.
-(3) In den Fällen des Abs. 1 Z 2 beginnt die Beförderung unter Steueraussetzung, wenn das Bier das Steuerlager verlässt oder am Ort der Einfuhr in den zollrechtlich freien Verkehr überführt worden ist. In den Fällen des Abs. 1 Z 1 in Verbindung mit Abs. 2 endet die Beförderung unter Steueraussetzung mit der Aufnahme des Bieres in das Steuerlager oder mit der Übernahme des Bieres durch den registrierten Empfänger, durch den Empfänger einer Direktlieferung oder durch die in § 15 Abs. 1 Z 3 genannten Empfänger.
+(3) In den Fällen des Abs. 1 Z 2 beginnt die Beförderung unter Steueraussetzung, wenn das Bier das Steuerlager verlässt oder am Ort der Einfuhr zum zollrechtlich freien Verkehr überlassen worden ist. In den Fällen des Abs. 1 Z 1 in Verbindung mit Abs. 2 endet die Beförderung unter Steueraussetzung mit der Aufnahme des Bieres in das Steuerlager oder mit der Übernahme des Bieres durch den registrierten Empfänger, durch den Empfänger einer Direktlieferung oder durch die in § 15 Abs. 1 Z 3 genannten Empfänger.
 (4) Mit der Aufnahme des Bieres in den Betrieb des registrierten Empfängers entsteht die Steuerschuld, es sei denn, es ist im Rahmen einer Bewilligung zur steuerfreien Verwendung bezogen worden. In den Fällen von Direktlieferungen entsteht die Steuerschuld mit dem Empfang des Bieres am Ort der Direktlieferung. Steuerschuldner ist der registrierte Empfänger. Für die Anmeldung und Entrichtung der Steuer gilt § 10 Abs. 1 bis 4, 5a, 6 und 7 sinngemäß.
 
 ## § 17
@@ -297,16 +297,16 @@ Die Unterlagen für den Nachweis oder die Glaubhaftmachung der Angaben sind dem 
 § 21. Ist nach einer Bestimmung dieses Bundesgesetzes die Leistung einer Sicherheit vorgesehen, überschreitet die Höhe der Sicherheit jedoch den Betrag von 100 Euro nicht, ist die Leistung der Sicherheit nur erforderlich, wenn sonst der Eingang der Biersteuer gefährdet oder erschwert würde. Dies gilt jedoch nicht in den Fällen des § 16 Abs. 1 Z 2.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40115257","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 22","id":"NOR40178578","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **5. Ausfuhr unter Steueraussetzung**
-§ 22. (1) Bier darf unter Steueraussetzung, auch über Drittländer oder Drittgebiete, aus Steuerlagern im Steuergebiet oder von registrierten Versendern vom Ort der Einfuhr im Steuergebiet zu einem Ort befördert werden, an dem das Bier das EG-Verbrauchsteuergebiet verlässt.
+§ 22. (1) Bier darf unter Steueraussetzung, auch über Drittländer oder Drittgebiete, aus Steuerlagern im Steuergebiet oder von registrierten Versendern vom Ort der Einfuhr im Steuergebiet zu einem Ort befördert werden, an dem das Bier das EU-Verbrauchsteuergebiet verlässt.
 (2) Der Inhaber des Steuerlagers oder der registrierte Versender hat das Bier unverzüglich auszuführen.
-(3) In den Fällen des Abs. 1 beginnt die Beförderung unter Steueraussetzung, wenn das Bier das Steuerlager verlässt oder am Ort der Einfuhr in den zollrechtlich freien Verkehr überführt worden ist. Die Beförderung unter Steueraussetzung endet, wenn das Bier das EG-Verbrauchsteuergebiet verlässt.
+(3) In den Fällen des Abs. 1 beginnt die Beförderung unter Steueraussetzung, wenn das Bier das Steuerlager verlässt oder am Ort der Einfuhr zum zollrechtlich freien Verkehr überlassen worden ist. Die Beförderung unter Steueraussetzung endet, wenn das Bier das EU-Verbrauchsteuergebiet verlässt.
 (4) Wird das Bier unmittelbar aus dem Steuergebiet ausgeführt, gilt für die Sicherheitsleistung § 15 Abs. 4 sinngemäß. Wird das Bier über andere Mitgliedstaaten ausgeführt, gilt § 16 Abs. 1 zweiter bis vierter Satz sinngemäß.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40115258","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 23","id":"NOR40178579","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **6. Unregelmäßigkeiten im Verkehr unter Steueraussetzung**
 § 23. (1) Als Unregelmäßigkeit gilt ein während der Beförderung von Bier unter Steueraussetzung eintretender Fall, mit Ausnahme der in § 7 Abs. 4 geregelten Fälle, auf Grund dessen die Beförderung oder ein Teil der Beförderung nicht ordnungsgemäß beendet werden kann.
@@ -316,31 +316,31 @@ Die Unterlagen für den Nachweis oder die Glaubhaftmachung der Angaben sind dem 
 - 1. am Bestimmungsort eingetroffen ist und die Beförderung ordnungsgemäß beendet wurde oder
 - 2. auf Grund einer außerhalb des Steuergebiets eingetretenen oder als eingetreten geltenden Unregelmäßigkeit nicht am Bestimmungsort eingetroffen ist.
 (5) Hatte die Person, die für die Beförderung Sicherheit geleistet hat (§ 16 Abs. 1 und § 22 Abs. 4) keine Kenntnis davon, dass das Bier nicht an seinem Bestimmungsort eingetroffen ist, und konnte sie auch keine Kenntnis davon haben, so hat sie innerhalb einer Frist von einem Monat ab Übermittlung dieser Information durch das Zollamt die Möglichkeit, den Nachweis nach Abs. 4 zu führen.
-(6) Wird in den Fällen der Abs. 3 und 4 vor Ablauf einer Frist von drei Jahren ab dem Tag, an dem die Beförderung begonnen hat, festgestellt, dass die Unregelmäßigkeit in einem anderen Mitgliedstaat eingetreten und die Steuer in diesem Mitgliedstaat nachweislich erhoben oder dass das Bier nachweislich aus dem EG-Verbrauchsteuergebiet ausgeführt worden ist, ist die im Steuergebiet entrichtete Steuer auf Antrag zu erstatten. Die Erstattung obliegt dem Zollamt, bei dem der zu erstattende Betrag entrichtet wurde.
+(6) Wird in den Fällen der Abs. 3 und 4 vor Ablauf einer Frist von drei Jahren ab dem Tag, an dem die Beförderung begonnen hat, festgestellt, dass die Unregelmäßigkeit in einem anderen Mitgliedstaat eingetreten und die Steuer in diesem Mitgliedstaat nachweislich erhoben oder dass das Bier nachweislich aus dem EU-Verbrauchsteuergebiet ausgeführt worden ist, ist die im Steuergebiet entrichtete Steuer auf Antrag zu erstatten. Die Erstattung obliegt dem Zollamt, bei dem der zu erstattende Betrag entrichtet wurde.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40115259","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 24","id":"NOR40178580","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **7. Einfuhren aus Drittländern oder Drittgebieten**
 **Einfuhr**
 § 24. (1) Einfuhr ist
-- 1. der Eingang von Bier aus Drittländern oder Drittgebieten in das Steuergebiet, es sei denn, das Bier befindet sich beim Eingang in das EG-Verbrauchsteuergebiet in einem zollrechtlichen Nichterhebungsverfahren;
-- 2. die Entnahme von Bier aus einem zollrechtlichen Nichterhebungsverfahren im Steuergebiet, es sei denn, es schließt sich ein weiteres zollrechtliches Nichterhebungsverfahren an.
-(2) Zollrechtliche Nichterhebungsverfahren sind
-- 1. beim Eingang von Bier im zollrechtlichen Status als Nichtgemeinschaftsware aus Drittländern oder Drittgebieten:
-  - a) die nach Titel III Kapitel 1 bis 4 des Zollkodex vorgesehenen besonderen Verfahren der Zollüberwachung beim Eingang in das Zollgebiet der Gemeinschaft,
-  - b) die vorübergehende Verwahrung nach Titel III Kapitel 5 des Zollkodex,
-  - c) die Verfahren in Freizonen oder Freilagern nach Titel IV Kapitel 3 Abschnitt 1 des Zollkodex,
-  - d) alle in Art. 84 Abs. 1 Buchstabe a des Zollkodex genannten Verfahren;
-- 2. beim Eingang von Bier im zollrechtlichen Status als Gemeinschaftsware aus Drittgebieten in sinngemäßer Anwendung die nach Titel III Kapitel 1 bis 4 des Zollkodex vorgesehenen besonderen Verfahren der Zollüberwachung beim Eingang in das Zollgebiet der Gemeinschaft.
+- 1. der Eingang von Bier aus Drittländern oder Drittgebieten in das Steuergebiet, es sei denn, das Bier befindet sich beim Eingang in das EU-Verbrauchsteuergebiet in der vorübergehenden Verwahrung oder einem zollrechtlichen besonderen Verfahren;
+- 2. die Entnahme von Bier aus einem zollrechtlichen besonderen Verfahren im Steuergebiet, es sei denn, es schließt sich ein weiteres zollrechtliches besonderes Verfahren an.
+(2) Zollrechtliche besondere Verfahren sind
+- 1. beim Eingang von Bier im zollrechtlichen Status als Nicht-Unionsware aus Drittländern oder Drittgebieten:
+  - a) die nach Titel IV Kapitel 1 und Kapitel 2 Abschnitt 1 und 2 des Zollkodex vorgesehenen besonderen Verfahren der Zollüberwachung beim Eingang in das Zollgebiet der Europäischen Union,
+(Anm.: lit. b aufgehoben durch BGBl. I Nr. 163/2015)
+  - c) die Verfahren in Freizonen nach Titel VII Kapitel 3 Abschnitt 3 des Zollkodex,
+  - d) der Versand, das Zolllager, die aktive Veredelung und die vorübergehende Verwendung;
+- 2. beim Eingang von Bier im zollrechtlichen Status als Unionsware aus Drittgebieten in sinngemäßer Anwendung die nach Titel IV Kapitel 1 und Kapitel 2 Abschnitt 1 und 2 des Zollkodex vorgesehenen besonderen Verfahren der Zollüberwachung beim Eingang in das Zollgebiet der Europäischen Union.
 (3) Für die Erhebung der Biersteuer gelten, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sinngemäß die Zollvorschriften.
 (4) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung Vorschriften zu Abs. 3 zu erlassen und die Besteuerung abweichend von Abs. 3 zu regeln, soweit dies die besonderen Verhältnisse bei der Einfuhr erfordern.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40115260","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 25","id":"NOR40178581","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
-**Unregelmäßigkeiten im zollrechtlichen Nichterhebungsverfahren**
-§ 25. Treten in einem zollrechtlichen Nichterhebungsverfahren, in dem sich Bier befindet, Unregelmäßigkeiten ein, gilt Art. 215 des Zollkodex sinngemäß.
+**Unregelmäßigkeiten im besonderen Verfahren**
+§ 25. Treten in einem zollrechtlichen besonderen Verfahren, in dem sich Bier befindet, Unregelmäßigkeiten ein, gilt Art. 87 des Zollkodex sinngemäß.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40115261","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
@@ -427,11 +427,11 @@ Der Steuerschuldner ist der Bezieher und jede Person, in deren Gewahrsame sich d
 (5) Die Erstattung oder Vergütung der Biersteuer obliegt dem Zollamt, in dessen Bereich der Berechtigte seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen, dem Zollamt Innsbruck.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40115265","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 32","id":"NOR40178582","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **9. Amtliche Aufsicht**
 § 32. (1) Die Herstellung, die Lagerung, die Beförderung, der Handel, die Bearbeitung, die Verarbeitung und die Verwendung von Bier sowie die Tätigkeit des Beauftragten nach § 29 Abs. 5 unterliegen im Steuergebiet der amtlichen Aufsicht. Die Herstellung von bierähnlichen Getränken mit einem Alkoholgehalt von 0,5% vol. und weniger unterliegt ebenfalls der amtlichen Aufsicht.
-(2) Die amtliche Aufsicht umfasst alle Überwachungsmaßnahmen des Zollamtes, die erforderlich sind, um zu verhindern, dass Bier der Besteuerung im Steuergebiet oder im übrigen Gebiet der Europäischen Gemeinschaft entzogen wird.
+(2) Die amtliche Aufsicht umfasst alle Überwachungsmaßnahmen des Zollamtes, die erforderlich sind, um zu verhindern, dass Bier der Besteuerung im Steuergebiet oder im übrigen Gebiet der Europäischen Union entzogen wird.
 (3) Die amtliche Aufsicht obliegt dem Zollamt, in dessen Bereich sich der zu beaufsichtigende Betrieb, der Geschäftssitz des Beauftragten, das zu beaufsichtigende Transportmittel oder Transportbehältnis oder die zu beaufsichtigende Ware befinden.
 
 ## § 33
