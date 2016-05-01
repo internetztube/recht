@@ -254,7 +254,7 @@ zu sein hat. Der Hinweis auf die Sorte kann auch bei einer Sorte erfolgen, die a
 - 3. weitere Erfordernisse für die Antragstellung, insbesondere Zeitpunkt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40009075","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 14","id":"NOR40178702","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **3. Abschnitt**
 **Sonstige Bestimmungen**
@@ -262,7 +262,7 @@ zu sein hat. Der Hinweis auf die Sorte kann auch bei einer Sorte erfolgen, die a
 § 14. (1) Pflanzgut aus Drittländern, das hinsichtlich der Anforderungen für Versorger, der Echtheit, der Merkmale, des Nährsubstrates, der Überprüfungsregelung, der Verpackung, der Kennzeichnung und gegebenenfalls der Plombierung sowie des Pflanzenschutzes die gleiche Gewähr bietet wie Pflanzgut, das die Vorschriften dieses Bundesgesetzes erfüllt, darf eingeführt werden, sofern eine Gleichstellungsfeststellung der Europäischen Gemeinschaft vorliegt. Im Begleitdokument ist zusätzlich das Ursprungsland anzugeben.
 (2) Anderes Pflanzgut darf nur eingeführt werden, wenn das Pflanzgut bestimmte Anforderungen, die mindestens jenen dieses Bundesgesetzes entsprechen, erfüllt. Die näheren Voraussetzungen hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Umsetzung von Rechtsvorschriften der Europäischen Gemeinschaft durch Verordnung festzulegen.
 (3) Die Einfuhrkontrolle nach diesem Bundesgesetz ist von der gemäß § 30 des Pflanzenschutzgesetzes 1995 für die phytosanitäre Einfuhrkontrolle zuständigen Behörde unter Anwendung des § 31 und des § 33 Abs. 1 und 2 des Pflanzenschutzgesetzes 1995 durchzuführen.
-(4) Das Begleitdokument oder das Pflanzengesundheitszeugnis, das die Anforderungen gemäß Abs. 1 und 2 erfüllt, bildet bei der zollamtlichen Abfertigung eine erforderliche Unterlage zur Anmeldung gemäß Art. 62 Abs. 2 der Verordnung (EWG) Nr. 2913/92 des Rates (Zollkodex) und Art. 218 Abs. 1 Buchstabe d der Verordnung (EWG) Nr. 2454/93 der Kommission (Zollkodex-Durchführungsverordnung).
+(4) Das Begleitdokument oder das Pflanzengesundheitszeugnis, das die Anforderungen gemäß Abs. 1 und 2 erfüllt, bildet bei der zollamtlichen Abfertigung eine erforderliche Unterlage zur Anmeldung gemäß Art. 163 der Verordnung (EU) Nr. 952/2013 zur Festlegung des Zollkodex der Union (Zollkodex), ABl. Nr. L 269 vom 10.10.2013 S. 1, in der Fassung der Berichtigung ABl. Nr. L 287 vom 29.10.2013 S. 90.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40022885","since":"2002-01-01","amended_by":"BGBl. I Nr. 108/2001"} -->
