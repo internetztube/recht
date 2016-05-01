@@ -25,7 +25,7 @@ language_status: "official"
 (3) Dieses Bundesgesetz gilt nicht für Vermehrungsgut für Versuche, Züchtungsvorhaben, wissenschaftliche Zwecke oder für Vermehrungsgut, das zur Ausfuhr oder Wiederausfuhr in Drittländer bestimmt ist, ausgenommen die Nachweispflicht gemäß § 33 Abs. 2.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40109981","since":"2009-08-19","amended_by":"BGBl. I Nr. 86/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40178614","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes ist:
@@ -70,7 +70,7 @@ Vorrätighalten oder Anbieten zum Verkauf, Verkauf oder Belieferung Dritter, ein
 - 11. Partie:
 Eine bestimmte Menge ein und derselben Ware, die in Bezug auf Zusammensetzung homogen ist.
 - 12. Einfuhr:
-Überführung in den zollrechtlich freien Verkehr gemäß Art. 4 Z 16 Buchstabe a der Verordnung (EWG) Nr. 2913/92 des Rates (Zollkodex).
+Überführung in den zollrechtlich freien Verkehr gemäß Art. 5 Z 16 Buchstabe a der Verordnung (EU) Nr. 952/2013 zur Festlegung des Zollkodex der Union (Zollkodex), ABl. Nr. L 269 vom 10.10.2013 S. 1, in der Fassung der Berichtigung ABl. Nr. L 287 vom 29.10.2013 S. 90.
 - 13. Ausfuhr:
 Verbringen in ein Drittland.
 - 14. Forstsamen- und Forstpflanzenbetrieb:
@@ -428,10 +428,10 @@ auf Antrag des Verfügungsberechtigten zuzulassen, wenn sie hinsichtlich ihrer g
 (3) Die Einfuhrbewilligung ist befristet und mit Auflagen und Bedingungen zu erteilen, wenn dies zur Sicherung der Einhaltung der Bestimmungen dieses Bundesgesetzes erforderlich ist. So können insbesondere Einzelheiten über den näheren Vorgang der Kontrolle am Bestimmungsort vorgeschrieben werden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40109997","since":"2009-08-19","amended_by":"BGBl. I Nr. 86/2009"} -->
+<!-- {"label":"§ 29","id":"NOR40178615","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Einfuhrkontrolle von Saatgut**
-§ 29. Die Einfuhrbewilligung bildet bei der Überführung von Saatgut in den zollrechtlich freien Verkehr eine erforderliche Unterlage zur Anmeldung gemäß Art. 62 Abs. 2 der Verordnung (EWG) Nr. 2913/92 des Rates (Zollkodex) und Art. 218 Abs. 1 Buchstabe d der Verordnung (EWG) Nr. 2454/93 der Kommission (Zollkodex-Durchführungsverordnung).
+§ 29. Die Einfuhrbewilligung bildet bei der Überführung von Saatgut in den zollrechtlich freien Verkehr eine erforderliche Unterlage zur Anmeldung gemäß Art. 163 des Zollkodex.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40109998","since":"2009-08-19","amended_by":"BGBl. I Nr. 86/2009"} -->
