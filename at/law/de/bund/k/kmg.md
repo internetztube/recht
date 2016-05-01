@@ -121,11 +121,11 @@ handelt.
 (3) Eine Bewilligung gemäß § 3 ist nicht erforderlich für Ausfuhren in einen anderen EU-Mitgliedstaat zum Zwecke einer Vorführung, Ausstellung, Wartung oder Reparatur sowie zum Zwecke der Rücksendung im Anschluss an einen derartigen Vorgang. Dies gilt nicht, wenn es sich dabei um Kriegsmaterial im Sinne des Abs. 2a Z 2 handelt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40129942","since":"2012-06-30","amended_by":"BGBl. I Nr. 72/2011"} -->
+<!-- {"label":"§ 6","id":"NOR40178617","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Zoll**
 § 6. (1) Die Zollbehörden und ihre Organe haben im Rahmen der ihnen gemäß § 29 des Zollrechts-Durchführungsgesetzes (ZollR-DG), BGBl. Nr. 659/1994, eingeräumten Befugnisse an der Vollziehung dieses Bundesgesetzes mitzuwirken.
-(2) Die Bewilligung gemäß § 3 ist eine erforderliche Unterlage zur Zollanmeldung gemäß Art. 62 Abs. 2 der Verordnung (EWG) Nr. 2913/92 zur Festlegung des Zollkodex der Gemeinschaften, ABl. Nr. L 302 vom 19.10.1992 S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 1791/2006, ABl. Nr. L 363 vom 20.12.2006 S. 1, in der Fassung der Berichtigung ABl. Nr. L 205 vom 22.07.1998 S. 75.
+(2) Die Bewilligung gemäß § 3 ist eine erforderliche Unterlage zur Zollanmeldung gemäß Art. 163 der Verordnung (EU) Nr. 952/2013 zur Festlegung des Zollkodex der Union, ABl. Nr. L 269 vom 10.10.2013 S. 1, in der Fassung der Berichtigung ABl. Nr. L 287 vom 29.10.2013 S. 90.
 (3) Bei Transitflügen mit Zwischenlandung ist Kriegsmaterial, auch wenn keine Entladung erfolgt, dem Zollamt zu stellen.
 
 ## § 7
