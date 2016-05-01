@@ -527,22 +527,22 @@ berechtigt sein.
 (6) Der Begleitschein stellt den Nachweis des rechtmäßigen Besitzes der darin genannten Schieß- und Sprengmittel dar. Der Begleitschein ist bei der Verbringung mitzuführen und auf Verlangen den Sicherheitsbehörden oder den Organen des öffentlichen Sicherheitsdienstes oder den Zollbehörden und ihren Organen im Rahmen der diesen gemäß § 29 ZollR-DG eingeräumten Befugnisse auszuhändigen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40112215","since":"2010-01-01"} -->
+<!-- {"label":"§ 31","id":"NOR40178904","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **2. Abschnitt**
 **Einfuhr und Durchfuhr**
 **Einfuhrgenehmigung für Drittstaaten**
 § 31. (1) Die Einfuhr von Schieß- und Sprengmitteln gemäß § 3 Abs. 3 ist nur auf Grund einer behördlichen Bewilligung erlaubt. Die Bewilligung wird durch Ausstellung einer Einfuhrgenehmigung erteilt. Die Einfuhrgenehmigung hat inhaltlich dem Muster der Anlage F zu entsprechen.
 (2) Für die Erteilung der Einfuhrgenehmigung gelten die Bestimmungen des § 29 Abs. 2 bis 6 sinngemäß.
-(3) Die Einfuhrgenehmigung stellt den Nachweis des rechtmäßigen Besitzes der darin genannten Schieß- und Sprengmittel dar. Die Einfuhr darf nur durch den in der Einfuhrgenehmigung genannten Transporteur erfolgen. Die Einfuhrgenehmigung bildet eine erforderliche Unterlage zur Zollanmeldung gemäß Art. 62 Abs. 2 des Zollkodex. Die Einfuhrgenehmigung ist bei der Einfuhr mitzuführen und auf Verlangen den Sicherheitsbehörden oder den Organen des öffentlichen Sicherheitsdienstes auszuhändigen.
+(3) Die Einfuhrgenehmigung stellt den Nachweis des rechtmäßigen Besitzes der darin genannten Schieß- und Sprengmittel dar. Die Einfuhr darf nur durch den in der Einfuhrgenehmigung genannten Transporteur erfolgen. Die Einfuhrgenehmigung bildet eine erforderliche Unterlage zur Zollanmeldung gemäß Art. 163 der Verordnung (EU) Nr. 952/2013 zur Festlegung des Zollkodex der Union, ABl. Nr. L 269 vom 10.10.2013 S. 1, in der Fassung der Berichtigung ABl. Nr. L 287 vom 29.10.2013 S. 90. Die Einfuhrgenehmigung ist bei der Einfuhr mitzuführen und auf Verlangen den Sicherheitsbehörden oder den Organen des öffentlichen Sicherheitsdienstes auszuhändigen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40112216","since":"2010-01-01"} -->
+<!-- {"label":"§ 32","id":"NOR40178905","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Durchfuhrgenehmigung für Drittstaaten**
 § 32. (1) Die Durchfuhr von Schieß- und Sprengmitteln gemäß § 3 Abs. 4 ist nur auf Grund einer behördlichen Bewilligung erlaubt. Die Bewilligung wird durch Ausstellung einer Durchfuhrgenehmigung erteilt. Die Durchfuhrgenehmigung hat dem Muster der Anlage G zu entsprechen.
 (2) Für die Erteilung der Durchfuhrgenehmigung gelten die Bestimmungen des § 30 Abs. 2 bis 5 sinngemäß.
-(3) Die Durchfuhrgenehmigung stellt den Nachweis des rechtmäßigen Besitzes der darin genannten Schieß- und Sprengmittel dar. Die Durchfuhrgenehmigung bildet eine erforderliche Unterlage zur Zollanmeldung gemäß Art. 62 Abs. 2 des Zollkodex. Die Durchfuhrgenehmigung ist bei der Durchfuhr mitzuführen und auf Verlangen den Sicherheitsbehörden oder Organen des öffentlichen Sicherheitsdienstes auszuhändigen.
+(3) Die Durchfuhrgenehmigung stellt den Nachweis des rechtmäßigen Besitzes der darin genannten Schieß- und Sprengmittel dar. Die Durchfuhrgenehmigung bildet eine erforderliche Unterlage zur Zollanmeldung gemäß Art. 163 der Verordnung (EU) Nr. 952/2013 zur Festlegung des Zollkodex der Union, ABl. Nr. L 269 vom 10.10.2013 S. 1, in der Fassung der Berichtigung ABl. Nr. L 287 vom 29.10.2013 S. 90. Die Durchfuhrgenehmigung ist bei der Durchfuhr mitzuführen und auf Verlangen den Sicherheitsbehörden oder Organen des öffentlichen Sicherheitsdienstes auszuhändigen.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40175953","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->

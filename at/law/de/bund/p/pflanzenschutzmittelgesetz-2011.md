@@ -144,7 +144,7 @@ Sie haben den Verfügungsberechtigten auf die Rechtswidrigkeit seines Verhaltens
 (4) Die Geschäfts- und Betriebsinhaber haben die im Abs. 1 genannten Pflichten zu den üblichen Geschäfts- oder Betriebszeiten auch während ihrer Abwesenheit durch einen verantwortlichen Beauftragten zu erfüllen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40126815","since":"2011-06-14"} -->
+<!-- {"label":"§ 12","id":"NOR40178704","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Einfuhr**
 § 12. (1) Pflanzenschutzmittel der Position 3808 der kombinierten Nomenklatur (Verordnung (EWG) Nr. 2658/87 vom 23. Juli 1987 über die zolltarifliche und statistische Nomenklatur sowie den Gemeinsamen Zolltarif) mit Herkunft oder Ursprung in Drittländern dürfen nur eingeführt werden, wenn der Zollstelle eine Bestätigung des Bundesamtes für Ernährungssicherheit vorgelegt wird.
@@ -158,7 +158,7 @@ Sie haben den Verfügungsberechtigten auf die Rechtswidrigkeit seines Verhaltens
 (4) Eine Bestätigung für Zwecke des Zollverfahrens ist auf Antrag weiters dann auszustellen, wenn es sich bei Waren der Position 3808 oder bei Waren der in einer gemäß § 6 erlassenen Verordnung angeführten Positionen des Gemeinsamen Zolltarifs nicht um Pflanzenschutzmittel handelt.
 (5) Die Bestätigung ist ein Jahr ab Ausstellung gültig.
 (6) Der Antrag ist mit Bescheid abzuweisen, wenn die Voraussetzungen für die Ausstellung der Bestätigung nicht vorliegen.
-(7) Die Bestätigung bildet bei der Einfuhrabfertigung an der Zollstelle eine erforderliche Unterlage zur Anmeldung gemäß Art. 62 Abs. 2 des Zollkodex und Art. 218 Abs. 1 Buchstabe d der Verordnung (EWG) Nr. 2454/93 der Kommission (Zollkodex-Durchführungsverordnung).
+(7) Die Bestätigung bildet bei der Einfuhrabfertigung an der Zollstelle eine erforderliche Unterlage zur Anmeldung gemäß Art. 163 der Verordnung (EU) Nr. 952/2013 zur Festlegung des Zollkodex der Union (Zollkodex), ABl. Nr. L 269 vom 10.10.2013 S. 1, in der Fassung der Berichtigung ABl. Nr. L 287 vom 29.10.2013 S. 90.
 (8) Bestätigungen, die unrichtig geworden sind, dürfen den Zollstellen nicht mehr vorgelegt werden.
 
 ## § 13

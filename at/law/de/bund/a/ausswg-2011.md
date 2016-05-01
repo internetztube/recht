@@ -13,7 +13,7 @@ language_status: "official"
 # Außenwirtschaftsgesetz 2011
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40147443","since":"2013-02-26","amended_by":"BGBl. I Nr. 37/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40178503","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **1. Hauptstück**
 **Allgemeine Bestimmungen**
@@ -24,7 +24,7 @@ language_status: "official"
 - 3. „Technologie“: technisches Wissen, insbesondere technisches Wissen zur Entwicklung, Fertigung, Anwendung, für den Betrieb, die Inbetriebnahme, Installation oder Instandhaltung von Ausrüstung oder Materialien, das nicht allgemein zugänglich ist;
 - 4. „Verteidigungsgüter“: Güter, die in die Militärgüterliste der Europäischen Union aufgenommen und in einer Verordnung gemäß Abs. 2 bestimmt wurden;
 - 5. „Güter mit doppeltem Verwendungszweck“: Güter, die sowohl für zivile als auch für militärische Zwecke verwendet werden können, darin eingeschlossen sind alle Waren, die sowohl für nichtexplosive Zwecke als auch für jedwede Form der Unterstützung bei der Herstellung von Kernwaffen oder sonstigen Kernsprengkörpern verwendet werden können;
-- 6. „Zollgebiet der Europäischen Union“: das in Art. 3 des Zollkodex der Gemeinschaften, Verordnung (EWG) Nr. 2913/92, ABl. Nr. L 302 vom 19.10.1992 S. 1, bestimmte Gebiet;
+- 6. „Zollgebiet der Europäischen Union“: das in Art. 4 der Verordnung (EU) Nr. 952/2013 zur Festlegung des Zollkodex der Union (Zollkodex), ABl. Nr. L 269 vom 10.10.2013 S. 1, in der Fassung der Berichtigung ABl. Nr. L 287 vom 29.10.2013 S. 90, bestimmte Gebiet;
 - 7. „anderer EU-Mitgliedstaat“: ein Gebiet, das zum Zollgebiet der Europäischen Union, aber nicht zum Bundesgebiet gehört;
 - 8. „Drittstaat“: ein Gebiet, das nicht zum Zollgebiet der Europäischen Union gehört;
 - 9. „Person oder Gesellschaft“: eine natürliche oder juristische Person oder eingetragene Personengesellschaft;
@@ -32,7 +32,7 @@ language_status: "official"
   - a) jedes Geschäft und jede Transaktion, die als Einfuhr, als Ausfuhr im Sinne von Z 11, als Durchfuhr im Sinne von Z 13, als Vermittlung im Sinne von Z 15 oder 16, als Verbringung innerhalb der Europäischen Union im Sinne von Z 18, als technische Unterstützung im Sinne von Z 22 oder als sonstiger Vorgang im Sinne von Z 23 anzusehen ist und
   - b) jedes Geschäft und jede Transaktion, die zu einem Erwerb im Sinne von § 25a Abs. 1 führt;
 - 11. „Ausfuhr“:
-  - a) das Verbringen von Waren aus dem Bundesgebiet in einen Drittstaat, insbesondere durch ein Ausfuhrverfahren im Sinne von Art. 161 des Zollkodex der Gemeinschaften, eine Wiederausfuhr im Sinne von Art. 182 des Zollkodex der Gemeinschaften oder eine vorübergehende Ausfuhr im Rahmen eines passiven Veredelungsverkehrs im Sinne von Art. 145 des Zollkodex der Gemeinschaften;
+  - a) das Verbringen von Waren aus dem Bundesgebiet in einen Drittstaat, insbesondere durch ein Ausfuhrverfahren im Sinne von Art. 269 des Zollkodex, eine Wiederausfuhr im Sinne von Art. 270 des Zollkodex oder eine vorübergehende Ausfuhr im Rahmen eines passiven Veredelungsverkehrs im Sinne von Art. 259 des Zollkodex;
   - b) die Übertragung von Software oder Technologie mittels elektronischer Medien, Telefax, Telefon, elektronischer Post oder sonstiger elektronischer Träger vom Bundesgebiet aus in einen Drittstaat;
   - c) das Bereitstellen von Software oder Technologie in elektronischer Form vom Bundesgebiet aus oder durch Personen oder Gesellschaften mit Wohnsitz, ständigem Aufenthalt oder Sitz im Bundesgebiet für Personen oder Gesellschaften in Drittstaaten;
   - d) die mündliche Weitergabe von Technologie aus dem Bundesgebiet in einen Drittstaat, wenn die Technologie am Telefon beschrieben wird;
@@ -1202,11 +1202,11 @@ begeht, ist mit Freiheitsstrafe von einem Jahr bis zu zehn Jahren zu bestrafen.
 (5) Insoweit werden die Finanzstrafbehörden, Zollämter und ihre Organe im Dienste der Strafrechtspflege tätig und haben die in der Strafprozessordnung der Kriminalpolizei zukommenden Aufgaben und Befugnisse unter sinngemäßer Anwendung des § 196 Abs. 4 des Finanzstrafgesetzes (FinStrG), BGBl. Nr. 129/1958, wahrzunehmen. Die Finanzstrafbehörden, die Zollämter und ihre Organe haben zur Aufklärung dieser Straftaten nur im Umfang einer darauf gerichteten Anordnung der Staatsanwaltschaft tätig zu werden oder soweit im Rahmen einer Maßnahme nach § 64 oder einer zollamtlichen Abfertigung aufgrund bestimmter Maßnahmen anzunehmen ist, der Beschuldigte habe eine solche Straftat begangen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40147451","since":"2013-02-26","amended_by":"BGBl. I Nr. 37/2013"} -->
+<!-- {"label":"§ 84","id":"NOR40178504","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Sicherstellung**
 § 84. (1) Wenn bestimmte Tatsachen darauf schließen lassen, dass Güter oder Chemikalien nach oder aus Österreich befördert werden, auf die sich eine nach den §§ 79 bis 82 strafbare Handlung bezieht, so sind die Zollorgane befugt, diese sicher zu stellen. Von der Sicherstellung haben sie unverzüglich der zuständigen Staatsanwaltschaft zu berichten.
-(2) Erklärt die Staatsanwaltschaft, dass die Voraussetzungen für eine Sicherstellung nach § 110 der Strafprozessordnung 1975, BGBl. Nr. 631, nicht vorliegen, und können Güter dem Anmelder gemäß Art. 75 lit. a, vierter Anstrich des Zollkodex der Gemeinschaften nicht überlassen werden, weil sie Verboten oder Beschränkungen unterliegen, so sind sie von den Zollbehörden zu beschlagnahmen. Über die erfolgte Beschlagnahme ist der Bundesminister für Wirtschaft, Familie und Jugend unverzüglich zu informieren. Der Bundesminister für Wirtschaft, Familie und Jugend hat unter Beachtung der Genehmigungskriterien gemäß dem 2. Hauptstück zu entscheiden, ob die Beschlagnahme aufzuheben ist und ob die Güter wiederauszuführen, dem Ausführer zurückzustellen oder unter sinngemäßer Anwendung der §§ 37 bis 52 der Abgabenexekutionsordnung, BGBl. Nr. 104/1949, verwertet werden oder vernichtet werden sollen.
+(2) Erklärt die Staatsanwaltschaft, dass die Voraussetzungen für eine Sicherstellung nach § 110 der Strafprozessordnung 1975, BGBl. Nr. 631, nicht vorliegen, und können Güter dem Anmelder gemäß Art. 198 Abs. 1 lit. b (iv) des Zollkodex nicht überlassen werden, weil sie Verboten oder Beschränkungen unterliegen, so sind sie von den Zollbehörden zu beschlagnahmen. Über die erfolgte Beschlagnahme ist der Bundesminister für Wirtschaft, Familie und Jugend unverzüglich zu informieren. Der Bundesminister für Wirtschaft, Familie und Jugend hat unter Beachtung der Genehmigungskriterien gemäß dem 2. Hauptstück zu entscheiden, ob die Beschlagnahme aufzuheben ist und ob die Güter wiederauszuführen, dem Ausführer zurückzustellen oder unter sinngemäßer Anwendung der §§ 37 bis 52 der Abgabenexekutionsordnung, BGBl. Nr. 104/1949, verwertet werden oder vernichtet werden sollen.
 (3) Im Zusammenhang mit der Kontrolle von Gütern oder Chemikalien, die unter den in Abs. 1 genannten Umständen nach oder aus Österreich befördert werden, dürfen die Zollbehörden personenbezogene Daten ermitteln und verarbeiten (§ 4 Z 9 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999) und diese den zuständigen Strafverfolgungsbehörden übermitteln, soweit dies zur Erfüllung von deren gesetzlichen Aufgaben erforderlich ist.
 
 ## § 85
