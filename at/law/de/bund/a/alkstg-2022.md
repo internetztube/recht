@@ -13,7 +13,7 @@ language_status: "official"
 # Alkoholsteuergesetz 2022
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40143671","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 1","id":"NOR40178489","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Teil I**
 **Alkoholsteuer**
@@ -22,23 +22,23 @@ language_status: "official"
 (2) Steuergebiet im Sinne dieses Bundesgesetzes ist das Bundesgebiet, ausgenommen das Gebiet der Ortsgemeinden Jungholz (Tirol) und Mittelberg (Vorarlberg).
 (3) Im Sinne dieses Bundesgesetzes ist oder sind
 - 1. Systemrichtlinie: Richtlinie 2008/118/EG über das allgemeine Verbrauchsteuersystem und zur Aufhebung der Richtlinie 92/12/EWG (ABl. EG Nr. L 9 vom 14.1.2009, S. 12), in der jeweils geltenden Fassung;
-- 2. Zollkodex: die Verordnung (EWG) Nr. 2913/92 zur Festlegung des Zollkodex der Gemeinschaften (ABl. EG Nr. L 302 vom 19.10.1992, S. 1);
-- 3. Gebiet der Europäischen Gemeinschaft: das Gebiet, auf das die Systemrichtlinie Anwendung findet (EG-Verbrauchsteuergebiet);
-- 4. anderer Mitgliedstaat oder andere Mitgliedstaaten: das EG-Verbrauchsteuergebiet ohne das Steuergebiet;
-- 5. Drittgebiete: die in Art. 5 Abs. 2 der Systemrichtlinie genannten Gebiete, die außerhalb des EG-Verbrauchsteuergebiets liegen, aber zum Zollgebiet der Gemeinschaft gehören, und die in Art. 5 Abs. 3 der Systemrichtlinie genannten Gebiete;
-- 6. Drittländer: Staaten oder Gebiete, auf die der Vertrag zur Gründung der Europäischen Gemeinschaft keine Anwendung findet;
-- 7. Zollgebiet der Gemeinschaft: das Gebiet nach Art. 3 des Zollkodex;
+- 2. Zollkodex: die Verordnung (EU) Nr. 952/2013 zur Festlegung des Zollkodex der Union (ABl. Nr. L 269 vom 10.10.2013 S. 1, in der Fassung der Berichtigung ABl. Nr. L 287 vom 29.10.2013 S. 90);
+- 3. Gebiet der Europäischen Union: das Gebiet, auf das die Systemrichtlinie Anwendung findet (EU-Verbrauchsteuergebiet);
+- 4. anderer Mitgliedstaat oder andere Mitgliedstaaten: das EU-Verbrauchsteuergebiet ohne das Steuergebiet;
+- 5. Drittgebiete: die in Art. 5 Abs. 2 der Systemrichtlinie genannten Gebiete, die außerhalb des EU-Verbrauchsteuergebiets liegen, aber zum Zollgebiet der Europäischen Union gehören, und die in Art. 5 Abs. 3 der Systemrichtlinie genannten Gebiete;
+- 6. Drittländer: Staaten oder Gebiete, auf die der Vertrag über die Arbeitsweise der Europäischen Union keine Anwendung findet;
+- 7. Zollgebiet der Europäischen Union: das Gebiet nach Art. 4 des Zollkodex;
 - 8. Ort der Einfuhr:
-  - a) beim Eingang aus Drittländern der Ort, an dem sich der Alkohol bei seiner Überführung in den zollrechtlich freien Verkehr nach Art. 79 des Zollkodex befindet;
-  - b) beim Eingang aus Drittgebieten der Ort, an dem der Alkohol in sinngemäßer Anwendung von Art. 40 des Zollkodex zu gestellen ist.
-(Anm.: Abs. 4 und 5 aufgehoben durch BGBl. I Nr. 151/2009)
+  - a) beim Eingang aus Drittländern der Ort, an dem sich der Alkohol bei seiner Überlassung zum zollrechtlich freien Verkehr nach Art. 201 des Zollkodex befindet;
+  - b) beim Eingang aus Drittgebieten der Ort, an dem der Alkohol in sinngemäßer Anwendung von Art. 139 des Zollkodex zu gestellen ist.
+(Anm.: Abs. 4 und Abs. 5 aufgehoben durch BGBl. I Nr. 151/2009)
 (6) Alkohol im Sinne des Abs. 1 sind Waren
 - 1. der Positionen 2207 und 2208 der Kombinierten Nomenklatur mit einem Alkoholgehalt über 1,2% vol,
 - 2. der Positionen 2204, 2205 und 2206 der Kombinierten Nomenklatur mit einem Alkoholgehalt über 22% vol,
 - 3. der Position 2204 der Kombinierten Nomenklatur mit einem Alkoholgehalt von nicht mehr als 24% vol, der als Brennwein in ein Steuerlager zur Verarbeitung aufgenommen wurde.
 (7) Alkoholhaltige Waren im Sinne des Abs. 1 sind andere ethylalkoholhaltige Erzeugnisse als die des Kapitels 22 der Kombinierten Nomenklatur, die unter Verwendung von Alkohol hergestellt werden und deren Alkoholgehalt höher als 1,2% vol, bei nichtflüssigen als 1% mas ist. Ethylalkoholhaltige Erzeugnisse sind für Zwecke der Besteuerung im Zweifel alkoholhaltige, dem Regelsatz (§ 2 Abs. 1) unterliegende Waren.
 (8) Kombinierte Nomenklatur im Sinne dieses Bundesgesetzes ist die Warennomenklatur nach Art. 1 der Verordnung (EWG) Nr. 2658/87 des Rates vom 23. Juli 1987 (ABl. EG Nr. L 256 S. 1) in der Fassung des Anhanges zur Verordnung (EG) Nr. 3009/95 der Kommission vom 22. Dezember 1995 (ABl. EG Nr. L 319 S. 1) und die dazu erlassenen Rechtsvorschriften.
-(9) Werden den Steuergegenstand bestimmende Untergliederungen der Kombinierten Nomenklatur geändert, ohne daß dies Auswirkungen auf den Steuergegenstand hat, wie durch Einführung zusätzlicher Untergliederungen, so hat der Bundesminister für Finanzen die dadurch bewirkten Änderungen der Bezeichnung des Steuergegenstandes durch Aufnahme in den Gebrauchszolltarif (§ 45 Abs. 1 Zollrechts-Durchführungsgesetz) in Wirksamkeit zu setzen. Der Gebrauchszolltarif ist insoweit verbindlich.
+(9) Werden den Steuergegenstand bestimmende Untergliederungen der Kombinierten Nomenklatur geändert, ohne daß dies Auswirkungen auf den Steuergegenstand hat, wie durch Einführung zusätzlicher Untergliederungen, so hat der Bundesminister für Finanzen die dadurch bewirkten Änderungen der Bezeichnung des Steuergegenstandes durch Aufnahme in den Gebrauchszolltarif (§ 51 Abs. 1 des Zollrechts-Durchführungsgesetzes, BGBl. Nr. 659/1994) in Wirksamkeit zu setzen. Der Gebrauchszolltarif ist insoweit verbindlich.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40161316","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
@@ -62,7 +62,7 @@ hergestellt worden ist.
 - 2. deren Massegehalt an Alkohol um nicht mehr als 2,4% oder deren Volumenkonzentration an Alkohol um nicht mehr als 3% schwankt, den Alkoholgehalt, der bei Bemessung der Alkoholsteuer zugrunde zu legen ist, durch Verordnung pauschal festsetzen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40115122","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 4","id":"NOR40178490","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Steuerbefreiungen**
 § 4. (1) Erzeugnisse sind von der Alkoholsteuer befreit, wenn sie gewerblich verwendet werden
@@ -87,11 +87,11 @@ hergestellt worden ist.
 - 1. zur Sicherung des Steueraufkommens und zur Verminderung von Wettbewerbsverzerrungen auf dem Alkoholmarkt anzuordnen, daß die Steuerfreiheit für solche Arzneimittel versagt wird, die nach ihrer Aufmachung und Beschaffenheit geeignet sind, als Alkohol genossen zu werden,
 - 2. bei wirtschaftlichem Bedürfnis auch die nichtgewerbliche steuerbefreite Verwendung nach Abs. 1 zuzulassen,
 - 3. zur Sicherung des Steueraufkommens und zur Durchführung der Richtlinie 92/83/EWG des Rates vom 19. Oktober 1992 zur Harmonisierung der Struktur der Verbrauchsteuern auf Alkohol und alkoholische Getränke (ABl. EG Nr. L 316 S. 21), insbesondere deren Artikel 27, anzuordnen, daß auch vollständig vergällter Alkohol dem Steueraussetzungsverfahren (§ 19) oder einem anderen Überwachungsverfahren unterstellt wird,
-- 4. im Falle der Einfuhr von Erzeugnissen deren Steuerfreiheit unter den Voraussetzungen anzuordnen, unter denen sie nach der Verordnung (EWG) Nr. 918/83 des Rates vom 28. März 1983 über das gemeinschaftliche System der Zollbefreiungen (ABl. EG Nr. L 105 S. 1) und anderen von der Europäischen Gemeinschaft erlassenen Rechtsvorschriften vom Zoll oder den Verbrauchsteuern befreit werden können,
+- 4. im Falle der Einfuhr von Erzeugnissen deren Steuerfreiheit unter den Voraussetzungen anzuordnen, unter denen sie nach der Verordnung (EG) Nr. 1186/2009 über das gemeinschaftliche System der Zollbefreiungen, ABl. Nr. L 324 vom 10.12.2009 S. 23, und anderen von der Europäischen Union erlassenen Rechtsvorschriften vom Zoll oder den Verbrauchsteuern befreit werden können,
 - 5. die steuerfreie Verbringung von Erzeugnissen aus anderen Mitgliedstaaten in das Steuergebiet unter den Voraussetzungen zu regeln unter denen eine steuerfreie Einfuhr nach Z 4 erlaubt ist,
 - 6. den steuerfreien Bezug von Erzeugnissen im Rahmen der diplomatischen und berufskonsularischen Beziehungen sowie zur Durchführung zwischenstaatlicher Verträge und den Bezug von Erzeugnissen unter Steueraussetzung durch nach Art. 12 Abs. 1 der Systemrichtlinie begünstigte Personen und Einrichtungen zu regeln sowie die dazu notwendigen Verfahrensvorschriften zu erlassen,
 - 7. zur Durchführung insbesondere von Art. 14 und 41 der Systemrichtlinie Unternehmen auf Flughäfen oder an Bord von Flugzeugen oder Schiffen zu gestatten, Erzeugnisse unversteuert zu beziehen und im grenzüberschreitenden Reiseverkehr steuerfrei zum Verbrauch an Bord oder im Rahmen bestimmter Mengen als Reisebedarf an Reisende abzugeben sowie die dazu notwendigen Verfahrensvorschriften zu erlassen,
-- 8. die Alkoholsteuer von der Eingangsabgabenfreiheit nach § 2 Abs. 1 des Zollrechts-Durchführungsgesetzes auszunehmen, soweit dies zur Umsetzung der von der Europäischen Gemeinschaft erlassenen Rechtsvorschriften oder zur Gewährleistung der Gleichmäßigkeit der Besteuerung erforderlich ist.
+- 8. die Alkoholsteuer von der Eingangsabgabenfreiheit nach § 2 Abs. 1 des Zollrechts-Durchführungsgesetzes auszunehmen, soweit dies zur Umsetzung der von der Europäischen Union erlassenen Rechtsvorschriften oder zur Gewährleistung der Gleichmäßigkeit der Besteuerung erforderlich ist.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40100998","since":"2009-06-01","amended_by":"BGBl. I Nr. 122/2008"} -->
@@ -534,7 +534,7 @@ gelten die §§ 32 und 33 sinngemäß. Das Zollamt hat einen die Lagerbewilligun
 - 3. zur Erleichterung des Warenverkehrs oder im Interesse der heimischen Wirtschaft mit anderen Mitgliedstaaten Vereinbarungen zu schließen, um in jenen Fällen, in denen Alkohol häufig und regelmäßig unter Steueraussetzung zwischen zwei oder mehreren Mitgliedstaaten befördert wird, Verfahrensvereinfachungen vorzusehen, wenn durch diese Vereinbarungen die Gegenseitigkeit gewährleistet wird und eine Beeinträchtigung steuerlicher Interessen der Republik Österreich nicht zu befürchten ist.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40115127","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 38","id":"NOR40178491","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Verkehr unter Steueraussetzung im Steuergebiet**
 § 38. (1) Ein Erzeugnis darf unter Steueraussetzung befördert werden aus Steuerlagern im Steuergebiet oder von registrierten Versendern (§ 41) vom Ort der Einfuhr im Steuergebiet
@@ -543,11 +543,11 @@ gelten die §§ 32 und 33 sinngemäß. Das Zollamt hat einen die Lagerbewilligun
 - 3. soweit die Voraussetzungen für die Steuerfreiheit nach den internationalen Übereinkommen und zwischenstaatlichen Verträgen vorliegen, zu diplomatischen Missionen, konsularischen Vertretungen oder zu den in internationalen Übereinkommen und Amtssitzabkommen vorgesehenen internationalen Einrichtungen
 im Steuergebiet.
 (2) Das Erzeugnis ist unverzüglich vom Inhaber des beziehenden Steuerlagers in sein Steuerlager oder vom Inhaber des Freischeines in den Verwendungsbetrieb aufzunehmen oder von den im Abs. 1 Z 3 genannten Empfängern zu übernehmen.
-(3) In den Fällen des Abs. 1 beginnt die Beförderung unter Steueraussetzung, wenn der Alkohol das Steuerlager verlässt oder am Ort der Einfuhr in den zollrechtlich freien Verkehr nach Art. 79 des Zollkodex überführt worden ist und endet mit der Aufnahme oder Übernahme des Alkohols.
+(3) In den Fällen des Abs. 1 beginnt die Beförderung unter Steueraussetzung, wenn der Alkohol das Steuerlager verlässt oder am Ort der Einfuhr zum zollrechtlich freien Verkehr nach Art. 201 des Zollkodex überlassen worden ist und endet mit der Aufnahme oder Übernahme des Alkohols.
 (4) Der Inhaber des abgebenden Steuerlagers oder der registrierte Versender hat eine Sicherheit für den Versand in Höhe der Steuer zu leisten, die bei einer Entnahme des Erzeugnisses in den freien Verkehr entstehen würde, wenn Anzeichen für eine Gefährdung der Einbringlichkeit der Steuer erkennbar sind. Besteht eine ausreichende Lagersicherheit, deckt diese auch den Versand ab. Das Zollamt kann auf Antrag zulassen, dass die Sicherheit durch den Beförderer oder den Empfänger des Alkohols geleistet wird.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40115128","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 39","id":"NOR40178492","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Verkehr unter Steueraussetzung mit anderen Mitgliedstaaten**
 § 39. (1) Ein Erzeugnis darf unter Steueraussetzung, auch über Drittländer oder Drittgebiete, befördert werden
@@ -566,7 +566,7 @@ Im Falle der Z 2 hat der Inhaber des abgebenden Steuerlagers (Versender) oder de
 - 1. vom Inhaber des abgebenden Steuerlagers oder vom registrierten Versender aus dem Steuergebiet in den anderen Mitgliedstaat zu verbringen,
 - 2. vom Inhaber des beziehenden Steuerlagers in sein Steuerlager oder vom registrierten Empfänger in seinen Betrieb im Steuergebiet aufzunehmen, sofern Abs. 1 Z 1 lit. c (Direktlieferung) keine Anwendung findet,
 - 3. von den in § 38 Abs. 1 Z 3 genannten Empfängern zu übernehmen.
-(3) In den Fällen des Abs. 1 Z 2 beginnt die Beförderung unter Steueraussetzung, wenn das Erzeugnis das Steuerlager verlässt oder am Ort der Einfuhr in den zollrechtlich freien Verkehr überführt worden ist. In den Fällen des Abs. 1 Z 1 in Verbindung mit Abs. 2 endet die Beförderung unter Steueraussetzung mit der Aufnahme des Alkohols in das Steuerlager oder mit der Übernahme des Alkohols durch den registrierten Empfänger, durch den Empfänger einer Direktlieferung oder durch die in § 38 Abs. 1 Z 3 genannten Empfänger.
+(3) In den Fällen des Abs. 1 Z 2 beginnt die Beförderung unter Steueraussetzung, wenn das Erzeugnis das Steuerlager verlässt oder am Ort der Einfuhr zum zollrechtlich freien Verkehr überlassen worden ist. In den Fällen des Abs. 1 Z 1 in Verbindung mit Abs. 2 endet die Beförderung unter Steueraussetzung mit der Aufnahme des Alkohols in das Steuerlager oder mit der Übernahme des Alkohols durch den registrierten Empfänger, durch den Empfänger einer Direktlieferung oder durch die in § 38 Abs. 1 Z 3 genannten Empfänger.
 (4) Mit der Aufnahme des Erzeugnisses in den Betrieb des registrierten Empfängers entsteht die Steuerschuld, es sei denn, es ist in Form von Alkohol auf Grund eines Freischeines bezogen worden. In den Fällen von Direktlieferungen entsteht die Steuerschuld mit dem Empfang des Alkohols am Ort der Direktlieferung. Steuerschuldner ist der registrierte Empfänger. Für die Anmeldung und Entrichtung der Steuer gilt § 10 Abs. 1, 2, 3a, 4 und 6 sinngemäß.
 
 ## § 40
@@ -603,16 +603,16 @@ Die Unterlagen für den Nachweis oder die Glaubhaftmachung der Angaben sind dem 
 § 44. Ist nach einer Bestimmung dieses Bundesgesetzes die Leistung einer Sicherheit vorgesehen, überschreitet die Höhe der Sicherheit jedoch den Betrag von 200 Euro nicht, ist die Leistung der Sicherheit nur erforderlich, wenn sonst der Eingang der Alkoholsteuer gefährdet oder erschwert würde. Dies gilt jedoch nicht in den Fällen des § 39 Abs. 1 Z 2.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40115131","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 45","id":"NOR40178493","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Ausfuhr unter Steueraussetzung**
-§ 45. (1) Ein Erzeugnis darf unter Steueraussetzung, auch über Drittländer oder Drittgebiete, aus Steuerlagern im Steuergebiet oder von registrierten Versendern vom Ort der Einfuhr im Steuergebiet zu einem Ort befördert werden, an dem das Erzeugnis das EG-Verbrauchsteuergebiet verlässt.
+§ 45. (1) Ein Erzeugnis darf unter Steueraussetzung, auch über Drittländer oder Drittgebiete, aus Steuerlagern im Steuergebiet oder von registrierten Versendern vom Ort der Einfuhr im Steuergebiet zu einem Ort befördert werden, an dem das Erzeugnis das EU-Verbrauchsteuergebiet verlässt.
 (2) Der Inhaber des Steuerlagers oder der registrierte Versender hat das Erzeugnis unverzüglich auszuführen.
-(3) In den Fällen des Abs. 1 beginnt die Beförderung unter Steueraussetzung, wenn das Erzeugnis das Steuerlager verlässt oder am Ort der Einfuhr in den zollrechtlich freien Verkehr überführt worden ist. Die Beförderung unter Steueraussetzung endet, wenn das Erzeugnis das EG-Verbrauchsteuergebiet verlässt.
+(3) In den Fällen des Abs. 1 beginnt die Beförderung unter Steueraussetzung, wenn das Erzeugnis das Steuerlager verlässt oder am Ort der Einfuhr zum zollrechtlich freien Verkehr überlassen worden ist. Die Beförderung unter Steueraussetzung endet, wenn das Erzeugnis das EU-Verbrauchsteuergebiet verlässt.
 (4) Wird das Erzeugnis unmittelbar aus dem Steuergebiet ausgeführt, gilt für die Sicherheitsleistung § 38 Abs. 4 sinngemäß. Wird das Erzeugnis über andere Mitgliedstaaten ausgeführt, gilt § 39 Abs. 1 zweiter bis vierter Satz sinngemäß.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40115132","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 46","id":"NOR40178494","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Unregelmäßigkeiten im Verkehr unter Steueraussetzung**
 § 46. (1) Als Unregelmäßigkeit gilt ein während der Beförderung von einem Erzeugnis unter Steueraussetzung eintretender Fall, mit Ausnahme der in § 8 Abs. 3 geregelten Fälle, auf Grund dessen die Beförderung oder ein Teil der Beförderung nicht ordnungsgemäß beendet werden kann.
@@ -622,30 +622,31 @@ Die Unterlagen für den Nachweis oder die Glaubhaftmachung der Angaben sind dem 
 - 1. am Bestimmungsort eingetroffen ist und die Beförderung ordnungsgemäß beendet wurde oder
 - 2. auf Grund einer außerhalb des Steuergebiets eingetretenen oder als eingetreten geltenden Unregelmäßigkeit nicht am Bestimmungsort eingetroffen ist.
 (5) Hatte die Person, die für die Beförderung Sicherheit geleistet hat (§ 39 Abs. 1 und § 45 Abs. 4) keine Kenntnis davon, dass das Erzeugnis nicht an seinem Bestimmungsort eingetroffen ist, und konnte sie auch keine Kenntnis davon haben, so hat sie innerhalb einer Frist von einem Monat ab Übermittlung dieser Information durch das Zollamt die Möglichkeit, den Nachweis nach Abs. 4 zu führen.
-(6) Wird in den Fällen der Abs. 3 und 4 vor Ablauf einer Frist von drei Jahren ab dem Tag, an dem die Beförderung begonnen hat, festgestellt, dass die Unregelmäßigkeit in einem anderen Mitgliedstaat eingetreten und die Steuer in diesem Mitgliedstaat nachweislich erhoben oder dass das Erzeugnis nachweislich aus dem EG-Verbrauchsteuergebiet ausgeführt worden ist, ist die im Steuergebiet entrichtete Steuer auf Antrag zu erstatten. Die Erstattung obliegt dem Zollamt, an das der zu erstattende Betrag entrichtet wurde.
+(6) Wird in den Fällen der Abs. 3 und 4 vor Ablauf einer Frist von drei Jahren ab dem Tag, an dem die Beförderung begonnen hat, festgestellt, dass die Unregelmäßigkeit in einem anderen Mitgliedstaat eingetreten und die Steuer in diesem Mitgliedstaat nachweislich erhoben oder dass das Erzeugnis nachweislich aus dem EU-Verbrauchsteuergebiet ausgeführt worden ist, ist die im Steuergebiet entrichtete Steuer auf Antrag zu erstatten. Die Erstattung obliegt dem Zollamt, an das der zu erstattende Betrag entrichtet wurde.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40115133","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 47","id":"NOR40178495","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **7. Einfuhren aus Drittländern oder Drittgebieten**
 **Einfuhr**
 § 47. (1) Einfuhr ist
-- 1. der Eingang von einem Erzeugnis aus Drittländern oder Drittgebieten in das Steuergebiet, es sei denn, das Erzeugnis befindet sich beim Eingang in das EG-Verbrauchsteuergebiet in einem zollrechtlichen Nichterhebungsverfahren;
-- 2. die Entnahme von einem Erzeugnis aus einem zollrechtlichen Nichterhebungsverfahren im Steuergebiet, es sei denn, es schließt sich ein weiteres zollrechtliches Nichterhebungsverfahren an.
-(2) Zollrechtliche Nichterhebungsverfahren sind
-- 1. beim Eingang von Alkohol im zollrechtlichen Status als Nichtgemeinschaftsware aus Drittländern oder Drittgebieten:
-  - a) die nach Titel III Kapitel 1 bis 4 des Zollkodex vorgesehenen besonderen Verfahren der Zollüberwachung beim Eingang in das Zollgebiet der Gemeinschaft,
-  - b) die vorübergehende Verwahrung nach Titel III Kapitel 5 des Zollkodex,
-  - c) die Verfahren in Freizonen oder Freilagern nach Titel IV Kapitel 3 Abschnitt 1 des Zollkodex,
-  - d) alle in Art. 84 Abs. 1 Buchstabe a des Zollkodex genannten Verfahren;
-- 2. beim Eingang von Alkohol im zollrechtlichen Status als Gemeinschaftsware aus Drittgebieten in sinngemäßer Anwendung die nach Titel III Kapitel 1 bis 4 des Zollkodex vorgesehenen besonderen Verfahren der Zollüberwachung beim Eingang in das Zollgebiet der Gemeinschaft.
+- 1. der Eingang von einem Erzeugnis aus Drittländern oder Drittgebieten in das Steuergebiet, es sei denn, das Erzeugnis befindet sich beim Eingang in das EU-Verbrauchsteuergebiet in der vorübergehenden Verwahrung oder einem zollrechtlichen besonderen Verfahren;
+- 2. die Entnahme von einem Erzeugnis aus einem zollrechtlichen besonderen Verfahren im Steuergebiet, es sei denn, es schließt sich ein weiteres zollrechtliches besonderes Verfahren an.
+(2) Zollrechtliche besondere Verfahren sind
+- 1. beim Eingang von Alkohol im zollrechtlichen Status als Nicht-Unionsware aus Drittländern oder Drittgebieten:
+  - a) die nach Titel IV Kapitel 1 und Kapitel 2 Abschnitt 1 und 2 des Zollkodex vorgesehenen besonderen Verfahren der Zollüberwachung beim Eingang in das Zollgebiet der Europäischen Union,
+(Anm.: lit. b aufgehoben durch BGBl. I Nr. 163/2015)
+  - c) die Verfahren in Freizonen nach Titel VII Kapitel 3 Abschnitt 3 des Zollkodex,
+  - d) der Versand, das Zolllager, die aktive Veredelung und die vorübergehende Verwendung;
+- 2. beim Eingang von Alkohol im zollrechtlichen Status als Unionsware aus Drittgebieten in sinngemäßer Anwendung die nach Titel IV Kapitel 1 und Kapitel 2 Abschnitt 1 und 2 des Zollkodex vorgesehenen besonderen Verfahren der Zollüberwachung beim Eingang in das Zollgebiet der Europäischen Union.
 (3) Für die Erhebung der Alkoholsteuer gelten, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sinngemäß die Zollvorschriften.
 (4) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung Vorschriften zu Abs. 3 zu erlassen und die Besteuerung abweichend von Abs. 3 zu regeln, soweit dies die besonderen Verhältnisse bei der Einfuhr erfordern.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40115134","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 48","id":"NOR40178496","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
-§ 48. Treten in einem zollrechtlichen Nichterhebungsverfahren, in dem sich Alkohol befindet, Unregelmäßigkeiten ein, gilt Art. 215 des Zollkodex sinngemäß.
+**Unregelmäßigkeiten im besonderen Verfahren**
+§ 48. Treten in einem zollrechtlichen besonderen Verfahren, in dem sich Alkohol befindet, Unregelmäßigkeiten ein, gilt Art. 87 des Zollkodex sinngemäß.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40115135","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
@@ -1097,7 +1098,7 @@ ersichtlich sind. § 71 Abs. 3 gilt sinngemäß.
 (4) Für den Untergang einer zur Herstellung von Alkohol geeigneten Vorrichtung gelten die Abs. 1 bis 3 sinngemäß.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40115142","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 86","id":"NOR40178497","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Amtliche Aufsicht**
 § 86. (1) Der amtlichen Aufsicht unterliegen:
@@ -1107,7 +1108,7 @@ ersichtlich sind. § 71 Abs. 3 gilt sinngemäß.
   - c) daß dort zur Herstellung von Alkohol geeignete Vorrichtungen erzeugt oder veräußert werden,
 - 2. Transportmittel und Transportbehälter, von denen bekannt oder anzunehmen ist, daß damit Erzeugnisse oder Brennwein befördert werden,
 - 3. die Tätigkeit des Beauftragten nach § 52 Abs. 5.
-(2) Die amtliche Aufsicht umfasst alle Überwachungsmaßnahmen des Zollamts, die erforderlich sind, um zu verhindern, dass Erzeugnisse der Besteuerung im Steuergebiet oder im übrigen Gebiet der Europäischen Gemeinschaft entzogen werden.
+(2) Die amtliche Aufsicht umfasst alle Überwachungsmaßnahmen des Zollamts, die erforderlich sind, um zu verhindern, dass Erzeugnisse der Besteuerung im Steuergebiet oder im übrigen Gebiet der Europäischen Union entzogen werden.
 (3) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, obliegt die amtliche Aufsicht dem Zollamt, in dessen Bereich sich die zu beaufsichtigenden Grundstücke, Gebäude, Betriebe, Räume, Transportmittel, Transportbehälter, Waren oder der zu beaufsichtigende Geschäftssitz des Beauftragten befinden.
 
 ## § 87
