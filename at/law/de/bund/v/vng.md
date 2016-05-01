@@ -111,7 +111,7 @@ language_status: "official"
 (3) Soweit Unionsrecht nicht entgegensteht und es mit den Zielen des § 1 Abs. 1 vereinbar ist, kann durch Verordnung gemäß § 4 Abs. 1 Z 1 eine Ausnahme nach Abs. 1 vorgesehen werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40152080","since":"2013-06-21","amended_by":"BGBl. I Nr. 104/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40178848","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **2. Hauptstück**
 **Kontrollen**
@@ -119,7 +119,7 @@ language_status: "official"
 **Einfuhr-, Ausfuhr- und Inlandskontrolle**
 **Einfuhrkontrolle**
 § 8. (1) Der Einfuhrkontrolle unterliegen Waren, soweit für sie Vermarktungsnormen gelten und in diesen Vorschriften nichts anderes bestimmt ist. Ausgenommen sind Waren, für die gemäß den Bestimmungen der Verordnung (EWG) Nr. 918/83 über das gemeinschaftliche System der Zollbefreiungen (Zollbefreiungsverordnung), ABl. Nr. L 105 vom 23.04.1983 S. 1 und des Abschnittes E des Zollrechts-Durchführungsgesetzes (ZollR-DG), BGBl. Nr. 659/1994, Zollfreiheit gewährt wird, soweit in gemeinschaftlichen Vermarktungsnormen nichts anderes bestimmt ist.
-(2) In einer nach § 4 Abs. 1 erlassenen Verordnung kann, wenn dadurch die Einfuhrkontrolle beschleunigt werden kann, angeordnet werden, dass auch Waren, die zur vorübergehenden Verwendung oder aktiven Veredelung gemäß den Bestimmungen der Verordnung (EWG) Nr. 2913/92 zur Festlegung des Zollkodex der Gemeinschaften (Zollkodex), ABl. Nr. L 302 vom 19.10.1992 S. 1, abgefertigt werden, der Einfuhrkontrolle unterliegen.
+(2) In einer nach § 4 Abs. 1 erlassenen Verordnung kann, wenn dadurch die Einfuhrkontrolle beschleunigt werden kann, angeordnet werden, dass auch Waren, die zur vorübergehenden Verwendung oder aktiven Veredelung gemäß den Bestimmungen der Verordnung (EU) Nr. 952/2013 zur Festlegung des Zollkodex der Union (Zollkodex), ABl. Nr. L 269 vom 10.10.2013 S. 1, in der Fassung der Berichtigung ABl. Nr. L 287 vom 29.10.2013 S. 90, abgefertigt werden, der Einfuhrkontrolle unterliegen.
 (3) Die Einfuhr von Waren, die den in § 2 Z 7 genannten Bestimmungen nicht entsprechen, ist, soweit § 19 Abs. 2 zweiter Satz nicht anderes vorsieht, unzulässig.
 (4) Soweit begleitende oder ergänzende Vorschriften zu Rechtsakten der Europäischen Union im Sinne des § 1 Abs. 2 erforderlich sind, ist durch auf Grund des § 4 Abs. 1 erlassene Verordnung anzuordnen, dass
 - 1. im Falle einer Beanstandung die Ergebnisse der Kontrolle über den Zustand der Ware oder die festgestellten Mängel bestimmten Stellen des ausführenden Staates mitgeteilt werden und
@@ -130,14 +130,14 @@ language_status: "official"
 - 3. die Kontrolle am Ort der zollamtlichen Abfertigung oder, wenn sie mit Kontrollen auf Grund anderer gesetzlicher Bestimmungen an der Grenze verbunden werden kann, an dieser durchzuführen ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40091136","since":"2007-10-02"} -->
+<!-- {"label":"§ 9","id":"NOR40178849","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Ausfuhrkontrolle**
 § 9. (1) Der Ausfuhrkontrolle unterliegen Waren, soweit für sie Vermarktungsnormen gelten und die Ausfuhrkontrolle
 - 1. auf Grund dieser Vorschriften angeordnet ist oder
 - 2. vom Inhaber des ausführenden Betriebes beantragt wird.
 (2) Nähere Bestimmungen über die Ausfuhrkontrolle sind durch Verordnung gemäß § 4 Abs. 1 im Einvernehmen mit dem Bundesminister für Finanzen zu erlassen. Insbesondere kann angeordnet werden, dass
-- 1. die Zollbehörde oder der Anmelder im Sinne des Art. 4 Z 18 des Zollkodex das Einlangen der Waren, die der Ausfuhrkontrolle unterliegen, an der Grenze oder am Ort der Zollabfertigung dem Kontrollorgan anzuzeigen hat,
+- 1. die Zollbehörde oder der Anmelder im Sinne des Art. 5 Z 15 des Zollkodex das Einlangen der Waren, die der Ausfuhrkontrolle unterliegen, an der Grenze oder am Ort der Zollabfertigung dem Kontrollorgan anzuzeigen hat,
 - 2. die Ausfuhr nur über bestimmte Zollstellen (Ausfuhrstellen) zulässig ist,
 - 3. die Kontrolle am Ort der zollamtlichen Abfertigung oder, wenn sie mit Kontrollen auf Grund anderer gesetzlicher Bestimmungen an der Grenze verbunden werden kann, an dieser durchzuführen ist.
 
@@ -177,7 +177,7 @@ language_status: "official"
 (4) Die Kontrollorgane sind verpflichtet, sich beruflich fortzubilden und sich mit dem letzten Stand der einschlägigen Vorschriften vertraut zu machen. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat daher zur Gewährleistung einer einheitlichen Kontrolle und zur Sicherstellung der Einhaltung der jeweils aktuellen Anforderungen an die Kontrolle für geeignete Fortbildungsmaßnahmen Vorsorge zu treffen. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann nähere Vorschriften über die Fortbildungsmaßnahmen durch Verordnung festlegen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40152083","since":"2013-06-21","amended_by":"BGBl. I Nr. 104/2013"} -->
+<!-- {"label":"§ 13","id":"NOR40178850","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **3. Abschnitt**
 **Durchführung der Kontrollen**
@@ -194,7 +194,7 @@ language_status: "official"
 (5) Die Kontrollorgane haben unter Berücksichtigung der berechtigten Interessen des Verfügungsberechtigten bei der Kontrolle Störungen des Geschäftsbetriebes und jedes Aufsehen tunlichst zu vermeiden.
 (6) Die Kontrollorgane haben über jede Amtshandlung einen Kontrollbericht anzufertigen und dem Verfügungsberechtigten auf Verlangen eine Ausfertigung auszuhändigen. Im Fall der Kontrolle der Klassifizierungstätigkeit gemäß § 6 erhält auch der Klassifizierungsdienst auf Verlangen eine Ausfertigung.
 (7) Die Kontrollorgane sind zur Verschwiegenheit über alle ihnen ausschließlich aus ihrer Tätigkeit bekannt gewordenen Tatsachen verpflichtet. Die Bestimmungen des § 46 Abs. 1 bis 4 des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333, sind sinngemäß anzuwenden.
-(8) Bei anstandslosem Ergebnis im Rahmen der Ein- oder Ausfuhrkontrolle hat das Kontrollorgan eine Kontrollbescheinigung (Ein- oder Ausfuhrbescheinigung) auszustellen, in der bestätigt wird, dass die Ein- oder Ausfuhr nach den Bestimmungen dieses Bundesgesetzes zulässig ist. Diese Kontrollbescheinigung ist dem Anmelder auszufolgen. Sie ist eine für die beantragte Zollabfertigung erforderliche Unterlage gemäß Art. 62 Abs. 2 des Zollkodex und ist den Beförderungspapieren beizugeben.
+(8) Bei anstandslosem Ergebnis im Rahmen der Ein- oder Ausfuhrkontrolle hat das Kontrollorgan eine Kontrollbescheinigung (Ein- oder Ausfuhrbescheinigung) auszustellen, in der bestätigt wird, dass die Ein- oder Ausfuhr nach den Bestimmungen dieses Bundesgesetzes zulässig ist. Diese Kontrollbescheinigung ist dem Anmelder auszufolgen. Sie ist eine für die beantragte Zollabfertigung erforderliche Unterlage gemäß Art. 163 des Zollkodex und ist den Beförderungspapieren beizugeben.
 (9) Die Inlandskontrolle hat in der Regel ohne Vorankündigung stattzufinden. Die Durchführung der Amtshandlung kann erzwungen werden, wenn deren Duldung verweigert wird. Die Organe der Bundespolizei haben den Kontrollorganen diesfalls über deren Ersuchen zur Sicherung der Ausübung ihrer Befugnisse im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 
 ## § 14
@@ -246,7 +246,7 @@ festzulegen.
 (5) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann durch Verordnung zu den in Abs. 1 bis 4 angeführten Datenübermittlungen nähere Details, insbesondere über Zeitpunkt und konkreten Umfang festlegen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40091145","since":"2007-10-02"} -->
+<!-- {"label":"§ 18","id":"NOR40178851","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Pflichten der Verfügungsberechtigten**
 § 18. (1) Die Verfügungsberechtigten sind verpflichtet,
@@ -256,8 +256,8 @@ festzulegen.
 - 4. die zur Kontrolle maßgeblichen Auskünfte, insbesondere solche betreffend die Betriebszeiten sowie betreffend § 5 Abs. 1 Z 5 und Z 6, zu erteilen,
 - 5. die Waren so darzulegen, dass die Kontrolle unbehindert vorgenommen werden kann, wobei insbesondere die erforderlichen Handleistungen, wie das Öffnen, Abwiegen und Verschließen der Packstücke, auf eigene Kosten und Gefahr zu besorgen sind. Wenn jedoch zur Verrichtung von Handleistungen Hilfskräfte amtlich bestellt sind, hat sich der Verfügungsberechtigte ausschließlich ihrer Dienste zu bedienen.
 (2) Die Verfügungsberechtigten haben dafür zu sorgen, dass Pflichten im Sinne von Abs. 1 auch während ihrer Abwesenheit zu den üblichen Betriebszeiten erfüllt werden.
-(3) Das Einlangen von Waren, die der Einfuhrkontrolle unterliegen, ist durch den Anmelder im Sinne des Art. 4 Z 18 des Zollkodex anzuzeigen, sofern dies gemäß § 8 Abs. 5 Z 1 bestimmt wird.
-(4) Die Ausfuhrkontrolle ist durch den Inhaber des ausführenden Betriebes oder durch den Anmelder im Sinne des Art. 4 Z 18 des Zollkodex zu beantragen. Der Antrag hat die für die Identifizierung der Ware und ordnungsgemäße Durchführung der Kontrolle erforderlichen Angaben sowie Angaben über den Ort und den Zeitraum des geplanten Versands sowie die vorgesehene Bestimmung zu enthalten.
+(3) Das Einlangen von Waren, die der Einfuhrkontrolle unterliegen, ist durch den Anmelder im Sinne des Art. 5 Z 15 des Zollkodex anzuzeigen, sofern dies gemäß § 8 Abs. 5 Z 1 bestimmt wird.
+(4) Die Ausfuhrkontrolle ist durch den Inhaber des ausführenden Betriebes oder durch den Anmelder im Sinne des Art. 5 Z 15 des Zollkodex zu beantragen. Der Antrag hat die für die Identifizierung der Ware und ordnungsgemäße Durchführung der Kontrolle erforderlichen Angaben sowie Angaben über den Ort und den Zeitraum des geplanten Versands sowie die vorgesehene Bestimmung zu enthalten.
 (5) Kommt der Antragsteller den Verpflichtungen gemäß Abs. 3 nicht nach, gilt der Antrag als zurückgezogen.
 
 ## § 19
@@ -277,7 +277,7 @@ Sie haben den Verfügungsberechtigten auf die Rechtswidrigkeit seines Verhaltens
 (8) Wird von einer Anzeige gemäß Abs. 7 abgesehen, so hat der Verfügungsberechtigte jedenfalls die Kosten der Kontrolle und der allfälligen Probenahme und Untersuchung zu tragen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40152086","since":"2013-06-21","amended_by":"BGBl. I Nr. 104/2013"} -->
+<!-- {"label":"§ 20","id":"NOR40178852","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Gebühren**
 § 20. (1) Das BAES hat im Rahmen seiner Zuständigkeit nach § 11 mit Zustimmung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und des Bundesministers für Finanzen nach Maßgabe eines Tarifs gemäß § 6 Abs. 6 des Gesundheits- und Ernährungssicherheitsgesetzes (GESG), BGBl. I Nr. 63/2002, kostendeckende Gebühren festzusetzen, soweit Rechtsvorschriften der Europäischen Union dem nicht entgegenstehen.
@@ -287,7 +287,7 @@ Sie haben den Verfügungsberechtigten auf die Rechtswidrigkeit seines Verhaltens
 - 2. vom BAES hinsichtlich der sonstigen Aufgaben
 mittels Bescheid vorzuschreiben.
 (4) Die Gebühren anlässlich der Ein- und Ausfuhr sind bei den Zollämtern zu erlegen und von diesen zu vereinnahmen. Diese Gebühren sind anteilsmäßig nach Aufwand zugunsten der Österreichischen Agentur für Gesundheit- und Ernährungssicherheit (AGES) und des Bundesministers für Finanzen zu verrechnen. Alle anderen Gebühren sind beim BAES zu erlegen und sind ausschließliche Einnahmen der AGES.
-(5) Wenn die anlässlich der Ein- und Ausfuhrkontrolle zu entrichtende Gebühr nicht sogleich beim Zollamt erlegt wird, ist die Freigabe der Sendung durch das Kontrollorgan nur dann zulässig, wenn ein Zahlungsaufschub gemäß Art. 226 des Zollkodex bewilligt ist.
+(5) Wenn die anlässlich der Ein- und Ausfuhrkontrolle zu entrichtende Gebühr nicht sogleich beim Zollamt erlegt wird, ist die Freigabe der Sendung durch das Kontrollorgan nur dann zulässig, wenn ein Zahlungsaufschub gemäß Art. 110 des Zollkodex bewilligt ist.
 (6) In den Fällen, in denen die Zollämter Gebühren nach Maßgabe des Tarifs gemäß Abs. 1 vorschreiben, haben diese das Zollrecht anzuwenden. Die durch die Zollämter zu erhebenden Gebühren gelten als Nebenansprüche im Sinne der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961.
 (7) Für die Überprüfung gemäß § 10 Abs. 3 hat der Verfügungsberechtigte eine Kontrollgebühr zu entrichten.
 (8) Die Höhe der Gebühr nach Abs. 7 ist durch Verordnung gemäß § 4 Abs. 1 zu regeln.
