@@ -22,7 +22,7 @@ language_status: "official"
 (Anm.: Abs. 3 bis 5 aufgehoben durch BGBl. I Nr. 151/2009)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40143932","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 2","id":"NOR40178584","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 § 2. (1) Mineralöl im Sinne dieses Bundesgesetzes sind die Waren
 - 1. der Positionen 2705 bis 2712 und 2715 der Kombinierten Nomenklatur, ausgenommen Erdgas der Unterposition 2711 21 00 der Kombinierten Nomenklatur;
@@ -50,7 +50,7 @@ language_status: "official"
 (4b) Zur Förderung der Verwendung von biogenen Stoffen als Beitrag zur Strategie zur Reduktion von Treibhausgasemissionen und zur Steigerung der Energieselbstversorgung wird der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ermächtigt, durch Verordnung den Kreis der biogenen Stoffe auf Gemische von biogenen Stoffen der im Abs. 4 bezeichneten Art mit anderen Mineralölen zu erweitern sowie weiters durch Verordnung im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft das Verfahren zur Begünstigung von biogenen Stoffen und Gemischen von biogenen Stoffen mit anderen Mineralölen näher zu regeln.
 (5) Flüssiggase im Sinne dieses Bundesgesetzes sind Waren der Unterpositionen 2711 12 bis 2711 19 00 und verflüssigte gasförmige Kohlenwasserstoffe der Unterposition 2901 10 der Kombinierten Nomenklatur.
 (6) Kombinierte Nomenklatur im Sinne dieses Bundesgesetzes ist die Warennomenklatur nach Art. 1 der Verordnung (EWG) Nr. 2658/87, ABl. Nr. L 256 vom 7.9.1987 S. 1, in der Fassung des Anhangs der Verordnung (EG) Nr. 2031/2001, ABl. Nr. L 279 vom 23.10.2001 S. 1, und die zu ihrer Durchführung erlassenen Rechtsvorschriften.
-(7) Werden den Steuergegenstand bestimmende Untergliederungen der Kombinierten Nomenklatur geändert, ohne dass dies Auswirkungen auf den Steuergegenstand hat, beispielsweise durch Einführung zusätzlicher Untergliederungen, oder im Falle einer Entscheidung über Aktualisierungen von Positionen der Kombinierten Nomenklatur nach Artikel 2 Abs. 5 der Richtlinie 2003/96/EG zur Restrukturierung der gemeinschaftlichen Rahmenvorschriften zur Besteuerung von Energieerzeugnissen und elektrischem Strom (ABl. Nr. L 283 vom 31.10.2003 S. 51), so hat der Bundesminister für Finanzen die dadurch bewirkten Änderungen der Bezeichnung des Steuergegenstandes durch Aufnahme in den Gebrauchszolltarif (§ 45 Abs. 1 Zollrechts-Durchführungsgesetz) in Wirksamkeit zu setzen. Der Gebrauchszolltarif ist insoweit verbindlich.
+(7) Werden den Steuergegenstand bestimmende Untergliederungen der Kombinierten Nomenklatur geändert, ohne dass dies Auswirkungen auf den Steuergegenstand hat, beispielsweise durch Einführung zusätzlicher Untergliederungen, oder im Falle einer Entscheidung über Aktualisierungen von Positionen der Kombinierten Nomenklatur nach Artikel 2 Abs. 5 der Richtlinie 2003/96/EG zur Restrukturierung der gemeinschaftlichen Rahmenvorschriften zur Besteuerung von Energieerzeugnissen und elektrischem Strom (ABl. Nr. L 283 vom 31.10.2003 S. 51), so hat der Bundesminister für Finanzen die dadurch bewirkten Änderungen der Bezeichnung des Steuergegenstandes durch Aufnahme in den Gebrauchszolltarif § 51 Abs. 1 des Zollrechts-Durchführungsgesetzes, BGBl. Nr. 659/1994) in Wirksamkeit zu setzen. Der Gebrauchszolltarif ist insoweit verbindlich.
 (8) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, finden die Mineralöl betreffenden Bestimmungen dieses Bundesgesetzes nur auf die unter Z 1 bis 6 angeführten und diesen nach Abs. 9 gleichgestellten Waren Anwendung. Auf anderes Mineralöl sind die Bestimmungen dieses Bundesgesetzes über Kraftstoffe und Heizstoffe anzuwenden. Mineralöl im Sinne des ersten Satzes sind die Waren:
 - 1. der Unterpositionen 2707 10, 2707 20, 2707 30 und 2707 50 der Kombinierten Nomenklatur;
 - 2. der Unterpositionen 2710 11 11 bis 2710 19 69, ausgenommen Waren der Unterpositionen 2710 11 21, 2710 11 25 und 2710 19 29 der Kombinierten Nomenklatur, wenn diese in Gebinden abgefüllt sind;
@@ -71,19 +71,19 @@ sowie Gemische dieser Waren mit anderen Mineralölen;
 ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimmungen dieses Bundesgesetzes vorgesehen wird, wenn durch diese Vereinbarung die Gegenseitigkeit gewährleistet und eine Beeinträchtigung steuerlicher Interessen der Republik Österreich nicht zu befürchten ist. Auf solche Mineralöle sind die Bestimmungen dieses Bundesgesetzes über Kraftstoffe und Heizstoffe anzuwenden.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40115225","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 2a","id":"NOR40178585","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 § 2a. Im Sinne dieses Bundesgesetzes ist oder sind
 - 1. Systemrichtlinie: Richtlinie 2008/118/EG über das allgemeine Verbrauchsteuersystem und zur Aufhebung der Richtlinie 92/12/EWG (ABl. EG Nr. L 9 vom 14.1.2009, S. 12), in der jeweils geltenden Fassung;
-- 2. Zollkodex: die Verordnung (EWG) Nr. 2913/92 zur Festlegung des Zollkodex der Gemeinschaften (ABl. EG Nr. L 302 vom 19.10.1992, S. 1);
-- 3. Gebiet der Europäischen Gemeinschaft: das Gebiet, auf das die Systemrichtlinie Anwendung findet (EG-Verbrauchsteuergebiet);
-- 4. anderer Mitgliedstaat oder andere Mitgliedstaaten: das EG-Verbrauchsteuergebiet ohne das Steuergebiet;
-- 5. Drittgebiete: die in Art. 5 Abs. 2 der Systemrichtlinie genannten Gebiete, die außerhalb des EG-Verbrauchsteuergebiets liegen, aber zum Zollgebiet der Gemeinschaft gehören, und die in Art. 5 Abs. 3 der Systemrichtlinie genannten Gebiete;
-- 6. Drittländer: Staaten oder Gebiete, auf die der Vertrag zur Gründung der Europäischen Gemeinschaft keine Anwendung findet;
-- 7. Zollgebiet der Gemeinschaft: das Gebiet nach Art. 3 des Zollkodex;
+- 2. Zollkodex: die Verordnung (EU) Nr. 952/2013 zur Festlegung des Zollkodex der Union (ABl. Nr. L 269 vom 10.10.2013 S. 1, in der Fassung der Berichtigung ABl. Nr. L 287 vom 29.10.2013 S. 90);
+- 3. Gebiet der Europäischen Union: das Gebiet, auf das die Systemrichtlinie Anwendung findet (EU-Verbrauchsteuergebiet);
+- 4. anderer Mitgliedstaat oder andere Mitgliedstaaten: das EU-Verbrauchsteuergebiet ohne das Steuergebiet;
+- 5. Drittgebiete: die in Art. 5 Abs. 2 der Systemrichtlinie genannten Gebiete, die außerhalb des EU-Verbrauchsteuergebiets liegen, aber zum Zollgebiet der Europäischen Union gehören, und die in Art. 5 Abs. 3 der Systemrichtlinie genannten Gebiete;
+- 6. Drittländer: Staaten oder Gebiete, auf die der Vertrag über die Arbeitsweise der Europäischen Union keine Anwendung findet;
+- 7. Zollgebiet der Europäischen Union: das Gebiet nach Art. 4 des Zollkodex;
 - 8. Ort der Einfuhr:
-  - a) beim Eingang aus Drittländern der Ort, an dem sich das Mineralöl bei seiner Überführung in den zollrechtlich freien Verkehr nach Art. 79 des Zollkodex befindet;
-  - b) beim Eingang aus Drittgebieten der Ort, an dem das Mineralöl in sinngemäßer Anwendung von Art. 40 des Zollkodex zu gestellen ist.
+  - a) beim Eingang aus Drittländern der Ort, an dem sich das Mineralöl bei seiner Überlassung zum zollrechtlich freien Verkehr nach Art. 201 des Zollkodex befindet;
+  - b) beim Eingang aus Drittgebieten der Ort, an dem das Mineralöl in sinngemäßer Anwendung von Art. 139 des Zollkodex zu gestellen ist.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40178586","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
@@ -118,7 +118,7 @@ ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimm
 (4) Liter (l) im Sinne dieses Bundesgesetzes ist das Liter bei +15 °C. Das Gewicht der Umschließungen gehört nicht zum Gewicht des Mineralöls.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40137487","since":"2013-01-01","amended_by":"BGBl. I Nr. 22/2012"} -->
+<!-- {"label":"§ 4","id":"NOR40178587","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Steuerbefreiungen**
 § 4. (1) Von der Mineralölsteuer sind befreit:
@@ -129,7 +129,7 @@ ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimm
 - 5. Mineralöl, Kraftstoffe oder Heizstoffe,
   - a) die zu Heizzwecken für Missionsräume oder zum Betrieb von Dienstfahrzeugen an im Steuergebiet befindliche diplomatische oder konsularische Vertretungen fremder Staaten gegenüber der Republik Österreich oder
   - b) die an ausländische Diplomaten oder Berufskonsuln, die den in lit. a angeführten Vertretungen angehören, zum Betrieb ihrer Kraftfahrzeuge abgegeben werden, soweit Gegenseitigkeit gewährleistet ist;
-- 6. (Anm.: aufgehoben durch BGBl. I Nr. 22/2012)
+(Anm.: lit. 6 aufgehoben durch BGBl. I Nr. 22/2012)
 - 7. Mineralöl ausschließlich aus biogenen Stoffen, auch wenn diesen Kleinstmengen anderer Stoffe zum Verbessern oder Denaturieren beigemischt wurden, wobei im Falle von Bio-ETBE die Befreiung auf einen Anteil in Höhe von 47% und im Falle von Bio-MTBE auf einen Anteil von 36% beschränkt ist;
 - 8. Mineralöl, das vom Inhaber eines Herstellungsbetriebes, der über eine Bewilligung nach § 27 Abs. 1 verfügt und in dem überwiegend Mineralöl im Sinne von § 2 Abs. 1 hergestellt wird, zur Aufrechterhaltung dieses Betriebes, jedoch nicht als Treibstoff in Beförderungsmitteln verwendet wird;
 - 9. Mineralöl
@@ -137,14 +137,14 @@ ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimm
   - b) das im Rahmen von chemischen Reduktionsverfahren in Hochöfen eingeblasen und als Zusatz zu dem als Hauptbrennstoff verwendeten Koks eingesetzt werden soll,
   - c) der im § 2 Abs. 5 und im § 3 Abs. 1 Z 7 bezeichneten Art, das zur Erzeugung elektrischer Energie verwendet werden soll,
 wenn es auf Grund eines Freischeines (§ 12 Abs. 1) eingeführt, abgegeben oder in einem Steuerlager zu einem solchen Zweck oder in einem Verwendungsbetrieb (§ 12 Abs. 2) zu dem bewilligten Zweck verwendet wird;
-- 10. (Anm.: aufgehoben durch BGBl. Nr. 427/1996)
+(Anm.: Z 10 aufgehoben durch BGBl. Nr. 427/1996)
 - 11. gasförmige Kohlenwasserstoffe, die bei der Verwertung von Abfällen aus der Verarbeitung landwirtschaftlicher Rohstoffe oder bei der Tierhaltung, bei der Lagerung von Abfällen oder bei der Abwasserreinigung anfallen und als Treibstoffe oder zum Verheizen verwendet werden;
 - 12. gebrauchte Mineralöle im Sinne von § 2 Abs. 1 (Altöle), die entweder unmittelbar nach der Rückgewinnung oder nach einer Aufbereitung für mineralogische Verfahren oder zu einem nach Z 9 lit. a begünstigten Zweck verwendet werden.
 (2) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung
-- 1. im Falle der Einfuhr von Mineralöl, Kraftstoffen oder Heizstoffen deren Steuerfreiheit unter den Voraussetzungen anzuordnen, unter denen sie nach der Verordnung (EWG) Nr. 918/83 des Rates vom 28. März 1983 über das gemeinschaftliche System der Zollbefreiungen (ABl. EG Nr. L 105 S. 1) und anderen von der Europäischen Gemeinschaft erlassenen Rechtsvorschriften vom Zoll oder den Verbrauchsteuern befreit werden können,
+- 1. im Falle der Einfuhr von Mineralöl, Kraftstoffen oder Heizstoffen deren Steuerfreiheit unter den Voraussetzungen anzuordnen, unter denen sie nach der Verordnung (EG) Nr. 1186/2009 über das gemeinschaftliche System der Zollbefreiungen, ABl. Nr. L 324 vom 10.12.2009 S. 23, und anderen von der Europäischen Union erlassenen Rechtsvorschriften vom Zoll oder den Verbrauchsteuern befreit werden können,
 - 2. die steuerfreie Verbringung von Mineralöl, Kraftstoffen oder Heizstoffen aus anderen Mitgliedstaaten in das Steuergebiet unter den Voraussetzungen zu regeln, unter denen eine steuerfreie Einfuhr nach Z 1 erlaubt ist,
 - 3. den steuerfreien Bezug von Mineralöl, Kraftstoffen und Heizstoffen im Rahmen der diplomatischen und berufskonsularischen Beziehungen sowie zur Durchführung zwischenstaatlicher Verträge und den Bezug von Mineralöl unter Steueraussetzung durch nach Art. 12 Abs. 1 der Systemrichtlinie begünstigte Personen und Einrichtungen zu regeln sowie die dazu notwendigen Verfahrensvorschriften zu erlassen,
-- 4. die Mineralölsteuer von der Eingangsabgabenfreiheit nach § 2 Abs. 1 des Zollrechts-Durchführungsgesetzes auszunehmen, soweit dies zur Umsetzung der von der Europäischen Gemeinschaft erlassenen Rechtsvorschriften oder zur Gewährleistung der Gleichmäßigkeit der Besteuerung erforderlich ist.
+- 4. die Mineralölsteuer von der Eingangsabgabenfreiheit nach § 2 Abs. 1 des Zollrechts-Durchführungsgesetzes auszunehmen, soweit dies zur Umsetzung der von der Europäischen Union erlassenen Rechtsvorschriften oder zur Gewährleistung der Gleichmäßigkeit der Besteuerung erforderlich ist.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40166793","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
@@ -194,12 +194,12 @@ wenn die Antriebsenergie des mit Gasöl betriebenen Motors ausschließlich für 
 (4) Der Antrag auf Mineralölsteuervergütung ist bei dem Zollamt, in dessen Bereich sich die begünstigte Anlage befindet, schriftlich einzubringen. Der Antrag ist nur für volle Kalendermonate zulässig und bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Verwendung des Gasöls folgenden Kalenderjahres zu stellen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40166794","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 9","id":"NOR40178588","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **3. Gekennzeichnetes Gasöl**
 **Begriff, Verwendung**
 § 9. (1) Gasöl der Unterpositionen 2710 19 41 bis 2710 19 49 der Kombinierten Nomenklatur, das zu dem im § 3 Abs. 1 Z 5 angeführten Steuersatz abgegeben werden soll, ist besonders zu kennzeichnen (gekennzeichnetes Gasöl). Im Steuergebiet darf die Kennzeichnung nur in einem Steuerlager erfolgen, das über eine Bewilligung nach Abs. 3 verfügt, andernfalls gilt das Gasöl nicht als gekennzeichnet.
-(2) Zur besonderen Kennzeichnung ist das Gasöl zu färben und mit einem Zusatz zu versehen, der auch in starken Verdünnungen nachweisbar ist. Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung die Art der Kennzeichnungsstoffe und die Mengen, welche in dem zum Verheizen bestimmten Gasöl enthalten sein müssen, zu bestimmen. Sind EG-rechtlich Kennzeichnungen vorgesehen, ist dabei auf diese Bedacht zu nehmen.
+(2) Zur besonderen Kennzeichnung ist das Gasöl zu färben und mit einem Zusatz zu versehen, der auch in starken Verdünnungen nachweisbar ist. Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung die Art der Kennzeichnungsstoffe und die Mengen, welche in dem zum Verheizen bestimmten Gasöl enthalten sein müssen, zu bestimmen. Sind EU-rechtlich Kennzeichnungen vorgesehen, ist dabei auf diese Bedacht zu nehmen.
 (3) Dem Inhaber eines Steuerlagers ist auf Antrag die Bewilligung zur Kennzeichnung von Gasöl zu erteilen, wenn in seinem Betrieb geeignete Dosiereinrichtungen, Rührwerke oder vergleichbare Einrichtungen vorhanden sind, mit deren Hilfe eine ordnungsgemäße Kennzeichnung gewährleistet ist. Der Antrag ist bei dem für die Erteilung der Bewilligung für das Steuerlager zuständigen Zollamt schriftlich einzubringen. Der Antrag muß alle Angaben über die für die Erteilung der Bewilligung geforderten Voraussetzungen enthalten; beizufügen sind die Unterlagen über den Nachweis oder die Glaubhaftmachung der Angaben. Die Bewilligung ist zu widerrufen, wenn Gasöl nicht ordnungsgemäß gekennzeichnet wird oder die Einrichtungen, die zur Kennzeichnung verwendet werden, eine ordnungsgemäße Kennzeichnung nicht mehr gewährleisten.
 (4) In das Steuergebiet eingebrachtes Gasöl gilt vorbehaltlich gegenteiliger Feststellung als gekennzeichnet, wenn eine Bescheinigung der für den Lieferer zuständigen Verbrauchsteuerverwaltung, des Herstellers oder des ausländischen Kennzeichners darüber vorgelegt wird, daß das Gasöl außerhalb des Steuergebiets gekennzeichnet worden ist und nach Art und Menge die in der nach Abs. 2 erlassenen Verordnung genannten Kennzeichnungsstoffe enthält.
 (5) Mineralöle der im § 3 Abs. 1 Z 4 bezeichneten Art, ausgenommen das im Abs. 1 angeführte Gasöl, dürfen nicht
@@ -216,7 +216,7 @@ ist verboten.
 (10) Im Steuergebiet ist die Verwendung von Mineralöl der im § 3 Abs. 1 Z 3 und Z 4 bezeichneten Art, das außerhalb des Steuergebietes für Zwecke einer Steuerbegünstigung gekennzeichnet wurde, verboten. Dies gilt jedoch nicht
 - 1. für nach Abs. 2 gekennzeichnetes Gasöl, das zu einem im Abs. 6 angeführten Zweck verwendet wird,
 - 2. in jenen Fällen, in denen im grenzüberschreitenden Verkehr eine steuerfreie Verbringung des Mineralöls in das Steuergebiet zulässig ist, auch für Treibstoffe im Hauptbehälter (§ 41 Abs. 6) von grenzüberschreitend eingesetzten land- und forstwirtschaftlichen Fahrzeugen, Arbeitsmaschinen und Arbeitsgeräten, die im Regelfall öffentliche Straßen nur benutzen, um zu ihrem vorgesehenen Einsatzort zu gelangen, es sei denn das Mineralöl wird als Treibstoff für andere Kraftfahrzeuge verwendet.
-(11) Der Zusatz von weiteren Kennzeichnungsstoffen zu gekennzeichnetem Gasöl ist verboten, wenn durch diesen Zusatz die Kennzeichnung nach Abs. 2 oder eine andere, nach gemeinschaftsrechtlichen Vorschriften oder den Vorschriften eines Mitgliedstaates vorgesehene Kennzeichnung beeinträchtigt wird oder werden könnte.
+(11) Der Zusatz von weiteren Kennzeichnungsstoffen zu gekennzeichnetem Gasöl ist verboten, wenn durch diesen Zusatz die Kennzeichnung nach Abs. 2 oder eine andere, nach unionsrechtlichen Vorschriften oder den Vorschriften eines Mitgliedstaates vorgesehene Kennzeichnung beeinträchtigt wird oder werden könnte.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40143934","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
@@ -314,12 +314,12 @@ ist verboten.
 (2) Die Bestimmungen des § 19 Abs. 2 und 3 gelten sinngemäß.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40166796","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 21","id":"NOR40178590","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **6. Entstehung, Anmeldung und Fälligkeit der Steuer**
 **Steuerschuld**
 § 21. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, entsteht die Steuerschuld dadurch,
-- 1. dass Mineralöl aus einem Steuerlager weggebracht wird, ohne dass sich ein weiteres Steueraussetzungsverfahren oder Zollverfahren ausgenommen das Verfahren der Überführung in den zollrechtlich freien Verkehr und das Ausfuhrverfahren anschließt, oder dadurch, dass es in einem Steuerlager zum Verbrauch entnommen wird (Entnahme in den freien Verkehr);
+- 1. dass Mineralöl aus einem Steuerlager weggebracht wird, ohne dass sich ein weiteres Steueraussetzungsverfahren oder Zollverfahren ausgenommen das Verfahren der Überlassung zum zollrechtlich freien Verkehr und das Ausfuhrverfahren anschließt, oder dadurch, dass es in einem Steuerlager zum Verbrauch entnommen wird (Entnahme in den freien Verkehr);
 - 2. daß ein auf Grund eines Freischeins steuerfrei bezogenes Mineralöl
   - a) nicht in den Verwendungsbetrieb aufgenommen wird oder
   - b) zu einem anderen als dem im Freischein genannten Zweck verwendet wird; in jenen Fällen, in denen Mineralöl der im § 2 Abs. 5 und im § 3 Abs. 1 Z 7 bezeichneten Art nicht ausschließlich zur Erzeugung elektrischer Energie verwendet wird, gilt § 24 Abs. 4;
@@ -468,7 +468,7 @@ wenn das Mineralöl nicht weiter bearbeitet und nicht zum Antrieb von Motoren od
 - 3. zur Erleichterung des Warenverkehrs oder im Interesse der heimischen Wirtschaft mit anderen Mitgliedstaaten Vereinbarungen zu schließen, um in jenen Fällen, in denen Mineralöl häufig und regelmäßig unter Steueraussetzung zwischen zwei oder mehreren Mitgliedstaaten befördert wird, Verfahrensvereinfachungen vorzusehen, wenn durch diese Vereinbarungen die Gegenseitigkeit gewährleistet wird und eine Beeinträchtigung steuerlicher Interessen der Republik Österreich nicht zu befürchten ist.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40115205","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 30","id":"NOR40178591","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **Verkehr unter Steueraussetzung im Steuergebiet**
 § 30. (1) Mineralöl darf unter Steueraussetzung befördert werden aus Steuerlagern im Steuergebiet oder von registrierten Versendern (§ 33) vom Ort der Einfuhr im Steuergebiet
@@ -476,7 +476,7 @@ wenn das Mineralöl nicht weiter bearbeitet und nicht zum Antrieb von Motoren od
 - 2. in Betriebe, denen die steuerfreie Verwendung nach § 12 Abs. 1 bewilligt wurde,
 im Steuergebiet.
 (2) Das Mineralöl ist unverzüglich vom Inhaber des beziehenden Steuerlagers in sein Steuerlager oder vom Inhaber des Verwendungsbetriebes in seinen Betrieb aufzunehmen.
-(3) In den Fällen des Abs. 1 beginnt die Beförderung unter Steueraussetzung, wenn das Mineralöl das Steuerlager verlässt oder am Ort der Einfuhr in den zollrechtlich freien Verkehr nach Art. 79 des Zollkodex überführt worden ist und endet mit der Aufnahme des Mineralöles.
+(3) In den Fällen des Abs. 1 beginnt die Beförderung unter Steueraussetzung, wenn das Mineralöl das Steuerlager verlässt oder am Ort der Einfuhr zum zollrechtlich freien Verkehr nach Art. 201 des Zollkodex überlassen worden ist und endet mit der Aufnahme des Mineralöles.
 (4) Der Inhaber des abgehenden Steuerlagers oder der registrierte Versender hat Sicherheit für den Versand in Höhe der Steuer zu leisten, die bei einer Entnahme des Mineralöls in den freien Verkehr entstehen würde, wenn Anzeichen für eine Gefährdung der Einbringlichkeit der Mineralölsteuer erkennbar sind. Besteht eine ausreichende Lagersicherheit, deckt diese auch den Versand ab. Das Zollamt kann auf Antrag zulassen, dass die Sicherheit durch den Beförderer oder den Empfänger des Mineralöles geleistet wird.
 
 ## § 31
@@ -537,16 +537,16 @@ Die Unterlagen für den Nachweis oder die Glaubhaftmachung der Angaben sind dem 
 § 36. Ist nach einer Bestimmung dieses Bundesgesetzes die Leistung einer Sicherheit vorgesehen, überschreitet die Höhe der Sicherheit jedoch den Betrag von 100 Euro nicht, ist die Leistung der Sicherheit nur erforderlich, wenn sonst der Eingang der Mineralölsteuer gefährdet oder erschwert würde. Dies gilt jedoch nicht in den Fällen des § 31 Abs. 1 Z 2.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40115211","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 37","id":"NOR40178592","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **8. Ausfuhr unter Steueraussetzung**
-§ 37. (1) Mineralöl darf unter Steueraussetzung, auch über Drittländer oder Drittgebiete, aus Steuerlagern im Steuergebiet oder von registrierten Versendern vom Ort der Einfuhr im Steuergebiet zu einem Ort befördert werden, an dem das Mineralöl das EG-Verbrauchsteuergebiet verlässt.
+§ 37. (1) Mineralöl darf unter Steueraussetzung, auch über Drittländer oder Drittgebiete, aus Steuerlagern im Steuergebiet oder von registrierten Versendern vom Ort der Einfuhr im Steuergebiet zu einem Ort befördert werden, an dem das Mineralöl das EU-Verbrauchsteuergebiet verlässt.
 (2) Der Inhaber des Steuerlagers oder der registrierte Versender hat das Mineralöl unverzüglich auszuführen.
-(3) In den Fällen des Abs. 1 beginnt die Beförderung unter Steueraussetzung, wenn das Mineralöl das Steuerlager verlässt oder am Ort der Einfuhr in den zollrechtlich freien Verkehr überführt worden ist. Die Beförderung unter Steueraussetzung endet, wenn das Mineralöl das EG-Verbrauchsteuergebiet verlässt.
+(3) In den Fällen des Abs. 1 beginnt die Beförderung unter Steueraussetzung, wenn das Mineralöl das Steuerlager verlässt oder am Ort der Einfuhr zum zollrechtlich freien Verkehr überlassen worden ist. Die Beförderung unter Steueraussetzung endet, wenn das Mineralöl das EU-Verbrauchsteuergebiet verlässt.
 (4) Wird das Mineralöl unmittelbar aus dem Steuergebiet ausgeführt, gilt für die Sicherheitsleistung § 30 Abs. 4 sinngemäß. Wird das Mineralöl über andere Mitgliedstaaten ausgeführt, gilt § 31 Abs. 1, zweiter bis vierter Satz sinngemäß.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40115212","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 38","id":"NOR40178593","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **9. Unregelmäßigkeiten im Verkehr unter Steueraussetzung**
 § 38. (1) Als Unregelmäßigkeit gilt ein während der Beförderung von Mineralöl unter Steueraussetzung eintretender Fall, mit Ausnahme der in § 21 Abs. 3a geregelten Fälle, auf Grund dessen die Beförderung oder ein Teil der Beförderung nicht ordnungsgemäß beendet werden kann.
@@ -556,32 +556,32 @@ Die Unterlagen für den Nachweis oder die Glaubhaftmachung der Angaben sind dem 
 - 1. am Bestimmungsort eingetroffen ist und die Beförderung ordnungsgemäß beendet wurde oder
 - 2. auf Grund einer außerhalb des Steuergebiets eingetretenen oder als eingetreten geltenden Unregelmäßigkeit nicht am Bestimmungsort eingetroffen ist.
 (5) Hatte die Person, die für die Beförderung Sicherheit geleistet hat (§ 31 Abs. 1 und § 37 Abs. 4) keine Kenntnis davon, dass das Mineralöl nicht an seinem Bestimmungsort eingetroffen ist, und konnte sie auch keine Kenntnis davon haben, so hat sie innerhalb einer Frist von einem Monat ab Übermittlung dieser Information durch das Zollamt die Möglichkeit, den Nachweis nach Abs. 4 zu führen.
-(6) Wird in den Fällen der Abs. 3 und 4 vor Ablauf einer Frist von drei Jahren ab dem Tag, an dem die Beförderung begonnen hat, festgestellt, dass die Unregelmäßigkeit in einem anderen Mitgliedstaat eingetreten und die Steuer in diesem Mitgliedstaat nachweislich erhoben oder dass das Mineralöl nachweislich aus dem EG-Verbrauchsteuergebiet ausgeführt worden ist, ist die im Steuergebiet entrichtete Steuer auf Antrag zu erstatten. Die Erstattung obliegt dem Zollamt, bei dem der zu erstattende Betrag entrichtet wurde.
+(6) Wird in den Fällen der Abs. 3 und 4 vor Ablauf einer Frist von drei Jahren ab dem Tag, an dem die Beförderung begonnen hat, festgestellt, dass die Unregelmäßigkeit in einem anderen Mitgliedstaat eingetreten und die Steuer in diesem Mitgliedstaat nachweislich erhoben oder dass das Mineralöl nachweislich aus dem EU-Verbrauchsteuergebiet ausgeführt worden ist, ist die im Steuergebiet entrichtete Steuer auf Antrag zu erstatten. Die Erstattung obliegt dem Zollamt, bei dem der zu erstattende Betrag entrichtet wurde.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40115213","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 39","id":"NOR40178594","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **10. Einfuhren aus Drittländern oder Drittgebieten**
 **Einfuhr**
 § 39. (1) Einfuhr ist
-- 1. der Eingang von Mineralöl aus Drittländern oder Drittgebieten in das Steuergebiet, es sei denn, das Mineralöl befindet sich beim Eingang in das EG-Verbrauchsteuergebiet in einem zollrechtlichen Nichterhebungsverfahren;
-- 2. die Entnahme von Mineralöl aus einem zollrechtlichen Nichterhebungsverfahren im Steuergebiet, es sei denn, es schließt sich ein weiteres zollrechtliches Nichterhebungsverfahren an.
-(2) Zollrechtliche Nichterhebungsverfahren sind
-- 1. beim Eingang von Mineralöl im zollrechtlichen Status als Nichtgemeinschaftsware aus Drittländern oder Drittgebieten:
-  - a) die nach Titel III Kapitel 1 bis 4 des Zollkodex vorgesehenen besonderen Verfahren der Zollüberwachung beim Eingang in das Zollgebiet der Gemeinschaft,
-  - b) die vorübergehende Verwahrung nach Titel III Kapitel 5 des Zollkodex,
-  - c) die Verfahren in Freizonen oder Freilagern nach Titel IV Kapitel 3 Abschnitt 1 des Zollkodex,
-  - d) alle in Art. 84 Abs. 1 Buchstabe a des Zollkodex genannten Verfahren,
+- 1. der Eingang von Mineralöl aus Drittländern oder Drittgebieten in das Steuergebiet, es sei denn, das Mineralöl befindet sich beim Eingang in das EU-Verbrauchsteuergebiet in der vorübergehenden Verwahrung oder einem zollrechtlichen besonderen Verfahren;
+- 2. die Entnahme von Mineralöl aus einem zollrechtlichen besonderen Verfahren im Steuergebiet, es sei denn, es schließt sich ein weiteres zollrechtliches besonderes Verfahren an.
+(2) Zollrechtliche besondere Verfahren sind
+- 1. beim Eingang von Mineralöl im zollrechtlichen Status als Nicht-Unionsware aus Drittländern oder Drittgebieten:
+  - a) die nach Titel IV Kapitel 1 und Kapitel 2 Abschnitt 1 und 2 des Zollkodex vorgesehenen besonderen Verfahren der Zollüberwachung beim Eingang in das Zollgebiet der Europäischen Union,
+(Anm.: lit. b aufgehoben durch BGBl. I Nr. 163/2015)
+  - c) die Verfahren in Freizonen nach Titel VII Kapitel 3 Abschnitt 3 des Zollkodex,
+  - d) der Versand, das Zolllager, die aktive Veredelung und die vorübergehende Verwendung,
 und die dazu ergangenen Vorschriften;
-- 2. beim Eingang von Mineralöl im zollrechtlichen Status als Gemeinschaftsware aus Drittgebieten in sinngemäßer Anwendung die nach Titel III Kapitel 1 bis 4 des Zollkodex vorgesehenen besonderen Verfahren der Zollüberwachung beim Eingang in das Zollgebiet der Gemeinschaft.
+- 2. beim Eingang von Mineralöl im zollrechtlichen Status als Unionsware aus Drittgebieten in sinngemäßer Anwendung die nach Titel IV Kapitel 1 und Kapitel 2 Abschnitt 1 und 2 des Zollkodex vorgesehenen besonderen Verfahren der Zollüberwachung beim Eingang in das Zollgebiet der Europäischen Union.
 (3) Für die Erhebung der Mineralölsteuer gelten, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sinngemäß die Zollvorschriften.
 (4) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung Vorschriften zu Abs. 3 zu erlassen und die Besteuerung abweichend von Abs. 3 zu regeln, soweit dies die besonderen Verhältnisse bei der Einfuhr erfordern.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40115214","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 40","id":"NOR40178595","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
-**Unregelmäßigkeiten im zollrechtlichen Nichterhebungsverfahren**
-§ 40. Treten in einem zollrechtlichen Nichterhebungsverfahren, in dem sich Mineralöl befindet, Unregelmäßigkeiten ein, gilt Art. 215 des Zollkodex sinngemäß.
+**Unregelmäßigkeiten im besonderen Verfahren**
+§ 40. Treten in einem zollrechtlichen besonderen Verfahren, in dem sich Mineralöl befindet, Unregelmäßigkeiten ein, gilt Art. 87 des Zollkodex sinngemäß.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40143937","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
@@ -667,11 +667,11 @@ Der zweite Satz gilt auch, wenn die Mineralöle auf Rechnung der natürlichen Pe
 (5) Die Erstattung oder Vergütung der Mineralölsteuer obliegt dem Zollamt, in dessen Bereich der Berechtigte seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet, dem Zollamt Innsbruck.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40115219","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 47","id":"NOR40178596","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **12. Amtliche Aufsicht**
 § 47. (1) Die Herstellung (Gewinnung und Bearbeitung), die Lagerung, die Beförderung, der Handel und die Verwendung von Mineralöl, Kraftstoffen und Heizstoffen sowie die Tätigkeit des Beauftragten nach § 44 Abs. 5 unterliegen im Steuergebiet der amtlichen Aufsicht.
-(2) Die amtliche Aufsicht umfasst alle Überwachungsmaßnahmen des Zollamtes, die erforderlich sind, um zu verhindern, dass Mineralöl, Kraftstoffe oder Heizstoffe der Besteuerung im Steuergebiet oder im übrigen Gebiet der Europäischen Gemeinschaft entzogen werden.
+(2) Die amtliche Aufsicht umfasst alle Überwachungsmaßnahmen des Zollamtes, die erforderlich sind, um zu verhindern, dass Mineralöl, Kraftstoffe oder Heizstoffe der Besteuerung im Steuergebiet oder im übrigen Gebiet der Europäischen Union entzogen werden.
 (3) Die amtliche Aufsicht obliegt dem Zollamt, in dessen Bereich sich der zu beaufsichtigende Betrieb, der Geschäftssitz des Beauftragten, das zu beaufsichtigende Transportmittel oder Transportbehältnis oder der zu beaufsichtigende Gegenstand befinden.
 
 ## § 48
