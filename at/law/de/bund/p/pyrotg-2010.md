@@ -505,7 +505,7 @@ zu melden und auf Verlangen Auskünfte über ihre Tätigkeiten, einschließlich 
 (5) Wird die Notifizierung der benannten Stelle widerrufen, muss sie das Verzeichnis an eine andere benannte Stelle oder an den Bundesminister für Inneres übertragen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40167834","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
+<!-- {"label":"§ 27","id":"NOR40178712","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
 **3. Abschnitt**
 **Marktüberwachung**
@@ -521,7 +521,7 @@ zu melden und auf Verlangen Auskünfte über ihre Tätigkeiten, einschließlich 
 - 2. durch das Inverkehrbringen oder die Bereitstellung pyrotechnischer Gegenstände oder Sätze Leben, Gesundheit, Eigentum von Menschen oder die öffentliche Sicherheit gefährdet sein könnten.
 Bis zur Herstellung des gesetzmäßigen Zustands darf der pyrotechnische Gegenstand oder Satz vom Wirtschaftsakteur nicht in Verkehr gebracht oder auf dem Markt bereitgestellt werden. Bei Gefahr in Verzug hat die Behörde eine Sicherstellung der pyrotechnischen Gegenstände und Sätze anzuordnen.
 (6) Stellt die Behörde fest, dass ein Wirtschaftsakteur seinen Pflichten nach diesem Bundesgesetz nicht nachkommt, hat sie die Gewerbebehörde davon zu verständigen.
-(7) Von Maßnahmen gemäß Abs. 5 können auch pyrotechnische Gegenstände und Sätze erfasst werden, deren Überlassung von den Zollbehörden gemäß Art. 27 Abs. 3 der Verordnung (EG) Nr. 765/2008 ausgesetzt worden ist. Die betreffenden pyrotechnischen Gegenstände und Sätze sind diesfalls in vorübergehender Verwahrung gemäß Art. 50 der Verordnung (EWG) Nr. 2913/92 zur Festlegung des Zollkodex der Gemeinschaften, ABl. Nr. L 302 vom 19.10.1992 S. 1 (Zollkodex), zuletzt geändert durch die Verordnung (EG) Nr. 1791/2006, ABl. Nr. L 363 vom 20.12.2006 S. 1, in der Fassung der Berichtigung ABl. Nr. L 205 vom 22.07.1998 S. 75, zu belassen.
+(7) Von Maßnahmen gemäß Abs. 5 können auch pyrotechnische Gegenstände und Sätze erfasst werden, deren Überlassung von den Zollbehörden gemäß Art. 27 Abs. 3 der Verordnung (EG) Nr. 765/2008 ausgesetzt worden ist. Die betreffenden pyrotechnischen Gegenstände und Sätze sind diesfalls in vorübergehender Verwahrung gemäß Art. 144 der Verordnung (EU) Nr. 952/2013 zur Festlegung des Zollkodex der Union, ABl. Nr. L 269 vom 10.10.2013 S. 1, in der Fassung der Berichtigung ABl. Nr. L 287 vom 29.10.2013 S. 90, zu belassen.
 
 ## § 27a
 <!-- {"label":"§ 27a","id":"NOR40167860","since":"2015-07-01","amended_by":"BGBl. I Nr. 20/2015"} -->
