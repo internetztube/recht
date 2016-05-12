@@ -35,7 +35,7 @@ language_status: "official"
 (11) Anstelle von Zeugnisformularen können dieser Verordnung entsprechende automationsunterstützte Ausfertigungen, unter Verwendung von Papier mit hellgrünem Unterdruck gemäß Anlage 1, hergestellt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40174798","since":"2015-09-17","amended_by":"BGBl. II Nr. 261/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40180986","since":"2016-05-12","amended_by":"BGBl. II Nr. 107/2016"} -->
 
 **Jahres- und Semesterzeugnis**
 § 3. (1) In das Jahreszeugnis (Anlage 2) sind folgende Vermerke mit der erforderlichen Ergänzung aufzunehmen:
@@ -113,8 +113,8 @@ language_status: "official"
 „Er/Sie hat im nächsten Unterrichtsjahr gemäß § 31c des Schulunterrichtsgesetzes den Unterricht im/in den folgenden Pflichtgegenstand/Pflichtgegenständen mit vertieftem Bildungsangebot zu besuchen: .........................................“;
 - 22. wenn in der vom Schüler besuchten Berufsschulklasse wegen zu geringer Schülerzahl kein leistungsdifferenzierter Unterricht angeboten wird:
 „Er/Sie besuchte eine Klasse, in der aus schulorganisatorischen Gründen kein Unterricht mit erweitertem oder vertieftem Bildungsangebot erfolgte.“;
-- 22a. wenn ein Schüler an einer Berufsschule im Rahmen einer integrativen Berufsausbildung gemäß § 8b Abs. 1 bzw. Abs. 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, unterrichtet wurde:
-„Er/Sie wurde im Rahmen der integrativen Berufsausbildung gemäß § 8b Abs. 1 bzw. Abs. 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, unter Anwendung des § 3a der Verordnung über die Lehrpläne für Berufsschulen, BGBl. Nr. 430/1976, in der jeweils geltenden Fassung, unterrichtet.“
+- 22a. wenn ein Schüler an einer Berufsschule gemäß § 8b Abs. 1 oder Abs. 2 oder gemäß § 8c in Verbindung mit § 8b Abs. 1 oder Abs. 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, unterrichtet wurde:
+„Er/Sie wurde gemäß § 8b Abs. 1/§ 8b Abs. 2/§ 8c in Verbindung mit § 8b Abs. 1/§ 8c in Verbindung mit § 8b Abs. 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, unter Anwendung des § 3a der Verordnung über die Lehrpläne für Berufsschulen, BGBl. Nr. 430/1976, in der jeweils geltenden Fassung, unterrichtet.“
 - 23. an der Hauptschule (ausgenommen in der 4. Klasse);
 „Er/Sie hat gemäß § 31c des Schulunterrichtsgesetzes im nächsten Unterrichtsjahr den Pflichtgegenstand Deutsch in der ... Leistungsgruppe, den Pflichtgegenstand Mathematik in der ... Leistungsgruppe und den Pflichtgegenstand Lebende Fremdsprache in der ... Leistungsgruppe zu besuchen.“;
 - 24. an berufsbildenden mittleren und höheren Schulen die Angabe des Lehrplans, nach dem im abgelaufenen Schuljahr unterrichtet worden ist, unter Zitierung der Bundesgesetzblattnummer(n):
@@ -160,7 +160,7 @@ language_status: "official"
 „Er/Sie hat das Bildungsziel der Berufsschule für die Lehrberufe …………………..…. erreicht und damit die Berufsschulpflicht in diesen Lehrberufen erfüllt.“ .
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40170004","since":"2015-04-14","amended_by":"BGBl. II Nr. 77/2015"} -->
+<!-- {"label":"§ 6","id":"NOR40180987","since":"2016-05-12","amended_by":"BGBl. II Nr. 107/2016"} -->
 
 **Zeugnisse über abschließende Prüfungen**
 § 6. (1) Die Leistungen des Prüfungskandidaten bei einer allfälligen Vorprüfung sind in einem Vorprüfungszeugnis (Anlage 8) zu beurkunden. In das Vorprüfungszeugnis ist gegebenenfalls folgender Vermerk mit der erforderlichen Ergänzung aufzunehmen:
@@ -179,7 +179,9 @@ language_status: "official"
 - 6. Vermerke über allfällige Berechtigungen neben der Berechtigung zum Besuch von Universitäten (zB über die Berechtigung zur Führung der Standesbezeichnung „Ingenieur“);
 - 7. wenn die Beurteilung in einem oder mehreren Prüfungsgebieten mit „Nicht genügend“ festgesetzt wurde:
 „Er/Sie ist gemäß § 40 des Schulunterrichtsgesetzes zur Wiederholung folgender Prüfungsgebiete der Hauptprüfung berechtigt: ...............................................“;
-- 8. der Vermerk über die allfällige Ablegung von mündlichen Teilprüfungen in einer lebenden Fremdsprache.
+- 8. der Vermerk über die allfällige Ablegung von mündlichen Teilprüfungen in einer lebenden Fremdsprache;
+- 9. im Falle des Besuchs von alternativen Pflichtgegenständen:
+„Er/Sie hat in der/in den/im/in den ..... Klasse/Klassen/Jahrgang/Jahrgängen den alternativen Pflichtgegenstand ......... im Gesamtausmaß von ... Wochenstunden erfolgreich besucht.“.
 (5) In die Zeugnisse gemäß Abs. 4 ist die Angabe des Regellehrplanes aufzunehmen, nach dem unterrichtet worden ist. Hierbei sind
 - 1. die diesbezügliche Nummer des Bundesgesetzblattes zu zitieren,
 - 2. der verbindliche Teil der für die Schüler der Klasse bzw. der Schule geltenden Stundentafel (Pflichtgegenstände, Verbindliche Übungen, verpflichtende Praktika), an allgemein bildenden höheren Schulen der Stundentafel der Oberstufe, wiederzugeben und
@@ -239,7 +241,7 @@ Weiters sind im Anschluss an die Stundentafel die vom Schüler an der betreffend
 § 11a. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40174799","since":"2015-09-17","amended_by":"BGBl. II Nr. 261/2015"} -->
+<!-- {"label":"§ 12","id":"NOR40180988","since":"2016-05-12","amended_by":"BGBl. II Nr. 107/2016"} -->
 
 **Inkrafttreten**
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
@@ -265,6 +267,7 @@ Weiters sind im Anschluss an die Stundentafel die vom Schüler an der betreffend
 - 2. § 2 Abs. 1 in der Fassung der Z 2 und § 2 Abs. 10 erster Satz in der Fassung der Z 5 treten mit Ablauf des 31. August 2017 außer Kraft;
 - 3. § 2 Abs. 1 in der Fassung der Z 3, § 2 Abs. 10 erster Satz in der Fassung der Z 6, der Einleitungssatz des § 3 Abs. 1, § 3 Abs. 1 Z 1, 1a, 4b, 6a, 10, 10a, 15b und 18, § 3 Abs. 3a, 7 und 7a, § 5 Abs. 2, § 6b samt Überschrift, § 6c samt Überschrift, § 7 Abs. 1 Z 1 sowie die Anlagen 5, 6, 7, 13 bis 16 treten mit 1. September 2017 in Kraft.
 (14) § 3 Abs. 6 und die Anlage 4 in der Fassung der Verordnung BGBl. II Nr. 261/2015 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Gleichzeitig tritt Anlage 2a außer Kraft.
+(15) § 3 Abs. 1 Z 22a und § 6 Abs. 4 Z 8 und 9 in der Fassung der Verordnung BGBl. II Nr. 107/2016 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12122678","since":"1989-08-19"} -->
