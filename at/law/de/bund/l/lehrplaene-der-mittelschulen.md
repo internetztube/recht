@@ -25,12 +25,15 @@ language_status: "official"
 - 5. Lehrplan der Abteilungen für den Unterricht in slowenischer Sprache, die in Neuen Mittelschulen mit deutscher Unterrichtssprache eingerichtet sind (Anlage 5).
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40172653","since":"2015-06-30","amended_by":"BGBl. II Nr. 174/2015"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40181120","since":"2016-05-19","amended_by":"BGBl. II Nr. 113/2016"} -->
 
 § 2. (1) Diese Verordnung sowie die Anlagen zu dieser Verordnung (mit Ausnahme der Lehrpläne für den Religionsunterricht) treten mit 1. September 2012 in Kraft und finden auf
 - 1. die jeweils ersten Klassen der Hauptschulen, die gemäß § 130a Abs. 1 und 3 des Schulorganisationsgesetzes als Neue Mittelschulen geführt werden, schulstufenweise aufsteigend Anwendung,
 - 2. die Hauptschulklassen, die vor Beginn des Schuljahres 2012/13 als Modellversuchsklassen geführt wurden (§ 130a Abs. 2 des Schulorganisationsgesetzes), Anwendung.
 (2) Die Anlagen 1, 2 und 5 in der Fassung der Verordnung BGBl. II Nr. 174/2015 treten mit 1. September 2015 in Kraft.
+(3) Die nachstehenden Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 113/2016 treten wie folgt in Kraft:
+- 1. Die Überschrift des Lehrplans in Anlage 1 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+- 2. Anlage 1 Sechster Teil tritt hinsichtlich der 2. Klassen mit 1. September 2016 und hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40140153","since":"2012-05-31"} -->
@@ -40,9 +43,10 @@ language_status: "official"
 Die im Fünften Teil der Anlage 1 enthaltenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 36/2012, bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40172654","since":"2015-09-01","amended_by":"BGBl. II Nr. 174/2015"} -->
+<!-- {"label":"Anl. 1","id":"NOR40181121","since":"2016-05-19","amended_by":"BGBl. II Nr. 113/2016"} -->
 
 **Anlage 1**
+**LEHRPLAN DER NEUEN MITTELSCHULE**
 **ERSTER TEIL**
 **ALLGEMEINES BILDUNGSZIEL**
 **1. Funktion und Gliederung des Lehrplans**
