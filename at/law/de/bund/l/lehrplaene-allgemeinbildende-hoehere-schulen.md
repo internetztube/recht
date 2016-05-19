@@ -48,7 +48,7 @@ Auf Grund des § 7 Abs. 1 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr.
 (2) Soweit der Lehrstoff der im § 1 genannten Lehrpläne nicht auf bestimmte einzelne Klassen oder Kursjahre bezogen ist, sondern für die gesamte Dauer der Führung des betreffenden Unterrichtsgegenstandes gilt, treten die in diesen Lehrplänen enthaltenen Bestimmungen des betreffenden Unterrichtsgegenstandes für alle Klassen bzw. Kursjahre, für die dieser Unterrichtsgegenstand vorgesehen ist, mit 1. September 1985 in Kraft.
 
 ## Art. 3 § 2
-<!-- {"label":"Art. 3 § 2","id":"NOR40172457","since":"2015-06-30","amended_by":"BGBl. II Nr. 175/2015"} -->
+<!-- {"label":"Art. 3 § 2","id":"NOR40181118","since":"2016-05-19","amended_by":"BGBl. II Nr. 113/2016"} -->
 
 § 2. (1) Die Aufhebung des Artikel I § 2, Artikel II und die Änderungen der Anlagen dieser Verordnung durch die Verordnung BGBl. Nr. 555/1993 treten mit 1. September 1993 in Kraft.
 (2) Die Anlage A dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 699/1994 tritt wie folgt in Kraft:
@@ -59,8 +59,7 @@ hinsichtlich der 7. Schulstufe mit 1. September 1996 und
 hinsichtlich der 8. Schulstufe mit 1. September 1997,
 - 2. Anlage A vierter Teil mit 1. September 1995 sowie
 - 3. Anlage A sechster Teil mit 1. September 1994.
-(3) Die Anlage A erster, zweiter und vierter Teil dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 644/1995 tritt mit 1. September 1995, die Anlage A sechster Teil tritt für die
-7. Schulstufe mit 1. September 1995 und für die 8. Schulstufe mit 1. September 1996 in Kraft.
+(3) Die Anlage A erster, zweiter und vierter Teil dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 644/1995 tritt mit 1. September 1995, die Anlage A sechster Teil tritt für die 7. Schulstufe mit 1. September 1995 und für die 8. Schulstufe mit 1. September 1996 in Kraft.
 (4) Die Anlagen A, A/i, A/w, A/m1, A/m2, A/m3, A/sp und A/sl dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 357/1996 treten mit 1. September 1996 in Kraft.
 (5) Die Anlage A vierter und sechster Teil sowie die Anlagen A/i, A/w, A/m1, A/m2, A/m3, A/sp und A/sl dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 61/1998 treten mit 1. September 1998 in Kraft.
 (6) Die nachstehend genannten Bestimmungen dieser Verordnung sowie der Anlagen zu dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 133/2000 treten wie folgt in Kraft:
@@ -99,6 +98,7 @@ Schularbeiten treten mit Ablauf des 31. August 2004 außer Kraft;
 (16) Anlage A Dritter und Sechster Teil, Anlage A/w Vierter und Sechster Teil sowie Anlage A/lF Sechster Teil in der Fassung der Verordnung BGBl. II Nr. 352/2012 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (17) Art. I § 1 Z 17 sowie die Anlage D/m treten mit Ablauf des 31. Juli 2014 außer Kraft.
 (18) Anlage A Zweiter Teil Z 9, Anlage A Dritter Teil Z 4 und 8, Anlage A Sechster Teil Abschnitt C Z 2, Anlage A/m1 sowie Anlage A/m2 in der Fassung der Verordnung BGBl. II Nr. 175/2015 treten mit 1. September 2015 in Kraft.
+(19) Anlage A Sechster Teil in der Fassung der Verordnung BGBl. II Nr. 113/2016 tritt hinsichtlich der 2. Klassen mit 1. September 2016 und hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft.
 
 ## Art. 3 § 3
 <!-- {"label":"Art. 3 § 3","id":"NOR40070508","since":"1993-02-27","amended_by":"BGBl. Nr. 146/1993"} -->
