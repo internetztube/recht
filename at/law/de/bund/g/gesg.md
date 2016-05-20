@@ -161,7 +161,7 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (7) Die Agentur ist zu allen Geschäften und Maßnahmen berechtigt, die zur Erfüllung der Aufgaben notwendig oder nützlich erscheinen, so auch zur Gründung von Tochtergesellschaften und zum Erwerb von Beteiligungen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40181066","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 8","id":"NOR40181107","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
 
 **Aufgaben der Agentur**
 § 8. (1) Die Agentur hat die zur Erfüllung ihrer Aufgaben erforderliche Forschung zu betreiben und einschlägige wissenschaftliche Erkenntnisse zu vermitteln.
@@ -188,7 +188,8 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 - 19. Ermittlung von Radioaktivität in Lebensmitteln gemäß Strahlenschutzgesetz;
 - 20. Radioaktivitätsuntersuchungen gemäß § 37 Abs. 1 Strahlenschutzgesetz soweit nicht von Z 19 erfasst;
 - 21. Mitwirkung bei der Erarbeitung und Umsetzung von Maßnahmen zur Erhaltung und Förderung der biologischen Vielfalt,
-- 22. Mitwirkung bei den Aufgaben des Büros für veterinärbehördliche Zertifizierung.
+- 22. Mitwirkung bei den Aufgaben des Büros für veterinärbehördliche Zertifizierung;
+- 23. Mitwirkung bei der Bewertung von Inhalts- und Zusatzstoffen in Tabakerzeugnissen und verwandten Erzeugnissen, Risikobewertung hinsichtlich der Auswirkungen des Konsums von Tabakerzeugnissen und verwandten Erzeugnissen, Untersuchung, Analysen, Begutachtung und Kontrollen im Rahmen der §§ 4 bis 4c, 8 bis 10f des Tabakgesetzes.
 (2a) Die Agentur hat zur Erreichung der im Internationalen Vertrag über Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft, BGBl. III Nr. 98/2006, festgelegten Ziele folgende Aufgaben zu erfüllen, soweit nicht nachgeordnete Dienststellen des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft dafür zuständig sind:
 - 1. Exploration, Sammlung, Charakterisierung, Evaluierung, Dokumentation, Erhaltung und Bereitstellung von pflanzengenetischen Ressourcen für Ernährung und Landwirtschaft sowie Verwaltung in öffentlich zugänglichen Gendatenbanken und Koordination der Dokumentation pflanzengenetischer Ressourcen für Ernährung und Landwirtschaft;
 - 2. Informationsaustausch, Mitwirkung an der nationalen und internationalen Zusammenarbeit und an der Forschung sowie Mitarbeit an einem Globalen Informationssystem.
@@ -234,12 +235,12 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (6) Die Agentur ist verpflichtet, Befunde, die im Hinblick auf Rechtsvorschriften zur Bekämpfung übertragbarer Krankheiten relevant sind, sowie alle sonstigen damit zusammehängenden Informationen den zuständigen Behörden umgehend zu übermitteln.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40176698","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 10","id":"NOR40181108","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
 
 **Organe der Agentur**
 § 10. (1) Die Geschäftsführung der Agentur besteht aus bis zu drei Mitgliedern, die unter Anwendung der Bestimmungen des Stellenbesetzungsgesetzes, BGBl. I Nr. 26/1998, zu bestellen sind. Die Funktionsperiode beträgt fünf Jahre. Geht ein Bundesbeamter als Geschäftsführer ein Dienstverhältnis mit der Agentur ein, so ist dieser Bundesbeamte für die Dauer dieses Dienstverhältnisses gegen Entfall der Bezüge beurlaubt. Die Geschäftsführung hat bis Mai 2003 ein Unternehmenskonzept vorzulegen, das der Genehmigung des Bundesministers für Gesundheit und Frauen und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bedarf. Das Unternehmenskonzept hat insbesondere die von der Agentur angestrebten Strategien und die angestrebte Organisation sowie die Pläne für den Personal- und Sachmitteleinsatz, für die Investitionsvorhaben und die Finanzierung zu enthalten.
 (2) In Bezug auf Angelegenheiten
-- 1. gemäß § 6a Abs. 1, § 6b Abs. 2 sowie § 8 Abs. 2 Z 1 bis 7 und Z 13 bis 17, einschließlich der diesbezüglich gemäß § 8 Abs. 3, 6 und 7 wahrzunehmenden Aufgaben, oder
+- 1. gemäß § 6a Abs. 1, § 6b Abs. 2 sowie § 8 Abs. 2 Z 1 bis 7, Z 13 bis 17 und Z 23, einschließlich der diesbezüglichen gemäß § 8 Abs. 3, 6 und 7 wahrzunehmenden Aufgaben, oder
 - 2. gemäß § 6 Abs. 1 sowie § 8 Abs. 2 Z 8 bis 12, einschließlich der diesbezüglich gemäß § 8 Abs. 3, 6 und 7 wahrzunehmenden Aufgaben,
 sind im Falle der Z 1 dem Bundesminister für Gesundheit und Frauen, im Falle der Z 2 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft alle zur Erfüllung seiner Aufgaben erforderlichen Auskünfte zu erteilen und auf entsprechende Aufforderung alle entsprechenden Unterlagen zu übermitteln. Im Falle des ersten Satzes Z 1 kann der Bundesminister für Gesundheit und Frauen der Geschäftsführung, insbesondere in Erfüllung seines Aufsichtsrechtes, allgemeine Weisungen oder Weisungen im Einzelfall erteilen. Im Falle des ersten Satzes Z 2 kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft der Geschäftsführung, insbesondere in Erfüllung seines Aufsichtsrechtes, allgemeine Weisungen oder Weisungen im Einzelfall erteilen. Diese Weisungen sind schriftlich zu erteilen und zu begründen.
 (2a) Die Bundesministerin für Gesundheit, Familie und Jugend kann der Agentur oder einer Tochtergesellschaft gemäß § 6a Abs. 1 des Suchtmittelgesetzes hinsichtlich ihrer Aufgaben gemäß § 8 Abs. 2 Z 17 zum Zweck der sicheren Gebarung mit den Cannabispflanzen und dem daraus gewonnenen Cannabis sowie zur Verhinderung deren Missbrauchs Auflagen erteilen oder den Anbau von Cannabispflanzen untersagen und die Vernichtung des Bestandes an Cannabispflanzen oder Cannabis anordnen, wenn
