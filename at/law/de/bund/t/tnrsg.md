@@ -37,7 +37,7 @@ language_status: "official"
 - 11. „öffentlicher Ort“ jeder Ort, der von einem nicht von vornherein beschränkten Personenkreis ständig oder zu bestimmten Zeiten betreten werden kann einschließlich der nicht ortsfesten Einrichtungen des öffentlichen und privaten Bus-, Schienen-, Flug- und Schiffsverkehrs.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40167565","since":"2016-01-01","amended_by":"BGBl. I Nr. 5/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40181070","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
 
 **Verbot des Inverkehrbringens**
 § 2. (1) Das Inverkehrbringen von Tabakerzeugnissen,
@@ -49,7 +49,7 @@ ist verboten.
 (4) Die Bundesministerin für Gesundheit, Familie und Jugend wird im Einvernehmen mit dem Bundesminister für Finanzen ermächtigt, im Interesse der Tabakprävention zur Sicherstellung eines Mindestpreisniveaus den Mindestkleinverkaufspreis für Tabakerzeugnisse durch Verordnung festzusetzen. Das Inverkehrbringen von Tabakerzeugnissen unter dem Mindestkleinverkaufspreis ist verboten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40100918","since":"2008-08-12"} -->
+<!-- {"label":"§ 3","id":"NOR12138744","since":"1995-07-01"} -->
 
 **Qualitätssicherung**
 § 3. (1) Wenn es zum Schutz der Verbraucher vor vermeidbaren Gesundheitsschädigungen erforderlich ist, hat die Bundesministerin für Gesundheit, Familie und Jugend unter Bedachtnahme auf den jeweiligen Stand der Wissenschaft und Technologie durch Verordnung zu bestimmen,
@@ -59,7 +59,7 @@ ist verboten.
 (2) Bei der Bestimmung von Höchstmengen gemäß Abs. 1 Z 3 ist auch auf die internationale Vergleichbarkeit der Meßergebnisse im Verhältnis zu anderen Mitgliedstaaten der Europäischen Union Bedacht zu nehmen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40044332","since":"2003-08-22","amended_by":"BGBl. I Nr. 74/2003"} -->
+<!-- {"label":"§ 4","id":"NOR40181071","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
 
 **Begrenzung des Kondensat-(Teer-), Nikotin- und Kohlenmonoxidgehalts im Zigarettenrauch**
 § 4. (1) Der Kondensat-(Teer)Gehalt im Rauch einer Zigarette darf 12 mg pro Zigarette nicht übersteigen.
@@ -71,19 +71,19 @@ pro Zigarette nicht überschreiten.
 (3) Die in Abs. 2 genannten Höchstmengen an Kondensat-(Teer-), Nikotin- und Kohlenmonoxidgehalt im Rauch von Zigaretten gelten ab 1. Jänner 2007 auch für im Inland hergestellte Zigaretten, die für den Export aus der Europäischen Union bestimmt sind.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40100919","since":"2008-08-12"} -->
+<!-- {"label":"§ 4a","id":"NOR40044333","since":"2003-08-22","amended_by":"BGBl. I Nr. 74/2003"} -->
 
 **Angabe des Kondensat- (Teer-), Nikotin- und Kohlenmonoxidgehalts**
 § 4a. Zigarettenpackungen müssen die Angabe des durchschnittlichen Gehalts an Kondensat-(Teer-), Nikotin- und Kohlenmonoxid im Rauch einer Zigarette der betreffenden Sorte aufweisen.
 
 ## § 4b
-<!-- {"label":"§ 4b","id":"NOR40100920","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
+<!-- {"label":"§ 4b","id":"NOR40181072","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
 
 **Messung und Kontrolle des Kondensat-(Teer-), Nikotin- und Kohlenmonoxidegehalts**
 § 4b. Die Bundesministerin für Gesundheit, Familie und Jugend hat unter Bedachtnahme auf den jeweiligen Stand der Wissenschaft und Technologie durch Verordnung geeignete Verfahren zur Messung und Kontrolle des Kondensat-(Teer-), Nikotin- und Kohlenmonoxidgehalts bezüglich der in § 4 festgesetzten Höchstmengen und der gemäß § 4a anzugebenden Mengen vorzuschreiben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40100921","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
+<!-- {"label":"§ 5","id":"NOR40181073","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
 
 **Warnhinweise**
 § 5. (1) Packungen von Tabakerzeugnissen, die zum Rauchen bestimmt sind, müssen auf der am ehesten ins Auge fallenden Breitseite (Vorderseite) der Packung mit dem allgemeinen Warnhinweis
@@ -112,7 +112,7 @@ versehen werden.
 (6) Tabakerzeugnisse aus anderen Vertragsparteien des Europäischen Wirtschaftsraumes dürfen an Stelle der in den Abs. 1 bis 5 festgesetzten Warnhinweise einen nach den Rechtsvorschriften des Herstellerlandes zulässigen spezifischen Warnhinweis in deutscher Sprache tragen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40044336","since":"2003-08-22","amended_by":"BGBl. I Nr. 74/2003"} -->
+<!-- {"label":"§ 6","id":"NOR40181074","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
 
 **Form der Anbringung der Warnhinweise und der Angabe des Kondensat-(Teer-), Nikotin- und Kohlenmonoxidgehalts**
 § 6. (1) Der Warnhinweis nach § 5 Abs. 1 als auch der Warnhinweis nach § 5 Abs. 5 muss mindestens 30 vH der Außenfläche der entsprechenden Breitseite der Packung einnehmen, auf der er angebracht ist.
@@ -130,7 +130,7 @@ versehen werden.
 - 8. sind an einem nicht aufklappbaren Teil der Packung so anzubringen, dass sie beim Öffnen der Verpackung nicht verdeckt, undeutlich gemacht oder getrennt werden können.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40100922","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
+<!-- {"label":"§ 7","id":"NOR40181075","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
 
 **Sonstige Produktinformationen**
 § 7. (1) Zur Sicherstellung der Identifizierung und Rückverfolgung sind alle Tabakerzeugnisse in angemessener Form zu kennzeichnen, und zwar unter Angabe der Chargennummer oder einer entsprechenden Kennzeichnung auf der Verpackungseinheit, die die Feststellung des Ortes und des Zeitpunkts der Herstellung ermöglicht.
@@ -138,7 +138,7 @@ versehen werden.
 (3) Auf Packungen dürfen keine Begriffe, Namen, Marken und figurative oder sonstige Zeichen verwendet werden, die den Eindruck erwecken, dass ein bestimmtes Tabakerzeugnis weniger schädlich als andere sei.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40100923","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
+<!-- {"label":"§ 8","id":"NOR40181076","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
 
 **Erhebung von verwendeten Inhaltsstoffen und Kondensat-(Teer-), Nikotin- und Kohlenmonoxidgehalt**
 § 8. (1) Wer als Hersteller oder Importeur Tabakerzeugnisse im Bundesgebiet in Verkehr bringt, hat längstens bis zum 15. März jeden Jahres dem Bundesministerium für Gesundheit, Familie und Jugend eine nach Markennamen und Art gegliederte Liste aller Inhaltsstoffe, die bei der Herstellung dieser Tabakerzeugnisse verwendet werden, und ihrer Mengen zu übermitteln.
@@ -154,7 +154,7 @@ versehen werden.
   - b) zu veröffentlichen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40100924","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
+<!-- {"label":"§ 9","id":"NOR40181077","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
 
 **Überwachung**
 § 9. (1) Die Bundesministerin für Gesundheit, Familie und Jugend hat die Einhaltung der §§ 3 bis 7 und der auf ihrer Grundlage erlassenen Verordnungen zu überwachen.
@@ -166,7 +166,7 @@ versehen werden.
 (7) Auf Antrag des Betriebsinhabers hat der Bund für die entnommene Probe eine von der zuständigen Behörde zu bestimmende Entschädigung in der Höhe des Einstandspreises zu leisten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40100925","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
+<!-- {"label":"§ 10","id":"NOR40181078","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
 
 **Amtliche Untersuchung**
 § 10. (1) Gemäß § 9 entnommene Proben sind, soweit dies zur Durchführung eines ordnungsgemäßen Ermittlungsverfahrens erforderlich ist, darauf zu untersuchen, ob
@@ -180,7 +180,7 @@ den Erfordernissen des § 5 entsprechen.
 zu beauftragen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40100926","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
+<!-- {"label":"§ 11","id":"NOR40181079","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
 
 **Werbung und Sponsoring**
 § 11. (1) Werbung und Sponsoring für Tabakerzeugnisse sind verboten.
@@ -273,8 +273,13 @@ haben für die Einhaltung der Bestimmungen der §§ 12 bis 13b einschließlich e
 - 6. die Bestimmungen des § 13a Abs. 4 Z 4 oder Abs. 5 hinsichtlich Jugendlicher oder werdender Mütter eingehalten werden,
 - 7. der Kennzeichnungspflicht gemäß § 13b oder einer gemäß § 13 Abs. 5 erlassenen Verordnung entsprochen wird.
 
+## § 13d
+<!-- {"label":"§ 13d","id":"NOR40173519","since":"2016-05-20","amended_by":"BGBl. I Nr. 101/2015"} -->
+
+§ 13d. Die Regelungen im Zusammenhang mit Rauchverboten in den §§ 12, 13, 13a, 13c und 14 gelten auch für die Verwendung von verwandten Erzeugnissen und von Wasserpfeifen.
+
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40100934","since":"2011-01-01","amended_by":"BGBl. I Nr. 120/2008"} -->
+<!-- {"label":"§ 14","id":"NOR40181080","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
 
 **Strafbestimmungen**
 § 14. (1) Wer
@@ -331,6 +336,6 @@ sind die §§ 13a, 13b, 13c sowie 14 Abs. 4 und 5 dieses Bundesgesetzes in der F
 (8) § 2 Abs. 2 in der Fassung BGBl I Nr. 5/2015 tritt ab 1.1.2016 in Kraft
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40100937","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
+<!-- {"label":"§ 19","id":"NOR40181082","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
 
 § 19. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Gesundheit, Familie und Jugend, hinsichtlich der §§ 3 bis 7 sowie 11 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
