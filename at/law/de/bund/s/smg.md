@@ -705,7 +705,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 § 46. Wird in anderen Bundesgesetzen auf eine Bestimmung des Suchtgiftgesetzes 1951 verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes eine neue Bestimmung wirksam wird, so ist dieser Verweis auf die entsprechende neue Bestimmung zu beziehen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40176840","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 47","id":"NOR40180745","since":"2016-05-21","amended_by":"BGBl. I Nr. 23/2016"} -->
 
 § 47. (1) Dieses Bundesgesetz tritt, sofern Abs. 2 nicht anderes bestimmt, mit 1. Jänner 1998 in Kraft.
 (2) § 10 Abs. 2 tritt mit 1. Jänner 1998 oder, sofern Artikel 75 des Schengener Durchführungsübereinkommens von 1990 am 1. Jänner 1998 noch nicht in Kraft gesetzt ist, gleichzeitig mit dessen Inkraftsetzung in Kraft.
@@ -722,6 +722,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (13) § 34 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 tritt mit 1. Jänner 2015 in Kraft.
 (14) § 12 Abs. 3, § 13 Abs. 2, 2a, 2b und 3, § 14 Abs. 1, § 24a Abs. 1 Z 1 sowie § 38 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2015 treten mit 1. Jänner 2016 in Kraft.
 (15) § 2 Abs. 1 bis 3, § 3 Abs. 1 und 2, § 4, § 6 Abs. 1 Z 1 und Abs. 5, § 9 Abs. 3, § 10 Abs. 1 und 2, § 13 Abs. 2b, § 14 Abs. 1 und 2, § 15 Abs. 1, 3, 4 und 6, § 19 Abs. 1 Z 2 und Abs. 4, § 23 Abs. 1 bis 7, § 24 Einleitungssatz, Z 1 und Z 1a, § 24a Abs. 1 bis 3, § 24b Abs. 1, § 24c Abs. 1 und 2, § 24d, § 25 Abs. 1 bis 5, 7, 9 bis 11, 13 und 14, § 26 Abs. 1 sowie Abs. 2 Z 1 und 4, § 26a, § 28 Abs. 1 zweiter Satz, § 28b, § 31b, § 35 Abs. 1 sowie Abs. 3 Z 1 und 8, § 41 Abs. 3, § 44 Abs. 2 bis 5, § 45 sowie § 50 Abs. 2 Z 5a in der Fassung des Budgetbegleitgesetzes 2016, BGBl. I Nr. 144/2015, treten mit 1. Jänner 2016 in Kraft; zugleich treten § 25 Abs. 12 sowie § 26 Abs. 2 Z 3 und 4 außer Kraft. Das Bundesministerium für Gesundheit hat alle sich auf Meldungen der Staatsanwaltschaften und Gerichte an das Suchtmittelregister (§§ 24 bis 26) beziehenden, im Suchtmittelregister gespeicherten Daten mit Ablauf des 31. Dezember 2015 zu löschen.
+(16) § 27 Abs. 2a und 3 sowie § 35 Abs. 9 in der Fassung des Bundesgesetzes BGBI I Nr. 23/2016, treten mit 1. Juni 2016 in Kraft.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12141057","since":"1998-01-01"} -->
