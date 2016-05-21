@@ -1204,12 +1204,12 @@ Im Fall des Todes der zum Einspruch berechtigten Person kommt dieses Recht den i
 (5) Die Fristen nach den vorstehenden Absätzen werden durch die in § 58 Abs. 3 Z 2 StGB genannten Verfahrenshandlungen für jeden an der Tat beteiligten Beschuldigten ausgelöst, Zeiten eines gerichtlichen Verfahrens nach §§ 108 und 112 sowie Zeiten der Erledigung von Rechtshilfeersuchen durch ausländische Justizbehörden sind nicht in die Frist einzurechnen. Wird ein nach § 197 abgebrochenes oder ein nach den §§ 190 oder 191 beendetes Verfahren fortgeführt oder ein Ermittlungsverfahren nach §§ 215, 352 Abs. 1 oder 485 Abs. 1 Z 2 wiedereröffnet, so beginnt die Frist nach Abs. 1 von neuem zu laufen.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40050568","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 109","id":"NOR40181030","since":"2016-05-21","amended_by":"BGBl. I Nr. 26/2016"} -->
 
 **8. Hauptstück**
 **Ermittlungsmaßnahmen und Beweisaufnahme**
 **1. Abschnitt**
-**Sicherstellung, Beschlagnahme, Auskunft über Bankkonten und Bankgeschäfte**
+**Sicherstellung, Beschlagnahme, Auskunft aus dem Kontenregister und Auskunft über Bankkonten und Bankgeschäfte**
 **Definitionen**
 § 109. Im Sinne dieses Gesetzes ist
 - 1. „Sicherstellung“
@@ -4505,7 +4505,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40173779","since":"2015-08-14","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 514","id":"NOR40181060","since":"2016-05-21","amended_by":"BGBl. I Nr. 26/2016"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4543,6 +4543,9 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (29) § 183 Abs. 2 und Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2015 treten mit 1. Juli 2015 in Kraft.
 (30) § 20a Abs. 1 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
 (31) § 126 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2015 tritt mit dem der Kundmachung folgenden Tag, §§ 20a Abs. 1 und Abs. 3, 30 Abs. 1, 31 Abs. 2 und Abs. 3, 32 Abs. 1a und Abs. 1b, 61 Abs. 1, 155 Abs. 1, 156 Abs. 1, 161 Abs. 1, 172a Abs. 3, 192 Abs. 1, 198 Abs. 2 und 3, 204 Abs. 2 und 3, 206 Abs. 1, 230 Abs. 2, 355, 409a Abs. 2, 445 Abs. 2a, 489 Abs. 1, 492 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2015 treten mit 1. Jänner 2016 in Kraft.
+(32) §§ 5 Abs. 3, 10 Abs. 2, 20a Abs. 1 Z 5, 25 Abs. 7, 28, 28a, 31 Abs. 3 Z 6a, Abs. 4 Z 2, 56 Abs. 3, 65 Z 1 lit. a und b, 66 Abs. 1 Z 1a, 1b und 5, Abs. 3 und 4, 66a, 70, 80 Abs. 1, 128 Abs. 1, 133 Abs. 5, 137 Abs. 3, 138 Abs. 2 und 3, 140 Abs. 1 Z 4, 141 Abs. 4, 142 Abs. 5, 147 Abs. 1, 155 Abs. 1 Z 3, 156 Abs. 1 Z 2, 165 Abs. 3 bis 5a, 172 Abs. 4, 177 Abs. 5, 181a, 188 Abs. 2, 195 Abs. 2, 196 Abs. 2, 197 Abs. 2b, 236 Abs. 1, 275, 347, 409 Abs. 1, 427 Abs. 2, 445 Abs. 2a und 489 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2016 treten mit 1. Juni 2016 in Kraft.
+(33) §§ 109 Z 3 und 4, 116 und 409 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2016 treten mit 1. August 2016 in Kraft.
+(34) §§ 50 Abs. 3, 59 Abs. 1 und 2, 61 Abs. 1 Z 5a, 157 Abs. 2, 163 Abs. 4, 164 Abs. 2, 171 Abs. 4 Z 2 lit. a und c und 249 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2016 treten mit 1. November 2016 in Kraft.
 
 ## § 515
 <!-- {"label":"§ 515","id":"NOR40050676","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -4569,12 +4572,15 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (10) Die Bestimmungen der § 32 Abs. 1 und Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 sind in Strafverfahren nicht anzuwenden, in denen vor ihrem Inkrafttreten Anklage eingebracht wurde. Die Bestimmung des § 108a in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 ist in jenen Strafverfahren anzuwenden, die nach ihrem Inkrafttreten beginnen (§ 1 Abs. 2).
 
 ## § 516a
-<!-- {"label":"§ 516a","id":"NOR40173780","since":"2015-08-14","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 516a","id":"NOR40181061","since":"2016-05-21","amended_by":"BGBl. I Nr. 26/2016"} -->
 
 **Umsetzung von Richtlinien der Europäischen Union**
 § 516a. (1) §§ 50, 171 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2013 dienen der Umsetzung der Richtlinie 2012/13/EU über das Recht auf Belehrung und Unterrichtung in Strafverfahren ABl. Nr. L 142 vom 01. 06. 2012 S 1.
 (2) §§ 56, 164 Abs. 1, 381 Abs. 6 und 393 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2013 dienen der Umsetzung der Richtlinie 2010/64/EU über das Recht auf Dolmetschleistungen und Übersetzungen in Strafverfahren, ABl. Nr. L 280 vom 26. 10.2010 S 1.
 (3) § 445 Abs. 2a in der Fassung des Bundesgesetzblattes BGBl. I Nr. 112/2015 dient der Umsetzung der Richtlinie 2014/42/EU des Europäischen Parlaments und des Rates über die Sicherstellung und Einziehung von Erträgen aus Straftaten in der EU ABl. Nr. L 127 vom 29.04.2014 S 39 in der Fassung der Berichtigung ABl. Nr. L 138 vom 13.05.2014 S 114.
+(3) §§ 10 Abs. 2, 25 Abs. 7, 65 Z 1 lit. a und b, 66 Abs. 1 Z 1a, 1b und 5, Abs. 3 und 4, 66a, 70, 80 Abs. 1, 156 Abs. 1 Z 2, 165 Abs. 3 und 4, 172 Abs. 4, 177 Abs. 5, 181a, 195 Abs. 2 und 196 Abs. 2 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 26/2016 dienen der Umsetzung der Richtlinie 2012/29/EU über Mindeststandards für die Rechte, die Unterstützung und den Schutz von Opfern von Straftaten sowie zur Ersetzung des Rahmenbeschlusses 2001/220/JI ABl. Nr. L 315 vom 14.11.2012 S 57.
+(4) §§ 50 Abs. 3, 59 Abs. 1 und 2, 157 Abs. 2, 163 Abs. 4, 164 Abs. 2, 171 Abs. 4 Z 2 lit. a und c und 249 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2016 dienen der Umsetzung der Richtlinie 2013/48/EU über das Recht auf Zugang zu einem Rechtsbeistand in Strafverfahren und in Verfahren zur Vollstreckung des Europäischen Haftbefehls sowie über das Recht auf Benachrichtigung eines Dritten bei Freiheitsentzug und das Recht auf Kommunikation mit Dritten und mit Konsularbehörden während des Freiheitsentzugs, ABl. Nr. L 294 vom 06. 11.2013 S 1.
+(5) § 409 Abs. 2 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 26/2016 dient der Umsetzung der Richtlinie 2014/42/EU über die Sicherstellung und Einziehung von Tatwerkzeugen und Erträgen aus Straftaten in der Europäischen Union, ABl. Nr. L 127 vom 29.04.2014 S 39, in der Fassung der Berichtigung ABl. Nr. L 138 vom 13.05.2014 S 114.
 
 ## § 517
 <!-- {"label":"§ 517","id":"NOR40050678","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
