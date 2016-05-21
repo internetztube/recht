@@ -1828,7 +1828,7 @@ Anm. 1: Art. 1 Z 79 der Strafvollzugsnovelle 2026, BGBl. I Nr. 91/2026 lautet: �
 (5) Die Untersuchung und Bestrafung der Verwaltungsübertretung steht der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, aber der Landespolizeidirektion zu.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR40168000","since":"2015-01-14","amended_by":"BGBl. I Nr. 13/2015"} -->
+<!-- {"label":"§ 181","id":"NOR40180957","since":"2016-05-21","amended_by":"BGBl. I Nr. 26/2016"} -->
 
 **Siebenter Teil**
 **Schlußbestimmungen**
@@ -1859,6 +1859,7 @@ Anm. 1: Art. 1 Z 79 der Strafvollzugsnovelle 2026, BGBl. I Nr. 91/2026 lautet: �
 (25) Die §§ 9 Abs. 4, 10 Abs. 2, 24 Abs. 3a, § 41 Abs. 4, 54 Abs. 2, 102b, 106a, 121 Abs. 5, 133a Abs. 1 und Abs. 3 bis 6, 147 Abs. 1,156c Abs. 1a, 156d Abs. 1 und Abs. 3 und 158 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2013, treten mit 1. Jänner 2013 in Kraft. § 156c Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2013, gilt jedoch für Verurteilte nicht, die am 1. Jänner 2013 bereits im elektronisch überwachten Hausarrest angehalten werden.
 (26) Die §§ 10 Abs. 1a, 12 Abs. 2, 13 Abs. 2, 16 Abs. 3, 16a, 17, 18 samt Überschrift, 18a samt Überschrift, 18b, 107 Abs. 4, 116 Abs. 1, 120 Abs. 2 und 3, 121, 121a bis 121c samt Überschriften, 181a Abs. 1 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 190/2013 treten mit 1. Jänner 2014 in Kraft. § 181a Abs. 9 in der Fassung dieses Bundesgesetzes tritt mit 1. November 2013 in Kraft. Mit Ablauf des 31. Dezember 2013 treten die §§ 11a bis 11h außer Kraft. Administrative Vorbereitungsmaßnahmen zur Einrichtung der Laienbeteiligung bei den Gerichten können bereits mit Kundmachung dieses Bundesgesetzes getroffen werden.
 (27) Die §§ 10 Abs. 1, 13, 14 Abs. 1, 14 Abs. 3, 14a Abs. 1, 14a Abs. 2, 15b Abs. 1, 15c Abs. 1, 16a Abs. 1, 24 Abs. 3, 25 Abs. 1, 52 Abs. 3, 64 Abs. 2, 78 Abs. 2, 80 Abs. 2, 84 Abs. 1 und 3, 101 Abs. 2 und 3, 106 Abs. 3, 116 Abs. 1, 121 Abs. 5, 134 Abs. 1 und 6, 135 Abs. 2 und 161 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2015 treten mit 1. Juli 2015 in Kraft. § 12 tritt mit Ablauf des 30. Juni 2015 außer Kraft.
+(27) §§ 106 Abs. 4 und 149 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2016 treten mit 1. Juni 2016 in Kraft.
 
 ## § 181a
 <!-- {"label":"§ 181a","id":"NOR40156043","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
@@ -1873,6 +1874,12 @@ Anm. 1: Art. 1 Z 79 der Strafvollzugsnovelle 2026, BGBl. I Nr. 91/2026 lautet: �
 (7) Ist ein Bescheid nach diesem Bundesgesetz, gegen den eine Beschwerde an die Vollzugskammer oder eine Berufung zulässig ist, vor Ablauf des 31. Dezember 2013 erlassen worden, läuft die Berufungs- oder Beschwerdefrist mit Ende des 31. Dezember 2013 noch und wurde gegen diesen Bescheid nicht bereits bis zum Ablauf des 31. Dezember 2013 Berufung oder Beschwerde erhoben, so kann gegen ihn vom 1. Jänner bis zum Ablauf des 15. Jänner 2014 Beschwerde an das nach den §§ 16 Abs. 3 und 16a Abs. 1 zuständige Gericht erhoben werden. Eine gegen einen solchen Bescheid bis zum Ablauf des 31. Dezember 2013 erhobene Berufung gilt als rechtzeitig erhobene Beschwerde nach den §§ 16 Abs. 3 und 16a Abs. 1.
 (8) Ist ein Bescheid nach diesem Bundesgesetz, gegen den eine Beschwerde nach Art. 130 Abs. 1 lit. a B-VG in der bis zum Ablauf des 31. Dezember 2013 geltenden Fassung beim Verwaltungsgerichtshof zulässig ist, vor Ablauf des 31. Dezember 2013 erlassen worden, läuft die Beschwerdefrist mit Ende des 31. Dezember 2013 noch und wurde gegen diesen Bescheid nicht bereits bis zum Ablauf des 31. Dezember 2013 Beschwerde beim Verwaltungsgerichtshof erhoben, so kann gegen ihn vom 1. Jänner bis zum Ablauf des 12. Februar 2014 Beschwerde an das Oberlandesgericht Wien erhoben werden.
 (9) Jeder Bescheid, der nach Ablauf des 31. Oktober 2013 genehmigt wird, hat einen Hinweis auf die Rechtsfolgen des Abs. 7 und 8 zu enthalten.
+
+## § 181b
+<!-- {"label":"§ 181b","id":"NOR40180958","since":"2016-05-21","amended_by":"BGBl. I Nr. 26/2016"} -->
+
+**Umsetzung von Richtlinien der Europäischen Union**
+§ 181b. §§ 106 Abs. 4 und 149 Abs. 5 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 26/2016 dienen der Umsetzung der Richtlinie 2012/29/EU über Mindeststandards für die Rechte, die Unterstützung und den Schutz von Opfern von Straftaten sowie zur Ersetzung des Rahmenbeschlusses 2001/220/JI ABl. Nr. L 315 vom 14.11.2012 S 57.
 
 ## § 182
 <!-- {"label":"§ 182","id":"NOR12037164","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
