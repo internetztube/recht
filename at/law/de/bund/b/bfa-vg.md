@@ -174,12 +174,12 @@ Kommt der Empfänger im Falle der Z 2 seiner Meldeverpflichtung nach Veranlassun
 (5) Für die Berechnung von Beginn, Lauf und Ende von Fristen (§ 33 AVG) gelten die Wochenend- und Feiertagsregelungen des Empfangsstaates.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40180463","since":"2016-04-01","amended_by":"BGBl. I Nr. 17/2016"} -->
+<!-- {"label":"§ 16","id":"NOR40180809","since":"2016-05-21","amended_by":"BGBl. I Nr. 24/2016"} -->
 
 **5. Hauptstück**
 **Beschwerdeverfahren**
 **Beschwerdefrist und Wirkung von Beschwerden**
-§ 16. (1) Die Frist zur Erhebung einer Beschwerde gegen einen Bescheid des Bundesamtes beträgt in den Fällen des § 3 Abs. 2 Z 2, 4 und 7 zwei Wochen, sofern nichts anderes bestimmt ist. § 7 Abs. 4 erster Satz Bundesgesetz über das Verfahren der Verwaltungsgerichte (Verwaltungsgerichtsverfahrensgesetz – VwGVG), BGBl. I Nr. 33/2013 ist, sofern es sich bei dem Fremden im Zeitpunkt der Bescheiderlassung nicht um einen unbegleiteten Minderjährigen handelt, diesfalls nicht anwendbar.
+§ 16. (1) Die Frist zur Erhebung einer Beschwerde gegen einen Bescheid des Bundesamtes beträgt in den Fällen des § 3 Abs. 2 Z 2, 4 und 7 zwei Wochen, sofern nichts anderes bestimmt ist. Dies gilt auch in den Fällen des § 3 Abs. 2 Z 1, sofern die Entscheidung mit der Erlassung einer aufenthaltsbeendenden Maßnahme verbunden ist. § 7 Abs. 4 erster Satz Bundesgesetz über das Verfahren der Verwaltungsgerichte (Verwaltungsgerichtsverfahrensgesetz – VwGVG), BGBl. I Nr. 33/2013 ist, sofern es sich bei dem Fremden im Zeitpunkt der Bescheiderlassung nicht um einen unbegleiteten Minderjährigen handelt, diesfalls nicht anwendbar.
 (2) Einer Beschwerde gegen eine Entscheidung, mit der
 - 1. ein Antrag auf internationalen Schutz zurückgewiesen wird und diese mit einer aufenthaltsbeendenden Maßnahme verbunden ist,
 - 2. ein Antrag auf internationalen Schutz zurückgewiesen wird und eine durchsetzbare Rückkehrentscheidung bereits besteht oder
@@ -727,7 +727,7 @@ Bei der Betrauung ist darauf zu achten, dass auszuwählende juristische Personen
 § 55. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40171277","since":"2015-06-19","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 56","id":"NOR40180816","since":"2016-05-21","amended_by":"BGBl. I Nr. 25/2016"} -->
 
 **Inkrafttreten**
 § 56. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2014 in Kraft.
