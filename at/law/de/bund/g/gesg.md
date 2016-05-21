@@ -459,10 +459,11 @@ können binnen eines Jahres nach Erlassung einer Verordnung gemäß § 19 Abs. 2
 (7) Mit der Vollziehung des § 15a ist der Bundesminister für Gesundheit betraut.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40151937","since":"2013-08-15","amended_by":"BGBl. I Nr. 189/2013"} -->
+<!-- {"label":"§ 21","id":"NOR40181109","since":"2016-05-21","amended_by":"BGBl. I Nr. 22/2016"} -->
 
 **Inkrafttreten von Novellenvorschriften**
-§ 21. § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2013 tritt am 1. Jänner 2014 in Kraft.
+§ 21. (1) § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2013 tritt am 1. Jänner 2014 in Kraft.
+(2) § 8 Abs. 2 Z 23 und § 10 Abs. 2 Z 1 in der Fassung BGBl. I Nr. 22/2016 treten mit 20. Mai 2016 in Kraft.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40095653","since":"2007-12-29"} -->
