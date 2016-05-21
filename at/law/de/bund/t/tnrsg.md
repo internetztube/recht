@@ -13,7 +13,7 @@ language_status: "official"
 # Tabak- und Nichtraucherinnen- bzw. Nichtraucherschutzgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40173512","since":"2015-08-14","amended_by":"BGBl. I Nr. 101/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40181069","since":"2016-05-21","amended_by":"BGBl. I Nr. 22/2016"} -->
 
 **Begriffsbestimmungen**
 § 1. Im Sinne dieses Bundesgesetzes gilt als
@@ -22,19 +22,33 @@ language_status: "official"
 - 1b. „elektronische Zigarette“ ein Erzeugnis, das zum Konsum nikotinhältigen oder nikotinfreien Dampfes (Nebels) mittels eines Mundstücks verwendet werden kann, oder jeder Bestandteil dieses Produkts, einschließlich einer Kartusche, eines Tanks, und des Gerätes ohne Kartusche oder Tank. Elektronische Zigaretten können Einwegprodukte oder mittels eines Nachfüllbehälters oder Tanks nachfüllbar sein oder mit Einwegkartuschen nachgeladen werden,
 - 1c. „Nachfüllbehälter“ ein Behältnis, das eine nikotinhältige oder nikotinfreie Flüssigkeit enthält, die zum Nachfüllen einer elektronischen Zigarette verwendet werden kann,
 - 1d. „pflanzliches Raucherzeugnis“ ein Erzeugnis auf der Grundlage von Pflanzen, Kräutern oder Früchten, das keinen Tabak enthält und mittels eines Verbrennungsprozesses konsumiert werden kann,
-- 1e. „verwandtes Erzeugnis“ jedes neuartige Tabakerzeugnis, pflanzliches Raucherzeugnis und die elektronische Zigarette,
+- 1e. „verwandtes Erzeugnis“ jedes neuartige Tabakerzeugnis, pflanzliche Raucherzeugnis, die elektronische Zigarette und deren Liquids,
 - 1f. „Wasserpfeifentabak“ ein Tabakerzeugnis, das mit Hilfe einer Wasserpfeife verwendet werden kann. Kann ein Erzeugnis sowohl in Wasserpfeifen als auch als Tabak zum Selbstdrehen verwendet werden, so gilt es als Tabak zum Selbstdrehen,
-- 2. „Inverkehrbringen“ das im Hinblick auf eine Abgabe an den Verbraucher erforderliche, gewerbsmäßige Vorrätig- und Feilhalten sowie die gewerbsmäßige Abgabe von Tabakerzeugnissen im Inland, wobei ein Inverkehrbringen dann nicht vorliegt, wenn durch geeignete Maßnahmen sichergestellt ist, daß ein Tabakerzeugnis, das den Vorschriften dieses Bundesgesetzes oder der auf seiner Grundlage erlassenen Verordnungen nicht entspricht, nicht an den Verbraucher gelangt,
+- 1g. „Kautabak“ ein rauchloses Tabakerzeugnis, das ausschließlich zum Kauen bestimmt ist,
+- 1h. „Tabak zum oralen Gebrauch“ ein Tabakerzeugnis zum oralen Gebrauch – mit Ausnahme eines Erzeugnisses, das zum Inhalieren oder Kauen bestimmt ist –, das ganz oder teilweise aus Tabak besteht und in Pulver- oder Granulatform oder in einer Kombination aus beiden Formen, insbesondere in Portionsbeuteln oder porösen Beuteln, angeboten wird,
+- 1i. „Schnupftabak“ ein rauchloses Tabakerzeugnis, das über die Nase konsumiert werden kann,
+- 1j. „Rauchtabakerzeugnis“ jedes Tabakerzeugnis mit Ausnahme rauchloser Tabakerzeugnisse,
+- 1k. „rauchloses Tabakerzeugnis“ ein Tabakerzeugnis, das nicht mittels eines Verbrennungsprozesses konsumiert wird, unter anderem Kautabak, Schnupftabak und Tabak zum oralen Gebrauch,
+- 1l. „Liquid“ jede nikontinhältige oder sonstige nikotinfreie Flüssigkeit, die dafür vorgesehen ist, in elektronischen Zigaretten, E-Shishas oder vergleichbaren Erzeugnissen mit derselben Funktions- und Wirkungsweise verdampft zu werden,
+- 2. „Inverkehrbringen“ die entgeltliche oder unentgeltliche Bereitstellung von Produkten – unabhängig vom Ort ihrer Herstellung – für Verbraucherinnen bzw. Verbraucher,
 - 3. „Nikotin“ das beim Konsumieren von Tabakerzeugnissen aufgenommene Hauptalkaloid der Gruppe der Tabakalkaloide,
-- 4. „Packung“ die verkaufsfertige, zur Abgabe an den Verbraucher bestimmte Endverpackung von Tabakerzeugnissen,
-- 5. „Kondensat (Teer)“ das nikotinfreie trockene Rauchkondensat,
+- 4. „Packung“ die kleinste Einzelverpackung eines Tabakerzeugnisses oder verwandten Erzeugnisses, die in Verkehr gebracht wird,
+- 4a. „Außenverpackung“ eine Verpackung, in der Tabakerzeugnisse oder verwandte Erzeugnisse in Verkehr gebracht werden und in der sich eine Packung oder mehrere Packungen befinden. Transparente Hüllen gelten nicht als Außenverpackung,
+- 4b. „Beutel“ eine Packung Tabak zum Selbstdrehen, entweder in Form einer rechteckigen Tasche mit einer Klappe, die die Öffnung bedeckt, oder in Form eines Standbeutels,
+- 5. Kondensat (Teer) das wasserfreie (= trockene) nikotinfreie Rauchkondensat,
 - 6. „Verbraucher“ jede natürliche Person, die das Tabakerzeugnis für den Eigenverbrauch oder die Weitergabe an bestimmte Dritte für deren Eigenverbrauch erwirbt,
 - 7. „Werbung“ jede Form der kommerziellen Kommunikation mit dem Ziel oder der direkten oder der indirekten Wirkung, den Verkauf eines Tabakerzeugnisses zu fördern,
 - 7a. „Sponsoring“ jede Form des öffentlichen oder privaten Beitrags zu einer Veranstaltung oder Aktivität oder jede Form der Unterstützung von Einzelpersonen mit dem Ziel oder der direkten oder der indirekten Wirkung, den Verkauf eines Tabakerzeugnisses zu fördern,
-- 8. „Feinschnitt“ Rauchtabak, der auf eine Breite von weniger als 1,4 mm zerkleinert ist,
-- 9. „Inhaltsstoff“ jeder bei der Herstellung oder Zubereitung eines Tabakerzeugnisses verwendete und im Endprodukt, auch in veränderter Form, noch vorhandene Stoff oder Bestandteil einschließlich Papier, Filter, Druckerfarbe und Klebstoff, jedoch mit Ausnahme des Tabakblatts und anderer natürlicher oder nicht verarbeiteter Teile der Tabakpflanze,
+- 8. „Tabak zum Selbstdrehen“ ein Tabak, der von Verbraucherinnen bzw. Verbrauchern oder Verkaufsstellen zum Fertigen von Zigaretten verwendet werden kann,
+- 9. „Inhaltsstoff“ Tabak, ein Zusatzstoff sowie jeder in einem endgültigen Tabakerzeugnis oder verwandten Erzeugnis vorhandene Stoff oder Bestandteil, einschließlich Papier, Filter, Druckerfarben, Kapseln und Kleber,
+- 9a. „Emission“ jeder Stoff, der freigesetzt wird, wenn ein Tabakerzeugnis oder ein verwandtes Erzeugnis bestimmungsgemäß verwendet wird,
+- 9b. „Höchstwert“ oder „Emissionshöchstwert“ der maximale Gehalt oder die maximale Emission (einschließlich 0) eines Stoffs in einem Tabakerzeugnis oder verwandten Erzeugnis, gemessen in Milligramm,
+- 9c. „Zusatzstoff“ ein Stoff mit Ausnahme von Tabak, der einem Tabakerzeugnis oder verwandtem Erzeugnis, einer Packung oder einer Außenverpackung zugesetzt wird,
+- 9d. „Aromastoff“ ein Zusatzstoff, der Geruch und/oder Geschmack verleiht,
+- 9e. „charakteristisches Aroma“ ein von Tabakgeruch bzw. -geschmack unterscheidbarer Geruch oder Geschmack, der durch einen Zusatzstoff oder eine Kombination von Zusatzstoffen erzeugt wird – unter anderem Früchte, Gewürze, Kräuter, Alkohol, Süßigkeiten, Menthol oder Vanille – und der vor oder beim Konsum des Tabakerzeugnisses oder verwandten Erzeugnisses bemerkbar ist,
 - 10. „vermarkten“ die Weitergabe von Tabakerzeugnissen durch die Herstellerin oder den Hersteller bzw. die Importeurin oder den Importeur,
-- 11. „öffentlicher Ort“ jeder Ort, der von einem nicht von vornherein beschränkten Personenkreis ständig oder zu bestimmten Zeiten betreten werden kann einschließlich der nicht ortsfesten Einrichtungen des öffentlichen und privaten Bus-, Schienen-, Flug- und Schiffsverkehrs.
+- 11. „öffentlicher Ort“ jeder Ort, der von einem nicht von vornherein beschränkten Personenkreis ständig oder zu bestimmten Zeiten betreten werden kann einschließlich der nicht ortsfesten Einrichtungen des öffentlichen und privaten Bus-, Schienen-, Flug- und Schiffsverkehrs,
+- 12. „Versandhandel“ (Fernabsatz) Versand und Lieferung von Tabakerzeugnissen und verwandten Erzeugnissen insbesondere durch Herstellerinnen bzw. Hersteller, Importeurinnen bzw. Importeure, Händlerinnen bzw. Händler an Verbraucherinnen bzw. Verbraucher.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40181070","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
@@ -177,7 +191,7 @@ www.rauchfrei.at“
 (7) Die Abmessungen der gesundheitsbezogenen Warnhinweise gemäß den §§ 5 bis 5c sind im Verhältnis zur jeweiligen Fläche bei geschlossener Packung zu berechnen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40181075","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
+<!-- {"label":"§ 7","id":"NOR40249008","since":"2016-05-21","amended_by":"BGBl. I Nr. 22/2016"} -->
 
 **Rückverfolgbarkeit**
 § 7. (Anm.: Abs. 1 bis 11 treten mit 21.5.2016 in Kraft.)
@@ -190,7 +204,7 @@ www.rauchfrei.at“
 festzulegen.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40181092","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
+<!-- {"label":"§ 7a","id":"NOR40181093","since":"2016-05-21","amended_by":"BGBl. I Nr. 22/2016"} -->
 
 **Sicherheitsmerkmal**
 § 7a. (Anm.: Abs. 1 tritt mit 21.5.2016 in Kraft.)
@@ -545,7 +559,7 @@ begeht, sofern die Tat nicht nach anderen Verwaltungsbestimmungen mit strengerer
 § 16. Soweit dieses Bundesgesetz auf andere Bundesgesetze oder Rechtsakte der Europäischen Union verweist, sind deren Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40173518","since":"2015-08-14","amended_by":"BGBl. I Nr. 101/2015"} -->
+<!-- {"label":"§ 17","id":"NOR40181068","since":"2016-05-21","amended_by":"BGBl. I Nr. 22/2016"} -->
 
 § 17. (1) Die Bestimmungen der § 1 Z 11, § 2 Abs. 2 und 3, § 13 und § 13a treten mit 1. Jänner 2005 in Kraft.
 (2) Die Bestimmungen der § 1 Z 7 und 7a sowie § 11 treten mit 31. Juli 2005 in Kraft.
@@ -554,11 +568,13 @@ begeht, sofern die Tat nicht nach anderen Verwaltungsbestimmungen mit strengerer
 (5) § 5 Abs. 2 Z 10 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 105/2007 tritt mit 1. Juli 2008 in Kraft.
 (6) § 7a und § 14 Abs. 1 Z 1a dieses Bundesgesetzes in der Fassung BGBl. I Nr. 105/2007 treten mit 1. Jänner 2008 in Kraft und mit Ablauf des 31. Dezember 2010 außer Kraft.
 (7) Die §§ 13 Abs. 1 und 4, 13a, 13b, 13c sowie 14 Abs. 4 und 5 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 120/2008 treten mit 1. Januar 2009 in Kraft. Die §§ 13a und 14a dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. I Nr. 120/2008 treten mit Ablauf des 31. Dezember 2008 außer Kraft.
-(Anm.: Abs. 8 wurde nicht vergeben)
-(9) § 12 samt Überschrift, § 13 samt Überschrift, § 13c, § 14 Abs. 4 und 5 sowie § 14a in der Fassung BGBl. I Nr. 101/2015 treten mit 1. Mai 2018 in Kraft. § 13a samt Überschrift und § 13b Abs. 4 in der Fassung vor der Novelle BGBl. I Nr. 101/2015 treten mit Ablauf des 30. April 2018 außer Kraft. § 13d in der Fassung BGBl. I Nr. 101/2015 tritt mit 20. Mai 2016 in Kraft und mit Ablauf des 30. April 2018 außer Kraft.
+(8) § 12 samt Überschrift, § 13 samt Überschrift, § 13c, § 14 Abs. 4 und 5 sowie § 14a in der Fassung BGBl. I Nr. 101/2015 treten mit 1. Mai 2018 in Kraft. § 13a samt Überschrift und § 13b Abs. 4 in der Fassung vor der Novelle BGBl. I Nr. 101/2015 treten mit Ablauf des 30. April 2018 außer Kraft. § 13d in der Fassung BGBl. I Nr. 101/2015 tritt mit 20. Mai 2016 in Kraft und mit Ablauf des 30. April 2018 außer Kraft.
+(9) § 2 Abs. 2 und § 2a, §§ 4 bis 6, § 7 Abs. 12, § 7a Abs. 2, § 8 Abs. 1, 1a, 2, 4 bis 4c, 7 bis 10, §§ 8a bis 11, § 14 Abs. 1 bis 3, § 14b, § 19 sowie der Anhang dieses Bundesgesetzes in der Fassung BGBl. I Nr. 22/2016 treten mit 20. Mai 2016 in Kraft. Die § 2 Abs. 4, § 3, § 4a und § 8 Abs. 5 in der Fassung vor der Novelle BGBl. I Nr. 22/2016 treten mit Ablauf des 19. Mai 2016 außer Kraft. § 2 Abs. 1 in der Fassung BGBl. I Nr. 22/2016 tritt mit 20. Mai 2017 in Kraft. Auf Sachverhalte, die den Tatbestand einer Verwaltungsübertretung erfüllen, ist dieses Bundesgesetz erst ab dem seiner Kundmachung folgenden Tag anzuwenden.
+(10) Verordnungen aufgrund der Bestimmungen dieses Bundesgesetzes in der Fassung des BGBl. I Nr. 22/2016 können bereits ab dem auf die Kundmachung dieses Gesetzes folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit 20. Mai 2016 in Kraft treten.
+(11) Die § 7 Abs. 1 bis 11 und § 7a Abs. 1 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 22/2016 gelten für Zigaretten und Tabak zum Selbstdrehen ab 20. Mai 2019 und für Tabakerzeugnisse außer Zigaretten und Tabak zum Selbstdrehen ab 20. Mai 2024.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40167566","since":"2015-01-14","amended_by":"BGBl. I Nr. 5/2015"} -->
+<!-- {"label":"§ 18","id":"NOR40181081","since":"2016-05-21","amended_by":"BGBl. I Nr. 22/2016"} -->
 
 § 18. (1) Tabakerzeugnisse, die den Bestimmungen der §§ 4a bis 8 und den auf Grund dieser erlassenen Verordnungen nicht entsprechen, dürfen bis 30. September 2003 vermarktet werden.
 (2) In Abweichung zu Abs. 1 dürfen von Zigaretten verschiedene Tabakerzeugnisse, die den Bestimmungen der §§ 4a bis 8 und den auf Grund dieser erlassenen Verordnungen nicht entsprechen, bis 30. September 2004 vermarktet werden.
@@ -575,11 +591,27 @@ sind die §§ 13a, 13b, 13c sowie 14 Abs. 4 und 5 dieses Bundesgesetzes in der F
 - 2. die Grundfläche des Raumes beträgt mindestens 50 m2,
 - 3. die vom Inhaber beabsichtigten baulichen Maßnahmen zur Schaffung eines gesonderten Raumes für den im § 13a Abs. 2 genannten Zweck sind, einschließlich der allfällig erforderlichen Klärung bau-, feuer- oder denkmalschutzrechtlicher Vorfragen (§ 13a Abs. 3 Z 2), unverzüglich nach Ablauf des Tages, an dem dieses Bundesgesetz in der Fassung BGBl. I Nr. 120/2008 kundgemacht worden ist, in die Wege geleitet worden.
 (8) § 2 Abs. 2 in der Fassung BGBl I Nr. 5/2015 tritt ab 1.1.2016 in Kraft
+(Anm.: Abs. 9 wurde nicht vergeben)
+(10) Für Tabakerzeugnisse mit charakteristischem Aroma iSd § 8b Abs. 1, die eine unionsweite Verkaufsmenge von 3 % oder mehr in einer Erzeugniskategorie darstellen, gilt § 8b ab 20. Mai 2020.
+(11) Für jene Produkte, für die noch keine Meldungen iSd § 8 Abs. 1 in der Fassung BGBl. I Nr. 101/2015 abzugeben waren, haben die Herstellerinnen bzw. Hersteller oder Importeurinnen bzw. Importeure spätestens drei Monate nach Inkrafttreten des BGBl. I Nr. 22/2016 die in § 8 Abs. 1 geforderten Daten und Unterlagen zu übermitteln. Bei bereits in Verkehr gebrachten Produkten hat die Meldung spätestens bis zum 20. November 2016 zu erfolgen.
+(12) Tabakerzeugnisse, die vor dem 20. Mai 2016 gemäß dem Tabakgesetz in der Fassung BGBl. I Nr. 120/2008 hergestellt oder in Verkehr gebracht und gekennzeichnet wurden, dürfen:
+- 1. von Großhändler bis 31. August 2016 an Tabaktrafikanten abgegeben werden und
+- 2. von den Tabaktrafikanten bis 20. Mai 2017 verkauft werden.
+(13) Das Inverkehrbringen von
+- 1. Elektronischen Zigaretten oder Nachfüllbehältern, die vor dem 20. November 2016 hergestellt oder in Verkehr gebracht wurden, und
+- 2. pflanzlichen Raucherzeugnissen, die vor dem 20. Mai 2016 hergestellt oder in Verkehr gebracht wurden,
+ist bis zum 20. Mai 2017 zulässig.
+(14) Bei neuartigen Tabakerzeugnissen hat die Meldung zur Zulassung gemäß § 10a spätestens sechs Monate vor dem beabsichtigten Inverkehrbringen zu erfolgen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40181082","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
 
 § 19. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin bzw. der Bundesminister für Gesundheit, hinsichtlich der §§ 5 Abs. 8, 5a Abs. 4 und 5 und 7a im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Finanzen, betraut. Mit der Vollziehung der §§ 2a und 7 ist die Bundesministerin bzw. der Bundesminister für Finanzen betraut. Hinsichtlich der Bestimmungen des § 4 Abs. 2 und 3 hat die Bundesministerin bzw. der Bundesminister für Gesundheit die Zustimmung des Hauptausschusses des Nationalrates einzuholen.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40181105","since":"2016-05-21","amended_by":"BGBl. I Nr. 22/2016"} -->
+
+§ 20. Durch dieses Bundesgesetz werden die Richtlinie 2014/40/EU zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Herstellung, die Aufmachung und den Verkauf von Tabakerzeugnissen und verwandten Erzeugnissen und zur Aufhebung der Richtlinie 2001/37/EG, ABl. Nr. L 127 vom 29.04.2014 S. 1, zuletzt geändert durch die Delegierte Richtlinie 2014/109/EU, ABl. Nr. L 360 vom 17.12.2014 S. 22, und die darauf bezugnehmenden Rechtsakte der Europäischen Union umgesetzt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40181106","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
