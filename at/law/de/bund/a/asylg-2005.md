@@ -538,6 +538,51 @@ einen Antrag auf internationalen Schutz, gilt dieser als Antrag auf Gewährung d
 Bis zum Einlangen dieser Mitteilung ist die Frist gemäß § 11 Abs. 5 FPG gehemmt. Die Vertretungsbehörde hat den Fremden über den weiteren Verfahrensablauf in Österreich gemäß § 17 Abs. 1 und 2 zu informieren.
 (5) Nach dieser Bestimmung ist Familienangehöriger, wer Elternteil eines minderjährigen Kindes, Ehegatte oder zum Zeitpunkt der Antragstellung minderjähriges lediges Kind eines Fremden ist, dem der Status des subsidiär Schutzberechtigten oder des Asylberechtigten zuerkannt wurde, sofern die Ehe bei Ehegatten bereits im Herkunftsstaat bestanden hat; dies gilt weiters auch für eingetragene Partner, sofern die eingetragene Partnerschaft bereits im Herkunftsstaat bestanden hat.
 
+## § 36
+<!-- {"label":"§ 36","id":"NOR40180788","since":"2016-05-21","amended_by":"BGBl. I Nr. 24/2016"} -->
+
+**5. Abschnitt**
+**Sonderbestimmungen zur Aufrechterhaltung der öffentlichen Ordnung und des Schutzes der inneren Sicherheit während der Durchführung von Grenzkontrollen**
+**Verordnung der Bundesregierung**
+§ 36. (1) Stellt die Bundesregierung im Einvernehmen mit dem Hauptausschuss des Nationalrates mit Verordnung fest, dass die Aufrechterhaltung der öffentlichen Ordnung und der Schutz der inneren Sicherheit gefährdet sind, sind die Bestimmungen dieses Abschnittes während der Gültigkeitsdauer dieser Verordnung und der Durchführung von Grenzkontrollen an den Binnengrenzen (§ 10 Abs. 2 des Bundesgesetzes über die Durchführung von Personenkontrollen aus Anlass des Grenzübertrittes (Grenzkontrollgesetzes – GrekoG), BGBl. Nr. 435/1996) anzuwenden. §§ 17 und 18 Bundeshaushaltsgesetz 2013 (BHG 2013), BGBl. I Nr. 139/2009, sind in Bezug auf die Erlassung und Verlängerung dieser Verordnung und jener nach § 37 nicht anwendbar. Die Sonderbestimmungen für das Flughafenverfahren (3. Abschnitt) bleiben von diesem Abschnitt unberührt.
+(2) Die Feststellung, dass die Aufrechterhaltung der öffentlichen Ordnung und der Schutz der inneren Sicherheit gefährdet sind, hat die Bundesregierung gegenüber dem Hauptausschuss des Nationalrates schriftlich zu begründen. Dabei ist besonders auf die Anzahl von Fremden, die einen Antrag auf internationalen Schutz stellen, und auf jene staatlichen Systeme einzugehen, deren Funktionieren durch die aktuellen Migrationsbewegungen beeinträchtigt wird.
+(3) Die Verordnung nach Abs. 1 kann für eine Gültigkeitsdauer von bis zu sechs Monaten erlassen und höchstens drei Mal um jeweils bis zu sechs Monate verlängert werden.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR40180789","since":"2016-05-21","amended_by":"BGBl. I Nr. 24/2016"} -->
+
+**Registrierstellen**
+§ 37. Der Bundesminister für Inneres ist ermächtigt, mit Verordnung Dienststellen für die Registrierung (Registrierstellen) einzurichten. Diese sind Teil der jeweils örtlich zuständigen Landespolizeidirektion.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR40180790","since":"2016-05-21","amended_by":"BGBl. I Nr. 24/2016"} -->
+
+**Stellung von Anträgen auf internationalen Schutz**
+§ 38. (1) Anträge auf internationalen Schutz von Fremden, die nicht zur Einreise und zum Aufenthalt im Bundesgebiet berechtigt sind, sind beim Grenzübertritt an der Binnengrenze persönlich bei einem Organ des öffentlichen Sicherheitsdienstes zu stellen. Anträge auf internationalen Schutz von Fremden, die unter Umgehung der Grenzkontrolle unrechtmäßig eingereist und nicht zum Aufenthalt im Bundesgebiet berechtigt sind, sind persönlich vor einem Organ des öffentlichen Sicherheitsdienstes in einer Registrierstelle (§ 37) zu stellen.
+(2) Äußert ein Fremder, der unter Umgehung der Grenzkontrolle unrechtmäßig eingereist und nicht zum Aufenthalt im Bundesgebiet berechtigt ist, vor einem Organ des öffentlichen Sicherheitsdienstes außerhalb einer Registrierstelle (§ 37) oder bei einer Behörde im Inland, die keine Registrierstelle gemäß § 37 ist, die Absicht einen Antrag auf internationalen Schutz stellen zu wollen, ist er von den Organen des öffentlichen Sicherheitsdienstes zur Sicherung einer Zurückschiebung einer Registrierstelle vorzuführen. Erfolgt die Vorführung des Fremden in die Registrierstelle einer Landespolizeidirektion, die nicht gemäß § 6 FPG für das 3. bis 6. und 12. bis 15. Hauptstück des FPG zuständig ist, geht die Zuständigkeit mit der Vorführung auf diese Landespolizeidirektion über.
+(3) Nach Stellung des Antrages auf internationalen Schutz gemäß Abs. 1 ist vor einer Befragung gemäß § 19 Abs. 1 die Zulässigkeit einer Hinderung an der Einreise, einer Zurückweisung (§ 41 FPG) oder einer Zurückschiebung (§ 45 FPG) zu prüfen und gegebenenfalls die Hinderung an der Einreise, die Zurückweisung oder die Zurückschiebung zu vollziehen.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR40180791","since":"2016-05-21","amended_by":"BGBl. I Nr. 24/2016"} -->
+
+**Faktischer Abschiebeschutz**
+§ 39. Abweichend von § 12 und § 12a kommt einem Fremden, der gemäß § 38 in Österreich einen Antrag auf internationalen Schutz gestellt hat, erst mit Einbringung des Antrages (§ 17 Abs. 2) ein faktischer Abschiebeschutz zu.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR40180792","since":"2016-05-21","amended_by":"BGBl. I Nr. 24/2016"} -->
+
+**Hinderung an der Einreise, Zurückweisung und Zurückschiebung**
+§ 40. (1) Auf Fremde, die einen Antrag auf internationalen Schutz gestellt haben und denen gemäß § 39 kein faktischer Abschiebeschutz zukommt, ist das 6. Hauptstück des FPG anwendbar.
+(2) Eine Hinderung an der Einreise, eine Zurückweisung (§ 41 FPG) oder eine Zurückschiebung (§ 45 FPG) eines Fremden, der einen Antrag auf internationalen Schutz gestellt hat und dem gemäß § 39 kein faktischer Abschiebeschutz zukommt, ist jedoch unzulässig, sofern die Einreise in das Bundesgebiet oder der weitere Aufenthalt im Bundesgebiet des Fremden gemäß § 9 Abs. 2 BFA-VG zur Aufrechterhaltung des Privat- und Familienlebens im Sinne des Art. 8 EMRK geboten ist. Das Kindeswohl ist dabei besonders zu berücksichtigen.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR40180793","since":"2016-05-21","amended_by":"BGBl. I Nr. 24/2016"} -->
+
+**Asylverfahren**
+§ 41. (1) Erweist sich eine Hinderung an der Einreise, eine Zurückweisung oder eine Zurückschiebung gemäß § 40 iVm §§ 41 oder 45 FPG als unmöglich oder aus Gründen von Art. 2, 3 und 8 EMRK als unzulässig, erfolgt die Behandlung des Antrages auf internationalen Schutz.
+(2) Wird gegen eine Hinderung an der Einreise, eine Zurückweisung oder eine Zurückschiebung gemäß § 40 iVm §§ 41 oder 45 FPG Beschwerde gemäß Art. 130 Abs. 1 Z 2 B-VG an das jeweils zuständige Landesverwaltungsgericht (§ 9 Abs. 1 FPG) erhoben und die Beschwerde durch das Landesverwaltungsgericht zurück- oder abgewiesen, gilt der Antrag auf internationalen Schutz als nicht eingebracht. Wird die Hinderung an der Einreise, die Zurückweisung oder die Zurückschiebung durch das Landesverwaltungsgericht als rechtswidrig erkannt, ist die Einreise des Beschwerdeführers zu gestatten und erfolgt die Behandlung des Antrages auf internationalen Schutz.
+(3) Wird gegen eine Hinderung an der Einreise, eine Zurückweisung oder eine Zurückschiebung gemäß § 40 iVm §§ 41 oder 45 FPG nicht fristgerecht Beschwerde gemäß Art. 130 Abs. 1 Z 2 B-VG an das jeweils zuständige Landesverwaltungsgericht erhoben, gilt der Antrag auf internationalen Schutz als nicht eingebracht.
+
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40171183","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
 
@@ -782,7 +827,7 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 (Anm.: lit. b aufgehoben durch BGBl. I Nr. 87/2012)
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40171188","since":"2015-06-19","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 73","id":"NOR40180800","since":"2016-05-21","amended_by":"BGBl. I Nr. 24/2016"} -->
 
 **Zeitlicher Geltungsbereich**
 § 73. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
@@ -799,6 +844,7 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 (12) Die §§ 2 Abs. 1 Z 9 und 22, 8 Abs. 4, 10 Abs. 3, 12 Abs. 1, 14 Abs. 1a, 18 Abs. 2, 20 Abs. 4, 22 Abs. 10, 33 Abs. 1 Z 4, 35 Abs. 1, 2, 4 und 5 sowie 75 Abs. 17 bis 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2013 treten mit 1. Jänner 2014 in Kraft.
 (13) Die Anordnungen des Bundesgesetzes BGBl. I Nr. 68/2013 sind so zu verstehen, dass sie sich auf jene Fassung der Bestimmungen dieses Bundesgesetzes beziehen, die sie durch das Fremdenbehördenneustrukturierungsgesetz – FNG, BGBl. I Nr. 87/2012, erhalten würden.
 (14) Die §§ 2 Abs. 1 Z 8, 3a samt Überschrift, 4a, 6 Abs. 1 Z 3, 12 Abs. 2 Z 2, 12a Abs. 2 Z 1, Abs. 3 Z 1 und Abs. 6, 13 Abs. 2, 15a Abs. 2, 17 Abs. 1, 2, 6 und 9, 19 Abs. 1 und 2, die Überschrift des § 24 sowie § 24 Abs. 1 Z 1 bis 3 und Abs. 2a, §§ 25 Abs. 1, 27a samt Überschrift, 28 Abs. 4, die Überschrift des § 29 sowie §§ 29 Abs. 1, Abs. 3 Z 3 bis 6 und Abs. 6, 30, 31 Abs. 1, 50 Abs. 1, 57 Abs. 1 Z 1, 58 Abs. 2, 59 Abs. 4 und 5, 62 Abs. 4 und 75 Abs. 23 sowie die Einträge zu §§ 3a, 24, 27a, 29 im Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2015 treten mit 20. Juli 2015 in Kraft. §§ 3 Abs. 4, 15 Abs. 3a und Abs. 3b, 19 Abs. 6, 24 Abs. 4, 25 Abs. 1 Z 2 und 3, 29 Abs. 2, 62 Abs. 5 und 67 samt Überschrift sowie der Eintrag zu § 67 im Inhaltsverzeichnis treten mit Ablauf des 19. Juli 2015 außer Kraft.
+(15) Die §§ 2 Abs. 1 Z 15, 3 Abs. 4 bis 4b, 7 Abs. 2a, 17 Abs. 6, 19 Abs. 6, 22 Abs. 1, 33 Abs. 2, 35 Abs. 1 bis 4, die Überschrift des 6. Hauptstückes, § 51a samt Überschrift, § 67 samt Überschrift, §§ 68 Abs. 1, 72 Z 4 und 5, 75 Abs. 24 bis 26 sowie die Einträge im Inhaltsverzeichnis zur Überschrift des 6. Hauptstückes und zu §§ 51a und 67 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2016 treten mit 1. Juni 2016 in Kraft. § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2016 tritt mit Ablauf des 31. Mai 2018 außer Kraft. Der 5. Abschnitt des 4. Hauptstückes samt Überschrift und der Eintrag im Inhaltsverzeichnis zum 5. Abschnitt des 4. Hauptstückes in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2016 treten mit Ablauf des auf die Kundmachung des Bundesgesetzes BGBl. I Nr. 24/2016 folgenden Tages in Kraft.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40067776","since":"2006-01-01"} -->
