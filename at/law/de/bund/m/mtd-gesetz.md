@@ -72,7 +72,7 @@ nicht berührt.
 (7) Der orthoptische Dienst umfaßt die eigenverantwortliche Ausführung von vorbeugenden Maßnahmen sowie die Untersuchung, Befunderhebung und Behandlung von Sehstörungen, Schielen, Schwachsichtigkeit und Bewegungsstörungen der Augen nach ärztlicher Anordnung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40179744","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40179743","since":"2016-06-01","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Berufsberechtigung**
 § 3. (1) Zur berufsmäßigen Ausübung eines bestimmten in diesem Bundesgesetz geregelten gehobenen medizinisch-technischen Dienstes ist berechtigt, wer
@@ -108,13 +108,8 @@ Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssi
 (3) Personen, die zur Ausübung des medizinisch-technischen Laboratoriumsdienstes berechtigt sind, sind befugt, nach Maßgabe der ärztlichen Anordnung die angeordneten Tätigkeiten an Angehörige der Laborassistenz oder in Ausbildung zur Laborassistenz stehende Personen gemäß Medizinische Assistenzberufe-Gesetz weiterdelegieren und die Aufsicht über deren Durchführung wahrnehmen.
 (4) Personen, die zur Ausübung des radiologisch-technischen Dienstes berechtigt sind, sind befugt, nach Maßgabe der ärztlichen Anordnung die angeordneten Tätigkeiten an Angehörige der Röntgenassistenz oder in Ausbildung zur Röntgenassistenz stehende Personen gemäß Medizinische Assistenzberufe-Gesetz weiterdelegieren und die Aufsicht über deren Durchführung wahrnehmen.
 
-## § 5
-<!-- {"label":"§ 5","id":"NOR40049888","since":"2004-02-17"} -->
-
-§ 5. Personen, die gemäß § 3 zur Ausübung eines gehobenen medizinisch-technischen Dienstes berechtigt sind, ist über Antrag von der auf Grund des Hauptwohnsitzes zuständigen Bezirksverwaltungsbehörde ein mit einem Lichtbild versehener Berufsausweis, der die betreffende Berufsbezeichnung (§ 10) enthält, auszustellen. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat nähere Bestimmungen über Form und Inhalt der Berufsausweise durch Verordnung festzulegen.
-
 ## § 6b
-<!-- {"label":"§ 6b","id":"NOR40179746","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 6b","id":"NOR40179745","since":"2016-06-01","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **EWR-Anerkennung**
 § 6b. (1) Der (Die) Bundesminister(in) für Gesundheit hat von einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft ausgestellte Qualifikationsnachweise in einem gehobenen medizinisch-technischen Dienst, auf Antrag als Qualifikationsnachweis im entsprechenden gehobenen medizinisch-technischen Dienst anzuerkennen, sofern die erworbene Berufsqualifikation der entsprechenden österreichischen Ausbildung gleichwertig ist.
@@ -244,7 +239,7 @@ zu informieren. Im Rahmen der Aufklärung über die Kosten der Behandlung ist in
 (7) Für die vorübergehende Erbringung von Dienstleistungen in einem gehobenen medizinisch-technischen Dienst gemäß § 8a ist die Begründung eines Berufssitzes in Österreich nicht erforderlich.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40179748","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 8a","id":"NOR40179747","since":"2016-06-01","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Vorübergehende Erbringung von Dienstleistungen**
 § 8a. (1) Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die einen gehobenen medizinisch-technischen Dienst in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft rechtmäßig ausüben, sind berechtigt, von ihrem ausländischen Berufssitz oder Dienstort aus im Rahmen des Dienstleistungsverkehrs vorübergehend Dienstleistungen des entsprechenden gehobenen medizinisch-technischen Dienstes in Österreich zu erbringen.
@@ -312,7 +307,7 @@ zu führen.
 (4) Die Führung anderer als durch dieses Bundesgesetz zugelassener Berufsbezeichnungen sowie die Führung gesetzlich zugelassener oder verwechslungsfähiger anderer Berufsbezeichnungen durch hiezu nicht berechtigte Personen ist verboten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12139602","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
+<!-- {"label":"§ 11","id":"NOR40155785","since":"2016-06-01"} -->
 
 **Berufspflichten**
 § 11. (1) Angehörige der gehobenen medizinisch-technischen Dienste haben ihren Beruf ohne Unterschied der Person gewissenhaft auszuüben. Sie haben das Wohl und die Gesundheit der Patienten und Klienten unter Einhaltung der hiefür geltenden Vorschriften und nach Maßgabe der fachlichen und wissenschaftlichen Erkenntnisse und Erfahrungen zu wahren.
@@ -348,8 +343,18 @@ Einsicht in die Dokumentation zu gewähren und gegen Kostenersatz die Herstellun
 - 2. die Offenbarung des Geheimnisses für die nationale Sicherheit, die öffentliche Ruhe und Ordnung, das wirtschaftliche Wohl des Landes, die Verteidigung der Ordnung und zur Verhinderung von strafbaren Handlungen, zum Schutz der Gesundheit und der Moral oder zum Schutz der Rechte und Freiheiten anderer notwendig ist, oder
 - 3. Mitteilungen des (der) Angehörigen eines gehobenen medizinisch-technischen Dienstes über den (die) Versicherte(n) an Träger der Sozialversicherung und Krankenfürsorgeanstalten zum Zweck der Honorarabrechnung, auch im automationsunterstützten Verfahren, erforderlich sind.
 
+## § 11d
+<!-- {"label":"§ 11d","id":"NOR40155787","since":"2016-06-01","amended_by":"BGBl. I Nr. 185/2013"} -->
+
+**Fortbildungspflicht**
+§ 11d. (1) Angehörige der gehobenen medizinisch-technischen Dienste sind verpflichtet, zur
+- 1. Information über die neuesten Entwicklungen und Erkenntnisse des jeweiligen medizinisch-technischen Dienstes sowie der medizinischen Wissenschaft oder
+- 2. Vertiefung der in der Ausbildung erworbenen Kenntnisse und Fertigkeiten
+innerhalb von jeweils fünf Jahren Fortbildungen in der Dauer von mindestens 40 Stunden zu besuchen.
+(2) Über den Besuch einer Fortbildung ist eine Bestätigung über die Dauer und den Inhalt der Fortbildung auszustellen.
+
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40179751","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 12","id":"NOR40179750","since":"2016-06-01","amended_by":"BGBl. I Nr. 8/2016"} -->
 
 **Entziehung der Berufsberechtigung**
 § 12. (1) Die auf Grund des Berufssitzes oder Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde hat die Berechtigung zur Ausübung des gehobenen medizinisch-technischen Dienstes zu entziehen, wenn eine der in § 3 und § 6b genannten Voraussetzungen bereits anfänglich nicht gegeben war oder nachträglich weggefallen ist.
