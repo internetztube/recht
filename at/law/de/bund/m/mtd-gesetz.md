@@ -78,8 +78,9 @@ nicht berührt.
 § 3. (1) Zur berufsmäßigen Ausübung eines bestimmten in diesem Bundesgesetz geregelten gehobenen medizinisch-technischen Dienstes ist berechtigt, wer
 - 1. eigenberechtigt ist,
 - 2. die für die Erfüllung der Berufspflichten notwendige gesundheitliche Eignung und Vertrauenswürdigkeit besitzt,
-- 3. eine Ausbildung an einer medizinisch-technischen Akademie für den entsprechenden gehobenen medizinisch-technischen Dienst erfolgreich absolviert sowie die kommissionelle Diplomprüfung erfolgreich abgelegt hat und dem hierüber ein Diplom ausgestellt wurde und
-- 4. über die für die Berufsausübung notwendigen Sprachkenntnisse verfügt.
+- 3. eine Ausbildung an einer medizinisch-technischen Akademie für den entsprechenden gehobenen medizinisch-technischen Dienst erfolgreich absolviert sowie die kommissionelle Diplomprüfung erfolgreich abgelegt hat und dem hierüber ein Diplom ausgestellt wurde,
+- 4. über die für die Berufsausübung notwendigen Sprachkenntnisse verfügt und
+- 5. in das Gesundheitsberuferegister gemäß Gesundheitsberuferegister-Gesetz, BGBl. I Nr. xx/201x, eingetragen ist.
 (2) Nicht vertrauenswürdig ist, wer insbesondere
 - 1. wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe verurteilt wurde, solange die Verurteilung nicht getilgt ist und
 - 2. wenn nach der Eigenart der strafbaren Handlung und nach der Persönlichkeit des Verurteilten die Begehung der gleichen oder einer ähnlichen strafbaren Handlung bei Ausübung des gehobenen medizinisch-technischen Dienstes zu befürchten ist.
@@ -121,8 +122,7 @@ Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssi
 (6) Der (Die) Antragsteller(in) hat
 - 1. einen Nachweis der Staatsangehörigkeit,
 - 2. den Qualifikationsnachweis, den Nachweis über die Berufsberechtigung im Herkunftsstaat und gegebenenfalls den Nachweis über erworbene Berufserfahrung,
-- 3. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung,
-- 4. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit,
+(Anm.: Z 3 und 4 aufgehoben durch BGBl. I Nr. 185/2013)
 - 4a. eine Bescheinigung der zuständigen Behörde des Herkunftstaats, dass die Berufsausübung nicht vorübergehend oder endgültig untersagt wurde, und
 - 5. einen Nachweis eines Wohnsitzes oder eines (einer) Zustellungsbevollmächtigten in Österreich
 vorzulegen. Über eine Änderung des Wohnsitzes oder des (der) Zustellungsbevollmächtigten (Z 5) hat der (die) Antragsteller(in) die Behörde umgehend zu benachrichtigen.
@@ -131,7 +131,7 @@ vorzulegen. Über eine Änderung des Wohnsitzes oder des (der) Zustellungsbevoll
 - 1. neue Nachweise gemäß Abs. 6 Z 3 und 4 und
 - 2. bei Änderungen aktualisierte Nachweise gemäß Abs. 6 Z 1 und 5
 vorzulegen. Unterbleibt ein Antrag auf Fortsetzung des Verfahrens, ist das Anerkennungsverfahren nach Ablauf von zwei Jahren ab Einbringung des Aussetzungsantrags ohne weiteres Verfahren formlos einzustellen.
-(9) In Fällen, in denen auf Grund wesentlicher Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation die Anerkennung an die Bedingung der erfolgreichen Absolvierung einer Ausgleichsmaßnahme geknüpft wird, ist die Erfüllung der vorgeschriebenen Ausgleichsmaßnahme vom (von der) Bundesminister(in) für Gesundheit im Anerkennungsbescheid einzutragen. Die Berechtigung zur Ausübung des entsprechenden gehobenen medizinisch-technischen Dienstes entsteht erst mit Eintragung.
+(9) In Fällen, in denen auf Grund wesentlicher Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation die Anerkennung an die Bedingung der erfolgreichen Absolvierung einer Ausgleichsmaßnahme geknüpft wird, ist die Erfüllung der vorgeschriebenen Ausgleichsmaßnahme vom (von der) Bundesminister(in) für Gesundheit im Anerkennungsbescheid einzutragen.
 (10) Sofern im Rahmen des Verfahrens festgestellt wird, dass der (die) Antragsteller(in) gefälschte Berufsqualifikationsnachweise verwendet hat, hat der (die) Bundesminister(in) für Gesundheit die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger gerichtlicher Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der (die) Berufsangehörige schriftlich zu unterrichten, der (die) eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 (11) Der (Die) Bundesminister(in) für Gesundheit hat im Rahmen der Anwendung der Richtlinie 2005/36/EG mit den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft zusammenzuarbeiten, Amtshilfe zu leisten und die erforderlichen Auskünfte unter Sicherstellung der Vertraulichkeit der ausgetauschten Informationen, insbesondere im Wege des Binnenmarktinformationssystems (IMI) im Sinne der IMI-Verordnung, einzuholen und zu erteilen.
 
@@ -256,9 +256,12 @@ zu informieren. Im Rahmen der Aufklärung über die Kosten der Behandlung ist in
 (8) Dienstleistungserbringer(innen)
 - 1. unterliegen bei Erbringung der Dienstleistung den für in Österreich zur Berufsausübung berechtigte Angehörigen der gehobenen medizinisch-technischen Dienste geltenden Berufspflichten und
 - 2. haben die Dienstleistung unter der Berufsbezeichnung gemäß § 10 zu erbringen.
-(9) Personen, die in Österreich einen gehobenen medizinisch-technischen Dienst rechtmäßig ausüben, hat die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde zum Zweck der vorübergehenden Dienstleistungserbringung in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft auf Antrag eine Bescheinigung darüber auszustellen, dass
-- 1. der (die) Betreffende den entsprechenden gehobenen medizinisch-technischen Dienst in Österreich rechtmäßig ausübt und
-- 2. ihm (ihr) die Berechtigung zur Berufsausübung zum Zeitpunkt der Ausstellung der Bescheinigung nicht entzogen ist.
+(9) Der (Die) Landeshauptmann(-frau) hat die Bundesarbeitskammer über die gemäß Abs. 2 gemeldeten Personen innerhalb von zwei Wochen nach Abschluss des Verfahrens unter Anführung folgender Daten des Dienstleistungserbringers zu benachrichtigen:
+- 1. Vor- und Familien- bzw. Nachnamen, gegebenenfalls Geburtsname,
+- 2. allfällige akademische Grade,
+- 3. Geburtsdatum und Geburtsort,
+- 4. Staatsangehörigkeit,
+- 5. Nachweis der abgeschlossenen Berufsausbildung.
 
 ## § 8b
 <!-- {"label":"§ 8b","id":"NOR40179758","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
@@ -365,13 +368,8 @@ innerhalb von jeweils fünf Jahren Fortbildungen in der Dauer von mindestens 40 
 
 **Entziehung der Berufsberechtigung**
 § 12. (1) Die auf Grund des Berufssitzes oder Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde hat die Berechtigung zur Ausübung des gehobenen medizinisch-technischen Dienstes zu entziehen, wenn eine der in § 3 und § 6b genannten Voraussetzungen bereits anfänglich nicht gegeben war oder nachträglich weggefallen ist.
-(2) Anlässlich der Entziehung der Berufsberechtigung gemäß Abs. 1 sind
-- 1. das österreichische Diplom oder
-- 2. die Zulassung zur Berufsausübung gemäß § 6b oder
-- 3. der Nostrifikationsbescheid sowie
-- 4. der Berufsausweis
-einzuziehen sowie die Landeshauptmänner und der Bundesminister für soziale Sicherheit und Generationen zu benachrichtigen.
-(3) Bestehen gegen die Wiederaufnahme der Berufsausübung durch Personen, deren Berechtigung gemäß Abs. 1 entzogen wurde, keine Bedenken mehr, ist auf Antrag die Berufsberechtigung durch die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde wieder zu erteilen. Die eingezogenen Unterlagen sind wieder auszufolgen sowie die Landeshauptmänner und der Bundesminister für soziale Sicherheit und Generationen zu benachrichtigen.
+(2) Über die Entziehung der Berufsberechtigung gemäß Abs. 1 sind die Landeshauptmänner und die Bundesarbeitskammer zu benachrichtigen.
+(3) Bestehen gegen die Wiederaufnahme der Berufsausübung durch Personen, deren Berechtigung gemäß Abs. 1 entzogen wurde, keine Bedenken mehr, ist auf Antrag die Berufsberechtigung durch die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde wieder zu erteilen. Die Landeshauptmänner und die Bundesarbeitskammer sind zu benachrichtigen.
 (4) Der (Die) Bundesminister(in) für Gesundheit hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die Entziehung der Berufsberechtigung gemäß Abs. 1 bzw. über die Wiedererteilung gemäß Abs. 3 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der (die) Berufsangehörige schriftlich zu unterrichten, der (die) eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 
 ## § 13
