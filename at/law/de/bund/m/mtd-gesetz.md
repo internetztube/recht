@@ -771,6 +771,13 @@ Kurse einzurichten. Diese Kurse haben je nach Ausbildungsinhalt unter der Leitun
 
 § 34b. Ausbildungen an medizinisch-technischen Akademien, die vor dem 1. Jänner 2019 begonnen werden, sind nach den vor diesem Zeitpunkt geltenden Bestimmungen fortzusetzen und abzuschließen.
 
+## § 34c
+<!-- {"label":"§ 34c","id":"NOR40168328","since":"2016-06-01","amended_by":"BGBl. I Nr. 33/2015"} -->
+
+**Übergangsbestimmung zum Gesundheitsberuferegister-Gesetz**
+§ 34c. (1) Personen, die am 31. Mai 2016 zur Berufsausübung in einem gehobenen medizinisch-technischen Dienst nach den Bestimmungen dieses Bundesgesetzes berechtigt sind, haben sich bis 31. Dezember 2017 bei der Bundesarbeitskammer registrieren zu lassen.
+(2) Angehörigen der gehobenen medizinisch-technischen Dienste vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 185/2013 ausgestellte Berufsausweise behalten bis zur Ausstellung eines Berufsausweises gemäß Gesundheitsberuferegister-Gesetz, längstens aber bis 31. Dezember 2017, ihre Gültigkeit.
+
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40155791","since":"2014-01-01"} -->
 
