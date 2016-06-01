@@ -129,7 +129,7 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 39/1997)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40186971","since":"2016-03-01","amended_by":"BGBl. I Nr. 18/2016"} -->
+<!-- {"label":"§ 5","id":"NOR40181686","since":"2016-06-01","amended_by":"BGBl. I Nr. 44/2016"} -->
 
 **Ausnahmen von der Vollversicherung.**
 § 5. (1) Von der Vollversicherung nach § 4 sind – unbeschadet einer nach § 7 oder nach § 8 eintretenden Teilversicherung – ausgenommen:
@@ -158,7 +158,9 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 - 13. ErntehelferInnen hinsichtlich einer bewilligten Beschäftigung im Rahmen einer Verordnung nach § 5 Abs. 1 Z 2 des Ausländerbeschäftigungsgesetzes, BGBl. Nr. 218/1975;
 - 14. Rechtsanwälte hinsichtlich einer Beschäftigung, die die Teilnahme an der Versorgungseinrichtung einer Rechtsanwaltskammer begründet;
 - 15. die nach § 2 Abs. 1 Z 3 FSVG pflichtversicherten ZiviltechnikerInnen;
-- 16. Personen in einem Ausbildungsverhältnis nach § 4 Abs. 1 Z 5, wenn sie nach § 8 Abs. 1 Z 2 lit. b in der Pensionsversicherung teilversichert sind.
+- 16. Personen in einem Ausbildungsverhältnis nach § 4 Abs. 1 Z 5, wenn
+  - a) sie nach § 8 Abs. 1 Z 2 lit. b in der Pensionsversicherung teilversichert sind oder
+  - b) ihre Ausbildung im Rahmen eines die Vollversicherung begründenden Dienstverhältnisses nach § 25 MABG durchgeführt wird.
 (2) Ein Beschäftigungsverhältnis gilt als geringfügig, wenn es
 - 1. für eine kürzere Zeit als einen Kalendermonat vereinbart ist und für einen Arbeitstag im Durchschnitt ein Entgelt von höchstens € 31,92, insgesamt jedoch von höchstens 415,72 € gebührt oder
 - 2. für mindestens einen Kalendermonat oder auf unbestimmte Zeit vereinbart ist und im Kalendermonat kein höheres Entgelt als 415,72 € gebührt.
