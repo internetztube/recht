@@ -927,7 +927,7 @@ In den Fällen der Z 1 bis 3 erlischt das Amt erst mit der Feststellung durch de
 <!-- {"label":"§ 92","id":"NOR40181221","since":"2016-06-01"} -->
 
 **Zusammenarbeit mit der Kommission**
-§ 92. (Anm.: Abs. 1 tritt mit 1.6.2016 in Kraft)
+§ 92. (1) Die Aufsichtsbehörde hat der Kommission bis zum 10. Oktober 2017 einen Bericht über Stand und Entwicklung der Vergabe von Mehrgebietslizenzen in Österreich vorzulegen. Der Bericht enthält insbesondere Angaben zur Verfügbarkeit von Mehrgebietslizenzen in Österreich, zur Einhaltung der §§ 54 bis 62 durch die Verwertungsgesellschaften und eine Bewertung der Entwicklungen in Bezug auf Mehrgebietslizenzen für Online-Rechte an Musikwerken durch die Nutzer, Verbraucher, Rechteinhaber und andere interessierte Parteien.
 (2) Die Aufsichtsbehörde hat der Kommission bis zum 1. Juni 2016 eine Aufstellung in Österreich ansässiger Verwertungsgesellschaften zur Verfügung zu stellen.
 
 ## § 93
