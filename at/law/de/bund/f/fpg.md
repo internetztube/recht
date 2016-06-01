@@ -568,7 +568,7 @@ Auskunft erteilen.
 (3) Über die Sicherstellung von Beweismitteln ist dem Betroffenen eine schriftliche Bestätigung auszufolgen; die Beweismittel sind der Landespolizeidirektion zu übergeben und von dieser, sobald sie nicht mehr für Verfahren oder für eine Durchbeförderung, Zurückschiebung oder Zurückweisung nach dem 3. bis 6. und 12. bis 15. Hauptstück benötigt werden, dem Betroffenen zurückzustellen, es sei denn, sie wären nach einem anderen Bundesgesetz sicherzustellen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40141242","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
+<!-- {"label":"§ 39","id":"NOR40180802","since":"2016-06-01","amended_by":"BGBl. I Nr. 24/2016"} -->
 
 **Festnahme und Anhaltung**
 § 39. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einen Fremden zum Zwecke einer für die Sicherung des Verfahrens unerlässlichen Vorführung vor die Landespolizeidirektion festzunehmen und bis zu 24 Stunden anzuhalten, wenn
@@ -578,14 +578,20 @@ Auskunft erteilen.
 (Anm.: Z 1 und 2 aufgehoben durch BGBl. I Nr. 87/2012)
 - 3. der auf Grund einer Übernahmeerklärung (§ 19) eingereist ist.
 (3) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einen Fremden zum Zwecke der Vorführung vor die Landespolizeidirektion festzunehmen und bis zu 24 Stunden anzuhalten, wenn er
-- 1. nicht rechtmäßig in das Bundesgebiet eingereist ist und binnen sieben Tagen betreten wird,
-- 2. innerhalb von sieben Tagen nach Einreise in das Bundesgebiet von der Republik Österreich auf Grund eines Rückübernahmeabkommens zurückgenommen werden musste,
-- 3. innerhalb von sieben Tagen, nachdem sein visumfreier oder visumpflichtiger Aufenthalt im Bundesgebiet nicht mehr rechtmäßig ist, betreten wird, oder
+- 1. nicht rechtmäßig in das Bundesgebiet eingereist ist und binnen 14 Tagen betreten wird,
+- 2. innerhalb von 14 Tagen nach Einreise in das Bundesgebiet von der Republik Österreich auf Grund eines Rückübernahmeabkommens zurückgenommen werden musste,
+- 3. innerhalb von 14 Tagen, nachdem sein visumfreier oder visumpflichtiger Aufenthalt im Bundesgebiet nicht mehr rechtmäßig ist, betreten wird, oder
 - 4. während eines Ausreisevorganges bei nicht rechtmäßigem Aufenthalt im Bundesgebiet betreten wird.
 (4) In den Fällen der Abs. 1 oder 3 kann die Festnahme unterbleiben, wenn gewährleistet ist, dass der Fremde das Bundesgebiet unverzüglich über eine Außengrenze verlässt.
 (5) Die zuständige Landespolizeidirektion ist ohne unnötigen Aufschub über die erfolgte Festnahme zu verständigen. Die Anhaltung eines Fremden ist in den Fällen des Abs. 3 bis zu 48 Stunden zulässig, wenn dies die Landespolizeidirektion zur Sicherung der Zurückschiebung anordnet. Dem festgenommenen Fremden ist die erfolgte Festnahme über sein Verlangen schriftlich zu bestätigen.
-(5a) Kann eine Zurückschiebung gemäß § 45 nicht während einer Anhaltung gemäß Abs. 5 abgeschlossen werden und beruht dies auf Gründen, die nicht von der Landespolizeidirektion zu vertreten sind, so ist eine Anhaltung bis zu maximal 120 Stunden nur zulässig, wenn die Landespolizeidirektion dies zur Sicherung der Zurückschiebung mit Mandatsbescheid (§ 57 AVG) anordnet.
+(5a) Kann eine Zurückschiebung gemäß § 45 nicht während einer Anhaltung gemäß Abs. 5 abgeschlossen werden und beruht dies auf Gründen, die nicht von der Landespolizeidirektion zu vertreten sind, so ist eine Anhaltung bis zu insgesamt 14 Tagen zulässig, wenn die Landespolizeidirektion dies zur Sicherung der Zurückschiebung mit Mandatsbescheid (§ 57 AVG) anordnet und die Zurückschiebung innerhalb der Dauer der Anhaltung wahrscheinlich ist. Dies gilt auch, wenn der Fremde seinen Verpflichtungen aus einem angeordneten gelinderen Mittel gemäß Abs. 7 nicht nachkommt.
+(5b) Die zuständige Landespolizeidirektion kann die Festnahme eines Fremden anordnen (Festnahmeauftrag), wenn die Zustimmung zur Rückübernahme des Fremden vorliegt und die Vorführung zur Sicherung der Zurückschiebung erforderlich ist. Die Anhaltung ist diesfalls bis zu 72 Stunden zulässig.
 (6) Fremde, für die ein Übernahmeauftrag zwecks Durchbeförderung (§ 45b Abs. 3) erlassen worden ist, sind von Organen des öffentlichen Sicherheitsdienstes nach der Einreise in Anhaltung zu übernehmen; die Anhaltung ist bis zu 72 Stunden zulässig. Kann die Durchbeförderung während dieser Zeit nicht abgeschlossen werden, so ist eine weitere Freiheitsentziehung bis zu 48 Stunden nur zulässig, wenn die Landespolizeidirektion dies zur Sicherung der Durchbeförderung anordnet. Eine Verständigung der Landespolizeidirektion von der Übernahme eines solchen Fremden ist nicht erforderlich.
+(7) In den Fällen der Abs. 5 bis 5b hat die Landespolizeidirektion gelindere Mittel anzuordnen, wenn Grund zur Annahme besteht, dass die Zurückschiebung durch Anwendung eines gelinderen Mittels gesichert ist. § 76 Abs. 1 letzter Satz und § 77 Abs. 2, 3 und 5 bis 9, gelten sinngemäß, mit der Maßgabe, dass anstelle des Bundesamtes die jeweils zuständige Landespolizeidirektion, anstelle der Anordnung einer Schubhaft die Anordnung der Anhaltung zur Sicherung der Zurückschiebung und anstelle der Durchsetzung der Abschiebung die Durchführung der Zurückschiebung tritt.
+(8) Die Anhaltung gemäß Abs. 5a oder 5b ist formlos durch Freilassung des Fremden oder das gelindere Mittel gemäß Abs. 7 durch formlose Mitteilung aufzuheben, wenn
+- 1. sie nicht mehr länger aufrechterhalten werden dürfen oder
+- 2. das Landesverwaltungsgericht festgestellt hat, dass die Voraussetzungen für ihre Fortsetzung nicht vorliegen.
+§ 81 Abs. 2, 3 und 4 letzter Satz gelten sinngemäß mit der Maßgabe, dass anstelle des Bundesamtes die jeweils zuständige Landespolizeidirektion tritt.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40067844","since":"2006-01-01"} -->
@@ -651,13 +657,13 @@ Auskunft erteilen.
 § 44. Die Landespolizeidirektion kann den Organen des öffentlichen Sicherheitsdienstes den Auftrag erteilen, einen Fremden, der an einer Grenzübergangsstelle auf einem Flugplatz zurückgewiesen wird, auf seinem Rückflug zu begleiten.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40148991","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 45","id":"NOR40180803","since":"2016-06-01","amended_by":"BGBl. I Nr. 24/2016"} -->
 
 **Zurückschiebung**
 § 45. (1) Fremde können von den Organen des öffentlichen Sicherheitsdienstes im Auftrag der Landespolizeidirektion zur Rückkehr in einen Mitgliedstaat verhalten werden (Zurückschiebung), wenn sie
-- 1. nicht rechtmäßig in das Bundesgebiet eingereist sind und binnen sieben Tagen betreten werden,
-- 2. innerhalb von sieben Tagen nach Einreise in das Bundesgebiet von der Republik Österreich auf Grund eines Rückübernahmeabkommens zurückgenommen werden mussten,
-- 3. innerhalb von sieben Tagen, nachdem ihr visumfreier oder visumpflichtiger Aufenthalt im Bundesgebiet nicht mehr rechtmäßig ist, betreten werden, oder
+- 1. nicht rechtmäßig in das Bundesgebiet eingereist sind und binnen 14 Tagen betreten werden,
+- 2. innerhalb von 14 Tagen nach Einreise in das Bundesgebiet von der Republik Österreich auf Grund eines Rückübernahmeabkommens zurückgenommen werden mussten,
+- 3. innerhalb von 14 Tagen, nachdem ihr visumfreier oder visumpflichtiger Aufenthalt im Bundesgebiet nicht mehr rechtmäßig ist, betreten werden, oder
 - 4. während eines Ausreisevorganges bei nicht rechtmäßigem Aufenthalt im Bundesgebiet betreten werden.
 (2) In Aufträgen gemäß Abs. 1 kann die Landespolizeidirektion den Organen des öffentlichen Sicherheitsdienstes den Auftrag zur Begleitung der Zurückschiebung eines Fremden erteilen.
 (3) Die Zurückschiebung ist im Reisedokument des Fremden ersichtlich zu machen. Diese Eintragung ist auf Antrag des Betroffenen zu streichen, sofern deren Rechtswidrigkeit durch das Verwaltungsgericht des Landes festgestellt worden ist.
@@ -893,7 +899,7 @@ Handelt es sich um einen Folgeantrag gemäß § 2 Abs. 1 Z 23 AsylG 2005 so gilt
 (Anm.: Abs. 4 und 5 aufgehoben durch BGBl. I Nr. 87/2012)
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40171330","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 61","id":"NOR40180804","since":"2016-06-01","amended_by":"BGBl. I Nr. 24/2016"} -->
 
 **Anordnung zur Außerlandesbringung**
 § 61. (1) Das Bundesamt hat gegen einen Drittstaatsangehörigen eine Außerlandesbringung anzuordnen, wenn
@@ -902,7 +908,7 @@ Handelt es sich um einen Folgeantrag gemäß § 2 Abs. 1 Z 23 AsylG 2005 so gilt
 (2) Eine Anordnung zur Außerlandesbringung hat zur Folge, dass eine Abschiebung des Drittstaatsangehörigen in den Zielstaat zulässig ist. Die Anordnung bleibt binnen 18 Monaten ab Ausreise des Drittstaatsangehörigen aufrecht.
 (3) Wenn die Durchführung der Anordnung zur Außerlandesbringung aus Gründen, die in der Person des Drittstaatsangehörigen liegen, eine Verletzung von Art. 3 EMRK darstellen würde und diese nicht von Dauer sind, ist die Durchführung für die notwendige Zeit aufzuschieben.
 (4) Die Anordnung zur Außerlandesbringung tritt außer Kraft, wenn das Asylverfahren gemäß § 28 AsylG 2005 zugelassen wird.
-(5) Eine Beschwerde gegen eine Anordnung zur Außerlandesbringung ist binnen einer Woche einzubringen.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 24/2016
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40141265","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
@@ -1069,14 +1075,16 @@ kann die Schubhaft wegen desselben Sachverhalts innerhalb eines Zeitraumes von e
 Ist das gelindere Mittel formlos aufgehoben worden, gilt der ihr zugrunde liegende Bescheid als widerrufen; das Bundesamt hat dies aktenkundig zu machen.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40149013","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 82","id":"NOR40180805","since":"2016-06-01","amended_by":"BGBl. I Nr. 24/2016"} -->
 
 **9. Hauptstück**
 **Beschwerdeverfahren gegen Festnahme und Anhaltung gemäß § 39**
 **Beschwerde an das Landesverwaltungsgericht**
-§ 82. Der Fremde hat das Recht, das Landesverwaltungsgericht mit der Behauptung der Rechtswidrigkeit der Festnahme oder der Anhaltung anzurufen, wenn er
+§ 82. (1) Der Fremde hat das Recht, das Landesverwaltungsgericht mit der Behauptung der Rechtswidrigkeit der Festnahme oder der Anhaltung anzurufen, wenn er
 - 1. nach diesem Bundesgesetz festgenommen worden ist, oder
 - 2. unter Berufung auf dieses Bundesgesetz angehalten wird oder wurde.
+(2) Für die Entscheidung des Landesverwaltungsgerichtes über die Fortsetzung der Anhaltung gemäß §§ 39 Abs. 5 bis 5b gilt § 22a Abs. 2 BFA-VG sinngemäß mit der Maßgabe, dass anstelle des Bundesverwaltungsgerichtes das jeweils zuständige Landesverwaltungsgericht und anstelle der Schubhaft die Anhaltung zur Sicherung der Zurückschiebung tritt.
+(3) Gegen die Anordnung der Anhaltung gemäß §§ 39 Abs. 5 bis 5b ist eine Vorstellung nicht zulässig.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40149014","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
@@ -1169,25 +1177,24 @@ Ist das gelindere Mittel formlos aufgehoben worden, gilt der ihr zugrunde liegen
 (5) §§ 88 Abs. 4 sowie 89 bis 93 gelten sinngemäß mit der Maßgabe, dass anstelle eines Fremdenpasses der Konventionsreisepass tritt.
 
 ## § 94a
-<!-- {"label":"§ 94a","id":"NOR40171341","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 94a","id":"NOR40180806","since":"2016-06-01","amended_by":"BGBl. I Nr. 24/2016"} -->
 
 **2. Abschnitt**
 **Sonstige österreichische Ausweise für Fremde**
 **Identitätskarte für Fremde**
-§ 94a. (1) Das Bundesamt kann Fremden, denen die Ausstellung eines Konventionsreisepasses (§ 94 Abs. 1) gemäß § 94 Abs. 5 iVm § 92 versagt wurde oder denen ein Konventionsreisepass (§ 94 Abs. 1) gemäß § 94 Abs. 5 iVm § 93 entzogen wurde eine Identitätskarte ausstellen, wenn die Voraussetzungen zur neuerlichen Ausstellung eines Konventionsreisepasses nicht vorliegen.
-(2) Das Bundesamt kann Fremden, denen die Ausstellung eines Fremdenpasses gemäß § 92 versagt wurde oder denen ein Fremdenpass gemäß § 93 entzogen wurde eine Identitätskarte ausstellen, wenn die Voraussetzungen zur neuerlichen Ausstellung eines Fremdenpasses nicht vorliegen.
-(3) Die Identitätskarte hat jedenfalls die Bezeichnung „Republik Österreich“ und „Identitätskarte für Fremde“, Namen, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Lichtbild und Unterschrift des Fremden sowie Bezeichnung der Behörde, Datum der Ausstellung und Unterschrift des Genehmigenden zu enthalten. Die nähere Gestaltung der Identitätskarte legt der Bundesminister für Inneres durch Verordnung fest.
-(4) Die Identitätskarte dient ausschließlich dem Nachweis der Identität. Durch deren Ausstellung werden Rechte nach dem Niederlassungs- und Aufenthaltsgesetz, nach dem Asylgesetz 2005 und nach diesem Bundesgesetz weder dokumentiert noch begründet.
-(5) Die Identitätskarte kann mit einer Gültigkeitsdauer von fünf Jahren ausgestellt werden, es sei denn, dass
+§ 94a. (1) Das Bundesamt kann Fremden, denen die Ausstellung eines Fremdenpasses gemäß § 92 versagt wurde oder denen ein Fremdenpass gemäß § 93 entzogen wurde eine Identitätskarte ausstellen, wenn die Voraussetzungen zur neuerlichen Ausstellung eines Fremdenpasses nicht vorliegen.
+(2) Die Identitätskarte hat jedenfalls die Bezeichnung „Republik Österreich“ und „Identitätskarte für Fremde“, Namen, Geschlecht, Geburtsdatum, Staatsangehörigkeit, Lichtbild und Unterschrift des Fremden sowie Bezeichnung der Behörde, Datum der Ausstellung und Unterschrift des Genehmigenden zu enthalten. Die nähere Gestaltung der Identitätskarte legt der Bundesminister für Inneres durch Verordnung fest.
+(3) Die Identitätskarte dient ausschließlich dem Nachweis der Identität. Durch deren Ausstellung werden Rechte nach dem Niederlassungs- und Aufenthaltsgesetz, nach dem Asylgesetz 2005 und nach diesem Bundesgesetz weder dokumentiert noch begründet.
+(4) Die Identitätskarte kann mit einer Gültigkeitsdauer von fünf Jahren ausgestellt werden, es sei denn, dass
 - 1. eine kürzere Gültigkeitsdauer beantragt wird oder
 - 2. im Hinblick auf die für die Ausstellung der Identitätskarte maßgeblichen Voraussetzungen eine kürzere Gültigkeitsdauer geboten ist.
 Die Verlängerung der Gültigkeitsdauer einer Identitätskarte ist unzulässig.
-(6) Die Identitätskarte ist zu entziehen, wenn
+(5) Die Identitätskarte ist zu entziehen, wenn
 - 1. das Lichtbild fehlt oder sie die Identität des Inhabers nicht mehr zweifelsfrei erkennen lässt;
 - 2. eine Eintragung des Bundesamtes unkenntlich geworden ist oder
 - 3. die Identitätskarte verfälscht, nicht mehr vollständig oder aus sonstigen Gründen unbrauchbar geworden ist.
 Entzogene Identitätskarten sind dem Bundesamt unverzüglich vorzulegen. Sie stellen kein gültiges Dokument zum Nachweis der Identität dar.
-(7) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, eine ihnen vorgelegte Identitätskarte abzunehmen, wenn diese entzogen worden ist. Die Identitätskarte ist unverzüglich dem Bundesamt vorzulegen.
+(6) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, eine ihnen vorgelegte Identitätskarte abzunehmen, wenn diese entzogen worden ist. Die Identitätskarte ist unverzüglich dem Bundesamt vorzulegen.
 
 ## § 95
 <!-- {"label":"§ 95","id":"NOR40112545","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
@@ -1500,7 +1507,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 50 Euro bis zu 25
 (2) Soweit in anderen Bundesgesetzen auf Bestimmungen des Fremdengesetzes 1997 verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40171345","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 125","id":"NOR40180807","since":"2016-06-01","amended_by":"BGBl. I Nr. 24/2016"} -->
 
 **Übergangsbestimmungen**
 § 125. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 38/2011)
@@ -1536,6 +1543,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 50 Euro bis zu 25
 - 3. § 46a Abs. 1a als Duldung gemäß § 46a Abs. 1 Z 3 und
 - 4. § 46a Abs. 1c als Duldung gemäß § 46a Abs. 1 Z 4
 in der Fassung des Bundesgesetzes BGBl I Nr. 70/2015.
+(29) Auf einen Fremden, dem der Status des Asylberechtigten gemäß § 3 AsylG 2005 in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 24/2016 zuerkannt wurde, sind die §§ 94 Abs. 5 und 94a in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 24/2016 anzuwenden.
 
 ## § 126
 <!-- {"label":"§ 126","id":"NOR40180808","since":"2016-05-21","amended_by":"BGBl. I Nr. 24/2016"} -->
