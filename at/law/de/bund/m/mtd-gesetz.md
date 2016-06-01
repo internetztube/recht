@@ -311,7 +311,7 @@ zu führen.
 
 **Berufspflichten**
 § 11. (1) Angehörige der gehobenen medizinisch-technischen Dienste haben ihren Beruf ohne Unterschied der Person gewissenhaft auszuüben. Sie haben das Wohl und die Gesundheit der Patienten und Klienten unter Einhaltung der hiefür geltenden Vorschriften und nach Maßgabe der fachlichen und wissenschaftlichen Erkenntnisse und Erfahrungen zu wahren.
-(2) Sie haben sich über die neuesten Entwicklungen und Erkenntnisse des jeweiligen gehobenen medizinisch-technischen Dienstes sowie der medizinischen Wissenschaft, soweit diese für den jeweiligen gehobenen medizinisch-technischen Dienst relevant ist, regelmäßig fortzubilden.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 185/2013)
 (3) Jede eigenmächtige Heilbehandlung ist zu unterlassen.
 
 ## § 11a
@@ -352,6 +352,13 @@ Einsicht in die Dokumentation zu gewähren und gegen Kostenersatz die Herstellun
 - 2. Vertiefung der in der Ausbildung erworbenen Kenntnisse und Fertigkeiten
 innerhalb von jeweils fünf Jahren Fortbildungen in der Dauer von mindestens 40 Stunden zu besuchen.
 (2) Über den Besuch einer Fortbildung ist eine Bestätigung über die Dauer und den Inhalt der Fortbildung auszustellen.
+
+## § 11e
+<!-- {"label":"§ 11e","id":"NOR40155788","since":"2016-06-01"} -->
+
+**Reregistrierung**
+§ 11e. (1) Angehörige der gehobenen medizinisch-technischen Dienste werden nach Erfüllung der Fortbildungspflicht gemäß § 11d für die Dauer von jeweils fünf Jahren reregistriert.
+(2) Die Reregistrierung erfolgt nach den Bestimmungen des Gesundheitsberuferegister-Gesetzes.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40179750","since":"2016-06-01","amended_by":"BGBl. I Nr. 8/2016"} -->
