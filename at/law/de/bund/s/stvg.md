@@ -1128,12 +1128,13 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 § 105a. Die Strafvollzugsbediensteten, die Strafgefangene auszuführen, zu überstellen oder außerhalb der Anstalt zu bewachen haben, sind ermächtigt, Unbeteiligte aus der unmittelbaren Umgebung eines Strafgefangenen wegzuweisen, soweit dies zum Schutz des Strafgefangenen oder zur Hintanhaltung der Behinderung einer Amtshandlung erforderlich ist.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40167994","since":"2015-07-01","amended_by":"BGBl. I Nr. 13/2015"} -->
+<!-- {"label":"§ 106","id":"NOR40180955","since":"2016-06-01","amended_by":"BGBl. I Nr. 26/2016"} -->
 
 **Flucht**
 § 106. (1) Ein Strafgefangener, der flüchtet, ist, soweit dies ohne Vernachlässigung der Aufsicht über andere Strafgefangene geschehen kann, unverzüglich und nachdrücklich zu verfolgen und wieder einzubringen. Die Strafvollzugsbediensteten sind ermächtigt, im Zuge der Nacheile Grundstücke und Räume zu betreten, sofern dies zur Wiedereinbringung des flüchtenden Strafgefangenen erforderlich ist, sowie Grundstücke, Räume und Kraftfahrzeuge nach dem flüchtenden Strafgefangenen zu durchsuchen, sofern auf Grund bestimmter Tatsachen anzunehmen ist, daß dieser sich dort aufhält. Für Durchsuchungen gelten die Bestimmungen der §§ 122 Abs. 3“ sowie 121 Abs. 2 und 3 sinngemäß. Auch beim Betreten von Grundstücken und Räumen haben die Strafvollzugsbediensteten mit Vermeidung unnötigen Aufsehens, jeder nicht unumgänglich nötigen Belästigung oder Störung betroffener Personen sowie mit möglichster Schonung ihres Rufes vorzugehen.
 (2) Kann man eines geflohenen Strafgefangenen nicht sogleich habhaft werden, so hat der Anstaltsleiter im Wege der nächsten Sicherheitsbehörde oder dienststelle die Fahndung zu erwirken und rechtzeitig die Ausschreibung zur Festnahme zu beantragen.
 (3) Der unmittelbar aufsichtführende Strafvollzugsbedienstete hat jeden Fall einer gelungenen oder versuchten Flucht unverzüglich dem Anstaltsleiter zu melden. Dieser hat den Fall zu untersuchen. Die Untersuchung hat sich insbesondere auch darauf zu erstrecken, ob die Flucht durch ein pflichtwidriges Verhalten einer im Strafvollzug tätigen Person oder durch Mängel der Anstaltseinrichtungen begünstigt worden ist. Über Ausbrüche und aufsehenerregende Fluchtfälle sowie über solche Fluchtfälle, die durch pflichtwidriges Verhalten im Strafvollzug tätiger Personen ermöglicht worden sind, haben die Anstaltsleiter sogleich unmittelbar dem Bundesministerium für Justiz zu berichten.
+(4) § 149 Abs. 5 gilt sinngemäß, wobei nach Maßgabe dieser Bestimmung auch eine Verständigung im Fall der Wiedereinbringung des Geflohenen zu erfolgen hat.
 
 ## § 106a
 <!-- {"label":"§ 106a","id":"NOR40145189","since":"2013-01-01","amended_by":"BGBl. I Nr. 2/2013"} -->
@@ -1501,14 +1502,14 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 (2) Die Strafgefangenen sind jeweils innerhalb der ersten beiden Amtsstunden des Entlassungstages zu entlassen. Endet die Strafzeit (Abs. 1) jedoch vor dem Beginn der Amtsstunden oder an einem Tag, an dem keine Amtsstunden abgehalten werden, so ist so vorzugehen, als ob die Strafzeit an dem letzten vorangehenden Tag endete, an dem Amtsstunden abgehalten werden.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR40114293","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
+<!-- {"label":"§ 149","id":"NOR40180956","since":"2016-06-01","amended_by":"BGBl. I Nr. 26/2016"} -->
 
 **Entlassung**
 § 149. (1) Vor der Entlassung hat der Anstaltsleiter mit dem Strafgefangenen ein abschließendes Gespräch zu führen. Der Strafgefangene ist über die Entlassung zu belehren. Es ist ihm ein Merkblatt zu übergeben, das kurz und in einfachen Worten die auch nach der Entlassung fortdauernden Rechtsnachteile, die ihm aus der Verurteilung erwachsen sind, sowie die Verpflichtungen, die ihm auferlegt sind, und im Falle einer bedingten Entlassung auch die Gründe angibt, aus denen die Entlassung widerrufen werden kann.
 (2) Die Entlassung ist in den dafür besonders vorgesehenen Räumen durchzuführen. Die Strafgefangenen haben sich zu entkleiden und sind körperlich zu durchsuchen; die Bestimmungen des § 102 Abs. 2 über Durchsuchungen sind dem Sinne nach anzuwenden. Die Strafgefangenen haben ein Bad (§ 42 Abs. 3) zu nehmen. Die Anstaltskleidung und die übrigen den Strafgefangenen zum Gebrauche überlassenen Anstaltssachen sind ihnen abzunehmen.
 (3) Die Strafgefangenen sind vor der Entlassung ärztlich zu untersuchen.
 (4) Von der Entlassung ist die Sicherheitsbehörde des künftigen Aufenthaltsortes des Strafgefangenen zu verständigen.
-(5) Soweit ein Opfer von Gewalt in Wohnungen (§ 38a SPG) oder ein Opfer gemäß § 65 Z 1 lit. a StPO dies beantragt hat, ist es unverzüglich vom ersten unbewachten Verlassen und der bevorstehenden oder erfolgten Entlassung des Strafgefangenen zu verständigen. Die Verständigung hat der Anstaltsleiter zu veranlassen.
+(5) Soweit ein Opfer (§ 65 Z 1 StPO) dies beantragt hat, ist es unverzüglich vom ersten unbewachten Verlassen und der bevorstehenden oder erfolgten Entlassung des Strafgefangenen einschließlich allfälliger ihm zum Schutz des Opfers erteilter Weisungen zu verständigen. Die Verständigung hat der Anstaltsleiter zu veranlassen.
 
 ## § 150
 <!-- {"label":"§ 150","id":"NOR40124611","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
