@@ -145,6 +145,12 @@ Kommt der Empfänger im Falle der Z 2 seiner Meldeverpflichtung nach Veranlassun
 § 12. (1) Die Entscheidungen des Bundesamtes und des Bundesverwaltungsgerichtes haben den Spruch und die Rechtsmittelbelehrung auch in einer dem Fremdenverständlichen Sprache oder in einer Sprache zu enthalten, bei der vernünftigerweise davon ausgegangen werden kann, dass er sie versteht. Eine unrichtige Übersetzung begründet lediglich das Recht, unter den Voraussetzungen des § 71 AVG wiedereingesetzt zu werden.
 (2) Wird der Antrag auf internationalen Schutz gemäß § 4 AsylG 2005 als unzulässig zurückgewiesen, so sind dem Bescheid des Bundesamtes eine in dieser Sprache gehaltene Übersetzung der maßgeblichen Gesetzesbestimmungen und eine auch in der Amtssprache des sicheren Drittstaates abgefasste Bestätigung beizufügen, dass der Antrag auf internationalen Schutz wegen des im sicheren Drittstaat bestehenden Schutzes nicht inhaltlich geprüft worden ist und dass der gegen den Bescheid des Bundesamtes eingebrachten Beschwerde eine aufschiebende Wirkung nicht zuerkannt wurde.
 
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR40180814","since":"2016-06-01","amended_by":"BGBl. I Nr. 24/2016"} -->
+
+**Dolmetschleistungen unter Verwendung technischer Einrichtungen**
+§ 12a. Wenn einer Einvernahme oder Befragung ein Dolmetscher beizuziehen ist (§ 39a AVG), die Dolmetschleistung am Ort der Einvernahme aber nicht binnen angemessener Zeit zur Verfügung gestellt werden kann, so kann die Dolmetschleistung unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung erbracht und dokumentiert werden.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40171233","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
 
@@ -357,7 +363,7 @@ Diese Frist kann überschritten werden, sofern dies zur angemessenen und vollst�
 (5) Für in dem zentralen Fremdenregister verarbeitete Daten gilt § 23 Abs. 3.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40148950","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 27","id":"NOR40180815","since":"2016-06-01","amended_by":"BGBl. I Nr. 25/2016"} -->
 
 **Datenverwendung im Rahmen des Zentralen Fremdenregisters**
 § 27. (1) Der Bundesminister für Inneres, das Bundesamt, die Vertretungsbehörden, das Bundesverwaltungsgericht und die Behörden nach dem NAG sowie die Landespolizeidirektionen dürfen
@@ -395,7 +401,7 @@ eines Fremden im Fremdenregister (§ 26) gemeinsam verarbeiten.
 (4) Für in der zentralen Verfahrensdatei verarbeitete Daten gilt § 23 Abs. 3.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40171264","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 29","id":"NOR40180810","since":"2016-06-01","amended_by":"BGBl. I Nr. 24/2016"} -->
 
 **Übermittlung personenbezogener Daten**
 § 29. (1) Die gemäß §§ 27 Abs. 1 sowie 28 verarbeiteten Daten dürfen folgenden Empfängern übermittelt werden, soweit diese sie zur Erfüllung der ihnen übertragenen Aufgaben benötigen:
@@ -415,23 +421,25 @@ eines Fremden im Fremdenregister (§ 26) gemeinsam verarbeiten.
 - 14. den Jugendwohlfahrtsträgern,
 - 15. den Rechtsberatern (§§ 49 bis 52),
 - 16. den Rückkehrberatern,
-- 17. den Abgabenbehörden.
+- 17. den Abgabenbehörden,
+- 18. den Dolmetschern für Zwecke der Erbringung einer Dolmetschleistung nach § 12a.
 Im Übrigen sind Übermittlungen nur zulässig, wenn dafür eine ausdrückliche gesetzliche Ermächtigung besteht.
 (2) Die gemäß § 27 Abs. 1 Z 1 bis 11 und gemäß § 28 verarbeiteten Daten dürfen folgenden Empfängern übermittelt werden, soweit diese sie zur Erfüllung der ihnen übertragenen Aufgaben benötigen:
 - 1. Organen des Bundes und der Länder, die Aufgaben zur Erfüllung der Grundversorgungsvereinbarung vollziehen,
 - 2. dem Arbeitsmarktservice und den mit Betreuung und Integrationshilfe betrauten Einrichtungen der Gebietskörperschaften,
-- 3. den Gebietskrankenkassen und dem Hauptverband der österreichischen Sozialversicherungsträger, und
-- 4. dem Bundesministerium für europäische und internationale Angelegenheiten.
+- 3. den Gebietskrankenkassen und dem Hauptverband der österreichischen Sozialversicherungsträger,
+- 4. dem Bundesministerium für europäische und internationale Angelegenheiten, und
+- 5. dem Österreichischen Integrationsfonds.
 (3) Die gemäß § 27 Abs. 1 Z 1 bis 9 und 11 verarbeiteten Daten dürfen den Meldebehörden übermittelt werden, soweit diese sie zur Erfüllung der ihnen übertragenen Aufgaben benötigen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40171265","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 30","id":"NOR40180811","since":"2016-06-01","amended_by":"BGBl. I Nr. 24/2016"} -->
 
 **Mitteilungspflichten der Behörden**
 § 30. (1) Die Sicherheitsbehörden haben dem Bundesamt die bei ihnen erarbeiteten erkennungsdienstlichen Daten von Fremden zu übermitteln, von denen das Bundesamt im Rahmen einer erkennungsdienstlichen Behandlung gemäß § 24 unterschiedliche Daten derselben Art ermittelt hat.
 (2) Die Sicherheitsbehörden haben dem Bundesamt und – soweit ein Beschwerdeverfahren anhängig ist – dem Bundesverwaltungsgericht den Verdacht der Begehung einer strafbaren Handlung durch Fremde unter Mitteilung der wesentlichen Umstände mitzuteilen.
-(3) Die Vertretungsbehörden (§ 35 Abs. 1 AsylG 2005) haben dem Bundesamt alle Amtshandlungen in Bezug auf Personen mitzuteilen, über die sie Kenntnis von einem im Bundesgebiet anhängigen Verfahren wegen eines Antrages auf internationalen Schutz haben.
-(4) Die Behörden des Bundes, der Länder und Gemeinden, die Geschäftsstellen des Arbeitsmarktservice sowie die Träger der Sozialversicherung, die rechtmäßig über Daten verfügen, sind ermächtigt und auf Anfrage verpflichtet, diese Daten dem Bundesamt zu übermitteln, sofern dieses die Daten zur Durchführung einer Maßnahme oder eines Verfahrens vor dem Bundesamt benötigt. Eine Verweigerung der Auskunft ist nicht zulässig. Die Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des konkreten Zwecks nicht mehr benötigt werden.
+(3) Die Vertretungsbehörden (§ 35 Abs. 1 und 2 AsylG 2005) haben dem Bundesamt alle Amtshandlungen in Bezug auf Personen mitzuteilen, über die sie Kenntnis von einem im Bundesgebiet anhängigen Verfahren wegen eines Antrages auf internationalen Schutz haben.
+(4) Die Behörden des Bundes, der Länder und Gemeinden, die Geschäftsstellen des Arbeitsmarktservice, der Österreichische Integrationsfonds sowie die Träger der Sozialversicherung, die rechtmäßig über Daten verfügen, sind ermächtigt und auf Anfrage verpflichtet, diese Daten dem Bundesamt zu übermitteln, sofern dieses die Daten zur Durchführung einer Maßnahme oder eines Verfahrens vor dem Bundesamt benötigt. Dies gilt auch für die Übermittlung von den in § 27 Abs. 1 Z 1 bis 6 und Z 19 genannten Datenarten an den Österreichischen Integrationsfonds, sofern dieser sie für die Durchführung von Maßnahmen der Integrationshilfe (§ 68 AsylG 2005) benötigt. Eine Verweigerung der Auskunft ist nicht zulässig. Die Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des konkreten Zwecks nicht mehr benötigt werden.
 (5) Im Fall von Strafverfahren wegen vorsätzlich begangener Straftaten sowie Auslieferungs- und Übergabeverfahren gegen Fremde hat zum frühestmöglichen Zeitpunkt die Staatsanwaltschaft über die Verhängung und die Aufhebung der Untersuchungs-, Auslieferungs- oder Übergabehaft, die Einbringung der Anklage, den Rücktritt von der Verfolgung und die Einstellung des Strafverfahrens, das Strafgericht über die rechtskräftige Entscheidung im Straf-, Auslieferungs- oder Übergabeverfahren unter Anschluss einer Urteilsausfertigung und die Justizanstalt über den Antritt und das Ende einer Freiheitsstrafe das Bundesamt zu verständigen. Nach Maßgabe der technischen Möglichkeiten hat diese Mitteilung durch elektronische Übermittlung dieser Daten an das Bundesamt zu erfolgen (§ 15b Abs. 1 StVG). Dem Bundesamt obliegt die Weiterleitung der Information an eine allenfalls zuständige weitere Instanz.
 (6) Die Staatsbürgerschaftsbehörden haben dem Bundesamt die Verleihung der Staatsbürgerschaft an einen Fremden mitzuteilen.
 (7) Die Personenstandsbehörden haben Anträge auf Eheschließung oder auf Begründung einer eingetragenen Partnerschaft von Drittstaatsangehörigen, die nicht begünstigte Drittstaatsangehörige sind, dem Bundesamt mitzuteilen.
