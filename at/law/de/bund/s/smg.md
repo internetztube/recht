@@ -424,7 +424,7 @@ die diesen Behandelten betreffenden Daten aus dem bundesweiten Substitutionsregi
 § 26a. Der Bundesminister oder die Bundesministerin für Gesundheit hat für die Bereitstellung einer nationalen Kontaktstelle im Informationsnetz der Europäischen Beobachtungsstelle für Drogen und Drogensucht sowie für die hinsichtlich der Gesundheit der Bevölkerung erforderliche Information auf dem Gebiet der Suchtprävention einschließlich der Information über die Beratungs- und Betreuungseinrichtungen Sorge zu tragen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40093183","since":"2008-01-01","amended_by":"BGBl. I Nr. 110/2007"} -->
+<!-- {"label":"§ 27","id":"NOR40180743","since":"2016-06-01","amended_by":"BGBl. I Nr. 23/2016"} -->
 
 **5. Hauptstück**
 **Strafrechtliche Bestimmungen und Verfahrensvorschriften**
@@ -436,7 +436,8 @@ die diesen Behandelten betreffenden Daten aus dem bundesweiten Substitutionsregi
 - 3. psilocin-, psilotin- oder psilocybinhältige Pilze einem anderen anbietet, überlässt, verschafft oder zum Zweck des Suchtgiftmissbrauchs anbaut,
 ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) Wer jedoch die Straftat ausschließlich zum persönlichen Gebrauch begeht, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(3) Mit Freiheitsstrafe bis zu drei Jahren ist zu bestrafen, wer eine Straftat nach Abs. 1 Z 1 oder 2 gewerbsmäßig begeht.
+(2a) Mit Freiheitsstrafe bis zu zwei Jahren ist zu bestrafen, wer vorschriftswidrig in einem öffentlichen Verkehrsmittel, in einer dem öffentlichen Verkehr dienenden Anlage, auf einer öffentlichen Verkehrsfläche, in einem öffentlichen Gebäude oder sonst an einem allgemein zugänglichen Ort öffentlich oder unter Umständen, unter denen sein Verhalten geeignet ist, durch unmittelbare Wahrnehmung berechtigtes Ärgernis zu erregen, Suchtgift einem anderen gegen Entgelt anbietet, überlässt oder verschafft.
+(3) Mit Freiheitsstrafe bis zu drei Jahren ist zu bestrafen, wer eine Straftat nach Abs. 1 Z 1, Z 2 oder Abs. 2a gewerbsmäßig begeht.
 (4) Mit Freiheitsstrafe bis zu drei Jahren ist zu bestrafen, wer
 - 1. durch eine Straftat nach Abs. 1 Z 1 oder 2 einem Minderjährigen den Gebrauch von Suchtgift ermöglicht und selbst volljährig und mehr als zwei Jahre älter als der Minderjährige ist oder
 - 2. eine solche Straftat als Mitglied einer kriminellen Vereinigung begeht.
@@ -536,7 +537,7 @@ enthalten, sofern es sich nicht um eine die Grenzmenge (§ 31b) übersteigende M
 (2) Über Suchtmittel und in § 27 Abs. 1 Z 2 und 3 genannte Pflanzen und Pilze, die sichergestellt wurden und nicht für Beweiszwecke benötigt werden, kann die Staatsanwaltschaft nach Durchführung des in § 445a Abs. 1 der Strafprozessordnung, BGBl. 631/1975, vorgesehenen Verfahrens die Einziehung anordnen. Verlangt der Beschuldigte oder ein Haftungsbeteiligter die Entscheidung des Gerichts, so hat der Ankläger einen selbständigen Antrag auf Einziehung zu stellen, über den der Einzelrichter des Landesgerichts im Ermittlungsverfahren mit Beschluss zu entscheiden hat.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40176843","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 35","id":"NOR40180744","since":"2016-06-01","amended_by":"BGBl. I Nr. 23/2016"} -->
 
 **Vorläufiger Rücktritt von der Verfolgung durch die Staatsanwaltschaft**
 § 35. (1) Die Staatsanwaltschaft hat unter den in den Abs. 3 bis 7 genannten Voraussetzungen und Bedingungen von der Verfolgung einer Straftat nach den §§ 27 Abs. 1 oder 2 oder 30, die ausschließlich für den eigenen persönlichen Gebrauch oder den persönlichen Gebrauch eines anderen begangen worden ist, ohne dass der Beschuldigte daraus einen Vorteil gezogen hat, unter Bestimmung einer Probezeit von einem Jahr bis zu zwei Jahren vorläufig zurückzutreten.
@@ -556,7 +557,7 @@ Eine Stellungnahme ist jedoch einzuholen, wenn gegen den Beschuldigten innerhalb
 (6) Bedarf der Beschuldigte einer gesundheitsbezogenen Maßnahme gemäß § 11 Abs. 2, so hat die Staatsanwaltschaft den vorläufigen Rücktritt von der Verfolgung davon abhängig zu machen, dass sich der Beschuldigte – hat er einen gesetzlichen Vertreter, mit dessen Zustimmung – bereit erklärt, sich einer solchen Maßnahme, gegebenenfalls einschließlich einer bis zu sechs Monate dauernden stationären Aufnahme, zu unterziehen. Ist eine solche Maßnahme trotz der Bereitschaft des Beschuldigten, sich dieser zu unterziehen, nicht zweckmäßig, nach den Umständen nicht möglich oder nicht zumutbar oder offenbar aussichtslos, so hat die Staatsanwaltschaft, soweit dies möglich und zweckmäßig ist, den vorläufigen Rücktritt davon abhängig zu machen, dass sich der Beschuldigte – hat er einen gesetzlichen Vertreter, mit dessen Zustimmung – bereit erklärt, während der Probezeit bestimmte Pflichten zu erfüllen, die als Weisungen (§ 51 StGB) erteilt werden könnten.
 (7) Der vorläufige Rücktritt von der Verfolgung kann, wenn dies zweckmäßig ist, auch davon abhängig gemacht werden, dass sich der Beschuldigte – hat er einen gesetzlichen Vertreter, mit dessen Zustimmung – bereit erklärt, sich durch einen Bewährungshelfer betreuen zu lassen.
 (8) Die Staatsanwaltschaft hat dem Beschuldigten mitzuteilen, dass die Durchführung eines Strafverfahrens gegen ihn unter den festgesetzten Bedingungen für eine Probezeit von einem Jahr bis zu zwei Jahren vorläufig unterbleibe, und ihn in sinngemäßer Anwendung des § 207 StPO zu belehren. Vom Rücktritt von der Verfolgung ist der Beschuldigte und, wenn die Bezirksverwaltungsbehörde gemäß § 14 Abs. 1 Strafanzeige oder eine Stellungnahme erstattet hat, auch diese unverzüglich zu verständigen. Die Verständigung über den vorläufigen Rücktritt von der Verfolgung ist dem Beschuldigten zu eigenen Handen zuzustellen. Der Lauf der Probezeit beginnt mit der Zustellung der Verständigung. Die Probezeit wird in die Verjährungsfrist nicht eingerechnet. Im Übrigen sind die §§ 208 Abs. 3, 209 und 388 StPO sinngemäß anzuwenden.
-(9) Im Fall eines Abtretungsberichts (§ 13 Abs. 2b) hat die Staatsanwaltschaft, sofern sie nicht noch eine weitere Klärung des Sachverhalts für erforderlich hält, von der Verfolgung unmittelbar vorläufig zurückzutreten. Dies ist dem Beschuldigten unter Hinweis auf die Fortsetzungsgründe (§ 38 Abs. 1a) mitzuteilen; die Mitteilung ist zu eigenen Handen zuzustellen.
+(9) Im Fall eines Abtretungsberichts (§ 13 Abs. 2b) hat die Staatsanwaltschaft, sofern sie nicht noch eine weitere Klärung des Sachverhalts für erforderlich hält, von der Verfolgung unmittelbar vorläufig zurückzutreten. Dies ist dem Beschuldigten unter Hinweis auf die Fortsetzungsgründe (§ 38 Abs. 1a) mitzuteilen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40093195","since":"2008-01-01","amended_by":"BGBl. I Nr. 110/2007"} -->
