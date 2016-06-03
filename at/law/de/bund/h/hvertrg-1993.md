@@ -250,10 +250,11 @@ language_status: "official"
 (4) Abweichend von den §§ 14 und 15 hat die Abrechnung der Provisionsansprüche durch den Versicherer längstens einen Monat nach der Entstehung des Provisionsanspruchs zu erfolgen. Die Fälligkeit tritt an dem Tag ein, an dem die Abrechnung erfolgt oder spätestens zu erfolgen hat.
 
 ## § 26c
-<!-- {"label":"§ 26c","id":"NOR40119938","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 26c","id":"NOR40180737","since":"2016-06-03","amended_by":"BGBl. I Nr. 29/2016"} -->
 
 **Folge- und Betreuungsprovision**
 § 26c. (1) Auch nach Beendigung des Vertragsverhältnisses mit dem Unternehmer gebühren dem Versicherungsvertreter die vereinbarten Provisionen aus den von ihm vermittelten oder wesentlich erweiterten Versicherungsverträgen (Folgeprovisionen), wenn und soweit der Versicherungsnehmer die geschuldete Prämie weiter zahlt oder weiter hätte zahlen müssen, hätte der Versicherer seine Verpflichtung erfüllt.
+(1a) Der Versicherungsvertreter erhält bei ordentlicher Kündigung des Agenturvertrages zumindest 50 % der Folgeprovision.
 (2) Ist der Versicherungsvertreter nach einer mit dem Unternehmer getroffenen schriftlichen Vereinbarung zur Betreuung von Versicherungsnehmern verpflichtet und erhält er dafür eine Provision (Betreuungsprovision) oder ein entsprechendes sonstiges Entgelt, besteht kein Anspruch auf Fortzahlung dieser Provision oder dieses Entgelts nach Beendigung des Vertragsverhältnisses zwischen Versicherungsvertreter und Unternehmer.
 (3) Die Höhe der Betreuungsprovision oder des sonstigen Entgelts ist ebenfalls schriftlich zu vereinbaren. Besteht keine solche Vereinbarung und ist der Versicherungsvertreter nach Abs. 2 zur Betreuung des Versicherungsnehmers verpflichtet, gilt eine angemessene Betreuungsprovision oder ein angemessenes Entgelt als vereinbart.
 (4) Der Unternehmer ist berechtigt, den Anspruch auf Folgeprovision durch eine Abschlagszahlung abzugelten. Bei der Berechnung dieser Abschlagszahlung ist von der durchschnittlichen Restlaufzeit der Verträge auszugehen, wobei das außerordentliche Kündigungsrecht nach § 8 Abs. 3 VersVG und sonstige Auflösungsgründe des Versicherungsvertrags zu berücksichtigen sind.
@@ -265,11 +266,11 @@ language_status: "official"
 § 26d. Dem Versicherungsvertreter gebührt, wenn und soweit keine Ansprüche nach § 26c Abs. 1 bestehen, der Ausgleichsanspruch gemäß § 24 mit der Maßgabe, dass an die Stelle der Zuführung neuer Kunden oder der wesentlichen Erweiterung bestehender Geschäftsverbindungen die Vermittlung neuer Versicherungsverträge oder die wesentliche Erweiterung bestehender Verträge tritt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40078450","since":"2006-07-01","amended_by":"BGBl. I Nr. 103/2006"} -->
+<!-- {"label":"§ 27","id":"NOR40180738","since":"2016-06-03","amended_by":"BGBl. I Nr. 29/2016"} -->
 
 **Anwendbarkeit der Rechtsvorschriften**
 **Zwingende Vorschriften**
-§ 27. (1) Die Bestimmungen der §§ 9 Abs. 2 und 3, 12 Abs. 1, 14, 15, 16 Abs. 1 und 2, 21 Abs. 1 und 3, 23, 24, 26 Abs. 2, 26b Abs. 2 und 4 sowie 26d können im Voraus durch Vertrag zum Nachteil des Handelsvertreters beziehungsweise Versicherungsvertreters weder aufgehoben noch beschränkt werden.
+§ 27. (1) Die Bestimmungen der §§ 9 Abs. 2 und 3, 12 Abs. 1, 14, 15, 16 Abs. 1 und 2, 21 Abs. 1 und 3, 23, 24, 26 Abs. 2, 26b Abs. 2 und 4, § 26c Abs. 1a sowie 26d können im Voraus durch Vertrag zum Nachteil des Handelsvertreters beziehungsweise Versicherungsvertreters weder aufgehoben noch beschränkt werden.
 (2) Die Bestimmungen der §§ 4, 5 und 6 können im voraus durch Vertrag weder zum Nachteil des Handelsvertreters noch zum Nachteil des Unternehmers aufgehoben oder beschränkt werden.
 
 ## § 28
