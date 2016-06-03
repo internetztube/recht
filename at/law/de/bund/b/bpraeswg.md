@@ -340,7 +340,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,28 Euro)
 (2) (Verfassungsbestimmung) Mit der Vollziehung des § 24a Abs. 9 bis 15 ist die Bundesregierung betraut.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40177105","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
+<!-- {"label":"§ 28","id":"NOR40180736","since":"2016-06-03","amended_by":"BGBl. I Nr. 32/2016"} -->
 
 § 28. (1) Die §§ 3 Abs. 1 und 3, 5 Abs. 2, 5a, 7, 8 Abs. 3 bis 5, 9 Abs. 1 (Anm.: fehlt Abs. 3), 10, 10a, 11 Abs. 1 (Anm.: richtig Abs. 2) und 3 bis 8, 12 Abs. 3 bis 5, 13 Abs. 1 und 3, 14, 15, 16 Abs. 1, 5 und 6, 17 bis 19, 24 Abs. 1 und 27 sowie die Anlagen 1, 4, 5 und 6 (Anm.: fehlt Anlage 7) in der Fassung des Bundesgesetzes BGBl. I Nr. 159/1998 treten am 1. Jänner 1999 in Kraft.
 (2) Die §§ 7 Abs. 9, 11 Abs. 7 und 23 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
@@ -351,6 +351,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,28 Euro)
 (7) § 1 Abs. 1 und § 10 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2012 treten mit 1. April 2012 in Kraft.
 (8) § 5 Abs. 2 in der Fassung BGBl. I Nr. 115/2013 tritt mit 1. Jänner 2014 in Kraft.
 (9) Die §§ 5a Abs. 4 und 6, 7 Abs. 8, 10 Abs. 1, 3, 5, 6 und 7, 14 Abs. 3, 14a, 15 Abs. 2, 19 Abs. 2 und 28 Abs. 9 sowie die Anlagen 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2015 treten mit 1. Jänner 2016 in Kraft.
+(10) § 8 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2016 tritt mit 1. Jänner 2017 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40116325","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
