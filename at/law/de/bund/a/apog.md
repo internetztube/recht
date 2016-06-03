@@ -280,7 +280,7 @@ Der Betrieb einer öffentlichen Apotheke, welche nicht auf einem Realrechte beru
 Im Konzessionsbescheid ist als Standort der Apotheke eine Gemeinde, eine Ortschaft, ein Stadtbezirk oder ein Teil eines solchen Gebietes zu bestimmen. Bei Apotheken, welche schon früher betrieben worden sind, ist der bisherige Standort aufrecht zu erhalten. Die Konzession hat nur für den Standort Geltung.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40076132","since":"2006-03-29","amended_by":"BGBl. I Nr. 41/2006"} -->
+<!-- {"label":"§ 10","id":"NOR40180739","since":"2016-06-03","amended_by":"BGBl. I Nr. 30/2016"} -->
 
 **Sachliche Voraussetzungen der Konzessionserteilung**
 § 10. (1) Die Konzession für eine neu zu errichtende öffentliche Apotheke ist zu erteilen, wenn
@@ -298,6 +298,7 @@ Im Konzessionsbescheid ist als Standort der Apotheke eine Gemeinde, eine Ortscha
 (4) Zu versorgende Personen gemäß Abs. 2 Z 3 sind die ständigen Einwohner aus einem Umkreis von vier Straßenkilometern von der Betriebsstätte der bestehenden öffentlichen Apotheke, die auf Grund der örtlichen Verhältnisse aus dieser bestehenden öffentlichen Apotheke weiterhin zu versorgen sein werden.
 (5) Beträgt die Zahl der ständigen Einwohner im Sinne des Abs. 4 weniger als 5 500, so sind die auf Grund der Beschäftigung, der Inanspruchnahme von Einrichtungen und des Verkehrs in diesem Gebiet zu versorgenden Personen bei der Bedarfsfeststellung zu berücksichtigten.
 (6) Die Entfernung gemäß Abs. 2 Z 2 darf ausnahmsweise unterschritten werden, wenn es besondere örtliche Verhältnisse im Interesse einer ordnungsgemäßen Arzneimittelversorgung der Bevölkerung dringend gebieten.
+(6a) Die Zahl der von der Betriebsstätte einer oder mehrerer der umliegenden bestehenden öffentlichen Apotheken aus weiterhin zu versorgenden Personen gemäß Abs. 2 Z 3 ist zu unterschreiten, wenn es in ländlichen und abgelegenen Regionen auf Grund besonderer örtlicher Verhältnisse im Interesse einer ordnungsgemäßen Arzneimittelversorgung der Bevölkerung unter Berücksichtigung des Versorgungsangebots durch bestehende Apotheken einschließlich Filialapotheken und ärztlichen Hausapotheken dringend erforderlich ist.
 (7) Zur Frage des Bedarfes an einer neu zu errichtenden öffentlichen Apotheke ist ein Gutachten der Österreichischen Apothekerkammer einzuholen. Soweit gemäß § 29 Abs. 3 und 4 Ärzte betroffen sind, ist auch ein Gutachten der Österreichischen Ärztekammer einzuholen.
 (8) Als bestehende Apotheken im Sinne des Abs. 2 Z 2 und 3 gelten auch alle nach der Kundmachung BGBl. I Nr. 53/1998 rechtskräftig erteilten Konzessionen zur Errichtung einer öffentlichen Apotheke.
 
@@ -491,18 +492,18 @@ Der Partei obliegt es, die zur Anerkennung der Realeigenschaft einer Apotheke er
 § 27. Die Bewilligung zum Betrieb einer Filialapotheke ist von der Behörde zurückzunehmen, wenn in der Umgebung eine neue öffentliche Apotheke in Betrieb genommen wird und die Betriebsstätte der Filialapotheke von der Betriebsstätte der neuen öffentlichen Apotheke nicht mehr als eine Wegstrecke von vier Kilometern entfernt ist. Gegen den Bescheid ist ein ordentliches Rechtsmittel nicht zulässig.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40076135","since":"2006-03-29","amended_by":"BGBl. I Nr. 41/2006"} -->
+<!-- {"label":"§ 28","id":"NOR40180740","since":"2016-06-03","amended_by":"BGBl. I Nr. 30/2016"} -->
 
 **Zweiter Abschnitt.**
 **Hausapotheken der Ärzte und Tierärzte und pharmazeutische Notapparate.**
 **Funktion ärztlicher Hausapotheken**
 § 28. (1) Ärzten ist die Abgabe von Arzneimitteln nach Maßgabe der nachstehenden Bestimmungen gestattet.
 (2) Sind in einer Gemeinde weniger als zwei Vertragsstellen nach § 342 Abs. 1 ASVG von Ärzten für Allgemeinmedizin besetzt, oder hat in einer Gemeinde nur eine Vertragsgruppenpraxis, die versorgungswirksam höchstens eineinhalb besetzten Vertragsstellen nach § 10 Abs. 2 Z 1 entspricht, ihren Berufssitz, so erfolgt die Arzneimittelversorgung der Bevölkerung zur Sicherung der ärztlichen Versorgung in der Regel durch ärztliche Hausapotheken, sofern nicht Abs. 3 oder § 29 Abs. 1 Z 3 Anwendung findet.
-(3) Ist in einer Gemeinde gemäß Abs. 2 eine Konzession für eine öffentliche Apotheke rechtskräftig erteilt worden, so kann eine Bewilligung zur Haltung einer ärztlichen Hausapotheke gemäß § 29 nicht erteilt werden.
+(3) Ist in einer Gemeinde gemäß Abs. 2 eine Konzession für eine öffentliche Apotheke rechtskräftig erteilt worden, so kann eine Bewilligung zur Haltung einer ärztlichen Hausapotheke gemäß § 29 erteilt werden, wenn die Entfernung zwischen dem Berufssitz des hausapothekenführenden Arztes und der Betriebsstätte der nächstgelegenen öffentlichen Apotheke mehr als sechs Straßenkilometer beträgt.
 (4) Durch Abs. 2 werden bestehende öffentliche Apotheken sowie deren Übergang und Fortbetrieb im Sinne der §§ 15 und 46 nicht berührt.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40076137","since":"2006-03-29","amended_by":"BGBl. I Nr. 41/2006"} -->
+<!-- {"label":"§ 29","id":"NOR40180741","since":"2016-06-03","amended_by":"BGBl. I Nr. 30/2016"} -->
 
 **Bewilligung zur Haltung einer ärztlichen Hausapotheke.**
 § 29. (1) Die Bewilligung zur Haltung einer ärztlichen Hausapotheke ist einem Arzt für Allgemeinmedizin auf Antrag zu erteilen, wenn
@@ -510,6 +511,8 @@ Der Partei obliegt es, die zur Anerkennung der Realeigenschaft einer Apotheke er
 - 2. sich in der Gemeinde, in welcher der Arzt seinen Berufssitz hat, keine öffentliche Apotheke befindet, und
 - 3. der Berufssitz des Arztes von der Betriebsstätte der öffentlichen Apotheke mehr als sechs Straßenkilometer entfernt ist.
 In einem Zeitraum, während dessen ein Gesamtvertrag gemäß § 341 ASVG nicht besteht, findet Z 1 keine Anwendung.
+(1a) Die Bewilligung zur Haltung einer ärztlichen Hausapotheke ist auf Antrag dem Nachfolger eines Arztes für Allgemeinmedizin mit Hausapothekenbewilligung abweichend von Abs. 1 Z 2 oder 3 zu erteilen, wenn der Nachfolger in einem Vertragsverhältnis zu einem Träger der Krankenversicherung nach Abs. 1 Z 1 steht und die Entfernung zwischen dem Berufssitz des hausapothekenführenden Arztes und der Betriebsstätte der nächstgelegenen öffentlichen Apotheke mehr als vier Straßenkilometer beträgt.
+(1b) Entfällt die Entfernungsvoraussetzung gemäß § 28 Abs. 3 oder gemäß Abs. 1a auf Grund der Verlegung des Berufssitzes des hausapothekenführenden Arztes, so hat die Behörde die Bewilligung zur Haltung einer ärztlichen Hausapotheke von Amts wegen oder auf Antrag des betroffenen Konzessionsinhabers zurückzunehmen.
 (2) Verlegt ein Arzt für Allgemeinmedizin seinen Berufssitz in eine andere Gemeinde, so erlischt die für den vorherigen Berufssitz erteilte Bewilligung zur Haltung einer ärztlichen Hausapotheke.
 (3) Die Bewilligung zur Haltung einer ärztlichen Hausapotheke ist nach Maßgabe des Abs. 4 bei Neuerrichtung einer öffentlichen Apotheke zurückzunehmen, wenn
 - 1. die Wegstrecke zwischen dem Berufssitz des Arztes und der Betriebsstätte der neu errichteten öffentlichen Apotheke vier Straßenkilometer nicht überschreitet, und
@@ -827,7 +830,7 @@ in österreichisches Recht umgesetzt.
 Dieses Gesetz tritt mit dem Tage der Kundmachung in Wirksamkeit.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR40179707","since":"2016-02-27","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 68a","id":"NOR40180742","since":"2016-06-03","amended_by":"BGBl. I Nr. 30/2016"} -->
 
 § 68a. (1) § 2, § 3 Abs. 1 bis 6, § 3a Abs. 2 und 3, § 4, § 17b Abs. 2, § 20 Abs. 2, § 22 Abs. 2 und § 38 in der Fassung des Bundesgesetzes BGBl. Nr. 96/1993 treten mit Inkrafttreten des EWR-Abkommens *) für Österreich in Kraft. § 8 Abs. 2 und Abs. 5a sowie § 36 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2002 treten einen Monat nach dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 33/2002 folgenden Monatsersten in Kraft.
 § 36 Abs. 3 tritt zum gleichen Zeitpunkt außer Kraft.
@@ -838,6 +841,7 @@ Dieses Gesetz tritt mit dem Tage der Kundmachung in Wirksamkeit.
 (5) § 45, § 51 Abs. 3 und § 68a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 tritt mit 1. Jänner 2014 in Kraft.
 (6) Konzessionsinhaber, Pächter oder Leiter, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2014 eine öffentliche Apotheke leiten, haben den Nachweis einer Berufshaftpflichtversicherung nach § 4a Abs. 1 längstens bis 30. Juni 2014 zu erbringen.
 (7) § 3 Abs. 1 Z 1 und 2, Abs. 4, 6 und 7, § 3a Abs. 1a und 1b, § 3b Abs. 2, 2a, 3a und 3b, § 3c Abs. 2, 3, 4 Z 2, 5 bis 7, 7a bis 7d, 8, 8a, 9, 10a, und 14 bis 19, § 3d Abs. 1a, 3 und 5, § 3g und 3h samt Überschriften sowie § 67a Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2016 treten mit 18. Jänner 2016 in Kraft.
+(8) Als Nachfolger im Sinne des § 29 Abs. 1a gilt ein Arzt für Allgemeinmedizin, der die Planstelle eines Arztes für Allgemeinmedizin mit Hausapothekenbewilligung nach dem 30. April 2015 angetreten hat.
 ___________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
