@@ -56,20 +56,20 @@ Weitere Geschäftsbereiche können durch die Generalversammlung eingerichtet wer
 (4) Zur Sicherstellung der fachlichen Unabhängigkeit der Gesellschaft haben die Beschäftigten und die Mitglieder in den wissenschaftlichen Beiräten alle Beziehungen zu Interessenvertretungen, Auftraggebern/Auftraggeberinnen, insbesondere der pharmazeutischen Industrie und der Medizinprodukteindustrie einschließlich Art und Höhe allfälliger Zuwendungen offenzulegen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40161717","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 4","id":"NOR40180925","since":"2016-06-03","amended_by":"BGBl. I Nr. 31/2016"} -->
 
 **Aufgaben der Gesellschaft**
 § 4. (1) Dem Geschäftsbereich ÖBIG obliegen im Rahmen der Erarbeitung von Informationsgrundlagen, Methoden und Instrumenten betreffend überregionale oder bundesweite Planungs-, Steuerungs- und Evaluierungsmaßnahmen im Gesundheitswesen und der Zurverfügungstellung derselben an den Entscheidungsträger folgende Aufgaben:
-- 1. Vorbereitende Maßnahmen der Planung und der Erarbeitung von Orientierungshilfen auf dem Gebiet der strukturellen Gestaltung des österreichischen Gesundheits- und Sozialsystems (Gesundheitssystem- und strukturplanung) insbesondere zu Fragen der Organisation der ärztlichen einschließlich der spitalsmäßigen Versorgung und des Nahtstellenmanagements,
+- 1. Vorbereitende Maßnahmen der Planung und der Erarbeitung von Orientierungshilfen auf dem Gebiet der strukturellen Gestaltung des österreichischen Gesundheits- und Sozialsystems (Gesundheitssystem- und -strukturplanung) insbesondere zu Fragen der Organisation der ärztlichen einschließlich der spitalsmäßigen Versorgung und des Nahtstellenmanagements,
 - 2. Beobachtung, Analyse und Evaluierung von strukturverändernden Maßnahmen und Projekten sowie von Maßnahmen zur Kostendämpfung und Effizienzsteigerung im Gesundheitswesen einschließlich Berichtswesen und Dokumentation,
 - 3. Erstellung von Expertisen aus gesundheitsstrukturpolitischer Sicht für die Konzeption und Weiterentwicklung von leistungsorientierten Vergütungssystemen,
 - 4. Erarbeitung von Methoden zur Erfassung, Darstellung, Analyse und Auswertung von Daten, die für den Gesundheitszustand der Bevölkerung von Bedeutung sind,
 - 5. Konzeption und Koordination der Umsetzung von Vorsorgeprogrammen und Behandlungsmaßnahmen mit überregionaler Bedeutung gemäß Art. 28 der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens,
-- 6. Koordination und Abwicklung von Vorhaben im Bereich des Organ- und Stammzelltransplantationswesens, die Organvigilanz und das Berichtswesen im Bereich der Organtransplantation,
+- 6. Koordination und Abwicklung von Vorhaben im Bereich des Organ- und Stammzelltransplantationswesens, die Wahrnehmung der Funktion des österreichischen Stammzellregisters nach Maßgabe des § 4a, die Organvigilanz und das Berichtswesen im Bereich der Organtransplantation,
 - 7. Entwicklung von Grundlagen für die Weiterentwicklung von Gesundheitsberufen einschließlich Ausarbeitung von Curricula,
 - 8. Führung des IVF-Registers gemäß § 7 des Bundesgesetzes, mit dem ein Fonds zur Finanzierung der In-vitro-Fertilisation eingerichtet wird (IVF-Fonds-Gesetz), BGBl. I Nr. 180/1999 idF BGBl. I Nr. 3/2010, des Widerspruchsregisters gemäß § 6 des Organtransplantationsgesetzes, BGBl. I Nr. 108/2012, und weiterer Register auf dem Gebiet des Gesundheitswesens nach Maßgabe besonderer gesetzlicher Bestimmungen,
 - 9. Führung von Verzeichnissen der zur Ausübung nichtärztlicher Gesundheitsberufe Berechtigten nach Maßgabe besonderer gesetzlicher Bestimmungen,
-- 10. Durchführung internationaler Arzneimittelpreisvergleiche und analysen als Unterstützung der Preiskommission bei der Ermittlung des EU-Durchschnittspreises gemäß § 351c Abs. 6 Allgemeines Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, und
+- 10. Durchführung internationaler Arzneimittelpreisvergleiche und -analysen als Unterstützung der Preiskommission bei der Ermittlung des EU-Durchschnittspreises gemäß § 351c Abs. 6 Allgemeines Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, und
 - 11. Führung der Vergiftungsinformationszentrale.
 (2) Dem Geschäftsbereich BIQG obliegen unter Bedachtnahme auf die Bundeseinheitlichkeit im Rahmen der bundesländer-, sektoren- und berufsübergreifenden Entwicklung, Umsetzung und regelmäßigen Evaluation eines Qualitätssystems basierend auf den Prinzipien der Patientenorientierung/Patientinnenorientierung, Transparenz, Effektivität und Effizienz, folgende Aufgaben:
 - 1. Erstellung von allgemeinen Vorgaben und Grundsätzen
@@ -96,6 +96,23 @@ Weitere Geschäftsbereiche können durch die Generalversammlung eingerichtet wer
 (5) Die Gesellschaft darf Leistungen gemäß Abs. 1, 2 und 4 ausschließlich dem Gesellschafter erbringen. Der Gesellschafter ist verpflichtet, Leistungen gemäß Abs. 1 und 2 nur von der Gesellschaft zu beziehen. Der Gesellschafter ist jedoch berechtigt, Leistungen gemäß Abs. 1 und 2 an Dritte zu vergeben, wenn
 - 1. der betreffende Auftrag nicht im Arbeitsprogramm enthalten ist und
 - 2. die Gesellschaft schriftlich erklärt, dass sie mangels Verfügbarkeit der notwendigen Ressourcen nicht in der Lage ist, die Leistungen entsprechend den inhaltlichen und zeitlichen Anforderungen des Gesellschafters zu erbringen.
+
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40180929","since":"2016-06-03","amended_by":"BGBl. I Nr. 31/2016"} -->
+
+**Österreichisches Stammzellregister**
+§ 4a. (1) Als Österreichisches Stammzellregister hat die Gesellschaft insbesondere
+- 1. als zentrale Ansprechpartnerin für internationale und nationale Suchen für von österreichischen Stammzelltransplantationszentren angemeldete Patientinnen und Patienten mittels geeigneter informationstechnologischer Hilfsmittel national und international passende Spenderinnen oder Spender zu suchen,
+- 2. als zentrale Ansprechpartnerin für alle internationalen und nationalen Anfragen für österreichische Spenderinnen und Spender zu fungieren und die Koordination der Spender- und Entnahmeeinrichtung in Österreich zu übernehmen. Dies umfasst auch die Koordination dieser Anfragen und einer nachfolgenden Stammzellentnahme in enger Kooperation mit dem zuständigen Spenderzentrum, der Entnahmeeinrichtung und dem anfragenden Register oder Transplantationszentrum,
+- 3. indirekt personenbezogene Gewebedaten der Blutbanken, blutgruppenserologischen Institute und der Spenderzentren hinsichtlich potentieller Spenderinnen und Spender sowie Daten gemäß Abs. 4 Z 1 von zur Suche angemeldeten Patientinnen und Patienten entgegenzunehmen,
+- 4. Spenderdaten mittels geeigneter informationstechnologischer Hilfsmittel zu dokumentieren, am aktuellen Stand und verfügbar zu halten sowie
+- 5. die „Richtlinien zur Transplantation von Stammzellen“ in der jeweils gültigen Fassung als Grundlage für die nationale und internationale Kooperation einzuhalten.
+(2) Die Gesellschaft hat sicherzustellen, dass die für das Österreichische Stammzellregister erforderliche ärztliche Expertise zur Verfügung steht.
+(3) Für das Österreichische Stammzellregister hat die Gesellschaft einen eigenen abgegrenzten Verrechnungskreis vorzusehen.
+(4) Die Gesellschaft ist berechtigt, zur Erfüllung der Aufgaben gemäß Abs. 1 folgende Datenarten zu verarbeiten und zu übermitteln:
+- 1. direkt personenbezogene Daten der zur Suche angemeldeten Patientinnen und Patienten (Name, Geburtsdatum, Geschlecht, Sozialversicherungsnummer und Typisierungsmerkmale),
+- 2. indirekt personenbezogene Daten der potenziellen Spenderinnen und Spender (Laufnummer, Geburtsdatum, Geschlecht und Typisierungsmerkmale) und
+- 3. direkt personenbezogene Daten der Spenderinnen und Spender ausschließlich zum Abschluss einer einheitlichen Spenderversicherung.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40150336","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
@@ -195,7 +212,7 @@ Weitere Geschäftsbereiche können durch die Generalversammlung eingerichtet wer
 (4) Die Ausgestaltung der Beiräte ist in der Geschäftsordnung festzulegen. Über die Ausgestaltung des Beirats gemäß Abs. 3 entscheidet das Kuratorium.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40150337","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
+<!-- {"label":"§ 14","id":"NOR40180926","since":"2016-06-03","amended_by":"BGBl. I Nr. 31/2016"} -->
 
 **Unternehmenskonzept, Planungs- und Berichtssystem, Arbeitsprogramm**
 § 14. (1) Die Gesellschaft ist nach kaufmännischen Grundsätzen, insbesondere jenen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit, zu führen. Der/Die Geschäftsführer/Geschäftsführerin hat innerhalb von drei Monaten ab Bestellung ein Unternehmenskonzept auszuarbeiten und der Generalversammlung zur Genehmigung vorzulegen. Jede Änderung bedarf der Genehmigung der Generalversammlung.
@@ -205,7 +222,7 @@ Weitere Geschäftsbereiche können durch die Generalversammlung eingerichtet wer
 - 3. eine Bewertung der Zielsetzungen, Maßnahmen und deren Zielerreichung ermöglicht und
 - 4. den Vorgaben der Generalversammlung entspricht.
 (3) Die einzelnen Geschäftsbereiche der Gesellschaft sind in getrennten Rechnungskreisen darzustellen. Leistungen der Gesellschaft an die Tochtergesellschaften sind in einem gesonderten Rechnungskreis zu erfassen und in den Berichten gemäß Abs. 2 auszuweisen.
-(4) Die Gesellschaft hat auf der Grundlage des Unternehmenskonzepts bis spätestens 15. Oktober jeden Jahres ein Arbeitsprogramm für das folgende Kalenderjahr zu erstellen und der Generalversammlung zur Genehmigung vorzulegen. Das Arbeitsprogramm hat auch das nach Geschäftsbereichen gegliederte Budget mit Investitions-, Personal- und Finanzplan zu umfassen.
+(4) Die Gesellschaft hat auf der Grundlage des Unternehmenskonzepts bis spätestens 31. Dezember jeden Jahres ein Arbeitsprogramm für das folgende Kalenderjahr zu erstellen und der Generalversammlung zur Genehmigung vorzulegen. Das Arbeitsprogramm hat auch das nach Geschäftsbereichen gegliederte Budget mit Investitions-, Personal- und Finanzplan zu umfassen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40080802","since":"2006-08-01"} -->
@@ -250,7 +267,7 @@ im Zusammenhang mit bestimmten Indikationen oder Behandlungsmethoden Qualitätsr
 (13) Wird der Datenbankserver aus dem Bereich der Gesundheit Österreich GmbH entfernt, hat der Geschäftsführer der Gesundheit Österreich GmbH sicherzustellen, dass eine unberechtigte Verwendung ausgeschlossen ist.
 
 ## § 15b
-<!-- {"label":"§ 15b","id":"NOR40161718","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 15b","id":"NOR40180927","since":"2016-06-03","amended_by":"BGBl. I Nr. 31/2016"} -->
 
 **Nationale Kontaktstelle für die grenzüberschreitende Gesundheitsversorgung**
 § 15b. (1) Die Gesundheit Österreich GmbH nimmt die Aufgaben der nationalen Kontaktstelle (§ 4 Abs. 2 Z 7) über das öffentliche Gesundheitsportal wahr.
@@ -259,12 +276,31 @@ im Zusammenhang mit bestimmten Indikationen oder Behandlungsmethoden Qualitätsr
 - 2. geltende Qualitätsstandards und Sicherheitsbestimmungen sowie Informationen darüber, welche Gesundheitsdienstleisterinnen/Gesundheitsdienstleister diesen Standards unterliegen sowie Informationen über die Zugänglichkeit von Krankenanstalten für Personen mit Behinderungen,
 - 3. Patientinnen-/Patientenrechte einschließlich der Möglichkeit ihrer Durchsetzung,
 - 4. Rechte und Ansprüche der Versicherten bei Inanspruchnahme grenzüberschreitender Leistungen in anderen Mitgliedstaaten des EWR,
-- 5. die Anforderungen an Verschreibungen, die in einem anderen Mitgliedstaat eingelöst werden sollen, sowie über
-- 6. Kontaktstellen in anderen Mitgliedstaaten
+- 5. die Anforderungen an Verschreibungen, die in einem anderen Mitgliedstaat eingelöst werden sollen,
+- 6. Kontaktstellen in anderen Mitgliedstaaten sowie über
+- 7. die Unterschiede zwischen den Rechten der Patientinnen und Patienten im Rahmen der Richtlinie 2011/24/EU und den Rechten aufgrund der Verordnung (EG) Nr. 883/2004
 zur Verfügung. Auf Anfrage werden – soweit öffentlich zugänglich – auch Informationen über die Berechtigung einer konkreten Dienstleisterin/eines konkreten Dienstleisters zur Erbringung von Leistungen sowie Informationen über Tätigkeitsbeschränkungen zur Verfügung gestellt. Die Informationen müssen leicht zugänglich sein und, soweit erforderlich, auf elektronischem Weg und in barrierefreien Formaten zur Verfügung stehen.
 (3) Der Kontaktstelle obliegt die Kooperation mit den Kontaktstellen der anderen Mitgliedstaaten des EWR und mit der Europäischen Kommission.
 (4) Unbeschadet sonstiger Auskunftsverpflichtungen haben das Bundesministerium für Gesundheit, das Bundesministerium für Arbeit, Soziales und Konsumentenschutz, die Sozialversicherungsträger, die gesetzlichen Berufsvertretungen der Gesundheitsdienstleisterinnen/Gesundheitsdienstleister und der In-vitro-Fertilisationsfonds der Kontaktstelle die bei ihnen verfügbaren und für die Aufgabenerfüllung der Kontaktstelle erforderlichen Informationen genereller Art zur Verfügung zu stellen. Ebenso hat die Kontaktstelle jene Daten genereller Art entgegenzunehmen, die ihr aus dem Bereich der Länder (z. B. bezüglich Krankenfürsorge und Patientenanwaltschaften) zur Verfügung gestellt werden.
 (5) Die Durchführung der angeführten Dienste obliegt der Gesellschaft als Trägerin von Privatrechten. Die Gesellschaft übernimmt keine Haftung für die Vollständigkeit oder dauernde Verfügbarkeit der Inhalte.
+
+## § 15c
+<!-- {"label":"§ 15c","id":"NOR40180930","since":"2016-06-03","amended_by":"BGBl. I Nr. 31/2016"} -->
+
+**Mitwirkung bei der Evaluierung und Qualitätssicherung des Österreichischen Brustkrebs-Früherkennungsprogrammes**
+§ 15c. (1) Die Gesellschaft ist berechtigt, im Rahmen der Mitwirkung an der Evaluierung und Qualitätssicherung des Österreichischen Brustkrebs-Früherkennungsprogrammes folgende Datenarten zu verarbeiten und zu übermitteln:
+- 1. Patientinnenidentifikation (Geburtsjahr, Wohnbundesland und politischer Bezirk, verschlüsselte Patientinnen-Identifikation und pseudonymisierte Sozialversicherungsnummer),
+- 2. Daten über die behandelnde Gesundheitseinrichtung, insbesondere zu deren Identifikation (Bundesland, verschlüsselte Vertragspartnernummer und Ordinationsnummer, verschlüsselter Standort, verschlüsselte ÖÄK-Arztnummer der leistenden Ärztinnen und Ärzte) sowie Strukturinformationen,
+- 3. leistungszuständiger Sozialversicherungsträger,
+- 4. medizinische Daten zur Ergebnismessung (Outcome),
+- 5. technische, klinische, organisatorische, zeitliche und ereignisbezogene Daten zur Früherkennung und
+- 6. verschlüsseltes bereichsspezifisches Personenkennzeichen AS.
+(2) Die Bundesministerin/Der Bundesminister für Gesundheit hat durch Verordnung die notwendigen spezifischen Datensätze, die konkreten Verarbeitungszwecke und die dem jeweiligen Verarbeitungszweck entsprechenden Zugriffsberechtigungen festzulegen.
+(3) Die Träger von Krankenanstalten und in Betracht kommende Angehörige gesetzlich geregelter Gesundheitsberufe sind ermächtigt, der Gesundheit Österreich GmbH die Daten gemäß Abs. 1 für Zwecke der Evaluierung und Qualitätssicherung des Österreichischen Brustkrebs-Früherkennungsprogrammes verschlüsselt über das e-card System im Wege der beim Hauptverband der österreichischen Sozialversicherungsträger eingerichteten Pseudonymisierungsstelle (gemäß § 31 Abs. 4 Z 10 ASVG) zur Verfügung zu stellen. Dies gilt auch für Daten, die seit Beginn des Betriebes des Österreichischen Brustkrebs-Früherkennungsprogrammes mit 1. Jänner 2014 dokumentiert worden sind.
+(4) Die beim Hauptverband der österreichischen Sozialversicherungsträger eingerichtete Pseudonymisierungsstelle hat die Sozialversicherungsnummer unumkehrbar zu pseudonymisieren sowie diese, die übrigen Daten und das verschlüsselte bereichsspezifische Personenkennzeichen AS der Gesundheit Österreich GmbH zur Verfügung zu stellen. Darüber hinaus dürfen weder der Hauptverband der österreichischen Sozialversicherungsträger noch die bei ihm eingerichtete Pseudonymisierungsstelle diese Daten speichern oder verwenden.
+(5) Die Gesundheit Österreich GmbH hat den indirekten Personenbezug zu löschen, sofern er für den Zweck nach Abs. 1 nicht mehr erforderlich ist, spätestens jedoch nach einem Zeitraum von 15 Jahren. Die Gesundheit Österreich GmbH ist berechtigt, zum Zweck der Evaluierung und Qualitätssicherung des Österreichischen Brustkrebs-Früherkennungsprogrammes bei der Bundesanstalt „Statistik Österreich“ mit dem bereichsspezifischen Personenkennzeichen AS pseudnonymisierte Daten zum Todeszeitpunkt und zur Todesursache sowie über die ICD 10 Codierung bei Krebserkrankten und Informationen zum Tumorstadium anzufordern, deren Daten sie verarbeitet. Die Übermittlung dieser Informationen durch die Bundesanstalt „Statistik Österreich“ ist nur dann zulässig, wenn die dafür erforderlichen Statistiken einen Abgleichen mit dem bereichsspezifischen Personenkennzeichen AS ermöglichen.
+(6) Zum Zweck der medizinischen Evaluierung (Erstellung von Feedbackberichten) ist die Gesundheit Österreich GmbH ermächtigt, der in der Sozialversicherung eingerichteten bundesweiten Koordinierungsstelle des Österreichischen Brustkrebs-Früherkennungsprogrammes Daten gemäß Abs. 1 Z 1 bis Z 5 zur Verfügung zu stellen.
+(7) Die Bestimmungen des § 15a Abs. 7 bis 9 und 11 bis 13 sind anzuwenden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40080803","since":"2006-08-01"} -->
@@ -337,12 +373,13 @@ zu weiteren Geschäftsführern/Geschäftsführerinnen der Gesellschaft zu bestel
 § 24. Der Eintritt der Gesellschaft in bestehende Hauptmietrechte, die im Wege der Gesamtrechtsnachfolge auf die Gesellschaft übergehen, lösen die Rechtsfolgen nach § 12a Mietrechtsgesetz (MRG), BGBl. Nr. 520/1981, keinesfalls aus.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40080812","since":"2006-08-01"} -->
+<!-- {"label":"§ 25","id":"NOR40180928","since":"2016-06-03","amended_by":"BGBl. I Nr. 31/2016"} -->
 
 **3. Abschnitt**
 **In-Kraft-Treten und Vollzugsbestimmungen**
 **In-Kraft-Treten**
-§ 25. Dieses Bundesgesetz tritt mit dem auf seine Kundmachung folgenden Tag in Kraft.
+§ 25. (1) Dieses Bundesgesetz tritt mit dem auf seine Kundmachung folgenden Tag in Kraft.
+(2) Die §§ 4 Abs. 1 Z 6, 4a, 14 Abs. 4, 15b Abs. 2, und 15c in der Fassung des BGBl. I Nr. 31/2016 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40080813","since":"2006-08-01"} -->
