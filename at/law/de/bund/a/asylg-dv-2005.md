@@ -23,13 +23,14 @@ language_status: "official"
 (Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 492/2013)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40160337","since":"2014-01-01","amended_by":"BGBl. II Nr. 492/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40181555","since":"2016-06-04","amended_by":"BGBl. II Nr. 133/2016"} -->
 
 **Verfahrenskarte, Aufenthaltsberechtigungskarte und Karte für subsidiär Schutzberechtigte**
 § 2. (1) Verfahrenskarten werden als Karten auf Kunststoffbasis nach den Mustern der Anlage B ausgestellt. Die Verfahrenskarten enthalten neben den in § 50 AsylG 2005 bezeichneten Daten eine Kartennummer, die Staatsangehörigkeit sowie die Unterschrift des jeweiligen Inhabers. Ist der Inhaber nur örtlich beschränkt geduldet, ist das Gebiet, in dem er geduldet ist, auf der Karte zu vermerken.
 (2) Aufenthaltsberechtigungskarten werden als Karten auf Kunststoffbasis nach dem Muster der Anlage C ausgestellt. Die Aufenthaltsberechtigungskarten enthalten neben den in § 51 AsylG 2005 bezeichneten Daten eine Kartennummer.
-(3) Karten für subsidiär Schutzberechtigte werden als Karten auf Kunststoffbasis nach dem Muster der Anlage D ausgestellt. Die Karten für subsidiär Schutzberechtigte enthalten neben den in § 52 AsylG 2005 bezeichneten Daten eine Kartennummer. Darüber hinaus ist auf der Karte das Datum einzutragen, an dem die Aufenthaltsberechtigung des Karteninhabers nach § 8 Abs. 4 AsylG 2005 endet.
-(4) Die Karten gemäß Abs. 1 bis 3 sind 86 x 54 mm groß. Auf der Vorderseite der Karten gemäß Abs. 1 bis 3 ist eine Kartennummer, die sich aus der Aktenzahl des Verfahrens (IFA-Zahl) und einer die jeweilige Karte individualisierenden Zahl zusammensetzt, anzubringen.
+(3) Karten für subsidiär Schutzberechtigte werden als Karten auf Kunststoffbasis nach dem Muster der Anlage D ausgestellt. Die Karten für subsidiär Schutzberechtigte enthalten neben den in § 52 AsylG 2005 bezeichneten Daten eine Kartennummer.
+(3a) Karten für Asylberechtigte werden als Karten auf Kunststoffbasis nach dem Muster der Anlage G ausgestellt. Die Karten für Asylberechtigte enthalten neben den in § 51a AsylG 2005 bezeichneten Daten eine Kartennummer.
+(4) Die Karten gemäß Abs. 1 bis 3a sind 86 x 54 mm groß. Auf der Vorderseite der Karten gemäß Abs. 1 bis 3a ist eine Kartennummer, die sich aus der Aktenzahl des Verfahrens (IFA-Zahl) und einer die jeweilige Karte individualisierenden Zahl zusammensetzt, anzubringen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40160338","since":"2014-01-01","amended_by":"BGBl. II Nr. 492/2013"} -->
@@ -123,7 +124,7 @@ language_status: "official"
 (2) Aufenthaltstitel gemäß § 3 Abs. 1 können im Zeitraum vom 1. Jänner 2014 bis zum Ablauf des 31. Dezember 2014 auch nach dem Muster der Anlage G ausgestellt werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40172705","since":"2015-07-17","amended_by":"BGBl. II Nr. 202/2015"} -->
+<!-- {"label":"§ 12","id":"NOR40181556","since":"2016-06-04","amended_by":"BGBl. II Nr. 133/2016"} -->
 
 **In-Kraft-Treten**
 § 12. (1) Diese Verordnung tritt mit 1. Jänner 2006 in Kraft.
@@ -132,9 +133,10 @@ language_status: "official"
 (4) § 2 Abs. 1 sowie die Anlage B in der Fassung der Verordnung der Bundesministerin für Inneres, BGBl. II Nr. 183/2011, treten mit 1. Juli 2011 in Kraft.
 (5) Die Überschrift des 1. Abschnittes, die §§ 1 Abs. 3 und 2, die Überschrift des 2. Abschnittes, die §§ 3 bis 9 samt Überschriften, die Überschrift des 3. Abschnittes, die §§ 10 bis 12 samt Überschriften und die Anlagen A bis G in der Fassung der Verordnung der Bundesministerin für Inneres, BGBl. II Nr. 492/2013, treten mit 1. Jänner 2014 in Kraft. Die Anlage G tritt mit Ablauf des 31. Dezember 2014 außer Kraft.
 (6) Die Anlage B in der Fassung der Verordnung der Bundesministerin für Inneres, BGBl. II Nr. 202/2015, tritt mit 20. Juli 2015 in Kraft.
+(7) Die Anlagen A, C, D und G in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 133/2016, treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40160350","since":"2014-01-01","amended_by":"BGBl. II Nr. 492/2013"} -->
+<!-- {"label":"Anl. 1","id":"NOR40181557","since":"2016-06-04","amended_by":"BGBl. II Nr. 133/2016"} -->
 
 **Anlage A**
 (Anm.: Anlage A ist als PDF dokumentiert.)
@@ -151,20 +153,20 @@ language_status: "official"
 /Dokumente/Bundesnormen/NOR40172709/hauptdokument.img2is.jpg
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40160374","since":"2014-01-01","amended_by":"BGBl. II Nr. 492/2013"} -->
+<!-- {"label":"Anl. 3","id":"NOR40181559","since":"2016-06-04"} -->
 
 **Anlage C**
 **Aufenthaltsberechtigungskarte**
 **Vorderseite und Rückseite**
-/Dokumente/Bundesnormen/NOR40160374/image001.png
+/Dokumente/Bundesnormen/NOR40181559/hauptdokument.img1is.png
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40160375","since":"2014-01-01","amended_by":"BGBl. II Nr. 492/2013"} -->
+<!-- {"label":"Anl. 4","id":"NOR40181560","since":"2016-06-04"} -->
 
 **Anlage D**
 **Karte für subsidiär Schutzberechtigte**
 **Vorderseite und Rückseite**
-/Dokumente/Bundesnormen/NOR40160375/image001.png
+/Dokumente/Bundesnormen/NOR40181560/hauptdokument.img1is.png
 
 ## Anl. 5
 <!-- {"label":"Anl. 5","id":"NOR40160376","since":"2014-01-01","amended_by":"BGBl. II Nr. 492/2013"} -->
@@ -177,3 +179,11 @@ language_status: "official"
 
 **Anlage F**
 /Dokumente/Bundesnormen/NOR40160377/image001.png
+
+## Anl. 7
+<!-- {"label":"Anl. 7","id":"NOR40181561","since":"2016-06-04"} -->
+
+**Anlage G**
+**Karte für Asylberechtige**
+**Vorderseite und Rückseite**
+/Dokumente/Bundesnormen/NOR40181561/hauptdokument.img1is.png
