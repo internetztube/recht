@@ -44,7 +44,7 @@ Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, §
 § 4. Mautschuldner sind der Kraftfahrzeuglenker und der Zulassungsbesitzer. Mehrere Mautschuldner haften zur ungeteilten Hand.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40152045","since":"2013-06-20","amended_by":"BGBl. I Nr. 99/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40180763","since":"2016-06-09","amended_by":"BGBl. I Nr. 38/2016"} -->
 
 **Allgemeine Ausnahmen von der Mautpflicht**
 § 5. (1) Von der Mautpflicht sind ausgenommen:
@@ -53,7 +53,7 @@ Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, §
 - 3. Fahrzeuge, die im Rahmen des Übereinkommens zwischen den Vertragsstaaten des Nordatlantikvertrages und den anderen an der Partnerschaft für den Frieden teilnehmenden Staaten über die Rechtsstellung ihrer Truppen („PfP-SOFA“, BGBl. III Nr. 136/1998) eingesetzt werden;
 - 4. Fahrzeuge, die in Durchführung von Maßnahmen der Friedenssicherung im Rahmen einer internationalen Organisation, der Organisation für Sicherheit und Zusammenarbeit in Europa oder der Europäischen Union auf Grund eines Beschlusses im Rahmen der gemeinsamen Außen- und Sicherheitspolitik eingesetzt werden.
 (2) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft kann für Fahrten im Rahmen von humanitären Hilfstransporten in Notstandsfällen Fahrzeuge von der Mautpflicht ausnehmen. Die Regelung erfolgt anlassbezogen in der Mautordnung.
-(3) Einnahmen, die der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft auf Grund einer Ausnahmeregelung gemäß Abs. 2 entgehen, sind ihr vom Bund zu ersetzen, wenn die Ausnahmeregelung länger als 30 Tage gilt.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 38/2016)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40091912","since":"2007-11-14","amended_by":"BGBl. I Nr. 82/2007"} -->
@@ -64,13 +64,13 @@ Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, §
 § 6. Die Benützung von Mautstrecken mit mehrspurigen Kraftfahrzeugen, deren höchstes zulässiges Gesamtgewicht mehr als 3,5 Tonnen beträgt, unterliegt der fahrleistungsabhängigen Maut. Mehrspurige Kraftfahrzeuge, die noch nie zum Verkehr zugelassen waren und ein Probefahrt- oder Überstellungskennzeichen führen, unterliegen der fahrleistungsabhängigen Maut, sofern ihr Eigengewicht mehr als 3,5 Tonnen beträgt. Sofern kein Nachweis des Eigengewichtes erbracht wird, gelten diese Fahrzeuge als solche mit einem Eigengewicht von mehr als 3,5 Tonnen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40152046","since":"2013-06-20","amended_by":"BGBl. I Nr. 99/2013"} -->
+<!-- {"label":"§ 7","id":"NOR40180764","since":"2016-06-09","amended_by":"BGBl. I Nr. 38/2016"} -->
 
 **Mautentrichtung**
 § 7. (1) Die Maut ist durch Einsatz zugelassener Geräte zur elektronischen Entrichtung der Maut im Wege der Abbuchung von Mautguthaben oder der zugelassenen Verrechnung im Nachhinein zu entrichten. Es ist dafür Sorge zu tragen, dass die Kraftfahrzeuglenker ihre Fahrzeuge vor der Benützung von Mautstrecken mit diesen Geräten ausstatten können.
 (2) Für die Geräte zur elektronischen Entrichtung der Maut kann ein angemessener Kostenersatz gefordert werden, der mit den Anforderungen des Artikels 7 Abs. 3 und des Artikels 7j Abs. 2 der Richtlinie 1999/62/EG vereinbar ist. Andere Formen der Mautentrichtung ohne Einsatz dieser Geräte können zusätzlich zugelassen werden.
 (3) Der Mautgläubiger setzt zur Mautabwicklung eine in Artikel 2 der Richtlinie 2004/52/EG genannte Technik ein und gewährleistet die Interoperabilität elektronischer Mautsysteme in der Europäischen Union nach Maßgabe der Artikel 2 bis 4 sowie des Anhanges der Richtlinie 2004/52/EG. Im Einklang mit Anhang I der Entscheidung 2009/750/EG erstellt er Vorgaben für Anbieter des europäischen elektronischen Mautdienstes (Mautdienstanbieter) und räumt ihnen Zugang zu den Mautstrecken ein, wenn sie diese Vorgaben und die in § 8a Abs. 4 genannten Verpflichtungen erfüllen. Er führt im Internet unter der Adresse www.asfinag.at eine Liste jener Mautdienstanbieter, mit denen er einen entsprechenden Vertrag abgeschlossen hat.
-(4) Die näheren Bestimmungen über Geräte, deren Zulassung und Einsatz, über Abbuchung, Verrechnung und andere Formen der Mautentrichtung ohne Einsatz von Geräten zur elektronischen Entrichtung der Maut sowie über den europäischen elektronischen Mautdienst nach Maßgabe der Artikel 5, 7, 9, 12 bis 14 sowie der Anhänge II bis IV der Entscheidung 2009/750/EG sind in der Mautordnung zu treffen.
+(4) Die näheren Bestimmungen über Geräte, deren Zulassung und Einsatz, über Abbuchung, Verrechnung und Erstellung eines Beleges nach Maßgabe des Artikels 7j Abs. 3 der Richtlinie 1999/62/EG und andere Formen der Mautentrichtung ohne Einsatz von Geräten zur elektronischen Entrichtung der Maut sowie über den europäischen elektronischen Mautdienst nach Maßgabe der Artikel 5, 7, 9, 12 bis 14 sowie der Anhänge II bis IV der Entscheidung 2009/750/EG sind in der Mautordnung zu treffen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40091915","since":"2008-05-01","amended_by":"BGBl. I Nr. 82/2007"} -->
@@ -97,7 +97,7 @@ Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, §
 § 8b. Der Bundesminister für Verkehr, Innovation und Technologie führt im Internet auf der Website des Bundesministeriums für Verkehr, Innovation und Technologie nach Maßgabe des Artikel 19 der Entscheidung 2009/750/EG ein Register, in dem die Mautstrecken und die von ihm gemäß § 8a Abs. 2 registrierten Mautdienstanbieter verzeichnet sind.
 
 ## § 8c
-<!-- {"label":"§ 8c","id":"NOR40152052","since":"2013-06-20","amended_by":"BGBl. I Nr. 99/2013"} -->
+<!-- {"label":"§ 8c","id":"NOR40180765","since":"2016-06-09","amended_by":"BGBl. I Nr. 38/2016"} -->
 
 **Streitbeilegung**
 § 8c. (1) Unbeschadet der Zuständigkeit der ordentlichen Gerichte oder der Behörden können der Mautgläubiger und/oder der Mautdienstanbieter Streitigkeiten aus einem zwischen ihnen bestehenden Vertrags- oder Vertragsverhandlungsverhältnis, insbesondere über den diskriminierenden Charakter von Vertragsbedingungen und über deren Angemessenheit im Hinblick auf Kosten und Risiken der Streitparteien, der Schienen-Control GmbH als Vermittlungsstelle vorlegen.
@@ -107,29 +107,41 @@ Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, §
 (5) Im Rahmen der Streitbeilegung findet das Allgemeine Verwaltungsverfahrensgesetz 1991 (AVG), BGBl. Nr. 51, keine Anwendung. Die Vermittlungsstelle hat Richtlinien für die Durchführung des Vermittlungsverfahrens festzulegen und sie auf ihrer Website im Internet zu veröffentlichen.
 (6) Die Vermittlungsstelle hat ihr bekannt gewordene Betriebs- oder Geschäftsgeheimnisse insbesondere nach Maßgabe des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, zu wahren. Die Qualifizierung einer Tatsache als Betriebs- oder Geschäftsgeheimnis obliegt der Vermittlungsstelle, die dabei auch eine Abwägung der Interessen des Berechtigten an der Geheimhaltung einerseits und den Interessen Dritter an der Offenlegung andererseits vorzunehmen hat. Hegt die Vermittlungsstelle berechtigte Zweifel an der Schutzwürdigkeit der Geheimhaltung einer Tatsache, hat sie dies dem Berechtigten mitzuteilen und ihn aufzufordern, sein wirtschaftliches Interesse an der Geheimhaltung glaubhaft zu machen.
 (7) Der Vermittlungsstelle obliegt der Informationsaustausch über ihre Arbeit, Grundsätze und konkreten Vorgehensweisen mit entsprechenden ausländischen Stellen.
-(8) Der Bundesminister für Verkehr, Innovation und Technologie hat mit Wirkung vom 1. Jänner 2014 und danach jährlich jeweils mit Wirkung vom 1. Jänner auf Grundlage des von der Bundesanstalt Statistik Österreich verlautbarten Harmonisierten Verbraucherpreisindex oder des an seine Stelle tretenden Index das Vermittlungsentgelt gemäß Abs. 2 mit Verordnung anzupassen und zwar durch Heranziehung des (auf eine Dezimalstelle berechneten) vom Statistischen Amt der Europäischen Gemeinschaften (EUROSTAT) für den Monat Juli des Jahres der Erlassung der Verordnung veröffentlichten Jahresdurchschnittes der Änderungsrate. Die errechneten Beträge sind kaufmännisch auf volle Euro zu runden.
+(8) Der Bundesminister für Verkehr, Innovation und Technologie hat mit Wirkung vom 1. Jänner 2017 auf Grundlage des von der Bundesanstalt Statistik Österreich verlautbarten Harmonisierten Verbraucherpreisindex das Vermittlungsentgelt mit Verordnung anzupassen, und zwar durch Heranziehung des kaufmännisch auf eine Dezimalstelle gerundeten Durchschnittes der prozentuellen Veränderungen der Indexwerte für die Monate August 2015 bis Dezember 2015 gegenüber dem Vorjahr. Danach ist auf Grundlage des von der Bundesanstalt Statistik Österreich verlautbarten Harmonisierten Verbraucherpreisindex oder an seine Stelle tretenden Index eine jährliche Anpassung des Vermittlungsentgeltes jeweils mit Wirkung vom 1. Jänner mit Verordnung vorzusehen, und zwar durch Heranziehung der auf eine Dezimalstelle berechneten Rate der Veränderung des Jahresdurchschnittswertes des Vorjahres gegenüber dem entsprechenden Wert des dem Vorjahr vorangegangenen Jahres. Die so errechneten Beträge sind kaufmännisch auf volle Euro zu runden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40152047","since":"2013-06-20","amended_by":"BGBl. I Nr. 99/2013"} -->
+<!-- {"label":"§ 9","id":"NOR40180766","since":"2016-06-09","amended_by":"BGBl. I Nr. 38/2016"} -->
 
 **Mauttarife**
-§ 9. (1) Der Bundesminister für Verkehr, Innovation und Technologie setzt im Einvernehmen mit dem Bundesminister für Finanzen den Grundkilometertarif für Kraftfahrzeuge mit zwei Achsen für die fahrleistungsabhängige Maut durch Verordnung fest. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat entsprechende Vorschläge zu erstellen.
-(2) Die Mauttarife sind nach der Anzahl der Achsen der Kraftfahrzeuge und der von diesen gezogenen Anhänger unabhängig vom höchsten zulässigen Gesamtgewicht des Anhängers nach folgendem Verhältnis zu differenzieren:
-- 1. Kraftfahrzeuge mit zwei Achsen: 100 vH;
-- 2. Kraftfahrzeuge und Fahrzeugkombinationen mit drei Achsen:
-140 vH;
-- 3. Kraftfahrzeuge und Fahrzeugkombinationen mit vier und mehr Achsen: 210 vH.
-(3) Achsen sind unabhängig vom Radstand alle Aufhängungen von Rädern, die im Wesentlichen symmetrisch zur Längsmittelebene des Fahrzeuges liegen. Stützachsen gelten nicht als Achsen. Achsen von Anhängern, die von Omnibussen gezogen werden, sind bei der Ermittlung der Achsenzahl nicht zu berücksichtigen.
-(4) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft legt in der Mautordnung für die durch Anschlussstellen und Knoten begrenzten Straßenabschnitte (Mautabschnitte) die Tarife (Mautabschnittstarife) fest. Der Berechnung der Mautabschnittstarife sind der Grundkilometertarif, die in Abs. 2 angeführten Verhältniszahlen und die auf den Hauptfahrbahnen des Mautabschnitts zurückzulegenden Wegstrecken zu Grunde zu legen. Die Beträge sind kaufmännisch auf volle Cent zu runden.
-(5) Die Mauttarife sind in der Verordnung nach Maßgabe des Artikels 7g Abs. 1 und 4 der Richtlinie 1999/62/EG sowie der in Anhang 0 dieser Richtlinie angeführten EURO-Emissionsklassen zu differenzieren. In der Verordnung kann auch eine Differenzierung der Mauttarife nach dem Zeitpunkt der Straßenbenützung nach Maßgabe des Artikels 7g Abs. 3 und 4 der Richtlinie 1999/62/EG erfolgen. Die EURO-Emissionsklassen sind zu Tarifgruppen zusammenzufassen. Differenzierungen nach dem Zeitpunkt der Straßenbenützung sind auch eingeschränkt auf einzelne Mautabschnitte oder Fahrzeugkategorien zulässig.
-(6) Fahrzeuge, die nicht den in Anhang 0 der Richtlinie 1999/62/EG angeführten EURO-Emissionsklassen unterliegen, sind jener Tarifgruppe zuzuordnen, für die der niedrigste Tarif festgesetzt wird. Sind Fahrzeuge, denen nur ein einziges Kennzeichen zugewiesen wurde, nicht derselben Tarifgruppe zuzuordnen, so gilt für alle Fahrzeuge der Tarif jener Tarifgruppe, für die der höchste Tarif festgesetzt wird. Fahrzeuge, für die kein Nachweis erfolgt, der ihre Zuordnung zu einer Tarifgruppe ermöglicht, sind jener Tarifgruppe zuzuordnen, für die der höchste Tarif festgesetzt wird. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft kann zur Erleichterung der Mautabwicklung in der Mautordnung unter Setzung einer Befristung vorsehen, dass der Zulassungsbesitzer durch Erklärung der EURO-Emissionsklasse die vorläufige Zuordnung eines Fahrzeuges zu einer Tarifgruppe erwirkt. Der Zulassungsbesitzer hat fristgerecht den Nachweis der erklärten EURO-Emissionsklasse nachzuholen, widrigenfalls die vorläufige Zuordnung rückwirkend erlischt.
-(7) Der Bundesminister für Verkehr, Innovation und Technologie kann im Einvernehmen mit dem Bundesminister für Finanzen durch
-Verordnung
-- a) für Mautabschnitte, deren Herstellung, Erweiterung und bauliche und betriebliche Erhaltung überdurchschnittliche Kosten verursachen, insbesondere für die in § 10 Abs. 2 genannten Strecken, Mautabschnittstarife festsetzen, die höher sind als jene, die sich auf Grund der Berechnung gemäß Abs. 4 ergeben,
-- b) nach Maßgabe des Artikels 7f der Richtlinie 1999/62/EG die gemäß lit. a festgesetzten Mautabschnittstarife erhöhen oder den gemäß Abs. 1 festgesetzten Grundkilometertarif erhöhen,
-- c) nach Maßgabe des Artikels 9 Abs. 1a der Richtlinie 1999/62/EG und auf Grund einer besonderen gesetzlichen Regelung die gemäß lit. a festgesetzten Mautabschnittstarife erhöhen oder den gemäß Abs. 1 festgesetzten Grundkilometertarif erhöhen.
-(8) Die Berechnung der Mauttarife hat den Bestimmungen der Artikel 2 lit. aa, 7b, 7e Abs. 3, 7f und 7g der Richtlinie 1999/62/EG zu entsprechen.
-(9) Der Bundesminister für Verkehr, Innovation und Technologie hat im Einvernehmen mit dem Bundesminister für Finanzen mit Wirkung vom 1. Jänner 2010 und danach jährlich jeweils mit Wirkung vom 1. Jänner auf Grundlage des von der Bundesanstalt Statistik Österreich verlautbarten Harmonisierten Verbraucherpreisindex oder des an seine Stelle tretenden Index den gemäß Abs. 1 festgesetzten Grundkilometertarif und die gemäß Abs. 7 lit. a festgesetzten Mautabschnittstarife mit Verordnung anzupassen und zwar durch Heranziehung des (auf eine Dezimalstelle berechneten) vom Statistischen Amt der Europäischen Gemeinschaften (EUROSTAT) für den Monat Juli des Jahres der Erlassung der Verordnung veröffentlichten Jahresdurchschnittes der Änderungsrate. Die errechneten Beträge sind jeweils für den Grundkilometertarif auf volle zehntel Cent und für die Mautabschnittstarife auf volle Cent zu runden.
+§ 9. (1) Die fahrleistungsabhängige Maut dient der Anlastung der Infrastrukturkosten sowie der Kosten, die verkehrsbedingt durch Luftverschmutzung und durch Lärmbelastung entstehen.
+(2) Der Bundesminister für Verkehr, Innovation und Technologie setzt im Einvernehmen mit dem Bundesminister für Finanzen die Grundkilometertarife zur Anlastung der Kosten gemäß Abs. 1 für Kraftfahrzeuge mit zwei Achsen für die fahrleistungsabhängige Maut durch Verordnung auf hundertstel Cent genau fest. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat entsprechende Vorschläge zu erstellen.
+(3) Die Mauttarife sind nach Anzahl der Achsen der Kraftfahrzeuge und der von diesen gezogenen Anhänger unabhängig vom höchsten zulässigen Gesamtgewicht des Anhängers nach folgenden Verhältnissen zu differenzieren:
+- 1. zur Anlastung der Infrastrukturkosten:
+  - a) Kraftfahrzeuge mit zwei Achsen: 100 vH,
+  - b) Kraftfahrzeuge und Fahrzeugkombinationen mit drei Achsen: 140 vH,
+  - c) Kraftfahrzeuge und Fahrzeugkombinationen mit vier und mehr Achsen: 210 vH,
+- 2. zur Anlastung der Kosten der verkehrsbedingten Luftverschmutzung:
+  - a) Kraftfahrzeuge mit zwei Achsen: 100 vH,
+  - b) Kraftfahrzeuge und Fahrzeugkombinationen mit drei Achsen: 140 vH,
+  - c) Kraftfahrzeuge und Fahrzeugkombinationen mit vier und mehr Achsen: 160 vH,
+- 3. zur Anlastung der Kosten der verkehrsbedingten Lärmbelastung:
+  - a) Kraftfahrzeuge mit zwei Achsen: 100 vH,
+  - b) Kraftfahrzeuge und Fahrzeugkombinationen mit drei Achsen: 230 vH,
+  - c) Kraftfahrzeuge und Fahrzeugkombinationen mit vier und mehr Achsen: 290 vH.
+(4) Die Berechnung der Mauttarife zur Anlastung der Infrastrukturkosten hat den Bestimmungen der Artikel 2 lit. aa, 7b, 7e Abs. 3, 7f und 7g der Richtlinie 1999/62/EG zu entsprechen. Die Berechnung der Mauttarife zur Anlastung der Kosten der verkehrsbedingten Luftverschmutzung und Lärmbelastung hat den Bestimmungen des Artikels 7c und des Anhanges IIIa der Richtlinie 1999/62/EG zu entsprechen.
+(5) Die Mauttarife zur Anlastung der Infrastrukturkosten sind in der Verordnung nach Maßgabe des Artikels 7g Abs. 1 und 4 der Richtlinie 1999/62/EG sowie der in Anhang 0 dieser Richtlinie angeführten EURO-Emissionsklassen zu differenzieren, sofern nicht nach Maßgabe der in Artikel 7g Abs. 1 der Richtlinie 1999/62/EG genannten Ausnahmegründe davon abgesehen wird. In der Verordnung kann eine Differenzierung der Mauttarife zur Anlastung der Infrastrukturkosten nach dem Zeitpunkt der Straßenbenützung nach Maßgabe des Artikels 7g Abs. 3 und 4 der Richtlinie 1999/62/EG erfolgen. Die EURO-Emissionsklassen sind zu Tarifgruppen zusammenzufassen, wobei eine Tarifgruppe zu bilden ist, in der zumindest die EURO-Emissionsklassen 0 bis III zusammengefasst sind. Differenzierungen nach dem Zeitpunkt der Straßenbenützung sind auch eingeschränkt auf einzelne Mautabschnitte oder Fahrzeugkategorien zulässig.
+(6) Der Bundesminister für Verkehr, Innovation und Technologie kann im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung
+- a) für Mautabschnitte, deren Herstellung, Erweiterung und bauliche und betriebliche Erhaltung überdurchschnittliche Kosten verursachen, insbesondere für die in § 10 Abs. 2 genannten Strecken, Mautabschnitts-Teiltarife (Abs. 12 zweiter und dritter Satz) zur Anlastung der Infrastrukturkosten festsetzen, die höher sind als jene, die sich auf Grund einer Berechnung gemäß Abs. 4 ergeben,
+- b) nach Maßgabe des Artikels 7f der Richtlinie 1999/62/EG die gemäß lit. a festgesetzten Mautabschnitts-Teiltarife zur Anlastung der Infrastrukturkosten erhöhen oder den gemäß Abs. 2 festgesetzten Grundkilometertarif zur Anlastung der Infrastrukturkosten erhöhen,
+- c) nach Maßgabe des Artikels 9 Abs. 1a der Richtlinie 1999/62/EG und auf Grund einer besonderen gesetzlichen Regelung die gemäß lit. a festgesetzten Mautabschnitts-Teiltarife zur Anlastung der Infrastrukturkosten erhöhen oder den gemäß Abs. 2 festgesetzten Grundkilometertarif zur Anlastung der Infrastrukturkosten erhöhen.
+(7) Der Grundkilometertarif zur Anlastung der Kosten der verkehrsbedingten Luftverschmutzung ist für alle Mautstrecken einheitlich so festzusetzen, dass die sich aus Anhang IIIb und Artikel 10a der Richtlinie 1999/62/EG für Fernstraßen ergebenden Höchstwerte nicht überschritten werden. Für Fahrzeuge der EURO-Emissionsklasse EEV gelten die sich für Fahrzeuge der EURO-Emissionsklasse V ergebenden Höchstwerte. Die EURO-Emissionsklassen sind zu Tarifgruppen zusammenzufassen, wobei eine Tarifgruppe zu bilden ist, in der zumindest die EURO-Emissionsklassen 0 bis III zusammengefasst sind. Für alle Fahrzeuge einer Tarifgruppe gilt der Höchstwert für jene EURO-Emissionsklasse, für die sich der niedrigste Höchstwert ergibt.
+(8) Der Grundkilometertarif zur Anlastung der Kosten der verkehrsbedingten Lärmbelastung ist für alle Mautstrecken einheitlich so festzusetzen, dass die sich jeweils für Tag und Nacht aus Anhang IIIb und Artikel 10a der Richtlinie 1999/62/EG für Fernstraßen ergebenden Höchstwerte nicht überschritten werden. Als Nacht gilt der Zeitraum zwischen 22 Uhr und 5 Uhr.
+(9) Sofern die Verordnungsermächtigung gemäß Abs. 6 lit. b nach einer allfälligen Feststellung des Vorliegens einer in Artikel 7f Abs. 1 der Richtlinie 1999/62/EG genannten Voraussetzung für eine Tariferhöhung nicht in Anspruch genommen wird, erfolgt auf den betroffenen Mautabschnitten keine Einhebung der fahrleistungsabhängigen Maut zur Anlastung der Kosten der verkehrsbedingten Luftverschmutzung und Lärmbelastung.
+(10) Achsen sind unabhängig vom Radstand alle Aufhängungen von Rädern, die im Wesentlichen symmetrisch zur Längsmittelebene des Fahrzeuges liegen. Stützachsen gelten nicht als Achsen. Achsen von Anhängern, die von Omnibussen und Wohnmobilen gezogen werden, sind bei der Ermittlung der Achsenzahl nicht zu berücksichtigen.
+(11) Fahrzeuge, die nicht den in Anhang 0 der Richtlinie 1999/62/EG angeführten EURO-Emissionsklassen unterliegen, sind jener Tarifgruppe zuzuordnen, für die der niedrigste Tarif festgesetzt wird. Sind Fahrzeuge, denen nur ein einziges Kennzeichen zugewiesen wurde, nicht derselben Tarifgruppe zuzuordnen, so gilt für alle Fahrzeuge der Tarif jener Tarifgruppe, für die der höchste Tarif festgesetzt wird. Fahrzeuge, für die kein Nachweis erfolgt, der ihre Zuordnung zu einer Tarifgruppe ermöglicht, sind jener Tarifgruppe zuzuordnen, für die der höchste Tarif festgesetzt wird. Die Autobahnen- und Schnellstraßen- Finanzierungs- Aktiengesellschaft kann zur Erleichterung der Mautabwicklung in der Mautordnung unter Setzung einer Befristung vorsehen, dass der Zulassungsbesitzer durch Erklärung der EURO-Emissionsklasse die vorläufige Zuordnung eines Fahrzeuges zu einer Tarifgruppe erwirkt. Der Zulassungsbesitzer hat fristgerecht den Nachweis der erklärten EURO-Emissionsklasse nachzuholen, widrigenfalls die vorläufige Zuordnung rückwirkend erlischt.
+(12) Die Autobahnen- und Schnellstraßen- Finanzierungs- Aktiengesellschaft legt in der Mautordnung für die durch Anschlussstellen und Knoten begrenzten Straßenabschnitte (Mautabschnitte) die Tarife (Mautabschnittstarife) fest. Der Berechnung der Mautabschnittstarife sind die Mautabschnitts-Teiltarife zur Anlastung der Infrastrukturkosten, zur Anlastung der Kosten der verkehrsbedingten Luftverschmutzung und zur Anlastung der Kosten der verkehrsbedingten Lärmbelastung zu Grunde zu legen. Der Berechnung der Mautabschnitts-Teiltarife sind die Grundkilometertarife, die in Abs. 3 angeführten Verhältniszahlen und die auf den Hauptfahrbahnen des Mautabschnitts zurückzulegenden Wegstrecken zu Grunde zu legen. Die Berechnung der Mautabschnitts-Teiltarife zur Anlastung der Kosten der verkehrsbedingten Luftverschmutzung und Lärmbelastung hat auf Mautabschnitten, für welche die Verordnungsermächtigung gemäß Abs. 6 lit. b in Anspruch genommen wurde, für die Fahrzeuge aller EURO-Emissionsklassen nach Maßgabe des Artikels 7f Abs. 5 erster Halbsatz der Richtlinie 1999/62/EG zu erfolgen. Die Beträge der Mautabschnitts-Teiltarife sind kaufmännisch jeweils auf hundertstel Cent zu runden. Die Mautabschnittstarife ergeben sich aus der Summe der Mautabschnitts-Teiltarife, wobei die Beträge jeweils kaufmännisch auf volle Cent zu runden sind. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat die auf die einzelnen Mautabschnitte entfallenden Mautabschnitts-Teiltarife zur Anlastung der Kosten der verkehrsbedingten Luftverschmutzung und zur Anlastung der Kosten der verkehrsbedingten Lärmbelastung in der Mautordnung gesondert auszuweisen.
+(13) Der Bundesminister für Verkehr, Innovation und Technologie hat im Einvernehmen mit dem Bundesminister für Finanzen mit Wirkung vom 1. Jänner 2017 auf Grundlage des von der Bundesanstalt Statistik Österreich verlautbarten Harmonisierten Verbraucherpreisindex die gemäß Abs. 2 festgelegten Grundkilometertarife zur Anlastung der Infrastrukturkosten und die gemäß Abs. 6 lit. a festgesetzten Mautabschnitts-Teiltarife zur Anlastung der Infrastrukturkosten mit Verordnung anzupassen, und zwar durch Heranziehung des kaufmännisch auf eine Dezimalstelle gerundeten Durchschnittes der prozentuellen Veränderungen der Indexwerte für die Monate August 2015 bis Dezember 2015 gegenüber dem Vorjahr. Danach ist auf Grundlage des von der Bundesanstalt Statistik Österreich verlautbarten Harmonisierten Verbraucherpreisindex oder an seine Stelle tretenden Index eine jährliche Anpassung der Tarife jeweils mit Wirkung vom 1. Jänner mit Verordnung vorzusehen, und zwar durch Heranziehung der auf eine Dezimalstelle berechneten Rate der Veränderung des Jahresdurchschnittswertes des Vorjahres gegenüber dem entsprechenden Wert des dem Vorjahr vorangegangenen Jahres. Die so errechneten Beträge sind jeweils kaufmännisch auf hundertstel Cent zu runden.
+(14) Bis einschließlich 31. Dezember 2016 gilt der Grundkilometertarif zur Anlastung der Infrastrukturkosten als Grundkilometertarif, für den der gemäß Abs. 13 zu errechnende Betrag kaufmännisch auf zehntel Cent zu runden ist, und gelten die Mautabschnitts-Teiltarife zur Anlastung der Infrastrukturkosten (Abs. 6 lit. a) als Mautabschnittstarife, für die die gemäß Abs. 13 zu errechnenden Beträge kaufmännisch auf volle Cent zu runden sind.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40091918","since":"2007-11-14","amended_by":"BGBl. I Nr. 82/2007"} -->
@@ -148,33 +160,35 @@ Verordnung
 (4) Für Anhänger, die von mehrspurigen Kraftfahrzeugen gezogen werden, deren höchstes zulässiges Gesamtgewicht nicht mehr als 3,5 Tonnen beträgt, und für Beiwagen einspuriger Kraftfahrzeuge ist keine zeitabhängige Maut zu entrichten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40091919","since":"2007-11-14","amended_by":"BGBl. I Nr. 82/2007"} -->
+<!-- {"label":"§ 11","id":"NOR40180767","since":"2016-06-09","amended_by":"BGBl. I Nr. 38/2016"} -->
 
 **Mautentrichtung**
 § 11. (1) Die zeitabhängige Maut ist vor der Benützung von Mautstrecken durch Anbringen einer Mautvignette am Fahrzeug zu entrichten.
-(2) Die Jahresvignette hat eine Gültigkeit von einem Kalenderjahr und berechtigt zur Benützung aller Mautstrecken auch im Dezember des Vorjahres und im Jänner des Folgejahres. Die Zweimonatsvignette berechtigt zur Benützung aller Mautstrecken im Zeitraum von zwei Monaten. Die Gültigkeit endet mit Ablauf jenes Tages, der durch sein Tagesdatum dem ersten Gültigkeitstag entspricht. Fehlt dieser Tag im zweiten Monat, so endet die Gültigkeit mit Ablauf des letzten Tages dieses Monats. Die Zehntagesvignette berechtigt zur Benützung aller Mautstrecken während zehn aufeinanderfolgender Kalendertage. Die Korridorvignette berechtigt ab dem gemäß Abs. 6 festzulegenden Tag bis zum Ablauf des Tages der Verkehrsfreigabe beider Röhren des Pfändertunnels zur Benützung der Strecke der A 14 Rheintal/Walgau Autobahn zwischen der Staatsgrenze bei Hörbranz und der Anschlussstelle Hohenems in einer Fahrtrichtung mit einem einspurigen Kraftfahrzeug oder mit einem mehrspurigen Kraftfahrzeug, dessen höchstes zulässiges Gesamtgewicht nicht mehr als 3,5 Tonnen beträgt, während 24 Stunden ab dem auf der Korridorvignette aufgedruckten Zeitpunkt. Der Bundesminister für Verkehr, Innovation und Technologie kann im Einvernehmen mit dem Bundesminister für Finanzen mit Verordnung zusätzlich eine Korridorvignette vorsehen, die zur Benützung dieser Strecke in beiden Fahrtrichtungen während 24 Stunden ab dem auf der Korridorvignette aufgedruckten Zeitpunkt berechtigt, und die Geltungsdauer der Korridorvignette verkürzen, sofern die Korridorvignette zu einer dauerhaften und wesentlichen Erhöhung der Verkehrsbelastung in Ortsgebieten von Gemeinden des Rheintals führt.
+(2) Die Jahresvignette hat eine Gültigkeit von einem Kalenderjahr und berechtigt zur Benützung aller Mautstrecken auch im Dezember des Vorjahres und im Jänner des Folgejahres. Die Zweimonatsvignette berechtigt zur Benützung aller Mautstrecken im Zeitraum von zwei Monaten. Die Gültigkeit endet mit Ablauf jenes Tages, der durch sein Tagesdatum dem ersten Gültigkeitstag entspricht. Fehlt dieser Tag im zweiten Monat, so endet die Gültigkeit mit Ablauf des letzten Tages dieses Monats. Die Zehntagesvignette berechtigt zur Benützung aller Mautstrecken während zehn aufeinanderfolgender Kalendertage.
 (3) Das Mitführen der Vignette an Stelle der Anbringung am Fahrzeug ist zulässig:
 - 1. bei mehrspurigen Kraftfahrzeugen, die typengenehmigt ohne Windschutzscheibe ausgestattet sind;
-- 2. für Zweimonatsvignetten bei Kraftfahrzeugen, die Probefahrt- oder Überstellungskennzeichen führen und
-- 3. bei Korridorvignetten.
+- 2. für Zweimonatsvignetten bei Kraftfahrzeugen, die Probefahrt- oder Überstellungskennzeichen führen
+(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 38/2016)
 (4) Wenn die Mautvignette zerstört wird, ist vor der nächsten Benützung von Mautstrecken eine Ersatzvignette am Fahrzeug anzubringen.
 (5) Die näheren Bestimmungen über die Beschaffenheit der Mautvignetten, über ihre Anbringung an den Fahrzeugen und über das Mitführen der Mautvignetten an Stelle der Anbringung sind in der Mautordnung zu treffen.
-(6) Der Bundesminister für Verkehr, Innovation und Technologie hat den Beginn der Geltung der Korridorvignette mit Verordnung festzulegen, sobald die baulichen und organisatorischen Voraussetzungen für einen zuverlässigen Vertrieb der Korridorvignetten über Automaten im Bereich der Staatsgrenze bei Hörbranz und der Anschlussstelle Hohenems und über Verkaufsstellen entlang dieser Strecke vorliegen.
+(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 38/2016
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40102152","since":"2008-10-21","amended_by":"BGBl. I Nr. 135/2008"} -->
+<!-- {"label":"§ 12","id":"NOR40180768","since":"2016-06-09","amended_by":"BGBl. I Nr. 38/2016"} -->
 
 **Vignettenpreise**
-§ 12. (1) Der Bundesminister für Verkehr, Innovation und Technologie legt im Einvernehmen mit dem Bundesminister für Finanzen die Vignettenpreise einschließlich der Umsatzsteuer durch Verordnung nach Fahrzeugkategorien und nach zeitlicher Geltungsdauer fest. Dabei ist auf die Kosten der Herstellung, Erweiterung, baulichen und betrieblichen Erhaltung und der Einhebung der Mauten des Mautstreckennetzes Bedacht zu nehmen. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat entsprechende Vorschläge zu erstellen.
-(2) Bei Jahres-, Zweimonats- und Zehntagesvignetten sind als Kategorien einspurige Kraftfahrzeuge und mehrspurige Kraftfahrzeuge, deren höchstes zulässiges Gesamtgewicht nicht mehr als 3,5 Tonnen beträgt, vorzusehen. Bei der Korridorvignette ist eine einheitliche Kategorie vorzusehen.
-(3) Der Bundesminister für Verkehr, Innovation und Technologie hat im Einvernehmen mit dem Bundesminister für Finanzen jährlich, erstmals im Jahr 2009, auf Grundlage des von der Bundesanstalt Statistik Österreich verlautbarten Harmonisierten Verbraucherpreisindex oder des an seine Stelle tretenden Index die Preise der Jahres-, Zweimonats- und Zehntagesvignetten mit Verordnung anzupassen, und zwar durch Heranziehung der auf eine Dezimalstelle berechneten Rate der Veränderung des Jahresdurchschnittswertes des Vorjahres gegenüber dem entsprechenden Wert des dem Vorjahr vorangegangenen Jahres. Die so errechneten Beträge sind kaufmännisch auf volle zehn Cent zu runden. Die geänderten Preise gelten für Jahresvignetten, die in dem der Erlassung der Verordnung folgenden Jahr zur Benützung der Mautstrecken berechtigen, und für Zweimonats- und Zehntagesvignetten, die ab dem 1. Dezember des Jahres der Erlassung der Verordnung zur Benützung der Mautstrecken berechtigen.
+§ 12. (1) Der Bundesminister für Verkehr, Innovation und Technologie (Anm. 1) legt im Einvernehmen mit dem Bundesminister für Finanzen die Vignettenpreise einschließlich der Umsatzsteuer durch Verordnung nach Fahrzeugkategorien und nach zeitlicher Geltungsdauer fest. Dabei ist auf die Kosten der Herstellung, Erweiterung, baulichen und betrieblichen Erhaltung und der Einhebung der Mauten des Mautstreckennetzes Bedacht zu nehmen. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat entsprechende Vorschläge zu erstellen.
+(2) Bei Jahres-, Zweimonats- und Zehntagesvignetten sind als Kategorien einspurige Kraftfahrzeuge und mehrspurige Kraftfahrzeuge, deren höchstes zulässiges Gesamtgewicht nicht mehr als 3,5 Tonnen beträgt, vorzusehen.
+(3) Der Bundesminister für Verkehr, Innovation und Technologie (Anm. 1) hat im Einvernehmen mit dem Bundesminister für Finanzen jährlich, erstmals im Jahr 2009, auf Grundlage des von der Bundesanstalt Statistik Österreich verlautbarten Harmonisierten Verbraucherpreisindex oder des an seine Stelle tretenden Index die Preise der Jahres-, Zweimonats- und Zehntagesvignetten mit Verordnung anzupassen, und zwar durch Heranziehung der auf eine Dezimalstelle berechneten Rate der Veränderung des Jahresdurchschnittswertes des Vorjahres gegenüber dem entsprechenden Wert des dem Vorjahr vorangegangenen Jahres. Die so errechneten Beträge sind kaufmännisch auf volle zehn Cent zu runden. Die geänderten Preise gelten für Jahresvignetten, die in dem der Erlassung der Verordnung folgenden Jahr zur Benützung der Mautstrecken berechtigen, und für Zweimonats- und Zehntagesvignetten, die ab dem 1. Dezember des Jahres der Erlassung der Verordnung zur Benützung der Mautstrecken berechtigen.
+(_______________________
+Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, § 8c Abs. 8, § 9 Abs. 2, 6 und 13, § 12 Abs. 1 und 3, § 13 Abs. 1, 1b und 10, § 31 Abs. 1 und § 38 Z 1 und 6 wird jeweils die Wortfolge „Der/der Bundesminister für Verkehr, Innovation und Technologie“ durch die Wortfolge „Die/die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie“ ersetzt, ...“. Die Wortfolge „Der/der Bundesminister für Verkehr, Innovation und Technologie“ gibt es im Gesetzestext nicht. Die Anweisung konnte daher nicht durchgeführt werden.)
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40074781","since":"2006-02-24","amended_by":"BGBl. I Nr. 26/2006"} -->
+<!-- {"label":"§ 13","id":"NOR40180769","since":"2016-06-09","amended_by":"BGBl. I Nr. 38/2016"} -->
 
 **Ausnahmen und Erleichterungen**
 § 13. (1) Der Bundesminister für Verkehr, Innovation und Technologie kann im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung Fahrzeuge, deren Verwendung im öffentlichen Interesse gelegen ist, von der Pflicht zur Entrichtung der zeitabhängigen Maut ausnehmen, sofern die Wirtschaftlichkeit und die zuverlässige Abwicklung der Mauteinhebung nicht beeinträchtigt werden.
-(2) Das Bundesamt für Soziales und Behindertenwesen hat auf Antrag behinderten Menschen, die im Inland ihren Wohnsitz oder gewöhnlichen Aufenthalt haben und auf die zumindest ein mehrspuriges Kraftfahrzeug mit einem höchsten zulässigen Gesamtgewicht von nicht mehr als 3,5 Tonnen zugelassen wurde, soweit sie im Besitz eines Behindertenpasses gemäß § 40 Bundesbehindertengesetz, BGBl. Nr. 283/1990, sind, in dem eine dauernde starke Gehbehinderung, die Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauernder Gesundheitsschädigung oder die Blindheit eingetragen sind, eine Jahresvignette für ein Kraftfahrzeug der genannten Kategorie kostenlos zur Verfügung zu stellen. Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, zu diesem Zweck einen Behindertenpass auch behinderten Menschen auszustellen, die nicht dem in § 40 Abs. 1 Z 1 bis 5 Bundesbehindertengesetz angeführten Personenkreis angehören. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat dem Bundesamt für Soziales und Behindertenwesen die erforderliche Anzahl an Jahresvignetten für das jeweils folgende Kalenderjahr zu überlassen.
+(2) Das Bundesamt für Soziales und Behindertenwesen hat auf Antrag behinderten Menschen, die im Inland ihren Wohnsitz oder gewöhnlichen Aufenthalt haben und auf die zumindest ein mehrspuriges Kraftfahrzeug mit einem höchsten zulässigen Gesamtgewicht von nicht mehr als 3,5 Tonnen zugelassen wurde, soweit sie im Besitz eines Behindertenpasses gemäß § 40 Bundesbehindertengesetz, BGBl. Nr. 283/1990, sind, in dem eine dauernde starke Gehbehinderung, die Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauernder Gesundheitsschädigung oder wegen dauerhafter Mobilitätseinschränkung aufgrund einer Behinderung oder die Blindheit eingetragen sind, eine Jahresvignette für ein Kraftfahrzeug der genannten Kategorie kostenlos zur Verfügung zu stellen. Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, zu diesem Zweck einen Behindertenpass auch behinderten Menschen auszustellen, die nicht dem in § 40 Abs. 1 Z 1 bis 5 Bundesbehindertengesetz angeführten Personenkreis angehören. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat dem Bundesamt für Soziales und Behindertenwesen die erforderliche Anzahl an Jahresvignetten für das jeweils folgende Kalenderjahr zu überlassen.
 (3) Der Bundesminister für Verkehr, Innovation und Technologie kann im Einvernehmen mit dem Bundesminister für Finanzen im Rahmen der Mautfestsetzung für Mautstrecken Regelungen treffen, die es den Straßenbenützern mit Personenkraftwagen, deren höchstes zulässiges Gesamtgewicht nicht mehr als 3,5 Tonnen beträgt, ermöglichen,
 - 1. als Arbeitnehmer und Zulassungsbesitzer eines mit einer Jahresvignette ausgestatteten Personenkraftwagens eine auf die Gültigkeitsdauer der Jahresvignette begrenzte Mautkarte für Mautstrecken gemäß § 10 Abs. 2 kostenlos zu erwerben, die zu Fahrten vom Wohnort zum Arbeitsplatz des Arbeitnehmers berechtigt, wobei die näheren Regelungen der Mautordnung vorbehalten sind, und
 - 2. beim Besitz einer Jahresvignette und zusätzlichem Erwerb einer Jahresmautkarte für Mautstrecken gemäß § 10 Abs. 2 innerhalb der Gültigkeitsdauer der Jahresvignette 40 € samt Umsatzsteuer auf den jeweils gültigen Jahresmautkartenpreis angerechnet zu erhalten.
@@ -189,7 +203,7 @@ Verordnung
 (2) Die Mautordnung bedarf der Genehmigung des Bundesministers für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen. Die Genehmigung ist zu erteilen, wenn die Mautordnung den gesetzlichen Vorschriften entspricht und wenn sie den Grundsätzen der Wirtschaftlichkeit und Zweckmäßigkeit nicht zuwiderläuft.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40152048","since":"2013-06-20","amended_by":"BGBl. I Nr. 99/2013"} -->
+<!-- {"label":"§ 15","id":"NOR40180770","since":"2016-06-09","amended_by":"BGBl. I Nr. 38/2016"} -->
 
 **Inhalt**
 § 15. (1) Die Mautordnung hat zu enthalten:
@@ -200,7 +214,7 @@ Verordnung
 - 5. Bestimmungen über die Zulassung von Geräten zur elektronischen Entrichtung der fahrleistungsabhängigen Maut, ihre Anbringung am oder im Fahrzeug, ihren Einsatz sowie über den europäischen elektronischen Mautdienst (§ 7 Abs. 1, 3 und 4);
 - 6. Bestimmungen über die Pflichten der Kraftfahrzeuglenker (§ 8 Abs. 2);
 - 7. die Festlegung der Mautabschnitte und der Mautabschnittstarife sowie Bestimmungen über die für die Zuordnung von Fahrzeugen zu einer Tarifgruppe erforderlichen Nachweise (§ 9);
-- 8. Informationen über die Mautkilometertarife (§ 9 Abs. 1 und 2), die Mautabschnittstarife gemäß § 9 Abs. 7 und die Vignettenpreise (§ 12);
+- 8. Informationen über die Mautkilometertarife (§ 9 Abs. 2 und 3), die Mautabschnittstarife gemäß § 9 Abs. 6 und die Vignettenpreise (§ 12);
 - 9. die Festlegung der Beschaffenheit der Vignette, Bestimmungen über ihre Anbringung am Fahrzeug und über das Mitführen an Stelle der Anbringung sowie Informationen über ihre Gültigkeitsdauer (§ 11 Abs. 1 bis 3);
 - 10. Bestimmungen über die kostenlose Abgabe von Ersatzvignetten (§ 11 Abs. 4);
 - 11. Bestimmungen über den kostenlosen Erwerb von Mautkarten (§ 13 Abs. 3);
@@ -213,7 +227,7 @@ Verordnung
 - 1. anlassbezogene Ausnahmen von der Mautpflicht für Fahrten im Rahmen humanitärer Hilfstransporte in Notstandsfällen (§ 5 Abs. 2);
 - 2. Bestimmungen über einen angemessenen Kostenersatz für Geräte zur elektronischen Entrichtung der Maut (§ 7 Abs. 2);
 - 3. Bestimmungen über die Mautentrichtung ohne Verwendung von Geräten zur elektronischen Entrichtung der Maut (§ 7 Abs. 2);
-- 4. Bestimmungen über die vorläufige Zuordnung eines Fahrzeuges zu einer Tarifgruppe durch Erklärung der EURO-Emissionsklasse und über das Nachholen des Nachweises der EURO-Emissionsklasse (§ 9 Abs. 6);
+- 4. Bestimmungen über die vorläufige Zuordnung eines Fahrzeuges zu einer Tarifgruppe durch Erklärung der EURO-Emissionsklasse und über das Nachholen des Nachweises der EURO-Emissionsklasse (§ 9 Abs. 11);
 - 5. Bestimmungen über die Zahlung der Ersatzmaut in fremden Währungen und über ihre unbare Begleichung (§ 19 Abs. 7);
 - 6. sonstige anlassbezogene Regelungen, sofern sie keine Belastungen der Mautschuldner zur Folge haben.
 
@@ -311,19 +325,19 @@ Verordnung
 § 26. Behörde im Sinne dieses Bundesgesetzes ist die Bezirksverwaltungsbehörde.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40152058","since":"2013-07-01","amended_by":"BGBl. I Nr. 99/2013"} -->
+<!-- {"label":"§ 27","id":"NOR40180771","since":"2016-06-09","amended_by":"BGBl. I Nr. 38/2016"} -->
 
 **Vorläufige Sicherheit**
 § 27. (1) Mautaufsichtsorgane sind ermächtigt, von Lenkern, bei denen die Strafverfolgung oder die Strafvollstreckung offenbar unmöglich oder wesentlich erschwert sein wird, eine vorläufige Sicherheit einzuheben, wenn der Verdacht einer Verwaltungsübertretung gemäß § 20 Abs. 1 und 2 auf automatischer Überwachung oder auf dienstlicher Wahrnehmung eines Organs der öffentlichen Aufsicht beruht und die Betretung in engem zeitlichem Zusammenhang mit der Tat erfolgt.
 (2) Mautaufsichtsorgane sind ermächtigt, von Zulassungsbesitzern aus Anlass der Kontrolle der Lenker ihrer Fahrzeuge eine vorläufige Sicherheit einzuheben, wenn
 - 1. der Verdacht einer Verwaltungsübertretung gemäß § 20 Abs. 2 auf automatischer Überwachung oder auf dienstlicher Wahrnehmung eines Mautaufsichtsorgans beruht,
-- 2. die Verwaltungsübertretung mit dem kontrollierten Fahrzeug begangen wurde und nicht mehr als drei Monate zurückliegt,
+- 2. die Verwaltungsübertretung mit dem kontrollierten Fahrzeug begangen wurde und nicht mehr als neun Monate zurückliegt,
 - 3. der Zulassungsbesitzer gemäß § 23 für die zu verhängenden Geldstrafen und die Verfahrenskosten haftet und
 - 4. die Geltendmachung dieser Haftung beim Zulassungsbesitzer offenbar unmöglich oder wesentlich erschwert sein wird.
 Das Verlangen ist an den Lenker zu richten, der bei der Leistung der vorläufigen Sicherheit als Vertreter des Zulassungsbesitzers fungiert.
 (3) Mautaufsichtsorgane sind ermächtigt, von Zulassungsbesitzern aus Anlass der Kontrolle der Lenker ihrer Fahrzeuge eine vorläufige Sicherheit einzuheben, wenn
 - 1. der Verdacht einer Verwaltungsübertretung gemäß § 20 Abs. 3 auf automatischer Überwachung oder auf dienstlicher Wahrnehmung eines Mautaufsichtsorgans beruht,
-- 2. die Verwaltungsübertretung mit dem kontrollierten Fahrzeug begangen wurde und nicht mehr als drei Monate zurückliegt und
+- 2. die Verwaltungsübertretung mit dem kontrollierten Fahrzeug begangen wurde und nicht mehr als neun Monate zurückliegt und
 - 3. beim Zulassungsbesitzer die Strafverfolgung oder der Strafvollzug offenbar unmöglich oder wesentlich erschwert sein wird.
 Das Verlangen ist an den Lenker zu richten, der bei der Leistung der vorläufigen Sicherheit als Vertreter des Zulassungsbesitzers fungiert.
 (4) Auf nach Abs. 1 bis 3 eingehobene vorläufige Sicherheiten ist § 37a Abs. 1 letzter Satz, Abs. 4 und 5 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52, sinngemäß anzuwenden.
@@ -357,22 +371,25 @@ Das Verlangen ist an den Lenker zu richten, der bei der Leistung der vorläufige
 (2) Der Bundesminister für Inneres hat aus der Evidenz gemäß § 47 Abs. 4 Kraftfahrgesetz 1967 der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft auf Anfrage unverzüglich, längstens innerhalb von zwei Werktagen, Name und Anschrift des Zulassungsbesitzers in elektronisch lesbarer Form mitzuteilen, soweit dies für Aufforderungen gemäß § 19 Abs. 4 erforderlich ist.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40091929","since":"2007-11-14","amended_by":"BGBl. I Nr. 82/2007"} -->
+<!-- {"label":"§ 31","id":"NOR40180772","since":"2016-06-09","amended_by":"BGBl. I Nr. 38/2016"} -->
 
 **8. Teil**
 **Übergangs- und Schlussbestimmungen**
 **Übergang zur fahrleistungsabhängigen Maut**
-§ 31. Der Bundesminister für Verkehr, Innovation und Technologie hat den Beginn der Einhebung der fahrleistungsabhängigen Maut durch Verordnung mit einem Monatsersten festzulegen, sobald eine zuverlässige Abwicklung der Bemautung und der Schutz personenbezogener Daten gewährleistet sind.
+§ 31. (1) Der Bundesminister für Verkehr, Innovation und Technologie (Anm. 1) hat den Beginn der Einhebung der fahrleistungsabhängigen Maut durch Verordnung mit einem Monatsersten festzulegen, sobald eine zuverlässige Abwicklung der Bemautung und der Schutz personenbezogener Daten gewährleistet sind.
+(2) Die Einhebung der fahrleistungsabhängigen Maut zur Anlastung der Kosten der verkehrsbedingten Luftverschmutzung und Lärmbelastung beginnt mit 1. Jänner 2017.
+(_______________________
+Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, § 8c Abs. 8, § 9 Abs. 2, 6 und 13, § 12 Abs. 1 und 3, § 13 Abs. 1, 1b und 10, § 31 Abs. 1 und § 38 Z 1 und 6 wird jeweils die Wortfolge „Der/der Bundesminister für Verkehr, Innovation und Technologie“ durch die Wortfolge „Die/die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie“ ersetzt, ...“. Die Wortfolge „Der/der Bundesminister für Verkehr, Innovation und Technologie“ gibt es im Gesetzestext nicht. Die Anweisung konnte daher nicht durchgeführt werden.)
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40091930","since":"2007-11-14","amended_by":"BGBl. I Nr. 82/2007"} -->
+<!-- {"label":"§ 32","id":"NOR40180773","since":"2016-06-09","amended_by":"BGBl. I Nr. 38/2016"} -->
 
 **Straßensonderfinanzierungsgesetze**
 § 32. (1) Die Benützung der in § 10 Abs. 2 genannten Mautabschnitte mit einspurigen Kraftfahrzeugen und mit mehrspurigen Kraftfahrzeugen, deren höchstes zulässiges Gesamtgewicht nicht mehr als 3,5 Tonnen beträgt, unterliegt der Bemautung nach den Bestimmungen des Arlberg Schnellstraßen-Finanzierungsgesetzes, BGBl. Nr. 113/1973, des Bundesgesetzes betreffend die Finanzierung der Autobahn Innsbruck-Brenner, BGBl. Nr. 135/1964, des Karawanken-Autobahn-Finanzierungsgesetzes, BGBl. Nr. 442/1978, des Pyhrn-Autobahn-Finanzierungsgesetzes, BGBl. Nr. 479/1971, und des Tauernautobahn-Finanzierungsgesetzes, BGBl. Nr. 115/1969.
-(2) Die Bemautung gemäß Abs. 1 muss ohne elektronische Einrichtungen für die Mautabwicklung gewährleistet sein. Es kann aber für die Mautabwicklung zusätzlich auch ein elektronisches Mautsystem vorgesehen werden, das die Ausstattung von Fahrzeugen mit Geräten zur Mautentrichtung nicht zwingend erforderlich macht.
+(2) Die nach den in Abs. 1 genannten Gesetzen erlassenen Bestimmungen über die ordnungsgemäße Benützung der in § 10 Abs. 2 genannten Mautabschnitte müssen eine Bemautung ohne elektronische Einrichtungen für die Mautabwicklung gewährleisten. Es kann aber für die Mautabwicklung zusätzlich auch ein elektronisches Mautsystem vorgesehen werden, das die Ausstattung von Fahrzeugen mit Geräten zur Mautentrichtung nicht zwingend erforderlich macht.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40152061","since":"2013-06-20","amended_by":"BGBl. I Nr. 99/2013"} -->
+<!-- {"label":"§ 33","id":"NOR40180774","since":"2016-06-09","amended_by":"BGBl. I Nr. 38/2016"} -->
 
 **In-Kraft-Treten**
 § 33. (1) Dieses Bundesgesetz tritt am 1. Jänner 2003 in Kraft.
@@ -382,6 +399,7 @@ Das Verlangen ist an den Lenker zu richten, der bei der Leistung der vorläufige
 (5) § 8 Abs. 4 und § 9 Abs. 4 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2007 treten mit 1. Mai 2008 in Kraft.
 (6) Die Bestimmungen des § 19 Abs. 1, des § 19 Abs. 4 letzter Satz, des § 20 Abs. 1 und 2 und des § 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2007 sind auf Verwaltungsübertretungen anzuwenden, die nach ihrem In-Kraft-Treten begangen werden.
 (7) § 19 Abs. 2 erster Satz, Abs. 4 und 5, § 20 Abs. 3 bis 5, § 21, § 24, § 25 Abs. 1, § 27, § 28 Abs. 1 und § 29 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2013 treten mit 1. Juli 2013 in Kraft.
+(8) § 7 Abs. 4, § 8c Abs. 8, § 9, § 11 Abs. 2 und 3, § 12 Abs. 2, § 13 Abs. 2, § 15 Abs. 1 Z 8 und Abs. 2 Z 4, § 27 Abs. 2 Z 2 und Abs. 3 Z 2, § 31, § 32 Abs. 2, § 35 Abs. 3, § 37 und § 38 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2016 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig treten § 5 Abs. 3 und § 11 Abs. 6 außer Kraft. § 32 Abs. 1 in der Fassung des genannten Bundesgesetzes tritt mit 1. Jänner 2017 in Kraft.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40033329","since":"2003-01-01"} -->
@@ -391,12 +409,12 @@ Das Verlangen ist an den Lenker zu richten, der bei der Leistung der vorläufige
 (2) Die Mautstreckenverordnung, BGBl. Nr. 615/1996, ist außer Kraft getreten.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40152062","since":"2013-06-20","amended_by":"BGBl. I Nr. 99/2013"} -->
+<!-- {"label":"§ 35","id":"NOR40180775","since":"2016-06-09","amended_by":"BGBl. I Nr. 38/2016"} -->
 
 **Verweisungen**
 § 35. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 (2) Wenn in Rechtsvorschriften des Bundes auf das Bundesstraßenfinanzierungsgesetz 1996 verwiesen wird, treten die entsprechenden Bestimmungen dieses Bundesgesetzes an seine Stelle.
-(3) Soweit in diesem Bundesgesetz auf die Richtlinie 1999/62/EG verwiesen wird, ist dies ein Verweis auf die Richtlinie 1999/62/EG über die Erhebung von Gebühren für die Benutzung bestimmter Verkehrswege durch schwere Nutzfahrzeuge, ABl. Nr. L 187 vom 20.07.1999 S. 42, in der Fassung der Richtlinie 2011/76/EG, ABl. Nr. L 269 vom 14.10.2011 S. 1.
+(3) Soweit in diesem Bundesgesetz auf die Richtlinie 1999/62/EG verwiesen wird, ist dies ein Verweis auf die Richtlinie 1999/62/EG über die Erhebung von Gebühren für die Benutzung bestimmter Verkehrswege durch schwere Nutzfahrzeuge, ABl. Nr. L 187 vom 20.07.1999 S. 42, in der Fassung der Richtlinie 2013/22/EU, ABl. Nr. L 158 vom 10.06.2013 S. 356.
 (4) Soweit in diesem Bundesgesetz auf die Richtlinie 2004/52/EG verwiesen wird, ist dies ein Verweis auf die Richtlinie 2004/52/EG über die Interoperabilität elektronischer Mautsysteme in der Gemeinschaft, ABl. Nr. L 166 vom 30.04.2004 S. 124, in der Fassung der Berichtigungen, ABl. Nr. L 200 vom 07.06.2004 S. 50 und ABl. Nr. L 204 vom 04.08.2007 S. 30, und der Verordnung (EG) Nr. 219/2009, ABl. Nr. L 87 vom 31.03.2009 S. 109.
 (5) Soweit in diesem Bundesgesetz auf die Entscheidung 2009/750/EG verwiesen wird, ist dies ein Verweis auf die Entscheidung 2009/750/EG über die Festlegung der Merkmale des europäischen elektronischen Mautdienstes und seiner technischen Komponenten, ABl. Nr. L 268 vom 13.10.2009 S. 11.
 
@@ -407,18 +425,18 @@ Das Verlangen ist an den Lenker zu richten, der bei der Leistung der vorläufige
 § 36. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Männer und Frauen in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40152063","since":"2013-06-20","amended_by":"BGBl. I Nr. 99/2013"} -->
+<!-- {"label":"§ 37","id":"NOR40180776","since":"2016-06-09","amended_by":"BGBl. I Nr. 38/2016"} -->
 
 **Umsetzung von Unionsrecht**
-§ 37. Mit diesem Bundesgesetz wird die Richtlinie 1999/62/EG über die Erhebung von Gebühren für die Benützung bestimmter Verkehrswege durch schwere Nutzfahrzeuge, ABl. Nr. L 187 vom 20.07.1999 S. 42, in der Fassung der Richtlinie 2011/76/EG, ABl. Nr. L 269 vom 14.10.2011 S. 1, die Richtlinie 2004/52/EG über die Interoperabilität elektronischer Mautsysteme in der Gemeinschaft, ABl. Nr. L 166 vom 30.04.2004 S. 124, in der Fassung der Berichtigungen, ABl. Nr. L 200 vom 07.06.2004 S. 50 und ABl. Nr. L 204 vom 04.08.2007 S. 30, und der Verordnung (EG) Nr. 219/2009, ABl. Nr. L 87 vom 31.03.2009 S. 109, und die Entscheidung 2009/750/EG über die Festlegung der Merkmale des europäischen elektronischen Mautdienstes und seiner technischen Komponenten, ABl. Nr. L 268 vom 13.10.2009 S. 11, umgesetzt.
+§ 37. Mit diesem Bundesgesetz wird die Richtlinie 1999/62/EG über die Erhebung von Gebühren für die Benützung bestimmter Verkehrswege durch schwere Nutzfahrzeuge, ABl. Nr. L 187 vom 20.07.1999 S. 42, in der Fassung der Richtlinie 2013/22/EU, ABl. Nr. L 158 vom 10.06.2013 S. 356, die Richtlinie 2004/52/EG über die Interoperabilität elektronischer Mautsysteme in der Gemeinschaft, ABl. Nr. L 166 vom 30.04.2004 S. 124, in der Fassung der Berichtigungen, ABl. Nr. L 200 vom 07.06.2004 S. 50 und ABl. Nr. L 204 vom 04.08.2007 S. 30, und der Verordnung (EG) Nr. 219/2009, ABl. Nr. L 87 vom 31.03.2009 S. 109, und die Entscheidung 2009/750/EG über die Festlegung der Merkmale des europäischen elektronischen Mautdienstes und seiner technischen Komponenten, ABl. Nr. L 268 vom 13.10.2009 S. 11, umgesetzt.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40091934","since":"2007-11-14","amended_by":"BGBl. I Nr. 82/2007"} -->
+<!-- {"label":"§ 38","id":"NOR40180777","since":"2016-06-09","amended_by":"BGBl. I Nr. 38/2016"} -->
 
 **Vollziehung**
 § 38. Mit der Vollziehung dieses Bundesgesetzes ist betraut:
 - 1. hinsichtlich des § 1 Abs. 2, der §§ 9 bis 11 Abs. 1 bis 5, des § 12, des § 13 Abs. 1 und 3, der §§ 14, 15, 19 und des § 32 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen;
-- 2. hinsichtlich des § 13 Abs. 2 erster und zweiter Satz der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie;
+- 2. hinsichtlich des § 13 Abs. 2 erster und zweiter Satz der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie;
 - 3. hinsichtlich des § 29 Abs. 1 und 2 der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie;
 - 4. hinsichtlich des § 29 Abs. 3 der Bundesminister für Finanzen;
 - 5. hinsichtlich des § 30 der Bundesminister für Inneres;
