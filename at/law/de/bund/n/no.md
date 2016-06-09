@@ -2009,11 +2009,12 @@ begeht eine Standespflichtverletzung.
 (3) Die Organe der Schiedsgerichte sind bei der Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR40173227","since":"2015-07-31","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 189","id":"NOR40180962","since":"2016-06-09","amended_by":"BGBl. I Nr. 39/2016"} -->
 
 **XIII. Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 2015**
-§ 189. §§ 70, 71, 72, 96 und 148 in der Fassung des Erbrechts-Änderungsgesetzes 2015, BGBl. I Nr. 87/2015, treten mit 1. Jänner 2017 in Kraft. § 70 ist auf letztwillige Verfügungen anzuwenden, die nach dem 31. Dezember 2016 errichtet wurden.
+§ 189. (1) §§ 70, 71, 72, 96 und 148 in der Fassung des Erbrechts-Änderungsgesetzes 2015, BGBl. I Nr. 87/2015, treten mit 1. Jänner 2017 in Kraft. § 70 ist auf letztwillige Verfügungen anzuwenden, die nach dem 31. Dezember 2016 errichtet wurden.
+(2) § 117a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 39/2016 tritt mit 1. Jänner 2017 in Kraft. Auf Personen, die bis spätestens 31. Dezember 2016 einen Antrag auf Zulassung zur Gerichtspraxis gestellt und zum Zeitpunkt der Antragstellung alle Zulassungsvoraussetzungen nach § 1 Abs. 1 und § 2 des Rechtspraktikantengesetzes, BGBl. Nr. 644/1987, erfüllt haben, ist § 117a Abs. 2 erster und letzter Satz – auch im Falle späterer Unterbrechungen der Gerichtspraxis – jeweils in der bis zum 31. Dezember 2016 geltenden Fassung weiter anzuwenden.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40015640","since":"1871-09-14"} -->
