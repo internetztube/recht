@@ -205,6 +205,14 @@ language_status: "official"
 (9) Die im Art. I § 28 dieses Bundesgesetzes vorgesehene Verordnung kann bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Ab diesem Zeitpunkt können auch nach Art. I dieses Bundesgesetzes erforderliche organisatorische Maßnahmen getroffen werden. Die Verordnung und die Maßnahmen können jedoch frühestens mit 1. Juli 1986 in Kraft beziehungsweise in Wirksamkeit gesetzt werden.
 (10) Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des Art. I § 27 der Bundesminister für Justiz im Einvernehmen mit den beteiligten Bundesministern, des Art. I § 28 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen, des Art. II Z 10 und des Art. VI Abs. 2 lit. b Z 1 und Abs. 6 der Bundesminister für Inneres, hinsichtlich der übrigen Bestimmungen der Bundesminister für Justiz betraut.
 
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR40180960","since":"2016-06-09"} -->
+
+**Artikel 7**
+**Inkrafttreten und Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 39/2016, zu § 2, BGBl. Nr. 556/1985)**
+Art. 5 (RAPG) tritt mit 1. Jänner 2017 in Kraft. Auf Personen, die bis spätestens 31. Dezember 2016 einen Antrag auf Zulassung zur Gerichtspraxis gestellt und zum Zeitpunkt der Antragstellung alle Zulassungsvoraussetzungen nach § 1 Abs. 1 und § 2 des Rechtspraktikantengesetzes, BGBl. Nr. 644/1987, erfüllt haben, ist § 2 Abs. 1 RAPG – auch im Falle späterer Unterbrechungen der Gerichtspraxis – in der bis zum 31. Dezember 2016 geltenden Fassung weiter anzuwenden.
+
 ## Art. 11 § 8
 <!-- {"label":"Art. 11 § 8","id":"NOR40154455","since":"2013-08-01"} -->
 
