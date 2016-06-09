@@ -1336,7 +1336,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 § 128. Mit der Vollziehung des § 1 Abs. 2 und 3 ist die Bundesregierung, mit der Vollziehung des § 20a Abs. 1, 2, 3 und 8 ist der Bundesminister für europäische und internationale Angelegenheiten, hinsichtlich des Abs. 8 im Einvernehmen mit dem Bundesminister für Inneres, und mit der Vollziehung des § 125 ist der Bundesminister für Finanzen betraut. Mit der Vollziehung der übrigen Bestimmungen ist der Bundesminister für Inneres, hinsichtlich des § 22 im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich der §§ 20a Abs. 4, 39 Abs. 1, 52 Abs. 7, 76 Abs. 3 und 87 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und hinsichtlich des § 60 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung und Sport betraut.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR40177095","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
+<!-- {"label":"§ 129","id":"NOR40180918","since":"2016-06-09","amended_by":"BGBl. I Nr. 41/2016"} -->
 
 **Inkrafttreten**
 § 129. (1) Dieses Bundesgesetz tritt mit 1. Mai 1993 in Kraft.
@@ -1354,6 +1354,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 (6) Die § 12 Abs. 5, § 20a Z 5 (Anm.: richtig: § 20a Abs. 4 Z 5), § 25 Abs. 2 bis 5, § 26 Abs. 1, das Wort „Berichtigungsanträge“ in der Überschrift zu § 28, § 28, § 29, die Wortfolge „Entscheidung über Berichtigungsanträge“ in der Überschrift zu § 30, § 30, das Wort „Beschwerden“ in der Überschrift zu § 32, § 32, die Wortfolge „Behandlung der nach dem Wählerevidenzgesetz 1973 erhobenen Berichtigungsanträge und Beschwerden“ in der Überschrift zu § 33, § 33, § 34 Abs. 1 und § 35 Abs. 2 in der Fassung BGBl. I Nr. 115/2013 treten mit 1. Jänner 2014 in Kraft.
 (7) § 1 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2014 tritt mit 1. Jänner 2015 in Kraft.
 (8) Die §§ 39 Abs. 1 und 3, 60, 70 Abs. 3, 85 Abs. 2 lit. k, 85 Abs. 3 lit. c, i und k, 85 Abs. 9, 86 Abs. 1, 88, 89, 90 Abs. 1, 2 und 8, 92, 94 Abs. 1 und 3, 95 Abs. 1 und 2, 96, 98 Abs. 2, 99 Abs. 2 lit. d, 100 Abs. 2, 102 Abs. 2, 103 Abs. 2 lit. d, 103 Abs. 3, 105 Abs. 2, 108 Abs. 1, 110 Abs. 1, 120 Abs. 5, 127b samt Überschrift, 129 Abs. 8 sowie die Anlage 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2015 treten mit 1. Jänner 2016 in Kraft.
+(9) § 41 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2011 ist auf bis zum Ablauf des 31. Dezember 2016 mit Vorsatz begangene und von Amts wegen zu verfolgende gerichtlich strafbare Handlungen anzuwenden. § 41 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2016 tritt mit 1. Jänner 2017 in Kraft und ist nur auf nach dem 31. Dezember 2016 mit Vorsatz begangene und von Amts wegen zu verfolgende gerichtlich strafbare Handlungen anzuwenden. § 43 Abs. 1 Z 2, § 46 Abs. 1, § 49 Abs. 6 und § 106 Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2016 treten mit 1. Jänner 2017 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40143425","since":"2013-01-01","amended_by":"BGBl. I Nr. 106/2012"} -->
