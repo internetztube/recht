@@ -2678,7 +2678,7 @@ Es beträgt:
 § 211b. Bei Bediensteten, bei denen das Besoldungsdienstalter nach § 12 GehG festgesetzt wird, sind Zeiten der Gerichtspraxis als Zeiten nach § 12 Abs. 3 GehG anrechenbar, soweit sie die Dauer nach § 5 Abs. 2 des Rechtspraktikantengesetzes (RPG), BGBl. Nr. 644/1987, überschreiten.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40179175","since":"2015-12-29","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 212","id":"NOR40180945","since":"2016-06-09","amended_by":"BGBl. I Nr. 39/2016"} -->
 
 **7. Teil**
 **Inkrafttreten und Vollziehung**
@@ -2846,6 +2846,7 @@ anzuwenden und
 - 5. § 66 Abs. 1, § 67, § 68, § 168 Abs. 2, § 169a, § 190 Abs. 1, § 192, § 197 Abs. 2, § 198 und § 210 sowie der Entfall des § 168a samt Überschrift jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015 mit 1. Jänner 2016,
 - 6. § 66 Abs. 12 in der Fassung des Art. 4 Z 1a lit. b des Bundesgesetzes BGBl. I Nr. 164/2015, § 170 Abs. 1 in der Fassung des Art. 4 Z 4 lit. b des Bundesgesetzes BGBl. I Nr. 164/2015, § 190 Abs. 7 in der Fassung des Art. 4 Z 5 lit. b des Bundesgesetzes BGBl. I Nr. 164/2015 und § 200 Abs. 1 in der Fassung des Art. 4 Z 7 lit. b des Bundesgesetzes BGBl. I Nr. 164/2015 mit 1. Jänner 2016,
 - 7. § 166d Abs. 2 Z 2a und § 166h Abs. 2 Z 2a jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015 mit dem der Kundmachung folgenden Tag.
+(66) § 2 Abs. 1 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 39/2016 tritt mit 1. Jänner 2017 in Kraft. Auf Personen, die bis spätestens 31. Dezember 2016 einen Antrag auf Zulassung zur Gerichtspraxis gestellt und zum Zeitpunkt der Antragstellung alle Zulassungsvoraussetzungen nach § 1 Abs. 1 und § 2 des Rechtspraktikantengesetzes, BGBl. Nr. 644/1987, erfüllt haben, ist § 2 Abs. 1 Z 5 – auch im Falle späterer Unterbrechungen der Gerichtspraxis – in der bis zum 31. Dezember 2016 geltenden Fassung weiter anzuwenden.
 
 ## § 212a
 <!-- {"label":"§ 212a","id":"NOR40168568","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
