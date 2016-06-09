@@ -1918,7 +1918,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR40167134","since":"2014-12-30","amended_by":"BGBl. I Nr. 102/2014"} -->
+<!-- {"label":"Art. 151","id":"NOR40180904","since":"2016-06-09","amended_by":"BGBl. I Nr. 41/2016"} -->
 
 Artikel 151. (1) Die Art. 78d und 118 Abs. 8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 565/1991 treten mit 1. Jänner 1992 in Kraft. Am 1. Jänner 1992 vorhandene Wachkörper bleiben in ihrem Bestand unberührt; diese Bestimmung tritt mit 1. Jänner 1992 in Kraft.
 (2) Die Art. 10 Abs. 1 Z 7, 52a, 78a bis 78c, Art. 102 Abs. 2, die Bezeichnungsänderungen im dritten Hauptstück und in Art. 102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 565/1991 treten mit 1. Mai 1993 in Kraft.
@@ -1928,8 +1928,8 @@ Artikel 151. (1) Die Art. 78d und 118 Abs. 8 in der Fassung des Bundesverfassung
 (6) Die nachstehend angeführten Bestimmungen treten in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 508/1993 wie folgt in Kraft:
 - 1. Art. 10 Abs. 1 Z 9, Art. 11 Abs. 1 Z 7 sowie Art. 11 Abs. 6, 7, 8 und 9 treten mit 1. Juli 1994 in Kraft.
 - 2. Art. 28 Abs. 5, Art. 52 Abs. 2, die Bezeichnung des früheren Art. 52 Abs. 2 und 3 als Abs. 3 und 4 sowie Art. 52b treten mit 1. Oktober 1993 in Kraft.
-- 3. (Anm.: aufgehoben durch BGBl. I Nr. 114/2000)
-(7) (Anm.: aufgehoben durch BGBl. I Nr. 127/2009)
+(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 114/2000)
+(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 127/2009)
 (7a) Art. 102 Abs. 2 in der Fassung des Bundesverfassungsgesetzes BGBl. I Nr. 2/1997 tritt mit 1. Jänner 1994 in Kraft. Art. 102 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 tritt zugleich außer Kraft.
 (8) Art. 54 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 268/1994 tritt mit 1. April 1994 in Kraft.
 (9) Art. 6 Abs. 2 und 3, Art. 26 Abs. 2, Art. 41 Abs. 2, Art. 49b Abs. 3 und Art. 117 Abs. 2 erster Satz in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 504/1994 treten mit 1. Jänner 1995 in Kraft. In den Rechtsvorschriften des Bundes und der Länder wird mit Wirkung vom 1. Jänner 1996 der Begriff „ordentlicher Wohnsitz“ in allen seinen grammatikalischen Formen durch den Begriff „Hauptwohnsitz“ in der jeweils entsprechenden grammatikalischen Form ersetzt, sofern der Begriff „ordentlicher Wohnsitz“ nicht bis zum Ablauf des 31. Dezember 1995 durch den Begriff „Wohnsitz“ ersetzt wird; vom 1. Jänner 1996 an darf der Begriff „ordentlicher Wohnsitz“ in den Rechtsvorschriften des Bundes und der Länder nicht mehr verwendet werden; solange die Landesgesetze nicht vorsehen, dass sich das Wahlrecht zum Landtag oder zum Gemeinderat nach dem Hauptwohnsitz oder nach dem Wohnsitz bestimmt, richtet es sich nach dem ordentlichen Wohnsitz. Bis zum Vorliegen des Ergebnisses der nächsten Volkszählung nach dem genannten Inkrafttretenszeitpunkt ist für die Verteilung der Zahl der Abgeordneten auf die Wahlkreise (Wahlkörper) und auf die Regionalwahlkreise (Art. 26 Abs. 2) sowie die Vertretung der Länder im Bundesrat (Art. 34) der nach dem Ergebnis der letzten Volkszählung festgestellte ordentliche Wohnsitz dem Hauptwohnsitz gleichzuhalten.
@@ -2036,6 +2036,7 @@ Art. 51a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2003 ist bis zum Abla
 - 3. Art. 14 Abs. 3 lit. a, Abs. 4 lit. a, Art. 81a Abs. 2 und Abs. 3, Art. 81b Abs. 1 (sofern nicht von Z 1 erfasst), Art. 132 Abs. 1 und 4 sowie Art. 133 Abs. 6 mit 1. August 2014.
 (57) Art. 53, Art. 57, Art. 130 Abs. 1a, Art. 136 Abs. 3a und Art. 138b in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2014 treten mit 1. Jänner 2015 in Kraft.
 (58) Art. 30a in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2014 tritt mit 1. Jänner 2015 in Kraft.
+(59) Art. 142 Abs. 2 lit. i in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2016 tritt mit 1. Jänner 2014 in Kraft. Art. 61 Abs. 1, Art. 68 Abs. 4, Art. 70 Abs. 2, Art. 78 Abs. 2, Art. 101 Abs. 2, Art. 122 Abs. 5, Art. 141 Abs. 1, Art. 142 Abs. 2 lit. b und Art. 148g Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2016 treten mit 1. Jänner 2017 in Kraft. Art. 95 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2016 tritt mit 1. Jänner 2018 in Kraft.
 
 ## Art. 152
 <!-- {"label":"Art. 152","id":"NOR12013625","since":"1991-11-01","amended_by":"BGBl. Nr. 565/1991"} -->
