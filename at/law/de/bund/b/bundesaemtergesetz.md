@@ -234,17 +234,6 @@ Züchtung und Prüfung neuer und Erhaltung wertvoller alter Trauben- und Obstsor
 - 5. Forschung und Planung auf dem Gebiet der Garten- und Landschaftsgestaltung;
 - 6. Entwicklung und Prüfung von bautechnischen Verfahren und Materialien im Garten- und Landschaftsbau.
 
-## § 22
-<!-- {"label":"§ 22","id":"NOR40151963","since":"2013-07-01","amended_by":"BGBl. I Nr. 104/2013"} -->
-
-**IV. TEIL**
-**Schlussbestimmungen**
-**In-Kraft-Treten, Aufhebung von Rechtsvorschriften und Übergangsbestimmungen**
-§ 22. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2005 in Kraft.
-(2) Mit Ablauf des 31. Dezember 2004 tritt das Bundesgesetz über die Bundesämter für Land- und Forstwirtschaft und die landwirtschaftlichen Bundesanstalten, BGBl. Nr. 515/1994, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 59/2002, außer Kraft.
-(3) Die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bestehenden Geschäfts- und Personaleinteilungen, Geschäftsordnungen und Tarife bleiben bis zu deren Neuerlassung weiter in Geltung.
-(4) § 22 Abs. 4 bis 7 in der Fassung vor dem Bundesgesetz BGBl. Nr. 104/2013 (Anm.: richtig: BGBl. I Nr. 104/2013) tritt mit Ablauf des 30. Juni 2013 außer Kraft.
-
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40053935","since":"2005-01-01"} -->
 
