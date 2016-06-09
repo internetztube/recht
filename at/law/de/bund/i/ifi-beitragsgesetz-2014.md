@@ -13,14 +13,14 @@ language_status: "official"
 # IFI-Beitragsgesetz 2014
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40166534","since":"2014-12-17"} -->
+<!-- {"label":"§ 1","id":"NOR40181615","since":"2016-06-09","amended_by":"BGBl. I Nr. 36/2016"} -->
 
 § 1. Der Bund beteiligt sich an den Wiederauffüllungen der Mittel internationaler Finanzinstitutionen, bei denen die Republik Österreich Mitglied ist, mit folgenden Beträgen:
-- 1. Dreizehnte Wiederauffüllung des Afrikanischen Entwicklungsfonds (ADFXIII) 107 475 245 EUR
+- 1. Dreizehnte Wiederauffüllung des Afrikanischen Entwicklungsfonds (ADF XIII) 107 475 245 EUR
 - 2. Außerordentliche Wiederauffüllung des Afrikanischen Entwicklungsfonds (Multilaterale Entschuldungsinitiative – MDRI) 6 961 625,06 SZR
-- 3. Siebzehnte Wiederauffüllung der Internationalen Entwicklungsorganisation (IDA17) 380 780 000 EUR
+- 3. Siebzehnte Wiederauffüllung der Internationalen Entwicklungsorganisation (IDA 17) 540 530 000 EUR
 - 4. Außerordentliche Wiederauffüllung der Internationalen Entwicklungsorganisation (Multilaterale Entschuldungsinitiative – MDRI) 25 430 000 SZR
-- 5. Sechste Wiederauffüllung des von der Internationalen Bank für Wiederaufbau und Entwicklung verwalteten Globalen Umweltfazilität-Treuhandfonds (GEF6) 50 280 000 EUR
+- 5. Sechste Wiederauffüllung des von der Internationalen Bank für Wiederaufbau und Entwicklung verwalteten Globalen Umweltfazilität-Treuhandfonds (GEF 6) 50 280 000 EUR
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40166535","since":"2014-12-17"} -->
