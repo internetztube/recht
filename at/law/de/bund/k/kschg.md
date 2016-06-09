@@ -589,7 +589,7 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 § 41. Mit dem Inkrafttreten dieses Bundesgesetzes tritt der Art. 8 Z 6 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich vom 24. Dezember 1938, deutsches RGBl. 1 Seite 1999, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976, außer Kraft. Diese Bestimmung ist jedoch auf Handelsgeschäfte, die vor diesem Zeitpunkt geschlossen worden sind, weiterhin anzuwenden.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40173438","since":"2015-08-14","amended_by":"BGBl. I Nr. 105/2015"} -->
+<!-- {"label":"§ 41a","id":"NOR40180998","since":"2016-06-09","amended_by":"BGBl. I Nr. 35/2016"} -->
 
 § 41a. (1) Die §§ 3 Abs. 1, 16 Abs. 1 Z 1, 19 Z 2 und 26b sowie die §§ 12a, 26c und 31b bis 31f in der Fassung des Bundesgesetzes BGBl. Nr. 247/1993 treten mit demselben Zeitpunkt in Kraft wie das Abkommen über den Europäischen Wirtschaftsraum, die §§ 31b bis 31f jedoch frühestens mit 1. Mai 1994.
 (2) Die neuen Bestimmungen sind auf Verträge, die vor den im Abs. 1 genannten Zeitpunkten geschlossen worden sind, nicht anzuwenden.
@@ -624,6 +624,7 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 (28) § 6a in der Fassung des Zahlungsverzugsgesetzes, BGBl. I Nr. 50/2013, tritt mit 16. März 2013 in Kraft und ist in dieser Fassung auf Verträge anzuwenden, die ab dem 16. März 2013 geschlossen werden. Auf Verträge, die vor dem 16. März 2013 geschlossen wurden, sind die bisherigen Bestimmungen weiter anzuwenden; wenn solche früher geschlossenen Verträge jedoch wiederholte Geldleistungen vorsehen, gelten die neuen Bestimmungen für diejenigen Zahlungen, die ab dem 16. März 2013 fällig werden.
 (29) §§ 3, 5a, 5b, 6b, 6c, 7a, 7b, 26d Abs. 5, 28a Abs. 1, 30a Abs. 3 und § 32 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2014 sowie die mit diesem Bundesgesetz herbeigeführte Änderung der Paragraphenbezeichnung des bisherigen § 5j treten mit 13. Juni 2014 in Kraft. §§ 3, 5a, 5b, 6b, 6c, 7a, 7b, 26d Abs. 5 und 30a Abs. 3 in der Fassung dieses Bundesgesetzes sind auf Verträge anzuwenden, die ab dem 13. Juni 2014 geschlossen werden; für die in § 5a Abs. 2 Z 9 angeführten Verträge ist § 6c aber erst ab dem 1. Juli 2015 anzuwenden. Die bisherigen §§ 5c bis 5i und 26 bis 26b sowie die bisherige Überschrift vor § 5a treten mit Ablauf des 12. Juni 2014 außer Kraft; sie sowie §§ 5a, 5b, 26d und 30a in der bisherigen Fassung sind jedoch weiterhin auf vor dem 13. Juni 2014 geschlossene Verträge anzuwenden.
 (30) § 28a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2015 tritt mit 9. Jänner 2016 in Kraft.
+(31) § 28a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2016 tritt mit 18. September 2016 in Kraft.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40050352","since":"2004-07-01","amended_by":"BGBl. I Nr. 12/2004"} -->
