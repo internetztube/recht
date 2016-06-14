@@ -651,6 +651,11 @@ Früher errichtete Vereine, welche eine Concession zu den im §. 93 bezeichneten
 
 § 94g. § 89 tritt mit Ablauf des 31. Dezember 2015 außer Kraft.
 
+## § 94h
+<!-- {"label":"§ 94h","id":"NOR40181433","since":"2016-06-14","amended_by":"BGBl. I Nr. 43/2016"} -->
+
+§ 94h. § 22 Abs. 7 und § 24c Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 treten mit 17. Juni 2016 in Kraft. § 22 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 tritt mit 20. Juli 2015 in Kraft; die Anwendbarkeit richtet sich nach § 94f. § 24c Abs. 6 Z 2 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 ist erstmals auf die Abschlussprüfung von Geschäftsjahren anzuwenden, die nach dem 16. Juni 2016 beginnen.
+
 ## § 95
 <!-- {"label":"§ 95","id":"NOR12019958","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
@@ -685,6 +690,14 @@ Durch dieses Bundesgesetz werden für Genossenschaften geltende Bestimmungen in 
 **Hinweis auf Umsetzung**
 **(Anm.: aus BGBl. I Nr. 70/2008, zu den §§ 1, 15, 22, 24 und 24c bis 24e, RGBl. Nr. 70/1873)**
 § 1. Durch dieses Bundesgesetz werden die Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates vom 17.5.2006 über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, zur Änderung der Richtlinien 78/660/EWG und 83/349/EWG des Rates und zur Aufhebung der Richtlinie 48/253/EWG des Rates, ABl. Nr. L 157 S. 87 vom 9.6.2006, sowie die Richtlinie 2006/46/EG des Europäischen Parlaments und des Rates vom 14.6.2006 zur Änderung der Richtlinien des Rats 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen, 83/349/EWG über den konsolidierten Abschluss, 86/635/EWG über den Jahresabschluss und den konsolidierten Abschluss von Banken und anderen Finanzinstituten und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Versicherungsunternehmen, ABl. Nr. L 224 S. 1 vom 16.8.2006, umgesetzt.
+
+## Art. 15
+<!-- {"label":"Art. 15","id":"NOR40181435","since":"2016-06-14"} -->
+
+**Artikel 15**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 43/2016, zu den §§ 22 und 24c, RGBl. Nr. 70/1873)**
+Mit diesem Bundesgesetz wird die Richtlinie 2014/56/EU Richtlinie 2014/56/EU zur Änderung der Richtlinie 2006/43/EG über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, ABl. Nr. L 158 vom 27.05.2014 S. 196 umgesetzt.
 
 ## Art. 23
 <!-- {"label":"Art. 23","id":"NOR12160142","since":"1991-01-01"} -->
