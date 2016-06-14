@@ -3223,7 +3223,7 @@ Haben die zuständigen Behörden eines Mitgliedstaats eine mit diesem Absatz ver
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40178021","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+<!-- {"label":"§ 107","id":"NOR40181472","since":"2016-06-14","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3329,6 +3329,7 @@ Haben die zuständigen Behörden eines Mitgliedstaats eine mit diesem Absatz ver
 (89) (Verfassungsbestimmung) § 38 Abs. 2 Z 11 und 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2015 sind erstmals für Zeiträume ab 1. März 2015 anzuwenden.
 (90) § 69a Abs. 4 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2015 tritt mit 1. Jänner 2016 in Kraft und ist auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen.
 (91) Das Inhaltsverzeichnis hinsichtlich des § 33 und § 33 in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2015 treten mit 21. März 2016 in Kraft.
+(92) § 43 Abs. 1, § 60a, § 61 Abs. 3, § 62 Z 6a, § 63 Abs. 8 sowie § 63b Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 treten mit 17. Juni 2016 in Kraft und sind erstmals auf die Abschlussprüfung von Geschäftsjahren anzuwenden, die nach dem 16. Juni 2016 beginnen. § 57 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 tritt mit 15. August 2015 in Kraft. § 63a Abs. 4 und § 103u in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 treten mit 17. Juni 2016 in Kraft.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
@@ -3390,6 +3391,14 @@ Dieses Bundesgesetz dient dem Wirksamwerden
 **Hinweis auf Umsetzung**
 **(Anm.: aus BGBl. I Nr. 70/2008, zu den §§ 21d, 61 und 63b, BGBl. Nr. 532/1993)**
 § 1. Durch dieses Bundesgesetz werden die Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates vom 17.5.2006 über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, zur Änderung der Richtlinien 78/660/EWG und 83/349/EWG des Rates und zur Aufhebung der Richtlinie 48/253/EWG des Rates, ABl. Nr. L 157 S. 87 vom 9.6.2006, sowie die Richtlinie 2006/46/EG des Europäischen Parlaments und des Rates vom 14.6.2006 zur Änderung der Richtlinien des Rats 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen, 83/349/EWG über den konsolidierten Abschluss, 86/635/EWG über den Jahresabschluss und den konsolidierten Abschluss von Banken und anderen Finanzinstituten und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Versicherungsunternehmen, ABl. Nr. L 224 S. 1 vom 16.8.2006, umgesetzt.
+
+## Art. 15
+<!-- {"label":"Art. 15","id":"NOR40181474","since":"2016-06-14"} -->
+
+**Artikel 15**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 43/2016, zu den §§ 43, 57, 60a, 61, 62, 63, 63a und 63b, BGBl. Nr. 532/1993)**
+Mit diesem Bundesgesetz wird die Richtlinie 2014/56/EU Richtlinie 2014/56/EU zur Änderung der Richtlinie 2006/43/EG über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, ABl. Nr. L 158 vom 27.05.2014 S. 196 umgesetzt.
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40174464","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
