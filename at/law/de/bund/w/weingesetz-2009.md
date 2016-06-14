@@ -13,12 +13,12 @@ language_status: "official"
 # Weingesetz 2009
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40111438","since":"2009-11-18"} -->
+<!-- {"label":"§ 1","id":"NOR40181259","since":"2016-06-14","amended_by":"BGBl. I Nr. 47/2016"} -->
 
 **Anwendungsbereich**
 § 1. Dieses Bundesgesetz regelt das Inverkehrbringen von
-- 1. Wein und sonstigen Erzeugnissen, die unter den Anwendungsbereich der Verordnung (EG) Nr. 1234/2007 über eine gemeinsame Organisation der Agrarmärkte und mit Sondervorschriften für bestimmte landwirtschaftliche Erzeugnisse (Verordnung über die einheitliche GMO), ABl. Nr. L 299 vom 16.11.2007 S. 1, fallen, ausgenommen Traubensaft und Weinessig,
-- 2. Erzeugnissen, die unter die Verordnung (EWG) Nr. 1601/1991 zur Festlegung der allgemeinen Regeln für die Begriffsbestimmung, Bezeichnung und Aufmachung aromatisierter Weine, aromatisierter weinhaltiger Getränke und aromatisierter weinhaltiger Cocktails, ABl. Nr. L 149 vom 14.6.1991 S. 1, fallen,
+- 1. Wein und sonstigen Erzeugnissen, die unter die Verordnung (EU) Nr. 1308/2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007, ABl. Nr. L 347 vom 20.12.2013 S. 671, fallen, ausgenommen Traubensaft und Weinessig,
+- 2. Erzeugnissen, die unter die Verordnung (EU) Nr. 251/2014 über die Begriffsbestimmung, Beschreibung, Aufmachung und Etikettierung von aromatisierten Weinerzeugnissen sowie den Schutz geografischer Angaben für aromatisierte Weinerzeugnisse und zur Aufhebung der Verordnung (EWG) Nr. 1601/91, ABl. Nr. L 84 vom 20.03.2014 S. 14, fallen,
 - 3. Obstweinerzeugnissen,
 - 4. weinhaltigen Getränken, entalkoholisiertem Wein und alkoholarmem Wein sowie
 - 5. Weinbehandlungsmitteln.
@@ -42,10 +42,10 @@ language_status: "official"
 (2) Das Inverkehrbringen von Erzeugnissen gemäß § 1 ist ausschließlich zulässig, wenn diese den Vorschriften der Europäischen Gemeinschaft und dieses Bundesgesetzes entsprechen. Bei Beurteilung dieser Erzeugnisse ist jedoch auch zu berücksichtigen, ob sich ihre etwaige den weinrechtlichen Vorschriften nicht entsprechende Beschaffenheit bloß aus der Besonderheit jener Phase des Inverkehrbringens ergibt, aus der sie stammt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40111440","since":"2009-11-18"} -->
+<!-- {"label":"§ 3","id":"NOR40181260","since":"2016-06-14","amended_by":"BGBl. I Nr. 47/2016"} -->
 
 **Önologische Verfahren und Behandlungen**
-§ 3. (1) Es sind ausschließlich önologische Verfahren und Behandlungen zulässig, die in den Vorschriften der Europäischen Gemeinschaft oder in diesem Bundesgesetz vorgesehen sind.
+§ 3. (1) Es sind ausschließlich önologische Verfahren und Behandlungen zulässig, die in den Vorschriften der Europäischen Gemeinschaft oder in diesem Bundesgesetz vorgesehen sind. Der Zusatz von Sorbinsäure über 15 mg/l (Anhang I A Z 11 der Verordnung (EG) Nr. 606/2009 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2008 hinsichtlich der Weinbauerzeugniskategorien, der önologischen Verfahren und der diesbezüglichen Einschränkungen, ABl. Nr. L 193 vom 24.07.2009 S. 1) und Dimethyldicarbonat (DMDC, Anhang I A Z 34 der Verordnung (EG) Nr. 606/2009) ist bei Qualitätswein und Landwein unzulässig.
 (2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung Vorschriften über önologische Verfahren und Behandlungen sowie über Reinheitsanforderungen für die zugesetzten Stoffe festzulegen und vorzuschreiben, dass in Erzeugnissen gemäß § 1 bestimmte Stoffe nicht oder nur in bestimmten Mengen enthalten sein dürfen.
 (3) Sofern es nicht nach den Bestimmungen dieses Bundesgesetzes oder Vorschriften der Europäischen Gemeinschaft erlaubt ist, ist das Zusetzen von Stoffen verboten.
 (4) Wer beabsichtigt, gewerbsmäßig in erster Vertriebsstufe Weinbehandlungsmittel in Verkehr zu bringen, hat dem Bundesamt für Weinbau in Eisenstadt oder der Höheren Bundeslehranstalt und Bundesamt für Wein- und Obstbau in Klosterneuburg („Bundesämter“) eine Probe des Weinbehandlungsmittels in Originalverpackung samt Produktbeschreibung vorzulegen. Über die gemeldeten Weinbehandlungsmittel ist an beiden Bundesämtern ein übereinstimmendes Verzeichnis zu führen und öffentlich zugänglich zu machen. Die Aufnahme eines Weinbehandlungsmittels in dieses Verzeichnis ist nicht zulässig, wenn der begründete Verdacht besteht, dass dieses Weinbehandlungsmittel nicht den Vorschriften der Europäischen Gemeinschaft oder dieses Bundesgesetzes entspricht. Weinbehandlungsmittel dürfen ausschließlich in Verkehr gebracht werden, wenn sie in dieses Verzeichnis aufgenommen sind. Das Inverkehrbringen eines bereits verzeichneten Weinbehandlungsmittels ist bei Bestehen eines begründeten Verdachtes, dass dieses Weinbehandlungsmittel nicht den Vorschriften der Europäischen Gemeinschaft oder dieses Bundesgesetzes entspricht, zu untersagen.
@@ -54,11 +54,11 @@ language_status: "official"
 (7) Im Falle einer wiederholten Zuwiderhandlung gegen die Bestimmungen des Abs. 6 hat die Bundeskellereiinspektion die jeweils zuständige Beratungsstelle der Interessenvertretungen oder der Länder zum Zwecke einer Beratung zu verständigen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40111441","since":"2009-11-18"} -->
+<!-- {"label":"§ 4","id":"NOR40181261","since":"2016-06-14","amended_by":"BGBl. I Nr. 47/2016"} -->
 
 **Alkoholerhöhung (Anreicherung)**
-§ 4. (1) Die Erhöhung des natürlichen Alkoholgehaltes ist nach Maßgabe von Anhang XVa der Verordnung (EG) Nr. 1234/2007 zulässig. Nach Anwendung eines derartigen Verfahrens darf bei Qualitätswein und Landwein ein Gehalt von 15 g unvergorenem Zucker je Liter nicht überschritten werden.
-(2) Die Erhöhung des natürlichen Alkoholgehaltes von Erzeugnissen, die zur Herstellung von Rotwein geeignet sind, ist nach Maßgabe von Anhang XVa B 7 a der Verordnung (EG) Nr. 1234/2007 bis zu einem Gesamtalkoholgehalt von 12,5% vol. zulässig. Die Erhöhung des natürlichen Alkoholgehaltes von Erzeugnissen, die zur Herstellung von Landwein oder Qualitätswein geeignet sind, ist nach Maßgabe von Anhang XVa B 7 b der Verordnung (EG) Nr. 1234/2007 bis zu einem Gesamtalkoholgehalt von 13,5% vol. bei weißem Landwein oder Qualitätswein sowie bis zu 14,5% vol. bei rotem Landwein oder Qualitätswein zulässig.
+§ 4. (1) Die Erhöhung des natürlichen Alkoholgehaltes ist nach Maßgabe von Anhang VIII Teil I der Verordnung (EU) Nr. 1308/2013 zulässig. Nach Anwendung eines derartigen Verfahrens darf bei Qualitätswein und Landwein ein Gehalt von 18 g unvergorenem Zucker je Liter nicht überschritten werden.
+(2) Die Erhöhung des natürlichen Alkoholgehaltes von Erzeugnissen, die zur Herstellung von Rotwein geeignet sind, ist nach Maßgabe von Anhang VIII Teil I B 7 a der Verordnung (EU) Nr. 1308/2013 bis zu einem Gesamtalkoholgehalt von 12,5% vol. zulässig. Die Erhöhung des natürlichen Alkoholgehaltes von Erzeugnissen, die zur Herstellung von Landwein oder Qualitätswein geeignet sind, ist nach Maßgabe von Anhang VIII Teil I B 7 b der Verordnung (EU) Nr. 1308/2013 bis zu einem Gesamtalkoholgehalt von 13,5% vol. bei weißem Landwein oder Qualitätswein sowie bis zu 14,5% vol. bei rotem Landwein oder Qualitätswein zulässig.
 (3) Bei Kabinettwein und Prädikatswein ist eine Erhöhung des natürlichen Alkoholgehaltes nicht zulässig.
 
 ## § 5
@@ -83,24 +83,24 @@ so nachteilig verändert sind, dass sie von der normalen Beschaffenheit von Erze
 (5) Bei Erzeugnissen ist das Verschneiden verboten, wenn auch nur ein für den Verschnitt bestimmter Anteil verfälscht, nachgemacht, gesundheitsschädlich oder verdorben ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40111444","since":"2009-11-18"} -->
+<!-- {"label":"§ 7","id":"NOR40181262","since":"2016-06-14","amended_by":"BGBl. I Nr. 47/2016"} -->
 
 **Traubenmost, Sturm**
-§ 7. (1) Traubenmost gemäß Anhang XIb Z 10 der Verordnung (EG) Nr. 1234/2007, der ausschließlich aus Trauben stammt, die in Österreich geerntet und verarbeitet wurden, darf zwischen 1. August und 31. Dezember des Erntejahres als österreichischer Traubenmost für den unmittelbaren menschlichen Verbrauch in Verkehr gebracht werden.
-(2) Teilweise gegorener Traubenmost gemäß Anhang XIb Z 11 der Verordnung (EG) Nr. 1234/2007 darf als Sturm für den unmittelbaren menschlichen Verbrauch in Verkehr gebracht werden, wenn er ausschließlich aus Trauben stammt, die in Österreich geerntet und verarbeitet wurden. Ein Inverkehrbringen darf zwischen 1. August und 31. Dezember des jeweiligen Erntejahres erfolgen, solange sich das Erzeugnis im Zustand der Gärung befindet. Die Gärung darf jedoch im Zuge der Behandlung gehemmt oder unterbrochen und vor der Abgabe an den Verbraucher wieder eingeleitet werden.
-(3) Der Begriff „Sturm“ ist ein traditioneller Begriff im Sinne von Art. 118u Abs. 1 lit. b der Verordnung (EG) Nr. 1234/2007 in Verbindung mit Anhang XII Teil B der Verordnung (EG) Nr. 607/2009 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2008 hinsichtlich der geschützten Ursprungsbezeichnungen und geografischen Angaben, der traditionellen Begriffe sowie der Kennzeichnung und Aufmachung bestimmter Weinbauerzeugnisse, ABl. Nr. L 193 vom 6.6.2009 S. 1. Er ersetzt die gemeinschaftsrechtliche Verkehrsbezeichnung „teilweise gegorener Traubenmost g.g.A.“ mit einer geografischen Angabe im Sinne von Art. 118b Abs. 1 lit. b der Verordnung (EG) Nr. 1234/2007. Die Herkunft der Trauben für „Sturm“ sind die Weinbauregionen Weinland, Steirerland oder Bergland.
+§ 7. (1) Traubenmost gemäß Anhang VI Teil II Z 10 der Verordnung (EU) Nr. 1308/2013, der ausschließlich aus Trauben stammt, die in Österreich geerntet und verarbeitet wurden, darf zwischen 1. August und 31. Dezember des Erntejahres als österreichischer Traubenmost für den unmittelbaren menschlichen Verbrauch in Verkehr gebracht werden.
+(2) Teilweise gegorener Traubenmost gemäß Anhang VI Teil II Z 10 der Verordnung (EU) Nr. 1308/2013 darf als Sturm für den unmittelbaren menschlichen Verbrauch in Verkehr gebracht werden, wenn er ausschließlich aus Trauben stammt, die in Österreich geerntet und verarbeitet wurden. Ein Inverkehrbringen darf zwischen 1. August und 31. Dezember des jeweiligen Erntejahres erfolgen, solange sich das Erzeugnis im Zustand der Gärung befindet. Die Gärung darf jedoch im Zuge der Behandlung gehemmt oder unterbrochen und vor der Abgabe an den Verbraucher wieder eingeleitet werden.
+(3) Der Begriff „Sturm“ ist ein traditioneller Begriff im Sinne von Art. 112 der Verordnung (EU) Nr. 1308/2013 in Verbindung mit Anhang XII Teil B der Verordnung (EG) Nr. 607/2009 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2008 hinsichtlich der geschützten Ursprungsbezeichnungen und geografischen Angaben, der traditionellen Begriffe sowie der Kennzeichnung und Aufmachung bestimmter Weinbauerzeugnisse, ABl. Nr. L 193 vom 6.6.2009 S. 1. Er ersetzt die gemeinschaftsrechtliche Verkehrsbezeichnung „teilweise gegorener Traubenmost g.g.A.“ mit einer geografischen Angabe im Sinne von Art. 93 Abs. 1 lit. b der Verordnung (EU) Nr. 1308/2013. Die Herkunft der Trauben für „Sturm“ sind die Weinbauregionen Weinland, Steirerland oder Bergland. Sturm darf einen Gesamtalkoholgehalt von höchstens 13,5% vol. (weiß) bzw. 14,5% vol. (rot) aufweisen. Der für Landwein geltende Grenzwert von 15 g unvergorenem Zucker je Liter ist für Sturm nicht anwendbar. Nicht angereicherter Wein und nicht angereicherter Landwein dürfen einen Gesamtalkoholgehalt von höchstens 15% vol. aufweisen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40111445","since":"2009-11-18"} -->
+<!-- {"label":"§ 8","id":"NOR40181263","since":"2016-06-14","amended_by":"BGBl. I Nr. 47/2016"} -->
 
 **Wein ohne geschützte Ursprungsbezeichnung oder geografische Angabe mit Rebsorten- oder Jahrgangsbezeichnung**
-§ 8. (1) Wein ohne geschützte Ursprungsbezeichnung oder geografische Angabe mit der Angabe von Rebsorte(n) oder Jahrgang gemäß Art. 118z Abs. 2 der Verordnung (EG) Nr. 1234/2007 hat in Aussehen, Geruch und Geschmack frei von Fehlern zu sein sowie im Sinne von Art. 63 Abs. 3 lit. a der VO (EG) Nr. 607/2009 hinsichtlich Rebsorte(n) und Jahrgang die diesen Bezeichnungen typische Eigenart aufzuweisen. In Hinblick darauf darf die Hektarhöchstmenge gemäß § 23 bei Wein gemäß Anhang XIb Z 1 der Verordnung (EG) Nr. 1234/2007 nicht überschritten werden. Der als Weinsäure berechnete Gesamtsäuregehalt hat mindestens 4 g je Liter zu betragen.
-(2) Für derartige Weine sind gemäß Art. 118z Abs. 2 lit. b i der Verordnung (EG) Nr. 1234/2007 Rebsorten mit einer geschützten Ursprungsbezeichnung oder geografischen Angabe ausgeschlossen. Zulässig sind sämtliche übrigen Qualitätsweinrebsorten gemäß § 10 Abs. 6. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann mit Verordnung weitere Rebsorten festlegen, die ebenfalls zur Herstellung für Wein ohne geschützte Ursprungsbezeichnung oder geografische Angabe mit Rebsorten- oder Jahrgangsbezeichnung zulässig sind.
-(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat gemäß Art. 118z Abs. 2 lit. a der Verordnung (EG) Nr. 1234/2007 durch Verordnung Vorschriften für Wein ohne geschützte Ursprungsbezeichnung oder geografische Angabe mit der Angabe von Rebsorte(n) oder Jahrgang zu erlassen, die sicherstellen, dass Zertifizierungs-, Genehmigungs- und Kontrollverfahren zur Gewährleistung der Richtigkeit der Angaben auf den Etiketten dieser Weine bestehen. Diese Vorschriften haben – auch in Hinblick auf die Rückverfolgbarkeit – insbesondere Titel V der Verordnung (EG) Nr. 555/2008 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2008 über die gemeinsame Marktorganisation für Wein hinsichtlich der Stützungsprogramme, des Handels mit Drittländern, des Produktionspotenzials und der Kontrolle im Weinsektor, ABl. Nr. L 170 vom 30.6.2008 S. 1, sowie der Verordnung (EG) Nr. 606/2009 zu entsprechen.
+§ 8. (1) Wein ohne geschützte Ursprungsbezeichnung oder geografische Angabe mit der Angabe von Rebsorte(n) oder Jahrgang gemäß Art. 120 Abs. 2 der Verordnung (EU) Nr. 1308/2013 hat in Aussehen, Geruch und Geschmack frei von Fehlern zu sein sowie im Sinne von Art. 63 Abs. 3 lit. a der VO (EG) Nr. 607/2009 hinsichtlich Rebsorte(n) und Jahrgang die diesen Bezeichnungen typische Eigenart aufzuweisen. In Hinblick darauf darf die Hektarhöchstmenge gemäß § 23 bei Wein gemäß Anhang VII Teil II Z 1 der Verordnung (EU) Nr. 1308/2013 nicht überschritten werden. Der als Weinsäure berechnete Gesamtsäuregehalt hat mindestens 4 g je Liter zu betragen.
+(2) Für derartige Weine sind gemäß Art. 120 Abs. 2 lit. b i der Verordnung (EU) Nr. 1308/2013 Rebsorten mit einer geschützten Ursprungsbezeichnung oder geografischen Angabe ausgeschlossen. Zulässig sind sämtliche übrigen Qualitätsweinrebsorten gemäß § 10 Abs. 6. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann mit Verordnung weitere Rebsorten festlegen, die ebenfalls zur Herstellung für Wein ohne geschützte Ursprungsbezeichnung oder geografische Angabe mit Rebsorten- oder Jahrgangsbezeichnung zulässig sind.
+(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat gemäß Art. 120 Abs. 2 lit. a der Verordnung (EU) Nr. 1308/2013 durch Verordnung Vorschriften für Wein ohne geschützte Ursprungsbezeichnung oder geografische Angabe mit der Angabe von Rebsorte(n) oder Jahrgang zu erlassen, die sicherstellen, dass Zertifizierungs-, Genehmigungs- und Kontrollverfahren zur Gewährleistung der Richtigkeit der Angaben auf den Etiketten dieser Weine bestehen. Diese Vorschriften haben – auch in Hinblick auf die Rückverfolgbarkeit – insbesondere Titel V der Verordnung (EG) Nr. 555/2008 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2008 über die gemeinsame Marktorganisation für Wein hinsichtlich der Stützungsprogramme, des Handels mit Drittländern, des Produktionspotenzials und der Kontrolle im Weinsektor, ABl. Nr. L 170 vom 30.6.2008 S. 1, sowie der Verordnung (EG) Nr. 606/2009 zu entsprechen.
 (4) Die zuständigen Behörden für die Zertifizierung, Genehmigung und Kontrolle dieser Weine gemäß Art. 63 der Verordnung (EG) Nr. 607/2009 sind die Bundeskellereiinspektion sowie das Bundesamt für Weinbau in Eisenstadt und die Höhere Bundeslehranstalt und Bundesamt für Wein- und Obstbau in Klosterneuburg. Die zuständigen Behörden haben bei der Zertifizierung, Genehmigung und Kontrolle dieser Weine den Kriterien von Art. 4 der Verordnung (EG) Nr. 882/2004 über amtliche Kontrollen zur Überprüfung der Einhaltung des Lebensmittel- und Futtermittelrechtes sowie der Bestimmungen über Tiergesundheit und Tierschutz, ABl. Nr. L 191 vom 28.5.2004 S. 1, zu entsprechen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40125922","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 9","id":"NOR40181264","since":"2016-06-14","amended_by":"BGBl. I Nr. 47/2016"} -->
 
 **Landwein**
 § 9. (1) Wein darf unter der Bezeichnung „Landwein“ in Verkehr gebracht werden, wenn
@@ -111,14 +111,14 @@ so nachteilig verändert sind, dass sie von der normalen Beschaffenheit von Erze
 - 5. der als Weinsäure berechnete Gesamtsäuregehalt mindestens 4 g je Liter beträgt,
 - 6. die Hektarhöchstmenge gemäß § 23 nicht überschritten wurde und
 - 7. er in Aussehen, Geruch und Geschmack frei von Fehlern ist.
-(2) Der Begriff „Landwein“ ist ein traditioneller Begriff im Sinne von Art. 118u Abs. 1 lit. a der Verordnung (EG) Nr. 1234/2007 in Verbindung mit Anhang XII Teil A der Verordnung (EG) Nr. 607/2009. Er ersetzt die gemeinschaftsrechtliche Verkehrsbezeichnung „Wein g.g.A.“ für Wein mit einer geografischen Angabe im Sinne von Art. 118b Abs. 1 lit. b der Verordnung (EG) Nr. 1234/2007. Die Herkunft der Trauben für „Landwein“ sind die Weinbauregionen Weinland, Steirerland oder Bergland. Abweichend von Art. 118b Abs. 1 lit. b ii der Verordnung (EG) Nr. 1234/2007 müssen 100 % der zu seiner Herstellung verwendeten Trauben ausschließlich aus einer dieser Weinbauregionen stammen.
+(2) Der Begriff „Landwein“ ist ein traditioneller Begriff im Sinne von Art. 112 der Verordnung (EU) Nr. 1308/2013 in Verbindung mit Anhang XII Teil A der Verordnung (EG) Nr. 607/2009. Er ersetzt die gemeinschaftsrechtliche Verkehrsbezeichnung „Wein g.g.A.“ für Wein mit einer geografischen Angabe im Sinne von Art. 93 Abs. 1 lit. b der Verordnung (EU) Nr. 1308/2013. Die Herkunft der Trauben für „Landwein“ sind die Weinbauregionen Weinland, Steirerland oder Bergland. Abweichend von Art. 93 Abs. 1 lit. b ii der Verordnung (EU) Nr. 1308/2013 müssen 100 % der zu seiner Herstellung verwendeten Trauben ausschließlich aus einer dieser Weinbauregionen stammen.
 (3) Die Angabe des Namens einer kleineren geografischen Einheit als die Weinbauregion sowie eine andere Verkehrsbezeichnung als Landwein (insbesondere Wein mit geschützter geografischer Angabe oder Wein g.g.A) sind unzulässig.
 (4) Die Gemeinde oder der Ortsteil, in der oder dem der Abfüller oder der Versender oder eine natürliche oder juristische Person oder Personenvereinigung, die an der Vermarktung des Weines beteiligt waren, ihren Hauptwohnsitz oder Sitz haben, ist in der Etikettierung in Schriftzeichen anzugeben, die höchstens halb so groß sein dürfen wie die für die Angabe der Weinbauregion verwendeten.
-(5) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung Vorschriften gemäß Art. 118p der Verordnung (EG) Nr. 1234/2007 zur Kontrolle der Einhaltung der Spezifikationen für Landwein zu erlassen. Diese Vorschriften haben – auch in Hinblick auf die Rückverfolgbarkeit – insbesondere den Vorschriften von Titel V der Verordnung (EG) Nr. 555/2008 sowie der Verordnung (EG) Nr. 606/2009 zu entsprechen.
-(6) Die zuständigen Behörden für die Kontrolle von Landwein gemäß Art. 118o der Verordnung (EG) Nr. 1234/2007 sind die Bundeskellereiinspektion sowie das Bundesamt für Weinbau in Eisenstadt und die Höhere Bundeslehranstalt und Bundesamt für Wein- und Obstbau in Klosterneuburg. Die zuständigen Behörden haben bei der Kontrolle von Landwein den Kriterien von Art. 4 der Verordnung (EG) Nr. 882/2004 zu entsprechen.
+(5) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung Vorschriften zur Kontrolle der Einhaltung der Spezifikationen für Landwein zu erlassen. Diese Vorschriften haben – auch in Hinblick auf die Rückverfolgbarkeit – insbesondere den Vorschriften von Titel V der Verordnung (EG) Nr. 555/2008 sowie der Verordnung (EG) Nr. 606/2009 zu entsprechen.
+(6) Die zuständigen Behörden für die Kontrolle von Landwein gemäß Art. 93 Abs. 1 lit. b ii der Verordnung (EU) Nr. 1308/2013 sind die Bundeskellereiinspektion sowie das Bundesamt für Weinbau in Eisenstadt und die Höhere Bundeslehranstalt und Bundesamt für Wein- und Obstbau in Klosterneuburg. Die zuständigen Behörden haben bei der Kontrolle von Landwein den Kriterien von Art. 4 der Verordnung (EG) Nr. 882/2004 zu entsprechen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40111447","since":"2009-11-18"} -->
+<!-- {"label":"§ 10","id":"NOR40181265","since":"2016-06-14","amended_by":"BGBl. I Nr. 47/2016"} -->
 
 **Qualitätswein**
 § 10. (1) Wein darf unter der Bezeichnung „Qualitätswein“ in Verkehr gebracht werden, wenn
@@ -130,33 +130,33 @@ so nachteilig verändert sind, dass sie von der normalen Beschaffenheit von Erze
 - 6. der als Weinsäure berechnete Gesamtsäuregehalt mindestens 4 g je Liter beträgt,
 - 7. die Hektarhöchstmenge gemäß § 23 nicht überschritten wurde und
 - 8. er in Aussehen, Geruch und Geschmack frei von Fehlern ist.
-(2) Der Begriff „Qualitätswein“ ist ein traditioneller Begriff im Sinne von Art. 118u Abs. 1 lit. a der Verordnung (EG) Nr. 1234/2007 in Verbindung mit Anhang XII Teil A der VO (EG) Nr. 607/2009. Er ersetzt die gemeinschaftsrechtliche Verkehrsbezeichnung „Wein g.U.“ für Wein mit einer Ursprungsbezeichnung im Sinne von Art. 118b Abs. 1 lit. b der Verordnung (EG) Nr. 1234/2007. Die Herkunftsgebiete der Trauben für Qualitätswein sind die Weinbaugebiete gemäß § 21 Abs. 3. Die Angabe der Verkehrsbezeichnung „Wein mit geschützter Ursprungsbezeichnung“ oder „Wein g.U.“ am Etikett ist unzulässig. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung Rechts- und Verwaltungsvorschriften gemäß Art. 118f Abs. 6 der Verordnung (EG) Nr. 1234/2007 für das nationale Vorverfahren betreffend Anträge auf den Schutz einer Ursprungsbezeichnung oder geografischen Angabe für Qualitätsweine oder Landweine zu erlassen.
+(2) Der Begriff „Qualitätswein“ ist ein traditioneller Begriff im Sinne von Art. 112 der Verordnung (EU) Nr. 1308/2013 in Verbindung mit Anhang XII Teil A der VO (EG) Nr. 607/2009. Er ersetzt die gemeinschaftsrechtliche Verkehrsbezeichnung „Wein g.U.“ für Wein mit einer Ursprungsbezeichnung im Sinne von Art. 93 Abs. 1 lit. b der Verordnung (EU) Nr. 1308/2013 Nr. 1234/2007. Die Herkunftsgebiete der Trauben für Qualitätswein sind die Weinbaugebiete gemäß § 21 Abs. 3. Die Angabe der Verkehrsbezeichnung „Wein mit geschützter Ursprungsbezeichnung“ oder „Wein g.U.“ am Etikett ist unzulässig. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung Rechts- und Verwaltungsvorschriften gemäß Art. 96 der Verordnung (EU) Nr. 1308/2013 für das nationale Vorverfahren betreffend Anträge auf den Schutz einer Ursprungsbezeichnung oder geografischen Angabe für Qualitätsweine oder Landweine zu erlassen.
 (3) Qualitätswein darf innerhalb und außerhalb des Bundesgebietes nur dann an den Verbraucher abgegeben werden, wenn er staatlich geprüft ist. Auf dem Etikett ist die staatliche Prüfnummer anzugeben.
 (4) Der Antragsteller für die Erteilung einer staatlichen Prüfnummer muss in einem Mitgliedstaat der Europäischen Gemeinschaft einen festen Sitz oder Wohnsitz haben. Befindet sich der feste Sitz oder Wohnsitz des Antragstellers nicht in Österreich, ist der Bescheid über die Erteilung der staatlichen Prüfnummer erst nach Eingang der Untersuchungsgebühr zuzustellen.
 (5) Qualitätswein darf unter der Bezeichnung „Kabinett“ oder „Kabinettwein“ in Verkehr gebracht werden, wenn
-- 1. der Saft der Trauben ein Mostgewicht von mindestens 17 KMW aufgewiesen hat,
+- 1. der Saft der Trauben ein Mostgewicht von mindestens 17° KMW aufgewiesen hat,
 - 2. keine Anreicherung stattgefunden hat,
-- 3. der Gehalt an unvergorenem Zucker höchstens 9 g je Liter beträgt,
-- 4. der Gesamtalkoholgehalt höchstens 13% vol. beträgt und
+- 3. der Gehalt an unvergorenem Zucker höchstens 4 g je Liter beträgt, oder 9 g je Liter, sofern der in Gramm je Liter ausgedrückte Gesamtsäuregehalt höchstens um 2 g je Liter niedriger ist als der Restzuckergehalt,
+- 4. der vorhandene Alkoholgehalt höchstens 12,9 vol. beträgt, und
 - 5. keine Süßung stattgefunden hat.
 (6) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung jene Rebsorten festzulegen, die auf Grund des Klimas und der Bodenbeschaffenheit geeignet sind, hochwertige Keltertrauben hervorzubringen (Qualitätsweinrebsorten).
-(7) Wein darf unter der Bezeichnung „Districtus Austriae Controllatus“ oder „DAC“ in Verkehr gebracht werden, wenn er zusätzlich den gemäß § 34 Abs. 1 festgesetzten Bedingungen für regionaltypische Qualitätsweine mit Herkunftsprofilen entspricht. Die Bezeichnung „Districtus Austriae Controllatus“ oder „DAC“ ist in Verbindung mit dem jeweiligen durch Verordnung gemäß § 34 Abs. 1 festgelegten Gebiet anzugeben. Entspricht die Bezeichnung einer geografischen Angabe gemäß § 21, so darf diese nur in Verbindung mit der Angabe „Districtus Austriae Controllatus“ oder „DAC“ und unter den entsprechenden Voraussetzungen verwendet werden. Der Begriff „Districtus Austriae Controllatus“ oder „DAC“ ist ein traditioneller Begriff im Sinne von Art. 118u Abs. 1 lit. a der Verordnung (EG) Nr. 1234/2007 in Verbindung mit Anhang XII Teil A der VO (EG) Nr. 607/2009.
+(7) Wein darf unter der Bezeichnung „Districtus Austriae Controllatus“ oder „DAC“ in Verkehr gebracht werden, wenn er zusätzlich den gemäß § 34 Abs. 1 festgesetzten Bedingungen für regionaltypische Qualitätsweine mit Herkunftsprofilen entspricht. Die Bezeichnung „Districtus Austriae Controllatus“ oder „DAC“ ist in Verbindung mit dem jeweiligen durch Verordnung gemäß § 34 Abs. 1 festgelegten Gebiet anzugeben. Entspricht die Bezeichnung einer geografischen Angabe gemäß § 21, so darf diese nur in Verbindung mit der Angabe „Districtus Austriae Controllatus“ oder „DAC“ und unter den entsprechenden Voraussetzungen verwendet werden. Der Begriff „Districtus Austriae Controllatus“ oder „DAC“ ist ein traditioneller Begriff im Sinne von Art. 112 der Verordnung (EU) Nr. 1308/2013 in Verbindung mit Anhang XII Teil A der VO (EG) Nr. 607/2009.
 (8) Die Bezeichnung mit dem Namen einer kleineren geografischen Einheit als das Weinbaugebiet ist auch dann zulässig, wenn
 - 1. der Wein mit einem Erzeugnis gesüßt worden ist, das im gleichen Weinbaugebiet gewonnen wurde, oder
 - 2. der Wein aus einer Mischung von Trauben, Traubenmosten oder Jungweinen, die aus einer geografischen Einheit stammen, deren Name für die Bezeichnung vorgesehen ist, mit einem Erzeugnis gewonnen wurde, das zwar im gleichen Weinbaugebiet, aber außerhalb der genannten geografischen Einheit gewonnen wurde, sofern der Qualitätswein zu mindestens 85 % aus Trauben gewonnen wurde, die in der geografischen Einheit geerntet wurden, deren Namen er trägt.
-(9) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung Vorschriften gemäß Art. 118p der Verordnung (EG) Nr. 1234/2007 zur Kontrolle der Einhaltung der Spezifikationen für Qualitätswein zu erlassen. Diese Vorschriften haben – auch in Hinblick auf die Rückverfolgbarkeit – insbesondere den Vorschriften von Titel V der Verordnung (EG) Nr. 555/2008 sowie der Verordnung (EG) Nr. 606/2009 zu entsprechen.
-(10) Die zuständigen Behörden für die Kontrolle von Qualitätswein gemäß Art. 118o der Verordnung (EG) Nr. 1234/2007 sind die Bundeskellereiinspektion sowie das Bundesamt für Weinbau in Eisenstadt und die Höhere Bundeslehranstalt und Bundesamt für Wein- und Obstbau in Klosterneuburg. Die zuständigen Behörden haben bei der Kontrolle von Qualitätswein den Kriterien von Art. 4 der Verordnung (EG) Nr. 882/2004 zu entsprechen.
+(9) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung Vorschriften gemäß Art. 93 Abs. 1 lit. b ii der Verordnung (EU) Nr. 1308/2013 zur Kontrolle der Einhaltung der Spezifikationen für Qualitätswein zu erlassen. Diese Vorschriften haben – auch in Hinblick auf die Rückverfolgbarkeit – insbesondere den Vorschriften von Titel V der Verordnung (EG) Nr. 555/2008 sowie der Verordnung (EG) Nr. 606/2009 zu entsprechen.
+(10) Die zuständigen Behörden für die Kontrolle von Qualitätswein sind die Bundeskellereiinspektion sowie das Bundesamt für Weinbau in Eisenstadt und die Höhere Bundeslehranstalt und Bundesamt für Wein- und Obstbau in Klosterneuburg. Die zuständigen Behörden haben bei der Kontrolle von Qualitätswein den Kriterien von Art. 4 der Verordnung (EG) Nr. 882/2004 zu entsprechen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40125923","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 11","id":"NOR40181266","since":"2016-06-14","amended_by":"BGBl. I Nr. 47/2016"} -->
 
 **Prädikatswein**
 § 11. (1) Prädikatsweine oder Qualitätsweine besonderer Reife und Leseart sind folgende Qualitätsweine:
 - 1. „Spätlese“ oder „Spätlesewein“ ist Wein aus Trauben, die in vollreifem Zustand geerntet worden sind und deren Saft ein Mostgewicht von mindestens 19° KMW aufgewiesen hat;
 - 2. „Auslese“ oder „Auslesewein“ ist Spätlese, die ausschließlich aus sorgfältig ausgelesenen Trauben – unter Aussonderung aller nicht vollreifen, fehlerhaften und kranken Beeren – gewonnen wurde und deren Saft ein Mostgewicht von mindestens 21° KMW aufgewiesen hat;
 - 3. „Beerenauslese“ oder „Beerenauslesewein“ ist Wein aus dem Saft überreifer oder edelfauler Beeren, deren Saft ein Mostgewicht von mindestens 25° KMW aufgewiesen hat;
-- 4. „Ausbruch“ oder „Ausbruchwein“ ist Wein, der ausschließlich aus edelfaulen oder überreifen, auf natürliche Weise eingetrockneten Beeren stammt. Zur besseren Auslaugung des natürlichen Zuckergehaltes kann frisch gekelterter Traubenmost oder Wein, der Spätlese, Auslese oder Beerenauslese entspricht und derselben Lage entstammt, dem Lesegut zugesetzt werden; der daraus gewonnene Saft muss ein Mostgewicht von mindestens 27° KMW aufweisen;
-- 5. „Trockenbeerenauslese“ ist Beerenauslese aus größtenteils edelfaulen, weitgehend eingeschrumpften Beeren, deren Saft ein Mostgewicht von mindestens 30° KMW aufgewiesen hat;
+(Anm.: Z 4 aufgehoben durch BGBl. I Nr. 47/2016)
+- 5. „Trockenbeerenauslese“ ist Beerenauslese aus größtenteils edelfaulen, weitgehend eingeschrumpften Beeren, deren Saft ein Mostgewicht von mindestens 30° KMW aufgewiesen hat; bei einem Wein, der den Bedingungen für Trockenbeerenauslese entspricht, und aus der Freistadt Rust stammt, darf die Verkehrsbezeichnung „Trockenbeerenauslese“ durch die Verkehrsbezeichnung „Ruster Ausbruch“ ersetzt werden. Bei einem anderen Wein oder Weinbauerzeugnis darf die Bezeichnung „Ausbruch“ nicht angegeben werden. Der Gehalt an flüchtiger Säure darf im Sinn von Anhang I C Z 3 lit. a zweiter Anstrich der Verordnung (EG) Nr. 606/2009 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2008 hinsichtlich der Weinbauerzeugniskategorien, der önologischen Verfahren und der diesbezüglichen Einschränkungen, ABl. Nr. L 193 vom 24.7.2009 S. 1, bei Beerenauslese, Eiswein, Ausbruch, Trockenbeerenauslese und Strohwein 2,4 g/l nicht überschreiten.
 - 6. „Eiswein“ ist Wein, der ausschließlich aus Weintrauben hergestellt wurde, die bei der Lese und der Kelterung gefroren waren und deren Saft ein Mostgewicht von mindestens 25° KMW aufgewiesen hat; solcher Wein darf mit keiner zusätzlichen Bezeichnung gemäß Z 1 bis 5 oder 7 versehen sein; wenn der Saft ein Mostgewicht von weniger als 25° KMW aufgewiesen hat, darf dieser Wein als Qualitätswein in Verkehr gesetzt werden; er darf nicht mit anderen Prädikatsweinen verschnitten werden;
 - 7. „Strohwein“ oder „Schilfwein“ ist Wein aus vollreifen und zuckerreichen Beeren, die vor der Kelterung mindestens drei Monate auf Stroh oder Schilf gelagert oder an Schnüren aufgehängt waren und deren Saft ein Mostgewicht von mindestens 25° KMW aufgewiesen hat. Weist der Saft bereits nach mindestens zwei Monaten Lagerung ein Mostgewicht von 30° KMW oder mehr auf, so kann bereits zu diesem Zeitpunkt die Kelterung vorgenommen werden. Strohwein oder Schilfwein darf mit keiner zusätzlichen Bezeichnung gemäß Z 1 bis 6 versehen sein. Wenn der Saft ein Mostgewicht von weniger als 25° KMW – bei einer Lagerung von mehr als zwei, jedoch weniger als 3 Monaten weniger als 30° KMW – aufgewiesen hat, darf dieser Wein als Qualitätswein in Verkehr gesetzt, nicht jedoch mit anderen Prädikatsweinen verschnitten werden.
 (2) Qualitätswein darf als „Prädikatswein“ oder „Qualitätswein besonderer Reife und Leseart“ mit dem Zusatz einer der im Abs. 1 angegebenen Bezeichnungen oder unter einer der im Abs. 1 angegebenen Bezeichnungen allein nur in Verkehr gebracht werden, wenn
@@ -164,7 +164,7 @@ so nachteilig verändert sind, dass sie von der normalen Beschaffenheit von Erze
 - 2. eine Mostwäger-Bestätigung gemäß § 12 Abs. 6 ausgestellt wurde,
 - 3. keine Süßung stattgefunden hat und im Falle des Vorhandenseins einer Restsüße diese nur im Wege einer Gärungsunterbrechung hergestellt wurde und
 - 4. keine Anreicherung stattgefunden hat.
-(3) In Flaschen abgefüllte Spätlesen dürfen nicht vor dem 1. Jänner, in Flaschen abgefüllte sonstige Prädikatsweine nicht vor dem 1. Mai des auf die Ernte folgenden Jahres an den Verbraucher abgegeben werden.
+(3) Spätlesen und Auslesen dürfen nicht vor dem 1. Jänner, sonstige Prädikatsweine nicht vor dem 1. April des auf die Ernte folgenden Jahres zur Erlangung der staatlichen Prüfnummer eingereicht werden.
 (4) Soweit dies zur Überwachung der Einhaltung der Bestimmungen der §§ 7 bis 11 erforderlich ist, sind die Organe der Weinaufsicht berechtigt, eine Nachschau auch in Weingärten durchzuführen und Einsicht in die Ein- und Ausgangsbücher zu nehmen. Der Betriebsinhaber (Stellvertreter, Beauftragter) hat diese Maßnahmen zu dulden.
 
 ## § 12
@@ -186,14 +186,12 @@ so nachteilig verändert sind, dass sie von der normalen Beschaffenheit von Erze
 (9) Für die Lesegutkontrolle (Abs. 5) ist eine Verwaltungsabgabe zu entrichten. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat – im Einvernehmen mit dem Bundesminister für Finanzen – durch Verordnung eine Verwaltungsabgabe festzusetzen, die je Liter oder Kilogramm des zu kontrollierenden Lesegutes zu bemessen ist, den Mindestbetrag von fünf Euro jedoch nicht unterschreiten darf. Bei der Festsetzung ist auf den für die Tätigkeit der Organe der Weinaufsicht erforderlichen Aufwand Bedacht zu nehmen. Die Bundeskellereiinspektion hat die Verwaltungsabgabe dem im Zeitpunkt der Absichtsmeldung über den Wein Verfügungsberechtigten vorzuschreiben. Die Verwaltungsabgabe ist eine Einnahme des Bundes.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40111450","since":"2009-11-18"} -->
+<!-- {"label":"§ 13","id":"NOR40181267","since":"2016-06-14","amended_by":"BGBl. I Nr. 47/2016"} -->
 
 **Schaumwein**
-§ 13. (1) „Österreichischer Sekt“ oder „Österreichischer Qualitätsschaumwein“ darf unter dieser Bezeichnung lediglich in Verkehr gebracht werden, wenn er
-- 1. ausschließlich aus Qualitätsweinrebsorten gemäß § 10 Abs. 6 bereitet wurde und
-- 2. in Aussehen, Geruch und Geschmack frei von Fehlern ist.
-(2) Österreichischer Qualitätsschaumwein g.U. darf in der Weinbauregion des betreffenden Weinbaugebietes und in daran angrenzenden Weinbauregionen hergestellt werden.
-(3) Die geschützten Ursprungsbezeichnungen für österreichischen Qualitätsschaumwein g.U., Sekt g.U. oder Hauersekt entsprechen den Weinbaugebieten für die österreichischen Qualitätsweine, ausgenommen die Weinbaugebiete für Wein mit der Bezeichnung „Districtus Austriae Controllatus“.
+§ 13. (1) „Österreichischer Qualitätsschaumwein“ oder „Österreichischer Sekt“ dürfen unter dieser Bezeichnung lediglich in Verkehr gebracht werden, wenn er in Aussehen, Geruch und Geschmack frei von Fehlern ist.
+(2) „Österreichischer Qualitätsschaumwein“ mit „geschützter Ursprungsbezeichnung“ (g.U.) und Sekt g.U. dürfen in der Weinbauregion des betreffenden Weinbaugebietes und in daran angrenzenden Weinbauregionen hergestellt werden.
+(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann durch Verordnung auf Antrag des Nationalen Weinkomitees Bedingungen für Schaumwein und Qualitätsschaumwein g. U. in Verbindung mit den Begriffen „Klassik“, „Reserve“ oder „Große Reserve“ festlegen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40111451","since":"2009-11-18"} -->
@@ -264,7 +262,7 @@ so nachteilig verändert sind, dass sie von der normalen Beschaffenheit von Erze
 - 2. verdorbene Erzeugnisse zur Verwertung an den Verarbeitungsbetrieb abgegeben werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40111456","since":"2009-11-18"} -->
+<!-- {"label":"§ 19","id":"NOR40181268","since":"2016-06-14","amended_by":"BGBl. I Nr. 47/2016"} -->
 
 **Allgemeine Kennzeichnungsbestimmungen**
 § 19. (1) Die Kennzeichnung und Aufmachung von Erzeugnissen sowie jegliche Werbung für diese dürfen nicht irreführend, falsch oder auf sonstige Weise dazu geeignet sein, Verwechslungen oder Irreführungen hervorzurufen. Die Erzeugnisse haben beim Inverkehrbringen den Anforderungen der Richtlinie 2000/13/EG zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Etikettierung und Aufmachung von Lebensmitteln sowie die Werbung hierfür, ABl. Nr. L 109 vom 6.5.2000 S. 29, zu entsprechen.
@@ -275,58 +273,50 @@ so nachteilig verändert sind, dass sie von der normalen Beschaffenheit von Erze
 - 4. zutreffende Angaben gebraucht werden, die geeignet sind, falsche Vorstellungen über das Verarbeiten, Abfüllen oder Lagern, die Beschaffenheit, die Erzeugnisse, die Rebsorte, den Jahrgang oder sonstige Umstände zu erwecken, die für eine Bewertung bestimmend sind, oder
 - 5. Phantasiebezeichnungen gebraucht werden, die geeignet sind, fälschlich den Eindruck einer geografischen Herkunftsangabe zu erwecken, oder einen geografischen Hinweis enthalten, wenn die nach diesem Bundesgesetz oder darauf beruhenden Verordnungen erforderlichen Voraussetzungen für den Gebrauch der entsprechenden geografischen Bezeichnung nicht erfüllt sind.
 (3) Erzeugnisse dürfen weiters nicht mit krankheitsbezogenen Angaben in Verkehr gebracht werden. Nährwert- oder gesundheitsbezogene Angaben dürfen bei der Kennzeichnung und Aufmachung nur verwendet werden, wenn sie der Verordnung (EG) Nr. 1924/2006 über nährwert- oder gesundheitsbezogene Angaben über Lebensmittel, ABl. Nr. L 404 vom 30.12.2006 S. 9, entsprechen.
-(4) Bestehen Zweifel, ob die Etikettierung von Erzeugnissen den Vorschriften der Europäischen Gemeinschaft oder diesem Bundesgesetz entsprechen, hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft auf Antrag der Bundeskellereiinspektion, einer Bezirksverwaltungsbehörde oder des für die Etikettierung Verantwortlichen unter Vorlage von drei Originaletiketten innerhalb von sechs Wochen ein Feststellungsverfahren durchzuführen. Der für die Etikettierung Verantwortliche hat gegebenenfalls die Richtigkeit der zur Bezeichnung verwendeten Angaben nachzuweisen.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 47/2016)
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40111457","since":"2009-11-18"} -->
+<!-- {"label":"§ 20","id":"NOR40181269","since":"2016-06-14","amended_by":"BGBl. I Nr. 47/2016"} -->
 
 **Besondere Kennzeichnungsbestimmungen**
 § 20. (1) Soweit weinähnliche Getränke verkehrsfähig sind, müssen sie im geschäftlichen Verkehr mit einer Bezeichnung versehen sein, die eine Verwechslung mit Wein ausschließt und den Grundstoff erkennen lässt, der zur Herstellung verwendet worden ist.
-(2) In der Etikettierung ist bei Wein, Landwein und Qualitätswein, der im Inland gewonnen wurde, der Restzuckergehalt gemäß Art. 118z Abs. 1 lit. c der Verordnung (EG) Nr. 1234/2007 anzugeben.
+(2) In der Etikettierung ist bei Wein, Landwein und Qualitätswein, der im Inland gewonnen wurde, der Restzuckergehalt gemäß Art. 120 Abs. 1 lit. c der Verordnung (EU) Nr. 1308/2013 anzugeben.
 (3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann mit Verordnung Bestimmungen für die Verwendung der Begriffe „Heuriger“, „Schilcher“ und „Bergwein“ festlegen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40125925","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 21","id":"NOR40181270","since":"2016-06-14","amended_by":"BGBl. I Nr. 47/2016"} -->
 
 **Geografische Angaben inländischer Weine**
-§ 21. (1) Wein, der ausschließlich aus österreichischen Trauben bereitet und in Österreich hergestellt wurde, darf nur mit einer Bezeichnung in Verkehr gebracht werden, die auf die österreichische Herkunft hinweist, wie „Österreichischer Wein“ oder „Wein aus Österreich“. Bei der Bezeichnung eines Weines mit dem Namen einer kleineren geografischen Einheit als „Österreich“ sind folgende Angaben zu verwenden:
+§ 21. (1) Wein, der ausschließlich aus Trauben bereitet wurde, die im Inland geerntet wurden, und der im Inland hergestellt wurde, darf nur mit einer Bezeichnung in Verkehr gebracht werden, die auf die österreichische Herkunft hinweist, wie „Österreichischer Wein“, „Wein aus Österreich“ oder „Österreich“. Bei der Bezeichnung eines Weines mit dem Namen einer kleineren geografischen Einheit als „Österreich“ sind folgende Angaben zu verwenden:
 - 1. Weinbauregionen,
-- 2. Weinbaugebiete (bestimmte Anbaugebiete),
+- 2. Weinbaugebiete,
 - 3. Großlagen,
 - 4. Gemeinden (Gemeindeteil),
-- 5. Riede oder nach landesgesetzlichen Vorschriften vorgesehene Weinbaufluren in Verbindung mit dem Namen der Gemeinde (Gemeindeteil), in der die Riede oder die Weinbauflur liegt, sofern sich dieser Gemeindename (Gemeindeteil) nicht bereits aus der Abfüllerangabe ergibt.
+- 5. Rieden in Verbindung mit dem Namen der Gemeinde (Gemeindeteil), in der die Riede liegt, sofern sich dieser Gemeindename (Gemeindeteil) nicht bereits aus der Abfüllerangabe ergibt. Der Angabe einer Riedbezeichnung ist das Worte „Ried“ voranzustellen. Die Angabe einer Katastralgemeinde (eines Gemeindeteiles) ist nicht zulässig, wenn der Name der Katastralgemeinde (des Gemeindeteiles) als Riedenbezeichnung verwendet wird. In Hinblick auf das Irreführungsverbot sind Marken und Phantasiebezeichnungen unzulässig, die durch Worte oder Wortteile den unzutreffenden Eindruck einer existierenden oder nicht existierenden Herkunftsangabe erwecken; insbesondere unter Verwendung geographischer Begriffe wie „Berg“, „Hügel“ oder „Tal“.
 (2) Die Bundesländer Burgenland, Niederösterreich und Wien bilden die Weinbauregion Weinland. Die Bundesländer Kärnten, Oberösterreich, Salzburg, Tirol und Vorarlberg bilden die Weinbauregion Bergland. Das Bundesland Steiermark bildet die Weinbauregion Steirerland.
 (3) Weinbaugebiete sind:
 - 1. die Weinbaugebiete der Weinbauregion Weinland:
-  - a) Neusiedlersee:
-der politische Bezirk Neusiedl am See;
-  - b) Neusiedlersee-Hügelland:
-die politischen Bezirke Eisenstadt und Mattersburg sowie die Freistädte Rust und Eisenstadt;
-  - c) Mittelburgenland:
-der politische Bezirk Oberpullendorf;
-  - d) Südburgenland:
-die politischen Bezirke Oberwart, Güssing und Jennersdorf;
-  - e) Thermenregion:
+  - a) Thermenregion:
 die Stadt Wiener Neustadt sowie die politischen Bezirke Baden, Mödling, Neunkirchen und Wiener Neustadt;
-  - f) Kremstal:
-die Stadt Krems an der Donau und die Gemeinden Furth bei Göttweig, Gedersdorf, Imbach, Paudorf, Rohrendorf bei Krems, Senftenberg und Stratzing-Droß;
-  - g) Kamptal:
-die Gemeinden Etsdorf-Haitzendorf, Hadersdorf-Kammern, Langenlois, Lengenfeld, Schönberg am Kamp und Straß im Straßertale;
-  - h) Wagram:
-der politische Bezirk Tulln ausgenommen die Gemeinde Sitzenberg-Reidling, die Gemeinde Stetteldorf am Wagram und der Gerichtsbezirk Klosterneuburg;
-  - i) Traisental:
-die Stadt St. Pölten sowie der politische Bezirk St. Pölten und die Gemeinde Sitzenberg-Reidling;
-  - j) Carnuntum:
+  - b) Kremstal:
+die Stadt Krems an der Donau und die Gemeinden Droß, Furth bei Göttweig, Gedersdorf, Paudorf, Rohrendorf bei Krems, Senftenberg und Stratzing;
+  - c) Kamptal:
+die Gemeinden Grafenegg, Hadersdorf-Kammern, Langenlois, Lengenfeld, Schönberg am Kamp und Straß im Straßertale;
+  - d) Wagram:
+der politische Bezirk Tulln, ausgenommen die Gemeinden Atzenbrugg, Sitzenberg-Reidling und Würmla, sowie die Gemeinden Klosterneuburg, Gerasdorf bei Wien und Stetteldorf am Wagram;
+  - e) Traisental:
+die Stadt St. Pölten, der politische Bezirk St. Pölten und die Gemeinden Atzenbrugg, Sitzenberg-Reidling und Würmla;
+  - f) Carnuntum:
 der politische Bezirk Bruck an der Leitha und der Gerichtsbezirk Schwechat;
-  - k) Wachau:
-die Gemeinden Aggsbach, Bergern im Dunkelsteinerwald, Dürnstein, Mautern an der Donau, Mühldorf, Rossatz, Spitz und Weißenkirchen in der Wachau;
-  - l) Weinviertel:
+  - g) Wachau:
+die Gemeinden Aggsbach, Bergern im Dunkelsteinerwald, Dürnstein, Mautern an der Donau, Mühldorf, Rossatz-Arnsdorf, Spitz und Weißenkirchen in der Wachau;
+  - h) Weinviertel:
 die politischen Bezirke Gänserndorf, Korneuburg, ausgenommen die Gemeinde Stetteldorf am Wagram, Mistelbach, Hollabrunn und Horn;
-  - m) Wien:
+  - i) Wien:
 das Bundesland Wien;
-  - n) Burgenland:
+  - j) Burgenland:
 das Bundesland Burgenland;
-  - o) Niederösterreich:
+  - k) Niederösterreich:
 das Bundesland Niederösterreich;
 - 2. die Weinbaugebiete der Weinbauregion Bergland:
   - a) Kärnten:
@@ -344,15 +334,15 @@ das Bundesland Vorarlberg;
 sämtliche Gemeinden des politischen Bezirkes Leibnitz mit Ausnahme der Gemeinden links der Mur;
   - b) Weststeiermark:
 die Stadt Graz und die Gemeinden des politischen Bezirkes Graz-Umgebung mit Ausnahme der Gemeinden links der Mur sowie die politischen Bezirke Deutschlandsberg und Voitsberg;
-  - c) Süd-Oststeiermark:
-die politischen Bezirke Feldbach, Fürstenfeld, Hartberg, Radkersburg und Weiz sowie von den politischen Bezirken Graz-Umgebung und Leibnitz die Gemeinden links der Mur;
+  - c) Vulkanland Steiermark:
+die politischen Bezirke Hartberg-Fürstenfeld, Südoststeiermark und Weiz sowie von den politischen Bezirken Graz-Umgebung und Leibnitz die Gemeinden links der Mur;
   - d) Steiermark:
-die politischen Bezirke Leibnitz, Graz Stadt, Graz Umgebung, Deutschlandsberg, Voitsberg, Feldbach, Fürstenfeld, Hartberg, Radkersburg und Weiz;
+die politischen Bezirke Leibnitz, Graz Stadt, Graz Umgebung, Deutschlandsberg, Voitsberg, Hartberg-Fürstenfeld, Südoststeiermark und Weiz;
 - 4. die Herkunftsgebiete für regionaltypische Qualitätsweine mit Herkunftsprofilen gemäß § 34 Abs. 1.
 (4) Eine Großlage im Sinne dieses Bundesgesetzes ist eine Weinbaufläche innerhalb eines Weinbaugebietes, die die Hervorbringung gleichartiger und gleichwertiger Weine erwarten lässt. Soweit es im Interesse der Anpassung an gegebene Marktstrukturen sowie zur Erreichung eines marktkonformen Angebotes erforderlich erscheint, hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Großlagen durch Verordnung festzusetzen.
 (5) Eine Riede im Sinne dieses Bundesgesetzes ist ein Gebietsteil einer Gemeinde, der sich durch natürliche oder künstliche Grenzen oder infolge der weinbaulichen Nutzung als selbstständiger Gebietsteil darstellt und entweder schon bisher als Weinbauriede bezeichnet wurde oder infolge der Lage und Bodenbeschaffenheit die Hervorbringung gleichartiger und gleichwertiger Weine erwarten lässt.
-(6) Eine Bezeichnung gemäß Abs. 1 Z 1, 2, 3 und 5 darf, unbeschadet von § 10 Abs. 8, nur für Wein aus Trauben verwendet werden, die ausschließlich in dem angegebenen Herkunftsbereich erzeugt wurden. Liegen die Voraussetzungen des Abs. 7 vor, so darf die Bezeichnung eines Weinbaugebietes oder einer Weinbauregion auch verwendet werden, wenn die angrenzende Gemeinde in einem anderen Weinbaugebiet oder einer anderen Weinbauregion liegt.
-(7) Der Name einer Gemeinde (Gemeindeteil) darf nur für Wein aus Trauben verwendet werden, die ausschließlich im Gemeindebereich oder im Gemeindebereich und in Weingärten angrenzender Gemeinden gewonnen wurden, sofern die Weingärten von einem Betrieb der namengebenden Gemeinde aus bewirtschaftet werden und das Lesegut zur Verarbeitung dort hingebracht wurde.
+(6) Die Angabe einer Weinbauregion (Abs. 1 Z 1) und eines Weinbaugebietes (Abs. 1 Z 2) darf nur für Wein aus Trauben verwendet werden, die ausschließlich aus der angegebenen Region oder dem angegebenen Gebiet stammen. Die Angabe einer Großlage, einer Gemeinde oder einer Riede darf, in Hinblick auf § 10 Abs. 8, nur für Wein aus Trauben verwendet werden, die zumindest zu 85% aus der angegebenen Großlage, Gemeinde oder Riede stammen, und der Rest aus dem Weinbaugebiet.
+(7) Der Name einer Gemeinde, eines Weinbaugebietes und einer Weinbauregion kann jedoch auch dann angegeben werden, wenn höchstens 15% der Trauben aus einer an die namengebenden Gemeinde angrenzende Gemeinde in einem anderen Weinbaugebiet oder einer anderen Weinbauregion stammen, sofern die Weingärten von einem Betrieb der namengebenden Gemeinde aus bewirtschaftet werden und das Lesegut zur Verarbeitung dort hingebracht wurde.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40111459","since":"2009-11-18"} -->
@@ -365,31 +355,31 @@ die politischen Bezirke Leibnitz, Graz Stadt, Graz Umgebung, Deutschlandsberg, V
 erlassen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40153636","since":"2013-08-07","amended_by":"BGBl. I Nr. 177/2013"} -->
+<!-- {"label":"§ 23","id":"NOR40181271","since":"2016-06-14","amended_by":"BGBl. I Nr. 47/2016"} -->
 
 **2. Abschnitt**
 **Sonstige Vorschriften**
 **Mengenbeschränkung**
 § 23. (1) Weinbautreibende (Bewirtschafter von Weingartenflächen) dürfen je Ernte eines Jahrgangs nicht mehr als die Hektarhöchstmenge an Wein gemäß § 8, an Land-, Qualitäts- oder Prädikatswein oder an für deren Erzeugung bestimmte Weintrauben in Verkehr bringen.
-(2) Die Hektarhöchstmenge beträgt 9 000 kg Weintrauben oder 6 750 l Wein je Hektar im Rebflächenverzeichnis eingetragener und bepflanzter Weingartenfläche zur Herstellung von Wein gemäß § 8 oder von Land-, Qualitäts- oder Prädikatswein. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann durch Verordnung auf Antrag des Nationalen Weinkomitees die Hektarhöchstmenge für die Ernte eines Jahres um bis zu 20 % senken oder erhöhen, falls dies die klimatischen oder weinwirtschaftlichen Rahmenbedingungen für dieses Jahr erfordern.
+(2) Die Hektarhöchstmenge beträgt 9000 kg Weintrauben oder 6750l Wein je Hektar im Rebflächenverzeichnis eingetragener und bepflanzter Weingartenfläche zur Herstellung von Wein gemäß § 8 oder von Land-, Qualitäts- oder Prädikatswein. Nach Umstellung des Rebflächenverzeichnisses auf die inhaltlichen Anforderungen des integrierten Verwaltungs- und Kontrollsystems (siehe § 24) beträgt diese Hektarhöchstmenge 10000 kg Weintrauben oder 7500 l Wein. Bis zur Umstellung des Rebflächenverzeichnisses auf die inhaltlichen Anforderungen des integrierten Verwaltungs- und Kontrollsystems kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft durch Verordnung auf Antrag des Nationalen Weinkomitees die Hektarhöchstmenge für die Ernte eines Jahres um bis zu 20 % senken oder erhöhen, falls dies die klimatischen oder weinwirtschaftlichen Rahmenbedingungen für dieses Jahr erfordern.
 (3) Wird die Hektarhöchstmenge gemäß Abs. 2 überschritten, so darf die gesamte Menge der Ernte eines Jahrgangs nur als Wein ohne Rebsorten- und Jahrgangsbezeichnung in Verkehr gebracht werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40111461","since":"2009-11-18"} -->
+<!-- {"label":"§ 24","id":"NOR40181272","since":"2016-06-14","amended_by":"BGBl. I Nr. 47/2016"} -->
 
-**Rebflächenverzeichnis**
-§ 24. (1) Bei der Bundeskellereiinspektion ist vor dem Ende des vorübergehenden Rebpflanzungsverbotes gemäß Art. 85g der Verordnung (EG) Nr. 1234/2007 ein Rebflächenverzeichnis anzulegen und automationsunterstützt zu führen. In das Rebflächenverzeichnis sind Name und Anschrift des Weinbautreibenden und des Eigentümers der Weingartenflächen, Betriebsnummer, Katastralgemeinde(n), Riede(n), Grundstücksnummern und Ausmaß der Grundstücke, Ausmaß der tatsächlichen Auspflanzungen, Auspflanzjahr und Rebsorten sowie die Hangneigung des Grundstückes einzutragen.
-(2) Die Bezirksverwaltungsbehörden, Landesregierungen oder Landes-Landwirtschaftskammern, die die Rebflächenverzeichnisse oder Weinbaukataster nach landesgesetzlichen Bestimmungen bis zum Ende des vorübergehenden Rebpflanzungsverbotes gemäß Art. 85g der Verordnung (EG) Nr. 1234/2007 führen, haben die Bundeskellereiinspektion bei der Übernahme dieser Aufgabe in sämtlichen Belangen zu unterstützen und insbesondere Daten und Unterlagen in einer nachvollziehbaren und geordneten Form zu übermitteln.
-(3) Das Rebflächenverzeichnis ist ein Teil des Betriebskatasters gemäß § 26 Abs. 1.
+**Rebflächenverzeichnis, Betriebskataster**
+§ 24. (1) Die Führung des Rebflächenverzeichnisses (Weinbaukatasters) gemäß den entsprechenden landesgesetzlichen Bestimmungen hat auf der Grundlage und unter Beachtung der inhaltlichen Anforderungen des integrierten Verwaltungs- und Kontrollsystems gemäß Art. 67 der Verordnung (EU) Nr. 1306/2013 über die Finanzierung, die Verwaltung und das Kontrollsystem der Gemeinsamen Agrarpolitik und zur Aufhebung der Verordnungen (EWG) Nr. 352/78, (EG) Nr. 165/94, (EG) Nr. 2799/98, (EG) Nr. 814/2000, (EG) Nr. 1290/2005 und (EG) Nr. 485/2008, ABl. Nr. L 347 vom 20.12.2013 S. 549, zu erfolgen. In das Rebflächenverzeichnis sind jedenfalls Name und Anschrift des Weinbautreibenden, einschließlich der Betriebsnummer, Name und Anschrift des Eigentümers der Weingartenflächen, Katastralgemeinde(n), Riede(n), Grundstücksnummern, Ausmaß der tatsächlichen Auspflanzungen, Auspflanzjahr und Rebsorte(n) sowie die Hangneigung des Grundstückes einzutragen. Die Länder können die AMA gemäß § 28b AMA-Gesetzes 1992, BGBl. Nr. 376/1992, in der jeweils geltenden Fassung, mit der Führung des Rebflächenverzeichnisses beauftragen.
+(2) Im Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft sind in einer automationsunterstützten Weindatenbank (Betriebskataster) für jeden Betrieb die von Bundesbehörden, Landesbehörden oder beauftragten Unternehmen ermittelten Daten von Ernte- und Erzeugungsmeldungen, Bestandsmeldungen, Begleitpapieren, Mostwäger-Bestätigungen, Prüfnummernbescheiden und ausgegebenen Banderolen einzutragen und auf ihre Übereinstimmung mit den diesbezüglich maßgeblichen weinrechtlichen Bestimmungen zu überprüfen.
+(3) Das Rebflächenverzeichnis ist ein Teil des Betriebskatasters.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40152209","since":"2014-01-01","amended_by":"BGBl. I Nr. 189/2013"} -->
+<!-- {"label":"§ 25","id":"NOR40181273","since":"2016-06-14","amended_by":"BGBl. I Nr. 47/2016"} -->
 
 **Staatliche Prüfnummer**
 § 25. (1) Die staatliche Prüfnummer ist das Zeichen, das dazu bestimmt ist, österreichischen Qualitätswein und Prädikatswein zu kennzeichnen. Zur Erlangung einer staatlichen Prüfnummer muss eine Probe des Weines denjenigen Untersuchungen unterzogen werden, die der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit Verordnung festzulegen hat. Es dürfen jedoch weitere erforderliche Untersuchungen durchgeführt werden. Ergibt die Untersuchung der Probe keinen Verdacht, dass die Anforderungen an einen Qualitätswein gemäß den §§ 10 oder 11 nicht gegeben sind, ist die staatliche Prüfnummer zu erteilen.
 (2) Die staatliche Prüfnummer ist dem Verfügungsberechtigten, unvorgreiflich der Entscheidung über die Erteilung, bei der Einreichung bekanntzugeben.
 (3) Die staatliche Prüfnummer darf nur zur Bezeichnung jenes Weines verwendet werden, von dem die Probe gezogen wurde.
-(4) Der Antrag auf Erteilung der staatlichen Prüfnummer hat Name, Betriebsnummer und Anschrift des Verfügungsberechtigten sowie Angaben über den Aufbewahrungsort des Weines, den Wein selbst (Farbe, Verschnitt, Jahrgang, Qualitätsweinrebsorte, Menge, örtliche Herkunft, Qualitätsstufe, Mostgewicht, Anreicherung und Restsüßeverleihung) sowie Angaben über die beabsichtigte Bezeichnung des Weines, Angaben über die Lagerung und bei Prädikatswein die dem Wein zugrunde liegenden Mostchargennummern und Teilmengen zu enthalten. Dem Antrag sind die für die Durchführung der Untersuchung vom Antragsteller gezogenen Proben anzuschließen. Die Anträge sind bei einem der beiden Bundesämter einzubringen; für die Antragstellung sind vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft aufzulegende Formulare zu verwenden. Die Einreichung eines Antrags auf Erteilung der staatlichen Prüfnummer ist unzulässig, solange ein nach Abs. 12 vorgeschriebenes Entgelt innerhalb einer Frist von vier Wochen ab Vorschreibung noch nicht entrichtet worden ist.
+(4) Der Antrag auf Erteilung der staatlichen Prüfnummer hat Name, Betriebsnummer und Anschrift des Verfügungsberechtigten sowie Angaben über den Aufbewahrungsort des Weines, den Wein selbst (Farbe, Verschnitt, Jahrgang, Qualitätsweinrebsorte, Menge, örtliche Herkunft, Qualitätsstufe, Mostgewicht, Anreicherung und Restsüßeverleihung) sowie Angaben über die beabsichtigte Bezeichnung des Weines, Angaben über die Lagerung, die Angabe von Teilmengen mit bereits vorhandenen Prüfnummern in Litern, und bei Prädikatswein die dem Wein zugrunde liegenden Mostchargennummern zu enthalten. Dem Antrag sind die für die Durchführung der Untersuchung vom Antragsteller gezogenen Proben anzuschließen. Die Anträge sind bei einem der beiden Bundesämter einzubringen; für die Antragstellung sind vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft aufzulegende Formulare zu verwenden. Die Einreichung eines Antrags auf Erteilung der staatlichen Prüfnummer ist unzulässig, solange ein nach Abs. 12 vorgeschriebenes Entgelt innerhalb einer Frist von vier Wochen ab Vorschreibung noch nicht entrichtet worden ist.
 (5) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat den Namen des Verfügungsberechtigten, die wesentlichen Daten des Antrages gemäß Abs. 4 (wie Menge, Art und Herkunft des Weines) sowie das Ergebnis der Untersuchungen in ein mit einer laufenden Nummer versehenes Verzeichnis einzutragen.
 (6) Vom Zeitpunkt der Antragstellung an bis zum Ende des Verfahrens und ab dem Zeitpunkt der Erteilung und Verwendung der staatlichen Prüfnummer dürfen am Wein keinerlei Veränderungen vorgenommen werden. Von diesem Verbot bleiben Vorkehrungen, wie sie die übliche Pflege des Weines erfordert, unberührt.
 (7) Über den Antrag auf Erteilung der staatlichen Prüfnummer hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft so rasch wie möglich, längstens jedoch innerhalb von fünf Wochen zu entscheiden.
@@ -408,11 +398,13 @@ erlassen.
 (16) Qualitätswein kann bei Nichterfüllung der Anforderungen gemäß § 4 Abs. 1 zweiter Satz oder Abs. 2, § 5 Abs. 1 oder § 10 Abs. 1 Z 4 oder 6 sowie in den Fällen, in denen der Qualitätswein durch eine zulässige Weinbehandlung Stoffe enthält, die das vorgeschriebene Ausmaß überschreiten oder die entgegen § 3 Abs. 5 in den Wein übergegangen sind, bis zur Erteilung der staatlichen Prüfnummer, unbeschadet der Bestimmungen des Abs. 6, ohne vorangegangene Anzeige oder Sicherstellung durch den Bundeskellereiinspektor durch eine zulässige Behandlungsweise die Voraussetzungen für die Verkehrsfähigkeit von Qualitätswein mit staatlicher Prüfnummer erlangen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40111463","since":"2009-11-18"} -->
+<!-- {"label":"§ 26","id":"NOR40181274","since":"2016-06-14","amended_by":"BGBl. I Nr. 47/2016"} -->
 
-**Betriebskataster**
-§ 26. (1) Bei der Bundeskellereiinspektion ist für jeden Betrieb ein Betriebskataster anzulegen und automationsunterstützt zu führen. Darin sind die Daten von Ernte- und Erzeugungsmeldungen, Bestandsmeldungen, Begleitpapieren, Mostwäger-Bestätigungen, Prüfnummernbescheiden und ausgegebenen Banderolen einzutragen und auf ihre Übereinstimmung mit den diesbezüglich maßgeblichen weinrechtlichen Bestimmungen zu überprüfen.
-(2) In einer automationsunterstützten Weindatenbank sind die von Bundesbehörden, Landesbehörden oder beauftragten Unternehmen ermittelten weinrelevanten Daten einzutragen und regelmäßig zu aktualisieren.
+**Genehmigungssystem für Rebpflanzungen**
+§ 26. (1) Auf Beschluss des Nationalen Weinkomitees kann die Ausstellung von Genehmigungen für für die Erzeugung von Wein mit einer geschützten Ursprungsbezeichnung in Betracht kommende Flächen auf Ebene der Qualitätsweinbaugebiete eingeschränkt werden.
+(2) Übersteigt in einem bestimmten Jahr die den Anträgen zugrundeliegende Gesamtfläche 1% der tatsächlich mit Reben bepflanzten Fläche, so werden die Genehmigungen nach Prioritätskriterien erteilt. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat nach Anhörung des Nationalen Weinkomitees diese Kriterien mit Verordnung festzulegen.
+(3) Anträge auf Genehmigungen für Neuanpflanzungen und auf Genehmigungen für Wiederbepflanzungen sind bei der nach den Landesgesetzen für die Führung des Rebflächenverzeichnisses zuständigen Stelle einzubringen. Die näheren Durchführungsbestimmungen dazu sind durch Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft festzulegen.
+(4) Pflanzrechte, welche gemäß Art. 85 der Verordnung (EG) Nr. 479/2008 vom 29. April 2008 über die gemeinsame Marktorganisation für Wein, zur Änderung der Verordnungen (EG) Nr. 1493/1999, (EG) Nr. 1782/2003, (EG) Nr. 1290/2005, (EG) Nr. 3/2008 und zur Aufhebung der Verordnungen (EWG) Nr. 2392/86 und (EG) Nr. 1493/1999 vor dem 31. Dezember 2015 gewährt und zu diesem Zeitpunkt noch nicht in Anspruch genommen wurden, können bei der zuständigen Stelle, welche das Rebflächenverzeichnis nach landesgesetzlichen Bestimmungen führt, in Genehmigungen für Rebpflanzungen umgewandelt werden. Die Umwandlung erfolgt auf Antrag des Inhabers des Pflanzrechtes.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40111464","since":"2009-11-18"} -->
@@ -427,12 +419,12 @@ erlassen.
 § 28. Zur Sicherung einer ausreichenden Überwachung der Beförderung von Weinbauerzeugnissen im Inland, innerhalb der Gemeinschaft sowie bei der Ein- und Ausfuhr hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft die näheren Bestimmungen über Art, Form, Inhalt und Verwendung von Begleitpapieren und deren Überwachung durch Verordnung zu regeln.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40153637","since":"2013-08-07","amended_by":"BGBl. I Nr. 177/2013"} -->
+<!-- {"label":"§ 29","id":"NOR40181275","since":"2016-06-14","amended_by":"BGBl. I Nr. 47/2016"} -->
 
 **Ernte- und Erzeugungsmeldung und Bestandsmeldung**
 § 29. (1) Jeder Erzeuger von Trauben hat eine Erntemeldung abzugeben. Jeder Erzeuger von Trauben, aus denen mehr als 3 000 Liter Wein gewonnen wurde, hat mit Stichtag 30. November jährlich bis zum 15. Dezember beim Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Wege der Weindatenbank eine Ernte- und Erzeugungsmeldung sowie ein aktualisiertes Stammdatenerhebungsblatt abzugeben. Ist die elektronische Übermittlung mangels technischer Voraussetzungen für diesen Erzeuger unzumutbar oder werden eine geringere Menge an Trauben erzeugt, so können die Ernte- und Erzeugungsmeldung sowie das Stammdatenerhebungsblatt bei der Gemeinde, in deren Bereich die Betriebsstätte liegt, abgegeben werden. Im Falle einer wiederholten Zuwiderhandlung gegen diese Verpflichtung darf für die gesamte Menge der Ernte des zuletzt betroffenen Jahrganges kein Antrag zur Erlangung der staatlichen Prüfnummer für Qualitätswein gestellt und diese lediglich als Wein ohne nähere Herkunftsangabe als Österreich und ohne Rebsorten- oder Jahrgangsbezeichnung in Verkehr gebracht werden. Die Verhängung einer Verwaltungsstrafe wegen eines Verstoßes gegen eine der obigen Meldepflichten, lässt die Verpflichtung zur Meldung unberührt.
 (2) Jeder Erzeuger von Trauben hat eine Bestandsmeldung abzugeben. Jeder Erzeuger von Trauben aus denen mehr als 3 000 Liter Wein gewonnen wurde, hat mit Stichtag 31. Juli jährlich bis zum 15. August beim Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Wege der Weindatenbank eine Bestandsmeldung (Meldung der vorhandenen Menge an Wein) abzugeben. Ist die elektronische Übermittlung mangels technischer Voraussetzungen für diesen Erzeuger unzumutbar oder werden eine geringere Menge an Trauben erzeugt, so kann die Bestandsmeldung bei der Gemeinde, in deren Bereich die Betriebsstätte liegt, abgegeben werden. Bestandsmeldungen sind auch von Weinhandelsbetrieben und Winzergenossenschaften beim Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Wege der Weindatenbank abzugeben.
-(3) Die Gemeinde hat die Ernte- und Erzeugungsmeldungen sowie die Bestandsmeldungen umgehend an die Bundeskellereiinspektion weiterzuleiten.
+(3) Jeder Erzeuger von Trauben, aus denen mehr als 3 000 Liter Wein gewonnen wurden, sowie natürliche oder juristische Personen oder deren Vereinigungen, die mehr als 3 000 Liter Wein und sonstige Erzeugnisse gemäß § 1 Abs. 1, 2 und 4 lagern oder seit der letzten Bestandsmeldung als Zugang verbucht haben, haben mit Stichtag 31. Juli jährlich bis zum 15. August beim Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Wege der Weindatenbank eine Meldung über ihre Bestände, Zu- und Abgänge an Wein und sonstigen Erzeugnissen, sowie der Bestände an konzentriertem Traubenmost und rektifiziertem Traubenmostkonzentrat zu erstatten. Ist die elektronische Übermittlung mangels technischer Voraussetzungen unzumutbar, wurde eine geringere Menge an Wein als 3000 Liter erzeugt, wird eine geringere Menge als 3 000 Liter gelagert oder wurden weniger als 3 000 Liter zugekauft, so kann die Bestandsmeldung bei der Gemeinde, in deren Bereich die Betriebsstätte liegt, abgegeben werden. Bestandsmeldungen sind auch von Weinhandelsbetrieben und Winzergenossenschaften beim Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Wege der Weindatenbank zu erstatten.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40111467","since":"2009-11-18"} -->
@@ -468,20 +460,20 @@ erlassen.
 (2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung die näheren Voraussetzungen für die Herstellung von weinhaltigen Getränken festzulegen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40125926","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 34","id":"NOR40181276","since":"2016-06-14","amended_by":"BGBl. I Nr. 47/2016"} -->
 
 **Verordnungsermächtigung zur Errichtung von Erzeuger- und Branchenorganisationen und Umsetzung von Richtlinien**
-§ 34. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann durch Verordnung Branchenorganisationen gemäß Art. 125o der Verordnung (EG) Nr. 1234/2007 einrichten und nähere Vorschriften dazu erlassen, insbesondere über die personelle Zusammensetzung der Branchenorganisationen und deren Aufgabenbereiche. Diese Branchenorganisationen (Nationales Weinkomitee; Regionale Weinkomitees) besitzen Rechtspersönlichkeit als Körperschaften des öffentlichen Rechts. Sie setzten sich aus stimmberechtigten Vertretern der Weinwirtschaft und weiteren Personen mit ausschließlich beratender Funktion zusammen. Die Regionalen Weinkomitees sind ermächtigt, für die Durchführung von Maßnahmen zur Verbesserung der Kenntnis und Transparenz von regionaltypischen Qualitätsweinen mit Herkunftsprofilen denjenigen, die derartige Weine in Verkehr bringen, Beiträge vorzuschreiben und deren Höhe festzusetzen. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann weiters durch Verordnung auf Antrag von Branchenorganisationen Bedingungen für regionaltypische Qualitätsweine mit Herkunftsprofilen festsetzen und die Herkunftsgebiete festlegen.
-(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung nicht unmittelbar anwendbare Regelungen der Europäischen Gemeinschaft umzusetzen, die das Inverkehrbringen von Erzeugnissen gemäß § 1 betreffen.
+§ 34. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann durch Verordnung Branchenorganisationen gemäß Art. 157 und 158 der Verordnung (EU) Nr. 1308/2013 einrichten und nähere Vorschriften dazu erlassen, insbesondere über die personelle Zusammensetzung der Branchenorganisationen und deren Aufgabenbereiche. Diese Branchenorganisationen (Nationales Weinkomitee; Regionale Weinkomitees) besitzen Rechtspersönlichkeit als Körperschaften des öffentlichen Rechts. Sie setzten sich aus stimmberechtigten Vertretern der Weinwirtschaft und weiteren Personen mit ausschließlich beratender Funktion zusammen. Die Regionalen Weinkomitees sind ermächtigt, für die Durchführung von Maßnahmen zur Verbesserung der Kenntnis und Transparenz von regionaltypischen Qualitätsweinen mit Herkunftsprofilen denjenigen, die derartige Weine in Verkehr bringen, Beiträge vorzuschreiben und deren Höhe festzusetzen. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann weiters durch Verordnung auf Antrag von Branchenorganisationen Bedingungen für regionaltypische Qualitätsweine mit Herkunftsprofilen festsetzen und die Herkunftsgebiete festlegen.
+(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung nicht unmittelbar anwendbare Regelungen der Europäischen Gemeinschaft umzusetzen, die das Inverkehrbringen von Erzeugnissen gemäß § 1 betreffen. Die Genehmigung von Absatzförderprogrammen gemäß Art. 5c Abs. 2 der delegierten Verordnung (EU) Nr. 612/2014 zur Ergänzung der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates durch Änderung der Verordnung (EG) Nr. 555/2008 der Kommission in Bezug auf neue Maßnahmen im Rahmen der nationalen Stützungsprogramme für den Weinsektor, ABl. Nr. L 168 vom 7.06.2014, S. 671, erfolgt durch die Bundesministerin für Gesundheit nach Anhörung von Vertreterinnen oder Vertretern mit Expertise in der Suchtforschung aus dem Bereich der Medizin sowie des Psychologenbeirates gemäß § 41 des Psychologengesetzes 2013, BGBl. I Nr. 182/2013.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40152210","since":"2013-06-21","amended_by":"BGBl. I Nr. 104/2013"} -->
+<!-- {"label":"§ 35","id":"NOR40181277","since":"2016-06-14","amended_by":"BGBl. I Nr. 47/2016"} -->
 
 **2. Teil**
 **Obstwein**
 **Begriffsbestimmungen und Inverkehrbringen**
 § 35. (1) „Obstweine“ im Sinne dieses Bundesgesetzes sind die durch alkoholische Gärung des Saftes oder der Maische von frischem und dafür geeignetem Kern-, Stein-, Beeren- oder sonstigem Obst hergestellten Getränke, die einen Gehalt an vorhandenem Alkohol von mindestens 1,2% vol. aufweisen, sowie weitere Erzeugnisse des Obstweinbereiches, für deren Herstellung und Bezeichnung der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit Verordnung die Voraussetzungen festzulegen hat. Diese Verordnung hat insbesondere festzulegen, in welchem Ausmaß die weiteren Erzeugnisse des Obstweinbereiches mit Alkohol versetzt, aromatisiert oder durch zweite alkoholische Gärung von Obstwein gewonnen werden dürfen. Bei obstweinhaltigen Getränken hat der Anteil an Grundobstwein mindestens 50 % zu betragen.
-(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat mit Verordnung eine Liste über die Zuordnung der einzelnen Obstarten zu den Obstartgruppen Kern-, Stein- und Beerenobst zu erstellen. Alle nicht in dieser Liste geführten Obstarten werden dem sonstigen Obst zugeordnet. Weintrauben fallen nicht unter den Begriff Obst im Sinne dieses Bundesgesetzes.
+(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat mit Verordnung eine Liste über die Zuordnung der einzelnen Obstarten zu den Obstartgruppen Kern-, Stein- und Beerenobst zu erstellen. Alle nicht in dieser Liste geführten Obstarten werden dem sonstigen Obst zugeordnet. Weintrauben fallen nicht unter den Begriff Obst im Sinne dieses Bundesgesetzes; ausgenommen davon sind Keltertrauben, die nicht der Art Vitis vinifera angehören oder nicht aus einer Kreuzung der Art Vitis vinifera mit anderen Arten der Gattung Vitis stammen. Aus diesen Keltertrauben darf Obstwein erzeugt werden. Auf Obstwein aus Keltertrauben, die nicht der Art Vitis vinifera angehören oder nicht aus einer Kreuzung der Art Vitis vinifera mit anderen Arten der Gattung Vitis stammen, sind die Vorschriften für Traubenwein, einschließlich der entsprechenden landesgesetzlichen Bestimmungen, sinngemäß anzuwenden. Insbesondere dürfen diese Reben ausschließlich auf Flächen ausgepflanzt werden, die auch für die Auspflanzung von Reben zur Erzeugung von Traubenwein zugelassen sind.
 (3) Das Inverkehrbringen anderer als in Abs. 1 angeführter und in Österreich hergestellter Obstweine ist verboten.
 
 ## § 36
@@ -551,7 +543,7 @@ erlassen.
 § 45. Die Bestimmungen des § 2 Abs. 2, § 3 Abs. 5, 6 und 7, § 15 und § 19 sind sinngemäß auch auf Obstwein anzuwenden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40152213","since":"2014-01-01","amended_by":"BGBl. I Nr. 189/2013"} -->
+<!-- {"label":"§ 46","id":"NOR40181278","since":"2016-06-14","amended_by":"BGBl. I Nr. 47/2016"} -->
 
 **3. Teil**
 **Kontrolle**
@@ -563,7 +555,7 @@ erlassen.
 - 4. die Einsichtnahme in Aufzeichnungen von Personen, die – unabhängig davon, ob sie Erzeugnisse gemäß § 1 herstellen, lagern oder transportieren – Handelsgeschäfte mit diesen Erzeugnissen vermitteln,
 - 5. die Beratung der Betriebsinhaber (Stellvertreter, Beauftragten) mit dem Ziel der Einhaltung der für den Weinbereich anwendbaren Bestimmungen und
 - 6. die Einsichtnahme in Aufzeichnungen von Personen, die Etiketten, Banderolen, Formulare, Verschlüsse oder Behältnisse für Erzeugnisse gemäß § 1 herstellen oder diese Erzeugnisse transportieren sowie
-- 7. die Einsichtnahme in Aufzeichnungen über Geschäftsfälle mit Bezug zu einem Stützungsprogramm im Weinsektor gemäß Teil II Titel I Kapitel IV Abschnitt IV b der Verordnung (EG) Nr. 1234/2007.
+- 7. die Einsichtnahme in Aufzeichnungen über Geschäftsfälle mit Bezug zu einem Stützungsprogramm im Weinsektor gemäß Teil II Titel I Kapitel II Abschnitt 4 der Verordnung (EU) Nr. 1308/2013.
 (2) Liegt ein begründeter Verdacht vor, dass Erzeugnisse gemäß § 1 nicht den Vorschriften der Europäischen Gemeinschaft oder dieses Bundesgesetzes entsprechen, kann die Bundeskellereiinspektion – unter einer gleichzeitig zu setzenden angemessenen Frist – die erforderlichen Maßnahmen zur Mängelbehebung oder Risikoausschaltung anordnen, wie insbesondere
 - 1. die Einschränkung oder das Verbot des Inverkehrbringens dieser Erzeugnisse,
 - 2. die geeignete Behandlung dieser Erzeugnisse,
@@ -637,10 +629,10 @@ Die Organe der Weinaufsicht dürfen Unternehmungen, die Erzeugnisse gemäß § 1
 (4) Nach Einlangen des Berichts bei der Staatsanwaltschaft oder nach Erlassung eines Beschlagnahmebescheides darf der Bundeskellereiinspektor nur auf Ersuchen der zuständigen Strafbehörde Proben gemäß § 48 entnehmen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40111489","since":"2009-11-18"} -->
+<!-- {"label":"§ 52","id":"NOR40181279","since":"2016-06-14","amended_by":"BGBl. I Nr. 47/2016"} -->
 
 **Untersuchung der Proben**
-§ 52. (1) Der Bundeskellereiinspektor hat die gemäß § 48 und § 49 entnommenen Proben, soweit technisch möglich, unter Wahrung der Anonymität zur Untersuchung an das Bundesamt für Weinbau in Eisenstadt oder an die Höhere Bundeslehranstalt und Bundesamt für Wein- und Obstbau in Klosterneuburg unter der von ihm zugeteilten Nummer einzusenden. Die Bundesämter haben für die Untersuchung der Proben geeignete Methoden entsprechend dem Stand der Wissenschaft und Technik in Übereinstimmung mit den Rechtsvorschriften der Europäischen Gemeinschaft anzuwenden. Soweit sie außenstehende fachkundige Personen, Institute oder Anstalten zur Untersuchung oder Begutachtung heranziehen, haben sie in ihren Gutachten darauf ausdrücklich hinzuweisen. Eine Übertragung von sonstigen Aufgaben der Behörde an Dritte ist an die Zustimmung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft gebunden.
+§ 52. (1) Der Bundeskellereiinspektor hat die gemäß § 48 und § 49 entnommenen Proben zur Untersuchung an das Bundesamt für Weinbau in Eisenstadt oder an die Höhere Bundeslehranstalt und Bundesamt für Wein- und Obstbau in Klosterneuburg unter der von ihm zugeteilten Nummer einzusenden. Die Bundesämter haben für die Untersuchung der Proben geeignete Methoden entsprechend dem Stand der Wissenschaft und Technik in Übereinstimmung mit den Rechtsvorschriften der Europäischen Gemeinschaft anzuwenden. Soweit sie außenstehende fachkundige Personen, Institute oder Anstalten zur Untersuchung oder Begutachtung heranziehen, haben sie in ihren Gutachten darauf ausdrücklich hinzuweisen. Eine Übertragung von sonstigen Aufgaben der Behörde an Dritte ist an die Zustimmung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft gebunden.
 (2) Die Bundesämter haben die von den Bundeskellereiinspektoren eingesendeten Proben zu untersuchen und innerhalb von vier Wochen (im Fall von Weinbehandlungsmitteln innerhalb von sechs Monaten) einen Befund und ein Gutachten den Bundeskellereiinspektoren, die die Proben eingesendet haben, zu übermitteln. Über das Ergebnis eines allfälligen Strafverfahrens ist das Bundesamt für Weinbau in Eisenstadt oder die Höhere Bundeslehranstalt und Bundesamt für Wein- und Obstbau in Klosterneuburg in Kenntnis zu setzen.
 (3) Den Gutachten sind die Ergebnisse der analytischen oder sonstigen wissenschaftlichen Untersuchung der Erzeugnisse gemäß § 1 und deren Untersuchung durch Sinnenprobe zu Grunde zu legen (Vollgutachten). Die Untersuchung durch Sinnenprobe darf entfallen, wenn ihre Durchführung nach der Natur der Probe zur Beurteilung des Falles nichts beizutragen vermag.
 (4) Die Sinnenprobe ist kommissionell vorzunehmen. Hierzu sind bei den Bundesämtern nach Bedarf amtliche Weinkostkommissionen einzurichten.
@@ -688,7 +680,7 @@ Die Organe der Weinaufsicht dürfen Unternehmungen, die Erzeugnisse gemäß § 1
 § 56. Die Bestimmungen der §§ 46 bis 48 und §§ 50 bis 54 sind sinngemäß auch auf Obstweinerzeugnisse anzuwenden.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40125928","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 57","id":"NOR40181280","since":"2016-06-14","amended_by":"BGBl. I Nr. 47/2016"} -->
 
 **4. Teil**
 **Strafbestimmungen**
@@ -703,8 +695,8 @@ Die Organe der Weinaufsicht dürfen Unternehmungen, die Erzeugnisse gemäß § 1
 - 5. als Betriebsinhaber, Stellvertreter oder Beauftragter den Bestimmungen des § 11 Abs. 4, § 12 Abs. 7, § 47 Abs. 6 oder 8 oder § 48 Abs. 1 zuwiderhandelt,
 - 6. Erzeugnisse gemäß § 1 die nicht von gesunder Beschaffenheit sind, zum unmittelbaren menschlichen Verbrauch anbietet oder abgibt,
 - 7. als Erzeuger oder Händler Erzeugnisse, die nicht von gesunder Beschaffenheit sind, entgegen Art. 10 der Verordnung (EG) Nr. 606/2009 aufbewahrt oder transportiert,
-- 8. bei Erzeugnissen gemäß § 1 önologische Verfahren und Behandlungen anwendet, die nicht in der Verordnung (EG) Nr. 1234/2007, in anderen Vorschriften der Europäischen Gemeinschaft oder in diesem Bundesgesetz grundsätzlich zugelassen sind, oder
-- 9. Erzeugnissen gemäß § 1 entgegen Anhang XVb A 1 der Verordnung (EG) Nr. 1234/2007 Wasser zusetzt,
+- 8. bei Erzeugnissen gemäß § 1 önologische Verfahren und Behandlungen anwendet, die nicht in der Verordnung (EU) Nr. 1308/2013, in anderen Vorschriften der Europäischen Gemeinschaft oder in diesem Bundesgesetz grundsätzlich zugelassen sind, oder
+- 9. Erzeugnissen gemäß § 1 entgegen Anhang VIII Teil II A 1 der Verordnung (EU) Nr. 1308/2013 Wasser zusetzt,
 ist, sofern die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, vom Gericht mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Bedarf es der Verurteilung zu einer Freiheitsstrafe, um den Täter von weiteren strafbaren Handlungen abzuhalten oder der Begehung strafbarer Handlungen durch andere entgegenzuwirken, so kann mit der Freiheitsstrafe eine Geldstrafe bis zu 360 Tagessätzen verbunden werden. Die Geldstrafe soll womöglich den Nutzen übersteigen, den der Täter durch die strafbare Handlung erzielt hat oder erzielen wollte.
 (2) Ist Abs. 1 bloß unanwendbar, weil die Tat unter eine strengere Strafbestimmung fällt, so ist, wenn nach dieser Strafbestimmung auf eine Geldstrafe erkannt wird, diese Strafe nach Abs. 1 zu bemessen, wenn aber auf eine Freiheitsstrafe erkannt wird, daneben auch eine nach Abs. 1 zu bemessende Geldstrafe auszusprechen.
 (3) Wer eine Straftat nach Abs. 1 Z 1, 2, 6, 7, 8 oder 9 fahrlässig begeht, ist mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
@@ -743,7 +735,7 @@ ist, sofern die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe be
 (3) Der Ersatz der Kosten der Untersuchungsanstalten, die durch Untersuchung und Begutachtung von amtlich gezogenen Proben entstehen, sowie der Gebühren der Vertreter der Untersuchungsanstalten der Gebietskörperschaften als Gerichtssachverständige sind Einnahmen des Bundes.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40152214","since":"2013-06-21","amended_by":"BGBl. I Nr. 104/2013"} -->
+<!-- {"label":"§ 61","id":"NOR40181281","since":"2016-06-14","amended_by":"BGBl. I Nr. 47/2016"} -->
 
 **2. Abschnitt**
 **Verwaltungsstrafverfahren**
@@ -759,7 +751,7 @@ ist, sofern die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe be
 begeht, sofern die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 1 820 € zu bestrafen.
 (2) Wer
 - 1. Erzeugnissen gemäß § 1 rechtswidrig Traubenmost, konzentrierten Traubenmost, rektifiziertes Traubenmostkonzentrat oder Zucker zusetzt, ausgenommen Zuckerzusatz zu Prädikatswein, und diese in Verkehr bringt,
-- 2. gegen die Bestimmungen einer Verordnung gemäß § 3 Abs. 2 zuwiderhandelt oder Weinbehandlungsmittel entgegen § 3 Abs. 4 in Verkehr bringt,
+- 2. Wein oder andere Erzeugnisse entgegen den Bestimmungen des § 3 in Verkehr bringt, gegen die Bestimmungen einer Verordnung gemäß § 3 Abs. 2 zuwiderhandelt oder Weinbehandlungsmittel entgegen § 3 Abs. 4 in Verkehr bringt,
 - 3. Erzeugnisse gemäß § 1, die durch eine zulässige Behandlung Stoffe enthalten, die das festgesetzte Ausmaß überschreiten oder entgegen § 3 Abs. 5 übergegangen sind, an den Verbraucher abgegeben hat,
 - 4. gegen die Bestimmungen des § 6 zuwiderhandelt oder Wein entgegen den Bestimmungen über die Herstellungsvorschriften gemäß § 8 in Verkehr bringt,
 - 5. Landwein entgegen den Bestimmungen über die Herstellungsvorschriften gemäß § 9 in Verkehr bringt,
@@ -788,7 +780,7 @@ begeht, sofern die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe
 - 8. den Bestimmungen einer Verordnung gemäß § 38 Abs. 1 oder 2 zuwiderhandelt,
 - 9. Qualitätsobstwein entgegen den Bestimmungen des § 39 in Verkehr bringt oder
 - 10. Obstmost mit einem Hinweis auf die traditionelle bäuerliche Herstellung entgegen den Bestimmungen des § 40 in Verkehr bringt.
-(4) Wer einer Bestimmung der Verordnung (EG) Nr. 1234/2007, der Verordnung (EG) Nr. 555/2008, der Verordnung (EG) Nr. 436/2009 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2008 des Rates hinsichtlich der Weinbaukartei, der obligatorischen Meldungen und der Sammlung von Informationen zur Überwachung des Marktes, der Begleitdokumente für die Beförderung von Weinbauerzeugnissen und der Ein- und Ausgangsbücher im Weinbau, ABl. Nr. L 128 vom 27.05.2009 S. 15, der Verordnung (EG) Nr. 606/2009 oder der Verordnung (EG) Nr. 607/2009 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung erfüllt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 7 270 € zu bestrafen.
+(4) Wer einer Bestimmung der Verordnung (EU) Nr. 1308/2013, der Verordnung (EG) Nr. 555/2008, der Verordnung (EG) Nr. 436/2009 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2008 des Rates hinsichtlich der Weinbaukartei, der obligatorischen Meldungen und der Sammlung von Informationen zur Überwachung des Marktes, der Begleitdokumente für die Beförderung von Weinbauerzeugnissen und der Ein- und Ausgangsbücher im Weinbau, ABl. Nr. L 128 vom 27.05.2009 S. 15, der Verordnung (EG) Nr. 606/2009 oder der Verordnung (EG) Nr. 607/2009 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung erfüllt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 7 270 € zu bestrafen.
 (5) Die Verfolgung einer Person wegen einer der in den Abs. 1 bis 4 angeführten Verwaltungsübertretungen ist unzulässig, wenn gegen sie binnen Jahresfrist keine Verfolgungshandlung vorgenommen wurde.
 
 ## § 62
@@ -876,14 +868,14 @@ begeht, sofern die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe
 § 70. Durch dieses Bundesgesetz wird das Bundesgesetz gegen den unlauteren Wettbewerb, BGBI. Nr. 448/1984, nicht berührt.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40152216","since":"2014-12-13","amended_by":"BGBl. I Nr. 104/2013"} -->
+<!-- {"label":"§ 71","id":"NOR40181282","since":"2016-06-14","amended_by":"BGBl. I Nr. 47/2016"} -->
 
 **Bezugnahme auf Rechtsvorschriften**
 § 71. (1) Durch dieses Bundesgesetz werden folgende Rechtsvorschriften der Europäischen Gemeinschaft umgesetzt oder durchgeführt:
 - 1. Verordnung (EU) Nr. 1169/2011 betreffend die Information der Verbraucher über Lebensmittel und zur Änderung der Verordnungen (EG) Nr. 1924/2006 und (EG) Nr. 1925/2006 und zur Aufhebung der Richtlinien 87/250/EWG, 90/496/EWG, 1999/10/EG, 2000/13/EG, 2002/67/EG und 2008/5/EG und der Verordnung (EG) Nr. 608/2004, ABl. Nr. L 304 vom 22.11.2011 S. 18;
 - 2. Richtlinie 94/36/EG über Farbstoffe, die in Lebensmitteln verwendet werden dürfen, ABl. Nr. L 237 vom 10.9.1994 S. 13;
 - 3. Richtlinie 94/35/EG über Süßungsmittel, die in Lebensmitteln verwendet werden dürfen, ABl. Nr. L 237 vom 10.9.1994 S. 3;
-- 4. Verordnung (EG) Nr. 1234/2007 über eine gemeinsame Organisation der Agrarmärkte und mit Sondervorschriften für bestimmte landwirtschaftliche Erzeugnisse (Verordnung über die einheitliche GMO), ABl. Nr. L 299 vom 16.11.2007 S. 1;
+- 4. Verordnung (EU) Nr. 1308/2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007, ABl. Nr. L 347 vom 20.12.2013 S. 671;
 - 5. Verordnung (EG) Nr. 555/2008 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2008 über die gemeinsame Marktorganisation für Wein hinsichtlich der Stützungsprogramme, des Handels mit Drittländern, des Produktionspotenzials und der Kontrolle im Weinsektor, ABl. Nr. L 170 vom 30.6.2008 S. 1;
 - 6. Verordnung (EG) Nr. 436/2009 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2008 des Rates hinsichtlich der Weinbaukartei, der obligatorischen Meldungen und der Sammlung von Informationen zur Überwachung des Marktes, der Begleitdokumente für die Beförderung von Weinbauerzeugnissen und der Ein- und Ausgangsbücher im Weinbau, ABl. Nr. L 128 vom 27.5.2009 S. 15;
 - 7. Verordnung (EG) Nr. 606/2009 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2008 hinsichtlich der Weinbauerzeugniskategorien, der önologischen Verfahren und der diesbezüglichen Einschränkungen, ABl. Nr. L 193 vom 24.7.2009 S. 1;
