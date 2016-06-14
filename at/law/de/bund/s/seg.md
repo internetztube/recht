@@ -593,7 +593,7 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 § 66. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40173822","since":"2015-08-14","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 67","id":"NOR40181437","since":"2016-06-14","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **In-Kraft-Treten**
 § 67. (1) Dieses Bundesgesetz tritt am 8. Oktober 2004 in Kraft.
@@ -605,6 +605,7 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 (7) § 19 Abs. 1, § 24 Abs. 1 und § 59 Abs. 2 in der Fassung des Gesellschaftsrechts-Änderungsgesetzes 2011, BGBl. I Nr. 53/2011, treten mit 1. August 2011 in Kraft. Auf Gründungen durch Verschmelzung, bei denen vor diesem Zeitpunkt die Bereitstellung der Unterlagen (§ 221a Abs. 2 AktG) erfolgte, sind die bis dahin geltenden Bestimmungen weiter anzuwenden.
 (8) § 65 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015 tritt mit 20. Juli 2015 in Kraft und ist auf Verstöße gegen die in § 65 genannten Pflichten anzuwenden, die nach dem 19. Juli 2015 gesetzt werden oder fortdauern.
 (9) § 64 tritt mit Ablauf des 31. Dezember 2015 außer Kraft.
+(10) § 51 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 tritt mit 17. Juni 2016 in Kraft; der zusätzliche Bericht (Z 2 erster Satz) ist erstmals über die Prüfung von Geschäftsjahren zu erstellen, die nach dem 16. Juni 2016 beginnen.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40053108","since":"2004-10-08"} -->
@@ -635,3 +636,11 @@ Mit diesem Bundesgesetz wird die Richtlinie 2009/109/EG zur Änderung der Richtl
 **Schlussbestimmungen**
 **(Anm.: aus BGBl. I Nr. 71/2009, zu den §§ 7, 8, 9, 13, 31, 37, 40, 41, 46, 62 und 65, BGBl. I Nr. 67/2004)**
 § 2. Mit diesem Bundesgesetz wird die Richtlinie 2007/36/EG des Europäischen Parlaments und des Rates vom 11. Juli 2007 über die Ausübung bestimmter Rechte von Aktionären in börsenotierten Gesellschaften, ABl. Nr. L 184 vom 14.7.2007, S. 17, umgesetzt.
+
+## Art. 15
+<!-- {"label":"Art. 15","id":"NOR40181438","since":"2016-06-14"} -->
+
+**Artikel 15**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 43/2016, zu § 51, BGBl. I Nr. 67/2004)**
+Mit diesem Bundesgesetz wird die Richtlinie 2014/56/EU Richtlinie 2014/56/EU zur Änderung der Richtlinie 2006/43/EG über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, ABl. Nr. L 158 vom 27.05.2014 S. 196 umgesetzt.
