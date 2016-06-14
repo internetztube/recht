@@ -962,7 +962,7 @@ Ebenso kann die Trägerkonferenz mit einer Mehrheit von drei Vierteln seiner Mit
 § 32h. Die Krankenversicherungsträger haben gemeinsam die Auswirkungen der Vertragspartner-Regelungen einem Controlling durch eine strukturierte Analyse jedenfalls mit dem Ziel zu unterziehen, eine Vergleichbarkeit der Kennzahlen (Benchmarking) und der verschiedenen Honorierungssysteme, insbesondere hinsichtlich ihrer Anreiz- und Steuerungswirkung zu ermöglichen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40174069","since":"2016-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
+<!-- {"label":"§ 33","id":"NOR40181329","since":"2016-06-14","amended_by":"BGBl. I Nr. 44/2016"} -->
 
 **ABSCHNITT IV.**
 **Meldungen und Auskunftspflicht.**
@@ -971,7 +971,8 @@ Ebenso kann die Trägerkonferenz mit einer Mehrheit von drei Vierteln seiner Mit
 (1a) Der Dienstgeber kann die Anmeldeverpflichtung so erfüllen, dass er in zwei Schritten meldet, und zwar
 - 1. vor Arbeitsantritt die Dienstgeberkontonummer, die Namen und Versicherungsnummern bzw. die Geburtsdaten der beschäftigten Personen sowie Ort und Tag der Beschäftigungsaufnahme (Mindestangaben-Anmeldung) und
 - 2. die noch fehlenden Angaben innerhalb von sieben Tagen ab Beginn der Pflichtversicherung (vollständige Anmeldung).
-(1b) Die Anmeldung durch Unternehmen, die bescheidmäßig als Scheinunternehmen nach § 35a festgestellt wurden, ist unzulässig und gilt nicht als Meldung nach § 41. Die davon betroffenen Personen sind nach § 43 Abs. 4 zur Auskunftserteilung aufzufordern.
+(Anm.: Abs. 1b tritt mit 1.1.2019 in Kraft)
+(1c) Die Anmeldung durch Unternehmen, die bescheidmäßig als Scheinunternehmen nach § 35a festgestellt wurden, ist unzulässig und gilt nicht als Meldung nach § 41. Die davon betroffenen Personen sind nach § 43 Abs. 4 zur Auskunftserteilung aufzufordern.
 (2) Abs. 1 gilt für die nur in der Unfall- und Pensionsversicherung sowie für die nur in der Unfallversicherung nach § 7 Z 3 lit. a Pflichtversicherten mit der Maßgabe, daß die Meldungen beim Träger der Krankenversicherung, der beim Bestehen einer Krankenversicherung nach diesem Bundesgesetz für sie sachlich und örtlich zuständig wäre, zu erstatten sind.
 (Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 139/1997)
 
@@ -10789,6 +10790,15 @@ Nach Vorliegen der Information nach Z 2 hat der Bundesminister für Arbeit, Sozi
   - b) Wochengeld, wenn weder die ehemals zuständige Krankenfürsorgeeinrichtung noch die UniCredit Bank Austria Aktiengesellschaft eine entsprechende Geldleistung gewähren.
 (4) Betriebsvereinbarungen, die in den im § 5 Abs. 1 Z 3 lit. a genannten Angelegenheiten (Ruhe- und Versorgungsgenüsse, Entgeltfortzahlung im Krankheitsfall) sowie für Maßnahmen zur Milderung der Folgen von Änderungen bei den angeführten Angelegenheiten für die im Abs. 3 genannten DienstnehmerInnen bereits abgeschlossen wurden, sind Betriebsvereinbarungen im Sinne des § 29 des Arbeitsverfassungsgesetzes (ArbVG), BGBl. Nr. 22/1974. Dies gilt auch für künftig abzuschließende Betriebsvereinbarungen insoweit, als sie in diesen Angelegenheiten Maßnahmen in sinngemäßer Anwendung des § 97 Abs. 1 Z 4 in Verbindung mit § 109 Abs. 1 Z 1 bis 6 ArbVG betreffen.
 (5) Die pensionsbezogenen Leistungen, Zusagen oder Anwartschaften der Unternehmensgruppe UniCredit Bank Austria Aktiengesellschaft gelten bis zur Leistung des Überweisungsbetrages in der Höhe von 22,8 % der Berechnungsgrundlage (§ 311 Abs. 6) weiterhin als gleichwertig im Sinne des § 5 Abs. 1 Z 3 lit. a und sind zu erbringen und zu erfüllen.
+
+## § 697
+<!-- {"label":"§ 697","id":"NOR40181332","since":"2016-06-14","amended_by":"BGBl. I Nr. 44/2016"} -->
+
+**Schlussbestimmung zu Art. 11 des Bundesgesetzes BGBl. I Nr. 44/2016**
+§ 697. Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2016 in Kraft:
+- 1. mit 1. Juni 2016 § 5 Abs. 1 Z 16;
+- 2. mit 1. Juli 2016 § 695 Überschrift;
+- 3. rückwirkend mit 1. März 2016 § 311a Abs. 1, wenn der Bundesminister für Arbeit, Soziales und Konsumentenschutz mit Verordnung feststellt, dass die Europäische Kommission den Überweisungsbetrag nach § 311a nicht als staatliche Beihilfe beurteilt.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
