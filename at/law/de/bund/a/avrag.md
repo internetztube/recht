@@ -575,7 +575,7 @@ begründet ist.
 § 18a. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen noch nicht geschlechtsneutral formuliert sind, gilt die gewählte Form für beide Geschlechter.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40177162","since":"2015-12-29","amended_by":"BGBl. I Nr. 152/2015"} -->
+<!-- {"label":"§ 19","id":"NOR40181301","since":"2016-06-14","amended_by":"BGBl. I Nr. 44/2016"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum 1) in Kraft.
@@ -616,7 +616,9 @@ begründet ist.
 - 34. § 2g samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2015 tritt mit 1. Jänner 2016 in Kraft und gilt für nach dem Inkrafttreten neu abgeschlossene Pauschalentgeltvereinbarungen;
 - 35. § 15b in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2015 tritt mit 1. Jänner 2016 in Kraft;
 - 36. §§ 2 Abs. 2 Z 9 und 2g sind im Regelungsbereich des § 14 Bundesforste-Dienstordnung, BGBl. Nr. 298/1986, nicht anzuwenden.
-- 32. § 7n Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2015 gilt für nach dem Inkrafttreten dieses Bundesgesetzes gestellte Auskunftsverlangen öffentlicher Auftraggeber/innen. § 7m Abs. 2 und Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2015 gilt für nach dem Inkrafttreten dieses Bundesgesetzes beantragte Sicherheitsleistungen.
+- 37. § 7n Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2015 gilt für nach dem Inkrafttreten dieses Bundesgesetzes gestellte Auskunftsverlangen öffentlicher Auftraggeber/innen. § 7m Abs. 2 und Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2015 gilt für nach dem Inkrafttreten dieses Bundesgesetzes beantragte Sicherheitsleistungen.
+- 38. Die §§ 7 bis 7o in der Fassung vor dem Bundesgesetz BGBl. I Nr. 44/2016 treten mit Ablauf des 31. Dezember 2016 mit der Maßgabe außer Kraft, dass diese Bestimmungen weiter auf Sachverhalte Anwendung finden, die sich vor dem 1. Jänner 2017 ereignet haben.
+- 39. § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2016 tritt mit 1. Jänner 2017 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz, § 7b Abs. 3 und 6 sowie des § 7f der/die Bundesminister/in für Finanzen;
 - 2. hinsichtlich der übrigen Bestimmungen
