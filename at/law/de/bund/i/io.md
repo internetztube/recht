@@ -1375,11 +1375,11 @@ Die Bestimmungen der §§ 110 und 112 gelten auch für die Fortsetzung und Entsc
 (2) Der Mitteilung bedarf es nicht, wenn der Wert 100 000 Euro nicht übersteigt.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40118493","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 117","id":"NOR40181497","since":"2016-06-14","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **Genehmigungspflichtige Geschäfte**
 § 117. (1) Der Genehmigung des Gläubigerausschusses und des Insolvenzgerichts bedürfen ohne Rücksicht auf den Wert des Gegenstands folgende Geschäfte:
-- 1. die Veräußerung oder Verpachtung des Unternehmens des Schuldners oder seines Anteils an einem Unternehmen im Sinne des § 228 Abs. 1 und 2 HGB,
+- 1. die Veräußerung oder Verpachtung des Unternehmens des Schuldners oder seines Anteils an einem Unternehmen im Sinne des § 189a Z 2 UGB,
 - 2. die Veräußerung oder Verpachtung des gesamten beweglichen Anlage- und Umlaufvermögens oder eines für den Betrieb notwendigen Teils davon und
 - 3. die freiwillige Veräußerung oder Verpachtung einer unbeweglichen Sache.
 (2) Der Insolvenzverwalter hat die beabsichtigte Veräußerung oder Verpachtung öffentlich bekannt zu machen, insbesondere durch Aufnahme in die Ediktsdatei für 14 Tage.
@@ -3272,6 +3272,14 @@ Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen 
 (5) Art. I Z 44 und 51 (§§ 173a und 191 KO) treten mit 1. Jänner 2000 in Kraft. Bis zu diesem Zeitpunkt sind die in § 71b Abs. 1, § 74 Abs. 1, § 80 Abs. 1, § 91 Abs. 2, §§ 91a, 107 Abs. 2, § 114a Abs. 3, § 145 Abs. 2, § 148a Abs. 2, § 152 Abs. 2, § 157c Abs. 3, § 157d Abs. 5, § 157g Abs. 1, § 174 Abs. 2 und 3, § 211 Abs. 4, § 213 Abs. 6 und § 216 Abs. 4 KO sowie die in § 3 Abs. 2, § 4 Abs. 1, § 29 Abs. 1, § 60 Abs. 3, § 61 Abs. 5, § 64 Abs. 1 und § 65 Abs. 2 AO angeordneten öffentlichen Bekanntmachungen durch Anschlag an der Gerichtstafel des Gerichts, das den Beschluß faßte, sowie durch Veröffentlichungen im Amtsblatt zur Wiener Zeitung und, wenn es sich nicht um ein Schuldenregulierungsverfahren handelt, auch im Zentralblatt für die Eintragungen in das Firmenbuch in der Republik Österreich vorzunehmen, die bei geringfügigen Konkursen, sofern es sich nicht um die Eröffnung oder Aufhebung des Konkurses handelt, unterbleiben können; die nach § 121 Abs. 3, § 130 Abs. 1 und 4, § 200 Abs. 2 und 3, § 205 Abs. 2 KO und § 69 Abs. 3 AO angeordneten öffentlichen Bekanntmachungen durch Anschlag an der Gerichtstafel des Gerichtes, das den Beschluß faßte, vorzunehmen. Für das Eintreten der in § 2 KO und in den §§ 7 und 69 Abs. 3 AO sowie in § 85 BWG angeordneten Rechtswirkungen ist auf den Anschlag an der Gerichtstafel abzustellen.
 (6) Art. I bis III sind, soweit Abs. 2 bis 5, 9 und 10 nichts anderes bestimmen, auf Verfahren (Konkurs, Anschlußkonkurs, Ausgleichsverfahren) anzuwenden, die nach dem 30. September 1997 eröffnet werden. Wird der Konkurs wieder aufgenommen (§ 158 Abs. 2 KO), so ist der Tag des Wiederaufnahmebeschlusses maßgebend.
 (Anm.: Abs. 7 bis 13 ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
+
+## Art. 15
+<!-- {"label":"Art. 15","id":"NOR40181498","since":"2016-06-14"} -->
+
+**Artikel 15**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 43/2016, zu § 117, RGBl. Nr. 337/1914)**
+Mit diesem Bundesgesetz wird die Richtlinie 2014/56/EU Richtlinie 2014/56/EU zur Änderung der Richtlinie 2006/43/EG über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, ABl. Nr. L 158 vom 27.05.2014 S. 196 umgesetzt.
 
 ## Art. 18 § 1
 <!-- {"label":"Art. 18 § 1","id":"NOR40109635","since":"2010-01-01"} -->
