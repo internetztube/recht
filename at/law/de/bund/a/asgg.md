@@ -967,7 +967,7 @@ ZPO;
 § 97. (Anm.: Änderung des IESG)
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40150744","since":"2013-05-29","amended_by":"BGBl. I Nr. 86/2013"} -->
+<!-- {"label":"§ 98","id":"NOR40181313","since":"2016-06-14","amended_by":"BGBl. I Nr. 44/2016"} -->
 
 **FÜNFTES HAUPTSTÜCK**
 **Schluß- und Übergangsbestimmungen**
@@ -1004,6 +1004,7 @@ ZPO;
 in Kraft. Der IV. Abschnitt des Zweiten Hauptstücks tritt mit Ablauf des 30. September 2012 außer Kraft.
 (28) § 49a in der Fassung des Zahlungsverzugsgesetzes, BGBl. I Nr. 50/2013 tritt mit 16. März 2013 in Kraft. Die genannte Bestimmung ist in der Fassung des Zahlungsverzugsgesetzes auf Forderungen anzuwenden, die ab dem 16. März 2013 entstehen. Auf Forderungen, die vor dem 16. März 2013 entstanden sind, sind die bisherigen Bestimmungen weiter anzuwenden.
 (29) § 67 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2013 tritt mit 1. Jänner 2014 in Kraft.
+(30) § 50 Abs. 1 Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2016 tritt mit 1. Jänner 2017 in Kraft.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12011354","since":"1987-01-01"} -->
