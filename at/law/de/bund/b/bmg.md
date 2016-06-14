@@ -377,8 +377,16 @@ Auf Grund der nach diesem Bundesgesetz eintretenden Änderungen im Wirkungsberei
 (2) Bescheide und Dienstgebererklärungen auf Grund dieses Bundesgesetzes können ab seiner Kundmachung erlassen oder abgegeben werden, sie sind mit 1. April 1987 in Kraft zu setzen.
 (Anm.: Abs. 3 Vollziehungsklausel der Novelle BGBl. Nr. 78/1987)
 
+## Art. 15
+<!-- {"label":"Art. 15","id":"NOR40181513","since":"2016-06-14"} -->
+
+**Artikel 15**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 43/2016, zu Teil 2 Abschnitt F der Anlage zu § 2, BGBl. I Nr. 76/1986)**
+Mit diesem Bundesgesetz wird die Richtlinie 2014/56/EU Richtlinie 2014/56/EU zur Änderung der Richtlinie 2006/43/EG über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, ABl. Nr. L 158 vom 27.05.2014 S. 196 umgesetzt.
+
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40161093","since":"2014-03-01","amended_by":"BGBl. I Nr. 11/2014"} -->
+<!-- {"label":"Anl. 1","id":"NOR40181512","since":"2016-06-14","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **Anlage zu § 2**
 **Teil 1**
@@ -604,7 +612,7 @@ Erfassung, Sicherung, Verwaltung und Verwertung von dem Bund verfallenen oder he
 Finanzielle Angelegenheiten des Erwerbes und der Verwaltung von Anteilsrechten des Bundes an Gesellschaften und an Genossenschaften, soweit sie sich unmittelbar auf den Bundeshaushalt auswirken.
 Verwaltung der Anteilsrechte des Bundes an den auf Grund des Poststrukturgesetzes, BGBl. Nr. 201/1996, eingerichteten Gesellschaften.
 Angelegenheiten der ÖIAG und deren Beteiligungen.
-- 7. Angelegenheiten der Wirtschaftstreuhänder auf dem Gebiet der Beratung und Vertretung in Abgaben- und Finanzstrafsachen.
+- 7. Angelegenheiten der Wirtschaftstreuhänder auf dem Gebiet der Beratung und Vertretung in Abgaben- und Finanzstrafsachen und Angelegenheiten der Aufsicht über die Abschlussprüfung einschließlich der Legistik.
 - 8. Finanzielle Kriegsschadensangelegenheiten einschließlich der Rückstellungs- und Rückgabeangelegenheiten.
 Dazu gehören insbesondere auch:
 Kriegs-, Besatzungs- und Kriegsfolgeschäden am österreichischen Vermögen im In- und Ausland sowie an ausländischem Vermögen in Österreich.
