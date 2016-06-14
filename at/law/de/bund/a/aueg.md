@@ -462,7 +462,7 @@ des Betriebes zulässig ist;
 (2) Bei grenzüberschreitender Überlassung gilt die Verwaltungsübertretung als in dem Sprengel der Bezirksverwaltungsbehörde begangen, in dem der Arbeits(Einsatz)ort der nach Österreich entsandten Arbeitnehmer liegt, bei wechselnden Arbeits(Einsatz)orten am Ort der Kontrolle.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40166390","since":"2014-12-17","amended_by":"BGBl. I Nr. 94/2014"} -->
+<!-- {"label":"§ 23","id":"NOR40181291","since":"2016-06-14","amended_by":"BGBl. I Nr. 44/2016"} -->
 
 **Abschnitt VI**
 **Schlussbestimmungen**
@@ -487,6 +487,14 @@ des Betriebes zulässig ist;
 (18) § 22a Abs. 1 und § 22c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2014 treten rückwirkend mit 1. Jänner 2014 in Kraft.
 (19) § 13 Abs. 2 Z 2 und Abs. 4 Z 2, § 17 Abs. 2 bis 4, 6 und 7, § 22c Abs. 6 und § 22d Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2014 treten mit 1. Jänner 2015 in Kraft.
 (20) § 22 Abs. 1 Z 2 und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2014 tritt mit 1. Jänner 2015 in Kraft und ist auf Sachverhalte, die sich nach Ablauf des 31. Dezember 2014 ereignen, anzuwenden.
+(21) § 22 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2016 tritt mit 1. Jänner 2017 in Kraft.
+
+## § 23a
+<!-- {"label":"§ 23a","id":"NOR40181292","since":"2016-06-14","amended_by":"BGBl. I Nr. 44/2016"} -->
+
+**Außerkrafttreten**
+§ 23a. (1) § 10a samt Überschrift in der in der Fassung vor dem Bundesgesetz BGBl. I Nr. 44/2016 tritt mit Ablauf des 31. Dezember 2016 außer Kraft.
+(2) § 17 Abs. 2 bis 7 und § 22 Abs. 1 Z 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 44/2016 treten mit Ablauf des 31. Dezember 2016 mit der Maßgabe außer Kraft, dass diese Bestimmungen auf Sachverhalte weiter Anwendung finden, die sich vor dem 1. Jänner 2017 ereignet haben.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40032730","since":"2002-08-01","amended_by":"BGBl. I Nr. 111/2002"} -->
