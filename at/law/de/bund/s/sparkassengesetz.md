@@ -416,7 +416,7 @@ language_status: "official"
 § 40. (1) Wird in den Rechtsvorschriften des Bundes auf Bestimmungen hingewiesen, an deren Stelle mit dem Inkrafttreten dieses Gesetzes neue Bestimmungen wirksam werden, so sind diese Hinweise auf die entsprechenden Bestimmungen dieses Gesetzes zu beziehen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40155717","since":"2013-08-08","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 42","id":"NOR40181492","since":"2016-06-14","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **Inkrafttreten**
 § 42. (1) Dieses Bundesgesetz tritt mit dem der Verlautbarung folgenden Monatsersten in Kraft.
@@ -431,6 +431,7 @@ language_status: "official"
 (9) § 13 Abs. 2 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2009 tritt mit 1. April 2009 in Kraft.
 (10) § 28 Abs. 3 und § 44 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2009 treten mit 1. Jänner 2010 in Kraft.
 (11) § 1 Abs. 1 und 2, § 17 Abs. 3, § 19 Abs. 1, § 22 Abs. 1 und 2, § 27a Abs. 6 und § 9 Abs. 1 bis 3 der Anlage zu § 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft.
+(12) § 24, § 24a Abs. 1 und 2, § 27a Abs. 4 und § 44 Abs. 5 sowie § 1, § 3, § 4 Abs. 1 und 2, § 6, § 9 Abs. 3 § 10 und § 11 Abs. 2 der Anlage zu § 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 treten mit 17. Juni 2016 in Kraft. § 24 Abs. 1 Z 6 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 17.6.2016 beginnen.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40020795","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2002"} -->
@@ -479,6 +480,14 @@ umgesetzt.
 Die dem § 24 Sparkassengesetz entsprechende Satzung des Sparkassen-Prüfungsverbands ist innerhalb von sechs Monaten nach Inkrafttreten dieses Bundesgesetzes zu beschließen.
 **Zu Art. I Z 28 (§ 24 Abs. 7 und 8) und Art. II Z 3 (§ 2 Abs. 2 der Prüfungsordnung):**
 Wird der zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestellte Leiter der Prüfungsstelle oder sein Stellvertreter Vorstandsmitglied gemäß § 24 Abs. 6 bis 8 Sparkassengesetz, so ist die Voraussetzung der Fachprüfung für Wirtschaftsprüfer und Steuerberater (§ 2 Abs. 2 der Prüfungsordnung) nicht erforderlich; dies gilt auch für Wiederbestellungen.
+
+## Art. 15
+<!-- {"label":"Art. 15","id":"NOR40181504","since":"2016-06-14"} -->
+
+**Artikel 15**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 43/2016, zu den §§ 23, 24, 24a, 27a und 44, sowie Anlage zu § 24, BGBl. I Nr. 64/1979)**
+Mit diesem Bundesgesetz wird die Richtlinie 2014/56/EU Richtlinie 2014/56/EU zur Änderung der Richtlinie 2006/43/EG über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, ABl. Nr. L 158 vom 27.05.2014 S. 196 umgesetzt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40181562","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
