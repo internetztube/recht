@@ -311,13 +311,22 @@ S 25 bis 36, oder
 § 31. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40078728","since":"2006-08-18"} -->
+<!-- {"label":"§ 32","id":"NOR40181461","since":"2016-06-14","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **In-Kraft-Treten**
-§ 32. Dieses Bundesgesetz tritt am 18. August 2006 in Kraft.
+§ 32. (1) Dieses Bundesgesetz tritt am 18. August 2006 in Kraft.
+(2) § 24 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 tritt mit 17. Juni 2016 in Kraft.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40078729","since":"2006-08-18"} -->
 
 **Vollziehung**
 § 33. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 15
+<!-- {"label":"Art. 15","id":"NOR40181462","since":"2016-06-14"} -->
+
+**Artikel 15**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 43/2016, zu § 24, BGBl. I Nr. 104/2006)**
+Mit diesem Bundesgesetz wird die Richtlinie 2014/56/EU Richtlinie 2014/56/EU zur Änderung der Richtlinie 2006/43/EG über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, ABl. Nr. L 158 vom 27.05.2014 S. 196 umgesetzt.
