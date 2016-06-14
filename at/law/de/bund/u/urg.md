@@ -238,12 +238,13 @@ language_status: "official"
 § 29. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40119983","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 30","id":"NOR40181501","since":"2016-06-14","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **Inkrafttreten**
 § 30. (1) Dieses Bundesgesetz tritt mit 1. Oktober 1997 in Kraft.
 (2) § 22 Abs. 2, § 23 und § 24 Abs. 1 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005, treten mit 1. Jänner 2007 in Kraft.
-„(3) Die §§ 2, 13 Abs. 3, 17, 18, 20 Abs. 2, 22 Abs. 1 und 28 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft.
+(3) Die §§ 2, 13 Abs. 3, 17, 18, 20 Abs. 2, 22 Abs. 1 und 28 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft.
+(4) §§ 23 und 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 treten mit 20. Juli 2015 in Kraft und sind auf Jahresabschlüsse für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12039457","since":"1997-10-01"} -->
@@ -260,6 +261,14 @@ language_status: "official"
 (1) Art. II bis V treten mit 1. Jänner 2004 in Kraft.
 (Anm.: Abs. 2 bis 6 betreffen andere Rechtsvorschriften)
 (7) § 21 URG in der Fassung des Art. IV ist auf Reorganisationsverfahren anzuwenden, die nach dem 31. Dezember 2003 eingeleitet werden.
+
+## Art. 15
+<!-- {"label":"Art. 15","id":"NOR40181502","since":"2016-06-14"} -->
+
+**Artikel 15**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 43/2016, zu den §§ 23 und 24, BGBl. I Nr. 114/1997)**
+Mit diesem Bundesgesetz wird die Richtlinie 2014/56/EU Richtlinie 2014/56/EU zur Änderung der Richtlinie 2006/43/EG über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, ABl. Nr. L 158 vom 27.05.2014 S. 196 umgesetzt.
 
 ## Art. 96
 <!-- {"label":"Art. 96","id":"NOR40022161","since":"2002-01-01"} -->
