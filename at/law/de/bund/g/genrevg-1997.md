@@ -375,7 +375,7 @@ language_status: "official"
 (2) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen ist, die mit dem Inkrafttreten dieses Bundesgesetzes aufgehoben oder geändert werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40167770","since":"2015-01-14","amended_by":"BGBl. I Nr. 22/2015"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40181429","since":"2016-06-14","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 32. (1) § 10 Abs. 2 und § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2000 treten mit 1. Jänner 2002 in Kraft.
@@ -389,6 +389,7 @@ language_status: "official"
 (9) Die im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 70/2008 bestehenden Prüfungsausschüsse, die nach der bis zum 31. Mai 2008 geltenden Rechtslage bestellt worden sind, bleiben für die vorgesehene Funktionsdauer bestehen.
 (10) § 4 Abs. 3 und § 7 Abs. 1 in der Fassung des Aktienrechts-Änderungsgesetzes 2009, BGBl. I Nr. 71/2009, treten mit 1. August 2009 in Kraft.
 (11) § 1 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015 tritt mit 20. Juli 2015 in Kraft und ist erstmalig auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen. Auf Geschäftsjahre, die vor dem 1. Jänner 2016 begonnen haben, ist § 1 Abs. 2 in der Fassung vor dem Bundesgesetzes BGBl. I Nr. 22/2015 weiterhin anzuwenden.
+(12) § 2 Abs. 3, § 3 Abs. 3 und § 9 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 treten mit 17. Juni 2016 in Kraft.
 
 ## Art. 5 § 1
 <!-- {"label":"Art. 5 § 1","id":"NOR40065528","since":"2005-07-05","amended_by":"BGBl. I Nr. 59/2005"} -->
@@ -497,3 +498,11 @@ language_status: "official"
 **Schlussbestimmungen**
 **(Anm.: aus BGBl. I Nr. 71/2009, zu den §§ 4, 7 und 9, BGBl. I Nr. 127/1997)**
 § 2. Mit diesem Bundesgesetz wird die Richtlinie 2007/36/EG des Europäischen Parlaments und des Rates vom 11. Juli 2007 über die Ausübung bestimmter Rechte von Aktionären in börsenotierten Gesellschaften, ABl. Nr. L 184 vom 14.7.2007, S. 17, umgesetzt.
+
+## Art. 15
+<!-- {"label":"Art. 15","id":"NOR40181430","since":"2016-06-14"} -->
+
+**Artikel 15**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 43/2016, zu den §§ 2, 3, und 9, BGBl. I Nr. 127/1997)**
+Mit diesem Bundesgesetz wird die Richtlinie 2014/56/EU Richtlinie 2014/56/EU zur Änderung der Richtlinie 2006/43/EG über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, ABl. Nr. L 158 vom 27.05.2014 S. 196 umgesetzt.
