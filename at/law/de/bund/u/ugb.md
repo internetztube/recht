@@ -982,32 +982,32 @@ language_status: "official"
 (2) Durch den Tod des stillen Gesellschafters wird die Gesellschaft nicht aufgelöst.
 
 ## § 185
-<!-- {"label":"§ 185","id":"NOR40069922","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 185","id":"NOR40181515","since":"2016-06-14","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **Andere Auflösungsgründe**
 § 185. (1) Wird der vereinbarte Zweck erreicht oder seine Erreichung unmöglich, so endet die stille Gesellschaft, auch wenn sie auf bestimmte Zeit eingegangen worden und diese Zeit noch nicht abgelaufen ist.
-(2) Die stille Gesellschaft wird ferner durch die Eröffnung des Konkursverfahrens über das Vermögen eines Gesellschafters und, wenn der Gesellschaftsvertrag nichts anderes bestimmt, durch den Tod des Inhabers des Unternehmens aufgelöst. § 136 über die Fürsorgepflicht beim Tod oder Konkurs eines Gesellschafters ist sinngemäß anzuwenden.
+(2) Die stille Gesellschaft wird ferner durch die Eröffnung des Konkursverfahrens über das Vermögen eines Gesellschafters und, wenn der Gesellschaftsvertrag nichts anderes bestimmt, durch den Tod des Inhabers des Unternehmens oder Vermögens aufgelöst. § 136 über die Fürsorgepflicht beim Tod oder Konkurs eines Gesellschafters ist sinngemäß anzuwenden.
 
 ## § 186
-<!-- {"label":"§ 186","id":"NOR40069923","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 186","id":"NOR40181516","since":"2016-06-14","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **Auseinandersetzung**
-§ 186. (1) Nach der Auflösung der Gesellschaft hat sich der Inhaber des Unternehmens mit dem stillen Gesellschafter auseinanderzusetzen und dessen Guthaben in Geld zu berichtigen.
-(2) Die zur Zeit der Auflösung schwebenden Geschäfte werden von dem Inhaber des Unternehmens abgewickelt. Der stille Gesellschafter nimmt teil an dem Gewinn oder Verlust, der sich aus diesen Geschäften ergibt.
+§ 186. (1) Nach der Auflösung der Gesellschaft hat sich der Inhaber des Unternehmens oder Vermögens mit dem stillen Gesellschafter auseinanderzusetzen und dessen Guthaben in Geld zu berichtigen.
+(2) Die zur Zeit der Auflösung schwebenden Geschäfte werden von dem Inhaber des Unternehmens oder Vermögens abgewickelt. Der stille Gesellschafter nimmt teil an dem Gewinn oder Verlust, der sich aus diesen Geschäften ergibt.
 (3) Er kann am Schluß jedes Geschäftsjahrs Rechenschaft über die inzwischen beendigten Geschäfte, Auszahlung des ihm gebührenden Betrags und Auskunft über den Stand der noch schwebenden Geschäfte verlangen.
 
 ## § 187
-<!-- {"label":"§ 187","id":"NOR40120184","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 187","id":"NOR40181517","since":"2016-06-14","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **Konkurs des Inhabers**
-§ 187. (1) Wird über das Vermögen des Inhabers des Unternehmens das Konkursverfahren eröffnet, so kann der stille Gesellschafter wegen der Einlage, soweit sie den Betrag des auf ihn fallenden Anteils am Verlust übersteigt, seine Forderung als Insolvenzgläubiger geltend machen.
+§ 187. (1) Wird über das Vermögen des Inhabers des Unternehmens oder Vermögens das Konkursverfahren eröffnet, so kann der stille Gesellschafter wegen der Einlage, soweit sie den Betrag des auf ihn fallenden Anteils am Verlust übersteigt, seine Forderung als Insolvenzgläubiger geltend machen.
 (2) Ist die Einlage zum Zeitpunkt der Eröffnung des Konkursverfahrens noch nicht zur Gänze geleistet worden, so hat sie der stille Gesellschafter bis zu dem Betrag, welcher zur Deckung seines Anteils am Verlust erforderlich ist, zur Insolvenzmasse einzuzahlen.
 
 ## § 188
-<!-- {"label":"§ 188","id":"NOR40120185","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 188","id":"NOR40181518","since":"2016-06-14","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **Anfechtung im Insolvenzverfahren**
-§ 188. (1) Ist auf Grund einer in dem letzten Jahr vor der Eröffnung des Insolvenzverfahrens zwischen dem Inhaber des Unternehmens und dem stillen Gesellschafter getroffenen Vereinbarung diesem die Einlage ganz oder teilweise zurückgewährt oder sein Anteil an dem entstandenen Verlust ganz oder teilweise erlassen worden, so kann die Rückgewähr oder der Erlaß vom Masse- oder Sanierungsverwalter angefochten werden. Es begründet keinen Unterschied, ob die Rückgewähr oder der Erlaß unter Auflösung der Gesellschaft stattgefunden hat oder nicht.
+§ 188. (1) Ist auf Grund einer in dem letzten Jahr vor der Eröffnung des Insolvenzverfahrens zwischen dem Inhaber des Unternehmens oder Vermögens und dem stillen Gesellschafter getroffenen Vereinbarung diesem die Einlage ganz oder teilweise zurückgewährt oder sein Anteil an dem entstandenen Verlust ganz oder teilweise erlassen worden, so kann die Rückgewähr oder der Erlaß vom Masse- oder Sanierungsverwalter angefochten werden. Es begründet keinen Unterschied, ob die Rückgewähr oder der Erlaß unter Auflösung der Gesellschaft stattgefunden hat oder nicht.
 (2) Die Anfechtung ist ausgeschlossen, wenn das Insolvenzverfahren in Umständen seinen Grund hat, die erst nach der Vereinbarung der Rückgewähr oder des Erlasses eingetreten sind.
 (3) Die Vorschriften der Insolvenzordnung über die Geltendmachung der Anfechtung und deren Wirkung finden Anwendung.
 
@@ -2018,11 +2018,11 @@ Anm. 4: gemäß BGBl. II Nr. 318/2024 ab 2024: 50 Millionen Euro)
 - 6. die Angaben nach § 238 Abs. 1 Z 15 bis 17 und 19 bis 21, § 239 Abs. 1 Z 2 und Z 5 und § 241 Z 2, 4, 5 und 6 können unterbleiben.
 
 ## § 267
-<!-- {"label":"§ 267","id":"NOR40167711","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
+<!-- {"label":"§ 267","id":"NOR40181530","since":"2016-06-14","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **NEUNTER TITEL**
 **Konzernlagebericht, konsolidierter Corporate Governance-Bericht**
-**Begriff**
+**Konzernlagebericht**
 § 267. (1) Im Konzernlagebericht sind der Geschäftsverlauf, einschließlich des Geschäftsergebnisses, und die Lage des Konzerns so darzustellen, dass ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage vermittelt wird, und die wesentlichen Risiken und Ungewissheiten, denen der Konzern ausgesetzt ist, zu beschreiben.
 (2) Der Konzernlagebericht hat eine ausgewogene und umfassende, dem Umfang und der Komplexität der Geschäftstätigkeit angemessene Analyse des Geschäftsverlaufs, einschließlich des Geschäftsergebnisses, und der Lage des Konzerns zu enthalten. Abhängig von der Größe des Konzerns und von der Komplexität des Geschäftsbetriebs der einbezogenen Unternehmen hat die Analyse auf die für die jeweilige Geschäftstätigkeit wichtigsten finanziellen und nichtfinanziellen Leistungsindikatoren, einschließlich Informationen über Umwelt- und Arbeitnehmerbelange, einzugehen und sie unter Bezugnahme auf die im Konzernabschluss ausgewiesenen Beträge und Angaben zu erläutern.
 (3) Der Konzernlagebericht hat auch einzugehen auf
@@ -2115,14 +2115,14 @@ Anm. 4: gemäß BGBl. II Nr. 318/2024 ab 2024: 50 Millionen Euro)
 (6) Weiß der Abschlussprüfer, dass er ausgeschlossen oder befangen ist, so gebührt ihm für dennoch erbrachte Leistungen kein Entgelt. Dies gilt auch, wenn er seine Ausgeschlossenheit erkennen hätte müssen oder wenn er grob fahrlässig seine Befangenheit nicht erkannt hat.
 
 ## § 271a
-<!-- {"label":"§ 271a","id":"NOR40098017","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+<!-- {"label":"§ 271a","id":"NOR40185183","since":"2016-06-14","amended_by":"BGBl. I Nr. 43/2016"} -->
 
-**Ausschlussgründe in besonderen Fällen**
+**Ausschlussgründe bei fünffach großen Gesellschaften und Gesellschaften von öffentlichem Interesse**
 § 271a. (1) Ein Wirtschaftsprüfer ist als Abschlussprüfer einer Gesellschaft im Sinn des § 221 Abs. 3 zweiter Satz sowie einer großen Gesellschaft, bei der das Fünffache eines der in Euro ausgedrückten Größenmerkmale einer großen Gesellschaft (§ 221 Abs. 3 erster Satz in Verbindung mit Abs. 4 bis 6) überschritten wird, neben den in § 271 Abs. 2 genannten Gründen ausgeschlossen, wenn er
 - 1. in den letzten fünf Jahren jeweils mindestens 15 von Hundert der Gesamteinnahmen aus seiner beruflichen Tätigkeit aus der Prüfung und Beratung der zu prüfenden Gesellschaft oder von mit dieser verbundenen Unternehmen oder von Unternehmen, an denen die zu prüfende Gesellschaft mindestens 20 von Hundert der Anteile besitzt, bezogen hat, wenn dies auch im laufenden Geschäftsjahr zu erwarten ist;
 - 2. in dem zu prüfenden Geschäftsjahr über die Prüfungstätigkeit hinaus für die zu prüfende Gesellschaft Rechts- oder Steuerberatungsleistungen erbracht hat, die über das Aufzeigen von Gestaltungsalternativen hinausgehen und die sich auf den Jahresabschluss nicht nur unwesentlich auswirken;
 - 3. in dem zu prüfenden Geschäftsjahr für die zu prüfende Gesellschaft bei der Entwicklung, Installation und Einführung von Rechnungslegungsinformationssystemen mitgewirkt hat;
-- 4. einen Bestätigungsvermerk gemäß § 274 über die Prüfung des Jahresabschlusses der Gesellschaft bereits in fünf Fällen gezeichnet hat; dies gilt nicht nach einer Unterbrechung der Prüfungstätigkeit für zumindest zwei aufeinander folgende Geschäftsjahre.
+- 4. einen Bestätigungsvermerk gemäß § 274 über die Prüfung des Jahresabschlusses der Gesellschaft bereits in sieben Fällen gezeichnet hat; dies gilt nicht nach einer Unterbrechung der Prüfungstätigkeit für zumindest drei aufeinander folgende Geschäftsjahre.
 (2) Ein Wirtschaftsprüfer ist als Abschlussprüfer einer in Abs. 1 genannten Gesellschaft neben den in § 271 Abs. 2 und 3 genannten Gründen ferner ausgeschlossen, wenn er seinen Beruf zusammen mit einer gemäß Abs. 1 Z 2 oder 3 ausgeschlossenen Person ausübt oder gemeinsam mit dieser im Rahmen gemeinsamer Berufsausübung die Voraussetzung des Abs. 1 Z 1 erfüllt.
 (3) Eine Wirtschaftsprüfungsgesellschaft ist von der Abschlussprüfung einer in Abs. 1 genannten Gesellschaft neben den in § 271 Abs. 4 genannten Gründen ausgeschlossen, wenn sie selbst, einer ihrer gesetzlichen Vertreter, ein Gesellschafter, ein mit ihr verbundenes Unternehmen oder eine von ihr bei der Prüfung beschäftigte Person nach Abs. 1 ausgeschlossen ist, oder einer ihrer Gesellschafter an einer ausgeschlossenen Gesellschaft beteiligt ist, oder jemand, der zumindest mittelbar an der Wirtschaftsprüfungsgesellschaft beteiligt ist, auch an einer ausgeschlossenen Gesellschaft mit mehr als fünf von Hundert zumindest mittelbar beteiligt ist. Abs. 1 Z 4 findet dabei mit der Maßgabe Anwendung, dass von der Prüfung der den Bestätigungsvermerk unterzeichnende Wirtschaftsprüfer nach Abs. 1 Z 4 ausgeschlossen wäre; dies gilt sinngemäß für eine für ihn tätige Person, die eine maßgeblich leitende Funktion bei der Prüfung ausübt.
 (4) Die Abs. 1 bis 3 sind auf den Konzernabschlussprüfer sinngemäß anzuwenden. Ausgeschlossen sind darüber hinaus Personen, die gemäß Abs. 1 Z 4 von der Prüfung eines bedeutenden verbundenen Unternehmens ausgeschlossen sind, sowie Wirtschaftsprüfungsgesellschaften, die gemäß Abs. 3 in Verbindung mit Abs. 1 Z 4 von der Prüfung eines bedeutenden verbundenen Unternehmens ausgeschlossen sind.
@@ -5634,7 +5634,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (2) Die Verjährung beginnt mit dem Ablaufe des Jahres, in welchem die versicherte Reise beendigt ist, und bei der Versicherung auf Zeit mit dem Ablaufe des Tages, an welchem die Versicherungszeit endet. Sie beginnt, wenn das Schiff verschollen ist, mit dem Ablaufe des Tages, an welchem die Verschollenheitsfrist endet.
 
 ## § 906
-<!-- {"label":"§ 906","id":"NOR40181545","since":"2015-12-29","amended_by":"BGBl. I Nr. 43/2016"} -->
+<!-- {"label":"§ 906","id":"NOR40181546","since":"2016-06-14","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **Inkrafttreten**
 § 906. (1) § 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.
@@ -5709,12 +5709,6 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (17) Vor dem 1. Jänner 2007 eingetragene Erwerbsgesellschaften und Kommanditerwerbsgesellschaften, bei denen kein unbeschränkt haftender Gesellschafter eine natürliche Person ist, sind erstmals für Geschäftsjahre gemäß § 189 Abs. 1 Z 1 rechnungslegungspflichtig, die nach dem 31. Dezember 2007 beginnen. Zugleich beginnen die Beobachtungszeiträume gemäß § 221 Abs. 4 Z 1 und § 246 Abs. 2.
 (18) Die mit dem Handelsrechts-Änderungsgesetz, BGBl. I Nr. 120/2005, geänderten Bestimmungen des Vierten Buches (§§ 343 bis 450) sind auf nach dem 31. Dezember 2006 abgeschlossene Rechtsgeschäfte anzuwenden.
 (19) Auf vor dem 1. Jänner 2007 errichtete Reedereien sowie vereinbarte Verbodmungen sind die bisher geltenden Bestimmungen weiter anzuwenden.
-
-## § 908
-<!-- {"label":"§ 908","id":"NOR40167733","since":"2015-01-14"} -->
-
-**Verhältnis zum Recht der Europäischen Union**
-§ 908. Durch die §§ 189 Abs. 1 Z 1 und 2, 189a, 195 Abs. 2, 196, 198, 201, 203 bis 211, 221 bis 227, 231 bis 269, 274 und 277 bis 284 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015 wird die Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG, ABl. Nr. L 182 vom 29. 6. 2013 S. 19, umgesetzt.
 
 ## § 909
 <!-- {"label":"§ 909","id":"NOR40167732","since":"2015-01-14","amended_by":"BGBl. I Nr. 22/2015"} -->

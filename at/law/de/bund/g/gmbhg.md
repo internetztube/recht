@@ -1085,7 +1085,7 @@ Anm. 1: Gemäß § 105 Abs. 2 Bankwesengesetz, BGBl. Nr. 532/1993, treten bei Ve
 § 125. Die Geschäftsführer oder die Liquidatoren, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen unternehmensrechtlichen Vorschriften, zur Befolgung der §§ 30d, 30j Abs. 2 und 3, 91 Abs. 1 erster Satz und 93 Abs. 3 dieses Bundesgesetzes vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 24 Abs. 2 bis 5 FBG ist anzuwenden.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40173821","since":"2015-08-14","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 127","id":"NOR40181339","since":"2016-06-14","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **§ 127.**
 (1) Mit dem Vollzuge dieses Gesetzes, das drei Monate nach seiner Kundmachung in Wirksamkeit tritt, und mit der Erlassung der zu dessen Durchführung erforderlichen Vorschriften sind Mein Justizminister und Meine Minister des Innern, der Finanzen, des Handels, der Eisenbahnen und des Ackerbaues beauftragt.
@@ -1106,7 +1106,8 @@ Anm. 1: Gemäß § 105 Abs. 2 Bankwesengesetz, BGBl. Nr. 532/1993, treten bei Ve
 (16) Gesellschaften, deren Stammkapital 35 000 Euro nicht erreicht, haben bis längstens 1. März 2024 eine Kapitalerhöhung auf diesen oder einen höheren Betrag durchzuführen.
 (17) Bei Gesellschaften, deren Stammkapital 35 000 Euro nicht erreicht, ist eine Kapitalerhöhung auf diesen oder einen höheren Betrag von der Eintragungsgebühr gemäß TP 10 Z I lit. b Z 4 GGG befreit.
 (18) § 30a Abs. 2 und 3, § 30e Abs. 1, § 30j Abs. 5 und § 125 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015 treten mit 20. Juli 2015 in Kraft und sind erstmalig auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen. Auf Geschäftsjahre, die vor dem 1. Jänner 2016 begonnen haben, sind die Bestimmungen in der Fassung vor dem Bundesgesetzes BGBl. I Nr. 22/2015 weiterhin anzuwenden. § 125 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015 ist auf Verstöße gegen die in § 125 genannten Pflichten anzuwenden, die nach dem 19. Juli 2015 gesetzt werden oder fortdauern.
-(19) § 25 in der Fassung des Bundesgesetzes BGB. I Nr. 112/2015 tritt mit 1. Jänner 2016 in Kraft; § 122 tritt mit Ablauf des 31. Dezember 2015 außer Kraft.
+(19) § 25 in der Fassung des Bundesgesetzes BGB. I Nr. 112/2015 (Anm.: richtig: BGBl. I Nr. 112/2015) tritt mit 1. Jänner 2016 in Kraft; § 122 tritt mit Ablauf des 31. Dezember 2015 außer Kraft.
+(20) § 29 Abs. 1 und § 30g Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 treten mit 17. Juni 2016 in Kraft; der zusätzliche Bericht (Z 2 erster Satz) ist erstmals über die Prüfung von Geschäftsjahren zu erstellen, die nach dem 16. Juni 2016 beginnen.
 
 ## Art. 3 § 2
 <!-- {"label":"Art. 3 § 2","id":"NOR12160160","since":"1984-01-01"} -->
@@ -1304,6 +1305,14 @@ Mit diesem Bundesgesetz wird die Richtlinie 2009/109/EG zur Änderung der Richtl
 (11) Art. VI Z 1, 4 bis 7 und 9 (§§ 81, 92, 93, 94, 95 und 125 AktG) sowie Art. VII Z 6 und 10 bis 13 (§§ 28a, 30g, 30h, 30i und 30j GmbHG) sind erstmalig auf nach dem 30. September 1997 beginnende Geschäftsjahre anzuwenden.
 (12) (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
 (13) (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
+
+## Art. 15
+<!-- {"label":"Art. 15","id":"NOR40181340","since":"2016-06-14"} -->
+
+**Artikel 15**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 43/2016, zu den §§ 29 und 30g, RGBl. Nr. 58/1906)**
+Mit diesem Bundesgesetz wird die Richtlinie 2014/56/EU Richtlinie 2014/56/EU zur Änderung der Richtlinie 2006/43/EG über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, ABl. Nr. L 158 vom 27.05.2014 S. 196 umgesetzt.
 
 ## Art. 23
 <!-- {"label":"Art. 23","id":"NOR12160177","since":"1991-10-01"} -->

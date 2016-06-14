@@ -7997,7 +7997,7 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1502. Der Verjährung kann weder im voraus entsagt, noch kann eine längere Verjährungsfrist, als durch die Gesetze bestimmt ist, bedungen werden.
 
 ## § 1503
-<!-- {"label":"§ 1503","id":"NOR40173067","since":"2015-07-31","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 1503","id":"NOR40181495","since":"2016-06-14","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **Fünftes Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Februar 2013**
@@ -8032,6 +8032,7 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 - 7. Die §§ 752 und 753 sowie § 785 in der Fassung des ErbRÄG 2015 sind auf nach dem 31. Dezember 2016 vorgenommene Anrechnungsvereinbarungen und Anrechnungsaufhebungen anzuwenden.
 - 8. Die §§ 797 bis 809, 811 bis 817, 819 bis 821, 823, 824 in der Fassung des ErbRÄG 2015 sind anzuwenden, wenn das Verlassenschaftsverfahren nach dem 31. Dezember 2016 anhängig gemacht worden ist.
 - 9. § 1487a in der Fassung des ErbRÄG 2015 ist ab dem 1. Jänner 2017 auf das Recht, eine Erklärung des letzten Willens umzustoßen, den Geldpflichtteil zu fordern, letztwillige Bedingungen oder Belastungen von Zuwendungen anzufechten, nach erfolgter Einantwortung ein besseres oder gleichwertiges Recht geltend zu machen, den Geschenknehmer wegen Verkürzung des Pflichtteils in Anspruch zu nehmen oder sonstige Rechte aus einem Geschäft von Todes wegen zu fordern, anzuwenden, wenn dieses Recht am 1. Jänner 2017 nach dem bis dahin geltenden Recht nicht bereits verjährt ist. Der Lauf der in § 1487a vorgesehenen kenntnisabhängigen Frist beginnt in solchen Fällen mit dem 1. Jänner 2017.
+(8) § 1209 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 tritt mit 1. Juli 2016 in Kraft Abs. 5 ist auch auf dessen nunmehrige Fassung anzuwenden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40065249","since":"2005-06-10"} -->
@@ -8243,6 +8244,14 @@ Mit diesem Bundesgesetz werden die Richtlinie 2011/7/EU zur Bekämpfung von Zahl
 § 4. (1) Wurde ein Sachwalter gemäß § 281 Abs. 2 ABGB in der bisher geltenden Fassung bestellt, so geht die Sachwalterschaft mit dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 92/2006 auf den Verein über, der ihn namhaft gemacht hat. Der bisherige Sachwalter gilt als die vom Verein gemäß § 279 Abs. 2 ABGB in der Fassung dieses Bundesgesetzes bekannt gemachte Person, die mit der Wahrnehmung der Sachwalterschaft betraut ist (Vereinssachwalter).
 (2) § 279 ABGB in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2006 ist bei der erstmaligen Bestellung zum Sachwalter ab dem 1. Juli 2007 anzuwenden.
 (3) (Anm.: betrifft andere Rechtsvorschrift)
+
+## Art. 15
+<!-- {"label":"Art. 15","id":"NOR40181496","since":"2016-06-14"} -->
+
+**Artikel 15**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 43/2016, zu § 1209, JGS Nr. 946/1811)**
+Mit diesem Bundesgesetz wird die Richtlinie 2014/56/EU Richtlinie 2014/56/EU zur Änderung der Richtlinie 2006/43/EG über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, ABl. Nr. L 158 vom 27.05.2014 S. 196 umgesetzt.
 
 ## Art. 16
 <!-- {"label":"Art. 16","id":"NOR40105805","since":"2009-06-18"} -->

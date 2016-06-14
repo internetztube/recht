@@ -2448,7 +2448,7 @@ Die Prüfung der Angemessenheit der Barabfindung ist nicht erforderlich, wenn si
 § 260. Für Aktiengesellschaften, die auf Grund der hiefür geltenden gesetzlichen Bestimmungen als gemeinnützige Bauvereinigungen anerkannt sind, gelten die §§ 201 bis 211, 260, 274 und 275 UGB sinngemäß, die §§ 268 bis 273 und 276 UGB gelten nicht.
 
 ## § 262
-<!-- {"label":"§ 262","id":"NOR40173819","since":"2015-08-14","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 262","id":"NOR40181335","since":"2016-06-14","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **FÜNFZEHNTER TEIL**
 **Übergangs- und Schlußbestimmungen**
@@ -2488,6 +2488,7 @@ Die Prüfung der Angemessenheit der Barabfindung ist nicht erforderlich, wenn si
 (33) Ausgegebene Urkunden über Inhaberaktien oder Zwischenscheine, die aufgrund des Gesellschaftsrechts-Änderungsgesetzes 2011, BGBl. I Nr. 53/2011, oder wegen des genannten Bundesgesetzes beschlossener Änderungen der Satzung unzulässig geworden sind, gelten mit Ablauf des 30. September 2014 als gemäß § 67 für kraftlos erklärt.
 (34) § 45 Abs. 1, § 51 Abs. 2 und 3, § 65 Abs. 2 und 5, § 66 Abs. 1 und 2, § 66a, § 79, § 86 Abs. 2 und 3, § 90 Abs. 1, § 95 Abs. 5, § 96 Abs. 2 und 3, § 118 Abs. 1, § 192 Abs. 3, § 211 Abs. 2 und § 258 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015 treten mit 20. Juli 2015 in Kraft und sind erstmalig auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen. Auf Geschäftsjahre, die vor dem 1. Jänner 2016 begonnen haben, sind die Bestimmungen in der Fassung vor dem Bundesgesetzes BGBl. I Nr. 22/2015 weiterhin anzuwenden. § 258 Abs. 1 ist auf Verstöße gegen die in § 258 Abs. 1 genannten Pflichten anzuwenden, die nach dem 19. Juli 2015 gesetzt werden oder fortdauern.
 (35) § 84 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2015 tritt mit 1. Jänner 2016 in Kraft; § 255 tritt mit Ablauf des 31. Dezember 2015 außer Kraft.
+(36) § 92 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 tritt mit 17. Juni 2016 in Kraft; der zusätzliche Bericht (Z 2 erster Satz) ist erstmals über die Prüfung von Geschäftsjahren zu erstellen, die nach dem 16. Juni 2016 beginnen.
 
 ## § 266
 <!-- {"label":"§ 266","id":"NOR40109421","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
@@ -2635,6 +2636,14 @@ Mit diesem Bundesgesetz wird die Richtlinie 2009/109/EG zur Änderung der Richtl
 (Anm.: Abs. 4 bis 10 ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
 (11) Art. VI Z 1, 4 bis 7 und 9 (§§ 81, 92, 93, 94, 95 und 125 AktG) sowie Art. VII Z 6 und 10 bis 13 (§§ 28a, 30g, 30h, 30i und 30j GmbHG) sind erstmalig auf nach dem 30. September 1997 beginnende Geschäftsjahre anzuwenden.
 (Anm.: Abs. 12 und 13 ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
+
+## Art. 15
+<!-- {"label":"Art. 15","id":"NOR40181336","since":"2016-06-14"} -->
+
+**Artikel 15**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 43/2016, zu § 92, BGBl. Nr. 98/1965)**
+Mit diesem Bundesgesetz wird die Richtlinie 2014/56/EU Richtlinie 2014/56/EU zur Änderung der Richtlinie 2006/43/EG über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, ABl. Nr. L 158 vom 27.05.2014 S. 196 umgesetzt.
 
 ## Art. 17
 <!-- {"label":"Art. 17","id":"NOR12160319","since":"1996-07-01"} -->
