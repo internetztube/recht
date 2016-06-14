@@ -24,16 +24,16 @@ language_status: "official"
 (3) Soweit eine Förderung nach diesem Bundesgesetz gewährt wird, können die zu Grunde liegenden Aufwendungen steuerlich nicht als Betriebsausgaben, Werbungskosten oder Sonderausgaben geltend gemacht werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40162062","since":"2014-04-25"} -->
+<!-- {"label":"§ 2","id":"NOR40181249","since":"2016-06-14","amended_by":"BGBl. I Nr. 45/2016"} -->
 
 **Förderungsgegenstand und Förderungsvoraussetzungen**
 § 2. (1) Gegenstand der Förderung ist die Inanspruchnahme von Arbeitsleistungen für Maßnahmen in Zusammenhang mit der Renovierung, Erhaltung und Modernisierung von im Inland gelegenem Wohnraum.
 (2) Leistungserbringer muss ein Unternehmen sein, das zur Ausübung des entsprechenden reglementierten Gewerbes (im Sinne des § 94 der Gewerbeordnung 1994, BGBl. Nr. 194/1994) befugt ist.
 (3) Gefördert werden nur Kosten für die reine Arbeitsleistung (inklusive Fahrtkosten). Insbesondere sind Materialkosten, Kosten für Waren sowie Kosten der Entsorgung nicht Gegenstand der Förderung.
 (4) Über die Erbringung der Maßnahmen muss der Förderungswerber (§ 3) eine Endrechnung im Sinne des § 11 des Umsatzsteuergesetzes 1994, BGBl. Nr. 663/1994, vorlegen. In dieser Endrechnung müssen die Kosten für die reine Arbeitsleistung und die Fahrtkosten gesondert ausgewiesen sein.
-(5) Der Förderungswerber muss nachweisen, dass die Zahlung auf das Konto des Leistungserbringers (Abs. 2) erfolgt ist.
+(5) Der Förderungswerber muss nachweisen, dass die Zahlung auf das Konto des Leistungserbringers (Abs. 2) erfolgt ist. Legt der Förderwerber ebenso einen dem § 132a BAO entsprechenden Beleg vor, so gilt dieser Zahlungsnachweis als erbracht.
 (6) Für die Maßnahmen dürfen keine geförderten Darlehen, steuerfreien Zuschüsse oder sonstigen Förderungen in Anspruch genommen werden.
-(7) Die Maßnahmen müssen nach dem 30. Juni 2014 und vor dem 31. Dezember 2015 begonnen werden.
+(7) Die Maßnahmen müssen nach dem 31. Mai 2016 und vor dem 31. Dezember 2017 begonnen werden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40162063","since":"2014-04-25"} -->
@@ -50,10 +50,10 @@ language_status: "official"
 § 4. Die Höhe der Förderung beträgt 20% der förderbaren Kosten (ohne Umsatzsteuer), wenn die förderbaren Kosten je Rechnung mindestens 200 Euro betragen. Die Höchstgrenze der förderbaren Kosten pro Förderungswerber, Wohneinheit und Jahr beträgt 3 000 Euro (ohne Umsatzsteuer). Pro Jahr und Förderwerber kann maximal ein Förderantrag gestellt werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40162065","since":"2014-04-25"} -->
+<!-- {"label":"§ 5","id":"NOR40181250","since":"2016-06-14","amended_by":"BGBl. I Nr. 45/2016"} -->
 
 **Mitteleinsatz**
-§ 5. Der Bundesminister für Finanzen kann Förderungen nach diesem Bundesgesetz im Gesamtausmaß von höchstens 10 Millionen Euro für das Jahr 2014 und höchstens 20 Millionen Euro für das Jahr 2015 gewähren.
+§ 5. Der Bundesminister für Finanzen kann Förderungen (einschließlich Verwaltungskosten) nach diesem Bundesgesetz im Gesamtausmaß von höchstens 40 Millionen Euro für die Jahre 2016 und 2017, wovon für 2016 höchsten 20 Millionen Euro zur Auszahlung gelangen, gewähren. Förderungen für das Jahr 2017 können jedoch nur dann gewährt werden, wenn die reale Veränderung der österreichischen Wirtschaftsleistung gemessen am Bruttoinlandsprodukt gemäß ESVG 2010 in den ersten drei Quartalen des Jahres 2016 gegenüber der Vorjahresperiode 1,5 von Hundert unterschritten hat. Der Bundesminister für Finanzen hat diesen Wert (1. Schätzung) unverzüglich im Rechts- und Fachinformationssystem des Finanzressorts (http://findok.bmf.gv.at/findok) zu veröffentlichen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40162066","since":"2014-04-25"} -->
