@@ -286,13 +286,13 @@ während der Nacht mindestens drei Stunden arbeiten.
 - 2. ein VO-Fahrzeug ein Kraftfahrzeug, das entweder
   - a) zur Güterbeförderung dient und dessen zulässiges Gesamtgewicht, einschließlich Anhänger oder Sattelanhänger, 3,5 Tonnen übersteigt, oder
   - b) zur Personenbeförderung dient und nach seiner Bauart und Ausstattung geeignet und dazu bestimmt ist, mehr als neun Personen einschließlich des Fahrers zu befördern,
-und das weder unter eine Ausnahme des Artikels 3 der Verordnung (EG) Nr. 561/2006 fällt noch aufgrund einer Verordnung gemäß § 15e Abs. 1 zur Gänze von der Anwendung der Verordnungen (EWG) Nr. 3821/85 und (EG) Nr. 561/2006 freigestellt ist;
+und das weder unter eine Ausnahme des Artikels 3 der Verordnung (EG) Nr. 561/2006 fällt noch aufgrund einer Verordnung gemäß § 15e Abs. 1 zur Gänze von der Anwendung der Verordnungen (EU) Nr. 165/2014 und (EG) Nr. 561/2006 freigestellt ist;
 - 3. ein sonstiges Fahrzeug jedes Kraftfahrzeug, das nicht unter die Z 2 fällt;
 - 4. ein analoges Kontrollgerät ein analoger Fahrtenschreiber im Sinne von Art. 2 Abs. 2 lit. g der Verordnung (EU) Nr. 165/2014;
 - 5. ein digitales Kontrollgerät ein digitaler Fahrtenschreiber im Sinne von Art. 2 Abs. 2 lit. h der Verordnung (EU) Nr. 165/2014;
 - 6. ein regionaler Kraftfahrlinienverkehr ein Kraftfahrlinienverkehr mit einer Linienstrecke von nicht mehr als 50 km.
 (2) Soweit in diesem Bundesgesetz auf die Verordnung (EG) Nr. 561/2006 verwiesen wird, ist dies ein Verweis auf die Verordnung (EG) Nr. 561/2006 über die Harmonisierung bestimmter Sozialvorschriften im Straßenverkehr, ABl. Nr. L 102 vom 11.04.2006 S. 1, in der jeweils geltenden Fassung.
-(3) Soweit in diesem Bundesgesetz auf die Verordnung (EWG) Nr. 3821/85 verwiesen wird, ist dies ein Verweis auf die Verordnung (EWG) Nr. 3821/85 über das Kontrollgerät im Straßenverkehr, ABl. Nr. L 370 vom 31.12.1985 S. 8, in der jeweils geltenden Fassung.
+(3) Soweit in diesem Bundesgesetz auf die Verordnung (EU) Nr. 165/2014 verwiesen wird, ist dies ein Verweis auf die Verordnung (EU) Nr. 165/2014 über den Fahrtenschreiber im Straßenverkehr, ABl. Nr. L 60 vom 28.2.2014 S. 1, in der jeweils geltenden Fassung.
 (4) Soweit in diesem Bundesgesetz auf den Anhang III der Richtlinie 2006/22/EG verwiesen wird, ist dies ein Verweis auf die Richtlinie 2006/22/EG des Europäischen Parlaments und des Rates vom 15. März 2006 über die Mindestbedingungen für die Durchführung der Verordnungen (EWG) Nr. 3820/85 und (EWG) Nr. 3821/85 des Rates über Sozialvorschriften für Tätigkeiten im Kraftverkehr (ABl. Nr. L 102 vom 11.4.2006, S. 35), zuletzt geändert durch die Richtlinie 2009/5/EG der Kommission vom 30. Jänner 2009 (ABl. Nr. L 29 vom 31.1.2009, S. 45).
 
 ## § 13a
@@ -1006,8 +1006,7 @@ S. 415/1944.
 - 2. Ruhepausen gemäß § 13c oder Ruhezeitverlängerungen gemäß § 14 Abs. 3 nicht gewähren.
 (6) Als kollektivvertragliche Regelungen im Sinne des § 18j gelten auch solche, die vor dem Inkrafttreten dieser Bestimmung abgeschlossen wurden, soweit sie den Vorgaben des § 18j entsprechen.
 (7) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung der jeweiligen Verordnungsermächtigung folgenden Tag an erlassen werden. Sie dürfen jedoch frühestens mit dem Inkrafttreten der jeweiligen Verordnungsermächtigung in Kraft treten.
-(Anm.: Abs. 8 wurde nicht vergeben)
-(9) Die in § 28 Abs. 5 Z 8 genannten Verstöße gegen Art. 15 Abs. 1 Unterabs. 1, sowie Abs. 2, 3, 5 und 5a der Verordnung (EWG) Nr. 3821/85 gelten ab dem 2. März 2015 als Verstöße gegen die entsprechenden Bestimmungen im Art. 34 der Verordnung (EU) Nr. 165/2014.
+(Anm.: Abs. 8 wurde nicht vergeben und Abs. 9 ist mit Ablauf des 14.6.2016 außer Kraft getreten)
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40166523","since":"2016-06-15","amended_by":"BGBl. I Nr. 94/2014"} -->
@@ -1020,7 +1019,7 @@ S. 415/1944.
 - 2. hinsichtlich des § 15f der Bundesminister für Justiz;
 - 3. hinsichtlich des § 15e Abs. 2 die Bundesregierung;
 - 4. im Übrigen der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
-(4) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz ist auch mit der Vollziehung der Verordnung (EG) Nr. 561/2006 und der Verordnung (EWG) Nr. 3821/85 betraut.
+(4) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz ist auch mit der Vollziehung der Verordnung (EG) Nr. 561/2006 und der Verordnung (EU) Nr. 165/2014 betraut.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40177209","since":"2015-12-29","amended_by":"BGBl. I Nr. 152/2015"} -->
