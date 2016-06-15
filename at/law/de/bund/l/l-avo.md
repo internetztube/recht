@@ -23,12 +23,12 @@ language_status: "official"
 (2) Für die in Abschnitt 2 dieser Verordnung genannten Lenkerinnen und Lenker kommen die Vorschriften für sonstige Fahrzeuge gemäß Abschnitt 4 des Arbeitszeitgesetzes zur Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40165522","since":"2015-03-02","amended_by":"BGBl. II Nr. 280/2014"} -->
+<!-- {"label":"§ 2","id":"NOR40181774","since":"2016-06-15","amended_by":"BGBl. II Nr. 140/2016"} -->
 
 **ABSCHNITT 2**
 **Generelle Ausnahmen**
 **Allgemeine Freistellung**
-§ 2. Die Lenkerinnen und Lenker folgender Fahrzeuge werden von der Anwendung der Verordnung (EWG) Nr. 3821/85 gemäß Artikel 3 Abs. 2 sowie von der Anwendung der Verordnung (EG) Nr. 561/2006 gemäß Artikel 13 Abs. 1 zur Gänze freigestellt:
+§ 2. Die Lenkerinnen und Lenker folgender Fahrzeuge werden von der Anwendung der Verordnung (EU) Nr. 165/2014 gemäß Artikel 3 Abs. 2 sowie von der Anwendung der Verordnung (EG) Nr. 561/2006 gemäß Artikel 13 Abs. 1 zur Gänze freigestellt:
 - 1. Fahrzeuge, die von Landwirtschafts-, Gartenbau-, Forstwirtschafts- oder Fischereiunternehmen zur Güterbeförderung im Rahmen ihrer eigenen unternehmerischen Tätigkeit in einem Umkreis von bis zu 100 km vom Standort des Unternehmens benutzt oder ohne Lenker bzw. Lenkerin angemietet werden, sofern auf das Arbeitsverhältnis das AZG anzuwenden ist;
 - 2. land- und forstwirtschaftliche Zugmaschinen, die für land- oder forstwirtschaftliche Tätigkeiten eingesetzt werden, und zwar in einem Umkreis von bis zu 100 km vom Standort des Unternehmens, das das Fahrzeug besitzt, anmietet oder least, sofern auf das Arbeitsverhältnis das AZG anzuwenden ist;
 - 3. Fahrzeuge, die zum Fahrschulunterricht und zur Fahrprüfung zwecks Erlangung des Führerscheins oder eines beruflichen Befähigungsnachweises dienen, sofern diese Fahrzeuge nicht für die gewerbliche Personen- oder Güterbeförderung benutzt werden. Die Pflicht zum Einbau eines Kontrollgerätes zu Schulungszwecken gemäß § 114 Abs. 4a Kraftfahrgesetz 1967 (KFG), BGBl. Nr. 267, in der jeweils geltenden Fassung, bleibt unberührt;
@@ -38,10 +38,10 @@ language_status: "official"
 - 7. Fahrzeuge, die innerhalb eines Umkreises von bis zu 100 km für die Beförderung lebender Tiere von den landwirtschaftlichen Betrieben zu den lokalen Märkten und umgekehrt oder von den Märkten zu den lokalen Schlachthäusern verwendet werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40165523","since":"2015-03-02","amended_by":"BGBl. II Nr. 280/2014"} -->
+<!-- {"label":"§ 3","id":"NOR40181775","since":"2016-06-15","amended_by":"BGBl. II Nr. 140/2016"} -->
 
 **Eingeschränkte Freistellung**
-§ 3. Von der Anwendung der Verordnung (EWG) Nr. 3821/85 gemäß Artikel 3 Abs. 2 sowie von der Anwendung der Verordnung (EG) Nr. 561/2006 gemäß Artikel 13 Abs. 1 zur Gänze freigestellt werden die Lenkerinnen und Lenker von Fahrzeugen, die in Verbindung mit Kanalisation, Hochwasserschutz, Wasser-, Gas- und Elektrizitätsversorgung, den Telegramm- und Telefonanbietern, Radio- und Fernsehsendern sowie zur Erfassung von Radio- bzw. Fernsehsendern oder geräten eingesetzt werden, wenn das Lenken des Fahrzeuges für die Lenkerin oder den Lenker nicht die Haupttätigkeit darstellt.
+§ 3. Von der Anwendung der Verordnung (EU) Nr. 165/2014 gemäß Artikel 3 Abs. 2 sowie von der Anwendung der Verordnung (EG) Nr. 561/2006 gemäß Artikel 13 Abs. 1 zur Gänze freigestellt werden die Lenkerinnen und Lenker von Fahrzeugen, die in Verbindung mit Kanalisation, Hochwasserschutz, Wasser-, Gas- und Elektrizitätsversorgung, den Telegramm- und Telefonanbietern, Radio- und Fernsehsendern sowie zur Erfassung von Radio- bzw. Fernsehsendern oder -geräten eingesetzt werden, wenn das Lenken des Fahrzeuges für die Lenkerin oder den Lenker nicht die Haupttätigkeit darstellt.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40114932","since":"2010-01-01"} -->
@@ -60,25 +60,25 @@ language_status: "official"
 (2) Spezialfahrzeuge für Geld- oder Werttransporte sind Fahrzeuge, die im Rahmen des Güterbeförderungsgesetzes oder der Gewerbeordnung für Transporte von Bargeld oder sonstigen Valoren verwendet werden, die über besondere konstruktive Merkmale oder besondere sicherheitstechnische Ausrüstungen verfügen, die dem Schutz vor kriminellen Angriffen gegen das Transportgut dienen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40114934","since":"2010-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40181776","since":"2016-06-15","amended_by":"BGBl. II Nr. 140/2016"} -->
 
 **Hausmüllabfuhr**
-§ 6. Abweichend von Art. 7 der Verordnung (EG) Nr. 561/2006 und § 15 AZG kann bei Lenkerinnen und Lenkern an Tagen, an denen sie ausschließlich von zuständigen Stellen zur Hausmüllabfuhr eingesetzt werden, die Lenkpause entfallen.
+§ 6. Abweichend von Art. 7 der Verordnung (EG) Nr. 561/2006 und § 15 AZG kann bei Lenkerinnen und Lenkern an Tagen, an denen sie ausschließlich und nachweislich zur Hausmüllabfuhr eingesetzt werden, die Lenkpause entfallen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40114935","since":"2010-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40181777","since":"2016-06-15","amended_by":"BGBl. II Nr. 140/2016"} -->
 
 **Schneeräumfahrzeuge**
-§ 7. Abweichend von Art. 7 der Verordnung (EG) Nr. 561/2006 und § 15 AZG kann bei Lenkerinnen und Lenkern an Tagen, an denen sie ausschließlich von Straßenbauämtern für den Winterdienst eingesetzt werden, die Lenkpause entfallen.
+§ 7. Abweichend von Art. 7 der Verordnung (EG) Nr. 561/2006 und § 15 AZG kann bei Lenkerinnen und Lenkern an Tagen, an denen sie ausschließlich und nachweislich von Straßenerhaltern oder von Unternehmen, die von Straßenerhaltern beauftragt wurden, für den Winterdienst eingesetzt werden, die Lenkpause entfallen.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40165524","since":"2015-01-01","amended_by":"BGBl. II Nr. 280/2014"} -->
+<!-- {"label":"§ 7a","id":"NOR40181778","since":"2016-06-15","amended_by":"BGBl. II Nr. 140/2016"} -->
 
 **Regionaler Kraftfahrlinienverkehr**
-§ 7a. Abweichend von § 17 Abs. 1 AZG kann bei der Verwendung des Kontrollgerätes im Ortslinienverkehr im Sinne des § 103 Abs. 3b erster Halbsatz KFG unter der Voraussetzung, dass die jeweiligen Aufzeichnungen in der Betriebsstätte aufliegen, von folgenden Bestimmungen des Arbeitszeitgesetzes und der Verordnung (EWG) Nr. 3821/85 abgewichen werden:
+§ 7a. Abweichend von § 17 Abs. 1 AZG kann bei der Verwendung des Kontrollgerätes im Ortslinienverkehr im Sinne des § 103 Abs. 3b erster Halbsatz KFG unter der Voraussetzung, dass die jeweiligen Aufzeichnungen in der Betriebsstätte aufliegen, von folgenden Bestimmungen des Arbeitszeitgesetzes und der Verordnung (EU) Nr. 165/2014 abgewichen werden:
 - 1. von der Verpflichtung zur Mitführung eines Nachweises über Zeiten während des laufenden Tages und der vergangenen 28 Tage, in denen sich die Lenkerin oder der Lenker in Krankenstand oder Urlaub befunden hat oder ein Fahrzeug gelenkt hat, für das keine Kontrollgerätepflicht besteht;
-- 2. bis zum Ablauf des 31. Dezember 2020 von der Verpflichtung zur Mitführung der Schaublätter gemäß § 17a Abs. 1 Z 2 AZG in Verbindung mit Art. 15 Abs. 7 der Verordnung (EWG) Nr. 3821/85, soweit es sich um Lenkzeiten für den selben Betrieb handelt;
-- 3. bis zum Ablauf des 31. Dezember 2020 von der Verpflichtung zur manuellen Eingabe gemäß § 17a Abs. 1 Z 1 AZG in Verbindung mit § 102a Abs. 6 und 8 KFG und Anhang I B Kapitel III Punkt 6.2. der Verordnung (EWG) Nr. 3821/85, wenn ein Lenkerwechsel erfolgt.
+- 2. bis zum Ablauf des 31. Dezember 2020 von der Verpflichtung zur Mitführung der Schaublätter gemäß § 17a Abs. 1 Z 2 AZG in Verbindung mit Art. 36 der Verordnung (EU) Nr. 165/2014, soweit es sich um Lenkzeiten für den selben Betrieb handelt;
+- 3. bis zum Ablauf des 31. Dezember 2020 von der Verpflichtung zur manuellen Eingabe gemäß § 17a Abs. 1 Z 1 AZG in Verbindung mit § 102a Abs. 6 und 8 KFG und Anhang I B Kapitel III Punkt 6.2. oder Anhang I C Punkt 3.6.2. der Verordnung (EU) Nr. 165/2014, wenn ein Lenkerwechsel erfolgt.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40181779","since":"2016-06-11","amended_by":"BGBl. II Nr. 140/2016"} -->
