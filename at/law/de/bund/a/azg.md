@@ -274,7 +274,7 @@ während der Nacht mindestens drei Stunden arbeiten.
 § 12d. Der Arbeitgeber hat sicherzustellen, dass Nachtarbeitnehmer über wichtige Betriebsgeschehnisse, die die Interessen der Nachtarbeitnehmer berühren, informiert werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40166322","since":"2015-03-02","amended_by":"BGBl. I Nr. 94/2014"} -->
+<!-- {"label":"§ 13","id":"NOR40166331","since":"2016-06-15","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **ABSCHNITT 4**
 **Sonderbestimmungen für Lenker von Kraftfahrzeugen**
@@ -403,12 +403,12 @@ zu unterbrechen. Die Ruhepause ist spätestens nach sechs Stunden einzuhalten.
 (2) Für Lenkerinnen und Lenker, die als gemäß § 97 Abs. 2 der Straßenverkehrsordnung 1960, BGBl. Nr. 159/1960, beeidete Straßenaufsichtsorgane mit der Begleitung von Sondertransporten beauftragt werden, sind Abweichungen nach Abs. 1 auch zulässig, wenn dies für die Sicherheit der Ladung des Sondertransportes erforderlich ist.
 
 ## § 15e
-<!-- {"label":"§ 15e","id":"NOR40114804","since":"2010-01-01","amended_by":"BGBl. I Nr. 149/2009"} -->
+<!-- {"label":"§ 15e","id":"NOR40166344","since":"2016-06-15","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Unterabschnitt 4d**
 **Gemeinsame Bestimmungen**
 **Ausnahmen durch Verordnung**
-§ 15e. (1) Durch Verordnung können Abweichungen von den Bestimmungen der §§ 12, 13b bis 15b, 17 und 17a oder von den Verordnungen (EWG) Nr. 3821/85 und (EG) Nr. 561/2006 für die jeweils erfassten Fahrzeuge zugelassen werden. Solche Verordnungen dürfen nur für den innerstaatlichen Straßenverkehr und nur für die in Art. 3 oder Art. 13 der Verordnung (EG) Nr. 561/2006 genannten Kraftfahrzeuge erlassen werden, wenn
+§ 15e. (1) Durch Verordnung können Abweichungen von den Bestimmungen der §§ 12, 13b bis 15b, 17 und 17a oder von den Verordnungen (EU) Nr. 165/2014 und (EG) Nr. 561/2006 für die jeweils erfassten Fahrzeuge zugelassen werden. Solche Verordnungen dürfen nur für den innerstaatlichen Straßenverkehr und nur für die in Art. 3 oder Art. 13 der Verordnung (EG) Nr. 561/2006 genannten Kraftfahrzeuge erlassen werden, wenn
 - 1. diese Abweichungen wegen der Art der Beförderung notwendig sind, und
 - 2. die Erholung der Lenker nicht beeinträchtigt wird.
 (2) Soweit die Bundesregierung zum Abschluss von Regierungsübereinkommen gemäß Art. 66 Abs. 2 B-VG, ermächtigt ist, können auch für den grenzüberschreitenden Straßenverkehr Abweichungen gemäß Abs. 1 zugelassen werden.
@@ -437,10 +437,10 @@ kann der Kollektivvertrag, für Betriebe, für die kein Kollektivvertrag wirksam
 (5) Abs. 2 bis 4 gelten nicht für Lenker, für die auf Grund der arbeitsvertraglichen Pflichten nicht das Lenken eines Kraftfahrzeuges im Vordergrund steht.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40114806","since":"2010-01-01","amended_by":"BGBl. I Nr. 149/2009"} -->
+<!-- {"label":"§ 17","id":"NOR40166346","since":"2016-06-15","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Kontrollgerät und Fahrtenbuch**
-§ 17. (1) Ist ein Fahrzeug, das im regionalen Kraftfahrlinienverkehr eingesetzt wird, mit einem analogen oder digitalen Kontrollgerät ausgestattet, kommen die für VO-Fahrzeuge geltenden Vorschriften für die Verwendung des Kontrollgerätes, der Schaublätter, der Ausdrucke oder der Fahrerkarte nach Maßgabe des Art. 6 Abs. 5 der Verordnung (EG) Nr. 561/2006, der Art. 13 bis 16 der Verordnung (EWG) Nr. 3821/85 sowie des § 17a zur Anwendung.
+§ 17. (1) Ist ein Fahrzeug, das im regionalen Kraftfahrlinienverkehr eingesetzt wird, mit einem analogen oder digitalen Kontrollgerät ausgestattet, kommen die für VO-Fahrzeuge geltenden Vorschriften für die Verwendung des Kontrollgerätes, der Schaublätter, der Ausdrucke oder der Fahrerkarte nach Maßgabe des Art. 6 Abs. 5 der Verordnung (EG) Nr. 561/2006, der Art. 26 bis 29 sowie 32 bis 37 der Verordnung (EU) Nr. 165/2014 sowie des § 17a zur Anwendung.
 (2) Für alle übrigen sonstigen Kraftfahrzeuge im Sinne des § 13 Abs. 1 Z 3, die mit einem analogen oder digitalen Kontrollgerät ausgerüstet sind, gelten für die Verwendung des Kontrollgerätes, der Schaublätter, der Ausdrucke oder der Fahrerkarte die im Abs. 1 genannten Vorschriften nur, soweit nicht anstelle der Verwendung des Kontrollgerätes ein Fahrtenbuch geführt wird.
 (3) Ist das Kraftfahrzeug
 - 1. weder mit einem analogen noch einem digitalen Kontrollgerät ausgerüstet, oder
@@ -451,14 +451,14 @@ haben die Lenkerinnen und Lenker ein Fahrtenbuch nach den Vorschriften der Abs. 
 (6) Nähere Bestimmungen über die Merkmale, die Form, den Inhalt und die Vorschriften über die Führung des persönlichen Fahrtenbuches und des Verzeichnisses sowie deren Überprüfung durch die Arbeitgeberinnen und Arbeitgeber sind durch Verordnung zu treffen. Ferner können durch Verordnung Ausnahmen und Erleichterungen in der Führung der Fahrtenbücher gestattet werden, wenn die Überwachung der Einhaltung der Arbeitszeitregelungen auf andere Weise hinlänglich sichergestellt ist.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40081005","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
+<!-- {"label":"§ 17a","id":"NOR40166347","since":"2016-06-15","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Digitales Kontrollgerät**
 § 17a. (1) Zur Gewährleistung der ordnungsgemäßen Verwendung des digitalen Kontrollgerätes und der Fahrerkarte hat der Arbeitgeber in der Arbeitszeit den Lenker ausreichend und nachweislich in der Handhabung zu unterweisen oder die ausreichende Unterweisung nachweislich sicher zu stellen sowie alle sonst dafür notwendigen Maßnahmen zu treffen, insbesondere eine Bedienungsanleitung sowie genügend geeignetes Papier für den Drucker zur Verfügung zu stellen. Der Arbeitgeber hat weiters dafür Sorge zu tragen, dass der Lenker all seinen Verpflichtungen bezüglich des digitalen Kontrollgerätes nach
 - 1. dem Kraftfahrgesetz 1967 (KFG), BGBl. Nr. 267, insbesondere hinsichtlich der manuellen Eingabe gemäß § 102a KFG,
-- 2. der Verordnung (EWG) Nr. 3821/85, insbesondere hinsichtlich der Mitführverpflichtungen gemäß Art. 15 Abs. 7,
+- 2. der Verordnung (EU) Nr. 165/2014, insbesondere hinsichtlich der Mitführverpflichtungen gemäß Art. 36,
 nachkommt.
-(2) Ist ein Fahrzeug mit einem digitalen Kontrollgerät ausgerüstet, so hat der Arbeitgeber dafür Sorge zu tragen, dass alle relevanten Daten aus dem digitalen Kontrollgerät und von der Fahrerkarte eines Lenkers lückenlos elektronisch herunter geladen und auf einen externen Datenträger übertragen werden und von allen übertragenen Daten unverzüglich Sicherungskopien erstellt werden, die auf einem gesonderten Datenträger aufzubewahren sind. Die herunter geladenen Daten müssen mit einer elektronischen Signatur gemäß Anhang I B der Verordnung (EG) Nr. 3821/85 versehen sein. Sind die Fahrerkarte oder das digitale Kontrollgerät beschädigt oder weisen sie Fehlfunktionen auf, hat der Arbeitgeber alle zumutbaren Maßnahmen zu treffen, um die Daten in elektronischer Form zu erhalten. Ist dies nicht möglich, hat er zumindest einen Ausdruck vom Kontrollgerät vorzunehmen.
+(2) Ist ein Fahrzeug mit einem digitalen Kontrollgerät ausgerüstet, so hat der Arbeitgeber dafür Sorge zu tragen, dass alle relevanten Daten aus dem digitalen Kontrollgerät und von der Fahrerkarte eines Lenkers lückenlos elektronisch herunter geladen und auf einen externen Datenträger übertragen werden und von allen übertragenen Daten unverzüglich Sicherungskopien erstellt werden, die auf einem gesonderten Datenträger aufzubewahren sind. Die herunter geladenen Daten müssen gemäß Art. 2 Abs. 2 lit. n der Verordnung (EU) Nr. 165/2014 mit einer digitalen Signatur versehen sein. Sind die Fahrerkarte oder das digitale Kontrollgerät beschädigt oder weisen sie Fehlfunktionen auf, hat der Arbeitgeber alle zumutbaren Maßnahmen zu treffen, um die Daten in elektronischer Form zu erhalten. Ist dies nicht möglich, hat er zumindest einen Ausdruck vom Kontrollgerät vorzunehmen.
 (3) Das Herunterladen, Übertragen und Sichern der Daten hat zu erfolgen:
 - 1. bei den Daten aus dem digitalen Kontrollgerät:
   - a) spätestens drei Monate nach dem letzten Herunterladen,
@@ -794,7 +794,7 @@ Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 § 23. Wenn es das öffentliche Interesse infolge besonders schwerwiegender Umstände erfordert, können durch Verordnung für einzelne Arten oder Gruppen von Betrieben Ausnahmen von den Bestimmungen der §§ 3, 4, 9, 11, 12, 12a Abs. 4 bis 6, 13b bis 15e, 16, 18, 18a, 18b Abs. 1, 18c Abs. 1, 18d, 18e sowie 18g bis 18i zugelassen oder abweichende Regelungen hinsichtlich der Dauer der Ruhepausen getroffen werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40177205","since":"2016-02-18","amended_by":"BGBl. I Nr. 152/2015"} -->
+<!-- {"label":"§ 24","id":"NOR40166350","since":"2016-06-15"} -->
 
 **ABSCHNITT 8**
 **Gemeinsame Vorschriften**
@@ -803,7 +803,7 @@ Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 - 1. dieses Bundesgesetzes,
 - 2. der auf Grund dieses Bundesgesetzes erlassenen Verordnungen oder Regierungsübereinkommen,
 - 3. der Verordnung (EG) Nr. 561/2006,
-- 4. der Verordnung (EWG) Nr. 3821/85,
+- 4. der Verordnung (EU) Nr. 165/2014,
 - 5. der EU-Teilabschnitte FTL oder Q oder
 - 6. der Anhänge 1 und 2 der AOCV 2008
 aufzulegen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen.
@@ -849,7 +849,7 @@ aufzulegen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Abl
 (3) Meldungen nach § 7 Abs. 4 und § 20 Abs. 2 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40180126","since":"2016-02-18","amended_by":"BGBl. I Nr. 152/2015"} -->
+<!-- {"label":"§ 28","id":"NOR40166352","since":"2016-06-15","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Strafbestimmungen**
 § 28. (1) Arbeitgeber, die
@@ -893,9 +893,9 @@ sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unt
 - 3. die tägliche Ruhezeit gemäß Art. 8 Abs. 2, 4 oder 5 oder Art. 9 der Verordnung (EG) Nr. 561/2006 nicht gewähren;
 - 4. die Pflichten gemäß Art. 6 Abs. 5 oder Art. 12 Satz 2 der Verordnung (EG) Nr. 561/2006 verletzen;
 - 5. die Pflichten gemäß Art. 10 Abs. 1 der Verordnung (EG) Nr. 561/2006 verletzen;
-- 6. nicht gemäß Art. 10 Abs. 2 der Verordnung (EG) Nr. 561/2006 dafür gesorgt haben, dass die Lenkerinnen und Lenker ihre Verpflichtungen gemäß der Verordnung (EWG) Nr. 3821/85 sowie des Kapitels II der Verordnung (EG) Nr. 561/2006 einhalten;
+- 6. nicht gemäß Art. 10 Abs. 2 der Verordnung (EG) Nr. 561/2006 dafür gesorgt haben, dass die Lenkerinnen und Lenker ihre Verpflichtungen gemäß der Verordnung (EU) Nr. 165/2014 sowie des Kapitels II der Verordnung (EG) Nr. 561/2006 einhalten;
 - 7. die Pflichten betreffend den Linienfahrplan und den Arbeitszeitplan gemäß Art. 16 Abs. 2 und 3 der Verordnung (EG) Nr. 561/2006 verletzen;
-- 8. die Pflichten betreffend das Kontrollgerät, das Schaublatt, den Ausdruck gemäß Anhang I B oder die Fahrerkarte gemäß Art. 3 Abs. 1, Art. 13, Art. 14, Art. 15 ausgenommen Abs. 6 oder Art. 16 der Verordnung (EWG) Nr. 3821/85 verletzen,
+- 8. die Pflichten betreffend das Kontrollgerät, das Schaublatt, den Ausdruck oder die Fahrerkarte gemäß Art. 3 Abs. 1, Art. 26 ausgenommen Abs. 4 und 9, Art. 27, Art. 28, Art. 29 Abs. 2 bis 5, Art. 32 Abs. 1 bis 4 sowie Art. 33 bis 37 der Verordnung (EU) Nr. 165/2014 verletzen,
 sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe gemäß Abs. 6 zu bestrafen.
 (6) Sind Übertretungen gemäß Abs. 5 nach Anhang III der Richtlinie 2006/22/EG als
 - 1. leichte Übertretungen eingestuft oder in diesem Anhang nicht erwähnt, sind die Arbeitgeberinnen und Arbeitgeber
@@ -911,7 +911,7 @@ zu bestrafen.
 zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 218 Euro bis 2 180 Euro, im Wiederholungsfall von 360 Euro bis 3 600 Euro, zu bestrafen.
 (8) Auch Verstöße gegen die Aufzeichnungspflichten gemäß § 18b Abs. 2, § 18c Abs. 2 sowie § 26 Abs. 1 bis 5 sind hinsichtlich jedes einzelnen Arbeitnehmers gesondert zu bestrafen, wenn durch das Fehlen der Aufzeichnungen die Feststellung der tatsächlich geleisteten Arbeitszeit unmöglich oder unzumutbar wird.
 (9) Im Falle des § 13a Abs. 2 genügt abweichend von § 44a Z 2 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52, als Angabe der verletzten Verwaltungsvorschrift die Angabe des entsprechenden Gebotes oder Verbotes der Verordnung (EG) Nr. 561/2006.
-(Anm.: Abs. 10 aufgehoben durch BGBl. I Nr 94/2014)
+(10) (Anm.: aufgehoben durch BGBl. I Nr. 94/2014)
 (11) Wurden Verwaltungsübertretungen nach den Abs. 1 bis 7 nicht im Inland begangen, gelten sie als an jenem Ort begangen, an dem sie festgestellt wurden.
 (12) Abs. 1 bis 7 sind nicht anzuwenden, wenn die Zuwiderhandlung von Organen einer Gebietskörperschaft begangen wurde. Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein solches Organ, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtigte Organ untersteht (Art. 20 Abs. 1 erster Satz B-VG), in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
 
@@ -991,7 +991,7 @@ S. 415/1944.
 § 32b. Kollektivverträge, die sich auf die Regelungen einzelner Arbeitsbedingungen beschränken und deren Wirkungsbereich sich fachlich auf die überwiegende Anzahl der Wirtschaftszweige und räumlich auf das ganze Bundesgebiet erstreckt, gelten nicht als Kollektivverträge im Sinne des § 5 Abs. 2 und 3, § 13b Abs. 2 und 3, § 13c Abs. 3, § 14 Abs. 4, § 14a Abs. 1 und 2, § 15a Abs. 5, § 16 Abs. 3 und 4 sowie § 18 Abs. 5.
 
 ## § 32c
-<!-- {"label":"§ 32c","id":"NOR40166354","since":"2015-03-02","amended_by":"BGBl. I Nr. 94/2014"} -->
+<!-- {"label":"§ 32c","id":"NOR40196138","since":"2016-06-15","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Übergangsbestimmungen**
 § 32c. (1) Auf Lenker von Kraftfahrzeugen, die auf Grund der Ausnahmebestimmung des Art. II Abs. 1 der 15. Kraftfahrgesetz-Novelle, BGBl. Nr. 456/1993, noch nicht mit einem Kontrollgerät im Sinne der Verordnung (EWG) Nr. 3821/85 ausgerüstet sind, ist § 28 Abs. 1b Z 2 bis zum 31. Dezember 1994 nicht anzuwenden.
@@ -1010,7 +1010,7 @@ S. 415/1944.
 (9) Die in § 28 Abs. 5 Z 8 genannten Verstöße gegen Art. 15 Abs. 1 Unterabs. 1, sowie Abs. 2, 3, 5 und 5a der Verordnung (EWG) Nr. 3821/85 gelten ab dem 2. März 2015 als Verstöße gegen die entsprechenden Bestimmungen im Art. 34 der Verordnung (EU) Nr. 165/2014.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40166522","since":"2014-12-17","amended_by":"BGBl. I Nr. 94/2014"} -->
+<!-- {"label":"§ 33","id":"NOR40166523","since":"2016-06-15","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Inkrafttreten und Vollziehung**
 § 33. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt wird, am 5. Jänner 1970 in Kraft.
