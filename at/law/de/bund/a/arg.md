@@ -335,12 +335,12 @@ In diesem Fall gelten stattdessen die §§ 22b und 22c.
 (3) Zwischen zwei wöchentlichen Ruhezeiten dürfen höchstens sechs Tage liegen. Durch Kollektivvertrag kann zugelassen werden, daß im grenzüberschreitenden Personenverkehr mit Ausnahme des Linienverkehrs zwischen zwei wöchentlichen Ruhezeiten höchstens zwölf Tage liegen dürfen und die wöchentlichen Ruhezeiten in einem Durchrechnungszeitraum von zwei Wochen spätestens am Ende der zweiten Woche zusammen gewährt werden.
 
 ## § 22c
-<!-- {"label":"§ 22c","id":"NOR40081022","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
+<!-- {"label":"§ 22c","id":"NOR40166250","since":"2016-06-15","amended_by":"BGBl. I Nr. 91/2014"} -->
 
 **Abweichungen**
 § 22c. Im Falle des § 22a Abs. 2 kann der Lenker, wenn es mit der Sicherheit im Straßenverkehr vereinbar ist, um einen geeigneten Halteplatz zu erreichen, von § 22b abweichen, soweit dies erforderlich ist, um die Sicherheit der Fahrgäste, des Fahrzeugs oder seiner Ladung zu gewährleisten. Art und Grund der Abweichung sind zu vermerken
-- 1. auf dem Schaublatt, wenn das Fahrzeug mit einem analogen Kontrollgerät im Sinne des Anhangs I der Verordnung (EWG) Nr. 3821/85 über das Kontrollgerät im Straßenverkehr, ABl. Nr. L 370 vom 31.12.1985 S. 8, in der Fassung der Verordnung (EG) Nr. 561/2006, ausgerüstet ist,
-- 2. auf dem Ausdruck des Kontrollgeräts, wenn das Fahrzeug mit einem digitalen Kontrollgerät im Sinne des Anhangs I B der Verordnung (EWG) Nr. 3821/85, in der Fassung der Verordnung (EG) Nr. 561/2006, ausgerüstet ist,
+- 1. auf dem Schaublatt, wenn das Fahrzeug mit einem analogen Fahrtenschreiber im Sinne von Art. 2 Abs. 2 lit. g der Verordnung (EU) Nr. 165/2014, über den Fahrtenschreiber im Straßenverkehr, ABl. Nr. L 60 vom 28.2.2014 S. 1, in der jeweils geltenden Fassung, ausgerüstet ist,
+- 2. auf dem Ausdruck des Kontrollgeräts, wenn das Fahrzeug mit einem digitalen Fahrtenschreiber im Sinne von Art. 2 Abs. 2 lit. h der Verordnung (EU) Nr. 165/2014, ausgerüstet ist,
 - 3. im Arbeitszeitplan in den Fällen des Art. 16 Abs. 1 der Verordnung (EG) Nr. 561/2006,
 - 4. in den Arbeitszeitaufzeichnungen in den übrigen Fällen.
 
@@ -531,7 +531,7 @@ zu bestrafen.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Tag in Kraft gesetzt werden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40149439","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
+<!-- {"label":"§ 34","id":"NOR40166253","since":"2016-06-15","amended_by":"BGBl. I Nr. 91/2014"} -->
 
 **Vollziehung**
 § 34. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
@@ -539,4 +539,4 @@ zu bestrafen.
 - 2. der Bundesminister für Finanzen hinsichtlich des § 26 Abs. 3;
 - 3. im Übrigen der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundeskanzler hinsichtlich der Arbeitnehmer in Betrieben der Länder, Gemeinden und Gemeindeverbände, soweit finanzielle Angelegenheiten berührt sind auch im Einvernehmen mit dem Bundesminister für Finanzen;
 - 4. der Bundesminister für Arbeit, Soziales und Konsumentenschutz hinsichtlich aller anderen Arbeitnehmer.
-(2) Die in Abs. 1 Z 1 und 4 genannten Bundesminister sind auch mit der Vollziehung der Verordnung (EG) Nr. 561/2006 und der Verordnung (EWG) Nr. 3821/85 betraut.
+(2) Die in Abs. 1 Z 1 und 4 genannten Bundesminister sind auch mit der Vollziehung der Verordnung (EG) Nr. 561/2006 und der Verordnung (EWG) Nr. 165/2014 betraut.
