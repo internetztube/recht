@@ -13,7 +13,7 @@ language_status: "official"
 # Saatgutverordnung 2006
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40160528","since":"2014-07-01","amended_by":"BGBl. II Nr. 3/2014"} -->
+<!-- {"label":"§ 1","id":"NOR40181809","since":"2016-06-15","amended_by":"BGBl. II Nr. 146/2016"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -25,17 +25,19 @@ language_status: "official"
 - 3. Richtlinie 2002/53/EG über einen gemeinsamen Sortenkatalog für landwirtschaftliche Pflanzenarten, ABl. Nr. L vom 20.7.2002 S. 1, zuletzt geändert durch die Verordnung 2003/1829, ABl. Nr. L 268 vom 18.10.2003 S.1;
 - 4. Richtlinie 2002/54/EG über den Verkehr mit Betarübensaat, ABl. Nr. L 193 vom 20.7.2002 S. 7, zuletzt geändert durch die Richtlinie 2004/117/EG, ABl. Nr. L 14 vom 18.1.2005 S. 18;
 - 5. Richtlinie 2002/55/EG über den Verkehr mit Gemüsesaatgut, ABl. Nr. L 193 vom 20.7.2002 S. 33, zuletzt geändert durch die Richtlinie 2013/45/EU, ABl. Nr. L 213 vom 8.8.2013 S. 20;
-- 6. Richtlinie 2002/56/EG über den Verkehr mit Pflanzkartoffeln, ABl. Nr. L 193 vom 20.7.2002 S. 60, zuletzt geändert durch die Richtlinie 2003/61/EG, ABl. Nr. L 165 vom 3.7.2003 S. 23;
+- 6. Richtlinie 2002/56/EG über den Verkehr mit Pflanzkartoffeln, ABl. Nr. L 193 vom 20.7.2002 S. 60, zuletzt geändert durch die Richtlinie 2013/63/EU, ABl. Nr. L 341 vom 18.12.2013 S. 52;
 - 7. Richtlinie 2002/57/EG über den Verkehr mit Saatgut von Öl- und Faserpflanzen, ABl. Nr. L 193 vom 20.7.2002 S. 74, zuletzt geändert durch die Richtlinie 2009/74/EG, ABl. Nr. L 166 vom 27.6.2009 S. 40;
-- 8. Richtlinie 2003/90/EG mit Durchführungsbestimmungen zu Artikel 7 der Richtlinie 2002/53/EG des Rates hinsichtlich der Merkmale, auf welche sich die Prüfungen mindestens zu erstrecken haben, und der Mindestanforderungen für die Prüfung bestimmter Sorten landwirtschaftlicher Pflanzenarten, ABl. Nr. L 254 vom 8.10.2003 S. 7, zuletzt geändert durch die Richtlinie 2013/57/EU, ABl. Nr. L 312 S. 38 vom 21.11.2013;
-- 9. Richtlinie 2003/91/EG mit Durchführungsbestimmungen zu Artikel 7 der Richtlinie 2002/55/EG des Rates hinsichtlich der Merkmale, auf welche sich die Prüfungen mindestens zu erstrecken haben, und der Mindestanforderungen für die Prüfung bestimmter Sorten von Gemüsearten, ABl. Nr. L 254 vom 8.10.2003 S. 11, zuletzt geändert durch die Richtlinie 2013/57/EU, ABl. Nr. L 312 S. 38 vom 21.11.2013;
+- 8. Richtlinie 2003/90/EG mit Durchführungsbestimmungen zu Artikel 7 der Richtlinie 2002/53/EG des Rates hinsichtlich der Merkmale, auf welche sich die Prüfungen mindestens zu erstrecken haben, und der Mindestanforderungen für die Prüfung bestimmter Sorten landwirtschaftlicher Pflanzenarten, ABl. Nr. L 254 vom 8.10.2003 S. 7, zuletzt geändert durch die Richtlinie 2014/105/EU, ABl. Nr. L 349 vom 05.12.2014 S. 44;
+- 9. Richtlinie 2003/91/EG mit Durchführungsbestimmungen zu Artikel 7 der Richtlinie 2002/55/EG des Rates hinsichtlich der Merkmale, auf welche sich die Prüfungen mindestens zu erstrecken haben, und der Mindestanforderungen für die Prüfung bestimmter Sorten von Gemüsearten, ABl. Nr. L 254 vom 8.10.2003 S. 11, zuletzt geändert durch die Richtlinie 2014/105/EU, ABl. Nr. L 349 vom 05.12.2014 S. 44;
 - 10. Entscheidung 2004/371/EG der Kommission über die Bedingungen für das Inverkehrbringen von Saatgutmischungen für Futterpflanzen, ABl. Nr. L 116 vom 22.4.2004 S. 39;
 - 11. Entscheidung 2004/842/EG der Kommission über Durchführungsbestimmungen, nach denen die Mitgliedstaaten das Inverkehrbringen von Saatgut der Sorten genehmigen können, für die die Aufnahme in den einzelstaatlichen Sortenkatalog für landwirtschaftliche Pflanzenarten oder für Gemüsearten beantragt wurde, ABl. Nr. L 362 vom 9.12.2004 S. 21;
 - 12. Verordnung 2006/217/EG mit Regeln für die Anwendung der Richtlinien 66/401/EWG, 66/402/EG, 2002/55/EG und 2002/57/EG des Rates hinsichtlich der Ermächtigung der Mitgliedstaaten, den Anforderungen in Bezug auf die Mindestkeimfähigkeit nicht entsprechendes Saatgut vorübergehend zum Verkehr zuzulassen, ABl. Nr. L 38 vom 9.2.2006 S. 17;
 - 13. Richtlinie 2006/47/EG zur Festlegung besonderer Voraussetzungen im Hinblick auf das Vorhandensein von Avena fatua in Getreidesaatgut, ABl. Nr. L 136 vom 24.5.2006 S. 18;
 - 14. Richtlinie 2008/62/EG mit Ausnahmeregelungen für die Zulassung von Landsorten und anderen Sorten, die an die natürlichen und regionalen Gegebenheiten angepasst und von genetischer Erosion bedroht sind, sowie für das Inverkehrbringen von Saatgut bzw. Pflanzkartoffeln dieser Sorten, ABl. Nr. L 162 vom 21.6.2008 S. 13;
 - 15. Richtlinie 2009/145/EG mit Ausnahmeregelungen für die Zulassung von Gemüselandsorten und anderen Sorten, die traditionell an besonderen Orten und in besonderen Regionen angebaut werden und von genetischer Erosion bedroht sind, sowie von Gemüsesorten, die an sich ohne Wert für den Anbau zu kommerziellen Zwecken sind, aber für den Anbau unter besonderen Bedingungen gezüchtet werden, sowie für das Inverkehrbringen von Saatgut dieser Landsorten und anderer Sorten, ABl. Nr. L 312 vom 27.11.2009 S. 44, geändert durch die Richtlinie 2013/45/EU, ABl. Nr. L 213 vom 8.8.2013 S. 20;
-- 16. Richtlinie 2010/60/EU mit Ausnahmeregelungen für das Inverkehrbringen von Futterpflanzensaatgutmischungen zur Erhaltung der natürlichen Umwelt, ABl. Nr. L 228 vom 31.8.2010 S. 10.
+- 16. Richtlinie 2010/60/EU mit Ausnahmeregelungen für das Inverkehrbringen von Futterpflanzensaatgutmischungen zur Erhaltung der natürlichen Umwelt, ABl. Nr. L 228 vom 31.8.2010 S. 10;
+- 17. Durchführungsrichtlinie 2014/20/EU mit den EU-Klassen für Basispflanzgut und zertifiziertes Pflanzgut von Kartoffeln sowie den für diese Klassen geltenden Anforderungen und Bezeichnungen, ABl. Nr. L 38 vom 07.02.2014 S. 32;
+- 18. Durchführungsrichtlinie 2014/21/EU mit Mindestanforderungen an Vorstufenpflanzgut von Kartoffeln und mit den EU-Klassen für dieses Vorstufenpflanzgut, ABl. Nr. L 38 vom 07.02.2014 S. 39, in der Fassung der Berichtigung ABl. Nr. L 219 vom 25.07.2014 S. 67.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40084308","since":"2006-11-15"} -->
