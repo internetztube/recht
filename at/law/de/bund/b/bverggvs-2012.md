@@ -1833,7 +1833,7 @@ betraut.
 - 4. Richtlinie 2013/16/EU des Rates vom 13. Mai 2013 zur Anpassung einiger Richtlinien im Bereich der Vergabe öffentlicher Aufträge aufgrund des Beitritts der Republik Kroatien, ABl. Nr. L 158 vom 10.06.2013, S. 184.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40170166","since":"2015-05-05","amended_by":"BGBl. II Nr. 96/2015"} -->
+<!-- {"label":"Anl. 1","id":"NOR40181856","since":"2016-06-16","amended_by":"BGBl. II Nr. 148/2016"} -->
 
 **Anhang I**
 **Liste der Militärausrüstung**
@@ -1882,7 +1882,7 @@ betraut.
 - 15. Ausschließlich für die Entwicklung, Herstellung, Prüfung und Kontrolle der in dieser Liste aufgeführten Waffen, Munition und rein militärischen Geräte entwickelte Maschinen, Ausrüstungen und Werkzeuge.
 **TEIL B**
 **Militärgüter gemäß der Militärgüterliste der EU**
-Militärgüter, die in der Gemeinsamen Militärgüterliste der Europäischen Union, ABl. Nr. C 129 vom 21. April 2015, S. 1, angeführt sind
+Militärgüter, die in der Gemeinsamen Militärgüterliste der Europäischen Union, ABl. Nr. C 122 vom 06.04.2016 S. 1, angeführt sind
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40136504","since":"2012-04-01"} -->
