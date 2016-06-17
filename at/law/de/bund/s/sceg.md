@@ -245,7 +245,7 @@ S 25 bis 36, oder
 § 23. Jedes Mitglied des Aufsichtsrats kann vom Vorstand jegliche Information nach Art. 40 Abs. 3 erster Satz der Verordnung, jedoch nur an den Aufsichtsrat als solchen, verlangen. Lehnt der Vorstand die Berichterstattung ab, so kann der Bericht nur dann verlangt werden, wenn ein anderes Aufsichtsratsmitglied das Verlangen unterstützt. Der Vorsitzende des Aufsichtsrats kann einen Bericht auch ohne die Unterstützung eines anderen Aufsichtsratsmitglieds verlangen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40078720","since":"2006-08-18"} -->
+<!-- {"label":"§ 24","id":"NOR40181460","since":"2016-06-17","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **2. Abschnitt**
 **Besondere Bestimmungen für das monistische System**
@@ -253,6 +253,7 @@ S 25 bis 36, oder
 § 24. (1) Wählt die Satzung das monistische System, so gelten die Bestimmungen für den Vorstand und den Aufsichtsrat sinngemäß für den Verwaltungsrat.
 (2) Die Rechte und Pflichten des Vorstands oder Aufsichtsrats einer Genossenschaft kommen im monistischen System dem Verwaltungsrat zu, sofern sie nicht den geschäftsführenden Direktoren zugewiesen werden.
 (3) Soweit Bestimmungen den gesetzlichen Vertretern der Genossenschaft oder vertretungsbefugten Organen bestimmte Rechte und Pflichten zuweisen, treffen diese den Verwaltungsrat.
+(4) In einer SCE im Sinn des 189a Z 1 lit. a und lit. d UGB sowie in einer großen SCE, bei der das Fünffache eines der in Euro ausgedrückten Größenmerkmale einer großen Gesellschaft (§ 221 Abs. 3 erster Satz in Verbindung mit Abs. 4 bis 6 UGB) überschritten wird, ist ein Prüfungsausschuss zu bestellen, auf den § 51 Abs. 3a SEG mit Ausnahme des ersten und zweiten Satzes der Z 3 sinngemäß anzuwenden ist.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40078721","since":"2006-08-18"} -->
