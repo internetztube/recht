@@ -13,12 +13,13 @@ language_status: "official"
 # Arbeitsruhegesetz-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12101118","since":"1984-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR40182332","since":"2016-06-28","amended_by":"BGBl. II Nr. 156/2016"} -->
 
 § 1. (1) Während der Wochenend- und Feiertagsruhe dürfen Arbeitnehmer nur die in der Anlage angeführten Tätigkeiten während der jeweils angeführten Zeiträume ausüben.
 (2) Arbeiten, die im unmittelbaren Zusammenhang mit den zugelassenen Arbeiten stehen oder ohne die diese nicht durchführbar wären, sind zugelassen, soweit sie nicht vor oder nach der Wochenend- oder Feiertagsruhe vorgenommen werden können.
 (3) Versuche in Laboratorien (Prüfständen) und Forschungsvorhaben, die auf Grund ihrer Eigenart während der Wochenend- und Feiertagsruhe nicht unterbrochen werden können, dürfen fortgeführt werden.
 (4) Die Zahl der beschäftigten Arbeitnehmer ist auf das unbedingt notwendige Ausmaß zu beschränken.
+(5) Soweit in dieser Verordnung personenbezogene Bezeichnungen noch nicht geschlechtsneutral formuliert sind, gilt die gewählte Form für beide Geschlechter.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12101119","since":"1984-07-01"} -->
@@ -31,7 +32,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40175584","since":"2015-10-30","amended_by":"BGBl. II Nr. 322/2015"} -->
+<!-- {"label":"Anl. 1","id":"NOR40182333","since":"2016-06-28","amended_by":"BGBl. II Nr. 156/2016"} -->
 
 **Anlage**
 **Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)**
@@ -56,7 +57,7 @@ getrockneten und geschwefelten Hopfens.
 - 5. Anbau von Feldfrüchten in landwirtschaftlichen Betrieben Anbau von Feldfrüchten in der Anbauzeit an Samstagen bis 18 Uhr.
 - 6. Erntearbeiten
 Ernten sowie die Einbringung und Lagerung der Ernte, wenn dies mit Rücksicht auf die Verderblichkeit der Produkte und die Witterung erforderlich ist.
-- 7. Forstaufsicht, Forst-, Jagd- und Fischereibetriebs- und schutzdienst
+- 7. Forstaufsicht, Forst-, Jagd- und Fischereibetriebs- und -schutzdienst
 Alle Tätigkeiten, die in diesem Zusammenhang unbedingt erforderlich sind.
 - 8. Forstarbeiten auf Truppenübungsplätzen
 Schlägerungs- und Bringungsarbeiten (Auszeige) in Forstbetrieben des Bundes an Samstagen bis 18 Uhr, sofern diese während der Woche infolge Nutzung der Forstfläche als Truppenübungsplatz nicht durchgeführt werden können.
@@ -71,7 +72,7 @@ Beschicken der Öfen, Überwachen des Brennprozesses, Ziehen sowie Vermahlung un
 Kontinuierlich betriebene Schachtöfen.
 Beschicken der Öfen, Überwachen des Brennprozesses und Ziehen des Materials.
 - 5. Gipsbrennereien
-Kontinuierlich betriebene Gipsbrenn- und trocknungsanlagen. Beschicken der Brennanlagen, Überwachen des Brenn- und Trocknungsprozesses und Ziehen bzw. Abtransport des gebrannten Materials.
+Kontinuierlich betriebene Gipsbrenn- und -trocknungsanlagen. Beschicken der Brennanlagen, Überwachen des Brenn- und Trocknungsprozesses und Ziehen bzw. Abtransport des gebrannten Materials.
 - 5a. Gipskartonplattenerzeugung
 Bedienung der Dosier- und Mischstation, der Formstation und des Formstranges, Beaufsichtigung und Regelung des kontinuierlichen Trocknungsprozesses, Beaufsichtigung und Regelung der Formatsäge einschließlich Abnahme und Lagerung sowie die im kontinuierlichen Prozeß erforderliche Qualitätskontrolle.
 - 6. Magnesitbrennereien
@@ -116,7 +117,7 @@ Beschicken und Bedienen der Glüh- und Warmbehandlungsöfen;
 Schweiß- und Schneidearbeiten an Großgußstücken und legierten Gußstücken, bei denen aus metallurgischen Gründen das Anwärmen und Abkühlen länger als 24 Stunden dauert.
 - 2. Glüh-, Verzinn-, Verzink- und Vergüteanlagen; Massegalvanik
   - a) Beschicken und Bedienen der Anlagen, Entnahme, Löschen sowie die unbedingt notwendige Prüfung des Produktes;
-  - b) Bedienung der Massegalvanikanlagen in Verbindung mit Zinktrommelstraßen, bei denen die Abwasserentgiftung und neutralisation durch eine automatische Kontrolle über PH-Schreiber erfolgt.
+  - b) Bedienung der Massegalvanikanlagen in Verbindung mit Zinktrommelstraßen, bei denen die Abwasserentgiftung und -neutralisation durch eine automatische Kontrolle über PH-Schreiber erfolgt.
 - 3. Metallurgische Produkte
   - a) Hüttenmännische Gewinnung der Produkte
 Betrieb der Öfen (Röst-, Reduktions- und Schmelzöfen), Raffinieren und Gießen des geschmolzenen Produktes in Barren, Blöcke, Platten usw.; Vorbereiten der Formen bzw. des Gußbettes und das Räumen derselben;
@@ -519,7 +520,7 @@ Zuleitungen von Einsatzstoffen, Bedienung und Wartung von Anlagen zum Destillier
   - c) Ableiten, Transport und Lagern von Halbfertig- und Fertigprodukten.
 - 48. Erzeugung von Vermiculite-(Glimmer-, Brandschutz)Platten
 Die Bedienung der Blähöfen, der Mischstationen, der Schüttstationen und des Formstranges einschließlich Abnahme, Schneiden, Schleifen und Lagern.
-- 49. Herstellung von elastomeren Hochleistungsindustriewalzenbezügen Fertigung des Walzenunter- und überbaues und alle im vollkontinuierlichen Betrieb damit verbundenen Fertigungsstufen.
+- 49. Herstellung von elastomeren Hochleistungsindustriewalzenbezügen Fertigung des Walzenunter- und -überbaues und alle im vollkontinuierlichen Betrieb damit verbundenen Fertigungsstufen.
 - 50. Herstellen von Compact-Discs
 Das Spritzgießen und Beschichten (Aufbringen von Reflexions- und Schutzschichten inklusive Printing) einschließlich der Qualitätskontrolle.
 - 51. Hochtemperatur-Isoliermaterial (Isolierplatten und Formkörper)
@@ -542,7 +543,7 @@ von Stadt-, Spalt-, Erd- und Heizgas,
 von Wärme in Form von Dampf oder Heißwasser sowie
 Anlagen zur Wasserversorgung
   - a) Unbedingt erforderliche Arbeiten zur Aufrechterhaltung des kontinuierlichen Betriebes dieser Anlagen;
-  - b) Arbeiten, die aus technischen Gründen nur bei einer Betriebseinschränkung oder abschaltung durchgeführt werden können.
+  - b) Arbeiten, die aus technischen Gründen nur bei einer Betriebseinschränkung oder -abschaltung durchgeführt werden können.
 - 2. Fernleitungssysteme zum Transport von Erdöl, Erdölprodukten Arbeiten zur Aufrechterhaltung des kontinuierlichen Betriebes dieser Fernleitungssysteme.
 - 3. Müllabfuhr
 Müllabfuhr, sofern diese Tätigkeit während der Wochenend- und Feiertagsruhe durchgeführt werden muß.
@@ -645,7 +646,7 @@ Großglockner-Hochalpenstraße-Mautstellen, Mondsee, Parkplatz Europabrücke, Sc
 Beaufsichtigung des Betriebes; Betreuung der Kassa;
 Badeaufsicht; Betreuung der technischen Anlagen; Wartung der Sauna; Reinigung; Verleih von Sportgeräten, Badewäsche, Liegestühlen usw.; Schwimmunterricht an Samstagen bis 18 Uhr;
 Fußpflege, Kosmetik und Massage während der zulässigen Betriebszeiten.
-- 7. Betriebe des Freizeit- oder Fremdenverkehrsbereiches wie Parkanlagen, Campingplätze, Sportbetriebe (zB Bootsvermietung, Sportgeräteverleih, Eislaufplätze, Golfplätze, Kegelbahnen, Minigolf-, Miniaturgolf-, Kleingolfplätze, Tennisplätze, Tennishallen, Tischtennisanlagen), Schischulen, Tanzschulen, Spielhallen, Spielautomatenaufsteller und verleiher (einschließlich Musikautomaten), Sehenswürdigkeiten, persönliche Dienstleistungen im Fremdenverkehr wie Gepäckträger, Fremdenführer, Parkplatzbewacher, Lotsen Alle Tätigkeiten, die zur Aufrechterhaltung des Betriebes und zur Betreuung der Gäste oder Kunden unbedingt erforderlich sind.
+- 7. Betriebe des Freizeit- oder Fremdenverkehrsbereiches wie Parkanlagen, Campingplätze, Sportbetriebe (zB Bootsvermietung, Sportgeräteverleih, Eislaufplätze, Golfplätze, Kegelbahnen, Minigolf-, Miniaturgolf-, Kleingolfplätze, Tennisplätze, Tennishallen, Tischtennisanlagen), Schischulen, Tanzschulen, Spielhallen, Spielautomatenaufsteller und -verleiher (einschließlich Musikautomaten), Sehenswürdigkeiten, persönliche Dienstleistungen im Fremdenverkehr wie Gepäckträger, Fremdenführer, Parkplatzbewacher, Lotsen Alle Tätigkeiten, die zur Aufrechterhaltung des Betriebes und zur Betreuung der Gäste oder Kunden unbedingt erforderlich sind.
 - 8. Veranstaltungen im öffentlichen Interesse zur Förderung der Verkehrssicherheit und des Umweltschutzes
 Alle Tätigkeiten, die zur Vorbereitung und Durchführung dieser Veranstaltungen und zur Betreuung der Teilnehmer unbedingt erforderlich sind, unter Ausschluß jeglicher gewerblicher Betätigung.
 - 9. Öffentliche Schaustellungen, Belustigungen, Darbietungen, sportliche Veranstaltungen, Vergnügungsunternehmungen pratermäßiger Art Alle Tätigkeiten, die zur Vorbereitung und Durchführung dieser Veranstaltungen und zur Betreuung der Gäste unbedingt erforderlich sind.
@@ -664,7 +665,7 @@ an Samstagen bis 19.00 Uhr,
 an Sonn- und Feiertagen von 10.00 Uhr bis 19.00 Uhr Alle Tätigkeiten, die zur Aufrechterhaltung des Betriebes und zur Betreuung der Kunden unbedingt erforderlich sind.
 - 2. Film
   - a) Filmproduktionsunternehmung und Filmaufnahmeateliervermietung
-Der Auf- und Abbau der Szenenbilder; die Bild- und Tonaufnahme; die Filmentwicklung und zusammenstellung; die Filmvorführung und die Arbeit des administrativen Aufsichtspersonals mit Beschränkung auf die hiebei unumgänglich notwendigen Personen; dies gilt auch für die Magnetbandtechnik.
+Der Auf- und Abbau der Szenenbilder; die Bild- und Tonaufnahme; die Filmentwicklung und -zusammenstellung; die Filmvorführung und die Arbeit des administrativen Aufsichtspersonals mit Beschränkung auf die hiebei unumgänglich notwendigen Personen; dies gilt auch für die Magnetbandtechnik.
   - b) Filmleihanstalt
 Durchsehen; Expedition von Filmen.
 - 3. Lichtspieltheater
@@ -798,6 +799,14 @@ Die zur Aufrechterhaltung des Betriebes unbedingt erforderlichen Tätigkeiten zu
   - c) die Teilnahme an der Übergabe des Kindes an den Elternteil, der mit dem Kind nicht im gemeinsamen Haushalt lebt, und an der Rückgabe des Kindes an den anderen Elternteil;
   - d) die Anleitung der Eltern zur Abwicklung der Übergabe und Rückgabe des Kindes, wenn diese Anleitung außerhalb der Wochenend- bzw. Feiertagsruhe nicht möglich ist;
   - e) die Kontaktaufnahme und die Kontaktbeobachtung im Rahmen von Erhebungen aufgrund eines richterlichen Auftrags oder infolge besonderer Lebensumstände, wie etwa Fremdunterbringung des Kindes oder auswärtiger Wohnumgebung des Elternteils, der mit dem Kind nicht im gemeinsamen Haushalt lebt.
+- 29. Sozialpädagogische Betreuung von Insass/innen in Einrichtungen des Straf- und Maß-nahmenvollzuges (Jugendliche und junge Erwachsene) durch Sozialpädagog/innen
+  - a) die zur Prävention von Krisensituationen bzw. zur Unterstützung in akuten Krisen mit dem Ziel der Vermeidung von Selbst- und Fremdbeschädigungen notwendige sozialpädagogische Betreuung;
+  - b) die Ermöglichung von Sozialkontakten innerhalb und außerhalb der Einrichtungen zur Stärkung sozialer Kompetenzen insbesondere familiärer sozialer Bindungen;
+  - c) die Lernbetreuung zur Förderung von Kompetenzen, die eine Resozialisierung begünstigen;
+  - d) die Durchführung freizeitpädagogischer Aktivitäten zur Unterstützung der Rehabilitation und Reintegration.
+- 30. Expert/innen in der Justiz gemäß § 2 Abs. 5a des Justizbetreuungsagentur-Gesetzes, BGBl. I Nr. 101/2008, deren spezifische Fachkenntnis innerhalb der Justiz nicht verfügbar, aber für die Bearbeitung komplexer oder besonders umfangreicher Ermittlungsverfahren oder gerichtlicher Verfahren zweckmäßig ist
+  - a) die notwendige Beratung von Justiz- und Exekutivorganen während Hausdurchsuchungen, die während der Wochenend- und Feiertagsruhe durchgeführt werden müssen bzw. mit Beginn der Wochenend- und Feiertagsruhe nicht unterbrochen werden können oder auf Grund der sich ergebenden Ermittlungsergebnisse zeitlich in die Wochenend- und Feiertagsruhe hinein ausgedehnt werden müssen;
+  - b) die notwendige Teilnahme an Vorbesprechungen zu Hausdurchsuchungen, die auf Grund des Termins der Hausdurchsuchung während der Wochenend- und Feiertagsruhe stattfinden müssen.
 **XVII. Handel**
 (Anm.: Z 1 aufgehoben durch BGBl. I Nr. 5/1997)
 - 1a. Inventurarbeiten an Samstagen
