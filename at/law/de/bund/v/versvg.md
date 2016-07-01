@@ -29,9 +29,9 @@ language_status: "official"
 (2) Stellt der Versicherungsnehmer seinen Antrag auf Schließung eines Versicherungsvertrags auf einem vom Versicherer verwendeten Formblatt, so ist er soweit nicht vorläufige Deckung gewährt worden ist darauf hinzuweisen, daß der Versicherungsvertrag erst mit Zugang des Versicherungsscheins oder einer gesonderten Annahmeerklärung zustandekommt und vor diesem Zeitpunkt kein Versicherungsschutz besteht. Kann der Versicherer einen solchen Hinweis nicht beweisen, so hat er den beantragten Versicherungsschutz ab Zugang des Antrags an ihn selbst oder an seinen Versicherungsagenten bis zum Zustandekommen des Vertrags zu gewähren, es sei denn, daß er dieses Risiko nach den für seinen Geschäftsbetrieb maßgebenden Grundsätzen überhaupt nicht versichert; ist ein späterer Beginn der Versicherung beantragt, so besteht diese Deckungspflicht frühestens ab diesem Zeitpunkt. Kommt der Vertrag nicht zustande, so endet die Deckungspflicht, sobald der Versicherungsnehmer nicht mehr an seinen Antrag gebunden ist. Dem Versicherer gebührt für diese Deckungspflicht die ihrer Dauer entsprechende Prämie.
 
 ## § 1b
-<!-- {"label":"§ 1b","id":"NOR40138474","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
+<!-- {"label":"§ 1b","id":"NOR40182078","since":"2016-07-01","amended_by":"BGBl. I Nr. 50/2016"} -->
 
-§ 1b. (1) Soweit dieses Bundesgesetz für Erklärungen die Schriftform (Schriftlichkeit) verlangt, sind § 886 ABGB und § 4 SigG anzuwenden. Soweit dieses Bundesgesetz die geschriebene Form verlangt, ist keine Unterschrift oder qualifizierte elektronische Signatur erforderlich, wenn aus der Erklärung die Person des Erklärenden hervorgeht.
+§ 1b. (1) Soweit dieses Bundesgesetz für Erklärungen die Schriftform (Schriftlichkeit) verlangt, sind § 886 ABGB und § 4 SVG anzuwenden. Soweit dieses Bundesgesetz die geschriebene Form verlangt, ist keine Unterschrift oder qualifizierte elektronische Signatur erforderlich, wenn aus der Erklärung die Person des Erklärenden hervorgeht.
 (2) Wenn sich der Versicherer auf die Unwirksamkeit einer nicht in Schriftform abgegebenen Erklärung berufen will, so hat er dies dem Erklärenden unverzüglich nach dem Zugang der Erklärung mitzuteilen. Dem Empfänger steht es frei, das Formgebrechen sodann binnen 14 Tagen durch Absendung einer schriftlichen Erklärung fristwahrend zu beseitigen.
 
 ## § 1c
