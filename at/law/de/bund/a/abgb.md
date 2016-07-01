@@ -6429,11 +6429,11 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 - 5. durch den Tod eines Gesellschafters, sofern sich aus dem Gesellschaftsvertrag nichts anderes ergibt.
 
 ## § 1209
-<!-- {"label":"§ 1209","id":"NOR40165255","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
+<!-- {"label":"§ 1209","id":"NOR40181494","since":"2016-07-01","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **Kündigung durch einen Gesellschafter**
 § 1209. (1) Die Kündigung der Gesellschaft durch einen Gesellschafter kann, wenn die Gesellschaft für unbestimmte Zeit eingegangen ist, nur für den Schluss eines Geschäftsjahres erfolgen; sie muss mindestens sechs Monate vor diesem Zeitpunkt stattfinden.
-(2) Eine Vereinbarung, durch die das Kündigungsrecht ausgeschlossen oder in anderer Weise als durch angemessene Verlängerung der Kündigungsfrist erschwert wird, ist nichtig.
+(2) Eine Vereinbarung, durch die das Kündigungsrecht ausgeschlossen oder in anderer Weise als durch angemessene Verlängerung der Kündigungsfrist erschwert wird, ist nichtig. Dies gilt nicht für Innengesellschaften (§ 1176 Abs. 1).
 
 ## § 1210
 <!-- {"label":"§ 1210","id":"NOR40165256","since":"2015-01-01","amended_by":"BGBl. I Nr. 83/2014"} -->
