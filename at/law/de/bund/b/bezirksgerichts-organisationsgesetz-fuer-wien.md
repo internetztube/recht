@@ -121,24 +121,6 @@ language_status: "official"
 
 § 11. Bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an können organisatorische und personelle Maßnahmen im Zusammenhang mit den § 1 Z 8, § 2 Z 1 erster Halbsatz, Z 7 und 8, § 4 Abs. 1 Z 1, §§ 5 bis 7 und § 10 getroffen und Durchführungsverordnungen erlassen werden; sie dürfen aber erst mit dem im § 8 Abs. 1 genannten Zeitpunkt in Wirksamkeit gesetzt werden.
 
-## § 11a
-<!-- {"label":"§ 11a","id":"NOR40162546","since":"2014-07-01"} -->
-
-§ 11a. § 2 Z 3, § 3 und § 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2012 treten mit 1. Juli 2016 mit der Maßgabe in Kraft, dass die vor dem 1. Juli 2016 beim Bezirksgericht Purkersdorf anhängig gewordenen Rechtssachen mit dem Tag des Inkrafttretens dieses Bundesgesetzes – je nach sachlicher Zuständigkeit – als an das Bezirksgericht Hietzing oder an das Bezirksgericht für Handelssachen Wien überwiesen gelten.
-
-## § 11b
-<!-- {"label":"§ 11b","id":"NOR40162547","since":"2014-07-01"} -->
-
-§ 11b. (1) Soweit durch Bundesgesetz nichts anderes bestimmt ist, umfasst der Sprengel der in Wien errichteten Gerichtshöfe erster Instanz jeweils die Wiener Bezirke I bis XXIII sowie ab 1. Juli 2016 auch die in § 4 angeführten Gemeinden in Niederösterreich mit der Maßgabe, dass lediglich für Verfahren, die vor dem 1. Juli 2016 beim Landesgericht St. Pölten anhängig gemacht worden sind, dieses Landesgericht nach Maßgabe der nachstehenden Bestimmungen zuständig bleibt.
-(2) Die Anhängigkeit nach Abs. 1 bemisst sich grundsätzlich danach, ob eine verfahrenseinleitende Eingabe vor dem 1. Juli 2016 beim Landesgericht St. Pölten eingelangt ist. In Strafverfahren ist ein Verfahren im Sinn des Abs. 1 beim Landesgericht St. Pölten anhängig, wenn die Anklage bei diesem vor dem 1. Juli 2016 eingebracht wurde.
-(3) Ist die Zuständigkeit des Landesgerichts St. Pölten nach Abs. 1 und 2 gegeben, bleibt sie auch im Fall der Fortsetzung, Fortführung, Wiederaufnahme, neuerlichen Durchführung oder Verfahrensergänzung, Neudurchführung oder Erneuerung eines Verfahrens sowie im Fall einer Nichtigkeitsklage, Nichtigerklärung oder einer Nichtigkeitsbeschwerde zur Wahrung des Gesetzes oder schließlich einer Wiedereinsetzung in den vorigen Stand sowie bei jeder sonstigen Form einer Verfahrensfortführung, -ergänzung oder -erneuerung erhalten.
-(4) Die Zuständigkeit des Landesgerichts St. Pölten für anhängige Sachen des Firmenbuchs, die Unternehmen mit dem Sitz in einer der in § 4 angeführten Gemeinden betreffen, geht auf das Handelsgericht Wien über. Das Landesgericht St. Pölten hat solche Registersachen dem Handelsgericht Wien zu überweisen und die Eintragungen im Firmenbuch, die solche Unternehmen betreffen, dem Handelsgericht Wien zur Bildung der Register mitzuteilen.
-
-## § 11c
-<!-- {"label":"§ 11c","id":"NOR40141163","since":"2012-08-15"} -->
-
-§ 11c. Bereits von dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 81/2012 folgenden Tag an können hierzu Durchführungsverordnungen erlassen und damit im Zusammenhang stehende organisatorische und personelle Maßnahmen vorbereitet und getroffen werden.
-
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12011395","since":"1985-05-25"} -->
 
