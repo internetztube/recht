@@ -330,7 +330,7 @@ language_status: "official"
 § 41. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40173117","since":"2015-08-04","amended_by":"BGBl. I Nr. 96/2015"} -->
+<!-- {"label":"§ 42","id":"NOR40181858","since":"2016-07-01","amended_by":"BGBl. I Nr. 28/2016"} -->
 
 **Inkrafttreten**
 § 42. (1) Dieses Bundesgesetz tritt mit 1. Juli 1986 in Kraft.
@@ -352,7 +352,7 @@ language_status: "official"
 (14) §§ 2a und 35a in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2010 treten mit 1. September 2011 in Kraft. Ab diesem Zeitpunkt werden die der KStA durch § 2a in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 108/2010 übertragenen Aufgaben durch die WKStA übernommen.
 (15) § 32 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
 (16) § 5 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2011 tritt mit 1. April 2012 in Kraft.
-(17) § 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2012 tritt mit 1. Juli 2016 mit der Maßgabe in Kraft, dass nur für die ab dem 1. Juli 2016 neu angefallenen Strafsachen im Bereich der niederösterreichischen Gemeinden nach § 4 des Bezirksgerichts-Organisationsgesetzes für Wien, BGBl. Nr. 203/1985, die Staatsanwaltschaft Wien bzw. deren Organe nach § 4 zuständig sind.
+(Anm.: Abs. 17 aufgehoben durch BGBl. I Nr. 28/2016)
 (18) § 34c Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 tritt mit dem der Kundmachung folgenden Tag, die §§ 5 Abs. 5, 6 Abs. 2, 8a Abs. 4, 35a Abs. 1 und 2, 35b und 35c in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 treten mit 1. Jänner 2015 in Kraft.
 (19) Die §§ 2a Abs. 3 und 6, 3 Abs. 2, 6 Abs. 3 und 4, 8 Abs. 1, 1a, 2 und 3, 8a Abs. 1 und 2, 10 Abs. 3, 29 Abs. 2, 29a Abs. 1 und 1a, 29b, 29c und 34a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2015 treten mit 1.1.2016 in Kraft.
 
