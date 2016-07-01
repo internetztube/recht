@@ -1024,17 +1024,18 @@ treffen im Fall der lit. a oder b diese Voraussetzungen nicht auf alle Umsätze 
 - 2. Die Abgabenbehörde kann Erleichterungen von der Pflicht zur Führung von Büchern und Aufzeichnungen bewilligen, wenn die Bücher und Aufzeichnungen des Abgabepflichtigen die Gewähr für eine leichte Überprüfbarkeit bieten.
 
 ## § 131b
-<!-- {"label":"§ 131b","id":"NOR40185999","since":"2016-01-01","amended_by":"BGBl. I Nr. 77/2016"} -->
+<!-- {"label":"§ 131b","id":"NOR40186198","since":"2016-07-01","amended_by":"BGBl. I Nr. 77/2016"} -->
 
 § 131b. (1)
 - 1. Betriebe haben alle Bareinnahmen zum Zweck der Losungsermittlung mit elektronischer Registrierkasse, Kassensystem oder sonstigem elektronischen Aufzeichnungssystem unter Beachtung der Grundsätze des § 131 Abs. 1 Z 6 einzeln zu erfassen.
 - 2. Die Verpflichtung zur Verwendung eines elektronischen Aufzeichnungssystems (Z 1) besteht ab einem Jahresumsatz von 15 000 Euro je Betrieb, sofern die Barumsätze dieses Betriebes 7 500 Euro im Jahr überschreiten.
 - 3. Barumsätze im Sinn dieser Bestimmung sind Umsätze, bei denen die Gegenleistung (Entgelt) durch Barzahlung erfolgt. Als Barzahlung gilt auch die Zahlung mit Bankomat- oder Kreditkarte oder durch andere vergleichbare elektronische Zahlungsformen, die Hingabe von Barschecks, sowie vom Unternehmer ausgegebener und von ihm an Geldes statt angenommener Gutscheine, Bons, Geschenkmünzen und dergleichen.
 (Anm.: Abs. 2 tritt mit 1.4.2017 in Kraft)
+Dabei ist die Unveränderbarkeit der Aufzeichnungen durch kryptographische Signatur bzw. durch kryptographisches Siegel jedes Barumsatzes mittels einer dem Steuerpflichtigen zugeordneten Signatur- bzw. Siegelerstellungseinheit zu gewährleisten und die Nachprüfbarkeit durch Erfassung der Signatur bzw. des Siegels auf den einzelnen Belegen sicherzustellen.
 (3) Die Verpflichtungen nach Abs. 1 sowie Abs. 2 bestehen mit Beginn des viertfolgenden Monats nach Ablauf des Voranmeldungszeitraums, in dem die Grenzen des Abs. 1 Z 2 erstmals überschritten wurden. Werden die Umsatzgrenzen (Abs. 1 Z 2) in einem Folgejahr nicht überschritten und ist aufgrund besonderer Umstände absehbar, dass diese Grenzen auch künftig nicht überschritten werden, fällt die Verpflichtung zur Losungsermittlung mit elektronischem Aufzeichnungssystem gemäß § 131b BAO mit Beginn der nächstfolgenden Kalenderjahres weg.
 (Anm.: Abs. 4 tritt mit 1.4.2017 in Kraft)
 (5) Der Bundesminister für Finanzen kann durch Verordnung festlegen:
-(Anm.: Z 1 tritt mit 1.4.2017 in Kraft)
+- 1. Einzelheiten zur technischen Sicherheitseinrichtung, zur Signatur- bzw. Siegelerstellungseinheit, zur kryptografischen Signatur bzw. zum kryptographischen Siegel, sowie zu anderen, der Datensicherheit dienenden Maßnahmen,
 - 2. Erleichterungen bezüglich der zeitlichen Erfassung der Bareinnahmen hinsichtlich betrieblicher Umsätze, die außerhalb der Betriebstätte getätigt werden,
 (Anm.: Z 3 und 4 treten mit 1.4.2017 in Kraft)
 
