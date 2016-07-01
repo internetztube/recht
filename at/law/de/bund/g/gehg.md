@@ -165,7 +165,7 @@ Die Einschränkung der Z 2 gilt nicht für Zeiten, die nur deshalb nicht voll f�
 (8) Die mehrfache Anrechnung ein und desselben Zeitraumes ist nicht zulässig.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40185636","since":"2015-02-12","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 12a","id":"NOR40185637","since":"2016-07-01","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Überstellung und Vorbildungsausgleich**
 § 12a. (1) Überstellung ist die Ernennung zur Beamtin oder zum Beamten einer anderen Besoldungs- oder Verwendungsgruppe. Das Besoldungsdienstalter einer Beamtin oder eines Beamten ändert sich anlässlich einer Überstellung nicht, insoweit nicht ausdrücklich anderes bestimmt ist. Bei der Überstellung in eine akademische Verwendungsgruppe sowie bei der erstmaligen Ernennung in eine Besoldungs- oder Verwendungsgruppe ist jedoch nach Maßgabe der folgenden Bestimmungen ein Vorbildungsausgleich beim Besoldungsdienstalter in Abzug zu bringen, wenn die Beamtin oder der Beamte die Studien, die zur Erfüllung der mit einem solchen Arbeitsplatz verbundenen Aufgaben üblicherweise benötigt werden, nicht vor Beginn des Dienstverhältnisses abgeschlossen hat.
@@ -2145,7 +2145,7 @@ als Erzieher an Internatsschulen oder Schülerheimen des Bundes oder an gleichar
 (2) Der mit Leitungsaufgaben teilbetrauten Lehrperson (§ 213a Abs. 1 oder 2 BDG 1979) gebührt für die Dauer dieser Teilbetrauung eine Vergütung. Diese ist nach den Bestimmungen über die Dienstzulage nach § 57 und dem Ausmaß der Teilbetrauung zu bemessen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40178957","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 61","id":"NOR40189513","since":"2016-07-01","amended_by":"BGBl. I Nr. 119/2016"} -->
 
 **Vergütung für Mehrdienstleistung**
 § 61. (1) Überschreitet der Lehrer durch
@@ -2910,14 +2910,14 @@ in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verminderung wird für den
 (3) § 13 ist auf Berufsmilitärpersonen mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 79 bis 82 des Heeresdisziplinargesetzes 2014 – HDG 2014, BGBl. I Nr. 2/2014 (WV), an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40178977","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 86","id":"NOR40189932","since":"2016-07-01","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Dienstalterszulage**
 § 86. (1) Der Beamtin oder dem Beamten gebührt nach zwei Jahren, die sie oder er in der jeweils höchsten Gehaltsstufe verbracht hat, eine ruhegenussfähige Dienstalterszulage („kleine Daz“). Die Dienstalterszulage erhöht sich nach vier in der jeweils höchsten Gehaltsstufe verbrachten Jahren („große Daz“).
 (2) Die Dienstalterszulage beträgt:
 | in der Verwendungsgruppe |
 | M BO 1 | M BO 2 | M BUO 1 | M BUO 2 |
-| kleine Daz | 98,3 | 266,4 | 99,3 | 36,5 |
+| kleine Daz | 98,3 | 89,1 | 99,3 | 36,5 |
 | große Daz | 392,0 | 355,6 | 158,0 | 57,7 |
 (3) Die §§ 8 und 10 sind auf die Zeiträume von vier und zwei Jahren anzuwenden.
 
@@ -5357,7 +5357,7 @@ Werden unterschiedliche Zeiten zusammengezählt, sind zunächst die Zeiten mit d
 § 166. Dem Beamten des Schulaufsichtsdienstes, der vier Jahre in der höchsten Gehaltsstufe verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage in der Höhe von eineinhalb Vorrückungsbeträgen. Die §§ 8 und 10 sind auf das Erreichen der Dienstalterszulage anzuwenden.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR40089015","since":"2007-03-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 167","id":"NOR40189575","since":"2016-07-01","amended_by":"BGBl. I Nr. 119/2016"} -->
 
 **Dienstzulagen**
 § 167. Beamten des Schulaufsichtsdienstes der Verwendungsgruppe S 2, die mit der Schulaufsicht für ein ganzes Bundesland betraut sind, ohne einem Landesschulinspektor unterstellt zu sein, gebührt eine für die Bemessung des Ruhegenusses anrechenbare Dienstzulage, deren Höhe vom Bundesminister für Unterricht, Kunst und Kultur nach Maßgabe ihres Aufgabenkreises festgesetzt wird. Diese Dienstzulage darf den Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Beamten und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), der dem Beamten gebühren würde, wenn er zum Beamten der Verwendungsgruppe S 1 ernannt worden wäre, nicht übersteigen.
