@@ -13,10 +13,10 @@ language_status: "official"
 # Dienstausweise – BMG
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40105614","since":"2009-06-01"} -->
+<!-- {"label":"§ 1","id":"NOR40198760","since":"2016-07-01","amended_by":"BGBl. II Nr. 244/2016"} -->
 
 **Anwendungsbereich**
-§ 1. Diese Verordnung ist auf alle Bediensteten des Bundesministeriums für Gesundheit anzuwenden.
+§ 1. Diese Verordnung ist auf alle Bediensteten des Bundesministeriums für Gesundheit und Frauen anzuwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40105615","since":"2009-06-01"} -->
@@ -30,9 +30,9 @@ language_status: "official"
 § 3. Die Dienstausweise sind beidseitig bedruckte Kunststoffkarten (Anlage).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40105617","since":"2009-06-01"} -->
+<!-- {"label":"§ 4","id":"NOR40198761","since":"2016-07-01","amended_by":"BGBl. II Nr. 244/2016"} -->
 
-§ 4. Aktiven Bediensteten des Bundesministeriums für Gesundheit ist zum Nachweis ihrer dienstlichen Verwendung nach Maßgabe der nachfolgenden Bestimmungen ein Dienstausweis auszustellen, sofern dienstliche Gründe nicht entgegenstehen.
+§ 4. Aktiven Bediensteten des Bundesministeriums für Gesundheit und Frauen ist zum Nachweis ihrer dienstlichen Verwendung nach Maßgabe der nachfolgenden Bestimmungen ein Dienstausweis auszustellen, sofern dienstliche Gründe nicht entgegenstehen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40105618","since":"2009-06-01"} -->
@@ -48,7 +48,7 @@ language_status: "official"
 (4) Scheidet ein öffentlich-rechtlicher Bediensteter oder eine öffentlich-rechtliche Bedienstete aus dem Dienststand oder ein Bediensteter oder eine Bedienstete aus dem privatrechtlichen Dienstverhältnis aus, ist der Dienstausweis einzuziehen. Gleichzeitig sind alle Berechtigungen zu widerrufen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40105620","since":"2009-06-01"} -->
+<!-- {"label":"§ 7","id":"NOR40186680","since":"2016-07-01","amended_by":"BGBl. II Nr. 244/2016"} -->
 
 **Inhalt**
 § 7. Der Dienstausweis hat folgende Daten zu enthalten:
@@ -70,26 +70,28 @@ language_status: "official"
   - g) Schriftzug „a.sign premium“ und Kartennummer des Dienstausweises
   - h) Schriftzug „Gebührenbefr. § 2 GebG“
   - i) Schriftzug „AUSTRIACARD“
-- 3. Folgende Bezeichnungen der Behörde sind vorgesehen: „Bundesministerium für Gesundheit“ sowie optional zusätzlich mit einem ergänzenden Zusatztext darunter „AGES“ oder „Grenzbeschaudienst“.
+- 3. Folgende Bezeichnungen der Behörde sind vorgesehen: „Bundesministerium für Gesundheit und Frauen“ sowie optional zusätzlich mit einem ergänzenden Zusatztext darunter „AGES“ oder „Grenzbeschaudienst“.
 
-## § 9
-<!-- {"label":"§ 9","id":"NOR40105621","since":"2009-06-01"} -->
+## § 8
+<!-- {"label":"§ 8","id":"NOR40186681","since":"2016-07-01","amended_by":"BGBl. II Nr. 244/2016"} -->
 
 **Dienstbehelfe nach anderen Vorschriften**
-§ 9. Andere Vorschriften über die Benützung von Dienstbehelfen bleiben von dieser Verordnung unberührt.
+§ 8. Andere Vorschriften über die Benützung von Dienstbehelfen bleiben von dieser Verordnung unberührt.
 
-## § 10
-<!-- {"label":"§ 10","id":"NOR40105622","since":"2009-06-01"} -->
+## § 9
+<!-- {"label":"§ 9","id":"NOR40186682","since":"2016-07-01","amended_by":"BGBl. II Nr. 244/2016"} -->
 
 **Begriffsbestimmungen**
-§ 10. (1) Unter Dienstbehörden im Sinne dieser Verordnung sind auch die Personalstellen nach dem Vertragsbedienstetengesetz 1948 zu verstehen.
+§ 9. (1) Unter Dienstbehörden im Sinne dieser Verordnung sind auch die Personalstellen nach dem Vertragsbedienstetengesetz 1948 zu verstehen.
 (2) Bedienstete im Sinne dieser Verordnung sind Beamte und Beamtinnen in einem öffentlich-rechtlichen Dienstverhältnis und Bedienstete nach dem Vertragsbedienstetengesetz 1948.
 
-## § 11
-<!-- {"label":"§ 11","id":"NOR40105623","since":"2009-06-01"} -->
+## § 10
+<!-- {"label":"§ 10","id":"NOR40186683","since":"2016-07-01","amended_by":"BGBl. II Nr. 244/2016"} -->
 
 **Inkrafttreten**
-§ 11. Diese Verordnung tritt mit 1. Juni 2009 in Kraft.
+§ 10. (1) Diese Verordnung tritt mit 1. Juni 2009 in Kraft.
+(2) Die §§ 1, 4 und 7 Z 3 und §§ 8, 9 und 10 in der Fassung der Verordnung BGBl. II Nr. 244/2016 treten mit 1. Juli 2016 in Kraft.
+(3) Dienstausweise, die vor dem 1. Juli 2016 ausgestellt wurden, behalten bis zu dem auf der Vorderseite des Dienstausweises ausgewiesenen Gültigkeitsdatum ihre Gültigkeit.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40105624","since":"2009-06-01"} -->
