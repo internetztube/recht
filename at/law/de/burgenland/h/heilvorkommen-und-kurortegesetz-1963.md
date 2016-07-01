@@ -34,14 +34,14 @@ language_status: "official"
 (10) Die Behandlung in Kuranstalten und Kureinrichtungen im Rahmen von Zusatztherapien hat nach den Grundsätzen und anerkannten Methoden der medizinischen Wissenschaft zu erfolgen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40010531","since":"1998-01-16","amended_by":"LGBl. Nr. 2/1998"} -->
+<!-- {"label":"§ 2","id":"LBG40018149","since":"2016-07-01","amended_by":"LGBl. Nr. 55/2016"} -->
 
 **§ 2**
 **Anerkennung als Heilvorkommen**
 (1) Heilvorkommen, ausgenommen Heilfaktoren (§ 1 Abs. 2 lit. c), bedürfen einer Anerkennung durch die Landesregierung. Die Anerkennung ist im Landesamtsblatt für das Burgenland kundzumachen.
 (2) Die Landesregierung hat die Anerkennung eines Heilvorkommens (Abs. 1) mit Bescheid auszusprechen, wenn hiefür die nach diesem Gesetz geforderten Voraussetzungen gegeben sind. Im Anerkennungsbescheid sind die zur Sicherstellung der Einhaltung der gesetzlichen Bestimmungen nach den Erkenntnissen der balneologischen Wissenschaft erforderlichen Bedingungen und Auflagen vorzuschreiben.
 (3) Die Anerkennung erfolgt auf Antrag, den nur der Eigentümer des Vorkommens zu stellen berechtigt ist. Der Antragsteller hat die in den §§ 3, 4 und 5 geforderten Voraussetzungen durch eine Vollanalyse (im Sinne des Anhanges III, IV oder VI) und ein schriftliches Gutachten eines Sachverständigen nachzuweisen. Die Nachweise dürfen nicht älter als ein Jahr sein. Im Anerkennungsverfahren ist ein Gutachten des Landeshauptmannes einzuholen, das zu dem Antrag vom Standpunkte der sanitären Aufsicht Stellung nimmt.
-(4) Die Landesregierung kann jedoch bei Zutreffen der Voraussetzungen dieses Gesetzes und, sofern der Landeshauptmann aus dem Titel der sanitären Aufsicht keine Einwendungen erhebt (II. Teil des Bundesgesetzes über natürliche Heilvorkommen und Kurorte, BGBl. Nr. 272/1958, zuletzt geändert mit Bundesgesetz BGBl. Nr. 731/1995) bestimmte natürliche Vorkommen in Ermangelung entsprechender Anträge auch von Amts wegen als Heilvorkommen erklären.
+(4) Die Landesregierung kann jedoch bei Zutreffen der Voraussetzungen dieses Gesetzes und, sofern der Landeshauptmann aus dem Titel der sanitären Aufsicht keine Einwendungen erhebt bestimmte natürliche Vorkommen in Ermangelung entsprechender Anträge auch von Amts wegen als Heilvorkommen erklären.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG12000527","since":"1963-12-01"} -->
@@ -192,7 +192,7 @@ Staubgehalt und Verunreinigung der Luft müssen wenigstens durch eine gelegentli
 - b) über eine Klimastation im Sinne des Absatzes 2 lit. d verfügen, wobei jedoch Registriergeräte für Strahlungsstärke, Wind und Abkühlungsgröße nicht erforderlich sind.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG12000535","since":"1963-12-01"} -->
+<!-- {"label":"§ 14","id":"LBG40018150","since":"2016-07-01","amended_by":"LGBl. Nr. 55/2016"} -->
 
 **§ 14**
 **Bezeichnung der Kurorte**
@@ -201,7 +201,7 @@ Staubgehalt und Verunreinigung der Luft müssen wenigstens durch eine gelegentli
 - b) als heilklimatischer Kurort, wenn sie den im § 13 Abs. 1 und 2 geforderten Voraussetzungen entsprechen;
 - c) als Luftkurort, wenn sie den im § 13 Abs. 1 und 3 geforderten Voraussetzungen entsprechen;
 - d) mit einem sonstigen Wort, das auf die Besonderheit des Heilvorkommens oder auf die besondere Kurmittelanwendung hinweist (wie Thermalbad, Moorbad und dergleichen).
-(2) Solange eine Anerkennung im Sinne der §§ 12 oder 13 nicht ausgesprochen worden ist, ist es verboten, einem Gebiet eine Bezeichnung beizulegen, die den Anschein erwecken könnte, daß dieses Gebiet als Kurort anerkannt worden ist. Ebenso ist es verboten, für einen Kurort eine den Bestimmungen des Absatzes 1 widersprechende Bezeichnung zu führen oder in der Werbung zu verwenden.
+(2) Solange eine Anerkennung im Sinne der §§ 12 oder 13 nicht ausgesprochen worden ist, ist es verboten, einem Gebiet eine Bezeichnung beizulegen, die den Anschein erwecken könnte, dass dieses Gebiet als Kurort anerkannt worden ist.
 (3) Die Bestimmung des § 9 Abs. 4 ist auch auf die Werbung der Kurorte anzuwenden.
 
 ## § 15
@@ -221,7 +221,7 @@ Staubgehalt und Verunreinigung der Luft müssen wenigstens durch eine gelegentli
 (2) Der Kurbezirk hat das gesamte Gebiet zu umfassen, auf dem Einrichtungen bestehen, die der Nutzung eines Heilvorkommens dienen. Die Grenzen des Kurbezirkes sind grundsätzlich vom Verlauf der Gemeindegrenzen unabhängig, sollen aber nach Möglichkeit über die Gemeindegrenzen nicht hinausgehen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40012115","since":"2012-01-01","amended_by":"LGBl. Nr. 40/2011"} -->
+<!-- {"label":"§ 17","id":"LBG40018151","since":"2016-07-01","amended_by":"LGBl. Nr. 55/2016"} -->
 
 **§ 17**
 **Kurfonds**
@@ -231,7 +231,7 @@ Staubgehalt und Verunreinigung der Luft müssen wenigstens durch eine gelegentli
 - a) 70 % des Grundbetrags der Kurtaxe (§ 21 Abs. 1);
 - b) die Widmung von Geldstrafen sowie des Erlöses verfallener Gegenstände (§ 37 Abs. 4);
 - c) die freiwilligen Beiträge der örtlichen Tourismusinteressenten;
-- d) die Tourismusförderungsbeiträge und die Tourismusabgabe von Ferienwohnungen gemäß § 24 Abs. 2 lit. b und c des Burgenländischen Tourismusgesetzes 1992, LGBl. Nr. 36;
+- d) die Tourismusförderungsbeiträge und die Tourismusabgabe von Ferienwohnungen gemäß § 26 Abs. 2 Z 1 und 2 des Burgenländischen Tourismusgesetzes 2014, LGBl. Nr. 63/2014, in der Fassung des Gesetzes LGBl. Nr. 5/2016;
 - e) die Förderungsbeiträge des Landes;
 - f) die sonstigen Zuwendungen und Einnahmen.
 (4) Unbeschadet der Zuständigkeit der Gemeinden, die dem Kurbezirk angehören, hat der Kurfonds im Kurort alle Angelegenheiten des Kurwesens zu besorgen. Er hat die öffentlichen Interessen an der Erhaltung, Weiterentwicklung und Ausgestaltung des Kurortes wahrzunehmen. Insbesondere obliegt dem Kurfonds im Rahmen dieses Wirkungsbereiches:
@@ -243,26 +243,24 @@ Staubgehalt und Verunreinigung der Luft müssen wenigstens durch eine gelegentli
 - f) Jahresberichte über den Betrieb des Kurortes an die Gemeinden, die dem Kurbezirk angehören, und an die Landesregierung zu erstatten;
 - g) die Geschäfte zu besorgen, die dem Kurfonds nach anderen Rechtsvorschriften zugewiesen sind;
 - h) die Entwicklungen und Veränderungen im Bereich der Infrastruktur (Verkehr, Betriebsanlagen) des Kurbezirkes zu verfolgen, etwaige auftretende Mißstände durch Rauch-, Staub-, Lärm- und Geruchsbelästigungen aufzuzeigen und, sofern deren Abhilfe nicht umgehend möglich ist, entsprechende Verbesserungsvorschläge an die zuständigen Stellen zu erstatten.
-(5) Unbeschadet der in den Absätzen 1 bis 4 vorgesehenen Rechte und Aufgaben des Kurfonds übernimmt dieser in anerkannten Kurorten die Rechte und Aufgaben, des örtlichen Tourismusverbandes gemäß den §§ 3 ff. des Burgenländischen Tourismusgesetzes 1992, LGBl. Nr. 36. Die Organe des Kurfonds sind die Kurversammlung und die Kurkommission.
+(5) Unbeschadet der in Abs. 1 bis 4 vorgesehenen Rechte und Aufgaben des Kurfonds übernimmt dieser in anerkannten Kurorten die Rechte und Aufgaben des Tourismusverbandes gemäß § 13 des Burgenländischen Tourismusgesetzes 2014, LGBl. Nr. 63/2014, in der Fassung des Gesetzes LGBl. Nr. 5/2016. Die Organe des Kurfonds sind die Kurversammlung und die Kurkommission.
+(6) Der Kurfonds kann sich mit einem anderen Tourismusverband oder mehreren anderen Tourismusverbänden nach übereinstimmender Beschlussfassung des Kurfonds und der anderen beteiligten Tourismusverbände zu einem mehrgemeindigen Tourismusverband gemäß § 14 des Burgenländischen Tourismusgesetzes 2014, LGBl. Nr. 63/2014, in der Fassung des Gesetzes LGBl. Nr. 5/2016, zusammenschließen. Der Beschluss über den Zusammenschluss ist beim Kurfonds durch die Kurkommission und beim Tourismusverband durch den Vorstand zu fassen. Die Rechte und Aufgaben des Kurfonds als örtlicher Tourismusverband gehen im Fall des Zusammenschlusses auf den neu gegründeten, mehrgemeindigen Tourismusverband über. Ansonsten sind auf den Zusammenschluss die Bestimmungen des Burgenländischen Tourismusgesetzes 2014, LGBl. Nr. 63/2014, in der Fassung des Gesetzes LGBl. Nr. 5/2016, über den Zusammenschluss von Tourismusverbänden sinngemäß anzuwenden. Unbeschadet davon bleibt die eigene Rechtspersönlichkeit des Kurfonds gemäß Abs. 1 aufrecht und ist über die finanziellen Auswirkungen des Zusammenschlusses eine Vereinbarung gemäß § 21 Abs. 6 zu treffen.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"LBG40010549","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
+<!-- {"label":"§ 17a","id":"LBG40018152","since":"2016-07-01","amended_by":"LGBl. Nr. 55/2016"} -->
 
 **§ 17a**
 **Kurversammlung**
 (1) Die Aufgaben der Kurversammlung sind:
 - a) Entsendung der Delegierten (Unternehmervertreter) in die Kurkommission (§ 18 Abs. 2 lit. d);
-- b) Beratung der Kurkommission in grundsätzlichen Angelegenheiten auf dem Gebiet der örtlichen Tourismuswirtschaft;
-- c) Entsendung eines Delegierten für jedes begonnene Hundert von Unternehmern in die Tourismuskonferenz des Landesverbandes “Burgenland Tourismus” (§ 19 des Burgenländischen Tourismusgesetzes 1992, LGBl. Nr. 36);
-- d) Entsendung eines Delegierten pro 10 Unternehmern in die Vollversammlung des Regionalverbandes (§ 11 des Burgenländischen Tourismusgesetzes 1992, LGBl. Nr. 36);
-- e) Empfehlungen an die Kurkommission hinsichtlich der Zuweisung von Tourismusabgaben (§ 24 Abs. 2 des Burgenländischen Tourismusgesetzes 1992, LGBl. Nr. 36) an den Regionalverband.
-(2) Der Kurversammlung gehören als Mitglieder sämtliche Unternehmer im Sinne des § 3 Abs. 6 des Burgenländischen Tourismusgesetzes 1992, LGBl. Nr. 36, an.
+- b) Beratung der Kurkommission in grundsätzlichen Angelegenheiten auf dem Gebiet der örtlichen Tourismuswirtschaft.
+(2) Der Kurversammlung gehören als Mitglieder sämtliche Unternehmer im Sinne des § 2 Abs. 1 des Burgenländischen Tourismusgesetzes 2014, LGBl. Nr. 63/2014, in der Fassung des Gesetzes LGBl. Nr. 5/2016, an.
 (3) Die Einberufung zur konstituierenden Sitzung der Kurversammlung hat durch den Bürgermeister jener Gemeinde, in der der Kurfonds seinen Sitz hat, zu erfolgen. Der Vorsitzende (Vorsitzende-Stellvertreter) hat die Kurversammlung zu weiten Sitzungen bei Bedarf, mindestens jedoch einmal jährlich einzuberufen. Die Einberufung hat durch schriftliche Einladung, welche den Mitgliedern spätestens am 14. Tage vor der Sitzung zugehen muß, unter Bekanntgabe von Zeit, Ort und Tagesordnung zu erfolgen.
 (4) Die Kurversammlung wählt mit mehr als der Hälfte der Stimmen der Anwesenden aus ihrer Mitte einen Vorsitzenden und einen Vorsitzenden-Stellvertreter. Der Vorsitzende, im Fall seiner Verhinderung sein Stellvertreter, eröffnet und schließt die Sitzung, stellt ihre Beschlußfähigkeit fest und leitet die Verhandlungen.
 (5) Die Kurversammlung ist beschlußfähig, wenn sämtliche Mitglieder ordnungsgemäß eingeladen wurden, der Vorsitzende oder der Vorsitzende-Stellvertreter und mindestens die Hälfte der Mitglieder der Kurversammlung anwesend sind. Ist zu dem für den Beginn der Sitzung festgesetzten Zeitpunkt nicht mindestens die Hälfte aller Mitglieder anwesend, so ist die Kurversammlung nach einer Wartezeit von einer halben Stunde ohne Rücksicht auf die Anzahl der anwesenden Mitglieder beschlußfähig, wenn in der Einladung ausdrücklich darauf hingeweisen wurde. Zu einem Beschluß ist mehr als die Hälfte der Stimmen der Anwesenden erforderlich.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40010541","since":"1998-01-16","amended_by":"LGBl. Nr. 2/1998"} -->
+<!-- {"label":"§ 18","id":"LBG40018153","since":"2016-07-01","amended_by":"LGBl. Nr. 55/2016"} -->
 
 **§ 18**
 **Kurkommission**
@@ -275,6 +273,7 @@ Staubgehalt und Verunreinigung der Luft müssen wenigstens durch eine gelegentli
 - e) ein Dienstnehmervertreter der örtlichen Kuranstalten und Kureinrichtungen;
 - f) ein Vertreter der im Kurbezirk niedergelassenen Ärzte;
 - g) je ein Vertreter der in Betracht kommenden Sozialversicherungsträger, sofern diese im Kurbezirk Kuranstalten (Kurheime) zur Unterbringung ihrer Versicherten und Anstaltsangehörigen unterhalten oder Vertragsplätze in anderen Kuranstalten (Kurheimen) des Kurbezirkes mit ihren Versicherten und Anstaltsangehörigen zu mehr als 50 % belegen.
+- h) der Geschäftsführer des an den Kurbezirk räumlich angrenzenden Tourismusverbandes oder der Geschäftsführer des mehrgemeindigen Tourismusverbandes, dem sich die Unternehmer des Kurbezirkes angeschlossen haben.
 (3) Es werden entsendet:
 - a) die im Abs. 2 lit. b angeführten Vertreter von dem jeweils in Betracht kommenden Gemeinderat, wobei die Vertreter der Sitzgemeinde nach dem Grundsatz der Verhältniswahl zu wählen sind;
 - b) der im Abs. 2 lit. c angeführte Vertreter vom betreffenden Eigentümer des Kurmittels. Sind in einem Kurort mehrere Eigentümer ansässig, so ist der Vertreter einvernehmlich zu delegieren; kommt ein Einvernehmen nicht zustande, geht die Delegierungsbefugnis an den zuständigen Gemeinderat über;
@@ -311,15 +310,16 @@ Der Vorsitzende (Vorsitzende-Stellvertreter) der Kurkommission hat bei Bedarf, m
 Wem die Bezeichnung “Kurfonds”, “Kurversammlung” oder Kurkommission im Sinne dieses Gesetzes nicht zukommt, ist es verboten, diese Bezeichnung oder eine solche zu führen, die den Anschein erwecken könnte, daß es sich um einen Kurfonds, eine Kurversammlung oder eine Kurkommission im Sinne dieses Gesetzes handelt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40012116","since":"2012-01-01","amended_by":"LGBl. Nr. 40/2011"} -->
+<!-- {"label":"§ 21","id":"LBG40018154","since":"2016-07-01","amended_by":"LGBl. Nr. 55/2016"} -->
 
 **§ 21**
 **Kurtaxe**
 (1) Zur Deckung der für das Kurwesen erforderlichen Ausgaben werden von den Kurgästen Kurtaxen eingehoben, die sich aus einem Grundbetrag und einem Marketingbeitrag zusammensetzen.
-(2) Der Grundbetrag der Kurtaxe gemäß § 25 Abs. 1 fließt zu 70 % dem Kurfonds, zu 20 % den die Kurtaxen einhebenden Gemeinden und zu 10 % dem Landesverband „Burgenland Tourismus“ (§ 17 des Burgenländischen Tourismusgesetzes 1992, LGBl. Nr. 36, in der jeweils geltenden Fassung) zu.
-(3) Der Marketingbeitrag gebührt zur Gänze dem Landesverband „Burgenland Tourismus“.
+(2) Der Grundbetrag der Kurtaxe gemäß § 25 Abs. 1 fließt zu 70 % dem Kurfonds, zu 20 % den die Kurtaxen einhebenden Gemeinden und zu 10 % der Burgenland Tourismus GmbH zu.
+(3) Der Marketingbeitrag gebührt zur Gänze der Burgenland Tourismus GmbH.
 (4) Der Grundbetrag darf nur für kurörtliche Belange, die Ausgestaltung, die Verbesserung der hygienischen und sanitären sowie der für die Wohlfahrt und das Vergnügen der Kurgäste bestimmten Einrichtungen verwendet werden.
 (5) Der Marketingbeitrag ist ausschließlich für Werbemaßnahmen des burgenländischen Tourismus zu verwenden.
+(6) Die Verteilung und Verwendung aller eingehobenen und ursprünglich dem Kurfonds (Tourismusverband des Kurorts) zustehenden Mittel ist im Falle des Zusammenschlusses zu einem mehrgemeindigen Tourismusverband zwischen den Beteiligten mittels einer schriftlichen Vereinbarung abschließend zu regeln. Die Einschränkungen des Abs. 4 sind dabei zu beachten.
 
 ## § 22
 <!-- {"label":"§ 22","id":"LBG40012117","since":"2012-01-01","amended_by":"LGBl. Nr. 40/2011"} -->
@@ -375,11 +375,11 @@ Für folgende Personen wird eine Ermäßigung des Grundbetrags der Kurtaxe im na
 (4) Die in den Absätzen 1 bis 3 festgesetzten Pflichten der Unterkunftsgeber bestehen nur dann, wenn die Unterkunft entgeltlich gewährt wird.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40012121","since":"2012-01-01","amended_by":"LGBl. Nr. 40/2011"} -->
+<!-- {"label":"§ 27","id":"LBG40018155","since":"2016-07-01","amended_by":"LGBl. Nr. 55/2016"} -->
 
 **§ 27**
 **Abführung der Kurtaxen durch die Gemeinden**
-Die Gemeinden haben jeweils am Monatsende 70 % des bei ihnen eingezahlten Grundbetrags der Kurtaxen an den Kurfonds und 10 % an den Landesverband „Burgenland Tourismus“ (§ 17 des Burgenländischen Tourismusgesetzes 1992, LGBl. Nr. 36, in der jeweils geltenden Fassung) abzuführen. Der Marketingbeitrag der Kurtaxen ist zur Gänze an den Landesverband „Burgenland Tourismus“ abzuführen.
+Die Gemeinden haben jeweils am Monatsende 70 % des bei ihnen eingezahlten Grundbetrags der Kurtaxen an den Kurfonds und 10 % an die Burgenland Tourismus GmbH abzuführen. Der Marketingbeitrag der Kurtaxen ist zur Gänze an die Burgenland Tourismus GmbH abzuführen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"LBG40010554","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
@@ -405,7 +405,7 @@ Die Landesregierung hat nach Anhörung der dem Kurbezirk angehörenden Gemeinden
 (2) Die Zurücknahme der Anerkennung als Kurort bewirkt die Auflösung des Kurfonds, dessen Vermögen in diesem Fall unter Ausschluß der Liquidation auf die Gemeinden, die dem Kurbezirk angehören, im Verhältnis zu übergehen hat, in dem sie mit ihrem Gebiete dem Kurbezirk angehören. Die das Vermögen des Kurfonds übernehmenden Gemeinden haften für die bei der Vermögensübernahme bestehenden Verbindlichkeiten anteilmäßig und beschränkt auf das übernommene Vermögen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40015605","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 31","id":"LBG40018156","since":"2016-07-01","amended_by":"LGBl. Nr. 55/2016"} -->
 
 **3. Abschnitt**
 **Kuranstalten und Kureinrichtungen**
@@ -420,8 +420,8 @@ Die Landesregierung hat nach Anhörung der dem Kurbezirk angehörenden Gemeinden
 - c) hinsichtlich der für die Unterbringung einer Kuranstalt oder von Kureinrichtungen in Betracht kommenden Gebäude die nach den sonstigen Vorschriften erforderlichen Genehmigungen bereits vorliegen;
 - d) die für den unmittelbaren Betrieb der Kuranstalt oder von Kureinrichtungen erforderlichen medizinischen Apparate und technischen Einrichtungen in zweckdienlicher, den wissenschaftlichen Erkenntnissen entsprechender Art vorhanden sind und die Betriebsanlagen sowie alle medizinischen Apparate und technischen Einrichtungen den Sicherheitsvorschriften entsprechen;
 - e) die Aufsicht über jene Teile des Betriebes, die der Bereitstellung und Verabreichung der Heilvorkommen dienen, durch einen vom Bewilligungswerber selbst zu bestimmenden Arzt, der in Österreich zur selbständigen Ausübung des ärztlichen Berufes berechtigt ist und Kenntnisse auf dem Gebiet der Balneologie und und Kurortemedizin besitzt, gewährleistet ist;
-- f) der Bewerber oder, falls es sich um eine juristische Person handelt, dessen gesetzlicher Vertreter eigenberechtigt ist, gegen ihn keine Ausschließungsgründe im Sinne der Bestimmungen des § 13 der Gewerbeordnung 1994, BGBl. Nr. 194, in der Fassung des Gesetzes BGBl. I Nr. 66/2010, vorliegen und er die nötige Verläßlichkeit besitzt;
-- g) eine einwandfreie und ausreichende Trinkwasserversorgung und Abwasserentsorgung sowie die Beseitigung und Entsorgung fester und flüssiger Abfallstoffe nach den Grundsätzen des Abfallwirtschaftsgesetzes 2002, BGBl. I Nr. 102, in der Fassung des Gesetzes BGBl. I Nr. 115/2009, gesichert ist;
+- f) der Bewerber oder, falls es sich um eine juristische Person handelt, dessen gesetzlicher Vertreter eigenberechtigt ist, gegen ihn keine Ausschließungsgründe im Sinne der Bestimmungen des § 13 der Gewerbeordnung 1994, BGBl. Nr. 194, in der Fassung des Gesetzes BGBl. I Nr. 155/2015, vorliegen und er die nötige Verläßlichkeit besitzt;
+- g) eine einwandfreie und ausreichende Trinkwasserversorgung und Abwasserentsorgung sowie die Beseitigung und Entsorgung fester und flüssiger Abfallstoffe nach den Grundsätzen des Abfallwirtschaftsgesetzes 2002, BGBl. I Nr. 102, in der Fassung des Gesetzes BGBl. I Nr. 163/2015, gesichert ist;
 - h) das Vorhandensein eines fachlich geeigneten Bade- bzw. Pflegepersonals nachgewiesen wird;
 - i) allenfalls angebotene Zusatztherapien den Voraussetzungen des § 1 Abs. 8 bis 10 entsprechen;
 - j) gegen die für den inneren Betrieb der Kuranstalt oder Kureinrichtung vorgesehene Anstaltsordnung (§ 33) keine Bedenken bestehen.
@@ -557,7 +557,7 @@ Folgende in diesem Gesetz geregelten Aufgaben der Gemeinde sind solche des eigen
 - d) Stellung eines Antrages auf Enteignung zugunsten einer Gemeinde (§ 36 Abs. 1).
 
 ## § 41
-<!-- {"label":"§ 41","id":"LBG40015612","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 41","id":"LBG40018157","since":"2016-07-01","amended_by":"LGBl. Nr. 55/2016"} -->
 
 **5. Abschnitt**
 **Schlußbestimmungen**
@@ -572,6 +572,7 @@ Folgende in diesem Gesetz geregelten Aufgaben der Gemeinde sind solche des eigen
 - 2. § 17 Abs. 3 lit. a, §§ 21, 22 Abs. 4, der Einleitungssatz des § 24, § 25 Abs. 1 erster Satz und § 27 treten mit 1. Jänner 2012 in Kraft.
 - 3. Die Kurordnungen für die bestehenden Kurorte gemäß § 29 können im Hinblick auf die Einhebung der Kurtaxe bereits vor dem 1. Jänner 2012 erlassen werden. Diese Verordnungen dürfen frühestens mit 1. Jänner 2012 in Kraft treten.
 (6) § 33 Abs. 3, § 36 Abs. 4, § 39 Abs. 9, § 40a sowie die Überschrift zu § 41 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 31 Abs. 6, § 31a Abs. 3 und § 32 Abs. 4.
+(7) § 2 Abs. 4, § 14 Abs. 2, § 17 Abs. 3 lit. d, § 17 Abs. 5 und 6, § 17a Abs. 1 und 2, § 18 Abs. 2 lit. h, § 21 Abs. 2, 3 und 6, § 27 und § 31 Abs. 4 lit. f und g in der Fassung des Gesetzes LGBl. Nr. 55/2016 treten mit 1. Juli 2016 in Kraft.
 
 ## § 42
 <!-- {"label":"§ 42","id":"LBG12004923","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
