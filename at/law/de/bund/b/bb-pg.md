@@ -178,12 +178,12 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 (2) Das Höchstausmaß des Ruhegenusses beträgt 83% der Ruhegenussberechnungsgrundlage.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40020569","since":"2001-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40205761","since":"2016-07-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Begünstigungen bei Erwerbsunfähigkeit**
 § 9. (1) Ist der Beamte ohne sein vorsätzliches Verschulden zu einem zumutbaren Erwerb unfähig geworden, so ist ihm aus Anlass der Versetzung in den Ruhestand zu seiner ruhegenussfähigen Gesamtdienstzeit der Zeitraum, der für die Erlangung des Höchstausmaßes des Ruhegenusses erforderlich ist, höchstens jedoch zehn Jahre, zuzurechnen.
 (2) Ist der Beamte wieder zu einem zumutbaren Erwerb fähig geworden und übt er ihn aus, so ruht auf die Dauer der Erwerbstätigkeit die durch die Maßnahme nach Abs. 1 bewirkte Erhöhung des Ruhegenusses. Das Ruhen endet mit dem Ablauf des Jahres, in dem der Beamte das 65. Lebensjahr vollendet.
-(3) Wird einem Beamten gemäß den Bestimmungen des Abs. 1 ein Zeitraum zugerechnet und erhält er infolge der Schädigung, für die die Zurechnung erfolgte, wiederkehrende Geldleistungen aus der gesetzlichen Unfallversicherung, nach dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, dem Heeresversorgungsgesetz, BGBl. Nr. 27/1964, oder nach gleichartigen landesgesetzlichen Vorschriften, so ruht die durch die Maßnahme nach Abs. 1 bewirkte Erhöhung des Ruhegenusses im Ausmaß dieser Geldleistungen.
+(3) Wird einem Beamten gemäß den Bestimmungen des Abs. 1 ein Zeitraum zugerechnet und erhält er infolge der Schädigung, für die die Zurechnung erfolgte, wiederkehrende Geldleistungen aus der gesetzlichen Unfallversicherung, nach dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, dem Heeresentschädigungsgesetz, BGBl. I Nr. 162/2015, oder nach gleichartigen landesgesetzlichen Vorschriften, so ruht die durch die Maßnahme nach Abs. 1 bewirkte Erhöhung des Ruhegenusses im Ausmaß dieser Geldleistungen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40031429","since":"2000-10-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -316,7 +316,7 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 (3) Wird ein Kind nachgeboren, so ist der Übergangsbeitrag auf den gebührenden Witwenversorgungsbezug, ansonsten auf die gebührende Abfertigung anzurechnen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40172015","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 16","id":"NOR40205762","since":"2016-07-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Anspruch auf Waisenversorgungsgenuss**
 § 16. (1) Dem Kind eines verstorbenen Beamten, das das 18. Lebensjahr noch nicht vollendet hat, gebührt ein monatlicher Waisenversorgungsgenuss, wenn der Beamte am Sterbetag Anspruch auf Ruhegenuss gehabt hat oder im Fall der mit Ablauf dieses Tages erfolgten Versetzung in den Ruhestand gehabt hätte. Ein Stiefkind hat nur dann Anspruch auf Waisenversorgungsgenuss, wenn es am Sterbetag des Beamten bei der Bemessung der Kinderzulage zu berücksichtigen gewesen ist.
@@ -343,7 +343,7 @@ des Familienlastenausgleichsgesetzes, BGBl. Nr. 376/1967, Anspruch auf Familienb
 - c) verheiratet ist und die Einkünfte des Ehegatten zur Bestreitung
 des angemessenen Lebensunterhaltes ausreichen.
 (11) Einkünfte im Sinne dieses Bundesgesetzes sind die im § 2 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, angeführten Einkünfte, soweit sie nicht steuerfrei sind. Als Einkünfte aus nichtselbstständiger Arbeit gelten jedoch auch
-- a) wiederkehrende Geldleistungen aus der gesetzlichen Unfall- und Krankenversicherung, nach dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152/1957, dem Heeresversorgungsgesetz, BGBl. Nr. 27/1964, dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, dem Kinderbetreuungsgeldgesetz, BGBl. I Nr. 103/2001, dem Bundesgesetz über die Gewährung von Überbrückungshilfen an ehemalige Bundesbedienstete, BGBl. Nr. 174/1963, und gleichartigen landesgesetzlichen Vorschriften,
+- a) wiederkehrende Geldleistungen aus der gesetzlichen Unfall- und Krankenversicherung, nach dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152/1957, dem Heeresentschädigungsgesetz, BGBl. I Nr. 162/2015, dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, dem Kinderbetreuungsgeldgesetz, BGBl. I Nr. 103/2001, dem Bundesgesetz über die Gewährung von Überbrückungshilfen an ehemalige Bundesbedienstete, BGBl. Nr. 174/1963, und gleichartigen landesgesetzlichen Vorschriften,
 - b) die Geldleistungen (abzüglich der Fahrtkostenvergütung) nach dem 2. Hauptstück sowie nach den §§ 45 Abs. 1 bis 4, 46 und 47 des Heeresgebührengesetzes 2001, BGBl. I Nr. 31, die Verpflegung, die Abfindung für die Verpflegung, der Familienunterhalt, die Wohnkostenbeihilfe und die Entschädigung bei Übungen nach dem Heeresgebührengesetz 2001,
 - c) die Geldleistungen nach § 4 des Bundesgesetzes über die Entsendung von Soldaten zur Hilfeleistung in das Ausland, BGBl. I Nr. 55/2001,
 - d) die Beihilfen nach dem Arbeitsmarktförderungsgesetz, BGBl. Nr. 31/1969, und
@@ -444,7 +444,7 @@ nicht übersteigen.
 (4) Eine Zulage nach den Abs. 2 oder 3 gebührt insoweit nicht, als der überlebende Ehegatte oder die Waise eine Kinderzulage oder eine gleichartige Zulage von einer anderen Stelle erhält.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40020595","since":"2000-10-01"} -->
+<!-- {"label":"§ 24","id":"NOR40205763","since":"2016-07-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Ergänzungszulage**
 § 24. (1) Einer Person, die Anspruch auf Ruhe- oder Versorgungsgenuss hat und deren monatliches Gesamteinkommen die Höhe des Mindestsatzes (Abs. 5) nicht erreicht, gebührt auf Antrag eine Ergänzungszulage in der Höhe des Unterschiedes zwischen dem monatlichen Gesamteinkommen und dem Mindestsatz. Das Erfordernis der Antragstellung entfällt, wenn die Voraussetzungen für den Anspruch auf Ergänzungszulage schon beim Anfall des Ruhe- oder Versorgungsgenusses erfüllt sind.
@@ -456,7 +456,7 @@ nicht übersteigen.
 (4) Für Zwecke der Ermittlung des monatlichen Gesamteinkommens gelten nicht als Einkünfte
 - a) Sonderzahlungen, die neben den Ruhe- oder Versorgungsbezügen gebühren,
 - b) Unterhaltsleistungen bis zur Hälfte des jeweils in Betracht kommenden Mindestsatzes,
-- c) Grund- und Elternrenten nach dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, und nach dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, ein Drittel der Beschädigten- und Witwenrenten sowie die Elternrenten einschließlich einer allfälligen Zusatzrente nach dem Heeresversorgungsgesetz, BGBl. Nr. 27/1964,
+- c) Grund- und Elternrenten nach dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, und nach dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, ein Drittel der Beschädigten- und Witwenrenten sowie die Elternrenten einschließlich einer allfälligen Zusatzrente nach dem Heeresentschädigungsgesetz, BGBl. I Nr. 162/2015,
 - d) Einkünfte eines Kindes des Anspruchsberechtigten, das bei der Berechnung des Mindestsatzes zu berücksichtigen ist, soweit sie den Betrag der für dieses Kind gebührenden Erhöhung des Mindestsatzes übersteigen.
 (5) Bei der Bemessung von Ergänzungszulagen nach diesem Bundesgesetz sind die für die Bundesbeamten jeweils geltenden Mindestsätze anzuwenden.
 (6) Einem Beamten, der Anspruch auf Ruhegenuss hat, gebührt die Ergänzungszulage nicht, wenn die Einkünfte (§ 16 Abs. 11 und 12) des Ehegatten den für den Beamten maßgebenden Mindestsatz übersteigen. Die Ergänzungszulage gebührt außerdem nicht, wenn der Beamte bei der Berechnung des Mindestsatzes beim Ehegatten zu berücksichtigen ist.
