@@ -28,16 +28,14 @@ language_status: "official"
 § 2. Die bisherigen sachlichen und örtlichen Zuständigkeiten des Landesgerichts für Zivilrechtssachen Wien, des Arbeits- und Sozialgerichts Wien, des Handelsgerichts Wien, des Landesgerichts für Strafsachen Wien und des Jugendgerichtshofs Wien für die in § 1 genannten Bezirksgerichtssprengel werden aufgehoben.
 
 ## Art. 11 § 1
-<!-- {"label":"Art. 11 § 1","id":"NOR40162548","since":"2014-07-01","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"Art. 11 § 1","id":"NOR40181857","since":"2016-07-01","amended_by":"BGBl. I Nr. 28/2016"} -->
 
 **Artikel XI**
 **Schluß- und Übergangsbestimmungen**
 **Inkrafttreten**
-§ 1. (1) Dieses Bundesgesetz tritt hinsichtlich
+§ 1. Dieses Bundesgesetz tritt hinsichtlich
 - 1. der Art. I bis IX am 1. März 1993 und
 - 2. des Art. X am 1. Jänner 1997 in Kraft.
-(2) Die durch das Bundesgesetz BGBl. I Nr. 81/2012 verfügte Aufhebung von Artikel X § 1 Z 1 tritt mit 1. Juli 2016 mit der Maßgabe in Kraft, dass das Landesgericht St. Pölten im Bereich der niederösterreichischen Gemeinden nach § 4 des Bezirksgerichts-Organisationsgesetzes für Wien, BGBl. Nr. 203/1985, lediglich für Verfahren zuständig bleibt, die vor dem 1. Juli 2016 beim Bezirksgericht Purkersdorf, beim Landesgericht St. Pölten oder bei der Staatsanwaltschaft St. Pölten eingelangt, anhängig gemacht oder behandelt worden sind.
-(3) Ist die Zuständigkeit des Landesgerichts St. Pölten nach Abs. 2 gegeben, bleibt sie auch im Fall der Fortsetzung, Fortführung, Wiederaufnahme, neuerlichen Durchführung oder Verfahrensergänzung, Neudurchführung oder Erneuerung eines Verfahrens sowie im Fall einer Nichtigkeitsklage, Nichtigerklärung oder einer Nichtigkeitsbeschwerde zur Wahrung des Gesetzes oder schließlich einer Wiedereinsetzung in den vorigen Stand sowie bei jeder sonstigen Form einer Verfahrensfortführung, -ergänzung oder -erneuerung erhalten.
 
 ## Art. 11 § 2
 <!-- {"label":"Art. 11 § 2","id":"NOR12014352","since":"1993-02-12"} -->
