@@ -373,7 +373,7 @@ der Verwendungsgruppe P 5 die Entlohnungsgruppe p 5.
 (4) Ergibt sich die Notwendigkeit, einen Vertragsbediensteten des Entlohnungsschemas II vorübergehend zu Arbeiten heranzuziehen, die von Vertragsbediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas II versehen werden, so gebührt ihm für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das er in der höheren Entlohnungsgruppe Anspruch hätte, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als einen Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40179065","since":"2015-02-12","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 15","id":"NOR40185702","since":"2016-07-01","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Überstellung und Vorbildungsausgleich**
 § 15. (1) Überstellung ist die Einreihung einer oder eines Vertragsbediensteten in eine andere Entlohnungsgruppe. Das Besoldungsdienstalter einer oder eines Vertragsbediensteten ändert sich anlässlich einer Überstellung nicht. Bei der Überstellung in eine akademische Entlohnungsgruppe sowie bei der erstmaligen Einreihung in eine Entlohnungsgruppe ist jedoch nach Maßgabe der folgenden Bestimmungen ein Vorbildungsausgleich beim Besoldungsdienstalter in Abzug zu bringen, wenn die oder der Vertragsbedienstete die Studien, die zur Erfüllung der mit einem solchen Arbeitsplatz verbundenen Aufgaben üblicherweise benötigt werden, nicht vor Beginn des Dienstverhältnisses abgeschlossen hat.
@@ -391,7 +391,7 @@ der Verwendungsgruppe P 5 die Entlohnungsgruppe p 5.
   - b) im Krankenpflegedienst die Entlohnungsgruppen k 1 und k 2,
   - c) bei den Vertragshochschullehrpersonen die Entlohnungsgruppe ph 3.
 (3) Anlässlich einer weiteren Überstellung ist derselbe Vorbildungsausgleich nicht mehrfach beim Besoldungsdienstalter in Abzug zu bringen.
-(4) Schließt die oder der Vertragsbedienstete das Studium gemäß Z 1.12 oder Z 1.12a der Anlage 1 zum BDG 1979 im aufrechten Dienstverhältnis ab und
+(4) Schließt die oder der Vertragsbedienstete das Studium gemäß Z 1.12 oder Z 1.12a der Anlage 1 zum BDG 1979 nach dem Zeitpunkt des erstmaligen Eintritts in ein Bundesdienstverhältnis ab und
 - 1. wird sie oder er anschließend von einer nicht akademischen Entlohnungsgruppe in eine akademische überstellt oder
 - 2. befindet sie oder er sich im Zeitpunkt des Abschlusses bereits in einer akademischen Entlohnungsgruppe,
 erfolgt ein Vorbildungsausgleich im Ausmaß von fünf Jahren im Master-Bereich und drei Jahren im Bachelor-Bereich. Schließt jedoch eine Vertragsbedienstete oder ein Vertragsbediensteter des Master-Bereichs gemäß Z 2 das Master-Studium gemäß Z 1.12 der Anlage 1 zum BDG 1979 ab oder schließt eine Vertragsbedienstete oder ein Vertragsbediensteter des Bachelor-Bereichs ein solches Studium ab und wird anschließend in den Master-Bereich überstellt, so beträgt der Vorbildungsausgleich nur zwei Jahre, wenn zuvor auch ein Bachelor-Studium nach Z 1.12a der Anlage 1 zum BDG 1979 abgeschlossen wurde. Dieser Vorbildungsausgleich reduziert sich auf nur ein Jahr, wenn das zuvor abgeschlossene Bachelor-Studium zumindest 240-ECTS-Anrechnungspunkte umfasst. In all diesen Fällen ist das Ausmaß des Vorbildungsausgleichs mit dem Besoldungsdienstalter im Zeitpunkt des Studienabschlusses begrenzt.
