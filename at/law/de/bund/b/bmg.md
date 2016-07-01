@@ -13,7 +13,7 @@ language_status: "official"
 # Bundesministeriengesetz 1986
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40161086","since":"2014-03-01","amended_by":"BGBl. I Nr. 11/2014"} -->
+<!-- {"label":"§ 1","id":"NOR40182023","since":"2016-07-01","amended_by":"BGBl. I Nr. 49/2016"} -->
 
 **Abschnitt I**
 **Zahl der Bundesministerien**
@@ -21,10 +21,10 @@ language_status: "official"
 - 1. das Bundeskanzleramt,
 - 2. das Bundesministerium für Europa, Integration und Äußeres,
 - 3. das Bundesministerium für Arbeit, Soziales und Konsumentenschutz,
-- 4. das Bundesministerium für Bildung und Frauen,
+- 4. das Bundesministerium für Bildung,
 - 5. das Bundesministerium für Familien und Jugend,
 - 6. das Bundesministerium für Finanzen,
-- 7. das Bundesministerium für Gesundheit,
+- 7. das Bundesministerium für Gesundheit und Frauen,
 - 8. das Bundesministerium für Inneres,
 - 9. das Bundesministerium für Justiz,
 - 10. das Bundesministerium für Landesverteidigung und Sport,
@@ -209,7 +209,7 @@ language_status: "official"
 (3) § 9 in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 tritt mit 1. Jänner 1995 in Kraft.
 
 ## § 17b
-<!-- {"label":"§ 17b","id":"NOR40161091","since":"2014-02-18","amended_by":"BGBl. I Nr. 11/2014"} -->
+<!-- {"label":"§ 17b","id":"NOR40182024","since":"2016-07-01","amended_by":"BGBl. I Nr. 49/2016"} -->
 
 § 17b. (1) § 1 Abs. 1, §§ 16 und 16a, § 17b Abs. 3 sowie im Teil 2 der Anlage zu § 2 der sechste und siebente Tatbestand in Z 1 und die Z 13 im Abschnitt A, die Anfügung der Tatbestände im Abschnitt B, die Z 9, die Ersetzung eines Begriffes in Z 17 und die Z 25 im Abschnitt C, die Überschrift, der Entfall der Z 6 und die Neubezeichnung der bisherigen Z 7 im Abschnitt F, Abschnitt H, die Neubezeichnungen der bisherigen Abschnitte H bis J, die Neubezeichnung des bisherigen Abschnittes K einschließlich der Überschrift und der Entfall der Z 3 bis 7 und Z 9 bis 12, die Neubezeichnung des bisherigen Abschnittes L einschließlich der Überschrift und der Z 2 dieses Abschnittes, die Neubezeichnung des bisherigen Abschnittes M, die Z 10 sowie die Neubezeichnung des bisherigen Abschnittes N einschließlich der Überschrift, der Anfügung in Z 2 und Z 3 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 treten mit 1. Jänner 1995 in Kraft.
 (2) Bescheide und Dienstgebererklärungen auf Grund des § 16 Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 können bereits ab seiner Kundmachung erlassen oder abgegeben werden, sie dürfen jedoch frühestens mit 1. Jänner 1995 in Kraft gesetzt werden.
@@ -287,6 +287,9 @@ language_status: "official"
   - c) der aus dem Bundesministerium für Unterricht, Kunst und Kultur in das Bundeskanzleramt sowie
   - d) der aus dem Bundesministerium für Wirtschaft, Familie und Jugend in das Bundesministerium für Familien und Jugend
 übernommenen Bediensteten anzuwenden.
+(27) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 49/2016 neu gefassten Bestimmungen und für den Übergang zur neuen Rechtslage gelten die §§ 16 und 17 sowie die folgenden Bestimmungen:
+- 1. § 1 Abs. 1 Z 4 und 7 sowie die Abschnitte D und G des Teiles 2 der Anlage zu § 2 in der Fassung des Bundesgesetzes BGBl. I Nr.49/2016 treten mit 1. Juli 2016 in Kraft.
+- 2. § 16 Z 6 ist bezüglich der aus dem Bundesministerium für Bildung und Frauen in das Bundesministerium für Gesundheit und Frauen übernommenen Bediensteten anzuwenden.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40161092","since":"2014-03-01","amended_by":"BGBl. I Nr. 11/2014"} -->
@@ -386,7 +389,7 @@ Auf Grund der nach diesem Bundesgesetz eintretenden Änderungen im Wirkungsberei
 Mit diesem Bundesgesetz wird die Richtlinie 2014/56/EU Richtlinie 2014/56/EU zur Änderung der Richtlinie 2006/43/EG über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, ABl. Nr. L 158 vom 27.05.2014 S. 196 umgesetzt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40181512","since":"2016-06-14","amended_by":"BGBl. I Nr. 43/2016"} -->
+<!-- {"label":"Anl. 1","id":"NOR40182025","since":"2016-07-01","amended_by":"BGBl. I Nr. 49/2016"} -->
 
 **Anlage zu § 2**
 **Teil 1**
@@ -447,7 +450,7 @@ Hinwirken auf die rechtzeitige und vollständige Umsetzung der Richtlinien der E
 Vertretung der Republik Österreich vor dem Gerichtshof der Europäischen Union.
 Allgemeine Angelegenheiten des Verwaltungsmanagements, insbesondere
   - a) allgemeine Angelegenheiten der Sicherung einer bürgernahen, wirtschaftlichen, sparsamen, wirkungsorientierten und zweckmäßigen Verwaltungsorganisation sowie eines solchen Verwaltungsmanagements, soweit diese nicht in den Wirkungsbereich des Bundesministeriums für Finanzen fallen;
-  - b) allgemeine Angelegenheiten der Verwaltungsreform und innovation und des ressortübergreifenden Wirkungscontrollings jeweils einschließlich der Koordinierung mit Ausnahme der Angelegenheiten der Rechtsbereinigung;
+  - b) allgemeine Angelegenheiten der Verwaltungsreform und -innovation und des ressortübergreifenden Wirkungscontrollings jeweils einschließlich der Koordinierung mit Ausnahme der Angelegenheiten der Rechtsbereinigung;
   - c) zentrale Koordination der Gleichstellung in der Wirkungsorientierung durch die Wirkungscontrollingstelle des Bundes;
   - d) allgemeine Angelegenheiten der Hilfsmittel der Verwaltung;
   - e) allgemeine Angelegenheiten des Formularwesens;
@@ -556,14 +559,12 @@ Beschwerden in Konsumentenangelegenheiten.
 Förderung von Verbrauchervertretungen, insbesondere zur Sicherstellung der Beratung, Information und Rechtsdurchsetzung.
 Evaluierung der Konsumentenpolitik, Verbraucherforschung, Verbraucherbildung, Verbraucherinformation.
 Angelegenheiten des Schutzes vor gefährlichen Produkten, soweit es sich nicht um gewerbe- oder wettbewerbsrechtliche Angelegenheiten handelt.
-**D. Bundesministerium für Bildung und Frauen**
+**D. Bundesministerium für Bildung**
 - 1. Schulwesen einschließlich Schulerhaltung, Schulerrichtung und Schulauflassung mit Ausnahme der Schulerhaltung, Schulerrichtung und Schulauflassung der land- und forstwirtschaftlichen Bundesschulen, Erziehungswesen in den Angelegenheiten der Schülerheime; Aus- und Weiterbildung sowie Dienstprüfung der Lehrer, soweit diese nicht schon durch Z 3 des Teiles 1 erfasst ist; Mitwirkung des Bundes in Angelegenheiten des Dienstrechts und der Erstellung der Stellenpläne für Landeslehrer, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft fällt; Kindergarten- und Hortwesen.
 - 2. Angelegenheiten der Pädagogischen Hochschulen.
 - 3. Angelegenheiten der Volksbildung.
 - 4. Angelegenheiten der schulischen Stiftungen und Fonds.
-- 5. Koordination in Angelegenheiten der Frauen- und Gleichstellungspolitik.
-- 6. Koordination in Angelegenheiten des Gender Mainstreaming.
-- 7. Angelegenheiten der Gleichstellung der Frauen auf dem Arbeitsmarkt; Angelegenheiten der Gleichbehandlungskommission, der Bundes-Gleichbehandlungskommission und der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen.
+(Anm.: Z 5 bis 7 aufgehoben durch BGBl. I Nr. 49/2016
 **E. Bundesministerium für Familien und Jugend**
 - 1. Allgemeine Angelegenheiten der Familienpolitik einschließlich der Koordination der Familienpolitik und der Familienförderung sowie Bevölkerungspolitik in Angelegenheiten der Familie und Jugend.
 - 2. Angelegenheiten des Familienpolitischen Beirates.
@@ -627,12 +628,12 @@ Sicherstellung und Bereitstellung von IT-Verfahren für die Planung, die Verteil
 Angelegenheiten des Rechnungswesens, der Verrechnung einschließlich der ERechnung, der Kosten- und Leistungsrechnung sowie des Zahlungsverkehrs des Bundes.
 - 10. Angelegenheiten der öffentlichen Verwaltung von Unternehmungen und der öffentlichen Aufsicht über diese einschließlich der Verwertung unter öffentlicher Verwaltung oder öffentlicher Aufsicht stehender Vermögenschaften.
 - 11. Verhandlungen über die Aufnahme von Anleihen bei der Internationalen Bank für Wiederaufbau und Entwicklung oder bei sonstigen Völkerrechtssubjekten. Verhandlungen über die Gewährung von Staatskrediten. Angelegenheiten internationaler Finanzinstitutionen und des Rates für die Zusammenarbeit auf dem Gebiet des Zollwesens sowie des Verkehrs mit diesen.
-**G. Bundesministerium für Gesundheit**
+**G. Bundesministerium für Gesundheit und Frauen**
 - 1. Angelegenheiten des Gesundheitswesens.
 Dazu gehören insbesondere auch:
 Allgemeine Gesundheitspolitik.
 Schutz vor Gefahren für den allgemeinen Gesundheitszustand der Bevölkerung einschließlich des überregionalen Gesundheitskrisenmanagements.
-Strukturpolitik und planung, Gesundheitssystementwicklung. Leistungsorientierte Finanzierung von Gesundheitsdienstleistungen, Informations- und Klassifikationssysteme im Gesundheitswesen, Gesundheitsberichterstattung, Qualität im Gesundheitswesen, Gesundheitsinformatik und Gesundheitstelematik.
+Strukturpolitik und -planung, Gesundheitssystementwicklung. Leistungsorientierte Finanzierung von Gesundheitsdienstleistungen, Informations- und Klassifikationssysteme im Gesundheitswesen, Gesundheitsberichterstattung, Qualität im Gesundheitswesen, Gesundheitsinformatik und Gesundheitstelematik.
 Angelegenheiten der Gesundheitspflege, Gesundheitserziehung und Gesundheitsberatung.
 Angelegenheiten des Mutter-Kind-Passes.
 Angelegenheiten der Gesundheitsvorsorge einschließlich der Gesundheitsvorsorge für die schulbesuchende Jugend.
@@ -669,7 +670,9 @@ Aus-, Fort- und Weiterbildung des Personals der öffentlichen Nahrungsmittelkont
 - 5. Allgemeine Angelegenheiten der Gentechnologie.
 - 6. Angelegenheiten der Krankenversicherung und der Unfallversicherung.
 Dazu gehören insbesondere auch die Legistik und die Aufsicht in diesen Angelegenheiten.
-(Anm.: Z 7 bis 13 aufgehoben durch BGBl. I Nr. 3/2009)
+- 7. Koordination in Angelegenheiten der Frauen- und Gleichstellungspolitik.
+- 8. Koordination in Angelegenheiten des Gender Mainstreaming.
+- 9. Angelegenheiten der Gleichstellung der Frauen auf dem Arbeitsmarkt; Angelegenheiten der Gleichbehandlungskommission, der Bundes-Gleichbehandlungskommission und der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen.
 **H. Bundesministerium für Inneres**
 - 1. Angelegenheiten des Sicherheitswesens, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
 Dazu gehören insbesondere auch:
@@ -851,7 +854,7 @@ Lenkungs- und Bewirtschaftungsmaßnahmen hinsichtlich Kohle, Erdöl und Erdgas.
 - 5. Angelegenheiten der Preisregelung, Preisüberwachung und Preistreiberei, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Gesundheit fallen.
 - 6. Wettbewerbsangelegenheiten.
 Dazu gehören insbesondere auch Angelegenheiten der staatlichen Beihilfen und der Wettbewerbskontrolle.
-(Anm.: Z 7 und 8 aufgehoben durch BGBl. I Nr. 16/2000)
+(Anm.: Z 7 bis 8 aufgehoben durch BGBl. I Nr. 16/2000)
 - 9. Angelegenheiten des Tourismus.
 (Anm.: Z 10 aufgehoben durch BGBl. I Nr. 16/2000)
 - 11. Angelegenheiten der beruflichen Vertretung der auf dem Gebiet des Handels, des Gewerbes und der Industrie selbständig Berufstätigen.
@@ -866,7 +869,7 @@ Verwaltung der Anteilsrechte des Bundes an den Unternehmungen im Sinne des Bunde
 - 15. Unbeschadet Art. 65 Abs. 1 B-VG Vertretung der Republik Österreich in den in den Z 14 genannten Angelegenheiten gegenüber ausländischen Staaten und anderen Völkerrechtssubjekten einschließlich zwischenstaatlicher Organisationen mit Ausnahme der Europäischen Union, des Europarates und der OECD sowie der Vereinten Nationen einschließlich UNCTAD und ECE.
 - 16. Angelegenheiten der österreichischen Vertretungsbehörde bei der WTO, wobei jedoch mit dieser im Wege des Bundesministeriums für Europa, Integration und Äußeres zu verkehren ist.
 - 17. Verkehr auch mit anderen österreichischen Vertretungsbehörden als der in Z 16 genannten im Ausland in Angelegenheiten der Z 14 im Wege des Bundesministeriums für Europa, Integration und Äußeres.
-(Anm.: Z 18 und 19 aufgehoben durch BGBl. I Nr. 17/2003)
+(Anm.: Z 18 bis 19 aufgehoben durch BGBl. I Nr. 17/2003)
 - 20. Angelegenheiten der wirtschaftlichen Landesverteidigung einschließlich der Koordination der wirtschaftlichen Landesverteidigung.
 - 21. Verwaltung aller Bauten und Liegenschaften des Bundes einschließlich der von Bundeseinrichtungen genutzten Liegenschaften, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
 Dazu gehören insbesondere auch:
