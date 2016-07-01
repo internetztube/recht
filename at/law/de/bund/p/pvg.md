@@ -244,7 +244,7 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
 (2) Im Falle des Abs. 1 lit. a und e ist § 10 anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40179117","since":"2015-12-29","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 13","id":"NOR40197168","since":"2016-07-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Zentralausschüsse**
 § 13. (1) Am Sitz der Zentralstellen sind folgende Zentralausschüsse einzurichten:
@@ -256,11 +256,11 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
   - b) die Beamtinnen oder Beamten des Allgemeinen Verwaltungsdienstes und des Exekutivdienstes sowie die Vertragsbediensteten der Planstellenbereiche Justizbehörden in den Ländern und Zentralleitung,
   - c) die Bediensteten des Exekutivdienstes der Justizanstalten,
   - d) die nicht dem Exekutivdienst zugeordneten Bediensteten des Planstellenbereiches Justizanstalten und die Beamtinnen oder Beamten der Bewährungshilfe,
-- 3. beim Bundesministerium für Bildung und Frauen vier, und zwar je einer für
+- 3. beim Bundesministerium für Bildung vier, und zwar je einer für
   - a) die Bundeslehrerinnen oder Bundeslehrer an allgemein bildenden Schulen und die Bundeserzieherinnen oder Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schülerinnen oder Schüler dieser Schulen bestimmt sind,
   - b) die Bundeslehrerinnen oder Bundeslehrer an berufsbildenden Schulen und Anstalten der Lehrerbildung und der Erzieherbildung und die Bundeserzieherinnen oder Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schülerinnen oder Schüler dieser Schulen bestimmt sind,
   - c) die Bundeslehrerinnen oder Hochschullehrpersonen an Pädagogischen Hochschulen gemäß § 1 Abs. 1 Hochschulgesetz 2005 sowie an Einrichtungen gemäß § 4 Hochschulgesetz 2005,
-  - d) die beim Bundesministerium für Bildung und Frauen und den nachgeordneten Dienststellen verwendeten Bundesbediensteten (ausgenommen die an Schulen und Schülerheimen verwendeten Bundeslehrerinnen oder Bundeslehrer und Bundeserzieherinnen oder Bundeserzieher und die an Pädagogischen Hochschulen und Einrichtungen gemäß § 4 des Hochschulgesetzes 2005 verwendeten Hochschullehrpersonen),
+  - d) die beim Bundesministerium für Bildung und den nachgeordneten Dienststellen verwendeten Bundesbediensteten (ausgenommen die an Schulen und Schülerheimen verwendeten Bundeslehrerinnen oder Bundeslehrer und Bundeserzieherinnen oder Bundeserzieher und die an Pädagogischen Hochschulen und Einrichtungen gemäß § 4 des Hochschulgesetzes 2005 verwendeten Hochschullehrpersonen),
 - 4. beim Bundesministerium für Wissenschaft, Forschung und Wirtschaft drei, und zwar je einer für
   - a) die Universitätslehrerinnen und Universitätslehrer der Ämter der Universitäten,
   - b) die Bediensteten im Bereich der Angelegenheiten der Wissenschaft und Forschung, an den zugehörigen nachgeordneten Dienststellen und an den wissenschaftlichen Anstalten, Bedienstete der Ämter der Universitäten mit Ausnahme der Universitätslehrerinnen und Universitätslehrer,
@@ -512,7 +512,7 @@ Als Inlandsreisen im Sinne des ersten Satzes gelten auch Reisen vom Inland zu vo
 (2) Anlässlich der erstmaligen Wahl der Personalvertretungen obliegt die Bestellung der Wahlausschüsse den Leiterinnen oder den Leitern der Dienststellen, bei denen diese Ausschüsse zu bilden sind. Bei der erstmaligen Zusammensetzung der Wahlausschüsse ist davon auszugehen, dass jede für den betreffenden Ausschuss wahlwerbende Gruppe mindestens eine Vertreterin oder einen Vertreter entsenden kann, und zwar auch dann, wenn dadurch die in den §§ 16 Abs. 2, 17 Abs. 1 und 18 Abs. 1 festgelegten Zahlen der Mitglieder der Wahlausschüsse überschritten werden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40164085","since":"2014-08-02","amended_by":"BGBl. I Nr. 58/2014"} -->
+<!-- {"label":"§ 35","id":"NOR40197171","since":"2016-07-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **ABSCHNITT II**
 **Sonderbestimmungen für Bundeslehrerinnen oder Bundeslehrer**
@@ -522,13 +522,13 @@ Als Inlandsreisen im Sinne des ersten Satzes gelten auch Reisen vom Inland zu vo
 - 2. für den nach ihrem Dienstort zuständigen Fachausschuss, wenn ein solcher für Bundeslehrerinnen oder Bundeslehrer an vergleichbaren Bundesschulen besteht.
 (3) Wenn der betreffende Rechtsträger zustimmt, können diese Bundeslehrerinnen oder Bundeslehrer oder Hochschullehrpersonen auch Vertrauenspersonen an der Schule oder der Einrichtung gemäß § 4 Hochschulgesetz 2005 wählen, der sie zur Dienstleistung zugeteilt sind. Für die Anzahl und die Aufgaben der Vertrauenspersonen gelten die Bestimmungen über den Dienststellenausschuss, für die Wahl der Vertrauenspersonen die Bestimmungen über den Dienststellenwahlausschuss.
 (4) Hat der Rechtsträger der Wahl von Vertrauenspersonen nicht zugestimmt und besteht daher kein Wahlausschuss nach Abs. 3, so obliegen die Aufgaben des Dienststellenwahlausschusses
-- 1. für die Hochschullehrpersonen an Einrichtungen gemäß § 4 Hochschulgesetz 2005 dem entsprechenden Zentralwahlausschuss beim Bundesministerium für Bildung und Frauen und
+- 1. für die Hochschullehrpersonen an Einrichtungen gemäß § 4 Hochschulgesetz 2005 dem entsprechenden Zentralwahlausschuss beim Bundesministerium für Bildung und
 - 2. für die Bundeslehrerinnen oder Bundeslehrer an Privatschulen dem zuständigen Fachwahlausschuss beim Landesschulrat.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40164086","since":"2014-08-02","amended_by":"BGBl. I Nr. 58/2014"} -->
+<!-- {"label":"§ 36","id":"NOR40197172","since":"2016-07-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
-§ 36. (1) Der Wirkungsbereich des Zentralausschusses beim Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft erstreckt sich hinsichtlich jener Bundeslehrerinnen oder Bundeslehrer an den diesem Bundesministerium unterstellten Schulen insoweit auf das Bundesministerium für Bildung und Frauen, als letzteres Bundesministerium für Angelegenheiten dieser Bundeslehrerinnen oder Bundeslehrer zuständig ist.
+§ 36. (1) Der Wirkungsbereich des Zentralausschusses beim Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft erstreckt sich hinsichtlich jener Bundeslehrerinnen oder Bundeslehrer an den diesem Bundesministerium unterstellten Schulen insoweit auf das Bundesministerium für Bildung, als letzteres Bundesministerium für Angelegenheiten dieser Bundeslehrerinnen oder Bundeslehrer zuständig ist.
 (2) § 9 Abs. 1 lit. h findet auf Lehrerinnen oder Lehrer keine Anwendung, wenn es sich um Mehrdienstleistungen handelt, zu deren Übernahme sie auf Grund dienstrechtlicher Vorschriften verpflichtet sind.
 
 ## § 37
