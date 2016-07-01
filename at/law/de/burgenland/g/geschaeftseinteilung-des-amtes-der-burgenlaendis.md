@@ -1,0 +1,37 @@
+---
+title: "Geschäftseinteilung des Amtes der Burgenländischen Landesregierung"
+short: "GESCHAEFTSEINTEILUNG-DES-AMTES-DER-BURGENLAENDIS"
+type: "landesrecht"
+first_published: "LGBl. Nr. 35/2016"
+source_id: "20001070"
+country: "at"
+level: "burgenland"
+language: "de"
+language_status: "official"
+---
+
+# Geschäftseinteilung des Amtes der Burgenländischen Landesregierung
+
+## § 1
+<!-- {"label":"§ 1","id":"LBG40017959","since":"2016-07-01"} -->
+
+**§ 1**
+Die Geschäftseinteilung des Amtes der Burgenländischen Landesregierung wird in der Anlage festgesetzt.
+
+## § 2
+<!-- {"label":"§ 2","id":"LBG40017960","since":"2016-07-01"} -->
+
+**§ 2**
+Die in dieser Verordnung verwendeten geschlechtsspezifischen Begriffe und Bezeichnungen schließen jeweils die männliche und weibliche Form gleichermaßen ein.
+
+## § 3
+<!-- {"label":"§ 3","id":"LBG40017961","since":"2016-07-01"} -->
+
+**§ 3**
+(1) Die Verordnung in der Fassung LGBl. Nr. 35/2016 tritt mit 1. Juli 2016 in Kraft.
+(2) Mit dem Inkrafttreten der Verordnung LGBl. Nr. 35/2016 tritt die Verordnung des Landeshauptmannes von Burgenland vom 20. November 2001, mit der eine Geschäftseinteilung für das Amt der Burgenländischen Landesregierung erlassen wird, LGBl. Nr. 30/2002, in der Fassung der Verordnung LGBl. Nr. 38/2014, außer Kraft.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"LBG40017978","since":"2016-07-01"} -->
+
+**Anlage**
