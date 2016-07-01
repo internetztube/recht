@@ -211,12 +211,6 @@ der Ehegatten, eingetragenen Partner oder Lebensgefährten sowie hiervon getrenn
 (2) Weiters hat der Arzt schriftliche Aufzeichnungen über das Vorliegen der Voraussetzungen für die medizinisch unterstützte Fortpflanzung, über die Ursache, das medizinische Verfahren und die Methode der Behandlung, deren Verlauf und Dauer sowie die nach dem Stand der medizinischen Wissenschaft und Erfahrung für die Schwangerschaft, die Geburt und die gesundheitliche Entwicklung des gewünschten Kindes wesentlichen Umstände zu führen.
 (3) Diese Aufzeichnungen und die Zustimmungen nach § 8 Abs. 1 sowie § 13 Abs. 1 sind von der Krankenanstalt, der Einrichtung oder vom Facharzt in der Ordinationsstätte 30 Jahre lang aufzubewahren. Nach Ablauf dieser Frist oder bei früherer Auflösung der Krankenanstalt oder Ordinationsstätte sind diese Unterlagen dem Landeshauptmann zu übermitteln; dieser hat sie auf Dauer aufzubewahren.
 
-## § 19
-<!-- {"label":"§ 19","id":"NOR12036066","since":"1992-07-01"} -->
-
-§ 19. (1) Die ärztlichen Leiter der Krankenanstalten, in denen medizinisch unterstützte Fortpflanzungen durchgeführt werden, und die Fachärzte, die in ihren Ordinationsstätten die Methode nach § 1 Abs. 2 Z 1 mit dem Samen des Ehegatten oder Lebensgefährten anwenden, haben jährlich spätestens zum 31. März des jeweils folgenden Kalenderjahrs dem Landeshauptmann über ihre diesbezüglichen Tätigkeiten und Erfahrungen im vorangegangenen Kalenderjahr zu berichten.
-(2) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat im Einvernehmen mit dem Bundesminister für Justiz durch Verordnung Inhalt und Form der Berichte unter Beachtung gesundheits- und rechtspolitischer Gesichtspunkte sowie des Datenschutzes näher festzulegen. Die Berichte haben insbesondere Angaben über die Art der angewandten Methoden, die Häufigkeit deren Anwendung, den Erfolg sowie über die Aufbewahrung und die Verwendung der Samen Dritter und entwicklungsfähiger Zellen zu enthalten.
-
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40168506","since":"2015-02-24","amended_by":"BGBl. I Nr. 35/2015"} -->
 
