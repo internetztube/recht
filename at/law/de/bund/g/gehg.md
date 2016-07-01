@@ -2212,7 +2212,7 @@ Wird die Nachtdienststunde an einer im § 10 Abs. 5 BLVG angeführten Lehranstal
 - 2. im Fall des Ausscheidens aus dem Dienststand oder Dienstverhältnis oder
 - 3. im Fall der Überstellung in eine andere Besoldungsgruppe
 gemäß Abs. 2 unter Zugrundelegung der besoldungsrechtlichen Stellung im Zeitpunkt der Antragstellung, des Ausscheidens oder der Überstellung zu vergüten.
-(19) Die Bundesministerin für Unterricht, Kunst und Kultur hat im Einvernehmen mit dem Bundeskanzler der Bundesregierung jährlich, erstmals im Jahr 2010, einen schriftlichen Bericht über die Inanspruchnahme des Zeitkontomodells und über die aufgrund von Freistellungen erforderlichen Neuaufnahmen vorzulegen.
+(19) Die Bundesministerin für Bildung hat im Einvernehmen mit dem Bundeskanzler der Bundesregierung jährlich, erstmals im Jahr 2010, einen schriftlichen Bericht über die Inanspruchnahme des Zeitkontomodells und über die aufgrund von Freistellungen erforderlichen Neuaufnahmen vorzulegen.
 
 ## § 61a
 <!-- {"label":"§ 61a","id":"NOR40178958","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
@@ -5360,7 +5360,7 @@ Werden unterschiedliche Zeiten zusammengezählt, sind zunächst die Zeiten mit d
 <!-- {"label":"§ 167","id":"NOR40189575","since":"2016-07-01","amended_by":"BGBl. I Nr. 119/2016"} -->
 
 **Dienstzulagen**
-§ 167. Beamten des Schulaufsichtsdienstes der Verwendungsgruppe S 2, die mit der Schulaufsicht für ein ganzes Bundesland betraut sind, ohne einem Landesschulinspektor unterstellt zu sein, gebührt eine für die Bemessung des Ruhegenusses anrechenbare Dienstzulage, deren Höhe vom Bundesminister für Unterricht, Kunst und Kultur nach Maßgabe ihres Aufgabenkreises festgesetzt wird. Diese Dienstzulage darf den Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Beamten und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), der dem Beamten gebühren würde, wenn er zum Beamten der Verwendungsgruppe S 1 ernannt worden wäre, nicht übersteigen.
+§ 167. Beamten des Schulaufsichtsdienstes der Verwendungsgruppe S 2, die mit der Schulaufsicht für ein ganzes Bundesland betraut sind, ohne einem Landesschulinspektor unterstellt zu sein, gebührt eine für die Bemessung des Ruhegenusses anrechenbare Dienstzulage, deren Höhe vom Bundesminister für Bildung nach Maßgabe ihres Aufgabenkreises festgesetzt wird. Diese Dienstzulage darf den Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Beamten und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), der dem Beamten gebühren würde, wenn er zum Beamten der Verwendungsgruppe S 1 ernannt worden wäre, nicht übersteigen.
 
 ## § 168
 <!-- {"label":"§ 168","id":"NOR12117458","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
