@@ -25,12 +25,12 @@ language_status: "official"
 - 5. Kapitalmarktsituation.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40175131","since":"2016-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40181919","since":"2016-07-01","amended_by":"BGBl. II Nr. 152/2016"} -->
 
 **Höchstzulässiger Rechnungszins**
 § 2. (1) Der Zinssatz für die Berechnung der versicherungstechnischen Rückstellungen nach dem 7. Hauptstück des VAG 2016 darf für Lebensversicherungsverträge höchstens 1,00% betragen. Für Verträge der prämienbegünstigten Zukunftsvorsorge gemäß den §§ 108g bis 108i des Einkommensteuergesetzes 1988 – EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 (PZV), darf dieser Zinssatz höchstens 1,00% betragen.
 (2) Der Zinssatz für die Berechnung der versicherungstechnischen Rückstellungen darf für Lebensversicherungsverträge, die auf ausländische Währung lauten, höchstens 60% des durchschnittlichen Zinssatzes der letzten zehn Jahre der Anleihen des Staates der betreffenden Währung betragen.
-(3) Für die Berechnung der versicherungstechnischen Rückstellungen gilt als neuer Vertrag, für den die Zinssätze nach Abs. 1 gelten, wenn die bei Vertragsabschluss vereinbarte Versicherungsdauer nachträglich verlängert wird, die neue Versicherungssumme mehr als das Doppelte der Versicherungssumme bei Vertragsabschluss beträgt oder wenn die neue Prämie mehr als das Doppelte der Prämie bei Vertragsabschluss beträgt.
+(3) Die Zinssätze gemäß Abs. 1 gelten jedenfalls auch für die nachträglich vereinbarten Verlängerungen der Versicherungsdauer oder Erhöhungen der Prämie, sofern die Prämie um mehr als 25% der Prämie bei Vertragsabschluss erhöht wird und diese Erhöhung nicht schon bei Vertragsschluss vereinbart worden ist.
 (4) Im Fall der nachträglichen Aufnahme einer Rentenoption in bestehende Verträge gelten für den Zeitraum der Verrentung die Zinssätze gemäß Abs. 1.
 (5) Für Neuzugänge bei bestehenden Gruppenversicherungsverträgen gelten die Zinssätze gemäß Abs. 1.
 (6) Die Abs. 1 bis 5 gelten nicht für
