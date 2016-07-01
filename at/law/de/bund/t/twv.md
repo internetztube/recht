@@ -49,7 +49,7 @@ der Landeshauptmann (§ 24 LMSVG).
 - 4. bei Wasser aus Tankfahrzeugen an der Entnahmestelle am Tankfahrzeug.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40172722","since":"2015-08-01","amended_by":"BGBl. II Nr. 208/2015"} -->
+<!-- {"label":"§ 5","id":"NOR40172728","since":"2016-07-01","amended_by":"BGBl. II Nr. 208/2015"} -->
 
 **Eigenkontrolle**
 § 5. Der Betreiber einer Wasserversorgungsanlage hat
@@ -71,10 +71,7 @@ Andere als die in Anhang III Z 1 genannten Verfahren dürfen angewendet werden, 
 - – im Falle einer Wasserversorgungsanlage, die ≤ 10 m3 Wasser pro Tag (siehe Anhang II Teil B Anmerkung 1) liefert, an der Stelle oder an den Stellen entnehmen zu lassen, die eine Beurteilung der Qualität des Wassers an den in § 4 genannten Stellen ermöglichen. Werden Desinfektionsverfahren angewandt, sind zur Überprüfung der Wirksamkeit einer Desinfektionsmaßnahme über die in Anhang II Teil B festgelegte Mindestprobenzahl hinaus, weitere Proben entnehmen zu lassen.
 - – im Falle einer Wasserversorgungsanlage, die 10 m3 Wasser pro Tag (siehe Anhang II Teil B Anmerkung 2) liefert, für die Untersuchungen gemäß Z 2 zumindest an den von der zuständigen Behörde gemäß § 7 Z 1 festgelegten Probenahmestellen entnehmen zu lassen;
 Sind aus Gründen der Sicherung der einwandfreien Beschaffenheit des Wassers an weiteren Stellen oder zusätzliche Probenahmen erforderlich, oder besteht Grund zur Annahme, dass Stoffe oder Mikroorganismen, für die keine Parameterwerte festgesetzt wurden, in einer Menge oder Anzahl vorhanden sind, die eine potentielle Gefährdung der menschlichen Gesundheit darstellen, sind entsprechende zusätzliche Proben entnehmen zu lassen oder zusätzliche Untersuchungen durchführen zu lassen;
-- 4. Befunde und Gutachten über die gemäß Anhang II durchgeführten Untersuchungen
-- - unverzüglich an die zuständige Behörde weiterzuleiten und
-- - fünf Jahre lang zur Kontrolle aufzubewahren, ausgenommen die Befunde und Gutachten der Vollanalyse, die zehn Jahre aufzubewahren sind;
-Befund und Gutachten sind fünf Jahre lang zur Kontrolle aufzubewahren, ausgenommen die Befunde und Gutachten der Vollanalyse, die zehn Jahre aufzubewahren sind. Das Ergebnis des einmalig zu ermittelnden Indikatorparameters für die Radioaktivität ist bis zu einer neuerlichen Untersuchung zu dokumentieren;
+- 4. sicherzustellen, dass die Ergebnisse aus Befund und Gutachten über die gemäß Anhang II durchgeführten Untersuchungen, nachdem er davon Kenntnis erlangt hat, unverzüglich in das von der zuständigen Behörde dafür zur Verfügung gestellte Datensystem durch die gemäß Z 2 beauftragte Untersuchungsstelle elektronisch übermittelt werden. Befund und Gutachten sind fünf Jahre lang zur Kontrolle aufzubewahren, ausgenommen die Befunde und Gutachten der Vollanalyse, die zehn Jahre aufzubewahren sind. Das Ergebnis des einmalig zu ermittelnden Indikatorparameters für die Radioaktivität ist bis zu einer neuerlichen Untersuchung zu dokumentieren;
 - 5. soweit bei Untersuchungen gemäß den Z 2 und 3 die Nichteinhaltung der mikrobiologischen oder chemischen Anforderungen gemäß Anhang I Teil A und B festgestellt wurde, unverzüglich
 - – Maßnahmen zur Wiederherstellung der einwandfreien Qualität Des abgegebenen Wassers zu ergreifen, um spätestens innerhalb von 30 Tagen den Parameterwerten zu entsprechen;
 - – die Abnehmer über den (die) betreffenden Parameter sowie den
