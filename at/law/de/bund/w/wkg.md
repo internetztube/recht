@@ -837,18 +837,18 @@ Hiezu gehören insbesondere:
 (9) Die Wiederwahl in ein- und dieselbe Funktion als Einzelorgan, ausgenommen die eines Obmann-Stellvertreters eines Fachverbandes und einer Fachgruppe, ist nur zulässig, wenn die betreffende Funktion bis zum Stichtag gemäß § 85 Abs. 6 insgesamt nicht länger als 180 Monate ausgeübt wurde.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40078088","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
+<!-- {"label":"§ 74","id":"NOR40182098","since":"2016-07-01","amended_by":"BGBl. I Nr. 50/2016"} -->
 
 **Wahlordnung**
 § 74. (1) Die näheren Vorschriften über die Ausübung des Wahlrechtes sowie über die Vorbereitung und Durchführung von Wahlen und Besetzungen werden durch die Wahlordnung getroffen. Die Wahlordnung ist vom Wirtschaftsparlament der Bundeskammer zu beschließen.
-(2) Im Falle der Durchführung der Wahl auf elektronischem Weg hat die Wahlordnung die näheren Bestimmungen festzulegen. Dabei ist sicherzustellen, dass die Einhaltung der Bestimmungen des § 73 Abs. 1 erster Satz sowie des Datenschutzgesetzes 2000 – DSG 2000, BGBl. I Nr. 165/1999, gewährleistet ist. Das zum Einsatz kommende System muss den Sicherheitsanforderungen sicherer elektronischer Signaturen gemäß dem Signaturgesetz, BGBl. I Nr. 190/1999, entsprechen und gewährleisten, dass die Aufgaben der Hauptwahlkommission und der Wahlkommissionen auch bei der elektronischen Wahl erfüllt werden können.
+(2) Im Falle der Durchführung der Wahl auf elektronischem Weg hat die Wahlordnung die näheren Bestimmungen festzulegen. Dabei ist sicherzustellen, dass die Einhaltung der Bestimmungen des § 73 Abs. 1 erster Satz sowie des Datenschutzgesetzes 2000 – DSG 2000, BGBl. I Nr. 165/1999, gewährleistet ist. Das zum Einsatz kommende System muss den Sicherheitsanforderungen qualifizierter elektronischer Signaturen gemäß der Verordnung (EU) Nr. 910/2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, ABl. Nr. L 257 vom 28.08.2014 S. 73, in der Fassung der Berichtigung ABl. Nr. L 257 vom 29.01.2015 S. 19, entsprechen und gewährleisten, dass die Aufgaben der Hauptwahlkommission und der Wahlkommissionen auch bei der elektronischen Wahl erfüllt werden können.
 (3) Durch das bei einer elektronischen Wahl eingesetzte System ist insbesondere Folgendes sicherzustellen:
 - a) Die Wahrung des Wahlgeheimnisses durch Methoden die gewährleisten, dass die ausgefüllten Stimmzettel anonymisiert und nicht rückverfolgbar bei den Wahlkommissionen zur Auszählung gelangen. Es darf zu keinem Zeitpunkt durch die Wahlkommission oder durch Dritte eine Zusammenführung der Identität des Wählers mit seinem Wahlverhalten möglich sein;
 - b) die Verifikation der Identität des Stimmberechtigten im Rahmen des Wahlvorganges vor der Übermittlung des Stimmzettels, damit die Stimmabgabe durch Nichtberechtigte und die Abgabe mehrerer Stimmen durch eine Person ausgeschlossen ist. Es dürfen nur jene personenbezogenen Daten verwendet werden, die zur Durchführung der Wahl notwendig sind;
 - c) die Unverfälschtheit des ausgefüllten Stimmzettels durch den Einsatz sicherer elektronischer Signaturen und die Geheimhaltung der Wahldaten während der Übertragung zur Wahlkommission durch Verschlüsselung dieser Daten zur Sicherstellung des Wahlgeheimnisses;
 - d) die Berücksichtigung des Übereilungsschutzes für den Wähler wie bei der herkömmlichen Stimmabgabe und
 - e) die Erfüllung der gemäß § 92 Abs. 3 an Wahlzellen gestellten Anforderungen durch die aufgestellten technischen Komponenten zur Abgabe der Stimme und die Verpflichtung der Wahlberechtigten durch die Wahlordnung zum unbeobachteten und unbeeinflussten Ausfüllen der Wahlformulare.
-(4) Die Erfüllung der Sicherheitsanforderungen gemäß Abs. 2 und 3 muss von einer Bestätigungsstelle gemäß § 19 Signaturgesetz, BGBl. I Nr. 190/1999, bescheinigt sein.
+(4) Die Erfüllung der Sicherheitsanforderungen gemäß Abs. 2 und 3 muss von einer Bestätigungsstelle gemäß § 7 des Signatur- und Vertrauensdienstegesetzes – SVG, BGBl. I Nr. 50/2016, bescheinigt sein.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR40078089","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
@@ -881,7 +881,7 @@ Hiezu gehören insbesondere:
 (3) Über die interne Aufteilung der Kosten der Wahl hat das Erweiterte Präsidium der jeweiligen Kammer zu entscheiden.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40135124","since":"2012-01-11","amended_by":"BGBl. I Nr. 3/2012"} -->
+<!-- {"label":"§ 78","id":"NOR40182099","since":"2016-07-01","amended_by":"BGBl. I Nr. 50/2016"} -->
 
 **2. Abschnitt**
 **Wahlbehörden, Zustellungsbevollmächtigter**
@@ -905,7 +905,7 @@ Hiezu gehören insbesondere:
 - 13. die Suspendierung und Abberufung von Funktionären gemäß der §§ 52 und 53 und
 - 14. die Abberufung von Mitgliedern und Ersatzmitgliedern der Wahlkommissionen und Zweigwahlkommissionen.
 (5) Die Hauptwahlkommission hat festzulegen, bis zu welchem Zeitpunkt am letzten Tag einer Frist Wahl- und Besetzungsvorschläge und sonstige Anbringen bei ihr eingelangt sein müssen.
-(6) Die Hauptwahlkommission hat eine elektronisch geführte Wahl unter Beiziehung einer Bestätigungsstelle gemäß § 19 Signaturgesetz, BGBl. I Nr. 190/1999, abzubrechen, wenn die Funktionsfähigkeit des verwendeten Systems nicht mehr gegeben ist.
+(6) Die Hauptwahlkommission hat eine elektronisch geführte Wahl unter Beiziehung einer Bestätigungsstelle gemäß § 7 des Signatur- und Vertrauensdienstegesetzes – SVG, BGBl. I Nr. 50/2016, abzubrechen, wenn die Funktionsfähigkeit des verwendeten Systems nicht mehr gegeben ist.
 (7) Nach einem Abbruch der Wahl gemäß Abs. 6 ist diese innerhalb von 60 Tagen zu wiederholen. Die Hauptwahlkommission hat die entsprechende Kundmachung zu erlassen. Die näheren Bestimmungen hat die Wahlordnung zu treffen.
 (8) Ist kein Mitglied oder Ersatzmitglied einer Wahlkommission zur Leitung der in § 79 Abs. 4 genannten Wahlen verfügbar, so ist diese von einem Mitglied oder Ersatzmitglied der Hauptwahlkommission vorzunehmen.
 
