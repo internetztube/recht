@@ -12,6 +12,55 @@ language_status: "official"
 
 # Heeresentschädigungsgesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR40190437","since":"2016-07-01","amended_by":"BGBl. I Nr. 18/2017"} -->
+
+**Abschnitt I**
+**Entschädigungsberechtigte Personen und Gegenstand der Entschädigung**
+§ 1. (1) Entschädigungsberechtigte Personen sind Soldaten, die infolge des Präsenz- oder Ausbildungsdienstes, einschließlich einer beruflichen Bildung im freiwillig verlängerten Grundwehrdienst oder im Wehrdienst als Zeitsoldat eine Gesundheitsschädigung erlitten haben. Für die Anerkennung von Gesundheitsschädigungen sind die Kriterien über Arbeitsunfälle und Berufskrankheiten nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, sinngemäß heranzuziehen. Die Gesundheitsschädigung ist als Dienstbeschädigung unter Bedachtnahme auf Abs. 7 nach den für die gesetzliche Unfallversicherung nach dem ASVG geltenden Bestimmungen zu entschädigen.
+(2) Das gleiche gilt für eine Gesundheitsschädigung, die ein Wehrpflichtiger bei folgenden Tätigkeiten erlitten hat:
+- 1. bei der Meldung oder Stellung,
+- 2. bei der Teilnahme an Inspektionen und Instruktionen (§ 33a des Wehrgesetzes, BGBl. Nr. 181/1955, in der Fassung des Bundesgesetzes BGBl. Nr. 89/1974),
+- 3. bei der Verwahrung von Bekleidungs- und Ausrüstungsgegenständen,
+- 4. bei Tätigkeiten im Milizstand als Organ des Bundes in Vollziehung militärischer Angelegenheiten,
+- 5. bei beaufsichtigten Tätigkeiten im Einsatz gemäß § 2 Abs. 1 des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146/2001, während befohlener dienstlicher Erholungszeiten, die zur Erhaltung oder Wiederherstellung der Einsatzfähigkeit vorgesehen sind,
+- 6. bei der militärmedizinischen Untersuchung in einer militärmedizinischen Untersuchungsstelle im Zusammenhang mit einem Auslandseinsatz,
+- 7. bei einer Eignungsprüfung zum Zwecke der Personalauswahl.
+Das gleiche gilt auch für eine Gesundheitsschädigung, die eine Frau im Ausbildungsdienst bei einer Tätigkeit gemäß Z 5 erlitten hat.
+(3) Eine Gesundheitsschädigung, die ein Wehrpflichtiger oder eine Frau im Ausbildungsdienst auf einem der folgenden Wege erlitten hat, ist ebenfalls als Dienstbeschädigung zu entschädigen:
+- 1. auf dem Weg zum Antritt des Präsenz- oder Ausbildungsdienstes oder auf dem Heimweg nach dem Ausscheiden aus dem Präsenz- oder Ausbildungsdienst,
+- 2. auf dem Weg zur oder von der Meldung oder Stellung,
+- 3. auf dem Weg zur Teilnahme an Inspektionen oder Instruktionen oder auf dem Heimweg,
+- 4. im Falle der Übergabe von Bekleidungs- und Ausrüstungsgegenständen auf dem Weg zur militärischen Dienststelle oder auf dem Heimweg,
+- 5. im Falle einer Dienstfreistellung auf dem Weg vom Ort der militärischen Dienstleistung zum Ort des bewilligten Aufenthaltes oder auf dem Rückweg,
+- 6. im Falle eines Ausganges auf dem Hin- oder Rückweg zwischen der Wohnung und dem Ort der militärischen Dienstleistung,
+- 7. auf dem mit der unbaren Überweisung von Bezügen nach dem Heeresgebührengesetz 2001 (HGG 2001), BGBl. I Nr. 31, zusammenhängenden Weg zwischen der Wohnung, dem Ort der militärischen Dienstleistung oder im Falle einer beruflichen Bildung dem Ausbildungsort und einem Geldinstitut zum Zweck der Behebung von Bezügen und anschließend auf dem Weg zurück zur Wohnung, dem Ort der militärischen Dienstleistung oder dem Ausbildungsort,
+- 8. im Falle einer beruflichen Bildung im freiwillig verlängerten Grundwehrdienst oder im Wehrdienst als Zeitsoldat auf dem Hin- oder Rückweg zwischen dem Ausbildungsort und dem Ort der militärischen Dienstleistung oder der Wohnung oder des bewilligten Aufenthaltes,
+- 9. im Falle des Vorliegens eines krankenversicherungsrechtlichen Schutzes nach dem ASVG im Wehrdienst als Zeitsoldat
+  - a) auf einem Weg vom Ort der militärischen Dienstleistung oder Ausbildungsort oder von der Wohnung zu einer Untersuchungs- oder Behandlungsstelle (wie freiberuflich tätiger Arzt, Ambulatorium, Krankenanstalt) zur Inanspruchnahme ärztlicher Hilfe (§ 135 ASVG), Zahnbehandlung (§ 153 ASVG) oder der Durchführung einer Vorsorge(Gesunden)untersuchung (§ 132b ASVG) und anschließend auf dem Weg zurück zum Ort der militärischen Dienstleistung oder Ausbildungsort oder zur Wohnung, sofern der Arztbesuch der militärischen Dienststelle vorher bekanntgegeben wurde,
+  - b) auf dem Weg vom Ort der militärischen Dienstleistung oder Ausbildungsort oder von der Wohnung zu einer Untersuchungsstelle, wenn sich der Versicherte der Untersuchung auf Grund einer gesetzlichen Vorschrift oder einer Anordnung des Versicherungsträgers oder des Leiters der militärischen Dienststelle unterziehen muss und anschließend auf dem Weg zurück zum Ort der militärischen Dienstleistung oder Ausbildungsort oder zur Wohnung,
+- 10. auf dem Weg zu einer Tätigkeit im Milizstand als Organ des Bundes in Vollziehung militärischer Angelegenheiten oder auf dem Heimweg,
+- 11. im Falle eines Einsatzes gemäß § 2 Abs. 1 WG 2001 auf dem Weg vom Ort der militärischen Dienstleistung zu beaufsichtigten Tätigkeiten während befohlener dienstlicher Erholungszeiten oder auf dem Rückweg,
+- 12. auf einem Weg gemäß Z 1 bis 11, 13 bis 15 sowie § 1 Abs. 4 und 5 im Rahmen einer Fahrgemeinschaft,
+- 13. auf dem Heimweg von der militärmedizinischen Untersuchung im Zusammenhang mit einem Auslandseinsatz zur Wohnung oder Arbeitsstätte,
+- 14. auf dem Weg von der Wohnung zum Ort der militärischen Dienstleistung oder zum Ausbildungsort oder auf dem Heimweg mit dem Zweck, ein Kind zu einer Kinderbetreuungseinrichtung, zur Tagesbetreuung, in fremde Obhut oder zu einer Schule zu bringen oder von dort abzuholen, sofern dem Wehrpflichtigen oder der Frau im Ausbildungsdienst für das Kind eine Aufsichtspflicht zukommt,
+- 15. auf dem Weg zu einer Eignungsprüfung zum Zwecke der Personalauswahl oder auf dem Heimweg.
+(4) Eine Gesundheitsschädigung, die eine Frau infolge von Miliztätigkeiten gemäß § 39 WG 2001 erlitten hat, ist als Dienstbeschädigung zu entschädigen. Die auf Miliztätigkeiten von Wehrpflichtigen bezüglichen Bestimmungen dieses Bundesgesetzes sind anzuwenden.
+(5) Eine Gesundheitsschädigung, die eine Frau auf dem Weg zu oder von oder bei der Eignungsprüfung gemäß § 37 WG 2001 erleidet, ist als Dienstbeschädigung zu entschädigen.
+(6) Hat das schädigende Ereignis den Tod verursacht, so sind die Hinterbliebenen entschädigungsberechtigt. Die Angehörigen der Verschollenen stehen den Hinterbliebenen gleich.
+(7) Über die Leistungen nach diesem Bundesgesetz hinausgehende Ansprüche auf Grund anderer Rechtsvorschriften bleiben unberührt. Vom dritten Teil des ASVG kommen die Geldleistungen mit der Maßgabe zur Anwendung, dass ein Anspruch auf Integritätsabgeltung (§ 213a ASVG), auf Abfindung von Versehrtenrenten (§ 184 ASVG) und auf Familien- oder Taggeld (§ 195 ASVG) nicht besteht. Ein Ruhen der Versehrtenrente bei Anstaltspflege findet nicht statt. Ein Anspruch auf Versehrtenrente fällt abweichend von § 204 ASVG frühestens mit Beginn des Kalendermonats nach dem Eintritt der Schädigung an, sofern der Antrag innerhalb von zwei Jahren nach deren Eintritt gestellt wurde, sonst mit Beginn des Kalendermonats nach der Antragstellung. Die Bestimmung des § 210 Abs. 1 und 2 ASVG über Gesamtrenten kommt nur für Heeresschädigungen zur Anwendung. Bei der Anwendung des § 210 Abs. 3 ASVG (Stützungen) sind auch Arbeitsunfälle und Berufskrankheiten nach dem ASVG zu berücksichtigen.
+(8) Die Heilbehandlung nach Heeresschädigungen hat bei Bestehen einer Krankenversicherung im Bereich der gesetzlichen Krankenversicherung zu erfolgen, sofern kein Anspruch nach dem HGG 2001 besteht und nicht Unfallheilbehandlung, Rehabilitation und Kur durch die Allgemeine Unfallversicherungsanstalt erfolgt. Für die Träger der Krankenversicherung ist ab der 27. Woche der Anstaltspflege wie bisher ein Kostenersatzanspruch gegen den Bund im Sinne des § 13 des Heeresversorgungsgesetzes (HVG), BGBl. Nr. 27/1964, in Verbindung mit § 8 Abs. 1 HVG gegeben.
+(9) Soweit in diesem Bundesgesetz nicht anders angeordnet, sind die für die gesetzliche Unfallversicherung geltenden Bestimmungen des ASVG sinngemäß anzuwenden. Dies gilt nicht für Beitragsbestimmungen. Für den Regress der Allgemeinen Unfallversicherungsanstalt gilt § 94 HVG sinngemäß.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40190438","since":"2016-07-01","amended_by":"BGBl. I Nr. 18/2017"} -->
+
+**Entscheidungsträger und Anmeldungsverfahren**
+§ 2. (1) Über die Erbringung der Entschädigungsleistungen entscheidet die Allgemeine Unfallversicherungsanstalt im übertragenen Wirkungsbereich nach den Weisungen des Bundesministers für Arbeit, Soziales und Konsumentenschutz.
+(2) Die auf dieses Bundesgesetz gestützten Entschädigungsansprüche sind vom Entschädigungswerber oder seinem gesetzlichen Vertreter durch Anmeldung bei der Allgemeinen Unfallversicherungsanstalt geltend zu machen. Dieser Vorschrift wird auch durch eine Anmeldung bei einer nicht zuständigen Behörde, einem Sozialversicherungsträger, einem Gemeindeamt oder einer militärischen Dienststelle sowie durch Aufnahme einer Niederschrift gemäß Abs. 4 entsprochen; diese Anmeldungen und Niederschriften sind unverzüglich an die Allgemeine Unfallversicherungsanstalt weiterzuleiten und gelten als ursprünglich richtig eingebracht.
+(3) Gesundheitsschädigungen von Wehrpflichtigen, die den Präsenzdienst leisten, oder von Frauen im Ausbildungsdienst sind vom zuständigen Militärkommando (§ 13 WG 2001) unverzüglich der Allgemeinen Unfallversicherungsanstalt anzuzeigen, wenn die von einem Militärarzt festgestellten Gesundheitsschädigungen zumindest mit Wahrscheinlichkeit mit der Leistung des Präsenzdienstes oder des Ausbildungsdienstes in ursächlichem Zusammenhang stehen.
+(4) Die zur Durchführung der ärztlichen Untersuchung der Soldaten, die aus dem Präsenz- oder Ausbildungsdienst entlassen werden, berufenen militärischen Dienststellen sind verpflichtet, die Soldaten bei der Entlassungsuntersuchung über die ihnen bei Vorliegen einer Dienstbeschädigung zustehenden Entschädigungsansprüche zu belehren. Werden vom Soldaten auf Grund der Belehrung Entschädigungsansprüche geltend gemacht, so ist hierüber eine Niederschrift aufzunehmen, wenn vom Militärarzt eine Gesundheitsschädigung festgestellt wurde, die zumindest mit Wahrscheinlichkeit auf die Leistung des Präsenz- oder Ausbildungsdienstes ursächlich zurückzuführen ist.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40178391","since":"2016-07-01"} -->
 
@@ -292,6 +341,12 @@ Für diese Leistungen gelten ab 1. Juli 2016 die Bestimmungen über die Geldleis
 
 § 43. (1) Für Personen, die für Juni 2016 eine oder mehrere wiederkehrende Geldleistungen beziehen und bei denen der Leistungsanspruch am 30. Juni 2016 auch für die Zeit nach diesem Datum aufrecht ist, ist vom Bundesamt für Soziales und Behindertenwesen ein Vorschuss auf die Geldleistungen zu leisten. Dieser Vorschuss gebührt anstelle der wiederkehrenden Geldleistungen für den Kalendermonat, in dem der Anspruch auf sie erlischt. Die Vorschusszahlung ist in der Höhe der für Juni 2016 gebührenden wiederkehrenden Geldleistungen spätestens am 1. Juli 2016 zu leisten. Ein Ruhen der Pflege- und Blindenzulage im Juni 2016 ist nicht zu berücksichtigen.
 (2) Erfolgt die Übergabe der Leistungsauszahlung vom Bundesamt für Soziales und Behindertenwesen an die Allgemeine Unfallversicherungsanstalt nach dem 1. Juli 2016, sind die Grundsätze des Abs. 1 sinngemäß anzuwenden.
+
+## § 43a
+<!-- {"label":"§ 43a","id":"NOR40190441","since":"2016-07-01","amended_by":"BGBl. I Nr. 18/2017"} -->
+
+§ 43a. (1) Personen, für die ein Schwerbeschädigter zum 30. Juni 2016 einen Familienzuschlag gemäß § 26 Abs. 2 Z 1 oder 2 HVG bezog, haben nach dem Tod des Schwerbeschädigten, der nicht mit der Dienstbeschädigung im Zusammenhang steht, unter den gesetzlich normierten Voraussetzungen Anspruch auf Witwen(Witwer)rente nach dem ASVG. Die Witwen(Witwer)rente gebührt anstelle der Witwen(Witwer)beihilfe nach dem ASVG. Eine bereits geleistete Witwen(Witwer)beihilfe ist auf die Witwen(Witwer)rente anzurechnen.
+(2) Waisen, für die ein Schwerbeschädigter zum 30. Juni 2016 einen Familienzuschlag gemäß § 26 Abs. 2 Z 3 oder 4 HVG bezog, haben nach dem Tod des Schwerbeschädigten, der nicht mit der Dienstbeschädigung im Zusammenhang steht, unter den gesetzlich normierten Voraussetzungen Anspruch auf Waisenrente nach dem ASVG.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40178432","since":"2016-07-01"} -->
