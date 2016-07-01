@@ -228,7 +228,7 @@ language_status: "official"
 (5) Dem Aufsichtsrat der RTR-GmbH haben je ein fachkundiger Vertreter des Bundeskanzleramtes und des Bundesministeriums für Verkehr, Innovation und Technologie sowie je ein vom Bundeskanzler und ein vom Bundesminister für Verkehr, Innovation und Technologie bestelltes weiteres Mitglied anzugehören. Ferner gehören jeweils ein von der Vollversammlung der KommAustria und ein von der Telekom-Control-Kommission bestimmtes Mitglied dem Aufsichtsrat an.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40134538","since":"2011-12-28","amended_by":"BGBl. I Nr. 125/2011"} -->
+<!-- {"label":"§ 17","id":"NOR40182045","since":"2016-07-01","amended_by":"BGBl. I Nr. 50/2016"} -->
 
 **Aufgaben der RTR-GmbH**
 § 17. (1) Die RTR-GmbH bildet den Geschäftsapparat der KommAustria im Bereich der elektronischen Audiomedien und elektronischen audiovisuellen Medien und der Förderungsverwaltung für Medien. Dabei unterstützt sie die KommAustria unter deren fachlicher Leitung und Weisung bei der Erfüllung der der KommAustria gesetzlich übertragenen Aufgaben und Ziele (§ 2). Die Tätigkeit der RTR-GmbH umfasst insbesondere:
@@ -239,7 +239,7 @@ language_status: "official"
 (2) Die RTR-GmbH bildet den Geschäftsapparat der Telekom-Control-Kommission. Dabei unterstützt sie die Telekom-Control-Kommission unter deren fachlicher Leitung und Weisung bei der Erfüllung der der Telekom-Control-Kommission gesetzlich übertragenen Aufgaben (§ 117 TKG 2003) und Ziele (§ 1 Abs. 2 TKG 2003) sowohl durch administrative Unterstützung als auch durch fachliche Unterstützung in technischen, wirtschaftlichen und rechtlichen Angelegenheiten in den von dieser zu führenden Verfahren. Der RTR-GmbH obliegt weiters die Information der Öffentlichkeit über die Tätigkeit der Telekom-Control-Kommission und der RTR-GmbH.
 (3) Die RTR-GmbH bildet den Geschäftsapparat der Post-Control-Kommission. Dabei unterstützt sie die Post-Control-Kommission unter deren fachlicher Leitung bei der Erfüllung und Erreichung der der Post-Control-Kommission gesetzlich übertragenen Aufgaben (§ 40 Postmarktgesetz, BGBl. I Nr. 123/2009) sowohl durch administrative Unterstützung als auch durch fachliche Unterstützung in wirtschaftlichen und rechtlichen Angelegenheiten in den von dieser zu führenden Verfahren. Der RTR-GmbH obliegt weiters die Information der Öffentlichkeit über die Tätigkeit der Post-Control-Kommission und der RTR-GmbH in Angelegenheiten des Postwesens.
 (4) Der RTR-GmbH obliegt unter der Verantwortung des Geschäftsführers für den Fachbereich Telekommunikation und Post die Wahrnehmung der ihr zugewiesenen Aufgaben nach dem TKG 2003, dem Postmarktgesetz, BGBl. I Nr. 123/2009, nach § 7 ECG, BGBl. I Nr. 152/2000, und nach dem KartG 2005.
-(5) Der RTR-GmbH obliegt unter der Verantwortung des Geschäftsführers für den Fachbereich Telekommunikation und Post die Wahrnehmung der ihr zugewiesenen Aufgaben nach dem Signaturgesetz, BGBl. I Nr. 190/1999.
+(5) Der RTR-GmbH obliegt unter der Verantwortung des Geschäftsführers für den Fachbereich Telekommunikation und Post die Wahrnehmung der ihr zugewiesenen Aufgaben nach dem Signatur- und Vertrauensdienstegesetz – SVG, BGBl. I Nr. 50/2016.
 (6) Die RTR-GmbH nimmt unter der Verantwortung des Geschäftsführers für den Fachbereich Medien folgende Tätigkeiten eigenständig wahr:
 - 1. Verwaltung und Vergabe der Mittel aus dem Digitalisierungsfonds;
 - 2. Verwaltung und Vergabe der Mittel aus dem Fernsehfonds Austria;
