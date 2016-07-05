@@ -50,12 +50,17 @@ language_status: "official"
 
 **Form der Mitteilung**
 § 5. (1) Der Betreiber hat sicherzustellen, dass der Teilnehmer seine Mitteilung mindestens einen Monat vor dem In-Kraft-Treten der beabsichtigten Vertragsänderungen erhält.
+(1a) Die Mitteilung hat in Textform zu erfolgen.
+(Anm.: Abs. 1b tritt mit 1.9.2016 in Kraft)
+(1c) Sofern der Teilnehmer – aus dem Grund, weil es sich um ein anonymes Prepaid-Vertragsverhältnis handelt – dem Betreiber weder eine E-Mail-Adresse noch eine Anschrift für den Zweck, vertragliche Erklärungen zu erhalten, bekannt gegeben hat, kann die Mitteilung ausnahmsweise mittels SMS erfolgen. Die Mitteilung per SMS ist an jede einzelne Rufnummer zu übermitteln, deren Vertragsbedingungen geändert werden sollen.
 (2) Die Mitteilung hat in ihrer Gestaltung folgenden Anforderungen zu entsprechen:
 - 1. Die Schriftgröße hat zumindest der sonst in der Mitteilung für den Fließtext verwendeten Schriftgröße zu entsprechen und muss leicht lesbar sein.
 - 2. Die Mitteilung ist zu umrahmen. Innerhalb des Rahmens darf ausschließlich der nach § 4 vorgegebene Text dargestellt werden.
 - 3. Als Überschrift ist der Wortlaut „Wichtige Information“ zu verwenden. Die Überschrift muss zentriert sein.
 - 4. Falls die Nachricht einen Betreff enthält, ist der Wortlaut „Wichtige Information über vertragliche Änderungen“ zu verwenden.
 - 5. Jedenfalls ist die Mitteilung auf der ersten Seite darzustellen.
+(3) Für Mitteilungen per SMS gilt Abs. 2 mit der Maßgabe, dass der Text der Mitteilung nicht umrahmt und die Überschrift nicht zentriert sein muss. Abweichend von § 4 Abs. 3 ist folgender Abschlusstext zu verwenden:
+„Sie können bis zum [Nennung des In-Kraft-Tretensdatums] kündigen und Ihr Guthaben kostenlos auszahlen lassen. Die Kündigung muss bis zum oben genannten Datum bei uns zugegangen sein und wird mit Einlangen bei uns unverzüglich wirksam. Abweichend können Sie ein Wunschdatum (spätestens der [Nennung des In-Kraft-Tretensdatums]) in Ihrer Kündigung angeben. Bitte beachten Sie die Fristen für eine allfällige Rufnummernmitnahme.“.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40182471","since":"2016-07-05","amended_by":"BGBl. II Nr. 173/2016"} -->
