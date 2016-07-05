@@ -46,7 +46,7 @@ language_status: "official"
 (5) Für den Fall, dass zwischen dem Betreiber und dem Teilnehmer eine Widerspruchsmöglichkeit des Teilnehmers gegen geplante Änderungen der Vertragsbedingungen vereinbart wurde, ist die Verordnung sinngemäß anzuwenden und der Wortlaut von § 4 Abs. 1 und 3 anzupassen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40140799","since":"2012-08-01"} -->
+<!-- {"label":"§ 5","id":"NOR40182472","since":"2016-07-05"} -->
 
 **Form der Mitteilung**
 § 5. (1) Der Betreiber hat sicherzustellen, dass der Teilnehmer seine Mitteilung mindestens einen Monat vor dem In-Kraft-Treten der beabsichtigten Vertragsänderungen erhält.
@@ -58,7 +58,9 @@ language_status: "official"
 - 5. Jedenfalls ist die Mitteilung auf der ersten Seite darzustellen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40140800","since":"2012-08-01"} -->
+<!-- {"label":"§ 6","id":"NOR40182471","since":"2016-07-05","amended_by":"BGBl. II Nr. 173/2016"} -->
 
 **In-Kraft-Treten**
-§ 6. Diese Verordnung tritt am 1. August 2012 in Kraft.
+§ 6. (1) Diese Verordnung tritt am 1. August 2012 in Kraft.
+(2) § 5 Abs. 1a und Abs. 1c und Abs. 3 in der Fassung BGBl. II Nr. 173/2016 treten mit Ablauf des Tages der Kundmachung im BGBl. in Kraft und gelten für alle Mitteilungen, die ab diesem Zeitpunkt beim Teilnehmer zugehen.
+(3) § 4 Abs. 3 und Abs. 5 sowie § 5 Abs. 1b in der Fassung BGBl. II Nr. 173/2016 treten mit 1. September 2016 in Kraft und gelten für alle Mitteilungen, die ab diesem Zeitpunkt beim Teilnehmer zugehen.
