@@ -91,12 +91,12 @@ language_status: "official"
 (3) Für alle nicht in Abs. 1 genannten Arten kann der Antrag auf Anerkennung oder Zulassung abhängig vom Vegetationsablauf und dem Erfordernis, Überprüfungen in bestimmten Entwicklungsphasen der Pflanzen durchzuführen, beim Bundesamt für Ernährungssicherheit eingebracht werden, es sei denn im Sorten- und Saatgutblatt werden andere vegetationsbedingte Termine veröffentlicht.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40129017","since":"2011-05-28","amended_by":"BGBl. II Nr. 171/2011"} -->
+<!-- {"label":"§ 4","id":"NOR40183845","since":"2016-07-06","amended_by":"BGBl. II Nr. 174/2016"} -->
 
 **Saatgut für Züchtung, Forschung, Ausstellungen, amtliche und amtlich beauftragte Prüfungen und für persönlichen Gebrauch sowie pflanzengenetische Ressourcen**
 § 4. (1) Saatgut ist entsprechend seinem Verwendungszweck als „Saatgut für Züchtung“, „Saatgut für Forschung“, „Saatgut für Ausstellungen“, „Saatgut für Züchtungs-, Forschungs- oder Ausstellungszwecke“, „Saatgut für amtliche Prüfungen“, „Saatgut für amtlich beauftragte Prüfungen“ oder „Saatgut für amtliche und amtlich beauftragte Prüfungen“ zu bezeichnen. Saatgut für den persönlichen Gebrauch bedarf keiner speziellen Kennzeichnung.
 (2) Saatgut für Züchtung, Forschung, Ausstellungen und für persönlichen Gebrauch darf ohne Einfuhrbescheinigung die in Spalte 5 der Anlage angeführten Mengen, Saatgut für amtliche und amtlich beauftragte Prüfungen die in Spalte 4 der Anlage angeführten Mengen nicht übersteigen. Diese Mengen gelten pro Person (Firma), Jahr und Sorte/Herkunft/Ökotyp/pflanzengenetischer Ressource.
-(3) Der Austausch von Saatgut nicht nach den in § 1 Abs. 2 Z 1 bis Z 13 angeführten Rechtsvorschriften zugelassener Sorten und Ökotypen oder Herkünfte zum Schutz pflanzengenetischer Ressourcen zwischen Landwirten oder Saatgutanwendern im Sinne von § 2 Abs. 3 Z 5 SaatG 1997 ist zulässig, wenn
+(3) Das Überlassen von Saatgut nicht nach den in § 1 Abs. 2 Z 1 bis Z 13 angeführten Rechtsvorschriften zugelassener Sorten und Ökotypen oder Herkünfte zum Schutz pflanzengenetischer Ressourcen durch Landwirte oder Saatgutanwender im Sinne von § 2 Abs. 3 Z 5 SaatG 1997, sei es entgeltlich, unentgeltlich oder gegen Naturalien, ist zulässig, wenn
 - 1. die Landwirte oder Saatgutanwender sich nicht mit dem Saatguthandel befassen und
 - 2. die Sorte des betreffenden Saatgutes nicht in der österreichischen Sortenliste, den gemeinschaftlichen Sortenkatalogen oder der OECD-Liste für den internationalen Saatgutverkehr – ausgenommen solche, die unter die in § 1 Abs. 2 Z 14 oder 15 angeführten Rechtsvorschriften fallen – zur Eintragung angemeldet oder eingetragen ist oder diese Sorte vor mehr als fünf Jahren aus einer dieser Listen gelöscht wurde und
 - 3. die in der Anlage Spalte 4 genannten Mengen an Saatgut nicht überschritten werden.
@@ -118,7 +118,7 @@ language_status: "official"
 § 5. Für Versuchssaatgut hat das Bundesamt für Ernährungssicherheit die Entscheidung 2004/842/EG, ABl. Nr. L 362 vom 9.12.2004 S. 21, anzuwenden. Sind Maßnahmen im Sinne des Art. 14 oder des Art. 33 der Entscheidung 2004/842/EG erforderlich, so werden diese vom Bundesamt für Ernährungssicherheit ergriffen. Das Bundesamt für Ernährungssicherheit erstattet Mitteilungen an die Kommission und die anderen Mitgliedstaaten im Sinne von Art. 17 und von Art. 36 der Entscheidung 2004/842/EG.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40084312","since":"2006-11-15"} -->
+<!-- {"label":"§ 6","id":"NOR40183846","since":"2016-07-06","amended_by":"BGBl. II Nr. 174/2016"} -->
 
 **Anzeige der Einfuhr und des Verbringens von Saatgut**
 § 6. (1) Die Einfuhr und das Verbringen von aus Drittstaaten stammenden Saatgutmengen über 2 kg ist dem Bundesamt für Ernährungssicherheit vom Empfänger unverzüglich anzuzeigen. Diese Anzeige hat folgende Angaben zu enthalten:
@@ -129,6 +129,37 @@ language_status: "official"
 - 5. die Bezeichnung und Adresse der für die Anerkennung oder Zulassung zuständigen Behörde,
 - 6. der Name oder die Firma sowie die Adresse des Einführers oder Verbringers.
 (2) Die Einfuhr oder das Verbringen von Pflanzgut von Kartoffeln ist in jedem Fall unabhängig von der Menge anzuzeigen.
+(3) Die Einfuhr und das Verbringen von aus Drittstaaten stammendem Saatgut genetisch veränderter Sorten ist in jedem Fall unabhängig von der Menge unter Angabe des Abnehmers (Name und Adresse) sowie der Menge dem Bundesamt für Ernährungssicherheit anzuzeigen; § 6a Abs. 2 ist sinngemäß anzuwenden.
+
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40183850","since":"2016-07-06","amended_by":"BGBl. II Nr. 174/2016"} -->
+
+**Saatgut genetisch veränderter Sorten**
+§ 6a. (1) Um die Einhaltung von Anbauverboten auf der Grundlage der Richtlinie 2015/412/EU, ABl. Nr. L 68 vom 13.03.2015 S. 1, zu gewährleisten, ist das beabsichtigte Inverkehrbringen von Saatgut genetisch veränderter Sorten unter Angabe des Abnehmers (Name und Adresse), der geplanten Menge und des geplanten Liefertermins pro Abnehmer dem Bundesamt für Ernährungssicherheit anzuzeigen.
+(2) Das Bundesamt für Ernährungssicherheit bringt die Anzeigen gemäß Abs. 1 im Falle von Abnehmern im Inland den Landesregierungen unverzüglich zur Kenntnis. Im Falle von Abnehmern im Ausland stellt das Bundesamt für Ernährungssicherheit die Inhalte der Anzeigen gemäß Abs. 1 den zuständigen Behörden des Empfängerlandes auf deren Ersuchen zur Verfügung. Der Inverkehrbringer hat Aufzeichnungen über die Menge, die Abnehmer und die Vertriebswege zu führen.
+
+## § 6b
+<!-- {"label":"§ 6b","id":"NOR40183851","since":"2016-07-06","amended_by":"BGBl. II Nr. 174/2016"} -->
+
+**Sonstige Anforderungen**
+§ 6b. (1) Saatgut darf nur in Verkehr gebracht werden, wenn durch die widmungsgemäße Nutzung keine schädlichen Auswirkungen auf die menschliche oder tierische Gesundheit oder die Umwelt zu erwarten sind.
+(2) Ein wesentlicher Mangel im Sinne des § 42 des SaatG1997 liegt jedenfalls auch dann vor, wenn den vom Bundesamt für Ernährungssicherheit angeordneten Maßnahmen zur Mängelbehebung, wie insbesondere
+- 1. dem Verbot des Inverkehrbringens bis zur Herstellung des rechtmäßigen Zustandes und der Freigabe durch das Bundesamt für Ernährungssicherheit,
+- 2. der unschädlichen Entsorgung oder Rückgabe an den Abgeber,
+- 3. der Rückbeförderung an den Ursprungsort im Falle des grenzüberschreitenden Verbringens,
+- 4. der Rückholung vom Markt, einschließlich bis zum Letztabnehmer,
+- 5. der Information der Abnehmer unter Hinweis auf die mögliche Gefahr,
+- 6. der unverzüglichen Berichtspflicht über die Durchführung der behördlich angeordneten Maßnahmen,
+- 7. der Anpassung und/oder Vernichtung der Verschließung, Kennzeichnung, Verpackung oder Werbematerialien,
+- 8. der Durchführung betrieblicher Maßnahmen, insbesondere bei Lagerung, Dokumentation und Eigenkontrolle (einschließlich der Vorlage von Untersuchungszeugnissen in begründeten Fällen),
+- 9. dem Beibringung von Nachweisen,
+nicht oder nicht innerhalb der gesetzten Frist Folge geleistet wurde.
+(3) Nach Abs. 2 angeordnete Maßnahmen müssen verhältnismäßig sein und dürfen den Handel nicht stärker beeinträchtigen, als dies zur Erreichung des gesetzeskonformen Zustands unter Berücksichtigung der technischen und wirtschaftlichen Durchführbarkeit und anderer berücksichtigungswürdiger Faktoren notwendig ist.
+(4) Das Bundesamt für Ernährungssicherheit kann – ausgenommen bei Verstößen gemäß § 6 Abs. 3 und § 6a dieser Verordnung – von einer Anzeige bei der Bezirksverwaltungsbehörde absehen, wenn
+- 1. das Saatgut lediglich geringfügige Mängel aufweist oder
+- 2. lediglich der Verdacht eines geringfügigen Verschuldens gegeben ist.
+Das Bundesamt für Ernährungssicherheit hat den Verfügungsberechtigten auf die Rechtswidrigkeit seines Verhaltens aufmerksam zu machen.
+(5) Behandeltes Saatgut darf nur in Verkehr gebracht werden, wenn es zusätzlich zu den auf Grund des SaatG 1997 erforderlichen Kennzeichnungselementen in geeigneter Weise mit den Angaben gemäß Art. 49 Abs. 4 der Verordnung Nr. 1107/2009/EG, ABl. Nr. L 309 vom 24.11.2009 S. 1, in deutscher Sprache gekennzeichnet ist.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40160525","since":"2014-01-08","amended_by":"BGBl. II Nr. 3/2014"} -->
@@ -247,7 +278,7 @@ language_status: "official"
 - 7. das Bundesamt für Ernährungssicherheit unverzüglich über jede Änderung zu unterrichten, die Auswirkungen auf die Erfüllung der Anforderungen an die Autorisierung hat und die Kompetenz, Leistungsfähigkeit oder den Tätigkeitsbereich der autorisierten Person oder autorisierten technischen Einrichtung berührt.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40091741","since":"2007-11-01","amended_by":"BGBl. II Nr. 301/2007"} -->
+<!-- {"label":"§ 15","id":"NOR40183847","since":"2016-07-06","amended_by":"BGBl. II Nr. 174/2016"} -->
 
 **4. Abschnitt**
 **Schlussbestimmung**
@@ -259,6 +290,10 @@ language_status: "official"
 - 3. die Saatgut-Organisations-Verordnung, BGBl. II Nr. 204/1998;
 - 4. die Saatgut-Autorisierungs-Verordnung, BGBl. II Nr. 209/1999.
 (3) Die in der Richtlinie 2006/124/EG Art. 3 Abs. 1 zweiter Unterabsatz vorgesehene Übergangsbestimmung findet Anwendung.
+(4) § 1 Abs. 2 Z 8 und Z 9 in der Fassung der Verordnung BGBl. II Nr. 174/2016 tritt am 1. Juli 2016 in Kraft.
+(5) § 1 Abs. 2 Z 6 in der Fassung der Verordnung BGBl. II Nr. 174/2016 tritt hinsichtlich der Durchführungsrichtlinie (EU) 2016/11 am 1. Jänner 2017 und hinsichtlich der Durchführungsrichtlinie (EU) 2016/317 am 1. April 2017 in Kraft.
+(6) § 1 Abs. 2 Z 2 in der Fassung der Verordnung BGBl. II Nr. 174/2016 tritt hinsichtlich der Richtlinie 2015/1955/EU am 1. Juli 2016 und hinsichtlich der Durchführungsrichtlinie (EU) 2016/317 am 1. April 2017 in Kraft.
+(7) § 1 Abs. 2 Z 1, Z 4, Z 5, Z 7 und Z 11 in der Fassung der Verordnung BGBl. II Nr. 174/2016 treten am 1. April 2017 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40160527","since":"2014-01-08","amended_by":"BGBl. II Nr. 3/2014"} -->
