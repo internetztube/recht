@@ -126,7 +126,7 @@ Die Widmung von Bauland in Weinberggebieten hat nur als Dorfgebiet (§ 14 Abs. 3
 Im Flächenwidmungsplan sind bereits vor Festlegung der Trassen von Bundes- und Landesstraßen die für den Ausbau von Ortsdurchfahrten bzw. Ortsumfahrungen erforderlichen Flächen von der Bebauung freizuhalten. Desgleichen sind für Weinberggebiete die erforderlichen Erschließungsstraßen und Sammelparkplätze vorzusehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40000536","since":"2000-04-19","amended_by":"LGBl. Nr. 32/2000"} -->
+<!-- {"label":"§ 13","id":"LBG40018050","since":"2016-07-07","amended_by":"LGBl. Nr. 51/2016"} -->
 
 **§ 13**
 **Grünflächen**
@@ -134,7 +134,7 @@ Im Flächenwidmungsplan sind bereits vor Festlegung der Trassen von Bundes- und 
 (2) Als Kellerzone sind solche Flächen auszuweisen, die für Kellergebäude, die dem im ortsüblichen Ausmaß und in der ortsüblichen Bewirtschaftungsweise ausgeübten landwirtschaftlichen Betrieb dienen, bestimmt sind.
 Änderungen an bestehenden Kellergebäuden für eine nachhaltige touristische Nutzung sind auch ohne Führung eines landwirtschaftlichen Betriebes zulässig, soferne der typische Gebietscharakter gewahrt wird.
 Änderungen an bestehenden Kellergebäuden für Freizeit- und Erholungszwecke sind auch ohne Führung eines landwirtschaftlichen Betriebes zulässig, soferne diese geringfügig sind und der typische Gebietscharakter gewahrt wird.
-(3) Als Sonderzone sind solche Flächen auszuweisen, auf denen Gruppen alter Keller von besonderer historischer, künstlerischer oder kultureller Qualität bestehen. Bei dieser Widmung sind Neubauten von Kellergebäuden oder Änderungen bestehender Keller nur zulässig, wenn sie dieser Art entsprechen und einem im ortsüblichen Ausmaß und in der ortsüblichen Bewirtschaftungsweise ausgeübten landwirtschaftlichen Betrieb dienen.
+(3) Als Sonderzone sind solche Flächen auszuweisen, auf denen Gruppen alter Keller von besonderer historischer, künstlerischer oder kultureller Qualität bestehen. Bei dieser Widmung sind Neubauten von Kellergebäuden oder Änderungen bestehender Keller nur zulässig, wenn sie dieser Art entsprechen und einem im ortsüblichen Ausmaß und in der ortsüblichen Bewirtschaftungsweise ausgeübten landwirtschaftlichen Betrieb dienen. Änderungen bestehender Keller, die einer nachhaltigen touristischen Nutzung dienen, sind mit Ausnahme der in der Anlage A dargestellten Gebiete zulässig, wenn die touristische Nutzung in Zusammenhang mit dem im ortsüblichen Ausmaß und in ortsüblicher Weise bewirtschafteten landwirtschaftlichen Betrieb steht. Die Anlage A bildet einen integrierenden Bestandteil dieser Verordnung.
 (4) Als Weinproduktionszone sind solche Flächen auszuweisen, die im besonderen Maße für den Weinbau geeignet sind und auf denen keine oder nur wenige Kellergebäude bestehen.
 Neubauten von Kellergebäuden dürfen nur bei Notwendigkeit im Zusammenhang mit der Weinproduktion errichtet werden.
 Änderungen an bestehenden Kellergebäuden für eine nachhaltige touristische Nutzung sind auch ohne Führung eines landwirtschaftlichen Betriebes zulässig, soferne der typische Gebietscharakter gewahrt wird.
@@ -145,10 +145,11 @@ Neubauten von Kellergebäuden dürfen nur bei Notwendigkeit im Zusammenhang mit 
 (8) Die Zonen nach Abs. 2, 3, 4 und 5 sind im Flächenwidmungsplan als Grünfläche mit Sondernutzung mit den Buchstaben „Ke“ (Kellerzone), „So“ (Sonderzone), „Wp“ (Weinproduktionszone) oder „Fr “ (Freihaltezone) zu kennzeichnen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG12002242","since":"1977-07-12"} -->
+<!-- {"label":"§ 14","id":"LBG40018051","since":"2016-07-07","amended_by":"LGBl. Nr. 51/2016"} -->
 
 **Abschnitt IV**
 **Schlußbestimmungen**
 **§ 14**
 (1) Bestehende Flächenwidmungs- und Bebauungspläne, die diesem Entwicklungsprogramm widersprechen, sind binnen drei Jahren nach Inkrafttreten dieser Verordnung dem Entwicklungsprogramm anzupassen (§ 19 Abs. 1 des Raumplanungsgesetzes).
 (2) Diese Verordnung tritt mit dem der Verlautbarung nachfolgenden Monatsersten in Kraft.
+(3) § 13 Abs. 3 und Anlage A in der Fassung der Verordnung LGBl. Nr. 51/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
