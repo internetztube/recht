@@ -194,10 +194,11 @@ erlaubt nach 18 Monaten Ausbildung unter Aufsicht ist die Betreuung solcher Tier
 § 10. Durch diese Verordnung wird die Richtlinie 94/33/EG über den Jugendarbeitsschutz, ABl. Nr. L 216/12 vom 20.8.1994, S. 12, in der Fassung der Änderungsrichtlinie 2014/27/EU zwecks ihrer Anpassung an die Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 65 vom 5.3.2014, S. 1, umgesetzt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40172451","since":"2015-07-01","amended_by":"BGBl. II Nr. 185/2015"} -->
+<!-- {"label":"§ 11","id":"NOR40184881","since":"2016-07-08","amended_by":"BGBl. II Nr. 179/2016"} -->
 
 **Schluss- und Übergangsbestimmungen**
 § 11. (1) Diese Verordnung tritt mit 1. Jänner 1999 in Kraft.
 (2) Die Verordnung über die Beschäftigungsverbote und -beschränkungen für Jugendliche, BGBl. Nr. 527/1981, zuletzt geändert durch die Verordnung BGBl. II Nr. 173/1997, tritt mit Ablauf des 31. Dezember 1998 außer Kraft.
 (3) Soweit Arbeitsstoffe noch entsprechend ihren Eigenschaften im Sinne des § 3 des Chemikaliengesetzes 1996, BGBl. I Nr. 53/1997 in der Fassung BGBl. I Nr. 14/2015, eingestuft oder gekennzeichnet sind, gilt § 3 dieser Verordnung unter sinngemäßer Anwendung von § 40 Abs. 8 ASchG.
 (4) Die §§ 1 Abs. 8, § 3, § 10 samt Überschrift und § 11 Abs. 3 und Abs. 4 samt Überschrift zu § 11, jeweils in der Fassung des BGBl. II Nr. 185/2015, treten mit dem ihrer Kundmachung folgenden Tag in Kraft; gleichzeitig tritt der bisherige § 3 Abs. 1 Z 4 bis 6 außer Kraft.
+(5) § 4 Abs. 2 Z 1 in der Fassung der Verordnung BGBl. II Nr. 179/2016 tritt mit dem der Kundmachung folgenden Monatsersten in Kraft.
