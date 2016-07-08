@@ -163,7 +163,7 @@ sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der T
 Arbeitnehmer/innen dürfen mit Tätigkeiten, die mit gesundheitsgefährlicher Lärmeinwirkung verbunden sind, auch beschäftigt werden, wenn Tonschwellenaudiogramme im Rahmen der Untersuchungen gemäß § 50 Abs. 2 ASchG von qualifizierten Bediensteten der Träger der Unfallversicherung unter der Verantwortung eines Arztes durchgeführt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40174526","since":"2015-08-19","amended_by":"BGBl. II Nr. 230/2015"} -->
+<!-- {"label":"§ 11","id":"NOR40184877","since":"2016-07-08","amended_by":"BGBl. II Nr. 179/2016"} -->
 
 **Schlußbestimmungen**
 § 11. (1) § 5 Abs. 3 dieser Verordnung tritt mit 1. Februar 1997 in Kraft.
@@ -182,7 +182,8 @@ Arbeitnehmer/innen dürfen mit Tätigkeiten, die mit gesundheitsgefährlicher L�
 (11) Der Titel der Verordnung und die § 2 Abs. 1 und 2, § 3 Abs. 1 Z 2, § 3b samt Überschrift, § 6 Abs. 6 und 7, § 6a samt Überschrift, § 7 Abs. 1, § 9, Anlage 1 und Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 224/2007 treten sechs Monate nach dem der Kundmachung folgenden Monatsersten in Kraft. Abs. 10 bleibt unberührt.
 (12) Der Titel der Verordnung und § 2 Abs. 1 Z 9, Z 17 und Z 21, § 2 Abs. 2, 3, 4 und 5, § 3 Abs. 1 Z 1 und Z 3 sowie Abs. 2, § 3b Abs. 2, § 4 Abs. 3, § 5 Abs. 1 Z 1, § 5 Abs. 4, § 6 samt Überschrift, § 6a samt Überschrift, § 8 Abs. 1 Z 2, 3 und 4 sowie Abs. 2 und Anlage 1 und Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 26/2014 treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
 (13) § 5 Abs. 1 Z 2 und die Überschrift in Anlage 2 Teil IV Z 2 in der Fassung BGBl. II Nr. 186/2015 treten mit dem ihrer Kundmachung folgenden Tag in Kraft.
-(13) Anlage 2 Teil II Punkt 1. in der Fassung der Verordnung BGBl. II Nr. 230/2015 tritt mit dem der Kundmachung folgenden Monatsersten in Kraft.
+(14) Anlage 2 Teil II Punkt 1. in der Fassung der Verordnung BGBl. II Nr. 230/2015 tritt mit dem der Kundmachung folgenden Monatsersten in Kraft.
+(15) § 5 Abs. 1 Z 4 u. 5, § 8 Abs. 2 und § 11 Abs. 14 in der Fassung der Verordnung BGBl. II Nr. 179/2016, in Anlage 1 die Ergänzung der Tabelle III „Sonstige besondere Untersuchungen (§ 5)“ um elektromagnetische Felder, in Anlage 2 die Ergänzung des Inhaltsverzeichnisses zu Teil IV um „6. Elektromagnetische Felder“ sowie die Ergänzung in Teil IV um die Untersuchungsrichtlinien „6. Einwirkung durch elektromagnetische Felder“ treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40161238","since":"2014-03-01","amended_by":"BGBl. II Nr. 26/2014"} -->
