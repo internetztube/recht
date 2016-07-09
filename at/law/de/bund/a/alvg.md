@@ -1019,7 +1019,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 § 78. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40178439","since":"2015-12-29","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40182409","since":"2016-07-09","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1175,6 +1175,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (151) § 1 Abs. 2 lit. f und g sowie § 15 Abs. 1 Z 12 und 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2015 treten mit 1. Jänner 2016 in Kraft.
 (152) § 16 Abs. 1 lit. o in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015 tritt mit 1. Jänner 2016 in Kraft.
 (153) § 26 Abs. 3 und § 26a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015 treten mit 1. Jänner 2016 in Kraft und gelten für Anträge auf Weiterbildungsgeld und auf Bildungsteilzeitgeld, die nach Ablauf des 31. Dezember 2015 gestellt werden.
+(154) § 15 Abs. 3 Z 6 und § 26 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2016 treten mit 1. März 2017 in Kraft.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40150342","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
