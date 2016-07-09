@@ -2009,12 +2009,13 @@ begeht eine Standespflichtverletzung.
 (3) Die Organe der Schiedsgerichte sind bei der Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR40180962","since":"2016-06-09","amended_by":"BGBl. I Nr. 39/2016"} -->
+<!-- {"label":"§ 189","id":"NOR40182072","since":"2016-07-09","amended_by":"BGBl. I Nr. 50/2016"} -->
 
 **XIII. Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 2015**
 § 189. (1) §§ 70, 71, 72, 96 und 148 in der Fassung des Erbrechts-Änderungsgesetzes 2015, BGBl. I Nr. 87/2015, treten mit 1. Jänner 2017 in Kraft. § 70 ist auf letztwillige Verfügungen anzuwenden, die nach dem 31. Dezember 2016 errichtet wurden.
 (2) § 117a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 39/2016 tritt mit 1. Jänner 2017 in Kraft. Auf Personen, die bis spätestens 31. Dezember 2016 einen Antrag auf Zulassung zur Gerichtspraxis gestellt und zum Zeitpunkt der Antragstellung alle Zulassungsvoraussetzungen nach § 1 Abs. 1 und § 2 des Rechtspraktikantengesetzes, BGBl. Nr. 644/1987, erfüllt haben, ist § 117a Abs. 2 erster und letzter Satz – auch im Falle späterer Unterbrechungen der Gerichtspraxis – jeweils in der bis zum 31. Dezember 2016 geltenden Fassung weiter anzuwenden.
+(3) § 1a, § 13 Abs. 1, 2 und 5, § 41, § 68 Abs. 1 lit. g, § 79 Abs. 3, § 119 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 treten mit 1. Juli 2016 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40015640","since":"1871-09-14"} -->
@@ -2321,6 +2322,14 @@ Durch dieses Bundesgesetz werden
 
 **(Anm.: aus BGBl. I Nr. 75/2009, zu § 33, RGBl. Nr. 75/1871)**
 § 4. Auf vor dem Inkrafttreten dieses Bundesgesetzes geschlossene Ehepakte sind die bisher geltenden Bestimmungen weiter anzuwenden.
+
+## Art. 25
+<!-- {"label":"Art. 25","id":"NOR40182062","since":"2016-07-09"} -->
+
+**Artikel 25**
+**Notifikationshinweis**
+**(Anm.: aus BGBl. I Nr. 50/2016, zu den §§ 1a, 13, 41, 68, 79 und 119, RGBl. Nr. 75/1871)**
+Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft (kodifizierter Text), ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer: 2016/142/A).
 
 ## Art. 31
 <!-- {"label":"Art. 31","id":"NOR40046867","since":"2005-01-01"} -->
