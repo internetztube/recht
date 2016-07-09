@@ -5397,6 +5397,12 @@ gemäß BGBl. II Nr. 576/2020 idF BGBl. II Nr. 36/2021für 2021: gleichbleibend 
 - 2. rückwirkend mit 1. Juni 2012 § 64 Abs. 2;
 - 3. rückwirkend mit 1. Jänner 2015 § 230 Abs. 1a.
 
+## § 364
+<!-- {"label":"§ 364","id":"NOR40182371","since":"2016-07-09","amended_by":"BGBl. I Nr. 53/2016"} -->
+
+**Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 53/2016**
+§ 364. Die §§ 3 Abs. 1 Z 3 und 4 sowie Abs. 3 Z 4 und 5, 4 Abs. 1 Z 10 und 11, 6 Abs. 1 Z 7 und 8 sowie Abs. 3 Z 4 lit. f, 7 Abs. 1 Z 7 und 8, 18 Abs. 3a Z 5 und 6, 26a, 27e Z 2 und 116a Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2016 treten mit 1. März 2017 in Kraft und sind auf Geburten nach dem 28. Februar 2017 anzuwenden.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
