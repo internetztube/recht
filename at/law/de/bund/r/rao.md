@@ -860,12 +860,13 @@ In der Umlagenordnung kann ferner vorgesehen werden, dass die Beiträge der Rech
 (3) Die Organe der Schiedsgerichte sind bei der Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40180954","since":"2016-06-09","amended_by":"BGBl. I Nr. 39/2016"} -->
+<!-- {"label":"§ 60","id":"NOR40182049","since":"2016-07-09","amended_by":"BGBl. I Nr. 50/2016"} -->
 
 **X. Abschnitt**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Jänner 2016**
 § 60. (1) § 2 Abs. 3 und § 28 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2015 treten mit 1. Jänner 2016 in Kraft. § 2 Abs. 3 Z 3 ist auf praktische Verwendungen anzuwenden, die nach dem 31. Dezember 2015 begonnen worden sind.
 (2) § 2 Abs. 2 und § 15 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 39/2016 treten mit 1. Jänner 2017 in Kraft. Auf Personen, die bis spätestens 31. Dezember 2016 einen Antrag auf Zulassung zur Gerichtspraxis gestellt und zum Zeitpunkt der Antragstellung alle Zulassungsvoraussetzungen nach § 1 Abs. 1 und § 2 des Rechtspraktikantengesetzes, BGBl. Nr. 644/1987, erfüllt haben, sind § 2 Abs. 2 zweiter Satz und § 15 Abs. 2 – auch im Falle späterer Unterbrechungen der Gerichtspraxis – jeweils in der bis zum 31. Dezember 2016 geltenden Fassung weiter anzuwenden.
+(3) § 21 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 treten mit 1. Juli 2016 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40063244","since":"2005-03-01"} -->
@@ -1072,6 +1073,14 @@ Durch dieses Bundesgesetz werden
 
 **(Anm.: aus BGBl. I Nr. 111/2007, zu § 57, RGBl. Nr. 96/1868)**
 § 11. § 57 Abs. 1 und 2 RAO (Art. I) und § 186 NO (Art. II) sind auf Verhaltensweisen anzuwenden, die nach dem 31. Dezember 2007 gesetzt werden.
+
+## Art. 25
+<!-- {"label":"Art. 25","id":"NOR40182050","since":"2016-07-09"} -->
+
+**Artikel 25**
+**Notifikationshinweis**
+**(Anm.: aus BGBl. I Nr. 50/2016, zu § 21, RGBl. Nr. 96/1868)**
+Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft (kodifizierter Text), ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer: 2016/142/A).
 
 ## Art. 96
 <!-- {"label":"Art. 96","id":"NOR40022111","since":"2002-01-01"} -->
