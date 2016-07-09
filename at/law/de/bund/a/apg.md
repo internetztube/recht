@@ -350,6 +350,12 @@ die §§ 25 Abs. 7 GSVG und 23 Abs. 12 BSVG sind in diesen Fällen nicht anzuwen
 - 2. rückwirkend mit 1. Jänner 2014 die §§ 6 Abs. 1, 16 Abs. 4a, 25 Abs. 6 sowie 26 Abs. 2 und 3 sowie die Anlage 7.
 (2) § 5 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2015 ist nur auf Personen anzuwenden, die das Regelpensionsalter nach dem 31. Dezember 2014 erreichen.
 
+## § 29
+<!-- {"label":"§ 29","id":"NOR40182465","since":"2016-07-09","amended_by":"BGBl. I Nr. 53/2016"} -->
+
+**Schlussbestimmung zu Art. 10 des Bundesgesetzes BGBl. I Nr. 53/2016 (13. Novelle)**
+§ 29. § 3 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2016 tritt mit 1. März 2017 in Kraft.
+
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40110395","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
