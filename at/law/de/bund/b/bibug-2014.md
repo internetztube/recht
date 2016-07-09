@@ -806,6 +806,11 @@ Sublit. aa bis ee gelten auch für Positionen auf Gemeinschaftsebene und für Po
 **In-Kraft-Treten**
 § 67. Dieses Bundesgesetz tritt mit 1. Jänner 2014 in Kraft.
 
+## § 67a
+<!-- {"label":"§ 67a","id":"NOR40182021","since":"2016-07-09","amended_by":"BGBl. I Nr. 50/2016"} -->
+
+§ 67a. § 46 Abs. 1 Z 1 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 tritt mit 1. Juli 2016 in Kraft.
+
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40155985","since":"2014-01-01"} -->
 
@@ -901,3 +906,11 @@ Sublit. aa bis ee gelten auch für Positionen auf Gemeinschaftsebene und für Po
 **Vollziehung**
 § 74. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wirtschaft, Familie und Jugend betraut.
 (2) Mit der Vollziehung des § 49 Abs. 5, 3. und 4. Satz ist der Bundesminister für Inneres betraut.
+
+## Art. 25
+<!-- {"label":"Art. 25","id":"NOR40182022","since":"2016-07-09"} -->
+
+**Artikel 25**
+**Notifikationshinweis**
+**(Anm.: aus BGBl. I Nr. 50/2016, zu § 46, BGBl. I Nr. 191/2013)**
+Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft (kodifizierter Text), ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer: 2016/142/A).
