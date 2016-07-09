@@ -22,7 +22,7 @@ language_status: "official"
 (3) Bei der Umsetzung der Ziele dieses Bundesgesetzes ist Vorsorge dafür zu treffen, dass behördliche Internetauftritte, die Informationen anbieten oder Verfahren elektronisch unterstützen, so gestaltet sind, dass internationale Standards über die Web-Zugänglichkeit auch hinsichtlich des barrierefreien Zugangs für behinderte Menschen eingehalten werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40182125","since":"2016-07-01","amended_by":"BGBl. I Nr. 50/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40182224","since":"2016-07-09","amended_by":"BGBl. I Nr. 50/2016"} -->
 
 **2. Abschnitt**
 **Eindeutige Identifikation und die Funktion Bürgerkarte**
@@ -240,7 +240,7 @@ in diesem Fall darf die Erzeugung des bPK nur durch die Stammzahlenregisterbehö
 § 23. Soweit in diesem Artikel auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40182225","since":"2016-07-01","amended_by":"BGBl. I Nr. 50/2016"} -->
+<!-- {"label":"§ 24","id":"NOR40182137","since":"2016-07-09","amended_by":"BGBl. I Nr. 50/2016"} -->
 
 **Inkrafttreten**
 § 24. (1) Dieses Bundesgesetz tritt mit Ausnahme seines 4. Abschnitts mit 1. März 2004 in Kraft. Der 4. Abschnitt tritt mit 1. Jänner 2005 in Kraft.
@@ -278,3 +278,11 @@ in diesem Fall darf die Erzeugung des bPK nur durch die Stammzahlenregisterbehö
 **Notifikationshinweis gemäß Artikel 12 der Richtlinie 98/34/EG**
 **(Anm.: aus BGBl. I Nr. 7/2008, zu den §§ 1 3, 5 15, 19, 20, 22 und 25, BGBl. I Nr. 10/2004)**
 Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.7.1998, S. 37 in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 5.8.1998, S. 18, unter der Notifikationsnummer 2007/450/A notifiziert.
+
+## Art. 25
+<!-- {"label":"Art. 25","id":"NOR40182141","since":"2016-07-09"} -->
+
+**Artikel 25**
+**Notifikationshinweis**
+**(Anm.: aus BGBl. I Nr. 50/2016, zu den §§ 2, 2a, 4, 6 bis 10, 14, 14a, 16, 17, 19, 22, 25 und 26, BGBl. I Nr. 10/2004)**
+Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft (kodifizierter Text), ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer: 2016/142/A).
