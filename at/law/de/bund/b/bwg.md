@@ -1314,12 +1314,12 @@ handelt.
 (7) Die FMA unterrichtet die zuständigen Behörden in den anderen Mitgliedstaaten, die Europäische Kommission sowie in dem Umfang, in dem es für die Zwecke der Richtlinie 2005/60/EG relevant ist und in Übereinstimmung mit den einschlägigen Bestimmungen der Verordnung (EU) Nr. 1093/2010, der Verordnung (EU) Nr. 1094/2010 und der Verordnung (EU) Nr. 1095/2010 die EBA, die EIOPA und die ESMA über Fälle, in denen ein Drittland ihres Erachtens die in den Abs. 1, 2 oder 4 festgelegten Bedingungen erfüllt.
 
 ## § 40b
-<!-- {"label":"§ 40b","id":"NOR40118563","since":"2010-07-01","amended_by":"BGBl. I Nr. 37/2010"} -->
+<!-- {"label":"§ 40b","id":"NOR40182014","since":"2016-07-09"} -->
 
 **Verstärkte Sorgfaltspflichten gegenüber Kunden**
 § 40b. (1) Die Kredit- und Finanzinstitute haben in den Fällen, in denen ihrem Wesen nach ein erhöhtes Risiko der Geldwäscherei oder Terrorismusfinanzierung besteht, auf risikoorientierter Grundlage zusätzlich zu den Pflichten der § 40 Abs. 1, 2, 2a und 2e weitere angemessene Sorgfaltspflichten anzuwenden und die Geschäftsbeziehung einer verstärkten kontinuierlichen Überwachung zu unterziehen. Sie haben jedenfalls zusätzlich:
 - 1. in den Fällen, in denen der Kunde oder die für ihn im Sinne des § 40 Abs. 1 vertretungsbefugte natürliche Person zur Feststellung der Identität nicht physisch anwesend ist und daher die persönliche Vorlage eines amtlichen Lichtbildausweises nicht möglich ist, spezifische und angemessene Maßnahmen zu ergreifen, um das erhöhte Risiko auszugleichen; sie haben – außer bei Verdacht oder bei berechtigtem Grund zu der Annahme gemäß § 40 Abs. 1 Z 3, da in diesen Fällen jedenfalls der Geschäftskontakt zu unterbleiben hat – dafür zu sorgen, dass zumindest: entweder
-  - a) die rechtsgeschäftliche Erklärung des Kunden entweder an Hand einer qualifizierten elektronischen Signatur gemäß § 2 Z 3a Signaturgesetz, BGBl. I Nr. 190/1999, vorliegt; oder, wenn dies nicht der Fall ist, dass die rechtsgeschäftliche Erklärung des Kredit- oder Finanzinstitutes schriftlich mit eingeschriebener Postzustellung an diejenige Kundenadresse abgegeben wird, die als Wohnsitz oder Sitz des Kunden angegeben worden ist,
+  - a) die rechtsgeschäftliche Erklärung des Kunden entweder an Hand einer qualifizierten elektronischen Signatur gemäß Art. 3 Z 12 der Verordnung (EU) Nr. 910/2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, ABl. Nr. L 257 vom 28.08.2014 S. 73, in der Fassung der Berichtigung ABl. Nr. L 257 vom 29.01. 2015 S. 19, vorliegt; oder, wenn dies nicht der Fall ist, dass die rechtsgeschäftliche Erklärung des Kredit- oder Finanzinstitutes schriftlich mit eingeschriebener Postzustellung an diejenige Kundenadresse abgegeben wird, die als Wohnsitz oder Sitz des Kunden angegeben worden ist,
   - b) ihnen Name, Geburtsdatum und Adresse des Kunden, bei juristischen Personen die Firma und der Sitz bekannt sind; bei juristischen Personen muss der Sitz zugleich der Sitz der zentralen Verwaltung sein, worüber der Kunde eine schriftliche Erklärung abzugeben hat. Weiters muss eine Kopie des amtlichen Lichtbildausweises des Kunden oder seines gesetzlichen Vertreters oder bei juristischen Personen des vertretungsbefugten Organs dem Kredit- oder Finanzinstitut vor dem Zeitpunkt des Vertragsabschlusses vorliegen, sofern nicht das Rechtsgeschäft elektronisch an Hand einer qualifizierten elektronischen Signatur abgeschlossen wird und
   - c) wenn der Sitz oder Wohnsitz außerhalb des EWR liegt, eine schriftliche Bestätigung eines anderen Kreditinstitutes, mit dem der Kunde eine dauernde Geschäftsverbindung hat, vorliegt, dass der Kunde im Sinne des § 40 Abs. 1, 2 und 2a
 Z 1 und 2 bzw. Art. 8 Abs. 1 lit. a bis c der Richtlinie 2005/60/EG identifiziert wurde und dass die dauernde Geschäftsverbindung aufrecht ist. Hat das bestätigende Kreditinstitut seinen Sitz in einem Drittland, so muss dieses Drittland den Anforderungen der Art. 16 bis 18 der vorgenannten Richtlinie gleichwertige Anforderungen stellen. An Stelle einer Identifizierung und Bestätigung durch ein Kreditinstitut ist auch eine Identifizierung und schriftliche Bestätigung durch die österreichische Vertretungsbehörde im betreffenden Drittland oder einer anerkannten Beglaubigungsstelle zulässig
@@ -3235,7 +3235,7 @@ Haben die zuständigen Behörden eines Mitgliedstaats eine mit diesem Absatz ver
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40181472","since":"2016-06-14","amended_by":"BGBl. I Nr. 43/2016"} -->
+<!-- {"label":"§ 107","id":"NOR40182015","since":"2016-07-09","amended_by":"BGBl. I Nr. 50/2016"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3342,6 +3342,7 @@ Haben die zuständigen Behörden eines Mitgliedstaats eine mit diesem Absatz ver
 (90) § 69a Abs. 4 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2015 tritt mit 1. Jänner 2016 in Kraft und ist auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen.
 (91) Das Inhaltsverzeichnis hinsichtlich des § 33 und § 33 in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2015 treten mit 21. März 2016 in Kraft.
 (92) § 43 Abs. 1, § 60a, § 61 Abs. 3, § 62 Z 6a, § 63 Abs. 8 sowie § 63b Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 treten mit 17. Juni 2016 in Kraft und sind erstmals auf die Abschlussprüfung von Geschäftsjahren anzuwenden, die nach dem 16. Juni 2016 beginnen. § 57 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 tritt mit 15. August 2015 in Kraft. § 63a Abs. 4 und § 103u in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 treten mit 17. Juni 2016 in Kraft.
+(93) § 40b Abs. 1 Z 1 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 tritt mit 1. Juli 2016 in Kraft.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
@@ -3411,6 +3412,14 @@ Dieses Bundesgesetz dient dem Wirksamwerden
 **Umsetzungshinweis**
 **(Anm.: aus BGBl. I Nr. 43/2016, zu den §§ 43, 57, 60a, 61, 62, 63, 63a und 63b, BGBl. Nr. 532/1993)**
 Mit diesem Bundesgesetz wird die Richtlinie 2014/56/EU Richtlinie 2014/56/EU zur Änderung der Richtlinie 2006/43/EG über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, ABl. Nr. L 158 vom 27.05.2014 S. 196 umgesetzt.
+
+## Art. 25
+<!-- {"label":"Art. 25","id":"NOR40182016","since":"2016-07-09"} -->
+
+**Artikel 25**
+**Notifikationshinweis**
+**(Anm.: aus BGBl. I Nr. 50/2016, zu § 40b, BGBl. Nr. 532/1993)**
+Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft (kodifizierter Text), ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer: 2016/142/A).
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40174464","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
