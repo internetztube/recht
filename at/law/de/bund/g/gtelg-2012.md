@@ -531,11 +531,12 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (3) In den Fällen des Abs. 1 Z 8 und des Abs. 2 ist auch der Versuch strafbar.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40144701","since":"2013-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR40182036","since":"2016-07-09","amended_by":"BGBl. I Nr. 50/2016"} -->
 
 **Inkrafttreten**
 § 26. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2013 in Kraft.
 (2) Das Gesundheitstelematikgesetz, BGBl. I Nr. 179/2004, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 36/2010, tritt mit Ablauf des 31. Dezember 2012 außer Kraft.
+(3) § 7 Abs. 1 und § 28 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 treten mit 1. Juli 2016 in Kraft.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40144702","since":"2013-01-01"} -->
@@ -652,3 +653,11 @@ in ELGA zu verwenden sind, wobei nach Abschluss eines einheitlichen Standardisie
 
 **Vollziehung**
 § 31. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Gesundheit betraut.
+
+## Art. 25
+<!-- {"label":"Art. 25","id":"NOR40182038","since":"2016-07-09"} -->
+
+**Artikel 25**
+**Notifikationshinweis**
+**(Anm.: aus BGBl. I Nr. 50/2016, zu den §§ 7 und 28, BGBl. I Nr. 111/2012)**
+Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft (kodifizierter Text), ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer: 2016/142/A).
