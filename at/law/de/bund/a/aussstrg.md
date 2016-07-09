@@ -1985,6 +1985,12 @@ Der Beglaubigungsvermerk ist entsprechend dem Antrag entweder auf der Papierurku
 (2) Die §§ 59, 123 145, 145a, 155, 156, 158, 165 Abs. 1 Z 2 und Abs. 2, 166, 168, 174, 174a, 178, und 181 in der Fassung des ErbRÄG 2015 sind auf Verlassenschaftsverfahren anzuwenden, die nach dem 31. Dezember 2016 anhängig werden.
 (3) §§ 143 Abs. 2, 147 Abs. 4, 150, 153, 154 Abs. 1, 160a, 165 Abs. 1 Z 6 und 7, 181a, 181b, 182 Abs. 4, 182a, 184 Abs. 1 erster Satz, 184a und 191 in der Fassung des ErbRÄG 2015 treten mit 17. August 2015 in Kraft und sind anzuwenden, wenn der Verstorbene an oder nach diesem Tag gestorben ist.
 
+## § 207l
+<!-- {"label":"§ 207l","id":"NOR40182061","since":"2016-07-09","amended_by":"BGBl. I Nr. 50/2016"} -->
+
+**Inkrafttreten des Bundesgesetzes BGBl. I Nr. 50/2016**
+§ 207l. § 188 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 tritt mit 1. Juli 2016 in Kraft.
+
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40046836","since":"2005-01-01"} -->
 
@@ -2054,3 +2060,11 @@ Der Beglaubigungsvermerk ist entsprechend dem Antrag entweder auf der Papierurku
 **Übergangs- und Schlussbestimmungen**
 **(Anm.: aus BGBl. I Nr. 75/2009, zu den §§ 90, 91a – 91d, 95, 106, 11a und 207e, BGBl. I Nr. 111/2003)**
 § 4. Auf vor dem Inkrafttreten dieses Bundesgesetzes geschlossene Ehepakte sind die bisher geltenden Bestimmungen weiter anzuwenden.
+
+## Art. 25
+<!-- {"label":"Art. 25","id":"NOR40182057","since":"2016-07-09"} -->
+
+**Artikel 25**
+**Notifikationshinweis**
+**(Anm.: aus BGBl. I Nr. 50/2016, zu § 188, BGBl. I Nr. 111/2003)**
+Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft (kodifizierter Text), ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer: 2016/142/A).
