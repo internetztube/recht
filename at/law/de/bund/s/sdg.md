@@ -280,6 +280,11 @@ eingetragen werden.
 
 § 16f. Die §§ 3a und 4 Abs. 2 erster und zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2013 treten mit 1. September 2013 in Kraft. § 4 Abs. 2 erster und zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2013 ist auf Anträge anzuwenden, die nach dem 31. August 2013 gestellt werden.
 
+## § 16g
+<!-- {"label":"§ 16g","id":"NOR40182054","since":"2016-07-09","amended_by":"BGBl. I Nr. 50/2016"} -->
+
+§ 16g. § 3a Abs. 4 und 6 sowie § 8 Abs. 3 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 treten mit 1. Juli 2016 in Kraft.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40095163","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
 
@@ -315,3 +320,11 @@ Durch dieses Bundesgesetz werden
 
 **(Anm.: aus BGBl. I Nr. 190/2013, zu den §§ 4, 6 und 11, BGBl. Nr. 137/1975)**
 § 6. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
+
+## Art. 25
+<!-- {"label":"Art. 25","id":"NOR40182055","since":"2016-07-09"} -->
+
+**Artikel 25**
+**Notifikationshinweis**
+**(Anm.: aus BGBl. I Nr. 50/2016, zu den §§ 3a und 8, BGBl. Nr. 137/1975)**
+Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft (kodifizierter Text), ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer: 2016/142/A).
