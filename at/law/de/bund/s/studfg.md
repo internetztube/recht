@@ -1008,7 +1008,7 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (2) Die Verordnungen des Bundesministers für Wissenschaft, Forschung und Kunst, BGBl. Nr. 686/1995, und der Bundesministerin für Unterricht und kulturelle Angelegenheiten, BGBl. Nr. 810/1995, treten mit Ablauf des 31. August 1996 außer Kraft.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40162494","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 78","id":"NOR40184295","since":"2016-07-09","amended_by":"BGBl. I Nr. 50/2016"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -1043,6 +1043,16 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (30) § 19, § 42, § 45 Abs.1, § 46 und § 52b Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (31) § 6 Abs. 4 lit. b, § 15 Abs. 3 und 6, § 20 Abs. 1, § 28, § 30 Abs. 2, § 31 Abs. 3, § 32 Abs. 1, § 39 Abs. 7, § 51 Abs. 2, 3 und 6, § 54 Abs. 2, § 56d Abs. 3, § 58 Abs. 2, § 61 Abs. 1, § 62 Abs. 4, § 67 Abs. 1, § 68a und § 75 Abs. 33 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, treten mit 1. September 2014 in Kraft.
 (32) § 31 Abs. 4 und § 49 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, treten mit 1. Jänner 2015 in Kraft.
+(Anm.: Abs. 33 und 34 wurden nicht vergeben)
+(35) § 39 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 tritt mit 1. Juli 2016 in Kraft.
+
+## Art. 25
+<!-- {"label":"Art. 25","id":"NOR40182074","since":"2016-07-09"} -->
+
+**Artikel 25**
+**Notifikationshinweis**
+**(Anm.: aus BGBl. I Nr. 50/2016, zu § 39, BGBl. Nr. 305/1992)**
+Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft (kodifizierter Text), ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer: 2016/142/A).
 
 ## Art. 79
 <!-- {"label":"Art. 79","id":"NOR40113354","since":"2009-12-31"} -->
