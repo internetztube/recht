@@ -2886,6 +2886,12 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 § 246. (1) Die §§ 9 Abs. 3 lit. a, 19 Abs. 4 und 6, 26 Abs. 4, 26a Abs. 3, 49 Abs. 1, 53a Abs. 2, 56 Abs. 3 Z 3, 63 Abs. 1 Z 2 und Abs. 4, 66 Abs. 4, 70a Abs. 2 Z 2 bis 4, 93 Abs. 4, 113 Abs. 4 und 118a Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015 treten mit 1. Jänner 2016 in Kraft.
 (2) Die in den §§ 19 Abs. 4, 26 Abs. 4, 26a Abs. 3, 93 Abs. 4 und 113 Abs. 4 vorgesehenen Neuanpassungen auf Grund des Referenzbetrages erfolgen erstmals ab 1. Jänner 2017 für das Kalenderjahr 2017.
 
+## § 247
+<!-- {"label":"§ 247","id":"NOR40182404","since":"2016-07-09","amended_by":"BGBl. I Nr. 53/2016"} -->
+
+**Schlussbestimmung zu Art. 6 des Bundesgesetzes BGBl. I Nr. 53/2016**
+§ 247. Die §§ 1 Abs. 1 Z 23 und 24 sowie Abs. 5, 3 Z 5 und 6, 5 Abs. 1 Z 6 und 7, 6 Abs. 1 Z 5 und 6, 30a und 84 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2016 treten mit 1. März 2017 in Kraft und sind auf Geburten nach dem 28. Februar 2017 anzuwenden.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
