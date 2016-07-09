@@ -34,12 +34,12 @@ language_status: "official"
 - 10. die Vermarkung und Vermessung der Staatsgrenzen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40138254","since":"2012-04-25","amended_by":"BGBl. I Nr. 31/2012"} -->
+<!-- {"label":"§ 2","id":"NOR40181944","since":"2016-07-09","amended_by":"BGBl. I Nr. 51/2016"} -->
 
 § 2. (1) Unbeschadet der im Liegenschaftsteilungsgesetz, BGBl. Nr. 3/1930, im Ziviltechnikergesetz, BGBl. Nr. 146/1957, und in den Landesgesetzen in den Angelegenheiten der Bodenreform vorgesehenen Befugnisse sind die in § 1 angeführten Aufgaben von dem dem Bundesministerium für Wirtschaft, Familie und Jugend nachgeordneten Bundesamt für Eich- und Vermessungswesen und den Vermessungsämtern zu besorgen.
 (2) Das Bundesamt für Eich- und Vermessungswesen, dessen örtlicher Wirkungsbereich das gesamte Bundesgebiet umfasst, hat die in § 1 Z 1, 3 und 7 bis 10 angeführten Aufgaben zu besorgen.
 (3) Die dem Bundesamt für Eich- und Vermessungswesen nachgeordneten Vermessungsämter haben die übrigen in § 1 angeführten Aufgaben zu besorgen.
-(4) Die Errichtung, die Auflassung und den Sprengel der Vermessungsämter hat der Bundesminister für Wirtschaft, Familie und Jugend nach Maßgabe der Erfordernisse der Landesvermessung durch Verordnung zu bestimmen.
+(4) Die Errichtung, die Auflassung und den Sprengel der Vermessungsämter hat der Bundesminister für Wissenschaft, Forschung und Wirtschaft nach Maßgabe der Erfordernisse der Landesvermessung durch Verordnung zu bestimmen.
 (5) Das Bundesamt für Eich- und Vermessungswesen kann nach Maßgabe der Erfordernisse der Landesvermessung vermessungstechnische Arbeiten von Ingenieurkonsulenten für Vermessungswesen durchführen lassen.
 
 ## § 3
@@ -107,7 +107,7 @@ language_status: "official"
 - 3. zur Ersichtlichmachung der geocodierten (raumbezogenen) Adressen der Grundstücke und der darauf befindlichen Gebäude.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40138257","since":"2012-04-25","amended_by":"BGBl. I Nr. 31/2012"} -->
+<!-- {"label":"§ 9","id":"NOR40181947","since":"2016-07-09","amended_by":"BGBl. I Nr. 51/2016"} -->
 
 § 9. (1) Der Grenzkataster besteht aus dem technischen Operat (Abs. 2), dem Grundstücksverzeichnis (Abs. 3) und dem Adressregister (§ 9a). Er ist, soweit technisch möglich, automationsunterstützt zu führen und mit dem Grundbuch zu verknüpfen (Grundstücksdatenbank).
 (2) Das technische Operat umfasst
@@ -121,13 +121,13 @@ language_status: "official"
 - 3. dessen Gesamtflächenausmaß und das Flächenausmaß der einzelnen Benützungsabschnitte,
 - 4. die sonstigen Angaben zur leichteren Kenntlichmachung und
 - 5. die Eintragungen (§ 11).
-(4) Die näheren Vorschriften über den Umfang und die technische Ausstattung der Grundstücksdatenbank hinsichtlich des technischen Operats und des Grundstücksverzeichnisses erlässt nach den Erfordernissen der Wirtschaftlichkeit und den technischen Gegebenheiten der Bundesminister für Wirtschaft, Familie und Jugend im Einvernehmen mit dem Bundesminister für Justiz durch Verordnung. Hinsichtlich des Abs. 6 ist das Einvernehmen mit dem Bundeskanzler herzustellen.
+(4) Die näheren Vorschriften über den Umfang und die technische Ausstattung der Grundstücksdatenbank hinsichtlich des technischen Operats und des Grundstücksverzeichnisses erlässt nach den Erfordernissen der Wirtschaftlichkeit und den technischen Gegebenheiten der Bundesminister für Wissenschaft, Forschung und Wirtschaft im Einvernehmen mit dem Bundesminister für Justiz durch Verordnung. Hinsichtlich des Abs. 6 ist das Einvernehmen mit dem Bundeskanzler herzustellen.
 (5) Mit den Angaben des Grenzkatasters sind die Eintragungen des Grundbuches über die Eigentümer wiederzugeben.
 (6) Im Grenzkataster sind die Zählsprengel entsprechend der Mitteilung der Bundesanstalt Statistik Österreich wiederzugeben.
 (7) Die Daten aus dem Zentralen Melderegister sind der Vermessungsbehörde zur Erfüllung ihres gesetzlichen Auftrages zur Verfügung zu stellen.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40138269","since":"2012-05-07","amended_by":"BGBl. I Nr. 31/2012"} -->
+<!-- {"label":"§ 9a","id":"NOR40181948","since":"2016-07-09","amended_by":"BGBl. I Nr. 51/2016"} -->
 
 § 9a. (1) Das Adressregister enthält alle geocodierten (raumbezogenen) Adressen von Grundstücken und Gebäuden, die von der örtlich zuständigen Gemeinde vergeben wurden.
 (2) Eine geocodierte Adresse enthält folgende Angaben:
@@ -147,16 +147,16 @@ betreffend das einzelne Haus, die Stiege, einen Pavillon ua.,
 - 2. die repräsentative Koordinate im System der Landesvermessung als räumliche Referenz des Gebäudes,
 - 3. allfällige weitere Adressen, die von der Gemeinde für dieses Gebäude vergeben wurden,
 - 4. allfällige Eigenschaft als Gebäude im Sinne des § 2 Z 1 GWR-Gesetz, BGBl. I Nr. 9/2004,
-- 5. die Funktion(en) des Gebäudes gemäß der Verordnung des Bundesminister für Wirtschaft, Familie und Jugend nach Abs. 4,
+- 5. die Funktion(en) des Gebäudes gemäß der Verordnung des Bundesminister für Wissenschaft, Forschung und Wirtschaft nach Abs. 4,
 - 6. allenfalls die Nutzung des Gebäudes nach den Vorgaben der Gemeinde,
 - 7. von der Gemeinde allenfalls gemachte sonstige Angaben, soweit sie nicht unter Z 8 oder 9 fallen,
 - 8. die Eignung für Wohnzwecke,
 - 9. allenfalls weitere Angaben für das Meldewesen und
 - 10. die vom Adressregister für das Gebäude vergebene Adressnummer.
-(4) Die näheren Vorschriften über die technische Ausstattung des Adressregisters, über die Möglichkeiten der rechtsgültigen Adressierung und über Inhalt und Struktur der Angaben erlässt unter Bedachtnahme auf das Ziel möglichster Vollständigkeit und Richtigkeit der erfassten Adressen und unter Berücksichtigung des Erfordernisses der Wirtschaftlichkeit und des jeweiligen Standes der Wissenschaft und Technik der Bundesminister für Wirtschaft, Familie und Jugend durch Verordnung. Hiebei ist hinsichtlich des Abs. 3 Z 4 das Einvernehmen mit dem Bundeskanzler und hinsichtlich des Abs. 2 Z 8 und Abs. 3 Z 8 und 9 das Einvernehmen mit dem Bundesminister für Inneres herzustellen.
+(4) Die näheren Vorschriften über die technische Ausstattung des Adressregisters, über die Möglichkeiten der rechtsgültigen Adressierung und über Inhalt und Struktur der Angaben erlässt unter Bedachtnahme auf das Ziel möglichster Vollständigkeit und Richtigkeit der erfassten Adressen und unter Berücksichtigung des Erfordernisses der Wirtschaftlichkeit und des jeweiligen Standes der Wissenschaft und Technik der Bundesminister für Wissenschaft, Forschung und Wirtschaft durch Verordnung. Hiebei ist hinsichtlich des Abs. 3 Z 4 das Einvernehmen mit dem Bundeskanzler und hinsichtlich des Abs. 2 Z 8 und Abs. 3 Z 8 und 9 das Einvernehmen mit dem Bundesminister für Inneres herzustellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40138259","since":"2012-04-25","amended_by":"BGBl. I Nr. 31/2012"} -->
+<!-- {"label":"§ 10","id":"NOR40181949","since":"2016-07-09","amended_by":"BGBl. I Nr. 51/2016"} -->
 
 § 10. (1) Im Grenzkataster sind für Grundstücke unter Verwendung der in den Z 1 bis 8 festgelegten Bezeichnungen die Benützungsarten einzutragen:
 - 1. Bauflächen
@@ -167,7 +167,7 @@ betreffend das einzelne Haus, die Stiege, einen Pavillon ua.,
 - 6. Wald
 - 7. Gewässer
 - 8. Sonstige
-(2) Der Bundesminister für Wirtschaft, Familie und Jugend kann mit Verordnung Mindestflächen für auszuweisende Benützungsarten festlegen sowie eine weitere Unterteilung und nähere Beschreibung der in Abs. 1 genannten Benützungsarten vornehmen. Maßgeblich sind hiefür der jeweilige Stand von Wissenschaft und Technik sowie die Erfordernisse der Wirtschaftlichkeit und der Bedürfnisse von Verwaltung und Wirtschaft.
+(2) Der Bundesminister für Wissenschaft, Forschung und Wirtschaft kann mit Verordnung Mindestflächen für auszuweisende Benützungsarten festlegen sowie eine weitere Unterteilung und nähere Beschreibung der in Abs. 1 genannten Benützungsarten vornehmen. Maßgeblich sind hiefür der jeweilige Stand von Wissenschaft und Technik sowie die Erfordernisse der Wirtschaftlichkeit und der Bedürfnisse von Verwaltung und Wirtschaft.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12147439","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
@@ -200,13 +200,13 @@ betreffend das einzelne Haus, die Stiege, einen Pavillon ua.,
 Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerken. Nach erfolgter Berichtigung des Grenzkatasters ist die Anmerkung zu löschen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40138260","since":"2012-04-25","amended_by":"BGBl. I Nr. 31/2012"} -->
+<!-- {"label":"§ 14","id":"NOR40181952","since":"2016-07-09","amended_by":"BGBl. I Nr. 51/2016"} -->
 
 § 14. (1) Die Daten des Grenzkatasters sind öffentlich mit Ausnahme der in §§ 8 Z 2 lit. c, 9a Abs. 2 Z 8 und 9 sowie 9a Abs. 3 Z 6, 7 und 8 enthaltenen Angaben. Die Daten gemäß § 8 Z 2 lit. c sind nur den Vermessungsbefugten und den Behörden in Vollziehung ihrer gesetzlichen Aufgaben zur Verfügung zu stellen.
 (2) Jedermann kann zu den festgesetzten Zeiten den Grenzkataster unter Aufsicht eines Organs des Vermessungsamtes einsehen.
 (3) Die Einsicht hinsichtlich der in der Grundstücksdatenbank geführten Bestandteile des Grenzkatasters ist durch die Ausfertigung von Auszügen zu gewähren und erstreckt sich auch auf Angaben des Grenzkatasters, deren Führung anderen Vermessungsämtern obliegt. Auf Verlangen sind kurze Mitteilungen über Angaben des Grenzkatasters mündlich zu erteilen; statt dessen kann auch die Einsicht in Auszüge oder mit Hilfe geeigneter technischer Vorrichtungen gewährt werden.
 (4) Nach Maßgabe der technischen und personellen Möglichkeiten ist jedermann befugt, in den Grenzkataster mittels automationsunterstützter Datenverarbeitung unmittelbar Einsicht zu nehmen.
-(5) Der Bundesminister für Wirtschaft, Familie und Jugend kann durch Verordnung Auflagen für die Durchführung der Einsichtnahme nach Abs. 4 anordnen, soweit dies zur Sicherung des ordnungsgemäßen Betriebs notwendig ist.
+(5) Der Bundesminister für Wissenschaft, Forschung und Wirtschaft kann durch Verordnung Auflagen für die Durchführung der Einsichtnahme nach Abs. 4 anordnen, soweit dies zur Sicherung des ordnungsgemäßen Betriebs notwendig ist.
 (6) Ingenieurkonsulenten für Vermessungswesen haben in ihrer Funktion als Vermessungsbefugte gemäß § 1 Abs. 1 Z 2 Liegenschaftsteilungsgesetz, BGBl. Nr. 3/1930, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 343/1989, in ihrer Kanzlei die technischen Voraussetzungen für die Einsichtnahme in den Grenzkataster zu schaffen und jedermann Einsicht zu gewähren.
 (7) Die Einsicht in die technischen Unterlagen für die Ersichtlichmachungen gemäß § 9 Abs. 2 Z 2 ist jedoch insoweit zu beschränken, als militärische Interessen dies erfordern.
 
@@ -385,14 +385,14 @@ Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerke
 - 2. wenn sowohl im Grenzkataster als auch im Grundsteuerkataster enthaltene Grundstücke betroffen werden, überdies eine Grenzverhandlung gemäß §§ 24 bis 26 insoweit, als dies zur Festlegung der über den bisherigen Umfang hinausgehenden Grenzen der im Grenzkataster enthaltenen Grundstücke erforderlich ist.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40138262","since":"2012-04-25","amended_by":"BGBl. I Nr. 31/2012"} -->
+<!-- {"label":"§ 36","id":"NOR40181958","since":"2016-07-09","amended_by":"BGBl. I Nr. 51/2016"} -->
 
 § 36. (1) Die Vermessungen in den Katastralgemeinden, in denen ein Neuanlegungsverfahren angeordnet oder abgeschlossen worden ist, sind unter Anschluß an das Festpunktfeld derart vorzunehmen, daß die Lage der Grenzpunkte durch Zahlenangaben gesichert und der Grenzverlauf in der Katastralmappe darstellbar ist.
 (2) Für die Vermessungen in den übrigen Katastralgemeinden ist der Abs. 1 mit der Maßgabe anzuwenden, daß anstelle des Anschlusses an das Festpunktfeld seit ihrer letzten Vermessung unverändert gebliebene Punkte in die Vermessung einzubeziehen sind.
-(3) Die näheren Vorschriften über die Vermessungen gemäß Abs. 1 und 2 sowie über die Fehlergrenzen erläßt nach dem jeweiligen Stand der Wissenschaft und der Technik sowie den Erfordernissen der Wirtschaftlichkeit im Hinblick auf Bodenwert und technische Gegebenheiten der Bundesminister für Wirtschaft, Familie und Jugend durch Verordnung.
+(3) Die näheren Vorschriften über die Vermessungen gemäß Abs. 1 und 2 sowie über die Fehlergrenzen erläßt nach dem jeweiligen Stand der Wissenschaft und der Technik sowie den Erfordernissen der Wirtschaftlichkeit im Hinblick auf Bodenwert und technische Gegebenheiten der Bundesminister für Wissenschaft, Forschung und Wirtschaft durch Verordnung.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40138263","since":"2012-05-07","amended_by":"BGBl. I Nr. 31/2012"} -->
+<!-- {"label":"§ 37","id":"NOR40181959","since":"2016-07-09","amended_by":"BGBl. I Nr. 51/2016"} -->
 
 § 37. (1) Pläne im Sinne des § 35 haben zu enthalten
 - 1. das Datum der Vermessung und der Planausfertigung,
@@ -402,7 +402,7 @@ Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerke
 - 5. die vermessungstechnischen Angaben zur Lagebestimmung der von der Vermessung betroffenen Grenzen und
 - 6. die rechtlich erforderliche elektronische Signatur des Vermessungsbefugten.
 (2) Enthält ein Plan nur Grundstücke, die durch eine neue Flureinteilung bei einem Verfahren der Agrarbehörden in den Angelegenheiten der Bodenreform in der Natur nicht mehr bestehen, sind die die Vermessung und die Kennzeichnung der Grenzen betreffenden Angaben nicht erforderlich.
-(3) Die näheren Vorschriften über die gemäß Abs. 1 Z 3 bis 6 erforderlichen Angaben, die zulässigen Formate und technischen Anforderungen für die Einbringung von Plänen sowie die Inhalte des Protokolls über die Grenzfestlegung gemäß § 43 Abs. 6 erlässt nach dem jeweiligen Stand der Wissenschaft und der Technik sowie den Erfordernissen der Wirtschaftlichkeit im Hinblick auf Bodenwert und technische Gegebenheiten der Bundesminister für Wirtschaft, Familie und Jugend durch Verordnung.
+(3) Die näheren Vorschriften über die gemäß Abs. 1 Z 3 bis 6 erforderlichen Angaben, die zulässigen Formate und technischen Anforderungen für die Einbringung von Plänen sowie die Inhalte des Protokolls über die Grenzfestlegung gemäß § 43 Abs. 6 erlässt nach dem jeweiligen Stand der Wissenschaft und der Technik sowie den Erfordernissen der Wirtschaftlichkeit im Hinblick auf Bodenwert und technische Gegebenheiten der Bundesminister für Wissenschaft, Forschung und Wirtschaft durch Verordnung.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12147468","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
@@ -414,14 +414,14 @@ Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerke
 (3) Die Abgrenzungen der Benützungsarten sind so zu vermessen, daß sie in der Katastralmappe lagerichtig darstellbar sind.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40138264","since":"2012-05-07","amended_by":"BGBl. I Nr. 31/2012"} -->
+<!-- {"label":"§ 39","id":"NOR40181960","since":"2016-07-09","amended_by":"BGBl. I Nr. 51/2016"} -->
 
 § 39. (1) Pläne der im § 1 Abs. 1 Z 1, 3 und 4 sowie Abs. 2 des Liegenschaftsteilungsgesetzes bezeichneten Personen oder Dienststellen bedürfen zu ihrer grundbücherlichen Durchführung einer Bescheinigung des Vermessungsamtes, die innerhalb von 18 Monaten vor dem Einlangen des Antrages auf Verbücherung beim Grundbuchsgericht erteilt worden ist.
-(2) Diese Pläne sind beim Vermessungsamt in automationsunterstützter Form einzubringen und mit einem elektronischen Zeitstempel gemäß § 10 Signaturgesetz, BGBl. I Nr. 190/1999 in der jeweils geltenden Fassung, zu versehen. Pläne von Ingenieurkonsulenten für Vermessungswesen sind direkt aus dem Urkundenarchiv der Ziviltechniker gemäß § 16 Abs. 8 des Ziviltechnikergesetzes 1993, BGBl. Nr. 156/1994 in der jeweils geltenden Fassung, zu übermitteln.
+(2) Diese Pläne sind beim Vermessungsamt in automationsunterstützter Form einzubringen und mit einem elektronischen Zeitstempel zu versehen. Pläne von Ingenieurkonsulenten für Vermessungswesen sind direkt aus dem Urkundenarchiv der Ziviltechniker gemäß § 16 Abs. 8 des Ziviltechnikergesetzes 1993, BGBl. Nr. 156/1994, zu übermitteln.
 (3) Die Bescheinigung ist zu erteilen, wenn
 - 1. der Plan den Voraussetzungen des § 37 und der dazu erlassenen Verordnung sowie des § 43 Abs. 4, 5 und 6 entspricht,
 - 2. eine Erklärung gemäß § 37 Abs. 1 Z 2 zum Zeitpunkt des Einlangens des Antrages beim Vermessungsamt nicht älter als drei Monate ist und
-- 3. der Plan auf den bisherigen Angaben des Grenzkatasters aufbaut und im Grenzkataster durchführbar ist.
+(Anm.: Z 3 tritt mit 1.11.2016 in Kraft)
 (4) Die Bescheinigung umfasst
 - 1. die Festsetzung der für die grundbücherliche Durchführung erforderlichen Grundstücksnummern und
 - 2. erforderlichenfalls die Bedingung, dass ein angemerkter Plan (Vorausplan) oder Anmeldungsbogen vorab grundbücherlich durchgeführt werden muss.
@@ -477,16 +477,16 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 (3) Dem Grundbuchsgericht ist die unmittelbare Einsicht in den Kataster gemäß § 14 Abs. 5 zu gewähren.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40138632","since":"2012-04-25","amended_by":"BGBl. I Nr. 31/2012"} -->
+<!-- {"label":"§ 46","id":"NOR40181964","since":"2016-07-09","amended_by":"BGBl. I Nr. 51/2016"} -->
 
-§ 46. Die Abgabenbehörden des Bundes sind berechtigt, zur automationsunterstützten Erhebung von Abgaben Verknüpfungen von Daten der Abgabenbehörden mit Daten des Grenzkatasters in diesem vorzunehmen. Abgabenrechtlich bedeutsame Änderungen des Grenzkatasters sind den Abgabenbehörden des Bundes automationsunterstützt zur Verfügung zu stellen. Die näheren Vorschriften über die zur Verfügung zu stellenden Daten und die technischen Anforderungen erlässt nach den Erfordernissen der Wirtschaftlichkeit und den technischen Gegebenheiten der Bundesminister für Wirtschaft, Familie und Jugend im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung.
+§ 46. Die Abgabenbehörden des Bundes sind berechtigt, zur automationsunterstützten Erhebung von Abgaben Verknüpfungen von Daten der Abgabenbehörden mit Daten des Grenzkatasters in diesem vorzunehmen. Abgabenrechtlich bedeutsame Änderungen des Grenzkatasters sind den Abgabenbehörden des Bundes automationsunterstützt zur Verfügung zu stellen. Die näheren Vorschriften über die zur Verfügung zu stellenden Daten und die technischen Anforderungen erlässt nach den Erfordernissen der Wirtschaftlichkeit und den technischen Gegebenheiten der Bundesminister für Wissenschaft, Forschung und Wirtschaft im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40138271","since":"2012-05-07","amended_by":"BGBl. I Nr. 31/2012"} -->
+<!-- {"label":"§ 47","id":"NOR40181965","since":"2016-07-09","amended_by":"BGBl. I Nr. 51/2016"} -->
 
 **ABSCHNITT VIII**
 **Verwaltungsabgaben und Kosten**
-§ 47. (1) Für die Ausstellung der in Abs. 2 Z 1 und 2 angeführten Auszüge und für Amtshandlungen nach Abs. 2 Z 3 sind besondere Verwaltungsabgaben zu entrichten, die vom Bundesminister für Wirtschaft, Familie und Jugend entsprechend dem dadurch entstehenden Aufwand in Bauschbeträgen durch Verordnung festzusetzen sind. Die Bauschbeträge sind nach der für die Durchführung erforderlichen Zeit, nach der Zahl der erforderlichen Amtsorgane und nach den anfallenden durchschnittlichen Barauslagen und Kosten (Drucksorten, Material, Reisekosten, Postgebühren und Kosten der automationsunterstützten Datenverarbeitung) zu ermitteln. Ändert sich der so ermittelte Aufwand um mehr als 20 vH, ist eine Neufestsetzung der besonderen Verwaltungsabgaben vorzunehmen.
+§ 47. (1) Für die Ausstellung der in Abs. 2 Z 1 und 2 angeführten Auszüge und für Amtshandlungen nach Abs. 2 Z 3 sind besondere Verwaltungsabgaben zu entrichten, die vom Bundesminister für Wissenschaft, Forschung und Wirtschaft entsprechend dem dadurch entstehenden Aufwand in Bauschbeträgen durch Verordnung festzusetzen sind. Die Bauschbeträge sind nach der für die Durchführung erforderlichen Zeit, nach der Zahl der erforderlichen Amtsorgane und nach den anfallenden durchschnittlichen Barauslagen und Kosten (Drucksorten, Material, Reisekosten, Postgebühren und Kosten der automationsunterstützten Datenverarbeitung) zu ermitteln. Ändert sich der so ermittelte Aufwand um mehr als 20 vH, ist eine Neufestsetzung der besonderen Verwaltungsabgaben vorzunehmen.
 (2) Auszüge und Amtshandlungen im Sinne des Abs. 1 sind
 - 1. Auszüge aus dem Grundstücksverzeichnis,
 - 2. Auszüge aus dem technischen Operat,
@@ -496,7 +496,7 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 (5) Die besonderen Verwaltungsabgaben gemäß Abs. 2 und die Gerichtsgebühren für Abschriften aus dem Grundbuch gemäß Abs. 3 sind vom Bundesamt für Eich- und Vermessungswesen automationsunterstützt vorzuschreiben.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40100068","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
+<!-- {"label":"§ 48","id":"NOR40181966","since":"2016-07-09","amended_by":"BGBl. I Nr. 51/2016"} -->
 
 § 48. (1) Neben den in § 47 angeführten Auszügen, Abschriften und Kopien werden die im Rahmen der Aufgabenerfüllung der Landesvermessung gemäß § 1 erstellten raum- und ortsbezogenen Daten (Geobasisdaten) als Standardprodukte und nach Maßgabe der vorhandenen technischen Möglichkeiten im Rahmen von Geobasisdiensten abgegeben.
 (2) Einschränkungen sind aus den in § 2 Abs. 3 und § 3 des Informationsweiterverwendungsgesetzes, BGBl. I Nr. 135/2005, in der jeweils geltenden Fassung angeführten Gründen zulässig.
@@ -507,7 +507,7 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 - 2. Gebietskörperschaften, soweit die Abfrage im Rahmen der Hoheitsverwaltung erforderlich ist,
 - 3. die Bundesanstalt Statistik Österreich für statistische Zwecke und
 - 4. Feuerwehren und Rettungsdienste für Aufgaben des Krisenmanagements und des Rettungseinsatzes.
-(6) Die für Abfragen und Auszüge aus dem Adressregister erzielten Einnahmen sind nach Abzug des laufenden Aufwandes des Bundes für den Betrieb des Adressregisters den Gemeinden anteilsmäßig nach Anzahl der im Adressregister zum 31. Dezember jeden Jahres enthaltenen Adressen als Abgeltung ihres Aufwandes jährlich im nachhinein zu überweisen.
+(6) Die für Abfragen und Auszüge aus dem Adressregister erzielten Einnahmen sind den Gemeinden anteilsmäßig nach Anzahl der im Adressregister zum 31. Dezember jeden Jahres enthaltenen Adressen als Abgeltung ihres Aufwandes jährlich im Nachhinein zu überweisen.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12147479","since":"1969-01-01"} -->
@@ -567,7 +567,7 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 § 56. (Anm.: Änderung des Allgemeinen Grundbuchsanlegungsgesetzes, BGBl. Nr. 2/1930)
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40150009","since":"2013-07-17","amended_by":"BGBl. I Nr. 129/2013"} -->
+<!-- {"label":"§ 57","id":"NOR40181968","since":"2016-07-09","amended_by":"BGBl. I Nr. 51/2016"} -->
 
 **ABSCHNITT XIII**
 **Schlußbestimmungen**
@@ -598,13 +598,14 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 - 22. die Verordnung zur Änderung der Verordnung über die Veröffentlichung kartographischer Darstellungen vom 20. Februar 1944, DRGBl. I S. 57;
 - 23. die Dritten Durchführungsbestimmungen zur Verordnung über die Veröffenlichung kartographischer Darstellungen vom 21. Februar 1944, DRGBl. I S. 58.
 (4) § 51 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
-(5) § 8, § 9 Abs. 1, 4 und 6, die §§ 9a und 10, § 13 Abs. 4 und 5, § 14 Abs. 1, § 44 Abs. 3, § 46, § 47 Abs. 1 erster Satz, 47a Abs. 2 und 4, in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2004, treten am 1. März 2004 in Kraft. Zugleich tritt der Anhang in der zu diesem Zeitpunkt geltenden Fassung außer Kraft. § 47a Abs. 1 und 3, in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2004, tritt am 1. Jänner 2005 in Kraft. Der Bundesminister für Wirtschaft, Familie und Jugend ist ermächtigt, von dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 9/2004 folgenden Tag an alle erforderlichen Maßnahmen zu treffen, damit der Zugang zum Adressregister gemäß § 47a gegeben ist. Dies umfasst auch die Erlassung der Verordnung gemäß § 47a Abs. 2.
-(6) § 8 Z 2, § 9 Abs. 1, 2 und 7, § 14 Abs. 1, § 18, § 20, § 37, § 39, § 43Abs. 5 und 6, § 45, § 46, § 47 Abs. 2 Z 3 und Abs. 3 in der Fassung des BGBl. I Nr. 100/2008 treten mit 1. Jänner 2009 in Kraft. Der Zeitpunkt der technischen Umsetzung des Geschäftsregisters und der Trennstücktabelle gemäß § 9 Abs. 2 Z 4 sowie der Ersichtlichmachung gemäß § 8 Z 2 lit. c wird nach Maßgabe der technischen und personellen Möglichkeiten mit Verordnung des Bundesministers für Wirtschaft, Familie und Jugend festgesetzt.
+(5) § 8, § 9 Abs. 1, 4 und 6, die §§ 9a und 10, § 13 Abs. 4 und 5, § 14 Abs. 1, § 44 Abs. 3, § 46, § 47 Abs. 1 erster Satz, 47a Abs. 2 und 4, in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2004, treten am 1. März 2004 in Kraft. Zugleich tritt der Anhang in der zu diesem Zeitpunkt geltenden Fassung außer Kraft. § 47a Abs. 1 und 3, in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2004, tritt am 1. Jänner 2005 in Kraft. Der Bundesminister für Wissenschaft, Forschung und Wirtschaft ist ermächtigt, von dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 9/2004 folgenden Tag an alle erforderlichen Maßnahmen zu treffen, damit der Zugang zum Adressregister gemäß § 47a gegeben ist. Dies umfasst auch die Erlassung der Verordnung gemäß § 47a Abs. 2.
+(6) § 8 Z 2, § 9 Abs. 1, 2 und 7, § 14 Abs. 1, § 18, § 20, § 37, § 39, § 43Abs. 5 und 6, § 45, § 46, § 47 Abs. 2 Z 3 und Abs. 3 in der Fassung des BGBl. I Nr. 100/2008 treten mit 1. Jänner 2009 in Kraft. Der Zeitpunkt der technischen Umsetzung des Geschäftsregisters und der Trennstücktabelle gemäß § 9 Abs. 2 Z 4 sowie der Ersichtlichmachung gemäß § 8 Z 2 lit. c wird nach Maßgabe der technischen und personellen Möglichkeiten mit Verordnung des Bundesministers für Wissenschaft, Forschung und Wirtschaft festgesetzt.
 (7) Verordnungen zur Vollziehung dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie dürfen frühestens gleichzeitig mit dem Inkrafttreten der durchzuführenden Gesetzesbestimmung wirksam werden.
 (8) Bis zur Erlassung einer Verordnung gemäß § 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2008 bleibt § 46 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 100/2008 in Kraft.
 (9) Mit erfolgter Umschreibung des Grundbuches gemäß § 2a Abs. 1 GUG sind je Katastralgemeinde alle umgeschriebenen Grundstücke im Amtsblatt für das Vermessungswesen kundzumachen. Innerhalb von sechs Monaten nach dieser Kundmachung können die betroffenen Eigentümer Rechtsmittel oder Rechtsbehelfe hinsichtlich der Richtigkeit der Grenzkatastereigenschaft der umgeschriebenen Grundstücke beim Vermessungsamt erheben. Nach Ablauf von sechs Monaten nach Kundmachung im Amtsblatt für das Vermessungswesen können keine Rechtsmittel oder Rechtsbehelfe mehr gegen die Einverleibung eines Grundstückes in den Grenzkataster mehr erhoben werden.
 (10) § 3 Abs. 2 und Abs. 4, § 9a Abs. 2 Z 7, § 18a Abs. 2, § 37 Abs. 3, § 39 Abs. 5, § 43 Abs. 4 und Abs. 6, § 47 Abs. 5, § 57 Abs. 9 in der Fassung BGBl. I Nr. 31/2012 treten mit 7. Mai 2012 in Kraft.
 (11) Die §§ 3 Abs. 4 und 51 Abs. 4 treten am 1. Jänner 2014 in Kraft.
+(12) § 2 Abs. 1, § 3, § 8 Z 2 lit. a, § 9 Abs. 2 Z 4, § 11 Abs. 1 Z 2 und 3, § 12 Abs. 4, § 14 Abs. 1, § 15 Abs. 1 Z 2, § 17 Z 5, § 18a, § 18b, § 20, § 22 Abs. 1, § 32b, § 36 Abs. 1, § 37 Abs. 1 Z 2, § 39 Abs. 3 Z 3, § 40 Abs. 1 und 3, § 43 Abs. 6 und 7, § 44 Abs. 1, § 52 Z 7 und § 60 in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2016 treten mit 1. November 2016 in Kraft. § 32a, § 36 Abs. 2 und § 37 Abs. 1 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2016 treten mit 31. März 2017 in Kraft. Verfahren gemäß § 18a, die vor dem 1. November 2016 bei der Vermessungsbehörde anhängig sind, sind nach den Bestimmungen dieses Bundesgesetzes, in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2013, fortzuführen.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12147488","since":"1969-01-01"} -->
@@ -612,8 +613,8 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 § 58. (Anm.: Änderung des Gebührengesetzes 1957, BGBl. Nr. 267/1957)
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40138268","since":"2012-04-25","amended_by":"BGBl. I Nr. 31/2012"} -->
+<!-- {"label":"§ 59","id":"NOR40181969","since":"2016-07-09","amended_by":"BGBl. I Nr. 51/2016"} -->
 
-§ 59. (1) Mit der Vollziehung dieses Bundesgesetzes mit Ausnahme der §§ 12 Abs. 3, 25 Abs. 4, 49, 50, 53 bis 56 und 58 ist der Bundesminister für Wirtschaft, Familie und Jugend, hinsichtlich des § 9a Abs. 3 Z 4 und des § 44 Abs. 2 im Einvernehmen mit dem Bundeskanzler, hinsichtlich des § 1 Z 10, des § 9 Abs. 7 und des § 9a Abs. 2 Z 8 und Abs. 3 Z 8 und 9 im Einvernehmen mit dem Bundesminister für Inneres, hinsichtlich der §§ 46 bis 48 im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich der §§ 5 Abs. 1, 3 und 4, 7, 9 Abs.1, 4 und 5, 39, 43 Abs. 3, 44 Abs. 1, 45, 47 Abs. 3 und 52 im Einvernehmen mit der Bundesministerin für Justiz und hinsichtlich des § 14 Abs. 7 im Einvernehmen mit dem Bundesminister für Landesverteidigung und Sport betraut.
+§ 59. (1) Mit der Vollziehung dieses Bundesgesetzes mit Ausnahme der §§ 12 Abs. 3, 25 Abs. 4, 49, 50, 53 bis 56 und 58 ist der Bundesminister für Wissenschaft, Forschung und Wirtschaft, hinsichtlich des § 9a Abs. 3 Z 4 und des § 44 Abs. 2 im Einvernehmen mit dem Bundeskanzler, hinsichtlich des § 1 Z 10, des § 9 Abs. 7 und des § 9a Abs. 2 Z 8 und Abs. 3 Z 8 und 9 im Einvernehmen mit dem Bundesminister für Inneres, hinsichtlich der §§ 46 bis 48 im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich der §§ 5 Abs. 1, 3 und 4, 7, 9 Abs.1, 4 und 5, 39, 43 Abs. 3, 44 Abs. 1, 45, 47 Abs. 3 und 52 im Einvernehmen mit der Bundesministerin für Justiz und hinsichtlich des § 14 Abs. 7 im Einvernehmen mit dem Bundesminister für Landesverteidigung und Sport betraut.
 (2) Mit der Vollziehung der §§ 12 Abs. 3, 25 Abs. 4, 49, 50 und 53 bis 56 ist der Bundesminister für Justiz, hinsichtlich des § 53 Z 2, soweit es sich um die Gebührenbefreiung handelt, im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 (3) Mit der Vollziehung des § 58 ist der Bundesminister für Finanzen betraut.
