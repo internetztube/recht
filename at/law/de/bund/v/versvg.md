@@ -1613,7 +1613,7 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 - 2. Auf Gruppenversicherte, die vor dem 1. Jänner 1995 in eine Gruppenversicherung eingetreten sind, ist er mit der Maßgabe anzuwenden, daß bei der Berechnung der Einzelversicherungsprämie die Versicherungsdauer im Gruppenversicherungsvertrag nur im Ausmaß der in der Prämienkalkulation der Gruppenversicherung enthaltenen Alterungsrückstellung zu berücksichtigen ist. Diese Versicherten haben überdies nach dem 31. Dezember 1994 das Recht, die volle Anwendung des § 178m gegen Zahlung einer höheren Prämie zu verlangen, die für diese Fälle vom Versicherer in seinem Tarif angemessen festzusetzen ist.
 
 ## § 191c
-<!-- {"label":"§ 191c","id":"NOR40168846","since":"2015-02-21","amended_by":"BGBl. I Nr. 34/2015"} -->
+<!-- {"label":"§ 191c","id":"NOR40182079","since":"2016-07-09","amended_by":"BGBl. I Nr. 50/2016"} -->
 
 § 191c. (1) § 178c Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 447/1996 tritt mit 1. September 1996 in Kraft.
 (2) Die Aufhebung des § 5a und die §§ 5b, 165a sowie 191b Abs. 3 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1997 treten mit 1. Jänner 1997 in Kraft.
@@ -1630,6 +1630,7 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 (13) § 1c und die Aufnahme des § 1c in den § 15a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2013, treten mit 21. Dezember 2012 in Kraft und sind auf Versicherungsverträge anzuwenden, bei denen der Abschluss eines neuen Vertrags nach dem 20. Dezember 2012 erfolgt. § 1d und die Aufnahme des § 1d in den § 15a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2013, treten mit 1. Jänner 2013 in Kraft und sind auf Versicherungsverträge, Änderungen oder Kündigungen derselben anzuwenden, soweit sie nach dem 31. Dezember 2012 abgeschlossen werden oder erfolgen. Die §§ 41b und 178g Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2013 treten mit 1. Jänner 2013 in Kraft.
 (14) § 36 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2013, tritt mit 1. Februar 2013 in Kraft und ist auf Verträge anzuwenden, die ab diesem Zeitpunkt geschlossen werden.
 (15) § 1c, § 5a Abs. 6, § 5b Abs. 2 Z 3, § 5c Abs. 2 Z 2, § 11d, § 158j Abs. 2 und § 165a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 treten mit 1. Jänner 2016 in Kraft.
+(16) § 1b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 tritt mit 1. Juli 2016 in Kraft und ist auf Erklärungen anzuwenden, die nach diesem Zeitpunkt abgegeben werden.
 
 ## § 191d
 <!-- {"label":"§ 191d","id":"NOR12041199","since":"1999-08-14","amended_by":"BGBl. I Nr. 150/1999"} -->
@@ -1664,6 +1665,14 @@ Mit diesem Bundesgesetz wird die Richtlinie 2004/113/EG des Rates vom 13. Dezemb
 **Umsetzung**
 **(Anm.: aus BGBl. I Nr. 48/2001, zu BGBl. Nr. 2/1959)**
 Mit diesem Bundesgesetz wird die Richtlinie 1999/44/EG zu bestimmten Aspekten des Verbrauchsgüterkaufs und der Garantien für Verbrauchsgüter, ABl. Nr. L 171 vom 7. Juli 1999, S 12, umgesetzt.
+
+## Art. 25
+<!-- {"label":"Art. 25","id":"NOR40182080","since":"2016-07-09"} -->
+
+**Artikel 25**
+**Notifikationshinweis**
+**(Anm.: aus BGBl. I Nr. 50/2016, zu § 1b, BGBl. Nr. 2/1959)**
+Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft (kodifizierter Text), ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer: 2016/142/A).
 
 ## Art. 32
 <!-- {"label":"Art. 32","id":"NOR12160352","since":"1998-01-01"} -->
