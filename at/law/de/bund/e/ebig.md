@@ -106,8 +106,17 @@ language_status: "official"
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40137382","since":"2012-04-01"} -->
+<!-- {"label":"§ 10","id":"NOR40182030","since":"2016-07-09","amended_by":"BGBl. I Nr. 50/2016"} -->
 
 **Inkrafttreten**
 § 10. (1) Dieses Bundesgesetz tritt mit 1. April 2012 in Kraft.
 (2) Am Tag des Inkrafttretens ist der Kommission entsprechend Art. 21 der Verordnung dieses Bundesgesetz zur Kenntnis zu bringen.
+(3) § 2 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 tritt mit 1. Juli 2016 in Kraft.
+
+## Art. 25
+<!-- {"label":"Art. 25","id":"NOR40182031","since":"2016-07-09"} -->
+
+**Artikel 25**
+**Notifikationshinweis**
+**(Anm.: aus BGBl. I Nr. 50/2016, zu § 2, BGBl. I Nr. 12/2012)**
+Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft (kodifizierter Text), ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer: 2016/142/A).
