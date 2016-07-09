@@ -1736,7 +1736,7 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 (3) Im Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bestehende Verordnungen (Satzungen), die auf Grund des Handelskammergesetzes, BGBl. Nr. 182/1946, in der Fassung BGBl. Nr. 661/1994 erlassen wurden, bleiben aufrecht, soweit sie nicht im Widerspruch zu den Bestimmungen dieses Bundesgesetzes stehen.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40163086","since":"2014-07-10","amended_by":"BGBl. I Nr. 46/2014"} -->
+<!-- {"label":"§ 150","id":"NOR40182100","since":"2016-07-09","amended_by":"BGBl. I Nr. 50/2016"} -->
 
 **Inkrafttreten**
 § 150. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1999 in Kraft.
@@ -1744,6 +1744,7 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 (3) Mit Inkrafttreten dieses Bundesgesetzes treten mit Ausnahme der in § 149 Abs. 3 angeführten Bestimmungen das Handelskammergesetz, BGBl. Nr. 182/1946, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 661/1994, und das Handelskammermitgliedergesetz, BGBl. Nr. 161/1947, außer Kraft.
 (4) § 73 Abs. 5 und § 73 Abs. 7 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes, frühestens jedoch mit 1. August 2010 in Kraft.
 (5) § 57 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 tritt mit 1. Jänner 2015 in Kraft.
+(5a) § 74 Abs. 2 und 4 sowie § 78 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2014 treten mit 1. Juli 2016 in Kraft.
 (6) Verordnungen auf Grund dieses Bundesgesetzes können bereits mit dem seiner Kundmachung folgenden Tag erlassen werden; sie treten frühestens mit dem in Abs. 1 bezeichneten Zeitpunkt in Kraft.
 
 ## § 151
@@ -1946,6 +1947,14 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 **(Anm.: aus BGBl. I Nr. 3/2012, zu § 119, BGBl. I Nr. 103/1998)**
 § 2. (1) § 119 tritt am 1.1.2014 in Kraft.
 (2) Satzungsbestimmungen zur Durchführung des § 119 können bereits ab dem auf die Kundmachung des Gesetzes folgenden Tag erlassen werden; sie treten frühestens mit dem in Abs. 1 bezeichneten Zeitpunkt in Kraft.
+
+## Art. 25
+<!-- {"label":"Art. 25","id":"NOR40182097","since":"2016-07-09"} -->
+
+**Artikel 25**
+**Notifikationshinweis**
+**(Anm.: aus BGBl. I Nr. 50/2016, zu den §§ 74 und 78, BGBl. I Nr. 103/1998)**
+Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft (kodifizierter Text), ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer: 2016/142/A).
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40026369","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
