@@ -5781,6 +5781,12 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 - 2. rückwirkend mit 1. Juni 2012 § 60 Abs. 3;
 - 3. rückwirkend mit 1. Jänner 2015 § 218 Abs. 1a.
 
+## § 356
+<!-- {"label":"§ 356","id":"NOR40182397","since":"2016-07-09","amended_by":"BGBl. I Nr. 53/2016"} -->
+
+**Schlussbestimmung zu Art. 5 des Bundesgesetzes BGBl. I Nr. 53/2016**
+§ 356. Die §§ 4 Z 3 und 4, 4a Abs. 1 Z 4 und 5, 6 Abs. 1 Z 6 und 7 sowie Abs. 3a Z 4 und 5, 7 Abs. 1 Z 5 und 6, 16 Abs. 5 Z 4 und 5, 23a, 24e Z 2 und 107a Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2016 treten mit 1. März 2017 in Kraft und sind auf Geburten nach dem 28. Februar 2017 anzuwenden.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
