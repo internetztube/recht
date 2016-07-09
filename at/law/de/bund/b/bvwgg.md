@@ -289,12 +289,13 @@ Die Geschäftsverteilungsübersicht ist durch Aushang an der Amtstafel zur öffe
 § 26. Soweit sich die in diesem Bundesgesetz verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40146362","since":"2014-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR40182027","since":"2016-07-09","amended_by":"BGBl. I Nr. 50/2016"} -->
 
 **Inkrafttreten**
 § 27. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2014 in Kraft. Gleichzeitig tritt das Asylgerichtshofgesetz – AsylGHG, BGBl. I Nr. 4/2008, außer Kraft.
 (2) Die Wahl- und Ersatzmitglieder des ersten Geschäftsverteilungsausschusses sind möglichst bis 1. November 2013 von der Vollversammlung aus der Mitte der ernannten Mitglieder sowie der gemäß Art. 151 Abs. 51 Z 7 B-VG überzuleitenden Mitglieder des Asylgerichtshofes zu wählen. Dieser hat bis 20. Dezember 2013 die erste Geschäftsverteilung für den Tätigkeitszeitraum vom 1. Jänner 2014 bis 31. Jänner 2015 zu beschließen.
 (3) Mit 1. Jänner 2014 zu Mitgliedern des Bundesverwaltungsgerichtes werdende Mitglieder des Asylgerichtshofes dürfen mit der Wahrnehmung der Aufgaben eines Arbeitsplatzes in einer Außenstelle des Bundesverwaltungsgerichtes nur mit ihrer Zustimmung betraut werden. Für eine Verwendung auf einer Planstelle in der Außenstelle ernannte Mitglieder des Asylgerichtshofes dürfen mit der Wahrnehmung der Aufgaben eines Arbeitsplatzes in der Dienststelle am Sitz oder in einer anderen Außenstelle des Bundesverwaltungsgerichtes nur mit ihrer Zustimmung betraut werden.
+(4) § 21 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 tritt mit 1. Juli 2016 in Kraft.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40146363","since":"2014-01-01"} -->
@@ -311,3 +312,11 @@ Die Geschäftsverteilungsübersicht ist durch Aushang an der Amtstafel zur öffe
 
 **Vollziehung**
 § 29. Mit der Vollziehung dieses Bundesgesetzes ist, soweit darin nicht anderes bestimmt ist, der Bundeskanzler betraut.
+
+## Art. 25
+<!-- {"label":"Art. 25","id":"NOR40182028","since":"2016-07-09"} -->
+
+**Artikel 25**
+**Notifikationshinweis**
+**(Anm.: aus BGBl. I Nr. 50/2016, zu § 21, BGBl. I Nr. 10/2013)**
+Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft (kodifizierter Text), ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer: 2016/142/A).
