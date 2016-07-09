@@ -610,7 +610,7 @@ ist nicht zulässig.
 § 43. Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogene Ausdrücke sind geschlechtsneutral zu verstehen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40172785","since":"2015-07-31","amended_by":"BGBl. I Nr. 86/2015"} -->
+<!-- {"label":"§ 44","id":"NOR40182046","since":"2016-07-09","amended_by":"BGBl. I Nr. 50/2016"} -->
 
 **In-Kraft-Treten**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft.
@@ -640,6 +640,7 @@ entfallen.
 (17) § 12 Abs. 1, § 13 Abs. 4 Z 1 und 2, § 35 und § 45 Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2011 treten mit 1. Jänner 2012 in Kraft. Die für die Aufnahme der Tätigkeit der KommAustria in Angelegenheiten des Medienkooperations- und förderungs-Transparenzgesetz (MedKF-TG) notwendigen organisatorischen und personellen Maßnahmen können bereits vor Inkrafttreten der Regelungen des MedKF-TG getroffen werden.
 (18) § 3, § 4, § 19, § 22, § 24, § 30, §§ 36 bis 39 und § 41 sowie alle Abschnittsbezeichnungen und Paragraphenüberschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2013 treten mit 1. Jänner 2014 in Kraft. Die Funktionsperiode der im Zeitpunkt der Kundmachung des Bundesgesetzes BGBl. I Nr. 84/2013 tätigen Mitglieder- und Ersatzmitglieder des Bundeskommunikationssenates wird bis zum Ablauf des 31. Dezember 2013 erstreckt.
 (19) § 2 Abs. 1, § 13 Abs. 3, 4 und 6, § 30 Abs. 4, § 39 Abs. 1 und § 40 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2015 treten mit 1. August 2015 in Kraft.
+(20) § 17 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 tritt mit 1. Juli 2016 in Kraft.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40176225","since":"2015-11-27","amended_by":"BGBl. I Nr. 134/2015"} -->
@@ -664,3 +665,11 @@ entfallen.
 
 **Vollziehung**
 § 46. Die Vollziehung dieses Bundesgesetzes obliegt, soweit sie nicht der Bundesregierung oder dem Bundesminister für Verkehr, Innovation und Technologie obliegt, dem Bundeskanzler. Die Vollziehung der § 21 Abs. 1 erster Satz, § 26 Abs. 1 erster Satz, § 29 Abs. 1 erster Satz, § 30 Abs. 1 erster Satz, § 33 Abs. 1 erster Satz, § 34 Abs. 1 zweiter Satz, § 34a Abs. 1 zweiter Satz und § 35 Abs. 1 zweiter Satz obliegt dem Bundesminister für Finanzen.
+
+## Art. 25
+<!-- {"label":"Art. 25","id":"NOR40182047","since":"2016-07-09"} -->
+
+**Artikel 25**
+**Notifikationshinweis**
+**(Anm.: aus BGBl. I Nr. 50/2016, zu § 17, BGBl. I Nr. 32/2001)**
+Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft (kodifizierter Text), ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer: 2016/142/A).
