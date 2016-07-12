@@ -65,10 +65,10 @@ language_status: "official"
 (2) Von der Wiederholung eines Semesters gemäß Abs. 1 kann abgesehen werden, wenn trotz des Mangels in einem Unterrichtsgegenstand erwartet werden kann, daß der Schüler bis zum Ende der Ausbildung das für die Berufsausübung notwendige Wissen und Können erwirbt; hiebei ist insbesondere auf die Erfordernisse bei der Abschlußprüfung Bedacht zu nehmen. Die diesbezügliche Entscheidung auf Grund eines Antrages des Schülers obliegt dem Schulleiter unter Anwendung der Bestimmungen des AVG.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40163013","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 7","id":"NOR40182147","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Abschlußprüfung**
-§ 7. (1) Die Ausbildung zum Leibeserzieher an Schulen ist durch eine Befähigungsprüfung, die übrigen Ausbildungen sind durch Abschlußprüfungen abzuschließen.
+§ 7. (1) Die Ausbildung zum Bewegungserzieher an Schulen ist durch eine Befähigungsprüfung, die übrigen Ausbildungen sind durch Abschlußprüfungen abzuschließen.
 (2) Der zuständige Bundesminister hat durch Verordnung unter Bedachtnahme auf den Lehrplan der betreffenden Art der Sportlehrerausbildung, insbesondere auf das Bildungsziel dieser Ausbildung, die Prüfungsgegenstände festzulegen.
 (3) Die Prüfung ist vor einer Kommission abzulegen. Der Vorsitzende dieser Kommission ist vom zuständigen Bundesminister zu bestellen. Der Vorsitzende muß Fachmann auf dem Gebiet des Sportwesens sein und eine entsprechende pädagogische Ausbildung besitzen. Die weiteren Mitglieder haben die betreffenden Unterrichtsgegenstände unterrichtende Lehrer zu sein.
 
@@ -141,7 +141,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (2) Lehrgänge an Bundesanstalten für Leibeserziehung, die vor dem Inkrafttreten dieses Bundesgesetzes begonnen wurden, sind nach den bisherigen Vorschriften zum Abschluß zu führen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40169426","since":"2015-03-26","amended_by":"BGBl. I Nr. 38/2015"} -->
+<!-- {"label":"§ 12","id":"NOR40182153","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Inkrafttreten**
 § 12. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -155,6 +155,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 - 2. § 3 Abs. 3 lit. a und b tritt mit 1. September 2006 in Kraft.
 (6) § 3 Abs. 1, § 7 Abs. 2 und 3, § 10 Abs. 3, § 10a Abs. 1 und 3 sowie § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2014 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (7) § 10a Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2015 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(8) Die Überschrift des Bundesgesetzes, § 1, § 2 Abs. 1 und 2, § 3 Abs. 1, 2 und 3, § 3a samt Überschrift, § 4 Abs. 1 und 2, die Überschrift des § 7 sowie § 7 Abs. 3, § 8 Abs. 2, § 9 samt Überschrift, § 10 Abs. 2 und 3, § 10a Abs. 1, 4, 5 und 7 sowie § 10b Abs. 1, 2, 3, 4, 5, 8 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2016 treten mit 1. September 2016 in Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40163017","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
