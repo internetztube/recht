@@ -218,7 +218,7 @@ des Studierenden, seiner Eltern und seines Ehegatten oder eingetragenen Partners
 (2) Der Nachweis des günstigen Studienerfolges muß spätestens bis zum Ende der Antragsfrist erworben werden, um einen Anspruch auf Studienbeihilfe für das jeweilige Semester zu begründen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40096531","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
+<!-- {"label":"§ 17","id":"NOR40181977","since":"2016-07-12","amended_by":"BGBl. I Nr. 54/2016"} -->
 
 **Studienwechsel**
 § 17. (1) Ein günstiger Studienerfolg liegt nicht vor, wenn der Studierende
@@ -231,7 +231,7 @@ des Studierenden, seiner Eltern und seines Ehegatten oder eingetragenen Partners
 - 3. Studienwechsel, die unmittelbar nach Absolvierung der Reifeprüfung einer höheren Schule erfolgen, wenn für das während des Besuchs der höheren Schule betriebene Studium keine Studienbeihilfe bezogen wurde,
 - 4. die Aufnahme eines Doktoratsstudiums gemäß § 15 Abs. 3.
 (3) Nicht als Studienwechsel im Sinne des § 17 Abs. 1 Z 1 und 2 gilt der Wechsel von der Studienrichtung Medizin zur Studienrichtung Zahnmedizin für Studierende, die die Studienrichtung Medizin vor dem Studienjahr 1998/99 aufgenommen haben und den Studienwechsel spätestens im Sommersemester 2001 vornehmen.
-(4) Ein Studienwechsel im Sinne des Abs. 1 Z 2 ist nicht mehr zu beachten, wenn die Studierenden in dem nunmehr gewählten Studium so viele Semester wie in den vor dem Studienwechsel betriebenen Studien zurückgelegt haben. Anerkannte Prüfungen aus dem Vorstudium verkürzen diese Wartezeiten; dabei ist auf ganze Semester aufzurunden.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 54/2016)
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40162464","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
@@ -1008,7 +1008,7 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (2) Die Verordnungen des Bundesministers für Wissenschaft, Forschung und Kunst, BGBl. Nr. 686/1995, und der Bundesministerin für Unterricht und kulturelle Angelegenheiten, BGBl. Nr. 810/1995, treten mit Ablauf des 31. August 1996 außer Kraft.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40184295","since":"2016-07-09","amended_by":"BGBl. I Nr. 50/2016"} -->
+<!-- {"label":"§ 78","id":"NOR40182010","since":"2016-07-12","amended_by":"BGBl. I Nr. 54/2016"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -1043,7 +1043,8 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (30) § 19, § 42, § 45 Abs.1, § 46 und § 52b Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (31) § 6 Abs. 4 lit. b, § 15 Abs. 3 und 6, § 20 Abs. 1, § 28, § 30 Abs. 2, § 31 Abs. 3, § 32 Abs. 1, § 39 Abs. 7, § 51 Abs. 2, 3 und 6, § 54 Abs. 2, § 56d Abs. 3, § 58 Abs. 2, § 61 Abs. 1, § 62 Abs. 4, § 67 Abs. 1, § 68a und § 75 Abs. 33 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, treten mit 1. September 2014 in Kraft.
 (32) § 31 Abs. 4 und § 49 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, treten mit 1. Jänner 2015 in Kraft.
-(Anm.: Abs. 33 und 34 wurden nicht vergeben)
+(33) § 3 Abs. 2, 4 und 5, § 13 Abs. 1, § 15 Abs. 1, 4 und 6, § 17 Abs. 2 und 3, § 18 Abs. 1, 4, 5 und 6, § 19 Abs. 3 und 6, § 20 Abs. 1 und 2, § 27 Abs. 3, § 30 Abs. 5a, § 32 Abs. 2, § 37 Abs. 1, § 38, § 40 Abs. 5a, 6 und 7, § 41 Abs. 3, § 48 Abs. 1, § 49 Abs. 1, § 50 Abs. 6, § 51 Abs. 1 und Abs. 3, § 55, § 68 Abs. 1, § 69 sowie § 75 Abs. 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2016 treten mit 1. September 2016 in Kraft.
+(34) § 1 Abs. 1 und 2, § 26 Abs. 2, 3 und 4, § 35 Abs. 1 und 2, § 52b, § 52d sowie § 75 Abs. 34, 36 und 37 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2016 treten mit 1. September 2017 in Kraft.
 (35) § 39 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 tritt mit 1. Juli 2016 in Kraft.
 
 ## Art. 25
