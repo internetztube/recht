@@ -131,7 +131,7 @@ Sonstige Schulgebühren dürfen nicht eingehoben werden.
 (6) Die Anzahl der Klassen an Unterstufen von allgemein bildenden höheren Schulen, an denen Modellversuche durchgeführt werden, darf 10 vH der Anzahl der Klassen an Unterstufen von allgemein bildenden höheren Schulen im Bundesgebiet nicht übersteigen. Dieser Absatz gilt sinngemäß für private allgemein bildende höhere Schulen mit Öffentlichkeitsrecht.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40169417","since":"2015-09-01","amended_by":"BGBl. I Nr. 38/2015"} -->
+<!-- {"label":"§ 8","id":"NOR40182158","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **§ 8. Begriffsbestimmungen**
 Im Sinne dieses Bundesgesetzes sind zu verstehen:
@@ -144,7 +144,7 @@ Im Sinne dieses Bundesgesetzes sind zu verstehen:
 - g) unter Förderunterricht nicht zu beurteilende Unterrichtsveranstaltungen
   - aa) für Schüler, die in Pflichtgegenständen eines zusätzlichen Lernangebotes bedürfen, weil sie die Anforderungen in wesentlichen Bereichen nur mangelhaft erfüllen oder wegen eines Schulwechsels Umstellungsschwierigkeiten haben,
   - bb) in Sonderschulen auch für Schüler, die auf den Übertritt in eine Schule, die keine Sonderschule ist, vorbereitet werden sollen,
-  - cc) in Pflichtgegenständen, die leistungsdifferenziert geführt werden, für Schüler, die auf den Übertritt in eine höhere Leistungsgruppe vorbereitet werden sollen und für Schüler, deren Übertritt in eine niedrigere Leistungsgruppe verhindert werden soll;
+  - cc) in Pflichtgegenständen, die leistungsdifferenziert geführt werden, nach Maßgabe der Bestimmungen des § 12 Abs. 6 und 6a des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986;
 - h) unter Freigegenständen jene Unterrichtsgegenstände, zu deren Besuch eine Anmeldung für jedes Unterrichtsjahr erforderlich ist, die beurteilt werden und deren Beurteilung keinen Einfluß auf den erfolgreichen Abschluß einer Schulstufe hat;
 - i) unter unverbindlichen Übungen jene Unterrichtsveranstaltungen, zu deren Besuch eine Anmeldung für jedes Unterrichtsjahr erforderlich ist und die nicht beurteilt werden;
 - j) unter ganztägigen Schulformen Schulen mit Tagesbetreuung, an denen neben dem Unterricht eine Tagesbetreuung angeboten wird, wobei zum Besuch der Tagesbetreuung eine Anmeldung erforderlich ist und die Tagesbetreuung aus folgenden Bereichen besteht:
@@ -218,7 +218,7 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 (3) (Grundsatzbestimmung) Öffentliche allgemein bildende Pflichtschulen, die keine Praxisschulen gemäß § 33a Abs. 1 sind, können als ganztägige Schulformen (Schulen mit Tagesbetreuung) geführt werden. Die Festlegung der Standorte solcher ganztägiger Schulformen hat auf Grund der Vorschriften über die Schulerhaltung zu erfolgen, wobei auf die Zahl der Anmeldungen von Schülern zur Tagesbetreuung abzustellen ist, die Schulerhalter zu befassen sind und – unbeschadet des § 8a Abs. 3 sowie unter Bedachtnahme auf die räumlichen Voraussetzungen und auf andere regionale Betreuungsangebote – eine klassen-, schulstufen-, schul- oder schulartenübergreifende Tagesbetreuung jedenfalls ab 15, bei sonstigem Nichtzustandekommen einer schulischen Tagesbetreuung auch bei schulartenübergreifender Führung jedenfalls ab 12 angemeldeten Schülern zu führen ist.
 
 ## § 8e
-<!-- {"label":"§ 8e","id":"NOR40163231","since":"2014-08-01","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 8e","id":"NOR40182159","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Sprachförderkurse**
 § 8e. (1) In den Schuljahren 2014/15 und 2015/16 können Sprachförderkurse eingerichtet werden, die die Aufgabe haben, Schülern von Volksschulen, Hauptschulen, Neuen Mittelschulen, Polytechnischen Schulen sowie der Unterstufe der allgemein bildenden höheren Schulen, die gemäß § 4 Abs. 2 lit. a des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, wegen mangelnder Kenntnis der Unterrichtssprache als außerordentliche Schüler aufgenommen wurden, jene Sprachkenntnisse zu vermitteln, die sie befähigen, dem Unterricht der betreffenden Schulstufe zu folgen. Sie dauern ein oder höchstens zwei Unterrichtsjahre und können nach Erreichen der erforderlichen Sprachkompetenz durch einzelne Schüler auch nach kürzerer Dauer beendet werden.
@@ -227,6 +227,11 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 - 2. in der Hauptschule an Stelle der in § 16 Abs. 1 Z 1, in der Neuen Mittelschule an Stelle der in § 21b Abs. 1 Z 1 genannten Pflichtgegenstände der Pflichtgegenstand „Deutsch“ unter Zugrundelegung der für Deutsch als Zweitsprache vorgesehenen besonderen didaktischen Grundsätze und
 - 3. in der Polytechnischen Schule an Stelle der in § 29 Abs. 1 lit. a und b genannten Pflichtgegenstände der Lehrplan-Zusatz „Deutsch für Schüler mit nichtdeutscher Muttersprache“ Anwendung. Sprachförderkurse können auch integrativ im Unterricht der in Z 1 bis 3 genannten Pflichtgegenstände stattfinden.
 (3) (Grundsatzbestimmung) An öffentlichen Volksschulen, Hauptschulen, Neuen Mittelschulen und Polytechnischen Schulen, die keine Praxisschulen gemäß § 33a sind, können in den Schuljahren 2014/15 und 2015/16 jedenfalls ab einer Schülerzahl von acht Schülern eingerichtet werden. Sie dauern höchstens zwei Unterrichtsjahre und können auch schulstufen-, schul- oder schulartübergreifend geführt werden. Über die Einrichtung von Sprachförderkursen entscheidet die nach dem Ausführungsgesetz zuständige Behörde. Für Sprachförderkurse sind die erforderlichen Lehrer zu bestellen.
+(Anm.: Abs. 4 tritt mit 1.9.2016 in Kraft)
+(5) (Grundsatzbestimmung) An öffentlichen allgemein bildenden Pflichtschulen (ausgenommen Sonderschulen), die keine Praxisschulen gemäß § 33a sind, können in den Schuljahren 2016/17, 2017/18 und 2018/19 (auch klassen-, schulstufen-, schul- oder schulartübergreifend geführte) Sprachstartgruppen im Sinne der Abs. 1 und 2 und integrativ geführte Sprachförderkurse im Sinne der Abs. 1 und 3 jedenfalls ab einer Schülerzahl von acht Schülerinnen und Schülern eingerichtet werden. Sie dauern jeweils höchstens zwei Unterrichtsjahre. Über die Einrichtung von Sprachstartgruppen und Sprachförderkursen entscheidet die nach dem Ausführungsgesetz zuständige Behörde. Es sind die erforderlichen Lehrerinnen und Lehrer zu bestellen sowie Diagnose- und Förderinstrumente einzusetzen.
+(6) (Grundsatzbestimmung) Für Berufsschulen (ausgenommen der Berufsschule für Uhrmacher in Karlstein in Niederösterreich) gilt Abs. 5 mit der Maßgabe, dass Sprachstartgruppen und Sprachförderkurse
+- 1. auch für Schülerinnen und Schüler, die als ordentliche oder gemäß § 4 Abs. 5 des Schulunterrichtsgesetzes als außerordentliche Schülerinnen und Schüler aufgenommen wurden, eingerichtet werden können und
+- 2. das Ausmaß an lehrgangs- oder saisonmäßig geführten Berufsschulen höchstens vier Wochenstunden und an ganzjährig geführten Berufsschulen höchstens zwei Wochenstunden umfasst.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40100878","since":"2008-09-01","amended_by":"BGBl. I Nr. 116/2008"} -->
@@ -261,7 +266,7 @@ Die Bildungs- und Lehraufgaben sowie der Lehrstoff haben sich je nach den örtli
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 116/2008)
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12127397","since":"1998-08-19","amended_by":"BGBl. I Nr. 132/1998"} -->
+<!-- {"label":"§ 11","id":"NOR40182161","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **b) Grundsatzgesetzliche Bestimmungen über die äußere Organisation der öffentlichen Volksschulen.**
 **Aufbau der Volksschule**
@@ -273,32 +278,35 @@ Die Bildungs- und Lehraufgaben sowie der Lehrstoff haben sich je nach den örtli
 (2) Die Grundstufe I umfaßt bei Bedarf die Vorschulstufe und jedenfalls die 1. und 2. Schulstufe.
 (3) Die Grundstufe II umfaßt die 3. und 4. Schulstufe.
 (4) Die Oberstufe umfaßt die 5. bis 8. Schulstufe.
-(5) Soweit es die Schülerzahl zuläßt, hat den Schulstufen (ausgenommen bei gemeinsamer Führung in der Grundstufe I) jeweils eine Klasse zu entsprechen. Bei zu geringer Schülerzahl können mehrere Schulstufen in einer Klasse zusammengefaßt werden. Solche Klassen sind in Abteilungen zu gliedern, wobei eine Abteilung eine oder mehrere – in der Regel aufeinanderfolgende – Schulstufen zu umfassen hat.
+(5) Soweit es die Schülerzahl zuläßt, hat den Schulstufen (ausgenommen bei gemeinsamer Führung in der Grundschule) jeweils eine Klasse zu entsprechen. Bei zu geringer Schülerzahl können mehrere Schulstufen in einer Klasse zusammengefaßt werden. Solche Klassen sind in Abteilungen zu gliedern, wobei eine Abteilung eine oder mehrere – in der Regel aufeinanderfolgende – Schulstufen zu umfassen hat.
 (6) Zur Ermöglichung des zeitweisen gemeinsamen Unterrichtes von nicht behinderten Kindern und Kindern mit sonderpädagogischem Förderbedarf können zeitweise Volksschulklassen und Sonderschulklassen gemeinsam geführt werden.
 (7) Volksschulen können als ganztägige Volksschulen geführt werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40163183","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 12","id":"NOR40182162","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Organisationsformen der Volksschule**
 § 12. (1) Volksschulen sind
 - 1. nur mit der Grundschule oder
 - 2. mit Grundschule und Oberstufe
 zu führen.
-(2) Die Grundschule ist in der Grundstufe I 1. mit einem getrennten Angebot von Vorschulstufe (bei Bedarf) sowie 1. und 2. Schulstufe oder 2. mit einem gemeinsamen Angebot von Schulstufen der Grundstufe I zu führen.
+(2) Die Grundschule ist
+- 1. mit einem getrennten Angebot von Vorschulstufe (bei Bedarf) und 1. bis 4. Schulstufe oder
+- 2. mit einem gemeinsamen Angebot von Schulstufen
+zu führen.
 (2a) Volksschulen sind je nach den örtlichen Erfordernissen zu führen
 - 1. als selbständige Volksschulen oder
 - 2. als Volksschulklassen, die einer Hauptschule, einer Neuen Mittelschule oder einer Sonderschule angeschlossen sind, oder
 - 3. als Expositurklassen einer selbständigen Volksschule.
-(3) Über die Organisationsform gemäß Abs. 1 bis 2a entscheidet nach den örtlichen Gegebenheiten die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulforums, des Schulerhalters und des Landesschulrates.
+(3) Über die Organisationsform gemäß Abs. 1 und 2a entscheidet nach den örtlichen Gegebenheiten die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulforums, des Schulerhalters und des Landesschulrates. Die Entscheidung über die Organisationsform gemäß Abs. 2 ist dem Schulforum oder der Schulleitung nach Anhörung des Schulforums zu übertragen, wobei die Anhörung oder die Zustimmung des Schulerhalters, des Landesschulrates und der zuständigen Schulbehörde des Landes vorgesehen werden kann.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40169412","since":"2015-03-26","amended_by":"BGBl. I Nr. 38/2015"} -->
+<!-- {"label":"§ 13","id":"NOR40182163","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **§ 13. Lehrer.**
 (1) Der Unterricht in jeder Volksschulklasse ist – abgesehen von einzelnen Unterrichtsgegenständen und einzelnen Unterrichtsstunden – durch einen Klassenlehrer zu erteilen. Für noch nicht schulreife Kinder (bei gemeinsamer Führung von Schulstufen der Grundstufe I), für Kinder mit sonderpädagogischem Förderbedarf sowie für Kinder mit nicht deutscher Muttersprache, welche die Unterrichtssprache nicht ausreichend beherrschen, kann ein entsprechend ausgebildeter Lehrer zusätzlich eingesetzt werden.
 (2) Für jede Volksschule sind ein Leiter, für jede Volksschulklasse ein Klassenlehrer und die erforderlichen Lehrer für einzelne Gegenstände zu bestellen.
-(2a) An ganztägigen Schulformen kann für die Leitung des Betreuungsteiles ein Lehrer oder Erzieher vorgesehen werden. Für die gegenstandsbezogene Lernzeit sind die erforderlichen Lehrer, für die individuelle Lernzeit die erforderlichen Lehrer oder Erzieher und für die Freizeit die erforderlichen Lehrer, Erzieher oder Freizeitpädagogen zu bestellen. Für die Freizeit können auch andere auf Grund besonderer Qualifikation zur Erfüllung der Aufgaben im Freizeitteil geeignete Personen (§ 8 lit. j sublit. cc) bestellt werden. Der Einsatz solcher qualifizierter Personen ist auch dann zulässig, wenn diese nicht Bedienstete einer Gebietskörperschaft oder eines Gemeindeverbandes sind; § 56 Abs. 2 des Schulunterrichtsgesetzes ist anzuwenden.
+(2a) An ganztägigen Schulformen kann für die Leitung des Betreuungsteiles ein Lehrer oder Erzieher vorgesehen werden. Für die gegenstandsbezogene Lernzeit sind die erforderlichen Lehrer, für die individuelle Lernzeit die erforderlichen Lehrer, Erzieher oder Erzieher für die Lernhilfe und für die Freizeit die erforderlichen Lehrer, Erzieher, Erzieher für die Lernhilfe oder Freizeitpädagogen zu bestellen. Für die Freizeit können auch andere auf Grund besonderer Qualifikation zur Erfüllung der Aufgaben im Freizeitteil geeignete Personen (§ 8 lit. j sublit. cc) bestellt werden. Der Einsatz solcher qualifizierter Personen ist auch dann zulässig, wenn diese nicht Bedienstete einer Gebietskörperschaft oder eines Gemeindeverbandes sind; § 56 Abs. 2 des Schulunterrichtsgesetzes ist anzuwenden.
 (3) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, nicht berührt.
 
 ## § 14
@@ -865,11 +873,11 @@ Für die Aufnahme in die unter diesen Absatz fallenden Sonderformen ist – abge
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 766/1996)
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12126521","since":"1997-09-01","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 60","id":"NOR40182173","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **§ 60. Handelsschule.**
 (1) Die Handelsschule umfaßt einen dreijährigen Bildungsgang und dient der kaufmännischen Berufsausbildung für alle Zweige der Wirtschaft.
-(2) In den Lehrplänen (§ 6) der Handelsschule sind neben den im § 55a Abs. 1 genannten Pflichtgegenständen die im Hinblick auf die künftige Berufstätigkeit erforderlichen naturwissenschaftlichen, fachtheoretischen, praktischen, wirtschaftlichen und rechtlichen Pflichtgegenstände vorzusehen.
+(2) In den Lehrplänen (§ 6) der Handelsschule sind neben den im § 55a Abs. 1 genannten Pflichtgegenständen die im Hinblick auf die künftige Berufstätigkeit erforderlichen naturwissenschaftlichen, fachtheoretischen, praktischen, wirtschaftlichen und rechtlichen Pflichtgegenstände sowie Pflichtpraktika vorzusehen.
 (3) Die Ausbildung an den Handelsschulen wird durch die Abschlußprüfung beendet.
 
 ## § 61
@@ -1032,11 +1040,11 @@ Aufnahmsbewerber mit dem erfolgreichen Abschluß der 4. Klasse der Hauptschule, 
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 371/1986)
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12126533","since":"1997-09-01","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 74","id":"NOR40182181","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **§ 74. Handelsakademie.**
 (1) Die Handelsakademie dient der Erwerbung höherer kaufmännischer Bildung für alle Zweige der Wirtschaft.
-(2) In den Lehrplänen (§ 6) der Handelsakademie sind neben den im § 68a Abs. 1 genannten Pflichtgegenständen die im Hinblick auf die künftige Berufstätigkeit erforderlichen mathematischen, naturwissenschaftlichen, fachtheoretischen, praktischen, wirtschaftlichen und rechtlichen Pflichtgegenstände vorzusehen.
+(2) In den Lehrplänen (§ 6) der Handelsakademie sind neben den im § 68a Abs. 1 genannten Pflichtgegenständen die im Hinblick auf die künftige Berufstätigkeit erforderlichen mathematischen, naturwissenschaftlichen, fachtheoretischen, praktischen, wirtschaftlichen und rechtlichen Pflichtgegenstände sowie Pflichtpraktika vorzusehen.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR40136123","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
@@ -1225,7 +1233,7 @@ Höhere Bundeslehranstalt für wirtschaftliche Berufe.
 (2) Bundes-Bildungsanstalten für Sozialpädagogik im Sinne des § 103 Abs. 4 führen die Bezeichnung „Bundesinstitut für Sozialpädagogik“.
 
 ## § 128a
-<!-- {"label":"§ 128a","id":"NOR40169413","since":"2015-03-26","amended_by":"BGBl. I Nr. 38/2015"} -->
+<!-- {"label":"§ 128a","id":"NOR40182190","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **IIa. HAUPTSTÜCK**
 **Zweckgebundene Gebarung, Teilrechtsfähigkeit**
@@ -1233,7 +1241,7 @@ Höhere Bundeslehranstalt für wirtschaftliche Berufe.
 § 128a. (1) Die Leiter von Schulen oder Schülerheimen, die vom Bund erhalten werden, sind ermächtigt, Teile der Schul- bzw. der Heimliegenschaft samt Inventar für nichtschulische Zwecke an Dritte zu überlassen, sofern dadurch die Erfüllung der Aufgaben der österreichischen Schule (§ 2) nicht beeinträchtigt wird. Dabei sind Überlassungen für kreative, künstlerische, musische und sportliche Zwecke sowie für Zwecke der Erwachsenenbildung und des Volksbüchereiwesens im Sinne des Bundes-Sportförderungsgesetzes 2013, BGBl. I Nr. 100/2013, des Kunstförderungsgesetzes, BGBl. Nr. 146/1988, und des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, des Bundes-Jugendförderungsgesetzes, BGBl. I Nr. 126/2000, jeweils in der geltenden Fassung, sowie Überlassungen für Zwecke im Rahmen der Teilrechtsfähigkeit gemäß § 128c vorrangig zu behandeln.
 (2) Für die Überlassung von Teilen der Liegenschaft gemäß Abs. 1 ist ein mindestens angemessenes Entgelt (insbesondere Mietzins, Beiträge für den Betriebsaufwand, Umsatzsteuer) einzuheben.
 (3) Abweichend von Abs. 2 ist bei Überlassung von Teilen der Schulliegenschaft für Zwecke gemäß Abs. 1 zweiter Satz ein Beitrag in der Höhe des durch die Überlassung entstandenen Mehraufwandes einzuheben. § 22 des Bundes-Sportförderungsgesetzes 2013 betreffend die Überlassung gegen jederzeitigen Widerruf bleibt unberührt.
-(4) Abweichend von Abs. 2 und 3 kann die Überlassung von Teilen der Schulliegenschaft für Zwecke, die im Interesse der Schule oder des Schülerheimes, insbesondere im kreativen, künstlerischen, musischen und sportlichen Bereich, gelegen sind, unentgeltlich erfolgen. Ein allenfalls dennoch eigehobener Überlassungsbeitrag darf jedoch den Betriebsaufwand nicht übersteigen.
+(4) Abweichend von Abs. 2 und 3 kann die Überlassung von Teilen der Schulliegenschaft für Zwecke, die im Interesse der Schule oder des Schülerheimes, insbesondere im kreativen, künstlerischen, musischen und sportlichen Bereich, gelegen sind, unentgeltlich erfolgen. Ein allenfalls dennoch eingehobener Überlassungsbeitrag darf jedoch den Betriebsaufwand nicht übersteigen.
 (5) Gemäß Abs. 2 bis 4 eingehobene Entgelte bzw. Beiträge sind im Sinne des § 36 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, in der geltenden Fassung, zweckgebunden vorrangig für die Bedeckung der durch die Überlassung entstandenen Mehrausgaben sowie weiters für andere Zwecke der Schule oder des Schülerheimes zu verwenden.
 (6) Sofern durch die Überlassung von Teilen der Schulliegenschaft gemäß Abs. 1 Mietverhältnisse begründet werden, unterliegen diese nicht den Bestimmungen des Mietrechtsgesetzes.
 
@@ -1294,7 +1302,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (3) Die Anzahl der Klassen an öffentlichen Hauptschulen und an privaten Hauptschulen mit Öffentlichkeitsrecht, die als Neue Mittelschule geführt werden, darf ab den Schuljahren 2012/13 660 zusätzliche erste Klassen, 2013/2014 496 zusätzliche erste Klassen und 2014/15 314 zusätzliche erste Klassen im Bundesgebiet nicht überschreiten. Im Schuljahr 2015/16 ist die Neue Mittelschule an den restlichen ersten Klassen der Hauptschule zu führen, sodass mit Beginn des Schuljahres 2018/19 die Hauptschule durch die Neue Mittelschule ersetzt wird.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40173369","since":"2015-08-14","amended_by":"BGBl. I Nr. 104/2015"} -->
+<!-- {"label":"§ 131","id":"NOR40182191","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 131. (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1427,12 +1435,28 @@ Verordnungen auf Grund der in Z 1, 2, 3, 5 und 6 genannten Bestimmungen können 
 - 3. (Grundsatzbestimmung) § 13 Abs. 2a tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2015 in Kraft zu setzen.
 (32) (Grundsatzbestimmung) § 21g Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2015 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2015 in Kraft zu setzen.
 (33) (Grundsatzbestimmung) § 25 Abs. 2 lit. i und § 27 Abs. 1 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2015 in Kraft zu setzen.
+(34) Die nachstehend genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2016 treten wie folgt in Kraft:
+- 1. § 8 lit. g sublit. cc, § 60 Abs. 2, § 74 Abs. 2, § 128a Abs. 4 und § 132a samt Überschrift treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 1, § 3 Abs. 2 Z 1, § 8 lit. j sublit. bb und cc sowie lit. l, m, n, o und p, § 8e samt Überschrift (ausgenommen Abs. 5 und 6), § 42 Abs. 2a, § 52 Abs. 3, § 53 Abs. 4, § 55 Abs. 1, § 55a Abs. 1a, § 56 Abs. 1a und 3, § 57 Abs. 3, § 62 Abs. 2 lit. a und b, § 65 samt Überschrift, § 66 Abs. 3, § 67 lit. d, e und f, § 68 Abs. 2, § 69 Abs. 1 und 3, § 70 Abs. 2 und 3, §§ 78 bis 81 jeweils samt Überschrift und § 82 treten mit 1. September 2016 in Kraft;
+- 3. § 62 Abs. 3 tritt mit 1. September 2017 in Kraft;
+- 4. § 10 Abs. 2 lit. a, § 16 Abs. 1 Z 1 und § 39 Abs. 1 treten mit 1. September 2021 in Kraft;
+- 5. (Grundsatzbestimmung) § 8e Abs. 5 und 6, § 11 Abs. 5, § 12 Abs. 2 und 3 sowie § 13 Abs. 2a treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und hinsichtlich der §§ 8e Abs. 5 und 6 sowie 13 Abs. 2a mit 1. September 2016 und hinsichtlich der §§ 11 Abs. 5 sowie 12 Abs. 2 und 3 mit 1. September 2017 in Kraft zu setzen.
+Teil C des II. Hauptstückes (§§ 94 bis 109) tritt mit Ablauf des 31. August 2016 außer Kraft.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR40136134","since":"2013-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **Schulversuche zur neuen Oberstufe**
 § 132. An zumindest dreijährigen mittleren und höheren Schulen können die Bestimmungen zur neuen Oberstufe (§§ 8a, 43, 57, 71, 100, 108) dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2012 in den Schuljahren 2013/14 bis 2016/17 im Wege von Schulversuchen probeweise angewendet werden. Auf solche Schulversuche findet § 7 mit der Maßgabe Anwendung, dass keine zahlenmäßige Beschränkung besteht.
+
+## § 132a
+<!-- {"label":"§ 132a","id":"NOR40182192","since":"2016-07-12"} -->
+
+**Übergangsrecht betreffend die neue Oberstufe**
+§ 132a. (1) Durch Verordnung der Schulleiterin oder des Schulleiters kann nach Anhörung des Schulgemeinschaftsausschusses einmalig festgelegt werden, dass abweichend von § 131 Abs. 25 Z 6 die die neue Oberstufe betreffenden Bestimmungen hinsichtlich der 10. Schulstufe erst mit 1. September 2018 oder 2019 und hinsichtlich der weiteren Schulstufen jeweils mit 1. September der Folgejahre schulstufenweise aufsteigend in Kraft treten, wenn dies im Hinblick auf die erforderlichen pädagogischen und organisatorischen Maßnahmen zur Vorbereitung der Umsetzung der neuen Oberstufe an der betreffenden Schule dringend geboten erscheint. Die Verordnung ist von der Schulleiterin oder vom Schulleiter bis spätestens 1. Dezember 2016 zu erlassen, gemäß § 129 kundzumachen und unverzüglich der zuständigen Schulbehörde zur Kenntnis zu bringen.
+(2) An allgemein bildenden höheren Schulen hat eine Verordnung gemäß Abs. 1 zur Folge, dass
+- 1. für den Fall der Festlegung des Inkrafttretens der die neue Oberstufe betreffenden Bestimmungen hinsichtlich der 10. Schulstufe mit 1. September 2018 und hinsichtlich der weiteren Schulstufen jeweils mit 1. September der Folgejahre schulstufenweise aufsteigend auch die kompetenzorientierten Lehrpläne für die 10. und die folgenden Schulstufen abweichend von § 131 Abs. 25 Z 5 mit 1. September 2018 schulstufenweise aufsteigend in Kraft treten, und
+- 2. für den Fall der Festlegung des Inkrafttretens der die neue Oberstufe betreffenden Bestimmungen hinsichtlich der 10. Schulstufe mit 1. September 2019 und hinsichtlich der weiteren Schulstufen jeweils mit 1. September der Folgejahre schulstufenweise aufsteigend der kompetenzorientierte Lehrplan für die 9. Schulstufe mit 1. September 2018 und die kompetenzorientierten Lehrpläne für die 10. und die folgenden Schulstufen abweichend von § 131 Abs. 25 Z 5 mit 1. September 2019 schulstufenweise aufsteigend in Kraft treten.
 
 ## § 133
 <!-- {"label":"§ 133","id":"NOR40163198","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
