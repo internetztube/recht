@@ -186,18 +186,18 @@ language_status: "official"
 § 18. Schüler der Volksschuloberstufe, der Hauptschule und der Neuen Mittelschule, die im 8. Jahr der allgemeinen Schulpflicht eine oder mehrere Stufen der besuchten Schule nicht erfolgreich abgeschlossen haben, sind berechtigt, im 9. und in einem freiwilligen 10. Schuljahr die besuchte Schule weiter zu besuchen oder die Polytechnische Schule zu besuchen. Gleiches gilt für Kinder mit sonderpädagogischem Förderbedarf, die gemäß § 8a Abs. 1 eine allgemeine Pflichtschule besuchen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40150702","since":"2013-09-01","amended_by":"BGBl. I Nr. 74/2013"} -->
+<!-- {"label":"§ 20","id":"NOR40182241","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Abschnitt II**
 **Berufsschulpflicht, Besuch der Berufsschule**
 **Personenkreis**
 § 20. (1) Berufsschulpflicht besteht nach Maßgabe dieses Abschnittes für
 - 1. alle Lehrlinge im Sinne des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969,
-- 2. Personen, die in einem Lehrberuf in einer überbetrieblichen integrativen Berufsausbildung gemäß § 8c des Berufsausbildungsgesetzes hinsichtlich einer Ausbildung gemäß § 8b Abs. 1 des Berufsausbildungsgesetzes ausgebildet werden, und
+- 2. Personen, die in einem Lehrberuf in einer überbetrieblichen Berufsausbildung gemäß § 8c des Berufsausbildungsgesetzes hinsichtlich einer Ausbildung gemäß § 8b Abs. 1 des Berufsausbildungsgesetzes ausgebildet werden, und
 - 3. Personen, die in einem Lehrberuf in einer überbetrieblichen Lehrausbildung gemäß § 30 oder § 30b des Berufsausbildungsgesetzes ausgebildet werden.
 (2) Für
 - 1. Personen in Ausbildungsverhältnissen gemäß § 8b Abs. 2 des Berufsausbildungsgesetzes, und
-- 2. Personen, die in einem Lehrberuf in einer überbetrieblichen integrativen Berufsausbildung gemäß § 8c des Berufsausbildungsgesetzes hinsichtlich einer Ausbildung gemäß § 8b Abs. 2 des Berufsausbildungsgesetzes ausgebildet werden,
+- 2. Personen, die in einem Lehrberuf in einer überbetrieblichen Berufsausbildung gemäß § 8c des Berufsausbildungsgesetzes hinsichtlich einer Ausbildung gemäß § 8b Abs. 2 des Berufsausbildungsgesetzes ausgebildet werden,
 besteht nach Maßgabe der Festlegungen des § 8b Abs. 8 und des § 8c Abs. 8 in Verbindung mit § 8b des Berufsausbildungsgesetzes die Pflicht bzw. das Recht zum Besuch der Berufsschule.
 
 ## § 21
@@ -288,7 +288,7 @@ besteht nach Maßgabe der Festlegungen des § 8b Abs. 8 und des § 8c Abs. 8 in 
 (3) Nicht berührt durch dieses Bundesgesetz werden Vorschriften über die Berufs(Fortbildungs)schulpflicht von Personen, die in der Land- oder Forstwirtschaft tätig sind oder in einem land- oder forstwirtschaftlichen Lehr- oder Ausbildungsverhältnis stehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40173386","since":"2015-08-14","amended_by":"BGBl. I Nr. 104/2015"} -->
+<!-- {"label":"§ 30","id":"NOR40182242","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 § 30. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 3 mit 1. Jänner 1963 in Kraft.
 (2) § 3 tritt mit 1. September 1966 in Kraft.
@@ -336,6 +336,9 @@ besteht nach Maßgabe der Festlegungen des § 8b Abs. 8 und des § 8c Abs. 8 in 
 - 1. § 6 Abs. 2c, § 24 Abs. 4, §§ 25 bis 27, § 30 Abs. 16 und 17 sowie § 31 Abs. 1 und 2 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 2. § 8 Abs. 1 und 3, § 8a Abs. 2 und 3, § 9 Abs. 6, § 10 Abs. 2 und 3, § 11 Abs. 3 und 4, § 13 Abs. 1, 2 und 3, § 15 Abs. 2 sowie § 16 Abs. 3 treten mit 1. August 2014 in Kraft.
 (19) § 25 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2015 tritt mit 1. September 2015 in Kraft.
+(20) Die nachstehend genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2016 treten wie folgt in Kraft:
+- 1. § 20 Abs. 1 und Abs. 2 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 6 Abs. 1, 1a und 3, § 8a Abs. 1, 2 und 3 sowie § 8b treten mit 1. September 2016 in Kraft.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40163137","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
