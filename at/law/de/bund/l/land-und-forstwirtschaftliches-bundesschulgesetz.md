@@ -239,7 +239,7 @@ Die Klassenschülerzahl an höheren land- und forstwirtschaftlichen Lehranstalte
 (2) Ein Bedarf ist anzunehmen, wenn mit einem hohen Grad der Wahrscheinlichkeit für mehrere Jahre mit einer Schülerzahl von 30 je Klasse gerechnet werden kann.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR40169423","since":"2015-03-26","amended_by":"BGBl. I Nr. 38/2015"} -->
+<!-- {"label":"§ 31a","id":"NOR40182217","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **IIa. HAUPTSTÜCK**
 **Zweckgebundene Gebarung, Teilrechtsfähigkeit**
@@ -247,18 +247,18 @@ Die Klassenschülerzahl an höheren land- und forstwirtschaftlichen Lehranstalte
 § 31a. (1) Die Leiter von Schulen oder Schülerheimen sind ermächtigt, Teile der Schul- bzw. der Heimliegenschaft samt Inventar für nichtschulische Zwecke an Dritte zu überlassen, sofern dadurch die Erfüllung der Aufgaben der land- und forstwirtschaftlichen Lehranstalten des Bundes (§ 2) nicht beeinträchtigt wird. Dabei sind Überlassungen für kreative, künstlerische, musische und sportliche Zwecke sowie für Zwecke der Erwachsenenbildung und des Volksbüchereiwesens im Sinne des Bundes-Sportförderungsgesetzes 2013, BGBl. I Nr. 100/2013, des Kunstförderungsgesetzes, BGBl. Nr. 146/1988, und des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, des Bundes-Jugendförderungsgesetzes, BGBl. I Nr. 126/2000, jeweils in der geltenden Fassung, sowie Überlassungen für Zwecke im Rahmen der Teilrechtsfähigkeit gemäß § 31c vorrangig zu behandeln.
 (2) Für die Überlassung von Teilen der Liegenschaft gemäß Abs. 1 ist ein mindestens angemessenes Entgelt (insbesondere Mietzins, Beiträge für den Betriebsaufwand, Umsatzsteuer) einzuheben.
 (3) Abweichend von Abs. 2 ist bei Überlassung von Teilen der Schulliegenschaft für Zwecke gemäß Abs. 1 zweiter Satz ein Beitrag in der Höhe des durch die Überlassung entstandenen Mehraufwandes einzuheben. § 22 des Bundes-Sportförderungsgesetzes 2013 betreffend die Überlassung gegen jederzeitigen Widerruf bleibt unberührt.
-(4) Abweichend von Abs. 2 und 3 kann die Überlassung von Teilen der Schulliegenschaft für Zwecke, die im Interesse der Schule, insbesondere im kreativen, künstlerischen, musischen und sportlichen Bereich, gelegen sind, unentgeltlich erfolgen. Ein allenfalls dennoch eigehobener Überlassungsbeitrag darf jedoch den Betriebsaufwand nicht übersteigen.
-(5) Gemäß Abs. 2 bis 4 eingehobene Entgelte bzw. Beiträge sind im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, in der geltenden Fassung, zweckgebunden vorrangig für die Bedeckung der durch die Überlassung entstandenen Mehrausgaben sowie weiters für andere Zwecke der Schule oder des Schülerheimes zu verwenden.
+(4) Abweichend von Abs. 2 und 3 kann die Überlassung von Teilen der Schulliegenschaft für Zwecke, die im Interesse der Schule, insbesondere im kreativen, künstlerischen, musischen und sportlichen Bereich, gelegen sind, unentgeltlich erfolgen. Ein allenfalls dennoch eingehobener Überlassungsbeitrag darf jedoch den Betriebsaufwand nicht übersteigen.
+(5) Gemäß Abs. 2 bis 4 eingehobene Entgelte bzw. Beiträge sind im Sinne des § 36 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, in der geltenden Fassung, zweckgebunden vorrangig für die Bedeckung der durch die Überlassung entstandenen Mehrausgaben sowie weiters für andere Zwecke der Schule oder des Schülerheimes zu verwenden.
 (6) Sofern durch die Überlassung von Teilen der Schulliegenschaft gemäß Abs. 1 Mietverhältnisse begründet werden, unterliegen diese nicht den Bestimmungen des Mietrechtsgesetzes.
 
 ## § 31b
-<!-- {"label":"§ 31b","id":"NOR12118784","since":"1996-09-01","amended_by":"BGBl. Nr. 331/1996"} -->
+<!-- {"label":"§ 31b","id":"NOR40182218","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Sonstige Drittmittel**
-§ 31b. Andere als durch Schulraumüberlassung (§ 31a) oder für die Unterbringung und Betreuung in Schülerheimen (§ 4 Abs. 3 lit. a) vereinnahmte Drittmittel sind durch die Leiter von Schulen oder Schülerheimen, die vom Bund erhalten werden, im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, in der geltenden Fassung, zweckgebunden im Sinne einer allfälligen speziellen Widmung, ansonsten für andere Zwecke der Schule oder des Schülerheimes zu verausgaben.
+§ 31b. Andere als durch Schulraumüberlassung (§ 31a) oder für die Unterbringung und Betreuung in Schülerheimen (§ 4 Abs. 3 lit. a) vereinnahmte Drittmittel sind durch die Leiter von Schulen oder Schülerheimen, die vom Bund erhalten werden, im Sinne des § 36 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, in der geltenden Fassung, zweckgebunden im Sinne einer allfälligen speziellen Widmung, ansonsten für andere Zwecke der Schule oder des Schülerheimes zu verausgaben.
 
 ## § 31c
-<!-- {"label":"§ 31c","id":"NOR40162989","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 31c","id":"NOR40182219","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Teilrechtsfähigkeit**
 § 31c. (1) An den Schulen des Bundes können im Rahmen der Teilrechtsfähigkeit Einrichtungen mit eigener Rechtspersönlichkeit geschaffen werden. Diese Einrichtungen haben eine Bezeichnung zu führen, der die eigene Rechtspersönlichkeit zu entnehmen ist und die einen Hinweis auf die Schule zu enthalten hat, an der sie eingerichtet ist.
@@ -278,8 +278,8 @@ kundzumachen, wenn hinsichtlich der Person des Geschäftsführers (insbesondere 
 Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadurch die Erfüllung der Aufgaben der land- und forstwirtschaftlichen Lehranstalten des Bundes (§ 2) sowie die Erfüllung des Lehrplanes nicht beeinträchtigt werden. Der Abschluß von Verträgen gemäß Z 4 bedarf der vorherigen Genehmigung der Schulbehörden (§ 32 Abs. 1 und 2), wenn die zu vereinbarende Tätigkeit voraussichtlich länger als ein Jahr dauern wird oder das zu vereinbarende Gesamtentgelt eines derartigen Vertrages 363 364 Euro übersteigt; erfolgt binnen einem Monat keine diesbezügliche Entscheidung der Schulbehörden (§ 32 Abs. 1 und 2), gilt die Genehmigung als erteilt.
 (6) Auf Dienst- und Werkverträge, die im Rahmen des Abs. 1 abgeschlossen werden, findet das auf die Art der Tätigkeit jeweils zutreffende Gesetz Anwendung. Ein Dienstverhältnis zum Bund wird nicht begründet.
 (7) Für Verbindlichkeiten, die im Rahmen der Teilrechtsfähigkeit entstehen, trifft den Bund keine Haftung.
-(8) Im Rahmen der Tätigkeiten der Einrichtung mit Rechtspersönlichkeit ist nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit sowie weiters nach den Grundsätzen eines ordentlichen Kaufmannes zu gebaren; die Bestimmungen des Handelsgesetzbuches, RGBl. S 219/1897, in der geltenden Fassung, betreffend die für Vollkaufleute geltenden Vorschriften über die Rechnungslegung finden sinngemäß Anwendung. Den Schulbehörden (§ 32 Abs. 1 und 2) ist bis 30. März eines jeden Jahres ein Jahresabschluß über das vorangegangene Kalenderjahr vorzulegen und jederzeit Einsicht in die Gebarungsunterlagen zu gewähren sowie Auskünfte zu erteilen.
-(9) Erbringt der Bund im Rahmen der Tätigkeiten gemäß Abs. 5 Leistungen, so ist hiefür ein Entgelt zu leisten, welches zweckgebunden für die Bedeckung der durch die Leistung des Bundes entstandenen Mehrausgaben zu verwenden ist. § 17 Abs. 5 und § 49a des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, in der geltenden Fassung, finden Anwendung.
+(8) Im Rahmen der Tätigkeiten der Einrichtung mit Rechtspersönlichkeit ist nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit sowie weiters nach den für Unternehmer geltenden Grundsätzen zu gebaren; die Bestimmungen des Dritten Buches des Unternehmensgesetzbuches, dRGBl. S 219/1897, in der geltenden Fassung, betreffend die für Unternehmer geltenden Vorschriften über die Rechnungslegung finden sinngemäß Anwendung. Den Schulbehörden (§ 32 Abs. 1 und 2) ist bis 30. März eines jeden Jahres ein Jahresabschluß über das vorangegangene Kalenderjahr vorzulegen und jederzeit Einsicht in die Gebarungsunterlagen zu gewähren sowie Auskünfte zu erteilen.
+(9) Erbringt der Bund im Rahmen der Tätigkeiten gemäß Abs. 5 Leistungen, so ist hiefür ein Entgelt zu leisten, welches zweckgebunden für die Bedeckung der durch die Leistung des Bundes entstandenen Mehrausgaben zu verwenden ist. § 36 und § 64 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, in der geltenden Fassung, finden Anwendung.
 (10) Im Falle der Auflösung einer Einrichtung mit Rechtspersönlichkeit geht ihr Vermögen auf den Bund über. Der Bund hat als Träger von Privatrechten Verpflichtungen aus noch offenen Verbindlichkeiten der Einrichtung mit Rechtspersönlichkeit bis zur Höhe des übernommenen Vermögens zu erfüllen.
 (11) Die Einrichtungen mit Rechtspersönlichkeit unterliegen der Aufsicht der Schulbehörden (§ 32 Abs. 1 und 2) und der Kontrolle durch den Rechnungshof.
 
@@ -303,7 +303,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 § 34. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40169424","since":"2015-03-26","amended_by":"BGBl. I Nr. 38/2015"} -->
+<!-- {"label":"§ 35","id":"NOR40182220","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Inkrafttreten**
 § 35. (1) Die folgenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 647/1994 treten in Kraft:
@@ -346,6 +346,12 @@ Verordnungen auf Grund der in Z 2, 3 und 4 genannten Bestimmungen können bereit
 (5) § 31c Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2013 tritt mit 1. Jänner 2014 in Kraft.
 (6) § 5 Abs. 1 und 3, § 6 Abs. 1 und 4, § 8a Abs. 1 und 2, § 8b Abs. 2, § 13 Abs. 2, § 15, § 31a Abs. 1 und 3, § 31c Abs. 4, § 32 Abs. 1 sowie § 36 Z 2, 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2014 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (7) § 31a Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2015 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(8) Die nachstehend genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2016 treten wie folgt in Kraft:
+- 1. § 31a Abs. 4 und 5, § 31b, § 31c Abs. 8 und 9 sowie § 39 samt Überschrift treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 7 Z 4a, § 8c samt Überschrift und § 14 Abs. 3 treten mit 1. September 2016 in Kraft;
+- 3. § 11 Abs. 1 Z 8 und 8a treten hinsichtlich der I. Jahrgänge mit 1. September 2016 und hinsichtlich der weiteren Jahrgänge jeweils mit 1. September der Folgejahre jahrgangsweise aufsteigend in Kraft;
+- 4. § 11 Abs. 1 Z 9 tritt hinsichtlich der I. Jahrgänge mit 1. September 2017 und hinsichtlich der weiteren Jahrgänge jeweils mit 1. September der Folgejahre jahrgangsweise aufsteigend in Kraft;
+- 5. § 19 Abs. 1 Z 3 bis 5 tritt mit 1. September 2016 in Kraft.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40162991","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
@@ -365,3 +371,9 @@ Verordnungen auf Grund der in Z 2, 3 und 4 genannten Bestimmungen können bereit
 
 **Schulversuche zur neuen Oberstufe**
 § 38. In den Schuljahren 2013/14 bis 2016/17 können die Bestimmungen zur neuen Oberstufe (§§ 8a, 15) dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2012 im Wege von Schulversuchen probeweise angewendet werden. Auf solche Schulversuche findet § 6 mit der Maßgabe Anwendung, dass keine zahlenmäßige Beschränkung besteht.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR40182222","since":"2016-07-12"} -->
+
+**Übergangsrecht betreffend die neue Oberstufe**
+§ 39. Durch Verordnung der Schulleiterin oder des Schulleiters kann nach Anhörung des Schulgemeinschaftsausschusses einmalig festgelegt werden, dass abweichend von § 35 Abs. 3h Z 4 die die neue Oberstufe betreffenden Bestimmungen hinsichtlich der 10. Schulstufe erst mit 1. September 2018 oder 2019 und hinsichtlich der weiteren Schulstufen jeweils mit 1. September der Folgejahre schulstufenweise aufsteigend in Kraft treten, wenn dies im Hinblick auf die erforderlichen pädagogischen und organisatorischen Maßnahmen zur Vorbereitung der Umsetzung der neuen Oberstufe an der betreffenden Schule dringend geboten erscheint. Die Verordnung ist von der Schulleiterin oder vom Schulleiter bis spätestens 1. Dezember 2016 zu erlassen, gemäß § 33 kundzumachen und unverzüglich der zuständigen Schulbehörde zur Kenntnis zu bringen.
