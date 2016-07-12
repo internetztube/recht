@@ -1341,7 +1341,7 @@ zuständig.
 (2) Wer einen Ausbildungsgang nach Abs. 1 nachweisen kann, ist berechtigt, die nach Abs. 1 Z 1 bis 5 in Betracht kommende Berufsbezeichnung während seiner forstlichen Tätigkeit zu führen.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40089492","since":"2007-10-20","amended_by":"BGBl. I Nr. 55/2007"} -->
+<!-- {"label":"§ 106","id":"NOR40182260","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Staatsprüfung für den leitenden Forstdienst**
 § 106. (1) Die Staatsprüfung für den leitenden Forstdienst hat die fachliche Befähigung zur richtigen Anwendung der erworbenen forstfachlichen und forstbetrieblichen Kenntnisse auf allen für die Berufsausübung als leitendes Forstorgan maßgeblichen Gebieten zu erweisen. Die Staatsprüfung für den leitenden Forstdienst ist abzuhalten als
@@ -1349,7 +1349,7 @@ zuständig.
 - 2. Staatsprüfung für den Försterdienst.
 (2) Beim Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ist eine Staatsprüfungskommission für den höheren Forstdienst und eine Staatsprüfungskommission für den Försterdienst einzurichten. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung die Ausgestaltung und den Ablauf der Staatsprüfungen für den leitenden Forstdienst im Sinne des Abs. 1 Z 1 und 2 zu regeln. Insbesondere sind in der Verordnung nähere Regelungen über die Zusammensetzung und Bestellung der Staatsprüfungskommissionen, die Qualifikationsanforderungen an die Mitglieder der Staatsprüfungskommissionen, über weitere Erfordernisse für die Zulassung zur Staatsprüfung, die Bewertung der Prüfungsergebnisse und die Folgen einer gänzlich oder teilweise negativen Bewertung der Prüfung, insbesondere auch die Möglichkeiten der Wiederholung der Prüfung, zu treffen.
 (3) Für die Zulassung zur Staatsprüfung für den leitenden Forstdienst hat der Prüfungswerber nachzuweisen:
-- 1. die erfolgreiche Vollendung der Ausbildung nach § 105 Abs. 1 Z 1 oder 2 oder einer diesen Ausbildungen nach § 109 Abs. 3 als entsprechend anerkannten Berufsqualifikationen und
+- 1. die erfolgreiche Vollendung der Ausbildung nach § 105 Abs. 1 Z 1 oder 2 oder einer diesen Ausbildungen nach § 109 Abs. 1 als entsprechend anerkannten Berufsqualifikationen und
 - 2. eine mindestens zweijährige praktische Tätigkeit auf für die Berufsausübung als leitendes Forstorgan maßgeblichen Gebieten nach Vollendung der unter Z 1 genannten Ausbildung.
 (3a) Im Falle der erfolgreichen Absolvierung des Diplomstudiums des Studienzweiges „Forstwirtschaft“ der Studienrichtung „Forst- und Holzwirtschaft“ gemäß den Studienplänen 2000 oder 2002 an der Universität für Bodenkultur Wien sind für die Zulassung zur Staatsprüfung für den höheren Forstdienst anzuerkennen:
 - 1. abweichend von Abs. 3 die bis spätestens 29. Februar 2008 begonnenen Zeiten der praktischen Tätigkeit im Sinne des Abs. 3 Z 2, die nach der Absolvierung des Studiums und vor der Absolvierung der ergänzenden Lehrveranstaltungen liegen, und
@@ -1361,40 +1361,48 @@ sofern diese den Lehrveranstaltungen im Sinne des § 105 Abs. 1 Z 1 lit. a inhal
 (5) Den Kostenaufwand der Prüfung, die Entschädigung der Mitglieder der Prüfungskommission und deren Reisekosten hat der Bund zu tragen. Die Tätigkeit der Prüfer, die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehen, ist eine Nebentätigkeit im Sinne des § 37 Abs. 1 Beamten-Dienstrechtsgesetz 1979 und ist nach § 25 Abs. 1 Gehaltsgesetz 1956 zu vergüten. Die Tätigkeit der Prüfer, die nicht in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehen, ist im gleichen Ausmaß zu vergüten.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40152134","since":"2013-06-21","amended_by":"BGBl. I Nr. 104/2013"} -->
+<!-- {"label":"§ 109","id":"NOR40182261","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Anerkennung ausländischer Berufsqualifikationen**
-§ 109. (1) Eine im Ausland mit Erfolg abgelegte fachliche Prüfung hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft als der Staatsprüfung für den leitenden Forstdienst gleichwertig anzuerkennen, wenn
-- a) eine forstfachliche Betätigung des Antragstellers im Inland darauf schließen läßt, daß er sich mit den österreichischen forstlichen Verhältnissen soweit vertraut gemacht hat, daß er die ihm als Forstorgan gestellten Aufgaben zu erfüllen vermag, und
-- b) der durchlaufene Ausbildungsgang, insbesondere hinsichtlich der Zulassungsbedingungen zur Prüfung und des Umfanges des Stoffes der abgelegten Prüfung, im wesentlichen dem entsprechenden inländischen Ausbildungsgang gleichgesetzt werden kann.
-(2) Sind die Voraussetzungen gemäß Abs. 1 nicht gegeben, so kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft die Anerkennung von der Ablegung einer Ergänzungsprüfung abhängig machen. Diese ist vor der jeweils zuständigen Prüfungskommission abzulegen. Sie hat die einschlägigen österreichischen Rechtsvorschriften und jene Sachgebiete zum Gegenstand, die im Ausbildungsgang des Bewerbers nicht in einem den österreichischen Vorschriften entsprechenden Ausmaße berücksichtigt wurden. Die Bestimmungen des § 106 und der dazu ergangenen Verordnung sind sinngemäß anzuwenden.
-(3) Staatsangehörigen nach § 104 Abs. 4 Z 1 bis 4 ist auf Antrag der Zugang zu einem Beruf nach § 105 Abs. 1 Z 1 bis 5 oder dessen Ausübung durch Anerkennung der in diesen Staaten (Herkunftsstaat) erworbenen Berufsqualifikationen mittels Bescheid des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft nach den Voraussetzungen der Abs. 4 bis 7 zu gestatten oder erforderlichenfalls von der Erbringung von Ausgleichsmaßnahmen nach § 109a abhängig zu machen oder anderenfalls zu versagen.
-(4) Der Antragsteller hat, wenn der Zugang oder die Ausübung desselben Berufs im Herkunftsstaat
+§ 109. (1) Staatsangehörigen nach § 104 Abs. 4 Z 1 bis 4 ist auf Antrag der Zugang zu einem Beruf nach § 105 Abs. 1 Z 1 bis 5 oder dessen Ausübung durch Anerkennung der in diesen Staaten (Herkunftsstaat) erworbenen Berufsqualifikationen mittels Bescheid des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft nach den Voraussetzungen der Abs. 2 bis 5 zu gestatten oder erforderlichenfalls von der Erbringung von Ausgleichsmaßnahmen nach § 109a abhängig zu machen oder anderenfalls zu versagen.
+(2) Der Antragsteller hat, wenn der Zugang oder die Ausübung desselben Berufs im Herkunftsstaat
 - 1. reglementiert ist, die Befähigungs- oder Ausbildungsnachweise zu erbringen, die im Herkunftsstaat für die Aufnahme oder Ausübung dieses Berufs erforderlich sind,
-- 2. nicht reglementiert ist, nachzuweisen, dass er diesen Beruf vollzeitlich zwei Jahre lang in den der Antragstellung vorhergehenden zehn Jahren ausgeübt hat und im Besitz eines oder mehrerer Befähigungs- oder Ausbildungsnachweise ist.
-Weiters hat die Person, deren Berufsqualifikationen anerkannt werden, über die Kenntnisse der deutschen Sprache zu verfügen, die für die Ausübung des die Anerkennung betreffenden Berufes erforderlich sind. Als derselbe Beruf gilt der Beruf, für den der Antragsteller im Herkunftsstaat qualifiziert ist, wenn die Tätigkeiten, die er umfasst, vergleichbar sind.
-(5) Die zweijährige Berufserfahrung nach Abs. 4 Z 2 darf nicht gefordert werden, wenn durch die vom Antragsteller vorgelegten Ausbildungsnachweise der Abschluss einer reglementierten Ausbildung im Sinne des Art. 3 Abs. 1 lit. e der Richtlinie 2005/36/EG mit den Qualifikationsniveaus im Sinne des Art. 11 lit. b bis e dieser Richtlinie nachgewiesen wird.
-(6) Befähigungs- oder Ausbildungsnachweise im Sinne des Abs. 4 Z 1 und 2 müssen
+- 2. nicht reglementiert ist, nachzuweisen, dass er diesen Beruf in den der Antragstellung vorhergehenden zehn Jahren ein Jahr lang in Vollzeit oder während einer entsprechenden Gesamtdauer in Teilzeit ausgeübt hat und im Besitz eines oder mehrerer in einem anderen Mitgliedstaat, in dem dieser Beruf nicht reglementiert ist, ausgestellten Befähigungs- oder Ausbildungsnachweise ist.
+Als derselbe Beruf gilt der Beruf, für den der Antragsteller im Herkunftsstaat qualifiziert ist, wenn die Tätigkeiten, die er umfasst, vergleichbar sind.
+(2a) Weiters hat die Person, deren Berufsqualifikationen anerkannt werden, über Kenntnisse der deutschen Sprache zu verfügen, die für die Ausübung des die Anerkennung betreffenden Berufes erforderlich sind. Bestehen erhebliche und konkrete Zweifel daran, dass der Antragsteller über ausreichende Sprachkenntnisse hinsichtlich der beabsichtigten Berufsausübung verfügt, so hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft dem Antragsteller mit gesondertem Bescheid den Nachweis solcher Sprachkenntnisse vorzuschreiben. Die Anforderungen an die Sprachkenntnisse müssen in angemessenem Verhältnis zur auszuübenden Tätigkeit stehen.
+(3) Die einjährige Berufserfahrung nach Abs. 2 Z 2 darf nicht gefordert werden, wenn durch die vom Antragsteller vorgelegten Ausbildungsnachweise der Abschluss einer reglementierten Ausbildung im Sinne des Art. 3 Abs. 1 lit. e der Richtlinie 2005/36/EG mit den Qualifikationsniveaus im Sinne des Art. 11 lit. b bis e dieser Richtlinie nachgewiesen wird.
+(4) Befähigungs- oder Ausbildungsnachweise im Sinne des Abs. 2 Z 1 und 2 müssen
 - 1. von einer zuständigen Behörde des Herkunftsstaates ausgestellt sein,
-- 2. bescheinigen, dass zumindest folgende Berufsqualifikationen erfolgreich abgeschlossen wurden:
-  - a) im Falle der Berufe Forstassistent oder Forstwirt eine Ausbildung im Sinne des Art. 11 lit. d der Richtlinie 2005/36/EG,
-  - b) im Falle der Berufe Förster oder Forstadjunkt eine Ausbildung im Sinne des Art. 11 lit. b der Richtlinie 2005/36/EG,
-  - c) im Falle des Berufs Forstwart eine Ausbildung im Sinne des Art. 11 lit. a der Richtlinie 2005/36/EG
-und
-- 3. im Fall des Abs. 4 Z 2 bescheinigen, dass der Inhaber auf die Ausübung des betreffenden Berufs vorbereitet wurde.
-(7) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat
+- 2. das jeweilige Qualifikationsniveau gemäß Art. 11 der Richtlinie 2005/36/EG bescheinigen, das der vom Antragsteller im Herkunftsstaat abgeschlossenen Ausbildung entspricht und
+- 3. im Fall des Abs. 2 Z 2 bescheinigen, dass der Inhaber auf die Ausübung des betreffenden Berufs vorbereitet wurde.
+(4a) Im Inland werden die Berufe gemäß § 105 Abs. 1 folgenden Qualifikationsniveaus zugeordnet:
+  - 1. die Berufe Forstassistent/Forstassistentin und Forstwirt/Forstwirtin dem Qualifikationsniveau gemäß Art. 11 lit. e der Richtlinie 2005/36/EG,
+  - 2. die Berufe Förster/Försterin und Forstadjunkt/Forstadjunktin dem Qualifikationsniveau gemäß Art. 11 lit. c der Richtlinie 2005/36/EG und
+  - 3. der Beruf Forstwart/Forstwartin dem Qualifikationsniveau gemäß des Art. 11 lit. b der Richtlinie 2005/36/EG.
+(5) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat
 - 1. binnen eines Monats dem Antragsteller den Empfang der Unterlagen zu bestätigen oder gegebenenfalls die Behebung der Mängel aufzutragen und
 - 2. spätestens innerhalb von vier Monaten ab Einlangen der vollständigen Unterlagen den Bescheid nach Abs. 3 zu erlassen.
+(6) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft gewährt im Einzelfall Staatsangehörigen nach § 104 Abs. 4 Z 1 bis 4 auf Antrag partiellen Zugang zu einer Berufstätigkeit gemäß § 105 Abs. 1, wenn
+- 1. der Antragsteller im Herkunftsstaat ohne Einschränkung zur Ausübung jener Tätigkeit qualifiziert ist, für die partieller Zugang begehrt wird,
+- 2. die Unterschiede zwischen der rechtmäßig ausgeübten Berufstätigkeit im Herkunftsstaat und dem jeweiligen Beruf gemäß § 105 Abs. 1 so groß ist, dass die Anwendung von Ausgleichsmaßnahmen der Anforderung an den Antragsteller gleichkäme, das vollständige inländische Ausbildungsprogramm zu durchlaufen, um Zugang zum ganzen reglementierten Beruf zu erlangen und
+- 3. die Berufstätigkeit sich objektiv von anderen unter die Berufe gemäß § 105 Abs. 1 fallenden Tätigkeiten trennen lässt und im Herkunftsstaat eigenständig ausgeübt werden kann.
+(7) Der partielle Zugang kann versagt werden, wenn dies durch zwingende Gründe des Allgemeininteresses gerechtfertigt und geeignet ist, die Erreichung des verfolgten Ziels zu gewährleisten und nicht über das hinausgeht, was zur Erreichung dieses Ziels erforderlich ist. Zwingende Gründe des Allgemeininteresses sind Gründe, die als solche in der Rechtsprechung des Gerichtshofs der Europäischen Union anerkannt sind.
 
 ## § 109a
-<!-- {"label":"§ 109a","id":"NOR40089495","since":"2007-10-20","amended_by":"BGBl. I Nr. 55/2007"} -->
+<!-- {"label":"§ 109a","id":"NOR40182262","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Ausgleichsmaßnahmen**
-§ 109a. (1) Im Bescheid nach § 109 Abs. 3 ist die Anerkennung der Berufsqualifikationen davon abhängig zu machen, dass der Antragsteller wahlweise erfolgreich einen Anpassungslehrgang absolviert oder eine Eignungsprüfung ablegt, wenn
-- 1. die Ausbildungsdauer, die der Antragsteller durch die Befähigungs- oder Ausbildungsnachweise nach § 109 Abs. 6 bescheinigt, mindestens ein Jahr unter der jeweiligen nach § 105 Abs. 1 geforderten Ausbildungsdauer liegt, oder
-- 2. die bisherige Ausbildung des Antragstellers sich auf Fächer bezieht, die sich hinsichtlich Dauer oder Inhalt wesentlich von denen der jeweiligen Ausbildung nach § 105 Abs. 1 unterscheiden, oder
-- 3. der reglementierte Beruf im Herkunftsstaat berufliche Tätigkeiten nicht umfasst, die Bestandteil eines Berufs nach § 105 Abs. 1 Z 1 bis 5 sind, und dieser Unterschied in einer besonderen inländischen Ausbildung und der Verschiedenheit der Fächer im Sinne der Z 2 besteht.
-(2) Bei der Vorschreibung eines Anpassungslehrganges oder einer Eignungsprüfung ist die Verhältnismäßigkeit zu wahren. Insbesondere ist zuvor auch zu prüfen, ob durch die im Rahmen der Berufserfahrung erworbenen Kenntnisse die Unterschiede der Ausbildungen nach Abs. 1 Z 2 oder 3 ganz oder teilweise ausgeglichen werden können.
+§ 109a. (1) Im Bescheid nach § 109 Abs. 1 ist die Anerkennung der Berufsqualifikationen davon abhängig zu machen, dass der Antragsteller wahlweise erfolgreich einen Anpassungslehrgang absolviert oder eine Eignungsprüfung ablegt, wenn
+- 1. die bisherige Ausbildung des Antragstellers sich auf Fächer bezieht, die sich wesentlich von denen der jeweiligen Ausbildung nach § 105 Abs. 1 unterscheiden oder
+- 2. der reglementierte Beruf im Herkunftsstaat berufliche Tätigkeiten nicht umfasst, die Bestandteil eines Berufs nach § 105 Abs. 1 Z 1 bis 5 sind, und dieser Unterschied in einer besonderen inländischen Ausbildung oder der Verschiedenheit der Fächer im Sinne der Z 1 besteht.
+Fächer, die sich im Sinne der Z 1 wesentlich unterscheiden, sind jene Fächer, bei denen Kenntnis, Fähigkeiten und Kompetenzen eine wesentliche Voraussetzung für die Ausübung des Berufs sind und bei denen die bisherige Ausbildung des Antragstellers wesentliche Abweichungen hinsichtlich des Inhalts gegenüber der inländischen Ausbildung aufweist.
+(1a) Abweichend vom Grundsatz der freien Wahl des Antragstellers nach Abs. 1 kann entweder ein Anpassungslehrgang oder eine Eignungsprüfung vorgeschrieben werden, wenn
+- 1. der Inhaber einer Berufsqualifikation gemäß Art. 11 lit. a der Richtlinie 2005/36/EG die Anerkennung seiner Berufsqualifikation als Qualifikation für die Ausübung der Berufe Förster/Försterin oder Forstadjunkt/Forstadjunktin beantragt oder
+- 2. der Inhaber einer Berufsqualifikation gemäß Art. 11 lit. b der Richtlinie 2005/36/EG die Anerkennung seiner Berufsqualifikation als Qualifikation für die Ausübung der Berufe Forstassistent/Forstassistentin oder Forstwirt/Forstwirtin beantragt.
+Inhabern einer Berufsqualifikation gemäß Art. 11 lit. a der Richtlinie 2005/36/EG, die die Anerkennung ihrer Berufsqualifikation als Qualifikation für die Ausübung der Berufe Forstassistent/Forstassistentin oder Forstwirt/Forstwirtin beantragen, kann der Zugang zu diesen Berufen oder deren Ausübung ohne weitere Prüfung versagt werden.
+(2) Bei der Vorschreibung eines Anpassungslehrganges oder einer Eignungsprüfung ist der Grundsatz der Verhältnismäßigkeit zu wahren. Insbesondere ist zuvor auch zu prüfen, ob die vom Antragsteller im Rahmen seiner Berufspraxis oder durch lebenslanges Lernen in einem Mitgliedstaat oder einem Drittland erworbenen Kenntnisse, Fähigkeiten und Kompetenzen, die hiefür von einer einschlägigen Stelle formell als gültig anerkannt wurden, den wesentlichen Unterschied in Bezug auf die Ausbildungen nach Abs. 1 Z 1 oder 2 ganz oder teilweise ausgleichen können. Die Vorschreibung eines Anpassungslehrganges oder einer Eignungsprüfung ist hinreichend zu begründen. Insbesondere sind dem Antragsteller mitzuteilen:
+- 1. das gemäß § 109 Abs. 4a geforderte Niveau der Berufsqualifikation und das Niveau der vom Antragsteller vorgelegten Berufsqualifikation gemäß Art. 11 der Richtlinie 2005/36/EG und
+- 2. die wesentlichen Unterschiede im Sinne des Abs. 1 sowie die Gründe, aus denen diese Unterschiede nicht durch Kenntnisse, Fähigkeiten und Kompetenzen, die durch lebenslanges Lernen erworben und hiefür von einer einschlägigen Stelle formell als gültig anerkannt wurden, ausgeglichen werden können.
 (3) Der Anpassungslehrgang ist als praktische Tätigkeit auf für die Ausübung des die Anerkennung betreffenden Berufs maßgeblichen Gebieten unter der Verantwortung eines leitenden Forstorgans im Fall des Berufes
 - 1. Forstwirt oder Förster bis zu einer Dauer von zwei Jahren,
 - 2. Forstassistent bis zu einer Dauer von 1½ Jahren,
@@ -1402,23 +1410,23 @@ und
 - 4. Forstwart bis zu einer Dauer von drei Monaten,
 gegebenenfalls samt einer damit einhergehenden Zusatzausbildung, vorzuschreiben. Betrifft die Anerkennung den Beruf des Forstwirts und des Forstassistenten, muss das verantwortliche leitende Forstorgan ein Forstwirt sein, anderenfalls kann dies ein Forstwirt oder Förster sein.
 (4) Nach Vollendung des Anpassungslehrganges ist durch das verantwortliche leitende Forstorgan unverzüglich eine schriftliche Beurteilung der Tätigkeit des Antragstellers vorzunehmen, welche genaue Ausführungen über die Eignung des Antragstellers zur Berufsausübung beinhalten muss und zu begründen ist. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat auf Grund dieser Beurteilung und der Ergebnisse der Zusatzausbildung den Erfolg des Antragstellers zu bewerten.
-(5) Bei der Eignungsprüfung sind die beruflichen Qualifikationen des Antragstellers zu berücksichtigen und hat sich diese auf Sachgebiete zu erstrecken,
+(5) Bei der Eignungsprüfung sind die beruflichen Kenntnisse, Fähigkeiten und Kompetenzen des Antragstellers zu berücksichtigen und hat sich diese auf Sachgebiete zu erstrecken,
 - 1. deren Kenntnis eine wesentliche Voraussetzung für die Ausübung des jeweiligen Berufs nach § 105 Abs. 1 ist und
 - 2. die durch die Ausbildung des Antragstellers im Vergleich mit der nach § 105 Abs. 1 jeweils geforderten Ausbildung nicht abgedeckt werden.
 (6) Die Eignungsprüfung ist für die Berufe
 - 1. Forstwirt und Forstassistent vor dem Prüfungssenat der Staatsprüfungskommission für den höheren Forstdienst,
 - 2. Förster, Forstadjunkt und Forstwart vor dem Prüfungssenat der Staatsprüfungskommission für den Försterdienst
 abzulegen.
-(7) Die Eignungsprüfung kann zu den jeweiligen Terminen der Staatsprüfung für den leitenden Forstdienst abgelegt werden. Der Prüfungswerber hat spätestens zwei Monate zuvor, den beabsichtigten Prüfungsantritt dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft schriftlich mitzuteilen. Spätestens vier Wochen vor dem angesetzten Prüfungstermin ist der Prüfungswerber unter Angabe von Ort und Beginn der Prüfung zu laden. Der Prüfungswerber hat dem Vorsitzenden des Prüfungssenates vor Beginn der Prüfung den Nachweis der Identität zu erbringen und den Bescheid nach § 109 Abs. 3 vorzulegen. Wurde die Prüfung bestanden, ist dem Prüfungskandidaten ein Zeugnis auszustellen, anderenfalls ist ihm die negative Beurteilung mitzuteilen. Die Prüfung kann zweimal wiederholt werden. Über den Prüfungsvorgang ist eine Niederschrift abzufassen.
+(7) Die Eignungsprüfung kann zu den jeweiligen Terminen der Staatsprüfung für den leitenden Forstdienst abgelegt werden. Der Prüfungswerber hat spätestens zwei Monate zuvor, den beabsichtigten Prüfungsantritt dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft schriftlich mitzuteilen. Spätestens vier Wochen vor dem angesetzten Prüfungstermin ist der Prüfungswerber unter Angabe von Ort und Beginn der Prüfung zu laden. Der Prüfungswerber hat dem Vorsitzenden des Prüfungssenates vor Beginn der Prüfung den Nachweis der Identität zu erbringen und den Bescheid nach § 109 Abs. 1 vorzulegen. Wurde die Prüfung bestanden, ist dem Prüfungskandidaten ein Zeugnis auszustellen, anderenfalls ist ihm die negative Beurteilung mitzuteilen. Die Prüfung kann zweimal wiederholt werden. Über den Prüfungsvorgang ist eine Niederschrift abzufassen.
 
 ## § 109b
-<!-- {"label":"§ 109b","id":"NOR40152135","since":"2013-06-21","amended_by":"BGBl. I Nr. 104/2013"} -->
+<!-- {"label":"§ 109b","id":"NOR40182263","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Dienstleistungsfreiheit**
 § 109b. (1) Unbeschadet sonstiger bundes- oder landesrechtlicher sowie spezifischer unionsrechtlicher Vorschriften gelten die folgenden Absätze für den Fall, dass sich ein Staatsangehöriger nach § 104 Abs. 4 Z 1 bis 3 zur vorübergehenden und gelegentlichen Erbringung von Dienstleistungen, die Tätigkeiten der Berufe nach § 105 Abs. 1 Z 1 bis 5 umfassen, nach Österreich begibt. Der vorübergehende und gelegentliche Charakter der Erbringung von Dienstleistungen bestimmt sich für den Einzelfall insbesondere nach der Dauer, Häufigkeit, regelmäßigen Wiederkehr und Kontinuität der Dienstleistung.
 (2) Die in Abs. 1 genannten Dienstleistungen können auf Grund der Berufsqualifikationen nicht eingeschränkt werden, wenn der Dienstleister
 - 1. zur Ausübung desselben Berufs rechtmäßig in einem der in § 104 Abs. 4 Z 1 bis 3 genannten Staaten niedergelassen ist (Niederlassungsstaat) und
-- 2. diesen Beruf im Niederlassungsstaat in den vorhergehenden zehn Jahren mindestens zwei Jahre ausgeübt hat, sofern der Beruf oder die Ausbildung im Niederlassungsstaat nicht reglementiert ist.
+- 2. diesen Beruf in einem oder mehreren Mitgliedstaaten in den vorhergehenden zehn Jahren mindestens ein Jahr ausgeübt hat, sofern der Beruf oder die Ausbildung im Niederlassungsmitgliedstaat nicht reglementiert ist.
 (3) Der Dienstleister hat dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft vor der erstmaligen mit einem Aufenthalt in Österreich verbundenen Dienstleistung schriftlich Einzelheiten eines Versicherungsschutzes oder einer anderen Art des individuellen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht zu melden. Diese Meldung ist jährlich zu erneuern, wenn der Dienstleister im betreffenden Jahr beabsichtigt, Dienstleistungen im Sinne des Abs. 1 zu erbringen. In den Fällen der erstmaligen Erbringung von Dienstleistungen oder bei einer wesentlichen Änderung der durch die nachfolgend angeführten Dokumente bescheinigten Situation sind der Meldung beizufügen:
 - 1. der Nachweis über die Staatsangehörigkeit des Dienstleisters,
 - 2. eine Bescheinigung, dass der Dienstleister im Niederlassungsstaat rechtmäßig zur Ausübung der betreffenden Tätigkeiten niedergelassen ist und ihm diese Tätigkeit nicht dauernd oder vorübergehend untersagt ist,
@@ -1426,19 +1434,27 @@ abzulegen.
 - 4. gegebenenfalls der Nachweis der Berufsausübung im Sinne des Abs. 2 Z 2,
 - 5. Zeiten und Orte der voraussichtlichen Dienstleistungen und
 - 6. Arten der Dienstleistungstätigkeit.
-(4) Die Dienstleistung ist unter der Berufsbezeichnung des Niederlassungsstaates zu erbringen, sofern eine solche existiert. Die Berufsbezeichnung ist in der Amtssprache des Niederlassungsstaates und in der Form zu führen, dass keine Verwechslung mit der jeweiligen Berufsbezeichnung nach § 105 Abs. 1 möglich ist. Anderenfalls hat der Dienstleister den Ausbildungsnachweis in der Amtssprache des Niederlassungsstaates anzugeben.
+(4) Die Dienstleistung ist unter der Berufsbezeichnung des Niederlassungsstaates zu erbringen, sofern eine solche existiert. Die Berufsbezeichnung ist in der Amtssprache des Niederlassungsstaates und in der Form zu führen, dass keine Verwechslung mit der jeweiligen Berufsbezeichnung nach § 105 Abs. 1 möglich ist. Anderenfalls hat der Dienstleister den Ausbildungsnachweis in der Amtssprache des Niederlassungsstaates anzugeben. Im Falle einer Nachprüfung gemäß den Abs. 5 bis 8 erfolgt die Erbringung der Dienstleistung unter der Berufsbezeichnung nach § 105 Abs. 1, im Falle der Gewährung eines partiellen Zugangs gemäß § 109 Abs. 6 und 7 erfolgt die Erbringung der Dienstleistung unter der Berufsbezeichnung des Herkunftsstaates.
 (5) Sollen Dienstleistungstätigkeiten erstmalig erbracht werden, die die öffentliche Gesundheit und Sicherheit berühren können, wie insbesondere die Planung oder Bauaufsicht bei Bringungsanlagen, darf die Erbringung der Dienstleistung erst erfolgen, wenn der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft eine Nachprüfung der Berufsqualifikationen des Dienstleisters nach den Bestimmungen der Abs. 6 bis 8 durchgeführt und die Dienstleistung erlaubt hat oder auf eine Nachprüfung verzichtet hat oder sich verschwiegen hat.
-(6) Die Nachprüfung hat sich darauf zu beschränken, die schwerwiegende Beeinträchtigung der öffentlichen Gesundheit oder Sicherheit auf Grund der Berufsqualifikationen des Dienstleisters zu verhindern.
-(7) Ergibt die Nachprüfung, dass ein wesentlicher und der öffentlichen Gesundheit und Sicherheit abträglicher Unterschied zwischen den Berufsqualifikationen des Dienstleisters zu den jeweiligen Ausbildungen nach § 105 Abs. 1 besteht, ist dem Dienstleister durch die Vorschreibung einer bei erfolgreicher Absolvierung in weniger als einem Monat erfüllbaren Eignungsprüfung oder einer anderen geeigneten Ausgleichsmaßnahme zu ermöglichen, die fehlenden Kenntnisse und Fähigkeiten nachzuweisen.
-(8) Die Entscheidung über die Nachprüfung oder die Mitteilung, dass keine solche durchgeführt wird, soll binnen eines Monats nach Eingang der vollständigen Meldung gemäß Abs. 3 erfolgen. Ist innerhalb dieses Zeitraums eine Entscheidung nicht möglich, ist der Grund der Verzögerung dem Dienstleister mitzuteilen. Die Entscheidung hat spätestens binnen zwei Monaten zu ergehen. Erfolgt die Mitteilung oder die Entscheidung nicht innerhalb dieser Fristen, darf die Dienstleistung erbracht werden.
+(6) Die Nachprüfung hat sich darauf zu beschränken, die schwerwiegende Beeinträchtigung der öffentlichen Gesundheit oder Sicherheit auf Grund der Berufsqualifikationen des Dienstleisters zu verhindern. Im Falle einer Nachprüfung kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bei den zuständigen Behörden des Niederlassungsmitgliedstaats Informationen über die Ausbildungsgänge des Dienstleisters anfordern, soweit dies für die Beurteilung des Qualifikationsunterschiedes gemäß Abs. 7 erforderlich ist.
+(7) Ergibt die Nachprüfung, dass ein wesentlicher und der öffentlichen Gesundheit oder Sicherheit abträglicher Unterschied zwischen der Berufsqualifikation des Dienstleisters zu den jeweiligen Ausbildungen nach § 105 Abs. 1 besteht, der durch Berufserfahrung oder durch Kenntnisse, Fähigkeiten und Kompetenzen des Dienstleisters, die durch lebenslanges Lernen erworben und hiefür förmlich von einer einschlägigen Stelle als gültig anerkannt wurden, nicht ausgeglichen werden kann, ist dem Dienstleister durch die Vorschreibung einer Eignungsprüfung zu ermöglichen, die fehlenden Kenntnisse, Fähigkeiten oder Kompetenzen nachzuweisen.
+(8) Die Entscheidung über die Nachprüfung oder die Mitteilung, dass keine solche durchgeführt wird, hat binnen eines Monats nach Eingang der vollständigen Meldung gemäß Abs. 3 erfolgen. Ist innerhalb dieses Zeitraums eine Entscheidung nicht möglich, ist der Grund der Verzögerung dem Dienstleister mitzuteilen. Die Entscheidung hat spätestens binnen zwei Monaten nach Behebung der Schwierigkeiten zu ergehen. Erfolgt die Mitteilung oder die Entscheidung nicht innerhalb dieser Fristen, darf die Dienstleistung erbracht werden.
 (9) Der Dienstleister hat den Dienstleistungsempfänger im Fall, dass die Dienstleistung unter der Berufsbezeichnung des Niederlassungsstaates oder auf der Grundlage des Ausbildungsnachweises des Dienstleisters erbracht wird, zu informieren über
 - 1. die Eintragung in einem Handelsregister oder einem ähnlichen öffentlichen Register, bestehend aus Nummer oder gleichwertige Identifikationsangabe und Registerbezeichnung, sofern eine solche vorhanden ist,
 - 2. den Namen und die Anschrift der zuständigen Aufsichtsbehörde, sofern die Tätigkeit im Niederlassungsstaat zulassungspflichtig ist,
 - 3. die Berufskammer oder vergleichbare Organisationen, denen der Dienstleister angehört,
 - 4. die Berufsbezeichnung oder, sofern eine solche nicht existiert, den Ausbildungsnachweis des Dienstleisters und den Mitgliedstaat, der die Berufsbezeichnung verliehen oder den Ausbildungsnachweis ausgestellt hat,
-- 5. die Umsatzsteueridentifikationsnummer, sofern der Dienstleister eine mehrwertsteuerpflichtige Tätigkeit ausübt, und
-- 6. Einzelheiten des Versicherungsschutzes oder einer anderen Art des individuellen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht.
+- 5. die Umsatzsteueridentifikationsnummer, sofern der Dienstleister eine mehrwertsteuerpflichtige Tätigkeit ausübt,
+- 6. Einzelheiten des Versicherungsschutzes oder einer anderen Art des individuellen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht und
+- 7. gegebenenfalls den Umfang der beruflichen Tätigkeiten, für die partieller Zugang zu einem Beruf nach § 105 Abs. 1 gewährt wurde.
 Z 5 gilt nicht für Staatsangehörige der EFTAStaaten.
+
+## § 109c
+<!-- {"label":"§ 109c","id":"NOR40182270","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
+
+**Verfahren über den Einheitlichen Ansprechpartner**
+§ 109c. (1) In Verfahren gemäß § 109 und § 109b können schriftliche Anbringen auch beim Einheitlichen Ansprechpartner eingebracht werden. Diesfalls sind die Bestimmungen der §§ 6 bis 11 des Dienstleistungsgesetzes (DLG), BGBl. I Nr. 100/2011, anzuwenden.
+(2) Im Falle des Einbringens schriftlicher Anbringen beim Einheitlichen Ansprechpartner beginnen die Entscheidungsfristen gemäß § 109 Abs. 5 und § 109b Abs. 8 mit dem Zeitpunkt der Einbringung zu laufen.
 
 ## § 110
 <!-- {"label":"§ 110","id":"NOR40152136","since":"2013-06-21","amended_by":"BGBl. I Nr. 104/2013"} -->
@@ -1502,11 +1518,11 @@ Z 5 gilt nicht für Staatsangehörige der EFTAStaaten.
 (2) Der Waldeigentümer hat die Beendigung der Tätigkeit seiner Forstorgane (§ 104) oder Forstschutzorgane (§ 110) innerhalb eines Monates der Behörde mitzuteilen.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40089497","since":"2007-08-01","amended_by":"BGBl. I Nr. 55/2007"} -->
+<!-- {"label":"§ 117","id":"NOR40182264","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **B. Forstfachschule**
 **Errichtung einer Forstfachschule**
-§ 117. (1) Zum Zwecke der Ausbildung von weiterem Forstpersonal hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft namens des Bundes im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Unterricht, Kunst und Kultur eine Forstfachschule (kurz Fachschule) zu errichten und zu erhalten. Die Fachschule ist eine berufsbildende Schule mit einer Schulstufe.
+§ 117. (1) Zum Zweck der Ausbildung von weiterem Forstpersonal hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft namens des Bundes im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Bildung und Frauen eine Forstfachschule (kurz Fachschule) zu errichten und zu erhalten.
 (2) Den Sitz der Fachschule hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung zu bestimmen.
 (3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat
 - 1. die Möglichkeit einer internatsmäßigen Unterbringung der Schüler in einem Schülerheim und
@@ -1534,20 +1550,25 @@ sicherzustellen.
 - d) praktischer Unterricht in den Fachgegenständen Waldbau, Forsttechnik und Baukunde, Arbeitstechnik, Meßkunde und Holzverwertung, Forstschutz, Wildkunde und Jagdbetrieb.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR12132251","since":"1988-01-01","amended_by":"BGBl. Nr. 576/1987"} -->
+<!-- {"label":"§ 120","id":"NOR40182266","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Aufnahme in die Fachschule**
 § 120. (1) Die Voraussetzungen für die Aufnahme in die Fachschule sind
-- a) die körperliche und geistige Eignung und
-- b) das vollendete 16. Lebensjahr.
-(2) Die geistige Eignung ist durch die mit Erfolg abgelegte Aufnahmsprüfung nachzuweisen.
-(3) Das Erfordernis der erfolgreichen Ablegung der Aufnahmsprüfung entfällt, wenn der Bewerber
-- a) den erfolgreichen Besuch einer land- und forstwirtschaftlichen Berufsschule nachweist,
-- b) mindestens einen Jahrgang einer landwirtschaftlichen Fachschule mit Erfolg besucht hat,
-- c) im Sinne der Bestimmungen des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes als geprüfter Facharbeiter in der Forstwirtschaft gilt,
-- d) eine zweijährige Praxiszeit im forstlichen Betriebsdienst unter der Leitung eines Forstorganes nachzuweisen vermag,
-- e) bei der Aufnahmsprüfung für eine höhere Lehranstalt im standardisierten Untersuchungsverfahren die Mindestanforderung für den Besuch einer Fachschule erreicht hat oder
-- f) eine Ausbildung nachweist, die höherwertiger ist als die unter lit. a bis d angeführten.
+- 1. die körperliche und geistige Eignung und
+- 2. das vollendete 16. Lebensjahr.
+(2) Die geistige Eignung gilt mit dem Abschluss
+- 1. der zweiten Klasse bzw. des zweiten Jahrganges einer berufsbildenden mittleren oder höheren Schule oder
+- 2. einer Berufsausbildung nach dem erfolgreichen Abschluss der neunten Schulstufe oder
+- 3. einer höherwertigen Ausbildung als der nach Z 1 oder 2
+als gegeben.
+(3) Die Voraussetzungen nach Abs. 2 sind in Ausnahmefällen nicht erforderlich, wenn auf Grund besonderer land- oder forstwirtschaftlicher Kenntnisse, Fähigkeiten oder Kompetenzen des Aufnahmewerbers/der Aufnahmewerberin die Schulleitung feststellt, dass diese Person mit hoher Wahrscheinlichkeit den Anforderungen der Fachschule genügen wird.
+(4) Die Voraussetzungen nach Abs. 2 gelten auch als erfüllt,
+- 1. wenn die Berufsausbildung
+  - a) zum Forstaufsichtsorgan im Sinne des § 96 Abs. 4 oder
+  - b) zum Berufsjäger oder zur Berufsjägerin
+absolviert wird oder
+- 2. wenn das Betriebspraktikum während einer Ausbildung an einer land- und forstwirtschaftlichen Fachschule ersetzt werden soll.
+(5) Es ist jenen Aufnahmewerberinnen und Aufnahmewerbern der Vorzug zu geben, die die Voraussetzungen nach Abs. 2 Z 1 nachweisen.
 
 ## § 121
 <!-- {"label":"§ 121","id":"NOR40029359","since":"2002-06-01","amended_by":"BGBl. I Nr. 59/2002"} -->
@@ -1557,12 +1578,12 @@ sicherzustellen.
 (2) Die Einhebung von kostendeckenden Lern- und Arbeitsmittelbeiträgen ist zulässig.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40089499","since":"2007-08-01","amended_by":"BGBl. I Nr. 55/2007"} -->
+<!-- {"label":"§ 122","id":"NOR40182267","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Schulbehörde, Lehrer**
-§ 122. (1) Die Fachschule ist dem Bundesminister für Unterricht, Kunst und Kultur, soweit es sich jedoch um die Schulerhaltung sowie um Dienstrechtsangelegenheiten der Lehrer handelt, dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, unmittelbar unterstellt.
-(2) Die Leitung der Fachschule obliegt dem Direktor, der Forstwirt sein muß.
-(3) Der ständige Lehrkörper besteht aus dem Direktor und den Lehrern. Für den Lehrforst und die praktischen Übungen ist der Schule Fachpersonal in ausreichender Zahl beizugeben.
+§ 122. (1) Die Fachschule ist dem Bundesminister für Bildung und Frauen, soweit es sich jedoch um die Schulerhaltung sowie um Dienstrechtsangelegenheiten der Lehrer handelt, dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, unmittelbar unterstellt.
+(2) Die Leitung der Fachschule sowie die Leitung des Schülerheims zur internatsmäßigen Unterbringung der Schüler (§ 117 Abs. 3 Z 1) in Angelegenheiten der Erziehung obliegt dem Direktor, der Forstwirt sein muss.
+(3) Der ständige Lehrkörper besteht aus dem Direktor und den Lehrern. Darüber hinaus können bei Bedarf auf bestimmte Zeit Lehrbeauftragte bestellt werden. Als Lehrbeauftragte kommen Fachleute in Betracht, die nicht als Lehrer bestellt sind. Ein Dienstverhältnis wird durch einen Lehrauftrag nicht begründet, allenfalls bestehende Dienstverhältnisse bleiben durch den Lehrauftrag unberührt. Für den Lehrforst und die praktischen Übungen ist der Schule Fachpersonal in ausreichender Zahl beizugeben.
 
 ## § 129
 <!-- {"label":"§ 129","id":"NOR40152140","since":"2013-06-21","amended_by":"BGBl. I Nr. 104/2013"} -->
@@ -1891,7 +1912,7 @@ zu.
 § 178a. Alle in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 179
-<!-- {"label":"§ 179","id":"NOR40152495","since":"2013-08-15","amended_by":"BGBl. I Nr. 189/2013"} -->
+<!-- {"label":"§ 179","id":"NOR40182268","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Inkrafttreten**
 § 179. (1) Dieses Bundesgesetz tritt am 1. Jänner 1976 in Kraft.
@@ -1904,6 +1925,7 @@ zu.
 (7) § 104 Abs. 4, § 106 Abs. 3 Z 1, § 109 Abs. 3 bis 7, § 109a, § 109b und § 183b in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2007 treten mit 20. Oktober 2007 in Kraft.
 (8) Die Aufhebung des § 170 Abs. 6 mit dem Bundesgesetz BGBl. I Nr. 189/2013 tritt mit 1. Jänner 2014 in Kraft.
 (9) § 46 Abs. 2 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2013 tritt mit 1. Jänner 2014 in Kraft.
+(10) In der Fassung des Bundesgesetzes BGBl. I Nr. 56/2016 treten § 117 Abs. 1 zweiter Satz und § 119 Abs. 1 bis 4 am 1. September 2017 in Kraft.
 
 ## § 180
 <!-- {"label":"§ 180","id":"NOR40029395","since":"2002-06-01","amended_by":"BGBl. I Nr. 59/2002"} -->
@@ -1957,11 +1979,11 @@ das Gesetz vom April 1912, LGBl. für Tirol und Vorarlberg Nr. 48/1914, wirksam 
 § 183a. Verweise in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes oder unmittelbar anwendbares Recht der Europäischen Union sind, soweit nicht ausdrücklich anders bestimmt ist, als Verweise auf die jeweils geltende Fassung zu verstehen.
 
 ## § 183b
-<!-- {"label":"§ 183b","id":"NOR40152145","since":"2013-06-21","amended_by":"BGBl. I Nr. 104/2013"} -->
+<!-- {"label":"§ 183b","id":"NOR40182269","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Bezugnahme auf Unionsrecht**
 § 183b. Durch dieses Bundesgesetz werden folgende Rechtsakte der Europäischen Union umgesetzt bzw. vollzogen:
-- 1. Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.9.2005 S. 22, zuletzt geändert durch die Verordnung (EU) Nr. 623/2012, ABl. Nr. L 180 vom 12.07.2012 S. 9,
+- 1. Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.9.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 268 vom 15.10.2015 S. 35,
 - 2. Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.1.2004 S. 44,
 - 3. Richtlinie 2009/128/EG über einen Aktionsrahmen der Gemeinschaft für die nachhaltige Verwendung von Pestiziden, ABl. Nr. L 309 vom 24.11.2009 S. 71, in der Fassung der Berichtigung ABl. Nr. L 161 vom 29.06.2010 S. 11, und
 - 4. Verordnung (EG) Nr. 1107/2009 über das Inverkehrbringen von Pflanzenschutzmitteln und zur Aufhebung der Richtlinien 79/117/EWG und 91/414/EWG, ABl. Nr. L 309 vom 24.11.2009 S. 1.
