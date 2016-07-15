@@ -57,9 +57,11 @@ language_status: "official"
 § 7. Die in den §§ 4 bis 5 angeführten Begriffe und Schriftzüge sind auch in den in den Anhängen B1 und B2 abgebildeten Darstellungsvarianten des Begriffs „BUNDESMINISTERIUM FÜR INNERES“, etwa in der Darstellungsform einzeilig oder zweizeilig, dreizeilig mit Link, dreizeilig mit Spezifikation, schwarz-weiß negativ oder schwarz-weiß positiv, geschützt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40149175","since":"2013-04-06"} -->
+<!-- {"label":"§ 8","id":"NOR40185086","since":"2016-07-15","amended_by":"BGBl. II Nr. 190/2016"} -->
 
-§ 8. Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft.
+§ 8. (1) Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(2) Die §§ 1, 4 Z 1 und § 6 sowie die Anhänge E1 bis E6 in der Fassung der Verordnung BGBl. II Nr. 190/2016 treten mit 1. August 2016 in Kraft.
+(3) § 6 Z 5a und Anhang E5a in der Fassung der Verordnung BGBl. II Nr. 190/2016 treten mit Ablauf des 31. Dezember 2020 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40149176","since":"2013-04-06"} -->
