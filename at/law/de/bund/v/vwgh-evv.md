@@ -13,7 +13,7 @@ language_status: "official"
 # VwGH-elektronischer-Verkehr-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40167505","since":"2015-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40184985","since":"2016-07-15","amended_by":"BGBl. II Nr. 188/2016"} -->
 
 **Elektronische Einbringung von Schriftsätzen und von Beilagen zu Schriftsätzen**
 § 1. (1) Schriftsätze und Beilagen zu Schriftsätzen können beim Verwaltungsgerichtshof nach Maßgabe technischer Möglichkeiten auf folgende Weise elektronisch eingebracht werden:
@@ -24,7 +24,7 @@ language_status: "official"
 E-Mail ist keine zulässige Form der elektronischen Einbringung von Schriftsätzen im Sinne dieser Verordnung.
 (2) Sofern Rechtsanwältinnen oder Rechtsanwälte, Steuerberaterinnen oder Steuerberater oder Wirtschaftsprüferinnen oder Wirtschaftsprüfer Schriftsätze nicht im elektronischen Rechtsverkehr einbringen, haben sie in der Eingabe zu bescheinigen, dass die technischen Möglichkeiten zur Teilnahme am elektronischen Rechtsverkehr nicht vorliegen.
 (3) Beilagen zu Schriftsätzen sind als getrennte Anhänge einzubringen.
-(4) Schriftsätze von Behörden sind mit einer Amtssignatur (§ 19 des EGovernment-Gesetzes – EGovG, BGBl. I Nr. 10/2004 in der Fassung BGBl. I Nr. 83/2013) zu versehen.
+(4) Schriftsätze von Behörden sind mit einer Amtssignatur (§ 19 des EGovernment-Gesetzes – EGovG, BGBl. I Nr. 10/2004 in der Fassung BGBl. I Nr. 50/2016) zu versehen.
 (5) Wer Schriftsätze und Beilagen zu Schriftsätzen im Wege des elektronischen Rechtsverkehrs (Abs. 1 Z 1) einbringt, hat sich hiefür einer auf der Website www.edikte.justiz.gv.at bekanntgemachten Übermittlungsstelle zu bedienen.
 (6) Hat die Übermittlungsstelle die Daten der Eingabe zur Weiterleitung an die Bundesrechenzentrum GmbH übernommen, so hat sie dies der Einbringerin oder dem Einbringer sofort mitzuteilen sowie das Datum (Tag und Uhrzeit) dieser Rückmeldung zu protokollieren; dieses Datum ist mit den Daten der Eingabe zu übermitteln.
 (7) Die Bundesrechenzentrum GmbH hat zu protokollieren, wann die Daten der Eingabe bei ihr eingelangt sind (Tag und Uhrzeit).
@@ -47,12 +47,12 @@ E-Mail ist keine zulässige Form der elektronischen Einbringung von Schriftsätz
 § 3. Die Präsidentin oder der Präsident hat für den elektronischen Rechtsverkehr eine Beschreibung der Art der Datenübermittlung, der vollständigen Datenstruktur, der zulässigen Beilagenformate einschließlich der Regeln über die Feldinhalte und den höchstzulässigen Umfang für alle Dokumentarten auf der Website www.vwgh.gv.at bekanntzumachen (Schnittstellenbeschreibung). Dokumente, die im Wege des elektronischen Rechtsverkehrs eingebracht bzw. übermittelt werden, haben der Schnittstellenbeschreibung zu entsprechen. Die Übermittlungsstelle hat sicherzustellen, dass Schriftsätze und Beilagen zu Schriftsätzen sowie Ausfertigungen von Erledigungen des Verwaltungsgerichtshofes nur dann übernommen und weiterverarbeitet werden, wenn sie der Schnittstellenbeschreibung entsprechen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40167508","since":"2015-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40184986","since":"2016-07-15","amended_by":"BGBl. II Nr. 188/2016"} -->
 
 **Datensicherheit**
 § 4. (1) Die an der elektronischen Einbringung von Schriftsätzen und Beilagen Beteiligten haben durch geeignete technische und organisatorische Maßnahmen zu gewährleisten, dass die Eingabe nur von derjenigen oder demjenigen elektronisch eingebracht werden kann, die oder der in der Eingabe als Einbringerin oder Einbringer bezeichnet wird. Bei der Registrierung einer natürlichen Person als Einbringerin oder Einbringer bei einer Übermittlungsstelle ist von dieser die Identität der Einbringerin oder des Einbringers zu prüfen.
 (2) Ebenso ist sicherzustellen, dass die Daten von Dokumenten im Sinne des § 2 nur aus dem Verfügungsbereich der in der Zustellung bestimmten Empfängerin oder des in der Zustellung bestimmten Empfängers abgerufen werden können und dort vor missbräuchlichen Zugriffen gesichert werden.
-(3) Zur Sicherstellung der Datenintegrität hat jede Übertragung im elektronischen Rechtsverkehr (§ 1 Abs. 1 Z 1) verschlüsselt zu erfolgen. Zur Sicherstellung der Authentizität sind von allen an der Übertragung Beteiligten Zertifikate, die von einer Zertifizierungsdiensteanbieterin oder einem Zertifizierungsdiensteanbieter gemäß § 2 Z 10 des Signaturgesetzes – SigG, BGBl. I Nr. 190/1999 in der Fassung BGBl. I Nr. 75/2010, ausgestellt sind, zu verwenden. In der Kommunikation zwischen der Übermittlungsstelle und der Bundesrechenzentrum GmbH können auch von der Bundesrechenzentrum GmbH ausgestellte Zertifikate verwendet werden.
+(3) Zur Sicherstellung der Datenintegrität hat jede Übertragung im elektronischen Rechtsverkehr (§ 1 Abs. 1 Z 1) verschlüsselt zu erfolgen. Zur Sicherstellung der Authentizität sind von allen an der Übertragung Beteiligten Zertifikate, die von einem Vertrauensdiensteanbieter gemäß Artikel 3 Z 19 der Verordnung (EU) Nr. 910/2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, ABl. Nr. L 257 vom 28.08.2014 S. 73, in der Fassung der Berichtigung ABl. Nr. L 257 vom 29.01.2015 S. 19, ausgestellt sind, zu verwenden. In der Kommunikation zwischen der Übermittlungsstelle und der Bundesrechenzentrum GmbH können auch von der Bundesrechenzentrum GmbH ausgestellte Zertifikate verwendet werden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40167509","since":"2015-01-01"} -->
