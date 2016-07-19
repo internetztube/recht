@@ -524,14 +524,16 @@ zu unterziehen.
 **3. Hauptstück**
 **Gemeinsame Übergangs- und Schlussbestimmungen**
 **Inkrafttreten**
-§ 43. (Anm.: Abs. 1 tritt mit 19. Juli 2016 in Kraft.)
+§ 43. (1) Die §§ 1, 3 bis 25, 43 Abs. 1, 44 Abs. 1 bis 3 und 45 Abs. 1 (Anm.: richtig: 45 Z 1) treten am 19. Juli 2016 in Kraft. Gleichzeitig tritt gemäß § 72 Abs. 1 des Druckgerätegesetzes die Druckgeräteverordnung DGVO, BGBl. II Nr. 426/1999, zuletzt geändert durch die Verordnung BGBl. II Nr. 336/2014, außer Kraft.
 (2) Die §§ 2, 26 bis 42, 43 Abs. 2, 44 Abs. 4 und 5 sowie 45 Abs. 2 (Anm.: richtig: 45 Z 2) treten am 20. April 2016 in Kraft. Gleichzeitig tritt gemäß § 72 Abs. 2 des Druckgerätegesetzes die Einfache Druckbehälter-Verordnung, BGBl. Nr. 388/1994, außer Kraft.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40180330","since":"2016-07-19"} -->
 
 **Übergangsbestimmungen**
-§ 44. (Anm.: Abs. 1 bis 3 treten mit 19. Juli 2016 in Kraft.)
+§ 44. (1) Druckgeräte und Baugruppen, die bis 29. November 1999 zugelassen und bis zum 29. Mai 2002 in Verkehr gebracht wurden, können weiterhin in Betrieb genommen werden.
+(2) Druckgeräte oder Baugruppen, die den Bestimmungen der Druckgeräteverordnung zum Zeitpunkt ihres Außerkrafttretens entsprochen haben und vor dem 19. Juli 2016 in Verkehr gebracht wurden, dürfen auf dem Markt bereitgestellt und in Betrieb genommen werden.
+(3) Von Konformitätsbewertungsstellen gemäß der Druckgeräteverordnung ausgestellte Bescheinigungen und gefasste Beschlüsse bleiben unbeschadet der Bestimmungen des 1. Hauptstücks dieser Verordnung aufrecht.
 (4) Einfache Druckbehälter, die den Bestimmungen der Einfachen Druckbehälter-Verordnung zum Zeitpunkt ihres Außerkrafttretens entsprochen haben und vor dem 20. April 2016 in Verkehr gebracht wurden, dürfen auf dem Markt bereitgestellt und in Betrieb genommen werden.
 (5) Von Konformitätsbewertungsstellen gemäß der Einfachen Druckbehälter-Verordnung ausgestellte Bescheinigungen bleiben unbeschadet der Bestimmungen des 2. Hauptstückes dieser Verordnung aufrecht.
 
@@ -540,7 +542,7 @@ zu unterziehen.
 
 **Umsetzung von Rechtsakten der Europäischen Union**
 § 45. Durch diese Verordnung werden folgende Rechtsvorschriften der Europäischen Union in das österreichische Recht umgesetzt:
-(Anm.: Z 1 tritt mit 19. Juli 2016 in Kraft.)
+- 1. Richtlinie 2014/68/EU zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung von Druckgeräten auf dem Markt (Neufassung), ABl. Nr. L 189 vom 27.06.2014 S. 164, in der Fassung der Berichtigung ABl. Nr. L 157 vom 23.06.2015 S. 112. Gemäß Art. 49 Abs. 2 vorletzter Satz der Richtlinie 2014/68/EU gelten Verweise auf die Richtlinie 97/23/EG zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Druckgeräte, ABl. Nr. L 181 vom 09.07.1997 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 1025/2012, ABl. Nr. L 316 vom 14.11.2012 S. 12 und aufgehoben mit Wirkung zum 19.07.2016 durch die Richtlinie 2014/68/EU, ab 19.07.2016 als Verweise auf die Richtlinie 2014/68/EU.
 - 2. Richtlinie 2014/29/EU zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten betreffend die Bereitstellung einfacher Druckbehälter auf dem Markt (Neufassung), ABl. Nr. L 96 vom 29.03.2014 S. 45. Gemäß Art. 42 Abs. 1 vorletzter Satz der Richtlinie 2014/29/EU gelten Verweise auf die Richtlinie 2009/105/EG über einfache Druckbehälter, ABl. Nr. L 264 vom 08.10.2009 S. 12, in der Fassung der Verordnung (EU) Nr. 1025/2012, ABl. Nr. L 316 vom 14.11.2012 S. 12 und aufgehoben mit Wirkung zum 20.04.2016 durch die Richtlinie 2014/29/EU, ab 20.04.2016 als Verweise auf die Richtlinie 2014/29/EU.
 
 ## Anl. 1
