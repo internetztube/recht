@@ -182,20 +182,19 @@ language_status: "official"
 (4) Sonstige Schadenersatzansprüche nach anderen Gesetzen bleiben unberührt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40070520","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 23","id":"NOR40181499","since":"2016-07-20","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **Eigenmittelquote**
-§ 23. Eigenmittelquote im Sinne dieses Gesetzes ist der Prozentsatz, der sich aus dem Verhältnis zwischen dem Eigenkapital (§ 224 Abs. 3 A UGB) und den unversteuerten Rücklagen (§ 224 Abs. 3 B UGB) einerseits sowie den Posten des Gesamtkapitals (§ 224 Abs. 3 UGB), vermindert um die nach § 225 Abs. 6 UGB von den Vorräten absetzbaren Anzahlungen andererseits, ergibt.
+§ 23. Eigenmittelquote im Sinne dieses Gesetzes ist der Prozentsatz, der sich aus dem Verhältnis zwischen dem Eigenkapital (§ 224 Abs. 3 A UGB) einerseits sowie den Posten des Gesamtkapitals (§ 224 Abs. 3 UGB), vermindert um die nach § 225 Abs. 6 UGB von den Vorräten absetzbaren Anzahlungen andererseits, ergibt.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40070521","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 24","id":"NOR40181500","since":"2016-07-20","amended_by":"BGBl. I Nr. 43/2016"} -->
 
 **Fiktive Schuldentilgungsdauer**
-§ 24. (1) Zur Errechnung der fiktiven Schuldentilgungsdauer sind die in der Bilanz ausgewiesenen Rückstellungen (§ 224 Abs. 3 C UGB) und Verbindlichkeiten (§ 224 Abs. 3 D UGB), vermindert um die im Unternehmen verfügbaren Aktiva nach § 224 Abs. 2 B III Z 2 und B IV UGB und die nach § 225 Abs. 6 UGB von den Vorräten absetzbaren Anzahlungen, durch den Mittelüberschuß aus der gewöhnlichen Geschäftstätigkeit zu dividieren.
-(2) Zur Ermittlung des Mittelüberschusses aus der gewöhnlichen Geschäftstätigkeit sind vom Ergebnis der gewöhnlichen Geschäftstätigkeit
-- 1. die auf die gewöhnliche Geschäftstätigkeit entfallenden Steuern vom Einkommen abzuziehen,
-- 2. die Abschreibungen auf das Anlagevermögen und Verluste aus dem Abgang von Anlagevermögen hinzuzuzählen und die Zuschreibungen zum Anlagevermögen und Gewinne aus dem Abgang von Anlagevermögen abzuziehen und
-- 3. die Veränderung der langfristigen Rückstellungen zu berücksichtigen.
+§ 24. (1) Zur Errechnung der fiktiven Schuldentilgungsdauer sind die in der Bilanz ausgewiesenen Rückstellungen (§ 224 Abs. 3 B UGB) und Verbindlichkeiten (§ 224 Abs. 3 C UGB), vermindert um die im Unternehmen verfügbaren Aktiva nach § 224 Abs. 2 B III Z 2 und B IV UGB und die nach § 225 Abs. 6 UGB von den Vorräten absetzbaren Anzahlungen, durch den Mittelüberschuss zu dividieren.
+(2) Zur Ermittlung des Mittelüberschusses sind
+- 1. vom Jahresüberschuss/-fehlbetrag die Abschreibungen auf das Anlagevermögen und Verluste aus dem Abgang von Anlagevermögen hinzuzuzählen und die Zuschreibungen zum Anlagevermögen und Gewinne aus dem Abgang von Anlagevermögen abzuziehen und
+- 2. die Veränderung der langfristigen Rückstellungen zu berücksichtigen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40045395","since":"2004-01-01","amended_by":"BGBl. I Nr. 92/2003"} -->
