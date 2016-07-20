@@ -770,19 +770,19 @@ beträgt sechs Wochen. Sie beginnt mit dem Zeitpunkt, in dem der Betroffene Kenn
 (4) Hat das Gericht (Art. 140 Abs. 1 Z 1 lit. a B-VG) das Gesetz, dessen Aufhebung beantragt wurde, nicht mehr anzuwenden, so ist der Antrag unverzüglich zurückzuziehen.
 
 ## § 62a
-<!-- {"label":"§ 62a","id":"NOR40180461","since":"2016-04-01","amended_by":"BGBl. I Nr. 15/2016"} -->
+<!-- {"label":"§ 62a","id":"NOR40185197","since":"2016-07-20","amended_by":"BGBl. I Nr. 59/2016"} -->
 
 § 62a. (1) Eine Person, die als Partei einer von einem ordentlichen Gericht in erster Instanz entschiedenen Rechtssache rechtzeitig ein zulässiges Rechtsmittel erhebt und wegen Anwendung eines verfassungswidrigen Gesetzes in ihren Rechten verletzt zu sein behauptet, kann gleichzeitig einen Antrag stellen, das Gesetz als verfassungswidrig aufzuheben (Art. 140 Abs. 1 Z 1 lit. d B-VG). Die Stellung eines solchen Antrages ist unzulässig:
 - 1. im Verfahren zur Anordnung oder Durchsetzung der Rückstellung widerrechtlich verbrachter oder zurückgehaltener Kinder (§ 111a AußStrG);
 - 2. im Besitzstörungsverfahren (§§ 454 bis 459 ZPO);
 - 3. im Beweissicherungsverfahren (§§ 384 bis 389 ZPO);
-- 4. im Verfahren gemäß § 52 Abs. 1 WEG 2002 und § 22 Abs. 1 WGG;
+- 4. im Verfahren gemäß § 22 Abs. 1 WGG;
 (Anm.: Z 5 aufgehoben durch VfGH, BGBl. I Nr. 15/2016)
 - 6. im Verfahren betreffend mittlerweilige Vorkehrungen gemäß § 180 NO;
 - 7. im Verfahren gemäß den Bestimmungen des UVG;
 - 8. im Insolvenzverfahren;
 - 9. im Exekutionsverfahren und im Verfahren betreffend einstweilige Verfügungen gemäß den Bestimmungen der EO, einschließlich des Verfahrens über die Vollstreckbarerklärung;
-- 10. im Verfahren der justiziellen Zusammenarbeit in Strafsachen, insbesondere Auslieferung, Übergabe, Rechtshilfe, gegenseitige Anerkennung und Vollstreckung.
+(Anm.: Z 10 aufgehoben durch VfGH, BGBl. I Nr. 58/2016)
 (2) Der gesetzliche Vertreter eines jugendlichen Beschuldigten (§ 38 JGG) hat das Recht, auch gegen den Willen des Beschuldigten zu dessen Gunsten einen Antrag zu stellen, das Gesetz als verfassungswidrig aufzuheben.
 (3) Der Antrag hat über die Erfordernisse des § 62 hinaus zu enthalten:
 - 1. die Bezeichnung der Entscheidung, gegen die die Partei ein Rechtsmittel erhebt, und des ordentlichen Gerichtes, das sie erlassen hat;
