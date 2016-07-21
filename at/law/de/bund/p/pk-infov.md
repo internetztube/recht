@@ -252,7 +252,8 @@ zu Grunde zu legen.
 § 11. Die Informationen gemäß den §§ 5 bis 10 sind in der in § 5 Abs. 1, § 6 Abs. 1, § 7 Abs. 1, § 8 Abs. 1, § 9 Abs. 1 und § 10 Abs.1 vorgesehenen Reihenfolge zu gliedern.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40144419","since":"2013-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40185222","since":"2016-07-21","amended_by":"BGBl. II Nr. 196/2016"} -->
 
 **Inkrafttreten**
-§ 12. Diese Verordnung tritt mit 1. Jänner 2013 in Kraft. § 2 und § 3 sind erstmals auf jährliche Kontonachrichten zum Stichtag 31. Dezember 2013 anzuwenden. § 4 ist erstmals auf Informationen anzuwenden, die bei Eintritt des Leistungsfalles ab dem 1. Jänner 2014 erteilt werden.
+§ 12. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft. § 2 und § 3 sind erstmals auf jährliche Kontonachrichten zum Stichtag 31. Dezember 2013 anzuwenden. § 4 ist erstmals auf Informationen anzuwenden, die bei Eintritt des Leistungsfalles ab dem 1. Jänner 2014 erteilt werden.
+(2) Der Titel, § 2 Abs. 1 und 3, § 3 Abs. 1, § 5 Abs. 3, § 6 Abs. 3, § 7 Abs. 3, § 8 Abs. 3, § 9 Abs. 3 und § 10 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 196/2016 treten mit 31. Dezember 2016 in Kraft. § 2 Abs. 1 und 3 und § 3 Abs. 1 sind erstmals auf jährliche Kontonachrichten zum Stichtag 31. Dezember 2016 anzuwenden.
