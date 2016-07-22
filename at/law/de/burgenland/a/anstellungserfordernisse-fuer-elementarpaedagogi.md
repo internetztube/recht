@@ -13,22 +13,29 @@ language_status: "official"
 # Anstellungserfordernisse für Elementarpädagoginnen und Elementarpädagogen und Erzieherinnen und Erzieher
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40008094","since":"2007-09-01","amended_by":"LGBl. Nr. 6/2008"} -->
+<!-- {"label":"§ 1","id":"LBG40018099","since":"2016-07-22","amended_by":"LGBl. Nr. 53/2016"} -->
 
 **§ 1**
 **Anstellungserfordernisse**
-(1) Unbeschadet von Staatsverträgen im Rahmen der europäischen Integration ist fachliches Anstellungserfordernis:
+(1) Fachliche Anstellungserfordernisse sind:
 - 1. für Kindergärtner(innen):
-die erfolgreiche Ablegung der Befähigungsprüfung für Kindergärtner(innen) bzw. für Kindergärten oder der Reife- und Befähigungsprüfung für Kindergärten;
+  - a) die erfolgreiche Ablegung der Befähigungsprüfung für Kindergärtner(innen) bzw. für Kindergärten oder der Reife- und Befähigungsprüfung für Kindergärten oder
+  - b) die erfolgreiche Ablegung der Reife- und Diplomprüfung für Kindergärten gemäß § 98 Abs. 1 des Schulorganisationsgesetzes (SchOG), BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2015, oder
+  - c) die erfolgreiche Ablegung der Diplomprüfung im Rahmen eines Kollegs gemäß § 95 Abs. 3a SchOG;
 - 2. für Sonderkindergärtner(innen):
-die erfolgreiche Ablegung der Befähigungsprüfung für Sonderkindergärtner(innen) oder der Befähigungsprüfung für Sonderkindergärten und Frühförderung;
-- 3. für Erzieher(innen) an Horten und für Erzieher(innen) an Schülerheimen, die ausschließlich oder vorwiegend für Schüler von Pflichtschulen bestimmt sind:
+  - a) die erfolgreiche Ablegung der Befähigungsprüfung für Sonderkindergärtner(innen) oder der Befähigungsprüfung für Sonderkindergärten und Frühförderung oder
+  - b) die erfolgreiche Ablegung der Reife- und Diplomprüfung für Sonderkindergärten und Frühförderung gemäß § 98 Abs. 3 SchOG;
+- 3. für Erzieher(innen) an Horten und für Erzieher(innen) an Schülerheimen, die ausschließlich oder vorwiegend für Schüler(innen) von Pflichtschulen bestimmt sind:
   - a) die erfolgreiche Ablegung der Befähigungsprüfung für Erzieher(innen) oder der Reife- und Befähigungsprüfung für Erzieher(innen) oder
-  - b) die erfolgreiche Ablegung der Befähigungsprüfung für Kindergärtner(innen) und Horterzieher(innen) oder der Reife- und Befähigungsprüfung für Kindergärten und Horte oder
-  - c) die erfolgreiche Ablegung einer Lehrbefähigungs- oder Lehramtsprüfung;
-- 4. für Erzieher(innen) an Sonderhorten und für Erzieher(innen) an Schülerheimen, die ausschließlich oder vorwiegend für Schüler(innen) an Sonderschulen bestimmt sind:
+  - b) die erfolgreiche Ablegung der Reife- und Diplomprüfung für Sozialpädagogik gemäß § 106 Abs. 1 SchOG oder
+  - c) die erfolgreiche Ablegung der Befähigungsprüfung für Kindergärtner(innen) und Horterzieher(innen) oder der Reife- und Befähigungsprüfung für Kindergärten und Horte oder
+  - d) die erfolgreiche Ablegung der Reife- und Diplomprüfung für Kindergärten und Horte gemäß § 98 Abs. 1 SchOG oder
+  - e) die erfolgreiche Ablegung der Diplomprüfung im Rahmen eines Kollegs gemäß § 95 Abs. 3a oder § 103 Abs. 3 SchOG oder
+  - f) die erfolgreiche Ablegung einer Lehrbefähigungs- oder Lehramtsprüfung;
+- 4. für Erzieher(innen) an Sonderhorten und für Erzieher(innen) an Schülerheimen, die ausschließlich oder vorwiegend für Schüler(innen) von Sonderschulen bestimmt sind:
   - a) die erfolgreiche Ablegung der Befähigungsprüfung für Sondererzieher(innen) oder
-  - b) die erfolgreiche Ablegung der Lehramtsprüfung für Sonderschulen.
+  - b) die erfolgreiche Ablegung der Diplomprüfung für Sondererzieher(innen) gemäß § 106 Abs. 3 SchOG oder
+  - c) die erfolgreiche Ablegung der Lehramtsprüfung für Sonderschulen.
 (2) Für Kindergärtner(innen), die mit der Führung von Gruppen an gemischtsprachigen Kindergärten betraut sind, ist fachliches Anstellungserfordernis überdies eine ausreichende Kenntnis der betreffenden Volksgruppensprache (Kroatisch oder Ungarisch). Der Nachweis dieser Kenntnis ist durch entsprechende Zeugnisse oder den erfolgreichen Besuch von entsprechenden Kursen spätestens ein Jahr nach Anstellung zu erbringen. Falls innerhalb dieser Frist aus Gründen, die der Bewerber (die Bewerberin) nicht zu vertreten hat, ein entsprechender Nachweis nicht erbracht werden konnte, so ist dieser Nachweis unverzüglich nach Abschluß des Kurses zu erbringen. In diesen Fällen ist das Dienstverhältnis auf längstens zwei Jahre zu befristen, wobei nach erfolgreichem Abschluß des Kurses das Dienstverhältnis in ein unbefristetes umgewandelt werden kann.
 (3) Für die Fälle, in denen keine geeignete Person zur Verfügung steht, welche das in Betracht kommende Anstellungserfordernis nach Abs. 2 erfüllt, werden die Anstellungserfordernisse nach Abs. 1 als ausreichend anerkannt.
 
@@ -53,39 +60,88 @@ die erfolgreiche Ablegung einer der in § 1 Abs. 1 Z 1 genannten Prüfungen;
 die erfolgreiche Ablegung einer anderen als der in § 1 Abs. 1 Z 4 lit. b genannten Lehrbefähigungs- oder Lehramtsprüfung oder einer der in § 1 Abs. 1 Z 1 oder in § 1 Abs. 1 Z 3 genannten Prüfungen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40008096","since":"2007-09-01","amended_by":"LGBl. Nr. 6/2008"} -->
+<!-- {"label":"§ 3","id":"LBG40018100","since":"2016-07-22","amended_by":"LGBl. Nr. 53/2016"} -->
 
 **§ 3**
 **Zeugnisse und Ausbildungsnachweise**
 (1) Die in den §§ 1 und 2 angeführten Prüfungen sind durch Zeugnisse offentlicher oder mit dem Öffentlichkeitsrecht ausgestatteter Schulen oder staatlicher Prüfungskommissionen, die auf Grund schulrechtlicher Vorschriften eingerichtet sind, nachzuweisen.
-(2) Zeugnisse, die von anderen Staaten als von Staaten ausgestellt sind, deren Angehörigen Österreich auf Grund von Staatsverträgen im Rahmen der europäischen Integration dieselben Rechte zu gewähren hat wie Inländern, sind als Nachweis gemäß Abs. 1 nur dann zuzulassen, wenn sie schulbehördlich österreichischen Zeugnissen der verlangten Art als gleichwertig anerkannt (nostrifiziert) worden sind.
-(3) Für inländische Staatsangehörige und für sonstige Personen mit der Staatsangehörigkeit eines Landes, dessen Angehörigen Österreich auf Grund eines Staatsvertrags im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie inländischen Staatsangehörigen, gelten hinsichtlich der Anstellungserfordernisse nach diesem Gesetz ergänzend die Abs. 4 bis 8.
-(4) Personen mit einem Ausbildungsnachweis, der zum unmittelbaren Zugang zu einem Beruf im Herkunftsland berechtigt, erfüllen die entsprechenden Anstellungserfordernisse für eine in §§ 1 und 2 angeführte Verwendung, die diesem Beruf im Wesentlichen entspricht, wenn
-- 1. diese Entsprechung gemäß Abs. 6 festgestellt worden ist und
-  - 2. a) eine Anerkennung gemäß Abs. 6 ohne Festlegung von Ausgleichsmaßnahmen ausgespro- chen worden ist oder
-  - b) die in der Anerkennung gemäß Abs. 6 festgelegten Ausgleichsmaßnahmen erbracht worden sind.
-(5) Ausbildungsnachweise nach Abs. 4 sind:
-- 1. Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise gemäß Art. 3 Abs. 1 Buchstabe c in Verbindung mit Art. 11 der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30. 09. 2005 S. 22, oder
-- 2. den in Z 1 angeführten nach Art. 3 Abs. 3 der Richtlinie 2005/36/EG gleichgestellte Ausbildungsnachweise oder
-- 3. Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise gemäß Art. 9 des Abkommens zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30. 04. 2002 S. 6, BGBl. III Nr. 133/2002.
-(6) Die Landesregierung hat auf Antrag einer inländischen Bewerberin oder eines inländischen Bewerbers oder auf Antrag einer anderen Bewerberin oder eines anderen Bewerbers gemäß Abs. 3 um eine inländischen Staatsangehörigen nicht vorbehaltene Verwendung im Einzelfall zu entscheiden,
-- 1. ob ein im Abs. 4 genannter Beruf im Herkunftsland der angestrebten Verwendung im Wesentlichen entspricht und
-- 2. ob, in welcher Weise und in welchem Umfang es die Bedachtnahme auf die Erfordernisse der Verwendung verlangt, für die Anerkennung Ausgleichsmaßnahmen gemäß Art. 14 der Richtlinie 2005/36/EG festzulegen. Ausgleichsmaßnahmen sind ein Anpassungslehrgang gemäß Art. 3 Abs. 1 Buchstabe g in Verbindung mit Art. 14 der Richtlinie 2005/36/EG oder eine Eignungsprüfung gemäß Art. 3 Abs. 1 Buchstabe h in Verbindung mit Art. 14 der Richtlinie 2005/36/EG.
-(7) Bei der Entscheidung nach Abs. 6 Z 2 ist auf den Grundsatz der Verhältnismäßigkeit zu achten. Insbesondere ist zunächst zu prüfen, ob die von der Antragstellerin oder vom Antragsteller im Rahmen ihrer oder seiner Berufspraxis in einem Mitgliedstaat oder einem Drittstaat erworbenen Kenntnisse die wesentlichen Unterschiede, aufgrund deren die Festlegung von Ausgleichsmaßnahmen notwendig wäre, ganz oder teilweise ausgleichen. Wird eine Ausgleichsmaßnahme verlangt, hat die Antragstellerin oder der Antragsteller, ausgenommen in den Fällen des Art. 14 Abs. 3 der Richtlinie 2005/36/EG, die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung. Bei Antragstellerinnen oder Antragstellern, deren Berufsqualifikationen die Kriterien der auf Grundlage gemeinsamer Plattformen gemäß Art. 15 der Richtlinie 2005/36/EG standardisierten Ausgleichsmaßnahmen erfüllen, entfallen Ausgleichsmaßnahmen nach Art. 14 der Richtlinie 2005/36/EG.
-(8) Auf das Verfahren gemäß Abs. 6 und 7 ist das Allgemeine Verwaltungsverfahrensgesetz 1991 (AVG) anzuwenden. Der Antragstellerin oder dem Antragsteller ist binnen eines Monats der Empfang der Unterlagen zu bestätigen und gegebenenfalls mitzuteilen, welche Unterlagen fehlen. Der Bescheid ist abweichend von § 73 Abs. 1 AVG spätestens vier Monate nach Vorliegen der vollständigen Unterlagen der Bewerberin oder des Bewerbers zu erlassen.
-(9) Eine in einem anderen Bundesland ausgesprochene Anerkennung einer in einem Staat, dessen Angehörigen Österreich auf Grund von Staatsverträgen im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie inländischen Staatsangehörigen, erworbenen Ausbildung entspricht der Anerkennung im Sinne der Abs. 3 bis 8.
+(2) Ausländische Zeugnisse sind als Nachweis gemäß Abs. 1 nur zuzulassen, wenn sie schulbehördlich österreichischen Zeugnissen der verlangten Art als gleichwertig anerkannt (nostrifiziert) worden sind. Von der Nostrifikationspflicht ausgenommen sind Zeugnisse im Anwendungsbereich der §§ 3a bis 3e.
+
+## § 3a
+<!-- {"label":"§ 3a","id":"LBG40018103","since":"2016-07-22","amended_by":"LGBl. Nr. 53/2016"} -->
+
+**§ 3a**
+**Anerkennung von Ausbildungsnachweisen nach dem Recht der Europäischen Union**
+(1) Die Landesregierung hat auf Antrag einer im Abs. 3 genannten Person eine im Ausland erfolgreich absolvierte Ausbildung nach diesem Gesetz anzuerkennen und die Ausübung des Berufes der Helferin oder des Helfers zu gestatten, wenn diese Ausbildung in einem EU-Mitgliedstaat, in einem anderen Vertragsstaat des EWR-Abkommens oder in der Schweiz, erworben wurde und
+- 1. diese Ausbildung in einem der oben genannten Staaten reglementiert im Sinne des Art. 3 Abs. 1 lit. e der Richtlinie 2005/36/EG ist oder
+- 2. es sich bei der Ausbildung um eine gleichgestellte Ausbildung im Sinne des Art. 12 der Richtlinie 2005/36/EG handelt.
+(2) Die Landesregierung hat auf Antrag einer Person, welche die Voraussetzungen nach Abs. 1 nicht erfüllt, die Ausübung des betreffenden Berufes im Sinne des Abs. 1 anzuerkennen, wenn sie
+- 1. diese Tätigkeit ein Jahr lang in Vollzeit oder während einer entsprechenden Gesamtdauer in Teilzeit in den vorangegangenen zehn Jahren in einem anderen Staat gemäß Abs. 1, in dem dieser Beruf nicht reglementiert ist, ausgeübt hat und
+- 2. für die Ausübung der Tätigkeit eine Ausbildung erfolgreich absolviert hat, die zumindest dem Niveau nach Art. 11 lit. a der Richtlinie 2005/36/EG entspricht.
+(3) Folgende Personen fallen unter den Anwendungsbereich des Abs. 1 und 2, sofern sie unbeschränkten Zugang zum österreichischen Arbeitsmarkt haben:
+- 1. Unionsbürger, Staatsangehörige anderer Vertragsstaaten des EWR-Abkommens oder der Schweiz und deren begünstigte Angehörige,
+- 2. Staatsangehörige anderer Staaten, die Unionsbürgern aufgrund von Rechtsvorschriften und Verträgen im Rahmen der europäischen Integration oder aufgrund von Staatsverträgen hinsichtlich der Anerkennung von Berufsqualifikationen gleichgestellt sind.
+(4) Die in Abs. 1 und 2 genannte Ausbildung ist durch von den nach den Verwaltungsvorschriften des betreffenden Staates zuständigen Behörden ausgestellte Ausbildungs- oder Befähigungsnachweise nachzuweisen. Darin ist zu bescheinigen, dass die Antragstellerin oder der Antragsteller auf die Ausübung des betreffenden Berufes vorbereitet wurde. Die Ausbildung muss überwiegend in einem der in Abs. 1 Z 1 oder 2 genannten Staaten absolviert worden sein. Dies gilt nicht, wenn die betreffende Tätigkeit in einem nach Abs. 1 Z 1 oder 2 genannten Staat auf Grund einer von diesem anerkannten, in einem Drittstaat absolvierten Ausbildung zumindest drei Jahre lang vollzeitlich oder im Fall der Teilzeitbeschäftigung entsprechend länger ausgeübt wurde. Die Ausübung der Tätigkeit ist durch eine Bescheinigung des betreffenden Staates nachzuweisen.
+(5) Das in diesem Gesetz festgelegte Berufsausbildungsniveau entspricht dem Art. 11 lit. c der Richtlinie 2005/36/EG.
+
+## § 3b
+<!-- {"label":"§ 3b","id":"LBG40018104","since":"2016-07-22","amended_by":"LGBl. Nr. 53/2016"} -->
+
+**§ 3b**
+**Verfahren zur Anerkennung von Ausbildungen**
+(1) Die Landesregierung hat über Anträge auf Anerkennung mit schriftlichem Bescheid zu entscheiden.
+(2) Die Anerkennung ist unter der aufschiebenden Bedingung auszusprechen, dass die Antragstellerin oder der Antragsteller entweder einen höchstens dreijährigen Anpassungslehrgang oder eine Eignungsprüfung ablegt, wenn
+- 1. sich die bisherige Ausbildung der Antragstellerin oder des Antragstellers hinsichtlich der beruflichen Tätigkeit auf theoretische und praktische Ausbildungsinhalte bezieht, die sich wesentlich von denen unterscheiden, die durch den Ausbildungsnachweis in Österreich abgedeckt werden, oder
+- 2. der jeweilige in § 1 Abs. 1 angeführte Beruf im Burgenland eine oder mehrere reglementierte berufliche Tätigkeiten umfasst, die im Herkunftsstaat der Antragstellerin oder des Antragstellers nicht Bestandteil des entsprechenden reglementierten Berufes sind, und wenn sich die in Österreich geforderte Ausbildung auf theoretische und praktische Ausbildungsinhalte bezieht, die sich wesentlich von denen unterscheiden, die von dem Ausbildungsnachweis der Antragstellerin oder des Antragstellers abgedeckt werden.
+(3) Wesentliche Unterschiede liegen dann vor, wenn Kenntnisse, Fähigkeiten und Kompetenzen eine wesentliche Voraussetzung für die Ausübung des entsprechenden Berufes sind und bei denen die bisherige Ausbildung der Antragstellerin oder des Antragstellers wesentliche Abweichungen hinsichtlich der Dauer und des Inhalts gegenüber der im Burgenland geforderten Ausbildung aufweist.
+(4) Die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung steht der Antragstellerin oder dem Antragsteller zu, ausgenommen sie oder er verfügt über eine Berufsqualifikation gemäß Art. 11 lit. b der Richtlinie 2005/36/EG. Sofern die Antragstellerin oder der Antragsteller über eine Berufsqualifikation gemäß Art. 11 lit. a der Richtlinie 2005/36/EG verfügt, kann die Anerkennung sowohl an die Bedingung der erfolgreichen Absolvierung eines Anpassungslehrganges als auch der erfolgreichen Ablegung einer Eignungsprüfung geknüpft werden.
+(5) Anträge auf Anerkennung sind schriftlich einzubringen. Der II. Abschnitt des Burgenländischen EU-Berufsanerkennungsrahmen-Gesetzes - Bgld. EU-BA-G, LGBl. Nr. 4/2016, in der jeweils geltenden Fassung, ist anzuwenden. Der Antrag hat die Ausbildung einschließlich allfälliger Zeiten der Berufsausübung, auf Grund deren die Anerkennung vorgenommen werden soll, zu bezeichnen. Dem Antrag sind weiters die entsprechenden Urkunden, insbesondere zum Nachweis der Staatsangehörigkeit, und Befähigungs- und Ausbildungsnachweise und gegebenenfalls die Bescheinigungen über die Berufsausübung gemäß § 3a Abs. 4 anzuschließen. Sämtliche Unterlagen sind in deutscher Sprache oder in beglaubigter Übersetzung vorzulegen. Insbesondere muss die Antragstellerin oder der Antragsteller bei den Unterlagen einen Nachweis beibringen, dass sie oder er der deutschen Sprache für die Ausübung ihres oder seines Berufes ausreichend mächtig ist. Die Landesregierung hat der Antragstellerin oder dem Antragsteller das Einlangen des Antrags unverzüglich, spätestens binnen einem Monat zu bestätigen. Liegen die erforderlichen Nachweise nicht oder nicht vollständig vor, so ist mittels Mängelbehebungsauftrag nach § 13 Abs. 3 AVG binnen derselben Frist vorzugehen.
+(6) Im Ausland absolvierte Berufspraktika sind im Sinne des Art. 55a der Richtlinie 2005/36/EG anzuerkennen.
+(7) Bestehen berechtigte Zweifel, dass die Ausübung des Berufes durch die Betroffene oder den Betroffenen nicht auf Grund eines schwerwiegenden standeswidrigen Verhaltens oder einer Verurteilung wegen strafbarer Handlungen ausgesetzt oder untersagt wurde, kann von der zuständigen Behörde eines Mitgliedstaats eine diesbezügliche Bestätigung dieser Tatsache verlangt werden. Der Informationsaustausch hat dabei über das EU-Binnenmarkt-Informationssystem (IMI) zu erfolgen. Die Bestimmungen des III. Abschnitts des Bgld. EU-BA-G sind anzuwenden.
+(8) Die Landesregierung hat über Anträge ohne unnötigen Aufschub, spätestens jedoch innerhalb von vier Monaten nach Vorliegen der vollständigen Unterlagen, zu entscheiden.
+
+## § 3c
+<!-- {"label":"§ 3c","id":"LBG40018105","since":"2016-07-22","amended_by":"LGBl. Nr. 53/2016"} -->
+
+**§ 3c**
+**Anpassungslehrgang und Eignungsprüfung**
+(1) Der höchstens dreijährige Anpassungslehrgang hat in der Ausübung des betreffenden Berufes unter der unmittelbaren Leitung und Aufsicht einer hierzu befugten Person zu erfolgen. Die Dauer des Ausbildungslehrganges muss kürzer als die Dauer der eigentlichen Ausbildung sein. Die Dauer des Ausbildungslehrganges und gegebenenfalls auch der Umfang sind in der Anerkennung unter Berücksichtigung der der Antragstellerin oder dem Antragsteller fehlenden Fertigkeiten und Kenntnisse festzulegen.
+(2) Die Eignungsprüfung hat in der Ablegung einer Prüfung zu bestehen. Der Antragstellerin oder dem Antragsteller ist die Gelegenheit zu geben, die Eignungsprüfung innerhalb von sechs Monaten nach der Anerkennung der beruflichen Qualifikation abzulegen. Die Eignungsprüfung ist möglichst in das für den jeweiligen Beruf vorgesehene Prüfungswesen zu integrieren. Die Prüfungsgegenstände sind in der Anerkennung unter Berücksichtigung der der Antragstellerin oder dem Antragsteller fehlenden Fertigkeiten und Kenntnisse auf der Grundlage eines Verzeichnisses jener Sachgebiete, auf die sich die Ausbildung nach den jeweiligen gesetzlichen Vorschriften bezieht, die jedoch von der Antragstellerin oder vom Antragsteller nicht abgedeckt sind, festzulegen.
+(3) Bei der Festlegung des Umfanges des Anpassungslehrganges oder der Eignungsprüfung ist zu berücksichtigen, ob die Antragstellerin oder der Antragsteller im Rahmen einer Berufspraxis oder durch lebenslanges Lernen in einem in § 3a Abs. 1 Z 1 und 2 genannten Staat oder in einem Drittstaat Kenntnisse, Fähigkeiten und Kompetenzen, die von einer einschlägigen Stelle als gültig anerkannt worden sind, erworben hat, die die Unterschiede in der Ausbildung teilweise ausgleichen. Werden diese Unterschiede zur Gänze ausgeglichen, darf ein Anpassungslehrgang oder eine Ergänzungsprüfung nicht vorgeschrieben werden.
+(4) Der Beschluss mit dem ein Anpassungslehrgang oder eine Eignungsprüfung vorgeschrieben werden, muss begründet sein. Folgende Informationen sind mitzuteilen:
+- 1. das Niveau der verlangten Berufsqualifikation;
+- 2. die wesentlichen Unterschiede und die Gründe, aus denen diese Unterschiede nicht durch Kenntnisse, Fähigkeiten und Kompetenzen, die durch lebenslanges Lernen erworben wurden und formell von einer zuständigen Stelle als gültig anerkannt werden, ausgeglichen werden;
+- 3. hinsichtlich des Anpassungslehrganges den Ort, den Inhalt und die Bewertung;
+- 4. hinsichtlich der Eignungsprüfung die zuständige Prüfungsstelle sowie - unter Berücksichtigung des Abs. 2 - die Sachgebiete, die Gegenstand der Prüfung sein dürfen.
+(5) Die Absolvierung eines Anpassungslehrganges oder die Absolvierung einer Eignungsprüfung hat innerhalb von vier Jahren nach der Anerkennung der Ausbildung zu erfolgen. Wird diese Frist nicht eingehalten, so gilt die Anerkennung als erloschen. Anlässlich der Anerkennung ist auf diese Rechtsfolge hinzuweisen.
+(6) Die Landesregierung kann durch Verordnung entsprechend der Richtlinie 2005/36/EG die näheren Vorschriften über die Anerkennung von Ausbildungsnachweisen, insbesondere über die wesentlichen Unterschiede sowie den Inhalt und die Durchführung von Anpassungslehrgängen und Eignungsprüfungen, erlassen.
+
+## § 3d
+<!-- {"label":"§ 3d","id":"LBG40018106","since":"2016-07-22","amended_by":"LGBl. Nr. 53/2016"} -->
+
+**§ 3d**
+**Anerkennung auf Grund gemeinsamer Ausbildungsrahmen oder Ausbildungsprüfungen**
+Den in § 3a genannten Ausbildungsnachweisen sind Nachweise über Ausbildungen oder Prüfungen gleichzuhalten, die einem oder einer von der Europäischen Kommission nach Art. 49a Abs. 4 oder nach Art. 49b Abs. 4 der Richtlinie 2005/36/EG festgelegten und von der Landesregierung eingeführten gemeinsamen Ausbildungsrahmen oder gemeinsamen Ausbildungsprüfung entsprechen. Die Landesregierung hat einen gemeinsamen Ausbildungsrahmen oder eine gemeinsame Ausbildungsprüfung mit Verordnung einzuführen, wenn die in Art. 49a oder Art. 49b der Richtlinie 2005/36/EG genannten Voraussetzungen erfüllt sind.
+
+## § 3e
+<!-- {"label":"§ 3e","id":"LBG40018107","since":"2016-07-22","amended_by":"LGBl. Nr. 53/2016"} -->
+
+**§ 3e**
+**Anerkennung in anderen Bundesländern**
+Eine in einem anderen Bundesland ausgesprochene Anerkennung von Ausbildungsnachweisen im Sinne des § 3a entspricht der Anerkennung nach diesem Gesetz.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40008097","since":"2007-09-01","amended_by":"LGBl. Nr. 6/2008"} -->
+<!-- {"label":"§ 4","id":"LBG40018101","since":"2016-07-22","amended_by":"LGBl. Nr. 53/2016"} -->
 
 **§ 4**
 **Außerkrafttreten und Inkrafttreten**
 (1) Mit dem Wirksamwerden dieses Gesetzes tritt das Gesetz vom 19. Juli 1973 über die fachlichen Anstellungserfordernisse für Kindergärtnerinnen und Erzieher, LGBl. Nr. 48, außer Kraft.
 (2) In der Fassung des Gesetzes LGBl. Nr. 6/2008 treten die §§ 1 bis 5 samt Überschrift mit 1. September 2007 in Kraft.
+(3) § 1 Abs. 1, § 3 Abs. 2, §§ 3a bis 3e und 5 in der Fassung des Gesetzes LGBl. Nr. 53/2016 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig tritt § 3 Abs. 3 bis 9 außer Kraft.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40008098","since":"2007-09-01","amended_by":"LGBl. Nr. 6/2008"} -->
+<!-- {"label":"§ 5","id":"LBG40018102","since":"2016-07-22","amended_by":"LGBl. Nr. 53/2016"} -->
 
 **§ 5**
-**Umsetzungshinweise**
-Durch § 3 Abs. 3 bis 8 dieses Gesetzes wird die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30. 09. 2005 S. 22, umgesetzt.
+**Umsetzungshinweis**
+Durch die §§ 3a bis 3d dieses Gesetzes wird die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, in der Fassung der Änderung durch die Verordnung (EU) Nr. 213/2011, ABl. Nr. L 59 vom 04.03.2011 S. 4, und der Berichtigung ABl. Nr. L 33 vom 03.02.2009 S. 49, sowie in der Fassung der Änderung der Richtlinie 2013/55/EU und der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystem („IMI-Verordnung“), ABl. Nr. L 354 vom 28.12.2013 S. 132, umgesetzt.
