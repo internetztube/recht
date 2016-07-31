@@ -22,20 +22,15 @@ language_status: "official"
 (4) Das Recht des Vorgesetzten, dienstliche Anweisungen (Dienstaufträge) zu erteilen, wird durch dieses Bundesgesetz nicht berührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40172055","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40185834","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Zu den §§ 2 bis 6 AVG**
 § 2. (1) Die Zuständigkeit in Dienstrechtsangelegenheiten richtet sich nach den einschlägigen Gesetzen und Verordnungen. Soweit in diesen Rechtsvorschriften keine Bestimmungen über die Zuständigkeit enthalten sind, gelten die folgenden Absätze.
-(2) Die obersten Verwaltungsorgane des Bundes sind innerhalb ihres Wirkungsbereichs jeweils als oberste Dienstbehörde zuständig.
-(3) Jede Bundesministerin oder jeder Bundesminister kann im Einvernehmen mit der Bundeskanzlerin oder dem Bundeskanzler durch Verordnung für den Wirkungsbereich der nachgeordneten Dienststellen innerhalb ihres oder seines Ressorts nachgeordnete Dienstbehörden errichten.
-(3a) Einer Dienstbehörde gemäß Abs. 2 oder 3 können folgende Dienstrechtsangelegenheiten für alle dem Ressort angehörenden Beamtinnen und Beamten übertragen werden:
-- 1. Feststellung der ruhegenussfähigen Vordienstzeiten,
-- 2. Vorschreibung von besonderen Pensionsbeiträgen,
-- 3. Feststellung der beitragsgedeckten Gesamtdienstzeit,
-- 4. Vorschreibung von Pensionsbeiträgen und Pensionsversicherungsbeiträgen oder
-- 5. Feststellung von Schwerarbeitsmonaten.
+(2) Die obersten Verwaltungsorgane des Bundes sind innerhalb ihres Wirkungsbereiches als oberste Dienstbehörden zuständig.
+(3) Jede Bundesministerin oder jeder Bundesminister kann im Einvernehmen mit der Bundeskanzlerin oder dem Bundeskanzler durch Verordnung innerhalb ihres oder seines Ressorts nachgeordnete Dienstbehörden errichten, denen, soweit in den Abs. 3b bis 8 nicht anderes bestimmt ist, die Zuständigkeit in Dienstrechtsangelegenheiten der ihnen angehörenden Beamtinnen und Beamten zukommt.
+(3a) Abweichend von Abs. 2 und 3 können einzelne Dienstrechtsangelegenheiten einer Dienstbehörde gemäß Abs. 2 oder 3 im Einvernehmen mit der Bundeskanzlerin oder dem Bundeskanzler durch Verordnung für alle dem Ressort angehörenden Beamtinnen und Beamten übertragen werden, sofern dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist und die Dienstbehörde nach ihrer Organisation und personellen Besetzung zur Durchführung der zu übertragenden Aufgaben geeignet ist.
 (3b) In Dienstrechtsangelegenheiten einer Beamtin oder eines Beamten, die oder der eine nachgeordnete Dienstbehörde leitet, sowie einer Beamtin oder eines Beamten einer nachgeordneten Dienststelle, die oder der der Zentralstelle ohne Unterbrechung mehr als zwei Monate zur Dienstleistung zugeteilt ist, ist die oberste Dienstbehörde zuständig.
-(4) Die Durchführung von Dienstrechtsangelegenheiten, die ihrer Natur nach einer sofortigen Erledigung bedürfen oder von untergeordneter Bedeutung sind, obliegt der Leiterin oder dem Leiter der Dienststelle; welche Angelegenheiten dies sind, wird durch Verordnung festgestellt. Das Recht der Leiterin oder des Leiters der Dienststelle zur Durchführung der Dienstrechtsangelegenheiten erstreckt sich in diesem Falle auf alle bei der Dienststelle in Verwendung stehenden Bediensteten, unabhängig davon, ob diese der Dienststelle angehören oder nur zur Dienstleistung zugewiesen sind; diese Bestimmung ist insoweit nicht anzuwenden, als verfassungsrechtliche Vorschriften über die Ausübung der Diensthoheit entgegenstehen. Die Leiterin oder der Leiter der Dienststelle hat im Namen der Dienstbehörde, zu der die Dienststelle nach den Organisationsvorschriften gehört, zu entscheiden.
+(4) Die Durchführung von Dienstrechtsangelegenheiten, die ihrer Natur nach einer sofortigen Erledigung bedürfen oder von untergeordneter Bedeutung sind, obliegt der Leiterin oder dem Leiter der Dienststelle; welche Angelegenheiten dies sind, wird durch Verordnung der Bundesregierung festgestellt. Das Recht der Leiterin oder des Leiters der Dienststelle zur Durchführung der Dienstrechtsangelegenheiten erstreckt sich in diesem Falle auf alle bei der Dienststelle in Verwendung stehenden Bediensteten, unabhängig davon, ob diese der Dienststelle angehören oder nur zur Dienstleistung zugewiesen sind; diese Bestimmung ist insoweit nicht anzuwenden, als verfassungsrechtliche Vorschriften über die Ausübung der Diensthoheit entgegenstehen. Die Leiterin oder der Leiter der Dienststelle hat im Namen der Dienstbehörde, zu der die Dienststelle nach den Organisationsvorschriften gehört, zu entscheiden.
 (5) Welche Dienstbehörde im einzelnen Fall zuständig ist, richtet sich bei Bediensteten des Dienststandes nach der Dienststelle, der der Bedienstete angehört. Sofern es sich um die Begründung eines Dienstverhältnisses handelt, ist für die Zuständigkeit jene Dienststelle maßgebend, bei der er die Anstellung anstrebt. Ist die Dienststelle nicht gleichzeitig Dienstbehörde, so ist jene Dienstbehörde zuständig, zu der die Dienststelle auf Grund der Organisationsvorschriften gehört.
 (6) Bei Personen, die aus dem Dienstverhältnis oder aus dem Dienststand ausgeschieden sind, und bei versorgungsberechtigten Hinterbliebenen und Angehörigen ist zur Entscheidung in Dienstrechtsangelegenheiten, die aus Tatsachen herrühren, die vor dem Ausscheiden aus dem Dienstverhältnis oder aus dem Dienststand eingetreten sind, die Dienstbehörde berufen, die im Zeitpunkt des Ausscheidens des Bediensteten aus dem Dienstverhältnis oder aus dem Dienststand zuständig gewesen ist. In allen übrigen pensionsrechtlichen Angelegenheiten ist die Dienststelle Dienstbehörde, die über den Pensionsaufwand verfügt.
 (6a) Für Bundesbedienstete, für deren Pensionsaufwand ein Land aufzukommen hat, ist in allen Dienstrechtsangelegenheiten die Dienstbehörde im Sinne des Abs. 6 erster Satz zuständig.
@@ -144,15 +139,14 @@ angehört hat. Hat eine nachgeordnete Dienstbehörde einen Bescheid erlassen und
 § 17. Soweit in den §§ 1 bis 16 auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40172059","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 18","id":"NOR40185835","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Übergangsbestimmungen**
-§ 18. (1) § 2 Z 1 und 9 der Dienstrechtsverfahrensverordnung 1981, BGBl. Nr. 162, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 96/2007, gilt für den Wirkungsbereich der jeweiligen Bundesministerin oder des jeweiligen Bundesministers so lange als Bundesgesetz weiter, bis eine gemäß § 2 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 erlassene Verordnung der jeweiligen Bundesministerin oder des jeweiligen Bundesministers im Einvernehmen mit der Bundeskanzlerin oder dem Bundeskanzler in Kraft tritt.
-(2) Verordnungen, die gemäß § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 erlassen wurden, gelten weiter. Änderungen dieser Verordnungen bedürfen jedoch ab Inkrafttreten des Bundesgesetzes BGBl. I Nr. 6/2010 des Einvernehmens mit der Bundeskanzlerin oder dem Bundeskanzler.
-(3) Verordnungen, die gemäß § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2010 erlassen wurden, gelten weiter.
+§ 18. (1) Verordnungen, die gemäß § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 erlassen wurden, gelten weiter. Änderungen dieser Verordnungen bedürfen jedoch ab Inkrafttreten des Bundesgesetzes BGBl. I Nr. 6/2010 des Einvernehmens mit der Bundeskanzlerin oder dem Bundeskanzler.
+(2) Verordnungen, die gemäß § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2010 erlassen wurden, gelten weiter.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40172060","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 19","id":"NOR40185836","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Inkrafttreten**
 § 19. (1) § 15a samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 tritt mit 1. Jänner 1994 in Kraft.
@@ -165,9 +159,10 @@ angehört hat. Hat eine nachgeordnete Dienstbehörde einen Bescheid erlassen und
 (8) § 2 Abs. 2 bis 3b und 7 bis 9, § 3, § 9 Abs. 3, die Überschrift zu § 10 sowie der Entfall des § 2 Abs. 6 letzter Satz, des § 8a samt Überschrift, des § 9 Abs. 5 und des § 12 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 treten mit 1. Jänner 2014 in Kraft.
 (9) § 9 Abs. 5 sowie § 18 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 treten mit 1. Jänner 2014 in Kraft.
 (10) § 1 Abs. 3, § 2, § 5, § 9 Abs. 5, § 13 Abs. 4 und 5, § 18 Abs. 1 und § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(11) § 2 Abs. 2 bis 3a und 4, § 18 und § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40172061","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 20","id":"NOR40185837","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Vollziehung**
-§ 20. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut. Die Erlassung von Verordnungen im Sinne von § 2 Abs. 3 und 4 obliegt hinsichtlich jener Bediensteten, deren Dienstrecht in die Gesetzgebungskompetenz der Länder fällt, den Landesregierungen.
+§ 20. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 2 Abs. 3 und 3a die jeweilige Bundesministerin oder der jeweilige Bundesminister im Einvernehmen mit der Bundeskanzlerin oder dem Bundeskanzler, hinsichtlich der übrigen Bestimmungen die Bundesregierung betraut. Die Erlassung von Verordnungen im Sinne von § 2 Abs. 3 und 4 obliegt hinsichtlich jener Bediensteten, deren Dienstrecht in die Gesetzgebungskompetenz der Länder fällt, den Landesregierungen.
