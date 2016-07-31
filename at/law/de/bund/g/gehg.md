@@ -351,7 +351,7 @@ Treffen diese Voraussetzungen nicht zu, so sind die infolge der Kürzung einbeha
 § 13d. Beamtinnen, die am 31. Dezember 2010 kein Dienstverhältnis zum Bund hatten, gebühren für die Zeit, während der sie nach § 3 Abs. 1 bis 3 und § 5 Abs. 1 MSchG nicht beschäftigt werden dürfen, die Monatsbezüge in Höhe des Durchschnitts der in den letzten drei Monaten vor Eintritt des Beschäftigungsverbotes gebührenden Monatsbezüge. Sofern das Dienstverhältnis zum Zeitpunkt des Eintrittes des Beschäftigungsverbots gemäß MSchG karenziert ist, ist der Durchschnitt der letzten drei Monate vor Antritt der Karenz maßgebend.
 
 ## § 13e
-<!-- {"label":"§ 13e","id":"NOR40185639","since":"2004-08-02","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 13e","id":"NOR40185640","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Ansprüche bei Ausscheiden aus dem Dienst (Urlaubsersatzleistung)**
 § 13e. (1) Der Beamtin oder dem Beamten gebührt anlässlich des Ausscheidens aus dem Dienststand oder aus dem Dienstverhältnis eine Ersatzleistung für den noch nicht verbrauchten Erholungsurlaub, wenn sie oder er nicht unmittelbar in ein anderes Dienstverhältnis zum Bund übernommen wird (Urlaubsersatzleistung). Die Urlaubsersatzleistung gebührt nur insoweit, als die Beamtin oder der Beamte das Unterbleiben des Verbrauchs des Erholungsurlaubs nicht zu vertreten hat.
@@ -383,7 +383,7 @@ Samstage sind nur dann abzuziehen, wenn in der Schule oder den Schulen, an der o
 § 14. Wird ein Beamter des Ruhestandes wieder in den Dienststand aufgenommen und ist damit keine Beförderung verbunden, so gebührt ihm die besoldungsrechtliche Stellung, die er im Zeitpunkt seiner Versetzung in den Ruhestand innegehabt hat. In diesem Fall ist dem Beamten in der Gehaltsstufe, die er anläßlich der Wiederaufnahme in den Dienststand erhält, die Zeit, die er vor seiner Versetzung in den Ruhestand in dieser Gehaltsstufe verbracht hat, soweit für die Vorrückung anzurechnen, als sie nach den damals geltenden Vorschriften für die Vorrückung wirksam gewesen ist.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40168426","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
+<!-- {"label":"§ 15","id":"NOR40185641","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Nebengebühren**
 § 15. (1) Nebengebühren sind
@@ -412,10 +412,12 @@ Anspruch auf eine Nebengebühr kann immer nur für Zeiträume bestehen, für die
 - 4. bei den übrigen Nebengebühren in einem Eurobetrag
 festzusetzen.
 (4) Pauschalierte Nebengebühren sind mit dem jeweiligen Monatsbezug im voraus auszuzahlen.
-(5) Ist der Beamte länger als einen Monat vom Dienst abwesend, ruht die pauschalierte Nebengebühr vom Beginn des letzten Tages dieser Frist an bis zum Ablauf des letzten Tages der Abwesenheit vom Dienst. Zeiträume
-- 1. eines Urlaubs, während dessen der Beamte den Anspruch auf Monatsbezüge behält, oder
-- 2. einer Dienstverhinderung auf Grund eines Dienstunfalls
-einschließlich unmittelbar daran anschließender dienstfreier Tage bleiben außer Betracht. Fallen Zeiträume nach Z 1 oder 2 in eine Abwesenheit im Sinne des ersten Satzes, verlängert sich die Monatsfrist oder verkürzt sich der Ruhenszeitraum im entsprechenden Ausmaß.
+(5) Ist die Beamtin oder der Beamte länger als einen Monat vom Dienst abwesend, ruht die pauschalierte Nebengebühr vom Beginn des letzten Tages dieser Frist an bis zum Ablauf des letzten Tages der Abwesenheit vom Dienst. Zeiträume
+- 1. eines Urlaubs, während dessen die Beamtin oder der Beamte den Anspruch auf Monatsbezüge behält, oder
+- 2. einer Dienstverhinderung auf Grund eines Dienstunfalls oder
+- 3. einer Dienstverhinderung auf Grund einer akuten psychischen Belastungsreaktion im Zusammenhang mit einem außergewöhnlichen Ereignis im Zuge der Dienstausübung
+einschließlich unmittelbar daran anschließender dienstfreier Tage bleiben außer Betracht. Fallen Zeiträume nach Z 1, 2 oder 3 in eine Abwesenheit im Sinne des ersten Satzes, verlängert sich die Monatsfrist oder verkürzt sich der Ruhenszeitraum im entsprechenden Ausmaß.
+(5a) Eine Dienstverhinderung auf Grund einer akuten psychischen Belastungsreaktion gemäß Abs. 5 Z 3 wird durch ein außergewöhnliches Ereignis ausgelöst, dem die Beamtin oder der Beamte im Zuge der Dienstausübung ausgesetzt war und das nicht typischerweise mit der Dienstausübung verbunden ist. § 52 BDG 1979 findet mit der Maßgabe Anwendung, dass eine Anordnung der Dienstbehörde, sich einer ärztlichen Untersuchung zur Prüfung des Gesundheitszustandes zu unterziehen, innerhalb von drei Arbeitstagen nach Beginn der Abwesenheit vom Dienst und sodann in Abständen von längstens einer Woche zu erfolgen hat.
 (6) Die pauschalierte Nebengebühr ist neu zu bemessen, wenn sich der ihrer Bemessung zugrunde liegende Sachverhalt wesentlich geändert hat. Die Neubemessung wird im Falle der Erhöhung der pauschalierten Nebengebühr mit dem auf die Änderung folgenden Monatsersten, in allen anderen Fällen mit dem auf die Zustellung des Bescheides folgenden Monatsersten wirksam.
 (7) Tritt ein Beamter mit Anspruch auf eine durch Verordnung pauschalierte Nebengebühr unmittelbar
 - 1. nach Ablauf eines Karenzurlaubes oder einer Karenz oder
@@ -1299,7 +1301,7 @@ die Funktionszulage für den vorübergehend zu besorgenden Arbeitsplatz betragli
 (2) Schließt eine Beamtin oder ein Beamter nach Abs. 1 später eine Hochschulbildung gemäß Anlage 1 Z 1.12 oder Z 1.12a BDG 1979 ab oder wird sie oder er in eine andere Verwendungsgruppe überstellt, ist ihr oder sein Besoldungsdienstalter um zwei Jahre zu verbessern.
 
 ## § 40a
-<!-- {"label":"§ 40a","id":"NOR40178937","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 40a","id":"NOR40185663","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Exekutivdienstliche Tätigkeiten**
 § 40a. (1) Eine ruhegenußfähige Exekutivdienstzulage von 104,3 € gebührt dem Beamten
@@ -1310,15 +1312,15 @@ solange er im Exekutivdienst oder im wissenschaftlichen oder amtsärztlichen Die
 (2) Von der Exekutivdienstzulage und dem der Exekutivdienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 (3) Für die mit der dienstplanmäßigen Tätigkeit verbundene besondere Gefährdung gebührt
 - 1. dem Beamten des Höheren Dienstes, der ständig im Bereich einer Justizanstalt (mit Ausnahme der Justizwachschule) leitenden Vollzugsdienst versieht,
-- 2. dem Beamten, der ständig als Erzieher an Justizanstalten unmittelbaren Gefangenenaufsichtsdienst versieht,
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 64/2016)
 - 3. dem Beamten des rechtskundigen Dienstes bei den Landespolizeidirektionen,
 - 4. dem Beamten des amtsärztlichen Dienstes bei den Landespolizeidirektionen,
-- 5. dem Beamten, der als Erzieher an Justizanstalten unmittelbaren Gefangenenaufsichtsdienst versieht, aber nicht unter Z 2 fällt,
+(Anm.: Z 5 aufgehoben durch BGBl. I Nr. 64/2016)
 an Stelle der im § 19b vorgesehenen Nebengebühr eine monatliche Vergütung.
 (4) Die Vergütung beträgt
-- 1. für die unter Abs. 3 Z 1 und 2 angeführten Beamten 10,95%
+- 1. für die unter Abs. 3 Z 1 angeführten Beamten 10,95%
 - 2. für die unter Abs. 3 Z 3 angeführten Beamten 7,48%,
-- 3. für die unter Abs. 3 Z 4 und 5 angeführten Beamten 7,30%
+- 3. für die unter Abs. 3 Z 4 angeführten Beamten 7,30%
 des Referenzbetrages gemäß § 3 Abs. 4.
 (5) Auf die Vergütung nach den Abs. 3 und 4 sind die für Beamte des Exekutivdienstes geltenden Bestimmungen des § 82 Abs. 2 und 4 bis 8 mit der Maßgabe anzuwenden, dass für die im Abs. 3 Z 3 und 4 angeführten Beamten die Bestimmungen für die Beamten der Bundespolizei gelten.
 
@@ -1346,7 +1348,7 @@ des Referenzbetrages gemäß § 3 Abs. 4.
 in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verringerung der Vergütung wird abweichend vom Abs. 4 für den Zeitraum wirksam, für den die Maßnahme nach Z 1 oder 2 gilt.
 
 ## § 40c
-<!-- {"label":"§ 40c","id":"NOR40178939","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 40c","id":"NOR40185664","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Vergütung für die Erfüllung von ärztlichen oder zahnärztlichen Aufgaben im Rahmen einer öffentlichen Krankenanstalt**
 § 40c. (1) Den an der Universität in ärztlicher oder zahnärztlicher Verwendung stehenden Beamten des Allgemeinen Verwaltungsdienstes gebührt für ihre Mitwirkung gemäß § 155 Abs. 5 BDG 1979 eine monatliche Vergütung. Die Vergütung beträgt 391,0 €. Diese Vergütung erhöht sich für die Dauer der Wirksamkeit einer Vereinbarung gemäß § 3 Abs. 4 und § 4 Krankenanstalten-Arbeitszeitgesetz (KA-AZG), BGBl. I Nr. 8/1997, die die nach diesen Bestimmungen zulässigen Arbeitszeitgrenzen voll ausschöpft, auf 533,9 €.
@@ -1354,7 +1356,7 @@ in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verringerung der Vergütun
 - 1. § 15 Abs. 1 letzter Satz und
 - 2. § 15 Abs. 5 mit der Maßgabe, dass
   - a) an die Stelle der Abwesenheit vom Dienst das Unterbleiben der Mitwirkung an den in Abs. 1 genannten Aufgaben tritt und
-  - b) Zeiträume einer Freistellung gemäß § 160 BDG 1979 unter Beibehaltung der Bezüge wie die in § 15 Abs. 5 Z 1 und 2 genannten Zeiträume zu behandeln sind.
+  - b) Zeiträume einer Freistellung gemäß § 160 BDG 1979 unter Beibehaltung der Bezüge wie die in § 15 Abs. 5 genannten Zeiträume zu behandeln sind.
 (3) Anfall und Einstellung der Vergütung nach Abs. 1 werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Die Vergütung fällt auch dann mit dem Monatsersten an, wenn der maßgebende Tag zwar nach dem Monatsersten, nicht aber nach dem ersten Arbeitstag des betreffenden Monats liegt. Maßgebend ist der Tag des Ereignisses, das den Anfall oder die Einstellung bewirkt. Die Bestimmungen der §§ 12c bis 13 über die Kürzung und den Entfall der Bezüge bleiben unberührt.
 (4) Die Vergütung nach Abs. 1 gebührt dem Beamten
 - 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a, 50b oder 50e BDG 1979 oder
@@ -1594,7 +1596,7 @@ Diese Beträge erhöhen sich mit 1. Oktober 2002 und jeweils mit 1. Oktober der 
 (8) Die in den Abs. 3 und 4 angeführten Beträge erhöhen sich mit 1. Oktober 2002 und jeweils mit 1. Oktober der folgenden Jahre um den Prozentsatz, um den das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung bzw. der Referenzbetrag nach § 3 Abs. 4, einschließlich einer allfälligen Teuerungszulage, in dem dem jeweiligen 1. Oktober vorangegangenen Jahr angestiegen ist.
 
 ## § 53b
-<!-- {"label":"§ 53b","id":"NOR40178945","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 53b","id":"NOR40185665","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Vergütung für die Erfüllung von ärztlichen oder zahnärztlichen Aufgaben im Rahmen einer öffentlichen Krankenanstalt**
 § 53b. (1) Den an der Universität in ärztlicher oder zahnärztlicher Verwendung stehenden Universitätsassistenten und Universitätsdozenten gebührt für ihre Mitwirkung gemäß § 155 Abs. 5 BDG 1979 eine monatliche Vergütung. Die Vergütung beträgt 391,0 €. Diese Vergütung erhöht sich für die Dauer der Wirksamkeit einer Vereinbarung gemäß § 3 Abs. 4 und § 4 KA-AZG, die die nach diesen Bestimmungen zulässigen Arbeitszeitgrenzen voll ausschöpft, auf 533,9 €.
@@ -1602,7 +1604,7 @@ Diese Beträge erhöhen sich mit 1. Oktober 2002 und jeweils mit 1. Oktober der 
 - 1. § 15 Abs. 1 letzter Satz und
 - 2. § 15 Abs. 5 mit der Maßgabe, dass
   - a) an die Stelle der Abwesenheit vom Dienst das Unterbleiben der Mitwirkung an den in Abs. 1 genannten Aufgaben tritt und
-  - b) Zeiträume einer Freistellung gemäß § 160 BDG 1979 unter Beibehaltung der Bezüge wie die in § 15 Abs. 5 Z 1 und 2 genannten Zeiträume zu behandeln sind.
+  - b) Zeiträume einer Freistellung gemäß § 160 BDG 1979 unter Beibehaltung der Bezüge wie die in § 15 Abs. 5 genannten Zeiträume zu behandeln sind.
 (3) Anfall und Einstellung der Vergütung nach Abs. 1 werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Die Vergütung fällt auch dann mit dem Monatsersten an, wenn der maßgebende Tag zwar nach dem Monatsersten, nicht aber nach dem ersten Arbeitstag des betreffenden Monats liegt. Maßgebend ist der Tag des Ereignisses, das den Anfall oder die Einstellung bewirkt. Die Bestimmungen der §§ 12c bis 13 über die Kürzung und den Entfall der Bezüge bleiben unberührt.
 (4) Die Vergütung nach Abs. 1 gebührt dem Beamten
 - 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a, 50b oder 50e BDG 1979 oder
@@ -2282,7 +2284,7 @@ Maßgebend für die Bestimmung ist die aus der Nebenleistung erwachsende zusätz
 (5) Bei Schulen mit einem gemäß Schulzeitgesetz abweichenden Ablauf des Unterrichtsjahres gebührt die Vergütung nach Abs. 1 beginnend mit dem ersten Monat des betreffenden Unterrichtsjahres, höchstens aber zehnmal pro Schuljahr.
 
 ## § 61e
-<!-- {"label":"§ 61e","id":"NOR40178962","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 61e","id":"NOR40185668","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Vergütungen für die Führung der Klassenvorstandsgeschäfte, Kustodiate und Nebenleistungen an land- und forstwirtschaftlichen Berufs- und Fachschulen**
 § 61e. (1) Für folgende von einem Lehrer an einer land- und forstwirtschaftlichen Berufsschule auftragsgemäß erbrachte Nebenleistungen gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung im nachstehenden Ausmaß:
@@ -2310,7 +2312,7 @@ bei Führung der Klassenvorstandsgeschäfte für mehr als drei Klassen in der je
   - e) der Laboratoriumseinrichtungen,
   - f) der Lehrmittelsammlung für den fachtheoretischen Unterricht,
 sofern die Sammlungen (Kustodiate) organisationsmäßig vorgesehen sind, tatsächlich bestehen und nicht von einem anderen Bediensteten besorgt werden, im Ausmaß einer Wochenstunde der Lehrverpflichtungsgruppe 2 für Lehrer der Verwendungsgruppe L 1 in der Höhe von 144,9 €,
-für Lehrer der übrigen Verwendungsgruppen in der Höhe von 125,6 €
+für Lehrer der übrigen Verwendungsgruppen in der Höhe von 125,6 €,
 - 3. für die Verwaltung
   - a) der Einrichtungen für Bewegung und Sport einschließlich der Sportgeräte,
   - b) der Schreib- und Büromaschinen,
@@ -2999,7 +3001,7 @@ des für den letzten Monat des Dienstverhältnisses gebührenden Monatsbezuges.
 (4) Auf Militärpersonen auf Zeit, die ein Fixgehalt erhalten, ist § 4 Abs. 2 der Regelungen für die Planstellenbewirtschaftung gem. § 44 BHG 2013 des Personalplanes anzuwenden.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40185657","since":"2016-01-01","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 91","id":"NOR40185659","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Funktionszulage**
 § 91. (1) Militärpersonen gebührt eine ruhegenußfähige Funktionszulage, wenn sie dauernd mit einem Arbeitsplatz betraut sind, der nach § 147 BDG 1979 einer der nachstehend angeführten Funktionsgruppen zugeordnet ist. Die Funktionszulage beträgt
@@ -5622,7 +5624,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 (2) Die Teuerungszulagen teilen das rechtliche Schicksal des Teiles des Monatsbezuges, zu dem sie gewährt werden.
 
 ## § 170a
-<!-- {"label":"§ 170a","id":"NOR40179014","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 170a","id":"NOR40185694","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Anpassung der Wahrungszulagen für das Jahr 2016**
 § 170a. (1) Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach § 169c Abs. 7 oder Abs. 9 erhöhen sich bei übergeleiteten
@@ -5631,7 +5633,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 - 3. Landeslehrpersonen und
 - 4. Landesvertragslehrpersonen
 mit 1. Jänner 2016 um 1,3 v.H. und werden sodann kaufmännisch auf ganze Cent gerundet. Die bereits erfolgte Überleitung bleibt davon unberührt.
-(2) Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach § 169c Abs. 7 oder 9 sind bei Beamtinnen und Beamten des Post und Fernmeldewesens gemeinsam mit der Gehaltsanpassung vom jeweils zuständigen Vorsitzenden des Vorstands nach § 17a Abs. 3 Z 2 PTSG anzupassen.
+(2) Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach § 169c Abs. 7 oder 9 sind bei Beamtinnen und Beamten des Post- und Fernmeldewesens gemeinsam mit der Gehaltsanpassung vom jeweils zuständigen Vorsitzenden des Vorstands nach § 17a Abs. 3 Z 2 PTSG anzupassen.
 
 ## § 171
 <!-- {"label":"§ 171","id":"NOR40047650","since":"2003-05-01"} -->
@@ -5665,7 +5667,7 @@ mit 1. Jänner 2016 um 1,3 v.H. und werden sodann kaufmännisch auf ganze Cent g
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40179015","since":"2015-12-29","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 175","id":"NOR40185695","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -6065,6 +6067,19 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 8. § 28 Abs. 1 und 3, § 29 Abs. 2, § 30 Abs. 1, § 31 Abs. 2, § 40a Abs. 1, § 40b Abs. 2, § 40c Abs. 1, § 48 Abs. 1, § 48a Abs. 1, § 50 Abs. 3 und 4, § 52 Abs. 1, § 53b Abs. 1, § 54c Abs. 1 und 3, § 54d Abs. 2, § 55 Abs. 1, § 56, § 57 Abs. 2, § 58 Abs. 4 und 6, § 59 Abs. 2, § 59a Abs. 1, 2, 2a, 3 und 5a, § 59b Abs. 1, 1a und 2 bis 6, § 60 Abs. 1a, 3 und 4, § 60a Abs. 2, § 61 Abs. 8, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1, § 61d Abs. 1, § 61e Abs. 1 und 2, § 62 Abs. 2, § 63b Abs. 8, § 65 Abs. 1, § 72, § 73 Abs. 2, § 74 Abs. 1, § 74a Abs. 1, § 81 Abs. 2, § 83 Abs. 1, § 83c, § 85 Abs. 1, § 86 Abs. 2, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 98 Abs. 2, § 101 Abs. 2, § 101a Abs. 5, § 109, § 110, § 111 Abs. 2, § 112 Abs. 1, § 115 Abs. 1, § 117a Abs. 2, § 117b Abs. 2, § 117c Abs. 1 und 3, § 118 Abs. 3 bis 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2, § 138 Z 3, § 140 Abs. 1 und 3, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 165 Abs. 1, 3 und 4 und § 170a samt Überschrift jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015 mit 1. Jänner 2016,
 - 9. § 63 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015 mit 1. September 2019.
 (83) § 30 Abs. 4a und 4b, § 74 Abs. 4a und 4b und § 91 Abs. 4a und 4b in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015 treten mit 1. Jänner 2016 in Kraft und mit Ablauf des 31. Dezember 2016 außer Kraft.
+(84) In der Fassung des Bundesgesetzes BGBl. I Nr. 64/2016 treten in Kraft:
+- 1. § 13e Abs. 5 mit 2. August 2004,
+- 2. § 20d Abs. 1 mit 27. Juli 2011,
+- 3. § 12 Abs. 2 Z 4, § 12a Abs. 4a, § 30 Abs. 5, § 59e, § 74 Abs. 5, § 91 Abs. 5, § 106 Abs. 1 bis 1b und 3, § 117e Abs. 1b und 3, § 169d Abs. 1a und 1b und § 169e Abs. 6a mit 12. Februar 2015,
+- 4. § 12i samt Überschrift und § 36b Abs. 1 sowie der Entfall des § 36b Abs. 6 mit 1. März 2015,
+- 5. § 117a Abs. 1 mit 27. November 2015,
+- 6. § 57 Abs. 2 lit. c, § 87 Abs. 2 Z 3 und § 91 Abs. 1 in der Fassung des Art. 2 Z 33 mit 1. Jänner 2016,
+- 7. § 12a Abs 4 und § 86 Abs. 2 in der Fassung des Art. 2 Z 28 mit 1. Juli 2016,
+- 8. der Entfall des § 93 Abs. 2 Z 4 mit Ablauf des 31. Dezember 2016,
+- 9. § 34 Abs. 2, § 75 Abs. 2, § 85 Abs. 1, § 86 Abs. 2 in der Fassung des Art. 2 Z 27, § 89 Abs. 1, § 90a Abs. 2 Z 1, § 91 Abs. 1 in der Fassung des Art. 2 Z 32, § 92 Abs. 1 bis 2, § 93 Abs. 4, § 95 Abs. 5, § 96 Abs. 3 Z 2, § 98 Abs. 2 Z 2, § 99, § 100 Abs. 1, § 101a Abs. 5, § 103 Abs. 1, § 135 Z 2 und § 169c Abs. 10 mit 1. Jänner 2017,
+- 10. § 20c Abs. 3 Z 1 und 2 sowie § 83a Abs. 1 mit 2. September 2017,
+- 11. § 13e Abs. 9, § 15 Abs. 5 und 5a, § 40a Abs. 4 Z 1 und 3, § 40c Abs. 2 Z 2b, § 53b Abs. 2 Z 2b, § 61e Abs. 2 Z 2 und § 170a Abs. 2 sowie der Entfall des § 40a Abs. 3 Z 2 und 5 mit dem der Kundmachung folgenden Tag.
+(85) § 30 Abs. 4a und 4b, § 74 Abs. 4a und 4b und § 91 Abs. 4a und 4b in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2016 treten mit 1. Jänner 2017 in Kraft und mit Ablauf des 31. Dezember 2017 außer Kraft.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
