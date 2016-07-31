@@ -58,11 +58,11 @@ Die Bestimmungen dieses Bundesgesetzes treten an die Stelle bisheriger und künf
 § 1b. Folgende Bestimmungen dieses Bundesgesetzes sind auf eingetragene Partnerinnen und Partner von Beamtinnen oder Beamten, auf eingetragene Partnerschaften und infolge deren Begründung und Auflösung nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz – EPG), BGBl. I Nr. 135/2009, sinngemäß anzuwenden: Die §§ 13 bis 14e, 16, 18, 20, 22, 23, 24, 42, 44, 49 und § 70 Abs. 2.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40078483","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
+<!-- {"label":"§ 2","id":"NOR40185827","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Versetzung in den dauernden Ruhestand**
 § 2. (1) Angestellte der Österreichischen Bundesbahnen im Sinne des § 1 Abs. 1 Z 1 sind auf ihr Ansuchen von den Österreichischen Bundesbahnen in den dauernden Ruhestand zu versetzen, sobald eine der folgenden Voraussetzungen zutrifft:
-- 1. Vollendung des 738. Lebensmonats und Vorliegen einer ruhegenussfähigen Gesamtdienstzeit einschließlich bedingt angerechneter Zeiten von 42 Jahren oder
+- 1. Vollendung des 738. Lebensmonats und Vorliegen einer ruhegenussfähigen Gesamtdienstzeit (pensionswirksame Zeit) einschließlich bedingt angerechneter Zeiten von 42 Jahren oder
 - 2. dauernde Unfähigkeit zur Erfüllung der Dienstpflichten auf Grund der gesundheitlichen Verfassung oder
 - 3. Vollendung einer Wartefrist von 60 Monaten nach dem Erreichen der Anwartschaft auf Ruhegenuss im Höchstausmaß oder
 - 4. mit Vollendung des 65. Lebensjahres.
@@ -78,21 +78,21 @@ Ein solches Ansuchen kann rechtswirksam frühestens zwölf Monate vor dem beabsi
 (4) Eine Versetzung in den dauernden Ruhestand nach Abs. 1 Z 2 oder Abs. 2 Z 1 (wenn die Versetzung in den dauernden Ruhestand aus den Gründen des Abs. 1 Z 2 erfolgen soll) oder Z 3 bedarf der Zustimmung des Bundesministers für Finanzen.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40089198","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 2a","id":"NOR40185828","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Versetzung in den Ruhestand bei Vorliegen von Schwerarbeitszeiten**
-§ 2a. (1) Der Beamte ist auf seinen schriftlichen Antrag in den Ruhestand zu versetzen, wenn er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine ruhegenussfähige Gesamtdienstzeit von 504 Monaten (einschließlich bedingt angerechneter Ruhegenussvordienstzeiten), davon mindestens 120 Schwerarbeitsmonate innerhalb der letzten 240 Kalendermonate vor dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand, aufweist. Die Versetzung in den Ruhestand kann dabei frühestens mit dem der Vollendung des 60. Lebensjahres folgenden Monatsletzten in Anspruch genommen werden. Beamten, die die Anspruchsvoraussetzungen zum Zeitpunkt der Vollendung des 60. Lebensjahres oder danach erfüllen, bleiben diese auch bei einer späteren Ruhestandsversetzung gewahrt.
+§ 2a. (1) Der Beamte ist auf seinen schriftlichen Antrag in den Ruhestand zu versetzen, wenn er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine ruhegenussfähige Gesamtdienstzeit (pensionswirksame Zeit) von 504 Monaten (einschließlich bedingt angerechneter Ruhegenussvordienstzeiten), davon mindestens 120 Schwerarbeitsmonate innerhalb der letzten 240 Kalendermonate vor dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand, aufweist. Die Versetzung in den Ruhestand kann dabei frühestens mit Ablauf des Monats in Anspruch genommen werden, in dem das 60. Lebensjahr vollendet wird. Beamten, die die Anspruchsvoraussetzungen zum Zeitpunkt der Vollendung des 60. Lebensjahres oder danach erfüllen, bleiben diese auch bei einer späteren Ruhestandsversetzung gewahrt.
 (2) Ein Schwerarbeitsmonat ist jeder Kalendermonat, in dem mindestens 15 Tage Schwerarbeit vorliegen. Die Bundesregierung hat mit Verordnung festzulegen, unter welchen psychisch oder physisch besonders belastenden Arbeitsbedingungen Schwerarbeit im Sinne des Abs. 1 vorliegt.
 (3) Der Beamte des Dienststandes, der sein 57. Lebensjahr vollendet hat, kann eine einmalige Feststellung der Anzahl seiner Schwerarbeitsmonate zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen.
-(4) § 2 Abs. 1 letzter Satz ist anzuwenden.
+(4) Ein solches Ansuchen kann rechtswirksam frühestens zwölf Monate vor dem beabsichtigten Wirksamkeitstermin der Ruhestandsversetzung gestellt werden.
 (5) Die Abs. 1 bis 4 sind auf Beamte, die vor dem 1. Jänner 1955 geboren sind, nicht anzuwenden.
 
 ## § 2b
-<!-- {"label":"§ 2b","id":"NOR40137731","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 2b","id":"NOR40185829","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Vorzeitige Versetzung in den Ruhestand auf Antrag**
-§ 2b. (1) Der Beamte ist auf seinen schriftlichen Antrag frühestens mit Ablauf des Monats, in dem er sein 62. Lebensjahr vollendet, in den Ruhestand zu versetzen, sofern er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine ruhegenussfähige Gesamtdienstzeit von 480 Monaten (einschließlich bedingt angerechneter Ruhegenussvordienstzeiten) aufweist.
-(2) § 2 Abs. 1 letzter Satz ist anzuwenden.
+§ 2b. (1) Der Beamte ist auf seinen schriftlichen Antrag frühestens mit Ablauf des Monats, in dem er sein 62. Lebensjahr vollendet, in den Ruhestand zu versetzen, sofern er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine ruhegenussfähige Gesamtdienstzeit (pensionswirksame Zeit) von 480 Monaten (einschließlich bedingt angerechneter Ruhegenussvordienstzeiten) aufweist.
+(2) § 2a Abs. 4 ist sinngemäß anzuwenden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40115918","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
@@ -139,13 +139,13 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 (4) Die Beitragsgrundlage für Kalendermonate, in denen Pflegeteilzeit in Anspruch genommen wird, erhöht sich um die Beitragsgrundlage gemäß § 44 Abs. 1 Z 19 ASVG, sofern ein aliquotes Pflegekarenzgeld nach § 21c des Bundespflegegeldgesetzes – BPGG, BGBl. Nr. 110/1993, bezogen wird.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40146274","since":"2016-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40185830","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Ruhegenussbemessungsgrundlage**
 § 5. (1) 83% der Ruhegenussberechnungsgrundlage bilden die volle Ruhegenussbemessungsgrundlage.
 (2) Für jeden vollen Monat, der zwischen dem Tag der Wirksamkeit der Versetzung in den Ruhestand und dem Tag liegt, mit dessen Ablauf der Beamte frühestens jeweils seine Versetzung in den Ruhestand nach § 2 Abs. 1 Z 1 oder 3 in Verbindung mit § 54a Abs. 1 oder 2 bewirken hätte können, ist der Ruhebezug (mit Ausnahme der Kinderzulage) um 0,35% zu vermindern. Die Kürzung darf insgesamt 15% nicht überschreiten. Bei Ruhestandsversetzungen nach § 2 Abs. 1 Z 4 oder § 2 Abs. 2 Z 6 findet keine Verminderung des Ruhebezuges statt.
 (3) Bei einer Ruhestandsversetzung nach § 2a beträgt das Ausmaß der Kürzung abweichend von Abs. 2 0,15% pro Monat, bei einer Ruhestandsversetzung nach § 2b 0,525% pro Monat.
-(4) Bleibt der Beamte nach Vollendung seines 65. Lebensjahres im Dienststand, so ist der Ruhebezug für jeden vollen Monat, der zwischen dem auf die Vollendung des 65. Lebensjahres folgenden Monatsletzten und dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand liegt, um 0,35% zu erhöhen. Die Erhöhung darf insgesamt 12,6% nicht überschreiten.
+(4) Bleibt der Beamte nach Vollendung seines 65. Lebensjahres im Dienststand, so ist der Ruhebezug für jeden vollen Monat, der zwischen dem auf die Vollendung des 65. Lebensjahres folgenden Monatsersten und dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand liegt, um 0,35% zu erhöhen. Die Erhöhung darf insgesamt 12,6% nicht überschreiten.
 (5) Abs. 2 ist nur auf Beamte anzuwenden, die nach dem 31. Dezember 1954 geboren sind.
 (Anm.: Abs. 6 tritt mit Ablauf des 31.12.2015 außer Kraft.)
 
@@ -1026,7 +1026,7 @@ der Vollpension nicht überschreiten.
 (3) In diesem Bundesgesetz angeführte Gehaltsgruppen oder Gehaltsstufen beziehen sich auf die Anlage 2 der AVB.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40172017","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 62","id":"NOR40185831","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 55 bis 60 und 64 mit 1. Oktober 2000 in Kraft.
@@ -1098,6 +1098,9 @@ der Vollpension nicht überschreiten.
 - 2. § 16 Abs. 3 mit 1. März 2015,
 - 3. § 63 mit 1. Jänner 2016,
 - 4. § 14 Abs. 3, § 16 Abs. 9, § 32 Abs. 4 und § 66 Abs. 4 sowie der Entfall des § 66 Abs. 6 mit dem der Kundmachung folgenden Tag.
+(34) In der Fassung des Bundesgesetzes BGBl. I Nr. 64/2016 treten in Kraft:
+- 1. der Entfall des § 65c samt Überschrift mit 31. Dezember 2016,
+- 2. § 2 Abs. 1 Z 1, § 2a Abs. 1 und 4, § 2b Abs. 1 und 2 und § 5 Abs. 4 mit dem der Kundmachung folgenden Tag.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40172018","since":"2016-01-01","amended_by":"BGBl. I Nr. 65/2015"} -->
