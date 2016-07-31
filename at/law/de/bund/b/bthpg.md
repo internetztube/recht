@@ -717,7 +717,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (8) Die Kontoerstgutschrift bzw. die Gesamtgutschrift für das Jahr 2013 ist bei nachträglichen Änderungen der für die Bemessung maßgebenden Werte neu zu berechnen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40172011","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 22","id":"NOR40185826","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **ABSCHNITT IV**
 **SCHLUSSBESTIMMUNGEN**
@@ -818,6 +818,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 - 1. § 5a Abs. 5 mit 1. Jänner 2014,
 - 2. § 6a Abs. 7, § 18g Abs. 5, § 18n Abs. 3 und § 21b mit 12. Februar 2015,
 - 3. § 19 Abs. 4 und der Entfall des § 19 Abs. 6 mit dem der Kundmachung folgenden Tag.
+(44) § 2b Abs. 1 erster Satz, § 2e Abs. 1 und 4, § 2f Abs. 1 und 2, § 5b Abs. 2, 2b und 7, § 18g Abs. 1, § 18k Abs. 1b und § 18n Abs. 1 sowie der Entfall der § 5b Abs. 6, § 18h, § 18o und § 18p samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2016 treten mit 2. September 2017 in Kraft.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12114030","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
