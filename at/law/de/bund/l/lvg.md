@@ -434,7 +434,7 @@ gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnism
 § 31. Mit dem Inkrafttreten dieses Bundesgesetzes ist auf die nach § 1 Abs. 1 unter dieses Bundesgesetz fallenden Personen das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, nicht mehr anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40179052","since":"2015-12-29","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 32","id":"NOR40185798","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 § 32. (1) Dieses Bundesgesetz tritt am 1. September 1966 in Kraft.
 (2) Der Titel sowie § 1, § 2 Abs. 2 lit. d bis i und § 4 in der Fassung des Bundesgesetzes BGBl. Nr. 644/1994 treten mit 1. September 1994 in Kraft.
@@ -469,6 +469,10 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 - 2. § 2 Abs. 2a sowie der Entfall des § 2 Abs. 1a mit 1. September 2015,
 - 3. § 18 Abs. 1, § 19 Abs. 9 und 10, § 20 Abs. 2, § 21 Abs. 2, § 22 Abs. 2, § 23 Abs. 4 und § 24 Abs. 1 und 2 mit 1. Jänner 2016,
 - 4. § 19 Abs. 8 mit 1. September 2019.
+(20) In der Fassung des Bundesgesetzes BGBl. I Nr. 64/2016 treten in Kraft:
+- 1. § 11 Z 1a und § 12 Abs. 8 mit 1. September 2015,
+- 2. § 3 Abs. 10 mit 18. Jänner 2016,
+- 3. § 7 Abs. 5 und 6 mit 1. September 2016.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40172153","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
