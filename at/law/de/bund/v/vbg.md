@@ -68,7 +68,7 @@ Die Partieführer sind durch den Bundesminister für Land- und Forstwirtschaft, 
 (3) Durch die Abs. 1 und 2 werden die wechselseitigen Rechtsbeziehungen zwischen Dienstgeber und Dienstnehmer nicht berührt.
 
 ## § 2e
-<!-- {"label":"§ 2e","id":"NOR40145407","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 2e","id":"NOR40189308","since":"2016-07-31","amended_by":"BGBl. I Nr. 119/2016"} -->
 
 **Wahrnehmung der Dienstgeberzuständigkeit**
 § 2e. (1) Die obersten Verwaltungsorgane des Bundes sind innerhalb ihres Wirkungsbereichs jeweils als oberste Personalstelle zuständig.
@@ -80,7 +80,7 @@ Die Partieführer sind durch den Bundesminister für Land- und Forstwirtschaft, 
 (5) Die Zuständigkeit der Universitäten und der Universitäten für Künste zur weisungsfreien (autonomen) Besorgung der Dienstrechtsangelegenheiten ihrer Vertragsbediensteten bleibt durch die Abs. 1 bis 4 unberührt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40185699","since":"2016-01-18","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40185700","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Aufnahme**
 § 3. (1) Als Vertragsbedienstete dürfen nur Personen aufgenommen werden, bei denen nachstehende Voraussetzungen zutreffen:
@@ -273,6 +273,13 @@ anzuführen.
 § 7. (1) Ist ein Vertragsbediensteter durch Krankheit oder aus anderen wichtigen Gründen verhindert, seinen Dienst zu versehen, so hat er dies ohne Verzug seinem Vorgesetzten anzuzeigen und auf dessen Verlangen den Grund der Verhinderung zu bescheinigen. Der Grund ist jedenfalls zu bescheinigen, wenn die Dienstverhinderung länger als drei Arbeitstage dauert.
 (2) Ein wegen Krankheit vom Dienst abwesender Vertragsbediensteter ist verpflichtet, sich auf Anordnung seines Vorgesetzten der ärztlichen Untersuchung zu unterziehen.
 (3) Kommt der Vertragsbedienstete diesen Verpflichtungen nicht nach, so verliert er für die Dauer der Säumnis den Anspruch auf seine Bezüge, es sei denn, er macht glaubhaft, daß der Erfüllung dieser Verpflichtung unabwendbare Hindernisse entgegengestanden sind.
+
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40185701","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+
+**Verwendungsbezeichnungen**
+§ 7a. (1) Vertragsbedienstete sind berechtigt, die in den Sonderbestimmungen jeweils vorgesehenen Verwendungsbezeichnungen oder Funktionsbezeichnungen zu führen.
+(2) Verwendungsbezeichnungen können mit einem Zusatz geführt werden, der auf die Verwendung in einer bestimmten Dienststelle hinweist. Dieser Zusatz ist nicht Bestandteil der Verwendungsbezeichnung.
 
 ## § 8a
 <!-- {"label":"§ 8a","id":"NOR40206084","since":"2012-01-01","amended_by":"BGBl. I Nr. 60/2018"} -->
@@ -706,7 +713,7 @@ so gebührt ein Erholungsurlaub, soweit er noch nicht verbraucht worden ist, in 
 (2) Konnte ein Vertragsbediensteter wegen einer solchen abändernden Verfügung den Erholungsurlaub nicht zum festgesetzten Tag antreten oder ist der Vertragsbedienstete aus dem Urlaub zurückberufen worden, sind ihm die hiedurch entstandenen unvermeidlichen Mehrauslagen zu ersetzen, soweit sie nicht gemäß § 15 der Reisegebührenvorschriften 1955 zu ersetzen sind. Die Ersatzpflicht umfaßt auch die entstandenen unvermeidlichen Mehrauslagen für die mit ihm im gemeinsamen Haushalt lebenden nahen Angehörigen im Sinne des § 29f Abs. 2, wenn ihnen ein Urlaubsantritt oder eine Fortsetzung des Urlaubes ohne den Vertragsbediensteten nicht zumutbar ist.
 
 ## § 28b
-<!-- {"label":"§ 28b","id":"NOR40185887","since":"2014-01-01","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 28b","id":"NOR40185707","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Ansprüche bei Beendigung des Dienstverhältnisses**
 § 28b. (1) Dem Vertragsbediensteten gebührt für das Kalenderjahr, in dem das Dienstverhältnis endet, zum Zeitpunkt der Beendigung des Dienstverhältnisses eine Ersatzleistung als Abgeltung für den der Dauer der Dienstzeit in diesem Kalenderjahr im Verhältnis zum gesamten Kalenderjahr entsprechenden Erholungsurlaub. Bereits verbrauchter Erholungsurlaub dieses Kalenderjahres ist auf das aliquote Urlaubsausmaß anzurechnen.
@@ -908,7 +915,7 @@ Eine teilweise Dienstfreistellung ist unzulässig.
 (4) Der Ersatz hat den dem Ausmaß der Dienstfreistellung entsprechenden laufenden Aktivitätsaufwand samt Nebenkosten für den Vertragsbediensteten zu umfassen.
 
 ## § 29k
-<!-- {"label":"§ 29k","id":"NOR40154501","since":"2013-08-01","amended_by":"BGBl. I Nr. 147/2013"} -->
+<!-- {"label":"§ 29k","id":"NOR40185708","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Familienhospizfreistellung**
 § 29k. (1) Dem Vertragsbediensteten ist auf sein Ansuchen die zum Zwecke der Sterbebegleitung eines nahen Angehörigen im Sinne des § 29f Abs. 2 für einen bestimmten, drei Monate nicht übersteigenden Zeitraum erforderliche
@@ -921,7 +928,7 @@ zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwi
 (4) Die Abs. 1 bis 3 sind auch bei der Betreuung von im gemeinsamen Haushalt lebenden schwersterkrankten Kindern (einschließlich Wahl-, Pflege- oder Stiefkindern oder leiblichen Kindern der Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt) des Vertragsbediensteten anzuwenden. Abweichend von Abs. 1 kann die Maßnahme zunächst für einen bestimmten, fünf Monate nicht übersteigenden Zeitraum gewährt werden; bei einer Verlängerung darf die Gesamtdauer der Maßnahme neun Monate nicht überschreiten.
 (5) Auf die Zeit der Herabsetzung der regelmäßigen Wochendienstzeit nach Abs. 1 Z 2 ist § 12e Abs. 1 GehG und auf die Zeit der gänzlichen Dienstfreistellung nach Abs. 1 Z 3 sind § 12c Abs. 4 GehG und § 29c Abs. 2 anzuwenden.
 (6) Die Abs. 1 bis 5 sind abweichend von § 1 auf alle vertraglichen Bediensteten des Bundes anzuwenden.
-(7) (Anm.: aufgehoben durch BGBl. I Nr. 147/2013)
+(7) Die oder der Vertragsbedienstete hat den Wegfall des Grundes für eine Maßnahme nach Abs. 1, 4 oder 6 innerhalb von zwei Wochen zu melden. Auf Antrag der oder des Vertragsbediensteten kann die Personalstelle die vorzeitige Beendigung der Dienstplanerleichterung oder der gänzlichen Dienstfreistellung verfügen, wenn keine dienstlichen Interessen entgegenstehen.
 
 ## § 29l
 <!-- {"label":"§ 29l","id":"NOR40031223","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -954,7 +961,7 @@ zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwi
 (7) Die Inanspruchnahme eines Frühkarenzurlaubs durch eine Person für dasselbe Kind (dieselben Kinder) ist nur einmal zulässig.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40179068","since":"2015-09-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 30","id":"NOR40185709","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Enden des Dienstverhältnisses**
 § 30. (1) Das Dienstverhältnis des Vertragsbediensteten endet
@@ -970,7 +977,7 @@ zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwi
 (2) Ein Dienstverhältnis auf Probe kann von jedem Vertragsteil jederzeit gelöst werden.
 (3) Eine entgegen den Vorschriften des § 32 ausgesprochene Kündigung ist rechtsunwirksam. Eine entgegen den Vorschriften des § 34 ausgesprochene Entlassung gilt als Kündigung, wenn der angeführte Auflösungsgrund einen Kündigungsgrund im Sinne des § 32 Abs. 2 oder 4 darstellt; liegt auch kein Kündigungsgrund vor, so ist die ausgesprochene Entlassung rechtsunwirksam.
 (4) In den Fällen des Abs. 3 ist § 17 Abs. 3 zweiter und dritter Satz sinngemäß anzuwenden.
-(5) Eine Vertragsbedienstete oder ein Vertragsbediensteter hat dem Bund im Fall des Endens des Dienstverhältnisses durch einverständliche Lösung (Abs. 1 Z 2), durch vorzeitige Auflösung (§ 34) oder durch Kündigung (§ 32) die Ausbildungskosten zu ersetzen. Der Ersatz der Ausbildungskosten reduziert sich pro vollendetem Monat des Dienstverhältnisses nach der Beendigung der Ausbildung um ein Sechzigstel, bei Pilotinnen und Piloten um ein Sechsundneunzigstel. Der Ersatz der Ausbildungskosten entfällt, wenn
+(5) Eine Vertragsbedienstete oder ein Vertragsbediensteter hat dem Bund im Fall des Endens des Dienstverhältnisses durch einverständliche Lösung (Abs. 1 Z 2), durch vorzeitige Auflösung (§ 34) oder durch Kündigung (§ 32) die Ausbildungskosten zu ersetzen. Der Ersatz der Ausbildungskosten reduziert sich pro vollendetem Monat des Dienstverhältnisses nach der Beendigung der Ausbildung um ein Achtundvierzigstel, bei Pilotinnen und Piloten um ein Sechsundneunzigstel. Der Ersatz der Ausbildungskosten entfällt, wenn
 - 1. das Dienstverhältnis vom Dienstgeber aus den im § 32 Abs. 2 Z 2 und 5 und Abs. 4 angeführten Gründen gekündigt worden ist,
 - 2. die oder der Vertragsbedienstete aus den im § 34 Abs. 5 angeführten wichtigen Gründen aus dem Dienstverhältnis ausgetreten ist oder
 - 3. die Ausbildungskosten für die betreffende Verwendung das Sechsfache des Referenzbetrages gemäß § 3 Abs. 4 GehG nicht übersteigen.
@@ -982,7 +989,7 @@ nicht zu berücksichtigen.
 (7) Bei der Reduktion des Ersatzes der Ausbildungskosten nach Abs. 5 zweiter Satz sind Zeiten eines Karenzurlaubs, mit Ausnahme einer Karenz nach dem MSchG oder VKG, nicht zu berücksichtigen.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40134020","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 30a","id":"NOR40185710","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Folgebeschäftigungen**
 § 30a. (1) Der oder dem Vertragsbediensteten ist es nach Beendigung des Dienstverhältnisses für die Dauer von sechs Monaten untersagt, für einen Rechtsträger,
@@ -991,7 +998,7 @@ nicht zu berücksichtigen.
 tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrauen der Allgemeinheit in die sachliche Wahrnehmung ihrer oder seiner vormals dienstlichen Aufgaben zu beeinträchtigen. Für den Fall des Zuwiderhandelns hat die oder der Vertragsbedienstete dem Bund eine Konventionalstrafe in Höhe des Dreifachen des für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgelts zu leisten. Der Anspruch auf Erfüllung oder auf Ersatz eines weiteren Schadens ist ausgeschlossen.
 (2) Abs. 1 ist nicht anzuwenden, wenn
 - 1. dadurch das Fortkommen der oder des Vertragsbediensteten unbillig erschwert wird,
-- 2. das für den letzten Monat des Dienstverhältnisses gebührende Entgelt das Siebzehnfache der täglichen Höchstbeitragsgrundlage nach § 45 ASVG nicht übersteigt,
+- 2. das für den letzten Monat des Dienstverhältnisses gebührende Entgelt das Zwanzigfache der täglichen Höchstbeitragsgrundlage nach § 45 ASVG nicht übersteigt,
 - 3. der Dienstgeber oder einer seiner Vertreterinnen oder Vertreter durch schuldhaftes Verhalten der oder dem Vertragsbediensteten begründeten Anlass zur vorzeitigen Auflösung oder zur Kündigung des Dienstverhältnisses gegeben hat,
 - 4. der Dienstgeber das Dienstverhältnis löst, sofern keiner der in § 32 Abs. 2 Z 1, 3 und 4, sowie 6 bis 8 oder § 34 Abs. 2 aufgezählten Gründe vorliegt, oder
 - 5. das Dienstverhältnis gemäß § 30 Abs. 1 Z 8 endet.
@@ -1098,7 +1105,7 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 (4) Auf Sonderverträge, die anläßlich der Betrauung mit einer Leitungsfunktion befristet abgeschlossen werden, ist § 4 Abs. 4 nicht anzuwenden.
 
 ## § 36a
-<!-- {"label":"§ 36a","id":"NOR40160477","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 36a","id":"NOR40185711","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Abschnitt Ia**
 **Verwaltungspraktikum**
@@ -1111,7 +1118,7 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 - 5. Lehrabschluss nach dem Berufsausbildungsgesetz oder
 - 6. beendete Schulpflicht.
 (2) Das Verwaltungspraktikum umfasst eine Einführung in die einschlägige Verwaltungstätigkeit, nach Möglichkeit eine ergänzende kursmäßige Ausbildung sowie die praktische Erprobung auf mindes-tens einem Arbeitsplatz. Übersteigt die Dauer eines Verwaltungspraktikums den Zeitraum von drei Mona-ten, hat die Erprobung nach Möglichkeit auf mindestens zwei Arbeitsplätzen stattzufinden. Das Verwaltungspraktikum endet spätestens nach einer Gesamtdauer von zwölf Monaten.
-(3) Auf Verwaltungspraktikanten ist, soweit in diesem Abschnitt nicht anderes bestimmt ist, der Abschnitt I mit Ausnahme von § 4 Abs. 4, §§ 6 bis 6b, §§ 8a bis 15a, § 17, § 19, § 20, soweit er sich auf die §§ 49 bis 50e BDG 1979 bezieht, §§ 20a bis 23, § 24 Abs. 2, 3 und 9, § 24a, §§ 25 bis 27c, § 27e Abs. 2, § 27f, § 28b, §§ 29 bis 29k, § 29o, § 30, §§ 32 bis 33a und § 36 anzuwenden. § 18 ist mit der Maßgabe anzuwenden, dass an die Stelle des Monatsentgelts der Ausbildungsbeitrag tritt.
+(3) Auf Verwaltungspraktikanten ist, soweit in diesem Abschnitt nicht anderes bestimmt ist, der Abschnitt I mit Ausnahme von § 4 Abs. 4, §§ 6 bis 6b, § 7a, §§ 8a bis 15a, § 17, § 19, § 20, soweit er sich auf die §§ 49 bis 50e BDG 1979 bezieht, §§ 20a bis 23, § 24 Abs. 2, 3 und 9, § 24a, §§ 25 bis 27c, § 27e Abs. 2, § 27f, § 28b, §§ 29 bis 29k, § 29o, § 30, §§ 32 bis 33a und § 36 anzuwenden. § 18 ist mit der Maßgabe anzuwenden, dass an die Stelle des Monatsentgelts der Ausbildungsbeitrag tritt.
 
 ## § 36b
 <!-- {"label":"§ 36b","id":"NOR40206106","since":"2014-01-01","amended_by":"BGBl. I Nr. 60/2018"} -->
@@ -1159,7 +1166,7 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 § 36e. Die Begründung eines unentgeltlichen Ausbildungs- oder Beschäftigungsverhältnisses zum Bund ist unzulässig.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40185888","since":"2015-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 37","id":"NOR40185713","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **ABSCHNITT II**
 **Sonderbestimmungen für Vertragsbedienstete im Pädagogischen Dienst**
@@ -1322,7 +1329,7 @@ auf die Unterrichtsverpflichtung anzurechnen.
 - 3. Während der Freistellung gebühren die in Z 2 angeführten Zulagen nicht.
 
 ## § 42a
-<!-- {"label":"§ 42a","id":"NOR40185718","since":"2015-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 42a","id":"NOR40185719","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Ferien und Urlaub, Pflegefreistellung, Karenzurlaub**
 § 42a. (1) An Stelle der §§ 27 bis 28c sind auf die Ferien und den Urlaub der Vertragslehrpersonen die folgenden Abs. 2 bis 5 anzuwenden.
@@ -2451,6 +2458,13 @@ der Verwendungsgruppe K 4 die Entlohnungsgruppe k 4,
 der Verwendungsgruppe K 5 die Entlohnungsgruppe k 5,
 der Verwendungsgruppe K 6 die Entlohnungsgruppe k 6.
 
+## § 60a
+<!-- {"label":"§ 60a","id":"NOR40185729","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+
+**Verwendungsbezeichnungen**
+§ 60a. (1) Für die Vertragsbediensteten des Krankenpflegedienstes sind die in § 231c Abs. 1 BDG 1979 festgelegten Amtstitel als Verwendungsbezeichnungen vorgesehen, wobei an die Stelle der Verwendungsgruppen K 1 bis K 6 die Entlohnungsgruppen k1 bis k6 treten.
+(2) Bei der Verwendung als Direktorin oder Direktor einer Schule für Gesundheits- und Krankenpflege nach dem GuKG ist die Verwendungsbezeichnung „Direktorin“ oder „Direktor“ vorgesehen.
+
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40179086","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
 
@@ -2589,13 +2603,36 @@ des Dienstverhältnisses.
 (4) Würde die Ausbildungsphase wegen Anrechnung von Zeiten nach § 66 Abs. 3 vor dem Tag enden, an dem die einjährige Dauer des gegenwärtigen Dienstverhältnisses vollendet wird, hat die Zuweisung abweichend vom Abs. 3 zweiter Satz so rechtzeitig zu erfolgen, daß sie der Vertragsbedienstete spätestens nach einjähriger Dauer des Dienstverhältnisses abschließen kann. Wird in diesem Fall die Dienstprüfung innerhalb dieses Jahres erfolgreich abgelegt oder ist die Zuweisung so spät erfolgt, daß der Vertragsbedienstete die Dienstprüfung nicht innerhalb dieses Jahres erfolgreich ablegen kann, gilt die Ausbildungsphase abweichend vom § 66 Abs. 5 als mit dem Tag vollendet, der sich aus § 66 Abs. 2 ergibt.
 
 ## § 67a
-<!-- {"label":"§ 67a","id":"NOR40103772","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 67a","id":"NOR40185721","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Verwendungsbezeichnungen**
-§ 67a. (1) Vertragsbedienstete des Verwaltungsdienstes führen bei entsprechender Verwendung die im § 140 Abs. 3 BDG 1979 vorgesehenen Verwendungsbezeichnungen.
-(2) Vertragsbedienstete, die bei den österreichischen Vertretungsbehörden im Ausland oder im höheren auswärtigen Dienst im Inland Dienst versehen, haben für die Dauer dieser Verwendung die ihrer Verwendung entsprechende, gemäß § 140 Abs. 4 BDG 1979 vom Bundesminister für europäische und internationale Angelegenheiten durch Verordnung bestimmte Verwendungsbezeichnung zu führen.
-(3) Weibliche Vertragsbedienstete führen die Verwendungsbezeichnungen, soweit dies sprachlich möglich ist, in der weiblichen Form.
-(4) Verwendungsbezeichnungen können mit einem Zusatz geführt werden, der auf die Verwendung in einer bestimmten Dienststelle hinweist. Dieser Zusatz ist nicht Bestandteil der Verwendungsbezeichnung.
+§ 67a. (1) Für die Vertragsbediensteten des Verwaltungsdienstes und des handwerklichen Dienstes sind folgende Verwendungsbezeichnungen vorgesehen:
+| in der Entlohnungs-gruppe | in der Bewertungs-gruppe | erforderliches Besoldungs-dienstalter | Verwendungsbezeichnung |
+| v1 | v1/1 bis v1/4 | keines | Kommissärin oder Kommissär |
+| v1/1 bis v1/4 | 10 Jahre | Rätin oder Rat |
+| v1/1 bis v1/4 | 13 Jahre und sechs Monate | Oberrätin oder Oberrat |
+| v1/2 und v1/3 | 19 Jahre und sechs Monate | Hofrätin oder Hofrat |
+| v1/4 | 17 Jahre und sechs Monate | Hofrätin oder Hofrat |
+| v1/5 bis v1/7 | keines | Hofrätin oder Hofrat |
+| v2 | - | keines | Revidentin oder Revident |
+| - | 10 Jahre | Oberrevidentin oder Oberrevident |
+| v2/1 und v2/2 | 16 Jahre und sechs Monate | Amtsrätin oder Amtsrat |
+| v2/3 bis v2/6 | 16 Jahre und sechs Monate | Amtsdirektorin oder Amtsdirektor |
+| v3 und h1 | - | keines | Kontrollorin oder Kontrollor |
+| - | 10 Jahre | Oberkontrollorin oder Oberkontrollor |
+| v3/1 und v3/2, h1/1 und h1/2 | 17 Jahre | Fachinspektorin oder Fachinspektor |
+| v3/3 bis v3/5, h1/3 und h1/4 | 17 Jahre | Fachoberinspektorin oder Fachoberinspektor |
+| v4 und h2 | - | keines | Amtsassistentin oder Amtsassistent |
+| - | 10 Jahre | Oberamtsassistentin oder Oberamtsassistent |
+| v4/2 und h2/1 | 17 Jahre | Kontrollorin oder Kontrollor |
+| v4/3, h2/2 und h2/3 | 17 Jahre | Oberkontrollorin oder Oberkontrollor |
+| h3 | - | keines | Amtsassistentin oder Amtsassistent |
+| - | 17 Jahre | Oberamtsassistentin oder Oberamtsassistent |
+| h4, v5 und h5 | - | keines | Amtswartin oder Amtswart |
+| - | 17 Jahre | Oberamtswartin oder Oberamtswart |
+An die Stelle der Verwendungsbezeichnungen „Hofrätin“ oder „Hofrat“ treten in der Parlamentsdirektion die Verwendungsbezeichnungen „Parlamentsrätin“ oder „Parlamentsrat“ sowie an den übrigen Zentralstellen „Ministerialrätin“ oder „Ministerialrat“.
+(2) Abweichend von Abs. 1 sind für Vertragsbedienstete des Verwaltungsdienstes bei entsprechender Verwendung die im § 140 Abs. 3 BDG 1979 festgelegten Verwendungsbezeichnungen vorgesehen. Weibliche Vertragsbedienstete führen die Verwendungsbezeichnungen in der weiblichen Form.
+(3) Vertragsbedienstete, die bei den österreichischen Vertretungsbehörden im Ausland oder im höheren auswärtigen Dienst im Inland Dienst versehen, haben für die Dauer dieser Verwendung die ihrer Verwendung entsprechende, gemäß § 140 Abs. 4 BDG 1979 von der Bundesministerin oder vom Bundesminister für Europa, Integration und Äußeres durch Verordnung bestimmte Verwendungsbezeichnung zu führen.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40093699","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
@@ -2915,7 +2952,7 @@ Die Aufhebung der Verordnung kann in den Fällen der lit. a und lit. b nur erfol
 § 79. Für Organe, die mit Aufgaben der Bundesverwaltung betraut sind und für die keine dienstrechtliche Regelung über die Amtsverschwiegenheit besteht, gilt § 46 Abs. 1 bis 4 BDG 1979.
 
 ## § 79a
-<!-- {"label":"§ 79a","id":"NOR40189338","since":"2014-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
+<!-- {"label":"§ 79a","id":"NOR40189349","since":"2016-07-31","amended_by":"BGBl. I Nr. 119/2016"} -->
 
 **Abschnitt VIII**
 **Übergangsbestimmungen**
@@ -3131,6 +3168,37 @@ gebühren für die Dauer einer im Abs. 3 umschriebenen Verwendung eine Ergänzun
 - 2. Vertragsbedienstete, die nach § 61 Abs. 15 WG 2001 zur Ausübung einer Unteroffiziersfunktion herangezogen sind, wenn ihre Tätigkeit einem militärischen Arbeitsplatz zuzuordnen ist,
 - 3. Bundesbeamte, mit denen ein sondervertragliches Dienstverhältnis besteht und die deshalb im Beamtendienstverhältnis karenziert worden sind.
 (11) Auf Überleitungserklärungen, die auf Grund des § 89 in der bis zum Ablauf des 31. Dezember 2001 geltenden Fassung abgegeben worden sind, ist § 89 in der bis zum Ablauf des 30. Juni 2002 geltenden Fassung weiterhin anzuwenden.
+
+## § 89a
+<!-- {"label":"§ 89a","id":"NOR40185730","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+
+**Verwendungsbezeichnungen**
+§ 89a. (1) Für Vertragsbedienstete der Entlohnungsschemata I und II sind folgende Verwendungsbezeichnungen vorgesehen:
+| in der Entlohnungs-gruppe | erforderliches Besoldungs-dienstalter | Verwendungsbezeichnung |
+| a | keines | Kommissärin oder Kommissär |
+| 10 Jahre | Rätin oder Rat |
+| 13 Jahre und sechs Monate | Oberrätin oder Oberrat |
+| b | keines | Revidentin oder Revident |
+| 10 Jahre | Oberrevidentin oder Oberrevident |
+| 16 Jahre und sechs Monate | Amtsrätin oder Amtsrat |
+| c | keines | Kontrollorin oder Kontrollor |
+| 10 Jahre | Oberkontrollorin oder Oberkontrollor |
+| 17 Jahre | Fachinspektorin oder Fachinspektor |
+| d | keines | Amtsassistentin oder Amtsassistent |
+| 10 Jahre | Oberamtsassistentin oder Oberamtsassistent |
+| e | keines | Amtswartin oder Amtswart |
+| 17 Jahre | Oberamtswartin oder Oberamtswart |
+| p1 | keines | Kontrollorin oder Kontrollor |
+| 10 Jahre | Oberkontrollorin oder Oberkontrollor |
+| 17 Jahre | Fachinspektorin oder Fachinspektor |
+| p2 | keines | Amtsassistentin oder Amtsassistent |
+| 10 Jahre | Oberamtsassistentin oder Oberamtsassistent |
+| 17 Jahre | Kontrollorin oder Kontrollor |
+| p3 | keines | Amtsassistentin oder Amtsassistent |
+| 17 Jahre | Oberamtsassistentin oder Oberamtsassistent |
+| p4 und p5 | keines | Amtswartin oder Amtswart |
+| 17 Jahre | Oberamtswartin oder Oberamtswart |
+(2) Vertragsbedienstete, die bei den österreichischen Vertretungsbehörden im Ausland oder im höheren auswärtigen Dienst im Inland Dienst versehen, haben für die Dauer dieser Verwendung die ihrer Verwendung entsprechende, gemäß § 140 Abs. 4 BDG 1979 von der Bundesministerin oder vom Bundesminister für Europa, Integration und Äußeres durch Verordnung bestimmte Verwendungsbezeichnung zu führen.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR40172489","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
@@ -3505,18 +3573,18 @@ des Gehaltsgesetzes 1956.
 (8) Die Bestimmungen des § 24a sind mit der Abweichung anzuwenden, daß die Dienstbefreiung als Dienstverhinderung im Sinne des § 91a Abs. 2 bis 6 gilt.
 
 ## § 91b
-<!-- {"label":"§ 91b","id":"NOR40160572","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 91b","id":"NOR40185724","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Verwendungsbezeichnung**
-§ 91b. (1) Vertragslehrer führen:
-- 1. in den Entlohnungsgruppen l ph und l 1 die Verwendungsbezeichnung „Professor“,
-- 2. in den Entlohnungsgruppen l 2 und l 3 je nach Verwendung die Verwendungsbezeichnung „Berufsschullehrer“, „Erzieher“, „Fachlehrer“, „Kindergärtner“, „Sonderkindergärtner“, „Sonderschullehrer“ oder „Praxisschullehrer“.
-(2) Abweichend von Abs. 1 führt:
-- 1. der Leiter einer Schule oder eines Bundeskonvikts die Verwendungsbezeichnung „Direktor“,
-- 2. der Vorstand einer Abteilung einer Lehranstalt im Sinne schulrechtlicher Vorschriften die Verwendungsbezeichnung „Abteilungsvorstand“,
-- 3. der Fachvorstand im Sinne schulrechtlicher Vorschriften die Verwendungsbezeichnung „Fachvorstand“,
-- 4. der Erziehungsleiter an einer Internatsschule des Bundes die Verwendungsbezeichnung „Erziehungsleiter“.
-(3) Vertragslehrerinnen führen die Verwendungsbezeichnungen, soweit dies sprachlich möglich ist, in der weiblichen Form.
+§ 91b. (1) Für Vertragslehrpersonen sind folgende Verwendungsbezeichnungen vorgesehen:
+- 1. in der Entlohnungsgruppe l 1 „Professorin“ oder „Professor“,
+- 2. in den Entlohnungsgruppen l 2 und l 3 je nach Verwendung „Berufsschullehrerin“ oder „Berufsschullehrer“, „Erzieherin“ oder „Erzieher“, „Fachlehrerin“ oder „Fachlehrer“, „Kindergärtnerin“ oder „Kindergärtner“, „Sonderkindergärtnerin“ oder „Sonderkindergärtner“, „Sonderschullehrerin“ oder „Sonderschullehrer“ oder „Praxisschullehrerin“ oder „Praxisschullehrer“.
+Abweichend davon sind für Vertragslehrpersonen der Entlohnungsgruppen l 2a ab Erreichen eines Besoldungsdienstalters von 15 Jahren und sechs Monaten, für Vertragslehrpersonen der Entlohnungsgruppe l 2b 1 ab Erreichen eines Besoldungsdienstalters von 16 Jahren und sechs Monaten und für Vertragslehrpersonen der Entlohnungsgruppe l 3 ab Erreichen eines Besoldungsdienstalters von 17 Jahren je nach Verwendung die Verwendungsbezeichnungen „Berufsschuloberlehrerin“ oder „Berufsschuloberlehrer“, „Obererzieherin“ oder „Obererzieher“, „Fachoberlehrerin“ oder „Fachoberlehrer“, „Oberkindergärtnerin“ oder „Oberkindergärtner“, „Obersonderkindergärtnerin“ oder „Obersonderkindergärtner“, „Sonderschuloberlehrerin“ oder „Sonderschuloberlehrer“ oder „Praxisschuloberlehrerin“ oder „Praxisschuloberlehrer“ vorgesehen.
+(2) Abweichend von Abs. 1 sind folgende Verwendungsbezeichnungen vorgesehen:
+- 1. für die Leiterin oder den Leiter einer Schule oder eines Bundeskonvikts „Direktorin“ oder „Direktor“,
+- 2. für die Vorständin oder den Vorstand einer Abteilung einer Lehranstalt im Sinne schulrechtlicher Vorschriften „Abteilungsvorständin“ oder „Abteilungsvorstand“,
+- 3. für die Fachvorständin oder den Fachvorstand im Sinne schulrechtlicher Vorschriften „Fachvorständin“ oder „Fachvorstand“,
+- 4. für die Erziehungsleiterin oder den Erziehungsleiter an einer Internatsschule des Bundes „Erziehungsleiterin“ oder „Erziehungsleiter“.
 
 ## § 91c
 <!-- {"label":"§ 91c","id":"NOR40185725","since":"2015-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
@@ -3845,7 +3913,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40179100","since":"2015-12-29","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 100","id":"NOR40185728","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
@@ -4109,14 +4177,26 @@ Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 
 - 3. § 44 und § 47a Z 1a mit 1. März 2015,
 - 4. § 39 Abs. 3, § 40a Abs. 4, 16 und 18, § 42a Abs. 7, § 43a, § 46 Abs. 2 und 4, § 46e, § 48n Abs. 2 Z 5, § 48o Abs. 1, die Überschrift zu § 90, § 90k Abs. 2, § 90m Abs. 1a, § 90n Abs. 2, § 91 Abs. 3, § 91h, § 91i Abs 1 und 2, § 91l Abs. 1, § 92d Abs. 1, § 100 Abs. 67 Z 1 und Anlage 3 zu § 40a mit 1. September 2015,
 - 5. die die §§ 27b und 29o betreffenden Einträge des Inhaltsverzeichnisses, § 1 Abs. 3, die Überschrift zu § 27b, § 29j Abs. 1 und § 29o samt Überschrift mit dem der Kundmachung folgenden Tag.
-(72) Es treten in Kraft:
+(73) Es treten in Kraft:
 - 1. § 15 Abs. 2 Z 2, § 15 Abs. 4, § 26 Abs. 2 Z 4, § 37 Abs. 2a, § 48o Abs. 6, § 90f Abs. 4 bis 7 und § 94a Abs. 1 Z 12 bis 15 und Abs. 6 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015 mit 12. Februar 2015,
 - 2. § 22 Abs. 2 in der Fassung des Art. 3 Z 3 lit. a des Bundesgesetzes BGBl. I Nr. 164/2015 und § 54a Abs. 4 und 4a in der Fassung des Art. 3 Z 6cc lit. a des Bundesgesetzes BGBl. I Nr. 164/2015 mit 12. Februar 2015,
 - 3. § 30 Abs. 1 Z 6 und § 90e Abs. 4 Z 5 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015 mit 1. September 2015,
 - 4. § 11, § 14 Abs. 1, § 46 Abs. 1, § 46a Abs. 9 bis 11, § 46b Abs. 3, § 46c Abs. 2, § 46e Abs. 2, § 47 Abs. 4, § 47a Abs. 1 und 2, § 47b Abs. 2, § 48o Abs. 3 und 5, § 48p Abs. 2, § 49q Abs. 1 und 1a, § 49v Abs. 1, § 54e Abs. 1, § 56, § 56e Abs. 1, § 61, § 71 Abs. 1 und 2, § 72 Abs. 1 und 2, § 73 Abs. 2, § 74 Abs. 2, § 90e Abs. 1, § 90o, § 90p Abs. 2 bis 9, § 90q Abs. 1, 1a und 2, § 90r Abs. 1 und § 95 Abs. 1 und 1a jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015 mit 1. Jänner 2016,
 - 5. § 22 Abs. 2 in der Fassung des Art. 3 Z 3 lit. b des Bundesgesetzes BGBl. I Nr. 164/2015, § 54a Abs. 4 in der Fassung des Art. 3 Z 6cc lit. b des Bundesgesetzes BGBl. I Nr. 164/2015 und § 54a Abs. 4a in der Fassung des Art. 3 Z 6cc lit. c des Bundesgesetzes BGBl. I Nr. 164/2015 mit 1. Jänner 2016,
 - 6. § 46a Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015 mit 1. September 2019.
-(73) § 73 Abs. 3a und 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015 tritt mit 1. Jänner 2016 in Kraft und mit Ablauf des 31. Dezember 2016 außer Kraft.
+(74) § 73 Abs. 3a und 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015 tritt mit 1. Jänner 2016 in Kraft und mit Ablauf des 31. Dezember 2016 außer Kraft.
+(75) In der Fassung des Bundesgesetzes BGBl. I Nr. 64/2016 treten in Kraft:
+- 1. § 28b Abs. 2, 4 und 5 mit 2. August 2004,
+- 2. § 3 Abs. 5 mit 1. Jänner 2013,
+- 3. § 26 Abs. 2 Z 4, § 37 Abs. 2a Z 2, § 91c Abs. 3 und § 94a Abs. 1 Z 14 bis 16 mit 12. Februar 2015,
+- 4. § 42 Z 1a und § 42a Abs. 8 mit 1. September 2015,
+- 5. § 95 Abs. 1 mit 1. Jänner 2016,
+- 6. § 3 Abs. 4, § 38 Abs. 10, § 48e Abs. 1 und § 90d Abs. 2 mit 18. Jänner 2016,
+- 7. § 15 Abs. 4 mit 1. Juli 2016,
+- 8. § 40 Abs. 5 und 6 mit 1. September 2016,
+- 9. § 39 Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013 mit 1. September 2019,
+- 10. die die §§ 7a,60a und 89a betreffenden Einträge des Inhaltsverzeichnisses, § 2e Abs. 1 bis 2, § 3 Abs. 1 Z 2, § 3 Abs. 1b, § 7a samt Überschrift, § 28b Abs. 8, § 29k Abs. 7, § 30 Abs. 5 zweiter Satz, § 30a Abs. 2 Z 2, § 36a Abs. 3, § 37 Abs. 2a letzter Satz, § 42a Abs. 7, § 60a samt Überschrift, § 67a, § 89a samt Überschrift und § 91b mit dem der Kundmachung folgenden Tag.
+(76) § 73 Abs. 3a und 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2016 tritt mit 1. Jänner 2017 in Kraft und mit Ablauf des 31. Dezember 2017 außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
