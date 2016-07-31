@@ -86,10 +86,11 @@ Die Partieführer sind durch den Bundesminister für Land- und Forstwirtschaft, 
 § 3. (1) Als Vertragsbedienstete dürfen nur Personen aufgenommen werden, bei denen nachstehende Voraussetzungen zutreffen:
   - 1. a) bei Verwendungen gemäß § 6c Abs. 1 die österreichische Staatsbürgerschaft,
   - b) bei sonstigen Verwendungen die österreichische Staatsbürgerschaft oder unbeschränkter Zugang zum österreichischen Arbeitsmarkt,
-- 2. die volle Handlungsfähigkeit, ausgenommen ihre Beschränkung wegen Minderjährigkeit,
+- 2. die volle Handlungsfähigkeit,
 - 3. die persönliche und fachliche Eignung für die Erfüllung der Aufgaben, die mit der vorgesehenen Verwendung verbunden sind, sowie die Erfüllung der in besonderen Vorschriften festgesetzten Bedingungen, und
 - 4. ein Lebensalter von mindestens 15 Jahren.
 (1a) Die Voraussetzung der fachlichen Eignung gemäß Abs. 1 Z 3 umfaßt auch die Beherrschung der deutschen Sprache in Wort und Schrift. Bei Verwendungen, für deren Ausübung die Beherrschung der deutschen Sprache in geringerem Umfang genügt, ist ihre Beherrschung in dem für diese Verwendung erforderlichen Ausmaß nachzuweisen.
+(1b) Das Erfordernis der vollen Handlungsfähigkeit gemäß Abs. 1 Z 2 kann im Einzelfall entfallen, wenn die für die vorgesehene Verwendung erforderliche Handlungsfähigkeit vorliegt.
 (2) Wenn geeignete Bewerber, die das betreffende Erfordernis erfüllen, nicht zur Verfügung stehen, kann der Dienstgeber vom Erfordernis der österreichischen Staatsbürgerschaft in begründeten Ausnahmefällen absehen.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 32/2015)
 (4) Die Personalstelle hat vor jeder Neuaufnahme unverzüglich eine Strafregisterauskunft gemäß § 9 des Strafregistergesetzes 1968, BGBl. Nr. 277, einzuholen. Soll die Verwendung an einer Einrichtung zur Betreuung, Erziehung oder Unterrichtung von Kindern und Jugendlichen erfolgen, hat die Personalstelle zusätzlich eine Auskunft gemäß § 9a Strafregistergesetz 1968 einzuholen sowie umgehend eine Abfrage von Vorwarnungen nach Art. 56a der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt berichtigt durch ABl. Nr. L 305 vom 24.10.2014 S. 115, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, im Binnenmarkt-Informationssystem (IMI) vorzunehmen.
@@ -735,6 +736,7 @@ Die Ersatzleistung gebührt in dem Ausmaß der Bemessungsbasis, das dem Verhält
 - 4. einvernehmliche Auflösung,
 ist der Berechnung der Ersatzleistung im Sinne des Abs. 2 jenes Beschäftigungsausmaß zugrunde zu legen, das in dem Kalenderjahr, in dem der Urlaubsanspruch entstanden ist, für den Vertragsbediensteten überwiegend maßgebend war.
 (7) Die Ersatzleistung nach den Abs. 1, 2, 5 und 6 gebührt den Erben, wenn das Dienstverhältnis durch Tod des Vertragsbediensteten endet.
+(8) Eine vor der Kundmachung des Bundesgesetzes BGBl. I Nr. 64/2016 bemessene Urlaubsersatzleistung, bei der die Beträge nach Abs. 2 Z 2 bis 4 nicht in die Bemessungsbasis eingerechnet wurden, ist nur auf Antrag neu zu bemessen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40145414","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
@@ -1179,7 +1181,7 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (2a) Bei einer Vertragslehrperson, die nach § 94a übergeleitet wurde und die danach eine wirksame Festlegung gemäß § 37 Abs. 2 Z 1 vorgenommen hat, findet die allgemeine Übergangsbestimmung nach § 169d Abs. 9 GehG keine Anwendung. Ihr Besoldungsdienstalter wird bei der Überstellung in die Entlohnungsgruppe pd
 - 1. unverändert beibehalten, wenn die Überstellung aus der Entlohnungsgruppe l 1 erfolgt, oder
 - 2. um zwei Jahre vermindert, wenn die Überstellung aus der Entlohnungsgruppe l 2a 2 erfolgt.
-Wenn die Vertragslehrperson bis zum Tag der Wirksamkeit der Überstellung die Überleitungsstufe gemäß § 169c Abs. 7 GehG noch nicht erreicht hat, wird ihr Besoldungsdienstalter mit diesem Tag um eineinhalb Jahre verbessert. Ab der Wirksamkeit der Überstellung gilt die Zielstufe nach § 169c Abs. 1 GehG als erreicht, es findet keine weitere Verbesserung des Besoldungsdienstalters nach 169c Abs. 7 GehG statt und es gebühren keine Wahrungszulagen mehr.
+Wenn die Vertragslehrperson bis zum Tag der Wirksamkeit der Überstellung die Überleitungsstufe gemäß § 169c Abs. 7 GehG noch nicht erreicht hat, wird ihr Besoldungsdienstalter mit diesem Tag um eineinhalb Jahre verbessert. Ab der Wirksamkeit der Überstellung gilt die Zielstufe nach § 169c Abs. 1 GehG als erreicht, es findet keine weitere Verbesserung des Besoldungsdienstalters nach § 169c Abs. 7 GehG statt und es gebühren keine Wahrungszulagen mehr.
 (3) Personen, die vor dem Beginn des Schuljahres 2014/2015 schon einmal in einem öffentlich-rechtlichen oder in einem vertraglichen Dienstverhältnis zum Bund oder zu einem Land als Lehrperson gestanden sind, unterliegen den Bestimmungen über Vertragsbedienstete im Lehramt gemäß Abschnitt VIII 3. Unterabschnitt.
 (4) Vertragslehrpersonen sind Vertragsbedienstete, die im Lehramt an mittleren und höheren Schulen, an Pädagogischen Hochschulen eingegliederten Praxisschulen, am Bundes-Blindenerziehungsinstitut in Wien, am Bundesinstitut für Gehörlosenbildung und an der Uhrmacherfachschule in Karlstein verwendet werden.
 (5) Auf Vertragslehrpersonen ist der Abschnitt I anzuwenden, soweit dieser Abschnitt nicht anderes bestimmt. Nicht anzuwenden sind jedoch jene Bestimmungen des Abschnittes I, die sich ausschließlich auf Vertragsbedienstete anderer Entlohnungsschemata beziehen.
@@ -1346,7 +1348,7 @@ an Dienstleistung entfallen.
 - 3. Diese Zahl vermindert sich entsprechend, wenn die Vertragslehrperson nicht vollbeschäftigt ist. Die Zahl erhöht sich entsprechend, wenn das Ausmaß der Unterrichtsverpflichtung überschritten wird.
 - 4. Bei der Anwendung des § 29f Abs. 6 erster Satz tritt an die Stelle des Kalenderjahres das Schuljahr.
 - 5. § 29f Abs. 6 zweiter Satz, Abs. 7 und 8 sind nicht anzuwenden.
-(7) Verwendungen als Lehrkraft in Vollbeschäftigung im Ausland im Rahmen eines Lehrervermittlungs- und austauschprogrammes aufgrund einer zwischenstaatlichen Vereinbarung sind Fällen des § 29c Abs. 4 Z 2 lit. a gleichzuhalten.
+(7) Verwendungen als Lehrperson in Vollbeschäftigung im Ausland im Rahmen eines Lehrervermittlungs- und austauschprogrammes aufgrund einer zwischenstaatlichen Vereinbarung sind Fällen des § 29c Abs. 4 Z 2 lit. a gleichzuhalten.
 (8) § 13e GehG ist auf Vertragsbedienstete im Pädagogischen Dienst mit der Maßgabe sinngemäß anzuwenden, dass an die Stelle des gesetzlichen Pensionsalters das Regelpensionsalter nach § 253 ASVG tritt.
 
 ## § 43
@@ -2959,7 +2961,7 @@ Die Aufhebung der Verordnung kann in den Fällen der lit. a und lit. b nur erfol
 **1. Unterabschnitt**
 **Allgemeine Übergangsbestimmungen**
 **Wahrnehmung der Dienstgeberzuständigkeit**
-§ 79a. (1) § 2 der Personalstellenverordnung, BGBl. II Nr. 153/1999, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 119/2002, gilt für den Wirkungsbereich der jeweiligen Bundesministerin oder des jeweiligen Bundesministers so lange als Bundesgesetz weiter, bis eine gemäß § 2e Abs. 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2010 erlassene Verordnung der jeweiligen Bundesministerin oder des jeweiligen Bundesministers im Einvernehmen mit der Bundeskanzlerin oder dem Bundeskanzler in Kraft tritt.
+§ 79a. (1) § 2 der Personalstellenverordnung, BGBl. II Nr. 153/1999, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 119/2016, gilt für den Wirkungsbereich der jeweiligen Bundesministerin oder des jeweiligen Bundesministers so lange als Bundesgesetz weiter, bis eine gemäß § 2e Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2016 erlassene Verordnung der jeweiligen Bundesministerin oder des jeweiligen Bundesministers im Einvernehmen mit der Bundeskanzlerin oder dem Bundeskanzler in Kraft tritt.
 (2) Verordnungen, die gemäß § 2e Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 erlassen wurden, gelten weiter. Änderungen dieser Verordnungen bedürfen jedoch ab Inkrafttreten des Bundesgesetzes BGBl. I Nr. 6/2010 des Einvernehmens mit der Bundeskanzlerin oder dem Bundeskanzler.
 (3) Verordnungen, die gemäß § 2e Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2010 erlassen wurden, gelten weiter.
 
