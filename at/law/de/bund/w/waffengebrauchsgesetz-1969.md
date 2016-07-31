@@ -111,7 +111,7 @@ die den im § 2 bezeichneten Organen zur Erfüllung ihrer Aufgaben von ihrer vor
 § 14. Der Waffengebrauch einer geschlossenen Einheit darf, außer bei Gefahr im Verzuge, erst angeordnet werden, wenn alle erfolgversprechenden Möglichkeiten zur Vermeidung des Waffengebrauches (§ 4), insbesondere die wiederholte Aufforderung zur Herstellung des gesetzlichen Zustandes und die wiederholte Androhung des Waffengebrauches, erfolglos geblieben sind.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40079559","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 15","id":"NOR40185318","since":"2016-07-31","amended_by":"BGBl. I Nr. 61/2016"} -->
 
 **ABSCHNITT III**
 **Schlußbestimmungen**
@@ -119,6 +119,7 @@ die den im § 2 bezeichneten Organen zur Erfüllung ihrer Aufgaben von ihrer vor
 (2) Gleichzeitig tritt § 12 des Gesetzes vom 25. Dezember 1894, RGBl. Nr. 1/1895, betreffend die Gendarmerie der im Reichsrate vertretenen Königreiche und Länder, außer Kraft.
 (3) § 3 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 146/1999 tritt mit 1. September 1999 in Kraft.
 (4) § 3 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2006 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(5) § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2016 tritt mit 1. August 2016 in Kraft.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12059404","since":"1969-09-01"} -->
