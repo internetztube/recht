@@ -375,6 +375,7 @@ Treffen diese Voraussetzungen nicht zu, so sind die infolge der Kürzung einbeha
   - b) die Lehrperson durch Krankheit, Unfall oder Behinderung an der Ausübung ihres Dienstes verhindert war.
 Samstage sind nur dann abzuziehen, wenn in der Schule oder den Schulen, an der oder an denen die betreffende Lehrperson überwiegend tätig war, Samstagunterricht vorgesehen war.
 (8) Im Fall des Ausscheidens aus dem Dienstverhältnis oder aus dem Dienststand vor dem 1. Jänner 2014 gebührt die Urlaubsersatzleistung nur auf Antrag und ist der Zeitraum vom 3. Mai 2012 bis zum Tag der Kundmachung des Bundesgesetzes BGBl. I Nr. 210/2013 nicht in den Lauf der Verjährungsfrist gemäß § 13b einzurechnen.
+(9) Eine vor der Kundmachung des Bundesgesetzes BGBl. I Nr. 64/2016 bemessene Urlaubsersatzleistung, bei der die Beträge nach Abs. 5 Z 2 bis 4 nicht in die Bemessungsgrundlage eingerechnet wurden, ist nur auf Antrag neu zu bemessen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12099085","since":"1980-01-01","amended_by":"BGBl. Nr. 561/1979"} -->
@@ -3014,7 +3015,7 @@ des für den letzten Monat des Dienstverhältnisses gebührenden Monatsbezuges.
 | M ZO 1 | 4 | 316,1 | 691,9 | 1 294,6 | 2 075,6 |
 | 5 | 726,3 | 1 275,4 | 2 277,2 | 3 102,8 |
 | 6 | 875,2 | 1 474,9 | 2 496,0 | 3 300,4 |
-| 1 | 65,8 | 77,0 | 88,1,0 | 99,3 |
+| 1 | 65,8 | 77,0 | 88,1 | 99,3 |
 | 2 | 77,0 | 99,3 | 120,5 | 165,1 |
 | M BO 2, | 3 | 187,4 | 264,4 | 383,9 | 767,9 |
 | M ZO 2 | 4 | 242,1 | 329,2 | 526,8 | 1 042,4 |
