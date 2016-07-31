@@ -423,11 +423,11 @@ anzuhören.
 (9) Für die dem Bund aus der Verwaltung des Ausgleichstaxfonds entstehenden Kosten hat der Ausgleichstaxfonds dem Bund jährlich einen Pauschalbetrag von 0,75 vH der jeweils im Vorjahr eingegangenen Ausgleichstaxen zu ersetzen.
 
 ## Art. 2 § 10a
-<!-- {"label":"Art. 2 § 10a","id":"NOR40124737","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"Art. 2 § 10a","id":"NOR40185389","since":"2016-07-31","amended_by":"BGBl. I Nr. 62/2016"} -->
 
 **Verwendung der Mittel des Ausgleichstaxfonds**
 § 10a. (1) Die Mittel des Ausgleichstaxfonds sind insbesondere zu verwenden für
-- a) Zwecke der beruflichen Eingliederung für die im Sinne dieses Bundesgesetzes begünstigten Behinderten (§ 2 Abs. 1 und 3) und die in den Abs. 2, 3 und 3a angeführten Behinderten; für alle diese Personen jedoch nur dann, wenn sie ihren dauernden Aufenthalt im Bundesgebiet haben oder im Bundesgebiet dauerhaft einer Erwerbstätigkeit nachgehen;
+- a) Zwecke der beruflichen Eingliederung für die im Sinne dieses Bundesgesetzes begünstigten Behinderten (§ 2 Abs. 1 und 3) und die in den Abs. 2 und 3 angeführten Personen; für alle diese Personen jedoch nur dann, wenn sie ihren dauernden Aufenthalt im Bundesgebiet haben oder im Bundesgebiet dauerhaft einer Erwerbstätigkeit oder Berufsausbildung nachgehen;
 - b) Zwecke der Fürsorge für die nach dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, und Heeresversorgungsgesetz, BGBl. Nr. 27/1964, versorgungsberechtigten Personen und deren nicht selbsterhaltungsfähige Kinder sowie für die nach dem Opferfürsorgegesetz Versorgungsberechtigten (§ 6 Z 5 Opferfürsorgegesetz, BGBl. Nr. 183/1947);
 - c) die Gewährung von Zuschüssen und Darlehen zur Errichtung, zum Ausbau, zur Ausstattung und zum laufenden Betrieb von Integrativen Betrieben (§ 11) sowie zur Sicherung der Arbeitsplätze in Integrativen Betrieben und zur Erhaltung ihrer Wettbewerbsfähigkeit unter Berücksichtigung der vom jeweiligen Integrativen Betrieb erzielten Wertschöpfung;
 - d) die Gewährung von Zuschüssen und Darlehen für Maßnahmen nach § 6 Abs. 2;
@@ -438,10 +438,17 @@ anzuhören.
 - i) die Gewährung von Zuschüssen und Darlehen zur Errichtung, zum Ausbau, zur Ausstattung und zum laufenden Betrieb von sonstigen zur Vorbereitung von Behinderten auf eine berufliche Eingliederung in den offenen Arbeitsmarkt geeigneten Einrichtungen und von Ausbildungseinrichtungen (§ 11a) sowie die Gewährung von Zuschüssen für in solchen Einrichtungen tätige Behinderte;
 - j) nach Maßgabe von für solche Zwecke zur Verfügung stehenden Mitteln die Gewährung von Zuschüssen und Darlehen für von Betrieben durchgeführte investive Maßnahmen, die der Verbesserung der Zugänglichkeit für Menschen mit Behinderungen dienen.
 (1a) Anstelle von Zuschüssen oder Darlehen können auch Sachleistungen gewährt werden.
-(2) Die im Abs. 1 lit. a, c, d, h und i aufgezählten Hilfen können auch Behinderten, die österreichische Staatsbürger, Staatsbürger von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum oder Flüchtlinge (§ 2 Abs. 1) sind, gewährt werden, deren Grad der Behinderung mindestens 30 vH beträgt, wenn diese ohne solche Hilfsmaßnahmen einen Arbeitsplatz nicht erlangen oder beibehalten können.
-(2a) Die im Abs. 1 lit. a, d, h und i aufgezählten Hilfen können österreichischen Staatsbürgern, Staatsbürgern von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum oder Flüchtlingen (§ 2 Abs. 1) gewährt werden, wenn ihnen ohne diese Hilfsmaßnahmen auf Grund der bisher ausgeübten beruflichen Tätigkeit eine Behinderung im Sinne des § 3 unmittelbar droht.
-(3) Behinderten, die österreichische Staatsbürger, Staatsbürger von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum oder Flüchtlinge (§ 2 Abs. 1) sind, die das 15. Lebensjahr überschritten haben, deren Grad der Behinderung mindestens 50 vH beträgt und die nicht dem im § 2 Abs. 3 angeführten Personenkreis angehören, können Hilfen nach Abs. 1 lit. a dann gewährt werden, wenn ohne diese Hilfsmaßnahmen die Aufnahme oder Fortsetzung einer Schul- oder Berufsausbildung gefährdet wäre.
-(3a) Behinderten, die nicht unter § 2 Abs. 1 fallen, können die im Abs. 1 lit. a, c, d, h und i aufgezählten Hilfen gewährt werden, wenn der Grad ihrer Behinderung mindestens 50 vH beträgt, sie ihren dauernden Aufenthalt im Bundesgebiet haben oder im Bundesgebiet dauerhaft einer Erwerbstätigkeit nachgehen und sie ohne diese Hilfsmaßnahmen einen Arbeitsplatz nicht erlangen oder beibehalten können.
+(2) Die im Abs. 1 aufgezählten Leistungen können nach Maßgabe der erlassenen Richtlinien (§ 6 Abs. 3) auch gewährt werden:
+- a) betreffend Abs. 1 lit. a, c, d, h und i Menschen mit Behinderung, die österreichische Staatsbürger oder diesen im Sinne des § 2 Abs. 1 gleichgestellt sind, deren Grad der Behinderung mindestens 30 vH beträgt, wenn diese ohne solche Leistungen einen Arbeits- oder Ausbildungsplatz nicht erlangen oder beibehalten können;
+- b) betreffend Abs. 1 lit. a, c, d, h und i Menschen mit Behinderung, die nicht österreichische Staatsbürger oder diesen im Sinne des § 2 Abs. 1 gleichgestellt sind, wenn der Grad ihrer Behinderung mindestens 50 vH beträgt, sie ihren dauernden Aufenthalt im Bundesgebiet haben oder im Bundesgebiet dauerhaft einer Erwerbstätigkeit nachgehen und sie ohne diese Leistungen einen Arbeitsplatz nicht erlangen oder beibehalten können;
+- c) betreffend Abs. 1 lit. a und d Menschen mit Behinderung, die österreichische Staatsbürger oder diesen im Sinne des § 2 Abs. 1 gleichgestellt sind, die das 15. Lebensjahr überschritten haben, deren Grad der Behinderung mindestens 50 vH beträgt, und die nicht dem im § 2 Abs. 3 angeführten Personenkreis angehören, wenn ohne diese Leistungen die Aufnahme oder Fortsetzung einer Schul- oder Berufsausbildung gefährdet wäre;
+- d) betreffend Abs. 1 lit. a, d, h und i österreichischen Staatsbürgern oder diesen im Sinne des § 2 Abs. 1 gleichgestellten Personen, wenn ihnen ohne diese Leistungen auf Grund der bisher ausgeübten beruflichen Tätigkeit oder Berufsausbildung eine Behinderung im Sinne des § 3 unmittelbar droht.
+(3) Maßnahmen beruflicher Assistenz gemäß § 6 Abs. 2 lit. d stehen nach Maßgabe der zu erlassenden Richtlinien Jugendlichen mit Assistenzbedarf auch dann offen, wenn sie nicht dem Personenkreis gemäß Abs. 1 und 2 angehören. Jugendliche mit Assistenzbedarf im Sinne dieses Bundesgesetzes sind – ungeachtet einer Zugehörigkeit zum Personenkreis gemäß Abs. 1 und 2 – Jugendliche grundsätzlich ab dem 9. Schuljahr, denen aufgrund von auf individuell-sozialen Faktoren beruhenden Beeinträchtigungen eine längerfristige oder dauerhafte Ausgrenzung aus dem Arbeitsmarkt droht. Die Richtlinien haben insbesondere Regelungen zu treffen über
+- 1. die förderbaren Maßnahmen für Jugendliche mit Assistenzbedarf,
+- 2. die Voraussetzungen für die Zugehörigkeit zum förderbaren Personenkreis,
+- 3. Altersgrenzen sowie
+- 4. sonstige Zugangsvoraussetzungen.
+(3a) Zur Bedeckung der Ausgaben für Maßnahmen im Sinne des Abs. 3 für jene Personen, die nicht dem Personenkreis gemäß Abs. 1 und 2 angehören, sind jeweils die erforderlichen Mittel aus dem Bundeshaushalt als sonstige Zuwendungen (§ 10 Abs. 1) in den Ausgleichstaxfonds einzubringen. Sie sind in der Gebarung des Fonds in einem eigenen Verrechnungskreis hinsichtlich ihrer Herkunft und ihrer Verwendung gesondert darzustellen.
 (4) Die Vergabe von Sach- oder Geldleistungen aus Mitteln des Ausgleichstaxfonds ist nur zulässig, wenn die Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit des Einsatzes der Mittel gewährleistet sind. Die Auszahlung einer Förderung ist nur insoweit und nicht eher vorzunehmen, als sie zur Vornahme fälliger Zahlungen benötigt wird. Die Auszahlung darf zu einem früheren Zeitpunkt vorgenommen werden, wenn dies aus Gründen, die sich aus der Eigenart der Leistung ergeben, notwendig erscheint. Auf die Gewährung von Sach- oder Geldleistungen (ausgenommen Leistungen nach § 9a), Darlehen oder sonstigen Zuwendungen aus den Mitteln des Ausgleichstaxfonds besteht kein Rechtsanspruch. Bewilligte Geldleistungen sind auf offene Forderungen des Ausgleichstaxfonds gegen den Leistungsempfänger anzurechnen.
 (5) Vor Gewährung einer Zuwendung aus den Mitteln des Ausgleichstaxfonds ist vorbehaltlich sonstiger bürgerlichrechtlicher Ansprüche des Bundes zu vereinbaren, daß ein Zuschuß vom Empfänger rückzuerstatten ist oder ein noch nicht zurückgezahltes Darlehen nach Kündigung vorzeitig fällig wird und beide vom Tage der Auszahlung an mit 4 vH über dem jeweils geltenden Basiszinssatz gemäß § 1 1. Euro-Justiz-Begleitgesetz pro Jahr zu verzinsen sind, wenn
 - a) der Empfänger wesentliche Umstände verschwiegen oder unwahre Angaben gemacht hat;
@@ -511,7 +518,7 @@ Bei einem Verzicht auf eine Forderung ist jedenfalls auszubedingen, daß ein Wid
 (4) Die laufenden Geschäfte des Behindertenausschusses hat die Landesstelle des Bundesamtes für Soziales und Behindertenwesen zu führen.
 
 ## Art. 2 § 14
-<!-- {"label":"Art. 2 § 14","id":"NOR40170140","since":"2015-07-01","amended_by":"BGBl. I Nr. 57/2015"} -->
+<!-- {"label":"Art. 2 § 14","id":"NOR40264104","since":"2016-07-31","amended_by":"BGBl. I Nr. 98/2024"} -->
 
 **Feststellung der Begünstigung**
 § 14. (1) Als Nachweis für die Zugehörigkeit zum Kreis der begünstigten Behinderten gilt die letzte rechtskräftige Entscheidung über die Einschätzung des Grades der Minderung der Erwerbsfähigkeit mit mindestens 50 vH
@@ -785,7 +792,7 @@ Die in Frage kommenden Datenarten sind:
 (Anm.: Abs. 7 Vollziehungsklausel)
 
 ## Art. 3 § 25
-<!-- {"label":"Art. 3 § 25","id":"NOR40170142","since":"2015-05-21","amended_by":"BGBl. I Nr. 57/2015"} -->
+<!-- {"label":"Art. 3 § 25","id":"NOR40185384","since":"2016-07-31","amended_by":"BGBl. I Nr. 62/2016"} -->
 
 **Artikel III**
 **Übergangs- und Schlußbestimmungen**
@@ -810,6 +817,7 @@ Die in Frage kommenden Datenarten sind:
 (17) § 2 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2013 tritt mit 1. Jänner 2014 in Kraft; gleichzeitig tritt § 2 Abs. 1 Z 4 außer Kraft.
 (18) §§ 7a Abs. 1, Z 2 und 4, 7b Abs. 1 Z 8 und 10, 7d, 7f Abs. 3, 7g Abs. 3, 7j und 7n in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2013 treten mit 1. August 2013 in Kraft.
 (19) §§ 14 Abs. 1 und 2 sowie 19 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015 treten mit 1. Juli 2015 in Kraft.
+(20) § 6 Abs. 2 lit. d und § 10 Abs. 2 bis 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2016 treten mit 1. August 2016 in Kraft.
 
 ## Art. 3 § 25a
 <!-- {"label":"Art. 3 § 25a","id":"NOR40149382","since":"2013-04-18","amended_by":"BGBl. I Nr. 72/2013"} -->
