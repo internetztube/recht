@@ -93,6 +93,7 @@ sie umfassen die zusätzlichen Kosten, die über die üblichen, mit der Durchfü
 - 3. eine Platzreservierung gegen Nachweis.
 (2) Der Beamtin oder dem Beamten gebührt gegen Nachweis der Ersatz der Kosten für die erste Wagenklasse nur dann, wenn die vorgesetzte Dienststelle bestätigt, dass die Benützung der ersten Wagenklasse im Dienstinteresse liegt.
 (3) Der Beamtin oder dem Beamten sind für Eisenbahnfahrten entweder die entsprechenden Fahrausweise oder, wenn dies zweckmäßiger und die Vollziehbarkeit sichergestellt ist, sonstige Tarifermäßigungen zur Verfügung zu stellen.
+(4) Auf Verlangen der Beamtin oder des Beamten ist anstelle der nachzuweisenden Auslagen für die Beförderung mit einem oder mehreren Massenbeförderungsmitteln ein Beförderungszuschuss auszuzahlen. Dieser beträgt je Wegstrecke für die ersten 50 Kilometer 0,20 Euro je Kilometer, für die weiteren 250 Kilometer 0,10 Euro je Kilometer und für jeden weiteren Kilometer 0,05 Euro. Insgesamt darf der Beförderungszuschuss 52,00 Euro nicht übersteigen. Bei Weglängen bis acht Kilometer beträgt der Beförderungszuschuss 1,64 Euro je Wegstrecke. Für die Ermittlung der Weglänge ist die kürzeste Wegstrecke maßgebend. Der Ersatz der Kosten für die Benützung der Massenbeförderungsmittel ist damit abgegolten. Allfällige Ansprüche auf Ersatz von Beförderungskosten für Reise- oder Dienstgepäck werden davon nicht berührt.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40125132","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -788,7 +789,7 @@ verbunden sind, haben Lehrer abweichend von den Bestimmungen dieses Bundesgesetz
 
 § 75a. (1) Der Beamtin oder dem Beamten bzw. der oder dem Vertragsbediensteten stehen Reisekostenvergütungen und Reisezulagen in der bis zum 31. Dezember 2010 geltenden Fassung dieses Bundesgesetzes zu, wenn die Dienstreise vor dem 1. Jänner 2011 angetreten wurde.
 (2) Die § 3, § 13, § 22 Abs. 1 und § 74, jeweils in der Fassung vor Inkrafttreten des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, sind auf Dienstzuteilungen weiterhin anzuwenden, bei denen die Ankunft im Zuteilungsort vor dem 1. Jänner 2011 lag.
-(3) Sofern in einem Gesetz, einer Verordnung oder einem Vertrag auf § 7 verwiesen wird, erstreckt sich der Verweis auf die §§ 7 und 7a.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 64/2016)
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 164/2015)
 
 ## § 76
@@ -875,6 +876,7 @@ Mit Ablauf des 31. Juli 1999 tritt § 62 samt Überschrift in der bis zu diesem 
 - 4. § 75a Abs. 3 und 4 mit dem der Kundmachung folgenden Tag.
 (37) § 7a und die Anlage zu § 7a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015, treten mit 14. Dezember 2014 in Kraft und mit 31. Dezember 2015 außer Kraft.
 (38) Art. 9 Z 1a der Dienstrechts-Novelle 2015, BGBl. I Nr. 65/2015, tritt mit dem auf die Kundmachung des Bundesgesetzes BGBl. I Nr. 164/2015 folgenden Tag außer Kraft. § 5 Abs. 3, § 7 Abs. 3, § 7a, § 72a und § 75a Abs. 3 sowie der Entfall des § 75a Abs. 4 in der Fassung des BGBl. I Nr. 164/2015 treten mit 1. Jänner 2016 in Kraft.
+(39) § 7 Abs. 4 sowie der Entfall der § 7a und § 75a Abs. 3 in der Fassung des BGBl. I Nr. 64/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12107159","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
