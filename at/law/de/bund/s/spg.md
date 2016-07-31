@@ -1354,7 +1354,7 @@ Das Verfahren sowie die Bestimmung der Verjährungsfristen im Zusammenhang mit E
 (2) Der Sicherheitsbericht enthält einen Bericht über die Vollziehung dieses Bundesgesetzes im abgelaufenen Jahre, der über die Schwerpunkte der Tätigkeit der Sicherheitsbehörden, der Sicherheitsakademie und der Organe des öffentlichen Sicherheitsdienstes Aufschluß gibt. Darüber hinaus enthält der Sicherheitsbericht die Kriminal- und Verurteiltenstatistik dieses Jahres, Angaben über kriminalpolitisch wesentliche Entwicklungen aus der Sicht der Bundesminister für Inneres und für Justiz, das Ergebnis der stichprobenweise vorgenommenen Überprüfung der Gesetzmäßigkeit einzelner DNA-Untersuchungen (§ 67), statistische Angaben über die in diesem Jahr gemäß den §§ 88 bis 90 geführten Verfahren sowie über die gegen Organe des öffentlichen Sicherheitsdienstes erhobenen Vorwürfe aus disziplinar- und strafrechtlicher Sicht. Des Weiteren enthält der Sicherheitsbericht einen Bericht über die Tätigkeiten und Wahrnehmungen des Bundesamtes zur Korruptionsprävention und Korruptionsbekämpfung.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40179880","since":"2016-02-27","amended_by":"BGBl. I Nr. 5/2016"} -->
+<!-- {"label":"§ 94","id":"NOR40185374","since":"2016-07-31","amended_by":"BGBl. I Nr. 61/2016"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
@@ -1398,6 +1398,8 @@ Das Verfahren sowie die Bestimmung der Verjährungsfristen im Zusammenhang mit E
 (37) Die §§ 5 Abs. 2, 9 Abs. 1, 16 Abs. 2, 22 Abs. 1, 49a Abs. 1 und Abs. 2 samt Überschrift, 49b, 49c Abs. 1, 55a Abs. 2 Z 3 und Z 3a, 55b Abs. 5, 56 Abs. 1 Z 3a, 57 Abs. 1 Z 11a, 64 Abs. 6, 65 Abs. 1 und Abs. 5, 67 Abs. 1, 73 Abs. 1 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2014 treten mit 1. Juli 2014 in Kraft.
 (38) Die §§ 13a Abs. 3, 20, 21 Abs. 2a, die Überschrift des § 25, die §§ 54 Abs. 5, 58b Abs. 2, 59 Abs. 2, 75 Abs. 1a und 2, 80 Abs. 1a sowie der Eintrag im Inhaltsverzeichnis zu § 25 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2016 treten mit 1. März 2016 in Kraft.
 (39) Die §§ 6 Abs. 1, 53 Abs. 1, 3, 3b, 4 und 5, 53a Abs. 1, 1a und 5a, 54 Abs. 2, 3, 3a und 4, 91a Abs. 1 und 2, 91b Abs. 3, 91c Abs. 1, 91d Abs. 1, 3 und 4, 96 Abs. 8 und 9 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2016 treten mit 1. Juli 2016 in Kraft. Gleichzeitig treten die §§ 21 Abs. 3, 63 Abs. 1a und 1b, 91c Abs. 3 und 93a samt Überschrift außer Kraft.
+(40) § 14 Abs. 3, § 15a samt Überschrift, die §§ 16 Abs. 2, 36a Abs. 3, 38 Abs. 1 und Abs. 1a, 38a, § 38b samt Überschrift, § 42a Abs. 3, § 49a Abs. 2, die §§ 49d und 49e samt Überschrift, die §§ 54 Abs. 4, 57, 58 Abs. 1, 64 Abs. 2, 65 Abs. 3, 67 Abs. 1, 77 Abs. 2, 81 Abs. 1, die Überschrift zu § 82, die §§ 82 Abs. 1, 83 Abs. 1, 83a Abs. 1, 84 Abs. 1a, 91c Abs. 2, die Überschrift des 2. Hauptstücks des 3. Teils, die Abschnittsbezeichnungen sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2016 treten mit 1. August 2016 in Kraft.
+(41) § 5 Abs. 4 und 7, § 58e samt Überschrift sowie der Eintrag im Inhaltsverzeichnis zu § 58e in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2016 treten mit 1. Jänner 2017 in Kraft.
 
 ## § 94a
 <!-- {"label":"§ 94a","id":"NOR40060709","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
