@@ -653,7 +653,7 @@ bekanntzugeben. Die gesammelten Wahlergebnisse sind im „Amtsblatt der österre
 § 56. Die Dienstbeschreibung der Richter, die bei einer anderen Behörde als einem Gericht verwendet werden, ist nach den für diese Behörde geltenden Qualifikationsvorschriften und nur für die Dauer der Verwendung bei dieser Behörde vorzunehmen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40134080","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 57","id":"NOR40185735","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **VI. ABSCHNITT**
 **Pflichten**
@@ -666,7 +666,7 @@ bekanntzugeben. Die gesammelten Wahlergebnisse sind im „Amtsblatt der österre
 - 1. der nicht der Kontrolle des Rechnungshofes, eines Landesrechnungshofes oder einer vergleichbaren internationalen oder ausländischen Kontrolleinrichtung unterliegt, und
 - 2. auf dessen Rechtsposition ihre oder seine dienstlichen Entscheidungen im Zeitraum von zwölf Monaten vor dem Übertritt oder der Versetzung in den Ruhestand maßgeblichen Einfluss hatten,
 tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrauen der Allgemeinheit in die sachliche Wahrnehmung seiner vormals dienstlichen Aufgaben zu beeinträchtigen.
-(6) Abs. 5 ist nur anzuwenden, wenn der für den letzten Monat des aktiven Dienstverhältnisses gebührende Monatsbezug das Siebzehnfache der täglichen Höchstbeitragsgrundlage nach § 45 ASVG überschritten hat.
+(6) Abs. 5 ist nur anzuwenden, wenn der für den letzten Monat des aktiven Dienstverhältnisses gebührende Monatsbezug das Zwanzigfache der täglichen Höchstbeitragsgrundlage nach § 45 ASVG überschritten hat.
 
 ## § 57a
 <!-- {"label":"§ 57a","id":"NOR40115610","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
@@ -696,10 +696,14 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 § 58b. Die Richterin oder der Richter sowie die Staatsanwältin oder der Staatsanwalt, die oder der im guten Glauben den begründeten Verdacht einer in § 4 Abs. 1 des Bundesgesetzes über die Einrichtung und Organisation des Bundesamts zur Korruptionsprävention und Korruptionsbekämpfung, BGBl. I Nr. 72/2009, genannten strafbaren Handlung meldet, darf durch die Vertreterin oder den Vertreter des Dienstgebers als Reaktion auf eine solche Meldung nicht benachteiligt werden. Dasselbe gilt, wenn die Richterin oder der Richter sowie die Staatsanwältin oder der Staatsanwalt von ihrem oder seinem Melderecht gemäß § 5 des Bundesgesetzes über die Einrichtung und Organisation des Bundesamts zur Korruptionsprävention und Korruptionsbekämpfung Gebrauch macht.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40048378","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 59","id":"NOR40185736","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Verbot der Geschenkannahme**
-§ 59. Dem Richter ist verboten, Geschenke oder andere Vorteile, die ihm oder seinen Angehörigen mit Rücksicht auf seine Amtsführung mittelbar oder unmittelbar angeboten werden, anzunehmen. Ebenso ist ihm verboten, sich in Beziehung auf seine Amtsführung Geschenke oder andere Vorteile zu verschaffen oder versprechen zu lassen.
+§ 59. (1) Der Richterin oder dem Richter ist es verboten, Geschenke oder andere Vorteile, die ihr oder ihm oder ihren oder seinen Angehörigen mit Rücksicht auf ihre oder seine Amtsführung mittelbar oder unmittelbar angeboten werden, anzunehmen. Ebenso ist es ihr oder ihm verboten, sich in Beziehung auf ihre oder seine Amtsführung Geschenke oder andere Vorteile zu verschaffen oder versprechen zu lassen.
+(2) Orts- oder landesübliche Aufmerksamkeiten von geringem Wert gelten nicht als Geschenke im Sinne des Abs. 1.
+(3) Ehrengeschenke sind Gegenstände, die der Richterin oder dem Richter von Staaten, öffentlich-rechtlichen Körperschaften oder Traditionsinstitutionen für Verdienste oder aus Courtoisie übergeben werden.
+(4) Die Richterin oder der Richter darf Ehrengeschenke entgegennehmen. Sie oder er hat die Dienstbehörde umgehend davon in Kenntnis zu setzen. Diese hat das Ehrengeschenk als Bundesvermögen zu erfassen. Die eingegangenen Ehrengeschenke sind zu veräußern. Ihr Erlös ist zu vereinnahmen und für Wohlfahrtszwecke zugunsten der Bediensteten oder sonstiger karitativer Zwecke zu verwenden. Die näheren Bestimmungen darüber sind innerhalb jedes Ressorts durch Verordnung zu erlassen.
+(5) Ehrengeschenke von geringfügigem oder lediglich symbolischem Wert können der Richterin oder dem Richter zur persönlichen Nutzung überlassen werden.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40048379","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -802,14 +806,15 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 | 15. | Präsident des Obersten Gerichtshofes |
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR40159738","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 65a","id":"NOR40185737","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Sprengelrichter**
 § 65a. (1) Die Zahl der Sprengelrichter eines Oberlandesgerichtssprengels darf 3 vH der bei den Bezirksgerichten und Gerichtshöfen erster Instanz systemisierten Richterplanstellen nicht übersteigen. Die Verwendung der Sprengelrichter in der Gerichtsbarkeit ist vom Außensenat des Oberlandesgerichtes zu bestimmen; dieser kann sie nur bei den unterstellten Gerichten und beim Oberlandesgericht selbst für folgende Aufgaben einsetzen:
 - 1. Vertretung von krankheits- oder unfallsbedingt abwesenden Richtern,
 - 2. Vertretung von Richtern hinsichtlich jener Aufgaben, die sie wegen Bearbeitung von Akten ungewöhnlichen Umfangs nicht wahrnehmen können,
 - 3. Entlastung von Richtern, in deren Gerichtsabteilungen Rückstände bestehen oder zu entstehen drohen,
-- 4. Vertretung von suspendierten oder enthobenen Richtern.
+- 4. Vertretung von suspendierten oder enthobenen Richtern,
+- 5. Vertretung von Richterinnen, die Beschäftigungsverboten nach dem MSchG unterliegen.
 (2) Für die Sprengelrichter dürfen keine eigenen Gerichtsabteilungen eröffnet werden.
 
 ## § 66
@@ -1104,16 +1109,16 @@ Eine teilweise Dienstfreistellung ist unzulässig.
 Als Aktivbezüge gelten alle Geldleistungen, von denen ein Pensionsbeitrag zu entrichten ist. Im Falle einer künftigen Änderung der Höhe des Pensionsbeitrages des Richters gemäß § 22 GehG ändert sich der Prozentsatz des Deckungsbeitrages im gleichen Ausmaß.
 
 ## § 75e
-<!-- {"label":"§ 75e","id":"NOR40159741","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 75e","id":"NOR40185739","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Familienhospizfreistellung**
 § 75e. (1) Dem Richter ist auf sein Ansuchen die zum Zwecke der Sterbebegleitung eines nahen Angehörigen im Sinne des § 75c Abs. 2 sowie eines Schwiegerkindes oder von Schwiegereltern, Wahl- oder Pflegeeltern oder von Kindern der Person, mit der der Richter in Lebensgemeinschaft lebt für einen bestimmten, drei Monate nicht übersteigenden Zeitraum erforderliche
 - 1. Ermäßigung des regelmäßigen Dienstes bis auf die Hälfte (Herabsetzung der Auslastung) unter anteiliger Kürzung seiner Bezüge oder
 - 2. gänzliche Dienstfreistellung gegen Entfall der Bezüge
-zu gewähren. Auf die Ermäßigung des regelmäßigen Dienstes ist § 76c Abs. 1 bis 3 anzuwenden. Dem Richter ist auf sein Ansuchen eine Verlängerung der Maßnahme zu gewähren, wobei die Gesamtdauer der Maßnahmen pro Anlassfall sechs Monate nicht überschreiten darf.
+zu gewähren. Auf die Ermäßigung des regelmäßigen Dienstes ist § 76c Abs. 1 bis 3 und auf die gänzliche Dienstfreistellung ist § 76c Abs. 1 und 2 sinngemäß anzuwenden. Dem Richter ist auf sein Ansuchen eine Verlängerung der Maßnahme zu gewähren, wobei die Gesamtdauer der Maßnahmen pro Anlassfall sechs Monate nicht überschreiten darf.
 (2) Der Richter hat sowohl den Grund für die Maßnahme und deren Verlängerung als auch das Angehörigenverhältnis glaubhaft zu machen. Auf Verlangen des Dienstgebers ist eine schriftliche Bescheinigung über das Angehörigenverhältnis vorzulegen.
 (3) Die Abs. 1 und 2 sind auch bei der Betreuung von im gemeinsamen Haushalt lebenden schwersterkrankten Kindern (einschließlich Wahl-, Pflege- oder Stiefkindern oder leiblichen Kindern der Person, mit der der Richter in Lebensgemeinschaft lebt) des Richters anzuwenden. Abweichend von Abs. 1 kann die Maßnahme zunächst für einen bestimmten, fünf Monate nicht übersteigenden Zeitraum gewährt werden; bei einer Verlängerung darf die Gesamtdauer der Maßnahme neun Monate nicht überschreiten.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 147/2013)
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 147/2013)
 
 ## § 75f
 <!-- {"label":"§ 75f","id":"NOR40171959","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
@@ -1392,7 +1397,7 @@ hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter
 § 99. Der Richter tritt mit Ablauf des Jahres, in dem er das 65. Lebensjahr vollendet hat, in den Ruhestand.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40159751","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 100","id":"NOR40185743","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Auflösung des Dienstverhältnisses**
 § 100. (1) Das Dienstverhältnis wird aufgelöst durch
@@ -1418,7 +1423,7 @@ Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge bedin
 tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrauen der Allgemeinheit in die sachliche Wahrnehmung ihrer oder seiner vormals dienstlichen Aufgaben zu beeinträchtigen. Für den Fall des Zuwiderhandelns hat die Richterin oder der Richter dem Bund eine Konventionalstrafe in Höhe des Dreifachen des für den letzten Monat des Dienstverhältnisses gebührenden Monatsbezugs zu leisten. Der Anspruch auf Erfüllung oder auf Ersatz eines weiteren Schadens ist ausgeschlossen.
 (7) Abs. 6 ist nicht anzuwenden, wenn
 - 1. dadurch das Fortkommen der Richterin oder des Richters unbillig erschwert wird,
-- 2. der für den letzten Monat des Dienstverhältnisses gebührende Monatsbezug das Siebzehnfache der täglichen Höchstbeitragsgrundlage nach § 45 ASVG nicht übersteigt,
+- 2. der für den letzten Monat des Dienstverhältnisses gebührende Monatsbezug das Zwanzigfache der täglichen Höchstbeitragsgrundlage nach § 45 ASVG nicht übersteigt,
 - 3. der Dienstgeber oder einer seiner Vertreterinnen oder Vertreter durch schuldhaftes Verhalten der Richterin oder dem Richter begründeten Anlass zum Austritt gegeben hat oder
 - 4. der Dienstgeber das provisorische Dienstverhältnis kündigt, sofern keiner der in § 7 Abs. 2 Z 1, 5 oder 6 aufgezählten Gründe vorliegt.
 
@@ -1917,13 +1922,13 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 § 166c. Im Zeitpunkt des In-Kraft-Tretens dieser Bestimmung aufrechte Sonderurlaube, welche nach § 74 für eine drei Monate übersteigende Dauer gewährt wurden, enden spätestens mit Ablauf des 31. August 2002. Danach wirksam werdende, nach § 74 für eine drei Monate übersteigende Dauer gewährte Sonderurlaube enden jedenfalls mit Ablauf der Dauer von drei Monaten.
 
 ## § 166d
-<!-- {"label":"§ 166d","id":"NOR40179158","since":"2015-12-29","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 166d","id":"NOR40185747","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Übergangsbestimmungen zur Novelle BGBl. I Nr. 86/2001**
 **Versetzung in den Ruhestand von vor 1954 geborenen Richterinnen und Richtern mit langer beitragsgedeckter Gesamtdienstzeit**
 § 166d. (1) § 87 ist – auch nach seinem Außerkrafttreten – auf vor dem 1. Jänner 1954 geborene Richterinnen und Richter weiterhin mit der Maßgabe anzuwenden, dass eine Versetzung in den Ruhestand durch Erklärung frühestens mit Ablauf des Monats erfolgen kann, in dem die Richterin oder der Richter ihr oder sein 60. Lebensjahr vollendet, wenn sie oder er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine beitragsgedeckte Gesamtdienstzeit von 40 Jahren aufweist.
 (2) Zur beitragsgedeckten Gesamtdienstzeit im Sinne des Abs. 1 zählen
-- 1. die ruhegenussfähige Bundesdienstzeit, wobei Teilbeschäftigungszeiten immer voll zu zählen sind,
+- 1. die ruhegenussfähige Bundesdienstzeit gemäß § 6 Abs. 2 des Pensionsgesetzes 1965, wobei Teilbeschäftigungszeiten immer voll zu zählen sind,
 - 2. bedingt oder unbedingt angerechnete Ruhegenussvordienstzeiten, für die ein Überweisungsbetrag nach § 308 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, nach § 172 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder nach § 164 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, in Höhe von 7% der Berechnungsgrundlage nach § 308 Abs. 6 ASVG, § 172 Abs. 6 GSVG oder § 164 Abs. 6 BSVG zu leisten war oder ist oder für die die Richterin oder der Richter einen besonderen Pensionsbeitrag geleistet oder noch zu leisten hat,
 - 2a. bei Richterinnen und Richtern, auf die § 1 Abs. 14 Pensionsgesetz 1965 anzuwenden ist: Zeiten, für die ein Überweisungsbetrag nach § 308 ASVG, nach § 172 GSVG oder nach § 164 BSVG in Höhe von 7% der Berechnungsgrundlage nach § 308 Abs. 6 ASVG, § 172 Abs. 6 GSVG oder § 164 Abs. 6 BSVG zu leisten war oder ist, oder für die die Richterin oder der Richter einen besonderen Pensionsbeitrag geleistet oder noch zu leisten hat,
 - 3. Zeiten des Präsenz- oder Zivildienstes bis zum Höchstausmaß von 30 Monaten,
@@ -2016,7 +2021,7 @@ Das in der Tabelle angeführte Mindestalter ist das gesetzliche Pensionsalter de
 § 166g. § 75a Abs. 2 Z 2 lit. e gilt nur für am 1. Jänner 2005 noch nicht beendete und nach dem 31. Dezember 2004 neu angetretene Karenzurlaube.
 
 ## § 166h
-<!-- {"label":"§ 166h","id":"NOR40220267","since":"2016-02-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 166h","id":"NOR40220266","since":"2016-07-31","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Versetzung in den Ruhestand von nach 1953 geborenen Richterinnen und Richtern mit langer beitragsgedeckter Gesamtdienstzeit**
 § 166h. (1) § 87 ist – auch nach seinem Außerkrafttreten – auf nach dem 31. Dezember 1953 geborene Richterinnen und Richter weiterhin mit der Maßgabe anzuwenden, dass eine Versetzung in den Ruhestand durch Erklärung frühestens mit Ablauf des Monats erfolgen kann, in dem die Richterin oder der Richter ihr oder sein 62. Lebensjahr vollendet, wenn sie oder er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine beitragsgedeckte Gesamtdienstzeit von 42 Jahren aufweist.
@@ -2431,10 +2436,10 @@ Ein festes Gehalt gebührt der Leiterin oder dem Leiter der Generalprokuratur im
 - 2. alle übrigen Staatsanwälte 45,1 €.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR40171961","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 194","id":"NOR40185751","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Ernennung eines Richters zum Staatsanwalt**
-§ 194. Wird ein Richter zum Staatsanwalt ernannt, so ändern sich seine Gehaltsstufe und sein nächster Vorrückungstermin nicht, sofern sich nicht aus § 190 Abs. 1 letzter Satz oder Abs. 7 7 anderes ergibt.
+§ 194. Wird ein Richter zum Staatsanwalt ernannt, so ändern sich seine Gehaltsstufe und sein nächster Vorrückungstermin nicht, sofern sich nicht aus § 190 Abs. 1 letzter Satz oder Abs. 7 anderes ergibt.
 
 ## § 195
 <!-- {"label":"§ 195","id":"NOR40093766","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
@@ -2443,13 +2448,13 @@ Ein festes Gehalt gebührt der Leiterin oder dem Leiter der Generalprokuratur im
 § 195. Wird ein Beamter einer anderen Besoldungsgruppe zum Staatsanwalt ernannt, so bestimmen sich seine Gehaltsstufe und sein nächster Vorrückungstermin nach der Zeit, die für seine Vorrückung als Staatsanwalt nach § 190 maßgebend gewesen wäre.
 
 ## § 196
-<!-- {"label":"§ 196","id":"NOR40093767","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 196","id":"NOR40185752","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Staatsanwälte der Gehaltsgruppen I bis III**
 **Überleitung in die Gehaltsgruppen St 1 bis St 3**
 § 196. (1) Ein Staatsanwalt des Dienststandes, der einer der Gehaltsgruppen I bis III angehört, kann durch eine schriftliche Erklärung nach Maßgabe der in § 190 Abs. 2 festgelegten Zuordnung seiner Planstelle seine Überleitung in die Gehaltsgruppen St 1 bis St 3 bewirken. Eine solche Erklärung ist rechtsunwirksam, wenn ihr der Staatsanwalt eine Bedingung beifügt.
 (2) Wird die Erklärung bis zum Ablauf des Jahres 1999 abgegeben, wird die Überleitung mit 1. Jänner 1999 oder mit dem in der Erklärung angegebenen Monatsersten des Jahres 1999 wirksam. Wird die Erklärung erst nach dem Jahr 1999 abgegeben, wird die Überleitung mit dem auf die Abgabe der Erklärung folgenden Monatsersten wirksam.
-(3) Wird ein Staatsanwalt der Gehaltsgruppen I bis III gemäß Abs. 1 in eine der Gehaltsgruppen St 1 bis St 3 übergeleitet, so bestimmen sich seine Gehaltsstufe und sein nächster Vorrückungstermin nach der Zeit, die für seine Vorrückung nach § 190 Abs. 3 maßgebend gewesen wäre. Eine (allfällige) Dienstzulage steht dem übergeleiteten Staatsanwalt nur nach Maßgabe des § 192 und eine (allfällige) Ergänzungszulage nur nach Maßgabe des § 191 zu. Die Aufwandsentschädigung des übergeleiteten Staatsanwaltes bestimmt sich nach § 193.
+(3) Wird ein Staatsanwalt der Gehaltsgruppen I bis III gemäß Abs. 1 in eine der Gehaltsgruppen St 1 bis St 3 übergeleitet, so bestimmen sich seine Gehaltsstufe und sein nächster Vorrückungstermin nach der Zeit, die für seine Vorrückung nach § 190 Abs. 3 maßgebend gewesen wäre. Eine (allfällige) Dienstzulage steht dem übergeleiteten Staatsanwalt nur nach Maßgabe des § 192 zu. Die Aufwandsentschädigung des übergeleiteten Staatsanwaltes bestimmt sich nach § 193.
 (4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
 
 ## § 197
@@ -2678,7 +2683,7 @@ Es beträgt:
 § 211b. Bei Bediensteten, bei denen das Besoldungsdienstalter nach § 12 GehG festgesetzt wird, sind Zeiten der Gerichtspraxis als Zeiten nach § 12 Abs. 3 GehG anrechenbar, soweit sie die Dauer nach § 5 Abs. 2 des Rechtspraktikantengesetzes (RPG), BGBl. Nr. 644/1987, überschreiten.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40180945","since":"2016-06-09","amended_by":"BGBl. I Nr. 39/2016"} -->
+<!-- {"label":"§ 212","id":"NOR40185755","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **7. Teil**
 **Inkrafttreten und Vollziehung**
@@ -2847,6 +2852,11 @@ anzuwenden und
 - 6. § 66 Abs. 12 in der Fassung des Art. 4 Z 1a lit. b des Bundesgesetzes BGBl. I Nr. 164/2015, § 170 Abs. 1 in der Fassung des Art. 4 Z 4 lit. b des Bundesgesetzes BGBl. I Nr. 164/2015, § 190 Abs. 7 in der Fassung des Art. 4 Z 5 lit. b des Bundesgesetzes BGBl. I Nr. 164/2015 und § 200 Abs. 1 in der Fassung des Art. 4 Z 7 lit. b des Bundesgesetzes BGBl. I Nr. 164/2015 mit 1. Jänner 2016,
 - 7. § 166d Abs. 2 Z 2a und § 166h Abs. 2 Z 2a jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015 mit dem der Kundmachung folgenden Tag.
 (66) § 2 Abs. 1 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 39/2016 tritt mit 1. Jänner 2017 in Kraft. Auf Personen, die bis spätestens 31. Dezember 2016 einen Antrag auf Zulassung zur Gerichtspraxis gestellt und zum Zeitpunkt der Antragstellung alle Zulassungsvoraussetzungen nach § 1 Abs. 1 und § 2 des Rechtspraktikantengesetzes, BGBl. Nr. 644/1987, erfüllt haben, ist § 2 Abs. 1 Z 5 – auch im Falle späterer Unterbrechungen der Gerichtspraxis – in der bis zum 31. Dezember 2016 geltenden Fassung weiter anzuwenden.
+(67) In der Fassung des Bundesgesetzes BGBl. I Nr. 64/2016 treten in Kraft:
+- 1. § 206 zweiter Satz mit 18. Jänner 2016,
+- 2. § 68 Z 9, § 75g samt Überschrift, § 76d Abs. 1 Z 1, § 132 Abs. 1, § 139 Abs. 4 und § 207 Abs. 4 mit 1. September 2016,
+- 3. § 87a Abs. 1 und 2, § 99, § 166d Abs. 1 und § 166h Abs. 1 sowie der Entfall der § 166e, § 166i und § 166j samt Überschriften mit 2. September 2017,
+- 4. § 57 Abs. 6, § 59, § 65a Abs. 1 Z 4 und 5, § 75e Abs. 1, § 100 Abs. 7 Z 2, § 166d Abs. 2 Z 1, § 166h Abs. 2 Z 1, § 194 und § 196 Abs. 3 mit dem der Kundmachung folgenden Tag.
 
 ## § 212a
 <!-- {"label":"§ 212a","id":"NOR40168568","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
