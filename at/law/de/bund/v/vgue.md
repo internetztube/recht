@@ -94,14 +94,15 @@ language_status: "official"
 - 2. ppeak = 112 Pa (entspricht: LC,peak = 135 dB).
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40172376","since":"2015-07-01","amended_by":"BGBl. II Nr. 186/2015"} -->
+<!-- {"label":"§ 5","id":"NOR40184875","since":"2016-08-01","amended_by":"BGBl. II Nr. 179/2016"} -->
 
 **Sonstige besondere Untersuchungen gemäß § 51 ASchG**
 § 5. (1) Arbeitgeber/innen müssen dafür sorgen, daß Arbeitnehmer/innen, die eine Tätigkeit ausüben, bei der sie einer der nachstehenden Einwirkungen ausgesetzt sind, sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der Tätigkeit in regelmäßigen Zeitabständen einer ärztlichen Untersuchung unterziehen können:
 - 1. eindeutig krebserzeugende Arbeitsstoffe im Sinne der Verordnung über Grenzwerte für Arbeitsstoffe sowie über krebserzeugende und fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe (Grenzwerteverordnung 2011 – GKV 2011),
 - 2. biologische Arbeitsstoffe der Gruppe 2, 3 oder 4 gemäß § 40 Abs. 5 ASchG
 - 3. Vibrationen, die einen Auslösewert (Hand-Arm-Vibrationen:ahw,8h = 2,5 m/s2 und Ganzkörper-Vibrationen) aw,8h = 0,5 m/s2) überschreiten,
-- 4. inkohärente künstliche optische Strahlung oder kohärente optische Strahlung (LASER), durch die Expositionsgrenzwerte nach § 3 der Verordnung optische Strahlung – VOPST, BGBl. II Nr. 221/2010 überschritten werden.
+- 4. inkohärente künstliche optische Strahlung oder kohärente optische Strahlung (LASER), durch die Expositionsgrenzwerte nach § 3 der Verordnung optische Strahlung – VOPST, BGBl. II Nr. 221/2010 überschritten werden,
+- 5. elektromagnetische Felder, durch die Expositionsgrenzwerte nach § 3 der Verordnung elektromagnetische Felder – VEMF, BGBl. II Nr. 179/2016, überschritten werden, oder wenn der/die Arbeitnehmer/in unerwünschte oder unerwartete gesundheitliche Auswirkungen meldet.
 (2) Im Falle des Abs. 1 Z 1 und 2 gilt § 2 Abs. 2 sinngemäß.
 (3) Arbeitgeber/innen müssen dafür sorgen, daß Arbeitnehmer/innen
 - 1. die regelmäßig Nachtarbeit leisten oder
@@ -139,7 +140,7 @@ sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der T
 (2) Dies gilt nicht für Tätigkeiten unter Einwirkungen gemäß § 2 Abs. 1.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40161236","since":"2014-03-01","amended_by":"BGBl. II Nr. 26/2014"} -->
+<!-- {"label":"§ 8","id":"NOR40184876","since":"2016-08-01","amended_by":"BGBl. II Nr. 179/2016"} -->
 
 **Information der Arbeitnehmer/innen**
 § 8. (1) Arbeitgeber/innen sind verpflichtet, jeden Arbeitnehmer/jede Arbeitnehmerin vor Aufnahme der Beschäftigung mit einer Tätigkeit, für die diese Verordnung Untersuchungen vorsieht, zu informieren,
@@ -147,7 +148,7 @@ sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der T
 - 2. ob es sich um sonstige besondere Untersuchungen handelt, denen sich Arbeitnehmer/innen auf eigenen Wunsch unterziehen können,
 - 3. über die Zeitabstände der Folgeuntersuchungen bzw. der wiederkehrenden Untersuchungen und
 - 4. dass die ermächtigten Ärzte/Ärztinnen sowie die Ärzte/Ärztinnen der Arbeitsinspektion dem Arbeitnehmer/der Arbeitnehmerin die Ergebnisse der Untersuchung auf Verlangen zu erläutern haben.
-(2) Wenn bei einer Untersuchung gemäß § 4 Abs. 3 oder gemäß § 5 Abs. 1 Z 2, 3 und 4 bei einem/einer Arbeitnehmer/in eine die Gesundheit schädigende Auswirkung festgestellt wurde, sind Arbeitgeber/innen, die davon Kenntnis haben, verpflichtet, alle anderen in ähnlicher Weise exponierten Arbeitnehmer/innen verstärkt über die Möglichkeit solcher Untersuchungen zu informieren.
+(2) Wenn bei einer Untersuchung gemäß § 4 Abs. 3 oder gemäß § 5 Abs. 1 Z 2 bis 5 bei einem/einer Arbeitnehmer/in eine die Gesundheit schädigende Auswirkung festgestellt wurde, sind Arbeitgeber/innen, die davon Kenntnis haben, verpflichtet, alle anderen in ähnlicher Weise exponierten Arbeitnehmer/innen verstärkt über die Möglichkeit solcher Untersuchungen zu informieren.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40090967","since":"2008-03-01","amended_by":"BGBl. II Nr. 224/2007"} -->
@@ -186,7 +187,7 @@ Arbeitnehmer/innen dürfen mit Tätigkeiten, die mit gesundheitsgefährlicher L�
 (15) § 5 Abs. 1 Z 4 u. 5, § 8 Abs. 2 und § 11 Abs. 14 in der Fassung der Verordnung BGBl. II Nr. 179/2016, in Anlage 1 die Ergänzung der Tabelle III „Sonstige besondere Untersuchungen (§ 5)“ um elektromagnetische Felder, in Anlage 2 die Ergänzung des Inhaltsverzeichnisses zu Teil IV um „6. Elektromagnetische Felder“ sowie die Ergänzung in Teil IV um die Untersuchungsrichtlinien „6. Einwirkung durch elektromagnetische Felder“ treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40161238","since":"2014-03-01","amended_by":"BGBl. II Nr. 26/2014"} -->
+<!-- {"label":"Anl. 1","id":"NOR40184878","since":"2016-08-01","amended_by":"BGBl. II Nr. 179/2016"} -->
 
 **Anlage 1**
 **Zeitabstände der ärztlichen Untersuchungen**
@@ -231,6 +232,7 @@ Arbeitnehmer/innen dürfen mit Tätigkeiten, die mit gesundheitsgefährlicher L�
 | 3. | Vibrationen (Hand-Arm-Vibrationen oder Ganzkörpervibrationen) | 4 Jahre |
 | 4. | Nachtarbeit | 2 Jahre, für Arbeitnehmer/innen nach Vollendung des 50. Lebensjahres oder nach 10 Jahren als Nachtarbeitnehmer/in 1 Jahr |
 | 5. | Künstliche optische Strahlung | 2 Jahre |
+| 6. | Elektromagnetische Felder | 5 Jahre |
 Die in dieser Anlage enthaltenen Zeitabstände der Folgeuntersuchungen und wiederkehrenden Untersuchungen der Hörfähigkeit dürfen um 10 %, höchstens aber um 30 Tage überschritten werden. § 6 Abs. 3 erster Satz bleibt unberührt.
 ____________________________
 1 Rostschutzarbeiten einschließlich Trennen und Schneiden von rostschutzbeschichteten Teilen.
@@ -238,16 +240,16 @@ ____________________________
 3 Bei zeitlich begrenzten Saisonarbeiten, die kürzer als 1 Jahr dauern.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40174527","since":"2015-09-01","amended_by":"BGBl. II Nr. 230/2015"} -->
+<!-- {"label":"Anl. 2","id":"NOR40184879","since":"2016-08-01","amended_by":"BGBl. II Nr. 179/2016"} -->
 
 **Anlage 2**
-Richtlinien zur Durchführung der ärztlichen Untersuchungen
-Inhaltsverzeichnis
-Teil I: Allgemeine Bestimmungen zur Durchführung von Untersuchungen
+**Richtlinien zur Durchführung der ärztlichen Untersuchungen**
+**Inhaltsverzeichnis**
+**Teil I: Allgemeine Bestimmungen zur Durchführung von Untersuchungen**
 - 1. Grundsätzliche Bestimmungen
 - 2. Spirometrie
 - 3. Ergometrie
-Teil II: Eignungs- und Folgeuntersuchungen (§§ 2, 3, 3a, 3b)
+**Teil II: Eignungs- und Folgeuntersuchungen (§§ 2, 3, 3a, 3b)**
 - 1. Blei, seine Legierungen oder Verbindungen
 - 2. Quecksilber oder seine anorganischen Verbindungen
 - 3. Arsen oder seine Verbindungen
@@ -276,17 +278,18 @@ Teil II: Eignungs- und Folgeuntersuchungen (§§ 2, 3, 3a, 3b)
 - 26. Hitze
 - 27. Herabgesetzte Sauerstoffkonzentration
 - 28. Arbeitnehmer/innen unter 21 Jahren unter Tage im Bergbau
-Teil III: Untersuchungen bei Lärmeinwirkung (§ 4)
+**Teil III: Untersuchungen bei Lärmeinwirkung (§ 4)**
 - 1. Eignungsuntersuchung
 - 2. Wiederkehrende Untersuchung
-Teil IV: Sonstige besondere Untersuchungen (§ 5)
+**Teil IV: Sonstige besondere Untersuchungen (§ 5)**
 - 1. Krebserzeugende Arbeitsstoffe
 - 2. Biologische Arbeitsstoffe der Gruppen 2, 3 oder 4
 - 3. Vibrationen
 - 4. Nachtarbeit
 - 5. Künstliche optische Strahlung
-Teil V: Regressionsgleichungen und standardisierter Fragebogen
-Rohbaumwoll-, Rohhanf- oder Rohflachsstaub
+- 6. Elektromagnetische Felder
+**Teil V: Regressionsgleichungen und standardisierter Fragebogen**
+**Rohbaumwoll-, Rohhanf- oder Rohflachsstaub**
 **Teil I**
 **Allgemeine Bestimmungen zur Durchführung von Untersuchungen (alle Untersuchungen)**
 **1. Grundsätzliche Bestimmungen**
@@ -810,8 +813,7 @@ Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
 ein Jahr;
 bei Eignung mit vorzeitiger Folgeuntersuchung:
 sechs Monate.
-**10. Einwirkung durch QUARZ- oder ASBESTHALTIGEN STAUB**
-**oder HARTMETALLSTAUB**
+**10. Einwirkung durch QUARZ- oder ASBESTHALTIGEN STAUB oder HARTMETALLSTAUB**
 Die Untersuchung wegen Einwirkung durch asbesthaltigen Staub entfällt, wenn keine Meldung nach § 22 GKV zu erfolgen hat.
 Eine Untersuchung auf Einwirkung von Hartmetallstaub ist nicht durchzuführen, wenn die Ermittlung und Beurteilung der Untersuchungspflicht ergibt, dass eine Untersuchung auf Einwirkung von Cobalt aus arbeitsmedizinischer Sicht erforderlich ist.
 **a. Allgemeine Anamnese, Beschwerden:**
@@ -1172,7 +1174,9 @@ Harn:
 Eignung:
 Als Grenzwerte sind anzusehen:
 Blut:
-Leberfunktionsprüfung: SGOT bis 50 U/I für Männer; bis 35 U/I für Frauen;
+Leberfunktionsprüfung:
+SGOT bis 50 U/I für Männer;
+bis 35 U/I für Frauen;
 SGPT bis 50 U/I für Männer;
 bis 35 U/I für Frauen;
 GGT bis 66 U/I für Männer;
@@ -1723,7 +1727,7 @@ Es ist besonders zu achten auf:
 Erkrankungen, die das Tragen von Gehörschutz zeitweilig oder dauernd behindern oder unmöglich machen (z. B. Gehörgangsekzem, Ohrfluss),
 Tinnitus,
 Einwirkung ototoxischer Substanzen (wie z. B. Blei, Cadmium, n-Hexan, Kohlenmonoxid, Kohlenstoffdisulfid, Mangan, Quecksilber, Styrol, Trichlorethylen, Toluol, Xylol, Zyanide).
-b. Arbeitsanamnese:
+**b. Arbeitsanamnese:**
 Die Gesamtzahl der Lärmarbeitsjahre ist zu ermitteln.
 Es ist gezielt zu fragen nach:
 der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
@@ -1977,6 +1981,23 @@ Inspektion beruflich exponierter Hautareale,
 Inspektion des äußeren Auges, zentrale Visusprüfung, Amsler-Test.
 **d. Zeitabstand:**
 Der empfohlene Zeitabstand zwischen den Untersuchungen beträgt zwei Jahre.
+**6. Einwirkung durch elektromagnetische Felder**
+**a. Allgemeine Anamnese, Beschwerden:**
+Es ist besonders zu achten auf:
+Sehstörungen wie Flimmersehen, Lichtblitze (Magnetophosphene),
+wiederholte Kopfschmerzen, Schwindel, Übelkeit, Konzentrationsstörungen,
+das Tragen von aktiven und passiven Implantaten.
+**b. Arbeitsanamnese:**
+Es ist gezielt zu fragen nach:
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+Episoden von elektrischen Überschlägen,
+Erwärmung verschiedener Körperregionen,
+der Verwendung von technischen und persönlichen Schutzmaßnahmen,
+dem Status der Gefahreninformation und der Unterweisung.
+Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung sowie der Schutzmaßnahmen ist durchzuführen. Besonders zu berücksichtigen sind dabei Arbeitnehmer/innen, die ein aktives oder passives Implantat tragen, wie z. B. einen Herzschrittmacher, Cochlea-Implantate, Innenohrprothesen (Gefahr magnetischer Auswirkung), Gelenksimplantate oder Herzklappenprothesen (Gefahr thermischer Auswirkung), und Arbeitnehmer/innen, die ein am Körper getragenes medizinisches Gerät verwenden, wie z. B. eine Insulinpumpe.
+Bei entsprechenden anamnestischen Hinweisen sowie bei möglichen pathologischen Befunden können weiterführende ärztliche Untersuchungen angezeigt sein.
+**c. Zeitabstand:**
+Der empfohlene Zeitabstand zwischen den Untersuchungen beträgt fünf Jahre.
 **Teil V Regressionsgleichungen und standardisierter Fragebogen**
 **Rohbaumwoll-, Rohhanf- oder Rohflachsstaub**
 **1. REGRESSIONSGLEICHUNGEN**
@@ -1986,10 +2007,10 @@ Männer: n = 4.928, 18 – 90 Jahre, 1,44 – 2,00 m
 | r2 | se |
 | FVC | = 11.606 + 8172H – 0.0339 A x H + 1.2869 In(A) | 0.594 | 0.628 |
 | FEV1 | = 8.125 + 6.212H – 0.0300 A x H + 0.9770 In(A) | 0.611 | 0.533 |
-| /Dokumente/Bundesnormen/NOR40174527/hauptdokument.img1is.png | = 1.798 + 2.311 In(H) + 0.0159A – 0,000248A2 | 0.312 | 0.269 |
-| /Dokumente/Bundesnormen/NOR40174527/hauptdokument.img2is.png | = 1.581 + 1.854 In(H) + 0.0213A – 0.000283A2 | 0.193 | 0.300 |
-| /Dokumente/Bundesnormen/NOR40174527/hauptdokument.img3is.png | = 1.490 + 1.290 In(H) + 0.0125A – 0.000218A2 | 0.206 | 0.314 |
-| /Dokumente/Bundesnormen/NOR40174527/hauptdokument.img4is.png | = 1.314 + 0.898In(H) – 0.0083A – 0.000026A2 | 0.396 | 0.231 |
+| /Dokumente/Bundesnormen/NOR40184879/hauptdokument.img1is.png | = 1.798 + 2.311 In(H) + 0.0159A – 0,000248A2 | 0.312 | 0.269 |
+| /Dokumente/Bundesnormen/NOR40184879/hauptdokument.img2is.png | = 1.581 + 1.854 In(H) + 0.0213A – 0.000283A2 | 0.193 | 0.300 |
+| /Dokumente/Bundesnormen/NOR40184879/hauptdokument.img3is.png | = 1.490 + 1.290 In(H) + 0.0125A – 0.000218A2 | 0.206 | 0.314 |
+| /Dokumente/Bundesnormen/NOR40184879/hauptdokument.img4is.png | = 1.314 + 0.898In(H) – 0.0083A – 0.000026A2 | 0.396 | 0.231 |
 | FEV1%FVC | = 101.99 – 1.191H2 – 3.962 In(A) | 0.257 | 5.45 |
 | TLC = (1.134 + 0.0053A)VC | se = 1.36se(VC) |
 **TABELLE 2**
@@ -1998,16 +2019,15 @@ Frauen: n= 6.633, 16 – 90 Jahre, 1,40 – 1,90 m
 | r2 | se |
 | FVC | = 10. 815 + 6.640H – 0.0408 A x H + 1.7293 In(A) | 0.658 | 0.450 |
 | FEV1 | = 6.995 +5.174H – 0.0314A x H + 1.0251 In (A) | 0.711 | 0.384 |
-| /Dokumente/Bundesnormen/NOR40174527/hauptdokument.img5is.png | = 1.832 + 1.838 In(H) + 0.0078A – 0.000172A2 | 0.391 | 0.236 |
-| /Dokumente/Bundesnormen/NOR40174527/hauptdokument.img6is.png | = 1.779 + 1.421 In(H) + 0.0096A – 0.000179A2 | 0.295 | 0.247 |
-| /Dokumente/Bundesnormen/NOR40174527/hauptdokument.img7is.png | = 1.561 + 1.177 In(H) + 0.0045A – 0.000140A2 | 0.304 | 0.268 |
-| /Dokumente/Bundesnormen/NOR40174527/hauptdokument.img8is.png | = 1.372 + 0.938 In(H) – 0.0152A – 0.000036A2 | 0.545 | 0.212 |
+| /Dokumente/Bundesnormen/NOR40184879/hauptdokument.img5is.png | = 1.832 + 1.838 In(H) + 0.0078A – 0.000172A2 | 0.391 | 0.236 |
+| /Dokumente/Bundesnormen/NOR40184879/hauptdokument.img6is.png | = 1.779 + 1.421 In(H) + 0.0096A – 0.000179A2 | 0.295 | 0.247 |
+| /Dokumente/Bundesnormen/NOR40184879/hauptdokument.img7is.png | = 1.561 + 1.177 In(H) + 0.0045A – 0.000140A2 | 0.304 | 0.268 |
+| /Dokumente/Bundesnormen/NOR40184879/hauptdokument.img8is.png | = 1.372 + 0.938 In(H) – 0.0152A – 0.000036A2 | 0.545 | 0.212 |
 | FEV1%FVC | = 118.993 – 3.0320H2 – 6.9053 In(A) | 0.249 | 5.318 |
 | TLC = (1.2413 + 0.0036A)VC | se 136se (VC) |
 | H = Größe [m], A = Alter[J] |
 | r2 = Bestimmtheitsgrad, se= Standardabweichung der Regression |
-**2. Standardisierter FRAGEBOGEN bei Einwirkung durch**
-**ROHBAUMWOLL-, ROHHANF- ODER ROHFLACHSSTAUB**
+**2. Standardisierter FRAGEBOGEN bei Einwirkung durch ROHBAUMWOLL-, ROHHANF- ODER ROHFLACHSSTAUB**
 | Name ................................ | Versicherungsnummer ..................... |
 | Vorname ............................. | Geburtsdatum ............................ |
 | Plz./Wohnort ......................... | Männlich | ◻ |
@@ -2059,7 +2079,7 @@ Husten:
 | Wenn „ja“: |
 | 15. Haben Sie in einem Jahr drei Monate oder länger an Husten und Auswurf gelitten? | ◻ | ◻ |
 Atemnot (Beklemmung)
-| - ohne erkältet (verkühlt) zu sein: |
+| – ohne erkältet (verkühlt) zu sein: |
 | nie | geleg. | öfter | meistens |
 | 16. Haben Sie ein Gefühl der Beklemmung oder Atemnot? | ◻ | ◻ | ◻ | ◻ |
 | Wenn „öfter“ oder „meistens“: |
