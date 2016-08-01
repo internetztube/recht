@@ -13,9 +13,9 @@ language_status: "official"
 # Polizeizeichenschutzverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40149168","since":"2013-04-06"} -->
+<!-- {"label":"§ 1","id":"NOR40185083","since":"2016-08-01","amended_by":"BGBl. II Nr. 190/2016"} -->
 
-§ 1. Diese Verordnung bezeichnet in den Anhängen A1 bis A3, B1 und B2, C, D, E1 bis E4 die grafischen Darstellungen der Sicherheitsbehörden und Polizeikommanden, deren unbefugte Verwendung gemäß § 83b Abs. 1 SPG verboten ist.
+§ 1. Diese Verordnung bezeichnet in den Anhängen A1 bis A3, B1 und B2, C, D, E1 bis E6 die grafischen Darstellungen der Sicherheitsbehörden und Polizeikommanden, deren unbefugte Verwendung gemäß § 83b Abs. 1 SPG verboten ist.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40149169","since":"2013-04-06"} -->
@@ -28,10 +28,10 @@ language_status: "official"
 § 3. Die Anhänge B1 und B2 enthalten die geschützten grafischen Darstellungen des Begriffs „BUNDESMINISTERIUM FÜR INNERES“, wobei das Wort „SEKTION“ als Muster-Spezifikation für alle Sektionen des Bundesministeriums für Inneres steht.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40149171","since":"2013-04-06"} -->
+<!-- {"label":"§ 4","id":"NOR40185084","since":"2016-08-01","amended_by":"BGBl. II Nr. 190/2016"} -->
 
 § 4. Anhang C enthält die geschützten grafischen Darstellungen der folgenden Worte und Wortfolgen:
-- 1. „BUNDESAMT FÜR KORRUPTIONSPRÄVENTION UND KORRUPTIONSBEKÄMPFUNG (.BAK)“,
+- 1. „BUNDESAMT ZUR KORRUPTIONSPRÄVENTION UND KORRUPTIONSBEKÄMPFUNG (.BAK)“,
 - 2. „BUNDESKRIMINALAMT (.BK)“,
 - 3. „BUNDESAMT FÜR VERFASSUNGSSCHUTZ UND TERRORISMUSBEKÄMPFUNG (.BVT)“,
 - 4. „SICHERHEITSAKADEMIE (.SIAK)“,
@@ -43,13 +43,16 @@ language_status: "official"
 § 5. Anhang D enthält die geschützten grafischen Darstellungen des Begriffs „LANDESPOLIZEIDIREKTION“, wobei das Wort „BUNDESLAND“ als Muster-Spezifikation für alle Bundesländer Österreichs steht.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40149173","since":"2013-04-06"} -->
+<!-- {"label":"§ 6","id":"NOR40185085","since":"2016-08-01","amended_by":"BGBl. II Nr. 190/2016"} -->
 
-§ 6. Die Anhänge E1 bis E4 enthalten die geschützten grafischen Darstellungen der folgenden Dienst- und Funktionsabzeichen:
-- 1. Dienstabzeichen „Kriminaldienst“,
-- 2. Funktionsabzeichen „Exekutivdienstabzeichen“,
-- 3. Funktionsabzeichen „Alpinpolizei“, „Ausgleichsmaßnahmen“, „Diensthundeführer“, „Einsatzkommando Cobra“, „Einsatztrainer“, „Entschärfungsdienst“, „Flugpolizei“, „Gefahrstoffkundiges Organ“, „Landesverkehrsabteilung“, „Polizeimusik“, „Sanitätsdienst“, „Polizeiarzt“, „Schiffsführer“, „Strahlenspürer“ sowie
-- 4. folgende Funktionsabzeichen im Bereich „Großer Sicherheits- und Ordnungsdienst“: „Einsatzeinheit Burgenland“, „Einsatzeinheit Kärnten“, „Einsatzeinheit Niederösterreich“, „Einsatzeinheit Oberösterreich“, „Einsatzeinheit Salzburg“, „Einsatzeinheit Steiermark“, „Einsatzeinheit Tirol“, „Einsatzeinheit Vorarlberg“, „Einsatzeinheit Wien“, „WEGA“, „Ordnungsdiensteinheit“ und „Aufarbeitungskontingent“.
+§ 6. Die Anhänge E1 bis E6 enthalten die geschützten grafischen Darstellungen der folgenden Dienst-, Funktions- und Sprachenabzeichen:
+- 1. Dienstabzeichen „Bundespolizei“ und „Bundespolizei Kriminaldienst“;
+- 2. Funktionsabzeichen „Exekutivdienstabzeichen“;
+- 3. Funktionsabzeichen „Alpinpolizei“, „Ausgleichsmaßnahmen“, „Bereitschaftseinheit“, „Diensthundeführer“, „Einsatzkommando Cobra“, „Einsatztrainer“, „Entschärfungsdienst“, „Flugpolizei“, „Gefahrstoffkundiges Organ“, „Landesverkehrsabteilung“, „Polizeiarzt“, „Polizeimusik“, „Sanitätsdienst“, „Schiffsführer“ und „Strahlenspürer“;
+- 4. Funktionsabzeichen „Polizei-Alpinist“, „Polizei-Hochalpinist“, „Polizei-Bergführer“ in Silber, „Polizei-Bergführer“ in Gold, „Polizei-Einsatzpilot“, „Polizei-Flugtechniker“, „Polizei-Fluglehrer“, „Polizei-Schiffsführer“ und „Polizei-Strahlenspürer“;
+- 5. folgende Funktionsabzeichen im Bereich „Großer Sicherheits- und Ordnungsdienst“: „Einsatzeinheit Burgenland“, „Einsatzeinheit Kärnten“, „Einsatzeinheit Niederösterreich“, „Einsatzeinheit Oberösterreich“, „Einsatzeinheit Salzburg“, „Einsatzeinheit Steiermark“, „Einsatzeinheit Tirol“, „Einsatzeinheit Vorarlberg“, „Einsatzeinheit Wien“, „WEGA“, „Ordnungsdiensteinheit“ und „Einsatzkontingent Delphin 500“;
+- 5a. Funktionsabzeichen „Ordnungsdiensteinheit“ und „Aufarbeitungskontingent“;
+- 6. Sprachenabzeichen nach dem Muster des dargestellten Abzeichens, wobei das Wort „Sprachausbildung“ als Muster-Spezifikation für alle Sprachen sowie die grafische Darstellung der Flagge der Europäischen Union als Muster-Spezifikation für alle Nationalflaggen gelten.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40149174","since":"2013-04-06"} -->
@@ -96,9 +99,11 @@ BUNDESMINISTERIUM FÜR INNERES
 (Anm.: Anhang D als PDF dokumentiert)
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40149180","since":"2013-04-06"} -->
+<!-- {"label":"Anl. 5","id":"NOR40185087","since":"2016-08-01","amended_by":"BGBl. II Nr. 190/2016"} -->
 
 **Anhang E**
-LOGO [WORT-BILDMARKE]:
 BUNDESMINISTERIUM FÜR INNERES
-(Anm.: Anhänge E1 bis E4 sind als PDF dokumentiert.)
+Gestaltungsvarianten – Dienstabzeichen
+Gestaltungsvarianten – Funktionsanzeichen
+Gestaltungsvarianten – Sprachenabzeichen
+(Anm.: Anhänge E1 bis E6 als PDF dokumentiert)
