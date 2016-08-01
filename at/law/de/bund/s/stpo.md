@@ -1183,10 +1183,10 @@ Die Bestimmungen der §§ 138 Abs. 5 und 139 gelten für diese Anordnung sinngem
 (2) Soweit dies zur Entscheidung über einen Antrag nach Abs. 1 aus rechtlichen oder tatsächlichen Gründen erforderlich ist, kann das Gericht weitere Ermittlungen durch die Kriminalpolizei anordnen oder von Amts wegen vornehmen. Es kann auch von der Staatsanwaltschaft und der Kriminalpolizei tatsächliche Aufklärungen aus den Akten und die Übermittlung eines Berichts über die Durchführung der bewilligten Maßnahme und der weiteren Ermittlungen verlangen. Nach Verhängung der Untersuchungshaft kann das Gericht anordnen, dass ihm Kopien der im § 52 Abs. 2 Z 2 und 3 angeführten Aktenstücke auch in weiterer Folge übermittelt werden.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40153717","since":"2014-01-01","amended_by":"BGBl. I Nr. 195/2013"} -->
+<!-- {"label":"§ 106","id":"NOR40172789","since":"2016-08-01","amended_by":"BGBl. I Nr. 85/2015"} -->
 
 **Einspruch wegen Rechtsverletzung**
-§ 106. (1) Einspruch an das Gericht steht jeder Person zu, die behauptet, im Ermittlungsverfahren durch Kriminalpolizei oder Staatsanwaltschaft in einem subjektiven Recht verletzt zu sein, weil
+§ 106. (1) Einspruch an das Gericht steht jeder Person zu, die behauptet, im Ermittlungsverfahren durch Staatsanwaltschaft in einem subjektiven Recht verletzt zu sein, weil
 - 1. ihr die Ausübung eines Rechtes nach diesem Gesetz verweigert oder
 - 2. eine Ermittlungs- oder Zwangsmaßnahme unter Verletzung von Bestimmungen dieses Gesetzes angeordnet oder durchgeführt wurde.
 Im Fall des Todes der zum Einspruch berechtigten Person kommt dieses Recht den in § 65 Z 1 lit. b erwähnten Angehörigen zu. Eine Verletzung eines subjektiven Rechts liegt nicht vor, soweit das Gesetz von einer bindenden Regelung des Verhaltens von Staatsanwaltschaft oder Kriminalpolizei absieht und von diesem Ermessen im Sinne des Gesetzes Gebrauch gemacht wurde.
