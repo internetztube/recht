@@ -242,10 +242,10 @@ Diese Daten dürfen auch verarbeitet werden, wenn noch kein Personenbezug besteh
 (4) Wird eine Übereinstimmung von daktyloskopischen Daten festgestellt, richtet sich die Übermittlung von über daktyloskopischen Daten und der zugehörigen Kennung hinausgehenden Daten nach den bestehenden Amts- und Rechtshilferegelungen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40154671","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 25","id":"NOR40185319","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
 
 **Abfragen aus Zulassungsevidenzen**
-§ 25. (1) Der Bundesminister für Inneres hat den Nationalen Kontaktstellen der anderen Mitgliedstaaten zur Abwehr allgemeiner Gefahren und zur Aufklärung und Verfolgung von Straftaten, die nach dem Recht des Staates der ersuchenden Kontaktstelle in die Zuständigkeit der ordentlichen Gerichte oder Staatsanwaltschaft fallen, sowie zur Abwehr von Gefahren für die öffentliche Sicherheit Abfragen aus der Zulassungsevidenz gemäß § 47 Abs. 4 KFG im Datenfernverkehr zu ermöglichen.
+§ 25. (1) Der Bundesminister für Inneres hat den Nationalen Kontaktstellen der anderen Mitgliedstaaten zur Abwehr allgemeiner Gefahren und zur Aufklärung und Verfolgung von Straftaten, die nach dem Recht des Staates der ersuchenden Kontaktstelle in die Zuständigkeit der ordentlichen Gerichte oder Staatsanwaltschaft fallen, sowie zur Abwehr von Gefahren für die öffentliche Sicherheit Abfragen aus der Zulassungsevidenz gemäß § 47 Abs. 4 Kraftfahrgesetz 1967 – KFG 1967, BGBl. Nr. 267/1967, im Datenfernverkehr zu ermöglichen.
 (2) Abfragen gemäß Abs. 1 sind nur zulässig, wenn entweder eine vollständige Fahrgestellnummer oder ein vollständiges Kennzeichen als Abfragekriterium verwendet wird. Die auf Grund einer solchen Abfrage erteilte Auskunft hat sich auf den Zulassungsbesitzer und die Angaben zum Kraftfahrzeug zu beschränken.
 (3) Die Sicherheitsbehörden sind zur Abwehr allgemeiner Gefahren und zur Aufklärung und Verfolgung von gerichtlich strafbaren Handlungen ermächtigt, im Wege des Bundesministers für Inneres Abfragen aus Fahrzeugregistern der anderen Mitgliedstaaten durchzuführen, wenn als Abfragekriterium ein vollständiges Kennzeichen oder eine vollständige Fahrgestellnummer verwendet wird.
 
@@ -325,7 +325,7 @@ zu verwenden.
 (2) Liegen Anhaltspunkte vor, wonach im VIS verarbeitete Daten unrichtig oder unrechtmäßig gespeichert sein könnten, so ist jene Stelle davon in Kenntnis zu setzen, die die Daten in das VIS eingegeben hat.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40154673","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 33","id":"NOR40185320","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
 
 **5. Teil**
 **Schengener Informationssystem**
@@ -349,7 +349,7 @@ zu verwenden.
 (3) Fingerabdrücke und Lichtbilder dürfen nur zur Überprüfung der Identität nach einer alphanumerischen Abfrage verwendet werden. Darüber hinaus dürfen Fingerabdrücke, soweit die technischen und unionsrechtlichen Voraussetzungen dafür bestehen, auch als Auswahlkriterium für eine Abfrage verwendet werden.
 (4) Ausschreibungen müssen jedenfalls die Angaben zu Abs. 2 Z 1, 4 und 12 und zutreffendenfalls Z 11 enthalten. Darüber hinaus sind alle in Abs. 2 genannten Datenarten anzuführen, soweit sie vorhanden sind.
 (5) Ausschreibungen im Schengener Informationssystem dürfen nur vorgenommen werden, wenn dies im Hinblick auf die Maßnahme unbedingt geboten erscheint (§ 29 SPG).
-(6) Von den Sicherheitsbehörden abgesehen und unbeschadet der für die Abgabenbehörden im Bereich des Bundesministeriums für Finanzen nach sonstigen Rechtsvorschriften eingeräumten Abfrageberechtigungen darf eine Abfrageberechtigung im Wege des Datenfernverkehrs nur dem Bundesminister für Justiz sowie den ordentlichen Gerichten und Staatsanwaltschaften für Zwecke eines Strafverfahrens eingeräumt werden, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist.
+(6) Abgesehen von den Sicherheitsbehörden und dem Bundesamt für Fremdenwesen und Asyl sowie unbeschadet der für die Abgabenbehörden im Bereich des Bundesministeriums für Finanzen nach sonstigen Rechtsvorschriften eingeräumten Abfrageberechtigungen darf eine Abfrageberechtigung im Wege des Datenfernverkehrs nur dem Bundesminister für Justiz sowie den ordentlichen Gerichten und Staatsanwaltschaften für Zwecke eines Strafverfahrens eingeräumt werden, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist.
 (7) Daten, die gemäß Abs. 1 verarbeitet werden, dürfen von Sicherheitsbehörden nicht an Behörden von Drittstaaten oder internationalen Organisationen weitergegeben werden.
 (8) Über die in Abs. 2 genannten Datenarten hinaus dürfen keine personenbezogenen Daten verarbeitet werden, welche die rassische Herkunft, politische Anschauungen oder religiöse oder andere Überzeugungen erkennen lassen oder die Gesundheit oder das Sexualleben betreffen.
 
@@ -405,12 +405,12 @@ zu verwenden.
 (2) Wird der Wohnsitz oder der Aufenthalt einer nach Abs. 1 ausgeschriebenen Person festgestellt, ist der ausschreibende Mitgliedstaat zu informieren und ihm der Wohnsitz oder der Aufenthalt bekanntzugeben.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40148921","since":"2013-04-09","amended_by":"BGBl. I Nr. 65/2013"} -->
+<!-- {"label":"§ 39","id":"NOR40185321","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
 
 **Ausschreibung von Personen und Sachen zum Zwecke der verdeckten Kontrolle**
 § 39. (1) Der Bundesminister für Inneres ist ermächtigt, zur Aufklärung und Verfolgung gerichtlich strafbarer Handlungen sowie zur Abwehr gefährlicher Angriffe Personen für Zwecke einer verdeckten Kontrolle im Schengener Informationssystem auszuschreiben, wenn
-- 1. auf Grund bestimmter Tatsachen anzunehmen ist, dass eine Person eine im Anhang 1 zum EU-JZG genannte Straftat plant oder begeht, oder
-- 2. die Gesamtbeurteilung einer Person, insbesondere aufgrund der bisher von ihr begangenen Straftaten, erwarten lässt, dass sie künftig eine im Anhang 1 Teil A zum EU-JZG angeführte Straftat begehen wird.
+- 1. auf Grund bestimmter Tatsachen anzunehmen ist, dass eine Person eine mit beträchtlicher Strafe bedrohte Handlung nach dem Anhang I Teil A zum EU-JZG plant oder begeht, oder
+- 2. die Gesamtbeurteilung einer Person, insbesondere aufgrund der bisher von ihr begangenen Straftaten, erwarten lässt, dass sie künftig eine mit beträchtlicher Strafe bedrohte Handlung nach dem Anhang I Teil A zum EU-JZG begehen wird.
 (2) Ausschreibungen von Land-, Wasser- und Luftfahrzeugen und Containern für verdeckte Kontrollen im Schengener Informationssystem sind zulässig, wenn Anhaltspunkte dafür vorliegen, dass eine Verbindung zu den in Abs. 1 Z 1 und 2 angeführten Fällen besteht.
 (3) Bei Vorliegen einer Ausschreibung nach Abs. 1 sind die Sicherheitsbehörden ermächtigt, folgende Informationen verdeckt zu ermitteln und der ausschreibenden Stelle gesondert zu übermitteln:
 - 1. Daten zu den Insassen und Begleitpersonen des Land-, Wasser- oder Luftfahrzeuges, bei denen begründeterweise davon ausgegangen werden kann, dass sie mit den ausgeschriebenen Personen in Verbindung stehen;
@@ -423,10 +423,10 @@ zu verwenden.
 (4) Soweit im Schengener Informationssystem Ausschreibungen für gezielte Kontrollen aufscheinen, sind diese als Ausschreibungen zu verdeckten Kontrollen zu behandeln.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40148922","since":"2013-04-09","amended_by":"BGBl. I Nr. 65/2013"} -->
+<!-- {"label":"§ 40","id":"NOR40185322","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
 
 **Ausschreibung von Sachen zur Sicherstellung oder Beweissicherung**
-§ 40. (1) Der Bundesminister für Inneres ist ermächtigt, Sachen im Schengener Informationssystem zur Fahndung auszuschreiben, wenn sie entweder zur Sicherstellung nach dem Sicherheitspolizeigesetz oder zur Sicherstellung oder Beweissicherung in Strafverfahren gesucht werden.
+§ 40. (1) Der Bundesminister für Inneres ist ermächtigt, Sachen im Schengener Informationssystem zur Fahndung auszuschreiben, wenn sie entweder zur Sicherstellung oder zur Beweissicherung in Strafverfahren gesucht werden.
 (2) Folgende Sachen können gemäß Abs. 1 ausgeschrieben werden:
 - 1. Kraftfahrzeuge mit einem Hubraum von mehr als 50 ccm, Wasserfahrzeuge und Luftfahrzeuge;
 - 2. Anhänger mit einem Leergewicht von mehr als 750 kg, Wohnwagen, industrielle Ausrüstungen, Außenbordmotoren und Container;
@@ -436,7 +436,8 @@ zu verwenden.
 - 6. gestohlene, unterschlagene, sonst abhanden gekommene oder für ungültig erklärte Kfz-Zulassungsbescheinigungen und Kfz-Kennzeichen;
 - 7. Banknoten (Registriergeld);
 - 8. gestohlene, unterschlagene, sonst abhanden gekommene oder für ungültig erklärte Wertpapiere und Zahlungsmittel wie Schecks, Kreditkarten, Obligationen, Aktien und Anteilspapiere.
-(3) Ergibt eine Abfrage, dass eine Sachenfahndungsausschreibung von Sicherheitsbehörden eines anderen Mitgliedstaates vorliegt, so ist der ausschreibende Mitgliedstaat darüber zu informieren und es sind ihm die näheren Umstände bekannt zu geben. Hierfür ist auch die Übermittlung personenbezogener Daten nach § 33 Abs. 2 Z 1 zulässig. Liegt keine Sicherstellungsanordnung vor, so können die Sicherheitsbehörden von sich aus eine Sicherstellung für Zwecke des Strafverfahrens unter den Voraussetzungen des § 110 Abs. 3 StPO durchführen. Die weitere Vorgangsweise richtet sich diesfalls nach den Bestimmungen über die Sicherstellung oder die Beschlagnahme von Sachen im Strafverfahren.
+(3) Ergibt eine Abfrage, dass eine Sachenfahndungsausschreibung von Sicherheitsbehörden eines anderen Mitgliedstaates vorliegt, so ist der ausschreibende Mitgliedstaat darüber zu informieren und es sind ihm die näheren Umstände bekannt zu geben. Hierfür ist auch die Übermittlung personenbezogener Daten nach § 33 Abs. 2 Z 1 zulässig. Liegt keine Sicherstellungsanordnung vor, so können die Sicherheitsbehörden von sich aus eine Sicherstellung für Zwecke des Strafverfahrens unter den Voraussetzungen des § 110 Abs. 3 StPO durchführen. Die weitere Vorgangsweise richtet sich diesfalls nach den Bestimmungen über die Sicherstellung oder die Beschlagnahme von Sachen im Strafverfahren. Für ungültig erklärte ausgefüllte ausländische Identitätsdokumente sind dem Betroffenen abzunehmen und der zuständigen Vertretungsbehörde zu übergeben.
+(4) Der Bundesminister für Inneres ist ermächtigt, Daten zu Sachen gemäß Abs. 2 Z 1, 2 und 6 mit Daten zugelassener Kraftfahrzeuge und Anhänger (§§ 37 ff KFG 1967), die in der zentralen Zulassungsevidenz gemäß § 47 Abs. 4 KFG 1967 verarbeitet werden, zu vergleichen.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40148923","since":"2013-04-09"} -->
