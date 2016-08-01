@@ -82,7 +82,7 @@ language_status: "official"
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 567/1985)
 
 ## Art. 2 § 6
-<!-- {"label":"Art. 2 § 6","id":"NOR40124733","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"Art. 2 § 6","id":"NOR40185382","since":"2016-08-01","amended_by":"BGBl. I Nr. 62/2016"} -->
 
 **Angemessene Vorkehrungen und Förderungsmaßnahmen**
 § 6. (1) Dienstgeber haben bei der Beschäftigung von begünstigten Behinderten auf deren Gesundheitszustand jede nach Beschaffenheit der Betriebsgattung und nach Art der Betriebsstätte und der Arbeitsbedingungen mögliche Rücksicht zu nehmen. Das Bundesamt für Soziales und Behindertenwesen hat einvernehmlich mit den Dienststellen des Arbeitsmarktservice und mit den übrigen Rehabilitationsträgern dahingehend zu wirken und zu beraten, daß die Behinderten in ihrer sozialen Stellung nicht absinken, entsprechend ihren Fähigkeiten und Kenntnissen eingesetzt und durch Leistungen der Rehabilitationsträger und Maßnahmen der Dienstgeber soweit gefördert werden, daß sie sich im Wettbewerb mit Nichtbehinderten zu behaupten vermögen.
@@ -91,7 +91,7 @@ language_status: "official"
 - a) zu den Kosten der durch die Behinderung bedingten technischen Arbeitshilfen;
 - b) zur Schaffung von Arbeits- und Ausbildungsplätzen, die sich für begünstigte Behinderte besonders eignen;
 - c) zu den Lohn- und Ausbildungskosten für begünstigte Behinderte (§ 2 Abs. 1 und 3), mit denen ein Dienstverhältnis neu begründet wird (Einstellungsbeihilfen), oder die infolge ihrer Behinderung entweder die volle Leistungsfähigkeit nicht zu erreichen vermögen, oder deren Arbeits- oder Ausbildungsplatz ohne die Gewährung von Leistungen aus dem Ausgleichstaxfonds gefährdet wäre;
-- d) zu den Kosten begleitender Hilfen im Arbeitsleben, insbesondere Arbeitsassistenz, Berufsausbildungsassistenz (§ 8b des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969), Job Coaching und Clearing sowie anderer Unterstützungsstrukturen, insbesondere Persönliche Assistenz am Arbeitsplatz und Beratungsleistungen für Unternehmen;
+- d) zu den Kosten von Maßnahmen beruflicher Assistenz, insbesondere Jugendcoaching, Produktionsschulen, Berufsausbildungsassistenz (§ 8b des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969), Arbeitsassistenz und Job Coaching sowie anderer Assistenzmaßnahmen, insbesondere Persönliche Assistenz am Arbeitsplatz und Beratungsleistungen für Unternehmen;
 - e) für die Ein-, Um- oder Nachschulung, zur beruflichen Weiterbildung sowie zur Arbeitserprobung;
 - f) zu den sonstigen Kosten, die nachweislich mit dem Antritt oder der Ausübung einer Beschäftigung verbunden sind;
 - g) zur Gründung einer den Lebensunterhalt sichernden selbständigen Erwerbstätigkeit sowie zur pauschalen Abgeltung eines im laufenden Betrieb entstehenden behinderungsbedingten Mehraufwandes des behinderten Unternehmers.
