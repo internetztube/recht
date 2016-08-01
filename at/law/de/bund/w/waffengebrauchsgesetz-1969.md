@@ -20,9 +20,9 @@ language_status: "official"
 § 1. Dieses Bundesgesetz regelt den Waffengebrauch im Rahmen der polizeilichen Zwangsbefugnisse.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40060670","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 2","id":"NOR40185317","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
 
-§ 2. Organe der Bundespolizei und der Gemeindewachkörper dürfen in Ausübung des Dienstes nach Maßgabe der Bestimmungen dieses Bundesgesetzes von Dienstwaffen Gebrauch machen:
+§ 2. Angehörige des Wachkörpers Bundespolizei und der Gemeindewachkörper sowie Angehörige des rechtskundigen Dienstes und sonstige Angehörige der Landespolizeidirektionen und des Bundesministeriums für Inneres, die zur Ausübung unmittelbarer Befehls- und Zwangsgewalt ermächtigt sind, dürfen in Ausübung des Dienstes nach Maßgabe der Bestimmungen dieses Bundesgesetzes von Dienstwaffen Gebrauch machen:
 - 1. im Falle gerechter Notwehr;
 - 2. zur Überwindung eines auf die Vereitlung einer rechtmäßigen Amtshandlung gerichteten Widerstandes;
 - 3. zur Erzwingung einer rechtmäßigen Festnahme;
