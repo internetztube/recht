@@ -1,0 +1,220 @@
+---
+title: "Ausbildungspflichtgesetz"
+short: "APflG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 62/2016"
+source_id: "20009604"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Ausbildungspflichtgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40185550","since":"2016-08-01"} -->
+
+**Inhalt**
+§ 1. (1) Dieses Bundesgesetz regelt die Verpflichtung zu einer Bildung oder Ausbildung für Jugendliche, welche die allgemeine Schulpflicht erfüllt haben (Ausbildungspflicht).
+(2) Schulen im Sinne dieses Bundesgesetzes sind Schulen im Sinne der Artikel 14 und 14a B-VG. Berufliche Ausbildungen im Sinne dieses Bundesgesetzes sind betriebliche und überbetriebliche Ausbildungen nach dem Berufsausbildungsgesetz (BAG), BGBl. Nr. 142/1969, nach dem Land- und forstwirtschaftlichen Berufsausbildungsgesetz (LFBAG), BGBl. Nr. 298/1990, oder Ausbildungen nach gesundheitsrechtlichen Vorschriften.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40185551","since":"2016-08-01"} -->
+
+**Zweck**
+§ 2. (1) Zweck dieses Bundesgesetzes ist, den Jugendlichen durch eine Bildung oder Ausbildung eine Qualifikation zu ermöglichen, welche die Chancen auf eine nachhaltige und umfassende Teilhabe am wirtschaftlichen und gesellschaftlichen Leben erhöht und den zunehmenden Qualifizierungsanforderungen der Wirtschaft entspricht. Dies soll durch verstärkte Präventionsmaßnahmen zur Verhinderung von Schul- und Ausbildungsabbruch in den Bereichen der Bildungspolitik, Wirtschaftspolitik, Arbeitsmarktpolitik, Jugendpolitik und durch den sukzessiven Aufbau eines lückenlosen Ausbildungsangebotes erreicht werden.
+(2) Durch abgestimmte Maßnahmen in den in Abs. 1 angeführten Politikbereichen sind die Jugendlichen bestmöglich zu unterstützen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40185552","since":"2016-08-01"} -->
+
+**Geltungsbereich**
+§ 3. Die Ausbildungspflicht betrifft Jugendliche bis zur Vollendung des 18. Lebensjahres, die die allgemeine Schulpflicht erfüllt haben und sich nicht nur vorübergehend in Österreich aufhalten.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40185554","since":"2016-08-01"} -->
+
+**Arbeitsverhältnisse**
+§ 5. (1) Außerhalb ausbildungsfreier Zeiträume nach § 4 Abs. 4 erfüllen Jugendliche, die keine Schule besuchen, die Ausbildungspflicht mit einem Arbeitsverhältnis nur dann, wenn die im Rahmen dieses Arbeitsverhältnisses ausgeübte Beschäftigung von einem aktuellen Perspektiven- oder Betreuungsplan umfasst ist.
+(2) Für Jugendliche, die sich in einer Beschäftigung befinden, ist vom SMS zu prüfen, ob die Beschäftigung die Ausbildungspflicht verletzt. Diese Prüfung hat ausgehend von den Anmeldungen nach § 33 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, anhand der vom Hauptverband der österreichischen Sozialversicherungsträger elektronisch bereitgestellten Daten zu erfolgen. Jugendliche, deren Beschäftigung dieser Prüfung zufolge nicht von einem aktuellen Perspektiven- oder Betreuungsplan umfasst ist, sowie deren Eltern oder sonstige Erziehungsberechtigte sind zu einem Beratungsgespräch einzuladen, um einen aktuellen Perspektiven- oder Betreuungsplan zu erstellen. Leistet der oder die Jugendliche der Einladung keine Folge, hat die Einladung schriftlich mit dem Hinweis zu erfolgen, dass die Teilnahme am Beratungsgespräch verpflichtend ist und bei Unvereinbarkeit der Beschäftigung mit einem bestehenden Perspektiven- oder Betreuungsplan sowie bei Fehlen eines derartigen Betreuungsplans die Ausbildungspflicht verletzt wird. Die Einladung samt Hinweis ist auch dem Arbeitgeber oder der Arbeitgeberin des oder der Jugendlichen zur Information zu übermitteln.
+(3) Eine Verletzung der Ausbildungspflicht liegt vor, wenn
+- 1. der oder die Jugendliche trotz wiederholter Einladung zu einem Beratungsgespräch zur Erstellung eines aktuellen Perspektiven- oder Betreuungsplans nicht erschienen ist oder
+- 2. die Beschäftigung des oder der Jugendlichen im Rahmen des Arbeitsverhältnisses keine Beschäftigung darstellt, die mit dem für den Jugendlichen oder die Jugendliche erstellten aktuellen Perspektiven- oder Betreuungsplan vereinbar ist.
+(4) Das SMS hat das Vorliegen der Voraussetzungen nach Abs. 3 Z 1 oder Z 2 dem oder der Jugendlichen, dessen oder deren Eltern oder sonstigen Erziehungsberechtigten sowie dessen oder deren Arbeitgeber oder Arbeitgeberin schriftlich mitzuteilen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40185555","since":"2016-08-01"} -->
+
+**Auswirkungen der Verletzung der Ausbildungspflicht auf den Arbeitsvertrag**
+§ 6. Jugendliche, deren Beschäftigung gemäß § 5 Abs. 3 Z 2 die Ausbildungspflicht verletzt, haben das Recht, das Arbeitsverhältnis vorzeitig ohne Einhaltung gesetzlicher oder kollektivvertraglicher Kündigungsfristen und –termine zu beenden. Die übrigen Ansprüche aus dem Arbeitsvertrag bleiben unberührt.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40185556","since":"2016-08-01"} -->
+
+**Ruhen der Ausbildungspflicht**
+§ 7. Die Ausbildungspflicht ruht insbesondere für Zeiträume, in denen Jugendliche
+- 1. Kinderbetreuungsgeld beziehen;
+- 2. an einem Freiwilligen Sozialjahr, einem Freiwilligen Umweltjahr, einem Gedenk-, Friedens- und Sozialdienst im Ausland oder einem Freiwilligen Integrationsjahr nach den Abschnitten 2, 3, 4 und 4a des Freiwilligengesetzes, BGBl. I Nr. 17/2012, teilnehmen;
+- 3. an einem Europäischen Freiwilligendienst nach der Verordnung (EU) Nr. 1288/2013 zur Einrichtung von „Erasmus+“, ABl. Nr. L 347 vom 20.12.2013 S. 50, teilnehmen;
+- 4. einen Präsenz-, Ausbildungs- oder Zivildienst leisten oder
+- 5. aus berücksichtigungswürdigen Gründen keine dem § 4 entsprechende Ausbildung absolvieren können.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40185557","since":"2016-08-01"} -->
+
+**Zuständigkeit**
+§ 8. (1) Das SMS hat die erforderlichen institutionellen Maßnahmen zur Umsetzung der Ausbildungspflicht zu setzen sowie die Bürogeschäfte für die Steuerungsgruppe und den Beirat zu führen.
+(2) Das SMS kann sich bei der (nicht hoheitlichen) Aufgabenerfüllung Dritter (Dienstleister) bedienen.
+(3) Das SMS hat auf seiner Homepage im Internet eine Liste jener Bildungs- und Ausbildungsmaßnahmen gemäß § 11 Abs. 6 Z 2 kundzumachen, deren Absolvierung oder erfolgreicher Abschluss die bestehende Ausbildungspflicht erfüllen.
+(4) Auf Antrag der Erziehungsberechtigten hat das SMS mit Bescheid festzustellen, ob eine Maßnahme oder eine Beschäftigung im Einzelfall die Ausbildungspflicht gemäß § 4 Abs. 2 erfüllt. Dabei ist insbesondere darauf Bedacht zu nehmen, ob die Maßnahme oder Beschäftigung die arbeitsmarktbezogenen Chancen der Jugendlichen verbessern kann.
+(5) Das SMS hat Hinweisen auf Verletzungen der Ausbildungspflicht nachzugehen, eine eingehende Überprüfung zu veranlassen und wenn diese ergibt, dass eine den Erziehungsberechtigten vorwerfbare Verletzung der Ausbildungspflicht vorliegt, eine Anzeige an die zuständige Bezirksverwaltungsbehörde zu erstatten.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40185558","since":"2016-08-01"} -->
+
+**Koordinierungsstellen**
+§ 9. Das SMS kann für das Bundesgebiet und für jedes Bundesland jeweils eine Koordinierungsstelle einrichten und hat deren Bestehen, Aufgaben und Kontaktdaten den betroffenen Jugendlichen, Erziehungsberechtigten, Schulen, Erwachsenenbildungseinrichtungen, Lehrlingsstellen, Lehr- und Ausbildungsbetrieben und anderen relevanten Institutionen in geeigneter Weise zur Kenntnis zu bringen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40185559","since":"2016-08-01"} -->
+
+**Steuerungsgruppe und Beirat**
+§ 10. (1) Zur Weiterentwicklung und Qualitätssicherung der Ausbildungspflicht werden eine Steuerungsgruppe und ein Beirat eingerichtet.
+(2) Die Steuerungsgruppe beim Bundesministerium für Arbeit, Soziales und Konsumentenschutz besteht aus je einem Mitglied der folgenden Bundesministerien:
+- 1. Bundesministerium für Arbeit, Soziales und Konsumentenschutz,
+- 2. Bundesministerium für Wissenschaft, Forschung und Wirtschaft,
+- 3. Bundesministerium für Bildung und Frauen,
+- 4. Bundesministerium für Familien und Jugend,
+- 5. Bundesministerium für Gesundheit,
+- 6. Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft.
+(3) Der Beirat beim SMS besteht aus je einem Mitglied der folgenden Institutionen:
+- 1. Sozialministeriumservice,
+- 2. Bundesarbeitskammer,
+- 3. Wirtschaftskammer Österreich,
+- 4. Österreichischer Gewerkschaftsbund,
+- 5. Landwirtschaftskammer Österreich,
+- 6. Österreichischer Landarbeiterkammertag,
+- 7. Vereinigung der österreichischen Industrie,
+- 8. Verbindungsstelle der Bundesländer,
+- 9. Städte- und Gemeindebund,
+- 10. Arbeitsmarktservice,
+- 11. Bundesjugendvertretung,
+- 12. Österreichische Arbeitsgemeinschaft für Rehabilitation.
+(4) Die in den Abs. 2 und 3 genannten Institutionen sind berechtigt, je ein Mitglied und für jedes Mitglied ein stellvertretendes Mitglied zu entsenden.
+(5) Die Mitglieder und stellvertretenden Mitglieder der Steuerungsgruppe sowie des Beirates haben ihr Amt gewissenhaft und unparteiisch auszuüben. Die (stellvertretende) Mitgliedschaft begründet keine gesonderten Entgeltansprüche.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40185560","since":"2016-08-01"} -->
+
+**Organisation und Aufgaben von Steuerungsgruppe und Beirat**
+§ 11. (1) Den Vorsitz in der Steuerungsgruppe führt der Vertreter (die Vertreterin) des Bundesministeriums für Arbeit, Soziales und Konsumentenschutz.
+(2) Die Funktionsdauer der Steuerungsgruppe beträgt jeweils vier Jahre. Nach Ablauf der Funktionsdauer hat die alte Steuerungsgruppe die Geschäfte so lange weiterzuführen, bis die neue Steuerungsgruppe zusammentritt. Die Zeit der Weiterführung der Geschäfte durch die alte Steuerungsgruppe wird auf die vierjährige Funktionsdauer der neuen Steuerungsgruppe angerechnet.
+(3) Die Mitglieder und stellvertretenden Mitglieder der Steuerungsgruppe können ihren Verzicht auf die Mitgliedschaft in der Steuerungsgruppe erklären. Weiters kann der Bundesminister für Arbeit, Soziales und Konsumentenschutz auf Antrag der entsendenden Institution oder bei grober Pflichtverletzung ein Mitglied (stellvertretendes Mitglied) der Steuerungsgruppe vor Ablauf der Funktionsdauer abberufen. Bei Ausscheiden eines Mitglieds (stellvertretenden Mitglieds) haben die entsendenden Institutionen das Recht, für die verbleibende Zeit der vierjährigen Funktionsdauer ein anderes Mitglied (Ersatzmitglied) zu entsenden.
+(4) Die Steuerungsgruppe ist bei Anwesenheit von mehr als der Hälfte der stimmberechtigten Mitglieder beschlussfähig. Beschlüsse der Steuerungsgruppe bedürfen der Einstimmigkeit. Die Geschäftsordnung wird von der Steuerungsgruppe beschlossen und bedarf der Genehmigung des Bundesministers für Arbeit, Soziales und Konsumentenschutz.
+(5) Die Steuerungsgruppe kann zur Erfüllung ihrer Aufgaben fachlich geeignete Personen anhören oder beiziehen.
+(6) Die Steuerungsgruppe hat folgende Aufgaben:
+- 1. Erstellung und Beschluss einer Geschäftsordnung.
+- 2. Vorschlag einer Liste von Bildungs- und Ausbildungsmaßnahmen (Arten von Ausbildungen), deren Absolvierung die Ausbildungspflicht erfüllt. Die Liste ist zumindest halbjährlich auf erforderliche Änderungen zu überprüfen und bei Änderungen dem Bundesminister für Arbeit, Soziales und Konsumentenschutz zur Genehmigung vorzulegen.
+- 3. Berichterstattung an den Bundesminister für Arbeit, Soziales und Konsumentenschutz über die Umsetzung der Ausbildungspflicht, die Tätigkeit der Koordinierungsstellen, vorhandene Problemlagen und Folgewirkungen der Ausbildungspflicht. Der Bericht ist zumindest einmal jährlich vorzulegen.
+- 4. Laufende Beobachtung der Umsetzung und Wirkung sowie darauf basierend Abstimmung und gegebenenfalls Entwicklung von Programmen, Projekten und Maßnahmen innerhalb der einzelnen Ressorts sowie ressortübergreifend im Sinne akkordierten Vorgehens zur Verfolgung der Zielsetzungen gemäß § 2.
+(7) Das SMS hat der Steuerungsgruppe auf deren Verlangen vorhandene Informationen und Unterlagen, die zur Erfüllung ihrer Aufgaben erforderlich sind, zur Verfügung zu stellen.
+(8) Der Beirat hat beratende Funktion. Er ist vor wesentlichen Entscheidungen (insbesondere gemäß Abs. 6 Z 2 und 3 sowie § 4 Abs. 3) anzuhören. Berichte (Evaluierungen, Controlling) über die Tätigkeit der Koordinierungsstellen sind dem Beirat zur Kenntnis zu bringen. Der Beirat kann auf Vorschlag des SMS eine Geschäftsordnung beschließen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40185561","since":"2016-08-01"} -->
+
+**Aufgaben der Koordinierungsstellen**
+§ 12. (1) Aufgabe jeder Koordinierungsstelle ist insbesondere die Koordinierung der Unterstützung von Jugendlichen bei der Berufsfindung und bei der Aufnahme in Ausbildungsmaßnahmen, um längere ausbildungsfreie Zeiträume, insbesondere nach Ausbildungsabbrüchen, zu vermeiden.
+(2) Die Koordinierungsstellen haben dafür zu sorgen, dass Jugendliche, die ihre Schulpflicht erfüllt haben und keine Schule oder berufliche Ausbildung besuchen, sowie deren Eltern oder sonstige Erziehungsberechtigte zielgerichtet beraten und betreut werden. Sie haben sich dabei vorhandener fachlich geeigneter Unterstützungsstrukturen von bestehenden Beratungs- und Betreuungseinrichtungen zu bedienen.
+(3) Die Koordinierungsstellen haben insbesondere mit den Erziehungsberechtigten, Trägern der Kinder- und Jugendhilfe, Jugendeinrichtungen, Schulen, Erwachsenenbildungseinrichtungen, Lehrlingsstellen, Lehr- und Ausbildungsbetrieben und sonstigen Trägern von Ausbildungsmaßnahmen sowie dem AMS und dem SMS zusammenzuarbeiten.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40185563","since":"2016-08-01"} -->
+
+**Verfahren bei Nichterfüllung der Ausbildungspflicht**
+§ 14. (1) Die Jugendlichen und die Erziehungsberechtigten sind über ihre Verantwortung zur Erfüllung der Ausbildungspflicht aufzuklären. Wird die Ausbildungspflicht ohne Vorliegen eines zulässigen Ausnahmegrundes nicht erfüllt, hat eine Koordinierungsstelle dafür zu sorgen, dass eine geeignete Einrichtung mit den Jugendlichen und deren Eltern oder sonstigen Erziehungsberechtigten Kontakt aufnimmt und die weitere Vorgangsweise abklärt.
+(2) In den Fällen des § 4 Abs. 2 Z 5 bis 7 und ansonsten bei Bedarf ist zur Gewährleistung der bestmöglichen Ausbildung ein auf die Bedürfnisse der jeweiligen Jugendlichen abgestimmter Perspektiven- und Betreuungsplan zu erstellen. Diese Aufgabe obliegt abhängig von der Zielgruppe dem AMS oder dem SMS und kann von diesen an Beratungs- oder Betreuungseinrichtungen übertragen werden. Bei der Erstellung des Perspektiven- und Betreuungsplans ist zu erörtern, ob die Möglichkeit besteht, dass der Schulbesuch oder eine Lehre fortgesetzt oder neu aufgenommen werden kann, oder, wenn dies nicht möglich ist, in welcher Weise die Ausbildungspflicht erfüllt werden kann. Dies hat – soweit erforderlich oder zweckmäßig – in Zusammenarbeit mit in Betracht kommenden Schulen, Erwachsenenbildungseinrichtungen, Lehr- und Ausbildungsbetrieben, Lehrlingsstellen, Trägern der Kinder- und Jugendhilfe, Jugendeinrichtungen und sonstigen Beratungs- und Betreuungseinrichtungen zu erfolgen. Die Schulen haben im Rahmen der Erstellung des Perspektiven- und Betreuungsplanes ihre Unterstützung zu leisten und soweit dies zweckmäßig ist, die Wiederaufnahme oder Fortsetzung eines Schulbesuches zu ermöglichen. Die Lehrlingsstellen haben bei der Umsetzung des Perspektiven- und Betreuungsplanes ihre Unterstützung zu leisten und, soweit dies zweckmäßig ist, die Wiederaufnahme oder Fortsetzung einer Lehrausbildung zu ermöglichen.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40185564","since":"2016-08-01"} -->
+
+**Datenverarbeitungen**
+§ 15. (1) Das SMS und die Koordinierungsstellen sind zur Verarbeitung von personenbezogenen Daten im Sinne des Datenschutzgesetzes, BGBl. I Nr. 165/1999, insoweit ermächtigt, als diese zur Erfüllung der gesetzlichen Aufgaben eine wesentliche Voraussetzung sind. Eine gegenseitige Übermittlung der Daten ist zulässig. Die in Frage kommenden Datenarten sind:
+- 1. Stammdaten der Jugendlichen:
+  - a) Namen (Vornamen, Nachnamen),
+  - b) Sozialversicherungsnummer und Geburtsdatum,
+  - c) Geschlecht,
+  - d) Staatsangehörigkeit und Aufenthaltsberechtigungen,
+  - e) Adresse des Wohnsitzes oder Aufenthaltsortes,
+  - f) Telefonnummer,
+  - g) E-Mail-Adresse,
+  - h) sonstige Kontaktmöglichkeiten,
+- 2. Daten über Bildung, Ausbildung und Beruf der Jugendlichen:
+  - a) Schulbildung,
+  - b) außerschulische Bildung,
+  - c) berufliche Ausbildung,
+  - d) Ausbildungswünsche,
+  - e) Berufswünsche,
+  - f) berufliche Tätigkeiten,
+  - g) beruflich verwertbare Fähigkeiten und Fertigkeiten,
+  - h) sonstige persönliche Umstände, die die berufliche Verwendung berühren,
+  - i) Umstände des Nichtzustandekommens oder der vorzeitigen Beendigung von Ausbildungen oder des Ruhens der Ausbildungspflicht,
+- 3. Daten über Betreuungsverläufe der Jugendlichen:
+  - a) Pläne und Ergebnisse der Betreuung,
+  - b) Hindernisse, welche die Betreuung erschweren oder verhindern,
+- 4. Stammdaten der Eltern oder sonstigen Erziehungsberechtigten:
+  - a) Namen (Vornamen, Nachnamen),
+  - b) Sozialversicherungsnummer und Geburtsdatum,
+  - c) Geschlecht,
+  - d) Staatsangehörigkeit und Aufenthaltsberechtigungen,
+  - e) Adresse des Wohnsitzes oder Aufenthaltsortes,
+  - f) Telefonnummer,
+  - g) E-Mail-Adresse,
+  - h) sonstige Kontaktmöglichkeiten,
+- 5. Daten betreffend die Wahrnehmung der Ausbildungspflicht durch die Eltern oder sonstigen Erziehungsberechtigten:
+  - a) Ergebnisse der Kontaktaufnahmen und Beratungen,
+  - b) Verfahren wegen Nichterfüllung der Ausbildungspflicht.
+(2) Die vom SMS oder von einer Koordinierungsstelle verarbeiteten Daten gemäß Abs. 1 dürfen an Behörden, Gerichte, Träger der Sozialversicherung, Träger der Kinder- und Jugendhilfe, Jugendhilfeeinrichtungen, Schulen, Lehrlingsstellen, das AMS und die Bundesanstalt im Wege der automationsunterstützten Datenverarbeitung übermittelt werden, soweit diese Daten im konkreten Einzelfall für die Vollziehung der jeweiligen Aufgaben eine wesentliche Voraussetzung bilden. Die Behörden, Gerichte, Träger der Sozialversicherung, Träger der Kinder- und Jugendhilfe, Jugendhilfeeinrichtungen, Schulen, Lehrlingsstellen und das AMS dürfen von ihnen verarbeitete Daten gemäß Abs. 1 an das SMS oder an eine Koordinierungsstelle im Wege der automationsunterstützten Datenverarbeitung übermitteln, soweit diese Daten im konkreten Einzelfall für die Vollziehung der diesen übertragenen Aufgaben eine wesentliche Voraussetzung bilden.
+(3) Die vom SMS oder von einer Koordinierungsstelle verarbeiteten Daten gemäß Abs. 1 dürfen an Erwachsenenbildungseinrichtungen, Betriebe und Träger von Ausbildungsmaßnahmen übermittelt werden, soweit die entsprechenden Daten im konkreten Einzelfall für die Erfüllung der jeweiligen Aufgaben erforderlich sind. An einen Betrieb dürfen nur Daten gemäß Abs. 1 Z 1 lit. a bis h, Z 2 lit. a bis h sowie Z 4 lit. a und lit. e bis h, jeweils ausschließlich im Zusammenhang mit Ausbildungen oder Beschäftigungen im betreffenden Betrieb, übermittelt werden.
+(4) Die Mitarbeiterinnen und Mitarbeiter des SMS und der Koordinierungsstellen sind unbeschadet anderer gesetzlicher Bestimmungen zur Verschwiegenheit über alle ihnen aus ihrer dienstlichen Tätigkeit bekannt gewordenen Tatsachen verpflichtet. Die Verpflichtung zur Verschwiegenheit bleibt auch nach Beendigung des Dienstverhältnisses aufrecht. Dies gilt gleichermaßen für Mitarbeiterinnen und Mitarbeiter jener Institutionen und Einrichtungen, denen im Rahmen der Beratung oder des Case Managements personenbezogene Daten bekannt werden.
+(5) Das SMS und die Koordinierungsstellen dürfen die von ihnen verarbeiteten Daten gemäß Abs. 1 an einen beauftragten Rechtsträger im Wege der automationsunterstützten Datenverarbeitung überlassen, soweit die entsprechenden Daten eine unabdingbare Voraussetzung für die Erfüllung eines zur Beurteilung der Erfüllung der Aufgaben und der Wirksamkeit der Regelungen und Maßnahmen nach diesem Bundesgesetz erteilten Auftrages bilden.
+(6) Sämtliche vom SMS und von den Koordinierungsstellen verarbeiteten personenbezogenen Daten sind, sobald sie nicht mehr benötigt werden, spätestens aber drei Jahre nach Beendigung der Beratungsleistung oder des Case Managements, zu löschen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40185565","since":"2016-08-01"} -->
+
+**Statistische und wissenschaftliche Untersuchungen**
+§ 16. (1) Die Bundesanstalt Statistik Österreich erstellt die Statistiken nach den Bestimmungen des Bundesstatistikgesetzes 2000 und kann dafür – soweit erforderlich – die Daten gemäß § 13 Abs. 2 und § 15 Abs. 1 Z 2, 3 und 5 mit den statistischen Daten ihres Verfügungsbereichs unter Verwendung des bPK-AS anreichern und für die Erstellung weiterführender Statistiken verwenden.
+(2) Andere Behörden dürfen die nach ihren gesetzlichen Vorschriften verarbeiteten Daten des eigenen staatlichen Tätigkeitsbereichs, verknüpft mit dem verschlüsselten bPK-AS, an die Bundesanstalt Statistik Österreich zum Zweck der Zusammenführung mit den Daten gemäß Abs. 1 und der nachfolgenden wissenschaftlichen oder statistischen Auswertung übermitteln. Eine Rückübermittlung zusammengeführter indirekt personenbezogener Daten oder die Rückführung auf einen direkten Personenbezug darf nicht erfolgen. Die Bundesanstalt Statistik Österreich erstellt die wissenschaftlichen oder statistischen Auswertungen nach Beauftragung durch den Bundesminister für Arbeit, Soziales und Konsumentenschutz.
+(3) Die Bundesanstalt Statistik Österreich erbringt aufgrund einer vertraglichen Beauftragung ihre Leistungen nach Abs. 1 und 2 gegen Kostenersatz gemäß § 32 Abs. 4 Z 2 des Bundesstatistikgesetzes 2000.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40185567","since":"2016-08-01"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 18. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40185568","since":"2016-08-01"} -->
+
+**Verweisungen**
+§ 19. Soweit in diesem Gesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40185569","since":"2016-08-01"} -->
+
+**Vollziehung**
+§ 20. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit die Abs. 2 bis 4 nicht anderes bestimmen, der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut.
+(2) Betreffend die Meldeverpflichtungen von Lehrlingsstellen und Trägern überbetrieblicher Berufsausbildung gemäß § 13 Abs. 2 ist der Bundesminister für Wissenschaft, Forschung und Wirtschaft mit der Vollziehung betraut.
+(3) Betreffend die Meldeverpflichtungen von Schulen gemäß § 13 Abs. 2 ist, soweit es sich um Bundesschulen, ausgenommen land- und forstwirtschaftliche Bundesschulen, handelt, die Bundesministerin für Bildung und Frauen mit der Vollziehung betraut.
+(4) Betreffend die Meldeverpflichtungen von Schulen gemäß § 13 Abs. 2 ist, soweit es sich um land- und forstwirtschaftliche Bundesschulen handelt, der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit der Vollziehung betraut.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40185570","since":"2016-08-01"} -->
+
+**Inkrafttreten**
+§ 21. (1) Dieses Bundesgesetz tritt, mit Ausnahme der §§ 4, 13 und 17, mit 1. August 2016 in Kraft und gilt in Bezug auf Jugendliche, die frühestens mit Ende des Schuljahres 2016/2017 ihre allgemeine Schulpflicht erfüllt haben. Vorbereitungshandlungen zur Durchführung dieses Bundesgesetzes, einschließlich des Abschlusses entsprechender Vereinbarungen und Verträge, können bereits ab dem Tag nach der Kundmachung dieses Bundesgesetzes begonnen werden.
+(2) § 4 tritt mit 1. Juli 2017 in Kraft.
+(3) § 13 tritt mit 1. Juli 2017, hinsichtlich der Pflichtschulen mit 1. Juli 2018, in Kraft.
+(4) § 17 tritt auf Grund der Tatsache, dass erst ab diesem Zeitpunkt ein ausreichendes Unterstützungsangebot für das Verfahren bei Nichterfüllung der Ausbildungspflicht (§ 14) bereit gestellt werden kann, mit 1. Juli 2018 in Kraft und gilt für Sachverhalte, die sich nach dem 30. Juni 2018 ereignet haben.
