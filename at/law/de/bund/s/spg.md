@@ -170,12 +170,12 @@ language_status: "official"
 (3) Zum Zweck der Dokumentation von Amtshandlungen, bei denen die Organe des öffentlichen Sicherheitsdienstes Befehls- und Zwangsgewalt ausüben, ist der offene Einsatz von Bild- und Tonaufzeichnungsgeräten, sofern gesetzlich nicht anderes bestimmt ist, nach Maßgabe der Bestimmungen dieses Absatzes zulässig. Vor Beginn der Aufzeichnung ist der Einsatz auf solche Weise anzukündigen, dass er dem Betroffenen bekannt wird. Die auf diese Weise ermittelten personenbezogenen Daten dürfen nur zur Verfolgung von strafbaren Handlungen, die sich während der Amtshandlung ereignet haben, sowie zur Kontrolle der Rechtmäßigkeit der Amtshandlung ausgewertet werden. Bis zu ihrer Auswertung und Löschung sind die Aufzeichnungen gemäß den Bestimmungen des § 14 DSG 2000 vor unberechtigter Verwendung, insbesondere durch Protokollierung jedes Zugriffs und Verschlüsselung der Daten, zu sichern. Sie sind nach sechs Monaten zu löschen; kommt es innerhalb dieser Frist wegen der Amtshandlung zu einem Rechtsschutzverfahren, so sind die Aufzeichnungen erst nach Abschluss dieses Verfahrens zu löschen. Bei jeglichem Einsatz von Bild- und Tonaufzeichnungsgeräten ist besonders darauf zu achten, dass Eingriffe in die Privatsphäre der Betroffenen die Verhältnismäßigkeit (§ 29) zum Anlass wahren.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40139186","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 14","id":"NOR40185352","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
 
 **Örtlicher Wirkungsbereich der Sicherheitsbehörden in Angelegenheiten der Sicherheitspolizei**
 § 14. (1) Den Sicherheitsbehörden obliegt die Ausübung der Sicherheitspolizei (§ 3) innerhalb ihres örtlichen Wirkungsbereiches. Behält sich der Bundesminister für Inneres oder der Landespolizeidirektor eine von einer nachgeordneten Sicherheitsbehörde geführte Amtshandlung durch Weisung vor, so hat der Angewiesene dies aktenkundig zu machen und dem übergeordneten Organ unverzüglich eine Gleichschrift zu übermitteln. Die nachgeordnete Behörde darf in dieser Angelegenheit nur mehr auf Grund neuerlicher Weisung des Bundesministers für Inneres oder des Landespolizeidirektors tätig werden.
 (2) Der Bundesminister für Inneres kann sich oder der Landespolizeidirektion für das Gebiet eines Bundeslandes bestimmte Angelegenheiten, insbesondere im Bereich der Vorbeugung, vorbehalten. Vor Festlegung eines Aufgabenvorbehaltes für eine Landespolizeidirektion ist der Landesregierung Gelegenheit zur Äußerung zu geben.
-(3) In Fällen, in denen keine örtlich zuständige Behörde die notwendigen Maßnahmen rechtzeitig setzen kann, dürfen die zu sicherheitspolizeilichem Exekutivdienst ermächtigten Organe des öffentlichen Sicherheitsdienstes außerhalb des Sprengels der Behörde, der sie beigegeben, zugeteilt oder unterstellt sind, sicherheitspolizeiliche Amtshandlungen führen. Diese gelten als Amtshandlungen der örtlich zuständigen Landespolizeidirektion für das Gebiet einer Gemeinde, in dem sie zugleich Sicherheitsbehörde erster Instanz ist, oder Bezirksverwaltungsbehörde; das einschreitende Organ des öffentlichen Sicherheitsdienstes hat diese Behörde von der Amtshandlung unverzüglich zu benachrichtigen.
+(3) In Fällen, in denen keine örtlich zuständige Behörde durch ihre Organe die notwendigen Maßnahmen rechtzeitig setzen kann oder dies sonst im Interesse einer raschen und zweckmäßigen Besorgung des Exekutivdienstes liegt, dürfen die zu sicherheitspolizeilichem Exekutivdienst ermächtigten Organe des öffentlichen Sicherheitsdienstes außerhalb des Sprengels der Behörde, der sie beigegeben, zugeteilt oder unterstellt sind, sicherheitspolizeiliche Amtshandlungen führen. Diese gelten als Amtshandlungen der örtlich zuständigen Landespolizeidirektion für das Gebiet einer Gemeinde, in dem sie zugleich Sicherheitsbehörde erster Instanz ist, oder der örtlich zuständigen Bezirksverwaltungsbehörde; das einschreitende Organ des öffentlichen Sicherheitsdienstes hat diese Behörde von der Amtshandlung unverzüglich zu benachrichtigen.
 (4) Die Angehörigen eines Gemeindewachkörpers, die der Bezirksverwaltungsbehörde unterstellt sind, um sicherheitspolizeilichen Exekutivdienst zu versehen, dürfen für diese im Rahmen der Übertragungsverordnung außerhalb des Gebietes der Gemeinde sicherheitspolizeiliche Amtshandlungen führen, sofern sonst die notwendigen Maßnahmen nicht rechtzeitig gesetzt werden können. Von solchen Amtshandlungen ist das Bezirkspolizeikommando unverzüglich in Kenntnis zu setzen.
 (5) Der Bürgermeister ist Fundbehörde für alle verlorenen oder vergessenen Sachen, die in seinem örtlichen Wirkungsbereich aufgefunden werden.
 
@@ -192,8 +192,17 @@ language_status: "official"
 § 15. (1) Die Bezirksverwaltungsbehörden haben den Landespolizeidirektor über sicherheitspolizeilich erhebliche Ereignisse von nicht bloß lokaler Bedeutung zu informieren.
 (2) Die Landespolizeidirektoren haben den Bundesminister für Inneres über sicherheitspolizeilich erhebliche Ereignisse von nicht bloß regionaler Bedeutung zu informieren.
 
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR40185375","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
+
+**Sicherheit in Amtsgebäuden**
+§ 15a. (1) Gebäude und Räumlichkeiten, die zur Nutzung durch das Bundesministerium für Inneres und die diesem organisatorisch nachgeordneten Dienststellen gewidmet sind, dürfen mit einer Waffe (§ 1 Abs. 1 Gerichtsorganisationsgesetz – GOG, RGBl. Nr. 217/1896) nicht betreten werden. Wer eine Waffe mit sich führt, hat sie beim Betreten zur Verwahrung zu übergeben und ist nachweislich über die maßgebenden Umstände für die Ausfolgung (§ 6 GOG) in Kenntnis zu setzen. Dies gilt nicht für Personen, die auf Grund ihres öffentlichen Dienstes zum Tragen bestimmter Waffen ermächtigt sind, hinsichtlich jener Waffen, die ihnen auf Grund ihres öffentlichen Amtes oder Dienstes von ihrer vorgesetzten österreichischen Behörde oder Dienststelle als Dienstwaffen zugeteilt worden sind (§ 47 Abs. 1 Z 2 lit. a Waffengesetz 1996 – WaffG, BGBl. I Nr. 12/1997), es sei denn, dies wäre auf Grund bestimmter Umstände für die Gewährleistung der Sicherheit erforderlich.
+(2) Personen, die ein Gebäude oder eine Räumlichkeit gemäß Abs. 1 betreten oder sich darin aufhalten, haben sich auf Aufforderung einer Kontrolle zu unterziehen, ob sie eine Waffe bei sich haben (Sicherheitskontrolle). Die Sicherheitskontrolle kann unter Verwendung technischer Hilfsmittel durchgeführt werden. Unter möglichster Schonung des Betroffenen ist auch eine Durchsuchung von mitgeführten Behältnissen sowie der Kleidung zulässig; eine Durchsuchung der Kleidung soll nach Möglichkeit von einer Person desselben Geschlechts vorgenommen werden.
+(3) Personen, die es zu Unrecht ablehnen, sich einer Sicherheitskontrolle (Abs. 2) zu unterziehen oder eine von ihnen mitgeführte Waffe verwahren zu lassen, sind aus dem Gebäude oder der Räumlichkeit gemäß Abs. 1 wegzuweisen. Im Fall der Nichtbefolgung der Wegweisung ist die Anwendung unmittelbarer Zwangsgewalt anzudrohen und die Wegweisung bei Erfolglosigkeit der Androhung mit angemessener unmittelbarer Zwangsgewalt unter möglichster Schonung des Betroffenen durchzusetzen.
+(4) Wer aus einem Gebäude oder einer Räumlichkeit gemäß Abs. 1 weggewiesen worden ist, weil er sich zu Unrecht geweigert hat, sich einer Sicherheitskontrolle zu unterziehen oder eine von ihm mitgeführte Waffe verwahren zu lassen, und deshalb einer öffentlich rechtlichen Verpflichtung nicht nachgekommen ist, ist grundsätzlich als unentschuldigt säumig anzusehen.
+
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40162532","since":"2014-07-01","amended_by":"BGBl. I Nr. 43/2014"} -->
+<!-- {"label":"§ 16","id":"NOR40185353","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
 
 **3. Hauptstück**
 **Begriffsbestimmungen**
@@ -201,7 +210,7 @@ language_status: "official"
 § 16. (1) Eine allgemeine Gefahr besteht
 - 1. bei einem gefährlichen Angriff (Abs. 2 und 3) oder
 - 2. sobald sich drei oder mehr Menschen mit dem Vorsatz verbinden, fortgesetzt gerichtlich strafbare Handlungen zu begehen (kriminelle Verbindung).
-(2) Ein gefährlicher Angriff ist die Bedrohung eines Rechtsgutes durch die rechtswidrige Verwirklichung des Tatbestandes einer gerichtlich strafbaren Handlung, die vorsätzlich begangen und nicht bloß auf Begehren eines Beteiligten verfolgt wird, sofern es sich um einen Straftatbestand
+(2) Ein gefährlicher Angriff ist die Bedrohung eines Rechtsgutes durch die rechtswidrige Verwirklichung des Tatbestandes einer gerichtlich strafbaren Handlung, die vorsätzlich begangen und nicht bloß auf Verlangen eines Verletzten verfolgt wird, sofern es sich um einen Straftatbestand
 - 1. nach dem Strafgesetzbuch (StGB), BGBl. Nr. 60/1974, ausgenommen die Tatbestände nach den §§ 278, 278a und 278b StGB, oder
 - 2. nach dem Verbotsgesetz, StGBl. Nr. 13/1945, oder
 - 3. nach dem Fremdenpolizeigesetz 2005 (FPG), BGBl. I Nr. 100, oder
@@ -386,10 +395,10 @@ besteht. § 5 Abs. 3 StPO bleibt unberührt.
 (3) Soweit diese Richtlinien auch für Befugnisse der Organe des öffentlichen Sicherheitsdienstes im Zuständigkeitsbereich anderer Bundesminister gelten sollen, erläßt der Bundesminister für Inneres die Verordnung im Einvernehmen mit den in ihrem Wirkungsbereich berührten Bundesministern.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12063334","since":"1993-05-01"} -->
+<!-- {"label":"§ 32","id":"NOR40185354","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
 
 **2. Hauptstück**
-**Befugnisse für die erste allgemeine Hilfeleistungspflicht und die Aufrechterhaltung der öffentlichen Sicherheit**
+**Befugnisse für die erste allgemeine Hilfeleistungspflicht und die Aufrechterhaltung der öffentlichen Ordnung und Sicherheit**
 **1. Abschnitt**
 **Allgemeine Befugnisse**
 **Eingriffe in Rechtsgüter im Rahmen der ersten allgemeinen Hilfeleistungspflicht**
@@ -455,12 +464,12 @@ besteht. § 5 Abs. 3 StPO bleibt unberührt.
 (4) Verordnungen gemäß Abs. 2 sind in geeigneter Weise, wie etwa mittels Megaphon kundzumachen und treten unmittelbar nach ihrer Verlautbarung in Kraft. Die Sicherheitsbehörde hat dafür zu sorgen, daß die Untersagung des Betretens möglichen Betroffenen zur Kenntnis gelangt. Die Verordnung ist aufzuheben, sobald keine Gefahr mehr besteht, und tritt jedenfalls sechs Stunden nach ihrer Erlassung außer Kraft.
 
 ## § 36a
-<!-- {"label":"§ 36a","id":"NOR40060691","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 36a","id":"NOR40185355","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
 
 **Schutzzone**
 § 36a. (1) Die Sicherheitsbehörde kann einen bestimmten Ort, an dem überwiegend minderjährige Menschen in besonderem Ausmaß von auch nicht unmittelbar gegen sie gerichteten strafbaren Handlungen nach dem Strafgesetzbuch, dem Verbotsgesetz oder gerichtlich strafbaren Handlungen nach dem Suchtmittelgesetz bedroht sind mit Verordnung zur Schutzzone erklären. Die Schutzzone umfasst ein Schutzobjekt, insbesondere Schulen, Kindergärten und Kindertagesheime sowie einen genau zu bezeichnenden Bereich im Umkreis von höchstens 150m um dieses Schutzobjekt und ist nach Maßgabe der Erfordernisse eines wirkungsvollen Schutzes festzulegen.
 (2) Verordnungen nach Abs. 1 haben die genaue Bezeichnung der Schutzzone in ihrem örtlichen und zeitlichen Umfang und den Tag ihres In-Kraft-Tretens zu enthalten. Ihre Wirksamkeit ist auf bestimmte Zeiträume einzuschränken, wenn dies die Gewährleistung eines wirksamen Schutzes nicht beeinträchtigt. Sie sind auf eine Weise kundzumachen, die geeignet erscheint, einen möglichst weiten Kreis potentiell Betroffener zu erreichen. Sie sind aufzuheben, sobald eine Gefährdung nicht mehr zu befürchten ist, und treten jedenfalls sechs Monate nach ihrem Wirksamwerden außer Kraft.
-(3) Im Bereich einer Schutzzone nach Abs. 1 sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, einen Menschen, von dem auf Grund bestimmter Tatsachen, insbesondere wegen vorangegangener gefährlicher Angriffe, anzunehmen ist, dass er strafbare Handlungen nach dem Strafgesetzbuch, dem Verbotsgesetz oder gerichtlich strafbare Handlungen nach dem Suchtmittelgesetz begehen werde, aus der Schutzzone wegzuweisen und ihm das Betreten der Schutzzone zu verbieten. Dem Betroffenen ist die Dauer dieses Betretungsverbotes bekannt zu geben. Die Ausübung von Zwangsgewalt zur Durchsetzung dieses Betretungsverbotes ist unzulässig. Kann er berechtigte Interessen für die Notwendigkeit des Betretens der Schutzzone glaubhaft machen, ist darauf entsprechend Bedacht zu nehmen.
+(3) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einem Menschen, von dem auf Grund bestimmter Tatsachen, insbesondere wegen vorangegangener gefährlicher Angriffe, anzunehmen ist, dass er im Anwendungsbereich der Verordnung nach Abs. 1 strafbare Handlungen nach dem Strafgesetzbuch, dem Verbotsgesetz oder gerichtlich strafbare Handlungen nach dem Suchtmittelgesetz begehen werde, das Betreten der Schutzzone nach Abs. 1 zu verbieten und ihn gegebenenfalls aus derselben wegzuweisen. Dem Betroffenen ist die Dauer dieses Betretungsverbotes bekannt zu geben. Kann er berechtigte Interessen für die Notwendigkeit des Betretens der Schutzzone glaubhaft machen, ist darauf entsprechend Bedacht zu nehmen.
 (4) Die Anordnung eines Betretungsverbotes ist der Sicherheitsbehörde unverzüglich zur Kenntnis zu bringen und von dieser binnen 48 Stunden zu überprüfen. Liegen die Voraussetzungen für die Anordnung des Betretungsverbotes nicht mehr vor, so hat die Sicherheitsbehörde dieses dem Betroffenen gegenüber unverzüglich aufzuheben und ihm die Aufhebung mitzuteilen. Das Betretungsverbot endet jedenfalls mit Ablauf des 30. Tages nach seiner Anordnung.
 
 ## § 37
@@ -474,23 +483,24 @@ Die Sicherheitsbehörde hat in diesen Fällen die Organe des öffentlichen Siche
 (2) Sobald eine Besetzung für aufgelöst erklärt ist, sind alle Anwesenden verpflichtet, den Ort der Besetzung sofort zu verlassen und auseinanderzugehen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40136944","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
+<!-- {"label":"§ 38","id":"NOR40185356","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
 
 **Wegweisung**
-§ 38. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Unbeteiligte wegzuweisen, die durch ihre Anwesenheit am Vorfallsort oder in dessen unmittelbarer Umgebung die Erfüllung der ersten allgemeinen Hilfeleistungspflicht oder die nach einem gefährlichen Angriff gebotene Klärung der maßgeblichen Umstände behindern. Dies gilt auch für Unbeteiligte, die durch ihre Anwesenheit die Privatsphäre jener Menschen unzumutbar beeinträchtigen, die von dem Vorfall betroffen sind.
+§ 38. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einen Menschen, der durch ein Verhalten, das geeignet ist, berechtigtes Ärgernis zu erregen, die öffentliche Ordnung stört, vom Ort der Störung wegzuweisen, es sei denn, das Verhalten ist gerechtfertigt, insbesondere durch die Inanspruchnahme eines verfassungsgesetzlich gewährleisteten Rechts.
+(1a) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Unbeteiligte wegzuweisen, die durch ihre Anwesenheit am Vorfallsort oder in dessen unmittelbarer Umgebung die Erfüllung der ersten allgemeinen Hilfeleistungspflicht oder die nach einem gefährlichen Angriff gebotene Klärung der maßgeblichen Umstände behindern. Dies gilt auch für Unbeteiligte, die durch ihre Anwesenheit die Privatsphäre jener Menschen unzumutbar beeinträchtigen, die von dem Vorfall betroffen sind.
 (2) Besteht an einem bestimmten Ort eine allgemeine Gefahr für Leben oder Gesundheit mehrerer Menschen oder für Eigentum oder Umwelt in großem Ausmaß, so sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, jedermann aus dem Gefahrenbereich zu weisen, solange die Sicherheitsbehörde nicht selbst gemäß § 36 Abs. 2 einschreitet.
 (3) Die Organe des öffentlichen Sicherheitsdienstes sind außerdem ermächtigt, jedermann aus einem Gefahrenbereich zu weisen, dessen Leben und Gesundheit dadurch gefährdet sind, daß einem gefährlichen Angriff ein Ende gesetzt wird.
 (4) Schließlich sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, Menschen von Stellen einer Einrichtung oder Anlage wegzuweisen, die für gefährliche Angriffe gegen Leben oder Gesundheit einer größeren Zahl von Menschen besonders anfällig ist, wenn diese Stelle nicht allgemein zugänglich und für einen solchen gefährlichen Angriff auch tatsächlich geeignet ist.
 (5) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einen Menschen, der ohne Rechtsgrund und ohne Duldung des Besitzers dessen Grundstück oder Raum betreten hat und durch sein Verharren vor Ort schwerwiegend in die Rechte des Besitzers eingreift, auf Verlangen des Besitzers wegzuweisen.
 
 ## § 38a
-<!-- {"label":"§ 38a","id":"NOR40154246","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 38a","id":"NOR40185357","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
 
 **Betretungsverbot und Wegweisung zum Schutz vor Gewalt**
-§ 38a. (1) Ist auf Grund bestimmter Tatsachen, insbesondere wegen eines vorangegangenen gefährlichen Angriffs, anzunehmen, es stehe ein gefährlicher Angriff auf Leben, Gesundheit oder Freiheit bevor, so sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, einen Menschen, von dem die Gefahr ausgeht (Gefährder), das Betreten
-- 1. einer Wohnung, in der ein Gefährdeter wohnt, und deren unmittelbarer Umgebung;
-- 2. und, sofern es sich bei dem Gefährdeten um einen unmündigen Minderjährigen handelt, darüber hinaus das Betreten
-  - a) einer vom gefährdeten Unmündigen zur Erfüllung der allgemeinen Schulpflicht im Sinne des Schulpflichtgesetzes, BGBl. Nr. 76/1985, besuchten Schule oder
+§ 38a. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einem Menschen, von dem auf Grund bestimmter Tatsachen, insbesondere wegen eines vorangegangenen gefährlichen Angriffs, anzunehmen ist, dass er einen gefährlichen Angriff auf Leben, Gesundheit oder Freiheit begehen werde (Gefährder),
+- 1. das Betreten einer Wohnung, in der ein Gefährdeter wohnt, und deren unmittelbarer Umgebung oder
+- 2. sofern es sich bei dem Gefährdeten um einen unmündigen Minderjährigen handelt, das Betreten
+  - a) einer vom gefährdeten Unmündigen zur Erfüllung der allgemeinen Schulpflicht im Sinne des Schulpflichtgesetzes 1985, BGBl. Nr. 76/1985, besuchten Schule oder
   - b) einer von ihm besuchten institutionellen Kinderbetreuungseinrichtung oder
   - c) eines von ihm besuchten Horts
 samt eines Bereichs im Umkreis von fünfzig Metern,
@@ -500,8 +510,8 @@ zu untersagen.
 - 2. ihn, im Falle einer Weigerung, den vom Betretungsverbot nach Abs. 1 umfassten Bereich zu verlassen, wegzuweisen,
 - 3. dem Gefährder alle in seiner Gewahrsame befindlichen Schlüssel zur Wohnung gemäß Abs. 1 Z 1 abzunehmen,
 - 4. ihm Gelegenheit zu geben, dringend benötigte Gegenstände des persönlichen Bedarfs mitzunehmen und sich darüber zu informieren, welche Möglichkeiten er hat, unterzukommen.
-Bei einem Verbot, in die eigene Wohnung zurückzukehren, ist besonders darauf Bedacht zu nehmen, dass dieser Eingriff in das Privatleben des Betroffenen die Verhältnismäßigkeit (§ 29) wahrt. Sofern sich die Notwendigkeit ergibt, dass der Betroffene die Wohnung, deren Betreten ihm untersagt ist, aufsucht, darf er dies nur in Gegenwart eines Organs des öffentlichen Sicherheitsdienstes tun.
-(3) Die Organe des öffentlichen Sicherheitsdienstes sind verpflichtet, vom Gefährder die Bekanntgabe einer Abgabestelle für Zwecke der Zustellung der Aufhebung des Betretungsverbotes oder einer einstweiligen Verfügung nach §§ 382b und 382e EO zu verlangen. Unterlässt er dies, kann die Zustellung solcher Schriftstücke so lange durch Hinterlegung ohne vorausgehenden Zustellversuch erfolgen, bis eine Bekanntgabe erfolgt; darauf ist der Gefährder hinzuweisen.
+Bei einem Verbot, in die eigene Wohnung zurückzukehren, ist besonders darauf Bedacht zu nehmen, dass dieser Eingriff in das Privatleben des Betroffenen die Verhältnismäßigkeit (§ 29) wahrt. Sofern sich die Notwendigkeit ergibt, dass der Betroffene die Wohnung oder eine Einrichtung nach Abs. 1 Z 2, deren Betreten ihm untersagt ist, aufsucht, darf er dies nur in Gegenwart eines Organs des öffentlichen Sicherheitsdienstes tun.
+(3) Die Organe des öffentlichen Sicherheitsdienstes sind verpflichtet, vom Gefährder die Bekanntgabe einer Abgabestelle für Zwecke der Zustellung der Aufhebung des Betretungsverbotes, der Ladung zu einer präventiven Rechtsaufklärung (Abs. 6a) oder einer einstweiligen Verfügung nach §§ 382b und 382e EO zu verlangen. Unterlässt er dies, kann die Zustellung solcher Schriftstücke so lange durch Hinterlegung ohne vorausgehenden Zustellversuch erfolgen, bis eine Bekanntgabe erfolgt; darauf ist der Gefährder hinzuweisen.
 (4) Die Organe des öffentlichen Sicherheitsdienstes sind weiters verpflichtet,
 - 1. den Gefährdeten von der Möglichkeit einer einstweiligen Verfügung nach §§ 382b und 382e EO und von geeigneten Opferschutzeinrichtungen (§ 25 Abs. 3) und
 - 2. sofern Unmündige gefährdet sind, unverzüglich
@@ -510,9 +520,19 @@ Bei einem Verbot, in die eigene Wohnung zurückzukehren, ist besonders darauf Be
 zu informieren.
 (5) Bei der Dokumentation der Anordnung eines Betretungsverbotes ist nicht bloß auf die für das Einschreiten maßgeblichen Umstände, sondern auch auf jene Bedacht zu nehmen, die für ein Verfahren nach §§ 382b und 382e EO oder für eine Gefährdungsabklärung im Sinne des § 22 B-KJHG 2013 durch den zuständigen Kinder- und Jugendhilfeträger von Bedeutung sein können.
 (6) Die Anordnung eines Betretungsverbotes ist der Sicherheitsbehörde unverzüglich bekanntzugeben und von dieser binnen 48 Stunden zu überprüfen. Stellt die Sicherheitsbehörde fest, dass das Betretungsverbot nicht hätte angeordnet werden dürfen, so hat sie dieses dem Gefährder gegenüber unverzüglich aufzuheben; der Gefährdete ist unverzüglich darüber zu informieren, dass das Betretungsverbot aufgehoben werde; die Aufhebung des Betretungsverbotes sowie die Information des Gefährdeten haben nach Möglichkeit mündlich oder schriftlich durch persönliche Übergabe zu erfolgen. Die nach Abs. 2 abgenommenen Schlüssel sind mit Aufhebung des Betretungsverbotes dem Gefährder auszufolgen, im Falle eines Antrages auf Erlassung einer einstweiligen Verfügung nach §§ 382b und 382e EO beim ordentlichen Gericht zu erlegen.
-(7) Soweit ein Betretungsverbot auch für den örtlichen Wirkungsbereich einer anderen Sicherheitsbehörde (§§ 8 und 9) angeordnet wird, ist diese unverzüglich zu verständigen. Der über die Überprüfung des Betretungsverbotes (Abs. 6) hinausgehende Vollzug obliegt der jeweils örtlich zuständigen Sicherheitsbehörde.
+(6a) Ist das Betretungsverbot nach Abs. 6 nicht aufzuheben, so kann der Gefährder von der Sicherheitsbehörde während eines aufrechten Betretungsverbots (Abs. 8) vorgeladen werden, um über rechtskonformes Verhalten nachweislich belehrt zu werden, wenn dies wegen der Persönlichkeit des Gefährders oder der Umstände beim Einschreiten erforderlich erscheint (präventive Rechtsaufklärung). § 19 AVG gilt.
+(7) Soweit ein Betretungsverbot nach Abs. 1 Z 2 gemeinsam mit einem Betretungsverbot nach Abs. 1 Z 1 verhängt wird, kann ersteres auch für den örtlichen Wirkungsbereich einer anderen Sicherheitsbehörde (§§ 8 und 9) angeordnet werden; diese ist unverzüglich zu verständigen. Der über die Überprüfung des Betretungsverbotes (Abs. 6) hinausgehende Vollzug obliegt der jeweils örtlich zuständigen Sicherheitsbehörde.
 (8) Die Einhaltung eines Betretungsverbotes ist zumindest einmal während der ersten drei Tage seiner Geltung durch Organe des öffentlichen Sicherheitsdienstes zu überprüfen. Das Betretungsverbot endet zwei Wochen nach seiner Anordnung.Wird die Sicherheitsbehörde binnen dieser Frist vom ordentlichen Gericht über die Einbringung eines Antrages auf Erlassung einer einstweiligen Verfügung nach §§ 382b und 382e EO informiert, so verlängert sich das Betretungsverbot bis zum Zeitpunkt der Zustellung der Entscheidung des ordentlichen Gerichts an den Antragsgegner, längstens jedoch auf vier Wochen ab Anordnung. Im Falle einer Zurückziehung des Antrages endet das Betretungsverbot zwei Wochen nach seiner Anordnung, bei Zurückziehung des Antrags nach Eintritt der Verlängerung des Betretungsverbotes, sobald die Sicherheitsbehörde von der Zurückziehung durch Mitteilung des ordentlichen Gerichts Kenntnis erlangt.
 (9) Das ordentliche Gericht hat die örtlich zuständige Sicherheitsbehörde von der Einbringung eines Antrages auf Erlassung einer einstweiligen Verfügung nach §§ 382b und 382e EO und dessen Umfang sowie von einer allfälligen Zurückziehung unverzüglich in Kenntnis zu setzen.
+
+## § 38b
+<!-- {"label":"§ 38b","id":"NOR40185376","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
+
+**Meldeverpflichtung zur Normverdeutlichung**
+§ 38b. (1) Die Sicherheitsbehörden sind ermächtigt, einem Menschen, der einen gefährlichen Angriff gegen die sexuelle Integrität und Selbstbestimmung oder einen gefährlichen Angriff unter Anwendung von Gewalt begangen hat, und von dem aufgrund bestimmter Tatsachen anzunehmen ist, er werde künftig gefährliche Angriffe begehen, mit Bescheid aufzuerlegen, zu einem bestimmten Zeitpunkt bei einer Dienststelle persönlich zu erscheinen, um ihn nachweislich über rechtskonformes Verhalten zu belehren. Bei der Belehrung ist insbesondere auf die Gründe, die zur Meldeverpflichtung geführt haben, die Rechtsfolgen bei weiterem rechtswidrigen Verhalten und erforderlichenfalls auf die Rahmenbedingungen nach § 31 Niederlassungs- und Aufenthaltsgesetz – NAG, BGBl. I Nr. 100/2005, einzugehen.
+(2) Der Bescheid ist zu eigenen Handen zuzustellen. Soweit erforderlich, kann die Zustellung auch durch Organe des öffentlichen Sicherheitsdienstes erfolgen. Wer nicht durch Krankheit oder sonstige begründete Hindernisse vom Erscheinen abgehalten ist, hat der aufgetragenen Verpflichtung Folge zu leisten und kann zur Erfüllung der Meldeverpflichtung vorgeführt werden, wenn dies im Bescheid angedroht ist.
+(3) Eines Bescheides bedarf es dann nicht, wenn der Betroffene auch aus dem für die Meldeverpflichtung maßgeblichen Grund angehalten wird oder zur Vernehmung nach der StPO bereits in der Dienststelle anwesend ist.
+(4) Wenn der Betroffene die Belehrung stört, behindert oder sonst unmöglich macht oder nach durchgeführter Belehrung erneut einen gefährlichen Angriff begeht, kann ihm mit Bescheid auferlegt werden, sich mehrmals innerhalb eines Zeitraums von längstens sechs Monaten bei einer Dienststelle zur Durchführung der Belehrung nach Abs. 1 zu melden; eine wiederholte Anordnung ist zulässig. § 49e Abs. 2 gilt.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40093229","since":"2008-01-01","amended_by":"BGBl. I Nr. 114/2007"} -->
@@ -563,12 +583,12 @@ In den Fällen der Z 1 und 2 ist dem Betroffenen eine Bestätigung über die Sic
 (3) Die nach Abs. 1 Z 4 sichergestellten Sachen sind, sofern sie nicht dem Eigentümer oder rechtmäßigen Besitzer ausgefolgt werden können oder nach einem anderen Gesetz zu beschlagnahmen sind, der örtlich zuständigen Fundbehörde (§ 14 Abs. 5) zu übergeben.
 
 ## § 42a
-<!-- {"label":"§ 42a","id":"NOR40032748","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
+<!-- {"label":"§ 42a","id":"NOR40185358","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
 
 **Entgegennahme, Verwahrung und Ausfolgung verlorener oder vergessener Sachen**
 § 42a. (1) Die Fundbehörde hat die in ihrem Wirkungsbereich aufgefundenen verlorenen oder vergessenen Sachen (Funde) entgegenzunehmen und dem Eigentümer oder rechtmäßigen Besitzer auszufolgen. Ist eine Ausfolgung nicht möglich, hat sie den Fund aufzubewahren und bei Funden, deren Wert 100 Euro übersteigt, durch Anschlag auf der Amtstafel oder sonst auf ortsübliche Weise bekannt zu machen. Funde, deren Wert 1 000 Euro übersteigt, sind in einer Weise bekannt zu machen, dass deren Auffindung einem größeren Personenkreis bekannt wird.
 (2) Kann ein Fund nicht ohne bedeutsamen Wertverlust aufbewahrt werden oder verursacht die Aufbewahrung im Verhältnis zu seinem Wert unverhältnismäßig hohe Kosten, so ist die Fundbehörde zur Feilbietung der Sache und Aufbewahrung des Erlöses berechtigt. In diesem Fall ist anstelle der Sache der Erlös auszufolgen.
-(3) Erwirbt der Finder Anwartschaft auf das Eigentum an dem Fund oder Erlös (§ 395 zweiter Tatbestand des Allgemeinen bürgerlichen Gesetzbuches), ist ihm dieser auszufolgen, sobald er bei der Behörde zur Ausfolgung erscheint. Beträgt der Wert des Fundes oder sein Erlös nicht mehr als 20 Euro, verfällt dieser, wenn ihn der Finder nicht binnen sechs Wochen nach Erwerb der Anwartschaft auf das Eigentum bei der Fundbehörde abholt. Bei einem Fund oder Erlös im Wert von mehr als 20 Euro hat die Fundbehörde den Finder schriftlich durch Zustellung zu eigenen Handen davon zu verständigen, dass dieser verfällt, wenn er ihn nicht binnen sechs Monaten ab Zustellung der Verständigung bei der Behörde abholt.
+(3) Erwirbt der Finder Anwartschaft auf das Eigentum an dem Fund oder Erlös (§ 395 zweiter Tatbestand des Allgemeinen bürgerlichen Gesetzbuches), ist ihm dieser auszufolgen, sobald er bei der Behörde zur Ausfolgung erscheint. Beträgt der Wert des Fundes oder sein Erlös nicht mehr als 100 Euro, verfällt dieser, wenn ihn der Finder nicht binnen sechs Wochen nach Erwerb der Anwartschaft auf das Eigentum bei der Fundbehörde abholt. Bei einem Fund oder Erlös im Wert von mehr als 100 Euro hat die Fundbehörde den Finder davon zu verständigen, dass dieser verfällt, wenn er ihn nicht binnen zwei Monaten ab Verständigung bei der Behörde abholt.
 (4) Verfallene Sachen sind, sofern sie nicht wegen ihrer Beschaffenheit vernichtet werden müssen, nutzbringend zu verwerten. Die Einnahmen fließen jener Gebietskörperschaft zu, die den Aufwand durch die Verwaltung der Sache getragen hat. Nähere Vorschriften über die Verwertung kann der Bundesminister für Inneres durch Verordnung regeln.
 
 ## § 43
@@ -646,13 +666,13 @@ abgelehnt werden.
 (3) Die Verordnung ist aufzuheben, sobald der Grund zu ihrer Erlassung weggefallen ist.
 
 ## § 49a
-<!-- {"label":"§ 49a","id":"NOR40162534","since":"2014-07-01","amended_by":"BGBl. I Nr. 43/2014"} -->
+<!-- {"label":"§ 49a","id":"NOR40185359","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
 
 **3. Abschnitt**
 **Besondere Befugnisse zur Verhinderung von Gewalt und Rassismus bei Sportgroßveranstaltungen**
 **Sicherheitsbereich**
 § 49a. (1) Ist aufgrund bestimmter Tatsachen, insbesondere wegen der zu erwartenden Teilnahme gewaltbereiter Personen an einer Sportgroßveranstaltung zu befürchten, dass es bei dieser zu einer allgemeinen Gefahr für die Gesundheit mehrerer Menschen oder für Eigentum in großem Ausmaß oder zu gefährlichen Angriffen nach dem Verbotsgesetz oder § 283 StGB kommt, sind die Sicherheitsbehörden ermächtigt, mittels Verordnung den Veranstaltungsort und einen Bereich im Umkreis von höchstens 500 m um diesen Veranstaltungsort zum Sicherheitsbereich zu erklären. Dieser ist unter Bedachtnahme auf die örtlichen Verhältnisse so fest zu legen, dass der Zweck der Maßnahme noch wirksam erreicht werden kann und es im Falle eines Betretungsverbotes dennoch zu keiner außer Verhältnis stehenden Beeinträchtigung, insbesondere hinsichtlich der Benützung öffentlicher Verkehrsmittel, eines Betroffenen kommt. Die Verordnung hat die genaue Bezeichnung des Sicherheitsbereiches in ihrem örtlichen und zeitlichen Umfang und den Tag ihres In-Kraft-Tretens zu enthalten. Ihre Wirksamkeit ist auf einen in unmittelbarem Zusammenhang mit der Sportgroßveranstaltung stehenden bestimmten Zeitraum vor, während und nach der Veranstaltung einzuschränken. Sie ist auf eine Weise kundzumachen, die geeignet ist, einen möglichst weiten Kreis potentiell Betroffener zu erreichen.
-(2) In einem Sicherheitsbereich nach Abs. 1 sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, einen Menschen, von dem auf Grund bestimmter Tatsachen, insbesondere wegen vorangegangener gefährlicher Angriffe gegen Leben, Gesundheit oder Eigentum unter Anwendung von Gewalt, nach dem Verbotsgesetz oder § 283 StGB im Zusammenhang mit vergleichbaren Sportgroßveranstaltungen, anzunehmen ist, dass er im Anwendungsbereich der Verordnung nach Abs. 1 einen derartigen gefährlichen Angriff begehen werde, aus dem Sicherheitsbereich wegzuweisen und ihm das Betreten desselben zu verbieten. Dem Betroffenen ist die Dauer dieses Betretungsverbotes bekannt zu geben. Die Ausübung von Zwangsgewalt zur Durchsetzung dieses Betretungsverbotes ist unzulässig. Kann er berechtigte Interessen für die Notwendigkeit des Betretens des Sicherheitsbereiches glaubhaft machen, ist darauf entsprechend Bedacht zu nehmen. Das Betretungsverbot endet mit Außer-Kraft-Treten der Verordnung.
+(2) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einem Menschen, von dem auf Grund bestimmter Tatsachen, insbesondere wegen vorangegangener gefährlicher Angriffe gegen Leben, Gesundheit oder Eigentum unter Anwendung von Gewalt, nach dem Verbotsgesetz oder § 283 StGB im Zusammenhang mit vergleichbaren Sportgroßveranstaltungen, anzunehmen ist, dass er im Anwendungsbereich der Verordnung nach Abs. 1 einen derartigen gefährlichen Angriff begehen werde, das Betreten des Sicherheitsbereichs nach Abs. 1 zu verbieten und ihn gegebenenfalls aus demselben wegzuweisen. Dem Betroffenen ist die Dauer dieses Betretungsverbotes bekannt zu geben. Kann er berechtigte Interessen für die Notwendigkeit des Betretens des Sicherheitsbereiches glaubhaft machen, ist darauf entsprechend Bedacht zu nehmen. Das Betretungsverbot endet mit Außer-Kraft-Treten der Verordnung.
 
 ## § 49b
 <!-- {"label":"§ 49b","id":"NOR40162535","since":"2014-07-01","amended_by":"BGBl. I Nr. 43/2014"} -->
@@ -672,10 +692,28 @@ sind die Sicherheitsbehörden ermächtigt, ihm mit Bescheid aufzuerlegen, zu ein
 (3) Der Bescheid ist zu eigenen Handen zuzustellen. Wer nicht durch Krankheit oder sonstige begründete Hindernisse vom Erscheinen abgehalten ist, hat der aufgetragenen Verpflichtung Folge zu leisten und kann zur Erfüllung der Meldeauflage vorgeführt werden, wenn dies im Bescheid angedroht ist.
 (4) Einer Beschwerde gegen einen Bescheid nach Abs. 1 kommt eine aufschiebende Wirkung nicht zu.
 
-## § 50
-<!-- {"label":"§ 50","id":"NOR40093214","since":"2008-01-01","amended_by":"BGBl. I Nr. 113/2007"} -->
+## § 49d
+<!-- {"label":"§ 49d","id":"NOR40185377","since":"2016-08-01"} -->
 
 **4. Abschnitt**
+**Besondere Befugnisse zur Verhinderung von Radikalisierung und extremistisch motivierten Straftaten**
+**Gefährderansprache zur Deradikalisierung**
+§ 49d. (1) Die Sicherheitsbehörden gemäß § 1 Abs. 3 und 5 Polizeiliches Staatsschutzgesetz – PStSG, BGBl. I Nr. 5/2016, sind ermächtigt, einem Menschen, von dem aufgrund bestimmter Tatsachen, insbesondere wegen vorangegangener Verwaltungsübertretungen nach Art. III Abs. 1 Z 4 EGVG, § 3 Abzeichengesetz 1960 oder § 3 Symbole-Gesetz, anzunehmen ist, er werde einen verfassungsgefährdenden Angriff gemäß § 6 Abs. 2 Z 1 bis 3 PStSG begehen, mit Bescheid aufzuerlegen, zu einem bestimmten Zeitpunkt bei einer Dienststelle persönlich zu erscheinen, um ihn nachweislich über rechtskonformes Verhalten zu belehren. Bei der Belehrung ist insbesondere auf das besondere Gefährdungspotential durch Radikalisierung und die damit verbundenen Rechtsfolgen einzugehen und auf Deradikalisierungsprogramme hinzuweisen.
+(2) Bei der Festlegung des Zeitpunkts und der Dienststelle sind die persönlichen Lebensumstände und Bedürfnisse des Betroffenen zu berücksichtigen.
+(3) Der Bescheid ist zu eigenen Handen zuzustellen. Soweit erforderlich, kann die Zustellung auch durch Organe des öffentlichen Sicherheitsdienstes erfolgen. Wer nicht durch Krankheit oder sonstige begründete Hindernisse vom Erscheinen abgehalten ist, hat der aufgetragenen Verpflichtung Folge zu leisten und kann zur Erfüllung der Gefährderansprache vorgeführt werden, wenn dies im Bescheid angedroht ist.
+
+## § 49e
+<!-- {"label":"§ 49e","id":"NOR40185378","since":"2016-08-01"} -->
+
+**Meldeverpflichtung**
+§ 49e. (1) Die Sicherheitsbehörden gemäß § 1 Abs. 3 und 5 PStSG sind ermächtigt, einem Menschen, von dem aufgrund bestimmter Tatsachen, insbesondere wegen vorangegangener Verwaltungsübertretungen nach Art. III Abs. 1 Z 4 EGVG, § 3 Abzeichengesetz 1960 oder § 3 Symbole-Gesetz, anzunehmen ist, er werde einen verfassungsgefährdenden Angriff gemäß § 6 Abs. 2 Z 1 bis 3 PStSG begehen, mit Bescheid aufzuerlegen, sich ein- oder mehrmals innerhalb eines Zeitraums von längstens sechs Monaten bei einer Dienststelle zu melden; eine wiederholte Anordnung ist zulässig.
+(2) Bei der Festlegung der Zeitpunkte und der Dienststelle sind die persönlichen Lebensumstände und Bedürfnisse des Betroffenen zu berücksichtigen.
+(3) Der Bescheid ist zu eigenen Handen zuzustellen. Soweit erforderlich, kann die Zustellung auch durch Organe des öffentlichen Sicherheitsdienstes erfolgen. Wer nicht durch Krankheit oder sonstige begründete Hindernisse vom Erscheinen abgehalten ist, hat der aufgetragenen Verpflichtung Folge zu leisten und kann zur Erfüllung der Meldeverpflichtung vorgeführt werden, wenn dies im Bescheid angedroht ist.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR40185360","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
+
+**5. Abschnitt**
 **Unmittelbare Zwangsgewalt**
 § 50. (1) Die Organe des öffentlichen Sicherheitsdienstes sind, sofern nicht anderes bestimmt ist, ermächtigt, die ihnen von diesem Bundesgesetz oder von einer auf Grund dieses Bundesgesetzes erlassenen Verordnung eingeräumten Befugnisse mit unmittelbarer Zwangsgewalt durchzusetzen.
 (2) Die Organe des öffentlichen Sicherheitsdienstes haben anwesenden Betroffenen die Ausübung von unmittelbarer Zwangsgewalt anzudrohen und anzukündigen. Hievon kann in den Fällen der Notwehr oder der Beendigung gefährlicher Angriffe (§ 33) soweit abgesehen werden, als dies für die Verteidigung des angegriffenen Rechtsgutes unerläßlich erscheint.
@@ -772,7 +810,7 @@ sowie tat- und fallbezogene Informationen und Verwaltungsdaten verarbeiten, auch
 § 53b. Die Fundbehörde ist ermächtigt, alle für die Ausfolgung des Fundes an den Eigentümer oder rechtmäßigen Besitzer oder allenfalls an den Finder maßgeblichen personenbezogenen Daten zu ermitteln und weiterzuverarbeiten.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40179885","since":"2016-07-01","amended_by":"BGBl. I Nr. 5/2016"} -->
+<!-- {"label":"§ 54","id":"NOR40185361","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
 
 **Besondere Bestimmungen für die Ermittlung**
 § 54. (1) Sollen personenbezogene Daten durch Einholen von Auskünften ermittelt werden, so haben die Sicherheitsbehörden auf den amtlichen Charakter sowie auf die Freiwilligkeit der Mitwirkung hinzuweisen. Der Hinweis kann unterbleiben, wenn wegen wiederholter Kontakte über diese Umstände kein Zweifel besteht.
@@ -783,7 +821,7 @@ sowie tat- und fallbezogene Informationen und Verwaltungsdaten verarbeiten, auch
 (2a) Zur Unterstützung der Observation gemäß § 54 Abs. 2 ist der Einsatz technischer Mittel, die im Wege der Übertragung von Signalen die Feststellung des räumlichen Bereichs ermöglichen, in dem sich die beobachtete Person oder der beobachtete Gegenstand befindet, zulässig, wenn die Observation sonst aussichtslos oder erheblich erschwert wäre.
 (3) Das Einholen von Auskünften durch die Sicherheitsbehörde ohne Hinweis gemäß Abs. 1 oder im Auftrag der Sicherheitsbehörde durch andere Personen (Vertrauenspersonen), die ihren Auftrag weder offen legen noch erkennen lassen, ist zulässig, wenn sonst die Abwehr gefährlicher Angriffe oder krimineller Verbindungen gefährdet oder erheblich erschwert wäre (verdeckte Ermittlung). Wohnungen und andere vom Hausrecht geschützte Räume dürfen im Rahmen einer verdeckten Ermittlung nur im Einverständnis mit dem Inhaber betreten werden; dieses darf nicht durch Täuschung über eine Zutrittsberechtigung herbeigeführt werden.
 (3a) Die Vertrauensperson ist von der Sicherheitsbehörde zu führen und regelmäßig zu überwachen. Ihr Einsatz und dessen nähere Umstände sowie Auskünfte und Mitteilungen, die durch sie erlangt werden, sind zu dokumentieren (§ 13a), sofern diese für die Aufgabenerfüllung von Bedeutung sein können. § 54a gilt für verdeckte Ermittlungen durch Vertrauenspersonen nicht.
-(4) Die Ermittlung personenbezogener Daten mit Bild- und Tonaufzeichnungsgeräten ist nur für die Abwehr gefährlicher Angriffe oder krimineller Verbindungen zulässig; sie darf unter den Voraussetzungen des Abs. 3 auch verdeckt erfolgen. Das Fernmeldegeheimnis bleibt unberührt. Unzulässig ist die Ermittlung personenbezogener Daten jedoch
+(4) Die Ermittlung personenbezogener Daten mit Bild- und Tonaufzeichnungsgeräten ist nur für die Abwehr gefährlicher Angriffe oder krimineller Verbindungen zulässig; sie darf unter den Voraussetzungen des Abs. 3 erster Satz auch verdeckt erfolgen. Das Fernmeldegeheimnis bleibt unberührt. Unzulässig ist die Ermittlung personenbezogener Daten jedoch
 - 1. mit Tonaufzeichnungsgeräten, um nichtöffentliche und nicht in Anwesenheit eines Ermittelnden erfolgende Äußerungen aufzuzeichnen;
 - 2. mit Bildaufzeichnungsgeräten, um nichtöffentliches und nicht im Wahrnehmungsbereich eines Ermittelnden erfolgendes Verhalten aufzuzeichnen.
 (4a) Die verdeckte Ermittlung (Abs. 3) und der Einsatz von Bild- und Tonaufzeichnungsgeräten (Abs. 4) sind zur Abwehr einer kriminellen Verbindung nur zulässig, wenn die Begehung von mit beträchtlicher Strafe bedrohten Handlungen (§ 17) zu erwarten ist. Bei jeglichem Einsatz von Bild- und Tonaufzeichnungsgeräten ist besonders darauf zu achten, dass Eingriffe in die Privatsphäre der Betroffenen die Verhältnismäßigkeit (§ 29) zum Anlass wahren.
@@ -883,12 +921,12 @@ Die §§ 8 und 9 DSG 2000 sind nicht anzuwenden. Für die Übermittlung personen
 Vor Abschluss des Vertrages durch den Bundesminister für Inneres ist der Datenschutzrat zu hören. Von der Behörde gemäß Abs. 1 Z 3a übermittelte Daten sowie vom Vertragspartner gemäß Z 4 angefertigte Protokolle sind vom Österreichischen Fußballbund und der Österreichischen Fußball-Bundesliga mit Ablauf eines gemäß Abs. 1 Z 3a verhängten Sportstättenbetretungsverbotes, spätestens aber nach Ablauf von zwei Jahren ab dem Zeitpunkt der Übermittlung zu löschen. Hat der jeweilige Vertragspartner innerhalb von sechs Monaten ab dem Zeitpunkt der Übermittlung kein Sportstättenbetretungsverbot gegen den Betroffenen verhängt, sind die Daten und Protokolle mit Ablauf dieser Frist zu löschen. Der Betroffene ist von der Sicherheitsbehörde von Datenübermittlungen nach Abs. 1 Z 3a schriftlich zu verständigen. Sicherheitsbehörden sind ermächtigt zu überprüfen, ob die Vertragspartner ihren Pflichten nach Z 1 bis 4 nachkommen. Kommt ein Vertragspartner einer Pflicht nach Z 1 bis 5 nicht nach, ist eine erneute Datenübermittlung an diesen erst nach Ablauf von drei Jahren ab Feststellung der Vertragsverletzung zulässig.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40162540","since":"2014-07-01","amended_by":"BGBl. I Nr. 43/2014"} -->
+<!-- {"label":"§ 57","id":"NOR40185362","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
 
 **Zentrale Informationssammlung; Zulässigkeit der Ermittlung, Verarbeitung und Übermittlung**
 § 57. (1) Soweit dies jeweils für die Erreichung des Zweckes der Datenanwendung erforderlich ist, dürfen die Sicherheitsbehörden Namen, Geschlecht, frühere Namen, Staatsangehörigkeit, Geburtsdatum, Geburtsort und Wohnanschrift, Namen der Eltern und Aliasdaten sowie ein Lichtbild eines Menschen ermitteln und im Rahmen einer Zentralen Informationssammlung samt dem für die Speicherung maßgeblichen Grund, einer allenfalls vorhandenen Beschreibung des Aussehens eines Menschen und seiner Kleidung sowie einem Hinweis auf bereits vorhandene, gemäß § 75 Abs. 1 verarbeitete erkennungsdienstliche Daten und einem allenfalls erforderlichen Hinweis auf das gebotene Einschreiten für Auskünfte auch an andere Behörden verarbeiten, wenn
 - 1. gegen den Betroffenen ein inländischer richterlicher Befehl, eine Anordnung der Staatsanwaltschaft auf Grund einer gerichtlichen Bewilligung gemäß § 171 StPO sowie eine Anordnung der Staatsanwaltschaft gemäß § 169 StPO oder eine Anordnung des Vorsitzenden eines finanzbehördlichen Spruchsenates zur Ermittlung des Aufenthaltes oder zur Festnahme besteht;
-- 2. gegen den Betroffenen ein sicherheitsbehördlicher Befehl zur Festnahme gemäß § 171 Abs. 2 StPO besteht;
+- 2. aufgrund der Gesamtbeurteilung des Betroffenen, insbesondere aufgrund der bisher von ihm begangenen Straftaten, zu befürchten ist, er werde künftig eine mit beträchtlicher Strafe bedrohte Handlung nach dem Anhang I Teil A zum Bundesgesetz über die justizielle Zusammenarbeit in Strafsachen mit den Mitgliedstaaten der Europäischen Union – EU-JZG, BGBl. I Nr. 36/2004, oder nach § 6 Abs. 2 PStSG begehen;
 - 3. gegen den Betroffenen ein Vorführbefehl nach dem Strafvollzugsgesetz, BGBl. Nr. 144/1969, besteht;
 - 4. gegen den Betroffenen ein ausländischer richterlicher Befehl zur Festnahme oder eine andere, nach den Formvorschriften des ersuchenden Staates getroffene Anordnung mit gleicher Rechtswirkung besteht, die im Inland wirksam ist;
 - 5. gegen den Betroffenen im Zusammenhang mit der Abwehr oder Aufklärung gefährlicher Angriffe oder mit der Abwehr krimineller Verbindungen ermittelt wird;
@@ -901,16 +939,16 @@ Vor Abschluss des Vertrages durch den Bundesminister für Inneres ist der Datens
 - 11. der Betroffene einen gefährlichen Angriff begangen hat und zu befürchten ist, er werde im Falle einer gegen ihn geführten Amtshandlung einen gefährlichen Angriff gegen Leben, Gesundheit oder Freiheit begehen;
 - 11a. der Betroffene im Zusammenhang mit einer Sportgroßveranstaltung einen gefährlichen Angriff gegen Leben, Gesundheit oder Eigentum unter Anwendung von Gewalt, nach dem Verbotsgesetz oder § 283 StGB begangen hat und auf Grund bestimmter Tatsachen zu befürchten ist, er werde bei künftigen Sportgroßveranstaltungen weitere derartige gefährliche Angriffe begehen und dies für die Zwecke des § 49a erforderlich ist; dies gilt auch bei vergleichbaren Sachverhalten über Mitteilung einer ausländischen Sicherheitsbehörde;
 - 12. der Betroffene einen ausländischen Reisepass oder Passersatz verloren hat oder ihm ein solcher entfremdet wurde.
-(2) Wenn der Zweck einer Datenverarbeitung nicht in der Speicherung von Personendatensätzen gemäß Abs. 1 besteht, dürfen die Sicherheitsbehörden Namen, Geschlecht, Geburtsdatum sowie Geburtsort und Wohnanschrift von Menschen erfassen und zusammen mit Sachen oder rechtserheblichen Tatsachen im Rahmen der Zentralen Informationssammlung für Auskünfte auch an andere Behörden speichern, sofern dies für die Erreichung des Zweckes der Datenverarbeitung erforderlich ist.
-(3) Die Sicherheitsbehörden sind ermächtigt, die von ihnen in der Zentralen Informationssammlung gespeicherten Daten zu benützen. Übermittlungen der gemäß Abs. 1 und Abs. 2 verarbeiteten Daten sind an Behörden für Zwecke der Sicherheitsverwaltung und der Strafrechtspflege zulässig und Übermittlungen der gemäß Abs. 1 verarbeiteten Daten sind an Behörden in Angelegenheiten der Verleihung (Zusicherung) der Staatsbürgerschaft zulässig. Im Übrigen sind Übermittlungen nur zulässig, wenn hiefür eine ausdrückliche gesetzliche Ermächtigung besteht.
+(2) Wenn der Zweck einer Datenverarbeitung nicht in der Speicherung von Personendatensätzen gemäß Abs. 1 besteht, dürfen die Sicherheitsbehörden Namen, Geschlecht, Geburtsdatum sowie Geburtsort und Wohnanschrift von Menschen erfassen und zusammen mit Sachen oder rechtserheblichen Tatsachen im Rahmen der Zentralen Informationssammlung für Auskünfte auch an andere Behörden speichern, sofern dies für die Erreichung des Zweckes der Datenverarbeitung erforderlich ist. Der Bundesminister für Inneres ist ermächtigt, nach diesem Absatz verarbeitete Daten mit den Daten zugelassener Kraftfahrzeuge und Anhänger (§§ 37 ff Kraftfahrgesetz 1967 – KFG 1967, BGBl. Nr. 267/1967), die in der zentralen Zulassungsevidenz gemäß § 47 Abs. 4 KFG 1967 verarbeitet werden, zu vergleichen.
+(3) Die Sicherheitsbehörden sind ermächtigt, die von ihnen in der Zentralen Informationssammlung gespeicherten Daten zu benützen und zu vergleichen. Abfragen und Übermittlungen der gemäß Abs. 1 und Abs. 2 verarbeiteten Daten sind an Behörden für Zwecke der Sicherheitsverwaltung, des Asyl- und Fremdenwesens sowie der Strafrechtspflege zulässig. Abfragen und Übermittlungen der gemäß Abs. 1 verarbeiteten Daten sind an Behörden in Angelegenheiten der Verleihung (Zusicherung) der Staatsbürgerschaft zulässig. Im Übrigen sind Übermittlungen nur zulässig, wenn hiefür eine ausdrückliche gesetzliche Ermächtigung besteht.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40136950","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
+<!-- {"label":"§ 58","id":"NOR40185363","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
 
 **Zentrale Informationssammlung; Sperren des Zugriffes und Löschen**
 § 58. (1) Personenbezogene Daten, die gemäß § 57 Abs. 1 evident gehalten werden, sind für Zugriffe der Sicherheitsbehörden als Auftraggeber zu sperren
 - 1. in den Fällen der Z 1 zwei Jahre nach Widerruf des richterlichen Befehles oder der finanzbehördlichen Anordnung;
-- 2. in den Fällen der Z 2 nach Widerruf des sicherheitsbehördlichen Befehles, spätestens jedoch 24 Stunden nach Aufnahme in die Zentrale Informationssammlung;
+- 2. in den Fällen der Z 2 spätestens ein Jahr nach der Aufnahme in die Zentrale Informationssammlung, es sei denn, der für die Speicherung maßgebliche Grund besteht weiterhin;
 - 3. in den Fällen der Z 3 nach Widerruf des Vorführbefehles;
 - 4. in den Fällen der Z 4 zwei Jahre nach Widerruf des richterlichen Befehles oder der mit gleicher Rechtswirkung ausgestatteten Anordnung;
 - 5. in den Fällen der Z 5, wenn der Angriff abgewehrt oder aufgeklärt worden ist oder wenn der Betroffene sonst für die allgemeine Gefahr nicht mehr maßgeblich ist;
@@ -1004,25 +1042,25 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 104/2002)
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40162541","since":"2014-07-01","amended_by":"BGBl. I Nr. 43/2014"} -->
+<!-- {"label":"§ 64","id":"NOR40185364","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
 
 **3. Hauptstück**
 **Erkennungsdienst**
 **Begriffsbestimmungen**
 § 64. (1) Erkennungsdienst ist das Ermitteln personenbezogener Daten durch erkennungsdienstliche Maßnahmen sowie das weitere Verarbeiten und Übermitteln dieser Daten.
-(2) Erkennungsdienstliche Maßnahmen sind technische Verfahren zur Feststellung von Merkmalen eines Menschen, die seine Wiedererkennung ermöglichen, wie insbesondere die Abnahme von Papillarlinienabdrücken, die Vornahme von Mundhöhlenabstrichen, die Herstellung von Abbildungen, die Feststellung äußerlicher körperlicher Merkmale, die Vornahme von Messungen oder die Erhebung von Stimm- oder Schriftproben.
+(2) Erkennungsdienstliche Maßnahmen sind technische Verfahren zur Feststellung von Merkmalen eines Menschen zum Zweck der Wiedererkennung, wie insbesondere die Abnahme von Papillarlinienabdrücken, die Vornahme von Mundhöhlenabstrichen, die Herstellung von Abbildungen, die Feststellung äußerlicher körperlicher Merkmale, die Vornahme von Messungen oder die Erhebung von Stimm- oder Schriftproben.
 (3) Erkennungsdienstliche Behandlung ist das Ermitteln personenbezogener Daten durch erkennungsdienstliche Maßnahmen, an dem der Betroffene mitzuwirken hat.
 (4) Erkennungsdienstliche Daten sind personenbezogene Daten, die durch erkennungsdienstliche Maßnahmen ermittelt worden sind.
 (5) Personsfeststellung ist eine abgesicherte und plausible Zuordnung erkennungsdienstlicher Daten zu Namen, Geschlecht, Geburtsdatum, Geburtsort und Namen der Eltern eines Menschen.
 (6) Soweit die Zulässigkeit einer Maßnahme nach diesem Hauptstück vom Verdacht abhängt, der Betroffene habe eine mit gerichtlicher Strafe bedrohte vorsätzliche Handlung begangen, bleibt diese Voraussetzung auch nach einer rechtskräftigen Verurteilung wegen der entsprechenden gerichtlich strafbaren Handlung (§ 16 Abs. 2) bestehen.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40162542","since":"2014-07-01","amended_by":"BGBl. I Nr. 43/2014"} -->
+<!-- {"label":"§ 65","id":"NOR40185365","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
 
 **Erkennungsdienstliche Behandlung**
 § 65. (1) Die Sicherheitsbehörden sind ermächtigt, einen Menschen, der im Verdacht steht, eine mit gerichtlicher Strafe bedrohte vorsätzliche Handlung begangen zu haben, erkennungsdienstlich zu behandeln, wenn er im Rahmen einer kriminellen Verbindung tätig wurde oder dies wegen der Art oder Ausführung der Tat oder der Persönlichkeit des Betroffenen zur Vorbeugung gefährlicher Angriffe erforderlich scheint.
 (2) Die Sicherheitsbehörden sind ermächtigt, im Zusammenhang mit der Klärung der Umstände eines bestimmten gefährlichen Angriffes Menschen erkennungsdienstlich zu behandeln, wenn diese nicht im Verdacht stehen, den gefährlichen Angriff begangen zu haben, aber Gelegenheit hatten, Spuren zu hinterlassen, soweit dies zur Auswertung vorhandener Spuren notwendig ist.
-(3) Die Sicherheitsbehörden sind ermächtigt, Menschen erkennungsdienstlich zu behandeln, deren Identität gemäß § 35 Abs. 1 Z 3 festgestellt werden muß und die über ihre Identität keine ausreichenden Aussagen machen wollen oder können, sofern eine Anknüpfung an andere Umstände nicht möglich ist oder unverhältnismäßig wäre.
+(3) Die Sicherheitsbehörden sind ermächtigt, Menschen erkennungsdienstlich zu behandeln, deren Identität gemäß § 35 Abs. 1 festgestellt werden muß, sofern eine Anknüpfung an andere Umstände nicht möglich ist oder unverhältnismäßig wäre.
 (4) Wer erkennungsdienstlich zu behandeln ist, hat an den dafür erforderlichen Handlungen mitzuwirken.
 (5) Die Sicherheitsbehörden haben jeden, den sie erkennungsdienstlich behandeln, schriftlich darüber in Kenntnis zu setzen, wie lange erkennungsdienstliche Daten aufbewahrt werden und welche Möglichkeiten vorzeitiger Löschung bestehen. In den Fällen des § 75 Abs. 1 letzter Satz ist der Betroffene über die Verarbeitung seiner Daten in einer den Umständen entsprechenden Weise in Kenntnis zu setzen.
 (6) Die Sicherheitsbehörden sind ermächtigt, Namen, Geschlecht, frühere Namen, Geburtsdatum, Geburtsort, Staatsangehörigkeit, Namen der Eltern, Ausstellungsbehörde, Ausstellungsdatum und Nummer mitgeführter Dokumente, allfällige Hinweise über die Gefährlichkeit beim Einschreiten einschließlich sensibler Daten, soweit deren Verwendung zur Wahrung lebenswichtiger Interessen anderer notwendig ist und Aliasdaten eines Menschen (erkennungsdienstliche Identitätsdaten), den sie erkennungsdienstlich behandelt haben, zu ermitteln und zusammen mit den erkennungsdienstlichen Daten und mit dem für die Ermittlung maßgeblichen Grund zu verarbeiten. In den Fällen des Abs. 1 sind die Sicherheitsbehörden ermächtigt, eine Personsfeststellung vorzunehmen.
@@ -1041,10 +1079,10 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 (2) Besteht die Vermutung, vorhandene Spuren eines gefährlichen Angriffes seien von jemandem hinterlassen worden, der danach verstorben ist, so können die Sicherheitsbehörden diesen Verdacht durch erkennungsdienstliche Maßnahmen an der Leiche überprüfen.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40162543","since":"2014-07-01","amended_by":"BGBl. I Nr. 43/2014"} -->
+<!-- {"label":"§ 67","id":"NOR40185366","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
 
 **DNA-Untersuchungen**
-§ 67. (1) Eine erkennungsdienstliche Behandlung, bei der die DNA eines Menschen ermittelt werden soll, ist zulässig, wenn der Betroffene im Verdacht steht, eine mit mindestens einjähriger Freiheitsstrafe bedrohte vorsätzliche gerichtlich strafbare Handlung begangen zu haben und wegen der Art oder Ausführung der Tat oder der Persönlichkeit des Betroffenen zu befürchten ist, er werde gefährliche Angriffe begehen und dabei Spuren hinterlassen, die seine Wiedererkennung auf Grund der ermittelten genetischen Information ermöglichen würden. Soweit dies zur Auswertung vorhandener DNA-Spuren erforderlich ist, darf eine solche erkennungsdienstliche Behandlung auch bei Menschen iSd § 65 Abs. 2 erfolgen. Im Übrigen gilt § 65 Abs. 4 bis 6.
+§ 67. (1) Eine erkennungsdienstliche Behandlung, bei der die DNA eines Menschen ermittelt werden soll, ist zulässig, wenn der Betroffene im Verdacht steht, eine strafbare Handlung gegen die sexuelle Integrität und Selbstbestimmung oder eine mit mindestens einjähriger Freiheitsstrafe bedrohte vorsätzliche gerichtlich strafbare Handlung begangen zu haben und wegen der Art oder Ausführung der Tat oder der Persönlichkeit des Betroffenen zu befürchten ist, er werde gefährliche Angriffe begehen und dabei Spuren hinterlassen, die seine Wiedererkennung auf Grund der ermittelten genetischen Information ermöglichen würden. Soweit dies zur Auswertung vorhandener DNA-Spuren erforderlich ist, darf eine solche erkennungsdienstliche Behandlung auch bei Menschen iSd § 65 Abs. 2 erfolgen. Im Übrigen gilt § 65 Abs. 4 bis 6.
 (1a) Eine erkennungsdienstliche Maßnahme in Bezug auf Abgängige (§ 65a) und an Leichen (§ 66) darf auch die Ermittlung der DNA umfassen.
 (2) Genetische Information, die durch erkennungsdienstliche Maßnahmen ermittelt wurde, darf ausschließlich für Zwecke des Erkennungsdienstes ausgewertet werden. Die molekulargenetische Untersuchung hat durch einen Dienstleister zu erfolgen, dem zwar das gesamte Untersuchungsmaterial auszufolgen, nicht aber erkennungsdienstliche Identitätsdaten des Betroffenen zu übermitteln sind.
 (3) Die Sicherheitsbehörden haben vertraglich dafür vorzusorgen, daß der Dienstleister nur jene Bereiche in der DNA untersucht, die der Wiedererkennung dienen, sowie dafür, daß er das Untersuchungsmaterial vernichtet, wenn die Sicherheitsbehörde zur Löschung der erkennungsdienstlichen Daten verpflichtet ist.
@@ -1143,11 +1181,11 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 13/2012)
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40167391","since":"2014-12-24","amended_by":"BGBl. I Nr. 97/2014"} -->
+<!-- {"label":"§ 77","id":"NOR40185367","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
 
 **Verfahren**
 § 77. (1) Die Behörde hat einen Menschen, den sie einer erkennungsdienstlichen Behandlung zu unterziehen hat, unter Bekanntgabe des maßgeblichen Grundes formlos hiezu aufzufordern.
-(2) Kommt der Betroffene der Aufforderung gemäß Abs. 1 nicht nach, so ist ihm die Verpflichtung gemäß § 65 Abs. 4 bescheidmäßig aufzuerlegen. Eines Bescheides bedarf es dann nicht, wenn der Betroffene auch aus dem für die erkennungsdienstliche Behandlung maßgeblichen Grunde angehalten wird.
+(2) Kommt der Betroffene der Aufforderung gemäß Abs. 1 nicht nach, so ist ihm die Verpflichtung gemäß § 65 Abs. 4 bescheidmäßig aufzuerlegen. Eines Bescheides bedarf es dann nicht, wenn der Betroffene auch aus dem für die erkennungsdienstliche Behandlung maßgeblichen Grunde angehalten wird oder zur Vernehmung nach der StPO bereits in der Dienststelle anwesend ist.
 (3) Wurde wegen des für die erkennungsdienstliche Behandlung maßgeblichen Verdachtes eine Anzeige an die Staatsanwaltschaft erstattet, so gelten die im Dienste der Strafjustiz geführten Erhebungen als Ermittlungsverfahren (§ 39 AVG) zur Erlassung des Bescheides. Dieser kann in solchen Fällen mit einer Ladung (§ 19 AVG) zur erkennungsdienstlichen Behandlung verbunden werden.
 (4) Steht die Verpflichtung zur Mitwirkung gemäß § 65 Abs. 4 fest, so kann der Betroffene, wenn er angehalten wird, zur erkennungsdienstlichen Behandlung vorgeführt werden.
 
@@ -1173,12 +1211,12 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 (2) Die Auskunft ist von jener Landespolizeidirektion zu erteilen, in deren Wirkungsbereich die erkennungsdienstlichen Daten verarbeitet werden, wurden die Daten vom Bundesminister für Inneres verarbeitet, von diesem.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40136960","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
+<!-- {"label":"§ 81","id":"NOR40185368","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
 
 **5. Teil**
 **Strafbestimmungen**
 **Störung der öffentlichen Ordnung**
-§ 81. (1) Wer durch besonders rücksichtsloses Verhalten die öffentliche Ordnung ungerechtfertigt stört, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 350 Euro zu bestrafen. Anstelle einer Geldstrafe kann bei Vorliegen erschwerender Umstände eine Freiheitsstrafe bis zu einer Woche, im Wiederholungsfall bis zu zwei Wochen verhängt werden.
+§ 81. (1) Wer durch ein Verhalten, das geeignet ist, berechtigtes Ärgernis zu erregen, die öffentliche Ordnung stört, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro zu bestrafen, es sei denn, das Verhalten ist gerechtfertigt, insbesondere durch die Inanspruchnahme eines verfassungsgesetzlich gewährleisteten Rechts. Anstelle einer Geldstrafe kann bei Vorliegen erschwerender Umstände eine Freiheitsstrafe bis zu einer Woche, im Wiederholungsfall bis zu zwei Wochen verhängt werden.
 (2) Von der Festnahme eines Menschen, der bei einer Störung der öffentlichen Ordnung auf frischer Tat betreten wurde und der trotz Abmahnung in der Fortsetzung der strafbaren Handlung verharrt oder sie zu wiederholen sucht (§ 35 Z 3 VStG), haben die Organe des öffentlichen Sicherheitsdienstes abzusehen, wenn die Fortsetzung oder Wiederholung der Störung durch Anwendung eines oder beider gelinderer Mittel (Abs. 3) verhindert werden kann.
 (3) Als gelindere Mittel kommen folgende Maßnahmen der unmittelbaren Befehls- und Zwangsgewalt in Betracht:
 - 1. die Wegweisung des Störers vom öffentlichen Ort;
@@ -1190,24 +1228,24 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 (6) Wird ein Verlangen (Abs. 4) nicht binnen sechs Monaten gestellt oder unterläßt es der innerhalb dieser Zeit nachweislich hiezu aufgeforderte Berechtigte (Abs. 4 Z 1 oder 2), die Sachen von der Behörde abzuholen, so gelten sie als verfallen. Im übrigen ist § 43 Abs. 2 sinngemäß anzuwenden.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40136961","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
+<!-- {"label":"§ 82","id":"NOR40185369","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
 
-**Aggressives Verhalten gegenüber Organen der öffentlichen Aufsicht oder gegenüber Militärwachen**
-§ 82. (1) Wer sich trotz vorausgegangener Abmahnung gegenüber einem Organ der öffentlichen Aufsicht oder gegenüber einem militärischen Organ im Wachdienst, während diese ihre gesetzlichen Aufgaben wahrnehmen, aggressiv verhält und dadurch eine Amtshandlung behindert, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 350 Euro zu bestrafen. Anstelle einer Geldstrafe kann bei Vorliegen erschwerender Umstände eine Freiheitsstrafe bis zu einer Woche, im Wiederholungsfall bis zu zwei Wochen verhängt werden.
+**Aggressives Verhalten gegenüber Organen der öffentlichen Aufsicht oder gegenüber militärischen Organen im Wachdienst**
+§ 82. (1) Wer sich trotz vorausgegangener Abmahnung gegenüber einem Organ der öffentlichen Aufsicht oder gegenüber einem militärischen Organ im Wachdienst, während diese ihre gesetzlichen Aufgaben wahrnehmen, aggressiv verhält, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro zu bestrafen. Anstelle einer Geldstrafe kann bei Vorliegen erschwerender Umstände eine Freiheitsstrafe bis zu einer Woche, im Wiederholungsfall bis zu zwei Wochen verhängt werden.
 (2) Eine Bestrafung nach Abs. 1 schließt eine Bestrafung wegen derselben Tat nach § 81 aus.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40136962","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
+<!-- {"label":"§ 83","id":"NOR40185370","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
 
 **Begehung einer Verwaltungsübertretung in einem die Zurechnungsfähigkeit ausschließenden Rauschzustand**
-§ 83. (1) Wer sich in einen die Zurechnungsfähigkeit ausschließenden Rauschzustand versetzt und in diesem Zustand eine Tat begeht, die ihm außer diesem Zustand als Verwaltungsübertretung zugerechnet würde, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 350 Euro zu bestrafen.
+§ 83. (1) Wer sich in einen die Zurechnungsfähigkeit ausschließenden Rauschzustand versetzt und in diesem Zustand eine Tat begeht, die ihm außer diesem Zustand als Verwaltungsübertretung zugerechnet würde, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro zu bestrafen.
 (2) Bei Vorliegen erschwerender Umstände kann anstelle einer Geldstrafe eine Freiheitsstrafe bis zu zwei Wochen verhängt werden. Die Strafe darf jedoch nach Art und Maß nicht strenger sein, als sie das Gesetz für die im Rauschzustand begangene Tat (begangenen Taten) androht.
 
 ## § 83a
-<!-- {"label":"§ 83a","id":"NOR40136963","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
+<!-- {"label":"§ 83a","id":"NOR40185371","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
 
 **Unbefugtes Tragen von Uniformen**
-§ 83a. (1) Wer, außer für szenische Zwecke, die gemäß Abs. 2 bezeichneten Uniformen oder Uniformteile eines Organes des öffentlichen Sicherheitsdienstes (§ 5 Abs. 2 Z 1 und 3) an einem öffentlichen Ort (§ 27 Abs. 2) trägt, ohne ein solches Organ zu sein, oder sonst durch Gesetz oder Verordnung dazu ermächtigt zu sein, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro, im Falle der Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen. Gleiches gilt für das Tragen einer Uniform oder von Uniformteilen, die auf Grund ihrer Farbgebung und Ausführung geeignet sind, den Anschein einer gemäß Abs. 2 bezeichneten Uniform oder eines Uniformteiles zu erwecken.
+§ 83a. (1) Wer, außer für szenische Zwecke, die gemäß Abs. 2 bezeichneten Uniformen oder Uniformteile eines Organes des öffentlichen Sicherheitsdienstes des Bundesministeriums für Inneres oder der Landespolizeidirektion an einem öffentlichen Ort (§ 27 Abs. 2) trägt, ohne ein solches Organ zu sein, oder sonst durch Gesetz oder Verordnung dazu ermächtigt zu sein, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro, im Falle der Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen. Gleiches gilt für das Tragen einer Uniform oder von Uniformteilen, die auf Grund ihrer Farbgebung und Ausführung geeignet sind, den Anschein einer gemäß Abs. 2 bezeichneten Uniform oder eines Uniformteiles zu erwecken.
 (2) Der Bundesminister für Inneres bezeichnet durch Verordnung die Uniformen oder Uniformteile im Sinne des Abs. 1.
 
 ## § 83b
@@ -1218,7 +1256,7 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 (2) Der Bundesminister für Inneres bezeichnet durch Verordnung die im Sinne des Abs. 1 geschützten grafischen Darstellungen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40154233","since":"2013-09-01","amended_by":"BGBl. I Nr. 152/2013"} -->
+<!-- {"label":"§ 84","id":"NOR40185372","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
 
 **Sonstige Verwaltungsübertretungen**
 § 84. (1) Wer
@@ -1229,7 +1267,7 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 - 5. trotz eines Betretungsverbotes einen Sicherheitsbereich bei Sportgroßveranstaltungen nach § 49a betritt oder
 - 6. einem mit Verordnung gemäß § 37 Abs. 1 angeordneten Betretungsverbot zuwiderhandelt,
 begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro, im Falle ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen.
-(1a) Wer einer Meldeauflage nicht nachkommt oder die amtliche Belehrung nach § 49c behindert oder stört, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro, im Wiederholungsfall mit Geldstrafe bis zu 2 300 Euro, im Falle ihrer Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
+(1a) Wer einer präventiven Rechtsaufklärung nach § 38a Abs. 6a, einer Meldeverpflichtung zur Normverdeutlichung nach § 38b, einer Meldeauflage nach § 49c, einer Gefährderansprache zur Deradikalisierung nach § 49d oder einer Meldeverpflichtung nach § 49e nicht nachkommt oder die amtliche Belehrung nach § 38a Abs. 6a, § 38b, § 49c oder § 49d behindert oder stört, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro, im Wiederholungsfall mit Geldstrafe bis zu 2 300 Euro, im Falle ihrer Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
 (2) Von der Festnahme eines Menschen, der bei einer Verwaltungsübertretung gemäß Abs. 1 auf frischer Tat betreten wurde und der trotz Abmahnung in der Fortsetzung der strafbaren Handlung verharrt oder sie zu wiederholen sucht (§ 35 Z 3 VStG), haben die Organe des öffentlichen Sicherheitsdienstes abzusehen, wenn weiteres gleichartiges strafbares Handeln durch Anwendung eines oder beider gelinderer Mittel nach § 81 Abs. 3 verhindert werden kann. In solchen Fällen ist § 81 Abs. 4 bis 6 sinngemäß anzuwenden.
 
 ## § 85
@@ -1309,11 +1347,11 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro, im F
 (3) Der Bundesminister für Inneres stellt dem Rechtsschutzbeauftragten und seinen Stellvertretern die zur Bewältigung der administrativen Tätigkeit notwendigen Personal- und Sacherfordernisse zur Verfügung, wobei diese den jeweiligen gesetzlichen Aufgaben adäquat anzupassen sind. Zur Gewährung der Unabhängigkeit sind dem Rechtsschutzbeauftragten Büroräumlichkeiten außerhalb des Raumverbundes der Generaldirektion für die öffentliche Sicherheit oder einer ihr nachgeordneten Sicherheitsbehörde zur Verfügung zu stellen. Dem Rechtsschutzbeauftragten und seinen Stellvertretern gebührt für die Erfüllung ihrer Aufgaben eine Entschädigung. Der Bundesminister für Inneres ist ermächtigt, mit Verordnung Pauschalsätze für die Bemessung dieser Entschädigung festzusetzen.
 
 ## § 91c
-<!-- {"label":"§ 91c","id":"NOR40179878","since":"2016-07-01","amended_by":"BGBl. I Nr. 5/2016"} -->
+<!-- {"label":"§ 91c","id":"NOR40185373","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
 
 **Befassung des Rechtsschutzbeauftragten**
 § 91c. (1) Die Sicherheitsbehörden sind verpflichtet, den Rechtsschutzbeauftragten von jeder Ermittlung personenbezogener Daten durch Observation (§ 54 Abs. 2) und deren technische Unterstützung (§ 54 Abs. 2a), durch verdeckte Ermittlung (§ 54 Abs. 3 und 3a), durch den verdeckten Einsatz von Bild- oder Tonaufzeichnungsgeräten (§ 54 Abs. 4), durch Verarbeiten von Daten, die andere mittels Einsatz von Bild- und Tonaufzeichnungsgeräten er- und übermittelt haben (§ 53 Abs. 5) unter Angabe der für die Ermittlung wesentlichen Gründe in Kenntnis zu setzen. Darüber hinaus ist der Rechtsschutzbeauftragte über Auskunftsverlangen (§ 53 Abs. 3a Z 2 bis 4 und 3b), die Information Betroffener (§ 53 Abs. 3c), den Einsatz technischer Mittel zur Lokalisierung einer Endeinrichtung (§ 53 Abs. 3b) sowie den Einsatz von Kennzeichenerkennungsgeräten (§ 54 Abs. 4b) ehestmöglich zu informieren. Dem Rechtschutzbeauftragten obliegt die Prüfung der nach diesem Absatz erstatteten Meldungen.
-(2) Sicherheitsbehörden, die die Überwachung öffentlicher Orte mit Bild- und Tonaufzeichnungsgeräten im Sinne des § 54 Abs. 6 und 7, eine Datenverwendung nach § 53 Abs. 1 Z 7 oder die Führung einer Datenanwendung gemäß § 53a Abs. 2 und 6 beabsichtigen, haben unverzüglich den Bundesminister für Inneres zu verständigen. Dieser hat dem Rechtsschutzbeauftragten Gelegenheit zur Äußerung binnen drei Tagen zu geben. Der tatsächliche Einsatz der Bild- und Tonaufzeichnungsgeräte oder die Aufnahme der Datenanwendung oder verwendung darf erst nach Ablauf dieser Frist oder Vorliegen einer entsprechenden Äußerung des Rechtsschutzbeauftragten erfolgen.
+(2) Sicherheitsbehörden, die die Überwachung öffentlicher Orte mit Bild- und Tonaufzeichnungsgeräten im Sinne des § 54 Abs. 6 und 7 oder die Führung einer Datenanwendung gemäß § 53a Abs. 2 und 6 beabsichtigen, haben unverzüglich den Bundesminister für Inneres zu verständigen. Dieser hat dem Rechtsschutzbeauftragten Gelegenheit zur Äußerung binnen drei Tagen zu geben. Der tatsächliche Einsatz der Bild- und Tonaufzeichnungsgeräte oder die Aufnahme der Datenanwendung darf erst nach Ablauf dieser Frist oder Vorliegen einer entsprechenden Äußerung des Rechtsschutzbeauftragten erfolgen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 5/2016)
 
 ## § 91d
