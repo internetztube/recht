@@ -719,6 +719,12 @@ erlauben, dezentral durchzuführen. Die Leistungen des Arbeitsmarktservice sind,
 - 2. ein Ausbildungsplatz im Rahmen einer überbetrieblichen Lehrausbildung,
 - 3. eine Ausbildung durch eine sonstige Maßnahme, sofern die Vermittlung der wesentlichen Inhalte des Berufsbildes des betreffenden Lehrberufs gewährleistet ist und das Ausbildungsziel im Wesentlichen den in der Prüfungsordnung dieses Lehrberufes gestellten Anforderungen entspricht.
 
+## § 38f
+<!-- {"label":"§ 38f","id":"NOR40185391","since":"2016-08-01","amended_by":"BGBl. I Nr. 62/2016"} -->
+
+**Beitrag zur Erfüllung der Ausbildungspflicht**
+§ 38f. Das Arbeitsmarktservice hat Jugendliche bei der Erfüllung der Ausbildungspflicht bestmöglich zu unterstützen. Soweit sich dafür Maßnahmen gemäß § 38a, § 38d und § 38e als nicht ausreichend erweisen, sind zusätzliche arbeitsmarktpolitische Maßnahmen im erforderlichen Ausmaß bereitzustellen.
+
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12112683","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
 
