@@ -21,7 +21,7 @@ language_status: "official"
 (3) Soweit es für den Betrieb und eine angemessene Kapitalausstattung der Gesellschaft erforderlich ist, wird der Bundesminister für Finanzen ermächtigt, als Sacheinlage die Anteile, die der Bund an Abbaugesellschaften und Rechtsträgern gemäß § 1 Finanzmarktstabilitätsgesetz – FinStaG, BGBl. I Nr. 136/2008, hält oder die damit zusammenhängenden bestehenden Forderungen und Verbindlichkeiten oder eine Bareinlage in die Gesellschaft einzubringen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40175655","since":"2015-07-01","amended_by":"BGBl. I Nr. 127/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40185884","since":"2016-08-02","amended_by":"BGBl. I Nr. 69/2016"} -->
 
 **Unternehmensgegenstand**
 § 2. (1) Der Unternehmensgegenstand der Gesellschaft besteht in
@@ -33,6 +33,7 @@ language_status: "official"
 - 3. die Veräußerung und Abgabe von Anteilen und Vermögensrechten an Abbaugesellschaften und Rechtsträgern gemäß § 1 FinStaG,
 - 4. die Erbringung von Dienstleistungen, die für eine bestmögliche Verwertung des Vermögens und die Liquidation einer Abbaugesellschaft erforderlich oder zur Wahrung der in § 1 FinStaG genannten öffentlichen Interessen geboten sind und
 - 5. das Ergreifen von Maßnahmen, durch die die Abwicklung einer Abbaugesellschaft oder eines Rechtsträgers nach § 1 FinStaG sichergestellt wird. Die Maßnahmen müssen erforderlich sein, um eine beträchtliche Störung im Wirtschaftsleben Österreichs zu beheben, das gesamtwirtschaftliche Gleichgewicht sicherzustellen oder die österreichische Volkswirtschaft zu schützen, und geeignet sein, wesentlich zur Herstellung nachhaltig geordneter Haushalte im Sinne der Vereinbarung zwischen dem Bund, den Ländern und den Gemeinden über einen Österreichischen Stabilitätspakt 2012 – ÖStP 2012, BGBl. I Nr. 30/2013, beizutragen.
+- 6. die Erbringung von Dienstleistungen und das Ergreifen von Maßnahmen, die zur Wahrung der in § 1 FinStaG genannten öffentlichen Interessen geboten sind.
 (3) Die genannten Aufgaben sind in die Satzung der Gesellschaft aufzunehmen. Die Gesellschaft hat diese Aufgaben unter Beachtung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit auszuüben.
 (4) Abbaugesellschaften gemäß Abs. 1 sind
 - 1. die Abbaueinheit gemäß § 3 des Bundesgesetzes zur Schaffung einer Abbaueinheit (GSA), BGBl. I Nr. 51/2014,
