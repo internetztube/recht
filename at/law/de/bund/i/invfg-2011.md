@@ -349,7 +349,7 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäfte sowie der Art 
 (3) Die FMA kann mittels Verordnung unter Bedachtnahme auf die europäischen Gepflogenheiten nähere Kriterien im Hinblick auf die Mitarbeiterkategorien gemäß § 17a Abs. 1, auf welche die Vergütungspolitik und -praxis jedenfalls anzuwenden ist, die Kriterien zur Prüfung der erheblichen Bedeutung einer Verwaltungsgesellschaft sowie die in § 17c Abs. 1 genannten Grundsätze der Vergütungspolitik festlegen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40130767","since":"2011-07-01"} -->
+<!-- {"label":"§ 18","id":"NOR40185199","since":"2016-08-02","amended_by":"BGBl. I Nr. 76/2016"} -->
 
 **Persönliche Geschäfte**
 § 18. (1) Die Verwaltungsgesellschaft hat angemessene Vorkehrungen festzulegen, umzusetzen und aufrechtzuerhalten, die relevante Personen, deren Tätigkeiten zu einem Interessenkonflikt Anlass geben könnten, oder die aufgrund von Tätigkeiten, die sie für die Verwaltungsgesellschaft ausüben, Zugang zu Insider-Informationen im Sinne von § 48a Abs. 1 Z 1 Börsegesetz 1989 – BörseG (BGBl. Nr. 555/1989) oder zu anderen vertraulichen Informationen über OGAW oder über die mit oder für OGAW getätigten Geschäfte haben, daran hindern sollen,
@@ -2016,7 +2016,7 @@ zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktio
 Die Verwaltungsgesellschaften haben der FMA alle erforderlichen Auskünfte über die Grundlagen der Kostenbemessung zu erteilen.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR40155679","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 145","id":"NOR40185200","since":"2016-08-02","amended_by":"BGBl. I Nr. 76/2016"} -->
 
 **Datenschutz**
 § 145. (1) Die FMA und die Oesterreichische Nationalbank sind zur konventionellen und automatisierten Ermittlung und Verarbeitung von Daten im Sinne des DSG 2000 ermächtigt, soweit dies in ihrem Aufgabenbereich nach diesem Bundesgesetz liegt; dieser umfasst:
@@ -2736,7 +2736,7 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 - 3. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40173484","since":"2015-08-15","amended_by":"BGBl. I Nr. 115/2015"} -->
+<!-- {"label":"§ 200","id":"NOR40185951","since":"2016-08-02","amended_by":"BGBl. I Nr. 73/2016"} -->
 
 **Inkrafttreten**
 § 200. (1) Dieses Bundesgesetz tritt mit 1. September 2011 in Kraft.
@@ -2760,6 +2760,8 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 (16) § 14 Abs. 3, § 46 Abs. 1, § 60 Abs. 2, § 70 Abs. 4 Z 4, § 93 Abs. 2 Z 1, § 125 Abs. 3, § 136 Abs. 4 Z 2, § 140 Abs. 3, § 141 Abs. 3, § 151 Z 3a, § 195 Abs. 9 und § 196 Abs. 2 Z 10 und 17 bis 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2015 treten mit 1. September 2015 in Kraft. § 167 Abs. 5 tritt mit Ablauf des 31. August 2015 außer Kraft.
 (17) § 186 Abs. 2 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2015 gilt für Geschäftsjahre von den §§ 186 oder 188 unterliegenden Gebilden, die nach dem 30. September 2015 enden.
 (18) Das Inhaltsverzeichnis hinsichtlich der §§ 17a bis 17c, 42, 42a, 44a und 190a bis 190e samt Überschriften, § 3 Abs. 2 Z 33 und 34, § 10 Abs. 6, § 11 Abs. 5, § 17 Abs. 3 Z 6, §§ 17a bis 17c samt Überschriften, § 29 Abs. 3 und 5, § 33 Abs. 2, § 36 Abs. 6 Z 1, § 37 Abs. 5 Z 2, § 40 Abs. 1 und 1a, §§ 42 und 42a samt Überschriften, § 43, § 44 Abs. 2 und 3, § 44a samt Überschrift, § 57 Abs. 1 und 3, § 131 Abs. 4 Z 11 und 12, § 135 Abs. 2 Z 1 und Abs. 3a, § 150, § 164 Abs. 4, § 190, §§ 190a bis 190e samt Überschriften, § 191, § 193 Abs. 3a und 3b, § 196 Abs. 2 Z 1, Anlage I Schema A I. Investmentfonds Z 2, Anlage I Schema A II. Verwaltungsgesellschaft Z 2, Anlage I Schema A III. Investmentgesellschaft Z 2 und Anlage I Schema B Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2015 treten mit 18. März 2016 in Kraft. § 5 Abs. 5, § 12 Abs. 3, § 13 Abs. 3, § 20 Abs. 3, § 21 Abs. 6, § 31 Abs. 5, § 41 Abs. 4 und § 189 Abs. 5 treten mit Ablauf des 17. März 2016 außer Kraft.
+(19) § 6 Abs. 2 Z 8, § 40 Abs. 1a, § 41 Abs. 3, § 42a Abs. 2 Z 1, § 143 Abs. 1 Z 2, § 190 Abs. 2 Z 3, § 190 Abs. 5 Z 1 und § 196 Abs. 2 Z 19 und 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2016 treten mit 13. Oktober 2016 in Kraft. § 6 Abs. 2 Z 9 tritt mit Ablauf des 12. Oktober 2016 außer Kraft.
+(20) § 190 Abs. 2 Z 13 und 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2016 tritt mit 13. Jänner 2017 in Kraft. § 190 Abs. 2 Z 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2016 tritt mit 13. Juli 2017 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40173486","since":"2016-03-18"} -->
