@@ -751,15 +751,16 @@ aufgenommen werden.
 (3) In den Fällen des Abs. 2 kann der Arzt eine Vergütung auch dann beanspruchen, wenn keine Behandlung stattgefunden hat, obwohl der Arzt hiezu bereit war.
 
 ## § 50a
-<!-- {"label":"§ 50a","id":"NOR40049278","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 50a","id":"NOR40185104","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
 
 **Übertragung einzelner ärztlicher Tätigkeiten im Einzelfall an Laien**
 § 50a. (1) Der Arzt kann im Einzelfall einzelne ärztliche Tätigkeiten an
 - 1. Angehörige des Patienten,
 - 2. Personen, in deren Obhut der Patient steht, oder an
 - 3. Personen, die zum Patienten in einem örtlichen und persönlichen Naheverhältnis stehen,
-übertragen, sofern sich der Patient nicht in einer Einrichtung, die der medizinischen oder psychosozialen Behandlung, Pflege oder Betreuung dient, befindet. Zuvor hat der Arzt der Person, an die die Übertragung erfolgen soll, die erforderliche Anleitung und Unterweisung zu erteilen und sich zu vergewissern, dass diese über die erforderlichen Fähigkeiten verfügt. Der Arzt hat auf die Möglichkeit der Ablehnung der Übertragung der in Frage kommenden ärztlichen Tätigkeiten gesondert hinzuweisen. Sonstige familien- und pflegschaftsrechtlich gebotene Maßnahmen sowie § 49 Abs. 3 bleiben unberührt.
+übertragen, sofern sich der Patient nicht in einer Einrichtung, die der medizinischen oder psychosozialen Behandlung, Pflege oder Betreuung dient, ausgenommen Einrichtungen gemäß § 3a Abs. 3 GuKG befindet. Zuvor hat der Arzt der Person, an die die Übertragung erfolgen soll, die erforderliche Anleitung und Unterweisung zu erteilen und sich zu vergewissern, dass diese über die erforderlichen Fähigkeiten verfügt. Der Arzt hat auf die Möglichkeit der Ablehnung der Übertragung der in Frage kommenden ärztlichen Tätigkeiten gesondert hinzuweisen. Sonstige familien- und pflegschaftsrechtlich gebotene Maßnahmen sowie § 49 Abs. 3 bleiben unberührt.
 (2) Eine berufsmäßige Ausübung der nach Abs. 1 übertragenen ärztlichen Tätigkeiten, auch im Rahmen nicht medizinischer Betreuung, ist untersagt.
+(3) Bei der Übertragung einzelner ärztlicher Tätigkeiten gemäß Abs. 1 im Rahmen von Einrichtungen gemäß § 3a Abs. 3 GuKG ist § 50b Abs. 5 bis 7 anzuwenden.
 
 ## § 50b
 <!-- {"label":"§ 50b","id":"NOR40097464","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
