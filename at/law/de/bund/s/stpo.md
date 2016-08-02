@@ -4532,7 +4532,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40181060","since":"2016-05-21","amended_by":"BGBl. I Nr. 26/2016"} -->
+<!-- {"label":"§ 514","id":"NOR40185280","since":"2016-08-02","amended_by":"BGBl. I Nr. 65/2016"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4571,7 +4571,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (30) § 20a Abs. 1 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
 (31) § 126 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2015 tritt mit dem der Kundmachung folgenden Tag, §§ 20a Abs. 1 und Abs. 3, 30 Abs. 1, 31 Abs. 2 und Abs. 3, 32 Abs. 1a und Abs. 1b, 61 Abs. 1, 155 Abs. 1, 156 Abs. 1, 161 Abs. 1, 172a Abs. 3, 192 Abs. 1, 198 Abs. 2 und 3, 204 Abs. 2 und 3, 206 Abs. 1, 230 Abs. 2, 355, 409a Abs. 2, 445 Abs. 2a, 489 Abs. 1, 492 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2015 treten mit 1. Jänner 2016 in Kraft.
 (32) §§ 5 Abs. 3, 10 Abs. 2, 20a Abs. 1 Z 5, 25 Abs. 7, 28, 28a, 31 Abs. 3 Z 6a, Abs. 4 Z 2, 56 Abs. 3, 65 Z 1 lit. a und b, 66 Abs. 1 Z 1a, 1b und 5, Abs. 3 und 4, 66a, 70, 80 Abs. 1, 128 Abs. 1, 133 Abs. 5, 137 Abs. 3, 138 Abs. 2 und 3, 140 Abs. 1 Z 4, 141 Abs. 4, 142 Abs. 5, 147 Abs. 1, 155 Abs. 1 Z 3, 156 Abs. 1 Z 2, 165 Abs. 3 bis 5a, 172 Abs. 4, 177 Abs. 5, 181a, 188 Abs. 2, 195 Abs. 2, 196 Abs. 2, 197 Abs. 2b, 236 Abs. 1, 275, 347, 409 Abs. 1, 427 Abs. 2, 445 Abs. 2a und 489 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2016 treten mit 1. Juni 2016 in Kraft.
-(33) §§ 109 Z 3 und 4, 116 und 409 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2016 treten mit 1. August 2016 in Kraft.
+(33) §§ 109 Z 3 und 4, 116 und 409 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2016 treten mit 1. Oktober 2016 in Kraft. Für Auskünfte über eine vor dem 1. März 2015 bestehende Geschäftsverbindung mit einem Kredit- oder Finanzinstitut gelten weiterhin die §§ 109 Z 3 lit. a und 116 in der bis zum Ablauf des 30. September 2016 geltenden Fassung.
 (34) §§ 50 Abs. 3, 59 Abs. 1 und 2, 61 Abs. 1 Z 5a, 157 Abs. 2, 163 Abs. 4, 164 Abs. 2, 171 Abs. 4 Z 2 lit. a und c und 249 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2016 treten mit 1. November 2016 in Kraft.
 
 ## § 515
