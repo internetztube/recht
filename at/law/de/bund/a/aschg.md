@@ -1967,7 +1967,7 @@ Für die Änderung dieser Arbeitsstätten ist eine Bewilligung gemäß § 92 Abs
 (7) Wurden Verwaltungsübertretungen nach Abs. 1, 2, 3, 5 und 6 nicht im Inland begangen, gelten sie als an jenem Ort begangen, an dem sie festgestellt wurden.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40170210","since":"2015-05-28","amended_by":"BGBl. I Nr. 60/2015"} -->
+<!-- {"label":"§ 131","id":"NOR40185953","since":"2016-08-02","amended_by":"BGBl. I Nr. 72/2016"} -->
 
 **Inkrafttreten**
 § 131. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1995 in Kraft, soweit im 9. Abschnitt nicht anderes bestimmt ist.
@@ -1989,6 +1989,7 @@ Für die Änderung dieser Arbeitsstätten ist eine Bewilligung gemäß § 92 Abs
 (13) § 9 Abs. 5, § 53 Abs. 8, § 58 Abs. 5, § 96 Abs. 3 und 4, § 99, § 119 Abs. 1, § 125 Abs. 2 und § 130 Abs. 2 in der Fassung des BGBl. I Nr. 71/2013 treten mit 1. Jänner 2014 in Kraft. § 99 Abs. 2 und 4 treten mit Ablauf des 31. Dezember 2013 außer Kraft.
 (14) § 10 Abs. 10, § 32 Abs. 1 Z 2 und § 88 Abs. 5 in der Fassung BGBl. I Nr. 94/2014 treten mit 1. Jänner 2015 in Kraft. § 25 Abs. 5 und § 107 Abs. 3 treten mit Ablauf des 31. Dezember 2014 außer Kraft.
 (15) Das Inhaltsverzeichnis, § 40 Abs. 1 bis 5 und Abs. 7 und 8, § 41 Abs. 2, in § 41 Abs. 4 der Einleitungssatz und die Z 1, § 42 Abs. 1 und 5, § 43 Abs. 1, § 44 Abs. 2, 3 und 4, § 47 Abs. 1, § 60 Abs. 5, § 108 Abs. 2, § 110 Abs. 6, 8 und 9, § 125 samt Überschrift und § 126 Abs. 1 und 2, jeweils in der Fassung des BGBl. I Nr. 60/2015 treten am 1. Juni 2015 in Kraft. § 40 Abs. 6, § 41 Abs. 3, § 69 Abs. 7, § 105 samt Überschrift, § 106 Abs. 2, § 107 Abs. 2, § 108 Abs. 1, § 109 Abs. 1 und 6, § 110 Abs. 2 und 4, § 112 Abs. 1 zweiter Satz, § 114 Abs. 1 und Abs. 4 Z 7, § 116 Abs. 1 und 2, § 118 Abs. 2 treten mit Ablauf des 31. Mai 2015 außer Kraft. § 40 Abs. 2a, 3a und 4a treten mit Ablauf des 31. Mai 2027 außer Kraft.
+(16) § 97 Abs. 8 in der Fassung BGBl. I Nr. 72/2016 tritt mit 1. April 2017 in Kraft.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR40144462","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
