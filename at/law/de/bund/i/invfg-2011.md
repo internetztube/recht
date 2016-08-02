@@ -352,9 +352,9 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäfte sowie der Art 
 <!-- {"label":"§ 18","id":"NOR40185199","since":"2016-08-02","amended_by":"BGBl. I Nr. 76/2016"} -->
 
 **Persönliche Geschäfte**
-§ 18. (1) Die Verwaltungsgesellschaft hat angemessene Vorkehrungen festzulegen, umzusetzen und aufrechtzuerhalten, die relevante Personen, deren Tätigkeiten zu einem Interessenkonflikt Anlass geben könnten, oder die aufgrund von Tätigkeiten, die sie für die Verwaltungsgesellschaft ausüben, Zugang zu Insider-Informationen im Sinne von § 48a Abs. 1 Z 1 Börsegesetz 1989 – BörseG (BGBl. Nr. 555/1989) oder zu anderen vertraulichen Informationen über OGAW oder über die mit oder für OGAW getätigten Geschäfte haben, daran hindern sollen,
+§ 18. (1) Die Verwaltungsgesellschaft hat angemessene Vorkehrungen festzulegen, umzusetzen und aufrechtzuerhalten, die relevante Personen, deren Tätigkeiten zu einem Interessenkonflikt Anlass geben könnten, oder die aufgrund von Tätigkeiten, die sie für die Verwaltungsgesellschaft ausüben, Zugang zu Insider-Informationen im Sinne von Art. 7 Abs. 1 bis 4 der Verordnung (EU) Nr. 596/2014 über Marktmissbrauch (Marktmissbrauchsverordnung) und zur Aufhebung der Richtlinie 2003/6/EG und der Richtlinien 2003/124/EG, 2003/125/EG und 2004/72/EG, ABl. Nr. L 173 vom 12.06.2014 S. 1 oder zu anderen vertraulichen Informationen über OGAW oder über die mit oder für OGAW getätigten Geschäfte haben, daran hindern sollen,
 - 1. ein persönliches Geschäft (§ 23 WAG 2007) zu tätigen, bei dem zumindest eine der folgenden Voraussetzungen erfüllt ist:
-  - a) Die Person darf das persönliche Geschäft gemäß den §§ 48b bis 48d BörseG oder einer in einem anderem Mitgliedstaat aufgrund der Richtlinie 2003/6/EG erlassenen Vorschrift nicht tätigen;
+  - a) Die Person darf das persönliche Geschäft nicht tätigen, das gegen ein Verbot gemäß Art. 8, 10 oder 12 oder dem Kapitel 3 der Verordnung (EU) Nr. 596/2014 verstößt;
   - b) es ist mit dem Missbrauch oder der vorschriftswidrigen Weitergabe vertraulicher Informationen verbunden;
   - c) es kollidiert mit einer Pflicht der Verwaltungsgesellschaft aus diesem Bundesgesetz, dem WAG 2007 oder einer gemäß der Richtlinie 2009/65/EG oder der Richtlinie 2004/39/EG erlassenen Verordnung oder wird voraussichtlich damit kollidieren;
 - 2. außerhalb ihres regulären Beschäftigungsverhältnisses oder Dienstleistungsvertrags einer anderen Person ein Geschäft mit Finanzinstrumenten zu empfehlen, das würde es sich um ein persönliches Geschäft (§ 23 WAG 2007) der relevanten Person handeln unter Z 1 oder unter § 37 Abs. 2 Z 1 oder 2 WAG 2007 fiele oder einen anderweitigen Missbrauch von Informationen über laufende Aufträge darstellen würde, oder diese Person zu einem solchen Geschäft zu veranlassen;
@@ -2028,8 +2028,8 @@ Die Verwaltungsgesellschaften haben der FMA alle erforderlichen Auskünfte über
 - 6. Jahresabschluss und Rechnungslegung;
 - 7. aufsichtsbehördliche Maßnahmen gemäß §§ 147 bis 150 und Rechtsmittelverfahren gegen solche Maßnahmen;
 - 8. Verwaltungsstrafen gemäß §§ 190 bis 192;
-- 9. Ermittlungen gemäß §§ 147 bis 149 und 157, 158, 161 und 162 dieses Bundesgesetzes, § 48q Abs. 1 oder § 86 Abs. 6 BörseG, § 70 BWG, § 91 WAG 2007, § 8a Abs. 2 KMG und § 22b FMABG;
-- 10. Informationen, die von zuständigen Behörden im Rahmen des Informationsaustausches gemäß Abs. 2 dieser Bestimmung, den §§ 157, 158, 160 bis 162 dieses Bundesgesetzes oder gemäß §§ 47a, 48r und 86 Abs. 8 und 9 Börsegesetz 1989 oder im Wege des § 21 FMABG erlangt wurden;
+- 9. Ermittlungen gemäß §§ 147 bis 149 und 157, 158, 161 und 162 dieses Bundesgesetzes, § 48b oder § 86 Abs. 6 BörseG, § 70 BWG, § 91 WAG 2007, § 8a Abs. 2 KMG und § 22b FMABG;
+- 10. Informationen, die von zuständigen Behörden im Rahmen des Informationsaustausches gemäß Abs. 2 dieser Bestimmung, den §§ 157, 158, 160 bis 162 dieses Bundesgesetzes oder gemäß §§ 47a und 86 Abs. 8 und 9 Börsegesetz 1989 oder Art. 26 und 26 der Verordnung (EU) Nr. 596/2014 oder im Wege des § 21 FMABG erlangt wurden;
 - 11. die Zuordnung von Kosten für die Investmentfondsaufsicht;
 - 12. Bewilligung von OGAW und AIF und die für die Erteilung maßgeblichen Umstände;
 - 13. Beachtung der Bestimmungen des 2. Abschnittes des 1. Hauptstückes;
