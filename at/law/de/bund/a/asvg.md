@@ -10808,6 +10808,12 @@ Nach Vorliegen der Information nach Z 2 hat der Bundesminister für Arbeit, Sozi
 (2) § 162 Abs. 3a Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2016 tritt mit 1. März 2017 in Kraft und ist auf Versicherungsfälle anzuwenden, die nach dem 28. Februar 2017 eintreten.
 (3) § 162 Abs. 3a Z 3 tritt mit Ablauf des 28. Februar 2017 außer Kraft.
 
+## § 699
+<!-- {"label":"§ 699","id":"NOR40185116","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
+
+**Schlussbestimmung zu Artikel 2 des Bundesgesetzes BGBl. I Nr. 75/2016**
+§ 699. Die §§ 4 Abs. 1 Z 5, 5 Abs. 1 Z 16 und 350 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2016 treten mit 1. September 2016 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
