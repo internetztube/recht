@@ -34,7 +34,7 @@ in der jeweils geltenden Fassung anzuwenden ist.
 (4) Im Regelungsbereich des Kollektivvertrages gemäß § 13 Abs. 6 des Bundesforstegesetzes, BGBl. Nr. 793/1996, sind die Bestimmungen dieses Bundesgesetzes nicht anzuwenden.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40154069","since":"2014-01-01","amended_by":"BGBl. I Nr. 139/2013"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40185942","since":"2016-08-02","amended_by":"BGBl. I Nr. 72/2016"} -->
 
 **Abfertigung**
 § 2. (1) Dem Arbeitnehmer gebührt eine Abfertigung, wenn das Arbeitsverhältnis aufgelöst oder unter Inanspruchnahme einer Gleitpension aus einer gesetzlichen Pensionsversicherung beim selben Arbeitgeber mit einem im § 253c Abs. 2 ASVG genannten verminderten Arbeitszeitausmaß fortgesetzt wird. Auf diese Abfertigung sind die §§ 23 und 23a des Angestelltengesetzes, BGBl. Nr. 292/1921, in der jeweils geltenden Fassung, anzuwenden.
@@ -42,7 +42,7 @@ in der jeweils geltenden Fassung anzuwenden ist.
 - 1. ab 1. Jänner 2014 aus Anwartschaften gemäß § 481 ASVG,
 - 2. ab 1. Jänner 2021 aus auf Beitragsleistungen der Arbeitgeber/innen beruhenden Anwartschaften gemäß § 481 ASVG,
 die über die aus der gesetzlichen Pensionsversicherung gebührenden Leistungen hinausgehen, in die Abfertigung eingerechnet.
-(3) Arbeitnehmer in Personalbereitstellungsbetrieben (§ 2 Abs. 2 lit. a und c BUAG) oder in Mischbetrieben (§ 3 BUAG), die während der Dauer des Arbeitsverhältnisses zu Beschäftigungen herangezogen werden, die abwechselnd dem Geltungsbereich dieses Bundesgesetzes und dem des BUAG für den Sachbereich für die Abfertigungsregelung unterliegen, haben unbeschadet der Häufigkeit des Wechsels und der Dauer der Beschäftigungen nach ununterbrochener dreijähriger Dauer des Arbeitsverhältnisses bei dessen Auflösung Anspruch auf Abfertigung nach Maßgabe der Bestimmungen dieses Bundesgesetzes. Dem Arbeitnehmer gebührt von der unter Berücksichtigung der Gesamtdauer des Arbeitsverhältnisses zustehenden Abfertigung der Anteil, der dem Verhältnis der im Geltungsbereich dieses Bundesgesetzes zurückgelegten Beschäftigungszeiten zur Gesamtdauer des Arbeitsverhältnisses entspricht.
+(3) Arbeitnehmer in Arbeitskräfteüberlassungsbetrieben (§ 2 Abs. 2 lit. h BUAG) oder in Mischbetrieben (§ 3 BUAG), die während der Dauer des Arbeitsverhältnisses zu Beschäftigungen herangezogen werden, die für den Sachbereich der Abfertigungsregelungen abwechselnd dem Geltungsbereich dieses Bundesgesetzes und dem des BUAG unterliegen, haben unbeschadet der Häufigkeit des Wechsels und der Dauer der Beschäftigungen nach ununterbrochener dreijähriger Dauer des Arbeitsverhältnisses bei dessen Auflösung Anspruch auf Abfertigung nach Maßgabe der Bestimmungen dieses Bundesgesetzes. Dem Arbeitnehmer gebührt von der unter Berücksichtigung der Gesamtdauer des Arbeitsverhältnisses zustehenden Abfertigung der Anteil, der dem Verhältnis der im Geltungsbereich dieses Bundesgesetzes zurückgelegten Beschäftigungszeiten zur Gesamtdauer des Arbeitsverhältnisses entspricht. § 13a Abs. 1a und § 13c Abs. 5 letzter Satz BUAG sind sinngemäß anzuwenden.
 
 ## Art. 1 § 3
 <!-- {"label":"Art. 1 § 3","id":"NOR40041158","since":"1979-07-01"} -->
@@ -57,7 +57,7 @@ die über die aus der gesetzlichen Pensionsversicherung gebührenden Leistungen 
 § 4. § 1 Abs. 1 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 tritt mit 1. Jänner 1993 in Kraft.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR40154070","since":"2013-07-31","amended_by":"BGBl. I Nr. 139/2013"} -->
+<!-- {"label":"Art. 7","id":"NOR40185943","since":"2016-08-02","amended_by":"BGBl. I Nr. 72/2016"} -->
 
 **ARTIKEL VII**
 **Schluß- und Übergangsbestimmungen**
@@ -72,6 +72,7 @@ die über die aus der gesetzlichen Pensionsversicherung gebührenden Leistungen 
 (2a) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 335/1993 tritt mit 1. Juli 1993 in Kraft. § 2 Abs. 1 ist auf Arbeitsverhältnisse, deren vertraglich vereinbarter Beginn nach dem 31. Dezember 2002 liegt, nicht mehr anzuwenden, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz des Betrieblichen Mitarbeitervorsorgegesetzes (BMVG), BGBl. I Nr. 100/2002, etwas anderes angeordnet wird. § 2 Abs. 1 ist jedoch weiterhin auf Arbeitsverhältnisse anzuwenden, deren vertraglich vereinbarter Beginn vor dem 1. Jänner 2003 oder dem durch Verordnung festgelegten Zeitpunkt liegt. Soweit eine Vereinbarung gemäß § 47 Abs. 1 und 3 BMVG erfolgt, sind diese Bestimmungen bis zum In-Kraft-Treten dieser Vereinbarung anzuwenden.
 (2b) § 1 Abs. 4 und Art. VII Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 treten mit 1. Juli 2002 in Kraft.
 (2c) § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2013 tritt mit 1. Jänner 2014 in Kraft.
+(2d) § 2 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2016 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (3) Dienstzeiten im Sinne des § 23 Abs. 1 dritter Satz Angestelltengesetz und des § 22 Abs. 1 dritter Satz Gutsangestelltengesetz sind für die Abfertigung nicht zu berücksichtigen, wenn der Angestellte für diese Zeiten eine Abfertigung bereits erhalten hat.
 (4) Endet ein dem Angestelltengesetz oder Gutsangestelltengesetz unterliegendes Dienstverhältnis zwischen dem 1. Juli 1979 und dem 31. Dezember 1983 und sind bei Berechnung der Abfertigung Dienstzeiten als Arbeiter (Lehrling) zu berücksichtigen (§ 23 Abs. 1 dritter Satz Angestelltengesetz bzw. § 22 Abs. 1 dritter Satz Gutsangestelltengesetz), so gebührt die aufgrund der Angestellten (Gutsangestellten)Dienstzeit zustehende Abfertigung in vollem Ausmaß, der durch die Berücksichtigung von Dienstzeiten im Sinne des § 23 Abs. 1 dritter Satz Angestelltengesetz (§ 22 Abs. 1 dritter Satz Gutsangestelltengesetz) sich ergebende Mehranspruch nach Maßgabe des Abs. 2.
 (5) Kollektivverträge, Arbeits(Dienst)Ordnungen oder Arbeitsverträge, die den Anspruch auf Abfertigung für die Arbeitnehmer günstiger regeln, bleiben insoweit unberührt.
