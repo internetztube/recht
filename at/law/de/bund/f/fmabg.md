@@ -21,12 +21,57 @@ language_status: "official"
 (3) Die Bestimmungen der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, sind auf die FMA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40178073","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40185912","since":"2016-08-02","amended_by":"BGBl. I Nr. 73/2016"} -->
 
-§ 2. (1) Zur Bankenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Bankwesengesetz – BWG, BGBl. Nr. 532/1993 Art. I, im Sparkassengesetz – SpG, BGBl. Nr. 64/1979, im Bausparkassengesetz – BSpG, BGBl. Nr. 532/1993 Art. III, in der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, dRGBl. 1938 I S 1574, im Hypothekenbankgesetz, dRGBL 1899 S 375, im Pfandbriefgesetz, dRGBl. 1927 I S 492, im Bankschuldverschreibungsgesetz, RGBl. Nr. 213/1905, im Depotgesetz, BGBl. Nr. 424/1969, im E-Geldgesetz 2010, BGBl. I Nr. 107/2010 im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004, im Ratingagenturenvollzugsgesetz – RAVG, BGBl. I Nr. 68/2010, im Bundesgesetz über die Sanierung und Abwicklung von Banken – BaSAG, BGBl. I Nr. 98/2014, im Einlagensicherungs- und Anlegerentschädigungsgesetz – ESAEG, BGBl. I Nr. 117/2015, im 2. Teil des Zentralverwahrer-Vollzugsgesetzes – ZvVG, BGBl. I Nr. 69/2015, Gesetz zur Schaffung einer Abbaueinheit – GSA, BGBl. I Nr. 51/2014 und im Zahlungsdienstegesetz – ZaDiG, BGBl. I Nr. 66/2009 geregelt und der FMA zugewiesen sind.
-(2) Zur Versicherungsaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Versicherungsaufsichtsgesetz 2016 (VAG 2016), BGBl. I Nr. 34/2015, im Kraftfahrzeug-Haftpflichtversicherungsgesetz 1994, BGBl. Nr. 651/1994, im Bundesgesetz über die Entschädigung von Verkehrsopfern (Verkehrsopfer-Entschädigungsgesetz – VOEG), BGBl. I Nr. 37/2007, im Bundesgesetz über die zivilrechtliche Haftung für Schäden durch Radioaktivität (Atomhaftungsgesetz 1999, AtomHG 1999), BGBl. I Nr. 170/1998 im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004, und im Ratingagenturenvollzugsgesetz – RAVG, BGBl. I Nr. 68/2010, geregelt und der FMA zugewiesen sind.
-(3) Zur Wertpapieraufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Wertpapieraufsichtsgesetz 2007 – WAG 2007, BGBl. I Nr. 60/2007, im Börsegesetz 1989 – BörseG, BGBl. Nr. 555/1989, im Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetz – BMSVG, BGBl. I Nr. 100/2002, im Immobilien-Investmentfondsgesetz – ImmoInvFG, BGBl. I Nr. 80/2003, im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004, im Ratingagenturenvollzugsgesetz – RAVG, BGBl. I Nr. 68/2010,im Investmentfondsgesetz 2011 – InvFG 2011, BGBl. I Nr. 77/2011 Art. II, im Zentrale Gegenparteien-Vollzugsgesetz – ZGVG, BGBl. I Nr. 97/2012, im Rechnungslegungs-Kontrollgesetz – RL-KG, BGBl. I Nr. 21/2013, im Alternative Investmentfonds Manager-Gesetz – AIFMG, BGBl. I Nr. 135/2013, im 1. Teil des ZvVG, und im Kapitalmarktgesetz, BGBl. Nr. 625/1991, geregelt und der FMA zugewiesen sind.
-(4) Zur Pensionskassenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Pensionskassengesetz – PKG, BGBl. Nr. 281/1990, und im Betriebspensionsgesetz – BPG, BGBl. Nr. 282/1990, geregelt und der FMA zugewiesen sind.
+§ 2. (1) Zur Bankenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
+- 1. im Bankwesengesetz – BWG, BGBl. Nr. 532/1993 Art. I,
+- 2. im Sparkassengesetz - SpG, BGBl. Nr. 64/1979,
+- 3. im Bausparkassengesetz - BSpG, BGBl. Nr. 532/1993 Art. III,
+- 4. in der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, dRGBl. 1938 I S 1574,
+- 5. im Hypothekenbankgesetz, dRGBL 1899 S 375,
+- 6. im Pfandbriefgesetz, dRGBl. 1927 I S 492,
+- 7. im Bankschuldverschreibungsgesetz, RGBl. Nr. 213/1905,
+- 8. im Depotgesetz, BGBl. Nr. 424/1969,
+- 9. im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004,
+- 10. im Zahlungsdienstegesetz - ZaDiG, BGBl. I Nr. 66/2009,
+- 11. im EGeldgesetz 2010, BGBl. I Nr. 107/2010,
+- 12. im Ratingagenturenvollzugsgesetz – RAVG, BGBl. I Nr. 68/2010,
+- 13. im Gesetz zur Schaffung einer Abbaueinheit – GSA, BGBl. I Nr. 51/2014
+- 14. im Bundesgesetz über die Sanierung und Abwicklung von Banken – BaSAG, BGBl. I Nr. 98/2014,
+- 15. im Einlagensicherungs- und Anlegerentschädigungsgesetz – ESAEG, BGBl. I Nr. 117/2015,
+- 16. im 2. Teil des Zentralverwahrer-Vollzugsgesetzes – ZvVG, BGBl. I Nr. 69/2015,
+(Anm. : Z 17 tritt mit 18.9.2016 in Kraft)
+- 18. im SFT-Vollzugsgesetz, BGBl. I Nr. 73/2016,
+geregelt und der FMA zugewiesen sind.
+(2) Zur Versicherungsaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
+- 1. im Versicherungsaufsichtsgesetz 2016 (VAG 2016), BGBl. I Nr. 34/2015,
+- 2. im Kraftfahrzeug-Haftpflichtversicherungsgesetz 1994, BGBl. Nr. 651/1994,
+- 3. im Bundesgesetz über die Entschädigung von Verkehrsopfern (Verkehrsopfer-Entschädigungsgesetz – VOEG), BGBl. I Nr. 37/2007,
+- 4. im Bundesgesetz über die zivilrechtliche Haftung für Schäden durch Radioaktivität (Atomhaftungsgesetz 1999, AtomHG 1999), BGBl. I Nr. 170/1998,
+- 5. im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004,
+- 6. im Ratingagenturenvollzugsgesetz – RAVG, BGBl. I Nr. 68/2010,
+- 7. im SFT-Vollzugsgesetz, BGBl. I Nr. 73/2016,
+geregelt und der FMA zugewiesen sind.
+(3) Zur Wertpapieraufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
+- 1. im Wertpapieraufsichtsgesetz 2007 – WAG 2007, BGBl. I Nr. 60/2007,
+- 2. im Börsegesetz 1989 – BörseG, BGBl. Nr. 555/1989,
+- 3. im Kapitalmarktgesetz, BGBl. Nr. 625/1991,
+- 4. im Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetz – BMSVG, BGBl. I Nr. 100/2002,
+- 5. im Immobilien-Investmentfondsgesetz – ImmoInvFG, BGBl. I Nr. 80/2003,
+- 6. im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004,
+- 7. im Ratingagenturenvollzugsgesetz – RAVG, BGBl. I Nr. 68/2010,
+- 8. im Investmentfondsgesetz 2011 – InvFG 2011, BGBl. I Nr. 77/2011 Art. II,
+- 9. im Zentrale Gegenparteien-Vollzugsgesetz – ZGVG, BGBl. I Nr. 97/2012,
+- 10. im Rechnungslegungs-Kontrollgesetz – RL-KG, BGBl. I Nr. 21/2013,
+- 11. im Alternative Investmentfonds Manager-Gesetz – AIFMG, BGBl. I Nr. 135/2013,
+- 12. im 1. Teil des ZvVG,
+- 13. im SFT-Vollzugsgesetz, BGBl. I Nr. 73/2016,
+geregelt und der FMA zugewiesen sind.
+(4) Zur Pensionskassenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
+- 1. im Pensionskassengesetz – PKG, BGBl. Nr. 281/1990,
+- 2. im Betriebspensionsgesetz – BPG, BGBl. Nr. 282/1990,
+- 3. im SFT-Vollzugsgesetz, BGBl. I Nr. 73/2016,
+geregelt und der FMA zugewiesen sind.
 (5) Wenn die FMA erkennt, dass im Bezug auf einen Rechtsträger gemäß § 1 Finanzmarktstabilitätsgesetz (FinStaG), BGBl. I Nr. 136/2008, die Voraussetzungen des § 1 FinStaG vorliegen könnten, hat sie dies dem Bundesminister für Finanzen umgehend mitzuteilen.
 
 ## § 3
@@ -248,10 +293,10 @@ Für jeden Vertreter haben die genannten Institutionen einen im Sinne des Abs. 3
 (7) Der Vorstand hat den Mitgliedern des Aufsichtsrates und den kostenpflichtigen Institutionen im Wege von deren gesetzlicher Interessensvertretung aussagekräftige Informationen über die wesentlichen Positionen des Finanzplans und des Investitions- und Stellenplans ehestmöglich, in der Regel zwei Wochen vor der betreffenden Sitzung des Aufsichtsrates, zu übermitteln. Der Vorstand hat hierbei erforderlichenfalls jene Informationen zu bezeichnen, über die die Amtsverschwiegenheit zu wahren ist. Die kostenpflichtigen Institutionen sind berechtigt, zu den übermittelten Informationen im Wege ihrer gesetzlichen Interessensvertretung sowie durch innerhalb dieser Interessensvertretung bestehende Fachorganisationen Stellung zu nehmen. Der Vorstand ist verpflichtet, solche Stellungnahmen dem Aufsichtsrat unverzüglich zur Kenntnis zu bringen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40174362","since":"2016-01-01","amended_by":"BGBl. I Nr. 117/2015"} -->
+<!-- {"label":"§ 18","id":"NOR40185913","since":"2016-08-02","amended_by":"BGBl. I Nr. 73/2016"} -->
 
 **Jahresabschluss**
-§ 18. (1) Die FMA hat für das vergangene Geschäftsjahr den Jahresabschluss in Form der Jahresbilanz und der Gewinn- und Verlustrechnung unter Beachtung der Fristen gemäß Abs. 3 aufzustellen. Im Übrigen sind die Bestimmungen des dritten Buches des Unternehmensgesetzbuches – UGB, DRGBl. 1897 S 219, auf den Jahresabschluss anzuwenden, sofern in diesem Bundesgesetz nichts anderes bestimmt ist. Die von der Oesterreichischen Nationalbank mitgeteilten direkten Kosten der Bankenaufsicht gemäß § 79 Abs. 4b BWG, soweit sie acht Millionen Euro nicht übersteigen, sowie gemäß § 3 Abs. 5 BaSAG in Verbindung mit § 79 Abs. 4b BWG, soweit sie eine Million Euro nicht übersteigen, sowie gemäß § 6 Abs. 6 ESAEG, soweit sie 500 000 Euro nicht übersteigen, und der Versicherungsaufsicht gemäß § 182 Abs. 7 VAG 2016, soweit sie 500 000 Euro nicht übersteigen, sind in der Gewinn- und Verlustrechnung der FMA unter den sonstigen betrieblichen Aufwendungen gesondert auszuweisen.
+§ 18. (1) Die FMA hat für das vergangene Geschäftsjahr den Jahresabschluss in Form der Jahresbilanz und der Gewinn- und Verlustrechnung unter Beachtung der Fristen gemäß Abs. 3 aufzustellen. Im Übrigen sind die Bestimmungen des dritten Buches des Unternehmensgesetzbuches – UGB, DRGBl. 1897 S 219, auf den Jahresabschluss anzuwenden, sofern in diesem Bundesgesetz nichts anderes bestimmt ist. Die von der Oesterreichischen Nationalbank mitgeteilten direkten Kosten der Bankenaufsicht gemäß § 79 Abs. 4b BWG, soweit sie acht Millionen Euro nicht übersteigen, sowie gemäß § 3 Abs. 5 BaSAG in Verbindung mit § 79 Abs. 4b BWG, soweit sie zwei Millionen Euro nicht übersteigen, sowie gemäß § 6 Abs. 6 ESAEG, soweit sie 500 000 Euro nicht übersteigen, und der Versicherungsaufsicht gemäß § 182 Abs. 7 VAG 2016, soweit sie 500 000 Euro nicht übersteigen, sind in der Gewinn- und Verlustrechnung der FMA unter den sonstigen betrieblichen Aufwendungen gesondert auszuweisen.
 (2) Der Jahresabschluss und die Kostenabrechnung gemäß § 19 Abs. 1 sind von einem Wirtschaftsprüfer oder einer Wirtschaftsprüfungsgesellschaft zu prüfen. § 273 UGB ist anzuwenden.
 (3) Der geprüfte Jahresabschluss samt Kostenabrechnung ist vom Vorstand dem Aufsichtsrat innerhalb von fünf Monaten nach Ablauf des vorangegangenen Geschäftsjahres zur Genehmigung vorzulegen. Die Beschlussfassung des Aufsichtsrates über die Genehmigung des Jahresabschlusses samt Kostenabrechnung hat so rechtzeitig zu erfolgen, dass der Vorstand den Jahresabschluss samt Kostenabrechnung dem Bundesminister für Finanzen innerhalb von sechs Monaten nach Ablauf des vorangegangenen Geschäftsjahres übermitteln und gemäß Abs. 6 veröffentlichen kann.
 (4) Der Aufsichtsrat hat die Mitglieder des Vorstandes zu entlasten, wenn der Jahresabschluss und die Kostenabrechnung genehmigt wurde, die Geschäftsführung im abgelaufenen Geschäftsjahr jeweils ordnungsgemäß erfolgt ist und der Entlastung keine im abgelaufenen Geschäftsjahr gesetzte Pflichtverletzung entgegensteht, die einen Abberufungsgrund gemäß § 7 Abs. 3 Z 3 oder 5 darstellt.
@@ -259,7 +304,7 @@ Für jeden Vertreter haben die genannten Institutionen einen im Sinne des Abs. 3
 (6) Der Vorstand hat den geprüften und vom Aufsichtsrat genehmigten Jahresabschluss in der Internet-Homepage der FMA zu veröffentlichen und eine Hinweisbekanntmachung mit Angabe der Internet-Adresse der FMA in der Wiener Zeitung oder einem anderen im gesamten Bundesgebiet erhältlichen Bekanntmachungsblatt zu veranlassen. Der Jahresabschluss ist jeweils bis zur Veröffentlichung des nächstfolgenden Jahresabschlusses zur Einsicht im Internet bereit zu halten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40178077","since":"2016-01-01","amended_by":"BGBl. I Nr. 159/2015"} -->
+<!-- {"label":"§ 19","id":"NOR40185914","since":"2016-08-02","amended_by":"BGBl. I Nr. 73/2016"} -->
 
 **Kosten der Aufsicht**
 § 19. (1) Die FMA hat für jeden der in § 2 Abs. 1 bis 4 genannten Aufsichtsbereiche einen eigenen Rechnungskreis zu bilden. Sie hat bei der internen Organisation für die weitestmögliche direkte Zuordnung der Aufsichtskosten (Personal- und Sachaufwand, Abschreibungen und sonstige Aufwendungen) zu diesen Rechnungskreisen Vorsorge zu treffen. Jene Kosten, die einem bestimmten Rechnungskreis nicht direkt zugeordnet werden können, sind gemäß Abs. 2 auf die einzelnen Rechnungskreise aufzuteilen. Diese Rechnungskreise sind:
@@ -274,7 +319,7 @@ Mit dem Jahresabschluss gemäß § 18 ist auch eine rechnungskreisbezogene Koste
 (5) Die FMA hat auf der Grundlage eines jeden Jahresabschlusses unverzüglich die auf die einzelnen Kostenpflichtigen gemäß Abs. 4 letzter Satz entfallenden Kosten für das vorangegangene Geschäftsjahr zu errechnen. Der errechnete Betrag ist mit den erhaltenen Vorauszahlungen für das vorangegangene Geschäftsjahr gegenzurechnen. Der Differenzbetrag hieraus ist zur Zahlung vorzuschreiben, sofern sich nicht ein Guthaben zugunsten des Kostenpflichtigen ergibt; Guthaben sind auszuzahlen. Für das nächstfolgende FMA-Geschäftsjahr sind den Kostenpflichtigen Vorauszahlungen in Höhe von 105 vH des gemäß dem ersten Satz jeweils errechneten Betrages vorzuschreiben; sofern die von der Oesterreichischen Nationalbank gemäß § 79 Abs. 4b BWG mitgeteilten und im Jahresabschluss der FMA gesondert ausgewiesenen direkten Kosten der Bankenaufsicht den Betrag von acht Millionen Euro oder die von der Oesterreichischen Nationalbank gemäß § 3 Abs. 5 BaSAG in Verbindung mit § 79 Abs. 4b BWG mitgeteilten und im Jahresabschluss der FMA gesondert ausgewiesenen direkten Kosten der Bankenaufsicht den Betrag von zwei Millionen Euro erreicht haben oder die von der Oesterreichischen Nationalbank gemäß § 6 Abs. 6 ESAEG mitgeteilten und im Jahresabschluss der FMA gesondert ausgewiesenen direkten Kosten der Bankenaufsicht den Betrag von 500 000 Euro erreicht haben, oder die gemäß § 182 Abs. 7 VAG 2016 mitgeteilten und im Jahresabschluss der FMA gesondert ausgewiesenen direkten Kosten der Versicherungsaufsicht den Betrag von 500 000 Euro erreicht haben, ist abweichend vom ersten Satzteil dieser Teilbetrag in der Vorauszahlung mit 100 vH vorzuschreiben. Auf Grund dieser Vorschreibungen haben die Kostenpflichtigen den vorgeschriebenen Betrag in vier gleichen Teilen jeweils bis spätestens 15. Jänner, April, Juli und Oktober des betreffenden Jahres zu leisten.
 (5a) Die FMA hat der Oesterreichischen Nationalbank für die direkten Kosten der Vor-Ort-Prüfung und der Einzelbankanalyse Erstattungsbeträge zu leisten. Die Erstattungsbeträge sind auf Grund der für das jeweils vorangegangene Geschäftsjahr gemäß § 79 Abs. 4b BWG mitgeteilten direkten Kosten der Bankenaufsicht zu bemessen und betragen höchstens acht Millionen Euro. Die Erstattung erfolgt bis spätestens Ende März des nächstfolgenden Geschäftsjahres.
 (5b) Die FMA hat der Oesterreichischen Nationalbank für die direkten Kosten der gutachtlichen Äußerungen gemäß § 182 Abs. 5 VAG 2016 Erstattungsbeträge zu leisten. Die Erstattungsbeträge sind auf Grund der für das jeweils vorangegangene Geschäftsjahr gemäß § 182 Abs. 7 VAG 2016 mitgeteilten direkten Kosten zu bemessen und betragen höchstens 500 000 Euro. Die Erstattung erfolgt bis spätestens Ende März des nächstfolgenden Geschäftsjahres.
-(5c) Die FMA hat der Oesterreichischen Nationalbank für die direkten Kosten ihrer Tätigkeit für den Bereich der Sanierung und Abwicklung von Unternehmen gemäß § 3 Abs. 5 BaSAG in Verbindung mit § 79 BWG Erstattungsbeiträge zu leisten. Die Erstattungsbeiträge sind auf Grund der für das jeweils vorausgegangene Geschäftsjahr gemäß § 3 Abs. 5 BaSAG in Verbindung mit § 79 Abs. 4b BWG mitgeteilten direkten Kosten der Aufsicht nach dem BaSAG zu bemessen und betragen höchstens eine Million Euro. Die Erstattung erfolgt bis spätestens Ende März des nächstfolgenden Geschäftsjahres.
+(5c) Die FMA hat der Oesterreichischen Nationalbank für die direkten Kosten ihrer Tätigkeit für den Bereich der Sanierung und Abwicklung von Unternehmen gemäß § 3 Abs. 5 BaSAG in Verbindung mit § 79 BWG Erstattungsbeiträge zu leisten. Die Erstattungsbeiträge sind auf Grund der für das jeweils vorausgegangene Geschäftsjahr gemäß § 3 Abs. 5 BaSAG in Verbindung mit § 79 Abs. 4b BWG mitgeteilten direkten Kosten der Aufsicht nach dem BaSAG zu bemessen und betragen höchstens zwei Millionen Euro. Die Erstattung erfolgt bis spätestens Ende März des nächstfolgenden Geschäftsjahres.
 (5d) Die FMA hat der Oesterreichischen Nationalbank für die direkten Kosten ihrer Tätigkeit für den Bereich der Beaufsichtigung der Sicherungseinrichtungen gemäß § 5 Abs. 2 Z 4 ESAEG und § 6 ESAEG Erstattungsbeiträge zu leisten. Die Erstattungsbeiträge sind auf Grund der für das jeweils vorausgegangene Geschäftsjahr gemäß § 6 Abs. 6 ESAEG mitgeteilten direkten Kosten der Aufsicht nach dem ESAEG zu bemessen und betragen höchstens 500 000 Euro. Die Erstattung erfolgt bis spätestens Ende März des nächstfolgenden Geschäftsjahres.
 (6) Die FMA hat in den Kostenbescheiden gemäß Abs. 5 abzusprechen über:
 - 1. die Höhe der auf den einzelnen Kostenpflichtigen im jeweiligen Rechnungskreis entfallenden Kosten aus der Jahresabrechnung für das vorangegangene Geschäftsjahr;
@@ -488,7 +533,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 § 27. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40181000","since":"2016-06-09","amended_by":"BGBl. I Nr. 35/2016"} -->
+<!-- {"label":"§ 28","id":"NOR40185915","since":"2016-08-02","amended_by":"BGBl. I Nr. 73/2016"} -->
 
 **In-Kraft-Treten und Vollziehung**
 § 28. (1) Die Bestimmungen der § 2, § 12, § 13, § 15 Abs. 1 Z 1 und Abs. 2 bis 9, § 18, § 19, § 20, § 21, § 22 und § 23 dieses Bundesgesetzes samt Überschriften treten mit 1. April 2002 in Kraft.
@@ -520,7 +565,8 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (28) § 2 Abs. 2, § 18 Abs. 1, § 19 Abs. 1, 4, 5 und 5b, § 22a Z 1 lit. g bis i, Z 2 lit. d und e, der Entfall des § 22a Z 2 lit. f, § 22a Z 3, § 22b Abs. 1, § 22c Abs. 1, § 22d Abs. 1 und § 26 Abs. 3 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 treten mit 1. Jänner 2016 in Kraft.
 (29) § 18 Abs. 1 und § 19 Abs. 1, 4, 5 und 5d in der Fassung des BGBl. I Nr. 117/2015 treten mit 1. Jänner 2016 in Kraft und sind auf Geschäftsjahre der FMA anzuwenden, die nach dem 31. Dezember 2015 beginnen.
 (30) § 19 Abs. 1, 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2015 tritt mit 1. Jänner 2016 in Kraft und ist auf Geschäftsjahre der FMA anzuwenden, die nach dem 31. Dezember 2015 beginnen.
-(31) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2016 tritt mit 18. September 2016 in Kraft.
+(31) § 2 Abs. 1 Z 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2016 tritt mit 18. September 2016 in Kraft.
+(32) § 2 Abs. 1 Z 1 bis 16 und 18 und Abs. 2 bis 4, § 18 Abs. 1 und § 19 Abs. 5c in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40020515","since":"2001-08-08"} -->
