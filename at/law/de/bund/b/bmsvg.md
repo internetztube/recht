@@ -525,6 +525,11 @@ mit einer festen Laufzeit, wenn sie auf Grund einer gesonderten Widmung dazu bes
 **Staatskommissär**
 § 42. Der Bundesminister für Finanzen hat einen Staatskommissär und dessen Stellvertreter für eine Funktionsperiode von längstens fünf Jahren zu bestellen; die Wiederbestellung ist zulässig. Der Staatskommissär und dessen Stellvertreter handeln als Organe der FMA und sind in dieser Funktion ausschließlich deren Weisungen unterworfen. § 76 Abs. 2 bis 9 BWG ist anzuwenden.
 
+## § 42a
+<!-- {"label":"§ 42a","id":"NOR40185911","since":"2016-08-02"} -->
+
+§ 42a. Der FMA stehen zur Durchsetzung der Einhaltung der Vorschriften der Verordnung (EU) 2015/2365 über die Transparenz von Wertpapierfinanzierungsgeschäften und der Weiterverwendung sowie zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 337 vom 23.12.2015 S. 1, durch Betriebliche Vorsorgekassen die Aufsichtsbefugnisse und –mittel aus dem BWG zur Verfügung.
+
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40094125","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
 
@@ -886,7 +891,7 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 - 8. des 4. und 5. Teiles der Bundesminister für Wirtschaft und Arbeit und der Bundesminister für Finanzen im Rahmen ihres Wirkungsbereiches betraut.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40181318","since":"2016-06-14","amended_by":"BGBl. I Nr. 44/2016"} -->
+<!-- {"label":"§ 73","id":"NOR40185910","since":"2016-08-02","amended_by":"BGBl. I Nr. 73/2016"} -->
 
 **Inkrafttreten**
 § 73. (1) § 30 Abs. 2 Z 6, § 30 Abs. 3 Z 9, § 31 Abs. 1 Z 5 und die Anlagen 1 und 2 zu § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 treten mit 1. September 2003 in Kraft.
@@ -916,6 +921,7 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 (25) § 17 Abs. 1 Z 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
 (26) Die §§ 6 Abs. 1b und 2a, 14 Abs. 8 und 9, 16 Abs. 1, 25 Abs. 2, 3, 5 und 7, 27 Abs. 5 und 8, 60 Abs. 2 Z 2 und 69 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2015 treten mit 1. Jänner 2018 in Kraft und gelten für Beitragszeiträume nach 31. Dezember 2017.
 (27) § 6 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2015 (Anm.: richtig: BGBl. I Nr. 44/2016) tritt mit 1. Jänner 2017 in Kraft.
+(27) Das Inhaltsverzeichnis hinsichtlich der §§ 42a bis 45 und § 42a in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40168639","since":"2015-02-21"} -->
