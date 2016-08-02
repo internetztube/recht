@@ -153,13 +153,13 @@ BAO, BGBl Nr. 194/1961 gilt sinngemäß.
 (2) Die Abgabenbehörden haben einlangende Meldungen von Kapitalzuflüssen (§ 6) der elektronischen Dokumentation gemäß § 114 Abs. 2 BAO hinzuzufügen und im Sinne des § 115 Abs. 1 BAO lückenlos zu prüfen. Die Bestimmungen des Finanzstrafgesetzes bleiben davon unberührt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40174142","since":"2015-08-15"} -->
+<!-- {"label":"§ 13","id":"NOR40185978","since":"2016-08-02","amended_by":"BGBl. I Nr. 77/2016"} -->
 
 **Strafbestimmungen**
 § 13. (1) Wer die Meldepflichten der §§ 3 und 6 vorsätzlich verletzt, macht sich eines Finanzvergehens schuldig und ist mit einer Geldstrafe bis zu 200 000 Euro zu bestrafen.
 (2) Wer die Tat nach Abs. 1 grob fahrlässig begeht, ist mit einer Geldstrafe bis zu 100 000 Euro zu bestrafen.
 (3) Die Finanzvergehen nach Abs. 1 und Abs. 2 hat das Gericht niemals zu ahnden.
-(4) Zur Durchführung des Finanzstrafverfahrens ist das für die Erhebung der Abgaben des gemäß § 1 Meldepflichtigen zuständige Finanzamt als Finanzstrafbehörde zuständig. § 58 Abs. 1 lit. f letzter Halbsatz des Finanzstrafgesetzes – FinStrG, BGBl. Nr. 129/1958, gilt sinngemäß.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 77/2016)
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40174143","since":"2015-08-15"} -->
