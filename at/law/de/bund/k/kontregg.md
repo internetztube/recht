@@ -25,7 +25,7 @@ language_status: "official"
 - 3. Zweigstellen von Wertpapierfirmen gemäß § 12 des Wertpapieraufsichtsgesetzes 2007 – WAG, BGBl. I Nr. 60/2007, die berechtigt sind, im Inland Nebendienstleistungen gemäß Nr. 1 des Abschnitts B des Anhangs I der Richtlinie 2004/39/EG, über Märkte für Finanzinstrumente, zur Änderung der Richtlinien 85/611/EWG und 93/6/EWG und der Richtlinie 2000/12/EG und zur Aufhebung der Richtlinie 93/22/EWG, ABl. Nr. L 145 vom 30.04.2004 S. 1, zuletzt geändert durch die Richtlinie 2010/78/EU, ABl. Nr. L 331 vom 15.12.2010 S. 120, in der Fassung der Berichtigung ABl. Nr. L 54 vom 22.02.2014 S. 23, zu erbringen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40174116","since":"2015-08-15"} -->
+<!-- {"label":"§ 2","id":"NOR40185976","since":"2016-08-02","amended_by":"BGBl. I Nr. 77/2016"} -->
 
 **Inhalt des Kontenregisters**
 § 2. (1) In das Kontenregister sind folgende Daten betreffend die in § 1 Abs. 1 angeführten Konten und Depots aufzunehmen:
@@ -36,6 +36,13 @@ language_status: "official"
 - 5. der Tag der Eröffnung und der Auflösung des Kontos bzw. des Depots,
 - 6. die Bezeichnung des konto- bzw. depotführenden Kreditinstitutes.
 (2) Bei Sparurkunden im Sinne des § 31 Abs. 3 BWG ist der identifizierte Kunde als Kontoinhaber zu melden. Sparkonten gemäß § 40 Abs. 7 BWG und Depots gemäß § 40 Abs. 5 BWG sind dann zu melden, wenn eine Identitätsfeststellung des Kunden im Sinn des § 40 erfolgt ist.
+(3) Für Zwecke der Abgabenerhebung und im Zusammenhang mit dem Abgleich der Grunddatenverwaltung der Finanzverwaltung mit den im Kontenregister gespeicherten Daten sind die Abgabenbehörden berechtigt, auf automationsgestütztem Weg in das automationsgestützt geführte Ergänzungsregister für sonstige Betroffene (§ 6 Abs. 4 E-GovG) Einsicht zu nehmen.
+(4) Sofern bei natürlichen Personen das bPK SA übermittelt wurde, dürfen im Kontenregister auch folgende Daten gespeichert werden, und zwar Vorname, Zuname, Geburtsdatum, Geschlecht, Adresse und Ansässigkeitsstaat.
+(5) Sofern bei Rechtsträgern die Stammzahl des Unternehmens oder ein Ordnungsbegriff, mit dem diese Stammzahl ermittelt werden kann, übermittelt wurde, dürfen im Kontenregister auch folgende Daten gespeichert werden, und zwar Name, Adresse, Ansässigkeitsstaat sowie Ordnungsbegriffe für die Entität: Kennziffer des Unternehmensregisters (KUR), Firmenbuchnummer, Vereinsregisterzahl, Ordnungsnummer im Ergänzungsregister für sonstige Betroffene, Global Location Number (GLN).
+(6) Anlässlich der Abfrage einer natürlichen Person oder eines Rechtsträgers im Kontenregister durch eine Abgabenbehörde darf auch die Abgabenkontonummer dieser Person oder dieses Rechtsträgers verarbeitet werden.
+(7) Zu den konto- oder depotführenden Kreditinstituten dürfen auch der Bank Identifyer Code (BIC) sowie die International Bank Account Number (IBAN) gespeichert werden.
+(8) Bei vertretungsbefugten Personen darf auch die Art der Vertretungsbefugnis gespeichert werden. Dabei handelt es sich um folgende Kategorien: vertretungsbefugt, zeichnungsberechtigt, Masseverwalter, Sachwalter, Eltern für minderjährige Kinder.
+(9) Zu den Konten und Depots dürfen die Ordnungsbegriffe des Kreditinstituts gespeichert werden (Ordnungsnummer und die Art der Ordnungsnummer).
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40174117","since":"2015-08-15"} -->
@@ -76,13 +83,13 @@ language_status: "official"
 § 6. Der Bundesminister für Finanzen hat mit Verordnung das Verfahren der Übermittlung (§ 3) und der Auskunftserteilung (§§ 4 und 8) im Wege von FinanzOnline einschließlich der elektronischen Protokollierung der Abfragen durch die berechtigten Behörden in organisatorischer und technischer Hinsicht näher zu regeln.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40174121","since":"2015-08-15"} -->
+<!-- {"label":"§ 7","id":"NOR40185977","since":"2016-08-02","amended_by":"BGBl. I Nr. 77/2016"} -->
 
 **Strafbestimmungen**
 § 7. (1) Wer die Übermittlungspflicht des § 3 vorsätzlich verletzt, macht sich eines Finanzvergehens schuldig und ist mit einer Geldstrafe bis zu 200 000 Euro zu bestrafen.
 (2) Wer die Tat nach Abs. 1 grob fahrlässig begeht, ist mit einer Geldstrafe bis zu 100 000 Euro zu bestrafen.
 (3) Die Finanzvergehen nach Abs. 1 und Abs. 2 hat das Gericht niemals zu ahnden.
-(4) Zur Durchführung des Finanzstrafverfahrens ist das für die Erhebung der Abgaben des übermittlungspflichtigen Kreditinstituts zuständige Finanzamt als Finanzstrafbehörde zuständig. § 58 Abs. 1 lit. f letzter Halbsatz des Finanzstrafgesetzes – FinStrG, BGBl. Nr. 129/1958, gilt sinngemäß.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 77/2016)
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40174122","since":"2015-08-15"} -->
