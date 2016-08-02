@@ -441,6 +441,11 @@ der zu zahlenden Anmeldegebühr;
 (13) § 28 Abs. 1 Z 2 bis 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2011 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (14) § 13 Abs. 8, §§ 28 und 37 in der Fassung der Patent- und Markenrechts-Novelle 2014, BGBl. I Nr. 126/2013, treten mit 1. Jänner 2014 in Kraft.
 
+## § 40a
+<!-- {"label":"§ 40a","id":"NOR40185338","since":"2016-08-02","amended_by":"BGBl. I Nr. 71/2016"} -->
+
+§ 40a. § 22 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2016 tritt mit Beginn des zehnten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft. Gleichzeitig tritt § 34 samt Überschrift außer Kraft.
+
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40113656","since":"2011-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
 
