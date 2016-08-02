@@ -1176,7 +1176,7 @@ Die FMA als zuständige Behörde hat die ersuchenden zuständigen Behörden übe
 § 73. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Finanzen betraut.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40171356","since":"2015-06-19","amended_by":"BGBl. I Nr. 68/2015"} -->
+<!-- {"label":"§ 74","id":"NOR40185907","since":"2016-08-02","amended_by":"BGBl. I Nr. 73/2016"} -->
 
 **Inkrafttreten**
 § 74. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 35 bis 37, §§ 39 bis 46, § 56 Abs. 5 und 6 und § 60 mit 22. Juli 2013 in Kraft. § 60 tritt mit dem der Kundmachung folgenden Tag in Kraft. §§ 35 bis 37 und §§ 39 bis 46 gelten gemäß dem von der Europäischen Kommission nach Artikel 67 Abs. 6 der Richtlinie 2011/61/EU erlassenen delegierten Rechtsakte und erst ab dem darin bestimmten Zeitpunkt.
@@ -1184,6 +1184,7 @@ Die FMA als zuständige Behörde hat die ersuchenden zuständigen Behörden übe
 (3) § 13 Abs. 2 und 3a und § 71 Abs. 2 Z 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2014 treten mit 21. Dezember 2014 in Kraft. § 48 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2014 ist auf Neugeschäft anzuwenden, das nach dem 1. August 2014 abgeschlossen wurde.
 (4) Das Inhaltsverzeichnis zu §§ 32 und 33, § 2 Abs. 1 Z 18, die Überschriften vor §§ 32 und 33, § 32 Abs. 1 und 2 und § 33 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2014 treten mit 3. Juli 2015 in Kraft.
 (5) § 2 Abs. 1, § 22 Abs. 6 und § 71 Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 treten mit 20. Juli 2015 in Kraft. Bei Unterlagen der Rechnungslegung für Geschäftsjahre, die vor dem 1. Jänner 2016 begonnen haben, ist § 22 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 mit der Maßgabe anzuwenden, dass die Bestimmungen des BWG gemäß den Vorgaben des § 107 Abs. 87 BWG anzuwenden sind.
+(6) § 60 Abs. 2 Z 20 und 20a in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2016 tritt mit 13. Jänner 2017 in Kraft. § 60 Abs. 2 Z 20b in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2016 tritt mit 13. Juli 2017 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40174401","since":"2015-08-15"} -->
