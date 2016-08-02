@@ -174,7 +174,7 @@ Gerüsteaufbau- und Gerüstverleihbetriebe.
 (8) Die §§ 1 Abs. 4, 4 Abs. 5 und 7, 8 Abs. 2, 12 Abs. 5, 6 und 8 sowie 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2004 treten mit 1. August 2004 in Kraft.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40163646","since":"2014-08-12","amended_by":"BGBl. I Nr. 68/2014"} -->
+<!-- {"label":"§ 19","id":"NOR40185941","since":"2016-08-02","amended_by":"BGBl. I Nr. 72/2016"} -->
 
 **Inkrafttreten**
 § 19. (1) § 12 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/1998 tritt mit 1. Juli 1998 in Kraft. Für das Kalenderjahr 1998 ist der Pauschalbetrag gemäß § 12 Abs. 5 letzter Satz gesondert unter Berücksichtigung bereits einbehaltener Einhebungsvergütungen festzusetzen.
@@ -187,6 +187,7 @@ Gerüsteaufbau- und Gerüstverleihbetriebe.
 (8) § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2012 tritt mit 1. Jänner 2013 in Kraft.
 (9) § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2012 tritt mit 1. Jänner 2013 in Kraft. § 10 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2012 tritt mit 1. Jänner 2014 in Kraft.
 (10) § 4, § 5 Abs. 3, § 6 Abs. 1, § 10 Abs. 1 und § 12 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2014 treten mit 1. November 2014 in Kraft.
+(11) §§ 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2016 treten mit 1. Jänner 2017 in Kraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40142975","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
