@@ -580,6 +580,11 @@ für die das Gebrauchsmuster betreffenden Angelegenheiten als Wohnsitz oder Nied
 (5) § 3 Abs. 2 letzter Satz und Abs. 4 sowie § 19 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2009 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 (6) § 33 Abs. 1 Z 2 und 3, § 36 Abs. 2, § 39 Abs. 1, 4 und 6, § 44 Abs. 1, die Überschrift des VII. Hauptstücks, §§ 46 bis 50d samt Überschriften, §§ 51b und 54 Z 4 in der Fassung der Patent- und Markenrechts-Novelle 2014, BGBl. I Nr. 126/2013, treten mit 1. Jänner 2014 in Kraft. Zugleich treten § 33 Abs. 1 Z 4, §§ 35, 37 und 37a samt Überschriften in der bisher geltenden Fassung außer Kraft.
 
+## § 53b
+<!-- {"label":"§ 53b","id":"NOR40185331","since":"2016-08-02","amended_by":"BGBl. I Nr. 71/2016"} -->
+
+§ 53b. § 33 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2016 tritt mit Beginn des zehnten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft.
+
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40152657","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
