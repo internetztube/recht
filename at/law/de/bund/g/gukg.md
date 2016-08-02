@@ -43,7 +43,7 @@ language_status: "official"
 in österreichisches Recht umgesetzt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40141357","since":"2013-01-01","amended_by":"BGBl. I Nr. 89/2012"} -->
+<!-- {"label":"§ 3","id":"NOR40185018","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
 
 **Geltungsbereich**
 § 3. (1) Die Gesundheits- und Krankenpflegeberufe dürfen nur nach Maßgabe dieses Bundesgesetzes ausgeübt werden.
@@ -59,7 +59,7 @@ in österreichisches Recht umgesetzt.
 - 7. MTF-SHD-G, BGBl. Nr. 102/1961,
 - 8. MTD-Gesetz, BGBl. Nr. 460/1992,
 - 8a. Musiktherapiegesetz – MuthG, BGBl. I Nr. 93/2008,
-- 9. Psychologengesetz, BGBl. Nr. 360/1990,
+- 9. Psychologengesetz 2013, BGBl. I Nr. 182/2013,
 - 10. Psychotherapiegesetz, BGBl. Nr. 361/1990,
 - 11. Sanitätergesetz – SanG, BGBl. I Nr. 30/2002,
 nicht berührt.
@@ -216,151 +216,183 @@ zuständigen Bezirksverwaltungsbehörde ein mit einem Lichtbild versehener Beruf
 (3) Der Bundesminister für Arbeit, Gesundheit und Soziales hat nähere Bestimmungen über Form und Inhalt der Berufsausweise durch Verordnung festzulegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12140582","since":"1997-09-01"} -->
+<!-- {"label":"§ 11","id":"NOR40185020","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
 
 **2. Hauptstück**
 **Gehobener Dienst für Gesundheits- und Krankenpflege**
 **1. Abschnitt**
-**Allgemeines**
-**Berufsbild**
-§ 11. (1) Der gehobene Dienst für Gesundheits- und Krankenpflege ist der pflegerische Teil der gesundheitsfördernden, präventiven, diagnostischen, therapeutischen und rehabilitativen Maßnahmen zur Erhaltung oder Wiederherstellung der Gesundheit und zur Verhütung von Krankheiten.
-(2) Er umfaßt die Pflege und Betreuung von Menschen aller Altersstufen bei körperlichen und psychischen Erkrankungen, die Pflege und Betreuung behinderter Menschen, Schwerkranker und Sterbender sowie die pflegerische Mitwirkung an der Rehabilitation, der primären Gesundheitsversorgung, der Förderung der Gesundheit und der Verhütung von Krankheiten im intra- und extramuralen Bereich.
-(3) Die in Abs. 2 angeführten Tätigkeiten beinhalten auch die Mitarbeit bei diagnostischen und therapeutischen Verrichtungen auf ärztliche Anordnung.
-
-## § 12
-<!-- {"label":"§ 12","id":"NOR40097128","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
-
 **Berufsbezeichnungen**
-§ 12. (1) Personen, die nach den Bestimmungen dieses Bundesgesetzes zur Ausübung der allgemeinen Gesundheits- und Krankenpflege berechtigt sind (§ 27), sind berechtigt, die Berufsbezeichnung „Diplomierte Gesundheits- und Krankenschwester“/ „Diplomierter Gesundheits- und Krankenpfleger“ zu führen.
-(2) Personen, die nach den Bestimmungen dieses Bundesgesetzes zur Ausübung der Kinder- und Jugendlichenpflege berechtigt sind (§ 27), sind berechtigt, die Berufsbezeichnung „Diplomierte Kinderkrankenschwester“/“Diplomierter Kinderkrankenpfleger“ zu führen.
-(3) Personen, die nach den Bestimmungen dieses Bundesgesetzes zur Ausübung der psychiatrischen Gesundheits- und Krankenpflege berechtigt sind (§ 27), sind berechtigt, die Berufsbezeichnung „Diplomierte psychiatrische Gesundheits- und Krankenschwester“/ „Diplomierter psychiatrischer Gesundheits- und Krankenpfleger“ zu führen.
-(4) Personen, die
-- 1. eine Sonderausbildung gemäß §§ 65 bis 72,
-- 2. eine Weiterbildung gemäß § 64 oder
-- 3. eine Sonderausbildung gemäß § 57b Krankenpflegegesetz erfolgreich absolviert haben, sind berechtigt, nach der Berufsbezeichnung gemäß Abs. 1 bis 3 die absolvierte Fachrichtung in Klammer als Zusatzbezeichnung anzufügen. Personen, die eine Sonderausbildung für Lehraufgaben erfolgreich absolviert haben, können auch die Zusatzbezeichnung „Lehrerin für Gesundheits- und Krankenpflege“/“Lehrer für Gesundheits- und Krankenpflege“ führen.
-(5) Staatsangehörige eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum (EWR-Staatsangehörige) oder der Schweizerischen Eidgenossenschaft, die auf Grund dieses Bundesgesetzes zur Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege berechtigt sind (§ 27), dürfen die im Heimat- oder Herkunftsstaat gültigen rechtmäßigen Ausbildungsbezeichnungen bzw. deren Abkürzung führen, sofern
-- 1. diese nicht mit der Berufsbezeichnung gemäß Abs. 1 identisch sind und nicht mit einer Bezeichnung verwechselt werden können, die in Österreich eine zusätzliche Ausbildung voraussetzt und
+**Berufsbezeichnungen**
+§ 11. (1) Personen, die nach den Bestimmungen dieses Bundesgesetzes zur Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege berechtigt sind (§ 27), sind berechtigt, die Berufsbezeichnung “Diplomierter Gesundheits- und Krankenpfleger”/„Diplomierte Gesundheits- und Krankenpflegerin” zu führen.
+(2) Personen, die
+- 1. eine Sonderausbildung oder Spezialisierung gemäß §§ 65 bis 72,
+- 2. eine gemäß § 65a oder § 65b gleichgehaltene oder anerkannte Ausbildung,
+- 3. eine spezielle Grundausbildung nach den Bestimmungen des 6. Abschnitts des 2. Hauptstücks in der Fassung vor der Novelle BGBl. I Nr. 75/2016,
+- 4. eine Weiterbildung gemäß § 64 oder
+- 5. eine Sonderausbildung gemäß § 57b Krankenpflegegesetz
+erfolgreich absolviert haben, sind berechtigt, nach der Berufsbezeichnung gemäß Abs. 1 die absolvierte Fachrichtung in Klammer als Zusatzbezeichnung anzufügen. Personen, die eine Sonderausbildung für Lehraufgaben oder eine gemäß § 65a oder § 65b gleichgehaltene oder anerkannte Ausbildung für Lehraufgaben erfolgreich absolviert haben, können auch die Zusatzbezeichnung „Lehrer für Gesundheits- und Krankenpflege”/„Lehrerin für Gesundheits- und Krankenpflege” führen.
+(3) Staatsangehörige eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum (EWR-Staatsangehörige) oder der Schweizerischen Eidgenossenschaft, die auf Grund dieses Bundesgesetzes zur Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege berechtigt sind (§ 27), dürfen die im Heimat- oder Herkunftsstaat gültigen rechtmäßigen Ausbildungsbezeichnungen bzw. deren Abkürzung führen, sofern
+- 1. diese nicht mit der Berufsbezeichnung gemäß Abs. 1 identisch sind und nicht mit einer Bezeichnung verwechselt werden können, die in Österreich eine zusätzliche Ausbildung voraussetzt, und
 - 2. neben der Ausbildungsbezeichnung Name und Ort der Lehranstalt oder des Prüfungsausschusses, der diese Ausbildungsbezeichnung verliehen hat, angeführt werden.
-(6) Die Führung
-- 1. einer Berufs- oder Ausbildungsbezeichnung gemäß Abs. 1 bis 5 durch hiezu nicht berechtigte Personen,
+(4) Die Führung
+- 1. einer Berufs- oder Ausbildungsbezeichnung gemäß Abs. 1 bis 3 durch hiezu nicht berechtigte Personen,
 - 2. anderer verwechselbarer Berufs- und Ausbildungsbezeichnungen durch hiezu nicht berechtigte Personen oder
 - 3. anderer als der gesetzlich zugelassenen Berufsbezeichnungen
 ist verboten.
 
-## § 13
-<!-- {"label":"§ 13","id":"NOR12140584","since":"1997-09-01"} -->
+## § 12
+<!-- {"label":"§ 12","id":"NOR40185021","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
 
 **2. Abschnitt**
-**Tätigkeitsbereiche**
-§ 13. (1) Die Tätigkeitsbereiche des gehobenen Dienstes für Gesundheits- und Krankenpflege umfassen
-- 1. eigenverantwortliche,
-- 2. mitverantwortliche und
-- 3. interdisziplinäre
-Tätigkeiten.
-(2) Der Tätigkeitsbereich kann nach Absolvierung einer Sonderausbildung gemäß §§ 66 bis 72 oder einer speziellen Grundausbildung gemäß §§ 75 und 78 erweitert oder spezialisiert werden.
+**Berufsbild und Kompetenzbereich**
+**Berufsbild**
+§ 12. (1) Der gehobene Dienst für Gesundheits- und Krankenpflege trägt die Verantwortung für die unmittelbare und mittelbare Pflege von Menschen in allen Altersstufen, Familien und Bevölkerungsgruppen in mobilen, ambulanten, teilstationären und stationären Versorgungsformen sowie allen Versorgungsstufen (Primärversorgung, ambulante spezialisierte Versorgung sowie stationäre Versorgung). Handlungsleitend sind dabei ethische, rechtliche, interkulturelle, psychosoziale und systemische Perspektiven und Grundsätze.
+(2) Der gehobene Dienst für Gesundheits- und Krankenpflege trägt auf Grundlage wissenschaftlicher Erkenntnisse durch gesundheitsfördernde, präventive, kurative, rehabilitative sowie palliative Kompetenzen zur Förderung und Aufrechterhaltung der Gesundheit, zur Unterstützung des Heilungsprozesses, zur Linderung und Bewältigung von gesundheitlicher Beeinträchtigung sowie zur Aufrechterhaltung der höchstmöglichen Lebensqualität aus pflegerischer Sicht bei.
+(3) Im Rahmen der medizinischen Diagnostik und Therapie führen Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege die ihnen von Ärzten übertragenen Maßnahmen und Tätigkeiten durch.
+(4) Im Rahmen der interprofessionellen Zusammenarbeit tragen Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege zur Aufrechterhaltung der Behandlungskontinuität bei.
+(5) Der gehobene Dienst für Gesundheits- und Krankenpflege entwickelt, organisiert und implementiert pflegerische Strategien, Konzepte und Programme zur Stärkung der Gesundheitskompetenz, insbesondere bei chronischen Erkrankungen, im Rahmen der Familiengesundheitspflege, der Schulgesundheitspflege sowie der gemeinde- und bevölkerungsorientierten Pflege.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40185022","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
+
+**Kompetenzbereich**
+§ 13. Der Kompetenzbereich des gehobenen Dienstes für Gesundheits- und Krankenpflege umfasst
+- 1. die pflegerischen Kernkompetenzen (§ 14),
+- 2. Kompetenz bei Notfällen (§ 14a),
+- 3. Kompetenzen bei medizinischer Diagnostik und Therapie (§ 15),
+- 4. Weiterverordnung von Medizinprodukten (§ 15a),
+- 5. Kompetenzen im multiprofessionellen Versorgungsteam (§ 16),
+- 6. Spezialisierungen (§ 17).
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40113498","since":"2009-12-31","amended_by":"BGBl. I Nr. 130/2009"} -->
+<!-- {"label":"§ 14","id":"NOR40185023","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
 
-**Eigenverantwortlicher Tätigkeitsbereich**
-§ 14. (1) Die Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege umfaßt die eigenverantwortliche Diagnostik, Planung, Organisation, Durchführung und Kontrolle aller pflegerischen Maßnahmen im intra- und extramuralen Bereich (Pflegeprozeß), die Gesundheitsförderung und -beratung im Rahmen der Pflege, die Pflegeforschung sowie die Durchführung administrativer Aufgaben im Rahmen der Pflege.
-(2) Der eigenverantwortliche Tätigkeitsbereich umfaßt insbesondere:
-- 1. Erhebung der Pflegebedürfnisse und des Grades der Pflegeabhängigkeit des Patienten oder Klienten sowie Feststellung und Beurteilung der zur Deckung dieser Bedürfnisse zur Verfügung stehenden Ressourcen (Pflegeanamnese),
-- 2. Feststellung der Pflegebedürfnisse (Pflegediagnose),
-- 3. Planung der Pflege, Festlegung von pflegerischen Zielen und Entscheidung über zu treffende pflegerische Maßnahmen (Pflegeplanung),
-- 4. Durchführung der Pflegemaßnahmen,
-- 5. Auswertung der Resultate der Pflegemaßnahmen (Pflegeevaluation),
-- 6. Information über Krankheitsvorbeugung und Anwendung von gesundheitsfördernden Maßnahmen,
-- 7. psychosoziale Betreuung,
-- 8. Dokumentation des Pflegeprozesses,
-- 9. Organisation der Pflege,
-- 10. Anleitung und Überwachung des Hilfspersonals sowie Anleitung, Unterweisung und begleitende Kontrolle von Personen gemäß §§ 3a bis 3c,
-- 11. Anleitung und Begleitung der Schüler im Rahmen der Ausbildung und
-- 12. Mitwirkung an der Pflegeforschung.
+**Pflegerische Kernkompetenzen**
+§ 14. (1) Die pflegerischen Kernkompetenzen des gehobenen Dienstes für Gesundheits- und Krankenpflege umfassen die eigenverantwortliche Erhebung des Pflegebedarfes sowie Beurteilung der Pflegeabhängigkeit, die Diagnostik, Planung, Organisation, Durchführung, Kontrolle und Evaluation aller pflegerischen Maßnahmen (Pflegeprozess) in allen Versorgungsformen und Versorgungsstufen, die Prävention, Gesundheitsförderung und Gesundheitsberatung im Rahmen der Pflege sowie die Pflegeforschung.
+(2) Die pflegerischen Kernkompetenzen des gehobenen Dienstes für Gesundheits- und Krankenpflege umfassen im Rahmen der Gesundheits- und Krankenpflege insbesondere:
+- 1. Gesamtverantwortung für den Pflegeprozess,
+- 2. Planung und Durchführung von Pflegeinterventionen bzw. -maßnahmen,
+- 3. Unterstützung und Förderung der Aktivitäten des täglichen Lebens,
+- 4. Beobachtung und Überwachung des Gesundheitszustandes,
+- 5. theorie- und konzeptgeleitete Gesprächsführung und Kommunikation,
+- 6. Beratung zur Gesundheits- und Krankenpflege sowie die Organisation und Durchführung von Schulungen,
+- 7. Förderung der Gesundheitskompetenz, Gesundheitsförderung und Prävention,
+- 8. Erstellen von Pflegegutachten,
+- 9. Delegation, Subdelegation und Aufsicht entsprechend dem Komplexitäts-, Stabilitäts- und Spezialisierungsgrad der Pflegesituation,
+- 10. Anleitung und Überwachung von Unterstützungskräften sowie Anleitung, Unterweisung und begleitende Kontrolle von Personen gemäß §§ 3a bis 3d,
+- 11. Anleitung, Begleitung und Beurteilung von Auszubildenden,
+- 12. ethisches, evidenz- und forschungsbasiertes Handeln einschließlich Wissensmanagement,
+- 13. Weiterentwicklung der beruflichen Handlungskompetenz,
+- 14. Mitwirkung an fachspezifischen Forschungsprojekten und Umsetzung von fachspezifischen Forschungsergebnissen,
+- 15. Anwendung komplementärer Pflegemethoden,
+- 16. Mitwirkung im Rahmen von Qualitäts- und Risikomanagement,
+- 17. Psychosoziale Betreuung in der Gesundheits- und Krankenpflege.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40113499","since":"2009-12-31","amended_by":"BGBl. I Nr. 130/2009"} -->
+<!-- {"label":"§ 14a","id":"NOR40185024","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
 
-**Lebensrettende Sofortmaßnahmen**
-§ 14a. (1) Die Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege umfasst die eigenverantwortliche Durchführung lebensrettender Sofortmaßnahmen, solange und soweit ein Arzt nicht zur Verfügung steht. Die Verständigung eines Arztes ist unverzüglich zu veranlassen.
-(2) Lebensrettende Sofortmaßnahmen im Sinne des Abs. 1 sind insbesondere
-- 1. die manuelle Herzdruckmassage und die Beatmung mit einfachen Beatmungshilfen,
-- 2. die Durchführung der Defibrillation mit halbautomatischen Geräten und
-- 3. die Verabreichung von Sauerstoff.
+**Kompetenz bei Notfällen**
+§ 14a. (1) Die Kompetenz bei Notfällen umfasst:
+- 1. Erkennen und Einschätzen von Notfällen und Setzen entsprechender Maßnahmen und
+- 2. eigenverantwortliche Durchführung lebensrettender Sofortmaßnahmen, solange und soweit ein Arzt nicht zur Verfügung steht; die unverzügliche Verständigung eines Arztes ist zu veranlassen.
+(2) Lebensrettende Sofortmaßnahmen gemäß Abs. 1 Z 2 umfassen insbesondere
+- 1. Herzdruckmassage und Beatmung,
+- 2. Durchführung der Defibrillation mit halbautomatischen Geräten oder Geräten im halbautomatischen Modus sowie
+- 3. Verabreichung von Sauerstoff.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40155711","since":"2013-08-08","amended_by":"BGBl. I Nr. 185/2013"} -->
+<!-- {"label":"§ 15","id":"NOR40185025","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
 
-**Mitverantwortlicher Tätigkeitsbereich**
-§ 15. (1) Der mitverantwortliche Tätigkeitsbereich umfaßt die Durchführung diagnostischer und therapeutischer Maßnahmen nach ärztlicher Anordnung.
-(2) Der anordnende Arzt trägt die Verantwortung für die Anordnung (Anordnungsverantwortung), der Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege trägt die Verantwortung für die Durchführung der angeordneten Tätigkeit (Durchführungsverantwortung).
-(3) Im mitverantwortlichen Tätigkeitsbereich hat jede ärztliche Anordnung vor Durchführung der betreffenden Maßnahme schriftlich zu erfolgen. Die erfolgte Durchführung ist durch den Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege durch deren Unterschrift zu bestätigen.
-(4) Die ärztliche Anordnung kann in medizinisch begründeten Ausnahmefällen mündlich erfolgen, sofern auch dabei die Eindeutigkeit und Zweifelsfreiheit sichergestellt sind. Eine Übermittlung der schriftlichen Anordnung per Telefax oder im Wege automationsunterstützter Datenübertragung ist zulässig, sofern die Dokumentation gewährleistet ist. Die schriftliche Dokumentation der ärztlichen Anordnung hat unverzüglich, längstens aber innerhalb von 24 Stunden zu erfolgen.
-(5) Der mitverantwortliche Tätigkeitsbereich umfaßt insbesondere:
-- 1. Verabreichung von Arzneimitteln,
-- 2. Vorbereitung und Verabreichung von subkutanen, intramuskulären und intravenösen Injektionen,
-- 3. Vorbereitung und Anschluß von Infusionen bei liegendem Gefäßzugang, ausgenommen Transfusionen,
-- 4. Blutentnahme aus der Vene und aus den Kapillaren,
-- 5. Setzen von transurethralen Blasenkathetern zur Harnableitung, Instillation und Spülung,
-- 6. Durchführung von Darmeinläufen,
-- 7. Legen von Magensonden,
-- 8. Anleitung und Unterweisung von Patienten sowie Personen, denen gemäß § 50a oder § 50b ÄrzteG 1998 einzelne ärztliche Tätigkeiten übertragen wurden, nach Maßgabe der ärztlichen Anordnung.
-(6) Im Rahmen des mitverantwortlichen Tätigkeitsbereiches sind Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege berechtigt, nach Maßgabe ärztlicher Anordnungen gemäß Abs. 1 bis 4 folgende Tätigkeiten weiter zu übertragen und die Aufsicht über deren Durchführung wahrzunehmen:
-- 1. an Angehörige der Pflegehilfe sowie an Teilnehmer eines Pflegehilfelehrganges im Rahmen der praktischen Ausbildung Tätigkeiten gemäß § 84 Abs. 4,
-- 2. an Schüler einer Schule für Gesundheits- und Krankenpflege im Rahmen der praktischen Ausbildung Tätigkeiten des mitverantwortlichen Tätigkeitsbereiches,
-- 3. an Rettungssanitäter gemäß SanG Tätigkeiten im Rahmen des Krankenanstaltenpraktikums der Ausbildung zum Notfallsanitäter,
-- 4. an Notfallsanitäter mit allgemeiner Notfallkompetenz Arzneimittellehre gemäß SanG Tätigkeiten im Rahmen des Krankenanstaltenpraktikums der Ausbildung in der allgemeinen Notfallkompetenz Venenzugang und Infusion,
-- 5. an Angehörige der Operationsassistenz und der Ordinationsassistenz oder in Ausbildung zu diesen medizinischen Assistenzberufen stehende Personen im Rahmen der praktischen Ausbildung Tätigkeiten gemäß §§ 8 und 9 MABG.
-(7) Im Rahmen des mitverantwortlichen Tätigkeitsbereichs sind Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege berechtigt, nach Maßgabe ärztlicher Anordnungen gemäß Abs. 1 bis 4 folgende Tätigkeiten im Einzelfall an Personen gemäß § 3b und § 3c weiter zu übertragen:
+**Kompetenzen bei medizinischer Diagnostik und Therapie**
+§ 15. (1) Die Kompetenzen des gehobenen Dienstes für Gesundheits- und Krankenpflege bei medizinischer Diagnostik und Therapie umfassen die eigenverantwortliche Durchführung medizinisch-diagnostischer und medizinisch-therapeutischer Maßnahmen und Tätigkeiten nach ärztlicher Anordnung.
+(2) Im Rahmen der Kompetenzen bei medizinischer Diagnostik und Therapie haben ärztliche Anordnungen schriftlich zu erfolgen. Die erfolgte Durchführung ist durch den Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege zu dokumentieren.
+(3) Die ärztliche Anordnung kann mündlich erfolgen, sofern
+- 1. die Dringlichkeit der Maßnahmen und Tätigkeiten dies erfordert oder diese bei unmittelbarer Anwesenheit des anordnenden Arztes vorgenommen werden und
+- 2. die Eindeutigkeit und Zweifelsfreiheit der Anordnung sichergestellt sind.
+Eine Übermittlung der schriftlichen Anordnung per Telefax oder im Wege automationsunterstützter Datenübertragung ist nach Maßgabe des Gesundheitstelematikgesetzes 2012, BGBl. I Nr. 111/2012, zulässig, sofern die Dokumentation gewährleistet ist. Die schriftliche Dokumentation der ärztlichen Anordnung hat unverzüglich zu erfolgen.
+(4) Die Kompetenzen bei medizinischer Diagnostik und Therapie umfassen insbesondere:
+- 1. Verabreichung von Arzneimitteln, einschließlich Zytostatika und Kontrastmitteln,
+- 2. Vorbereitung und Verabreichung von Injektionen und Infusionen,
+- 3. Punktion und Blutentnahme aus den Kapillaren, dem periphervenösen Gefäßsystem, der Arterie Radialis und der Arterie Dorsalis Pedis sowie Blutentnahme aus dem zentralvenösen Gefäßsystem bei liegendem Gefäßzugang,
+- 4. Legen und Wechsel periphervenöser Verweilkanülen, einschließlich Aufrechterhaltung deren Durchgängigkeit sowie gegebenenfalls Entfernung derselben,
+- 5. Wechsel der Dialyselösung im Rahmen der Peritonealdialyse,
+- 6. Verabreichung von Vollblut und/oder Blutbestandteilen, einschließlich der patientennahen Blutgruppenüberprüfung mittels Bedside-Tests,
+- 7. Setzen von transurethralen Kathetern zur Harnableitung, Instillation und Spülung bei beiden Geschlechtern sowie Restharnbestimmung mittels Einmalkatheter,
+- 8. Messung der Restharnmenge mittels nichtinvasiver sonographischer Methoden einschließlich der Entscheidung zur und Durchführung der Einmalkatheterisierung,
+- 9. Vorbereitung, Assistenz und Nachsorge bei endoskopischen Eingriffen,
+- 10. Assistenztätigkeiten bei der chirurgischen Wundversorgung,
+- 11. Entfernen von Drainagen, Nähten und Wundverschlussklammern sowie Anlegen und Wechsel von Verbänden und Bandagen,
+- 12. Legen und Entfernen von transnasalen und transoralen Magensonden,
+- 13. Durchführung von Klistieren, Darmeinläufen und -spülungen,
+- 14. Absaugen aus den oberen Atemwegen sowie dem Tracheostoma,
+- 15. Wechsel von suprapubischen Kathetern und perkutanen gastralen Austauschsystemen,
+- 16. Anlegen von Miedern, Orthesen und elektrisch betriebenen Bewegungsschienen bei vorgegebener Einstellung des Bewegungsausmaßes,
+- 17. Bedienung von zu- und ableitenden Systemen,
+- 18. Durchführung des Monitorings mit medizin-technischen Überwachungsgeräten einschließlich Bedienung derselben,
+- 19. Durchführung standardisierter diagnostischer Programme,
+- 20. Durchführung medizinisch-therapeutischer Interventionen (z. B. Anpassung von Insulin-, Schmerz- und Antikoagulantientherapie), insbesondere nach Standard Operating Procedures (SOP),
+- 21. Anleitung und Unterweisung von Patienten sowie Personen, denen gemäß § 50a oder § 50b ÄrzteG 1998 einzelne ärztliche Tätigkeiten übertragen wurden, nach Maßgabe der ärztlichen Anordnung.
+(5) Im Rahmen der Kompetenzen bei Diagnostik und Therapie sind Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege berechtigt, nach Maßgabe der ärztlichen Anordnung
+- 1. an Angehörige eines Pflegeassistenzberufs, der Desinfektionsassistenz, der Ordinationsassistenz und der Operationsassistenz und
+- 2. an in Ausbildung zu einem Gesundheitsberuf stehende Personen
+einzelne ärztliche Tätigkeiten weiter zu übertragen, sofern und soweit diese vom Tätigkeitsbereich des entsprechenden Gesundheitsberufs umfasst sind, und die Aufsicht über deren Durchführung wahrzunehmen.
+(6) Im Rahmen der Kompetenzen bei Diagnostik und Therapie sind Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege berechtigt, nach Maßgabe der ärztlichen Anordnung folgende Tätigkeiten im Einzelfall an Personen gemäß § 3b und § 3c weiter zu übertragen:
 - 1. Verabreichung von Arzneimitteln,
 - 2. Anlegen von Bandagen und Verbänden,
 - 3. Verabreichung von subkutanen Insulininjektionen und subkutanen Injektionen von blutgerinnungshemmenden Arzneimitteln,
 - 4. Blutentnahme aus der Kapillare zur Bestimmung des Blutzuckerspiegels mittels Teststreifens,
 - 5. einfache Wärme- und Lichtanwendungen.
 § 3b Abs. 3 bis 6 und § 3c Abs. 2 bis 5 sind anzuwenden.
-(8) Im Rahmen des mitverantwortlichen Tätigkeitsbereichs sind Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege berechtigt, nach Maßgabe ärztlicher Anordnungen gemäß Abs. 1 bis 4 an Personen gemäß § 50a ÄrzteG 1998 einzelne ärztliche Tätigkeiten weiter zu übertragen und die erforderliche Anleitung und Unterweisung zu erteilen. Sie haben sich zu vergewissern, dass diese über die erforderlichen Fähigkeiten zur Durchführung der Tätigkeiten verfügen, und auf die Möglichkeit der Ablehnung der Übertragung der entsprechenden ärztlichen Tätigkeiten gesondert hinzuweisen. Sonstige familien- und pflegschaftsrechtlich gebotene Maßnahmen bleiben unberührt.
+(7) Im Rahmen der Kompetenzen bei Diagnostik und Therapie sind Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege berechtigt, nach Maßgabe der ärztlichen Anordnung an Personen gemäß § 50a ÄrzteG 1998 einzelne ärztliche Tätigkeiten weiter zu übertragen und die erforderliche Anleitung und Unterweisung zu erteilen. Sie haben sich zu vergewissern, dass diese über die erforderlichen Fähigkeiten zur Durchführung der Tätigkeiten verfügen, und auf die Möglichkeit der Ablehnung der Übertragung der entsprechenden ärztlichen Tätigkeiten gesondert hinzuweisen. Familien- und pflegschaftsrechtlich gebotene Maßnahmen bleiben unberührt.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12140587","since":"1997-09-01"} -->
+<!-- {"label":"§ 16","id":"NOR40185026","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
 
-**Interdisziplinärer Tätigkeitsbereich**
-§ 16. (1) Der interdisziplinäre Tätigkeitsbereich umfaßt jene Bereiche, die sowohl die Gesundheits- und Krankenpflege als auch andere Berufe des Gesundheitswesens betreffen.
-(2) Im interdisziplinären Tätigkeitsbereich haben Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege das Vorschlags- und Mitentscheidungsrecht. Sie tragen die Durchführungsverantwortung für alle von ihnen in diesen Bereichen gesetzten pflegerischen Maßnahmen.
-(3) Der interdisziplinäre Tätigkeitsbereich umfaßt insbesondere:
-- 1. Mitwirkung bei Maßnahmen zur Verhütung von Krankheiten und Unfällen sowie zur Erhaltung und Förderung der Gesundheit,
-- 2. Vorbereitung der Patienten oder pflegebedürftigen Menschen und ihrer Angehörigen auf die Entlassung aus einer Krankenanstalt oder Einrichtung, die der Betreuung pflegebedürftiger Menschen dient, und Hilfestellung bei der Weiterbetreuung,
-- 3. Gesundheitsberatung und
-- 4. Beratung und Sorge für die Betreuung während und nach einer physischen oder psychischen Erkrankung.
+**Kompetenzen im multiprofessionellen Versorgungsteam**
+§ 16. (1) Der multiprofessionelle Kompetenzbereich umfasst die pflegerische Expertise des gehobenen Dienstes für Gesundheits- und Krankenpflege als Teil des multiprofessionellen Versorgungsteams bei der Zusammenarbeit mit Gesundheits- und Sozialberufen sowie anderen Berufen.
+(2) Im multiprofessionellen Kompetenzbereich haben Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege im multiprofessionellen Versorgungsteam das Vorschlags- und Mitwirkungsrecht. Sie tragen die Durchführungsverantwortung für alle von ihnen in diesen Bereichen gesetzten pflegerischen Maßnahmen.
+(3) Der multiprofessionelle Kompetenzbereich des gehobenen Dienstes für Gesundheits- und Krankenpflege umfasst die pflegerische Expertise insbesondere bei
+- 1. Maßnahmen zur Verhütung von Krankheiten und Unfällen sowie zur Erhaltung und Förderung der Gesundheit,
+- 2. dem Aufnahme- und Entlassungsmanagement,
+- 3. der Gesundheitsberatung,
+- 4. der interprofessionellen Vernetzung,
+- 5. dem Informationstransfer und Wissensmanagement,
+- 6. der Koordination des Behandlungs- und Betreuungsprozesses einschließlich der Sicherstellung der Behandlungskontinuität,
+- 7. der Ersteinschätzung von Spontanpatienten mittels standardisierter Triage- und Einschätzungssysteme,
+- 8. der ethischen Entscheidungsfindung,
+- 9. der Förderung der Gesundheitskompetenz.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40049957","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
+<!-- {"label":"§ 17","id":"NOR40185027","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
 
-**Erweiterte und spezielle Tätigkeitsbereiche**
-§ 17. (1) Der erweiterte Tätigkeitsbereich umfaßt die Ausübung von Spezial-, Lehr- oder Führungsaufgaben.
-(2) Spezialaufgaben sind:
+**Spezialisierungen**
+§ 17. (1) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege können
+- 1. setting- und zielgruppenspezifische Spezialisierungen sowie
+- 2. Spezialisierungen für Lehr- oder Führungsaufgaben
+erwerben.
+(2) Setting- und zielgruppenspezifische Spezialisierungen sind:
 - 1. Kinder- und Jugendlichenpflege
 - 2. Psychiatrische Gesundheits- und Krankenpflege
 - 3. Intensivpflege
 - 4. Anästhesiepflege
 - 5. Pflege bei Nierenersatztherapie
 - 6. Pflege im Operationsbereich
-- 7. Krankenhaushygiene.
-(3) Lehraufgaben sind insbesondere:
-- 1. Lehrtätigkeit in der Gesundheits- und Krankenpflege
-- 2. Leitung von Gesundheits- und Krankenpflegeschulen
-- 3. Leitung von Sonderausbildungen
-- 4. Leitung von Pflegehilfelehrgängen.
-(4) Führungsaufgaben sind insbesondere:
+- 7. Krankenhaushygiene
+- 8. Wundmanagement und Stomaversorgung
+- 9. Hospiz- und Palliativversorgung
+- 10. Psychogeriatrische Pflege.
+(3) Voraussetzung für die Ausübung von Spezialisierungen gemäß Abs. 2, die über die Kompetenzen gemäß §§ 14 bis 16 hinausgehen, ist die erfolgreiche Absolvierung der entsprechenden Sonderausbildung oder Spezialisierung, Niveau 2 (Befugniserweiterung), innerhalb von fünf Jahren ab Aufnahme der Tätigkeit.
+(4) Personen, die eine spezielle Grundausbildung in der Kinder- und Jugendlichenpflege bzw. in der psychiatrischen Gesundheits- und Krankenpflege nach den Bestimmungen des 6. Abschnitts in der Fassung vor der Novelle BGBl. I Nr. 75/2016 erfolgreich absolviert haben, sind
+- 1. zur Ausübung der Spezialisierungen gemäß § 18 bzw. § 19 und
+- 2. zur Ausübung der allgemeinen Gesundheits- und Krankenpflege, sofern und soweit sie über die erforderlichen Kenntnisse und Fertigkeiten verfügen,
+berechtigt.
+(5) Lehraufgaben sind insbesondere:
+- 1. Lehrtätigkeit in der Gesundheits- und Krankenpflege und
+- 2. Leitung von Ausbildungen in der Gesundheits- und Krankenpflege.
+(6) Führungsaufgaben sind insbesondere:
 - 1. Leitung des Pflegedienstes an einer Krankenanstalt
 - 2. Leitung des Pflegedienstes an Einrichtungen, die der Betreuung pflegebedürftiger Menschen dienen.
-(5) Voraussetzung für die Ausübung von Lehr- und Führungsaufgaben ist
-- 1. eine rechtmäßige zweijährige vollbeschäftigte Berufsausübung im gehobenen Dienst für Gesundheits- und Krankenpflege oder entsprechend länger bei Teilzeitbeschäftigung und
-- 2. die erfolgreiche Absolvierung der entsprechenden Sonderausbildung gemäß §§ 71 und 72.
-(6) Voraussetzung für die Ausübung von Spezialaufgaben gemäß Abs. 2 Z 1 und 2 ist die erfolgreiche Absolvierung der entsprechenden Sonderausbildung gemäß §§ 66 bis 72 oder speziellen Grundausbildung gemäß § 75 oder § 78. Personen, die ausschließlich eine spezielle Grundausbildung erfolgreich absolviert haben, sind nicht zur Ausübung der allgemeinen Gesundheits- und Krankenpflege berechtigt.
-(7) Voraussetzung für die Ausübung von Spezialaufgaben gemäß Abs. 2 Z 3 bis 7 ist
-- 1. eine Berufsberechtigung im gehobenen Dienst für Gesundheits- und Krankenpflege und
-- 2. die erfolgreiche Absolvierung der entsprechenden Sonderausbildung gemäß §§ 68 bis 70 innerhalb von fünf Jahren ab Aufnahme der Tätigkeit.
-(8) Die erfolgreiche Absolvierung einer Sonderausbildung in der Intensivpflege berechtigt auch zur Ausübung der Anästhesiepflege.
+(Anm.: Abs. 7 tritt mit 1.1.2017 in Kraft)
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40049958","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
@@ -430,6 +462,38 @@ insbesondere bei Nierenersatztherapie und Entgiftungsverfahren, ausgenommen Setz
 - 4. Beratung des Personals in allen für die Wahrung der Hygiene wichtigen Angelegenheiten und
 - 5. Mitwirkung bei allen Planungen für Neu-, Zu- und Umbauten.
 
+## § 22a
+<!-- {"label":"§ 22a","id":"NOR40185065","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
+
+**Wundmanagement und Stomaversorgung**
+§ 22a. (1) Das Wundmanagement umfasst alle übertragenen medizinischen und originär pflegerischen Maßnahmen und Interventionen, die dazu dienen, die Entstehung einer chronischen Wunde zu verhindern, eine Wunde zu erkennen, den Wundheilungsprozess zu beschleunigen, Rezidive zu vermeiden und die Lebensqualität sowie Selbst- und Gesundheitskompetenz der Patienten zu erhöhen.
+(2) Die Stomaversorgung und -beratung umfasst neben der Wundversorgung die individuelle Pflege von Patienten mit Stoma, Inkontinenzleiden, Fisteln und sekundär heilenden Wunden.
+
+## § 22b
+<!-- {"label":"§ 22b","id":"NOR40185066","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
+
+**Hospiz- und Palliativversorgung**
+§ 22b. (1) Die Hospiz- und Palliativversorgung umfasst die Pflege und Begleitung von Menschen mit einer fortschreitenden unheilbaren und/oder lebensbedrohlichen Erkrankung und von sterbenden Menschen sowie von deren An- und Zugehörigen vor dem Hintergrund eines umfassenden bio-psycho-sozialen Verständnisses von Krankheit unter Wahrung des Selbstbestimmungsrechts und Berücksichtigung des Patientenwillens mit dem Ziel, die Lebensqualität zu verbessern, insbesondere
+- 1. das Erkennen und Vermindern von Risiken und Problembereichen,
+- 2. die Informationssammlung zum Lebenswerdegang und zu den Lebenserfahrungen als Teil des Pflegeassessments (Biografiearbeit in der Pflege),
+- 3. psychosoziale Interventionen, insbesondere mittels wahrnehmungs- und körperbezogenen sowie verhaltensorientierten Konzepten, kognitiver Stimulation bzw. kognitivem Training, Aktivitätsaufbau, Aromapflege und Entlastungsstrategien,
+- 4. den Schutz vor Selbst- und Fremdgefährdung,
+- 5. die Progressionsverzögerung und
+- 6. das Monitoring der medikamentösen Symptombehandlung.
+
+## § 22c
+<!-- {"label":"§ 22c","id":"NOR40185067","since":"2016-08-02"} -->
+
+**Psychogeriatrische Pflege**
+§ 22c. (1) Die psychogeriatrische Pflege umfasst die Pflege von alten und hochbetagten Menschen mit insbesondere Demenz, Delir, Depression, Angst, Sucht und Suizidalität mit dem Ziel, die geistigen und körperlichen Fähigkeiten, die Persönlichkeit bzw. Identität des Kranken und dessen soziale Bindungen möglichst lange zu erhalten und zu fördern, wobei die pflegenden An- und Zugehörigen einzubinden und in ihrer Betreuungskompetenz zu stärken sind.
+(2) Sie umfasst insbesondere
+- 1. das Erkennen und Vermindern von Risiken und Problembereichen,
+- 2. die Informationssammlung zum Lebenswerdegang und zu den Lebenserfahrungen als Teil des Pflegeassessments (Biografiearbeit in der Pflege),
+- 3. psychosoziale Interventionen, insbesondere mittels wahrnehmungs- und körperbezogenen sowie verhaltensorientierten Konzepten, kognitiver Stimulation bzw. kognitivem Training, Aktivitätsaufbau, Aromapflege und Entlastungsstrategien,
+- 4. den Schutz vor Selbst- und Fremdgefährdung,
+- 5. die Progressionsverzögerung und
+- 6. das Monitoring der medikamentösen Symptombehandlung.
+
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12140594","since":"1997-09-01"} -->
 
@@ -481,7 +545,7 @@ umfaßt die Verantwortung für die Qualität der Pflege und für die Organisatio
 - 4. Zusammenarbeit mit anderen Einrichtungen, Organisationseinheiten und Berufsgruppen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40078436","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
+<!-- {"label":"§ 27","id":"NOR40185580","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
 
 **3. Abschnitt**
 **Berufsberechtigung**
@@ -490,12 +554,12 @@ umfaßt die Verantwortung für die Qualität der Pflege und für die Organisatio
 - 2. die für die Erfüllung der Berufspflichten erforderliche gesundheitliche Eignung und Vertrauenswürdigkeit besitzen,
 - 3. einen Qualifikationsnachweis (§§ 28 bis 31) erbringen und
 - 4. über die für die Berufsausübung erforderlichen Kenntnisse der deutschen Sprache verfügen.
-(2) Nicht vertrauenswürdig ist,
+(2) Nicht vertrauenswürdig ist jedenfalls,
 - 1. wer wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe verurteilt wurde, solange die Verurteilung nicht getilgt ist und
 - 2. wenn nach der Eigenart der strafbaren Handlung und nach der Persönlichkeit des Verurteilten die Begehung der gleichen oder einer ähnlichen strafbaren Handlung bei Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege zu befürchten ist.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40130006","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
+<!-- {"label":"§ 28","id":"NOR40185029","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
 
 **Qualifikationsnachweis – Inland**
 § 28. (1) Als Qualifikationsnachweis gilt ein Diplom über eine mit Erfolg abgeschlossene Ausbildung an
@@ -511,7 +575,7 @@ umfaßt die Verantwortung für die Qualität der Pflege und für die Organisatio
 - 1. bei der Bearbeitung der Anträge auf Akkreditierung, Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bachelorstudiengängen für die Ausbildung in der allgemeinen Gesundheits- und Krankenpflege zwei vom Bundesminister für Gesundheit nominierte Sachverständige zur Beurteilung der Übereinstimmung der Anträge bzw. der Fachhochschul-Bachelorstudiengänge mit den Anforderungen der Verordnung gemäß Abs. 3 heranzuziehen,
 - 2. bei der Entscheidung über Anträge auf Akkreditierung, Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bachelorstudiengängen für die Ausbildung in der allgemeinen Gesundheits- und Krankenpflege das Einvernehmen des Bundesministers für Gesundheit einzuholen,
 - 3. eine Abschrift der Entscheidung über die Akkreditierung, Verlängerung oder den Widerruf der Akkreditierung eines Fachhochschul-Bachelorstudienganges für die Ausbildung in der allgemeinen Gesundheits- und Krankenpflege dem Bundesminister für Gesundheit zu übermitteln und
-- 4. einen jährlichen Bericht über den Stand der Entwicklungen betreffend Ausbildungen in der allgemeinen Gesundheits- und Krankenpflege im Fachhochschulbereich im abgelaufenen Kalenderjahr einschließlich Informationen über die einzelnen Studienbetriebe und den kurz-, mittel- und längerfristigen Bedarf bis 1. März eines jeden Jahres dem Bundesminister für Gesundheit zu erstatten.
+- 4. einen jährlichen Bericht über den Stand der Entwicklungen betreffend Ausbildungen in der allgemeinen Gesundheits- und Krankenpflege im Fachhochschulbereich im abgelaufenen Kalenderjahr einschließlich Informationen über die einzelnen Studienbetriebe und den kurz-, mittel- und längerfristigen Bedarf bis 30. September eines jeden Jahres dem Bundesminister für Gesundheit zu erstatten.
 Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssicherung und Akkreditierung Austria im Rahmen der kontinuierlichen begleitenden Aufsicht über akkreditierte Fachhochschul-Bachelorstudiengänge mit der Evaluierung der Einhaltung der in der Verordnung gemäß Abs. 3 festgelegten Anforderungen zu beauftragen (§ 3 Abs. 3 Z 5 und 8 Hochschul-Qualitätssicherungsgesetz-HS-QSG, BGBl. I Nr. 74/2011). Bei der Evaluierung sind zwei vom Bundesminister für Gesundheit nominierte Sachverständige beizuziehen.
 (5) Die Urkunde gemäß Abs. 2 hat
 - 1. die Berufsbezeichnung „Diplomierte Gesundheits- und Krankenschwester“/“Diplomierter Gesundheits- und Krankenpfleger“ und
@@ -666,19 +730,10 @@ zu beschränken.
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40120583","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 35","id":"NOR40185031","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
 
 **Berufsausübung**
-§ 35. (1) Eine Berufsausübung im gehobenen Dienst für Gesundheits- und Krankenpflege kann
-- 1. freiberuflich,
-- 2. im Dienstverhältnis zu einer Krankenanstalt,
-- 3. im Dienstverhältnis zum Träger sonstiger unter ärztlicher oder pflegerischer Leitung oder Aufsicht stehender Einrichtungen, die der Vorbeugung, Feststellung oder Heilung von Krankheiten oder der Nachsorge, der Behindertenbetreuung, der Betreuung pflegebedürftiger Menschen oder der Gewinnung von Blut oder Blutbestandteilen dienen oder die andere Gesundheitsdienste und soziale Dienste anbieten,
-- 4. im Dienstverhältnis zu freiberuflich tätigen Ärzten,
-- 4a. im Dienstverhältnis zu Gruppenpraxen gemäß § 52a ÄrzteG 1998,
-- 5. im Dienstverhältnis zu Einrichtungen oder Gebietskörperschaften, die Hauskrankenpflege anbieten
-- 6. im Dienstverhältnis zu einer physischen Person und
-- 7. im Dienstverhältnis zur Justizbetreuungsagentur gemäß Justizbetreuungsagenturgesetz, BGBl. I Nr. 101/2008
-erfolgen.
+§ 35. (1) Die Berufsausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege besteht in der eigenverantwortlichen Ausübung der im Berufsbild und Kompetenzbereich gemäß §§ 12 ff. umschriebenen Tätigkeiten, unabhängig davon, ob diese Tätigkeiten freiberuflich oder im Rahmen eines Arbeitsverhältnisses ausgeführt werden.
 (2) Eine Berufsausübung im gehobenen Dienst für Gesundheits- und Krankenpflege ist auch im Wege der Arbeitskräfteüberlassung nach den Bestimmungen des Arbeitskräfteüberlassungsgesetzes – AÜG, BGBl. Nr. 196/1988, unter der Voraussetzung zulässig, dass Beschäftiger im Sinne des § 3 Abs. 3 AÜG
 - 1. nicht mehr als 15 v.H. des Pflegepersonals durch Arbeitskräfteüberlassung einsetzen sowie
 - 2. die Pflegequalität und Pflegekontinuität nach Maßgabe der Struktur der Einrichtung und des Pflege- und Betreuungsbedarfs der Patienten, Klienten oder pflegebedürftigen Menschen gewährleisten.
@@ -1066,7 +1121,7 @@ festzulegen.
 im Rahmen der Ausbildung in der allgemeinen Gesundheits- und Krankenpflege zu erlassen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12140634","since":"1997-09-01"} -->
+<!-- {"label":"§ 63","id":"NOR40185034","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
 
 **5. Abschnitt**
 **Fort-, Weiter- und Sonderausbildungen**
@@ -1074,11 +1129,11 @@ im Rahmen der Ausbildung in der allgemeinen Gesundheits- und Krankenpflege zu er
 § 63. (1) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege sind verpflichtet, zur
 - 1. Information über die neuesten Entwicklungen und Erkenntnisse insbesondere der Pflegewissenschaft sowie der medizinischen Wissenschaft oder
 - 2. Vertiefung der in der Ausbildung erworbenen Kenntnisse und Fertigkeiten
-innerhalb von jeweils fünf Jahren Fortbildungen in der Dauer von mindestens 40 Stunden zu besuchen.
+innerhalb von jeweils fünf Jahren Fortbildungen in der Dauer von mindestens 60 Stunden zu besuchen.
 (2) Über den Besuch einer Fortbildung ist eine Bestätigung auszustellen.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40150020","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 64","id":"NOR40185035","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
 
 **Weiterbildungen**
 § 64. (1) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege sind berechtigt, Weiterbildungen zur Erweiterung der in der Ausbildung erworbenen Kenntnisse und Fertigkeiten zu absolvieren. Diese haben mindestens vier Wochen zu umfassen.
@@ -1086,12 +1141,12 @@ innerhalb von jeweils fünf Jahren Fortbildungen in der Dauer von mindestens 40 
 (3) Die Abhaltung von Weiterbildungen gemäß Abs. 1 bedarf der Bewilligung des Landeshauptmannes. Die Bewilligung ist zu erteilen, wenn die organisatorischen und fachlichen Voraussetzungen für die Vermittlung der den Berufserfordernissen entsprechenden Kenntnisse und Fertigkeiten gewährleistet sind.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 80/2013)
 (5) Nach Abschluß einer Weiterbildung gemäß Abs. 1 ist eine Prüfung abzunehmen. Über die erfolgreich abgelegte Prüfung ist ein Zeugnis auszustellen.
-(6) Die erfolgreiche Absolvierung einer Weiterbildung berechtigt zur Führung einer Zusatzbezeichnung gemäß § 12 Abs. 4.
+(6) Die erfolgreiche Absolvierung einer Weiterbildung berechtigt zur Führung einer Zusatzbezeichnung gemäß § 11 Abs. 2.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40150021","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 65","id":"NOR40185036","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
 
-**Sonderausbildungen**
+**Spezialisierungen – Ausbildung**
 § 65. (1) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege sind verpflichtet, eine Sonderausbildung zu absolvieren, sofern sie in einem erweiterten Tätigkeitsbereich gemäß § 17 Abs. 1 tätig werden. Sonderausbildungen haben die zur Ausübung von
 - 1. Spezialaufgaben oder
 - 2. Lehraufgaben oder
@@ -1129,10 +1184,12 @@ der Sonderausbildung für Lehraufgaben oder für Führungsaufgaben gemäß § 65
 innerhalb von vier Wochen nach deren In-Kraft-Treten zur Kenntnis zu bringen.
 
 ## § 65c
-<!-- {"label":"§ 65c","id":"NOR40155740","since":"2015-07-01","amended_by":"BGBl. I Nr. 185/2013"} -->
+<!-- {"label":"§ 65c","id":"NOR40185455","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
 
 **Gesundheits- und Krankenpflege-Beirat**
-§ 65c. (1) Beim Bundesministerium für Gesundheit ist ein Gesundheits- und Krankenpflege-Beirat für Angelegenheiten der Gleichhaltung gemäß § 65a sowie zur Beratung in fachlichen Angelegenheiten dieses Bundesgesetzes einzurichten.
+§ 65c. (1) Beim Bundesministerium für Gesundheit ist ein Gesundheits- und Krankenpflege-Beirat einzurichten, der insbesondere folgende Aufgaben wahrnimmt:
+(Anm.: Z 1 tritt mit 1.1.2017 in Kraft)
+- 2. Beratung in fachlichen Angelegenheiten dieses Bundesgesetzes.
 (2) Mitglieder des Gesundheits- und Krankenpflege-Beirats sind:
 - 1. ein rechtskundiger Vertreter des Bundesministeriums für Gesundheit und Frauen als Vorsitzender,
 - 2. ein fachkundiger Vertreter des Bundesministeriums für Gesundheit und Frauen,
@@ -1214,10 +1271,10 @@ umfassen eine gemeinsame Basisausbildung und eine darauf aufbauende spezielle Zu
 - 2. Eliminationsverfahren.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR40097149","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 68a","id":"NOR40185039","since":"2016-08-02"} -->
 
 **Spezielle Sonderausbildung in der Kinderintensivpflege**
-§ 68a. (1) Für die besonderen Bedürfnisse der Intensivpflege von Früh- und Neugeborenen, Kindern und Jugendlichen kann für Angehörige der Kinder- und Jugendlichenpflege eine spezielle Sonderausbildung in der Kinderintensivpflege durchgeführt werden.
+§ 68a. (1) Für die besonderen Bedürfnisse der Intensivpflege von Früh- und Neugeborenen, Kindern und Jugendlichen kann eine spezielle Sonderausbildung in der Kinderintensivpflege durchgeführt werden.
 (2) Die spezielle Sonderausbildung gemäß Abs. 1 umfasst
 - 1. die gemeinsame Basisausbildung gemäß § 68 Abs. 2 und
 - 2. eine darauf aufbauende spezielle Zusatzausbildung in der Kinderintensivpflege.
@@ -1252,6 +1309,15 @@ umfassen eine gemeinsame Basisausbildung und eine darauf aufbauende spezielle Zu
 - 5. Projektmanagement und Qualitätsmanagement in der Krankenhaushygiene
 - 6. Gesetzliche Grundlagen der Krankenhaushygiene.
 
+## § 70a
+<!-- {"label":"§ 70a","id":"NOR40185069","since":"2016-08-02"} -->
+
+**Spezialisierungen**
+§ 70a. (1) Spezialisierungen umfassen insgesamt mindestens 90 ECTS theoretische und praktische Ausbildung. Sie können als in sich geschlossene Studiengänge oder gestuft in Lehrgängen mit Einzelabschlüssen (Niveau 1 und 2) angeboten werden.
+(2) Das Niveau 1 (ohne Befugniserweiterung) umfasst die medizinische, pflegerische und wissenschaftliche Vertiefung in den entsprechenden Fachbereichen im Umfang von mindestens 30 ECTS.
+(3) Das Niveau 2 (mit Befugniserweiterung) setzt das Niveau 1 voraus und umfasst die medizinische, pflegerische und wissenschaftliche Erweiterung in den entsprechenden Fachbereichen im Umfang von mindestens 60 ECTS.
+(4) Spezialisierungen mit mehreren Fachbereichen können im Niveau 1 auch getrennt voneinander angeboten und absolviert werden, sind jedoch im Niveau 2 zusammenzuführen.
+
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12140642","since":"1997-09-01"} -->
 
@@ -1282,14 +1348,14 @@ umfassen eine gemeinsame Basisausbildung und eine darauf aufbauende spezielle Zu
 - 8. Rechtskunde und Arbeitnehmerschutz.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40049979","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
+<!-- {"label":"§ 73","id":"NOR40185040","since":"2016-08-02"} -->
 
 **Weiterbildungs- und Sonderausbildungsverordnung**
-§ 73. Der Bundesminister für Gesundheit und Frauen hat durch Verordnung nähere Vorschriften über
-- 1. den Lehrplan und die Abhaltung der Weiterbildungen und Sonderausbildungen unter Bedachtnahme auf einen geordneten und zweckmäßigen Ausbildungsbetrieb,
+§ 73. Der Bundesminister für Gesundheit und Frauen hat durch Verordnung nähere Vorschriften insbesondere über
+- 1. den Lehrplan und die Abhaltung der Weiterbildungen und Sonderausbildungen bzw. Spezialisierungen unter Bedachtnahme auf einen geordneten und zweckmäßigen Ausbildungsbetrieb,
 - 2. die Durchführung der Prüfungen, die Prüfungskommission, die Wertung des Prüfungsergebnisses und über die Voraussetzungen, unter denen eine Prüfung wiederholt werden kann,
 - 3. die Form und den Inhalt der auszustellenden Zeugnisse und Diplome und
-- 4. einheitliche Zusatzbezeichnungen gemäß § 12 Abs. 2 Z 2
+- 4. einheitliche Zusatzbezeichnungen gemäß § 11 Abs. 2 Z 4
 zu erlassen.
 
 ## § 74
@@ -1861,7 +1927,7 @@ unterbrochen haben, sind unter der Voraussetzung der erfolgreichen Absolvierung 
 (3) Für Personen, die vor dem 1. Jänner 2014 die Aussetzung des Verfahrens gemäß § 28a Abs. 7 in der Fassung vor der Novelle BGBl. I Nr. 185/2013 beantragt haben, gilt § 28 Abs. 7 zweiter bis vierter Satz in der Fassung vor der Novelle BGBl. I Nr. 185/2013.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40179696","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 117","id":"NOR40185625","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
 
 **Inkrafttreten**
 § 117. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
@@ -1894,6 +1960,39 @@ in Kraft.
 - 1. der Eintrag zu § 65c im Inhaltsverzeichnis, § 65a Abs. 1, die Überschrift zu § 65c und § 65c Abs. 1, 2, 4 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/2013 in Kraft sowie
 - 2. der Eintrag zu § 65b im Inhaltsverzeichnis und § 65b samt Überschrift außer Kraft.
 (19) Mit 18. Jänner 2016 treten das Inhaltsverzeichnis, § 2a Z 1, 2, 4 und 5, § 28a Abs. 5 Z 4 und 4a, Abs. 6, 9 und 10, § 28b samt Überschrift, § 29 Abs. 1 Z 3, § 30 Abs. 1, § 30a samt Überschrift, § 39 Abs. 2 Z 2 bis 4, § 39a samt Überschrift, § 40 Abs. 4, § 41 Abs. 1a, § 87 Abs. 9 und 10 und § 91 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2016 in Kraft.
+(20) Mit 1. September 2016 treten
+- 1. die Einträge zu den §§ 15a und 44, zum 3. Hauptstück, zu §§ 83 bis 84, § 92, §§ 95 bis 97 und § 103 im Inhaltsverzeichnis sowie § 1, § 3a Abs. 1 Z 1, §§ 15a und 44 samt Überschriften, die Überschrift des 3. Hauptstücks, §§ 82 bis 84 samt Überschriften, §§ 85 bis 90, § 92 samt Überschrift, § 94, §§ 95 bis 97 samt Überschriften, § 100, § 103 samt Überschrift, §§ 104 bis 105 und 113a in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2016 in Kraft und
+- 2. die Einträge zu §§ 93, 98, 99, 101 und 102 im Inhaltsverzeichnis sowie §§ 93, 98, 99, 101 und 102 samt Überschriften außer Kraft.
+(21) Der Bundesminister für Gesundheit hat bis 31. Dezember 2023 die Umsetzung der Bestimmungen über die Gesundheits- und Krankenpflegeberufe, insbesondere hinsichtlich
+- 1. der an den gehobenen Dienst für Gesundheits- und Krankenpflege übertragenen ärztlichen Tätigkeiten,
+- 2. der an die Pflegeassistenzberufe übertragenen pflegerischen und ärztlichen Tätigkeiten,
+- 3. der Sicherstellung der gesamten pflegerischen Versorgung,
+- 4. des settingspezifischen Skill-and-Grade-Mix der Gesundheits- und Krankenpflegeberufe,
+- 5. der bedarfsdeckenden Ausbildungskapazitäten, insbesondere im gehobenen Dienst für Gesundheits- und Krankenpflege durch Fachhochschul-Bachelorstudiengänge und in der Pflegefachassistenz sowie
+- 6. des Bedarfs des Einsatzes der Pflegeassistenz in Krankenanstalten
+unter Einbeziehung der Länder (Z 1 bis 6) sowie der Träger der Langzeitpflegeinrichtungen und der Berufsvertretungen (Z 1 bis 5) zu evaluieren.
+(22) Der Bundesminister für Gesundheit hat bis 31. Dezember 2017 eine Kommission gemäß § 8 Bundesministeriengesetz 1986, BGBl. Nr. 76, einzurichten, der
+- 1. vier Experten der Länder,
+- 2. vier Experten des Bundesministeriums für Gesundheit und
+- 3. ein Experte des Bundesministeriums für Finanzen
+angehören. Aufgabe dieser Kommission ist es, die Evaluierung gemäß Abs. 21 aus rechtlicher, fachlicher und finanzieller Sicht, insbesondere auch im Hinblick auf die Umsetzung des Gesundheits- und Krankenpflegegesetzes im Bereich der Krankenanstalten, zu begleiten sowie zum Bedarf des Einsatzes der Pflegeassistenz in Krankenanstalten (Abs. 21 Z 6) ein Gutachten zu erstatten.
+(23) Ab 1. Jänner 2025 ist die Berufsausübung der Pflegeassistenz in Krankenanstalten nur mehr für jene Angehörige der Pflegeassistenz möglich, die ihre Ausbildung bis 31. Dezember 2024 erfolgreich abgeschlossen haben. Der Bundesminister für Gesundheit hat durch Verordnung festzulegen, dass die Berufsausübung der Pflegeassistenz in Krankenanstalten weiterhin möglich ist, sofern
+- 1. die Evaluierung gemäß Abs. 21 Z 6 unter Bedachtnahme auf ein einstimmiges Gutachten der Kommission gemäß Abs. 22 ergibt, dass zur Sicherung der pflegerischen und medizinischen Versorgung ein Bedarf am Einsatz der Pflegeassistenz in Krankenanstalten über den 1. Jänner 2025 hinaus besteht, oder
+- 2. die im Rahmen der Evaluierung gemäß Abs. 21 Z 6 durch die Länder durchgeführte Erhebung ergibt, dass ein Bedarf am Einsatz der Pflegeassistenz in Krankenanstalten in mindestens drei Bundesländern über den 1. Jänner 2025 hinaus besteht, oder
+- 3. das einstimmige Gutachten der Kommission gemäß Abs. 22 ergibt, das erhebliche Mehrkosten in mindestens drei Bundesländern entstehen.
+(24) Mit 1. Jänner 2017 treten
+- 1. der Eintrag zu § 65a im Inhaltsverzeichnis sowie § 17 Abs. 7, § 65 Abs. 1, 4 und 5, § 65a samt Überschrift und § 65c Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2016 in Kraft und
+- 2. die Einträge zu §§ 71 und 72 im Inhaltsverzeichnis sowie §§ 71 und 72 samt Überschriften außer Kraft.
+Sonderausbildungen für Lehraufgaben und für Führungsaufgaben, die vor diesem Zeitpunkt begonnen worden sind, sind nach den bis zu diesem Zeitpunkt geltenden Bestimmungen fortzusetzen und abzuschließen.
+(25) Mit 1. Jänner 2018 treten
+- 1. § 49 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2016 in Kraft und
+- 2. die Einträge des 6. Abschnitts des 2. Hauptstücks im Inhaltsverzeichnis sowie der 6. Abschnitt des 2. Hauptstücks außer Kraft.
+Spezielle Grundausbildungen in der Kinder- und Jugendlichenpflege und in der psychiatrischen Gesundheits- und Krankenpflege, die vor diesem Zeitpunkt begonnen worden sind, sind nach den bis zu diesem Zeitpunkt geltenden Bestimmungen fortzusetzen und abzuschließen.
+(26) Mit 1. Jänner 2020 treten
+- 1. § 31 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2016 in Kraft und
+- 2. die Einträge zu §§ 32 und 33 im Inhaltsverzeichnis sowie §§ 32 und 33 samt Überschriften außer Kraft.
+Die zum Ablauf des 31. Dezember 2019 anhängigen Verfahren gemäß § 32 sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen. Ergänzungsausbildungen, die gemäß § 32 Abs. 8 in der Fassung vor der Novelle BGBl. I Nr. 75/2016 im Rahmen der Nostrifikation vorgeschrieben wurden, dürfen nach der vor diesem Zeitpunkt geltenden Rechtslage absolviert werden und sind bis spätestens 31. Dezember 2023 abzuschließen.
+(27) Mit 1. Jänner 2024 treten die Einträge des 4. Abschnitts des 2. Hauptstücks im Inhaltsverzeichnis sowie der 4. Abschnitt des 2. Hauptstücks außer Kraft. Ausbildungen in der allgemeinen Gesundheits- und Krankenpflege, die vor diesem Zeitpunkt begonnen worden sind, sind nach den bis zu diesem Zeitpunkt geltenden Bestimmungen fortzusetzen und abzuschließen. Der Bundesminister für Gesundheit hat durch Verordnung im Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft einen späteren Zeitpunkt des In- bzw. Außerkrafttretens zu bestimmen, sofern dies auf Grund der Ergebnisse der Evaluierung gemäß Abs. 21 erforderlich ist, insbesondere sofern die Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege durch Fachhochschul-Bachelorstudiengänge noch nicht ausreichend und bedarfsdeckend sichergestellt ist.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12140689","since":"1997-09-01"} -->
