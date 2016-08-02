@@ -294,7 +294,7 @@ language_status: "official"
 (4) Wurden Verwaltungsübertretungen nach Abs. 1, 2 und 3 nicht im Inland begangen, gelten sie als an jenem Ort begangen, an dem sie festgestellt wurden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40181297","since":"2016-06-14","amended_by":"BGBl. I Nr. 44/2016"} -->
+<!-- {"label":"§ 25","id":"NOR40185960","since":"2016-08-02","amended_by":"BGBl. I Nr. 72/2016"} -->
 
 **Inkrafttreten**
 § 25. (1) Dieses Bundesgesetz tritt mit 1. April 1993 in Kraft.
@@ -311,6 +311,7 @@ language_status: "official"
 (9) § 10 Abs. 3, 7 und 8, die Überschrift zu § 11, § 11 Abs. 1 und 3, die Überschrift zu § 12, § 12 Abs. 1, 3 und 4, § 13 samt Überschrift, § 15 Abs. 6 bis 10 in der Fassung des BGBl. I Nr. 71/2013 treten mit 1. Jänner 2014 in Kraft. § 12 Abs. 5 und § 22 treten mit Ablauf des 31. Dezember 2013 außer Kraft.
 (10) § 19 Abs. 1 in der Fassung BGBl. I Nr. 101/2015 tritt mit 1. September 2015 in Kraft und ist bereits auf den Bericht für das Jahr 2015 anzuwenden. § 20 Abs. 4 in der Fassung BGBl. I Nr. 101/2015 tritt mit 1. Mai 2018 in Kraft.
 (11) § 3 Abs. 1 Z 6, § 8 Abs. 3a, § 9 Abs. 3a, § 20 Abs. 7 und Abs. 9 bis 9d sowie § 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2016 treten mit 1. Jänner 2017 in Kraft.
+(12) § 20 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2016 tritt mit 1. April 2017 in Kraft.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40137976","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
