@@ -369,7 +369,7 @@ darf entgegen den Bestimmungen des § 8 Abs. 4 die Lenkberechtigung für die Kla
 (4) Sachverständige Ärzte, die im letzten fünfjährigen Bestellungszeitraum einmal einen verkehrsmedizinischen Fortbildungskurs absolviert haben, müssen für die Wiederbestellung als sachverständiger Arzt nicht neuerlich einen solchen besuchen, auch wenn dieser Kurs abweichend von § 22 Abs. 3 letzter Satz nicht zwischen dem dritten und fünften Jahr nach der Bestellung absolviert wurde.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40131384","since":"2011-10-01","amended_by":"BGBl. II Nr. 280/2011"} -->
+<!-- {"label":"§ 25","id":"NOR40186040","since":"2016-08-02","amended_by":"BGBl. II Nr. 206/2016"} -->
 
 **Inkrafttreten**
 § 25. (1) Diese Verordnung tritt mit 1. November 1997 in Kraft.
@@ -377,6 +377,7 @@ darf entgegen den Bestimmungen des § 8 Abs. 4 die Lenkberechtigung für die Kla
 (3) § 23 in der Fassung BGBl. II Nr. 16/2002 tritt mit 1. Jänner 2002, jedoch nicht vor dem der Kundmachung des genannten Bundesgesetzblattes folgenden Tag, in Kraft.
 (4) § 18 Abs. 5 in der Fassung BGBl. II Nr. 64/2006 tritt mit 1. Oktober 2006 in Kraft.
 (5) § 1 und § 4 in der Fassung BGBl. II Nr. 280/2011 treten am 19. Jänner 2013 in Kraft. § 2 Abs. 1, § 3 Abs. 2, § 7, § 8, § 11, § 12 Abs. 3, § 12a, § 22 Abs. 4 und 6, § 23 Abs. 1 und 2, § 24 Abs. 3 und die Seiten 1 und 2 der Anlage in der Fassung BGBl. II Nr. 280/2011 treten am 1. Oktober 2011 in Kraft.
+(6) § 12b, § 18 Abs. 5 und 5a, § 19 Abs. 5, § 20 Abs. 1 und 5, § 21 Abs. 1 bis 3 und § 24 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 206/2016 treten am 1. September 2016 in Kraft; zugleich treten § 17 Abs. 3 Z 2, § 21 Abs. 4 bis 6 und § 24 Abs. 2 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40131386","since":"2011-10-01","amended_by":"BGBl. II Nr. 280/2011"} -->
