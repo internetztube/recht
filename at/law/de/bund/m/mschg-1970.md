@@ -833,6 +833,11 @@ macht sich der Winkelschreiberei schuldig und ist von der Bezirksverwaltungsbeh�
 (6) § 2 Abs. 3, § 17 Abs. 2 Z 1, § 20 Abs. 3, § 24 Abs. 4, § 29a Abs. 4, § 29b Abs. 1, § 35 Abs. 1, 5 und 6, §§ 36 bis 43 samt Überschriften, §§ 56a, 60a Abs. 2 und 3, § 61 Abs. 1, 4 und 5, die Überschrift des VII. Abschnitts, §§ 68 bis 68c, § 68f Abs. 1, § 68i Abs. 2, § 68j, §§ 69, 69a Abs. 1, § 69b Z 4, § 69c Abs. 2, § 69d Abs. 1, § 70 Abs. 3, §§ 77c und 80 Z 1 und 3 in der Fassung der Patent- und Markenrechts-Novelle 2014, BGBl. I Nr. 126/2013, treten mit 1. Jänner 2014 in Kraft.
 (7) §§ 68d und 68c in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2015 treten mit 1. Jänner 2016 in Kraft.
 
+## § 81b
+<!-- {"label":"§ 81b","id":"NOR40185334","since":"2016-08-02","amended_by":"BGBl. I Nr. 71/2016"} -->
+
+§ 81b. § 21 Abs. 1 und § 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2016 treten mit Beginn des zehnten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft.
+
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40024998","since":"2001-12-19","amended_by":"BGBl. I Nr. 143/2001"} -->
 
