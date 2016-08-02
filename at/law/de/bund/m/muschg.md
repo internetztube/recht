@@ -497,6 +497,11 @@ language_status: "official"
 
 § 46a. § 20 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2005 tritt mit 1. Jänner 2006 in Kraft.
 
+## § 46b
+<!-- {"label":"§ 46b","id":"NOR40185336","since":"2016-08-02","amended_by":"BGBl. I Nr. 71/2016"} -->
+
+§ 46b. § 26 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2016 tritt mit Beginn des zehnten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft.
+
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40152765","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
