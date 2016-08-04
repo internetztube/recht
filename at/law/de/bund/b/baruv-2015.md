@@ -22,7 +22,7 @@ language_status: "official"
 (4) Wenn die vereinfachte Losungsermittlung nach den §§ 2 bis 4 zulässig ist, besteht weder eine Registrierkassenpflicht gemäß § 131b BAO noch eine Belegerteilungspflicht nach § 132a BAO.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40185799","since":"2016-01-01","amended_by":"BGBl. II Nr. 209/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40185800","since":"2016-08-04","amended_by":"BGBl. II Nr. 209/2016"} -->
 
 **Umsätze im Freien**
 § 2. (1) Für Umsätze, bzw. Umsatzteile gemäß § 131 Abs. 4 Z 1 BAO in der Fassung BGBl. I Nr. 77/2016 kann die vereinfachte Losungsermittlung gemäß § 1 Abs. 2 in Anspruch genommen werden. Ob die jeweilige Jahresumsatzgrenze überschritten wird, ist gemäß § 1 Abs. 3 zu ermitteln.
@@ -61,20 +61,16 @@ durchgeführt werden. Darüber hinaus sind anlässlich jeder Kassenentleerung, d
 von der Registrierkassenpflicht nach § 131b BAO ausgenommen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40185802","since":"2016-01-01","amended_by":"BGBl. II Nr. 209/2016"} -->
+<!-- {"label":"§ 7","id":"NOR40185803","since":"2016-08-04","amended_by":"BGBl. II Nr. 209/2016"} -->
 
 **Leistungen außerhalb der Betriebsstätte**
 § 7. (1) Unternehmer, die ihre Lieferungen und sonstigen Leistungen außerhalb einer Betriebsstätte erbringen und nach § 131b BAO zur Führung von Registrierkassen verpflichtet sind, müssen diese Umsätze nicht sofort, sondern dürfen diese nach Rückkehr in die Betriebsstätte ohne unnötigen Aufschub in der Registrierkasse erfassen, wenn sie bei Barzahlung dem Leistungsempfänger einen Beleg im Sinn des § 132a Abs. 3 BAO ausfolgen und hiervon eine Durchschrift aufbewahren.
 
-## § 8
-<!-- {"label":"§ 8","id":"NOR40174699","since":"2016-01-01"} -->
-
-**Wegfall der Registrierkassenpflicht**
-§ 8. Werden die Umsatzgrenzen (§ 131b Abs. 1 Z 2 BAO) in einem Folgejahr nicht überschritten und ist aufgrund besonderer Umstände absehbar, dass diese Grenzen auch künftig nicht überschritten werden, so fällt die Verpflichtung zur Losungsermittlung mit elektronischem Aufzeichnungssystem gemäß § 131b BAO mit Beginn des nächstfolgenden Kalenderjahres weg.
-
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40174700","since":"2016-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40185804","since":"2016-08-04","amended_by":"BGBl. II Nr. 209/2016"} -->
 
 **Inkrafttreten**
 § 9. (1) Die Verordnung tritt mit 1. Jänner 2016 in Kraft. Gleichzeitig tritt die Verordnung des Bundesministers für Finanzen zur vereinfachten Losungsermittlung bei Bareingängen und Barausgängen – Barbewegungs-VO, BGBl. II Nr. 441/2006, außer Kraft.
 (2) Abweichend von Abs. 1 treten die §§ 4 und 5 für vor dem 1. Jänner 2016 in Betrieb genommene Warenausgabe- und Dienstleistungsautomaten mit 1. Jänner 2027 in Kraft.
+(3) § 2 Abs. 1, § 3 Abs. 2 und § 7 Abs. 1, jeweils in der Fassung des BGBl. II Nr. 209/2016, treten mit 1. Jänner 2016 in Kraft.“
+(4) Abweichend davon tritt § 7 Abs. 2 in der Fassung des BGBl. II Nr. 209/2016 am Tag nach der Kundmachung in Kraft.
