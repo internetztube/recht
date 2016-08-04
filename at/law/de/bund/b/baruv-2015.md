@@ -24,7 +24,7 @@ language_status: "official"
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40185800","since":"2016-08-04","amended_by":"BGBl. II Nr. 209/2016"} -->
 
-**Umsätze im Freien**
+**Umsätze im Freien, Hütten-, Buschenschank- und Kantinenumsätze**
 § 2. (1) Für Umsätze, bzw. Umsatzteile gemäß § 131 Abs. 4 Z 1 BAO in der Fassung BGBl. I Nr. 77/2016 kann die vereinfachte Losungsermittlung gemäß § 1 Abs. 2 in Anspruch genommen werden. Ob die jeweilige Jahresumsatzgrenze überschritten wird, ist gemäß § 1 Abs. 3 zu ermitteln.
 (2) Die Verpflichtungen zur Losungsermittlung mit elektronischem Aufzeichnungssystem gemäß § 131b BAO und zur Belegerteilung gemäß § 132a BAO bestehen mit Beginn des viertfolgenden Monats nach Ablauf des Voranmeldungszeitraums, in dem die Umsatzgrenze (Abs. 1) erstmalig überschritten wurde.
 (3) Wird die Umsatzgrenze (Abs. 1) in einem Folgejahr nicht überschritten und ist aufgrund besonderer Umstände absehbar, dass diese Grenze auch künftig nicht überschritten wird, so fallen die Verpflichtungen zur Losungsermittlung mit elektronischem Aufzeichnungssystem gemäß § 131b BAO und zur Belegerteilung gemäß § 132a BAO mit Beginn des nächstfolgenden Kalenderjahres weg.
@@ -65,6 +65,7 @@ von der Registrierkassenpflicht nach § 131b BAO ausgenommen.
 
 **Leistungen außerhalb der Betriebsstätte**
 § 7. (1) Unternehmer, die ihre Lieferungen und sonstigen Leistungen außerhalb einer Betriebsstätte erbringen und nach § 131b BAO zur Führung von Registrierkassen verpflichtet sind, müssen diese Umsätze nicht sofort, sondern dürfen diese nach Rückkehr in die Betriebsstätte ohne unnötigen Aufschub in der Registrierkasse erfassen, wenn sie bei Barzahlung dem Leistungsempfänger einen Beleg im Sinn des § 132a Abs. 3 BAO ausfolgen und hiervon eine Durchschrift aufbewahren.
+(2) Dies gilt nicht für Umsätze für Personenbeförderungen, die mit Personenkraftwagen im Sinn des § 2 Abs. 1 Z 5 des Kraftfahrgesetzes 1967 – KFG 1967, BGBl. I Nr. 267/1967, in der Fassung BGBl. I Nr. 40/2016 oder in Kombinationskraftwagen im Sinn des § 2 Abs. 1 Z 6 KFG 1967, ausgeführt werden, die zu jedermanns Gebrauch an öffentlichen Orten bereitgehalten oder durch Zuhilfenahme von Fernmeldeeinrichtungen angefordert werden (mit Kraftfahrzeugen betriebenes Platzfuhrwerks-Gewerbe (Taxi-Gewerbe)) sowie für die Beförderung eines geschlossenen Teilnehmerkreises in Personenkraftwagen im Sinn des § 2 Abs. 1 Z 5 KFG 1967 oder in Kombinationskraftwagen im Sinn des § 2 Abs. 1 Z 6 KFG 1967 unter Beistellung des Lenkers auf Grund besonderer Aufträge (Mietwagen-Gewerbe).
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40185804","since":"2016-08-04","amended_by":"BGBl. II Nr. 209/2016"} -->
