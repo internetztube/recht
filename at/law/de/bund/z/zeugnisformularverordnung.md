@@ -241,7 +241,7 @@ Weiters sind im Anschluss an die Stundentafel die vom Schüler an der betreffend
 § 11a. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40180988","since":"2016-05-12","amended_by":"BGBl. II Nr. 107/2016"} -->
+<!-- {"label":"§ 12","id":"NOR40186259","since":"2016-08-05","amended_by":"BGBl. II Nr. 211/2016"} -->
 
 **Inkrafttreten**
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
@@ -268,6 +268,7 @@ Weiters sind im Anschluss an die Stundentafel die vom Schüler an der betreffend
 - 3. § 2 Abs. 1 in der Fassung der Z 3, § 2 Abs. 10 erster Satz in der Fassung der Z 6, der Einleitungssatz des § 3 Abs. 1, § 3 Abs. 1 Z 1, 1a, 4b, 6a, 10, 10a, 15b und 18, § 3 Abs. 3a, 7 und 7a, § 5 Abs. 2, § 6b samt Überschrift, § 6c samt Überschrift, § 7 Abs. 1 Z 1 sowie die Anlagen 5, 6, 7, 13 bis 16 treten mit 1. September 2017 in Kraft.
 (14) § 3 Abs. 6 und die Anlage 4 in der Fassung der Verordnung BGBl. II Nr. 261/2015 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Gleichzeitig tritt Anlage 2a außer Kraft.
 (15) § 3 Abs. 1 Z 22a und § 6 Abs. 4 Z 8 und 9 in der Fassung der Verordnung BGBl. II Nr. 107/2016 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(16) § 3 Abs. 1 Z 22a und 22b in der Fassung der Verordnung BGBl. II Nr. 211/2016 tritt mit 1. September 2016 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12122678","since":"1989-08-19"} -->
