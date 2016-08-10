@@ -48,7 +48,7 @@ Auf Grund des § 7 Abs. 1 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr.
 (2) Soweit der Lehrstoff der im § 1 genannten Lehrpläne nicht auf bestimmte einzelne Klassen oder Kursjahre bezogen ist, sondern für die gesamte Dauer der Führung des betreffenden Unterrichtsgegenstandes gilt, treten die in diesen Lehrplänen enthaltenen Bestimmungen des betreffenden Unterrichtsgegenstandes für alle Klassen bzw. Kursjahre, für die dieser Unterrichtsgegenstand vorgesehen ist, mit 1. September 1985 in Kraft.
 
 ## Art. 3 § 2
-<!-- {"label":"Art. 3 § 2","id":"NOR40181118","since":"2016-05-19","amended_by":"BGBl. II Nr. 113/2016"} -->
+<!-- {"label":"Art. 3 § 2","id":"NOR40186524","since":"2016-08-10","amended_by":"BGBl. II Nr. 219/2016"} -->
 
 § 2. (1) Die Aufhebung des Artikel I § 2, Artikel II und die Änderungen der Anlagen dieser Verordnung durch die Verordnung BGBl. Nr. 555/1993 treten mit 1. September 1993 in Kraft.
 (2) Die Anlage A dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 699/1994 tritt wie folgt in Kraft:
@@ -99,6 +99,7 @@ Schularbeiten treten mit Ablauf des 31. August 2004 außer Kraft;
 (17) Art. I § 1 Z 17 sowie die Anlage D/m treten mit Ablauf des 31. Juli 2014 außer Kraft.
 (18) Anlage A Zweiter Teil Z 9, Anlage A Dritter Teil Z 4 und 8, Anlage A Sechster Teil Abschnitt C Z 2, Anlage A/m1 sowie Anlage A/m2 in der Fassung der Verordnung BGBl. II Nr. 175/2015 treten mit 1. September 2015 in Kraft.
 (19) Anlage A Sechster Teil in der Fassung der Verordnung BGBl. II Nr. 113/2016 tritt hinsichtlich der 2. Klassen mit 1. September 2016 und hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft.
+(20) Art. I § 2 sowie Anlage A Erster bis Dritter Teil und Sechster Teil Abschnitt A Z 2, Abschnitt C Z 2, und Abschnitt D Z 2 sowie Anlage A/w Vierter Teil Z 2 und Sechster Teil Abschnitt A Z 2, Anlage A/m1 Sechster Teil Abschnitt A Unterabschnitt a und b sowie Abschnitt B bis D und Anlage A/m2 Vierter und Sechster Teil, Anlage A/m3 Sechster Teil, Anlage A/sp Sechster Teil, Anlage A/sl Sechster Teil, Anlage A/lF Vierter und Sechster Teil, Anlage B Vierter und Sechster Teil Abschnitt A, Anlage B/m1 Vierter und Sechster Teil, Anlage B/m2 Sechster Teil sowie Anlage C Sechster Teil in der Fassung der Verordnung BGBl. II Nr. 219/2016 treten hinsichtlich der 5. Klassen und 6. Klassen mit 1. September 2017 und hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft.
 
 ## Art. 3 § 3
 <!-- {"label":"Art. 3 § 3","id":"NOR40070508","since":"1993-02-27","amended_by":"BGBl. Nr. 146/1993"} -->
@@ -117,7 +118,7 @@ Schularbeiten treten mit Ablauf des 31. August 2004 außer Kraft;
 Die in den Anlagen jeweils im fünften Teil wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 256/1993, bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40172458","since":"2015-09-01","amended_by":"BGBl. II Nr. 175/2015"} -->
+<!-- {"label":"Anl. 1","id":"NOR40186595","since":"2016-08-10","amended_by":"BGBl. II Nr. 219/2016"} -->
 
 **Anlage A**
 **LEHRPLAN DER ALLGEMEINBILDENDEN HÖHEREN SCHULE**
@@ -417,7 +418,7 @@ Teil der Freizeit ist das Mittagessen mit einem altersgerechten Speisenangebot u
 | Physik | 5-9 | (III) |
 | Musikerziehung | 6-11 | (IVa) |
 | Bildnerische Erziehung | 7-12 | (IVa) |
-| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40172458/image001.png | - | - | 3-6 | IV |
+| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40186595/image001.png | - | - | 3-6 | IV |
 | Textiles Werken 4) |
 | Bewegung und Sport | 13-19 | (IVa) |
 | Verbindliche Übungen Berufsorientierung | - | 0-1 | 0-1 | 1-2 | 1-4 5) | III 6) |
@@ -452,7 +453,7 @@ __________________________
 | Physik | 1 | 2 | 2 | 5 | (III) |
 | Musikerziehung | 2 | 2 | 2 | 1 | 7 | (IVa) |
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
-| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40172458/image001.png | 2 | 2 | - | - | 4 | IV |
+| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40186595/image001.png | 2 | 2 | - | - | 4 | IV |
 | Textiles Werken 2) |
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 | Verbindliche Übungen Berufsorientierung | x 3) | x 3) | x 3) | III 4) |
@@ -555,7 +556,7 @@ ________________________
 | Physik | 1 | 2 | 2 | 5 | (III) |
 | Musikerziehung | 2 | 2 | 2 | 1 | 7 | (IVa) |
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
-| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40172458/image001.png | 2 | 2 | 2 | 2 | 8 | IV |
+| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40186595/image001.png | 2 | 2 | 2 | 2 | 8 | IV |
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 | Verbindliche Übungen Berufsorientierung | x 3) | x 3) | x 3) | III 4) |
 | Gesamtwochenstundenzahl | 28 | 30 | 30 | 32 | 120 |
@@ -616,7 +617,7 @@ _________________________
 | Physik | 5-9 | (III) |
 | Musikerziehung | 7-12 | (IVa) |
 | Bildnerische Erziehung | 7-12 | (IVa) |
-| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40172458/image001.png | 7-14 | IV |
+| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40186595/image001.png | 7-14 | IV |
 | Textiles Werken 4) |
 | Bewegung und Sport | 13-19 | (IVa) |
 | Verbindliche Übungen |
@@ -651,7 +652,7 @@ _____________________
 | Physik | 1 | 2 | 2 | 5 | (III) |
 | Musikerziehung | 2 | 2 | 2 | 1 | 7 | (IVa) |
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
-| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40172458/image001.png | 2 | 2 | 2 | 3 | 9 | IV |
+| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40186595/image001.png | 2 | 2 | 2 | 3 | 9 | IV |
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 | Verbindliche Übungen Berufsorientierung | x 3) | x 3) | x 3) | III 4) |
 | Gesamtwochenstundenzahl | 28 | 30 | 31 | 31 | 120 |
@@ -749,11 +750,11 @@ Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 | Physik | - | 3 | 2 | 2 | 7 | (III) |
 | Psychologie und Philosophie | - | - | 2 | 2 | 4 | III |
 | Informatik | 2 | - | - | - | 2 | II |
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40172458/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40172458/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40186595/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40186595/image001.png +4 | (IVa) |
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 | Summe der Pflichtgegenstände | 31 | 29 | 31 | 33 | 124 |
-| /Dokumente/Bundesnormen/NOR40172458/image002.png |
+| /Dokumente/Bundesnormen/NOR40186595/image002.png |
 | bb) Wahlpflichtgegenstände 2) | 6 | 6 |
 | Gesamtwochenstundenzahl aa) + bb) 130 |
 _______________
@@ -811,11 +812,11 @@ ___________________
 | Darstellende Geometrie *) | - | - | 2/- | 2/- | 4/- | II |
 | Psychologie und Philosophie | - | - | 2 | 2 | 4 | III |
 | Informatik | 2 | - | - | - | 2 | II |
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40172458/image001.png | 2 2) | 2 2) | 3 | /Dokumente/Bundesnormen/NOR40172458/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40186595/image001.png | 2 2) | 2 2) | 3 | /Dokumente/Bundesnormen/NOR40186595/image001.png +4 | (IVa) |
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 | Summe der Pflichtgegenstände | 31 | 28 | 31 | 32 | 122 | III 4) |
-| /Dokumente/Bundesnormen/NOR40172458/image003.png |
+| /Dokumente/Bundesnormen/NOR40186595/image003.png |
 | bb) Wahlpflichtgegenstände 2) | 8 | 8 |
 | Gesamtwochenstundenzahl aa) + bb) | 130 |
 _________________________
@@ -872,11 +873,11 @@ _________________________
 | Haushaltsökonomie und Ernährung (Theorie) *) | 2 | 2 | - | - | 4 | III |
 | Psychologie und Philosophie (einschließlich Praktikum) *) | - | 1 | 2 | 2 | 5 | III |
 | Informatik | 2 | - | - | - | 2 | II |
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40172458/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40172458/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40186595/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40186595/image001.png +4 | (IVa) |
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 | Summe der Pflichtgegenstände | 30 | 30 | 29 | 31 | 120 |
-| /Dokumente/Bundesnormen/NOR40172458/image003.png |
+| /Dokumente/Bundesnormen/NOR40186595/image003.png |
 | bb) Wahlpflichtgegenstände 2) | 10 | 10 |
 | Gesamtwochenstundenzahl aa) + bb) | 130 |
 _________________
@@ -939,10 +940,10 @@ Kann in allen Pflichtgegenständen angeboten werden. Siehe den Abschnitt “För
 **aa) PFLICHTGEGENSTAND KATHOLISCHER RELIGIONSUNTERRICHT**
 **1. bis 4. Klasse:**
 (Anm.: siehe Anlage 1 der Bekanntmachung BGBl. II Nr. 571/2003)
-**5. bis 8. Klasse:**
-Siehe die Bekanntmachung BGBl. Nr. 89/1984 in der geltenden Fassung.
-**bb) WAHLPFLICHTGEGENSTAND R.-k. RELIGION**
-Siehe Anlage 3 zur Bekanntmachung BGBl. Nr. 89/1984 in der Fassung BGBl. Nr. 104/1990.
+5. bis 8. Klasse:
+Siehe die Bekanntmachung BGBl. II Nr. 75/2016 in der jeweils geltenden Fassung.
+**bb) Wahlpflichtgegenstand Katholischer Religionsunterricht**
+Siehe die Bekanntmachung BGBl. II Nr. 75/2016 in der jeweils geltenden Fassung.
 **b) EVANGELISCHER RELIGIONSUNTERRICHT**
 **aa) PFLICHTGEGENSTAND EVANGELISCHER RELIGIONSUNTERRICHT**
 Unterstufe
@@ -1191,17 +1192,24 @@ Der heutige Staat Israel.
 Israel – Kunde (Geographie).
 Hebräische Grammatik und die lebendige hebräische Sprache je nach den Vorkenntnissen. Neuhebräische Literatur.
 **e) ISLAMISCHER RELIGIONSUNTERRICHT**
-Siehe die Bekanntmachung BGBl. Nr. 421/1983.
+Siehe die Bekanntmachung BGBl. II Nr. 234/2011 in der jeweils geltenden Fassung.
 **f) RELIGIONSUNTERRICHT DER NEUAPOSTOLISCHEN KIRCHE**
-Siehe die Bekanntmachung BGBl. II Nr. 82/2006.
+Siehe die Bekanntmachung BGBl. II Nr. 108/2016 in der jeweils geltenden Fassung.
 **g) RELIGIONSUNTERRICHT DER KIRCHE JESU CHRISTI DER HEILIGEN DER LETZTEN TAGE**
 Siehe Bekanntmachung BGBl. Nr. 239/1988.
 **h) ORIENTALISCH-ORTHODOXER RELIGIONSUNTERRICHT**
 Siehe die Bekanntmachung BGBl. II Nr. 201/2004.
 **i) GRIECHISCH-ORIENTALISCHER (ORTHODOXER) RELIGIONSUNTERRICHT**
-Siehe die Bekanntmachung BGBl. Nr. 441/1991.
+**Unterstufe**
+Siehe die Bekanntmachung BGBl. II Nr. 243/2010 in der jeweils geltenden Fassung.
+**Oberstufe**
+Siehe die Bekanntmachung BGBl. II Nr. 114/2016 in der jeweils geltenden Fassung.
 **j) BUDDHISTISCHER RELIGIONSUNTERRICHT**
 Siehe die Bekanntmachung BGBl. II Nr. 241/2008.
+**k) FREIKIRCHLICHER RELIGIONSUNTERRICHT**
+Siehe die Bekanntmachung BGBl. II Nr. 194/2014 in der jeweils geltenden Fassung.
+**l) ALEVITISCHER RELIGIONSUNTERRICHT**
+Siehe die Bekanntmachung BGBl. II Nr. 14/2014 in der jeweils geltenden Fassung.
 **SECHSTER TEIL**
 **LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE**
 **A. PFLICHTGEGENSTÄNDE**
@@ -3597,15 +3605,15 @@ Die im Lehrstoff formulierten Tätigkeiten und Inhalte sind zwar bestimmten Bere
 - – Arbeiten mit Funktionen in anwendungsorientierten Bereichen
 **Trigonometrie**
 - – Definieren von sin
-/Dokumente/Bundesnormen/NOR40172458/image004.png
+/Dokumente/Bundesnormen/NOR40186595/image004.png
   , cos
-/Dokumente/Bundesnormen/NOR40172458/image004.png
+/Dokumente/Bundesnormen/NOR40186595/image004.png
   , tan
-/Dokumente/Bundesnormen/NOR40172458/image004.png
+/Dokumente/Bundesnormen/NOR40186595/image004.png
   für 0°
-/Dokumente/Bundesnormen/NOR40172458/image005.png
-/Dokumente/Bundesnormen/NOR40172458/image004.png
-/Dokumente/Bundesnormen/NOR40172458/image005.png
+/Dokumente/Bundesnormen/NOR40186595/image005.png
+/Dokumente/Bundesnormen/NOR40186595/image004.png
+/Dokumente/Bundesnormen/NOR40186595/image005.png
   360°
 - – Durchführen von Berechnungen an rechtwinkligen und allgemeinen Dreiecken, an Figuren und Körpern (auch mittels Sinus- und Kosinussatz)
 - – Kennenlernen von Polarkoordinaten
@@ -3676,7 +3684,7 @@ Die im Lehrstoff formulierten Tätigkeiten und Inhalte sind zwar bestimmten Bere
 **Integralrechnung**
 - – Ermitteln von Stammfunktionen
 - – Definieren des bestimmten Integrals, Deuten einer Summe von “sehr kleinen Produkten” der Form f(x) .
-/Dokumente/Bundesnormen/NOR40172458/image006.png
+/Dokumente/Bundesnormen/NOR40186595/image006.png
   x als Nährungswert des bestimmten Integrals
 - – Kennen des Zusammenhangs zwischen Differenzieren und Integrieren sowie des Hauptsatzes der Differential- und Integralrechnung
 - – Berechnen von bestimmten Integralen mit Hilfe von Stammfunktionen unter Verwendung elementarer Integrationsregeln
@@ -3685,7 +3693,7 @@ Die im Lehrstoff formulierten Tätigkeiten und Inhalte sind zwar bestimmten Bere
 - – Beschreiben von Systemen mit Hilfe von Wirkungsdiagrammen, Flussdiagrammen, Differenzengleichungen oder Differentialgleichungen
 - – Untersuchen des dynamischen Verhaltens von Systemen
 - – Lösen von einfachen Differentialgleichungen, insbesondere y` = k
-/Dokumente/Bundesnormen/NOR40172458/image007.png
+/Dokumente/Bundesnormen/NOR40186595/image007.png
   y
 **Stochastik**
 - – Kennen der Begriffe stetige Zufallsvariable und stetige Verteilung
