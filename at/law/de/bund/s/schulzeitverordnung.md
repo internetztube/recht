@@ -123,7 +123,7 @@ vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 (3) Eine Unterrichtsstunde hat 45 Minuten zu dauern.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40164228","since":"2014-07-31","amended_by":"BGBl. II Nr. 190/2014"} -->
+<!-- {"label":"§ 12","id":"NOR40186440","since":"2016-08-11","amended_by":"BGBl. II Nr. 223/2016"} -->
 
 **In-Kraft-Treten, Außer-Kraft-Treten**
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
@@ -140,3 +140,11 @@ vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 - 5. § 10 Abs. 1 Z 4 und 5 treten mit 1. September 2007 in Kraft.
 (6) § 1 Abs. 1 Z 1 und 6, § 1 Abs. 2, § 2 samt Überschrift, § 4 samt Überschrift, die Überschrift des § 7, § 7 Abs. 4, § 9 sowie die Überschrift des § 12 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 81/2007 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Zugleich treten § 7 Abs. 2 sowie § 11 samt Überschrift in der zum genannten Zeitpunkt geltenden Fassung außer Kraft.
 (7) § 1 Z 7, § 2, die Überschrift des § 8 sowie § 8 Z 1 und 3 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 190/2014 treten mit 1. August 2014 in Kraft.
+(8) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 223/2016 treten wie folgt in Kraft:
+- 1. § 1 Abs. 1 Z 8, § 8 Abs. 4 sowie die Überschriften der §§ 8 und 9 treten mit 1. September 2016 in Kraft;
+- 2. § 8 Abs. 1 tritt hinsichtlich der I. Jahrgänge mit 1. September 2016 sowie der weiteren Jahrgänge jeweils mit 1. September der Folgejahre jahrgangsweise aufsteigend in Kraft;
+- 3. § 8 Abs. 2 tritt hinsichtlich der I. Jahrgänge und 1. Klassen mit 1. September 2016 sowie hinsichtlich der II. Jahrgänge und 2. Klassen mit 1. September 2017 in Kraft;
+- 4. § 8 Abs. 3 tritt hinsichtlich der 2. Semester mit 1. Februar 2017, hinsichtlich der 1. Klassen mit 1. September 2016 und hinsichtlich der 2. Klassen mit 1. September 2017 in Kraft;
+- 5. § 9 Abs. 1 tritt mit 1. September 2017 in Kraft;
+- 6. § 9 Abs. 2 und 3 tritt hinsichtlich der III. Jahrgänge mit 1. September 2018 und hinsichtlich der IV. Jahrgänge mit 1. September 2019 in Kraft;
+- 7. § 9 Abs. 4 tritt mit 1. Februar 2017 in Kraft.
