@@ -1,0 +1,426 @@
+---
+title: "Abschlussprüfer-Aufsichtsgesetz"
+short: "APAG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 83/2016"
+source_id: "20009615"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Abschlussprüfer-Aufsichtsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40186080","since":"2016-08-12"} -->
+
+**1. Teil**
+**Allgemeines**
+**Gegenstand und Zweck**
+§ 1. (1) Dieses Bundesgesetz regelt die Aufsicht über Abschlussprüfer und Prüfungsgesellschaften und legt fest, unter welchen Voraussetzungen Abschlussprüfer und Prüfungsgesellschaften zur Durchführung von Abschlussprüfungen berechtigt sind.
+(2) Dieses Bundesgesetz enthält:
+- 1. Bestimmungen zur Umsetzung der Richtlinie 2006/43/EG über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, zur Änderung der Richtlinien 78/660/EWG und 83/349/EWG des Rates und zur Aufhebung der Richtlinie 84/253/EWG des Rates, ABl. Nr. L 157 vom 09.06.2006 S. 87, in der Fassung der Richtlinie 2014/56/EU, ABl. Nr. L 158 vom 27.05.2014, S. 196 in österreichisches Recht und
+- 2. Bestimmungen zur Durchführung der Verordnung (EU) Nr. 537/2014 über spezifische Anforderungen an die Abschlussprüfung bei Unternehmen von öffentlichem Interesse und zur Aufhebung des Beschlusses 2005/909/EG der Kommission, ABl. Nr. L 158 vom 27.05.2014 S. 77, in der Fassung der Berichtigung ABl. Nr. L 170 vom 11.06.2014 S. 66.
+(3) Die Bestimmungen der §§ 61 bis 67 sind sinngemäß auch auf natürliche und juristische Personen anzuwenden, die Abschlussprüfungen ohne aufrechte Bescheinigung durchführen.
+(4) Soweit nicht in einem anderen Bundesgesetz anderes bestimmt ist, regelt dieses Bundesgesetz auch die Aufsicht über Unternehmen von öffentlichem Interesse gemäß § 189a Z 1 lit. a und d des Unternehmensgesetzbuches, dRGBl. S. 219/1897, betreffend die Einhaltung abschlussprüfungsrelevanter Verpflichtungen, insbesondere der Verpflichtungen gemäß § 92 Abs. 4a des Aktiengesetzes, BGBl. Nr. 98/1965, § 30g Abs. 4a des Gesetzes über Gesellschaften mit beschränkter Haftung, RGBl. Nr. 58/1906, § 51 Abs. 3a des SE-Gesetzes, BGBl. I Nr. 67/2004, § 24c Abs. 6 des Gesetzes vom 9. April 1873 über Erwerbs- und Wirtschaftsgenossenschaften, RGBl. Nr. 70/1873, sowie Art. 16 und 17 der Verordnung (EU) Nr. 537/2014.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40186081","since":"2016-08-12"} -->
+
+**Begriffsbestimmungen**
+§ 2. Im Sinne dieses Bundesgesetzes sind bzw. ist
+- 1. „Abschlussprüfungen“ bundesgesetzlich vorgeschriebene Prüfungen des Jahresabschlusses oder des konsolidierten Abschlusses, ausgenommen Prüfungen des Jahresabschlusses oder des konsolidierten Abschlusses von Vereinen gemäß Vereinsgesetz 2002 – VerG, BGBl. I Nr. 66/2002, und Stiftungen gemäß Privatstiftungsgesetz – PSG, BGBl. Nr. 694/1993 oder gemäß Bundes-Stiftungs- und Fondsgesetz 2015 – BStFG 2015, BGBl. I Nr. 160/2015, sofern sie nicht dem Versicherungsaufsichtsgesetz 2016 – VAG 2016, BGBl. I Nr. 34/2015, unterliegen, sowie von nicht abschlussprüfungspflichtigen Genossenschaften gemäß Gesetz vom 9. April 1873 über Erwerbs- und Wirtschaftsgenossenschaften,
+- 2. „Abschlussprüfer“ alle berufsberechtigten Wirtschaftsprüfer und eingetragenen Revisoren, die über eine aufrechte Bescheinigung gemäß § 35 oder § 36 verfügen,
+- 3. „Prüfungsgesellschaften“ alle Unternehmen einschließlich des Sparkassen-Prüfungsverbandes sowie der Revisionsverbände, die über eine aufrechte Bescheinigung gemäß § 35 oder § 36 verfügen,
+- 4. „Revisionsverbände“ alle jene Vereine und Genossenschaften, die gemäß § 19 des Genossenschaftsrevisionsgesetzes 1997 (GenRevG 1997), BGBl. I Nr. 127/1997, als Revisionsverbände anerkannt wurden,
+- 5. der „Sparkassen-Prüfungsverband“ die Körperschaft gemäß § 24 des Sparkassengesetzes (SpG), BGBl. Nr. 64/1979,
+- 6. „Inspektor“ ein Prüfer gemäß Art. 26 Abs. 1 lit. b der Verordnung (EU) Nr. 537/2014,
+- 7. „Inspektionen“ Qualitätssicherungsprüfungen gemäß Art. 26 Abs. 1 lit. a der Verordnung (EU) Nr. 537/2014,
+- 8. „Sachverständiger“ eine natürliche Person gemäß Art. 26 Abs. 1 lit. c der Verordnung (EU) Nr. 537/2014, die nicht in Entscheidungsprozesse der Abschlussprüferaufsichtsbehörde (APAB) eingebunden ist,
+- 9. „Unternehmen von öffentlichem Interesse“ Unternehmen gemäß § 189a Z 1 Unternehmensgesetzbuch (UGB), dRGBl. S 219/1897, wobei die in Art. 2 Abs. 3 der Verordnung (EU) Nr. 537/2014 genannten Unternehmen im Rahmen dieses Gesetzes nur dann als Unternehmen von öffentlichem Interesse gelten, wenn sie Wertpapiere begeben haben, welche an einem geregelten Markt eines Mitgliedstaats der Europäischen Union oder eines anderen EWR- Vertragsstaats im Sinn des Art. 4 Abs. 1 Nr. 21 der Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, geändert durch Verordnung (EU) Nr. 909/2014, ABl. Nr. L 257 vom 28.08.2014 S. 1, in der Fassung der Berichtigung ABl. Nr. L 74 vom 18.03.2015 S. 38 zugelassen sind,
+- 10. „Sparkassen“ Sparkassen gemäß § 1 SpG,
+- 11. „Prüfungsbetrieb“ eine organisatorische Einheit, die zur Durchführung von Abschlussprüfungen ein einheitliches internes Qualitätssicherungssystem verwendet, wobei sich diese organisatorische Einheit auf den gesamten oder einen Teil des Betriebes eines Abschlussprüfers oder einer Prüfungsgesellschaft, einen Zusammenschluss von Abschlussprüfern oder Prüfungsgesellschaften oder auf die Betriebe mehrerer Abschlussprüfer oder Prüfungsgesellschaften erstrecken kann,
+- 12. „Qualitätssicherungsprüfungen“ Überprüfungen der Gestaltung und Einhaltung von Qualitätssicherungsmaßnahmen und der Einhaltung der Qualitätssicherungsmaßnahmen bei Abschlussprüfern und Prüfungsgesellschaften, die keine Unternehmen von öffentlichem Interesse prüfen. Bei Abschlussprüfern und Prüfungsgesellschaften, die Unternehmen von öffentlichem Interesse prüfen, wird in Qualitätssicherungsprüfungen nur die Einhaltung der Qualitätssicherungsmaßnahmen bei der Durchführung von Abschlussprüfungen bei Unternehmen, die nicht von öffentlichem Interesse sind, überprüft,
+- 13. „Qualitätssicherungsprüfer“ eine natürliche oder juristische Person, die zur Durchführung von Qualitätssicherungsprüfungen befugt ist,
+- 14. „Prüfungsgesellschaft aus einem Drittstaat“ ein Unternehmen gleich welcher Rechtsform, das Prüfungen des Jahresabschlusses oder des konsolidierten Abschlusses von in einem Drittstaat eingetragenen Gesellschaften durchführt, und das nicht in einem Mitgliedstaat der Europäischen Union oder einem anderen EWR-Vertragsstaat als Prüfungsgesellschaft infolge einer Zulassung registriert ist,
+- 15. „Abschlussprüfer aus einem Drittstaat“ eine natürliche Person, die Prüfungen des Jahresabschlusses oder des konsolidierten Abschlusses von in einem Drittland eingetragenen Gesellschaften durchführt, und die nicht in einem Mitgliedstaat der Europäischen Union oder einem anderen EWR-Vertragsstaat als Abschlussprüfer infolge einer Zulassung registriert ist,
+- 16. „Nichtberufsausübender“ eine natürliche Person, die während ihrer Beauftragung mit der öffentlichen Aufsicht und während der drei Jahre unmittelbar vor dieser Beauftragung keine Abschlussprüfungen durchgeführt hat, keine Stimmrechte in einer Prüfungsgesellschaft gehalten hat, weder Mitglied eines Verwaltungs-, Leitungs- oder Aufsichtsorgans einer Prüfungsgesellschaft noch bei einer Prüfungsgesellschaft angestellt war noch in sonst vergleichbarer Weise mit einer Prüfungsgesellschaft verbunden war,
+- 17. „Mittelgroße Unternehmen“ Unternehmen gemäß § 221 Abs. 2 UGB,
+- 18. „Kleine Unternehmen“ Unternehmen gemäß § 221 Abs. 1 UGB,
+- 19. „Herkunftsmitgliedstaat“ ein EU-Mitgliedstaat, in dem ein Abschlussprüfer oder eine Prüfungsgesellschaft zugelassen wurde,
+- 20. „Herkunftsstaat“ ein Herkunftsmitgliedstaat oder ein anderer EWR-Vertragsstaat, in dem ein Abschlussprüfer oder eine Prüfungsgesellschaft zugelassen wurde,
+- 21. „Aufnahmemitgliedstaat“ ein EU-Mitgliedstaat, in dem ein Abschlussprüfer mit Zulassung im Herkunftsmitgliedstaat ebenfalls eine Zulassung gemäß Art. 14 der Richtlinie 2006/43/EG beantragt, oder ein EU-Mitgliedstaat, in dem eine Prüfungsgesellschaft mit Zulassung im Herkunftsmitgliedstaat gemäß Art. 3a der Richtlinie 2006/43/EG die Registrierung beantragt hat oder registriert ist,
+- 22. „Ausschuss der Aufsichtsstellen“ der Ausschuss der Europäischen Aufsichtsstellen für Abschlussprüfer gemäß Art. 30 der Verordnung (EU) Nr. 537/2014,
+- 23. „Verantwortlicher Prüfer“ eine natürliche Person, die für die Durchführung der Abschlussprüfung sowie den erteilten Bestätigungsvermerk verantwortlich ist,
+- 24. „Qualifizierter Assistent“ ein im Rahmen einer Qualitätssicherungsprüfung mitwirkender Wirtschaftsprüfer, Steuerberater oder Berufsanwärter, der mindestens drei Jahre Berufserfahrung hat und davon mindestens 50 vH in der Abschlussprüfung tätig war.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40186082","since":"2016-08-12"} -->
+
+**2. Teil**
+**Organisation**
+**Errichtung der Abschlussprüferaufsichtsbehörde**
+§ 3. (1) (Verfassungsbestimmung) Zur Durchführung der Aufsicht über Abschlussprüfer und Prüfungsgesellschaften wird unter der Bezeichnung „Abschlussprüferaufsichtsbehörde“ (APAB) eine Anstalt öffentlichen Rechts mit eigener Rechtspersönlichkeit eingerichtet. Diese ist in Ausübung ihres Amtes an keine Weisungen gebunden.
+(2) Der Sitz der APAB ist Wien. Ihr Wirkungsbereich erstreckt sich auf das gesamte Bundesgebiet. Sie ist berechtigt, das Bundeswappen zu führen.
+(3) Die Gewerbeordnung 1994 (GewO 1994), BGBl. Nr. 194/1994, ist auf die APAB nicht anzuwenden.
+(4) Das Bundesverwaltungsgericht erkennt über Beschwerden gegen Bescheide der APAB durch Senat, ausgenommen in Verwaltungsstrafsachen gemäß § 65 Abs. 1 und in Fällen des § 26 Abs. 4 und 6.
+(5) Die Kosten für den laufenden Betrieb der APAB sind durch kostendeckende Beiträge gemäß § 21 zu decken.
+(6) Die APAB ist Verwaltungsstrafbehörde.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40186083","since":"2016-08-12"} -->
+
+**Aufgaben und Befugnisse der Abschlussprüferaufsichtsbehörde (APAB)**
+§ 4. (1) Die APAB ist die zuständige Behörde im Sinne des Art. 2 Z 10 der Richtlinie 2006/43/EG und des Art. 3 der Verordnung (EU) Nr. 537/2014. Die APAB hat alle in diesem Bundesgesetz und in der Verordnung (EU) Nr. 537/2014 festgelegten behördlichen Aufgaben wahrzunehmen und Befugnisse auszuüben.
+(2) Zu den Aufgaben der APAB zählen:
+- 1. die Durchführung von Qualitätssicherungsprüfungen gemäß den §§ 24 bis 42,
+- 2. die Durchführung von Inspektionen gemäß Art. 26 der Verordnung (EU) Nr. 537/2014,
+- 3. die Durchführung von Untersuchungen gemäß § 61,
+- 4. die Verhängung von Sanktionen gemäß den §§ 62 bis 65,
+- 5. die Zustimmung zu Berufsgrundsätzen für Abschlussprüfer, zu Standards für die interne Qualitätssicherung von Prüfungsgesellschaften sowie zu Prüfungsstandards gemäß § 57,
+- 6. die Beaufsichtigung der Einhaltung der Fortbildungsverpflichtung gemäß § 56,
+- 7. die Registrierung von Abschlussprüfern und Prüfungsgesellschaften gemäß den §§ 52 bis 54,
+- 8. die Überwachung der Qualität und des Wettbewerbs auf dem inländischen Markt für Abschlussprüfungsleistungen für Unternehmen von öffentlichem Interesse gemäß Art. 27 der Verordnung (EU) Nr. 537/2014,
+- 9. die Zusammenarbeit mit anderen zuständigen österreichischen Behörden gemäß Art. 25 Verordnung (EU) Nr. 537/2014,
+- 10. die Wahrnehmung der Aufgaben der europäischen und internationalen Zusammenarbeit gemäß den §§ 69 ff,
+- 11. die Vertretung Österreichs im Ausschuss der Aufsichtsstellen gemäß Art. 30 der Verordnung (EU) Nr. 537/2014 und
+- 12. die Veröffentlichung von Jahresberichten und jährlichen Arbeitsprogrammen sowie der Berichte gemäß Art. 28 der Verordnung (EU) Nr. 537/2014.
+(3) Zur Erfüllung ihrer Aufgaben gemäß Abs. 2 ist die APAB insbesondere berechtigt:
+- 1. von Abschlussprüfern und Prüfungsgesellschaften alle Informationen zu verlangen, die für Angelegenheiten der Aufsicht erforderlich sind,
+- 2. bei Abschlussprüfern und Prüfungsgesellschaften, die Unternehmen von öffentlichem Interesse prüfen, die Befugnisse gemäß Art. 23 der Verordnung (EU) Nr. 537/2014 wahrzunehmen,
+- 3. Hilfeleistungen gemäß § 80 in Anspruch zu nehmen und
+- 4. Kollegien mit den zuständigen Stellen anderer Mitgliedstaaten der Europäischen Union oder anderen EWR-Vertragsstaaten gemäß Art. 32 der Verordnung (EU) Nr. 537/2014 zu bilden oder darin mitzuarbeiten.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40186084","since":"2016-08-12"} -->
+
+**Organe**
+§ 5. Organe der APAB sind:
+- 1. der Vorstand und
+- 2. der Aufsichtsrat.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40186085","since":"2016-08-12"} -->
+
+**Vorstand**
+§ 6. (1) Der Vorstand der APAB besteht aus zwei Mitgliedern.
+(2) Die Mitglieder des Vorstandes werden auf Grund eines Vorschlags des Aufsichtsrats von der Bundesregierung bestellt; die Wiederbestellung ist zulässig. Die Funktionsperiode beträgt fünf Jahre.
+(3) Zu Mitgliedern des Vorstandes dürfen nur Personen bestellt werden, die nichtberufsausübend gemäß § 2 Z 16, aber zumindest in einem der für die Aufsicht relevanten Bereiche (Wirtschaftsprüfung, Rechnungslegung, Rechtswissenschaften) fachkundig sind. Ein Mitglied des Vorstandes muss dabei die Qualifikation eines Wirtschaftsprüfers haben. Die Mitglieder des Vorstands haben die Anforderungen des Art. 21 der Verordnung (EU) Nr. 537/2014 zu erfüllen.
+(4) Vor der Bestellung von Mitgliedern des Vorstandes hat der Bundesminister für Finanzen eine Ausschreibung zu veranlassen. Das Stellenbesetzungsgesetz, BGBl. I Nr. 26/1998, ist anzuwenden.
+(5) Mitglieder des Vorstandes dürfen nicht vom Wahlrecht in den Nationalrat ausgeschlossen sein und müssen ihre Funktion hauptberuflich ausüben.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40186086","since":"2016-08-12"} -->
+
+**Aufgaben des Vorstandes**
+§ 7. (1) Der Vorstand hat den gesamten Dienstbetrieb zu leiten und die Geschäfte der APAB zu führen. Der Vorstand vertritt die APAB gerichtlich und außergerichtlich.
+(2) Der Vorstand hat eine Geschäftsordnung zu erlassen, die der Genehmigung des Aufsichtsrates bedarf. In der Geschäftsordnung ist dafür Vorsorge zu treffen, dass die APAB ihre Aufgaben in gesetzmäßiger, zweckmäßiger, wirtschaftlicher und sparsamer Weise besorgt und die bei der APAB beschäftigten Bediensteten sachgerecht verwendet werden. In der Geschäftsordnung ist insbesondere auch zu regeln, inwieweit der Vorstand unbeschadet seiner Verantwortlichkeit für die Tätigkeit der APAB sich bei den zu treffenden Entscheidungen oder Verfügungen oder sonstigen Amtshandlungen durch Bedienstete der APAB vertreten lassen kann. Im organisatorischen Aufbau und in der Geschäftsordnung sind die fachlichen Besonderheiten und unterschiedlichen Zielsetzungen verschiedener Aufsichtsbereiche angemessen zu berücksichtigen.
+(3) Die Geschäftsordnung gemäß Abs. 2 ist in der jeweils geltenden Fassung gemeinsam mit einem Unterschriftenverzeichnis der auf Grund der Geschäftsordnung ermächtigten Bediensteten in den Räumlichkeiten der APAB zur öffentlichen Einsicht aufzulegen. Die Geschäftsordnung ist auch auf der Website der APAB zu veröffentlichen.
+(4) Der Vorstand hat eine Compliance-Ordnung zu erstellen, die der Genehmigung des Aufsichtsrates bedarf. In der Compliance-Ordnung sind Richtlinien für die Vorgangsweise beim Abschluss von privaten Rechtsgeschäften zwischen den Mitgliedern des Vorstandes und des Aufsichtsrates sowie APAB-Bediensteten einerseits mit den beaufsichtigten Abschlussprüfern und Prüfungsgesellschaften andererseits zu erstellen.
+(5) Der Vorstand hat dem Aufsichtsrat vierteljährlich einen Bericht über die Aufsichtsführung im Berichtszeitraum zu geben. Weiters ist dem Aufsichtsrat über die geplante Aufsichtspolitik und die für die folgende Berichtsperiode zu setzenden Tätigkeitsschwerpunkte zu berichten.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40186087","since":"2016-08-12"} -->
+
+**Ende der Funktion als Vorstand**
+§ 8. (1) Die Funktion eines Mitgliedes des Vorstandes der APAB endet
+- 1. mit Ablauf der Funktionsperiode,
+- 2. mit der Zustimmung des Aufsichtsrates zur Zurücklegung der Funktion aus wichtigen Gründen,
+- 3. mit der Abberufung gemäß Abs. 3 oder
+- 4. mit dem Tod.
+(2) Die beabsichtigte Zurücklegung der Funktion ist vom betreffenden Mitglied des Vorstandes dem Aufsichtsrat sowie dem Bundesminister für Finanzen frühestmöglich unter Nennung der Gründe schriftlich bekannt zu geben. Erteilt der Aufsichtsrat seine Zustimmung, so hat er diese unverzüglich unter Angabe des Zeitpunkts der Wirksamkeit der Zurücklegung der Funktion des betreffenden Vorstandsmitgliedes dem Bundesminister für Finanzen schriftlich mitzuteilen. Der Bundesminister für Finanzen hat die Bundesregierung von der Zurücklegung der Funktion zu informieren und die Bestellung eines neuen Mitgliedes des Vorstandes gemäß § 6 Abs. 2 iVm § 6 Abs. 4 zu veranlassen. Für den Fall, dass der Funktionsantritt des neu bestellten Mitgliedes des Vorstandes nach dem Zeitpunkt des Ausscheidens des ehemaligen Mitgliedes erfolgt, ist für die Dauer der Vakanz ein geeignetes Ersatzmitglied vom Bundesminister für Finanzen auf Vorschlag des Aufsichtsrates unverzüglich zu bestellen; § 6 findet hierbei keine Anwendung. Die vorstehenden Bestimmungen über die Bestellung eines neuen Mitgliedes des Vorstandes sowie für die Bestellung eines Ersatzmitgliedes gelten in gleicher Weise für den Fall der Abberufung gemäß Abs. 3.
+(3) Der Bundesminister für Finanzen hat ein Mitglied des Vorstandes abzuberufen, wenn ein wichtiger Grund vorliegt, wie insbesondere
+- 1. Wegfall einer Bestellungsvoraussetzung oder
+- 2. nachträgliches Hervorkommen, dass eine Bestellungsvoraussetzung nicht gegeben war, oder
+- 3. grobe Pflichtverletzung oder
+- 4. dauernde Dienstunfähigkeit oder wenn das betreffende Mitglied infolge Krankheit, Unfall oder eines Gebrechens länger als ein halbes Jahr vom Dienst abwesend ist oder
+- 5. wenn trotz gemäß § 11 durchgeführter Aufsichtsmaßnahmen Pflichtverletzungen nicht oder nicht nachhaltig beseitigt wurden.
+(4) Der Bundesminister für Finanzen hat bei Gefahr in Verzug das betreffende Mitglied des Vorstandes sofort abzuberufen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40186088","since":"2016-08-12"} -->
+
+**Aufsichtsrat**
+§ 9. (1) Der Aufsichtsrat der APAB besteht aus dem Vorsitzenden, dem Stellvertreter des Vorsitzenden und fünf weiteren Mitgliedern.
+(2) Die Mitglieder des Aufsichtsrates dürfen während ihrer Funktionsperiode sowie innerhalb der ihrer Bestellung vorangegangenen drei Jahre keine Abschlussprüfungen bei Unternehmen von öffentlichem Interesse durchführen oder durchgeführt haben. Die Mitglieder des Aufsichtsrates müssen insbesondere in den Bereichen Rechnungslegung, Finanzwesen, Wissenschaft oder Rechtsprechung tätig sein oder tätig gewesen sein und müssen über entsprechende Kenntnisse in den für die Ausübung der Tätigkeit der Abschlussprüfung relevanten Bereichen verfügen. Zu Mitgliedern des Aufsichtsrates dürfen nur geeignete und zuverlässige Personen bestellt werden, die nicht vom Wahlrecht in den Nationalrat ausgeschlossen sind.
+(3) Der Vorsitzende und zwei weitere Mitglieder des Aufsichtsrates werden vom Bundesminister für Finanzen, drei Mitglieder des Aufsichtsrates vom Bundeskanzler und ein Mitglied des Aufsichtsrates vom Bundesminister für Wissenschaft, Forschung und Wirtschaft jeweils nach Anhörung der Sozialpartner für die Dauer von fünf Jahren bestellt. Die Wiederbestellung nach Ablauf der Funktionsdauer ist zulässig.
+(4) Die Funktion eines Mitgliedes des Aufsichtsrates endet:
+- 1. mit Ablauf der Funktionsperiode,
+- 2. durch Zurücklegung der Funktion,
+- 3. durch Abberufung gemäß Abs. 5 oder
+- 4. mit dem Tod.
+Im Fall der Z 2 und 3 ist unverzüglich ein neues Mitglied für die Dauer der restlichen Funktionsperiode des ausgeschiedenen Mitgliedes zu bestellen.
+(5) Der Bundesminister für Finanzen, der Bundeskanzler und der Bundesminister für Wissenschaft, Forschung und Wirtschaft haben die von ihnen bestellten Mitglieder des Aufsichtsrates abzuberufen, wenn
+- 1. eine Voraussetzung für die Bestellung wegfällt,
+- 2. nachträglich hervorkommt, dass eine Bestellungsvoraussetzung nicht gegeben war,
+- 3. dauernde Unfähigkeit zur Ausübung der Funktion eintritt oder
+- 4. grobe Pflichtverletzung vorliegt.
+Der Bundesminister für Finanzen, der Bundeskanzler und der Bundesminister für Wissenschaft, Forschung und Wirtschaft haben bei Gefahr in Verzug das betreffende Mitglied des Aufsichtsrates sofort abzuberufen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40186089","since":"2016-08-12"} -->
+
+**Sitzungen und Beschlussfähigkeit des Aufsichtsrates**
+§ 10. (1) Der Vorsitzende des Aufsichtsrates hat unter Angabe der Tagesordnung mindestens einmal in jedem Kalendervierteljahr sowie bei wichtigem Anlass unverzüglich eine Sitzung des Aufsichtsrates einzuberufen. Die Sitzung muss binnen zwei Wochen nach der Einberufung stattfinden.
+(2) Jedes Mitglied des Aufsichtsrates, der Vorstand sowie der Bundesminister für Finanzen können aus wichtigem Anlass die unverzügliche Einberufung des Aufsichtsrates verlangen.
+(3) Der Aufsichtsrat ist beschlussfähig, wenn mindestens drei Mitglieder, darunter der Vorsitzende oder dessen Stellvertreter, anwesend sind. Der Aufsichtsrat fasst seine Beschlüsse mit einfacher Stimmenmehrheit. Bei Gleichheit der abgegebenen Stimmen entscheidet die Stimme des Vorsitzführenden. Eine Stimmenthaltung ist nicht zulässig.
+(4) Über die Sitzungen des Aufsichtsrates ist ein Protokoll zu führen. Dieses ist vom Vorsitzführenden zu unterzeichnen; nähere Anordnungen sind in der Geschäftsordnung des Aufsichtsrates zu treffen.
+(5) Umlaufbeschlüsse sind nur in begründeten Ausnahmefällen, und wenn kein Mitglied des Aufsichtsrates widerspricht, zulässig. Umlaufbeschlüsse können nur mit der Stimmenmehrheit aller Mitglieder des Aufsichtsrates gefasst werden. Eine Stimmenthaltung ist nicht zulässig. Umlaufbeschlüsse sind vom Vorsitzenden (Stellvertreter) schriftlich festzuhalten, über das Ergebnis der Beschlussfassung ist in der nächstfolgenden Sitzung des Aufsichtsrates Bericht zu erstatten.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40186090","since":"2016-08-12"} -->
+
+**Aufgaben des Aufsichtsrates**
+§ 11. (1) Der Aufsichtsrat hat die Geschäftsführung der APAB zu überwachen. § 95 Abs. 2 und 3 des Aktiengesetzes (AktG), BGBl. Nr. 98/1965, ist anzuwenden.
+(2) Maßnahmen der Geschäftsführung der APAB dürfen dem Aufsichtsrat nicht übertragen werden. Der Genehmigung des Aufsichtsrates bedürfen jedoch:
+- 1. das vom Vorstand zu erstellende Budget einschließlich des Investitions- und Stellenplans;
+- 2. Investitionen, soweit sie nicht durch den Investitionsplan genehmigt sind, und Kreditaufnahmen, die jeweils in Summe 75 000 Euro pro Geschäftsjahr überschreiten;
+- 3. der Erwerb, die Veräußerung und die Belastung von Liegenschaften;
+- 4. der vom Vorstand zu erstellende Jahresabschluss;
+- 5. die Geschäftsordnung gemäß § 7 Abs. 2 sowie deren Änderung;
+- 6. die Compliance-Ordnung gemäß § 7 Abs. 4 sowie deren Änderung;
+- 7. der gemäß § 4 Abs. 2 Z 12 zu erstellende Jahresbericht.
+(3) Der Aufsichtsrat hat sich eine Geschäftsordnung zu geben, die der Genehmigung des Bundesministers für Finanzen bedarf.
+(4) Der Aufsichtsrat hat die Dienstverträge mit den Vorstandsmitgliedern abzuschließen und den Abschlussprüfer zu bestellen. Der Dienstvertrag, der mit den Vorstandsmitgliedern abgeschlossen wird, hat die Bestimmung zu enthalten, dass eine Abberufung gemäß § 8 Abs. 3 auch eine Kündigung des Dienstvertrages zur Folge hat.
+(5) Der Aufsichtsrat ist weiters für die Entlastung der Mitglieder des Vorstandes im Zusammenhang mit der Genehmigung des Jahresabschlusses gemäß Abs. 2 Z 4 zuständig.
+(6) Den Mitgliedern des Aufsichtsrates gebührt eine angemessene Vergütung, die aus den Mitteln der APAB zu erstatten ist. Die Höhe der Vergütung wird vom Bundesminister für Finanzen festgesetzt.
+(7) Der Aufsichtsrat hat, wenn er Kenntnis vom Eintritt eines Abberufungsgrundes bei einem Mitglied des Vorstandes gemäß § 8 Abs. 3 erlangt, dies dem Bundesminister für Finanzen unverzüglich mitzuteilen, sofern nicht nach Abs. 8 vorzugehen ist.
+(8) Verletzt ein Mitglied des Vorstandes Bestimmungen dieses Bundesgesetzes, oder der Geschäftsordnung, ohne dass bereits eine grobe Pflichtverletzung gemäß § 8 Abs. 3 Z 3 vorliegt, so hat der Aufsichtsrat das betreffende Mitglied schriftlich aufzufordern, unverzüglich den rechtmäßigen Zustand wieder herzustellen und künftig Pflichtverletzungen zu unterlassen. Im Wiederholungs- oder Fortsetzungsfall hat der Aufsichtsrat den Bundesminister für Finanzen im Hinblick auf § 8 Abs. 3 zu verständigen, es sei denn, dass dies nach Art und Schwere des Vergehens unangemessen wäre.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40186091","since":"2016-08-12"} -->
+
+**Qualitätsprüfungskommission**
+§ 12. (1) Zur Durchführung der Qualitätssicherungsprüfungen ist in der APAB als Beirat eine Qualitätsprüfungskommission einzurichten.
+(2) Die Qualitätsprüfungskommission besteht aus sieben Mitgliedern.
+(3) Die Mitglieder der Qualitätsprüfungskommission werden auf Vorschlag der Kammer der Wirtschaftstreuhänder, der Vereinigung Österreichischer Revisionsverbände und des Sparkassen-Prüfungsverbandes gemäß Abs. 4 vom Aufsichtsrat bestellt. Für jedes Mitglied ist in gleicher Weise ein Ersatzmitglied ausschließlich für den Fall der Verhinderung zu bestellen. Die Wiederbestellung ist zulässig. Die Funktionsperiode beträgt vier Jahre. Voraussetzung für die Bestellung der Mitglieder und Ersatzmitglieder ist deren Nachweis über spezielle Schulungen oder einschlägige Erfahrungen auf dem Gebiet der Qualitätssicherung. Eine Bestellung von Vorstandsmitgliedern der Kammer der Wirtschaftstreuhänder und deren Ersatzmitgliedern ist nicht zulässig.
+(4) Die Kammer der Wirtschaftstreuhänder hat vier Mitglieder, von denen zumindest drei Mitglieder öffentlich bestellte Wirtschaftsprüfer sein müssen, die Vereinigung Österreichischer Revisionsverbände hat gemeinsam mit dem Sparkassen-Prüfungsverband insgesamt drei Mitglieder, von denen zumindest zwei Mitglieder öffentlich bestellte Wirtschaftsprüfer sein müssen, vorzuschlagen. Für jedes Mitglied ist in gleicher Weise ein Ersatzmitglied ausschließlich für den Fall der Verhinderung vorzuschlagen.
+(5) Die Qualitätsprüfungskommission ist beschlussfähig, wenn wenigstens fünf Mitglieder oder an deren Stelle Ersatzmitglieder anwesend sind, wobei die Anzahl der Ersatzmitglieder die Anzahl der Mitglieder nicht überschreiten darf. Die Qualitätsprüfungskommission hat ihre Beschlüsse mit einfacher Stimmenmehrheit zu fassen. Im Falle der Stimmengleichheit entscheidet die Stimme des Vorsitzenden. Die Qualitätsprüfungskommission hat sich eine Geschäftsordnung zu geben. Diese bedarf der Genehmigung durch den Vorstand der APAB.
+(6) Die Mitglieder und Ersatzmitglieder der Qualitätsprüfungskommission sind ehrenamtlich tätig.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40186092","since":"2016-08-12"} -->
+
+**Aufgaben der Qualitätsprüfungskommission**
+§ 13. (1) Die APAB hat die Qualitätsprüfungskommission anzuhören vor:
+- 1. der Bestellung des Qualitätssicherungsprüfers für Qualitätssicherungsprüfungen,
+- 2. der Erteilung oder Versagung der Bescheinigung aufgrund des Prüfberichts zur Qualitätssicherungsprüfung,
+- 3. der Maßnahmen gemäß § 38 Abs. 2,
+- 4. der Annahme der gemäß § 38 Abs. 3 übermittelten Darstellung und
+- 5. der Bestellung des Sonderprüfers einschließlich des Honorars gemäß § 38 Abs. 4.
+(2) Die APAB hat Stellungnahmen der Qualitätsprüfungskommission einzuholen:
+- 1. zum Widerruf einer Bescheinigung gemäß § 40,
+- 2. zum Entzug einer Bescheinigung gemäß § 41 und
+- 3. im Rahmen von Verwaltungsverfahren der APAB.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40186093","since":"2016-08-12"} -->
+
+**Aufsicht über die APAB**
+§ 14. (1) Der Bundesminister für Finanzen hat die Aufsicht über die APAB dahin auszuüben, dass die APAB die ihr gesetzlich obliegenden Aufgaben erfüllt, bei Besorgung ihrer Aufgaben die Gesetze und Verordnungen nicht verletzt und ihren Aufgabenbereich nicht überschreitet.
+(2) Der Bundesminister für Finanzen ist berechtigt, zu dem in Abs. 1 genannten Zweck Auskünfte der APAB über alle Angelegenheiten der Aufsicht über Abschlussprüfer und Prüfungsgesellschaften einzuholen. Die APAB hat dem Bundesminister für Finanzen die geforderten Auskünfte ohne unnötigen Verzug, längstens aber binnen zwei Wochen zu erteilen. Im Fall der Erlassung von Verordnungen der APAB hat sie das Vorhaben dem Bundesminister für Finanzen zur Kenntnis zu bringen und beschlussreife Entwürfe vor der Erlassung der Verordnung dem Bundesminister für Finanzen zu übermitteln. Verordnungen der APAB sind im Bundesgesetzblatt kundzumachen.
+(3) Die APAB hat dem Bundesminister für Finanzen auf Anfrage unverzüglich diejenigen Daten und Informationen zu übermitteln, die für die Erstellung von Regelungsvorhaben und für die Erfüllung der §§ 17 und 18 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl. I Nr. 139/2009, erforderlich sind.
+(4) Die APAB hat dem Finanzausschuss des Nationalrates und dem Bundesminister für Finanzen binnen sechs Monaten nach Ende jedes Kalenderjahres einen Bericht über das abgelaufene Kalenderjahr zu erstatten. In diesen Bericht sind insbesondere ein Überblick über die Aufsichtstätigkeit und über Entwicklungen des Abschlussprüfungsmarktes aufzunehmen.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40186094","since":"2016-08-12"} -->
+
+**Personal**
+§ 15. (1) Der Vorstand der APAB ist berechtigt, Arbeitnehmer in der erforderlichen Anzahl durch Dienstvertrag einzustellen. Dabei ist insbesondere eine ausreichende Zahl an Inspektoren vorzusehen. Auf das Dienstverhältnis der Arbeitnehmer zur APAB ist das Angestelltengesetz, BGBl. Nr. 292/1921, und die für Arbeitnehmer in der privaten Wirtschaft geltenden sonstigen Rechtsvorschriften anzuwenden. Der Vorstand ist weiters berechtigt, Dienstverhältnisse nach den arbeitsrechtlichen Bestimmungen, insbesondere durch Kündigung, zu beenden.
+(2) Die APAB hat für einen angemessenen Rechtsschutz für ihre mit Aufsichtstätigkeiten betrauten Arbeitnehmer für den Fall von deren schadenersatzrechtlicher Inanspruchnahme aus der Aufsichtstätigkeit vorzusorgen.
+(3) Für die Arbeitnehmer der APAB ist das Bundes-Gleichbehandlungsgesetz (B-GlBG), BGBl. Nr. 100/1993, anzuwenden.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40186095","since":"2016-08-12"} -->
+
+**Haftung für die Tätigkeit der APAB**
+§ 16. (1) Für die von Organen und Bediensteten der APAB sowie von Mitgliedern der Qualitätsprüfungskommission in Erfüllung der in § 4 genannten Aufgaben zugefügten Schäden haftet der Bund nach den Bestimmungen des Amtshaftungsgesetzes (AHG), BGBl. Nr. 20/1949. Schäden im Sinne dieser Bestimmung sind solche, die Rechtsträgern unmittelbar zugefügt wurden, die der Aufsicht nach diesem Bundesgesetz unterliegen. Die APAB sowie deren Bedienstete und Organe haften dem Geschädigten nicht.
+(2) Die APAB hat bei ihrer Tätigkeit nach pflichtgemäßem Ermessen alle nach den Umständen des Einzelfalls erforderlichen, zweckmäßigen und angemessenen Aufsichtsmaßnahmen zu ergreifen.
+(3) Hat der Bund einem Geschädigten den Schaden gemäß Abs. 1 ersetzt, so kann er von den Organen oder Bediensteten der APAB sowie von Mitgliedern der Qualitätsprüfungskommission Rückersatz nach den Bestimmungen des AHG begehren.
+(4) Die APAB und die Qualitätsprüfungskommission haben den Bund in Amtshaftungs- und Rückersatzverfahren nach Abs. 1 und 2 zu unterstützen, soweit dies für die Durchführung dieser Verfahren erforderlich ist. Dabei darf der Eingriff in das Grundrecht auf Datenschutz der jeweiligen betroffenen natürlichen oder juristischen Person nur in der gelindesten zum Ziel führenden Art vorgenommen werden. Sie hat insbesondere alle Informationen und Unterlagen, die das Amtshaftungs- oder Rückersatzverfahren betreffen, zur Verfügung zu stellen sowie dafür zu sorgen, dass der Bund das Wissen und die Kenntnisse der Organe und Bediensteten der APAB über die verfahrensgegenständlichen Aufsichtsmaßnahmen in Anspruch nehmen kann.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40186096","since":"2016-08-12"} -->
+
+**Verschwiegenheitspflicht und Schutz personenbezogener Daten**
+§ 17. (1) Die Vorschriften über die Verschwiegenheitspflicht gemäß § 46 Abs. 1 bis 4 des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333/1979, gelten für
+- 1. die Organe der APAB,
+- 2. die Mitarbeiter der APAB,
+- 3. die Mitglieder und Ersatzmitglieder der Qualitätsprüfungskommission,
+- 4. die Qualitätssicherungsprüfer und ihre qualifizierten Assistenten und
+- 5. die beigezogenen Sachverständigen.
+(2) Die Verschwiegenheitspflicht gemäß Abs. 1 besteht nicht gegenüber anderen Personen, die im Rahmen derselben Qualitätssicherungsprüfung tätig werden.
+(3) Die Organe und Mitarbeiter der APAB sind verpflichtet, über persönliche Verhältnisse, Einrichtungen und Geschäfts- und Betriebsverhältnisse, die ihnen in Wahrnehmung ihrer Aufgaben zur Kenntnis gelangen, Verschwiegenheit zu bewahren. Jede Verwertung von Geschäfts- und Betriebsgeheimnissen ist ihnen untersagt.
+(4) Die Entbindung von der Verschwiegenheitspflicht gemäß Abs. 1 obliegt dem Vorstand der APAB.
+(5) Die APAB hat Unterlagen und Aufzeichnungen, insbesondere die von ihr erlassene Bescheide, so lange aufzubewahren, als dies für die Erfüllung ihrer Aufgaben erforderlich ist.
+(6) Die APAB hat gemäß § 14 Datenschutzgesetz 2000 – DSG 2000, BGBl I. Nr. 165/1999, Datensicherheitsmaßnahmen, insbesondere hinsichtlich der Zutritts- und Zugriffsberechtigungen, der Protokollierung sowie der Dokumentation der getroffenen Maßnahmen, zu ergreifen.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40186097","since":"2016-08-12"} -->
+
+**Budget**
+§ 18. (1) Die gesamte Gebarung der APAB und alle Ausgaben haben nach den Grundsätzen der Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit zu erfolgen.
+(2) Der Vorstand der APAB hat jährlich ein Budget zu erstellen. Das Budget hat eine für die Wahrnehmung der Aufgaben der APAB angemessene personelle und finanzielle Ressourcenausstattung sicherzustellen. Das Budget umfasst eine Plan-Gewinn-/Verlustrechnung, eine Planbilanz, eine Planfinanzrechnung sowie Investitionsplanungen und Personalplanungen für das Geschäftsjahr. Das Budget für das nächste Geschäftsfahr ist dem Aufsichtsrat bis zum 31. August des laufenden Geschäftsjahres zur Genehmigung vorzulegen. Der Aufsichtsrat hat über das Budget bis zum 31. Oktober dieses Geschäftsjahres zu befinden.
+(3) Im Planbudget sind sämtliche im folgenden Geschäftsjahr zu erwartenden Erträge und Aufwendungen der APAB unsaldiert aufzunehmen. Die Budgetbeträge sind zu errechnen, wenn dies nicht möglich ist, zu schätzen.
+(4) Durch den Stellenplan des jährlichen Planbudgets ist die Anzahl der Bediensteten der APAB festzulegen. Hierbei dürfen Planstellen nur in der Art und Anzahl vorgesehen werden, die zur Bewältigung der Aufgaben der APAB erforderlich sind. Die erforderliche Anzahl an Inspektoren ist anhand der Anzahl der Unternehmen von öffentlichem Interesse, der Anzahl der einer Inspektion gemäß § 43 unterliegenden Abschlussprüfer und Prüfungsgesellschaften und der darauf basierend geschätzten Anzahl der erforderlichen Leistungsstunden für Inspektionen festzulegen. Die Anzahl der Inspektoren hat in einem angemessenen Verhältnis zu dem für die Durchführung der Inspektionen erforderlichen Zeitaufwand zu stehen.
+(5) Der Vorstand hat dem Aufsichtsrat zumindest halbjährlich über die Einhaltung des Planbudgets einschließlich des Investitions- und Stellenplanes zu berichten. Ergeben sich voraussichtlich Überschreitungen der Planwerte im Ausmaß von mehr als 5 vH, so dürfen die entsprechenden Maßnahmen nur nach Genehmigung des Aufsichtsrates getroffen werden.
+(6) Durch eine im Planbudget, Investitions- oder Stellenplan angeführte bindende Grundlage werden Ansprüche oder Verbindlichkeiten weder begründet noch aufgehoben.
+(7) Der Vorstand hat den Mitgliedern des Aufsichtsrates aussagekräftige Informationen über die wesentlichen Positionen des Planbudgets und des Investitions- und Stellenplans ehestmöglich, in der Regel zwei Wochen vor der betreffenden Sitzung des Aufsichtsrates, zu übermitteln. Der Vorstand hat hierbei erforderlichenfalls jene Informationen zu bezeichnen, über die die Amtsverschwiegenheit zu wahren ist.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40186098","since":"2016-08-12"} -->
+
+**Jahresabschluss**
+§ 19. (1) Das Geschäftsjahr der APAB ist das Kalenderjahr. Die APAB hat für das vergangene Geschäftsjahr den Jahresabschluss in Form der Bilanz und der Gewinn- und Verlustrechnung aufzustellen. Im Übrigen sind die Bestimmungen des dritten Buches des UGB auf den Jahresabschluss anzuwenden, sofern in diesem Bundesgesetz nichts anderes bestimmt ist.
+(2) Der Jahresabschluss ist von einem Abschlussprüfer oder einer Prüfungsgesellschaft zu prüfen.
+(3) Der geprüfte Jahresabschluss ist vom Vorstand dem Aufsichtsrat innerhalb von fünf Monaten nach Ablauf des vorangegangenen Geschäftsjahres zur Genehmigung vorzulegen. Die Beschlussfassung des Aufsichtsrates über die Genehmigung des Jahresabschlusses hat so rechtzeitig zu erfolgen, dass der Vorstand den Jahresabschluss dem Bundesminister für Finanzen innerhalb von sechs Monaten nach Ablauf des vorangegangenen Geschäftsjahres übermitteln kann.
+(4) Der Aufsichtsrat hat nach Ablauf jedes Geschäftsjahrs über die Entlastung des Vorstandes zu befinden.
+(5) Der Vorstand hat den geprüften und vom Aufsichtsrat genehmigten Jahresabschluss auf der Website der APAB zu veröffentlichen und in den Jahresbericht der APAB aufzunehmen. Der Jahresabschluss ist jeweils bis zur Veröffentlichung des nächstfolgenden Jahresabschlusses zur Einsicht im Internet bereit zu halten.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40186099","since":"2016-08-12"} -->
+
+**Kosten der Aufsicht**
+§ 20. (1) Die APAB hat für jeden der folgenden Aufsichtsbereiche eine eigene Kostenstelle zu bilden. Sie hat bei der internen Organisation für die weitest mögliche direkte Zuordnung der Aufsichtskosten (Personal- und Sachaufwand, Abschreibungen und sonstige Aufwendungen) zu diesen Kostenstellen Vorsorge zu treffen. Jene Kosten, die einer bestimmten Kostenstelle nicht direkt zugeordnet werden können, sind der Kostenstelle „Sonstige Kosten der Aufsicht“ zuzuordnen. Diese Kostenstellen sind:
+- 1. Kostenstelle: Kosten für Inspektionen;
+- 2. Kostenstelle: Kosten für Qualitätssicherungsprüfungen;
+- 3. Kostenstelle: Kosten der Aufsicht gemäß § 1 Abs. 4;
+- 4. Kostenstelle: Kosten für Untersuchungen und Sanktionen/Maßnahmen;
+- 5. Kostenstelle: Kosten für europäische und internationale Zusammenarbeit;
+- 6. Kostenstelle: Sonstige Kosten der Aufsicht.
+(2) Mit dem Jahresabschluss ist auch eine kostenstellenbezogene Aufstellung zu erstellen und dem Aufsichtsrat vorzulegen.
+(3) Für das Planbudget ist eine kostenstellenbezogene Kostenschätzung zu erstellen.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40186100","since":"2016-08-12"} -->
+
+**Finanzierung und Verwaltungsbeiträge**
+§ 21. (1) Die Finanzierung der APAB setzt sich aus folgenden Beiträgen zusammen:
+- 1. einem Finanzierungsbeitrag für Inspektionen,
+- 2. einem Finanzierungsbeitrag für Qualitätssicherungsprüfungen,
+- 3. einem Finanzierungsbeitrag für Aufgaben im allgemeinen öffentlichen Interesse und
+- 4. einem Umlagefinanzierungsbeitrag für allfällige weitere Kosten der APAB.
+(2) Für die Finanzierung der Kosten im Zusammenhang mit Inspektionen ist von der APAB ein Finanzierungsbeitrag von Abschlussprüfern und Prüfungsgesellschaften einzuheben, der sich bemisst nach:
+- 1. der Anzahl der im vorangegangenen Kalenderjahr übernommenen Einzel- und Konzernabschlussprüfungsaufträge bei Unternehmen von öffentlichem Interesse und
+- 2. der Honorarsumme, die im vorangegangenen Kalenderjahr für Einzel- und Konzernabschlussprüfungsaufträge bei Unternehmen von öffentlichem Interesse in Rechnung gestellt wurde.
+(3) Für die Finanzierung der administrativen Kosten im Zusammenhang mit Qualitätssicherungsprüfungen gemäß Abs. 1 Z 2 leisten die Kammer der Wirtschaftstreuhänder, die Vereinigung Österreichischer Revisionsverbände und der Sparkassen-Prüfungsverband einen Beitrag von mindestens 500 000 Euro. Dieser Beitrag ist in zwei gleichen Teilbeträgen jeweils zum ersten Werktag im Jänner und Juli jedes Kalenderjahres an die APAB zu überweisen. Erhöhungen dieses Beitrags können vom Bundesminister für Finanzen nach Anhörung der genannten Institutionen durch Verordnung festgelegt werden. Jedenfalls ist der Beitrag entsprechend der Erhöhung des verlautbarten Verbraucherpreisindex 2010 der Bundesanstalt „Statistik Österreich“ jährlich anzupassen. Die Aufteilung des Finanzierungsbeitrags der Kammer der Wirtschaftstreuhänder, der Vereinigung Österreichischer Revisionsverbände und des Sparkassen-Prüfungsverbands ist von diesen selbst festzulegen.
+(4) Der Bund leistet der APAB für die von ihr im allgemeinen öffentlichen Interesse zu erfüllenden Aufgaben pro Geschäftsjahr einen Beitrag von 500 000 Euro. Der Beitrag ist in gleich hohen Teilbeträgen jeweils bis zum 15. des ersten Monats des jeweiligen Kalenderquartals an die APAB zu überweisen.
+(5) Zur Finanzierung weiterer Kosten hat die APAB, im Wege einer Umlage von den ihrer Aufsicht unterworfenen Abschlussprüfern und Prüfungsgesellschaften einen Finanzierungsbeitrag einzuheben. Der Beitrag ist in zwei gleichen Teilbeträgen jeweils zum 1. Jänner und 1. Juli jedes Kalenderjahres mit Bescheid vorzuschreiben. Die Gesamthöhe dieses Finanzierungsbeitrages bemisst sich nach dem vom Aufsichtsrat genehmigten Budget abzüglich der Finanzierungsbeiträge gemäß Abs. 1 Z 1 bis 3. Überschüsse oder Fehlbeträge gemäß Abs. 1 Z 1 bis 3 aus Vorjahren sind im Budget zu berücksichtigen.
+(6) Der Anteil eines Abschlussprüfers oder einer Prüfungsgesellschaft an der Gesamthöhe des Finanzierungsbeitrags gemäß Abs. 5 bemisst sich nach dem Verhältnis zwischen dem Gesamthonorar für alle Abschlussprüfungen die im vorangegangen Kalenderjahr in Rechnung gestellt wurden, und dem Gesamthonorar, das vom jeweiligen Abschlussprüfer oder der jeweiligen Prüfungsgesellschaft im vorangegangenen Kalenderjahr in Rechnung gestellt wurden. Der Finanzierungsbeitrag ist von der APAB mit Bescheid vorzuschreiben.
+(7) Eine Verringerung der Teilbeträge gemäß Abs. 6 kann vorgenommen werden, wenn geringere Aufwendungen als im Budget zu erwarten sind. Eine Erhöhung der Teilbeträge kann nur nach Genehmigung eines neuen Budgets durch den Aufsichtsrat erfolgen.
+(8) Die APAB hat durch Verordnung mit Zustimmung des Bundesministers für Finanzen nähere Vorgaben für die Berechnung der Beiträge gemäß Abs. 2 festzulegen. Die Beiträge sind den Abschlussprüfern und Prüfungsgesellschaften mit Bescheid von der APAB vorzuschreiben. Einem dagegen eingebrachten Rechtsmittel kommt keine aufschiebende Wirkung zu.
+(9) Zusätzlich zu dem Beitrag, den der Bund gemäß Abs. 4 für die APAB leistet, kann der Bund nach Maßgabe der im jährlichen Bundesfinanzgesetz für diesen Zweck vorgesehenen Mittel einen weiteren Kostenbeitrag leisten, wenn dies trotz wirtschaftlicher, sparsamer und zweckmäßiger Gebarung der APAB zur Abdeckung notwendiger Aufsichtskosten erforderlich ist.
+(10) Die Kosten einer Untersuchung gemäß § 61 sind von dem der Untersuchung unterzogenen Abschlussprüfer oder der der Untersuchung unterzogenen Prüfungsgesellschaft auf der Basis von Stundensätzen zu tragen. Die APAB hat durch Verordnung mit Zustimmung des Bundesministers für Finanzen den Kostenersatz festzulegen. Diese hat insbesondere zu regeln:
+- 1. die Höhe der Stundensätze für Mitarbeiter der APAB und für Sachverständige,
+- 2. die Nebenkosten und
+- 3. die Zahlungsmodalitäten.
+(11) Für Zwecke der Abs. 2 und 5 haben die Abschlussprüfer und Prüfungsgesellschaften bis zum 31. Jänner jeden Kalenderjahres die Anzahl der übernommenen Abschlussprüfungsaufträge bei Unternehmen von öffentlichem Interesse im vorangegangen Kalenderjahr und die Honorarsumme für die abgerechneten Abschlussprüfungsaufträge im vorangegangen Kalenderjahr aufgegliedert nach der Honorarsumme für Abschlussprüfungen bei Unternehmen von öffentlichem Interesse und Abschlussprüfungen für andere Abschlussprüfungsaufträge zu melden.
+(12) Die APAB hat mit Zustimmung des Bundesministers für Finanzen durch Verordnung Verwaltungskostenbeiträge festzulegen für:
+- 1. die Anerkennung als Qualitätssicherungsprüfer gemäß § 26,
+- 2. die Versagung der Anerkennung als Qualitätssicherungsprüfer gemäß § 26 Abs. 6,
+- 3. das Erteilen einer Bescheinigung gemäß den §§ 35 bis 37,
+- 4. das Versagen einer Bescheinigung gemäß § 39,
+- 5. den Widerruf einer Bescheinigung gemäß § 40,
+- 6. den Entzug einer Bescheinigung,
+- 7. Eintragungen und Änderungen im öffentlichen Register gemäß den §§ 52 bis 54 für inländische Abschlussprüfer und Prüfungsgesellschaften,
+- 8. Eintragungen und Änderungen im öffentlichen Register gemäß den §§ 52 bis 54 für Abschlussprüfer und Prüfungsgesellschaften aus anderen Mitgliedstaaten der EU oder anderen EWR-Vertragsstaaten,
+- 9. Eintragungen und Änderungen im öffentlichen Register gemäß den §§ 52 bis 54 für Abschlussprüfer und Prüfungsgesellschaften aus Drittstaaten,
+- 10. die Beantragung auf Zulassung als Abschlussprüfer für Abschlussprüfer aus anderen Mitgliedstaaten der EU oder anderen EWR-Vertragsstaaten,
+- 11. die Beantragung auf Anerkennung als Prüfungsgesellschaft für Prüfungsgesellschaften aus anderen Mitgliedstaaten der EU oder anderen EWR-Vertragsstaaten,
+- 12. die Beantragung auf Zulassung als Abschlussprüfer für Abschlussprüfer aus Drittstaaten und
+- 13. die Beantragung auf Registrierung als Prüfungsgesellschaft von Prüfungsgesellschaften aus Drittstaaten.
+(13) Die aufgrund von Abs. 12 zu entrichtenden Verwaltungskostenbeiträge fließen der APAB zu.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40186101","since":"2016-08-12"} -->
+
+**Rücklage für unvorhergesehene Belastungen**
+§ 22. (1) Die APAB hat im Budget für die Bedeckung unvorhergesehener Belastungen eine Rücklage zu bilden, die nur für unvorhergesehene Belastungen verwendet werden darf.
+(2) Die Dotierung der Rücklage darf je Geschäftsjahr im Ausmaß von höchstens 1 vH der Gesamtkosten der APAB auf Basis des zuletzt festgestellten Jahresabschlusses so lange und insoweit erfolgen, als die Rücklage insgesamt ein Ausmaß von 5 vH der jeweils im letzten Jahresabschluss festgestellten Gesamtkosten nicht erreicht hat.
+(3) Die Rücklage ist im Jahresabschluss auszuweisen.
+
+## § 79
+<!-- {"label":"§ 79","id":"NOR40186158","since":"2016-08-12"} -->
+
+**4. Teil**
+**Schluss- und Übergangsbestimmungen**
+**Mitteilungen an die Europäische Kommission**
+§ 79. (1) Die APAB hat folgende Mitteilungen an die Europäische Kommission zu übermitteln:
+- 1. unverzüglich die in den §§ 62 bis 65 genannten Vorschriften,
+- 2. jede nachfolgende Änderung der in Z 1 genannten Vorschriften,
+- 3. den ersten Marktüberwachungsbericht gemäß Art. 27 Abs. 2 der Verordnung (EU) Nr. 537/2014,
+- 4. die in § 78 Abs. 2 und 5 genannten Vereinbarungen zur Zusammenarbeit,
+- 5. die Nichtanwendung der Bestimmungen der Verordnung (EU) Nr. 537/2014 betreffend die Aufsicht und Qualitätssicherung, soweit Unternehmen im Sinne des Art. 2 Abs. 3 der Verordnung (EU) Nr. 537/2014 nicht an einem geregelten Markt im Sinne des § 1 Abs. 2 BörseG zugelassen sind.
+(2) Der Bundesminister für Finanzen hat folgende Mitteilungen an die Europäische Kommission zu übermitteln:
+- 1. die Benennung der APAB als zuständige Behörde im Sinne des Art. 32 Abs. 4a der Richtlinie 2006/43/EG und des Art. 20 Abs. 1 lit. c der Verordnung (EU) Nr. 537/2014,
+- 2. die Nichtanwendung der Bestimmungen der Verordnung (EU) Nr. 537/2014 auf Unternehmen im Sinne des Art. 2 Abs. 3 der Verordnung (EU) Nr. 537/2014, außer diese Unternehmen haben Wertpapiere begeben, welche an einem geregelten Markt eines Mitgliedstaats der Europäischen Union oder eines anderen EWR- Vertragsstaats im Sinn des Art. 4 Abs. 1 Nr. 21 der Richtlinie 2014/65/EU gehandelt werden.
+(3) Die Mitteilung gemäß Abs. 2 Z 2 ist vom Bundesminister für Finanzen auch an den Ausschuss der Aufsichtsstellen zu übermitteln.
+
+## § 80
+<!-- {"label":"§ 80","id":"NOR40186159","since":"2016-08-12"} -->
+
+**Wechselseitige Hilfeleistungspflichten**
+§ 80. (1) Alle Behörden und alle auf Grund gesetzlicher Bestimmungen zur Vertretung wirtschaftlicher Interessen berufenen oder auf Grund freier Vereinbarung hierzu errichteten Körperschaften sind verpflichtet, der APAB auf Verlangen die zur Erfüllung ihrer Aufgaben erforderlichen Auskünfte zu erteilen, insoweit dies gemäß den Bestimmungen des DSG 2000 zulässig ist.
+(2) Die Gerichte, die Staatsanwaltschaften und die Finanzstrafbehörden sind verpflichtet, die APAB von der Einleitung einer Untersuchung wegen des Verdachtes einer mit Vorsatz begangenen strafbaren Handlung, die mit mehr als einjähriger Freiheitsstrafe bedroht ist, einer mit Bereicherungsvorsatz begangenen sonstigen gerichtlich strafbaren Handlung, eines gerichtlich strafbaren Finanzvergehens, eines sonstigen vorsätzlichen Finanzvergehens mit Ausnahme einer Finanzordnungswidrigkeit sowie von der Verhängung der Untersuchungshaft oder der vorläufigen Verwahrung gegen einen Berufsberechtigten ohne Verzug zu verständigen und ihnen das Ergebnis des durchgeführten Strafverfahrens unter Anschluss einer Ausfertigung der Strafentscheidung oder der Untersuchung mitzuteilen und der APAB auf Verlangen Akteneinsicht zu gewähren. Bis zur Mitteilung der Anklageschrift können jedoch die Gerichte, die Staatsanwaltschaften und die Finanzstrafbehörden sowie bis zum Abschluss des Untersuchungsverfahrens die Finanzstrafbehörden einzelne Aktenstücke von der Einsichtnahme ausnehmen, wenn besondere Umstände die Befürchtung rechtfertigen, dass durch eine sofortige Kenntnisnahme von diesen Aktenstücken der Zweck der Untersuchung gefährdet wäre.
+(3) Der Vorsitzende des Disziplinarrates der Kammer der Wirtschaftstreuhänder und das Bundesverwaltungsgericht haben der APAB auf Verlangen jederzeit Auskunft über den Stand eines Disziplinarverfahrens oder dessen Ausgang zu erteilen.
+(4) Die APAB arbeitet mit der Kammer der Wirtschaftstreuhänder und der Vereinigung Österreichischer Revisionsverbände im Hinblick auf eine Angleichung der Anforderungen der Ausbildung zum Wirtschaftsprüfer oder zum Genossenschaftsrevisor zusammen. Bei der Aufnahme dieser Zusammenarbeit ist den Entwicklungen im Prüfungswesen und im Berufsstand der Prüfer und insbesondere der Angleichung Rechnung zu tragen, die bereits in dem Berufsstand erreicht wurde. Die APAB arbeitet diesbezüglich mit dem Ausschuss der Aufsichtsstellen zusammen.
+(5) Die Finanzmarktaufsicht und die Prüfstelle für Rechnungslegung haben bei begründetem Verdacht des Vorliegens von wesentlichen Mängeln bei den Qualitätssicherungsmaßnahmen eines Abschlussprüfers oder einer Prüfungsgesellschaft dies der APAB mitzuteilen. Diese hat der Finanzmarktaufsicht und der Prüfstelle für Rechnungslegung binnen vier Wochen mitzuteilen, ob und wann eine Untersuchung nach § 61 durchgeführt wird.
+(6) Die Finanzprokuratur kann die APAB auf deren Ersuchen entgeltlich vertreten.
+
+## § 81
+<!-- {"label":"§ 81","id":"NOR40186160","since":"2016-08-12"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 81. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+
+## § 82
+<!-- {"label":"§ 82","id":"NOR40186161","since":"2016-08-12"} -->
+
+**Verhältnis zu anderen Bundesgesetzen**
+§ 82. Soweit in diesem Bundesgesetz auf Bestimmungen in anderen Bundesgesetzen verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 83
+<!-- {"label":"§ 83","id":"NOR40186162","since":"2016-08-12"} -->
+
+**Gebühren- und Abgabenbefreiung**
+§ 83. Die APAB ist von sämtlichen Steuern (mit Ausnahme der Umsatzsteuer), Gebühren und sonstigen Abgaben befreit.
+
+## § 84
+<!-- {"label":"§ 84","id":"NOR40186163","since":"2016-08-12"} -->
+
+**Übergangsbestimmungen**
+§ 84. (1) Die APAB gilt mit der Wirksamkeit der Bestellung des ersten Vorstandes und Aufsichtsrates als errichtet. Die behördliche Zuständigkeit der APAB beginnt mit 1. Oktober 2016. Die Qualitätskontrollbehörde und der Arbeitsausschuss für externe Qualitätsprüfungen haben der APAB spätestens zu diesem Zeitpunkt alle Akten und Datenbestände zu übergeben. Das gesamte Vermögen des Arbeitsausschusses für externe Qualitätsprüfungen geht mit Beginn der behördlichen Zuständigkeit der APAB auf die APAB über.
+(2) Der Bundesminister für Finanzen hat ehestmöglich nach der Kundmachung dieses Bundesgesetzes die für die Bestellung des ersten Vorstandes der APAB erforderlichen Veranlassungen zu treffen.
+(3) Der erste Vorstand hat innerhalb des ersten Geschäftsjahres eine Geschäftsordnung zu erlassen und dem Aufsichtsrat zur Genehmigung vorzulegen. Bei Säumigkeit des Vorstandes hat der Aufsichtsrat ehestmöglich die Geschäftsordnung zu erlassen.
+(4) Der Bundesminister für Finanzen, der Bundeskanzler und der Bundesminister für Wissenschaft, Forschung und Wirtschaft haben bis spätestens vier Wochen nach der Kundmachung dieses Bundesgesetzes die Mitglieder des ersten Aufsichtsrates zu bestellen.
+(5) Der erste Aufsichtsrat hat sich unverzüglich eine Geschäftsordnung zu geben, für den Abschluss der Dienstverträge mit den ersten Vorstandsmitgliedern zu sorgen und die Mitglieder der Qualitätsprüfungskommission gemäß § 12 Abs. 3 zu bestellen.
+(6) Das Budget gemäß § 18 für das Geschäftsjahr 2017 ist vom Vorstand unverzüglich, spätestens jedoch bis zum 30. November 2016, zu erstellen und dem Aufsichtsrat zur Genehmigung vorzulegen. Der Aufsichtsrat hat das Budget möglichst bis zum 15. Dezember 2016 zu beschließen.
+(7) Die Kammer der Wirtschaftstreuhänder, die Vereinigung Österreichischer Revisionsverbände und der Sparkassen-Prüfungsverband haben für 2016 einen Beitrag von 250 000 Euro binnen vierzehn Tagen nach Aufforderung durch den Vorstand der APAB auf das vom Vorstand der APAB zu nennende Bankkonto der APAB zu leisten.
+(8) Die Vorauszahlungen für Inspektionen sind von Abschlussprüfern und Prüfungsgesellschaften zu leisten, die im Kalenderjahr 2015 Abschlussprüfungen bei Unternehmen von öffentlichem Interesse durchgeführt haben. Für Zwecke der Ermittlung des Vorauszahlungsbetrages haben die Abschlussprüfer und Prüfungsgesellschaften bis zum 15. Oktober 2016 die Anzahl ihrer Abschlussprüfungsaufträge bei Unternehmen von öffentlichem Interesse im Kalenderjahr 2015 und die Honorarsumme für abgerechnete Abschlussprüfungsaufträge im Kalenderjahr 2015 für Abschlussprüfungen bei Unternehmen von öffentlichem Interesse an die APAB zu melden. Der Vorauszahlungsbetrag ist unter Zugrundelegung der Berechnung gemäß § 21 Abs. 2 und Abs. 4 zu ermitteln. Die ermittelten Einzelbeträge sind um 50 vH zu kürzen und den Abschlussprüfern und Prüfungsgesellschaften mit Bescheid zur Zahlung vorzuschreiben. Einem dagegen eingebrachten Rechtsmittel kommt keine aufschiebende Wirkung zu.
+(9) Das Bundesministerium für Wissenschaft, Forschung und Wirtschaft hat für das Geschäftsjahr 2016 eine Zahlung gemäß § 21 Abs. 4 von 300 000 Euro binnen vierzehn Tagen nach Aufforderung durch den Vorstand der APAB auf das vom Vorstand der APAB zu nennende Bankkonto der APAB zu leisten.
+(10) Der Bundesminister für Wissenschaft, Forschung und Wirtschaft und der Bundesminister für Finanzen sind berechtigt, der APAB bewegliches und unbewegliches Vermögen des Bundes als Sachausstattung der Aufsicht zur Verfügung zu stellen.
+(11) Die nach den Bestimmungen des Abschlussprüfungs-Qualitätssicherungsgesetzes (A-QSG), BGBl. Nr. 84/2005 anerkannten Qualitätsprüfer gelten mit dem Beginn der behördlichen Zuständigkeit der APAB als Qualitätssicherungsprüfer im Sinne dieses Bundesgesetzes. Diese haben, wenn sie nach Beginn der behördlichen Zuständigkeit der APAB Qualitätssicherungsprüfungsaufträge annehmen wollen, den Verwaltungskostenbeitrag gemäß § 26 Abs. 2 Z 5 zu entrichten.
+(12) Bis zum 30. September 2016 nach den Bestimmungen des A-QSG erteilte Bescheinigungen behalten jedenfalls ihre Gültigkeit bis zum Ablauf der in der Bescheinigung festgelegten Frist von sechs Jahren. Eine allfällige Fristverkürzung gemäß § 16 Abs. 2 Z 2 A-QSG ist zu berücksichtigen. Die in den bescheidmäßig ausgestellten Bescheinigungen enthaltene Befristung gemäß § 4 Abs. 1 A-QSG auf drei Jahre verliert ihre Wirkung. Für im Zeitpunkt der Verlautbarung dieses Bundesgesetzes im Bundesgesetzblatt aufrechte Bescheinigungen, deren Befristung auf sechs Jahre bis spätestens zum 31. März 2017 abläuft, wird die Ablauffrist für höchstens neun Monate verlängert, sofern der Antrag auf Ausstellung einer neuen Bescheinigung bis zum Datum der ursprünglich vorgesehenen Ablauffrist gestellt wird und vorher keine neue Bescheinigung durch die zuständige Behörde ausgestellt wird.
+(13) Die mit Beginn der behördlichen Zuständigkeit der APAB noch nicht abgeschlossenen Verfahren nach dem A-QSG sind von der APAB weiterzuführen. Die Strafbarkeit von Verletzungen der Vorschriften des A-QSG, die vor dem 1. Oktober 2016 begangen wurden, ist nach dem zur Zeit der Tat geltenden Recht zu beurteilen.
+(14) Für die mit Beginn der behördlichen Zuständigkeit der APAB noch nicht abgeschlossenen Rechtsmittelverfahren vor dem Bundesverwaltungsgericht, in denen die Qualitätskontrollbehörde gemäß § 18c Abs. 2 A-QSG Amtsparteistellung innehatte, kommt der APAB diese Amtsparteistellung zu.
+(15) Die Qualitätskontrollbehörde ist mit Ablauf des 30. September 2016 aufgelöst.
+(16) Der Arbeitsausschuss für externe Qualitätsprüfungen ist mit Ablauf des 30. September 2016 aufgelöst.
+
+## § 85
+<!-- {"label":"§ 85","id":"NOR40186164","since":"2016-08-12"} -->
+
+**Inkrafttreten**
+§ 85. § 23 bis § 78 treten mit 1. Oktober 2016 in Kraft.
+
+## § 86
+<!-- {"label":"§ 86","id":"NOR40186165","since":"2016-08-12"} -->
+
+**Außerkrafttreten**
+§ 86. Das A-QSG und die Abschlussprüfungs-Qualitätssicherungsrichtlinie (A-QSRL), BGBl. II Nr. 251/2006, treten mit Ablauf des 30. September 2016 außer Kraft.
+
+## § 87
+<!-- {"label":"§ 87","id":"NOR40186166","since":"2016-08-12"} -->
+
+**Vollziehung**
+§ 87. Mit der Vollziehung des § 6 Abs. 2 ist die Bundesregierung betraut. Mit der Vollziehung des § 9 Abs. 3 und 5 und des § 84 Abs. 4 sind der Bundeskanzler, der Bundesminister für Finanzen und der Bundesminister für Wissenschaft, Forschung und Wirtschaft betraut. Mit der Vollziehung der übrigen Bestimmungen dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
