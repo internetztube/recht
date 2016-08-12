@@ -67,9 +67,9 @@ sofern das Haushalts-Nettoeinkommen gemäß § 2 Abs. 2 und § 2 Abs. 3 dieser P
 § 5. Die Zuerkennung einer Zuschussleistung ist mit höchstens fünf Jahren zu befristen. Bei Festsetzen der Befristung ist insbesondere Bedacht auf die Art, die Dauer und den Überprüfungszeitraum der in § 3 genannten Anspruchsberechtigung zu nehmen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40125550","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 6","id":"NOR40184988","since":"2016-08-12","amended_by":"BGBl. I Nr. 81/2016"} -->
 
-**Höhe der Zuschussleistung**
+**Höhe der Zuschussleistung sowie Höhe des als Wohnaufwand anzurechnenden Pauschalbetrages**
 § 6. (1) Die Höhe der dem einzelnen Anspruchsberechtigten monatlich zustehenden Zuschussleistung ist vom Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung festzulegen. Dabei sind jedenfalls der voraussichtliche Kreis der Anspruchsberechtigten und die Entwicklung der Fernsprechentgelte, aber auch die vom Bund bisher erbrachten Leistungen, zu berücksichtigen.
 (2) In der Verordnung ist für die Tätigkeit der GIS Gebühren Info Service GmbH nach diesem Bundesgesetz eine angemessene Vergütung festzusetzen.
 
@@ -146,10 +146,11 @@ sofern das Haushalts-Nettoeinkommen gemäß § 2 Abs. 2 und § 2 Abs. 3 dieser P
 (2) Mit der Vollziehung des § 6 ist der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40151325","since":"2013-06-19","amended_by":"BGBl. I Nr. 96/2013"} -->
+<!-- {"label":"§ 16","id":"NOR40184989","since":"2016-08-12","amended_by":"BGBl. I Nr. 81/2016"} -->
 
 **Inkrafttreten, Außerkrafttreten von Rechtsvorschriften**
 § 16. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2001 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
 (3) Die Bestimmung des § 10 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 tritt mit 1. Jänner 2002 in Kraft.
 (4) § 9 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2013 tritt am 1. Jänner 2014 in Kraft.
+(5) § 2 Abs. 2, § 2 Abs. 3 und § 6 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2016 treten am 1. September 2016 in Kraft. Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit 1. September 2016 in Kraft gesetzt werden.
