@@ -78,11 +78,11 @@ language_status: "official"
 - 3. der wechselseitige Entfall nationaler Gebühren und Abgaben für die Erteilung von Konzessionen und mit diesen in Zusammenhang stehenden Bewilligungen.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40147483","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 4a","id":"NOR40184991","since":"2016-08-12","amended_by":"BGBl. I Nr. 79/2016"} -->
 
 **Verkehrsunternehmensregister**
 § 4a. (1) Der Bundesminister bzw. die Bundesministerin für Verkehr, Innovation und Technologie hat bei der Bundesrechenzentrum GmbH ein automationsunterstütztes zentrales Verkehrsunternehmensregister im Sinne des Artikels 16 Verordnung (EG) Nr. 1071/2009 zu führen. Im Register werden die im Inland zum Beruf des Personenkraftverkehrsunternehmers zugelassenen Unternehmen erfasst. Das Register wird zur Speicherung von Daten geführt, die erforderlich sind, um feststellen zu können, welche Personenkraftverkehrsunternehmen über eine Konzession verfügen, welche Verkehrsleiter oder rechtlichen Vertreter für diese Unternehmen bestellt wurden, über welche Art der Konzession diese Unternehmen verfügen, gegebenenfalls die laufende Nummer der Gemeinschaftslizenz und der beglaubigten Kopien. Weiters sind in dem Register auch die Anzahl, Kategorie und Art der schwerwiegenden Verstöße gemäß § 9 Abs. 2 und die Namen der Personen, die für ungeeignet erklärt wurden, die Verkehrstätigkeiten eines Unternehmens zu leiten, zu erfassen.
-(2) Die zuständige Aufsichtsbehörde (§ 3 Abs. 1 und 2) sowie die zuständigen Verwaltungsstrafbehörden (§ 47 Abs. 1 bis 4) haben die erforderlichen Daten online über eine gesicherte Datenverbindung an die Bundesrechenzentrum GmbH zu übermitteln.
+(2) Die zuständige Aufsichtsbehörde (§ 3 Abs. 1 und 2) sowie die zuständigen Verwaltungsstrafbehörden (§ 47 Abs. 1 bis 5) haben die erforderlichen Daten online über eine gesicherte Datenverbindung an die Bundesrechenzentrum GmbH zu übermitteln.
 (3) Folgende Daten sind gemäß Artikel 16 Abs. 2 Verordnung (EG) Nr. 1071/2009 in das Verkehrsunternehmensregister einzutragen:
 - 1. Name und Rechtsform des Unternehmens;
 - 2. Anschrift der Niederlassung;
@@ -691,7 +691,7 @@ bereits abgelaufen ist vor einer Wiederaufnahme der Tätigkeit eine Weiterbildun
 (2) Durch Verordnung kann der Landeshauptmann bzw. die Landeshauptfrau festlegen, dass sich andere Straßen als Bundesautobahnen und Bundesschnellstraßen (BStG 1971, BGBl. Nr. 286) aus Gründen der Verkehrssicherheit und wegen ihres Bauzustandes für die Befahrung durch eine Kraftfahrlinie eigenen (§ 7 Abs. 1 Z 4 lit. a).
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40170319","since":"2015-05-28","amended_by":"BGBl. I Nr. 61/2015"} -->
+<!-- {"label":"§ 47","id":"NOR40184992","since":"2016-08-12","amended_by":"BGBl. I Nr. 79/2016"} -->
 
 **Strafbestimmungen**
 § 47. (1) Wer als Berechtigungsinhaber gegen die Bestimmungen des § 20 Abs. 1 und als Verkehrsleiter gegen die Bestimmungen des § 20 Abs. 1a verstößt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 726 Euro bis zu 7 267 Euro zu bestrafen.
@@ -700,7 +700,7 @@ bereits abgelaufen ist vor einer Wiederaufnahme der Tätigkeit eine Weiterbildun
 (4) Wer gegen die Bestimmungen der auf Grund des § 46 Abs. 1 Z 1 lit. c ergangenen Verordnungen verstößt und hierdurch die öffentliche Sicherheit gefährdet, begeht hinsichtlich der Tat dann, wenn sie nicht gerichtlich strafbar ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit einer Geldstrafe von 726 Euro bis zu 7 267 Euro zu bestrafen.
 (5) Wer eine Kraftfahrlinie ohne die gemäß § 1 Abs. 3 erforderliche Berechtigung betreibt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit einer Geldstrafe von 2 180 Euro bis zu 7 267 Euro zu bestrafen.
 (6) Strafbar nach Abs. 1 ist der Berechtigungsinhaber auch dann, wenn er in § 20 Abs. 1 genannte Pflichten im Ausland verletzt. Örtlich zuständig ist diesfalls jene Behörde, in deren Sprengel der Lenker im Zuge einer Straßenkontrolle betreten wurde, sonst jene Behörde, in deren Sprengel der Grenzübertritt in das Bundesgebiet erfolgte.
-(7) Als vorläufige Sicherheit gemäß § 37a VStG, BGBl. Nr. 52/1991, kann bei Verdacht einer Übertretung nach Abs. 1 und 4 ein Betrag bis zu 7 267 Euro festgesetzt werden, bei Verdacht einer Übertretung nach Abs. 2 ein Betrag bis zu 726 Euro. Bei Verdacht einer Übertretung des Unternehmers gilt dabei der Lenker als Vertreter des Unternehmens, falls nicht dieser selbst oder ein von ihm bestellter Vertreter bei der Amtshandlung anwesend ist.
+(7) Als vorläufige Sicherheit gemäß § 37a VStG, BGBl. Nr. 52/1991, kann bei Verdacht einer Übertretung nach Abs. 1 und 5 ein Betrag bis zu 7 267 Euro festgesetzt werden, bei Verdacht einer Übertretung nach Abs. 3 ein Betrag bis zu 726 Euro. Bei Verdacht einer Übertretung des Unternehmers gilt dabei der Lenker als Vertreter des Unternehmens, falls nicht dieser selbst oder ein von ihm bestellter Vertreter bei der Amtshandlung anwesend ist.
 (8) Der Unternehmer haftet für die über die von ihm beschäftigten Lenker und Verkehrsleiter verhängten Geldstrafen, sonstige in Geld bemessene Unrechtsfolgen und die Verfahrenskosten zur ungeteilten Hand.
 (9) Wer als selbstständiger Kraftfahrer die Aufzeichnungs- oder Aufbewahrungspflicht gemäß § 61 verletzt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis 1 000 Euro, im Wiederholungsfall von 145 Euro bis 1 500 Euro zu bestrafen.
 (10) Wer als selbstständiger Kraftfahrer
@@ -711,16 +711,16 @@ bereits abgelaufen ist vor einer Wiederaufnahme der Tätigkeit eine Weiterbildun
 begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis 1 815 Euro, im Wiederholungsfall von 145 Euro bis 1 815 Euro zu bestrafen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40074090","since":"2006-01-14","amended_by":"BGBl. I Nr. 12/2006"} -->
+<!-- {"label":"§ 48","id":"NOR40184993","since":"2016-08-12","amended_by":"BGBl. I Nr. 79/2016"} -->
 
 **Mitwirkung**
-§ 48. (1) An der Vollziehung der §§ 46 Abs. 1 Z 1 lit. c und 47 Abs. 3 und 4 dieses Bundesgesetzes, hiezu ergangener Verordnungen und unmittelbar anwendbarer Rechtsakte der Europäischen Union und des Landverkehrsabkommens zwischen der Europäischen Union und der Schweizerischen Eidgenossenschaft haben die Organe der Bundespolizei und die Zollorgane bei der Wahrnehmung der ihnen sonst obliegenden Aufgaben mitzuwirken durch
-- a) Maßnahmen zur Vorbeugung gegen drohende Verwaltungsübertretungen und
-- b) Maßnahmen, die für die Einleitung von Verwaltungsstrafverfahren erforderlich sind.
+§ 48. (1) An der Vollziehung der §§ 46 Abs. 1 Z 1 lit. c und 47 Abs. 4 und 5 dieses Bundesgesetzes, hiezu ergangener Verordnungen und unmittelbar anwendbarer Rechtsakte der Europäischen Union und des Landverkehrsabkommens zwischen der Europäischen Union und der Schweizerischen Eidgenossenschaft haben die Organe der Bundespolizei und die Zollorgane bei der Wahrnehmung der ihnen sonst obliegenden Aufgaben mitzuwirken durch
+  - a) Maßnahmen zur Vorbeugung gegen drohende Verwaltungsübertretungen und
+  - b) Maßnahmen, die für die Einleitung von Verwaltungsstrafverfahren erforderlich sind.
 (2) Die Organe der Bundespolizei haben den nach diesem Bundesgesetz zuständigen Organen der Aufsichtsbehörden über deren Ersuchen zur Sicherung der Ausübung des Aufsichtsrechtes gemäß § 45 Abs. 1 im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40170589","since":"2015-05-28","amended_by":"BGBl. I Nr. 61/2015"} -->
+<!-- {"label":"§ 49","id":"NOR40184994","since":"2016-08-12","amended_by":"BGBl. I Nr. 79/2016"} -->
 
 **Verweisungen**
 § 49. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes ausdrücklich angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
@@ -730,7 +730,7 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis
 (5) Soweit in diesem Bundesgesetz auf die Richtlinie 2003/59/EG verwiesen wird, ist die Richtlinie 2003/59/EG des Europäischen Parlaments und des Rates vom 15.07.2003 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und zur Änderung der Verordnung (EWG) Nr. 3820/85 des Rates und der Richtlinie 91/439/EWG des Rates sowie zur Aufhebung der Richtlinie 76/914/EWG des Rates, ABl. Nr. L 226 vom 10.09.2003, S. 4, geändert durch die Richtlinie 2004/66/EG vom 26.04.2004, ABl. Nr. L 168 vom 01.05.2004, S. 35, anzuwenden.
 (6) Soweit in diesem Bundesgesetz auf die Richtlinie 2002/15/EG verwiesen wird, ist die Richtlinie 2002/15/EG zur Regelung der Arbeitszeit von Personen, die Fahrtätigkeiten im Bereich des Straßentransports ausüben, ABl. Nr. L 80 vom 23.03.2002, S. 35 anzuwenden.
 (7) Soweit in diesem Bundesgesetz auf die Verordnung (EG) Nr. 1370/2007 verwiesen wird, ist die Verordnung (EG) Nr. 1370/2007 des Europäischen Parlaments und des Rates vom 23. Oktober 2007 über öffentliche Personenverkehrsdienste auf Schiene und Straße und zur Aufhebung der Verordnungen (EWG) Nr. 1191/69 und (EWG) Nr. 1107/70 des Rates ABl. Nr. L 315 vom 03.12.2007, S. 1, anzuwenden.
-(7) Soweit in diesem Bundesgesetz auf die Verordnung (EU) Nr. 181/2011 verwiesen wird, ist dies die Verordnung (EU) Nr. 181/2011 vom 16. Februar 2011 über die Fahrgastrechte im Kraftomnibusverkehr und zur Änderung der Verordnung (EU) Nr. 2006/2004, ABl. Nr. L 55 vom 28.02.2011 S. 1, in der jeweils geltenden Fassung.
+(8) Soweit in diesem Bundesgesetz auf die Verordnung (EU) Nr. 181/2011 verwiesen wird, ist dies die Verordnung (EU) Nr. 181/2011 vom 16. Februar 2011 über die Fahrgastrechte im Kraftomnibusverkehr und zur Änderung der Verordnung (EU) Nr. 2006/2004, ABl. Nr. L 55 vom 28.02.2011 S. 1, in der jeweils geltenden Fassung.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40151200","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
