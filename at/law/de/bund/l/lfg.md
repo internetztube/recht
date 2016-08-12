@@ -92,25 +92,29 @@ durchgeführt werden. Darüber hinaus kann der Bundesminister für Verkehr, Inno
 (4) Einflüge in das und Ausflüge aus dem Bundesgebiet sowie landungslose Überflüge mit ausländischen Militärluftfahrzeugen dürfen nur mit Genehmigung des Bundesministers für Landesverteidigung und Sport durchgeführt werden. Vor der Erteilung dieser Genehmigung ist der Bundesminister für europäische und internationale Angelegenheiten zu hören. Die Verfahren für diese Genehmigung sind vom Bundesminister für Landesverteidigung und Sport festzulegen und in luftfahrtüblicher Weise kundzumachen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40151562","since":"2013-10-01","amended_by":"BGBl. I Nr. 108/2013"} -->
+<!-- {"label":"§ 9","id":"NOR40184959","since":"2016-08-12","amended_by":"BGBl. I Nr. 80/2016"} -->
 
-| Außenlandungen und Außenabflüge |
+**Außenlandungen und Außenabflüge**
 § 9. (1) Zum Abflug und zur Landung von Luftfahrzeugen dürfen, soweit nicht in den Abs. 2 bis 4 und in § 10 etwas anderes bestimmt ist, nur Flugplätze (§ 58) benützt werden.
 (2) Abflüge und Landungen außerhalb eines Flugplatzes (Außenabflüge und Außenlandungen) dürfen, soweit es sich um Zivilluftfahrzeuge handelt, nur mit Bewilligung des Landeshauptmannes durchgeführt werden. Der Antrag auf Bewilligung von Außenabflügen und Außenlandungen ist vom Halter oder verantwortlichen Piloten des Zivilluftfahrzeuges einzubringen. Die Bewilligung ist zu erteilen, wenn öffentliche Interessen nicht entgegenstehen oder ein am Außenabflug oder an der Außenlandung bestehendes öffentliches Interesse ein allenfalls entgegenstehendes öffentliches Interesse überwiegt. Die Bewilligung ist befristet und, insoweit dies zur Wahrung der öffentlichen Interessen erforderlich ist, mit Bedingungen und Auflagen zu erteilen. Sie ist unverzüglich zu widerrufen, wenn eine der Voraussetzungen, die zu ihrer Erteilung geführt haben, nicht oder nicht mehr vorliegt oder gegen Auflagen verstoßen wurde.
+(2a) Ist es aufgrund des geplanten Einsatzes der Zivilluftfahrzeuge nicht möglich, die für die Außenabflüge oder Außenlandungen vorgesehenen Flächen im Antrag auf Bewilligung von Außenabflügen und Außenlandungen anzugeben, ist die Erteilung einer allgemeinen Bewilligung zulässig, wenn durch die Vorschreibung von Auflagen und Bedingungen sichergestellt werden kann, dass den Außenabflügen oder Außenlandungen keine öffentlichen Interessen entgegenstehen. Die übrigen Bestimmungen gemäß Abs. 2 bleiben unberührt.
 (3) Außenabflüge und Außenlandungen von Militärluftfahrzeugen sind zulässig, wenn öffentliche Interessen, die das Interesse am Außenabflug beziehungsweise an der Außenlandung überwiegen, nicht entgegenstehen.
 (4) Wenn es sich um die Benützung einer Landfläche handelt, ist die Außenlandung oder der Außenabflug gemäß Abs. 2 oder 3 außerdem nur zulässig, wenn der über das Grundstück Verfügungsberechtigte mit der Benützung einverstanden ist.
-(5) Für Fallschirmabsprünge außerhalb von Flugplätzen gelten die Bestimmungen der Abs. 2 bis 4.
+(5) Für Fallschirmabsprünge außerhalb von Flugplätzen über dicht besiedeltem Gebiet (Z 18 des Anhanges I der Verordnung (EU) Nr. 965/2012 zur Festlegung technischer Vorschriften und von Verwaltungsverfahren in Bezug auf den Flugbetrieb gemäß der Verordnung (EG) Nr. 216/2008, ABl. Nr. L 296 vom 25.10.2012 S. 1, in der Fassung der Verordnung (EU) 2015/2338, ABl. Nr. L 330 vom 16.12.2015 S. 1) gelten die Bestimmungen der Abs. 2 bis 4.
 (6) Die Bestimmungen des Abs. 1 bis 4 gelten sinngemäß auch für die Fortbewegung mit eigener Kraft von Luftfahrzeugen am Boden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40151563","since":"2013-10-01","amended_by":"BGBl. I Nr. 108/2013"} -->
+<!-- {"label":"§ 10","id":"NOR40184960","since":"2016-08-12","amended_by":"BGBl. I Nr. 80/2016"} -->
 
 | Nichtbewilligungspflichtige Außenlandungen und Außenabflüge |
 § 10. (1) Die Bestimmungen des § 9 gelten nicht
 - 1. für unvorhergesehene, aus Sicherheitsgründen erforderliche oder durch Mangel an Triebkraft oder Auftriebskraft erzwungene Außenlandungen (Notlandungen) und für der Eigenrettung dienende Fallschirmabsprünge,
 - 2. für Landungen und Abflüge im Zuge von Rettungs- oder Katastropheneinsätzen, von Einsätzen des Entminungsdienstes sowie bei Unfalluntersuchungen gemäß § 137,
-- 3. für Außenlandungen von Segelflugzeugen, Hänge- und Paragleitern und Freiballonen sowie
-- 4. für Außenabflüge von Hänge- oder Paragleitern.
+- 3. für Außenlandungen von Segelflugzeugen und Freiballonen,
+- 4. für Außenabflüge und Außenlandungen von Hänger- oder Paragleitern,
+- 5. für Außenlandungen von Fallschirmen außerhalb von dicht besiedeltem Gebiet sowie
+- 6. für Außenabflüge von Freiballonen außerhalb von dicht besiedeltem Gebiet.
+Die Außenlandungen und Außenabflüge gemäß den Z 4 bis 6 sind nur zulässig, wenn der über das Grundstück Verfügungsberechtigte mit der Benützung einverstanden ist.
 (2) Im Falle einer Notlandung (Abs. 1 Z 1) ist für den Außenabflug im Zivilluftverkehr eine Bewilligung der Austro Control GmbH erforderlich. Diese ist zu erteilen, wenn die Sicherheit des Außenabfluges gewährleistet ist.
 (3) Im Bereiche der Zivilluftfahrt hat der verantwortliche Pilot (§ 125), bei seinem Ausfall dessen Stellvertreter, eine Außenlandung im Sinne des Abs. 1 Z 1 unverzüglich der nächsten Flugsicherungsstelle und dem nächsten Organ des öffentlichen Sicherheitsdienstes zu melden.
 (4) Die Organe des öffentlichen Sicherheitsdienstes sind verpflichtet, Personen, die eine Schädigung durch eine Außenlandung glaubhaft machen, Namen und Wohnsitz (Sitz) des Luftfahrzeughalters bekanntzugeben.
@@ -1423,11 +1427,11 @@ Im Falle von Rundflügen mit Motorluftfahrzeugen, ausgenommen mit Ultraleichtluf
 § 127. Die Durchführung von Paraden, Schauflügen, Wettbewerben und ähnlichen Veranstaltungen, an denen Militärflugzeuge oder andere Luftfahrzeuge, welche von Angehörigen des Bundesheeres befehligt werden, beteiligt sind (militärische Luftfahrtveranstaltungen), obliegt, unbeschadet sonstiger gesetzlicher Vorschriften, dem Bundesminister für Landesverteidigung. Dieser hat vor der Durchführung von militärischen Luftfahrtveranstaltungen das Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie herzustellen.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR40151626","since":"2013-10-01","amended_by":"BGBl. I Nr. 108/2013"} -->
+<!-- {"label":"§ 128","id":"NOR40184961","since":"2016-08-12","amended_by":"BGBl. I Nr. 80/2016"} -->
 
 **Steigenlassen von Fesselballonen, Drachen und Kleinluftballonen sowie Verwendung von Feuerwerkskörpern und Lasern**
 § 128. (1) Das Steigenlassen von Fesselballonen, Drachen und Kleinluftballonen innerhalb von Sicherheitszonen und unterhalb von Sicherheitszonen ist verboten.
-(2) Die Verwendung von Feuerwerkskörpern der Kategorie P2, S2, F2, F3 und F4 gemäß dem Pyrotechnikgesetz 2010, BGBl. I Nr. 131/2009, innerhalb von Sicherheitszonen ist verboten.
+(2) Die Verwendung von Feuerwerkskörpern der Kategorie P2, S2, F2, F3, und F4 und T2 gemäß dem Pyrotechnikgesetz 2010, BGBl. I Nr. 131/2009, innerhalb von Sicherheitszonen während der Flugplatzbetriebszeiten ist verboten. Für die Verwendung dieser Feuerwerkskörper unterhalb von Sicherheitszonen während der Flugplatzbetriebszeiten ist § 94 anzuwenden. Der Verwender der Feuerwerkskörper hat beim Flugplatzhalter Auskunft über die jeweils aktuellen Betriebszeiten einzuholen.
 (3) Die Verwendung von Lasern der Klassen 1M, 2M, 3R, 3B und 4 gemäß ÖVE/ÖNORM EN 60825-1+A11+A2 „Sicherheit von Laser-Einrichtungen – Teil 1: Klassifizierung von Anlagen, Anforderungen und Benutzer-Richtlinien“ innerhalb von Sicherheitszonen und unterhalb von Sicherheitszonen sowie in einem Umkreis von 2 500 m um den Flugplatzbezugspunkt im Sinne des § 88 Abs. 2 ist verboten. Davon ausgenommen sind Laser und Laser-Einrichtungen, die für Instandhaltungstätigkeiten sowie für die Aufrechterhaltung eines sicheren und geordneten Betriebes von Flugplätzen erforderlich sind.
 (4) Unbeschadet der Bestimmung des Abs. 1 dürfen Fesselballone, Drachen sowie im Umkreis von 15 000 m um den Flugplatzbezugspunkt mehr als 30 Kleinluftballone, sonst mehr als 100 Kleinluftballone nur mit Bewilligung des Landeshauptmannes steigen gelassen werden, wenn der Fesselballon, der Drachen oder die Kleinluftballone Steighöhen von mehr als 100 m ermöglichen.
 (5) Die Bewilligung ist zu erteilen, wenn durch das Steigenlassen des Fesselballons, des Drachens oder der Kleinluftballone weder der Luftverkehr noch Personen oder Sachen auf der Erde gefährdet werden können.
@@ -2005,7 +2009,7 @@ Auf Verlangen haben sich die Organe welche die Zwangsmaßnahmen durchführen, ü
 § 172b. Soweit sich die in diesem Bundesgesetz verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR40152262","since":"2013-10-01","amended_by":"BGBl. I Nr. 108/2013"} -->
+<!-- {"label":"§ 173","id":"NOR40184962","since":"2016-08-12","amended_by":"BGBl. I Nr. 80/2016"} -->
 
 **In- und Außerkrafttreten**
 § 173. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1958 in Kraft.
@@ -2051,6 +2055,7 @@ Abs. 1, 130 Abs. 2, 131 Abs. 1 und 2, 132 Abs. 1 und 2, 133 Abs. 2, 134 Abs. 1, 
 (39) § 45 samt Überschrift, § 51 samt Überschrift und § 91c treten mit Ablauf des 30. September 2013 außer Kraft. § 129 samt Überschrift tritt mit Ablauf des 31. Dezember 2013 außer Kraft.
 (40) Verordnungen auf Grund dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2013 dürfen bereits vor dem 1. Oktober 2013 bzw. vor dem 1. Jänner 2014 erlassen werden, sie dürfen jedoch frühestens mit diesem Tag in Kraft gesetzt werden.
 (41) Bewilligungen gemäß § 129, die vor dem 1. Jänner 2014 erteilt worden sind, bleiben bis zur Erteilung einer Bewilligung gemäß § 24c oder § 24f, längstens jedoch bis zum Ablauf der jeweiligen Befristung oder im Falle einer unbefristet erteilten Bewilligung bis zum 31. Dezember 2014 aufrecht. Verordnungen gemäß § 85 Abs. 5 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 108/2013 gelten als Verordnungen gemäß § 85 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2013.
+(42) § 9 Abs. 2a und 5, § 10 Abs. 1 und § 128 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2016 treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR40044263","since":"2003-08-22","amended_by":"BGBl. I Nr. 73/2003"} -->
