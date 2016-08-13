@@ -13,11 +13,11 @@ language_status: "official"
 # Fremdenführer-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40102678","since":"2008-11-22","amended_by":"BGBl. II Nr. 399/2008"} -->
+<!-- {"label":"§ 1","id":"NOR40186210","since":"2016-08-13","amended_by":"BGBl. II Nr. 224/2016"} -->
 
 **Zugangsvoraussetzung**
 § 1. (1) Die fachliche Qualifikation zum Gewerbe der Fremdenführer (§ 94 Z 21 GewO 1994) wird durch Zeugnisse über den erfolgreichen Abschluss des in der Anlage festgesetzten Lehrganges für Fremdenführer und die erfolgreich abgelegte Befähigungsprüfung erbracht.
-(2) Vom Abschluss der Gegenstände „Rechtskunde” und „Grundzüge der Wirtschafts- und Sozialkunde einschließlich Rechnungswesen und Betriebswirtschaft” des in der Anlage festgesetzten Lehrganges für Fremdenführer ist befreit, wer die erfolgreiche Ablegung der Unternehmerprüfung oder das Vorliegen der Voraussetzungen für deren Entfall auf Grund einer Verordnung gemäß § 23 Abs. 3 GewO 1994 oder den erfolgreichen Abschluss einer der folgenden Studienrichtungen oder eines fachlich einschlägigen Fachhochschul-Studienganges nachweist:
+(2) Vom Abschluss der Gegenstände „Rechtskunde“ und „Grundzüge der Wirtschafts- und Sozialkunde einschließlich Rechnungswesen und Betriebswirtschaft“ des in der Anlage festgesetzten Lehrganges für Fremdenführer ist befreit, wer die erfolgreiche Ablegung der Unternehmerprüfung oder das Vorliegen der Voraussetzungen für deren Entfall auf Grund einer Verordnung gemäß § 23 Abs. 3 GewO 1994 oder den erfolgreichen Abschluss einer der folgenden Studienrichtungen oder eines fachlich einschlägigen Fachhochschul-Studienganges nachweist:
 - 1. Rechtswissenschaften,
 - 2. Volkswirtschaft,
 - 3. Betriebswirtschaft,
@@ -25,17 +25,19 @@ language_status: "official"
 - 5. Wirtschaftswissenschaften mit internationaler Ausrichtung,
 - 6. Handelswissenschaft oder
 - 7. Wirtschaftspädagogik.
-(3) Vom Abschluss des Gegenstandes „Erste Hilfe” des in der Anlage festgesetzten Lehrganges für Fremdenführer ist befreit, wer die Befähigung zur Leistung Erster Hilfe durch Belege folgender Art nachweist:
+(2a) Vom Abschluss des Gegenstandes „Geschichte einschließlich politischer Bildung (insbesondere Urgeschichte, Reichsgeschichte und österreichische Geschichte)“ des in der Anlage festgesetzten Lehrganges für Fremdenführer ist befreit, wer den erfolgreichen Abschluss der Studienrichtung Geschichte nachweist.
+(3) Vom Abschluss des Gegenstandes „Erste Hilfe“ des in der Anlage festgesetzten Lehrganges für Fremdenführer ist befreit, wer die Befähigung zur Leistung Erster Hilfe durch Belege folgender Art nachweist:
 - 1. Zeugnisse über den erfolgreichen Abschluss der Studienrichtungen Medizin/Humanmedizin/Zahnmedizin oder Veterinärmedizin oder Pharmazie oder
 - 2. Bescheinigung einer Dienststelle des Österreichischen Roten Kreuzes über eine abgeschlossene Ausbildung in erster Hilfe oder
 - 3. Zeugnisse sonstiger einschlägiger Stellen über eine der Ausbildung in erster Hilfe gleichwertige Ausbildung.
 (4) Personen, die die Ausbildung einschließlich der Prüfung gemäß Abs. 1 erfolgreich abgelegt haben, können die Kenntnis weiterer Fremdsprachen durch die erfolgreiche Ablegung einer Ergänzungsprüfung nachweisen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40038630","since":"2003-01-29"} -->
+<!-- {"label":"§ 2","id":"NOR40186211","since":"2016-08-13","amended_by":"BGBl. II Nr. 224/2016"} -->
 
 **Prüfung zum Nachweis der fachlichen Eignung der bei der Ausübung des Gewerbes der Fremdenführer verwendeten Personen**
-§ 2. Die fachliche Eignung von Personen gemäß § 108 Abs. 7 GewO 1994, die bei der Ausübung des Fremdenführergewerbes verwendet werden, ist durch Zeugnisse über die Ausbildung nach § 1 Abs. 1 nachzuweisen.
+§ 2. (1) Die fachliche Eignung von Personen gemäß § 108 Abs. 7 GewO 1994, die bei der Ausübung des Fremdenführergewerbes verwendet werden, ist durch Zeugnisse über die Ausbildung nach § 1 Abs. 1 nachzuweisen.
+(2) Kann der nach Abs. 1 vorgeschriebene Nachweis der fachlichen Eignung nicht erbracht werden, so kann die fachliche Eignung von Personen gemäß § 108 Abs. 7 GewO 1994 auch durch beigebrachte Beweismittel nachgewiesen werden, die die erforderlichen Kenntnisse, Fähigkeiten und Erfahrungen für die Verwendung als fachlich geeigneter Mitarbeiter im Fremdenführergewerbe belegen. Die fachliche Eignung kann auch mit der Beschränkung auf Teiltätigkeiten des Fremdenführergewerbes nachgewiesen werden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40038631","since":"2003-01-29"} -->
@@ -44,11 +46,11 @@ language_status: "official"
 § 3. Zeugnisse über die erfolgreich abgelegte Befähigungs-(Konzessions)Prüfung für das Fremdenführergewerbe, die gemäß den bis zum In-Kraft-Treten dieser Verordnung geltenden Vorschriften erworben worden sind, gelten als Zeugnisse über die erfolgreich abgelegte Prüfung gemäß § 1 Abs. 1 dieser Verordnung.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40038632","since":"2003-01-29"} -->
+<!-- {"label":"Anl. 1","id":"NOR40186212","since":"2016-08-13","amended_by":"BGBl. II Nr. 224/2016"} -->
 
 **Anlage (§ 1)**
 **Lehrgang für Fremdenführer**
-- 1. Der Lehrgang ist am Wirtschaftsförderungsinstitut einer Kammer der gewerblichen Wirtschaft, am Berufsförderungsinstitut oder an einer vergleichbaren nichtschulischen Einrichtung zu absolvieren.
+- 1. Der Lehrgang ist am Wirtschaftsförderungsinstitut einer Kammer der gewerblichen Wirtschaft, am Berufsförderungsinstitut, an einer vergleichbaren nichtschulischen Einrichtung oder an einer Fachhochschule zu absolvieren.
 - 2. Der Lehrgang hat sich zumindest auf folgende Gegenstände mit der für den jeweiligen Gegenstand angegebenen Mindestzahl an Lehrstunden zu erstrecken:
 | Gegenstand | Mindestzahl der Lehrstunden |
 | Geschichte einschließlich politischer Bildung (insbesondere Urgeschichte, Reichsgeschichte und österreichische Geschichte) | 35 |
