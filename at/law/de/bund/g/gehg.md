@@ -2058,14 +2058,6 @@ der Dienstzulage, die dem Lehrer gemäß § 57 gebühren würde, wenn er Leiter 
 
 § 59d. Die Dienstzulagen nach den §§ 57 bis 59c, 71 und 71a und die Ergänzungszulagen nach § 58 Abs. 8 sind ruhegenussfähig.
 
-## § 59e
-<!-- {"label":"§ 59e","id":"NOR40189510","since":"2015-02-12","amended_by":"BGBl. I Nr. 119/2016"} -->
-
-**Differenzzulagen**
-§ 59e. Bei der Ermittlung der Höhe von Dienstzulagen, für deren Bemessung die Differenz zwischen dem Gehalt der Verwendungsgruppe L 2a 2 zum Gehalt maßgebend ist, das im Falle der Überstellung in die Verwendungsgruppe L 1 gebühren würde, beträgt der beim Besoldungsdienstalter in Abzug zu bringende Vorbildungsausgleich abweichend von § 12a Abs. 4 und 5
-- 1. zwei Jahre, wenn die Beamtin oder der Beamte das Erfordernis der abgeschlossenen Hochschulbildung gemäß Z 1.12 der Anlage 1 zum BDG 1979 erfüllt, und
-- 2. vier Jahre in allen anderen Fällen.
-
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40178955","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
 
