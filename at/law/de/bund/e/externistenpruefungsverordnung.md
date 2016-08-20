@@ -13,7 +13,7 @@ language_status: "official"
 # Externistenprüfungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40102346","since":"2008-11-01","amended_by":"BGBl. II Nr. 385/2008"} -->
+<!-- {"label":"§ 1","id":"NOR40186465","since":"2016-08-20","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Anwendungsbereich**
 § 1. (1) Diese Verordnung gilt für
@@ -32,25 +32,24 @@ im Bereich der vom Regelungsbereich des Schulunterrichtsgesetzes erfassten Schul
 - 7. über Kindergarten-, Hort- und Heimpraxis;
 - 8. über Werkerziehung (Technisches Werken, Textiles Werken); sofern der Nachweis über den erfolgreichen Abschluß der achten Schulstufe erbracht werden soll, ist die Ablegung einer Externistenprüfung über Werkerziehung (Technisches Werken, Textiles Werken) jedoch zulässig.
 (3) Die Bestimmungen über die Ablegung von Externistenprüfungen gelten auch für die auf Grund des § 11 Abs. 4, des § 13 Abs. 3 und des § 23 Abs. 2 des Schulpflichtgesetzes 1985, BGBl. Nr. 76, abzulegenden Prüfungen zum Nachweis des zureichenden Erfolges des Besuches von Privatschulen ohne Öffentlichkeitsrecht oder häuslichen Unterrichtes sowie des Besuches von im Ausland gelegenen Schulen.
-(4) Die Staatliche Prüfung für Textverarbeitung ist durch Externistenprüfungen gemäß Abs. 1 Z 1 über den Lehrstoff der Unterrichtsgegenstände Deutsch und Textverarbeitung des Zweisemestrigen Speziallehrganges für Textverarbeitung (Verordnung des Bundesministers für Unterricht und Kunst über die Lehrpläne für die Handelsakademie und die Handelsschule, BGBl. Nr. 895/1994, Anlage B 12) abzulegen.
-(5) Die Beamten-Aufstiegsprüfung ist durch Externistenprüfungen gemäß Abs. 1 Z 1 über die in Anlage 1 zum Beamtendienstrechtsgesetz 1979, BGBl. Nr. 333, Z 2.13. der Allgemeinen Bestimmungen zu den Ernennungserfordernissen für die Verwendungsgruppe A 2 genannten Prüfungsgebiete abzulegen.
+(Anm.: Abs. 4 und 5 aufgehoben durch BGBl. II Nr. 230/2016)
 (5a) Die Studienberechtigungsprüfung ist durch Externistenprüfungen gemäß Abs. 1 Z 1 über folgende Prüfungsgebiete abzulegen:
 - 1. einen Aufsatz über ein allgemeines Thema,
-- 2. weitere Prüfungsgebiete, die im Hinblick auf Vorkenntnisse oder Fertigkeiten für die angestrebte Schulart (Form, Fachrichtung) erforderlich sind (Pflichtfächer) gemäß Anlage 12 und 3. weitere Prüfungsgebiete nach Wahl des Aufnahmsbewerbers aus dem Bereich der angestrebten Schulart (Form, Fachrichtung), seiner fachlichen Voraussetzungen oder der der angestrebten Schulart (Fachrichtung) entsprechenden beruflichen Tätigkeitsfelder (Wahlfächer).
+- 2. weitere Prüfungsgebiete, die im Hinblick auf Vorkenntnisse oder Fertigkeiten für die angestrebte Schulart (Form, Fachrichtung) erforderlich sind (Pflichtfächer) gemäß Anlage 10 und 3. weitere Prüfungsgebiete nach Wahl des Aufnahmsbewerbers aus dem Bereich der angestrebten Schulart (Form, Fachrichtung), seiner fachlichen Voraussetzungen oder der der angestrebten Schulart (Fachrichtung) entsprechenden beruflichen Tätigkeitsfelder (Wahlfächer).
 Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu betragen. Die Pflichtfächer gemäß Z 2 sind für die vom Prüfungskandidaten gewählte schulische Ausbildung der Anlage 12 zu entnehmen; soweit bei lebenden Fremdsprachen keine Angaben über die Fremdsprache bestehen, hat der Prüfungskandidat die Auswahl zu treffen.
 (6) Zusatzprüfungen zur Reifeprüfung, die in der Form einer Externistenprüfung abgelegt werden, sind als Externistenprüfungen über den Lehrstoff eines Unterrichtsgegenstandes (Abs. 1 Z 1) abzulegen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40102347","since":"2008-11-01","amended_by":"BGBl. II Nr. 385/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40186467","since":"2016-08-20","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Ansuchen um Zulassung zur Externistenprüfung**
-§ 2. (1) Der Prüfungskandidat hat das Ansuchen um Zulassung zu einer Externistenprüfung schriftlich bei der Schule, an der die Prüfungskommission ihren Sitz hat, einzubringen. Das Ansuchen hat zu enthalten:
+§ 2. (1) Der Prüfungskandidat hat das Ansuchen um Zulassung zu einer Externistenprüfung schriftlich bei der Schule, an der die Prüfungskommission ihren Sitz hat, einzubringen. An der Schule müssen die für die gewählte Externistenprüfung erforderlichen Fachprüfer zur Verfügung stehen. Das Ansuchen hat zu enthalten:
 - 1. die Art der Externistenprüfung (§ 1);
 - 2. die Angabe der Schulart (Form, Fachrichtung);
 - 3. den in Betracht kommenden Lehrplan;
 - 4. die gewählten Prüfungsgebiete
   - a) bei Externistenprüfungen gemäß § 1 Abs. 1 Z 1 bis 4, sofern der Lehrplan alternative Pflichtgegenstände (einschließlich Wahlpflichtgegenstände) oder die Wahl zwischen mehreren Fremdsprachen vorsieht,
-  - b) bei Externistenprüfungen gemäß § 1 Abs. 1 Z 1 bis 3 bei Pflichtgegenständen mit Leistungsdifferenzierung (die gewählte Leistungsgruppe, sofern diese aus der Bezeichnung des Prüfungsgebietes nicht hervorgeht),
+  - b) bei Externistenprüfungen gemäß § 1 Abs. 1 Z 1 bis 3 bei Pflichtgegenständen mit Leistungsdifferenzierung unter Angabe der gewählten Leistungsgruppe bzw. an der Neuen Mittelschule des gewählten Differenzierungsniveaus, sofern diese bzw. dieses aus der Bezeichnung des Prüfungsgebietes nicht hervorgeht,
   - c) bei Vorprüfungen gemäß § 9 Abs. 4 im Rahmen von Externistenreifeprüfungen und Externistenreife- und Diplomprüfungen, sofern die entsprechende Vorprüfungsverordnung eine Wahlmöglichkeit vorsieht,
   - d) bei Hauptprüfungen im Rahmen von Externistenreifeprüfungen, Externistenreife- und Diplomprüfungen, Externistendiplomprüfungen und Externistenabschlußprüfungen, sofern die entsprechenden Reifeprüfungs-, Reife- und Diplomprüfungs-, Diplomprüfungs- und Abschlußprüfungsverordnungen eine Wahlmöglichkeit vorsehen;
 - 5. den Bereich oder die Bereiche für eine allfällige mündliche Schwerpunktprüfung im Rahmen der Hauptprüfung von Externistenreifeprüfungen an allgemeinbildenden höheren Schulen;
@@ -69,7 +68,7 @@ Die Studienberechtigungsprüfung (§ 1 Abs. 5a) ist an der Schule abzulegen, die
 - 6. im Falle des § 3 Abs. 3 den Nachweis der Erfüllung der besonderen Zulassungsvoraussetzungen, sofern dieser Nachweis nicht bereits durch Z 4 erbracht wird und
 - 7. im Falle des § 1 Abs. 5a (Studienberechtigungsprüfung) den Nachweis der besonderen Zulassungsvoraussetzungen gemäß § 8c des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, welche spätestens zum Zeitpunkt des erstmaligen Antrittes zur Prüfung vorliegen müssen, sofern dieser Nachweis nicht bereits durch Z 4 erbracht wird.
 (3) Prüfungskandidaten, die einer gesetzlich anerkannten Kirche oder Religionsgesellschaft angehören, können auch um Zulassung zur Externistenprüfung aus dem Prüfungsgebiet „Religion” ansuchen, sofern zur Zeit des Ansuchens an der Schule, an der die Prüfungskommission ihren Sitz hat, Religionsunterricht dieser gesetzlich anerkannten Kirche oder Religionsgesellschaft abgehalten wird.
-(4) Im Rahmen der Staatlichen Prüfung für Textverarbeitung gilt die Anmeldung im Prüfungsgebiet „Textverarbeitung” für die im Lehrplan angegebenen Mindestanforderungen hinsichtlich der Geschwindigkeit; der Prüfungskandidat ist jedoch berechtigt, sich zu einer höheren Leistungsstufe in den betreffenden Teilbereichen anzumelden.
+(Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 230/2016)
 (5) Über das Ansuchen hat der Vorsitzende der Prüfungskommission zu entscheiden.
 
 ## § 2a
@@ -82,7 +81,7 @@ Die Studienberechtigungsprüfung (§ 1 Abs. 5a) ist an der Schule abzulegen, die
 (2) Die Kurse gemäß Abs. 1 dürfen für ein Prüfungsgebiet das Ausmaß von insgesamt 20 Unterrichtsstunden nicht überschreiten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40102348","since":"2008-11-01","amended_by":"BGBl. II Nr. 385/2008"} -->
+<!-- {"label":"§ 3","id":"NOR40186471","since":"2016-08-20","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Voraussetzung für die Zulassung zur Externistenprüfung**
 § 3. (1) Grundvoraussetzung für die Zulassung zur Ablegung einer Externistenprüfung ist, daß der Prüfungskandidat zum (ersten) Prüfungstermin nicht jünger ist als ein Schüler bei Absolvierung des betreffenden Bildungsganges ohne Wiederholen oder Überspringen von Schulstufen, auch an den Nahtstellen, wäre.
@@ -93,7 +92,7 @@ Die Studienberechtigungsprüfung (§ 1 Abs. 5a) ist an der Schule abzulegen, die
 (6) Die Zulassung zur Externistenprüfung hat im Falle des § 1 Abs. 1 Z 1 den Unterrichtsgegenstand oder die Unterrichtsgegenstände, die Schulstufe oder die Schulstufen und die Schulart (Form, Fachrichtung), im Falle des § 1 Abs. 1 Z 2 die Schulstufe oder die Schulstufen und die Schulart (Form, Fachrichtung), im Falle des § 1 Abs. 1 Z 3 und Z 4 die Schulart (Form, Fachrichtung) und in allen Fällen den Prüfungstermin oder die Prüfungstermine zu bezeichnen. Standen den Prüfungskandidaten mehrere Prüfungsgebiete (§ 2 Abs. 1 Z 4) zur Wahl, so ist das gewählte Prüfungsgebiet sowie bei Externistenreifeprüfungen an allgemeinbildenden höheren Schulen der gewählte Prüfungsbereich oder die gewählten Prüfungsbereiche einer allfälligen mündlichen Schwerpunktprüfung (§ 2 Abs. 1 Z 5) in der Zulassung zu nennen. Wurde bei einem Ansuchen gemäß § 2 Abs. 2 Z 3 zweiter Halbsatz nicht ein Vorschlag für alle Prüfungstermine eingebracht, so sind nur die Prüfungstermine für jene Zulassungsprüfungen festzusetzen, für die der Prüfungskandidat einen Vorschlag eingebracht hat; ferner ist der frühestmögliche Termin der Hauptprüfung bekanntzugeben.
 (7) Die Zulassung zur Externistenprüfung über den Lehrstoff der im folgenden genannten Schulen ist von der Teilnahme in einem praktischen Unterricht bzw. an praktischen Übungen oder einem anderen Nachweis der Erlernung entsprechender Fertigkeiten in jenem Ausmaß abhängig zu machen, das für die Erfassung des Prüfungsstoffes wesentlich ist: Berufsschule, Wirtschaftskundliches Realgymnasium, Werkschulheim, technische, gewerbliche oder kunstgewerbliche Fachschule, Fachschule für wirtschaftliche Berufe, Fachschule für Sozialberufe, Höhere technische oder gewerbliche Lehranstalt, Höhere Lehranstalt für wirtschaftliche Berufe, Bildungsanstalt für Kindergartenpädagogik, Bildungsanstalt für Sozialpädagogik und höhere land- und forstwirtschaftliche Lehranstalten.
 (8) Die Zulassung zur Hauptprüfung einer Externistenprüfung gemäß § 1 Abs. 1 Z 4 ist von der erfolgreichen Ablegung aller in Betracht kommenden Zulassungsprüfungen (§ 9 Abs. 3) und Vorprüfungen (§ 9 Abs. 4) abhängig zu machen.
-(9) Die Zulassung zu einer Hauptprüfung, einer Externistenreife- und Diplomprüfung an einer Bildungsanstalt für Kindergartenpädagogik und einer Bildungsanstalt für Sozialpädagogik ist von einer entsprechenden Einführung in die Praxis der Erziehertätigkeit (in Kindergärten, Horten oder Heimen) abhängig zu machen. Die Zulassung zu einer Externistenprüfung über den Bildungsgang einer Fachschule für Sozialberufe ist von einer entsprechenden Einführung in die Praxis der Sozialarbeit abhängig zu machen.
+(9) Die Zulassung zu einer Hauptprüfung, einer Externistenreife- und Diplomprüfung an einer Bildungsanstalt für Kindergartenpädagogik und einer Bildungsanstalt für Sozialpädagogik ist von einer entsprechenden Einführung in die Praxis der Erziehertätigkeit (in Kindergärten, Horten oder Heimen) abhängig zu machen. Die Zulassung zu einer Externistenabschlussprüfung an einer Fachschule für Sozialberufe ist von einer entsprechenden Einführung in die Praxis der Sozialarbeit abhängig zu machen.
 (9a) Voraussetzung für die Zulassung zu einer Studienberechtigungsprüfung (§ 1 Abs. 5a) ist, daß der Prüfungskandidat entweder
 - 1. das 22. Lebensjahr vollendet hat und
 eine eindeutig über die Erfüllung der allgemeinen Schulpflicht hinausgehende erfolgreiche berufliche oder außerberufliche Vorbildung für die angestrebte Schulart (Form, Fachrichtung) nachweist, oder
@@ -101,23 +100,23 @@ eine eindeutig über die Erfüllung der allgemeinen Schulpflicht hinausgehende e
 (10) Sofern ein Prüfungskandidat die letztmögliche Wiederholung einer Externistenprüfung nicht bestanden hat, darf er zu einer gleichen Externistenprüfung nicht mehr zugelassen werden; Externistenprüfungen über eine andere Schulart, Form oder Fachrichtung sind jedoch zulässig.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40102349","since":"2008-11-01","amended_by":"BGBl. II Nr. 385/2008"} -->
+<!-- {"label":"§ 4","id":"NOR40186476","since":"2016-08-20","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Anrechnung eines Schulbesuches sowie von Prüfungen**
 § 4. (1) Prüfungskandidaten für eine Externistenprüfung gemäß § 1 Abs. 1 Z 1 bis 3, die über einen das Prüfungsgebiet bildenden Pflichtgegenstand ein Zeugnis oder eine Schulbesuchsbestätigung mit einer Beurteilung gemäß § 24 Abs. 2 des Schulunterrichtsgesetzes einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schule oder ein Externistenprüfungszeugnis vorweisen können, sind von der Ablegung der Externistenprüfung in diesem Bereich auf Ansuchen ganz oder zum Teil zu befreien, soweit damit der Nachweis der Beherrschung des entsprechenden Prüfungsstoffes gegeben ist.
-(1a) Prüfungskandidaten für eine Studienberechtigungsprüfung (§ 1 Abs. 5a) sind auch insofern von der Ablegung der Studienberechtigungsprüfung auf Ansuchen ganz oder zum Teil zu befreien, als sie eine Studienberechtigungsprüfung gemäß dem Studienberechtigungsgesetz, BGBl. Nr. 292/1985, oder dem Hochschul-Studienberechtigungsgesetz, BGBl. I Nr. 71/2008, oder Teile einer solchen Prüfung erfolgreich absolviert haben und diese Prüfungen oder Teile von Prüfungen nach Inhalt und Umfang den Prüfungsgebieten gemäß Anlage 12 entsprechen.
+(1a) Prüfungskandidaten für eine Studienberechtigungsprüfung (§ 1 Abs. 5a) sind auch insofern von der Ablegung der Studienberechtigungsprüfung auf Ansuchen ganz oder zum Teil zu befreien, als sie eine Studienberechtigungsprüfung gemäß dem Studienberechtigungsgesetz, BGBl. Nr. 292/1985, dem Universitätsgesetz 2002, BGBl. I Nr. 120/2002, oder dem Hochschul-Studienberechtigungsgesetz, BGBl. I Nr. 71/2008, oder Teile einer solchen Prüfung erfolgreich absolviert haben und diese Prüfungen oder Teile von Prüfungen nach Inhalt und Umfang den Prüfungsgebieten gemäß Anlage 12 entsprechen.
 (2) Prüfungskandidaten für eine Externistenprüfung gemäß § 1 Abs. 1 Z. 4,
 - 1. die über einen das Prüfungsgebiet der Zulassungsprüfung gemäß § 9 Abs. 3 bildenden Pflichtgegenstand ein Zeugnis oder eine Schulbesuchsbestätigung mit einer Beurteilung gemäß § 24 Abs. 2 des Schulunterrichtsgesetzes einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schule oder ein Externistenprüfungszeugnis vorweisen können, sind von der Ablegung der Zulassungsprüfung in diesem Bereich auf Ansuchen ganz oder zum Teil zu befreien, soweit damit der Nachweis der Beherrschung des entsprechenden Prüfungsstoffes gegeben ist,
-- 2. die eine Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung oder Abschlußprüfung oder eine entsprechende Externistenprüfung erfolgreich abgelegt haben, sind auf Ansuchen von Prüfungsgebieten, die auch Prüfungsgebiete dieser Prüfungen waren, zu befreien, wenn
+- 2. die eine Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung oder Abschlußprüfung oder eine entsprechende Externistenprüfung oder einzelne Prüfungsgebiete einer solchen Prüfung oder Externistenprüfung erfolgreich abgelegt haben, sind auf Ansuchen von Prüfungsgebieten, die auch Prüfungsgebiete dieser Prüfungen waren, zu befreien, wenn
   - a) das betreffende Prüfungsgebiet den gleichen Umfang hatte wie jenes, um dessen Entfall angesucht wird,
   - b) die Durchführung der Prüfung im betreffenden Prüfungsgebiet bei beiden Prüfungen gleichartig ist,
   - c) der Lehrstoff der Unterrichtsgegenstände, die das Prüfungsgebiet der bereits abgelegten Prüfung bilden, den Lehrstoff jener Unterrichtsgegenstände umfaßt, die das Prüfungsgebiet bilden, um dessen Entfall angesucht wird,
   - d) das Stundenausmaß der Unterrichtsgegenstände, die das Prüfungsgebiet der bereits abgelegten Prüfung bilden, mindestens drei Viertel des Stundenausmaßes jener Unterrichtsgegenstände beträgt, die das Prüfungsgebiet bilden, um dessen Entfall angesucht wird und
   - e) der Prüfungskandidat gemäß § 11 Abs. 7 des Schulunterrichtsgesetzes von der Teilnahme an allen jenen Pflichtgegenständen befreit war, die das Prüfungsgebiet bilden, um dessen Entfall angesucht wird oder der Prüfungskandidat im Bereich des Prüfungsgebietes keine Zulassungsprüfung abzulegen hat.
-Bei lit. c und d ist jeweils der Lehrplan der betreffenden Schulart (Form, Fachrichtung) ab der 9. Schulstufe zu berücksichtigen.
+Eine Befreiung ist nur in dem Maß zulässig, als zumindest eine Teilprüfung der Hauptprüfung vor der zuständigen Prüfungskommission (§ 5) abzulegen ist. Bei lit. c und d ist jeweils der Lehrplan der betreffenden Schulart (Form, Fachrichtung) ab der 9. Schulstufe zu berücksichtigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40102350","since":"2008-11-01","amended_by":"BGBl. II Nr. 385/2008"} -->
+<!-- {"label":"§ 5","id":"NOR40186477","since":"2016-08-20","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Prüfungskommissionen**
 § 5. (1) Die Externistenprüfungen sind vor Prüfungskommissionen abzulegen.
@@ -134,8 +133,8 @@ Bei lit. c und d ist jeweils der Lehrplan der betreffenden Schulart (Form, Fachr
   - a) dem Leiter der Schule als Vorsitzendem,
   - b) gegebenenfalls dem Abteilungsvorstand, dem Fachvorstand und dem Werkstättenleiter (Bauhofleiter),
   - c) den vom Schulleiter aus dem Kreis jener Lehrer, die einen Unterrichtsgegenstand unterrichten, der zu einem Prüfungsgebiet des betreffenden Prüfungskandidaten gehört, zu bestellenden Prüfern.
-(4) Sofern die Schulbehörde erster Instanz Prüfungskommissionen an bestimmten Schulen für einen größeren örtlichen Bereich einrichtet, kann sie auch Lehrer anderer Schulen als Mitglieder der Prüfungskommission bestellen.
-(5) Sofern der Bundesminister für Unterricht, Kunst und Kultur für das ganze Bundesgebiet zuständige Prüfungskommissionen an bestimmten Schulen einrichtet, kann er auch Lehrer anderer Schulen als Mitglieder dieser Prüfungskommission bestellen.
+(4) Sofern die zuständige Schulbehörde Prüfungskommissionen an bestimmten Schulen für einen größeren örtlichen Bereich einrichtet, kann sie auch Lehrer anderer Schulen als Mitglieder der Prüfungskommission bestellen.
+(5) Sofern der Bundesminister für Bildung für das ganze Bundesgebiet zuständige Prüfungskommissionen an bestimmten Schulen einrichtet, kann er auch Lehrer anderer Schulen als Mitglieder dieser Prüfungskommission bestellen.
 (6) Bei Verhinderung eines Mitglieds der Prüfungskommission hat der Schulleiter einen Vertreter zu bestellen. Im Falle der unvorhergesehenen Verhinderung des Vorsitzenden einer Hauptprüfung (Abs. 3 Z 1) vertritt ihn der Schulleiter.
 (7) Der Prüfungskandidat darf die Prüfungskommission – ausgenommen in den in den Abs. 8 und 9 angeführten Fällen – wechseln. Im Falle eines Wechsels der Prüfungskommission hat sich der Prüfungskandidat bei der bisherigen Prüfungskommission schriftlich abzumelden. Diese hat dem Prüfungskandidaten ein Zeugnis über die bis zum Zeitpunkt der Abmeldung abgelegten Prüfungen auszustellen.
 (8) Die Wiederholung einer Externistenprüfung gemäß § 16 ist bei der Prüfungskommission abzulegen, bei der die Externistenprüfung nicht bestanden wurde.
@@ -240,7 +239,7 @@ Sofern auf Zulassungsprüfungen ein bisheriger Schulbesuch oder frühere Prüfun
 § 14. Auf die Durchführung der praktischen Prüfungen sind die Bestimmungen des § 13 sinngemäß anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40102352","since":"2008-11-01","amended_by":"BGBl. II Nr. 385/2008"} -->
+<!-- {"label":"§ 15","id":"NOR40186485","since":"2016-08-20","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Beurteilung der Leistungen bei den Externistenprüfungen**
 § 15. (1) Grundlage für die Leistungsbeurteilung sind die vom Prüfungskandidaten bei der Lösung der Aufgaben erwiesene Kenntnis des Prüfungsgebietes, seine Einsicht in die Zusammenhänge zwischen verschiedenen Sachgebieten sowie seine Eigenständigkeit im Denken und in der Anwendung des Lehrstoffes. Im Übrigen finden die Bestimmungen des § 11 Abs. 2, 5 bis 7, 9 und 10 erster Satz sowie der §§ 12 bis 16 der Leistungsbeurteilungsverordnung Anwendung.
@@ -249,7 +248,7 @@ Sofern auf Zulassungsprüfungen ein bisheriger Schulbesuch oder frühere Prüfun
 (4) Für einen Beschluß der Prüfungskommission ist die Anwesenheit des Vorsitzenden und von mindestens zwei Dritteln der weiteren Mitglieder sowie die unbedingte Mehrheit der von den Mitgliedern abgegebenen Stimmen erforderlich. Der Vorsitzende stimmt nur mit, wenn außer ihm nur ein Prüfer der Prüfungskommission angehört. Stimmenthaltungen sind unzulässig. Der Vorsitzende entscheidet im Falle der Stimmengleichheit.
 (5) Im Falle einer Ergänzungsprüfung gemäß § 7 Abs. 3 zweiter Satz ist die Beurteilung der ursprünglichen Prüfung unter Bedachtnahme auf den Umfang der beiden Prüfungen in die neue Beurteilung miteinzubeziehen.
 (6) Auf die Hauptprüfung (§ 9 Abs. 2) und die Vorprüfung (§ 9 Abs. 4) sind die Bestimmungen der Verordnung über jene Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung, Abschlußprüfung bzw. Vorprüfung anzuwenden, der die Externistenprüfung entspricht, sofern in den vorhergehenden Bestimmungen nicht anderes bestimmt wird.
-(7) Im Rahmen der Staatlichen Prüfung für Textverarbeitung ist das Prüfungsgebiet „Textverarbeitung” auch dann positiv zu beurteilen, sofern sich der Prüfungskandidat zu einer höheren Leistungsstufe angemeldet hat und den im Lehrplan angegebenen Mindestanforderungen entspricht.
+(Anm.: Abs. 7 aufgehoben durch BGBl. II Nr. 230/2016)
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40102353","since":"2008-11-01","amended_by":"BGBl. II Nr. 385/2008"} -->
@@ -286,7 +285,7 @@ Sofern auf Zulassungsprüfungen ein bisheriger Schulbesuch oder frühere Prüfun
 (4) Prüfungskandidaten, die bei einem Schulbesuch wegen eines körperlichen Gebrechens oder einer gesundheitlichen Gefährdung gemäß der Verordnung über die Befreiung von der Teilnahme an einzelnen Pflichtgegenständen, BGBl. Nr. 368/1974, von der Teilnahme am Unterricht in einem oder mehreren Pflichtgegenständen ohne Verlust der Eigenschaft eines ordentlichen Schülers auf Dauer ohne Ablegung einer Prüfung zu befreien wären, sind auf Ansuchen vom Vorsitzenden der Prüfungskommission unter sinngemäßer Anwendung dieser Bestimmungen von den entsprechenden Prüfungsgebieten der Externistenprüfung zu befreien.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40102354","since":"2008-11-01","amended_by":"BGBl. II Nr. 385/2008"} -->
+<!-- {"label":"§ 20","id":"NOR40186490","since":"2016-08-20","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Externistenprüfungszeugnis**
 § 20. (1) Das Externistenprüfungszeugnis hat zu enthalten:
@@ -312,13 +311,10 @@ Sofern auf Zulassungsprüfungen ein bisheriger Schulbesuch oder frühere Prüfun
   - b) „mit gutem Erfolg bestanden”, wenn keines der Prüfungsgebiete schlechter als mit „Befriedigend” beurteilt wird und im übrigen mindestens gleich viele Prüfungsgebiete mit „Sehr gut” wie mit „Befriedigend” beurteilt werden;
   - c) „bestanden”, wenn kein Prüfungsgebiet mit „Nicht genügend” beurteilt wird und die Voraussetzungen nach lit. a und b nicht gegeben sind;
   - d) „nicht bestanden”, wenn die Leistung in einem oder mehreren Prüfungsgebieten mit „Nicht genügend” beurteilt wird.
-- 3. bei der Beamten-Aufstiegsprüfung (§ 1 Abs. 5) und der Studienberechtigungsprüfung (§ 1 Abs. 5a):
-  - a) „mit ausgezeichnetem Erfolg bestanden”, wenn mindestens die Hälfte der Prüfungsgebiete mit „Sehr gut” und die übrigen Prüfungsgebiete mit „Gut” beurteilt werden; Beurteilungen mit „Befriedigend” hindern diese Feststellung nicht, wenn dafür gleich viele Beurteilungen mit „Sehr gut” über die Hälfte der Prüfungsgebiete hinaus vorliegen;
-  - b) „bestanden”, wenn kein Prüfungsgebiet mit „Nicht genügend” beurteilt wird und die Voraussetzungen nach lit. a nicht gegeben sind;
-  - c) „nicht bestanden”, wenn die Leistung in einem oder mehreren Prüfungsgebieten mit „Nicht genügend” beurteilt wird.
+(Anm.: Z 3 aufgehoben durch BGBl. II Nr. 230/2016)
 (6) Im Externistenprüfungszeugnis über Externistenprüfungen gemäß § 1 Abs. 1 Z 2, 3 und 4 sind die Pflichtgegenstände anzugeben, die im Lehrplan der betreffenden Schulart vorgesehen sind, über die jedoch eine Externistenprüfung gemäß § 1 Abs. 2 unzulässig ist.
 (7) Bei Entfall von Prüfungsgebieten gemäß § 4 oder gemäß § 19 Abs. 4 ist in das Externistenprüfungszeugnis ein entsprechender Hinweis aufzunehmen.
-(8) Im Externistenprüfungszeugnis über die Staatliche Prüfung für Textverarbeitung ist im Prüfungsgebiet „Textverarbeitung” auch die Anzahl der Anschläge im Teilbereich „Maschinschreiben-Abschrift” sowie der Silben in den Teilbereichen „Maschinschreiben-Diktat” und „Kurzschrift und Stenotypie” anzugeben.
+(Anm.: Abs. 8 aufgehoben durch BGBl. II Nr. 230/2016)
 (9) Im Falle der Zulässigkeit einer Wiederholung ist folgender Vermerk in das Externistenprüfungszeugnis aufzunehmen:
 „Er/Sie ist zur Ablegung einer Wiederholung aus dem/den Prüfungsgebiet(en) .......... frühestens .......... zuzulassen.”
 (10) In die Externistenprüfungszeugnisse ist ein Vermerk über die mit diesem Zeugnis verbundenen Berechtigungen aufzunehmen. Wenn der Prüfungskandidat jedoch eine praktische Unterweisung in Fertigkeiten nicht im gleichen Ausmaß zurückgelegt hat, wie sie dem Ausbildungsgang der betreffenden Schulart entspricht, so ist dies und die entsprechende Einschränkung der mit dem Externistenprüfungszeugnis verbundenen Berechtigungen auf diesem Zeugnis zu vermerken.
@@ -331,38 +327,39 @@ Zusatzprüfung(en): ................. Beurteilung: ...........”
 (15) Bei Externistenprüfungen, die auf Grund eines bereits außer Kraft getretenen Lehrplanes abgehalten wurden, ist dieser Lehrplan im Externistenprüfungszeugnis zu bezeichnen.
 (16) Zeugnisvermerke sind unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür kein Platz zur Verfügung, können sie auch nach der Unterschrift gesetzt werden, sind jedoch ebenfalls mit Datum, Unterschrift und Rundsiegel zu fertigen.
 (17) Auf den Externistenprüfungszeugnissen nicht zutreffende Textstellen sowie freie Stellen der Zeugnisformulare in dem für die Leistungsbeurteilung und sonstige Vermerke vorgesehenen Raum sind durchzustreichen.
-(18) Für die Zeugnisformulare der Externistenprüfungen über einzelne Schulstufen einer Schulart (Form, Fachrichtung), über eine Schulart (Form, Fachrichtung), über eine Externistenreifeprüfung, Externistenreife- und Diplomprüfung, Externistendiplomprüfung oder Externistenabschlußprüfung sowie über die Staatliche Prüfung für Textverarbeitung die Beamten-Aufstiegsprüfung und die Studienberechtigungsprüfung ist ein hellgrüner Unterdruck gemäß Anlage 1 zu verwenden. Sofern wegen zusätzlich in das Zeugnis aufzunehmender Vermerke mit dem Zeugnisformular das Auslangen nicht gefunden werden kann, ist mit diesem ein aus dem gleichen Unterdruckpapier hergestellter Anhang so zu verbinden, daß nachträgliches unbefugtes Austauschen des Anhanges nicht möglich ist.
-(19) Die Zeugnisformulare für die Externistenprüfungen über den Lehrstoff einzelner Unterrichtsgegenstände einer oder mehrerer Stufen einer Schulart (Form, Fachrichtung), über einzelne Schulstufen einer Schulart (Form, Fachrichtung), über eine Schulart (Form, Fachrichtung), für das Externistenabschlußzeugnis, für Zulassungsprüfungen und die Vorprüfungen zur Externistenreifeprüfung, Externistenreife- und Diplomprüfung, Externistendiplomprüfung und Externistenabschlußprüfung, für Externistenreifeprüfungen, Externistenreife- und Diplomprüfungen, Externistendiplomprüfungen und Externistenabschlußprüfungen, die Staatliche Prüfung für Textverarbeitung die Beamten-Aufstiegsprüfung und die Studienberechtigungsprüfung sind entsprechend den einen Bestandteil dieser Verordnung bildenden Anlagen 2 bis 11 zu gestalten.
+(18) Für die Zeugnisformulare der Externistenprüfungen über einzelne Schulstufen einer Schulart (Form, Fachrichtung), über eine Schulart (Form, Fachrichtung), über eine Externistenreifeprüfung, Externistenreife- und Diplomprüfung, Externistendiplomprüfung oder Externistenabschlußprüfung sowie die Studienberechtigungsprüfung ist ein hellgrüner Unterdruck gemäß Anlage 1 zu verwenden. Sofern wegen zusätzlich in das Zeugnis aufzunehmender Vermerke mit dem Zeugnisformular das Auslangen nicht gefunden werden kann, ist mit diesem ein aus dem gleichen Unterdruckpapier hergestellter Anhang so zu verbinden, daß nachträgliches unbefugtes Austauschen des Anhanges nicht möglich ist.
+(19) Die Zeugnisformulare für die Externistenprüfungen über den Lehrstoff einzelner Unterrichtsgegenstände einer oder mehrerer Stufen einer Schulart (Form, Fachrichtung), über einzelne Schulstufen einer Schulart (Form, Fachrichtung) und über eine Schulart (Form, Fachrichtung), für das Externistenabschlusszeugnis, für Zulassungsprüfungen, für Vorprüfungen und für Externistenreifeprüfungen, Externistenreife- und Diplomprüfungen, Externistendiplomprüfungen und Externistenabschlussprüfungen sowie die Studienberechtigungsprüfung sind entsprechend den einen Bestandteil dieser Verordnung bildenden Anlagen 2 bis 8 zu gestalten.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40102355","since":"2008-11-01","amended_by":"BGBl. II Nr. 385/2008"} -->
+<!-- {"label":"§ 21","id":"NOR40186493","since":"2016-08-20","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Nostrifikationsprüfungen**
-§ 21. Auf die Nostrifikationsprüfungen gemäß § 75 Abs. 4 des Schulunterrichtsgesetzes sind § 2 Abs. 1 erster Satz, Abs. 2 Z 1 und 3, § 5, § 6 Abs. 1 und 3 bis 5, § 7 Abs. 1 und 4, § 10 Abs. 1, §§ 11 bis 15, § 16 Abs. 1 bis 4, §§ 17 bis 20 sinngemäß mit der Maßgabe anzuwenden, daß das Prüfungsgebiet durch den Bundesminister für Unterricht, Kunst und Kultur festzusetzen ist.
+§ 21. Auf die Nostrifikationsprüfungen gemäß § 75 Abs. 4 des Schulunterrichtsgesetzes sind § 2 Abs. 1 erster Satz, Abs. 2 Z 1 und 3, § 5, § 6 Abs. 1 und 3 bis 5, § 7 Abs. 1 und 4, § 9, § 10 Abs. 1, §§ 11 bis 15, § 16 Abs. 1 bis 4, §§ 17 bis 20 sinngemäß mit der Maßgabe anzuwenden, daß das Prüfungsgebiet durch den Bundesminister für Bildung festzusetzen ist.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40102356","since":"2008-11-01","amended_by":"BGBl. II Nr. 385/2008"} -->
+<!-- {"label":"§ 22","id":"NOR40186494","since":"2016-08-20","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Übergangs- und Schlußbestimmungen**
-§ 22. Zeugnisformulare gemäß den Anlagen 2 bis 11 sind unter Zugrundelegung der Neuregelung der deutschen Rechtsschreibung abzufassen und es sind die ersten beiden Ziffern der Jahreszahl im Datumsfeld entsprechend zu ändern.
-
-## § 24a
-<!-- {"label":"§ 24a","id":"NOR12127197","since":"1997-05-10"} -->
-
-§ 24a. Sofern in dieser Verordnung auf die Reife- und Diplomprüfung oder auf die Diplomprüfung abgestellt wird, sind diesen Prüfungen die Reife- und Befähigungsprüfung bzw. die Befähigungsprüfung gleichgestellt.
+§ 22. Zeugnisformulare gemäß den Anlagen 2 bis 9 sind unter Zugrundelegung der Neuregelung der deutschen Rechtsschreibung abzufassen und es sind die ersten beiden Ziffern der Jahreszahl im Datumsfeld entsprechend zu ändern.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40102357","since":"2008-11-01","amended_by":"BGBl. II Nr. 385/2008"} -->
+<!-- {"label":"§ 25","id":"NOR40186497","since":"2016-08-20","amended_by":"BGBl. II Nr. 230/2016"} -->
 
-§ 25. Soweit in dieser Verordnung auf andere Bundesgesetze verwiesen wird, sind diese in der zum Zeitpunkt des Inkrafttretens der Verordnung BGBl. II Nr. 385/2008 geltenden Fassung anzuwenden.
+§ 25. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40102358","since":"2008-11-01","amended_by":"BGBl. II Nr. 385/2008"} -->
+<!-- {"label":"§ 26","id":"NOR40186498","since":"2016-08-20","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 § 26. (1) § 1 Abs. 2 Z 8, § 2 Abs. 1 Z 5, § 3 Abs. 1 bis 10, § 6 Abs. 3 lit. b und c, § 9 Abs. 2, 3 und 4, § 20 Abs. 1 Z 3 und Abs. 14 sowie § 24 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 643/1992 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (2) § 1 Abs. 2 und 5a, § 2 Abs. 1a und 2, § 2a, § 3 Abs. 6, 7, 9 und 9a, § 4 Abs. 1a, § 6 Abs. 1, 3, 4 und 6, § 7 Abs. 1, § 8 Abs. 1, § 9 Abs. 3, § 12 Abs. 1, § 16 Abs. 2, 5 und 6, § 20 Abs. 1, 3, 5, 9, 12, 18 und 19, § 23a sowie die Anlagen 1, 3, 4, 8, 11 und 12 dieser Verordnung jeweils in der Fassung der Verordnung BGBl. Nr. 671/1993 treten mit 1. September 1993 in Kraft.
 (3) § 1 Abs. 1 Z 4, § 1 Abs. 4, § 1 Abs. 6, § 2 Abs. 1 Z 4 lit. c und d, § 2 Abs. 1 Z 6, § 2 Abs. 2 Z 4, § 2 Abs. 2 Z 7, § 2 Abs. 4, § 3 Abs. 3, § 3 Abs. 9, § 3 Abs. 9a Z 2, § 4 Abs. 2 Z 2, § 5 Abs. 3 Z 1 lit. a, § 5 Abs. 5, § 6 Abs. 3 lit. b, die Überschrift des § 9, § 9 Abs. 1, 1a und 2, § 9 Abs. 3 Z 3, § 9 Abs. 5, § 10 Abs. 2, § 11 Abs. 2, § 12 Abs. 1 und 9, § 13 Abs. 3, § 15 Abs. 1, 6 und 7, § 16 Abs. 4, § 20 Abs. 8, 11, 12, 14, 18 und 19, § 21, § 24a sowie die Anlagen 6 bis 9 und 12 in der Fassung der Verordnung BGBl. II Nr. 125/1997 treten mit Ablauf des Tages der Kundmachung der genannten Verordnung im Bundesgesetzblatt in Kraft.
 (4) Die Änderungen dieser Verordnung in der Fassung des Verordnung BGBl. II Nr. 385/2008 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(5) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 230/2016 treten wie folgt in Kraft:
+- 1. § 1 Abs. 5a, § 2 Abs. 1 zweiter Satz sowie Abs. 1 Z 4 lit. b, § 3 Abs. 9, § 4 Abs. 1a und Abs. 2 Z 2, § 5 Abs. 4 und 5, § 20 Abs. 18 und 19, § 21, § 22, § 25 sowie die Anlagen 2 bis 7 und die Umbenennung der Anlagen 11 und 12 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 1 Abs. 2 Z 2, § 2 Abs. 1 Z 6 in der Fassung der Ziffer 1, § 3 Abs. 7 und 9, § 6 Abs. 3 lit. b und Anlage 10 (neu) treten mit 1. September 2016 in Kraft.
+- 3. § 2 Abs. 1 Z 3 und 5, § 2 Abs. 1 Z 6 in der Fassung der Ziffer 7, § 3 Abs. 6, § 5 Abs. 3 und 6, § 9 Abs. 1a, 2, 3 Z 2a, 4 und 5, § 10 Abs. 2, § 12 Abs. 1, 3 und 9, § 12a samt Überschrift, § 13 Abs. 3 und 5, § 15 Abs. 2 und 4, § 19 Abs. 3a, § 20 Abs. 1 und 3, § 23 sowie Anlage 8 treten mit 1. April 2017 in Kraft;
+- 4. § 2 Abs. 2 Z 4 sowie § 20 Abs. 5 Z 1 lit. a und b treten mit 1. September 2017 in Kraft.
+§ 1 Abs. 4 und 5, § 2 Abs. 4, § 15 Abs. 7, § 20 Abs. 5 Z 3 und Abs. 8, § 24a sowie die Anlagen 9 und 10 treten mit Ablauf des Tages der Kundmachung der genannten Verordnung außer Kraft. § 2 Abs. 1 Z 6 in der Fassung der Z 1 tritt mit Ablauf des 31. März 2017 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12120578","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
@@ -372,53 +369,46 @@ Zusatzprüfung(en): ................. Beurteilung: ...........”
 (Anm.: Anlage 1 ist als PDF dokumentiert)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12120579","since":"1979-09-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40186501","since":"2016-08-20","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Anlage 2**
 **Externistenprüfungszeugnis über den Lehrstoff einzelner Unterrichtsgegenstände**
 (Anm.: Anlage 2 ist als PDF dokumentiert)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12120580","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
+<!-- {"label":"Anl. 3","id":"NOR40186502","since":"2016-08-20","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Anlage 3**
-**Externistenprüfungszeugnis**
-(Anm.: Anlage 3 ist als PDF dokumentiert.
-Die Novellierungsanweisung der Novelle BGBl. Nr. 671/1993 konnte nicht eingearbeitet werden und lautet: „In der Anlage 3 (Externistenprüfungszeugnis über einzelne Schulstufen einer Schulart) lautet jeweils die die Gesamtbeurteilung betreffende Zeile: „Gesamtbeurteilung: mit ausgezeichnetem Erfolg bestanden, mit gutem Erfolg bestanden, bestanden, nicht bestanden“.“)
+**Externistenprüfungszeugnis über einzelne Schulstufen**
+(Anm.: Anlage 3 ist als PDF dokumentiert)
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR12120581","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
+<!-- {"label":"Anl. 4","id":"NOR40186503","since":"2016-08-20","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Anlage 4**
-**Externistenprüfungszeugnis**
-(Anm.: Anlage 4 ist als PDF dokumentiert.
-Die Novellierungsanweisung der Novelle BGBl. Nr. 671/1993 konnte nicht durchgeführt werden und lautet: „In der Anlage 4 (Externistenprüfungszeugnis über eine Schulart) lautet jeweils die die Gesamtbeurteilung betreffende Zeile: „Gesamtbeurteilung: mit ausgezeichnetem Erfolg bestanden, mit gutem Erfolg bestanden, bestanden, nicht bestanden“.“)
+**Externistenprüfungszeugnis über eine Schulart**
+(Anm.: Anlage 4 ist als PDF dokumentiert)
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR12120582","since":"1979-09-01"} -->
+<!-- {"label":"Anl. 5","id":"NOR40186504","since":"2016-08-20","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Anlage 5**
-**Externistenabschlußzeugnis**
+**Externistenabschlusszeugnis**
 (Anm.: Anlage 5 ist als PDF dokumentiert)
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR12127199","since":"1997-05-10","amended_by":"BGBl. II Nr. 125/1997"} -->
+<!-- {"label":"Anl. 6","id":"NOR40186505","since":"2016-08-20","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Anlage 6**
-**Externistenprüfungszeugnis über die Vorprüfung zur Externistenreifeprüfung Externistenbefähigungsprüfung Externistenabschlußprüfung**
-(Anm.: Anlage 6 ist als PDF dokumentiert.
-Die Novellierungsanweisung der Novelle BGBl. Nr. 130/1989 konnte nicht eingearbeitet werden und lautet: „In der Anlage 6 wird nach dem Wort „Externistenreifeprüfung“ die Wendung „/Externistenreife- und Befähigungsprüfung“ eingefügt“.
-Die Novellierungsanweisung der Novelle BGBl. Nr. 136/1991 konnte nicht eingearbeitet werden und lautet: „In Anlage 6 wird das Wort „Vorprüfung“ durch das Wort „Zulassungsprüfung“ ersetzt.
-Die Novellierungsanweisung der Novelle BGBl. II Nr. 125/1997 konnte nicht eingearbeitet werden und lautet: „In der Anlage 6 wird die Wendung „Externistenreife- und Befähigungsprüfung Externistenbefähigungsprüfung“ durch die Wendung „Externistenreife- und Diplomprüfung Externistendiplomprüfung“ ersetzt. “)
+**Externistenprüfungszeugnis über die Zulassungsprüfung der Externistenreifeprüfung/Externistenreife- und Diplomprüfung/ Externistendiplomprüfung/Externistenabschlussprüfung**
+(Anm.: Anlage 6 ist als PDF dokumentiert)
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR12127200","since":"1997-05-10","amended_by":"BGBl. II Nr. 125/1997"} -->
+<!-- {"label":"Anl. 7","id":"NOR40186506","since":"2016-08-20","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Anlage 7**
-**Externistenprüfungszeugnis über die Vorprüfung zur Externistenreifeprüfung**
-(Anm.: Anlage 7 ist als PDF dokumentiert.
-Die Novellierungsanweisung der Novelle BGBl. Nr. 130/1989 konnte nicht eingearbeitet werden und lautet: „In der Anlage 7 wird nach dem Wort „Externistenreifeprüfung“ die Wendung „/Externistenreife- und Befähigungsprüfung“ eingefügt.
-Die Novellierungsanweisung der Novelle BGBl. II Nr. 125/1997 konnte nicht eingearbeitet werden und lautet: In der Anlage 7 wird die Wendung „Externistenreife- und Befähigungsprüfung“ durch die Wendung „Externistenreife- und Diplomprüfung“ ersetzt.“)
+**Externistenprüfungszeugnis über die Vorprüfung der Externistenreifeprüfung/Externistenreife- und Diplomprüfung**
+(Anm.: Anlage 7 ist als PDF dokumentiert)
 
 ## Anl. 8
 <!-- {"label":"Anl. 8","id":"NOR12127201","since":"1997-05-10","amended_by":"BGBl. II Nr. 125/1997"} -->
@@ -435,30 +425,16 @@ Die Novellierungsanweisung der Novelle BGBl. Nr. 671/1993 konnte nicht eingearbe
 Die Novellierungsanweisung der Novelle BGBl. II Nr. 125/1997 konnte nicht eingearbeitet werden und lautet: „In der Anlage 8 werden die Wendungen „Externistenreife- und Befähigungsprüfungszeugnis“ und „Externistenreife- und Befähigungsprüfung“ sowie die Worte „Externistenbefähigungsprüfungszeugnis“ und „Externistenbefähigungsprüfung“ jeweils durch die Wendungen „Externistenreife- und Diplomprüfungszeugnis“ und „Externistenreife- und Diplomprüfung“ bzw. durch die Worte „Externistendiplomprüfungszeugnis“ und „Externistendiplomprüfung“ ersetzt.“)
 
 ## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR12127202","since":"1997-05-10","amended_by":"BGBl. II Nr. 125/1997"} -->
+<!-- {"label":"Anl. 9","id":"NOR40186508","since":"2016-08-20","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Anlage 9**
-**Externistenprüfungszeugnis über die Staatliche Stenotypieprüfung**
-(Anm.: Anlage 9 ist als PDF dokumentiert)
+**Studienberechtigungsprüfungszeugnis**
+(Anm.: Anlage 9, vormals Anlage 11, ist als PDF dokumentiert)
 
 ## Anl. 10
-<!-- {"label":"Anl. 10","id":"NOR12120587","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
+<!-- {"label":"Anl. 10","id":"NOR40186509","since":"2016-08-20","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Anlage 10**
-**Externistenprüfungszeugnis über die Beamten-Aufstiegsprüfung**
-(Anm.: Anlage 10 ist als PDF dokumentiert)
-
-## Anl. 11
-<!-- {"label":"Anl. 11","id":"NOR12120588","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
-
-**Anlage 11**
-**Studienberechtigungsprüfungszeugnis**
-(Anm.: Anlage 11 ist als PDF dokumentiert)
-
-## Anl. 12
-<!-- {"label":"Anl. 12","id":"NOR40102359","since":"2008-11-01","amended_by":"BGBl. II Nr. 385/2008"} -->
-
-**Anlage 12**
 **I. Pflichtfächer der Studienberechtigungsprüfung nach schulischen Ausbildungen:**
 | Schulische Ausbildung *) | Pflichtfach |
 | Höhere Lehranstalt – Kolleg Chemie | Lebende Fremdsprache 1 (Englisch) |
