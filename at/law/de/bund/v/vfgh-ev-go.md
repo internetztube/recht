@@ -50,10 +50,10 @@ language_status: "official"
 (3) An die Stelle der nach den in § 1 Abs. 2 genannten Vorschriften erforderlichen Verzeichnisse (Aktenverzeichnisse, Namenverzeichnis, Normenverzeichnis, Verzeichnis der auf Frist liegenden Akten (Kalender)) können elektronische Verfahren treten, die den Verzeichnissen vergleichbare eindeutige und vollständige Suchergebnisse liefern. Die Geschäftsstelle hat die dafür erforderlichen Eintragungen vorzunehmen, soweit sie nicht automatisiert (§ 2 Abs. 4) erstellt werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40154115","since":"2013-04-08"} -->
+<!-- {"label":"§ 5","id":"NOR40186526","since":"2016-08-23","amended_by":"BGBl. II Nr. 235/2016"} -->
 
 **Unterfertigung**
-§ 5. (1) An die Stelle der handschriftlichen Unterfertigung (§ 62 Geo) tritt die Signierung mittels einer qualifizierten elektronischen Signatur (§ 2 Z 3a Signaturgesetz, BGBl. I Nr. 190/1999, zuletzt geändert durch BGBl. I Nr. 75/2010).
+§ 5. (1) An die Stelle der handschriftlichen Unterfertigung (§ 62 Geo) tritt die Signierung mittels einer qualifizierten elektronischen Signatur (Art. 3 Z 12 der Verordnung (EU) Nr. 910/2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, ABl. Nr. L 257 vom 28.8.2014 S. 73, in der Fassung der Berichtigung ABl. Nr. L 257 vom 29.1.2015 S. 19).
 (2) Wird nicht im Sinne des Abs. 1 elektronisch signiert, so erfolgt die Genehmigung durch handschriftliche Unterfertigung eines Ausdrucks. Der unterfertigte Ausdruck bildet solange das Original und ist im Handakt zu verwahren, bis eine authentische elektronische Form im Akt angelegt worden ist. Diese wird dadurch erzeugt, dass der unterfertigte Ausdruck zur Gänze eingescannt und signiert wird (Abs. 1).
 (3) Der Referent bestimmt, inwieweit seine Mitarbeiter Verfügungen im Vorverfahren unterfertigen oder im Einzelfall die von ihm erteilte Genehmigung durch eine Unterfertigung mit Hinweis auf diese Genehmigung ersichtlich machen, wobei für solche Unterfertigungen Abs. 1 und 2 gilt.
 
@@ -68,16 +68,16 @@ language_status: "official"
 (5) Der Präsident bestimmt im Einvernehmen mit den ständigen Referenten, welche Statistiken über die Arbeit des Verfassungsgerichtshofs erstellt werden. Statistiken über die Arbeitsabläufe im Referat werden nicht erstellt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40154117","since":"2013-04-08"} -->
+<!-- {"label":"§ 7","id":"NOR40186527","since":"2016-08-23","amended_by":"BGBl. II Nr. 235/2016"} -->
 
 **Einbringung von Schriftsätzen**
 § 7. (1) Schriftsätze und Beilagen zu Schriftsätzen können nach Maßgabe der technischen Möglichkeiten beim Verfassungsgerichtshof auf folgende Weise wirksam elektronisch eingebracht werden:
 - 1. im Wege des elektronischen Rechtsverkehrs,
-- 2. über elektronische Zustelldienste nach den Bestimmungen des 3. Abschnitts des Zustellgesetzes – ZustG, BGBl. Nr. 200/1982, zuletzt geändert durch BGBl. I Nr. 33/22013.
+- 2. über elektronische Zustelldienste nach den Bestimmungen des 3. Abschnitts des Zustellgesetzes – ZustG, BGBl. Nr. 200/1982, in der Fassung BGBl. I Nr. 33/2013.
 - 3. im Wege des elektronischen Aktes oder
 - 4. mit auf der Website www.vfgh.gv.at abrufbaren elektronischen Formblättern.
 (2) Für Eingaben an den Verfassungsgerichtshof (Abs. 1) sind die auf der Website www.vfgh.gv.at kundgemachten Formblätter zu verwenden, die auch für die Einbringung gem. Abs. 1 Z 1 iVm Abs. 4 zur Verfügung stehen. Die Schriftsätze dürfen auch ohne Verwendung der Formblätter eingebracht werden, wenn sie den in den Formblättern vorgedruckten Text sowie dieselben Überschriften zu den Schreibfeldern und Feldgruppen mit demselben Aufbau, derselben Nummerierung und derselben Abfolge enthalten; diese Bestandteile des Schriftsatzes müssen in Druckform erstellt sein.
-(3) Werden mit einem Schriftsatz mehrere Beilagen vorgelegt, so sind diese als getrennte Anhänge zu übermitteln. Schriftsätze von Behörden sind mit Amtssignatur (§ 19 des EGovernment-Gesetzes, BGBl. I Nr. 10/2004, zuletzt geändert durch BGBl. I Nr. 83/2013) zu versehen. Gemäß Abs. 1 Z 4 eingebrachte Schriftsätze sind mit einer Signatur im Sinne des § 2 Z 3a Signaturgesetz zu versehen.
+(3) Werden mit einem Schriftsatz mehrere Beilagen vorgelegt, so sind diese als getrennte Anhänge zu übermitteln. Schriftsätze von Behörden sind mit Amtssignatur (§ 19 des EGovernment-Gesetzes, BGBl. I Nr. 10/2004, in der Fassung BGBl. I Nr. 50/2016) zu versehen. Gemäß Abs. 1 Z 4 eingebrachte Schriftsätze sind mit einer Signatur gemäß Art. 3 Z 12 der Verordnung (EU) Nr. 910/2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, ABl. Nr. L 257 vom 28.8.2014 S. 73, in der Fassung der Berichtigung ABl. Nr. L 257 vom 29.1.2015 S. 19, zu versehen.
 (4) Wer Schriftsätze oder Beilagen zu Schriftsätzen im Wege des elektronischen Rechtsverkehrs (Abs. 1 Z 1) einbringt, hat sich hiefür einer von der Bundesministerin für Justiz auf der Website www.edikte.justiz.gv.at bekannt gemachten Übermittlungsstelle zu bedienen. Die Übermittlungsstelle hat sicherzustellen, dass Schriftsätze und Beilagen zu Schriftsätzen nur dann übernommen und weiterverarbeitet werden, wenn sie der Schnittstellenbeschreibung (Abs. 5) entsprechen.
 (5) Hinsichtlich des elektronischen Rechtsverkehrs (§ 1 Abs. 1 Z 1) hat der Präsident eine Beschreibung der Art der Datenübermittlung, der vollständigen Datenstruktur, der zulässigen Beilagenformate einschließlich der Regeln über die Feldinhalte und den höchstzulässigen Umfang für alle Dokumentarten (Schnittstellenbeschreibung) auf der Website www.vfgh.gv.at bekannt zu machen. Dokumente, die im Wege des elektronischen Rechtsverkehrs (§ 1 Abs. 1 Z 1) eingebracht bzw. übermittelt werden, haben der Schnittstellenbeschreibung zu entsprechen.
 (6) Hat die Übermittlungsstelle (Abs. 4) die Daten der Eingabe zur Weiterleitung an die Bundesrechenzentrum GmbH übernommen, so hat sie dies dem Einbringer sofort mitzuteilen und den Zeitpunkt (Tag und Uhrzeit) dieser Rückmeldung zu protokollieren; dieses Datum ist mit den Daten der Eingabe zu übermitteln. Die Bundesrechenzentrum GmbH hat zu protokollieren, wann die Daten der Eingabe bei ihr eingelangt sind.
@@ -86,29 +86,29 @@ language_status: "official"
 (9) Die Geschäftsstelle hat die Richtigkeit der automatisch aus den Formblättern und Schriftsätzen gewonnenen Daten, die für Verzeichnisse oder der automatisierten Weiterverwendung dienen (Metadaten), anhand der ihr zur Verfügung stehenden Unterlagen zu überprüfen und erforderlichenfalls richtigzustellen bzw. zu ergänzen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40154118","since":"2013-04-08"} -->
+<!-- {"label":"§ 8","id":"NOR40186528","since":"2016-08-23","amended_by":"BGBl. II Nr. 235/2016"} -->
 
 **Ausfertigungen**
 § 8. (1) Ausfertigungen von Erledigungen des Verfassungsgerichtshofes und Kopien von Schriftsätzen und Beilagen zu Schriftsätzen können nach Maßgabe der technischen Möglichkeiten durch Anwendung eines Verfahrens im Sinne des § 7 Abs. 1 Z 1 bis 4 elektronisch übermittelt werden. Unbeschadet der Wirksamkeit der elektronischen Übermittlung sind Erledigungen auf Antrag im Einzelfall auch in Papierform auszufertigen.
 (2) Bei Ausfertigungen von Erledigungen des Verfassungsgerichtshofes und Kopien von Schriftsätzen und Beilagen zu Schriftsätzen, die im Wege des elektronischen Rechtsverkehrs übermittelt werden, dient der Anschriftcode zur Bezeichnung des Empfängers. Bedient sich ein Teilnehmer am elektronischen Rechtsverkehr mehrerer Übermittlungsstellen, so sind Ausfertigungen von Erledigungen und Kopien von Schriftsätzen und von Beilagen über jene Übermittlungsstelle elektronisch zu übermitteln, die vom Teilnehmer zuletzt beauftragt wurde. Die Übermittlungsstelle hat der Bundesrechenzentrum GmbH den Zeitpunkt der Beauftragung bekannt zu geben.
 (3) Die Übermittlungsstelle hat das Datum (Tag und Uhrzeit), an dem die Daten von Ausfertigungen von Erledigungen und von Kopien von Schriftsätzen und Beilagen in den elektronischen Verfügungsbereich des Empfängers gelangt sind, zu protokollieren und der Bundesrechenzentrum GmbH zur Weiterleitung an den Verfassungsgerichtshof zu übermitteln. Das Datum (Tag und Uhrzeit), an dem die Daten vom Empfänger tatsächlich übernommen wurden, ist ebenfalls zu protokollieren und auf Anfrage dem Verfassungsgerichtshof bekannt zu geben; dieses Protokoll ist mindestens drei Jahre lang aufzubewahren.
-(4) Ausfertigungen von Erledigungen des Verfassungsgerichtshofs sind mit einer elektronischen Signatur zu versehen, die § 19 des EGovernment-Gesetzes, BGBl. I Nr. 10/2004, zuletzt geändert durch BGBl. I Nr. 83/2013, zu entsprechen hat. Sie hat einen Zusatz auf die Gerichtsfunktion zu enthalten und ist auf der Website www.vfgh.gv.at mit den Angaben entsprechend dem vorhergehenden Satz zu veröffentlichen. Diese Gerichtssignatur ist ausschließlich für gerichtliche Erledigungen des Verfassungsgerichtshofs zu verwenden.
+(4) Ausfertigungen von Erledigungen des Verfassungsgerichtshofs sind mit einer elektronischen Signatur zu versehen, die § 19 des EGovernment-Gesetzes, BGBl. I Nr. 10/2004, in der Fassung BGBl. I Nr. 50/2016, zu entsprechen hat. Sie hat einen Zusatz auf die Gerichtsfunktion zu enthalten und ist auf der Website www.vfgh.gv.at mit den Angaben entsprechend dem vorhergehenden Satz zu veröffentlichen. Diese Gerichtssignatur ist ausschließlich für gerichtliche Erledigungen des Verfassungsgerichtshofs zu verwenden.
 (5) Jede Verwendung der elektronischen Signatur des Verfassungsgerichtshofs ist automationsunterstützt in einem Protokoll, das den Namen des Anwenders ausweist, festzuhalten. Dieses Protokoll ist aufzubewahren (§ 11).
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40154119","since":"2013-04-08"} -->
+<!-- {"label":"§ 9","id":"NOR40186529","since":"2016-08-23","amended_by":"BGBl. II Nr. 235/2016"} -->
 
 **Vorlage elektronischer Akten**
-§ 9. (1) Soweit von einer Behörde Akten vorzulegen sind und diese elektronisch erzeugt und elektronisch genehmigt wurden, sind diese dem Verfassungsgerichtshof elektronisch vorzulegen. § 21 EGovernment-Gesetz, BGBl. I Nr. 10/2004, zuletzt geändert durch BGBl. I Nr. 83/2013, gilt.
+§ 9. (1) § 21 des EGovernment-Gesetzes, BGBl. I Nr. 10/2004, in der Fassung BGBl. I Nr. 50/2016, gilt.
 (2) Für Zwecke des elektronischen Aktenverkehrs des Verfassungsgerichtshofs mit Ausnahme der Justizverwaltung mit anderen Behörden im Wege des Elektronischen Aktes ist ausschließlich die Geschäftsstelle des Verfassungsgerichtshofs als Ansprechpartner vorzusehen. Der Präsident bestimmt jeweils im Einvernehmen mit der Vizepräsidentin oder sonstigen mit Aufgaben der Justizverwaltung oder der Leitung des Evidenzbüros betrauten Mitgliedern, inwieweit diese für diese Zwecke im Bereich der elektronischen Aktenführung als Ansprechpartner aufscheinen.
 (3) Werden Akten von einer Behörde teilweise elektronisch entsprechend Abs. 1, teilweise in schriftlicher Form vorgelegt, so ist sowohl der elektronischen als auch der schriftlichen Aktenvorlage ein Verzeichnis anzuschließen, aus dem die Art der Vorlage und die Ordnung der Akten hervorgeht.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40154120","since":"2013-04-08"} -->
+<!-- {"label":"§ 10","id":"NOR40186530","since":"2016-08-23","amended_by":"BGBl. II Nr. 235/2016"} -->
 
 **Akteneinsicht**
 § 10. (1) Der Partei oder ihrem Vertreter ist Einsicht in elektronische Akten mit Terminals zu gewähren, die in den Räumlichkeiten der Geschäftsstelle oder besonders dafür bestimmten Räumlichkeiten des Verfassungsgerichtshofs zur Verfügung gestellt werden. Die Geschäftsstelle hat die erforderliche Unterstützung bei der technischen Bedienung zu leisten. Die Ermöglichung der Akteneinsicht kann auch durch die Aushändigung von Ausdrucken gem. Abs. 2 erfolgen.
-(2) Auf Verlangen ist von der Geschäftsstelle ein Ausdruck vom Akteninhalt herzustellen, aus dem der Zeitpunkt der Erstellung hervorgeht und der mit einer Signatur zu versehen ist, die einer fortgeschrittenen elektronischen Signatur im Sinne des § 2 Z 3 Signaturgesetz, BGBl. I Nr. 190/1999, zuletzt geändert durch BGBl. I Nr. 75/2010, entspricht. Der Ausdruck erfolgt auf Kosten des Verfassungsgerichtshofs, soweit es sich nicht um Akten anderer Behörden (außer im Falle des Abs. 1 letzter Satz) handelt.
+(2) Auf Verlangen ist von der Geschäftsstelle ein Ausdruck vom Akteninhalt herzustellen, aus dem der Zeitpunkt der Erstellung hervorgeht und der mit einer Signatur zu versehen ist, die einer fortgeschrittenen elektronischen Signatur gemäß Art. 3 Z 11 der Verordnung (EU) Nr. 910/2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, ABl. Nr. L 257 vom 28.8.2014 S. 73, in der Fassung der Berichtigung ABl. Nr. L 257 vom 29.1.2015 S. 19, entspricht. Der Ausdruck erfolgt auf Kosten des Verfassungsgerichtshofs, soweit es sich nicht um Akten anderer Behörden (außer im Falle des Abs. 1 letzter Satz) handelt.
 (3) Interne Aktenstücke und von anderen Behörden von der Akteneinsicht ausgenommene Aktenstücke sind im elektronischen Akt so zu führen, dass diese bei einer Einsicht gem. Abs. 1 oder in einem Ausdruck gem. Abs. 2 nicht eingesehen werden können. Interne Aktenstücke sind im Aktenspiegel in einer der Einsicht zugänglichen Weise erst mit der Erledigung zu verzeichnen.
 
 ## § 11
