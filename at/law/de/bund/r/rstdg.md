@@ -870,7 +870,7 @@ Ein festes Gehalt gebührt:
 § 66 Abs. 3 erster Satz ist anzuwenden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40179157","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 68","id":"NOR40185738","since":"2016-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Dienstzulage**
 § 68. Eine ruhegenussfähige Dienstzulage gebührt folgenden Richterinnen und Richtern im nachgenannten Ausmaß:
@@ -883,7 +883,7 @@ Ein festes Gehalt gebührt:
 - 7. Präsidentin oder Präsident eines Gerichtshofes erster Instanz, soweit er nicht unter Z 8 angeführt ist 940,1 €,
 - 8. a) Präsidentin oder Präsident des Landesgerichtes für Zivilrechtssachen Wien,
 - b) Präsidentin oder Präsident des Landesgerichtes für Strafsachen Wien 1 170,0 €,
-- 9. Vizepräsidention oder Vizepräsident eines Oberlandesgerichtes, des Bundesverwaltungsgerichtes und des Bundesfinanzgerichtes 860,0 €,
+- 9. Vizepräsidentin oder Vizepräsident eines Oberlandesgerichtes, des Bundesverwaltungsgerichtes und des Bundesfinanzgerichtes 860,0 €,
 - 10. für die Leitung der Controllingstelle des Bundesverwaltungsgerichtes 600,7 €.
 
 ## § 68a
@@ -1132,6 +1132,17 @@ zu gewähren. Auf die Ermäßigung des regelmäßigen Dienstes ist § 76c Abs. 1
 (6) Die Zeit des Frühkarenzurlaubs ist in dienst-, besoldungs- und pensionsrechtlicher Hinsicht wie eine Karenz nach dem VKG zu behandeln.
 (7) Die Inanspruchnahme eines Frühkarenzurlaubs durch eine Person für dasselbe Kind (dieselben Kinder) ist nur einmal zulässig.
 
+## § 75g
+<!-- {"label":"§ 75g","id":"NOR40185746","since":"2016-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
+
+**Herabsetzung der Auslastung aufgrund von Krankheit**
+§ 75g. (1) Der regelmäßige Dienst der Richterin oder des Richters kann auf ihren oder seinen Antrag nach einem längeren Krankenstand bis auf die Hälfte herabgesetzt werden, wenn der Verwendung im beantragten Ausmaß keine wichtigen dienstlichen Interessen entgegenstehen. Ein längerer Krankenstand liegt vor, wenn die Dienstverhinderung durch Krankheit oder Unfall ununterbrochen länger als 91 Kalendertage dauert. Die Richterin oder der Richter hat eine ärztliche Bestätigung betreffend die Dienstfähigkeit sowie eine zeitliche Perspektive über die mögliche Dauer der eingeschränkten Dienstfähigkeit vorzulegen. Eine Herabsetzung ist längstens für die Dauer von zwei Jahren zulässig, wobei Verlängerungen um bis zu zwei weitere Jahre möglich sind, wenn die Richterin oder der Richter der Vertrauensärztin oder dem Vertrauensarzt der Dienstbehörde jeweils ein entsprechendes ärztliches Gutachten über die Dienstfähigkeit vorlegt. Auf eine neue Erkrankung oder eine neuerliche Verschlechterung des Gesundheitszustandes, der ein längerer Krankenstand vorausgegangen ist, sind Zeiten einer vorangegangenen Herabsetzung nicht anzurechnen. Eine neue Erkrankung oder eine neuerliche Verschlechterung des Gesundheitszustandes liegt vor, wenn seit dem Ende der letzten Herabsetzung ein Zeitraum von zumindest zwei Jahren vergangen ist.
+(2) Ist die Richterin oder der Richter aufgrund einer sonstigen nicht heilbaren Erkrankung dauerhaft nicht mehr voll dienstfähig, kann der regelmäßige Dienst auf ihren oder seinen Antrag auch ohne vorangegangenen längeren Krankenstand bis auf die Hälfte herabgesetzt werden, wenn der Verwendung im beantragten Ausmaß keine wichtigen dienstlichen Interessen entgegenstehen. Die Richterin oder der Richter hat der Vertrauensärztin oder dem Vertrauensarzt der Dienstbehörde ein ärztliches Gutachten betreffend die Dienstfähigkeit vorzulegen.
+(3) Auf Anordnung der Dienstbehörde hat sich die Richterin oder der Richter weiteren ärztlichen Untersuchungen zu unterziehen.
+(4) Auf Antrag der Richterin oder des Richters ist die Herabsetzung vorzeitig zu beenden.
+(5) Tritt innerhalb von sechs Monaten nach Herabsetzung der regelmäßigen Wochendienstzeit abermals eine Dienstverhinderung durch Krankheit ein, gilt sie als Fortsetzung der früheren Dienstverhinderung.
+(6) Die Bemessungsbasis für die Ansprüche bei Dienstverhinderung gemäß § 13c Abs. 1 GehG wird durch eine Herabsetzung gemäß Abs. 1 nicht verändert.
+
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12114076","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
@@ -1176,10 +1187,10 @@ bis auf die Hälfte zu ermäßigen (Herabsetzung der Auslastung).
 (5) Soweit für eine neuerliche Herabsetzung der Auslastung nur mehr weniger als ein Jahr zur Verfügung steht, kann abweichend vom § 76a Abs. 2 die Auslastung für diesen kürzeren Zeitraum herabgesetzt werden.
 
 ## § 76d
-<!-- {"label":"§ 76d","id":"NOR40159745","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 76d","id":"NOR40185740","since":"2016-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 § 76d. (1) Der Monatsbezug und die Aufwandsentschädigung des Richters nach den §§ 68c oder 170a gebühren im aliquoten Ausmaß, wenn
-- 1. seine Auslastung nach den §§ 75e, 76a, 76b oder 76e herabgesetzt worden ist oder
+- 1. seine Auslastung nach den §§ 75e, 75g, 76a, 76b oder 76e herabgesetzt worden ist oder
 - 2. er eine Teilauslastung nach dem MSchG oder nach dem VKG in Anspruch nimmt.
 Diese Verminderung wird abweichend vom § 6 des Gehaltsgesetzes 1956 für den Zeitraum wirksam, für den die Maßnahme nach der Z 1 oder 2 gilt.
 (2) Für den Zeitraum der Herabsetzung der Auslastung oder der Teilauslastung umfaßt die Bemessungsgrundlage des Pensionsbeitrages nach § 22 des Gehaltsgesetzes 1956 die nach Abs. 1 aliquotierten Bezüge, für den Zeitraum der gänzlichen Dienstfreistellung nach § 75e Abs. 1 Z 2 ist kein Pensionsbeitrag zu leisten.
@@ -1187,7 +1198,7 @@ Diese Verminderung wird abweichend vom § 6 des Gehaltsgesetzes 1956 für den Ze
 - 1. an die Stelle des Begriffes der Herabsetzung der regelmäßigen Wochendienstzeit der Begriff der Herabsetzung der Auslastung und
 - 2. an die Stelle des Begriffes der Teilzeitbeschäftigung der Begriff der Teilauslastung treten.
 (4) Ein Zuschlag gemäß § 16 Gehaltsgesetz 1956 für zusätzliche Dienstleistungen (zB auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft) gebührt nur dann, wenn damit das Ausmaß des regelmäßigen Dienstes bei voller Auslastung überschritten wird.
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 140/2011)
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 140/2011)
 
 ## § 76e
 <!-- {"label":"§ 76e","id":"NOR40159761","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
@@ -1641,10 +1652,10 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 § 131. Gegen den Einstellungsbeschluß des Oberlandesgerichtes kann der Disziplinaranwalt Beschwerde an den Obersten Gerichtshof erheben, sofern er nicht die Einstellung selbst beantragt oder ihr zugestimmt hat.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR40134101","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 132","id":"NOR40185744","since":"2016-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Mündliche Verhandlung**
-§ 132. (1) Den Tag der mündlichen Verhandlung hat der Vorsitzende des Disziplinarsenates zu bestimmen und dem Disziplinaranwalt mitzuteilen. Zur mündlichen Verhandlung sind der Beschuldigte unter Übermittlung eines Verzeichnisses der Mitglieder und der Ersatzmitglieder des Disziplinarsenates sowie sein Verteidiger zu laden. Die Ladung ist den Parteien spätestens zwei Wochen vor dem Verhandlungstermin zuzustellen.
+§ 132. (1) Den Tag der mündlichen Verhandlung hat der Vorsitzende des Disziplinarsenates zu bestimmen und dem Disziplinaranwalt mitzuteilen. Zur mündlichen Verhandlung sind der Beschuldigte unter Übermittlung eines Verzeichnisses der Mitglieder und der Ersatzmitglieder des Disziplinarsenates sowie sein Verteidiger zu laden. Die Ladung ist den Parteien spätestens zwei Wochen vor dem Verhandlungstermin zuzustellen. Die Dienstbehörde ist von der mündlichen Verhandlung zu verständigen.
 (2) Zur mündlichen Verhandlung können vom Vorsitzenden auch Zeugen und Sachverständige geladen oder andere Beweismittel beigeschafft werden.
 (3) Der Vorsitzende hat die mündliche Verhandlung zu eröffnen, zu leiten und zu schließen. Erforderlichenfalls kann er die Fortsetzung der mündlichen Verhandlung auf einen anderen Tag verlegen. Er kann das Wort erteilen und es demjenigen entziehen, der seinen Anordnungen nicht Folge leistet. Er hat die Vernehmungen durchzuführen und die Entscheidungen des Senates zu verkünden. Er hat die zur Aufrechterhaltung der Ruhe und Ordnung bei der mündlichen Verhandlung notwendigen Verfügungen zu treffen.
 
@@ -1704,12 +1715,13 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 (3) Die Niederschriften sind vom Vorsitzenden und vom Schriftführer zu unterschreiben.
 
 ## § 139
-<!-- {"label":"§ 139","id":"NOR40048444","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 139","id":"NOR40185745","since":"2016-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Rechtsmittel gegen das Erkenntnis**
 § 139. (1) Gegen das Erkenntnis des Oberlandesgerichtes kann vom Beschuldigten und vom Disziplinaranwalt wegen des Ausspruches über Schuld, Strafe und den Kostenersatz Berufung an den Obersten Gerichtshof erhoben werden.
 (2) In der Berufung sind die Umstände, durch die sie begründet werden soll, bestimmt anzugeben.
 (3) Die Berufung hat aufschiebende Wirkung.
+(4) Wurde gegen das Disziplinarerkenntnis Berufung erhoben, sind die andere Partei und die Dienstbehörde unverzüglich davon in Kenntnis zu setzen.
 
 ## § 140
 <!-- {"label":"§ 140","id":"NOR40048445","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -2617,7 +2629,7 @@ Es beträgt:
 § 206. Im Übrigen ist der Allgemeine Teil des BDG 1979 mit Ausnahme des 5. Unterabschnitts und 5a. Unterabschnitts des 6. Abschnitts, des 7. und des 8. Abschnitts sinngemäß anzuwenden. Nicht anzuwenden sind die §§ 4, 22, 43, 43a, 53a, 65 und 78e BDG 1979.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR40159756","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 207","id":"NOR40185754","since":"2016-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **5. Teil**
 **Sonderbestimmungen für Richterinnen und Richter des Bundesverwaltungsgerichts und des Bundesfinanzgerichts**
@@ -2630,6 +2642,7 @@ Es beträgt:
 - 5. Abweichend von Z 2 und 3 müssen die Richterinnen und Richter des Bundesfinanzgerichts ein einschlägiges Hochschulstudium, das dem Studium des österreichischen Rechts (§ 2a) in qualitativer und quantitativer Hinsicht entspricht, abgeschlossen haben und über eine fünfjährige einschlägige Berufserfahrung verfügen.
 (2) Vor der Ernennung der Präsidentin oder des Präsidenten oder der Vizepräsidentin oder des Vizepräsidenten ist die betreffende Planstelle von der Bundeskanzlerin oder vom Bundeskanzler, vor der Ernennung einer Richterin oder eines Richters von der Präsidentin oder vom Präsidenten zur allgemeinen Bewerbung auszuschreiben. Die Ausschreibung hat möglichst drei Monate vor, spätestens jedoch innerhalb eines Monats nach Freiwerden der Planstelle zu erfolgen.
 (3) Die Ausschreibung ist auf der beim Bundeskanzleramt eingerichteten Website „Karriere Öffentlicher Dienst“ und zusätzlich im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen. Die Ausschreibung kann daneben auch auf andere geeignete Weise verlautbart werden.
+(4) Spätere Ernennungen gemäß § 25 Abs. 1 können bei Vorliegen der Voraussetzungen gemäß Abs. 1 Z 1 und Z 2 erfolgen, wenn die Richterin oder der Richter des Bundesverwaltungs- oder des Bundesfinanzgerichtes, eines Landesverwaltungsgerichtes oder des Verwaltungsgerichtshofes eine tatsächliche Dienstzeit von fünf Jahren als Richterin oder Richter zurückgelegt hat. Die in § 72 Abs. 5 angeführten Zeiten sind nicht einzurechnen.
 
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40159757","since":"2014-01-01"} -->
