@@ -211,7 +211,7 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
 - 5. bei den Landesschulräten je drei, und zwar je einer für
   - a) die beim Landesschulrat und den nachgeordneten Dienststellen verwendeten Bundesbediensteten, ausgenommen die an Schulen und Schülerheimen verwendeten Bundeslehrerinnen oder Bundeslehrer und,Bundeserzieherinnen oder Bundeserzieher
   - b) die Bundeslehrerinnen oder Bundeslehrer an den dem Landesschulrat unterstehenden allgemeinbildenden Schulen und die Bundeserzieherinnen oder Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schülerinnen oder Schüler dieser Schulen bestimmt sind,
-  - c) die Bundeslehrerinnen oder Bundeslehrer an den dem Landesschulrat unterstehenden berufsbildenden Schulen und Anstalten der Lehrerbildung und der Erzieherbildung sowie die Bundeserzieherinnen oder Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
+  - c) die Bundeslehrerinnen oder Bundeslehrer an den dem Landesschulrat unterstehenden berufsbildenden Schulen und die Bundeserzieherinnen oder Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
 - 6. beim Bundesministerium für Gesundheit für die der Österreichischen Agentur für Gesundheit und Ernährungssicherheit GmbH zur dauernden Dienstleistung zugewiesenen Bundesbediensteten,
 - 7. beim Bundesministerium für Finanzen fünf, und zwar je einer für die Bediensteten der der Steuer- und Zollkoordination unterstehenden Dienststellen in der
   - a) Region Wien,
