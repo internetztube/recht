@@ -13,14 +13,14 @@ language_status: "official"
 # Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen; Bekanntmachung der Lehrpläne für den Religionsunterricht
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40129097","since":"2011-09-01","amended_by":"BGBl. II Nr. 170/2011"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40186896","since":"2016-09-01","amended_by":"BGBl. II Nr. 240/2016"} -->
 
 § 1. Für die nachstehend genannten technischen, gewerblichen und kunstgewerblichen Fachschulen werden die in der jeweils angeführten Anlage enthaltenen Lehrpläne (mit Ausnahme der Lehrpläne für den Religionsunterricht) erlassen:
 (Anm.: Z 1 bis 6 aufgehoben durch BGBl. II Nr. 106/2009)
 (Anm.: Z 7aufgehoben durch BGBl. II Nr. 283/2003)
 (Anm.: Z 8 bis 12 aufgehoben durch BGBl. II Nr. 106/2009)
 (Anm.: Z 13 aufgehoben durch BGBl. II Nr. 170/2011)
-- 14. Fachschule für Uhrmacher (Anlagen 1A und 1A.6.2)
+(Anm.: Z 14 aufgehoben durch BGBl. II Nr. 240/2016)
 (Anm.: Z 15 aufgehoben durch BGBl. II Nr. 283/2003)
 (Anm.: Z 16 aufgehoben durch BGBl. II Nr. 170/2011)
 (Anm.: Z 17 bis 19 aufgehoben durch BGBl. II Nr. 106/2009)
@@ -31,7 +31,7 @@ Bekleidungstechnik (Anlagen 1B und 1B.5.3)
 - 24. Fachschule für Textiltechnik – Ausbildungszweig:
 Maschinstickerei (Anlagen 1B und 1B.5.4)
 - 25. Fachschule für Textilchemie (Anlagen 1B und 1B.5.5)
-- 26. Fachschule für Mode (Anlage 1B.5.6)
+(Anm.: Z 26 aufgehoben durch BGBl. II Nr. 340/2015)
 - 27. Fachschule für Mode und Bekleidungstechnik für Hörbehinderte (Anlage 1B.5.7)
 (Anm.: Z 28 bis 33 aufgehoben durch BGBl. II Nr. 285/2009)
 (Anm.: Z 34 aufgehoben durch BGBl. II Nr. 283/2003)
@@ -41,8 +41,7 @@ Maschinstickerei (Anlagen 1B und 1B.5.4)
 (Anm.: Z 41 aufgehoben durch BGBl. II Nr. 283/2003)
 (Anm.: Z 42 aufgehoben durch BGBl. II Nr. 285/2009)
 (Anm.: Z 43 aufgehoben durch BGBl. II Nr. 283/2003)
-- 44. Hotelfachschule (Anlage 1D)
-- 45. Tourismusfachschule (Anlage 1E)
+(Anm.: Z 44 und 45 aufgehoben durch BGBl. II Nr. 340/2015)
 (Anm.: Z 46 bis 55 aufgehoben durch BGBl. II Nr. 283/2003)
 (Anm.: Z 56 bis 62 aufgehoben durch BGBl. II Nr. 374/1999)
 
