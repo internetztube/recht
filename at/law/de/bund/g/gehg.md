@@ -1814,7 +1814,7 @@ Die im zweiten Satz angeführten Klassenzahlen erhöhen sich bei der Anwendung a
 (11) Die Dienstzulage eines Leiters, dessen Funktion gemäß § 207k BDG 1979 oder § 26a LDG 1984 oder § 26a LLDG 1985 endet, gebührt im Ausmaß von 50 vH des niedrigsten für die jeweilige Verwendungsgruppe und Gehaltsstufe im Abs. 2 in Verbindung mit Abs. 3 oder 4 vorgesehenen Betrages. Eine weitere Erhöhung gemäß Abs. 3 oder 4 findet nicht statt. Der Anspruch auf Dienstzulage erlischt mit Ablauf des zwölften auf das Enden der Funktion folgenden Kalendermonates.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40178951","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 58","id":"NOR40206458","since":"2016-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 § 58. (1) Eine Dienstzulage gebührt
 - 1. den Direktorstellvertretern an Höheren Internatsschulen des Bundes,
@@ -1824,8 +1824,8 @@ Die im zweiten Satz angeführten Klassenzahlen erhöhen sich bei der Anwendung a
 - 5. dem Erziehungsleiter am Schülerheim der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundes-Handelsschule Wien III für Körperbehinderte (Sonderlehranstalt),
 - 6. den Abteilungsvorständen an technischen, gewerblichen und kunstgewerblichen Lehranstalten,
 - 7. den Abteilungsvorständen an höheren land- und forstwirtschaftlichen Lehranstalten,
-- 8. den Abteilungsvorständen an den Schulen zur Ausbildung von Leibeserziehern und Sportlehrern,
-- 9. den Abteilungsvorständen für Übungskindergärten und Übungshorte, die Bildungsanstalten für Kindergartenpädagogik eingegliedert sind,
+- 8. den Abteilungsvorständen an Bundessportakademien,
+- 9. den Abteilungsvorständen für Übungskindergärten und Übungshorte, die Bildungsanstalten für Elementarpädagogik eingegliedert sind,
 - 10. den Abteilungsvorständen für Übungsschülerheime und Übungshorte, die Bildungsanstalten für Sozialpädagogik eingegliedert sind,
 - 11. den Fachvorständen an mittleren und höheren Lehranstalten für wirtschaftliche Berufe, an höheren Lehranstalten für Mode und Bekleidungstechnik und an höheren Lehranstalten für Tourismus (höheren Lehranstalten für Fremdenverkehrsberufe),
 - 12. den Fachvorständen an selbständig geführten Fachschulen für Mode und Bekleidungstechnik und an Fachschulen für Mode und Bekleidungstechnik, die einer anderen Lehranstalt als einer höheren Lehranstalt für Mode und Bekleidungstechnik eingegliedert sind,
@@ -1851,7 +1851,7 @@ Die Zulagenstufe 2 gebührt in der Verwendungsgruppe L 2b 1 ab der Gehaltsstufe 
 (Anm.: Abs. 9 aufgehoben durch BGBl. I Nr. 138/1997)
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40178952","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 59","id":"NOR40206460","since":"2016-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 § 59. (1) Lehrern, die mit der Leitung von Unterrichtsanstalten, mit der pädagogischen Leitung einer Expositur oder mit den im § 58 Abs. 1 angeführten Funktionen betraut sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage, deren Höhe sich nach den Bestimmungen der §§ 57 bzw. 58 richtet; bei Anwendung des § 57 Abs. 1 sind hiebei die Klassen einer Expositur wie die Klassen einer selbständigen Schule zu zählen.
 (2) Lehrern, die mit der Leitung einer Praxisschule, die einer Pädagogischen Hochschule eingegliedert ist, betraut sind, gebührt eine Dienstzulage in der Höhe von 587,5 €.
@@ -1874,7 +1874,7 @@ gebührt für die Dauer dieser Verwendung eine Dienstzulage im Ausmaß der im §
 (8) Kindergärtnerinnen und Horterzieherinnen der Verwendungsgruppe L 2b 1 sowie Erziehern der Verwendungsgruppe L 2b 1, die
 - 1. eine Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) oder eine Befähigungsprüfung für Erzieher aufweisen und
 - 2. als
-  - a) Lehrer für Unterrichtsgegenstände der Didaktik und Praxis an Bildungsanstalten für Kindergartenpädagogik und an Bildungsanstalten für Sozialpädagogik oder
+  - a) Lehrer für Unterrichtsgegenstände der Didaktik und Praxis an Bildungsanstalten für Elementarpädagogik und an Bildungsanstalten für Sozialpädagogik oder
   - b) Übungskindergärtnerinnen oder Übungshorterzieherinnen an Übungskindergärten oder Übungshorten oder Erzieher an Übungs(schüler)heimen oder Übungshorten
 verwendet werden,
 gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie die Zusatzprüfung aus Didaktik abgelegt und eine vierjährige einschlägige Berufs- oder Lehrpraxis zurückgelegt haben. Die Dienstzulage beträgt 350% der im § 58 Abs. 6 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage. Die Aliquotierungsbestimmungen des § 58 Abs. 7 sind anzuwenden.
@@ -1883,7 +1883,7 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
   - b) eine Befähigungsprüfung für Erzieher gemeinsam mit einer Reife- und Diplomprüfung bzw. Reifeprüfung an einer höheren Schule oder eine Reife- und Befähigungsprüfung für Erzieher
 aufweisen und
 - 2. als
-  - a) Lehrer für Unterrichtsgegenstände der Didaktik und Praxis an Bildungsanstalten für Kindergartenpädagogik und an Bildungsanstalten für Sozialpädagogik oder
+  - a) Lehrer für Unterrichtsgegenstände der Didaktik und Praxis an Bildungsanstalten für Elementarpädagogik und an Bildungsanstalten für Sozialpädagogik oder
   - b) Erzieher an Übungs(schüler)heimen oder Übungshorten
 verwendet werden,
 gebührt, sofern nicht Abs. 8 anzuwenden ist, für die Dauer dieser Verwendung eine monatliche Dienstzulage. Die Dienstzulage beträgt im Fall der Z 1 lit. a 200%, im Fall der Z 1 lit. b 400% der im § 58 Abs. 6 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage. Die Aliquotierungsbestimmungen des § 58 Abs. 7 sind anzuwenden.
@@ -1899,7 +1899,7 @@ aufweisen,
   - b) eine Befähigungsprüfung für Sonderkindergärten und Frühförderung
 abgelegt haben,
   - 3. a) als Sonderkindergärtnerinnen und Sonderkindergärtner in der qualifizierten Betreuung behinderter Kinder an Übungskindergärten, Blindeninstituten oder Instituten für Gehörlosenbildung (mit ausbildender Tätigkeit jeweils im Mindestausmaß von zwölf Wochenstunden) oder
-  - b) als Lehrpersonen im Lehrgang für Sonderkindergartenpädagogik
+  - b) als Lehrpersonen im Lehrgang für Inklusive Elementarpädagogik
 verwendet werden,
 - 4. die Zusatzprüfung aus Didaktik abgelegt haben und
 - 5. eine vierjährige einschlägige Berufspraxis, davon eine zweijährige Praxis an Sonderkindergärten, zurückgelegt haben,
@@ -2059,7 +2059,7 @@ der Dienstzulage, die dem Lehrer gemäß § 57 gebühren würde, wenn er Leiter 
 § 59d. Die Dienstzulagen nach den §§ 57 bis 59c, 71 und 71a und die Ergänzungszulagen nach § 58 Abs. 8 sind ruhegenussfähig.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40178955","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 60","id":"NOR40206464","since":"2016-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 § 60. (1) Lehrern
 - 1. der Verwendungsgruppe L 2a 1, die, ohne die Voraussetzungen für eine Anstellung in der Verwendungsgruppe L 2a 2 zu erfüllen, auf einem für
@@ -2086,7 +2086,7 @@ gebührt für die Dauer dieser Verwendung eine Dienstzulage.
 Die Aliquotierungsbestimmungen des § 58 Abs. 7 sind anzuwenden.
 (3) Für die Dauer der betreffenden Verwendung gebührt
 - 1. Lehrern der Verwendungsgruppe L 3, die ohne die im § 58 Abs. 5 Z 3 oder 4 angeführten Befähigungen aufzuweisen in einer der in diesen Bestimmungen angeführten Verwendungen beschäftigt werden und
-- 2. Religionslehrern der Verwendungsgruppe L 3, die an Neuen Mittelschulen, Hauptschulen, Sonderschulen oder Polytechnischen Lehrgängen verwendet werden,
+- 2. Religionslehrern der Verwendungsgruppe L 3, die an Neuen Mittelschulen, Hauptschulen, Sonderschulen oder Polytechnischen Schulen verwendet werden,
 eine Dienstzulage von 52,7 €. Sie erhöht sich bei den an Polytechnischen Schulen verwendeten Lehrern um 44,6 €. Die Aliquotierungsbestimmungen des § 58 Abs. 7 sind anzuwenden.
 (4) Abs. 3 ist auf Lehrer der Verwendungsgruppe L 2b 1, die das Ernennungserfordernis für diese Verwendungsgruppe ausschließlich nach Z 26.2 lit. b oder Z 26.8 der Anlage 1 zum BDG 1979 in der gemäß § 248a Abs. 1 BDG 1979 anzuwendenden Fassung erfüllen, sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage 16,2 € und die für die Verwendung an Polytechnischen Schulen vorgesehene Erhöhung der Dienstzulage 13,2 € beträgt; Abs. 1 ist auf diese Lehrer nicht anzuwenden.
 (5) Erziehern der Verwendungsgruppe L 2b 1 mit der Befähigung und Verwendung als Sondererzieher, die nicht die Voraussetzungen des § 59a Abs. 3 erfüllen, gebührt eine Dienstzulage in halber Höhe der Dienstzulage nach § 59a Abs. 3.
@@ -2354,7 +2354,7 @@ pro Stunde. Auf die für die Höhe dieser Vergütung maßgebende Zahl der Studie
 des Gehalts der Gehaltsstufe 8 der Verwendungsgruppe L 1.
 
 ## § 63b
-<!-- {"label":"§ 63b","id":"NOR40179023","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 63b","id":"NOR40206462","since":"2016-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Abgeltungen im Zusammenhang mit abschließenden Prüfungen**
 § 63b. (1) Der Lehrperson gebührt für die kontinuierliche Betreuung einer abschließenden Arbeit im Verlauf der letzten Schulstufe (§ 37 Abs. 4 Schulunterrichtsgesetz – SchUG, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2010 und § 37 Abs. 4 in Verbindung mit § 69 Abs. 9 Z 2 Schulunterrichtsgesetz für Berufstätige, Kollegs und Vorbereitungslehrgänge – SchUG-BKV, BGBl. I Nr. 33/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2015) eine Abgeltung. Die Abgeltung beträgt im Fall einer
@@ -2363,7 +2363,7 @@ des Gehalts der Gehaltsstufe 8 der Verwendungsgruppe L 1.
 des Referenzbetrages gemäß § 3 Abs. 4 je betreuter Arbeit. Dabei ist der Gehaltsansatz für September des Jahres zugrunde zu legen, in dem das Schuljahr beginnt, in dessen Verlauf die Betreuung stattfindet. Wird eine abschließende Arbeit durch mehrere Lehrpersonen betreut, ist die Abgeltung durch die Anzahl der beteiligten Lehrpersonen zu teilen.
 (2) Die Abgeltung für die Betreuung der abschließenden Arbeiten gemäß Abs. 1 gebührt im Fall des Betreuungswechsels der zunächst betreuenden und der die Betreuung fortsetzenden Lehrperson in Abhängigkeit vom jeweiligen Zeitraum ihrer aufrechten Bestellung zur Betreuerin bzw. zum Betreuer (Bestellungszeitraum) in der Betreuungsphase. Als Betreuungsphase gelten die Kalendermonate September bis April des Schuljahres, in dessen Verlauf die Betreuung stattzufinden hat. Für jeden vom Bestellungszeitraum erfassten Kalendermonat in der Betreuungsphase gebührt je ein Achtel der Abgeltung gemäß Abs. 1. Im Falle des Wechsels während eines Monats gebührt der auf diesen Monat entfallende Betrag den beiden Lehrpersonen anteilig entsprechend der jeweiligen Betreuungsdauer. Einer Lehrperson, welche die Betreuung der abschließenden Arbeit deshalb nicht weiterführen kann, weil eine Schülerin oder ein Schüler diese abbricht, gebührt die anteilige Abgeltung für die Kalendermonate bis zum Abbruch der Arbeit; erfolgt der Abbruch während eines Kalendermonats gebührt der auf diesen Monat entfallende Betrag aliquot.
 (3) Der Lehrperson, die gemäß den geltenden Prüfungsordnungen mit der Abhaltung von Unterrichtseinheiten im Rahmen von Arbeitsgruppen zur Vorbereitung auf die mündliche Prüfung der Abschlussprüfung, der teilzentralen Reifeprüfung oder der teilzentralen Reife- und Diplomprüfung betraut ist, gebührt für jede gehaltene Unterrichtseinheit eine Abgeltung in Höhe von 2,5 von Hundert des Referenzbetrages gemäß § 3 Abs. 4. Arbeitsgruppen dürfen pro Prüfungsgebiet der mündlichen Reifeprüfung oder Reife- und Diplomprüfung zum jeweiligen Haupttermin in der Anzahl gebildet werden, die dem Ergebnis der Teilung der Gesamtzahl der im Prüfungsgebiet zu betreuenden Prüfungskandidatinnen und Prüfungskandidaten durch 20, gegebenenfalls aufgerundet auf die nächste ganze Zahl, entspricht. Die Arbeitsgruppen dürfen im Umfang von bis zu vier Unterrichtseinheiten geführt werden.
-(4) Für die Vorbereitung von Prüfungskandidatinnen und Prüfungskandidaten auf die mündliche Prüfung nach der Klausurprüfung im Rahmen einer Reifeprüfung (Reife- und Diplomprüfung) an Schulen für Berufstätige (Prüfungsordnung AHS-B, BGBl. II Nr. 400/1999, sowie Prüfungsordnung Kollegs und Sonderformen für Berufstätige an BMHS, BGBl. II Nr. 70/2000, in der Fassung der Verordnung BGBl. II Nr. 160/2015), einer Diplomprüfung an der Bildungsanstalt für Kindergartenpädagogik – Kolleg oder einer Diplomprüfung an der Bildungsanstalt für Sozialpädagogik – Kolleg (Prüfungsordnung Kollegs und Sonderformen für Berufstätige an Bildungsanstalten, BGBl. II Nr. 58/2000, in der Fassung der Verordnung BGBl. II Nr. 160/2015) gebührt
+(4) Für die Vorbereitung von Prüfungskandidatinnen und Prüfungskandidaten auf die mündliche Prüfung nach der Klausurprüfung im Rahmen einer Reifeprüfung (Reife- und Diplomprüfung) an Schulen für Berufstätige (Prüfungsordnung AHS-B, BGBl. II Nr. 400/1999, sowie Prüfungsordnung Kollegs und Sonderformen für Berufstätige an BMHS, BGBl. II Nr. 70/2000, in der Fassung der Verordnung BGBl. II Nr. 160/2015), einer Diplomprüfung an der Bildungsanstalt für Elementarpädagogik – Kolleg oder einer Diplomprüfung an der Bildungsanstalt für Sozialpädagogik – Kolleg (Prüfungsordnung Kollegs und Sonderformen für Berufstätige an Bildungsanstalten, BGBl. II Nr. 58/2000, in der Fassung der Verordnung BGBl. II Nr. 160/2015) gebührt
 - 1. Lehrpersonen der Verwendungsgruppen L PH oder L 1 eine Abgeltung von 211,7 € und
 - 2. Lehrpersonen der übrigen Verwendungsgruppen eine Abgeltung von 184,4 €
 für jede Monatswochenstunde je Klasse im Höchstausmaß der vor der Klausurprüfung für sie an dieser Klasse vorgesehenen einschlägigen Unterrichtsstunden. Im Fall einer Unterschreitung des Ausmaßes einer Monatswochenstunde gebührt die Abgeltung im aliquoten Ausmaß entsprechend dem Anteil der tatsächlichen zeitlichen Betreuung.
