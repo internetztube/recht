@@ -107,7 +107,7 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
 § 7. Die vorwissenschaftliche Arbeit besteht aus einer auf vorwissenschaftlichem Niveau zu erstellenden schriftlichen Arbeit über ein Thema gemäß § 3 einschließlich deren Präsentation und Diskussion.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40180967","since":"2016-05-12","amended_by":"BGBl. II Nr. 107/2016"} -->
+<!-- {"label":"§ 8","id":"NOR40180983","since":"2016-09-01","amended_by":"BGBl. II Nr. 107/2016"} -->
 
 **Themenfestlegung, Inhalt und Umfang der vorwissenschaftlichen Arbeit**
 § 8. (1) Die Themenfestlegung hat im Einvernehmen zwischen der Betreuerin oder dem Betreuer der vorwissenschaftlichen Arbeit und der Prüfungskandidatin oder dem Prüfungskandidaten im ersten Semester der vorletzten Schulstufe zu erfolgen. Eine Lehrerin oder ein Lehrer hat grundsätzlich bis zu drei, höchstens jedoch fünf vorwissenschaftliche Arbeiten pro Reifeprüfungsjahrgang und nur solche vorwissenschaftliche Arbeiten zu betreuen, hinsichtlich derer sie oder er über die erforderliche berufliche oder außerberufliche (informelle) Sach- und Fachkompetenz verfügt. Bei der Themenfestlegung ist zu beachten, dass neben umfangreichen Fachkenntnissen auch vorwissenschaftliche Arbeitsweisen unter Beweis gestellt werden sollen. Dafür ist erforderlich, dass unterschiedliche Informationsquellen unter sachgerechter Nutzung sowie der Einsatz neuer Medien und geeigneter Lern- und Arbeitstechniken zielführende Aufschlüsse über den Themenbereich zulassen. Zusammenhängende Sachverhalte sollen selbstständig mit geeigneten Methoden erfasst und unter Zugrundelegung logischer Denkweisen sinnvoll hinterfragt und kritisch problematisiert werden können. Sowohl die schriftliche Arbeit als auch die Präsentation und Diskussion sollen Gelegenheit geben, neben klarer Begriffsbildung auf hohem Niveau differenziertes Ausdrucksvermögen, umfangreiche Kenntnisse, Methodik, Selbstständigkeit sowie Kommunikations- und Diskursfähigkeit unter Beweis zu stellen.
@@ -141,7 +141,7 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
 § 11. Die Prüfungstermine für die standardisierten Prüfungsgebiete (Klausurarbeiten und mündliche Kompensationsprüfungen) werden gemäß § 36 Abs. 4 Z 2 und 3 des Schulunterrichtsgesetzes gesondert verordnet.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40180970","since":"2016-05-12","amended_by":"BGBl. II Nr. 107/2016"} -->
+<!-- {"label":"§ 12","id":"NOR40180984","since":"2016-09-01","amended_by":"BGBl. II Nr. 107/2016"} -->
 
 **Prüfungsgebiete der Klausurprüfung**
 § 12. (1) Die Klausurprüfung umfasst, vorbehaltlich der Sonderbestimmungen des 4. Abschnittes, bei drei Klausurarbeiten je eine schriftliche Klausurarbeit aus folgenden Prüfungsgebieten:
@@ -192,13 +192,13 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
 (3) Die Verwendung eines (elektronischen) Wörterbuches ist zulässig. Der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40139972","since":"2012-09-01"} -->
+<!-- {"label":"§ 16","id":"NOR40180973","since":"2016-09-01","amended_by":"BGBl. II Nr. 107/2016"} -->
 
 **Inhalt und Umfang der Klausurarbeit in den Prüfungsgebieten „Lebende Fremdsprache (achtjährig)“, „Lebende Fremdsprache (sechsjährig)“, Lebende Fremdsprache (vierjährig)“ und „Lebende Fremdsprache (dreijährig)“**
 § 16. (1) Im Rahmen der Klausurarbeit in den Prüfungsgebieten „Lebende Fremdsprache (achtjährig)“, „Lebende Fremdsprache (sechsjährig)“, „Lebende Fremdsprache (vierjährig)“ und „Lebende Fremdsprache (dreijährig)“ ist den Prüfungskandidatinnen und Prüfungskandidaten eine Aufgabenstellung mit vier voneinander unabhängigen Aufgabenbereichen in der betreffenden Sprache schriftlich vorzulegen, wobei Hörtexte zwei Mal abzuspielen sind. Die Aufgabenbereiche, die in voneinander unabhängige Aufgaben gegliedert sein können, haben die rezeptiven Kompetenzen „Lese- und Hörverstehen“ sowie die produktiven Kompetenzen „Sprachverwendung im Kontext und Schreiben“ zu betreffen. Der Aufgabenbereich „Schreiben“ ist in mindestens zwei voneinander unabhängige schriftlich zu bearbeitende Teilaufgaben zu unterteilen. Die Vorlage und Bearbeitung der Aufgabenbereiche hat in der genannten Reihenfolge und in zeitlicher Abfolge voneinander getrennt zu erfolgen.
 (2) Gemäß den lehrplanmäßigen Anforderungen haben im Prüfungsgebiet „Lebende Fremdsprache (achtjährig)“ der Arbeitsumfang des Aufgabenbereiches „Schreibkompetenz“ zirka 650 Wörter (in den nicht standardisierten Fremdsprachen „Kroatisch“, „Slowenisch“, „Ungarisch“ und „Russisch“ zirka 550 Wörter) und die Arbeitszeit 270 Minuten zu betragen, wobei 60 Minuten auf den Aufgabenbereich „Leseverstehen“, 45 Minuten auf den Aufgabenbereich „Hörverstehen“, 45 Minuten auf den Aufgabenbereich „Sprachverwendung im Kontext“ und 120 Minuten auf den Aufgabenbereich „Schreibkompetenz“ zu entfallen haben.
 (3) Gemäß den lehrplanmäßigen Anforderungen haben in den Prüfungsgebieten „Lebende Fremdsprache (sechsjährig)“, „Lebende Fremdsprache (vierjährig)“ und „Lebende Fremdsprache (dreijährig)“ der Arbeitsumfang des Aufgabenbereiches „Schreibkompetenz“ zirka 400 Wörter (in den nicht standardisierten Fremdsprachen „Kroatisch“, „Slowenisch“, „Ungarisch“ und „Russisch“ zirka 350 Wörter) und die Arbeitszeit 270 Minuten zu betragen, wobei 60 Minuten auf den Aufgabenbereich „Leseverstehen“, 40 Minuten auf den Aufgabenbereich „Hörverstehen“, 45 Minuten auf den Aufgabenbereich „Sprachverwendung im Kontext“ und 125 Minuten auf den Aufgabenbereich „Schreibkompetenz“ zu entfallen haben.
-(4) In den standardisierten Fremdsprachen ist die Verwendung von Hilfsmitteln nicht zulässig. In nicht standardisierten Fremdsprachen ist die Verwendung eines (elektronischen) Wörterbuches zulässig, der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
+(4) Die Verwendung von Hilfsmitteln (Wörterbücher, Lexika, elektronische Informationsmedien) ist nicht zulässig; lediglich in nicht standardisierten Fremdsprachen ist im Aufgabenbereich „Schreiben“ die Verwendung eines (elektronischen) Wörterbuches zulässig.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40180974","since":"2016-05-12","amended_by":"BGBl. II Nr. 107/2016"} -->
@@ -316,14 +316,15 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
 (4) Die Wahl der Prüfungsgebiete gemäß Abs. 1 bis 3 sowie deren Bekanntgabe durch die Prüfungskandidatin oder den Prüfungskandidat hat bis 15. Jänner der letzten Schulstufe zu erfolgen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40141681","since":"2012-09-01","amended_by":"BGBl. II Nr. 264/2012"} -->
+<!-- {"label":"§ 28","id":"NOR40180976","since":"2016-09-01","amended_by":"BGBl. II Nr. 107/2016"} -->
 
 **Themenbereiche der mündlichen Teilprüfungen**
 § 28. (1) Die Schulleiterin oder der Schulleiter hat für jedes Prüfungsgebiet der mündlichen Prüfung die jeweiligen Fachlehrerinnen und -lehrer und erforderlichenfalls weitere fachkundige Lehrerinnen und Lehrer zu einer Konferenz einzuberufen. Diese Lehrerinnen- und Lehrerkonferenz hat für jede Abschlussklasse oder -gruppe für jedes Prüfungsgebiet gemäß § 27 Abs. 1 pro Wochenstunde in der Oberstufe drei, jedoch insgesamt höchstens 24 Themenbereiche festzulegen und bis spätestens Ende November der letzten Schulstufe gemäß § 79 des Schulunterrichtsgesetzes kund zu machen.
 (2) Abweichend von Abs. 1 ist durch die Lehrerinnen- und Lehrerkonferenz für die angeführten Prüfungsgebiete folgende Anzahl an Themenbereichen festzulegen:
-- 1. für „Instrumentalunterricht“ sowie „Bildnerisches Gestalten und Werkerziehung“ sechs Themenbereiche,
+- 1. für „Instrumentalunterricht“ (Pflicht- oder Wahlpflichtgegenstand) sowie „Bildnerisches Gestalten und Werkerziehung“ sechs Themenbereiche,
 - 2. für den „Zur Vertiefung und Erweiterung vom Schüler bzw. von der Schülerin besuchter Pflichtgegenstände“ Wahlpflichtgegenstand „Bildnerische Erziehung“ und „Musikerziehung“ zehn Themenbereiche,
-- 3. für „Lebende Fremdsprache (dreijährig)“ sowie für den ergänzenden Wahlpflichtgegenstand „Informatik“ je 12 Themenbereiche (bei jeder weiteren Wochenstunde in der Oberstufe zusätzlich zwei Themenbereiche),
+- 3. für „Lebende Fremdsprache (dreijährig)“, den (schulautonomen) Pflicht-, Frei- oder Wahlpflichtgegenstand Lebende Fremdsprache im Ausmaß von sechs bis neun Wochenstunden sowie den eigenständigen Wahlpflichtgegenstand „Informatik“ je zwölf Themenbereiche (bei schulautonomer Erhöhung der Wochenstundenzahl in Informatik zusätzlich zwei Themenbereiche für jede weitere Wochenstunde),
+- 3a. für „Religion“ je nach Lehrplan zwölf bis 18 Themenbereiche,
 - 4. für „Lebende Fremdsprache (vierjährig)“, „Latein“ (vierjährig), „Griechisch“ sowie „Musikerziehung“ (bei sieben Wochenstunden) und „Bildnerische Erziehung“ (bei sieben Wochenstunden) je 18 Themenbereiche und
 - 5. für „Musikerziehung“ und „Bildnerische Erziehung“ (bei je acht Wochenstunden) je 20 Themenbereiche.
 Wird ein einem Prüfungsgebiet entsprechender Unterrichtsgegenstand um einen von der Prüfungskandidatin oder vom Prüfungskandidaten besuchten „Wahlpflichtgegenstand zur Vertiefung und Erweiterung vom Schüler besuchter Pflichtgegenstände“ ergänzt, so ist die Anzahl der Themenbereiche aliquot zu den Stunden des Unterrichtsgegenstandes und des Wahlpflichtgegenstandes festzulegen.
