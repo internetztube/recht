@@ -19,14 +19,14 @@ language_status: "official"
 § 1. Dieses Gesetz regelt Zuschussleistungen zu den Fernsprechentgelten bestimmter Personen und Institutionen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40125546","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40184987","since":"2016-09-01","amended_by":"BGBl. I Nr. 81/2016"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) „Fernsprechentgelte“ im Sinne dieses Gesetzes sind jene Entgelte, die ein Betreiber eines öffentlichen Kommunikationsdienstes für den Zugang zum öffentlichen Kommunikationsnetz oder für die Erbringung eines Kommunikationsdienstes in Rechnung stellt. Für Zwecke der Umsatzsteuer gilt der Betrag, der auf die Zuschussleistung entfällt, nicht als Entgelt.
-(2) „HaushaltsNettoeinkommen“ im Sinne dieses Gesetzes ist die Summe sämtlicher Einkünfte in Geld oder Geldeswert nach Ausgleich mit Verlusten und vermindert um die gesetzlich geregelten Abzüge. Bei der Ermittlung des HaushaltsNettoeinkommens sind Leistungen auf Grund des Familienlastenausgleichsgesetzes 1967, des Impfschadengesetzes, Kriegsopferrenten, Heeresversorgungsrenten, Opferfürsorgerenten, Verbrechensopferrenten sowie Unfallrenten und das Pflegegeld nicht anzurechnen.
+(2) „HaushaltsNettoeinkommen“ im Sinne dieses Gesetzes ist die Summe sämtlicher Einkünfte in Geld oder Geldeswert nach Ausgleich mit Verlusten und vermindert um die gesetzlich geregelten Abzüge. Bei der Ermittlung des HaushaltsNettoeinkommens sind Leistungen auf Grund des Familienlastenausgleichsgesetzes 1967, des Impfschadengesetzes, Kriegsopferrenten, Heeresversorgungsrenten, Opferfürsorgerenten, Verbrechensopferrenten sowie Unfallrenten und das Pflegegeld nicht anzurechnen. Nicht anzurechnen sind außerdem die Einkünfte der am Standort einer zu pflegenden Person lebenden Pflegeperson, die aus den Einkünften anderer im Haushalt lebender Personen bestritten werden.
 (3) Übersteigt das gemäß Abs. 2 ermittelte „Haushalts-Nettoeinkommen“ die für eine Zuschussleistung maßgebliche Beitragsgrenze, kann der Antragsteller als abzugsfähige Ausgaben geltend machen:
-- 1. den Hauptmietzins einschließlich der Betriebskosten im Sinne des Mietrechtsgesetzes, wobei eine gewährte Mietzinsbeihilfe anzurechnen ist;
-- 2. anerkannte außergewöhnliche Belastungen im Sinne der §§ 34 und 35 des Einkommensteuergesetzes 1988.
+- 1. den Hauptmietzins einschließlich der Betriebskosten im Sinne des Mietrechtsgesetzes, des Wohnungsgemeinnützigkeitsgesetzes und anderer vergleichbarer mieterschützender Gesetze, wobei eine gewährte Mietzinsbeihilfe anzurechnen ist; besteht kein Rechtsverhältnis nach dem Mietrechtsgesetz, dem Wohnungsgemeinnützigkeitsgesetz oder anderen vergleichbaren mieterschützenden Gesetzen, so ist ein monatlicher Pauschalbetrag als Wohnaufwand anzurechnen, welcher auf Basis der Betriebskosten pro m² und der anrechenbaren Wohnungsgröße festzulegen ist.
+- 2. anerkannte außergewöhnliche Belastungen im Sinne der §§ 34 und 35 des Einkommensteuergesetzes 1988. Ausgaben im Zusammenhang mit einer 24-Stunden-Betreuung können auch geltend gemacht werden, wenn der Bezug eines Zuschusses des Sozialministeriumservice zur Unterstützung der 24-Stunden-Betreuung nachgewiesen wird.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40125547","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -67,7 +67,7 @@ sofern das Haushalts-Nettoeinkommen gemäß § 2 Abs. 2 und § 2 Abs. 3 dieser P
 § 5. Die Zuerkennung einer Zuschussleistung ist mit höchstens fünf Jahren zu befristen. Bei Festsetzen der Befristung ist insbesondere Bedacht auf die Art, die Dauer und den Überprüfungszeitraum der in § 3 genannten Anspruchsberechtigung zu nehmen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40184988","since":"2016-08-12","amended_by":"BGBl. I Nr. 81/2016"} -->
+<!-- {"label":"§ 6","id":"NOR40184990","since":"2016-09-01","amended_by":"BGBl. I Nr. 81/2016"} -->
 
 **Höhe der Zuschussleistung sowie Höhe des als Wohnaufwand anzurechnenden Pauschalbetrages**
 § 6. (1) Die Höhe der dem einzelnen Anspruchsberechtigten monatlich zustehenden Zuschussleistung ist vom Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung festzulegen. Dabei sind jedenfalls der voraussichtliche Kreis der Anspruchsberechtigten und die Entwicklung der Fernsprechentgelte, aber auch die vom Bund bisher erbrachten Leistungen, zu berücksichtigen.
