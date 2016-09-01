@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländisches Kinderbildungs- und -betreuungsgesetz 2009
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40009011","since":"2009-01-01"} -->
+<!-- {"label":"§ 1","id":"LBG40018213","since":"2016-09-01","amended_by":"LGBl. Nr. 66/2016"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -25,7 +25,7 @@ language_status: "official"
 - 2. die Verbesserung der Vereinbarkeit von Familie und Beruf, um die faktische Gleichbehandlung und Gleichstellung der Geschlechter zu ermöglichen,
 - 3. die Unterstützung und Ergänzung der Familien in ihren Erziehungs- und Pflegeaufgaben und
 - 4. die Weiterentwicklung des Kinderbetreuungsangebots im Sinne einer qualifizierten Bedarfsplanung.
-(3) Zur Erreichung der Ziele dieses Landesgesetzes dienen auch die Bestimmungen des Burgenländischen Jugendwohlfahrtsgesetzes über die Betreuung von Minderjährigen unter 16 Jahren für einen Teil des Tages durch Tagesmütter oder Tagesväter (Tagesbetreuung).
+(3) Zur Erreichung der Ziele dieses Landesgesetzes dienen auch die Bestimmungen des Burgenländischen Kinder- und Jugendhilfegesetzes über die Betreuung von Minderjährigen unter 16 Jahren für einen Teil des Tages durch Tagesmütter oder Tagesväter (Tagesbetreuung).
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40014551","since":"2013-09-01","amended_by":"LGBl. Nr. 36/2013"} -->
@@ -58,7 +58,7 @@ language_status: "official"
 (3) Im Zusammenhang mit der Kinderbetreuung ist die Führung der Bezeichnungen „Kinderkrippe“, „Kindergarten“ oder „Hort“ alleine oder in Verbindung mit anderen Begriffen nur für Kinderbetreuungseinrichtungen der jeweiligen Organisationsform im Sinne dieses Landesgesetzes zulässig.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40009459","since":"2009-09-01","amended_by":"LGBl. Nr. 67/2009"} -->
+<!-- {"label":"§ 3","id":"LBG40018214","since":"2016-09-01","amended_by":"LGBl. Nr. 66/2016"} -->
 
 **§ 3**
 **Grundsätze**
@@ -69,6 +69,7 @@ language_status: "official"
 (5) Die Rechtsbeziehungen zwischen Eltern und Kindern zum Rechtsträger sind privatrechtlicher Natur.
 (6) Der Rechtsträger kann einen höchstens kostendeckenden Beitrag einheben, wobei der Betrieb einer Kinderbetreuungseinrichtung nicht der Erzielung eines Gewinns dienen darf.
 (7) Für besuchspflichtige Kinder ist ein Elternbeitrag für die halbtägige Inanspruchnahme im Ausmaß von 20 Stunden pro Woche festzusetzen, wobei dieser die im § 8d des Bgld. Familienförderungsgesetzes in der jeweils geltenden Fassung festgelegte Höhe nicht überschreiten darf. Diese Verpflichtung umfasst nicht die Verabreichung von Mahlzeiten oder die Teilnahme an Spezialangeboten (Sportausübung, Fremdsprachenunterricht, musikalische Förderung etc.).
+(8) Für Kinder im vorletzten Jahr vor Schulpflicht ist in den Kindergartenjahren 2016/2017 und 2017/2018 ein ermäßigter oder sozial gestaffelter Elternbeitrag für die halbtägige Inanspruchnahme im Ausmaß von 20 Stunden pro Woche festzusetzen, sofern der Elternbeitrag nicht generell niedrig gehalten ist (max. 65 Euro pro Monat). Abs. 7 zweiter Satz gilt sinngemäß.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG40009014","since":"2009-01-01"} -->
@@ -364,7 +365,7 @@ Wenn eine Kinderbetreuung wegen einer zu geringen Kinderzahl von bis zu vier Kin
 (4) Im Übrigen kann der Rechtsträger unter Bedachtnahme auf die Bestimmungen dieses Gesetzes über Kinderbetreuungseinrichtungen für den Betrieb der Kinderbetreuungseinrichtung nähere Bestimmungen in einer Kinderbetreuungseinrichtungsordnung treffen. Die Kinderbetreuungseinrichtungsordnung ist den Eltern bei der Anmeldung der Kinder für den Besuch der Kinderbetreuungseinrichtung zur Kenntnis zu bringen. Die Eltern sind verpflichtet sich gemäß der Kinderbetreuungseinrichtungsordnung zu verhalten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40014560","since":"2013-09-01","amended_by":"LGBl. Nr. 36/2013"} -->
+<!-- {"label":"§ 24","id":"LBG40018215","since":"2016-09-01","amended_by":"LGBl. Nr. 66/2016"} -->
 
 **§ 24**
 **Aufenthaltsdauer und Besuchspflicht**
@@ -383,7 +384,17 @@ Wenn eine Kinderbetreuung wegen einer zu geringen Kinderzahl von bis zu vier Kin
 (8) Über eine Information sowie einen Bescheid der Bezirksverwaltungsbehörde gemäß Abs. 7 ist die Gemeinde, in der das Kind den Hauptwohnsitz hat, zu verständigen.
 (9) Der Rechtsträger hat den verpflichtenden Besuch der Kinderbetreuungseinrichtung an mindestens vier Tagen pro Woche für mindestens 16 bis 20 Stunden festzulegen.
 (10) Die Besuchspflicht gilt während des Arbeitsjahres gemäß § 16, ausgenommen sind die nach den jeweiligen landesgesetzlichen Vorschriften geregelten schulfreien Tage und Schulferien gemäß § 8 Abs. 3 und 4 Schulzeitgesetz 1985, BGBI. 71, idF BGBl. I Nr. 29/2008, eine allfällige Unbenützbarkeit des Gebäudes sowie die sonstigen im § 8 Abs. 8 leg. cit. angeführten Gründe.
-(11) Die Eltern jener Kinder, für die eine Besuchspflicht besteht, haben dafür Sorge zu tragen, dass ihre Kinder der Besuchspflicht nachkommen. Bei Verletzung der Besuchspflicht hat die Bezirksverwaltungsbehörde die Eltern schriftlich zur Einhaltung der Besuchspflicht aufzufordern. Wird die Besuchspflicht weiter verletzt, hat die Bezirksverwaltungsbehörde die Eltern zu einem Informationsgespräch über Sinn und Rahmenbedingungen der Besuchspflicht vorzuladen. Das Fernbleiben ist nur im Fall einer gerechtfertigten Verhinderung des Kindes zulässig und ist der Kindergartenleitung ohne Aufschub mündlich oder schriftlich unter Angabe des Grundes mitzuteilen. Eine gerechtfertigte Verhinderung liegt insbesondere bei Urlaub (max. drei Wochen), Erkrankung des Kindes oder der Eltern sowie außergewöhnlichen Ereignissen vor.
+(11) Die Eltern jener Kinder, für die eine Besuchspflicht besteht, haben dafür Sorge zu tragen, dass ihre Kinder der Besuchspflicht nachkommen. Bei Verletzung der Besuchspflicht hat die Bezirksverwaltungsbehörde die Eltern schriftlich zur Einhaltung der Besuchspflicht aufzufordern. Wird die Besuchspflicht weiter verletzt, hat die Bezirksverwaltungsbehörde die Eltern zu einem Informationsgespräch über Sinn und Rahmenbedingungen der Besuchspflicht vorzuladen. Das Fernbleiben ist nur im Fall einer gerechtfertigten Verhinderung des Kindes zulässig und ist der Kindergartenleitung ohne Aufschub mündlich oder schriftlich unter Angabe des Grundes mitzuteilen. Eine gerechtfertigte Verhinderung liegt insbesondere bei Urlaub (max. fünf Wochen), Erkrankung des Kindes oder der Eltern sowie außergewöhnlichen Ereignissen vor.
+
+## § 24a
+<!-- {"label":"§ 24a","id":"LBG40018218","since":"2016-09-01","amended_by":"LGBl. Nr. 66/2016"} -->
+
+**§ 24a**
+**Beratungsgespräch zum halbtägigen Besuch im vorletzten Jahr vor Schulpflicht**
+(1) Die Rechtsträger von Kinderbildungs- und -betreuungseinrichtungen haben in den Kindergartenjahren 2016/2017 und 2017/2018 die Anmeldungen von Kindern, die vor dem 1. September des jeweiligen Jahres ihr viertes Lebensjahr vollenden, den Gemeinden, in denen die Kinder ihren Hauptwohnsitz per Stichtag 15. April begründet haben, bis 30. April unter Angabe folgender Daten bekanntzugeben:
+- 1. Name, Geburtsdatum und Wohnadresse des Kindes,
+- 2. Name und Wohnadresse der Eltern.
+(2) Nach Bekanntgabe der Daten gemäß Abs. 1 haben die Gemeinden jene Eltern, deren Kinder nicht bereits für den Besuch in einer Kinderbildungs- und -betreuungseinrichtung angemeldet sind, schriftlich zu einem verpflichtenden Beratungsgespräch einzuladen, welches bis 30. Juni stattzufinden hat. In dem verpflichtenden Beratungsgespräch, bei dem das Kind anwesend sein muss, sind von einer geeigneten Fachperson die positiven Auswirkungen des Besuches einer institutionellen Kinderbildungs- und -betreuungseinrichtung auf die kognitiven, sprachlichen, körperlichen und sozialen Fähigkeiten des Kindes darzulegen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"LBG40009035","since":"2009-01-01"} -->
@@ -447,7 +458,7 @@ Der Rechtsträger einer Kinderbetreuungseinrichtung hat Schülerinnen oder Schü
 (4) Zur Unterstützung der Aufsicht gemäß Abs. 1 in Kinderbetreuungseinrichtungen, in denen Kinder auch in der kroatischen oder ungarischen Sprache betreut werden, hat die Landesregierung je eine Fachberaterin oder einen Fachberater für diese Volksgruppensprachen zu bestellen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40014561","since":"2013-09-01","amended_by":"LGBl. Nr. 36/2013"} -->
+<!-- {"label":"§ 31","id":"LBG40018216","since":"2016-09-01","amended_by":"LGBl. Nr. 66/2016"} -->
 
 **5. Abschnitt**
 **Finanzierung**
@@ -464,12 +475,12 @@ Der Rechtsträger einer Kinderbetreuungseinrichtung hat Schülerinnen oder Schü
 - 1. für eine Kinderkrippengruppe 60 %,
 - 2. für einen eingruppigen Kindergarten oder einen Kindergarten mit nur einer alterserweiterten Kindergartengruppe 50 %,
 - 3. für eine Kindergartengruppe oder eine alterserweiterte Kindergartengruppe eines mehrgruppigen Kindergartens 40 %,
-- 4. für eine Hortgruppe 46 %, wenn mindestens dreimal wöchentlich eine lernbezogene Stunde pro Tag durch eine Lehrkraft mit Eignung zum Unterricht an Volks- oder Hauptschulen stattfindet und
+- 4. für eine Hortgruppe 46 %, wenn mindestens dreimal wöchentlich eine lernbezogene Stunde pro Tag durch eine Lehrkraft mit Eignung zum Unterricht an Volksschulen, Hauptschulen oder Neuen Mittelschulen stattfindet und
 - 5. für eine heilpädagogische Gruppe 40 %.
 (4) Der Landesbeitrag erhöht sich für jede weitere Stunde der Öffnungszeiten der jeweiligen Gruppe um 2,5 % des Ausgangsbeitrags gemäß Abs. 3. Die Anzahl der weiteren Stunden ist jedoch mit höchstens 60 Stunden Öffnungszeit pro Woche begrenzt.
 (5) Wird eine Kinderkrippengruppe, eine Kindergartengruppe oder eine alterserweiterte Kindergartengruppe in Form einer interkommunalen Zusammenarbeit geführt, bei welcher mindestens zwei burgenländische Gemeinden mit jeweils mindestens drei Kindern die Kinderbetreuung in einer gemeinsamen Einrichtung durchführen oder von einem Dritten durchführen lassen (gemeindeübergreifende Kinderbetreuungseinrichtung), erhöht sich der Landesbeitrag für den Personalaufwand gemäß Abs. 3 um 10%.
 (6) Der Landesbeitrag erhöht sich um je 2 % des Ausgangsbeitrags gemäß Abs. 3 für Hortgruppen pro Stunde, wenn eine weitere lernbezogene Stunde pro zusätzlichen Tag zu Abs. 3 Z 5 durch eine Lehrkraft mit Eignung zum Unterricht an Volksschulen, Hauptschulen oder Neuen Mittelschulen stattfindet.
-(7) Der Landesbeitrag erhöht sich um je 1 % des Ausgangsbeitrags gemäß Abs. 3 für alterserweiterte Gruppen pro Stunde, wenn mindestens dreimal, jedoch höchstens fünfmal, wöchentlich eine lernbezogene Stunde pro Tag durch eine Lehrkraft mit Eignung zum Unterricht an Volks- oder Hauptschulen stattfindet.
+(7) Der Landesbeitrag erhöht sich um je 1 % des Ausgangsbeitrags gemäß Abs. 3 für alterserweiterte Gruppen pro Stunde, wenn mindestens dreimal, jedoch höchstens fünfmal, wöchentlich eine lernbezogene Stunde pro Tag durch eine Lehrkraft mit Eignung zum Unterricht an Volksschulen, Hauptschulen oder Neuen Mittelschulen stattfindet.
 (8) Der Landesbeitrag erhöht sich um je 2 % des Ausgangsbeitrags gemäß Abs. 3 für jede Wochenstunde für Gruppen in denen folgende Maßnahmen angeboten oder folgende Voraussetzungen erfüllt werden:
 - 1. für die Führung einer Integrationsgruppe und die Einstellung einer entsprechenden pädagogischen Fachkraft und
 - 2. für die Verabreichung eines Mittagessens, wobei hier diese Maßnahme mit einer Stunde pro Tag pauschaliert ist.
