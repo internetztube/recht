@@ -13,14 +13,14 @@ language_status: "official"
 # Sicherheitsakademie-Bildungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40177698","since":"2016-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40186473","since":"2016-09-01","amended_by":"BGBl. II Nr. 231/2016"} -->
 
 **Bildungsangebote**
 § 1. (1) Der Sicherheitsakademie obliegt die Bereitstellung der Grundausbildung und der Ausbildung von Lehr- und Führungskräften für die Bediensteten des Bundesministeriums für Inneres.
 (2) In folgenden Bereichen ist die Bereitstellung sonstiger Bildungsmaßnahmen für Bedienstete des Bundesministeriums für Inneres der Sicherheitsakademie vorbehalten:
 - 1. Fortbildungen der hauptamtlichen Lehrkräfte;
 - 2. Fortbildungen der Führungskräfte im Bereich der Führungskompetenzen;
-- 3. Aus- und Fortbildungen zum Strahlenschutz, für Gefahrenstoffkunde und im staatlichen Krisen- und Katastrophenschutzmanagement;
+(Anm.: Z 3 aufgehoben durch BGBl. II Nr. 231/2016)
 - 4. Aus- und Fortbildungen für Trainer sowie Multiplikatoren im Rahmen der allgemeinen Fortbildung;
 - 5. Ausbildung der Verbindungsbeamten im Ausland (Polizeiattachés);
 - 6. Aus- und Fortbildungen im Bereich Kompetenzentwicklung.
@@ -76,14 +76,9 @@ language_status: "official"
 § 7. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40177705","since":"2016-01-01"} -->
-
-**Verweisungen**
-§ 8. Verweisungen in dieser Verordnung auf Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
-
-## § 9
-<!-- {"label":"§ 9","id":"NOR40177706","since":"2016-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40186474","since":"2016-09-01","amended_by":"BGBl. II Nr. 231/2016"} -->
 
 **Inkrafttreten**
-§ 9. (1) Diese Verordnung tritt mit 1. Jänner 2016 in Kraft.
+§ 8. (1) Diese Verordnung tritt mit 1. Jänner 2016 in Kraft.
 (2) Gleichzeitig tritt Art. 1 der Verordnung des Bundesministers für Inneres, mit der die Verordnung über den Zugang zu Bildungsangeboten der Sicherheitsakademie – (Sicherheitsakademie-Bildungsverordnung – SIAK-BV) erlassen und die Sicherheitsgebühren-Verordnung geändert wird, BGBl. II Nr. 224/2004, außer Kraft.
+(3) § 1 Abs. 2 und § 8 in der Fassung der Verordnung BGBl. II Nr. 231/2016 treten mit 1. September 2016 in Kraft.
