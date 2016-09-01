@@ -13,7 +13,7 @@ language_status: "official"
 # Schulzeitverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40164225","since":"2014-08-01","amended_by":"BGBl. II Nr. 190/2014"} -->
+<!-- {"label":"§ 1","id":"NOR40186437","since":"2016-09-01","amended_by":"BGBl. II Nr. 223/2016"} -->
 
 **Allgemeine Bestimmungen**
 § 1. (1) Diese Verordnung gilt für die
@@ -24,7 +24,7 @@ language_status: "official"
 - 5. berufsbildenden mittleren und höheren Schulen für Berufstätige,
 - 6. Bauhandwerkerschulen,
 - 7. Schulen für Tourismus,
-- 8. Höhere Lehranstalten für wirtschaftliche Berufe,
+- 8. Schulen für wirtschaftliche Berufe,
 - 9. Höhere land- und forstwirtschaftliche Lehranstalten,
 - 10. Für als Schulen für Berufstätige geführte Kollegs und Lehrgänge an Bildungsanstalten für Kindergartenpädagogik sowie an Bildungsanstalten für Sozialpädagogik.
 (2) Soweit nicht in den folgenden Paragraphen im Hinblick auf die besonderen Erfordernisse der betreffenden Schulart Sonderbestimmungen getroffen werden, gelten die §§ 2 bis 4 des Schulzeitgesetzes 1985 einschließlich der darin enthaltenen Verordnungsermächtigungen für die im Abs. 1 genannten Schularten.
@@ -79,18 +79,18 @@ language_status: "official"
 (4) Für die in Abs. 1 genannten Schulen gelten die Bestimmungen des § 2 Abs. 2 Z 1 lit. b, Abs. 2a und Abs. 4 Z 5 des Schulzeitgesetzes 1985.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40164227","since":"2014-08-01","amended_by":"BGBl. II Nr. 190/2014"} -->
+<!-- {"label":"§ 8","id":"NOR40186438","since":"2016-09-01","amended_by":"BGBl. II Nr. 223/2016"} -->
 
 **Sonderbestimmungen für die Schulen für Tourismus**
-§ 8.
-- 1. Für die Höheren Lehranstalten für Tourismus und die Aufbaulehrgänge für Tourismus beginnt das Schuljahr frühestens am 2. Montag, spätestens am letzten Montag im September. Die Festlegung des jeweiligen Beginns des Schuljahres erfolgt durch die zuständige Schulbehörde. Die Hauptferien dauern 13 Wochen und umfassen auch den vorangehenden Samstag.
-- 2. Für die Hotelfachschulen und die Kollegs für Tourismus beginnt das Schuljahr frühestens am 2. Montag im September und spätestens am 1. Montag im Oktober. Die Hauptferien dauern 17 Wochen und umfassen auch den vorangehenden Samstag.
-- 3. Soweit die Durchführung servierkundlicher Übungen oder die praktische Tätigkeit in der Küche ein Abweichen vom § 3 Abs. 2 des Schulzeitgesetzes 1985 erfordern, ist dies mit Zustimmung der zuständigen Schulbehörde zulässig. Die Zustimmung darf für Schüler bis zum vollendeten 15. Lebensjahr nur bis 20.00 Uhr und für Schüler bis zum vollendeten 18. Lebensjahr nur bis 22.00 Uhr erteilt werden. Für ältere Schüler darf die Zustimmung nach 22.00 Uhr nur ausnahmsweise und unter gleichzeitiger Festlegung eines entsprechend späteren Unterrichtsbeginnes am nächsten Tag erteilt werden.
+§ 8. (1) An den Höheren Lehranstalten für Tourismus dauern die Hauptferien 9 bis 16 Wochen und beginnen frühestens am 1. Samstag im Juni, spätestens zu dem in § 2 Abs. 2 Z 2 des Schulzeitgesetzes 1985 festgelegten Zeitpunkt. Im Rahmen der Gesamtausbildung darf die unterrichtsfreie und praktikumsfreie Zeit während der Hauptferien 21 Wochen nicht überschreiten. Die konkrete Festlegung des Beginns und des Endes der Hauptferien erfolgt für die Gesamtdauer der Ausbildung durch die Schulleiterin oder den Schulleiter nach Anhörung des Schulgemeinschaftsausschusses.
+(2) An den Aufbaulehrgängen für Tourismus und den Tourismusfachschulen dauern die Hauptferien 13 Wochen. Sie beginnen für Schülerinnen und Schüler des I. und II. Jahrganges sowie der 1. und 2. Klasse nach Maßgabe einer Festlegung durch die Schulleiterin oder den Schulleiter nach Anhörung des Schulgemeinschaftsausschusses frühestens am 2. Samstag im Juni, spätestens am letzten Samstag im Juni.
+(3) An den Kollegs für Tourismus und den Hotelfachschulen dauern die Hauptferien 17 Wochen. Sie beginnen für Studierende des 2. Semesters sowie für Schülerinnen und Schüler der 1. und 2. Klasse nach Maßgabe einer Festlegung durch die Schulleiterin oder den Schulleiter nach Anhörung des Schulgemeinschaftsausschusses frühestens am 2. Samstag im Mai, spätestens am 2. Samstag im Juni.
+(4) Soweit der fachpraktische Unterricht an den in Abs. 1, 2 und 3 genannten Schulen ein Abweichen von § 3 Abs. 2 des Schulzeitgesetzes 1985 erfordert, ist dies mit Zustimmung der zuständigen Schulbehörde zulässig. Die Zustimmung darf für Schülerinnen und Schüler bis zum vollendeten 15. Lebensjahr nur bis 20.00 Uhr und für Schülerinnen und Schüler bis zum vollendeten 18. Lebensjahr nur bis 22.00 Uhr erteilt werden. Für ältere Schülerinnen und Schüler darf die Zustimmung nach 22.00 Uhr nur ausnahmsweise und unter gleichzeitiger Festlegung eines entsprechend späteren Unterrichtsbeginnes am nächsten Tag erteilt werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40087000","since":"2007-04-03","amended_by":"BGBl. II Nr. 81/2007"} -->
+<!-- {"label":"§ 9","id":"NOR40186439","since":"2016-09-01","amended_by":"BGBl. II Nr. 223/2016"} -->
 
-**Sonderbestimmungen für die höheren Lehranstalten für wirtschaftliche Berufe**
+**Sonderbestimmungen für die Schulen für wirtschaftliche Berufe**
 § 9. Für die Schüler des III. Jahrganges sowie des 2. Semesters des Kollegs beginnen die Hauptferien am 1. Juni. Für die Schüler des IV. Jahrganges beginnt das Schuljahr am 1. Montag im Oktober.
 
 ## § 10
