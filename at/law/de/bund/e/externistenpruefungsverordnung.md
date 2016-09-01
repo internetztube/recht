@@ -13,7 +13,7 @@ language_status: "official"
 # Externistenprüfungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40186465","since":"2016-08-20","amended_by":"BGBl. II Nr. 230/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40186466","since":"2016-09-01","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Anwendungsbereich**
 § 1. (1) Diese Verordnung gilt für
@@ -40,7 +40,7 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 (6) Zusatzprüfungen zur Reifeprüfung, die in der Form einer Externistenprüfung abgelegt werden, sind als Externistenprüfungen über den Lehrstoff eines Unterrichtsgegenstandes (Abs. 1 Z 1) abzulegen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40186467","since":"2016-08-20","amended_by":"BGBl. II Nr. 230/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40186468","since":"2016-09-01","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Ansuchen um Zulassung zur Externistenprüfung**
 § 2. (1) Der Prüfungskandidat hat das Ansuchen um Zulassung zu einer Externistenprüfung schriftlich bei der Schule, an der die Prüfungskommission ihren Sitz hat, einzubringen. An der Schule müssen die für die gewählte Externistenprüfung erforderlichen Fachprüfer zur Verfügung stehen. Das Ansuchen hat zu enthalten:
@@ -81,7 +81,7 @@ Die Studienberechtigungsprüfung (§ 1 Abs. 5a) ist an der Schule abzulegen, die
 (2) Die Kurse gemäß Abs. 1 dürfen für ein Prüfungsgebiet das Ausmaß von insgesamt 20 Unterrichtsstunden nicht überschreiten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40186471","since":"2016-08-20","amended_by":"BGBl. II Nr. 230/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40186472","since":"2016-09-01","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Voraussetzung für die Zulassung zur Externistenprüfung**
 § 3. (1) Grundvoraussetzung für die Zulassung zur Ablegung einer Externistenprüfung ist, daß der Prüfungskandidat zum (ersten) Prüfungstermin nicht jünger ist als ein Schüler bei Absolvierung des betreffenden Bildungsganges ohne Wiederholen oder Überspringen von Schulstufen, auch an den Nahtstellen, wäre.
@@ -141,14 +141,14 @@ Eine Befreiung ist nur in dem Maß zulässig, als zumindest eine Teilprüfung de
 (9) Ein Wechsel der Prüfungskommission während der Hauptprüfung (§ 9 Abs. 2) ist nicht zulässig.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12127192","since":"1997-05-10","amended_by":"BGBl. II Nr. 125/1997"} -->
+<!-- {"label":"§ 6","id":"NOR40186479","since":"2016-09-01","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Prüfungsgebiete, Form und Dauer der Externistenprüfung über einzelne Unterrichtsgegenstände**
 § 6. (1) Die Externistenprüfung über den Lehrstoff einzelner Unterrichtsgegenstände (§ 1 Abs. 1 Z 1) hat den im Lehrplan vorgeschriebenen Lehrstoff des betreffenden Unterrichtsgegenstandes (der betreffenden Unterrichtsgegenstände) entsprechend der Zulassung (§ 3 Abs. 6) zu umfassen.
 (2) Externistenprüfungen können nur über den Lehrstoff eines geltenden Lehrplanes oder eines Lehrplanes abgelegt werden, der nicht länger als drei Jahre vor der Ablegung der Externistenprüfung außer Kraft getreten ist.
 (3) Die Externistenprüfung besteht
 - a) aus einer schriftlichen Klausurarbeit und einer mündlichen Teilprüfung in jenen Unterrichtsgegenständen, in denen nach dem Lehrplan der betreffenden Schulstufe(n) Schularbeiten durchzuführen sind,
-- b) aus einer mündlichen Teilprüfung und praktischen Klausurarbeit in Unterrichtsgegenständen mit überwiegend praktischer Tätigkeit gemäß § 9 Abs. 2 der Leistungsbeurteilungsverordnung, BGBl. Nr. 371/1974, sofern die Abhaltung einer mündlichen Prüfung gemäß § 5 Abs. 11 der Leistungsbeurteilungsverordnung nicht unzulässig ist, sowie in Musikerziehung und Instrumentalmusik in Bildungsanstalten für Kindergartenpädagogik und Bildungsanstalten für Sozialpädagogik,
+- b) aus einer mündlichen Teilprüfung und praktischen Klausurarbeit in Unterrichtsgegenständen mit überwiegend praktischer Tätigkeit gemäß § 9 Abs. 2 der Leistungsbeurteilungsverordnung, BGBl. Nr. 371/1974, sofern die Abhaltung einer mündlichen Prüfung gemäß § 5 Abs. 11 der Leistungsbeurteilungsverordnung nicht unzulässig ist, sowie in Musikerziehung und Instrumentalmusik in Bildungsanstalten für Elementarpädagogik und Bildungsanstalten für Sozialpädagogik,
 - c) aus einer praktischen Klausurarbeit in Unterrichtsgegenständen mit überwiegend praktischer Tätigkeit gemäß § 9 Abs. 2 der Leistungsbeurteilungsverordnung, wenn die Abhaltung einer mündlichen Prüfung gemäß § 5 Abs. 11 der Leistungsbeurteilungsverordnung unzulässig ist,
 - d) aus einer mündlichen Prüfung in allen übrigen Unterrichtsgegenständen.
 (4) Die Dauer einer schriftlichen Klausurarbeit hat der Dauer der im betreffenden Lehrplanbereich oder, wenn ein solcher nicht vorhanden ist, der in einem vergleichbaren Lehrplanbereich vorgeschriebenen längsten Schularbeit zu entsprechen.
@@ -432,7 +432,7 @@ Die Novellierungsanweisung der Novelle BGBl. II Nr. 125/1997 konnte nicht eingea
 (Anm.: Anlage 9, vormals Anlage 11, ist als PDF dokumentiert)
 
 ## Anl. 10
-<!-- {"label":"Anl. 10","id":"NOR40186509","since":"2016-08-20","amended_by":"BGBl. II Nr. 230/2016"} -->
+<!-- {"label":"Anl. 10","id":"NOR40186510","since":"2016-09-01","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Anlage 10**
 **I. Pflichtfächer der Studienberechtigungsprüfung nach schulischen Ausbildungen:**
