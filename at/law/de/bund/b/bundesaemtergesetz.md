@@ -23,17 +23,17 @@ language_status: "official"
 - 2. das Bundesamt für Weinbau (§ 14).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40053914","since":"2005-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40182011","since":"2016-09-01","amended_by":"BGBl. I Nr. 52/2016"} -->
 
 **Landwirtschaftliche Bundesanstalten**
 § 2. (1) Landwirtschaftliche Bundesanstalten im Sinne dieses Bundesgesetzes sind:
 - 1. die Bundesanstalt für Agrarwirtschaft (§ 16);
 - 2. die Höhere Bundeslehr- und Forschungsanstalt für Landwirtschaft Raumberg-Gumpenstein (§ 17);
-- 3. die Bundesanstalt für alpenländische Milchwirtschaft (§ 18);
+- 3. die Höhere Bundeslehr- und Forschungsanstalt für Landwirtschaft und Ernährung sowie Lebensmittel- und Biotechnologie in Tirol (§ 18);
 - 4. die Bundesanstalt für Bergbauernfragen (§ 19);
 - 5. die Höhere Bundeslehr- und Forschungsanstalt für Landwirtschaft, Landtechnik und Lebensmitteltechnologie Francisco Josephinum in Wieselburg (§ 20);
 - 6. die Höhere Bundeslehr- und Forschungsanstalt für Gartenbau Schönbrunn (§ 21).
-(2) Für die in Abs. 1 Z 2, 5 und 6 und § 1 Z 1 genannten Bundesanstalten gilt dieses Bundesgesetz nur insoweit, als bundesrechtliche Regelungen in Angelegenheiten des Schulwesens nicht entgegenstehen.
+(2) Für die in Abs. 1 Z 2, 3, 5 und 6 und § 1 Z 1 genannten Bundesanstalten gilt dieses Bundesgesetz nur insoweit, als bundesrechtliche Regelungen in Angelegenheiten des Schulwesens nicht entgegenstehen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40053915","since":"2005-01-01"} -->
@@ -185,17 +185,18 @@ Züchtung und Prüfung neuer und Erhaltung wertvoller alter Trauben- und Obstsor
 - 6. Organisation und Durchführung von Aus- und Weiterbildungsveranstaltungen für die Landwirtschaft.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40053930","since":"2005-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40182012","since":"2016-09-01","amended_by":"BGBl. I Nr. 52/2016"} -->
 
-**Bundesanstalt für alpenländische Milchwirtschaft**
-§ 18. (1) Der Sitz der Bundesanstalt ist Rotholz, Gemeinde Strass im Zillertal.
-(2) Ihr Wirkungsbereich umfasst die Gebiete Gewinnung, Be- und Verarbeitung sowie Vermarktung von Milch und Erzeugnissen aus Milch im alpenländischen Raum.
+**Höhere Bundeslehr- und Forschungsanstalt für Landwirtschaft und Ernährung sowie Lebensmittel- und Biotechnologie in Tirol**
+§ 18. (1) Der Sitz der Höheren Bundeslehr- und Forschungsanstalt für Landwirtschaft und Ernährung sowie Lebensmittel- und Biotechnologie in Tirol ist Rotholz, Gemeinde Strass im Zillertal.
+(2) Ihr Wirkungsbereich umfasst die Forschung und Lehre in den Fachbereichen Landwirtschaft, Ernährung und Lebensmitteltechnologie im alpenländischen Raum.
 (3) Zum Wirkungsbereich gehören insbesondere:
-- 1. Forschung, Entwicklung und Beratung auf den Sektoren Milch und Erzeugnisse aus Milch, Milchhygiene, Qualitätssicherung und -management sowie Entwicklung von Verfahren zur Herstellung von Erzeugnissen aus Milch unter besonderer Berücksichtigung der Produktionsbedingungen und der traditionellen Milcherzeugnisse in den alpenländischen Gebieten;
-- 2. Untersuchung von Milch und Erzeugnissen aus Milch, Untersuchung und Prüfung von Molkereihilfsstoffen, Milchzusatzstoffen und von anderen Erzeugnissen, die unter Verwendung von Milchinhaltsstoffen hergestellt werden, sowie von Geräten zur Gewinnung, Lagerung und Sammlung von Milch, ferner von Molkereimaschinen und Molkereigeräten; Verleihung von Prüfzeichen für derartige Geräte und Maschinen;
-- 3. Be- und Verarbeitung zugekaufter Milch für Forschungs-, Versuchs- und Ausbildungszwecke und für Aufgaben im Rahmen der ländlichen Entwicklung sowie die Vermarktung der daraus erzeugten Produkte;
-- 4. Entwicklung, Herstellung und Abgabe von Reinkulturen für die Milchwirtschaft sowie von Materialien im Rahmen des Qualitätsmanagements;
-- 5. Bereitstellung von Fachkompetenz und Infrastruktur für die Aus- und Weiterbildung im milchwirtschaftlichen Bereich sowie Organisation und Durchführung von Aus- und Weiterbildungsveranstaltungen für die Milchwirtschaft.
+- 1. Forschung und Lehre in den Bereichen Pflanzen- und Gartenbau, Nutztierhaltung und biologische Landwirtschaft, insbesondere im alpenländischen Raum;
+- 2. Forschung und Lehre in den Bereichen Ernährung und Lebensmitteltechnologie, Lebensmittelverarbeitung und Qualitätsmanagement;
+- 3. Organisation und Durchführung von Aus- und Weiterbildungsveranstaltungen für die alpenländische Landwirtschaft, insbesondere auch die Milchwirtschaft;
+- 4. Forschung, Entwicklung und Beratung in den Bereichen Milch und Erzeugnisse aus Milch, einschließlich Hygiene und Qualitätsmanagement, unter spezieller Berücksichtigung der besonderen Produktionsbedingungen in den alpenländischen Gebieten;
+- 5. Untersuchung von Milch und Milcherzeugnissen, von Geräten zur Gewinnung, Lagerung und Sammlung von Milch sowie die Verleihung von Prüfzeichen für derartige Geräte;
+- 6. Be- und Verarbeitung zugekaufter Milch für Forschungs-, Versuchs- und Ausbildungszwecke sowie die Vermarktung der daraus erzeugten Produkte sowie die Entwicklung, Herstellung und Abgabe von Reinkulturen für die Milchwirtschaft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40053931","since":"2005-01-01"} -->
