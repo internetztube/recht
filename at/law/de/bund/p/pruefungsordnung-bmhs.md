@@ -13,7 +13,7 @@ language_status: "official"
 # Prüfungsordnung BMHS
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40171573","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40190851","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -21,37 +21,37 @@ language_status: "official"
 § 1. (1) Diese Verordnung gilt für
 - 1. die im Schulorganisationsgesetz, BGBl. Nr. 242/1962, geregelten öffentlichen und mit dem Öffentlichkeitsrecht ausgestatteten berufsbildenden höheren Schulen,
 - 2. die im Schulorganisationsgesetz geregelten öffentlichen und mit dem Öffentlichkeitsrecht ausgestatteten zumindest dreijährigen berufsbildenden mittleren Schulen (einschließlich der gewerblichen und kunstgewerblichen Meisterschulen sowie der Werkmeister- und Bauhandwerkerschulen),
-- 3. die im Schulorganisationsgesetz geregelten öffentlichen und mit dem Öffentlichkeitsrecht ausgestatteten höheren Anstalten der Lehrerbildung und der Erzieherbildung,
+(Anm.: Z 3 aufgehoben durch Z 3, BGBl. II Nr. 30/2017)
 - 4. die im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, geregelten öffentlichen und mit dem Öffentlichkeitsrecht ausgestatteten höheren land- und forstwirtschaftlichen Lehranstalten,
-- 5. die Aufbaulehrgänge der in Z 1 und 4 genannten Schulen und
-- 6. die Lehrgänge der in Z 3 genannten Schulen
+- 5. die Aufbaulehrgänge der in Z 3 und 4 genannten Schulen und
+- 6. die Lehrgänge der in Z 1 genannten Schulen
 und regelt die Durchführung der abschließenden Prüfung.
 (2) Diese Verordnung gilt nicht für Kollegs und die als Sonderform für Berufstätige geführten Schulen, Aufbaulehrgänge, Kollegs und Lehrgänge.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40171574","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40190852","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
 
 **Formen und Umfang der abschließenden Prüfung**
 § 2. (1) Die abschließende Prüfung erfolgt
-- 1. an den berufsbildenden höheren Schulen (§ 1 Abs. 1 Z 1 und 4), den höheren Anstalten der Lehrerbildung und der Erzieherbildung (§ 1 Abs. 1 Z 3) sowie den Aufbaulehrgängen an berufsbildenden höheren Schulen (§ 1 Abs. 1 Z 5) in Form einer Reife- und Diplomprüfung,
-- 2. an den Lehrgängen höherer Anstalten der Lehrerbildung und der Erzieherbildung (§ 1 Abs. 1 Z 6) in Form einer Diplomprüfung und
+- 1. an den berufsbildenden höheren Schulen (§ 1 Abs. 1 Z 1 und 4) und den Aufbaulehrgängen an berufsbildenden höheren Schulen (§ 1 Abs. 1 Z 5) in Form einer Reife- und Diplomprüfung,
+- 2. an den Lehrgängen berufsbildender höherer Schulen (§ 1 Abs. 1 Z 6) in Form einer Diplomprüfung und
 - 3. an den berufsbildenden mittleren Schulen (§ 1 Abs. 1 Z 2) in Form einer Abschlussprüfung.
 (2) Die abschließende Prüfung besteht nach Maßgabe des 4. Abschnittes aus einer Vorprüfung und einer Hauptprüfung oder aus einer Hauptprüfung.
 (3) Die Vorprüfung besteht aus praktischen Teilprüfungen.
 (4) Die Hauptprüfung besteht aus
 - 1. einer abschließenden Arbeit (einschließlich deren Präsentation und Diskussion) in Form
-  - a) einer Diplomarbeit an den in § 1 Abs. 1 Z 1 und 3 bis 6 genannten höheren Schulen oder
+  - a) einer Diplomarbeit an den in § 1 Abs. 1 Z 1 und 4 bis 6 genannten höheren Schulen oder
   - b) einer Abschlussarbeit an den in § 1 Abs. 1 Z 2 genannten mittleren Schulen,
 - 2. einer Klausurprüfung bestehend aus Klausurarbeiten sowie allenfalls mündlichen Kompensationsprüfungen und
 - 3. einer mündlichen Prüfung bestehend aus mündlichen Teilprüfungen.
-An höheren Schulen (§ 1 Abs. 1 Z 1 und 3 bis 6) sind nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten drei Klausurarbeiten und drei mündliche Teilprüfungen oder vier Klausurarbeiten und zwei mündliche Teilprüfungen abzulegen.
-(5) Zusatzprüfungen zur Reifeprüfung gemäß § 41 des Schulunterrichtsgesetzes sind in Unterrichtsgegenständen, in denen Schularbeiten vorgesehen sind, sowohl im Rahmen der Klausurprüfung (als schriftliche Klausurarbeit) als auch im Rahmen der mündlichen Prüfung (als mündliche Teilprüfung), in allen übrigen Unterrichtsgegenständen nur im Rahmen der mündlichen Prüfung (als mündliche Teilprüfung) abzulegen.
+An höheren Schulen (§ 1 Abs. 1 Z 1 und 4 bis 6) sind nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten drei Klausurarbeiten und drei mündliche Teilprüfungen oder vier Klausurarbeiten und zwei mündliche Teilprüfungen abzulegen.
+(5) Auf Zusatzprüfungen zur Reifeprüfung gemäß § 41 des Schulunterrichtsgesetzes sind die Bestimmungen der Unterabschnitte 2 und 3 des 3. Abschnittes der Prüfungsordnung AHS, BGBl. II Nr. 174/2012 in der jeweils geltenden Fassung, anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40171575","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40190853","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
 
 **Prüfungsgebiete**
-§ 3. (1) Die abschließende Arbeit umfasst die Bearbeitung einer Themenstellung, die nach Maßgabe des 4. Abschnittes dem Bildungsziel der jeweiligen Schulart (Form, Fachrichtung) zu entsprechen hat. Im Übrigen umfasst ein Prüfungsgebiet den gesamten Lehrstoff des gleichnamigen (schulautonomen) Unterrichtsgegenstandes oder der gleichnamigen (schulautonomen) Unterrichtsgegenstände, soweit im 4. Abschnitt nicht anderes bestimmt wird.
+§ 3. (1) Die abschließende Arbeit umfasst die Bearbeitung eines Themas, das nach Maßgabe des 4. Abschnittes dem Bildungsziel der jeweiligen Schulart (Form, Fachrichtung) zu entsprechen hat. Im Übrigen umfasst ein Prüfungsgebiet den gesamten Lehrstoff des gleichnamigen (schulautonomen) Unterrichtsgegenstandes oder der gleichnamigen (schulautonomen) Unterrichtsgegenstände, soweit im 4. Abschnitt nicht anderes bestimmt wird.
 (2) Wenn in allen Schulstufen eine andere als die deutsche Sprache statt oder neben dieser als Unterrichtssprache vorgesehen war, so ist die abschließende Prüfung – ausgenommen in den sprachlichen Prüfungsgebieten und im Prüfungsgebiet „Angewandte Mathematik“ (standardisiert) – in dieser Sprache statt der deutschen Sprache bzw. in beiden Unterrichtssprachen im annähernd gleichen Umfang abzuhalten. In diesen Fällen sind die Aufgabenstellungen in beiden Sprachen abzufassen. An der Zweisprachigen Handelsakademie in Klagenfurt sind im Prüfungsgebiet „Angewandte Mathematik“ (standardisiert) die Aufgabenstellungen in slowenischer und in deutscher Sprache abzufassen.
 (3) Auf Antrag der Prüfungskandidatin oder des Prüfungskandidaten entfällt die Ablegung der abschließenden Prüfung in einzelnen Prüfungsgebieten, wenn diese im Rahmen einer abschließenden Prüfung an einer anderen Schulart (Form, Fachrichtung) oder im Rahmen der Berufsreifeprüfung erfolgreich absolviert worden sind und die Schulleiterin oder der Schulleiter die Gleichwertigkeit der Prüfung feststellt.
 (4) Im Falle einer Beeinträchtigung durch eine Körper- oder Sinnesbehinderung, die geeignet ist, das Prüfungsergebnis zu beeinflussen, sind durch die Vorsitzende oder den Vorsitzenden Vorkehrungen im organisatorischen Ablauf und in der Durchführung der abschließenden Prüfung festzulegen, die ohne Änderung des Anforderungsniveaus eine nach Möglichkeit barrierefreie Ablegung der Prüfung durch die betreffende Prüfungskandidatin oder den betreffenden Prüfungskandidaten ermöglichen. Die Schulleiterin oder der Schulleiter hat die erforderlichen Veranlassungen zu treffen.
@@ -89,12 +89,12 @@ An höheren Schulen (§ 1 Abs. 1 Z 1 und 3 bis 6) sind nach Wahl der Prüfungska
 (2) Die Abschlussarbeit an mittleren Schulen (§ 2 Abs. 4 Z 1 lit. b) besteht nach Maßgabe des 4. Abschnittes aus einer schriftlichen Arbeit (bei entsprechender Aufgabenstellung auch unter Einbeziehung praktischer und/oder grafischer Arbeitsformen) mit Abschlusscharakter über ein Thema gemäß § 3 sowie deren Präsentation und Diskussion.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40171578","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 8","id":"NOR40190854","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
 
 **Themenfestlegung, Inhalt und Umfang der abschließenden Arbeit**
 § 8. (1) Die Themenfestlegung hat im Einvernehmen zwischen der Betreuerin oder dem Betreuer der abschließenden Arbeit, die oder der über die erforderliche berufliche oder außerberufliche (informelle) Sach- und Fachkompetenz zu verfügen hat, und der Prüfungskandidatin oder dem Prüfungskandidaten spätestens in den ersten drei Wochen der letzten Schulstufe zu erfolgen. Nach Möglichkeit sollen Themen für bis zu fünf Prüfungskandidatinnen und Prüfungskandidaten einem übergeordneten komplexen Aufgabenbereich oder Projekt zuordenbar sein, wobei die Eigenständigkeit der Bearbeitung der einzelnen Themen dadurch nicht beeinträchtigt werden darf.
 (2) Das festgelegte Thema ist der zuständigen Schulbehörde zur Zustimmung vorzulegen. Die zuständige Schulbehörde hat bis spätestens sechs Wochen nach Beginn der letzten Schulstufe die Zustimmung zu erteilen oder unter gleichzeitiger Setzung einer Nachfrist die Vorlage eines neuen Themas zu verlangen.
-(3) Im Falle der Nichtbeurteilung oder der negativen Beurteilung des Prüfungsgebietes „Diplomarbeit“ oder des Prüfungsgebietes „Abschlussarbeit“ durch die Prüfungskommission ist innerhalb von zwei Wochen eine neue Themenstellung im Sinne des Abs. 1 festzulegen. Die zuständige Schulbehörde hat dem Thema innerhalb einer Woche zuzustimmen oder unter Setzung einer Nachfrist die Vorlage eines neuen Themas zu verlangen.
+(3) Im Falle der Nichtbeurteilung oder der negativen Beurteilung des Prüfungsgebietes „Diplomarbeit“ oder des Prüfungsgebietes „Abschlussarbeit“ durch die Prüfungskommission ist innerhalb von längstens vier Wochen ein neues Thema im Sinne des Abs. 1 festzulegen. Die zuständige Schulbehörde hat dem Thema innerhalb einer Woche zuzustimmen oder unter Setzung einer Nachfrist die Vorlage eines neuen Themas zu verlangen.
 (4) Die schriftliche Arbeit kann im Einvernehmen mit der Prüferin oder dem Prüfer auch in einer von der Prüfungskandidatin oder vom Prüfungskandidaten besuchten lebenden Fremdsprache abgefasst werden.
 (5) Im Rahmen der schriftlichen Arbeit ist ein Abstract zu erstellen, in welchem das Thema, die Fragestellung, die Problemformulierung und die wesentlichen Ergebnisse schlüssig darzulegen sind. Der Abstract ist in deutscher Sprache sowie in einer besuchten lebenden Fremdsprache abzufassen.
 
@@ -108,10 +108,10 @@ An höheren Schulen (§ 1 Abs. 1 Z 1 und 3 bis 6) sind nach Wahl der Prüfungska
 (4) Die Dauer der Präsentation und der Diskussion hat höchstens 15 Minuten pro Prüfungskandidatin und Prüfungskandidat zu betragen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40171580","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 10","id":"NOR40190855","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
 
 **Prüfungstermine der abschließenden Arbeit**
-§ 10. (1) Die erstmalige Abgabe des schriftlichen Teils der abschließenden Arbeit hat bis spätestens vier Wochen vor Beginn der Klausurprüfung sowohl in digitaler als auch in zweifach ausgedruckter Form (bei Einbeziehung praktischer und/oder grafischer Arbeitsformen auch unter physischer Beigabe der praktischen und/oder grafischen Arbeiten) zu erfolgen. Die Zeiträume für die Abgabe im Falle der Wiederholung der abschließenden Arbeit sind die erste Unterrichtswoche, die ersten fünf Unterrichtstage im Dezember und die letzten fünf Unterrichtstage im März.
+§ 10. (1) Die erstmalige Abgabe des schriftlichen Teils der abschließenden Arbeit hat bis spätestens vier Wochen vor Beginn der Klausurprüfung zu erfolgen. Die Zeiträume für die Abgabe im Falle der Wiederholung der abschließenden Arbeit sind die erste Unterrichtswoche, die ersten fünf Unterrichtstage im Dezember und die letzten fünf Unterrichtstage im März. In allen Fällen hat die Abgabe sowohl in digitaler Form (in jeder technisch möglichen Form, nicht jedoch mit E-Mail) als auch in zweifach ausgedruckter Form (bei Einbeziehung praktischer und/oder grafischer Arbeitsformen auch unter physischer Beigabe der praktischen und/oder grafischen Arbeiten) zu erfolgen.
 (2) Abweichend von Abs. 1 hat die erstmalige Abgabe der Abschlussarbeit an dreieinhalbjährigen Fachschulen mit Betriebspraxis spätestens zwei Wochen vor Beginn der Klausurprüfung (§ 11 Abs. 1 zweiter Satz) zu erfolgen. Die Zeiträume für die Abgabe im Falle der Wiederholung der abschließenden Arbeit sind die letzte Woche im Mai, die erste Unterrichtswoche und die ersten fünf Unterrichtstage im Dezember.
 
 ## § 11
@@ -124,15 +124,15 @@ An höheren Schulen (§ 1 Abs. 1 Z 1 und 3 bis 6) sind nach Wahl der Prüfungska
 (2) Die Prüfungstermine für die standardisierten Prüfungsgebiete (Klausurarbeiten und mündliche Kompensationsprüfungen) werden gemäß § 36 Abs. 4 Z 2 und 3 des Schulunterrichtsgesetzes gesondert verordnet.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40171582","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 12","id":"NOR40190856","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
 
 **Prüfungsgebiete der Klausurprüfung**
-§ 12. (1) Die Klausurprüfung umfasst schriftliche, grafische und/oder praktische Klausurarbeiten nach Maßgabe des 4. Abschnittes. An höheren Schulen (§ 1 Abs. 1 Z 1 und 3 bis 6) umfasst die Klausurprüfung nach Maßgabe des 4. Abschnittes jedenfalls je eine schriftliche Klausurarbeit aus zumindest drei der folgenden Prüfungsgebiete:
+§ 12. (1) Die Klausurprüfung umfasst schriftliche, grafische und/oder praktische Klausurarbeiten nach Maßgabe des 4. Abschnittes. An höheren Schulen (§ 1 Abs. 1 Z 1 und 4 bis 6) umfasst die Klausurprüfung nach Maßgabe des 4. Abschnittes jedenfalls je eine schriftliche Klausurarbeit aus zumindest drei der folgenden Prüfungsgebiete:
 - 1. „Deutsch“ (standardisiert), an der zweisprachigen Handelsakademie in Klagenfurt alternativ „Slowenisch“ (standardisiert)
 - 2. „Lebende Fremdsprache“ (in den Sprachen Englisch, Französisch, Italienisch und Spanisch standardisiert),
 - 3. „Angewandte Mathematik“ (standardisiert) und
 - 4. eine weitere schriftliche, graphische und/oder praktische Klausurarbeit.
-(2) Im Fall der negativen Beurteilung einer Klausurarbeit umfasst die Klausurprüfung auch die allenfalls von der Prüfungskandidatin oder vom Prüfungskandidaten beantragte mündliche Kompensationsprüfung im betreffenden Prüfungsgebiet.
+(2) Im Fall der negativen Beurteilung einer schriftlichen Klausurarbeit umfasst die Klausurprüfung auch die allenfalls von der Prüfungskandidatin oder vom Prüfungskandidaten beantragte mündliche Kompensationsprüfung im betreffenden Prüfungsgebiet.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40140006","since":"2012-09-01"} -->
@@ -150,10 +150,10 @@ An höheren Schulen (§ 1 Abs. 1 Z 1 und 3 bis 6) sind nach Wahl der Prüfungska
 (3) Bei mangelnder Eignung der vorgeschlagenen Aufgabenstellung oder der vorgesehenen Hilfen oder Hilfsmittel hat die zuständige Schulbehörde die Vorlage eines neuen Vorschlages oder einer Ergänzung des Vorschlages einzuholen. Die festgesetzte Aufgabenstellung ist der Schulleiterin oder dem Schulleiter unter Gewährleistung der Geheimhaltung bekannt zu geben. Nach Einlangen sind sie von der Schulleiterin oder vom Schulleiter bis zur Prüfung auf eine die Geheimhaltung gewährleistende Weise aufzubewahren.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40171584","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 15","id":"NOR40190857","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
 
 **Inhalt und Umfang der Klausurarbeit in den Prüfungsgebieten „Deutsch“ und „Slowenisch“ (als Unterrichtssprache) an höheren Schulen**
-§ 15. (1) Im Rahmen der Klausurarbeit in den Prüfungsgebieten „Deutsch“ und „Slowenisch“ ist den Prüfungskandidatinnen und Prüfungskandidaten eine Aufgabenstellung mit drei Aufgaben, von denen eine Aufgabe eine literarische Themenstellung zu beinhalten hat, in der betreffenden Sprache schriftlich vorzulegen. Eine der Aufgaben ist zu wählen und vollständig zu bearbeiten. Jede der drei Aufgaben ist in zwei voneinander unabhängige schriftlich zu bearbeitende Teilaufgaben zu unterteilen. Beide Teilaufgaben haben die Kompetenzbereiche „Inhaltsdimension“, „Textstruktur“, „Stil und Ausdruck“ sowie „normative Sprachrichtigkeit“ zu betreffen.
+§ 15. (1) Im Rahmen der Klausurarbeit in den Prüfungsgebieten „Deutsch“ und „Slowenisch“ ist den Prüfungskandidatinnen und Prüfungskandidaten eine Aufgabenstellung mit drei Aufgaben, von denen eine Aufgabe ein literarisches Thema zu beinhalten hat, in der betreffenden Sprache schriftlich vorzulegen. Eine der Aufgaben ist zu wählen und vollständig zu bearbeiten. Jede der drei Aufgaben ist in zwei voneinander unabhängige schriftlich zu bearbeitende Teilaufgaben zu unterteilen. Beide Teilaufgaben haben die Kompetenzbereiche „Inhaltsdimension“, „Textstruktur“, „Stil und Ausdruck“ sowie „normative Sprachrichtigkeit“ zu betreffen.
 (2) Der Arbeitsumfang der beiden Teilaufgaben hat zirka 900 Wörter (im Prüfungsgebiet „Deutsch“) bzw. zirka 800 Wörter (im Prüfungsgebiet „Slowenisch“) und die Arbeitszeit hat 300 Minuten zu betragen.
 (3) Die Verwendung eines (elektronischen) Wörterbuches ist zulässig. Der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
 
@@ -184,10 +184,10 @@ An höheren Schulen (§ 1 Abs. 1 Z 1 und 3 bis 6) sind nach Wahl der Prüfungska
 (5) Über den Verlauf der Prüfung ist von der aufsichtsführenden Person ein Protokoll zu führen, in welchem jedenfalls der Beginn und das Ende der Prüfung, Abwesenheiten vom Prüfungsraum, die Zeitpunkte der Abgabe der Arbeiten und allfällige besondere Vorkommnisse zu verzeichnen sind.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40140012","since":"2012-09-01"} -->
+<!-- {"label":"§ 19","id":"NOR40190858","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
 
 **Mündliche Kompensationsprüfung**
-§ 19. (1) Im Falle der negativen Beurteilung von Klausurarbeiten durch die Prüfungskommission kann die Prüfungskandidatin oder der Prüfungskandidat bis spätestens drei Tage nach der Bekanntgabe der negativen Beurteilung beantragen, eine mündliche Kompensationsprüfung abzulegen.
+§ 19. (1) Im Falle der negativen Beurteilung von schriftlichen Klausurarbeiten durch die Prüfungskommission kann die Prüfungskandidatin oder der Prüfungskandidat bis spätestens drei Tage nach der Bekanntgabe der negativen Beurteilung beantragen, eine mündliche Kompensationsprüfung abzulegen.
 (2) Für die Aufgabenstellungen gelten die Bestimmungen der Klausurprüfung gemäß §§ 13 und 14 sinngemäß.
 (3) Für die Durchführung gilt § 23 Abs. 2, 3 und 4 mit der Maßgabe, dass zur Vorbereitung eine angemessene, mindestens 30 Minuten umfassende Frist einzuräumen ist und die Prüfungsdauer 25 Minuten nicht überschreiten darf.
 
@@ -222,10 +222,10 @@ An höheren Schulen (§ 1 Abs. 1 Z 1 und 3 bis 6) sind nach Wahl der Prüfungska
 (3) In den fremdsprachigen Prüfungsgebieten haben die Aufgabenstellungen je eine monologische und eine dialogische Aufgabe zu enthalten.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40140016","since":"2012-09-01"} -->
+<!-- {"label":"§ 23","id":"NOR40190859","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
 
 **Durchführung der mündlichen Prüfung**
-§ 23. (1) In der unterrichtsfreien Zeit vor der mündlichen Prüfung können Arbeitsgruppen zur Vorbereitung auf die mündliche Prüfung eingerichtet werden. Die Vorbereitung in den Arbeitsgruppen hat bis zu vier Unterrichtseinheiten pro ein Prüfungsgebiet bildenden Unterrichtsgegenstand zu umfassen. In den Arbeitsgruppen sind die prüfungsrelevanten Kompetenzanforderungen im jeweiligen Prüfungsgebiet zu behandeln, Prüfungssituationen zu analysieren und lerntechnische Hinweise zur Bewältigung der Lerninhalte zu geben.
+§ 23. (1) In der unterrichtsfreien Zeit vor dem Prüfungstermin der mündlichen Prüfung gemäß § 36 Abs. 2 Z 2 des Schulunterrichtsgesetzes sowie außerhalb des lehrplanmäßigen Unterrichts vor dem Prüfungstermin der mündlichen Prüfung gemäß § 36 Abs. 2 Z 3 lit. a leg. cit. können für erstmalig zur Hauptprüfung antretende Prüfungskandidatinnen und Prüfungskandidaten Arbeitsgruppen zur Vorbereitung auf die mündliche Prüfung eingerichtet werden. Dies gilt nicht für vorgezogene Teilprüfungen auf der Grundlage des § 23b des Schulunterrichtsgesetzes. Die Vorbereitung in den Arbeitsgruppen hat bis zu vier Unterrichtseinheiten pro Prüfungsgebiet zu umfassen. In den Arbeitsgruppen sind die prüfungsrelevanten Kompetenzanforderungen im jeweiligen Prüfungsgebiet zu behandeln, Prüfungssituationen zu analysieren und lerntechnische Hinweise zur Bewältigung der Lerninhalte zu geben.
 (2) Die Schulleiterin oder der Schulleiter hat die für die ordnungsgemäße Durchführung der mündlichen Prüfung notwendigen Vorkehrungen zu treffen. Über den Verlauf der mündlichen Prüfung ist ein Prüfungsprotokoll zu führen.
 (3) Die oder der Vorsitzende hat für einen rechtskonformen Ablauf der Prüfung zu sorgen.
 (4) Zur Vorbereitung auf jede mündliche Teilprüfung ist eine im Hinblick auf das Prüfungsgebiet und die Aufgabenstellung angemessene Frist von mindestens 20 Minuten einzuräumen. Für jede mündliche Teilprüfung ist nicht mehr Zeit zu verwenden, als für die Gewinnung einer sicheren Beurteilung erforderlich ist. Die Prüfungsdauer darf dabei zehn Minuten nicht unterschreiten und 20 Minuten nicht überschreiten.
@@ -911,12 +911,12 @@ An der Zweisprachigen Bundeshandelsakademie umfasst die Klausurprüfung abweiche
 - 3. die Teilbereiche „Übungsfirma“ und „Case Studies“ des Pflichtgegenstandes „Business Training, Projektmanagement, Übungsfirma und Case Studies“.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40171713","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 70","id":"NOR40190860","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
 
 **Mündliche Prüfung**
 § 70. (1) Die mündliche Prüfung umfasst
 - 1. wenn gemäß § 69 Abs. 1 Z 2 nur eine Klausurarbeit gewählt wurde, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 69 Abs. 1 Z 2 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde, und
-- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach: Betriebswirtschaftliches Kolloquium vertiefend aus …“ (mit Bezeichnung des Ausbildungsschwerpunktes, des gewählten Seminars, der gewählten Seminare, der Verbindlichen Übung, der Verbindlichen Übungen oder, falls weder ein Ausbildungsschwerpunkt noch ein Seminar noch eine Verbindliche Übung als Ergänzung oder Vertiefung gewählt wurde, mit der Bezeichnung „Allgemeiner Betriebswirtschaft“) und
+- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach: Betriebswirtschaftliches Kolloquium vertiefend aus …“ (mit Bezeichnung des Ausbildungsschwerpunktes, des gewählten Seminars, der gewählten Seminare, der Verbindlichen Übung, der Verbindlichen Übungen oder, falls weder ein Ausbildungsschwerpunkt noch ein Seminar noch eine Verbindliche Übung als Ergänzung oder Vertiefung der Pflichtgegenstände des Clusters „Entrepreneurship – Wirtschaft und Management“ gewählt wurde, mit der Bezeichnung „Allgemeiner Betriebswirtschaft“) und
 - 3. eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten im Prüfungsgebiet
   - a) „Religion“ oder
   - b) „Kultur“ oder
@@ -934,11 +934,11 @@ An der Zweisprachigen Bundeshandelsakademie umfasst die Klausurprüfung abweiche
 - 4. an der Zweisprachigen Bundeshandelsakademie eine mündliche Teilprüfung im Prüfungsgebiet
   - a) „Slowenisch“, wenn zur Klausurprüfung gemäß § 69 Abs. 1 das Prüfungsgebiet „Deutsch“ gewählt wurde, oder
   - b) „Deutsch“, wenn zur Klausurprüfung gemäß § 69 Abs. 1 das Prüfungsgebiet „Slowenisch“ gewählt wurde.
-(2) Das Prüfungsgebiet „Schwerpunktfach: Betriebswirtschaftliches Kolloquium vertiefend aus …“ (mit Bezeichnung des Ausbildungsschwerpunktes, des gewählten Seminars, der gewählten Seminare, der Verbindlichen Übung, der Verbindlichen Übungen oder, falls weder ein Ausbildungsschwerpunkt noch ein Seminar noch eine Verbindliche Übung als Ergänzung oder Vertiefung gewählt wurde, mit der Bezeichnung „Allgemeiner Betriebswirtschaft“) gemäß Abs. 1 Z 2 umfasst
+(2) Das Prüfungsgebiet „Schwerpunktfach: Betriebswirtschaftliches Kolloquium vertiefend aus …“ (mit Bezeichnung des Ausbildungsschwerpunktes, des gewählten Seminars, der gewählten Seminare, der Verbindlichen Übung, der Verbindlichen Übungen oder, falls weder ein Ausbildungsschwerpunkt noch ein Seminar noch eine Verbindliche Übung als Ergänzung oder Vertiefung der Pflichtgegenstände des Clusters „Entrepreneurship – Wirtschaft und Management“ gewählt wurde, mit der Bezeichnung „Allgemeiner Betriebswirtschaft“) gemäß Abs. 1 Z 2 umfasst
 - 1. den Pflichtgegenstand „Betriebswirtschaft“ und
-- 2. den gewählten Ausbildungsschwerpunkt oder, falls schulautonom kein Ausbildungsschwerpunkt gewählt wurde, das Seminar bzw. die Seminare oder die Verbindliche Übung bzw. die Verbindlichen Übungen, das bzw. die als Ergänzung oder Vertiefung der Pflichtgegenstände des Clusters „Entrepreneurship – Wirtschaft und Management“ gewählt wurden.
+- 2. den gewählten Ausbildungsschwerpunkt oder, falls schulautonom kein Ausbildungsschwerpunkt gewählt wurde, das Seminar bzw. die Seminare oder die Verbindliche Übung bzw. die Verbindlichen Übungen, das bzw. die als Ergänzung oder Vertiefung der Pflichtgegenstände des Clusters „Entrepreneurship – Wirtschaft und Management“ gewählt wurde bzw. wurden. Umfasst der Erweiterungsbereich weder einen Ausbildungsschwerpunkt noch das Seminar bzw. die Seminare oder die Verbindliche Übung bzw. die Verbindlichen Übungen, das bzw. die als Ergänzung oder Vertiefung der Pflichtgegenstände des Clusters „Entrepreneurship – Wirtschaft und Management“ gewählt wurde bzw. wurden, umfasst das Prüfungsgebiet „Schwerpunktfach: Betriebswirtschaftliches Kolloquium vertiefend aus …“ den Pflichtgegenstand „Betriebswirtschaft“.
 (3) Das Prüfungsgebiet „Kultur“ gemäß Abs. 1 Z 3 lit. b umfasst den Teilbereich „Reflexion über gesellschaftliche Realität“ des Pflichtgegenstandes „Deutsch“.
-(4) Das Prüfungsgebiet „Geschichte und Internationale Wirtschaftsräume“ gemäß Abs. 1 Z 3 lit. d umfasst die Pflichtgegenstände „Politische Bildung und Geschichte (Wirtschafts- und Sozialgeschichte)“ und „Internationale Wirtschafts- und Kulturräume“.
+(4) Das Prüfungsgebiet „Geschichte und Internationale Wirtschafts- und Kulturräume“ gemäß Abs. 1 Z 3 lit. d umfasst die Pflichtgegenstände „Politische Bildung und Geschichte (Wirtschafts- und Sozialgeschichte)“ und „Internationale Wirtschafts- und Kulturräume“.
 (5) Das Prüfungsgebiet „Geografie und Internationale Wirtschafts- und Kulturräume“ gemäß Abs. 1 Z 3 lit. e umfasst die Pflichtgegenstände „Geografie (Wirtschaftsgeografie)“ und „Internationale Wirtschafts- und Kulturräume“.
 (6) Das Prüfungsgebiet „Naturwissenschaften“ gemäß Abs. 1 Z 3 lit. f umfasst die Pflichtgegenstände „Naturwissenschaften“ und „Technologie, Ökologie und Warenlehre“.
 (7) Das Prüfungsgebiet „Berufsbezogene Kommunikation in der Lebenden Fremdsprache (mit Bezeichnung der Fremdsprache)“ gemäß Abs. 1 Z 3 lit. i umfasst den nicht gemäß § 69 Abs. 1 Z 2 zur Klausurprüfung oder gemäß Abs. 1 Z 1 zur mündlichen Prüfung gewählten Pflichtgegenstand
@@ -975,10 +975,10 @@ An der Zweisprachigen Bundeshandelsakademie umfasst die Klausurprüfung abweiche
 (2) Das Prüfungsgebiet „Betriebswirtschaftliches Kolloquium“ gemäß Abs. 1 Z 1 umfasst den Pflichtgegenstand „Betriebswirtschaft, Wirtschaftliches Rechnen, Rechnungswesen“ und den Pflichtgegenstand „Betriebswirtschaftliche Übungen einschließlich Übungsfirma, Projektmanagement und Projektarbeit“, ausgenommen die Teilbereiche „Übungsfirma“ und „Projektarbeit“.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40171717","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 74","id":"NOR40190861","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
 
 **17. Unterabschnitt**
-**Reife- und Diplomprüfung an der Bildungsanstalt für Kindergartenpädagogik Diplomarbeit**
+**Reife- und Diplomprüfung an der Bildungsanstalt für Elementarpädagogik**
 § 74. (1) Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten einen oder zwei Pflichtgegenstände oder Freigegenstände des Freigegenstandsbereiches „Früherziehung“, wobei mindestens ein Unterrichtsgegenstand einem Prüfungsgebiet der mündlichen Prüfung gemäß § 76 Abs. 1 Z 2, 3 oder 4 zugeordnet sein muss.
 (2) Für die Kombination von Unterrichtsgegenständen gemäß Abs. 1 hat die Schulleiterin oder der Schulleiter spätestens zu Beginn des Sommersemesters der vorletzten Schulstufe geeignete Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
 
@@ -1058,10 +1058,10 @@ Wurden der Pflichtgegenstand „Pädagogik (einschließlich Pädagogische Psycho
 (5) Wenn aus den beiden Prüfungsgebieten „Wahlfach“ gemäß Abs. 1 Z 3 und „Berufsspezifisches Prüfungsgebiet“ gemäß Abs. 1 Z 4 jeweils ein Fach gemäß § 74 zur Diplomarbeit gewählt wurde, dann entfällt nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten eines der beiden Prüfungsgebiete gemäß Abs. 1 Z 3 und 4. Im verbleibenden Prüfungsgebiet stehen diejenigen Fächer gemäß Abs. 1 Z 3 bzw. Z 4 nicht zur Wahl, aus deren Bereichen (Abs. 1 Z 3 lit. a oder lit. b bzw. Abs. 1 Z 4 lit. a, lit. b oder lit. c) dieses Fach zur Diplomarbeit gewählt wurde.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40171720","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 77","id":"NOR40190862","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
 
 **18. Unterabschnitt**
-**Reife- und Diplomprüfung für Kindergärten und Horte an der Bildungsanstalt für Kindergartenpädagogik**
+**Reife- und Diplomprüfung für Elementarpädagogik (Zusatzausbildung Hortpädagogik) an der Bildungsanstalt für Elementarpädagogik**
 **Diplomarbeit**
 § 77. § 74 findet mit der Maßgabe Anwendung, dass der Freigegenstandsbereich „Früherziehung“ nicht gewählt werden kann.
 
@@ -1165,10 +1165,10 @@ Wurden der Pflichtgegenstand „Pädagogik (einschließlich Pädagogische Psycho
 (6) Wenn aus den beiden Prüfungsgebieten „Wahlfach“ gemäß Abs. 1 Z 3 und „Berufsspezifisches Prüfungsgebiet“ gemäß Abs. 1 Z 4 jeweils ein Fach gemäß § 80 zur Diplomarbeit gewählt wurde, dann entfällt nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten eines der beiden Prüfungsgebiete gemäß Abs. 1 Z 3 und 4. Im verbleibenden Prüfungsgebiet stehen diejenigen Fächer gemäß Abs. 1 Z 3 bzw. Z 4 nicht zur Wahl, aus deren Bereichen (Abs. 1 Z 3 lit. a oder lit. b bzw. Abs. 1 Z 4 lit. a, lit. b oder lit. c) dieses Fach zur Diplomarbeit gewählt wurde.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40171726","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 83","id":"NOR40190863","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
 
 **20. Unterabschnitt**
-**Diplomprüfung für Sonderkindergärten und Frühförderung an der Bildungsanstalt für Kindergartenpädagogik**
+**Diplomprüfung für Inklusive Elementarpädagogik an der Bildungsanstalt für Elementarpädagogik**
 **Diplomarbeit**
 § 83. Im Prüfungsgebiet „Diplomarbeit“ ist eine ausbildungsspezifische Diplomarbeit zu verfassen.
 
@@ -1201,10 +1201,10 @@ Wurden der Pflichtgegenstand „Pädagogik (einschließlich Pädagogische Psycho
   - c) „Methoden und didaktische Umsetzung“.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40171729","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 86","id":"NOR40190864","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
 
 **21. Unterabschnitt**
-**Diplomprüfung für Sondererzieher an der Bildungsanstalt für Sozialpädagogik**
+**Diplomprüfung für Inklusive Sonderpädagogik an der Bildungsanstalt für Sozialpädagogik**
 **Diplomarbeit**
 § 86. Im Prüfungsgebiet „Diplomarbeit“ ist eine ausbildungsspezifische Diplomarbeit zu verfassen.
 
@@ -1281,7 +1281,7 @@ Wurden der Pflichtgegenstand „Pädagogik (einschließlich Pädagogische Psycho
 (6) Die Prüfungsgebiete und die Pflichtgegenstände in den einzelnen Lehrplanbereichen gemäß Abs. 5 Z 1 bis 9 sind von der Schulleiterin oder vom Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe durch Anschlag in der Schule bekannt zu machen.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40171709","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 92","id":"NOR40190865","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
 
 **5. Abschnitt**
 **Schlussbestimmungen**
@@ -1289,13 +1289,19 @@ Wurden der Pflichtgegenstand „Pädagogik (einschließlich Pädagogische Psycho
 § 92. Die Verordnungen
 - 1. über die abschließenden Prüfungen in den berufsbildenden mittleren und höheren Schulen, BGBl. II 70/2000, in der Fassung der Verordnung BGBl. II Nr. 58/2008, und
 - 2. über die abschließenden Prüfungen in der Bildungsanstalt für Kindergartenpädagogik und der Bildungsanstalt für Sozialpädagogik, BGBl. II Nr. 58/2000, in der Fassung der Verordnung BGBl. II Nr. 172/2009,
-finden auf abschließende Prüfungen bis zum Wirksamwerden dieser Verordnung gemäß § 69 sowie auf die Wiederholung von solchen abschließenden Prüfungen auch über den Zeitpunkt dieses Wirksamwerdens hinaus weiterhin Anwendung.
+finden auf abschließende Prüfungen bis zum Wirksamwerden dieser Verordnung gemäß § 95 sowie auf die Wiederholung von solchen abschließenden Prüfungen auch über den Zeitpunkt dieses Wirksamwerdens hinaus weiterhin Anwendung.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40171735","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 93","id":"NOR40190866","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
 
-**Übergangsbestimmung zum 4. Abschnitt Unterabschnitt 15 (Reife- und Diplomprüfung an der Handelsakademie in den Hauptterminen 2016, 2017 und 2018)**
-§ 93. Auf Reife- und Diplomprüfungen an der Handelsakademie sind bis zum Wirksamwerden der Bestimmungen des 4. Abschnittes Unterabschnitt 15 (§§ 68 bis 70) gemäß § 95 Abs. 2 Z 4 auf abschließende Prüfungen ab dem Haupttermin 2019 die Übergangsbestimmungen gemäß Anlage 1 auf abschließende Prüfungen in den Hauptterminen 2016, 2017 und 2018 (sowie auf Wiederholungen dieser Prüfungen auch nach diesem Zeitpunkt) anzuwenden.
+**Übergangsbestimmung zum 4. Abschnitt Unterabschnitt 15 (Reife- und Diplomprüfung an den fünfjährigen Langformen der Handelsakademie in den Hauptterminen 2016, 2017 und 2018)**
+§ 93. Auf Reife- und Diplomprüfungen an den fünfjährigen Langformen der Handelsakademie sind bis zum Wirksamwerden der Bestimmungen des 4. Abschnittes Unterabschnitt 15 (§§ 68 bis 70) gemäß § 95 Abs. 2 Z 4 auf abschließende Prüfungen ab dem Haupttermin 2019 die Übergangsbestimmungen gemäß Anlage 1 auf abschließende Prüfungen in den Hauptterminen 2016, 2017 und 2018 (sowie auf Wiederholungen dieser Prüfungen auch nach diesem Zeitpunkt) anzuwenden.
+
+## § 93a
+<!-- {"label":"§ 93a","id":"NOR40190869","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
+
+**Übergangsbestimmung zum 4. Abschnitt Unterabschnitt 15 (Reife- und Diplomprüfung an den Aufbaulehrgängen der Handelsakademie im Haupttermin 2016)**
+§ 93a. Auf Reife- und Diplomprüfungen an den Aufbaulehrgängen der Handelsakademie sind bis zum Wirksamwerden der Bestimmungen des 4. Abschnittes Unterabschnitt 15 (§§ 68 bis 70) gemäß § 95 Abs. 2 Z 4a auf abschließende Prüfungen ab dem Haupttermin 2017 die Übergangsbestimmungen gemäß Anlage 1 auf abschließende Prüfungen im Hauptterminen 2016 (sowie auf Wiederholungen dieser Prüfungen auch nach diesem Zeitpunkt) anzuwenden.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR40171736","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
@@ -1316,14 +1322,14 @@ finden auf abschließende Prüfungen bis zum Wirksamwerden dieser Verordnung gem
 - 5. Unterabschnitt 16 des 4. Abschnittes tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und ist abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab 2017 anzuwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40171737","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"Anl. 1","id":"NOR40190868","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
 
 **Anlage 1 (zu § 93)**
 **15-Ü. Unterabschnitt**
 **Reife- und Diplomprüfung an der Handelsakademie (HT 2016-2018) (einschließlich des Aufbaulehrganges)**
 **Diplomarbeit (HT 2016-2018)**
 § 68-Ü. (1) Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
-- 1. einen oder mehrere der Pflichtgegenstände „Betriebswirtschaft“, „Businesstraining, Projekt- und Qualitätsmanagement, Übungsfirma und Case Studies“, „Rechnungswesen und Controlling“, „Wirtschaftsinformatik“, „Informations- und Officemanagement“, „Polititsche Bildung und Recht“, „Volkswirtschaft“ oder
+- 1. einen oder mehrere der Pflichtgegenstände „Betriebswirtschaft“, „Businesstraining, Projekt- und Qualitätsmanagement, Übungsfirma und Case Studies“, „Rechnungswesen und Controlling“, „Wirtschaftsinformatik“, „Informations- und Officemanagement“, „Politische Bildung und Recht“, „Volkswirtschaft“ oder
 - 2. den gewählten Ausbildungsschwerpunkt oder
 - 3. die gewählte Fachrichtung.
 (2) Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten zusätzlich zu Abs. 1 einen Pflichtgegenstand des Kernbereiches (ausgenommen den Pflichtgegenstand „Bewegung und Sport“).
