@@ -23,22 +23,23 @@ language_status: "official"
 § 2. Die Bestimmungen des § 1 gelten auch für Personen, die nicht Bundesbedienstete oder Landeslehrer sind, sofern sie eine der in der Anlage genannten Tätigkeiten an öffentlichen Schulen des Bundes oder in Prüfungskommissionen des Bundes ausüben und für diese Prüfungen keine Prüfungsgebühren eingehoben werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40136215","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
+<!-- {"label":"§ 3","id":"NOR40182233","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
 
-§ 3. (1) Die in der Anlage I genannten Entschädigungen gebühren für jeden Prüfungskandidaten; sofern jedoch in der Anlage Prüfungsteile genannt werden, gebührt dem Prüfer die in der Anlage genannte Entschädigung für jeden Prüfungsteil. Soweit in Anlage I nicht Sonderbestimmungen bestehen, sind bei allen mündlichen Prüfungen, an denen mehrere Prüfer beteiligt sind, die Taxen nach der Anzahl der beteiligten Prüfer zu teilen. Bei schriftlichen, graphischen und praktischen Prüfungen bzw. Prüfungsteilen sind die Taxen jedoch nach dem zeitlichen Anteil der Prüfungstätigkeit an der Gesamtdauer der Prüfung bzw. des Prüfungsteiles im Sinne der jeweiligen Prüfungsvorschriften zu teilen.
-(2) Sofern bei schriftlichen Prüfungen im Rahmen von Externistenprüfungen (§ 42 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der Fassung BGBl. I Nr. 98/1999 bzw. § 42 des Schulunterrichtsgesetzes für Berufstätige, Kollegs und Vorbereitungslehrgänge, BGBl. I Nr. 33/1997, in der Fassung BGBl. I Nr. 99/1999) bei einer Prüfung nur über den Teilbereich eines Unterrichtsgegenstandes u. ä. Tests verwendet werden und dadurch der Arbeitsaufwand des Prüfers und sonstiger an der Prüfung Beteiligter geringer ist als bei der Durchführung sonstiger schriftlicher Prüfungen, hat der Bundesminister für Unterricht, Kunst und Kultur generell durch Verordnung oder im Einzelfall die Prüfungsentschädigung im Verhältnis zur Prüfungsentschädigung für Externistenprüfungen gemäß der Anlage I unter Bedachtnahme auf das Verhältnis des Arbeitsumfanges festzusetzen.
-(3) Für die in der Anlage I Abschnitt II Z 2 im Rahmen der Fachbereichsarbeit geltenden Entschädigungen gebühren im Falle eines unterbrochenen bzw. nicht zu Ende geführten Betreuungsvorganges
+§ 3. (1) Die in den Anlagen I und Ia genannten Entschädigungen gebühren für jede Prüfungskandidatin oder jeden Prüfungskandidaten; sofern jedoch in den Anlagen I oder Ia bei Prüferinnen oder Prüfern Teilprüfungen oder bei den übrigen Mitgliedern der Prüfungskommissionen Entschädigungen je Teilprüfung ausgewiesen werden, gebühren die Entschädigungen je Teilprüfung. Soweit in Anlage I oder Ia nicht Sonderbestimmungen bestehen, sind bei allen mündlichen Prüfungen, an denen mehrere Prüferinnen oder Prüfer beteiligt sind, die Prüfungstaxen nach der Anzahl der beteiligten Prüferinnen oder Prüfer zu teilen. Bei schriftlichen, grafischen und praktischen Prüfungen bzw. Prüfungsteilen sind die Prüfungstaxen jedoch nach dem zeitlichen Anteil der Prüfungstätigkeit an der Gesamtdauer der Prüfung bzw. des Prüfungsteiles im Sinne der jeweiligen Prüfungsvorschriften zu teilen.
+(2) Sofern bei schriftlichen Prüfungen im Rahmen von Externistenprüfungen (§ 42 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der Fassung BGBl. I Nr. 98/1999 bzw. § 42 des Schulunterrichtsgesetzes für Berufstätige, Kollegs und Vorbereitungslehrgänge, BGBl. I Nr. 33/1997, in der Fassung BGBl. I Nr. 99/1999) bei einer Prüfung nur über den Teilbereich eines Unterrichtsgegenstandes u. ä. Tests verwendet werden und dadurch der Arbeitsaufwand des Prüfers und sonstiger an der Prüfung Beteiligter geringer ist als bei der Durchführung sonstiger schriftlicher Prüfungen, hat die Bundesministerin oder der Bundesminister für Bildung und Frauen generell durch Verordnung oder im Einzelfall die Prüfungsentschädigung im Verhältnis zur Prüfungsentschädigung für Externistenprüfungen gemäß der Anlage I unter Bedachtnahme auf das Verhältnis des Arbeitsumfanges festzusetzen.
+(3) Für die in der Anlage Ia Abschnitt I Z 2 im Rahmen der Fachbereichsarbeit geltenden Entschädigungen gebühren im Falle eines unterbrochenen bzw. nicht zu Ende geführten Betreuungsvorganges
 - a) dem ursprünglich vorgesehenen Prüfer, der
-  - - aus Gründen die nicht er zu vertreten hat
-  - - die Betreuung der Fachbereichsarbeit nicht mehr weiterführen
+  - – aus Gründen die nicht er zu vertreten hat
+  - – die Betreuung der Fachbereichsarbeit nicht mehr weiterführen
 kann, und dem die Betreuung fortsetzenden Prüfer jeweils die in Z 2 lit. a und b angeführten Entschädigungen im aliquoten Ausmaß (für jeden Monat, den die Betreuung umfaßt, ein Sechstel der Entschädigung, wobei im Falle des Wechsels während eines Monats der auf diesen Monat entfallende Betrag auf die beiden Lehrer entsprechend der jeweiligen Betreuungsdauer aufzuteilen ist),
 - b) dem Prüfer, der die Betreuung einer Fachbereichsarbeit deshalb nicht weiterführen kann, weil Schüler diese nicht fortsetzen, die in
   - aa) Z 2 lit. a angeführte Entschädigung voll, wenn zumindest ein Schüler bis zum Abschluß der Fachbereichsarbeit weiterbetreut wird, und im aliquoten Ausmaß (für jeden Monat, in dem eine Betreuung erfolgt, ein Sechstel der Entschädigung), wenn keiner der zu betreuenden Schüler die begonnene Fachbereichsarbeit zu Ende führt und die in
   - bb) Z 2 lit. b angeführte Entschädigung jedenfalls nur im aliquoten Ausmaß.
-(4) Von den in der Anlage I Abschnitt III Z 2a oder 2b bzw. Abschnitt V Z 4 lit. a sublit. cc im Rahmen der Diplom- oder der Abschlussarbeit vorgesehenen Entschädigungen gebühren im Falle eines unterbrochenen bzw. nicht zu Ende geführten Betreuungsvorganges
-- a) dem ursprünglich vorgesehenen Prüfer, der aus Gründen, die nicht er zu vertreten hat, die Betreuungstätigkeit für die Diplom- oder die Abschlussarbeit nicht mehr weiterführen kann, und dem die Betreuung fortsetzenden Prüfer die in Abschnitt III
-Z 2a lit. a oder Z 2b lit. a oder Abschnitt V Z 4 lit. a sublit. cc subsublit. a angeführte, jeweils zutreffende Entschädigung im aliquoten Ausmaß entsprechend dem Anteil der tatsächlichen zeitlichen Betreuung,
-- b) dem Prüfer, der die Betreuungstätigkeit für die Diplom- oder die Abschlussarbeit deshalb nicht weiterführen kann, weil Schüler diese nicht fortsetzen, die in Abschnitt III Z 2a lit. a oder Z 2b lit. a oder Abschnitt V Z 4 lit. a sublit. cc subsublit. a angeführte Entschädigung im aliquoten Ausmaß entsprechend dem Anteil der tatsächlichen zeitlichen Betreuung.
+(4) Von den in der Anlage Ia Abschnitt II Z 2a oder 2b bzw. Abschnitt III Z 1 lit. c im Rahmen der Diplom- oder der Abschlussarbeit vorgesehenen Entschädigungen gebühren im Falle eines unterbrochenen bzw. nicht zu Ende geführten Betreuungsvorganges
+- a) dem ursprünglich vorgesehenen Prüfer, der aus Gründen, die nicht er zu vertreten hat, die Betreuungstätigkeit für die Diplom- oder die Abschlussarbeit nicht mehr weiterführen kann, und dem die Betreuung fortsetzenden Prüfer die in Anlage Ia Abschnitt II Z 2a lit. a oder Z 2b lit. a bzw. Abschnitt III Z 1 lit. c sublit. aa angeführte, jeweils zutreffende Entschädigung im aliquoten Ausmaß entsprechend dem Anteil der tatsächlichen zeitlichen Betreuung,
+- b) dem Prüfer, der die Betreuungstätigkeit für die Diplom- oder die Abschlussarbeit deshalb nicht weiterführen kann, weil Schüler diese nicht fortsetzen, die in Anlage Ia Abschnitt II Z 2a lit. a oder Z 2b lit. a bzw. Abschnitt III Z 1 lit. c sublit. aa angeführte Entschädigung im aliquoten Ausmaß entsprechend dem Anteil der tatsächlichen zeitlichen Betreuung.
+(5) Für die Korrektur und Beurteilung der abschließenden Arbeiten ist bei mehreren Prüferinnen oder Prüfern die Prüfungstaxe durch die Anzahl der beteiligten Personen zu teilen.
+(6) Eine Vergütung für die kontinuierliche Betreuung der abschließenden Arbeit nach Anlage Ia gebührt nicht, wenn ein Anspruch auf die Vergütung nach § 63b des Gehaltsgesetzes 1956 – GehG, BGBl. Nr. 54/1956, besteht.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12120052","since":"1976-01-01"} -->
@@ -46,9 +47,9 @@ Z 2a lit. a oder Z 2b lit. a oder Abschnitt V Z 4 lit. a sublit. cc subsublit. a
 § 4. Den Personen, die als Mitglieder in die gemäß § 15 Abs. 2 des Schulunterrichtsgesetzes eingerichteten Gutachterkommissionen als Sachverständige berufen werden, gebührt für ihre Tätigkeit in der Gutachterkommission eine Entschädigung nach Maßgabe der Anlage II.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40026603","since":"2002-01-01","amended_by":"BGBl. I Nr. 13/2002"} -->
+<!-- {"label":"§ 5","id":"NOR40182234","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
 
-§ 5. (1) Die in den Anlagen I und II angeführten Beträge erhöhen sich jeweils zum 1. September eines Jahres um den Hundertsatz, um den der Gehalt eines Beamten der Allgemeinen Verwaltung der Gehaltsstufe 2 der Dienstklasse V einschließlich einer allfälligen Teuerungszulage in dem dem jeweiligen 1. September vorangegangenen Jahr ansteigt.
+§ 5. (1) Die in den Anlagen I, Ia und II angeführten Beträge erhöhen sich jeweils zum 1. September eines Jahres um den Hundertsatz, um den der Referenzbetrag gemäß § 3 Abs. 4 des Gehaltsgesetzes 1956 – GehG, BGBl. Nr. 54/1956, in dem dem jeweiligen 1. September vorangegangenen Jahr ansteigt.
 (2) Ergeben sich bei der Ermittlung der Beträge gemäß Abs. 1 Beträge, die nicht durch 10 Cent teilbar sind, sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Restbeträge von 5 Cent und mehr auf volle 10 Cent aufzurunden („kaufmännische Rundung“). Der Berechnung einer allfälligen Erhöhung sind jedoch die ungerundeten Beträge zu Grunde zu legen.
 
 ## § 6
@@ -99,12 +100,12 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 § 6b. Die Abgeltungen gemäß Anlage I in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2016 sind abweichend von § 6 Abs. 14 Z 2 auf die im Schuljahr 2015/16 zum Haupttermin abgehaltenen neuen Reifeprüfungen, neuen Reife- und Diplomprüfungen, neuen Diplomprüfungen sowie neuen Abschlussprüfungen (BGBl. I Nr. 52/2010 und BGBl. I Nr. 38/2015) anzuwenden. Hierbei finden für die an Bildungsanstalten für Kindergartenpädagogik und an Bildungsanstalten für Sozialpädagogik abzunehmenden Prüfungen die in Anlage I Abschnitt III für die berufsbildenden höheren Schulen vorgesehenen Abgeltungen mit der Maßgabe Anwendung, dass an die Stelle der Jahrgangsvorständin oder des Jahrgangsvorstandes die Klassenvorständin oder der Klassenvorstand treten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40100915","since":"2007-03-01","amended_by":"BGBl. I Nr. 119/2008"} -->
+<!-- {"label":"§ 7","id":"NOR40182236","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
 
-§ 7. Mit der Vollziehung dieses Bundesgesetzes ist, soweit sie nicht den Ländern obliegt, der Bundesminister für Unterricht, Kunst und Kultur, hinsichtlich der land- und forstwirtschaftlichen Schulen jedoch der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
+§ 7. Mit der Vollziehung dieses Bundesgesetzes ist, soweit sie nicht den Ländern obliegt, die Bundesministerin oder der Bundesminister für Bildung und Frauen, hinsichtlich der land- und forstwirtschaftlichen Schulen jedoch die Bundesministerin oder der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40147417","since":"2013-10-01","amended_by":"BGBl. I Nr. 24/2013"} -->
+<!-- {"label":"Anl. 1","id":"NOR40192083","since":"2016-09-01","amended_by":"BGBl. I Nr. 47/2017"} -->
 
 **Anlage 1**
 | I. | Allgemein bildende und berufsbildende Pflichtschulen |
