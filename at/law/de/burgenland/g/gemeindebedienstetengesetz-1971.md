@@ -32,13 +32,15 @@ language_status: "official"
 Die Gemeinden und Gemeindeverbände (III. Teil) haben ihre in diesem Gesetz geregelten Aufgaben im eigenen Wirkungsbereich zu besorgen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40008393","since":"2008-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
+<!-- {"label":"§ 3","id":"LBG40018511","since":"2016-09-01","amended_by":"LGBl. Nr. 84/2016"} -->
 
 **§ 3**
 **Anwendung anderer landesgesetzlicher Vorschriften**
 (1) Soweit dieser Teil des Gesetzes nicht anderes bestimmt, sind auf die Gemeindebeamtinnen und Gemeindebeamten die für das Dienstrecht, einschließlich des Besoldungs- und Pensionsrechtes der Landesbeamtinnen und Landesbeamten maßgebenden Gesetze in der jeweils geltenden Fassung sinngemäß anzuwenden.
 (2) Die Bestimmungen über die Leistungsfeststellung sind nicht anzuwenden.
 (3) § 35a des Landesbeamten-Besoldungsrechtsgesetzes 2001 - LBBG 2001, LGBl. Nr. 67, ist auf Gemeindebeamtinnen und Gemeindebeamte, sowie auf Beamtinnen und Beamte von Gemeindeverbänden mit der Maßgabe anzuwenden, dass zur Erteilung einer Pensionskassenzusage und zum Abschluss einer Vereinbarung im Sinne des § 3 Abs. 2 des Betriebspensionsgesetzes - BPG, BGBl. Nr. 282/1990, der jeweilige Dienstgeber berechtigt aber nicht verpflichtet ist und dass eine solche Vereinbarung mit dem Zentralausschuss, soweit ein solcher nicht eingerichtet ist, dem Personalvertreterausschuss oder der Vertrauensperson, oder, soweit eine Personalvertretung nicht besteht, mit der Beamtin oder dem Beamten abzuschließen ist.
+(4) § 88a des Burgenländischen Gemeindebedienstetengesetzes 2014 - Bgld. GemBG 2014 ist auch auf Gemeindebeamtinnen und Gemeindebeamte anzuwenden. Hiebei ist § 44 Abs. 5 LBBG 2001 nicht anzuwenden. Die Trauungsentschädigung ist nicht ruhegenussfähig und begründet keinen Anspruch auf eine Nebengebührenzulage zum Ruhegenuss.
+(5) Auf Gemeindebeamtinnen und Gemeindebeamte ist anstelle des § 51 Abs. 3 LBDG 1997 der § 33 Abs. 4 Bgld. GemBG 2014 anzuwenden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG40017492","since":"2015-01-01","amended_by":"LGBl. Nr. 49/2015"} -->
@@ -368,7 +370,7 @@ der Entlohnungsgruppe p5 die Entlohnungsgruppe gh5.
 (Anm.: entfallen laut LGBl. Nr. 43/2014)
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG40016564","since":"2015-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
+<!-- {"label":"§ 38","id":"LBG40018515","since":"2016-09-01","amended_by":"LGBl. Nr. 84/2016"} -->
 
 **IV. Teil**
 **Bestimmungen für die Bediensteten der Freistädte Eisenstadt und Rust**
@@ -379,6 +381,7 @@ der Entlohnungsgruppe p5 die Entlohnungsgruppe gh5.
 (1) Auf die in einem öffentlich-rechtlichen Dienstverhältnis zur Freistadt Eisenstadt und zur Freistadt Rust stehenden Personen sind, soweit im Folgenden und in den §§ 1 und 5 GemBÜG 2014 nicht anderes bestimmt wird, die für das Dienst-, Besoldungs- und Pensionsrecht der öffentlich-rechtlichen Bediensteten des Landes maßgebenden Gesetze in der jeweils geltenden Fassung sinngemäß anzuwenden.
 (2) Die Bestimmungen über die Leistungsfeststellung sind nicht anzuwenden.
 (3) § 35a LBBG 2001 ist auf Beamtinnen und Beamte der Freistädte Eisenstadt und Rust mit der Maßgabe anzuwenden, dass zur Erteilung einer Pensionskassenzusage und zum Abschluss einer Vereinbarung im Sinne des § 3 Abs. 2 BPG der jeweilige Dienstgeber berechtigt aber nicht verpflichtet ist und dass eine solche Vereinbarung mit dem Zentralausschuss, soweit ein solcher nicht eingerichtet ist, dem Personalvertreterausschuss oder der Vertrauensperson, oder, soweit eine Personalvertretung nicht besteht, mit der Beamtin oder dem Beamten abzuschließen ist.
+(3a) § 3 Abs. 4 und 5 ist auch auf die Beamtinnen und Beamten der Freistädte Eisenstadt und Rust anzuwenden.
 (4) Die Erlassung von Verordnungen über die Mindestsätze für die Bemessung der Ergänzungszulage (§ 33 Abs. 5 des Burgenländischen Landesbeamten-Pensionsgesetzes 2002 - LBPG 2002, LGBl. Nr. 103) sowie die Erlassung von Verordnungen, mit der der Anpassungsfaktor, die Aufwertungsfaktoren und die Höchstbeitragsgrundlage in ruhe- und versorgungsrechtlichen Angelegenheiten festgesetzt werden (§ 7 Abs. 1 Z 2, § 18 Abs. 1, § 19 Abs. 4, § 47 Abs. 3 und § 103 Abs. 5 LBPG 2002), obliegt der Landesregierung.
 
 ## § 39
