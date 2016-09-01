@@ -200,7 +200,7 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
 (3) Die Einsichtnahme in einen Personalakt und in automationsunterstützt aufgezeichnete Dienstnehmerdaten, die über die im Personalverzeichnis enthaltenen Daten hinausgehen, ist nur mit Zustimmung des betroffenen Bediensteten zulässig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40179116","since":"2015-12-29","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 11","id":"NOR40197165","since":"2016-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Fachausschüsse**
 § 11. (1) Am Sitz folgender Dienststellen sind Fachausschüsse einzurichten:
@@ -244,7 +244,7 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
 (2) Im Falle des Abs. 1 lit. a und e ist § 10 anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40197168","since":"2016-07-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 13","id":"NOR40197169","since":"2016-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Zentralausschüsse**
 § 13. (1) Am Sitz der Zentralstellen sind folgende Zentralausschüsse einzurichten:
@@ -805,6 +805,12 @@ ist.
 **Übergangsbestimmungen zur Novelle BGBl. I Nr. 64/2016**
 **Weiterführung der Geschäfte**
 § 42n. Für den Rest der gesetzlichen Tätigkeitsdauer bleiben die zum Zeitpunkt der Kundmachung des Bundesgesetzes BGBl. I Nr. 64/2016 beim Bundesamt für Fremdenwesen und Asyl eingerichteten Dienststellenausschüsse und der für die Bediensteten des Bundesamts für Fremdenwesen und Asyl eingerichtete Fachausschuss in ihren bisherigen Wirkungsbereichen aufrecht.
+
+## § 42r
+<!-- {"label":"§ 42r","id":"NOR40189301","since":"2016-09-01","amended_by":"BGBl. I Nr. 119/2016"} -->
+
+**Weiterführung der Geschäfte anlässlich der Errichtung der „Höheren Bundeslehr- und Forschungsanstalt für Landwirtschaft und Ernährung sowie Lebensmittel- und Biotechnologie in Tirol“**
+§ 42r. Für den Rest der laufenden gesetzlichen Tätigkeitsperiode bleiben die bis zum Zeitpunkt des Inkrafttretens der mit der Novelle BGBl. I Nr. 52/2016 erfolgten Zusammenführung der Bundesanstalt für Milchwirtschaft in Rotholz mit der Höheren Bundeslehranstalt für Ernährung und Landwirtschaft in Kematen zur Höheren Bundeslehr- und Forschungsanstalt für Landwirtschaft und Ernährung sowie Lebensmittel- und Biotechnologie in Tirol an den beiden betreffenden Bundesdienststellen eingerichteten Dienststellenausschüsse in ihrem bisherigen Wirkungsbereich aufrecht.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40164091","since":"2014-09-01","amended_by":"BGBl. I Nr. 58/2014"} -->
