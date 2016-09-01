@@ -82,15 +82,16 @@ Soweit es schulautonome Lehrplanbestimmungen erfordern, sind Kernanliegen in den
 (7) und (8) (Anm.: aufgehoben durch BGBl. I Nr. 113/2006)
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40079547","since":"2007-10-01","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 7","id":"NOR40182213","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Begriffsbestimmungen**
 § 7. Im Sinne dieses Bundesgesetzes sind zu verstehen:
 - 1. unter öffentlichen Schulen jene Schulen, die vom Bund errichtet und erhalten werden (§ 8 Abs. 1);
 - 2. unter Privatschulen jene Schulen, die nicht vom Bund errichtet und erhalten werden und gemäß dem Land- und forstwirtschaftlichen Privatschulgesetz, BGBl. Nr. 318/1975, zur Führung einer gesetzlich geregelten Schulartbezeichnung berechtigt sind;
-- 2a. (Anm.: aufgehoben durch BGBl. I Nr. 113/2006)
+(Anm.: Z 2a aufgehoben durch BGBl. I Nr. 113/2006)
 - 3. unter Pflichtgegenständen jene Unterrichtsgegenstände, deren Besuch für alle in die betreffende Schule aufgenommenen Schüler verpflichtend ist, sofern sie nicht vom Besuch befreit oder im Falle des Religionsunterrichtes auf Grund der Bestimmungen des Religionsunterrichtsgesetzes vom Besuch abgemeldet worden sind;
 - 4. unter alternativen Pflichtgegenständen jene Unterrichtsgegenstände, deren Besuch zur Wahl gestellt wird, wobei einer von mehreren Unterrichtsgegenständen gewählt werden kann, und der gewählte Unterrichtsgegenstand wie ein Pflichtgegenstand gewertet wird;
+- 4a. unter verbindlichen Übungen jene Unterrichtsveranstaltungen, deren Besuch für alle in die betreffende Schule aufgenommenen Schüler verpflichtend ist, sofern sie nicht vom Besuch befreit sind, und die nicht beurteilt werden;
 - 5. unter Förderunterricht nicht zu beurteilende Unterrichtsveranstaltungen für Schüler, die in Pflichtgegenständen eines zusätzlichen Lernangebotes bedürfen, weil sie die Anforderungen in wesentlichen Bereichen nur mangelhaft erfüllen oder wegen eines Schulwechsels Umstellungsschwierigkeiten haben;
 - 6. unter Freigegenständen jene Unterrichtsgegenstände, zu deren Besuch eine Anmeldung für jedes Unterrichtsjahr erforderlich ist, die beurteilt werden und deren Beurteilung keinen Einfluß auf den erfolgreichen Abschluß einer Schulstufe hat;
 - 7. unter unverbindlichen Übungen jene Unterrichtsveranstaltungen, zu deren Besuch eine Anmeldung für jedes Unterrichtsjahr erforderlich ist und die nicht beurteilt werden;
@@ -129,6 +130,15 @@ Sofern die Zahl der Schüler die für die Führung von Unterrichtsveranstaltunge
 § 8b. (1) Der Unterricht in Bewegung und Sport ist getrennt nach Geschlechtern zu erteilen; hiebei können Schüler mehrerer Klassen zusammengefasst werden, soweit hiedurch die gemäß § 15 festgelegten Klassenschülerhöchstzahlen nicht überschritten werden.
 (2) Im Freigegenstand und in der unverbindlichen Übung Bewegung und Sport sowie in sportlichen Schwerpunkten in Sonderformen darf der Unterricht auch ohne Trennung nach Geschlechtern erteilt werden, sofern diese Unterrichtsveranstaltungen auf Sportarten beschränkt sind, bei denen vom Standpunkt der unterschiedlichen Leistungsfähigkeit und der koedukativen Führung kein Einwand besteht; unter den gleichen Voraussetzungen darf mit Genehmigung des Bundesministers für Bildung und Frauen, die des Einvernehmens mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bedarf, der Unterricht im Pflichtgegenstand Bewegung und Sport auch ohne Trennung nach Geschlechtern erteilt werden, wenn bei Trennung nach Geschlechtern wegen zu geringer Schülerzahl nicht für alle Schüler der lehrplanmäßige Unterricht in diesem Pflichtgegenstand erteilt werden könnte. Ferner kann der Unterricht in Bewegung und Sport ohne Trennung nach Geschlechtern erteilt werden, wenn der Unterricht gleichzeitig durch mehrere Lehrer (im Falle des Unterrichts für mehrere Klassen oder Schülergruppen) erfolgt und wenn dies aus inhaltlichen Gründen (zB Tanz, Schwimmen, Freizeitsportarten) zweckmäßig ist.
 
+## § 8c
+<!-- {"label":"§ 8c","id":"NOR40182221","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+
+**Sprachstartgruppen und Sprachförderkurse**
+§ 8c. (1) Schülerinnen und Schülern von höheren land- und forstwirtschaftlichen Lehranstalten, die gemäß § 4 Abs. 2 lit. a oder Abs. 5 des Schulunterrichtsgesetzes wegen mangelnder Kenntnis der Unterrichtssprache als außerordentliche Schülerinnen oder Schüler aufgenommen wurden, sind in den Schuljahren 2016/17, 2017/18 und 2018/19 in Sprachstartgruppen und Sprachförderkursen jene Sprachkenntnisse zu vermitteln, die sie befähigen, dem Unterricht der betreffenden Schulstufe zu folgen.
+(2) In den Sprachstartgruppen ist im Ausmaß von elf Wochenstunden an Stelle von vorgesehenen Pflichtgegenständen nach dem im betreffenden Lehrplan verordneten Pflichtgegenstand Deutsch zu unterrichten. Sprachstartgruppen können in geblockter Form sowie klassen-, schulstufen-, schul- oder schulartübergreifend geführt werden. Sprachstartgruppen können vorzeitig beendet und die Schülerinnen und Schüler darauf aufbauend in Sprachförderkurse übergeführt werden.
+(3) In den Sprachförderkursen, die an Stelle von oder aufbauend auf Sprachstartgruppen geführt werden können, ist im Ausmaß von elf Wochenstunden integrativ im Unterricht von Pflichtgegenständen nach dem im betreffenden Lehrplan verordneten Pflichtgegenstand Deutsch zu unterrichten.
+(4) Sprachstartgruppen und Sprachförderkurse dauern ein oder höchstens zwei Unterrichtsjahre und können nach Erreichen der erforderlichen Sprachkompetenz durch die Schülerin oder den Schüler auch nach kürzerer Dauer beendet werden. Bei der Durchführung von Sprachstartgruppen und Sprachförderkursen sind im Sinne der Qualitätssicherung und -entwicklung verpflichtend Diagnose- und Förderinstrumente einzusetzen. Eine umfassende Evaluierung insbesondere der Wirkungen der Sprachförderungsmaßnahmen sowie der Effizienz des damit zusammenhängenden Ressourceneinsatzes hat bis 31. Jänner 2019 zu erfolgen.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40079549","since":"2007-10-01","amended_by":"BGBl. I Nr. 113/2006"} -->
 
@@ -147,20 +157,20 @@ Sofern die Zahl der Schüler die für die Führung von Unterrichtsveranstaltunge
 (3) Die Bestimmung des Abs. 1 gilt nicht für die Sonderformen (§ 18) der höheren land- und forstwirtschaftlichen Lehranstalten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40055269","since":"2004-09-01","amended_by":"BGBl. I Nr. 112/2004"} -->
+<!-- {"label":"§ 11","id":"NOR40182214","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Organisationsformen**
 § 11. (1) Die höheren land- und forstwirtschaftlichen Lehranstalten sind berufsbildende höhere Lehranstalten. Sie gliedern sich in
 - 1. Höhere Lehranstalten für Landwirtschaft,
-- 2. (Anm.: aufgehoben durch BGBl. I Nr. 112/2004)
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 112/2004)
 - 3. Höhere Lehranstalten für Wein- und Obstbau,
 - 4. Höhere Lehranstalten für Garten- und Landschaftsgestaltung,
 - 4a. Höhere Lehranstalten für Gartenbau,
 - 5. Höhere Lehranstalten für Landtechnik,
 - 6. Höhere Lehranstalten für Lebensmittel- und Biotechnologie,
 - 7. Höhere Lehranstalten für Forstwirtschaft (Försterschulen),
-- 8. Höhere Lehranstalten für Land- und Ernährungswirtschaft,
-- 9. Sonderformen der unter Z 1 bis 8 genannten Arten.
+- 8. Höhere Lehranstalt für Landwirtschaft und Ernährung,
+- 8a. Höhere Lehranstalt für Umwelt- und Ressourcenmanagement,
 Neben den in Z 1 bis 9 genannten Arten können entsprechend dem Bedarf der Land- und Forstwirtschaft auch fachbereichsübergreifende und zusätzliche Fachrichtungen geführt werden.
 (2) Höhere land- und forstwirtschaftliche Lehranstalten für mehrere Fachrichtungen sind in Fachabteilungen zu gliedern. Soweit erforderlich, sind für die einzelnen Fachabteilungen Abteilungsvorstände zu bestellen, die der gemeinsamen Schulleitung unterstellt sind.
 
@@ -184,12 +194,12 @@ Aufnahmsbewerber mit dem erfolgreichen Abschluß der 4. Klasse der Hauptschule, 
 (2) Die erfolgreiche Ablegung der Reife- und Diplomprüfung an einer höheren land- und forstwirtschaftlichen Lehranstalt berechtigt zum Besuch einer Universität, für die die Reifeprüfung Zulassungsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung des zuständigen Bundesministers zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung abzulegen sind.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12118765","since":"1989-09-01","amended_by":"BGBl. Nr. 328/1988"} -->
+<!-- {"label":"§ 14","id":"NOR40182215","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **§ 14. Lehrer**
 (1) Der Unterricht in den Klassen der höheren land- und forstwirtschaftlichen Lehranstalten ist durch Fachlehrer zu erteilen.
 (2) Für jede höhere land- und forstwirtschaftliche Lehranstalt sind ein Leiter und die erforderlichen Lehrer, nötigenfalls auch Abteilungsvorstände (§ 11 Abs. 2) zu bestellen.
-(3) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, nicht berührt.
+(3) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, nicht berührt. Darüber hinaus können bei Bedarf auf bestimmte Zeit Lehrbeauftragte bestellt werden. Als Lehrbeauftragte kommen Fachleute in Betracht, die nicht als Lehrer bestellt sind. Ein Dienstverhältnis wird durch einen Lehrauftrag nicht begründet, allenfalls bestehende Dienstverhältnisse bleiben durch den Lehrauftrag unberührt.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40162963","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
@@ -221,14 +231,15 @@ Die Klassenschülerzahl an höheren land- und forstwirtschaftlichen Lehranstalte
 (2) Für die Lehrpläne gelten die Bestimmungen des § 17 entsprechend.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40055271","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2004"} -->
+<!-- {"label":"§ 19","id":"NOR40182216","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Bundesämter für Landwirtschaft und landwirtschaftliche Bundesanstalten in Verbindung mit höheren land- und forstwirtschaftlichen Lehranstalten**
 § 19. (1) Zur Gewährleistung von lehrplanmäßig vorgesehenen Übungen und praktischem Unterricht werden organisatorisch verbunden
 - 1. die höhere Bundeslehranstalt und das Bundesamt für Wein- und Obstbau in Klosterneuburg (§ 1 Z 1 und § 13 des Bundesgesetzes über die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten, BGBl. I Nr. 83/2004) mit der dort befindlichen höheren landwirtschaftlichen Lehranstalt (Fachrichtung Wein- und Obstbau),
 - 2. die Höhere Bundeslehr- und Forschungsanstalt für Landwirtschaft Raumberg-Gumpenstein in der Marktgemeinde Irdning (§ 2 Abs. 1 Z 2 und § 17 des Bundesgesetzes über die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten, BGBl. I Nr. 83/2004) mit der dort befindlichen höheren landwirtschaftlichen Lehranstalt (Fachrichtung Landwirtschaft),
-- 3. die Höhere Bundeslehr- und Forschungsanstalt für Landwirtschaft, Landtechnik und Lebensmitteltechnologie Francisco Josephinum in Wieselburg (§ 2 Abs. 1 Z 5 und § 20 des Bundesgesetzes über die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten, BGBl. I Nr. 83/2004) mit der dort befindlichen höheren landwirtschaftlichen Lehranstalt (Fachrichtungen Landwirtschaft, Landtechnik sowie Lebensmittel- und Biotechnologie) und
-- 4. die Höhere Bundeslehr- und Forschungsanstalt für Gartenbau Schönbrunn in Wien (§ 2 Abs. 1 Z 6 und § 21 des Bundesgesetzes über die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten, BGBl. I Nr. 83/2004) mit der dort befindlichen höheren landwirtschaftlichen Lehranstalt (Fachrichtung Gartenbau sowie Garten- und Landschaftsgestaltung).
+- 3. die Höhere Bundeslehr- und Forschungsanstalt für Landwirtschaft, Landtechnik und Lebensmitteltechnologie Francisco Josephinum in Wieselburg (§ 2 Abs. 1 Z 5 und § 20 des Bundesgesetzes über die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten, BGBl. I Nr. 83/2004) mit der dort befindlichen höheren landwirtschaftlichen Lehranstalt (Fachrichtungen Landwirtschaft, Landtechnik sowie Lebensmittel- und Biotechnologie),
+- 4. die Höhere Bundeslehr- und Forschungsanstalt für Gartenbau Schönbrunn in Wien (§ 2 Abs. 1 Z 6 und § 21 des Bundesgesetzes über die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten, BGBl. I Nr. 83/2004) mit der dort befindlichen höheren landwirtschaftlichen Lehranstalt (Fachrichtung Gartenbau sowie Garten- und Landschaftsgestaltung) und
+- 5. die Höhere Bundeslehr- und Forschungsanstalt für Landwirtschaft und Ernährung sowie Lebensmittel- und Biotechnologie in Tirol (§ 2 Abs. 1 Z 3 und § 18 des Bundesgesetzes über die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten, BGBl. I Nr. 83/2004) mit der dort befindlichen höheren landwirtschaftlichen Lehranstalt (Fachrichtungen Landwirtschaft und Ernährung sowie Lebensmittel- und Biotechnologie).
 (2) Durch Verordnung kann bestimmt werden, dass weitere Bundesämter für Landwirtschaft und landwirtschaftliche Bundesanstalten zur Durchführung lehrplanmäßig vorgesehener Übungen und praktischen Unterrichtes ohne organisatorische Verbindung herangezogen werden können.
 
 ## § 20
