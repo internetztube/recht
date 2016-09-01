@@ -13,11 +13,11 @@ language_status: "official"
 # Dienstrechtsverfahrens- und Personalstellenverordnung-Inneres
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40153733","since":"2014-01-01","amended_by":"BGBl. II Nr. 214/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40186499","since":"2016-09-01","amended_by":"BGBl. II Nr. 233/2016"} -->
 
-§ 1. Nachgeordnete Dienststellen gemäß § 2 Abs. 2 zweiter Satz DVG (Dienstbehörden I. Instanz) und gemäß § 2e Abs. 1 zweiter Satz VBG (Personalstellen), die nach ihrer Organisation und personellen Besetzung zur Durchführung der Dienstrechtsangelegenheiten geeignet sind, sind:
+§ 1. Nachgeordnete Dienststellen gemäß § 2 Abs. 3 DVG (Dienstbehörden I. Instanz) und gemäß § 2e Abs. 1a VBG (Personalstellen), die nach ihrer Organisation und personellen Besetzung zur Durchführung der Dienstrechtsangelegenheiten geeignet sind, sind:
 - 1. die Landespolizeidirektionen,
-- 2. das Bildungszentrum Traiskirchen für sämtliche im Bundesministerium für Inneres eingerichtete Bildungszentren,
+(Anm.: Z 2 aufgehoben durch BGBl. II Nr. 233/2016)
 - 3. das Bundesamt für Fremdenwesen und Asyl.
 
 ## § 2
