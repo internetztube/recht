@@ -1293,7 +1293,7 @@ Eine volle Lehrverpflichtung (Abs. 3; § 2 Abs. 1 BLVG) entspricht einem Vollbes
 - 1. zwölf Wochenstunden, wenn die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte von 10,000 bis 39,999 Vollbeschäftigungsäquivalente beträgt,
 - 2. achtzehn Wochenstunden, wenn die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte 40,000 bis 59,999 Vollbeschäftigungsäquivalente beträgt,
 - 3. zweiundzwanzig Wochenstunden (sowie zwei Wochenstunden im Sinne des Abs. 3 dritter Satz), wenn die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte mindestens 60,000 Vollbeschäftigungsäquivalente beträgt.
-Eine Bestellung zur verwaltungsmäßigen Unterstützung und Vertretung der Schulleitung ist nur an einer höheren oder selbständig geführten mittleren Schule zulässig, die mindestens acht Klassen aufweist und an der kein Abteilungsvorstand bestellt ist; eine Bestellung ist auch zulässig zur Unterstützung und Vertretung einer Schulleitung, wenn diese mehrere solcher Schulen umfasst und diese insgesamt mindestens acht Klassen aufweisen. Eine Bestellung ist weiters zulässig an Bildungsanstalten für Kindergartenpädagogik und für Sozialpädagogik, wenn diese Anstalten mindestens acht Klassen aufweisen. Die Bestellung mehrerer Personen an einer Schule (zur Unterstützung und Vertretung einer Leitungsfunktion) ist unzulässig. Gruppen im Rahmen des Betreuungsteiles ganztägiger Schulformen und vergleichbarer Betreuungsteile sind bei der Ermittlung der Zahl der Klassen nicht zu berücksichtigen.
+Eine Bestellung zur verwaltungsmäßigen Unterstützung und Vertretung der Schulleitung ist nur an einer höheren oder selbständig geführten mittleren Schule zulässig, die mindestens acht Klassen aufweist und an der kein Abteilungsvorstand bestellt ist; eine Bestellung ist auch zulässig zur Unterstützung und Vertretung einer Schulleitung, wenn diese mehrere solcher Schulen umfasst und diese insgesamt mindestens acht Klassen aufweisen. Eine Bestellung ist weiters zulässig an Bildungsanstalten für Elementarpädagogik und für Sozialpädagogik, wenn diese Anstalten mindestens acht Klassen aufweisen. Die Bestellung mehrerer Personen an einer Schule (zur Unterstützung und Vertretung einer Leitungsfunktion) ist unzulässig. Gruppen im Rahmen des Betreuungsteiles ganztägiger Schulformen und vergleichbarer Betreuungsteile sind bei der Ermittlung der Zahl der Klassen nicht zu berücksichtigen.
 (19) Soweit dies aus zwingenden organisatorischen Gründen erforderlich ist, dürfen Vertragslehrpersonen bis zum halben Ausmaß ihrer Unterrichtsverpflichtung (Abs. 3 erster Satz) zu Erziehertätigkeiten an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Einrichtungen herangezogen werden; die Heranziehung zu einem Nachtdienst darf nur ausnahmsweise erfolgen, sofern keine für diese Tätigkeit in Betracht kommende Erzieherin oder kein Erzieher zur Verfügung steht. Diese Erziehertätigkeiten sind wie folgt auf die Unterrichtsverpflichtung anzurechnen:
 - 1. Die Erziehertätigkeit ist, soweit in den folgenden Ziffern nicht anderes bestimmt wird, je Beschäftigungsstunde in der Woche mit 0,6 Wochenstunden (an Sonn- und Feiertagen mit 0,9 Wochenstunden) auf die Unterrichtsverpflichtung anzurechnen.
 - 2. Der neunstündige Zeitraum eines dem dienstplanmäßigen Wecken der von der Vertragslehrperson zu betreuenden Jugendlichen vorangehenden Nachtdienstes ist mit 2,7 Wochenstunden auf die Unterrichtsverpflichtung anzurechnen.
@@ -1407,10 +1407,10 @@ an Dienstleistung entfallen.
 - 1. um sechs Wochenstunden bei bis zu sechs unterstellten Klassen,
 - 2. um zwölf Wochenstunden bei sieben bis elf unterstellten Klassen,
 - 3. um achtzehn Wochenstunden bei zwölf oder mehr unterstellten Klassen.
-(3) Bei Ausübung der Funktion Abteilungsvorstehung an Bildungsanstalten für Kindergartenpädagogik und für Sozialpädagogik vermindert sich die Verpflichtung in folgendem Ausmaß:
+(3) Bei Ausübung der Funktion Abteilungsvorstehung an Bildungsanstalten für Elementarpädagogik und für Sozialpädagogik vermindert sich die Verpflichtung in folgendem Ausmaß:
 - 1. um zwölf Wochenstunden bei bis zu elf Klassen,
 - 2. um achtzehn Wochenstunden bei zwölf und mehr Klassen.
-(4) Bei Ausübung der Funktion Abteilungsvorstehung an Bundesanstalten für Leibeserziehung vermindert sich die Verpflichtung in folgendem Ausmaß:
+(4) Bei Ausübung der Funktion Abteilungsvorstehung an Bundessportakademien vermindert sich die Verpflichtung in folgendem Ausmaß:
 - 1. um zwölf Wochenstunden bei weniger als 250 in der Abteilung betreuten Kurstagen,
 - 2. um achtzehn Wochenstunden bei 250 oder mehr in der Abteilung betreuten Kurstagen.
 (5) Bei Ausübung der Funktion Fachvorstehung vermindert sich die Verpflichtung:
@@ -1502,13 +1502,13 @@ an Dienstleistung entfallen.
 **Dienstzulage für Abteilungs- und Fachvorstehung**
 § 46c. (1) Vertragslehrpersonen, die in die Funktion Abteilungs- oder Fachvorstehung bestellt oder mit einer solchen Funktion provisorisch betraut sind, gebührt eine Dienstzulage.
 (2) Die Dienstzulage gemäß Abs. 1 beträgt:
-- 1. für die Abteilungsvorstehung an berufsbildenden mittleren und höheren Schulen:
+- 1. für die Abteilungsvorstehung an berufsbildenden mittleren und höheren Schulen mit Ausnahme der Bildungsanstalten für Elementarpädagogik und der Bildungsanstalten für Sozialpädagogik:
   - a) 736,5 €, wenn die Minderung der Unterrichtsverpflichtung bis sechs Wochenstunden beträgt,
   - b) 894,5 €, wenn die Minderung der Unterrichtsverpflichtung mehr als sechs Wochenstunden beträgt;
-- 2. für die Abteilungsvorstehung an Bildungsanstalten für Kindergartenpädagogik und für Sozialpädagogik:
+- 2. für die Abteilungsvorstehung an Bildungsanstalten für Elementarpädagogik und für Sozialpädagogik:
   - a) 736,5 €, wenn die Minderung der Unterrichtsverpflichtung zwölf Wochenstunden beträgt,
   - b) 894,5 €, wenn die Minderung der Unterrichtsverpflichtung achtzehn Wochenstunden beträgt;
-- 3. für die Abteilungsvorstehung an Bundesanstalten für Leibeserziehung:
+- 3. für die Abteilungsvorstehung an Bundessportakademien:
   - a) 736,5 €, wenn die Minderung der Unterrichtsverpflichtung zwölf Wochenstunden beträgt,
   - b) 894,5 €, wenn die Minderung der Unterrichtsverpflichtung achtzehn Wochenstunden beträgt.
 - 4. für die Fachvorstehung:
@@ -3261,7 +3261,7 @@ der Verwendungsgruppe L 3 die Entlohnungsgruppe l 3.
 (3) Wenn es für sie günstiger ist, sind Vertragslehrer des Entlohnungsschemas I L abweichend vom Abs. 2 in die Entlohnungsgruppe l 2b 1 einzureihen:
 - 1. bei Verwendung als Lehrer an Berufsschulen, für den Fachunterricht an gewerblichen, technischen und kunstgewerblichen Fachschulen, an höheren technischen und gewerblichen Lehranstalten sowie für Werken und den praktischen Unterricht an Werkschulheimen: Personen, die die entsprechende Lehrbefähigung noch nicht erlangt haben, jedoch die Zulassungsvoraussetzungen nach § 51 des Hochschulgesetzes 2005 erfüllen,
 - 2. bei Verwendung als
-  - a) Lehrer für Unterrichtsgegenstände der Didaktik und Praxis an Bildungsanstalten für Kindergartenpädagogik und an Bildungsanstalten für Sozialpädagogik oder
+  - a) Lehrer für Unterrichtsgegenstände der Didaktik und Praxis an Bildungsanstalten für Elementarpädagogik und an Bildungsanstalten für Sozialpädagogik oder
   - b) Übungskindergärtnerinnen oder Übungshorterzieherinnen an Übungskindergärten oder Übungshorten oder
   - c) Sonderkindergärtnerinnen in der qualifizierten Betreuung behinderter Kinder an Übungskindergärten:
 Personen, die je nach Verwendung die Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) oder die Reife- und Befähigungsprüfung für Kindergärten (und Horte) oder die Befähigungsprüfung für Erzieher oder die Reife- und Befähigungsprüfung für Erzieher aufweisen.
@@ -3270,6 +3270,9 @@ Personen, die je nach Verwendung die Befähigungsprüfung für Kindergärtnerinn
   - 2. a) eine Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) gemeinsam mit einer Reife- und Diplomprüfung bzw. Reifeprüfung an einer höheren Schule oder eine Reife- und Befähigungsprüfung für Kindergärten (und Horte) und
   - b) eine Befähigungsprüfung für Sonderkindergärtnerinnen oder für Sonderkindergärten und Frühförderung
 aufweisen.
+(4a) Vertragslehrpersonen des Entlohnungsschemas I L, die an mittleren und höheren Schulen in allgemein bildenden Unterrichtsgegenständen verwendet werden, sind abweichend vom Abs. 2 einzureihen
+- 1. in die Entlohnungsgruppe l 2a 2, wenn sie die Voraussetzungen gemäß § 38 Abs. 2 Z 1 erfüllen;
+- 2. in die Entlohnungsgruppe l 1, wenn sie die Voraussetzungen gemäß § 38 Abs. 2 Z 1 und 2 erfüllen.
 (5) Die Nichterfüllung nachstehender gemäß Abs. 2 vorgeschriebener Voraussetzungen für die Einreihung in die Entlohnungsgruppen kann aus dienstlichen Gründen nachgesehen werden, wenn ein gleich geeigneter Bewerber, der allen Erfordernissen entspricht, nicht vorhanden ist:
 - 1. Zurücklegung einer Berufspraxis nach Abschluss der vorgeschriebenen Ausbildung gemäß § 202 Abs. 1 BDG 1979,
 - 2. Berufspraxis gemäß Anlage 1 Z 23.1 Abs. 2 und 3 BDG 1979,
@@ -3319,7 +3322,7 @@ des Gehaltsgesetzes 1956.
   - 1. a) eine Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) oder eine Befähigungsprüfung für Erzieher oder
   - b) eine Reife- und Befähigungsprüfung für Kindergärten (und Horte) oder eine Reife- und Befähigungsprüfung für Erzieher aufweisen und
 - 2. als
-  - a) Lehrer für Unterrichtsgegenstände der Didaktik und Praxis an Bildungsanstalten für Kindergartenpädagogik und an Bildungsanstalten für Sozialpädagogik oder
+  - a) Lehrer für Unterrichtsgegenstände der Didaktik und Praxis an Bildungsanstalten für Elementarpädagogik und an Bildungsanstalten für Sozialpädagogik oder
   - b) Übungskindergärtnerinnen oder Übungshorterzieherinnen an Übungskindergärten oder Übungshorten oder Erzieher an Übungs(schüler)heimen oder Übungshorten oder
   - c) Sonderkindergärtnerinnen mit Befähigungsprüfung für Sonderkindergärtnerinnen oder für Sonderkindergärten und Frühförderung in der qualifizierten Betreuung behinderter Kinder an Übungskindergärten, Blindeninstituten oder Instituten für Gehörlosenbildung
 verwendet werden,
@@ -3339,7 +3342,7 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage im Ausma�
   - b) eine Reife- und Befähigungsprüfung für Kindergärten (und Horte) aufweisen,
 - 2. eine Befähigungsprüfung für Sonderkindergärtnerinnen oder für Sonderkindergärten und Frühförderung abgelegt haben und
   - 3. a) als Sonderkindergärtnerinnen in der qualifizierten Betreuung behinderter Kinder an Übungskindergärten, Blindeninstituten oder Instituten für Gehörlosenbildung (mit ausbildender Tätigkeit jeweils im Mindestausmaß von zwölf Wochenstunden) oder
-  - b) als Lehrer im Lehrgang für Sonderkindergartenpädagogik
+  - b) als Lehrer im Lehrgang für Inklusive Elementarpädagogik
 verwendet werden,
 gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage nach Abs. 10. Abs. 2 ist nicht anzuwenden.
 (10) Die Dienstzulage nach Abs. 9 beträgt
