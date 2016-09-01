@@ -173,7 +173,7 @@ beinhalten.
 (2) Sonderverträge, die unter Nichteinhaltung der Formvorschriften des Abs. 1 oder der Zuständigkeitsvorschrift des § 134 Z 2 lit. e zustande kommen, sind gemäß § 879 Abs. 1 ABGB absolut nichtig. Forderungen der Gemeinden auf Rückzahlung von Leistungen, die auf Grund des nichtigen Sondervertrags erbracht wurden, kann die Einrede des gutgläubigen Verbrauchs (§ 72 Abs. 1) nicht entgegengehalten werden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40017467","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 15","id":"LBG40018057","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
 
 **4. Abschnitt**
 **Ausbildung der Gemeindebediensteten**
@@ -191,7 +191,7 @@ beinhalten.
 - 2. höchstens zwei Jahre
   - a) um Zeiten der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes,
   - b) um Zeiten eines Karenzurlaubs nach § 106 der zur Ausbildung der Gemeindebediensteten für ihre dienstliche Verwendung gewährt worden ist.
-(6) Die Abs. 1 bis 5 und die §§ 16 und 60 sind auf Helferinnen und Helfer in Kinderbetreuungseinrichtungen nicht anzuwenden.
+(6) (Anm.: entfallen mit LGBl. Nr. 52/2016)
 
 ## § 16
 <!-- {"label":"§ 16","id":"LBG40016375","since":"2015-01-01"} -->
@@ -1166,7 +1166,7 @@ In diesen Fällen ist der Jubiläumszuwendung das Monatsentgelt, welches der vol
 (7) Das Besoldungsdienstalter im Sinne des Abs. 1 bis 3 ist um die Zeit eines allfälligen Vorbildungsausgleichs zu verbessern.
 
 ## § 90
-<!-- {"label":"§ 90","id":"LBG40016449","since":"2015-01-01"} -->
+<!-- {"label":"§ 90","id":"LBG40018062","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
 
 **4. Abschnitt**
 **Dienstreisen**
@@ -1174,6 +1174,7 @@ In diesen Fällen ist der Jubiläumszuwendung das Monatsentgelt, welches der vol
 **Sinngemäße Anwendung des LBBG 2001**
 (1) Soweit im Folgenden nicht anders bestimmt ist, sind auf die Gemeindebediensteten die für die Landesvertragsbediensteten jeweils geltenden reisegebührenrechtlichen Bestimmungen sinngemäß anzuwenden.
 (2) Für die Gemeindebediensteten beträgt die besondere Entschädigung für Personen- und Kombinationskraftwagen (§ 62 Abs. 3 Z 2 LBBG 2001) je Fahrkilometer 0,42 Euro.
+(3) Abweichend von § 101 Abs. 2 LBBG 2001 erlischt der Anspruch auf Reisegebühren, wenn er von den Gemeindebediensteten nicht innerhalb von zwölf Kalendermonaten nach Ablauf jenes Kalendermonats, in dem der Anspruch auf Reisegebühren entstanden ist, bei ihrer Dienststelle geltend gemacht wird.
 
 ## § 91
 <!-- {"label":"§ 91","id":"LBG40016450","since":"2015-01-01"} -->
@@ -1889,10 +1890,12 @@ Das Dienstverhältnis der Gemeindebediensteten-Eisenstadt, Rust endet auch durch
 Hinsichtlich der Gemeindebediensteten-Eisenstadt, Rust richtet sich die Organzuständigkeit nach dem Eisenstädter Stadtrecht 2003 - EisStR 2003, LGBl. Nr. 56/2003, bzw. nach dem Ruster Stadtrecht 2003 - RusterStR 2003, LGBl. Nr. 57/2003.
 
 ## § 141
-<!-- {"label":"§ 141","id":"LBG40016500","since":"2015-01-01"} -->
+<!-- {"label":"§ 141","id":"LBG40018063","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
 
 **VII. HAUPTSTÜCK**
 **Sonderbestimmungen für Gemeindebedienstete in der schulischen Tagesbetreuung**
+**1. Abschnitt**
+**Gemeinsame Bestimmungen**
 **§ 141**
 **Anwendungsbereich**
 (1) Die Bestimmungen dieses Hauptstücks gelten für die Lehrerinnen und Lehrer, Erzieherinnen und Erzieher sowie Freizeitpädagoginnen und Freizeitpädagogen, die im Betreuungsteil (ausgenommen die gegenstandsbezogene Lernzeit) ganztägiger Schulformen verwendet werden. Diese Personen werden im Folgenden als „Betreuungspersonen“ bezeichnet.
@@ -1900,33 +1903,34 @@ Hinsichtlich der Gemeindebediensteten-Eisenstadt, Rust richtet sich die Organzus
 (3) Abweichend von § 31 sind die §§ 3, 4, 7 und 8 Bgld. PBÜ-G nicht anzuwenden. § 6 Abs. 3 Bgld. PBÜ-G ist mit der Maßgabe anzuwenden, dass fachlich und innerdienstlich die Leiterin oder der Leiter der Schule Vorgesetzte oder Vorgesetzter der zugewiesenen Betreuungsperson ist, solange nicht eine eigenständige Leitung für den Bereich der schulischen Tagesbetreuung bestellt ist.
 
 ## § 142
-<!-- {"label":"§ 142","id":"LBG40016501","since":"2015-01-01"} -->
+<!-- {"label":"§ 142","id":"LBG40018064","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
 
 **§ 142**
-**Einreihung in das Entlohnungsschema IL**
-Die Betreuungspersonen sind in das Entlohnungsschema IL einzureihen.
+**Einreihung in das Entlohnungsschema IL oder gb**
+Die Betreuungspersonen sind nach Maßgabe der §§ 150b bis 151 in das Entlohnungsschema IL oder in das Entlohnungsschema gb einzureihen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"LBG40017471","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 143","id":"LBG40018065","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
 
 **§ 143**
-**Entlohnungsgruppen des Entlohnungsschemas IL**
-(1) Das Entlohnungsschema IL umfasst die Entlohnungsgruppen l2b1 und l3.
-(2) Voraussetzung für die Einreihung in die Entlohnungsgruppe l2b1 ist
+**Entlohnungsgruppen des Entlohnungsschemas IL und des Entlohnungsschemas gb**
+(1) Das Entlohnungsschema IL umfasst die Entlohnungsgruppen l2b1 und l3. Das Entlohnungsschema gb umfasst die Entlohnungsgruppen gb1, gb2 und gb3.
+(2) Voraussetzung für die Einreihung in die Entlohnungsgruppe l2b1 oder gb1 ist
 - 1. die Verwendung als Betreuungsperson im Betreuungsteil (individuelle Lernzeit oder Freizeit) ganztägiger Schulformen und
   - 2. a) die Erfüllung der Erfordernisse für die Verwendungsgruppen L2a2, L2a1 oder L2b1 (ArtikelI und II Z 2 bis 4 der Anlage zum LDG 1984) oder
   - b) die Ablegung der Reife- und Diplomprüfung bzw. der Diplomprüfung einer Bildungsanstalt für Sozialpädagogik oder einer Bildungsanstalt für Kindergartenpädagogik (Zusatzausbildung Hortpädagogik).
-(3) Voraussetzung für die Einreihung in die Entlohnungsgruppe l3 ist
-- 1. die Verwendung als Freizeitpädagogin oder Freizeitpädagoge im Freizeitteil ganztägiger Schulformen und
-- 2. der erfolgreiche Abschluss des Hochschullehrganges für Freizeitpädagogik gemäß dem Hochschulgesetz 2005.
-(4) Die Nichterfüllung des Erfordernisses nach Abs. 3 Z 2 kann aus dienstlichen Gründen nachgesehen werden, wenn eine gleichgeeignete Bewerberin oder ein gleichgeeigneter Bewerber, die oder der allen Erfordernissen entspricht, nicht vorhanden ist. In diesem Fall ist das Dienstverhältnis auf längstens zwei Jahre zu befristen. Nach Erfüllung des Erfordernisses gemäß Abs. 3 Z 2 kann das Dienstverhältnis in ein unbefristetes umgewandelt oder als befristetes unter Beachtung des § 145 Abs. 3 fortgesetzt werden.
+(3) Voraussetzung für die Einreihung in die Entlohnungsgruppe l3 oder gb2 ist
+- 1. die Verwendung als Betreuungsperson (im Freizeitteil ganztägiger Schulformen) und
+  - 2. a) der erfolgreiche Abschluss des Hochschullehrganges für Freizeitpädagogik gemäß dem Hochschulgesetz 2005 oder
+  - b) der Nachweis der Befähigung zur Ausübung von Erziehungstätigkeiten im Rahmen der Freizeit an ganztägigen Schulformen (Schulische Freizeit-Betreuungsverordnung, BGBl. II Nr. 159/2015).
+(4) Die Nichterfüllung des Erfordernisses nach Abs. 3 Z 2 kann aus dienstlichen Gründen nachgesehen werden, wenn eine gleichgeeignete Bewerberin oder ein gleichgeeigneter Bewerber, die oder der allen Erfordernissen entspricht, nicht vorhanden ist. In diesem Fall ist das Dienstverhältnis auf längstens drei Jahre zu befristen. Nach Erfüllung des Erfordernisses gemäß Abs. 3 Z 2 kann das Dienstverhältnis in ein unbefristetes umgewandelt oder als befristetes unter Beachtung des § 145 Abs. 3 fortgesetzt werden.
 (5) Für von § 6 Abs. 1 Z 1 lit. b erfasste Personen mit einem Ausbildungsnachweis, der zum unmittelbaren Zugang zu einem solchen Beruf im öffentlichen Dienst des Herkunftslandes berechtigt, der einer der in den Abs. 2 und 3 angeführten Verwendungen im Wesentlichen entspricht, gilt zusätzlich folgendes:
 - 1. Im Fall des Abs. 2 Z 2 lit. a ist ein Bescheid gemäß Artikel I Abs. 11 der Anlage zum LDG 1984 vorzulegen.
-- 2. Im Fall des Abs. 2 Z 2 lit. b ist ein Bescheid gemäß § 3 Abs. 8 des Gesetzes über die fachlichen Anstellungserfordernisse für Kindergärtner(innen) und Erzieher(innen), LGBl. Nr. 1/1998, vorzulegen.
-- 3. Im Fall des Abs. 3 Z 2 ist § 5 Bgld. LVBG 2013 mit der Maßgabe sinngemäß anzuwenden, dass für die Anerkennung die Bürgermeisterin oder der Bürgermeister zuständig ist.
+- 2. Im Fall des Abs. 2 Z 2 lit. b ist ein Bescheid gemäß § 3b Abs. 1 des Gesetzes über die fachlichen Anstellungserfordernisse für Kindergärtner(innen) und Erzieher(innen), LGBl. Nr. 1/1998, vorzulegen.
+- 3. Im Fall des Abs. 3 Z 2 ist das Gesetz über die fachlichen Anstellungserfordernisse für Kindergärtner(innen) und Erzieher(innen) mit der Maßgabe sinngemäß anzuwenden, dass für die Anerkennung die Bürgermeisterin oder der Bürgermeister zuständig ist.
 
 ## § 144
-<!-- {"label":"§ 144","id":"LBG40018066","since":"2016-01-01","amended_by":"LGBl. Nr. 52/2016"} -->
+<!-- {"label":"§ 144","id":"LBG40018084","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
 
 **§ 144**
 **Monatsentgelt**
@@ -1992,20 +1996,21 @@ In die im § 145 Abs. 2 und 3 und im § 151 angeführte Gesamtverwendungsdauer s
 (2) Umfasst die dienstvertraglich vereinbarte Verwendung Aufgaben unterschiedlichen Inhalts oder unterschiedlicher Wertigkeit (Abs. 1), so richtet sich die dienst- und besoldungsrechtliche Behandlung nicht nach dem Überwiegen, sondern es ist jede Verwendung getrennt dienst- und besoldungsrechtlich zu behandeln.
 
 ## § 148
-<!-- {"label":"§ 148","id":"LBG40016507","since":"2015-01-01"} -->
+<!-- {"label":"§ 148","id":"LBG40018067","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
 
 **§ 148**
 **Beschäftigungsausmaß**
 (1) Die regelmäßige Wochendienstzeit beträgt 40 Stunden. § 33 Abs. 2 gilt mit der Maßgabe, dass an die Stelle des Kalenderjahres das Schuljahr tritt.
-(2) Von der wöchentlichen Dienstzeit entfallen 36 Stunden auf die Betreuung der Schülerinnen und Schüler. Die Betreuungszeit ist unter Berücksichtigung der dienstlichen Erfordernisse durch einen Dienstplan möglichst gleichmäßig bleibend aufzuteilen. Die restlichen 4 Stunden pro Woche dienen für jeweils erforderliche Vorbereitungsarbeiten, Koordinierungsgespräche und Elternberatung.
+(2) Von der wöchentlichen Dienstzeit entfallen 36 Stunden auf die Betreuung der Schülerinnen und Schüler. Die Betreuungszeit ist unter Berücksichtigung der dienstlichen Erfordernisse durch einen Dienstplan möglichst gleichmäßig bleibend aufzuteilen. Die restlichen 4 Stunden pro Woche dienen für jeweils erforderliche Vor- und Nachbereitungsarbeiten.
 (3) Bei teilzeitbeschäftigten Betreuungspersonen verringert sich die Gruppenarbeit und die übrige Zeit der Dienstverpflichtung entsprechend dem Ausmaß der Teilzeitbeschäftigung.
+(4) Zu den Vor- und Nachbereitungsarbeiten im Sinne des Abs. 1 zählen insbesondere die in § 151g Abs. 4 Z 1 bis 5 angeführten Aufgaben.
 
 ## § 149
-<!-- {"label":"§ 149","id":"LBG40017455","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 149","id":"LBG40018068","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
 
 **§ 149**
 **Erholungsurlaub**
-(1) Das Urlaubsausmaß der Betreuungspersonen beträgt in jedem Schuljahr (§ 150) einschließlich der gesetzlichen Beurlaubung (Abs. 2):
+(1) Das Urlaubsausmaß der Betreuungspersonen beträgt in jedem Schuljahr (§ 150) einschließlich der gesetzlichen Beurlaubung (Abs. 2) jedoch ausschließlich des 11. November, 24. Dezember und 31. Dezember:
 - 1. 38 Arbeitstage bei einem Dienstalter von weniger als 25 Jahren und
 - 2. 43 Arbeitstage bei einem Dienstalter von 25 Jahren.
 (1a) § 98 ist mit der Maßgabe anzuwenden, dass die Datumsangabe „31. Dezember“ durch die Datumsangabe „31. August“ ersetzt wird.
@@ -2018,45 +2023,122 @@ In die im § 145 Abs. 2 und 3 und im § 151 angeführte Gesamtverwendungsdauer s
 **Sabbatical**
 § 116 ist auf Betreuungspersonen mit der Maßgabe anzuwenden, dass die Rahmenzeit und die Freistellung grundsätzlich volle Schuljahre zu umfassen haben. Als Schuljahr gilt dabei jeweils der Zeitraum vom 1. September bis zum 31. August.
 
-## § 151
-<!-- {"label":"§ 151","id":"LBG40016510","since":"2015-01-01"} -->
+## § 150a
+<!-- {"label":"§ 150a","id":"LBG40018097","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
 
-**§ 151**
+**§ 150a**
 **Kündigung**
 Bei Betreuungspersonen mit einer Gesamtverwendungsdauer von weniger als fünf Jahren ist der Kündigungsgrund des § 127 Abs. 3 auch dann erfüllt, wenn die Betreuungsperson wegen Wegfalls von Stunden (§ 145 Abs. 2) nicht mehr innerhalb der Gemeinde an einer Kinderbetreuungseinrichtung (Schule, Kindergarten usw.) zumindest im Ausmaß einer Wochenstunde beschäftigt werden kann. Die im § 127 Abs. 3 enthaltene Kündigungsbeschränkung ist auch in diesem Fall anzuwenden.
 
+## § 150c
+<!-- {"label":"§ 150c","id":"LBG40018086","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
+
+**§ 150c**
+**Monatsentgelt**
+(1) Das Monatsentgelt der in § 150b genannten Betreuungspersonen beträgt:
+| in der Entlohnungsstufe | in der Entlohnungsgruppe |
+| l2b1 | l3 |
+| Euro |
+| 1 | 1.853,60 | 1.664,70 |
+| 2 | 1.887,00 | 1.691,40 |
+| 3 | 1.921,10 | 1.718,10 |
+| 4 | 1.957,10 | 1.745,00 |
+| 5 | 2.036,80 | 1.779,10 |
+| 6 | 2.132,30 | 1.832,30 |
+| 7 | 2.228,20 | 1.899,30 |
+| 8 | 2.323,30 | 1.969,90 |
+| 9 | 2.418,70 | 2.042,60 |
+| 10 | 2.514,10 | 2.116,50 |
+| 11 | 2.636,80 | 2.190,00 |
+| 12 | 2.768,80 | 2.263,60 |
+| 13 | 2.900,50 | 2.338,10 |
+| 14 | 3.031,90 | 2.426,20 |
+| 15 | 3.152,20 | 2.528,20 |
+| 16 | 3.272,60 | 2.630,00 |
+| 17 | 3.401,50 | 2.731,40 |
+| 18 | 3.523,80 | 2.833,00 |
+| 19 | 3.553,70 | 2.883,70 |
+(2) Abweichend von § 66 Abs. 2 beträgt der Vorrückungszeitraum zwei Jahre.
+
+## § 150e
+<!-- {"label":"§ 150e","id":"LBG40018087","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
+
+**§ 150e**
+**Dienstzeit**
+Mindestens die Hälfte der Vor- und Nachbereitungszeit (§ 148 Abs. 2 und 4) ist in der Schule abzuleisten. Die in der Schule abzuleistende Vor- und Nachbereitungszeit ist unter Berücksichtigung der dienstlichen Erfordernisse durch einen Dienstplan möglichst gleichmäßig bleibend aufzuteilen. § 151o Abs. 2 und 3 ist mit der Maßgabe sinngemäß anzuwenden, dass an die Stelle einer wöchentlichen Aufsichtspflicht von zwei Stunden eine solche von einer Stunde tritt.
+
+## § 151
+<!-- {"label":"§ 151","id":"LBG40018098","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
+
+**§ 151**
+**Monatsentgelt**
+Das Monatsentgelt der Gemeindebediensteten des Entlohnungsschemas gb, Entlohnungsgruppen gb1 und gb2, beträgt:
+| in der Entlohnungsstufe | in der Entlohnungsgruppe |
+| gb1 | gb2 |
+| Euro |
+| 1 | 2.334,40 | 2.094,80 |
+| 2 | 2.438,70 | 2.150,50 |
+| 3 | 2.543,10 | 2.206,30 |
+| 4 | 2.647,40 | 2.262,00 |
+| 5 | 2.751,90 | 2.317,80 |
+| 6 | 2.856,30 | 2.373,70 |
+| 7 | 2.960,60 | 2.429,40 |
+| 8 | 3.064,90 | 2.485,20 |
+| 9 | 3.169,30 | 2.540,90 |
+| 10 | 3.273,60 | 2.596,70 |
+| 11 | 3.378,00 | 2.652,50 |
+| 12 | 3.443,20 | 2.694,30 |
+
 ## § 151a
-<!-- {"label":"§ 151a","id":"LBG40017477","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 151a","id":"LBG40018069","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
 
 **VIIa. Hauptstück**
 **Sonderbestimmungen für Gemeindebedienstete in Kinderbetreuungseinrichtungen**
+**1. Abschnitt**
+**Gemeinsame Bestimmungen**
 **§ 151a**
 **Anwendungsbereich**
-(1) Die Bestimmungen dieses Hauptstückes gelten für Gemeindebedienstete, die in einer Kinderbetreuungseinrichtung als pädagogische Fachkräfte im Sinne des § 2 Abs. 1 Z 12 des Burgenländischen Kinderbildungs- und -betreuungsgesetzes 2009 - Bgld. KBBG 2009, LGBl. Nr. 7/2009, verwendet werden. Diese Personen werden im Folgenden als „pädagogische Fachkräfte“ bezeichnet.
+(1) Soweit § 157g nicht anderes bestimmt, ist dieses Hauptstück auf Gemeindebedienstete anzuwenden, die in einer Kinderbetreuungseinrichtung als pädagogische Fachkräfte im Sinne des § 2 Abs. 1 Z 12 des Burgenländischen Kinderbildungs- und -betreuungsgesetzes 2009 - Bgld. KBBG 2009, LGBl. Nr. 7/2009 - im Folgenden als „pädagogische Fachkräfte“ bezeichnet - oder als Helferinnen oder Helfer im Sinne des § 14 Bgld. KBBG 2009 verwendet werden.
 (2) Auf pädagogische Fachkräfte sind die Hauptstücke I. bis VI. und die Hauptstücke IX. und X. anzuwenden, soweit das VIIa. Hauptstück nicht anderes bestimmt. Nicht anzuwenden sind jedoch jene Bestimmungen, die sich ausdrücklich auf Gemeindebedienstete anderer Entlohnungsschemata beziehen.
 
 ## § 151b
-<!-- {"label":"§ 151b","id":"LBG40017484","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 151b","id":"LBG40018070","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
 
 **§ 151b**
 **Anstellungserfordernisse, Anerkennung von Ausbildungsnachweisen**
-Auf pädagogische Fachkräfte sind die Aufnahmevoraussetzungen des § 6 Abs. 1 und 3 sowie das Gesetz über die fachlichen Anstellungserfordernisse für Kindergärtner(innen) und Erzieher(innen), LGBl. Nr. 1/1998, anzuwenden.
+(1) Auf pädagogische Fachkräfte sind die Aufnahmevoraussetzungen des § 6 Abs. 1 und 3 sowie das Gesetz über die fachlichen Anstellungserfordernisse für Kindergärtner(innen) und Erzieher(innen), LGBl. Nr. 1/1998, anzuwenden.
+(2) Auf Helferinnen und Helfer sind die Aufnahmevoraussetzungen des § 14 Abs. 2 Bgld. KBBG 2009 anzuwenden.
 
 ## § 151c
-<!-- {"label":"§ 151c","id":"LBG40017485","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 151c","id":"LBG40018071","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
 
 **§ 151c**
 **Einstufung**
-(1) Die pädagogischen Fachkräfte, die die Anstellungserfordernisse des § 1 Abs. 1 des Gesetzes über die fachlichen Anstellungserfordernisse für Kindergärtner(innen) und Erzieher(innen) erfüllen, sind in die Entlohnungsgruppe l2b1 (§ 144) einzustufen. Die pädagogischen Fachkräfte, die diese Anstellungserfordernisse nicht erfüllen, sind bis zur Erfüllung dieser Erfordernisse in die Entlohnungsgruppe l3 (§ 144) einzustufen.
+(1) Die pädagogischen Fachkräfte, die die Anstellungserfordernisse des § 1 Abs. 1 des Gesetzes über die fachlichen Anstellungserfordernisse für Kindergärtner(innen) und Erzieher(innen) erfüllen, sind in die Entlohnungsgruppe l2b1 (§ 150c Abs. 1) oder in die Entlohnungsgruppe gb1 (§ 151) einzustufen. Die pädagogischen Fachkräfte, die diese Anstellungserfordernisse nicht erfüllen, sind bis zur Erfüllung dieser Erfordernisse in die Entlohnungsgruppe l3 (§ 150c Abs. 1) oder in die Entlohnungsgruppe gb2 (§ 151) einzustufen.
+(1a) Helferinnen und Helfer sind in das Entlohnungsschema gb, Entlohnungsgruppe gb3, einzustufen. Das Monatsentgelt in der Entlohnungsgruppe gb3 beträgt:
+| in der Entlohnungsstufe | in der Entlohnungsgruppe gb3 |
+| Euro |
+| 1 | 1.879,70 |
+| 2 | 1.912,10 |
+| 3 | 1.944,60 |
+| 4 | 1.977,00 |
+| 5 | 2.009,40 |
+| 6 | 2.041,80 |
+| 7 | 2.074,20 |
+| 8 | 2.106,50 |
+| 9 | 2.139,10 |
+| 10 | 2.171,40 |
+| 11 | 2.203,80 |
+| 12 | 2.228,20 |
 (2) Im Dienstvertrag ist die Anzahl der Stunden
 - 1. der gesicherten Verwendung und
 - 2. der nicht gesicherten Verwendung
 getrennt festzulegen.
-(3) § 145 Abs. 2 ist mit der Maßgabe anzuwenden, dass nur die Stunden der nicht gesicherten Verwendung ohne Zustimmung der pädagogischen Fachkraft in Wegfall gebracht werden können.
+(3) § 145 Abs. 2 ist mit der Maßgabe anzuwenden, dass nur die Stunden der nicht gesicherten Verwendung ohne Zustimmung der pädagogischen Fachkraft oder der Helferin oder des Helfers in Wegfall gebracht werden können.
 (4) Als nicht gesicherte Verwendung gilt
 - 1. eine Verwendung zur Vertretung einer konkret bestellten Person (konkret bestellter Personen) oder
 - 2. eine sonstige Verwendung, die als solche aus wichtigen organisatorischen Gründen nur für einen von vornherein begrenzten Zeitraum vorgesehen ist.
-(5) Auf pädagogische Fachkräfte, die ausschließlich in nicht gesicherter Verwendung stehen, sind § 145 Abs. 3 und § 146 anzuwenden. In diesen Fällen ist im Dienstvertrag anzugeben, für welche der in Abs. 4 angeführten Verwendungen das Dienstverhältnis eingegangen wird.
+(5) Auf pädagogische Fachkräfte, Helferinnen und Helfer, die ausschließlich in nicht gesicherter Verwendung stehen, sind § 145 Abs. 3 und § 146 anzuwenden. In diesen Fällen ist im Dienstvertrag anzugeben, für welche der in Abs. 4 angeführten Verwendungen das Dienstverhältnis eingegangen wird.
 
 ## § 151d
 <!-- {"label":"§ 151d","id":"LBG40017486","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
@@ -2069,7 +2151,7 @@ getrennt festzulegen.
 (2) Der Dienstvertrag hat den Namen der vertretenen Person (die Namen der vertretenen Personen) zu enthalten.
 
 ## § 151e
-<!-- {"label":"§ 151e","id":"LBG40018072","since":"2016-01-01","amended_by":"LGBl. Nr. 52/2016"} -->
+<!-- {"label":"§ 151e","id":"LBG40019183","since":"2016-09-01","amended_by":"LGBl. Nr. 32/2017"} -->
 
 **§ 151e**
 **Dienstzulagen**
@@ -2092,28 +2174,35 @@ getrennt festzulegen.
 Die dienstvertraglich vereinbarte Verwendung als pädagogische Fachkraft umfasst auch die Verwendung als Betreuungsperson (VII. Hauptstück), wenn die oder der Gemeindebedienstete die Erfordernisse für die Verwendung als Betreuungsperson erfüllt. § 147 Abs. 2 ist anzuwenden.
 
 ## § 151g
-<!-- {"label":"§ 151g","id":"LBG40017487","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 151g","id":"LBG40018073","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
 
 **§ 151g**
 **Dienstzeit**
-(1) Von der regelmäßigen Wochendienstzeit von 40 Stunden (§ 33 Abs. 2) entfallen 32 Stunden - bei Sonderkindergärtnerinnen und -kindergärtnern sowie Erzieherinnen und Erziehern an Sonderhorten 28 Stunden - auf die Führung oder Betreuung einer Kindergruppe. Die restlichen 8 Stunden - bei Sonderkindergärtnerinnen und -kindergärtnern sowie Erzieherinnen und Erziehern an Sonderhorten 12 Stunden - pro Woche dienen für jeweils erforderliche Vorbereitungsarbeiten, Koordinierungsgespräche und Elternberatung. Bei Leiterinnen und Leitern von Kinderbetreuungseinrichtungen (§ 18 Abs. 2 Bgld. KBBG 2009) verringert sich die wöchentliche Arbeitszeit für die Führung oder Betreuung einer Kindergruppe um eine weitere Stunde pro Woche für jede Gruppe der Kinderbetreuungseinrichtung.
+(1) Von der regelmäßigen Wochendienstzeit von 40 Stunden (§ 33 Abs. 2) entfallen bei pädagogischen Fachkräften 32 Stunden - bei Sonderkindergärtnerinnen und -kindergärtnern sowie Erzieherinnen und Erziehern an Sonderhorten 28 Stunden - auf die Führung oder Betreuung einer Kindergruppe. Die restlichen 8 Stunden - bei Sonderkindergärtnerinnen und -kindergärtnern sowie Erzieherinnen und Erziehern an Sonderhorten 12 Stunden - pro Woche dienen für jeweils erforderliche Vor- und Nachbereitungsarbeiten. Bei Leiterinnen und Leitern von Kinderbetreuungseinrichtungen (§ 18 Abs. 2 Bgld. KBBG 2009) verringert sich die wöchentliche Arbeitszeit für die Führung oder Betreuung einer Kindergruppe um eine weitere Stunde pro Woche für jede Gruppe der Kinderbetreuungseinrichtung.
 (2) Bei teilbeschäftigten pädagogischen Fachkräften verringert sich die Gruppenarbeit und die übrige Zeit der Dienstverpflichtung entsprechend dem Ausmaß der Teilbeschäftigung.
 (3) § 148 Abs. 1 zweiter Satz und Abs. 2 zweiter Satz ist mit der Maßgabe anzuwenden, dass an die Stelle des Schuljahres das Kindergartenjahr (§ 16 Abs. 1 Bgld. KBBG 2009) tritt.
+(4) Zu den Vor- und Nachbereitungsarbeiten im Sinne des Abs. 1 zählen insbesondere
+- 1. die Vorbereitung und Dokumentation der pädagogischen Arbeit,
+- 2. die Zusammenarbeit mit den Eltern,
+- 3. Besprechungen zur Koordinierung gemeinsamer Fragen der Bildungs- und Erziehungsarbeit,
+- 4. die fachspezifische Fortbildung an Arbeitstagen, soweit die im Dienstplan vorgeschriebene Gruppenarbeitszeit überschritten wird,
+- 5. administrative Aufgaben und
+- 6. bei heilpädagogischen Kindergartengruppen und Hortgruppen überdies die Vorbereitung von spezifischen Fördermaßnahmen.
 
 ## § 151h
-<!-- {"label":"§ 151h","id":"LBG40017481","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 151h","id":"LBG40018074","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
 
 **§ 151h**
 **Erholungsurlaub**
-(1) § 149 Abs. 1 ist mit der Maßgabe anzuwenden, dass an die Stelle des Schuljahres das Kindergartenjahr (§ 16 Abs. 1 Bgld. KBBG 2009) tritt.
-(2) Die pädagogischen Fachkräfte gelten während der Kindergartenferien (§ 16 Abs. 3 Bgld. KBBG 2009) insoweit als beurlaubt, als das in § 149 Abs. 1 angeführte Urlaubsausmaß nicht überschritten wird.
+(1) § 149 Abs. 1 ist auf pädagogische Fachkräfte mit der Maßgabe anzuwenden, dass an die Stelle des Schuljahres das Kindergartenjahr tritt. Als Kindergartenjahr gilt dabei jeweils der Zeitraum vom 1. September bis zum 31. August.
+(2) Die pädagogischen Fachkräfte gelten an Arbeitstagen (Montag bis Freitag), an denen die Kinderbetreuungseinrichtung geschlossen ist, insoweit als beurlaubt, als das in § 149 Abs. 1 angeführte Urlaubsausmaß nicht überschritten wird.
 
 ## § 151i
-<!-- {"label":"§ 151i","id":"LBG40017480","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 151i","id":"LBG40018075","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
 
 **§ 151i**
 **Aus- und Fortbildung, Ausbildungsphase**
-(1) Die §§ 15, 16 und 60 sind auf pädagogische Fachkräfte nicht anzuwenden.
+(1) Die §§ 15, 16 und 60 sind auf pädagogische Fachkräfte sowie auf Helferinnen und Helfer nicht anzuwenden.
 (2) Pädagogische Fachkräfte sind nach Maßgabe der angebotenen Fortbildungsveranstaltungen (§ 32 Bgld. KBBG 2009) im Ausmaß von drei Tagen pro Jahr zur Fortbildung verpflichtet.
 
 ## § 151j
@@ -2124,11 +2213,36 @@ Die dienstvertraglich vereinbarte Verwendung als pädagogische Fachkraft umfasst
 § 116 ist auf pädagogische Fachkräfte mit der Maßgabe anzuwenden, dass die Rahmenzeit und die Freistellung grundsätzlich volle Kindergartenjahre zu umfassen haben. Als Kindergartenjahr gilt dabei jeweils der Zeitraum vom 1. September bis zum 31. August.
 
 ## § 151k
-<!-- {"label":"§ 151k","id":"LBG40017478","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 151k","id":"LBG40018076","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
 
 **§ 151k**
 **Kündigung**
-Bei pädagogischen Fachkräften mit einer Gesamtverwendungsdauer von weniger als fünf Jahren ist der Kündigungsgrund des § 127 Abs. 3 auch dann erfüllt, wenn die pädagogische Fachkraft wegen Wegfalls von Stunden (§ 151c Abs. 3) nicht mehr innerhalb der Gemeinde an einer Kinderbetreuungseinrichtung (§ 18 Abs. 2 Bgld. KBBG 2009) oder als Betreuungsperson an einer Schule (§ 151f) zumindest im Ausmaß ihrer gesicherten Stunden beschäftigt werden kann. Die im § 127 Abs. 3 enthaltene Kündigungsbeschränkung ist auch in diesem Fall anzuwenden.
+(1) Bei pädagogischen Fachkräften mit einer Gesamtverwendungsdauer von weniger als fünf Jahren ist der Kündigungsgrund des § 127 Abs. 3 auch dann erfüllt, wenn die pädagogische Fachkraft wegen Wegfalls von Stunden (§ 151c Abs. 3) nicht mehr innerhalb der Gemeinde an einer Kinderbetreuungseinrichtung (§ 18 Abs. 2 Bgld. KBBG 2009) oder als Betreuungsperson an einer Schule (§ 151f) zumindest im Ausmaß ihrer gesicherten Stunden beschäftigt werden kann. Die im § 127 Abs. 3 enthaltene Kündigungsbeschränkung ist auch in diesem Fall anzuwenden.
+(2) Abs. 1 ist auf Helferinnen und Helfer sinngemäß anzuwenden.
+
+## § 151m
+<!-- {"label":"§ 151m","id":"LBG40018089","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
+
+**§ 151m**
+**Monatsentgelt**
+Das Monatsentgelt der in § 151l genannten pädagogischen Fachkräfte richtet sich nach § 150c Abs. 1 in Verbindung mit § 151c Abs. 1. § 150c Abs. 2 ist anzuwenden.
+
+## § 151o
+<!-- {"label":"§ 151o","id":"LBG40018091","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
+
+**§ 151o**
+**Dienstzeit**
+(1) Mindestens die Hälfte der Vor- und Nachbereitungszeit (§ 151g Abs. 1 und 4) ist in der Kinderbetreuungseinrichtung abzuleisten. Die in der Kinderbetreuungseinrichtung abzuleistende Vor- und Nachbereitungszeit ist unter Berücksichtigung der dienstlichen Erfordernisse durch einen Dienstplan möglichst gleichmäßig bleibend aufzuteilen.
+(2) Zu den Vor- und Nachbereitungsarbeiten zählt auch die Beaufsichtigung der Kinder vor Beginn und nach Ende der Gruppenarbeitszeit (Randzeit).
+Die pädagogischen Fachkräfte sind - wenn dies angeordnet wird - verpflichtet, von der in der Kinderbetreuungseinrichtung abzuleistenden wöchentlichen Vor- und Nachbereitungszeit höchstens zwei Stunden wöchentlich die Kinder in den Randzeiten (Abs. 1) zu beaufsichtigen.
+(3) Bei teilzeitbeschäftigten pädagogischen Fachkräften verringern sich die Pflichtzeiten nach den Abs. 1 und 2 entsprechend dem Ausmaß der Teilbeschäftigung.
+
+## § 151p
+<!-- {"label":"§ 151p","id":"LBG40018092","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
+
+**§ 151p**
+**Monatsentgelt**
+Das Monatsentgelt der in § 151n genannten pädagogischen Fachkräfte richtet sich nach § 151 in Verbindung mit § 151c Abs. 1.
 
 ## § 152
 <!-- {"label":"§ 152","id":"LBG40016511","since":"2015-01-01"} -->
@@ -2279,8 +2393,24 @@ Auf die am 31. Oktober 2015 in einem Dienstverhältnis zur Gemeinde stehenden Ge
 (3) § 143 Abs. 4 und § 144a Abs. 3, jeweils in der Fassung des Gesetzes LGBl. Nr. 48/2015, sind auf Freizeitpädagoginnen und Freizeitpädagogen (VII. Hauptstück), deren Dienstverhältnis zur Gemeinde bereits vor dem 1. Jänner 2016 begonnen hat, nicht anzuwenden.
 (4) Auf pädagogische Fachkräfte ist das VIIa. Hauptstück mit jenen Abweichungen anzuwenden, die für sie dienstvertraglich am 31. Dezember 2015 gegolten haben.
 
+## § 157h
+<!-- {"label":"§ 157h","id":"LBG40018094","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
+
+**§ 157h**
+**Übergangsbestimmungen zur Novelle LGBl. Nr. 52/2016 - Helferinnen und Helfer**
+(1) Soweit Abs. 3 nicht anderes bestimmt, ist das VIIa. Hauptstück mit Ausnahme des § 151c Abs. 2 bis 5 und des § 151k auch auf Helferinnen und Helfer anzuwenden, die bereits am 31. August 2016 als Helferin oder Helfer in einem Dienstverhältnis zur Gemeinde gestanden sind.
+(2) Die Einstufung und die nächste Vorrückung der in Abs. 1 angeführten Helferinnen und Helfer richtet sich nach ihrem Besoldungsdienstalter. Soweit in diesem Gesetz auf die Entlohnungsgruppe gv4 Bezug genommen wird, ist auch die Entlohnungsgruppe gb3 umfasst.
+(3) Abweichend von Abs. 1 und von § 32 Abs. 1 des Gemeindebedienstetengesetzes 1971 ist das VIIa. Hauptstück nicht auf jene Helferinnen und Helfer anzuwenden, für die gemäß § 10 GemBÜG 2014 weiterhin das Gemeindebedienstetengesetz 1971 gilt.
+
+## § 157i
+<!-- {"label":"§ 157i","id":"LBG40018095","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
+
+**§ 157i**
+**Anpassung der Wahrungszulagen für das Jahr 2016**
+Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach § 157a Abs. 6 oder Abs. 8 erhöhen sich bei übergeleiteten Gemeindebediensteten.
+
 ## § 158
-<!-- {"label":"§ 158","id":"LBG40017473","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 158","id":"LBG40018080","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
 
 **X. HAUPTSTÜCK**
 **Schlussbestimmungen**
@@ -2288,37 +2418,37 @@ Auf die am 31. Oktober 2015 in einem Dienstverhältnis zur Gemeinde stehenden Ge
 **Verweise**
 (1) Soweit in diesem Gesetz auf andere Landesgesetze verwiesen wird und nicht ausdrücklich etwas anderes bestimmt wird, sind diese Landesgesetze in der jeweils geltenden Fassung anzuwenden.
 (2) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in der nachstehend angeführten Fassung anzuwenden:
-- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015,
+- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015,
 - 2. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013,
-- 3. Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2014 und der Kundmachung BGBl. I Nr. 28/2015,
+- 3. Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015,
 - 4. Arbeitsplatz-Sicherungsgesetz 1991, BGBl. Nr. 683/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013,
-- 5. Arbeitsvertragsrechts-Anpassungsgesetz, BGBl. Nr. 459/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2014,
-- 6. Behinderteneinstellungsgesetz, BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015,
-- 7. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015,
+- 5. Arbeitsvertragsrechts-Anpassungsgesetz - AVRAG, BGBl. Nr. 459/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2015,
+- 6. Behinderteneinstellungsgesetz (BEinstG), BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015,
+- 7. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2015,
 - 8. Gesetz über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung - BAK-G, BGBl. I Nr. 72/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2015,
 - 9. Bundespflegegeldgesetz, BGBl. Nr. 110/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2015,
-- 10. Einkommensteuergesetz 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015,
-- 11. Eingetragene Partnerschaft-Gesetz - EPG, BGBl. I Nr. 135/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2015,
-- 12. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2015,
-- 13. Gehaltsgesetz 1956 - GehG, BGBl. Nr. 54/1956, in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015,
-- 14. Heeresversorgungsgesetz, BGBl. Nr. 27/1964, in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015,
+- 10. Eingetragene Partnerschaft-Gesetz - EPG, BGBl. I Nr. 135/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 179/2013 und der Kundmachung BGBl. I Nr. 25/2015,
+- 11. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015,
+- 12. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2015,
+- 13. Gehaltsgesetz 1956 - GehG, BGBl. Nr. 54/1956, in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015,
+- 14. Heeresversorgungsgesetz, BGBl. Nr. 27/1964, in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015,
 - 15. Hochschulgesetz 2005, BGBl. I Nr. 30/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2015,
-- 16. Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015,
-- 17. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015,
-- 18. Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015,
+- 16. Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015 und der Kundmachung BGBl. II Nr. 424/2015,
+- 17. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015 und der Kundmachung BGBl. II Nr. 424/2015,
+- 18. Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015,
 - 19. Opferfürsorgegesetz, BGBl. Nr. 183/1947, in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015,
-- 20. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2015,
+- 20. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2015,
 - 21. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2015,
-- 22. Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2015,
-- 23. Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, in der Fassung der Kundmachung BGBl. I Nr. 112/2015,
+- 22. Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 154/2015,
+- 23. Strafprozeßordnung 1975 - StPO, BGBl. Nr. 631/1975, in der Fassung der Kundmachung BGBl. I Nr. 112/2015,
 - 24. Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2014,
-- 25. Universitätsgesetz 2002, BGBl. I Nr. 120/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2015,
+- 25. Universitätsgesetz 2002, BGBl. I Nr. 120/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2015,
 - 26. Unvereinbarkeits- und Transparenz-Gesetz (Unv-Transparenz-G), BGBl. Nr. 330/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2013,
-- 27. Vertragsbedienstetengesetz 1948 - VBG, BGBl. Nr. 86/1948, in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015,
+- 27. Vertragsbedienstetengesetz 1948 - VBG, BGBl. Nr. 86/1948, in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015,
 - 28. Volksgruppengesetz, BGBl. Nr. 396/1976, in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2013,
 - 29. Wehrgesetz 2001, BGBl. I Nr. 146/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015,
-- 30. Zivildienstgesetz 1986, BGBl. Nr. 679/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2013,
-- 31. Zustellgesetz, BGBl. Nr. 200/1982, in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2013.
+- 30. Zivildienstgesetz 1986, BGBl. Nr. 679/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 146/2015,
+- 31. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2013.
 
 ## § 159
 <!-- {"label":"§ 159","id":"LBG40017474","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
@@ -2328,7 +2458,7 @@ Auf die am 31. Oktober 2015 in einem Dienstverhältnis zur Gemeinde stehenden Ge
 Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 Bezug genommen oder verwiesen oder dieses Gesetz für anwendbar erklärt wird, treten an die Stelle der oder zusätzlich zu den bezogenen oder verwiesenen Bestimmungen die Bestimmungen dieses Gesetzes.
 
 ## § 160
-<!-- {"label":"§ 160","id":"LBG40017459","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 160","id":"LBG40018081","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
 
 **§ 160**
 **Umsetzungshinweise**
@@ -2342,7 +2472,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 7. Richtlinie 2003/88/EG über bestimmte Aspekte der Arbeitszeitgestaltung, ABI. Nr. L 299 vom 18.11.2003 S. 9,
 - 8. Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 016 vom 23.01.2004 S. 44,
 - 9. Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedsstaaten frei zu bewegen und aufzuhalten, ABI. Nr. L 158 vom 30.04.2004 S. 77,
-- 10. Richtlinie 2005/36/EG die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, in der Fassung der Richtlinie 2013/25/EU, ABl. Nr. L 158 vom 10.06.2013 S. 368,
+- 10. Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, in der Fassung der Änderung durch die Verordnung (EU) Nr. 213/2001, ABl. Nr. L 59 vom 04.03.2001 S. 4, und der Berichtigung ABl. Nr. L 33 vom 03.02.2009 S. 49, sowie in der Fassung der Änderung der Richtlinie 2013/55/EU und der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystem („IMI-Verordnung“), ABl. Nr. L 354 vom 28.12.2013 S. 132.
 - 11. Richtlinie 2006/54/EG zur Verwirklichung des Grundsatzes der Chancengleichheit und Gleichbehandlung von Männern und Frauen in Arbeits-und Beschäftigungsfragen, ABl. Nr. L 204 vom 26.07.2006 S. 23,
 - 12. Richtlinie 2009/50/EG über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung, ABl. Nr. L 155 vom 18.06.2009 S. 17,
 - 13. Richtlinie 2010/18/EG zur Durchführung der von BUSINESSEUROPE, UEAPME, CEEP und EGB geschlossenen überarbeiteten Rahmenvereinbarung über den Elternurlaub und zur Aufhebung der Richtlinie 96/34/EG, ABl. Nr. L 068 vom 18.03.2010 S. 13,
