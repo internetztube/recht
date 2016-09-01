@@ -196,6 +196,18 @@ Wird das in Z 1 oder 2 angeführte Hörvermögen nicht erreicht, so ist eine fac
 (5) Personen, die einen Anfall bei Änderung oder Beendigung einer antiepileptischen Therapie erlitten haben, kann eine Lenkberechtigung der Gruppe 1 bei Wiederaufnahme der zuvor wirksamen Behandlung nach einer erneuten anfallsfreien Zeit von drei Monaten erteilt oder belassen werden. Eine Lenkberechtigung für die Gruppe 2 darf in solchen Fällen nicht erteilt oder belassen werden (Abs. 1 letzter Satz).
 (6) Personen, bei denen zwar noch keine Anfälle aufgetreten sind, die aber unter Gesundheitsstörungen (etwa arteriovenöse Fehlbildungen oder intrazerebrale Blutungen) leiden, die mit einem erhöhten Anfallsrisiko einhergehen, kann eine Lenkberechtigung der Gruppe 2 nur aufgrund einer befürwortenden fachärztlichen Stellungnahme erteilt oder belassen werden.
 
+## § 12b
+<!-- {"label":"§ 12b","id":"NOR40186041","since":"2016-09-01","amended_by":"BGBl. II Nr. 206/2016"} -->
+
+**Obstruktives Schlafapnoe-Syndrom**
+§ 12b. (1) Personen, bei denen der Verdacht auf ein mittelschweres oder schweres obstruktives Schlafapnoe-Syndrom gemäß Abs. 4 besteht, darf eine Lenkberechtigung nur nach Einholung einer fachärztlichen Stellungnahme erteilt oder belassen werden. Besitzer von Lenkberechtigungen sind auf die besonderen Risiken beim Lenken von Kraftfahrzeugen hinzuweisen.
+(2) Personen, die ein mittelschweres oder schweres Schlafapnoe-Syndrom aufweisen, kann eine Lenkberechtigung erteilt oder belassen werden, wenn
+- 1. sie ihren Zustand angemessen unter Kontrolle haben,
+- 2. eine geeignete regelmäßige Behandlung (gute Adhärenz) einhalten und
+- 3. sich deren übermäßige Tagesmüdigkeit, sofern eine solche vorhanden war, verbessert hat.
+(3) Personen, die ein mittelschweres oder schweres Schlafapnoe-Syndrom aufweisen, ist die Lenkberechtigung unter der Auflage von ärztlichen Kontrolluntersuchungen im Abstand von drei Jahren für eine Lenkberechtigung der Gruppe 1 und einem Jahr für eine Lenkberechtigung der Gruppe 2 zu erteilen oder zu belassen. Dabei sind die in Abs. 2 genannten Kriterien sowie die Notwendigkeit der Fortsetzung der medizinischen Behandlung und eine weiterhin hohe Vigilanz zu beurteilen.
+(4) Ein mittelschweres obstruktives Schlafapnoe-Syndrom liegt vor, wenn eine Anzahl von Apnoen und Hypnoen zwischen 15 und 29 pro Stunde vorliegen, ein schweres obstruktives Schlafapnoe-Syndrom, wenn mindestens 30 Apnoen und Hypnoen pro Stunde vorliegen, jeweils im Zusammenhang mit übermäßiger Tagesmüdigkeit.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40037067","since":"2002-11-20","amended_by":"BGBl. II Nr. 427/2002"} -->
 
@@ -233,7 +245,7 @@ besteht, darf eine Lenkberechtigung nur dann erteilt oder belassen werden, wenn 
 (2) Personen, die an einer in den vorangehenden Bestimmungen nicht genannten Krankheit leiden, diese jedoch eine funktionelle Untauglichkeit bedeuten oder zur Folge haben kann, so daß dadurch beim Lenken eines Kraftfahrzeugs die Sicherheit im Straßenverkehr gefährdet wird, darf eine Lenkberechtigung weder erteilt noch belassen werden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40174990","since":"2015-10-01","amended_by":"BGBl. II Nr. 285/2015"} -->
+<!-- {"label":"§ 17","id":"NOR40186034","since":"2016-09-01","amended_by":"BGBl. II Nr. 206/2016"} -->
 
 **Verkehrspsychologische Stellungnahme**
 § 17. (1) Die Stellungnahme einer verkehrspsychologischen Untersuchungsstelle gemäß § 8 Abs. 2 FSG ist im Hinblick auf ein verkehrspsychologisch auffälliges Verhalten insbesondere dann zu verlangen, wenn der Bewerber um eine Lenkberechtigung oder der Besitzer einer Lenkberechtigung Verkehrsunfälle verursacht oder Verkehrsverstöße begangen hat, die den Verdacht
@@ -242,12 +254,12 @@ besteht, darf eine Lenkberechtigung nur dann erteilt oder belassen werden, wenn 
 (2) Die Vorlage einer verkehrspsychologischen Stellungnahme ist im Hinblick auf das Lebensalter jedenfalls zu verlangen, wenn auf Grund der ärztlichen Untersuchung geistige Reifungsmängel oder ein Leistungsabbau im Vergleich zur Altersnorm zu vermuten sind; hierbei ist auch die Gruppe der Lenkberechtigung zu berücksichtigen.
 (3) Eine verkehrspsychologische Stellungnahme ist jedenfalls von folgenden Personen zu erbringen:
 - 1. Bewerbern um eine Lenkberechtigung für die Klasse D,
-- 2. Bewerbern um eine vorgezogene Lenkberechtigung für die Klasse B, es sei denn, der oder die Erziehungsberechtigten bestätigen das Vorhandensein der nötigen geistigen Reife und sozialen Verantwortung des Bewerbers,
+(Anm.: Z 2 aufgehoben durch BGBl. II Nr. 206/2016)
 (Anm.: Z 3 aufgehoben durch BGBl. II Nr. 64/2006)
 - 4. Bewerbern um eine Lenkberechtigung, die viermal den praktischen Teil der Fahrprüfung nicht bestanden haben und bei denen auf Grund einer ergänzenden amtsärztlichen Untersuchung Zweifel an deren kraftfahrspezifischer Leistungsfähigkeit, insbesondere an der Intelligenz und am Erinnerungsvermögen bestehen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40075590","since":"2006-10-01","amended_by":"BGBl. II Nr. 64/2006"} -->
+<!-- {"label":"§ 18","id":"NOR40186035","since":"2016-09-01","amended_by":"BGBl. II Nr. 206/2016"} -->
 
 **Verkehrspsychologische Untersuchung**
 § 18. (1) Die Überprüfung der einzelnen Merkmale ist nach dem jeweiligen Stand der verkehrspsychologischen Wissenschaft mit entsprechenden Verfahren vorzunehmen. Die Relevanz dieser Verfahren für das Verkehrsverhalten muß durch Validierungsstudien wissenschaftlich nachgewiesen werden.
@@ -260,11 +272,12 @@ besteht, darf eine Lenkberechtigung nur dann erteilt oder belassen werden, wenn 
 (3) Für die Erfassung der Bereitschaft zur Verkehrsanpassung ist insbesondere das soziale Verantwortungsbewußtsein, die Selbstkontrolle, die psychische Stabilität und die Risikobereitschaft des zu Untersuchenden zu untersuchen sowie zu prüfen, ob eine Tendenz zu aggressiver Interaktion im Straßenverkehr besteht und ob sein Bezug zum Autofahren kritisch von der Norm abweicht. Zur Überprüfung der Bereitschaft zur Verkehrsanpassung ist neben einem verkehrsbezogenen Persönlichkeitstest auch ein ausführliches Explorationsgespräch durchzuführen. Dieses darf nur von einem gemäß § 20 für Verkehrspsychologie qualifizierten Psychologen geführt werden oder, unter seiner Verantwortung und in seinem Beisein, von einem in Ausbildung zum Verkehrspsychologen befindlichen Psychologen.
 (4) Bewerber um eine Lenkberechtigung, die gemäß § 17 Abs. 3 Z 1 und 2 eine verkehrspsychologische Stellungnahme zu erbringen haben, sind einem verkehrspsychologischen Screening zu unterziehen, bei dem jedenfalls Beobachtungs- und Konzentrationsfähigkeit, Belastbarkeit und Koordination sowie in einem verkürzten Explorationsgespräch unter anderem die Motivation für den Erwerb der Lenkberechtigung zu untersuchen sind. Ergibt das Screening einen Verdacht auf Mängel in der kraftfahrspezifischen Leistungsfähigkeit oder auf mangelnde Bereitschaft zur Verkehrsanpassung, ist die volle verkehrspsychologische Untersuchung durchzuführen.
 (Anm.: Abs. 4a aufgehoben durch BGBl. II Nr. 64/2006)
-(5) Jede durchgeführte verkehrspsychologische Untersuchung ist unverzüglich, unter gleichzeitiger Übermittlung der verkehrspsychologischen Stellungnahme, der das jeweilige Verfahren führenden Behörde, zu melden. Eine weitere verkehrspsychologische Untersuchung derselben Person innerhalb eines Zeitraumes von zwölf Monaten nach der erstmaligen Untersuchung darf nur auf ausdrückliche Anordnung der Behörde erfolgen.
+(5) Jede durchgeführte verkehrspsychologische Untersuchung ist unverzüglich der das Verfahren führenden Behörde zu melden, die Übermittlung der verkehrspsychologischen Stellungnahme hat jedoch erst nach vollständiger Bezahlung des in § 23 Abs. 3 genannten Untersuchungsentgeltes zu erfolgen. Eine weitere verkehrspsychologische Untersuchung derselben Person innerhalb eines Zeitraumes von zwölf Monaten nach der erstmaligen Untersuchung darf nur auf ausdrückliche Anordnung der Behörde erfolgen.
+(5a) Ist eine verkehrspsychologische Stellungnahme nicht schlüssig oder ist sie aus anderen Gründen mangelhaft, so ist sie an die jeweilige Untersuchungsstelle mit dem Auftrag zur Verbesserung zurückzustellen. Diesem Auftrag ist nachzukommen, ohne dass weitere Beträge gemäß § 23 Abs. 3 in Rechnung gestellt werden.
 (6) Die für die verkehrspsychologische Untersuchung angewandten Testverfahren müssen dem Stand der Wissenschaft entsprechend als geeignet anerkannt und vom Bundesminister für Wissenschaft und Verkehr genehmigt werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12158021","since":"1997-11-01"} -->
+<!-- {"label":"§ 19","id":"NOR40186036","since":"2016-09-01","amended_by":"BGBl. II Nr. 206/2016"} -->
 
 **Verkehrspsychologische Untersuchungsstellen**
 § 19. (1) Eine verkehrspsychologische Stellungnahme darf nur von einer vom Bundesminister für Wissenschaft und Verkehr ermächtigten verkehrspsychologischen Untersuchungsstelle abgegeben werden.
@@ -278,42 +291,36 @@ besteht, darf eine Lenkberechtigung nur dann erteilt oder belassen werden, wenn 
 - 3. Kriterien für die Entscheidung,
 - 4. Organisation der Aus- und Weiterbildung,
 - 5. Gewährleistung des Erfahrungsaustausches und der Abstimmung der Verkehrspsychologen untereinander (Intervision) und bundesweit mit anderen verkehrspsychologischen Untersuchungsstellen im Ausmaß von mindestens acht Stunden.
-(5) Die verkehrspsychologischen Stellungnahmen sind von dem hierfür verantwortlichen Psychologen abzugeben; bei nachgewiesenen Mißständen in der Abgabe der Stellungnahmen durch einen Psychologen hat sich die verkehrspsychologische Untersuchungsstelle innerhalb von drei Monaten von diesem Psychologen zu trennen oder ist die Expertenkommission gemäß § 21 Abs. 5 einzuberufen.
+(5) Die verkehrspsychologischen Stellungnahmen sind von dem hierfür verantwortlichen Psychologen abzugeben.
 (6) Wird durch das Ausscheiden von Verkehrspsychologen die Anzahl der in einer verkehrspsychologischen Untersuchungsstelle tätigen Verkehrspsychologen auf weniger als sechs herabgesetzt, so hat die verkehrspsychologische Untersuchungsstelle binnen zwölf Monaten die erforderliche Anzahl von Verkehrspsychologen wieder aufzuweisen. Beträgt die Anzahl der tätigen Verkehrspsychologen weniger als drei, ist die Ermächtigung jedenfalls zu entziehen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12158022","since":"1997-11-01"} -->
+<!-- {"label":"§ 20","id":"NOR40186037","since":"2016-09-01","amended_by":"BGBl. II Nr. 206/2016"} -->
 
 **Ausbildung zum Verkehrspsychologen**
 § 20. (1) Als Verkehrspsychologen tätig werden dürfen Personen, die
-- 1. gemäß § 1 Psychologengesetz, BGBl. Nr. 360/1990, zur Führung der Berufsbezeichnung „Psychologin“ oder „Psychologe“ berechtigt sind und
-- 2. besondere Kenntnisse und Erfahrungen in Verkehrspsychologie und dem Bereich der Unfallforschung durch eine mindestens 1600 Stunden umfassende Tätigkeit im Rahmen der Ausbildung in einer verkehrspsychologischen Untersuchungsstelle, insbesondere in einer solchen, die gleichzeitig als Einrichtung gemäß § 6 Abs. 1 Psychologengesetz vom Bundesminister für Arbeit, Gesundheit und Soziales in der Liste gemäß § 8 Abs. 4 leg. cit. geführt wird, nachweisen.
+- 1. gemäß § 4 Psychologengesetz 2013, BGBl. Nr. 182/2013, zur Führung der Berufsbezeichnung „Psychologin“ oder „Psychologe“ berechtigt sind und
+- 2. besondere Kenntnisse und Erfahrungen in Verkehrspsychologie und dem Bereich der Unfallforschung durch eine mindestens 1600 Stunden umfassende Tätigkeit im Rahmen der Ausbildung in einer verkehrspsychologischen Untersuchungsstelle nachweisen.
 (2) Die Ausbildung zum Verkehrspsychologen hat mindestens 160 Stunden Theorie der Verkehrspsychologie (wie insbesondere Gefahrenlehre, Verkehrserziehung, Verkehrsrecht, Verkehrskonflikttechnik und Interaktion im Straßenverkehr, Diagnostik) zu enthalten sowie die Durchführung von mindestens 100 Explorationsgesprächen im Beisein eines Verkehrspsychologen. Für den Abschluß der Ausbildung ist die Erstellung von insgesamt 150 verkehrspsychologischen Stellungnahmen unter der Verantwortung des ausbildenden Verkehrspsychologen gemäß Abs. 3 erforderlich. Dieser Ausbildung gleichgesetzt ist eine mindestens dreijährige Forschungstätigkeit im Fachgebiet der Verkehrspsychologie im universitären Bereich sowie die Erstellung von mindestens 150 verkehrspsychologischen Stellungnahmen im Rahmen dieser Tätigkeit.
 (3) Zur praktischen Ausbildung von Verkehrspsychologen befugt sind Verkehrspsychologen, die im Rahmen einer verkehrspsychologischen Untersuchungsstelle seit mindestens vier Jahren selbständig verkehrspsychologische Stellungnahmen abgegeben haben. Die Namen der befugten Ausbildner sind dem Bundesministerium für Wissenschaft und Verkehr bekanntzugeben.
 (4) Verkehrspsychologen sind verpflichtet, jährlich
 - 1. mindestens 8 Stunden Weiterbildung auf dem Gebiet der Verkehrspsychologie nachzuweisen,
 - 2. im Rahmen von Intervision zumindest einen Fall pro Jahr detailliert zu besprechen sowie
 - 3. sich einmal jährlich innerhalb der verkehrspsychologischen Untersuchungsstelle, in der sie tätig sind, einer gemeinsamen Supervision zu unterziehen.
+(5) Die verkehrspsychologische Untersuchungsstelle hat dem Bundesminister für Verkehr, Innovation und Technologie alle Änderungen im Personalstand der Verkehrspsychologen zu melden, insbesondere jene Personen, die die Voraussetzungen gemäß Abs. 1 und 2 erfüllen und demnach als Verkehrspsychologen tätig werden dürfen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40075591","since":"2006-02-16","amended_by":"BGBl. II Nr. 64/2006"} -->
+<!-- {"label":"§ 21","id":"NOR40186038","since":"2016-09-01","amended_by":"BGBl. II Nr. 206/2016"} -->
 
 **Verfahren zur Genehmigung von Testverfahren und zur Ermächtigung von verkehrspsychologischen Untersuchungsstellen**
-§ 21. (1) Bei einem Antrag auf Genehmigung von Testverfahren für die verkehrspsychologische Untersuchung oder auf Ermächtigung als verkehrspsychologische Untersuchungsstelle hat sich der Bundesminister für Wissenschaft und Verkehr der sachverständigen Beratung einer Expertenkommission zu bedienen. Diese hat aus folgenden Mitgliedern zu bestehen:
-- 1. einem Vertreter des Bundesministers für Wissenschaft und Verkehr,
-- 2. einem Vertreter des Bundesministers für Arbeit, Gesundheit und Soziales (Bereich Psychologie),
-- 3. einem Vertreter des Berufsverbandes österreichischer Psychologen, Sektion Verkehrspsychologie,
-- 4. einem Vertreter der Universitäten aus dem Bereich Verkehrspsychologie,
-- 5. einem Vertreter der mit Führerscheinuntersuchungen betrauten Amtsärzte und
-- 6. einem Vertreter der Österreichischen Ärztekammer.
-(2) Die Mitglieder der Expertenkommission werden für einen Zeitraum von fünf Jahren bestellt. Der Vorsitz obliegt dem Vertreter des Bundesministers für Wissenschaft und Verkehr. Die Beschlußfassung über das abzugebende Gutachten zum Antrag auf Genehmigung des Testverfahrens oder auf Ermächtigung als verkehrspsychologische Untersuchungsstelle oder deren Widerruf hat mit Mehrheit zu erfolgen.
-(3) Mit der Abgabe des Gutachtens über den Antrag auf Genehmigung von Testverfahren sind lediglich die unter Abs. 1 Z 2 bis 4 genannten Vertreter der Expertenkommission zu befassen. Diese haben dabei insbesondere zu berücksichtigen:
-- 1. Validitäts-, Reliabilitäts- und Objektivitätskriterien,
-- 2. Normierung und
-- 3. Angemessenheit der Testbatterie für die Fragestellung.
-(4) Einem Antrag auf Ermächtigung als verkehrspsychologische Untersuchungsstelle sind der Expertenkommission zusätzlich zu dem in § 19 Abs. 4 genannten Handbuch eine Liste der in der antragstellenden Untersuchungsstelle tätigen Verkehrspsychologen sowie deren Curriculum beizulegen. Die Expertenkommission kann zusätzliche Maßnahmen zur Qualitätssteigerung auferlegen. Jede Änderung der Untersuchungsabläufe oder der verwendeten Tests sind unverzüglich der Expertenkommission zu melden.
-(5) Bei Verdacht auf Unzulänglichkeiten bei der Durchführung der Aufgaben einer verkehrspsychologischen Untersuchungsstelle hat der Bundesminister für Wissenschaft und Verkehr die Expertenkommission zur Überprüfung der Vorwürfe einzuberufen. Die Expertenkommission hat den Vertretern der verkehrspsychologischen Untersuchungsstelle ausreichend Möglichkeit zur Stellungnahme einzuräumen. Erweisen sich die Vorwürfe als gerechtfertigt, ist die Ermächtigung zu entziehen.
-(6) Die Mitglieder der Expertenkommission sind mit Handschlag zu verpflichten, ihre Gutachten nach bestem Wissen und Gewissen abzugeben und über alle ihnen ausschließlich aus ihrer Tätigkeit als Mitglied der Expertenkommission bekannt gewordenen Tatsachen Verschwiegenheit zu bewahren. Die Mitglieder der Expertenkommission werden ehrenamtlich bestellt; es besteht kein Anspruch auf Entschädigung für Reisekosten und Zeitversäumnis.
+§ 21. (1) Bei einem Antrag auf Genehmigung von Testverfahren für die verkehrspsychologische Untersuchung ist eine wissenschaftliche Stellungnahme des Berufsverbandes Österreichischer Psychologen, Sektion Verkehrspsychologie oder nach Wahl des Bundesministers für Verkehr, Innovation und Technologie eines anderen geeigneten verkehrspsychologischen Verbandes, über die Eignung dieser Testverfahren vorzulegen. Diese hat besonders zu berücksichtigen:
+- 1. die Validitäts-, Reliabilitäts- und Objektivitätskriterien,
+- 2. die Normierung und
+- 3. die Angemessenheit der Testbatterie für die Fragestellung.
+Vor Abgabe dieser Stellungnahme ist seitens des Verbandes ein Experte aus dem universitären Bereich zu konsultieren. Die dafür anfallenden Kosten sind vom Antragsteller zu tragen.
+(2) Bei einem Antrag auf Ermächtigung als verkehrspsychologische Untersuchungsstelle hat die inhaltliche Überprüfung der grundsätzlichen Eignung des Handbuches gemäß § 19 Abs. 4 vor Erteilung der Ermächtigung durch Vorlage eines aktuellen, wissenschaftlichen Gutachtens zu erfolgen, das von einem vom Bundesminister für Verkehr, Innovation und Technologie ausgewählten Gutachter erstellt wurde. Die Kosten für dieses Gutachten hat die antragstellende verkehrspsychologische Untersuchungsstelle zu tragen. Im Ermächtigungsbescheid können Maßnahmen zur Qualitätssicherung und –steigerung angeordnet werden.
+(3) Eine Änderung des Handbuches gemäß § 19 Abs. 4 wegen der Untersuchungsabläufe oder der verwendeten Testverfahren ist dem Bundesminister für Verkehr, Innovation und Technologie unter Anschluss eines befürwortenden Ergänzungsgutachtens anzuzeigen. Treten Missstände oder Unzulänglichkeiten bei der Durchführung der Aufgaben der verkehrspsychologischen Untersuchungsstelle auf und betreffen diese Missstände oder Unzulänglichkeiten einzelne Mitglieder der verkehrspsychologischen Untersuchungsstelle, hat die Behörde diesen Mitgliedern die Ausübung der verkehrspsychologischen Tätigkeit vorübergehend oder auf Dauer zu untersagen. Betreffen die Missstände oder Unzulänglichkeiten die gesamte verkehrspsychologische Untersuchungsstelle hat der Bundesminister für Verkehr, Innovation und Technologie der Untersuchungsstelle die Ermächtigung zu entziehen.
+(Anm.: Abs. 4 bis 6 aufgehoben durch BGBl. II Nr. 206/2016)
 (7) Die Höhe des Kostenersatzes für die Überprüfung der Standorte der ermächtigten Stellen gemäß § 36 Abs. 2 FSG beträgt 60 Euro.
 
 ## § 22
@@ -357,16 +364,17 @@ Wird eine Person gemäß § 22 Abs. 4 dem Amtsarzt zugewiesen, so gebühren dem 
 (4) Für die Bestellung als sachverständiger Arzt gemäß § 34 Abs. 1 FSG ist eine Bundesverwaltungsabgabe in der Höhe von 145 Euro zu entrichten. Für die Ermächtigung als verkehrspsychologische Untersuchungsstelle gemäß § 36 Abs. 2 Z 2 FSG ist eine Bundesverwaltungsabgabe in der Höhe von 363 Euro zu entrichten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40174993","since":"2015-10-01","amended_by":"BGBl. II Nr. 285/2015"} -->
+<!-- {"label":"§ 24","id":"NOR40186039","since":"2016-09-01","amended_by":"BGBl. II Nr. 206/2016"} -->
 
 **Übergangsbestimmungen**
 § 24. (Anm.: Abs. 1 aufgehoben durch BGBl. II Nr. 64/2006)
-(2) Verkehrspsychologische Untersuchungsstellen, die bei Inkrafttreten des Führerscheingesetzes bereits anerkannt waren, haben die Voraussetzungen des § 19 Abs. 2 längstens bis zum 1. November 2001 zu erfüllen. Psychologen, die gemäß § 12 Psychologengesetz befugt sind, die Berufsbezeichnung „klinischer Psychologe“ oder „Gesundheitspsychologe“ zu führen, können, wenn sie bereits seit mindestens fünf Jahren als solche selbständig tätig sind, bei der Expertenkommission (§ 21) den Antrag stellen, nach einer abgekürzten theoretischen und praktischen Ausbildung als Verkehrspsychologen im Rahmen einer verkehrspsychologischen Untersuchungsstelle zugelassen zu werden. Die Expertenkommission entscheidet über Art und Umfang der erforderlichen Ausbildung.
+(Anm.: Abs. 2 aufgehoben durch BGBl. II Nr. 206/2016)
 (3) Personen, die gemäß § 65 KFG 1967 vor dem 1. November 1997 eine Lenkerberechtigung für die Gruppe C oder C und E erteilt bekommen haben und bei denen
 - 1. bei Erteilung der Lenkerberechtigung bereits eine tatsächliche oder funktionelle Einäugigkeit bestand, oder
 - 2. die tatsächliche oder funktionelle Einäugigkeit vor dem 1. November 1997 eingetreten ist,
 darf entgegen den Bestimmungen des § 8 Abs. 4 die Lenkberechtigung für die Klasse C oder C+E oder die Unterklasse C1 oder C1+E verlängert werden, wenn beim sehenden Auge keine weiteren Beeinträchtigungen entstanden sind und sie nachweislich in den letzten zwei Jahren vor der Wiederholungsuntersuchung Kraftfahrzeuge der Klasse C oder der Unterklasse C1 gelenkt haben.
 (4) Sachverständige Ärzte, die im letzten fünfjährigen Bestellungszeitraum einmal einen verkehrsmedizinischen Fortbildungskurs absolviert haben, müssen für die Wiederbestellung als sachverständiger Arzt nicht neuerlich einen solchen besuchen, auch wenn dieser Kurs abweichend von § 22 Abs. 3 letzter Satz nicht zwischen dem dritten und fünften Jahr nach der Bestellung absolviert wurde.
+(5) Die am 1. September 2016 anhängigen Verfahren auf Ermächtigung als verkehrspsychologische Untersuchungsstelle sind nach der bis dahin geltenden Rechtslage zu Ende zu führen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40186040","since":"2016-08-02","amended_by":"BGBl. II Nr. 206/2016"} -->
