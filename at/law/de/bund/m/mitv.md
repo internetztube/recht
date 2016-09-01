@@ -36,22 +36,22 @@ language_status: "official"
 (3) Anzugeben ist, ob es sich um einmalige, regelmäßige oder variable Entgelte handelt. Bei regelmäßigen Entgelten ist anzugeben, in welchen Abständen das Entgelt verrechnet wird.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40140798","since":"2012-08-01"} -->
+<!-- {"label":"§ 4","id":"NOR40182469","since":"2016-09-01","amended_by":"BGBl. II Nr. 173/2016"} -->
 
 **Inhalt der Mitteilung**
 § 4. (1) Die Mitteilung an den Teilnehmer ist anschließend an die Überschrift „Wichtige Information“ mit folgendem Wortlaut einzuleiten: „Wir informieren Sie über eine nicht ausschließlich begünstigende Änderung der Vertragsbedingungen. Es sollen ab dem [Nennung des In-Kraft-Tretensdatums] für Ihr Vertragsverhältnis bzw. Ihre Vertragsverhältnisse [Bezeichnung des Vertragsverhältnisses/der Vertragsverhältnisse] folgende Änderungen in Kraft treten:“.
 (2) Im Anschluss ist der wesentliche Inhalt der nicht ausschließlich begünstigenden Änderungen nach Maßgabe der §§ 2 und 3 darzustellen.
-(3) Der Teilnehmer ist weiters mit folgendem Wortlaut über sein Recht, den Vertrag bis zum Zeitpunkt des In-Kraft-Tretens der Änderungen kostenlos zu kündigen, zu informieren: „Auf Grund der geplanten Änderungen haben Sie das Recht, das oben genannte Vertragsverhältnis/die oben genannten Vertragsverhältnisse jeweils bis zum In-Kraft-Treten der Änderungen am [Nennung des In-Kraft-Tretensdatums] kostenlos zu kündigen. Im Fall einer Kündigung auf Grund dieses Sonderkündigungsrechtes fallen keine Restentgelte für eine allenfalls noch bestehende Mindestvertragsdauer bzw. in Anspruch genommene Vergünstigungen an. Die Kündigung muss, damit sie fristgerecht erfolgt, bis zum oben genannten Datum bei uns zugegangen sein.“.
+(3) Der Teilnehmer ist weiters mit folgendem Wortlaut über sein Recht, den Vertrag bis zum Zeitpunkt des In-Kraft-Tretens der Änderungen kostenlos zu kündigen, zu informieren: „Sie haben das Recht, bis zum In-Kraft-Treten der Änderungen am [Nennung des In-Kraft-Tretensdatums] kostenlos zu kündigen. Es fallen keine Restentgelte für eine allenfalls noch bestehende Mindestvertragsdauer bzw. in Anspruch genommene Vergünstigungen an. Die Kündigung muss bis zum oben genannten Datum bei uns zugegangen sein. Die Kündigung wird mit Einlangen bei uns wirksam. Zu diesem Zeitpunkt endet Ihr Vertrag. Abweichend können Sie ein Wunschdatum (spätestens jedoch den Zeitpunkt des In-Kraft-Tretens der Änderungen) in Ihrer Kündigung angeben. Bitte beachten Sie die Fristen für eine allfällige Rufnummernmitnahme.“.
 (4) Der Wortlaut des § 4 Abs. 1 und 3 ist mit dem geplanten In-Kraft-Tretensdatum der Änderungen sowie dem betroffenen Vertragsverhältnis bzw. den betroffenen Vertragsverhältnissen, falls mehrere Vertragsverhältnisse von identischen Änderungen betroffen sind, zu ergänzen.
-(5) Für den Fall, dass zwischen dem Betreiber und dem Teilnehmer eine Widerspruchsmöglichkeit des Teilnehmers gegen geplante Änderungen der Vertragsbedingungen vereinbart wurde, ist die Verordnung sinngemäß anzuwenden und der Wortlaut von § 4 Abs. 1 und 3 anzupassen.
+(5) Für nicht-anonyme Prepaid-Vertragsverhältnisse ist abweichend von Abs. 3 der in § 5 Abs. 3 dargestellte Text zu verwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40182472","since":"2016-07-05"} -->
+<!-- {"label":"§ 5","id":"NOR40182470","since":"2016-09-01","amended_by":"BGBl. II Nr. 173/2016"} -->
 
 **Form der Mitteilung**
 § 5. (1) Der Betreiber hat sicherzustellen, dass der Teilnehmer seine Mitteilung mindestens einen Monat vor dem In-Kraft-Treten der beabsichtigten Vertragsänderungen erhält.
 (1a) Die Mitteilung hat in Textform zu erfolgen.
-(Anm.: Abs. 1b tritt mit 1.9.2016 in Kraft)
+(1b) Die Übermittlung der Mitteilung hat per Brief oder E-Mail zu erfolgen. Die Mitteilung ist jedenfalls in Briefform zu übermitteln, wenn der Teilnehmer die Rechnung üblicherweise in Briefform erhält.
 (1c) Sofern der Teilnehmer – aus dem Grund, weil es sich um ein anonymes Prepaid-Vertragsverhältnis handelt – dem Betreiber weder eine E-Mail-Adresse noch eine Anschrift für den Zweck, vertragliche Erklärungen zu erhalten, bekannt gegeben hat, kann die Mitteilung ausnahmsweise mittels SMS erfolgen. Die Mitteilung per SMS ist an jede einzelne Rufnummer zu übermitteln, deren Vertragsbedingungen geändert werden sollen.
 (2) Die Mitteilung hat in ihrer Gestaltung folgenden Anforderungen zu entsprechen:
 - 1. Die Schriftgröße hat zumindest der sonst in der Mitteilung für den Fließtext verwendeten Schriftgröße zu entsprechen und muss leicht lesbar sein.
