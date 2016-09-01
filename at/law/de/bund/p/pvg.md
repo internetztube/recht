@@ -258,7 +258,7 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
   - d) die nicht dem Exekutivdienst zugeordneten Bediensteten des Planstellenbereiches Justizanstalten und die Beamtinnen oder Beamten der Bewährungshilfe,
 - 3. beim Bundesministerium für Bildung vier, und zwar je einer für
   - a) die Bundeslehrerinnen oder Bundeslehrer an allgemein bildenden Schulen und die Bundeserzieherinnen oder Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schülerinnen oder Schüler dieser Schulen bestimmt sind,
-  - b) die Bundeslehrerinnen oder Bundeslehrer an berufsbildenden Schulen und Anstalten der Lehrerbildung und der Erzieherbildung und die Bundeserzieherinnen oder Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schülerinnen oder Schüler dieser Schulen bestimmt sind,
+  - b) die Bundeslehrerinnen oder Bundeslehrer an berufsbildenden Schulen und die Bundeserzieherinnen oder Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schülerinnen oder Schüler dieser Schulen bestimmt sind,
   - c) die Bundeslehrerinnen oder Hochschullehrpersonen an Pädagogischen Hochschulen gemäß § 1 Abs. 1 Hochschulgesetz 2005 sowie an Einrichtungen gemäß § 4 Hochschulgesetz 2005,
   - d) die beim Bundesministerium für Bildung und den nachgeordneten Dienststellen verwendeten Bundesbediensteten (ausgenommen die an Schulen und Schülerheimen verwendeten Bundeslehrerinnen oder Bundeslehrer und Bundeserzieherinnen oder Bundeserzieher und die an Pädagogischen Hochschulen und Einrichtungen gemäß § 4 des Hochschulgesetzes 2005 verwendeten Hochschullehrpersonen),
 - 4. beim Bundesministerium für Wissenschaft, Forschung und Wirtschaft drei, und zwar je einer für
