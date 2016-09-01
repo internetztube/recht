@@ -25,9 +25,9 @@ language_status: "official"
 | C | die Dienstklassen III und IV. |
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40142174","since":"2012-09-01","amended_by":"BGBl. II Nr. 287/2012"} -->
+<!-- {"label":"§ 2","id":"NOR40186487","since":"2016-09-01","amended_by":"BGBl. II Nr. 232/2016"} -->
 
-§ 2. (1) Den Landespolizeidirektoren, sowie dem Leiter des Bildungszentrums Traiskirchen wird das Recht zur Ernennung von Bundesbeamten auf die in Abs. 2 genannten Planstellen übertragen.
+§ 2. (1) Den Landespolizeidirektoren wird das Recht zur Ernennung von Bundesbeamten auf die in Abs. 2 genannten Planstellen übertragen.
 (2) Das Ernennungsrecht umfasst:
 - 1. für Beamte des Allgemeinen Verwaltungsdienstes in den Verwendungsgruppen
 | A7 bis A4 | alle Planstellen |
