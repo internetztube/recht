@@ -35,7 +35,7 @@ language_status: "official"
 (11) Anstelle von Zeugnisformularen können dieser Verordnung entsprechende automationsunterstützte Ausfertigungen, unter Verwendung von Papier mit hellgrünem Unterdruck gemäß Anlage 1, hergestellt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40180986","since":"2016-05-12","amended_by":"BGBl. II Nr. 107/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40186258","since":"2016-09-01","amended_by":"BGBl. II Nr. 211/2016"} -->
 
 **Jahres- und Semesterzeugnis**
 § 3. (1) In das Jahreszeugnis (Anlage 2) sind folgende Vermerke mit der erforderlichen Ergänzung aufzunehmen:
@@ -44,7 +44,7 @@ language_status: "official"
 - 1a. wenn der Schüler die betreffende Schulstufe gemäß § 22 Abs. 2 lit. h des Schulunterrichtsgesetzes mit gutem Erfolg abgeschlossen hat:
 „Er/Sie hat gemäß § 22 Abs. 2 lit. h des Schulunterrichtsgesetzes die/den ... Klasse/Jahrgang (... Schulstufe) mit gutem Erfolg abgeschlossen.“;
 - 1b. wenn der Schüler nach erfolgreichem Abschluß der 7. Schulstufe der Volksschule oder der 3. Klasse der Hauptschule, der 3. Klasse der Neuen Mittelschule oder der 3. Klasse der allgemeinbildenden höheren Schule die Polytechnische Schule erfolgreich abgeschlossen hat:
-„Er/Sie hat die 8. Schulstufe gemäß § 28 Abs. 3 des Schulunterrichtsgesetzes erfolgreich abgeschlossen.“;
+„Er/Sie hat die 8. Schulstufe gemäß § 28 Abs. 3 des Schulu nterrichtsgesetzes erfolgreich abgeschlossen.“;
 - 2. wenn der Schüler gemäß § 25 des Schulunterrichtsgesetzes zum Aufsteigen in die nächsthöhere Schulstufe
   - a) berechtig ist:
 „Er/Sie ist gemäß § 25 des Schulunterrichtsgesetzes zum Aufsteigen in die/den ... Klasse/Jahrgang (... Schulstufe) berechtigt.“;
@@ -113,8 +113,10 @@ language_status: "official"
 „Er/Sie hat im nächsten Unterrichtsjahr gemäß § 31c des Schulunterrichtsgesetzes den Unterricht im/in den folgenden Pflichtgegenstand/Pflichtgegenständen mit vertieftem Bildungsangebot zu besuchen: .........................................“;
 - 22. wenn in der vom Schüler besuchten Berufsschulklasse wegen zu geringer Schülerzahl kein leistungsdifferenzierter Unterricht angeboten wird:
 „Er/Sie besuchte eine Klasse, in der aus schulorganisatorischen Gründen kein Unterricht mit erweitertem oder vertieftem Bildungsangebot erfolgte.“;
-- 22a. wenn ein Schüler an einer Berufsschule gemäß § 8b Abs. 1 oder Abs. 2 oder gemäß § 8c in Verbindung mit § 8b Abs. 1 oder Abs. 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, unterrichtet wurde:
-„Er/Sie wurde gemäß § 8b Abs. 1/§ 8b Abs. 2/§ 8c in Verbindung mit § 8b Abs. 1/§ 8c in Verbindung mit § 8b Abs. 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, unter Anwendung des § 3a der Verordnung über die Lehrpläne für Berufsschulen, BGBl. Nr. 430/1976, in der jeweils geltenden Fassung, unterrichtet.“
+- 22a. wenn ein Schüler an einer Berufsschule unter Anwendung des § 3a der Verordnung über die Lehrpläne für Berufsschulen, BGBl. Nr. 430/1976, gemäß § 8b Abs. 1 oder Abs. 2 oder gemäß § 8c in Verbindung mit § 8b Abs. 1 oder Abs. 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, unterrichtet wurde:
+„Er/Sie wurde gemäß § 8b Abs. 1/§ 8b Abs. 2/§ 8c in Verbindung mit § 8b Abs. 1/§ 8c in Verbindung mit § 8b Abs. 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, unter Anwendung des § 3a der Verordnung über die Lehrpläne für Berufsschulen, BGBl. Nr. 430/1976 in der jeweils geltenden Fassung, unterrichtet.“;
+- 22b. wenn ein Schüler an einer Berufsschule unter Anwendung des § 4 der Verordnung über die Lehrpläne für Berufsschulen (Lehrplan 2016), BGBl. II Nr. 211/2016, gemäß § 8b Abs. 1 oder Abs. 2 oder gemäß § 8c in Verbindung mit § 8b Abs. 1 oder Abs. 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, unterrichtet wurde:
+„Er/Sie wurde gemäß § 8b Abs. 1/§ 8b Abs. 2/§ 8c in Verbindung mit § 8b Abs. 1/§ 8c in Verbindung mit § 8b Abs. 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, unter Anwendung des § 4 der Verordnung über die Lehrpläne für Berufsschulen (Lehrplan 2016), BGBl. Nr. 211/2016 in der jeweils geltenden Fassung, unterrichtet.“;
 - 23. an der Hauptschule (ausgenommen in der 4. Klasse);
 „Er/Sie hat gemäß § 31c des Schulunterrichtsgesetzes im nächsten Unterrichtsjahr den Pflichtgegenstand Deutsch in der ... Leistungsgruppe, den Pflichtgegenstand Mathematik in der ... Leistungsgruppe und den Pflichtgegenstand Lebende Fremdsprache in der ... Leistungsgruppe zu besuchen.“;
 - 24. an berufsbildenden mittleren und höheren Schulen die Angabe des Lehrplans, nach dem im abgelaufenen Schuljahr unterrichtet worden ist, unter Zitierung der Bundesgesetzblattnummer(n):
