@@ -33,7 +33,7 @@ language_status: "official"
 § 3. Personenbezogene Bezeichnungen in diesem Bundesgesetz sowie in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen erfassen Männer und Frauen gleichermaßen, außer es ist ausdrücklich anderes angeordnet.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40119678","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
+<!-- {"label":"§ 4","id":"NOR40182200","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Begriffsbestimmungen**
 § 4. Im Sinne dieses Bundesgesetzes sind zu verstehen:
@@ -41,7 +41,8 @@ language_status: "official"
 - 2. unter einem Halbjahr der einem Semester entsprechende Zeitraum,
 - 3. unter abschließender Prüfung die Reifeprüfung, die Reife- und Diplomprüfung, die Diplomprüfung und die Abschlußprüfung,
 - 4. unter Unterricht unter Einbeziehung von Formen des Fernunterrichtes das selbständige Erarbeiten von Lerninhalten durch die Studierenden in Individualphasen sowie das gemeinsame Erarbeiten von Lerninhalten in Sozialphasen,
-- 5. unter Modulen lehrplanmäßig in einem Semester vorgesehene Unterrichtsgegenstände.
+- 5. unter Modulen lehrplanmäßig in einem Semester vorgesehene Unterrichtsgegenstände,
+- 6. unter Lehrerinnen und Lehrern auch Lehrbeauftragte, sofern nicht ausdrücklich anderes angeordnet wird.
 Sofern in anderen Rechtsvorschriften auf Klassen an Schulen für Berufstätige abgestellt wird, gilt für jedes Halbjahr die Zahl der Studierenden geteilt durch 23 als eine Klasse im Sinne dieser Bestimmungen.
 
 ## § 5
@@ -105,13 +106,13 @@ Die Feststellung über den Entfall von Einstufungsprüfungen trifft der das betr
 (4) Die erfolgreiche Ablegung einer Aufnahms- und Eignungsprüfung berechtigt hinsichtlich der jeweiligen Ausbildung zur Aufnahme in alle Schulen derselben Schulart (Schulform, Fachrichtung).
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40150781","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 11","id":"NOR40182201","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **4. ABSCHNITT**
 **Unterrichtsordnung**
 **Modulbildung, Lehrfächerverteilung**
 § 11. (1) Die Studierenden sind vom Schulleiter unter Bedachtnahme auf die Vorschriften der Schulorganisation sowie allfälliger vom Lehrplan abweichender individueller Modulwahlen der Studierenden (§ 12) in Module einzuteilen (Modulbildung).
-(2) Der Schulleiter hat für jedes Halbjahr die lehrplanmäßigen Wochenstunden der Module den einzelnen Lehrern unter Beachtung pädagogischer und didaktischer Grundsätze, unter Bedachtnahme auf die Vorschriften über die Lehrverpflichtung und über die Lehrbefähigung sowie unter Berücksichtigung allfälliger hiermit vereinbarer Wünsche von Lehrern zuzuweisen (Lehrfächerverteilung).
+(2) Der Schulleiter hat für jedes Halbjahr die lehrplanmäßigen Wochenstunden der Module den einzelnen Lehrern unter Beachtung pädagogischer und didaktischer Grundsätze, unter Bedachtnahme auf die Vorschriften über die Lehrverpflichtung oder den Lehrauftrag und über die Lehrbefähigung sowie unter Berücksichtigung allfälliger hiermit vereinbarer Wünsche von Lehrern zuzuweisen (Lehrfächerverteilung).
 (3) Die Lehrfächerverteilung ist der zuständigen Schulbehörde zur Kenntnis zu bringen.
 
 ## § 12
@@ -299,11 +300,11 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 § 26. Ein Studierender oder eine Studierende ist zum Aufsteigen in das nächste Semester berechtigt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40119698","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
+<!-- {"label":"§ 27","id":"NOR40182202","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Erfolgreicher Abschluss**
 § 27. (1) Eine Ausbildung, die nicht mit einer abschließenden Prüfung beendet wird, ist erfolgreich abgeschlossen, wenn jedes Modul (vorbehaltlich einer allfälligen Befreiung gemäß § 13 Abs. 4 oder einer Anrechnung gemäß § 30) positiv beurteilt wurde. Alle übrigen Ausbildungen sind mit dem erfolgreichen Abschluss der abschließenden Prüfung erfolgreich abgeschlossen.
-(2) Wenn ein Studierender an einer berufsbildenden mittleren oder höheren Schule im praktischen Unterricht oder an einer Bildungsanstalt für Kindergartenpädagogik oder für Sozialpädagogik in Kindergarten-, Hort- oder Heimpraxis oder Leibeserziehung oder Bewegungserziehung; Bewegung und Sport mehr als das Vierfache der wöchentlichen Stundenzahl eines Moduls ohne eigenes Verschulden versäumt, ist ihm Gelegenheit zu geben, die in diesem Modul geforderten Kenntnisse und Fertigkeiten durch ein Kolloquium nachzuweisen, sofern er die Versäumnisse durch eine facheinschlägige praktische Tätigkeit nachgeholt hat. Bei Versäumnis des Unterrichtes im genannten Ausmaß oder bei Nichtablegen des Kolloquiums ist der Studierende in diesem Modul nicht zu beurteilen.
+(2) Wenn ein Studierender an einer berufsbildenden mittleren oder höheren Schule im praktischen Unterricht oder an einer Bildungsanstalt für Elementarpädagogik oder für Sozialpädagogik in Kindergarten-, Hort- oder Heimpraxis oder Leibeserziehung oder Bewegungserziehung; Bewegung und Sport mehr als das Vierfache der wöchentlichen Stundenzahl eines Moduls ohne eigenes Verschulden versäumt, ist ihm Gelegenheit zu geben, die in diesem Modul geforderten Kenntnisse und Fertigkeiten durch ein Kolloquium nachzuweisen, sofern er die Versäumnisse durch eine facheinschlägige praktische Tätigkeit nachgeholt hat. Bei Versäumnis des Unterrichtes im genannten Ausmaß oder bei Nichtablegen des Kolloquiums ist der Studierende in diesem Modul nicht zu beurteilen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40173235","since":"2015-08-04","amended_by":"BGBl. I Nr. 97/2015"} -->
@@ -533,34 +534,34 @@ abzulegen.
 (3) Der Ausschluß ist von der zuständigen Schulbehörde, die ihn rechtskräftig ausgesprochen hat, auf Antrag des Studierenden einzuschränken oder aufzuheben, wenn und soweit die Gründe für seine Verhängung weggefallen sind oder der mit der Verhängung angestrebte Sicherungszweck auf andere Weise erreicht werden kann.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40119711","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
+<!-- {"label":"§ 47","id":"NOR40182204","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **10. ABSCHNITT**
 **Funktionen des Lehrers; Lehrerkonferenzen**
 **Lehrer**
 § 47. (1) Der Lehrer hat das Recht und die Pflicht, an der Gestaltung des Schullebens mitzuwirken. Seine Hauptaufgabe ist die Unterrichts- und Bildungsarbeit (§ 18).
-(2) Außer den ihm obliegenden unterrichtlichen (einschließlich Bildungsarbeit) und administrativen Aufgaben hat der Lehrer erforderlichenfalls besondere Funktionen (zB eines Studienkoordinators oder eines Mitgliedes einer Prüfungskommission) zu übernehmen, an den Lehrerkonferenzen teilzunehmen und erforderliche Fort- und Weiterbildungsangebote zu besuchen.
+(2) Außer den ihr oder ihm obliegenden unterrichtlichen (einschließlich Bildungsarbeit) und administrativen Aufgaben hat die Lehrerin oder der Lehrer (ausgenommen Lehrbeauftragte) erforderlichenfalls besondere Funktionen (zB einer Studienkoordinatorin oder eines Studienkoordinators) zu übernehmen sowie erforderliche Fort- und Weiterbildungsangebote zu besuchen. Weiters hat die Lehrerin oder der Lehrer die Funktion eines Mitgliedes einer Prüfungskommission zu übernehmen und an den Lehrerinnen- und Lehrerkonferenzen teilzunehmen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12126974","since":"1997-03-01"} -->
+<!-- {"label":"§ 48","id":"NOR40182205","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Kustos**
-§ 48. Der Schulleiter hat, soweit es die Gegebenheiten der betreffenden Schule erfordern, Lehrer mit der Vorsorge für einen den pädagogischen Grundsätzen entsprechenden Einsatz der Unterrichtsmittel und sonstigen Schuleinrichtungen zu betrauen (Kustoden).
+§ 48. Der Schulleiter hat, soweit es die Gegebenheiten der betreffenden Schule erfordern, Lehrer (ausgenommen Lehrbeauftragte) mit der Vorsorge für einen den pädagogischen Grundsätzen entsprechenden Einsatz der Unterrichtsmittel und sonstigen Schuleinrichtungen zu betrauen (Kustoden).
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12126975","since":"1997-03-01"} -->
+<!-- {"label":"§ 49","id":"NOR40182206","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Werkstättenleiter und Bauhofleiter**
-§ 49. An berufsbildenden mittleren und höheren Schulen hat der Schulleiter, soweit es die Gegebenheiten der betreffenden Schule erfordern, Lehrer mit der Leitung der Werkstätten (des Bauhofes) zu betrauen. Sie haben für die Betriebsführung, den geordneten Ausbildungsablauf im Werkstättenunterricht und die Beschaffung der erforderlichen Materialien zu sorgen.
+§ 49. An berufsbildenden mittleren und höheren Schulen hat der Schulleiter, soweit es die Gegebenheiten der betreffenden Schule erfordern, Lehrer (ausgenommen Lehrbeauftragte) mit der Leitung der Werkstätten (des Bauhofes) zu betrauen. Sie haben für die Betriebsführung, den geordneten Ausbildungsablauf im Werkstättenunterricht und die Beschaffung der erforderlichen Materialien zu sorgen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12126977","since":"1997-03-01"} -->
+<!-- {"label":"§ 51","id":"NOR40182207","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Abteilungsvorstand und Fachvorstand**
 § 51. (1) Dem Abteilungsvorstand obliegt in Unterordnung unter den Schulleiter
 - 1. an berufsbildenden Schulen die Leitung einer Fachabteilung,
-- 2. an den Bildungsanstalten für Kindergartenpädagogik die Leitung des Übungskindergartens, gegebenenfalls auch des Übungshortes, sowie der Kindergarten- und Hortpraxis und
-- 3. an den Bildungsanstalten für Sozialpädagogik die Leitung des Übungsschülerheimes und des Übungshortes sowie der Hort- und Heimpraxis; im Falle eines angeschlossenen Studentenheimes für Studierende der Bildungsanstalt obliegt ihm auch die Unterstützung des Schulleiters in den berufsbezogenen Angelegenheiten dieses Studentenheimes.
+- 2. an den Bildungsanstalten für Elementarpädagogik die Leitung des Praxiskindergartens, gegebenenfalls auch des Praxishortes, sowie der Kindergarten- und Hortpraxis und
+- 3. an den Bildungsanstalten für Sozialpädagogik die Leitung des Praxisschülerheimes und des Praxishortes sowie der Hort- und Heimpraxis; im Falle eines angeschlossenen Studentenheimes für Studierende der Bildungsanstalt obliegt ihm auch die Unterstützung des Schulleiters in den berufsbezogenen Angelegenheiten dieses Studentenheimes.
 (2) Dem Fachvorstand obliegt die Betreuung einer Gruppe fachlicher Unterrichtsgegenstände in Unterordnung unter den Schulleiter.
 
 ## § 52
@@ -598,6 +599,14 @@ abzulegen.
 **Rechte der Studierenden**
 § 55. Der Studierende hat außer den sonst gesetzlich festgelegten Rechten das Recht, sich im Rahmen der Förderung der Unterrichtsarbeit (§ 43) an der Gestaltung des Unterrichtes und der Wahl der Unterrichtsmittel zu beteiligen; ferner hat er das Recht auf Anhörung sowie auf Abgabe von Vorschlägen und Stellungnahmen.
 
+## § 55a
+<!-- {"label":"§ 55a","id":"NOR40182211","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+
+**Studierendenkarte**
+§ 55a. (1) Auf Verlangen und gegen Ersatz der Gestehungskosten ist der oder dem Studierenden eine Studierendenkarte auszustellen. Die Studierendenkarte dient dem Nachweis der Eigenschaft als Studierende oder Studierender an der betreffenden Schule. Sie hat jedenfalls die Bezeichnung der Schule, den oder die Vor- sowie Familien- oder Nachnamen und ein Lichtbild der oder des Studierenden, deren bzw. dessen Geburtsdatum und das Ausstellungsdatum zu enthalten.
+(2) Die Studierendenkarte kann mit Zustimmung der oder des Studierenden darüber hinaus mit weiteren Funktionalitäten ausgestattet sein und elektronische Verknüpfungen zu anderen Dienstleistern aufweisen. Die Zustimmung hiefür ist schriftlich zu erteilen und kann jederzeit schriftlich widerrufen werden. Informationen über Verknüpfungen zu anderen Dienstleistern dürfen seitens der Schule nicht gespeichert werden.
+(3) Das Verlangen gemäß Abs. 1 sowie die Zustimmung gemäß Abs. 2 gelten als Zustimmung im Sinne des § 4 Z 14 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999.
+
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40119714","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
@@ -618,7 +627,7 @@ abzulegen.
 (6) Über die Anfechtung einer Wahl entscheidet der Schulleiter. Gegen die Entscheidung ist ein Widerspruch nicht zulässig.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40150787","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 58","id":"NOR40182208","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Schulgemeinschaftsausschuß**
 § 58. (1) In jeder Schule ist zur Förderung und Festigung der Schulgemeinschaft (§ 2) ein Schulgemeinschaftsausschuß zu bilden.
@@ -628,7 +637,7 @@ abzulegen.
 - 3. die Verwendung von der Schule zur Verwaltung übertragenen Budgetmitteln,
 - 4. Baumaßnahmen im Bereich der Schule.
 (3) Dem Schulgemeinschaftsausschuß gehören der Schulleiter (als Vorsitzender), drei Vertreter der Lehrer, der Schulsprecher und die zwei Sprecher der Studierenden im Schulgemeinschaftsausschuß an. An Privatschulen gehört dem Schulgemeinschaftsausschuß weiters ein Vertreter des Schulerhalters an.
-(4) Die Vertreter der Lehrer sowie je eines Stellvertreters sind von der Schulkonferenz aus dem Kreis der an der betreffenden Schule tätigen Lehrer in gleicher, unmittelbarer, geheimer und persönlicher Wahl zu wählen. Die Wahl erfolgt mittels Verhältniswahl. Der Schulleiter hat die für die Durchführung der Wahl erforderlichen Vorkehrungen zu treffen. Die Funktionsdauer beträgt zwei Halbjahre; die Schulkonferenz kann beschließen, daß die Wahl der Vertreter der Lehrer für die Dauer von vier Halbjahren erfolgt. § 57 Abs. 5 und 6 findet sinngemäß Anwendung.
+(4) Die Vertreter der Lehrer sowie je eines Stellvertreters sind von der Schulkonferenz aus dem Kreis der an der betreffenden Schule tätigen Lehrer (ausgenommen Lehrbeauftragte) in gleicher, unmittelbarer, geheimer und persönlicher Wahl zu wählen. Die Wahl erfolgt mittels Verhältniswahl. Der Schulleiter hat die für die Durchführung der Wahl erforderlichen Vorkehrungen zu treffen. Die Funktionsdauer beträgt zwei Halbjahre; die Schulkonferenz kann beschließen, daß die Wahl der Vertreter der Lehrer für die Dauer von vier Halbjahren erfolgt. § 57 Abs. 5 und 6 findet sinngemäß Anwendung.
 (5) Jedem Vertreter der Lehrer und jedem Vertreter der Studierenden kommt eine beschließende Stimme zu. Stimmenthaltung ist unzulässig. Der Schulleiter und an Privatschulen der Vertreter des Schulerhalters haben keine beschließende Stimme. Erforderlichenfalls können andere Personen als Sachverständige mit beratender Stimme eingeladen und Unterausschüsse eingerichtet werden.
 (6) Der Schulgemeinschaftsausschuß ist beschlußfähig, wenn der Schulleiter und mehr als die Hälfte der übrigen Mitglieder sowie mindestens je ein Vertreter der Studierenden und der Lehrer anwesend sind. Für einen Beschluß ist die unbedingte Mehrheit der abgegebenen Stimmen erforderlich. Bei Stimmengleichheit entscheidet der Schulleiter.
 (7) Der Schulleiter hat für die Durchführung der gefaßten Beschlüsse des Schulgemeinschaftsausschusses zu sorgen; hält er einen derartigen Beschluß für rechtswidrig oder aus organisatorischen Gründen nicht durchführbar, hat er diesen auszusetzen und die Weisung der zuständigen Schulbehörde einzuholen.
@@ -695,10 +704,47 @@ abzulegen.
 (4) Mit einer Ersatzbestätigung sind die gleichen Berechtigungen wie mit dem abhanden gekommenen Zeugnis verbunden.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40150793","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 65","id":"NOR40182209","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
 
-**Aufbewahrung von Aufzeichnungen**
-§ 65. Die zuständige Schulbehörde hat durch Verordnung nach den Erfordernissen der einzelnen Schularten (Schulformen, Fachrichtungen) Bestimmungen über die Aufbewahrung der in den Schulen zu führenden Aufzeichnungen zu erlassen.
+**Klassenbücher**
+§ 65. (1) An jeder Schule ist für jede Klasse ein Klassenbuch zu führen. Das Klassenbuch dient dazu, zur Sicherstellung und zum Nachweis der Ordnungsgemäßheit des Unterrichts Vorgänge zu dokumentieren, die im Zusammenhang mit der Organisation und der Durchführung von Unterricht stehen.
+(2) Klassenbücher haben Aufzeichnungen zu enthalten insbesondere über:
+- 1. Schule, Schulart, Schulstandort, Schuljahr, Klasse bzw. Jahrgang, Schulformkennzahl,
+- 2. Namen der Studierenden,
+- 3. Module (Stundenplan),
+- 4. Namen der unterrichtenden Lehrerinnen und Lehrer,
+- 5. Termine für Schularbeiten und Tests,
+- 6. Anmerkungen zu den einzelnen Unterrichtsstunden: Beginn und Ende der Unterrichtsstunde, behandelter Lehrstoff, durchgeführte Prüfungen, besondere Vorkommnisse wie zB Abweichungen vom Stundenplan (Stundentausch, Supplierung, Entfall, Schulveranstaltungen ua.),
+- 7. Anmerkungen zu den einzelnen Studierenden: Fernbleiben, Aufgaben und Funktionen, besondere Vorkommnisse ua.
+Besonders schutzwürdige Daten dürfen nur dann im Klassenbuch vermerkt werden, wenn deren Dokumentation ein wichtiges öffentliches Interesse darstellt.
+(3) Klassenbücher sind gesichert und vor dem Zugriff anderer Personen als dem an der Schule tätigen Lehr- und Verwaltungspersonal geschützt zu verwahren. Sie können statt in Schriftform auch elektronisch geführt werden, wobei das Einräumen von Abfrageberechtigungen und das Schaffen von Einsichts- oder Zugriffsmöglichkeiten auf andere Personen als dem an der Schule tätigen Lehr- und Verwaltungspersonal nicht zulässig sind. Es sind Datensicherheitsmaßnahmen gemäß § 14 DSG 2000 zu treffen und es sind die Bestimmungen des § 15 DSG 2000 über das Datengeheimnis anzuwenden.
+(4) Klassenbücher sind unter Beachtung der Zugriffsbeschränkungen und Datensicherheitsmaßnahmen drei Jahre ab dem Ende des letzten Schuljahres der betreffenden Klasse oder des betreffenden Jahrganges an der Schule aufzubewahren.
+(5) Klassenbücher von öffentlichen Schulen, die aufgelassen werden, sind von der zuständigen Schulbehörde zur Aufbewahrung zu übernehmen.
+(6) Nach Ablauf der Aufbewahrungsfrist gemäß Abs. 4 sind physische Aufzeichnungen zu vernichten und elektronisch gespeicherte Aufzeichnungen zu löschen.
+
+## § 65a
+<!-- {"label":"§ 65a","id":"NOR40182212","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+
+**Aufbewahrung von Protokollen und Aufzeichnungen**
+§ 65a. (1) Zum Zweck der Dokumentation für behördliche Verfahren sind Prüfungsprotokolle (samt Beilagen) über die Durchführung von Prüfungen aufzubewahren. In den Prüfungsprotokollen nachstehend genannter Prüfungen sind die Prüfungskommission (der oder die Prüfer, die Prüferin oder die Prüferinnen), die Daten des Prüfungskandidaten oder der Prüfungskandidatin, die Aufgabenstellungen, die Beschreibung der Leistungen und ihre Beurteilung, die Prüfungsergebnisse und die bei der Prüfung oder auf Grund der Prüfungsergebnisse getroffenen Entscheidungen und Verfügungen zu verzeichnen:
+- 1. Einstufungsprüfungen (§ 5 Abs. 3),
+- 2. Aufnahms- und Eignungsprüfungen (§§ 8 bis 10),
+- 3. Leistungsfeststellungen (§ 21),
+- 4. Kolloquien (§ 23, § 27 Abs. 2, § 62 Abs. 3),
+- 5. Modulprüfungen (§ 23a),
+- 6. Reifeprüfungen (einschließlich Zusatzprüfungen zur Reifeprüfung), Reife- und Diplomprüfungen, Diplomprüfungen und Abschlussprüfungen (§§ 33 bis 41),
+- 7. Externistenprüfungen (§ 42) und
+- 8. Prüfungen im Widerspruchs- und Beschwerdeverfahren (§ 62 Abs. 3).
+Prüfungsprotokolle sind unter Beachtung der Zugriffsbeschränkungen und Datensicherheitsmaßnahmen gemäß § 65 Abs. 3 aufzubewahren. Prüfungsprotokolle von Prüfungen gemäß Z 6 und diesen Prüfungen entsprechenden Externistenprüfungen gemäß Z 7 sind sechzig Jahre, Prüfungsprotokolle von allen anderen Prüfungen drei Jahre, jeweils ab dem Jahr, in dem die Prüfung stattgefunden hat, aufzubewahren.
+(2) Zum Nachweis der Ordnungs- und Rechtmäßigkeit schulinterner Vorgänge sind Besprechungsprotokolle sowie Aufzeichnungen von Konferenzen und von Sitzungen schulpartnerschaftlicher Gremien zu dokumentieren. Sie haben insbesondere zu enthalten:
+- 1. Datum, Zeit, Ort, Namen der Anwesenden,
+- 2. Tagesordnungspunkte,
+- 3. Anträge,
+- 4. Aufzeichnung des Sitzungsverlaufs,
+- 5. gefasste Beschlüsse und Abstimmungsergebnisse sowie
+- 6. Name und Unterschrift der Protokollführerin oder des Protokollführers.
+Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen und Datensicherheitsmaßnahmen gemäß § 65 Abs. 3 drei Jahre ab dem Jahr, in dem das Protokoll geführt oder die Aufzeichnung stattgefunden hat, aufzubewahren. Protokolle über Beschlüsse mit Wirksamkeit für die Zukunft sind drei Jahre über das Enden der Wirksamkeit des Beschlusses aufzubewahren.
+(3) § 65 Abs. 3, 5 und 6 ist auf Prüfungsprotokolle gemäß Abs. 1 sowie auf Besprechungsprotokolle und Aufzeichnungen gemäß Abs. 2 anzuwenden.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12126992","since":"1997-03-01"} -->
