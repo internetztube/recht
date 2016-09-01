@@ -281,12 +281,20 @@ Im Zeitpunkte des Inkrafttretens dieses Bundesgesetzes bestehende Privatschulen,
 (2) Die im Abs. 1 genannten Schulen gelten als mit dem Öffentlichkeitsrecht im Sinne dieses Bundesgesetzes ausgestattet.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40138445","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 27","id":"NOR40182245","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **§ 27.**
 (1) Bereits vor Inkrafttreten dieses Bundesgesetzes vom Bund an Privatschulen gewährte Subventionen zum Personalaufwand, die in diesem Zeitpunkt noch aufrecht sind, sowie im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Verträge über die Subventionierung von Privatschulen werden durch dieses Bundesgesetz nicht berührt. Diese Subventionen sind jedoch auf Subventionen nach diesem Bundesgesetz anzurechnen.
 (2) Für das Öffentliche Gymnasium der Stiftung „Theresianische Akademie“ in Wien hat der Bund als Subvention weiterhin den gesamten Personalaufwand für Lehrer einschließlich des Direktors durch Zuweisung von Bundeslehrern oder Bundesvertragslehrern an diese Schule unter Bedachtnahme auf die Bestimmung des § 21 Abs. 3 zweiter Satz zu gewähren.
 (3) Bei Führung einer privaten Hauptschule als private Neue Mittelschule ist vom Fortbestand der Schule auszugehen. Für diese private Hauptschule bestehende Bescheide und Bewilligungen erstrecken sich auf die private Neue Mittelschule.
+(4) Bei Führung
+- 1. einer privaten Haushaltungsschule als private einjährige Fachschule für wirtschaftliche Berufe,
+- 2. einer privaten Hauswirtschaftsschule als private zweijährige Fachschule für wirtschaftliche Berufe,
+- 3. einer privaten Bildungsanstalt für Kindergartenpädagogik als private Bildungsanstalt für Elementarpädagogik,
+- 4. eines privaten Kollegs für Kindergartenpädagogik als privates Kolleg für Elementarpädagogik,
+- 5. eines privaten Lehrgangs für Sonderkindergartenpädagogik als privaten Lehrgang für Inklusive Elementarpädagogik oder
+- 6. eines privaten Lehrgangs zur Ausbildung von Erziehern zu Sondererziehern als privaten Lehrgang für Inklusive Sozialpädagogik
+ist vom Fortbestand der Schule auszugehen. Für diese privaten Schulen bestehende Bescheide und Bewilligungen erstrecken sich auf die private Schule gemäß der gesetzlichen Neubezeichnung.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12118609","since":"1962-11-01"} -->
