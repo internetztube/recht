@@ -13,36 +13,41 @@ language_status: "official"
 # Aufbewahrungsfristen von in Schulen zu führenden Aufzeichnungen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12120462","since":"1978-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR40199377","since":"2016-09-01","amended_by":"BGBl. II Nr. 350/2017"} -->
 
-§ 1. Es sind aufzubewahren:
+**Aufbewahrungsfristen**
+§ 1. Es sind folgende Protokolle und Aufzeichnungen, die bis zum Ablauf des 31. August 2016 angefertigt wurden, aufzubewahren:
 - a) Schülerstammblätter sechzig Jahre nach der letzten Eintragung;
 - b) Klassenbücher drei Jahre nach Ende des betreffenden Schuljahres;
-- c) Prüfungsprotokolle über Prüfungen gemäß § 3 Abs. 6, §§ 6 bis 8, § 20 Abs. 2 bis 4, § 23, § 26 Abs. 2, § 29 Abs. 5, § 30 Abs. 3 und 4 sowie § 71 Abs. 5 des Schulunterrichtsgesetzes drei Jahre nach abgelegter Prüfung;
+- c) Prüfungsprotokolle über Prüfungen gemäß § 3 Abs. 6, §§ 6 bis 8, § 20 Abs. 2 bis 4, § 23, § 29 Abs. 5 sowie § 71 Abs. 5 des Schulunterrichtsgesetzes (SchUG), BGBl. Nr. 472/1986, drei Jahre nach abgelegter Prüfung;
 - d) Prüfungsprotokolle über Prüfungen gemäß den §§ 34 bis 41 des Schulunterrichtsgesetzes sechzig Jahre nach Abschluß der Prüfung; Beilagen zu diesen Prüfungsprotokollen jedoch nur drei Jahre nach Abschluß der Prüfung, sofern diese nicht alleine die Prüfungsgebiete sowie die Teil- und Gesamtbeurteilungen belegen;
 - e) Prüfungsprotokolle über Externistenprüfungen
   - aa) über den Nachweis der Beherrschung des Lehrstoffes aller Unterrichtsgegenstände einer Schulstufe oder einer Schulart (Form bzw. Fachrichtung einer Schulart) sechzig Jahre nach Abschluß der Prüfung,
-  - bb) die einer Reife-, Befähigungs- oder Abschlußprüfung entsprechen sechzig Jahre nach Abschuß der Prüfung,
+  - bb) die einer Reifeprüfung oder Reife- und Befähigungsprüfung oder Reife- und Diplomprüfung oder Befähigungsprüfung oder Diplomprüfung oder Abschlussprüfung entsprechen sechzig Jahre nach Abschluss der Prüfung,
   - cc) über den Nachweis der Beherrschung des Lehrstoffes eines bestimmten Unterrichtsgegenstandes in einer bestimmten Schulstufe dreißig Jahre nach abgelegter Prüfung,
   - dd) über die nicht erfolgreiche Prüfung jedoch drei Jahre nach Abschluß der Prüfung.
 Beilagen zu den in sublit. aa bis cc genannten Prüfungen jedoch nur drei Jahre nach Abschluß der Prüfung, sofern diese nicht allein die Prüfungsgebiete sowie die Beurteilungen in den Prüfungsgebieten sowie allfällige Gesamtbeurteilungen belegen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12120463","since":"1978-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR40199378","since":"2016-09-01","amended_by":"BGBl. II Nr. 350/2017"} -->
 
+**Aufzeichnungen, die den Inhalt mehrerer in § 1 genannten Aufzeichnungen enthalten**
 § 2. Soweit eine Aufzeichnung den Inhalt mehrerer im § 1 genannter Aufzeichnungen enthält, ist die jeweils längste Aufbewahrungsfrist anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12120464","since":"1978-09-01"} -->
+<!-- {"label":"§ 3","id":"NOR40199379","since":"2016-09-01","amended_by":"BGBl. II Nr. 350/2017"} -->
 
-§ 3. Die Aufzeichnungen einer öffentlichen Pflichtschule, die aufgelassen wird, sind von jener öffentlichen Pflichtschule zur Aufbewahrung bis zum Ablauf der Aufbewahrungsfrist zu übernehmen, in deren Schulsprengel der Schulsprengel der aufzulassenden Schule im überwiegenden Ausmaß eingegliedert wird. Die Aufzeichnungen anderer Schulen, die aufgelassen werden, sind von der Schulbehörde erster Instanz zur Aufbewahrung bis zum Ablauf der Aufbewahrungsfrist zu übernehmen.
+**Auflassung einer Schule**
+§ 3. Die bis zum Ablauf des 31. August 2016 angefertigten Aufzeichnungen einer öffentlichen Pflichtschule, die aufgelassen wird, sind von jener öffentlichen Pflichtschule zur Aufbewahrung bis zum Ablauf der Aufbewahrungsfrist zu übernehmen, in deren Schulsprengel der Schulsprengel der aufzulassenden Schule im überwiegenden Ausmaß eingegliedert wird. Die bis zum Ablauf des 31. August 2016 angefertigten Aufzeichnungen anderer Schulen, die aufgelassen werden, sind von der zuständigen Schulbehörde zur Aufbewahrung bis zum Ablauf der Aufbewahrungsfrist zu übernehmen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12120465","since":"1978-09-01"} -->
+<!-- {"label":"§ 4","id":"NOR40199380","since":"2016-09-01","amended_by":"BGBl. II Nr. 350/2017"} -->
 
-§ 4. Die Festlegung der Aufbewahrungsfristen für Erziehungsbögen, Gesundheitsblätter sowie in dieser Verordnung nicht genannte Aufzeichnungen obliegt dem zuständigen Landesschulrat.
+**Aufbewahrungsfristen für in dieser Verordnung nicht genannte Aufzeichnungen**
+§ 4. Die Festlegung der Aufbewahrungsfristen für Erziehungsbögen, Gesundheitsblätter sowie in dieser Verordnung nicht genannte Aufzeichnungen, die bis zum Ablauf des 31. August 2016 angefertigt wurden, obliegt der zuständigen Schulbehörde.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12120466","since":"1978-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR40199381","since":"2016-09-01","amended_by":"BGBl. II Nr. 350/2017"} -->
 
+**In- und Außerkrafttreten**
 § 5. Diese Verordnung tritt mit 1. September 1978 in Kraft.
