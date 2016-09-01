@@ -1445,17 +1445,17 @@ Zum Auswendiglernen: Jes. 65,17
 4.4.2. Christenverfolgung in Vergangenheit und Gegenwart
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40164287","since":"2014-08-07"} -->
+<!-- {"label":"Anl. 3","id":"NOR40187266","since":"2016-09-01","amended_by":"BGBl. II Nr. 294/2016"} -->
 
 **Anlage 3**
-**LEHRPLAN FÜR DEN FREIKIRCHLICHEN RELIGIONSUNTERRICHT AN POLYTECHNISCHEN SCHULEN, SONDERSCHULEN (BERUFSVORBEREITUNGSJAHR), DER OBERSTUFE DER ALLGEMEINBILDENDEN HÖHEREN SCHULEN, BERUFSBILDENDEN MITTLEREN UND HÖHEREN SCHULEN, BILDUNGSANSTALTEN FÜR KINDERGARTENPÄDAGOGIK UND BILDUNGSANSTALTEN FÜR SOZIALPÄDAGOGIK**
+**Lehrplan für den freikirchlichen Religionsunterricht an Polytechnischen Schulen und an der 9. Stufe der Sonderschule (Berufsvorbereitungsjahr)**
 **Präambel**
-INHALT UND ANLIEGEN DES RELIGIONSUNTERRICHTS
+Inhalt und Anliegen des Religionsunterrichts
 Der freikirchliche Religionsunterricht möchte in erster Linie ein Dienst an den Schülerinnen und Schülern sowie an der Schule und somit an der Gesellschaft sein. Er hat das Anliegen, den am Unterricht Teilnehmenden den christlichen Glauben vorzustellen. Auch sollen mit Hilfe des gesellschaftsverändernden Anspruchs Jesu selbstverständlich Erachtetes in Gesellschaft, Politik, Wirtschaft usw. in Frage gestellt und neue Lösungsansätze gesucht werden.
 Glaubensüberzeugungen und ein sich daraus ergebender Lebensstil sind ein Angebot, das man wie ein Geschenk annehmen kann. Dieser Glaube ist immer wieder zu reflektieren, damit er weiterentwickelt werden kann. Dazu kann der Religionsunterricht einen wertvollen Beitrag leisten, indem sich Lernende und Lehrende gemeinsam auf den Weg begeben, neue Einsichten zu gewinnen. Vor allem die Bibel, die inhaltlich wichtigste Grundlage des freikirchlichen Religionsunterrichts, stellt eine unerlässliche Quelle der Glaubenserkenntnis dar.
 Jeder Mensch macht sich zu verschiedenen Anlässen des Lebens Gedanken über existentielle Fragen, wie nach Ursprung, möglichem Ziel und Sinn des Lebens, nach dem Grund erfahrener Ungerechtigkeit und eigener Schuldfähigkeit und Unzulänglichkeit. Der Religionsunterricht möchte den Teilnehmenden die Möglichkeit bieten, über Dinge zu sprechen, die sie unmittelbar betreffen und die vielleicht im schulischen Alltag nicht oft angesprochen werden. Dieses Sprechen beinhaltet die persönliche Betroffenheit sowie die gelebte Spiritualität und soll zu einer systematischen Theologie führen. Um nicht bloße Theorie zu bleiben, ist diese Theologie immer wieder mit den Glaubenserfahrungen einzelner Menschen zu konfrontieren. Der freikirchliche Religionsunterricht versteht den Glauben als etwas Lebendiges und Lebensveränderndes. Das reflektierende Reden über den Glauben soll befähigen, subjektiv Geglaubtes in Worte zu fassen und dies auch anderen weiterzuerzählen, um die Gesellschaft in einem positiven Sinn mitzuprägen. Wenngleich es darum geht, anderen Menschen den Grund der eigenen Hoffnung zu erklären, bleiben Gläubige dabei selbst auch Lernende. Ein Glaube ohne Demut ist demnach nicht möglich.
 Schwerpunktartig werden in den Schulstufen folgende Themen behandelt: Identitätsentwicklung, Gemeinschaftsbildung, Schöpfungsverantwortung, Bibelkunde, Spiritualität, Religionssoziologie, Religionsphilosophie, Ethik, Kirchengeschichte und Freikirchenkunde. Diese Themen kommen in den Lehrplänen der verschiedenen Schulformen vor, die Lehrpläne bauen aufeinander auf und sind miteinander inhaltlich und strukturell verbunden.
-THEMENBEREICHE UND KERNKOMPETENZEN
+Themenbereiche und Kernkompetenzen
 Der freikirchliche Religionsunterricht will neben fachlicher Kompetenz auch personale, soziale und Handlungskompetenz sowie Konfliktbewältigungs- und Friedenskompetenz vermitteln und ein Wertebewusstsein schaffen. Es ist daher auch das Anliegen des Religionsunterrichts, ein Gegenpol zu unserer leistungsorientierten Gesellschaft zu sein und besonders jene Kompetenzen zu fördern, die nicht funktional verwertet werden können. Grundlage der Beurteilung ist aber die fachliche Kompetenz.
 Personale Kompetenz: Das Vertrauen, von Gott geschaffen und geliebt zu sein, ermöglicht eine Haltung der Dankbarkeit und Zuversicht. Aus dieser Erfahrung heraus gelingt die Wertschätzung Anderer leichter. An personaler Kompetenz zuzunehmen bedeutet, dass man sich einerseits von Gottes Gnade abhängig weiß, da Gott das Wollen und das Gelingen schenkt. Andererseits ist man aber auch selbst bereit, soweit dies im Bereich der eigenen Möglichkeiten liegt, sich um ein tugendhaftes Leben zu bemühen. Zur Persönlichkeits- und Charakterentwicklung gehört auch die Kompetenz, sich als Teil einer Kultur- sowie einer Glaubenstradition zu verstehen, diese Zugehörigkeit zu reflektieren und seine eigene Position zu ermitteln. (Im Lehrplan: Identitätsentwicklung, Spiritualität, Kirchengeschichte und Freikirchenkunde, Religionsphilosophie)
 Bibelkompetenz: Für den freikirchlichen Religionsunterricht charakteristisch ist der Glaube an die Selbstoffenbarung Gottes in Jesus Christus und durch die Bibel, das Wort Gottes. Diese soll kennengelernt und in Beziehung mit dem eigenen Leben sowie mit gesellschaftlichen Herausforderungen gebracht werden. Die Kenntnis davon, sowie ein kritischer Umgang mit verschiedenen Methoden der Exegese sind dafür unerlässlich. (Im Lehrplan: Bibelkunde, Identitätsentwicklung, Spiritualität)
@@ -1464,274 +1464,975 @@ Gewissenskompetenz: Der Glaube ist eine persönliche Entscheidung des Menschen, 
 Soziale Kompetenz: Die Beziehung anderen Menschen gegenüber ist geprägt von Respekt, Wertschätzung, Nächstenliebe. Angesichts der Verschiedenheit der Menschen sollen besonders Chancengleichheit und gegenseitige Solidarität betont werden. Die Kenntnis anderer Traditionen und Überzeugungen ist dafür eine wichtige Grundvoraussetzung. (Im Lehrplan: Gemeinschaftsbildung, Religionssoziologie, Religionsphilosophie, Ethik)
 Gesellschaftspolitische Kompetenz: Der Religionsunterricht soll zu einer positiven Lebenseinstellung und zu Hoffnung ermutigen. Der Glaube soll vermittelt werden als von Gott geschenkte Offenbarung, die sich in Geschichte und Tradition entfaltet, sowie als Kontrast zur herrschenden Kultur und zur Gesellschaft. Als glaubender Mensch ist man zwar Teil der Kultur, hat aber auch den Anspruch, diese Kultur durch den Hinweis auf das gesellschaftspolitische Reformanliegen Jesu, wie es beispielsweise in der Bergpredigt gezeigt wird, herauszufordern und zu einer positiven Veränderung beizutragen. Das Verständnis der Menschenrechte, insbesondere Glaubens- und Gewissensfreiheit, ist für den freikirchlichen Religionsunterricht wesentlich und soll das Bewusstsein politischer Verantwortung wie auch demokratisches Denken fördern. Besonders der Hinweis auf die Verantwortung, einen nachhaltigen Lebensstil zu führen und künftige Generationen sowie die uns anvertraute Schöpfung mit zu berücksichtigen, wird im Religionsunterricht hervorgehoben. Damit hängt auch das Bekenntnis zur Unantastbarkeit des Lebens in all seinen Phasen zusammen. Der Glaube wird daher als Gabe, sowie als Auf-Gabe an den Menschen verstanden. (Im Lehrplan: Schöpfungsverantwortung, Ethik)
 Gemeinwohlkompetenz: Der Glaube hat immer auch einen gemeinschaftlichen Aspekt, der sich in gemeinsamen Erfahrungen in Familie, Kirchengemeinde und Schule auswirkt. In den sozialen Aufgaben des Glaubens wie Diakonie und Mission zeigt sich die Verantwortung der Gesellschaft gegenüber. Jeder Einsatz für Einzelinteressen muss immer auch das Gemeinwohl mitberücksichtigen. (Im Lehrplan: Ethik, Religionssoziologie, Religionsphilosophie)
-DIDAKTISCHE GRUNDSÄTZE UND FACHDIDAKTISCHE HINWEISE
-Der freikirchliche Religionsunterricht erfüllt einen Teil des Bildungs- und Lehrauftrags der österreichischen Schule. Es geht ihm darum, an der Entwicklung der Anlagen der Jugend nach den sittlichen, religiösen und sozialen Werten sowie nach den Werten des Wahren, Guten und Schönen durch einen ihrer Entwicklungsstufe und ihrem Bildungsweg entsprechenden Unterricht mitzuwirken (vgl. § 2 Schulorganisationsgesetz). Der Religionsunterricht soll einen wesentlichen Beitrag zur Allgemein- und Persönlichkeitsbildung der Schülerinnen und Schüler, die didaktisch und methodisch in der Mitte des Unterrichts stehen, leisten und ist daher bemüht, sie – je nach Lernvoraussetzungen, spezifischen Bedürfnissen und religiösem Vorwissen sowie Glaubenserfahrungen – differenziert und individuell zu behandeln.
+Beiträge zu den Bildungsbereichen
+Sprache und Kommunikation:
+Sprache ist das wichtigste menschliche Verständigungsmedium, zentrale Grundvoraussetzung für gelingendes Sprechen sind Wertschätzung und Respekt. Im freikirchlichen Religionsunterricht werden daher Kompetenzen wie Dialog und Kommunikation als Themen gelebter Spiritualität sowie gelebten sozialen Einsatzes behandelt.
+Mensch und Gesellschaft:
+In seinem persönlichen Glauben ist der Mensch zwar alleine vor Gott, Auswirkungen von Gewissensentscheidungen und Handlungen betreffen aber immer auch Mitwelt und Umwelt. Die Erziehung zur Gemeinwohlkompetenz ist daher dem freikirchlichen Religionsunterricht ein großes Anliegen. Das reflektierende Reden über den Glauben soll befähigen, subjektiv Geglaubtes in Worte zu fassen und dies auch anderen weiterzuerzählen, um die Gesellschaft in einem positiven Sinn mitzuprägen.
+Natur und Technik:
+Natur ist alles, worin und wodurch wir unser gegenwärtiges Leben entfalten. Natur ist aber auch Gabe des Schöpfers, der uns Menschen den Auftrag gegeben hat, Verantwortung zu übernehmen und zum Wohl der Umwelt und unserer Mitmenschen beizutragen. Technik ist Mittel und Methode, um die menschlichen Lebensbedingungen zu verbessern. Folgenabschätzung und Nachhaltigkeit sind die Prinzipien, mit denen sich jede verantwortungsvolle technische Forschung und Anwendung auseinandersetzen muss.
+Gesundheit und Bewegung:
+Der christlichen Botschaft gemäß ist Jesus gekommen, damit die Menschen das Leben in Fülle genießen können (Joh. 10:10). Einem ganzheitlich verstandenen Glaubensbegriff entspricht umfassendes Heil und Wohlergehen aller Menschen. Im freikirchlichen Religionsunterricht soll das Bewusstsein gestärkt werden, dass mit der eigenen körperlichen und seelischen Gesundheit dankbar und achtsam umzugehen ist.
+Kreativität und Gestaltung:
+Die Welt in ihrer Fülle und Schönheit ist Inspiration und Herausforderung für den Menschen, selbst kreativ tätig zu werden. Kreativ kann man im Nachahmen und vor allem im eigenständigen Gestalten sein, für beides bietet der christliche Glaube, der von Gott als dem kreativ Schöpfenden berichtet, Anregungen.
+**Didaktische Grundsätze:**
+Der freikirchliche Religionsunterricht erfüllt einen Teil des Bildungs- und Lehrauftrags der österreichischen Schule. Es geht ihm darum, an der Entwicklung der Anlagen der Jugend nach den sittlichen, religiösen und sozialen Werten sowie nach den Werten des Wahren, Guten und Schönen durch einen ihrer Entwicklungsstufe und ihrem Bildungsweg entsprechenden Unterricht mitzuwirken (Vgl. SchOG § 2). Der Religionsunterricht soll einen wesentlichen Beitrag zur Allgemein- und Persönlichkeitsbildung der Schülerinnen und Schüler, die didaktisch und methodisch in der Mitte des Unterrichts stehen, leisten und ist daher bemüht, sie – je nach Lernvoraussetzungen, spezifischen Bedürfnissen und religiösem Vorwissen sowie Glaubenserfahrungen – differenziert und individuell zu behandeln.
 Der Religionsunterricht ist in der Rolle eines Bindeglieds zwischen Elternhaus, Kirchengemeinde und Schule, es geht ihm um einen ganzheitlich verstandenen Glaubensbegriff, der stets das Wohl des Kindes im Blick zu haben versucht. Religion zu unterrichten bedeutet immer auch eine Auseinandersetzung mit dem sich ändernden gesellschaftlichen Umfeld sowie mit Fragen der christlichen Identität und des Dialogs. Darüber hinaus möchte der Religionsunterricht auch zur Umsetzung des Gelernten in gelebter Spiritualität einladen.
 Ein besonderes Charakteristikum des freikirchlichen Religionsunterrichts ist seine Identität durch Gemeinsames und Verbindendes, aber auch durch Unterschiedliches, das sich durch die Schwerpunkte der einzelnen Bünde der „Freikirchen in Österreich“ ergibt. Der Religionsunterricht möchte diese Einheit in der Vielfalt reflektieren, die jungen Menschen mit ihrer jeweils eigenen Tradition vertraut machen und einen Beitrag zur Bildung dieser umfassenden christlichen Identität leisten.
 Die Inhalte und die Kompetenzen der in der Folge angeführten Lehrpläne entsprechen formalen Richtlinien. Die Glaubensgrundsätze, wie sie kompakt in der Verfassung der „Freikirchen Österreichs“ zu finden sind, sind hingegen inhaltliche Festschreibungen. Die Lehrpläne des freikirchlichen Religionsunterrichts möchten Kompetenzen und Grundsätze miteinander kombinieren. Jedes Themengebiet des Lehrplans eines jeweiligen Schuljahres wird – zumindest zum Teil – behandelt, bei den Unterkapiteln sind durch die Lehrkräfte nach eigenem Ermessen Schwerpunkte zu setzen. Je nach Umfang des Religionsunterrichts pro Klasse und je nach Schulform sind spezifische Schwerpunktsetzungen und Differenzierungen pädagogisch sinnvoll, weshalb sie ausdrücklich zu begrüßen sind.
 Die „Freikirchen in Österreich“ sind sich bei der Nennung all dieser Ziele bewusst, dass die angeführten Anliegen und Grundsätze selbst auf vieles hinweisen, was es erst zu erreichen gilt. Besonders die Hoffnung auf das Gelingen und das Vertrauen auf Gottes Hilfe sei aber eine Ermutigung dafür, das Gute unermüdlich zu suchen und sich daran zu beteiligen, dass die Welt etwas schöner, besser und gerechter wird.
-9. bis 12./13. SCHULSTUFE
-Die folgenden Themenbereiche sind jeweils in die 4 Kategorien (Identität, Gemeinschaft, Schöpfung, Glaube) eingeordnet, die bereits den Lehrplan der Sekundarstufe I strukturieren. Ein Teil der Themen kann im Rahmen der Ausbildung an berufsbildenden höheren Schulen sowie den Bildungsanstalten für Kindergartenpädagogik und für Sozialpädagogik auch der 13. Schulstufe zugeordnet werden.
-Die verschiedenen Schulstufen der Sekundarstufe II bringen ihre eigenen Fragen mit sich, die die Jahrgangsüberschriften im Lehrplan des freikirchlichen Religionsunterrichts bilden. Die einzelnen Themen der jeweiligen Schulstufen wollen dabei von der Lebenswirklichkeit der Jugendlichen ausgehen und diese explizit zum Thema machen:
-- 9. Schulstufe: Auf der Suche nach Identität
-- 10. Schulstufe: Auf der Suche nach Freiheit
-- 11. Schulstufe: Auf der Suche nach Bedeutung
-- 12. Schulstufe: Auf der Suche nach Bestimmung
-Aus dieser fragenden und suchenden Herangehensweise ergibt sich eine besondere Wertschätzung für die im Unterricht zu entdeckenden Antworten. Dies entspricht der allgemeinen Tendenz in der Pädagogik, bei den Lernenden anzusetzen. Nicht die Wiedergabe von Inhalten, sondern die Kompetenz, den persönlichen Weg zu diesen Inhalten selbst zu erarbeiten, steht hier im Mittelpunkt. Das Verhältnis zwischen Lehrenden und Lernenden ist ein dialogisch-begleitendes. In diesem Alter bekommt der persönliche Glaube eine neue Bedeutung, weshalb besonders die Jugendlichen dieser Schulstufen eingeladen werden, die Bibel selbst kennenzulernen.
-In diesem Lehrplan geht es darum, unter den Hauptkapiteln folgende Kompetenzen schwerpunktartig zu vermitteln:
-1. GOTT ist Liebe – für mich! Identität entwickeln
-1.1. Entwicklung von Persönlichkeit und Selbstwertgefühl reflektieren und verstehen lernen
-1.2. Eigene Weltsichten und Werthaltungen benennen, hinterfragen und mit jenen der Bibel sowie der christlichen Tradition vergleichen
-1.3. Fragen, die Umstände des Lebens an uns stellen, identifizieren und beurteilen
-1.4. Leiblichkeit in der Spannung zwischen Identität und Veränderung reflektieren und Verantwortung als Voraussetzung gelingender Sexualität verstehen
-2. GOTT liebt uns alle! In Gemeinschaft leben
-2.1. Gemeinschaft als Gelegenheit für Dialog und Solidarität erfahren
-2.2. Einheit und Vielfalt christlicher Ausdrucksformen kennen und schätzen lernen
-3. GOTT liebt diese Welt! Verantwortung für Seine Schöpfung
-3.1. Schöpfungsverantwortung als Voraussetzung für gelingendes Leben erfahren
-3.2. Die Bedeutung von Lebensschutz für umfassende Spiritualität erfassen
-4. GOTT liebt Seine Kinder! Wir sind zum Glauben eingeladen
-4.1. Die Bibel als inspiriertes Buch und als Grundlage des christlichen Glaubens kennenlernen
-4.2. Die Bibel als Wegweiser für das eigene Leben entdecken
-4.3. Die Bedeutung kleiner Schritte und großer Träume für authentische Spiritualität schätzen lernen
-4.4. Andere Religionen und Grundlagen des Dialogs kennenlernen
-9. SCHULSTUFE:
-JAHRESTHEMA: AUF DER SUCHE NACH IDENTITÄT
-1. GOTT ist Liebe – für mich! Identität entwickeln
-1.1. Entwicklung von Persönlichkeit und Selbstwertgefühl
-1.1.1. Die Frage nach dem (Un)Sinn des Lebens
-1.1.2. Suche nach Orientierung und eigener Identität, Veränderung des eigenen Körpers
-1.1.3. Bewusstsein für die eigene Suche nach Sinn und deren Ausdrucksformen
-1.1.4. Jede Person als Schöpfung Gottes
-1.1.5. Neue Identität durch Christus
-1.2. Weltsichten
-1.2.1. Esoterik, Okkultismus, Spiritismus
-1.2.2. Verschiedene Idealbilder, Vorbilder und Idole
-1.3. Lebensfragen
-1.3.1. Erfahrung von Glück und Leid, Trennung und Verlust, Niederlage und Sieg
-1.3.2. Kommunikation und wesentliche Aspekte der Gesprächskultur
-1.3.3. Informations- und Kommunikationstechnologie
-1.3.4. Genussfähigkeit und Suchtverhalten
-1.4. Geschlechteridentität und Sexualität
-1.4.1. Veränderung des eigenen Körpers, Bedeutung von Sinnen und Sinnlichkeit
-1.4.2. Orientierungssuche in Freundschaft, Sexualität und Partnerschaft
-1.4.3. Beziehungen als kostbare Gaben
-2. GOTT liebt uns alle! In Gemeinschaft leben
-2.1. Ethik in Gemeinschaft
-2.1.1. Beziehungen, verschiedene Rollen des Individuums in der Gesellschaft (Familie, Peers, Schule, Gemeinde, Jugendgruppe, Vereine, Konsument, Staatsbürger, Rechtsperson, etc.)
-2.1.2. Autoritäten, Hierarchien, Rolle des Staates im persönlichen Leben des Individuums
-2.2. Christliche Identität
-2.2.1. Bündnisgemeinschaft „Freikirchen in Österreich“: Verfassung und Organisation
-2.2.2. Einzelne Bündnisgemeinschaften im Überblick, Strukturen der einzelnen Bünde
-2.2.3. Rechtssituation der „Freikirchen in Österreich“, Trennung von Kirche und Staat in Österreich
-2.2.4. Gemeinsame Glaubensgrundlagen im Überblick
-2.2.5. Andere christliche Konfessionen: Gemeinsamkeiten und Besonderheiten
-2.2.6. Kirchengeschichte: von den Anfängen bis zum karolingischen Kaiserreich
-3. GOTT liebt diese Welt! Verantwortung für Seine Schöpfung
-3.1. Bewahrung der Schöpfung
-3.1.1. Schöpfung, Geschöpfe
-3.1.2. Erfahrungen und Auseinandersetzung mit der Natur; ökonomischer, ökologischer und sozialer Fortschritt; Chancen und Gefahren des Fortschritts
-3.1.3. Grenzen des Wachstums, nachhaltige Entwicklungen, Machbarkeitswahn
-3.1.4. Konsum und Umweltverhalten, Umgang mit Geld und Gütern, Verteilung des Reichtums in der Welt
-3.1.5. Aufteilung der Welt in unterschiedliche ökonomische Zonen und damit verbundene Probleme
-3.2. Ethik für das Leben
-3.2.1. Tierethik
-3.2.2. Wirtschaftssysteme (Kapitalismus, Kommunismus und der „Dritte Weg der christlichen Sozialreform“)
-3.2.3. Verhältnis von Glauben und Wissen
-4. GOTT liebt Seine Kinder! Wir sind zum Glauben eingeladen
-4.1. Grundlage Bibel
-4.1.1. Gottesvorstellungen und Namen Gottes, das 1. Gebot: Idealbilder und Götzen damals und heute
-4.1.2. Der Monotheismus des AT als historisch-kulturelles und als spirituelles Phänomen; Polytheismus in Kulturen des Altertums (insbesondere Zeugnisse aus dem AT und die griechisch-römische Götterwelt)
-4.1.3. Israel zur Zeit Jesu
-4.2. Leben mit der Bibel
-4.2.1. AT: der Messias und entsprechende Aussagen von Propheten
-4.2.2. NT: Jesus Christus, als Messias und Erlöser: damals und heute
-4.2.3. Nachfolge Jesu, Bekehrung und Taufe
-4.2.4. Lebensbilder: die Apostel und die Zeug(inn)en des Lebens und Wirkens Jesu
-4.3. Spiritualität
-4.3.1. Persönliche Erfahrungen in der Nachfolge Jesu; Bedeutung des individuellen Glaubenszeugnisses
-4.4. Christentum und andere Religionen
-4.4.1. Unterschiedliche Erscheinungsformen und Funktionen von Religion und Weltanschauung
-4.4.2. Religionen der Welt
-4.4.3. Religion, Konfession, Kirche und Glaube
-4.4.4. Judentum, Geschichte des Judentums in der Diaspora, Antisemitismus, Shoah
-5. Jahreslektüre
-5.1. AT: Gesetzesbücher (5 Bücher Mose)
-5.2. NT: synoptische Evangelien
-10. SCHULSTUFE:
-JAHRESTHEMA: AUF DER SUCHE NACH FREIHEIT
-1. GOTT ist Liebe – für mich! Identität entwickeln
-1.1. Entwicklung von Persönlichkeit und Selbstwertgefühl
-1.1.1. Identität suchen durch Freiheitsideale (ausprobieren, Grenzen überschreiten)
-1.1.2. Unterschiedliche Qualität von Sinnangeboten
-1.1.3. Individuelle sowie biblische Wertvorstellungen, das Gewissen, Gut und Böse; Umgang mit Verantwortung
-1.1.4. Abhängigkeiten und sozial verantwortete Selbstbestimmung
-1.2. Weltsichten
-1.2.1. Sinnfrage, Sinnverlust und Sinnlosigkeit
-1.2.2. Wahrnehmung, Urteilsbildung, verantwortliches Handeln
-1.2.3. Ethik und Moral allgemein, verschiedene Möglichkeiten ethischen Denkens (zB Pflichtethik, Utilitarismus, etc.), ethische Argumentationsarten
-1.3. Lebensfragen
-1.3.1. Freiheiten und Zwänge in der Lebenswelt Jugendlicher
-1.3.2. Lebensfreude, Sehnsüchte, Wünsche, Glück – Erfahrungen und Glücksvorstellungen, Hedonismus
-1.3.3. Krisen und Schicksalsschläge, Ängste, Suizid
-1.3.4. Symbole der Lebenssituation Jugendlicher, Rituale, Initiationsriten
-1.3.5. Kunst und künstlerische Tätigkeit als Ausdrucksformen des Lebens, religiöse Themen in der Kunst, künstlerische Gestaltung kirchlicher Bereiche – Unterschiede in einzelnen christlichen Konfessionen bzw. in den Weltreligionen
-1.3.6. Aggression, Gewalt und Gewaltlosigkeit, Konflikte und Konfliktbewältigung, Krieg und Frieden
-1.4. Geschlechteridentität und Sexualität
-1.4.1. Umgang mit der eigenen Sexualität, Verantwortung für den (die) Partner(in), biblische Lehre darüber
-2. GOTT liebt uns alle! In Gemeinschaft leben
-2.1. Ethik in Gemeinschaft
-2.1.1. Jugendkulturen, Trends, Szenen
-2.1.2. Religiöse Sondergemeinschaften, Sekten, Zivilreligion
-2.1.3. Funktionalisierte Formen der Religiosität, Aberglaube
-2.1.4. Begegnung mit dem Fremden – Vorurteile, Sündenbockmechanismen, Rassismus, Antisemitismus
-2.1.5. Multikulturelle und religiös-plurale Formen des Zusammenlebens in der Gesellschaft
-2.1.6. Humanismus, Menschenrechte, Zivilcourage und humanitäres Engagement
-2.2. Christliche Identität
-2.2.1. Gemeinde als Organisationsform und soziales Modell, christliches Leben in der Gemeinde
-2.2.2. Arbeit der Diakonie und kirchliche Entwicklungszusammenarbeit, Motivation für christliches Engagement, verschiedene Formen der Mission
-2.2.3. Kirchengeschichte: Kirche und Reformbewegungen im Mittelalter (Orden, Klöster, Armutsbewegung, Franziskus), Vor-Reformation (Waldenser, Wyclif, Hus), Reformation (Luther, Zwingli, Calvin) und Täuferbewegung
-3. GOTT liebt diese Welt! Verantwortung für Seine Schöpfung
-3.1. Bewahrung der Schöpfung
-3.1.1. Würde des Menschen und Schutz des Lebens als Grundlagen für das Zusammenleben
-3.1.2. Leben mit Einschränkungen und Behinderungen
-3.1.3. Formen alternativer und naturbezogener Lebensführung
-3.2. Ethik für das Leben
-3.2.1. Wichtige Aspekte der Umwelt-, Sozial- und Medizinethik
-4. GOTT liebt Seine Kinder! Wir sind zum Glauben eingeladen
-4.1. Grundlage Bibel
-4.1.1. Buch Ruth und Hohelied Salomos;
-4.1.2. Geschichtliche Bücher im AT und NT, insbesondere Apostelgeschichte
-4.1.3. Bedeutung der Bibel als Textsammlung, Erkenntnisquelle und Selbstoffenbarung Gottes
-4.1.4. Der Heilige Geist und sein Wirken in der Apg. und heute: die Charismen und die Geistestaufe
-4.2. Leben mit der Bibel
-4.2.1. Liebe (im Sinne der Partnerschaft) in der Bibel
-4.2.2. Liebe als Agape, Philia und Eros; Liebesgebot Jesu; Feindesliebe; 1. Korinther 13
-4.2.3. Gemeinde als Leib Christi, Apostolisches Glaubensbekenntnis
-4.2.4. Allgemeines Priestertum, Gemeinschaft der Heiligen, Missionsauftrag
-4.2.5. Die Frage nach der Rechtfertigung
-4.2.6. Konfrontation mit dem Tod, Begräbnisrituale, Jenseitsvorstellungen, Auferstehung
-4.2.7. Weltuntergang und Endzeiterwartung
-4.3. Spiritualität
-4.3.1. Relevanz eines persönlichen Glaubenslebens
-4.3.2. Relevanz der biblischen Neugeburt (Joh. 3); Entmythologisierung des Kinderglaubens
-4.4. Christentum und andere Religionen
-4.4.1. Islam
-5. Jahreslektüre
-5.1. AT: Geschichtsbücher
-5.2. NT: Johannes-Evangelium und Apostelgeschichte
-11. SCHULSTUFE:
-JAHRESTHEMA: AUF DER SUCHE NACH BEDEUTUNG
-1. GOTT ist Liebe – für mich! Identität entwickeln
-1.1. Entwicklung von Persönlichkeit und Selbstwertgefühl
-1.1.1. Reifungsprozesse, Adoleszenz
-1.1.2. Persönlichkeitsmodelle; der Wunsch, anders zu sein
-1.1.3. Selbstkonzept, Ichfindung in der Spannung zwischen Selbstwertgefühl und Geltungsdrang
-1.2. Weltsichten
-1.2.1. Umgang mit Kritik, Zweifel und Fehlern
-1.2.2. Das Phänomen des Bösen
-1.3. Lebensfragen
-1.3.1. Erlösungsangebote der Jugendkultur
-1.3.2. Umgang mit Tabus
-1.3.3. Be- und Entschleunigung, Leistung und Leistungsdruck
-1.4. Geschlechteridentität und Sexualität
-1.4.1. Männer und Frauen zwischen Geschlecht und gesellschaftlicher Erwartung, Feminismus, Gender-Studies
-1.4.2. Verantwortungsbewusster Umgang mit sexuellen Wünschen und Bedürfnissen
-2. GOTT liebt uns alle! In Gemeinschaft leben
-2.1. Ethik in Gemeinschaft
-2.1.1. Sondergemeinschaften und Kirchen, lebensfördernde und einengende religiöse Wege
-2.1.2. Fundamentalismus im religiösen, politischen und gesellschaftlichen Bereich
-2.1.3. Fragen nach der Gerechtigkeit im persönlichen, sozialen und globalen Leben, Initiativen zur Überwindung der Ungerechtigkeit, Visionen gerechten Zusammenlebens
-2.1.4. Säkularisierung und Aufklärung
-2.1.5. Politische Strömungen: Sozialismus, Kommunismus, Liberalismus, Nationalismus
-2.1.6. Sozialethik und Widerstand, gesellschaftliche Solidarität
-2.1.7. Gesellschaftsverträge und Utopien; Staat, Rechte und Pflichten des Individuums
-2.1.8. Vergebung und Versöhnung
-2.2. Christliche Identität
-2.2.1. Kirchengeschichte: 16. bis 19. Jahrhundert, Erweckungsbewegungen
-2.2.2. Bedeutende Theologen und Persönlichkeiten in der Geschichte der Freikirchen
-2.2.3. Herrnhuter Brüdergemeine
-3. GOTT liebt diese Welt! Verantwortung für Seine Schöpfung
-3.1. Bewahrung der Schöpfung
-3.1.1. Umgang mit der Natur und ihren Ressourcen, Raubbau und Umweltprobleme; Technisierung und Industrialisierung, Mobilität und Verkehr
-3.1.2. Klimawandel als Herausforderung der Gegenwart
-3.2. Ethik für das Leben
-3.2.1. Mythen der Menschwerdung
-3.2.2. Naturreligionen
-3.2.3. Darwinismus, Evolutionstheorie und biblische Schöpfung, Theorie von Teilhard de Jardin
-3.2.4. Verschiedene Bereiche der Technik-Ethik: Gentechnik, Biotechnik, Reproduktionstechnik, Informationstechnologie
-3.2.5. Wirtschaftstheorien und –modelle, Ethik in der Wirtschaft
-3.2.6. Gefährdung der Würde des Lebens
-4. GOTT liebt Seine Kinder! Wir sind zum Glauben eingeladen
-4.1. Grundlage Bibel
-4.1.1. Entstehung und Bedeutung der Bibel als Textsammlung
-4.1.2. Zugänge und Möglichkeiten der Textauslegung: Interpretation, Exegese, Hermeneutik; die Bedeutung der Inspiration der Bibel
-4.2. Leben mit der Bibel
-4.2.1. AT: Dekalog und andere Rechtssysteme bzw. Regulationen (religiös und säkular)
-4.2.2. NT: die Bergpredigt, das Revolutionäre an der Botschaft Jesu (religiös und säkular)
-4.2.3. Biblisches Menschenbild, Seele und Geist als untrennbare Bestandteile der Persönlichkeit
-4.2.4. Schuld und Sünde – (nicht)religiöse Bewältigungsversuche
-4.2.5. Religionskritik, Theologie als Wissenschaft, bedeutende Theologen der Kirchengeschichte
-4.3. Spiritualität
-4.3.1. Mystische und spirituelle Traditionen, Heiligung
-4.4. Christentum und andere Religionen
-4.4.1. Hinduismus, Buddhismus, Taoismus, Konfuzianismus
-5. Jahreslektüre
-5.1. AT: Weisheitsbücher
-5.2. NT: Paulinische Briefe
-12. SCHULSTUFE:
-JAHRESTHEMA: AUF DER SUCHE NACH BESTIMMUNG
-1. GOTT ist Liebe – für mich! Identität entwickeln
-1.1. Entwicklung von Persönlichkeit und Selbstwertgefühl
-1.1.1. Aufbrüche und Umbrüche: erwachsen werden in der Spannung zwischen Reife und Neuanfang
-1.1.2. Frage nach den Zielen im Leben
-1.1.3. Philosophische, psychologische und soziologische Menschenbilder mit christlichen in Beziehung setzen
-1.1.4. Eigene Lebensentwürfe
-1.1.5. Verständnisebenen der Wirklichkeit (Mythos, Wahrheit, Symbole, Realität und Virtualität)
-1.2. Weltsichten
-1.2.1. Berufsethik, eigene berufliche Zukunft
-1.3. Lebensfragen
-1.3.1. Arbeit, neue Formen der Arbeit
-1.3.2. Zukunftsentwürfe, Utopien und Apokalypsen
-1.4. Geschlechteridentität und Sexualität
-1.4.1. Vielfalt familiären Zusammenlebens, individuelle Familienplanung
-1.4.2. Partnerschaft, Wunschvorstellungen und Wirklichkeit
-1.4.3. Aktuelle Diskussion über geschlechtsspezifische Lebensstile
-1.4.4. Ehe und Familie aus biblischer Sicht
-2. GOTT liebt uns alle! In Gemeinschaft leben
-2.1. Ethik in Gemeinschaft
-2.1.1. Beitrag des Christentums zur Entwicklung von Zivilisation, Kunst und Kultur
-2.1.2. Wesentliche ideologische Systeme der Gegenwart und ihre Dynamik, Faschismus und Totalitarismus, Demokratie, Pluralismus, Relativismus
-2.1.3. Wertewandel in der postindustriellen Gesellschaft, zB Kultur des Infotainments, Synkretismus
-2.1.4. Erscheinungsformen des Atheismus
-2.2. Christliche Identität
-2.2.1. Moderne gesellschaftliche Tendenzen und Trends im Bereich der Religionen
-2.2.2. Dialog mit anderen Religionen
-2.2.3. Rolle der Freikirchen als gesellschaftlicher Faktor in Österreich
-2.2.4. Kirchengeschichte: 20. und 21. Jahrhundert
-2.2.5. Glaubensvorbilder, Märtyrer und Heilige in dieser Zeit
-3. GOTT liebt diese Welt! Verantwortung für Seine Schöpfung
-3.1. Bewahrung der Schöpfung
-3.1.1. Verantwortung der Wissenschaft, Fortschrittsdenken, Machbarkeitswahn versus Zukunftsangst
-3.1.2. Umgang mit Atomenergie, aktuelle Aspekte naturwissenschaftlicher Forschung
-3.2. Ethik für das Leben
-3.2.1. Alternative Modelle im naturwissenschaftlichen, sozialen, ökologischen, ökonomischen Bereich
-3.2.2. Gewaltlosigkeit und Frieden mit der gesamten Schöpfung als Lebensprinzipien
-4. GOTT liebt Seine Kinder! Wir sind zum Glauben eingeladen
-4.1. Grundlage Bibel
-4.1.1. Psalmen, Klagelieder und Sprüche als Spiegelbild des persönlichen Glaubenslebens und der alltäglichen Lebensführung; Psalmen als prophetische Texte
-4.2. Leben mit der Bibel
-4.2.1. Veränderung eigener Gottesvorstellungen, Frage nach der Beweisbarkeit Gottes
-4.2.2. Herausforderung Atheismus und christliche Antworten
-4.2.3. Gegensatz von Gut und Böse im biblischen Kontext, Theodizee (Frage nach dem Leid, dem Bösen, etc.)
-4.2.4. Gebrauch und Missbrauch religiöser Ausdrucksformen
-4.2.5. AT: Propheten – Gesellschaftsverantwortung und Zivilcourage
-4.2.6. NT: Offenbarung
-4.3. Spiritualität
-4.3.1. Eigene Glaubenserfahrungen bezeugen
-4.4. Christentum und andere Religionen
-4.4.1. Weltethos
-4.4.2. Christenverfolgung in Geschichte und Gegenwart
-5. Jahreslektüre
-5.1. AT: Prophetenbücher
-5.2. NT: Nicht-paulinische Briefe und Offenbarung
+**Bildungs- und Lehraufgabe, Lehrstoff:**
+Inhaltsbezogene Kompetenzen
+Kompetenzdimension Menschen und ihre Lebensorientierung
+A Wahrnehmen/ Beschreiben
+Bewusstsein entwickeln für:
+- – die Frage nach dem (Un)Sinn des Lebens
+- – die eigene Suche nach Orientierung und eigener Identität, Veränderung des eigenen Körpers; nach Sinn und deren Ausdrucksformen
+- – jede Person als Schöpfung Gottes
+- – die neue Identität durch Christus
+- – Beziehungen als kostbare Gaben
+Benennen:
+- – der Erfahrung von Glück und Leid, Trennung und Verlust, Niederlage und Sieg
+- – der eigenen Orientierungssuche in Freundschaft, Sexualität und Partnerschaft
+- – persönlicher Erfahrungen in der Nachfolge Jesu
+B Verstehen/ Deuten
+Problembewusstsein entwickeln für:
+- – die Gefahren der Informations- und Kommunikationstechnologie; der Genussfähigkeit und des Suchtverhaltens; von Esoterik, Okkultismus, Spiritismus
+Auseinandersetzen mit:
+- – Beziehungen, verschiedenen Rollen des Individuums in der Gesellschaft (Familie, Peers, Schule, Gemeinde, Jugendgruppe, Vereine, Konsument, Staatsbürger, Rechtsperson, etc.); verschiedenen Idealbildern, Vorbildern und Idolen
+D Kommunizieren/ (Be)urteilen
+Reflektieren über:
+- – die Bedeutung des individuellen Glaubenszeugnisses
+- – eigene Kommunikation und wesentliche Aspekte der Gesprächskultur
+Kompetenzdimension Gelehrte und gelebte Bezugsreligion
+A Wahrnehmen/ Beschreiben
+Kennen und darstellen:
+- – der Verfassung und Organisation der Bündnisgemeinschaft „Freikirchen in Österreich“
+- – der einzelnen Bündnisgemeinschaften im Überblick und der Strukturen der einzelnen Bünde
+- – der Rechtssituation der „Freikirchen in Österreich“
+- – gemeinsamer Glaubensgrundlagen im Überblick
+Lektüre:
+- – 5 Mosebücher und synoptische Evangelien
+B Verstehen/ Deuten
+Einordnen:
+- – der Kirchengeschichte: von den Anfängen bis zum karolingischen Kaiserreich
+Nennen und erklären:
+- – der Vielfalt der biblischen Gottesvorstellungen und Namen Gottes sowie des 1. Gebots
+- – des Monotheismus des AT als historisch-kulturelles und als spirituelles Phänomen; Polytheismus in Kulturen des Altertums (insbesondere Zeugnisse aus dem AT und die griechisch-römische Götterwelt)
+- – Israel zur Zeit Jesu (religiöse Gruppierungen)
+Verstehen und Deuten von biblischen Aussagen:
+- – aus dem AT: der Messias und entsprechende Aussagen von Propheten
+- – aus dem NT: Jesus Christus, als Messias und Erlöser: damals und heute
+- – zur Nachfolge Jesu, Bekehrung und Taufe
+D Kommunizieren/ (Be)urteilen
+Unterscheiden von:
+- – Idealbildern und Götzen im biblischen Kontext und heute
+C Gestalten/ handeln
+Anwenden:
+- – biblischer Lebensbilder als Vorbilder christlichen Glaubens und für die persönliche Nachfolge: die Apostel und die Zeug(inn)en des Lebens und Wirkens Jesu
+Kompetenzdimension Religion in Gesellschaft und Kultur
+B Verstehen/ Deuten
+Problembewusstsein entwickeln für:
+- – Autoritäten, Hierarchien und die Rolle des Staates im persönlichen Leben des Individuums
+- – Erfahrungen und Auseinandersetzung mit der Natur; ökonomischer, ökologischer und sozialer Fortschritt; Chancen und Gefahren des Fortschritts
+- – Grenzen des Wachstums, nachhaltige Entwicklungen, Machbarkeitswahn
+- – Aufteilung der Welt in unterschiedliche ökonomische Zonen und damit verbundene Probleme
+- – Wirtschaftssysteme (Kapitalismus, Kommunismus und der „Dritte Weg der christlichen Sozialreform“)
+- – Verteilung des Reichtums in der Welt
+- – Verhältnis von Glauben und Wissen
+D Kommunizieren/ (Be)urteilen
+Stellung beziehen zum Thema:
+- – Schöpfer und Schöpfung/ Geschöpfe
+- – Tierethik
+- – Ethik für das Leben
+C Gestalten/ Handeln + E Teilhaben/ entscheiden
+Achtsamkeit und Sensibilität aneignen:
+- – im Konsum- und Umweltverhalten, Umgang mit Geld und Gütern
+- – Beziehungen, verschiedene Rollen des Individuums in der Gesellschaft (Familie, Peers, Schule, Gemeinde, Jugendgruppe, Vereine, Konsument, Staatsbürger, Rechtsperson, etc.)
+Kompetenzdimension Religiöse und weltanschauliche Vielfalt
+A Wahrnehmen/ Beschreiben + B Verstehen/ Deuten
+Kennen und unterscheiden:
+- – anderer christlicher Konfessionen, deren Gemeinsamkeiten und Besonderheiten
+Erläutern:
+- – der Trennung von Kirche und Staat in Österreich
+A Wahrnehmen/ Beschreiben
+Kennen und darstellen:
+- – unterschiedlicher Erscheinungsformen und Funktionen von Religion und Weltanschauung
+- – der Religionen der Welt
+- – der wichtigsten religiösen Riten und Gebräuche des Judentums heute, aufbauend auf den alttestamentlichen Schriften
+B Verstehen/ Deuten + D Kommunizieren/ (Be)urteilen
+(An)erkennen:
+- – des alttestamentlichen Judentums als Grundlage für das Christentum
+Vergleichen und in Beziehung setzen:
+- – des alttestamentlichen Judentums mit dem Christentum
+Reflektieren und (kritisch) beurteilen:
+- – der Geschichte des Judentums in der Diaspora, von Antisemitismus und Shoah
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"NOR40187267","since":"2016-09-01","amended_by":"BGBl. II Nr. 294/2016"} -->
+
+**Anlage 4**
+**Lehrplan für den freikirchlichen Religionsunterricht an Berufsschulen**
+**Präambel**
+Inhalt und Anliegen des Religionsunterrichts
+Der freikirchliche Religionsunterricht möchte in erster Linie ein Dienst an den Schülerinnen und Schülern sowie an der Schule und somit an der Gesellschaft sein. Er hat das Anliegen, den am Unterricht Teilnehmenden den christlichen Glauben vorzustellen. Auch sollen mit Hilfe des gesellschaftsverändernden Anspruchs Jesu selbstverständlich Erachtetes in Gesellschaft, Politik, Wirtschaft usw. in Frage gestellt und neue Lösungsansätze gesucht werden.
+Glaubensüberzeugungen und ein sich daraus ergebender Lebensstil sind ein Angebot, das man wie ein Geschenk annehmen kann. Dieser Glaube ist immer wieder zu reflektieren, damit er weiterentwickelt werden kann. Dazu kann der Religionsunterricht einen wertvollen Beitrag leisten, indem sich Lernende und Lehrende gemeinsam auf den Weg begeben, neue Einsichten zu gewinnen. Vor allem die Bibel, die inhaltlich wichtigste Grundlage des freikirchlichen Religionsunterrichts, stellt eine unerlässliche Quelle der Glaubenserkenntnis dar.
+Jeder Mensch macht sich zu verschiedenen Anlässen des Lebens Gedanken über existentielle Fragen, wie nach Ursprung, möglichem Ziel und Sinn des Lebens, nach dem Grund erfahrener Ungerechtigkeit und eigener Schuldfähigkeit und Unzulänglichkeit. Der Religionsunterricht möchte den Teilnehmenden die Möglichkeit bieten, über Dinge zu sprechen, die sie unmittelbar betreffen und die vielleicht im schulischen Alltag nicht oft angesprochen werden. Dieses Sprechen beinhaltet die persönliche Betroffenheit sowie die gelebte Spiritualität und soll zu einer systematischen Theologie führen. Um nicht bloße Theorie zu bleiben, ist diese Theologie immer wieder mit den Glaubenserfahrungen einzelner Menschen zu konfrontieren. Der freikirchliche Religionsunterricht versteht den Glauben als etwas Lebendiges und Lebensveränderndes. Das reflektierende Reden über den Glauben soll befähigen, subjektiv Geglaubtes in Worte zu fassen und dies auch anderen weiterzuerzählen, um die Gesellschaft in einem positiven Sinn mitzuprägen. Wenngleich es darum geht, anderen Menschen den Grund der eigenen Hoffnung zu erklären, bleiben Gläubige dabei selbst auch Lernende. Ein Glaube ohne Demut ist demnach nicht möglich.
+Schwerpunktartig werden in den Schulstufen folgende Themen behandelt: Identitätsentwicklung, Gemeinschaftsbildung, Schöpfungsverantwortung, Bibelkunde, Spiritualität, Religionssoziologie, Religionsphilosophie, Ethik, Kirchengeschichte und Freikirchenkunde. Diese Themen kommen in den Lehrplänen der verschiedenen Schulformen vor, die Lehrpläne bauen aufeinander auf und sind miteinander inhaltlich und strukturell verbunden.
+Themenbereiche und Kernkompetenzen
+Der freikirchliche Religionsunterricht will neben fachlicher Kompetenz auch personale, soziale und Handlungskompetenz sowie Konfliktbewältigungs- und Friedenskompetenz vermitteln und ein Wertebewusstsein schaffen. Es ist daher auch das Anliegen des Religionsunterrichts, ein Gegenpol zu unserer leistungsorientierten Gesellschaft zu sein und besonders jene Kompetenzen zu fördern, die nicht funktional verwertet werden können. Grundlage der Beurteilung ist aber die fachliche Kompetenz.
+Personale Kompetenz: Das Vertrauen, von Gott geschaffen und geliebt zu sein, ermöglicht eine Haltung der Dankbarkeit und Zuversicht. Aus dieser Erfahrung heraus gelingt die Wertschätzung Anderer leichter. An personaler Kompetenz zuzunehmen bedeutet, dass man sich einerseits von Gottes Gnade abhängig weiß, da Gott das Wollen und das Gelingen schenkt. Andererseits ist man aber auch selbst bereit, soweit dies im Bereich der eigenen Möglichkeiten liegt, sich um ein tugendhaftes Leben zu bemühen. Zur Persönlichkeits- und Charakterentwicklung gehört auch die Kompetenz, sich als Teil einer Kultur- sowie einer Glaubenstradition zu verstehen, diese Zugehörigkeit zu reflektieren und seine eigene Position zu ermitteln. (Im Lehrplan: Identitätsentwicklung, Spiritualität, Kirchengeschichte und Freikirchenkunde, Religionsphilosophie)
+Bibelkompetenz: Für den freikirchlichen Religionsunterricht charakteristisch ist der Glaube an die Selbstoffenbarung Gottes in Jesus Christus und durch die Bibel, das Wort Gottes. Diese soll kennengelernt und in Beziehung mit dem eigenen Leben sowie mit gesellschaftlichen Herausforderungen gebracht werden. Die Kenntnis davon, sowie ein kritischer Umgang mit verschiedenen Methoden der Exegese sind dafür unerlässlich. (Im Lehrplan: Bibelkunde, Identitätsentwicklung, Spiritualität)
+Glaubenskompetenz: Im Religionsunterricht soll darauf hingewiesen werden, dass der Mensch, der als Geschöpf Gottes besondere Würde besitzt und dem unveräußerliche Menschenrechte zukommen, zu einer persönlichen Beziehung mit Gott eingeladen ist. Diese Beziehung wird dem Menschen unabhängig von seinen Verdiensten und seiner Herkunft aus Gnade angeboten, der Mensch kann seinem freien Willen entsprechend dieses Geschenk annehmen. An Gott zu glauben bedeutet, ihm zu vertrauen und dementsprechend sein Leben auszurichten. Dies zeigt sich auch in einem Lebensstil des Gebets, des Dialogs mit Gott und dem Wunsch nach geistlichem Wachstum und persönlicher Weiterentwicklung. (Im Lehrplan: Bibelkunde, Spiritualität, Kirchengeschichte und Freikirchenkunde)
+Gewissenskompetenz: Der Glaube ist eine persönliche Entscheidung des Menschen, die sich in einer individuellen Erfahrung ausdrückt. Diese Erfahrung ist zu reflektieren, weshalb der Vernunft im freikirchlichen Religionsunterricht eine wichtige Rolle zukommt. Diese ist auch Voraussetzung für die Willensfreiheit des Menschen und damit verbundene Gewissensentscheidungen, die sich in konkretem Einsatz für die Einhaltung von Menschenrechten und auch in sachlich begründetem Einspruch äußern können. Glaubensüberzeugungen verdanken sich sowohl der persönlichen Erfahrung, als auch einer begründeten sowie nachvollziehbaren Überzeugung und drücken sich in einem hohen Maß an Eigenverantwortung aus. Da sich der persönliche Glaube immer in einem Prozess befindet, Veränderungen unterworfen ist und sich je nach Lebenssituation anders zeigt, geht es im freikirchlichen Religionsunterricht auch um die Auseinandersetzung mit der Dialektik von vertrauen und zweifeln, auch die eigene Glaubwürdigkeit ist eine Frage, die sich immer wieder stellt. (Im Lehrplan: Identitätsentwicklung, Kirchengeschichte und Freikirchenkunde, Ethik, Religionsphilosophie)
+Soziale Kompetenz: Die Beziehung anderen Menschen gegenüber ist geprägt von Respekt, Wertschätzung, Nächstenliebe. Angesichts der Verschiedenheit der Menschen sollen besonders Chancengleichheit und gegenseitige Solidarität betont werden. Die Kenntnis anderer Traditionen und Überzeugungen ist dafür eine wichtige Grundvoraussetzung. (Im Lehrplan: Gemeinschaftsbildung, Religionssoziologie, Religionsphilosophie, Ethik)
+Gesellschaftspolitische Kompetenz: Der Religionsunterricht soll zu einer positiven Lebenseinstellung und zu Hoffnung ermutigen. Der Glaube soll vermittelt werden als von Gott geschenkte Offenbarung, die sich in Geschichte und Tradition entfaltet, sowie als Kontrast zur herrschenden Kultur und zur Gesellschaft. Als glaubender Mensch ist man zwar Teil der Kultur, hat aber auch den Anspruch, diese Kultur durch den Hinweis auf das gesellschaftspolitische Reformanliegen Jesu, wie es beispielsweise in der Bergpredigt gezeigt wird, herauszufordern und zu einer positiven Veränderung beizutragen. Das Verständnis der Menschenrechte, insbesondere Glaubens- und Gewissensfreiheit, ist für den freikirchlichen Religionsunterricht wesentlich und soll das Bewusstsein politischer Verantwortung wie auch demokratisches Denken fördern. Besonders der Hinweis auf die Verantwortung, einen nachhaltigen Lebensstil zu führen und künftige Generationen sowie die uns anvertraute Schöpfung mit zu berücksichtigen, wird im Religionsunterricht hervorgehoben. Damit hängt auch das Bekenntnis zur Unantastbarkeit des Lebens in all seinen Phasen zusammen. Der Glaube wird daher als Gabe, sowie als Auf-Gabe an den Menschen verstanden. (Im Lehrplan: Schöpfungsverantwortung, Ethik)
+Gemeinwohlkompetenz: Der Glaube hat immer auch einen gemeinschaftlichen Aspekt, der sich in gemeinsamen Erfahrungen in Familie, Kirchengemeinde und Schule auswirkt. In den sozialen Aufgaben des Glaubens wie Diakonie und Mission zeigt sich die Verantwortung der Gesellschaft gegenüber. Jeder Einsatz für Einzelinteressen muss immer auch das Gemeinwohl mitberücksichtigen. (Im Lehrplan: Ethik, Religionssoziologie, Religionsphilosophie)
+Beiträge zu den Bildungsbereichen
+Sprache und Kommunikation:
+Sprache ist das wichtigste menschliche Verständigungsmedium, zentrale Grundvoraussetzung für gelingendes Sprechen sind Wertschätzung und Respekt. Im freikirchlichen Religionsunterricht werden daher Kompetenzen wie Dialog und Kommunikation als Themen gelebter Spiritualität sowie gelebten sozialen Einsatzes behandelt.
+Mensch und Gesellschaft:
+In seinem persönlichen Glauben ist der Mensch zwar alleine vor Gott, Auswirkungen von Gewissensentscheidungen und Handlungen betreffen aber immer auch Mitwelt und Umwelt. Die Erziehung zur Gemeinwohlkompetenz ist daher dem freikirchlichen Religionsunterricht ein großes Anliegen. Das reflektierende Reden über den Glauben soll befähigen, subjektiv Geglaubtes in Worte zu fassen und dies auch anderen weiterzuerzählen, um die Gesellschaft in einem positiven Sinn mitzuprägen.
+Natur und Technik:
+Natur ist alles, worin und wodurch wir unser gegenwärtiges Leben entfalten. Natur ist aber auch Gabe des Schöpfers, der uns Menschen den Auftrag gegeben hat, Verantwortung zu übernehmen und zum Wohl der Umwelt und unserer Mitmenschen beizutragen. Technik ist Mittel und Methode, um die menschlichen Lebensbedingungen zu verbessern. Folgenabschätzung und Nachhaltigkeit sind die Prinzipien, mit denen sich jede verantwortungsvolle technische Forschung und Anwendung auseinandersetzen muss.
+Gesundheit und Bewegung:
+Der christlichen Botschaft gemäß ist Jesus gekommen, damit die Menschen das Leben in Fülle genießen können (Joh. 10:10). Einem ganzheitlich verstandenen Glaubensbegriff entspricht umfassendes Heil und Wohlergehen aller Menschen. Im freikirchlichen Religionsunterricht soll das Bewusstsein gestärkt werden, dass mit der eigenen körperlichen und seelischen Gesundheit dankbar und achtsam umzugehen ist.
+Kreativität und Gestaltung:
+Die Welt in ihrer Fülle und Schönheit ist Inspiration und Herausforderung für den Menschen, selbst kreativ tätig zu werden. Kreativ kann man im Nachahmen und vor allem im eigenständigen Gestalten sein, für beides bietet der christliche Glaube, der von Gott als dem kreativ Schöpfenden berichtet, Anregungen.
+**Didaktische Grundsätze:**
+Der freikirchliche Religionsunterricht erfüllt einen Teil des Bildungs- und Lehrauftrags der österreichischen Schule. Es geht ihm darum, an der Entwicklung der Anlagen der Jugend nach den sittlichen, religiösen und sozialen Werten sowie nach den Werten des Wahren, Guten und Schönen durch einen ihrer Entwicklungsstufe und ihrem Bildungsweg entsprechenden Unterricht mitzuwirken (Vgl. SchOG § 2). Der Religionsunterricht soll einen wesentlichen Beitrag zur Allgemein- und Persönlichkeitsbildung der Schülerinnen und Schüler, die didaktisch und methodisch in der Mitte des Unterrichts stehen, leisten und ist daher bemüht, sie – je nach Lernvoraussetzungen, spezifischen Bedürfnissen und religiösem Vorwissen sowie Glaubenserfahrungen – differenziert und individuell zu behandeln.
+Der Religionsunterricht ist in der Rolle eines Bindeglieds zwischen Elternhaus, Kirchengemeinde und Schule, es geht ihm um einen ganzheitlich verstandenen Glaubensbegriff, der stets das Wohl des Kindes im Blick zu haben versucht. Religion zu unterrichten bedeutet immer auch eine Auseinandersetzung mit dem sich ändernden gesellschaftlichen Umfeld sowie mit Fragen der christlichen Identität und des Dialogs. Darüber hinaus möchte der Religionsunterricht auch zur Umsetzung des Gelernten in gelebter Spiritualität einladen.
+Ein besonderes Charakteristikum des freikirchlichen Religionsunterrichts ist seine Identität durch Gemeinsames und Verbindendes, aber auch durch Unterschiedliches, das sich durch die Schwerpunkte der einzelnen Bünde der „Freikirchen in Österreich“ ergibt. Der Religionsunterricht möchte diese Einheit in der Vielfalt reflektieren, die jungen Menschen mit ihrer jeweils eigenen Tradition vertraut machen und einen Beitrag zur Bildung dieser umfassenden christlichen Identität leisten.
+Die Inhalte und die Kompetenzen der in der Folge angeführten Lehrpläne entsprechen formalen Richtlinien. Die Glaubensgrundsätze, wie sie kompakt in der Verfassung der „Freikirchen Österreichs“ zu finden sind, sind hingegen inhaltliche Festschreibungen. Die Lehrpläne des freikirchlichen Religionsunterrichts möchten Kompetenzen und Grundsätze miteinander kombinieren. Jedes Themengebiet des Lehrplans eines jeweiligen Schuljahres wird – zumindest zum Teil – behandelt, bei den Unterkapiteln sind durch die Lehrkräfte nach eigenem Ermessen Schwerpunkte zu setzen. Je nach Umfang des Religionsunterrichts pro Klasse und je nach Schulform sind spezifische Schwerpunktsetzungen und Differenzierungen pädagogisch sinnvoll, weshalb sie ausdrücklich zu begrüßen sind.
+Die „Freikirchen in Österreich“ sind sich bei der Nennung all dieser Ziele bewusst, dass die angeführten Anliegen und Grundsätze selbst auf vieles hinweisen, was es erst zu erreichen gilt. Besonders die Hoffnung auf das Gelingen und das Vertrauen auf Gottes Hilfe sei aber eine Ermutigung dafür, das Gute unermüdlich zu suchen und sich daran zu beteiligen, dass die Welt etwas schöner, besser und gerechter wird.
+**Bildungs- und Lehraufgabe, Lehrstoff:**
+Inhaltsbezogene Kompetenzen der einzelnen Schulstufen (Module)
+1. Klasse (1. und 2. Semester)
+Kompetenzdimension Menschen und ihre Lebensorientierung
+A Wahrnehmen/ Beschreiben
+Bewusstsein entwickeln für:
+- – die Frage nach dem (Un)Sinn des Lebens
+- – die eigene Suche nach Orientierung und eigener Identität, Veränderung des eigenen Körpers; nach Sinn und deren Ausdrucksformen
+- – jede Person als Schöpfung Gottes
+- – die neue Identität durch Christus
+- – Beziehungen als kostbare Gaben
+Benennen:
+- – der Erfahrung von Glück und Leid, Trennung und Verlust, Niederlage und Sieg
+- – der eigenen Orientierungssuche in Freundschaft, Sexualität und Partnerschaft
+- – persönlicher Erfahrungen in der Nachfolge Jesu
+B Verstehen/ Deuten
+Problembewusstsein entwickeln für:
+- – die Gefahren der Informations- und Kommunikationstechnologie; der Genussfähigkeit und des Suchtverhaltens; von Esoterik, Okkultismus, Spiritismus
+Auseinandersetzen mit:
+- – Beziehungen, verschiedenen Rollen des Individuums in der Gesellschaft (Familie, Peers, Schule, Gemeinde, Jugendgruppe, Vereine, Konsument, Staatsbürger, Rechtsperson, etc.); verschiedenen Idealbildern, Vorbildern und Idolen
+D Kommunizieren/ (Be)urteilen
+Reflektieren über:
+- – die Bedeutung des individuellen Glaubenszeugnisses
+- – eigene Kommunikation und wesentliche Aspekte der Gesprächskultur
+Kompetenzdimension Gelehrte und gelebte Bezugsreligion
+A Wahrnehmen/ Beschreiben
+Kennen und darstellen:
+- – der Verfassung und Organisation der Bündnisgemeinschaft „Freikirchen in Österreich“
+- – der einzelnen Bündnisgemeinschaften im Überblick und der Strukturen der einzelnen Bünde
+- – der Rechtssituation der „Freikirchen in Österreich“
+- – gemeinsamer Glaubensgrundlagen im Überblick
+Lektüre:
+- – 5 Mosebücher und synoptische Evangelien
+B Verstehen/ Deuten
+Einordnen:
+- – der Kirchengeschichte: von den Anfängen bis zum karolingischen Kaiserreich
+Nennen und erklären:
+- – der Vielfalt der biblischen Gottesvorstellungen und Namen Gottes sowie des 1. Gebots
+- – des Monotheismus des AT als historisch-kulturelles und als spirituelles Phänomen; Polytheismus in Kulturen des Altertums (insbesondere Zeugnisse aus dem AT und die griechisch-römische Götterwelt)
+- – Israel zur Zeit Jesu (religiöse Gruppierungen)
+Verstehen und Deuten von biblischen Aussagen:
+- – aus dem AT: der Messias und entsprechende Aussagen von Propheten
+- – aus dem NT: Jesus Christus, als Messias und Erlöser: damals und heute
+- – zur Nachfolge Jesu, Bekehrung und Taufe
+D Kommunizieren/ (Be)urteilen
+Unterscheiden von:
+- – Idealbildern und Götzen im biblischen Kontext und heute
+C Gestalten/ handeln
+Anwenden:
+- – biblischer Lebensbilder als Vorbilder christlichen Glaubens und für die persönliche Nachfolge: die Apostel und die Zeug(inn)en des Lebens und Wirkens Jesu
+Kompetenzdimension Religion in Gesellschaft und Kultur
+B Verstehen/ Deuten
+Problembewusstsein entwickeln für:
+- – Autoritäten, Hierarchien und die Rolle des Staates im persönlichen Leben des Individuums
+- – Erfahrungen und Auseinandersetzung mit der Natur; ökonomischer, ökologischer und sozialer Fortschritt; Chancen und Gefahren des Fortschritts
+- – Grenzen des Wachstums, nachhaltige Entwicklungen, Machbarkeitswahn
+- – Aufteilung der Welt in unterschiedliche ökonomische Zonen und damit verbundene Probleme
+- – Wirtschaftssysteme (Kapitalismus, Kommunismus und der „Dritte Weg der christlichen Sozialreform“)
+- – Verteilung des Reichtums in der Welt
+- – Verhältnis von Glauben und Wissen
+D Kommunizieren/ (Be)urteilen
+Stellung beziehen zum Thema:
+- – Schöpfer und Schöpfung/ Geschöpfe
+- – Tierethik
+- – Ethik für das Leben
+C Gestalten/ Handeln + E Teilhaben/ entscheiden
+Achtsamkeit und Sensibilität aneignen:
+- – im Konsum- und Umweltverhalten, Umgang mit Geld und Gütern
+- – Beziehungen, verschiedene Rollen des Individuums in der Gesellschaft (Familie, Peers, Schule, Gemeinde, Jugendgruppe, Vereine, Konsument, Staatsbürger, Rechtsperson, etc.)
+Kompetenzdimension Religiöse und weltanschauliche Vielfalt
+A Wahrnehmen/ Beschreiben + B Verstehen/ Deuten
+Kennen und unterscheiden:
+- – anderer christlicher Konfessionen, deren Gemeinsamkeiten und Besonderheiten
+Erläutern:
+- – der Trennung von Kirche und Staat in Österreich
+A Wahrnehmen/ Beschreiben
+Kennen und darstellen:
+- – unterschiedlicher Erscheinungsformen und Funktionen von Religion und Weltanschauung
+- – der Religionen der Welt
+- – der wichtigsten religiösen Riten und Gebräuche des Judentums heute, aufbauend auf den alttestamentlichen Schriften
+B Verstehen/ Deuten + D Kommunizieren/ (Be)urteilen
+(An)erkennen:
+- – des alttestamentlichen Judentums als Grundlage für das Christentum
+Vergleichen und in Beziehung setzen:
+- – des alttestamentlichen Judentums mit dem Christentum
+Reflektieren und (kritisch) beurteilen:
+- – der Geschichte des Judentums in der Diaspora, von Antisemitismus und Shoah
+2. Klasse (3. Semester)
+Kompetenzdimension Menschen und ihre Lebensorientierung
+A Wahrnehmen/ Beschreiben + D Kommunizieren/ (Be)urteilen
+Erkennen, mitteilen, vergleichen und bewerten von:
+- – Freiheiten und Zwängen in der Lebenswelt Jugendlicher
+- – Glück-Erfahrungen und Glücksvorstellungen
+- – Identitätssuche durch Freiheitsideale sowie Ausprobieren/ Überschreiten von Grenzen
+- – unterschiedlicher Qualität von Sinnangeboten; Jugendkulturen, Trends, Szenen; Symbolen der Lebenssituation Jugendlicher, Ritualen, Initiationsriten
+- – Krisen und Schicksalsschlägen, Ängsten, Suizid
+B Verstehen/ Deuten + D Kommunizieren/ (Be)urteilen
+Unterscheiden können von:
+- – Lebensfreude und Hedonismus
+Einsicht erlangen in und beurteilen von:
+- – Fragen bzw. Erfahrungen von Sinn, Sinnverlust und Sinnlosigkeit
+- – gesellschaftlichen Phänomenen wie Aggression, Gewalt und Gewaltlosigkeit, Konflikten und Konflikt-bewältigung, Krieg und Frieden
+A Wahrnehmen/ Beschreiben + B Verstehen/ Deuten + C Gestalten/ Handeln
+Reflektieren von, Sensibilität und Achtsamkeit entwickeln für:
+- – den Umgang mit der eigenen Sexualität, die Verantwortung für den/die Partner/in, biblisch-christliche Werte in diesem Bereich
+Anerkennen, interpretieren und selbst gestalten von:
+- – Kunst und künstlerischer Tätigkeit als Ausdrucksformen des Lebens, religiösen/ spirituellen Themen in der Kunst, künstlerischer Gestaltung kirchlicher Bereiche
+Kompetenzdimension Religiöse und weltanschauliche Vielfalt
+A Wahrnehmen/ Beschreiben + B Verstehen/ Deuten + C Gestalten/ Handeln
+Kennenlernen/ beschreiben, auseinandersetzen mit, mitgestalten:
+- – von freikirchlicher Gemeinde als Organisationsform und soziales Modell
+- – christlichen Lebens in der Gemeinde
+- – der diakonischen Arbeit (frei)kirchlicher Hilfsorganisationen
+- – kirchlicher Entwicklungszusammenarbeit und verschiedener Formen der Mission
+E Teilhaben/ Entscheiden
+Motivation entwickeln für:
+- – christliches Engagement im gemeindlichen und über-/ außergemeindlichen Kontext
+B Verstehen/ Deuten
+Einordnen:
+- – der Kirchengeschichte: Kirche und Reformbewegungen im Mittelalter (Orden, Klöster, Armutsbewegung, Franziskus), Vor-Reformation (Waldenser, Wyclif, Hus), Reformation (Luther, Zwingli, Calvin) sowie der Täuferbewegung (als Vorläufer freikirchlichen Glaubenslebens)
+A Wahrnehmen/ Beschreiben
+Lektüre:
+- – Geschichtsbücher des AT
+- – Johannes-Evangelium und Apostelgeschichte
+A Wahrnehmen/ Beschreiben + B Verstehen/ Deuten + C Gestalten/ Handeln
+Kennenlernen und erarbeiten:
+- – der Einordnung biblischer Texte im gesamtbiblischen/ heilsgeschichtlichen Kontext am Beispiel des Buches Ruth
+- – verschiedener Interpretationsmöglichkeiten biblischer Texte am Beispiel des Hohelieds Salomos
+- – von Methoden der Auslegung und Anwendung biblischer Texte am Beispiel der geschichtlichen Bücher im AT und NT, insbesondere der Apostelgeschichte
+Erkennen, unterscheiden und anwenden:
+- – der Bibel als Textsammlung, Erkenntnisquelle und Selbstoffenbarung Gottes im täglichen Leben
+- – der Bedeutung des Heiligen Geistes und seines Wirkens in der Apostelgeschichte und heute: die Charismen und die Geistestaufe
+A Wahrnehmen/ Beschreiben + B Verstehen/ Deuten
+Sich einen Überblick verschaffen und untersuchen:
+- – des Themas Liebe (im Sinne der Partnerschaft) in biblischen Texten
+Unterscheiden von:
+- – Liebe als Agape, Philia und Eros; Liebesgebot Jesu; Feindesliebe; 1. Korinther 13
+– eine Sichtweise entwickeln für:
+- – Gemeinde als Leib Christi
+Verstehen und aneignen:
+- – des Apostolischen Glaubensbekenntnisses
+A Wahrnehmen/ Beschreiben + B Verstehen/ Deuten + D Kommunizieren/ (Be)urteilen
+Verständnis entwickeln für, sich eine Meinung bilden, diskutieren über:
+- – theologische Themen/ Fragestellungen wie allgemeines Priestertum, Gemeinschaft der Heiligen, Missionsauftrag, die Frage nach der Rechtfertigung
+Auseinandersetzen mit:
+- – Themen wie Konfrontation mit dem Tod, Begräbnisritualen, Jenseitsvorstellungen, Auferstehung, Welt-untergang und Endzeiterwartung
+Sich klar werden über:
+- – die Relevanz eines persönlichen Glaubenslebens
+- – die Relevanz der biblischen Neugeburt (Johanes 3) für den eigenen Heilsweg
+2. Klasse (4. Semester)
+Kompetenzdimension Religiöse und weltanschauliche Vielfalt
+A Wahrnehmen/ Beschreiben + B Verstehen/ Deuten
+Kennen, darlegen, erläutern:
+- – der wichtigsten Grundbegriffe und zentralen Botschaften des Islam
+B Verstehen/ Deuten + D Kommunizieren/ (Be)urteilen
+Vergleichen und in Beziehung setzen:
+- – der drei Weltreligionen Christentum, Judentum und Islam
+A Wahrnehmen/ Beschreiben
+Wahrnehmen und beschreiben von:
+- – Unterschieden bei Ausdrucksformen des Lebens sowie religiöser Themen in der Kunst/ der künstlerischen Gestaltung in einzelnen christlichen Konfessionen bzw. in den Weltreligionen
+A Wahrnehmen/ Beschreiben + B Verstehen/ Deuten + D Kommunizieren/ (Be)urteilen
+Kenntnis erlangen von, beurteilen von, Stellung beziehen zu, abgrenzen von:
+- – religiösen Sondergemeinschaften, Sekten, Zivilreligion
+- – funktionalisierten Formen der Religiosität, Aberglaube
+B Verstehen/ Deuten + D Kommunizieren/ (Be)urteilen
+Auseinandersetzen:
+- – mit der Begegnung mit dem Fremden (individuell, kulturell, religiös)
+Reflektieren, beurteilen von:
+- – eigenen Vorurteilen und denen anderer; Sündenbockmechanismen, Rassismus, Antisemitismus
+Sensibilität und Problembewusstsein entwickeln für:
+- – multikulturelle und religiös-plurale Formen des Zusammenlebens in der Gesellschaft
+C Gestalten/ Handeln + E Teilhaben/ Entscheiden
+Verantwortungs- und respektvoll und wertschätzend umgehen:
+- – mit Fremden (individuell, kulturell, religiös), auf der Grundlage biblischer Wertvorstellungen
+Kompetenzdimension Religion in Gesellschaft und Kultur
+A Wahrnehmen/ Beschreiben + B Verstehen/ Deuten
+Kennenlernen:
+- – der Bereiche Ethik und Moral allgemein,
+- – verschiedener Möglichkeiten ethischen Denkens (zB Pflichtethik, Utilitarismus)
+- – ethischer Argumentationsarten
+Bewusstsein entwickeln für und auseinandersetzen mit:
+- – ethischen Begriffen wie Gewissen, Gut und Böse
+- – psychischen sowie moralischen Prozessen der Wahrnehmung, Urteilsbildung, verantwortliches Handeln
+- – Verhalten wie Zivilcourage und humanitärem Engagement
+B Verstehen/ Deuten + D Kommunizieren/ (Be)urteilen
+Erarbeiten und Beurteilen:
+- – der Menschenrechte und ihrer Umsetzung in verschiedenen Gesellschaftsformen
+- – der Weltanschauung des Humanismus
+B Verstehen/ Deuten + D Kommunizieren/ (Be)urteilen + C Gestalten/ Handeln + E Teilhaben/ Entscheiden
+Erarbeiten, Vergleichen, Bewerten, Anwenden und Aneignen:
+- – individueller und biblischer Wertvorstellungen sowie daraus folgenden Einstellungen und Verhaltensweisen im Umgang mit sich selbst, anderen Menschen, der Schöpfung
+B Verstehen/ Deuten + E Teilhaben/ Entscheiden
+Problembewusstsein bzw. Bereitschaft entwickeln für:
+- – Abhängigkeiten und sozial verantwortete Selbstbestimmung, gesellschaftlich sowie individuell
+- – Umgang mit Verantwortung
+B Verstehen/ Deuten + D Kommunizieren/ (Be)urteilen
+Bewusstsein entwickeln für und Stellung beziehen zu:
+- – Formen alternativer und naturbezogener Lebensführung
+- – wichtigen Aspekten der Umwelt-, Sozial- und Medizinethik
+C Gestalten/ Handeln + E Teilhaben/ entscheiden
+Sensibilität, Achtsamkeit, respektvollen Umgang entwickeln für:
+- – die Würde des Menschen und Schutz des Lebens als Grundlagen für das Zusammenleben
+- – Leben mit Einschränkungen und Behinderungen
+3. Klasse (5. Semester)
+Kompetenzdimension Menschen und ihre Lebensorientierung
+A Wahrnehmen/ Beschreiben + B Verstehen/ Deuten
+Bewusstsein entwickeln für:
+- – Reifungsprozesse und die eigene Adoleszenz
+- – den Wunsch, anders zu sein
+- – die Ich-Findung in der Spannung zwischen Selbstwertgefühl und Geltungsdrang
+Kennen und Darstellen:
+- – der Erlösungsangebote der Jugendkultur
+- – verschiedener Persönlichkeitsmodelle
+- – eines Selbstkonzepts
+A Wahrnehmen/ Beschreiben
+Bewusstsein entwickeln für:
+- – das Phänomen des Bösen
+- – Be- und Entschleunigung
+C Gestalten/ Handeln
+Achtsamkeit und Sensibilität aneignen:
+- – für einen verantwortungsbewussten Umgang mit sexuellen Wünschen und Bedürfnissen; für den Umgang mit Tabus
+- – im Umgang mit Leistung und Leistungsdruck; im Umgang mit Kritik, Zweifel und Fehlern
+Anwenden:
+- – von Vergebung und Versöhnung
+D Kommunizieren/ (Be)urteilen
+Reflektieren über:
+- – Weisheitsbücher
+- – Männer und Frauen zwischen Geschlecht und gesellschaftlicher Erwartung, Feminismus, Gender-Studies
+Kompetenzdimension Gelehrte und gelebte Bezugsreligion
+A Wahrnehmen/ Beschreiben
+Kennen und Darstellen:
+- – der Kirchengeschichte vom 16. – 19. Jahrhundert
+- – der Erweckungsbewegungen
+- – von Säkularisierung und Aufklärung
+- – der Entstehung und Bedeutung der Bibel als Textsammlung
+Lektüre:
+- – Paulinische Briefe
+- – Weisheitsbücher
+Kenntnisse aneignen von:
+- – bedeutenden Theologen und Persönlichkeiten in der Geschichte der Freikirchen und der Kirchengeschichte
+- – der Herrnhuter Brüdergemeine
+(An)erkennen:
+- – der Bedeutung der Inspiration der Bibel
+B Verstehen/ Deuten
+Verstehen und Deuten von biblischen Aussagen:
+- – biblisches Menschenbild: Seele und Geist als untrennbare Bestandteile der Persönlichkeit
+- – Schuld und Sünde: (nicht)religiöse Bewältigungsversuche
+Auseinandersetzen mit:
+- – Entstehung und Bedeutung der Bibel als Textsammlung
+D Kommunizieren/ (Be)urteilen
+Reflektieren und (kritisches) Beurteilen:
+- – von Sondergemeinschaften und Kirchen; von lebensfördernden und einengenden religiösen Wegen; von Fundamentalismus im religiösen, politischen und gesellschaftlichen Bereich
+- – verschiedener Zugänge und Möglichkeiten der Textauslegung: Interpretation, Exegese, Hermeneutik, die Bedeutung der Inspiration der Bibel
+- – Religionskritik, Theologie als Wissenschaft
+- – Darwinismus, Evolutionstheorie und biblische Schöpfung
+3. Klasse (6. Semester)
+Kompetenzdimension Religiöse und weltanschauliche Vielfalt
+A Wahrnehmen/ Beschreiben
+Kennen und Darstellen von:
+- – Hinduismus, Buddhismus, Taoismus, Konfuzianismus
+- – verschiedenen Naturreligionen
+B Verstehen/ Deuten
+Auseinandersetzen mit:
+- – Mythen der Menschwerdung
+E Teilhaben/ Entscheiden
+Achtsamkeit und Sensibilität aneignen:
+- – in mystischen und spirituellen Traditionen
+- – in verschiedenen Formen der Heiligung
+Kompetenzdimension Religion in Gesellschaft und Kultur
+B Verstehen/ Deuten
+Einordnen:
+- – des Dekalogs und anderen Rechtssystemen bzw. Regulationen im AT (religiös und säkular)
+- – der Bergpredigt, das Revolutionäre an der Botschaft Jesu im NT (religiös und säkular)
+Vergleichen und in Beziehung setzen:
+- – des biblischen Menschenbilds, mit Seele und Geist als untrennbare Bestandteile der Persönlichkeit
+C Gestalten/ Handeln
+Achtsamkeit und Sensibilität aneignen:
+- – im Umgang mit der Natur und ihren Ressourcen, Raubbau und Umweltprobleme; Technisierung und Industrialisierung, Mobilität und Verkehr
+- – im Blick auf den Klimawandel als Herausforderung der Gegenwart
+D Kommunizieren/ (Be)urteilen
+Reflektieren und (kritisches) Beurteilen von:
+- – verschiedenen Bereichen der Technik-Ethik: Gentechnik, Biotechnik, Reproduktionstechnik, Informationstechnologie
+- – Wirtschaftstheorien und –modellen (Entwickeln einer Ethik in der Wirtschaft)
+- – Gefährdung der Würde des Lebens
+Reflektieren über:
+- – Gesellschaftsverträge und Utopien; Staat, Rechte und Pflichten des Individuums
+- – Sozialethik und Widerstand
+Stellung beziehen zu:
+- – politischen Strömungen wie Sozialismus, Kommunismus, Liberalismus, Nationalismus
+- – gesellschaftlicher Solidarität
+- – Fragen nach der Gerechtigkeit im persönlichen, sozialen und globalen Leben, Initiativen
+4. Klasse (7. Semester)
+Kompetenzdimension Menschen und ihre Lebensorientierung
+A Wahrnehmen/ Beschreiben
+Bewusstsein entwickeln für:
+- – Aufbrüche und Umbrüche im Jugendalter (erwachsen werden in der Spannung zwischen Reife und Neuanfang)
+Kennen und Darstellen:
+- – von Verständnisebenen der Wirklichkeit (Mythos, Wahrheit, Symbole, Realität und Virtualität)
+A Wahrnehmen/ Beschreiben + B Verstehen/ Deuten
+Kennen und unterscheiden:
+- – von philosophischen, psychologischen und soziologischen Menschenbilds; und diese mit christlichen in Beziehung setzen
+B Verstehen/ Deuten
+Auseinandersetzen mit:
+- – Zukunftsentwürfen, Utopien und Apokalypsen
+- – dem Gegensatz von Gut und Böse im biblischen Kontext, Theodizee (Frage nach dem Leid, dem Bösen, etc.)
+- – der Veränderung eigener Gottesvorstellungen
+- – der Frage nach der Beweisbarkeit Gottes
+Verstehen und Deuten von biblischen Aussagen:
+- – aus dem AT: Psalmen als prophetische Texte
+C Gestalten/ Handeln
+Achtsamkeit und Sensibilität aneignen:
+- – im Blick auf Arbeit und neuen Formen der Arbeit
+Entwickeln:
+- – von eigenen Lebensentwürfen
+- – der eigenen beruflichen Zukunft
+Anwenden:
+- – von Psalmen, Klageliedern und Sprüchen als Spiegelbild des persönlichen Glaubenslebens und der alltäglichen Lebensführung
+D Kommunizieren/ (Be)urteilen
+Reflektieren und (kritisches) Beurteilen:
+- – der Vielfalt familiären Zusammenlebens und der individuellen Familienplanung
+- – von Partnerschaft (Wunschvorstellungen und Wirklichkeit)
+- – der aktuellen Diskussion über geschlechtsspezifische Lebensstile
+- – der biblischen Sicht von Ehe und Familie
+Stellung beziehen zu:
+- – der Frage nach den Zielen im Leben
+E Teilhaben/ Entscheiden
+Bezeugen von:
+- – eigenen Glaubenserfahrungen
+Kompetenzdimension Gelehrte und gelebte Bezugsreligion
+A Wahrnehmen/ Beschreiben
+Kennen und Darstellen:
+- – der Rolle der Freikirchen als gesellschaftlicher Faktor in Österreich
+Lektüre:
+- – Offenbarung
+Bewusstsein entwickeln für:
+- – Christenverfolgung in der Geschichte und Gegenwart
+B Verstehen/ Deuten
+Auseinandersetzen mit:
+- – modernen gesellschaftlichen Tendenzen und Trends im Bereich der Religionen
+Einordnen:
+- – der Kirchengeschichte: 20. und 21. Jahrhundert
+- – von Glaubensvorbildern: Märtyrer und Heilige in dieser Zeit
+D Kommunizieren/ (Be)urteilen
+Reflektieren über:
+- – Gebrauch und Missbrauch religiöser Ausdrucksformen
+- – unser Leben jetzt und in der Zukunft anhand der Offenbarung
+4. Klasse (8. Semester)
+Kompetenzdimension Religiöse und weltanschauliche Vielfalt
+A Wahrnehmen/ eschreiben + B Verstehen/ Deuten
+Erläutern:
+- – des Weltethos
+B Verstehen/ Deuten
+Auseinandersetzen mit:
+- – Erscheinungsformen des Atheismus
+C Gestalten/ Handeln
+Achtsamkeit und Sensibilität aneignen:
+- – im Dialog mit anderen Religionen
+- – in der Herausforderung mit Atheismus und christlichen Antworten
+Kompetenzdimension Religion in Gesellschaft und Kultur
+A Wahrnehmen/ Beschreiben
+Lektüre
+- – AT: Prophetenbücher
+- – NT: Nicht-paulinische Briefe
+A Wahrnehmen/ Beschreiben + B Verstehen/ Deuten
+Erläutern:
+- – eines Beitrags des Christentums zur Entwicklung von Zivilisation, Kunst und Kultur
+- – wesentlicher ideologischer Systeme der Gegenwart und ihrer Dynamik (Faschismus und Totalitarismus, Demokratie, Pluralismus, Relativismus)
+- – des Wertewandels in der postindustriellen Gesellschaft, zB Kultur des Infotainments, Synkretismus
+B Verstehen/ Deuten
+Auseinandersetzen mit:
+- – alternativen Modellen im naturwissenschaftlichen, sozialen, ökologischen, ökonomischen Bereich
+C Gestalten/ Handeln
+Entwickeln:
+- – von Gesellschaftsverantwortung und Zivilcourage durch das Vorbild der Propheten im AT
+- – einer Berufsethik
+- – von Gewaltlosigkeit und Frieden mit der gesamten Schöpfung als Lebensprinzipien
+D Kommunizieren/ (Be)urteilen
+Reflektieren und (kritisches) Beurteilen von:
+- – der Verantwortung der Wissenschaft: Fortschrittsdenken, Machbarkeitswahn versus Zukunftsangst
+- – dem Umgang mit Atomenergie
+- – aktuellen Aspekten naturwissenschaftlicher Forschung
+
+## Anl. 5
+<!-- {"label":"Anl. 5","id":"NOR40187268","since":"2016-09-01","amended_by":"BGBl. II Nr. 294/2016"} -->
+
+**Anlage 5**
+**Lehrplan für den freikirchlichen Religionsunterricht an mittleren und höheren Schulen (ausgenommen der Unterstufe allgemeinbildender höherer Schulen)**
+**Präambel**
+Inhalt und Anliegen des Religionsunterrichts
+Der freikirchliche Religionsunterricht möchte in erster Linie ein Dienst an den Schülerinnen und Schülern sowie an der Schule und somit an der Gesellschaft sein. Er hat das Anliegen, den am Unterricht Teilnehmenden den christlichen Glauben vorzustellen. Auch sollen mit Hilfe des gesellschaftsverändernden Anspruchs Jesu selbstverständlich Erachtetes in Gesellschaft, Politik, Wirtschaft usw. in Frage gestellt und neue Lösungsansätze gesucht werden.
+Glaubensüberzeugungen und ein sich daraus ergebender Lebensstil sind ein Angebot, das man wie ein Geschenk annehmen kann. Dieser Glaube ist immer wieder zu reflektieren, damit er weiterentwickelt werden kann. Dazu kann der Religionsunterricht einen wertvollen Beitrag leisten, indem sich Lernende und Lehrende gemeinsam auf den Weg begeben, neue Einsichten zu gewinnen. Vor allem die Bibel, die inhaltlich wichtigste Grundlage des freikirchlichen Religionsunterrichts, stellt eine unerlässliche Quelle der Glaubenserkenntnis dar.
+Jeder Mensch macht sich zu verschiedenen Anlässen des Lebens Gedanken über existentielle Fragen, wie nach Ursprung, möglichem Ziel und Sinn des Lebens, nach dem Grund erfahrener Ungerechtigkeit und eigener Schuldfähigkeit und Unzulänglichkeit. Der Religionsunterricht möchte den Teilnehmenden die Möglichkeit bieten, über Dinge zu sprechen, die sie unmittelbar betreffen und die vielleicht im schulischen Alltag nicht oft angesprochen werden. Dieses Sprechen beinhaltet die persönliche Betroffenheit sowie die gelebte Spiritualität und soll zu einer systematischen Theologie führen. Um nicht bloße Theorie zu bleiben, ist diese Theologie immer wieder mit den Glaubenserfahrungen einzelner Menschen zu konfrontieren. Der freikirchliche Religionsunterricht versteht den Glauben als etwas Lebendiges und Lebensveränderndes. Das reflektierende Reden über den Glauben soll befähigen, subjektiv Geglaubtes in Worte zu fassen und dies auch anderen weiterzuerzählen, um die Gesellschaft in einem positiven Sinn mitzuprägen. Wenngleich es darum geht, anderen Menschen den Grund der eigenen Hoffnung zu erklären, bleiben Gläubige dabei selbst auch Lernende. Ein Glaube ohne Demut ist demnach nicht möglich.
+Schwerpunktartig werden in den Schulstufen folgende Themen behandelt: Identitätsentwicklung, Gemeinschaftsbildung, Schöpfungsverantwortung, Bibelkunde, Spiritualität, Religionssoziologie, Religionsphilosophie, Ethik, Kirchengeschichte und Freikirchenkunde. Diese Themen kommen in den Lehrplänen der verschiedenen Schulformen vor, die Lehrpläne bauen aufeinander auf und sind miteinander inhaltlich und strukturell verbunden.
+Themenbereiche und Kernkompetenzen
+Der freikirchliche Religionsunterricht will neben fachlicher Kompetenz auch personale, soziale und Handlungskompetenz sowie Konfliktbewältigungs- und Friedenskompetenz vermitteln und ein Wertebewusstsein schaffen. Es ist daher auch das Anliegen des Religionsunterrichts, ein Gegenpol zu unserer leistungsorientierten Gesellschaft zu sein und besonders jene Kompetenzen zu fördern, die nicht funktional verwertet werden können. Grundlage der Beurteilung ist aber die fachliche Kompetenz.
+Personale Kompetenz: Das Vertrauen, von Gott geschaffen und geliebt zu sein, ermöglicht eine Haltung der Dankbarkeit und Zuversicht. Aus dieser Erfahrung heraus gelingt die Wertschätzung Anderer leichter. An personaler Kompetenz zuzunehmen bedeutet, dass man sich einerseits von Gottes Gnade abhängig weiß, da Gott das Wollen und das Gelingen schenkt. Andererseits ist man aber auch selbst bereit, soweit dies im Bereich der eigenen Möglichkeiten liegt, sich um ein tugendhaftes Leben zu bemühen. Zur Persönlichkeits- und Charakterentwicklung gehört auch die Kompetenz, sich als Teil einer Kultur- sowie einer Glaubenstradition zu verstehen, diese Zugehörigkeit zu reflektieren und seine eigene Position zu ermitteln. (Im Lehrplan: Identitätsentwicklung, Spiritualität, Kirchengeschichte und Freikirchenkunde, Religionsphilosophie)
+Bibelkompetenz: Für den freikirchlichen Religionsunterricht charakteristisch ist der Glaube an die Selbstoffenbarung Gottes in Jesus Christus und durch die Bibel, das Wort Gottes. Diese soll kennengelernt und in Beziehung mit dem eigenen Leben sowie mit gesellschaftlichen Herausforderungen gebracht werden. Die Kenntnis davon, sowie ein kritischer Umgang mit verschiedenen Methoden der Exegese sind dafür unerlässlich. (Im Lehrplan: Bibelkunde, Identitätsentwicklung, Spiritualität)
+Glaubenskompetenz: Im Religionsunterricht soll darauf hingewiesen werden, dass der Mensch, der als Geschöpf Gottes besondere Würde besitzt und dem unveräußerliche Menschenrechte zukommen, zu einer persönlichen Beziehung mit Gott eingeladen ist. Diese Beziehung wird dem Menschen unabhängig von seinen Verdiensten und seiner Herkunft aus Gnade angeboten, der Mensch kann seinem freien Willen entsprechend dieses Geschenk annehmen. An Gott zu glauben bedeutet, ihm zu vertrauen und dementsprechend sein Leben auszurichten. Dies zeigt sich auch in einem Lebensstil des Gebets, des Dialogs mit Gott und dem Wunsch nach geistlichem Wachstum und persönlicher Weiterentwicklung. (Im Lehrplan: Bibelkunde, Spiritualität, Kirchengeschichte und Freikirchenkunde)
+Gewissenskompetenz: Der Glaube ist eine persönliche Entscheidung des Menschen, die sich in einer individuellen Erfahrung ausdrückt. Diese Erfahrung ist zu reflektieren, weshalb der Vernunft im freikirchlichen Religionsunterricht eine wichtige Rolle zukommt. Diese ist auch Voraussetzung für die Willensfreiheit des Menschen und damit verbundene Gewissensentscheidungen, die sich in konkretem Einsatz für die Einhaltung von Menschenrechten und auch in sachlich begründetem Einspruch äußern können. Glaubensüberzeugungen verdanken sich sowohl der persönlichen Erfahrung, als auch einer begründeten sowie nachvollziehbaren Überzeugung und drücken sich in einem hohen Maß an Eigenverantwortung aus. Da sich der persönliche Glaube immer in einem Prozess befindet, Veränderungen unterworfen ist und sich je nach Lebenssituation anders zeigt, geht es im freikirchlichen Religionsunterricht auch um die Auseinandersetzung mit der Dialektik von vertrauen und zweifeln, auch die eigene Glaubwürdigkeit ist eine Frage, die sich immer wieder stellt. (Im Lehrplan: Identitätsentwicklung, Kirchengeschichte und Freikirchenkunde, Ethik, Religionsphilosophie)
+Soziale Kompetenz: Die Beziehung anderen Menschen gegenüber ist geprägt von Respekt, Wertschätzung, Nächstenliebe. Angesichts der Verschiedenheit der Menschen sollen besonders Chancengleichheit und gegenseitige Solidarität betont werden. Die Kenntnis anderer Traditionen und Überzeugungen ist dafür eine wichtige Grundvoraussetzung. (Im Lehrplan: Gemeinschaftsbildung, Religionssoziologie, Religionsphilosophie, Ethik)
+Gesellschaftspolitische Kompetenz: Der Religionsunterricht soll zu einer positiven Lebenseinstellung und zu Hoffnung ermutigen. Der Glaube soll vermittelt werden als von Gott geschenkte Offenbarung, die sich in Geschichte und Tradition entfaltet, sowie als Kontrast zur herrschenden Kultur und zur Gesellschaft. Als glaubender Mensch ist man zwar Teil der Kultur, hat aber auch den Anspruch, diese Kultur durch den Hinweis auf das gesellschaftspolitische Reformanliegen Jesu, wie es beispielsweise in der Bergpredigt gezeigt wird, herauszufordern und zu einer positiven Veränderung beizutragen. Das Verständnis der Menschenrechte, insbesondere Glaubens- und Gewissensfreiheit, ist für den freikirchlichen Religionsunterricht wesentlich und soll das Bewusstsein politischer Verantwortung wie auch demokratisches Denken fördern. Besonders der Hinweis auf die Verantwortung, einen nachhaltigen Lebensstil zu führen und künftige Generationen sowie die uns anvertraute Schöpfung mit zu berücksichtigen, wird im Religionsunterricht hervorgehoben. Damit hängt auch das Bekenntnis zur Unantastbarkeit des Lebens in all seinen Phasen zusammen. Der Glaube wird daher als Gabe, sowie als Auf-Gabe an den Menschen verstanden. (Im Lehrplan: Schöpfungsverantwortung, Ethik)
+Gemeinwohlkompetenz: Der Glaube hat immer auch einen gemeinschaftlichen Aspekt, der sich in gemeinsamen Erfahrungen in Familie, Kirchengemeinde und Schule auswirkt. In den sozialen Aufgaben des Glaubens wie Diakonie und Mission zeigt sich die Verantwortung der Gesellschaft gegenüber. Jeder Einsatz für Einzelinteressen muss immer auch das Gemeinwohl mitberücksichtigen. (Im Lehrplan: Ethik, Religionssoziologie, Religionsphilosophie)
+Beiträge zu den Bildungsbereichen
+Sprache und Kommunikation:
+Sprache ist das wichtigste menschliche Verständigungsmedium, zentrale Grundvoraussetzung für gelingendes Sprechen sind Wertschätzung und Respekt. Im freikirchlichen Religionsunterricht werden daher Kompetenzen wie Dialog und Kommunikation als Themen gelebter Spiritualität sowie gelebten sozialen Einsatzes behandelt.
+Mensch und Gesellschaft:
+In seinem persönlichen Glauben ist der Mensch zwar alleine vor Gott, Auswirkungen von Gewissensentscheidungen und Handlungen betreffen aber immer auch Mitwelt und Umwelt. Die Erziehung zur Gemeinwohlkompetenz ist daher dem freikirchlichen Religionsunterricht ein großes Anliegen. Das reflektierende Reden über den Glauben soll befähigen, subjektiv Geglaubtes in Worte zu fassen und dies auch anderen weiterzuerzählen, um die Gesellschaft in einem positiven Sinn mitzuprägen.
+Natur und Technik:
+Natur ist alles, worin und wodurch wir unser gegenwärtiges Leben entfalten. Natur ist aber auch Gabe des Schöpfers, der uns Menschen den Auftrag gegeben hat, Verantwortung zu übernehmen und zum Wohl der Umwelt und unserer Mitmenschen beizutragen. Technik ist Mittel und Methode, um die menschlichen Lebensbedingungen zu verbessern. Folgenabschätzung und Nachhaltigkeit sind die Prinzipien, mit denen sich jede verantwortungsvolle technische Forschung und Anwendung auseinandersetzen muss.
+Gesundheit und Bewegung:
+Der christlichen Botschaft gemäß ist Jesus gekommen, damit die Menschen das Leben in Fülle genießen können (Joh. 10:10). Einem ganzheitlich verstandenen Glaubensbegriff entspricht umfassendes Heil und Wohlergehen aller Menschen. Im freikirchlichen Religionsunterricht soll das Bewusstsein gestärkt werden, dass mit der eigenen körperlichen und seelischen Gesundheit dankbar und achtsam umzugehen ist.
+Kreativität und Gestaltung:
+Die Welt in ihrer Fülle und Schönheit ist Inspiration und Herausforderung für den Menschen, selbst kreativ tätig zu werden. Kreativ kann man im Nachahmen und vor allem im eigenständigen Gestalten sein, für beides bietet der christliche Glaube, der von Gott als dem kreativ Schöpfenden berichtet, Anregungen.
+**Didaktische Grundsätze:**
+Der freikirchliche Religionsunterricht erfüllt einen Teil des Bildungs- und Lehrauftrags der österreichischen Schule. Es geht ihm darum, an der Entwicklung der Anlagen der Jugend nach den sittlichen, religiösen und sozialen Werten sowie nach den Werten des Wahren, Guten und Schönen durch einen ihrer Entwicklungsstufe und ihrem Bildungsweg entsprechenden Unterricht mitzuwirken (Vgl. SchOG § 2). Der Religionsunterricht soll einen wesentlichen Beitrag zur Allgemein- und Persönlichkeitsbildung der Schülerinnen und Schüler, die didaktisch und methodisch in der Mitte des Unterrichts stehen, leisten und ist daher bemüht, sie – je nach Lernvoraussetzungen, spezifischen Bedürfnissen und religiösem Vorwissen sowie Glaubenserfahrungen – differenziert und individuell zu behandeln.
+Der Religionsunterricht ist in der Rolle eines Bindeglieds zwischen Elternhaus, Kirchengemeinde und Schule, es geht ihm um einen ganzheitlich verstandenen Glaubensbegriff, der stets das Wohl des Kindes im Blick zu haben versucht. Religion zu unterrichten bedeutet immer auch eine Auseinandersetzung mit dem sich ändernden gesellschaftlichen Umfeld sowie mit Fragen der christlichen Identität und des Dialogs. Darüber hinaus möchte der Religionsunterricht auch zur Umsetzung des Gelernten in gelebter Spiritualität einladen.
+Ein besonderes Charakteristikum des freikirchlichen Religionsunterrichts ist seine Identität durch Gemeinsames und Verbindendes, aber auch durch Unterschiedliches, das sich durch die Schwerpunkte der einzelnen Bünde der „Freikirchen in Österreich“ ergibt. Der Religionsunterricht möchte diese Einheit in der Vielfalt reflektieren, die jungen Menschen mit ihrer jeweils eigenen Tradition vertraut machen und einen Beitrag zur Bildung dieser umfassenden christlichen Identität leisten.
+Die Inhalte und die Kompetenzen der in der Folge angeführten Lehrpläne entsprechen formalen Richtlinien. Die Glaubensgrundsätze, wie sie kompakt in der Verfassung der „Freikirchen Österreichs“ zu finden sind, sind hingegen inhaltliche Festschreibungen. Die Lehrpläne des freikirchlichen Religionsunterrichts möchten Kompetenzen und Grundsätze miteinander kombinieren. Jedes Themengebiet des Lehrplans eines jeweiligen Schuljahres wird – zumindest zum Teil – behandelt, bei den Unterkapiteln sind durch die Lehrkräfte nach eigenem Ermessen Schwerpunkte zu setzen. Je nach Umfang des Religionsunterrichts pro Klasse und je nach Schulform sind spezifische Schwerpunktsetzungen und Differenzierungen pädagogisch sinnvoll, weshalb sie ausdrücklich zu begrüßen sind.
+Die „Freikirchen in Österreich“ sind sich bei der Nennung all dieser Ziele bewusst, dass die angeführten Anliegen und Grundsätze selbst auf vieles hinweisen, was es erst zu erreichen gilt. Besonders die Hoffnung auf das Gelingen und das Vertrauen auf Gottes Hilfe sei aber eine Ermutigung dafür, das Gute unermüdlich zu suchen und sich daran zu beteiligen, dass die Welt etwas schöner, besser und gerechter wird.
+Semesterübergreifendes Kompetenzmodell
+Das zumindest europaweit Besondere an diesem Kompetenzmodell und den 14 Kompetenzen für die mündliche Reifeprüfung ist, dass sich alle Kirchen und Religionsgesellschaften, die in Österreich Religionsunterricht verantworten, darauf verständigt haben, welche Kompetenzbereiche und -dimensionen in den Blick genommen werden sowie welche Kompetenzen eine religiös gebildete Person auszeichnen.
+14 Kompetenzbereiche und Kompetenzdimensionen
+Das Kompetenzmodell für den freikirchlichen Religionsunterricht beinhaltet prozessbezogene Kompetenzbereiche und inhaltsbezogene Kompetenzdimensionen. Die Kompetenzbereiche werden durch Buchstaben A bis E gekennzeichnet. Die Zuordnung der schulstufenspezifischen inhaltsbezogenen Kompetenzen zu den Kompetenzbereichen erfolgt mithilfe dieser Buchstaben.
+  - A Wahrnehmen und beschreiben religiös bedeutsamer Phänomene (Perzeption)
+  - B Verstehen und deuten religiös bedeutsamer Sprache und Glaubenszeugnisse (Kognition)
+  - C Gestalten und handeln in religiösen und ethischen Fragen (Performanz)
+  - D Kommunizieren und (be)urteilen von Überzeugungen mit religiösen Argumenten und im Dialog (Interaktion)
+  - E Teilhaben und entscheiden begründeter (Nicht-)Teilhabe an religiöser und gesellschaftlicher Praxis (Partizipation)
+Entsprechend der Domänenspezifität eines kompetenzorientierten Religionsunterrichts ist es gleichermaßen wichtig, dass darüber hinaus Kompetenzdimensionen identifiziert werden, die für religiöse Bildung grundlegend sind: Es handelt sich dabei um „Menschen und ihre Lebensorientierung“, „Gelehrte gelebte Bezugsreligion“, „Religion in Gesellschaft und Kultur“ sowie um „Religiöse und weltanschauliche Vielfalt“. Eine ausgewogene Thematisierung dieser Dimensionen ist wichtig, damit sich Schülerinnen und Schüler angesichts der Individualisierung und Pluralisierung von Religion kompetent verhalten können.
+Kompetenzen für die mündliche Reifeprüfung „Freikirchliche Religion“
+Die in der Oberstufe zu erwerbenden Kompetenzen sind besonders in Hinblick auf die Reifeprüfung folgende:
+- – Die Schülerinnen und Schüler sind in der Lage, sich selbst, ihr Lebensumfeld und die Welt mit ihren Chancen, Problemen, Grenzen und Entwicklungsmöglichkeiten offen und differenziert wahrzunehmen und diese Wahrnehmung zum Ausdruck zu bringen.
+- – Die Schülerinnen und Schüler können religiös bedeutsame Phänomene wahrnehmen. Sie (er)kennen und verstehen Sprach-, Kommunikations- und Gestaltungsformen, die für das religiöse Selbst- und Weltverständnis charakteristisch sind.
+- – Sie erkennen die vielfältigen Dimensionen religiösen Denkens und Handelns und reflektieren die unterschiedlichen Zugänge zur Religion sowie verschiedene Ausdrucksformen von Spiritualität.
+- – Die Schülerinnen und Schüler können die zentrale Botschaft, die Grundbegriffe, die Aussagen der wichtigsten Texte bzw. Lehren, sowie entscheidende Phasen und geschichtliche Schlüsselereignisse ihrer Religion/Konfession wiedergeben und deuten. Sie können in der Fülle des Einzelnen religionsspezifische bzw. theologische Leitmotive entdecken.
+- – Die Schülerinnen und Schüler sind in der Lage, zwischen verschiedenen kulturellen Ausprägungen ihrer Religion zu differenzieren, deren Gemeinsamkeiten bzw. Unterschiede zu erkennen und sensibel darzustellen.
+- – Die Schülerinnen und Schüler können Grundformen religiöser Praxis (zB Rituale bzw. religiöse Riten und Feiern) in ihrer allgemeinen und persönlichen Bedeutung beschreiben und reflektieren.
+- – Die Schülerinnen und Schüler können eigene religiöse Vorstellungen auf Grund der zentralen Deutungsmuster ihrer Religion reflektieren. Sie können wichtige Grundlagen anderer Religionen/Konfessionen/Weltanschauungen darlegen.
+- – Die Schülerinnen und Schüler sind in der Lage, die zentralen Deutungsmuster ihrer Religion mit den Deutungsmustern anderer religiöser Traditionen/Weltanschauungen/Weltbilder in Beziehung zu setzen.
+- – Auf Basis ihres Wissens und der erworbenen dialogischen Grundhaltung sind die Schülerinnen und Schüler in der Lage, in der (religions)pluralen Gesellschaft mit Angehörigen anderer Kulturen, Konfessionen und Religionen respektvoll zu kommunizieren.
+- – Die Schülerinnen und Schüler können verschiedene (religiös fundierte) Modelle ethischen Handelns beschreiben und beurteilen.
+- – Die Schülerinnen und Schüler sind fähig, auf der Basis religiöser Grundwerte zu ethischen Konflikten sowie den damit verbundenen gesellschaftlichen Diskursen Stellung zu nehmen.
+- – Die Schülerinnen und Schüler sind fähig, die zentrale Botschaft und die Deutungsmuster ihrer Religion als relevant für das Leben des/der Einzelnen und das Leben in der Gemeinschaft aufzuzeigen und zu würdigen.
+- – Die Schülerinnen und Schüler sind in der Lage, in (inter)kulturellen und ethischen Herausforderungen unserer Welt Handlungsoptionen zu entwickeln und zu begründen, sowie Möglichkeiten von eigenem verantwortlichem Handeln zu beschreiben.
+- – Die Schülerinnen und Schüler können einen verantwortlichen Umgang mit Mensch und Natur darlegen
+**Bildungs- und Lehraufgabe, Lehrstoff:**
+Inhaltsbezogene Kompetenzen der einzelnen Schulstufen (Module)
+Der Lehrplan gliedert die Bildungs- und Lehraufgaben sowie die Lehrstoffe in Lernstufen (Klassen) und darüber hinaus ab der 2. Klasse in Semester. An zumindest dreijährigen mittleren und höheren Schulen (neue Oberstufe) bilden die Semester von der 10. bis zur vorletzten Schulstufe Kompetenzmodule und bildet die jeweils letzte Schulstufe dieser Schulen ein Kompetenzmodul. An der Oberstufe der allgemein bildenden höheren Schule entsprechen die 1. bis 4. bzw. 5. Klassen den 5. bis 8. bzw. 9. Klassen, an berufsbildenden höheren Schulen entsprechen die 1. bis 5. Klassen den I. bis V. Jahrgängen.
+1. Klasse (1. und 2. Semester)
+Kompetenzdimension Menschen und ihre Lebensorientierung
+A Wahrnehmen/ Beschreiben
+Bewusstsein entwickeln für:
+- – die Frage nach dem (Un)Sinn des Lebens
+- – die eigene Suche nach Orientierung und eigener Identität, Veränderung des eigenen Körpers; nach Sinn und deren Ausdrucksformen
+- – jede Person als Schöpfung Gottes
+- – die neue Identität durch Christus
+- – Beziehungen als kostbare Gaben
+Benennen:
+- – der Erfahrung von Glück und Leid, Trennung und Verlust, Niederlage und Sieg
+- – der eigenen Orientierungssuche in Freundschaft, Sexualität und Partnerschaft
+- – persönlicher Erfahrungen in der Nachfolge Jesu
+B Verstehen/ Deuten
+Problembewusstsein entwickeln für:
+- – die Gefahren der Informations- und Kommunikationstechnologie; der Genussfähigkeit und des Suchtverhaltens; von Esoterik, Okkultismus, Spiritismus
+Auseinandersetzen mit:
+- – Beziehungen, verschiedenen Rollen des Individuums in der Gesellschaft (Familie, Peers, Schule, Gemeinde, Jugendgruppe, Vereine, Konsument, Staatsbürger, Rechtsperson, etc.); verschiedenen Idealbildern, Vorbildern und Idolen
+D Kommunizieren/ (Be)urteilen
+Reflektieren über:
+- – die Bedeutung des individuellen Glaubenszeugnisses
+- – eigene Kommunikation und wesentliche Aspekte der Gesprächskultur
+Kompetenzdimension Gelehrte und gelebte Bezugsreligion
+A Wahrnehmen/ Beschreiben
+Kennen und darstellen:
+- – der Verfassung und Organisation der Bündnisgemeinschaft „Freikirchen in Österreich“
+- – der einzelnen Bündnisgemeinschaften im Überblick und der Strukturen der einzelnen Bünde
+- – der Rechtssituation der „Freikirchen in Österreich“
+- – gemeinsamer Glaubensgrundlagen im Überblick
+Lektüre:
+- – 5 Mosebücher und synoptische Evangelien
+B Verstehen/ Deuten
+Einordnen:
+- – der Kirchengeschichte: von den Anfängen bis zum karolingischen Kaiserreich
+Nennen und erklären:
+- – der Vielfalt der biblischen Gottesvorstellungen und Namen Gottes sowie des 1. Gebots
+- – des Monotheismus des AT als historisch-kulturelles und als spirituelles Phänomen; Polytheismus in Kulturen des Altertums (insbesondere Zeugnisse aus dem AT und die griechisch-römische Götterwelt)
+- – Israel zur Zeit Jesu (religiöse Gruppierungen)
+Verstehen und Deuten von biblischen Aussagen:
+- – aus dem AT: der Messias und entsprechende Aussagen von Propheten
+- – aus dem NT: Jesus Christus, als Messias und Erlöser: damals und heute
+- – zur Nachfolge Jesu, Bekehrung und Taufe
+D Kommunizieren/ (Be)urteilen
+Unterscheiden von:
+- – Idealbildern und Götzen im biblischen Kontext und heute
+C Gestalten/ handeln
+Anwenden:
+- – biblischer Lebensbilder als Vorbilder christlichen Glaubens und für die persönliche Nachfolge: die Apostel und die Zeug(inn)en des Lebens und Wirkens Jesu
+Kompetenzdimension Religion in Gesellschaft und Kultur
+B Verstehen/ Deuten
+Problembewusstsein entwickeln für:
+- – Autoritäten, Hierarchien und die Rolle des Staates im persönlichen Leben des Individuums
+- – Erfahrungen und Auseinandersetzung mit der Natur; ökonomischer, ökologischer und sozialer Fortschritt; Chancen und Gefahren des Fortschritts
+- – Grenzen des Wachstums, nachhaltige Entwicklungen, Machbarkeitswahn
+- – Aufteilung der Welt in unterschiedliche ökonomische Zonen und damit verbundene Probleme
+- – Wirtschaftssysteme (Kapitalismus, Kommunismus und der „Dritte Weg der christlichen Sozialreform“)
+- – Verteilung des Reichtums in der Welt
+- – Verhältnis von Glauben und Wissen
+D Kommunizieren/ (Be)urteilen
+Stellung beziehen zum Thema:
+- – Schöpfer und Schöpfung/ Geschöpfe
+- – Tierethik
+- – Ethik für das Leben
+C Gestalten/ Handeln + E Teilhaben/ entscheiden
+Achtsamkeit und Sensibilität aneignen:
+- – im Konsum- und Umweltverhalten, Umgang mit Geld und Gütern
+- – Beziehungen, verschiedene Rollen des Individuums in der Gesellschaft (Familie, Peers, Schule, Gemeinde, Jugendgruppe, Vereine, Konsument, Staatsbürger, Rechtsperson, etc.)
+Kompetenzdimension Religiöse und weltanschauliche Vielfalt
+A Wahrnehmen/ Beschreiben + B Verstehen/ Deuten
+Kennen und unterscheiden:
+- – anderer christlicher Konfessionen, deren Gemeinsamkeiten und Besonderheiten
+Erläutern:
+- – der Trennung von Kirche und Staat in Österreich
+A Wahrnehmen/ Beschreiben
+Kennen und darstellen:
+- – unterschiedlicher Erscheinungsformen und Funktionen von Religion und Weltanschauung
+- – der Religionen der Welt
+- – der wichtigsten religiösen Riten und Gebräuche des Judentums heute, aufbauend auf den alttestamentlichen Schriften
+B Verstehen/ Deuten + D Kommunizieren/ (Be)urteilen
+(An)erkennen:
+- – des alttestamentlichen Judentums als Grundlage für das Christentum
+Vergleichen und in Beziehung setzen:
+- – des alttestamentlichen Judentums mit dem Christentum
+Reflektieren und (kritisch) beurteilen:
+- – der Geschichte des Judentums in der Diaspora, von Antisemitismus und Shoah
+2. Klasse (3. Semester)
+Kompetenzdimension Menschen und ihre Lebensorientierung
+A Wahrnehmen/ Beschreiben + D Kommunizieren/ (Be)urteilen
+Erkennen, mitteilen, vergleichen und bewerten von:
+- – Freiheiten und Zwängen in der Lebenswelt Jugendlicher
+- – Glück-Erfahrungen und Glücksvorstellungen
+- – Identitätssuche durch Freiheitsideale sowie Ausprobieren/ Überschreiten von Grenzen
+- – unterschiedlicher Qualität von Sinnangeboten; Jugendkulturen, Trends, Szenen; Symbolen der Lebenssituation Jugendlicher, Ritualen, Initiationsriten
+- – Krisen und Schicksalsschlägen, Ängsten, Suizid
+B Verstehen/ Deuten + D Kommunizieren/ (Be)urteilen
+Unterscheiden können von:
+- – Lebensfreude und Hedonismus
+Einsicht erlangen in und beurteilen von:
+- – Fragen bzw. Erfahrungen von Sinn, Sinnverlust und Sinnlosigkeit
+- – gesellschaftlichen Phänomenen wie Aggression, Gewalt und Gewaltlosigkeit, Konflikten und Konflikt-bewältigung, Krieg und Frieden
+A Wahrnehmen/ Beschreiben + B Verstehen/ Deuten + C Gestalten/ Handeln
+Reflektieren von, Sensibilität und Achtsamkeit entwickeln für:
+- – den Umgang mit der eigenen Sexualität, die Verantwortung für den/die Partner/in, biblisch-christliche Werte in diesem Bereich
+Anerkennen, interpretieren und selbst gestalten von:
+- – Kunst und künstlerischer Tätigkeit als Ausdrucksformen des Lebens, religiösen/ spirituellen Themen in der Kunst, künstlerischer Gestaltung kirchlicher Bereiche
+Kompetenzdimension Religiöse und weltanschauliche Vielfalt
+A Wahrnehmen/ Beschreiben + B Verstehen/ Deuten + C Gestalten/ Handeln
+Kennenlernen/ beschreiben, auseinandersetzen mit, mitgestalten:
+- – von freikirchlicher Gemeinde als Organisationsform und soziales Modell
+- – christlichen Lebens in der Gemeinde
+- – der diakonischen Arbeit (frei)kirchlicher Hilfsorganisationen
+- – kirchlicher Entwicklungszusammenarbeit und verschiedener Formen der Mission
+E Teilhaben/ Entscheiden
+Motivation entwickeln für:
+- – christliches Engagement im gemeindlichen und über-/ außergemeindlichen Kontext
+B Verstehen/ Deuten
+Einordnen:
+- – der Kirchengeschichte: Kirche und Reformbewegungen im Mittelalter (Orden, Klöster, Armutsbewegung, Franziskus), Vor-Reformation (Waldenser, Wyclif, Hus), Reformation (Luther, Zwingli, Calvin) sowie der Täuferbewegung (als Vorläufer freikirchlichen Glaubenslebens)
+A Wahrnehmen/ Beschreiben
+Lektüre:
+- – Geschichtsbücher des AT
+- – Johannes-Evangelium und Apostelgeschichte
+A Wahrnehmen/ Beschreiben + B Verstehen/ Deuten + C Gestalten/ Handeln
+Kennenlernen und erarbeiten:
+- – der Einordnung biblischer Texte im gesamtbiblischen/ heilsgeschichtlichen Kontext am Beispiel des Buches Ruth
+- – verschiedener Interpretationsmöglichkeiten biblischer Texte am Beispiel des Hohelieds Salomos
+- – von Methoden der Auslegung und Anwendung biblischer Texte am Beispiel der geschichtlichen Bücher im AT und NT, insbesondere der Apostelgeschichte
+Erkennen, unterscheiden und anwenden:
+- – der Bibel als Textsammlung, Erkenntnisquelle und Selbstoffenbarung Gottes im täglichen Leben
+- – der Bedeutung des Heiligen Geistes und seines Wirkens in der Apostelgeschichte und heute: die Charismen und die Geistestaufe
+A Wahrnehmen/ Beschreiben + B Verstehen/ Deuten
+Sich einen Überblick verschaffen und untersuchen:
+- – des Themas Liebe (im Sinne der Partnerschaft) in biblischen Texten
+Unterscheiden von:
+- – Liebe als Agape, Philia und Eros; Liebesgebot Jesu; Feindesliebe; 1. Korinther 13
+– eine Sichtweise entwickeln für:
+- – Gemeinde als Leib Christi
+Verstehen und aneignen:
+- – des Apostolischen Glaubensbekenntnisses
+A Wahrnehmen/ Beschreiben + B Verstehen/ Deuten + D Kommunizieren/ (Be)urteilen
+Verständnis entwickeln für, sich eine Meinung bilden, diskutieren über:
+- – theologische Themen/ Fragestellungen wie allgemeines Priestertum, Gemeinschaft der Heiligen, Missionsauftrag, die Frage nach der Rechtfertigung
+Auseinandersetzen mit:
+- – Themen wie Konfrontation mit dem Tod, Begräbnisritualen, Jenseitsvorstellungen, Auferstehung, Welt-untergang und Endzeiterwartung
+Sich klar werden über:
+- – die Relevanz eines persönlichen Glaubenslebens
+- – die Relevanz der biblischen Neugeburt (Johanes 3) für den eigenen Heilsweg
+2. Klasse (4. Semester)
+Kompetenzdimension Religiöse und weltanschauliche Vielfalt
+A Wahrnehmen/ Beschreiben + B Verstehen/ Deuten
+Kennen, darlegen, erläutern:
+- – der wichtigsten Grundbegriffe und zentralen Botschaften des Islam
+B Verstehen/ Deuten + D Kommunizieren/ (Be)urteilen
+Vergleichen und in Beziehung setzen:
+- – der drei Weltreligionen Christentum, Judentum und Islam
+A Wahrnehmen/ Beschreiben
+Wahrnehmen und beschreiben von:
+- – Unterschieden bei Ausdrucksformen des Lebens sowie religiöser Themen in der Kunst/ der künstlerischen Gestaltung in einzelnen christlichen Konfessionen bzw. in den Weltreligionen
+A Wahrnehmen/ Beschreiben + B Verstehen/ Deuten + D Kommunizieren/ (Be)urteilen
+Kenntnis erlangen von, beurteilen von, Stellung beziehen zu, abgrenzen von:
+- – religiösen Sondergemeinschaften, Sekten, Zivilreligion
+- – funktionalisierten Formen der Religiosität, Aberglaube
+B Verstehen/ Deuten + D Kommunizieren/ (Be)urteilen
+Auseinandersetzen:
+- – mit der Begegnung mit dem Fremden (individuell, kulturell, religiös)
+Reflektieren, beurteilen von:
+- – eigenen Vorurteilen und denen anderer; Sündenbockmechanismen, Rassismus, Antisemitismus
+Sensibilität und Problembewusstsein entwickeln für:
+- – multikulturelle und religiös-plurale Formen des Zusammenlebens in der Gesellschaft
+C Gestalten/ Handeln + E Teilhaben/ Entscheiden
+Verantwortungs- und respektvoll und wertschätzend umgehen:
+- – mit Fremden (individuell, kulturell, religiös), auf der Grundlage biblischer Wertvorstellungen
+Kompetenzdimension Religion in Gesellschaft und Kultur
+A Wahrnehmen/ Beschreiben + B Verstehen/ Deuten
+Kennenlernen:
+- – der Bereiche Ethik und Moral allgemein,
+- – verschiedener Möglichkeiten ethischen Denkens (zB Pflichtethik, Utilitarismus)
+- – ethischer Argumentationsarten
+Bewusstsein entwickeln für und auseinandersetzen mit:
+- – ethischen Begriffen wie Gewissen, Gut und Böse
+- – psychischen sowie moralischen Prozessen der Wahrnehmung, Urteilsbildung, verantwortliches Handeln
+- – Verhalten wie Zivilcourage und humanitärem Engagement
+B Verstehen/ Deuten + D Kommunizieren/ (Be)urteilen
+Erarbeiten und Beurteilen:
+- – der Menschenrechte und ihrer Umsetzung in verschiedenen Gesellschaftsformen
+- – der Weltanschauung des Humanismus
+B Verstehen/ Deuten + D Kommunizieren/ (Be)urteilen + C Gestalten/ Handeln + E Teilhaben/ Entscheiden
+Erarbeiten, Vergleichen, Bewerten, Anwenden und Aneignen:
+- – individueller und biblischer Wertvorstellungen sowie daraus folgenden Einstellungen und Verhaltensweisen im Umgang mit sich selbst, anderen Menschen, der Schöpfung
+B Verstehen/ Deuten + E Teilhaben/ Entscheiden
+Problembewusstsein bzw. Bereitschaft entwickeln für:
+- – Abhängigkeiten und sozial verantwortete Selbstbestimmung, gesellschaftlich sowie individuell
+- – Umgang mit Verantwortung
+B Verstehen/ Deuten + D Kommunizieren/ (Be)urteilen
+Bewusstsein entwickeln für und Stellung beziehen zu:
+- – Formen alternativer und naturbezogener Lebensführung
+- – wichtigen Aspekten der Umwelt-, Sozial- und Medizinethik
+C Gestalten/ Handeln + E Teilhaben/ entscheiden
+Sensibilität, Achtsamkeit, respektvollen Umgang entwickeln für:
+- – die Würde des Menschen und Schutz des Lebens als Grundlagen für das Zusammenleben
+- – Leben mit Einschränkungen und Behinderungen
+3. Klasse (5. Semester)
+Kompetenzdimension Menschen und ihre Lebensorientierung
+A Wahrnehmen/ Beschreiben + B Verstehen/ Deuten
+Bewusstsein entwickeln für:
+- – Reifungsprozesse und die eigene Adoleszenz
+- – den Wunsch, anders zu sein
+- – die Ich-Findung in der Spannung zwischen Selbstwertgefühl und Geltungsdrang
+Kennen und Darstellen:
+- – der Erlösungsangebote der Jugendkultur
+- – verschiedener Persönlichkeitsmodelle
+- – eines Selbstkonzepts
+A Wahrnehmen/ Beschreiben
+Bewusstsein entwickeln für:
+- – das Phänomen des Bösen
+- – Be- und Entschleunigung
+C Gestalten/ Handeln
+Achtsamkeit und Sensibilität aneignen:
+- – für einen verantwortungsbewussten Umgang mit sexuellen Wünschen und Bedürfnissen; für den Umgang mit Tabus
+- – im Umgang mit Leistung und Leistungsdruck; im Umgang mit Kritik, Zweifel und Fehlern
+Anwenden:
+- – von Vergebung und Versöhnung
+D Kommunizieren/ (Be)urteilen
+Reflektieren über:
+- – Weisheitsbücher
+- – Männer und Frauen zwischen Geschlecht und gesellschaftlicher Erwartung, Feminismus, Gender-Studies
+Kompetenzdimension Gelehrte und gelebte Bezugsreligion
+A Wahrnehmen/ Beschreiben
+Kennen und Darstellen:
+- – der Kirchengeschichte vom 16. – 19. Jahrhundert
+- – der Erweckungsbewegungen
+- – von Säkularisierung und Aufklärung
+- – der Entstehung und Bedeutung der Bibel als Textsammlung
+Lektüre:
+- – Paulinische Briefe
+- – Weisheitsbücher
+Kenntnisse aneignen von:
+- – bedeutenden Theologen und Persönlichkeiten in der Geschichte der Freikirchen und der Kirchengeschichte
+- – der Herrnhuter Brüdergemeine
+(An)erkennen:
+- – der Bedeutung der Inspiration der Bibel
+B Verstehen/ Deuten
+Verstehen und Deuten von biblischen Aussagen:
+- – biblisches Menschenbild: Seele und Geist als untrennbare Bestandteile der Persönlichkeit
+- – Schuld und Sünde: (nicht)religiöse Bewältigungsversuche
+Auseinandersetzen mit:
+- – Entstehung und Bedeutung der Bibel als Textsammlung
+D Kommunizieren/ (Be)urteilen
+Reflektieren und (kritisches) Beurteilen:
+- – von Sondergemeinschaften und Kirchen; von lebensfördernden und einengenden religiösen Wegen; von Fundamentalismus im religiösen, politischen und gesellschaftlichen Bereich
+- – verschiedener Zugänge und Möglichkeiten der Textauslegung: Interpretation, Exegese, Hermeneutik, die Bedeutung der Inspiration der Bibel
+- – Religionskritik, Theologie als Wissenschaft
+- – Darwinismus, Evolutionstheorie und biblische Schöpfung
+3. Klasse (6. Semester)
+Kompetenzdimension Religiöse und weltanschauliche Vielfalt
+A Wahrnehmen/ Beschreiben
+Kennen und Darstellen von:
+- – Hinduismus, Buddhismus, Taoismus, Konfuzianismus
+- – verschiedenen Naturreligionen
+B Verstehen/ Deuten
+Auseinandersetzen mit:
+- – Mythen der Menschwerdung
+E Teilhaben/ Entscheiden
+Achtsamkeit und Sensibilität aneignen:
+- – in mystischen und spirituellen Traditionen
+- – in verschiedenen Formen der Heiligung
+Kompetenzdimension Religion in Gesellschaft und Kultur
+B Verstehen/ Deuten
+Einordnen:
+- – des Dekalogs und anderen Rechtssystemen bzw. Regulationen im AT (religiös und säkular)
+- – der Bergpredigt, das Revolutionäre an der Botschaft Jesu im NT (religiös und säkular)
+Vergleichen und in Beziehung setzen:
+- – des biblischen Menschenbilds, mit Seele und Geist als untrennbare Bestandteile der Persönlichkeit
+C Gestalten/ Handeln
+Achtsamkeit und Sensibilität aneignen:
+- – im Umgang mit der Natur und ihren Ressourcen, Raubbau und Umweltprobleme; Technisierung und Industrialisierung, Mobilität und Verkehr
+- – im Blick auf den Klimawandel als Herausforderung der Gegenwart
+D Kommunizieren/ (Be)urteilen
+Reflektieren und (kritisches) Beurteilen von:
+- – verschiedenen Bereichen der Technik-Ethik: Gentechnik, Biotechnik, Reproduktionstechnik, Informationstechnologie
+- – Wirtschaftstheorien und –modellen (Entwickeln einer Ethik in der Wirtschaft)
+- – Gefährdung der Würde des Lebens
+Reflektieren über:
+- – Gesellschaftsverträge und Utopien; Staat, Rechte und Pflichten des Individuums
+- – Sozialethik und Widerstand
+Stellung beziehen zu:
+- – politischen Strömungen wie Sozialismus, Kommunismus, Liberalismus, Nationalismus
+- – gesellschaftlicher Solidarität
+- – Fragen nach der Gerechtigkeit im persönlichen, sozialen und globalen Leben, Initiativen
+4. Klasse (7. Semester)
+Kompetenzdimension Menschen und ihre Lebensorientierung
+A Wahrnehmen/ Beschreiben
+Bewusstsein entwickeln für:
+- – Aufbrüche und Umbrüche im Jugendalter (erwachsen werden in der Spannung zwischen Reife und Neuanfang)
+Kennen und Darstellen:
+- – von Verständnisebenen der Wirklichkeit (Mythos, Wahrheit, Symbole, Realität und Virtualität)
+A Wahrnehmen/ Beschreiben + B Verstehen/ Deuten
+Kennen und unterscheiden:
+- – von philosophischen, psychologischen und soziologischen Menschenbilds; und diese mit christlichen in Beziehung setzen
+B Verstehen/ Deuten
+Auseinandersetzen mit:
+- – Zukunftsentwürfen, Utopien und Apokalypsen
+- – dem Gegensatz von Gut und Böse im biblischen Kontext, Theodizee (Frage nach dem Leid, dem Bösen, etc.)
+- – der Veränderung eigener Gottesvorstellungen
+- – der Frage nach der Beweisbarkeit Gottes
+Verstehen und Deuten von biblischen Aussagen:
+- – aus dem AT: Psalmen als prophetische Texte
+C Gestalten/ Handeln
+Achtsamkeit und Sensibilität aneignen:
+- – im Blick auf Arbeit und neuen Formen der Arbeit
+Entwickeln:
+- – von eigenen Lebensentwürfen
+- – der eigenen beruflichen Zukunft
+Anwenden:
+- – von Psalmen, Klageliedern und Sprüchen als Spiegelbild des persönlichen Glaubenslebens und der alltäglichen Lebensführung
+D Kommunizieren/ (Be)urteilen
+Reflektieren und (kritisches) Beurteilen:
+- – der Vielfalt familiären Zusammenlebens und der individuellen Familienplanung
+- – von Partnerschaft (Wunschvorstellungen und Wirklichkeit)
+- – der aktuellen Diskussion über geschlechtsspezifische Lebensstile
+- – der biblischen Sicht von Ehe und Familie
+Stellung beziehen zu:
+- – der Frage nach den Zielen im Leben
+E Teilhaben/ Entscheiden
+Bezeugen von:
+- – eigenen Glaubenserfahrungen
+Kompetenzdimension Gelehrte und gelebte Bezugsreligion
+A Wahrnehmen/ Beschreiben
+Kennen und Darstellen:
+- – der Rolle der Freikirchen als gesellschaftlicher Faktor in Österreich
+Lektüre:
+- – Offenbarung
+Bewusstsein entwickeln für:
+- – Christenverfolgung in der Geschichte und Gegenwart
+B Verstehen/ Deuten
+Auseinandersetzen mit:
+- – modernen gesellschaftlichen Tendenzen und Trends im Bereich der Religionen
+Einordnen:
+- – der Kirchengeschichte: 20. und 21. Jahrhundert
+- – von Glaubensvorbildern: Märtyrer und Heilige in dieser Zeit
+D Kommunizieren/ (Be)urteilen
+Reflektieren über:
+- – Gebrauch und Missbrauch religiöser Ausdrucksformen
+- – unser Leben jetzt und in der Zukunft anhand der Offenbarung
+4. Klasse (8. Semester)
+Kompetenzdimension Religiöse und weltanschauliche Vielfalt
+A Wahrnehmen/ eschreiben + B Verstehen/ Deuten
+Erläutern:
+- – des Weltethos
+B Verstehen/ Deuten
+Auseinandersetzen mit:
+- – Erscheinungsformen des Atheismus
+C Gestalten/ Handeln
+Achtsamkeit und Sensibilität aneignen:
+- – im Dialog mit anderen Religionen
+- – in der Herausforderung mit Atheismus und christlichen Antworten
+Kompetenzdimension Religion in Gesellschaft und Kultur
+A Wahrnehmen/ Beschreiben
+Lektüre
+- – AT: Prophetenbücher
+- – NT: Nicht-paulinische Briefe
+A Wahrnehmen/ Beschreiben + B Verstehen/ Deuten
+Erläutern:
+- – eines Beitrags des Christentums zur Entwicklung von Zivilisation, Kunst und Kultur
+- – wesentlicher ideologischer Systeme der Gegenwart und ihrer Dynamik (Faschismus und Totalitarismus, Demokratie, Pluralismus, Relativismus)
+- – des Wertewandels in der postindustriellen Gesellschaft, zB Kultur des Infotainments, Synkretismus
+B Verstehen/ Deuten
+Auseinandersetzen mit:
+- – alternativen Modellen im naturwissenschaftlichen, sozialen, ökologischen, ökonomischen Bereich
+C Gestalten/ Handeln
+Entwickeln:
+- – von Gesellschaftsverantwortung und Zivilcourage durch das Vorbild der Propheten im AT
+- – einer Berufsethik
+- – von Gewaltlosigkeit und Frieden mit der gesamten Schöpfung als Lebensprinzipien
+D Kommunizieren/ (Be)urteilen
+Reflektieren und (kritisches) Beurteilen von:
+- – der Verantwortung der Wissenschaft: Fortschrittsdenken, Machbarkeitswahn versus Zukunftsangst
+- – dem Umgang mit Atomenergie
+- – aktuellen Aspekten naturwissenschaftlicher Forschung
+5. Klasse (9. Semester)
+Die Kompetenzbereiche des 7. Semesters (8. Klasse 1. Modul) sind zu vertiefen und zu ergänzen.
+5. Klasse (10. Semester)
+Die Kompetenzbereiche des 8. Semesters (8. Klasse 2. Modul) sind zu vertiefen und zu ergänzen.
