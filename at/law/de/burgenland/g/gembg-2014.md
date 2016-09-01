@@ -1149,6 +1149,17 @@ Nach Maßgabe der vorhandenen Mittel können Gemeindebediensteten für besondere
 (7) Der Fahrtkostenzuschuss ist mit dem jeweiligen Monatsentgelt im Voraus auszuzahlen. Bereits ausgezahlte, nicht gebührende Beträge sind hereinzubringen.
 (8) Der Fahrtkostenzuschuss gilt als Aufwandsentschädigung.
 
+## § 88a
+<!-- {"label":"§ 88a","id":"LBG40019173","since":"2016-09-01","amended_by":"LGBl. Nr. 32/2017"} -->
+
+**§ 88a**
+**Trauungsentschädigung**
+(1) Gemeindebediensteten, die als Standesbeamtinnen oder als Standesbeamte eine Trauung außerhalb der im Dienstplan vorgeschriebenen Dienststunden vornehmen, gebührt anstelle einer Überstundenvergütung oder einer Sonn- und Feiertagsvergütung und anstelle von Reisegebühren sowie als Ersatz für sonstige Aufwendungen mit Ausnahme der Entschädigung für Kleidung (Bekleidungspauschale) eine Trauungsentschädigung. Diese beträgt
+- 1. für Trauungen an Werktagen außer Samstag 6,09 %
+- 2. für Trauungen an Samstagen, Sonntagen und gesetzlichen Feiertagen 9,14 %
+des Referenzbetrags gemäß § 4 Abs. 4 LBBG 2001 für jede vorgenommene Trauung.
+(2) (Anm.: entfallen mit LGBl. Nr. 32/2017)
+
 ## § 89
 <!-- {"label":"§ 89","id":"LBG40019174","since":"2015-11-01","amended_by":"LGBl. Nr. 32/2017"} -->
 
@@ -2030,6 +2041,15 @@ In die im § 145 Abs. 2 und 3 und im § 151 angeführte Gesamtverwendungsdauer s
 **Kündigung**
 Bei Betreuungspersonen mit einer Gesamtverwendungsdauer von weniger als fünf Jahren ist der Kündigungsgrund des § 127 Abs. 3 auch dann erfüllt, wenn die Betreuungsperson wegen Wegfalls von Stunden (§ 145 Abs. 2) nicht mehr innerhalb der Gemeinde an einer Kinderbetreuungseinrichtung (Schule, Kindergarten usw.) zumindest im Ausmaß einer Wochenstunde beschäftigt werden kann. Die im § 127 Abs. 3 enthaltene Kündigungsbeschränkung ist auch in diesem Fall anzuwenden.
 
+## § 150b
+<!-- {"label":"§ 150b","id":"LBG40019191","since":"2016-09-01","amended_by":"LGBl. Nr. 32/2017"} -->
+
+**2. Abschnitt**
+**Besondere Bestimmungen für Betreuungspersonen der Entlohnungsgruppen l2b1 und l3**
+**§ 150b**
+**Anwendungsbereich**
+Unbeschadet des § 32 Abs. 1 des Gemeindebedienstetengesetzes 1971 ist dieser Abschnitt auf jene Betreuungspersonen anzuwenden, die bereits am 31. August 2016 als Betreuungsperson oder als pädagogische Fachkraft (§ 151a Abs. 1) in einem Dienstverhältnis zu einer burgenländischen Gemeinde gestanden sind und keine Erklärung nach § 157g abgegeben haben.
+
 ## § 150c
 <!-- {"label":"§ 150c","id":"LBG40018086","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
 
@@ -2059,6 +2079,15 @@ Bei Betreuungspersonen mit einer Gesamtverwendungsdauer von weniger als fünf Ja
 | 18 | 3.523,80 | 2.833,00 |
 | 19 | 3.553,70 | 2.883,70 |
 (2) Abweichend von § 66 Abs. 2 beträgt der Vorrückungszeitraum zwei Jahre.
+
+## § 150d
+<!-- {"label":"§ 150d","id":"LBG40019192","since":"2016-09-01","amended_by":"LGBl. Nr. 32/2017"} -->
+
+**3. Abschnitt**
+**Besondere Bestimmungen für Betreuungspersonen der Entlohnungsgruppen gb1 und gb2**
+**§ 150d**
+**Anwendungsbereich**
+Dieser Abschnitt ist auf jene Betreuungspersonen anzuwenden, die ab dem 1. September 2016 ein Dienstverhältnis zu einer burgenländischen Gemeinde als Betreuungsperson oder als pädagogische Fachkraft (§ 151a Abs. 1) begründen oder eine Erklärung nach § 157g abgegeben haben.
 
 ## § 150e
 <!-- {"label":"§ 150e","id":"LBG40018087","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
@@ -2157,7 +2186,7 @@ getrennt festzulegen.
 **Dienstzulagen**
 (1) Pädagogischen Fachkräften der Entlohnungsgruppe l2b1 oder der Entlohnungsgruppe gb1 an gemischtsprachigen Kinderbetreuungseinrichtungen, die ihre Gruppe auch in kroatischer oder ungarischer Sprache führen oder die die Kinder sonst in einer dieser Volksgruppensprachen betreuen, gebührt anstelle der Vergütung gemäß § 87 eine Dienstzulage in der Höhe von 79,80 Euro.
 (2) Bis zur Erbringung des Nachweises der ausreichenden Kenntnisse der betreffenden Volksgruppensprache (§ 1 Abs. 2 des Gesetzes über die fachlichen Anstellungserfordernisse für Kindergärtner(innen) und Erzieher(innen)) gebührt die Dienstzulage nach Abs. 1 in der Höhe von 50%.
-(3) Den Leiterinnen und Leitern von Kinderbetreuungseinrichtungen (§ 18 Abs. 2 Bgld. KBBG 2009) der Entlohnungsgruppe l2b1 gebührt eine Dienstzulage (Leiterinnen- und Leiterzulage). Diese beträgt monatlich
+(3) Den Leiterinnen und Leitern von Kinderbetreuungseinrichtungen (§ 18 Abs. 2 Bgld. KBBG 2009) der Entlohnungsgruppe l2b1 oder gb1 gebührt eine Dienstzulage (Leiterinnen- und Leiterzulage). Diese beträgt monatlich
 - 1. bei mehr als drei Gruppen 247,70 Euro,
 - 2. bei drei Gruppen 184,10 Euro,
 - 3. bei zwei Gruppen 124,40 Euro,
@@ -2220,12 +2249,30 @@ Die dienstvertraglich vereinbarte Verwendung als pädagogische Fachkraft umfasst
 (1) Bei pädagogischen Fachkräften mit einer Gesamtverwendungsdauer von weniger als fünf Jahren ist der Kündigungsgrund des § 127 Abs. 3 auch dann erfüllt, wenn die pädagogische Fachkraft wegen Wegfalls von Stunden (§ 151c Abs. 3) nicht mehr innerhalb der Gemeinde an einer Kinderbetreuungseinrichtung (§ 18 Abs. 2 Bgld. KBBG 2009) oder als Betreuungsperson an einer Schule (§ 151f) zumindest im Ausmaß ihrer gesicherten Stunden beschäftigt werden kann. Die im § 127 Abs. 3 enthaltene Kündigungsbeschränkung ist auch in diesem Fall anzuwenden.
 (2) Abs. 1 ist auf Helferinnen und Helfer sinngemäß anzuwenden.
 
+## § 151l
+<!-- {"label":"§ 151l","id":"LBG40019194","since":"2016-09-01","amended_by":"LGBl. Nr. 32/2017"} -->
+
+**2. Abschnitt**
+**Besondere Bestimmungen für pädagogische Fachkräfte der Entlohnungsgruppen l2b1 und l3**
+**§ 151l**
+**Anwendungsbereich**
+Dieser Abschnitt ist auf jene pädagogischen Fachkräfte anzuwenden, die bereits am 31. August 2016 als pädagogische Fachkraft oder als Betreuungsperson (§ 141 Abs. 1) in einem Dienstverhältnis zu einer burgenländischen Gemeinde gestanden sind und keine Erklärung nach § 157g abgegeben haben.
+
 ## § 151m
 <!-- {"label":"§ 151m","id":"LBG40018089","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
 
 **§ 151m**
 **Monatsentgelt**
 Das Monatsentgelt der in § 151l genannten pädagogischen Fachkräfte richtet sich nach § 150c Abs. 1 in Verbindung mit § 151c Abs. 1. § 150c Abs. 2 ist anzuwenden.
+
+## § 151n
+<!-- {"label":"§ 151n","id":"LBG40019195","since":"2016-09-01","amended_by":"LGBl. Nr. 32/2017"} -->
+
+**3. Abschnitt**
+**Besondere Bestimmungen für pädagogische Fachkräfte der Entlohnungsgruppen gb1 und gb2**
+**§ 151n**
+**Anwendungsbereich**
+Dieser Abschnitt ist auf jene pädagogischen Fachkräfte anzuwenden, die ab dem 1. September 2016 ein Dienstverhältnis zu einer burgenländischen Gemeinde als pädagogische Fachkraft oder als Betreuungsperson (§ 141 Abs. 1) begründen oder eine Erklärung nach § 157g abgegeben haben.
 
 ## § 151o
 <!-- {"label":"§ 151o","id":"LBG40018091","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
@@ -2393,6 +2440,20 @@ Auf die am 31. Oktober 2015 in einem Dienstverhältnis zur Gemeinde stehenden Ge
 (3) § 143 Abs. 4 und § 144a Abs. 3, jeweils in der Fassung des Gesetzes LGBl. Nr. 48/2015, sind auf Freizeitpädagoginnen und Freizeitpädagogen (VII. Hauptstück), deren Dienstverhältnis zur Gemeinde bereits vor dem 1. Jänner 2016 begonnen hat, nicht anzuwenden.
 (4) Auf pädagogische Fachkräfte ist das VIIa. Hauptstück mit jenen Abweichungen anzuwenden, die für sie dienstvertraglich am 31. Dezember 2015 gegolten haben.
 
+## § 157g
+<!-- {"label":"§ 157g","id":"LBG40019187","since":"2016-09-01","amended_by":"LGBl. Nr. 32/2017"} -->
+
+**§ 157g**
+**Übergangsbestimmungen zur Novelle LGBl. Nr. 52/2016 - Optionsrecht für pädagogische Fachkräfte und Betreuungspersonen**
+(1) Die als pädagogische Fachkräfte in Kinderbetreuungseinrichtungen oder als Betreuungspersonen in der schulischen Tagesbetreuung verwendeten Bediensteten, die zum Zeitpunkt des Inkrafttretens des Gesetzes LGBl. Nr. 52/2016 bereits im Dienst der Gemeinde stehen, können gegenüber dem Dienstgeber schriftlich erklären, dass für sie §§ 151n bis 151p statt der §§ 151l und 151m bzw. §§ 150d bis 151 statt §§ 150b und 150c anzuwenden sind. Eine solche schriftliche Erklärung ist unwirksam, wenn ihr die Gemeindebediensteten eine Bedingung beigefügt haben. Die Abgabe einer solchen Erklärung ist nur einmal zulässig.
+(2) Die Erklärung kann bis spätestens 28. Februar 2017 abgegeben werden; sie kann nicht widerrufen werden. Die Erklärung wird mit dem auf die Abgabe der Erklärung folgenden Monatsersten wirksam, sofern in der Erklärung nicht ausdrücklich ein späterer Zeitpunkt bestimmt wird, der nur der erste Tag eines Kalendermonats sein darf und nach dem 31. August 2016 sowie vor dem 2. März 2017 liegen muss. Wird die Erklärung im September 2016 abgegeben, kann in der Erklärung auch der 1. September 2016 als Wirksamkeitstermin bestimmt werden.
+(3) Der Dienstgeber hat den optierenden Gemeindebediensteten die neue besoldungsrechtliche Stellung schriftlich mitzuteilen. Dieses Schreiben gilt als Änderung des Dienstvertrags.
+(4) Im Fall einer Option richtet sich die Einstufung und die nächste Vorrückung der Gemeindebediensteten nach ihrem Besoldungsdienstalter. Die §§ 157a und 157b sind mit der Maßgabe anzuwenden, dass
+- 1. mit der Vorrückung in die Überleitungsstufe sich das Besoldungsdienstalter in der Entlohnungsgruppe gb1 um sechs Monate und in der Entlohnungsgruppe gb2 um ein Jahr erhöht und
+- 2. ab dem Wirksamwerden der Optionserklärung in den Entlohnungsgruppen gb1 und gb2 keine Wahrungszulagen gebühren.
+(5) Abweichend von § 157f Abs. 3 ist § 144a Abs. 3 auf alle Betreuungspersonen anzuwenden, die eine Erklärung nach Abs. 1 abgegeben haben.
+(6) Mit Wirksamkeit der Optionserklärung findet § 4 GemBÜG 2014 auf pädagogische Fachkräfte und Betreuungspersonen Anwendung.
+
 ## § 157h
 <!-- {"label":"§ 157h","id":"LBG40018094","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
 
@@ -2408,6 +2469,15 @@ Auf die am 31. Oktober 2015 in einem Dienstverhältnis zur Gemeinde stehenden Ge
 **§ 157i**
 **Anpassung der Wahrungszulagen für das Jahr 2016**
 Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach § 157a Abs. 6 oder Abs. 8 erhöhen sich bei übergeleiteten Gemeindebediensteten.
+
+## § 157l
+<!-- {"label":"§ 157l","id":"LBG40019197","since":"2016-09-01","amended_by":"LGBl. Nr. 32/2017"} -->
+
+**§ 157l**
+**Übergangsbestimmung zur Novelle LGBl. Nr. 32/2017**
+(1) Auf pädagogische Fachkräfte und Betreuungspersonen, die nach dem 31. Mai 2016 aus dem Dienstverhältnis zu einer burgenländischen Gemeinde ausgeschieden und nach dem 31. August 2016, jedoch vor dem Tag der Kundmachung des Gesetzes LGBl. Nr. 32/2017 in ein Dienstverhältnis zu einer anderen burgenländischen Gemeinde aufgenommen worden sind, sind weiterhin die §§ 151n bis 151p bzw. die §§ 150d bis 151 anzuwenden.
+(2) Die in Abs. 1 angeführten pädagogischen Fachkräfte und Betreuungspersonen können gegenüber dem Dienstgeber schriftlich erklären, dass auf sie die §§ 151l und 151m statt der §§ 151n bis 151p bzw. die §§ 150b und 150c statt der §§ 150d bis 151 anzuwenden sind.
+(3) Auf die Erklärung ist § 157g Abs. 1 bis 3 mit der Maßgabe anzuwenden, dass die Erklärung bis spätestens 30. September 2017 abgegeben werden kann und mit Beginn des neuen Dienstverhältnisses wirksam wird.
 
 ## § 158
 <!-- {"label":"§ 158","id":"LBG40018080","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
