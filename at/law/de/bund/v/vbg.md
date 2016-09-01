@@ -1235,7 +1235,7 @@ Wenn die Vertragslehrperson bis zum Tag der Wirksamkeit der Überstellung die Ü
 (3) § 4 Abs. 4 ist nicht anzuwenden. Übersteigt die Dauer der mit einer Vertragslehrperson aufeinanderfolgend eingegangenen befristeten Dienstverhältnisse fünf Jahre, gilt das zuletzt eingegangene Dienstverhältnis ab diesem Zeitpunkt als unbefristetes Dienstverhältnis, soweit nicht § 39 Abs. 7 letzter Satz entgegensteht.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40160596","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 40","id":"NOR40185716","since":"2016-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Ausbildungsphase**
 § 40. (1) Vertragslehrpersonen, die die Voraussetzungen für die Zuordnung in die Entlohnungsgruppe pd gemäß § 38 Abs. 3 (allenfalls in Verbindung mit § 38 Abs. 4 und 5) oder gemäß § 38 Abs. 11 erfüllen, beginnen ihr Dienstverhältnis mit der Ausbildungsphase.
@@ -1248,9 +1248,11 @@ Wenn die Vertragslehrperson bis zum Tag der Wirksamkeit der Überstellung die Ü
 zu absolvieren.
 (3) Die Ausbildungsphase endet mit Ablauf des Monates, in dem das Studium gemäß Abs. 2 Z 2 erfolgreich abgeschlossen worden ist.
 (4) Anschließend an die Ausbildungsphase ist in den Fällen des Abs. 2 Z 2 lit. c das auf das berufsbegleitend abzuschließende Lehramtsstudium aufbauende Masterstudium gemäß § 38 Abs. 2 Z 2 zu absolvieren.
+(5) Bundesvertragslehrpersonen an berufsbildenden mittleren und höheren Schulen kann für ihr berufsbegleitend zu absolvierendes Bachelorstudium zur Erlangung eines Lehramtes im Bereich der Sekundarstufe Berufsbildung, mit Ausnahme des berufsbegleitenden Bachelorstudiums der Sekundarstufe Berufsbildung „Facheinschlägige Studien ergänzende Studien“, für den Besuch von Lehrveranstaltungen an der Pädagogischen Hochschule eine Freistellung von der Unterrichtsverpflichtung im Gesamtausmaß von bis zu 22 Wochen oder höchstens 110 Tagen, soweit dies für die Präsenz an der Pädagogischen Hochschule erforderlich ist, unter Beibehaltung des Entgeltes gewährt werden.
+(6) Die Zeit der Freistellungen ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
 
 ## § 40a
-<!-- {"label":"§ 40a","id":"NOR40172471","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 40a","id":"NOR40206112","since":"2016-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Dienstpflichten**
 § 40a. (1) Die Vertragslehrperson ist zur gewissenhaften und engagierten Wahrnehmung der pädagogischen Kernaufgaben und zur sorgfältigen Erfüllung der sonstigen sich aus der lehramtlichen Stellung ergebenden Aufgaben verpflichtet.
@@ -1397,7 +1399,7 @@ an Dienstleistung entfallen.
 (4) Eine Wiederbestellung ist zulässig. Die Personalstelle hat der zur Abteilungsvorstehung oder Fachvorstehung bestellten Vertragslehrperson frühestens sechs und spätestens drei Monate vor Ablauf der Frist gemäß Abs. 3 schriftlich mitzuteilen, ob sie wiederbestellt wird. Eine Wiederbestellung bedarf keines Ausschreibungs- und Besetzungsverfahrens; sie ist auf unbestimmte Zeit wirksam. Wird von einer Wiederbestellung abgesehen, wird das Dienstverhältnis in ein Dienstverhältnis als Vertragslehrperson ohne Abteilungsvorstehungsfunktion oder Fachvorstehungsfunktion umgewandelt und ist die Abteilungsvorstehungsfunktion oder Fachvorstehungsfunktion auszuschreiben.
 
 ## § 45a
-<!-- {"label":"§ 45a","id":"NOR40160607","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 45a","id":"NOR40206115","since":"2016-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Pflichten und Rechte der Abteilungs- und Fachvorstehung**
 § 45a. (1) Vertragslehrpersonen in der Funktion Abteilungsvorstehung und Fachvorstehung haben die Schulleitung im Qualitätsmanagement zu unterstützen und nach Maßgabe der Größe und des Organisationsplans der Schule in Unterordnung unter die Schulleiterin oder den Schulleiter Leitungs- und Koordinationsaufgaben im jeweiligen Team wahrzunehmen. Sie sind Vorgesetzte der Lehrkräfte des jeweiligen Teams.
@@ -1428,7 +1430,7 @@ an Dienstleistung entfallen.
 (2) Die Inhaberin oder der Inhaber der Leitungsfunktion hat für ihre oder seine Vertretung eine Diensteinteilung dahingehend zu treffen, dass während ihrer oder seiner Abwesenheit eine dauernde Vertretung sicher gestellt ist.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40179070","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 46","id":"NOR40189314","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
 
 **Entgelt**
 § 46. (1) Das Monatsentgelt für vollbeschäftigte Vertragsbedienstete im Pädagogischen Dienst beträgt:
@@ -1495,7 +1497,7 @@ an Dienstleistung entfallen.
 (4) Bei Leitung mehrerer Schulen ist die Dienstzulage nach der den Schulen insgesamt zugewiesenen Lehrkräften in Vollbeschäftigungsäquivalenten und der Komplexität der Struktur der Schulen zu bemessen.
 
 ## § 46c
-<!-- {"label":"§ 46c","id":"NOR40179074","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 46c","id":"NOR40206300","since":"2016-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Dienstzulage für Abteilungs- und Fachvorstehung**
 § 46c. (1) Vertragslehrpersonen, die in die Funktion Abteilungs- oder Fachvorstehung bestellt oder mit einer solchen Funktion provisorisch betraut sind, gebührt eine Dienstzulage.
@@ -3245,7 +3247,7 @@ getrennt festzulegen.
 (3) Bei Vertragslehrpersonen mit einer Gesamtverwendung als Lehrperson an einer inländischen öffentlichen Schule, Universität oder Hochschule, an der Akademie der bildenden Künste, an einer mit Öffentlichkeitsrecht ausgestatteten inländischen privaten Schule, Universität oder Hochschule oder an einer Pädagogischen Hochschule oder der Hochschule für Agrar- und Umweltpädagogik Wien im Ausmaß von weniger als fünf Jahren können die Stunden der nicht gesicherten Verwendung vom Dienstgeber ohne Zustimmung der Dienstnehmerin oder des Dienstnehmers in Wegfall gebracht werden, wobei sich das Monatsentgelt entsprechend ändert.
 
 ## § 90d
-<!-- {"label":"§ 90d","id":"NOR40185723","since":"2016-01-18","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 90d","id":"NOR40206421","since":"2016-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Entlohnungsgruppen des Entlohnungsschemas I L**
 § 90d. (1) Das Entlohnungsschema I L umfasst die Entlohnungsgruppen l ph, l 1, l 2a 2, l 2a 1, l 2b 1 und l 3.
@@ -3276,7 +3278,7 @@ aufweisen.
 - 5. Berufspraxis gemäß Anlage 1 Z 24.1 Abs. 3 BDG 1979.
 
 ## § 90e
-<!-- {"label":"§ 90e","id":"NOR40179092","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 90e","id":"NOR40206530","since":"2016-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Monatsentgelt, Dienstzulagen, Erzieherzulage und Vergütungen für Schul- und Unterrichtspraktika im Entlohnungsschema I L**
 § 90e. (1) Das Monatsentgelt der Vertragslehrer des Entlohnungsschemas I L beträgt:
