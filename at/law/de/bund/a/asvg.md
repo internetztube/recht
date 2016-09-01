@@ -89,7 +89,7 @@ language_status: "official"
 - 12. die Richtlinie 2014/66/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen im Rahmen eines unternehmensinternen Transfers, ABl. Nr. L 157 vom 27.05.2014 S. 1.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40154343","since":"2014-01-01","amended_by":"BGBl. I Nr. 187/2013"} -->
+<!-- {"label":"§ 4","id":"NOR40185111","since":"2016-09-01","amended_by":"BGBl. I Nr. 75/2016"} -->
 
 **ABSCHNITT II.**
 **Umfang der Versicherung.**
@@ -101,7 +101,7 @@ language_status: "official"
 - 2. die in einem Lehrverhältnis stehenden Personen (Lehrlinge);
 - 3. die im Betrieb der Eltern, Großeltern, Wahl- oder Stiefeltern ohne Entgelt regelmäßig beschäftigten Kinder, Enkel, Wahl- oder Stiefkinder, die das 17. Lebensjahr vollendet haben und keiner anderen Erwerbstätigkeit hauptberuflich nachgehen, alle diese soweit es sich nicht um eine Beschäftigung in einem land- oder forstwirtschaftlichen oder gleichgestellten Betrieb (§ 27 Abs. 2) handelt;
 - 4. die zum Zwecke der vorgeschriebenen Ausbildung für den künftigen, abgeschlossene Hochschulbildung erfordernden Beruf nach Abschluß dieser Hochschulbildung beschäftigten Personen, wenn die Ausbildung nicht im Rahmen eines Dienst- oder Lehrverhältnisses erfolgt, jedoch mit Ausnahme der Volontäre;
-- 5. Schüler (Schülerinnen), die in Ausbildung zum gehobenen Dienst für Gesundheits- und Krankenpflege nach dem Gesundheits- und Krankenpflegegesetz, BGBl. I Nr. 108/1997, oder zu einem medizinischen Assistenzberuf im Sinne des Medizinische Assistenzberufe-Gesetzes (MABG), BGBl. I Nr. 89/2012, stehen, bzw. Studierende an einer medizinisch-technischen Akademie nach dem MTD-Gesetz, BGBl. Nr. 460/1992, oder an einer Hebammenakademie nach dem Hebammengesetz, BGBl. Nr. 310/1994;
+- 5. Schülerinnen/Schüler an Schulen für Gesundheits- und Krankenpflege und Auszubildende in Lehrgängen nach dem Gesundheits- und Krankenpflegegesetz (GuKG), BGBl. I Nr. 108/1997, Schülerinnen/Schüler und Auszubildende in Lehrgängen zu einem medizinischen Assistenzberuf nach dem Medizinische Assistenzberufe-Gesetz (MABG), BGBl. I Nr. 89/2012, sowie Studierende an einer medizinisch-technischen Akademie nach dem MTD-Gesetz, BGBl. Nr. 460/1992;
 - 6. Vorstandsmitglieder (Geschäftsleiter) von Aktiengesellschaften, Sparkassen, Landeshypothekenbanken sowie Versicherungsvereinen auf Gegenseitigkeit und hauptberufliche Vorstandsmitglieder (Geschäftsleiter) von Kreditgenossenschaften, alle diese, soweit sie auf Grund ihrer Tätigkeit als Vorstandsmitglied (GeschäftsleiterIn) nicht schon nach Z 1 in Verbindung mit Abs. 2 pflichtversichert sind;
 - 7. die Heimarbeiter und die diesen nach den jeweiligen gesetzlichen Vorschriften über die Heimarbeit arbeitsrechtlich gleichgestellten Personen;
 - 8. Personen, denen im Rahmen beruflicher Maßnahmen der Rehabilitation nach den §§ 198 oder 303 berufliche Ausbildung gewährt wird, wenn die Ausbildung nicht auf Grund eines Dienst- oder Lehrverhältnisses erfolgt;
@@ -129,13 +129,13 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 39/1997)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40181686","since":"2016-06-01","amended_by":"BGBl. I Nr. 44/2016"} -->
+<!-- {"label":"§ 5","id":"NOR40185114","since":"2016-09-01","amended_by":"BGBl. I Nr. 75/2016"} -->
 
 **Ausnahmen von der Vollversicherung.**
 § 5. (1) Von der Vollversicherung nach § 4 sind – unbeschadet einer nach § 7 oder nach § 8 eintretenden Teilversicherung – ausgenommen:
 - 1. Die Kinder, Enkel, Wahlkinder, Stiefkinder und Schwiegerkinder eines selbständigen Landwirtes im Sinne des § 2 Abs. 1 Z. 1 des Bauern-Sozialversicherungsgesetzes, wenn sie hauptberuflich in dessen land(forst)wirtschaftlichem Betrieb beschäftigt sind;
 - 2. Dienstnehmer und ihnen gemäß § 4 Abs. 4 gleichgestellte Personen, ferner Heimarbeiter und ihnen gleichgestellte Personen sowie die im § 4 Abs. 1 Z 6 genannten Personen, wenn das ihnen aus einem oder mehreren Beschäftigungsverhältnissen im Kalendermonat gebührende Entgelt den Betrag gemäß Abs. 2 nicht übersteigt (geringfügig beschäftigte Personen);
-  - 3. a) Dienstnehmer hinsichtlich einer Beschäftigung in einem öffentlich-rechtlichen oder unkündbaren privatrechtlichen Dienstverhältnis zum Bund, zu einem Bundesland, einem Bezirk oder einer Gemeinde sowie zu von diesen Körperschaften verwalteten Betrieben, Anstalten, Stiftungen oder Fonds, ferner die dauernd angestellten Dienstnehmer der gesetzlich anerkannten Religionsgesellschaften und die dauernd angestellten Dienstnehmer und die Vorstandsmitglieder der Salzburger Sparkasse sowie deren Rechtsnachfolger alle diese, wenn
+  - 3. a) Dienstnehmer hinsichtlich einer Beschäftigung in einem öffentlich-rechtlichen oder unkündbaren privatrechtlichen Dienstverhältnis zum Bund, zu einem Bundesland, einem Bezirk oder einer Gemeinde sowie zu von diesen Körperschaften verwalteten Betrieben, Anstalten, Stiftungen oder Fonds, ferner die dauernd angestellten Dienstnehmer der gesetzlich anerkannten Religionsgesellschaften und die dauernd angestellten Dienstnehmer und die Vorstandsmitglieder Salzburger Sparkasse sowie deren Rechtsnachfolger alle diese, wenn
     - aa) ihnen aus ihrem Dienstverhältnis die Anwartschaft auf Ruhe- und Versorgungsgenüsse, die den Leistungen der betreffenden Unfall- und Pensionsversicherung gleichwertig sind – im Falle des Vorbereitungsdienstes spätestens mit Ablauf dieses Dienstes – zusteht und
     - bb) sie im Erkrankungsfalle Anspruch auf Weiterzahlung ihrer Dienstbezüge durch mindestens sechs Monate haben;
   - b) nicht schon unter lit. a fallende Dienstnehmer hinsichtlich einer Beschäftigung in einem Dienstverhältnis, das die Krankenversicherung nach den Vorschriften über die Krankenversicherung öffentlich Bediensteter bei der Versicherungsanstalt öffentlich Bediensteter oder bei der Versicherungsanstalt für Eisenbahnen und Bergbau begründet, wenn ihnen aus ihrem Dienstverhältnis die Anwartschaft auf Ruhe- und Versorgungsgenüsse, die den Leistungen der betreffenden Unfall- und Pensionsversicherung gleichwertig sind – im Falle des Vorbereitungsdienstes spätestens mit Ablauf dieses Dienstes – zusteht;
@@ -159,8 +159,9 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 - 14. Rechtsanwälte hinsichtlich einer Beschäftigung, die die Teilnahme an der Versorgungseinrichtung einer Rechtsanwaltskammer begründet;
 - 15. die nach § 2 Abs. 1 Z 3 FSVG pflichtversicherten ZiviltechnikerInnen;
 - 16. Personen in einem Ausbildungsverhältnis nach § 4 Abs. 1 Z 5, wenn
-  - a) sie nach § 8 Abs. 1 Z 2 lit. b in der Pensionsversicherung teilversichert sind oder
-  - b) ihre Ausbildung im Rahmen eines die Vollversicherung begründenden Dienstverhältnisses nach § 25 MABG durchgeführt wird.
+  - a) sie nach § 8 Abs. 1 Z 2 lit. b in der Pensionsversicherung teilversichert sind,
+  - b) ihre Ausbildung im Rahmen eines der Vollversicherung unterliegenden Dienstverhältnisses nach § 25 MABG durchgeführt wird oder
+  - c) sie ihre Ausbildung zu einem Pflegeassistenzberuf (§ 82 GuKG) an einer Schule im Sinne des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, oder an einer Privatschule im Sinne des Privatschulgesetzes, BGBl. Nr. 244/1962, absolvieren.
 (2) Ein Beschäftigungsverhältnis gilt als geringfügig, wenn es
 - 1. für eine kürzere Zeit als einen Kalendermonat vereinbart ist und für einen Arbeitstag im Durchschnitt ein Entgelt von höchstens € 31,92, insgesamt jedoch von höchstens 415,72 € gebührt oder
 - 2. für mindestens einen Kalendermonat oder auf unbestimmte Zeit vereinbart ist und im Kalendermonat kein höheres Entgelt als 415,72 € gebührt.
@@ -5914,7 +5915,7 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 § 349a. Die Vertragspartner nach diesem Abschnitt sind verpflichtet, spätestens ab 1. Jänner 2004 die für die Versicherten (Angehörigen) erbrachten Leistungen mit den Versicherungsträgern nach einheitlichen Grundsätzen elektronisch abzurechnen. Der Hauptverband hat diese Grundsätze im übertragenen Wirkungsbereich festzusetzen und im Internet kundzumachen. Bei der Festsetzung der Grundsätze unterliegt er den Weisungen des Bundesministers für Gesundheit.
 
 ## § 350
-<!-- {"label":"§ 350","id":"NOR40071520","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
+<!-- {"label":"§ 350","id":"NOR40185115","since":"2016-09-01","amended_by":"BGBl. I Nr. 75/2016"} -->
 
 **Abgabe von Heilmitteln.**
 § 350. (1) Heilmittel (§ 136) und Heilbehelfe (§ 137) usw. dürfen für Rechnung der Krankenversicherungsträger von Apothekern und Hausapotheken führenden Ärzten nur unter folgenden Voraussetzungen abgegeben werden:
@@ -5925,6 +5926,9 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
     - – bei der Entlassung von PatientInnen aus der stationären Pflege oder
     - – während der Nachtstunden, an Wochenenden oder Feiertagen, wenn die Verordnung wegen Unaufschiebbarkeit der ärztlichen oder zahnärzlichen Handlung erforderlich ist, und
 - 3. Verschreibbarkeit nach den Regeln des vom Hauptverband herausgegebenen Erstattungskodex (§ 31 Abs. 3 Z 12) und nach den Richtlinien über die ökonomische Verschreibweise (§ 31 Abs. 5 Z 13).
+(1a) Von Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege im Rahmen ihrer Berufsbefugnis (§ 15a GuKG) weiterverordnete Heilbehelfe dürfen von Apothekerinnen/Apothekern und Hausapotheken führenden Ärztinnen/Ärzten nur dann für Rechnung der Krankenversicherungsträger abgegeben werden, wenn
+- 1. die/der Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege im Rahmen einer Tätigkeit für eine Vertragseinrichtung des leistungszuständigen Krankenversicherungsträgers oder für eine/einen den Heilbehelf verordnende/n Vertragsärztin/Vertragsarzt oder Vertragsgruppenpraxis weiterverordnet und
+- 2. sich die/der Anspruchsberechtigte nicht in Anstaltspflege befindet, deren Leistungen durch Zahlungen im Sinne der §§ 148 Z 3 ff. ASVG als abgegolten gelten.
 (2) Verschreibungen von Heilmitteln durch Wahlärzte/Wahlärztinnen, Wahlzahnärzte/Wahlzahnärztinnen, Wahldentisten/Wahldentistinnen oder Wahl-Gruppenpraxen (§ 131 Abs. 1) sind, wenn die Anspruchsberechtigung gegeben und die Verordnung nach den Richtlinien über die ökonomische Verschreibweise zugelassen ist, im Falle der Bestätigung durch den Versicherungsträger den von den Vertragsärzten/Vertragsärztinnen, Vertragszahnärzten/Vertragszahnärztinnen und Vertragsdentisten/Vertragsdentistinnen (Vertrags-Gruppenpraxen) ausgestellten Rezepten gleichzustellen.
 (3) Bedarf eine Arzneispezialität oder ein Stoff für magistrale Zubereitungen, um auf Rechnung eines Sozialversicherungsträgers abgegeben werden zu können, der ärztlichen Bewilligung des chef- und kontrollärztlichen Dienstes der Sozialversicherungsträger, so ist diese Bewilligung unbeschadet des Bescheidrechtes des (der) Versicherten nach § 367 vom/von der verordnenden Arzt/Ärztin oder Zahnarzt/Zahnärztin (Dentist/Dentistin) einzuholen. Die Einholung der Bewilligung darf nicht auf den Patienten (die Patientin) übertragen werden. Wird die Bewilligung von Arzneispezialitäten im gelben Bereich des Erstattungskodex durch die nachfolgende Kontrolle nach § 31 Abs. 3 Z 12 lit. b ersetzt, ist die Zulässigkeit der Verschreibung auf Kosten der Sozialversicherungsträger von der Durchführung einer Dokumentation (§ 31 Abs. 5 Z 13) über Vorliegen und Einhaltung der bestimmten Verwendungen abhängig. Bei Verschreibungen ohne oder mit mangelhafter Dokumentation ist der Arzt/die Ärztin oder der Zahnarzt/die Zahnärztin (der Dentist/die Dentistin) nachweislich zu verwarnen; bei Wiederholung der Verletzung sind dem Sozialversicherungsträger die Kosten der Arzneispezialitäten vom/von der verschreibenden Arzt/Ärztin oder Zahnarzt/Zahnärztin (Dentist/Dentistin) zu ersetzen. Findet der Ersatz nicht statt oder nach wiederholtem Verstoß gegen die Dokumentationspflicht, kann dem Arzt/der Ärztin oder dem Zahnarzt/der Zahnärztin (dem Dentisten/der Dentistin) die ausnahmslose Bewilligungspflicht für Arzneispezialitäten des gelben Bereiches des Erstattungskodex befristet bis zur Dauer von drei Jahren auferlegt werden.
 (4) Die Wahl der Apotheke nach Abs. 1 obliegt dem (der) Anspruchsberechtigten; die Zuweisung an eine bestimmte Apotheke ist unzulässig.
