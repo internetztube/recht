@@ -89,7 +89,7 @@ Zugleich tritt Artikel I § 2 außer Kraft.
 - 2. Anlage 1D tritt mit 1. September 2009 in Kraft.
 
 ## Art. 3 § 2
-<!-- {"label":"Art. 3 § 2","id":"NOR40176859","since":"2015-11-18","amended_by":"BGBl. II Nr. 340/2015"} -->
+<!-- {"label":"Art. 3 § 2","id":"NOR40186731","since":"2016-09-02","amended_by":"BGBl. II Nr. 240/2016"} -->
 
 § 2. (1) Mit dem Inkrafttreten dieser Verordnung treten die in der Verordnung über die Lehrpläne für gewerbliche, technische und kunstgewerbliche Fachschulen, BGBl. Nr. 162/1963, in der Fassung der Verordnungen BGBl. Nr. 125/1964, 280/1965, 176/1969, 416/1979, 517/1982 und 88/1984 enthaltenen Lehrpläne der Fachschulen für Elektrotechnik (Anlage A 36) und der Fachschule für elektrische Nachrichtentechnik und Elektronik (Anlage A 37) außer Kraft.
 (2) Mit dem Inkrafttreten der in § 1 Abs. 2 genannten Bestimmungen treten folgende in der Verordnung über die Lehrpläne für gewerbliche, technische und kunstgewerbliche Fachschulen, BGBl. Nr. 162/1963, in der Fassung der Verordnungen BGBl. Nr. 125/1964, BGBl. Nr. 280/1965, BGBl. Nr. 176/1969; BGBl. Nr. 416/1979, BGBl. Nr. 517/1982, BGBl. Nr. 88/1984, BGBl. Nr. 592/1986, BGBl. Nr. 631/1987, BGBl. Nr. 452/1989 und BGBl. Nr. 762/1990, enthaltene Lehrpläne wie folgt außer Kraft:
@@ -109,15 +109,15 @@ Metallbearbeitung und Werkzeugbau, Motoren- und Kraftfahrzeugbau, Motoren und La
 (4) § 1 Z 1, 2, 5, 6, 8, 9, 10, 11, 12, 17, 18 und 19 treten jeweils mit Ablauf des 31. August 2010 außer Kraft.
 (5) § 1 Z 3 und 4 treten jeweils mit Ablauf des 31. August 2011 außer Kraft.
 (6) Folgende in den Anlagen enthaltene Lehrpläne treten jeweils hinsichtlich der 1. Klasse mit 31. August 2007 und hinsichtlich der 2.Klasse mit Ablauf des 31. August 2008 und hinsichtlich der weiteren Klassen klassenweise auslaufend außer Kraft:
-  - 1. Fachschule für Bautechnik – Ausbildungszweig Maurer und Zimmerer (Anlage 1A.1.1),
-  - 2. Fachschule für Tischlerei (Anlage 1A.1.2),
-  - 3. Fachschule für Elektrotechnik (Anlage 1A.3.1),
-  - 4. Fachschule für Elektronik (Anlage 1A.3.2),
-  - 5. Fachschule für Maschinenbau – Ausbildungszweig Fertigungstechnik (Anlage 1A.4.3),
-  - 6. Fachschule für Maschinenbau – Ausbildungszweig allgemeiner Maschinenbau (Anlage 1A.4.1),
-  - 7. Fachschule für Maschinenbau – Ausbildungszweig Kraftfahrzeugbau (Anlage 1A.4.2),
-  - 8. Fachschule für Flugtechnik (Anlage 1A.6.7),
-  - 9. Fachschule für Chemie – Ausbildungszweig technische Chemie (Anlage 1A.2.1),
+- 1. Fachschule für Bautechnik – Ausbildungszweig Maurer und Zimmerer (Anlage 1A.1.1),
+- 2. Fachschule für Tischlerei (Anlage 1A.1.2),
+- 3. Fachschule für Elektrotechnik (Anlage 1A.3.1),
+- 4. Fachschule für Elektronik (Anlage 1A.3.2),
+- 5. Fachschule für Maschinenbau – Ausbildungszweig Fertigungstechnik (Anlage 1A.4.3),
+- 6. Fachschule für Maschinenbau – Ausbildungszweig allgemeiner Maschinenbau (Anlage 1A.4.1),
+- 7. Fachschule für Maschinenbau – Ausbildungszweig Kraftfahrzeugbau (Anlage 1A.4.2),
+- 8. Fachschule für Flugtechnik (Anlage 1A.6.7),
+- 9. Fachschule für Chemie – Ausbildungszweig technische Chemie (Anlage 1A.2.1),
 - 10. Fachschule für Chemie – Ausbildungszweig Biochemie und Biotechnologie (Anlage 1A.2.2),
 - 11. Fachschule für Reproduktions- und Drucktechnik – Ausbildungszweig Druckformentechnik (Anlage 1A.6.5) sowie
 - 12. Fachschule für Reproduktions- und Drucktechnik – Ausbildungszweig Drucktechnik (Anlage 1A.6.6).
@@ -125,6 +125,7 @@ Metallbearbeitung und Werkzeugbau, Motoren- und Kraftfahrzeugbau, Motoren und La
 (8) § 1 Z 28 bis 33, 35, 36, 38, 39, 40 und 42 sowie die in den Anlagen 1C, 1C.1.1 bis 1C.1.6, 1C.1.8, 1C.1.9, 1C.2.2 bis 1C.2.4 sowie 1C.2.6 enthaltenen Lehrpläne treten jeweils hinsichtlich der 1. Klasse mit Ablauf des 31. August 2009 und hinsichtlich der weiteren Klassen jeweils mit Ablauf des 31. August der Folgejahre klassenweise auslaufend außer Kraft:
 (9) § 1 Z 13 und 16 sowie die Anlagen 1A.6.1 und 1A.6.4 treten hinsichtlich der 1. Klassen mit Ablauf des 31. August 2011 und hinsichtlich der weiteren Klassen jeweils mit Ablauf des 31. August der Folgejahre klassenweise auslaufend außer Kraft.
 (10) § 1 Z 26, 44 und 45 sowie die Anlagen 1.B.5.6, 1D und 1E treten jeweils hinsichtlich der 1. Klassen mit Ablauf des 31. August 2016 und hinsichtlich der weiteren Klassen mit Ablauf des 31. August der Folgejahre klassenweise auslaufend außer Kraft.
+(11) § 1 Z 14 sowie die Anlagen 1A und 1A.6.2 treten hinsichtlich der 1. Klasse mit Ablauf des 31. August 2016 und hinsichtlich der weiteren Klassen jeweils mit Ablauf des 31. August der Folgejahre klassenweise auslaufend außer Kraft.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12106815","since":"1993-10-16","amended_by":"BGBl. Nr. 702/1993"} -->
