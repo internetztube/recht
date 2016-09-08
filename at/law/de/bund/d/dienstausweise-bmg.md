@@ -94,11 +94,11 @@ language_status: "official"
 (3) Dienstausweise, die vor dem 1. Juli 2016 ausgestellt wurden, behalten bis zu dem auf der Vorderseite des Dienstausweises ausgewiesenen Gültigkeitsdatum ihre Gültigkeit.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40105624","since":"2009-06-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40186684","since":"2016-09-08","amended_by":"BGBl. II Nr. 244/2016"} -->
 
 **Anlage**
 Größe des Dienstausweises: 5,4 cm mal 8,5 cm
-Musterabbildung der Vorderseite:
-/Dokumente/Bundesnormen/NOR40105624/image001.jpg
-Musterabbildung der Rückseite:
-/Dokumente/Bundesnormen/NOR40105624/image002.jpg
+**Musterabbildung der Vorderseite:**
+/Dokumente/Bundesnormen/NOR40186684/image001.png
+**Musterabbildung der Rückseite:**
+/Dokumente/Bundesnormen/NOR40186684/image002.png
