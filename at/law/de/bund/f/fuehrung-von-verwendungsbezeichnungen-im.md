@@ -38,7 +38,7 @@ language_status: "official"
 § 3. Der 2. Abschnitt ist auf Beamte des Allgemeinen Verwaltungsdienstes (§ 136 BDG 1979) anzuwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40166118","since":"2014-12-01","amended_by":"BGBl. II Nr. 322/2014"} -->
+<!-- {"label":"§ 4","id":"NOR40186685","since":"2016-09-09","amended_by":"BGBl. II Nr. 245/2016"} -->
 
 **1. Unterabschnitt**
 **VERWENDUNG IM HÖHEREN AUSWÄRTIGEN DIENST IM INLAND**
@@ -53,7 +53,7 @@ language_status: "official"
   - f) der Leiter der Gruppe „Völkerrechtsbüro“ und
   - g) der Leiter der Abteilung „Protokoll“;
   - h) der Leiter der Stabstelle für Strategie und Planung;
-- 2. die in der Folge genannten Beamten der Verwendungsgruppe A 1, wenn ihnen zumindest das Gehalt der Gehaltsstufe 13 dieser Verwendungsgruppe gebührt:
+- 2. die in der Folge genannten Beamten der Verwendungsgruppe A 1, wenn ihnen zumindest das Gehalt der Gehaltsstufe 9 dieser Verwendungsgruppe gebührt:
   - a) die Stellvertreter von Sektionsleitern und
   - b) die Gruppenleiter, auf die Z 1 lit. b oder f nicht anzuwenden ist.
 
@@ -68,7 +68,7 @@ language_status: "official"
 - e) den Leiter der Abteilung für Multilaterale Entwicklungszusammenarbeit.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12111265","since":"1996-07-01"} -->
+<!-- {"label":"§ 5","id":"NOR40186686","since":"2016-09-09","amended_by":"BGBl. II Nr. 245/2016"} -->
 
 **Verwendungsbezeichnung „Gesandter“**
 § 5. Die Verwendungsbezeichnung „Gesandter“ haben folgende Beamte des höheren auswärtigen Dienstes während ihrer Verwendung im Inland zu führen:
@@ -77,15 +77,15 @@ language_status: "official"
   - b) die Leiter von Abteilungen sowie von diesen gleichzuhaltenden Organisationseinheiten, auf die § 4 Z 1 lit. b, d, e und g nicht anzuwenden ist,
   - c) der Pressesprecher des Bundesministers für auswärtige Angelegenheiten und
   - d) die Stellvertreter der im § 4 Z 1 lit. c, d, f und g genannten Beamten, auf die § 4 Z 2 nicht anzuwenden ist;
-- 2. die in der Folge genannten Beamten der Verwendungsgruppe A 1, wenn ihnen zumindest das Gehalt der Gehaltsstufe 11 dieser Verwendungsgruppe gebührt:
+- 2. die in der Folge genannten Beamten der Verwendungsgruppe A 1, wenn ihnen zumindest das Gehalt der Gehaltsstufe 7 dieser Verwendungsgruppe gebührt:
   - a) die Leiter von Referaten oder von diesen gleichzuhaltenden Organisationseinheiten und
   - b) die zumindest der Funktionsgruppe 4 der Verwendungsgruppe A 1 angehörenden Beamten, auf die die §§ 4 und 27 nicht anzuwenden sind.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12111266","since":"1996-07-01"} -->
+<!-- {"label":"§ 6","id":"NOR40186687","since":"2016-09-09","amended_by":"BGBl. II Nr. 245/2016"} -->
 
 **Verwendungsbezeichnung „Legationsrat“**
-§ 6. Die Verwendungsbezeichnung „Legationsrat“ haben Beamte des höheren auswärtigen Dienstes während ihrer Verwendung im Inland zu führen, denen zumindest das Gehalt der Gehaltsstufe 9 der Verwendungsgruppe A 1 gebührt und auf die die §§ 4, 5, 27 und 28 nicht anzuwenden sind.
+§ 6. Die Verwendungsbezeichnung „Legationsrat“ haben Beamte des höheren auswärtigen Dienstes während ihrer Verwendung im Inland zu führen, denen zumindest das Gehalt der Gehaltsstufe 5 der Verwendungsgruppe A 1 gebührt und auf die die §§ 4, 5, 27 und 28 nicht anzuwenden sind.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12111267","since":"1996-07-01"} -->
@@ -94,10 +94,10 @@ language_status: "official"
 § 7. Die Verwendungsbezeichnung „Legationssekretär“ haben definitive Beamte des höheren auswärtigen Dienstes während ihrer Verwendung im Inland zu führen, auf die die §§ 4 bis 6, 27 und 28 nicht anzuwenden sind.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12111268","since":"1996-07-01"} -->
+<!-- {"label":"§ 8","id":"NOR40186688","since":"2016-09-09","amended_by":"BGBl. II Nr. 245/2016"} -->
 
 **Verwendungsbezeichnung „Attaché“**
-§ 8. Die Verwendungsbezeichnung „Attaché“ haben provisorische Beamte des „höheren“ auswärtigen Dienstes während der Verwendung im Inland zu führen, auf die die §§ 4 bis 6, 27 und 28 nicht anzuwenden sind.
+§ 8. Die Verwendungsbezeichnung „Attaché“ haben Beamte des „höheren“ auswärtigen Dienstes während der Verwendung im Inland zu führen, auf die die §§ 4 bis 6, 27 und 28 nicht anzuwenden sind.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12111269","since":"1996-07-01"} -->
@@ -132,142 +132,137 @@ betraut worden sind.
 § 12. Die Verwendungsbezeichnung „Gerent“ haben Beamte zu führen, die mit der Leitung eines Generalkonsulats betraut sind und auf die § 11 Z 1 nicht anzuwenden ist.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12111273","since":"1996-07-01"} -->
+<!-- {"label":"§ 13","id":"NOR40186689","since":"2016-09-09","amended_by":"BGBl. II Nr. 245/2016"} -->
 
 **Verwendungsbezeichnung „Direktor“**
-§ 13. (1) Die Verwendungsbezeichnung „Direktor“ mit dem Zusatz „(des Österreichischen Kultur-instituts in .....)“ haben Beamte zu führen, die nach Durchführung des im Ausschreibungsgesetz 1989 in der jeweils geltenden Fassung vorgesehenen Ausschreibungs- und Begutachtungsverfahrens mit der Leitung eines Kulturinstitutes betraut worden sind.
-(2) Die Verwendungsbezeichnung „Stellvertretender Direktor“ mit dem Zusatz „(des Österreichischen Kulturinstituts in .....)“ haben Beamte zu führen, die entweder interimistisch mit der Leitung eines Kulturinstituts betraut sind oder die den nach Abs. 1 bestellten Direktor jeweils während dessen Verhinderungen als Dienststellenleiter zu vertreten haben.
+§ 13. (1) Die Verwendungsbezeichnung „Direktor“ mit dem Zusatz „(des Österreichischen Kultur-instituts in .....)“ haben Beamte zu führen, die mit der Leitung eines Kulturforums betraut worden sind.
+(2) Die Verwendungsbezeichnung „Stellvertretender Direktor“ mit dem Zusatz „des Österreichischen Kulturforums in .....“ haben Beamte zu führen, die entweder interimistisch mit der Leitung eines Kulturforums betraut sind oder die den Direktor jeweils während dessen Verhinderungen als Dienststellenleiter zu vertreten haben.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12111274","since":"1996-07-01"} -->
+<!-- {"label":"§ 14","id":"NOR40186690","since":"2016-09-09","amended_by":"BGBl. II Nr. 245/2016"} -->
 
 **Verwendungsbezeichnung „Gesandter“**
 § 14. Die Verwendungsbezeichnung „Gesandter“ haben Beamte des höheren Dienstes zu führen, die
 - 1. unbeschadet ihrer Funktionsgruppe und Gehaltsstufe als Stellvertreter des Leiters einer Botschaft oder einer Ständigen Vertretung verwendet werden, dessen Arbeitsplatz zumindest der Funktionsgruppe 8 der Verwendungsgruppe A 1 zugeordnet ist, oder
-- 2. als Stellvertreter des Leiters einer Botschaft oder einer Ständigen Vertretung Österreichs verwendet werden, dessen Arbeitsplatz der Funktionsgruppe 7 der Verwendungsgruppe A 1 zugeordnet ist und denen zumindest das Gehalt der Gehaltsstufe 11 der Verwendungsgruppe A 1 gebührt, oder
-- 3. als Spezialattaché einer Botschaft oder einer Ständigen Vertretung Österreichs im Ausland verwendet werden und denen zumindest das Gehalt der Gehaltsstufe 13 der Verwendungsgruppe A 1 gebührt; in derartigen Fällen ist die Verwendungsbezeichnung „Gesandter“ mit einem die jeweilige Spezialverwendung erläuternden Zusatz zu führen.
+- 2. als Stellvertreter des Leiters einer Botschaft oder einer Ständigen Vertretung Österreichs verwendet werden, dessen Arbeitsplatz der Funktionsgruppe 7 der Verwendungsgruppe A 1 zugeordnet ist und denen zumindest das Gehalt der Gehaltsstufe 7 der Verwendungsgruppe A 1 gebührt, oder
+- 3. als Spezialattaché einer Botschaft oder einer Ständigen Vertretung Österreichs im Ausland verwendet werden und denen zumindest das Gehalt der Gehaltsstufe 9 der Verwendungsgruppe A 1 gebührt; in derartigen Fällen ist die Verwendungsbezeichnung „Gesandter“ mit einem die jeweilige Spezialverwendung erläuternden Zusatz zu führen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12111275","since":"1996-07-01"} -->
+<!-- {"label":"§ 15","id":"NOR40186691","since":"2016-09-09","amended_by":"BGBl. II Nr. 245/2016"} -->
 
 **Verwendungsbezeichnung „Gesandter-Botschaftsrat“**
 § 15. Die Verwendungsbezeichnung „Gesandter-Botschaftsrat“ haben Beamte des höheren Dienstes zu führen, die als Stellvertreter des Leiters einer Botschaft oder Ständigen Vertretung Österreichs verwendet werden,
 - 1. dessen Arbeitsplatz der Funktionsgruppe 7 der Verwendungsgruppe
-A 1 zugeordnet ist und denen höchstens das Gehalt der Gehaltsstufe 10 der Verwendungsgruppe A 1 gebührt oder
-- 2. dessen Arbeitsplatz höchstens der Funktionsgruppe 6 der Verwendungsgruppe A 1 zugeordnet ist und denen zumindest das Gehalt der Gehaltsstufe 11 der Verwendungsgruppe A 1 gebührt.
+A 1 zugeordnet ist und denen höchstens das Gehalt der Gehaltsstufe 6 der Verwendungsgruppe A 1 gebührt oder
+- 2. dessen Arbeitsplatz höchstens der Funktionsgruppe 6 der Verwendungsgruppe A 1 zugeordnet ist und denen zumindest das Gehalt der Gehaltsstufe 7 der Verwendungsgruppe A 1 gebührt.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12111276","since":"1996-07-01"} -->
+<!-- {"label":"§ 16","id":"NOR40186692","since":"2016-09-09","amended_by":"BGBl. II Nr. 245/2016"} -->
 
 **Verwendungsbezeichnung „Botschaftsrat“**
-§ 16. (1) Die Verwendungsbezeichnung „Botschaftsrat“ haben Beamte des höheren Dienstes während ihrer Verwendung an einer Botschaft oder einer Ständigen Vertretung Österreichs zu führen, denen zumindest das Gehalt der Gehaltsstufe 9 der Verwendungsgruppe A 1 gebührt und auf die die Bestimmungen der §§ 9 bis 15 nicht anzuwenden sind.
-(2) Die Verwendungsbezeichnung „Botschaftsrat“ haben Beamte des gehobenen Dienstes während ihrer Verwendung als Stellvertreter des Leiters einer Botschaft oder einer Ständigen Vertretung Österreichs zu führen, denen zumindest das Gehalt der Gehaltsstufe 13 der Verwendungsgruppe A 2 gebührt.
-(3) Die Verwendungsbezeichnung „Botschaftsrat“ mit dem Zusatz „(Verwaltungsangelegenheiten)“ haben Beamte des gehobenen Dienstes während ihrer Verwendung an einer Botschaft oder einer Ständigen Vertretung Österreichs zu führen, denen zumindest das Gehalt der Gehaltsstufe 13 der Verwendungsgruppe A 2 gebührt und auf die Abs. 2 oder § 10 nicht anzuwenden sind.
+§ 16. (1) Die Verwendungsbezeichnung „Botschaftsrat“ haben Beamte des höheren Dienstes während ihrer Verwendung an einer Botschaft oder einer Ständigen Vertretung Österreichs zu führen, denen zumindest das Gehalt der Gehaltsstufe 5 der Verwendungsgruppe A 1 gebührt und auf die die Bestimmungen der §§ 9 bis 15 nicht anzuwenden sind.
+(2) Die Verwendungsbezeichnung „Botschaftsrat“ haben Beamte des gehobenen Dienstes während ihrer Verwendung als Stellvertreter des Leiters einer Botschaft oder einer Ständigen Vertretung Österreichs zu führen, denen zumindest das Gehalt der Gehaltsstufe 12 der Verwendungsgruppe A 2 gebührt.
+(3) Die Verwendungsbezeichnung „Botschaftsrat“ mit dem Zusatz „(Verwaltungsangelegenheiten)“ haben Beamte des gehobenen Dienstes während ihrer Verwendung an einer Botschaft oder einer Ständigen Vertretung Österreichs zu führen, denen zumindest das Gehalt der Gehaltsstufe 12 der Verwendungsgruppe A 2 gebührt und auf die Abs. 2 oder § 10 nicht anzuwenden sind.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12111277","since":"1996-07-01"} -->
+<!-- {"label":"§ 17","id":"NOR40186693","since":"2016-09-09","amended_by":"BGBl. II Nr. 245/2016"} -->
 
 **Verwendungsbezeichnung „Erster Botschaftssekretär“**
 § 17. (1) Die Verwendungsbezeichnung „Erster Botschaftssekretär“ haben Beamte des höheren Dienstes während ihrer Verwendung an einer Botschaft oder einer Ständigen Vertretung Österreichs zu führen, die
 - 1. unbeschadet ihrer Funktionsgruppe oder Gehaltsstufe als Stellvertreter des Dienststellenleiters eingeteilt sind und auf die die §§ 14 bis 16 nicht anzuwenden sind, oder
-- 2. denen zumindest das Gehalt der Gehaltsstufe 7 der Verwendungsgruppe A 1 gebührt und auf die die §§ 9, 10 und 14 bis 16 nicht anzuwenden sind.
-(2) Die Verwendungsbezeichnung „Erster Botschaftssekretär“ haben Beamte des gehobenen Dienstes während ihrer Verwendung als Stellvertreter des Leiters einer Botschaft oder einer Ständigen Vertretung Österreichs zu führen, denen zumindest das Gehalt der Gehaltsstufe 10 der Verwendungsgruppe A 2 gebührt und auf die § 16 Abs. 2 nicht anzuwenden ist.
-(3) Die Verwendungsbezeichnung „Erster Botschaftssekretär“ mit dem Zusatz „(Verwaltungsangelegenheiten)“ haben Beamte des gehobenen Dienstes während ihrer Verwendung an einer Botschaft oder einer Ständigen Vertretung Österreichs zu führen, denen zumindest das Gehalt der Gehaltsstufe 10 der Verwendungsgruppe A 2 gebührt und auf die Abs. 2 oder die §§ 10 und 16 Abs. 3 nicht anzuwenden sind.
+- 2. denen zumindest das Gehalt der Gehaltsstufe 3 der Verwendungsgruppe A 1 gebührt und auf die die §§ 9, 10 und 14 bis 16 nicht anzuwenden sind.
+(2) Die Verwendungsbezeichnung „Erster Botschaftssekretär“ haben Beamte des gehobenen Dienstes während ihrer Verwendung als Stellvertreter des Leiters einer Botschaft oder einer Ständigen Vertretung Österreichs zu führen, denen zumindest das Gehalt der Gehaltsstufe 9 der Verwendungsgruppe A 2 gebührt und auf die § 16 Abs. 2 nicht anzuwenden ist.
+(3) Die Verwendungsbezeichnung „Erster Botschaftssekretär“ mit dem Zusatz „(Verwaltungsangelegenheiten)“ haben Beamte des gehobenen Dienstes während ihrer Verwendung an einer Botschaft oder einer Ständigen Vertretung Österreichs zu führen, denen zumindest das Gehalt der Gehaltsstufe 9 der Verwendungsgruppe A 2 gebührt und auf die Abs. 2 oder die §§ 10 und 16 Abs. 3 nicht anzuwenden sind.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12111278","since":"1996-07-01"} -->
+<!-- {"label":"§ 18","id":"NOR40186694","since":"2016-09-09","amended_by":"BGBl. II Nr. 245/2016"} -->
 
 **Verwendungsbezeichnung „Zweiter Botschaftssekretär“**
-§ 18. (1) Die Verwendungsbezeichnung „Zweiter Botschaftssekretär“ haben Beamte des höheren Dienstes während ihrer Verwendung an einer Botschaft oder an einer Ständigen Vertretung Österreichs zu führen, denen zumindest das Gehalt der Gehaltsstufe 4 der Verwendungsgruppe A 1 gebührt und auf die §§ 9 bis 17 nicht anzuwenden sind.
-(2) Die Verwendungsbezeichnung „Zweiter Botschaftssekretär“ haben Beamte des gehobenen Dienstes während ihrer Verwendung als Stellvertreter des Leiters einer Botschaft oder einer Ständigen Vertretung Österreichs zu führen, denen zumindest das Gehalt der Gehaltsstufe 8 der Verwendungsgruppe A 2 gebührt und auf die die §§ 16 Abs. 2 und 17 Abs. 2 nicht anzuwenden sind.
-(3) Die Verwendungsbezeichnung „Zweiter Botschaftssekretär“ mit dem Zusatz „(Verwaltungsangelegenheiten)“ haben Beamte des gehobenen Dienstes während ihrer Verwendung an einer Botschaft oder einer Ständigen Vertretung Österreichs zu führen, denen zumindest das Gehalt der Gehaltsstufe 8 der Verwendungsgruppe A 2 gebührt und auf die Abs. 2 oder die §§ 10, 16 Abs. 3 und 17 Abs. 3 nicht anzuwenden sind.
+§ 18. (1) Die Verwendungsbezeichnung „Zweiter Botschaftssekretär“ haben Beamte des höheren Dienstes während ihrer Verwendung an einer Botschaft oder an einer Ständigen Vertretung Österreichs zu führen, auf die §§ 9 bis 17 nicht anzuwenden sind.
+(2) Die Verwendungsbezeichnung „Zweiter Botschaftssekretär“ haben Beamte des gehobenen Dienstes während ihrer Verwendung als Stellvertreter des Leiters einer Botschaft oder einer Ständigen Vertretung Österreichs zu führen, denen zumindest das Gehalt der Gehaltsstufe 7 der Verwendungsgruppe A 2 gebührt und auf die die §§ 16 Abs. 2 und 17 Abs. 2 nicht anzuwenden sind.
+(3) Die Verwendungsbezeichnung „Zweiter Botschaftssekretär“ mit dem Zusatz „(Verwaltungsangelegenheiten)“ haben Beamte des gehobenen Dienstes während ihrer Verwendung an einer Botschaft oder einer Ständigen Vertretung Österreichs zu führen, denen zumindest das Gehalt der Gehaltsstufe 7 der Verwendungsgruppe A 2 gebührt und auf die Abs. 2 oder die §§ 10, 16 Abs. 3 und 17 Abs. 3 nicht anzuwenden sind.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12111279","since":"1996-07-01"} -->
+<!-- {"label":"§ 19","id":"NOR40186695","since":"2016-09-09","amended_by":"BGBl. II Nr. 245/2016"} -->
 
 **Verwendungsbezeichnung „Dritter Botschaftssekretär“**
-§ 19. (1) Die Verwendungsbezeichnung „Dritter Botschaftssekretär“ haben definitive Beamte des höheren Dienstes während ihrer Verwendung an einer Botschaft oder einer Ständigen Vertretung Österreichs zu führen, auf die die §§ 9 bis 18 nicht anzuwenden sind.
-(2) Die Verwendungsbezeichnung „Dritter Botschaftssekretär“ haben definitive Beamte des gehobenen Dienstes während ihrer Verwendung als Stellvertreter des Leiters einer Botschaft oder einer Ständigen Vertretung Österreichs zu führen, auf die die §§ 16 Abs. 2, 17 Abs. 2 und 18 Abs. 2 nicht anzuwenden sind.
-(3) Die Verwendungsbezeichnung „Dritter Botschaftssekretär“ mit dem Zusatz „(Verwaltungsangelegenheiten)“ haben während ihrer Verwendung an einer Botschaft oder einer Ständigen Vertretung Österreichs zu führen:
-- 1. definitive Beamte des gehobenen Dienstes, auf die Abs. 2 oder die §§ 10, 11 Z 2 und 16 bis 18 nicht anzuwenden sind, und
+§ 19. (1) Die Verwendungsbezeichnung „Dritter Botschaftssekretär“ haben Beamte des gehobenen Dienstes nach Beendigung der Ausbildungsphase (Dienstprüfung) während ihrer Verwendung als Stellvertreter des Leiters einer Botschaft oder einer Ständigen Vertretung Österreichs zu führen, auf die die §§ 16 Abs. 2, 17 Abs. 2 und 18 Abs. 2 nicht anzuwenden sind.
+(2) Die Verwendungsbezeichnung „Dritter Botschaftssekretär“ mit dem Zusatz „(Verwaltungsangelegenheiten)“ haben während ihrer Verwendung an einer Botschaft oder einer Ständigen Vertretung Österreichs zu führen:
+- 1. Beamte des gehobenen Dienstes nach Beendigung der Ausbildungsphase (Dienstprüfung), auf die Abs. 1 oder die §§ 10, 11 Z 2 und 16 bis 18 nicht anzuwenden sind, und
 - 2. Beamte des Fachdienstes, die als Kanzler oder als Stellvertreter des Kanzlers der betreffenden Dienststelle verwendet werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12111280","since":"1996-07-01"} -->
+<!-- {"label":"§ 20","id":"NOR40186696","since":"2016-09-09","amended_by":"BGBl. II Nr. 245/2016"} -->
 
 **Verwendungsbezeichnung „Attaché“**
-§ 20. (1) Die Verwendungsbezeichnung „Attaché“ haben provisorische Beamte des höheren Dienstes sowie die als Stellvertreter des Dienststellenleiters verwendeten provisorischen Beamten des gehobenen Dienstes während ihrer Verwendung an einer Botschaft oder einer Ständigen Vertretung Österreichs zu führen.
-(2) Die Verwendungsbezeichnung „Attaché“ mit dem Zusatz „(Verwaltungsangelegenheiten)“ haben provisorische Beamte des gehobenen Dienstes während ihrer Verwendung an einer Botschaft oder Ständigen Vertretung Österreichs zu führen, auf die Abs. 1 nicht anzuwenden ist.
+§ 20. (1) Die Verwendungsbezeichnung „Attaché“ haben Beamte des höheren Dienstes sowie die als Stellvertreter des Dienststellenleiters verwendeten Beamten des gehobenen Dienstes während ihrer Verwendung an einer Botschaft oder einer Ständigen Vertretung Österreichs zu führen..., auf die § 19 nicht anzuwenden ist.
+(2) Die Verwendungsbezeichnung „Attaché“ mit dem Zusatz „(Verwaltungsangelegenheiten)“ haben Beamte des gehobenen Dienstes während ihrer Verwendung an einer Botschaft oder Ständigen Vertretung Österreichs zu führen, auf die Abs. 1 nicht anzuwenden ist.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12111281","since":"1996-07-01"} -->
+<!-- {"label":"§ 21","id":"NOR40186697","since":"2016-09-09","amended_by":"BGBl. II Nr. 245/2016"} -->
 
-**Verwendungsbezeichnung „zugeteilter Attaché“**
-§ 21. Die Verwendungsbezeichnung „zugeteilter Attaché“, erforderlichenfalls mit dem Zusatz „(Verwaltungsangelegenheiten)“ oder „(kulturelle Angelegenheiten)“, haben Beamte während ihrer Verwendung an einer Botschaft oder einer Ständigen Vertretung Österreichs oder einem Kulturinstitut am Sitz einer Botschaft zu führen, die völkerrechtlich als Angehörige des diplomatischen Personals der betreffenden Dienststelle notifiziert werden und auf die die §§ 9 bis 20 und 22 bis 26 nicht anzuwenden sind.
+**Verwendungsbezeichnung „beigeordneter Attaché“**
+§ 21. Die Verwendungsbezeichnung „beigeordneter Attaché“, erforderlichenfalls mit dem Zusatz „(Verwaltungsangelegenheiten)“ oder „(kulturelle Angelegenheiten)“, haben Beamte während ihrer Verwendung an einer Botschaft oder einer Ständigen Vertretung Österreichs oder einem Kulturforum am Sitz einer Botschaft zu führen, die völkerrechtlich als Angehörige des diplomatischen Personals der betreffenden Dienststelle notifiziert werden und auf die die §§ 9 bis 20 und 22 bis 26 nicht anzuwenden sind.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12111282","since":"1996-07-01"} -->
+<!-- {"label":"§ 22","id":"NOR40186698","since":"2016-09-09","amended_by":"BGBl. II Nr. 245/2016"} -->
 
 **Verwendungsbezeichnungen der Spezialattachés**
 § 22. (1) Die Verwendungsbezeichnung „Kulturrat“ oder „Sozialrat“ oder „Presserat“ oder eine ähnliche, auf die jeweilige Dienstverwendung als Spezialattaché hinweisende Verwendungsbezeichnung haben während ihrer Verwendung an einer Botschaft oder einer Ständigen Vertretung Österreichs abweichend von den §§ 15 bis 21 zu führen:
-- 1. Beamte des höheren Dienstes, denen zumindest das Gehalt der Gehaltsstufe 9 oder Verwendungsgruppe A 1 gebührt und auf die § 14 Z 3 nicht anzuwenden ist, und
-- 2. Beamte des gehobenen Dienstes, denen zumindest das Gehalt der Gehaltsstufe 13 der Verwendungsgruppe A 2 gebührt.
-(2) Weiters haben die Verwendungsbezeichnung „Kulturrat“ auch Beamte des höheren oder des gehobenen Dienstes zu führen, die an einem Kulturinstitut am Sitz einer Botschaft verwendet werden und die die im Abs. 1 jeweils für ihre Verwendungsgruppe vorgeschriebenen besoldungsrechtlichen Voraussetzungen erfüllen.
-(3) Die Verwendungsbezeichnung „Kulturattaché“ oder „Sozialattaché“ oder „Presseattaché“ oder eine ähnliche, auf die jeweilige Dienstverwendung als Spezialattaché hinweisende Verwendungsbezeichnung haben Beamte des höheren oder des gehobenen Dienstes zu führen, die an einem Kulturinstitut am Sitz einer Botschaft oder als Spezialattaché an einer Botschaft oder einer Ständigen Vertretung Österreichs verwendet werden und die die im Abs. 1 jeweils für ihre Verwendungsgruppe vorgeschriebenen besoldungsrechtlichen Voraussetzungen für die Führung einer Verwendungsbezeichnung mit der Endsilbe „-rat“ nicht erfüllen.
+- 1. Beamte des höheren Dienstes, denen zumindest das Gehalt der Gehaltsstufe 5 oder Verwendungsgruppe A 1 gebührt und auf die § 14 Z 3 nicht anzuwenden ist, und
+- 2. Beamte des gehobenen Dienstes, denen zumindest das Gehalt der Gehaltsstufe 12 der Verwendungsgruppe A 2 gebührt.
+(2) Weiters haben die Verwendungsbezeichnung „Kulturrat“ auch Beamte des höheren oder des gehobenen Dienstes zu führen, die an einem Kulturforum am Sitz einer Botschaft verwendet werden und die die im Abs. 1 jeweils für ihre Verwendungsgruppe vorgeschriebenen besoldungsrechtlichen Voraussetzungen erfüllen.
+(3) Die Verwendungsbezeichnung „Kulturattaché“ oder „Sozialattaché“ oder „Presseattaché“ oder eine ähnliche, auf die jeweilige Dienstverwendung als Spezialattaché hinweisende Verwendungsbezeichnung haben Beamte des höheren oder des gehobenen Dienstes zu führen, die an einem Kulturforum am Sitz einer Botschaft oder als Spezialattaché an einer Botschaft oder einer Ständigen Vertretung Österreichs verwendet werden und die die im Abs. 1 jeweils für ihre Verwendungsgruppe vorgeschriebenen besoldungsrechtlichen Voraussetzungen für die Führung einer Verwendungsbezeichnung mit der Endsilbe „-rat“ nicht erfüllen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40166119","since":"2014-12-01","amended_by":"BGBl. II Nr. 322/2014"} -->
+<!-- {"label":"§ 23","id":"NOR40186699","since":"2016-09-09","amended_by":"BGBl. II Nr. 245/2016"} -->
 
 **Konsularische Verwendungsbezeichnungen zugeteilter Beamter**
 § 23. Die Verwendungsbezeichnung „Konsul“ haben während ihrer Verwendung an einer konsularischen Vertretungsbehörde oder in der Konsularabteilung einer Botschaft zu führen:
-- 1. Beamte des höheren Dienstes,
-  - a) die unbeschadet ihrer Funktionsgruppe und Gehaltsstufe als Stellvertreter des Leiters der betreffenden konsularischen Vertretungsbehörde oder der Konsularabteilung der betreffenden Botschaft verwendet werden oder
-  - b) denen zumindest das Gehalt der Gehaltsstufe 7 der Verwendungsgruppe A 1 gebührt;
-- 2. Beamte des gehobenen Dienstes, denen zumindest das Gehalt der Gehaltsstufe 10 der Verwendungsgruppe A 2 gebührt, sowie
-- 3. Beamte des Fachdienstes, die als Stellvertreter des Leiters der betreffenden konsularischen Vertretungsbehörde oder der Konsularabteilung der betreffenden Botschaft verwendet werden und denen zumindest das Gehalt der Gehaltsstufe 15 der Verwendungsgruppe A 3 gebührt.
+- 1. Beamte des höheren Dienstes, die unbeschadet ihrer Funktionsgruppe und Gehaltsstufe als Stellvertreter des Leiters der betreffenden konsularischen Vertretungsbehörde oder der Konsularabteilung der betreffenden Botschaft verwendet werden.
+- 2. Beamte des gehobenen Dienstes, denen zumindest das Gehalt der Gehaltsstufe 9 der Verwendungsgruppe A 2 gebührt, sowie
+- 3. Beamte des Fachdienstes, die als Stellvertreter des Leiters der betreffenden konsularischen Vertretungsbehörde oder der Konsularabteilung der betreffenden Botschaft verwendet werden und denen zumindest das Gehalt der Gehaltsstufe 14der Verwendungsgruppe A 3 gebührt.
 - 4. An mit konsularischen Aufgaben betrauten Berufsvertretungsbehörden kann, in Ermangelung eines gemäß Z 1 bis Z 3 anspruchsberechtigten Beamten, hinsichtlich Beamter des gehobenen Dienstes – unbeschadet ihrer Gehaltsstufe – nach Maßgabe ihrer dienstlichen Erfahrung die Z 2 zur Anwendung gelangen.
-(2) Die Verwendungsbezeichnung „Vizekonsul“ haben während ihrer Verwendung an einer konsularischen Vertetungsbehörde oder in der Konsularabteilung einer Botschaft Beamte des höheren oder des gehobenen Dienstes oder des Fachdienstes zu führen, auf die Abs. 1 nicht anzuwenden ist; Beamte des Fachdienstes aber nur dann, wenn sie als Stellvertreter des Leiters der betreffenden konsularischen Vertretungsbehörde oder des Leiters der Konsularabteilung der betreffenden Botschaft verwendet werden und wenn ihnen zumindest das Gehalt der Gehaltsstufe 10 der Verwendungsgruppe A 3 gebührt.
+(2) Die Verwendungsbezeichnung „Vizekonsul“ haben während ihrer Verwendung an einer konsularischen Vertetungsbehörde oder in der Konsularabteilung einer Botschaft Beamte des höheren oder des gehobenen Dienstes oder des Fachdienstes zu führen, auf die Abs. 1 nicht anzuwenden ist; Beamte des Fachdienstes aber nur dann, wenn sie als Stellvertreter des Leiters der betreffenden konsularischen Vertretungsbehörde oder des Leiters der Konsularabteilung der betreffenden Botschaft verwendet werden und wenn ihnen zumindest das Gehalt der Gehaltsstufe 9 der Verwendungsgruppe A 3 gebührt.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12111284","since":"1996-07-01"} -->
+<!-- {"label":"§ 24","id":"NOR40186700","since":"2016-09-09","amended_by":"BGBl. II Nr. 245/2016"} -->
 
 **Konsularische Verwendungsbezeichnungen in besonderen Verwendungen**
-§ 24. (1) Die Verwendungsbezeichnung „Konsul“ mit dem Zusatz „(kulturelle Angelegenheiten)“ haben während ihrer Verwendung an einem Kulturinstitut am Sitz einer konsularischen Vertretungsbehörde oder als Spezialattaché einer konsularischen Vertretungsbehörde zu führen:
-- 1. Beamte des höheren Dienstes,
-  - a) die unbeschadet ihrer Funktionsgruppe und Gehaltsstufe als Stellvertreter des Dienststellenleiters verwendet werden oder
-  - b) denen zumindest das Gehalt der Gehaltsstufe 7 der Verwendungsgruppe A 1 gebührt,
-- 2. Beamte des gehobenen Dienstes, denen zumindest das Gehalt der Gehaltsstufe 10 der Verwendungsgruppe A 2 gebührt, und
-- 3. Beamte des Fachdienstes, denen zumindest das Gehalt der Gehaltsstufe 15 der Verwendungsgruppe A 3 gebührt und die als Kanzler oder als Stellvertreter des Kanzlers eines Kulturinstituts verwendet werden.
-(2) Die Verwendungsbezeichnung „Vizekonsul“ mit dem Zusatz „(kulturelle Angelegenheiten)“ haben Beamte des höheren Dienstes oder des gehobenen Dienstes oder des Fachdienstes zu führen, die entweder an einem Kulturinstitut am Sitz einer konsularischen Vertretungsbehörde oder als Spezialattaché an einer konsularischen Vertretungsbehörde verwendet werden und auf die Abs. 1 nicht anzuwenden ist; Beamte des Fachdienstes aber nur dann, wenn ihnen zumindest das Gehalt der Gehaltsstufe 10 der Verwendungsgruppe A 3 gebührt und sie als Kanzler oder als Stellvertreter des Kanzlers eines Kulturinstituts verwendet werden.
+§ 24. (1) Die Verwendungsbezeichnung „Konsul“ mit dem Zusatz „(kulturelle Angelegenheiten)“ haben während ihrer Verwendung an einem Kulturforum am Sitz einer konsularischen Vertretungsbehörde oder als Spezialattaché einer konsularischen Vertretungsbehörde zu führen:
+- 1. Beamte des höheren Dienstes, die unbeschadet ihrer Funktionsgruppe und Gehaltsstufe als Stellvertreter des Dienststellenleiters verwendet werden.
+- 2. Beamte des gehobenen Dienstes, denen zumindest das Gehalt der Gehaltsstufe 9 der Verwendungsgruppe A 2 gebührt, und
+- 3. Beamte des Fachdienstes, denen zumindest das Gehalt der Gehaltsstufe 14 der Verwendungsgruppe A 3 gebührt und die als Kanzler oder als Stellvertreter des Kanzlers eines Kulturforums verwendet werden.
+(2) Die Verwendungsbezeichnung „Vizekonsul“ mit dem Zusatz „(kulturelle Angelegenheiten)“ haben Beamte des höheren Dienstes oder des gehobenen Dienstes oder des Fachdienstes zu führen, die entweder an einem Kulturforum am Sitz einer konsularischen Vertretungsbehörde oder als Spezialattaché an einer konsularischen Vertretungsbehörde verwendet werden und auf die Abs. 1 nicht anzuwenden ist; Beamte des Fachdienstes aber nur dann, wenn ihnen zumindest das Gehalt der Gehaltsstufe 9 der Verwendungsgruppe A 3 gebührt und sie als Kanzler oder als Stellvertreter des Kanzlers eines Kulturforums verwendet werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12111285","since":"1996-07-01"} -->
+<!-- {"label":"§ 25","id":"NOR40186701","since":"2016-09-09","amended_by":"BGBl. II Nr. 245/2016"} -->
 
-**Verwendungsbezeichnung „zugeteilter Vizekonsul“**
-§ 25. (1) Die Verwendungsbezeichnung „zugeteilter Vizekonsul“ oder erforderlichenfalls „Konsularagent“ haben je nach der örtlichen Übung jene Beamten während ihrer Verwendung an einer konsularischen Vertretungsbehörde zu führen, die völkerrechtlich als Angehörige des konsularischen Personals der betreffenden Dienststelle notifiziert werden und auf die die §§ 11, 12, 23 und 24 nicht anzuwenden sind.
-(2) Die gemäß Abs. 1 in Betracht kommende Verwendungsbezeichnung, jedoch mit dem Zusatz „(kulturelle Angelegenheiten)“, haben die an einem Kulturinstitut am Sitz einer konsularischen Vertretungsbehörde verwendeten Beamten zu führen, die völkerrechtlich als Angehörige des konsularischen Personals dieses Kulturinstituts notifiziert werden und auf die die §§ 13, 23 und 24 nicht anzuwenden sind.
+**Verwendungsbezeichnung „beigeordneter Vizekonsul“**
+§ 25. (1) Die Verwendungsbezeichnung „beigeordneter Vizekonsul“ oder erforderlichenfalls „Konsularagent“ haben je nach der örtlichen Übung jene Beamten während ihrer Verwendung an einer konsularischen Vertretungsbehörde zu führen, die völkerrechtlich als Angehörige des konsularischen Personals der betreffenden Dienststelle notifiziert werden und auf die die §§ 11, 12, 23 und 24 nicht anzuwenden sind.
+(2) Die gemäß Abs. 1 in Betracht kommende Verwendungsbezeichnung, jedoch mit dem Zusatz „(kulturelle Angelegenheiten)“, haben die an einem Kulturforum am Sitz einer konsularischen Vertretungsbehörde verwendeten Beamten zu führen, die völkerrechtlich als Angehörige des konsularischen Personals dieses Kulturforums notifiziert werden und auf die die §§ 13, 23 und 24 nicht anzuwenden sind.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12111286","since":"1996-07-01"} -->
+<!-- {"label":"§ 26","id":"NOR40186702","since":"2016-09-09","amended_by":"BGBl. II Nr. 245/2016"} -->
 
 **Verwendungsbezeichnung für parallele Arbeitsbereiche**
-§ 26. (1) Werden Beamte auf Arbeitsplätzen an diplomatischen oder konsularischen Vertretungsbehörden oder an Kulturinstituten verwendet, auf denen parallel Aufgaben unterschiedlicher Natur wahrzunehmen sind, haben sie die nach dieser Verordnung für die jeweils in Betracht kommenden Arbeitsbereiche vorgeschriebenen verschiedenen Verwendungsbezeichnungen durch ein „und“ verbunden gleichzeitig zu führen, sofern nicht ein wahrzunehmender Arbeitsbereich erheblich überwiegt; in derartigen Fällen ist jeweils die für den überwiegenden Arbeitsbereich vorgesehene Verwendungsbezeichnung allein zu führen.
-(2) Abweichend von den Bestimmungen der §§ 16 bis 19 haben während ihrer Verwendung an einer Ständigen Vertretung Österreichs auf Arbeitsplätzen, auf denen zugleich die Aufgaben eines Mitglieds einer Kommission oder Arbeitsgruppe einer Internationalen Organisation oder zwischenstaatlichen Einrichtung wahrzunehmen sind, definitive Beamte
+§ 26. (1) Werden Beamte auf Arbeitsplätzen an diplomatischen oder konsularischen Vertretungsbehörden oder an Kulturforen verwendet, auf denen parallel Aufgaben unterschiedlicher Natur wahrzunehmen sind, haben sie die nach dieser Verordnung für die jeweils in Betracht kommenden Arbeitsbereiche vorgeschriebenen verschiedenen Verwendungsbezeichnungen durch ein „und“ verbunden gleichzeitig zu führen, sofern nicht ein wahrzunehmender Arbeitsbereich erheblich überwiegt; in derartigen Fällen ist jeweils die für den überwiegenden Arbeitsbereich vorgesehene Verwendungsbezeichnung allein zu führen.
+(2) Abweichend von den Bestimmungen der §§ 16 bis 19 haben während ihrer Verwendung an einer Ständigen Vertretung Österreichs auf Arbeitsplätzen, auf denen zugleich die Aufgaben eines Mitglieds einer Kommission oder Arbeitsgruppe einer Internationalen Organisation oder zwischenstaatlichen Einrichtung wahrzunehmen sind, Beamte nach Beendigung der Ausbildungsphase (Dienstprüfung)
 - 1. des höheren Dienstes, denen
-  - a) höchstens das Gehalt der Gehaltsstufe 6 der Verwendungsgruppe A 1 gebührt, die Verwendungsbezeichnung „Erster Botschaftssekretär“,
-  - b) zumindest das Gehalt der Gehaltsstufe 7 der Verwendungsgruppe A 1 gebührt, die Verwendungsbezeichnung „Botschaftsrat“,
+  - a) höchstens das Gehalt der Gehaltsstufe 2 der Verwendungsgruppe A 1 gebührt, die Verwendungsbezeichnung „Erster Botschaftssekretär“,
+  - b) zumindest das Gehalt der Gehaltsstufe 3 der Verwendungsgruppe A 1 gebührt, die Verwendungsbezeichnung „Botschaftsrat“,
 - 2. des gehobenen Dienstes, denen
-  - a) das Gehalt der Gehaltsstufe 8 oder 9 der Verwendungsgruppe A 2 gebührt, die Verwendungsbezeichnung „Erster Botschaftssekretär“,
-  - b) zumindest das Gehalt der Gehaltsstufe 10 der Verwendungsgruppe A 2 gebührt, die Verwendungsbezeichnung „Botschaftsrat“
+  - a) das Gehalt der Gehaltsstufe 7 oder 8 der Verwendungsgruppe A 2 gebührt, die Verwendungsbezeichnung „Erster Botschaftssekretär“,
+  - b) zumindest das Gehalt der Gehaltsstufe 9 der Verwendungsgruppe A 2 gebührt, die Verwendungsbezeichnung „Botschaftsrat“
 zu führen, wenn auf sie die §§ 9, 10, 14 und 15 nicht anzuwenden sind.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40056831","since":"2004-10-13","amended_by":"BGBl. II Nr. 389/2004"} -->
+<!-- {"label":"§ 27","id":"NOR40186703","since":"2016-09-09","amended_by":"BGBl. II Nr. 245/2016"} -->
 
 **3. Unterabschnitt**
 **VERWENDUNG BEI EINER DELEGATION ODER EINER AUSLANDSVERTRETUNG BESONDERER NATUR ODER AUSSERHALB DES RESSORTBEREICHES DES BUNDESMINISTERIUMS FÜR AUSWÄRTIGE ANGELEGENHEITEN**
 **Verwendungsbezeichnung „Botschafter“**
-§ 27. (1) Beamte des höheren auswärtigen Dienstes, denen zumindest das Gehalt der Gehaltsstufe 13 der Verwendungsgruppe A 1 gebührt, haben die Verwendungsbezeichnung „Botschafter“ zu führen, während sie als
+§ 27. (1) Beamte des höheren auswärtigen Dienstes, denen zumindest das Gehalt der Gehaltsstufe 9 der Verwendungsgruppe A 1 gebührt, haben die Verwendungsbezeichnung „Botschafter“ zu führen, während sie als
 - 1. Leiter einer Organisationseinheit einer Internationalen Organisation oder zwischenstaatlichen Einrichtung oder einer internationalen Konferenz oder Verhandlung verwendet werden, deren Bedeutung zumindest der des Sekretariats der Donaukommission in Budapest entspricht, oder als
 - 2. Leiter einer österreichischen Delegation im Rahmen einer internationalen oder bilateralen Verhandlung oder Konferenz, deren Bedeutung die Führung dieser Verwendungsbezeichnung auf Grund der internationalen Übung erfordert,
 verwendet werden.
@@ -275,10 +270,10 @@ verwendet werden.
 (3) Der als Geschäftsführer der Österreichischen Gesellschaft für Entwicklungszusammenarbeit mit beschränkter Haftung gemäß § 11 Entwicklungszusammenarbeitsgesetz, BGBl. I Nr. 49/2002, in der jeweils geltenden Fassung, in Wien verwendete Beamte des höheren auswärtigen Dienstes hat unbeschadet seiner Funktionsgruppe und Gehaltsstufe die Verwendungsbezeichnung „Botschafter“ zu führen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40056832","since":"2004-10-13","amended_by":"BGBl. II Nr. 389/2004"} -->
+<!-- {"label":"§ 28","id":"NOR40186704","since":"2016-09-09","amended_by":"BGBl. II Nr. 245/2016"} -->
 
 **Verwendungsbezeichnung „Gesandter“**
-§ 28. Beamte des höheren auswärtigen Dienstes, denen zumindest das Gehalt der Gehaltsstufe 11 der Verwendungsgruppe A 1 gebührt, haben während ihrer Verwendung als Stellvertreter eines Beamten, auf den § 27 Abs. 1 oder 2 anzuwenden ist, die Verwendungsbezeichnung „Gesandter“ zu führen.
+§ 28. Beamte des höheren auswärtigen Dienstes, denen zumindest das Gehalt der Gehaltsstufe 7 der Verwendungsgruppe A 1 gebührt, haben während ihrer Verwendung als Stellvertreter eines Beamten, auf den § 27 Abs. 1 oder 2 anzuwenden ist, die Verwendungsbezeichnung „Gesandter“ zu führen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12111289","since":"1996-07-01"} -->
@@ -301,18 +296,18 @@ verwendet werden.
 § 31. Der 3. Abschnitt ist auf Beamte der Allgemeinen Verwaltung und Beamte in handwerklicher Verwendung (§ 252 BDG 1979) anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12111292","since":"1996-07-01"} -->
+<!-- {"label":"§ 32","id":"NOR40186705","since":"2016-09-09","amended_by":"BGBl. II Nr. 245/2016"} -->
 
 **1. Unterabschnitt**
 **VERWENDUNG IM HÖHEREN AUSWÄRTIGEN DIENST IM INLAND**
 **Anwendung des 1. Unterabschnitts des 2. Abschnitts**
 § 32. (1) Auf Beamte des höheren auswärtigen Dienstes, die der Verwendungsgruppe A angehören, sind während ihrer Verwendung im Inland die §§ 4 bis 8 nach Maßgabe der Abs. 2 und 3 anzuwenden.
 (2) Für die Zwecke der Ermittlung der für die Führung bestimmter Verwendungsbezeichnungen gegebenenfalls maßgeblichen besoldungsrechtlichen Stellung eines Beamten des höheren Dienstes, auf den Abs. 1 anzuwenden ist, entsprechen
-- 1. die Gehaltsstufen 1 bis 3 der Verwendungsgruppe A 1 der Dienstklasse III der Verwendungsgruppe A,
-- 2. die Gehaltsstufen 4 bis 6 der Verwendungsgruppe A 1 der Dienstklasse IV der Verwendungsgruppe A,
-- 3. die Gehaltsstufen 7 und 8 der Verwendungsgruppe A 1 der Dienstklasse V der Verwendungsgruppe A,
-- 4. die Gehaltsstufen 9 und 10 der Verwendungsgruppe A 1 der Dienstklasse VI der Verwendungsgruppe A,
-- 5. die Gehaltsstufen 11 und 12 der Verwendungsgruppe A 1 der Dienstklasse VII der Verwendungsgruppe A und
+- 1. die Gehaltsstufen 1 bis 2 der Verwendungsgruppe A 1 den Dienstklassen III und IV der Verwendungsgruppe A,
+- 2. die Gehaltsstufen 3 und 4 der Verwendungsgruppe A1 der Dienstklasse V der Verwendungsgruppe A,
+- 3. die Gehaltsstufen 5 und 6 der Verwendungsgruppe A1 der Dienstklasse VI der Verwendungsgruppe A,
+- 4. die Gehaltsstufen 7 und 8 der Verwendungsgruppe A1 der Dienstklasse VII der Verwendungsgruppe A,
+- 5. die Gehaltsstufen 9 bis 16 der Verwendungsgruppe A1 den Dienstklassen VIII und IX der Verwendungsgruppe A.
 - 6. die Gehaltsstufen 13 bis 19 den Dienstklassen VIII und IX der Verwendungsgruppe A.
 (3) Abweichend von Abs. 1 haben Beamte des höheren auswärtigen Dienstes, die der Verwendungsgruppe A angehören, während ihrer Verwendung im Inland
 - 1. in der Dienstklasse IX die Verwendungsbezeichnung „Botschafter“,
@@ -320,22 +315,22 @@ verwendet werden.
 zu führen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12111293","since":"1996-07-01"} -->
+<!-- {"label":"§ 33","id":"NOR40186706","since":"2016-09-09","amended_by":"BGBl. II Nr. 245/2016"} -->
 
 **2. Unterabschnitt**
 **VERWENDUNG AN EINER ÖSTERREICHISCHEN VERTRETUNG IM AUSLAND**
 **Anwendung des 2. Unterabschnitts des 2. Abschnitts**
-§ 33. (1) Auf die an einer diplomatischen oder konsularischen Vertretungsbehörde oder an einem Kulturinstitut oder an einer Ständigen Vertretung Österreichs im Ausland verwendeten Beamten der Allgemeinen Verwaltung und Beamten in handwerklicher Verwendung sind die §§ 9 bis 26 nach Maßgabe der Abs. 2 bis 4 anzuwenden.
+§ 33. (1) Auf die an einer diplomatischen oder konsularischen Vertretungsbehörde oder an einem Kulturforum oder an einer Ständigen Vertretung Österreichs im Ausland verwendeten Beamten der Allgemeinen Verwaltung und Beamten in handwerklicher Verwendung sind die §§ 9 bis 26 nach Maßgabe der Abs. 2 bis 4 anzuwenden.
 (2) Die für die Führung bestimmter Verwendungsbezeichnungen durch Beamte des höheren Dienstes, auf die Abs. 1 anzuwenden ist, gegebenenfalls maßgebliche besoldungsrechtliche Stellung ist gemäß § 32 Abs. 2 zu ermitteln.
 (3) Für die Zwecke der Ermittlung der für die Führung bestimmter Verwendungsbezeichnungen durch Beamte des gehobenen Dienstes, auf die Abs. 1 anzuwenden ist, gegebenenfalls maßgeblichen besoldungsrechtlichen Stellung entsprechen
-- 1. die Gehaltsstufen 1 bis 7 der Verwendungsgruppe A 2 der Dienstklasse III der Verwendungsgruppe B,
-- 2. die Gehaltsstufen 8 und 9 der Verwendungsgruppe A 2 der Dienstklasse IV der Verwendungsgruppe B,
-- 3. die Gehaltsstufen 10 bis 12 der Verwendungsgruppe A 2 der Dienstklasse V der Verwendungsgruppe B und
-- 4. die Gehaltsstufen 13 bis 19 der Verwendungsgruppe A 2 den Dienstklassen VI und VII der Verwendungsgruppe B.
+- 1. die Gehaltsstufen 1 bis 6 der Verwendungsgruppe A 2 der Dienstklasse III der Verwendungsgruppe B,
+- 2. die Gehaltsstufen 7 und 8 der Verwendungsgruppe A 2 der Dienstklasse IV der Verwendungsgruppe B,
+- 3. die Gehaltsstufen 9 bis 11 der Verwendungsgruppe A 2 der Dienstklasse V der Verwendungsgruppe B und
+- 4. die Gehaltsstufen 12 bis 19 der Verwendungsgruppe A 2 den Dienstklassen VI und VII der Verwendungsgruppe B.
 (4) Für die Zwecke der Ermittlung der für die Führung bestimmter Verwendungsbezeichnungen durch Beamte des Fachdienstes, auf die Abs. 1 anzuwenden ist, gegebenenfalls maßgeblichen besoldungsrechtlichen Stellung entsprechen
-- 1. die Gehaltsstufen 1 bis 9 der Verwendungsgruppe A 3 den Gehaltsstufen 1 bis 9 der Dienstklasse III der Verwendungsgruppe C,
-- 2. die Gehaltsstufen 10 bis 14 der Verwendungsgruppe A 3 den Gehaltsstufen 10 bis 12 der Dienstklasse III und den Gehaltsstufen 3 bis 5 der Dienstklasse IV der Verwendungsgruppe C und
-- 3. die Gehaltsstufen 15 bis 19 der Verwendungsgruppe A 3 den Gehaltsstufen 6 bis 9 der Dienstklasse IV und der Dienstklasse V der Verwendungsgruppe C.
+- 1. die Gehaltsstufen 1 bis 8 der Verwendungsgruppe A 3 den Gehaltsstufen 1 bis 9 der Dienstklasse III der Verwendungsgruppe C,
+- 2. die Gehaltsstufen 9 bis 13 der Verwendungsgruppe A 3 den Gehaltsstufen 10 bis 12 der Dienstklasse III und den Gehaltsstufen 3 bis 5 der Dienstklasse IV der Verwendungsgruppe C und
+- 3. die Gehaltsstufen 14 bis 19 der Verwendungsgruppe A 3 den Gehaltsstufen 6 bis 9 der Dienstklasse IV und der Dienstklasse V der Verwendungsgruppe C.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12111294","since":"1996-07-01"} -->
