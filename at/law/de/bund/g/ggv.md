@@ -121,7 +121,7 @@ etwa weil außergewöhnliche Verhältnisse vorliegen oder nicht alle Leistungen 
 (2) Sobald sich herausstellt, dass die Eintragungsgebühr bei der Selbstberechnung nicht in richtiger Höhe ermittelt wurde (§ 26 Abs. 4a GGG) oder nicht vollständig entrichtet ist, ist der Fehlbetrag von der Vorschreibungsbehörde nach den Bestimmungen des GEG vorzuschreiben und einzubringen.
 
 ## § 10c
-<!-- {"label":"§ 10c","id":"NOR40171471","since":"2015-07-01","amended_by":"BGBl. II Nr. 157/2015"} -->
+<!-- {"label":"§ 10c","id":"NOR40186771","since":"2016-09-14","amended_by":"BGBl. II Nr. 251/2016"} -->
 
 **Verständigung über die Entrichtung, Überweisung der Beträge**
 § 10c. (1) Ab dem Vorliegen der technischen und organisatorischen Voraussetzungen hat die Abgabenbehörde die Justiz elektronisch zu verständigen, wenn die Eintragungsgebühr nicht oder in zu geringer Höhe entrichtet wurde. Die Verständigung hat jeweils am ersten Arbeitstag des auf den Fälligkeitstag (§ 13 Abs. 1 GrEStG 1987) viertfolgenden Monats zu erfolgen und zu enthalten:
@@ -130,7 +130,7 @@ etwa weil außergewöhnliche Verhältnisse vorliegen oder nicht alle Leistungen 
 - 3. den Anmeldungszeitraum;
 - 4. den nicht entrichteten Betrag.
 Gleichzeitig mit der Verständigung hat die Abgabenbehörde den betroffenen Betrag abzuschreiben.
-(2) Die Abgabenbehörde hat die in einem Monat entrichteten Eintragungsgebühren pro Bundesland in einem Gesamtbetrag an das Oberlandesgerichtspräsidium Wien (IBAN: AT110100000005460009 BIC: BUNDATWW) für die Bundesländer Wien, Niederösterreich und Burgenland, an das Oberlandesgerichtspräsidium Linz (IBAN: AT550100000005450002, BIC: BUNDATWW) für die Bundesländer Oberösterreich und Salzburg, an das Oberlandesgerichtspräsidium Graz (IBAN: AT430100000005470006, BIC: BUNDATWW) für die Bundesländer Oberösterreich und Salzburg, sowie an das Oberlandesgerichtspräsidium Innsbruck (IBAN: AT750100000005480003, BIC: BUNDATWW) für die Bundesländer Tirol und Vorarlberg weiterzuleiten.
+(2) Die Abgabenbehörde hat die in einem Monat entrichteten Eintragungsgebühren pro Bundesland in einem Gesamtbetrag an das Oberlandesgericht Wien (IBAN: AT110100000005460009 BIC: BUNDATWW) für die Bundesländer Wien, Niederösterreich und Burgenland, an das Oberlandesgericht Linz (IBAN: AT550100000005450002, BIC: BUNDATWW) für die Bundesländer Oberösterreich und Salzburg, an das Oberlandesgericht Graz (IBAN: AT430100000005470006, BIC: BUNDATWW) für die Bundesländer Steiermark und Kärnten, sowie an das Oberlandesgericht Innsbruck (IBAN: AT750100000005480003, BIC: BUNDATWW) für die Bundesländer Tirol und Vorarlberg weiterzuleiten.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40171468","since":"2015-06-23","amended_by":"BGBl. II Nr. 157/2015"} -->
