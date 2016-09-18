@@ -21,7 +21,7 @@ language_status: "official"
 (3) Die Bestimmungen der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, sind auf die FMA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40185912","since":"2016-08-02","amended_by":"BGBl. I Nr. 73/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40185916","since":"2016-09-18","amended_by":"BGBl. I Nr. 73/2016"} -->
 
 § 2. (1) Zur Bankenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Bankwesengesetz – BWG, BGBl. Nr. 532/1993 Art. I,
@@ -40,7 +40,7 @@ language_status: "official"
 - 14. im Bundesgesetz über die Sanierung und Abwicklung von Banken – BaSAG, BGBl. I Nr. 98/2014,
 - 15. im Einlagensicherungs- und Anlegerentschädigungsgesetz – ESAEG, BGBl. I Nr. 117/2015,
 - 16. im 2. Teil des Zentralverwahrer-Vollzugsgesetzes – ZvVG, BGBl. I Nr. 69/2015,
-(Anm. : Z 17 tritt mit 18.9.2016 in Kraft)
+- 17. im Verbraucherzahlungskontogesetz – VZKG, BGBl. I Nr. 35/2016,
 - 18. im SFT-Vollzugsgesetz, BGBl. I Nr. 73/2016,
 geregelt und der FMA zugewiesen sind.
 (2) Zur Versicherungsaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
