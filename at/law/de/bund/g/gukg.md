@@ -1903,7 +1903,7 @@ unterbrochen haben, sind unter der Voraussetzung der erfolgreichen Absolvierung 
 (3) Für Personen, die vor dem 1. Jänner 2014 die Aussetzung des Verfahrens gemäß § 28a Abs. 7 in der Fassung vor der Novelle BGBl. I Nr. 185/2013 beantragt haben, gilt § 28 Abs. 7 zweiter bis vierter Satz in der Fassung vor der Novelle BGBl. I Nr. 185/2013.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40185625","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 117","id":"NOR40185634","since":"2016-09-28","amended_by":"BGBl. I Nr. 87/2016"} -->
 
 **Inkrafttreten**
 § 117. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
@@ -1969,6 +1969,9 @@ Spezielle Grundausbildungen in der Kinder- und Jugendlichenpflege und in der psy
 - 2. die Einträge zu §§ 32 und 33 im Inhaltsverzeichnis sowie §§ 32 und 33 samt Überschriften außer Kraft.
 Die zum Ablauf des 31. Dezember 2019 anhängigen Verfahren gemäß § 32 sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen. Ergänzungsausbildungen, die gemäß § 32 Abs. 8 in der Fassung vor der Novelle BGBl. I Nr. 75/2016 im Rahmen der Nostrifikation vorgeschrieben wurden, dürfen nach der vor diesem Zeitpunkt geltenden Rechtslage absolviert werden und sind bis spätestens 31. Dezember 2023 abzuschließen.
 (27) Mit 1. Jänner 2024 treten die Einträge des 4. Abschnitts des 2. Hauptstücks im Inhaltsverzeichnis sowie der 4. Abschnitt des 2. Hauptstücks außer Kraft. Ausbildungen in der allgemeinen Gesundheits- und Krankenpflege, die vor diesem Zeitpunkt begonnen worden sind, sind nach den bis zu diesem Zeitpunkt geltenden Bestimmungen fortzusetzen und abzuschließen. Der Bundesminister für Gesundheit hat durch Verordnung im Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft einen späteren Zeitpunkt des In- bzw. Außerkrafttretens zu bestimmen, sofern dies auf Grund der Ergebnisse der Evaluierung gemäß Abs. 21 erforderlich ist, insbesondere sofern die Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege durch Fachhochschul-Bachelorstudiengänge noch nicht ausreichend und bedarfsdeckend sichergestellt ist.
+(28) Mit 1. Jänner 2018 treten
+- 1. der Eintrag zu 116b im Inhaltsverzeichnis sowie § 27 Abs. 1, § 28a Abs. 5 und 8, § 28b Abs. 2, § 33 Abs. 3, § 39 Abs. 9, § 39a Abs. 2, § 40 Abs. 2 und 3, § 85 Abs. 1, § 87 Abs. 7, § 89 Abs. 5, § 91 Abs. 2 und 3 sowie § 116b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2016 in Kraft sowie
+- 2. der Eintrag zu § 10 im Inhaltsverzeichnis, § 10 samt Überschrift, § 36 Abs. 1 bis 3a, § 37 Abs. 3, § 40 Abs. 4 und § 91 Abs. 4 außer Kraft.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12140689","since":"1997-09-01"} -->
