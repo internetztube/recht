@@ -347,21 +347,15 @@ Einsicht in die Dokumentation zu gewähren und gegen Kostenersatz die Herstellun
 - 3. Mitteilungen des (der) Angehörigen eines gehobenen medizinisch-technischen Dienstes über den (die) Versicherte(n) an Träger der Sozialversicherung und Krankenfürsorgeanstalten zum Zweck der Honorarabrechnung, auch im automationsunterstützten Verfahren, erforderlich sind.
 
 ## § 11d
-<!-- {"label":"§ 11d","id":"NOR40155787","since":"2016-06-01","amended_by":"BGBl. I Nr. 185/2013"} -->
+<!-- {"label":"§ 11d","id":"NOR40185273","since":"2016-09-28"} -->
 
 **Fortbildungspflicht**
 § 11d. (1) Angehörige der gehobenen medizinisch-technischen Dienste sind verpflichtet, zur
 - 1. Information über die neuesten Entwicklungen und Erkenntnisse des jeweiligen medizinisch-technischen Dienstes sowie der medizinischen Wissenschaft oder
 - 2. Vertiefung der in der Ausbildung erworbenen Kenntnisse und Fertigkeiten
-innerhalb von jeweils fünf Jahren Fortbildungen in der Dauer von mindestens 40 Stunden zu besuchen.
+innerhalb von jeweils fünf Jahren Fortbildungen in der Dauer von mindestens 60 Stunden zu besuchen.
 (2) Über den Besuch einer Fortbildung ist eine Bestätigung über die Dauer und den Inhalt der Fortbildung auszustellen.
-
-## § 11e
-<!-- {"label":"§ 11e","id":"NOR40155788","since":"2016-06-01"} -->
-
-**Reregistrierung**
-§ 11e. (1) Angehörige der gehobenen medizinisch-technischen Dienste werden nach Erfüllung der Fortbildungspflicht gemäß § 11d für die Dauer von jeweils fünf Jahren reregistriert.
-(2) Die Reregistrierung erfolgt nach den Bestimmungen des Gesundheitsberuferegister-Gesetzes.
+(3) Der (Die) Bundesminister(in) für Gesundheit und Frauen kann durch Verordnung Richtlinien über die Anerkennung von Fortbildungen unter Bedachtnahme auf die vom MTD-Beirat erarbeiteten Standards erlassen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40179750","since":"2016-06-01","amended_by":"BGBl. I Nr. 8/2016"} -->
@@ -371,6 +365,23 @@ innerhalb von jeweils fünf Jahren Fortbildungen in der Dauer von mindestens 40 
 (2) Über die Entziehung der Berufsberechtigung gemäß Abs. 1 sind die Landeshauptmänner und die Bundesarbeitskammer zu benachrichtigen.
 (3) Bestehen gegen die Wiederaufnahme der Berufsausübung durch Personen, deren Berechtigung gemäß Abs. 1 entzogen wurde, keine Bedenken mehr, ist auf Antrag die Berufsberechtigung durch die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde wieder zu erteilen. Die Landeshauptmänner und die Bundesarbeitskammer sind zu benachrichtigen.
 (4) Der (Die) Bundesminister(in) für Gesundheit hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die Entziehung der Berufsberechtigung gemäß Abs. 1 bzw. über die Wiedererteilung gemäß Abs. 3 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der (die) Berufsangehörige schriftlich zu unterrichten, der (die) eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
+
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR40185278","since":"2016-09-28","amended_by":"BGBl. I Nr. 87/2016"} -->
+
+**MTD-Beirat**
+§ 12a. (1) Beim Bundesministerium für Gesundheit und Frauen ist ein MTD-Beirat einzurichten.
+(2) Aufgaben des Beirats sind insbesondere:
+- 1. die Beratung in fachlichen Angelegenheiten dieses Bundesgesetzes,
+- 2. die Erarbeitung von Standards für die Anerkennung von Fortbildungen.
+(3) Mitglieder des MTD-Beirates sind:
+- 1. ein(e) rechtskundige Vertreter(in) des Bundesministeriums für Gesundheit und Frauen als Vorsitzende(r),
+- 2. ein(e) weitere Vertreter(in) des Bundesministeriums für Gesundheit und Frauen
+- 3. ein(e) Vertreter(in) der Gesundheit Österreich GmbH (Österreichischen Bundesinstituts für Gesundheitswesen),
+- 4. je ein(e) Angehörige(r) der sieben Sparten der gehobenen medizinisch-technischen Dienste, der(die) aufgrund der beruflichen und wissenschaftlichen Qualifikation besonders für diese Tätigkeit geeignet ist.
+(4) Die Mitglieder gemäß Abs. 3 Z 3 und 4 sind vom Bundesminister für Gesundheit und Frauen für einen Zeitraum von fünf Jahren zu ernennen. Eine Wiederernennung ist möglich.
+(5) Der MTD-Beirat hat eine Geschäftsordnung zu beschließen, die die Erfüllung der ihm übertragenen Aufgaben sicherstellt. Die Geschäftsordnung hat nähere Bestimmungen insbesondere über die Einberufung, den Ablauf, die Anwesenheit, die Vertretung und die Beschlussfassung zu enthalten und bedarf für ihre Wirksamkeit der Genehmigung durch den Bundesminister für Gesundheit und Frauen.
+(6) Die Mitglieder des MTD-Beirats üben ihre Aufgaben gemäß Abs. 1 ehrenamtlich aus.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12135894","since":"1992-09-01"} -->
@@ -792,7 +803,7 @@ Kurse einzurichten. Diese Kurse haben je nach Ausbildungsinhalt unter der Leitun
 betraut.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40179753","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 36","id":"NOR40185277","since":"2016-09-28","amended_by":"BGBl. I Nr. 87/2016"} -->
 
 **Inkrafttreten**
 § 36. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -829,3 +840,6 @@ Ergänzungsausbildung und prüfung“ außer Kraft.
 (19) Mit 18. Jänner 2016 treten
 - 1. das Inhaltsverzeichnis, § 1a samt Überschrift, § 6b Abs. 1 und 5, Abs. 6 Z 4 und 4a, Abs. 7, 10 und 11, §§ 6f und 6g samt Überschriften, § 8a Abs. 2 Z 2 bis 4, § 8b samt Überschrift; § 8c und § 12 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2016 in Kraft und
 - 2. § 35a samt Überschrift außer Kraft.
+(21) Mit 1. Jänner 2018 treten
+- 1. § 3 Abs. 1, § 6f Abs. 2, § 7a, § 8a Abs. 9, § 8b Abs. 2, § 12 Abs. 2 und 3 und § 34c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2016 in Kraft sowie
+- 2. § 8 Abs. 3 und § 12 Abs. 4 außer Kraft.
