@@ -373,13 +373,14 @@ zu weiteren Geschäftsführern/Geschäftsführerinnen der Gesellschaft zu bestel
 § 24. Der Eintritt der Gesellschaft in bestehende Hauptmietrechte, die im Wege der Gesamtrechtsnachfolge auf die Gesellschaft übergehen, lösen die Rechtsfolgen nach § 12a Mietrechtsgesetz (MRG), BGBl. Nr. 520/1981, keinesfalls aus.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40180928","since":"2016-06-03","amended_by":"BGBl. I Nr. 31/2016"} -->
+<!-- {"label":"§ 25","id":"NOR40185262","since":"2016-09-28","amended_by":"BGBl. I Nr. 87/2016"} -->
 
 **3. Abschnitt**
 **In-Kraft-Treten und Vollzugsbestimmungen**
 **In-Kraft-Treten**
 § 25. (1) Dieses Bundesgesetz tritt mit dem auf seine Kundmachung folgenden Tag in Kraft.
 (2) Die §§ 4 Abs. 1 Z 6, 4a, 14 Abs. 4, 15b Abs. 2, und 15c in der Fassung des BGBl. I Nr. 31/2016 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(3) § 4 Abs. 1 Z 9 in der Fassung des BGBl. I Nr. 87/2016 tritt mit 1. Jänner 2017 in Kraft.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40080813","since":"2006-08-01"} -->
