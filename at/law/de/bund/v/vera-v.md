@@ -52,9 +52,9 @@ zu erstatten.
   - a) entweder die Summe der Marktpreise aller Aktien den Betrag von 10 Millionen Euro bzw. den entsprechenden Gegenwert in Euro erreicht oder
   - b) der Quotient aus der Summe der Marktpreise dividiert durch die Bilanzsumme größer als 5 vH ist (ausgenommen Kapitalanlagegesellschaften).
 Die Meldung gemäß der Anlage A3c hat ab dem ersten Meldestichtag des auf den Bilanzstichtag, an dem das Überschreiten festgestellt wurde, folgenden Geschäftsjahres zu erfolgen;
-- 4. Anlage A3d, wobei jedoch nur die Kapitel 1A. (Restlaufzeitenstatistik/Aktiva), ausgenommen die Positionen „bis 1 Jahr“, „über 2 Jahre“ und „Aktiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung“, Kapitel 1B. (Restlaufzeitenstatistik/Passiva), ausgenommen die Position „Passiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung, unter Einbeziehung sämtlicher Auslandsaktiva und -passiva sowie Kapitel 1C. (Fremdwährungskreditstatistik) und Kapitel 1D. (Neukreditvergabe an inländische private Haushalte) zu beachten sind. Kreditinstitute, deren Auslandsaktiva (Aktivposten 1 unter der Bilanz) im geprüften Jahresabschluss des auf die Meldung vorangegangenen Geschäftsjahres 100 Millionen Euro übersteigen und die kein übergeordnetes Kreditinstitut im Sinne von § 30 BWG sind, haben ergänzend die Positionen „bis 1 Jahr“, „über 1 bis 2 Jahre“, „über 2 Jahre“, „nicht zuzuordnen“ sowie „Aktiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung“ des Kapitels 1A. (Restlaufzeitenstatistik/Aktiva), die Position „Passiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung“ des Kapitels 1B. (Restlaufzeitenstatistik/Passiva) und Kapitel 2. (Länderrisikostatistik) hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden, in dem Aktiva veranlagt werden. Die Meldung nach dem zweiten Satz hat ab dem ersten Meldestichtag des auf den Bilanzstichtag, an dem das Überschreiten festgestellt wurde, folgenden Geschäftsjahres zu erfolgen;
+(Anm.: Z 4 aufgehoben durch BGBl. II Nr. 301/2015)
 - 5. Anlage A3e und A3f, wobei die Meldung gemäß Anlage A3f entfallen kann, wenn das Kreditinstitut nachgeordnetes Institut ist und das übergeordnete Institut der Meldepflicht gemäß § 10a für die Kreditinstitutsgruppe nachkommt.
-(2) Kreditinstitute aus Mitgliedstaaten, die in Österreich gemäß § 9 Abs. 1 BWG über eine Zweigstelle tätig werden, haben nur Anlage A3d, Kapitel 1A. (Restlaufzeitenstatistik/Aktiva), ausgenommen die Positionen „bis 1 Jahr“, „über 2 Jahre“ und „Aktiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung“, und Kapitel 1B. (Restlaufzeitenstatistik/Passiva) ausgenommen die Position „Passiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung“ unter Einbeziehung sämtlicher Auslandsaktiva und -passiva zu melden.
+(Anm.: Abs. 2 aufgehoben durch BGBl. II Nr. 301/2015)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40175153","since":"2016-09-30","amended_by":"BGBl. II Nr. 301/2015"} -->
@@ -63,7 +63,7 @@ Die Meldung gemäß der Anlage A3c hat ab dem ersten Meldestichtag des auf den B
 (Anm.: Z 1 aufgehoben durch BGBl. II Nr. 301/2015)
 - 2. Anlage A3b;
 - 3. Anlage A3c;
-- 4. Anlage A3d
+(Anm.: Z 4 aufgehoben durch BGBl. II Nr. 301/2015)
 ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum zwanzigsten Bankarbeitstag des Folgemonats zu übermitteln.
 (2) Der Risikoausweis gemäß den Anlagen A3e und A3f ist unverzüglich nach Ablauf jenes Kalendervierteljahres zu melden, das sechs Monate nach Abschluss des Geschäftsjahres endet.
 
@@ -85,8 +85,7 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 § 9. (1) Übergeordnete Kreditinstitute gemäß § 59 BWG haben den Risikoausweis gemäß § 74 Abs. 1 BWG entsprechend folgender Anlagen zu gliedern:
 (Anm.: Z 1 aufgehoben durch BGBl. II Nr. 301/2015)
 - 2. Anlage B3b, sofern kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten;
-(Anm.: Z 3 aufgehoben durch BGBl. II Nr. 301/2015)
-- 4. Anlage B3d, wobei übergeordnete Kreditinstitute, deren Auslandsaktiva (Aktivposten 1 unter der Bilanz) im geprüften nicht-konsolidierten Jahresabschluss des auf die Meldung vorangegangenen Geschäftsjahres 100 Millionen Euro übersteigen, die Positionen „bis 1 Jahr“, „über 1 bis 2 Jahre“, „über 2 Jahre“, „nicht zuzuordnen“ sowie „Aktiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung“ des Kapitels 1A. (Restlaufzeitenstatistik/Aktiva), die Position „Passiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung“ des Kapitels 1B. (Restlaufzeitenstatistik/Passiva) und Kapitel 2. (Länderrisikostatistik) ab dem ersten Meldestichtag des auf den Bilanzstichtag, an dem das Überschreiten festgestellt wurde, folgenden Geschäftsjahres auf konsolidierter Basis zu melden haben.
+(Anm.: Z 3 und 4 aufgehoben durch BGBl. II Nr. 301/2015)
 (2) Übergeordnete Kreditinstitute gemäß § 59a BWG haben den Risikoausweis gemäß § 74 Abs. 1 BWG entsprechend der Anlage C3b zu gliedern. Sofern kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten.
 (3) Die Konsolidierung für den Zweck der Meldungen gemäß Abs. 1 und 2 ist gemäß § 59 oder § 59a BWG vorzunehmen. In die Konsolidierung für den Zweck der Meldungen gemäß Abs. 1 Z 4 sind ausschließlich Tochterunternehmen (Art. 4 Abs. 1 Nummer 16 der Verordnung (EU) Nr. 575/2013), die inländische Kreditinstitute sind und deren Auslandsaktiva 5 vH ihrer Bilanzsumme und 100 Millionen Euro im geprüften Jahresabschluss des der Meldung vorangegangenen Geschäftsjahres übersteigen, sowie sämtliche Tochterunternehmen (Art. 4 Abs. 1 Nummer 16 der Verordnung (EU) Nr. 575/2013), die in einem Mitgliedstaat oder Drittland zugelassene Kreditinstitute im Sinne von Art. 4 Abs. 1 Nummer 1 der Verordnung (EU) Nr. 575/2013 sind, mit einzubeziehen.
 
@@ -107,8 +106,7 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 § 11. (1) Der Risikoausweis gemäß
 (Anm.: Z 1 aufgehoben durch BGBl. II Nr. 301/2015)
 - 2. Anlage B3b;
-(Anm.: Z 1 aufgehoben durch BGBl. II Nr. 301/2015)
-- 4. Anlage B3d;
+(Anm.: Z 3 und 4 aufgehoben durch BGBl. II Nr. 301/2015)
 - 5. Anlage C3b
 ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber zwei Monate nach dem Meldestichtag zu übermitteln.
 (2) Der Risikoausweis gemäß den Anlagen F3e und F3f ist unverzüglich nach Ablauf jenes Kalendervierteljahres zu melden, das sechs Monate nach Abschluss des Geschäftsjahres endet.
@@ -132,10 +130,7 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 § 13. (1) Übergeordnete Kreditinstitute gemäß § 59 BWG haben den Risikoausweis der im geprüften Konzernabschluss gemäß § 59 BWG vollkonsolidierten ausländischen Kreditinstitute gemäß § 74 Abs. 1 BWG entsprechend folgender Anlagen zu gliedern:
 (Anm.: Z 1 aufgehoben durch BGBl. II Nr. 301/2015)
 - 2. Anlage D3b, sofern kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten;
-- 3. Anlage D3d, wobei übergeordnete Kreditinstitute, deren Auslandsaktiva (Aktivposten 1 unter der Bilanz) im geprüften nicht-konsolidierten Jahresabschluss des auf die Meldung vorangegangenen Geschäftsjahres 100 Millionen Euro übersteigen und die Beteiligungen an Tochterunternehmen (Art. 4 Abs. 1 Nummer 16 der Verordnung (EU) Nr. 575/2013), die ausländische Kreditinstitute oder Kreditinstitute in Mitgliedstaaten sind, halten,
-  - a) für jedes dieser Tochterunternehmen die Positionen „bis 1 Jahr“, „über 1 bis 2 Jahre“, „über 2 Jahre“ sowie „nicht zuzuordnen“ und
-  - b) die Position „Aktiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung“ (Restlaufzeitenstatistik/Aktiva) in der Anlage B3d
-hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiva veranlagt werden.
+(Anm.: Z 3 aufgehoben durch BGBl. II Nr. 301/2015)
 (2) Übergeordnete Kreditinstitute gemäß § 59a BWG haben den Risikoausweis der im geprüften Konzernabschluss gemäß § 59a BWG vollkonsolidierten ausländischen Kreditinstitute gemäß § 74 Abs. 1 BWG entsprechend der Anlage E3b zu gliedern. Sofern kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten.
 
 ## § 14
