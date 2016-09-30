@@ -42,7 +42,7 @@ zu erstatten.
 § 4. Der Erfolgsausweis ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum sechzehnten Bankarbeitstag des Folgemonats zu übermitteln.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40175144","since":"2015-12-31","amended_by":"BGBl. II Nr. 301/2015"} -->
+<!-- {"label":"§ 5","id":"NOR40175151","since":"2016-09-30","amended_by":"BGBl. II Nr. 301/2015"} -->
 
 **Risikoausweis**
 § 5. (1) Kreditinstitute haben den Risikoausweis gemäß § 74 Abs. 1 BWG entsprechend folgender Anlagen zu gliedern:
@@ -57,7 +57,7 @@ Die Meldung gemäß der Anlage A3c hat ab dem ersten Meldestichtag des auf den B
 (2) Kreditinstitute aus Mitgliedstaaten, die in Österreich gemäß § 9 Abs. 1 BWG über eine Zweigstelle tätig werden, haben nur Anlage A3d, Kapitel 1A. (Restlaufzeitenstatistik/Aktiva), ausgenommen die Positionen „bis 1 Jahr“, „über 2 Jahre“ und „Aktiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung“, und Kapitel 1B. (Restlaufzeitenstatistik/Passiva) ausgenommen die Position „Passiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung“ unter Einbeziehung sämtlicher Auslandsaktiva und -passiva zu melden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40175152","since":"2015-12-31","amended_by":"BGBl. II Nr. 301/2015"} -->
+<!-- {"label":"§ 6","id":"NOR40175153","since":"2016-09-30","amended_by":"BGBl. II Nr. 301/2015"} -->
 
 § 6. (1) Der Risikoausweis gemäß
 (Anm.: Z 1 aufgehoben durch BGBl. II Nr. 301/2015)
@@ -80,7 +80,7 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 § 8. Der Vermögens- und Erfolgsausweis gemäß der Anlage B1 ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber zwei Monate nach dem Meldestichtag zu übermitteln.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40175146","since":"2015-12-31","amended_by":"BGBl. II Nr. 301/2015"} -->
+<!-- {"label":"§ 9","id":"NOR40175154","since":"2016-09-30","amended_by":"BGBl. II Nr. 301/2015"} -->
 
 § 9. (1) Übergeordnete Kreditinstitute gemäß § 59 BWG haben den Risikoausweis gemäß § 74 Abs. 1 BWG entsprechend folgender Anlagen zu gliedern:
 (Anm.: Z 1 aufgehoben durch BGBl. II Nr. 301/2015)
@@ -102,7 +102,7 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 § 10a. Übergeordnete Kreditinstitute haben den Risikoausweis für die Kreditinstitutsgruppe gemäß § 30 BWG entsprechend den Anlagen F3e und F3f zu gliedern.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40175155","since":"2015-12-31","amended_by":"BGBl. II Nr. 301/2015"} -->
+<!-- {"label":"§ 11","id":"NOR40175156","since":"2016-09-30","amended_by":"BGBl. II Nr. 301/2015"} -->
 
 § 11. (1) Der Risikoausweis gemäß
 (Anm.: Z 1 aufgehoben durch BGBl. II Nr. 301/2015)
@@ -127,7 +127,7 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 (2) Die Daten des Vermögensausweises sind auf Basis des entsprechenden Meldestichtages, jene des Erfolgsausweises sind unterjährig auf kumulierter Basis zu melden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40175148","since":"2015-12-31","amended_by":"BGBl. II Nr. 301/2015"} -->
+<!-- {"label":"§ 13","id":"NOR40175157","since":"2016-09-30","amended_by":"BGBl. II Nr. 301/2015"} -->
 
 § 13. (1) Übergeordnete Kreditinstitute gemäß § 59 BWG haben den Risikoausweis der im geprüften Konzernabschluss gemäß § 59 BWG vollkonsolidierten ausländischen Kreditinstitute gemäß § 74 Abs. 1 BWG entsprechend folgender Anlagen zu gliedern:
 (Anm.: Z 1 aufgehoben durch BGBl. II Nr. 301/2015)
@@ -240,15 +240,6 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 **gemäß § 5 Abs. 1 Z 3 VERA-V**
 (Anm.: Anlage A3c als PDF dokumentiert)
 
-## Anl. 1/3d
-<!-- {"label":"Anl. 1/3d","id":"NOR40161216","since":"2014-02-20"} -->
-
-**Anlage A3d**
-**Risikoausweis unkonsolidiert**
-**Restlaufzeiten-, Länder- und Fremdwährungskreditrisiko**
-**gemäß § 5 Abs. 1 Z 4 VERA-V**
-(Anm.: Anlage A3d als PDF dokumentiert)
-
 ## Anl. 1/3e
 <!-- {"label":"Anl. 1/3e","id":"NOR40166541","since":"2014-12-31","amended_by":"BGBl. II Nr. 343/2014"} -->
 
@@ -286,15 +277,6 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 **gemäß § 9 Abs. 1 Z 2 und Abs. 2 VERA-V**
 (Anm.: Anlage B3b und C3b als PDF dokumentiert)
 
-## Anl. 2/3c_u._3_3c
-<!-- {"label":"Anl. 2/3c_u._3_3c","id":"NOR40161218","since":"2014-02-20"} -->
-
-**Anlage B3d und C3d**
-**Risikoausweis konsolidiert**
-**Länderrisiko**
-**gemäß § 9 Abs. 1 Z 4 VERA-V**
-(Anm.: Anlage B3d und C3d als PDF dokumentiert)
-
 ## Anl. 4/1
 <!-- {"label":"Anl. 4/1","id":"NOR40116878","since":"2010-03-19","amended_by":"BGBl. II Nr. 88/2010"} -->
 
@@ -311,16 +293,6 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 **Zinsrisiko**
 **gemäß § 13 Abs. 1 Z 2 und Abs. 2 VERA-V**
 (Anm.: Anlage D3b und E3b als PDF dokumentiert)
-
-## Anl. 4/3d_u._5_3d
-<!-- {"label":"Anl. 4/3d_u._5_3d","id":"NOR40161220","since":"2014-02-20"} -->
-
-**Anlage D3d und E3d**
-**Risikoausweis**
-**Auslandstochterbanken**
-**Länderrisiko**
-**gemäß § 13 Abs. 1 Z 3 VERA-V**
-(Anm.: Anlage D3d und E3d als PDF dokumentiert)
 
 ## Anl. 6/3e
 <!-- {"label":"Anl. 6/3e","id":"NOR40166544","since":"2014-12-31"} -->
