@@ -1239,9 +1239,8 @@ Im Fall des Todes der zum Einspruch berechtigten Person kommt dieses Recht den i
 - 2. „Beschlagnahme“
   - a. eine gerichtliche Entscheidung auf Begründung oder Fortsetzung einer Sicherstellung nach Z 1 und
   - b. das gerichtliche Verbot der Veräußerung, Belastung oder Verpfändung von Liegenschaften oder Rechten, die in einem öffentlichen Buch eingetragen sind,
-- 3. „Auskunft über Bankkonten und Bankgeschäfte“
-  - a. die Bekanntgabe des Namens und sonstiger Daten über die Identität des Inhabers einer Geschäftsverbindung sowie dessen Anschrift und die Auskunft, ob ein Beschuldigter eine Geschäftsverbindung mit diesem Institut unterhält, aus einer solchen wirtschaftlich berechtigt ist oder für sie bevollmächtigt ist, sowie die Herausgabe aller Unterlagen über die Identität des Inhabers der Geschäftsverbindung und über seine Verfügungsberechtigung,
-  - b. die Einsicht in Urkunden und andere Unterlagen eines Kredit- oder Finanzinstituts über Art und Umfang einer Geschäftsverbindung und damit im Zusammenhang stehende Geschäftsvorgänge und sonstige Geschäftsvorfälle für einen bestimmten vergangenen oder zukünftigen Zeitraum.
+- 3. „Auskunft aus dem Kontenregister“ die Abfrage und Übermittlung von Daten aus dem Kontenregister (§§ 2 und 4 Kontenregister- und Konteneinschaugesetz, BGBl. I Nr. 116/2015),
+- 4. „Auskunft über Bankkonten und Bankgeschäfte“ die Herausgabe aller Unterlagen über die Identität des Inhabers einer Geschäftsverbindung und über seine Verfügungsberechtigung, die Einsicht in Urkunden und andere Unterlagen eines Kredit- oder Finanzinstituts über Art und Umfang einer Geschäftsverbindung und damit im Zusammenhang stehende Geschäftsvorgänge und sonstige Geschäftsvorfälle für einen bestimmten vergangenen oder zukünftigen Zeitraum.
 
 ## § 110
 <!-- {"label":"§ 110","id":"NOR40164022","since":"2015-01-01","amended_by":"BGBl. I Nr. 71/2014"} -->
@@ -3932,7 +3931,7 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 <!-- {"label":"§ 409","id":"NOR40181065","since":"2016-10-01","amended_by":"BGBl. I Nr. 26/2016"} -->
 
 § 409. (1) Wenn der Verurteilte eine über ihn verhängte Geldstrafe nicht unverzüglich nach Eintritt der Rechtskraft erlegt, ist er schriftlich aufzufordern, die Strafe binnen vierzehn Tagen zu zahlen, widrigens sie zwangsweise eingetrieben werde. Gleiches gilt für den Verfall nach § 20 Abs. 3 StGB und die Konfiskation nach § 19a Abs. 1a StGB.
-(2) Wie Geldstrafen einzutreiben sind, ist im Gerichtlichen Einbringungsgesetz 1962, in der jeweils geltenden Fassung, bestimmt.
+(2) Wie die im Abs. 1 genannten Geldbeträge einzutreiben sind, wird im Gerichtlichen Einbringungsgesetz in der jeweils geltenden Fassung angeordnet. Die Auskunft aus dem Kontenregister oder die Auskunft über Bankkonten und Bankgeschäfte (§§ 116, 210 Abs. 3 StPO) ist auch dann zulässig, wenn auf Grund bestimmter Tatsachen anzunehmen ist, dass Vermögenswerte zur Vollstreckung einer Geldstrafe, einer Konfiskation (§ 19a StGB), eines Verfalls (§ 20 StGB), eines erweiterten Verfalls (§ 20b StGB) oder einer anderen gesetzlich vorgesehenen vermögensrechtlichen Anordnung aufgefunden werden können.
 (3) Ersatzfreiheitsstrafen sind wie andere Freiheitsstrafen nach den Bestimmungen des StVG anzuordnen und zu vollziehen.
 
 ## § 409a
