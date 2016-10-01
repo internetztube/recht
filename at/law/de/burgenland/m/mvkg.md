@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländisches Mutterschutz- und Väter-Karenzgesetz - Bgld. MVKG
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40004949","since":"2005-01-01"} -->
+<!-- {"label":"§ 1","id":"LBG40018202","since":"2016-10-01","amended_by":"LGBl. Nr. 65/2016"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -22,6 +22,7 @@ language_status: "official"
 (1) Dieses Gesetz gilt - soweit nicht ausdrücklich anderes angeordnet wird - für Dienstnehmerinnen und Dienstnehmer, die in einem öffentlich-rechtlichen oder privatrechtlichen Dienstverhältnis zum Land, zu einer Gemeinde oder zu einem Gemeindeverband stehen.
 (2) Für die in Abs. 1 angeführten Dienstnehmerinnen, die in Betrieben tätig sind, gelten nur § 38 sowie die §§ 39 und 40, soweit sie sich auf die Bestimmung des § 38 beziehen.
 (3) Dieses Gesetz ist nicht anzuwenden auf Dienstnehmerinnen und Dienstnehmer, deren Dienstverhältnis gemäß Art. 14 Abs. 2 oder Art. 14a Abs. 3 lit. b B-VG gesetzlich vom Bund zu regeln ist.
+(4) Auf freie Dienstnehmerinnen im Sinne des § 4 Abs. 4 ASVG sind § 4 sowie § 7 Abs. 1 und 3 anzuwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40006107","since":"2006-02-16","amended_by":"LGBl. Nr. 9/2006"} -->
@@ -170,15 +171,17 @@ Werdenden und stillenden Müttern, die in Arbeitsstätten oder auf Baustellen (�
 (2) Durch die Gewährung der Stillzeit darf kein Verdienstausfall eintreten. Die Stillzeit darf von stillenden Müttern nicht vor- oder nachgearbeitet und nicht auf die in anderen gesetzlichen Vorschriften vorgesehenen Ruhepausen angerechnet werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40004961","since":"2005-01-01"} -->
+<!-- {"label":"§ 13","id":"LBG40018203","since":"2016-10-01","amended_by":"LGBl. Nr. 65/2016"} -->
 
 **4. Abschnitt**
 **Kündigungs- und Entlassungsschutz, Entgelt**
 **§ 13**
 **Kündigungsschutz**
 (1) Dienstnehmerinnen können während der Schwangerschaft und bis zum Ablauf von vier Monaten nach der Entbindung rechtswirksam nicht gekündigt werden, es sei denn, dass dem Dienstgeber die Schwangerschaft bzw. Entbindung nicht bekannt ist.
+(1a) Eine Kündigung ist bis zum Ablauf von vier Wochen nach einer erfolgten Fehlgeburt rechtsunwirksam. Auf Verlangen des Dienstgebers hat die Dienstnehmerin eine ärztliche Bescheinigung über die Fehlgeburt vorzulegen.
 (2) Eine Kündigung ist auch rechtsunwirksam, wenn die Schwangerschaft bzw. Entbindung dem Dienstgeber binnen fünf Arbeitstagen nach Ausspruch der Kündigung, bei schriftlicher Kündigung binnen fünf Arbeitstagen nach deren Zustellung, bekannt gegeben wird. Im Fall der schriftlichen Bekanntgabe der Schwangerschaft bzw. Entbindung ist diese rechtzeitig, wenn sie innerhalb der Fünf-Tage-Frist zur Post gegeben wird. Wendet die Dienstnehmerin die Schwangerschaft bzw. Entbindung innerhalb der Fünf-Tage-Frist ein, so hat sie gleichzeitig durch eine Bestätigung des Arztes die Schwangerschaft oder die Vermutung der Schwangerschaft nachzuweisen oder die Geburtsurkunde des Kindes vorzuweisen. Kann die Dienstnehmerin aus Gründen, die nicht von ihr zu vertreten sind, dem Dienstgeber die Schwangerschaft bzw. Entbindung nicht innerhalb der Fünf-Tage-Frist bekannt geben, so ist die Bekanntgabe rechtzeitig, wenn sie unmittelbar nach Wegfall des Hinderungsgrundes nachgeholt wird.
 (3) Eine einvernehmliche Auflösung des Dienstverhältnisses während der Dauer des Kündigungsschutzes ist nur dann rechtswirksam, wenn sie schriftlich vereinbart wurde. Bei minderjährigen Dienstnehmerinnen muss dieser Vereinbarung eine Bescheinigung der Personalvertretung beigeschlossen sein, aus der hervorgeht, dass die Dienstnehmerin über den Kündigungsschutz nach diesem Gesetz belehrt wurde.
+(4) Die Kündigung einer freien Dienstnehmerin im Sinne des § 4 Abs. 4 ASVG, die wegen ihrer Schwangerschaft oder eines Beschäftigungsverbots bis vier Monate nach der Geburt ausgesprochen wird, kann bei Gericht binnen zwei Wochen nach Ausspruch der Kündigung angefochten werden. Die freie Dienstnehmerin hat den Anfechtungsgrund glaubhaft zu machen. Die Klage ist abzuweisen, wenn bei Abwägung aller Umstände eine höhere Wahrscheinlichkeit dafür spricht, dass ein anderes vom Dienstgeber glaubhaft gemachtes Motiv für die Kündigung ausschlaggebend war. Lässt die freie Dienstnehmerin die Kündigung gegen sich gelten, so ist § 1162b erster Satz ABGB anzuwenden. In einem Anfechtungsverfahren steht keiner Partei ein Kostenersatzanspruch zu. Ansprüche auf Grund des Burgenländischen Landes-Gleichbehandlungsgesetzes bleiben unberührt.
 
 ## § 14
 <!-- {"label":"§ 14","id":"LBG40004962","since":"2005-01-01"} -->
@@ -198,11 +201,11 @@ Werdenden und stillenden Müttern, die in Arbeitsstätten oder auf Baustellen (�
 (2) Eine sachliche Rechtfertigung der Befristung liegt insbesondere vor, wenn diese im Interesse der Dienstnehmerin liegt oder wenn das Dienstverhältnis für die Dauer der Vertretung an der Dienstleistung verhinderter Dienstnehmerinnen oder Dienstnehmer, zu Ausbildungszwecken, für die Zeit der Saison oder zur Erprobung abgeschlossen wurde, wenn aufgrund der in der vorgesehenen Verwendung erforderlichen Qualifikation eine über die gesetzliche Probezeit hinausgehende Erprobung notwendig ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40004964","since":"2005-01-01"} -->
+<!-- {"label":"§ 16","id":"LBG40018204","since":"2016-10-01","amended_by":"LGBl. Nr. 65/2016"} -->
 
 **§ 16**
 **Entlassungsschutz**
-(1) Dienstnehmerinnen können während der Schwangerschaft und bis zum Ablauf von vier Monaten nach der Entbindung rechtswirksam nur nach vorheriger Zustimmung des Gerichts entlassen werden.
+(1) Dienstnehmerinnen können während der Schwangerschaft und bis zum Ablauf von vier Monaten nach der Entbindung rechtswirksam nur nach vorheriger Zustimmung des Gerichts entlassen werden. Ebenso darf eine Entlassung bis zum Ablauf von vier Wochen nach einer erfolgten Fehlgeburt nur nach vorheriger Zustimmung des Gerichts erfolgen.
 (2) Das Gericht darf die Zustimmung zur Entlassung nur erteilen, wenn die Dienstnehmerin
 - 1. die ihr aufgrund des Dienstverhältnisses obliegenden Pflichten schuldhaft gröblich verletzt, insbesondere wenn sie ohne einen rechtmäßigen Hinderungsgrund während einer den Umständen nach erheblichen Zeit die Dienstleistung unterlässt;
 - 2. im Dienst untreu ist oder sich in ihrer Tätigkeit ohne Wissen des Dienstgebers von dritten Personen unberechtigt Vorteile zuwenden lässt;
@@ -210,7 +213,7 @@ Werdenden und stillenden Müttern, die in Arbeitsstätten oder auf Baustellen (�
 - 4. sich Tätlichkeiten oder erhebliche Ehrverletzungen gegen Vorgesetzte oder Mitbedienstete zuschulden kommen lässt;
 - 5. sich einer gerichtlich strafbaren Handlung, die nur vorsätzlich begangen werden kann und mit einer mehr als einjährigen Freiheitsstrafe bedroht ist, oder einer mit Bereicherungsvorsatz begangenen gerichtlich strafbaren Handlung schuldig macht;
 - 6. die Aufnahme in das Dienstverhältnis durch unwahre Angaben, ungültige Urkunden oder durch Verschweigen von Umständen erschlichen hat, die ihre Aufnahme nach den Bestimmungen des Burgenländischen Landesvertragsbedienstetengesetzes 1985, LGBl. Nr. 49, oder nach anderen Rechtsvorschriften ausgeschlossen hätte.
-(3) In den Fällen des Abs. 2 Z 1 und 4 ist der durch die Schwangerschaft bzw. durch die Entbindung der Dienstnehmerin bedingte außerordentliche Gemütszustand zu berücksichtigen.
+(3) In den Fällen des Abs. 2 Z 1 und 4 ist der durch die Schwangerschaft bzw. durch die Entbindung oder Fehlgeburt der Dienstnehmerin bedingte außerordentliche Gemütszustand zu berücksichtigen.
 (4) In den Fällen des Abs. 2 Z 4 und 5 kann die Entlassung der Dienstnehmerin gegen nachträgliche Einholung der Zustimmung des Gerichtes ausgesprochen werden. Weist das Gericht die Klage auf Zustimmung zur Entlassung ab, so ist die Entlassung rechtsunwirksam.
 (5) Die Abs. 1 bis 4 sind nicht anzuwenden, wenn die Entlassung der Dienstnehmerin durch das rechtskräftige Erkenntnis einer aufgrund gesetzlicher oder anderer dienstrechtlicher Vorschriften gebildeten Disziplinarkommission verfügt wird oder das Dienstverhältnis kraft Gesetzes erlischt.
 
@@ -232,7 +235,7 @@ Im gerichtlichen Verfahren nach den §§ 16, 21 und 28 sowie im Verwaltungsverfa
 (4) Die Dienstnehmerin behält den Anspruch auf sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400, in den Kalenderjahren, in die Zeiten des Bezuges von Wochengeld nach dem Allgemeinen Sozialversicherungsgesetz fallen, in dem Ausmaß, das dem Teil des Kalenderjahres entspricht, in den keine derartige Zeiten fallen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40010796","since":"2010-12-01","amended_by":"LGBl. Nr. 62/2010"} -->
+<!-- {"label":"§ 19","id":"LBG40018205","since":"2016-10-01","amended_by":"LGBl. Nr. 65/2016"} -->
 
 **5. Abschnitt**
 **Karenz für Dienstnehmerinnen**
@@ -241,8 +244,8 @@ Im gerichtlichen Verfahren nach den §§ 16, 21 und 28 sowie im Verwaltungsverfa
 (1) Der Dienstnehmerin ist auf ihr Verlangen im Anschluss an die Frist des § 7 Abs. 1 und 2 Karenz gegen Entfall des Arbeitsentgelts bis zum Ablauf des zweiten Lebensjahres des Kindes, soweit im Folgenden nicht anderes bestimmt ist, zu gewähren, wenn sie mit dem Kind im gemeinsamen Haushalt lebt. Das gleiche gilt, wenn anschließend an die Frist nach § 7 Abs. 1 und 2 ein Gebührenurlaub verbraucht wurde oder die Dienstnehmerin durch Krankheit oder Unglücksfall an der Dienstleistung verhindert war.
 (1a) Eine gleichzeitige Inanspruchnahme von Karenz durch beide Elternteile ist ausgenommen im Falle des § 20 Abs. 2 nicht zulässig.
 (2) Die Karenz muss mindestens zwei Monate betragen.
-(3) Die Dienstnehmerin hat Beginn und Dauer der Karenz dem Dienstgeber bis zum Ende der Frist des § 7 Abs. 1 bekannt zu geben. Die Dienstnehmerin kann ihrem Dienstgeber spätestens drei Monate, dauert die Karenz jedoch weniger als drei Monate, spätestens zwei Monate vor dem Ende ihrer Karenz bekannt geben, dass sie die Karenz verlängert und bis wann. Unbeschadet des Ablaufs dieser Fristen kann Karenz gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
-(4) Wird Karenz nach Abs. 1 und 3 in Anspruch genommen, so erstreckt sich der Kündigungs- und Entlassungsschutz nach den §§ 13 und 16 bis zum Ablauf von vier Wochen nach Beendigung der Karenz.
+(3) Die Dienstnehmerin hat Beginn und Dauer der Karenz dem Dienstgeber bis zum Ende der Frist des § 7 Abs. 1 bekannt zu geben. Die Dienstnehmerin kann ihrem Dienstgeber spätestens drei Monate, dauert die Karenz jedoch weniger als drei Monate, spätestens zwei Monate vor dem Ende ihrer Karenz bekannt geben, dass sie die Karenz verlängert und bis wann. Hat der andere Elternteil keinen Anspruch auf Karenz, kann die Dienstnehmerin Karenz auch zu einem späteren Zeitpunkt in Anspruch nehmen. In diesem Fall hat sie ihrem Dienstgeber Beginn und Dauer der Karenz spätestens drei Monate vor dem Antritt der Karenz bekannt zu geben. Unbeschadet des Ablaufs dieser Fristen kann Karenz gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
+(4) Wird Karenz nach Abs. 1 und 3 in Anspruch genommen, so erstreckt sich der Kündigungs- und Entlassungsschutz nach den §§ 13 und 16 bis zum Ablauf von vier Wochen nach Beendigung der Karenz. Hat der andere Elternteil keinen Anspruch auf Karenz und nimmt die Dienstnehmerin Karenz zu einem späteren Zeitpunkt in Anspruch, so beginnt der Kündigungs- und Entlassungsschutz mit der Bekanntgabe, frühestens jedoch vier Monate vor Antritt der Karenz.
 
 ## § 20
 <!-- {"label":"§ 20","id":"LBG40010797","since":"2010-12-01","amended_by":"LGBl. Nr. 62/2010"} -->
@@ -272,7 +275,7 @@ geendet hat.
 (7) Für Dienstnehmerinnen in einem öffentlich-rechtlichen Dienstverhältnis sind Abs. 3 zweiter bis letzter Satz und Abs. 4 zweiter Satz nicht anzuwenden. Dienstnehmerinnen in einem öffentlich-rechtlichen Dienstverhältnis können die aufgeschobene Karenz zu dem von ihnen gewünschten Zeitpunkt in Anspruch nehmen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40004970","since":"2005-01-01"} -->
+<!-- {"label":"§ 22","id":"LBG40018211","since":"2016-10-01","amended_by":"LGBl. Nr. 65/2016"} -->
 
 **§ 22**
 **Karenz der Adoptiv- oder Pflegemutter**
@@ -280,7 +283,7 @@ geendet hat.
 - 1. allein oder mit ihrem Ehegatten an Kindes statt angenommen hat (Adoptivmutter) oder
 - 2. in der Absicht, ein Kind an Kindes statt anzunehmen, dieses in unentgeltliche Pflege genommen hat (Pflegemutter), und die mit dem Kind im selben Haushalt lebt, hat Anspruch auf Karenz.
 (2) Die §§ 19 bis 21 sind mit folgenden Abweichungen anzuwenden:
-- 1. die Karenz nach den §§ 19 und 20 beginnt mit dem Tag der Annahme an Kindes statt oder der Übernahme in unentgeltliche Pflege oder im Anschluss an eine Karenz des Vaters, Adoptiv- oder Pflegevaters;
+- 1. die Karenz nach den §§ 19 und 20 beginnt mit dem Tag der Annahme an Kindes statt oder die Übernahme in unentgeltliche Pflege oder im Anschluss an eine Karenz des Vaters, Adoptiv- oder Pflegevaters, im Falle des § 19 Abs. 3 dritter Satz auch zu einem späteren Zeitpunkt;
 - 2. beabsichtigt die Dienstnehmerin, ihre Karenz nach den §§ 19 und 20 unmittelbar ab dem Tag der Annahme an Kindes statt oder der Übernahme in unentgeltliche Pflege in Anspruch zu nehmen, hat sie Beginn und Dauer der Karenz dem Dienstgeber unverzüglich bekannt zu geben;
 - 3. ist der Zeitraum zwischen dem Tag der Annahme an Kindes statt oder der Übernahme in unentgeltliche Pflege und der Vollendung des 18. Lebensmonates des Kindes kürzer als drei Monate, so ist die Absicht, aufgeschobene Karenz in Anspruch zu nehmen, dem Dienstgeber innerhalb von drei Monaten nach dem Tag der Annahme an Kindes statt oder der Übernahme in unentgeltliche Pflege zu melden.
 (3) Nimmt die Dienstnehmerin ein Kind nach Vollendung des 18. Lebensmonates, jedoch vor Vollendung des siebenten Lebensjahres des Kindes an Kindes statt an oder nimmt sie es in der Absicht, es an Kindes statt anzunehmen, in unentgeltliche Pflege, hat die Dienstnehmerin Anspruch auf Karenz in der Dauer von sechs Monaten. Diese Karenz kann entweder einmal mit dem Vater, Adoptiv- oder Pflegevater geteilt (§ 20) oder es können drei Monate dieser Karenz aufgeschoben werden (§ 21). Im Übrigen ist Abs. 2 anzuwenden.
@@ -332,7 +335,7 @@ geendet hat.
 Während einer Karenz hat der Dienstgeber die Dienstnehmerin über wichtige Geschehnisse im Landesdienst, die die Interessen der karenzierten Dienstnehmerin berühren, insbesondere organisatorische Umstrukturierungen und Weiterbildungsmaßnahmen, zu informieren.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40015011","since":"2014-01-01","amended_by":"LGBl. Nr. 61/2013"} -->
+<!-- {"label":"§ 27","id":"LBG40018206","since":"2016-10-01","amended_by":"LGBl. Nr. 65/2016"} -->
 
 **6. Abschnitt**
 **Teilzeitbeschäftigung und Änderung der Lage der Arbeitszeit für Dienstnehmerinnen**
@@ -342,7 +345,7 @@ Während einer Karenz hat der Dienstgeber die Dienstnehmerin über wichtige Gesc
 (2) Beginn, Dauer, Ausmaß und Lage der Teilzeitbeschäftigung sind mit dem Dienstgeber zu vereinbaren, wobei die dienstlichen Interessen und die Interessen der Dienstnehmerin zu berücksichtigen sind.
 (3) Eine Teilzeitbeschäftigung ist nicht zulässig, wenn die Dienstnehmerin infolge der Teilzeitbeschäftigung aus wichtigen dienstlichen Gründen weder im Rahmen ihres bisherigen Arbeitsplatzes noch auf einem anderen ihrer dienstrechtlichen Stellung zumindest entsprechenden Arbeitsplatz verwendet werden könnte.
 (4) Voraussetzung für die Inanspruchnahme einer Teilzeitbeschäftigung nach § 27 ist, dass die Dienstnehmerin mit dem Kind im gemeinsamen Haushalt lebt oder eine Obsorge nach den §§ 167 Abs. 2, 177 oder 177b des Allgemeinen bürgerlichen Gesetzbuchs, JGS Nr. 946/1811, gegeben ist und sich der Vater nicht gleichzeitig in Karenz befindet.
-(5) Die Dienstnehmerin kann die Teilzeitbeschäftigung für jedes Kind nur einmal in Anspruch nehmen. Die Teilzeitbeschäftigung muss mindestens zwei Monate dauern.
+(5) Die Dienstnehmerin kann die Teilzeitbeschäftigung für jedes Kind nur einmal in Anspruch nehmen. Die Teilzeitbeschäftigung muss mindestens zwei Monate dauern. Dieses Recht wird durch das Zurückziehen eines Teilzeitantrages nach Abs. 2 nicht verwirkt.
 (6) Die Teilzeitbeschäftigung kann frühestens im Anschluss an die Frist gemäß § 7 Abs. 1 und 2, einen daran anschließenden Gebührenurlaub oder eine Dienstverhinderung wegen Krankheit (Unglücksfall) angetreten werden. In diesem Fall hat die Dienstnehmerin dies dem Dienstgeber einschließlich Dauer, Ausmaß und Lage der Teilzeitbeschäftigung schriftlich bis zum Ende der Frist nach § 7 Abs. 1 bekannt zu geben.
 (7) Beabsichtigt die Dienstnehmerin die Teilzeitbeschäftigung zu einem späteren Zeitpunkt anzutreten, hat sie dies dem Dienstgeber einschließlich Beginn, Dauer, Ausmaß und Lage der Teilzeitbeschäftigung schriftlich spätestens drei Monate vor dem beabsichtigten Beginn bekannt zu geben. Beträgt jedoch der Zeitraum zwischen dem Ende der Frist gemäß § 7 Abs. 1 und dem Beginn der beabsichtigten Teilzeitbeschäftigung weniger als drei Monate, so hat die Dienstnehmerin die Teilzeitbeschäftigung schriftlich bis zum Ende der Frist nach § 7 Abs. 1 bekannt zu geben.
 (8) Die Dienstnehmerin kann sowohl eine Änderung der Teilzeitbeschäftigung (Verlängerung, Änderung des Ausmaßes oder der Lage) als auch eine vorzeitige Beendigung jeweils nur einmal verlangen. Sie hat dies dem Dienstgeber schriftlich spätestens drei Monate, dauert die Teilzeitbeschäftigung jedoch weniger als drei Monate, spätestens zwei Monate vor der beabsichtigten Änderung oder Beendigung bekannt zu geben.
@@ -429,19 +432,18 @@ liegen.
 (6) §§ 28 und 32 sind nicht anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40015008","since":"2014-01-01","amended_by":"LGBl. Nr. 61/2013"} -->
+<!-- {"label":"§ 35","id":"LBG40018207","since":"2016-10-01","amended_by":"LGBl. Nr. 65/2016"} -->
 
 **7. Abschnitt**
-**Karenz und Teilzeitbeschäftigung für Dienstnehmer**
-**(Väter-Karenz)**
+**Karenz und Teilzeitbeschäftigung für Dienstnehmer (Väter-Karenz)**
 **§ 35**
 **Anwendung der Bestimmungen für Dienstnehmerinnen**
-(1) § 14 sowie der 5. und 6. Abschnitt gelten mit den in diesem Abschnitt enthaltenen Abweichungen für Dienstnehmer.
+(1) § 14 sowie der 5. und 6. Abschnitt gelten mit den in diesem Abschnitt enthaltenen Abweichungen für Dienstnehmer sowie für Dienstnehmerinnen, die gemäß § 144 Abs. 2 und 3 ABGB Elternteil sind.
 (2) An die Stelle der Begriffe „Dienstnehmerin/Dienstnehmerinnen“, „Mutter“, „Adoptivmutter“ und „Pflegemutter“ treten die Begriffe „Dienstnehmer“, „Vater“, „Adoptivvater“ und „Pflegevater“ im jeweils grammatikalisch richtigen Zusammenhang.
 (3) An die Stelle der Begriffe „Dienstnehmer“, „Vater“, „Adoptivvater“ und „Pflegevater“ treten die Begriffe „Dienstnehmerin/Dienstnehmerinnen“, „Mutter“, „Adoptivmutter“ und „Pflegemutter“ im jeweils richtigen grammatikalischen Zusammenhang.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40006112","since":"2006-02-16","amended_by":"LGBl. Nr. 9/2006"} -->
+<!-- {"label":"§ 36","id":"LBG40018208","since":"2016-10-01","amended_by":"LGBl. Nr. 65/2016"} -->
 
 **§ 36**
 **Sonderbestimmungen**
@@ -449,7 +451,7 @@ liegen.
 - 1. Dem Dienstnehmer ist auf sein Verlangen Karenz bis zum Ablauf des zweiten Lebensjahres seines Kindes, sofern im Folgenden nicht anderes bestimmt ist, zu gewähren, wenn er mit dem Kind im gemeinsamen Haushalt lebt; eine gleichzeitige Inanspruchnahme von Karenz durch beide Elternteile ist ausgenommen im Falle des § 20 Abs. 2 nicht zulässig.
 - 2. Hat die Mutter einen Anspruch auf Karenz, beginnt die Karenz des Dienstnehmers frühestens mit dem Ablauf eines Beschäftigungsverbotes der Mutter nach Geburt eines Kindes (§ 7 Abs. 1, gleichartige österreichische Rechtsvorschriften oder gleichartige Rechtsvorschriften der Mitgliedstaaten des Europäischen Wirtschaftsraumes).
 - 3. Hat die Mutter keinen Anspruch auf Karenz, beginnt die Karenz des Dienstnehmers frühestens mit dem Ablauf von acht bzw. bei Früh-, Mehrlings- oder Kaiserschnittgeburten zwölf Wochen nach der Geburt. Bezieht die Mutter Betriebshilfe (Wochengeld) nach § 102a Gewerbliches Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978, oder nach § 98 Bauern-Sozialversicherungsgesetz (BSVG), BGBl. Nr. 559/1978, und verkürzt sich die Achtwochenfrist vor der Entbindung, so beginnt die Karenz frühestens mit dem in den §§ 102a Abs. 1 Satz 4 GSVG und 98 Abs. 1 Satz 4 BSVG genannten Zeitpunkt.
-- 4. Der Dienstnehmer hat seinem Dienstgeber spätestens acht Wochen nach der Geburt Beginn und Dauer der Karenz bekannt zu geben.
+- 4. Der Dienstnehmer hat seinem Dienstgeber spätestens acht Wochen nach der Geburt Beginn und Dauer der Karenz bekannt zu geben. Der Dienstnehmer kann seinem Dienstgeber spätestens drei Monate, dauert die Karenz jedoch weniger als drei Monate, spätestens zwei Monate vor dem Ende seiner Karenz bekannt geben, dass er die Karenz verlängert und bis wann. Hat die Mutter keinen Anspruch auf Karenz, kann der Dienstnehmer Karenz auch zu einem späteren Zeitpunkt in Anspruch nehmen. In diesem Fall hat er seinem Dienstgeber Beginn und Dauer der Karenz spätestens drei Monate vor dem Antritt der Karenz bekannt zu geben. Unbeschadet des Ablaufs dieser Fristen kann Karenz gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
 (2) § 20 ist mit der Maßgabe anzuwenden, dass ein Karenzteil zu dem im Abs. 1 Z 2 oder 3 festgelegten Zeitpunkt oder im unmittelbaren Anschluss an eine Karenz der Mutter beginnt.
 (3) § 27 Abs. 6 gilt mit der Maßgabe, dass
 - 1. der Dienstnehmer die Teilzeitbeschäftigung frühestens mit den in Abs. 1 Z 2 und 3 genannten Zeitpunkten antreten kann und
@@ -513,20 +515,20 @@ Die nach diesem Gesetz den Gemeinden obliegenden Aufgaben sind solche des eigene
 Dieses Gesetz ist in jeder Dienststelle des Landes, einer Gemeinde und eines Gemeindeverbandes an geeigneter, für die Dienstnehmerinnen und Dienstnehmer leicht zugänglicher Stelle aufzulegen oder den Dienstnehmerinnen und Dienstnehmern mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"LBG40015009","since":"2014-01-01","amended_by":"LGBl. Nr. 61/2013"} -->
+<!-- {"label":"§ 43","id":"LBG40018209","since":"2016-10-01","amended_by":"LGBl. Nr. 65/2016"} -->
 
 **§ 43**
 **Verweisung**
 (1) Verweisungen in den das Dienst-, Besoldungs- und Pensionsrecht der Landes- und Gemeindebediensteten regelnden Landesgesetzen auf Bestimmungen des Mutterschutzgesetzes 1979 oder des Väter-Karenzgesetzes gelten ab dem in § 44 Abs. 1 angeführten Zeitpunkt als Verweisungen auf die entsprechenden Bestimmungen dieses Gesetzes.
 (2) Soweit in diesem Gesetz auf andere Landesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Landesgesetze in ihrer jeweils geltenden Fassung anzuwenden.
 (3) Soweit in diesem Gesetz auf Bundesgesetze oder Verordnungen des Bundes verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in der nachstehend angeführten Fassung anzuwenden:
-- 1. Allgemeines bürgerliches Gesetzbuch (ABGB), JGS Nr. 946/1811, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2013,
-- 2. Allgemeines Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2013,
-- 3. Bauern-Sozialversicherungsgesetz (BSVG), BGBl. Nr. 559/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2013,
-- 4. Einkommensteuergesetz 1988 (EStG 1988), BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2013,
-- 5. Gewerbliches Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2013,
-- 6. Mutter-Kind-Pass-Verordnung 2002, BGBl. II Nr. 470/2001, in der Fassung der Verordnung BGBl. II Nr. 448/2009,
-- 7. Zivilprozessordnung (ZPO), RGBl. Nr. 113/1895, in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2012 und der Kundmachung BGBl. I Nr. 26/2013.
+- 1. Allgemeines bürgerliches Gesetzbuch (ABGB), JGS Nr. 946/1811, in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2016,
+- 2. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015,
+- 3. Bauern-Sozialversicherungsgesetz - BSVG, BGBl. Nr. 559/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015,
+- 4. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015,
+- 5. Gewerbliches Sozialversicherungsgesetz - GSVG, BGBl. Nr. 560/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015,
+- 6. Mutter-Kind-Pass-Verordnung 2002 - MuKiPassV, BGBl. II Nr. 470/2001, in der Fassung der Verordnung BGBl. II Nr. 420/2013,
+- 7. Zivilprozessordnung - ZPO, RGBl. Nr. 113/1895, in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2015.
 
 ## § 44
 <!-- {"label":"§ 44","id":"LBG40006113","since":"2006-02-16","amended_by":"LGBl. Nr. 9/2006"} -->
