@@ -594,10 +594,10 @@ dienen. Die genannten Studien erfüllen die Anforderungen des Art. 11 lit. d der
 (4) An der Hochschule für Agrar- und Umweltpädagogik Wien umfasst der akademische Grad des „Bachelor of Education“ auch die „Befähigung für den land- und forstwirtschaftlichen Beratungs- und Förderungsdienst“.
 
 ## § 38a
-<!-- {"label":"§ 38a","id":"NOR40168235","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
+<!-- {"label":"§ 38a","id":"NOR40168268","since":"2016-10-01","amended_by":"BGBl. I Nr. 21/2015"} -->
 
 **Facheinschlägige Studien ergänzende Studien zu Erlangung eines Lehramtes**
-§ 38a. (1) Facheinschlägige Studien ergänzende Studien zur Erlangung eines Lehramtes für die Neue Mittelschule, die Polytechnische Schule oder eines Lehramtes im Bereich der Berufsbildung schließen mit einem „Bachelor of Education“ („BEd“) ab. Sie haben jedenfalls die Bachelorarbeit sowie die jeweils vorgesehenen Studienfachbereiche mit Ausnahme des fachwissenschaftlichen Anteils zu umfassen.
+§ 38a. (1) (Anm.: tritt mit Ablauf des 30.9.2016 außer Kraft)
 (1a) Facheinschlägige Studien ergänzende Studien zur Erlangung eines Lehramtes für die Sekundarstufe (Allgemeinbildung) oder eines Lehramtes im Bereich der Sekundarstufe (Berufsbildung) schließen mit einem „Bachelor of Education“ („BEd“) ab. Sie haben jedenfalls die Bachelorarbeiten sowie die jeweils vorgesehenen Studienfachbereiche mit Ausnahme des fachwissenschaftlichen Anteils zu umfassen.
 (2) Pädagogische Hochschulen können diese nur für jene Lehrämter anbieten, die sie auch als Bachelorstudien gemäß § 38 Abs. 2 führen.
 (3) Die für Bachelorstudien geltenden Bestimmungen dieses Abschnitts gelten sinngemäß.
