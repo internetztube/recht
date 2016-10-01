@@ -38,7 +38,7 @@ In diesem Fall darf jedenfalls ein leichter Anhänger gezogen werden. Ein andere
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 61/2011)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40172286","since":"2015-10-01","amended_by":"BGBl. I Nr. 74/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40184995","since":"2016-10-01","amended_by":"BGBl. I Nr. 68/2016"} -->
 
 **Umfang der Lenkberechtigung**
 § 2. (1) Die Lenkberechtigung darf nur für folgende Klassen von Kraftfahrzeugen gemäß § 2 KFG 1967 erteilt werden:
@@ -68,9 +68,7 @@ In diesem Fall darf jedenfalls ein leichter Anhänger gezogen werden. Ein andere
 - 9. Klasse C:
   - a) Kraftwagen, bei denen die höchstzulässige Gesamtmasse mehr als 3500 kg beträgt und die nicht unter die Klasse D1 oder D fallen,
   - b) Sonderkraftfahrzeuge,
-  - c) Fahrzeuge der Klasse D1 oder D – sofern keine Fahrgäste befördert werden – innerhalb Österreichs, wenn dem Lenker die Lenkerberechtigung für die Gruppe C gemäß § 65 KFG 1967 erteilt wurde oder wenn der Lenker das 21. Lebensjahr vollendet hat und seit mindestens zwei Jahren im Besitz einer Lenkberechtigung für die Klasse C ist und
-    - aa) es sich entweder um Überprüfungs- oder Begutachtungsfahrten zur Feststellung des technischen Zustandes des Fahrzeuges handelt oder
-    - bb) zum Entfernen eines Busses aus der Gefahrenzone dient;
+(Anm.: lit. c aufgehoben durch BGBl. I Nr. 68/2016)
 - 10. Klasse CE: falls bei der Genehmigung der Fahrzeuge nichts anderes festgelegt worden ist, ein Zugfahrzeug der Klasse C und einen Anhänger oder Sattelanhänger mit einer höchsten zulässigen Gesamtmasse von mehr als 750 kg;
 - 11. Klasse D1: Kraftwagen mit nicht mehr als 16 Plätzen für beförderte Personen außer dem Lenkerplatz mit einer höchsten Gesamtlänge von acht Metern und die zur Personenbeförderung ausgelegt und gebaut sind;
 - 12. Klasse D1E: falls bei der Genehmigung der Fahrzeuge nichts anderes festgelegt worden ist, ein Zugfahrzeug der Klasse D1 und einen Anhänger mit einer höchsten zulässigen Gesamtmasse von mehr als 750 kg;
@@ -164,7 +162,7 @@ jeweils mit einer Bauartgeschwindigkeit von nicht mehr als 50 km/h sowie
 - 5. die Kosten der Nachschulung.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40184996","since":"2016-08-02","amended_by":"BGBl. I Nr. 68/2016"} -->
+<!-- {"label":"§ 4a","id":"NOR40185004","since":"2016-10-01","amended_by":"BGBl. I Nr. 68/2016"} -->
 
 **Zweite Ausbildungsphase – Allgemeines**
 § 4a. (1) Anlässlich des erstmaligen Erwerbs einer Lenkberechtigung der Klassen A1, A2 oder A sowie anlässlich des erstmaligen Erwerbs einer Lenkberechtigung der Klasse B haben deren Besitzer unbeschadet der Bestimmungen des § 4c Abs. 3 innerhalb des in § 4b Abs. 1 bis 3 vorgesehenen Zeitraumes eine zweite Ausbildungsphase zu durchlaufen. Bei den Klassen A1, A2 und A ist die zweite Ausbildungsphase nur einmal und zwar anlässlich des erstmaligen Erwerbes einer der genannten Klassen zu durchlaufen. Jene Personen, die gleichzeitig eine Lenkberechtigung für die Klassen A1, A2 oder A und für die Klasse B erstmalig erworben haben, haben die zweite Ausbildungsphase für beide Klassen (A(A1, A2) und B) zu durchlaufen.
@@ -677,7 +675,7 @@ Spätestens mit Ablauf des Kalenderjahres, in dem die logische Löschung erfolgt
 (6) Der Bundesminister für Verkehr, Innovation und Technologie hat nach den Erfordernissen der Verkehrssicherheit, dem jeweiligen Stand der Wissenschaft und Technik entsprechend, durch Verordnung die näheren Bestimmungen festzusetzen über den Inhalt, den Umfang, die Art und den Nachweis der Kenntnisse gemäß Abs. 1 Z 3.
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR40147664","since":"2013-02-26","amended_by":"BGBl. I Nr. 43/2013"} -->
+<!-- {"label":"§ 18a","id":"NOR40184998","since":"2016-10-01","amended_by":"BGBl. I Nr. 68/2016"} -->
 
 **Lenkberechtigung für die Klassen A1, A2 und A**
 § 18a. (1) Eine Lenkberechtigung für die Klasse A2 darf neben der in § 3 Abs. 1 genannten Vorgangsweise auch einer Person erteilt werden, die seit mindestens zwei Jahren im Besitz der Lenkberechtigung für die Klasse A1 ist, die zweite Ausbildungsphase gemäß § 4b Abs. 3 absolviert hat und entweder
@@ -692,6 +690,7 @@ Wird die praktische Ausbildung gemäß Z 2 absolviert, so ist der vorläufige F�
 (4) Ein Bewerber um eine vorgezogene Lenkberechtigung für die Klasse B darf die theoretische und praktische Ausbildung für die Klasse A2 in einer Fahrschule mit dem vollendeten 16. Lebensjahr beginnen. Die praktische Fahrprüfung für die Klasse A2 darf erst mit Vollendung des 18. Lebensjahres abgelegt werden.
 (5) Beim Erwerb der Klasse A1 gelten die Bestimmungen über den Probeführerschein (§ 4) jedenfalls bis zum 20. Lebensjahr. Die Probezeit gilt im Rahmen des Stufenzuganges nur beim jeweils ersten Erwerb einer der Klassen A1 oder A2.
 (6) Einem Bewerber um eine Lenkberechtigung der Klasse A1, der seit mindestens zwei Jahren ununterbrochen im Besitz der Berechtigung gemäß § 2 Abs. 1 Z 5 lit. c ist, ist die im Rahmen des Erwerbs der Berechtigung gemäß § 2 Abs. 1 Z 5 lit. c absolvierte praktische Ausbildung anzurechnen.
+(7) Die in Abs. 1 Z 2 und in Abs. 2 Z 2 genannte praktische Ausbildung darf außer von Fahrschulen auch von Vereinen von Kraftfahrzeugbesitzern sofern sie im Kraftfahrbeirat vertreten sind, abgehalten werden. Diese Ausbildungen dürfen von Fahrlehrern für die Klasse A oder von Instruktoren, die zur Durchführung des Fahrsicherheitstrainings befugt sind, durchgeführt werden. Über diese Ausbildungen sind von der durchführenden Stelle entsprechende Aufzeichnungen zu führen und auf Verlangen der Behörde vorzulegen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40147665","since":"2013-03-01","amended_by":"BGBl. I Nr. 43/2013"} -->
@@ -1160,7 +1159,7 @@ Die Eintragung zusätzlicher Berechtigungen auf bestehenden Dokumenten von Moped
 (11) Bewilligungen zur Durchführung von Ausbildungsfahrten, die vor dem 1. März 2013 erteilt wurden, bleiben weiterhin gültig. Anträge auf Erteilung einer Bewilligung von Ausbildungsfahrten gemäß § 19, die vor dem 1. März eingebracht wurden, sind nach der bis zu diesem Zeitpunkt geltenden Rechtslage zu Ende zu führen.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40172261","since":"2016-01-01","amended_by":"BGBl. I Nr. 74/2015"} -->
+<!-- {"label":"§ 41a","id":"NOR40185002","since":"2016-10-01","amended_by":"BGBl. I Nr. 68/2016"} -->
 
 **Übergangsbestimmungen und bisher erworbene Rechte im Rahmen der Umsetzung der Richtlinie 2006/126/EG**
 § 41a. (1) Eine Lenkberechtigung für die Vorstufe A, die vor dem 19. Jänner 2013 erteilt wurde, gilt nach dem 19. Jänner 2013 als Lenkberechtigung für die Klasse A2.
@@ -1181,6 +1180,10 @@ Im Fall einer Wiedererteilung der Lenkberechtigung gehen die vor dem 19. Jänner
 (12) Verfahren auf Erteilung der Lenkberechtigung, die vor dem 1. Oktober 2015 anhängig waren, sind nach der bis dahin geltenden Rechtslage zu Ende zu führen. Verfahren auf Entziehung der Lenkberechtigung, die vor dem 1. Oktober 2015 anhängig waren und bei denen nunmehr vom Fehlen eines Wohnsitzes (§ 5 Abs. 1 Z 1) auszugehen ist, sind einzustellen und ist stattdessen gemäß § 30 Abs. 1 vorzugehen.
 (13) § 6 Abs. 1 Z 4a ist nur anzuwenden, wenn der Lenker die Lenkberechtigung für die Klasse A nach dem 1. Jänner 2016 erworben hat.
 (14) Fahrprüfer die bis zum 19. Jänner 2013 Fahrprüfungen für die Klasse D und DE abgenommen haben, dürfen auch weiterhin Fahrprüfungen für Klasse D(DE) und D1(D1E) abnehmen, auch wenn sie nicht die in § 34b Abs. 3 dritter Satz genannte Prüfberechtigung besitzen. Das gilt auch für die Wiederbestellung solcher Fahrprüfer. Fahrprüfer, die nach dem 19. Jänner 2013 bis zum 1. Jänner 2016 zum Fahrprüfer für die Klasse CE bestellt wurden und die (weiterhin) Fahrprüfungen für die Klasse D(DE) und D1(D1E) abnehmen wollen, müssen ab dem 1. Juni 2016 im Besitz der Prüfberechtigung für die Klasse DE sein.
+(15) Personen, die vor dem 19. Jänner 2013 berechtigt waren, Fahrzeuge der Klasse D1 oder D – sofern keine Fahrgäste befördert werden – mit einer Lenkberechtigung für die Klasse C (sofern sie das 21. Lebensjahr vollendet haben und seit mindestens zwei Jahren im Besitz der Klasse C waren) oder Gruppe C
+- 1. in den Fällen von Überprüfungs- oder Begutachtungsfahrten zur Feststellung des technischen Zustandes des Fahrzeuges oder
+- 2. zum Entfernen eines Busses aus der Gefahrenzone
+zu lenken, dürfen diese Berechtigung auch nach dem 1. Oktober 2016 weiterhin ausüben. Dies gilt auch, wenn die Lenkberechtigung für die Klasse C gemäß § 17a Abs. 2 verlängert wird. Im Fall der Wiedererteilung der Lenkberechtigung geht diese Berechtigung hingegen verloren.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12157963","since":"1997-11-01"} -->
