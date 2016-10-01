@@ -27,21 +27,21 @@ language_status: "official"
 § 2. Die Meldungen haben für jeden von der Verwaltungsgesellschaft verwalteten Organismus zur gemeinsamen Veranlagung in Wertpapieren (OGAW, § 2 Abs. 1 InvFG 2011) Angaben betreffend das Gesamtrisiko als Prozentsatz des jeweiligen Nettovermögens unter Anführung des Fondsnamens und der International Securities Identification Number (ISIN) in der Form einer Gesamtaufstellung der Verwaltungsgesellschaft zu enthalten. Es ist insbesondere der höchste Prozentsatz der abgelaufenen Periode zu melden.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40158439","since":"2014-01-01","amended_by":"BGBl. II Nr. 355/2013"} -->
+<!-- {"label":"§ 2a","id":"NOR40186643","since":"2016-10-01","amended_by":"BGBl. II Nr. 242/2016"} -->
 
 **Meldeformat**
 § 2a. (1) Die Meldung ist im Extensible Markup Language (XML) – Format im Wege der Incoming-Plattform der FMA zu übermitteln. Die gesamte Meldung einer Verwaltungsgesellschaft hat in einer XML-Datei zu erfolgen. Die Meldung ist anhand der XML Schema Definition (XSD) – Vorgaben der FMA zu erstellen.
 (2) Die Meldung umfasst folgende Daten:
 - 1. Name der Verwaltungsgesellschaft;
 - 2. Bankleitzahl der Verwaltungsgesellschaft;
-- 3. International Securities Identification Number (ISIN) des Investmentfonds, maximal 12 Zeichen, alphanumerisch;
-- 4. Name des Investmentfonds, maximal 100 Zeichen, alphanumerisch;
-- 5. Risikoangabe in Prozent, maximal 3 Stellen, numerisch;
-- 6. Maximale Risikoangabe der Berichtsperiode in Prozent, maximal 3 Stellen, numerisch;
-- 7. Anwendung des relativen Value at Risk (VaR)-Ansatzes, eine Stelle, „J“/„j“ oder „N“/„n“;
-- 8. Anwendung des absoluten VaR-Ansatzes, eine Stelle, „J“/„j“ oder „N“/„n“;
-- 9. Besondere Anlagegrenzen laut Fondsbestimmungen (Maximales Gesamtrisiko derivativer Instrumente (Commitment Approach) oder maximal zuordenbarer Risikobetrag (VaR) laut Fondsbestimmungen), maximal 300 Stellen, alphanumerisch;
-(3) Im Falle von Leermeldungen sind ISIN, Name des Investmentfonds und Risikoangabe zu übermitteln.
+- 3. FMA-Code des Investmentfonds, maximal 30 Zeichen, alphanumerisch;
+- 4. International Securities Identification Number (ISIN) des Investmentfonds, maximal zwölf Zeichen, alphanumerisch;
+- 5. Name des Investmentfonds, maximal 100 Zeichen, alphanumerisch;
+- 6. Risikoangabe in Prozent, maximal drei Stellen und zwei Nachkommastellen, numerisch;
+- 7. Maximale Risikoangabe der Berichtsperiode in Prozent, maximal drei Stellen und zwei Nachkommastellen, numerisch;
+- 8. Angabe der Berechnungsmethode des Gesamtrisikos, zulässige Werte: „Comm“ bei Anwendung des Commitment-Ansatzes, „aVaR“ bei Anwendung des absoluten Value at Risk (VaR)-Ansatzes oder „rVaR“ bei Anwendung des relativen VaR-Ansatzes;
+- 9. Besondere Grenzen des Gesamtrisikos laut Fondsbestimmungen (Maximales Gesamtrisiko derivativer Instrumente (Commitment-Ansatz) oder maximal zuordenbarer Risikobetrag (VaR-Ansatz) laut Fondsbestimmungen), maximal drei Stellen und zwei Nachkommastellen, numerisch.
+(Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 242/2016)
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40131281","since":"2011-09-01"} -->
@@ -186,14 +186,14 @@ language_status: "official"
 (4) Bei der Entscheidung, welcher VaR-Ansatz zur Berechnung des Gesamtrisikos herangezogen wird, muss konsistent vorgegangen werden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40131294","since":"2011-09-01"} -->
+<!-- {"label":"§ 16","id":"NOR40186644","since":"2016-10-01","amended_by":"BGBl. II Nr. 242/2016"} -->
 
 **Relativer VaR-Ansatz**
 § 16. (1) Die Berechnung des Gesamtrisikos des OGAW mittels des relativen VaR-Ansatzes ist wie folgt vorzunehmen:
 - 1. Berechnung des VaR des aktuellen Portfolios des OGAW (einschließlich der Derivate);
 - 2. Berechnung des VaR eines Referenzportfolios;
 - 3. Prüfung darauf, dass der VaR des OGAW-Portfolios im Vergleich zum Referenzportfolio maximal doppelt so groß ist, um sicher zu stellen, dass die allgemeine Leveragebegrenzung von 2 eingehalten wird. Diese Grenze kann wie folgt dargestellt werden:
-/Dokumente/Bundesnormen/NOR40131294/image001.png
+/Dokumente/Bundesnormen/NOR40186644/image001.png
 (2) Das Referenzportfolio hat folgende Anforderungen zu erfüllen:
 - 1. Das Referenzportfolio darf keinen Leverage besitzen und keine Derivate einschließlich eingebetteter Derivate enthalten, außer in den Fällen, dass
   - a) ein OGAW eine Long/Short-Strategie verfolgt, so dass das Referenzportfolio Derivate enthält, um das Short-Exposure darzustellen; oder
@@ -446,11 +446,12 @@ language_status: "official"
 (4) Die Verwaltungsgesellschaft muss sicherstellen, dass sie allen für Rechnung eines Sondervermögens eingegangenen, bedingten und unbedingten Liefer- und Zahlungsverpflichtungen aus Derivaten in vollem Umfang nachkommen kann.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40131313","since":"2011-09-01"} -->
+<!-- {"label":"§ 35","id":"NOR40186645","since":"2016-10-01","amended_by":"BGBl. II Nr. 242/2016"} -->
 
 **9. Hauptstück**
 **Berichtspflichten**
-§ 35. Die Berichte gemäß § 14 Abs. 4 Z 2 InvFG 2011 sind dem Aufsichtsrat schriftlich, vollumfänglich, nachweislich und zumindest quartalsweise zu erstatten. Der Geschäftsleitung sind die Berichte gemäß § 14 Abs. 4 InvFG 2011 in gleichem Umfang und in gleicher Form zumindest monatsweise, anlassfallbezogen unverzüglich, zu erstatten.
+§ 35. (1) Die Berichte der Innenrevision und des Risikomanagements gemäß § 14 Abs. 4 Z 2 InvFG 2011 sind dem Aufsichtsrat schriftlich, vollumfänglich, nachweislich und zumindest quartalsweise zu erstatten. Der Geschäftsleitung sind die Berichte gemäß § 14 Abs. 4 Z 1 InvFG 2011 sowie die Berichte der Innenrevision und des Risikomanagements gemäß § 14 Abs. 4 Z 2 InvFG 2011 in gleichem Umfang und in gleicher Form zumindest monatsweise, anlassbezogen unverzüglich zu erstatten.
+(2) Die Berichte der Rechtsbefolgung gemäß § 14 Abs. 4 Z 2 InvFG 2011 sind dem Aufsichtsrat schriftlich, vollumfänglich, nachweislich und zumindest einmal jährlich zu übermitteln. Der Geschäftsleitung sind die Berichte der Rechtsbefolgung gemäß § 14 Abs. 4 Z 2 InvFG 2011 in gleichem Umfang und in gleicher Form zumindest einmal jährlich zu übermitteln.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40186646","since":"2016-09-07","amended_by":"BGBl. II Nr. 242/2016"} -->
