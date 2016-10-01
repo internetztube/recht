@@ -24,17 +24,16 @@ language_status: "official"
 - 3. das Aufnahmeverfahren (Abschnitt 5).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40158230","since":"2015-10-01","amended_by":"BGBl. II Nr. 336/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40158231","since":"2016-10-01","amended_by":"BGBl. II Nr. 336/2013"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Anwendungsbereich dieser Verordnung sind zu verstehen:
 - 1. unter „Lehramt“ die mit dem erforderlichen Studienabschluss verbundene grundsätzliche Befähigung zur Ausübung eines Lehrberufes (§ 8 Abs. 2 des Hochschulgesetzes 2005);
-- 2. unter „Lehrbefähigung“ die mit dem entsprechenden Lehramt verbundene Berechtigung zur Ausübung des Lehrberufes in bestimmten
-  - a) Unterrichtsgegenständen an Hauptschulen,
-  - b) Unterrichtsgegenständen und Fachbereichen an Polytechnischen Schulen sowie
-  - c) Fachgruppen bzw. Fachbereichen an Berufsschulen sowie an berufsbildenden mittleren und höheren Schulen;
+- 2. unter „Lehrbefähigung“ die mit dem entsprechenden Lehramt verbundene Berechtigung zur Ausübung des Lehrberufes in bestimmten Unterrichtsgegenständen, Fachbereichen und (kohärenten) Fächerbündeln an Schulen der Sekundarstufe;
 - 3. unter „Eignung“ das Vorliegen jener Dispositionen und Kompetenzen, die es erwarten lassen, dass die Aufnahmewerberin bzw. der Aufnahmewerber die Ausbildung erfolgreich durchlaufen, auf Grundlage dieser Ausbildung den Lehrberuf kompetent und berufszufrieden ausüben und sich kontinuierlich im Beruf weiter entwickeln wird;
 - 4. unter „Bachelorstudium“ jene Studien gemäß § 35 Z 1 und 1b des Hochschulgesetzes 2005, die als Voraussetzung für die Zulassung zu einem Masterstudium für die Erlangung eines Lehramtes (§ 38 Abs. 2 des Hochschulgesetzes 2005) oder der Erlangung eines Lehramtes (nach Maßgabe einer Verordnung gemäß § 8 Abs. 2 des Hochschulgesetzes 2005) dienen;
+- 5. unter „kohärentes Fächerbündel“ im Bereich der Sekundarstufe (Allgemeinbildung) mehr als zwei einander inhaltlich überschneidende Fächer;
+- 6. unter „Fächerbündel“ im Bereich der Sekundarstufe (Berufsbildung) die Bündelungen mehrerer Fächer (zB aus allgemein bildenden und betriebswirtschaftlichen oder aus allgemein bildenden und fachtheoretischen oder aus fachtheoretischen und fachpraktischen oder aus fachpraktischen Unterrichtsgegenständen).
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40158233","since":"2016-01-01","amended_by":"BGBl. II Nr. 336/2013"} -->
