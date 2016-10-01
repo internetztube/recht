@@ -1225,7 +1225,7 @@ Im Fall des Todes der zum Einspruch berechtigten Person kommt dieses Recht den i
 (5) Die Fristen nach den vorstehenden Absätzen werden durch die in § 58 Abs. 3 Z 2 StGB genannten Verfahrenshandlungen für jeden an der Tat beteiligten Beschuldigten ausgelöst, Zeiten eines gerichtlichen Verfahrens nach §§ 108 und 112 sowie Zeiten der Erledigung von Rechtshilfeersuchen durch ausländische Justizbehörden sind nicht in die Frist einzurechnen. Wird ein nach § 197 abgebrochenes oder ein nach den §§ 190 oder 191 beendetes Verfahren fortgeführt oder ein Ermittlungsverfahren nach §§ 215, 352 Abs. 1 oder 485 Abs. 1 Z 2 wiedereröffnet, so beginnt die Frist nach Abs. 1 von neuem zu laufen.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40181030","since":"2016-05-21","amended_by":"BGBl. I Nr. 26/2016"} -->
+<!-- {"label":"§ 109","id":"NOR40181063","since":"2016-10-01","amended_by":"BGBl. I Nr. 26/2016"} -->
 
 **8. Hauptstück**
 **Ermittlungsmaßnahmen und Beweisaufnahme**
@@ -1352,24 +1352,23 @@ erforderlich scheint.
 (3) Über die Verwertung hat das Gericht auf Antrag der Staatsanwaltschaft, gegebenenfalls zugleich mit der Beschlagnahme zu entscheiden.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR40138629","since":"2012-09-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 116","id":"NOR40181031","since":"2016-10-01","amended_by":"BGBl. I Nr. 26/2016"} -->
 
-**Auskunft über Bankkonten und Bankgeschäfte**
-§ 116. (1) Auskunft über Bankkonten und Bankgeschäfte ist zulässig, wenn sie zur Aufklärung einer vorsätzlich begangenen Straftat oder eines Vergehens, das in die Zuständigkeit des Landesgerichts fällt (§ 31 Abs. 2 bis 4), oder zur Aufklärung der Voraussetzungen einer Anordnung auf Auskunft nach Abs. 2 Z 2 in Verfahren wegen einer vorsätzlich begangenen Straftat, für die im Hauptverfahren das Landesgericht zuständig wäre (§ 31 Abs. 2 bis 4) erforderlich erscheint.
-(2) Auskunft über Bankkonten und Bankgeschäfte nach § 109 Z 3 lit. b ist darüber hinaus nur zulässig, wenn auf Grund bestimmter Tatsachen anzunehmen ist,
+**Auskunft aus dem Kontenregister und Auskunft über Bankkonten und Bankgeschäfte**
+§ 116. (1) Auskunft aus dem Kontenregister und Auskunft über Bankkonten und Bankgeschäfte sind zulässig, wenn sie zur Aufklärung einer vorsätzlich begangenen Straftat oder eines Vergehens, das in die Zuständigkeit des Landesgerichts fällt (§ 31 Abs. 2 bis 4) oder zur Aufklärung der Voraussetzungen einer Anordnung auf Auskunft nach Abs. 2 Z 2 in Verfahren wegen einer vorsätzlich begangenen Straftat, für die im Hauptverfahren das Landesgericht zuständig wäre (§ 31 Abs. 2 bis 4), erforderlich erscheinen.
+(2) Auskunft über Bankkonten und Bankgeschäfte ist darüber hinaus nur zulässig, wenn auf Grund bestimmter Tatsachen anzunehmen ist,
 - 1. dass dadurch Gegenstände, Urkunden oder andere Unterlagen über eine Geschäftsverbindung oder damit im Zusammenhang stehende Transaktionen sichergestellt werden können, soweit dies für die Aufklärung der Straftat erforderlich ist,
-- 2. dass Gegenstände oder andere Vermögenswerte zur Sicherung der Konfiskation (§ 19a StGB), des Verfalls (§ 20 StGB), des erweiterten Verfalls (§ 20b StGB), der Einziehung (§ 26 StGB), oder einer anderen gesetzlich vorgesehenen vermögensrechtlichen Anordnung gemäß § 109 Z 1 lit. b sichergestellt werden können, oder
+- 2. dass Gegenstände oder andere Vermögenswerte zur Sicherung der Konfiskation (§ 19a StGB), des Verfalls (§ 20 StGB), des erweiterten Verfalls (§ 20b StGB), der Einziehung (§ 26 StGB) oder einer anderen gesetzlich vorgesehenen vermögensrechtlichen Anordnung gemäß § 109 Z 1 lit. b sichergestellt werden können, oder
 - 3. dass eine mit der Straftat im Zusammenhang stehende Transaktion über die Geschäftsverbindung abgewickelt werde.
-(3) Auskunft über Bankkonten und Bankgeschäfte ist durch die Staatsanwaltschaft auf Grund einer gerichtlichen Bewilligung anzuordnen.
-(4) Anordnung und Bewilligung der Auskunftserteilung haben zu enthalten:
+(3) Auskunft aus dem Kontenregister ist von der Staatsanwaltschaft anzuordnen (§ 102 Abs. 2).
+(4) Auskunft über Bankkonten und Bankgeschäfte ist durch die Staatsanwaltschaft auf Grund einer gerichtlichen Bewilligung anzuordnen. Anordnung und Bewilligung der Auskunftserteilung haben zu enthalten:
 - 1. die Bezeichnung des Verfahrens und der Tat, die ihm zu Grunde liegt, sowie deren gesetzliche Bezeichnung,
 - 2. das Kredit- oder Finanzinstitut,
 - 3. die Umschreibung der sicherzustellenden Gegenstände, Urkunden (Unterlagen) oder Vermögenswerte,
 - 4. die Tatsachen, aus denen sich die Erforderlichkeit und Verhältnismäßigkeit (§ 5) der Anordnungen ergibt,
 - 5. im Fall einer Anordnung nach Abs. 2 Z 3 den von ihr umfassten Zeitraum.
-(Anm.: Z 6 aufgehoben durch BGBl. I Nr. 38/2010)
-(5) Die Anordnung samt gerichtlicher Bewilligung ist dem Kredit- oder Finanzinstitut, dem Beschuldigten und den aus der Geschäftsverbindung verfügungsberechtigten Personen zuzustellen, sobald diese der Staatsanwaltschaft bekannt geworden sind. Die Zustellung an den Beschuldigten und an die Verfügungsberechtigten kann aufgeschoben werden, solange durch sie der Zweck der Ermittlungen gefährdet wäre. Hierüber ist das Kredit- oder Finanzinstitut zu informieren, das die Anordnung und alle mit ihr verbundenen Tatsachen und Vorgänge gegenüber Kunden und Dritten geheim zu halten hat.
-(6) Kredit- oder Finanzinstitute und ihre Mitarbeiter sind verpflichtet, die Auskünfte zu erteilen sowie die Urkunden und Unterlagen einsehen zu lassen und herauszugeben. Dies hat auf einem elektronischen Datenträger in einem allgemein gebräuchlichen Dateiformat zu erfolgen, wenn zur Führung der Geschäftsverbindung automationsunterstützte Datenverarbeitung verwendet wird. Einer Beschwerde gegen die gerichtliche Bewilligung kommt aufschiebende Wirkung zu; erklärt das Kredit- oder Finanzinstitut jedoch bestimmte Auskünfte nicht zu erteilen oder Unterlagen nicht herauszugeben, so ist nach §§ 93 Abs. 2 und 112 mit der Maßgabe vorzugehen, dass das Gericht (§ 31 Abs. 1 Z 3) nach § 112 Abs. 2 zu entscheiden hat, in welchem Ausmaß Auskünfte zu erteilen bzw. in welchem Umfang Unterlagen für weitere Ermittlungen zu verwenden sind. Eine Durchsuchung des Kredit- oder Finanzinstituts bedarf stets einer Anordnung der Staatsanwaltschaft auf Grund einer gerichtlichen Bewilligung. §§ 110 Abs. 4 und 111 Abs. 3 sind anzuwenden.
+(5) Die Anordnung der Auskunft aus dem Kontenregister und die Anordnung der Auskunft über Bankkonten und Bankgeschäfte samt gerichtlicher Bewilligung sind dem Beschuldigten und den aus der Geschäftsverbindung verfügungsberechtigten Personen zuzustellen, sobald diese der Staatsanwaltschaft bekannt geworden sind. Die Anordnung der Auskunft über Bankkonten und Bankgeschäfte samt gerichtlicher Bewilligung ist darüber hinaus dem Kredit- oder Finanzinstitut zuzustellen. Die Zustellung an den Beschuldigten und an die Verfügungsberechtigten kann aufgeschoben werden, solange dadurch der Zweck der Ermittlungen gefährdet wäre. Im Fall einer Anordnung der Auskunft über Bankkonten und Bankgeschäfte ist hierüber das Kredit- oder Finanzinstitut zu informieren, das die Anordnung und alle mit ihr verbundenen Tatsachen und Vorgänge gegenüber Kunden und Dritten geheim zu halten hat.
+(6) Kredit- oder Finanzinstitute und ihre Mitarbeiter sind verpflichtet, die Auskünfte zu erteilen sowie die Urkunden und Unterlagen einsehen zu lassen und herauszugeben. Dies hat auf einem elektronischen Datenträger in einem allgemein gebräuchlichen Dateiformat zu erfolgen, wenn zur Führung der Geschäftsverbindung automationsunterstützte Datenverarbeitung verwendet wird. Einer Beschwerde des Kredit- oder Finanzinstituts gegen die gerichtliche Bewilligung kommt aufschiebende Wirkung zu. Wird einem Einspruch wegen Rechtsverletzung oder einer Beschwerde Folge gegeben, so gilt § 89 Abs. 4. Eine Durchsuchung des Kredit- oder Finanzinstituts bedarf stets einer Anordnung der Staatsanwaltschaft auf Grund einer gerichtlichen Bewilligung. §§ 110 Abs. 4 und 111 Abs. 3 sind anzuwenden.
 
 ## § 117
 <!-- {"label":"§ 117","id":"NOR40050576","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -3930,7 +3929,7 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (2) Ein verfallener oder eingezogener Gegenstand, der in wissenschaftlicher oder geschichtlicher Beziehung oder für eine Lehr-, Versuchs-, Forschungs- oder sonstige Fachtätigkeit von Interesse ist, ist den hiefür in Österreich bestehenden staatlichen Einrichtungen und Sammlungen zur Verfügung zu stellen. Im Übrigen sind Gegenstände, die zur Deckung des Sachaufwandes der Justiz unmittelbar herangezogen werden können, hiezu zu verwenden, andere Gegenstände aber auf die im § 377 angeordnete Weise zu veräußern. Gegenstände, die danach weder verwendet noch verwertet werden können, sind zu vernichten.
 
 ## § 409
-<!-- {"label":"§ 409","id":"NOR40181056","since":"2016-06-01","amended_by":"BGBl. I Nr. 26/2016"} -->
+<!-- {"label":"§ 409","id":"NOR40181065","since":"2016-10-01","amended_by":"BGBl. I Nr. 26/2016"} -->
 
 § 409. (1) Wenn der Verurteilte eine über ihn verhängte Geldstrafe nicht unverzüglich nach Eintritt der Rechtskraft erlegt, ist er schriftlich aufzufordern, die Strafe binnen vierzehn Tagen zu zahlen, widrigens sie zwangsweise eingetrieben werde. Gleiches gilt für den Verfall nach § 20 Abs. 3 StGB und die Konfiskation nach § 19a Abs. 1a StGB.
 (2) Wie Geldstrafen einzutreiben sind, ist im Gerichtlichen Einbringungsgesetz 1962, in der jeweils geltenden Fassung, bestimmt.
