@@ -538,10 +538,12 @@ Dieses Gesetz ist in jeder Dienststelle des Landes, einer Gemeinde und eines Gem
 Durch dieses Gesetz wird die Richtlinie 96/34/EG zu der von UNICE, CEEP und EGB geschlossenen Rahmenvereinbarung über Elternurlaub, ABl. Nr. L 145 vom 19.06.1996 S. 4, umgesetzt.
 
 ## § 45
-<!-- {"label":"§ 45","id":"LBG40015010","since":"2014-01-01","amended_by":"LGBl. Nr. 61/2013"} -->
+<!-- {"label":"§ 45","id":"LBG40018210","since":"2016-10-05","amended_by":"LGBl. Nr. 65/2016"} -->
 
 **§ 45**
 **In-Kraft-Treten, Außer-Kraft-Treten**
 (1) Dieses Gesetz tritt mit 1. Jänner 2005 in Kraft.
 (2) Mit dem In-Kraft-Treten dieses Gesetzes treten das Landesbeamtengesetz 1985, LGBl. Nr. 48, und § 2 Abs. 1 Z 4 und 5 des Landesvertragsbedienstetengesetzes 1985, LGBl. Nr. 49, außer Kraft.
 (3) Das Inhaltsverzeichnis sowie § 18 Abs. 2, § 27 Abs. 9a, § 34 Abs. 4 und 5 und § 43 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 61/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig treten § 34 Abs. 2 Z 5 und der 8. Abschnitt außer Kraft.
+(4) § 1 Abs. 4, § 13 Abs. 1a und 4, § 16 Abs. 1 und 3, § 19 Abs. 3 und 4, § 22 Abs. 2 Z 1, § 35 Abs. 1, § 36 Abs. 1 Z 4 und § 43 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 65/2016 treten mit 1. Oktober 2016 in Kraft.
+(5) § 27 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 65/2016 tritt mit 1. Oktober 2016 in Kraft und gilt für Mütter (Adoptiv- und Pflegemütter), deren Kinder ab diesem Zeitpunkt geboren (adoptiert oder in unentgeltliche Pflege genommen) werden.
