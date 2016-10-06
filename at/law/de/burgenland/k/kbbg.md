@@ -542,7 +542,7 @@ zu verwenden, sofern diese Daten für die Erfüllung der nach diesem Gesetz obli
 Mit dem Gesetz LGBl. Nr. 23/2016 wird die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 268 vom 15.10.2015 S. 35, umgesetzt.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40017828","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
+<!-- {"label":"§ 35","id":"LBG40018217","since":"2016-10-06","amended_by":"LGBl. Nr. 66/2016"} -->
 
 **§ 35**
 **In- und Außerkrafttreten und Übergangsbestimmungen**
@@ -565,3 +565,4 @@ Mit dem Gesetz LGBl. Nr. 23/2016 wird die Richtlinie 2005/36/EG über die Anerke
 (15) § 21 Abs. 1 und 3 sowie § 34 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (16) § 14 Abs. 9 und § 15 in der Fassung des Gesetzes LGBl. Nr. 1/2014 treten mit 1. Dezember 2013 in Kraft.
 (17) Das Inhaltsverzeichnis, § 14 Abs. 2 und die §§ 14a und 34a in der Fassung des Gesetzes LGBl. Nr. 23/2016 treten mit der der Kundmachung folgenden Tag in Kraft.
+(18) Das Inhaltsverzeichnis, § 1 Abs. 3, § 3 Abs. 8, § 24 Abs. 11, § 24a sowie § 31 Abs. 3 und 7 in der Fassung des Gesetzes LGBl. Nr. 66/2016 treten mit 1. September 2016 in Kraft.
