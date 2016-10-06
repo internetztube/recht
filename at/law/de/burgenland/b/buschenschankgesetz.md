@@ -20,24 +20,24 @@ language_status: "official"
 Besitzer von Weingärten und Obstgärten sind berechtigt, nach Maßgabe der Bestimmungen dieses Gesetzes Wein und Obstwein, Trauben- und Obstmost, Trauben- und Obstsaft und Gemüsesäfte aus eigener Fechsung sowie selbst gebrannte geistige Getränke entgeltlich auszuschenken (Buschenschank).
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40007499","since":"2007-01-20","amended_by":"LGBl. Nr. 2/2007"} -->
+<!-- {"label":"§ 2","id":"LBG40018228","since":"2016-10-06","amended_by":"LGBl. Nr. 68/2016"} -->
 
 **§ 2**
 **Ausschankfähige Getränke**
 (1) Ausgeschenkt werden dürfen:
 - 1. Wein, Sturm, Traubenmost und Traubensaft, ausgenommen versetzte Weine,
-- 2. Obstwein und Most, hergestellt durch begonnene oder vollendete alkoholische Gärung des Saftes oder der Maische von frischen Äpfeln, Birnen oder Beerenobst, oder einem Gemenge dieser Obstarten, Obstsaft aus Äpfeln, Birnen und Beerenobst sowie Gemüsesäfte aus heimischem Gemüse,
+- 2. Obstwein und Most, hergestellt durch begonnene oder vollendete alkoholische Gärung des Saftes oder der Maische von frischen Äpfeln, Birnen, Beerenobst oder Keltertrauben, die nicht der Art Vitis vinifera angehören oder nicht aus einer Kreuzung der Art Vitis vinifera mit anderen Arten der Gattung Vitis stammen, oder einem Gemenge dieser Obstarten, Obstsaft aus Äpfeln, Birnen und Beerenobst sowie Gemüsesäfte aus heimischem Gemüse,
 - 3. selbst gebrannte geistige Getränke, soweit es sich um eigene Erzeugnisse handelt.
 (2) Die im Abs. 1 bezeichneten Getränke dürfen nur ausgeschenkt werden, wenn deren Rohprodukt im Burgenland erzeugt worden ist.
 (3) Ist deren Rohprodukt zwar außerhalb des Landesgebietes aber innerhalb des Bundesgebietes erzeugt worden, dürfen die im Abs. 1 bezeichneten Getränke jedoch dann ausgeschenkt werden, wenn der Weingarten oder der Obstgarten oder das Grundstück, auf dem er angelegt wurde, von einer im Burgenland gelegenen landwirtschaftlichen Hauptbetriebsstätte aus bewirtschaftet wird und von der Grenze der Gemeinde der landwirtschaftlichen Hauptbetriebsstätte nicht mehr als 10 km (Luftlinie) entfernt ist. Grundstücke, deren Fläche zum Teil über diese Entfernung reicht, gelten als mit der Gesamtfläche innerhalb dieser Entfernung gelegen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40007500","since":"2007-01-20","amended_by":"LGBl. Nr. 2/2007"} -->
+<!-- {"label":"§ 3","id":"LBG40018229","since":"2016-10-06","amended_by":"LGBl. Nr. 68/2016"} -->
 
 **§ 3**
 **Ausübung des Buschenschankes**
 (1) Den Buschenschank dürfen nur die im § 1 genannten Personen ausüben.
-(2) Der Ausschank von zugekauftem Wein oder aus zugekauften Trauben hergestelltem Wein im Buschenschank ist verboten.
+(2) Der Ausschank von zugekauftem Wein oder von zugekauften Trauben hergestelltem Wein im Buschenschank ist grundsätzlich verboten. Als Ausnahme von diesem Verbot kann die Landesregierung aber mit Verordnung jeweils für ein Jahr ab dem Inkrafttreten derselben den Zukauf von höchstens 1500 l Wein oder 2000 kg Trauben pro Hektar bewirtschafteter Betriebsfläche (Weinbau) ermöglichen. Die Landesregierung kann eine solche Verordnung erlassen, wenn durch regionale Elementarereignisse wie Hagel, Frost, Hochwasser, Hangrutschungen Vermurungen, Erdbeben, Schneedruck, Orkan oder Bergstürze ein Schaden an den Weinbaukulturen eingetreten ist, der schwere Zerstörungen an der Substanz hervorgerufen hat und wenn dieser in der Regel über den Kreis einzelner Schadensfälle hinausgeht. Dass ein solcher Schaden vorliegt, ist durch einen landwirtschaftlichen Sachverständigen des Amtes der Burgenländischen Landesregierung festzustellen.
 (3) Der Buschenschank darf sowohl in der Gemeinde der Erzeugungsstätte als auch in der Gemeinde der landwirtschaftlichen Hauptbetriebsstätte oder Nebenbetriebsstätte ausgeübt werden.
 (4) Ausschankberechtigten, die die Landwirtschaft im Nebenberuf ausüben, steht das Recht des Ausschankes in der Gemeinde der landwirtschaftlichen Hauptbetriebsstätte oder der Nebenbetriebsstätte jedoch nur dann zu, wenn die Gemeinde der landwirtschaftlichen Hauptbetriebsstätte oder Nebenbetriebsstätte an die Gemeinde der Erzeugungsstätte angrenzt oder von dieser nicht mehr als 10 km (Luftlinie), gemessen von Ortsmitte zur Ortsmitte, entfernt ist.
 (5) Erzeugungsstätte ist jene Liegenschaft, auf der das Rohprodukt erzeugt worden ist.
@@ -103,8 +103,9 @@ Name und Wohnort des Buschenschenkers, Betriebsstandort (Erzeugungsstätte), die
 (2) Im Falle einer Bestrafung nach Abs. 1 oder einer solchen wegen unbefugter Ausübung des Gastgewerbes nach den Vorschriften der Gewerbeordnung hat die Bezirksverwaltungsbehörde dem Buschenschenker die Ausübung des Buschenschankes dann zu untersagen, wenn nach den Umständen des Einzelfalles eine Wiederholungsgefahr zu erkennen ist, so insbesondere bei wiederholter einschlägiger Bestrafung. Die Untersagung kann auf die Dauer des jeweilig laufenden Buschenschankes oder auch auf einen nach Monaten oder Jahren kalendermäßig zu bemessenden Zeitraum ausgesprochen werden, jedoch darf der Untersagungszeitraum zwei Jahre nicht übersteigen. Von der Untersagung ist die Gemeinde zu verständigen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG12002297","since":"1979-09-27"} -->
+<!-- {"label":"§ 11","id":"LBG40018230","since":"2016-10-06","amended_by":"LGBl. Nr. 68/2016"} -->
 
 **§ 11**
 **Schlußbestimmung**
-Mit Inkrafttreten dieses Gesetzes tritt das Buschenschankgesetz, LGBl. Nr. 8/1957, außer Kraft.
+(1) Mit Inkrafttreten dieses Gesetzes tritt das Buschenschankgesetz, LGBl. Nr. 8/1957, außer Kraft.
+(2) § 2 Abs. 1 Z 2 und § 3 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 68/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
