@@ -743,7 +743,7 @@ Die Landesregierung kann zur Erprobung von Schulzeitregelungen Schulversuche dur
 Die bestehenden Hauptschulen werden beginnend mit dem Schuljahr 2012/2013 nach Maßgabe des § 130a Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Gesetzes BGBl. I Nr. 36/2012, zu Neuen Mittelschulen weiterentwickelt. Dabei ist vom Fortbestand der bestehenden Schulen (Schulstandorte) auszugehen; jeweils bestehende Bewilligungen erstrecken sich fortan auf die Neue Mittelschule.
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40018016","since":"2016-06-29","amended_by":"LGBl. Nr. 45/2016"} -->
+<!-- {"label":"§ 58","id":"LBG40018227","since":"2016-10-06","amended_by":"LGBl. Nr. 67/2016"} -->
 
 **§ 58**
 **Wirksamkeitsbeginn, Außerkrafttreten früherer Rechtsvorschriften**
@@ -764,7 +764,8 @@ hinsichtlich der 4. und 8. Schulstufe mit 1. September 1997,
 (7) § 44 in der Fassung des Gesetzes LGBl. Nr. 35/2013 tritt mit Ablauf des 31. Dezember 2013 außer Kraft.
 (8) Die Änderungen des § 47 Abs. 5 und 6 in der Fassung der Novelle LGBl. Nr. 2/2014 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (9) § 38 Abs. 9 und § 42 Abs. 6 in der Fassung des Gesetzes LGBl. Nr. 32/2014 treten mit 1. September 2013 in Kraft; § 5 Abs. 3, § 11 Abs. 5, § 13 Abs. 1, § 15 Abs. 4, § 17 Abs. 1, § 17b Abs. 4, § 17d Abs. 1, § 19 Abs. 7, § 23 Abs. 3, § 25 Abs. 1, § 38 Abs. 11 bis 14 und § 42 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 32/2014 treten mit 1. August 2014 in Kraft.
-(10) § 47 Abs. 4 und 4a und § 58 Abs. 9 in der Fassung des Gesetzes 45/2016 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(10) § 47 Abs. 4 und 4a und § 58 Abs. 9 in der Fassung des Gesetzes LGBl. Nr. 45/2016 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(11) § 12 Abs. 2, § 16 Abs. 2, § 17c Abs. 1 und 2, § 19 Abs. 2, §§ 20, 21 Abs. 1, § 24 Abs. 2 und § 42 Abs. 8 in der Fassung des Gesetzes LGBl. Nr. 67/2016 treten mit 1. September 2015 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40016090","since":"1999-09-28","amended_by":"LGBl. Nr. 46/1996"} -->
