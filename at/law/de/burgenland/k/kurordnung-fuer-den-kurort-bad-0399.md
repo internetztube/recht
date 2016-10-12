@@ -286,7 +286,7 @@ Als ortsgebundene Kurmittel gelten Heilquellen und Heilpeloide (Heilmoorschlamm 
 (4) Für die Ausübung des Aufsichtsrechts sind die Bestimmungen der jeweiligen Burgenländischen Gemeindeordnung mit der Maßgabe sinngemäß anzuwenden, daß an Stelle der Gemeinde der Kurfonds, an Stelle des Gemeinderates und des Gemeindevorstandes die Kurkommission und an Stelle des Bürgermeisters der Vorsitzende der Kurkommission zu treten haben.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG40017158","since":"2015-06-13","amended_by":"LGBl. Nr. 32/2015"} -->
+<!-- {"label":"§ 30","id":"LBG40018237","since":"2016-10-12","amended_by":"LGBl. Nr. 70/2016"} -->
 
 **§ 30**
 **Inkraftreten; Außerkrafttreten**
@@ -294,3 +294,4 @@ Als ortsgebundene Kurmittel gelten Heilquellen und Heilpeloide (Heilmoorschlamm 
 (2) Mit Inkrafttreten dieser Verordnung tritt die Verordnung der Burgenländischen Landesregierung vom 31. März 1965, mit der eine Kurordnung für den Kurort Bad Tatzmannsdorf erlassen wurde, LGBl. Nr. 18, in der Fassung der Verordnungen LGBl. Nr. 22/1971, 60/1973, 2/1978, 52/1982, 6/1985, 65/1987, 21/1990 und 80/1992 außer Kraft.
 (3) § 24 Abs. 1 in der Fassung der Novelle LGBl. Nr. 68/2007 tritt mit 1. Jänner 2008 in Kraft.
 (4) § 24 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 32/2015 tritt mit 1. Jänner 2016 in Kraft.
+(5) § 27 Abs. 1 Z 2 und § 27 Abs. 3 in der Fassung der Verordnung LGBl. Nr. 70/2016 treten mit dem auf die Kundmachung folgenden Monatsersten in Kraft.
