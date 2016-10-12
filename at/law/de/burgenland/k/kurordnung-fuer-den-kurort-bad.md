@@ -286,7 +286,7 @@ Als ortsgebundene Kurmittel gelten Heilquellen und Heilpeloide (Heilmoorschlamm 
 (4) Für die Ausübung des Aufsichtsrechts sind die Bestimmungen der jeweiligen Burgenländischen Gemeindeordnung mit der Maßgabe sinngemäß anzuwenden, daß an Stelle der Gemeinde der Kurfonds, an Stelle des Gemeinderates und des Gemeindevorstandes die Kurkommission und an Stelle des Bürgermeisters der Vorsitzende der Kurkommission zu treten haben.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG40014496","since":"2013-06-07","amended_by":"LGBl. Nr. 33/2013"} -->
+<!-- {"label":"§ 30","id":"LBG40018239","since":"2016-10-12","amended_by":"LGBl. Nr. 69/2016"} -->
 
 **§ 30**
 **Inkraftreten; Außerkrafttreten**
@@ -294,3 +294,4 @@ Als ortsgebundene Kurmittel gelten Heilquellen und Heilpeloide (Heilmoorschlamm 
 (2) Mit Inkrafttreten dieser Verordnung tritt die Verordnung der Burgenländischen Landesregierung vom 31. März 1965, mit der eine Kurordnung für den Kurort Sauerbrunn erlassen wurde, LGBl. Nr. 19, in der Fassung der Verordnungen LGBl. Nr. 16/1975, 69/1986 und 33/1988 außer Kraft.
 (3) § 24 Abs. 1 in der Fassung der Novelle LGBl. Nr. 23/2008 tritt mit dem auf die Kundmachung folgenden Ersten des nächsten Monats in Kraft.
 (4) § 24 Abs. 1 in der Fassung der Novelle LGBl. Nr. 33/2013 tritt mit dem auf die Kundmachung folgenden Monatsersten in Kraft.
+(5) § 27 Abs. 1 Z 2 und § 27 Abs. 3 in der Fassung der Verordnung LGBl. Nr. 69/2016 treten mit dem auf die Kundmachung folgenden Monatsersten in Kraft.
