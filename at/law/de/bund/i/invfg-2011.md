@@ -125,7 +125,7 @@ nach Maßgabe von § 69 mit Ausnahme der in § 73 genannten Techniken und Instru
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 115/2015)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40163787","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
+<!-- {"label":"§ 6","id":"NOR40185944","since":"2016-10-13","amended_by":"BGBl. I Nr. 73/2016"} -->
 
 **Konzessionsantrag und Konzessionserteilung**
 § 6. (1) Der Antragsteller hat dem Antrag auf Erteilung einer Konzession die in § 4 Abs. 3 Z 1, 2, 4, 5 und 6 BWG genannten Angaben und Unterlagen anzuschließen sowie einen Geschäftsplan, aus dem der organisatorische Aufbau der Verwaltungsgesellschaft, die geplanten Strategien und Verfahren zur Überwachung, Steuerung und Begrenzung der in § 86 Abs. 3 beschriebenen Risken und die Verfahren und Pläne gemäß §§ 86 bis 89 hervorgehen.
@@ -137,8 +137,8 @@ nach Maßgabe von § 69 mit Ausnahme der in § 73 genannten Techniken und Instru
 - 5. das Anfangskapital 2,5 Millionen Euro beträgt und den Geschäftsleitern unbeschränkt und ohne Belastung im Inland zur freien Verfügung steht; wenn der Wert des Fondsvermögens der Verwaltungsgesellschaft 250 Millionen Euro überschreitet, muss diese über zusätzliches hartes Kernkapital (Teil 2 Titel I Kapitel 2 der Verordnung (EU) Nr. 575/2013) verfügen. Diese zusätzlichen Eigenmittel müssen wenigstens 0,02 vH des Betrags, um den der Wert der Portfolios der Verwaltungsgesellschaft 250 Millionen Euro übersteigt, betragen. Soweit die auf diese Weise errechneten zusätzlichen Eigenmittel einen Betrag von 2.375.000 Euro nicht übersteigen, muss jedoch kein zusätzliches Kapital zugeführt werden. Maximal müssen 7,5 Millionen Euro an zusätzlichen Eigenmitteln gehalten werden. Für die Zwecke dieser Bestimmung gelten als Portfolios von der Verwaltungsgesellschaft verwaltete OGAW und AIF im Sinne von § 5 Abs. 2 Z 2 einschließlich Investmentfonds, mit deren Verwaltung sie Dritte beauftragt hat, nicht jedoch Investmentfonds, die sie selbst im Auftrag Dritter verwaltet; die §§ 57 Abs. 5, 39a und 103 Z 9 lit. b BWG sowie Teil 3, 5 und 8 der Verordnung (EU) Nr. 575/2013 sind auf Kreditinstitute mit einer Konzession gemäß § 1 Abs. 1 Z 13 BWG nicht anwendbar;
 - 6. mindestens die Hälfte des eingezahlten Grundkapitals oder Stammkapitals mündelsicher angelegt ist;
 - 7. die Verwaltungsgesellschaft auf unbestimmte Zeit errichtet ist;
-- 8. weder ein Geschäftsleiter noch ein Mitglied des Aufsichtsrates der Verwahrstelle Mitglied des Aufsichtsrates der Verwaltungsgesellschaft sind;
-- 9. der Geschäftsleiter oder der Prokurist der Verwaltungsgesellschaft weder ein Geschäftsleiter noch ein Mitglied des Aufsichtsrates noch ein Prokurist der Verwahrstelle ist;
+- 8. die Anforderungen der Art. 21 und 24 der Delegierten Verordnung (EU) 2016/438 eingehalten werden;
+(Anm.: Z 9 aufgehoben durch BGBl. I Nr. 73/2016)
 - 10. sämtliche Geschäftsleiter aufgrund ihrer Vorbildung fachlich geeignet sind und Leitungserfahrung sowie die für den Betrieb einer Verwaltungsgesellschaft erforderliche Erfahrung haben, und mindestens zwei Geschäftsleiter auch in Bezug auf den Typ des von der Verwaltungsgesellschaft verwalteten OGAW über ausreichende praktische und theoretische Erfahrung verfügen;
 - 11. angemessene und wirksame Risikomanagement-Grundsätze, Vorkehrungen, Prozesse und Verfahren gemäß § 86 Abs. 3 vorgesehen sind;
 - 12. im Falle der Erbringung von Tätigkeiten gemäß § 5 Abs. 2 Z 3 oder Z 3 und 4 weiters
@@ -659,11 +659,11 @@ Jede Maßnahme gemäß diesem Absatz ist zu begründen und der Verwaltungsgesell
 (2) Die Anteilscheine sind vor ihrer Ausgabe der Depotbank in Verwahrung zu geben. Diese darf sie nur ausgeben, wenn ihr der Gegenwert gemäß § 55 Abs. 1 ohne jede Beschränkung zur Verfügung gestellt worden ist. Die Depotbank hat den empfangenen Gegenwert unverzüglich dem Fondsvermögen zuzuführen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40173456","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
+<!-- {"label":"§ 40","id":"NOR40185945","since":"2016-10-13","amended_by":"BGBl. I Nr. 73/2016"} -->
 
 **Aufgaben der Depotbank**
 § 40. (1) Die Verwaltungsgesellschaft hat mit der Verwahrung der zu einem OGAW (§ 50) gehörigen Wertpapiere und mit der Führung der zum OGAW gehörigen Konten eine einzige Depotbank, die die Anforderungen des § 41 erfüllt, zu beauftragen.
-(1a) Die Bestellung der Depotbank bedarf zu ihrer Wirksamkeit eines schriftlichen Vertrages. Dieser Vertrag hat unter anderem auch den Informationsaustausch zu regeln, der erforderlich ist, damit die Depotbank ihren Aufgaben gemäß der Richtlinie 2009/65/EG, diesem Bundesgesetz sowie den gemäß diesem Bundesgesetz von der FMA erlassenen Verordnungen für jene OGAW, für welche sie bestellt wurde, nachkommen kann.
+(1a) Die Bestellung der Depotbank bedarf zu ihrer Wirksamkeit eines schriftlichen Vertrages. Dieser Vertrag hat unter anderem auch den Informationsaustausch zu regeln, der erforderlich ist, damit die Depotbank ihren Aufgaben gemäß der Richtlinie 2009/65/EG, der Delegierten Verordnung (EU) 2016/438, diesem Bundesgesetz sowie den gemäß diesem Bundesgesetz von der FMA erlassenen Verordnungen für jene OGAW, für welche sie bestellt wurde, nachkommen kann.
 (2) Die Depotbank hat zu gewährleisten, dass
 - 1. der Verkauf, die Ausgabe, die Rücknahme, die Auszahlung und die Aufhebung der Anteile, die für Rechnung des OGAW oder durch die Verwaltungsgesellschaft vorgenommen werden, gemäß den Bestimmungen dieses Bundesgesetzes und den Fondsbestimmungen im Interesse der Anteilinhaber erfolgt;
 - 2. die Berechnung des Wertes der Anteile gemäß den Bestimmungen dieses Bundesgesetzes und den Fondsbestimmungen im Interesse der Anteilinhaber erfolgt;
@@ -707,12 +707,12 @@ Werden die Geldkonten auf den Namen der für den OGAW handelnden Verwahrstelle g
 der Verkehrswert der Sicherheiten muss jederzeit mindestens so hoch sein wie der Verkehrswert der wiederverwendeten Vermögenswerte zuzüglich eines Zuschlags.
 
 ## § 42a
-<!-- {"label":"§ 42a","id":"NOR40173490","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
+<!-- {"label":"§ 42a","id":"NOR40185947","since":"2016-10-13","amended_by":"BGBl. I Nr. 73/2016"} -->
 
 **Übertragung von Aufgaben der Depotbank an Dritte**
 § 42a. (1) Die Depotbank darf die Aufgaben gemäß § 40 Abs. 2 und § 42 Abs. 1 nicht auf Dritte übertragen.
 (2) Die Depotbank darf die Aufgaben gemäß § 42 Abs. 2 nur unter folgenden Bedingungen auf Dritte übertragen:
-- 1. Die Aufgaben werden nicht in der Absicht übertragen, die Bestimmungen dieses Bundesgesetzes oder der Richtlinie 2009/65/EG zu umgehen,
+- 1. Die Aufgaben werden nicht in der Absicht übertragen, die Bestimmungen dieses Bundesgesetzes, der Richtlinie 2009/65/EG oder der Delegierten Verordnung (EU) 2016/438 zu umgehen,
 - 2. die Depotbank muss in der Lage sein, die Übertragung mit einem objektiven Grund zu rechtfertigen,
 - 3. die Depotbank geht bei der Auswahl und Bestellung eines Dritten, dem sie Teile ihrer Aufgaben übertragen möchte, mit der gebotenen Sachkenntnis, Sorgfalt und Gewissenhaftigkeit vor und
 - 4. die Depotbank geht bei der regelmäßigen Überprüfung und laufenden Kontrolle von Dritten, denen sie Teile ihrer Aufgaben übertragen hat, und von Vereinbarungen des Dritten hinsichtlich der ihm übertragenen Aufgaben weiterhin mit der gebotenen Sachkenntnis, Sorgfalt und Gewissenhaftigkeit vor.
@@ -1988,7 +1988,7 @@ in der gemäß § 142 Abs. 1 Z 4 angefertigten Übersetzung in die Amtssprache o
 (2) Die Häufigkeit der Veröffentlichung der Ausgabe-, Verkaufs- oder Rücknahmepreise für die OGAW-Anteile richtet sich nach den Rechts- und Verwaltungsvorschriften des Herkunftmitgliedstaats des OGAW.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40130892","since":"2011-07-01"} -->
+<!-- {"label":"§ 143","id":"NOR40185948","since":"2016-10-13","amended_by":"BGBl. I Nr. 73/2016"} -->
 
 **5. Hauptstück**
 **Aufsicht und Europäische und Internationale Zusammenarbeit**
@@ -1996,7 +1996,7 @@ in der gemäß § 142 Abs. 1 Z 4 angefertigten Übersetzung in die Amtssprache o
 **Aufsicht**
 § 143. (1) Die FMA hat
 - 1. die Einhaltung der §§ 5 bis 35 durch Verwaltungsgesellschaften mit Sitz im Inland sowie deren Zweigstellen gemäß § 37;
-- 2. die Einhaltung der Bestimmungen des 3. und 4. Hauptstückes sowie die in den Fondsbestimmungen und im Prospekt des OGAW enthaltenen Verpflichtungen und der Verordnungen (EU) Nr. 583/2010 und (EU) Nr. 584/2010 im Hinblick auf den im Inland bewilligten OGAW durch die Verwaltungsgesellschaft gemäß § 5 Abs. 1 und durch Verwaltungsgesellschaften aus Mitgliedstaaten, die in Ausübung der Dienstleistungsfreiheit oder über eine Zweigstelle Tätigkeiten der kollektiven Portfolioverwaltung im Inland erbringen;
+- 2. die Einhaltung der Bestimmungen des 3. und 4. Hauptstückes sowie die in den Fondsbestimmungen und im Prospekt des OGAW enthaltenen Verpflichtungen und der auf Grundlage der Richtlinie 2009/65/EG erlassenen Verordnungen (EU) Nr. 583/2010, (EU) Nr. 584/2010 und (EU) 2016/438 im Hinblick auf den im Inland bewilligten OGAW durch die Verwaltungsgesellschaft gemäß § 5 Abs. 1 und durch Verwaltungsgesellschaften aus Mitgliedstaaten, die in Ausübung der Dienstleistungsfreiheit oder über eine Zweigstelle Tätigkeiten der kollektiven Portfolioverwaltung im Inland erbringen;
 - 3. die Einhaltung der §§ 10 bis 28 durch Verwaltungsgesellschaften gemäß § 36, die in Ausübung der Dienstleistungsfreiheit Tätigkeiten der kollektiven Portfolioverwaltung im Inland erbringen;
 - 4. die Einhaltung der §§ 10 bis 35 durch Zweigstellen von Verwaltungsgesellschaften aus anderen Mitgliedstaaten gemäß § 36; und
 - 5. die Einhaltung der §§ 141 und 142 und der dort genannten Bestimmungen durch OGAW gemäß § 140 und durch deren Verwaltungsgesellschaften;
@@ -2522,7 +2522,7 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 115/2015)
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR40173479","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
+<!-- {"label":"§ 190","id":"NOR40185949","since":"2016-10-13","amended_by":"BGBl. I Nr. 73/2016"} -->
 
 **Verwaltungsstrafen**
 § 190. (1) Wer
@@ -2536,7 +2536,7 @@ begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldst
 (2) Wer als Verantwortlicher (§ 9 VStG) einer Kapitalanlagegesellschaft oder einer Verwaltungsgesellschaft,
 - 1. die Anzeigepflichten gemäß §§ 37, 113 Abs. 1, 125 Abs. 3, 137 oder 151 verletzt;
 - 2. die Meldepflichten gemäß §§ 152 oder 153 verletzt;
-- 3. die Pflichten gemäß §§ 10 bis 35, 39 Abs. 1, 42 oder 45 verletzt;
+- 3. die Pflichten gemäß §§ 10 bis 35, 39 Abs. 1, 42 oder 45 dieses Bundesgesetzes, Art. 3 Abs. 4, Art. 9, Art. 10 Abs. 2, Art. 11, Art. 14 Abs. 1 oder Art. 21 bis 24 der Delegierten Verordnung (EU) 2016/438 verletzt;
 - 4. die §§ 46 Abs. 2 und 3, 47 Abs. 1 und 2, 49, 52, 53 Abs. 4, 57, 59, 60 Abs. 1 oder 2, 61, 63 oder 65 verletzt;
 - 5. die Rücknahme oder Auszahlung von Anteilen gemäß § 55 ohne Vorliegen außergewöhnlicher Gründe im Sinne des § 56 Abs. 1 aussetzt oder die Pflicht zur Information der Anleger oder der Behörden in anderen Mitgliedstaaten gemäß § 56 Abs. 2 verletzt;
 - 6. die Veranlagungsbestimmungen der §§ 66 bis 84 oder die Bestimmungen über das Risikomanagement der §§ 85 bis 92 verletzt;
@@ -2566,7 +2566,7 @@ begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldst
 - 6. im Rahmen der Erbringung der Dienstleistungen gemäß § 5 Abs. 2 Z 3 und 4 die §§ 17 bis 26 und 29 bis 57 sowie 58 Abs. 4, 60 Abs. 3 oder 4 oder §§ 73 oder 74 WAG 2007 verletzt,
 begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen.
 (5) Wer als Verantwortlicher (§ 9 VStG) einer Depotbank
-- 1. gegen die §§ 39 Abs. 2, 40 Abs. 2 bis 4, 41 Abs. 3, 42, 42a, 44, 45 verstößt,
+- 1. gegen die §§ 39 Abs. 2, 40 Abs. 2 bis 4, 41 Abs. 3, 42, 42a, 44 oder 45 dieses Bundesgesetzes, Art. 3 bis 8, Art. 10, Art. 12 bis 17 oder Art. 21 bis 24 der Delegierten Verordnung (EU) 2016/438 verstößt,
 - 2. gegen § 107 Abs. 1, 3, 4 oder 5 oder § 108 verstößt, oder
 - 3. wider besseres Wissen die Ordnungsmäßigkeit gemäß § 118 bestätigt,
 begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen.
@@ -2680,7 +2680,7 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 - 4. Die Herausgabeansprüche gemäß Z 3 verjähren mit Ablauf des 31. Dezember 2032.
 
 ## § 196
-<!-- {"label":"§ 196","id":"NOR40173499","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
+<!-- {"label":"§ 196","id":"NOR40185950","since":"2016-10-13","amended_by":"BGBl. I Nr. 73/2016"} -->
 
 **Verweise und Verordnungen**
 § 196. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, außer es ist ausdrücklich anderes angeordnet.
@@ -2703,7 +2703,8 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 - 16. Richtlinie 2007/16/EG vom 19. März 2007 zur Durchführung der Richtlinie 85/611/EWG des Rates zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) im Hinblick auf die Erläuterung gewisser Definitionen (ABl. Nr. L 79 vom 20.3.2007, S. 11);
 - 17. Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1;
 - 18. Richtlinie 98/26/EG über die Wirksamkeit von Abrechnungen in Zahlungs- sowie Wertpapierliefer- und -abrechnungssystemen, ABl. Nr. L 166 vom 11.06.1998 S. 45;
-- 19. Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG, ABl. Nr. L 182 vom 29.06.2013 S. 19, in der Fassung der Richtlinie 2014/95/EU, ABl. Nr. L 330 vom 15.11.2014 S. 1.
+- 19. Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG, ABl. Nr. L 182 vom 29.06.2013 S. 19, in der Fassung der Richtlinie 2014/95/EU, ABl. Nr. L 330 vom 15.11.2014 S. 1;
+- 20. Delegierte Verordnung (EU) 2016/438 zur Ergänzung der Richtlinie 2009/65/EG in Bezug auf die Pflichten der Verwahrstellen, ABl. Nr. L 78 vom 24.3.2016 S. 11.
 (3) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 (4) Soweit in anderen Bundesgesetzen auf Bestimmungen des InvFG 1993 verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
