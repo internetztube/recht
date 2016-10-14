@@ -709,13 +709,13 @@ beträgt sechs Wochen. Sie beginnt mit dem Zeitpunkt, in dem der Betroffene Kenn
 (4) Hat das Gericht (Art. 139 Abs. 1 Z 1 B-VG) die Verordnung, deren Aufhebung beantragt wurde, nicht mehr anzuwenden, so ist der Antrag unverzüglich zurückzuziehen.
 
 ## § 57a
-<!-- {"label":"§ 57a","id":"NOR40166306","since":"2015-01-01","amended_by":"BGBl. I Nr. 92/2014"} -->
+<!-- {"label":"§ 57a","id":"NOR40187079","since":"2016-10-14","amended_by":"BGBl. I Nr. 89/2016"} -->
 
 § 57a. (1) Eine Person, die als Partei einer von einem ordentlichen Gericht in erster Instanz entschiedenen Rechtssache rechtzeitig ein zulässiges Rechtsmittel erhebt und wegen Anwendung einer gesetzwidrigen Verordnung in ihren Rechten verletzt zu sein behauptet, kann gleichzeitig einen Antrag stellen, die Verordnung als gesetzwidrig aufzuheben (Art. 139 Abs. 1 Z 4 B-VG). Die Stellung eines solchen Antrages ist unzulässig:
 - 1. im Verfahren zur Anordnung oder Durchsetzung der Rückstellung widerrechtlich verbrachter oder zurückgehaltener Kinder (§ 111a AußStrG);
 - 2. im Besitzstörungsverfahren (§§ 454 bis 459 ZPO);
 - 3. im Beweissicherungsverfahren (§§ 384 bis 389 ZPO);
-- 4. im Verfahren gemäß § 37 Abs. 1 des Mietrechtsgesetzes – MRG, BGBl. Nr. 520/1981, § 52 Abs. 1 des Wohnungseigentumsgesetzes 2002 – WEG 2002, BGBl. I Nr. 70/2002, und § 22 Abs. 1 des Wohnungsgemeinnützigkeitsgesetzes – WGG, BGBl. Nr. 13/1979;
+- 4. im Verfahren gemäß § 52 Abs. 1 des Wohnungseigentumsgesetzes 2002 – WEG 2002, BGBl. I Nr. 70/2002, und § 22 Abs. 1 des Wohnungsgemeinnützigkeitsgesetzes – WGG, BGBl. Nr. 13/1979;
 - 5. im Verfahren über die Kündigung von Mietverträgen und über die Räumung von Mietgegenständen;
 - 6. im Verfahren betreffend mittlerweilige Vorkehrungen gemäß § 180 der Notariatsordnung – NO, RGBl. Nr. 75/1871;
 - 7. im Verfahren gemäß den Bestimmungen des Unterhaltsvorschußgesetzes 1985 – UVG, BGBl. Nr. 451/1985;
