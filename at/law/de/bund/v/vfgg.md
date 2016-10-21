@@ -709,9 +709,9 @@ beträgt sechs Wochen. Sie beginnt mit dem Zeitpunkt, in dem der Betroffene Kenn
 (4) Hat das Gericht (Art. 139 Abs. 1 Z 1 B-VG) die Verordnung, deren Aufhebung beantragt wurde, nicht mehr anzuwenden, so ist der Antrag unverzüglich zurückzuziehen.
 
 ## § 57a
-<!-- {"label":"§ 57a","id":"NOR40187079","since":"2016-10-14","amended_by":"BGBl. I Nr. 89/2016"} -->
+<!-- {"label":"§ 57a","id":"NOR40187183","since":"2016-10-21","amended_by":"BGBl. I Nr. 90/2016"} -->
 
-§ 57a. (1) Eine Person, die als Partei einer von einem ordentlichen Gericht in erster Instanz entschiedenen Rechtssache rechtzeitig ein zulässiges Rechtsmittel erhebt und wegen Anwendung einer gesetzwidrigen Verordnung in ihren Rechten verletzt zu sein behauptet, kann gleichzeitig einen Antrag stellen, die Verordnung als gesetzwidrig aufzuheben (Art. 139 Abs. 1 Z 4 B-VG). Die Stellung eines solchen Antrages ist unzulässig:
+§ 57a. (1) Eine Person, die als Partei einer von einem ordentlichen Gericht in erster Instanz entschiedenen Rechtssache wegen Anwendung einer gesetzwidrigen Verordnung in ihren Rechten verletzt zu sein behauptet, kann einen Antrag stellen, die Verordnung als gesetzwidrig aufzuheben (Art. 139 Abs. 1 Z 4 B-VG). Die Stellung eines solchen Antrages ist unzulässig:
 - 1. im Verfahren zur Anordnung oder Durchsetzung der Rückstellung widerrechtlich verbrachter oder zurückgehaltener Kinder (§ 111a AußStrG);
 - 2. im Besitzstörungsverfahren (§§ 454 bis 459 ZPO);
 - 3. im Beweissicherungsverfahren (§§ 384 bis 389 ZPO);
@@ -724,9 +724,9 @@ beträgt sechs Wochen. Sie beginnt mit dem Zeitpunkt, in dem der Betroffene Kenn
 - 10. im Verfahren der justiziellen Zusammenarbeit in Strafsachen, insbesondere Auslieferung, Übergabe, Rechtshilfe, gegenseitige Anerkennung und Vollstreckung.
 (2) Der gesetzliche Vertreter eines jugendlichen Beschuldigten (§ 38 des Jugendgerichtsgesetzes 1988 – JGG, BGBl. Nr. 599/1988) hat das Recht, auch gegen den Willen des Beschuldigten zu dessen Gunsten einen Antrag zu stellen, die Verordnung als gesetzwidrig aufzuheben.
 (3) Der Antrag hat über die Erfordernisse des § 57 hinaus zu enthalten:
-- 1. die Bezeichnung der Entscheidung, gegen die die Partei ein Rechtsmittel erhebt, und des ordentlichen Gerichtes, das sie erlassen hat;
+- 1. die Bezeichnung der Entscheidung und des ordentlichen Gerichtes, das sie erlassen hat;
 - 2. die Angaben, die erforderlich sind, um zu beurteilen, ob der Antrag rechtzeitig eingebracht ist.
-(4) Dem Antrag sind eine Ausfertigung, Abschrift oder Kopie der Entscheidung, gegen die die Partei ein Rechtsmittel erhebt, sowie eine Abschrift oder Kopie dieses Rechtsmittels anzuschließen.
+(4) Dem Antrag sind eine Ausfertigung, Abschrift oder Kopie der Entscheidung sowie eine Abschrift oder Kopie dieses Rechtsmittels anzuschließen.
 (5) Der Verfassungsgerichtshof hat das ordentliche Gericht erster Instanz von der Stellung eines Antrages gemäß Abs. 1 unverzüglich zu verständigen. Dieses hat dem Verfassungsgerichtshof seine Entscheidung über die Rechtzeitigkeit und Zulässigkeit des Rechtsmittels mitzuteilen.
 (6) In dem beim Rechtsmittelgericht anhängigen Verfahren dürfen bis zur Verkündung bzw. Zustellung des Erkenntnisses des Verfassungsgerichtshofes nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen getroffen werden, die durch das Erkenntnis des Verfassungsgerichtshofes nicht beeinflusst werden können oder die die Frage nicht abschließend regeln und keinen Aufschub gestatten.
 
