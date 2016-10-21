@@ -13,7 +13,7 @@ language_status: "official"
 # Maschinen – Inverkehrbringungs- und NotifizierungsG
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40172108","since":"2015-07-10"} -->
+<!-- {"label":"§ 1","id":"NOR40187092","since":"2016-10-21","amended_by":"BGBl. I Nr. 96/2016"} -->
 
 **1. Allgemeine Bestimmungen**
 **Geltungsbereich**
@@ -22,35 +22,38 @@ language_status: "official"
 - 1. der Richtlinie 2014/33/EU zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Aufzüge und Sicherheitsbauteile für Aufzüge, ABl. Nr. L 96 vom 29.03.2014 S. 251,
 - 2. der Richtlinie 2013/53/EU über Sportboote und Wassermotorräder und zur Aufhebung der Richtlinie 94/25/EG, ABl. Nr. 354 vom 28.12.2013 S. 90,
 - 3. der Richtlinie 2014/34/EU zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten für Geräte und Schutzsysteme zur bestimmungsgemäßen Verwendung in explosionsgefährdenden Bereichen, ABl. Nr. L 96 vom 29.03.2014 S. 309.
+(3) Erzeugnisse im Sinne dieses Gesetzes sind ferner Maschinen, Geräte, Ausrüstungen oder deren Teile oder Zubehör gemäß
+- 1. der Verordnung (EU) Nr. 2016/425 über persönliche Schutzausrüstungen und zur Aufhebung der Richtlinie 89/686/EWG des Rates, ABl. Nr. L 81, vom 31.03.2016 S. 51.
+- 2. der Verordnung (EU) Nr. 2016/426 über Geräte zur Verbrennung gasförmiger Brennstoffe und zur Aufhebung der Richtlinie 2009/142/EG, ABl. Nr. L 81, vom 31.03.2016 S. 99.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40172109","since":"2015-07-10"} -->
+<!-- {"label":"§ 2","id":"NOR40187093","since":"2016-10-21","amended_by":"BGBl. I Nr. 96/2016"} -->
 
 **Verordnungsermächtigung**
-§ 2. (1) Der Bundesminister für Wissenschaft, Forschung und Wirtschaft kann für Erzeugnisse im Sinne gemäß § 1 Abs. 2 zur Wahrung der in den Richtlinien gemäß §1 Abs. 2 festgelegten Schutzinteressen Verordnungen erlassen.
+§ 2. (1) Der Bundesminister für Wissenschaft, Forschung und Wirtschaft kann für Erzeugnisse gemäß § 1 Abs. 2 zur Wahrung der in den Richtlinien gemäß §1 Abs. 2 festgelegten Schutzinteressen Verordnungen erlassen.
 (2) Durch die Verordnungen gemäß Abs. 1 können folgende Anforderungen geregelt werden:
 - 1. Anforderungen hinsichtlich des Inverkehrbringens, der Bereitstellung auf dem Markt und der Inbetriebnahme dieser Erzeugnisse einschließlich Marktüberwachung;
-- 2. Pflichten der Wirtschaftsakteure und nach Maßgabe der unionsrechtlichen Bestimmungen auch Pflichten anderer natürlicher oder juristischer Personen gemäß § 1 Abs. 2 .
+- 2. Pflichten der Wirtschaftsakteure und nach Maßgabe der unionsrechtlichen Bestimmungen auch Pflichten anderer natürlicher oder juristischer Personen.
 - 3. Anforderungen für das Ausstellen dieser Erzeugnisse;
 - 4. Anforderungen an die notifizierten Stellen;
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40172110","since":"2015-07-10"} -->
+<!-- {"label":"§ 3","id":"NOR40187094","since":"2016-10-21","amended_by":"BGBl. I Nr. 96/2016"} -->
 
 **2. Notifizierung von Konformitätsbewertungsstellen**
 **Notifizierende Behörde**
-§ 3. Behörde zur Notifizierung von Konformitätsbewertungsstellen für Erzeugnisse gemäß § 1 Abs. 2 ist der Bundesminister für Wissenschaft, Forschung und Wirtschaft.
+§ 3. Behörde zur Notifizierung von Konformitätsbewertungsstellen für Erzeugnisse gemäß § 1 Abs. 2 und Abs. 3 ist der Bundesminister für Wissenschaft, Forschung und Wirtschaft.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40172111","since":"2015-07-10"} -->
+<!-- {"label":"§ 4","id":"NOR40187095","since":"2016-10-21","amended_by":"BGBl. I Nr. 96/2016"} -->
 
 **Notifizierungsverfahren**
-§ 4. (1) Ein Antrag auf Notifizierung einer Konformitätsbewertungsstelle als notifizierte Stelle für Erzeugnisse gemäß § 1 Abs. 2 ist beim Bundesminister für Wissenschaft, Forschung und Wirtschaft einzubringen.
-(2) Die antragstellende Konformitätsbewertungsstelle hat für den beantragten Notifizierungsumfang eine Akkreditierungsurkunde einer Akkreditierungsstelle im Sinne der Verordnung (EG) Nr. 765/2008 vorzulegen, aus der hervorgeht, dass die Konformitätsbewertungsstelle die in der jeweiligen Verordnung nach § 2 Abs. 2 festgelegten Anforderungen an notifizierte Stellen erfüllt.
+§ 4. (1) Ein Antrag auf Notifizierung einer Konformitätsbewertungsstelle als notifizierte Stelle für Erzeugnisse gemäß § 1 Abs. 2 und Abs. 3 ist beim Bundesminister für Wissenschaft, Forschung und Wirtschaft einzubringen.
+(2) Die antragstellende Konformitätsbewertungsstelle hat für den beantragten Notifizierungsumfang eine Akkreditierungsurkunde einer Akkreditierungsstelle im Sinne der Verordnung (EG) Nr. 765/2008 vorzulegen, aus der hervorgeht, dass die Konformitätsbewertungsstelle die in der jeweiligen Verordnung nach § 2 Abs. 2 oder in den EU-Verordnungen gemäß § 1 Abs. 3 festgelegten Anforderungen an notifizierte Stellen erfüllt.
 (3) Verfügt die antragstellende Konformitätsbewertungsstelle über keinen gültigen Akkreditierungsbescheid, so hat die notifizierende Behörde den Antrag abzuweisen. Dies gilt auch für den Fall, dass der beantragte Notifizierungsumfang nicht vom vorgelegten Akkreditierungsbescheid umfasst ist.
 (4) Die notifizierende Behörde übermittelt Informationen über eine notifizierte Stelle der Europäischen Kommission zur Veröffentlichung mit Hilfe des elektronischen NANDO-Systems.
 (5) Über die Erteilung, die Ablehnung, den Widerruf, die Aussetzung, die Einschränkung der beantragten Notifizierung sowie deren Erweiterung entscheidet die notifizierende Behörde mit Bescheid.
-(6) Der Bundesminister für Wissenschaft, Forschung und Wirtschaft hat der Europäischen Kommission und den anderen Mitgliedstaaten der europäischen Union jede später eintretende Änderung der Notifizierung zu melden.
+(6) Der Bundesminister für Wissenschaft, Forschung und Wirtschaft hat der Europäischen Kommission und den anderen Mitgliedstaaten der Europäischen Union jede später eintretende Änderung der Notifizierung zu melden.
 (7) Der Bundesminister für Wissenschaft, Forschung und Wirtschaft kann durch Verordnung nähere Bestimmungen über das Notifizierungsverfahren festlegen, wie zum Beispiel Inhalt und Form zu verwendender Formulare, sofern dies eine zeit- und kostensparende Beurteilung der Anträge ermöglicht oder der Erleichterung der Prüfung der Einhaltung der Pflichten notifizierter Stellen dient.
 
 ## § 5
@@ -141,10 +144,12 @@ language_status: "official"
 - 4. entgegen § 8 Abs. 5, zweiter. Satz eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt;
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40172120","since":"2015-07-10"} -->
+<!-- {"label":"§ 13","id":"NOR40187099","since":"2016-10-21","amended_by":"BGBl. I Nr. 96/2016"} -->
 
 **Inkrafttreten**
-§ 13. Dieses Bundesgesetz tritt mit dem seiner Kundmachung folgenden Tag in Kraft.
+§ 13. (Anm.: Abs. 1 tritt mit 16.11.2016 in Kraft)
+(2) Die §§ 1 Abs. 3, 2 Abs. 1, 2 Abs. 2 Z 2, 3, 4 Abs. 1, 4 Abs. 2, 4 Abs. 6, 13 Abs. 2 in der Fassung BGBl. I Nr. 96/2016 treten mit 21.10.2016 in Kraft.
+(Anm.: Abs. 3 tritt mit 21.4.2018 in Kraft)
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40172121","since":"2015-07-10"} -->
