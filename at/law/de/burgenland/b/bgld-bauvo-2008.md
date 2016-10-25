@@ -226,13 +226,13 @@ Bauwerke oder Bauwerksteile, in denen gefährliche Stoffe gelagert werden, müss
 Bauwerke müssen so geplant und ausgeführt sein, dass bei ihrer Nutzung Unfälle vermieden werden, durch die das Leben oder die Gesundheit von Personen gefährdet werden, wie zB Rutsch-, Stolper-, Absturz- oder Aufprallunfälle. Dabei ist entsprechend dem Verwendungszweck besonders auch auf Kinder, ältere Personen und Personen mit Behinderungen Rücksicht zu nehmen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40014197","since":"2013-02-08","amended_by":"LGBl. Nr. 12/2013"} -->
+<!-- {"label":"§ 24","id":"LBG40018242","since":"2016-10-25","amended_by":"LGBl. Nr. 72/2016"} -->
 
 **§ 24**
 **Erschließung**
 (1) Alle Bauwerksteile sind so zu erschließen, dass sie entsprechend dem Verwendungszweck sicher zugänglich und benutzbar sind. Die Durchgangshöhen bei Türen, Toren, Treppen sind so zu bemessen, dass eine gefahrlose Benützung möglich ist.
 (2) Die vertikale Erschließung hat durch Treppen oder Rampen zu erfolgen. Wenn es aufgrund des Verwendungszwecks unter Bedachtnahme auf die Bauwerkshöhe erforderlich ist, sind die Treppen in Treppenhäusern anzuordnen und zusätzlich Aufzüge zu errichten. Jedenfalls muss in Bauwerken mit Aufenthaltsräumen mit drei und mehr oberirdischen Geschoßen sowie in Garagen mit drei oder mehr unterirdischen Geschoßen ein Aufzug errichtet werden, welcher alle Geschoße miteinander verbindet. Diese Verpflichtung gilt nicht für Einfamilien-, Zweifamilien- und Reihenhäuser.
-(3) Für den Einbau, den Betrieb, die Wartung und die Prüfung, die Kontrolle, den Umbau und die Modernisierung von Aufzügen, die Bauwerke, ausgenommen gewerbliche Betriebsanlagen, dauerhaft bedienen, finden die Bestimmungen des 1. und 2. Abschnittes der Hebeanlagen-Betriebsverordnung 2009 (HBV-2009), BGBl. II Nr. 210/2009, in der Fassung der Verordnung BGBl. II Nr. 423/2011, sinngemäß Anwendung. Zur Gewährleistung der Sicherheit rechtmäßig bestehender Aufzüge sind die Bestimmungen des 3. Abschnittes der Hebeanlagen-Betriebsverordnung 2009 (HBV-2009), BGBl. II Nr. 210/2009, in der Fassung der Verordnung BGBl. II Nr. 423/2011, sinngemäß anzuwenden.
+(3) Für den Einbau, den Betrieb, die Wartung und die Prüfung, die Kontrolle, den Umbau und die Modernisierung von Aufzügen, die Bauwerke, ausgenommen gewerbliche Betriebsanlagen, dauerhaft bedienen, finden die Bestimmungen des 1. und 2. Abschnittes der Hebeanlagen-Betriebsverordnung 2009 (HBV 2009), BGBl. II Nr. 210/2009, in der Fassung der Verordnung BGBl. II Nr. 228/2014, sowie die Bestimmungen des 1., 2. und 3. Abschnittes der Aufzüge-Sicherheitsverordnung 2015 (ASV 2015), BGBl. II Nr. 280/2015, sinngemäß Anwendung. Zur Gewährleistung der Sicherheit rechtmäßig bestehender Aufzüge sind die Bestimmungen des 3. Abschnittes der Hebeanlagen-Betriebsverordnung 2009 sinngemäß anzuwenden.
 
 ## § 25
 <!-- {"label":"§ 25","id":"LBG40008707","since":"2008-07-01"} -->
@@ -334,7 +334,7 @@ Alle Bauteile, insbesondere Außen- und Trennbauteile sowie begehbare Flächen i
 Haustechnische Anlagen, ortsfeste Maschinen und technische Einrichtungen, bei deren Betrieb Schall übertragen wird oder Erschütterungen auftreten können, sind so einzubauen und aufzustellen, dass die Erfüllung der Anforderungen des § 31 Abs. 1 gewährleistet ist.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG40017119","since":"2015-05-27","amended_by":"LGBl. Nr. 27/2015"} -->
+<!-- {"label":"§ 34","id":"LBG40018243","since":"2016-10-25","amended_by":"LGBl. Nr. 72/2016"} -->
 
 **6. Abschnitt**
 **Energieeinsparung und Wärmeschutz**
@@ -352,11 +352,11 @@ Hocheffiziente alternative Energiesysteme sind insbesondere
 - 3. Fern-/Nahwärme oder Fern-/Nahkälte, insbesondere, wenn sie ganz oder teilweise auf Energie aus erneuerbaren Quellen beruht oder aus hocheffizienter Kraft-Wärme-Koppelung stammt,
 - 4. Wärmepumpen (Jahresarbeitszahl JAZ 3,0 berechnet gemäß OIB-Leitfaden).
 (4) Bei einer größeren Renovierung gelten die Abs. 1 und 2 nicht nur für die Bauteile, die Gegenstand der Sanierung sind, sondern für das gesamte bereits rechtmäßig bestehende Bauwerk.
-(5) Für alle Nicht-Wohngebäude der Gebäudekategorien 1 bis 12 gemäß der OIB-Richtlinie 6, Punkt 3.1.2., mit einer konditionierten Bruttogrundfläche von mehr als 500 m², die starken Publikumsverkehr aufweisen, sind die beiden ersten Seiten des Energieausweises an einer gut sichtbaren Stelle im Bereich des Haupteinganges auszuhängen, sofern ein Energieausweis vorhanden ist.
-Für alle Nicht-Wohngebäude der Gebäudekategorien 1 bis 12 gemäß der OIB-Richtlinie 6, Punkt 3.1.2., mit einer konditionierten Bruttogrundfläche von mehr als 500 m², die starken Publikumsverkehr aufweisen und von Behörden genutzt werden sind die beiden ersten Seiten des Energieausweises an einer gut sichtbaren Stelle im Bereich des Haupteinganges auszuhängen. Ab 9. Juli 2015 gilt die Aushangpflicht bereits ab einer konditionierten Fläche von mehr als 250 m².
+(5) Für alle Nicht-Wohngebäude der Gebäudekategorien 1 bis 12 gemäß der OIB-Richtlinie 6, Punkt 3., mit einer konditionierten Bruttogrundfläche von mehr als 500 m², die starken Publikumsverkehr aufweisen, sind die beiden ersten Seiten des Energieausweises an einer gut sichtbaren Stelle im Bereich des Haupteinganges auszuhängen, sofern ein Energieausweis vorhanden ist.
+Für alle Nicht-Wohngebäude der Gebäudekategorien 1 bis 12 gemäß der OIB-Richtlinie 6, Punkt 3., mit einer konditionierten Bruttogrundfläche von mehr als 250 m², die starken Publikumsverkehr aufweisen und von Behörden genutzt werden, sind die beiden ersten Seiten des Energieausweises an einer gut sichtbaren Stelle im Bereich des Haupteinganges auszuhängen.
 (6) Niedrigstenergiegebäude sind Gebäude, die eine sehr hohe, nach Anhang I der Richtlinie 2010/31/EU zu bestimmende Gesamtenergieeffizienz aufweisen. Der fast bei null liegende oder sehr geringe Energiebedarf wird nach Möglichkeit zu einem ganz wesentlichen Teil durch erneuerbare Energien gedeckt. Im Übrigen ist der in den Anlagen angeschlossene nationale Plan zu berücksichtigen.
-(7) Neubauten von konditionierten Gebäuden sind ab dem 1. Jänner 2021 (Datum der Bewilligung) als Niedrigstenergiegebäude auszuführen. Davon ausgenommen sind die von der Energieausweispflicht ausgenommenen Neubauten gemäß § 17 Abs. 2 und § 18 Abs. 2 des Burgenländischen Baugesetzes 1997, LGBl. Nr. 10/1998, in der jeweils geltenden Fassung, und solche, bei denen die Kosten-Nutzen-Analyse über die wirtschaftliche Lebensdauer des Gebäudes negativ ausfällt.
-(8) Neubauten von konditionierten Gebäuden, die von Behörden als Eigentümer benutzt werden, sind ab dem 1. Jänner 2019 (Datum der Bewilligung) als Niedrigstenergiegebäude auszuführen. Davon ausgenommen sind die von der Energieausweispflicht ausgenommenen Neubauten gemäß § 17 Abs. 2 und § 18 Abs. 2 des Burgenländischen Baugesetzes 1997, LGBl. Nr. 10/1998, in der jeweils geltenden Fassung, und solche, bei denen die Kosten-Nutzen-Analyse über die wirtschaftliche Lebensdauer des Gebäudes negativ ausfällt.
+(7) Neubauten von konditionierten Gebäuden sind ab dem 1. Jänner 2021 (Datum der Bewilligung) als Niedrigstenergiegebäude auszuführen. Davon ausgenommen sind die von der Energieausweispflicht ausgenommenen Neubauten gemäß § 17 Abs. 2 und § 18 Abs. 2 des Burgenländischen Baugesetzes 1997, LGBl. Nr. 10/1998, in der Fassung des Gesetzes LGBl. Nr. 79/2013, und solche, bei denen die Kosten-Nutzen-Analyse über die wirtschaftliche Lebensdauer des Gebäudes negativ ausfällt.
+(8) Neubauten von konditionierten Gebäuden, die von Behörden als Eigentümer benutzt werden, sind ab dem 1. Jänner 2019 (Datum der Bewilligung) als Niedrigstenergiegebäude auszuführen. Davon ausgenommen sind die von der Energieausweispflicht ausgenommenen Neubauten gemäß § 17 Abs. 2 und § 18 Abs. 2 des Burgenländischen Baugesetzes 1997, LGBl. Nr. 10/1998, in der Fassung des Gesetzes LGBl. Nr. 79/2013, und solche, bei denen die Kosten-Nutzen-Analyse über die wirtschaftliche Lebensdauer des Gebäudes negativ ausfällt.
 
 ## § 35
 <!-- {"label":"§ 35","id":"LBG40014199","since":"2013-02-08","amended_by":"LGBl. Nr. 12/2013"} -->
@@ -368,11 +368,11 @@ Für alle Nicht-Wohngebäude der Gebäudekategorien 1 bis 12 gemäß der OIB-Ric
 Für Bauwerke, die aufgrund ihres besonderen Verwendungszwecks nur vorübergehend Bestand haben, sowie für land- oder forstwirtschaftliche Betriebsbauten untergeordneter Bedeutung und Glashäuser sind Ausnahmen von den Abschnitten 1 bis 6 zulässig, sofern Gefährdungen der Sicherheit und der Gesundheit von Personen ausgeschlossen bleiben. Die wirksame Einschränkung der Brandausbreitung im Brandfall muss auch bei diesen Bauwerken gewährleistet sein.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40017120","since":"2015-05-27","amended_by":"LGBl. Nr. 27/2015"} -->
+<!-- {"label":"§ 36","id":"LBG40018244","since":"2016-10-25","amended_by":"LGBl. Nr. 72/2016"} -->
 
 **§ 36**
 **Richtlinien**
-(1) Den in dieser Verordnung festgelegten Anforderungen wird entsprochen, wenn nachstehende in den Anlagen angeschlossene Richtlinien des Österreichischen Instituts für Bautechnik in der Fassung 2011, die Richtlinie 6 in der Fassung 2015, eingehalten werden:
+(1) Den in dieser Verordnung festgelegten Anforderungen wird entsprochen, wenn nachstehende in den Anlagen angeschlossene Richtlinien des Österreichischen Instituts für Bautechnik in der Fassung 2015 eingehalten werden:
 - 1. OIB-Richtlinie 1, Mechanische Festigkeit und Standsicherheit, Anlage 1,
 - 2. OIB-Richtlinie 2, Brandschutz, Anlage 2,
 - 3. OIB-Richtlinie 2.1, Brandschutz bei Betriebsbauten, Anlage 2.1,
@@ -384,12 +384,9 @@ Für Bauwerke, die aufgrund ihres besonderen Verwendungszwecks nur vorübergehen
 - 9. OIB-Richtlinie 6, Energieeinsparung und Wärmeschutz, Anlage 6,
 - 10. OIB-Richtlinien - Begriffsbestimmungen, Anlage 7,
 - 11. OIB-Richtlinien - Zitierte Normen und sonstige technische Regelwerke, Anlage 8.
-Die angeführten Richtlinien werden hiemit für verbindlich erklärt.
-(2) Abweichend von Punkt 3.2. der OIB-Richtlinie 6 ist beim Neubau von Wohngebäuden folgender maximal zulässiger jährlicher Heizwärmebedarf HWB BGF,WG,max,RK pro m² konditionierter Brutto-Grundfläche in Abhängigkeit der Geometrie (charakteristische Länge lc) und bezogen auf das Referenzklima (RK) einzuhalten:
-| HWB BGF,WG,max,RK = 16 x (1+3,0/lc) [kWh/(m²a)] | höchstens jedoch 50 [kWh/(m²a)]1 |
-| 1)Für Gebäude mit einer konditionierten Brutto-Grundfläche von nicht mehr als 100 m² gilt der Höchstwert von 50 kWh/m²a nicht. |
-(3) Abweichend von Punkt 3.4.1. der OIB-Richtlinie 6 ist bei größerer Renovierung von Wohngebäuden folgender maximal zulässiger jährlicher Heizwärmebedarf HWB BGF,WG,max,RK pro m² konditionierter Brutto-Grundfläche in Abhängigkeit der Geometrie (charakteristische Länge lc) und bezogen auf das Referenzklima (RK) einzuhalten:
-| HWB BGF,WG,max,RK = 25,0 x (1+2,5/lc) [kWh/(m²a)] | höchstens jedoch 70 [kWh/(m²a)] |
+Die angeführten Richtlinien werden mit Ausnahme von Punkt 2.1.5. der OIB-Richtlinie 4 hiemit für verbindlich erklärt.
+(2) (Anm.: entfallen mit LGBl. Nr. 72/2016)
+(3) (Anm.: entfallen mit LGBl. Nr. 72/2016)
 (4) Die Behörde kann auf Antrag Abweichungen von den Richtlinien zulassen, wenn die Bauwerberin oder der Bauwerber nachweisen, dass das gleiche Schutzniveau wie bei Anwendung der Richtlinien erreicht wird.
 (5) Außer den Fällen des Abs. 4 kann die Behörde auf Antrag in einzelnen, durch örtliche oder sachliche Verhältnisse bedingten Fällen ausnahmsweise Abweichungen von den Richtlinien zulassen, wenn den in § 1 festgelegten Anforderungen trotzdem entsprochen wird.
 
@@ -402,6 +399,24 @@ Die angeführten Richtlinien werden hiemit für verbindlich erklärt.
 **Verkehrsmäßige Erschließung**
 Für jeden Bau muss eine seinem Verwendungszweck entsprechende rechtlich gesicherte und technisch mögliche verkehrsmäßige Erschließung gewährleistet sein.
 
+## § 37a
+<!-- {"label":"§ 37a","id":"LBG40018263","since":"2016-10-25","amended_by":"LGBl. Nr. 72/2016"} -->
+
+**§ 37a**
+**Gebäudeinterne Infrastruktur für die elektronische Kommunikation**
+(1) Bei Neubauten und größeren Renovierungen von Gebäuden, ausgenommen Einfamilienhäuser, sind ausreichend dimensionierte hochgeschwindigkeitsfähige gebäudeinterne physische Infrastrukturen bis zu den Netzabschlusspunkten vorzusehen.
+(2) Bei Neubauten und größeren Renovierungen von Gebäuden mit jeweils mehr als vier Wohneinheiten, ist ein Zugangspunkt vorzusehen.
+(3) Für folgende Gebäude gelten die Anforderungen gemäß Abs. 1 und 2 nicht:
+- 1. Wohngebäude, die nach ihrer Art nur für die Benutzung während eines begrenzten Zeitraumes je Kalenderjahr bestimmt sind und deren voraussichtlicher Energiebedarf wegen dieser eingeschränkten Nutzungszeit unter einem Viertel des Energiebedarfs bei ganzjähriger Benutzung liegt;
+- 2. provisorische Gebäude mit einer Nutzungsdauer bis einschließlich zwei Jahren;
+- 3. Gebäude mit einer Netto-Grundfläche von weniger als 50 m²;
+- 4. land- und forstwirtschaftliche Wirtschaftsgebäude;
+- 5. Sport- und Freizeitanlagen;
+- 6. Gebäude, die für Gottesdienst und religiöse Zwecke genutzt werden;
+- 7. Baudenkmäler und Gebäude, die als Teil eines ausgewiesenen Umfelds oder auf Grund ihres besonderen architektonischen oder historischen Werts offiziell geschützt sind;
+- 8. Militärgebäude oder andere Gebäude, die für Zwecke der nationalen Sicherheit genutzt werden;
+- 9. sonstige Gebäude, wenn die Erfüllung der Verpflichtung gemäß Abs. 1 und 2 unverhältnismäßig wäre.
+
 ## § 38
 <!-- {"label":"§ 38","id":"LBG40008720","since":"2008-07-01"} -->
 
@@ -410,21 +425,20 @@ Für jeden Bau muss eine seinem Verwendungszweck entsprechende rechtlich gesiche
 Für öffentliche Gebäude sowie Gaststätten udgl. ist eine dem Verwendungszweck entsprechende Anzahl von Toilettenanlagen vorzusehen. Die Toilettenanlagen sind nach Geschlechtern getrennt einzurichten und mit Vorräumen auszustatten. Für je 50 Frauen und je 100 Männer müssen mindestens ein Klosett und für je 50 Männer überdies mindestens ein Pißstand vorhanden sein; für diese Berechnung ist der Fassungsraum zu gleichen Teilen auf Männer und Frauen aufzuschlüsseln. Ein Abweichen davon ist unter Berücksichtigung des Verwendungszwecks des Gebäudes zulässig.
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG40008721","since":"2008-07-01"} -->
+<!-- {"label":"§ 39","id":"LBG40018245","since":"2016-10-25","amended_by":"LGBl. Nr. 72/2016"} -->
 
 **§ 39**
-**Notkamin**
-Unabhängig von der Art der Beheizung muss jede Wohnung wenigstens einen Anschluss an eine Abgasanlage haben. Dies gilt nicht für Passivhäuser deren Heizwärmebedarf kleiner als 15 kWh/m²a ist.
+(Anm.: entfallen mit LGBl. Nr. 72/2016)
 
 ## § 40
-<!-- {"label":"§ 40","id":"LBG40014201","since":"2013-02-08","amended_by":"LGBl. Nr. 12/2013"} -->
+<!-- {"label":"§ 40","id":"LBG40018246","since":"2016-10-25","amended_by":"LGBl. Nr. 72/2016"} -->
 
 **§ 40**
 **Wohngebäude und Wohnhausanlagen**
 (1) Bei Wohngebäuden ist pro Wohneinheit mindestens eine Garage oder ein PKW-Abstellplatz vorzusehen. Davon kann abgesehen werden, wenn aus der besonderen örtlichen Gegebenheit der Liegenschaft die Errichtung unmöglich ist oder die Kosten der Herstellung unangemessen hoch erscheinen.
 (2) Für Wohnhausanlagen, die aus mindestens vier Wohnungen bestehen und sich auf ein oder mehrere Gebäude erstrecken, gelten folgende Mindestanforderungen:
 - 1. bei Wohnhausanlagen ist pro Wohnung mindestens eine Garage oder ein PKW-Abstellplatz vorzusehen;
-ab zehn PKW-Abstellplätzen ist für je 50 angefangene PKW-Abstellplätze (unter Einrechnung der Garagen) mindestens ein PKW-Abstellplatz für Behinderte vorzusehen;
+ab zehn PKW-Abstellplätzen ist für je 50 angefangene PKW-Abstellplätze (unter Einrechnung der Garagen) mindestens ein PKW-Abstellplatz für Personen mit Behinderungen vorzusehen;
 - 2. bei Wohnhausanlagen ab neun Wohnungen sind entsprechende Freiflächen für Erholungs- und Spielzwecke vorzusehen.
 
 ## § 41
@@ -437,7 +451,7 @@ ab zehn PKW-Abstellplätzen ist für je 50 angefangene PKW-Abstellplätze (unter
 (3) Im Interesse der Sicherheit, des Anrainerinnen- oder Anrainerschutzes oder der Straßenansicht sind Ausnahmen von den Bestimmungen der Abs. 1 und 2 zulässig.
 
 ## § 42
-<!-- {"label":"§ 42","id":"LBG40017121","since":"2015-05-27","amended_by":"LGBl. Nr. 27/2015"} -->
+<!-- {"label":"§ 42","id":"LBG40018247","since":"2016-10-25","amended_by":"LGBl. Nr. 72/2016"} -->
 
 **9. Abschnitt**
 **Schlussbestimmungen**
@@ -445,17 +459,21 @@ ab zehn PKW-Abstellplätzen ist für je 50 angefangene PKW-Abstellplätze (unter
 **Umsetzungshinweis und Informationsverfahren**
 (1) Durch diese Verordnung werden folgende Richtlinien der Europäischen Union umgesetzt:
 - 1. Richtlinie 2002/91/EG über die Gesamtenergieeffizienz von Gebäuden, ABl. Nr. L 001 vom 16.12.2002 S. 65;
-- 2. Richtlinie 2010/31/EU über die Gesamtenergieeffizienz von Gebäuden, ABl. Nr. L 153 vom 18.06.2010 S. 13.
+- 2. Richtlinie 2010/31/EU über die Gesamtenergieeffizienz von Gebäuden, ABl. Nr. L 153 vom 18.06.2010 S. 13;
+- 3. Richtlinie 2014/61/EU über Maßnahmen zur Reduzierung der Kosten des Ausbaus von Hochgeschwindigkeitsnetzen für die elektronische Kommunikation, ABl. Nr. L 155 vom 23.05.2014 S. 1;
+- 4. Richtlinie 2014/33/EU zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Aufzüge und Sicherheitsbauteile für Aufzüge, ABl. Nr. L 96 vom 29.03.2014 S. 251.
 (2) Soweit in dieser Verordnung auf Richtlinien der Europäischen Union verwiesen wird, sind diese, wenn nicht eine bestimmte Fassung angeführt ist, in der in Abs. 1 angeführten Fassung anzuwenden.
 (3) Diese Rechtsvorschrift wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S. 18, und 2006/96/EG, ABl. Nr. L 363 vom 20.12.2006 S. 81, notifiziert:
 - 1. LGBl. Nr. 63/2008 (Notifikationsnummer 2008/088/A);
 - 2. LGBl. Nr. 12/2013 (Notifikationsnummer 2012/489/A).
+(4) Diese Rechtsvorschrift wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission notifiziert (Notifikationsnummer 2016/300/A).
 
 ## § 43
-<!-- {"label":"§ 43","id":"LBG40008725","since":"2008-07-01"} -->
+<!-- {"label":"§ 43","id":"LBG40018248","since":"2016-10-25","amended_by":"LGBl. Nr. 72/2016"} -->
 
 **§ 43**
-**In-Kraft-Treten und Übergangsbestimmungen**
+**Inkrafttreten und Übergangsbestimmungen**
 (1) Diese Verordnung tritt am auf die Kundmachung folgenden Monatsersten, frühestens jedoch mit dem In-Kraft-Treten des Gesetzes LGBl. Nr. 53/2008 (Burgenländische Baugesetz-Novelle 2008) in Kraft.
 (2) Gleichzeitig tritt die Verordnung der Burgenländischen Landesregierung vom 2. Feber 1998, mit der Vorschriften über die Zulässigkeit von Bauvorhaben erlassen werden (Bauverordnung BauVO), LGBl. Nr. 11/1998, zuletzt geändert durch die Verordnung LGBl. Nr. 68/2003, außer Kraft.
 (3) Für die am 1. Juli 2008 anhängigen Verfahren sind die Bestimmungen der Bauverordnung BauVO, LGBl. Nr. 11/1998, zuletzt geändert durch die Verordnung LGBl. Nr. 68/2003, weiterhin anzuwenden.
+(4) § 24 Abs. 3, § 34 Abs. 5, 7 und 8, § 36 Abs. 1, §§ 37a, 40 Abs. 2, § 42 Abs. 1 und 4 sowie die Überschrift zu § 43 in der Fassung der Verordnung LGBl. Nr. 72/2016 treten mit dem auf die Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 36 Abs. 2 und 3 und § 39.
