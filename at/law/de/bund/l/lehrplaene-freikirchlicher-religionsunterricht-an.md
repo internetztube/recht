@@ -13,12 +13,14 @@ language_status: "official"
 # Lehrpläne - freikirchlicher Religionsunterricht an Pflichtschulen sowie mittleren und höheren Schulen
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40164289","since":"2014-08-07"} -->
+<!-- {"label":"Art. 1","id":"NOR40187265","since":"2016-10-28","amended_by":"BGBl. II Nr. 294/2016"} -->
 
 Die nachstehend genannten Lehrpläne für den freikirchlichen Religionsunterricht wurden vom Rat der „Freikirchen in Österreich“ mit Wirksamkeit vom 1. September 2014 erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekannt gemacht:
 | 1. Lehrplan für den freikirchlichen Religionsunterricht an Volksschulen (Grundschule) und Sonderschulen (1. bis 4. Schulstufe) | Anlage 1 |
 | 2. Lehrplan für den freikirchlichen Religionsunterricht an Hauptschulen, Neuen Mittelschulen, Volksschulen (Volksschuloberstufe), Sonderschulen (5. bis 8. Schulstufe) und der Unterstufe allgemeinbildender höherer Schulen | Anlage 2 |
-| 3. Lehrplan für den freikirchlichen Religionsunterricht an Polytechnischen Schulen, Sonderschulen (Berufsvorbereitungsjahr), der Oberstufe allgemeinbildender höherer Schulen, berufsbildenden mittleren und höheren Schulen, Bildungsanstalten für Kindergartenpädagogik und Bildungsanstalten für Sozialpädagogik | Anlage 3 |
+| 3. Lehrplan für den freikirchlichen Religionsunterricht an Polytechnischen Schulen und an der 9. Stufe der Sonderschule (Berufsvorbereitungsjahr) | Anlage 3 |
+| 4. Lehrplan für den freikirchlichen Religionsunterricht an Berufsschulen | Anlage 4 |
+| 5. Lehrplan für den freikirchlichen Religionsunterricht an mittleren und höheren Schulen (ausgenommen der Unterstufe allgemeinbildender höherer Schulen) | Anlage 5 |
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40164285","since":"2014-08-07"} -->
