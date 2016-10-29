@@ -6218,9 +6218,8 @@ Die Schule hat Bildungs- und Erziehungsaufgaben, die nicht einzelnen Unterrichts
 - – Lebenslanges Lernen als immanenter Bestandteil der Lebens- und Karriereplanung.
 **VI. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
-**1. Katholischer Religionsunterricht**
-Siehe Bekanntmachung BGBl. Nr. 701/1993.
-**2. Evangelischer Religionsunterricht**
+**1. Katholischer Religionsunterricht:**
+**Siehe die Bekanntmachung BGBl. II Nr. 298/2016 in der geltenden Fassung.2. Evangelischer Religionsunterricht**
 Siehe Bekanntmachung BGBl. Nr. 355/1985.
 **3. Islamischer Religionsunterricht**
 Siehe Bekanntmachung BGBl. II Nr. 234/2011 in der geltenden Fassung.
