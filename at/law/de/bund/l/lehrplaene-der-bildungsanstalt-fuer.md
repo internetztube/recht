@@ -47,7 +47,7 @@ Auf Grund des § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, 
 § 2. Der mit der Verordnung der Bundesministerin für Bildung, Wissenschaft und Kultur, mit der die Verordnung über den Lehrplan der Bildungsanstalt für Kindergartenpädagogik geändert wird, BGBl. II Nr. 327/2004, bekannt gemachte Lehrplan für den katholischen Religionsunterricht wird von der katholischen Kirche hinsichtlich der I. und II. Jahrgänge mit Wirksamkeit vom Ablauf des 31. August 2016 und hinsichtlich der weiteren Jahrgänge jeweils mit Wirksamkeit vom Ablauf des 31. August der Folgejahre jahrgangsweise auslaufend als nicht mehr geltend festgestellt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40186248","since":"2016-09-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40187299","since":"2016-10-29","amended_by":"BGBl. II Nr. 297/2016"} -->
 
 **Anlage 1**
 **LEHRPLAN DER BILDUNGSANSTALT FÜR ELEMENTARPÄDAGOGIK**
@@ -365,8 +365,8 @@ Die Schule hat Bildungs- und Erziehungsaufgaben, die nicht einzelnen Unterrichts
 - – Entrepreneurship Education: Aufbau von Kompetenzen und Haltungen zum unternehmerischen Denken,
 - – Lebenslanges Lernen als immanenter Bestandteil der Lebens- und Karriereplanung.
 **VI. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
-**1. Katholischer Religionsunterricht**
-Siehe Bekanntmachung BGBl. II Nr. 83/2015 in der geltenden Fassung.
+**1. Katholischer Religionsunterricht:**
+Siehe die Bekanntmachung BGBl. II Nr. 297/2016 in der geltenden Fassung.
 **2. Evangelischer Religionsunterricht**
 Siehe Bekanntmachung BGBl. II Nr. 327/2004.
 **3. Altkatholischer Religionsunterricht**
@@ -5903,7 +5903,7 @@ _____________________________
 8 Festlegung durch schulautonome Lehrplanbestimmungen (vgl. Abschnitt III).
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40186249","since":"2016-09-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40187300","since":"2016-10-29","amended_by":"BGBl. II Nr. 298/2016"} -->
 
 **Anlage 2**
 **LEHRPLAN DER BILDUNGSANSTALT FÜR SOZIALPÄDAGOGIK**
