@@ -13,12 +13,12 @@ language_status: "official"
 # Lehrpläne für den katholischen Religionsunterricht an VS, MS, Unterstufe AHS, allgemeinen Sonderschulen, im Berufsvorbereitungsjahr an Sonderschulen, Berufsschulen, BMS und BHS (einschließlich des Lehrgangs für Früherziehung inklusive des Lehrgangs für Berufstätige, einschließlich des Aufbaulehrgangs der Bildungsanstalt für Elementarpädagogik inklusive des Aufbaulehrgangs für Berufstätige und ausgenommen Bildungsanstalten für Elementarpädagogik und Sozialpädagogik sowie deren Kollegs und Sonderformen)
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40165584","since":"2014-11-12","amended_by":"BGBl. II Nr. 284/2014"} -->
+<!-- {"label":"§ 1","id":"NOR40187273","since":"2016-10-29","amended_by":"BGBl. II Nr. 296/2016"} -->
 
 § 1. Die nachstehend genannten Lehrpläne für den katholischen Religionsunterricht wurden von der Katholischen Kirche erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekannt gemacht:
 | 1. Lehrplan für den Katholischen Religionsunterricht an Hauptschulen, an Neuen Mittelschulen und an der Unterstufe allgemein bildenden höherer Schulen | Anlage 1, |
-| 2. Lehrplan für den katholischen Religionsunterricht an berufsbildenden höheren Schulen (ausgenommen den Lehrplan für Sonderformen) | Anlage 2, |
-| 3. Lehrplan für den katholischen Religionsunterricht an Sonderformen der berufsbildenden höheren Schulen (ausgenommen den Lehrplan für Kollegs) Anlage 3, |
+| 2. Lehrplan für den katholischen Religionsunterricht an berufsbildenden höheren Schulen (ausgenommen Bildungsanstalten und Sonderformen) | Anlage 2, |
+| 3. Lehrplan für den katholischen Religionsunterricht an Sonderformen der berufsbildenden höheren Schulen (ausgenommen Kollegs und Sonderformen der Bildungsanstalten) | Anlage 3, |
 | 4. Lehrplan für den katholischen Religionsunterricht an Berufsschulen | Anlage 4, |
 | 5. Lehrplan für den katholischen Religionsunterricht an einjährigen berufsbildenden mittleren Schulen | Anlage 5, |
 | 6. Lehrplan für den katholischen Religionsunterricht an zweijährigen berufsbildenden mittleren Schulen | Anlage 6, |
@@ -27,7 +27,7 @@ language_status: "official"
 | 9. Lehrplan für den katholischen Religionsunterricht an Sonderformen der berufsbildenden mittleren Schulen | Anlage 9 |
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40165585","since":"2014-11-12","amended_by":"BGBl. II Nr. 284/2014"} -->
+<!-- {"label":"§ 2","id":"NOR40187274","since":"2016-10-29","amended_by":"BGBl. II Nr. 296/2016"} -->
 
 § 2. Hinsichtlich des Wirksamwerdens der in § 1 genannten Lehrpläne wurde seitens der Katholischen Kirche folgende Festlegung getroffen:
 - 1. Anlage 1 (Lehrplan für den katholischen Religionsunterricht an Hauptschulen und an der Unterstufe allgemein bildender höherer Schulen) tritt hinsichtlich aller Schulstufen der Hauptschule und der Unterstufe der allgemein bildenden höheren Schule (5. bis 8. Stufe) mit Wirksamkeit vom 1. September 2003 an die Stelle der
@@ -38,7 +38,7 @@ bekannt gemachten Lehrpläne für den katholischen Religionsunterricht,
 - 3. Anlage 3 (Lehrplan für den katholischen Religionsunterricht an Sonderformen der berufsbildenden höheren Schulen [ausgenommen den Lehrplan für Kollegs]) in der Fassung der Bekanntmachung BGBl. II Nr. 571/2003 tritt hinsichtlich des 1. Semesters mit 1. September 2003, hinsichtlich des 2. Semesters mit 1. Februar 2004 und hinsichtlich der weiteren Semester jeweils mit 1. September bzw. mit 1. Februar der Folgejahre semesterweise aufsteigend an die Stelle der in der Bekanntmachung BGBl. Nr. 30/1984 in den Anlagen 2 und 3 bekannt gemachten Lehrpläne für den katholischen Religionsunterricht,
 - 4. Anlage 4 (Lehrplan für den katholischen Religionsunterricht an Berufsschulen) tritt hinsichtlich der 1. Klasse mit Wirksamkeit vom 1. September 2003 und hinsichtlich der weiteren Klassen jeweils mit Wirksamkeit vom 1. September der Folgejahre klassenweise aufsteigend an die Stelle des in der Verordnung BGBl. Nr. 430/1976 in der Fassung der Bekanntmachung BGBl. Nr. 181/1987 im Abschnitt II Unterabschnitt B lit. a bekannt gemachten Lehrplanes für den katholischen Religionsunterricht,
 - 5. Anlage 5 (Lehrplan für den katholischen Religionsunterricht an einjährigen berufsbildenden mittleren Schulen) jeweils in der Fassung der Bekanntmachung BGBl. II Nr. 283/2004, Anlage 6 (Lehrplan für den katholischen Religionsunterricht an zweijährigen berufsbildenden mittleren Schulen), Anlage 7 (Lehrplan für den katholischen Religionsunterricht an dreijährigen berufsbildenden mittleren Schulen), Anlage 8 (Lehrplan für den katholischen Religionsunterricht an vierjährigen berufsbildenden mittleren Schulen) und Anlage 9 (Lehrplan für den katholischen Religionsunterricht an Sonderformen der berufsbildenden mittleren Schulen) treten hinsichtlich der 1. Klasse bzw. des 1. Semesters mit 1. September 2004, hinsichtlich des 2. Semesters mit 1. Februar 2005 und hinsichtlich der weiteren Klassen bzw. Semester jeweils mit 1. September bzw. mit 1. Februar der Folgejahre klassen- bzw. semesterweise aufsteigend an die Stelle der in der Bekanntmachung BGBl. Nr. 157/1987 bekannt gemachten Lehrpläne für den katholischen Religionsunterricht.
-- 6. Anlage 2 (Lehrplan für den katholischen Religionsunterricht an berufsbildenden höheren Schulen [ausgenommen den Lehrplan für Sonderformen]), Anlage 3 (Lehrplan für den katholischen Religionsunterricht an Sonderformen der berufsbildenden höheren Schulen [ausgenommen den Lehrplan für Kollegs]), Anlage 5 (Lehrplan für den katholischen Religionsunterricht an einjährigen berufsbildenden mittleren Schulen), Anlage 6 (Lehrplan für den katholischen Religionsunterricht an zweijährigen berufsbildenden mittleren Schulen), Anlage 7 (Lehrplan für den katholischen Religionsunterricht an dreijährigen berufsbildenden mittleren Schulen), Anlage 8 (Lehrplan für den katholischen Religionsunterricht an vierjährigen berufsbildenden mittleren Schulen) und Anlage 9 (Lehrplan für den katholischen Religionsunterricht an Sonderformen der berufsbildenden mittleren Schulen), jeweils in der Fassung der Bekanntmachung BGBl. II Nr. 284/2014, treten hinsichtlich der 1. Klasse bzw. des I. Jahrganges bzw. des 1. Semesters mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt, hinsichtlich des 2. Semesters mit 1. Februar 2015 und hinsichtlich der weiteren Klassen bzw. Jahrgänge bzw. Semester jeweils mit 1. September bzw. mit 1. Februar der Folgejahre klassen- bzw. jahrgangs- bzw. semesterweise aufsteigend an die Stelle der in den Bekanntmachungen BGBl. II Nr. 571/2003 und BGBl. II Nr. 283/2004 bekannt gemachten Lehrpläne für den katholischen Religionsunterricht.
+- 6. Anlage 2 (Lehrplan für den katholischen Religionsunterricht an berufsbildenden höheren Schulen [ausgenommen Bildungsanstalten und Sonderformen]), Anlage 3 (Lehrplan für den katholischen Religionsunterricht an Sonderformen der berufsbildenden höheren Schulen [ausgenommen Kollegs und Sonderformen der Bildungsanstalten]), Anlage 5 (Lehrplan für den katholischen Religionsunterricht an einjährigen berufsbildenden mittleren Schulen), Anlage 6 (Lehrplan für den katholischen Religionsunterricht an zweijährigen berufsbildenden mittleren Schulen), Anlage 7 (Lehrplan für den katholischen Religionsunterricht an dreijährigen berufsbildenden mittleren Schulen), Anlage 8 (Lehrplan für den katholischen Religionsunterricht an vierjährigen berufsbildenden mittleren Schulen) und Anlage 9 (Lehrplan für den katholischen Religionsunterricht an Sonderformen der berufsbildenden mittleren Schulen), jeweils in der Fassung der Bekanntmachungen BGBl. II Nr. 284/2014 und 296/2016, treten hinsichtlich der 1. Klasse bzw. des I. Jahrganges bzw. des 1. Semesters mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt, hinsichtlich des 2. Semesters mit 1. Februar 2015 und hinsichtlich der weiteren Klassen bzw. Jahrgänge bzw. Semester jeweils mit 1. September bzw. mit 1. Februar der Folgejahre klassen- bzw. jahrgangs- bzw. semesterweise aufsteigend an die Stelle der in den Bekanntmachungen BGBl. II Nr. 571/2003 und BGBl. II Nr. 283/2004 bekannt gemachten Lehrpläne für den katholischen Religionsunterricht.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40165586","since":"2014-11-12","amended_by":"BGBl. II Nr. 284/2014"} -->
@@ -485,10 +485,10 @@ Zeugnisse des Christlichen in der Kultur entdecken, Feste als Unterbrechung des 
 | 4. Klasse | In das Leben der Orts- und Weltkirche Einblick gewinnen Die Entwicklung der Kirchen kennen und anderen Konfessionen begegnen | Verschiedene Formen gelebten Glaubens (Ordensgemeinschaften, Basisgemeinden, Erneuerungsbewegungen, ...) Aufgaben und Struktur der Weltkirche Das Sakrament des Ordo (Bischof, Priester, Diakon) Ökumenische Bewegung Christliche Kirchen (Besonderheiten, Gemeinsamkeiten, Trennendes) |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40165654","since":"2014-11-12","amended_by":"BGBl. II Nr. 284/2014"} -->
+<!-- {"label":"Anl. 2","id":"NOR40187275","since":"2016-10-29","amended_by":"BGBl. II Nr. 296/2016"} -->
 
 **Anlage 2**
-**Lehrplan für den Katholischen Religionsunterricht an BERUFSBILDENDEN HÖHEREN SCHULEN (ausgenommen den Lehrplan für Sonderformen)**
+**LEHRPLAN FÜR DEN KATHOLISCHEN RELIGIONSUNTERRICHT AN BERUFSBILDENDEN HÖHEREN SCHULEN (AUSGENOMMEN BILDUNGSANSTALTEN UND SONDERFORMEN)**
 **Präambel**
 Der adaptierte Lehrplan benennt Kompetenzen und ordnet diese den Themenbereichen und Einzelthemen zu. Dabei wird gewährleistet, dass die Übersetzung der bisherigen Ziele in Kompetenzen den Inhalten und Intentionen des Lehrplanes 2003 entspricht. Die Themenbereiche sind vom zweiten bis zum fünften Jahrgang auf Semester aufgeteilt.
 Dem Charakter des Lehrplans als Rahmenlehrplan entspricht, dass die Formulierung von inhaltsbezogenen Teilkompetenzen bzw. die damit verbundene thematische Schwerpunktsetzung (vgl. die im Lehrplan genannten Einzelthemen) Aufgabe der Lehrerinnen und Lehrer ist.
@@ -898,10 +898,10 @@ Tod und Auferstehung Kompetenz 1
 Persönliches Gebet, Meditation und Psalmen Kompetenz 1, Kompetenz 6, Kompetenz 7, Kompetenz 8
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40165655","since":"2014-11-12","amended_by":"BGBl. II Nr. 284/2014"} -->
+<!-- {"label":"Anl. 3","id":"NOR40187276","since":"2016-10-29","amended_by":"BGBl. II Nr. 296/2016"} -->
 
 **Anlage 3**
-**Lehrplan für den katholischen Religionsunterricht an Sonderformen der berufsbildenden höheren Schulen (ausgenommen den Lehrplan für Kollegs)**
+**LEHRPLAN FÜR DEN KATHOLISCHEN RELIGIONSUNTERRICHT AN SONDERFORMEN DER BERUFSBILDENDEN HÖHEREN SCHULEN (AUSGENOMMEN KOLLEGS UND SONDERFORMEN DER BILDUNGSANSTALTEN)**
 **1. Bildungs- und Lehraufgabe**
 Siehe Anlage 2 Z 1.
 **2. Didaktische Grundsätze**
