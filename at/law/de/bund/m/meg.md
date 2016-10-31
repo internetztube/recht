@@ -639,12 +639,12 @@ wenn die Nennfüllmenge angegeben ist und die Füllmenge den gemäß § 27 festg
 § 34. Das Bundesamt für Eich- und Vermessungswesen ist befugt, in besonderen Fällen die Tätigkeit der Eichämter selbst zu übernehmen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40167929","since":"2015-01-14","amended_by":"BGBl. I Nr. 10/2015"} -->
+<!-- {"label":"§ 35","id":"NOR40177308","since":"2016-10-31","amended_by":"BGBl. I Nr. 148/2015"} -->
 
 **Eichstellen**
 § 35. (1) Bei bestimmten, vom Bundesminister für Wissenschaft, Forschung und Wirtschaft durch Verordnung festzusetzenden Messgerätearten kann die Eichung durch eine ermächtigte Eichstelle vorgenommen werden.
 (2) Jede physische oder juristische Person oder eingetragene Personengesellschaft, die sich mit dem messtechnischen Beurteilen von Messgeräten nach Abs. 1 befasst, kann vom Bundesamt für Eich- und Vermessungswesen als Eichstelle ermächtigt werden.
-(3) Messgeräte, die zur EG-Ersteichung zugelassen sind und die Bestimmungen der entsprechenden EG-Richtlinien erfüllen, können bei der ersten Eichung durch ermächtigte Eichstellen anstatt mit dem innerstaatlichen Eichzeichen mit dem Zeichen für die EG-Ersteichung versehen werden, wenn dies im Umfang der Ermächtigung enthalten ist.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 148/2015)
 (4) Der Bundesminister für Wissenschaft, Forschung und Wirtschaft ist ermächtigt, unter Bedachtnahme auf den Stand der Wissenschaft und Technik, vergleichbare Vorschriften des Auslandes sowie Richtlinien internationaler Organisationen durch Verordnung festzulegen:
 - 1. die Rechte und Pflichten von Eichstellen;
 - 2. die Anforderungen an Eichstellen, insbesondere hinsichtlich Personal und Ausstattung;
