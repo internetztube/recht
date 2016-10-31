@@ -243,15 +243,14 @@ Das Bundesamt für Eich- und Vermessungswesen hat die Ordnungszahlen festzulegen
 /Dokumente/Bundesnormen/NOR40179553/image005.png
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40179554","since":"2016-01-30","amended_by":"BGBl. II Nr. 31/2016"} -->
+<!-- {"label":"§ 23","id":"NOR40179555","since":"2016-10-31","amended_by":"BGBl. II Nr. 31/2016"} -->
 
 § 23. Der EG-Eichstempel besteht aus dem Eichzeichen (gleichzeitig Sicherungszeichen) und dem Jahreszeichen. Diese haben folgendes Aussehen:
 - 1. Das Eichzeichen für die EG-Ersteichung besteht aus einem stilisierten „e“. Es enthält in der oberen Hälfte das Kennzeichen „A“ sowie in der unteren Hälfte die Ordnungszahlen der prüfenden Eichbehörde gemäß § 19 Abs. 2 Z 2:
-/Dokumente/Bundesnormen/NOR40179554/image001.png
+/Dokumente/Bundesnormen/NOR40179555/image001.png
 - 2. Das Jahreszeichen für die EG-Ersteichung besteht aus den beiden letzten Ziffern des Jahres der Eichung (JJ) in einer sechseckigen Umrandung:
-/Dokumente/Bundesnormen/NOR40179554/image002.png
-- 3. Eichstempel für die EG-Ersteichung von Längenmaßen, der an Stelle des Zeichens nach Z 1 und 2 verwendet werden kann:
-/Dokumente/Bundesnormen/NOR40179554/image003.png
+/Dokumente/Bundesnormen/NOR40179555/image002.png
+(Anm.: Z 3 aufgehoben durch BGBl. II Nr. 274/2006)
 
 ## § 23a
 <!-- {"label":"§ 23a","id":"NOR40179556","since":"2016-01-30","amended_by":"BGBl. II Nr. 31/2016"} -->
