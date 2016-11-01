@@ -34,7 +34,7 @@ language_status: "official"
 - 10. die Vermarkung und Vermessung der Staatsgrenzen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40181944","since":"2016-07-09","amended_by":"BGBl. I Nr. 51/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40181998","since":"2016-11-01","amended_by":"BGBl. I Nr. 51/2016"} -->
 
 § 2. (1) Unbeschadet der im Liegenschaftsteilungsgesetz, BGBl. Nr. 3/1930, im Ziviltechnikergesetz, BGBl. Nr. 146/1957, und in den Landesgesetzen in den Angelegenheiten der Bodenreform vorgesehenen Befugnisse sind die in § 1 angeführten Aufgaben von dem dem Bundesministerium für Wirtschaft, Familie und Jugend nachgeordneten Bundesamt für Eich- und Vermessungswesen und den Vermessungsämtern zu besorgen.
 (2) Das Bundesamt für Eich- und Vermessungswesen, dessen örtlicher Wirkungsbereich das gesamte Bundesgebiet umfasst, hat die in § 1 Z 1, 3 und 7 bis 10 angeführten Aufgaben zu besorgen.
@@ -43,12 +43,11 @@ language_status: "official"
 (5) Das Bundesamt für Eich- und Vermessungswesen kann nach Maßgabe der Erfordernisse der Landesvermessung vermessungstechnische Arbeiten von Ingenieurkonsulenten für Vermessungswesen durchführen lassen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40150007","since":"2014-01-01","amended_by":"BGBl. I Nr. 129/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40181945","since":"2016-11-01","amended_by":"BGBl. I Nr. 51/2016"} -->
 
-§ 3. (Abs. 1 durch Art. V Abs. 7 Z 1 EGVG mit Wirkung vom 1.1.2014 materiell derogiert.)
-(2) In den Fällen der §§ 12, 34, 38, 40 und 41 ist ein Bescheid nur zu erlassen, wenn dem Antrag der Parteien nicht oder nicht vollinhaltlich stattgegeben wird.
-(3) Verordnungen, die vom Bundesamt für Eich- und Vermessungswesen auf Grund dieses Gesetzes erlassen werden, sind in dem in elektronischer Form herauszugebenden „Amtsblatt für das Vermessungswesen“ kundzumachen und unter der Webadresse www.bev.gv.at zur Abfrage bereit zu halten. Die kundgemachten Verordnungen treten, soweit darin nicht ein späteres Inkrafttreten angeordnet ist, mit Ablauf des Tages der Freigabe zur Abfrage in Kraft.
-(4) Über Rechtsmittel gegen Bescheide der Vermessungsbehörden entscheidet das Bundesverwaltungsgericht. Über Rechtsmittel in Verfahren gemäß § 51 entscheidet das Verwaltungsgericht des Landes.
+§ 3. (1) In den Fällen der §§ 12, 34, 38, 40 und 41 ist ein Bescheid nur zu erlassen, wenn dem Antrag der Parteien nicht oder nicht vollinhaltlich stattgegeben wird.
+(2) Verordnungen, die vom Bundesamt für Eich- und Vermessungswesen auf Grund dieses Gesetzes erlassen werden, sind in dem in elektronischer Form herauszugebenden „Amtsblatt für das Vermessungswesen“ kundzumachen und unter der Webadresse www.bev.gv.at zur Abfrage bereit zu halten. Die kundgemachten Verordnungen treten, soweit darin nicht ein späteres Inkrafttreten angeordnet ist, mit Ablauf des Tages der Freigabe zur Abfrage in Kraft.
+(3) Über Rechtsmittel gegen Bescheide der Vermessungsbehörden entscheidet das Bundesverwaltungsgericht. Über Rechtsmittel in Verfahren gemäß § 51 entscheidet das Verwaltungsgericht des Landes.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40138256","since":"2012-04-25","amended_by":"BGBl. I Nr. 31/2012"} -->
@@ -93,21 +92,21 @@ language_status: "official"
 (2) Grundstücke werden durch Grundbuchsbeschluß oder im Zuge der Neuanlegung des Grundbuches neu gebildet oder gelöscht.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40100055","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
+<!-- {"label":"§ 8","id":"NOR40181946","since":"2016-11-01","amended_by":"BGBl. I Nr. 51/2016"} -->
 
 **ABSCHNITT II**
 **Der Grenzkataster**
 § 8. Der nach Katastralgemeinden angelegte Grenzkataster ist bestimmt:
 - 1. zum verbindlichen Nachweis der Grenzen der Grundstücke,
 - 2. zur Ersichtlichmachung
-  - a) der Benützungsarten,
+  - a) der Benützungsarten und weiteren Unterteilungen gemäß § 10 Abs. 2 (Nutzungen),
   - b) der Flächenausmaße,
   - c) der vermessungsbehördlich bescheinigten Änderungen des Katasters,
   - d) sonstiger Angaben zur leichteren Kenntlichmachung der Grundstücke und
 - 3. zur Ersichtlichmachung der geocodierten (raumbezogenen) Adressen der Grundstücke und der darauf befindlichen Gebäude.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40181947","since":"2016-07-09","amended_by":"BGBl. I Nr. 51/2016"} -->
+<!-- {"label":"§ 9","id":"NOR40181999","since":"2016-11-01","amended_by":"BGBl. I Nr. 51/2016"} -->
 
 § 9. (1) Der Grenzkataster besteht aus dem technischen Operat (Abs. 2), dem Grundstücksverzeichnis (Abs. 3) und dem Adressregister (§ 9a). Er ist, soweit technisch möglich, automationsunterstützt zu führen und mit dem Grundbuch zu verknüpfen (Grundstücksdatenbank).
 (2) Das technische Operat umfasst
@@ -170,17 +169,17 @@ betreffend das einzelne Haus, die Stiege, einen Pavillon ua.,
 (2) Der Bundesminister für Wissenschaft, Forschung und Wirtschaft kann mit Verordnung Mindestflächen für auszuweisende Benützungsarten festlegen sowie eine weitere Unterteilung und nähere Beschreibung der in Abs. 1 genannten Benützungsarten vornehmen. Maßgeblich sind hiefür der jeweilige Stand von Wissenschaft und Technik sowie die Erfordernisse der Wirtschaftlichkeit und der Bedürfnisse von Verwaltung und Wirtschaft.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12147439","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
+<!-- {"label":"§ 11","id":"NOR40181950","since":"2016-11-01","amended_by":"BGBl. I Nr. 51/2016"} -->
 
 § 11. (1) Die Eintragungen in den Grenzkataster sind
 - 1. Einverleibungen von Änderungen der Grenzen von Grundstücken gemäß den Grundbuchsbeschlüssen,
-- 2. Anmerkungen der Mitteilungen der Vermessungsämter an die Grundbuchsgerichte über Amtshandlungen gemäß §§ 12 und 34, der Berichtigungsverfahren gemäß § 13, der Rechtsfolgen gemäß § 31 Abs. 4 oder der gemäß § 39 erteilten Bescheinigungen und
-- 3. Ersichtlichmachungen der Flächenausmaße auf Grund der Angaben in den Plänen (§§ 37 und 43 Abs. 5) oder in Ermangelung solcher auf Grund der von den Vermessungsämtern vorzunehmenden Ermittlungen, der vorläufig festgesetzten Grundstücksnummern, der Benützungsarten und der sonstigen Angaben auf Grund von Mitteilungen der zuständigen Behörden oder in Ermangelung solcher auf Grund von Erhebungen.
+- 2. Anmerkungen der eingeleiteten Verfahren, der erteilten Bescheinigung gemäß § 39 und der Mitteilungen der Vermessungsämter an die Grundbuchsgerichte über Amtshandlungen und
+- 3. Ersichtlichmachungen der Flächenausmaße auf Grund der Angaben in den Plänen (§§ 37 und 43 Abs. 5) oder in Ermangelung solcher auf Grund der von den Vermessungsämtern vorzunehmenden Ermittlungen, der vorläufig festgesetzten Grundstücksnummern, der Benützungsarten und der sonstigen Angaben auf Grund von Mitteilungen der zuständigen Behörden oder in Ermangelung solcher auf Grund von Erhebungen sowie das Vorliegen von Zustimmungserklärungen aller Eigentümer zu einem Grenzpunkt des Grundsteuerkatasters auf Grund einer Grenzfestlegung gemäß § 41 oder § 43 Abs. 6.
 (2) Sofern sich aus Abs. 3 nichts anderes ergibt, sind die Eintragungen im Grundstücksverzeichnis vorzunehmen.
 (3) Ist eine sonstige Angabe zur leichteren Kenntlichmachung der Grundstücke in der Katastralmappe dargestellt, kann die Eintragung im Grundstücksverzeichnis entfallen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12147440","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
+<!-- {"label":"§ 12","id":"NOR40181951","since":"2016-11-01","amended_by":"BGBl. I Nr. 51/2016"} -->
 
 § 12. (1) Zwei oder mehrere Grundstücke können vereinigt werden, wenn
 - 1. sie in derselben Katastralgemeinde gelegen sind und zusammenhängen,
@@ -188,6 +187,7 @@ betreffend das einzelne Haus, die Stiege, einen Pavillon ua.,
 - 3. die Vereinigung im Interesse der Verwaltungsvereinfachung liegt und vermessungstechnische Erwägungen nicht entgegenstehen.
 (2) Wenn die im Abs. 1 Z. 1 und 3 angeführten Voraussetzungen vorliegen, hat dies das Vermessungsamt auf Antrag des Eigentümers oder von Amts wegen mit dessen Zustimmung zu beurkunden.
 (3) Die Vereinigung ist vom Grundbuchsgericht auf Grund der Beurkundung vorzunehmen, wenn die im Abs. 1 Z. 2 angeführte Voraussetzung vorliegt. Bei Beurteilung dieser Frage haben Dienstbarkeiten, die auf bestimmte räumliche Grenzen beschränkt sind (§ 12 Abs. 2 des Allgemeinen Grundbuchsgesetzes 1955, BGBl. Nr. 39), außer Betracht zu bleiben.
+(4) Es bedarf keiner Beurkundung gemäß Abs. 2, wenn im Zuge eines Plans zur grundbücherlichen Teilung gemäß § 1 des Liegenschaftsteilungsgesetzes, BGBl. Nr. 3/1930, ein ganzes Grundstück zu löschen ist.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40100057","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
@@ -200,7 +200,7 @@ betreffend das einzelne Haus, die Stiege, einen Pavillon ua.,
 Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerken. Nach erfolgter Berichtigung des Grenzkatasters ist die Anmerkung zu löschen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40181952","since":"2016-07-09","amended_by":"BGBl. I Nr. 51/2016"} -->
+<!-- {"label":"§ 14","id":"NOR40182000","since":"2016-11-01","amended_by":"BGBl. I Nr. 51/2016"} -->
 
 § 14. (1) Die Daten des Grenzkatasters sind öffentlich mit Ausnahme der in §§ 8 Z 2 lit. c, 9a Abs. 2 Z 8 und 9 sowie 9a Abs. 3 Z 6, 7 und 8 enthaltenen Angaben. Die Daten gemäß § 8 Z 2 lit. c sind nur den Vermessungsbefugten und den Behörden in Vollziehung ihrer gesetzlichen Aufgaben zur Verfügung zu stellen.
 (2) Jedermann kann zu den festgesetzten Zeiten den Grenzkataster unter Aufsicht eines Organs des Vermessungsamtes einsehen.
@@ -211,13 +211,13 @@ Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerke
 (7) Die Einsicht in die technischen Unterlagen für die Ersichtlichmachungen gemäß § 9 Abs. 2 Z 2 ist jedoch insoweit zu beschränken, als militärische Interessen dies erfordern.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12147443","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
+<!-- {"label":"§ 15","id":"NOR40181953","since":"2016-11-01","amended_by":"BGBl. I Nr. 51/2016"} -->
 
 **ABSCHNITT III**
 **Neuanlegung des Grenzkatasters**
 § 15. (1) Die Einführung des Grenzkatasters in einer Katastralgemeinde erfolgt
 - 1. durch die grundstücksweise vorzunehmende Umwandlung des Grundsteuerkatasters in einen Grenzkataster (teilweise Neuanlegung §§ 16 bis 20) oder
-- 2. durch die Neuanlegung des gesamten Grenzkatasters (allgemeine Neuanlegung §§ 21 bis 32).
+- 2. durch die Neuanlegung des Grenzkatasters in einem abgegrenzten Gebiet (allgemeine Neuanlegung §§ 21 bis 32).
 (2) Eine Neuanlegung kann nur in den Katastralgemeinden erfolgen, für die ein Festpunktfeld gemäß § 1 Z. 1 lit. a vorhanden ist.
 
 ## § 16
@@ -228,14 +228,14 @@ Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerke
 (3) Vom Inkrafttreten der Verordnung sind die Gemeinde, in der die Neuanlegung vorgenommen wird, das Amt der Landesregierung, die Ingenieurkammer (Länderkammer), die Notariatskammer (Länderkammer) und die Rechtsanwaltskammer (Länderkammer) in Kenntnis zu setzen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12147445","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
+<!-- {"label":"§ 17","id":"NOR40181954","since":"2016-11-01","amended_by":"BGBl. I Nr. 51/2016"} -->
 
 § 17. Die Umwandlung (§ 15 Abs. 1 Z. 1) erfolgt
 - 1. auf Antrag des Eigentümers gemäß § 18,
 - 2. auf Grund einer zu diesem Zwecke vorgenommenen Grenzvermessung (§ 34 Abs. 1),
 - 3. auf Grund eines Beschlusses des Grundbuchsgerichtes nach einer sonstigen Grenzvermessung hinsichtlich der Grundstücke, deren Grenzen zur Gänze von der Grenzvermessung erfaßt sind und für die eine Zustimmungserklärung der Eigentümer der angrenzenden Grundstücke zum Verlauf der Grenze beigebracht wird,
 - 4. auf Grund eines Beschlusses des Grundbuchsgerichtes oder der Neuanlegung des Grundbuches nach einem Verfahren der Agrarbehörden in den Angelegenheiten der Bodenreform hinsichtlich der Grundstücke, deren Grenzen zur Gänze von der Grenzvermessung erfaßt sind oder
-- 5. von Amts wegen im Falle des § 18a Abs. 2 und der §§ 19 und 41.
+- 5. von Amts wegen im Falle der §§ 19 und 41.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40100059","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
@@ -243,13 +243,18 @@ Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerke
 § 18. Dem Antrag auf Umwandlung gemäß § 17 Z 1 ist ein Plan einer der im § 1 Abs. 1 Z 1, 3 und 4 sowie Abs. 2 des Liegenschaftsteilungsgesetzes, BGBl. Nr. 3/1930, bezeichneten Personen oder Dienststellen, der den Voraussetzungen des § 39 Abs. 3 entspricht, anzuschließen.
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR40138261","since":"2012-05-07","amended_by":"BGBl. I Nr. 31/2012"} -->
+<!-- {"label":"§ 18a","id":"NOR40181955","since":"2016-11-01","amended_by":"BGBl. I Nr. 51/2016"} -->
 
-§ 18a. (1) Die Eigentümer der angrenzenden Grundstücke, für die keine Zustimmungserklärung beigebracht worden ist, sind von der beabsichtigten Umwandlung gemäß § 17 Z. 1 oder 3, unter Anschluß einer Belehrung über die Rechtsfolgen der Umwandlung, in Kenntnis zu setzen.
-(2) Werden innerhalb von vier Wochen keine Einwendungen gegen den Grenzverlauf erhoben, so gelten die im Plan dargestellten Grenzen als anerkannt und ist die Umwandlung vorzunehmen.
-(3) Werden solche Einwendungen erhoben, so ist
-- 1. der Antrag gemäß § 17 Z. 1 zurückzuweisen,
-- 2. im Falle des § 17 Z. 3 die Eintragung im Grundsteuerkataster vorzunehmen.
+§ 18a. (1) Sind bei Anträgen gemäß § 17 Z 1 nicht alle Zustimmungserklärungen im Protokoll gemäß § 43 Abs. 6 beigebracht worden, so hat das zuständige Vermessungsamt ein Ermittlungsverfahren zum Zwecke der Erlangung fehlender Zustimmungen zum Grenzverlauf einzuleiten.
+(2) Können im Zuge des Ermittlungsverfahrens die fehlenden Zustimmungserklärungen nicht erlangt werden, so sind mit Einverständnis des Antragstellers zur Fortführung des Verfahrens jene Eigentümer, die für die Grenzfestlegung erforderlich sind, zu einer Grenzverhandlung zu laden. Die Bestimmungen der §§ 24 bis 28 Abs. 1 sind anzuwenden.
+(3) Das Vermessungsamt hat die Niederschrift mit dem Ergebnis der Grenzverhandlung zusammen mit einer planlichen Darstellung und den Koordinaten der vermessenen Grenzpunkte dem Antragsteller zur Überarbeitung durch den Planverfasser zuzustellen. In der Folge hat der Antragsteller dem Vermessungsamt den überarbeiteten Plan zu übergeben, der das Ergebnis der Grenzverhandlung oder eines rechtskräftig abgeschlossenen Gerichtsverfahrens zu enthalten hat.
+(4) Das Vermessungsamt hat die Grenzverhandlungen gemäß Abs. 2 innerhalb von sechs Monaten nach Antragstellung durchzuführen.
+(5) Sofern der Antragsteller sein Einverständnis zur Fortführung des Verfahrens gemäß Abs. 2 nicht erteilt, ist der Antrag auf Umwandlung zurückzuweisen.
+
+## § 18b
+<!-- {"label":"§ 18b","id":"NOR40181970","since":"2016-11-01","amended_by":"BGBl. I Nr. 51/2016"} -->
+
+§ 18b. Werden Pläne gemäß § 35 Abs. 2 Z 2 zur Bescheinigung gemäß § 39 vorgelegt und können die für die verbindliche Festlegung des Grenzverlaufes erforderlichen Zustimmungserklärungen im Protokoll gemäß § 43 Abs. 6 nicht beigebracht werden, so ist das Verfahren gemäß § 39 mit Bescheid auszusetzen und gemäß § 18a vorzugehen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12147448","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
@@ -257,9 +262,10 @@ Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerke
 § 19. Sind alle an ein Grundstück angrenzenden Grundstücke bereits im Grenzkataster enthalten, so hat das Vermessungsamt die Umwandlung hinsichtlich dieses Grundstückes von Amts wegen vorzunehmen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40100060","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
+<!-- {"label":"§ 20","id":"NOR40181956","since":"2016-11-01","amended_by":"BGBl. I Nr. 51/2016"} -->
 
-§ 20. Die Umwandlung ist mit Bescheid zu verfügen und nach Eintritt der Rechtskraft desselben im Grundstücksverzeichnis einzutragen. In den Fällen des § 17 Z 3 und 4 erfolgt die Umwandlung erst nach grundbücherlicher Durchführung des Planes.
+§ 20. (1) Die Umwandlung ist mit Bescheid zu verfügen und nach Eintritt der Rechtskraft desselben im Grundstücksverzeichnis einzutragen. In den Fällen des § 17 Z 3 erfolgt die Umwandlung erst nach grundbücherlicher Durchführung des Planes.
+(2) Die Umwandlung erfolgt bei Agrarverfahren gemäß § 17 Z 4 auf Grund des rechtskräftigen Zusammenlegungsplanes gemäß § 10 Abs. 4 des Flurverfassungs-Grundsatzgesetzes 1951, BGBl. Nr. 103/1951, oder des rechtskräftigen Flurbereinigungsplanes gemäß § 50 Abs. 1 Z 5 des Flurverfassungs-Grundsatzgesetzes 1951 mit Verordnung des Bundesamtes für Eich- und Vermessungswesen, welche erst nach grundbücherlicher Durchführung des Planes erlassen wird. § 31 Abs. 3 ist anzuwenden.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12147450","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
@@ -269,9 +275,9 @@ Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerke
 - 2. zur Wiederherstellung eines vernichteten oder unbrauchbar gewordenen Grenzkatasters.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12147451","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
+<!-- {"label":"§ 22","id":"NOR40181957","since":"2016-11-01","amended_by":"BGBl. I Nr. 51/2016"} -->
 
-§ 22. (1) Das Verfahren zur allgemeinen Neuanlegung ist vom Bundesamt für Eich- und Vermessungswesen anzuordnen.
+§ 22. (1) Das Verfahren zur allgemeinen Neuanlegung ist vom Bundesamt für Eich- und Vermessungswesen anzuordnen. In der Verordnung ist die Gebietsabgrenzung durch die Anführung der Nummern der einbezogenen Grundstücke oder die Nennung der gesamten Katastralgemeinde eindeutig zu bestimmen.
 (2) Die Verordnung ist im „Amtsblatt für das Vermessungswesen“ kundzumachen. Sie tritt am Tage nach ihrer Verlautbarung in Kraft.
 (3) Vom Inkrafttreten der Verordnung sind die Gemeinde, in der die Neuanlegung vorgenommen wird, das Amt der Landesregierung, die Ingenieurkammer (Länderkammer), die Notariatskammer (Länderkammer) und die Rechtsanwaltskammer (Länderkammer) in Kenntnis zu setzen.
 (4) Während der Dauer des Verfahrens geht die Zuständigkeit für die in § 1 Z. 5 und 6 angeführten Aufgaben auf das Bundesamt für Eich- und Vermessungswesen über.
@@ -358,6 +364,11 @@ Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerke
 - 1. Für bereits im Grenzkataster enthaltene Grundstücke haben die Grenzverhandlungen gemäß §§ 24 bis 26 und die Vermessung gemäß § 27 zu entfallen; anstelle der Niederschriften und der Vermessungen treten die Angaben des Grenzkatasters.
 - 2. Für Grenzen zwischen den in der Z. 1 angeführten und den anderen Grundstücken haben die Festlegungen (§ 25 Abs. 1) zu entfallen; an ihre Stelle treten die Angaben des Grenzkatasters.
 
+## § 32b
+<!-- {"label":"§ 32b","id":"NOR40181972","since":"2016-11-01","amended_by":"BGBl. I Nr. 51/2016"} -->
+
+§ 32b. Abschreibungen von Trennstücken eines im Grenzkataster einverleibten Grundstückes und Zuschreibungen zu Grundstücken des Grundsteuerkatasters sind in den Fällen des § 15 des Liegenschaftsteilungsgesetzes sowie bei Trennstücken, deren Fläche 50 m2 nicht übersteigt, zulässig.
+
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12147463","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
 
@@ -385,14 +396,14 @@ Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerke
 - 2. wenn sowohl im Grenzkataster als auch im Grundsteuerkataster enthaltene Grundstücke betroffen werden, überdies eine Grenzverhandlung gemäß §§ 24 bis 26 insoweit, als dies zur Festlegung der über den bisherigen Umfang hinausgehenden Grenzen der im Grenzkataster enthaltenen Grundstücke erforderlich ist.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40181958","since":"2016-07-09","amended_by":"BGBl. I Nr. 51/2016"} -->
+<!-- {"label":"§ 36","id":"NOR40181982","since":"2016-11-01","amended_by":"BGBl. I Nr. 51/2016"} -->
 
 § 36. (1) Die Vermessungen in den Katastralgemeinden, in denen ein Neuanlegungsverfahren angeordnet oder abgeschlossen worden ist, sind unter Anschluß an das Festpunktfeld derart vorzunehmen, daß die Lage der Grenzpunkte durch Zahlenangaben gesichert und der Grenzverlauf in der Katastralmappe darstellbar ist.
 (2) Für die Vermessungen in den übrigen Katastralgemeinden ist der Abs. 1 mit der Maßgabe anzuwenden, daß anstelle des Anschlusses an das Festpunktfeld seit ihrer letzten Vermessung unverändert gebliebene Punkte in die Vermessung einzubeziehen sind.
 (3) Die näheren Vorschriften über die Vermessungen gemäß Abs. 1 und 2 sowie über die Fehlergrenzen erläßt nach dem jeweiligen Stand der Wissenschaft und der Technik sowie den Erfordernissen der Wirtschaftlichkeit im Hinblick auf Bodenwert und technische Gegebenheiten der Bundesminister für Wissenschaft, Forschung und Wirtschaft durch Verordnung.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40181959","since":"2016-07-09","amended_by":"BGBl. I Nr. 51/2016"} -->
+<!-- {"label":"§ 37","id":"NOR40181983","since":"2016-11-01","amended_by":"BGBl. I Nr. 51/2016"} -->
 
 § 37. (1) Pläne im Sinne des § 35 haben zu enthalten
 - 1. das Datum der Vermessung und der Planausfertigung,
@@ -414,7 +425,7 @@ Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerke
 (3) Die Abgrenzungen der Benützungsarten sind so zu vermessen, daß sie in der Katastralmappe lagerichtig darstellbar sind.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40181960","since":"2016-07-09","amended_by":"BGBl. I Nr. 51/2016"} -->
+<!-- {"label":"§ 39","id":"NOR40182124","since":"2016-11-01","amended_by":"BGBl. I Nr. 51/2016"} -->
 
 § 39. (1) Pläne der im § 1 Abs. 1 Z 1, 3 und 4 sowie Abs. 2 des Liegenschaftsteilungsgesetzes bezeichneten Personen oder Dienststellen bedürfen zu ihrer grundbücherlichen Durchführung einer Bescheinigung des Vermessungsamtes, die innerhalb von 18 Monaten vor dem Einlangen des Antrages auf Verbücherung beim Grundbuchsgericht erteilt worden ist.
 (2) Diese Pläne sind beim Vermessungsamt in automationsunterstützter Form einzubringen und mit einem elektronischen Zeitstempel zu versehen. Pläne von Ingenieurkonsulenten für Vermessungswesen sind direkt aus dem Urkundenarchiv der Ziviltechniker gemäß § 16 Abs. 8 des Ziviltechnikergesetzes 1993, BGBl. Nr. 156/1994, zu übermitteln.
@@ -428,11 +439,11 @@ Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerke
 (5) Die Pläne und die Bescheinigungen sind in das Geschäftsregister aufzunehmen und nach Rechtskraft der Bescheinigung gemeinsam mit der Trennstücktabelle dem Grundbuch im Wege der automationsunterstützten Datenverarbeitung zur Verfügung zu stellen. Eine Bestätigung der Rechtskraft des Planbescheinigungsbescheides ist nicht erforderlich.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12147470","since":"1969-01-01"} -->
+<!-- {"label":"§ 40","id":"NOR40181961","since":"2016-11-01","amended_by":"BGBl. I Nr. 51/2016"} -->
 
-§ 40. (1) Auf Antrag des Eigentümers ist die Wiederherstellung von streitigen Grenzen auf Grund der Unterlagen des Grenzkatasters innerhalb zweier Jahre ab Antragstellung vorzunehmen.
+§ 40. (1) Auf Antrag des Eigentümers ist die Wiederherstellung von streitigen Grenzen auf Grund der Unterlagen des Grenzkatasters innerhalb eines Jahres ab Antragstellung vorzunehmen.
 (2) Zur Amtshandlung sind die beteiligten Eigentümer zu laden.
-(3) Die wiederhergestellte Grenze ist vom Antragsteller während der Amtshandlung in der Weise zu kennzeichnen, wie sie § 845 des allgemeinen bürgerlichen Gesetzbuches vorsieht.
+(3) Die wiederhergestellte Grenze ist vom Antragsteller während der Amtshandlung in der Weise zu kennzeichnen, wie sie § 845 des allgemeinen bürgerlichen Gesetzbuches vorsieht. Kommt der Antragsteller der Kennzeichnungspflicht nicht nach, so ist die Kennzeichnung von Amts wegen vorzunehmen.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12147471","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
@@ -445,7 +456,7 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 (3) Bei Grenzvermessungen gemäß Abs. 1 Z. 1 ist hinsichtlich der Grundstücke, deren Grenzen zur Gänze von der Grenzvermessung erfaßt worden sind, der Grundsteuerkataster von Amts wegen in den Grenzkataster umzuwandeln.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40138270","since":"2012-05-07","amended_by":"BGBl. I Nr. 31/2012"} -->
+<!-- {"label":"§ 43","id":"NOR40181962","since":"2016-11-01","amended_by":"BGBl. I Nr. 51/2016"} -->
 
 **ABSCHNITT V**
 **Sonderbestimmungen für Vermessungsbefugte**
@@ -457,14 +468,15 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 (3) Für die Schadloshaltung gemäß § 1323 des allgemeinen bürgerlichen Gesetzbuches für Schäden, die durch Arbeiten nach Abs. 1 entstehen, haben die Bestimmungen des § 5 Anwendung zu finden.
 (4) Vermessungen für die in den §§ 34, 35 und 52 Z 5 angeführten Zwecke sind gemäß § 36 durchzuführen.
 (5) Die Pläne über Vermessungen nach Abs. 4 haben neben den in § 37 angeführten Angaben einen Hinweis auf die Berechtigung des Planverfassers zu enthalten. Werden von einer Teilung sowohl im Grenzkataster als auch im Grundsteuerkataster enthaltene Grundstücke betroffen, so ist der Plan derart anzulegen, dass sämtliche Grenzen der ersteren festgelegt sind.
-(6) Sind von Plänen über Vermessungen nach Abs. 4 Grundstücke betroffen, die noch nicht im Grenzkataster enthalten sind, so ist ein beurkundetes Protokoll über die Festlegung des Grenzverlaufes anzuschließen. Wenn die Unterschriften der Eigentümer der angrenzenden Grundstücke zum Verlauf der Grenze dieser Grundstücke (Zustimmungserklärungen) nicht zu erlangen waren, hat das Protokoll eine Erklärung des Planverfassers hierüber unter Angabe der Namen und Adressen der betreffenden Eigentümer zu enthalten. Bei Mappenberichtigungen hat das Protokoll überdies die Erklärung der Eigentümer zu enthalten, dass der Grenzverlauf seit der letzten Vermessung unverändert geblieben ist.
+(6) Sind von Plänen über Vermessungen nach Abs. 4 Grundstücke betroffen, die noch nicht im Grenzkataster enthalten sind, so ist ein beurkundetes Protokoll über die Festlegung des Grenzverlaufs mit den Unterschriften der Eigentümer der angrenzenden und der betroffenen Grundstücke anzuschließen (Zustimmungserklärungen). Wenn diese Zustimmungen nicht zu erlangen waren, hat das Protokoll eine Erklärung des Planverfassers hierüber unter Angabe der Namen und Adressen der betreffenden Eigentümer zu enthalten. Für bereits im Grenzkataster enthaltene Grenzen ist eine Zustimmung nicht mehr erforderlich. Bei Mappenberichtigungen hat das Protokoll überdies die Erklärung der Eigentümer zu enthalten, dass der Grenzverlauf seit der letzten Vermessung unverändert geblieben ist, oder dem Eigentümer kein anderer Grenzverlauf bekannt ist.
+(7) Bei Plänen in Verfahren der Agrarbehörden in den Angelegenheiten der Bodenreform ersetzt ein rechtskräftiger Bescheid der Agrarbehörde, der die betreffende Grenze festlegt, ein beurkundetes Protokoll.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40100064","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
+<!-- {"label":"§ 44","id":"NOR40181963","since":"2016-11-01","amended_by":"BGBl. I Nr. 51/2016"} -->
 
 **ABSCHNITT VI**
 **Mitwirkung der Behörden**
-§ 44. (1) Die Gerichte sowie die sonstigen Behörden, Ämter und Dienststellen der Gebietskörperschaften sind verpflichtet, alle Wahrnehmungen oder ihnen zugekommenen Meldungen über Änderungen der Benützungsarten und deren Abgrenzungen dem Vermessungsamt mitzuteilen und ihnen zugekommene planliche Unterlagen hierüber zu übermitteln.
+§ 44. (1) Die Gerichte sind verpflichtet, Entscheidungen über festgelegte Grundstücksgrenzen dem Vermessungsamt mitzuteilen. Sonstige Behörden, Ämter und Dienststellen der Gebietskörperschaften sind verpflichtet, alle Wahrnehmungen oder ihnen zugekommene Meldungen über Änderungen der Benützungsarten und deren Abgrenzungen dem Vermessungsamt mitzuteilen und ihnen zugekommene planliche Unterlagen hierüber zu übermitteln.
 (2) Die Gemeinden haben dem Adressregister die in § 9a Abs. 2 Z 1 bis 8 und die in § 9a Abs. 3 Z 1 bis 5 und 8 genannten Adressdaten zu melden; die in § 9a Abs. 2 Z 9 und in § 9a Abs. 3 Z 6, 7 und 9 bezeichneten Angaben können von den Gemeinden zusätzlich gemacht werden. Die Meldung hat jeweils umgehend nach der Vergabe oder Änderung einer Adresse im Sinne des § 9a Abs. 1 zu erfolgen. Für die Meldung ist die gemäß § 5 GWR-Gesetz unentgeltlich zur Verfügung gestellte Adress-GWR-Online-Applikation, beziehungsweise die darin enthaltene Datenschnittstelle zu verwenden. Durch die Meldung sind alle bundesgesetzlichen Meldepflichten der Gemeinden, die die bloße Zurverfügungstellung von authentischen Adressdaten im Sinne des § 9a betrifft, erfüllt.
 
 ## § 45
@@ -532,7 +544,7 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 (4) In den Fällen der Abs. 1 und 2 steht dem Bundesamt für Eich- und Vermessungswesen gegen den Bescheid der Verwaltungsstrafbehörde das Rechtsmittel der Beschwerde an das Verwaltungsgericht des Landes zu.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40100070","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
+<!-- {"label":"§ 52","id":"NOR40181967","since":"2016-11-01","amended_by":"BGBl. I Nr. 51/2016"} -->
 
 **ABSCHNITT XI**
 **Übergangsbestimmungen**
@@ -543,6 +555,7 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 - 4. Die Vereinigung von im Grundsteuerkataster enthaltenen Grundstücken mit jenen des Grenzkatasters gemäß § 12 ist ausgeschlossen.
 - 5. Ergibt sich, daß die Darstellung des Grenzverlaufes eines Grundstückes in der Katastralmappe mit dem seit der letzten Vermessung unverändert gebliebenen Grenzverlauf dieses Grundstückes in der Natur nicht übereinstimmt, so ist die Berichtigung der Katastralmappe von Amts wegen vorzunehmen.
 - 6. Wird vom zuständigen Gericht auf Grund eines Verfahrens zur Grenzerneuerung oder Grenzberichtigung gemäß § 850 des allgemeinen bürgerlichen Gesetzbuches ein Plan übermittelt, so ist die Berichtigung des Grundsteuerkatasters von Amts wegen vorzunehmen.
+- 7. Ergibt sich auf Grund der vorhandenen Behelfe oder neuer technischer Unterlagen, dass die Darstellung des Grenzverlaufes eines oder mehrerer Grundstücke im Zuge der Anlegung der digitalen Katastralmappe nicht entsprechend den vorhandenen Unterlagen erfolgte, so ist diese von Amts wegen zu verbessern.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12147483","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
@@ -618,3 +631,8 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 § 59. (1) Mit der Vollziehung dieses Bundesgesetzes mit Ausnahme der §§ 12 Abs. 3, 25 Abs. 4, 49, 50, 53 bis 56 und 58 ist der Bundesminister für Wissenschaft, Forschung und Wirtschaft, hinsichtlich des § 9a Abs. 3 Z 4 und des § 44 Abs. 2 im Einvernehmen mit dem Bundeskanzler, hinsichtlich des § 1 Z 10, des § 9 Abs. 7 und des § 9a Abs. 2 Z 8 und Abs. 3 Z 8 und 9 im Einvernehmen mit dem Bundesminister für Inneres, hinsichtlich der §§ 46 bis 48 im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich der §§ 5 Abs. 1, 3 und 4, 7, 9 Abs.1, 4 und 5, 39, 43 Abs. 3, 44 Abs. 1, 45, 47 Abs. 3 und 52 im Einvernehmen mit der Bundesministerin für Justiz und hinsichtlich des § 14 Abs. 7 im Einvernehmen mit dem Bundesminister für Landesverteidigung und Sport betraut.
 (2) Mit der Vollziehung der §§ 12 Abs. 3, 25 Abs. 4, 49, 50 und 53 bis 56 ist der Bundesminister für Justiz, hinsichtlich des § 53 Z 2, soweit es sich um die Gebührenbefreiung handelt, im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 (3) Mit der Vollziehung des § 58 ist der Bundesminister für Finanzen betraut.
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR40182004","since":"2016-11-01","amended_by":"BGBl. I Nr. 51/2016"} -->
+
+§ 60. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
