@@ -36,7 +36,7 @@ language_status: "official"
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40181998","since":"2016-11-01","amended_by":"BGBl. I Nr. 51/2016"} -->
 
-§ 2. (1) Unbeschadet der im Liegenschaftsteilungsgesetz, BGBl. Nr. 3/1930, im Ziviltechnikergesetz, BGBl. Nr. 146/1957, und in den Landesgesetzen in den Angelegenheiten der Bodenreform vorgesehenen Befugnisse sind die in § 1 angeführten Aufgaben von dem dem Bundesministerium für Wirtschaft, Familie und Jugend nachgeordneten Bundesamt für Eich- und Vermessungswesen und den Vermessungsämtern zu besorgen.
+§ 2. (1) Unbeschadet der im Liegenschaftsteilungsgesetz, BGBl. Nr. 3/1930, im Ziviltechnikergesetz 1993 – ZTG, BGBl. Nr. 156/1994, und in den Landesgesetzen in den Angelegenheiten der Bodenreform vorgesehenen Befugnisse sind die in § 1 angeführten Aufgaben von dem dem Bundesministerium für Wissenschaft, Forschung und Wirtschaft nachgeordneten Bundesamt für Eich- und Vermessungswesen und den Vermessungsämtern zu besorgen.
 (2) Das Bundesamt für Eich- und Vermessungswesen, dessen örtlicher Wirkungsbereich das gesamte Bundesgebiet umfasst, hat die in § 1 Z 1, 3 und 7 bis 10 angeführten Aufgaben zu besorgen.
 (3) Die dem Bundesamt für Eich- und Vermessungswesen nachgeordneten Vermessungsämter haben die übrigen in § 1 angeführten Aufgaben zu besorgen.
 (4) Die Errichtung, die Auflassung und den Sprengel der Vermessungsämter hat der Bundesminister für Wissenschaft, Forschung und Wirtschaft nach Maßgabe der Erfordernisse der Landesvermessung durch Verordnung zu bestimmen.
@@ -113,7 +113,7 @@ language_status: "official"
 - 1. die technischen Unterlagen zur Lagebestimmung der Festpunkte und der Grenzen der Grundstücke,
 - 2. die technischen Unterlagen für die Ersichtlichmachungen,
 - 3. die Katastralmappe, die zur Darstellung der Festpunkte, der Grenzen der Grundstücke, der Abgrenzungen der Benützungsabschnitte (Flächen gleicher Benützungsart) und allfälliger weiterer Angaben zur leichteren Kenntlichmachung der Grundstücke bestimmt ist und
-- 4. das Geschäftsregister, in dem die Trennstücktabellen und alle für die Geschäftsfälle relevanten Urkunden, geordnet nach Geschäftsfallnummern, enthalten sind. Der gespeicherte Dateninhalt gilt bis zum Nachweis des Gegenteils als ein Original der gespeicherten Urkunde.
+- 4. das Geschäftsregister, in dem die Trennstücktabellen und alle für die Geschäftsfälle relevanten Urkunden, geordnet nach Geschäftsfallnummern, enthalten sind. Die im Geschäftsregister gespeicherten Urkunden gelten bis zum Nachweis des Gegenteils als Originale.
 (3) Das Grundstücksverzeichnis enthält für jedes Grundstück
 - 1. die Grundstücksnummer,
 - 2. die Benützungsarten der Benützungsabschnitte,
@@ -202,7 +202,7 @@ Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerke
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40182000","since":"2016-11-01","amended_by":"BGBl. I Nr. 51/2016"} -->
 
-§ 14. (1) Die Daten des Grenzkatasters sind öffentlich mit Ausnahme der in §§ 8 Z 2 lit. c, 9a Abs. 2 Z 8 und 9 sowie 9a Abs. 3 Z 6, 7 und 8 enthaltenen Angaben. Die Daten gemäß § 8 Z 2 lit. c sind nur den Vermessungsbefugten und den Behörden in Vollziehung ihrer gesetzlichen Aufgaben zur Verfügung zu stellen.
+§ 14. (1) Die Daten des Grenzkatasters sind öffentlich mit Ausnahme der in §§ 8 Z 2 lit. c, 9a Abs. 2 Z 8 und 9 sowie 9a Abs. 3 Z 6, 7 und 8 enthaltenen Angaben. Die Daten gemäß § 8 Z 2 lit. c sind nur den von der Teilung betroffenen Grundstückseigentümern, den Vermessungsbefugten und den Behörden in Vollziehung ihrer gesetzlichen Aufgaben zur Verfügung zu stellen.
 (2) Jedermann kann zu den festgesetzten Zeiten den Grenzkataster unter Aufsicht eines Organs des Vermessungsamtes einsehen.
 (3) Die Einsicht hinsichtlich der in der Grundstücksdatenbank geführten Bestandteile des Grenzkatasters ist durch die Ausfertigung von Auszügen zu gewähren und erstreckt sich auch auf Angaben des Grenzkatasters, deren Führung anderen Vermessungsämtern obliegt. Auf Verlangen sind kurze Mitteilungen über Angaben des Grenzkatasters mündlich zu erteilen; statt dessen kann auch die Einsicht in Auszüge oder mit Hilfe geeigneter technischer Vorrichtungen gewährt werden.
 (4) Nach Maßgabe der technischen und personellen Möglichkeiten ist jedermann befugt, in den Grenzkataster mittels automationsunterstützter Datenverarbeitung unmittelbar Einsicht zu nehmen.
@@ -398,7 +398,7 @@ Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerke
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40181982","since":"2016-11-01","amended_by":"BGBl. I Nr. 51/2016"} -->
 
-§ 36. (1) Die Vermessungen in den Katastralgemeinden, in denen ein Neuanlegungsverfahren angeordnet oder abgeschlossen worden ist, sind unter Anschluß an das Festpunktfeld derart vorzunehmen, daß die Lage der Grenzpunkte durch Zahlenangaben gesichert und der Grenzverlauf in der Katastralmappe darstellbar ist.
+§ 36. (1) Die Vermessungen sind unter Anschluss an das Festpunktfeld derart vorzunehmen, dass die Lage der Grenzpunkte durch Zahlenangaben gesichert und der Grenzverlauf in der Katastralmappe darstellbar ist.
 (2) Für die Vermessungen in den übrigen Katastralgemeinden ist der Abs. 1 mit der Maßgabe anzuwenden, daß anstelle des Anschlusses an das Festpunktfeld seit ihrer letzten Vermessung unverändert gebliebene Punkte in die Vermessung einzubeziehen sind.
 (3) Die näheren Vorschriften über die Vermessungen gemäß Abs. 1 und 2 sowie über die Fehlergrenzen erläßt nach dem jeweiligen Stand der Wissenschaft und der Technik sowie den Erfordernissen der Wirtschaftlichkeit im Hinblick auf Bodenwert und technische Gegebenheiten der Bundesminister für Wissenschaft, Forschung und Wirtschaft durch Verordnung.
 
@@ -407,7 +407,7 @@ Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerke
 
 § 37. (1) Pläne im Sinne des § 35 haben zu enthalten
 - 1. das Datum der Vermessung und der Planausfertigung,
-- 2. sofern die Vermessung länger als zwei Jahre zurückliegt, eine Erklärung, dass der dargestellte Grenzverlauf mit dem Naturstand übereinstimmt,
+- 2. sofern die Vermessung länger als zwei Jahre zurückliegt, eine Erklärung, dass der dargestellte Grenzverlauf mit dem Naturstand übereinstimmt, wobei die Erklärung auch auf einer Beilage zum Plan erfolgen kann,
 - 3. Angaben über die Art der Kennzeichnung der Grenzen,
 - 4. im Falle von Veränderungen eine Gegenüberstellung des Katasterstandes unter Berücksichtigung der angemerkten Geschäftsfälle und des Standes nach der Vermessung, wobei die vom Vermessungsamt vorläufig festgesetzten Grundstücksnummern anzugeben sind,
 - 5. die vermessungstechnischen Angaben zur Lagebestimmung der von der Vermessung betroffenen Grenzen und
@@ -432,7 +432,7 @@ Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerke
 (3) Die Bescheinigung ist zu erteilen, wenn
 - 1. der Plan den Voraussetzungen des § 37 und der dazu erlassenen Verordnung sowie des § 43 Abs. 4, 5 und 6 entspricht,
 - 2. eine Erklärung gemäß § 37 Abs. 1 Z 2 zum Zeitpunkt des Einlangens des Antrages beim Vermessungsamt nicht älter als drei Monate ist und
-(Anm.: Z 3 tritt mit 1.11.2016 in Kraft)
+- 3. der Plan auf den bisherigen Angaben des Grenz- oder Grundsteuerkatasters aufbaut und im Grenz- oder Grundsteuerkataster durchführbar ist.
 (4) Die Bescheinigung umfasst
 - 1. die Festsetzung der für die grundbücherliche Durchführung erforderlichen Grundstücksnummern und
 - 2. erforderlichenfalls die Bedingung, dass ein angemerkter Plan (Vorausplan) oder Anmeldungsbogen vorab grundbücherlich durchgeführt werden muss.
