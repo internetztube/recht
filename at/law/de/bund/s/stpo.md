@@ -560,12 +560,12 @@ aufzuheben.
 - 12. Übersetzungshilfe zu erhalten (§ 56).
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40153713","since":"2014-01-01","amended_by":"BGBl. I Nr. 195/2013"} -->
+<!-- {"label":"§ 50","id":"NOR40181022","since":"2016-11-01","amended_by":"BGBl. I Nr. 26/2016"} -->
 
 **Rechtsbelehrung**
 § 50. (1) Jeder Beschuldigte ist durch die Kriminalpolizei oder die Staatsanwaltschaft sobald wie möglich über das gegen ihn geführte Ermittlungsverfahren und den gegen ihn bestehenden Tatverdacht sowie über seine wesentlichen Rechte im Verfahren (§§ 49, 164 Abs. 1) zu informieren. Sobald die dem Ermittlungsverfahren zu Grunde liegenden Tatsachen an sich oder in Verbindung mit neu hervorgetretenen Umständen den Verdacht der Begehung einer anderen oder einer weiteren strafbaren Handlung begründen, ist der Beschuldigte auch über diese geänderten Gesichtspunkte des gegen ihn bestehenden Tatverdachts zu informieren. Dies darf nur so lange unterbleiben als besondere Umstände befürchten lassen, dass ansonsten der Zweck der Ermittlungen gefährdet wäre, insbesondere weil Ermittlungen oder Beweisaufnahmen durchzuführen sind, deren Erfolg voraussetzt, dass der Beschuldigte keine Kenntnis von den gegen ihn geführten Ermittlungen hat.
 (2) Die Rechtsbelehrung ist in einer Sprache, die der Beschuldigte versteht, und in einer verständlichen Art und Weise zu erteilen, wobei besondere persönliche Bedürfnisse zu berücksichtigen sind.
-(3) Der Umstand der erteilten oder ergänzten Belehrung des Beschuldigten ist schriftlich festzuhalten (§§ 95 und 96).
+(3) Der Umstand der erteilten oder ergänzten Belehrung des Beschuldigten sowie eines Verzichts auf ein Recht des Beschuldigten ist schriftlich festzuhalten (§§ 95 und 96).
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40050510","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -641,10 +641,10 @@ aufzuheben.
 (4) Für einen Minderjährigen und eine Person, der ein Sachwalter bestellt wurde, kann der gesetzliche Vertreter selbst gegen ihren Willen einen Verteidiger bevollmächtigen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40050518","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 59","id":"NOR40181024","since":"2016-11-01","amended_by":"BGBl. I Nr. 26/2016"} -->
 
-§ 59. (1) Dem festgenommenen Beschuldigten ist zu ermöglichen, Kontakt mit einem Verteidiger aufzunehmen und ihn zu bevollmächtigen. Dieser Kontakt darf vor Einlieferung des Beschuldigten in die Justizanstalt überwacht werden und auf das für die Erteilung der Vollmacht und eine allgemeine Rechtsauskunft notwendige Ausmaß beschränkt werden, soweit dies erforderlich erscheint, um eine Beeinträchtigung der Ermittlungen oder von Beweismitteln abzuwenden.
-(2) Der Beschuldigte kann sich mit seinem Verteidiger verständigen, ohne dabei überwacht zu werden. Wird jedoch der Beschuldigte auch wegen Verabredungs- oder Verdunkelungsgefahr angehalten und ist auf Grund besonderer, schwer wiegender Umstände zu befürchten, dass der Kontakt mit dem Verteidiger zu einer Beeinträchtigung von Beweismitteln führen könnte, so kann die Staatsanwaltschaft, vor Einlieferung des Beschuldigten in die Justizanstalt auch die Kriminalpolizei, die Überwachung des Kontakts mit dem Verteidiger anordnen. Die Überwachung darf in jedem Fall nur mit Kenntnis des Beschuldigten und des Verteidigers sowie längstens für eine Dauer von zwei Monaten ab Festnahme erfolgen; nach Einbringen der Anklage gegen den Beschuldigten ist sie jedenfalls zu beenden.
+§ 59. (1) Dem festgenommenen Beschuldigten ist zu ermöglichen, Kontakt mit einem Verteidiger aufzunehmen und ihn zu bevollmächtigen. Der Kontakt mit dem Verteidiger darf bis zur Einlieferung des Beschuldigten in die Justizanstalt auf das für die Erteilung der Vollmacht und eine allgemeine Rechtsauskunft notwendige Ausmaß beschränkt werden, soweit aufgrund besonderer Umstände eine sofortige Vernehmung oder andere unverzügliche Ermittlungen unbedingt notwendig erscheinen, um eine erhebliche Beeinträchtigung der Ermittlungen oder von Beweismitteln abzuwenden. In diesem Fall ist dem Beschuldigten sogleich oder innerhalb von 24 Stunden eine schriftliche Begründung der Kriminalpolizei für diese Beschränkung zuzustellen.
+(2) Der Beschuldigte kann sich mit seinem Verteidiger verständigen, ohne dabei überwacht zu werden.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40050519","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -655,7 +655,7 @@ aufzuheben.
 (3) Der Ausschluss ist aufzuheben, sobald seine Voraussetzungen weggefallen sind.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40173763","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 61","id":"NOR40181025","since":"2016-11-01","amended_by":"BGBl. I Nr. 26/2016"} -->
 
 **Beigebung eines Verteidigers**
 § 61. (1) In folgenden Fällen muss der Beschuldigte durch einen Verteidiger vertreten sein (notwendige Verteidigung):
@@ -664,6 +664,7 @@ aufzuheben.
 - 3. in der Hauptverhandlung zur Unterbringung in einer der in den §§ 22 und 23 StGB genannten Anstalten (§ 439 Abs. 1),
 - 4. in der Hauptverhandlung vor dem Landesgericht als Geschworenen- oder Schöffengericht,
 - 5. in der Hauptverhandlung vor dem Landesgericht als Einzelrichter, wenn für die Straftat, außer in den Fällen des § 129 Abs. 2 Z 1 und 164 Abs. 4 StGB, eine drei Jahre übersteigende Freiheitsstrafe angedroht ist,
+- 5a. in der kontradiktorischen Vernehmung (§ 165), soweit in der Hauptverhandlung nach den Z 3 bis 5 notwendige Verteidigung bestünde,
 - 6. im Rechtsmittelverfahren auf Grund einer Anmeldung einer Nichtigkeitsbeschwerde oder einer Berufung gegen ein Urteil des Schöffen- oder des Geschworenengerichts,
 - 7. bei der Ausführung eines Antrags auf Erneuerung des Strafverfahrens und beim Gerichtstag zur öffentlichen Verhandlung über einen solchen (§§ 363a Abs. 2 und 363c).
 (2) Ist der Beschuldigte außerstande, ohne Beeinträchtigung des für ihn und seine Familie, für deren Unterhalt er zu sorgen hat, zu einer einfachen Lebensführung notwendigen Unterhaltes die gesamten Kosten der Verteidigung zu tragen, so hat das Gericht auf Antrag des Beschuldigten zu beschließen, dass diesem ein Verteidiger beigegeben wird, dessen Kosten er nicht oder nur zum Teil (§ 393 Abs. 1a) zu tragen hat, wenn und soweit dies im Interesse der Rechtspflege, vor allem im Interesse einer zweckentsprechenden Verteidigung, erforderlich ist (Verfahrenshilfeverteidiger). Die Beigebung eines Verteidigers ist in diesem Sinn jedenfalls erforderlich:
@@ -1786,7 +1787,7 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 (3) Besteht die Befreiung von der Aussage im Verfahren gegen mehrere Beschuldigte nur gegenüber einem von ihnen, so ist der Zeuge hinsichtlich der anderen nur dann befreit, wenn eine Trennung der Aussagen nicht möglich ist. Gleiches gilt, wenn sich der Befreiungsgrund nur auf einen von mehreren Sachverhalten bezieht.
 
 ## § 157
-<!-- {"label":"§ 157","id":"NOR40166612","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
+<!-- {"label":"§ 157","id":"NOR40181042","since":"2016-11-01","amended_by":"BGBl. I Nr. 26/2016"} -->
 
 **Aussageverweigerung**
 § 157. (1) Zur Verweigerung der Aussage sind berechtigt:
@@ -1795,7 +1796,9 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 - 3. Fachärzte für Psychiatrie, Psychotherapeuten, Psychologen, Bewährungshelfer, eingetragene Mediatoren nach dem Zivilrechts-Mediations-Gesetz, BGBl. I Nr. 29/2003, und Mitarbeiter anerkannter Einrichtungen zur psychosozialen Beratung und Betreuung über das, was ihnen in dieser Eigenschaft bekannt geworden ist,
 - 4. Medieninhaber (Herausgeber), Medienmitarbeiter und Arbeitnehmer eines Medienunternehmens oder Mediendienstes über Fragen, welche die Person des Verfassers, Einsenders oder Gewährsmannes von Beiträgen und Unterlagen betreffen oder die sich auf Mitteilungen beziehen, die ihnen im Hinblick auf ihre Tätigkeit gemacht wurden,
 - 5. Wahlberechtigte darüber, wie sie ein gesetzlich für geheim erklärtes Wahl- oder Stimmrecht ausgeübt haben.
-(2) Das Recht der in Abs. 1 Z 2 bis 5 angeführten Personen, die Aussage zu verweigern, darf bei sonstiger Nichtigkeit nicht umgangen werden, insbesondere nicht durch Sicherstellung und Beschlagnahme von Unterlagen oder auf Datenträgern gespeicherten Informationen oder durch Vernehmung der Hilfskräfte oder der Personen, die zur Ausbildung an der berufsmäßigen Tätigkeit nach Abs. 1 Z 2 bis 4 teilnehmen.
+(2) Das Recht der in Abs. 1 Z 2 bis 5 angeführten Personen, die Aussage zu verweigern, darf bei sonstiger Nichtigkeit nicht umgangen werden, insbesondere nicht durch Sicherstellung und Beschlagnahme von Unterlagen oder auf Datenträgern gespeicherten Informationen (Anm. 1) oder durch Vernehmung der Hilfskräfte oder der Personen, die zur Ausbildung an der berufsmäßigen Tätigkeit nach Abs. 1 Z 2 bis 4 teilnehmen. Dies gilt ebenso für Unterlagen und Informationen, die sich in der Verfügungsmacht des Beschuldigten oder eines Mitbeschuldigten befinden und zum Zwecke der Beratung oder Verteidigung des Beschuldigten durch eine in Abs. 1 Z 2 genannte Person von dieser oder vom Beschuldigten erstellt wurden.
+(________________
+Anm. 1: Art. 1 Z 57 der Novelle BGBl. I Nr. 157/2024 lautet: „§ 157 Abs. 2 wird nach der Wendung „oder auf Datenträgern gespeicherte Informationen“ die Wendung „(§ 111 Abs. 2), durch Beschlagnahme von Datenträgern und Daten“ eingefügt.“. Die Anweisung konnte nicht durchgeführt werden.)
 
 ## § 158
 <!-- {"label":"§ 158","id":"NOR40050617","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -1836,19 +1839,20 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 § 162. Ist auf Grund bestimmter Tatsachen zu befürchten, dass der Zeuge sich oder einen Dritten durch die Bekanntgabe des Namens und anderer Angaben zur Person (§ 161 Abs. 1) oder durch Beantwortung von Fragen, die Rückschlüsse darauf zulassen, einer ernsten Gefahr für Leben, Gesundheit, körperliche Unversehrtheit oder Freiheit aussetzen würde, so kann ihm gestattet werden, solche Fragen nicht zu beantworten. In diesem Fall ist auch zulässig, dass der Zeuge seine äußere Erscheinung derart verändert, dass er nicht wieder erkannt werden kann. Es ist ihm jedoch nicht gestattet, sein Gesicht derart zu verhüllen, dass sein Mienenspiel nicht soweit wahrgenommen werden kann, als dies für die Beurteilung der Glaubwürdigkeit seiner Aussage unerlässlich ist.
 
 ## § 163
-<!-- {"label":"§ 163","id":"NOR40050622","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 163","id":"NOR40181043","since":"2016-11-01","amended_by":"BGBl. I Nr. 26/2016"} -->
 
 **Gegenüberstellung**
 § 163. (1) Einem Zeugen können mehrere Personen – offen oder verdeckt – gegenübergestellt werden, unter denen sich eine befindet, die verdächtig ist. Zuvor ist der Zeuge aufzufordern, zur Unterscheidung erforderliche Kennzeichen des Verdächtigen zu beschreiben; dieser Beschreibung haben die gegenübergestellten Personen möglichst ähnlich zu sein. Sodann ist der Zeuge zur Angabe darüber aufzufordern, ob er eine Person erkenne und auf Grund welcher Umstände dies der Fall sei. Dieser Vorgang ist zu protokollieren und kann durch geeignete bildgebende Verfahren unterstützt werden.
 (2) Gleiches gilt bei der Einsicht in Lichtbilder und der Anhörung von Stimmproben. Auch wenn der Zeuge Gegenstände wieder erkennen soll, die als Beweismittel von Bedeutung sind, ist er zunächst aufzufordern, diesen Gegenstand und gegebenenfalls seine Unterscheidungsmerkmale zu beschreiben.
 (3) Im Übrigen ist eine Konfrontation des Beschuldigten oder eines Zeugen mit anderen Zeugen oder Beschuldigten zulässig, wenn die jeweiligen Aussagen in erheblichen Umständen von einander abweichen und anzunehmen ist, dass die Aufklärung der Widersprüche dadurch gefördert werden kann. Die einander gegenüber gestellten Personen sind über jeden einzelnen Umstand ihrer von einander abweichenden oder einander widersprechenden Aussagen besonders zu vernehmen; die beiderseitigen Antworten sind zu protokollieren.
+(4) Sofern der Beschuldigte zur Gegenüberstellung beigezogen wird, ist auch seinem Verteidiger Gelegenheit zur Teilnahme zu geben.
 
 ## § 164
-<!-- {"label":"§ 164","id":"NOR40153720","since":"2014-01-01","amended_by":"BGBl. I Nr. 195/2013"} -->
+<!-- {"label":"§ 164","id":"NOR40181044","since":"2016-11-01","amended_by":"BGBl. I Nr. 26/2016"} -->
 
 **Vernehmung des Beschuldigten**
 § 164. (1) Vor Beginn der Vernehmung ist zu prüfen, ob Übersetzungshilfe gemäß § 56 erforderlich ist. Anschließend ist dem Beschuldigten mitzuteilen, welcher Tat er verdächtig ist. Sodann ist er im Sinn des Abs. 2 und darüber zu informieren, dass er berechtigt sei, sich zur Sache zu äußern oder nicht auszusagen und sich zuvor mit einem Verteidiger zu beraten, soweit dieser Kontakt nicht gemäß § 59 Abs. 1 beschränkt werden kann. Der Beschuldigte ist auch darauf aufmerksam zu machen, dass seine Aussage seiner Verteidigung dienen, aber auch als Beweis gegen ihn Verwendung finden könne.
-(2) Der Beschuldigte hat das Recht, seiner Vernehmung einen Verteidiger beizuziehen; dieser darf sich an der Vernehmung selbst auf keine Weise beteiligen, jedoch nach deren Abschluss ergänzende Fragen an den Beschuldigten richten. Während der Vernehmung darf sich der Beschuldigte nicht mit dem Verteidiger über die Beantwortung einzelner Fragen beraten. Von der Beiziehung eines Verteidigers kann jedoch abgesehen werden, soweit dies erforderlich erscheint, um eine Gefahr für die Ermittlungen oder eine Beeinträchtigung von Beweismitteln abzuwenden. In diesem Fall ist nach Möglichkeit eine Ton- oder Bildaufnahme (§ 97) anzufertigen.
+(2) Der Beschuldigte hat das Recht, seiner Vernehmung einen Verteidiger beizuziehen. Nimmt er dieses Recht in Anspruch, so ist die Vernehmung bis zum Eintreffen des Verteidigers aufzuschieben, es sei denn, dass damit eine unangemessene Verlängerung der Anhaltung verbunden wäre. Der Verteidiger darf sich an der Vernehmung selbst auf keine Weise beteiligen, jedoch nach deren Abschluss oder nach thematisch zusammenhängenden Abschnitten Fragen an den Beschuldigten richten und Erklärungen abgeben. Über die Beantwortung einzelner Fragen darf sich jedoch der Beschuldigte nicht mit dem Verteidiger beraten. Von der Beiziehung eines Verteidigers darf nur abgesehen werden, soweit dies aufgrund besonderer Umstände unbedingt erforderlich erscheint, um durch eine sofortige Vernehmung oder andere unverzügliche Ermittlungen eine erhebliche Gefahr für die Ermittlungen oder eine Beeinträchtigung von Beweismitteln abzuwenden. In diesem Fall ist dem Beschuldigten sogleich oder innerhalb von 24 Stunden eine Anordnung der Staatsanwaltschaft oder eine schriftliche Begründung der Kriminalpolizei für diese Beschränkung zuzustellen und nach Möglichkeit eine Ton- oder Bildaufnahme (§ 97) anzufertigen.
 (3) Der Beschuldigte ist zunächst über seine persönlichen Verhältnisse zu befragen. Dann ist ihm Gelegenheit zu geben, sich in einer zusammenhängenden Darstellung zu dem gegen ihn erhobenen Tatvorwurf zu äußern. Zu schwierigen Fragen, die besondere Sachkunde voraussetzen oder eine Beurteilung durch einen Sachverständigen erfordern, ist ihm zu gestatten, sich binnen angemessener Frist ergänzend schriftlich zu äußern.
 (4) Es dürfen weder Versprechungen oder Vorspiegelungen noch Drohungen oder Zwangsmittel angewendet werden, um den Beschuldigten zu einem Geständnis oder zu anderen Angaben zu bewegen. Die Freiheit seiner Willensentschließung und seiner Willensbetätigung sowie sein Erinnerungsvermögen und seine Einsichtsfähigkeit dürfen durch keinerlei Maßnahmen oder gar Eingriffe in seine körperliche Integrität beeinträchtigt werden. Dem Beschuldigten gestellte Fragen müssen deutlich und klar verständlich und dürfen nicht unbestimmt, mehrdeutig oder verfänglich sein. Fragen, mit denen ihm Umstände vorgehalten werden, die erst durch seine Antwort festgestellt werden sollen, dürfen nur dann gestellt werden, wenn dies zum Verständnis des Zusammenhanges erforderlich ist; solche Fragen und die darauf gegebenen Antworten sind wörtlich zu protokollieren. Fragen, die eine vom Beschuldigten nicht zugestandene Tatsache als bereits zugestanden behandeln, sind nicht zulässig.
 
@@ -1915,7 +1919,7 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 (3) Festnahme und Anhaltung sind nicht zulässig, soweit sie zur Bedeutung der Sache außer Verhältnis stehen (§ 5).
 
 ## § 171
-<!-- {"label":"§ 171","id":"NOR40153721","since":"2014-01-01","amended_by":"BGBl. I Nr. 195/2013"} -->
+<!-- {"label":"§ 171","id":"NOR40181046","since":"2016-11-01","amended_by":"BGBl. I Nr. 26/2016"} -->
 
 **Anordnung**
 § 171. (1) Die Festnahme ist durch die Staatsanwaltschaft auf Grund einer gerichtlichen Bewilligung anzuordnen und von der Kriminalpolizei durchzuführen.
@@ -1926,9 +1930,9 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 (4) Dem Beschuldigten ist sogleich oder unmittelbar nach seiner Festnahme schriftlich in einer für ihn verständlichen Art und Weise sowie in einer Sprache, die er versteht, Rechtsbelehrung (§ 50) zu erteilen, die ihn darüber hinaus zu informieren hat, dass er
 - 1. soweit er nicht freizulassen ist (§ 172 Abs. 2), ohne unnötigen Aufschub in die Justizanstalt eingeliefert und dem Gericht zur Entscheidung über die Haft vorgeführt werden wird (§§ 172 Abs. 1 und 3 und 174 Abs. 1), sowie
 - 2. berechtigt ist,
-  - a. einen Angehörigen oder eine andere Vertrauensperson und einen Verteidiger von seiner Festnahme zu verständigen oder verständigen zu lassen (Art. 4 Abs. 7 BVG über den Schutz der persönlichen Freiheit),
+  - a. einen Angehörigen oder eine andere Vertrauensperson und einen Verteidiger unverzüglich von seiner Festnahme zu verständigen oder verständigen zu lassen (Art. 4 Abs. 7 BVG über den Schutz der persönlichen Freiheit),
   - b. Beschwerde gegen die gerichtliche Bewilligung der Festnahme oder Einspruch gegen seine Festnahme durch die Kriminalpolizei (Abs. 2) zu erheben und im Übrigen jederzeit seine Freilassung zu beantragen,
-  - c. seine konsularische Vertretung verständigen zu lassen (Art. 36 des Wiener Übereinkommens über konsularische Beziehungen, BGBl. Nr. 318/1969),
+  - c. seine konsularische Vertretung unverzüglich verständigen zu lassen (Art. 36 des Wiener Übereinkommens über konsularische Beziehungen, BGBl. Nr. 318/1969),
   - d. Zugang zu ärztlicher Betreuung zu erhalten (§§ 66 bis 74 StVG).
 Ist die schriftliche Belehrung in einer Sprache, die der Beschuldigten versteht, nicht verfügbar, so ist sie zunächst mündlich zu erteilen (§ 56 Abs. 2) und sodann ohne unnötigen Aufschub nachzureichen. Der Umstand der erteilten Belehrung ist in jedem Fall schriftlich festzuhalten (§§ 95 und 96).
 
@@ -2658,9 +2662,9 @@ kann die nach Abs. 3 vorbehaltene Verfolgung wieder aufgenommen werden, es sei d
 (3) Dem Angeklagten muss nach der Vernehmung eines jeden Zeugen, Sachverständigen oder Mitangeklagten die Möglichkeit zur Stellungnahme zu den jeweiligen Aussagen geboten werden.
 
 ## § 249
-<!-- {"label":"§ 249","id":"NOR40164032","since":"2015-01-01","amended_by":"BGBl. I Nr. 71/2014"} -->
+<!-- {"label":"§ 249","id":"NOR40181054","since":"2016-11-01","amended_by":"BGBl. I Nr. 26/2016"} -->
 
-§ 249. (1) Außer dem Vorsitzenden sind auch die übrigen Mitglieder des Schöffengerichts, die Beteiligten des Verfahrens und Opfer sowie deren Vertreter befugt, an jede zu vernehmende Person, nachdem sie das Wort hiezu vom Vorsitzenden erhalten haben, Fragen zu stellen.
+§ 249. (1) Außer dem Vorsitzenden sind auch die übrigen Mitglieder des Schöffengerichts, die Beteiligten des Verfahrens und Opfer sowie deren Vertreter befugt, an jede zu vernehmende Person, nachdem sie das Wort hiezu vom Vorsitzenden erhalten haben, Fragen zu stellen. Bei großem Verfahrensumfang ist dies nach Tunlichkeit zu thematisch zusammenhängenden Abschnitten zu gewähren.
 (2) Der Vorsitzende hat unzulässige Fragen zurückzuweisen; Fragen, die sonst unangemessen erscheinen, kann er untersagen.
 (3) Der Angeklagte kann zur Befragung eines Sachverständigen eine Person mit besonderem Fachwissen beiziehen, der ein Sitz neben dem Verteidiger zu gestatten ist. Diese darf den Verteidiger bei der Fragestellung unterstützen oder selbst Fragen zu Befund und Gutachten an den Sachverständigen richten.
 
