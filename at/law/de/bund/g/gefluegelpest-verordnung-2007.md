@@ -852,20 +852,28 @@ zu erfolgen.
 - 2. die Geflügelpest-Biosicherheitsverordnung 2006, BGBl. II Nr. 189/2006, idF BGBl. II Nr. 211/2006.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40092022","since":"2007-11-10"} -->
+<!-- {"label":"Anl. 1","id":"NOR40187507","since":"2016-11-11","amended_by":"BGBl. II Nr. 308/2016"} -->
 
-Anlage 1
-(zu § 8)
-Gebiete mit erhöhtem Geflügelpest-Risiko
-**I. Gebiete mit erhöhtem Risiko**
-auf Grund der hohen Geflügeldichte
+**Anlage 1**
+**Gebiete mit erhöhtem Geflügelpest-Risiko**
+**I. Gebiete mit erhöhtem Risiko auf Grund der hohen Geflügeldichte**
 (dzt. keine Gebiete)
-**II. Gebiete mit erhöhtem Risiko**
-auf Grund ihrer Lage im Umkreis von Geflügelschlachthöfen
+**II. Gebiete mit erhöhtem Risiko auf Grund ihrer Lage im Umkreis von Geflügelschlachthöfen**
 (dzt. keine Gebiete)
-**III. Gebiete mit erhöhtem Risiko**
-auf Grund ihrer Lage an Gewässern
-(dzt. keine Gebiete)
+**III. Gebiete mit erhöhtem Risiko auf Grund ihrer Lage an Gewässern**
+Als Gebiete mit erhöhtem Risiko auf Grund ihrer Lage an Gewässern gelten die folgenden Gemeinden:
+Vorarlberg:
+- 1. Bregenz
+- 2. Fußach
+- 3. Gaißau
+- 4. Hard
+- 5. Höchst
+- 6. Hörbranz
+- 7. Kennelbach
+- 8. Lauterach
+- 9. Lochau
+- 10. Lustenau
+- 11. Wolfurt
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40092023","since":"2007-11-10"} -->
