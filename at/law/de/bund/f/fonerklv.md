@@ -13,7 +13,7 @@ language_status: "official"
 # FinanzOnline-Erklärungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40147234","since":"2013-07-01","amended_by":"BGBl. II Nr. 40/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40187529","since":"2016-11-12","amended_by":"BGBl. II Nr. 310/2016"} -->
 
 § 1. (1) Die elektronische Übermittlung der Umsatzsteuervoranmeldung, der Zusammenfassenden Meldung, der Einkommen-, Körperschaft- und Umsatzsteuererklärung, der Stiftungseingangssteuererklärung sowie der Steuererklärung zur Feststellung von Einkünften hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen.
 (2) Die elektronische Übermittlung der in § 44 Abs. 1 und 3 EStG 1988 genannten Unterlagen hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen.
@@ -33,6 +33,7 @@ hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://fin
 (6) Die elektronische Übermittlung der Anmeldung gemäß § 7 Abs. 2 FlugAbgG und der Abgabenerklärung gemäß § 7 Abs. 4 FlugAbgG und der Aufzeichnungen gemäß § 10 Abs. 3 und § 11 Abs. 4 FlugAbgG haben nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen. § 2 ist nicht anzuwenden. Die Übermittlung der Meldungen gemäß § 11 Abs. 5 und 6 FlugAbgG ist nur zulässig im Weg der Datenstromübermittlung und im Weg eines Webservices.
 (7) Die im Rahmen einer Abgabenerklärung gemäß § 10 Abs. 1 des Grunderwerbsteuergesetzes 1987 einzureichende Abgabenerklärung nach § 30c EStG 1988 ist elektronisch zu übermitteln. Die elektronische Übermittlung hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen. § 2 ist nicht anzuwenden.
 (8) Die elektronische Anforderung eines Jahresgutachtens oder eines Projektgutachtens (§ 108c Abs. 8 EStG 1988 sowie § 118a BAO in Verbindung mit §§ 4 und 5 der Forschungsprämienverordnung, BGBl. II Nr. 515/2012) bei der Österreichischen Forschungsförderungsgesellschaft mbH (im Folgenden „FFG“) hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen. Die FFG hat ein derartiges Gutachten im Verfahren FinanzOnline der zuständigen Abgabenbehörde zu übermitteln. Das Gutachten ist zur elektronischen Akteneinsicht (§ 90a BAO) zur Verfügung zu stellen. § 2 ist nicht anzuwenden.
+(9) Die elektronische Übermittlung der Meldung gemäß § 4 Abs. 1 des Gemeinsamer Meldestandard-Gesetzes, BGBl. I Nr. 116/2015 in der Fassung des Bundesgesetzes, BGBl. I Nr. 163/2015, hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen. § 2 ist nicht anzuwenden. Die Übermittlung der Meldung ist nur zulässig im Weg der Datenstromübermittlung und im Weg eines Webservices.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40086047","since":"2006-12-28"} -->
@@ -56,7 +57,7 @@ hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://fin
 (2) Die elektronische Übermittlung der Zusammenfassenden Meldung hat bis zum Ablauf des auf den Kalendermonat (Meldezeitraum) folgenden Kalendermonates zu erfolgen. Bei vierteljährlichem Voranmeldungszeitraum hat diese Übermittlung bis zum Ablauf des auf das Kalendervierteljahr (Meldezeitraum) folgenden Kalendermonates zu erfolgen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40147235","since":"2013-01-30","amended_by":"BGBl. II Nr. 40/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40187530","since":"2016-11-12","amended_by":"BGBl. II Nr. 310/2016"} -->
 
 § 5. (1) Auf elektronische Übermittlungen ab dem Inkrafttreten dieser Verordnung ist die Verordnung des Bundesministers für Finanzen über die elektronische Übermittlung von Umsatz-, Einkommen- und Körperschaftsteuererklärungen, BGBl. II Nr. 192/2004 in der Fassung BGBl. II Nr. 436/2005, nicht mehr anzuwenden.
 (2) Die elektronische Übermittlung der Unterlagen im Sinn des § 1 Abs. 2 ist erstmals anlässlich der elektronischen Übermittlung der Steuererklärung 2006 zulässig.
@@ -69,3 +70,4 @@ hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://fin
 (9) Die elektronische Übermittlung von Mitteilungen und Abgabenerklärungen im Sinn des § 1 Abs. 6 und 7 in der Fassung der Verordnung BGBl. II Nr. 372/2012 sind nicht vor dem Vorliegen der jeweiligen technischen und organisatorischen Voraussetzungen zulässig.
 (10) § 1 Abs. 8 und § 3 Abs. 6 in der Fassung der Verordnung BGBl. II Nr. 514/2012 treten mit 1. Jänner 2013 in Kraft.
 (11) § 1 Abs. 8 in der Fassung der Verordnung BGBl. II Nr. 40/2013 tritt mit 1. Jänner 2013 in Kraft.
+(12) Die elektronische Übertragung von Meldungen im Sinn des § 1 Abs. 9 in der Fassung der Verordnung BGBl. II Nr. 310/2016 ist nicht vor dem Vorliegen der technischen und organisatorischen Voraussetzungen zulässig.
