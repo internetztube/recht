@@ -23,17 +23,18 @@ language_status: "official"
 § 2. Der Rechenschaftsbericht jeder Veranlagungsgemeinschaft ist entsprechend der Gliederung in der Anlage 2 zu erstellen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40158431","since":"2013-11-20"} -->
+<!-- {"label":"§ 3","id":"NOR40187551","since":"2016-11-15","amended_by":"BGBl. II Nr. 312/2016"} -->
 
-§ 3. Diese Verordnung ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2013 enden.
+§ 3. (1) Diese Verordnung ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2013 enden.
+(2) Die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 312/2016 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2016 enden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40158432","since":"2013-11-20"} -->
+<!-- {"label":"Anl. 1","id":"NOR40187552","since":"2016-11-15","amended_by":"BGBl. II Nr. 312/2016"} -->
 
 **Anlage 1**
 **zu § 40 BMSVG**
-**Formblatt A – Bilanz der Betriebliche Vorsorgekasse**
-**AKTIVA**
+Formblatt A – Bilanz der Betrieblichen Vorsorgekasse
+AKTIVA
 - A. Anlagevermögen 1)
   - I. Immaterielle Vermögensgegenstände
   - II. Sachanlagen
@@ -46,7 +47,8 @@ language_status: "official"
   - III. Wertpapiere und Anteile
   - IV. Kassenbestand, Schecks, Guthaben bei Banken
 - C. Rechnungsabgrenzungsposten
-- D. Aktiva der Veranlagungsgemeinschaft
+- D. Aktive latente Steuern
+- E. Aktiva der Veranlagungsgemeinschaft
   - I. Guthaben auf Euro lautend
   - II. Guthaben auf ausländische Währungen lautend
   - III. Darlehen und Kredite auf Euro lautend
@@ -62,7 +64,7 @@ language_status: "official"
   - XIII. Forderungen
   - XIV. Aktive Rechnungsabgrenzungsposten
   - XV. Sonstige Aktiva
-**PASSIVA**
+PASSIVA
 - A. Eigenkapital
   - I. Grundkapital
   - II. Kapitalrücklagen 1)
@@ -70,16 +72,15 @@ language_status: "official"
   - IV. Rücklage für die Erfüllung der Kapitalgarantie
   - V. Rücklage für die Erfüllung der Zinsgarantie
   - VI. Bilanzgewinn/Bilanzverlust
-- B. Unversteuerte Rücklagen 1)
-- C. Rückstellungen
-- D. Verbindlichkeiten 1)
-- E. Rechnungsabgrenzungsposten
-- F. Passiva der Veranlagungsgemeinschaften
+- B. Rückstellungen
+- C. Verbindlichkeiten 1)
+- D. Rechnungsabgrenzungsposten
+- E. Passiva der Veranlagungsgemeinschaften
   - I. Abfertigungsanwartschaft
   - II. Verbindlichkeiten
   - III. Passive Rechnungsabgrenzungsposten
   - IV. Sonstige Passiva
-**Formblatt B – Gewinn- und Verlustrechnung der Betriebliche Vorsorgekasse**
+Formblatt B – Gewinn- und Verlustrechnung der Betrieblichen Vorsorgekasse
 - A. Ergebnis der Veranlagungsgemeinschaft
   - I. Veranlagungserträge
   - II. Garantie
@@ -108,31 +109,29 @@ language_status: "official"
     - a) Aufwendungen aus Beteiligungen
     - b) Abschreibungen auf sonstige Finanzanlagen, die nicht den Veranlagungsgemeinschaften zugeordnet sind
     - c) Zinsen und ähnliche Aufwendungen
-  - 5. Sonstige Erträge und Aufwendungen
-    - a) Erträge
-    - b) Aufwendungen
-  - 6. Ergebnis der gewöhnlichen Geschäftstätigkeit
-  - 7. Außerordentliches Ergebnis
-    - a) außerordentliche Erträge
-    - b) außerordentliche Aufwendungen
-  - 8. Steuern vom Einkommen und vom Ertrag
-  - 9. Jahresüberschuss/Jahresfehlbetrag
-  - 10. Veränderung von Rücklagen
+  - 5. Sonstige betriebliche Erträge und Aufwendungen
+    - a) betriebliche Erträge
+    - b) betriebliche Aufwendungen
+  - 6. Ergebnis vor Steuern
+  - 7. Steuern vom Einkommen und vom Ertrag
+  - 8. Ergebnis nach Steuern
+  - 9. Sonstige Steuern, soweit nicht unter den Posten 1 bis 7 enthalten
+  - 10. Jahresüberschuss/Jahresfehlbetrag
+  - 11. Veränderung von Rücklagen
     - a) Zuweisungen
-      - aa) zu unversteuerten Rücklagen
-      - bb) zu Gewinnrücklagen
-      - cc) zur Kapitalgarantierücklage
-      - dd) zur Zinsgarantierücklage
+      - aa) zu Gewinnrücklagen
+      - bb) zur Kapitalgarantierücklage
+      - cc) zur Zinsgarantierücklage
     - b) Auflösungen
-      - aa) unversteuerter Rücklagen
-      - bb) von Kapitalrücklagen
-      - cc) von Gewinnrücklagen
-      - dd) der Kapitalgarantierücklage
-      - ee) der Zinsgarantierücklage
-  - 11. Gewinn-/Verlustvortrag
-  - 12. Bilanzgewinn/-verlust
+      - aa) von Kapitalrücklagen
+      - bb) von Gewinnrücklagen
+      - cc) der Kapitalgarantierücklage
+      - dd) der Zinsgarantierücklage
+  - 12. Jahresgewinn/-verlust
+  - 13. Gewinn-/Verlustvortrag
+  - 14. Bilanzgewinn/-verlust“
 ____________________
-1) Die mit Fußnote “1)” gekennzeichneten, mit Buchstaben oder römischen Zahlen bezeichneten Hauptposten sind in die im UGB mit arabischen Zahlen bezeichneten Einzelposten zu untergliedern.
+1) Die mit Fußnote „1)“ gekennzeichneten, mit Buchstaben oder römischen Zahlen bezeichneten Hauptposten sind in die im UGB mit arabischen Zahlen bezeichneten Einzelposten zu untergliedern.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40158433","since":"2013-11-20"} -->
