@@ -135,11 +135,11 @@ language_status: "official"
 (5) Den Urkunden über die Verleihung der Bezeichnung dürfen fremdsprachige Übersetzungen angeschlossen werden, wobei die Benennung des Erhalters und des ausstellenden Organs sowie die Bezeichnung selbst nicht zu übersetzen sind.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40150655","since":"2014-01-01","amended_by":"BGBl. I Nr. 79/2013"} -->
+<!-- {"label":"§ 10","id":"NOR40187175","since":"2016-11-16","amended_by":"BGBl. I Nr. 97/2016"} -->
 
 **Kollegium, Studiengangsleitung**
 § 10. (1) Zur Durchführung und Organisation des Lehr- und Prüfungsbetriebes ist bei jedem Erhalter von Fachhochschul-Studiengängen ein Kollegium einzurichten. Dieses hat mindestens zweimal jährlich zusammenzutreten.
-(2) Dem Kollegium gehören neben der Leiterin oder dem Leiter des Kollegiums und ihrer oder seiner Stellvertretung sechs Leiterinnen oder Leiter der jeweils eingerichteten Fachhochschul-Studiengänge, sechs Vertreterinnen oder Vertreter des Lehr- und Forschungspersonals sowie vier Vertreterinnen oder Vertreter der Studierenden der Fachhochschul-Studiengänge an. Diese Vertretungen im Kollegium werden von den jeweiligen Personengruppen gewählt. Sollten weniger als sechs Leiterinnen oder Leiter von Fachhochschul-Studiengängen zur Verfügung stehen, ist deren Anzahl aus dem Kreis der Vertreterinnen oder Vertreter des Lehr- und Forschungspersonals zu ergänzen. Bei der Erstellung der Wahlvorschläge für die zu wählenden Vertreterinnen oder Vertreter sind pro Gruppe nach Möglichkeit mindestens 45 vH Frauen aufzunehmen.
+(2) Dem Kollegium gehören neben der Leiterin oder dem Leiter des Kollegiums und ihrer oder seiner Stellvertretung sechs Leiterinnen oder Leiter der jeweils eingerichteten Fachhochschul-Studiengänge, sechs Vertreterinnen oder Vertreter des Lehr- und Forschungspersonals sowie vier Vertreterinnen oder Vertreter der Studierenden der Fachhochschul-Studiengänge an. Diese Vertretungen im Kollegium werden, mit Ausnahme der Vertreterinnen und Vertreter der Studierenden, von den jeweiligen Personengruppen gewählt. Die Vertreterinnen und Vertreter der Studierenden sind gemäß § 32 Abs. 1 des Hochschülerinnen- und Hochschülerschaftsgesetzes 2014 – HSG 2014, BGBl. I Nr. 45/2014, zu entsenden. Sollten weniger als sechs Leiterinnen oder Leiter von Fachhochschul-Studiengängen zur Verfügung stehen, ist deren Anzahl aus dem Kreis der Vertreterinnen oder Vertreter des Lehr- und Forschungspersonals zu ergänzen. Bei der Erstellung der Wahlvorschläge für die zu wählenden Vertreterinnen oder Vertreter sind pro Gruppe nach Möglichkeit mindestens 45 vH Frauen aufzunehmen.
 (3) Die Aufgaben des Kollegiums sind:
 - 1. Wahl der Leitung sowie der Stellvertretung auf Grund eines Dreiervorschlages des Erhalters. Mit Zustimmung des Kollegiums kann dieser Vorschlag auf zwei Personen reduziert werden;
 - 2. Antrag an den Erhalter auf Abberufung der Leitung oder der Stellvertretung oder Stellungnahme zu einer diesbezüglichen Absicht des Erhalters für den Fall, dass diese Organe ihre Aufgaben gröblich verletzt oder vernachlässigt haben oder nicht mehr in der Lage sind, ihre Aufgaben zu erfüllen;
@@ -318,7 +318,7 @@ unberechtigt verleiht, vermittelt oder führt, begeht, wenn die Tat nicht den Ta
 (2) Die in diesem Bundesgesetz enthaltenen Verweisungen auf andere Bundesgesetze sind Verweisungen auf die jeweils geltende Fassung.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40150656","since":"2013-05-24","amended_by":"BGBl. I Nr. 79/2013"} -->
+<!-- {"label":"§ 26","id":"NOR40187176","since":"2016-11-16","amended_by":"BGBl. I Nr. 97/2016"} -->
 
 **Inkrafttreten**
 § 26. (1) Dieses Bundesgesetz tritt, soweit in Abs. 2 nichts anderes bestimmt ist, mit 1. Oktober 1993 in Kraft.
@@ -328,9 +328,10 @@ unberechtigt verleiht, vermittelt oder führt, begeht, wenn die Tat nicht den Ta
 (5) § 1, § 2, § 3 Abs. 2 Z 2 und 10, § 4 Abs. 3a, 5, 7 und 8, § 5 Abs. 2 und 3a, § 6 Abs. 1, Abs. 2 Z 1, 5 und 6 sowie Abs. 5, § 12 Abs. 1, Abs. 2 erster Satz und Z 3 bis 5, Abs. 3, Abs. 4 erster Satz und Z 2, § 13 Abs. 2, 2a und 4, § 14 Abs. 1 erster Satz, Z 1 und Z 2 sowie Abs. 2 erster Satz, § 15 Abs. 1 und Abs. 2 Z 1, § 16 Abs. 2, Abs. 3 Z 3, Abs. 4 Z 4 und Abs. 6, § 17 Abs. 1, § 18, § 20 Abs. 5 sowie § 21 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2003 treten mit 1. Februar 2004 in Kraft.
 (6) § 27 Abs. 9 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2011 treten mit Ablauf des Tages der Freigabe zur Abfrage im Rechtsinformationssystem des Bundes in Kraft. Alle anderen Bestimmungen der §§ 1 bis 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2011 treten mit 1. März 2012 in Kraft.
 (7) § 10 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2013 tritt mit 1. Jänner 2014 in Kraft.
+(8) § 10 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2016 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40162996","since":"2014-07-10","amended_by":"BGBl. I Nr. 45/2014"} -->
+<!-- {"label":"§ 27","id":"NOR40187177","since":"2016-11-16","amended_by":"BGBl. I Nr. 97/2016"} -->
 
 **Übergangsbestimmungen**
 § 27. (1) Die vor dem 1. Mai 2002 gemäß § 13 anerkannten Fachhochschul-Studiengänge sind Fachhochschul-Diplomstudiengänge gemäß § 3 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2002.
@@ -346,3 +347,4 @@ unberechtigt verleiht, vermittelt oder führt, begeht, wenn die Tat nicht den Ta
 (11) Für die am 1. März 2012 bestehenden Erhalter mit akkreditierten Fachhochschul-Studiengängen, die bereits eine institutionelle Evaluierung positiv durchlaufen haben, ist kein Verfahren gemäß § 23 HS-QSG erforderlich. Die Agentur für Qualitätssicherung und Akkreditierung Austria hat eine unbefristete Akkreditierung gemäß § 23 HS-QSG mit Bescheid auszusprechen. Diese Erhalter haben binnen sechs Jahren, gerechnet ab dem Datum der letztmaligen institutionellen Evaluierung gemäß FHStG, das erste Audit gemäß § 22 HS-QSG durchzuführen. Für die am 1. März 2012 bestehenden Erhalter mit akkreditierten Fachhochschul-Studiengängen, die noch keine institutionelle Evaluierung durchlaufen haben, ist bis 31. Dezember 2014 eine institutionelle Akkreditierung gemäß § 23 HS-QSG erforderlich.
 (12) § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2011 ist auf jene Studierenden anwendbar, die nach dem 1. März 2012 ein Studium beginnen.
 (13) Die Wahlen der Jahrgangs- und Studiengangsvertretungen sind gemäß den Bestimmungen des § 5 bis spätestens 31. Dezember 2014 letztmalig durchzuführen, wobei die Funktionsperiode der Fachhochschul-Studienvertretungen, der Studiengangsvertretungen und der Jahrgangsvertretungen mit 30. Juni 2015 endet.
+(14) Die gemäß § 10 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2014 gewählten Vertreterinnen und Vertreter der Studierenden der Fachhochschul-Studiengänge üben ihre Funktion im Kollegium weiterhin bis 30. Juni 2017 aus. Wurde bis zu diesem Zeitpunkt keine Entsendung gemäß § 32 HSG 2014 vorgenommen, üben die gemäß § 10 Abs. 2, in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2014, gewählten Vertreterinnen und Vertreter der Studierenden der Fachhochschul-Studiengänge ihre Funktion im Kollegium bis zur Vornahme einer Entsendung gemäß § 32 HSG 2014 weiterhin aus.
