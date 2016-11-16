@@ -144,10 +144,10 @@ language_status: "official"
 - 4. entgegen § 8 Abs. 5, zweiter. Satz eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt;
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40187099","since":"2016-10-21","amended_by":"BGBl. I Nr. 96/2016"} -->
+<!-- {"label":"§ 13","id":"NOR40187100","since":"2016-11-16","amended_by":"BGBl. I Nr. 96/2016"} -->
 
 **Inkrafttreten**
-§ 13. (Anm.: Abs. 1 tritt mit 16.11.2016 in Kraft)
+§ 13. (1) Dieses Bundesgesetz tritt mit dem seiner Kundmachung folgenden Tag in Kraft.
 (2) Die §§ 1 Abs. 3, 2 Abs. 1, 2 Abs. 2 Z 2, 3, 4 Abs. 1, 4 Abs. 2, 4 Abs. 6, 13 Abs. 2 in der Fassung BGBl. I Nr. 96/2016 treten mit 21.10.2016 in Kraft.
 (Anm.: Abs. 3 tritt mit 21.4.2018 in Kraft)
 
