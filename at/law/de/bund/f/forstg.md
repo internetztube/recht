@@ -1295,6 +1295,24 @@ Die Dienststellen unterstehen dem Bundesminister für Land- und Forstwirtschaft,
 (6) Für die Überwachungs- und Erhebungstätigkeit der Dienststellen in den Einzugsgebieten der Wildbäche und Lawinen findet § 172 Abs. 1 dritter Satz sinngemäß bezüglich Wald- und Nichtwaldflächen Anwendung.
 (7) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung Bezeichnung, Sitz, Zuständigkeits- und Aufgabenbereich der Dienststellen (Abs. 1), unter Bedachtnahme auf die regionalen und geographischen Gegebenheiten, wie hinsichtlich der Dichte und Lage der Einzugsgebiete der Wildbäche und Lawinen, zu regeln und jene Aufgaben (Abs. 5) zu bezeichnen, die dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft vorzubehalten sind.
 
+## § 102a
+<!-- {"label":"§ 102a","id":"NOR40256580","since":"2016-11-17","amended_by":"BGBl. I Nr. 144/2023"} -->
+
+**Wildbach- und Lawinenkataster**
+§ 102a. (1) Der Wildbach- und Lawinenkataster ist ein geoinformationsgestütztes EDVAnwendungssystem zur standardisierten, raumbezogenen Dokumentation, Verwaltung und Analyse von elektronischen Naturgefahreninformationen.
+(2) Dem Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft obliegt die Einräumung der Zugriffsrechte und die Anwendungsverantwortung. Zur Vergabe der Zugriffsrechte kann ein Administrator eingesetzt werden.
+(3) Der Wildbach- und Lawinenkataster beruht auf der aktuellen digitalen Katastralmappe und beinhaltet insbesondere:
+- 1. Gefahrenzonenpläne,
+- 2. das Gewässernetz,
+- 3. Maßnahmen nach § 102 Abs. 5 lit. a, die von den Dienststellen betreut werden, wie insbesondere Bauwerke hinsichtlich Lage, Zustand, Wirkung und Erhaltungsverpflichtung (Bauwerkskataster),
+- 4. Naturgefahrenereignisse, wie insbesondere Hochwässer von Wildbächen, Lawinen, Steinschläge, Rutschungen und Muren (Ereigniskataster),
+- 5. Gutachten der Mitarbeiter der Dienststellen,
+- 6. Dokumentationen zur Wildbacherkundung durch die Gemeinden.
+(4) Der Wildbach- und Lawinenkataster dient
+- 1. den Dienststellen und dem Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft als zentrales Dokumentations-, Informations- und Analyseinstrument,
+- 2. dem Bund, den Ländern, Gemeinden, Wassergenossenschaften und Wasserverbänden zur Verfügbarkeit von aufbereiteten Geodaten und Informationen über Vorkehrungen gegen Wildbäche und Lawinen für das jeweilige Gemeindegebiet oder den jeweiligen Wirkungsbereich der Wassergenossenschaften oder -verbände (Gemeindeportal) und
+- 3. der Öffentlichkeit zur Information über Naturgefahren.
+
 ## § 103
 <!-- {"label":"§ 103","id":"NOR12132234","since":"1976-01-01"} -->
 
