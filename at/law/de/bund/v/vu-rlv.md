@@ -36,14 +36,15 @@ language_status: "official"
 Der einzuräumende Direktanspruch hat den jeweiligen Mitversicherungsanteil abzüglich des gegenüber der Masse zu leistenden Betrages zu umfassen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40175513","since":"2016-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40187628","since":"2016-11-17","amended_by":"BGBl. II Nr. 323/2016"} -->
 
 **2. Abschnitt**
 **Vorschriften zum Aktivposten „Kapitalanlagen“ gemäß § 144 Abs. 2 B. VAG 2016**
 **Besondere Vorschriften hinsichtlich der Zuordnung und Bewertung von Kapitalanlagen**
-§ 3. (1) Die Inanspruchnahme des Wahlrechts gemäß § 149 Abs. 2 zweiter Satz VAG 2016 setzt die Absicht und Fähigkeit zum Halten der Kapitalanlage voraus; diese sind vom Versicherungs- oder Rückversicherungsunternehmen nachvollziehbar zu dokumentieren.
+§ 3. (1) Die Inanspruchnahme des Wahlrechts gemäß § 149 Abs. 2 zweiter Satz VAG 2016 setzt die Absicht und die Fähigkeit zum Halten der Kapitalanlage voraus; diese sind vom Versicherungs- oder Rückversicherungsunternehmen spätestens zum Zeitpunkt der Widmung nachvollziehbar zu dokumentieren.
+(1a) Sind die Anschaffungskosten von festverzinslichen Wertpapieren mit fixem Rückzahlungsbetrag höher als der Rückzahlungsbetrag, so ist der Unterschiedsbetrag als Aufwand in der Gewinn- und Verlustrechnung zu verbuchen. Der Unterschiedsbetrag kann auch zeitanteilig abgeschrieben werden. Dieser ist jedoch gesondert in der Bilanz oder im Anhang auszuweisen. Sind die Anschaffungskosten dieser Wertpapiere niedriger als der Rückzahlungsbetrag, so darf der Unterschiedsbetrag zeitanteilig über die gesamte Restlaufzeit bis zur Rückzahlung als Ertrag verbucht werden. Dieser ist jedoch gesondert in der Bilanz oder im Anhang auszuweisen.
 (2) Liegt bei der Bewertung von festverzinslichen Wertpapieren mit fixem Rückzahlungsbetrag nach § 204 Abs. 2 des Unternehmensgesetzbuches – UGB, dRGBl. S. 219/1897, in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015, der Buchwert über dem Rückzahlungskurs und der Rückzahlungskurs über dem Börse- oder Marktkurs, ist auf den niedrigeren Rückzahlungskurs abzuwerten. Im Falle der Bewertung nach § 204 Abs. 2 UGB kann eine Abwertung auf einen niedrigeren Börse- oder Marktkurs bei Vorliegen der Halteabsicht und der Haltefähigkeit unterbleiben. Kursrückgänge, die auf die Verschlechterung der Bonität des Emittenten zurückzuführen sind, bilden einen Indikator für eine voraussichtlich dauernde Wertminderung.
-(3) Kapitalanlagen ohne 100%-ige Kapitalgarantie des Emittenten, deren Rückzahlungsbetrag bedingungsgemäß auf Grund einer optionalen Komponente nicht im Vorhinein bestimmt ist, sind als nicht festverzinsliche Wertpapiere auszuweisen und entsprechend zu bewerten.
+(3) Kapitalanlagen, deren Rückzahlungsbetrag nicht im Vorhinein bestimmt und garantiert ist, sind als nicht festverzinsliche Wertpapiere auszuweisen und entsprechend zu bewerten.
 (4) Zur Beurteilung einer dauernden Wertminderung bei nicht festverzinslichen Wertpapieren kann eine Pauschalmethode herangezogen werden, bei der sich die Höhe des jedenfalls als dauernde Wertminderung abzuschreibenden Betrags aus der Differenz zwischen einem Vergleichswert, der sich aus dem arithmetischen Durchschnittswert der Tagesschlusskurse der letzten 12 Monate vor dem Abschlussstichtag errechnet, und einem höheren Buchwert ergibt. Deuten bei Anwendung dieser Methode Indikatoren darauf hin, dass darüber hinaus eine dauernde Wertminderung vorliegt, ist der Wert entsprechend anzupassen.
 
 ## § 4
@@ -132,7 +133,7 @@ Der einzuräumende Direktanspruch hat den jeweiligen Mitversicherungsanteil abz�
 (2) In dieser Rückstellung sind nicht nur die Rückgewährbeträge, die im Geschäftsjahr nach dem Abschlussstichtag auszuzahlen oder gegen Prämien zu verrechnen sind, sondern auch Anwartschaften auf Rückgewährbeträge, die auf Grund des Schadenverlaufes vor dem Abschlussstichtag in späteren Jahren bei Fortdauer des guten Schadenverlaufs zu vergüten sein werden, zu berücksichtigen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40175525","since":"2016-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40187629","since":"2016-11-17","amended_by":"BGBl. II Nr. 323/2016"} -->
 
 **Sonstige versicherungstechnische Rückstellungen**
 § 15. (1) Zu den sonstigen versicherungstechnischen Rückstellungen gehören insbesondere die:
@@ -142,6 +143,7 @@ Der einzuräumende Direktanspruch hat den jeweiligen Mitversicherungsanteil abz�
 - 4. Rückstellung für Verluste aus dem zeitversetzt gebuchten indirekten Geschäft,
 - 5. Rückstellung für Terrorrisiken.
 (2) Die Stornorückstellung gemäß Abs. 1 Z 1 umfasst jede Art von Abschreibungen verrechneter Prämien des Geschäftsjahres in den Folgejahren und ist nach Erfahrungswerten zu bilden. Wenn Abschreibungen von Prämienforderungen als Stornoprämien gebucht werden, hat die Stornorückstellung auch die Wertberichtigung zu den Prämienforderungen zu enthalten.
+(2a) Die Rückstellung für drohende Verluste aus dem Versicherungsbestand ist zu bilden, wenn am Bilanzstichtag wahrscheinlich ist, dass nach Ende des Geschäftsjahres der Schaden- und Kostenaufwand die zu erwartenden Prämieneinnahmen übersteigen wird. Zusätzlich sind die zu erwartenden Kapitalerträge für diesen Versicherungsbestand abzuziehen.
 (3) Die Rückstellung für Terrorrisiken gemäß Abs. 1 Z 5 ist für Risiken im Zusammenhang mit dem österreichischen Versicherungspool zur Deckung von Terrorrisiken zu bilden. Eine Rückstellung für Terrorrisiken und eine Schwankungsrückstellung dürfen nicht für die gleiche Art von versicherungstechnischen Risiken nebeneinander gebildet werden.
 
 ## § 16
@@ -239,8 +241,14 @@ Der einzuräumende Direktanspruch hat den jeweiligen Mitversicherungsanteil abz�
 sind entsprechend ihrer Verursachung auf die Funktionsbereiche Regulierung der Versicherungsfälle, Versicherungsabschluss, sonstiger Versicherungsbetrieb, Vermögensverwaltung und Leistungen an Dritte (mit Ausnahme von Versicherungsleistungen) aufzuteilen. Die Versicherungssteuer und die Feuerschutzsteuer sind in den sonstigen versicherungstechnischen Aufwendungen und die Steuern vom Vermögen in den sonstigen nicht-versicherungstechnischen Aufwendungen auszuweisen.
 (2) Bei der Ermittlung der Aufwendungen für Dienstleistungen sind auch ausgelagerte Tätigkeiten in den Funktionsbereichen zu berücksichtigen.
 
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR40187632","since":"2016-11-17","amended_by":"BGBl. II Nr. 323/2016"} -->
+
+**Latente Steuern**
+§ 25a. Im Falle der Lebens- und Krankenversicherung ist bei gewinnberechtigten Verträgen bei der Bewertung der latenten Steuern die Auswirkung auf die Gewinnbeteiligung zum Zeitpunkt der Auflösung der Differenzen zu berücksichtigen.
+
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40175536","since":"2016-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR40187630","since":"2016-11-17","amended_by":"BGBl. II Nr. 323/2016"} -->
 
 **Aufwendungen für Versicherungsfälle**
 § 26. (1) Der Posten 4. „Aufwendungen für Versicherungsfälle“ gemäß § 146 Abs. 2 und 3 VAG 2016 und der Posten 5. „Aufwendungen für Versicherungsfälle“ gemäß § 146 Abs. 4 VAG 2016 hat
@@ -257,7 +265,7 @@ sind entsprechend ihrer Verursachung auf die Funktionsbereiche Regulierung der V
   - b) Veränderung der Rückstellung für schwebende Leistungen im Geschäftsjahr,
   - c) Aufwendungen für die Regulierung und Verhütung der Versicherungsfälle und
   - d) Gewinnanteile
-zu umfassen. Die Grundsätze für Kursänderungen und Portefeuilleveränderungen (§§ 8 und 9) sind zu beachten. Die Veränderung der Schadenrückstellung entspricht der Veränderung der Rückstellung für noch nicht abgewickelte Versicherungsfälle ohne die Veränderung der Rückstellung für voraussichtlich anfallende Regulierungsaufwendungen gemäß § 153 Abs. 1 VAG 2016.
+zu umfassen. Die Grundsätze für Kursänderungen und Portefeuilleveränderungen (§§ 8 und 9) sind zu beachten. Die Veränderung der Schadenrückstellung in der Schaden- und Unfallversicherung und in der Krankenversicherung sowie die Veränderung der Rückstellung für schwebende Leistungen in der Lebensversicherung entspricht der Veränderung der Rückstellung für noch nicht abgewickelte Versicherungsfälle ohne die Veränderung der Rückstellung für voraussichtlich anfallende Regulierungsaufwendungen gemäß § 153 Abs. 1 VAG 2016.
 (2) Die Aufwendungen für die Verhütung der Versicherungsfälle gemäß Abs. 1 umfassen die Aufwendungen für Maßnahmen, die geeignet sind, die Gefahr des Eintritts von Schäden zu vermindern.
 (3) Zu den Aufwendungen für die Regulierung der Versicherungsfälle gehören die Aufwendungen, die mit der Erbringung der Versicherungsleistungen zusammenhängen. Aufwendungen für die Schadenerhebung und Schadenabwehr, die den einzelnen Versicherungsfällen oder Versicherungszweigen nicht direkt zugeordnet werden können, sind den Aufwendungen für die Regulierung der Versicherungsfälle zuzurechnen. Honorare gerichtlich beeideter Sachverständiger für Schätzungsgutachten, die der Feststellung der Höhe des Risikos und damit im Falle eines Schadens der Abwehr nicht gerechtfertigter Ansprüche dienen, sind als Aufwendungen für Schadenabwehr zu erfassen.
 
@@ -341,9 +349,10 @@ soweit sie nicht den Funktionsbereichen Regulierung der Versicherungsfälle, Ver
 (6) Für die Vorlage gemäß Abs. 1 und 2 gilt § 31 sinngemäß.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40175543","since":"2016-01-01"} -->
+<!-- {"label":"§ 33","id":"NOR40187631","since":"2016-11-17","amended_by":"BGBl. II Nr. 323/2016"} -->
 
 **7. Abschnitt**
 **Schlussbestimmung**
 **Inkrafttreten**
-§ 33. Die Verordnung tritt mit 1. Jänner 2016 in Kraft und ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen.
+§ 33. (1) Die Verordnung tritt mit 1. Jänner 2016 in Kraft und ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen.
+(2) § 3 Abs. 1, 1a und 3, § 15 Abs. 2a, § 25a samt Überschrift sowie § 26 Abs. 1 letzter Satz in der Fassung der Verordnung BGBl. II Nr. 323/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
