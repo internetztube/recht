@@ -41,7 +41,7 @@ language_status: "official"
 (2) Auf die Mindestgewinnbeteiligung gemäß Abs. 1 können Überdotierungen aus früheren Geschäftsjahren angerechnet werden. Der anrechnungsfähige Betrag ergibt sich aus der wie folgt gekürzten Überdotierung: Die Kürzung hat für jedes auf die Überdotierung folgende Geschäftsjahr 10% der Überdotierung zu betragen; ferner sind alle bereits erfolgten Anrechnungen aus Vorjahren abzuziehen. Überdotierungen sind in der zeitlichen Reihenfolge, von der Ältesten beginnend, der ihnen zugrunde liegenden Aufwendungen bis zur Höhe ihrer Anrechnungsfähigkeit anzurechnen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40175024","since":"2016-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40187626","since":"2016-11-17","amended_by":"BGBl. II Nr. 322/2016"} -->
 
 **Mindestbemessungsgrundlage**
 § 4. (1) Die Mindestbemessungsgrundlage bestimmt sich aus den folgenden Posten und ist zu jedem Bilanzstichtag zu ermitteln:
@@ -50,8 +50,8 @@ language_status: "official"
 | 3. | – | Aufwendungen für Kapitalanlagen und Zinsenaufwendungen (§ 146 Abs. 5 Posten IV.3. VAG 2016); |
 | 4. | + | Sonstige versicherungstechnische Erträge (§ 146 Abs. 4 Posten III.4. VAG 2016); |
 | 5. | – | Aufwendungen für Versicherungsfälle (§ 146 Abs. 4 Posten III.5. VAG 2016); |
-| 6. | – | Erhöhung von versicherungstechnischen Rückstellungen (§ 146 Abs. 4 Posten III.6. VAG 2016) abzüglich des Postens gemäß Z 15; |
-| 7. | + | Verminderung von versicherungstechnischen Rückstellungen (§ 146 Abs. 4 Posten III.7. VAG 2016) abzüglich des Postens gemäß Z 16; |
+| 6. | – | Erhöhung von versicherungstechnischen Rückstellungen (§ 146 Abs. 4 Posten III.6. VAG 2016) abzüglich der Aufwendungen für die Dotierung der Zinszusatzrückstellung gemäß § 3 der Versicherungsunternehmen-Höchstzinssatzverordnung – VU-HZV, BGBl. II Nr. 266/2016, in der jeweils geltenden Fassung; |
+| 7. | + | Verminderung von versicherungstechnischen Rückstellungen (§ 146 Abs. 4 Posten III.7. VAG 2016) abzüglich der Erträge aus der Auflösung der Zinszusatzrückstellung gemäß § 3 VU-HZV; |
 | 8. | – | Aufwendungen für den Versicherungsbetrieb (§ 146 Abs. 4 Posten III.9. VAG 2016); |
 | 9. | – | Sonstige versicherungstechnische Aufwendungen (§ 146 Abs. 4 Posten III.11. VAG 2016); |
 | 10. | + | Sonstige nichtversicherungstechnische Erträge (§ 146 Abs. 5 Posten IV.5. VAG 2016); |
@@ -60,16 +60,15 @@ language_status: "official"
 | 13. | + | Auflösung der Risikorücklage gemäß § 143 VAG 2016 (§146 Abs. 5 Posten IV.13.a. VAG 2016); |
 | 14. | – | Zuweisung an die Risikorücklage gemäß § 143 VAG 2016 (§ 146 Abs. 5 Posten IV.14.a. VAG 2016); |
 | 15. | – | Aufwendungen für die Dotierung der Zinszusatzrückstellung gemäß Abs. 3 Z 3; |
-| 16. | + | Erträge aus der Auflösung der Zinszusatzrückstellung gemäß § 3 der Versicherungsunternehmen-Höchstzinssatzverordnung – VU-HZV, BGBl. II Nr. 292/2015. |
+| 16. | + | Erträge aus der Auflösung der Zinszusatzrückstellung gemäß § 3 Abs. 6 VU-HZV. |
 (2) Die Höhe der Mindestbemessungsgrundlage im Sinne des § 92 Abs. 4 VAG 2016 ist das Maximum aus der Summe der Posten gemäß Abs. 1 Z 1 bis 16 und dem Posten gemäß Abs. 1 Z 16.
 (3) In der Berechnung gemäß Abs. 1 und 2 sind zu berücksichtigen:
 - 1. die Posten gemäß Abs. 1 Z 2 und Z 3 im Verhältnis des mittleren Deckungserfordernisses des Geschäftsjahres der Lebensversicherungsverträge gemäß § 1 abzüglich des nicht gemäß Z 3 finanzierten Anteils der Zinszusatzrückstellung zu den mittleren gesamten Kapitalanlagen (§ 144 Abs. 2 Posten B. VAG 2016) und laufenden Guthaben bei Kreditinstituten, Schecks und Kassenbestand (§ 144 Abs. 2 Posten F.II. VAG 2016) des Geschäftsjahres;
 - 2. alle anderen Posten gemäß Abs. 1 nur insoweit, als sie auf Lebensversicherungsverträge gemäß § 1 entfallen; Erträge und Aufwendungen, die nicht direkt zuordenbar sind, sind möglichst verursachungsgerecht mit Hilfe geeigneter Schlüssel auf diese aufzuteilen.
 - 3. Für die Dotierung der Zinszusatzrückstellung gemäß § 3 VU-HZV kann bei der Ermittlung der Mindestbemessungsgrundlage gemäß Abs. 1 Z 15 ein Betrag abgezogen werden, der nicht höher ist als das Minimum von 0,3% des mittleren Deckungserfordernisses des Geschäftsjahres der Lebensversicherungsverträge gemäß § 1 und der Hälfte der Differenz der Soll-Werte der Zinszusatzrückstellung gemäß § 3 VU-HZV vom aktuellen Bilanzstichtag zum vorherigen Bilanzstichtag. Der Betrag des Postens gemäß Abs. 1 Z 15 ist mit der Summe der Posten gemäß Abs. 1 Z 1 bis 14 nach oben begrenzt.
 (4) In der Berechnung gemäß Abs. 1 und 2 sind nicht zu berücksichtigen:
-- 1. Aufwendungen und Erträge aus der Dotierung oder Auflösung der Zinszusatzrückstellung gemäß § 3 VU-HZV mit Ausnahme der Aufwendungen gemäß Abs. 3 Z 3;
-- 2. Steuern vom Einkommen und vom Ertrag (§ 146 Abs. 5 Posten IV.11. VAG 2016), soweit sie auf die Dotierung oder Auflösung der Zinszusatzrückstellung gemäß § 3 VU-HZV entfallen;
-- 3. die Zuführung oder Auflösung von latenten Steuern.
+- 1. Steuern vom Einkommen und vom Ertrag (§ 146 Abs. 5 Posten IV.11. VAG 2016), soweit sie auf die Dotierung oder Auflösung der Zinszusatzrückstellung gemäß § 3 VU-HZV entfallen;
+- 2. der Aufwand oder Ertrag aus der Veränderung bilanzierter latenter Steuern.
 (5) Wird die Höhe der vom Versicherungsunternehmen für den Vertragsabschluss und die Verwaltung des Versicherungsvertrags dem Versicherungsnehmer in Rechnung gestellten Kosten mit dem Versicherungsnehmer vertraglich vereinbart, dann sind für diese Versicherungsverträge die Teile der Posten in Abs. 1, die auf die geschäftsplanmäßig verrechneten Kosten und auf die verursachungsgerecht mit den Verträgen verbundenen Aufwendungen entfallen, bei der Ermittlung der Mindestbemessungsgrundlage nicht anzusetzen.
 
 ## § 5
@@ -92,8 +91,9 @@ language_status: "official"
 (4) Soweit aus versicherungstechnischer Sicht zu erwarten ist, dass Schlussgewinne das Zweifache der letzten laufenden Gewinnzuteilung nicht übersteigen, kann die Bildung eines Schlussgewinnfonds oder einer zusätzlichen Rückstellung in der Deckungsrückstellung unterbleiben.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40175027","since":"2016-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40187627","since":"2016-11-17","amended_by":"BGBl. II Nr. 322/2016"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 7. (1) Diese Verordnung tritt mit 1. Jänner 2016 in Kraft und ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen. Auf Geschäftsjahre, die vor dem 1. Jänner 2016 enden, sind die Vorschriften der Verordnung über die Gewinnbeteiligung in der Lebensversicherung (Gewinnbeteiligungs-Verordnung – GBVVU), BGBl. II Nr. 398/2006, in der Fassung der Verordnung BGBl. II Nr. 397/2013, anzuwenden.
 (2) Soweit Aufwendungen zur Bildung der Rückstellung nach § 3 der Höchstzinssatzverordnung, BGBl. Nr. 70/1995, in der Fassung der Verordnung BGBl. II Nr. 354/2012, als Abzugsposten berücksichtigt wurden, sind dementsprechend Erträge aus der Auflösung einer solchen Rückstellung als Hinzurechnungsposten zur Bemessungsgrundlage im Sinne des § 92 Abs. 4 VAG 2016 zu berücksichtigen. Die Auflösung hat binnen zehn Jahren zu erfolgen, wobei jährlich zumindest 10 % der zum 31. Dezember 2012 gebildeten Rückstellung aufzulösen sind.
+(3) § 4 Abs. 1 und 4 in der Fassung der Verordnung BGBl. II Nr. 322/2016 tritt mit dem der Kundmachung folgenden Tag in Kraft. § 4 Abs. 4 Z 2 gilt nicht für die zum 31. Dezember 2015 bilanzierten latenten Steuern, die bei der Ermittlung der Bemessungsgrundlage gemäß § 3 GBVVU berücksichtigt wurden. Diese latenten Steuern sind spätestens zum Zeitpunkt der Auflösung bei der Ermittlung der Mindestbemessungsgrundlage gemäß § 4 zu berücksichtigen.
