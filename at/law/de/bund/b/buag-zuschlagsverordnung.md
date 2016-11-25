@@ -57,7 +57,7 @@ der in der Anwartschaftsperiode geleisteten Zuschläge (§ 1).
 § 5. Der Zuschlag zum Lohn, der gemäß § 21a in Verbindung mit § 21 Abs. 1 und 3 BUAG zur Bestreitung des Aufwandes für die Abfertigungsregelung (Abfertigungsbeiträge an die Betriebliche Vorsorgekasse gemäß § 33b BUAG und Abfertigungen nach Abschnitt III BUAG) einschließlich der anteiligen Verwaltungskosten zu entrichten ist, beträgt für die Zuschlagszeiträume 2016/1 bis 2016/12 für eine Kalenderwoche (Beschäftigungswoche) das 1,5fache des um 20% erhöhten kollektivvertraglichen Stundenlohnes gemäß § 21a Abs. 3 und 4 BUAG.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40176689","since":"2015-12-08","amended_by":"BGBl. II Nr. 400/2015"} -->
+<!-- {"label":"§ 6","id":"NOR40187876","since":"2016-11-25","amended_by":"BGBl. II Nr. 344/2016"} -->
 
 **Inkrafttreten**
 § 6. (1) Diese Verordnung tritt mit 1. Jänner 2011 in Kraft.
@@ -68,3 +68,4 @@ der in der Anwartschaftsperiode geleisteten Zuschläge (§ 1).
 (5) § 5 in der Fassung der Verordnung BGBl. II Nr. 414/2013 tritt mit 1. Jänner 2014 in Kraft. Für die Berechnung, Vorschreibung und Eintreibung von Zuschlägen für Kalenderwochen (Beschäftigungswochen) oder Teile davon, die vor dem 1. Jänner 2014 liegen, ist § 5 in der bis dahin geltenden Fassung weiterhin anzuwenden.
 (6) § 1, § 3a und § 5 in der Fassung der Verordnung BGBl. II Nr. 357/2014 treten mit 1. Jänner 2015 in Kraft. Für die Berechnung, Vorschreibung und Eintreibung von Zuschlägen für Kalenderwochen (Beschäftigungswochen) oder Teile davon, die vor dem 1. Jänner 2015 liegen, ist § 5 in der bis dahin geltenden Fassung weiterhin anzuwenden.
 (7) § 5 in der Fassung der Verordnung BGBl. II Nr. 400/2015 tritt mit 1. Jänner 2016 in Kraft. Für die Berechnung, Vorschreibung und Eintreibung von Zuschlägen für Kalenderwochen (Beschäftigungswochen) oder Teile davon, die vor dem 1. Jänner 2016 liegen, ist § 5 in der bis dahin geltenden Fassung weiterhin anzuwenden.
+(8) § 5 in der Fassung der Verordnung BGBl. II Nr. 344/2016 tritt mit 1. Jänner 2017 in Kraft. Für die Berechnung, Vorschreibung und Eintreibung von Zuschlägen für Kalenderwochen (Beschäftigungswochen) oder Teile davon, die vor dem 1. Jänner 2017 liegen, ist § 5 in der bis dahin geltenden Fassung weiterhin anzuwenden.
