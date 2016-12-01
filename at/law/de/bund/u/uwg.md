@@ -450,7 +450,7 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 (2) Der Erlassung einer Verordnung auf Grund des zweiten Abschnittes dieses Gesetzes hat die Anhörung der Körperschaften voranzugehen, denen gesetzlich die Vertretung der in Betracht kommenden Interessen obliegt.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40169933","since":"2015-04-23","amended_by":"BGBl. I Nr. 49/2015"} -->
+<!-- {"label":"§ 44","id":"NOR40187730","since":"2016-12-01","amended_by":"BGBl. I Nr. 99/2016"} -->
 
 **Inkrafttreten**
 § 44. (1) Die §§ 2 Abs. 1 bis 6, 28a, 29 Abs. 2 und 43 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/1999 treten mit 1. April 2000 in Kraft.
@@ -462,6 +462,7 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 (7) Die §§ 1, 1a, 2, 2a, 3 Abs. 1, 4 Abs. 1 bis 3, 5, 6 Abs. 2, 8 Abs. 1, 14 Abs. 1 und 2, 18, 21, 27 Abs. 5, 28a, 31 Abs. 4, 33a Abs. 3, 45 und der Anhang in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2007 treten mit 12. Dezember 2007 in Kraft. Die §§ 4 Abs. 4, 6a und 19 Abs. 2 treten mit 12. Dezember 2007 außer Kraft.
 (8) § 9a samt seiner Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2013 tritt mit dem der Kundmachung folgenden Tag außer Kraft. § 14 Abs. 1, § 18, § 21 Abs. 1 sowie Z 6 des Anhangs in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2013 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (9) § 30 samt Überschrift tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt, frühestens jedoch mit Ablauf des 30. Mai 2015 außer Kraft.
+(10) § 1a Abs. 4 und Z 32 des Anhanges in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2016 treten mit dem Ablauf eines Monats nach der Kundmachung in Kraft und sind auch auf Verträge anzuwenden, die vor diesem Zeitpunkt abgeschlossen wurden.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40091906","since":"2007-12-12","amended_by":"BGBl. I Nr. 79/2007"} -->
