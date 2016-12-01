@@ -175,7 +175,7 @@ zu bezeichnen, bei denen der Grundpreis im Sinne des § 10a auszuzeichnen ist, w
 (3) Die mit der Überwachung der Einhaltung der Preisauszeichnungspflicht beauftragten Organe dürfen Geschäftsräume während der Öffnungszeiten betreten, um die zur Erfüllung ihrer Aufgabe notwendigen Erhebungen durchzuführen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40132485","since":"2011-11-22","amended_by":"BGBl. I Nr. 100/2011"} -->
+<!-- {"label":"§ 17","id":"NOR40187733","since":"2016-12-01","amended_by":"BGBl. I Nr. 99/2016"} -->
 
 **Inkrafttreten**
 § 17. (1) Dieses Bundesgesetz tritt mit dem ersten Tag des dritten Monats in Kraft, der auf seine Kundmachung folgt.
@@ -187,6 +187,7 @@ zu bezeichnen, bei denen der Grundpreis im Sinne des § 10a auszuzeichnen ist, w
 (7) Bis 28. Februar 2002 gilt § 10b Abs. 3 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2000 mit der Maßgabe, dass die Betriebsstätte über eine Verkaufsfläche von maximal 400 m² verfügt.
 (8) Verordnungen auf Grund des Bundesgesetzes BGBl. I Nr. 55/2000 können bereits ab dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag erlassen werden, dürfen aber frühestens mit 1. September 2000 in Kraft gesetzt werden.
 (9) § 9 Abs. 5 und § 13 Abs. 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2011 treten mit dem Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
+(10) § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2016 tritt mit Ablauf eines Monats nach der Kundmachung in Kraft. § 7 zweiter und dritter Satz sind auch auf Verträge anzuwenden, die vor diesem Zeitpunkt abgeschlossen wurden. Gleichzeitig tritt § 8 außer Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12078404","since":"1992-06-01"} -->
