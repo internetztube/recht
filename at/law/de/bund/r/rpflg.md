@@ -472,7 +472,7 @@ language_status: "official"
 § 44. (Anm.: Änderung des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896)
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40173229","since":"2015-07-31","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 45","id":"NOR40187861","since":"2016-12-01","amended_by":"BGBl. I Nr. 98/2016"} -->
 
 **Inkrafttreten**
 § 45. (1) Dieses Bundesgesetz tritt am 1. Jänner 1986 in Kraft.
@@ -486,9 +486,10 @@ language_status: "official"
 (9) § 19 in der Fassung der EO-Nov. 2014, BGBl. I Nr. 69/2014 tritt mit 1. Jänner 2015 in Kraft; die Bestimmung ist anzuwenden, wenn der verfahrenseinleitende Schriftsatz nach dem 31. Dezember 2014 bei Gericht einlangt.
 (10) § 22 Abs. 2 Z 4 lit. a und b in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
 (10) § 18 in der Fassung des Erbrechts-Änderungsgesetzes 2015 (ErbRÄG 2015), BGBl. I Nr. 87/2015, tritt mit 1. Jänner 2017 in Kraft.
+(12) § 17 Abs. 2 Z 4 und 5 sowie § 17 Abs. 3 treten mit 2. Jänner 2017 in Kraft. § 16 Abs. 1 Z 6, § 17a, § 18 Abs. 2 Z 1 lit. a, § 19 Abs. 2 Z 4, § 22 Abs. 1, Abs. 2 Z 1 lit. b und c, Z 2 lit. a, Z 3 lit. b, Z 4 lit. c und d sowie Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2016 treten mit 1. Jänner 2018 in Kraft. Gleichzeitig tritt § 18 Abs. 2 Z 1 lit. d außer Kraft.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40105093","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+<!-- {"label":"§ 46","id":"NOR40187862","since":"2016-12-01","amended_by":"BGBl. I Nr. 98/2016"} -->
 
 **Übergangsvorschriften**
 § 46. (1) Der im § 23 vorgesehenen Gerichtskanzleiprüfung ist die Erste Kanzleiprüfung, der Prüfung für den Fachdienst bei Gericht die Grundbuchsführerprüfung gleichzuhalten.
@@ -498,6 +499,7 @@ language_status: "official"
 - 3. der Prüfungsurlaub beträgt einen Arbeitstag;
 - 4. für die schriftliche Prüfung ist eine Dauer von vier Stunden festzusetzen.
 (3) Eine vor dem 1. April 2009 erfolgte Bestellung für ein den Wirkungskreis der Pflegschaftssachen umfassendes Arbeitsgebiet gilt als Bestellung für ein den Wirkungskreis „Kindschafts- und Sachwalterschaftsangelegenheiten“ umfassendes Arbeitsgebiet.
+(4) § 16 Abs. 1 Z 6, § 19 Abs. 2 Z 4, § 22 Abs. 1, Abs. 2 Z 1 lit. b und c, Z 2 lit. a, Z 3 lit. b, Z 4 lit. c und d sowie Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2016 sind auf Verfahren anzuwenden, in denen der verfahrenseinleitende Antrag bei Gericht nach dem 31. Dezember 2017 angebracht wird oder, wenn eine Entscheidung von Amts wegen getroffen wird, der Beschluss nach dem 31. Dezember 2017 gefasst wird. § 17 Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2016 ist auf Aufschiebungsanträge anzuwenden, die bei Gericht nach dem 1. Jänner 2017 angebracht werden. § 17 Abs. 3 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2016 ist auf Verfahren anzuwenden, in denen der verfahrenseinleitende Antrag bei Gericht nach dem 1. Jänner 2017 angebracht wird. § 17 Abs. 3 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2016 ist auf Anträge auf Versagung anzuwenden, die bei Gericht nach dem 1. Jänner 2017 angebracht werden. § 17a in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2016 ist auf Insolvenzverfahren, die nach dem 31. Dezember 2017 eröffnet werden sowie auf Eröffnungsverfahren, in denen der Eröffnungsantrag nach dem 31. Dezember 2017 angebracht wird, und auf Stimmrechtsentscheidungen, die nach dem 31. Dezember 2017 getroffen werden, anzuwenden. § 18 Abs. 2 Z 1 lit. a und d in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2016 sind auf Verlassenschaftsverfahren anzuwenden, die nach dem 31. Dezember 2017 bei Gericht oder beim Gerichtskommissär anhängig werden.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12033940","since":"1986-01-01"} -->
