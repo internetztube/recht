@@ -70,7 +70,7 @@ wobei ein gleichzeitiges Tätigwerden für mehr als eine Abteilung oder Organisa
 in österreichisches Recht umgesetzt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40179647","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 4","id":"NOR40190733","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
 
 **Erfordernisse zur Berufsausübung**
 § 4. (1) Zur selbständigen Ausübung des ärztlichen Berufes als approbierter Arzt, als Arzt für Allgemeinmedizin oder als Facharzt bedarf es, unbeschadet der §§ 34 bis 37, des Nachweises der Erfüllung der nachfolgend angeführten allgemeinen und besonderen Erfordernisse sowie der Eintragung in die Ärzteliste.
@@ -93,10 +93,12 @@ in österreichisches Recht umgesetzt.
   - a) eines an einer Universität in der Republik Österreich erworbenen Doktorats der gesamten Heilkunde oder eines gleichwertigen, im Ausland erworbenen und in Österreich als Doktorat der gesamten Heilkunde nostrifizierten akademischen Grads oder
   - b) einer Berufsqualifikation gemäß § 5 Z 1 oder gemäß § 5a sowie
 - 3. der Eintragung in die Ärzteliste.
-(5) Ist die Vorlage von einzelnen Nachweisen hinsichtlich besonderer Erfordernisse durch Personen, denen der Status eines Asylberechtigten gemäß § 3 des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100/2005, oder eines subsidiär Schutzberechtigten gemäß § 8 AsylG 2005 oder ein entsprechender Status nach vorherigen asylrechtlichen Bestimmungen zuerkannt worden ist (Begünstigte gemäß Art. 27 Abs. 3 Richtlinie 2004/83/EG), nicht möglich, so ist von der Verpflichtung zur Vorlage abzusehen, wenn innerhalb einer angemessenen Frist vom Antragsteller glaubhaft gemacht wird, dass
-- 1. die betreffenden Nachweise nicht beigebracht werden können und
-- 2. die sonstigen vorgelegten Nachweise für eine Entscheidung ausreichen.
-(6) Ist die Vorlage aller Nachweise hinsichtlich besonderer Erfordernisse durch Personen, denen der Status eines Asylberechtigten gemäß § 3 AsylG 2005 oder eines subsidiär Schutzberechtigten gemäß § 8 AsylG 2005 oder ein entsprechender Status nach vorherigen asylrechtlichen Bestimmungen zuerkannt worden ist (Begünstigte gemäß Art. 27 Abs. 3 Richtlinie 2004/83/EG), nicht möglich, so ist von der Verpflichtung zur Vorlage abzusehen, wenn innerhalb einer angemessenen Frist vom Antragsteller glaubhaft gemacht wird, dass die betreffenden Nachweise nicht beigebracht werden können und diesen Personen Zugang zur Prüfung zum Arzt für Allgemeinmedizin oder zur Facharztprüfung zu gewähren.
+(5) Ist, unbeschadet der notwendigen Erfüllung des besonderen Erfordernisses hinsichtlich der Grundausbildung gemäß § 4 Abs. 3 Z 1 (Nostrifizierung), die Vorlage von Nachweisen hinsichtlich der Erfüllung von besonderen Erfordernissen durch Antragstellerinnen/Antragsteller, denen
+- 1. der Status einer Asylberechtigten/eines Asylberechtigten gemäß § 3 des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100/2005, oder
+- 2. einer subsidiär Schutzberechtigten/eines subsidiär Schutzberechtigten gemäß § 8 AsylG 2005 oder
+- 3. ein entsprechender Status nach vorherigen asylrechtlichen Bestimmungen
+zuerkannt worden ist (Personen gemäß Art. 28 der Richtlinie 2011/95/EU), nicht möglich, so ist von der Verpflichtung zur Vorlage abzusehen, wenn innerhalb einer angemessenen Frist von der Antragstellerin/vom Antragsteller glaubhaft gemacht wird, dass die betreffenden Nachweise nicht beigebracht werden können.
+(6) Im Fall des Abs. 5 hat die Österreichische Ärztekammer aufgrund der Angaben der Antragstellerin/des Antragstellers die Erfüllung der besonderen Erfordernisse unter Anwendung der §§ 5a und 14 zu prüfen. Allfällige fehlende Ausbildungszeiten hat die Antragstellerin/der Antragsteller als Turnusärztin/Turnusarzt nachzuholen. Sofern die besonderen Erfordernisse hinsichtlich der praktischen Ausbildung erfüllt sind, hat die Österreichische Ärztekammer der Antragstellerin/dem Antragssteller Zugang zur Prüfung zur Ärztin/zum Arzt für Allgemeinmedizin oder zur Fachärztinprüfung/Facharztprüfung zu gewähren und bei erfolgreicher Absolvierung ein Diplom gemäß § 15 auszustellen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40179648","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
@@ -179,7 +181,7 @@ zu absolvieren und den Erfolg der Ausbildung und Prüfung nachzuweisen (§ 26).
 (5) Die Organisation und Durchführung der Facharztprüfung obliegt der Österreichischen Ärztekammer, die sich dazu der Österreichischen Akademie der Ärzte bedienen darf. Die Österreichische Ärztekammer hat nähere Vorschriften über die Organisation und Durchführung der Facharztprüfung, einschließlich eines für die Durchführung der Prüfung zu entrichtenden Prüfungsentgeltes zu erlassen. Bei der Festsetzung des Prüfungsentgeltes ist auf den mit der Organisation und Durchführung der Prüfung verbundenen Zeit- und Sachaufwand Bedacht zu nehmen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40165441","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
+<!-- {"label":"§ 9","id":"NOR40190734","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
 
 **Ausbildungsstätten für die Ausbildung zum Arzt für Allgemeinmedizin**
 § 9. (1) Ausbildungsstätten für die Ausbildung gemäß § 7 sind Abteilungen und sonstige Organisationseinheiten von Krankenanstalten, einschließlich Universitätskliniken, sonstige Organisationseinheiten von Medizinischen Universitäten oder Universitäten, an denen eine Medizinische Fakultät eingerichtet ist, sowie Sonderkrankenanstalten, die von der Österreichischen Ärztekammer als Ausbildungsstätten für die Ausbildung zum Arzt für Allgemeinmedizin anerkannt worden sind.
@@ -187,7 +189,7 @@ zu absolvieren und den Erfolg der Ausbildung und Prüfung nachzuweisen (§ 26).
 - 1. nachweislich über einen fachärztlichen Dienst verfügt, der von einem Facharzt des betreffenden Sonderfaches geleitet wird, dieser oder der den Leiter vertretende Facharzt zumindest während der Kernarbeitszeit anwesend ist, sodass die Anleitung und Aufsicht der Turnusärzte gewährleistet ist, und neben diesem mindestens ein weiterer zur selbständigen Berufsausübung berechtigter Facharzt des betreffenden Sonderfaches beschäftigt ist;
 - 2. im Hinblick auf die von ihr erbrachten medizinischen Leistungen nach Inhalt und Umfang den Turnusärzten die erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten vermittelt;
 - 3. über alle zur Erreichung des Ausbildungszieles erforderlichen fachlichen Einrichtungen und Geräte einschließlich des erforderlichen Lehr- und Untersuchungsmaterials verfügt;
-- 4. sofern pflegerische Leistungen zu erbringen sind, über einen Pflegedienst verfügt, der die Durchführung jener Tätigkeiten, die in § 15 Abs. 5 Gesundheits- und Krankenpflegegesetz (GuKG), BGBl. I Nr. 108/1997, ausdrücklich bezeichnet sind, gewährleistet und Turnusärzte für diese Tätigkeiten insbesondere im Zeitraum der neunmonatigen Basisausbildung herangezogen werden können, wenn dies für den Erwerb der für die Erreichung des Ausbildungsziels erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten notwendig ist;
+- 4. sofern pflegerische Leistungen zu erbringen sind, über einen Pflegedienst verfügt, der die Durchführung jener Tätigkeiten, die in § 15 Abs. 5 Gesundheits- und Krankenpflegegesetz (GuKG), BGBl. I Nr. 108/1997, in der Fassung des Bundesgesetzes BGBI. I Nr. 185/2013, ausdrücklich bezeichnet sind, gewährleistet und Turnusärzte für diese Tätigkeiten insbesondere im Zeitraum der neunmonatigen Basisausbildung herangezogen werden können, wenn dies für den Erwerb der für die Erreichung des Ausbildungsziels erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten notwendig ist;
 - 5. über ein schriftliches Ausbildungskonzept verfügt, das die Vermittlung der Lerninhalte gemäß den auf Basis dieses Gesetzes erlassenen Verordnungen zeitlich und inhaltlich strukturiert festlegt.
 (3) Gleichzeitig mit der Anerkennung einer Ausbildungsstätte für die Ausbildung zum Arzt für Allgemeinmedizin gemäß § 7 ist die Zahl der Ausbildungsstellen für die Ausbildung im jeweiligen Fachgebiet, festzusetzen. Dabei sind die in Abs. 2 für die Anerkennung als Ausbildungsstätte genannten Voraussetzungen einschließlich der Zahl der ausbildenden Ärzte, die allfällige Bettenzahl sowie der Inhalt und Umfang der medizinischen Leistungen der Einrichtung entsprechend zu berücksichtigen. Die Zahl der in einer Ausbildungsstätte festgesetzten Ausbildungsstellen für die Ausbildung zum Arzt für Allgemeinmedizin darf die Zahl der dort beschäftigten Fachärzte nicht überschreiten.
 (4) Die erstmalige Anerkennung als Ausbildungsstätte wird für einen Zeitraum von sieben Jahren erteilt, gerechnet ab dem im Anerkennungsbescheid festgelegten Wirksamkeitsdatum. Der Zeitraum verlängert sich jeweils um sieben Jahre, sofern das Rezertifizierungsverfahren gemäß § 13a ergibt, dass die Voraussetzungen für die Anerkennung weiterhin bestehen.
@@ -197,7 +199,7 @@ zu absolvieren und den Erfolg der Ausbildung und Prüfung nachzuweisen (§ 26).
 - 2. diese teilweise oder zur Gänze weggefallen sind oder
 - 3. Tatsachen vorliegen, aus denen sich ergibt, dass die Anforderungen an die Ausbildung nicht oder nicht mehr erfüllt werden oder
 - 4. Veränderungen im Versorgungsauftrag, der Leistungsstatistik und/oder der personellen oder materiellen Ausstattung der Ausbildungsstätte auftreten, die die Ausbildung nicht mehr gewährleisten.
-Gleiches gilt sinngemäß für die Zahl der festgesetzten Ausbildungsstellen.
+Gleiches gilt sinngemäß für die Zahl der festgesetzten Ausbildungsstellen. Der Träger der Ausbildungsstätte hat im Falle einer Umstrukturierung einer Ausbildungsstätte dies der Österreichischen Ärztekammer unverzüglich schriftlich bekanntzugeben, wobei die Anerkennung weiterhin bestehen bleibt, sofern die Voraussetzungen für eine Anerkennung weiterhin erfüllt sind.
 (7) Mit der Anerkennung als Ausbildungsstätte kann das Anerkennungsausmaß entsprechend eingeschränkt werden, wenn die Ausbildungsstätte nicht das gesamte Gebiet des betreffenden Fachgebietes umfasst oder die von ihr erbrachten medizinischen Leistungen nicht gewährleisten, dass den Turnusärzten die erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten auf dem jeweiligen Fachgebiet zur Gänze vermittelt werden können.
 (8) Eine rückwirkende Anerkennung als Ausbildungsstätte oder rückwirkende Festsetzung einer Ausbildungsstelle für die Ausbildung zum Arzt für Allgemeinmedizin ist nur auf Antrag und nur für einen Zeitraum von höchstens einem Jahr ab Antragstellung zulässig. In diesem Zeitraum müssen die hiefür geltenden Voraussetzungen ohne Unterbrechung vorgelegen sein.
 (9) Die Ausbildungsstätten sind in das von der Österreichischen Ärztekammer elektronisch geführte Verzeichnis der Ausbildungsstätten für die Ausbildung zum Arzt für Allgemeinmedizin aufzunehmen. Das Verzeichnis ist laufend zu aktualisieren und auf der Homepage der Österreichischen Ärztekammer zu veröffentlichen.
@@ -206,7 +208,7 @@ Gleiches gilt sinngemäß für die Zahl der festgesetzten Ausbildungsstellen.
 (12) Bei der Anerkennung von Ausbildungsstätten und der Festsetzung von Ausbildungsstellen sind die Zahl der betroffenen Turnusärzte und Abteilungen oder sonstigen Organisationseinheiten sowie die entsprechenden organisatorischen Rahmenbedingungen von abteilungs- oder organisationseinheitsübergreifender Tätigkeit gemäß § 7 Abs. 3 vorzulegen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40165442","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
+<!-- {"label":"§ 10","id":"NOR40190735","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
 
 **Ausbildungsstätten für die Ausbildung zum Facharzt**
 § 10. (1) Ausbildungsstätten für die Ausbildung gemäß § 8 sind Abteilungen und sonstige Organisationseinheiten von Krankenanstalten, einschließlich Universitätskliniken, sonstige Organisationseinheiten von Medizinischen Universitäten oder Universitäten, an denen eine Medizinische Fakultät eingerichtet ist, Sonderkrankenanstalten, Untersuchungsanstalten der Gesundheitsverwaltung, arbeitsmedizinische Zentren gemäß § 80 des ArbeitnehmerInnenschutzgesetzes (ASchG), BGBl. Nr. 450/1994, Anstalten, die für die Unterbringung geistig abnormer oder entwöhnungsbedürftiger Rechtsbrecher bestimmt sind, sowie Krankenabteilungen in Justizanstalten, die von der Österreichischen Ärztekammer als Ausbildungsstätten für die Ausbildung zum Facharzt eines Sonderfaches anerkannt worden sind.
@@ -214,7 +216,7 @@ Gleiches gilt sinngemäß für die Zahl der festgesetzten Ausbildungsstellen.
 - 1. nachweislich über einen fachärztlichen Dienst verfügt, der von einem Facharzt des betreffenden Sonderfaches geleitet wird, dieser oder der den Leiter vertretende Facharzt zumindest während der Kernarbeitszeit anwesend ist, sodass die Anleitung und Aufsicht der Turnusärzte gewährleistet ist, und neben diesem mindestens ein weiterer zur selbständigen Berufsausübung berechtigter Facharzt des betreffenden Sonderfaches beschäftigt ist; unter Bedachtnahme auf die Besonderheit einzelner Sonderfächer kann die Leitung der Ausbildungsstätte auch von einem Absolventen einer entsprechenden anderen naturwissenschaftlichen Studienrichtung wahrgenommen werden, sofern mit der unmittelbaren Anleitung der und Aufsicht über die Turnusärzte ein Facharzt des betreffenden Sonderfaches betraut worden ist;
 - 2. im Hinblick auf die von ihr erbrachten medizinischen Leistungen nach Inhalt und Umfang den Turnusärzten die erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten entsprechend der Sonderfach-Grundausbildung sowie der Sonderfach-Schwerpunktausbildung vermittelt;
 - 3. über alle zur Erreichung des Ausbildungszieles erforderlichen fachlichen Einrichtungen und Geräte einschließlich des erforderlichen Lehr- und Untersuchungsmaterials verfügt;
-- 4. sofern pflegerische Leistungen zu erbringen sind, über einen Pflegedienst verfügt, der die Durchführung jener Tätigkeiten, die in § 15 Abs. 5 GuKG ausdrücklich bezeichnet sind, gewährleistet und Turnusärzte für diese Tätigkeiten insbesondere im Zeitraum der neunmonatigen Basisausbildung herangezogen werden können, wenn dies für den Erwerb der für die Erreichung des Ausbildungsziels erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten notwendig ist;
+- 4. sofern pflegerische Leistungen zu erbringen sind, über einen Pflegedienst verfügt, der die Durchführung jener Tätigkeiten, die in § 15 Abs. 5 GuKG in der Fassung des Bundesgesetzes BGBI. I Nr. 185/2013 ausdrücklich bezeichnet sind, gewährleistet und Turnusärzte für diese Tätigkeiten insbesondere im Zeitraum der neunmonatigen Basisausbildung herangezogen werden können, wenn dies für den Erwerb der für die Erreichung des Ausbildungsziels erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten notwendig ist;
 - 5. über ein schriftliches Ausbildungskonzept verfügt, das die Vermittlung der Lerninhalte gemäß den auf Basis dieses Gesetzes erlassenen Verordnungen zeitlich und inhaltlich strukturiert festlegt.
 (3) Gleichzeitig mit der Anerkennung einer Ausbildungsstätte für die Ausbildung zum Facharzt eines Sonderfaches gemäß § 8 ist die Zahl der Ausbildungsstellen für die Sonderfach-Grundausbildung sowie die Sonderfach-Schwerpunktausbildung, festzusetzen. Dabei sind die in Abs. 2 für die Anerkennung als Ausbildungsstätte genannten Voraussetzungen einschließlich der Zahl der ausbildenden Ärzte, die allfällige Bettenzahl sowie der Inhalt und Umfang der medizinischen Leistungen der Einrichtung entsprechend zu berücksichtigen.
 (4) Für jede Ausbildungsstelle gemäß Abs. 3 ist neben dem Ausbildungsverantwortlichen oder dem mit der unmittelbaren Anleitung und Aufsicht der Turnusärzte betrauten Facharzt mindestens ein weiterer in Vollzeitbeschäftigung (oder mehrere teilzeitbeschäftigte Fachärzte im Ausmaß einer Vollzeitbeschäftigung) stehender zur selbständigen Berufsausübung berechtigter Facharzt des betreffenden Sonderfaches zu beschäftigen.
@@ -226,7 +228,7 @@ Gleiches gilt sinngemäß für die Zahl der festgesetzten Ausbildungsstellen.
 - 2. diese teilweise oder zur Gänze weggefallen sind oder
 - 3. Tatsachen vorliegen, aus denen sich ergibt, dass die Anforderungen an die Ausbildung nicht oder nicht mehr erfüllt werden oder
 - 4. Veränderungen im Versorgungsauftrag, der Leistungsstatistik und/oder der personellen oder materiellen Ausstattung der Ausbildungsstätte auftreten, die die Ausbildung nicht mehr gewährleisten.
-Gleiches gilt sinngemäß für die Zahl der festgesetzten Ausbildungsstellen.
+Gleiches gilt sinngemäß für die Zahl der festgesetzten Ausbildungsstellen. Der Träger der Ausbildungsstätte hat im Falle einer Umstrukturierung einer Ausbildungsstätte dies der Österreichischen Ärztekammer unverzüglich schriftlich bekanntzugeben, wobei die Anerkennung weiterhin bestehen bleibt, sofern die Voraussetzungen für eine Anerkennung weiterhin erfüllt sind.
 (9) Mit der Anerkennung als Ausbildungsstätte kann das Anerkennungsausmaß entsprechend eingeschränkt werden, wenn die Ausbildungsstätte nicht das gesamte Gebiet der betreffenden Sonderfach-Grundausbildung oder Sonderfach-Schwerpunktausbildung umfasst oder die von ihr erbrachten medizinischen Leistungen nicht gewährleisten, dass Turnusärzten die erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten auf dem jeweiligen Gebiet der betreffenden Sonderfach-Grundausbildung oder Sonderfach-Schwerpunktausbildung zur Gänze vermittelt werden können.
 (10) Eine rückwirkende Anerkennung als Ausbildungsstätte oder rückwirkende Festsetzung einer Ausbildungsstelle für die Ausbildung in einem Sonderfach ist nur auf Antrag und nur für einen Zeitraum von höchstens einem Jahr gerechnet ab Antragstellung zulässig. In diesem Zeitraum müssen die hiefür geltenden Voraussetzungen ohne Unterbrechung vorgelegen sein.
 (11) Die Ausbildungsstätten sind in das von der Österreichischen Ärztekammer elektronisch geführte Verzeichnis der Ausbildungsstätten für die Ausbildung zum Facharzt eines Sonderfaches aufzunehmen. Das Verzeichnis ist laufend zu aktualisieren und auf der Homepage der Österreichischen Ärztekammer zu veröffentlichen.
@@ -346,28 +348,28 @@ Gleiches gilt sinngemäß für die Zahl der festgesetzten Ausbildungsstellen.
 durchzuführenden Verfahren erlassen. Die Höhe der Bearbeitungsgebühr hat sich nach dem mit der Durchführung der Verfahren durchschnittlich verbundenen Personal- und Sachaufwand zu richten.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40170088","since":"2015-07-01","amended_by":"BGBl. I Nr. 56/2015"} -->
+<!-- {"label":"§ 14","id":"NOR40190736","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
 
 **Anrechnung von Zeiten ärztlicher Aus- oder Weiterbildung und ärztlicher Tätigkeiten**
 § 14. (1) Sofern § 5a nicht zur Anwendung kommt, hat die Österreichische Ärztekammer unter der Voraussetzung der Gleichwertigkeit
-- 1. im Rahmen der Ausbildung zum Arzt für Allgemeinmedizin oder Facharzt oder in einem Additivfach gemäß der Ärztinnen-/Ärzte-Ausbildungsordnung 2006 (ÄAO 2006), BGBl. II Nr. 286/2006, absolvierte Ausbildungszeiten,
+- 1. im Rahmen der Ausbildung zum Arzt für Allgemeinmedizin oder Facharzt oder in einem Additivfach gemäß der Ärztinnen-/Ärzte-Ausbildungsordnung 2006 (ÄAO 2006), BGBl. II Nr. 286/2006, oder der Ärztinnen-/Ärzte-Ausbildungsordnung 2015 (ÄAO 2015), BGBl. II Nr. 147/2015, absolvierte Ausbildungszeiten,
 - 2. im Ausland gemäß den entsprechenden ausländischen Aus- oder Weiterbildungsvorschriften absolvierte ärztliche Aus- oder Weiterbildungszeiten,
 - 3. in einem anderen Mitgliedstaat der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft unter Anleitung und Aufsicht absolvierte Zeiten ärztlicher Tätigkeiten zum Zweck des Erwerbs von auf die Erlangung der Berufsberechtigung als Arzt für Allgemeinmedizin oder als Facharzt gerichteten Kenntnissen, Erfahrungen und Fertigkeiten,
 - 4. Zeiten des Präsenz- oder Ausbildungsdienstes sowie
 - 5. des Zivildienstes
-auf die jeweils für die Ausbildung zum Arzt für Allgemeinmedizin oder zum Facharzt oder für die Ausbildung in einem Additivfach gemäß der Ärztinnen-/Ärzte-Ausbildungsordnung 2006 (ÄAO 2006), BGBl. II Nr. 286/2006, vorgesehene Dauer anzurechnen.
+auf die jeweils für die Ausbildung zum Arzt für Allgemeinmedizin oder zum Facharzt oder für die Ausbildung in einem Additivfach gemäß der Ärztinnen-/Ärzte-Ausbildungsordnung 2006 (ÄAO 2006), BGBl. II Nr. 286/2006, oder der Ärztinnen-/Ärzte-Ausbildungsordnung 2015 (ÄAO 2015), BGBl. II Nr. 147/2015, vorgesehene Dauer anzurechnen.
 (2) Ein Antrag gemäß Abs. 1 ist im Wege der Landesärztekammer jenes Bundeslandes einzubringen, in dem der Hauptwohnsitz oder, wenn der Antragsteller keinen Hauptwohnsitz in Österreich hat, der zuletzt in Österreich innegehabte Hauptwohnsitz oder, sofern ein solcher nicht bestanden hat, der letzte Wohnsitz oder Aufenthalt des Antragstellers in Österreich gelegen ist. Sofern auch ein solcher nicht bestanden hat, ist der Antrag im Wege einer vom Antragsteller zu wählenden Landesärztekammer einzubringen. Diese hat nach Prüfung der formellen Voraussetzungen den Antrag der Österreichischen Ärztekammer zu übermitteln. Bei einem Antrag gemäß Abs. 1 hat die Österreichische Ärztekammer den Antragsteller nach Beurteilung von Inhalt und Dauer der absolvierten Zeiten anhand der vorgelegten Unterlagen und unter Berücksichtigung seiner Berufserfahrung, Zusatzausbildung und sonstigen ärztlichen Aus- oder Weiterbildung über die anrechenbaren Ausbildungszeiten zu unterrichten.
 (3) Die Österreichische Ärztekammer hat mit Bescheid innerhalb einer Frist von vier Monaten ab dem Zeitpunkt, zu dem der Antragsteller den Antrag einschließlich der vollständigen Unterlagen einreicht, zu entscheiden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40165449","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
+<!-- {"label":"§ 15","id":"NOR40190737","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
 
 **Diplome und Bescheinigungen**
 § 15. (1) Die Österreichische Ärztekammer hat Personen, die die Ausbildungserfordernisse gemäß § 7 Abs. 1 oder § 8 Abs. 1 erfüllen, auf Antrag ein Diplom über die erfolgreiche Absolvierung einer
 - 1. Ausbildung zum Arzt für Allgemeinmedizin (Diplom über die besondere Ausbildung in der Allgemeinmedizin),
 - 2. Ausbildung zum Facharzt (Facharztdiplom) oder
 - 3. Ausbildung in einem Additivfach (Additivfachdiplom)
-auszustellen.
+auszustellen. Sofern hervorkommt, dass eine für die Ausstellung erforderliche Voraussetzung schon ursprünglich nicht bestanden hat oder die Ausstellung erschlichen wurde, hat die betreffende Person auf Verlangen der Österreichischen Ärztekammer das Diplom zur Einziehung unverzüglich zu übermitteln.
 (2) Die Österreichische Ärztekammer hat Personen, denen vor dem 1. Jänner 1994 ein Ausbildungsnachweis über die Absolvierung der Ausbildung zum praktischen Arzt oder zum Facharzt eines Sonderfaches, dessen Bezeichnung mit den im Anhang V Nummer 5.1.1., 5.1.2, 5.1.3. oder 5.1.4. der Richtlinie 2005/36/EG für Österreich angeführten Bezeichnungen nicht übereinstimmt, ausgestellt worden ist, auf Antrag eine Bescheinigung im Sinne des Artikels 23 Abs. 6 dieser Richtlinie auszustellen, sofern dieser Ausbildungsnachweis
 - 1. den Abschluss einer Ausbildung belegt, die dem Artikel 24, 25 oder 28 der Richtlinie 2005/36/EG entspricht und
 - 2. dem im Anhang V Nummer 5.1.1., 5.1.2., 5.1.3. oder 5.1.4. der Richtlinie 2005/36/EG für Österreich angeführten Diplom gleichzuhalten ist.
@@ -652,10 +654,10 @@ aufgenommen werden.
 (9) Der „Leitende Notarzt“ ist gegenüber den am Einsatz beteiligten Ärzten und Sanitätspersonen weisungsbefugt und hat zur Kennzeichnung Schutzkleidung mit der Aufschrift „Leitender Notarzt“ zu tragen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40139264","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 41","id":"NOR40190740","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
 
 **Amtsärzte, Polizeiärzte, Militärärzte**
-§ 41. (1) Amtsärzte sind die bei den Sanitätsbehörden hauptberuflich tätigen Ärzte, die behördliche Aufgaben zu vollziehen haben. Als Amtsärzte gelten auch die Arbeitsinspektionsärzte gemäß § 17 Abs. 1 des Arbeitsinspektionsgesetzes 1993, BGBl. Nr. 27.
+§ 41. (1) Amtsärzte sind die bei den Sanitätsbehörden tätigen Ärzte, die behördliche Aufgaben zu vollziehen haben. Als Amtsärzte gelten auch die Arbeitsinspektionsärzte gemäß § 17 Abs. 1 des Arbeitsinspektionsgesetzes 1993, BGBl. Nr. 27.
 (2) Polizeiärzte sind Amtsärzte, die für eine Landespolizeidirektion oder das Bundesministerium für Inneres auf Grund einer vertraglichen Vereinbarung oder eines öffentlichen rechtlichen Dienstverhältnisses tätig werden.
 (3) Militärärzte sind die als Offiziere des militärmedizinischen Dienstes sowie die auf Grund eines Vertrages oder auf Grund einer Einberufung zum Präsenz- oder Ausbildungsdienst beim Bundesheer tätigen Ärzte.
 (4) Dieses Bundesgesetz ist auf Amtsärzte hinsichtlich ihrer amtsärztlichen Tätigkeit nicht anzuwenden. Dies gilt nicht für Polizeiärzte in Ausübung kurativer Tätigkeiten für die Dienstbehörde.
@@ -913,7 +915,7 @@ eines entsprechenden Versicherungsvertrags nachzuweisen. Die Versicherer sind ve
 (4) Die Österreichische Ärztekammer kann nähere Vorschriften über die Art und Form der im Abs. 1 genannten Informationen erlassen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40165463","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
+<!-- {"label":"§ 54","id":"NOR40190743","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
 
 **Verschwiegenheits-, Anzeige- und Meldepflicht**
 § 54. (1) Der Arzt und seine Hilfspersonen sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekannt gewordenen Geheimnisse verpflichtet.
@@ -921,7 +923,11 @@ eines entsprechenden Versicherungsvertrags nachzuweisen. Die Versicherer sind ve
 - 1. nach gesetzlichen Vorschriften eine Meldung des Arztes über den Gesundheitszustand bestimmter Personen vorgeschrieben ist,
 - 2. Mitteilungen oder Befunde des Arztes an die Sozialversicherungsträger und Krankenfürsorgeanstalten oder sonstigen Kostenträger in dem Umfang, als er für den Empfänger zur Wahrnehmung der ihm übertragenen Aufgaben eine wesentliche Voraussetzung bildet, erforderlich sind,
 - 3. die durch die Offenbarung des Geheimnisses bedrohte Person den Arzt von der Geheimhaltung entbunden hat,
-- 4. die Offenbarung des Geheimnisses nach Art und Inhalt zum Schutz höherwertiger Interessen der öffentlichen Gesundheitspflege oder der Rechtspflege unbedingt erforderlich ist.
+- 4. die Offenbarung des Geheimnisses nach Art und Inhalt zum Schutz höherwertiger Interessen
+  - a) der öffentlichen Gesundheitspflege,
+  - b) der Rechtspflege oder
+  - c) von einwilligungsunfähigen Patientinnen/Patienten im Zusammenhang mit der Bereitstellung der für die Behandlungskontinuität unerlässlichen Eckdaten gegenüber den mit der Pflege betrauten Personen
+unbedingt erforderlich ist.
 (3) Die Verschwiegenheitspflicht besteht auch insoweit nicht, als die für die Honorar- oder Medikamentenabrechnung gegenüber den Krankenversicherungsträgern, Krankenanstalten, sonstigen Kostenträgern oder Patienten erforderlichen Unterlagen zum Zweck der Abrechnung, auch im automationsunterstützten Verfahren, Dienstleistungsunternehmen überlassen werden. Eine allfällige Speicherung darf nur so erfolgen, daß Betroffene weder bestimmt werden können noch mit hoher Wahrscheinlichkeit bestimmbar sind. Diese anonymen Daten sind ausschließlich mit Zustimmung des Auftraggebers an die zuständige Ärztekammer über deren Verlangen weiterzugeben.
 (4) Ergibt sich für den Arzt in Ausübung seines Berufes der Verdacht, dass durch eine gerichtlich strafbare Handlung der Tod oder eine schwere Körperverletzung herbeigeführt wurde, so hat der Arzt, sofern Abs. 5 nicht anderes bestimmt, der Sicherheitsbehörde unverzüglich Anzeige zu erstatten. Gleiches gilt im Fall des Verdachts, dass eine volljährige Person, die ihre Interessen nicht selbst wahrzunehmen vermag, misshandelt, gequält, vernachlässigt oder sexuell missbraucht worden ist.
 (5) Ergibt sich für den Arzt in Ausübung seines Berufes der Verdacht, dass ein Minderjähriger misshandelt, gequält, vernachlässigt oder sexuell missbraucht worden ist, so hat der Arzt Anzeige an die Sicherheitsbehörde zu erstatten. Richtet sich der Verdacht gegen einen nahen Angehörigen (§ 166 StGB), so kann die Anzeige so lange unterbleiben, als dies das Wohl des Minderjährigen erfordert und eine Zusammenarbeit mit dem Kinder- und Jugendhilfeträger und gegebenenfalls eine Einbeziehung einer Kinderschutzeinrichtung an einer Krankenanstalt erfolgt.
@@ -960,11 +966,21 @@ eines entsprechenden Versicherungsvertrags nachzuweisen. Die Versicherer sind ve
 § 58. Die von Gerichten oder Behörden geforderten Gutachten über die Angemessenheit einer die Vergütung ärztlicher Leistungen betreffenden Forderung hat die nach dem Berufssitz des Arztes, dessen Forderung Gegenstand des Verfahrens ist, zuständige Ärztekammer zu erstatten.
 
 ## § 58a
-<!-- {"label":"§ 58a","id":"NOR40022872","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 58a","id":"NOR40190744","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
 
 **Durchsetzung von Schadenersatzansprüchen**
-§ 58a. (1) Hat eine Person, die behauptet, durch Verschulden eines Arztes bei dessen Beratung, Untersuchung oder Behandlung geschädigt worden zu sein, schriftlich eine Schadenersatzforderung erhoben, so ist der Lauf der Verjährungsfrist gehemmt, von dem Tag, an welchem der bezeichnete Schädiger, sein bevollmächtigter Vertreter oder sein Haftpflichtversicherer oder der Rechtsträger jener Krankenanstalt, in welcher der genannte Arzt tätig war, schriftlich erklärt hat, zur Verhandlung über eine außergerichtliche Regelung der Angelegenheit bereit zu sein. Diese Hemmung tritt auch ein, wenn ein Patientenanwalt oder eine ärztliche Schlichtungsstelle vom angeblich Geschädigten oder vom angeblichen Schädiger oder von einem ihrer bevollmächtigten Vertreter schriftlich um Vermittlung ersucht wird, in welchem Falle die Hemmung an jenem Tag beginnt, an welchem dieses Ersuchen beim Patientenanwalt oder bei der ärztlichen Schlichtungsstelle einlangt. Die Hemmung des Laufes der Verjährungsfrist endet mit dem Tag, an welchem entweder der angeblich Geschädigte oder der bezeichnete Schädiger oder einer ihrer bevollmächtigten Vertreter schriftlich erklärt hat, dass er die Vergleichsverhandlungen als gescheitert ansieht oder durch den angerufenen Patientenanwalt oder die befasste ärztliche Schlichtungsstelle eine gleiche Erklärung schriftlich abgegeben wird, spätestens aber 18 Monate nach Beginn des Laufes dieser Hemmungsfrist.
-(2) Für den Fall des Bestehens einer Haftpflichtversicherung begründet die Mitwirkung des ersatzpflichtigen Versicherungsnehmers an der objektiven Sachverhaltsfeststellung keine Obliegenheitsverletzung, die zur Leistungsfreiheit des Versicherers führt.
+§ 58a. (1) Hat eine Person, die behauptet, durch Verschulden einer Ärztin/eines Arztes bei deren/dessen Beratung, Untersuchung oder Behandlung geschädigt worden zu sein, schriftlich eine Schadenersatzforderung erhoben, so ist der Fortlauf der Verjährungsfrist von dem Tag, an welchem
+- 1. die bezeichnete Schädigerin/der bezeichnete Schädiger oder
+- 2. ihre/seine bevollmächtigte Vertreterin oder ihr/sein bevollmächtigter Vertreter oder
+- 3. ihr/sein Haftpflichtversicherer oder
+- 4. der Rechtsträger jener Krankenanstalt, in welcher die genannte Ärztin/der genannte Arzt tätig war,
+schriftlich erklärt hat, zur Verhandlung über eine außergerichtliche Regelung der Angelegenheit bereit zu sein, gehemmt.
+(2) Wenn eine Patientenanwältin/ein Patientenanwalt oder eine ärztliche Schlichtungsstelle von der angeblich Geschädigten/vom angeblich Geschädigten oder von der angeblichen Schädigerin/vom angeblichen Schädiger oder von einer ihrer bevollmächtigten Vertreterinnen/einem ihrer bevollmächtigten Vertreter schriftlich um Vermittlung ersucht wird, so ist der Fortlauf der Verjährungsfrist von dem Tag an, an welchem dieses Ersuchen bei der Patientenanwältin/beim Patientenanwalt oder bei der ärztlichen Schlichtungsstelle einlangt, gehemmt.
+(3) Die Hemmung des Fortlaufs der Verjährungsfrist endet mit dem Tag, an welchem
+- 1. die angeblich Geschädigte/der angeblich Geschädigte oder die bezeichnete Schädigerin/der bezeichnete Schädiger oder eine ihrer bevollmächtigten Vertreterinnen/einer ihrer bevollmächtigten Vertreter oder
+- 2. die angerufene Patientenanwältin/der angerufene Patientenanwalt oder die befasste ärztliche Schlichtungsstelle
+schriftlich erklärt hat, dass sie/er die Vergleichsverhandlungen als gescheitert ansieht, spätestens aber 18 Monate nach Beginn des Laufes dieser Hemmungsfrist.
+(4) Für den Fall des Bestehens einer Haftpflichtversicherung begründet die Mitwirkung der ersatzpflichtigen Versicherungsnehmerin/des ersatzpflichtigen Versicherungsnehmers an der objektiven Sachverhaltsfeststellung keine Obliegenheitsverletzung, die zur Leistungsfreiheit des Versicherers führt.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40172730","since":"2015-08-04","amended_by":"BGBl. I Nr. 90/2015"} -->
@@ -1210,14 +1226,155 @@ zu bilden. In Ärztekammern mit weniger als 3 000 Kammerangehörigen können ent
 (4) Vom Kammervorstand bestellte Referenten sind den Kammerräten gleichzuhalten.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40071984","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 75","id":"NOR40190747","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
 
 **Durchführung der Wahlen in die Vollversammlung**
 § 75. (1) Die Vollversammlung der Ärztekammer hat vor Ablauf der fünfjährigen Funktionsperiode (§ 74 Abs. 2) oder mit dem Beschluß auf Auflösung der Vollversammlung die Wahl der Vollversammlung anzuordnen.
 (2) In Ärztekammern, in denen gemäß § 72 Abs. 1 Sektionen eingerichtet sind, ist für jede Sektion ein Wahlkörper zu bilden. Sind in einer Ärztekammer keine Sektionen eingerichtet (§ 72 Abs. 1 zweiter Satz), so ist für die Kurie der angestellten Ärzte und für die Kurie der niedergelassenen Ärzte je ein Wahlkörper zu bilden.
 (3) Wahlvorschläge sind schriftlich einzubringen. Sie dürfen nicht mehr als die doppelte Anzahl Namen von Wahlwerbern enthalten, als Kammerräte für den betreffenden Wahlkörper wählbar sind. Der Wahlvorschlag muß, sofern eine wahlwerbende Gruppe in sämtlichen Wahlkörpern kandidiert, von mindestens halb so vielen Wahlberechtigten unterschrieben sein, als Kammerräte in die Vollversammlung zu wählen sind; sofern eine wahlwerbende Gruppe nur in einzelnen Wahlkörpern kandidiert, muß der Wahlvorschlag von mindestens so vielen Wahlberechtigten unterschrieben sein, als Kammerräte in den betreffenden Wahlkörper zu wählen sind.
-(4) Die Stimmabgabe erfolgt mittels eines amtlichen Stimmzettels in einem amtlichen Wahlkuvert. Der amtliche Stimmzettel und das amtliche Wahlkuvert sind von der Ärztekammer aufzulegen. Für jeden Wahlkörper ist ein amtlicher Stimmzettel aufzulegen, der die Bezeichnung der wahlwerbenden Gruppen zu enthalten hat. Wird bei der Stimmabgabe ein anderer Stimmzettel als der amtlich aufgelegte verwendet, so ist diese Stimme ungültig. Die Stimme ist auch dann ungültig, wenn aus der Kennzeichnung des amtlichen Stimmzettels der Wille des Wählers nicht eindeutig erkennbar ist.
-(5) Die Gültigkeit der Wahl kann innerhalb von zwei Wochen nach Kundmachung des Wahlergebnisses von jeder wahlwerbenden Gruppe bei der Landesregierung angefochten werden.
+(4) Die Stimmabgabe erfolgt mittels eines amtlichen Stimmzettels in einem amtlichen Wahlkuvert durch persönliche Stimmabgabe oder Briefwahl. Für jeden Wahlkörper ist ein amtlicher Stimmzettel aufzulegen, der die Bezeichnung der wahlwerbenden Gruppen zu enthalten hat. Wird bei der Stimmabgabe ein anderer Stimmzettel als der amtlich aufgelegte verwendet, so ist diese Stimme ungültig. Die Stimme ist auch dann ungültig, wenn aus der Kennzeichnung des amtlichen Stimmzettels der Wille des Wählers nicht eindeutig erkennbar ist.
+(5) Innerhalb von zwei Wochen nach Kundmachung des Wahlergebnisses kann die Wahl gemäß Art. 141 B-VG von jeder wahlwerbenden Gruppe beim Verfassungsgerichtshof angefochten werden.
+
+## § 75a
+<!-- {"label":"§ 75a","id":"NOR40190762","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
+
+**Einrichtung und Aufgaben der Wahlkommission und Teilwahlkommissionen**
+§ 75a. (1) Zur Durchführung und Leitung der Wahl ist eine für alle Wahlkörper zuständige Wahlkommission am Sitz der Ärztekammer zu bestellen. Die Wahlkommission besteht aus
+- 1. einer/einem Vorsitzenden (Wahlkommissärin/Wahlkommissär) und
+- 2. je zwei Personen aus jedem Wahlkörper als weitere Mitglieder.
+(2) Die örtlich zuständige Landesregierung hat aus dem Kreis der rechtskundigen Verwaltungsbediensteten
+- 1. die Vorsitzende/den Vorsitzenden und
+- 2. eine Stellvertreterin/einen Stellvertreter oder zwei Stellvertreterinnen/Stellvertreter der/des Vorsitzenden als Ersatzmitglied (Ersatzmitglieder)
+zu ernennen.
+(3) Der Kammervorstand hat
+- 1. die weiteren Mitglieder und
+- 2. für jedes Mitglied gemäß Z 1 je ein Ersatzmitglied zu ernennen. Zu einem weiteren Mitglied oder Ersatzmitglied darf nur eine Person ernannt werden, die dem betreffenden Wahlkörper zum Zeitpunkt der Bestellung angehört.
+(4) Die Ärztekammer hat die Namen aller Mitglieder und Ersatzmitglieder der Wahlkommission kundzumachen.
+(5) Der Wahlkommission obliegt insbesondere
+- 1. die Wahlausschreibung, die Bestimmung des Wahltages (der Wahltage) und der sich daraus ergebenden Termine und Fristen, insbesondere des Zeitraums, innerhalb dessen die amtlichen Wahlkuverts bei der Wahlkommission einlangen müssen,
+- 2. die Bekanntmachung, an welcher Stelle und innerhalb welcher Zeit (Tag und Stunde) die Wählerlisten zur Einsichtnahme aufliegen,
+- 3. die Auflegung der Wählerlisten,
+- 4. die Übermittlung der Wählerlisten an die wahlwerbenden Gruppen,
+- 5. die Entscheidung über Einsprüche gegen die Wählerlisten,
+- 6. die Entscheidung über die Wählbarkeit der wahlwerbenden Personen,
+- 7. die Entscheidung über die Gültigkeit der Wahlvorschläge,
+- 8. die Verlautbarung der Wahlvorschläge,
+- 9. die Bestimmung der Form und des Inhalts des amtlichen Stimmzettels,
+- 10. die Leitung der Wahlhandlung,
+- 11. die Prüfung der Identität und der Wahlberechtigung der wählenden Personen,
+- 12. die Entgegennahme der Wahlkuverts und die Entscheidung über die Gültigkeit der abgegebenen Stimmzettel,
+- 13. die Feststellung des Wahlergebnisses,
+- 14. die Zuweisung der Mandate an die wahlwerbenden Gruppen,
+- 15. die Kundmachung des Wahlergebnisses und
+- 16. die Verständigung der gewählten Kammerrätinnen/Kammerräte.
+(6) Für die Durchführung der Wahl im Bereich der Ärztekammer für Wien hat die Landesregierung auf Antrag des Vorsitzenden der Wahlkommission die nach Wahlkörpern inhaltlich und räumlich getrennte Durchführung
+- 1. des Abstimmungsverfahrens und
+- 2. des Ermittlungsverfahrens
+am Sitz der Ärztekammer für Wien an einem einzigen Wahltag zuzulassen. Hiefür ist für jeden Wahlkörper eine Teilwahlkommission zu bestellen, die aus
+- 1. einer/einem Vorsitzenden (Wahlkommissärin/Wahlkommissär) und
+- 2. je zwei Personen aus jedem Wahlkörper als weitere Mitglieder
+besteht.
+(7) Die örtlich zuständige Landesregierung hat aus dem Kreis der rechtskundigen Verwaltungsbediensteten
+- 1. die Vorsitzende/den Vorsitzenden und
+- 2. eine Stellvertreterin/einen Stellvertreter oder zwei Stellvertreterinnen/Stellvertreter der/des Vorsitzenden als Ersatzmitglied (Ersatzmitglieder)
+der Teilwahlkommissionen zu ernennen.
+(8) Der Kammervorstand hat für die Teilwahlkommissionen
+- 1. die weiteren Mitglieder und
+- 2. für jedes Mitglied gemäß Z 1 je ein Ersatzmitglied zu ernennen. Zu einem weiteren Mitglied oder Ersatzmitglied darf nur eine Person ernannt werden, die dem betreffenden Wahlkörper zum Zeitpunkt der Bestellung angehört.
+(9) Die Ärztekammer hat die Namen aller Mitglieder und Ersatzmitglieder der Teilwahlkommission kundzumachen.
+(10) Eine Teilwahlkommission hat jene Aufgaben durchzuführen, die hinsichtlich des Abstimmungsverfahrens und des Ermittlungsverfahrens der Wahlkommission obliegen.
+
+## § 75b
+<!-- {"label":"§ 75b","id":"NOR40190763","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
+
+**Wahlverfahren**
+§ 75b. (1) Die Wahlen in die Ärztekammern in den Bundesländern sind für jede Ärztekammer gesondert durchzuführen.
+(2) Wahlkörper sind
+- 1. in Ärztekammern mit 3000 und mehr Kammerangehörigen sowie in jenen Ärztekammern mit weniger als 3000 Kammerangehörigen, in denen Sektionen durch die Satzung vorgesehen und gebildet wurden, die
+  - a) Sektion der zur selbständigen Berufsausübung berechtigten Ärztinnen/Ärzte innerhalb der Kurie der angestellten Ärztinnen/Ärzte,
+  - b) Sektion der Turnusärztinnen/Turnusärzte innerhalb der Kurie der angestellten Ärztinnen/Ärzte,
+  - c) Sektion der Ärztinnen/Ärzte für Allgemeinmedizin und der approbierten Ärztinnen/Ärzte innerhalb der Kurie der niedergelassenen Ärztinnen/Ärzte,
+  - d) Sektion der Fachärztinnen/Fachärzte innerhalb der Kurie der niedergelassenen Ärztinnen/Ärzte und
+- 2. in Ärztekammern mit weniger als 3000 Kammerangehörigen ohne Sektionenbildung die
+  - a) Kurie der angestellten Ärztinnen/Ärzte und
+  - b) Kurie der niedergelassenen Ärztinnen/Ärzte.
+Die Wahlkörperzugehörigkeit einer wahlberechtigten Person richtet sich nach ihrer Eintragung in die Ärzteliste der Österreichischen Ärztekammer zum Zeitpunkt des Stichtages.
+(3) Die Vollversammlung hat bei Beschluss über die Anordnung der Wahl
+- 1. die Zahl der Kammerrätinnen/Kammerräte, die aus zumindest zwölf und höchstens 100 Kammerräten (Kammerrätinnen) zu bestehen hat, und
+- 2. die Anzahl der auf die einzelnen Wahlkörper (Sektionen bzw. Kurien) entfallenden Mandate unter Bedachtnahme auf die Zahl der Kurienangehörigen zum Zeitpunkt des siebenten Tages vor dem Tag der Vollversammlung
+festzulegen. Zur Wahrung der Grundsätze des Verhältniswahlrechts hat die Vollversammlung hiebei zu berücksichtigen, dass auf die einzelnen Wahlkörper gemäß Z 2 zumindest drei Mandate zu entfallen haben.
+(4) Die Anzahl der auf die einzelnen Wahlkörper entfallenden Mandate ist unter Beachtung der Vorgaben gemäß Abs. 3 mittels der Mandatszahl zu ermitteln, die wie folgt zu berechnen ist:
+- 1. Die Zahlen der wahlberechtigten Personen eines jeden Wahlkörpers werden, nach ihrer Größe geordnet, nebeneinander geschrieben; unter jede dieser Zahlen wird die Hälfte, unter diese ihr Drittel, Viertel, Fünftel usw. geschrieben. Als Mandatszahl gilt, wenn zwölf Kammerrätinnen/Kammerräte zu wählen sind, die zwölftgrößte Zahl, bei 13 Kammerräten (Kammerrätinnen) die dreizehntgrößte Zahl der angeschriebenen Zahlen usw.
+- 2. Jedem Wahlkörper werden so viele Mandate zugeschrieben, als die Mandatszahl in der Zahl der wahlberechtigten Personen des betreffenden Wahlkörpers enthalten ist.
+- 3. Haben nach dieser Berechnung mehrere Wahlkörper den gleichen Anspruch auf ein Mandat, so entscheidet das Los, das von dem an Lebensjahren jüngsten anwesenden Mitglied der Vollversammlung zu ziehen ist.
+Sind Sektionen als Wahlkörper eingerichtet, so ist bei der Berechnung der auf sie entfallenden Mandate die Gesamtzahl der jeweiligen Kurienmandate zu Grunde zu legen.
+(5) Die Wahlkommission hat den Zeitpunkt der Wahl derart zu bestimmen, dass zwischen dem Tag der Wahlausschreibung und dem Wahltag, bei mehreren Wahltagen, dem ersten Wahltag, ein Zeitraum von zumindest neun Wochen liegt.
+(6) Die Wahlkommission hat die Wahlausschreibung kundzumachen und zusätzlich an ihrem Sitz zur Einsichtnahme aufzulegen. Die Wahlausschreibung hat insbesondere zu enthalten:
+- 1. den Wahltag,
+- 2. bei Durchführung der Wahl an zwei oder drei Tagen die Wahltage, wobei für die Einhaltung der Frist der erste Wahltag heranzuziehen und weiters der letzte Wahltag festzusetzen ist, bis zu dem die Wahlkuverts bei der Wahlkommission eingelangt sein müssen,
+- 3. die Bekanntmachung, wo und in welchem Zeitraum am Wahltag (an den Wahltagen) die persönliche Stimmabgabe möglich ist oder wohin die Wahlkuverts eingesendet werden können,
+- 4. die Anzahl der für die jeweiligen Wahlkörper zu wählenden Kammerrätinnen/Kammerräte,
+- 5. die Bekanntmachung, wo und wann die Wählerlisten und ein Abdruck dieser Verordnung eingesehen werden können,
+- 6. die Vorgabe, dass Einsprüche gegen die Wählerlisten innerhalb von zwei Wochen ab dem ersten Tag ihrer Auflegung bei der Wahlkommission einzubringen sind und dass verspätet eingebrachte Einsprüche unberücksichtigt bleiben,
+- 7. die Aufforderung, dass Wahlvorschläge beim Vorsitzenden der Wahlkommission spätestens am 35. Tag vor dem (ersten) Wahltag bis 12 Uhr eingereicht werden müssen, widrigenfalls sie nicht berücksichtigt werden,
+- 8. die Vorgaben betreffend die erforderliche Zahl der wahlwerbenden Personen für eine wahlwerbende Gruppe, die Unterstützungserklärungen, die Bezeichnung des Wahlvorschlags, die Nennung einer zustellungsbevollmächtigten Person und die Unterzeichnung der Wahlvorschlags,
+- 9. die Bekanntmachung, wo und in welchem Zeitraum die zur Wahl zugelassenen Wahlvorschläge zur Einsichtnahme durch die wahlberechtigten Personen aufliegen werden,
+- 10. die Vorgabe, dass nur mittels amtlichen Stimmzettels gültig gewählt werden kann sowie
+- 11. die Bekanntmachung, in welchem Umkreis des Wahllokals am Wahltag jede Art der Wahlwerbung verboten ist.
+(7) Die Ärztekammer hat auf Grund der Ärzteliste der Wahlkommission spätestens am siebenten Tag nach dem Stichtag nach Wahlkörper gegliederte Verzeichnisse der wahlberechtigten Personen vorzulegen. Die Wahlkommission hat die Verzeichnisse als Wählerlisten für jeden Wahlkörper, in denen die wahlberechtigten Personen alphabetisch unter Angabe des Namens, der Arztnummer und des Berufssitzes oder des Dienstortes oder bei Wohnsitzärztinnen/Wohnsitzärzten des Wohnsitzes anzuführen und zu nummerieren sind, am Sitz der Geschäftsstelle zur öffentlichen Einsichtnahme und unter Hinweis auf die Möglichkeit der Beeinspruchung aufzulegen. Die Ärztekammern sowie die Dienstgeber (Dienstgeberinnen) von wahlberechtigten Personen haben der Wahlkommission die zur Durchführung der Wahl erforderlichen Auskünfte zu erteilen und Einsicht in die von ihnen geführten Aufzeichnungen zu gewähren. Die Wahlkommission hat auf Verlangen einer wahlwerbenden Gruppe, dieser, sofern sie einen gültigen Wahlvorschlag abgegeben hat, die Wählerlisten in Abschrift ab dem ersten Tag ihrer Auflegung gegen Ersatz der Kosten zu übermitteln. Abgesehen von Berichtigungen durch die Wahlkommission dürfen Eintragungen, Änderungen oder Streichungen ab dem ersten Tag der Auflegung der Wählerlisten nur mehr aufgrund berechtigter Beeinspruchungen vorgenommen werden.
+(8) Ein Wahlvorschlag (§ 75 Abs. 3) hat zu enthalten:
+- 1. die unterscheidbare Listenbezeichnung in Worten und eine allfällige Kurzbezeichnung, bestehend aus nicht mehr als fünf Buchstaben, die ein Wort ergeben können,
+- 2. ein Verzeichnis der Namen von wahlwerbenden Personen für den betreffenden Wahlkörper,
+- 3. die eigenhändig unterschriebene Erklärung jeder einzelnen im Wahlvorschlag verzeichneten wahlwerbenden Person im Original, aus der ersichtlich ist, dass sie mit der Aufnahme in den Wahlvorschlag einverstanden ist,
+- 4. die Bezeichnung der zustellungsbevollmächtigten Person der wahlwerbenden Gruppe, und
+- 5. die beigefügten Unterstützungserklärungen .
+Die Verbindung (Koppelung) von Wahlvorschlägen ist unzulässig. Die Wahlkommission hat die Kundmachung der ordnungsgemäß erstellten oder ergänzten Wahlvorschläge sowie die Aufteilung der Mandate auf die Wahlkörper einschließlich der Stellen zur Einsichtnahme der Wahlvorschläge so zeitgerecht vorzunehmen, dass die Kundmachung spätestens gemeinsam mit der Zustellung der Wahlkuverts erfolgt.
+(9) Die Wahlkommission hat den wahlberechtigten Personen ein entsprechend adressiertes Kuvert, das ausschließlich
+- 1. einen amtlichen Stimmzettel,
+- 2. ein für die Aufnahme des amtlichen Stimmzettels bestimmtes amtliches Wahlkuvert,
+- 3. das für die jeweilige wahlberechtigte Person hergestellte Rückkuvert und
+- 4. ein vom Kammeramt der Ärztekammer zu erstellendes Informationsblatt über die Stimmabgabe
+zu enthalten hat, mittels eingeschriebenen Briefes so rechtzeitig zuzusenden, dass sich jede wahlberechtigte Person spätestens am siebenten Tag vor dem (ersten) Wahltag im Besitz der genannten Unterlagen befinden kann.
+(10) Die Wahlkommission hat Vorsorge dafür zu treffen, dass den wahlberechtigten Personen die persönliche Stimmabgabe in einem Wahllokal mit zumindest einer Wahlzelle ermöglicht wird. Die Durchführung der Wahl an zwei oder drei Tagen ist zulässig. An dem (den) von der Wahlkommission festgesetzten Wahltag (Wahltagen) zur festgesetzten Stunde und in dem dazu bestimmten Wahllokal hat sich die Wahlkommission zur Durchführung des Abstimmungsverfahrens zu versammeln. Die Beachtung der Grundsätze des geheimen und persönlichen Wahlrechtes ist sicherzustellen. Die Ausübung des aktiven Wahlrechts durch persönliche Stimmabgabe im Wahllokal oder Briefwahl (§ 75c) hat mit den durch die Wahlkommission übermittelten amtlichen Wahlkuverts und amtlichen Stimmzettel zu erfolgen. Nach Behandlung aller der Wahlkommission vorliegenden Wahlkuverts hat die Vorsitzende/der Vorsitzende der Wahlkommission die Stimmabgabe für geschlossen zu erklären. Die Wahlkommission hat sodann die in den Wahlurnen befindlichen Wahlkuverts gründlich zu mischen, die Wahlurnen zu entleeren und für jeden Wahlkörper gesondert
+- 1. die Zahl der aus der Wahlurne entleerten Wahlkuverts,
+- 2. die Zahl der im zugehörigen Abstimmungsverzeichnis eingetragenen wählenden Personen und
+- 3. gegebenenfalls den mutmaßlichen Grund, warum die Zahl gemäß Z 1 mit der Zahl gemäß Z 2 nicht übereinstimmt,
+festzustellen. Danach hat die Wahlkommission die Wahlkuverts zu öffnen, die Stimmzettel zu entnehmen, deren Gültigkeit zu überprüfen, die ungültigen Stimmzettel mit fortlaufenden Nummern zu versehen und das Abstimmungsergebnis (Gesamtsumme der abgegebenen gültigen und ungültigen Stimmen, die Summe der gültigen Stimmen sowie die auf die einzelnen Wahlvorschläge entfallenden abgegebenen gültigen Stimmen) festzustellen.
+(11) Nach Beendigung des Abstimmungsverfahrens hat die Wahlkommission für jeden Wahlkörper gesondert die auf die wahlwerbenden Gruppen entfallenden Mandate zu ermitteln. Die Anzahl der auf die einzelnen wahlwerbenden Gruppen entfallenden Mandate ist mittels der Wahlzahl zu ermitteln, die wie folgt zu berechnen ist (D´Hondtsches System):
+- 1. Die Zahlen der für jede wahlwerbende Gruppe abgegebenen gültigen Stimmen eines jeden Wahlkörpers werden, nach ihrer Größe geordnet, nebeneinander geschrieben; unter jede dieser Zahlen wird die Hälfte, unter diese ihr Drittel, Viertel, Fünftel usw. geschrieben. Als Wahlzahl gilt bei bloß drei zu vergebenden Mandaten die drittgrößte Zahl, bei vier zu vergebenden Mandaten die viertgrößte Zahl, bei fünf zu vergebenden Mandaten die fünftgrößte Zahl der angeschriebenen Zahlen usw.
+- 2. Jeder wahlwerbenden Gruppe werden so viele Mandate zugeschrieben, als die Wahlzahl in der Zahl der für sie gültig abgegebenen Stimmen enthalten ist.
+- 3. Haben nach dieser Berechnung mehrere wahlwerbende Gruppen den gleichen Anspruch auf ein Mandat, so entscheidet das Los, das von dem an Lebensjahren jüngsten anwesenden Mitglied der Wahlkommission zu ziehen ist.
+Die Wahlkommission hat die auf die wahlwerbende Gruppe entfallenden Mandate (das auf die wahlwerbende Gruppe entfallende Mandat) den im Wahlvorschlag angegebenen wahlwerbenden Personen nach der Reihe ihrer Nennung zuzuteilen und als Kammerrätinnen/Kammerräte gewählt zu erklären.
+
+## § 75c
+<!-- {"label":"§ 75c","id":"NOR40190764","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
+
+**Briefwahl**
+§ 75c. (1) Die wählende Person ist verpflichtet, das ihr von der Wahlkommission übermittelte amtliche Wahlkuvert zu verwenden und dasselbe sorgfältig zu verschließen. Sie hat dieses Wahlkuvert samt amtlichem Stimmzettel mittels des vorbedruckten Rückkuverts in der für die Stimmabgabe festgesetzten Zeit der Wahlkommission persönlich oder durch eine Botin/einen Boten zu überbringen oder an die Wahlkommission rechtzeitig postalisch zu übermitteln.
+(2) Die Übermittlung erfolgt auf Gefahr der wählenden Person.
+(3) Die/der Vorsitzende der Wahlkommission hat dafür Sorge zu tragen, dass die bei der Wahlkommission bis zum Wahltag einlangenden Wahlkuverts
+- 1. in den Rückkuverts gesammelt und
+- 2. diese ungeöffnet unter Verschluss bis zur Beendigung des Wahlvorganges aufbewahrt
+werden.
+(4) Unmittelbar nach Ablauf der für die Stimmabgabe festgesetzten Zeit hat die Wahlkommission die in Ausübung der Briefwahl bis zur Beendigung der Wahlhandlung eingelangten Wahlkuverts zu behandeln.
+(5) Die Wahlkommission hat sodann bei jedem eingelangten Rückkuvert zu überprüfen, ob der auf diesem vorgedruckte Name der wählenden Person in der Wählerliste des entsprechenden Wahlkörpers enthalten ist.
+(6) Ist der Name der wählenden Person in der Wählerliste nicht enthalten oder ist der Name in der Wählerliste schon abgestrichen, ist das Wahlkuvert von jeder weiteren Behandlung auszuschließen. Falls die wählende Person ihr Wahlrecht demzufolge bereits persönlich ausgeübt hat, so ist das Wahlkuvert ungeöffnet mit dem Vermerk „Wahlrecht persönlich ausgeübt“ zum Wahlakt zu legen. Der Vorgang ist in der Niederschrift zu vermerken.
+(7) Ist der Name der wählenden Person in der Wählerliste eingetragen, so ist dieser von einem Mitglied der Wahlkommission in das Abstimmungsverzeichnis unter fortlaufender Zahl und unter Beifügung der fortlaufenden Zahl der Wählerliste des betreffenden Wahlkörpers einzutragen. Gleichzeitig ist der Name der wählenden Person von einem zweiten Mitglied in der entsprechenden Wählerliste abzustreichen und die fortlaufende Zahl des Abstimmungsverzeichnisses in der Rubrik „Abgegebene Stimme“ in der Wählerliste an entsprechender Stelle zu vermerken. Diese Vorgänge dürfen, sofern für eine ausreichende Datensicherung Sorge getragen wird, auch automationsunterstützt vorgenommen werden.
+(8) Danach hat die Wahlkommission
+- 1. das amtliche Wahlkuvert dem Rückkuvert zu entnehmen,
+- 2. das Wahlkuvert selbst in ungeöffnetem Zustand in die für den zugehörigen Wahlkörper bestimmte Wahlurne einzuwerfen und
+- 3. das Rückkuvert zum Wahlakt zu legen.
+(9) Befindet sich der Stimmzettel nicht im Wahlkuvert, sondern direkt im Rückkuvert, ist
+- 1. der Stimmzettel von der Wahl auszuschließen und zu vernichten,
+- 2. das Wahlkuvert, sofern vorhanden, in die Wahlurne einzuwerfen und
+- 3. das Rückkuvert zum Wahlakt zu legen.
+(10) Ein Wahlkuvert ist nicht in die Wahlurne einzuwerfen und somit von der Wahl auszuschließen, wenn
+- 1. ein anderes als das amtliche Wahlkuvert oder Rückkuvert oder kein Rückkuvert verwendet wurde oder
+- 2. Vermerke, Zeichen oder ähnliches auf dem Wahlkuvert angebracht wurden oder
+- 3. Änderungen des auf dem Rückkuvert vorgedruckten Absenders ersichtlich sind und diese Zweifel an der Identität der wahlberechtigten Person hervorrufen.
+Das ausgeschlossene Wahlkuvert ist mit dem Vermerk „Ausgeschlossen“ zum Wahlakt zu legen. Der Vorgang ist in der Niederschrift zu vermerken.
+(11) Ergeben sich Zweifel darüber, ob ein Wahlkuvert in die Wahlurne einzuwerfen ist, so hat darüber die Wahlkommission zu entscheiden.
+(12) Wahlkuverts, die nach Ablauf der für die Stimmabgabe festgelegten Zeit, jedoch noch am Wahltag einlangen, sind samt dem Rückkuvert ungeöffnet mit dem Vermerk „Zu spät eingelangt“ unter Vornahme eines entsprechenden Vermerks in der Niederschrift zum Wahlakt zu legen. Wahlkuverts, die nach Ablauf der für die Stimmabgabe festgelegten Zeit und sogar nach Ablauf des Wahltages einlangen, sind ungeöffnet zu vernichten.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40071985","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
@@ -1232,11 +1389,17 @@ zu bilden. In Ärztekammern mit weniger als 3 000 Kammerangehörigen können ent
 - 6. allenfalls erforderliche Nachwahlen und Nachbesetzungen (§§ 83 Abs. 10, 125 Abs. 12, 127 Abs. 3).
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40022897","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 77","id":"NOR40190748","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
 
 **Wahlrecht und Wählbarkeit**
 § 77. (1) Wahlberechtigt sind alle ordentlichen Kammerangehörigen.
 (2) Wählbar sind alle wahlberechtigten Kammerangehörigen. Nicht gewählte Wahlwerber eines Wahlvorschlages sind in der festgelegten Reihenfolge Ersatzmänner für den Fall des Ausscheidens aus einem Mandat ihrer Liste. Ist der Wahlvorschlag erschöpft, so ist die Landesärztekammer verpflichtet, den Zustellungsbevollmächtigten der Wählergruppe mittels eingeschriebenen Briefes, telegraphisch, im Weg automationsunterstützter Datenübertragung oder per Telefax davon zu verständigen und aufzufordern, der Landesärztekammer binnen zwei Wochen nach Zustellung der Verständigung schriftlich eine Nachnominierung bekannt zu geben.
+(3) Wahlwerbende Gruppen, die nicht zumindest vier von hundert der abgegebenen gültigen Stimmen in dem jeweiligen Wahlkörper erreicht haben, gelten als nicht gewählt. Ihre Stimmen sind aus dem Ermittlungsverfahren zur Feststellung des Wahlergebnisses des jeweiligen Wahlkörpers auszuscheiden.
+(4) Eine Kammerrätin/ein Kammerrat verliert ihr/sein Mandat, wenn sie/er
+- 1. eine oder mehrere strafbare Handlungen vorsätzlich begangen hat und deswegen von einem in- oder ausländischen Gericht zu einer bedingten oder unbedingten Freiheitsstrafe von mehr als sechs Monaten rechtskräftig verurteilt worden ist, oder
+- 2. den ärztlichen Beruf 30 Monate nicht im Bereich jener Ärztekammer ausgeübt hat, in der sie/er gewählt worden ist, oder
+- 3. nachträglich aus der Ärzteliste gestrichen worden ist, sodass zum Wahlstichtag keine Mitgliedschaft zur Ärztekammer bestanden hat.
+(5) Nicht gewählte Wahlwerberinnen/Wahlwerber eines Wahlvorschlages sind in der festgelegten Reihenfolge Ersatzfrauen/Ersatzmänner für den Fall des Ausscheidens aus einem Mandat aus ihrer Liste. Ist der Wahlvorschlag erschöpft, so bleibt das Mandat oder bleiben die Mandate der wahlwerbenden Gruppe frei.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12142716","since":"1998-11-11"} -->
@@ -1858,7 +2021,7 @@ Bei der Aufgabenerfüllung kann sich die Österreichische Ärztekammer hilfsweis
 Anm. 1: Der Verfassungsgerichtshof hat mit Erkenntnis vom 5. März 2020, G 157/2019-16, zu Recht erkannt, dass die Zeichenfolge „10,“ in Abs. 2 Z 1 idF BGBl. I Nr. 82/2014 verfassungswidrig war (vgl. BGBl. I Nr. 26/2020).)
 
 ## § 117d
-<!-- {"label":"§ 117d","id":"NOR40150154","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 117d","id":"NOR40190749","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
 
 **Verfahrensrecht und Datenschutz**
 § 117d. (1) Die Österreichische Ärztekammer ist im Sinne des DSG 2000 zur
@@ -1870,6 +2033,7 @@ ermächtigt.
 - 2. an die Sozialversicherungsanstalt der gewerblichen Wirtschaft die in der Ärzteliste aufscheinenden Daten der Ärzte einschließlich der Änderungen und relevanten Angaben über Tätigkeiten und Einkünfte zur Durchführung der Sozialversicherung.
 (3) Die Weitergabe von Daten durch Empfänger gemäß Abs. 3 ist untersagt.
 (4) Die Österreichische Ärztekammer darf ihren Kammerangehörigen und den Kammerangehörigen der Ärztekammern in den Bundesländern Informationen auch im Wege elektronischer Post übermitteln. Massensendungen an diesen Personenkreis, die der Erfüllung der gesetzlichen Aufgaben der Österreichischen Ärztekammer dienen, bedürfen keiner Einwilligung der Empfänger gemäß § 107 TKG 2003.
+(5) Bei Datenanwendungen durch die Österreichische Ärztekammer und die Ärztekammern in den Bundesländern ist § 31 Abs. 11 letzter Satz ASVG sinngemäß anzuwenden.
 
 ## § 117e
 <!-- {"label":"§ 117e","id":"NOR40114471","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
@@ -1935,7 +2099,7 @@ für eine Geltungsdauer von fünf Jahren zu regeln.
 (3) Die Österreichische Ärztekammer hat die Inhalte der Verordnung im Sinne des § 49 laufend weiter zu entwickeln und die Verordnung erforderlichenfalls auch vor Ablauf der fünfjährigen Geltungsdauer anzupassen.
 
 ## § 118d
-<!-- {"label":"§ 118d","id":"NOR40120387","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 118d","id":"NOR40190750","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
 
 **Evaluierungsbeirat**
 § 118d. (1) Die ÖQMed hat neben den nach dem GmbHG verpflichtend vorzusehenden Organen auch einen Evaluierungsbeirat einzurichten Der Evaluierungsbeirat hat auf der Grundlage der Verordnung zur Qualitätssicherung der ärztlichen Verordnung gemäß § 118c die Organe der ÖQMed bei der Planung, Durchführung und praxisgerechten Umsetzung der Evaluierung und Kontrolle, gegebenenfalls auch bei der Beurteilung individueller Evaluierungsergebnisse, zu unterstützen. Der Evaluierungsbeirat hat eine Geschäftsordnung zu beschließen, die die Erfüllung der ihm übertragenen Aufgaben sicherstellt.
@@ -1964,7 +2128,7 @@ die, sofern nicht anderes bestimmt wird, von der betreffenden Einrichtung entsan
 - 2. einem Vertreter der Ärztekammer des betreffenden Bundeslandes,
 - 3. einem Vertreter des Bundesministers für Gesundheit,
 - 4. einem Vertreter der betreffenden Gebietskrankenkasse,
-- 5. einem gemeinsamen Vertreter der im Abs. 5 Z 6 bis 9 genannten Versicherungsträger,
+- 5. einem gemeinsamen Vertreter der im Abs. 5 Z 7 bis 10 genannten Versicherungsträger,
 - 6. einem Vertreter der Gesundheit Österreich GmbH,
 - 7. einem vom Bundesminister für Gesundheit bestellten Experten, der über Erfahrung auf dem Gebiet der Wahrnehmung von Patienteninteressen verfügt,
 - 8. einem Vertreter der Arbeitskammer des betreffenden Bundeslandes sowie
@@ -2293,7 +2457,7 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 (4) Begeht ein Arzt innerhalb der Verjährungsfrist erneut ein gleichartiges Disziplinarvergehen, so tritt Verjährung nach Abs. 1 nicht ein, bevor auch für dieses Disziplinarvergehen die Verjährungsfrist abgelaufen ist.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR40022957","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 138","id":"NOR40190751","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
 
 **3. Abschnitt**
 **Einstweilige Maßnahme**
@@ -2303,7 +2467,7 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 (4) Der Beschluß über die einstweilige Maßnahme ist dem Disziplinarbeschuldigten, dem Disziplinaranwalt, der für den Disziplinarbeschuldigten zuständigen Ärztekammer sowie der Österreichischen Ärztekammer zuzustellen.
 (5) Die einstweilige Maßnahme ist bei der Verhängung von Disziplinarstrafen angemessen zu berücksichtigen. Die Zeit, während der die Ausübung des ärztlichen Berufes vorläufig untersagt war, ist auf die Disziplinarstrafe der Untersagung der Berufsausübung anzurechnen.
 (6) Beschwerden gegen einstweilige Maßnahmen haben keine aufschiebende Wirkung.
-(7) Eine über den Disziplinarbeschuldigten verhängte einstweilige Maßnahme bleibt im Fall des § 188 Abs. 1 auch über die rechtskräftige Beendigung des Disziplinarverfahrens hinaus so lange wirksam, bis das Disziplinarerkenntnis vollzogen werden darf. Abs. 3 erster Satz ist jedoch anzuwenden.
+(7) Eine über den Disziplinarbeschuldigten verhängte einstweilige Maßnahme bleibt im Fall des § 188 auch über die rechtskräftige Beendigung des Disziplinarverfahrens hinaus so lange wirksam, bis das Disziplinarerkenntnis vollzogen werden darf. Abs. 3 erster Satz ist jedoch anzuwenden.
 
 ## § 139
 <!-- {"label":"§ 139","id":"NOR40022958","since":"2002-01-01","amended_by":"BGBl. I Nr. 110/2001"} -->
@@ -2337,9 +2501,9 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 (5) Die einzelnen Disziplinarkommissionen des Disziplinarrates sind ermächtigt, soweit dies zur Vermeidung unnötiger Kosten und zur rascheren Durchführung des Verfahrens angezeigt ist, ihre Tätigkeit in den Räumlichkeiten jener Ärztekammer auszuüben, der der Beschuldigte angehört.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40150160","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 141","id":"NOR40190752","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
 
-§ 141. Die Vertretung der Anzeigen beim Disziplinarrat der Österreichischen Ärztekammer sowie beim Verwaltungsgericht des Landes obliegt dem Disziplinaranwalt, der in diesen Verfahren Parteistellung im Sinne des § 8 AVG sowie das Recht der Revision gemäß Art. 133 Abs. 8 B-VG hat. Auf Weisung des Bundesministers für Gesundheit oder des Präsidenten der Österreichischen Ärztekammer ist der Disziplinaranwalt zur Disziplinarverfolgung und zur Ergreifung von Rechtsmitteln verpflichtet. Der Disziplinaranwalt und ein Stellvertreter für jede Disziplinarkommission sind vom Vorstand der Österreichischen Ärztekammer zu bestellen und müssen rechtskundig sein.
+§ 141. Die Vertretung der Anzeigen beim Disziplinarrat der Österreichischen Ärztekammer sowie beim Verwaltungsgericht des Landes obliegt dem Disziplinaranwalt, der in diesen Verfahren Parteistellung im Sinne des § 8 AVG sowie das Recht der Revision gemäß Art. 133 Abs. 8 B-VG hat. Auf Weisung des Präsidenten der Österreichischen Ärztekammer ist der Disziplinaranwalt zur Disziplinarverfolgung und zur Ergreifung von Rechtsmitteln verpflichtet. Der Disziplinaranwalt und ein Stellvertreter für jede Disziplinarkommission sind vom Vorstand der Österreichischen Ärztekammer zu bestellen und müssen rechtskundig sein.
 
 ## § 142
 <!-- {"label":"§ 142","id":"NOR40023186","since":"2002-01-01","amended_by":"BGBl. I Nr. 110/2001"} -->
@@ -2404,20 +2568,20 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 § 149. Die Gerichte und Verwaltungsbehörden sind verpflichtet, dem Disziplinarrat und dem Disziplinaranwalt über Ersuchen Akten zur Einsichtnahme zu übersenden.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40022961","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 150","id":"NOR40190753","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
 
 § 150. (1) Alle beim Disziplinarrat, bei den Ärztekammern in den Bundesländern oder bei der Österreichischen Ärztekammer einlangenden Anzeigen wegen eines Disziplinarvergehens sind zunächst dem Disziplinaranwalt zuzuleiten.
-(2) Ist der Disziplinaranwalt der Ansicht, dass weder eine Beeinträchtigung des Standesansehens noch eine Berufspflichtverletzung vorliegt oder dass eine Verfolgung wegen Verjährung, mangelnder Strafwürdigkeit oder aus anderen Gründen ausgeschlossen ist, so hat er die Anzeige zurückzulegen und hievon den Bundesminister für soziale Sicherheit und Generationen sowie den Präsidenten der Österreichischen Ärztekammer zu verständigen.
-(3) Ist der Disziplinaranwalt der Ansicht, daß die Voraussetzungen für eine Disziplinarverfolgung vorliegen oder wird ihm diese vom Bundesminister für Arbeit, Gesundheit und Soziales oder vom Präsidenten der Österreichischen Ärztekammer aufgetragen, so hat er unter Vorlage der Akten beim Vorsitzenden der Disziplinarkommission die Durchführung von Erhebungen oder, wenn solche nicht erforderlich sind, die Einleitung des Verfahrens zu beantragen.
+(2) Ist der Disziplinaranwalt der Ansicht, dass weder eine Beeinträchtigung des Standesansehens noch eine Berufspflichtverletzung vorliegt oder dass eine Verfolgung wegen Verjährung, mangelnder Strafwürdigkeit oder aus anderen Gründen ausgeschlossen ist, so hat er die Anzeige zurückzulegen und hievon den den Präsidenten der Österreichischen Ärztekammer zu verständigen.
+(3) Ist der Disziplinaranwalt der Ansicht, daß die Voraussetzungen für eine Disziplinarverfolgung vorliegen oder wird ihm diese vom Präsidenten der Österreichischen Ärztekammer aufgetragen, so hat er unter Vorlage der Akten beim Vorsitzenden der Disziplinarkommission die Durchführung von Erhebungen oder, wenn solche nicht erforderlich sind, die Einleitung des Verfahrens zu beantragen.
 (4) Sofern der Inhalt der Anzeige oder die bekanntgewordenen Verdachtsgründe keine ausreichende Beurteilung zulassen, kann der Disziplinaranwalt vorweg eine ergänzende Äußerung des Anzeigers sowie eine Äußerung des Angezeigten einholen und Akten beischaffen.
 (5) Solange der Angezeigte keine Äußerung erstattet hat, kann der Disziplinaranwalt unabhängig davon, ob die Voraussetzungen für eine Wiederaufnahme vorliegen, auch nach Zurücklegung der Anzeige einen Antrag auf Durchführung von Erhebungen oder, wenn solche nicht erforderlich sind, auf Einleitung des Verfahrens stellen.
 
 ## § 151
-<!-- {"label":"§ 151","id":"NOR40150164","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 151","id":"NOR40190754","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
 
 § 151. (1) Tritt der Vorsitzende des Disziplinarrates dem Antrag des Disziplinaranwaltes auf Durchführung von Erhebungen bei, so hat er den Untersuchungsführer mit der Durchführung der von ihm erforderlich erachteten Erhebungen zu beauftragen. An den Inhalt der Erhebungsanträge des Disziplinaranwaltes ist der Vorsitzende hiebei nicht gebunden. Hält der Vorsitzende der Disziplinarkommission dafür, daß Grund zur Zurücklegung der Anzeige besteht, so hat er die Disziplinarkommission einzuberufen.
 (2) Erachtet die Disziplinarkommission anläßlich der Beratung darüber, ob eine bestimmte Verfolgungshandlung vorzunehmen oder ein Einleitungsbeschluß zu fassen ist, daß ein Disziplinarvergehen nicht vorliegt oder daß die Verfolgung aus einem der in diesem Bundesgesetz genannten Gründe ausgeschlossen ist, so hat sie einen Rücklegungsbeschluß zu fassen. Findet die Disziplinarkommission Grund zur Verfolgung des Beschuldigten, so hat sie die Durchführung von Erhebungen oder, wenn solche nicht erforderlich sind, sogleich die Einleitung des Disziplinarverfahrens zu beschließen.
-(3) Von dem Rücklegungsbeschluss ist der Disziplinaranwalt zu verständigen, der dagegen Beschwerde erheben kann. Zugleich sind von dem Rücklegungsbeschluss die für den Disziplinarbeschuldigten zuständige Ärztekammer und die Österreichische Ärztekammer sowie der Bundesminister für Gesundheit und Frauen zu verständigen.
+(3) Von dem Rücklegungsbeschluss ist der Disziplinaranwalt zu verständigen, der dagegen Beschwerde erheben kann. Zugleich sind von dem Rücklegungsbeschluss die für den Disziplinarbeschuldigten zuständige Ärztekammer und die Österreichische Ärztekammer zu verständigen.
 (4) Beschließt die Disziplinarkommission die Durchführung von Erhebungen, hat der Vorsitzende den Untersuchungsführer mit der Durchführung der von ihm erforderlich erachteten Erhebungen zu beauftragen und hievon den Beschuldigten unter Bekanntgabe des Namens des Untersuchungsführers und der wesentlichen Verdachtsgründe sowie den Disziplinaranwalt zu verständigen.
 (5) Die Auswahl des Untersuchungsführers hat aus der vom Vorstand der Österreichischen Ärztekammer zu erstellenden Liste zu erfolgen.
 
@@ -2435,11 +2599,11 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 (4) Dem Beschuldigten, seinem Verteidiger sowie dem Disziplinaranwalt steht das Recht der Akteneinsicht zu. Ausgenommen von der Akteneinsicht sind Beratungsprotokolle. Der Untersuchungsführer kann jedoch bis zur Fassung eines Einleitungsbeschlusses einzelne Aktenstücke von der Einsichtnahme durch den Beschuldigten und dessen Verteidiger ausschließen, wenn besondere Umstände die Befürchtung rechtfertigen, daß durch eine sofortige Kenntnisnahme von diesen Aktenstücken der Zweck der Untersuchung gefährdet wäre.
 
 ## § 154
-<!-- {"label":"§ 154","id":"NOR40150166","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 154","id":"NOR40190755","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
 
 § 154. (1) Nach Abschluß der Untersuchung hat der Untersuchungsführer die Akten dem Disziplinaranwalt zur Stellung weiterer Anträge zuzuleiten. Der Disziplinaranwalt kann sodann beim Untersuchungsführer weitere Erhebungen beantragen oder beim Vorsitzenden der Disziplinarkommission entweder die Fassung eines Einstellungsbeschlusses oder die Einleitung des Verfahrens beantragen. Über einen solchen Antrag des Disziplinaranwaltes hat die Disziplinarkommission durch Beschluß zu erkennen, ob Grund zu einer Disziplinarbehandlung des Beschuldigten in mündlicher Verhandlung vorliegt.
 (2) Der Beschluß, daß Grund zur Disziplinarbehandlung in mündlicher Verhandlung vorliegt (Einleitungsbeschluß), hat die Beschuldigungspunkte bestimmt zu bezeichnen. Eine Ausfertigung des Beschlusses ist dem Beschuldigten, seinem Verteidiger, dem Disziplinaranwalt sowie der für den Disziplinarbeschuldigten zuständigen Ärztekammer und der Österreichischen Ärztekammer zuzustellen.
-(3) Der Beschluss, dass kein Grund zur Disziplinarbehandlung vorliegt (Einstellungsbeschluss), ist dem Disziplinaranwalt zuzustellen, der dagegen Beschwerde erheben kann. Zugleich sind von dem Einstellungsbeschluss die für den Disziplinarbeschuldigten zuständige Ärztekammer, die Österreichische Ärztekammer sowie der Bundesminister für Gesundheit und Frauen zu verständigen.
+(3) Der Beschluss, dass kein Grund zur Disziplinarbehandlung vorliegt (Einstellungsbeschluss), ist dem Disziplinaranwalt zuzustellen, der dagegen Beschwerde erheben kann. Zugleich sind von dem Einstellungsbeschluss die für den Disziplinarbeschuldigten zuständige Ärztekammer, die Österreichische Ärztekammer zu verständigen.
 
 ## § 155
 <!-- {"label":"§ 155","id":"NOR40150167","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
@@ -2487,9 +2651,9 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 (2) Wird der Beschuldigte eines Disziplinarvergehens schuldig erkannt, so ist im Erkenntnis ausdrücklich auszusprechen, welche Rechtspflichten er verletzt oder welche Beeinträchtigung des Standesansehens er durch sein Verhalten begangen hat. Außerdem hat ein solches Erkenntnis auszusprechen, welche Disziplinarstrafe verhängt wird.
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR40049299","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 162","id":"NOR40190756","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
 
-§ 162. Das Erkenntnis ist samt dessen wesentlichen Gründen sogleich zu verkünden; je eine Ausfertigung samt Entscheidungsgründen sowie je eine Abschrift des Verhandlungsprotokolls sind ehestens dem Beschuldigten, dem Disziplinaranwalt, der für den Disziplinarbeschuldigten zuständigen Ärztekammer, der Österreichischen Ärztekammer und dem Bundesminister für Gesundheit und Frauen zuzustellen.
+§ 162. Das Erkenntnis ist samt dessen wesentlichen Gründen sogleich zu verkünden; je eine Ausfertigung samt Entscheidungsgründen sowie je eine Abschrift des Verhandlungsprotokolls sind ehestens dem Beschuldigten, dem Disziplinaranwalt, der für den Disziplinarbeschuldigten zuständigen Ärztekammer und der Österreichischen Ärztekammer zuzustellen.
 
 ## § 163
 <!-- {"label":"§ 163","id":"NOR40094003","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
@@ -2608,14 +2772,14 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 § 194. Mitteilungen an die Öffentlichkeit über den Verlauf und die Ergebnisse eines Disziplinarverfahrens, über den Inhalt der Disziplinarakten sowie über den Inhalt einer mündlichen Verhandlung und der Disziplinarentscheidungen sind, soweit das Verfahren nicht öffentlich ist und außer im Falle des § 139 Abs. 10, untersagt. Das Kammermitglied, auf das sich das Disziplinarverfahren bezogen hat, darf jedoch über den Ausgang des Disziplinarverfahrens soweit berichten, als es damit nicht seine berufliche Verschwiegenheitspflicht verletzt.
 
 ## § 195
-<!-- {"label":"§ 195","id":"NOR40114462","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+<!-- {"label":"§ 195","id":"NOR40190757","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
 
 **4. Hauptstück**
 **Aufsichtsrecht**
 **Allgemeine Aufsicht über die Ärztekammern in den Bundesländern**
 § 195. (1) Die Ärztekammern in den Bundesländern unterstehen der Aufsicht der örtlich zuständigen Landesregierung.
 (2) Die Ärztekammern in den Bundesländern sind verpflichtet, der Aufsichtsbehörde die zur Wahrnehmung der Aufsicht erforderlichen Auskünfte zu erteilen.
-(3) Die Aufsichtsbehörde kann im Einzelfall von den Ärztekammern in den Bundesländern gefasste Beschlüsse zur Vorlage anfordern. Die Ärztekammern in den Bundesländern sind verpflichtet, diese Beschlüsse der Aufsichtsbehörde vorzulegen.
+(3) Die Ärztekammern in den Bundesländern haben der Aufsichtsbehörde zu Jahresbeginn die in Aussicht genommenen Termine der Sitzungen der Vollversammlung sowie auf Aufforderung die diesbezüglichen Tagesordnungen samt den wesentlichen Unterlagen zu übermitteln. Die Aufsichtsbehörde kann im Einzelfall von den Organen der Ärztekammern in den Bundesländern gefasste Beschlüsse zur Vorlage anfordern. Die Ärztekammern in den Bundesländern sind verpflichtet, diese Beschlüsse der Aufsichtsbehörde vorzulegen.
 (4) Die Aufsichtsbehörde hat die gemäß Abs. 3 vorgelegten Beschlüsse aufzuheben, sofern sie gegen bestehende Vorschriften verstoßen. Für die Aufhebung von Beschlüssen über Verordnungen ist § 195a anzuwenden.
 (5) Die Ärztekammern in den Bundesländern haben die Aufhebung gemäß Abs. 4 unverzüglich im Internet auf ihrer Homepage allgemein zugänglich und dauerhaft zu verlautbaren.
 
@@ -2646,12 +2810,12 @@ und die Ärztekammer im Rahmen der gesetzlichen Möglichkeiten nicht selbst die 
 (2) Im Fall einer Amtsenthebung aufgrund von Beschlussunfähigkeit gemäß Abs. 1 Z 3 hat die örtlich zuständige Landesregierung für die Ärztekammer einen Regierungskommissär zu ernennen, der die Geschäfte weiterzuführen und umgehend Neuwahlen anzuordnen hat. Der Regierungskommissär ist aus dem Kreis der Bediensteten der örtlich zuständigen Landesregierung zu bestellen. Ihm ist ein zweigliedriger Beirat aus dem Kreis der Kammerangehörigen zur Seite zu stellen. Die aus der Bestellung eines Regierungskommissärs einem Bundesland erwachsenden Kosten sind von der Ärztekammer zu tragen.
 
 ## § 195c
-<!-- {"label":"§ 195c","id":"NOR40114474","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+<!-- {"label":"§ 195c","id":"NOR40190758","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
 
 **Allgemeine Aufsicht über die Österreichische Ärztekammer**
 § 195c. (1) Die Österreichische Ärztekammer untersteht im eigenen Wirkungsbereich der Aufsicht des Bundesministers für Gesundheit.
 (2) Die Österreichische Ärztekammer ist verpflichtet, dem Bundesminister für Gesundheit die zur Wahrnehmung der Aufsicht erforderlichen Auskünfte zu erteilen.
-(3) Der Bundesminister für Gesundheit kann im Einzelfall von der Österreichischen Ärztekammer gefasste Beschlüsse zur Vorlage anfordern. Die Österreichische Ärztekammer ist verpflichtet, diese Beschlüsse dem Bundesminister für Gesundheit vorzulegen.
+(3) Die Bundesministerin/Der Bundesminister für Gesundheit und Frauen oder eine/ein von ihr/ihm betraute Bedienstete/betrauter Bediensteter ist berechtigt, an den Sitzungen der Vollversammlung teilzunehmen. Die Österreichische Ärztekammer hat der Bundesministerin/dem Bundesminister für Gesundheit und Frauen zu Jahresbeginn die in Aussicht genommenen Termine der Sitzungen der Vollversammlung und des Vorstands sowie auf Aufforderung die diesbezüglichen Tagesordnungen samt den wesentlichen Unterlagen zu übermitteln. Die Bundesministerin/Der Bundesminister für Gesundheit und Frauen kann im Einzelfall von den Organen der Österreichischen Ärztekammer gefasste Beschlüsse zur Vorlage anfordern. Die Österreichische Ärztekammer ist verpflichtet, diese Beschlüsse der Bundesministerin/dem Bundesminister für Gesundheit und Frauen vorzulegen.
 (4) Der Bundesminister für Gesundheit hat die gemäß Abs. 3 vorgelegten Beschlüsse aufzuheben, sofern sie gegen bestehende Vorschriften verstoßen. Für die Aufhebung von Beschlüssen über Verordnungen ist § 195d anzuwenden.
 
 ## § 195d
@@ -2669,13 +2833,23 @@ und die Ärztekammer im Rahmen der gesetzlichen Möglichkeiten nicht selbst die 
 (9) Die Österreichische Ärztekammer hat die Aufhebung oder Teilaufhebung unverzüglich im Internet auf ihrer Homepage allgemein zugänglich und dauerhaft zu verlautbaren.
 
 ## § 195e
-<!-- {"label":"§ 195e","id":"NOR40150173","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 195e","id":"NOR40190759","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
 
-**Genehmigung von disziplinarrechtlichen Bestellungen**
-§ 195e. Der Genehmigung des Bundesministers für Gesundheit bedarf die Bestellung
-- 1. der beiden ärztlichen Mitglieder der Disziplinarkommission und deren Stellvertreter (§ 140 Abs. 3) sowie
-- 2. des Disziplinaranwaltes und seiner Stellvertreter beim Disziplinarrat (§ 141).
-Der Bundesminister für Gesundheit hat die Genehmigung zu erteilen, wenn die Bestellung diesem Bundesgesetz nicht widerspricht.
+**Disziplinarrechtliche Aufsicht**
+§ 195e. (1) Das disziplinarrechtliche Aufsichtsrecht der Bundesministerin/des Bundesministers für Gesundheit und Frauen umfasst die Sorge für die gesetzmäßige Führung der Kanzleigeschäfte und die ordnungsgemäße Durchführung von Disziplinarverfahren. Zu diesem Zweck ist die Bundesministerin/der Bundesminister für Gesundheit und Frauen berechtigt, sich jederzeit von der Kanzleigeschäftsführung des Disziplinarrats sowie vom Stand der anhängigen Disziplinarverfahren unterrichten zu lassen und die Beseitigung diesbezüglicher Rechtswidrigkeiten zu verlangen.
+(2) Der Genehmigung der Bundesministerin/des Bundesministers für Gesundheit und Frauen bedarf die Bestellung
+- 1. der beiden ärztlichen Mitglieder der Disziplinarkommission und deren Stellvertreterinnen/Stellvertreter (§ 140 Abs. 3) sowie
+- 2. der Disziplinaranwältin/des Disziplinaranwaltes und ihrer/seiner Stellvertreterinnen/Stellvertreter beim Disziplinarrat (§ 141).
+Die Bundesministerin/Der Bundesminister für Gesundheit und Frauen hat die Genehmigung zu erteilen, wenn die Bestellung diesem Bundesgesetz nicht widerspricht.
+(3) Werden Rechtswidrigkeiten (Abs. 1) nicht innerhalb angemessener Zeit beseitigt, so ist die Bundesministerin/der Bundesminister für Gesundheit und Frauen berechtigt,
+- 1. den Disziplinarrat oder einzelne Disziplinarkommissionen aufzulösen oder
+- 2. die Disziplinaranwältin/den Disziplinaranwalt oder ihre/seine Stellvertreterinnen/Stellvertreter beim Disziplinarrat abzuberufen,
+wenn die gesetzmäßige Führung der Kanzleigeschäfte und die ordnungsgemäße Durchführung von Disziplinarverfahren nicht anders gewährleistet werden kann. In einem solchen Fall ist eine Neubestellung durchzuführen.
+(4) Die Österreichische Ärztekammer hat zum Ende eines jeden Jahres der Bundesministerin/dem Bundesminister für Gesundheit und Frauen ein Verzeichnis der
+- 1. eingegangenen Anzeigen,
+- 2. erledigten Disziplinarverfahren sowie
+- 3. der noch anhängigen Disziplinarverfahren
+vorzulegen (disziplinarrechtlicher Jahresbericht). Allfällige strukturelle und inhaltliche Kriterien für die Gestaltung des Jahresberichts sind einvernehmlich zwischen der Bundesministerin/dem Bundesminister für Gesundheit und Frauen und der Österreichischen Ärztekammer festzulegen. Der disziplinarrechtliche Jahresbericht ist erstmals für das Jahr 2017 zu erstellen.
 
 ## § 195f
 <!-- {"label":"§ 195f","id":"NOR40114477","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
@@ -2993,13 +3167,13 @@ in Kraft.
 § 234. Die §§ 87 Abs. 4 und 130 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 treten mit 1. Jänner 2015 in Kraft.
 
 ## § 235
-<!-- {"label":"§ 235","id":"NOR40170096","since":"2015-05-21","amended_by":"BGBl. I Nr. 56/2015"} -->
+<!-- {"label":"§ 235","id":"NOR40190760","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
 
 **Übergangs- und Inkrafttretensbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 82/2014**
 § 235. (1) Dieses Bundesgesetz tritt, sofern sich aus den folgenden Bestimmungen nicht anderes ergibt, mit 1. Jänner 2015 in Kraft.
 (2) Für Personen, die die Berechtigung zur selbständigen Ausübung des ärztlichen Berufes als approbierter Arzt in Österreich anstreben, ist ein Antrag zur Eintragung in die Ärzteliste als approbierter Arzt ab 1. Jänner 2015 nicht mehr zulässig.
 (3) Personen, die bis längstens 31. Mai 2015 eine Ausbildung zum Arzt für Allgemeinmedizin, Facharzt oder in einem Additivfach begonnen haben und in die Ärzteliste eingetragen worden sind, sind berechtigt, diese begonnene Ausbildung gemäß den Bestimmungen des Ärztegesetzes 1998 in der Fassung BGBl. I Nr. 46/2014 abzuschließen. Dies gilt auch für Ausbildungen gemäß § 8 Abs. 5 in Verbindung mit § 10 Abs. 12 und 11 Abs. 9 Ärztegesetz 1998 in der Fassung BGBl I Nr. 46/2014.
-(4) Anerkannte Ausbildungsstätten gemäß §§ 9, 10 und 11, Lehrpraxen gemäß § 12, Lehrgruppenpraxen gemäß § 12a und Lehrambulatorien gemäß § 13 Ärztegesetz 1998 in der Fassung BGBl. I Nr. 46/2014 gelten hinsichtlich Personen gemäß Abs. 3 auch nach Ablauf des 31. Mai 2015 weiterhin als anerkannte Ausbildungsstätten, Lehrpraxen, Lehrgruppenpraxen oder Lehrambulatorien, einschließlich der Anzahl der dort festgesetzten Ausbildungsstellen. Jene Bestimmungen des Ärztegesetzes 1998 in der Fassung BGBl. I Nr. 46/2014, die sich auf anerkannte Ausbildungsstätten, Lehrpraxen, Lehrgruppenpraxen und Lehrambulatorien beziehen, sind auf diese weiterhin anzuwenden.
+(4) Anerkannte Ausbildungsstätten gemäß §§ 9, 10 und 11, Lehrpraxen gemäß § 12, Lehrgruppenpraxen gemäß § 12a und Lehrambulatorien gemäß § 13 Ärztegesetz 1998 in der Fassung BGBl. I Nr. 46/2014 gelten hinsichtlich Personen gemäß Abs. 3 auch nach Ablauf des 31. Mai 2015 weiterhin als anerkannte Ausbildungsstätten, Lehrpraxen, Lehrgruppenpraxen oder Lehrambulatorien, einschließlich der Anzahl der dort festgesetzten Ausbildungsstellen. Jene Bestimmungen des Ärztegesetzes 1998 in der Fassung BGBl. I Nr. 46/2014, die sich auf anerkannte Ausbildungsstätten, Lehrpraxen, Lehrgruppenpraxen und Lehrambulatorien beziehen, sind auf diese weiterhin anzuwenden. Der Träger einer Ausbildungsstätte hat im Falle einer Umstrukturierung einer Ausbildungsstätte dies der Österreichischen Ärztekammer unverzüglich schriftlich bekanntzugeben, wobei die Anerkennung weiterhin bestehen bleibt, sofern die Voraussetzungen für eine Anerkennung weiterhin erfüllt sind. Der Lehrpraxisinhaber sowie die Gesellschafter einer Lehrgruppenpraxis haben im Falle einer Standortverlegung der Lehrpraxis oder der Lehrgruppenpraxis dies der Österreichischen Ärztekammer unverzüglich schriftlich bekannt zu geben, wobei die Anerkennung weiterhin bestehen bleibt, sofern die Voraussetzungen für eine Anerkennung weiterhin erfüllt sind.
 (5) Die Basisausbildung gemäß § 6a, die Ausbildung zum Arzt für Allgemeinmedizin gemäß § 7, die Ausbildung zum Facharzt gemäß § 8 oder eine Spezialisierung gemäß § 11a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2014, kann erst ab 1. Juni 2015 begonnen werden.
 (6) Verordnungen auf Grundlage dieses Bundesgesetzes dürfen bereits vor seinem Inkrafttreten erlassen werden. Sie dürfen frühestens mit Inkrafttreten des Bundesgesetzes BGBl. I Nr. 82/2014 in Kraft treten.
 (7) Die Ausbildung im Fachgebiet Allgemeinmedizin gemäß § 7 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2014 ist
@@ -3012,12 +3186,23 @@ in Lehrpraxen oder Lehrgruppenpraxen niedergelassener Ärzte sowie in Lehrambula
 (11) Die Zahl der in einer Ausbildungsstätte oder einem Lehrambulatorium tätigen Turnusärzte, die die Ausbildung zum Facharzt oder in einem Additivfach nach den Bestimmungen des Ärztegesetzes 1998 in der Fassung BGBl. I Nr. 46/2014 begonnen haben, ist bei der Besetzung der nach den Bestimmungen des Bundesgesetzes BGBl. I Nr. 82/2014 festgesetzten Ausbildungsstellen in dieser Ausbildungsstätte oder diesem Lehrambulatorium anzurechnen, sodass es zu keiner Vermehrung der Ausbildungsstellen kommen darf.
 (12) Verfahren, die bis zum 31. Mai 2015 begonnen worden sind, sind nach den Bestimmungen des Ärztegesetzes 1998 in der Fassung BGBl. I Nr. 46/2014 durchzuführen und abzuschließen.
 (13) Bestehende oder erworbene Bewilligungen oder Berechtigungen zur Ausübung des ärztlichen Berufes gemäß den Bestimmungen des Ärztegesetzes 1998 in der Fassung BGBl. I Nr. 46/2014 bleiben unberührt.
+(14) Ordinationsstätten, denen eine Bewilligung als Lehrpraxis gemäß § 12 oder Gruppenpraxen, denen eine Bewilligung als Lehrgruppenpraxis gemäß § 12a erteilt worden ist, gelten auch als Lehrpraxen oder Lehrgruppenpraxen für Personen gemäß Abs. 3.
+(15) Der Beginn, der Wechsel, die Unterbrechung, die Änderung des Ausbildungsausmaßes sowie der Abschluss der Ausbildung zur Ärztin/zum Arzt für Allgemeinmedizin oder zur Fachärztin/zum Facharzt von Personen, die ihre Ausbildung gemäß Abs. 3 absolvieren, ist innerhalb eines Monats vom Träger der Ausbildungsstätte der Österreichischen Ärztekammer mittels einer von ihr zur Verfügung gestellten Applikation unter Angabe des Namens, des Geburtsdatums, gegebenenfalls der Eintragungsnummer der Turnusärztin/des Turnusarztes in die Ärzteliste sowie der von der Österreichischen Ärztekammer zur Verfügung gestellten Ausbildungsstellennummer bekannt zu geben. Die Bundesministerin/Der Bundesminister für Gesundheit und Frauen hat das Recht, jederzeit datenschutzkonforme Informationen in strukturierter und aufbereiteter Form über den Stand der Ausbildung in diesem Zusammenhang zu erhalten.
 
-## § 236
-<!-- {"label":"§ 236","id":"NOR40179656","since":"2016-02-27","amended_by":"BGBl. I Nr. 9/2016"} -->
+## § 237
+<!-- {"label":"§ 237","id":"NOR40190761","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
 
 **Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 9/2016**
-§ 236. § 3a Z 1, 2, 10 und 11, § 4 Abs. 3a, § 5 Z 3 lit. b, § 13b Z 3, § 27 Abs. 2, § 28, § 30, § 37 Abs. 3 Z 2, 4 und 5, § 37 Abs. 10a sowie § 117b Abs. 1 Z 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2016 treten mit 18. Jänner 2016 in Kraft.
+§ 237. § 3a Z 1, 2, 10 und 11, § 4 Abs. 3a, § 5 Z 3 lit. b, § 13b Z 3, § 27 Abs. 2, § 28, § 30, § 37 Abs. 3 Z 2, 4 und 5, § 37 Abs. 10a sowie § 117b Abs. 1 Z 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2016 treten mit 18. Jänner 2016 in Kraft.
+
+## § 238
+<!-- {"label":"§ 238","id":"NOR40190765","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
+
+**Schluss- und Inkrafttretensbestimmungen des Bundesgesetzes BGBl. I Nr. 25/2017**
+§ 238. (1) Abweichend von § 118c Abs. 1 endet die Geltungsdauer der am 16.12.2011 gemäß § 117c Abs. 2 Z 8 in Verbindung mit § 118c beschlossenen Verordnung der Österreichischen Ärztekammer zur Qualitätssicherung der ärztlichen Versorgung durch niedergelassene Ärzte und Ärztinnen sowie Gruppenpraxen (Qualitätssicherungsverordnung 2012 – QS-VO 2012), zuletzt geändert durch die 1. Novelle der QS-VO 2012, Kundmachung der Österreichischen Ärztekammer Nr. 07/2012, am 31. Dezember 2017.
+(2) § 77 Abs. 2 zweiter und dritter Satz in der Fassung des Bundesgesetz BGBl. I Nr. 75/2016 ist nur noch auf Sachverhalte anzuwenden, die sich auf die Wahlen in die Ärztekammern in den Bundesländern vor dem Jahr 2017 beziehen.
+(3) § 77 Abs. 4 und 5 ist erstmals auf sich ab dem Beginn der Durchführung der Wahlen in die Ärztekammern in den Bundesländern im Jahr 2017 ereignende und sich auf diese Wahlen beziehende Sachverhalte anzuwenden.
+(Anm.: Abs. 4 und 5 treten mit 18.1.2017 in Kraft)
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40094009","since":"2007-12-29"} -->
