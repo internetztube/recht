@@ -972,7 +972,7 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits vor seinem In-Kraft-Trete
 § 1. Verordnungen zur Vollziehung dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Gleiches gilt für Richtlinien und sonstige organisatorische und technische Maßnahmen zur Vorbereitung der zeitgerechten Umsetzung dieses Bundesgesetzes. Die Verordnungen und Richtlinien dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Wirksamkeit gesetzt werden.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40177430","since":"2015-12-29","amended_by":"BGBl. I Nr. 160/2015"} -->
+<!-- {"label":"Art. 6","id":"NOR40187974","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **ARTIKEL VI**
 **In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen**
@@ -1064,6 +1064,7 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits vor seinem In-Kraft-Trete
 - 60. § 2 Z 1 lit. g und § 24 sowie die Tarifpost 8 samt Anmerkungen 1, 2, 2a, 3 und 5 und die Tarifpost 10 in der Fassung des Erbrechts-Änderungsgesetzes 2015, BGBl. I Nr. 87/2015 (ErbRÄG 2015), treten mit 17. August 2015 in Kraft und sind auf Verlassenschaftsverfahren anzuwenden, die nach diesem Zeitpunkt anhängig gemacht wurden. § 31a ist auf die mit dem ErbRÄG 2015 geänderten Gebührentatbestände mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung jeweils die für Mai 2013 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2000 ist.
 - 61. § 25 Abs. 4 und 5 in der Fassung des Gemeinnützigkeitsgesetzes 2015, BGBl. I Nr. 160/2015 treten mit 1. Jänner 2016 in Kraft. Sie sind auf Eintragungen anzuwenden, bei denen der die Eintragungsgrundlage bildende Erwerbsvorgang nach dem 31. Dezember 2015 stattgefunden hat.
 - 62. Die §§ 2, 3, 6, 7, 19, 21, 22, 25, 26b und 31a sowie die Tarifposten 1 bis 10 und 12 bis 13a in der Fassung der Gerichtsgebühren-Novelle 2015, BGBl. I Nr. 156/2015 treten mit 1. Jänner 2016 in Kraft und sind auf Fälle anzuwenden, in denen der Gebühren auslösende Sachverhalt nach dem 31. Dezember 2015 abschließend verwirklicht wird. § 23 tritt mit 31. Dezember 2015 außer Kraft. § 31a ist auf die mit der Gerichtsgebühren-Novelle 2015, BGBl. I Nr. 156/2015, neu geschaffenen oder geänderten Gebührentatbestände mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung jeweils die für Mai 2013 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2000 ist.
+- 63. § 2 Z 1 lit. c sowie die Tarifposten 1 bis 3 in der Fassung der Exekutionsordnungs-Novelle 2016, BGBl. I Nr. 100/2016 treten mit 18. Jänner 2017 in Kraft. § 31a ist auf die mit der Exekutionsordnungs-Novelle 2016, BGBl. I Nr. 100/2016, neu geschaffenen oder geänderten Gebührentatbestände mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung die für Mai 2013 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2000 ist.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40137632","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
