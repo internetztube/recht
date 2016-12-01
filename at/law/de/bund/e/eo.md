@@ -836,10 +836,8 @@ Wenn sich mit Rücksicht auf die Höhe der Beträge, die wahrscheinliche Dauer d
 (2) Nicht anzuwenden sind die Bestimmungen über die Hemmung von Fristen und die Erstreckung von Tagsatzungen nach § 222 ZPO.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR12038100","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 79","id":"NOR40188009","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
 
-**Zweiter Titel**
-**Vollstreckbarerklärung und Anerkennung von Akten und Urkunden, die im Ausland errichtet wurden**
 § 79. (1) Die Bewilligung der Exekution auf Grund von Akten und Urkunden, die im Ausland errichtet wurden und nicht zu den in § 2 bezeichneten Exekutionstiteln gehören (ausländische Exekutionstitel), setzt voraus, daß sie für Österreich für vollstreckbar erklärt wurden.
 (2) Akte und Urkunden sind für vollstreckbar zu erklären, wenn die Akte und Urkunden nach den Bestimmungen des Staates, in dem sie errichtet wurden, vollstreckbar sind und die Gegenseitigkeit durch Staatsverträge oder durch Verordnungen verbürgt ist.
 
@@ -925,17 +923,13 @@ so sind die vorstehenden Bestimmungen sinngemäß anzuwenden.
 (2) Ist zur Vollstreckbarerklärung eines ausländischen Titels auf Grund besonderer Vorschriften eine andere Behörde als das nach § 82 zuständige Gericht berufen, so sind von den Bestimmungen des Zweiten Titels § 84a Abs. 2 und § 84b anzuwenden.
 
 ## § 86a
-<!-- {"label":"§ 86a","id":"NOR12038111","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 86a","id":"NOR40188010","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
 
-**Dritter Titel**
-**Exekution auf Grund von Akten und Urkunden supranationaler Organisationen**
 § 86a. Akte und Urkunden supranationaler Organisationen, denen Österreich angehört, sind, unabhängig davon, ob sie im Geltungsgebiet oder außerhalb des Geltungsgebiets dieses Gesetzes errichtet worden sind, ausländischen Akten und Urkunden gleichgestellt.
 
 ## § 86b
-<!-- {"label":"§ 86b","id":"NOR40163857","since":"2015-01-11","amended_by":"BGBl. I Nr. 69/2014"} -->
+<!-- {"label":"§ 86b","id":"NOR40187988","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
 
-**Vierter Titel**
-**Ergänzende Bestimmungen zur Verordnung über die gegenseitige Anerkennung von Schutzmaßnahmen in Zivilsachen**
 **Zuständigkeit**
 § 86b. (1) Das Bezirksgericht, bei dem die geschützte Person ihren allgemeinen Gerichtsstand in Streitsachen hat, ist zuständig für
 - 1. die Anordnung der Vollstreckung einer ausländischen Schutzmaßnahme nach der Verordnung (EU) Nr. 606/2013 über die gegenseitige Anerkennung von Schutzmaßnahmen in Zivilsachen (EuSchMaVO) und die Entscheidung über den Exekutionsantrag aufgrund einer solchen Schutzmaßnahme sowie
@@ -1809,7 +1803,7 @@ Das Gericht hat sich spätestens vierzehn Tage vor dem Versteigerungstermine dur
 (3) Der Richter kann eine Person vom Bieten ausschließen, die vor oder während des Versteigerungstermins Vereinbarungen im Sinn des Abs. 1 schließt oder zu schließen versucht.
 
 ## § 178
-<!-- {"label":"§ 178","id":"NOR40009549","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+<!-- {"label":"§ 178","id":"NOR40187902","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Verfahrensablauf**
 **§. 178.**
@@ -1817,7 +1811,7 @@ Das Gericht hat sich spätestens vierzehn Tage vor dem Versteigerungstermine dur
 - 1. die Höhe der Steuern, Zuschläge, Gebühren und sonstigen öffentlichen Abgaben samt Nebengebühren, deren Barzahlung verlangt wird;
 - 2. die von den Gläubigern in Bezug auf die Übernahme der Schuld durch den Ersteher abgegebenen Erklärungen;
 - 3. inwieweit von den gesetzlichen Versteigerungsbedingungen abgewichen wird;
-- 4. die Bestimmungen des § 148 und des § 177 Abs. 4.
+- 4. die Bestimmungen der §§ 148 und 177a.
 (2) Hierauf hat der Richter auf Befragen über die Versteigerungsbedingungen, über die Beträge der auf der Liegenschaft sichergestellten Forderungen, über die vom Ersteher zu übernehmenden Lasten, sowie über alle sonstigen die zu versteigernde Liegenschaft betreffenden Verhältnisse, sofern diese aus den Acten zu entnehmen sind, die erbetenen näheren Aufklärungen zu geben. Endlich ist die Reihenfolge zu verkünden, in welcher mehrere im selben Termine zur Versteigerung gelangende Liegenschaften desselben Verpflichteten, oder Antheile an Liegenschaften ausgeboten werden.
 
 ## § 179
@@ -4443,43 +4437,94 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 (4) Im übrigen sind die Bestimmungen über das Exekutionsverfahren sinngemäß anzuwenden, sofern nicht in diesem Teil etwas anderes bestimmt ist.
 
 ## § 403
-<!-- {"label":"§ 403","id":"NOR40163878","since":"2014-08-12","amended_by":"BGBl. I Nr. 69/2014"} -->
+<!-- {"label":"§ 403","id":"NOR40187982","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Dritter Teil**
-**Begleitregelungen**
-**Strafbestimmung**
-§ 403. Wer gegen § 73a verstößt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 1 500 Euro zu bestrafen. Neben der Verhängung einer Geldstrafe kann auch über den Entzug der Abfrageberechtigung erkannt werden, wenn dies erforderlich erscheint, um den Betroffenen von weiteren gleichartigen Verwaltungsübertretungen abzuhalten.
+**Internationales Exekutionsrecht**
+**Erster Abschnitt**
+**Allgemeine Bestimmungen**
+(Anm.: § 403 tritt mit 2.1.2017 in Kraft)
 
-## § 403a
-<!-- {"label":"§ 403a","id":"NOR40163879","since":"2015-01-01","amended_by":"BGBl. I Nr. 69/2014"} -->
+## § 406
+<!-- {"label":"§ 406","id":"NOR40187983","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
 
-**Geschäftsverteilung bei exekutionsrechtlichen Klagen und Anträgen**
-§ 403a. (1) Klagen und Anträge nach den §§ 35 und 36 zwischen Ehegatten aus dem Eheverhältnis sowohl während als auch nach Auflösung der Ehe, zwischen eingetragenen Partnern aus dem Partnerschaftsverhältnis sowohl während als auch nach Auflösung der Partnerschaft sowie zwischen Eltern und Kindern aus dem Eltern-Kind-Verhältnis gehören in die für die Familienrechtssache zuständige Abteilung.
-(2) Alle sonstigen Klagen nach den §§ 17, 35, 36 und 37 sind von der mit Exekutionssachen befassten Abteilung zu bearbeiten.
+**Zweiter Abschnitt**
+**Vollstreckbarerklärung und Anerkennung von Akten und Urkunden, die im Ausland errichtet wurden**
+(Anm.: § 406 tritt mit 2.1.2017 in Kraft)
 
-## § 404
-<!-- {"label":"§ 404","id":"NOR40163880","since":"2014-08-12","amended_by":"BGBl. I Nr. 69/2014"} -->
+## § 417
+<!-- {"label":"§ 417","id":"NOR40187984","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
+
+**Dritter Abschnitt**
+**Exekution auf Grund von Akten und Urkunden supranationaler Organisationen**
+(Anm.: § 417 tritt mit 2.1.2017 in Kraft)
+
+## § 418
+<!-- {"label":"§ 418","id":"NOR40187985","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
+
+**Vierter Abschnitt**
+**Keine Vollstreckbarerklärung**
+(Anm.: § 418 tritt mit 2.1.2017 in Kraft)
+
+## § 419
+<!-- {"label":"§ 419","id":"NOR40187986","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
+
+**Fünfter Abschnitt**
+**Bestätigung über die Vollstreckbarkeit**
+(Anm.: § 419 tritt mit 2.1.2017 in Kraft)
+
+## § 420
+<!-- {"label":"§ 420","id":"NOR40187987","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
+
+**Sechster Abschnitt**
+**Begleitregelungen zur EuSchMaVO**
+(Anm.: § 420 tritt mit 2.1.2017 in Kraft)
+
+## § 422
+<!-- {"label":"§ 422","id":"NOR40187992","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
+
+**Siebenter Abschnitt**
+**Begleitregelungen zur EuKoPfVO**
+(Anm.: § 422 tritt mit 18.1.2017 in Kraft)
+
+## § 431
+<!-- {"label":"§ 431","id":"NOR40187916","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Vierter Teil**
+**Begleitregelungen**
+**Strafbestimmung**
+§ 431. Wer gegen § 73a verstößt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 1 500 Euro zu bestrafen. Neben der Verhängung einer Geldstrafe kann auch über den Entzug der Abfrageberechtigung erkannt werden, wenn dies erforderlich erscheint, um den Betroffenen von weiteren gleichartigen Verwaltungsübertretungen abzuhalten.
+
+## § 432
+<!-- {"label":"§ 432","id":"NOR40187917","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
+
+**Geschäftsverteilung bei exekutionsrechtlichen Klagen und Anträgen**
+§ 432. (1) Klagen und Anträge nach den §§ 35 und 36 zwischen Ehegatten aus dem Eheverhältnis sowohl während als auch nach Auflösung der Ehe, zwischen eingetragenen Partnern aus dem Partnerschaftsverhältnis sowohl während als auch nach Auflösung der Partnerschaft sowie zwischen Eltern und Kindern aus dem Eltern-Kind-Verhältnis gehören in die für die Familienrechtssache zuständige Abteilung.
+(2) Alle sonstigen Klagen nach den §§ 17, 35, 36 und 37 sind von der mit Exekutionssachen befassten Abteilung zu bearbeiten.
+
+## § 433
+<!-- {"label":"§ 433","id":"NOR40187918","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
+
+**Fünfter Teil**
 **Inkrafttreten, Schluss- und Übergangsbestimmungen**
 **Inkrafttreten**
-§ 404. (1) Die §§ 290 Abs. 1 Z 3 und 290a Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft.
+§ 433. (1) Die §§ 290 Abs. 1 Z 3 und 290a Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft.
 (2) § 382c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 146/1999 tritt mit 1. Jänner 2000 in Kraft.
 
-## § 405
-<!-- {"label":"§ 405","id":"NOR40148269","since":"2013-02-14","amended_by":"BGBl. I Nr. 33/2013"} -->
+## § 434
+<!-- {"label":"§ 434","id":"NOR40187919","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
 
-§ 405. (1) § 290a Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
+§ 434. (1) § 290a Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
 (2) § 382c Abs. 3 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 (3) In der Fassung des Art. 12 des Bundesgesetzes BGBl. I Nr. 33/2013 treten in Kraft:
 - 1. § 1 Z 10, § 1 Z 12 in der Fassung der Z 2 und § 1 Z 14 mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes;
 - 2. § 1 Z 12 in der Fassung der Z 3 mit 1. Jänner 2014.
 
-## § 406
-<!-- {"label":"§ 406","id":"NOR40058044","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+## § 435
+<!-- {"label":"§ 435","id":"NOR40187920","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen zur EO-Novelle 2003**
-§ 406. (1) Die EO-Novelle 2003 tritt, soweit im Folgenden nichts anderes bestimmt ist, mit 1. Jänner 2004 in Kraft. Sie ist auf Exekutionsverfahren anzuwenden, in denen der Exekutionsantrag oder der Antrag auf neuerlichen Vollzug nach dem 31. Dezember 2003 bei Gericht eingebracht wird.
+§ 435. (1) Die EO-Novelle 2003 tritt, soweit im Folgenden nichts anderes bestimmt ist, mit 1. Jänner 2004 in Kraft. Sie ist auf Exekutionsverfahren anzuwenden, in denen der Exekutionsantrag oder der Antrag auf neuerlichen Vollzug nach dem 31. Dezember 2003 bei Gericht eingebracht wird.
 (2) §§ 8a, 54 und 63 EO in der Fassung der EO-Novelle 2003 ist auf Exekutionsanträge, die nach dem auf die Bekanntmachung dieses Bundesgesetzes folgenden Tag bei Gericht eingebracht werden, anzuwenden.
 (3) §§ 23 und 23a EO in der Fassung der EO-Novelle 2003 und die Aufhebung der §§ 292f und 292g treten mit 1. Jänner 2004 in Kraft; die Auktionshalle beim Bezirksgericht Innere Stadt Wien wird bereits mit 1. August 2003 geschlossen.
 (4) § 26a EO in der Fassung der EO-Novelle 2003 ist anzuwenden, wenn die Vollzugshandlung nach dem 31. Dezember 2003 stattfindet.
@@ -4494,17 +4539,17 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 (13) Auf Vollzugsaufträge außerhalb eines Exekutionsverfahrens sind §§ 25 ff EO sinngemäß anzuwenden.
 (14) Erfordert eine große Zahl von Überstellungen, Aufsperren verschlossener Schlösser und Verwahrungen die Heranziehung eines ständigen Frachtführers, Schlossers bzw. Verwahrers, so hat der Präsident des Oberlandesgerichts die nötigen Vorkehrungen zu treffen.
 
-## § 407
-<!-- {"label":"§ 407","id":"NOR40058045","since":"2004-11-19","amended_by":"BGBl. I Nr. 128/2004"} -->
+## § 436
+<!-- {"label":"§ 436","id":"NOR40187921","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **In-Kraft-Treten und Übergangsbestimmung zur ZVN 2004**
-§ 407. § 403 tritt am 1. Jänner 2005 in Kraft; er ist auf Verstöße anzuwenden, die nach dem 31. Dezember 2004 vorgenommen wurden.
+§ 436. § 403 tritt am 1. Jänner 2005 in Kraft; er ist auf Verstöße anzuwenden, die nach dem 31. Dezember 2004 vorgenommen wurden.
 
-## § 408
-<!-- {"label":"§ 408","id":"NOR40066157","since":"2005-07-06","amended_by":"BGBl. I Nr. 68/2005"} -->
+## § 437
+<!-- {"label":"§ 437","id":"NOR40187922","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen zur EO-Novelle 2005**
-§ 408. (1) Der Titel, §§ 7a, 23, 39 Abs. 4, § 42 Abs. 3, § 47 Abs. 1 bis 3, §§ 48, 49 Abs. 1 und 2, § 54 Abs. 2, § 54b Abs. 1 Z 2 und 4, § 54e Abs. 1 Z 2, §§ 54f, 141 Abs. 4, § 170 Z 7 und 10, § 170b Abs. 3, § 182 Abs. 1, § 253a Abs. 1, §§ 253b, § 279a, § 292 Abs. 4, § 294 Abs. 3, §§ 299, 303a, 346 Abs. 1, §§ 346a und 399 Abs. 2 in der Fassung der EO-Novelle 2005, BGBl. I Nr. 68/2005, treten mit 1. September 2005 in Kraft.
+§ 437. (1) Der Titel, §§ 7a, 23, 39 Abs. 4, § 42 Abs. 3, § 47 Abs. 1 bis 3, §§ 48, 49 Abs. 1 und 2, § 54 Abs. 2, § 54b Abs. 1 Z 2 und 4, § 54e Abs. 1 Z 2, §§ 54f, 141 Abs. 4, § 170 Z 7 und 10, § 170b Abs. 3, § 182 Abs. 1, § 253a Abs. 1, §§ 253b, § 279a, § 292 Abs. 4, § 294 Abs. 3, §§ 299, 303a, 346 Abs. 1, §§ 346a und 399 Abs. 2 in der Fassung der EO-Novelle 2005, BGBl. I Nr. 68/2005, treten mit 1. September 2005 in Kraft.
 (2) § 2 Abs. 2 in der Fassung der EO-Novelle 2005 ist anzuwenden, wenn der Exekutionsantrag nach dem 20. Oktober 2005 bei Gericht einlangt.
 (3) § 7a in der Fassung der EO-Novelle 2005 ist anzuwenden, wenn der Exekutionstitel nach dem 20. Jänner 2005 erlassen, beurkundet bzw. aufgenommen wurde.
 (4) § 47 Abs. 1 bis 3, §§ 48, 49 Abs. 1 und 2, § 253a Abs. 1, § 279a und § 346a in der Fassung der EO-Novelle 2005 sind anzuwenden, wenn das Vermögensverzeichnis nach dem 31. August 2005 aufgenommen wird.
@@ -4516,18 +4561,18 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 (10) § 299 Abs. 2 in der Fassung der EO-Novelle 2005 ist anzuwenden, wenn das Arbeitseinkommen nach dem 31. August 2005 absinkt.
 (11) § 399 Abs. 2 in der Fassung der EO-Novelle 2005 ist anzuwenden, wenn der Antrag auf Einstellung oder Aufhebung der einstweiligen Verfügung nach dem 31. August 2005 bei Gericht einlangt.
 
-## § 409
-<!-- {"label":"§ 409","id":"NOR40077320","since":"2006-05-09","amended_by":"BGBl. I Nr. 56/2006"} -->
+## § 438
+<!-- {"label":"§ 438","id":"NOR40187923","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
-§ 409. (1) §§ 382g, 390 Abs. 4 und § 393 Abs. 2 in der Fassung des Bundesgesetzes, BGBl. I Nr. 56/2006, treten mit 1. Juli 2006 in Kraft.
+§ 438. (1) §§ 382g, 390 Abs. 4 und § 393 Abs. 2 in der Fassung des Bundesgesetzes, BGBl. I Nr. 56/2006, treten mit 1. Juli 2006 in Kraft.
 (2) §§ 382g, 390 Abs. 4 und 393 Abs. 2 in der Fassung des Bundesgesetzes, BGBl. I Nr. 56/2006, sind anzuwenden, wenn der Antrag auf Erlassung der einstweiligen Verfügung nach dem 30. Juni 2006 bei Gericht einlangt.
 
-## § 410
-<!-- {"label":"§ 410","id":"NOR40096488","since":"2008-03-01","amended_by":"BGBl. I Nr. 37/2008"} -->
+## § 439
+<!-- {"label":"§ 439","id":"NOR40187924","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Inkrafttreten und Übergangsbestimmungen zur EO-Novelle 2008**
-§ 410. (1) Die EO-Novelle 2008 tritt, soweit im Folgenden nichts anderes bestimmt ist, mit 1. März 2008 in Kraft.
+§ 439. (1) Die EO-Novelle 2008 tritt, soweit im Folgenden nichts anderes bestimmt ist, mit 1. März 2008 in Kraft.
 (2) §§ 22a, 25 Abs. 2 und 3, § 25b Abs. 2a, §§ 26a, 32, 60 Abs. 2 und 3, §§ 68, 140 Abs. 2, § 141 Abs. 3a und 4, § 143 Abs. 1 und 4, § 146 Abs. 1 Z 3a und Abs. 2, § 147 Abs. 3, § 148 Abs. 2a und 3, § 176 Abs. 2 und 3, § 196 Abs. 1, § 197, § 203, § 253 Abs. 1, § 275 Abs. 5 und § 278 Abs. 4 in der Fassung der EO-Novelle 2008 sind auch auf in diesem Zeitpunkt anhängige Exekutionsverfahren anzuwenden.
 (3) § 1 Z 2 und 13, § 54b Abs. 1 Z 1, § 71a Abs. 2, §§ 87, 97 bis 119, 121 bis 132, 134, 138 Abs. 1, §§ 144, 150 Abs. 1a, §§ 152a, § 170 Z 8a, § 355 Abs. 1, §§ 358, 363 und 371 Z 2 in der Fassung der EO-Novelle 2008 sind anzuwenden, wenn der Exekutionsantrag nach dem 29. Februar 2008 bei Gericht einlangt.
 (4) § 272, § 273 Abs. 1, § 274 Abs. 1, 2 und 5, §§ 274a, 274c, 274d Abs. 1, § 276 Abs. 1, §§ 277a bis 277c, 278a, 281a, 281b und 282b sind anzuwenden, wenn das Versteigerungsedikt nach dem 29. Februar 2008 erlassen wird.
@@ -4537,47 +4582,47 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 (8) Die in § 99 vorgesehene Bekanntmachung in der Ediktsdatei sowie § 108 Abs. 4 und § 123 Abs. 2 in der Fassung der EO-Novelle 2008 treten mit 1. Juli 2008 in Kraft.
 (9) Erfordert eine große Zahl von Versteigerungen im Internet die Heranziehung eines oder mehrerer ständiger Versteigerer, so hat der Präsident des Oberlandesgerichts die nötigen Vorkehrungen zu treffen.
 
-## § 411
-<!-- {"label":"§ 411","id":"NOR40099727","since":"2008-06-27","amended_by":"BGBl. I Nr. 82/2008"} -->
+## § 440
+<!-- {"label":"§ 440","id":"NOR40187925","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Inkrafttreten und Übergangsbestimmungen zur Novelle BGBl. I Nr. 82/2008**
-§ 411. § 290a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 tritt mit 1. Juli 2008 in Kraft.
+§ 440. § 290a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 tritt mit 1. Juli 2008 in Kraft.
 
-## § 412
-<!-- {"label":"§ 412","id":"NOR40105068","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+## § 441
+<!-- {"label":"§ 441","id":"NOR40187926","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Inkrafttreten und Übergangsbestimmungen zur ZVN 2009**
-§ 412. (1) § 65 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2009 tritt mit 1. April 2009 in Kraft. Die Bestimmung ist in dieser Fassung anzuwenden, wenn das Datum der Entscheidung erster Instanz nach dem 31. März 2009 liegt.
+§ 441. (1) § 65 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2009 tritt mit 1. April 2009 in Kraft. Die Bestimmung ist in dieser Fassung anzuwenden, wenn das Datum der Entscheidung erster Instanz nach dem 31. März 2009 liegt.
 (2) Die Aufhebung des § 73a tritt mit 1. April 2009 in Kraft.
 
-## § 413
-<!-- {"label":"§ 413","id":"NOR40105216","since":"2009-04-09","amended_by":"BGBl. I Nr. 40/2009"} -->
+## § 442
+<!-- {"label":"§ 442","id":"NOR40187927","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Inkrafttreten und Übergangsbestimmungen zum 2. Gewaltschutzgesetz**
-§ 413. §§ 382b, 382e, 382g Abs. 2 und 3, § 387 Abs. 3 und 4, § 390 Abs. 4 und § 393 Abs. 2 in der Fassung des 2. Gewaltschutzgesetzes, BGBl. I Nr. 40/2009, treten mit 1. Juni 2009 in Kraft und sind anzuwenden, wenn der Antrag auf Erlassung der einstweiligen Verfügung nach dem 31. Mai 2009 bei Gericht einlangt.
+§ 442. §§ 382b, 382e, 382g Abs. 2 und 3, § 387 Abs. 3 und 4, § 390 Abs. 4 und § 393 Abs. 2 in der Fassung des 2. Gewaltschutzgesetzes, BGBl. I Nr. 40/2009, treten mit 1. Juni 2009 in Kraft und sind anzuwenden, wenn der Antrag auf Erlassung der einstweiligen Verfügung nach dem 31. Mai 2009 bei Gericht einlangt.
 
-## § 414
-<!-- {"label":"§ 414","id":"NOR40108876","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
+## § 443
+<!-- {"label":"§ 443","id":"NOR40187928","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Inkrafttreten und Übergangsbestimmungen zum Familienrechts-Änderungsgesetz 2009**
-§ 414. § 382a in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2009 tritt mit 1. Jänner 2010 in Kraft und ist in der Fassung dieses Bundesgesetzes anzuwenden, wenn der Antrag auf Gewährung vorläufigen Unterhalts nach dem 31. Dezember 2009 bei Gericht eingebracht wird.
+§ 443. § 382a in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2009 tritt mit 1. Jänner 2010 in Kraft und ist in der Fassung dieses Bundesgesetzes anzuwenden, wenn der Antrag auf Gewährung vorläufigen Unterhalts nach dem 31. Dezember 2009 bei Gericht eingebracht wird.
 
-## § 415
-<!-- {"label":"§ 415","id":"NOR40124513","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+## § 444
+<!-- {"label":"§ 444","id":"NOR40187929","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Inkrafttreten und Übergangsbestimmung zur Novelle BGBl. I Nr. 111/2010**
-§ 415. § 78 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Mai 2011 in Kraft. § 80 Z 2 tritt mit 1. Jänner 2011 in Kraft und ist in dieser Fassung anzuwenden, wenn die Ladung oder Verfügung nach dem 30. Juni 2009 zugestellt worden ist. § 249 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Juli 2011 in Kraft und ist in dieser Fassung anzuwenden, wenn der Exekutionsantrag nach dem 30. Juni 2011 bei Gericht einlangt.
+§ 444. § 78 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Mai 2011 in Kraft. § 80 Z 2 tritt mit 1. Jänner 2011 in Kraft und ist in dieser Fassung anzuwenden, wenn die Ladung oder Verfügung nach dem 30. Juni 2009 zugestellt worden ist. § 249 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Juli 2011 in Kraft und ist in dieser Fassung anzuwenden, wenn der Exekutionsantrag nach dem 30. Juni 2011 bei Gericht einlangt.
 
-## § 416
-<!-- {"label":"§ 416","id":"NOR40134796","since":"2011-12-29","amended_by":"BGBl. I Nr. 139/2011"} -->
+## § 445
+<!-- {"label":"§ 445","id":"NOR40187930","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
 
-§ 416. § 290 Abs. 1 Z 10 und § 290a Abs. 1 Z 6 in der Fassung BGBl. I Nr. 139/2011 treten mit 1. Jänner 2012 in Kraft.
+§ 445. § 290 Abs. 1 Z 10 und § 290a Abs. 1 Z 6 in der Fassung BGBl. I Nr. 139/2011 treten mit 1. Jänner 2012 in Kraft.
 
-## § 417
-<!-- {"label":"§ 417","id":"NOR40163882","since":"2014-08-12","amended_by":"BGBl. I Nr. 69/2014"} -->
+## § 446
+<!-- {"label":"§ 446","id":"NOR40187931","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Inkrafttreten und Übergangsbestimmungen zur EO-Novelle 2014**
-§ 417. (1) §§ 1, 18, 45, 65, 150, 177, 177a, 187a, 196, 249, 278, 292l, 312, 370, 379, 381 und 397 in der Fassung der EO-Nov. 2014, BGBl. I Nr. 69/2014, treten mit 1. Oktober 2014 in Kraft. Sie sind, soweit im Folgenden nichts anderes bestimmt ist, auf Exekutionsverfahren anzuwenden, in denen der Exekutionsantrag nach dem 30. September 2014 bei Gericht einlangt.
+§ 446. (1) §§ 1, 18, 45, 65, 150, 177, 177a, 187a, 196, 249, 278, 292l, 312, 370, 379, 381 und 397 in der Fassung der EO-Nov. 2014, BGBl. I Nr. 69/2014, treten mit 1. Oktober 2014 in Kraft. Sie sind, soweit im Folgenden nichts anderes bestimmt ist, auf Exekutionsverfahren anzuwenden, in denen der Exekutionsantrag nach dem 30. September 2014 bei Gericht einlangt.
 (2) § 1 Z 8 in der Fassung der EO-Nov. 2014, BGBl. I Nr. 69/2014, ist anzuwenden, wenn die gerichtliche Entscheidung betreffend die vermögensrechtliche Anordnung nach dem 30. September 2014 ergangen ist.
 (3) §§ 35, 36, 38 und 403a in der Fassung der EO-Nov. 2014, BGBl. I Nr. 69/2014, treten mit 1. Jänner 2015 in Kraft; sie sind anzuwenden, wenn der verfahrenseinleitende Schriftsatz nach dem 31. Dezember 2014 bei Gericht einlangt.
 (4) § 42 in der Fassung der EO-Nov. 2014, BGBl. I Nr. 69/2014, tritt mit 1. Jänner 2015 in Kraft und ist anzuwenden, wenn der Antrag auf Aufschiebung nach dem 31. Dezember 2014 bei Gericht einlangt.
@@ -4590,6 +4635,21 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 (11) § 196 in der Fassung der EO-Nov. 2014, BGBl. I Nr. 69/2014, ist anzuwenden, wenn das Überbot nach dem 30. September 2014 bei Gericht einlangt.
 (12) § 292l Abs. 1 und § 312 Abs. 4 in der Fassung der EO-Nov. 2014, BGBl. I Nr. 69/2014, sind anzuwenden, wenn der Antrag auf Einstellung nach dem 30. September 2014 bei Gericht einlangt.
 (13) § 397 in der Fassung der EO-Nov. 2014, BGBl. I Nr. 69/2014, ist anzuwenden, wenn die einstweilige Verfügung nach dem 30. September 2014 bewilligt wird.
+
+## § 447
+<!-- {"label":"§ 447","id":"NOR40187940","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
+
+**Inkrafttreten und Übergangsbestimmungen zur EO-Novelle 2016**
+§ 447. (1) §§ 385, 389a, 422, 423, 424 in der Fassung der EO-Nov. 2016, BGBl. I Nr /2016, treten mit 18. Jänner 2017 in Kraft. Sie sind anzuwenden, wenn der das Verfahren einleitende Antrag nach dem 17. Jänner 2017 bei Gericht eingebracht wird.
+(2) § 25 Abs. 2 und 3, § 42 Abs. 1 Z 10, § 259 Abs. 1a § 274 Abs. 2, § 277a Abs. 3 Z 8 und Abs. 5, §§ 277b, 277c, 281 Abs. 1, 281a Abs. 2, § 282 Abs. 1, § 290a Abs. 1 Z 5 lit. g, § 292 Abs. 3a, § 299a Abs. 4, § 302 Abs. 1, §§ 403 bis 421 in der Fassung der EO-Nov. 2016, BGBl. I Nr. 100/2016, treten mit 2. Jänner 2017 in Kraft.
+(3) § 25 Abs. 2 und 3 sowie § 418 in der Fassung der EO-Nov. 2016, BGBl. I Nr. 100/2016, sind anzuwenden, wenn die Exekution nach dem 1. Jänner 2017 bewilligt wird.
+(4) § 42 Abs. 1 Z 10, §§ 404 und 405 in der Fassung der EO-Nov. 2016, BGBl. I Nr. 100/2016, sind anzuwenden, wenn der Antrag auf Anpassung nach dem 1. Jänner 2017 bei Gericht eingebracht wird; bei einer Anpassung von Amts wegen, wenn über die Anpassung nach dem 1. Jänner 2017 entschieden wird.
+(5) § 259 Abs. 1a in der Fassung der EO-Nov. 2016, BGBl. I Nr. 100/2016, ist anzuwenden, wenn die Gegenstände nach dem 1. Jänner 2017 in Verwahrung genommen werden.
+(6) § 274 Abs. 2, § 277a Abs. 3 Z 8 und Abs. 5, §§ 277b, 277c und 281a Abs. 2 in der Fassung der EO-Nov. 2016, BGBl. I Nr. 100/2016, sind anzuwenden, wenn das Versteigerungsedikt nach dem 1. Jänner 2017 in der Ediktsdatei veröffentlicht wird.
+(7) § 281 Abs. 1 und § 282 Abs. 1 in der Fassung der EO-Nov. 2016, BGBl. I Nr. 100/2016, sind anzuwenden, wenn die Versteigerung nach dem 1. Jänner 2017 stattfindet.
+(8) § 292 Abs. 3a in der Fassung der EO-Nov. 2016, BGBl. I Nr. 100/2016, ist anzuwenden, wenn der Antrag auf Zusammenrechnung nach dem 1. Jänner 2017 bei Gericht eingebracht wird.
+(9) § 302 Abs. 1 in der Fassung der EO-Nov. 2016, BGBl. I Nr 100/2016, ist anzuwenden, wenn die Drittschuldnererklärung nach dem 1. Jänner 2017 bei Gericht einlangt.
+(10) § 411 in der Fassung der EO-Nov. 2016, BGBl. I Nr. 100/2016, ist anzuwenden, wenn der ausländische Exekutionstitel nach dem 1. Jänner 2017 für vollstreckbar erklärt wird.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40009628","since":"2000-10-01"} -->
