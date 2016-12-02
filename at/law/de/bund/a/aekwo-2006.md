@@ -21,24 +21,24 @@ language_status: "official"
 § 1. Personenbezogene Bezeichnungen werden in dieser Verordnung in weiblicher und männlicher oder in geschlechtsneutraler Form verwendet. Bei der Anwendung der personenbezogenen Bezeichnung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40085355","since":"2006-12-01"} -->
+<!-- {"label":"§ 2","id":"NOR40188011","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Geltungsbereich dieser Verordnung sind folgende Begriffsbestimmungen maßgebend:
 - 1. „Ärztekammer“ bezeichnet, sofern sich aus dem Zusammenhang nicht anderes eindeutig ergibt, die Ärztekammer in einem Bundesland.
 - 2. „Briefwahl“ bezeichnet die persönliche Überbringung, Überbringung durch einen Boten (eine Botin) oder postalische Übermittlung des geschlossenen, den Stimmzettel enthaltenden Wahlkuverts an die Wahlkommission.
-- 3. „Stichtag“ bezeichnet den Tag vor dem Tag der Wahlausschreibung.
-- 4. „Wahlausschreibung“ bezeichnet die Kundmachung der Wahlkundmachung.
-- 5. „Wahlkommission“ bezeichnet, sofern sich aus dem Zusammenhang nicht anderes eindeutig ergibt, die Wahlkommission, Teilwahlkommissionen und Zweigwahlkommissionen.
+- 3. „Stichtag“ bezeichnet den Tag der Wahlausschreibung.
+- 4. „Wahlausschreibung“ bezeichnet die Kundmachung der Wahl.
+- 5. „Wahlkommission“ bezeichnet, sofern sich aus dem Zusammenhang nicht anderes eindeutig ergibt, die Wahlkommission und Teilwahlkommissionen.
 - 6. „Wählende Person“ bezeichnet den Wähler (die Wählerin) vor, bei und nach der Stimmabgabe.
 - 7. „Wahltag“ („Wahltage“) bezeichnet (bezeichnen) den Tag (die Tage), an dem (den) die wahlberechtigten Personen ihr Wahlrecht durch persönliche Stimmabgabe im Wahllokal oder Briefwahl ausüben können.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40085356","since":"2006-12-01"} -->
+<!-- {"label":"§ 3","id":"NOR40188012","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **Kundmachungen**
-§ 3. (1) Die in dieser Verordnung vorgesehenen Kundmachungen haben im Presseorgan der jeweiligen Ärztekammer zu erfolgen.
-(2) Zusätzlich zur Kundmachung im Presseorgan kann eine Veröffentlichung auch im Internet auf der Homepage der jeweiligen Ärztekammer allgemein zugänglich im Volltext einschließlich des Kundmachungszeitpunkts erfolgen.
+§ 3. (1) Die in dieser Verordnung vorgesehenen Kundmachungen haben auf der Homepage der jeweiligen Ärztekammer allgemein zugänglich im Volltext einschließlich des Kundmachungszeitpunkts zu erfolgen.
+(2) Zusätzlich zur Kundmachung im Internet kann eine Veröffentlichung auch im Presseorgan der jeweiligen Ärztekammer erfolgen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40085357","since":"2006-12-01"} -->
@@ -47,28 +47,30 @@ language_status: "official"
 § 4. Die Kosten für die Durchführung der Wahlen hat die jeweilige Ärztekammer selbst zu tragen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40085358","since":"2006-12-01"} -->
+<!-- {"label":"§ 5","id":"NOR40188013","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **Fristen**
 § 5. (1) Bei der Berechnung von Fristen, die nach Tagen bestimmt sind, wird der Tag nicht mitgerechnet, auf den der Zeitpunkt oder das Ereignis fällt, nach dem sich der Anfang der Frist richten soll.
-(2) Nach Wochen bestimmte Fristen enden mit dem Ablauf desjenigen Tages der letzten Woche, der durch seine Benennung oder Zahl dem Tag entspricht, an dem die Frist begonnen hat.
-(3) Beginn und Lauf einer Frist werden durch Samstage, Sonntage oder andere öffentliche Ruhetage sowie den Karfreitag nicht behindert. Fällt das Ende einer Frist auf einen der genannten Tage, so hat die Wahlkommission Vorsorge dafür zu treffen, dass ihr die befristeten Handlungen auch an diesen Tagen zur Kenntnis gelangen können.
-(4) Die Tage des Postlaufes werden in die Frist eingerechnet.
-(5) Bei der Beurteilung der Einhaltung von Fristen sind das Datum und die Uhrzeit des Poststempels des Aufgabepostamts und bei persönlicher Übergabe das Datum und die Uhrzeit der Übergabe maßgeblich. Bei Unleserlichkeit des Poststempels kann die Wahlkommission den Aufgabeschein anfordern. Bei Poststempeln ohne Angabe der Uhrzeit gilt die Sendung als um zwölf Uhr aufgegeben.
+(2) Nach Wochen bestimmte Fristen
+- 1. beginnen mit dem Tag, auf den der Zeitpunkt oder das Ereignis fällt, wonach sich der Anfang der Frist richten soll und
+- 2. enden an jenem Tag der letzten Woche, der durch seine Benennung oder Zahl dem Tag entspricht, an dem die Frist begonnen hat.
+(3) Beginn und Lauf einer Frist werden durch Samstage, Sonntage oder andere gesetzliche Feiertage sowie den Karfreitag nicht gehemmt. Fällt das Ende einer Frist auf einen der genannten Tage, so endet die Frist am nächstfolgenden Werktag zu der für das Fristende vorgesehenen Uhrzeit. Ist dieser nächstfolgende Werktag ein Samstag, so endet die Frist am darauf nächstfolgenden Werktag zu der für das Fristende vorgesehenen Uhrzeit. Sofern hievon die Fristen zur Einbringung der Wahlvorschläge gemäß § 30 betroffen sind, verlängern sich die entsprechenden Fristen gemäß den §§ 31 und 32 im selben Ausmaß.
+(4) Die Tage des Postlaufes hemmen den Lauf der Frist nicht.
+(5) Sofern in den Bestimmungen dieser Verordnung keine andere Uhrzeit für das Fristende angegeben wird, enden Fristen um 24 Uhr des letzten Tages der Frist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40085359","since":"2006-12-01"} -->
+<!-- {"label":"§ 6","id":"NOR40188014","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **Mitteilungen**
-§ 6. (1) Die in dieser Verordnung vorgesehenen Mitteilungen, insbesondere
+§ 6. (1) Die in dieser Verordnung vorgesehenen schriftlichen Mitteilungen, insbesondere
 - 1. der Wahlkommission an Personen und wahlwerbende Gruppen,
 - 2. der Wahlkommission an die Ärztekammer,
 - 3. der Ärztekammer an Personen und wahlwerbende Gruppen,
 - 4. der Ärztekammer an die Wahlkommission und
 - 5. von Personen oder wahlwerbenden Gruppen an die Wahlkommission oder die Ärztekammer
-sind, sofern nicht anderes bestimmt ist, dem Empfänger entweder persönlich oder durch einen Boten (eine Botin) zu überbringen oder an den Empfänger postalisch, mit Telefax oder bei Erfüllung der Voraussetzungen gemäß Abs. 3 auch im Weg automationsunterstützter Datenübertragung zu übermitteln.
+sind, sofern nicht anderes bestimmt ist, dem Empfänger entweder persönlich oder durch einen Boten (eine Botin) zu überbringen oder an den Empfänger postalisch, mit Telefax oder bei Erfüllung der Voraussetzungen gemäß Abs. 3 auch im Weg automationsunterstützter Datenübertragung, insbesondere E-Mail, zu übermitteln.
 (2) Die Zustellung der Wahlkuverts, Rückkuverts und Stimmzettel gemäß § 37 Abs. 2 hat mittels eingeschriebenen Briefs zu erfolgen. Im Übrigen hat die Wahlkommission zu beschließen, ob postalische Übermittlungen gemäß Abs. 1 Z 1 und 3 mittels eingeschriebenen Briefs zu erfolgen haben.
-(3) Im Wege automationsunterstützter Datenübertragung dürfen Mitteilungen dann übermittelt werden, wenn
+(3) Im Wege automationsunterstützter Datenübertragung, insbesondere E-Mail, dürfen Mitteilungen dann übermittelt werden, wenn
 - 1. der Empfänger (die Empfängerin) dieser Übermittlungsart ausdrücklich zugestimmt hat oder
 - 2. der Empfänger (die Empfängerin) Anbringen in derselben Weise eingebracht und dieser Übermittlungsart für Mitteilungen an sich selbst nicht ausdrücklich widersprochen hat.
 
@@ -85,15 +87,15 @@ sind, sofern nicht anderes bestimmt ist, dem Empfänger entweder persönlich ode
 (3) Die Zugehörigkeit der wahlberechtigten Personen zum Wahlgebiet ergibt sich aus deren Kammerangehörigkeit.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40085361","since":"2006-12-01"} -->
+<!-- {"label":"§ 8","id":"NOR40188015","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **Aktives und passives Wahlrecht**
-§ 8. (1) Aktiv und passiv wahlberechtigt für die Vollversammlung sind alle am Stichtag in die Ärzteliste eingetragenen ordentlichen Kammerangehörigen.
+§ 8. (1) Sofern ärztegesetzlich nicht anderes bestimmt ist, sind aktiv und passiv wahlberechtigt für die Vollversammlung alle am Stichtag (§ 2 Z 3) in die Ärzteliste eingetragenen ordentlichen Kammerangehörigen.
 (2) Das aktive und passive Wahlrecht für einen bestimmten Wahlkörper richtet sich nach § 9 Abs. 2.
 (3) Jede wahlberechtigte Person hat nur eine Stimme; sie darf auch nur in eine der Wählerlisten eingetragen werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40085362","since":"2006-12-01"} -->
+<!-- {"label":"§ 9","id":"NOR40188016","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **Wahlkörper**
 § 9. (1) Wahlkörper sind
@@ -105,15 +107,15 @@ sind, sofern nicht anderes bestimmt ist, dem Empfänger entweder persönlich ode
 - 2. in Ärztekammern mit weniger als 3000 Kammerangehörigen ohne Sektionenbildung die
   - a) Kurie der angestellten Ärzte (Ärztinnen) und
   - b) Kurie der niedergelassenen Ärzte (Ärztinnen).
-(2) Die Wahlkörperzugehörigkeit einer wahlberechtigten Person richtet sich nach ihrer Eintragung in die Ärzteliste der Österreichischen Ärztekammer zum Zeitpunkt des Stichtages.
+(2) Die Wahlkörperzugehörigkeit einer wahlberechtigten Person richtet sich nach ihrer Eintragung in die Ärzteliste der Österreichischen Ärztekammer zum Zeitpunkt des Stichtages (§ 2 Z 3).
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40085363","since":"2006-12-01"} -->
+<!-- {"label":"§ 10","id":"NOR40188017","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **2. Abschnitt**
 **Wahlkommissionen**
 **1. Unterabschnitt**
-**Wahlkommission, Teilwahlkommissionen, Zweigwahlkommissionen**
+**Wahlkommission und Teilwahlkommissionen**
 **Einrichtung der Wahlkommission**
 § 10. (1) Zur Durchführung und Leitung der Wahl ist eine für alle Wahlkörper zuständige Wahlkommission am Sitz der Ärztekammer zu bestellen. Die Bestellung der Wahlkommission erfolgt durch die Ernennung ihrer Mitglieder gemäß Abs. 4 und 5.
 (2) Die Wahlkommission besteht aus
@@ -178,36 +180,14 @@ zu ernennen.
 (2) Hinsichtlich der Abfassung der Niederschrift findet § 52 mit der Maßgabe Anwendung, dass die Niederschrift einer Teilwahlkommission von deren Mitgliedern zu fertigen ist, die sodann in eine Gesamtniederschrift aller Teilwahlkommissionen und der Wahlkommission aufzunehmen ist. Die Gesamtniederschrift ist von sämtlichen Mitgliedern der Teilwahlkommissionen sowie der Wahlkommission zu unterzeichnen.
 (3) Der (Die) Vorsitzende hat die Geschäfte der Teilwahlkommission zu führen, soweit solche Verfügungen nicht der Teilwahlkommission vorbehalten sind.
 
-## § 14
-<!-- {"label":"§ 14","id":"NOR40085367","since":"2006-12-01"} -->
-
-**Einrichtung von Zweigwahlkommissionen**
-§ 14. (1) Wird gemäß § 23 die Wahl an zwei oder drei Wahltagen durchgeführt, so kann die Wahlkommission beschließen, dass zur Durchführung des Wahlvorgangs im Rahmen des Abstimmungsverfahrens für jeden Wahltag mit Ausnahme des letzten Wahltages eine eigene Zweigwahlkommission gebildet wird. Die Wahlkommission hat diesfalls erst am letzten Wahltag zur Fortsetzung des Abstimmungsverfahrens und Durchführung des Ermittlungsverfahrens zusammenzutreten.
-(2) Die Zweigwahlkommission besteht aus
-- 1. dem (der) Vorsitzenden der Wahlkommission, der (die) den Vorsitz zu führen hat, und
-- 2. zwei weiteren Mitgliedern.
-(3) Der (Die) Vorsitzende kann sich durch einen Stellvertreter (eine Stellvertreterin) gemäß § 10 Abs. 3 Z 2 vertreten lassen. Für jedes weitere Mitglied ist ein Ersatzmitglied zu ernennen.
-(4) Der Kammervorstand hat die weiteren Mitglieder und deren Ersatzmitglieder zu ernennen. Zu einem weiteren Mitglied oder Ersatzmitglied darf nur eine Person ernannt werden, die
-- 1. für die Vollversammlung aktiv und passiv wahlberechtigt ist und
-- 2. deren allfälliger Dienstort nicht am Ort des Wahllokals gelegen ist.
-(5) Die Ärztekammer hat die Namen aller Mitglieder und Ersatzmitglieder der Zweigwahlkommission kundzumachen.
-
-## § 15
-<!-- {"label":"§ 15","id":"NOR40085368","since":"2006-12-01"} -->
-
-**Aufgaben der Zweigwahlkommissionen**
-§ 15. (1) Eine Zweigwahlkommission hat all jene Aufgaben durchzuführen, die der Wahlkommission hinsichtlich des Wahlvorgangs im Rahmen des Abstimmungsverfahrens obliegen.
-(2) Der (Die) Vorsitzende hat die Geschäfte der Zweigwahlkommission zu führen, soweit solche Verfügungen nicht der Zweigwahlkommission vorbehalten sind.
-(3) Hinsichtlich der Abfassung der Niederschrift findet § 52 mit der Maßgabe Anwendung, dass die Niederschrift einer Zweigwahlkommission von deren Mitgliedern zu fertigen ist, die sodann in eine Gesamtniederschrift aller Zweigwahlkommissionen und der Wahlkommission aufzunehmen ist. Die Gesamtniederschrift ist von sämtlichen Mitgliedern der Zweigwahlkommissionen sowie der Wahlkommission zu unterzeichnen.
-
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40085369","since":"2006-12-01"} -->
+<!-- {"label":"§ 16","id":"NOR40188018","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **2. Unterabschnitt**
 **Bestimmungen für alle Wahlkommissionen**
 **Vertrauenspersonen**
-§ 16. (1) Jede wahlwerbende Gruppe, deren Wahlvorschläge kundgemacht worden sind, kann am Wahltag (an den Wahltagen) eine Vertrauensperson in die Wahlkommission entsenden.
-(2) Die zustellungsbevollmächtigte Person der wahlwerbenden Gruppe hat die Vertrauensperson der Wahlkommission spätestens am vierten Tag vor dem Wahltag (dem ersten Wahltag) schriftlich bekannt zu geben.
+§ 16. (1) Jede wahlwerbende Gruppe, deren Wahlvorschläge kundgemacht worden sind, kann am Wahltag (an den Wahltagen) eine Vertrauensperson aus dem Kreis der Wahlberechtigten in die Wahlkommission entsenden.
+(2) Die zustellungsbevollmächtigte Person der wahlwerbenden Gruppe hat die Vertrauensperson der Wahlkommission spätestens am vierten Tag vor dem Wahltag (dem ersten Wahltag) bis 12 Uhr schriftlich bekannt zu geben.
 (3) Der (Die) Vorsitzende hat jeder Vertrauensperson einen Eintrittschein auszuhändigen, der ihr die Anwesenheit als Zeugin der Wahlhandlung ermöglicht. Die Vertrauenspersonen dürfen keinen Einfluss auf die Wahlhandlung nehmen.
 
 ## § 17
@@ -220,12 +200,12 @@ zu ernennen.
 (4) Dem (Der) Vorsitzenden, den weiteren Mitgliedern und Ersatzmitgliedern gebührt für ihre Tätigkeit nach Maßgabe ihrer tatsächlichen Inanspruchnahme eine von der Ärztekammer zu tragende Aufwandsentschädigung in Geld. Die Höhe derselben ist vom Kammervorstand zu bestimmen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40085371","since":"2006-12-01"} -->
+<!-- {"label":"§ 18","id":"NOR40188019","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **Geschäftsstelle der Wahlkommission**
-§ 18. (1) Geschäftsstelle der Wahlkommission ist das Kammeramt der Ärztekammer.
-(2) Die Geschäftsstelle, deren Sitz nicht am Sitz der Wahlkommission sein muss, hat die Wahlkommission bei der Durchführung der Wahlen, insbesondere durch die Übernahme administrativer Tätigkeiten, zu unterstützen und die erforderlichen Auskünfte zu erteilen.
-(3) Die Tätigkeit der Geschäftsstelle endet mit der Tätigkeit der Wahlkommission.
+§ 18. (1) Geschäftsstelle der Wahlkommission ist das Kammeramt (Mitarbeiter und Mitarbeiterinnen) der Ärztekammer.
+(2) Die Geschäftsstelle, deren Sitz nicht am Sitz der Wahlkommission sein muss, hat die Wahlkommission bei der Durchführung der Wahlen, insbesondere durch die Übernahme administrativer Tätigkeiten, zu unterstützen und die erforderlichen Auskünfte zu erteilen. In diesem Zusammenhang kann der Kammeramtsdirektor (die Kammeramtsdirektorin) im Einvernehmen mit dem (der) Vorsitzenden der Wahlkommission Mitarbeiter (Mitarbeiterinnen) der Ärztekammer zur Teilnahme an den Sitzungen der Wahlkommission entsenden.
+(3) Die Tätigkeit der Geschäftsstelle endet mit dem Ende der Tätigkeit der Wahlkommission.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40085372","since":"2006-12-01"} -->
@@ -250,7 +230,7 @@ zu ernennen.
 § 21. Die Vollversammlung der Ärztekammer hat bis längstens zwölf Wochen vor Ablauf der Funktionsperiode oder gleichzeitig mit dem Beschluss auf Auflösung der Vollversammlung die Vornahme der Wahl der Vollversammlung anzuordnen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40085375","since":"2006-12-01"} -->
+<!-- {"label":"§ 22","id":"NOR40188020","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **Festlegung der Zahl der Kammerräte (Kammerrätinnen) und der Mandatsverteilung**
 § 22. (1) Die Vollversammlung hat bei Beschluss über die Anordnung der Wahl
@@ -258,9 +238,9 @@ zu ernennen.
 - 2. die Anzahl der auf die einzelnen Wahlkörper (Sektionen bzw. Kurien) entfallenden Mandate unter Bedachtnahme auf die Zahl der Kurienangehörigen zum Zeitpunkt des siebenten Tages vor dem Tag der Vollversammlung
 festzulegen. Zur Wahrung der Grundsätze des Verhältniswahlrechts hat die Vollversammlung hiebei zu berücksichtigen, dass auf die einzelnen Wahlkörper gemäß Z 2 zumindest drei Mandate zu entfallen haben.
 (2) Die Anzahl der auf die einzelnen Wahlkörper entfallenden Mandate ist unter Beachtung der Vorgaben gemäß Abs. 1 mittels der Mandatszahl zu ermitteln, die wie folgt zu berechnen ist:
-- 1. Die Zahlen der wahlberechtigten Personen eines jeden Wahlkörpers werden, nach ihrer Größe geordnet, nebeneinander geschrieben; unter jede dieser Zahlen wird die Hälfte, unter diese ihr Drittel, Viertel, Fünftel usw. geschrieben. Als Mandatszahl gilt, wenn zwölf Kammerräte (Kammerrätinnen) zu wählen sind, die zwölftgrößte Zahl, bei 13 Kammerräten (Kammerrätinnen) die dreizehntgrößte Zahl der angeschriebenen Zahlen usw. Die Mandatszahl ist, sofern sich keine ganze Zahl oder eine Zahl mit nur einer oder zwei Dezimalen ergibt, auf drei Dezimalen kaufmännisch zu runden.
+- 1. Die Zahlen der wahlberechtigten Personen eines jeden Wahlkörpers werden, nach ihrer Größe geordnet, nebeneinander geschrieben; unter jede dieser Zahlen wird die Hälfte, unter diese ihr Drittel, Viertel, Fünftel usw. geschrieben. Als Mandatszahl gilt, wenn zwölf Kammerräte (Kammerrätinnen) zu wählen sind, die zwölftgrößte Zahl, bei 13 Kammerräten (Kammerrätinnen) die dreizehntgrößte Zahl der angeschriebenen Zahlen usw.
 - 2. Jedem Wahlkörper werden so viele Mandate zugeschrieben, als die Mandatszahl in der Zahl der wahlberechtigten Personen des betreffenden Wahlkörpers enthalten ist.
-- 3. Haben nach dieser Berechnung mehrere Wahlkörper den gleichen Anspruch auf ein Mandat, so entscheidet das Los, das von dem an Lebensjahren jüngsten Mitglied der Vollversammlung zu ziehen ist.
+- 3. Haben nach dieser Berechnung mehrere Wahlkörper den gleichen Anspruch auf ein Mandat, so entscheidet das Los, das von dem an Lebensjahren jüngsten anwesenden Mitglied der Vollversammlung zu ziehen ist.
 (3) Sind Sektionen als Wahlkörper eingerichtet, so ist bei der Berechnung der auf sie entfallenden Mandate die Gesamtzahl der jeweiligen Kurienmandate zu Grunde zu legen.
 
 ## § 23
@@ -274,32 +254,32 @@ festzulegen. Zur Wahrung der Grundsätze des Verhältniswahlrechts hat die Vollv
 (5) Im Übrigen sind die allgemeinen Bestimmungen über das Abstimmungsverfahren anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40085377","since":"2006-12-01"} -->
+<!-- {"label":"§ 24","id":"NOR40188021","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **Bestimmung des Zeitpunkts der Wahl**
-§ 24. Die Wahlkommission hat den Zeitpunkt der Wahl derart zu bestimmen, dass zwischen dem Tag der Wahlausschreibung und dem Wahltag, bei mehreren Wahltagen, dem ersten Wahltag, ein Zeitraum von zumindest acht Wochen liegt.
+§ 24. Die Wahlkommission hat den Zeitpunkt der Wahl derart zu bestimmen, dass zwischen dem Tag der Wahlausschreibung und dem Wahltag, bei mehreren Wahltagen, dem ersten Wahltag, ein Zeitraum von zumindest neun Wochen liegt.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40085378","since":"2006-12-01"} -->
+<!-- {"label":"§ 25","id":"NOR40188022","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **Wahlausschreibung**
-§ 25. (1) Die Wahlkundmachung hat zu enthalten:
+§ 25. (1) Die Wahlausschreibung hat zu enthalten:
 - 1. den Wahltag,
 - 2. bei Durchführung der Wahl an zwei oder drei Tagen die Wahltage, wobei für die Einhaltung der Frist der erste Wahltag heranzuziehen und weiters der letzte Wahltag festzusetzen ist, bis zu dem die Wahlkuverts bei der Wahlkommission eingelangt sein müssen,
 - 3. die Bekanntmachung, wo und in welchem Zeitraum am Wahltag (an den Wahltagen) die persönliche Stimmabgabe möglich ist oder wohin die Wahlkuverts eingesendet werden können,
 - 4. die Anzahl der für die jeweiligen Wahlkörper zu wählenden Kammerräte (Kammerrätinnen),
 - 5. die Bekanntmachung, wo und wann die Wählerlisten und ein Abdruck dieser Verordnung eingesehen werden können,
 - 6. die Vorgabe, dass Einsprüche gegen die Wählerlisten innerhalb von zwei Wochen ab dem ersten Tag ihrer Auflegung bei der Wahlkommission einzubringen sind und dass verspätet eingebrachte Einsprüche unberücksichtigt bleiben,
-- 7. die Aufforderung, dass Wahlvorschläge beim Vorsitzenden der Wahlkommission spätestens am 28. Tag vor dem (ersten) Wahltag bis 17 Uhr eingereicht werden müssen, widrigenfalls sie nicht berücksichtigt werden,
+- 7. die Aufforderung, dass Wahlvorschläge beim Vorsitzenden der Wahlkommission spätestens am 35. Tag vor dem (ersten) Wahltag bis 12 Uhr eingereicht werden müssen, widrigenfalls sie nicht berücksichtigt werden,
 - 8. die im § 28 enthaltenen Vorgaben betreffend die erforderliche Zahl der wahlwerbenden Personen für eine wahlwerbende Gruppe, die Unterstützungserklärungen, die Bezeichnung des Wahlvorschlags, die Nennung einer zustellungsbevollmächtigten Person und die Unterzeichnung der Wahlvorschlags,
 - 9. die Bekanntmachung, wo und in welchem Zeitraum die zur Wahl zugelassenen Wahlvorschläge zur Einsichtnahme durch die wahlberechtigten Personen aufliegen werden,
 - 10. die Vorgabe, dass nur mittels amtlichen Stimmzettels gültig gewählt werden kann,
-- 11. allenfalls die Bekanntmachung der Internet-Adresse für die Veröffentlichung von Kundmachungen im Internet gemäß § 3 Abs. 2 und
+- 11. die Bekanntmachung der Internet-Adresse für die Veröffentlichung von Kundmachungen im Internet gemäß § 3 Abs. 1 und
 - 12. die Bekanntmachung, in welchem Umkreis des Wahllokals am Wahltag jede Art der Wahlwerbung verboten ist (§ 40 Abs. 1).
-(2) Die Wahlkommission hat die Wahlkundmachung kundzumachen und zusätzlich an ihrem Sitz zur Einsichtnahme aufzulegen. Darüber hinaus kann die Wahlkommission sämtliche wahlberechtigte Personen von der Wahlausschreibung auch auf andere geeignete Art in Kenntnis setzen lassen.
+(2) Die Wahlkommission hat die Wahlausschreibung kundzumachen und zusätzlich an ihrem Sitz zur Einsichtnahme aufzulegen. Darüber hinaus kann die Wahlkommission sämtliche wahlberechtigte Personen von der Wahlausschreibung auch auf andere geeignete Art in Kenntnis setzen lassen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40085379","since":"2006-12-01"} -->
+<!-- {"label":"§ 26","id":"NOR40188023","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **4. Abschnitt**
 **Wählerlisten und Wahlvorschläge**
@@ -308,7 +288,7 @@ festzulegen. Zur Wahrung der Grundsätze des Verhältniswahlrechts hat die Vollv
 (2) Die Ärztekammern sowie die Dienstgeber (Dienstgeberinnen) von wahlberechtigten Personen haben der Wahlkommission die zur Durchführung der Wahl erforderlichen Auskünfte zu erteilen und Einsicht in die von ihnen geführten Aufzeichnungen zu gewähren.
 (3) Die Wahlkommission hat die Verzeichnisse gemäß Abs. 1 als Wählerlisten für jeden Wahlkörper, in denen die wahlberechtigten Personen alphabetisch unter Angabe
 - 1. des Namens,
-- 2. des Berufssitzes oder des Dienstortes und
+- 2. des Berufssitzes oder des Dienstortes oder bei Wohnsitzärzten (Wohnsitzärztinnen) des Wohnsitzes und
 - 3. der Arztnummer
 anzuführen und zu nummerieren sind, am Sitz der Geschäftsstelle zur öffentlichen Einsichtnahme und unter Hinweis auf die Möglichkeit der Beeinspruchung aufzulegen.
 (4) Die Auflegung der Wählerlisten gemäß Abs. 2 ist unter Hinweis
@@ -323,22 +303,21 @@ kundzumachen.
 betreffen, dürfen Eintragungen, Änderungen oder Streichungen ab dem ersten Tag der Auflegung der Wählerlisten nur mehr im Weg des Einspruchsverfahrens vorgenommen werden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40085380","since":"2006-12-01"} -->
+<!-- {"label":"§ 27","id":"NOR40188024","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **Einspruchsverfahren und Abschluss der Wählerlisten**
 § 27. (1) Innerhalb von zwei Wochen ab dem ersten Tag der Auflegung der Wählerlisten kann jeder (jede) Kammerangehörige
 - 1. wegen Aufnahme vermeintlich nicht wahlberechtigter Personen oder
 - 2. wegen Nichtaufnahme vermeintlich wahlberechtigter Personen
-schriftlich Einspruch gegen die betreffende Wählerliste bei der Wahlkommission erheben. Einsprüche sind zu begründen.
-(2) Jeder Einspruch darf nur mit einer bestimmten Person begründet sein. Ist ein Einspruch mit mehreren Personen begründet, ist dieser zurückzuweisen. Die Erhebung mehrerer Einsprüche ist zulässig.
-(3) Die Wahlkommission hat Personen, wegen derer Einspruch gegen die Wählerliste erhoben wurde, hievon binnen zwei Tagen nach Einlangen des Einspruchs zu verständigen. Einwendungen der Betroffenen können nur berücksichtigt werden, wenn sie innerhalb von fünf Tagen nach Zustellung dieser Verständigung bei der Wahlkommission schriftlich eingebracht werden.
+schriftlich Einspruch gegen die betreffende Wählerliste bei der Wahlkommission erheben. Einsprüche sind zu begründen, wobei die Frist um 12 Uhr des letzten Tages der Frist endet.
+(2) Jeder Einspruch hat sich auf eine bestimmte Person zu beziehen und ist zu begründen. Ein Einspruch ist zurückzuweisen, sofern er sich auf mehrere Personen bezieht oder nicht begründet ist. Die Erhebung mehrerer Einsprüche ist zulässig.(3) Die Wahlkommission hat Personen, auf die sich der Einspruch gegen die Wählerliste bezieht, hievon binnen zwei Tagen nach Einlangen des Einspruchs zu verständigen. Einwendungen der Betroffenen können nur berücksichtigt werden, wenn sie innerhalb von fünf Tagen nach Zustellung dieser Verständigung bei der Wahlkommission schriftlich eingebracht werden.
 (4) Die Wahlkommission hat über Einsprüche binnen acht Tagen nach Ablauf der Einspruchsfrist endgültig zu entscheiden, auch wenn in dieser Frist eine Äußerung des (der) vom Einspruch Betroffenen nicht eingelangt ist.
 (5) Erfordern Entscheidungen der Wahlkommission eine Richtigstellung und Ergänzung der Wählerlisten, sind diese von der Wahlkommission unverzüglich durchzuführen.
 (6) Die Wahlkommission hat ihre Entscheidung dem Einspruchswerber und dem durch die Entscheidung Betroffenen spätestens an dem der Entscheidung folgenden Tag schriftlich mitzuteilen.
 (7) Nach Abschluss des Einspruchsverfahrens hat die Wahlkommission die Wählerlisten abzuschließen. Die abgeschlossenen Wählerlisten sind der Wahl zugrunde zu legen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40085381","since":"2006-12-01"} -->
+<!-- {"label":"§ 28","id":"NOR40188025","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **Inhalt der Wahlvorschläge**
 § 28. (1) Ein Wahlvorschlag hat zu enthalten:
@@ -346,42 +325,46 @@ schriftlich Einspruch gegen die betreffende Wählerliste bei der Wahlkommission 
 - 2. ein Verzeichnis der Namen von wahlwerbenden Personen für den betreffenden Wahlkörper, das die Erfordernisse des Abs. 2 erfüllt, jeweils in der beantragten, mit arabischen Ziffern bezeichneten Reihenfolge, unter Angabe
   - a) des Vor- und Familiennamens,
   - b) des Geburtsdatums,
-  - c) der Anschrift und
+  - c) der Anschrift des Berufssitzes oder des Dienstortes oder bei Wohnsitzärzten (Wohnsitzärztinnen) des Wohnsitzes und
   - d) der Berufsbezeichnung
 der wahlwerbenden Person gemäß der Eintragung in die Ärzteliste am Stichtag,
-- 3. die eigenhändig unterschriebene Erklärung jeder einzelnen im Wahlvorschlag verzeichneten wahlwerbenden Person, aus der ersichtlich ist, dass sie mit der Aufnahme in den Wahlvorschlag einverstanden ist,
+- 3. die eigenhändig unterschriebene Erklärung jeder einzelnen im Wahlvorschlag verzeichneten wahlwerbenden Person im Original, aus der ersichtlich ist, dass sie mit der Aufnahme in den Wahlvorschlag einverstanden ist,
 - 4. die Bezeichnung der zustellungsbevollmächtigten Person der wahlwerbenden Gruppe, anderenfalls jene Person als zustellungsbevollmächtigt gilt, die als erste im Wahlvorschlag gereiht ist und von der eine Erklärung gemäß Z 3 vorliegt, und
 - 5. die beigefügten Unterstützungserklärungen gemäß § 29.
 (2) Das Verzeichnis gemäß Abs. 1 Z 2 darf
 - 1. höchstens doppelt so viele Namen von wahlwerbenden Personen aufweisen, wie Mandate für den betreffenden Wahlkörper zu vergeben sind, oder
-- 2. falls für den betreffenden Wahlkörper nur drei Mandate zu vergeben sind, höchsten neun Namen von wahlwerbenden Personen aufweisen.
+- 2. falls für den betreffenden Wahlkörper nur drei Mandate zu vergeben sind, höchstens neun Namen von wahlwerbenden Personen aufweisen.
 (3) Die Verbindung (Koppelung) von Wahlvorschlägen ist unzulässig.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40085382","since":"2006-12-01"} -->
+<!-- {"label":"§ 29","id":"NOR40188026","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **Unterstützungserklärungen**
 § 29. (1) Sofern eine wahlwerbende Gruppe in sämtlichen Wahlkörpern kandidiert, sind die Wahlvorschläge von zumindest halb so vielen für die Vollversammlung wahlberechtigten Personen zu unterstützen, als Kammerräte (Kammerrätinnen) in die Vollversammlung zu wählen sind.
 (2) Sofern eine wahlwerbende Gruppe nur in einzelnen Wahlkörpern kandidiert, ist jeder einzelne Wahlvorschlag von zumindest so vielen wahlberechtigten Personen zu unterstützen, als Kammerräte (Kammerrätinnen) in den betreffenden Wahlkörper zu wählen sind. Eine Unterstützung ist nur durch Personen zulässig, die für den betreffenden Wahlkörper wahlberechtigt sind.
-(3) Sofern eine wahlwerbende Gruppe nur in einem Wahlkörper kandidiert, ist der Wahlvorschlag von zumindest so vielen wahlberechtigten Personen zu unterstützen, als Kammerräte (Kammerrätinnen) in den betreffenden Wahlkörper zu wählen sind. Eine Unterstützung ist nur durch Personen zulässig, die für den betreffenden Wahlkörper wahlberechtigt sind.
-(4) Zum Nachweis der Unterstützung gemäß den Abs. 1 bis 3 sind den Wahlvorschlägen entsprechend ausgefüllte und von den unterstützenden Personen eigenhändig unterfertigte Unterstützungserklärungen gemäß dem Muster der Anlage 1 in der erforderlichen Anzahl anzuschließen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 355/2016)
+(4) Zum Nachweis der Unterstützung gemäß den Abs. 1 und 2 sind den Wahlvorschlägen entsprechend ausgefüllte und von den unterstützenden Personen eigenhändig unterfertigte Unterstützungserklärungen gemäß dem Muster der Anlage 1 in der erforderlichen Anzahl anzuschließen.
 (5) Von einer wahlberechtigten Person kann nur eine Unterstützungserklärung abgegeben werden, widrigenfalls alle von dieser wahlberechtigten Person abgegebenen Unterstützungserklärungen vom (von der) Vorsitzenden der Wahlkommission als ungültig auszuscheiden sind. Darüber hinaus ist eine Unterstützungserklärung ungültig, wenn die eigenhändige Unterschrift der unterstützenden Person fehlt oder die unterstützende Person nicht über die erforderliche Wahlberechtigung verfügt.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40085383","since":"2006-12-01"} -->
+<!-- {"label":"§ 30","id":"NOR40188027","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **Einbringung der Wahlvorschläge**
-§ 30. (1) Wahlwerbende Gruppen, die sich an der Wahl der Vollversammlung beteiligen, haben ihre Wahlvorschläge schriftlich spätestens am 28. Tag vor dem Wahltag bis 17 Uhr beim (bei der) Vorsitzenden der Wahlkommission persönlich, durch einen Boten (eine Botin) oder postalisch einzubringen. Der (Die) Vorsitzende der Wahlkommission hat den Empfang des Wahlvorschlags unter gleichzeitiger Angabe des Zeitpunkts der Empfangnahme im Wahlprotokoll schriftlich zu bestätigen.
+§ 30. (1) Wahlwerbende Gruppen, die sich an der Wahl der Vollversammlung beteiligen, haben ihre Wahlvorschläge schriftlich spätestens am 35. Tag vor dem Wahltag bis 12 Uhr beim (bei der) Vorsitzenden der Wahlkommission
+- 1. persönlich oder
+- 2. durch einen Bevollmächtigen (eine Bevollmächtigte) oder
+- 3. postalisch
+einzubringen. Der (Die) Vorsitzende der Wahlkommission hat den Empfang des Wahlvorschlags unter gleichzeitiger Angabe des Zeitpunkts der Empfangnahme im Wahlprotokoll schriftlich zu bestätigen. Fallen dem (der) Vorsitzenden der Wahlkommission an einem solchen rechtzeitig vorgelegten Wahlvorschlag offensichtliche Mängel auf, so hat er (sie) der wahlwerbenden Gruppe über ihr Verlangen sogleich die Möglichkeit zur Verbesserung einzuräumen, wobei die Wiedervorlage des verbesserten Wahlvorschlags gleichfalls innerhalb der für die Einbringung von Wahlvorschlägen vorgeschriebenen Frist erfolgen muss, und erst danach hat der (die) Vorsitzende der Wahlkommission den Eingangsvermerk anzubringen.
 (2) Die Wahlvorschläge sind
 - 1. in Listenform oder
 - 2. in Form von losen Blättern, die durchgehend zu nummerieren und zu heften sind,
 einzubringen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40085384","since":"2006-12-01"} -->
+<!-- {"label":"§ 31","id":"NOR40188028","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **Prüfung der Wahlvorschläge**
-§ 31. (1) Die Wahlkommission hat die innerhalb der Einreichfrist eingebrachten Wahlvorschläge zu prüfen und Mängel der zustellungsbevollmächtigten Person der wahlwerbenden Gruppe unverzüglich, spätestens aber bis zum 25. Tag vor dem Wahltag, schriftlich mitzuteilen.
+§ 31. (1) Die Wahlkommission hat die innerhalb der Einreichfrist eingebrachten Wahlvorschläge zu prüfen und Mängel der zustellungsbevollmächtigten Person der wahlwerbenden Gruppe unverzüglich, spätestens aber bis zum 32. Tag vor dem Wahltag, schriftlich mitzuteilen.
 (2) Zur Behebung der Mängel hat die Wahlkommission eine Frist von drei Tagen zu setzen.
 (3) Die Wahlkommission darf einem Wahlvorschlag nur dann die Zulassung verweigern, wenn dieser
 - 1. nicht innerhalb der Einreichfrist überreicht wurde oder
@@ -394,18 +377,18 @@ einzubringen.
 - 4. die im Fall des § 28 Abs. 2 Z 2 über die Zahl neun hinausgehen oder
 - 5. von denen keine Erklärung gemäß § 28 Abs. 1 Z 3 vorliegt.
 (5) Weisen mehrere Wahlvorschläge den Namen derselben wahlwerbenden Person auf, so hat die Wahlkommission diese aufzufordern, binnen der Mängelbehebungsfrist zu erklären, für welchen der Wahlvorschläge sie sich entscheidet. Von allen anderen Wahlvorschlägen ist sie sodann zu streichen. Gibt eine solche wahlwerbende Person innerhalb der Berichtigungsfrist ihre Entscheidung nicht bekannt, so gilt der erste eingebrachte Wahlvorschlag als jener, für den sich die wahlwerbende Person entschieden hat. Aus den später eingebrachten Wahlvorschlägen ist sie sodann zu streichen. Für eine solche Änderung von Wahlvorschlägen ist keine Unterschrift der wahlwerbenden Personen erforderlich.
-(6) Gegen Entscheidungen der Wahlkommission über die Zulassung der Wahlvorschläge ist ein gesondertes Rechtsmittel nicht zulässig.
+(6) Gegen Entscheidungen der Wahlkommission über die Zulassung einschließlich Berichtigung der Wahlvorschläge ist ein gesondertes Rechtsmittel nicht zulässig.
 (7) Wird kein Wahlvorschlag eingebracht oder enthalten sämtliche eingereichten Wahlvorschläge nicht so viele wahlwerbende Personen, wie Mandate zu vergeben sind, so hat die Wahlkommission das Wahlverfahren mittels neuerlicher Wahlausschreibung unverzüglich von neuem einzuleiten.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40085385","since":"2006-12-01"} -->
+<!-- {"label":"§ 32","id":"NOR40188029","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **Änderungen und Zurückziehungen von Wahlvorschlägen**
 § 32. (1) Im Fall einer Streichung, ausgenommen einer Streichung gemäß § 31 Abs. 4 Z 5, oder einer Neuaufnahme von wahlwerbenden Personen muss der Änderungsvorschlag die Unterschriften der gestrichenen oder neu aufgenommenen wahlwerbenden Personen sowie die Unterschrift des Zustellungsbevollmächtigten der betreffenden wahlwerbenden Gruppe enthalten.
-(2) Die zustellungsbevollmächtigte Person der wahlwerbenden Gruppe hat Änderungen im Wahlvorschlag oder dessen Zurückziehung spätestens bis zum 21. Tag vor dem Wahltag (dem ersten Wahltag) dem (der) Vorsitzenden der Wahlkommission schriftlich mitzuteilen.
+(2) Die zustellungsbevollmächtigte Person der wahlwerbenden Gruppe hat Änderungen im Wahlvorschlag oder dessen Zurückziehung spätestens bis zum 28. Tag vor dem Wahltag (dem ersten Wahltag) bis 12 Uhr dem (der) Vorsitzenden der Wahlkommission schriftlich mitzuteilen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40085386","since":"2006-12-01"} -->
+<!-- {"label":"§ 33","id":"NOR40188030","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **Reihung der Wahlvorschläge in der Kundmachung**
 § 33. (1) In der Kundmachung der Wahlvorschläge sind die Wahlvorschläge jener wahlwerbenden Gruppen, die in der zuletzt gewählten Vollversammlung vertreten waren, vor den Wahlvorschlägen jener wahlwerbenden Gruppen, die in der zuletzt gewählten Vollversammlung nicht vertreten waren, zu reihen.
@@ -413,16 +396,16 @@ einzubringen.
 (3) Die Reihenfolge der wahlwerbenden Gruppen, die in der zuletzt gewählten Vollversammlung vertreten waren, bestimmt sich nach der Gesamtzahl der Mandate, die die wahlwerbenden Gruppen bei der letzten Wahl der Vollversammlung erreicht haben, beginnend mit jener wahlwerbenden Gruppe mit den meisten Mandaten. Es ist nicht erforderlich, dass die wahlwerbenden Gruppen in allen Wahlkörpern vertreten waren.
 (4) Kandidiert eine wahlwerbende Gruppe nicht in allen Wahlkörpern, so ist in der Kundmachung der Wahlvorschläge für jenen Wahlkörper, für den die wahlwerbende Gruppe nicht kandidiert, die der wahlwerbenden Gruppe grundsätzlich zukommende Stelle mit dem Wort „leer“ zu versehen.
 (5) Sind die Mandatszahlen gleich, so bestimmt sich die Reihenfolge der Wahlvorschläge der betreffenden wahlwerbenden Gruppen nach der bei der letzten Wahl der Vollversammlung ermittelten Gesamtsumme der für diese wahlwerbenden Gruppen abgegebenen Stimmen. Sind auch diese gleich, so entscheidet das Los, das von dem an Lebensjahren jüngsten Mitglied der Wahlkommission zu ziehen ist.
-(6) Im Anschluss an die gemäß Abs. 3 bis 5 gereihten wahlwerbenden Gruppen sind die übrigen, in der zuletzt gewählten Vollversammlung nicht vertretenen, wahlwerbenden Gruppen anzuführen, wobei sich deren Reihenfolge nach dem Zeitpunkt des Einlangens der Wahlvorschläge beim (bei der) Vorsitzenden der Wahlkommission richtet. Bei gleichzeitig eingereichten Wahlvorschlägen entscheidet über die Reihenfolge das Los, das von dem an Lebensjahren jüngsten Mitglied der Wahlkommission zu ziehen ist.
+(6) Im Anschluss an die gemäß Abs. 3 bis 5 gereihten wahlwerbenden Gruppen sind die übrigen, in der zuletzt gewählten Vollversammlung nicht vertretenen, wahlwerbenden Gruppen anzuführen, wobei sich deren Reihenfolge nach dem Zeitpunkt des Einlangens der Wahlvorschläge beim (bei der) Vorsitzenden der Wahlkommission richtet. Bei gleichzeitig eingereichten Wahlvorschlägen entscheidet über die Reihenfolge das Los, das von dem an Lebensjahren jüngsten anwesenden Mitglied der Wahlkommission zu ziehen ist.
 (7) War bei der letzten Wahl nur ein einziger Wahlvorschlag vorhanden, so bestimmt sich die Reihenfolge der wahlwerbenden Gruppen nach der Gesamtzahl der Mandate, die die wahlwerbenden Gruppen bei der letztvorangegangenen Wahl zur Vollversammlung erreicht haben. War auch bei dieser Wahl nur ein einziger Wahlvorschlag vorhanden, richtet sich die Reihenfolge der wahlwerbenden Gruppen nach dem Zeitpunkt des Einlangens der Wahlvorschläge beim (bei der) Vorsitzenden der Wahlkommission.
 (8) Lassen sich aus einem Wahlvorschlag mehrere Wahlvorschläge ableiten, bestimmt sich die Reihenfolge der Wahlvorschläge ebenso nach den in Abs. 1 bis 7 genannten Grundsätzen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40085387","since":"2006-12-01"} -->
+<!-- {"label":"§ 34","id":"NOR40188031","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **Kundmachung der Wahlvorschläge**
 § 34. (1) Die Wahlkommission hat die Kundmachung der ordnungsgemäß erstellten oder ergänzten Wahlvorschläge sowie die Aufteilung der Mandate auf die Wahlkörper einschließlich der Stellen zur Einsichtnahme der Wahlvorschläge so zeitgerecht vorzunehmen, dass die Kundmachung spätestens gemeinsam mit der Zustellung der Wahlkuverts erfolgt.
-(2) Die Wahlkommission hat ferner dafür zu sorgen, dass die zur Wahl zugelassenen Wahlvorschläge während der letzten Woche vor dem (ersten) Wahltag an den in der Wahlkundmachung bezeichneten Stellen zur Einsichtnahme aufgelegt bleiben.
+(2) Die Wahlkommission hat ferner dafür zu sorgen, dass die zur Wahl zugelassenen Wahlvorschläge während der letzten Woche vor dem (ersten) Wahltag an den in der Wahlausschreibung bezeichneten Stellen zur Einsichtnahme aufgelegt bleiben.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40085388","since":"2006-12-01"} -->
@@ -439,18 +422,18 @@ einzubringen.
 zu bedrucken.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40085389","since":"2006-12-01"} -->
+<!-- {"label":"§ 36","id":"NOR40188032","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **Gestaltung der Stimmzettel**
 § 36. (1) Die amtlichen Stimmzettel haben dem Muster der Anlage 2 zu entsprechen, wobei
 - 1. der amtliche Stimmzettel die Bezeichnungen einschließlich allfälliger Kurzbezeichnungen der wahlwerbenden Gruppen in der festgelegten Reihenfolge zu enthalten hat,
-- 2. die Größe der amtlichen Stimmzettel sich nach der Anzahl der für den Wahlkörper kundgemachten Wahlvorschläge zu richten hat und das Ausmaß 14,5 bis 15,5 cm in der Breite und 20 bis 22 cm in der Länge oder nach Notwendigkeit ein Vielfaches davon zu betragen hat,
+- 2. die Größe der amtlichen Stimmzettel sich nach der Anzahl der für den Wahlkörper kundgemachten Wahlvorschläge zu richten und mindestens dem Format DIN A5 oder nach Notwendigkeit einem Vielfachen davon zu entsprechen hat,
 - 3. für alle Bezeichnungen der wahlwerbenden Gruppen die gleiche Größe der Rechtecke und der Druckbuchstaben und für alle Kurzbezeichnungen einheitlich größtmögliche Druckbuchstaben zu verwenden sind und
 - 4. die Farbe aller Druckbuchstaben einheitlich schwarz zu sein hat.
 (2) Die amtlichen Stimmzettel dürfen nur auf Anordnung der Wahlkommission hergestellt werden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40085390","since":"2006-12-01"} -->
+<!-- {"label":"§ 37","id":"NOR40188033","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **Bereitstellung und Zustellung der Wahlkuverts, Rückkuverts und Stimmzettel**
 § 37. (1) Die Wahlkommission hat
@@ -458,7 +441,7 @@ zu bedrucken.
 - 2. die amtlichen Wahlkuverts und
 - 3. die Rückkuverts
 in der erforderlichen Anzahl bereitzustellen.
-(2) Die Wahlkommission hat den wahlberechtigten Personen ein entsprechend adressiertes Kuvert, das
+(2) Die Wahlkommission hat den wahlberechtigten Personen ein entsprechend adressiertes Kuvert, das ausschließlich
 - 1. einen amtlichen Stimmzettel,
 - 2. ein für die Aufnahme des amtlichen Stimmzettels bestimmtes amtliches Wahlkuvert,
 - 3. das für die jeweilige wahlberechtigte Person hergestellte Rückkuvert und
@@ -486,10 +469,10 @@ zu enthalten hat, mittels eingeschriebenen Briefes so rechtzeitig zuzusenden, da
 zu befinden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40085392","since":"2006-12-01"} -->
+<!-- {"label":"§ 39","id":"NOR40188034","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **Wahlzelle**
-§ 39. (1) In jedem Wahllokal muss zumindest eine Wahlzelle vorhanden sein. Um eine raschere Abfertigung der wählenden Personen zu ermöglichen, können auch mehrere Wahlzellen aufgestellt werden, soweit dadurch die Überwachung der Wahlhandlung durch die Wahlkommission nicht gefährdet wird.
+§ 39. (1) In jedem Wahllokal muss zumindest eine Wahlzelle vorhanden sein. Um einen rascheren Wahlablauf zu ermöglichen, können auch mehrere Wahlzellen aufgestellt werden, soweit dadurch die Überwachung der Wahlhandlung durch die Wahlkommission nicht gefährdet wird.
 (2) Die Wahlzelle ist derart herzustellen, dass die wählende Person in der Zelle unbeobachtet von allen anderen im Wahllokal anwesenden Personen den Stimmzettel ausfüllen und in das Wahlkuvert geben kann.
 (3) Als Wahlzelle genügt, wenn zu diesem Zweck eigens konstruierte, feste Zellen nicht zur Verfügung stehen, jede Absonderungsvorrichtung im Wahllokal, die ein Beobachten der wählenden Person in der Wahlzelle verhindert. Die Wahlzelle ist sohin insbesondere durch
 - 1. einfache, mit undurchsichtigem Papier oder Stoff bespannte Holzrahmen oder
@@ -529,7 +512,7 @@ zu erfolgen.
 (3) Die Beachtung der Grundsätze des geheimen und persönlichen Wahlrechtes ist sicherzustellen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40085395","since":"2006-12-01"} -->
+<!-- {"label":"§ 42","id":"NOR40188035","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **Wahlvorgang bei persönlicher Stimmabgabe im Wahllokal**
 § 42. (1) Die Stimmabgabe am Wahltag hat damit zu beginnen, dass den wahlberechtigten Mitgliedern der Wahlkommission und den Vertrauenspersonen Gelegenheit zur Stimmabgabe gegeben wird.
@@ -538,7 +521,7 @@ zu erfolgen.
 - 2. ihren Namen und ihren Berufssitz, Dienstort oder Wohnsitz zu nennen und
 - 3. ihre Identität nachzuweisen.
 Ein Mitglied der Wahlkommission hat zu prüfen, ob die wählende Person in der Wählerliste eingetragen ist.
-(3) Eine Entscheidung über die Zulassung zur Stimmabgabe steht der Wahlkommission nur dann zu, wenn sich Zweifel über die Identität der wählenden Peson ergeben.
+(3) Eine Entscheidung über die Zulassung zur Stimmabgabe steht der Wahlkommission nur dann zu, wenn sich Zweifel über die Identität der wählenden Person ergeben.
 (4) Über Verlangen ist der wählenden Person, wenn sie nicht im Besitz des ihr übersandten Stimmzettels und Wahlkuverts ist, ein Stimmzettel und ein Wahlkuvert auszufolgen.
 (5) Die wählende Person hat sich sodann in die Wahlzelle zu begeben, den Stimmzettel auszufüllen und in das Wahlkuvert zu legen. Nach Verlassen der Wahlzelle hat sie das Kuvert verschlossen dem (der) Vorsitzenden der Wahlkommission zu übergeben, der (die) es ungeöffnet in die für den betreffenden Wahlkörper vorgesehene Wahlurne einzuwerfen hat.
 (6) Ist der wählenden Person bei der Ausfüllung des Stimmzettels ein Irrtum unterlaufen und begehrt sie deshalb die Aushändigung eines weiteren Stimmzettels, so hat der (die) Vorsitzende der Wahlkommission dieser einen weiteren Stimmzettel auszufolgen. Die wählende Person hat den ersten Stimmzettel vor der Wahlkommission durch Zerreißen unbrauchbar zu machen und mit sich zu nehmen.
@@ -548,14 +531,15 @@ Ein Mitglied der Wahlkommission hat zu prüfen, ob die wählende Person in der W
 (10) Nach Ablauf der Wahlzeit dürfen nur noch die bereits im Wahllokal anwesenden wählenden Personen ihre Stimme abgeben. Sobald die letzte dieser wählenden Personen ihre Stimme abgegeben hat, hat der (die) Vorsitzende der Wahlkommission die Stimmabgabe für geschlossen zu erklären.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40085396","since":"2006-12-01"} -->
+<!-- {"label":"§ 43","id":"NOR40188036","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **Wahlvorgang bei Briefwahl**
 § 43. (1) Die wählende Person ist verpflichtet, das ihr von der Wahlkommission übermittelte amtliche Wahlkuvert zu verwenden und dasselbe sorgfältig zu verschließen. Sie hat dieses Wahlkuvert samt amtlichem Stimmzettel mittels des vorbedruckten Rückkuverts in der für die Stimmabgabe festgesetzten Zeit der Wahlkommission persönlich oder durch einen Boten (eine Botin) zu überbringen oder an die Wahlkommission rechtzeitig postalisch zu übermitteln.
-(2) Die Übermittlung erfolgt auf Kosten und Gefahr der wählenden Person.
-(3) Der (Die) Vorsitzende der Wahlkommission hat die bei der Wahlkommission bis zum Wahltag einlangenden Wahlkuverts
-- 1. in den Rückkuverts zu sammeln und
-- 2. diese ungeöffnet unter Verschluss bis zur Beendigung des Wahlvorganges aufzubewahren.
+(2) Die Übermittlung erfolgt auf Gefahr der wählenden Person.
+(3) Der (Die) Vorsitzende der Wahlkommission hat dafür Sorge zu tragen, dass die bei der Wahlkommission bis zum Wahltag einlangenden Wahlkuverts
+- 1. in den Rückkuverts gesammelt und
+- 2. diese ungeöffnet unter Verschluss bis zur Beendigung des Wahlvorganges aufbewahrt
+werden.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40085397","since":"2006-12-01"} -->
@@ -582,15 +566,15 @@ Das ausgeschlossene Wahlkuvert ist mit dem Vermerk „Ausgeschlossen“ zum Wahl
 (9) Wahlkuverts, die nach Ablauf der für die Stimmabgabe festgelegten Zeit, jedoch noch am Wahltag einlangen, sind samt dem Rückkuvert ungeöffnet mit dem Vermerk „Zu spät eingelangt“ unter Vornahme eines entsprechenden Vermerks in der Niederschrift zum Wahlakt zu legen. Wahlkuverts, die nach Ablauf der für die Stimmabgabe festgelegten Zeit und sogar nach Ablauf des Wahltages einlangen, sind ungeöffnet zu vernichten.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40085398","since":"2006-12-01"} -->
+<!-- {"label":"§ 45","id":"NOR40188037","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **Besondere Erfordernisse bei Durchführung der Wahl an zwei oder drei Wahltagen**
-§ 45. (1) Die Zweigwahlkommission hat an allen Wahltagen dasselbe Abstimmungsverzeichnis (dieselben Abstimmungsverzeichnisse) und dieselbe Wählerliste (dieselben Wählerlisten) zu führen.
-(2) Am Ende eines jeden Wahltages hat der (die) Vorsitzende der Zweigwahlkommission
+§ 45. (1) Die Wahlkommission hat an allen Wahltagen dasselbe Abstimmungsverzeichnis (dieselben Abstimmungsverzeichnisse) und dieselbe Wählerliste (dieselben Wählerlisten) zu führen.
+(2) Am Ende eines jeden Wahltages hat der (die) Vorsitzende der Wahlkommission die Wahlurne zu entleeren und
 - 1. das Abstimmungsverzeichnis (die Abstimmungsverzeichnisse),
 - 2. die Wählerliste (Wählerlisten) und
 - 3. die verschlossene Wahlurne
-dem (der) Vorsitzenden der Wahlkommission zu übergeben, der (die) diese in Verwahrung zu nehmen hat. Das Abstimmungsverzeichnis (die Abstimmungsverzeichnisse), die Wählerliste (Wählerlisten) und die entleerte Wahlurne hat dieser (diese) dem (der) Vorsitzenden der Zweigwahlkommission erneut am nächsten Wahltag auszuhändigen.
+in sichere Verwahrung zu nehmen.
 (3) Der (Die) Vorsitzende der Wahlkommission hat für die gesicherte Verwahrung der Wahlkuverts bis zum letzten Wahltag Sorge zu tragen. Hiefür sind die Wahlkuverts in einem Umschlag zu verpacken, der fest zu verschließen und mit einer Siegelmarke zu versehen ist.
 (4) Vor Beginn des letzten Wahltages hat der (die) Vorsitzende der Wahlkommission das Abstimmungsverzeichnis (die Abstimmungsverzeichnisse) und die Wählerliste (Wählerlisten) mit den bisher rechtzeitig eingetroffenen Rückkuverts zu vergleichen und die Zulassung zur Wahl zu prüfen. Er kann hiebei auch die Unterstützung der Geschäftsstelle in Anspruch nehmen.
 (5) Wahlkuverts, die nach Ablauf der für die Stimmabgabe festgelegten Zeit, jedoch noch am letzten Wahltag einlangen, sind samt dem Rückkuvert ungeöffnet mit dem Vermerk „Zu spät eingelangt“ unter Vornahme eines entsprechenden Vermerks in der Niederschrift zum Wahlakt zu legen. Wahlkuverts, die nach Ablauf der für die Stimmabgabe festgelegten Zeit und sogar nach Ablauf des letzten Wahltages einlangen, sind ungeöffnet zu vernichten.
@@ -643,18 +627,16 @@ festzustellen.
 (3) Enthält ein Wahlkuvert mehrere amtliche Stimmzettel, die auf verschiedene wahlwerbende Gruppen lauten, so zählen sie, wenn sich ihre Ungültigkeit nicht schon aus anderen Gründen ergibt, als ein ungültiger Stimmzettel.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40085403","since":"2006-12-01"} -->
+<!-- {"label":"§ 50","id":"NOR40188038","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **8. Abschnitt**
 **Ermittlungsverfahren**
 **Ermittlung des Wahlergebnisses**
-§ 50. (1) Die Wahlkommission hat nach Beendigung des Abstimmungsverfahrens für jeden Wahlkörper gesondert die auf die wahlwerbenden Gruppen entfallenden Mandate zu ermitteln.
-(2) Die Anzahl der auf die einzelnen wahlwerbenden Gruppen entfallenden Mandate ist mittels der Wahlzahl zu ermitteln, die wie folgt zu berechnen ist:
-- 1. Die Zahlen der für jede wahlwerbende Gruppe abgegebenen gültigen Stimmen eines jeden Wahlkörpers werden, nach ihrer Größe geordnet, nebeneinander geschrieben; unter jede dieser Zahlen wird die Hälfte, unter diese ihr Drittel, Viertel, Fünftel usw. geschrieben. Als Wahlzahl gilt bei bloß drei zu
-vergebenden Mandaten die drittgrößte Zahl, bei vier zu
-vergebenden Mandaten die viertgrößte Zahl, bei fünf zu vergebenden Mandaten die fünftgrößte Zahl der angeschriebenen Zahlen usw. Die Wahlzahl ist, sofern sich keine ganze Zahl oder eine Zahl mit nur einer oder zwei Dezimalen ergibt, auf drei Dezimalen kaufmännisch zu runden.
+§ 50. (1) Die Wahlkommission hat nach Beendigung des Abstimmungsverfahrens für jeden Wahlkörper gesondert die auf die wahlwerbenden Gruppen entfallenden Mandate zu ermitteln. Wahlwerbende Gruppen, die einen allfälligen ärztegesetzlich vorgesehenen Mindestprozentsatz der abgegebenen gültigen Stimmen in dem jeweiligen Wahlkörper nicht erreicht haben, gelten als nicht gewählt und sind aus dem Ermittlungsverfahren zur Feststellung des Wahlergebnisses des jeweiligen Wahlkörpers auszuscheiden.
+(2) Die Anzahl der auf die einzelnen wahlwerbenden Gruppen entfallenden Mandate ist mittels der Wahlzahl zu ermitteln, die wie folgt zu berechnen ist (D´Hondtsches System):
+- 1. Die Zahlen der für jede wahlwerbende Gruppe abgegebenen gültigen Stimmen eines jeden Wahlkörpers werden, nach ihrer Größe geordnet, nebeneinander geschrieben; unter jede dieser Zahlen wird die Hälfte, unter diese ihr Drittel, Viertel, Fünftel usw. geschrieben. Als Wahlzahl gilt bei bloß drei zu vergebenden Mandaten die drittgrößte Zahl, bei vier zu vergebenden Mandaten die viertgrößte Zahl, bei fünf zu vergebenden Mandaten die fünftgrößte Zahl der angeschriebenen Zahlen usw.
 - 2. Jeder wahlwerbenden Gruppe werden so viele Mandate zugeschrieben, als die Wahlzahl in der Zahl der für sie gültig abgegebenen Stimmen enthalten ist.
-- 3. Haben nach dieser Berechnung mehrere wahlwerbende Gruppen den gleichen Anspruch auf ein Mandat, so entscheidet das Los, das von dem an Lebensjahren jüngsten Mitglied der Wahlkommission zu ziehen ist.
+- 3. Haben nach dieser Berechnung mehrere wahlwerbende Gruppen den gleichen Anspruch auf ein Mandat, so entscheidet das Los, das von dem an Lebensjahren jüngsten anwesenden Mitglied der Wahlkommission zu ziehen ist.
 (3) Das Wahlergebnis und die zu seiner Ermittlung führenden Feststellungen und Berechnungen sind in der Niederschrift festzuhalten oder dieser anzuschließen.
 
 ## § 51
@@ -714,40 +696,33 @@ in einer Niederschrift zu beurkunden.
 § 55. Der (Die) gewählte Kammerrat (Kammerrätin) hat einen Mandatsverzicht der Ärztekammer schriftlich bekannt zu geben. Der Verzicht wird mit dem Einlangen des Schreibens bei der Ärztekammer rechtswirksam.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40085409","since":"2006-12-01"} -->
+<!-- {"label":"§ 56","id":"NOR40188039","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **Nachbesetzung bei Erledigung eines Mandats**
 § 56. (1) Die Ärztekammer ist verpflichtet, innerhalb von acht Tagen nach Einlangen eines Mandatsverzichtes oder nach Bekanntwerden einer anders gearteten Erledigung eines Mandates den Ersatzkammerrat (die Ersatzkammerrätin) des Wahlvorschlags vom Mandatsübergang schriftlich zu verständigen.
 (2) Mit Zugang der Verständigung gilt der Ersatzkammerrat (die Ersatzkammerrätin) als gewählt.
 (3) Die Wahl gilt als angenommen, wenn der Kammerrat (die Kammerrätin) die Wahl nicht innerhalb von acht Tagen nach Zugang der Verständigung schriftlich ablehnt. Diesfalls ist erneut, bis zur Erschöpfung des Wahlvorschlags, eine Nachbesetzung vorzunehmen.
-(4) Ist der Wahlvorschlag erschöpft, so ist die Ärztekammer verpflichtet, die zustellungsbevollmächtigte Person der wahlwerbenden Gruppe davon schriftlich zu verständigen und aufzufordern, der Ärztekammer binnen acht Tagen nach Zustellung der Verständigung schriftlich eine Nachnominierung mitzuteilen. Findet keine Nachnominierung statt, bleibt das Mandat unbesetzt.
+(4) Ist der Wahlvorschlag erschöpft und das Freibleiben des Mandats oder der Mandate nicht ärztegesetzlich angeordnet, so ist die Ärztekammer verpflichtet, die zustellungsbevollmächtigte Person der wahlwerbenden Gruppe davon schriftlich zu verständigen und aufzufordern, der Ärztekammer binnen zwei Wochen nach Zustellung der Verständigung schriftlich eine Nachnominierung mitzuteilen. Dabei muss die nachnominierte Person oder müssen die nachnominierten Personen zum Zeitpunkt der Nachnominierung jenem Wahlkörper angehören, auf den das Mandat entfällt oder die Mandate entfallen. Diese Eigenschaft muss für nachnominierte Personen, die zur selbständigen Berufsausübung berechtigt sind, bereits zum Zeitpunkt des Stichtags (§ 2 Z 3) bestanden haben. Findet keine Nachnominierung statt, bleibt das Mandat frei.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40085410","since":"2006-12-01"} -->
+<!-- {"label":"§ 57","id":"NOR40188040","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
-**Einspruch gegen die Ermittlung**
-§ 57. (1) Die Gültigkeit der Wahl kann von jeder zur Wahl zugelassenen wahlwerbenden Gruppe durch die zustellungsbevollmächtigte Person innerhalb von zwei Wochen nach Kundmachung des Wahlergebnisses bei der zuständigen Landesregierung beeinsprucht werden. Der Einspruch ist zu begründen.
-(2) Wird ein solcher Einspruch erhoben, so hat die Landesregierung auf Grund des ihr vorliegenden Wahlaktes das Wahlergebnis zu überprüfen.
-(3) Ergibt sich aus diesen Schriftstücken die Unrichtigkeit der Ermittlung, so hat die Landesregierung
-- 1. das Ergebnis richtig zu stellen,
-- 2. die Kundmachung des Wahlergebnisses und der Mandatsverteilung für nichtig zu erklären und
-- 3. das richtige Ergebnis kundzumachen.
-(4) Findet die Landesregierung keinen Anlass zur Richtigstellung, so hat sie den Einspruch abzuweisen.
-(5) Gegen die Entscheidung der Landesregierung ist ein ordentliches Rechtsmittel nicht zulässig.
+**Anfechtung der Wahl**
+§ 57. Nach Kundmachung des Wahlergebnisses kann die Wahl gemäß Art. 141 B-VG innerhalb von zwei Wochen ab dem auf die Kundmachung folgenden Werktag von jeder wahlwerbenden Gruppe beim Verfassungsgerichtshof angefochten werden.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40085411","since":"2006-12-01"} -->
+<!-- {"label":"§ 58","id":"NOR40188041","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **3. Hauptstück**
 **Erweiterte Vollversammlung**
 **Zusammensetzung der Erweiterten Vollversammlung**
 § 58. (1) Die Vollversammlung hat im Zuge der Anordnung der Wahl der Vollversammlung sowie der Festlegung der Zahl der Kammerräte (Kammerrätinnen) und der Mandatsverteilung auch die Anzahl der zahnärztlichen Vertreter (Vertreterinnen) in die Erweiterte Vollversammlung nach Maßgabe der Abs. 3 bis 7 festzulegen.
 (2) Zuständig für die Entsendung der zahnärztlichen Vertreter (Vertreterinnen) in die Erweiterte Vollversammlung der Ärztekammer ist die Landeszahnärztekammer jenes Bundeslandes, in dem die Ärztekammer ihren Sitz hat.
-(3) Die Anzahl der von der Landeszahnärztekammer zu entsendenden Vertreter (Vertreterinnen) ergibt sich gemäß § 80a Abs. 1 Z 2 Ärztegesetz 1998 aus dem Verhältnis der Anzahl der Kammerangehörigen der Ärztekammer gegenüber der Anzahl der der Landeszahnärztekammer zugeordneten Kammermitglieder der Österreichischen Zahnärztekammer, mit Ausnahme der Angehörigen des Dentistenberufs, die wie folgt zu berechnen ist: Die Anzahl der der Landeszahnärztekammer zugeordneten Kammermitglieder der Österreichischen Zahnärztekammer, mit Ausnahme der Angehörigen des Dentistenberufs, ist durch die Anzahl der Kammerangehörigen der Ärztekammer zu teilen. Die so gewonnene Verhältniszahl ist, sofern sich keine ganze Zahl oder eine Zahl mit nur einer oder zwei Dezimalen ergibt, auf drei Dezimalen kaufmännisch zu runden. Sodann ist die Anzahl der in die Vollversammlung zu wählenden Kammerräte (Kammerrätinnen) der Ärztekammer mit der Verhältniszahl zu multiplizieren. Die so gewonnene Zahl ist, sofern sich keine ganze Zahl ergibt, auf eine ganze Zahl kaufmännisch zu runden. Diese ist die Anzahl der in die Erweiterte Vollversammlung der Ärztekammer zu entsendenden zahnärztlichen Vertreter (Vertreterinnen).
+(3) Die Anzahl der von der Landeszahnärztekammer zu entsendenden Vertreter (Vertreterinnen) ergibt sich gemäß § 80a Abs. 1 Z 2 des Ärztegesetzes 1998 aus dem Verhältnis der Anzahl der Kammerangehörigen der Ärztekammer gegenüber der Anzahl der der Landeszahnärztekammer zugeordneten Kammermitglieder der Österreichischen Zahnärztekammer, mit Ausnahme der Angehörigen des Dentistenberufs, die wie folgt zu berechnen ist: Die Anzahl der der Landeszahnärztekammer zugeordneten Kammermitglieder der Österreichischen Zahnärztekammer, mit Ausnahme der Angehörigen des Dentistenberufs, ist durch die Anzahl der Kammerangehörigen der Ärztekammer zu teilen. Die so gewonnene Verhältniszahl ist, sofern sich keine ganze Zahl oder eine Zahl mit nur einer oder zwei Dezimalen ergibt, auf drei Dezimalen kaufmännisch zu runden. Sodann ist die Anzahl der in die Vollversammlung zu wählenden Kammerräte (Kammerrätinnen) der Ärztekammer mit der Verhältniszahl zu multiplizieren. Die so gewonnene Zahl ist, sofern sich keine ganze Zahl ergibt, auf eine ganze Zahl kaufmännisch zu runden. Diese ist die Anzahl der in die Erweiterte Vollversammlung der Ärztekammer zu entsendenden zahnärztlichen Vertreter (Vertreterinnen).
 (4) Zur Festlegung der Anzahl der zahnärztlichen Vertreter (Vertreterinnen) in der Erweiterten Vollversammlung hat die Österreichische Zahnärztekammer die Anzahl der der betreffenden Landeszahnärztekammer zugeordneten Kammermitglieder, mit Ausnahme der Angehörigen des Dentistenberufs, am Tag vor der Sitzung der Vollversammlung gemäß Abs. 1 der jeweiligen Ärztekammer bekannt zu geben. Stichtag für die Bestimmung der diesbezüglichen Anzahl der Kammermitglieder ist der siebente Tag vor dem Tag der Sitzung der Vollversammlung der jeweiligen Ärztekammer. Sofern nicht Abs. 5 anzuwenden ist, haben die Ärztekammern der Österreichischen Zahnärztekammer den Termin der Sitzung der Vollversammlung gemäß Abs. 1 zumindest vier Wochen im Voraus bekannt zu geben.
 (5) Im Zusammenhang mit der erstmaligen Durchführung der Wahlen in die Ärztekammern in den Bundesländern gemäß dieser Verordnung haben die Ärztekammern der Österreichischen Zahnärztekammer den Termin der Sitzung der Vollversammlung gemäß Abs. 1 unverzüglich nach dem In-Kraft-Treten dieser Verordnung bekannt zu geben.
 (6) Kammerangehörige der Ärztekammer, die zugleich als Kammermitglied der Österreichischen Zahnärztekammer und der entsprechenden Landeszahnärztekammer zugeordnet sind, sind bei der Ermittlung der Anzahl der zahnärztlichen Vertreter (Vertreterinnen) der Erweiterten Vollversammlung gemäß Abs. 3 sowohl beim ärztlichen als auch beim zahnärztlichen Vertretungskörper zu berücksichtigen.
-(7) Im Fall der Wahl eines (einer) Kammerangehöriger gemäß Abs. 5 zum Kammerrat (zur Kammerrätin) der Vollversammlung der Ärztekammer und gleichzeitiger Entsendung als zahnärztlicher Vertreter (zahnärztliche Vertreterin) in die Erweiterte Vollversammlung hat sich dieser (diese) binnen acht Tagen nach dem Tag der Zustellung der Verständigung über seine (ihre) Wahl als Kammerrat (Kammerrätin) der Ärztekammer und der Landeszahnärztekammer mitzuteilen, ob er (sie)
+(7) Im Fall der Wahl eines (einer) Kammerangehörigen gemäß Abs. 5 zum Kammerrat (zur Kammerrätin) der Vollversammlung der Ärztekammer und gleichzeitiger Entsendung als zahnärztlicher Vertreter (zahnärztliche Vertreterin) in die Erweiterte Vollversammlung hat sich dieser (diese) binnen acht Tagen nach dem Tag der Zustellung der Verständigung über seine (ihre) Wahl als Kammerrat (Kammerrätin) der Ärztekammer und der Landeszahnärztekammer mitzuteilen, ob er (sie)
 - 1. das Mandat als Kammerrat (Kammerrätin) annimmt oder
 - 2. seine (ihre) Entsendung als zahnärztlicher Vertreter (zahnärztliche Vertreterin) annimmt und somit auf sein (ihr) Mandat für die Vollversammlung gemäß § 55 verzichtet.
 
@@ -769,12 +744,14 @@ in einer Niederschrift zu beurkunden.
 (2) Bei Tod oder Rücktritt eines Bundeskurienobmanns (einer Bundeskurienobfrau) hat die betreffende Bundeskurie spätestens in ihrer nächsten ordentlichen Sitzung für den Rest der Funktionsperiode einen neuen Bundeskurienobmann (eine neue Bundeskurienobfrau) nach Maßgabe der betreffenden Bestimmungen des Ärztegesetzes 1998 zu wählen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40085414","since":"2006-12-01"} -->
+<!-- {"label":"§ 61","id":"NOR40188042","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **5. Hauptstück**
 **Schlussbestimmungen**
 **In-Kraft-Treten**
-§ 61. Diese Verordnung tritt mit 1. Dezember 2006 in Kraft.
+§ 61. (1) Diese Verordnung tritt mit 1. Dezember 2006 in Kraft.
+(2) Das Inhaltsverzeichnis, § 2, § 3 samt Überschrift, § 5 samt Überschrift, § 6 Abs. 1 und Abs. 3, § 8 Abs. 1, die Überschrift des 1. Unterabschnitts im 2. Abschnitt, der Klammerausdruck in § 9 Abs. 2, § 14 samt Überschrift, § 15 samt Überschrift, § 16 Abs. 1, § 16 Abs. 2, § 18 samt Überschrift, § 22 Abs. 2, § 24, § 25 Abs. 1 und 2, § 26 Abs. 3, § 27 Abs. 1, § 27 Abs. 2, § 27 Abs. 3, § 28 Abs. 1, § 28 Abs. 2, § 29 Abs. 3 und Abs. 4, § 30 Abs. 1, § 31 Abs. 1, § 31 Abs. 6, § 32 Abs. 2, § 33 Abs. 6, § 34 Abs. 2, § 36 Abs. 1, § 37 Abs. 2, § 39 Abs. 1, § 42 Abs. 3, § 43 Abs. 2, § 43 Abs. 3, § 45 Abs. 2, § 50 Abs. 1, § 50 Abs. 2, § 56 Abs. 4, § 57 samt Überschrift, § 58 Abs. 3, § 58 Abs. 7, § 61 und Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 355/2016 (1. Novelle der ÄKWO 2006) treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(3) § 9 Abs. 2 letzter Satz in der Fassung der Verordnung BGBl. II Nr. 355/2016 (1. Novelle der ÄKWO 2006) tritt mit 1. Juli 2018 in Kraft.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40085415","since":"2006-12-01"} -->
@@ -783,7 +760,7 @@ in einer Niederschrift zu beurkunden.
 § 62. Mit In-Kraft-Treten dieser Verordnung tritt die Verordnung der Bundesministerin für Arbeit, Gesundheit und Soziales über die Durchführung der Wahlen in die Ärztekammern in den Bundesländern (Ärztekammer-Wahlordnung), BGBl. II Nr. 474/1998, außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40085416","since":"2006-12-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40188043","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **Anlage 1**
 **Unterstützungserklärung**
@@ -795,7 +772,7 @@ in einer Niederschrift zu beurkunden.
 **Der (Die) Gefertigte unterstützt hiermit den Wahlvorschlag lautend auf:**
 | Bezeichnung der wahlwerbenden Gruppe |
 | Vor- und Familienname des (der) Unterstützungswilligen |
-| Wohnort | Geburtsdatum (Tag, Monat, Jahr) |
+| Anschrift des Berufssitzes oder des Dienstortes oder bei Wohnsitzärzten (Wohnsitzärztinnen) des Wohnsitzes | Geburtsdatum (Tag, Monat, Jahr) |
 | Eigenhändige Unterschrift |
 
 ## Anl. 2
