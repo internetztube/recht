@@ -873,12 +873,12 @@ Zu den in den Z 1 und 2 genannten Geschäften kann die Satzung oder der Aufsicht
 (7) Die Aufsichtsratsmitglieder können ihre Obliegenheiten nicht durch andere ausüben lassen. Die Satzung kann aber zulassen, daß ein Aufsichtsratsmitglied ein anderes schriftlich mit seiner Vertretung bei einer einzelnen Sitzung betraut; ein so vertretenes Mitglied ist bei der Feststellung der Beschlußfähigkeit einer Sitzung (§ 92 Abs. 5) nicht mitzuzählen. Das Recht, den Vorsitz zu führen, kann nicht übertragen werden.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40167754","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
+<!-- {"label":"§ 96","id":"NOR40189218","since":"2016-12-06","amended_by":"BGBl. I Nr. 20/2017"} -->
 
 **Bericht an die Hauptversammlung**
-§ 96. (1) Der Vorstand hat dem Aufsichtsrat die Unterlagen gemäß § 222 Abs. 1 UGB und, wenn der Jahresabschluss einen Bilanzgewinn ausweist, einen Vorschlag für die Gewinnverwendung vorzulegen. Der Aufsichtsrat hat diese Unterlagen innerhalb von zwei Monaten nach Vorlage zu prüfen, sich gegenüber dem Vorstand darüber zu erklären und einen Bericht an die Hauptversammlung zu erstatten.
-(2) In dem Bericht hat der Aufsichtsrat mitzuteilen, in welcher Art und in welchem Umfang er die Geschäftsführung der Gesellschaft während des Geschäftsjahrs geprüft hat, welche Stelle den Jahresabschluß und den Lagebericht sowie gegebenenfalls den Corporate Governance-Bericht und den Bericht über Zahlungen an staatliche Stellen geprüft hat und ob diese Prüfungen nach ihrem abschließenden Ergebnis zu wesentlichen Beanstandungen Anlaß gegeben haben.
-(3) Abs. 1 und 2 gelten sinngemäß auch für die Vorlage und Prüfung des Konzernabschlusses und des Konzernlageberichts sowie gegebenenfalls des konsolidierten Corporate Governance-Berichts und des konsolidierten Berichts über Zahlungen an staatliche Stellen.
+§ 96. (1) Der Vorstand hat dem Aufsichtsrat die Unterlagen gemäß § 222 Abs. 1 UGB, gegebenenfalls einen Vorschlag für die Gewinnverwendung sowie einen allfälligen gesonderten nichtfinanziellen Bericht vorzulegen. Der Aufsichtsrat hat diese Unterlagen innerhalb von zwei Monaten nach Vorlage zu prüfen, sich gegenüber dem Vorstand darüber zu erklären und einen Bericht an die Hauptversammlung zu erstatten.
+(2) In dem Bericht hat der Aufsichtsrat mitzuteilen, in welcher Art und in welchem Umfang er die Geschäftsführung der Gesellschaft während des Geschäftsjahrs geprüft hat, welche Stelle den Jahresabschluß und den Lagebericht sowie gegebenenfalls den gesonderten nichtfinanziellen Bericht, den Corporate Governance-Bericht und den Bericht über Zahlungen an staatliche Stellen geprüft hat und ob diese Prüfungen nach ihrem abschließenden Ergebnis zu wesentlichen Beanstandungen Anlaß gegeben haben.
+(3) Abs. 1 und 2 gelten sinngemäß auch für die Vorlage und Prüfung des Konzernabschlusses und des Konzernlageberichts sowie gegebenenfalls des gesonderten konsolidierten nichtfinanziellen Berichts, des konsolidierten Corporate Governance-Berichts und des konsolidierten Berichts über Zahlungen an staatliche Stellen.
 (4) Billigt der Aufsichtsrat den Jahresabschluss, so ist dieser festgestellt, wenn sich nicht Vorstand und Aufsichtsrat für eine Feststellung durch die Hauptversammlung entscheiden.
 
 ## § 97
@@ -947,10 +947,10 @@ Zu den in den Z 1 und 2 genannten Geschäften kann die Satzung oder der Aufsicht
 (2) Über Fragen der Geschäftsführung kann die Hauptversammlung nur entscheiden, wenn dies der Vorstand oder, sofern es sich um ein gemäß § 95 Abs. 5 seiner Zustimmung vorbehaltenes Geschäft handelt, der Aufsichtsrat verlangt.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR40109241","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 104","id":"NOR40189219","since":"2016-12-06","amended_by":"BGBl. I Nr. 20/2017"} -->
 
 **Ordentliche Hauptversammlung**
-§ 104. (1) Der Vorstand hat jährlich eine Hauptversammlung einzuberufen, die in den ersten acht Monaten des Geschäftsjahrs stattzufinden hat (ordentliche Hauptversammlung), und ihr den Jahresabschluss samt Lagebericht und allfälligem Corporate Governance-Bericht, den allfälligen Konzernabschluss samt Konzernlagebericht, den Vorschlag für die Gewinnverwendung und den vom Aufsichtsrat erstatteten Bericht (§ 96) vorzulegen.
+§ 104. (1) Der Vorstand hat jährlich eine Hauptversammlung einzuberufen, die in den ersten acht Monaten des Geschäftsjahrs stattzufinden hat (ordentliche Hauptversammlung), und ihr den Jahresabschluss samt Lagebericht und allfälligem Corporate Governance-Bericht, den allfälligen Konzernabschluss samt Konzernlagebericht, gegebenenfalls den Vorschlag für die Gewinnverwendung und den vom Aufsichtsrat erstatteten Bericht (§ 96) vorzulegen.
 (2) Die Tagesordnung der ordentlichen Hauptversammlung hat zu enthalten:
 - 1. die Vorlage der Unterlagen gemäß Abs. 1 und allenfalls die Feststellung des Jahresabschlusses (Abs. 3);
 - 2. die Beschlussfassung über die Verwendung des Bilanzgewinns, wenn im Jahresabschluss ein solcher ausgewiesen ist (Gewinnverwendung, Abs. 4);

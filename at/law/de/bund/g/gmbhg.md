@@ -415,10 +415,11 @@ Zu den in den Z 1 und 2 genannten Geschäften kann der Gesellschaftsvertrag Betr
 (6) Die Aufsichtsratsmitglieder können ihre Obliegenheiten nicht durch andere ausüben lassen. Der Gesellschaftsvertrag kann aber zulassen, daß ein Aufsichtsratsmitglied ein anderes schriftlich mit seiner Vertretung bei einer einzelnen Sitzung betraut; ein so vertretenes Mitglied ist bei der Feststellung der Beschlußfähigkeit einer Sitzung nicht mitzuzählen. Das Recht, den Vorsitz zu führen, kann nicht übertragen werden.
 
 ## § 30k
-<!-- {"label":"§ 30k","id":"NOR40065369","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"§ 30k","id":"NOR40189224","since":"2016-12-06","amended_by":"BGBl. I Nr. 20/2017"} -->
 
-§ 30k. (1) Der Aufsichtsrat hat den Jahresabschluss, einen allfälligen Konzernabschluss, den Vorschlag für die Gewinnverteilung sowie den Lagebericht und den allfälligen Konzernlagebericht zu prüfen und der Generalversammlung darüber zu berichten.
-(2) In dem Bericht hat der Aufsichtsrat mitzuteilen, in welcher Art und in welchem Umfang er die Geschäftsführung der Gesellschaft während des Geschäftsjahrs geprüft hat, welche Stelle den Jahresabschluß und den Geschäftsbericht geprüft hat und ob diese Prüfungen nach ihrem abschließenden Ergebnis zu wesentlichen Beanstandungen Anlaß gegeben haben.
+§ 30k. (1) Der Aufsichtsrat hat die Unterlagen gemäß § 222 Abs. 1 UGB, gegebenenfalls einen Vorschlag für die Gewinnverwendung sowie einen allfälligen gesonderten nichtfinanziellen Bericht, zu prüfen und der Generalversammlung darüber zu berichten.
+(2) In dem Bericht hat der Aufsichtsrat mitzuteilen, in welcher Art und in welchem Umfang er die Geschäftsführung der Gesellschaft während des Geschäftsjahrs geprüft hat, welche Stelle den Jahresabschluß und den Lagebericht sowie gegebenenfalls den gesonderten nichtfinanziellen Bericht, den Corporate Governance-Bericht und den Bericht über Zahlungen an staatliche Stellen geprüft hat und ob diese Prüfungen nach ihrem abschließenden Ergebnis zu wesentlichen Beanstandungen Anlaß gegeben haben.
+(3) Abs. 1 und 2 gelten sinngemäß auch für die Vorlage und Prüfung des Konzernabschlusses und des Konzernlageberichts sowie gegebenenfalls des gesonderten konsolidierten nichtfinanziellen Berichts, des konsolidierten Corporate Governance-Berichts und des konsolidierten Berichts über Zahlungen an staatliche Stellen.
 
 ## § 30l
 <!-- {"label":"§ 30l","id":"NOR12023029","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
