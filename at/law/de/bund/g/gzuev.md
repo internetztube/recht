@@ -65,7 +65,7 @@ Die daraus erzielten Messergebnisse sind die Basis für die Zustandsbeurteilung 
 § 5. Die Überwachung des ökologischen und chemischen Zustandes der Oberflächengewässer erfolgt während eines Beobachtungszyklus von sechs Jahren durch eine überblicksweise und erforderlichenfalls eine operative Überwachung. Der Beobachtungszyklus für den ersten Nationalen Gewässerbewirtschaftungsplan endet spätestens mit 22. Dezember 2012.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40085572","since":"2006-12-22"} -->
+<!-- {"label":"§ 6","id":"NOR40188094","since":"2016-12-06","amended_by":"BGBl. II Nr. 363/2016"} -->
 
 **Besondere Begriffsbestimmungen**
 § 6. Im Sinne dieses Teils der Verordnung gilt als:
@@ -85,6 +85,7 @@ Die daraus erzielten Messergebnisse sind die Basis für die Zustandsbeurteilung 
 - 14. Referenzmessstelle: Messstellen in Wasserkörpern, die dem sehr guten Zustand entsprechen.
 - 15. Repräsentativität von Messstellen: Die räumliche Festlegung von Messstellen in einem Wasserkörper, welche definierten Kriterien folgt, wodurch mit den erhobenen Daten der chemische und ökologische Zustand des gesamten Wasserkörpers bewertet werden kann. Dazu können auch mehrere repräsentative Messstellen in einem Wasserkörper notwendig sein.
 - 16. Synthetischer Schadstoff: Ein Schadstoff gemäß § 30a Abs. 3 Z 6 WRG 1959, der ausschließlich oder überwiegend auf Grund anthropogener Tätigkeiten in Gewässer gelangen kann.
+- 17. Matrix: Ein Bereich der aquatischen Umwelt, der für die Untersuchung herangezogen wird, nämlich Wasser, Sediment oder Biota.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40085573","since":"2006-12-22"} -->
@@ -109,7 +110,7 @@ das sind jene, an denen das Einzugsgebiet jedenfalls größer als 1 000 km² ist
 (4) Die Eignung des Messnetzes der überblicksweisen Überwachung zur Erfüllung der Aufgaben gemäß § 59e WRG 1959 ist im Hinblick auf Abs. 1 zumindest alle sechs Jahre, erstmals bis spätestens 22. Dezember 2012, zu überprüfen und allenfalls zu ergänzen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40125717","since":"2010-12-24","amended_by":"BGBl. II Nr. 465/2010"} -->
+<!-- {"label":"§ 8","id":"NOR40188095","since":"2016-12-06","amended_by":"BGBl. II Nr. 363/2016"} -->
 
 **Parameterumfang, Zeitraum und Frequenz der Überwachung**
 § 8. (1) Der Zeitraum für die überblicksweise Überwachung dauert sechs Jahre und umfasst
@@ -121,10 +122,11 @@ das sind jene, an denen das Einzugsgebiet jedenfalls größer als 1 000 km² ist
 - 2. An den Überblicksmessstellen Ü2 und Ü3 werden jene prioritären Stoffe der Tabelle 2.1.4. der Anlage 2 überwacht, die im Einzugsbereich der jeweiligen Messstelle eingeleitet werden. Die Schadstoffauswahl erfolgt hierbei auf Basis der Überwachungsergebnisse der Überblicksmessstellen Ü1. Kommt es für einen Schadstoff der Liste prioritärer Stoffe an einer Überblicksmessstelle Ü1 zu einer Überschreitung des Schwellenwertes, ist dieser Schadstoff an allen weiteren im unmittelbaren Einzugsbereich dieser Messstelle liegenden Überblicksmessstellen zu beobachten. Eine Überschreitung ist dann gegeben, wenn der Jahresmittelwert eines prioritären Stoffes über 20% des in der Qualitätszielverordnung Chemie Oberflächengewässer, BGBl. II Nr. 96/2006, in der jeweils geltenden Fassung, festgelegten Qualitätsziels liegt. Zusätzlich sind für die Schadstoffauswahl die Informationen aus dem Emissionsregister zu berücksichtigen.
 - 3. Von den in Tabelle 2.1.4. der Anlage 2 genannten sonstigen Schadstoffen werden an den Überblicksmessstellen Ü2 und Ü3 jene beobachtet, die in signifikanten Mengen eingeleitet werden. Dies sind jene Schadstoffe, die bewirken, dass durch ihr Vorhandensein für einen Wasserkörper gemäß den Ergebnissen der Ist-Bestandsanalyse ein Risiko für die Nichterreichung des jeweiligen Qualitätsziels besteht.
 (4) An den Überblicksmessstellen Ü1 und Ü3 ist eine Wiederholungsbeobachtung durchzuführen, welche die in den Tabellen 2.1.1. bis 2.1.3. der Anlage 2 angeführten Parameter umfasst. Einzelne Parameter der Parameterblöcke Metalle (Tabelle 2.1.2.) und Biologie und Hydromorphologie (Tabelle 2.1.3.) können entfallen, wenn sich aus der Erstbeobachtung ausreichende Informationen ergeben haben und keine Änderungen zu erwarten sind.
-(5) An den in Anlage 1 besonders gekennzeichneten Überblicksmessstellen Ü1 sind zur langfristigen Trendermittlung bezüglich der Konzentrationen von prioritären Stoffen in Sedimenten und/oder Fischen eine Erstbeobachtung und eine Wiederholungsbeobachtung der in Tabelle 2.1.5. der Anlage 2 angeführten prioritären Schadstoffe in Sedimenten und/oder Fischen durchzuführen. Einzelne Parameter können entfallen, wenn sich aus den vorhergehenden Beobachtungen ausreichende Informationen ergeben haben und keine Änderungen zu erwarten sind.
+(5) An den in Anlage 1 mit „**“ als Messstellen zur Trendermittlung in Sedimenten und/oder Fischen gekennzeichneten Überblicksmessstellen Ü1 sind zur langfristigen Trendermittlung bezüglich der Konzentrationen von prioritären Stoffen in Sedimenten und/oder Fischen eine Erstbeobachtung und eine Wiederholungsbeobachtung der in Tabelle 2.1.5. der Anlage 2 angeführten prioritären Schadstoffe in Sedimenten und/oder Fischen durchzuführen. Einzelne Parameter können entfallen, wenn sich aus den vorhergehenden Beobachtungen ausreichende Informationen ergeben haben und keine Änderungen zu erwarten sind.
 (6) Die Überwachungsfrequenzen der Erstbeobachtung sowie der Wiederholungsbeobachtungen für die einzelnen Qualitätselemente ergeben sich aus Anlage 2. Für die Ermittlung von Frachten kann an Messstellen mit größerem Einzugsgebiet eine Erhöhung der Überwachungsfrequenz vorgenommen werden.
 (7) Die Häufigkeit der Wiederholungsbeobachtungen kann sowohl hinsichtlich des Überwachungszeitraums als auch hinsichtlich der Überwachungsfrequenz verringert werden, wenn dadurch die Aussagekraft der Beobachtungen nicht beeinträchtigt wird.
 (8) Nach Beendigung eines Beobachtungszyklus ist mit der Erstbeobachtung ein neuer Beobachtungszyklus zu beginnen. Bei Parametern aus dem Parameterblock Synthetische Schadstoffe kann die Erstbeobachtung bereits zwei Jahre vor Beginn des Beobachtungszyklus stattfinden. Die Ergebnisse gelten als Teil dieses kommenden Beobachtungszyklus. Die Erstbeobachtung kann unter den in § 59e Abs. 2 Z 3 WRG 1959 genannten Voraussetzungen für einen Beobachtungszyklus entfallen.
+(9) An fünf für den jeweiligen zu beobachtenden Stoff repräsentativen Messstellen der überblicksweisen Überwachungen sind die im Durchführungsbeschluss der Kommission zur Erstellung einer Beobachtungsliste von Stoffen für eine unionsweite Überwachung im Bereich der Wasserpolitik gemäß der Richtlinie 2008/105/EG, ABl. Nr. L 348 vom 24. Dezember 2008 S 84 genannten Stoffe der Beobachtungsliste für die Dauer von mindestens einem bis zu vier Jahren mindestens einmal pro Jahr zu untersuchen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40125718","since":"2010-12-24","amended_by":"BGBl. II Nr. 465/2010"} -->
@@ -170,12 +172,12 @@ das sind jene, an denen das Einzugsgebiet jedenfalls größer als 1 000 km² ist
 (10) Die Liste der Messstellen der operativen Überwachung wird vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in der jeweils aktuellen Fassung im Wasserinformationssystem Austria (WISA) (§ 59 WRG 1959) des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft veröffentlicht.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40125719","since":"2010-12-24","amended_by":"BGBl. II Nr. 465/2010"} -->
+<!-- {"label":"§ 11","id":"NOR40188096","since":"2016-12-06","amended_by":"BGBl. II Nr. 363/2016"} -->
 
 **Parameterumfang, Zeitraum und Frequenz der Überwachung**
 § 11. (1) Die operative Überwachung hat jene Parameter zu umfassen, die für die Belastung des Wasserkörpers kennzeichnend sind. Diese Parameter sind für jede Belastung in Anlage 8 festgelegt. Bei der Auswahl der zu überwachenden Parameter ist Folgendes zu beachten:
 - 1. Je nach stofflicher oder hydromorphologischer Belastung des Wasserkörpers sind jene biologischen Qualitätselemente zu überwachen, die gemäß Anlage 8 für die ermittelten Belastungen die höchste Aussagekraft haben.
-- 2. An Wasserkörpern mit einer stofflichen Belastung sind die prioritären Stoffe der Tabellen 2.1.2. und 2.1.4. der Anlage 2, die auf Grund der Ergebnisse der Ist-Bestandsanalyse in den Wasserkörper eingeleitet werden, sowie jene sonstigen synthetischen und nicht-synthetischen Schadstoffe der Tabellen 2.1.2. und 2.1.4. der Anlage 2, deren Vorhandensein ein Risiko der Nichterreichung des jeweiligen Qualitätsziels für den Wasserkörper darstellt, zu überwachen.
+- 2. An Wasserkörpern mit einer stofflichen Belastung sind die prioritären Stoffe der Tabellen 2.1.2. und 2.1.4. der Anlage 2, die auf Grund der Ergebnisse der Ist-Bestandsanalyse in den Wasserkörper eingeleitet werden, sowie jene sonstigen synthetischen und nicht-synthetischen Schadstoffe der Tabellen 2.1.2. und 2.1.4. der Anlage 2, deren Vorhandensein ein Risiko der Nichterreichung des jeweiligen Qualitätsziels für den Wasserkörper darstellt, in der jeweils entsprechenden Matrix zu überwachen.
 - 3. An allen Wasserkörpern mit stofflichen Belastungen sind außerdem die Parameter des Parameterblocks physikalische und chemische Grundparameter (Tabelle 2.1.1. der Anlage 2) zu überwachen.
 (2) Ist auf Grund der Ergebnisse der an den nach Abs. 1 ausgewählten Parametern durchgeführten operativen Überwachung der Zustand des Wasserkörpers (beispielsweise auf Grund erhöhter natürlicher Variabilität) nicht eindeutig bestimmbar, sind zusätzliche biologische Qualitätselemente, die für die entsprechende Belastung in Anlage 8 festgelegt sind, zu überwachen.
 (3) Der Zeitraum der operativen Überwachung beträgt ein Jahr. Die Überwachungsfrequenz ergibt sich aus den Tabellen 2.1.1., 2.1.2, 2.1.3 und 2.1.4. der Anlage 2.
@@ -428,11 +430,12 @@ für den verbleibenden Zeitraum des Beobachtungszyklus statt der überblicksweis
 (3) Die Daten der Überwachung der Wassergüte in Oberflächengewässern und Grundwasser sowie deren Auswertungen sind im Wasserinformationssystem Austria (WISA) zu veröffentlichen. Den übermittelten Daten beigeschlossene Auswertungen können dabei berücksichtigt werden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40125723","since":"2010-12-24","amended_by":"BGBl. II Nr. 465/2010"} -->
+<!-- {"label":"§ 32","id":"NOR40188097","since":"2016-12-06","amended_by":"BGBl. II Nr. 363/2016"} -->
 
 **In-Kraft-Treten**
 § 32. (1) Diese Verordnung tritt mit 22. Dezember 2006 in Kraft.
 (2) § 4 Z 4, § 8 Abs. 5 bis 8, § 9 Abs. 6 bis 8, § 11 samt Überschrift, § 22 Abs. 1 Z 8 bis 10, § 23 samt Überschrift, § 26 samt Überschrift, § 32 Abs. 1, § 34 Z 6 bis 9, die Anlage 1, Anlage 2 Tabelle 2.1.1. samt Überschrift, Anlage 2 Tabelle 2.1.3. samt Überschrift, Anlage 2 Tabelle 2.1.4. samt Überschrift, Anlage 2 Tabelle 2.1.5. samt Überschrift, Anlage 3, Anlage 4, Anlage 6, Anlage 8, Anlage 9 und Anlage 15 in der Fassung der Verordnung 465/2010 treten mit Ablauf des Tages der Kundmachung der genannten Verordnung in Kraft. Gleichzeitig tritt § 22 Abs. 1 Z 8 in der zu diesem Zeitpunkt geltenden Fassung außer Kraft.
+(3) § 6 Z 17, § 8 Abs. 5 und 9, § 11 Abs. 1 Z 2, § 34 Z 9 und 10 sowie die Anlagen 1 und 2 in der Fassung der Verordnung, BGBl. II Nr. 363/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40085599","since":"2006-12-22"} -->
@@ -441,7 +444,7 @@ für den verbleibenden Zeitraum des Beobachtungszyklus statt der überblicksweis
 § 33. Mit dem In-Kraft-Treten dieser Verordnung tritt die Wassergüte-Erhebungsverordnung, BGBl. Nr. 338/1991 in der Fassung BGBl. II Nr. 415/2000, außer Kraft.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40125724","since":"2010-12-24","amended_by":"BGBl. II Nr. 465/2010"} -->
+<!-- {"label":"§ 34","id":"NOR40188098","since":"2016-12-06","amended_by":"BGBl. II Nr. 363/2016"} -->
 
 **Bezugnahme auf Gemeinschaftsrecht**
 § 34. Durch diese Verordnung werden die Vorgaben folgender Rechtsakte der Europäischen Gemeinschaft hinsichtlich der Überwachung des Zustands des Oberflächengewässers, des Zustands des Grundwassers und der Schutzgebiete umgesetzt:
@@ -454,9 +457,10 @@ für den verbleibenden Zeitraum des Beobachtungszyklus statt der überblicksweis
 - 7. die Richtlinie 2006/118/EG des Europäischen Parlaments und des Rates vom 12. Dezember 2006 zum Schutz des Grundwassers vor Verschmutzung und Verschlechterung, Abl. L 372 vom 27. Dezember 2006, S 19, berichtigt durch ABl. Nr. L 53 vom 22.02.2007 S. 30, und ABl. Nr. L 139 vom 31.05.2007 S. 39;
 - 8. Richtlinie 2008/105/EG des Europäischen Parlaments uns des Rates vom 16. Dezember 2008 über Umweltqualitätsnormen im Bereich der Wasserpolitik und zur Änderung und anschließenden Aufhebung der Richtlinien des Rates 82/176/EWG, 83/513/EWG, 84/156/EWG, 84/491/EWG und 86/280/EWG sowie zur Änderung der Richtlinie 2000/60/EG, ABl. L 348 vom 24.12.2008 S. 84;
 - 9. Richtlinie 2009/90/EG der Kommission vom 31. Juli 2009 zur Festlegung technischer Spezifikationen für die chemische Analyse und die Überwachung des Gewässerzustands gemäß der Richtlinie 2000/60/EG des Europäischen Parlaments und des Rates, ABl. L 201 vom 01.08.2009 S. 36.
+- 10. Richtlinie 2013/39/EU zur Änderung der Richtlinien 2000/60/EG und 2008/105/EG in Bezug auf prioritäre Stoffe im Bereich der Wasserpolitik, ABl. Nr. L 226 vom 24. August 2013.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40125725","since":"2010-12-24","amended_by":"BGBl. II Nr. 465/2010"} -->
+<!-- {"label":"Anl. 1","id":"NOR40188099","since":"2016-12-06","amended_by":"BGBl. II Nr. 363/2016"} -->
 
 **Anlage 1**
 **Messnetz für die überblicksweise Überwachung**
@@ -492,7 +496,7 @@ für den verbleibenden Zeitraum des Beobachtungszyklus statt der überblicksweis
 | FW30900217 | Oberloiben* | Donau | 562181 | 501145 | x |
 | FW30900227 | uh.Traismauer | Traisen | 581183 | 499276 | x |
 | FW31000067 | Grunddorf | Kamp | 575713 | 504097 | x |
-| FW31000137 | Mannswörth | Schwe-chat | 637773 | 476509 | x |
+| FW31000137 | Mannswörth | Schwechat | 637773 | 476509 | x |
 | FW31000177 | Fischamend | Fischa | 643825 | 474141 | x |
 | FW31000187 | Wildungsmauer* | Donau | 658265 | 474351 | x |
 | FW31000247 | Absdorf uh. ARA | Schmida | 596910 | 503718 | x |
@@ -503,12 +507,12 @@ für den verbleibenden Zeitraum des Beobachtungszyklus statt der überblicksweis
 | FW31100057 | Hohenau* | March | 665475 | 528657 | x |
 | FW31100077 | Marchegg* | March | 665822 | 492899 | x |
 | FW31100127 | oh. Neusiedl/Zaya | Zaya | 654744 | 528426 | x |
-| FW31100167 | Wulzeshofen/ oh. Pulkau-mündung* | Thaya | 621256 | 541560 | x |
+| FW31100167 | Wulzeshofen/ oh. Pulkaumündung* | Thaya | 621256 | 541560 | x |
 | FW31100187 | Pernhofen oh. Jungbunzlauer* | Pulkau | 616054 | 539588 | x |
 | FW40502017 | Braunau* | Inn | 377856 | 484710 | x |
 | FW40502037 | Ingling* | Inn | 407809 | 516998 | x |
 | FW40505037 | Antiesenhofen | Antiesen | 405499 | 494372 | x |
-| FW40607017 | Jochenstein * | Donau | 427305 | 513577 | x |
+| FW40607017 | Jochenstein * ** | Donau | 427305 | 513577 | x |
 | FW40619016 | Pfaffing | Aschach | 448788 | 495549 | x |
 | FW40709117 | Ebelsberg | Traun | 473679 | 483669 | x |
 | FW40710047 | Fischerau | Ager | 438339 | 465379 | x |
@@ -524,7 +528,7 @@ für den verbleibenden Zeitraum des Beobachtungszyklus statt der überblicksweis
 | FW54110087 | Oberndorf* | Salzach | 369760 | 449017 | x |
 | FW54110117 | Salzburg* | Saalach | 375288 | 439328 | x |
 | FW55010057 | Kendlbruck | Mur | 441507 | 352368 | x |
-| FW60800376 | Gesäuseein-gang | Enns | 486078 | 409827 | x |
+| FW60800376 | Gesäuseeingang | Enns | 486078 | 409827 | x |
 | FW61300327 | Fürstenfeld | Feistritz | 610848 | 352711 | x |
 | FW61300337 | Altenmarkt/ Fürstenfeld | Lafnitz | 609144 | 356677 | x |
 | FW61400127 | Kalsdorf | Mur | 564024 | 343158 | x |
@@ -554,10 +558,160 @@ für den verbleibenden Zeitraum des Beobachtungszyklus statt der überblicksweis
 - ** Messstellen zur Trendermittlung in Sedimenten und/oder Fischen
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40125726","since":"2010-12-24","amended_by":"BGBl. II Nr. 465/2010"} -->
+<!-- {"label":"Anl. 2","id":"NOR40188100","since":"2016-12-06","amended_by":"BGBl. II Nr. 363/2016"} -->
 
 **Anlage 2**
-(Anm.: Anlage und die Änderung, BGBl. II Nr. 465/2010, sind als PDF dokumentiert.)
+(Anm.: Anlage und die Änderung, BGBl. II Nr. 465/2010, sind als PDF dokumentiert.
+Die Novellierungsanweisungen Z 8 bis 10 der Novelle BGBl. II Nr. 363/2016 konnten nicht eingearbeitet werden und lauten:
+8. In Anlage 2 lautet die Tabelle 2.1.2.:
+**„2.1.2. Parameterblock – Nicht synthetische Schadstoffe (Metalle)**
+umfasst die nicht-synthetischen prioritären Stoffe und die nicht-synthetischen sonstigen relevanten Schadstoffe.
+| Überwachungszeitraum der überblicksweisen Überwachung | Überwa-chungszeit-raum der operativen Überwa-chung | Matrix (Biota-Taxon) | Über-wachungs-frequenz |
+| Qualitätskomponente | Erst-beobach-tung | Wiederholungs-beobachtung |
+| 1. Prioritäre Stoffe |
+| Blei gesamt + gelöst | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung für die Dauer eines Jahres | 1 Jahr | Wasser | 1x / Monat |
+| Cadmium gesamt + gelöst | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung für die Dauer eines Jahres | 1 Jahr | Wasser | 1x / Monat |
+| Nickel gesamt + gelöst | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung für die Dauer eines Jahres | 1 Jahr | Wasser | 1x / Monat |
+| Quecksilber gesamt + gelöst | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung für die Dauer eines Jahres | 1 Jahr | Biota (Fische) und/oder Wasser 1) | Biota -1x / Jahr Wasser – 1x/Monat |
+| 2. Sonstige |
+| Aluminium gesamt + gelöst | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung für die Dauer eines Jahres | 1 Jahr | Wasser | 1x / Monat |
+| Arsen gesamt + gelöst | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung für die Dauer eines Jahres | 1 Jahr | Wasser | 1x / Monat |
+| Chrom gesamt + gelöst | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung für die Dauer eines Jahres | 1 Jahr | Wasser | 1x / Monat |
+| Eisen gesamt + gelöst | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung für die Dauer eines Jahres | 1 Jahr | Wasser | 1x / Monat |
+| Kupfer gesamt + gelöst | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung für die Dauer eines Jahres | 1 Jahr | Wasser | 1x / Monat |
+| Mangan gesamt + gelöst | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung für die Dauer eines Jahres | 1 Jahr | Wasser | 1x / Monat |
+| Selen gelöst Auswahl gemäß § 8 Abs. 3 | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Silber gelöst Auswahl gemäß § 8 Abs. 3 | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Zink gesamt + gelöst | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung für die Dauer eines Jahres | 1 Jahr | Wasser | 1x / Monat |
+- 1) Die Matrix Wasser ist in folgenden Fällen zu untersuchen:
+  - a) Überblicksweise Überwachung – Erst- und Wiederholungsbeobachtung,
+  - b) in Wasserkörpern ohne geeignetes Biota Taxon,
+  - c) wenn der Parameter unter Berücksichtigung der Vorgaben der EU-RL 2009/90/EG zur Festlegung technischer Spezifikationen für die chemische Analyse und die Überwachung des Gewässerzustandes gemäß RL 2000/60/EG mit ausreichender Sicherheit erfasst werden kann und somit Wahlfreiheit bezüglich der zu untersuchenden Matrix besteht oder
+  - d) bei einem Risiko der Überschreitung der zulässigen Höchstkonzentration-Umweltqualitätsnorm“
+9. In Anlage 2 lautet die Tabelle 2.1.4 wie folgt:
+**„2.1.4. Parameterblock – Synthetische Schadstoffe**
+umfasst die synthetischen prioritären Stoffe und die synthetischen sonstigen relevanten Schadstoffe
+| Überwachungszeitraum der überblicksweisen Überwachung | Überwa-chungszeitraum der operativen Überwa-chung | Matrix (Biota-Taxon) | Über-wachungs-frequenz |
+| Qualitätskomponente | Erstbeo-bachtung | Wiederholungs-beobachtung |
+| 1. Prioritäre Stoffe (Auswahl gemäß § 8 Abs.3) |
+| Alachlor | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Anthracen | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Atrazin | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Benzol | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Bromierte Diphenylether: Pentabromierte Diphenylether (Summe) | 1 Jahr | - | 1 Jahr | Biota (Fische) und/oder Wasser 1) | Biota -1x / Jahr Wasser – 1x /Monat |
+| C10-C13 | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Chlorfenvinphos | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Chlorpyrifos | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| 1,2-Dichlorethan | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Dichlormethan | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Di-(2-ethyl-hexyphthalat (DEHP) | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Diuron | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Endosulfan (Summe) | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Fluoranthen | 1 Jahr | - | 1 Jahr | Biota (Weichtiere) und/oder Wasser 1) | Biota -1x / Jahr Wasser – 1x/Monat |
+| Hexachlorbenzol | 1 Jahr | - | 1 Jahr | Biota (Fische) und/oder Wasser 1) | Biota -1x / Jahr Wasser – 1x/Monat |
+| Hexachlorbutadien | 1 Jahr | - | 1 Jahr | Biota (Fische) und/oder Wasser 1) | Biota -1x / Jahr Wasser – 1x/Monat |
+| Hexachlorcyclohexan | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Isoproturon | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Naphthalin | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Nonylphenol (4-Nonylphenol) | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Octylphenol ((4-(1,1’,3,3’-Tetra-methylbutyl)phenol)) | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Pentachlorbenzol | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Pentachlorphenol | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Polyzyklische aromatische Kohlenwasserstoffe (PAK) |
+| Benzo(a)pyren | 1 Jahr | - | 1 Jahr | Biota (Weichtiere) und/oder Wasser 1) | Biota -1x / Jahr Wasser – 1x/Monat |
+| Benzo(b)fluoranthen | 1 Jahr | - | 1 Jahr | Wasser1) | 1x / Monat |
+| Benzo(k)fluoranthen | 1 Jahr | - | 1 Jahr | Wasser1) | 1x / Monat |
+| Benzo(g,h,i)-perylen | 1 Jahr | - | 1 Jahr | Wasser1) | 1x / Monat |
+| Simazin | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Tributylzinnverbindungen (als Kation) | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Trichlorbenzole | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Trichlormethan | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Trifluralin | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Dicofol | 1 Jahr | - | 1 Jahr | Biota (Fische) und/oder Wasser 1) | Biota -1x / Jahr Wasser – 1x/Monat |
+| Perfluoroktansulfonsäure und ihre Derivate | 1 Jahr | - | 1 Jahr | Biota (Fische) und/oder Wasser 1) | Biota -1x / Jahr Wasser – 1x/Monat |
+| Quinoxyfen | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Dioxine und dioxinähnliche Verbindungen | 1 Jahr | - | 1 Jahr | Biota (Fische oder Weichtiere) | Biota -1x / Jahr |
+| Aclonifen | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Bifenox | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Cybutryn | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Cypermethrin | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Dichlorvos | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Hexabromcyclododecan | 1 Jahr | - | 1 Jahr | Biota (Fische) und/oder Wasser 1) | Biota -1x / Jahr Wasser – 1x/Monat |
+| Heptachlor und Heptachlorepoxid | 1 Jahr | - | 1 Jahr | Biota (Fische) und/oder Wasser 1) | Biota -1x / Jahr Wasser – 1x/Monat |
+| Terbutryn | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| 2. Sonstige |
+| AOX (als Chlor) | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Aldrin | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Benzidin | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Benzylchlorid | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Bisphenol A | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Chlordan (Summe) | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Chloressigsäure | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Cyanid (leicht freisetzbar, als CN) | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| DDT | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Deltamethrin | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Dibutylzinnverbindungen (als Kation) | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| 1,2-Dichlorethen | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| 2,4-Dichlorphenol | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| 2,5-Dichlorphenol | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| 1,3-Dichlor-2-propanol | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Dieldrin | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Dimethylamin | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| EDTA (als H3 EDTA) | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Endrin | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Ethylbenzol | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Fluorid | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Isodrin | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Isopropylbenzol | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| LAS | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Methoxychlor (Summe) | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Mevinphos (Summe) | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Nitrilotriessigsäure (als H3NTA) | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Omethoat | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Pentachlornitrobenzol | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Phenolindex (als Phenol) | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Phosalon | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| POX (als Chlor) | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Schwefelwasserstoff (als H2S) | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Sebuthylazin | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Summe Kohlenwasserstoffe (Summe KW) | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Tetrabutylzinn | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Tetrachlorethylen | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Trichlorethylen | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Tetrachlorkohlenstoff | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Trichlorfon | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Triphenylzinnverbindungen (als Kation) | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+| Xylole (Summe) | 1 Jahr | - | 1 Jahr | Wasser | 1x / Monat |
+- 1) Die Matrix Wasser ist in folgenden Fällen zu untersuchen:
+  - a) in Wasserkörpern ohne geeignetes Biota Taxon,
+  - b) wenn der Parameter unter Berücksichtigung der Vorgaben der EU-RL 2009/90/EG zur Festlegung technischer Spezifikationen für die chemische Analyse und die Überwachung des Gewässerzustandes gemäß RL 2000/60/EG mit ausreichender Sicherheit erfasst werden kann und somit Wahlfreiheit bezüglich der zu untersuchenden Matrix besteht oder
+  - c) bei einem Risiko der Überschreitung der zulässigen Höchstkonzentration-Umweltqualitätsnorm“
+10. .In Anlage 2 lautet die Tabelle 2.1.5 wie folgt:
+**„2.1.5. Parameterblock – Prioritäre Schadstoffe in Fischen oder Sediment**
+umfasst die prioritären Stoffe, die dazu neigen sich in Sedimenten und/oder Biota anzusammeln
+| Überwachungszeitraum | Überwa-chung in Sedimenten | Überwachung in Fischen |
+| Qualitätskomponente | Erst-beobachtung | Wiederholungs-beobachtung |
+| Anthracen | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung | 1x/Jahr |
+| Blei | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung | 1x/Jahr |
+| Bromierte Diphenylether: Pentabromierte Diphenylether (Summe) 1) | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung | 1x/Jahr |
+| Cadmium | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung | 1x/Jahr |
+| C10-C13 | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung | 1x/Jahr |
+| Di-(2-ethyl-hexyphthalat (DEHP) | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung | 1x/Jahr |
+| Fluoranthen | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung | 1x/Jahr |
+| Hexachlorbenzol | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung | 1x/Jahr |
+| Hexachlorbutadien | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung | 1x/Jahr |
+| Hexachlorcyclohexan | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung | 1x/Jahr |
+| Pentachlorbenzol | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung | 1x/Jahr |
+| Polyaromatische Kohlenwasserstoffe (PAK) 1) Benzo(a)pyren, Benzo(b)fluoranthen Benzo(k)fluoranthen Benzo(g,h,i)-perylen Indeno(1,2,3-cd)-pyren | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung | 1x/Jahr |
+| Quecksilber 1) | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung | 1x/Jahr |
+| Tributylzinnverbindungen (als Kation) 1) | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung | 1x/Jahr |
+| Dicofol | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung | 1x/Jahr |
+| Perfluoroktansulfonsäure und ihre Derivate 1) | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung | 1x/Jahr |
+| Quinoxyfen | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung | 1x/Jahr |
+| Dioxine und dioxinähnliche Verbindungen 1) | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung | 1x/Jahr |
+| Hexabromcyclododecan 1) | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung | 1x/Jahr |
+| Heptachlor und Heptachlorepoxid 1) | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung | 1x/Jahr |
+- 1) Stoff verhält sich wie ubiquitäre, persistente, bioakkumulierbare und toxische Stoffe.“)
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40125727","since":"2010-12-24"} -->
