@@ -280,7 +280,7 @@ Der Betrieb einer öffentlichen Apotheke, welche nicht auf einem Realrechte beru
 Im Konzessionsbescheid ist als Standort der Apotheke eine Gemeinde, eine Ortschaft, ein Stadtbezirk oder ein Teil eines solchen Gebietes zu bestimmen. Bei Apotheken, welche schon früher betrieben worden sind, ist der bisherige Standort aufrecht zu erhalten. Die Konzession hat nur für den Standort Geltung.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40180739","since":"2016-06-03","amended_by":"BGBl. I Nr. 30/2016"} -->
+<!-- {"label":"§ 10","id":"NOR40188120","since":"2016-12-07","amended_by":"BGBl. I Nr. 103/2016"} -->
 
 **Sachliche Voraussetzungen der Konzessionserteilung**
 § 10. (1) Die Konzession für eine neu zu errichtende öffentliche Apotheke ist zu erteilen, wenn
@@ -298,7 +298,7 @@ Im Konzessionsbescheid ist als Standort der Apotheke eine Gemeinde, eine Ortscha
 (4) Zu versorgende Personen gemäß Abs. 2 Z 3 sind die ständigen Einwohner aus einem Umkreis von vier Straßenkilometern von der Betriebsstätte der bestehenden öffentlichen Apotheke, die auf Grund der örtlichen Verhältnisse aus dieser bestehenden öffentlichen Apotheke weiterhin zu versorgen sein werden.
 (5) Beträgt die Zahl der ständigen Einwohner im Sinne des Abs. 4 weniger als 5 500, so sind die auf Grund der Beschäftigung, der Inanspruchnahme von Einrichtungen und des Verkehrs in diesem Gebiet zu versorgenden Personen bei der Bedarfsfeststellung zu berücksichtigten.
 (6) Die Entfernung gemäß Abs. 2 Z 2 darf ausnahmsweise unterschritten werden, wenn es besondere örtliche Verhältnisse im Interesse einer ordnungsgemäßen Arzneimittelversorgung der Bevölkerung dringend gebieten.
-(6a) Die Zahl der von der Betriebsstätte einer oder mehrerer der umliegenden bestehenden öffentlichen Apotheken aus weiterhin zu versorgenden Personen gemäß Abs. 2 Z 3 ist zu unterschreiten, wenn es in ländlichen und abgelegenen Regionen auf Grund besonderer örtlicher Verhältnisse im Interesse einer ordnungsgemäßen Arzneimittelversorgung der Bevölkerung unter Berücksichtigung des Versorgungsangebots durch bestehende Apotheken einschließlich Filialapotheken und ärztlichen Hausapotheken dringend erforderlich ist.
+(6a) Die Zahl der von der Betriebsstätte einer oder mehrerer der umliegenden bestehenden öffentlichen Apotheken aus weiterhin zu versorgenden Personen gemäß Abs. 2 Z 3 ist zu unterschreiten, wenn es auf Grund besonderer örtlicher Verhältnisse im Interesse einer ordnungsgemäßen Arzneimittelversorgung der Bevölkerung unter Berücksichtigung des Versorgungsangebots durch bestehende Apotheken einschließlich Filialapotheken und ärztlichen Hausapotheken geboten ist.
 (7) Zur Frage des Bedarfes an einer neu zu errichtenden öffentlichen Apotheke ist ein Gutachten der Österreichischen Apothekerkammer einzuholen. Soweit gemäß § 29 Abs. 3 und 4 Ärzte betroffen sind, ist auch ein Gutachten der Österreichischen Ärztekammer einzuholen.
 (8) Als bestehende Apotheken im Sinne des Abs. 2 Z 2 und 3 gelten auch alle nach der Kundmachung BGBl. I Nr. 53/1998 rechtskräftig erteilten Konzessionen zur Errichtung einer öffentlichen Apotheke.
 
