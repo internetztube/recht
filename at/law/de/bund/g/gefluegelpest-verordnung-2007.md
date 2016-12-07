@@ -852,7 +852,7 @@ zu erfolgen.
 - 2. die Geflügelpest-Biosicherheitsverordnung 2006, BGBl. II Nr. 189/2006, idF BGBl. II Nr. 211/2006.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40188062","since":"2016-12-03","amended_by":"BGBl. II Nr. 361/2016"} -->
+<!-- {"label":"Anl. 1","id":"NOR40188313","since":"2016-12-07","amended_by":"BGBl. II Nr. 368/2016"} -->
 
 **Anlage 1**
 **Gebiete mit erhöhtem Geflügelpest-Risiko**
@@ -896,35 +896,9 @@ sowie die Gemeinden:
 - 19. Vichtenstein
 - 20. Wernstein am Inn
 **E. Salzburg**
-Die Gemeinden:
-- 1. Anthering
-- 2. Bergheim
-- 3. Berndorf bei Salzburg
-- 4. Bürmoos
-- 5. Dorfbeuern
-- 6. Elixhausen
-- 7. Eugendorf
-- 8. Faistenau
-- 9. Fuschl am See
-- 10. Göming
-- 11. Henndorf am Wallersee
-- 12. Hintersee
-- 13. Hof bei Salzburg
-- 14. Köstendorf
-- 15. Lamprechtshausen
-- 16. Mattsee
-- 17. Neumarkt am Wallersee
-- 18. Nußdorf am Haunsberg
-- 19. Oberndorf bei Salzburg
-- 20. Obertrum am See
-- 21. Schleedorf
-- 22. Seeham
-- 23. Seekirchen am Wallersee
-- 24. St. Georgen bei Salzburg
-- 25. St. Gilgen
-- 26. Straßwalchen
-- 27. Strobl
-- 28. Thalgau
+Die Bezirke:
+- 1. Salzburg Stadt
+- 2. Salzburg-Umgebung
 **F. Steiermark**
 Die Gemeinden:
 - 1. Altaussee
