@@ -3893,7 +3893,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40185728","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 100","id":"NOR40216157","since":"2016-12-07","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
@@ -4147,9 +4147,10 @@ Der bisherige § 92b tritt mit 1. September 2015 außer Kraft. Personen, die wä
 (70) In der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 treten in Kraft:
 - 1. die § 46 Abs. 4, § 90k und § 91f sowie der Entfall des § 46 Abs. 2 und 5 und der Anlage 1 zu § 26 Abs. 2a Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013 mit 1. September 2015;
 - 2. der Entfall der § 18b, § 82 und § 82a jeweils samt Überschrift mit dem der Kundmachung folgenden Tag; diese Bestimmungen sind in laufenden und künftigen Verfahren nicht mehr anzuwenden;
-- 3. die §§ 19 und 26 samt Überschriften mit dem der Kundmachung folgenden Tag; diese Bestimmungen sind in allen früheren Fassungen in laufenden und künftigen Verfahren nicht mehr anzuwenden;
+- 3. die §§ 19 und 26 samt Überschriften mit 12. Februar 2015,
 - 4. das Inhaltsverzeichnis, § 4b Abs. 3 Z 2, § 11, § 14 Abs. 1, § 15 samt Überschrift, § 22 Abs. 2, § 25 Abs. 5, § 30 Abs. 5 Z 3, § 39 Abs. 3, § 41 Abs. 1, § 42 Abs. 1, § 42e Abs. 1, § 47e, § 61, § 66 Abs. 3, § 71 Abs. 1 und 2, § 72 Abs. 1 und 2 und § 94a samt Überschriften sowie der Entfall der § 3 Abs. 3, § 14 Abs. 2, § 15 Abs. 2 Z 1 und Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013, § 26 Abs. 2 Z 5a, 6 und 8 lit b in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013, § 26 Abs. 2a Z 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013, § 71 Abs. 3, § 77 samt Überschrift, § 80a samt Überschrift, § 89 Abs. 5 dritter Satz und der Anlage zu § 26 Abs. 2a Z 6 mit dem der Kundmachung folgenden Tag.
 Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 angeführten Monatsentgelte sowie die in Eurobeträgen angeführten Zulagen und Vergütungen sind auf die nach § 94a übergeleiteten Vertragsbediensteten, auf die am 11. Februar 2015 im Dienstverhältnis befindlichen Vertragsbediensteten, deren Besoldungsdienstalter nach § 26 bemessen wird, sowie auf die am 11. Februar 2015 im Ausbildungsverhältnis befindlichen Verwaltungspraktikantinnen und Verwaltungspraktikanten erst ab 1. März 2015 anzuwenden.
+(Anm.: Abs. 70a und 70b aufgehoben durch Art. 3 Z 8, BGBl. I Nr. 58/2019)
 (71) § 73 Abs. 3a und 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 tritt mit 1. Jänner 2015 in Kraft und mit Ablauf des 31. Dezember 2015 außer Kraft.
 (72) In der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015 treten in Kraft:
 - 1. § 84 Abs. 1 Z 2a mit 1. Oktober 2013,
