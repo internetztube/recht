@@ -5690,7 +5690,7 @@ mit 1. Jänner 2016 um 1,3 v.H. und werden sodann kaufmännisch auf ganze Cent g
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40185695","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 175","id":"NOR40215743","since":"2016-12-07","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -6069,8 +6069,9 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 (79) In der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 treten in Kraft:
 - 1. § 170a samt Überschrift mit 1. März 2015,
 - 2. der Entfall der § 7a, § 113 und § 113a samt Überschriften mit dem der Kundmachung folgenden Tag; diese Bestimmungen sind in laufenden und künftigen Verfahren nicht mehr anzuwenden,
-- 3. § 8 samt Überschrift, § 10 Abs. 2 und § 12 samt Überschrift mit dem der Kundmachung folgenden Tag; diese Bestimmungen sind in allen früheren Fassungen in laufenden und künftigen Verfahren nicht mehr anzuwenden,
+- 3. die §§ 8 und 12 samt Überschriften mit 12. Februar 2015,
 - 4. § 3 Abs. 4, § 12a samt Überschrift, § 15 Abs. 3 Z 2 und 3, § 17 Abs. 4, § 20c samt Überschrift, § 23 Abs. 4, § 27 Abs. 2a, § 28 Abs. 1 und 3, § 29 Abs. 1 und 2, § 30 Abs. 2, § 40a Abs. 4, § 48a Abs. 1, § 49a Abs. 3, § 49b, § 50 Abs. 1 bis 3, § 51 Abs. 2, § 51a Abs. 2, § 52 Abs. 8, § 55 Abs. 1, § 56, § 57 Abs. 2, § 58 Abs. 6, § 59 Abs. 11 und 12, § 60 Abs. 1, § 63b Abs. 1 und 3, § 63c, § 72, § 73 Abs. 1 und 2, § 74 Abs. 2, § 75 Abs. 1, § 75 Abs. 1a, § 82 Abs. 1, 2 und 4, § 82a Abs. 1, § 82b Abs. 4, § 83a Abs. 3, § 83c, § 85 Abs. 1, § 86 Abs. 1 und 2, § 89 Abs. 1, § 91 Abs. 2, § 92 Abs. 1 und 1a, § 100 Abs. 8, § 103 Abs. 2, § 104 Abs. 1 und 2, § 105 Abs. 1 und 2, § 109 Abs. 1, § 110 samt Überschrift, § 112 Abs. 1, § 117a Abs. 2, § 117b Abs. 1 und 2, § 117c Abs. 1, § 118 Abs. 3 bis 5, § 119 samt Überschrift, § 121 Abs. 3 und 7, § 139 und der Unterabschnitt J samt Überschriften sowie der Entfall der § 28 Abs. 2, § 40 samt Überschrift, § 48a Abs. 2, § 55 Abs. 2, § 72 Abs. 2, § 84, § 85 Abs. 2, § 89 Abs. 2, § 102 samt Überschrift, § 103 Abs. 4, § 107 samt Überschrift, § 109 Abs. 2, § 112k samt Überschrift, § 114 samt Überschrift, § 117a Abs. 3, § 128 samt Überschrift mit dem der Kundmachung folgenden Tag. Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 angeführten Gehälter sowie die in Eurobeträgen angeführten Zulagen und Vergütungen sind auf die übergeleiteten Beamtinnen und Beamten sowie auf die am 11. Februar 2015 im Dienststand befindlichen Beamtinnen und Beamten, deren Besoldungsdienstalter nach § 12 bemessen wird, erst ab 1. März 2015 anzuwenden.
+(Anm.: Abs. 79a und 79b aufgehoben durch Art. 2 Z 8, BGBl. I Nr. 58/2019)
 (80) § 30 Abs. 4a und 4b, § 74 Abs. 4a und 4b und § 91 Abs. 4a und 4b in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 treten mit 1. Jänner 2015 in Kraft und mit Ablauf des 31. Dezember 2015 außer Kraft.
 (81) In der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015 treten in Kraft:
 - 1. § 13e Abs. 7 Z 2 mit 2. August 2004,
@@ -6103,6 +6104,7 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 10. § 20c Abs. 3 Z 1 und 2 sowie § 83a Abs. 1 mit 2. September 2017,
 - 11. § 13e Abs. 9, § 15 Abs. 5 und 5a, § 40a Abs. 4 Z 1 und 3, § 40c Abs. 2 Z 2b, § 53b Abs. 2 Z 2b, § 61e Abs. 2 Z 2 und § 170a Abs. 2 sowie der Entfall des § 40a Abs. 3 Z 2 und 5 mit dem der Kundmachung folgenden Tag.
 (85) § 30 Abs. 4a und 4b, § 74 Abs. 4a und 4b und § 91 Abs. 4a und 4b in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2016 treten mit 1. Jänner 2017 in Kraft und mit Ablauf des 31. Dezember 2017 außer Kraft.
+(86) § 169c Abs. 2a bis 2c in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2016 treten mit 12. Februar 2015 in Kraft.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
