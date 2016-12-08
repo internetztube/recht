@@ -322,6 +322,13 @@ gemäß BGBl. II Nr. 188/2017 ab 13.7.2017 1,03 Euro
 gemäß BGBl. II Nr. 131/2022 ab 1.4.2022 1,15 Euro
 gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,28 Euro)
 
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR40188306","since":"2016-12-08","amended_by":"BGBl. I Nr. 106/2016"} -->
+
+§ 25a. (1) Für die mit der Durchführung der Wiederholung des zweiten Wahlganges der Bundespräsidentenwahl 2016 verbundenen Kosten hat der Bund an die Gemeinden eine Pauschalentschädigung in der Höhe von 0,86 Euro pro wahlberechtigter Person zu leisten und hierzu an die Landeshauptmänner anzuweisen.
+(2) Für die mit der Verschiebung der Durchführung der Wiederholung des zweiten Wahlganges der Bundespräsidentenwahl 2016 verbundenen Kosten hat der Bund an die Gemeinden eine Pauschalentschädigung in der Höhe von 0,63 Euro pro wahlberechtigter Person zu leisten und hierzu an die Landeshauptmänner anzuweisen.
+(3) Zum Zeitpunkt, zu dem an einen Landeshauptmann Pauschalentschädigungen gemäß den Abs. 1 und 2 angewiesen werden, sind die Pauschalentschädigungen gemäß Abs. 1 durch das jeweilige Land vor Weiterleitung an die Gemeinden zu verdoppeln. Der Landeshauptmann hat die Pauschalentschädigungen sodann an die Gemeinden in seinem Land weiterzuleiten.
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12007277","since":"1971-02-25"} -->
 
@@ -352,7 +359,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,28 Euro)
 (2) (Verfassungsbestimmung) Mit der Vollziehung des § 24a Abs. 9 bis 15 ist die Bundesregierung betraut.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40180736","since":"2016-06-03","amended_by":"BGBl. I Nr. 32/2016"} -->
+<!-- {"label":"§ 28","id":"NOR40188304","since":"2016-12-08","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 § 28. (1) Die §§ 3 Abs. 1 und 3, 5 Abs. 2, 5a, 7, 8 Abs. 3 bis 5, 9 Abs. 1 (Anm.: fehlt Abs. 3), 10, 10a, 11 Abs. 1 (Anm.: richtig Abs. 2) und 3 bis 8, 12 Abs. 3 bis 5, 13 Abs. 1 und 3, 14, 15, 16 Abs. 1, 5 und 6, 17 bis 19, 24 Abs. 1 und 27 sowie die Anlagen 1, 4, 5 und 6 (Anm.: fehlt Anlage 7) in der Fassung des Bundesgesetzes BGBl. I Nr. 159/1998 treten am 1. Jänner 1999 in Kraft.
 (2) Die §§ 7 Abs. 9, 11 Abs. 7 und 23 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
@@ -364,6 +371,9 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,28 Euro)
 (8) § 5 Abs. 2 in der Fassung BGBl. I Nr. 115/2013 tritt mit 1. Jänner 2014 in Kraft.
 (9) Die §§ 5a Abs. 4 und 6, 7 Abs. 8, 10 Abs. 1, 3, 5, 6 und 7, 14 Abs. 3, 14a, 15 Abs. 2, 19 Abs. 2 und 28 Abs. 9 sowie die Anlagen 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2015 treten mit 1. Jänner 2016 in Kraft.
 (10) § 8 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2016 tritt mit 1. Jänner 2017 in Kraft.
+(11) § 5a Abs. 9, § 10 Abs. 6 sowie § 14a Abs. 1 in der Fassung BGBl. I Nr. 106/2016 treten mit 1. Jänner 2017 in Kraft.
+(12) § 5 Abs. 2, § 5a Abs. 5, 8, 13 und 15 sowie § 7 Abs. 5 in der Fassung BGBl. I Nr. 106/2016 treten mit 1. Jänner 2018 in Kraft.
+(13) § 25a in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2016 tritt mit 31. Dezember 2017 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40116325","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->

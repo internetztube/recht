@@ -280,7 +280,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (2) Der Ausschluss vom Wahlrecht beginnt mit Rechtskraft des Urteils und endet, sobald die Strafe vollstreckt ist und mit Freiheitsentziehung verbundene vorbeugende Maßnahmen vollzogen oder weggefallen sind; ist die Strafe nur durch Anrechnung einer Vorhaft verbüßt worden, so endet der Ausschluss mit Rechtskraft des Urteils. Fällt das Ende des Ausschlusses vom Wahlrecht in die Zeit nach dem Stichtag, so kann bis zum Ende des Einsichtszeitraums (§ 25 Abs. 1) die Aufnahme in das Wählerverzeichnis begehrt werden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40045235","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
+<!-- {"label":"§ 23","id":"NOR40188337","since":"2016-12-08","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **3. Abschnitt**
 **Erfassung der Wahlberechtigten**
@@ -288,7 +288,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 § 23. (1) Die Wahlberechtigten (§ 21 Abs. 1) sind in Wählerverzeichnisse einzutragen. Für die Wählerverzeichnisse ist das Muster in Anlage 2 zu verwenden.
 (2) Die Anlegung der Wählerverzeichnisse obliegt den Gemeinden im übertragenen Wirkungsbereich des Bundes.
 (3) Die Wählerverzeichnisse sind von den Gemeinden unter Bedachtnahme auf § 21 Abs. 1 auf Grund der Wählerevidenz anzulegen.
-(4) Die Wählerverzeichnisse sind in Gemeinden, die nicht in Wahlsprengel eingeteilt sind, nach dem Namensalphabet der Wahl- und Stimmberechtigten, wenn aber eine Gemeinde in Wahlsprengel eingeteilt ist, nach Wahlsprengeln und gegebenenfalls nach Ortschaften, Straßen und Hausnummern anzulegen.
+(4) Die Wählerverzeichnisse sind in den Gemeinden, die nicht in Wahlsprengel eingeteilt sind, nach dem Namensalphabet der Wahl- und Stimmberechtigten, wenn aber eine Gemeinde in Wahlsprengel eingeteilt ist, nach Wahlsprengeln und gegebenenfalls nach Ortschaften, Straßen und Hausnummern anzulegen.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12016990","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
@@ -317,9 +317,9 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (2) Solche Kundmachungen können auch in anderen Gemeinden angeschlagen werden, sie sind jedenfalls anzuschlagen, wenn es die zuständige Bezirkshauptmannschaft, in Städten mit eigenem Statut der Landeshauptmann, anordnet.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40152560","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"§ 27","id":"NOR40188339","since":"2016-12-08","amended_by":"BGBl. I Nr. 106/2016"} -->
 
-**Ausfolgung von Abschriften an die Parteien**
+**Ausfolgung von Ausdrucken des Wählerverzeichnisses an die Parteien**
 § 27. (1) Die Gemeinden haben den im Nationalrat vertretenen Parteien sowie anderen Parteien, die sich an der Wahlbewerbung beteiligen wollen, über Verlangen spätestens am ersten Tag der Auflegung des Wählerverzeichnisses Abschriften desselben gegen Ersatz der Kosten auszufolgen.
 (2) Die Antragsteller haben dieses Verlangen spätestens zwei Tage vor der Auflegung des Wählerverzeichnisses zu stellen. Die Anmeldung verpflichtet zur Bezahlung von 50% der beiläufigen Herstellungskosten. Die restlichen Kosten sind beim Bezug der Abschriften zu entrichten.
 (3) Unter denselben Voraussetzungen sind auch allfällige Nachträge zum Wählerverzeichnis auszufolgen.
@@ -1336,7 +1336,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 § 128. Mit der Vollziehung des § 1 Abs. 2 und 3 ist die Bundesregierung, mit der Vollziehung des § 20a Abs. 1, 2, 3 und 8 ist der Bundesminister für europäische und internationale Angelegenheiten, hinsichtlich des Abs. 8 im Einvernehmen mit dem Bundesminister für Inneres, und mit der Vollziehung des § 125 ist der Bundesminister für Finanzen betraut. Mit der Vollziehung der übrigen Bestimmungen ist der Bundesminister für Inneres, hinsichtlich des § 22 im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich der §§ 20a Abs. 4, 39 Abs. 1, 52 Abs. 7, 76 Abs. 3 und 87 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und hinsichtlich des § 60 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung und Sport betraut.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR40180918","since":"2016-06-09","amended_by":"BGBl. I Nr. 41/2016"} -->
+<!-- {"label":"§ 129","id":"NOR40188354","since":"2016-12-08","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Inkrafttreten**
 § 129. (1) Dieses Bundesgesetz tritt mit 1. Mai 1993 in Kraft.
@@ -1355,6 +1355,8 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 (7) § 1 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2014 tritt mit 1. Jänner 2015 in Kraft.
 (8) Die §§ 39 Abs. 1 und 3, 60, 70 Abs. 3, 85 Abs. 2 lit. k, 85 Abs. 3 lit. c, i und k, 85 Abs. 9, 86 Abs. 1, 88, 89, 90 Abs. 1, 2 und 8, 92, 94 Abs. 1 und 3, 95 Abs. 1 und 2, 96, 98 Abs. 2, 99 Abs. 2 lit. d, 100 Abs. 2, 102 Abs. 2, 103 Abs. 2 lit. d, 103 Abs. 3, 105 Abs. 2, 108 Abs. 1, 110 Abs. 1, 120 Abs. 5, 127b samt Überschrift, 129 Abs. 8 sowie die Anlage 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2015 treten mit 1. Jänner 2016 in Kraft.
 (9) § 41 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2011 ist auf bis zum Ablauf des 31. Dezember 2016 mit Vorsatz begangene und von Amts wegen zu verfolgende gerichtlich strafbare Handlungen anzuwenden. § 41 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2016 tritt mit 1. Jänner 2017 in Kraft und ist nur auf nach dem 31. Dezember 2016 mit Vorsatz begangene und von Amts wegen zu verfolgende gerichtlich strafbare Handlungen anzuwenden. § 43 Abs. 1 Z 2, § 46 Abs. 1, § 49 Abs. 6 und § 106 Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2016 treten mit 1. Jänner 2017 in Kraft.
+(10) Die § 3 Abs. 2, § 5 Abs. 3, § 39 Abs. 3 und 6, § 60 Abs. 3 und 4, § 68 Abs. 2, § 90 Abs. 1, § 95 Abs. 1, § 96 Abs. 1 und 2, § 127 sowie die Anlagen 1 und 3 in der Fassung BGBl. I Nr. 106/2016 treten mit 1. Jänner 2017 in Kraft.
+(11) Die § 23 Abs. 1 bis 3, § 25 Abs. 3, § 26 Abs. 3, die Wortfolge „Ausdrucke“ in der Überschrift zu § 27, § 27 Abs. 1 und 4, § 28 Abs. 3, § 31, § 33 samt Überschrift, § 34 Abs. 2, § 36 Abs. 4, § 39 Abs. 2 und 5, § 40 Abs. 1 und 3, § 42 Abs. 4, § 116 Abs. 2 sowie die Anlage 2 in der Fassung BGBl. I Nr. 106/2016 treten mit 1. Jänner 2018 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40143425","since":"2013-01-01","amended_by":"BGBl. I Nr. 106/2012"} -->
