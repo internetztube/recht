@@ -1916,7 +1916,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR40185387","since":"2016-07-31","amended_by":"BGBl. I Nr. 62/2016"} -->
+<!-- {"label":"Art. 151","id":"NOR40188243","since":"2016-12-08","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 Artikel 151. (1) Die Art. 78d und 118 Abs. 8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 565/1991 treten mit 1. Jänner 1992 in Kraft. Am 1. Jänner 1992 vorhandene Wachkörper bleiben in ihrem Bestand unberührt; diese Bestimmung tritt mit 1. Jänner 1992 in Kraft.
 (2) Die Art. 10 Abs. 1 Z 7, 52a, 78a bis 78c, Art. 102 Abs. 2, die Bezeichnungsänderungen im dritten Hauptstück und in Art. 102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 565/1991 treten mit 1. Mai 1993 in Kraft.
@@ -2036,6 +2036,7 @@ Art. 51a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2003 ist bis zum Abla
 (58) Art. 30a in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2014 tritt mit 1. Jänner 2015 in Kraft.
 (59) Art. 142 Abs. 2 lit. i in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2016 tritt mit 1. Jänner 2014 in Kraft. Art. 61 Abs. 1, Art. 68 Abs. 4, Art. 70 Abs. 2, Art. 78 Abs. 2, Art. 101 Abs. 2, Art. 122 Abs. 5, Art. 141 Abs. 1, Art. 142 Abs. 2 lit. b und Art. 148g Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2016 treten mit 1. Jänner 2017 in Kraft. Art. 95 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2016 tritt mit 1. Jänner 2018 in Kraft.
 (59) Art. 10 Abs. 1 Z 11 und Art. 102 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2016 treten mit 1. August 2016 in Kraft.
+(60) Die Art. 23a Abs. 4, Art. 26 Abs. 7, Art. 26a und Art. 41 Abs. 2 in der Fassung BGBl. I Nr. 106/2016 treten mit 1. Jänner 2018 in Kraft; gleichzeitig tritt Art. 26 Abs. 7 außer Kraft.
 
 ## Art. 152
 <!-- {"label":"Art. 152","id":"NOR12013625","since":"1991-11-01","amended_by":"BGBl. Nr. 565/1991"} -->
