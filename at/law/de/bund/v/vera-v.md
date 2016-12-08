@@ -13,10 +13,13 @@ language_status: "official"
 # Vermögens-, Erfolgs- und Risikoausweis-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40175142","since":"2016-03-31","amended_by":"BGBl. II Nr. 301/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40188361","since":"2016-12-08","amended_by":"BGBl. II Nr. 372/2016"} -->
 
 **Vermögensausweis**
-§ 1. (1) Kreditinstitute haben den Vermögensausweis gemäß § 74 Abs. 1 BWG entsprechend den Anlagen A1a, A1b und A1c zu gliedern.
+§ 1. (1) Kreditinstitute haben den Vermögensausweis gemäß § 74 Abs. 1 BWG entsprechend folgender Anlagen zu gliedern:
+- 1. Anlage A1a;
+- 2. Anlage A1b;
+- 3. Anlage A1c;
 (2) Kreditinstitute, die über Zweigstellen in Mitgliedstaaten (§ 10 Abs. 1 BWG) oder über Zweigstellen in Drittländern tätig werden, haben die Meldung gemäß der Anlage A1a zusätzlich bezogen
 - 1. auf das Kreditinstitut einschließlich inländischer Zweigstellen, jedoch unter Ausschluss von Zweigstellen in den Mitgliedstaaten und Drittländern, und
 - 2. auf jeden Mitgliedstaat und jedes Drittland, in dem das Kreditinstitut über eine Zweigstelle tätig wird,
@@ -24,9 +27,10 @@ zu erstatten.
 (3) Kreditinstitute aus Mitgliedstaaten, die in Österreich gemäß § 9 Abs. 1 BWG über eine Zweigstelle tätig werden, haben den Vermögensausweis gemäß § 74 Abs. 1 BWG entsprechend der Anlage A1a zu gliedern.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40175143","since":"2016-03-31","amended_by":"BGBl. II Nr. 301/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40188363","since":"2016-12-08","amended_by":"BGBl. II Nr. 372/2016"} -->
 
-§ 2. Der Vermögensausweis gemäß den Anlagen A1a und A1c ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum sechzehnten Bankarbeitstag des Folgemonats zu übermitteln. Der Vermögensausweis gemäß der Anlage A1b (Beteiligungsmeldung) ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum fünfzehnten Bankarbeitstag des Folgemonats zu übermitteln.
+§ 2. (1) Der Vermögensausweis gemäß den Anlagen A1a und A1c ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum sechzehnten Bankarbeitstag des Folgemonats zu übermitteln.
+(Anm.: Abs. 2 tritt mit 31.12.2016 in Kraft)
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40085467","since":"2007-01-01"} -->
@@ -165,7 +169,7 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 (2) Eine Übermittlung der Meldungen an die FMA ist nur auf deren ausdrückliches Verlangen erforderlich.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40175149","since":"2015-10-08","amended_by":"BGBl. II Nr. 301/2015"} -->
+<!-- {"label":"§ 17","id":"NOR40188550","since":"2016-12-08","amended_by":"BGBl. II Nr. 372/2016"} -->
 
 **Übergangs- und Schlussbestimmungen**
 § 17. (1) Diese Verordnung tritt mit 1. Jänner 2007 in Kraft. § 5 Abs. 1 Z 1 sowie die §§ 7 bis 14, ausgenommen § 9 Abs. 1 Z 4 in Verbindung mit § 10, und § 13 Abs. 1 Z 3 sind erstmalig auf Meldungen zum Stichtag 31. März 2008 anzuwenden.
@@ -181,6 +185,7 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 (11) Die Anlagen C1, C3a, C3c, C3d, E1, E3a und E3d treten mit Ablauf des 30. Juni 2014 außer Kraft; sie sind letztmalig auf Meldungen zum Meldestichtag 30. Juni 2014 anzuwenden.
 (12) Die Anlagen A3e, A3f, F3e und F3f in der Fassung der Verordnung BGBl. II Nr. 343/2014 treten mit 31. Dezember 2014 in Kraft. Die Anlage B1 in der Fassung der Verordnung BGBl. II Nr. 343/2014 tritt mit 1. Jänner 2015 in Kraft und ist erstmals auf Meldungen zum Meldestichtag 31. März 2015 anzuwenden.
 (13) § 6 Abs. 1, § 11 Abs. 1 und § 14b samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 301/2015 treten mit dem der Kundmachung folgenden Tag in Kraft. § 14a samt Überschrift tritt mit 31. Dezember 2015 in Kraft und ist erstmalig auf Meldungen zum Meldestichtag 31. Dezember 2015 anzuwenden. § 1 Abs. 1, § 2 sowie die Anlagen A1a und A1c treten mit 31. März 2016 in Kraft und sind erstmalig auf Meldungen zum Meldestichtag 31. März 2016 anzuwenden. § 5 Abs. 1 Z 1, § 6 Abs. 1 Z 1, § 9 Abs. 1 Z 1 und 3, § 11 Abs. 1 Z 1 und 3, § 13 Abs. 1 Z 1 sowie die Anlagen A3a, B3a, B3c und D3a treten mit Ablauf des 30. Dezember 2015 außer Kraft und sind letztmalig auf Meldungen zum Meldestichtag 30. September 2015 anzuwenden. § 5 Abs. 1 Z 4 und Abs. 2, § 6 Abs. 1 Z 4, § 9 Abs. 1 Z 4, § 11 Abs. 1 Z 4, § 13 Abs. 1 Z 3 sowie die Anlagen A3d, B3d und D3d treten mit Ablauf des 29. September 2016 außer Kraft und sind letztmalig auf Meldungen zum Meldestichtag 30. Juni 2016 anzuwenden.
+(14) § 1 Abs. 1 Z 1 bis 3 in der Fassung der Verordnung BGBl. II Nr. 372/2016 tritt mit dem der Kundmachung folgenden Tag in Kraft. § 1 Abs. 1 Z 4, § 1 Abs. 2, § 2 Abs. 2, § 5 samt Überschrift, § 6 Abs. 1, § 9, § 11 Abs. 1, § 13 Abs. 1, § 14, § 14a samt Überschrift und § 16 sowie die Anlagen A1c, A1d, A3b, A3c, A3e, A3f, B3b, C3b, D3b und E3b treten mit 31. Dezember 2016 in Kraft. § 1 Abs. 1 Z 4, § 2 Abs. 2 sowie die Anlage A1d sind erstmalig auf Meldungen zum Meldestichtag 31. Dezember 2016 anzuwenden, wobei für die erstmalige Meldung zum Meldestichtag 31. Dezember 2016 abweichend von § 2 Abs. 2 gilt, dass die Meldeperiode den 18. September 2016 bis 31. Dezember 2016 umfasst und die Meldung spätestens bis zum zwanzigsten Bankarbeitstag nach dem 30. Juni 2017 zu übermitteln ist. § 2 Abs. 1 tritt mit 31. März 2017 in Kraft. Die Anlagen A1a und B1 treten mit 31. Dezember 2017 in Kraft und sind erstmalig auf den Meldestichtag 31. Dezember 2017 anzuwenden. § 1 Abs. 1 Z 2 sowie die Anlage A1b treten mit Ablauf des 30. März 2017 außer Kraft und sind letztmalig auf Meldungen zum Meldestichtag 31. Dezember 2016 anzuwenden.
 
 ## Anl. 1/1a
 <!-- {"label":"Anl. 1/1a","id":"NOR40175150","since":"2016-03-31","amended_by":"BGBl. II Nr. 301/2015"} -->
