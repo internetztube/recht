@@ -182,7 +182,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 § 19. Mit der Vollziehung des Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 3 im Einvernehmen mit dem Bundesminister für Justiz und hinsichtlich der §§ 5 und 13 Abs. 7 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten betraut. Die Vollziehung des § 16 Abs. 2 fällt in die Zuständigkeit des Bundesministers für Finanzen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40177116","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
+<!-- {"label":"§ 20","id":"NOR40188416","since":"2016-12-08","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Inkrafttreten**
 § 20. (1) Die §§ 7 Abs. 4 und 12 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001, treten mit 1. Jänner 2002 in Kraft.
@@ -195,6 +195,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (8) Die Wortfolge „§ 20. Inkrafttreten“ im Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2012 tritt mit 1. März 2010 in Kraft. Die Wortfolge „§ 18. Übergangsbestimmung“ im Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2012 tritt mit 1. Oktober 2011 in Kraft und mit Ablauf des 31. Dezember 2012 außer Kraft. Die §§ 16 Abs. 1 und 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2012 treten mit 1. April 2012 in Kraft.
 (9) Die Bezeichnung „Berichtigungsanträge“, die Wortfolge „Verständigung der von Berichtigungsanträgen betroffenen Personen“, die Wortfolge „Entscheidung über Berichtigungsanträge“, die Wortfolge „Beschwerden gegen Entscheidungen über Berichtigungsanträge“ und die Wortfolge „Behörden im Einspruchsverfahren“ im Inhaltsverzeichnis, § 4 Abs. 3 bis 7, § 5 Abs. 4, § 6 Abs. 3 (Anm.: richtig: Abs. 2), das Wort „Berichtigungsanträge“ in der Überschrift zu § 7, § 7, die Wortfolge „Verständigung der von Berichtigungsanträgen betroffenen Personen“ in der Überschrift zu § 8, § 8, die Wortfolge „Entscheidung über Berichtigungsanträge“ in der Überschrift zu § 9, § 9, die Wortfolge „Beschwerden gegen Entscheidungen über Berichtigungsanträge“ in der Überschrift zu § 10, § 10, die Wortfolge „Behörden im Berichtigungsverfahren“ (Anm.: richtig: „Behörden im Einspruchsverfahren“) in der Überschrift zu § 11 und § 11 in der Fassung BGBl. I Nr. 115/2013 treten mit 1. Jänner 2014 in Kraft.
 (10) Die §§ 6 Abs. 2, 11 Abs. 1, 13 sowie 20 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2015 treten mit 1. Jänner 2016 in Kraft.
+(11) § 1, § 2 Abs. 1 bis 3 und 8, § 4 Abs. 1 und 5, § 6, § 7 Abs. 1 und 3, § 10 Abs. 3, § 12 Abs. 2, § 13, § 15 Abs. 1 und 2, § 16 Abs. 1 und § 18 in der Fassung BGBl. I Nr. 106/2016 treten mit 1. Jänner 2018 in Kraft. § 15 Abs. 5 in der Fassung BGBl. I Nr. 106/2016 tritt mit 31. Dezember 2017 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40116136","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->

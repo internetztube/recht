@@ -166,7 +166,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 0,86 Euro)
 (3) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40152922","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"§ 21","id":"NOR40188312","since":"2016-12-08","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 § 21. (1) Mit der Vollziehung des § 2 Abs. 2 ist die Bundesregierung, mit der Vollziehung der übrigen Bestimmungen ist der Bundesminister für Inneres betraut; die Vollziehung des § 20 fällt bezüglich der Bundesverwaltungsabgaben in die Zuständigkeit des Bundesministers für Finanzen.
 (2) § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
@@ -176,6 +176,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 0,86 Euro)
 (6) Die §§ 13 Abs. 1 und 19 Abs. 1 und 2 sowie die Anlage 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2011 treten mit 1. Oktober 2011 in Kraft.
 (7) § 1, § 2 Abs. 2, § 18 Abs. 1 und § 20 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2012 treten mit 1. April 2012 in Kraft.
 (8) § 6 Abs. 2 und § 6 Abs. 3 lit. c und die Anlage 3 in der Fassung BGBl. I Nr. 115/2013 treten mit 1. Jänner 2014 in Kraft.
+(9) § 6 und § 20 Abs. 1 in der Fassung BGBl. I Nr. 106/2016 treten mit 1. Jänner 2018 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40129443","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
