@@ -499,7 +499,7 @@ Der Instanzenzug gegen Bescheide des Obmannes des Sanitätsausschusses in Angele
 Verordnungen auf Grund dieses Gesetzes dürfen auch rückwirkend, frühestens jedoch mit 1. Jänner 2014, in Kraft gesetzt werden.
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40017523","since":"2015-11-01","amended_by":"LGBl. Nr. 53/2015"} -->
+<!-- {"label":"§ 47","id":"LBG40018519","since":"2016-12-15","amended_by":"LGBl. Nr. 85/2016"} -->
 
 **§ 47**
 **Inkrafttreten des Gesetzes und Aufhebung älteren Rechtes**
@@ -511,6 +511,9 @@ Verordnungen auf Grund dieses Gesetzes dürfen auch rückwirkend, frühestens je
 - 1. § 25 Abs. 1 und § 36 mit 1. Jänner 2014,
 - 2. § 26 Abs. 1 Z 1 und 2 mit 1. November 2015,
 - 3. § 49 mit 1. Jänner 2016.
+(6) In der Fassung des Gesetzes LGBl. Nr. 85/2016 treten in Kraft:
+- 1. § 26 Abs. 1 mit 1. November 2015,
+- 2. § 12a mit 1. Jänner 2017.
 
 ## § 48
 <!-- {"label":"§ 48","id":"LBG12007434","since":"1996-05-21","amended_by":"LGBl. Nr. 53/1996"} -->
