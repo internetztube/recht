@@ -56,18 +56,20 @@ language_status: "official"
 (2) Fremdwährungspositionen sind unter Zugrundelegung des EuroReferenzkurses der Europäischen Zentralbank (EZB) zum Meldestichtag in Euro umzurechnen. Ist für eine Währung kein EuroReferenzkurs der EZB verfügbar, so sind die Devisenmittelkurse zum Meldestichtag heranzuziehen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40175161","since":"2015-10-08","amended_by":"BGBl. II Nr. 302/2015"} -->
+<!-- {"label":"§ 8","id":"NOR40188660","since":"2016-12-17","amended_by":"BGBl. II Nr. 392/2016"} -->
 
 § 8. (1) Diese Verordnung tritt mit 1. Jänner 2007 in Kraft und ist auf Meldungen zu einem nach dem 31. Dezember 2007 endenden Geschäftsjahr anzuwenden.
 (2) Die Anlagen in der Fassung der Verordnung BGBl. II Nr. 88/2010 treten mit dem der Kundmachung folgenden Tag in Kraft und sind erstmals auf die Meldungen zu einem nach dem 31. Dezember 2009 endenden Geschäftsjahr anzuwenden.
 (3) § 5b in der Fassung der Verordnung BGBl. II Nr. 218/2012 tritt mit 30. Juni 2012 in Kraft und ist auf Meldungen zu einem nach dem 31. Dezember 2011 endenden Geschäftsjahr anzuwenden.
 (4) § 3, § 5a, § 6 Abs. 1 und die Anlagen A1, A3 und B1 in der Fassung der Verordnung BGBl. II Nr. 342/2014 treten mit dem der Kundmachung folgenden Tag in Kraft. Die Anlagen A1, A3 und B1 in der Fassung der Verordnung BGBl. II Nr. 342/2014 sind auf Meldungen zu einem nach dem 30. Dezember 2014 endenden Geschäftsjahr anzuwenden. Die §§ 5 und 5b sowie die Anlage B2 in der Fassung der Verordnung BGBl. II Nr. 218/2012 treten mit Ablauf des 30. Dezember 2014 außer Kraft.
 (5) § 6a in der Fassung der Verordnung BGBl. II Nr. 302/2015 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(6) Die Anlagen A1, A3 und B1 in der Fassung der Verordnung BGBl. II Nr. 392/2016 sind erstmalig auf Meldungen zu einem nach dem 30. Dezember 2016 endenden Geschäftsjahr anzuwenden.
 
 ## Anl. 1/1
-<!-- {"label":"Anl. 1/1","id":"NOR40166507","since":"2014-12-12","amended_by":"BGBl. II Nr. 342/2014"} -->
+<!-- {"label":"Anl. 1/1","id":"NOR40188661","since":"2016-12-17","amended_by":"BGBl. II Nr. 392/2016"} -->
 
 **Anlage A1**
+**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) über die elektronischen Meldungen betreffend Jahres- und Konzernabschluss (Jahres- und Konzernabschluss-Verordnung – JKAB-V)**
 **Jahresabschluss unkonsolidiert**
 **Kreditinstitute gemäß § 1 BWG**
 **(ausgenommen Betriebliche Vorsorgekassen)**
@@ -85,18 +87,20 @@ language_status: "official"
 (Anm.: Anlage A2 ist als PDF dokumentiert.)
 
 ## Anl. 1/3
-<!-- {"label":"Anl. 1/3","id":"NOR40166508","since":"2014-12-12","amended_by":"BGBl. II Nr. 342/2014"} -->
+<!-- {"label":"Anl. 1/3","id":"NOR40188662","since":"2016-12-17","amended_by":"BGBl. II Nr. 392/2016"} -->
 
 **Anlage A3**
+**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) über die elektronischen Meldungen betreffend Jahres- und Konzernabschluss (Jahres- und Konzernabschluss-Verordnung – JKAB-V)**
 **Jahresabschluss unkonsolidiert**
 **Betriebliche Vorsorgekassen**
 **gemäß § 3 JKABV**
 (Anm.: Anlage A3 ist als PDF dokumentiert)
 
 ## Anl. 2/1
-<!-- {"label":"Anl. 2/1","id":"NOR40166509","since":"2014-12-12","amended_by":"BGBl. II Nr. 342/2014"} -->
+<!-- {"label":"Anl. 2/1","id":"NOR40188663","since":"2016-12-17","amended_by":"BGBl. II Nr. 392/2016"} -->
 
 **Anlage B1**
+**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) über die elektronischen Meldungen betreffend Jahres- und Konzernabschluss (Jahres- und Konzernabschluss-Verordnung – JKAB-V)**
 **Konzernabschluss**
 **(§ 59 BWG)**
 **gemäß § 4 JKABV**
