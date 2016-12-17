@@ -53,19 +53,22 @@ language_status: "official"
 (2) Eine Übermittlung der Meldungen gemäß den §§ 1 bis 4 an die FMA ist nur auf deren ausdrückliches Verlangen erforderlich.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40159447","since":"2013-12-18","amended_by":"BGBl. II Nr. 459/2013"} -->
+<!-- {"label":"§ 7","id":"NOR40188664","since":"2016-12-17","amended_by":"BGBl. II Nr. 393/2016"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 7. (1) Diese Verordnung tritt mit 1. November 2009 in Kraft.
 (2) Die Anlagen A1, A1a, A2 und A3 in der Fassung der Verordnung BGBl. II Nr. 463/2011 sind erstmals auf Meldungen zum Meldestichtag 31. Dezember 2011 anzuwenden.
 (3) § 1 und § 2 Abs. 1 treten mit 1. Jänner 2014 in Kraft. § 1 und § 2 Abs. 1 und die Anlagen A1 und A2 in der Fassung der Verordnung BGBl. II Nr. 459/2013 sind erstmals auf Meldungen zum Meldestichtag 31. März 2014 anzuwenden.
 (4) § 1 Abs. 1a und 2a sowie die Anlage A1a in der Fassung der Verordnung BGBl. II Nr. 459/2013 treten mit Ablauf des 30. September 2014 außer Kraft; sie sind letztmalig auf Meldungen zum Meldestichtag 30. September 2014 anzuwenden.
+(5) Die Anlage A1 in der Fassung der Verordnung BGBl. II Nr. 393/2016 ist erstmalig auf Meldungen zum Meldestichtag 31. Dezember 2016 anzuwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40159448","since":"2013-12-18","amended_by":"BGBl. II Nr. 459/2013"} -->
+<!-- {"label":"Anl. 1","id":"NOR40188665","since":"2016-12-17","amended_by":"BGBl. II Nr. 393/2016"} -->
 
 **Anlage A1**
-**Bilanz und Gewinn- und Verlustrechnung gemäß § 1 ZEIMV**
+**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zur Festlegung der Meldungen von Zahlungsinstituten und E-Geld-Instituten (Zahlungs- und E-Geld-Institute-Meldeverordnung – ZEIMV)**
+**Bilanz und Gewinn- und Verlustrechnung**
+**gemäß § 1 ZEIMV**
 (Anm.: Anlage A1 ist als PDF dokumentiert.)
 
 ## Anl. 2
