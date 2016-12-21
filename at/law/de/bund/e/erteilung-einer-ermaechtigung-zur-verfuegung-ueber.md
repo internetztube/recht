@@ -19,16 +19,15 @@ language_status: "official"
 Unentgeltliche Übereignung von acht Flugzeugen des Typs Saab Draken samt Zubehör und Ersatzteilen im Wert von insgesamt 108 175 € an die Firma Saab-Scania.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40078055","since":"2006-06-10"} -->
+<!-- {"label":"§ 2","id":"NOR40188442","since":"2016-12-21","amended_by":"BGBl. I Nr. 109/2016"} -->
 
-§ 2. Der Bundesminister für Finanzen ist zu nachstehenden Verfügungen über unbewegliches Bundesvermögen ermächtigt. Die Veräußerung der angeführten Liegenschaften hat bestmöglich zu erfolgen. Der § 2 Abs. 2 SIVBEG-Errichtungsgesetz – SIVBEG-EG, BGBl. I Nr. 92/2005, gilt sinngemäß.
+§ 2. Der Bundesminister für Finanzen ist zu nachstehenden Verfügungen über unbewegliches Bundesvermögen ermächtigt. Die Veräußerung der angeführten Liegenschaften hat bestmöglich zu erfolgen.
 | BL: | EZ: | Grundstücke: | KG: |
 | B | 5 | alle | 32016 Neusiedl am See |
 | B | 492 | alle | 34057 Oberwart |
 | OÖ | 630 | alle | 49233 Steyr |
 | NÖ | 966, 1619 | ohne .637 der EZ1619 | 11142 Stockerau |
 | NÖ | 365, 3103 | alle | 05104 Hainburg an der Donau |
-| NÖ | 31 | 384, 385/1, 594/1 | 23412 Haschendorf |
 | NÖ | 245, 1211 | alle | 19580 Spratzern |
 | NÖ | 3173 | alle | 23443 Wr. Neustadt-Vorstadt |
 | NÖ | 2143 | alle | 06207 Großenzersdorf |
@@ -45,7 +44,6 @@ Unentgeltliche Übereignung von acht Flugzeugen des Typs Saab Draken samt Zubeh�
 | K | 258 | alle | 72127 Klagenfurt 5. Bezirk |
 | K | 36 | alle | 72127 Klagenfurt 5. Bezirk |
 | T | 2050 | alle | 83008 Kufstein |
-| T | 2299 | alle | 85020 Lienz |
 | T | 2071 | alle | 81007 Hall |
 
 ## § 3
