@@ -13,9 +13,9 @@ language_status: "official"
 # Veräußerung von unbeweglichem Bundesvermögen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40122892","since":"2010-12-03"} -->
+<!-- {"label":"§ 1","id":"NOR40188445","since":"2016-12-21","amended_by":"BGBl. I Nr. 109/2016"} -->
 
-§ 1. Der Bundesminister für Finanzen ist zu nachstehenden Verfügungen über unbewegliches Bundesvermögen ermächtigt. Die Veräußerung der angeführten Liegenschaften hat bestmöglich zu erfolgen. Der § 2 Abs. 2 SIVBEG-Errichtungsgesetz – SIVBEG-EG, BGBl. I Nr. 92/2005, gilt sinngemäß.
+§ 1. Der Bundesminister für Finanzen ist zu nachstehenden Verfügungen über unbewegliches Bundesvermögen ermächtigt. Die Veräußerung der angeführten Liegenschaften hat bestmöglich zu erfolgen.
 | BL: | EZ: | Grundstücke: | KG: |
 | W | 1445 | 5/1 | 01202 Breitensee |
 | W | 2256 | Teilung | 01107 Simmering |

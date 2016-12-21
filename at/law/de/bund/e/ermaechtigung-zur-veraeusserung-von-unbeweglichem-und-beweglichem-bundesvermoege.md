@@ -13,9 +13,9 @@ language_status: "official"
 # Ermächtigung zur Veräußerung von unbeweglichem und beweglichem Bundesvermögen
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40165363","since":"2014-10-31"} -->
+<!-- {"label":"Art. 1","id":"NOR40188448","since":"2016-12-21","amended_by":"BGBl. I Nr. 109/2016"} -->
 
-Der Bundesminister für Finanzen wird zur Verwertung nachstehenden beweglichen und unbeweglichen Bundesvermögens ermächtigt, wobei die Verwertung bestmöglich zu erfolgen hat. Für Liegenschaften in der Verwaltung des Bundesministeriums für Landesverteidigung und Sport gilt der § 2 Abs. 2 SIVBEG-Errichtungsgesetz – SIVBEG-EG, BGBl. I Nr. 92/2005, sinngemäß.
+Der Bundesminister für Finanzen wird zur Verwertung nachstehenden beweglichen und unbeweglichen Bundesvermögens ermächtigt, wobei die Verwertung bestmöglich zu erfolgen hat.
 | BL: | EZ: | Grundstücke: | KG: |
 | T | 4 1601 | 583/1, 595/1, 595/2; (Teilungen) 583/2 (Fremdeigentum, Aufgabe eines obligatorischen Rechtes des Bundes am fremden Grundstück) | 81113 Innsbruck |
 | ST | 882 | 1761/4, 1761/5, 1761/6, 1761/7, 1761/8, 1761/9 (Teilung) und 1761/10; | 63105 Gries |

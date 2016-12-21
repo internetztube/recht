@@ -13,13 +13,12 @@ language_status: "official"
 # Ermächtigung zur Veräußerung und Belastung von unbeweglichem Bundesvermögen sowie Anhebungsverzicht
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40175574","since":"2015-10-29"} -->
+<!-- {"label":"Art. 1","id":"NOR40188449","since":"2016-12-21","amended_by":"BGBl. I Nr. 109/2016"} -->
 
 **Artikel 1**
 **Ermächtigung zur Veräußerung von unbeweglichem Bundesvermögen**
-Der Bundesminister für Finanzen wird zur Veräußerung nachstehenden unbeweglichen Bundesvermögens ermächtigt, wobei die Verwertung bestmöglich zu erfolgen hat. Für Liegenschaften in der Verwaltung des Bundesministeriums für Landesverteidigung und Sport gilt der § 2 Abs. 2 SIVBEG-Errichtungsgesetz – SIVBEG-EG, BGBl. I Nr. 92/2005, sinngemäß.
+Der Bundesminister für Finanzen wird zur Veräußerung nachstehenden unbeweglichen Bundesvermögens ermächtigt, wobei die Verwertung bestmöglich zu erfolgen hat.
 | Bundesland oder Ausland: | EZ oder Flächenausmaß: | Grundstücknummer(n) oder Adresse: | KG oder Bezeichnung: |
-| OÖ | 573, 701, 1451, 1540 | alle | 41002 Freistadt |
 | OÖ | 570 | 798/2 | 45204 Lustenau |
 | T | 253 | 894/1 | 87011 Vomp |
 | Algerien | 3.281 m2 | Stadtteil EL-Mouradia Abdelkader Toumer | Algier – Abdessalem Baugrundstück mit Altbestand |

@@ -13,9 +13,9 @@ language_status: "official"
 # Veräußerung von unbeweglichem Bundesvermögen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40104403","since":"2009-03-07"} -->
+<!-- {"label":"§ 1","id":"NOR40188443","since":"2016-12-21","amended_by":"BGBl. I Nr. 109/2016"} -->
 
-§ 1. Der Bundesminister für Finanzen ist zu nachstehenden Verfügungen über unbewegliches Bundesvermögen ermächtigt. Die Veräußerung der angeführten Liegenschaften hat bestmöglich zu erfolgen. Der § 2 Abs. 2 SIVBEG-Errichtungsgesetz - SIVBEG-EG, BGBl. I Nr. 92/2005, gilt sinngemäß.
+§ 1. Der Bundesminister für Finanzen ist zu nachstehenden Verfügungen über unbewegliches Bundesvermögen ermächtigt. Die Veräußerung der angeführten Liegenschaften hat bestmöglich zu erfolgen.
 | BL: | EZ: | Grundstücke: | KG: |
 | NÖ | 24, | 1095 alle | 01704 Klosterneuburg |
 | NÖ | 45 | .39 | 23408 Felixdorf |
