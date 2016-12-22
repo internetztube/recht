@@ -233,3 +233,8 @@ und örtlich für ganz Wien zuständig.
 - 1. Arbeitsmarktservice Fürstenfeld in Fürstenfeld für die Gemeinden Bad Blumau, Burgau, Fürstenfeld, Großsteinbach, Großwilfersdorf, Ilz, Loipersdorf bei Fürstenfeld, Ottendorf an der Rittschein, Söchau
 - 2. Arbeitsmarktservice Gröbming in Gröbming für die Gemeinden Aich, Gröbming, Haus, Michaelerberg-Pruggern, Mitterberg-Sankt Martin, Öblarn, Ramsau am Dachstein, Schladming, Sölk
 - 3. Arbeitsmarktservice Mureck in Mureck für die Gemeinden Bad Radkersburg, Deutsch Goritz, Halbenrain, Klöch, Mettersdorf am Saßbach, Mureck, Murfeld, Sankt Peter am Ottersbach, Straden, Tieschen
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40188889","since":"2016-12-22","amended_by":"BGBl. II Nr. 412/2016"} -->
+
+§ 18. § 3 Z 3 lit. c, l und r in der Fassung der Verordnung BGBl. II Nr. 412/2016 tritt mit 1. Jänner 2017 in Kraft.
