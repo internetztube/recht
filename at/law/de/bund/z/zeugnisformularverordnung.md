@@ -13,9 +13,11 @@ language_status: "official"
 # Zeugnisformularverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40170000","since":"2015-04-14","amended_by":"BGBl. II Nr. 77/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40189016","since":"2016-12-23","amended_by":"BGBl. II Nr. 424/2016"} -->
 
+**1. Abschnitt**
 **Allgemeine Bestimmungen**
+**Geltungsbereich**
 § 1. (1) Diese Verordnung gilt für die Gestaltung der im § 2 Abs. 1 genannten Zeugnisformulare, die an den durch § 1 des Schulunterrichtsgesetzes erfaßten Schulen zu verwenden sind; ausgenommen vom Geltungsbereich dieser Verordnung sind die Zeugnisformulare für Externistenprüfungen sowie für Eignungs- und Aufnahmsprüfungen.
 (2) Durch die Verordnung werden auf Grund besonderer Vorschriften in das Zeugnis aufzunehmende Vermerke (zB Überbeglaubigungen) nicht berührt.
 
@@ -35,8 +37,10 @@ language_status: "official"
 (11) Anstelle von Zeugnisformularen können dieser Verordnung entsprechende automationsunterstützte Ausfertigungen, unter Verwendung von Papier mit hellgrünem Unterdruck gemäß Anlage 1, hergestellt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40186258","since":"2016-09-01","amended_by":"BGBl. II Nr. 211/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40189018","since":"2016-12-23","amended_by":"BGBl. II Nr. 424/2016"} -->
 
+**2. Abschnitt**
+**Zeugnisse, Schulbesuchsbestätigungen**
 **Jahres- und Semesterzeugnis**
 § 3. (1) In das Jahreszeugnis (Anlage 2) sind folgende Vermerke mit der erforderlichen Ergänzung aufzunehmen:
 - 1. wenn der Schüler die betreffende Schulstufe gemäß § 22 Abs. 2 lit. g des Schulunterrichtsgesetzes mit ausgezeichnetem Erfolg abgeschlossen hat:
@@ -46,7 +50,7 @@ language_status: "official"
 - 1b. wenn der Schüler nach erfolgreichem Abschluß der 7. Schulstufe der Volksschule oder der 3. Klasse der Hauptschule, der 3. Klasse der Neuen Mittelschule oder der 3. Klasse der allgemeinbildenden höheren Schule die Polytechnische Schule erfolgreich abgeschlossen hat:
 „Er/Sie hat die 8. Schulstufe gemäß § 28 Abs. 3 des Schulu nterrichtsgesetzes erfolgreich abgeschlossen.“;
 - 2. wenn der Schüler gemäß § 25 des Schulunterrichtsgesetzes zum Aufsteigen in die nächsthöhere Schulstufe
-  - a) berechtig ist:
+  - a) berechtigt ist:
 „Er/Sie ist gemäß § 25 des Schulunterrichtsgesetzes zum Aufsteigen in die/den ... Klasse/Jahrgang (... Schulstufe) berechtigt.“;
   - b) nicht berechtigt ist:
 „Er/Sie ist gemäß § 25 des Schulunterrichtsgesetzes zum Aufsteigen in die/den ... Klasse/Jahrgang (... Schulstufe) nicht berechtigt.“; sofern der Schüler gemäß § 25 Abs. 8 des Schulunterrichtsgesetzes wegen Nichtzurücklegung eines Praktikums zum Aufsteigen in die nächsthöhere Schulstufe nicht berechtigt ist:
@@ -72,24 +76,22 @@ language_status: "official"
 „Er/Sie erfüllt die Voraussetzungen für die Aufnahme in die 5. Klasse der allgemein bildenden höheren Schule.“;
 - 8b. wenn die Klassenkonferenz gemäß § 68 Abs. 1 Z 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, feststellt, dass der Schüler trotz Beurteilung leistungsdifferenzierter Pflichtgegenstände in der mittleren Leistungsgruppe mit „Befriedigend“ auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der berufsbildenden höheren Schule genügen wird:
 „Er/Sie erfüllt die Voraussetzungen für die Aufnahme in den I. Jahrgang einer berufsbildenden höheren Schule.“;
-- 8c. wenn die Klassenkonferenz gemäß § 5 Abs. 3 Z 2 der Verordnung über die Aufnahms- und Eignungsprüfungen, BGBl. Nr. 291/1975, in der jeweils geltenden Fassung, feststellt, dass der Schüler trotz Beurteilung leistungsdifferenzierter Pflichtgegenstände in der mittleren Leistungsgruppe mit „Befriedigend“ auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der höheren Anstalten der Lehrerbildung und der Erzieherbildung genügen wird:
-„Er/Sie erfüllt hinsichtlich des/der Pflichtgegenstandes/Pflichtgegenstände .................................... die Aufnahmsvoraussetzungen in die 1. Klasse einer höheren Anstalt der Lehrerbildung und der Erzieherbildung.“;
+(Anm.: Z 8c aufgehoben durch BGBl. II Nr. 424/2016)
 - 8d. wenn die Klassenkonferenz gemäß § 40 Abs. 3a des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, feststellt, dass der Schüler trotz Beurteilung eines differenzierten Pflichtgegenstandes nach dem Bildungsziel der grundlegenden Allgemeinbildung auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der Oberstufe der allgemein bildenden höheren Schule genügen wird:
 „Er/Sie erfüllt die Voraussetzungen für die Aufnahme in die 5. Klasse der allgemein bildenden höheren Schule.“;
 - 8e. wenn die Klassenkonferenz gemäß § 55 Abs. 1a des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, feststellt, dass der Schüler trotz Beurteilung eines differenzierten Pflichtgegenstandes nach dem Bildungsziel der grundlegenden Allgemeinbildung mit „Genügend“ auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen einer mindestens dreijährigen berufsbildenden mittleren Schule genügen wird:
 „Er/Sie erfüllt die Voraussetzungen für die Aufnahme in die 1. Klasse einer mindestens dreijährigen berufsbildenden mittleren Schule.“;
 - 8f. wenn die Klassenkonferenz gemäß § 68 Abs. 1 Z 4 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, feststellt, dass der Schüler trotz Beurteilung eines differenzierten Pflichtgegenstandes nach dem Bildungsziel der grundlegenden Allgemeinbildung auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der berufsbildenden höheren Schule genügen wird:
 „Er/Sie erfüllt die Voraussetzungen für die Aufnahme in den I. Jahrgang einer berufsbildenden höheren Schule.“;
-- 8g. wenn die Klassenkonferenz gemäß § 5 Abs. 3 Z 3 der Verordnung über die Aufnahms- und Eignungsprüfungen, BGBl. Nr. 291/1975, in der jeweils geltenden Fassung, feststellt, dass der Schüler trotz Beurteilung eines differenzierten Pflichtgegenstandes nach dem Bildungsziel der grundlegenden Allgemeinbildung auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der höheren Anstalten der Lehrerbildung und der Erzieherbildung genügen wird:
-„Er/Sie erfüllt die Voraussetzungen für die Aufnahme in die 1. Klasse einer höheren Anstalt der Lehrerbildung und der Erzieherbildung.“;
+(Anm.: Z 8g aufgehoben durch BGBl. II Nr. 424/2016)
 - 9. bei Beendigung der allgemeinen Schulpflicht gemäß § 3 des Schulpflichtgesetzes 1985, BGBl. Nr. 76:
 „Er/Sie hat die allgemeine Schulpflicht gemäß § 3 des Schulpflichtgesetzes 1985 mit Ende des Schuljahres ........./.......... beendet.“;
-- 10. wenn die Beurteilung des Schülers in einem Pflichtgegenstand wegen Befreiung von der Teilnahme an diesem Pfichtgegenstand gemäß § 11 Abs. 6 oder 7 des Schulunterrichtsgesetzes oder gemäß § 23 des Schulpflichtgesetzes 1985 nicht möglich war:
+- 10. wenn die Beurteilung des Schülers in einem Pflichtgegenstand wegen Befreiung von der Teilnahme an diesem Pflichtgegenstand gemäß § 11 Abs. 6 oder 7 des Schulunterrichtsgesetzes oder gemäß § 23 des Schulpflichtgesetzes 1985 nicht möglich war:
 „Er/Sie wurde von der Teilnahme am Pflichtgegenstand ............................................... gemäß § 11 Abs. 6/Abs. 7 des Schulunterrichtsgesetzes/gemäß § 23 des Schulpflichtgesetzes 1985 befreit.“;
 - 11. bei Beurteilung in der Unterrichtssprache und der lebenden Fremdsprache gemäß § 18 Abs. 12 des Schulunterrichtsgesetzes:
 „Er/Sie wurde auf Grund seines/ihres Ansuchens gemäß § 18 Abs. 12 des Schulunterrichtsgesetzes in der Unterrichtssprache beurteilt, als wäre diese die lebende Fremdsprache; er/sie wurde in seiner/ihrer Muttersprache beurteilt, als wäre diese die Unterrichtssprache.“;
 - 11a. wenn eine lebende Fremdsprache als Unterrichtssprache gemäß § 16 Abs. 3 des Schulunterrichtsgesetzes angeordnet wird:
-„Der Pflichtgegenstand/Die Pflichtgegenstände .............................................. wurde/n gemäß § 16 Abs. 3 des Schulunterrichtsgesetzes in der lebenden Fremdsprache ........................................ unterrichtet.“
+„Der Pflichtgegenstand/Die Pflichtgegenstände .............................................. wurde/n gemäß § 16 Abs. 3 des Schulunterrichtsgesetzes in der lebenden Fremdsprache ........................................ unterrichtet.“;
 - 12. wenn sich der Schüler gemäß § 33 Abs. 2 lit. a des Schulunterrichtsgesetzes vom Schulbesuch abgemeldet hat:
 „Er/Sie hat sich gemäß § 33 Abs. 2 lit. a des Schulunterrichtsgesetzes mit ............................ vom Schulbesuch abgemeldet.“;
 - 13. wenn es sich um das Jahreszeugnis einer Berufsschule handelt, der Schüler das Lehr- oder Ausbildungsverhältnis beendet hat und er die Berufsschule nicht gemäß § 21 Abs. 3 des Schulpflichtgesetzes 1985 weiterbesucht:
@@ -98,8 +100,8 @@ language_status: "official"
 „Er/Sie hat mit ................................ infolge Nichtrechtfertigung des Fernbleibens von der Schule (§ 45 Abs. 5 des Schulunterrichtsgesetzes) gemäß § 33 Abs. 2 lit. c des Schulunterrichtsgesetzes aufgehört, Schüler/Schülerin dieser Schule zu sein.“;
 - 15. beim Eintritt der Rechtskraft des Ausschlußbescheides gemäß § 49 des Schulunterrichtsgesetzes (§ 33 Abs. 2 lit. e des Schulunterrichtsgesetzes):
 „Er/Sie hat mit Rechtskraft des Ausschlußbescheides gemäß § 49 des Schulunterrichtsgesetzes mit ............................................. gemäß § 33 Abs. 2 lit. e des Schulunterrichtsgesetzes aufgehört, Schüler/Schülerin dieser Schule zu sein.“;
-- 15a. wenn ein Schüler die erste Stufe einer berufsbildenden mittleren oder höheren Schule oder einer höheren Anstalt der Lehrerbildung und der Erzieherbildung mit vier oder mehr „Nicht genügend“ in Pflichtgegenständen abgeschlossen hat (§ 33 Abs. 2 lit. f und § 82a des Schulunterrichtsgesetzes):
-„Er/Sie ist zum einmaligen Wiederholen der 1. Klasse/des I. Jahrganges/des 1. Semesters (... Schulstufe) berechtigt, sofern alle Aufnahmsbewerber für diese erste Stufe an der betreffenden Schule gemäß § 5 des Schulunterrichtsgesetzes aufgenommen werden können; andernfalls hört er/sie in Folge des Abschlusses in .......... Pflichtgegenständen mit ,Nicht genügend‘ gemäß § 33 Abs. 2 lit. f des Schulunterrichtsgesetzes auf, Schüler/Schülerin dieser Schule zu sein.“
+- 15a. wenn ein Schüler die erste Stufe einer berufsbildenden mittleren oder höheren Schule mit vier oder mehr „Nicht genügend“ in Pflichtgegenständen abgeschlossen hat (§ 33 Abs. 2 lit. f und § 82a des Schulunterrichtsgesetzes):
+„Er/Sie ist zum einmaligen Wiederholen der 1. Klasse/des I. Jahrganges/des 1. Semesters (... Schulstufe) berechtigt, sofern alle Aufnahmsbewerber für diese erste Stufe an der betreffenden Schule gemäß § 5 des Schulunterrichtsgesetzes aufgenommen werden können; andernfalls hört er/sie in Folge des Abschlusses in .......... Pflichtgegenständen mit ,Nicht genügend‘ gemäß § 33 Abs. 2 lit. f des Schulunterrichtsgesetzes auf, Schüler/Schülerin dieser Schule zu sein.“;
 - 16. wenn der Schüler von der Teilnahme an einer verbindlichen Übung gemäß § 11 Abs. 6 oder 6a des Schulunterrichtsgesetzes oder gemäß § 23 des Schulpflichtgesetzes 1985 befreit wurde:
 „Er/Sie wurde von der Teilnahme an der verbindlichen Übung .................................. gemäß § 11 Abs. 6/Abs. 6a des Schulunterrichtsgesetzes/gemäß § 23 des Schulpflichtgesetzes 1985 befreit.“;
 - 17. wenn der Schüler auf Grund der Beurteilung über die zuletzt besuchte Schulstufe im ablaufenden Schuljahr zum Aufsteigen in die nächsthöhere Schulstufe nicht berechtigt wäre, die Berechtigung jedoch gemäß § 27 Abs. 2 letzter Satz des Schulunterrichtsgesetzes gegeben ist:
@@ -117,10 +119,10 @@ language_status: "official"
 „Er/Sie wurde gemäß § 8b Abs. 1/§ 8b Abs. 2/§ 8c in Verbindung mit § 8b Abs. 1/§ 8c in Verbindung mit § 8b Abs. 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, unter Anwendung des § 3a der Verordnung über die Lehrpläne für Berufsschulen, BGBl. Nr. 430/1976 in der jeweils geltenden Fassung, unterrichtet.“;
 - 22b. wenn ein Schüler an einer Berufsschule unter Anwendung des § 4 der Verordnung über die Lehrpläne für Berufsschulen (Lehrplan 2016), BGBl. II Nr. 211/2016, gemäß § 8b Abs. 1 oder Abs. 2 oder gemäß § 8c in Verbindung mit § 8b Abs. 1 oder Abs. 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, unterrichtet wurde:
 „Er/Sie wurde gemäß § 8b Abs. 1/§ 8b Abs. 2/§ 8c in Verbindung mit § 8b Abs. 1/§ 8c in Verbindung mit § 8b Abs. 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, unter Anwendung des § 4 der Verordnung über die Lehrpläne für Berufsschulen (Lehrplan 2016), BGBl. Nr. 211/2016 in der jeweils geltenden Fassung, unterrichtet.“;
-- 23. an der Hauptschule (ausgenommen in der 4. Klasse);
+- 23. an der Hauptschule (ausgenommen in der 4. Klasse):
 „Er/Sie hat gemäß § 31c des Schulunterrichtsgesetzes im nächsten Unterrichtsjahr den Pflichtgegenstand Deutsch in der ... Leistungsgruppe, den Pflichtgegenstand Mathematik in der ... Leistungsgruppe und den Pflichtgegenstand Lebende Fremdsprache in der ... Leistungsgruppe zu besuchen.“;
 - 24. an berufsbildenden mittleren und höheren Schulen die Angabe des Lehrplans, nach dem im abgelaufenen Schuljahr unterrichtet worden ist, unter Zitierung der Bundesgesetzblattnummer(n):
-„Er/Sie ist im Schuljahr .............. nach dem Lehrplan ............................................. BGBl. II Nr. ..../............. unterrichtet worden.“
+„Er/Sie ist im Schuljahr .............. nach dem Lehrplan ............................................. BGBl. II Nr. ..../............. unterrichtet worden.“.
 (2) Beim Religionsbekenntnis ist von Amts wegen die Zugehörigkeit zu einer gesetzlich anerkannten Kirche oder Religionsgesellschaft bzw. die Zugehörigkeit zu einer staatlich eingetragenen religiösen Bekenntnisgemeinschaft zu vermerken.
 (3) Für das vorläufige Jahreszeugnis gemäß § 22 Abs. 5 des Schulunterrichtsgesetzes gelten die Bestimmungen für das Jahreszeugnis, doch ist im Zeugnisformular vor dem Wort „Jahreszeugnis“ das Wort „Vorläufiges“ zu setzen. Ferner ist folgender Vermerk aufzunehmen, wobei alle Pflichtgegenstände, in denen die Nachtragsprüfung abzulegen ist, anzuführen sind:
 „Er/Sie wurde zur Ablegung einer Nachtragsprüfung aus ...................................... bis spätestens ......................... zugelassen.“
@@ -191,13 +193,13 @@ language_status: "official"
 Weiters sind im Anschluss an die Stundentafel die vom Schüler an der betreffenden Schule ab der 9. Schulstufe besuchten Wahlpflichtgegenstände, Freigegenstände und Unverbindlichen Übungen unter Hinzufügung der lehrplanmäßigen Wochenstundenzahl nach Schulstufen anzuführen.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40170018","since":"2015-04-14","amended_by":"BGBl. II Nr. 77/2015"} -->
+<!-- {"label":"§ 6a","id":"NOR40189019","since":"2016-12-23","amended_by":"BGBl. II Nr. 424/2016"} -->
 
 **Bescheinigung des Ausbildungsniveaus nach Artikel 11 der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt berichtigt durch ABl. Nr. L 305 vom 24.10.2014 S. 115, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013, S. 132**
 § 6a. In Zeugnisse über abschließende Prüfungen oder auf einem physisch mit diesem verbundenen Beiblatt sind hinsichtlich der nachstehend genannten Schularten (Schulformen, Fachrichtungen) folgende Vermerke aufzunehmen:
 - 1. Berufsbildende höhere Schulen, Werkschulheime, Meisterschulen, Meisterklassen, Werkmeisterschulen und Bauhandwerkerschulen:
 „Die mit diesem Zeugnis abgeschlossene Ausbildung ist ein reglementierter Ausbildungsgang gemäß Artikel 11 Buchstabe c Ziffer ii der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, zuletzt geändert durch die Richtlinie 2013/55/EU. Das Ausbildungsniveau entspricht Artikel 11 Buchstabe c der Richtlinie.“
-- 2. Bildungsanstalten für Kindergartenpädagogik und Bildungsanstalten für Sozialpädagogik:
+- 2. Bildungsanstalten für Elementarpädagogik und Bildungsanstalten für Sozialpädagogik:
 „Die mit diesem Zeugnis abgeschlossene Ausbildung ist eine besonders strukturierte Berufsausbildung gemäß Artikel 11 Buchstabe c Ziffer ii der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, zuletzt geändert durch die Richtlinie 2013/55/EU. Das Ausbildungsniveau entspricht Artikel 11 Buchstabe c der Richtlinie.“
 - 3. Berufsbildende mittlere Schulen:
 „Das Ausbildungsniveau der mit diesem Zeugnis abgeschlossenen Ausbildung entspricht Artikel 11 Buchstabe b der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, zuletzt geändert durch die Richtlinie 2013/55/EU.“
@@ -231,21 +233,37 @@ Weiters sind im Anschluss an die Stundentafel die vom Schüler an der betreffend
 § 10. Bei Besuch eines Unterrichtes, der im Rahmen eines Schulversuches geführt wird, kann ein darauf hinweisender Vermerk in das Zeugnis, gegebenenfalls unter Zitierung des Schulversuchsplanes, aufgenommen werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40170007","since":"2015-04-14","amended_by":"BGBl. II Nr. 77/2015"} -->
+<!-- {"label":"§ 11","id":"NOR40189020","since":"2016-12-23","amended_by":"BGBl. II Nr. 424/2016"} -->
 
 **Übergangsbestimmung zu § 6**
-§ 11. In den Zeugnissen über abschließende Prüfungen sind in den Schuljahren 2014/15 bis längstens 2019/20 die vom Schüler in den vorangegangenen Schuljahren besuchten Wahlpflichtgegenstände, Freigegenstände und Unverbindlichen Übungen gemäß § 6 Abs. 5 letzter Satz in der Fassung der Verordnung BGBl. II Nr. 77/2015 nur nach Maßgabe programmtechnischer Möglichkeiten anzuführen; wo dies nicht möglich ist, ist in einer Fußnote zum betreffenden Schuljahr der Hinweis „Elektronisch nicht erfasst.“ aufzunehmen. In diesen Schuljahren ist bei erfolgreicher Ablegung der Reife- und Diplomprüfung sowie der Diplomprüfung an den Bildungsanstalten für Kindergartenpädagogik und den Bildungsanstalten für Sozialpädagogik das Reife- und Diplomprüfungszeugnis bzw. das Diplomprüfungszeugnis mit dem Jahreszeugnis über die letzte Schulstufe physisch zu verbinden.
+§ 11. In den Zeugnissen über abschließende Prüfungen sind in den Schuljahren 2014/15 bis längstens 2019/20 die vom Schüler in den vorangegangenen Schuljahren besuchten Wahlpflichtgegenstände, Freigegenstände und Unverbindlichen Übungen gemäß § 6 Abs. 5 letzter Satz in der Fassung der Verordnung BGBl. II Nr. 77/2015 nur nach Maßgabe programmtechnischer Möglichkeiten anzuführen; wo dies nicht möglich ist, ist in einer Fußnote zum betreffenden Schuljahr der Hinweis „Elektronisch nicht erfasst.“ aufzunehmen. In diesen Schuljahren ist bei erfolgreicher Ablegung der Reife- und Diplomprüfung sowie der Diplomprüfung an den Bildungsanstalten für Elementarpädagogik und den Bildungsanstalten für Sozialpädagogik das Reife- und Diplomprüfungszeugnis bzw. das Diplomprüfungszeugnis mit dem Jahreszeugnis über die letzte Schulstufe physisch zu verbinden.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR40170021","since":"2015-04-14","amended_by":"BGBl. II Nr. 77/2015"} -->
+<!-- {"label":"§ 11a","id":"NOR40189023","since":"2016-12-23","amended_by":"BGBl. II Nr. 424/2016"} -->
 
+**3. Abschnitt**
+**Leistungsinformation**
+**Semester- und Jahresinformation**
+§ 11a. (1) Wird an Volks- oder Sonderschulen festgelegt, dass bis einschließlich der 3. Schulstufe an Stelle eines Zeugnisses mit Beurteilung eine schriftliche Information über die Lern- und Entwicklungssituation der Schülerin oder des Schülers erfolgt, ist dies am Ende des Wintersemesters in Form einer schriftlichen Semesterinformation und am Ende des Unterrichtsjahres in Form einer schriftlichen Jahresinformation vorzunehmen. Die Formulare für Semester- und Jahresinformationen sind entsprechend den folgenden Bestimmungen und der einen Bestandteil dieser Verordnung bildenden Anlage 17 zu gestalten.
+(2) In den schriftlichen Semester- und Jahresinformationen sind die Leistungen der Schülerin oder des Schülers zu beschreiben. Dies hat aufgegliedert nach Pflichtgegenständen im dafür vorgesehenen Abschnitt der Semester- und Jahresinformationen zu erfolgen. Hinsichtlich der Ausformulierung der Leistungsinformation ist der Erfüllungsgrad der Kompetenzanforderungen gemäß § 23a der Leistungsbeurteilungsverordnung, BGBl. Nr. 371/1974, zu berücksichtigen. Geführte Bewertungsgespräche (ausgenommen die Erörterung der Persönlichkeitsentwicklung, der sozialen Kompetenz sowie des Verhaltens in der Gemeinschaft) sind der Leistungsinformation zugrunde zu legen.
+(3) In die Jahresinformationen der 1. bis 3. Schulstufe ist folgender Vermerk aufzunehmen:
+„Sie/Er ist gemäß § 25 Abs. 3 Schulunterrichtsgesetz jedenfalls berechtigt, in die nächsthöhere Schulstufe aufzusteigen.“
+Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür kein Platz zur Verfügung, kann er auch nach der Unterschrift gesetzt werden, ist jedoch ebenfalls mit Datum, Unterschriften und Rundsiegel zu fertigen.
+(4) Für die erste Seite der Semester- und Jahresinformationen (Anlage 17) ist Papier mit hellgrünem Unterdruck gemäß Anlage 1 zu verwenden. Sofern mehrere Seiten benötigt werden, sind diese zu verbinden.
+(5) § 1 Abs. 1 und 2, § 2 Abs. 2 bis 5, 9 und 11 sowie § 3 Abs. 2 sind sinngemäß anzuwenden.
+
+## § 11b
+<!-- {"label":"§ 11b","id":"NOR40189021","since":"2016-12-23","amended_by":"BGBl. II Nr. 424/2016"} -->
+
+**4. Abschnitt**
+**Schlussbestimmungen**
 **Verweisungen**
-§ 11a. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
+§ 11b. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40186259","since":"2016-08-05","amended_by":"BGBl. II Nr. 211/2016"} -->
+<!-- {"label":"§ 12","id":"NOR40189022","since":"2016-12-23","amended_by":"BGBl. II Nr. 424/2016"} -->
 
-**Inkrafttreten**
+**In- und Außerkrafttreten**
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Unterricht und Kunst, BGBl. Nr. 292/1975, in der Fassung der Verordnungen BGBl. Nr. 236/1978, 235/1982 und 239/1984 außer Kraft.
 (3) § 2 Abs. 6, die Überschrift des § 3, § 3 Abs. 1 und 7, § 6 samt Überschrift, § 7 samt Überschrift, § 10 Abs. 2, § 11 samt Überschrift und die Anlagen 2, 4, 5a, 6, 7, 8, 11 (Anm.: wurde mit BGBl. Nr. 272/1993 nicht novelliert) und 13 dieser Verordnung jeweils in der Fassung der Verordnung BGBl. Nr. 272/1993 treten mit 1. April 1993 in Kraft.
@@ -271,6 +289,9 @@ Weiters sind im Anschluss an die Stundentafel die vom Schüler an der betreffend
 (14) § 3 Abs. 6 und die Anlage 4 in der Fassung der Verordnung BGBl. II Nr. 261/2015 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Gleichzeitig tritt Anlage 2a außer Kraft.
 (15) § 3 Abs. 1 Z 22a und § 6 Abs. 4 Z 8 und 9 in der Fassung der Verordnung BGBl. II Nr. 107/2016 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (16) § 3 Abs. 1 Z 22a und 22b in der Fassung der Verordnung BGBl. II Nr. 211/2016 tritt mit 1. September 2016 in Kraft.
+(17) Die nachstehend genannten Bestimmungen treten wie folgt in bzw. außer Kraft:
+- 1. Die Abschnittsüberschrift des 1. Abschnitts, die Überschrift des § 1, die Abschnittsüberschrift des 2. Abschnitts, § 3 Abs. 1 Z 2 lit. a, Z 10, 11a, 15a, 23 und 24, § 6a Z 2, § 11, der 3. Abschnitt sowie die Abschnittsüberschrift des 4. Abschnitts und die Paragraphenbezeichnungen der §§ 11b und 12 in der Fassung der Verordnung BGBl. II Nr. 424/2016 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+- 2. § 3 Abs. 1 Z 8c und 8g tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12122678","since":"1989-08-19"} -->
@@ -338,3 +359,9 @@ Z 4 der Novelle BGBl. II Nr. 261/2015 konnte nicht eingearbeitet werden und laut
 
 **Anlage 14**
 (Anm.: Die Schulbesuchsbestätigung ist als PDF dokumentiert.)
+
+## Anl. 17
+<!-- {"label":"Anl. 17","id":"NOR40189024","since":"2016-12-23","amended_by":"BGBl. II Nr. 424/2016"} -->
+
+**Anlage 17**
+(Anm.: Die Semesterinformation/Jahresinformation ist als PDF dokumentiert.)
