@@ -20,14 +20,9 @@ language_status: "official"
 | 2. Lehrplan für den katholischen Religionsunterricht an der einjährigen Übergangsstufe allgemein bildender höherer Schulen ………….………..... | Anlage 2 |
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40180494","since":"2016-04-07"} -->
+<!-- {"label":"§ 2","id":"NOR40189150","since":"2016-12-24","amended_by":"BGBl. II Nr. 430/2016"} -->
 
-§ 2. Der in § 1 Z 1 und Anlage 1 enthaltene Lehrplan tritt hinsichtlich der 5. Klassen mit Wirksamkeit vom 1. September 2016 und hinsichtlich der weiteren Klassen jeweils mit Wirksamkeit vom 1. September der Folgejahre klassenweise aufsteigend an die Stelle der Lehrpläne gemäß § 2 Abs. 1 bis 3 (Anm.: richtig: § 1 Abs. 1 bis 3) und den Anlagen 1, 1a und 1b sowie gemäß § 3 und Anlage 3 der Bekanntmachung BGBl. Nr. 89/1984 in der Fassung der Bekanntmachungen BGBl. Nr. 104/1990 und BGBl. II Nr. 226/2006.
-
-## § 3
-<!-- {"label":"§ 3","id":"NOR40180495","since":"2016-04-07"} -->
-
-§ 3. Der in § 1 Z 2 und Anlage 2 enthaltene Lehrplan tritt mit Wirksamkeit vom 1. September 2016 an die Stelle des Lehrplans gemäß § 2 und Anlage 2 der Bekanntmachung BGBl. Nr. 89/1984 in der Fassung der Bekanntmachungen BGBl. Nr. 104/1990 und BGBl. II Nr. 226/2006.
+§ 2. Diese Bekanntmachung und die Anlagen 1 und 2 dieser Bekanntmachung treten mit Wirksamkeit vom 1. September 2016 an die Stelle der Bekanntmachung betreffend den Lehrplan für den katholischen Religionsunterricht an allgemeinbildenden höheren Schulen, BGBl. Nr. 89/1984, in der Fassung der Bekanntmachungen BGBl. Nr. 104/1990 und BGBl. II Nr. 226/2006, sowie der Anlagen 1, 1a, 1b, 2 und 3 dieser Bekanntmachung.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40180521","since":"2016-09-01"} -->
