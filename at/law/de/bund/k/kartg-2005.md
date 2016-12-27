@@ -338,7 +338,7 @@ dann trifft die beteiligten Unternehmer die Beweislast, dass die Voraussetzungen
 (Anm.: lit. c aufgehoben durch BGBl. I Nr. 13/2013)
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40146409","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
+<!-- {"label":"§ 30","id":"NOR40192499","since":"2016-12-27","amended_by":"BGBl. I Nr. 56/2017"} -->
 
 **Bemessung**
 § 30. (1) Bei der Bemessung der Geldbuße ist insbesondere auf die Schwere und die Dauer der Rechtsverletzung, auf die durch die Rechtsverletzung erzielte Bereicherung, auf den Grad des Verschuldens und die wirtschaftliche Leistungsfähigkeit Bedacht zu nehmen.
@@ -347,8 +347,9 @@ dann trifft die beteiligten Unternehmer die Beweislast, dass die Voraussetzungen
 - 2. der Unternehmer oder die Unternehmervereinigung als Urheber oder Anstifter einer von mehreren begangenen Rechtsverletzung oder an einer solchen Rechtsverletzung führend beteiligt gewesen ist.
 (3) Ein Milderungsgrund ist es insbesondere, wenn der Unternehmer oder die Unternehmervereinigung
 - 1. an einer von mehreren begangenen Rechtsverletzung nur in untergeordneter Weise beteiligt war,
-- 2. die Rechtsverletzung aus eigenem beendet hat oder
-- 3. wesentlich zur Aufklärung der Rechtsverletzung beigetragen hat.
+- 2. die Rechtsverletzung aus eigenem beendet hat,
+- 3. wesentlich zur Aufklärung der Rechtsverletzung beigetragen hat oder
+- 4. den aus der Rechtsverletzung entstandenen Schaden ganz oder teilweise gutgemacht hat.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40065816","since":"2006-01-01"} -->
@@ -413,15 +414,150 @@ dann trifft die beteiligten Unternehmer die Beweislast, dass die Voraussetzungen
 (2) Das Kartellgericht hat den Parteien Gelegenheit zu geben, die Teile der Entscheidung zu bezeichnen, die sie von der Veröffentlichung ausnehmen wollen. Es hat über die zur Veröffentlichung bestimmte Fassung der Entscheidung mit Beschluss des Vorsitzenden zu entscheiden.
 
 ## § 37a
-<!-- {"label":"§ 37a","id":"NOR40146424","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
+<!-- {"label":"§ 37a","id":"NOR40192504","since":"2016-12-27","amended_by":"BGBl. I Nr. 56/2017"} -->
 
 **5. Abschnitt**
-**Schadenersatz wegen Wettbewerbsverstößen**
-**Schadenersatz wegen Wettbewerbsverstößen**
-§ 37a. (1) Wer schuldhaft eine Rechtsverletzung nach § 29 Z 1 begeht, ist zum Ersatz des daraus entstandenen Schadens verpflichtet. Wird eine Ware oder Dienstleistung zu einem überhöhten Preis bezogen, so ist der Schadenersatzanspruch nicht deshalb ausgeschlossen, weil die Ware oder Dienstleistung weiterveräußert wurde. Bei der Entscheidung über den Umfang des Schadens nach § 273 ZPO kann insbesondere der Vorteil, den das Unternehmen durch den Verstoß erlangt hat, berücksichtigt werden. Die Schadenersatzforderung hat das Unternehmen ab Eintritt des Schadens in sinngemäßer Anwendung des § 1333 ABGB zu verzinsen.
-(2) Ein Rechtsstreit über eine Forderung nach Abs. 1 kann bis zur Erledigung eines Verfahrens des Kartellgerichts, der Kommission der Europäischen Union oder einer Wettbewerbsbehörde im Sinn der Verordnung (EG) Nr. 1/2003 über den Verstoß unterbrochen werden.
-(3) Ein Zivilgericht ist an eine in einer rechtskräftigen Entscheidung des Kartellgerichts, der Kommission der Europäischen Union oder einer Wettbewerbsbehörde im Sinn der Verordnung (EG) Nr. 1/2003 getroffene Feststellung, dass ein Unternehmen die in der Entscheidung angeführte Rechtsverletzung rechtswidrig und schuldhaft begangen hat, gebunden.
-(4) Die Verjährung eines Schadensersatzanspruchs nach Abs. 1 wird für die Dauer eines auf eine Entscheidung im Sinn des Abs. 3 gerichteten Verfahrens gehemmt. Die Hemmung endet sechs Monate nach der rechtskräftigen Entscheidung oder anderweitigen Beendigung des eingeleiteten Verfahrens.
+**Ersatz des Schadens aus Wettbewerbsrechtsverletzungen**
+**Geltungsbereich und Zweck des Abschnitts**
+§ 37a. (1) Die Bestimmungen dieses Abschnitts regeln die zivilrechtliche Haftung für und die Geltendmachung von Schäden, die durch Wettbewerbsrechtsverletzungen verursacht werden.
+(2) Sie dienen der Umsetzung der Richtlinie 2014/104/EU des Europäischen Parlaments und des Rates über bestimmte Vorschriften für Schadenersatzklagen nach nationalem Recht wegen Zuwiderhandlungen gegen wettbewerbsrechtliche Bestimmungen der Mitgliedstaaten und der Europäischen Union, ABl. Nr. L 349 vom 5.12.2014, S. 1.
+
+## § 37b
+<!-- {"label":"§ 37b","id":"NOR40192517","since":"2016-12-27","amended_by":"BGBl. I Nr. 56/2017"} -->
+
+**Begriffsbestimmungen**
+§ 37b. Im Sinn der Bestimmungen dieses Abschnitts bedeuten:
+- 1. Wettbewerbsrechtsverletzung: eine Zuwiderhandlung gegen das Kartellverbot (§ 1), das Missbrauchsverbot (§ 5) und das Verbot gegen Vergeltungsmaßnahmen (§ 6) sowie gegen Artikel 101 oder 102 AEUV, oder gegen solche Bestimmungen des nationalen Rechts eines Mitgliedstaats der Europäischen Union oder eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum, mit denen überwiegend das gleiche Ziel verfolgt wird wie mit den Artikeln 101 und 102 AEUV und die nach Artikel 3 Absatz 1 der Verordnung (EG) Nr. 1/2003 des Rates zur Durchführung der in den Artikeln 81 und 82 des Vertrags niedergelegten Wettbewerbsregeln, ABl. Nr. L 1 vom 4.1.2003, S. 1, auf denselben Fall und parallel zum Wettbewerbsrecht der Union angewandt werden, mit Ausnahme nationaler Rechtsvorschriften, mit denen natürlichen Personen strafrechtliche Sanktionen auferlegt werden, sofern diese nicht als Mittel dienen, um die für Unternehmen geltenden Wettbewerbsregeln durchzusetzen;
+- 2. Rechtsverletzer: der Unternehmer oder die Unternehmensvereinigung, der beziehungsweise die eine Wettbewerbsrechtsverletzung (Z 1) begangen hat;
+- 3. Wettbewerbsbehörde: das Kartellgericht, die Bundeswettbewerbsbehörde, der Bundeskartellanwalt, die Kommission der Europäischen Union oder eine andere Wettbewerbsbehörde im Sinn der Verordnung (EG) Nr. 1/2003;
+- 4. Kronzeugenerklärung: die freiwillige Erklärung einer an einem Kartell zwischen Wettbewerbern beteiligten Person über deren Kenntnis des Kartells und über ihre Beteiligung daran, die gegenüber einer Wettbewerbsbehörde abgegeben wird, um den Erlass oder die Ermäßigung der wegen dieser Beteiligung zu verhängenden Geldbuße durch Beschluss oder Einstellung des Verfahrens zu erwirken; davon erfasst ist auch die Aufzeichnung einer Erklärung;
+- 5. Vergleichsausführung: die freiwillige Darlegung eines Unternehmers gegenüber einer Wettbewerbsbehörde, die ein Anerkenntnis oder den Verzicht auf das Bestreiten seiner Beteiligung an einer Wettbewerbsrechtsverletzung und seiner Verantwortung dafür enthält und eigens dazu abgegeben wird, um der Wettbewerbsbehörde ein vereinfachtes oder beschleunigtes Verfahren zu ermöglichen;
+- 6. unmittelbarer Abnehmer: eine Person, die Waren oder Dienstleistungen, die Gegenstand einer Wettbewerbsrechtsverletzung waren, unmittelbar von einer Person erworben hat, die die Wettbewerbsrechtsverletzung begangen hat;
+- 7. mittelbarer Abnehmer: eine Person, die Waren oder Dienstleistungen nicht unmittelbar von einer Person erworben hat, die die Wettbewerbsrechtsverletzung begangen hat, sondern von einem unmittelbaren Abnehmer oder einem nachfolgenden Abnehmer, wobei die Waren oder Dienstleistungen entweder Gegenstand einer Wettbewerbsrechtsverletzung waren oder solche Waren oder Dienstleistungen enthalten oder aus solchen hervorgegangen sind.
+
+## § 37c
+<!-- {"label":"§ 37c","id":"NOR40192518","since":"2016-12-27","amended_by":"BGBl. I Nr. 56/2017"} -->
+
+**Haftung**
+§ 37c. (1) Wer schuldhaft eine Wettbewerbsrechtsverletzung begeht, ist zum Ersatz des dadurch verursachten Schadens verpflichtet.
+(2) Es wird vermutet, dass ein Kartell zwischen Wettbewerbern einen Schaden verursacht. Diese Vermutung kann widerlegt werden.
+
+## § 37d
+<!-- {"label":"§ 37d","id":"NOR40192519","since":"2016-12-27","amended_by":"BGBl. I Nr. 56/2017"} -->
+
+**Gegenstand des Ersatzes**
+§ 37d. (1) Der Ersatz des Schadens umfasst auch den entgangenen Gewinn.
+(2) Der Ersatzpflichtige hat die Schadenersatzforderung ab Eintritt des Schadens in sinngemäßer Anwendung des § 1333 ABGB zu verzinsen.
+
+## § 37e
+<!-- {"label":"§ 37e","id":"NOR40192520","since":"2016-12-27","amended_by":"BGBl. I Nr. 56/2017"} -->
+
+**Mehrheit von Ersatzpflichtigen**
+§ 37e. (1) Unternehmer, die durch gemeinschaftliches Handeln eine Wettbewerbsrechtsverletzung begangen haben, haften solidarisch für den durch diese Wettbewerbsrechtsverletzung verursachten Schaden.
+(2) Ein Rechtsverletzer haftet aber nur seinen unmittelbaren und mittelbaren Abnehmern oder Lieferanten, wenn
+- 1. er ein kleines oder mittleres Unternehmen im Sinn der Empfehlung 2003/361/EG der Kommission betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen, ABl. Nr. L 124 vom 20.5.2003, S. 36, ist, das weniger als 250 Personen beschäftigt und entweder einen Jahresumsatz von höchstens 50 Mio. Euro erzielt oder eine Jahresbilanzsumme von höchstens 43 Mio. Euro aufweist,
+- 2. sein Anteil am relevanten Markt in der Zeit der Wettbewerbsrechtsverletzung stets weniger als 5 % betrug und
+- 3. eine uneingeschränkte Haftung seine wirtschaftliche Lebensfähigkeit unwiederbringlich gefährdet und seine Aktiva völlig entwertet,
+es sei denn, der Rechtsverletzer hat die Wettbewerbsrechtsverletzung organisiert, andere Unternehmer gezwungen, sich an der Wettbewerbsrechtsverletzung zu beteiligen, oder nach Feststellung einer Wettbewerbsbehörde (§ 37i Abs. 2) bereits früher eine Wettbewerbsrechtsverletzung begangen.
+(3) Eine Person, die ihre Kenntnis eines geheimen Kartells zwischen Wettbewerbern und ihre Beteiligung daran freiwillig gegenüber einer Wettbewerbsbehörde offengelegt hat und der dafür durch Beschluss oder Einstellung des Verfahrens die wegen ihrer Beteiligung am Kartell zu verhängende Geldbuße erlassen wurde (Kronzeuge), haftet nur gegenüber ihren unmittelbaren und mittelbaren Abnehmern oder Lieferanten, es sei denn, die anderen Geschädigten können von den anderen Haftpflichtigen keinen vollständigen Schadenersatz erlangen.
+(4) Der Rückersatzanspruch eines in Anspruch genommenen Rechtsverletzers gegen die übrigen Rechtsverletzer (Ausgleichsbetrag) bestimmt sich anhand der relativen Verantwortung aller Rechtsverletzer für den durch die Wettbewerbsrechtsverletzung entstandenen Schaden. Diese relative Verantwortung hängt von den Umständen des Einzelfalls ab, insbesondere von den Umsätzen, Marktanteilen und Rollen der beteiligten Rechtsverletzer bei der Wettbewerbsrechtsverletzung. Der Rückersatzanspruch gegen einen Kronzeugen (Abs. 3) ist für den Schaden, der unmittelbaren oder mittelbaren Abnehmern oder Lieferanten der Rechtsverletzer entstanden ist, mit der Höhe des Schadens begrenzt, den der Kronzeuge seinen eigenen unmittelbaren oder mittelbaren Abnehmern oder Lieferanten verursacht hat.
+
+## § 37f
+<!-- {"label":"§ 37f","id":"NOR40192521","since":"2016-12-27","amended_by":"BGBl. I Nr. 56/2017"} -->
+
+**Beweislast bei Schadensüberwälzung**
+§ 37f. (1) Die beklagte Partei kann in einem Verfahren über den Ersatz des Schadens aus einer Wettbewerbsrechtsverletzung die Einrede erheben, dass die klagende Partei den sich aus einer Wettbewerbsrechtsverletzung ergebenden Preisaufschlag ganz oder teilweise weitergegeben hat. Dafür ist die beklagte Partei beweispflichtig. Die erfolgreiche Einrede lässt das Recht der klagenden Partei unberührt, Schadenersatz wegen entgangenen Gewinns zu fordern.
+(2) Macht ein mittelbarer Abnehmer gegen einen Rechtsverletzer einen Schaden geltend, der auf ihn im Sinn des Abs. 1 von einem Abnehmer einer vorgelagerten Vertriebsstufe überwälzt wurde, so liegt ihm der Beweis ob, dass der Preisaufschlag an ihn weiter gegeben wurde.
+(3) Weist der mittelbare Abnehmer in einer Situation nach Abs. 2 nach, dass
+- 1. die beklagte Partei eine Wettbewerbsrechtsverletzung begangen hat,
+- 2. diese einen Preisaufschlag für deren unmittelbare Abnehmer zur Folge hatte, und
+- 3. er Waren oder Dienstleistungen erworben hat, die Gegenstand der Wettbewerbsrechtsverletzung waren oder solche Waren oder Dienstleistungen enthalten oder aus solchen hervorgegangen sind,
+so wird die Weitergabe eines Preisaufschlags vermutet. Die beklagte Partei kann die Vermutung durch die Glaubhaftmachung des Gegenteils entkräften.
+(4) Zur Frage der Schadensüberwälzung kann den Streit verkünden (§ 21 ZPO):
+- 1. die von einem unmittelbaren Abnehmer als Rechtsverletzer geklagte Partei einem mittelbaren Abnehmer;
+- 2. die von einem mittelbaren Abnehmer als Rechtsverletzer geklagte Partei einem unmittelbaren Abnehmer.
+Der unmittelbare oder mittelbare Abnehmer, dem der Beklagte rechtzeitig den Streit verkündet hat, ist an die rechtskräftige Entscheidung des Gerichts über die Schadensüberwälzung gebunden.
+(5) Abs. 1 bis 4 gelten sinngemäß, wenn die Wettbewerbsrechtsverletzung die Belieferung des Rechtsverletzers betrifft und der Schaden in einem zu geringen Preis besteht.
+
+## § 37g
+<!-- {"label":"§ 37g","id":"NOR40192522","since":"2016-12-27","amended_by":"BGBl. I Nr. 56/2017"} -->
+
+**Wirkung einer einvernehmlichen Streitbeilegung**
+§ 37g. (1) Einigt sich ein Geschädigter mit einem Rechtsverletzer über die Leistung eines Ersatzbetrages (Vergleich), so verringert sich sein Ersatzanspruch gegen die übrigen Rechtsverletzer um den Anteil, mit dem der vergleichende Rechtsverletzer verantwortlich ist.
+(2) Ein Rechtsverletzer, der sich mit einem Geschädigten verglichen hat, ist anderen Rechtsverletzern gegenüber für die Ersatzansprüche dieses Geschädigten nicht zum Rückersatz verpflichtet. Dem Geschädigten haftet er für einen nach Abs. 1 verringerten Ersatzanspruch nur soweit, als dieser Ersatzanspruch bei den anderen Rechtsverletzern uneinbringlich ist. Die Haftung im Fall der Uneinbringlichkeit kann vertraglich abbedungen werden.
+(3) Bei Rückersatzansprüchen (§ 37e Abs. 4 erster Satz) gegen einen Rechtsverletzer, der sich mit einem Geschädigten verglichen hat, für Zahlungen an einen nicht am Vergleich beteiligten Geschädigten sind aus dem Vergleich geleistete Zahlungen entsprechend der relativen Verantwortung anteilig zu berücksichtigen.
+(4) Wenn eine einvernehmliche Regelung zwischen den Parteien zu erwarten ist, kann das Gericht, das über den Ersatz des Schadens aus einer Wettbewerbsrechtsverletzung entscheidet, mit dem Verfahren innehalten. Das Innehalten darf während des Verfahrens über eine Sache nur für einen Zeitraum von höchstens zwei Jahren angeordnet werden; ansonsten ist § 29 Abs. 2 bis 4 AußStrG anzuwenden.
+
+## § 37h
+<!-- {"label":"§ 37h","id":"NOR40192523","since":"2016-12-27","amended_by":"BGBl. I Nr. 56/2017"} -->
+
+**Verjährung**
+§ 37h. (1) Das Recht, den Ersatz eines Schadens geltend zu machen, der durch eine Wettbewerbsrechtsverletzung verursacht wurde, verjährt in fünf Jahren von dem Zeitpunkt an, in dem der Geschädigte von der Person des Schädigers, vom Schaden, von dem den Schaden verursachenden Verhalten sowie von der Tatsache, dass dieses Verhalten eine Wettbewerbsrechtsverletzung darstellt, Kenntnis erlangt hat oder vernünftigerweise hätte erlangen müssen. Ohne Rücksicht auf die Kenntnis oder das Kennenmüssen verjährt der Ersatzanspruch in zehn Jahren vom Schadenseintritt an. Die Fristen beginnen nicht, bevor die Wettbewerbsrechtsverletzung beendet ist.
+(2) Die Verjährung eines Ersatzanspruchs wird gehemmt:
+- 1. für die Dauer eines auf die Entscheidung einer Wettbewerbsbehörde gegen die Wettbewerbsrechtsverletzung gerichteten Verfahrens,
+- 2. für die Dauer einer Untersuchungsmaßnahme einer Wettbewerbsbehörde gegen die Wettbewerbsrechtsverletzung und
+- 3. für die Dauer von Vergleichsverhandlungen im Sinn des § 37g.
+Die Hemmung endet im Fall der Z 1 und 2 ein Jahr nach der rechtskräftigen Entscheidung oder anderweitigen Beendigung des auf eine Entscheidung einer Wettbewerbsbehörde gegen die Wettbewerbsrechtsverletzung gerichteten Verfahrens oder der Beendigung der Untersuchungsmaßnahme. Im Fall der Z 3 ist nach Abbruch der Vergleichsverhandlungen zur Verhinderung des Ablaufs der Verjährungsfrist eine Klage binnen angemessener Frist einzubringen und gehörig fortzusetzen.
+(3) Die Verjährungsfrist des Ersatzanspruchs eines Geschädigten, der nicht unmittelbarer und mittelbarer Abnehmer oder Lieferant eines Kronzeugen (§ 37e Abs. 3) ist, gegen diesen Kronzeugen ist für die Dauer von Verfahren zur Geltendmachung und zwangsweisen Einbringung des Ersatzanspruchs gegen die anderen Rechtsverletzer gehemmt. Die Hemmung endet ein Jahr nach einem erfolglosen Exekutionsversuch jeweils gegen die anderen Rechtsverletzer.
+
+## § 37i
+<!-- {"label":"§ 37i","id":"NOR40192524","since":"2016-12-27","amended_by":"BGBl. I Nr. 56/2017"} -->
+
+**Wirkung eines Verfahrens vor einer Wettbewerbsbehörde**
+§ 37i. (1) Ein Rechtsstreit über den Ersatz des Schadens aus einer Wettbewerbsrechtsverletzung kann bis zur Erledigung des Verfahrens einer Wettbewerbsbehörde über die Wettbewerbsrechtsverletzung unterbrochen werden.
+(2) Ein Gericht, das über den Ersatz des Schadens aus einer Wettbewerbsrechtsverletzung entscheidet, ist an die Feststellung der Wettbewerbsrechtsverletzung gebunden, wie sie in einer rechtskräftigen Entscheidung einer Wettbewerbsbehörde oder eines Gerichts, das im Instanzenzug über die Entscheidung einer Wettbewerbsbehörde abspricht, getroffen wurde.
+
+## § 37j
+<!-- {"label":"§ 37j","id":"NOR40192525","since":"2016-12-27","amended_by":"BGBl. I Nr. 56/2017"} -->
+
+**Offenlegung von Beweismitteln**
+§ 37j. (1) In Verfahren, die Ersatzansprüche aus einer Wettbewerbsrechtsverletzung zum Gegenstand haben, reicht es aus, wenn die Klage zumindest soweit substanziiert ist, als diejenigen Tatsachen und Beweismittel enthalten sind, die dem Kläger mit zumutbarem Aufwand zugänglich sind und die die Plausibilität eines Schadenersatzanspruchs ausreichend stützen.
+(2) Auf begründeten Antrag einer Partei kann das Gericht in Verfahren nach Abs. 1 der Gegenpartei oder einem Dritten nach ihrer Anhörung auftragen, Beweismittel offenzulegen, die sich in ihrer Verfügungsgewalt befinden, einschließlich solcher Beweismittel, die vertrauliche Informationen enthalten, wenn die Offenlegung unter Berücksichtigung der berechtigten Interessen aller Parteien und der betroffenen Dritten verhältnismäßig ist. Auch ein Dritter, von dem Offenlegung begehrt wird, kann gemäß § 307 Abs. 1 ZPO vom Gericht vernommen werden.
+(3) Der Kläger oder der Beklagte muss Beweismittel oder relevante Kategorien von Beweismitteln, deren Offenlegung nach Abs. 2 begehrt wird, so genau und so präzise wie möglich abgrenzen, wie dies auf der Grundlage der mit zumutbarem Aufwand zugänglichen Tatsachen möglich ist.
+(4) Bei der Prüfung der Verhältnismäßigkeit im Sinn des Abs. 2 sind die berechtigten Interessen aller Parteien und betroffenen Dritten gegeneinander abzuwägen; insbesondere ist zu berücksichtigen,
+- 1. inwieweit das Vorbringen der Parteien durch zugängliche Tatsachen und Beweismittel gestützt wird, die den Antrag auf Offenlegung von Beweismitteln rechtfertigen;
+- 2. welcher Umfang und welche Kosten mit der Offenlegung, insbesondere für betroffene Dritte, verbunden sind, wobei eine nicht gezielte Suche nach Informationen, die für die Verfahrensbeteiligten wahrscheinlich nicht relevant sind, verhindert werden sollte, und
+- 3. ob die offenzulegenden Beweismittel vertrauliche Informationen — insbesondere über Dritte — enthalten und welche Vorkehrungen zum Schutz dieser vertraulichen Informationen bestehen.
+(5) Das Interesse von Unternehmern, Schadenersatzklagen aufgrund von Wettbewerbsrechtsverletzungen zu vermeiden, ist nicht schutzwürdig und im Rahmen der Verhältnismäßigkeitsprüfung unbeachtet zu lassen.
+(6) Das Gericht hat wirksame Maßnahmen für den Schutz vertraulicher Informationen anzuordnen; dabei kann es insbesondere
+- 1. die Vorlage eines von vertraulichen Informationen bereinigten Auszugs eines Dokuments anordnen,
+- 2. die Öffentlichkeit von der Verhandlung ausschließen,
+- 3. bis auf die Parteien und ihre Vertreter den Personenkreis beschränken, der von den Beweismitteln Kenntnis erlangen darf, soweit dadurch nicht die Parteienrechte ungebührlich eingeschränkt werden, oder
+- 4. einen Sachverständigen anweisen, eine Zusammenfassung vorzulegen, die keine vertraulichen Informationen enthält.
+(7) Der zur Offenlegung eines Beweismittels Verpflichtete kann verlangen, dass bestimmte, einzeln bezeichnete Beweismittel wegen einer gesetzlich anerkannten Verschwiegenheitspflicht oder eines ihm zustehenden Rechts zur Verweigerung der Aussage gemäß § 157 Abs. 1 Z 2 bis 5 StPO nur gegenüber dem Gericht offengelegt werden. In diesem Fall hat das Gericht nach Sichtung der Beweismittel ohne Beteiligung der Parteien mit Beschluss zu entscheiden, ob sie auch der die Offenlegung begehrenden Partei gegenüber offengelegt werden.
+(8) Die Entscheidung, die die Offenlegung anordnet, kann von dem zur Offenlegung Verpflichteten angefochten werden. Die Verweigerung der Offenlegung kann erst mit der Endentscheidung von der die Offenlegung begehrenden Partei angefochten werden.
+(9) Ein Beschluss nach Abs. 2 ist nach seiner Rechtskraft vollstreckbar. Für die Durchsetzung eines solchen Beschlusses gilt § 79 AußStrG sinngemäß.
+
+## § 37k
+<!-- {"label":"§ 37k","id":"NOR40192526","since":"2016-12-27","amended_by":"BGBl. I Nr. 56/2017"} -->
+
+**Offenlegung und Verwendung von aktenkundigen Beweismitteln**
+§ 37k. (1) Das Gericht kann auch um Offenlegung von Beweismitteln, die sich in Akten von Gerichten oder Behörden befinden, im Weg der Rechts- und Amtshilfe ersuchen, wenn solche Beweismittel nicht von den Parteien oder einem Dritten mit zumutbarem Aufwand beigeschafft werden können.
+(2) Ist der Antrag auf die Offenlegung von Informationen gerichtet, die sich in den Akten einer Wettbewerbsbehörde befinden, so hat das Gericht im Rahmen der Prüfung der Verhältnismäßigkeit des Offenlegungsantrags neben § 37j Abs. 4 auch zu berücksichtigen, wie bestimmt einzelne Unterlagen hinsichtlich Art, Gegenstand oder Inhalt bezeichnet wurden und ob die Notwendigkeit besteht, die Offenlegung zu beschränken, um die Wirksamkeit der behördlichen Rechtsdurchsetzung zu wahren. Das Gericht hat der Wettbewerbsbehörde vor der Entscheidung über den Antrag Gelegenheit zu geben, zu den Voraussetzungen Stellung zu nehmen; die Wettbewerbsbehörde kann auch von sich aus dem Gericht ihre Ansichten über die Verhältnismäßigkeit von Offenlegungsanträgen darlegen.
+(3) Die Offenlegung folgender Inhalte der Akten einer Wettbewerbsbehörde darf erst angeordnet werden, wenn die Wettbewerbsbehörde ihr Verfahren beendet hat:
+- 1. Informationen, die eigens für das Verfahren vor der Wettbewerbsbehörde erstellt wurden,
+- 2. Informationen, die die Wettbewerbsbehörde im Laufe ihres Verfahrens erstellt und den Parteien übermittelt hat, und
+- 3. zurückgezogene Vergleichsausführungen aus solchen Verfahren.
+(4) Die Offenlegung von Kronzeugenerklärungen oder Vergleichsausführungen darf nicht angeordnet werden. Dieses Verbot umfasst nicht Informationen, die unabhängig von einem wettbewerbsbehördlichen Verfahren vorliegen, auch wenn diese Informationen in den Akten einer Wettbewerbsbehörde vorhanden sind.
+(5) Die Beschränkungen für die Offenlegung von Beweismitteln aus den Akten einer Wettbewerbsbehörde nach den Abs. 3 und 4 gelten auch für Aufträge an die Parteien, solche Beweismittel vorzulegen. Die Verwendung von Beweismitteln aus den Akten einer Wettbewerbsbehörde ist unzulässig, soweit deren Vorlage nicht angeordnet werden kann.
+(6) Beweismittel, die eine Person allein durch Einsicht in die Akten einer Wettbewerbsbehörde erlangt hat, dürfen unbeschadet des Abs. 5 zweiter Satz nur von dieser Person in einem Verfahren über Ersatzansprüche aus einer Wettbewerbsrechtsverletzung oder von einer Person, die in die Rechte einer solchen Person eingetreten ist, verwendet werden.
+(7) Wird vorgebracht, dass sich das Offenlegungsbegehren auf eine Kronzeugenerklärung oder Vergleichsausführungen bezieht, so kann das Gericht die Vorlage dieser Beweismittel anordnen, um zu prüfen, ob und in welchem Ausmaß ihr Inhalt dem Verbot nach Abs. 4 unterliegt. Das Gericht darf für diese Beurteilung nur die zuständige Wettbewerbsbehörde zur Unterstützung heranziehen und den Verfasser der Beweismittel anhören. Das Gericht hat mit Beschluss zu entscheiden, ob und gegebenenfalls welche Teile der Beweismittel dem Verbot nach Abs. 4 unterliegen und daher nicht zum Akt zu nehmen sind. Eine solche Entscheidung kann nur vom Offenlegungspflichtigen und dem Verfasser des Beweismittels angefochten werden. Anderen Parteien oder Dritten darf das Gericht Zugang zu diesen Beweismitteln ausschließlich dann und in dem Umfang gewähren, in dem das Gericht rechtskräftig entschieden hat, dass diese Beweismittel dem Verbot nach Abs. 4 nicht unterliegen.
+(8) Wenn Teile eines Beweismittels unterschiedlichen Beschränkungen im Sinn dieser Bestimmung unterliegen, ist über die Offenlegung der betroffenen Teile nach den jeweils maßgeblichen Regeln zu entscheiden.
+
+## § 37l
+<!-- {"label":"§ 37l","id":"NOR40192527","since":"2016-12-27","amended_by":"BGBl. I Nr. 56/2017"} -->
+
+**Unterstützung durch Kartellgericht, Bundeskartellanwalt und Bundeswettbewerbsbehörde**
+§ 37l. Das Kartellgericht, der Bundeskartellanwalt und die Bundeswettbewerbsbehörde können auf Ersuchen eines Gerichts dieses bei der Festlegung der Höhe des Schadenersatzes unterstützen.
+
+## § 37m
+<!-- {"label":"§ 37m","id":"NOR40192528","since":"2016-12-27","amended_by":"BGBl. I Nr. 56/2017"} -->
+
+**Ordnungsstrafen**
+§ 37m. Das Gericht hat gegen Parteien und deren Vertreter sowie Dritte Ordnungsstrafen bis zu 100.000 Euro zu verhängen, wenn diese
+- 1. relevante Beweismittel dem Beweisführer entziehen, beseitigen oder zur Benützung untauglich machen,
+- 2. die Erfüllung der mit einer Anordnung zum Schutz vertraulicher Informationen auferlegten Verpflichtungen unterlassen oder verweigern oder
+- 3. nach § 37k Abs. 5 und 6 unzulässig Beweismittel benutzen.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40065823","since":"2006-01-01"} -->
