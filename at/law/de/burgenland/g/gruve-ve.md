@@ -13,7 +13,7 @@ language_status: "official"
 # Grundstücksverkehr-Vereinbarung
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"LBG12004812","since":"1993-04-17"} -->
+<!-- {"label":"Art. 1","id":"LBG40018816","since":"2016-12-29"} -->
 
 **Abschnitt I**
 **Geltungsbereich**
@@ -21,16 +21,16 @@ language_status: "official"
 Soweit Landesgesetze den Verkehr mit bebauten oder zur Bebauung bestimmten Grundstücken verwaltungsbehördlichen Beschränkungen unterwerfen (Art. 19 Abs. 1 Z 6 B-VG) und mit einer solchen Beschränkung zivilrechtliche Wirkungen verbunden sein sollen, sind im Sinn des Art. 15 Abs. 9 B-VG die entsprechenden zivilrechtlichen Bestimmungen, jedoch nur in Übereinstimmung mit den folgenden Regelungen, zu treffen.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"LBG40009342","since":"2009-01-24","amended_by":"LGBl. Nr. 41/2009"} -->
+<!-- {"label":"Art. 2","id":"LBG40018817","since":"2016-12-29"} -->
 
 **Abschnitt II**
 **Zivilrechtliche Wirkung der Verkehrsbeschränkung**
 **Artikel 2**
-(1) Solange die erforderliche verwaltungsbehördliche Genehmigung oder eine Bestätigung der Behörde über die Nichtuntersagung eines nach landesgesetzlichen Vorschriften anzuzeigenden Rechtsvorgangs nicht erteilt oder eine nach diesen Vorschriften erforderliche Erklärung nicht abgegeben ist, darf das zugrundeliegende Rechtsgeschäft nicht durchgeführt werden; insbesondere ist eine grundbücherliche Eintragung des Rechts nicht zulässig. Die Parteien sind jedoch an das Rechtsgeschäft gebunden. Mit der Versagung der Genehmigung beziehungsweise mit der Untersagung wird das Rechtsgeschäft rückwirkend rechtsunwirksam.
+(1) Solange die Behörde oder das Verwaltungsgericht einen landesgesetzlichen Beschränkungen unterworfenen Rechtsvorgang nicht rechtskräftig genehmigt hat (Art. 3 Abs. 1 Z 2) oder sonst bestätigt hat (Art. 3 Abs. 1 Z 3) oder solange eine nach den landesgesetzlichen Vorschriften erforderliche Erklärung nicht abgegeben ist (Art. 3 Abs. 1 Z 4), darf das zugrundeliegende Rechtsgeschäft nicht durchgeführt werden; insbesondere ist eine grundbücherliche Eintragung des Rechts nicht zulässig. Die Parteien sind jedoch an das Rechtsgeschäft gebunden. Mit der Versagung der Genehmigung beziehungsweise mit der Untersagung wird das Rechtsgeschäft rückwirkend rechtsunwirksam.
 (2) Ein Rechtsgeschäft wird auch unwirksam, wenn die Behörde davon Kenntnis erlangt und eine angemessene Frist zur Nachholung des Ansuchens um die erforderliche verwaltungsbehördliche Genehmigung, der erforderlichen Anzeige des Rechtsvorganges bei der Behörde oder der erforderlichen Erklärung setzt, diese Handlung aber nicht innerhalb dieser Frist nachgeholt wird.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"LBG12004814","since":"1993-04-17"} -->
+<!-- {"label":"Art. 3","id":"LBG40018818","since":"2016-12-29"} -->
 
 **Abschnitt III**
 **Grundbuchseintragungen**
@@ -46,7 +46,7 @@ Soweit Landesgesetze den Verkehr mit bebauten oder zur Bebauung bestimmten Grund
 - 2. eine Einantwortungsurkunde oder eine Amtsbestätigung nach § 178 AußStrG, in denen festgehalten ist, daß der Erbe beziehungsweise der Vermächtnisnehmer zum Kreis der gesetzlichen Erben gehört.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"LBG12004815","since":"1993-04-17"} -->
+<!-- {"label":"Art. 4","id":"LBG40018819","since":"2016-12-29"} -->
 
 **Artikel 4**
 **Unwirksamkeit der Eintragung**
@@ -86,16 +86,16 @@ Das Exekutionsgericht hat die Beschlüsse, mit denen die Zwangsversteigerung bew
 (3) Wird ein Antrag oder eine Anzeige nach Abs. 1 nicht fristgerecht gestellt beziehungsweise erstattet oder kommt dem Exekutionsgericht binnen der im Abs. 2 genannten Frist ein Bescheid der Behörde zu, mit dem die Genehmigung versagt oder der Erwerb durch den Meistbietenden untersagt wird, und wird die Versagung beziehungsweise die Untersagung rechtskräftig, so hat das Exekutionsgericht auf Antrag eine erneute Versteigerung anzuordnen.
 
 ## Art. 8
-<!-- {"label":"Art. 8","id":"LBG40009340","since":"2005-05-28","amended_by":"LGBl. Nr. 45/2005"} -->
+<!-- {"label":"Art. 8","id":"LBG40018820","since":"2016-12-29"} -->
 
 **Artikel 8**
 **Erneute Versteigerung**
 (1) Im neuen Versteigerungstermin dürfen als Bieter nur Personen zugelassen werden, die
-- 1. einen Bescheid oder eine Bestätigung im Sinn des Art. 3 Abs. 1 Z 1 bis 3 vorweisen oder
+- 1. einen Bescheid, eine verwaltungsgerichtliche Entscheidung oder eine Bestätigung im Sinn des Art. 3 Abs. 1 Z 1 bis 3 vorweisen oder
 - 2. dem Exekutionsgericht eine Erklärung im Sinn des Art. 3 Abs. 1 Z 4 vorlegen.
-(2) Zwischen Bekanntmachung des neuen Versteigerungstermins und der Versteigerung muß ein Zeitraum von mindestens sechs Monaten liegen. In Bundesländern, in denen vorgesehen ist, daß ein Bescheid oder eine Bestätigung im Sinn des Abs. 1 Z 1 binnen kürzerer Frist zu erlassen ist, muß bei der Anberaumung des neuen Versteigerungstermins nur diese Frist zuzüglich einer Frist von zwei Wochen eingehalten werden.
+(2) Zwischen Bekanntmachung des neuen Versteigerungstermins und der Versteigerung muß ein Zeitraum von mindestens sechs Monaten liegen. In Bundesländern, in denen vorgesehen ist, daß ein Bescheid, eine verwaltungsgerichtliche Entscheidung oder eine Bestätigung im Sinn des Abs. 1 Z 1 binnen kürzerer Frist zu erlassen ist, muß bei der Anberaumung des neuen Versteigerungstermins nur diese Frist zuzüglich einer Frist von zwei Wochen eingehalten werden.
 (3) Bei der erneuten Versteigerung richtet sich das geringste Gebot stets nach § 151 Abs. 1 EO, soweit nicht Abs. 6 anzuwenden ist.
-(4) Ist nach den landesgesetzlichen Regelungen ein Bescheid oder eine Bestätigung im Sinn des Art. 3 Z 1 bis 3 erforderlich (Abs. 1 Z 1) und wird binnen der landesgesetzlich vorgesehenen Frist kein Antrag auf Genehmigung gestellt beziehungsweise keine Anzeige erstattet, so hat die Behörde dies dem Exekutionsgericht unverzüglich mitzuteilen. Das Gericht hat sodann den neuen Versteigerungstermin abzuberaumen.
+(4) Ist nach den landesgesetzlichen Regelungen ein Bescheid, eine verwaltungsgerichtliche Entscheidung oder eine Bestätigung im Sinn des Art. 3 Z 1 bis 3 erforderlich (Abs. 1 Z 1) und wird binnen der landesgesetzlich vorgesehenen Frist kein Antrag auf Genehmigung gestellt beziehungsweise keine Anzeige erstattet, so hat die Behörde dies dem Exekutionsgericht unverzüglich mitzuteilen. Das Gericht hat sodann den neuen Versteigerungstermin abzuberaumen.
 (5) Im Fall des Abs. 4 oder wenn im erneuten Versteigerungstermin keine Bieter auftreten oder keine gültigen Anbot abgegeben werden, hat das Exekutionsgericht den Beschluß über die Erteilung des Zuschlags an den Meistbietenden des ersten Versteigerungstermins für wirksam zu erklären, auszufertigen und zu verlautbaren und die Behörde hievon zu verständigen.
 (6) Wird die erneute Versteigerung erforderlich, weil der Meistbietende der ersten Versteigerung den Antrag oder die Anzeige nach Art. 7 Abs. 1 nicht fristgerecht gestellt beziehungsweise erstattet oder eine Erklärung nicht fristgerecht vorgelegt hat, so sind die Bestimmungen der Exekutionsordnung über die Wiederversteigerung anzuwenden.
 
@@ -109,15 +109,15 @@ Das Exekutionsgericht hat die Beschlüsse, mit denen die Zwangsversteigerung bew
 (3) Wird ein Antrag oder eine Anzeige nach Abs. 1 nicht fristgerecht gestellt beziehungsweise erstattet oder kommt dem Exekutionsgericht binnen der im Abs. 2 genannten Frist ein Bescheid der Behörde zu, mit dem die Genehmigung versagt oder der Erwerb durch den Überbieter untersagt wird, und wird die Versagung beziehungsweise die Untersagung rechtskräftig, so hat das Exekutionsgericht das Überbot zurückzuweisen.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"LBG40009343","since":"2009-01-24","amended_by":"LGBl. Nr. 41/2009"} -->
+<!-- {"label":"Art. 10","id":"LBG40018821","since":"2016-12-29"} -->
 
 **Abschnitt V**
-**Freiwillige Feilbietung**
+**Öffentliche Feilbietung**
 **Artikel 10**
-Der Abschnitt IV ist auf die freiwillige Feilbietung einer Liegenschaft (§§ 191 ff Außerstreitgesetz) und die Versteigerung einer gemeinschaftlichen Liegenschaft (§ 352 EO) entsprechend anzuwenden.
+Der Abschnitt IV ist auf die freiwillige Feilbietung einer Liegenschaft und die Versteigerung einer gemeinschaftlichen Liegenschaft (§ 352 EO) entsprechend anzuwenden.
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"LBG12004822","since":"1993-04-17"} -->
+<!-- {"label":"Art. 11","id":"LBG40018822","since":"2016-12-29"} -->
 
 **Abschnitt VI**
 **Erwerb von Todes wegen**
@@ -125,7 +125,7 @@ Der Abschnitt IV ist auf die freiwillige Feilbietung einer Liegenschaft (§§ 19
 Stellt das Verlassenschaftsgericht auf Grund der ihm zur Verfügung stehenden Unterlagen fest, daß ein Erbe, der durch die Einantwortung eine zum Nachlaß gehörende Liegenschaft erwirbt, oder ein Vermächtnisnehmer, dem eine Liegenschaft vermacht ist, zum Kreis der gesetzlichen Erben gehören, so hat es dies in der Einantwortungsurkunde beziehungsweise in der Amtsbestätigung nach § 178 AußStrG festzuhalten. Ist dies nicht der Fall, so gelten für den Erben die Art. 12 bis 16.
 
 ## Art. 12
-<!-- {"label":"Art. 12","id":"LBG12004823","since":"1993-04-17"} -->
+<!-- {"label":"Art. 12","id":"LBG40018823","since":"2016-12-29"} -->
 
 **Artikel 12**
 (1) Ein Erbe, der durch Einantwortung eine zum Nachlaß gehörige Liegenschaft erwirbt, hat binnen sechs Monaten ab Rechtskraft die Einantwortung
@@ -134,25 +134,25 @@ Stellt das Verlassenschaftsgericht auf Grund der ihm zur Verfügung stehenden Un
 (2) Ist sechs Monate nach Rechtskraft der Einantwortung von der Behörde ein Verfahren über die Genehmigungs-, Anzeige- oder Erklärungsbedürftigkeit oder die Genehmigung des Erwerbs des Erben oder des anderen (Abs. 1 Z 2) oder über die Anzeige einer dieser Personen noch anhängig, so endet die Frist zur Vorlage der Behördenentscheidungen im Sinne des Abs. 1 nicht vor Ablauf eines Monats ab dem rechtskräftigen Abschluß dieses Verfahrens.
 
 ## Art. 13
-<!-- {"label":"Art. 13","id":"LBG12004824","since":"1993-04-17"} -->
+<!-- {"label":"Art. 13","id":"LBG40018824","since":"2016-12-29"} -->
 
 **Artikel 13**
 Wird eine der im Art. 12. Abs. 1 Z 1 genannten Urkunden fristgerecht vorgelegt, so hat das Verlassenschaftsgericht die Bestimmungen über die Verbücherung der Abhandlungsergebnisse mit der Maßgabe anzuwenden, daß die Frist des § 29 Abs. 1 letzter Satz des Liegenschaftsteilungsgesetzes erst mit der Vorlage der Urkunden zu laufen beginnt.
 
 ## Art. 14
-<!-- {"label":"Art. 14","id":"LBG12004825","since":"1993-04-17"} -->
+<!-- {"label":"Art. 14","id":"LBG40018825","since":"2016-12-29"} -->
 
 **Artikel 14**
 Hat der Erbe binnen sechs Monaten ab Rechtskraft der Einantwortung eine Urkunde im Sinn des Art. 12 Abs. 1 nicht vorgelegt, so hat das Verlassenschaftsgericht dies der Behörde mitzuteilen.
 
 ## Art. 15
-<!-- {"label":"Art. 15","id":"LBG12004826","since":"1993-04-17"} -->
+<!-- {"label":"Art. 15","id":"LBG40018826","since":"2016-12-29"} -->
 
 **Artikel 15**
 Ist bei Einlangen dieser Mitteilung ein Verfahren im Sinn des Art. 12 Abs. 2 nicht anhängig, so hat das Grundbuchsgericht die Liegenschaft auf Antrag der Behörde in sinngemäßer Anwendung des § 352 EO zu versteigern.
 
 ## Art. 16
-<!-- {"label":"Art. 16","id":"LBG12004827","since":"1993-04-17"} -->
+<!-- {"label":"Art. 16","id":"LBG40018827","since":"2016-12-29"} -->
 
 **Artikel 16**
 (1) Ist bei Einlangen der Mitteilung gemäß Art. 14 ein Verfahren im Sinn des Art. 12 Abs. 2 anhängig, so hat die Behörde dies dem Verlassenschaftsgericht mitzuteilen; der rechtskräftige Abschluß des Verfahrens ist abzuwarten.
@@ -160,7 +160,7 @@ Ist bei Einlangen dieser Mitteilung ein Verfahren im Sinn des Art. 12 Abs. 2 nic
 (3) Endet das Verfahren mit einer rechtskräftigen Entscheidung, durch die dem Erwerb des Erben oder des andern (Art. 12 Abs. 1 Z 2) die Genehmigung versagt oder der Erwerb des Erben oder des anderen untersagt wird, so ist die Liegenschaft gemäß Art. 15 zu versteigern.
 
 ## Art. 17
-<!-- {"label":"Art. 17","id":"LBG12004832","since":"1993-04-17"} -->
+<!-- {"label":"Art. 17","id":"LBG40018828","since":"2016-12-29"} -->
 
 **Artikel 17**
 Ein gemäß Art. 15 oder Art. 16 Abs. 3 durchzuführendes Versteigerungsverfahren ist auf Antrag des Erben oder des anderen (Art. 12 Abs. 2 Z 2) nach Bezahlung der aufgelaufenen Exekutionskosten einzustellen (§ 39 EO), wenn dem Gericht eine der im Art. 12 Abs. 1 genannten Urkunden vorgelegt wird.
