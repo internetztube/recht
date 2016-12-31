@@ -2668,25 +2668,23 @@ Das Vorliegen der Voraussetzung gemäß Z 1 bis 3 ist durch den Bankprüfer zu b
 § 166. Mit der Vollziehung dieses Bundesgesetzes ist bezüglich der Befreiung von Gebühren nach dem GGG 1984 der Bundesminister für Justiz, hinsichtlich § 32 Abs. 4, § 59, § 60, § 117, § 118 Abs. 5 und § 119 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR40177890","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+<!-- {"label":"§ 167","id":"NOR40190079","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Inkrafttreten**
 § 167. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2015 in Kraft.
 (2) Das Inhaltsverzeichnis hinsichtlich des § 99, § 2 Z 109, § 74 Abs. 6 und 7, § 84 Abs. 8a, § 99 und § 126 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 127/2015 treten mit 1. Juli 2015 in Kraft.
 (3) § 123d Abs. 1 und 2 treten mit 31. Dezember 2015 in Kraft.
+(4) Das Inhaltsverzeichnis hinsichtlich des § 4a sowie § 4a samt Überschrift und § 84 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit 1. Jänner 2017 in Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40177891","since":"2015-12-29"} -->
+<!-- {"label":"Art. 1","id":"NOR40190081","since":"2016-12-31"} -->
 
 **Artikel 1**
-**Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 159/2015, zu den §§ 1 bis 3a, 13, 16, 44, 46, 47, 58 bis 60, 67a, 80, 88, 91, 93, 95, 97a, 105, 111 bis 113a, 116, 116a, 119a, 121, 123 bis 130, 133, 158a bis 159 und 165, BGBl. I Nr. 98/2014)**
-Dieses Bundesgesetz dient dem Wirksamwerden
-- 1. der Verordnung (EU) Nr. 806/2014 zur Festlegung einheitlicher Vorschriften und eines einheitlichen Verfahrens für die Abwicklung von Kreditinstituten und bestimmten Wertpapierfirmen im Rahmen eines einheitlichen Abwicklungsmechanismus und eines einheitlichen Abwicklungsfonds sowie zur Änderung der Verordnung (EU) 1093/2010, ABl. Nr. L 225 vom 30.07.2014, S. 1,
-- 2. der Durchführungsverordnung (EU) 2015/81 des Rates vom 19. Dezember 2014 zur Festlegung einheitlicher Modalitäten für die Anwendung der Verordnung (EU) Nr. 806/2014 des Europäischen Parlaments und des Rates im Hinblick auf im Voraus erhobene Beiträge zum einheitlichen Abwicklungsfonds, ABl. Nr. L 15 vom 22.01.2015, S. 8,
-- 3. der Delegierten Verordnung (EU) 2015/63 der Kommission vom 21. Oktober 2014 zur Ergänzung der Richtlinie 2014/59/EU im Hinblick auf im Voraus erhobene Beiträge zu Abwicklungsfinanzierungsmechanismen, ABl. Nr. L 11 vom 17.01.2015, S. 44,
-- 4. und des Übereinkommens über die Übertragung von Beiträgen auf den Einheitlichen Abwicklungsfonds und über die gemeinsame Nutzung dieser Beiträge,
-- 5. und der teilweisen Umsetzung der Richtlinie 2014/17/EU über Wohnimmobilienkreditverträge für Verbraucher und zur Änderung der Richtlinien 2008/48/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010, ABl. Nr. L 60 vom 28.02.2014 S. 34, zuletzt berichtigt durch ABl. Nr. L 246 vom 23.09.2015 S. 11, hinsichtlich der aufsichtsrechtlichen Vorschriften für Kreditinstitute.
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 118/2016, zu den §§ 4a, 84 und 105, BGBl. I Nr. 98/2014)**
+Durch dieses Bundesgesetz werden
+- 1. die Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 05.06.2015 S. 73, umgesetzt und
+- 2. die erforderlichen Maßnahmen zur Durchsetzung der Verordnung (EU) 2015/847 über die Übermittlung von Angaben bei Geldtransfers und zur Aufhebung der Verordnung (EU) Nr. 1781/2006, ABl. Nr. L 141 vom 05.06.2015 S. 1, geschaffen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40167116","since":"2015-01-01"} -->
