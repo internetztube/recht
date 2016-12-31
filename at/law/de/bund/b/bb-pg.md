@@ -1160,16 +1160,6 @@ Die Österreichischen Bundesbahnen haben bei der Bemessung und Auszahlung der na
 **Befristeter Entfall der Zustimmung des Bundesministers für Finanzen zu vorzeitigen Ruhestandsversetzungen**
 § 65b. Das in § 2 Abs. 4 vorgesehene Erfordernis der Zustimmung des Bundesministers für Finanzen entfällt für einen Zeitraum von drei Jahren. Dieser Zeitraum beginnt am Tag des Inkrafttretens der in § 52 Abs. 2a des Bundesbahngesetzes, BGBl. Nr. 825/1992, vorgesehenen Verordnung.
 
-## § 65c
-<!-- {"label":"§ 65c","id":"NOR40137736","since":"2013-01-01"} -->
-
-**Übergangsbestimmungen zur Novelle BGBl. I Nr. 35/2012**
-§ 65c. Die Zahl „480“ in § 2b Abs. 1 wird für Pensionsantritte, die in den in der linken Spalte angeführten Zeiträumen erfolgen, durch die in der rechten Spalte angeführte Zahl ersetzt:
-| 1. Jänner 2013 bis 31. Dezember 2013 | 456 |
-| 1. Jänner 2014 bis 31. Dezember 2014 | 462 |
-| 1. Jänner 2015 bis 31. Dezember 2015 | 468 |
-| 1. Jänner 2016 bis 31. Dezember 2016 | 474 |
-
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40172019","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
 
