@@ -62,7 +62,7 @@ Ausspielungen nach diesem Absatz dürfen nur an ortsfesten Veranstaltungsorten u
 Eine Ausspielung mit Kartenspielen in Turnierform zum bloßen Zeitvertreib ist ab 1. Jänner 2011 vor ihrer Durchführung dem Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel in elektronischem Weg anzuzeigen. Der Bundesminister für Finanzen kann dabei im Verordnungsweg nähere Details der elektronischen Übermittlung regeln.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40124337","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 5","id":"NOR40189733","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Landesausspielungen mit Glücksspielautomaten**
 § 5. (1) Landesausspielungen mit Glücksspielautomaten sind Ausspielungen nach § 2 Abs. 3 an ortsfesten, öffentlich zugänglichen Betriebsstätten unter Einhaltung ordnungspolitischer Mindestanforderungen an Bewilligungswerber (Abs. 2) sowie besonderer Begleitmaßnahmen der Spielsuchtvorbeugung (Abs. 3 bis 5), der Geldwäschevorbeugung (Abs. 6) und der Aufsicht (Abs. 7)
@@ -201,7 +201,7 @@ Die Einwohnerzahl der Gemeinden richtet sich dabei nach dem von der Bundesanstal
 (2) Die Ausspielungen nach den §§ 6 bis 12 können ein- oder mehrstufig durchgeführt werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40166780","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 14","id":"NOR40189736","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Übertragung bestimmter Lotterien**
 **Konzession**
@@ -228,9 +228,9 @@ Die Errichtung einer inländischen Kapitalgesellschaft zur Ausübung der Konzess
 - 3. die Konzession zurückzunehmen, wenn andere Maßnahmen nach diesem Bundesgesetz die Funktionsfähigkeit der Spieldurchführung nicht sicherstellen können.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40119832","since":"2010-07-20","amended_by":"BGBl. I Nr. 54/2010"} -->
+<!-- {"label":"§ 15","id":"NOR40189727","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
-**Beteiligungen des Konzessionärs und der Geschäftsleiter**
+**Beteiligungen des Konzessionärs**
 § 15. (1) Der Konzessionär darf keine Filialbetriebe außerhalb Österreichs errichten. Der Erwerb von qualifizierten Beteiligungen des Konzessionärs bedarf der Bewilligung des Bundesministers für Finanzen. Eine qualifizierte Beteiligung im Sinne dieser Bestimmung ist das direkte oder indirekte Halten eines Anteiles am Eigenkapital eines anderen Unternehmens, dessen Jahresabschluß gemäß § 244 UGB in den Konzernabschluß des Konzessionärs einzubeziehen ist. Die Bewilligung ist zu erteilen, wenn keine Beeinträchtigung des Aufkommens des Bundes aus Konzessionsabgabe oder Glücksspielabgabe zu erwarten ist und die qualifizierte Beteiligung außerhalb Österreichs in Ländern, mit denen kein Doppelbesteuerungsabkommen besteht, unmittelbar vom Konzessionär oder mittelbar von einem Beteiligungsunternehmen mit Sitz in Österreich gehalten wird.
 (2) Der Konzessionär hat dem Bundesminister für Finanzen jedes Überschreiten der Grenze von 25 vH der Stimmrechte oder des Kapitals einer unmittelbaren oder mittelbaren Beteiligung unverzüglich schriftlich anzuzeigen. Der Bundesminister für Finanzen kann die Aufgabe dieser Beteiligung innerhalb einer angemessenen Frist verlangen, wenn eine Beeinträchtigung des Aufkommens des Bundes aus Konzessionsabgabe oder Glücksspielabgabe zu erwarten ist.
 
@@ -240,7 +240,7 @@ Die Errichtung einer inländischen Kapitalgesellschaft zur Ausübung der Konzess
 § 15a. Die Erweiterung des Geschäftsgegenstandes des Konzessionärs bedarf der Bewilligung des Bundesministers für Finanzen. Die Bewilligung ist zu erteilen, wenn keine Beeinträchtigung des Aufkommens des Bundes aus Konzessionsabgabe oder Glücksspielabgabe zu erwarten ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40120793","since":"2010-08-19","amended_by":"BGBl. I Nr. 73/2010"} -->
+<!-- {"label":"§ 16","id":"NOR40189737","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Spielbedingungen und Vertrieb**
 § 16. (1) Der Konzessionär hat für die übertragenen Glücksspiele Spielbedingungen aufzustellen; diese bedürfen der vorherigen Bewilligung des Bundesministers für Finanzen, ausgenommen Elektronische Lotterien im Sinne des § 12a Abs. 2 bis 4. Die bewilligten Spielbedingungen sind im Amtsblatt zur Wiener Zeitung zu verlautbaren und in den Geschäftslokalen des Konzessionärs und bei seinen Vertriebsstellen (Annahmestellen) zur Einsicht aufzulegen.
@@ -292,7 +292,7 @@ Die Errichtung einer inländischen Kapitalgesellschaft zur Ausübung der Konzess
 Bei der Vergabe ist insbesondere auf die für einen befriedigenden Vertrieb erforderliche Geschäftstüchtigkeit, die Verfügung über voll entsprechende Geschäftsräumlichkeiten sowie die günstige örtliche Lage Bedacht zu nehmen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40120798","since":"2011-01-01","amended_by":"BGBl. I Nr. 73/2010"} -->
+<!-- {"label":"§ 17","id":"NOR40189738","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Konzessionsabgabe**
 § 17. (1) Der Konzessionär hat für die Überlassung des Rechts zur Durchführung der Glücksspiele eine Konzessionsabgabe zu entrichten.
@@ -313,14 +313,14 @@ Bei der Vergabe ist insbesondere auf die für einen befriedigenden Vertrieb erfo
 (7) Der Konzessionär sorgt für die generelle mediale Unterstützung. Zur Erlangung dieser medialen Unterstützungsleistungen kann der Konzessionär privatrechtliche Vereinbarungen mit öffentlichen und privaten Medienpartnern sowie gemeinnützigen Organisationen abschließen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40124339","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 18","id":"NOR40189739","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Beteiligungsverhältnisse**
 § 18. (1) Jede unmittelbare Verfügung über die Anteile an der Konzessionärsgesellschaft ist während der Dauer der Bewilligung an die vorherige Genehmigung des Bundesministers für Finanzen gebunden.
 (2) Treten Umstände auf, die darauf schließen lassen, daß die in § 14 Abs. 2 Z 4 verlangte Zuverlässigkeit dieser Personen nicht mehr gegeben ist, so kann der Bundesminister für Finanzen die Ausübung des Stimmrechtes im Zusammenhang mit Aktien oder Anteilen, die von einer dieser Personen gehalten werden, durch Bescheid aussetzen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40166781","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 19","id":"NOR40189740","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Aufsicht**
 § 19. (1) Der Bundesminister für Finanzen hat den Konzessionär auf die Einhaltung der Bestimmungen dieses Bundesgesetzes oder des Konzessionsbescheides oder sonstiger Bescheide oder Verordnungen, die auf Grund dieses Bundesgesetzes erlassen worden sind, zu überwachen. Zu diesem Zweck kann der Bundesminister für Finanzen in die Bücher und Schriften des Konzessionärs Einsicht nehmen; er kann Überprüfungen an Ort und Stelle vornehmen oder durch Abschlußprüfer oder sonstige sachverständige Personen vornehmen lassen und vom Konzessionär Auskünfte über Geschäftsvorfälle, die Vorlage von Zwischenabschlüssen und von Ausweisen in bestimmter Form und Gliederung verlangen; solchen Verlangen hat der Konzessionär unverzüglich nachzukommen. Organe und Personen, deren sich der Bundesminister für Finanzen zur Ausübung seines Aufsichtsrechtes bedient, dürfen die Geschäftsräume des Konzessionärs betreten und haben sich zu Beginn der Amtshandlung unaufgefordert durch Vorlage eines schriftlichen Prüfungsauftrages auszuweisen. Die Kosten der Überwachung trägt der Konzessionär; der Bundesminister für Finanzen hat den jährlichen Personal- und Sachaufwand für die Überwachung des Konzessionärs gemäß den Richtlinien zu § 14 Abs. 5 BHG mit Bescheid zu bemessen und dem Konzessionär innerhalb von drei Monaten nach Ablauf jedes Quartals zur Zahlung innerhalb von 14 Tagen vorzuschreiben.
@@ -331,13 +331,13 @@ Bei der Vergabe ist insbesondere auf die für einen befriedigenden Vertrieb erfo
 (6) Der Bundesminister für Finanzen kann im Rahmen seines Aufsichtsrechtes Bescheide erlassen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40119836","since":"2010-07-20","amended_by":"BGBl. I Nr. 54/2010"} -->
+<!-- {"label":"§ 20","id":"NOR40189744","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Sportförderung**
 § 20. Der Bund stellt für Zwecke der besonderen Sportförderung nach den §§ 8 bis 10 des Bundes-Sportförderungsgesetzes, BGBl. Nr. 2/1970, in der jeweils geltenden Fassung, jährlich einen Betrag von 80 Millionen Euro aus den Abgabenmitteln des Konzessionärs nach § 14 zur Verfügung. Dieser Betrag erhöht sich jährlich, erstmals im Jahr 2013, in dem Ausmaß, in dem die glückspielrechtlichen Bundesabgaben des Konzessionärs nach § 14 im Vorjahr gegenüber dem vorletzten Jahr gestiegen sind.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40166782","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 21","id":"NOR40189745","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Spielbanken**
 **Konzession**
@@ -377,9 +377,9 @@ diese ist mit mindestens 10 vH des Grundkapitals des Konzessionärs festzusetzen
 - 3. die Konzession zurückzunehmen, wenn andere Maßnahmen nach diesem Bundesgesetz die Einhaltung dieses Bundesgesetzes nicht sicherstellen können.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40120808","since":"2010-08-19","amended_by":"BGBl. I Nr. 73/2010"} -->
+<!-- {"label":"§ 24","id":"NOR40189728","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
-**Beteiligungen des Konzessionärs und der Geschäftsleiter**
+**Beteiligungen des Konzessionärs**
 § 24. (1) Der Konzessionär darf keine Filialbetriebe außerhalb Österreichs errichten. Der Erwerb von qualifizierten Beteiligungen (§ 15 Abs. 1) des Konzessionärs bedarf der Bewilligung des Bundesministers für Finanzen. Die Bewilligung ist zu erteilen, wenn keine Beeinträchtigung des Spielbankabgabeaufkommens zu erwarten ist und die qualifizierte Beteiligung außerhalb Österreichs in Ländern, mit denen kein Doppelbesteuerungsabkommen besteht, unmittelbar vom Konzessionär oder mittelbar von einem Beteiligungsunternehmen mit Sitz in Österreich gehalten wird. Qualifizierte Beteiligungen außerhalb Österreichs in Ländern, mit denen kein Doppelbesteuerungsabkommen besteht, sind in einer dieser Bestimmung entsprechenden Weise zu halten.
 (2) Der Konzessionär hat dem Bundesminister für Finanzen jedes Überschreiten der Grenze von 25 vH der Stimmrechte oder des Kapitals einer unmittelbaren oder mittelbaren Beteiligung unverzüglich schriftlich anzuzeigen. Der Bundesminister für Finanzen kann die Aufgabe dieser Beteiligung innerhalb einer angemessenen Frist verlangen, wenn eine Beeinträchtigung des Spielbankabgabeaufkommens zu erwarten ist.
 
@@ -431,11 +431,11 @@ so hat der Konzessionär unverzüglich die Behörde (Geldwäschemeldestelle (§ 
 (2) Die Besuchs- und Spielordnung bedarf der Bewilligung des Bundesministers für Finanzen. Die Bewilligung ist zu versagen, wenn die Besuchs- und Spielordnung die Vorschriften dieses Bundesgesetzes verletzt oder durch sie eine dem Konzessionsbescheid entsprechende ordnungsgemäße Führung der Spielbank nicht zu erwarten ist.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40143645","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 27","id":"NOR40189729","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Arbeitnehmer des Konzessionärs**
 § 27. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 112/2012)
-(2) Den Arbeitnehmern des Konzessionärs ist es untersagt, Aktien des Konzessionsunternehmens zu erwerben. Es dürfen ihnen weder Anteile vom Ertrag der Unternehmung noch von diesem Ertrag abhängige Vergütungen (Provisionen, Tantiemen und dergleichen) in irgendeiner Form gewährt werden. Der Konzessionär kann seinen Arbeitnehmern jedoch aus dem Ertrag jener Glücksspiele, die außer französischem Roulette, Baccarat und Baccarat chemin de fer noch in den Spielbanken betrieben werden, Beiträge zur Cagnotte (Abs. 3) gewähren.
+(2) Der Konzessionär kann seinen Arbeitnehmern aus dem Ertrag jener Glücksspiele, die außer französischem Roulette, Baccarat und Baccarat chemin de fer noch in den Spielbanken betrieben werden, Beiträge zur Cagnotte (Abs. 3) gewähren.
 (3) Den Arbeitnehmern des Konzessionärs ist es weiters untersagt, von den Spielern Zuwendungen, welcher Art auch immer, entgegen zu nehmen. Es ist jedoch gestattet, dass die Spieler Zuwendungen, die für die Gesamtheit der Arbeitnehmer des Konzessionärs bestimmt sind, in besonderen, für diesen Zweck in den Spielsälen vorgesehenen Behältern hinterlegen (Cagnotte).
 (4) Die Aufteilung der Cagnotte (Abs. 3) unter die Arbeitnehmer des Konzessionärs ist durch Kollektivvertrag und durch eine Betriebsvereinbarung zu regeln. Dem Konzessionär steht kein wie immer gearteter Anspruch auf diese Zuwendungen zu. Von der Verteilung der Cagnotte sind Vorstandsmitglieder, leitende Angestellte mit Sonderverträgen sowie Arbeitnehmer von Nebenbetrieben ausgenommen.
 
@@ -448,7 +448,7 @@ so hat der Konzessionär unverzüglich die Behörde (Geldwäschemeldestelle (§ 
 (3) Die Spielbankabgabe beträgt 30 vH.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40124341","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 29","id":"NOR40189749","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 § 29. (1) Die Spielbankabgabe ist am 15. des der Spieleinnahme folgenden zweiten Kalendermonats fällig.
 (2) Bis zum in Abs. 1 genannten Zeitpunkt hat der Konzessionär über die abzuführenden Beträge an Spielbankabgabe dem Finanzamt für Gebühren und Verkehrsteuern, ab 1. Jänner 2011 dem Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel, eine nach Spielbanken und Spielarten gegliederte Abrechnung vorzulegen. Diese Abrechnung gilt als Abgabenerklärung. Der Konzessionär hat bis zum 15. März des Folgejahres für das abgelaufene Kalenderjahr eine Steuererklärung abzugeben, die alle in diesem Kalenderjahr endenden Veranlagungszeiträume zu erfassen hat. Diese Erklärung gilt als Jahresabgabenerklärung.
@@ -456,14 +456,14 @@ so hat der Konzessionär unverzüglich die Behörde (Geldwäschemeldestelle (§ 
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 54/2010)
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40124342","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 30","id":"NOR40189750","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Beteiligungsverhältnisse**
 § 30. (1) Jede unmittelbare Verfügung über die Anteile an der Konzessionärsgesellschaft ist während der Dauer der Bewilligung an die vorherige Genehmigung des Bundesministers für Finanzen gebunden.
 (2) Treten Umstände auf, die darauf schließen lassen, daß die in § 21 Abs. 2 Z 4 verlangte Zuverlässigkeit dieser Personen nicht gegeben ist, so kann der Bundesminister für Finanzen die Ausübung des Stimmrechts im Zusammenhang mit Aktien, die von dieser Person gehalten werden, durch Bescheid aussetzen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40166784","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 31","id":"NOR40189751","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Aufsicht**
 § 31. (1) Der Bundesminister für Finanzen hat den Konzessionär auf die Einhaltung der Bestimmungen dieses Bundesgesetzes oder des Konzessionsbescheides oder sonstiger Bescheide oder Verordnungen, die auf Grund dieses Bundesgesetzes erlassen worden sind, zu überwachen. Zu diesem Zweck kann der Bundesminister für Finanzen auch in die Bücher und Schriften des Konzessionärs Einschau nehmen; er kann Überprüfungen an Ort und Stelle vornehmen oder durch Abschlußprüfer oder sonstige sachverständige Personen vornehmen lassen und vom Konzessionär Auskünfte über Geschäftsvorfälle, die Vorlage von Zwischenabschlüssen und von Ausweisen in bestimmter Form und Gliederung verlangen; solchen Verlangen hat der Konzessionär unverzüglich zu entsprechen. Organe und Personen, deren sich der Bundesminister für Finanzen zur Ausübung seines Aufsichtsrechtes bedient, dürfen die Geschäftsräume des Konzessionärs betreten und haben sich zu Beginn der Amtshandlung unaufgefordert durch Vorlage eines schriftlichen Prüfungsauftrages auszuweisen. Die Kosten der Überwachung trägt der Konzessionär; der Bundesminister für Finanzen hat den jährlichen Personal- und Sachaufwand für die Überwachung des Konzessionärs gemäß den Richtlinien zu § 14 Abs. 5 BHG mit Bescheid zu bemessen und dem Konzessionär innerhalb von drei Monaten nach Ablauf jedes Kalenderjahres zur Zahlung innerhalb von 14 Tagen vorzuschreiben.
@@ -478,7 +478,7 @@ so hat der Konzessionär unverzüglich die Behörde (Geldwäschemeldestelle (§ 
 § 31a. (Grundsatzbestimmung) Die Länder und Gemeinden dürfen die Konzessionäre und Bewilligungsinhaber nach den §§ 5, 14 und 21 und deren Spielteilnehmer sowie Vertriebspartner weder dem Grunde noch der Höhe nach mit Landes- und Gemeindeabgaben belasten, denen keine andere Ursache als eine nach diesem Bundesgesetz konzessionierte Ausspielung zu Grunde liegt. Davon abweichend sind Fremdenverkehrsabgaben zulässig, insoweit die Konzessionäre und Bewilligungsinhaber sowie deren Spielteilnehmer und Vertriebspartner sowohl nach dem Steuergegenstand als auch nach dem Steuersatz nicht umfangreicher als die anderen Abgabepflichtigen steuerlich belastet werden.
 
 ## § 31b
-<!-- {"label":"§ 31b","id":"NOR40173872","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"§ 31b","id":"NOR40189756","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Gemeinsame Vorschriften für Konzessionäre und Bewilligungsinhaber**
 § 31b. (1) Die Konzessionäre und Bewilligungsinhaber nach den §§ 5, 14 und 21 haben dem Bundesminister für Finanzen über Spenden an einzelne Spendenempfänger von mehr als 10 000 Euro im Kalenderjahr bis zum 15. März des Folgejahres jährlich zu berichten. Dem Nationalrat ist vom Bundesminister für Finanzen alle drei Jahre eine Liste dieser Spendenempfänger der jeweiligen Konzessionäre und Bewilligungsinhaber zu übermitteln. Gleichzeitig ist dem Nationalrat vom Bundesminister für Finanzen ein Bericht über die Tätigkeit der Abgabenbehörden im Bereich verbotener Ausspielungen und die diesbezügliche behördenübergreifende Zusammenarbeit zu übermitteln.
@@ -571,7 +571,7 @@ so hat der Konzessionär unverzüglich die Behörde (Geldwäschemeldestelle (§ 
 (2) Zum Vertrieb der Spielanteile von sonstigen Nummernlotterien und Tombolaspielen sind der Konzessionär nach § 14 und dessen Vertragspartner, Tabaktrafiken und Kreditinstitute berechtigt. Auf Antrag des Veranstalters kann ein zusätzlicher anderweitiger Vertrieb der Spielanteile im Bewilligungsbescheid unter Berücksichtigung des Umfanges und Zweckes der Veranstaltung festgelegt werden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40124344","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 42","id":"NOR40189758","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 § 42. (1) Bei sonstigen Nummernlotterien, Tombolaspielen und Glückshäfen hat die Anzahl der Treffer mindestens 1 vH der aufgelegten Spielanteile zu betragen. Der Gesamtwert der Treffer hat bei Lotterien ohne Erwerbszweck mindestens 25 vH des Spielkapitals zu betragen.
 (2) Als Treffer dürfen Wertpapiere und unverarbeitetes Edelmetall nicht ausgespielt werden. Die Ablösbarkeit von Warenhaupttreffern in Geld kann bei Nummernlotterien auf Antrag des Veranstalters bewilligt werden.
@@ -595,7 +595,7 @@ so hat der Konzessionär unverzüglich die Behörde (Geldwäschemeldestelle (§ 
 (2) Gewinnansprüche dürfen nur von den bei der Veranstaltung anwesenden Spielern angemeldet werden. Die Treffer sind in der Reihenfolge der Anmeldung der Gewinnansprüche gegen Einziehung der Tombolakarten zuzuerkennen. Sind in einer Zahlenkombination die Treffer verschiedenwertig oder werden mehr Gewinnansprüche angemeldet als Treffer für die Kombination vorgesehen sind, so ist durch eine Sonderverlosung zu entscheiden, wer von den anspruchsberechtigten Spielern die einzelnen Treffer erhält. Die nicht eingelösten Tombolakarten verbleiben den Spielern.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40120816","since":"2010-08-19","amended_by":"BGBl. I Nr. 73/2010"} -->
+<!-- {"label":"§ 46","id":"NOR40189754","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 § 46. (1) Zum Zweck der Überwachung der Einhaltung der Bestimmungen dieses Bundesgesetzes und des Bewilligungsbescheides durch den Veranstalter kann die Bewilligungsbehörde für Lotterien ohne Erwerbszweck eine Aufsicht im Bewilligungsbescheid bestellen. Das Aufsichtsorgan hat über das Ergebnis der Überwachung der Bewilligungsbehörde innerhalb eines Monats nach Durchführung der Lotterie zu berichten.
 (2) Die Überwachungskosten trägt der Veranstalter. Der Personal- und Sachaufwand der Überwachung ist gemäß den Richtlinien zu § 14 Abs. 5 BHG zu bemessen und dem Veranstalter innerhalb von drei Monaten nach Durchführung der Lotterie zur Zahlung innerhalb von 14 Tagen mit Bescheid vorzuschreiben.
@@ -619,7 +619,7 @@ so hat der Konzessionär unverzüglich die Behörde (Geldwäschemeldestelle (§ 
 § 49. Die dem Glücksspielmonopol unterliegenden Ziehungen bei Glückshäfen, Juxausspielungen und Tombolaspielen sind sicherheitspolizeilich zu überwachen. Die notwendigen Kosten der Überwachung hat der Veranstalter zu tragen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40173873","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"§ 50","id":"NOR40189759","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **STRAF- UND VERFAHRENSBESTIMMUNGEN**
 **Behörden und Verfahren**
@@ -671,7 +671,7 @@ so hat der Konzessionär unverzüglich die Behörde (Geldwäschemeldestelle (§ 
 (5) Die Teilnahme an Elektronischen Lotterien, für die keine Konzession des Bundesministers für Finanzen erteilt wurde, ist strafbar, wenn die erforderlichen Einsätze vom Inland aus geleistet werden. Der Verstoß gegen dieses Verbot wird bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 7 500 Euro, ansonsten mit einer Geldstrafe bis zu 1 500 Euro geahndet.
 
 ## § 52a
-<!-- {"label":"§ 52a","id":"NOR40119845","since":"2010-07-20","amended_by":"BGBl. I Nr. 54/2010"} -->
+<!-- {"label":"§ 52a","id":"NOR40189768","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Erhöhte Beugestrafe**
 § 52a. Für die Vollstreckung eines Bescheides nach diesem Bundesgesetz tritt an die Stelle des im § 5 Abs. 3 VVG vorgesehenen Betrages der Betrag von 22 000 Euro.
@@ -719,7 +719,7 @@ Entsprechen die Werbemaßnahmen nicht den Anforderungen nach Abs. 1, kann dem Be
 (3) Der Bundesminister für Finanzen ist ermächtigt, durch Verordnung den Maßstab für verantwortungsvolle Werbung festzulegen.
 
 ## § 56a
-<!-- {"label":"§ 56a","id":"NOR40143649","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 56a","id":"NOR40189769","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Betriebsschließung**
 § 56a. (1) Besteht der begründete Verdacht, daß im Rahmen einer betrieblichen Tätigkeit Glücksspiele entgegen den Vorschriften dieses Bundesgesetzes veranstaltet oder durchgeführt werden, und ist mit Grund anzunehmen, daß eine Gefahr der Fortsetzung besteht, so kann die Behörde ohne vorausgegangenes Verfahren, aber nicht ohne vorher zur Einstellung der entgegen den Bestimmungen dieses Bundesgesetzes veranstalteten oder durchgeführten Glücksspiele aufgefordert zu haben, an Ort und Stelle die gänzliche oder teilweise Schließung des Betriebes verfügen. Von einer Betriebsschließung ist Abstand zu nehmen, wenn eine weitere Gefährdung der Interessen des Glücksspielmonopols durch andere geeignete Vorkehrungen, wie die Stillegung von Einrichtungen, Beschlagnahmen oder sonstige Maßnahmen, mit Sicherheit ausgeschlossen werden kann.
@@ -737,7 +737,7 @@ Entsprechen die Werbemaßnahmen nicht den Anforderungen nach Abs. 1, kann dem Be
 § 56b. Gegen Bescheide des Bundesministers für Finanzen in Angelegenheiten des Vollzuges dieses Bundesgesetzes kann Beschwerde an das Bundesverwaltungsgericht erhoben werden. In Verfahren nach den §§ 14 und 21 hat die Entscheidung des Bundesverwaltungsgerichts durch einen Senat zu erfolgen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40124351","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 57","id":"NOR40189770","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **GLÜCKSSPIELABGABEN**
 **Glücksspielabgaben**
@@ -800,7 +800,7 @@ Der Bundesminister für Finanzen hat die Höhe des aktuellen Steuersatzes dem Ko
 (6) Für die Erhebung der Gebühren ist das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel zuständig. Die Gebühren fließen dem Bund zu.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40173876","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"§ 60","id":"NOR40189771","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 § 60. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1990 in Kraft.
 (2) Die §§ 16, 17, 19, 22, 29, 31, 36, 38, 40, 42, 44, 46, 48 bis 50, 52, 57 und 58 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 344/1991 sowie der Entfall des § 5 treten mit 1. April 1991 in Kraft.
@@ -847,15 +847,15 @@ Der Bundesminister für Finanzen hat die Höhe des aktuellen Steuersatzes dem Ko
 (37) § 31a, § 31b Abs. 1, 2, 3 und 5, § 50 Abs. 4, § 56b und § 59a Abs. 1 Z 1 und 2 sowie § 60 Abs. 26 und 36 jeweils in der Fassung des BGBl. I Nr. 118/2015 treten mit Ablauf des Tages der Kundmachung in Kraft. § 22 und § 60 Abs. 33 treten mit Ablauf des Tages der Kundmachung außer Kraft.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40119852","since":"2010-07-20","amended_by":"BGBl. I Nr. 54/2010"} -->
+<!-- {"label":"§ 61","id":"NOR40189731","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 § 61. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. der Bundesminister für Arbeit und Soziales hinsichtlich des § 27 Abs. 4,
+- 1. der Bundesminister für Arbeit, Soziales und Konsumentenschutz hinsichtlich des § 27 Abs. 4,
 - 2. der Bundesminister für Inneres hinsichtlich des § 49,
 - 3. der Bundesminister für Finanzen hinsichtlich aller übrigen Bestimmungen.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR12050521","since":"1990-01-01"} -->
+<!-- {"label":"Art. 1","id":"NOR40189732","since":"2016-12-31"} -->
 
 **Übergangs- und Schlußbestimmungen**
 **Artikel I**
