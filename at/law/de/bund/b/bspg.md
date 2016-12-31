@@ -167,10 +167,10 @@ Darunter sind zu verstehen: Eigenheime, Eigentumswohnungen, Miet- und Genossensc
 - 8. die Grenzen für Garantien gemäß § 2 Abs. 1 Z 5.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12052580","since":"1994-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40189856","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Jahresabschluß**
-§ 12. (1) Die Gesellschafterversammlung bestellt den Prüfer des Jahresabschlusses. Als Abschlußprüfer dürfen nur beeidete Wirtschaftsprüfer und Steuerberater oder Wirtschaftsprüfungs- und Steuerberatungsgesellschaften bestellt werden.
+§ 12. (1) Prüfer des Jahresabschlusses sind die von der Gesellschafterversammlung zum Abschlussprüfer bestellten beeideten Wirtschaftsprüfer und Steuerberater oder Wirtschaftsprüfungs- und Steuerberatungsgesellschaften und die Prüfungsorgane (Prüfungsstelle des Sparkassen-Prüfungsverbandes) gesetzlich zuständiger Prüfungseinrichtungen.
 (2) Bei der Prüfung des Jahresabschlusses einer Bausparkasse hat der Prüfer neben den Erfordernissen gemäß § 63 Abs. 4 und 5 BWG jedenfalls festzustellen, ob
 - 1. die Bestimmungen dieses Bundesgesetzes sowie auf Grund dieses Bundesgesetzes ergangene Verordnungen und Bescheide eingehalten worden sind,
 - 2. der Geschäftsplan und die Allgemeinen Bedingungen für das Bauspargeschäft eingehalten worden sind. Hiebei ist besonders zu berichten, ob:
@@ -246,11 +246,14 @@ S 285/1932.
 - 3. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40155593","since":"2013-08-08"} -->
+<!-- {"label":"Art. 1","id":"NOR40189857","since":"2016-12-31"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 184/2013, zu § 2 und Anlage 1, BGBl. Nr. 532/1993)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.6.2013 S. 338, und zur Anpassung des Aufsichtsrechts an die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1, sowie der Umsetzung der Richtlinie 2011/89/EU zur Änderung der Richtlinien 98/78/EG, 2002/87/EG, 2006/48/EG und 2009/138/EG hinsichtlich der zusätzlichen Beaufsichtigung der Finanzunternehmen eines Finanzkonglomerats, ABl. Nr. L 326 vom 8.12.2011 S. 113.
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 118/2016, zu § 12, BGBl. Nr. 532/1993)**
+Durch dieses Bundesgesetz werden
+- 1. die Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 05.06.2015 S. 73, umgesetzt und
+- 2. die erforderlichen Maßnahmen zur Durchsetzung der Verordnung (EU) 2015/847 über die Übermittlung von Angaben bei Geldtransfers und zur Aufhebung der Verordnung (EU) Nr. 1781/2006, ABl. Nr. L 141 vom 05.06.2015 S. 1, geschaffen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40155592","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
