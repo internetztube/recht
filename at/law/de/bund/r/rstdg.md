@@ -1402,7 +1402,7 @@ hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter
 § 98. Gegen den Beschluß, mit dem das Oberlandesgericht als Dienstgericht die Enthebung verfügt hat, kann der betroffene Richter, gegen den Beschluß, mit dem es die Enthebung abgelehnt oder aufgehoben hat, die Oberstaatsanwaltschaft Beschwerde an den Obersten Gerichtshof als Dienstgericht erheben.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40145675","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 99","id":"NOR40146648","since":"2016-12-31","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Altersgrenze; Übertritt in den Ruhestand**
 § 99. Der Richter tritt mit Ablauf des Jahres, in dem er das 65. Lebensjahr vollendet hat, in den Ruhestand.
@@ -2696,7 +2696,7 @@ Es beträgt:
 § 211b. Bei Bediensteten, bei denen das Besoldungsdienstalter nach § 12 GehG festgesetzt wird, sind Zeiten der Gerichtspraxis als Zeiten nach § 12 Abs. 3 GehG anrechenbar, soweit sie die Dauer nach § 5 Abs. 2 des Rechtspraktikantengesetzes (RPG), BGBl. Nr. 644/1987, überschreiten.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40185755","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 212","id":"NOR40189243","since":"2016-12-31","amended_by":"BGBl. I Nr. 119/2016"} -->
 
 **7. Teil**
 **Inkrafttreten und Vollziehung**
@@ -2870,6 +2870,9 @@ anzuwenden und
 - 2. § 68 Z 9, § 75g samt Überschrift, § 76d Abs. 1 Z 1, § 132 Abs. 1, § 139 Abs. 4 und § 207 Abs. 4 mit 1. September 2016,
 - 3. § 87a Abs. 1 und 2, § 99, § 166d Abs. 1 und § 166h Abs. 1 sowie der Entfall der § 166e, § 166i und § 166j samt Überschriften mit 2. September 2017,
 - 4. § 57 Abs. 6, § 59, § 65a Abs. 1 Z 4 und 5, § 75e Abs. 1, § 100 Abs. 7 Z 2, § 166d Abs. 2 Z 1, § 166h Abs. 2 Z 1, § 194 und § 196 Abs. 3 mit dem der Kundmachung folgenden Tag.
+(68) In der Fassung des Bundesgesetzes BGBl. I Nr. 119/2016 treten in Kraft:
+- 1. der Entfall des § 65a Abs. 2 mit Ablauf des 31. Dezember 2016,
+- 2. § 2 Abs. 1a, § 3 Abs. 1, 2 und 4, § 66 Abs. 1 und 12, § 67, § 68, § 168 Abs. 2, § 169a, § 170 Abs. 1, § 190 Abs. 1 und 7, § 192, § 197 Abs. 2, § 198 und § 200 Abs. 1 mit 1. Jänner 2017.
 
 ## § 212a
 <!-- {"label":"§ 212a","id":"NOR40168568","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
