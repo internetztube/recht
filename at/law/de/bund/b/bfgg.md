@@ -323,10 +323,11 @@ language_status: "official"
 § 26. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40146323","since":"2013-01-12"} -->
+<!-- {"label":"§ 27","id":"NOR40189655","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Inkrafttreten**
-§ 27. § 1 tritt mit 1. Jänner 2014 in Kraft. Gleichzeitig tritt das Bundesgesetz über den unabhängigen Finanzsenat (UFS-Gesetz – UFSG), BGBl. I Nr. 97/2002, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 51/2012, außer Kraft.
+§ 27. (1) § 1 tritt mit 1. Jänner 2014 in Kraft. Gleichzeitig tritt das Bundesgesetz über den unabhängigen Finanzsenat (UFS-Gesetz – UFSG), BGBl. I Nr. 97/2002, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 51/2012, außer Kraft.
+(2) § 24 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2016 tritt mit 1. Jänner 2017 in Kraft.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40149222","since":"2013-04-18","amended_by":"BGBl. I Nr. 70/2013"} -->
