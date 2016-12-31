@@ -125,7 +125,18 @@ language_status: "official"
 § 12. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 11 bezüglich der Befreiung von Gebühren nach dem GGG 1984 der Bundesminister für Justiz und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40164123","since":"2014-08-01"} -->
+<!-- {"label":"§ 13","id":"NOR40189907","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Inkrafttreten**
-§ 13. Dieses Bundesgesetz tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+§ 13. (1) Dieses Bundesgesetz tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(2) § 3 Abs. 4 und § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit 1. Jänner 2017 in Kraft.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40189908","since":"2016-12-31"} -->
+
+**Artikel 1**
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 118/2016, zu den §§ 3 und 8, BGBl. I Nr. 51/2014)**
+Durch dieses Bundesgesetz werden
+- 1. die Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 05.06.2015 S. 73, umgesetzt und
+- 2. die erforderlichen Maßnahmen zur Durchsetzung der Verordnung (EU) 2015/847 über die Übermittlung von Angaben bei Geldtransfers und zur Aufhebung der Verordnung (EU) Nr. 1781/2006, ABl. Nr. L 141 vom 05.06.2015 S. 1, geschaffen.
