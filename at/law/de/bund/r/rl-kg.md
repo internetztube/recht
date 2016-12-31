@@ -145,11 +145,12 @@ Die FMA kann sich bei der Durchführung ihrer Aufgaben geeigneter dritter Person
 § 16. Die Bestimmungen dieses Gesetzes finden erstmals auf Abschlüsse und sonstige vorgeschriebene Informationen jenes Geschäftsjahres Anwendung, das nach dem 30. Dezember 2013 endet. Maßnahmen zur organisatorischen Einrichtung und Finanzierung der Prüfstelle können ab Kundmachung des Bundesgesetzes BGBl. I Nr. 21/2013 getroffen werden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40173271","since":"2015-08-04","amended_by":"BGBl. I Nr. 98/2015"} -->
+<!-- {"label":"§ 17","id":"NOR40190051","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **In-Kraft-Treten**
 § 17. (1) Dieses Bundesgesetz tritt mit 1. Juli 2013 in Kraft.
 (2) § 1 Abs. 1 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2015 tritt mit 26. November 2015 in Kraft.
+(3) § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 tritt mit 1. Jänner 2017 in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40146540","since":"2013-01-01"} -->
@@ -164,3 +165,13 @@ Die FMA kann sich bei der Durchführung ihrer Aufgaben geeigneter dritter Person
 
 **Evaluierung**
 § 19. Der Bundesminister für Finanzen hat das Rechnungslegungs-Kontrollgesetz spätestens bis zum 31. Dezember 2015 zu evaluieren.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40190052","since":"2016-12-31"} -->
+
+**Artikel 1**
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 118/2016, zu § 6, BGBl. I Nr. 21/2013)**
+Durch dieses Bundesgesetz werden
+- 1. die Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 05.06.2015 S. 73, umgesetzt und
+- 2. die erforderlichen Maßnahmen zur Durchsetzung der Verordnung (EU) 2015/847 über die Übermittlung von Angaben bei Geldtransfers und zur Aufhebung der Verordnung (EU) Nr. 1781/2006, ABl. Nr. L 141 vom 05.06.2015 S. 1, geschaffen.
