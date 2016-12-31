@@ -62,15 +62,9 @@ language_status: "official"
 (4) Gastgewerbetreibende, die regelmäßig warme Speisen verabreichen oder verkaufen, haben überdies von außen lesbar neben oder in der Nähe der Eingangstür ein Preisverzeichnis anzubringen, in dem die Preise der angebotenen Speisen verzeichnet sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12078393","since":"1992-06-01"} -->
+<!-- {"label":"§ 7","id":"NOR40187732","since":"2016-12-31","amended_by":"BGBl. I Nr. 99/2016"} -->
 
-§ 7. Gastgewerbetreibende haben in jedem der Beherbergung dienenden Zimmer den Beherbergungs- und Pensionspreis unter Angabe des Leistungsumfangs durch Anschlag oder Auflegen eines Preisverzeichnisses auszuzeichnen.
-
-## § 8
-<!-- {"label":"§ 8","id":"NOR12078394","since":"1992-06-01"} -->
-
-§ 8. (1) Können in Gastgewerbebetrieben Gäste Telefongespräche von nichtöffentlichen Sprechstellen führen, so ist der Preis für die Telefongespräche auf Grund der Gebührenimpulse zu berechnen. Bei handvermittelten Telefongesprächen ist das Entgelt auf Grund der aufgelaufenen Gebührenimpulse sowie der zusätzlich entstandenen amtlichen Gebühren zu berechnen.
-(2) Gastgewerbetreibende haben bei den für die Gäste bestimmten Sprechstellen den je Gebühreneinheit geforderten Preis auszuzeichnen. Der Bundesminister für wirtschaftliche Angelegenheiten hat durch Verordnung zu bestimmen, daß zusätzlich der geforderte Preis für eine Zeiteinheit bestimmter Ferngespräche (Gesprächsverbindungen) auszuzeichnen ist, wenn dies zur ausreichenden Information der Verbraucher erforderlich ist.
+§ 7. Werden Preise für der Beherbergung dienende Unterkünfte angegeben, so gilt für diese § 13 Abs. 1. Die Preise werden vom Gastgewerbetreibenden frei festgelegt und dürfen nicht durch Preisbindungs- oder Bestpreisklauseln durch Buchungsplattformbetreiber eingeschränkt werden. Derartige Klauseln in Verträgen zwischen Gastgewerbetreibenden und Buchungsplattformbetreibern sind absolut nichtig. Weiters sind die Standardzimmerpreiskategorien im Eingangsbereich einsehbar zur Verfügung zu stellen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40132483","since":"2011-11-22","amended_by":"BGBl. I Nr. 100/2011"} -->
