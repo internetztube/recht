@@ -25,20 +25,20 @@ language_status: "official"
 - 6. relevante Parameter: die verwendeten Rechnungszinssätze und rechnungsmäßigen Überschüsse, die verwendete Sterbetafel mitsamt allfälligen Änderungen, die individuelle oder kollektive Berechnungsmethode für die Hinterbliebenenvorsorge, die individuelle oder globale Führung der Schwankungsrückstellung sowie das Verhältnis der Schwankungsrückstellung zur Deckungsrückstellung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40144409","since":"2013-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40185214","since":"2016-12-31","amended_by":"BGBl. II Nr. 196/2016"} -->
 
 **Jährliche Kontonachricht an die Anwartschaftsberechtigten**
-§ 2. (1) Die jährliche Kontonachricht an die Anwartschaftsberechtigten hat insbesondere Folgendes zu enthalten:
-- 1. Unbeschadet anderer Offenlegungspflichten Firma, Anschrift, Sitz, Telefon- und Telefaxnummer sowie Internet- und E-Mail-Adresse der Pensionskasse sowie einer etwaigen Niederlassung;
+§ 2. (1) Pensionskassen haben gemäß § 19 Abs. 3 PKG die Anwartschaftsberechtigten jährlich zum Bilanzstichtag schriftlich unbeschadet anderer Offenlegungspflichten zu informieren. Diese Information hat insbesondere Folgendes zu enthalten:
+- 1. Name, Anschrift des Sitzes, Rechtsform, Telefon- und Telefaxnummer, Internet- und E-Mail-Adresse der Pensionskasse sowie einer etwaigen Niederlassung, von der aus der Vertrag verwaltet wird;
 - 2. Name, Anschrift und Rechtsform des (ehemaligen) Arbeitgebers, mit dem der Pensionskassenvertrag abgeschlossen wurde;
 - 3. Stichtag, auf den sich die Information bezieht;
 - 4. Name, Geschlecht und Geburtsdatum des Anwartschaftsberechtigten;
 - 5. Bezeichnung der relevanten VRG, Sub-VG oder Sicherheits-VRG;
 - 6. Bezeichnung des Pensionskontos des Anwartschaftsberechtigten, sofern eine eigene Bezeichnung vorhanden ist;
-- 7. im Berichtsjahr eingegangene Beiträge aufgegliedert nach Arbeitgeberbeiträgen, Arbeitnehmerbeiträgen gemäß § 108a Einkommenssteuergesetz 1988 (EStG 1988) und sonstigen Arbeitnehmerbeiträgen;
+- 7. im Berichtsjahr eingegangene Beiträge aufgegliedert nach Arbeitgeberbeiträgen, Arbeitnehmerbeiträgen gemäß § 108a des Einkommensteuergesetz 1988 (EStG 1988), BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2016, und sonstigen Arbeitnehmerbeiträgen;
 - 8. im Berichtsjahr eingegangene Übertragungen aufgegliedert nach
   - a) Übertragungen aus Arbeitgeberbeiträgen,
-  - b) Übertragungen aus Arbeitnehmerbeiträgen gemäß § 108a EStG 1988, § 108i Abs. 1 Z 3 lit. c EStG 1988 und § 17 Abs. 1 Z 4 lit. b Betriebliches Mitarbeiter- und Selbständigenvorsorgegesetz (BMSVG) sowie
+  - b) Übertragungen aus Arbeitnehmerbeiträgen gemäß § 108a EStG 1988, § 108i Abs. 1 Z 3 lit. c EStG 1988 und § 17 Abs. 1 Z 4 lit. b des Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetzes (BMSVG), BGBl. I Nr. 100/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2016, sowie
   - c) Übertragungen aus sonstigen Arbeitnehmerbeiträgen;
 - 9. im Berichtsjahr gutgeschriebene Prämie für Arbeitnehmerbeiträge gemäß § 108a EStG 1988;
 - 10. Höhe des Arbeitnehmerbeitrages, für den eine Prämie gemäß § 108a EStG 1988 beantragt wurde;
@@ -55,20 +55,19 @@ language_status: "official"
 - 1. der jeweilige Rechnungszins für die Entwicklung der Deckungsrückstellung sowie
 - 2. eine Ertragsentwicklung
   - a) mit einem Nullzinsszenario,
-  - b) mit einem Zinsszenario in Höhe des jeweiligen Rechnungszinses,
-  - c) sofern niedriger als nach lit. b, mit einem Zinsszenario in Höhe des zum Zeitpunkt der Information geltenden höchstzulässigen Prozentsatzes für den Rechnungszins und
-  - d) sofern eine Angabe nach lit. c entfällt, mit einem Zinsszenario in Höhe des jeweiligen rechnungsmäßigen Überschusses
-zu Grunde zu legen.
+  - b) mit einem Zinsszenario in Höhe des jeweiligen Rechnungszinses und
+  - c) mit einem Zinsszenario in Höhe des zum Zeitpunkt der Information geltenden höchstzulässigen Prozentsatzes für den Rechnungszins
+zu Grunde zu legen. Die Pensionskasse kann darüber hinaus eine Prognoserechnung mit einer Ertragsentwicklung basierend auf einem Zinsszenario in Höhe einer von der Pensionskasse angenommenen Ertragserwartung, höchstens jedoch mit dem jeweiligen rechnungsmäßigen Überschuss erstellen.
 (4) Die Angaben gemäß Abs. 1 Z 15 bis 18 können entfallen, wenn es sich bei der Pensionskassenzusage um eine Leistungszusage mit unbeschränkter Nachschusspflicht des Arbeitgebers handelt. Abweichend zu Abs. 3 ist im Falle einer leistungsorientierten Zusage mit unbeschränkter Nachschusspflicht des Arbeitgebers eine Prognose der zu erwartenden Höhe der Pensionsleistung zu geben.
 (5) Bei beitragsorientierten Zusagen ist darauf hinzuweisen, dass der Anwartschaftsberechtigte das Veranlagungsrisiko trägt. Des Weiteren ist ausdrücklich auf die Möglichkeit des Eintretens von Verlusten beim veranlagten Vermögen hinzuweisen. Bei der Veranlagung von eigenen Beträgen des Anwartschaftsberechtigten haben diese Hinweise jedenfalls zu erfolgen.
 (6) Bei vergangenheitsbezogenen Darstellungen ist auch darauf hinzuweisen, dass bei der Wertentwicklung der Veranlagung nicht von gleichbleibenden Wertsteigerungen ausgegangen werden kann, da sie aufgrund der Veranlagung am Kapitalmarkt in aller Regel Schwankungen unterworfen ist. Ebenso ist darauf hinzuweisen, dass sich die Angaben über die Wertentwicklung der Veranlagung auf vergangene Werte beziehen und die Wertentwicklung in der Vergangenheit keine verlässlichen Rückschlüsse auf die zukünftige Wertentwicklung der Veranlagung zulässt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40144410","since":"2013-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40185215","since":"2016-12-31","amended_by":"BGBl. II Nr. 196/2016"} -->
 
 **Jährliche Kontonachricht an die Leistungsberechtigten**
-§ 3. (1) Die jährliche Kontonachricht an die Leistungsberechtigten hat insbesondere Folgendes zu enthalten:
-- 1. Unbeschadet anderer Offenlegungspflichten Firma, Anschrift, Sitz, Telefon- und Telefaxnummer sowie Internet- und E-Mail-Adresse der Pensionskasse sowie einer etwaigen Niederlassung;
+§ 3. (1) Pensionskassen haben gemäß § 19 Abs. 4 PKG die Leistungsberechtigten jährlich zum Bilanzstichtag schriftlich unbeschadet anderer Offenlegungspflichten zu informieren. Diese Information hat insbesondere Folgendes zu enthalten:
+- 1. Name, Anschrift des Sitzes, Rechtsform, Telefon- und Telefaxnummer, Internet- und E-Mail-Adresse der Pensionskasse sowie einer etwaigen Niederlassung, von der aus der Vertrag verwaltet wird;
 - 2. Name, Anschrift und Rechtsform des (ehemaligen) Arbeitgebers, mit dem der Pensionskassenvertrag abgeschlossen wurde;
 - 3. Stichtag, auf den sich die Information bezieht;
 - 4. Name, Geschlecht, Sozialversicherungsnummer und Geburtsdatum des Leistungsberechtigten;
@@ -78,15 +77,15 @@ zu Grunde zu legen.
 - 8. Art der Pensionsleistung;
 - 9. Bruttopensionshöhe aufgegliedert nach ihrer steuerlichen Relevanz
   - a) in Pensionsleistungen aus Arbeitgeberbeiträgen,
-  - b) Pensionsleistungen aus Arbeitnehmerbeiträgen gemäß § 108a EStG 1988, § 108i Abs. 1 Z 3lit. c EStG und § 17 Abs. 1 Z 4 lit. b BMSVG sowie
+  - b) Pensionsleistungen aus Arbeitnehmerbeiträgen gemäß § 108a EStG 1988, § 108i Abs. 1 Z 3 lit. c EStG 1988 und § 17 Abs. 1 Z 4 lit. b BMSVG sowie
   - c) Pensionsleistungen aus sonstigen Arbeitnehmerbeiträgen;
 - 10. gegebenenfalls Höhe von garantierten Pensionsleistungen gemäß § 12a Abs. 1 Z 2 PKG;
 - 11. gegebenenfalls Höhe der Gutschrift gemäß § 2 Abs. 2 und 3 PKG;
 - 12. Kapitalstand der Pensionskassenzusage anhand der Deckungsrückstellung;
-- 13. Betrag der im Berichtsjahr einbehaltenen Verwaltungskosten gemäß § 16a Abs. 1, 4 und 4a PKG, wobei die Angabe der Verwaltungskosten gem. § 16a Abs. 4 PKG als Prozentsatz der relevanten Bemessungsgrundlage erfolgen kann;
+- 13. Betrag der im Berichtsjahr einbehaltenen Verwaltungskosten gemäß § 16a Abs. 1, 4 und 4a PKG, wobei die Angabe der Verwaltungskosten gemäß § 16a Abs. 4 PKG als Prozentsatz der relevanten Bemessungsgrundlage erfolgen kann;
 - 14. gegebenenfalls im nächsten Geschäftsjahr auszuzahlender Zuschuss zur Pension gemäß § 16a Abs. 4b Z 3 PKG;
 - 15. Risikopotential und Struktur des Anlageportfolios einschließlich des Hinweises, dass sich die Aufteilung des Vermögens auf verschiedene Anlageklassen, abhängig von der aktuellen Entwicklung des Veranlagungsrisikos, der Beitragsstruktur und der Zahlungsverpflichtungen, ändern kann;
-- 16. durchschnittliche jährliche Wertentwicklung des VRG-Vermögens bezogen auf das Berichtsjahr, sofern vorfügbar die letzten drei Jahre und die letzten fünf Jahre sowie ein geeignetes Risikomaß auf der Basis der Wertentwicklung in den letzten fünf Jahren, wobei im Falle einer VRG-Zusammenlegung die jeweiligen Werte der relevanten VRGen zu berücksichtigen sind;
+- 16. durchschnittliche jährliche Wertentwicklung des VRG-Vermögens bezogen auf das Berichtsjahr, sofern verfügbar die letzten drei Jahre und die letzten fünf Jahre sowie ein geeignetes Risikomaß auf der Basis der Wertentwicklung in den letzten fünf Jahren, wobei im Falle einer VRG-Zusammenlegung die jeweiligen Werte der relevanten VRGen zu berücksichtigen sind;
 - 17. für die Pensionskassenzusage relevante Parameter des Geschäftsplanes;
 - 18. Hinweis auf das Bestehen einer Mindestertragsgarantie gemäß § 2 Abs. 2 bis 4 PKG einschließlich des Hinweises, dass es trotz vorhandener Garantie zu Kürzungen der Deckungsrückstellung und somit der Pensionsleistung kommen kann.
 (2) Die Angaben gemäß Abs. 1 Z 15 bis 18 können entfallen, wenn es sich bei der Pensionskassenzusage um eine Leistungszusage mit unbeschränkter Nachschusspflicht des Arbeitgebers handelt.
@@ -119,7 +118,7 @@ zu Grunde zu legen.
 - 16. Pensionszahlungsmodalitäten, insbesondere Anzahl der Zahlungen pro Jahr, Auszahlungstermine, Auszahlungsweise sowie Zeitpunkt und Höhe von Sonderzahlungen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40144412","since":"2013-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40185216","since":"2016-12-31","amended_by":"BGBl. II Nr. 196/2016"} -->
 
 **Information vor Wechsel in eine andere VRG oder Sub-VG**
 § 5. (1) Die von der Pensionskasse einem Anwartschaftsberechtigten oder einem Hinterbliebenen auf Anfrage vor einem möglichen Wechsel in eine andere VRG oder Sub-VG zu erteilende Information hat Folgendes zu enthalten:
@@ -134,13 +133,12 @@ zu Grunde zu legen.
 - 1. der jeweilige Rechnungszins für die Entwicklung der Deckungsrückstellung sowie
 - 2. eine Ertragsentwicklung
   - a) mit einem Nullzinsszenario,
-  - b) mit einem Zinsszenario in Höhe des jeweiligen Rechnungszinses,
-  - c) sofern niedriger als nach lit. b, mit einem Zinsszenario in Höhe des zum Zeitpunkt der Information geltenden höchstzulässigen Prozentsatzes für den Rechnungszins und
-  - d) sofern eine Angabe nach lit. c entfällt, mit einem Zinsszenario in Höhe des jeweiligen rechnungsmäßigen Überschusses
-zu Grunde zu legen. In unmittelbarem Zusammenhang ist eindeutig darauf hinzuweisen, dass die Berechnung der Prognosen ohne Berücksichtigung der Veranlagungsstrategien, Ertragschancen und Risiken der abgebenden VRG, Sub-VG oder Sicherheits-VRG und der aufnehmenden VRG oder Sub-VG durchgeführt wurden. Den Prognosen ist eine vergleichende Gegenüberstellung der Veranlagungsstrategien, Ertragschancen und Risiken der abgebenden VRG, Sub-VG oder Sicherheits-VRG und der aufnehmenden VRG oder Sub-VG anzuschließen.
+  - b) mit einem Zinsszenario in Höhe des jeweiligen Rechnungszinses und
+  - c) mit einem Zinsszenario in Höhe des zum Zeitpunkt der Information geltenden höchstzulässigen Prozentsatzes für den Rechnungszins
+zu Grunde zu legen. Die Pensionskasse kann darüber hinaus eine Prognoserechnung mit einer Ertragsentwicklung basierend auf einem Zinsszenario in Höhe einer von der Pensionskasse angenommenen Ertragserwartung, höchstens jedoch mit dem jeweiligen rechnungsmäßigen Überschuss erstellen. In unmittelbarem Zusammenhang ist eindeutig darauf hinzuweisen, dass die Berechnung der Prognosen ohne Berücksichtigung der Veranlagungsstrategien, Ertragschancen und Risiken der abgebenden VRG, Sub-VG oder Sicherheits-VRG und der aufnehmenden VRG oder Sub-VG durchgeführt wurden. Den Prognosen ist eine vergleichende Gegenüberstellung der Veranlagungsstrategien, Ertragschancen und Risiken der abgebenden VRG, Sub-VG oder Sicherheits-VRG und der aufnehmenden VRG oder Sub-VG anzuschließen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40158386","since":"2013-11-16","amended_by":"BGBl. II Nr. 347/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40185217","since":"2016-12-31","amended_by":"BGBl. II Nr. 196/2016"} -->
 
 **Information vor Wechsel in eine Sicherheits-VRG**
 § 6. (1) Die von der Pensionskasse einem Anwartschaftsberechtigten oder einem Hinterbliebenen auf Anfrage vor einem möglichen Wechsel in eine Sicherheits-VRG zu erteilende Information hat Folgendes zu enthalten:
@@ -160,15 +158,14 @@ zu Grunde zu legen. In unmittelbarem Zusammenhang ist eindeutig darauf hinzuweis
 - 1. der jeweilige Rechnungszins für die Entwicklung der Deckungsrückstellung sowie
 - 2. eine Ertragsentwicklung
   - a) mit einem Nullzinsszenario,
-  - b) mit einem Zinsszenario in Höhe des jeweiligen Rechnungszinses,
-  - c) sofern niedriger als nach lit. b, mit einem Zinsszenario in Höhe des zum Zeitpunkt der Information geltenden höchstzulässigen Prozentsatzes für den Rechnungszins und
-  - d) sofern eine Angabe nach lit. c entfällt mit einem Zinsszenario in Höhe des jeweiligen rechnungsmäßigen Überschusses
-zu Grunde zu legen. In unmittelbarem Zusammenhang ist eindeutig darauf hinzuweisen, dass die Berechnung der Prognosen ohne Berücksichtigung der Veranlagungsstrategien, Ertragschancen und Risiken der abgebenden VRG oder Sub-VG und der aufnehmenden Sicherheits-VRG durchgeführt wurden. Den Prognosen ist eine vergleichende Gegenüberstellung der Veranlagungsstrategien, Ertragschancen und Risiken der abgebenden VRG oder Sub-VG und der aufnehmenden Sicherheits-VRG anzuschließen.
+  - b) mit einem Zinsszenario in Höhe des jeweiligen Rechnungszinses und
+  - c) mit einem Zinsszenario in Höhe des zum Zeitpunkt der Information geltenden höchstzulässigen Prozentsatzes für den Rechnungszins
+zu Grunde zu legen. Die Pensionskasse kann darüber hinaus eine Prognoserechnung mit einer Ertragsentwicklung basierend auf einem Zinsszenario in Höhe einer von der Pensionskasse angenommenen Ertragserwartung, höchstens jedoch mit dem jeweiligen rechnungsmäßigen Überschuss erstellen. In unmittelbarem Zusammenhang ist eindeutig darauf hinzuweisen, dass die Berechnung der Prognosen ohne Berücksichtigung der Veranlagungsstrategien, Ertragschancen und Risiken der abgebenden VRG oder Sub-VG und der aufnehmenden Sicherheits-VRG durchgeführt wurden. Den Prognosen ist eine vergleichende Gegenüberstellung der Veranlagungsstrategien, Ertragschancen und Risiken der abgebenden VRG oder Sub-VG und der aufnehmenden Sicherheits-VRG anzuschließen.
 (4) Bei der Information gemäß Abs. 1 Z 6 ist auch darauf hinzuweisen, dass der nächste Wechsel eines Anwartschaftsberechtigten nur in die ehemalige VRG möglich ist.
 (5) Im Rahmen der Information gemäß Abs. 1 Z 7 ist auch die voraussichtliche Höhe der garantierten ersten Monatspension im Falle eines Hinterbliebenenübergangs anzugeben und darauf hinzuweisen, dass die laufende Pensionszahlung angepasst werden kann.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40144414","since":"2013-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40185218","since":"2016-12-31","amended_by":"BGBl. II Nr. 196/2016"} -->
 
 **Information vor Wechsel im Leistungsfall in eine betriebliche Kollektivversicherung**
 § 7. (1) Die von der Pensionskasse einem Anwartschaftsberechtigten oder einem Hinterbliebenen auf Anfrage vor einem möglichen Wechsel im Leistungsfall in eine betriebliche Kollektivversicherung zu erteilende Information hat Folgendes zu enthalten:
@@ -182,13 +179,12 @@ zu Grunde zu legen. In unmittelbarem Zusammenhang ist eindeutig darauf hinzuweis
 - 1. der Rechnungszins der abgebenden VRG, Sub-VG oder Sicherheits-VRG für die Entwicklung der Deckungsrückstellung sowie
 - 2. eine Ertragsentwicklung
   - a) mit einem Nullzinsszenario,
-  - b) mit einem Zinsszenario in Höhe des Rechnungszinses der abgebenden VRG, Sub-VG oder Sicherheits-VRG,
-  - c) sofern niedriger als nach lit. b, mit einem Zinsszenario in Höhe des zum Zeitpunkt der Information geltenden höchstzulässigen Prozentsatzes für den Rechnungszins und
-  - d) sofern eine Angabe nach lit. c entfällt, mit einem Zinsszenario in Höhe des rechnungsmäßigen Überschusses der abgebenden VRG, Sub-VG oder Sicherheits-VRG
-zu Grunde zu legen.
+  - b) mit einem Zinsszenario in Höhe des Rechnungszinses der abgebenden VRG, Sub-VG oder Sicherheits-VRG und
+  - c) mit einem Zinsszenario in Höhe des zum Zeitpunkt der Information geltenden höchstzulässigen Prozentsatzes für den Rechnungszins,
+zu Grunde zu legen. Die Pensionskasse kann darüber hinaus eine Prognoserechnung mit einer Ertragsentwicklung basierend auf einem Zinsszenario in Höhe einer von der Pensionskasse angenommenen Ertragserwartung, höchstens jedoch mit dem jeweiligen rechnungsmäßigen Überschuss erstellen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40144415","since":"2013-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40185219","since":"2016-12-31","amended_by":"BGBl. II Nr. 196/2016"} -->
 
 **Information vor Wechsel bei aufrechtem Arbeitsverhältnis in eine betriebliche Kollektivversicherung**
 § 8. (1) Die von der Pensionskasse einem Anwartschaftsberechtigten auf Anfrage vor einem möglichen Wechsel bei aufrechtem Arbeitsverhältnis in eine betriebliche Kollektivversicherung zu erteilende Information hat Folgendes zu enthalten:
@@ -199,16 +195,15 @@ zu Grunde zu legen.
 - 5. Hinweis auf noch bestehende Wechselmöglichkeiten oder Hinweis, dass keine Wechselmöglichkeiten mehr bestehen.
 (2) Im Rahmen der Information gemäß Abs. 1 Z 3 hat die Pensionskasse darauf hinzuweisen, dass es sich bei Pensionskassenzusagen und betrieblichen Kollektivversicherungen um Pensionsvorsorgeprodukte handelt, bei denen zwar eine weit gehend idente Behandlung in arbeits- und sozialrechtlicher Hinsicht besteht, die sich aber im Hinblick auf Veranlagung, Garantieleistungen und Änderung der verwendeten Rententafeln unterscheiden. Ebenso ist anzuführen, dass bei Pensionskassenzusagen auf Grund des gemeinschaftlichen Tragens von Ertragschancen und Risiken unabhängig von den Garantiemöglichkeiten im Rahmen der Sicherheits-VRG oder einer Mindestertragsgarantie grundsätzlich keine Garantieleistungen vorgesehen sind und die Möglichkeit der Änderung der verwendeten Rententafeln besteht, während bei betrieblichen Kollektivversicherungen grundsätzlich eine garantierte Mindestrente und die Verwendung der bei Einbeziehung in die betriebliche Kollektivversicherung gültigen Rententafeln vorgesehen ist.
 (3) Durch die Prognose gemäß Abs. 1 Z 4 ist dem Anwartschaftsberechtigten auf Basis der bisher erworbenen Anwartschaft unter Annahme des Gleichbleibens der zuletzt geleisteten Beiträge des Arbeitgebers und des Anwartschaftsberechtigten ein möglichst realistisches Bild der künftigen Entwicklung der Anwartschaft und der zu erwartenden Pensionsleistung zum kalkulatorischen Pensionsalter entsprechend der Pensionskassenzusage zu geben. Dabei sind die relevanten Parameter der abgebenden VRG, Sub-VG oder Sicherheits-VRG sowie die Beitragszahlungen des vorangegangenen Geschäftsjahres zu berücksichtigen. Der Berechnung sind
-- 1. Rechnungszins der abgebenden VRG, Sub-VG oder Sicherheits-VRG für die Entwicklung der Deckungsrückstellung sowie
+- 1. der Rechnungszins der abgebenden VRG, Sub-VG oder Sicherheits-VRG für die Entwicklung der Deckungsrückstellung sowie
 - 2. eine Ertragsentwicklung
   - a) mit einem Nullzinsszenario,
-  - b) mit einem Zinsszenario in Höhe des Rechnungszinses der abgebenden VRG, Sub-VG oder Sicherheits-VRG,
-  - c) sofern niedriger als nach lit. b, mit einem Zinsszenario in Höhe des zum Zeitpunkt der Information geltenden höchstzulässigen Prozentsatzes für den Rechnungszins und
-  - d) sofern eine Angabe nach lit. c entfällt, mit einem Zinsszenario in Höhe des rechnungsmäßigen Überschusses der abgebenden VRG, Sub-VG oder Sicherheits-VRG
-zu Grunde zu legen.
+  - b) mit einem Zinsszenario in Höhe des Rechnungszinses der abgebenden VRG, Sub-VG oder Sicherheits-VRG und
+  - c) mit einem Zinsszenario in Höhe des zum Zeitpunkt der Information geltenden höchstzulässigen Prozentsatzes für den Rechnungszins
+zu Grunde zu legen. Die Pensionskasse kann darüber hinaus eine Prognoserechnung mit einer Ertragsentwicklung basierend auf einem Zinsszenario in Höhe einer von der Pensionskasse angenommenen Ertragserwartung, höchstens jedoch mit dem jeweiligen rechnungsmäßigen Überschuss erstellen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40144416","since":"2013-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40185220","since":"2016-12-31","amended_by":"BGBl. II Nr. 196/2016"} -->
 
 **Information vor Wechsel im Leistungsfall in eine Pensionskasse**
 § 9. (1) Die von der Pensionskasse einem Versicherten auf Anfrage vor einem möglichen Wechsel im Leistungsfall in eine Pensionskasse zu erteilende Information hat Folgendes zu enthalten:
@@ -221,13 +216,12 @@ zu Grunde zu legen.
 - 1. der Rechnungszins der aufnehmenden VRG, Sub-VG oder Sicherheits-VRG für die Entwicklung der Schwankungsrückstellung sowie
 - 2. eine Ertragsentwicklung
   - a) mit einem Nullzinsszenario,
-  - b) mit einem Zinsszenario in Höhe des Rechnungszinses der aufnehmenden VRG, Sub-VG oder Sicherheits-VRG,
-  - c) sofern niedriger als nach lit. b, mit einem Zinsszenario in Höhe des zum Zeitpunkt der Information geltenden höchstzulässigen Prozentsatzes für den Rechnungszins und
-  - d) sofern eine Angabe nach lit. c entfällt, mit einem Zinsszenario in Höhe des rechnungsmäßigen Überschusses der aufnehmenden VRG, Sub-VG oder Sicherheits-VRG
-zu Grunde zu legen.
+  - b) mit einem Zinsszenario in Höhe des Rechnungszinses der abgebenden VRG, Sub-VG oder Sicherheits-VRG und
+  - c) mit einem Zinsszenario in Höhe des zum Zeitpunkt der Information geltenden höchstzulässigen Prozentsatzes für den Rechnungszins
+zu Grunde zu legen. Die Pensionskasse kann darüber hinaus eine Prognoserechnung mit einer Ertragsentwicklung basierend auf einem Zinsszenario in Höhe einer von der Pensionskasse angenommenen Ertragserwartung, höchstens jedoch mit dem jeweiligen rechnungsmäßigen Überschuss erstellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40144417","since":"2013-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40185221","since":"2016-12-31","amended_by":"BGBl. II Nr. 196/2016"} -->
 
 **Information vor Wechsel bei aufrechtem Arbeitsverhältnis in eine Pensionskasse**
 § 10. (1) Die von der Pensionskasse einem Versicherten auf Anfrage vor einem möglichen Wechsel bei aufrechtem Arbeitsverhältnis in eine Pensionskasse zu erteilende Information hat Folgendes zu enthalten:
@@ -240,10 +234,9 @@ zu Grunde zu legen.
 - 1. der Rechnungszins der aufnehmenden VRG, Sub-VG oder Sicherheits-VRG für die Deckungsrückstellung sowie
 - 2. eine Ertragsentwicklung
   - a) mit einem Nullzinsszenario,
-  - b) mit einem Zinsszenario in Höhe des Rechnungszinses der aufnehmenden VRG, Sub-VG oder Sicherheits-VRG,
-  - c) sofern niedriger als nach lit. b, mit einem Zinsszenario in Höhe des zum Zeitpunkt der Information geltenden höchstzulässigen Prozentsatzes für den Rechnungszins und
-  - d) sofern eine Angabe nach lit. c entfällt, mit einem Zinsszenario in Höhe des rechnungsmäßigen Überschusses der aufnehmenden VRG, Sub-VG oder Sicherheits-VRG
-zu Grunde zu legen.
+  - b) mit einem Zinsszenario in Höhe des Rechnungszinses der abgebenden VRG, Sub-VG oder Sicherheits-VRG und
+  - c) mit einem Zinsszenario in Höhe des zum Zeitpunkt der Information geltenden höchstzulässigen Prozentsatzes für den Rechnungszins
+zu Grunde zu legen. Die Pensionskasse kann darüber hinaus eine Prognoserechnung mit einer Ertragsentwicklung basierend auf einem Zinsszenario in Höhe einer von der Pensionskasse angenommenen Ertragserwartung, höchstens jedoch mit dem jeweiligen rechnungsmäßigen Überschuss erstellen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40144418","since":"2013-01-01"} -->
