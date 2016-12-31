@@ -1405,7 +1405,7 @@ hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter
 <!-- {"label":"§ 99","id":"NOR40146648","since":"2016-12-31","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Altersgrenze; Übertritt in den Ruhestand**
-§ 99. Der Richter tritt mit Ablauf des Jahres, in dem er das 65. Lebensjahr vollendet hat, in den Ruhestand.
+§ 99. Der Richter tritt mit Ablauf des Monats, in dem er sein 65. Lebensjahr vollendet, in den Ruhestand.
 
 ## § 100
 <!-- {"label":"§ 100","id":"NOR40185743","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
