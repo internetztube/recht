@@ -407,7 +407,7 @@ bezogenen Bereitstellungsprämien rückzuerstatten.
 (4) Die Bestimmungen des bürgerlichen Rechtes über die Hemmung und Unterbrechung der Verjährung sind mit der Maßgabe anzuwenden, dass die Geltendmachung eines Anspruches im Verwaltungsverfahren einer Klage gleichzuhalten ist.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40185841","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 32","id":"NOR40189306","since":"2016-12-31","amended_by":"BGBl. I Nr. 119/2016"} -->
 
 **Inkrafttreten**
 § 32. (1) Dieses Bundesgesetz tritt mit Ausnahme von § 12 Abs. 4 mit 1. April 1999 in Kraft.
@@ -435,6 +435,7 @@ bezogenen Bereitstellungsprämien rückzuerstatten.
 (17) In der Fassung des Bundesgesetzes BGBl. I Nr. 64/2016 treten in Kraft:
 - 1. § 10 Z 5 und 6 mit 1. Jänner 2016,
 - 2. § 3 Abs. 2 und § 15 Abs. 7 Z 2 lit. b mit 1. Jänner 2017.
+(18) § 3 Abs. 2 und § 15 Abs. 7 Z 2 lit. b und c in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2016 treten mit 1. Jänner 2017 in Kraft.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40049144","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
