@@ -826,12 +826,12 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 271,70 €)
 (10) Auf ein Pflegegeld, das Personen zum 31. Dezember 2011 auf Grund landesgesetzlicher Vorschriften zur Vermeidung einer sozialen Härte geleistet wird, sowie auf Anträge in anhängigen Verfahren, die bis zu diesem Zeitpunkt gestellt werden, sind Abs. 1 bis 4 sinngemäß anzuwenden.
 
 ## § 48d
-<!-- {"label":"§ 48d","id":"NOR40154084","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 48d","id":"NOR40189425","since":"2016-12-31","amended_by":"BGBl. I Nr. 116/2016"} -->
 
 **Übergangsbestimmung zur Novelle BGBl. I Nr. 138/2013**
 § 48d. (1) Für Personen gemäß § 3 Z 1 lit. e und g, Z 5 lit. a, b und d, Z 6 lit. a und b sowie Z 8, die im Dezember 2013 ein Pflegegeld beziehen und bei denen der Leistungsanspruch am 31. Dezember 2013 aufrecht ist, ist ein Vorschuss an Pflegegeld zu leisten. Dieser Vorschuss gebührt anstelle des verhältnismäßigen Teiles des Pflegegeldes gemäß § 9 Abs. 3 für den Kalendermonat, in dem der Anspruch auf Pflegegeld erlischt. Die Vorschusszahlung ist in der Höhe des für Dezember 2013 ausbezahlten Pflegegeldes spätestens am 1. Jänner 2014 flüssig zu machen. Alle auf das Pflegegeld anzuwendenden Bestimmungen mit Ausnahme des § 12 gelten auch für die Vorschusszahlung. § 21c Abs. 6 tritt mit Ablauf des 31. Dezember 2017 außer Kraft.
 (2) Die Vorschriften des 3b. Abschnittes zur Familienhospizkarenz sind nur dann anzuwenden, wenn die Familienhospizkarenz ab dem 1. Jänner 2014 beginnt.
-(3) Die Vorschriften des 3b. Abschnittes treten hinsichtlich der Bediensteten der Länder, Gemeinden und Gemeindeverbände (Art. 21 B-VG) mit dem Ende der laufenden Finanzausgleichsperiode außer Kraft.
+(3) Die Vorschriften des 3b. Abschnittes treten hinsichtlich der Bediensteten der Länder, Gemeinden und Gemeindeverbände (Art. 21 BVG) gleichzeitig mit dem Finanzausgleichsgesetz 2017, BGBl. I Nr. 116/2016, außer Kraft.
 
 ## § 48e
 <!-- {"label":"§ 48e","id":"NOR40162528","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
