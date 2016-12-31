@@ -198,7 +198,7 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäftstätigkeit der 
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 59/2014)
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40173444","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
+<!-- {"label":"§ 11","id":"NOR40189988","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Anlegerbeschwerden**
 § 11. (1) Die Verwaltungsgesellschaft hat wirksame und transparente Verfahren für die angemessene und prompte Bearbeitung von Anlegerbeschwerden zu schaffen, anzuwenden und aufrechtzuerhalten. Jede Beschwerde und alle zu deren Beilegung getroffenen Maßnahmen müssen aufgezeichnet und aufbewahrt werden.
@@ -206,6 +206,7 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäftstätigkeit der 
 (3) Falls der von der Verwaltungsgesellschaft verwaltete OGAW in einem anderen Mitgliedstaat bewilligt wurde, hat die Verwaltungsgesellschaft Maßnahmen gemäß § 141 Abs. 1 zu ergreifen und geeignete Verfahren und Vorkehrungen vorzusehen, um einen ordnungsgemäßen Umgang mit Anlegerbeschwerden zu gewährleisten, und um sicherzustellen, dass es für Anleger keine Einschränkungen in Bezug auf die Wahrnehmung ihrer Rechte gibt. Diese Maßnahmen müssen es den Anlegern ermöglichen, Beschwerden in der Amtssprache oder einer der Amtssprachen des Herkunftmitgliedstaates und gegebenenfalls des Aufnahmemitgliedstaates des OGAW einzureichen.
 (4) Die Verwaltungsgesellschaft hat ferner geeignete Verfahren und Vorkehrungen vorzusehen, um Informationen auf Antrag der Anleger, sonst interessierter Personen oder Stellen oder der zuständigen Behörden des Herkunftmitgliedstaats des OGAW, insbesondere auch Informationen im Sinne von § 38 Abs. 1 für zuständige Behörden, bereitzustellen.
 (5) Die FMA kann unter Bedachtnahme auf die Leitlinien und Empfehlungen der Europäischen Wertpapier- und Marktaufsichtsbehörde – ESMA (Verordnung (EU) Nr. 1095/2010) mittels Verordnung festlegen, welche Kriterien wirksame und transparente Verfahren gemäß Abs. 1 im Hinblick auf die Beschwerdemanagementfunktion der Verwaltungsgesellschaft und die interne Weiterverfolgung der Beschwerdebearbeitung jedenfalls zu erfüllen haben.
+(6) § 74 Abs. 1 BWG in Verbindung mit § 74 Abs. 6 Z 3 lit. c BWG ist mit der Maßgabe anzuwenden, dass auch die Beurteilung und Überwachung der Einhaltung der Pflichten gemäß Abs. 1 bis 5 ermöglicht werden kann.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40173445","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
@@ -1060,10 +1061,10 @@ erworben werden.
 - 3. die Kriterien, betreffend die Definition, Bezeichnung, Veröffentlichungspflichten, Anlegerinformation und Anlagebeschränkungen von Geldmarktfonds und Geldmarktfonds mit kurzer Laufzeitstruktur unter Bedachtnahme auf die europäischen Gepflogenheiten in diesem Bereich festlegen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40153828","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
+<!-- {"label":"§ 71","id":"NOR40189993","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Anteile an OGAW und OGA**
-§ 71. (1) Anteile von nach der Richtlinie 2009/65/EG bewilligten OGAW dürfen für das Fondsvermögen erworben werden, wenn der OGAW, dessen Anteile erworben werden sollen, nach seinen Vertragsbedingungen oder seiner Satzung insgesamt höchstens 10 vH seines Sondervermögens in Anteilen anderer OGAW oder OGA anlegen darf. Ein OGA ist ein AIF im Sinne des AIFMG, welcher die Voraussetzungen des Abs. 2 erfüllt.
+§ 71. (1) Anteile von nach der Richtlinie 2009/65/EG bewilligten OGAW dürfen für das Fondsvermögen erworben werden, wenn der OGAW, dessen Anteile erworben werden sollen, nach seinen Vertragsbedingungen oder seiner Satzung insgesamt höchstens 10 vH seines Sondervermögens in Anteilen anderer OGAW oder OGA anlegen darf. Ein OGA ist ein AIF im Sinne des AIFMG, welcher in liquide Finanzanlagen gemäß § 67 anlegt und die Voraussetzung des Abs. 2 erfüllt.
 (2) Anteile an OGA dürfen unabhängig davon, ob sie in einem Mitgliedstaat niedergelassen sind, für das Fondsvermögen erworben werden, sofern
 - 1. sie nach Rechtsvorschriften bewilligt wurden, die sie einer Aufsicht unterstellen, welche nach Auffassung der FMA derjenigen nach dem Unionsrecht gleichwertig ist, und ausreichende Gewähr für die Zusammenarbeit zwischen den Behörden besteht,
 - 2. das Schutzniveau der Anteilinhaber der OGA dem Schutzniveau der Anteilinhaber eines OGAW gleichwertig ist und insbesondere die Vorschriften für die getrennte Verwahrung des Sondervermögens, die Kreditaufnahme, die Kreditgewährung und Leerverkäufe von Wertpapieren und Geldmarktinstrumenten den Anforderungen der Richtlinie 2009/65/EG gleichwertig sind,
@@ -2737,7 +2738,7 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 - 3. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40185951","since":"2016-08-02","amended_by":"BGBl. I Nr. 73/2016"} -->
+<!-- {"label":"§ 200","id":"NOR40189998","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Inkrafttreten**
 § 200. (1) Dieses Bundesgesetz tritt mit 1. September 2011 in Kraft.
@@ -2763,14 +2764,17 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 (18) Das Inhaltsverzeichnis hinsichtlich der §§ 17a bis 17c, 42, 42a, 44a und 190a bis 190e samt Überschriften, § 3 Abs. 2 Z 33 und 34, § 10 Abs. 6, § 11 Abs. 5, § 17 Abs. 3 Z 6, §§ 17a bis 17c samt Überschriften, § 29 Abs. 3 und 5, § 33 Abs. 2, § 36 Abs. 6 Z 1, § 37 Abs. 5 Z 2, § 40 Abs. 1 und 1a, §§ 42 und 42a samt Überschriften, § 43, § 44 Abs. 2 und 3, § 44a samt Überschrift, § 57 Abs. 1 und 3, § 131 Abs. 4 Z 11 und 12, § 135 Abs. 2 Z 1 und Abs. 3a, § 150, § 164 Abs. 4, § 190, §§ 190a bis 190e samt Überschriften, § 191, § 193 Abs. 3a und 3b, § 196 Abs. 2 Z 1, Anlage I Schema A I. Investmentfonds Z 2, Anlage I Schema A II. Verwaltungsgesellschaft Z 2, Anlage I Schema A III. Investmentgesellschaft Z 2 und Anlage I Schema B Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2015 treten mit 18. März 2016 in Kraft. § 5 Abs. 5, § 12 Abs. 3, § 13 Abs. 3, § 20 Abs. 3, § 21 Abs. 6, § 31 Abs. 5, § 41 Abs. 4 und § 189 Abs. 5 treten mit Ablauf des 17. März 2016 außer Kraft.
 (19) § 6 Abs. 2 Z 8, § 40 Abs. 1a, § 41 Abs. 3, § 42a Abs. 2 Z 1, § 143 Abs. 1 Z 2, § 190 Abs. 2 Z 3, § 190 Abs. 5 Z 1 und § 196 Abs. 2 Z 19 und 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2016 treten mit 13. Oktober 2016 in Kraft. § 6 Abs. 2 Z 9 tritt mit Ablauf des 12. Oktober 2016 außer Kraft.
 (20) § 190 Abs. 2 Z 13 und 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2016 tritt mit 13. Jänner 2017 in Kraft. § 190 Abs. 2 Z 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2016 tritt mit 13. Juli 2017 in Kraft.
+(21) § 10 Abs. 6, § 16 Abs. 4 Z 2, § 17c Abs. 1, § 36 Abs. 4, § 41 Abs. 3, § 157 Abs. 2 Z 3 und § 191 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit 1. Jänner 2017 in Kraft. § 11 Abs. 6 in der Fassung des Bundesgesetzes BGGl. I Nr. 118/2016 tritt mit 31. Dezember 2016 in Kraft. § 149 Abs. 2, § 196 Abs. 2 Z 12 und 15 treten mit Ablauf des 31. Dezember 2016 außer Kraft. § 71 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 ist auf Erwerbsvorgänge nach dem 31. Dezember 2016 anzuwenden.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40173486","since":"2016-03-18"} -->
+<!-- {"label":"Art. 1","id":"NOR40189999","since":"2016-12-31"} -->
 
 **Artikel 1**
-**Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 115/2015, zu den §§ 3, 5, 10, 11, 12, 13, 14, 17, 17a bis 17c, 20, 21, 29, 31, 33, 36, 37, 40, 41, 42, 42a, 43, 44, 45a, 46, 57, 58, 60, 70, 93, 125, 131, 135, 136, 140, 141, 150, 151, 164, 167, 186, 189, 190, 190a bis 190e, 191, 193, 195, 196 und Anlage 1, BGBl. I Nr. 77/2011)**
-Mit diesem Bundesgesetz wird die Richtlinie 2014/91/EU zur Änderung der Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) im Hinblick auf die Aufgaben der Verwahrstelle, die Vergütungspolitik und Sanktionen, ABl. Nr. L 257 vom 28.08.2014 S. 186, umgesetzt.
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 118/2016, zu den §§ 10, 11, 16, 17c, 36, 41, 71, 149, 157, 191 und 196, BGBl. I Nr. 77/2011)**
+Durch dieses Bundesgesetz werden
+- 1. die Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 05.06.2015 S. 73, umgesetzt und
+- 2. die erforderlichen Maßnahmen zur Durchsetzung der Verordnung (EU) 2015/847 über die Übermittlung von Angaben bei Geldtransfers und zur Aufhebung der Verordnung (EU) Nr. 1781/2006, ABl. Nr. L 141 vom 05.06.2015 S. 1, geschaffen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40173485","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
