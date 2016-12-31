@@ -1652,6 +1652,11 @@ soweit der Bund gemäß Art. 10 Abs. 1 Z 12 B-VG zuständig ist, sowie in Angele
 
 § 113a. § 88 Abs. 2 Z 2 lit. a und § 97 GTG in der Fassung des Fortpflanzungsmedizinrechts-Änderungsgesetzes, BGBl. I. Nr. 35/2015, treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
+## § 113b
+<!-- {"label":"§ 113b","id":"NOR40189180","since":"2016-12-31","amended_by":"BGBl. I Nr. 112/2016"} -->
+
+§ 113b. § 67 in der Fassung BGBl. I Nr. 112/2016 tritt mit 1. Jänner 2017 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40070658","since":"2005-11-19"} -->
 
