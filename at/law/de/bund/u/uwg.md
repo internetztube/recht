@@ -40,7 +40,7 @@ sind.
 (5) Der Unternehmer hat in Verfahren auf Unterlassung oder Schadenersatz nach Abs. 1 bis 3 die Richtigkeit der Tatsachenbehauptungen im Zusammenhang mit einer Geschäftspraktik zu beweisen, wenn ein solches Verlangen unter Berücksichtigung der berechtigten Interessen des Unternehmers und anderer Marktteilnehmer wegen der Umstände des Einzelfalls angemessen erscheint.
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40169931","since":"2015-04-23","amended_by":"BGBl. I Nr. 49/2015"} -->
+<!-- {"label":"§ 1a","id":"NOR40187729","since":"2016-12-31","amended_by":"BGBl. I Nr. 99/2016"} -->
 
 **Aggressive Geschäftspraktiken**
 § 1a. (1) Eine Geschäftspraktik gilt als aggressiv, wenn sie geeignet ist, die Entscheidungs- oder Verhaltensfreiheit des Marktteilnehmers in Bezug auf das Produkt durch Belästigung, Nötigung, oder durch unzulässige Beeinflussung wesentlich zu beeinträchtigen und ihn dazu zu veranlassen, eine geschäftliche Entscheidung zu treffen, die er andernfalls nicht getroffen hätte.
@@ -52,6 +52,7 @@ sind.
 - 5. Drohungen mit rechtlich unzulässigen Handlungen
 abzustellen.
 (3) Jedenfalls als aggressiv gelten die im Anhang unter Z 24 bis 31 angeführten Geschäftspraktiken.
+(4) Jedenfalls als aggressiv gilt auch die im Anhang unter Z 32 genannte Geschäftspraktik. Vereinbarungen darüber sind absolut nichtig.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40169932","since":"2015-04-23","amended_by":"BGBl. I Nr. 49/2015"} -->
@@ -481,7 +482,7 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 Mit diesem Bundesgesetz werden die Richtlinie 97/7/EG über den Verbraucherschutz bei Vertragsabschlüssen im Fernabsatz, ABl. Nr. L 144 vom 4. Juni 1997, S 19, die Richtlinie 97/55/EG zur Änderung der Richtlinie 84/450/EWG über irreführende Werbung zwecks Einbeziehung der vergleichenden Werbung, ABl. Nr. L 290 vom 23. Oktober 1997, S 18, die Richtlinie 98/27/EG über Unterlassungsklagen zum Schutz der Verbraucherinteressen, ABl. Nr. L 166 vom 11. Juni 1998, S 51, und die Richtlinie 99/34/EG zur Änderung der Richtlinie 85/374/EWG des Rates zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Haftung für fehlerhafte Produkte umgesetzt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40152572","since":"2013-07-12","amended_by":"BGBl. I Nr. 112/2013"} -->
+<!-- {"label":"Anl. 1","id":"NOR40187731","since":"2016-12-31","amended_by":"BGBl. I Nr. 99/2016"} -->
 
 **Anhang**
 **Geschäftspraktiken, die unter allen Umständen als unlauter gelten**
@@ -524,3 +525,4 @@ in der Absicht, stattdessen ein anderes Produkt abzusetzen („bait-and-switch�
 - 31. Das Erwecken des unrichtigen Eindrucks, der Verbraucher habe bereits einen Preis gewonnen, werde einen Preis gewinnen oder werde durch eine bestimmte Handlung einen Preis oder einen sonstigen Vorteil gewinnen, obwohl
   - a) es in Wirklichkeit keinen Preis oder sonstigen Vorteil gibt, oder
   - b) die Möglichkeit des Verbrauchers, Handlungen zur Inanspruchnahme des Preises oder eines sonstigen Vorteils vorzunehmen, von der Zahlung eines Betrags oder der Übernahme von Kosten durch den Verbraucher abhängig gemacht wird.
+- 32. Das Verlangen eines Betreibers einer Buchungsplattform gegenüber einem Beherbergungsunternehmen, dass dieses auf anderen Vertriebswegen inklusive seiner eigenen Website keinen günstigeren Preis oder keine anderen günstigeren Bedingungen als auf der Buchungsplattform anbieten darf.
