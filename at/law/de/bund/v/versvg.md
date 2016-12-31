@@ -1613,7 +1613,7 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 - 2. Auf Gruppenversicherte, die vor dem 1. Jänner 1995 in eine Gruppenversicherung eingetreten sind, ist er mit der Maßgabe anzuwenden, daß bei der Berechnung der Einzelversicherungsprämie die Versicherungsdauer im Gruppenversicherungsvertrag nur im Ausmaß der in der Prämienkalkulation der Gruppenversicherung enthaltenen Alterungsrückstellung zu berücksichtigen ist. Diese Versicherten haben überdies nach dem 31. Dezember 1994 das Recht, die volle Anwendung des § 178m gegen Zahlung einer höheren Prämie zu verlangen, die für diese Fälle vom Versicherer in seinem Tarif angemessen festzusetzen ist.
 
 ## § 191c
-<!-- {"label":"§ 191c","id":"NOR40182079","since":"2016-07-09","amended_by":"BGBl. I Nr. 50/2016"} -->
+<!-- {"label":"§ 191c","id":"NOR40189182","since":"2016-12-31","amended_by":"BGBl. I Nr. 112/2016"} -->
 
 § 191c. (1) § 178c Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 447/1996 tritt mit 1. September 1996 in Kraft.
 (2) Die Aufhebung des § 5a und die §§ 5b, 165a sowie 191b Abs. 3 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1997 treten mit 1. Jänner 1997 in Kraft.
@@ -1631,6 +1631,7 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 (14) § 36 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2013, tritt mit 1. Februar 2013 in Kraft und ist auf Verträge anzuwenden, die ab diesem Zeitpunkt geschlossen werden.
 (15) § 1c, § 5a Abs. 6, § 5b Abs. 2 Z 3, § 5c Abs. 2 Z 2, § 11d, § 158j Abs. 2 und § 165a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 treten mit 1. Jänner 2016 in Kraft.
 (16) § 1b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 tritt mit 1. Juli 2016 in Kraft und ist auf Erklärungen anzuwenden, die nach diesem Zeitpunkt abgegeben werden.
+(17) § 11a Abs. 1 in der Fassung BGBl. I Nr. 112/2016 tritt mit 1. Jänner 2017 in Kraft.
 
 ## § 191d
 <!-- {"label":"§ 191d","id":"NOR12041199","since":"1999-08-14","amended_by":"BGBl. I Nr. 150/1999"} -->
