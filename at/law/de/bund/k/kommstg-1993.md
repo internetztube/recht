@@ -151,8 +151,15 @@ Die Abgabenbehörden des Bundes sind berechtigt, die Daten der Steuererklärung 
 (3) Wer, ohne hiedurch den Tatbestand des Abs. 1 zu verwirklichen, vorsätzlich die Kommunalsteuererklärung nicht termingemäß einreicht oder eine abgabenrechtliche Pflicht zur Führung oder Aufbewahrung von Büchern oder sonstigen Aufzeichnungen verletzt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 500 Euro zu bestrafen; für den Fall der Uneinbringlichkeit der Geldstrafe ist eine Ersatzfreiheitsstrafe bis zu einer Woche festzusetzen.
 (4) Die Ahndung der Verwaltungsübertretungen richtet sich nach dem Verwaltungsstrafgesetz 1991.
 
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR40189604","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
+
+**Beschwerde und Revision**
+§ 15a. (1) Fällt ein Verwaltungsgericht des Landes ein Erkenntnis im Zusammenhang mit einer Bestimmung dieses Bundesgesetzes, hat es dem Bundesminister für Finanzen unverzüglich eine schriftliche Ausfertigung des Erkenntnisses zuzustellen. Das gilt auch für Beschlüsse, ausgenommen für verfahrensleitende Beschlüsse.
+(2) Der Bundesminister für Finanzen kann in den Angelegenheiten dieses Bundesgesetzes gegen Erkenntnisse und Beschlüsse der Verwaltungsgerichte der Länder wegen Rechtswidrigkeit Revision an den Verwaltungsgerichtshof erheben.
+
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40130731","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
+<!-- {"label":"§ 16","id":"NOR40189603","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Inkrafttreten**
 § 16. (1) Die Bestimmungen dieses Bundesgesetzes sind erstmals für den Monat Jänner 1994 anzuwenden.
@@ -166,6 +173,7 @@ Die Abgabenbehörden des Bundes sind berechtigt, die Daten der Steuererklärung 
 (9) § 10 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2009 tritt mit 1. Jänner 2010 in Kraft.
 (10) § 2 lit. a und § 5 Abs. 1 lit. a jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 treten mit 1. Jänner 2010 in Kraft.
 (11) § 5 Abs. 2 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2011 tritt mit 1. Jänner 2012 in Kraft. § 5 Abs. 2 lit. c in der Fassung vor dem Bundesgesetz BGBl. I Nr. 76/2011 ist weiterhin anzuwenden, wenn die Bestimmung des § 124b Z 195 des Einkommensteuergesetzes 1988 für Bezüge nach § 3 Abs. 1 Z 10 des Einkommensteuergesetzes 1988 zur Anwendung kommt.
+(12) § 4 Abs. 3 und § 7 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2016 treten mit 1. Jänner 2017 in Kraft.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12052713","since":"1993-12-01"} -->
