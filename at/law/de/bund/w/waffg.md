@@ -743,7 +743,7 @@ ermitteln und im Rahmen einer Zentralen Informationssammlung gemeinsam verarbeit
   - f) des § 47 Abs. 2 und 3 im Einvernehmen mit den Bundesministern für Wirtschaft, Familie und Jugend und europäische und internationale Angelegenheiten.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40169893","since":"2015-04-23","amended_by":"BGBl. I Nr. 52/2015"} -->
+<!-- {"label":"§ 62","id":"NOR40189786","since":"2016-12-31","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Inkrafttreten und Außerkrafttreten**
 § 62. (1) Dieses Bundesgesetz tritt am 1. Juli 1997 in Kraft. Gleichzeitig treten das Waffengesetz 1986, BGBl. Nr. 443, sowie das Waffengesetz-Übergangsrecht 1986, BGBl. Nr. 443, und Artikel II der 2. Waffengesetznovelle 1994, BGBl. Nr. 1107, außer Kraft.
@@ -769,6 +769,7 @@ ermitteln und im Rahmen einer Zentralen Informationssammlung gemeinsam verarbeit
 (15) § 8 Abs. 4, § 12 Abs. 3, Abs. 5 Z 1 und Abs. 7, § 25 Abs. 5, § 38 Abs. 5, § 39 Abs. 2, 2a und 3, § 41 Abs. 3, § 47 Abs. 3, § 49 samt Überschrift, § 50 Abs. 1, § 51 Abs. 1, § 58 Abs. 10 sowie der Eintrag im Inhaltsverzeichnis zu § 49 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig treten § 39 Abs. 2 letzter Satz und § 47 Abs. 3 letzter Satz außer Kraft.
 (16) §§ 11 Abs. 5, 23 Abs. 2b und 58 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (17) Das Inhaltsverzeichnis, die §§ 16a samt Überschrift, 16b samt Überschrift, 33 Abs. 1 und 11, 36 Abs. 3, 49 Abs. 1, 51 Abs. 3 sowie 55 Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2015 treten mit 1. Mai 2015 in Kraft.
+(18) § 17 Abs. 3a, § 22 Abs. 2, § 33a samt Überschrift und Eintrag im Inhaltsverzeichnis, § 51 Abs. 1 Z 9, § 53 und § 61 Z 3c in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2016 treten mit 1. Jänner 2017 in Kraft. § 11a samt Überschrift und Eintrag im Inhaltsverzeichnis, § 34 Abs. 2a und 3, § 50 Abs. 1 und 1a, § 51 Abs. 1 Z 5a, § 51 Abs. 4 und § 58 Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2016 treten mit 1. März 2017 in Kraft.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR40033894","since":"2002-08-14"} -->
