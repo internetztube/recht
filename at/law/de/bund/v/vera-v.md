@@ -20,17 +20,15 @@ language_status: "official"
 - 1. Anlage A1a;
 - 2. Anlage A1b;
 - 3. Anlage A1c;
-(2) Kreditinstitute, die über Zweigstellen in Mitgliedstaaten (§ 10 Abs. 1 BWG) oder über Zweigstellen in Drittländern tätig werden, haben die Meldung gemäß der Anlage A1a zusätzlich bezogen
-- 1. auf das Kreditinstitut einschließlich inländischer Zweigstellen, jedoch unter Ausschluss von Zweigstellen in den Mitgliedstaaten und Drittländern, und
-- 2. auf jeden Mitgliedstaat und jedes Drittland, in dem das Kreditinstitut über eine Zweigstelle tätig wird,
-zu erstatten.
+- 4. Anlage A1d, sofern es sich um ein Kreditinstitut gemäß Art. 4 Abs. 1 Nr. 1 der Verordnung (EU) Nr. 575/2013 handelt.
+(2) Kreditinstitute, die über Zweigstellen in Mitgliedstaaten (§ 10 Abs. 1 BWG) oder über Zweigstellen in Drittländern tätig werden, haben die Meldung gemäß der Anlage A1c zusätzlich bezogen auf jeden Mitgliedstaat und jedes Drittland, in dem das Kreditinstitut über eine Zweigstelle tätig wird und diesbezüglich einer österreichischen Sicherungseinrichtung unterliegt, zu erstatten.
 (3) Kreditinstitute aus Mitgliedstaaten, die in Österreich gemäß § 9 Abs. 1 BWG über eine Zweigstelle tätig werden, haben den Vermögensausweis gemäß § 74 Abs. 1 BWG entsprechend der Anlage A1a zu gliedern.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40188544","since":"2016-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
 
 § 2. (1) Der Vermögensausweis gemäß den Anlagen A1a und A1c ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum sechzehnten Bankarbeitstag des Folgemonats zu übermitteln.
-(Anm.: Abs. 2 tritt mit 31.12.2016 in Kraft)
+(2) Der Vermögensausweis gemäß der Anlage A1d ist unverzüglich nach Ablauf eines jeden Kalenderhalbjahres, spätestens aber bis zum zwanzigsten Bankarbeitstag des Folgemonats zu übermitteln.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40085467","since":"2007-01-01"} -->
