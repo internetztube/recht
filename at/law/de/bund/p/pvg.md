@@ -826,7 +826,7 @@ ist.
 (2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Kultur, sofern aber Landeslehrerinnen oder Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, die Bundesministerin oder der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40185832","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 45","id":"NOR40189297","since":"2016-12-31","amended_by":"BGBl. I Nr. 119/2016"} -->
 
 **Inkrafttreten**
 § 45. (1) § 1 Abs. 2 und § 11 Abs. 1 Z 15 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
@@ -891,6 +891,10 @@ Der nach § 11 Abs. 1 Z 4 lit. b in der bisherigen Fassung eingerichtete Fachaus
 (38) § 21 Abs. 3 lit. d, § 41 Abs. 6 Z 4, § 41b Abs. 2 und 4, § 41c Abs. 5 und 6 und § 41h samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (39) § 11 Abs. 1 Z 4 und § 13 Abs. 1 Z 2 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (40) § 42n samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2016 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(41) In der Fassung des Bundesgesetzes BGBl. I Nr. 119/2016 treten in Kraft:
+- 1. § 42r samt Überschrift mit 1. September 2016,
+- 2. § 42o samt Überschriften und § 42p samt Überschrift mit 1. Jänner 2017,
+- 3. § 42q samt Überschrift mit 1. Mai 2017.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40053727","since":"2004-07-15","amended_by":"BGBl. I Nr. 76/2004"} -->
