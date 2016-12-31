@@ -67,13 +67,14 @@ language_status: "official"
 § 7. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40167902","since":"2015-01-14","amended_by":"BGBl. I Nr. 14/2015"} -->
+<!-- {"label":"§ 8","id":"NOR40189883","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **In-Kraft-Treten**
 § 8. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2002 in Kraft.
 (2) § 4 Abs. 2 in der Fassung des Bundesgesetzes, BGBl. I Nr. 37/2010 tritt mit 1. Juli 2010 in Kraft.
 (3) § 4 Abs. 2 und § 12 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Jänner 2013 in Kraft.
 (4) § 4 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2015 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(5) § 4 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 tritt mit 1. Jänner 2017 in Kraft.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40027534","since":"2002-01-01"} -->
@@ -98,3 +99,13 @@ language_status: "official"
 
 **Schluss- und Übergangsbestimmungen**
 § 12. Mit 1. Jänner 2013 gehen die für die Besorgung der Aufgaben des Entminungsdienstes vorgesehenen Planstellen des Bundesministeriums für Inneres in den Planstellenbereich des Bundesministeriums für Landesverteidigung und Sport über. Bedienstete, die ausschließlich oder überwiegend Aufgaben besorgen, die nunmehr in den Wirkungsbereich des Bundesministeriums für Landesverteidigung und Sport fallen, werden in dessen Planstellenbereich übernommen. Die Bundesministerin oder der Bundesminister für Inneres stellt nach Anhörung des zuständigen Dienststellenausschusses mit Bescheid fest, welche Beamten des Bundesministeriums für Inneres ausschließlich oder überwiegend Aufgaben besorgen, die nunmehr in den Wirkungsbereich des Bundesministeriums für Landesverteidigung und Sport fallen. Für Vertragsbedienstete gilt das Gleiche mit der Maßgabe, dass anstelle eines Bescheides eine Dienstgebererklärung tritt. Den auf eine Planstelle des Bundesministeriums für Landesverteidigung und Sport übernommenen Bediensteten ist eine der bisherigen Verwendung zumindest gleichwertige Verwendung zuzuweisen, sofern nicht wichtige dienstliche Interessen entgegenstehen. Der Bestand, die Zusammensetzung und die Funktionsperiode der beim Bundesministerium für Inneres und beim Bundesministerium für Landesverteidigung und Sport eingerichteten Personalvertretungsorgane werden von der Übernahme von Bediensteten nach diesem Absatz nicht berührt.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40189884","since":"2016-12-31"} -->
+
+**Artikel 1**
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 118/2016, zu § 4, BGBl. I Nr. 22/2002)**
+Durch dieses Bundesgesetz werden
+- 1. die Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 05.06.2015 S. 73, umgesetzt und
+- 2. die erforderlichen Maßnahmen zur Durchsetzung der Verordnung (EU) 2015/847 über die Übermittlung von Angaben bei Geldtransfers und zur Aufhebung der Verordnung (EU) Nr. 1781/2006, ABl. Nr. L 141 vom 05.06.2015 S. 1, geschaffen.
