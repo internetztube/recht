@@ -75,11 +75,11 @@ language_status: "official"
 (3) Ansprüche auf Fortzahlung des Entgelts des Arbeitnehmers bei Unterbleiben der Arbeitsleistung stehen auch dann zu, wenn der Arbeitnehmer aus den Gründen des Abs. 2 nach Entlassung aus dem Präsenz- oder Ausbildungs- oder Zivildienst die Arbeit nicht antreten kann.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40047445","since":"2004-01-01","amended_by":"BGBl. I Nr. 137/2003"} -->
+<!-- {"label":"§ 8","id":"NOR40188883","since":"2016-12-31","amended_by":"BGBl. I Nr. 114/2016"} -->
 
 **Anrechnungsbestimmungen**
 § 8. Soweit sich Ansprüche eines Arbeitnehmers nach der Dauer der Dienstzeit richten, sind Zeiten
-- 1. des Präsenzdienstes gemäß § 19 Abs. 1 Z 1 bis 4 und 6 bis 8 WG 2001,
+- 1. des Präsenzdienstes gemäß § 19 Abs. 1 Z 1 bis 3 und 5 bis 7 WG 2001,
 - 2. des Wehrdienstes als Zeitsoldat gemäß § 19 Abs. 1 Z 5 WG 2001 bis zu zwölf Monaten,
 - 3. des Ausbildungsdienstes und
 - 4. des Zivildienstes,
@@ -274,7 +274,7 @@ stehen.
 § 28b. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40149436","since":"2013-04-18","amended_by":"BGBl. I Nr. 71/2013"} -->
+<!-- {"label":"§ 29","id":"NOR40188884","since":"2016-12-31","amended_by":"BGBl. I Nr. 114/2016"} -->
 
 **Wirksamkeit und Vollziehung**
 § 29. (1) Dieses Bundesgesetz tritt am 1. Jänner 1992 in Kraft.
@@ -288,4 +288,5 @@ stehen.
   - 3. a) für Dienstverhältnisse der Lehrer für öffentliche Pflichtschulen (Art. 14 Abs. 2 B-VG),
   - b) für Dienstverhältnisse der Lehrer für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen und Erzieher für öffentliche Schülerheime, die ausschließlich oder vorwiegend für Schüler der öffentlichen land- und forstwirtschaftlichen Berufs- und Fachschulen bestimmt sind (Art. 14 a Abs. 3 lit. b B-VG),
   - c) für Arbeitsverhältnisse, die dem Landarbeitsgesetz 1984 unterliegen, das Land;
+  - d) im Übrigen der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
 - 4. im übrigen der Bundesminister für Arbeit und Soziales.
