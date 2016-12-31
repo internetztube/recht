@@ -19,7 +19,7 @@ language_status: "official"
 § 1. Der Stabilitätsabgabe unterliegt der Betrieb von Kreditinstituten. Kreditinstitute im Sinne dieses Bundesgesetzes sind solche, die über eine Konzession nach dem Bankwesengesetz (BWG), BGBl. Nr. 532/1993, verfügen und Zweigstellen von ausländischen Kreditinstituten, die gemäß BWG berechtigt sind, Dienstleistungen im Wege einer Zweigstelle in Österreich anzubieten. BV-Kassen im Sinne des Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetzes (BMSVG), BGBl. I Nr. 100/2002, sind keine Kreditinstitute im Sinne dieses Bundesgesetzes.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40155737","since":"2015-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40190063","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Bemessungsgrundlage der Abgabe**
 § 2. (1) Bemessungsgrundlage für die Stabilitätsabgabe ist die durchschnittliche unkonsolidierte Bilanzsumme (Abs. 2) des Kreditinstitutes, vermindert um die in Abs. 2 genannten Beträge. Für die Kalenderjahre 2011, 2012 und 2013 ist die durchschnittliche unkonsolidierte Bilanzsumme jenes Geschäftsjahres zugrunde zu legen, das im Jahr 2010 endet. Ab dem darauf folgenden Kalenderjahr ist die durchschnittliche unkonsolidierte Bilanzsumme jenes Geschäftsjahres, das im Jahr vor dem Kalenderjahr endet, für das die Stabilitätsabgabe zu entrichten ist, zugrunde zu legen.
@@ -29,8 +29,10 @@ language_status: "official"
 - 3. (Anm.: tritt mit 31.12.2014 außer Kraft, vgl. § 9 Abs. 2)
 - 3a. Verpflichtungen gegenüber Kreditinstituten, soweit diese aus der Erfüllung des Liquiditätserfordernisses gemäß Teil 6 der Verordnung (EU) Nr. 575/2013 entstanden sind. Eine Verminderung ist nur in jenem Ausmaß zulässig, als Forderungen an das Zentralinstitut oder ein anderes Kreditinstitut gemäß § 27a BWG bestehen, die der Erfüllung der eigenen Liquiditätshaltungspflicht gemäß Teil 6 der Verordnung (EU) Nr. 575/2013 dienen und das Zentralinstitut oder das andere Kreditinstitut gemäß § 27a BWG der Stabilitätsabgabe gemäß diesem Bundesgesetz oder einer vergleichbaren Abgabe in einem Mitgliedstaat (§ 2 Z 5 BWG) unterliegt;
 - 4. Verbindlichkeiten und andere Passivposten von Kreditinstituten, die der Europäischen Kommission nach den unionsrechtlichen Vorschriften über staatliche Beihilfen gemäß Art 107 ff AEUV einen Abwicklungs- oder Restrukturierungsplan vorzulegen haben, sofern das Kreditinstitut abgewickelt wird und kein Neugeschäft abgeschlossen werden darf; dies umfasst auch Verbindlichkeiten von Kreditinstituten aus Anleiheemissionen, deren Gegenwert solchen Kreditinstituten zur Verfügung gestellt wurde und diese Transaktion Teil des Restrukturierungsplanes ist;
-- 5. Verbindlichkeiten, für die der Bund die Haftung nach dem Ausfuhrfinanzierungsförderungsgesetz 1981, (AFFG), BGBl. Nr. 216/1981, übernommen hat sowie Verbindlichkeiten aus Guthaben des Bundes auf dem gemäß § 7 Ausfuhrförderungsgesetz, (AusFG), BGBl. Nr. 215/1981, eingerichteten Konto;
+- 5. Verbindlichkeiten, für die der Bund Haftungen nach dem Ausfuhrfinanzierungsförderungsgesetz 1981, (AFFG), BGBl. Nr. 216/1981, übernommen hat sowie Verbindlichkeiten aus Guthaben des Bundes auf den gemäß § 5 AFFG und § 7 des Ausfuhrförderungsgesetzes, (AusfFG), BGBl. Nr. 215/1981, eingerichteten Konten;
 - 6. Verbindlichkeiten auf Grund von Treuhandgeschäften, für die das Kreditinstitut lediglich das Gestionsrisiko trägt, soweit sie in der Bilanzsumme enthalten sind.
+- 7. Verbindlichkeiten der „Österreichischer Exportfonds“ GmbH, die der Refinanzierung von Rechtsgeschäften mit Haftung des Bundes gemäß den §§ 1 und 2 AusfFG dienen;
+- 8. Verbindlichkeiten der Oesterreichische Entwicklungsbank AG, die zur Erfüllung ihrer Aufgaben gemäß § 9 Abs. 2 AusfFG eingegangen worden sind.
 (3) Bei ab dem Jahr 2010 neu gegründeten Kreditinstituten, die nicht unter Abs. 5 fallen, ist die durchschnittliche unkonsolidierte Bilanzsumme jenes Geschäftsjahres, das im Jahr vor dem Kalenderjahr endet, für das die Stabilitätsabgabe zu entrichten ist, zugrunde zu legen.
 (4) Kommen in einem Kalenderjahr mehrere Bilanzsummen des Jahresabschlusses als Bemessungsgrundlage in Betracht, dann ist jener Jahresabschluss maßgebend, der für das zuletzt im Kalenderjahr endende Geschäftsjahr aufgestellt wird. Endet in einem Kalenderjahr kein Geschäftsjahr, dann ist die Bilanzsumme der Eröffnungsbilanz maßgebend. Bei einem Rumpfgeschäftsjahr ist Abs. 1 letzter Satz entsprechend der Anzahl der vorhandenen Kalendervierteljahre sinngemäß anzuwenden.
 (5) Ist im Zeitraum zwischen dem nach Abs. 1 maßgeblichen Bilanzstichtag und dem Jahr, für das die Stabilitätsabgabe zu entrichten ist, Vermögen durch eine Umgründung im Sinne des Umgründungssteuergesetzes (UmgrStG), BGBl. Nr. 699/1991, auf ein Kreditinstitut im Sinne des § 1 übergegangen, erfolgt eine Erfassung dieses Vermögens beim Rechtsnachfolger. Beim Rechtsvorgänger ist dieses Vermögen zum Abzug zu bringen.
@@ -43,6 +45,20 @@ language_status: "official"
 § 3. Die Stabilitätsabgabe beträgt für jene Teile der Bemessungsgrundlage gemäß § 2,
 - 1. die einen Betrag von einer Milliarde Euro überschreiten und 20 Milliarden Euro nicht überschreiten, 0,09%,
 - 2. die einen Betrag von 20 Milliarden Euro überschreiten, 0,11%.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40190069","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
+
+**Sonderzahlung**
+§ 5. (1) Zusätzlich zur Abgabenschuld der Stabilitätsabgabe hat das Kreditinstitut (§ 1) eine Sonderzahlung zu entrichten. Die Sonderzahlung wird nach Maßgabe folgender Bestimmungen errechnet:
+- 1. Die Bemessungsgrundlage bemisst sich nach § 2. Der Sonderzahlung ist die durchschnittliche unkonsolidierte Bilanzsumme (§ 2) jenes Geschäftsjahres zugrunde zu legen, das im Jahr 2015 endet.
+- 2. Die Sonderzahlung beträgt für jene Teile der Bemessungsgrundlage gemäß Abs. 1,
+  - a) die einen Betrag von 300 Millionen Euro überschreiten und 20 Milliarden Euro nicht überschreiten 0,211%,
+  - b) die einen Betrag von 20 Milliarden Euro überschreiten 0,258%.
+§ 4 ist für die Berechnung der Sonderzahlung nicht anzuwenden. § 2 Abs. 5 ist sinngemäß anzuwenden.
+- 3. Die Abgabenschuld für die Sonderzahlung entsteht jeweils zu einem Viertel am 1. Jänner der Jahre 2017 bis 2020 und ist jeweils bis zum 31. März in den Jahren 2017 bis 2020 selbst zu berechnen und zu entrichten. Bis zum 31. März der Jahre 2017 bis 2020 hat das Kreditinstitut jeweils eine Voranmeldung bei dem für die Einhebung der Sonderzahlung zuständigen Finanzamt einzureichen, in der die Bemessungsgrundlage und die Abgabenschuld für den Voranmeldungszeitraum selbst berechnet werden. Die Voranmeldung gilt als Steuererklärung.
+- 4. Die Abgabenschuld für die Sonderzahlung entsteht mit Beginn des letzten Kalendervierteljahres 2016, wenn ein Kreditinstitut die Sonderzahlung bis zum 31. Jänner 2017 selbst berechnet, mit einer Verrechnungsweisung (§ 214 Abs. 4 der Bundesabgabenordnung, BGBl. Nr. 194/1961) „Sonderzahlung Stabilitätsabgabe 2016“ auf das Abgabenkonto entrichtet und dies dem für die Einhebung der Sonderzahlung zuständigen Finanzamt unter Bekanntgabe der Bemessungsgrundlage und der Abgabenschuld mitteilt. Diese Mitteilung gilt als Steuererklärung.
+(2) Die Sonderzahlung ist eine ausschließliche Bundesabgabe.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40162351","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
@@ -89,22 +105,28 @@ Auf den Sonderbeitrag zur Stabilitätsabgabe sind die §§ 6, 7 und 8 sinngemä�
 § 8. Die Erhebung der Stabilitätsabgabe obliegt dem für die Erhebung der Körperschaftsteuer des Kreditinstitutes oder der Zweigstelle zuständigen Finanzamt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40162352","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 9","id":"NOR40190066","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Inkrafttreten**
 § 9. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2011 in Kraft.
 (2) § 2 Abs. 2 erster Satz und Z 3 und § 4 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft. § 2 Abs. 2 Z 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 tritt mit 1. Jänner 2015 in Kraft. § 2 Abs. 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 tritt mit Ablauf des 31. Dezember 2014 außer Kraft.
 (3) § 3, § 7a und § 7b in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 treten mit 1. April 2014 in Kraft. § 4 und § 5 treten mit Ablauf des 31. März 2014 außer Kraft.
 (4) § 6 Abs. 4 tritt mit der Veranlagung 2013 in Kraft.
+(5) Die §§ 2 Abs. 2 Z 1 und Abs. 6 sowie die §§ 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2016 treten mit 1. Jänner 2017 in Kraft.
+(6) § 2 Abs. 2 Z 5, Z 7 und Z 8 sowie § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2016 treten mit 31. Dezember 2016 in Kraft.
+(7) § 7a tritt mit Ablauf des 31. Dezember 2016 außer Kraft.
+(8) § 10 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2016 tritt mit 1. Jänner 2017 in Kraft und ist erstmals für Zahlungen anzuwenden, die für Abgabenschulden geleistet werden, die nach dem 31. Dezember 2016 entstehen.
+(9) § 10 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2016 tritt mit 1. Jänner 2017 in Kraft und ist, wenn ein Kreditinstitut § 5 Abs. 1 Z 4 in Anspruch nimmt, bereits bei der Körperschaftsteuerveranlagung für das Jahr 2016 anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40167397","since":"2014-12-30","amended_by":"BGBl. I Nr. 98/2014"} -->
+<!-- {"label":"§ 10","id":"NOR40190070","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Schlussbestimmungen**
 § 10. (1) Die Stabilitätsabgabe und der Sonderbeitrag zur Stabilitätsabgabe sind Betriebsausgaben (§ 4 Abs. 4 des Einkommensteuergesetzes 1988, BGBl. Nr. 400).
-(2) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Finanzen betraut.
-(3) Der Bundesminister für Finanzen hat im Hinblick auf die Entwicklungen in der Europäischen Union die Stabilitätsabgabe unter Einbeziehung der Oesterreichischen Nationalbank spätestens bis 30. September 2012 und im Hinblick auf die Wirkungsweise des Fonds gemäß § 7a Abs. 3 spätestens bis 30. September 2013 zu evaluieren.
-(4) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(Anm.: Abs. 2 tritt mit 1.1.2017 in Kraft)
+(3) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Finanzen betraut.
+(4) Der Bundesminister für Finanzen hat im Hinblick auf die Entwicklungen in der Europäischen Union die Stabilitätsabgabe unter Einbeziehung der Oesterreichischen Nationalbank spätestens bis 30. September 2012 und im Hinblick auf die Wirkungsweise des Fonds gemäß § 7a Abs. 3 spätestens bis 30. September 2013 zu evaluieren.
+(5) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40155738","since":"2013-08-08"} -->
