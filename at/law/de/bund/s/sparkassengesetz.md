@@ -255,7 +255,7 @@ language_status: "official"
 (Anm.: Abs. 4 aufgehoben durch Art. I Z 26, BGBl. Nr. 326/1986.)
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40181489","since":"2016-06-17","amended_by":"BGBl. I Nr. 43/2016"} -->
+<!-- {"label":"§ 24","id":"NOR40189930","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Sparkassen-Prüfungsverband**
 § 24. (1) Der nach diesem Bundesgesetz zu errichtende Sparkassen-Prüfungsverband (Prüfungsverband) ist eine Körperschaft des öffentlichen Rechts mit Sitz in Wien. Dem Prüfungsverband haben als seine ausschließlichen Mitglieder folgende Einrichtungen verpflichtend anzugehören:
@@ -265,7 +265,7 @@ language_status: "official"
 - 4. die Rechtsnachfolger der Mitglieder gemäß Z 1 bis 3;
 - 5. Kreditinstitute mit Sitz im Inland, die Tochterunternehmen der Mitglieder gemäß Z 1 bis 3 sind und die gemeinsam einem institutsbezogenen Sicherungssystem gemäß Art. 113 Abs. 7 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 646/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, zuletzt geändert durch die Durchführungsverordnung (EU) 2015/2326, ABl. Nr. L 328 vom 12.12.2015 S. 108, angehören;
 - 6. Kreditinstitute mit Sitz im Inland, die Tochterunternehmen der Mitglieder gemäß Z 1 bis 3 sind und die dem Fachverband der Sparkassen angehören.
-(2) Für die Mitglieder gemäß Abs. 1 Z 2 bis 5 gilt § 24 (einschließlich der Anlage zu § 24 – Prüfungsordnung) mit der Maßgabe, dass sich die den Sparkassenrat betreffenden Bestimmungen auf den Aufsichtsrat oder das vergleichbare Aufsichtsorgan oder für den Fall, dass ein solches Aufsichtsorgan nicht eingerichtet ist, auf den Vorstand des jeweiligen Mitglieds beziehen.
+(2) Für die Mitglieder gemäß Abs. 1 Z 2 bis 6 gilt § 24 (einschließlich der Anlage zu § 24 – Prüfungsordnung) mit der Maßgabe, dass sich die den Sparkassenrat betreffenden Bestimmungen auf den Aufsichtsrat oder das vergleichbare Aufsichtsorgan oder für den Fall, dass ein solches Aufsichtsorgan nicht eingerichtet ist, auf den Vorstand des jeweiligen Mitglieds beziehen.
 (3) Der Prüfungsverband hat den Zweck, eine Prüfungsstelle (§ 1 der Anlage zu § 24 – Prüfungsordnung) zur Durchführung von Prüfungen nach Abs. 4, sonstigen Prüfungen, prüfungsnahen Tätigkeiten und Prüfungen, die ihm nach anderen bundesgesetzlichen Bestimmungen aufgetragen sind, zu unterhalten. Die Prüfungsstelle ist eine Prüfungsorganisation ohne Gewinnerzielungsabsicht. Die Prüfungsstelle hat darüber hinaus mit den für ihre Mitglieder zuständigen Sicherungseinrichtungen im Rahmen des Frühwarnsystems gemäß § 1 Abs. 4 des Einlagensicherungs- und Anlegerentschädigungsgesetzes (ESAEG), BGBl. I Nr. 117/2015, sowie den sektoralen Einrichtungen zusammenzuarbeiten und die hierfür erforderlichen Informationen mit diesen Einrichtungen auszutauschen.
 (4) Prüfungen im Sinne dieses Bundesgesetzes sind:
 - 1. die Prüfung des Jahresabschlusses;
@@ -292,7 +292,7 @@ bei Mitgliedern des Prüfungsverbandes (Abs. 1) und bei von Privatstiftungen gem
 - 5. die Festsetzung der Beiträge und der Gebührensätze;
 - 6. die Genehmigung des jährlichen Voranschlags, des Tätigkeitsberichts und des Rechnungsabschlusses des Prüfungsverbands;
 - 7. die Beschlussfassung über die Entlastung des Vorstands und des Aufsichtsrats.
-(14) Jedes Mitglied gemäß Abs. 1 hat in der Hauptversammlung für je begonnene 10 Millionen Euro Bilanzsumme eine Stimme. Das Stimmrecht steht dem Sparkassenrat der Sparkasse und bei einem Mitglied gemäß Abs. 1 Z 2 bis 5 dem Aufsichtsrat oder vergleichbaren Aufsichtsorgan des jeweiligen Mitglieds zu. Ist bei einem Mitglied gemäß Abs. 1 Z 3 bis 5 kein Aufsichtsrat oder vergleichbares Aufsichtsorgan eingerichtet, so steht das Stimmrecht dem Vorstand des Mitglieds zu. Das Stimmrecht ist jeweils durch einen schriftlich bevollmächtigten Vertreter des nach Gesetz oder Satzung zuständigen Aufsichtsorganes oder des Vorstandes des Mitglieds für den Fall, dass kein Aufsichtsrat oder vergleichbares Aufsichtsorgan eingerichtet ist, auszuüben.
+(14) Jedes Mitglied gemäß Abs. 1 hat in der Hauptversammlung für je begonnene 10 Millionen Euro Bilanzsumme eine Stimme. Das Stimmrecht steht dem Sparkassenrat der Sparkasse und bei einem Mitglied gemäß Abs. 1 Z 2 bis 6 dem Aufsichtsrat oder vergleichbaren Aufsichtsorgan des jeweiligen Mitglieds zu. Ist bei einem Mitglied gemäß Abs. 1 Z 3 bis 6 kein Aufsichtsrat oder vergleichbares Aufsichtsorgan eingerichtet, so steht das Stimmrecht dem Vorstand des Mitglieds zu. Das Stimmrecht ist jeweils durch einen schriftlich bevollmächtigten Vertreter des nach Gesetz oder Satzung zuständigen Aufsichtsorganes oder des Vorstandes des Mitglieds für den Fall, dass kein Aufsichtsrat oder vergleichbares Aufsichtsorgan eingerichtet ist, auszuüben.
 (15) Die ordnungsgemäß einberufene Hauptversammlung ist beschlußfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist und diese insgesamt mindestens über die Hälfte der gemäß Abs. 14 ermittelten Stimmen verfügen. Ist dies nicht der Fall, so beginnt die Hauptversammlung erst eine Stunde nach dem in der Einberufung festgesetzten Zeitpunkt. Sie ist dann ohne Rücksicht auf die Anzahl der Mitglieder und Stimmen beschlußfähig, sofern in der Einberufung auf diesen Umstand hingewiesen wurde. Die Hauptversammlung faßt ihre Beschlüsse mit einfacher Mehrheit der abgegebenen gültigen Stimmen; Stimmenthaltung gilt nicht als Stimmabgabe. Bei Stimmengleichheit gilt der Antrag als abgelehnt. Für Beschlüsse gemäß Abs. 13 Z 1 und 2 ist eine Zweidrittelmehrheit der abgegebenen gültigen Stimmen erforderlich.
 (16) Der Bundesminister für Finanzen hat beim Prüfungsverband einen Staatskommissär (Stellvertreter) zu bestellen, der zu allen Sitzungen des Aufsichtsrats und der Hauptversammlung zeitgerecht schriftlich einzuladen ist. § 29 ist anzuwenden.
 
@@ -473,15 +473,14 @@ im § 2 Abs. 1, § 17 Abs. 3 und 5, § 18 Abs. 4 und § 39 Abs. 3 werden die Wor
 in § 2 Abs. 1 entfällt der Klammerausdruck „(§ 8a KWG)“, in § 17 Abs. 3 und 5, § 18 Abs. 4 und § 79 Abs. 3 (Anm.: richtig: § 39 Abs. 3) wird der Verweis auf „§ 8a“ durch „§ 92 BWG“ ersetzt; im § 22 Abs. 2 werden die Verweise auf „§ 12 Abs. 2 KWG“ durch „§ 22 Abs. 1 BWG“ und die Ausdrücke „das Haftkapital“ durch „die Eigenmittel“ ersetzt.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40174404","since":"2015-08-15"} -->
+<!-- {"label":"Art. 1","id":"NOR40189931","since":"2016-12-31"} -->
 
 **Artikel 1**
-**Umsetzungshinweis**
-**(Anm..: aus BGBl. I Nr. 117/2015, zu den §§ 24 und 31, BGBl. Nr. 64/1979)**
-Mit diesem Bundesgesetz werden
-- 1. die Richtlinie 2014/49/EU über Einlagensicherungssysteme, ABl. Nr. L 173 vom 12.06.2014 S. 149, zuletzt berichtigt durch ABl. Nr. L 309 vom 30.10.2014 S. 37, und
-- 2. die Richtlinie 97/9/EG über Systeme für die Entschädigung der Anleger, ABl. Nr. L 84 vom 26.03.1997 S. 22
-umgesetzt.
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 118/2016, zu § 24, BGBl. Nr. 64/1979)**
+Durch dieses Bundesgesetz werden
+- 1. die Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 05.06.2015 S. 73, umgesetzt und
+- 2. die erforderlichen Maßnahmen zur Durchsetzung der Verordnung (EU) 2015/847 über die Übermittlung von Angaben bei Geldtransfers und zur Aufhebung der Verordnung (EU) Nr. 1781/2006, ABl. Nr. L 141 vom 05.06.2015 S. 1, geschaffen.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160536","since":"1987-01-01"} -->

@@ -124,21 +124,25 @@ Dies gilt auch für Sonderzahlungen.
 § 10. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40163092","since":"2014-07-10","amended_by":"BGBl. I Nr. 46/2014"} -->
+<!-- {"label":"§ 11","id":"NOR40189903","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 § 11. (1) § 2 tritt mit 1. Jänner 1993 in Kraft.
 (2) § 2 in der Fassung des Bundesgesetzes BGBl. Nr. 185/1993 tritt mit 1. Jänner 1993 in Kraft.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-(4) (Anm.: Durch Art. 2 § 2 Abs. 1 Z 14, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
+(Anm.: Abs. 4 durch Art. 2 § 2 Abs. 1 Z 14, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (5) § 2 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt am Tage nach der Kundmachung dieses Bundesgesetzes in Kraft.
 (6) § 2 Abs. 2 und 5, § 4 Abs. 2 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
 (7) § 1 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2009 tritt mit 1. April 2009 in Kraft.
 (8) § 1 Abs. 2 und 3, § 4 Abs. 1 und 1a sowie § 4 Abs. 2 Z 6 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2010 treten mit 1. Oktober 2010 in Kraft.
 (9) § 1 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl I Nr. 46/2014 tritt mit 1. Jänner 2015 in Kraft.
+(10) § 1 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 tritt mit 1. Jänner 2017 in Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40123869","since":"2010-12-24"} -->
+<!-- {"label":"Art. 1","id":"NOR40189904","since":"2016-12-31"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 107/2010, zu§ 4, BGBl. Nr. 763/1992)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/110/EG des Europäischen Parlaments und des Rates vom 16. September 2009 über die Aufnahme, Ausübung und Beaufsichtigung der Tätigkeit von E-Geld-Instituten, zur Änderung der Richtlinien 2005/60/EG und 2006/48/EG sowie zur Aufhebung der Richtlinie 2000/46/EG (ABl. Nr. L 267 vom 10.10.2009, S. 7).
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 118/2016, zu § 1, BGBl. Nr. 763/1992)**
+Durch dieses Bundesgesetz werden
+- 1. die Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 05.06.2015 S. 73, umgesetzt und
+- 2. die erforderlichen Maßnahmen zur Durchsetzung der Verordnung (EU) 2015/847 über die Übermittlung von Angaben bei Geldtransfers und zur Aufhebung der Verordnung (EU) Nr. 1781/2006, ABl. Nr. L 141 vom 05.06.2015 S. 1, geschaffen.
