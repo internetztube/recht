@@ -314,14 +314,14 @@ Das Mindestmaß dieser Gebühren beträgt 10 Euro.
 § 36. Hat die Republik Österreich eine bewegliche körperliche Sache des Abgabenschuldners in ihrer Gewahrsame, an der ihr ein Pfandrecht oder ein Zurückbehaltungsrecht für die zu vollstreckende Abgabenforderung zusteht, so kann der Abgabenschuldner, soweit diese Forderung durch die Sache gedeckt ist, beim Finanzamt die Einschränkung der Pfändung auf diese Sache beantragen. Besteht das Pfand- oder Zurückbehaltungsrecht zugleich für eine andere Forderung, so ist dem Antrag nur stattzugeben, wenn auch diese Forderung durch die Sache gedeckt ist.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40115171","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 37","id":"NOR40190001","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Verkauf.**
 § 37. (1) Die gepfändeten Sachen sind zu verkaufen.
 (2) Solange das Verkaufsverfahren im Gange ist, kann ein besonderes Verkaufsverfahren in Ansehung derselben Sachen nicht mehr eingeleitet werden.
 (3) Wird der Verkauf zugunsten weiterer vollstreckbarer Abgaben in Ansehung der gleichen Sachen angeordnet, so wird das Verkaufsverfahren für diese so geführt, wie wenn es zu ihren Gunsten eingeleitet worden wäre.
 (4) Die Bestimmung des § 367 ABGB über den Eigentumserwerb an Sachen, die in einer öffentlichen Versteigerung veräußert werden, gilt auch bei einem Verkauf aus freier Hand durch einen Handelsmakler, ein Kreditinstitut, ein Versteigerungshaus, den Vollstrecker oder einen zu Versteigerungen befugten Beamten.
-(5) Gewährleistungsansprüche der Erwerber wegen eines Mangels der veräußerten Sachen sind ausgeschlossen.
+(5) Gewährleistungsansprüche der Erwerber wegen eines Mangels der veräußerten Sachen sowie das Rücktrittsrecht sind ausgeschlossen, das Fern- und Auswärtsgeschäfte-Gesetz (FAGG), BGBl. I Nr. 33/2014, ist nicht anzuwenden.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40115172","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
@@ -331,16 +331,16 @@ Das Mindestmaß dieser Gebühren beträgt 10 Euro.
 (2) Wertpapiere können auch durch ein Kreditinstitut verkauft werden. Lautet ein Wertpapier auf Namen, so hat der Vollstrecker die Umschreibung auf die Namen des Käufers zu erwirken und alle zum Zweck der Veräußerung erforderlichen urkundlichen Erklärungen mit Rechtswirksamkeit anstelle des Abgabenschuldners abzugeben.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40115173","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 39","id":"NOR40190002","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Versteigerung**
-§ 39. (1) Alle übrigen gepfändeten Gegenstände sind, sofern sie dem Verkaufe überhaupt unterliegen, öffentlich zu versteigern.
+§ 39. (1) Alle übrigen gepfändeten Gegenstände sind, sofern sie dem Verkaufe überhaupt unterliegen, öffentlich zu versteigern. Als öffentliche Versteigerungen gelten auch Versteigerungen im Internet.
 (2) Auch Gegenstände, die nach § 38 aus freier Hand zu verkaufen sind, können versteigert werden, wenn sie innerhalb von vier Wochen nach Erteilung des Verkaufsauftrages aus freier Hand nicht verkauft werden.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12042276","since":"1950-01-01"} -->
+<!-- {"label":"§ 40","id":"NOR40190003","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
-§ 40. (1) Wenn sich jemand spätestens acht Tage vor dem Versteigerungstermin unter gleichzeitiger Leistung einer Sicherheit in der Höhe von mindestens einem Viertel des Schätzungswertes bereit erklärt, die gepfändeten Sachen im ganzen oder größere Partien derselben um einen Preis zu übernehmen, welcher ihren Schätzungswert um mindestens ein Viertel übersteigt, und nebst den etwaigen Schätzungskosten auch alle bisher aufgelaufenen, dem Abgabenschuldner zur Last fallenden Kosten des Vollstreckungsverfahrens (§ 26) ohne Anrechnung auf den Übernahmspreis zu tragen, so kann das Finanzamt diesem Antrage nach Einvernehmung des Abgabenschuldners stattgeben, wenn diejenigen Personen zustimmen, die ein Pfandrecht an den zu versteigernden Gegenständen erworben haben, deren Forderung aber durch den Übernahmspreis nicht unzweifelhaft vollständig gedeckt wird.
+§ 40. (1) Wenn sich jemand spätestens vierzehn Tage vor dem Versteigerungstermin unter gleichzeitiger Leistung einer Sicherheit in der Höhe von mindestens einem Viertel des Schätzungswertes bereit erklärt, die gepfändeten Sachen im ganzen oder größere Partien derselben um einen Preis zu übernehmen, welcher ihren Schätzungswert um mindestens ein Viertel übersteigt, und nebst den etwaigen Schätzungskosten auch alle bisher aufgelaufenen, dem Abgabenschuldner zur Last fallenden Kosten des Vollstreckungsverfahrens (§ 26) ohne Anrechnung auf den Übernahmspreis zu tragen, so kann das Finanzamt diesem Antrage nach Einvernehmung des Abgabenschuldners stattgeben, wenn diejenigen Personen zustimmen, die ein Pfandrecht an den zu versteigernden Gegenständen erworben haben, deren Forderung aber durch den Übernahmspreis nicht unzweifelhaft vollständig gedeckt wird.
 (2) Das Verkaufsverfahren kann aufgeschoben werden. Nach Bezahlung des Übernahmspreises ist die Versteigerung einzustellen.
 (3) Bei Saumsal in der Bezahlung des Übernahmspreises ist das aufgeschobene Versteigerungsverfahren von Amts wegen wieder aufzunehmen; die geleistete Sicherheit verfällt und ist wie ein Verkaufserlös zu behandeln.
 
@@ -355,17 +355,17 @@ Das Mindestmaß dieser Gebühren beträgt 10 Euro.
 § 41a. Verlören die gepfändeten Sachen durch den Aufschub des Verkaufes erheblich an Wert, so können sie mit Zustimmung des Abgabenschuldners ungeachtet einer Einbringungshemmung (§ 230 BAO) und auch vor Eintritt der Vollstreckbarkeit der Abgabenforderung verkauft werden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40115174","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 42","id":"NOR40190017","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Versteigerungstermin, Versteigerungsedikt**
-§ 42. (1) Den Versteigerungstermin bestimmt, sofern nicht das Finanzamt etwas anderes verfügt, der Vollstrecker oder der zur Durchführung einer Versteigerung bestellte Versteigerer. Die Bekanntmachung der Versteigerung hat mittels Ediktes zu geschehen. Im Edikt sind nebst der Angabe des Ortes und der Zeit der Versteigerung die zu versteigernden Sachen ihrer Gattung nach zu bezeichnen und zu bemerken, ob und wo dieselben vor der Versteigerung besichtigt werden können. Bei einer Versteigerung im Internet sind die Internetadresse, der Tag an dem die Versteigerung beginnt und die Frist innerhalb der Gebote zulässig sind, anzugeben. Bei einer Versteigerung in einem Versteigerungshaus kann als Zeitpunkt des Beginns der Versteigerung auch ein solcher festgesetzt werden, ab dem die Versteigerung von Gegenständen mehrerer Verkaufsverfahren stattfinden wird. Der Versteigerer hat den Zeitpunkt des Beginns der Versteigerung dem Finanzamt mitzuteilen.
+§ 42. (1) Den Versteigerungstermin bestimmt, sofern nicht das Finanzamt etwas anderes verfügt, der Vollstrecker oder der zur Durchführung einer Versteigerung bestellte Versteigerer. Die Bekanntmachung der Versteigerung hat mittels Ediktes zu geschehen. Im Edikt sind nebst der Angabe des Ortes und der Zeit der Versteigerung die zu versteigernden Sachen ihrer Gattung nach zu bezeichnen und zu bemerken, ob und wo dieselben vor der Versteigerung besichtigt werden können. Bei einer Versteigerung im Internet sind die Internetadresse, der Tag, an dem die Versteigerung beginnt, die Frist, innerhalb der Gebote zulässig sind und, bei Sachen mit Liebhaberwert, der allfällige Ausschluss eines Sofortkaufs anzugeben. Bei einer Versteigerung in einem Versteigerungshaus kann als Zeitpunkt des Beginns der Versteigerung auch ein solcher festgesetzt werden, ab dem die Versteigerung von Gegenständen mehrerer Verkaufsverfahren stattfinden wird. Der Versteigerer hat den Zeitpunkt des Beginns der Versteigerung dem Finanzamt mitzuteilen.
 (2) Von der Anberaumung des Versteigerungstermins ist der Abgabenschuldner durch Zustellung einer Ausfertigung des Ediktes zu verständigen. Die Verständigung kann unterbleiben, soweit dem Abgabenschuldner der Versteigerungstermin bereits bei der Vornahme der Pfändung bekannt gegeben wurde; die Kenntnisnahme ist zu bestätigen.
 (3) Eine über den Anschlag an der Amtstafel hinausgehende Veröffentlichung des Ediktes nach § 23 kann unterbleiben, wenn
 - 1. vom Versteigerungshaus Mitteilungsblätter aufgelegt werden, die einen größeren Käuferkreis ansprechen, oder
 - 2. bei einer Versteigerung im Internet auf Grund des Kundenkreises zu erwarten ist, dass ein großer Interessentenkreis angesprochen wird.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40115175","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 43","id":"NOR40190005","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Versteigerungsort**
 § 43. (1) Die Versteigerung kann erfolgen
@@ -381,6 +381,7 @@ Das Mindestmaß dieser Gebühren beträgt 10 Euro.
 - 5. dem raschen Verderben unterliegende Sachen,
 - 6. Tiere und Pflanzen,
 - 7. Schrott, Hadern und sonstiges Altmaterial.
+(3a) Abs. 3 ist mit Ausnahme der Z 4, 6 und 7 auch auf die Versteigerung im Internet anzuwenden. Von der Versteigerung im Internet sind zudem Waffen aller Art sowie Gegenstände ausgenommen, deren Versteigerung dem Ansehen der Finanzverwaltung schaden könnte.
 (4) Das Versteigerungshaus, das sich zur Durchführung von Versteigerungen bereit erklärt hat, darf die Übernahme zum Verkauf nur ablehnen, wenn die Gegenstände nach Abs. 3 ausgeschlossen sind.
 (5) Das Finanzamt darf nur solche Versteigerer heranziehen, die einer Versteigerung die Bestimmungen dieses Gesetzes zugrunde legen.
 
@@ -391,8 +392,9 @@ Das Mindestmaß dieser Gebühren beträgt 10 Euro.
 § 43a. Die Überstellung der Pfandgegenstände an den Versteigerer wird vom Finanzamt rechtzeitig veranlasst, um deren Ausstellung und Besichtigung zu ermöglichen. Bei einer Versteigerung im Internet kann die Ausstellung und Besichtigung entfallen. Der Termin der Überstellung ist dem Abgabenschuldner bekannt zu geben.
 
 ## § 43b
-<!-- {"label":"§ 43b","id":"NOR40115187","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 43b","id":"NOR40190006","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
+**Überstellungsverfahren**
 § 43b. (1) Der Vollstrecker hat die Pfandgegenstände zu überstellen und dem Versteigerer zu übergeben. Wird zur Überstellung ein Frachtführer oder der Versteigerer herangezogen, so obliegt dem Vollstrecker lediglich die Übergabe an diese.
 (2) Die Gegenstände sind unter Anschluss eines Verzeichnisses, in dem diese mit den Postzahlen des Pfändungsprotokolls anzuführen sind, dem Versteigerer zu übergeben.
 
@@ -410,7 +412,7 @@ Das Mindestmaß dieser Gebühren beträgt 10 Euro.
 § 43d. Der Versteigerer hat für die ordnungsgemäße Aufbewahrung der übernommenen Gegenstände zu sorgen. Werden Gegenstände während der Aufbewahrung beschädigt oder vernichtet, so ist § 43c Abs. 2 anzuwenden.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40115176","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 44","id":"NOR40190007","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Schätzung**
 § 44. (1) Der Versteigerung ist ein Sachverständiger beizuziehen, welcher die einzelnen zur Versteigerung gelangenden Gegenstände bewertet. Fehlt es an Sachverständigen, die alle zum Verkaufe bestimmten Gegenstände zu bewerten verstehen, so können, falls es sich um größere Mengen oder um Gegenstände größeren Wertes handelt, für die einzelnen Gruppen von Gegenständen verschiedene Sachverständige beigezogen werden. Bei Bewertung von Gold- und Silbersachen ist auch der Metallwert anzugeben.
@@ -419,7 +421,8 @@ Das Mindestmaß dieser Gebühren beträgt 10 Euro.
 (4) Gelangen Einrichtungsgegenstände oder Gegenstände minderen oder allgemein bekannten Wertes zur Versteigerung, so können diese ohne Beiziehung eines Sachverständigen geschätzt werden.
 (5) Die Person des Sachverständigen wird bestimmt
 - 1. bei einer Versteigerung in einem Versteigerungshaus von diesem,
-- 2. sonst vom Finanzamt.
+- 2. bei einer Versteigerung im Internet bis zur Überstellung der Pfandgegenstände vom Finanzamt, nach dieser vom Versteigerer,
+- 3. sonst vom Finanzamt.
 (6) Befinden sich auf einem gepfändeten Gegenstand Daten Dritter, die im Sinne des Datenschutzgesetzes zu schützen sind, so sind sie auf Antrag des Abgabenschuldners im Zuge der Schätzung zu löschen.
 
 ## § 45
@@ -433,13 +436,14 @@ Das Mindestmaß dieser Gebühren beträgt 10 Euro.
 (5) Gold- und Silbersachen dürfen nicht unter ihrem Metallwerte zugeschlagen werden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40115178","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 46","id":"NOR40190008","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
-§ 46. (1) Der Abgabenschuldner ist vom Bieten im eigenen und im fremden Namen ausgeschlossen. Vertreter des Abgabenschuldners sind zum Bieten nicht zugelassen. Gleiches gilt von dem den Termin leitenden Vollstrecker und den Bediensteten des Versteigerungshauses.
+§ 46. (1) Der Abgabenschuldner ist vom Bieten im eigenen und im fremden Namen ausgeschlossen. Vertreter des Abgabenschuldners sind zum Bieten nicht zugelassen. Gleiches gilt für den den Termin leitenden Vollstrecker, die Bediensteten des Versteigerungshauses sowie bei Versteigerungen im Internet für die Bediensteten des Versteigerers.
 (2) Jeder Bieter, dessen Anbot zugelassen wurde, bleibt an dasselbe gebunden, bis ein höheres Anbot abgegeben wird. Durch Einstellung des Verfahrens wird der Bieter von seiner Verpflichtung frei.
+(3) Wird die Versteigerung im Internet durchgeführt, ist im Falle einer technischen Störung von mehr als eintägiger Dauer, welche die Abgabe von Geboten unmöglich macht, die Zeit der Störung nicht in die Frist, innerhalb der Gebote zulässig sind, einzurechnen.
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR40115190","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 46a","id":"NOR40190009","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Sonderbestimmungen für die Versteigerung im Internet**
 § 46a. (1) Die gepfändeten Gegenstände dürfen erst dann im Internet angeboten werden, wenn sie
@@ -454,18 +458,19 @@ Das Mindestmaß dieser Gebühren beträgt 10 Euro.
 - 5. ob der Ersteher eine Versendung des Gegenstandes auf seine Kosten verlangen kann,
 - 6. die Adresse des Lagerungsortes des Gegenstandes und ob und wann er besichtigt werden kann,
 - 7. dass Gewährleistungsansprüche ausgeschlossen sind, dass es kein Rücktrittsrecht gibt und dass die Versendung auf Gefahr des Erstehers erfolgt, sowie
-- 8. der den Schätzwert um ein Viertel übersteigende Betrag unter Hinweis auf die Möglichkeit eines Sofortkaufs (§ 46b).
+- 8. der den Schätzwert um ein Viertel übersteigende Betrag unter Hinweis auf die Möglichkeit eines Sofortkaufs oder der Ausschluss der Möglichkeit eines Sofortkaufs (§ 46b).
 (4) Der Bekanntmachung ist eine Beschreibung und zumindest ein Foto des Pfandstückes und ein vorhandenes schriftliches Schätzungsgutachten anzuschließen.
+(5) Bei Internetversteigerungen kann vorgesehen werden, dass das vom Bieter abgegebene Gebot ein Höchstgebot ist, innerhalb dessen Gebote als abgegeben gelten, bis das von einem anderen Bieter abgegebene Gebot übertroffen wird. Unzulässig ist die Abgabe von Geboten mittels eines automatisierten Datenverarbeitungsprogramms, das die Gebote beobachtet und unmittelbar vor Ablauf der Frist, innerhalb der Gebote zulässig sind, ein Gebot abgibt, das im Rahmen einer oberen Grenze nach Möglichkeit das aktuelle Höchstgebot überbietet, sodass dem Bieter, der den Datenverarbeitungsprozess verwendet, der Zuschlag erteilt wird. Gebote von Personen, die ein solches Programm verwenden, sind unwirksam.
 
 ## § 46b
-<!-- {"label":"§ 46b","id":"NOR40115191","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 46b","id":"NOR40190010","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
-§ 46b. Solange kein Gebot abgegeben wurde, kann bei einer Versteigerung im Internet der Gegenstand unter Entfall der Versteigerung zu einem Preise, der den Schätzwert um ein Viertel übersteigt, erworben werden. Dem Käufer ist der Zuschlag zu erteilen.
+§ 46b. Solange kein Gebot abgegeben wurde, kann bei einer Versteigerung im Internet der Gegenstand unter Entfall der Versteigerung zu einem Preise, der den Schätzwert um ein Viertel übersteigt, erworben werden. Dem Käufer ist der Zuschlag zu erteilen. Bei Sachen mit Liebhaberwert kann der Sofortkauf ausgeschlossen werden. Dies ist dem Abgabenschuldner bei Übermittlung des Versteigerungsediktes bekannt zu geben.
 
 ## § 46c
-<!-- {"label":"§ 46c","id":"NOR40115192","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 46c","id":"NOR40190011","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
-§ 46c. Bei einer Versteigerung im Internet hat der Versteigerer dem Ersuchen des Finanzamtes oder des Vollstreckers auf Abbruch der Versteigerung zu entsprechen, solange noch kein Gebot abgegeben wurde.
+§ 46c. Bei einer Versteigerung im Internet hat der Versteigerer dem Ersuchen des Finanzamtes oder des Vollstreckers auf Abbruch der Versteigerung zu entsprechen, solange noch kein Gebot abgegeben wurde. Kommt es aufgrund eines Widerspruchs von dritter Seite zu einer Einstellung des Vollstreckungsverfahrens, ist dem Ersuchen des Finanzamtes oder des Vollstreckers auf Beendigung der Versteigerung auch dann zu entsprechen, wenn bereits ein Gebot abgegeben wurde.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40115179","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
@@ -498,9 +503,9 @@ Das Mindestmaß dieser Gebühren beträgt 10 Euro.
 § 49. Über die Versteigerung ist ein Protokoll aufzunehmen; es hat insbesondere die Zeit des Beginnes des Termins, der Aufforderung zur Abgabe von Anboten und des Schlusses der Versteigerung zu enthalten. Außerdem sind nebst den Ausrufpreisen die erzielten Meistbote und die Käufer anzugeben.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40166778","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 50","id":"NOR40190012","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
-§ 50. (1) Das Finanzamt kann, wenn dies allen Beteiligten offenbar zum Vorteile gereicht, auf Antrag des Abgabenschuldners oder von Amts wegen anordnen, daß die gepfändeten Sachen, die nicht zu den im § 38 bezeichneten Gegenständen gehören und hinsichtlich deren auch kein Übernahmsantrag nach § 40 vorliegt, in anderer Weise als durch öffentliche Versteigerung verwertet werden; doch muß der Antrag spätestens drei Tage vor dem Versteigerungstermin gestellt werden. Der Verkauf aus freier Hand darf überdies nur gegen entsprechende Sicherheitsleistung und bei Zusicherung des namhaft gemachten Käufers, den bestimmten Kaufpreis zu bezahlen, angeordnet werden. Wird die Sicherheit erlegt, so ist der Versteigerungstermin abzusetzen. Hinsichtlich der Sicherheitsleistung sind die Bestimmungen des § 40 sinngemäß anzuwenden.
+§ 50. (1) Das Finanzamt kann, wenn dies allen Beteiligten offenbar zum Vorteile gereicht, auf Antrag des Abgabenschuldners oder von Amts wegen anordnen, daß die gepfändeten Sachen, die nicht zu den im § 38 bezeichneten Gegenständen gehören und hinsichtlich deren auch kein Übernahmsantrag nach § 40 vorliegt, in anderer Weise als durch öffentliche Versteigerung verwertet werden; doch muß der Antrag spätestens vierzehn Tage vor dem Versteigerungstermin gestellt werden. Der Verkauf aus freier Hand darf überdies nur gegen entsprechende Sicherheitsleistung und bei Zusicherung des namhaft gemachten Käufers, den bestimmten Kaufpreis zu bezahlen, angeordnet werden. Wird die Sicherheit erlegt, so ist der Versteigerungstermin abzusetzen. Hinsichtlich der Sicherheitsleistung sind die Bestimmungen des § 40 sinngemäß anzuwenden.
 (2) Das Finanzamt kann weiters von Amts wegen oder auf Antrag anordnen, daß Sachen, für die bei der Versteigerung das geringste Gebot nicht erreicht wurde, in anderer Weise als durch öffentliche Versteigerung verwertet werden. Jedoch darf bei dieser Verwertung nicht unter die Hälfte des Schätzungswertes und bei Gold- und Silbersachen, falls der Metallwert höher ist, nicht unter diesen herabgegangen werden.
 (3) Können Gegenstände nicht verkauft werden, so ist der Abgabenschuldner schriftlich aufzufordern, diese binnen zwei Wochen abzuholen. Die Gegenstände sind ihm auszufolgen, wenn er die entstandenen Kosten bezahlt.
 (4) Wenn der Abgabenschuldner die Sachen nicht innerhalb der Frist des Abs. 3 abholt oder die Kosten nach Abs. 3 nicht bezahlt, können die Gegenstände auch zu einem die Hälfte des Schätzwertes nicht erreichenden Preis verkauft werden. Scheitert auch dieser Verwertungsversuch, so ist der Abgabenschuldner nochmals schriftlich aufzufordern, die Gegenstände binnen zwei Wochen abzuholen. Kommt er auch dieser Aufforderung nicht nach, so können die Gegenstände vernichtet werden. Auf diese Rechtsfolge ist in der Aufforderung hinzuweisen.
@@ -515,10 +520,10 @@ Das Mindestmaß dieser Gebühren beträgt 10 Euro.
 (3) Dritte können ihr besseres Recht nur im Wege der Klage geltend machen.
 
 ## § 51a
-<!-- {"label":"§ 51a","id":"NOR40115194","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 51a","id":"NOR40190013","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Erlös bei Versteigerung durch Versteigerer**
-§ 51a. Der Versteigerer hat dem Finanzamt den Ausgang der Versteigerung mitzuteilen. Er hat binnen vier Wochen nach Versteigerung oder Verkauf dem Finanzamt den Erlös abzüglich seiner Kosten zu überweisen. Für spätere Zahlungen sind die gesetzlichen Verzugszinsen zu entrichten.
+§ 51a. Der Versteigerer hat dem Finanzamt den Ausgang der Versteigerung schriftlich mitzuteilen. Diese Mitteilung hat insbesondere den Beginn und das Ende der Versteigerung, die geringsten Gebote, die erzielten Erlöse, die Käufer, eine Auflistung der nicht versteigerten Gegenstände und eine Aufstellung der Kosten des Versteigerers zu enthalten, im Falle der Versteigerung im Internet zudem die Frist gemäß § 46a Abs. 3 Z 4 sowie Angaben über eine etwaige technische Störung der Versteigerung. Er hat binnen vier Wochen nach Versteigerung oder Verkauf dem Finanzamt den Erlös abzüglich seiner Kosten zu überweisen. Für spätere Zahlungen sind die gesetzlichen Verzugszinsen zu entrichten.
 
 ## § 51b
 <!-- {"label":"§ 51b","id":"NOR40115195","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
@@ -557,12 +562,13 @@ Das Mindestmaß dieser Gebühren beträgt 10 Euro.
 (3) Das Finanzamt hat die Pfändung des Guthabens über Antrag des Abgabenschuldners für den Teil aufzuheben, dessen dieser bis zum nächsten Zahlungstermin dringend bedarf, um seinen notwendigen Unterhalt zu bestreiten und seine laufenden gesetzlichen Unterhaltspflichten zu erfüllen. Der freigegebene Teil des Guthabens darf den Betrag nicht übersteigen, der dem Abgabenschuldner voraussichtlich nach Abs. 1 zu belassen ist. Der Abgabenschuldner hat im Antrag wenigstens glaubhaft zu machen, daß beschränkt pfändbare Geldforderungen auf das Konto überwiesen worden sind und daß die Voraussetzungen des ersten Satzes vorliegen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12051708","since":"1992-03-01","amended_by":"BGBl. Nr. 457/1992"} -->
+<!-- {"label":"§ 59","id":"NOR40190014","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Pfändungsschutz in Ausnahmefällen.**
 § 59. (1) Das Finanzamt kann auf Antrag des Abgabenschuldners den unpfändbaren Freibetrag (§ 291a EO) erhöhen, wenn dies mit Rücksicht
 - a) auf besondere Bedürfnisse des Abgabenschuldners aus persönlichen oder beruflichen Gründen oder
-- b) auf besonders umfangreiche gesetzliche Unterhaltspflichten des Abgabenschuldners
+- b) auf besonders umfangreiche gesetzliche Unterhaltspflichten des Abgabenschuldners oder
+- c) auf eine zu erwartende Steuermehrbelastung aufgrund mehrerer Arbeitsverhältnisse
 geboten ist.
 (2) Das Finanzamt kann den unpfändbaren Freibetrag (§ 291a EO) herabsetzen, wenn der Abgabenschuldner im Rahmen des Arbeitsverhältnisses Leistungen von Dritten erhält, die nicht von § 290a Abs. 2 EO erfaßt werden.
 
@@ -813,7 +819,7 @@ ob der Arbeitnehmer Anspruch auf einen Teil des Entgelts gegen einen Dritten hat
 (2) Die Durchführungsvorschriften können von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden; sie treten frühestens in dem gemäß Abs. (1) durch Verordnung zu bestimmenden Zeitpunkt in Kraft.
 
 ## § 90a
-<!-- {"label":"§ 90a","id":"NOR40145166","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 90a","id":"NOR40190015","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 § 90a. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (2) Es treten in Kraft oder werden aufgehoben die §§ 53, 54, 59, 60, 64, 68, 70 und 72 sowie die §§ 55, 56, 57, 58, 61, 62 und 63 in der Fassung dieses Bundesgesetzes, BGBl. Nr. 457/1992, mit 1. März 1992.
@@ -827,6 +833,7 @@ ob der Arbeitnehmer Anspruch auf einen Teil des Entgelts gegen einen Dritten hat
 (10) Die §§ 26 Abs. 3, 37 Abs. 4 und 5, 38, 39, 42, 43, 43a, 43b, 43c, 43d, 44, 45, 46 Abs. 1, 46a, 46b, 46c, 47, 48, 48a, 49, 51, 51a, 51b, 51c, 70 Abs. 3 und 4 und 77 Abs. 1 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2009 treten mit 1. Jänner 2010 in Kraft.
 Vor dem 1. Jänner 2010 eingeleitete Verkaufsverfahren sind nach den vor Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 151/2009 maßgeblichen Bestimmungen zu beenden. § 70 Abs. 3 idF BGBl. I Nr. 151/2009 ist anzuwenden, wenn das Rechtsverhältnis nach dem 31. Dezember 2009 beendet wird.
 (11) § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2013, tritt mit 1. Jänner 2014 in Kraft.
+(12) Die §§ 23 samt Überschrift, 23a samt Überschrift und 42 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2016 treten mit 1. Juni 2017 in Kraft.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12042327","since":"1949-05-29"} -->
