@@ -1176,7 +1176,7 @@ Die FMA als zuständige Behörde hat die ersuchenden zuständigen Behörden übe
 § 73. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Finanzen betraut.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40185907","since":"2016-08-02","amended_by":"BGBl. I Nr. 73/2016"} -->
+<!-- {"label":"§ 74","id":"NOR40189798","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Inkrafttreten**
 § 74. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 35 bis 37, §§ 39 bis 46, § 56 Abs. 5 und 6 und § 60 mit 22. Juli 2013 in Kraft. § 60 tritt mit dem der Kundmachung folgenden Tag in Kraft. §§ 35 bis 37 und §§ 39 bis 46 gelten gemäß dem von der Europäischen Kommission nach Artikel 67 Abs. 6 der Richtlinie 2011/61/EU erlassenen delegierten Rechtsakte und erst ab dem darin bestimmten Zeitpunkt.
@@ -1185,17 +1185,17 @@ Die FMA als zuständige Behörde hat die ersuchenden zuständigen Behörden übe
 (4) Das Inhaltsverzeichnis zu §§ 32 und 33, § 2 Abs. 1 Z 18, die Überschriften vor §§ 32 und 33, § 32 Abs. 1 und 2 und § 33 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2014 treten mit 3. Juli 2015 in Kraft.
 (5) § 2 Abs. 1, § 22 Abs. 6 und § 71 Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 treten mit 20. Juli 2015 in Kraft. Bei Unterlagen der Rechnungslegung für Geschäftsjahre, die vor dem 1. Jänner 2016 begonnen haben, ist § 22 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 mit der Maßgabe anzuwenden, dass die Bestimmungen des BWG gemäß den Vorgaben des § 107 Abs. 87 BWG anzuwenden sind.
 (6) § 60 Abs. 2 Z 20 und 20a in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2016 tritt mit 13. Jänner 2017 in Kraft. § 60 Abs. 2 Z 20b in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2016 tritt mit 13. Juli 2017 in Kraft.
+(7) § 19 Abs. 6 Z 3, § 35 Abs. 3 Z 2, § 36 Abs. 3 Z 2, § 38 Abs. 1 Z 3, § 39 Abs. 5 Z 4, § 42 Abs. 2 Z 2 und § 47 Abs. 5 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit 1. Jänner 2017 in Kraft. § 10 Abs. 3 und § 60 Abs. 3 und 4 treten mit Ablauf des 31. Dezember 2016 außer Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40174401","since":"2015-08-15"} -->
+<!-- {"label":"Art. 1","id":"NOR40189802","since":"2016-12-31"} -->
 
 **Artikel 1**
-**Umsetzungshinweis**
-**(Anm..: aus BGBl. I Nr. 117/2015, zu den §§ 4 und 10, BGBl. I Nr. 135/2013)**
-Mit diesem Bundesgesetz werden
-- 1. die Richtlinie 2014/49/EU über Einlagensicherungssysteme, ABl. Nr. L 173 vom 12.06.2014 S. 149, zuletzt berichtigt durch ABl. Nr. L 309 vom 30.10.2014 S. 37, und
-- 2. die Richtlinie 97/9/EG über Systeme für die Entschädigung der Anleger, ABl. Nr. L 84 vom 26.03.1997 S. 22
-umgesetzt.
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 118/2016, zu den §§ 10, 19, 35, 36, 38, 39, 42, 47 und 60, BGBl. I Nr. 135/2013)**
+Durch dieses Bundesgesetz werden
+- 1. die Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 05.06.2015 S. 73, umgesetzt und
+- 2. die erforderlichen Maßnahmen zur Durchsetzung der Verordnung (EU) 2015/847 über die Übermittlung von Angaben bei Geldtransfers und zur Aufhebung der Verordnung (EU) Nr. 1781/2006, ABl. Nr. L 141 vom 05.06.2015 S. 1, geschaffen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40153920","since":"2013-07-22"} -->
