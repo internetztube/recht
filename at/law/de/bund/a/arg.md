@@ -502,7 +502,7 @@ zu bestrafen.
 - 8. Richtlinie 2006/22/EG des Europäischen Parlaments und des Rates vom 15. März 2006 über die Mindestbedingungen für die Durchführung der Verordnungen (EWG) Nr. 3820/85 und (EWG) Nr. 3821/85 des Rates über Sozialvorschriften für Tätigkeiten im Kraftverkehr sowie zur Aufhebung der Richtlinie 88/599/EWG des Rates (ABl. Nr. L 102 vom 11.4.2006, S. 35), zuletzt geändert durch die Richtlinie 2009/5/EG der Kommission vom 30. Jänner 2009 (ABl. Nr. L 29 vom 31.1.2009, S. 45).
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40177213","since":"2015-12-29","amended_by":"BGBl. I Nr. 152/2015"} -->
+<!-- {"label":"§ 33","id":"NOR40188882","since":"2016-12-31","amended_by":"BGBl. I Nr. 114/2016"} -->
 
 **Inkrafttreten**
 § 33. (1) Dieses Bundesgesetz tritt mit 1. Juli 1984 in Kraft.
@@ -528,6 +528,7 @@ zu bestrafen.
 (1t) § 25 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2014 tritt mit 1. Jänner 2015 in Kraft.
 (1u) § 22c Z 1 und 2 und § 34 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2014 treten am Tag des Inkrafttretens der Durchführungsrechtsakte der Kommission der Europäischen Union gemäß Art. 4 Abs. 8, 6 Abs. 5, 11 Abs. 1, 12 Abs. 7, 14, 21 Abs. 3, 22 Abs. 5, 31 Abs. 5 sowie 39 Abs. 3 der Verordnung (EU) Nr. 165/2014 in Kraft, frühestens jedoch mit 2. März 2016. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat den Zeitpunkt des Inkrafttretens der genannten Durchführungsrechtsakte im Bundesgesetzblatt I kundzumachen.
 (1v) § 19 Abs. 3a und 4 sowie § 27 Abs. 2a in der Fassung BGBl. I Nr. 152/2015 treten mit 18. Februar 2016 in Kraft.
+(1w) § 19 Abs. 6 und § 32b Z 8 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2016 treten mit 1. Jänner 2017 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Tag in Kraft gesetzt werden.
 
 ## § 34
