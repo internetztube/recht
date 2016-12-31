@@ -43,20 +43,20 @@ language_status: "official"
 (Anm.: Abs. 6 aufgehoben durch VfGH, BGBl. I Nr. 111/2015)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40043957","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 6","id":"NOR40190053","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **2. Großhandel mit Tabakerzeugnissen**
 **Bewilligung zum Großhandel**
 § 6. (1) Großhändler im Sinne dieses Bundesgesetzes ist derjenige, dem die Bewilligung zum Großhandel erteilt wurde.
 (2) Die Bewilligung zum Großhandel mit Tabakerzeugnissen ist nur Personen oder Personenvereinigungen zu erteilen, die
 - 1. ihren Sitz oder Hauptwohnsitz in einem EWR-Vertragsstaat haben,
-- 2. gemäß § 13 Abs. 2 oder § 19 des Tabaksteuergesetzes 1995 berechtigt sind, Tabakerzeugnisse unter Steueraussetzung zu lagern oder zu beziehen, es sei denn, es werden ausschließlich Kau- oder Schnupftabake gehandelt,
+- 2. gemäß § 13 Abs. 2 oder § 19 des Tabaksteuergesetzes 1995 berechtigt sind, Tabakerzeugnisse unter Steueraussetzung zu lagern oder zu beziehen, es sei denn, es werden ausschließlich Schnupftabake gehandelt,
 - 3. eine Gewerbeberechtigung zur Ausübung des Handelsgewerbes gemäß § 5 der Gewerbeordnung 1994, besitzen,
 - 4. nicht Tabaktrafikanten sind und weder rechtlich noch faktisch kontrollierend an einem Unternehmen beteiligt sind, das eine Tabaktrafik führt,
 (Anm.: Z 5 aufgehoben durch BGBl. I Nr. 186/1998)
 - 6. Geschäfts- und Lieferbedingungen gemäß § 10 Abs. 1 und 2 festgelegt haben.
 (3) Die im Abs. 2 Z 1 und 4 angeführten Voraussetzungen müssen auch auf die zur Geschäftsführung befugten Personen zutreffen.
-(4) Werden ausschließlich Kau- und Schnupftabake gehandelt, darf die Bewilligung zum Großhandel außerdem nur erteilt werden, wenn der Bewerber ordnungsgemäß kaufmännische Bücher führt, rechtzeitig Jahresabschlüsse aufstellt und gegen seine steuerliche Zuverlässigkeit keine Bedenken bestehen.
+(4) Werden ausschließlich Schnupftabake gehandelt, darf die Bewilligung zum Großhandel außerdem nur erteilt werden, wenn der Bewerber ordnungsgemäß kaufmännische Bücher führt, rechtzeitig Jahresabschlüsse aufstellt und gegen seine steuerliche Zuverlässigkeit keine Bedenken bestehen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40166810","since":"2015-04-01","amended_by":"BGBl. I Nr. 105/2014"} -->
@@ -187,11 +187,11 @@ zu leisten.
 (3) Schuldner der nach Abs. 1 zu leistenden Entgelte sind der Tabaktrafikant und der Bewerber um eine Tabaktrafik. Die nach Abs. 1 Z 2 zu leistenden Entgelte sind durch den Großhändler dem Tabaktrafikanten anläßlich der Lieferung der Tabakerzeugnisse in Rechnung zu stellen und spätestens bis zum 25. des Kalendermonats, der dem Monat der Lieferung folgt, vom Großhändler an die Gesellschaft abzuführen. Das Risiko der Einbringlichkeit der vom Großhändler in Rechnung gestellten Entgelte trägt die Monopolverwaltung GmbH. Der Großhändler und der Tabaktrafikant sind verpflichtet, über Verlangen der Gesellschaft die erforderlichen Auskünfte zu erteilen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12054698","since":"1996-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40190054","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Datenverarbeitung**
-§ 17. (1) Die Monopolverwaltung GmbH ist zur Ermittlung und Verarbeitung von personenbezogenen Daten im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, in dem für die Erfüllung ihrer Aufgaben erforderlichen Umfang berechtigt.
-(2) Die automationsunterstützte Übermittlung der von der Gesellschaft ermittelten und verarbeiteten Daten an das Bundesministerium für Finanzen, das Bundesministerium für Arbeit und Soziales, die gesetzlichen Interessenvertretungen der Tabaktrafikanten und der Großhändler, die in der Besetzungskommission vertretene Organisation (§ 20 Abs. 2 Z 5) sowie an das Österreichische Statistische Zentralamt ist zulässig, soweit die Daten für die Erfüllung der ihnen gesetzlich übertragenen Aufgaben erforderlich sind.
+§ 17. (1) Die Monopolverwaltung GmbH ist zur Ermittlung und Verarbeitung von personenbezogenen Daten im Sinne des Bundesgesetzes über den Schutz personenbezogener Daten (Datenschutzgesetz 2000), BGBl. I Nr. 165/1999, in dem für die Erfüllung ihrer Aufgaben erforderlichen Umfang berechtigt.
+(2) Die automationsunterstützte Übermittlung der von der Gesellschaft ermittelten und verarbeiteten Daten an das Bundesministerium für Finanzen, das Bundesministerium für Arbeit, Soziales und Konsumentenschutz, das Bundesministerium für Gesundheit und Frauen, die Österreichische Agentur für Gesundheit und Ernährungssicherheit GmbH, die gesetzlichen Interessenvertretungen der Tabaktrafikanten und der Großhändler, die in der Besetzungskommission vertretene Organisation (§ 20 Abs. 2 Z 5) sowie an die Bundesanstalt „Statistik Österreich“ ist zulässig, soweit die Daten für die Erfüllung der ihnen gesetzlich übertragenen Aufgaben erforderlich sind.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12054699","since":"1996-01-01"} -->
@@ -212,7 +212,7 @@ zu leisten.
 an.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40157321","since":"2014-06-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 20","id":"NOR40190200","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Besetzungskommission**
 § 20. (1) Die Monopolverwaltung GmbH hat für die Mitwirkung bei der Bestellung von Tabaktrafikanten für jedes Bundesland eine Besetzungskommission zu bilden.
@@ -224,17 +224,17 @@ an.
 - 5. entweder der organisierten Kriegsopfer oder der organisierten Behinderten,
 an.
 (3) Zur Namhaftmachung der im Abs. 2 Z 5 genannten Vertreter ist die gemäß § 10 Abs. 1 Z 6 des Bundesbehindertengesetzes, BGBl. Nr. 283/1990, vorschlagsberechtigte Dachorganisation berufen.
-(4) Wenn sich unter den Bewerbern um eine Tabaktrafik, deren Anbote zu berücksichtigen sind, eine gemäß § 29 Abs. 3 Z 1 vorzugsberechtigte Person befindet, ist die Besetzungskommission um einen Vertreter dieses Personenkreises zu erweitern. Diese Vertreter sind vom Bundesminister für Arbeit und Soziales namhaft zu machen.
+(4) Wenn sich unter den Bewerbern um eine Tabaktrafik, deren Anbote zu berücksichtigen sind, eine gemäß § 29 Abs. 3 Z 1 vorzugsberechtigte Person befindet, ist die Besetzungskommission um einen Vertreter dieses Personenkreises zu erweitern. Diese Vertreter sind vom Bundesminister für Arbeit, Soziales und Konsumentenschutz namhaft zu machen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12054702","since":"1996-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40190201","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Besetzungsoberkommission**
 § 21. (1) Die Monopolverwaltung GmbH hat für die im § 33 geregelten Aufgaben eine Besetzungsoberkommission zu bilden.
 (2) Dieser Besetzungsoberkommission gehören je ein Vertreter
 - 1. des Bundesministeriums für Finanzen, der rechtskundig sein muß,
 - 2. der Monopolverwaltung GmbH,
-- 3. des Bundesministeriums für Arbeit und Soziales,
+- 3. des Bundesministeriums für Arbeit, Soziales und Konsumentenschutz,
 - 4. des Bundesgremiums der Tabaktrafikanten und
 - 5. einer im § 20 Abs. 1 Z 5 bezeichneten Organisation an.
 
@@ -251,14 +251,14 @@ an.
 (7) Die Mitglieder üben ihre Tätigkeit ehrenamtlich aus. Ein Aufwandsersatz gebührt nur nach Maßgabe der Vorschriften, die das Rechtsverhältnis zwischen dem Mitglied und der Stelle, von der es namhaft gemacht wurde, regeln. Die Mitglieder sind in ihrer Tätigkeit weisungsfrei.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40143737","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 23","id":"NOR40190055","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **4. Kleinhandel mit Tabakerzeugnissen**
 **Tabaktrafiken**
 § 23. (1) Tabaktrafiken sind Geschäfte, in denen der Kleinhandel mit Tabakerzeugnissen betrieben wird. Die Inhaber von Tabaktrafiken sind Tabaktrafikanten.
 (2) Ein Tabakfachgeschäft ist eine Tabaktrafik, die ausschließlich Tabakerzeugnisse oder neben Tabakerzeugnissen andere im Abs. 3 angeführte Waren nur in einem solchen Umfang führt, daß der Charakter eines Tabakfachgeschäftes gewahrt bleibt.
 (3) Der Inhaber eines Tabakfachgeschäftes darf, falls er die hiezu erforderlichen Berechtigungen besitzt,
-- 1. Stempelmarken, Postwertzeichen und Fahrscheine für öffentliche Verkehrsmittel und Parkscheine verkaufen,
+- 1. Postwertzeichen und Fahrscheine für öffentliche Verkehrsmittel und Parkscheine verkaufen,
 - 2. eine Lotto- und Totoannahmestelle betreiben sowie Spielanteile von Lotterien und Tombolaspielen vertreiben,
 - 3. Rauchrequisiten, Papier- und Schreibwaren, Galanteriewaren, Lederwaren, Reiseandenken, Zeitungen und Zeitschriften, Ansichts- und Spielkarten (Nebenartikel) verkaufen,
 wenn nach Art und Umfang dieser Tätigkeiten der Charakter eines Tabakfachgeschäftes gewahrt bleibt. Die Monopolverwaltung GmbH kann im Einvernehmen mit dem Bundesgremium der Tabaktrafikanten weitere Waren als Nebenartikel und bestimmte Dienstleistungen zulassen.
@@ -274,12 +274,12 @@ wenn nach Art und Umfang dieser Tätigkeiten der Charakter eines Tabakfachgesch�
 (3) Vor der Zulassung einer Neuerrichtung, bei einer Standortverlegung vor der entsprechenden Änderung des Bestellungsvertrages, ist von der Monopolverwaltung GmbH ein Gutachten des Landesgremiums der Tabaktrafikanten einzuholen. Spricht sich das Landesgremium gegen die Neuerrichtung oder die Standortverlegung aus, kann die Monopolverwaltung GmbH ein Gutachten des Neuerrichtungsbeirates einholen. Vor Abgabe des Gutachtens dieses Beirates darf die Neuerrichtung oder die Standortverlegung nicht vorgenommen werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40143738","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 25","id":"NOR40190056","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Ausschreibung von Tabaktrafiken**
 § 25. (1) Der Bestellung eines Tabaktrafikanten hat eine Einladung zur Stellung von Anboten (Ausschreibung) vorauszugehen, sofern Abs. 6 oder 7 nicht anderes bestimmt.
 (2) Die Ausschreibung ist von der Monopolverwaltung GmbH durchzuführen.
-(3) Die Ausschreibung ist für die Dauer der Anbotsfrist bei der Monopolverwaltung GmbH (ihrer Außenstelle) und bei dem für den Standort der Tabaktrafik zuständigen Gemeindeamt für die Dauer der Anbotsfrist anzuschlagen. Sie ist außerdem mindestens in einer der im betreffenden Bundesland am meisten verbreiteten Tageszeitungen bekanntzumachen. Die Monopolverwaltung GmbH hat ferner das Bundesministerium für Arbeit und Soziales und auf dessen Verlangen die von ihm namhaft gemachten Behindertenorganisationen sowie das zuständige Landesgremium der Tabaktrafikanten zu verständigen.
+(3) Die Ausschreibung ist für die Dauer der Anbotsfrist bei der Monopolverwaltung GmbH (ihrer Außenstelle) und bei dem für den Standort der Tabaktrafik zuständigen Gemeindeamt für die Dauer der Anbotsfrist anzuschlagen. Sie ist außerdem mindestens in einer der im betreffenden Bundesland am meisten verbreiteten Tageszeitungen bekanntzumachen. Die Monopolverwaltung GmbH hat ferner das Bundesministerium für Arbeit, Soziales und Konsumentenschutz und auf dessen Verlangen die von ihm namhaft gemachten Behindertenorganisationen sowie das zuständige Landesgremium der Tabaktrafikanten zu verständigen.
 (4) Für die Stellung von Anboten ist eine Frist von mindestens einem Monat gerechnet vom Tag des Anschlages der Ausschreibung an der Ankündigungstafel der Monopolverwaltung GmbH oder deren Außenstelle zu setzen.
 (5) In der Ausschreibung ist insbesondere anzugeben, ob die Tabaktrafik als Tabakfachgeschäft oder als Tabakverkaufsstelle zu führen ist und welcher Umsatz an Tabakerzeugnissen voraussichtlich erzielbar ist. Als Tabakfachgeschäfte sind nur solche Trafiken auszuschreiben, aus deren Erträgnissen voraussichtlich der Lebensunterhalt eines Trafikbewerbers bestritten werden kann.
 (6) Die Ausschreibung hat zu entfallen, wenn
@@ -299,6 +299,7 @@ wenn nach Art und Umfang dieser Tätigkeiten der Charakter eines Tabakfachgesch�
 - 2. ein erledigtes Tabakfachgeschäft als Tabakverkaufsstelle oder
 - 3. eine erledigte Tabakverkaufsstelle als Tabakfachgeschäft
 nachbesetzt werden soll, hat die Monopolverwaltung GmbH das Landesgremium der Tabaktrafikanten anzuhören.
+(9) Liegt für ein zu besetzendes Tabakfachgeschäft nach Ablauf der Anbotsfrist kein Anbot eines nach § 29 Abs. 3 vorzugsberechtigten Bewerbers vor, kann die Monopolverwaltung GmbH die erfolgte Ausschreibung widerrufen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12054707","since":"1996-01-01"} -->
@@ -307,7 +308,7 @@ nachbesetzt werden soll, hat die Monopolverwaltung GmbH das Landesgremium der Ta
 § 26. Verfügt eine Körperschaft des öffentlichen Rechts oder ein durch Gesetz eingerichteter Wirtschaftskörper über ein Geschäftslokal, in dem nach deren Willen ein Tabakfachgeschäft geführt werden soll, so ist dieses Geschäftslokal allen Bewerbern zu den gleichen Bedingungen anzubieten und dem von der Monopolverwaltung GmbH bestellten Bewerber zur Verfügung zu stellen, es sei denn, es sprechen wichtige, in der Person des Bewerbers gelegene Gründe gegen ihn.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40143739","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 27","id":"NOR40190057","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Ausschließungsgründe**
 § 27. (1) Das Anbot eines Bewerbers um eine Tabaktrafik ist nicht zu berücksichtigen:
@@ -328,8 +329,8 @@ nachbesetzt werden soll, hat die Monopolverwaltung GmbH das Landesgremium der Ta
   - c) ein vom Bewerber rechtlich oder faktisch kontrolliertes Unternehmen
 den Großhandel mit Tabakerzeugnissen ausübt;
 - 9. wenn der Bewerber um eine Tabakverkaufsstelle keine Berechtigung zur Ausübung eines der Gewerbeordnung 1994 unterliegenden Gewerbes an dem vorgesehenen Standort der Tabaktrafik innehat;
-- 10. wenn die Bewerbung von den Ausschreibungsbedingungen abweicht;
-- 11. wenn der Bewerber nicht die erfolgreiche Absolvierung des von der Monopolverwaltung GmbH und der Wirtschaftskammer Österreich angebotenen Tabakfachhändlerseminars nachweisen kann.
+- 10. wenn die Bewerbung von den Ausschreibungsbedingungen abweicht.
+(Anm.: Z 11 aufgehoben durch Art. 13 Z 7, BGBl. I Nr. 117/2016)
 (2) Um ein Tabakfachgeschäft dürfen sich ausschließlich bewerben
 - 1. natürliche Personen,
 - 2. unter der Voraussetzung, dass die Führung dieses Tabakfachgeschäfts als Schulungstrafik für die Ausbildung von Tabaktrafikanten vorgesehen ist, Organisationen der Kriegsopfer oder Behinderten, die im Beirat gemäß § 10 des Behinderteneinstellungsgesetzes 1969, BGBl. Nr. 22/1970, vertreten sind, sowie juristische Personen, die im Alleineigentum dieser Organisationen stehen.
@@ -413,11 +414,11 @@ den Großhandel mit Tabakerzeugnissen ausübt;
 (5) Die Monopolverwaltung GmbH hat alle Bewerber, deren Anbote zu behandeln waren, von der Entscheidung unter Angabe der Gründe schriftlich zu verständigen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40143742","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 34","id":"NOR40190058","since":"2016-12-31"} -->
 
 **Bestellungsvertrag**
 § 34. (1) Die Monopolverwaltung GmbH hat den gemäß § 32 oder § 33 bestimmten Bewerber durch zivilrechtlichen Vertrag zum Tabaktrafikanten zu bestellen.
-(2) Der Bestellungsvertrag ist auf unbestimmte Zeit abzuschließen, es sei denn, es steht im Voraus fest, dass die Tabaktrafik nur innerhalb eines bestimmten Zeitraumes oder als Schulungstrafik (§ 27 Abs. 2 Z 2) betrieben werden soll.
+(2) Der Bestellungsvertrag ist auf unbestimmte Zeit abzuschließen, es sei denn, es steht im Voraus fest, dass die Tabaktrafik nur innerhalb eines bestimmten Zeitraumes oder als Schulungstrafik (§ 27 Abs. 2 Z 2) betrieben werden soll. Voraussetzung für den Abschluss eines unbefristeten Bestellungsvertrages ist der Nachweis der erfolgreichen Absolvierung eines von der Monopolverwaltung GmbH und der Wirtschaftskammer Österreich angebotenen Tabakfachhändlerseminars.
 (3) Schließt der im Abs. 1 bezeichnete Bewerber den ihm angebotenen Bestellungsvertrag nicht binnen einem Monat ab, so gilt seine Bewerbung als zurückgenommen. Der Besetzungsfall ist der Besetzungskommission neuerlich zur Beschlußfassung vorzulegen. Dies gilt auch für den Fall, daß der Bewerber nicht fristgerecht das in der Entgeltordnung festgelegte Entgelt entrichtet.
 (4) Der Bestellungsvertrag hat jedenfalls zu enthalten:
 - 1. den Standort der Tabaktrafik;
@@ -430,14 +431,14 @@ den Großhandel mit Tabakerzeugnissen ausübt;
 (5) Die Monopolverwaltung GmbH kann im Einvernehmen mit dem Bundesgremium der Tabaktrafikanten Änderungen und Ergänzungen des Bestellungsvertrages durch Mitteilung an den Tabaktrafikanten verfügen, wenn diese im Monopolinteresse erforderlich sind und für den Tabaktrafikanten keine unzumutbare Belastung darstellen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40143743","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 35","id":"NOR40190059","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Erlöschen und Kündigung des Bestellungsvertrages**
 § 35. (1) Der Bestellungsvertrag erlischt:
 - 1. mit dem Tod des Tabaktrafikanten;
 - 2. durch Verlust des Verfügungsrechts über das Geschäftslokal;
 - 3. mit Wirksamkeit der Kündigung durch den Tabaktrafikanten; der Tabaktrafikant ist berechtigt, eine ausgesprochene Kündigung bis zur Ausschreibung oder, falls keine Ausschreibung stattfindet, bis zur Nachbesetzung der Tabaktrafik zurückzuziehen;
-- 4. mit dem Erlöschen der Gewerbeberechtigung, in Verbindung mit der eine Tabakverkaufsstelle geführt wurde;
+- 4. mit dem Erlöschen der Gewerbeberechtigung, in Verbindung mit der eine Tabakverkaufsstelle geführt wurde, oder einer Ruhendmeldung für eine solche Gewerbeberechtigung;
 - 5. durch Fristablauf, wenn der Bestellungsvertrag nur auf eine bestimmte Zeit abgeschlossen war.
 (2) Der Bestellungsvertrag ist durch die Monopolverwaltung GmbH zu kündigen:
 - 1. wenn nachträglich Umstände eintreten, die im Zeitpunkt der Bewerbung oder Bestellung des Tabaktrafikanten einen Ausschließungsgrund (§ 27) dargestellt hätten;
@@ -448,17 +449,14 @@ den Großhandel mit Tabakerzeugnissen ausübt;
 - 6. wenn der Tabaktrafikant eine verhängte Geldbuße (Abs. 6) nicht innerhalb angemessener Frist bezahlt;
 - 7. wenn die Tabaktrafik nicht als Schulungstrafik (§ 27 Abs. 2 Z 2) geführt wird.
 (3) Die im Abs. 2 Z 1 bis 3 angeführten Gründe gelten auch für die zur Geschäftsführung befugten Personen.
-(4) Der Kündigung hat
-- 1. in den Fällen des Abs. 2 Z 2 bis 4 bei Vorliegen besonderer Verdachtsgründe oder bei Verstößen von geringerem Umfang,
-- 2. in den Fällen des Abs. 2 Z 7
-eine schriftliche Verwarnung unter Androhung der Kündigung durch die Monopolverwaltung GmbH vorauszugehen. Die Monopolverwaltung GmbH kann gemeinsam mit dieser Verwarnung eine Geldbuße gemäß Abs. 6 verhängen.
+(4) Der Kündigung hat eine schriftliche Verwarnung unter Androhung der Kündigung durch die Monopolverwaltung GmbH vorauszugehen. Die Monopolverwaltung GmbH kann gemeinsam mit dieser Verwarnung eine Geldbuße gemäß Abs. 6 verhängen. Die Monopolverwaltung GmbH kann weiters gemeinsam mit der Verwarnung eine verbindliche Nachschulung des Tabaktrafikanten auf dessen Kosten anordnen. Weist der Tabaktrafikant nicht innerhalb angemessener Zeit die erfolgreiche Absolvierung dieser Nachschulung nach, ist der Bestellungsvertrag zu kündigen. Inhalt und Umfang legt die Monopolverwaltung GmbH nach Anhörung des Landesgremiums der Tabaktrafikanten fest.
 (5) Die Monopolverwaltung GmbH hat vor der Kündigung des Bestellungsvertrages das Landesgremium der Tabaktrafikanten anzuhören.
 (6) Die Monopolverwaltung GmbH kann im Einvernehmen mit dem Landesgremium der Tabaktrafikanten anstelle einer Kündigung gemäß Abs. 2 Z 2, 3 oder 5 bei Vorliegen besonders berücksichtigungswürdiger Gründe eine Geldbuße in Höhe von höchstens zehn Prozent des durchschnittlichen Monatsumsatzes mit Tabakerzeugnissen der vorangehenden zwölf Monate verhängen. Die eingenommenen Bußgelder sind der Wohlfahrtseinrichtung der Tabaktrafikanten zu überweisen.
 (7) Wenn über das Vermögen des Tabaktrafikanten der Konkurs eröffnet oder der Antrag auf Konkurseröffnung mangels eines zur Deckung der Kosten des Konkursverfahrens voraussichtlich hinreichenden Vermögens abgewiesen wird, kann die Monopolverwaltung GmbH den Bestellungsvertrag kündigen.
 (8) Ein Bestellungsvertrag zur vorläufigen Führung einer Tabaktrafik (§ 32 Abs. 3) kann von der Monopolverwaltung GmbH ohne Angabe von Gründen und ohne Anhörung des Landesgremiums der Tabaktrafikanten und vom Tabaktrafikanten jederzeit gekündigt werden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40094362","since":"2008-01-01","amended_by":"BGBl. I Nr. 105/2007"} -->
+<!-- {"label":"§ 36","id":"NOR40190060","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Rechte und Pflichten des Tabaktrafikanten**
 § 36. (1) Tabaktrafikanten haben ihre Tätigkeit so auszuüben, dass der durch § 24 gewährte Gebietsschutz und das Monopolinteresse an der Nahversorgung gewahrt bleiben. Sie haben stets das Standesansehen zu wahren. Bei der Sortimentsgestaltung der Tabakwaren ist auf ein ausgewogenes und den jeweiligen Erfordernissen der Nahversorgung entsprechendes Angebot an verschiedenen Tabakwaren zu achten. Jede Einflussnahme Dritter, die auf eine Nichtanwendung der angeführten Grundsätze abzielt, ist verboten. Insbesondere ist dem Tabaktrafikanten die Annahme von Geld oder geldwerten Vorteilen in diesem Zusammenhang verboten.
@@ -468,14 +466,15 @@ eine schriftliche Verwarnung unter Androhung der Kündigung durch die Monopolver
 (5) Dem Inhaber eines Tabakfachgeschäftes ist es verboten, eine andere selbständige Erwerbstätigkeit auszuüben oder ein Arbeitsverhältnis einzugehen. Die Monopolverwaltung GmbH kann im Einvernehmen mit dem Landesgremium der Tabaktrafikanten befristete Ausnahmen von diesem Verbot zulassen.
 (6) Jede Art von Abtretung oder Verpachtung eines Tabakfachgeschäftes und die Einräumung von Gewinnbeteiligungen an einem Tabakfachgeschäft sind verboten.
 (7) Tabaktrafikanten dürfen den Handel mit Tabakerzeugnissen nur in dem im Bestellungsvertrag angegebenen Geschäftslokal (Standort) ausüben. Das Aufsuchen zwecks Entgegennahme von Bestellungen außerhalb des Standortes, die Zustellung und der Versand von Tabakerzeugnissen sind verboten. Die Monopolverwaltung GmbH kann einen Verkauf von Tabakerzeugnissen außerhalb des Standortes für kurze Zeit bei Bedarf genehmigen.
-(8) Tabaktrafikanten sind berechtigt, für den Verkauf von Tabakerzeugnissen auch Automaten zu verwenden, die im Geschäftslokal oder an dessen Außenfront angebracht sind. Das Bereitstellen und Betreiben von Automaten an anderen Standorten ist nur mit Bewilligung der Monopolverwaltung GmbH gestattet; § 24 gilt sinngemäß. Der Bestellungsvertrag ist auf den Standort des Automaten zu erweitern. Für das Bereitstellen und Betreiben von Automaten gilt § 36 Abs. 1 sinngemäß.
+(8) Tabaktrafikanten sind berechtigt, für den Verkauf von Tabakerzeugnissen auch Automaten zu verwenden, die im Geschäftslokal oder an dessen Außenfront angebracht sind. Inhaber von Tabakfachgeschäften dürfen in diesen Automaten neben Tabakerzeugnissen auch andere im § 23 Abs. 3 genannte Waren oder Dienstleistungen verkaufen, solange nach Art und Umfang dieses Angebots der Charakter eines Tabakfachgeschäftes gewahrt bleibt und insbesondere der Anteil der Tabakerzeugnisse im jeweiligen Automaten überwiegt. Das Bereitstellen und Betreiben von Automaten an anderen Standorten ist nur mit Bewilligung der Monopolverwaltung GmbH gestattet; § 24 gilt sinngemäß. Der Bestellungsvertrag ist auf den Standort des Automaten zu erweitern. Für das Bereitstellen und Betreiben von Automaten gilt § 36 Abs. 1 sinngemäß.
 (9) Tabaktrafikanten dürfen Tabakerzeugnisse nur von Großhändlern zu den Lieferpreisen gemäß § 8 Abs. 5 beziehen. Dies gilt nicht im Fall einer Geschäftsnachfolge für vom vorigen Geschäftsinhaber bezogene Tabakerzeugnisse. Der Handel mit anderen Tabakerzeugnissen ist verboten. Der wissentliche Verkauf von Tabakerzeugnissen an Wiederverkäufer, ausgenommen in den Fällen des § 40, ist verboten.
 (10) Tabaktrafikanten dürfen von Großhändlern oder von Dritten die Gewährung von direkten oder indirekten Vorteilen, wie Rabatte, Skonti, unzulässige Zahlungsziele und Zugaben jeder Art, wenn diese im Zusammenhang mit der Lieferung von Tabakerzeugnissen stehen, weder fordern noch dürfen sie diesbezügliche Angebote annehmen.
 (11) Tabakerzeugnisse dürfen von den Tabaktrafikanten nur zu den veröffentlichten Kleinverkaufspreisen (§ 9) verkauft werden.
-(12) Inhaber von Tabakverkaufsstellen dürfen ihren Kunden keine direkten oder indirekten Vorteile, wie Rabatte, Skonti, Zahlungsziele und Zugaben jeder Art, die mit dem Verkauf von Tabakerzeugnissen im Zusammenhang stehen, anbieten oder gewähren.
-(13) Inhaber von Tabakfachgeschäften dürfen ausnahmslos keine direkten oder indirekten Vorteile gewähren.
+(12) Inhaber von Tabakverkaufsstellen dürfen ihren Kunden keine direkten oder indirekten Vorteile, wie Rabatte, Skonti, Zahlungsziele und Zugaben jeder Art, die mit dem Verkauf von Tabakerzeugnissen im Zusammenhang stehen, anbieten oder gewähren. Rauchrequisiten dürfen keinesfalls unentgeltlich abgegeben werden.
+(13) Inhaber von Tabakfachgeschäften dürfen keine direkten oder indirekten Vorteile gewähren. Dies gilt nicht für den Verkauf von Nebenartikeln (§ 23 Abs. 3 Z 3), wobei Rauchrequisiten keinesfalls unentgeltlich abgegeben werden dürfen.
 (14) Eine Veränderung der für den Verkauf bestimmten Tabakerzeugnisse durch den Tabaktrafikanten ist nicht zulässig.
 (15) Die Öffnungszeiten einer Tabakverkaufsstelle, die in Verbindung mit einem Gewerbe geführt wird, richten sich nach den Betriebszeiten für dieses Gewerbe. In einer solchen Verkaufsstelle sind die Tabakerzeugnisse tunlichst getrennt von den anderen Waren zu lagern.
+(16) Tabaktrafikanten haben auf Aufforderung der Monopolverwaltung GmbH dieser Jahresabschlüsse der vergangenen drei Jahre zur Verfügung zu stellen. Erstellt ein Tabaktrafikant keine Jahresabschlüsse, hat er der Monopolverwaltung GmbH auf Aufforderung entsprechende Informationen zu übermitteln. Die der Monopolverwaltung GmbH so übermittelten Jahresabschlüsse und Informationen unterliegen der abgabenrechtlichen Geheimhaltungspflicht und dürfen ausschließlich angefordert und verwendet werden, soweit dies für die Erfüllung der der Monopolverwaltung GmbH gesetzlich übertragenen Aufgaben erforderlich ist.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12054717","since":"1996-01-01"} -->
@@ -540,10 +539,10 @@ Dieser Zuschlag ist jeweils dem Solidaritäts- und Strukturfonds für Tabaktrafi
 (3) Die im Abs. 1 bezeichneten Personen dürfen die Tabakerzeugnisse nur zu Preisen verkaufen, die um mindestens zehn Prozent über den Kleinverkaufspreisen liegen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12054721","since":"1996-01-01"} -->
+<!-- {"label":"§ 41","id":"NOR40190061","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Befugnisse der Behörden**
-§ 41. (1) Die Zollbehörden sind befugt, bei Personen, von denen mit Grund anzunehmen ist, daß sie einer der Bestimmungen der §§ 4, 5, 8 und 11 zuwidergehandelt haben, Nachschau zu halten; § 144 Abs. 2, § 145 Abs. 1 und § 146 der Bundesabgabenordnung, BGBl. Nr. 194/1961, gelten.
+§ 41. (1) Die Zollbehörden sind befugt, bei Personen, von denen mit Grund anzunehmen ist, dass sie einer der Bestimmungen der §§ 5, 8 und 11 zuwidergehandelt haben, Nachschau zu halten; § 144 Abs. 2, § 145 Abs. 1 und § 146 der Bundesabgabenordnung, BGBl. Nr. 194/1961, gelten.
 (2) Der Bundesminister für Finanzen kann in Angelegenheiten des Tabakmonopols, die in seine Zuständigkeit fallen, erforderliche Ermittlungen auch durch die ihm unterstellten Abgabenbehörden vornehmen lassen.
 
 ## § 42
@@ -580,14 +579,14 @@ Dieser Zuschlag ist jeweils dem Solidaritäts- und Strukturfonds für Tabaktrafi
 (6) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie dürfen jedoch frühestens zu dem im § 44 bezeichneten Zeitpunkt in Kraft gesetzt werden.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12054727","since":"1996-01-01"} -->
+<!-- {"label":"§ 47","id":"NOR40190202","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Vollziehung**
 § 47. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 6 Abs. 2 Z 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten;
 - 2. hinsichtlich des § 12 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz;
 - 3. hinsichtlich des § 13 Abs. 1 letzter Satz der Bundesminister für Justiz;
-- 4. hinsichtlich des § 20 Abs. 2 bis 4, § 21 Abs. 2, § 22 Abs. 1 und § 29 Abs. 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit und Soziales, soweit dessen Wirkungsbereich betroffen ist;
+- 4. hinsichtlich des § 20 Abs. 2 bis 4, § 21 Abs. 2, § 22 Abs. 1 und § 29 Abs. 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz, soweit dessen Wirkungsbereich betroffen ist;
 - 5. hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 47a
@@ -626,3 +625,9 @@ Dieser Zuschlag ist jeweils dem Solidaritäts- und Strukturfonds für Tabaktrafi
 
 § 47g. (1) § 1 Abs. 1, in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2014, treten mit 1. Oktober 2015 in Kraft. § 7 Abs. 5, § 8 Abs. 1, 4 und 8, § 9 Abs. 1 und 2, § 11 Abs. 1, 3 und 4, sowie § 14a Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2014, treten mit 1. April 2015 in Kraft. § 38a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2014, tritt mit Ablauf des 31. Dezember 2014 in Kraft.
 (2) § 8 Abs. 1 und 8, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2014, sind auf Fälle anzuwenden, in denen der Bestellungseingang nach dem 31. März 2015 erfolgt. § 8 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2014 ist auf Fälle anzuwenden, in denen die Zustellung nach dem 31. März 2015 erfolgt.
+
+## § 47h
+<!-- {"label":"§ 47h","id":"NOR40190062","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
+
+§ 47h. (1) § 1 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2016, tritt mit 20. Mai 2017 in Kraft.
+(2) Soweit in diesem Bundesgesetz die Bezeichnung „Bundesministerium für Arbeit und Soziales“ oder „Bundesminister für Arbeit und Soziales“ in der jeweiligen Endungsform enthalten ist, tritt an deren Stelle die Bezeichnung „Bundesministerium für Arbeit, Soziales und Konsumentenschutz“ bzw. „Bundesminister für Arbeit, Soziales und Konsumentenschutz“ in der jeweils grammatikalisch richtigen Form.
