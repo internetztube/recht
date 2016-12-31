@@ -13,7 +13,7 @@ language_status: "official"
 # Vermögens-, Erfolgs- und Risikoausweis-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40188361","since":"2016-12-08","amended_by":"BGBl. II Nr. 372/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40188362","since":"2016-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
 
 **Vermögensausweis**
 § 1. (1) Kreditinstitute haben den Vermögensausweis gemäß § 74 Abs. 1 BWG entsprechend folgender Anlagen zu gliedern:
@@ -27,7 +27,7 @@ zu erstatten.
 (3) Kreditinstitute aus Mitgliedstaaten, die in Österreich gemäß § 9 Abs. 1 BWG über eine Zweigstelle tätig werden, haben den Vermögensausweis gemäß § 74 Abs. 1 BWG entsprechend der Anlage A1a zu gliedern.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40188363","since":"2016-12-08","amended_by":"BGBl. II Nr. 372/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40188544","since":"2016-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
 
 § 2. (1) Der Vermögensausweis gemäß den Anlagen A1a und A1c ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum sechzehnten Bankarbeitstag des Folgemonats zu übermitteln.
 (Anm.: Abs. 2 tritt mit 31.12.2016 in Kraft)
@@ -46,29 +46,21 @@ zu erstatten.
 § 4. Der Erfolgsausweis ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum sechzehnten Bankarbeitstag des Folgemonats zu übermitteln.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40175151","since":"2016-09-30","amended_by":"BGBl. II Nr. 301/2015"} -->
+<!-- {"label":"§ 5","id":"NOR40188364","since":"2016-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
 
 **Risikoausweis**
-§ 5. (1) Kreditinstitute haben den Risikoausweis gemäß § 74 Abs. 1 BWG entsprechend folgender Anlagen zu gliedern:
-(Anm.: Z 1 aufgehoben durch BGBl. II Nr. 301/2015)
-- 2. Anlage A3b, sofern kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten;
-- 3. Anlage A3c, sofern
+§ 5. Kreditinstitute haben den Risikoausweis gemäß § 74 Abs. 1 BWG entsprechend folgender Anlagen zu gliedern:
+- 1. Anlage A3b, sofern kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten;
+- 2. Anlage A3c, sofern
   - a) entweder die Summe der Marktpreise aller Aktien den Betrag von 10 Millionen Euro bzw. den entsprechenden Gegenwert in Euro erreicht oder
   - b) der Quotient aus der Summe der Marktpreise dividiert durch die Bilanzsumme größer als 5 vH ist (ausgenommen Kapitalanlagegesellschaften).
 Die Meldung gemäß der Anlage A3c hat ab dem ersten Meldestichtag des auf den Bilanzstichtag, an dem das Überschreiten festgestellt wurde, folgenden Geschäftsjahres zu erfolgen;
-(Anm.: Z 4 aufgehoben durch BGBl. II Nr. 301/2015)
-- 5. Anlage A3e und A3f, wobei die Meldung gemäß Anlage A3f entfallen kann, wenn das Kreditinstitut nachgeordnetes Institut ist und das übergeordnete Institut der Meldepflicht gemäß § 10a für die Kreditinstitutsgruppe nachkommt.
-(Anm.: Abs. 2 aufgehoben durch BGBl. II Nr. 301/2015)
+- 3. Anlage A3e und A3f, wobei die Meldung gemäß Anlage A3f entfallen kann, wenn das Kreditinstitut nachgeordnetes Institut ist und das übergeordnete Institut der Meldepflicht gemäß § 10a für die Kreditinstitutsgruppe nachkommt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40175153","since":"2016-09-30","amended_by":"BGBl. II Nr. 301/2015"} -->
+<!-- {"label":"§ 6","id":"NOR40188365","since":"2016-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
 
-§ 6. (1) Der Risikoausweis gemäß
-(Anm.: Z 1 aufgehoben durch BGBl. II Nr. 301/2015)
-- 2. Anlage A3b;
-- 3. Anlage A3c;
-(Anm.: Z 4 aufgehoben durch BGBl. II Nr. 301/2015)
-ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum zwanzigsten Bankarbeitstag des Folgemonats zu übermitteln.
+§ 6. (1) Der Risikoausweis gemäß den Anlagen A3b und A3c ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum zwanzigsten Bankarbeitstag des Folgemonats zu übermitteln.
 (2) Der Risikoausweis gemäß den Anlagen A3e und A3f ist unverzüglich nach Ablauf jenes Kalendervierteljahres zu melden, das sechs Monate nach Abschluss des Geschäftsjahres endet.
 
 ## § 7
@@ -84,14 +76,11 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 § 8. Der Vermögens- und Erfolgsausweis gemäß der Anlage B1 ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber zwei Monate nach dem Meldestichtag zu übermitteln.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40175154","since":"2016-09-30","amended_by":"BGBl. II Nr. 301/2015"} -->
+<!-- {"label":"§ 9","id":"NOR40188366","since":"2016-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
 
-§ 9. (1) Übergeordnete Kreditinstitute gemäß § 59 BWG haben den Risikoausweis gemäß § 74 Abs. 1 BWG entsprechend folgender Anlagen zu gliedern:
-(Anm.: Z 1 aufgehoben durch BGBl. II Nr. 301/2015)
-- 2. Anlage B3b, sofern kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten;
-(Anm.: Z 3 und 4 aufgehoben durch BGBl. II Nr. 301/2015)
+§ 9. (1) Übergeordnete Kreditinstitute gemäß § 59 BWG haben den Risikoausweis gemäß § 74 Abs. 1 BWG entsprechend der Anlage B3b zu gliedern. Sofern kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten.
 (2) Übergeordnete Kreditinstitute gemäß § 59a BWG haben den Risikoausweis gemäß § 74 Abs. 1 BWG entsprechend der Anlage C3b zu gliedern. Sofern kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten.
-(3) Die Konsolidierung für den Zweck der Meldungen gemäß Abs. 1 und 2 ist gemäß § 59 oder § 59a BWG vorzunehmen. In die Konsolidierung für den Zweck der Meldungen gemäß Abs. 1 Z 4 sind ausschließlich Tochterunternehmen (Art. 4 Abs. 1 Nummer 16 der Verordnung (EU) Nr. 575/2013), die inländische Kreditinstitute sind und deren Auslandsaktiva 5 vH ihrer Bilanzsumme und 100 Millionen Euro im geprüften Jahresabschluss des der Meldung vorangegangenen Geschäftsjahres übersteigen, sowie sämtliche Tochterunternehmen (Art. 4 Abs. 1 Nummer 16 der Verordnung (EU) Nr. 575/2013), die in einem Mitgliedstaat oder Drittland zugelassene Kreditinstitute im Sinne von Art. 4 Abs. 1 Nummer 1 der Verordnung (EU) Nr. 575/2013 sind, mit einzubeziehen.
+(3) Die Konsolidierung für den Zweck der Meldungen gemäß Abs. 1 und 2 ist gemäß § 59 oder § 59a BWG vorzunehmen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40162787","since":"2014-07-01","amended_by":"BGBl. II Nr. 144/2014"} -->
@@ -105,14 +94,9 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 § 10a. Übergeordnete Kreditinstitute haben den Risikoausweis für die Kreditinstitutsgruppe gemäß § 30 BWG entsprechend den Anlagen F3e und F3f zu gliedern.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40175156","since":"2016-09-30","amended_by":"BGBl. II Nr. 301/2015"} -->
+<!-- {"label":"§ 11","id":"NOR40188367","since":"2016-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
 
-§ 11. (1) Der Risikoausweis gemäß
-(Anm.: Z 1 aufgehoben durch BGBl. II Nr. 301/2015)
-- 2. Anlage B3b;
-(Anm.: Z 3 und 4 aufgehoben durch BGBl. II Nr. 301/2015)
-- 5. Anlage C3b
-ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber zwei Monate nach dem Meldestichtag zu übermitteln.
+§ 11. (1) Der Risikoausweis gemäß den Anlagen B3b und C3b ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber zwei Monate nach dem Meldestichtag zu übermitteln.
 (2) Der Risikoausweis gemäß den Anlagen F3e und F3f ist unverzüglich nach Ablauf jenes Kalendervierteljahres zu melden, das sechs Monate nach Abschluss des Geschäftsjahres endet.
 
 ## § 11a
@@ -129,24 +113,26 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 (2) Die Daten des Vermögensausweises sind auf Basis des entsprechenden Meldestichtages, jene des Erfolgsausweises sind unterjährig auf kumulierter Basis zu melden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40175157","since":"2016-09-30","amended_by":"BGBl. II Nr. 301/2015"} -->
+<!-- {"label":"§ 13","id":"NOR40188368","since":"2016-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
 
-§ 13. (1) Übergeordnete Kreditinstitute gemäß § 59 BWG haben den Risikoausweis der im geprüften Konzernabschluss gemäß § 59 BWG vollkonsolidierten ausländischen Kreditinstitute gemäß § 74 Abs. 1 BWG entsprechend folgender Anlagen zu gliedern:
-(Anm.: Z 1 aufgehoben durch BGBl. II Nr. 301/2015)
-- 2. Anlage D3b, sofern kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten;
-(Anm.: Z 3 aufgehoben durch BGBl. II Nr. 301/2015)
+§ 13. (1) Übergeordnete Kreditinstitute gemäß § 59 BWG haben den Risikoausweis der im geprüften Konzernabschluss gemäß § 59 BWG vollkonsolidierten ausländischen Kreditinstitute gemäß § 74 Abs. 1 BWG entsprechend der Anlage D3b zu gliedern. Sofern kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten.
 (2) Übergeordnete Kreditinstitute gemäß § 59a BWG haben den Risikoausweis der im geprüften Konzernabschluss gemäß § 59a BWG vollkonsolidierten ausländischen Kreditinstitute gemäß § 74 Abs. 1 BWG entsprechend der Anlage E3b zu gliedern. Sofern kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40162791","since":"2014-07-01","amended_by":"BGBl. II Nr. 144/2014"} -->
+<!-- {"label":"§ 14","id":"NOR40188369","since":"2016-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
 
-§ 14. Der Vermögens-, Erfolgs- und Risikoausweis gemäß den Anlagen D1, D3 und E3b ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum fünfzehnten Kalendertag des zweiten Folgemonats, zum vierten Quartal spätestens innerhalb von zwei Monaten nach Abschluss des Kalenderjahres zu übermitteln.
+§ 14. Der Vermögens-, Erfolgs- und Risikoausweis gemäß
+- 1. Anlage D1;
+- 2. Anlage D3b;
+- 3. Anlage E3b
+ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum fünfzehnten Kalendertag des zweiten Folgemonats, zum vierten Quartal spätestens innerhalb von zwei Monaten nach Abschluss des Kalenderjahres zu übermitteln.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40175158","since":"2015-12-31","amended_by":"BGBl. II Nr. 301/2015"} -->
+<!-- {"label":"§ 14a","id":"NOR40188370","since":"2016-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
 
 **Ausnahmen von der Meldung**
-§ 14a. Die §§ 7, 8, 12 und 14 sind nicht anzuwenden auf übergeordnete Kreditinstitute, die zur Meldung gemäß Art. 5 der Verordnung (EU) 2015/534 über die Meldung aufsichtlicher Finanzinformationen (EZB/2015/13), ABl. Nr. L 86 vom 31.03.2015 S. 13, verpflichtet sind.
+§ 14a. (1) Die §§ 7, 8, 12 und 14 Z 1 sind nicht anzuwenden auf übergeordnete Kreditinstitute, die zur Meldung gemäß Art. 5 der Verordnung (EU) 2015/534 über die Meldung aufsichtlicher Finanzinformationen (EZB/2015/13), ABl. Nr. L 86 vom 31.03.2015 S. 13, verpflichtet sind.
+(2) Kreditinstitute, von denen die zuständige Behörde gemäß Art. 24 Abs. 2 der Verordnung (EU) Nr. 575/2013 verlangt, die Bewertung von Vermögenswerten und außerbilanziellen Posten und die Ermittlung der Eigenmittel gemäß den Internationalen Rechnungslegungsstandards nach Maßgabe der Verordnung (EG) Nr. 1606/2002 vorzunehmen, sind von der Verpflichtung zur Meldung des Vermögensausweises Anlage A1a (§ 1 Abs. 1 Z 1 in Verbindung mit § 2) sowie des Erfolgsausweises Anlage A2 (§ 3 Abs. 1 in Verbindung mit § 4) ausgenommen. Diese Kreditinstitute haben den Vermögensausweis Anlage A1c (§ 1 Abs. 1 Z 3) sowie den Risikoausweis Anlage A3b (§ 5 Abs. 1 Z 1) unter Anwendung der Internationalen Rechnungslegungsstandards nach Maßgabe der Verordnung (EG) Nr. 1606/2002 zu melden.
 
 ## § 14b
 <!-- {"label":"§ 14b","id":"NOR40175159","since":"2015-10-08","amended_by":"BGBl. II Nr. 301/2015"} -->
@@ -163,10 +149,9 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 (2) Fremdwährungspositionen sind unter Zugrundelegung des Euro-Referenzkurses der Europäischen Zentralbank (EZB) zum Meldestichtag in Euro umzurechnen. Ist für eine Währung kein Euro-Referenzkurs der EZB verfügbar, so sind die Devisenmittelkurse zum Meldestichtag heranzuziehen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40085480","since":"2007-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40188371","since":"2016-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
 
-§ 16. (1) Die Meldungen sind in standardisierter Form mittels elektronischer Übermittlung an die Oesterreichische Nationalbank zu erstatten. Die Übermittlung muss bestimmten, von der FMA nach Anhörung der Oesterreichischen Nationalbank bekannt gegebenen Mindestanforderungen entsprechen.
-(2) Eine Übermittlung der Meldungen an die FMA ist nur auf deren ausdrückliches Verlangen erforderlich.
+§ 16. Die Meldungen sind in standardisierter Form mittels elektronischer Übermittlung an die Oesterreichische Nationalbank zu erstatten. Die Übermittlung muss bestimmten, von der FMA nach Anhörung der Oesterreichischen Nationalbank bekannt gegebenen Mindestanforderungen entsprechen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40188550","since":"2016-12-08","amended_by":"BGBl. II Nr. 372/2016"} -->
@@ -206,12 +191,21 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 (Anm.: Anlage A1b als PDF dokumentiert)
 
 ## Anl. 1/1c
-<!-- {"label":"Anl. 1/1c","id":"NOR40175160","since":"2016-03-31","amended_by":"BGBl. II Nr. 301/2015"} -->
+<!-- {"label":"Anl. 1/1c","id":"NOR40188373","since":"2016-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
 
 **Anlage A1c**
-**Vermögensausweis gesicherte Einlagen und Wertpapierdienstleistungen**
-**gemäß § 1 Abs. 1 VERA-V**
+**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
+**Vermögensausweis gesicherte Einlagen und Wertpapierdienstleistungen gemäß § 1 Abs. 1 Z 3 VERA-V**
 (Anm.: Anlage A1c als PDF dokumentiert)
+
+## Anl. 1/1d
+<!-- {"label":"Anl. 1/1d","id":"NOR40188374","since":"2016-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
+
+**Anlage A1d**
+**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
+**Meldung gemäß § 1 Abs. 1 Z 4 VERA-V**
+**Informationen gemäß § 29 Abs. 7 Z 3 und 4 Verbraucherzahlungskontogesetz – VZKG**
+(Anm.: Anlage A1d als PDF dokumentiert)
 
 ## Anl. 1/2
 <!-- {"label":"Anl. 1/2","id":"NOR40161214","since":"2014-02-20","amended_by":"BGBl. II Nr. 28/2014"} -->
@@ -223,40 +217,42 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 (Anm.: Anlage A2 als PDF dokumentiert)
 
 ## Anl. 1/3b
-<!-- {"label":"Anl. 1/3b","id":"NOR40162793","since":"2014-07-01","amended_by":"BGBl. II Nr. 144/2014"} -->
+<!-- {"label":"Anl. 1/3b","id":"NOR40188376","since":"2016-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
 
 **Anlage A3b**
+**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
 **Risikoausweis unkonsolidiert**
-**Zinsrisiko**
-**gemäß § 5 Abs. 1 Z 2 VERA-V**
+**Zinsrisiko gemäß § 5 Abs. 1 Z 1 VERA-V**
 (Anm.: Anlage A3b als PDF dokumentiert)
 
 ## Anl. 1/3c
-<!-- {"label":"Anl. 1/3c","id":"NOR40116843","since":"2010-03-19","amended_by":"BGBl. II Nr. 88/2010"} -->
+<!-- {"label":"Anl. 1/3c","id":"NOR40188377","since":"2016-12-31"} -->
 
 **Anlage A3c**
+**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
 **Risikoausweis unkonsolidiert**
-**Aktienpositionsrisiko**
-**gemäß § 5 Abs. 1 Z 3 VERA-V**
+**Aktienpositionsrisiko gemäß § 5 Abs. 1 Z 2 VERA-V**
 (Anm.: Anlage A3c als PDF dokumentiert)
 
 ## Anl. 1/3e
-<!-- {"label":"Anl. 1/3e","id":"NOR40166541","since":"2014-12-31","amended_by":"BGBl. II Nr. 343/2014"} -->
+<!-- {"label":"Anl. 1/3e","id":"NOR40188378","since":"2016-12-31"} -->
 
 **Anlage A3e**
+**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
 **Vergütungspolitik – Allgemeine Daten**
 **unkonsolidiert**
-**gemäß § 5 Abs. 1 Z 5 VERA-V**
+**gemäß § 5 Abs. 1 Z 3 VERA-V**
 (Anm.: Anlage A3e als PDF dokumentiert)
 
 ## Anl. 1/3f
-<!-- {"label":"Anl. 1/3f","id":"NOR40166542","since":"2014-12-31","amended_by":"BGBl. II Nr. 343/2014"} -->
+<!-- {"label":"Anl. 1/3f","id":"NOR40188379","since":"2016-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
 
 **Anlage A3f**
+**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
 **Vergütungspolitik – Höchstverdiener**
 **(„High Earners“)**
 **unkonsolidiert**
-**gemäß § 5 Abs. 1 Z 5 VERA-V**
+**gemäß § 5 Abs. 1 Z 3 VERA-V**
 (Anm.: Anlage A3f als PDF dokumentiert)
 
 ## Anl. 2/1
@@ -269,12 +265,13 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 (Anm.: Anlage B1 als PDF dokumentiert)
 
 ## Anl. 2/3b_u._3_3b
-<!-- {"label":"Anl. 2/3b_u._3_3b","id":"NOR40162794","since":"2014-07-01","amended_by":"BGBl. II Nr. 144/2014"} -->
+<!-- {"label":"Anl. 2/3b_u._3_3b","id":"NOR40188381","since":"2016-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
 
 **Anlage B3b und C3b**
+**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
 **Risikoausweis konsolidiert**
 **Zinsrisiko**
-**gemäß § 9 Abs. 1 Z 2 und Abs. 2 VERA-V**
+**gemäß § 9 Abs. 1 und 2 VERA-V**
 (Anm.: Anlage B3b und C3b als PDF dokumentiert)
 
 ## Anl. 4/1
@@ -286,12 +283,13 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 (Anm.: Anlage D1 als PDF dokumentiert)
 
 ## Anl. 4/3b_u._5_3b
-<!-- {"label":"Anl. 4/3b_u._5_3b","id":"NOR40162795","since":"2014-07-01","amended_by":"BGBl. II Nr. 144/2014"} -->
+<!-- {"label":"Anl. 4/3b_u._5_3b","id":"NOR40188382","since":"2016-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
 
 **Anlage D3b und E3b**
-**Risikoausweis Auslandstöchter**
+**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
+**Risikoausweis Auslandstochterbanken**
 **Zinsrisiko**
-**gemäß § 13 Abs. 1 Z 2 und Abs. 2 VERA-V**
+**gemäß § 13 Abs. 1 und 2 VERA-V**
 (Anm.: Anlage D3b und E3b als PDF dokumentiert)
 
 ## Anl. 6/3e
