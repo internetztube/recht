@@ -722,12 +722,13 @@ haben alle Sicherungseinrichtungen unverzüglich anteilsmäßige Beiträge zu le
 § 55. Die §§ 44 bis 54 gelten bei Kreditinstituten gemäß § 1 Abs. 1 BWG und § 9 BWG und Wertpapierfirmen gemäß § 12 WAG 2007, denen die Konzession oder Berechtigung zur Durchführung sicherungspflichtiger Wertpapierdienstleistungen entzogen wurde oder deren diesbezügliche Konzession oder Berechtigung erloschen ist, für alle Forderungen, die bis zum Zeitpunkt des Entzugs oder des Erlöschens dieser Konzession oder Berechtigung entgegengenommen wurden oder entstanden sind, auch dann, wenn der Sicherungsfall gemäß § 44 Abs. 1 Z 1 bis 4 nach dem Entzug oder Erlöschen dieser Konzession oder Berechtigung eingetreten ist. Solche Institute haben alle in den §§ 44 bis 54 genannten Verpflichtungen gegenüber der Sicherungseinrichtung ungeachtet des Entzugs oder Erlöschens der Konzession oder Berechtigung zu erfüllen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40174351","since":"2015-08-15"} -->
+<!-- {"label":"§ 56","id":"NOR40189914","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **4. Teil**
 **Kosten, Übergangs- und Schlussbestimmungen**
 **Kostenbestimmung**
-§ 56. Die Kosten der FMA für die Beaufsichtigung der Sicherungseinrichtungen nach diesem Bundesgesetz sind Kosten des Rechnungskreises 1 (Kosten der Bankaufsicht) gemäß § 19 Abs. 1 Z 1 FMABG. Für die Zuordnung der Kosten ist § 69a BWG mit der Maßgabe anzuwenden, dass Mitgliedsinstitute gemäß § 7 Abs. 1 Z 21 und Mitgliedsinstitute gemäß § 44 Z 7 kostenpflichtig sind. Die FMA hat zu diesem Zweck im Rechnungskreis Bankenaufsicht einen Subrechnungskreis für diese Kostenpflichtigen zu bilden.
+§ 56. (1) Die Kosten der FMA für die Beaufsichtigung der Sicherungseinrichtungen nach diesem Bundesgesetz sind Kosten des Rechnungskreises 1 (Kosten der Bankaufsicht) gemäß § 19 Abs. 1 Z 1 FMABG. Kostenpflichtig sind die Sicherungseinrichtungen. Die FMA hat zu diesem Zweck im Rechnungskreis Bankenaufsicht einen Subrechnungskreis für diese Kostenpflichtigen zu bilden.
+(2) Für jede Sicherungseinrichtung ist zunächst die Kostenzahl festzustellen. Die Kostenzahl der Sicherungseinrichtung ist die Summe der nach § 69a Abs. 2 BWG festgestellten Kostenzahlen der dieser Sicherungseinrichtung zugehörigen Mitgliedsinstitute. Aus dem Verhältnis der Kostenzahl jeder Sicherungseinrichtung zur Summe der Kostenzahlen aller Sicherungseinrichtungen ist für jede Sicherungseinrichtung eine Verhältniszahl zu errechnen. Die Aufteilung der Kosten im Subrechungskreis gemäß Abs. 1 auf die einzelnen Sicherungseinrichtungen erfolgt jeweils unter Anwendung ihrer Verhältniszahl.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40174352","since":"2015-08-15"} -->
@@ -795,6 +796,12 @@ Während der Übergangszeiträume gemäß lit. a bis c haben die Sicherungseinri
 - 16. (zu § 49 Abs. 5): Bis zum 31. Dezember 2018 gilt ergänzend zu § 49 Abs. 5, dass Kreditinstitute gemäß § 49 Abs. 4 Z 3 mit mehrheitlicher Zustimmung ihrer Eigentümer auch in die Sicherungseinrichtung jenes Fachverbandes aufgenommen werden können, dem die Eigentümer selbst mehrheitlich angehören; diesfalls ist auch die Zustimmung der Sicherungseinrichtung desjenigen Fachverbandes, dem diese Eigentümer angehören, erforderlich.
 - 17. (zu § 56): Die für das Jahr 2015 anfallenden Ist-Kosten werden im Jahr 2016 erstmals verrechnet, wobei allerdings 2015 eine Vorauszahlungsvorschreibung für das Jahr 2016 an die Mitgliedsinstitute gemäß § 7 Abs. 1 Z 21 und Mitgliedsinstitute gemäß § 44 Z 7 erfolgen kann.
 
+## § 59a
+<!-- {"label":"§ 59a","id":"NOR40189918","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
+
+§ 59a. Nach Kundmachung des Bundesgesetzes BGBl. I Nr. 118/2016 gilt folgende Übergangsbestimmung:
+(zu § 56): Bis zur Errichtung der einheitlichen Sicherungseinrichtung ist § 56 mit der Maßgabe anzuwenden, dass die bei den Fachverbänden gemäß § 59 Z 3 eingerichteten Sicherungseinrichtungen kostenpflichtig sind. Die Vorschreibung der anfallenden Ist-Kosten der FMA an die Sicherungseinrichtungen erfolgt erstmals im Jahr 2017 für das Geschäftsjahr 2016. Die Vorschreibung einer Vorauszahlung an Mitgliedsinstitute für das Geschäftsjahr 2017 hat zu entfallen und eine Vorauszahlungsvorschreibung an Sicherungseinrichtungen kann erstmals 2017 für das Geschäftsjahr 2018 erfolgen. Die FMA hat den Mitgliedsinstituten bis zum 31. Dezember 2017 die gemäß § 69a Abs. 4 BWG einer Rückstellung zugeführten Differenzbeträge des Geschäftsjahres 2015 sowie die bereits gemäß § 59 Z 17 entrichteten Vorauszahlungen für das Geschäftsjahr 2016 zurückzuerstatten.
+
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40174355","since":"2015-08-15"} -->
 
@@ -802,24 +809,22 @@ Während der Übergangszeiträume gemäß lit. a bis c haben die Sicherungseinri
 § 60. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 16 der Bundesminister für Justiz, hinsichtlich des § 20 Abs. 5 der Bundesminister für Justiz gemeinsam mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40178086","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+<!-- {"label":"§ 61","id":"NOR40189916","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Inkrafttreten**
 § 61. (1) § 1 Abs. 2 und § 59 Z 2 treten mit 1. Jänner 2018 in Kraft. § 1 Abs. 3, § 28 Abs. 1 Z 6, § 30 und § 34 Z 11 treten mit 1. Jänner 2019 in Kraft.
 (2) § 30 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2015 tritt mit 1. Jänner 2018 in Kraft. § 31 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2015 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen. Auf Geschäftsjahre, die vor dem 1. Jänner 2016 begonnen haben, ist § 31 Abs. 5 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 159/2015 anzuwenden.
+(3) Das Inhaltsverzeichnis hinsichtlich der § 34a, § 59 und § 59a, sowie § 10 Abs. 1 Z 3 und 6, § 11 Abs. 2 Z 1, § 14 Abs. 3 erster Satz, § 34a samt Überschrift, § 46 Abs. 1 vierter Satz und § 58 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit 1. Jänner 2017 in Kraft. § 56 und § 59a in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 sind auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40178087","since":"2015-12-29"} -->
+<!-- {"label":"Art. 1","id":"NOR40189919","since":"2016-12-31"} -->
 
 **Artikel 1**
-**Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 159/2015, zu den §§ 4, 6, 7, 30, 31 und 33, BGBl. I Nr. 117/2015)**
-Dieses Bundesgesetz dient dem Wirksamwerden
-- 1. der Verordnung (EU) Nr. 806/2014 zur Festlegung einheitlicher Vorschriften und eines einheitlichen Verfahrens für die Abwicklung von Kreditinstituten und bestimmten Wertpapierfirmen im Rahmen eines einheitlichen Abwicklungsmechanismus und eines einheitlichen Abwicklungsfonds sowie zur Änderung der Verordnung (EU) 1093/2010, ABl. Nr. L 225 vom 30.07.2014, S. 1,
-- 2. der Durchführungsverordnung (EU) 2015/81 des Rates vom 19. Dezember 2014 zur Festlegung einheitlicher Modalitäten für die Anwendung der Verordnung (EU) Nr. 806/2014 des Europäischen Parlaments und des Rates im Hinblick auf im Voraus erhobene Beiträge zum einheitlichen Abwicklungsfonds, ABl. Nr. L 15 vom 22.01.2015, S. 8,
-- 3. der Delegierten Verordnung (EU) 2015/63 der Kommission vom 21. Oktober 2014 zur Ergänzung der Richtlinie 2014/59/EU im Hinblick auf im Voraus erhobene Beiträge zu Abwicklungsfinanzierungsmechanismen, ABl. Nr. L 11 vom 17.01.2015, S. 44,
-- 4. und des Übereinkommens über die Übertragung von Beiträgen auf den Einheitlichen Abwicklungsfonds und über die gemeinsame Nutzung dieser Beiträge,
-- 5. und der teilweisen Umsetzung der Richtlinie 2014/17/EU über Wohnimmobilienkreditverträge für Verbraucher und zur Änderung der Richtlinien 2008/48/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010, ABl. Nr. L 60 vom 28.02.2014 S. 34, zuletzt berichtigt durch ABl. Nr. L 246 vom 23.09.2015 S. 11, hinsichtlich der aufsichtsrechtlichen Vorschriften für Kreditinstitute.
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 118/2016, zu den §§ 10, 11, 14, 34a, 46, 56, 58 und 59a, BGBl. I Nr. 117/2015)**
+Durch dieses Bundesgesetz werden
+- 1. die Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 05.06.2015 S. 73, umgesetzt und
+- 2. die erforderlichen Maßnahmen zur Durchsetzung der Verordnung (EU) 2015/847 über die Übermittlung von Angaben bei Geldtransfers und zur Aufhebung der Verordnung (EU) Nr. 1781/2006, ABl. Nr. L 141 vom 05.06.2015 S. 1, geschaffen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40174357","since":"2015-08-15"} -->
