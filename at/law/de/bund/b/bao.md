@@ -714,10 +714,10 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 § 99. Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung zu bestimmen, auf welche Erledigungen der 3. Abschnitt des Zustellgesetzes (Elektronische Zustellung) anzuwenden ist. Ist der 3. Abschnitt des Zustellgesetzes anzuwenden, so gilt § 37 Abs. 2 ZustG nicht, wenn der Empfänger die Zustellung über den Zustelldienst der Abgabenbehörde gegenüber ausgeschlossen hat.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40078617","since":"2006-06-27","amended_by":"BGBl. I Nr. 99/2006"} -->
+<!-- {"label":"§ 101","id":"NOR40189973","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 § 101. (1) Ist eine schriftliche Ausfertigung an mehrere Personen gerichtet, die dieselbe abgabenrechtliche Leistung schulden oder die gemeinsam zu einer Abgabe heranzuziehen sind, und haben diese der Abgabenbehörde keinen gemeinsamen Zustellungsbevollmächtigten bekanntgegeben, so gilt mit der Zustellung einer einzigen Ausfertigung an eine dieser Personen die Zustellung an alle als vollzogen, wenn auf diese Rechtsfolge in der Ausfertigung hingewiesen wird.
-(2) Ist eine schriftliche Ausfertigung an mehrere Personen gerichtet, die zusammen zu veranlagen sind, so gilt mit der Zustellung einer einzigen Ausfertigung an eine dieser Personen die Zustellung an alle als vollzogen.
+(Anm.: Abs. 2 aufgehoben durch Art. 8 Z 1,BGBl. I Nr. 117/2016)
 (3) Schriftliche Ausfertigungen, die in einem Feststellungsverfahren an eine Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit gerichtet sind (§ 191 Abs. 1 lit. a und c), sind einer nach § 81 vertretungsbefugten Person zuzustellen. Mit der Zustellung einer einzigen Ausfertigung an diese Person gilt die Zustellung an alle Mitglieder der Personenvereinigung oder Personengemeinschaft als vollzogen, wenn auf diese Rechtsfolge in der Ausfertigung hingewiesen wird.
 (4) Schriftliche Ausfertigungen, die nach Beendigung einer Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit in einem Feststellungsverfahren (§ 188) an diejenigen ergehen, denen gemeinschaftliche Einkünfte zugeflossen sind (§ 191 Abs. 1 lit. c), sind einer nach § 81 vertretungsbefugten Person zuzustellen. Mit der Zustellung einer einzigen Ausfertigung an diese Person gilt die Zustellung an alle, denen der Bescheid gemeinschaftliche Einkünfte zurechnet, als vollzogen, wenn auf diese Rechtsfolge in der Ausfertigung hingewiesen wird.
 
@@ -971,7 +971,7 @@ verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen Bücher zu füh
 - c) die durch eine gesetzliche Vorschrift zur Führung von dem Wareneingangsbuch im wesentlichen entsprechenden Aufzeichnungen verpflichtet sind.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR40115715","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
+<!-- {"label":"§ 128","id":"NOR40189974","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 § 128. (1) In das Wareneingangsbuch (§ 127) sind alle Waren (einschließlich der Rohstoffe, Halberzeugnisse, Hilfsstoffe und Zutaten) einzutragen, die der Unternehmer zur gewerblichen Weiterveräußerung, sei es in derselben Beschaffenheit, sei es nach vorheriger Bearbeitung oder Verarbeitung, auf eigene oder auf fremde Rechnung erwirbt. Waren, die nach der Art des Betriebes üblicherweise zur gewerblichen Weiterveräußerung erworben werden, sind auch dann einzutragen, wenn sie für betriebsfremde Zwecke verwendet werden.
 (2) Das Wareneingangsbuch muß für die im Abs. 1 bezeichneten Waren folgende Angaben enthalten:
@@ -981,7 +981,7 @@ verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen Bücher zu füh
 - d) Bezeichnung, wobei eine branchenübliche Sammelbezeichnung genügt;
 - e) Preis;
 - f) Hinweis auf die dazugehörigen Belege.
-(3) Die Eintragungen sind in richtiger zeitlicher Reihenfolge vorzunehmen; die Beträge sind monatlich und jährlich zusammenzurechnen. Die Eintragungen sind zeitgerecht im Sinne des § 131 Abs. 1 Z 2 zweiter Unterabsatz, bezogen auf den Zeitpunkt des Bekanntwerdens der eintragungspflichtigen Angaben, vorzunehmen. Gleichzeitig mit der Eintragung ist auf dem Beleg, wenn ein solcher erteilt worden ist, die fortlaufende Nummer, unter der die Ware im Wareneingangsbuch eingetragen ist, zu vermerken.
+(3) Die Eintragungen sind in richtiger zeitlicher Reihenfolge vorzunehmen; die Beträge sind monatlich und jährlich zusammenzurechnen. Die Eintragungen sind zeitgerecht im Sinne des § 131 Abs. 1 Z 2 lit. a, bezogen auf den Zeitpunkt des Bekanntwerdens der eintragungspflichtigen Angaben, vorzunehmen. Gleichzeitig mit der Eintragung ist auf dem Beleg, wenn ein solcher erteilt worden ist, die fortlaufende Nummer, unter der die Ware im Wareneingangsbuch eingetragen ist, zu vermerken.
 (4) Das für die Erhebung der Umsatzsteuer zuständige Finanzamt kann unter Abweichung von den Bestimmungen des § 127 und der Abs. 1 bis 3 für einzelne Fälle Erleichterungen bewilligen, wenn die übrigen Bücher und Aufzeichnungen des gewerblichen Unternehmens die Gewähr für eine leichte Überprüfbarkeit des Wareneinganges bieten.
 
 ## § 130
@@ -1650,13 +1650,14 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 (5) In den Fällen, in denen aufgrund der Bestimmungen des Einkommensteuergesetzes 1988 oder des Umgründungssteuergesetzes über die entstandene Einkommen- oder Körperschaftsteuerschuld abgesprochen, aber die Steuerschuld nicht festgesetzt worden ist, verjährt das Recht auf Festsetzung der genannten Abgaben insoweit jedoch spätestens zehn Jahre nach Ablauf des Jahres, in dem das rückwirkende Ereignis eingetreten ist.
 
 ## § 209a
-<!-- {"label":"§ 209a","id":"NOR40145072","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 209a","id":"NOR40189975","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 § 209a. (1) Einer Abgabenfestsetzung, die in einer Beschwerdevorentscheidung oder in einem Erkenntnis zu erfolgen hat, steht der Eintritt der Verjährung nicht entgegen.
 (2) Hängt eine Abgabenfestsetzung unmittelbar oder mittelbar von der Erledigung einer Beschwerde oder eines in Abgabenvorschriften vorgesehenen Antrages (§ 85) ab, so steht der Abgabenfestsetzung der Eintritt der Verjährung nicht entgegen, wenn die Beschwerde oder der Antrag vor diesem Zeitpunkt, wenn ein Antrag auf Aufhebung gemäß § 299 Abs. 1 vor Ablauf der Jahresfrist des § 302 Abs. 1 oder wenn ein Antrag auf Wiederaufnahme des Verfahrens rechtzeitig im Sinn des § 304 eingebracht wurde.
 (3) Sofern nicht Abs. 1 oder 2 anzuwenden ist, darf in einem an die Stelle eines früheren Bescheides tretenden Abgabenbescheid, soweit für einen Teil der festzusetzenden Abgabe bereits Verjährung eingetreten ist, vom früheren Bescheid nicht abgewichen werden.
 (4) Abgabenerklärungen gelten als Anträge im Sinn des Abs. 2, wenn die nach Eintritt der Verjährung vorzunehmende Abgabenfestsetzung zu einer Gutschrift führen würde.
 (5) Soweit die Verjährung der Festsetzung einer Abgabe in einem Erkenntnis (§ 279) nicht entgegenstehen würde, steht sie auch nicht der Abgabenfestsetzung in dem Bescheid der Abgabenbehörde entgegen, der den gemäß § 278 oder § 300 aufgehobenen Bescheid ersetzt, wenn dieser Bescheid binnen einem Jahr ab Bekanntgabe (§ 97) des aufhebenden Beschlusses bzw. innerhalb der Frist des § 300 Abs. 1 lit. b ergeht.
+(6) Wird eine Bescheidbeschwerde oder ein Vorlageantrag nach Eintritt der Verjährung gemäß § 209 Abs. 3 erster Satz zurückgenommen, so steht der Eintritt der Verjährung der Festsetzung einer Abgabe, soweit sie hinterzogen ist, nicht entgegen, wenn diese Festsetzung innerhalb eines Jahres ab Zurücknahme der Bescheidbeschwerde oder des Vorlageantrages erfolgt.
 
 ## § 210
 <!-- {"label":"§ 210","id":"NOR40013957","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -2320,12 +2321,12 @@ so ist der angefochtene Bescheid nach jeder Richtung abzuändern, aufzuheben ode
 (4) Wird die mündliche Verhandlung nicht vertagt, so schließt sie mit der Verkündung der Entscheidung über die Beschwerde, die jedoch immer auch zugestellt werden muss, oder mit der Verkündung des Beschlusses, dass die Entscheidung der schriftlichen Ausfertigung vorbehalten bleibt. Die Verkündung obliegt dem Senatsvorsitzenden.
 
 ## § 278
-<!-- {"label":"§ 278","id":"NOR40145111","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 278","id":"NOR40189976","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **18. Erkenntnisse und Beschlüsse**
 § 278. (1) Ist die Bescheidbeschwerde mit Beschluss des Verwaltungsgerichtes
 - a) weder als unzulässig oder nicht rechtzeitig eingebracht zurückzuweisen (§ 260) noch
-- b) als zurückgenommen (§ 85 Abs. 2, § 86a Abs. 1) oder als gegenstandlos (§ 256 Abs. 3, § 261) zu erklären,
+- b) als zurückgenommen (§ 85 Abs. 2, § 86a Abs. 1) oder als gegenstandslos (§ 256 Abs. 3, § 261) zu erklären,
 so kann das Verwaltungsgericht mit Beschluss die Beschwerde durch Aufhebung des angefochtenen Bescheides und allfälliger Beschwerdevorentscheidungen unter Zurückverweisung der Sache an die Abgabenbehörde erledigen, wenn Ermittlungen (§ 115 Abs. 1) unterlassen wurden, bei deren Durchführung ein anders lautender Bescheid hätte erlassen werden oder eine Bescheiderteilung hätte unterbleiben können. Eine solche Aufhebung ist unzulässig, wenn die Feststellung des maßgeblichen Sachverhaltes durch das Verwaltungsgericht selbst im Interesse der Raschheit gelegen oder mit einer erheblichen Kostenersparnis verbunden ist.
 (2) Durch die Aufhebung des angefochtenen Bescheides tritt das Verfahren in die Lage zurück, in der es sich vor Erlassung dieses Bescheides befunden hat.
 (3) Im weiteren Verfahren sind die Abgabenbehörden an die für die Aufhebung maßgebliche, im aufhebenden Beschluss dargelegte Rechtsanschauung gebunden. Dies gilt auch dann, wenn der Beschluss einen kürzeren Zeitraum als der spätere Bescheid umfasst.
@@ -2367,7 +2368,7 @@ so kann das Verwaltungsgericht mit Beschluss die Beschwerde durch Aufhebung des 
 § 282. Die Abgabenbehörden sind verpflichtet, in dem betreffenden Fall mit den ihnen zu Gebote stehenden rechtlichen Mitteln unverzüglich den der Rechtsanschauung des Verwaltungsgerichtes entsprechenden Rechtszustand herzustellen.
 
 ## § 283
-<!-- {"label":"§ 283","id":"NOR40145117","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 283","id":"NOR40189977","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **20. Maßnahmenbeschwerde**
 § 283. (1) Gegen die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt durch Abgabenbehörden kann wegen Rechtswidrigkeit Beschwerde (Maßnahmenbeschwerde) erheben, wer durch sie in seinen Rechten verletzt zu sein behauptet.
@@ -2386,7 +2387,7 @@ so kann das Verwaltungsgericht mit Beschluss die Beschwerde durch Aufhebung des 
 (5) Dauert der für rechtswidrig erklärte Verwaltungsakt noch an, so hat die belangte Behörde unverzüglich den dem Erkenntnis entsprechenden Rechtszustand herzustellen.
 (6) Partei im Beschwerdeverfahren ist auch die belangte Behörde.
 (7) Sinngemäß sind anzuwenden:
-- a) § 245 Abs. 1 erster Satz, 3, 4 und 5 (Frist),
+- a) § 245 Abs. 3, 4 und 5 (Frist),
 - b) § 256 Abs. 1 und 3 (Zurücknahme der Beschwerde),
 - c) § 260 Abs. 1 (Unzulässigkeit, nicht fristgerechte Einbringung),
 - d) § 265 Abs. 4 und 6 (Verständigungspflichten),
@@ -2536,6 +2537,12 @@ gerichtet ist, als nicht zulässig zurückgewiesen, weil das Dokument kein Besch
 - b) die Gründe, auf die sich die behauptete Unrichtigkeit stützt.
 (2) Mit dem aufhebenden Bescheid ist der den aufgehobenen Bescheid ersetzende Bescheid zu verbinden. Dies gilt nur, wenn dieselbe Abgabenbehörde zur Erlassung beider Bescheide zuständig ist.
 (3) Durch die Aufhebung des aufhebenden Bescheides (Abs. 1) tritt das Verfahren in die Lage zurück, in der es sich vor der Aufhebung (Abs. 1) befunden hat.
+
+## § 299a
+<!-- {"label":"§ 299a","id":"NOR40189986","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
+
+§ 299a. Für Landes- und Gemeindeabgaben gilt Folgendes:
+Abgabenbehörden im Sinn des § 299 im Anwendungsbereich des § 288 sind nur Abgabenbehörden erster Instanz.
 
 ## § 300
 <!-- {"label":"§ 300","id":"NOR40145132","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -2718,7 +2725,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40185996","since":"2016-08-02","amended_by":"BGBl. I Nr. 77/2016"} -->
+<!-- {"label":"§ 323","id":"NOR40189984","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -2776,6 +2783,7 @@ Die §§ 212 Abs. 2 und 212a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr
 (48) § 45 Abs. 1a in der Fassung BGBl. I Nr. 77/2016 ist auf gesellige und gesellschaftliche Veranstaltungen anzuwenden, die ab 1. Jänner 2016 stattfinden.
 (49) § 131 Abs. 4 Z 1, § 131b Abs. 3 und § 132b, jeweils in der Fassung BGBl. I Nr. 77/2016, treten mit 1. Jänner 2016 in Kraft.
 (50) § 131b Abs. 2, 4 und 5, jeweils in der Fassung BGBl. I Nr. 77/2016, treten mit 1. Juli 2016 in Kraft.
+(51) Die §§ 264 Abs. 6 und 7, 272 Abs. 4, 280 Abs. 1 und 2, 283 Abs. 2, 291, 292 und 300, jeweils in der Fassung des Bundesgesetzes, BGBl. I Nr. 117/2016, treten mit 1. Jänner 2017 in Kraft.
 
 ## § 323a
 <!-- {"label":"§ 323a","id":"NOR40118966","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
