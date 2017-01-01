@@ -634,6 +634,16 @@ der Entscheidung eines Gerichts oder einer Verwaltungsbehörde dieses EU-Mitglie
 **Anerkennung und Gleichbehandlung der Entscheidung eines anderen EU-Mitgliedstaats oder EWR-Staats**
 § 52. Liegt kein Grund für die Ablehnung der Zustellung (§ 58) oder der Vollstreckung (§ 54) einer Entscheidung vor, um die ein anderer EU-Mitgliedstaat oder EWR-Staat ersucht hat, ist die Entscheidung als solche anzuerkennen und wie eine inländische verwaltungsbehördliche oder gerichtliche Strafentscheidung zu behandeln.
 
+## § 53
+<!-- {"label":"§ 53","id":"NOR40190487","since":"2017-01-01","amended_by":"BGBl. I Nr. 30/2017"} -->
+
+**Weiterleitung bei Unzuständigkeit**
+§ 53. (1) Eine zur Zustellung oder Vollstreckung übermittelte Entscheidung ist von Amts wegen von der Behörde, die sie erhalten hat, unverzüglich dem gemäß § 40 Abs. 4 örtlich zuständigen Amt der Landesregierung zu übermitteln, wenn die Entscheidung erging
+- 1. an eine inländische Verwaltungsbehörde oder an ein inländisches Gericht, die oder das für die Zustellung oder Vollstreckung selbst nicht zuständig ist oder
+- 2. an ein Amt der Landesregierung, das nach § 40 Abs. 4 örtlich nicht zuständig ist.
+Das gemäß § 40 Abs. 4 örtlich zuständige Amt der Landesregierung hat nach § 56 bzw. nach § 59 oder § 65 vorzugehen.
+(2) Inländische Verwaltungsbehörden und Gerichte, die direkt um Zustellung bzw. Vollstreckung einer Entscheidung ersucht wurden und die dafür zuständig sind, haben nach § 55 und dem zweiten Unterabschnitt bzw. nach §§ 54, 55, dem dritten und vierten Unterabschnitt vorzugehen.
+
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40181741","since":"2017-01-01"} -->
 
@@ -738,6 +748,16 @@ der Entscheidung eines Gerichts oder einer Verwaltungsbehörde dieses EU-Mitglie
 
 **Anzuwendendes Verfahrensrecht**
 § 66. Auf das Verfahren der Vollstreckung gerichtlicher Entscheidungen anderer EU-Mitgliedstaaten oder EWR-Staaten sind die §§ 53d, 53f, 53h und 53j des Bundesgesetzes über die justizielle Zusammenarbeit in Strafsachen mit den Mitgliedstaaten der Europäischen Union (EU-JZG), BGBl I Nr. 36/2004, sowie das Gerichtliche Einbringungsgesetz 1962 (GEG 1962), BGBl Nr. 288/1962, anzuwenden.
+
+## § 67
+<!-- {"label":"§ 67","id":"NOR40190488","since":"2017-01-01","amended_by":"BGBl. I Nr. 30/2017"} -->
+
+**Aufschub der Vollstreckung**
+§ 67. Das gemäß § 53 Abs. 2 oder § 65 zuständige Landesgericht hat die Vollstreckung aufzuschieben,
+- 1. sobald ihm bekannt wird, dass die der Vollstreckung unterliegende Entscheidung der Behörde des anderen EU-Mitgliedstaats oder EWR-Staats in diesem angefochten wird;
+- 2. solange über eine gemäß § 53d Abs. 4 EU-JZG erhobene Beschwerde nicht rechtskräftig entschieden wurde;
+- 3. für die Dauer der vom Gericht für erforderlich erachteten, auf seine Kosten anzufertigenden Übersetzung der Entscheidung;
+- 4. bis zum Einlangen der von der Behörde des Entscheidungsstaates begehrten ergänzenden Informationen.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40181755","since":"2017-01-01"} -->
