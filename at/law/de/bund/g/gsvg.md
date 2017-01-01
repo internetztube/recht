@@ -487,7 +487,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 24. Die Mittel der Kranken- und Pensionsversicherung sind durch Beiträge der Versicherten, in der Pensionsversicherung auch durch einen Beitrag des Bundes aufzubringen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40178450","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 25","id":"NOR40190640","since":"2017-01-01","amended_by":"BGBl. I Nr. 29/2017"} -->
 
 **Beitragsgrundlage**
 § 25. (1) Für die Ermittlung der Beitragsgrundlage für Pflichtversicherte gemäß § 2 Abs. 1 sind, soweit im folgenden nichts anderes bestimmt wird, die im jeweiligen Kalenderjahr auf einen Kalendermonat der Erwerbstätigkeit im Durchschnitt entfallenden Einkünfte aus einer oder mehreren Erwerbstätigkeiten, die der Pflichtversicherung nach diesem Bundesgesetz, unbeschadet einer Ausnahme gemäß § 4 Abs. 1 Z 5, unterliegen, heranzuziehen; als Einkünfte gelten die Einkünfte im Sinne des Einkommensteuergesetzes 1988. Als Einkünfte aus einer die Pflichtversicherung begründenden Erwerbstätigkeit gelten auch die Einkünfte als Geschäftsführer und die Einkünfte des zu einem Geschäftsführer bestellten Gesellschafters der Gesellschaft mit beschränkter Haftung.
@@ -557,7 +557,7 @@ gemäß BGBl. II Nr. 417/2015 für 2016: 1 735,06 €
 gemäß BGBl. II Nr. 391/2016 für2017: 1 776,70 €)
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40174389","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"§ 27","id":"NOR40190643","since":"2017-01-01","amended_by":"BGBl. I Nr. 29/2017"} -->
 
 **Beiträge zur Pflichtversicherung**
 § 27. (1) Die Pflichtversicherten nach § 2 Abs. 1 haben für die Dauer der Pflichtversicherung
@@ -642,7 +642,7 @@ Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels d
 (4) Die Weiterversicherten haben für die Dauer der Versicherung einen Beitrag zu entrichten, der mit dem für die Pflichtversicherten geltenden Beitragssatz zu bemessen ist.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40146858","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+<!-- {"label":"§ 31","id":"NOR40190635","since":"2017-01-01","amended_by":"BGBl. I Nr. 26/2017"} -->
 
 **Beiträge zur Zusatzversicherung in der Krankenversicherung**
 § 31. (1) Versicherte, die gemäß § 9 eine Zusatzversicherung abgeschlossen haben, haben für die Dauer dieser Versicherung den Beitrag nach Maßgabe des Abs. 2 zu entrichten.
@@ -708,7 +708,7 @@ des jeweiligen Beitrages des Pflichtversicherten. Hierbei sind für pflichtversi
 § 34b. Der Bund leistet in den Geschäftsjahren 1996 und 1997 zur Tragung des Verwaltungs- und Verrechnungsaufwandes des Versicherungsträgers als Pensionsversicherungsträger mit Ausnahme der Vergütungen an Sozialversicherungsträger einen Beitrag in der Höhe des Verwaltungs- und Verrechnungsaufwandes des Jahres 1995 mit Ausnahme der Vergütungen an Sozialversicherungsträger. Unterschreitet der tatsächliche Verwaltungs- und Verrechnungsaufwand des Versicherungsträgers als Pensionsversicherungsträger im betreffenden Geschäftsjahr den für ihn geltenden Betrag, so leistet der Bund den Zuschuß in der Höhe des tatsächlichen Aufwandes.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40178455","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 35","id":"NOR40178454","since":"2017-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Fälligkeit und Einzahlung der Beiträge; Verzugszinsen**
 § 35. (1) Die Beiträge sind, sofern im folgenden nichts anderes bestimmt wird, mit dem Ablauf des Kalendermonates fällig, für den sie zu leisten sind. Der Beitragsschuldner hat auf seine Gefahr und Kosten die Beiträge an den Versicherungsträger unaufgefordert einzuzahlen. Sie bilden mit den Beiträgen zur Unfallversicherung eine einheitliche Schuld. Soweit der Versicherungsträger Beiträge für die Allgemeine Unfallversicherungsanstalt (§ 250) einhebt, wird er auch dann als deren Vertreter tätig, wenn er alle Beitragsforderungen in einem Betrag geltend macht. Dies gilt auch für die Einhebung von Verzugszinsen, sonstigen Nebengebühren (§ 37 Abs. 2), Gerichts- und Justizverwaltungsgebühren sowie im Verfahren vor Gerichten und Verwaltungsbehörden. Solange nicht alle Beitragsschulden abgestattet sind, werden Zahlungen anteilsmäßig und auf die Beitragsschuld für den jeweils ältesten Beitragszeitraum angerechnet.
@@ -1711,7 +1711,7 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 (2) Die Anspruchsberechtigung auf Krankengeld nach Abs. 1 entsteht nach Ablauf von sechs Monaten ab Beginn der Zusatzversicherung. Das Erfordernis der Erfüllung der Wartezeit entfällt, wenn Krankengeld infolge eines Arbeitsunfalles, der nach dem Antrag auf Zusatzversicherung eingetreten ist, gebührt. Bei Feststellung der Anspruchsberechtigung hat eine Unterbrechung der Zusatzversicherung wegen einer Ausnahme von der Pflichtversicherung in der Krankenversicherung in der Dauer von weniger als 12 Monaten außer Betracht zu bleiben. Die Anspruchsberechtigung auf Krankengeld endet mit dem Ende der Zusatzversicherung.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40146867","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+<!-- {"label":"§ 106","id":"NOR40190636","since":"2017-01-01","amended_by":"BGBl. I Nr. 26/2017"} -->
 
 **Krankengeld**
 § 106. (1) Bei Arbeitsunfähigkeit infolge Krankheit, wenn und solange der Versicherte infolge Krankheit nicht oder nur mit Gefahr der Verschlechterung seines Zustandes oder der Erkrankung seiner bisherigen Erwerbstätigkeit nachgehen kann, gebührt vom vierten Tag der Arbeitsunfähigkeit an ein tägliches Krankengeld.
@@ -2157,7 +2157,7 @@ Dabei sind Versicherungsmonate nach § 3 Abs. 3 Z 1 und 2 als Pflichtversicherun
 (6) Die §§ 163 bis 168 sind anzuwenden.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR40125185","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 132","id":"NOR40172571","since":"2017-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
 
 **Erwerbsunfähigkeitspension**
 § 132. (1) Anspruch auf Erwerbsunfähigkeitspension hat der (die) Versicherte, wenn
@@ -2173,7 +2173,7 @@ Dabei sind Versicherungsmonate nach § 3 Abs. 3 Z 1 und 2 als Pflichtversicherun
 - 4. er zu dieser Erwerbstätigkeit durch die Rehabilitation in der Unfallversicherung nach dem Allgemeinen Sozialversicherungsgesetz oder in der Pensionsversicherung nach diesem Bundesgesetz befähigt wurde.
 Für die Feststellung des Eintrittes des Versicherungsfalles gilt § 113 Abs. 1 Z. 2 entsprechend.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 132/2005)
-(5) Bezieht eine Person, die Anspruch auf Erwerbsunfähigkeitspension hat, in einem Kalendermonat ein Erwerbseinkommen (§ 60), das den Betrag gemäß § 5 Abs. 2 Z 2 des Allgemeinen Sozialversicherungsgesetzes übersteigt, so wandelt sich der Anspruch auf die gemäß § 139 ermittelte Pension für diesen Kalendermonat in einen Anspruch auf Teilpension.
+(5) Bezieht eine Person, die Anspruch auf Erwerbsunfähigkeitspension hat, in einem Kalendermonat ein Erwerbseinkommen (§ 60), das den Betrag gemäß § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes übersteigt, so wandelt sich der Anspruch auf die gemäß § 139 ermittelte Pension für diesen Kalendermonat in einen Anspruch auf Teilpension.
 (6) Die Höhe der Teilpension wird wie folgt ermittelt:
 - 1. Zunächst ist das Gesamteinkommen zu ermitteln, das ist die Summe aus der gemäß § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelten Pension und dem Erwerbseinkommen.
 - 2. Die Teilpension gebührt in Höhe der gemäß § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelten Pension, wenn das Gesamteinkommen 897,58 € (Anm. 1) nicht übersteigt; andernfalls ist die gemäß § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelte Pension um einen Anrechnungsbetrag zu vermindern.
@@ -2189,24 +2189,36 @@ An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter 
 - 2. bei jeder Neuaufnahme einer Erwerbstätigkeit;
 - 3. auf besonderen Antrag des Pensionisten.
 (________________
-Anm. 1: gemäß BGBl. II Nr. 446/2010 für 2011: 1 049,65 €
-gemäß BGBl. II Nr. 532/2011 für 2012: 1 077,99 €
-gemäß BGBl. II Nr. 359/2012 für 2013: 1 108,17 €
-gemäß BGBl. II Nr. 7/2013 für 2014: 1 134,777 €
-gemäß BGBl. II Nr. 450/2014 für 2015: 1 154,06 €
-gemäß BGBl. II Nr. 450/2015 für 2016: 1 167,91 €
-Anm. 2: für 2011: 1 574,52 €
-für 2012: 1 617,03 €
-für 2013: 1 662,31 €
-für 2014: 1 702,21 €
-für 2015: 1 731,15 €
-für 2016: 1 751,92 €
-Anm. 3: für 2011: 2 099,29 €
-für 2012: 2 155,97 €
-für 2013: 2 216,34 €
-für 2014: 2 269,53 €
-für 2015: 2 308,11 €)
-für 2016: 2 335,81 €
+Anm. 1: gemäß BGBl. II Nr. 391/2016 für 2017: 1 177,25 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 1 196,09 €
+gemäß BGBl. II Nr. 329/2018, für 2019: 1 220,01 €
+gemäß BGBl. II Nr. 348/2019 für 2020: 1 241,97 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 1 260,60 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 1 283,29 €
+gemäß BGBl. II Nr. 459/2023 für 2023: 1 357,72 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 1 489,42 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 1 557,93 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 1 599,99 €
+Anm. 2: für 2017: 1 765,94 €
+für 2018: 1 794,20 €
+für 2019: 1 830,08 €
+für 2020: 1 863,02 €
+für 2021: 1 890,97 €
+für 2022: 1 925,01 €
+für 2023: 2 036,66 €
+für 2024: 2 234,22 €
+für 2025: 2 336,99 €
+für 2026: 2 400,09 €
+Anm. 3: für 2017: 2 354,50 €
+für 2018: 2 392,17 €
+für 2019: 2 440,01 €
+für 2020: 2 483,93 €
+für 2021: 2 521,19 €
+für 2022: 2 566,57 €
+für 2022: 2 715,43 €
+für 2024: 2 978,83 €
+für 2025: 3 115,86 €
+für 2026: 3 199,99 €)
 
 ## § 133
 <!-- {"label":"§ 133","id":"NOR40178469","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
@@ -2503,7 +2515,7 @@ für 2018: 59,00 €
 für 2019: 60,00 €)
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40120898","since":"2010-09-01","amended_by":"BGBl. I Nr. 63/2010"} -->
+<!-- {"label":"§ 150","id":"NOR40190641","since":"2017-01-01","amended_by":"BGBl. I Nr. 29/2017"} -->
 
 Richtsätze
 § 150. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
@@ -3061,7 +3073,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 § 194a. Der Versicherungsträger hat in Verwaltungssachen auf Antrag mit Bescheid festzustellen, ob die in § 2 Abs. 1 Z 4 erster Satz genannten Voraussetzungen vorliegen. Dabei darf das Vorliegen der Pflichtversicherung gemäß § 4 Abs. 4 ASVG als Vorfrage nicht beurteilt werden. Der Versicherungsträger hat vielmehr die Einleitung des Verfahrens beim zuständigen Krankenversicherungsträger zu beantragen und das eigene Verfahren bis zur Rechtskraft der Entscheidung im Verwaltungsverfahren auszusetzen (zu unterbrechen). Der zuständige Krankenversicherungsträger hat binnen einem Monat ab Zustellung des Antrages des Versicherungsträgers zu entscheiden, widrigenfalls der Versicherungsträger über die Vorfrage selbst zu entscheiden hat. Die Entscheidung über die Vorfrage ist für den darüber als Hauptfrage zur Entscheidung zuständigen Krankenversicherungträger solange bindend, als er nicht selbst einen Bescheid erläßt (§ 10 Abs. 1a ASVG).
 
 ## § 195
-<!-- {"label":"§ 195","id":"NOR40088273","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
+<!-- {"label":"§ 195","id":"NOR40178473","since":"2017-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **VIERTER TEIL**
 **Aufbau der Verwaltung**
@@ -3233,7 +3245,7 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 (6) Beschließt die Generalversammlung ungeachtet eines Antrages der Kontrollversammlung auf Verfolgung von Ansprüchen gegen Mitglieder des Vorstandes von einer Verfolgung abzusehen, so hat die Kontrollversammlung hievon die Aufsichtsbehörde in Kenntnis zu setzen. Diese kann in einem solchen Fall auf Antrag der Kontrollversammlung deren Vorsitzenden beauftragen, die Verfolgung namens des Versicherungsträgers einzuleiten.
 
 ## § 210
-<!-- {"label":"§ 210","id":"NOR40150971","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
+<!-- {"label":"§ 210","id":"NOR40190637","since":"2017-01-01"} -->
 
 **Zustimmung der Kontrollversammlung**
 § 210. (1) In folgenden Angelegenheiten bedürfen Beschlüsse des Vorstandes zu ihrer Wirksamkeit der Zustimmung der Kontrollversammlung:
