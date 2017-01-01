@@ -44,7 +44,7 @@ soweit wie möglich sicherstellt.
 (3) Ausgenommen von den Bestimmungen in Abs. 1 und 2 sind Emissionen von Luftschadstoffen, die durch eine luftreinhalterechtliche Genehmigung gedeckt sind oder bei ordnungsgemäßer landwirtschaftlicher Bewirtschaftung entstehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40151690","since":"2013-06-19","amended_by":"BGBl. I Nr. 97/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40191869","since":"2017-01-01","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Verbrennen von Materialien außerhalb von Anlagen**
 § 3. (1) Sowohl das punktuelle als auch das flächenhafte Verbrennen von Materialien außerhalb dafür bestimmter Anlagen ist verboten.
@@ -53,8 +53,9 @@ soweit wie möglich sicherstellt.
 - 1. das Verbrennen im Freien im Rahmen von Übungen zur Brand- und Katastrophenbekämpfung des Bundesheeres und der Feuerwehren sowie der von den Feuerwehren durchgeführten Selbstschutzausbildung von Zivilpersonen,
 - 2. Lagerfeuer,
 - 3. Grillfeuer,
-- 4. das Abflammen im Sinne des § 1a Abs. 5 im Rahmen der integrierten Produktion bzw. biologischen Wirtschaftsweise und
-- 5. das punktuelle Verbrennen von geschwendetem Material in schwer zugänglichen alpinen Lagen zur Verhinderung der Verbuschung.
+- 4. das Abflammen im Sinne des § 1a Abs. 5 im Rahmen der integrierten Produktion bzw. biologischen Wirtschaftsweise,
+- 5. das punktuelle Verbrennen von geschwendetem Material in schwer zugänglichen alpinen Lagen zur Verhinderung der Verbuschung und
+- 6. das punktuelle Verbrennen biogener Materialien, die auf Grund von Windwurf oder Schneedruck die Nutzbarkeit von Weideflächen, Hut- oder Dauerweiden oder Lärchenwiesen in schwer zugänglichen alpinen Lagen über 1.100 Höhenmetern beeinträchtigen.
 (4) Der Landeshauptmann kann mit Verordnung zeitliche und räumliche Ausnahmen vom Verbot des Verbrennens biogener Materialien für
 - 1. das Verbrennen von schädlings- und krankheitsbefallenen Materialien, wenn dies zur wirksamen Bekämpfung von Schädlingen und Krankheiten unbedingt erforderlich und keine andere ökologisch verträgliche Methode anwendbar ist,
 - 2. das Räuchern im Obst- und Weingartenbereich als Maßnahme des Frostschutzes,
