@@ -423,11 +423,11 @@ Der Pflicht zur Richtigstellung nach Z 1 unterliegen nur solche Daten, deren Ric
 durch Bundesgesetz nicht anderes bestimmt ist.
 
 ## Art. 2 § 28
-<!-- {"label":"Art. 2 § 28","id":"NOR40113737","since":"2010-01-01","amended_by":"BGBl. I Nr. 133/2009"} -->
+<!-- {"label":"Art. 2 § 28","id":"NOR40175747","since":"2017-01-01","amended_by":"BGBl. I Nr. 132/2015"} -->
 
 **Widerspruchsrecht**
 § 28. (1) Sofern die Verwendung von Daten nicht gesetzlich vorgesehen ist, hat jeder Betroffene das Recht, gegen die Verwendung seiner Daten wegen Verletzung überwiegender schutzwürdiger Geheimhaltungsinteressen, die sich aus seiner besonderen Situation ergeben, beim Auftraggeber der Datenanwendung Widerspruch zu erheben. Der Auftraggeber hat bei Vorliegen dieser Voraussetzungen die Daten des Betroffenen binnen acht Wochen aus seiner Datenanwendung zu löschen und allfällige Übermittlungen zu unterlassen.
-(2) Gegen eine nicht gesetzlich angeordnete Aufnahme in eine öffentlich zugängliche Datenanwendung kann der Betroffene jederzeit auch ohne Begründung seines Begehrens Widerspruch erheben. Die Daten sind binnen acht Wochen zu löschen.
+(Anm.: Abs. 2 aufgehoben durch VfGH, BGBl. I Nr. 132/2015)
 (3) § 27 Abs. 4 bis 6 gelten auch in den Fällen der Abs. 1 und 2.
 
 ## Art. 2 § 29
