@@ -402,12 +402,12 @@ Bis zur Herstellung des gesetzmäßigen Zustands darf das Schieß- und Sprengmit
 § 22. Besitz und Erwerb von Sprengmitteln sind nur auf Grund einer behördlichen Bewilligung erlaubt. Die Bewilligung wird durch Ausstellung eines Sprengmittelscheines durch die Behörde erteilt. Der Sprengmittelschein hat für natürliche Personen inhaltlich dem Muster der Anlage A, für juristische Personen und eingetragene Personengesellschaften inhaltlich dem Muster der Anlage B zu entsprechen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40112207","since":"2010-01-01"} -->
+<!-- {"label":"§ 23","id":"NOR40189720","since":"2017-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Besitz und Erwerb von Schießmitteln**
 § 23. (1) Besitz und Erwerb von Schießmitteln sind grundsätzlich nur aufgrund einer behördlichen Bewilligung erlaubt. Die Bewilligung wird durch Ausstellung eines Schießmittelscheins durch die Behörde erteilt. Der Schießmittelschein hat für natürliche Personen inhaltlich dem Muster der Anlage C, für juristische Personen und eingetragene Personengesellschaften inhaltlich dem Muster der Anlage D zu entsprechen.
 (2) Eine Bewilligung gemäß Abs. 1 ist nicht erforderlich für
-- 1. den Besitz und Erwerb einer zehn Kilogramm Schießmittel nicht übersteigenden Menge,
+(Anm.: Z 1 entfällt durch die BGBl. I Nr. 120/2016)
 - 2. Inhaber eines Waffenpasses, einer Waffenbesitzkarte oder einer Jagdkarte,
 - 3. traditionelle Schützenvereinigungen und ihre Mitglieder,
 - 4. Sportschützenvereinigungen und ihre Mitglieder oder
@@ -712,11 +712,11 @@ ist vom ordentlichen Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geld
 (3) Gemäß Abs. 2 übergebene oder auf Grund der Bekanntgabe sichergestellte Schieß- und Sprengmittel gelten als verfallen. § 42 Abs. 3 gilt mit der Maßgabe, dass keine Entschädigung gebührt, wenn sie demjenigen zustehen würde, der das tatbestandsmäßige Verhalten verwirklicht hat oder an diesem beteiligt war.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40175980","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
+<!-- {"label":"§ 44","id":"NOR40189721","since":"2017-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Verwaltungsübertretungen**
 § 44. (1) Wer entgegen diesem Bundesgesetz oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung
-- 1. unbefugt Schießmittel herstellt besitzt oder überlässt,
+- 1. unbefugt Schießmittel herstellt, besitzt oder überlässt,
 - 2. die Bestellung und Anzeige oder die Meldung des Ausscheidens eines Verantwortlichen für die Herstellung (§ 16), eines Verantwortlichen für den Handel (§ 21), eines Beauftragten für Schieß- und Sprengmittel (§ 27) nicht vornimmt,
 - 3. eine beabsichtigte Auflösung oder Änderung des Sitzes nicht fristgerecht meldet (§ 27 Abs. 4),
 - 4. nicht fristgerecht die Meldung gemäß § 6 Abs. 1 erstattet,
@@ -755,7 +755,7 @@ begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, 
 § 47a. Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40175982","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
+<!-- {"label":"§ 48","id":"NOR40189723","since":"2017-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Übergangsbestimmungen**
 § 48. (1) Die vor dem Inkrafttreten dieses Bundesgesetzes erteilten Bewilligungen gelten als Bewilligungen nach diesem Bundesgesetz.
@@ -765,6 +765,11 @@ begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, 
 (5) Bewilligungen für Lager, die vor dem Inkrafttreten dieses Bundesgesetzes erteilt wurden, dürfen nur geändert werden, wenn die Änderungen den in der Verordnung (§ 35 Abs. 2) des Bundesministers für Inneres festgelegten Sicherheitsstandards entsprechen.
 (6) Bis zum Inkrafttreten einer Verordnung des Bundesministers für Inneres gemäß des § 35 Abs. 2 und 3 sind die Regelungen der Schieß- und Sprengmittelmonopolsverordnung, BGBl. Nr. 204/1935, zuletzt geändert durch BGBl. I Nr. 113/2006, für die Bewilligungen neuer Lager und Änderungen bestehender Lager anzuwenden.
 (7) Sprengmittel, die nach der Sprengmittelverordnung, BGBl. II Nr. 27/2001, geändert durch die Verordnung BGBl. II Nr. 303/2011, vor dem 1. April 2016 in Verkehr gebracht wurden, dürfen weiterhin auf dem Markt bereitgestellt oder verwendet werden. Für sie gelten die Bestimmungen dieses Bundesgesetzes.
+(8) Personen, die mit Ablauf des 31. Dezember 2016 Schießmittel rechtmäßig besessen haben, dürfen bis zum Ablauf des 30. Juni 2017
+- 1. diese Schießmittel verbrauchen,
+- 2. diese Schießmittel anderen Personen überlassen, soweit diese Person die betreffende Menge an Schießmitteln rechtmäßig besitzen darf oder
+- 3. für diese Schießmittel einen Schießmittelschein gemäß § 24 beantragen; diesfalls dürfen diese Schießmittel bis zur rechtskräftigen Entscheidung über diesen Antrag besessen werden.
+Ab dem 1. Juli 2017 ist der Erwerb und Besitz von Schießmitteln – unbeschadet der Bestimmungen § 23 Abs. 2 Z 2 bis 5 und § 48 Abs. 8 Z 3 – ohne behördliche Bewilligung verboten.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40175983","since":"2016-04-01","amended_by":"BGBl. I Nr. 136/2015"} -->
