@@ -872,10 +872,11 @@ festzulegen. In der Verordnung kann auch angeordnet werden, dass diese Unterlage
 (3) Ein schriftlicher Widerruf der Zustimmung gemäß Abs. 1 ist jederzeit möglich. In diesem Fall dürfen diese Daten für neue Verwendungszwecke ab dem Zeitpunkt des Widerrufs nicht mehr herangezogen werden.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40070596","since":"2005-12-01","amended_by":"BGBl. I Nr. 127/2005"} -->
+<!-- {"label":"§ 67","id":"NOR40189184","since":"2017-01-01","amended_by":"BGBl. I Nr. 112/2016"} -->
 
-**Verbot der Erhebung und Verwendung von Daten aus genetischen Analysen für bestimmte Zwecke**
-§ 67. Arbeitgebern und Versicherern einschließlich deren Beauftragten und Mitarbeitern ist es verboten, Ergebnisse von genetischen Analysen von ihren Arbeitnehmern, Arbeitsuchenden oder Versicherungsnehmern oder Versicherungswerbern zu erheben, zu verlangen, anzunehmen oder sonst zu verwerten. Von diesem Verbot sind auch das Verlangen nach Abgabe und die Annahme von Körpersubstanz für genanalytische Zwecke umfasst.
+**Verbot der Verwendung von Daten aus genetischen Analysen für bestimmte Zwecke**
+§ 67. (1) Arbeitgebern und Versicherern einschließlich deren Beauftragten und Mitarbeitern ist es verboten, Ergebnisse aus genetischen Analysen von Arbeitnehmern, Arbeitsuchenden oder Versicherungsnehmern oder Versicherungswerbern zu erheben, zu verlangen, anzunehmen oder sonst zu verwerten. Von diesem Verbot sind auch das Verlangen nach Abgabe und die Annahme von Körpersubstanz für genanalytische Zwecke umfasst.
+(2) Abs. 1 1. Satz gilt nicht für Versicherer einschließlich deren Beauftragte und Mitarbeiter, soweit es sich um Ergebnisse aus genetischen Analysen des Typs 1 von Versicherungsnehmern oder Versicherungswerbern handelt, und daraus keine Rückschlüsse auf Ergebnisse aus genetischen Analysen des Typs 2, 3 oder 4 möglich sind.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40070598","since":"2005-12-01","amended_by":"BGBl. I Nr. 127/2005"} -->
