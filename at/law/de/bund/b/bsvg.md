@@ -555,6 +555,28 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 § 24c. (1) Pflichtversicherte, deren Beitragsgrundlage auf Grund einer Beitragsgrundlagenoption nach § 23 Abs. 1a gebildet wird, haben einen Zusatzbeitrag im Ausmaß von 3% der Summe der von ihnen zu entrichtenden Beiträge zu leisten.
 (2) Alle für die Beiträge zur Pflichtversicherung geltenden Rechtsvorschriften sind auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
 
+## § 24d
+<!-- {"label":"§ 24d","id":"NOR40174420","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
+
+**Rückerstattung von Beiträgen**
+§ 24d. (1) BetriebsführerInnen, die der Vollversicherung nach diesem Bundesgesetz unterliegen, haben unter folgenden Voraussetzungen Anspruch auf teilweise Rückerstattung der von ihnen für die nach § 2 Abs. 1 pflichtversicherten Personen zu leistenden Sozialversicherungsbeiträge, wenn deren Einheitswert infolge der sozialversicherungsrechtlichen Wirksamkeit der Hauptfeststellung 2014/2015 (1. Jänner 2017) im Vergleich zum Monat Dezember 2016 eine Steigerung von mehr als 10% erfährt. Der Anspruch auf Beitragsrückerstattung besteht nur dann, wenn dem Versicherungsträger dafür gewidmete Bundesmittel zur Verfügung gestellt werden. Eine Rückerstattung ist für land(forst)wirtschaftliche Betriebe ausgeschlossen,
+- 1. deren sozialversicherungsrechtlicher Gesamteinheitswert zum 1. Jänner 2017 den Betrag von 4 400 € nicht übersteigt,
+- 2. deren sozialversicherungsrechtlicher Gesamteinheitswert zum 1. Jänner 2017 den Betrag von 60 000 € übersteigt und
+- 3. deren sozialversicherungsrechtliche Beitragsgrundlage nach diesem Bundesgesetz auf Grund des Vorliegens einer Pflichtversicherung nach einem anderen Bundesgesetz reduziert wurde (§§ 33a und 33b).
+Der Anspruch bleibt so lange gewahrt, als die für die Beurteilung der Versicherungs- und Beitragspflicht nach diesem Bundesgesetz maßgeblichen Verhältnisse zum 1. Jänner 2017 unverändert andauern oder keine Änderung insoweit erfahren, als Betriebsflächen im Ausmaß von mehr als 20% der Gesamtfläche abgegeben, veräußert oder zurückgelassen werden.
+(2) Bei der Verteilung der dem Versicherungsträger zur Verfügung gestellten Mittel ist die Höhe des dem Betriebsführer/der Betriebsführerin rückzuerstattenden Betrages wie folgt zu ermitteln:
+bei Einheitswerten
+- 1. bis 10 900 €
+  - a) bei einer Steigerung über 10% bis 20% der 1-fache Betrag;
+  - b) bei einer Steigerung über 20% bis 30% der 1,5-fache Betrag;
+  - c) bei einer Steigerung über 30% der 2-fache Betrag;
+- 2. bis 21 800 €
+  - a) bei einer Steigerung über 10% bis 20% der 1-fache Betrag;
+  - b) bei einer Steigerung über 20% der 1,5-fache Betrag;
+- 3. ab 21 900 € bei einer Steigerung über 10% der 1-fache Betrag.
+(3) Über die jährlich im Nachhinein zu gewährenden Zuschüsse ist dem Vorstand des Versicherungsträgers zumindest einmal jährlich zu berichten.
+(4) Der Zuschuss ist einer Beitragsentrichtung im Sinne des § 33 gleichzuhalten und mit der Beitragsforderung gegenzurechnen.
+
 ## § 24e
 <!-- {"label":"§ 24e","id":"NOR40176672","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
 
