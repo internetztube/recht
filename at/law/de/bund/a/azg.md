@@ -180,11 +180,11 @@ im Durchschnitt 40 Stunden bzw. die durch Kollektivvertrag festgelegte Normalarb
 (4) Die Arbeitszeit gemäß § 5a Abs. 1 kann um eine halbe Stunde ausgedehnt werden, wenn dies zur Arbeitsübergabe unbedingt erforderlich ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40090338","since":"2008-01-01","amended_by":"BGBl. I Nr. 61/2007"} -->
+<!-- {"label":"§ 9","id":"NOR40188868","since":"2017-01-01","amended_by":"BGBl. I Nr. 114/2016"} -->
 
 **Höchstgrenzen der Arbeitszeit**
 § 9. (1) Die Tagesarbeitszeit darf zehn Stunden und die Wochenarbeitszeit 50 Stunden nicht überschreiten, sofern die Abs. 2 bis 4 nicht anderes bestimmen. Diese Höchstgrenzen der Arbeitszeit dürfen auch beim Zusammentreffen einer anderen Verteilung der wöchentlichen Normalarbeitszeit mit Arbeitszeitverlängerungen nicht überschritten werden.
-(2) Die Tagesarbeitszeit darf im Falle des § 13b Abs. 2 und 3 (Verlängerung der Arbeitszeit für Lenker) zehn Stunden überschreiten und in den Fällen der §§ 4a Abs. 3 und 4 (Normalarbeitszeit bei Schichtarbeit), 5 (Arbeitsbereitschaft), 5a (besondere Erholungsmöglichkeiten), 7 Abs. 3 bis 6 (erhöhter Arbeitsbedarf),8 Abs. 2 und 4 (Vor- und Abschlussarbeiten), 18 Abs. 2 (Betriebe des öffentlichen Verkehrs) und 19a Abs. 2 (Apotheken) zehn Stunden insoweit überschreiten, als dies nach diesen Bestimmungen zulässig ist.
+(2) Die Tagesarbeitszeit darf im Falle des § 13b Abs. 2 und 3 (Verlängerung der Arbeitszeit für Lenker) zehn Stunden überschreiten und in den Fällen der §§ 4a Abs. 3 und 4 (Normalarbeitszeit bei Schichtarbeit), 5 (Arbeitsbereitschaft), 5a (besondere Erholungsmöglichkeiten), 7 Abs. 3 bis 6 (erhöhter Arbeitsbedarf),8 Abs. 2 und 4 (Vor- und Abschlussarbeiten), 18 Abs. 2 (Betriebe des öffentlichen Verkehrs), § 18b Abs. 6 (Schiffsdienst von Schifffahrtsunternehmen) und 19a Abs. 2 (Apotheken) zehn Stunden insoweit überschreiten, als dies nach diesen Bestimmungen zulässig ist.
 (3) Die Wochenarbeitszeit darf im Fall des § 4c (Dekadenarbeit) 50 Stunden überschreiten und in den Fällen der §§ 4a Abs. 4 (Schichtarbeit), 5 (Arbeitsbereitschaft), 5a (besondere Erholungsmöglichkeiten), 7 Abs. 2 bis 5 (erhöhter Arbeitsbedarf), 13b Abs. 2 und 3 (Verlängerung der Arbeitszeit für Lenker), 18 Abs. 3 (Betriebe des öffentlichen Verkehrs) und 19a Abs. 2 und 6 (Apotheken) 50 Stunden insoweit überschreiten, als dies nach diesen Bestimmungen zulässig ist.
 (4) Ist nach den Bestimmungen dieses Bundesgesetzes eine Wochenarbeitszeit von mehr als 48 Stunden zulässig, darf die durchschnittliche Wochenarbeitszeit innerhalb eines Durchrechnungszeitraumes von 17 Wochen 48 Stunden nicht überschreiten. Der Kollektivvertrag kann eine Verlängerung des Durchrechnungszeitraumes bis auf 26 Wochen zulassen. Der Kollektivvertrag kann eine Verlängerung des Durchrechnungszeitraumes bis auf 52 Wochen bei Vorliegen von technischen oder arbeitsorganisatorischen Gründen zulassen.
 (5) Abs. 4 ist nicht anzuwenden bei
@@ -316,7 +316,7 @@ und das weder unter eine Ausnahme des Artikels 3 der Verordnung (EG) Nr. 561/200
 (4) Der Arbeitgeber hat den Lenker bei Begründung des Arbeitsverhältnisses bzw. vor dem erstmaligen Einsatz als Lenker schriftlich aufzufordern, ihm schriftliche Aufzeichnungen über all jene bei einem anderen Arbeitgeber geleisteten Arbeitszeiten vorzulegen, die ihm nicht ohnehin aufgrund des Herunterladens von der Fahrerkarte gemäß § 17a Abs. 2 bekannt sind.
 
 ## § 13c
-<!-- {"label":"§ 13c","id":"NOR40114802","since":"2009-12-31","amended_by":"BGBl. I Nr. 149/2009"} -->
+<!-- {"label":"§ 13c","id":"NOR40188869","since":"2017-01-01","amended_by":"BGBl. I Nr. 114/2016"} -->
 
 **Ruhepausen**
 § 13c. (1) Abweichend von § 11 Abs. 1 ist die Tagesarbeitszeit
@@ -326,6 +326,11 @@ zu unterbrechen. Die Ruhepause ist spätestens nach sechs Stunden einzuhalten.
 (2) Die Ruhepause kann in mehrere Teile von mindestens 15 Minuten aufgeteilt werden.
 (3) Für den regionalen Kraftfahrlinienverkehr kann durch Kollektivvertrag, für Betriebe, für die kein Kollektivvertrag wirksam ist, durch Betriebsvereinbarung, auch zugelassen werden, dass die Ruhepause in einen Teil von mindestens 20 Minuten und einen bzw. mehrere Teile von mindestens zehn Minuten geteilt wird.
 (4) Bei Teilung der Ruhepause nach Abs. 2 oder 3 ist der erste Teil nach spätestens sechs Stunden einzuhalten.
+(5) Bei Mehrfahrerbetrieb gemäß Art. 4 lit. o der Verordnung (EG) Nr. 561/2006 kann die Ruhepause bei Tourneetransporten mit Spezialkraftwagen zur Personenbeförderung im fahrenden Fahrzeug verbracht werden. Die Ruhepause gilt in diesen Fällen als Arbeitszeit. Beginn und Ende der Ruhepause sind spätestens am Ende der Einsatzzeit handschriftlich auf einem Ausdruck aus dem Kontrollgerät zu vermerken.
+(6) Spezialkraftwagen zur Personenbeförderung bei Tourneetransporten im Sinne des Abs. 5 sind Fahrzeuge, die
+- 1. im Rahmen der nichtlinienmäßigen Personenbeförderung verwendet werden, jedoch nicht als Fahrzeuge der Klassen M1, M2 oder M3 gemäß § 3 Abs. 1 des Kraftfahrgesetzes 1967 (KFG), BGBl. Nr. 267, zugelassen sowie mit einem digitalen Kontrollgerät ausgestattet sind und
+- 2. aufgrund besonderer konstruktiver Merkmale über eine Ausrüstung verfügen, die den Lenkerinnen und Lenkern eine erholungswirksame Ruhepause auch während der Fahrt ermöglichen. Während der Ruhepause muss eine Sitzgelegenheit sowie eine Schlafgelegenheit zur Verfügung stehen, die nach den kraftfahrrechtlichen Vorschriften für die Beförderung von Personen im Liegen zugelassen ist. Die Schlafgelegenheit muss unfallsicher konstruiert und entsprechend geprüft sein.
+Abs. 5 gilt nicht für Leer- oder Überstellungsfahrten.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40080994","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
@@ -487,7 +492,7 @@ nachkommt.
 (2) Der Arbeitgeber hat dem Arbeitnehmer auf Verlangen eine Kopie der Arbeitszeitaufzeichnungen auszuhändigen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40101159","since":"2008-07-16","amended_by":"BGBl. I Nr. 124/2008"} -->
+<!-- {"label":"§ 18","id":"NOR40188870","since":"2017-01-01","amended_by":"BGBl. I Nr. 114/2016"} -->
 
 **ABSCHNITT 5**
 **Sonderbestimmungen für Arbeitnehmer in Betrieben des öffentlichen Verkehrs**
@@ -504,7 +509,9 @@ nachkommt.
   - a) als Fahrpersonal tätig sind,
   - b) zur Unterstützung oder Sicherung der Passagiere beim Ein- und Aussteigen eingesetzt oder
   - c) mit der Lawinensicherung, Beschneiung und Pistenpräparierung befasst sind, sofern ein vorhersehbarer übermäßiger Arbeitsanfall besteht;
-- 4. Arbeitnehmer, im Schiffsdienst von Schifffahrts- oder Hafenunternehmen im Sinne des Schifffahrtsgesetzes, BGBl. I Nr. 62/1997;
+- 4. Arbeitnehmerinnen und Arbeitnehmer im Schiffsdienst von
+  - a) Hafenunternehmen im Sinne des Schifffahrtsgesetzes, BGBl. I Nr. 62/1997;
+  - b) Schifffahrtsunternehmen im Sinne des Schifffahrtsgesetzes;
 - 5. Arbeitnehmer im Schiffsdienst von Schifffahrtsunternehmen im Sinne des Seeschifffahrtsgesetzes, BGBl. Nr. 174/1981;
 - 6. Arbeitnehmer, die in Unternehmen nach dem
   - a) Luftfahrtgesetz 1957, BGBl. Nr. 253,
@@ -518,20 +525,35 @@ auch wenn sie kurzfristig andere Tätigkeiten ausüben.
 (5) Abweichungen nach Abs. 2 bis 4 oder §§ 18a bis 18d sind auch durch Betriebsvereinbarung zulässig, wenn für die betroffenen Arbeitnehmer kein Kollektivvertrag wirksam ist.
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR40166348","since":"2014-12-17","amended_by":"BGBl. I Nr. 94/2014"} -->
+<!-- {"label":"§ 18a","id":"NOR40188871","since":"2017-01-01","amended_by":"BGBl. I Nr. 114/2016"} -->
 
 **Arbeitnehmerinnen und Arbeitnehmer in Straßenbahn-, Oberleitungsomnibus- und Seilbahnunternehmen**
 § 18a. (1) Für Arbeitnehmer gemäß § 18 Abs. 1 Z 2 und 3 kann durch Kollektivvertrag zugelassen werden, dass die gemäß § 12 Abs. 1 zustehende tägliche Ruhezeit auf mindestens acht Stunden verkürzt wird. Diese Verkürzung ist innerhalb der nächsten 21 Tage durch entsprechende Verlängerung einer anderen täglichen oder wöchentlichen Ruhezeit auszugleichen. An höchstens zwei Tagen pro Woche kann durch Kollektivvertrag eine Verkürzung auf mindestens sechs Stunden zugelassen werden, wobei die erste Verkürzung innerhalb von sieben Tagen auszugleichen ist, die zweite Verkürzung innerhalb von 14 Tagen.
-(2) Für Lenkerinnen und Lenker in Oberleitungsomnibusunternehmen sind darüber hinaus auch die §§ 13c und 14 anzuwenden.
+(2) Für Lenkerinnen und Lenker in Oberleitungsomnibusunternehmen sind darüber hinaus auch § 13c Abs. 1 bis 4 und § 14 anzuwenden.
 
 ## § 18b
-<!-- {"label":"§ 18b","id":"NOR40051217","since":"2004-05-01","amended_by":"BGBl. I Nr. 30/2004"} -->
+<!-- {"label":"§ 18b","id":"NOR40188872","since":"2017-01-01","amended_by":"BGBl. I Nr. 114/2016"} -->
 
 **Arbeitnehmer in Unternehmen der Binnenschifffahrt**
-§ 18b. (1) Für Arbeitnehmer gemäß § 18 Abs. 1 Z 4 kann durch Kollektivvertrag zugelassen werden, dass die gemäß § 12 Abs. 1 zustehende tägliche Ruhezeit
-- 1. auf mindestens acht Stunden verkürzt wird. Solche Verkürzungen der Ruhezeit sind innerhalb der nächsten zehn Kalendertage durch entsprechende Verlängerung einer anderen täglichen oder wöchentlichen Ruhezeit auszugleichen. Eine Verkürzung auf weniger als zehn Stunden ist nur zulässig, wenn der Kollektivvertrag weitere Maßnahmen zur Sicherstellung der Erholung der Arbeitnehmer vorsieht;
+§ 18b. (1) Für Arbeitnehmerinnen und Arbeitnehmer gemäß § 18 Abs. 1 Z 4 lit. a kann durch Kollektivvertrag zugelassen werden, dass die gemäß § 12 Abs. 1 zustehende tägliche Ruhezeit
+- 1. auf mindestens acht Stunden verkürzt wird. Solche Verkürzungen der Ruhezeit sind innerhalb der nächsten zehn Kalendertage durch entsprechende Verlängerung einer anderen täglichen oder wöchentlichen Ruhezeit auszugleichen. Eine Verkürzung auf weniger als zehn Stunden ist nur zulässig, wenn der Kollektivvertrag weitere Maßnahmen zur Sicherstellung der Erholung der Arbeitnehmerinnen und Arbeitnehmer vorsieht;
 - 2. in zwei Abschnitten gewährt wird, wobei ein Teil der Ruhezeit mindestens sechs Stunden betragen muss. Ruhezeiten, die gemäß Z 1 auf weniger als zehn Stunden verkürzt wurden, dürfen nicht geteilt werden.
-(2) Abweichend von § 25 hat der Aushang der Arbeitszeiteinteilung an Bord des Schiffes zu erfolgen und sind die Arbeitszeitaufzeichnungen gemäß § 26 an Bord des Schiffes zu führen. Dies gilt jedoch nicht für Fahrzeuge, die nur dem Remork im Sinne des § 2 Z 30 Schifffahrtsgesetz in Häfen dienen.
+(2) Die Abs. 3 bis 9 gelten nur für Arbeitnehmerinnen und Arbeitnehmer gemäß § 18 Abs. 1 Z 4 lit. b.
+(3) Durch Kollektivvertrag kann zugelassen werden, dass die gemäß § 12 Abs. 1 zustehende tägliche Ruhezeit
+- 1. auf mindestens zehn Stunden verkürzt wird. Solche Verkürzungen der Ruhezeit sind innerhalb der nächsten zehn Kalendertage durch entsprechende Verlängerung einer anderen täglichen oder wöchentlichen Ruhezeit auszugleichen;
+- 2. in zwei Abschnitten gewährt wird, wobei ein Teil der Ruhezeit mindestens sechs Stunden betragen muss.
+(4) Die Summe der täglichen Ruhezeiten und der wöchentliche Ruhezeit nach dem Arbeitsruhegesetz (Gesamtruhezeit) darf innerhalb einer Kalenderwoche 84 Stunden nicht unterschreiten.
+(5) Arbeitnehmerinnen und Arbeitnehmer dürfen innerhalb einer Kalenderwoche höchstens 42 Stunden während des Zeitraums von 23.00 Uhr bis 06.00 Uhr beschäftigt werden.
+(6) Abweichend von § 18 Abs. 2 letzter Satz darf die Tagesarbeitszeit zehn Stunden, in den Fällen des § 5 zwölf Stunden, überschreiten, wenn dies die Aufrechterhaltung des Verkehrs erfordert, sie darf jedoch keinesfalls mehr als 14 Stunden betragen.
+(7) Abweichend von § 25 hat der Aushang der Arbeitszeiteinteilung an Bord des Schiffes zu erfolgen und sind die Arbeitszeitaufzeichnungen gemäß § 26 an Bord des Schiffes zu führen. Diese haben jedenfalls zu enthalten:
+- 1. Schiffsname,
+- 2. Name der Arbeitnehmerin/des Arbeitnehmers,
+- 3. Name der verantwortlichen Schiffsführerin/des verantwortlichen Schiffsführers,
+- 4. Datum,
+- 5. Arbeits- oder Ruhetag,
+- 6. Beginn und Ende der täglichen Arbeits- oder Ruhezeiten.
+(8) Die Arbeitszeitaufzeichnungen müssen mindestens bis zum Ende des jeweils vereinbarten Durchrechnungszeitraums an Bord aufbewahrt werden. Sie sind in geeigneten Zeitabständen (spätestens bis zum nächsten Monatsende) gemeinsam von Arbeitgeberin/Arbeitgeber oder Vertreterin/Vertreter und Arbeitnehmerin/Arbeitnehmer zu prüfen und bestätigen.
+(9) Den Arbeitnehmerinnen und Arbeitnehmern ist eine Kopie der sie betreffenden bestätigten Aufzeichnungen auszuhändigen. Diese Kopien sind ein Jahr mitzuführen.
 
 ## § 18c
 <!-- {"label":"§ 18c","id":"NOR40051218","since":"2004-05-01","amended_by":"BGBl. I Nr. 30/2004"} -->
@@ -741,12 +763,12 @@ Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 § 19g. Die dem Arbeitnehmer auf Grund dieses Abschnittes zustehenden Rechte können durch Arbeitsvertrag weder aufgehoben noch beschränkt werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40177203","since":"2016-01-01","amended_by":"BGBl. I Nr. 152/2015"} -->
+<!-- {"label":"§ 20","id":"NOR40188873","since":"2017-01-01","amended_by":"BGBl. I Nr. 114/2016"} -->
 
 **ABSCHNITT 7**
 **Ausnahmen**
 **Außergewöhnliche Fälle**
-§ 20. (1) In außergewöhnlichen Fällen finden die Bestimmungen der §§ 3 bis 5a, 7 bis 9, 11, 12, 12a Abs. 4 bis 6, 13b bis 15b, 15e, 16, 18, 18a, 18b Abs. 1, 18c Abs. 1, 18d, 18e, 18g bis 18i, 19d Abs. 3 Z 1 und 2, 20a und 20b Abs. 3 bis 6 keine Anwendung auf vorübergehende und unaufschiebbare Arbeiten, die
+§ 20. (1) In außergewöhnlichen Fällen finden die Bestimmungen der §§ 3 bis 5a, 7 bis 9, 11, 12, 12a Abs. 4 bis 6, 13b bis 15b, 15e, 16, 18, 18a, 18b Abs. 1 und 3 bis 6, 18c Abs. 1, 18d, 18e, 18g bis 18i, 19d Abs. 3 Z 1 und 2, 20a und 20b Abs. 3 bis 6 keine Anwendung auf vorübergehende und unaufschiebbare Arbeiten, die
 - a) zur Abwendung einer unmittelbaren Gefahr für die Sicherheit des Lebens oder für die Gesundheit von Menschen oder bei Notstand sofort vorgenommen werden müssen, oder
 - b) zur Behebung einer Betriebsstörung oder zur Verhütung des Verderbens von Gütern oder eines sonstigen unverhältnismäßigen wirtschaftlichen Sachschadens erforderlich sind, wenn unvorhergesehene und nicht zu verhindernde Gründe vorliegen und andere zumutbare Maßnahmen zur Erreichung dieses Zweckes nicht getroffen werden können.
 (2) Der Arbeitgeber hat die Vornahme von Arbeiten auf Grund des Abs. 1 ehestens, längstens jedoch binnen vier Tagen nach Beginn der Arbeiten dem Arbeitsinspektorat schriftlich anzuzeigen. Die Anzeige hat die Gründe der Arbeitszeitverlängerung sowie die Anzahl der zur Mehrarbeit herangezogenen Arbeitnehmer zu enthalten. Die Aufgabe der Mitteilung bei der Post gilt als Erstattung der Anzeige.
@@ -788,10 +810,10 @@ Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 (5) Bei Einführung einer Wochenarbeitszeit von zweiundvierzig Stunden tritt an Stelle des im Abs. 2 genannten Zuschlages von 7,5 vH ein solcher von 5 vH. Eine Arbeitsstunde ist daher dann mit 63 Minuten in Anschlag zu bringen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40101171","since":"2008-07-16","amended_by":"BGBl. I Nr. 124/2008"} -->
+<!-- {"label":"§ 23","id":"NOR40188874","since":"2017-01-01","amended_by":"BGBl. I Nr. 114/2016"} -->
 
 **Ausnahmen im öffentlichen Interesse**
-§ 23. Wenn es das öffentliche Interesse infolge besonders schwerwiegender Umstände erfordert, können durch Verordnung für einzelne Arten oder Gruppen von Betrieben Ausnahmen von den Bestimmungen der §§ 3, 4, 9, 11, 12, 12a Abs. 4 bis 6, 13b bis 15e, 16, 18, 18a, 18b Abs. 1, 18c Abs. 1, 18d, 18e sowie 18g bis 18i zugelassen oder abweichende Regelungen hinsichtlich der Dauer der Ruhepausen getroffen werden.
+§ 23. Wenn es das öffentliche Interesse infolge besonders schwerwiegender Umstände erfordert, können durch Verordnung für einzelne Arten oder Gruppen von Betrieben Ausnahmen von den Bestimmungen der §§ 3, 4, 9, 11, 12, 12a Abs. 4 bis 6, 13b bis 15e, 16, 18, 18a, 18b Abs. 1 und 3 bis 6, 18c Abs. 1, 18d, 18e sowie 18g bis 18i zugelassen oder abweichende Regelungen hinsichtlich der Dauer der Ruhepausen getroffen werden.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40166350","since":"2016-06-15"} -->
@@ -849,25 +871,29 @@ aufzulegen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Abl
 (3) Meldungen nach § 7 Abs. 4 und § 20 Abs. 2 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40166352","since":"2016-06-15","amended_by":"BGBl. I Nr. 94/2014"} -->
+<!-- {"label":"§ 28","id":"NOR40188875","since":"2017-01-01","amended_by":"BGBl. I Nr. 114/2016"} -->
 
 **Strafbestimmungen**
 § 28. (1) Arbeitgeber, die
 - 1. zusätzliche Ruhezeiten nach § 12a Abs. 4 bis 6 nicht gewähren;
 - 2. Arbeitnehmer entgegen § 19a Abs. 7 zur Ruferreichbarkeit oder § 20a Abs. 1 zur Rufbereitschaft heranziehen oder entgegen § 19a Abs. 9 beschäftigen;
-- 3. die Meldepflichten an das Arbeitsinspektorat gemäß § 7 Abs. 4 oder § 20 Abs. 2, die Auskunfts- und Einsichtspflichten gemäß § 26 Abs. 6, die Aufbewahrungspflichten gemäß § 18k verletzen, oder die Aufzeichnungen gemäß § 18b Abs. 2, § 18c Abs. 2 sowie § 26 Abs. 1 bis 5 mangelhaft führen;
+- 3. die Meldepflichten an das Arbeitsinspektorat gemäß § 7 Abs. 4 oder § 20 Abs. 2, die Auskunfts- und Einsichtspflichten gemäß § 26 Abs. 6, die Aufbewahrungspflichten gemäß § 18k, Pflichten gemäß § 18b Abs. 8 oder 9 erster Satz verletzen, oder die Aufzeichnungen gemäß § 18b Abs. 7, § 18c Abs. 2 sowie § 26 Abs. 1 bis 5 mangelhaft führen;
 - 4. die Verpflichtungen betreffend besondere Untersuchungen gemäß § 12b Abs. 1 verletzen;
 - 5. Bescheide gemäß § 4 Abs. 2, § 5 Abs. 3 oder § 12 Abs. 4 nicht einhalten;
 - 6. die Informationspflicht gemäß § 19d Abs. 2a nicht einhalten,
 sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 20 Euro bis 436 Euro zu bestrafen.
 (2) Arbeitgeber, die
-- 1. Arbeitnehmer über die Höchstgrenzen der täglichen oder wöchentlichen Arbeitszeit gemäß § 2 Abs. 2, § 7, § 8 Abs. 1, 2 oder 4, § 9, § 12a Abs. 5, § 18 Abs. 2 oder 3, § 19a Abs. 2 oder 6, § 20a Abs. 2 Z 1 oder § 20b Abs. 6 hinaus einsetzen;
+- 1. Arbeitnehmer über die Höchstgrenzen der täglichen oder wöchentlichen Arbeitszeit gemäß § 2 Abs. 2, § 7, § 8 Abs. 1, 2 oder 4, § 9, § 12a Abs. 5, § 18 Abs. 2 oder 3, § 18b Abs. 5 oder 6, § 19a Abs. 2 oder 6, § 20a Abs. 2 Z 1 oder § 20b Abs. 6 hinaus einsetzen;
 - 2. Ruhepausen oder Kurzpausen gemäß § 11 Abs. 1, 3, 4 oder 5, § 18 Abs. 4, § 18d, § 18h oder § 19a Abs. 4 nicht gewähren;
-- 3. die tägliche Ruhezeit, den Ausgleich für Ruhezeitverkürzungen sowie sonstige vorgeschriebene Ausgleichsmaßnahmen gemäß § 12 Abs. 1 bis 2d, § 18a, § 18b Abs. 1, § 18c Abs. 1, § 18d, § 18g, § 19a Abs. 8, § 20a Abs. 2 Z 2 oder § 20b Abs. 4 oder Ruhezeitverlängerungen gemäß § 19a Abs. 4, 5 oder 8 oder § 20a Abs. 2 Z 2 nicht gewähren;
+- 3. Arbeitnehmerinnen und Arbeitnehmern
+  - a) die tägliche Ruhezeit, den Ausgleich für Ruhezeitverkürzungen sowie sonstige vorgeschriebene Ausgleichsmaßnahmen gemäß § 12 Abs. 1 bis 2d, § 18a, § 18b Abs. 1 und 3, § 18c Abs. 1, § 18d, § 18g, § 19a Abs. 8, § 20a Abs. 2 Z 2 oder § 20b Abs. 4,
+  - b) Ruhezeitverlängerungen gemäß § 19a Abs. 4, 5 oder 8 oder § 20a Abs. 2 Z 2, oder
+  - c) die Gesamtruhezeit gemäß § 18b Abs. 4,
+nicht gewähren;
 - 4. Arbeitnehmer über die Höchstgrenzen der Fahrzeit gemäß § 18i hinaus einsetzen;
 - 5. Verordnungen gemäß § 12 Abs. 4, § 21 oder § 23 übertreten;
 - 6. Bescheide gemäß § 11 Abs. 1, 5 und 6 nicht einhalten, oder
-- 7. keine Aufzeichnungen gemäß § 18b Abs. 2, § 18c Abs. 2 sowie § 26 Abs. 1 bis 5 führen,
+- 7. keine Aufzeichnungen gemäß § 18b Abs. 7, § 18c Abs. 2 sowie § 26 Abs. 1 bis 5 führen,
 sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 72 Euro bis 1 815 Euro, im Wiederholungsfall von 145 Euro bis 1 815 Euro zu bestrafen.
 (3) Arbeitgeber, die
 - 1. Lenker über die Höchstgrenzen der Arbeitszeit gemäß § 2 Abs. 2, § 13b Abs. 2 und 3 oder § 14 Abs. 2 hinaus einsetzen oder die Aufforderung nach § 13b Abs. 4 unterlassen;
@@ -903,15 +929,16 @@ sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unt
   - b) im Fall der Z 8 mit einer Geldstrafe von 145 Euro bis 2 180 Euro, im Wiederholungsfall von 200 Euro bis 3 600 Euro;
 - 2. schwerwiegende Übertretungen eingestuft, sind die Arbeitgeberinnen und Arbeitgeber mit einer Geldstrafe von 200 Euro bis 2 180 Euro, im Wiederholungsfall von 250 Euro bis 3 600 Euro;
 - 3. sehr schwerwiegende Übertretungen eingestuft, sind die Arbeitgeberinnen und Arbeitgeber mit einer Geldstrafe von 300 Euro bis 2 180 Euro, im Wiederholungsfall von 350 Euro bis 3 600 Euro,
+- 4. schwerste Übertretungen eingestuft, sind die Arbeitgeberinnen und Arbeitgeber mit einer Geldstrafe von 400 Euro bis 2 180 Euro, im Wiederholungsfall von 450 Euro bis 3 600 Euro,
 zu bestrafen.
 (7) Arbeitgeber, die den Bestimmungen
 - 1. des § 18e Abs. 2,
 - 2. der EU-Teilabschnitte FTL oder Q einschließlich österreichischer Durchführungsvorschriften, oder
 - 3. der Anhänge 1 und 2 der AOCV 2008 einschließlich österreichischer Durchführungsvorschriften
 zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 218 Euro bis 2 180 Euro, im Wiederholungsfall von 360 Euro bis 3 600 Euro, zu bestrafen.
-(8) Auch Verstöße gegen die Aufzeichnungspflichten gemäß § 18b Abs. 2, § 18c Abs. 2 sowie § 26 Abs. 1 bis 5 sind hinsichtlich jedes einzelnen Arbeitnehmers gesondert zu bestrafen, wenn durch das Fehlen der Aufzeichnungen die Feststellung der tatsächlich geleisteten Arbeitszeit unmöglich oder unzumutbar wird.
+(8) Auch Verstöße gegen die Aufzeichnungspflichten gemäß § 18b Abs. 7, § 18c Abs. 2 sowie § 26 Abs. 1 bis 5 sind hinsichtlich jedes einzelnen Arbeitnehmers gesondert zu bestrafen, wenn durch das Fehlen der Aufzeichnungen die Feststellung der tatsächlich geleisteten Arbeitszeit unmöglich oder unzumutbar wird.
 (9) Im Falle des § 13a Abs. 2 genügt abweichend von § 44a Z 2 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52, als Angabe der verletzten Verwaltungsvorschrift die Angabe des entsprechenden Gebotes oder Verbotes der Verordnung (EG) Nr. 561/2006.
-(10) (Anm.: aufgehoben durch BGBl. I Nr. 94/2014)
+(Anm.: Abs. 10 aufgehoben durch BGBl. I Nr. 94/2014)
 (11) Wurden Verwaltungsübertretungen nach den Abs. 1 bis 7 nicht im Inland begangen, gelten sie als an jenem Ort begangen, an dem sie festgestellt wurden.
 (12) Abs. 1 bis 7 sind nicht anzuwenden, wenn die Zuwiderhandlung von Organen einer Gebietskörperschaft begangen wurde. Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein solches Organ, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtigte Organ untersteht (Art. 20 Abs. 1 erster Satz B-VG), in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
 
@@ -966,7 +993,7 @@ S. 415/1944.
 § 31. Bescheide, die auf Grund von durch dieses Bundesgesetz außer Kraft gesetzten Arbeitszeitvorschriften erlassen wurden, verlieren spätestens mit dem Ablauf von drei Monaten nach dem Inkrafttreten dieses Bundesgesetzes ihre Wirksamkeit.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40114809","since":"2010-01-01","amended_by":"BGBl. I Nr. 149/2009"} -->
+<!-- {"label":"§ 32","id":"NOR40188876","since":"2017-01-01","amended_by":"BGBl. I Nr. 114/2016"} -->
 
 **Bezugnahme auf Richtlinien**
 § 32. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Union umgesetzt:
@@ -977,7 +1004,8 @@ S. 415/1944.
 - 5. Richtlinie 2000/79/EG des Rates vom 27. November 2000 über die Durchführung der von der Vereinigung Europäischer Fluggesellschaften (AEA), der Europäischen Transportarbeiter-Föderation (ETF), der European Cockpit Association (ECA), der European Regions Airline Association (ERA) und der International Air Carrier Association (IACA) geschlossenen Europäischen Vereinbarung über die Arbeitszeitorganisation für das fliegende Personal der Zivilluftfahrt (ABl. Nr. L 302 vom 01.12.2000 S. 57);
 - 6. Richtlinie 2002/15/EG des Europäischen Parlaments und des Rates vom 11. März 2002 zur Regelung der Arbeitszeit von Personen, die Fahrtätigkeiten im Bereich des Straßentransportes ausüben (ABl. Nr. L 80 vom 23.03.2002 S. 35);
 - 7. Richtlinie 2005/47/EG des Europäischen Parlaments und des Rates vom 18. Juli 2005 betreffend die Vereinbarung zwischen der Gemeinschaft der Europäischen Bahnen (CER) und der Europäischen Transportarbeiter-Föderation (ETF) über bestimmte Aspekte der Einsatzbedingungen des fahrenden Personals im interoperablen grenzüberschreitenden Verkehr im Eisenbahnsektor (ABl. Nr. L 195 vom 27.07.2005, S. 15);
-- 8. Richtlinie 2006/22/EG des Europäischen Parlaments und des Rates vom 15. März 2006 über die Mindestbedingungen für die Durchführung der Verordnungen (EWG) Nr. 3820/85 und (EWG) Nr. 3821/85 des Rates über Sozialvorschriften für Tätigkeiten im Kraftverkehr sowie zur Aufhebung der Richtlinie 88/599/EWG des Rates (ABl. Nr. L 102 vom 11.4.2006, S. 35), zuletzt geändert durch die Richtlinie 2009/5/EG der Kommission vom 30. Jänner 2009 (ABl. Nr. L 29 vom 31.1.2009, S. 45).
+- 8. Richtlinie 2006/22/EG des Europäischen Parlaments und des Rates vom 15. März 2006 über die Mindestbedingungen für die Durchführung der Verordnungen (EWG) Nr. 3820/85 und (EWG) Nr. 3821/85 des Rates über Sozialvorschriften für Tätigkeiten im Kraftverkehr sowie zur Aufhebung der Richtlinie 88/599/EWG des Rates, ABl. Nr. L 102 vom 11.4.2006 S. 35, zuletzt geändert durch die Verordnung (EU) 2016/403, ABl. Nr. L 74 vom 19.03.2016 S. 8;
+- 9. Richtlinie 2014/112/EU zur Durchführung der von der Europäischen Binnenschifffahrts Union (EBU), der Europäischen Schifferorganisation (ESO) und der Europäischen Transportarbeiter-Föderation (ETF) geschlossenen Europäischen Vereinbarung über die Regelung bestimmter Aspekte der Arbeitszeitgestaltung in der Binnenschifffahrt, ABl. Nr. L 367 vom 23.12.2014 S. 86.
 
 ## § 32a
 <!-- {"label":"§ 32a","id":"NOR12113720","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->

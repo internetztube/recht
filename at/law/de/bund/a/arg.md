@@ -254,7 +254,7 @@ notwendig sind. In den Fällen der Z 1, 4 und 5 ist die Beschäftigung von Arbei
 (2) Für den Verkauf des Sortiments von Zollfreiläden auf Flughäfen dürfen Arbeitnehmer auch während der Wochenend- und Feiertagsruhe beschäftigt werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40177211","since":"2016-02-18","amended_by":"BGBl. I Nr. 152/2015"} -->
+<!-- {"label":"§ 19","id":"NOR40188880","since":"2017-01-01","amended_by":"BGBl. I Nr. 114/2016"} -->
 
 **5. ABSCHNITT**
 **Sonderbestimmungen**
@@ -283,6 +283,11 @@ kann durch Kollektivvertrag die wöchentliche Ruhezeit und die Ruhezeit an Feier
 - 2. bei Flügen gemäß Art. 8 Z 2 der Verordnung (EU) Nr. 965/2012 mindestens wöchentliche Ruhezeiten im Sinne der Bestimmungen des EU-Teilabschnittes Q einschließlich österreichischer Durchführungsvorschriften,
 - 3. bei allen Flügen jedenfalls in einem Durchrechnungszeitraum von einem Kalenderjahr pro Kalendermonat durchschnittlich mindestens acht, in jedem Kalendermonat jedoch mindestens sieben arbeitsfreie Kalendertage am Wohnsitzort. Arbeitsfreie Kalendertage sind den Arbeitnehmern und Arbeitnehmerinnen zehn Tage im Voraus bekannt zu geben. Fallen diese in eine wöchentliche Ruhezeit, sind sie anzurechnen.
 (5) Auf Arbeitnehmer gemäß Abs. 4, für die kollektivvertragliche Regelungen über die wöchentliche Ruhezeit gelten, sind die Abschnitte 2 bis 4 dieses Bundesgesetzes nicht anzuwenden.
+(6) Für Arbeitnehmerinnen und Arbeitnehmer im Schiffsdienst von Binnenschifffahrtsunternehmen darf der Kollektivvertrag bei einer Durchrechnung der wöchentlichen Ruhezeit gemäß Abs. 2 Z 1 einen Durchrechnungszeitraum von mehr als einem Monat nur zulassen, wenn er nicht mehr als 31 aufeinander folgende Arbeitstage zulässt und die Mindestanzahl von aufeinander folgenden Ruhetagen im unmittelbaren Anschluss an aufeinander folgende geleistete Arbeitstage wie folgt bestimmt:
+- 1. vom 1. bis zum 10. aufeinander folgenden Arbeitstag: je 0,2 Ruhetage pro aufeinander folgendem Arbeitstag;
+- 2. vom 11. bis zum 20. aufeinander folgenden Arbeitstag: je 0,3 Ruhetage pro aufeinander folgendem Arbeitstag;
+- 3. vom 21. bis zum 31. aufeinander folgenden Arbeitstag: je 0,4 Ruhetage pro aufeinander folgendem Arbeitstag.
+Anteilige Ruhetage werden in dieser Berechnung der Mindestanzahl von aufeinander folgenden Ruhetagen addiert und nur in ganzen Tagen abgegolten.
 
 ## § 19a
 <!-- {"label":"§ 19a","id":"NOR40101187","since":"2008-07-16","amended_by":"BGBl. I Nr. 124/2008"} -->
@@ -488,7 +493,7 @@ zu bestrafen.
 § 32a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 32b
-<!-- {"label":"§ 32b","id":"NOR40115235","since":"2010-01-01","amended_by":"BGBl. I Nr. 149/2009"} -->
+<!-- {"label":"§ 32b","id":"NOR40188881","since":"2017-01-01","amended_by":"BGBl. I Nr. 114/2016"} -->
 
 **Bezugnahme auf Richtlinien**
 § 32b. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Union umgesetzt:
@@ -499,7 +504,8 @@ zu bestrafen.
 - 5. Richtlinie 2000/79/EG des Rates vom 27. November 2000 über die Durchführung der von der Vereinigung Europäischer Fluggesellschaften (AEA), der Europäischen Transportarbeiter-Föderation (ETF), der European Cockpit Association (ECA), der European Regions Airline Association (ERA) und der International Air Carrier Association (IACA) geschlossenen Europäischen Vereinbarung über die Arbeitszeitorganisation für das fliegende Personal der Zivilluftfahrt (ABl. Nr. L 302 vom 01.12.2000 S. 57);
 - 6. Richtlinie 2002/15/EG des Europäischen Parlaments und des Rates vom 11. März 2002 zur Regelung der Arbeitszeit von Personen, die Fahrtätigkeiten im Bereich des Straßentransportes ausüben (ABl. Nr. L 80 vom 23.03.2002 S. 35);
 - 7. Richtlinie 2005/47/EG des Europäischen Parlaments und des Rates vom 18. Juli 2005 betreffend die Vereinbarung zwischen der Gemeinschaft der Europäischen Bahnen (CER) und der Europäischen Transportarbeiter-Föderation (ETF) über bestimmte Aspekte der Einsatzbedingungen des fahrenden Personals im interoperablen grenzüberschreitenden Verkehr im Eisenbahnsektor (ABl. Nr. L 195 vom 27.07.2005, S. 15);
-- 8. Richtlinie 2006/22/EG des Europäischen Parlaments und des Rates vom 15. März 2006 über die Mindestbedingungen für die Durchführung der Verordnungen (EWG) Nr. 3820/85 und (EWG) Nr. 3821/85 des Rates über Sozialvorschriften für Tätigkeiten im Kraftverkehr sowie zur Aufhebung der Richtlinie 88/599/EWG des Rates (ABl. Nr. L 102 vom 11.4.2006, S. 35), zuletzt geändert durch die Richtlinie 2009/5/EG der Kommission vom 30. Jänner 2009 (ABl. Nr. L 29 vom 31.1.2009, S. 45).
+- 8. Richtlinie 2006/22/EG des Europäischen Parlaments und des Rates vom 15. März 2006 über die Mindestbedingungen für die Durchführung der Verordnungen (EWG) Nr. 3820/85 und (EWG) Nr. 3821/85 des Rates über Sozialvorschriften für Tätigkeiten im Kraftverkehr sowie zur Aufhebung der Richtlinie 88/599/EWG des Rates, ABl. Nr. L 102 vom 11.4.2006 S. 35, zuletzt geändert durch die Verordnung (EU) 2016/403, ABl. Nr. L 74 vom 19.03.2016 S. 8;
+- 9. Richtlinie 2014/112/EU zur Durchführung der von der Europäischen Binnenschifffahrts Union (EBU), der Europäischen Schifferorganisation (ESO) und der Europäischen Transportarbeiter-Föderation (ETF) geschlossenen Europäischen Vereinbarung über die Regelung bestimmter Aspekte der Arbeitszeitgestaltung in der Binnenschifffahrt, ABl. Nr. L 367 vom 23.12.2014 S. 86.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40188882","since":"2016-12-31","amended_by":"BGBl. I Nr. 114/2016"} -->
