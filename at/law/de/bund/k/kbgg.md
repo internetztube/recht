@@ -23,7 +23,7 @@ language_status: "official"
 - 3. die Beihilfe zum pauschalen Kinderbetreuungsgeld.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40162122","since":"2014-01-01","amended_by":"BGBl. I Nr. 35/2014"} -->
+<!-- {"label":"§ 2","id":"NOR40182273","since":"2017-01-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Abschnitt 2**
 **Pauschales Kinderbetreuungsgeld**
@@ -42,7 +42,10 @@ Für nachgeborene Kinder wird das Kinderbetreuungsgeld rückwirkend gewährt. Gl
 (3) In Zweifelsfällen hat das Vorrecht auf Kinderbetreuungsgeld derjenige Elternteil, der die Betreuung des Kindes, für das Kinderbetreuungsgeld bezogen wird, überwiegend durchführt.
 (4) Bei Mehrlingsgeburten gebührt Kinderbetreuungsgeld gemäß § 3a nur, wenn die Anspruchsvoraussetzungen nach diesem Bundesgesetz für jedes Mehrlingskind erfüllt sind.
 (5) Auf den Anspruch auf Kinderbetreuungsgeld kann verzichtet werden (§ 5 Abs. 6), wodurch sich der Anspruchszeitraum (§ 8) um den Zeitraum des Verzichts verkürzt. Ein Verzicht ist nur für ganze Kalendermonate möglich. Der Verzicht kann widerrufen werden. Ein Widerruf ist nur für ganze Kalendermonate und maximal für sechs Monate rückwirkend möglich.
-(6) Ein gemeinsamer Haushalt im Sinne dieses Gesetzes liegt nur dann vor, wenn der Elternteil und das Kind auch an derselben Adresse hauptwohnsitzlich gemeldet sind. Der gemeinsame Haushalt gilt bei mehr als dreimonatiger tatsächlicher oder voraussichtlicher Dauer einer Abwesenheit des Elternteiles oder des Kindes jedenfalls als aufgelöst.
+(6) Ein gemeinsamer Haushalt im Sinne dieses Gesetzes liegt nur dann vor, wenn der Elternteil und das Kind in einer dauerhaften Wohn- und Wirtschaftsgemeinschaft an derselben Wohnadresse leben und beide an dieser Adresse auch hauptwohnsitzlich gemeldet sind. Eine höchstens bis zu 10 Tagen verspätet erfolgte Hauptwohnsitzmeldung des Kindes an dieser Wohnadresse schadet nicht. Der gemeinsame Haushalt gilt bei mehr als 91-tägiger tatsächlicher oder voraussichtlicher Dauer einer Abwesenheit des Elternteiles oder des Kindes jedenfalls als aufgelöst. Bei einem 91 Tage übersteigenden Krankenhausaufenthalt des Kindes wird ausnahmsweise bei persönlicher Pflege und Betreuung des Kindes durch diesen Elternteil im Mindestausmaß von durchschnittlich vier Stunden täglich der gemeinsame Haushalt des Kindes mit diesem Elternteil im Sinne dieses Absatzes angenommen.
+(Anm.: Abs. 7 tritt mit 1.3.2017 in Kraft)
+(8) Bei getrennt lebenden Eltern muss der antragstellende Elternteil, der mit dem Kind im gemeinsamen Haushalt lebt, obsorgeberechtigt sein und die Anspruchsvoraussetzung nach Abs. 1 Z 1 in eigener Person erfüllen.
+(Anm.: Abs. 9 tritt mit 1.3.2017 in Kraft)
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40091828","since":"2008-01-01","amended_by":"BGBl. I Nr. 76/2007"} -->
@@ -158,7 +161,7 @@ besteht, sofern fünf Untersuchungen während der Schwangerschaft und weitere f�
 (2) Spätere Abänderungen und Aufhebungen des nach Z 1 und 2 relevanten Einkommensteuerbescheides (insbesondere nach den §§ 276 Absatz 1, 293 bis 303 Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961) wirken sich bei der Überprüfung der Einhaltung des Grenzbetrages nur dann aus, sofern dies bis spätestens zum Ende des Leistungsbezuges ausdrücklich verlangt wird oder eine von Amts wegen eingeleitete Überprüfung ergibt, dass die Abänderung und Aufhebung des Bescheides nicht auf ein überwiegendes Verschulden der Abgabenbehörde zurückzuführen ist. Liegt binnen drei Jahren ab Bezugsbeginn kein Einkommensteuerbescheid vor, ist der Grenzbetrag von 16.200 € maßgeblich.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40152712","since":"2014-01-01","amended_by":"BGBl. I Nr. 117/2013"} -->
+<!-- {"label":"§ 9","id":"NOR40182285","since":"2017-01-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Abschnitt 3**
 **Beihilfe zum pauschalen Kinderbetreuungsgeld**
@@ -169,7 +172,7 @@ besteht, sofern fünf Untersuchungen während der Schwangerschaft und weitere f�
 - 3. nicht alleinstehende Mütter oder Väter nach Maßgabe des § 13 und
 - 4. Frauen oder Männer, die allein oder gemeinsam mit dem anderen Elternteil ein Kind, welches das dritte Lebensjahr noch nicht vollendet hat, an Kindes Statt angenommen oder in Pflege genommen haben, nach Maßgabe der §§ 11, 12 oder 13.
 (2) Voraussetzung für den Anspruch auf Beihilfe zum pauschalen Kinderbetreuungsgeld für ein Kind ist, dass für dieses Kind ein Anspruch auf Auszahlung des pauschalen Kinderbetreuungsgeldes besteht. Während Verlängerungszeiten nach § 5 Abs. 4a und 4b gebührt keine Beihilfe zum pauschalen Kinderbetreuungsgeld. § 4 Abs. 2 gilt sinngemäß auch für die Beihilfe.
-(3) Ausgeschlossen von der Beihilfe sind Personen, deren Gesamtbetrag der maßgeblichen Einkünfte (§ 8) den Grenzbetrag von 6 400 Euro übersteigt.
+(3) Ausgeschlossen von der Beihilfe sind Personen, deren Gesamtbetrag der maßgeblichen Einkünfte (§ 8) den Grenzbetrag von 6 800 Euro übersteigt.
 (4) Auf den Anspruch auf Beihilfe kann verzichtet werden, wodurch sich der Anspruchszeitraum (§ 8) um den Zeitraum des Verzichtes verkürzt. Die §§ 2 Abs. 5 und 5 Abs. 6 gelten sinngemäß.
 
 ## § 10
@@ -224,7 +227,7 @@ besteht, sofern fünf Untersuchungen während der Schwangerschaft und weitere f�
 § 17. Die Krankenversicherungsträger haben den Abgabenbehörden die Daten, die für die Finanzämter zur Wahrnehmung der ihnen durch dieses Gesetz übertragenen Aufgaben eine wesentliche Voraussetzung bilden, im Wege automationsunterstützter Datenübermittlung mitzuteilen. Dies sind insbesondere Name, Sozialversicherungsnummer, Geschlecht und Adresse der bezugsberechtigten Person, Name und Sozialversicherungsnummer des Kindes, für welches Kinderbetreuungsgeld bezogen wird, Anspruchsvoraussetzung gemäß § 9, die Höhe des Auszahlungsbetrages, die Länge des Bezugszeitraumes dieser Leistung sowie Name, Geschlecht und Sozialversicherungsnummer des zweiten Elternteils bei Abgabepflicht gemäß § 18 Abs. 1 Z 1 und 2.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40152753","since":"2014-01-01","amended_by":"BGBl. I Nr. 117/2013"} -->
+<!-- {"label":"§ 24","id":"NOR40182287","since":"2017-01-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Abschnitt 5**
 **Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens**
@@ -232,7 +235,7 @@ besteht, sofern fünf Untersuchungen während der Schwangerschaft und weitere f�
 § 24. (1) Anspruch auf Kinderbetreuungsgeld nach diesem Abschnitt hat ein Elternteil (Adoptivelternteil, Pflegeelternteil) für sein Kind (Adoptivkind, Pflegekind), sofern
 - 1. die Anspruchsvoraussetzungen nach § 2 Abs. 1 Z 1, 2, 4 und 5 erfüllt sind,
 - 2. dieser Elternteil in den letzten 6 Monaten unmittelbar vor der Geburt des Kindes, für das Kinderbetreuungsgeld bezogen werden soll, durchgehend erwerbstätig gemäß Abs. 2 war sowie in diesem Zeitraum keine Leistungen aus der Arbeitslosenversicherung erhalten hat, wobei sich Unterbrechungen von insgesamt nicht mehr als 14 Kalendertagen nicht anspruchsschädigend auswirken, und
-- 3. dieser Elternteil während des Bezuges des Kinderbetreuungsgeldes keine Erwerbseinkünfte, erzielt, wobei sich ein Gesamtbetrag an maßgeblichen Einkünften (§ 8 Abs. 1) von nicht mehr als 6 400 Euro pro Kalenderjahr nicht schädlich auswirkt, und keine Leistungen aus der Arbeitslosenversicherung erhält.
+- 3. dieser Elternteil während des Bezuges des Kinderbetreuungsgeldes keine Erwerbseinkünfte, erzielt, wobei sich ein Gesamtbetrag an maßgeblichen Einkünften (§ 8 Abs. 1) von nicht mehr als 6 800 Euro pro Kalenderjahr nicht schädlich auswirkt, und keine Leistungen aus der Arbeitslosenversicherung erhält.
 (2) Unter Erwerbstätigkeit im Sinne dieses Bundesgesetzes versteht man die tatsächliche Ausübung einer in Österreich sozialversicherungspflichtigen Erwerbstätigkeit. Als der Ausübung einer sozialversicherungspflichtigen Erwerbstätigkeit gleichgestellt gelten Zeiten der vorübergehenden Unterbrechung dieser zuvor mindestens 6 Monate andauernden Erwerbstätigkeit während eines Beschäftigungsverbotes nach dem Mutterschutzgesetz 1979 (MSchG), BGBl. Nr. 221, oder gleichartigen anderen österreichischen Rechtsvorschriften, sowie Zeiten der vorübergehenden Unterbrechung dieser zuvor mindestens 6 Monate andauernden Erwerbstätigkeit zum Zwecke der Kindererziehung während Inanspruchnahme einer Karenz nach dem MSchG oder Väter-Karenzgesetz (VKG), BGBl. Nr. 651/1989, oder gleichartigen anderen österreichischen Rechtsvorschriften, bis maximal zum Ablauf des zweiten Lebensjahres eines Kindes.
 
 ## § 24a
@@ -442,14 +445,14 @@ Dabei sind die §§ 72 bis 74 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl.
 (3) Die Krankenversicherungsträger sind verpflichtet, den anderen Krankenversicherungsträgern auf deren Ersuchen die für die ordnungsgemäße Vollziehung dieses Bundesgesetzes erforderlichen Daten gemäß Abs. 1 und 2 sowie § 36 im Wege automationsunterstützter Datenübermittlung zur Verfügung zu stellen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40134787","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
+<!-- {"label":"§ 38","id":"NOR40182301","since":"2017-01-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Abschnitt 11**
 **Finanzierung**
 **Deckung des Aufwandes**
 § 38. (1) Für die finanzielle Abwicklung dieses Bundesgesetzes sind eigene Rechnungskreise einzurichten, die eine Zuordnung des erforderlichen Aufwandes der Krankenversicherungsträger unter Berücksichtigung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit eindeutig ermöglichen. Der Ausgleichsfonds für Familienbeihilfen hat der Niederösterreichischen Gebietskrankenkasse die nachgewiesenen, erforderlichen und zuordenbaren Aufwendungen für die Leistungen, die Verfahrenskosten, die Zustellgebühren, den entsprechenden Anteil an den Verwaltungsaufwendungen sowie die sonstigen Aufwendungen nach diesem Bundesgesetz zu ersetzen.
 (2) Die anteiligen Verwaltungsaufwendungen einschließlich der Kosten für den Betrieb des Kompetenzzentrums und der Verbindungsstelle gemäß 25 Abs. 3 können pauschal ermittelt und in der Höhe der festgesetzten Pauschalbeträge ersetzt werden. Der Bundesminister für Wirtschaft, Familie und Jugend hat die Pauschalbeträge nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung festzusetzen. Die Pauschalbeträge sind neu festzusetzen, wenn die anteiligen Verwaltungsaufwendungen, insbesondere auf Grund von Gesetzesänderungen, um mehr als 5 vH zu- oder abnehmen. Mit Wirkung ab 1. Jänner eines jeden Jahres sind die Pauschalbeträge mit der Aufwertungszahl des jeweiligen Kalenderjahres (§ 108a ASVG) zu vervielfachen und auf einen Cent zu runden.
-(3) Der Ausgleichsfonds für Familienbeihilfen hat der Niederösterreichischen Gebietskrankenkasse den nachgewiesenen, für die Herstellung der Voraussetzungen zur Vollziehung dieses Bundesgesetzes, auch im Falle von Gesetzesänderungen, unter Berücksichtigung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit erforderlichen einmaligen Aufwand einschließlich der Implementierungskosten aller Krankenversicherungsträger zu ersetzen. Die Höhe des zustehenden Ersatzes der einmaligen Aufwendungen nach diesem Absatz und die Fälligkeit ist jeweils vom Bundesminister für Wirtschaft, Familie und Jugend auf der Grundlage der von der Niederösterreichischen Gebietskrankenkasse vorzulegenden Nachweise zu ermitteln und durch Verordnung festzusetzen. Die anteiligen erforderlichen und zuordenbaren Errichtungs- und Entwicklungskosten des Datennetzes sind dem Hauptverband der Sozialversicherungsträger zu ersetzen.
+(3) Der Ausgleichsfonds für Familienbeihilfen hat der Niederösterreichischen Gebietskrankenkasse den nachgewiesenen, für die Herstellung der Voraussetzungen zur Vollziehung dieses Bundesgesetzes, auch im Falle von Gesetzesänderungen, unter Berücksichtigung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit erforderlichen einmaligen Aufwand einschließlich der Implementierungskosten aller Krankenversicherungsträger zu ersetzen. Die anteiligen erforderlichen und zuordenbaren Errichtungs- und Entwicklungskosten des Datennetzes sind dem Hauptverband der Sozialversicherungsträger zu ersetzen.
 (4) Für nachträgliche Anpassungen oder Investitionen insbesondere technischer Natur, die anlässlich der Vollziehung oder von Änderungen dieses Bundesgesetzes erforderlich werden, ist Abs. 3 sinngemäß anzuwenden.
 
 ## § 39
