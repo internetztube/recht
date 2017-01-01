@@ -13,7 +13,7 @@ language_status: "official"
 # Krankenversicherung für Personen gemäß § 9 ASVG
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40121296","since":"2010-09-01","amended_by":"BGBl. II Nr. 262/2010"} -->
+<!-- {"label":"§ 1","id":"NOR40189748","since":"2017-01-01","amended_by":"BGBl. II Nr. 439/2016"} -->
 
 **Personenkreis**
 § 1. Nachstehend bezeichnete Gruppen von Personen sind gemäß § 9 ASVG. in die Krankenversicherung einbezogen, wenn diese Personen ihren Wohnsitz im Inland haben und nicht schon nach anderer gesetzlicher Vorschrift in der Krankenversicherung pflichtversichert sind:
@@ -35,7 +35,7 @@ language_status: "official"
 - 17. Asylwerber, die nach dem Bundesgesetz BGBl. Nr. 405/1991 in die Bundesbetreuung aufgenommen sind;
 - 18. aus dem Kosovo vertriebene Personen, die vorübergehend in Österreich aufgenommen werden;
 - 19. unterstützungswürdige hilfs- und schutzbedürftige Fremde nach Art. 2 der Vereinbarung gemäß Art. 15a B-VG über gemeinsame Maßnahmen zur vorübergehenden Grundversorgung für hilfs- und schutzbedürftige Fremde;
-- 20. Bezieherinnen und Bezieher einer Leistung der Bedarfsorientierten Mindestsicherung nach den in Ausführung der Vereinbarung zwischen dem Bund und den Ländern gemäß Art. 15a B-VG über eine bundesweite Bedarfsorientierte Mindestsicherung beschlossenen Sozialhilfe- oder Mindestsicherungsgesetzen der Länder mit Ausnahme der nach § 19a ASVG selbstversicherten Personen sowie der anspruchsberechtigten Angehörigen einer nach einer anderen Bestimmung pflichtversicherten Person.
+- 20. Bezieherinnen und Bezieher einer Leistung der Bedarfsorientierten Mindestsicherung nach den Sozialhilfe- oder Mindestsicherungsgesetzen der Länder mit Ausnahme der nach § 19a ASVG selbstversicherten Personen sowie der anspruchsberechtigten Angehörigen einer nach einer anderen Bestimmung pflichtversicherten Person.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40121297","since":"2010-09-01","amended_by":"BGBl. II Nr. 262/2010"} -->
