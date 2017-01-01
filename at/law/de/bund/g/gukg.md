@@ -400,7 +400,12 @@ berechtigt.
 (6) Führungsaufgaben sind insbesondere:
 - 1. Leitung des Pflegedienstes an einer Krankenanstalt
 - 2. Leitung des Pflegedienstes an Einrichtungen, die der Betreuung pflegebedürftiger Menschen dienen.
-(Anm.: Abs. 7 tritt mit 1.1.2017 in Kraft)
+(7) Voraussetzung für die Ausübung von Lehr- und Führungsaufgaben ist
+- 1. eine rechtmäßige zweijährige vollbeschäftigte Berufsausübung im gehobenen Dienst für Gesundheits- und Krankenpflege oder entsprechend länger bei Teilzeitbeschäftigung und
+- 2. die erfolgreiche Absolvierung
+  - a) einer gemäß § 65a für Lehraufgaben bzw. für Führungsaufgaben anerkannten Ausbildung oder
+  - b) der entsprechenden Sonderausbildung gemäß §§ 71 bzw. 72 in der Fassung vor der Novelle BGBl. I Nr. 75/2016 oder
+  - c) einer individuell gleichgehaltenen Ausbildung gemäß § 65b in der Fassung vor der Novelle BGBl. I Nr. 185/2013.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40049958","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
@@ -1191,7 +1196,7 @@ von der jeweiligen Ausbildungseinrichtung innerhalb von vier Wochen nach deren I
 
 **Gesundheits- und Krankenpflege-Beirat**
 § 65c. (1) Beim Bundesministerium für Gesundheit ist ein Gesundheits- und Krankenpflege-Beirat einzurichten, der insbesondere folgende Aufgaben wahrnimmt:
-(Anm.: Z 1 tritt mit 1.1.2017 in Kraft)
+- 1. Gutachten betreffend die Anerkennung von Ausbildungen für Lehraufgaben und für Führungsaufgaben gemäß § 65a und
 - 2. Beratung in fachlichen Angelegenheiten dieses Bundesgesetzes.
 (2) Mitglieder des Gesundheits- und Krankenpflege-Beirats sind:
 - 1. ein rechtskundiger Vertreter des Bundesministeriums für Gesundheit und Frauen als Vorsitzender,
