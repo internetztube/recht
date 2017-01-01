@@ -20,13 +20,13 @@ language_status: "official"
 (2) Zum Amt eines Geschworenen oder Schöffen sind österreichische Staatsbürger zu berufen, die zu Beginn des ersten Jahres, in dem sie tätig sein sollen, das 25., nicht aber das 65. Lebensjahr vollendet haben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12035405","since":"1991-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40189482","since":"2017-01-01","amended_by":"BGBl. I Nr. 121/2016"} -->
 
 § 2. Vom Amt eines Geschworenen oder Schöffen sind Personen ausgeschlossen,
 - 1. die infolge ihres körperlichen oder geistigen Zustandes die Pflichten des Amtes nicht erfüllen können,
 - 2. die der Gerichtssprache nicht so weit mächtig sind, daß sie dem Gang einer Verhandlung verläßlich zu folgen vermögen,
 - 3. die gerichtliche Verurteilungen aufweisen, die nicht der beschränkten Auskunft aus dem Strafregister unterliegen, oder
-- 4. gegen die ein Strafverfahren wegen des Verdachtes einer gerichtlich strafbaren Handlung anhängig ist, die von Amts wegen zu verfolgen und mit mehr als sechs Monaten Freiheitsstrafe bedroht ist.
+- 4. gegen die ein Strafverfahren als Beschuldigte (§ 48 Abs. 1 Z 2 StPO) oder Angeklagte (§ 48 Abs. 1 Z 3 StPO) wegen des Verdachtes einer gerichtlich strafbaren Handlung anhängig ist, die von Amts wegen zu verfolgen und mit mehr als sechs Monaten Freiheitsstrafe bedroht ist.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12037616","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
@@ -157,13 +157,14 @@ language_status: "official"
 § 19. Soweit in diesem Bundesgesetz nichts anderes bestimmt ist, sind auf das Verfahren der Verwaltungsbehörden nach diesem Bundesgesetz die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1950, auf das gerichtliche Verfahren die Bestimmungen der Strafprozeßordnung 1975 anzuwenden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40164072","since":"2014-08-12","amended_by":"BGBl. I Nr. 71/2014"} -->
+<!-- {"label":"§ 20","id":"NOR40189483","since":"2017-01-01","amended_by":"BGBl. I Nr. 121/2016"} -->
 
 **Schluß- und Übergangsbestimmungen**
 § 20. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1991 in Kraft. Seine Bestimmungen treten jedoch insoweit schon mit 1. Juli 1990 in Kraft, als sie auf die Erstellung der Verzeichnisse und Listen für die Jahre 1991 und 1992 sowie auf die Berufung der Geschworenen und Schöffen, die in diesen Jahren tätig sein sollen, anzuwenden sind.
 (1a) § 16 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 tritt mit 1. Jänner 2005 in Kraft.
 (1b) Die Bestimmungen der §§ 12 Abs. 1, 13 Abs. 1 und Abs. 6, 14 Abs. 2 und 18 Abs. 1 (Anm.: richtig: Abs. 2) in der Fassung des Bundesgesetzes, BGBl. I Nr. 112/2007 treten mit 1. Jänner 2008 in Kraft.
 (1c) §§ 4, 9 Abs. 3 und 4, 10,12 und 18 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 tritt mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 71/2014 folgenden Tag in Kraft.
+(1d) § 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2016 tritt mit 1. Jänner 2017 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Bundesgesetz vom 13. Juni 1946, BGBl. Nr. 135, über die Bildung der Geschwornen- und Schöffenlisten (Geschwornen- und Schöffenlistengesetz) in seiner geltenden Fassung außer Kraft.
 (3) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie dürfen frühestens mit 1. Jänner 1991, soweit sie sich aber auf die Erstellung der Verzeichnisse und Listen beziehen, frühestens mit 1. Juli 1990 in Kraft treten.
 (4) Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
