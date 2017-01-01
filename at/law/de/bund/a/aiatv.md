@@ -13,7 +13,7 @@ language_status: "official"
 # Verordnung Arbeitsinspektorate
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40145650","since":"2013-01-01","amended_by":"BGBl. II Nr. 470/2012"} -->
+<!-- {"label":"§ 1","id":"NOR40188825","since":"2017-01-01","amended_by":"BGBl. II Nr. 400/2016"} -->
 
 **Aufsichtsbezirke der allgemeinen Arbeitsinspektorate**
 § 1. Das Bundesgebiet wird in folgende Aufsichtsbezirke der allgemeinen Arbeitsinspektorate eingeteilt:
@@ -26,9 +26,9 @@ language_status: "official"
 - 4. Aufsichtsbezirk:
 7., 12., 13., 14. und 15. Wiener Gemeindebezirk;
 - 5. Aufsichtsbezirk:
-23. Wiener Gemeindebezirk; die Verwaltungsbezirke Bruck a. d. Leitha, Mödling und Tulln; das rechts der Donau gelegene Gebiet des Verwaltungsbezirks Wien-Umgebung;
+23. Wiener Gemeindebezirk; die Verwaltungsbezirke Bruck a. d. Leitha, Mödling und Tulln;
 - 6. Aufsichtsbezirk:
-21. und 22. Wiener Gemeindebezirk; die Verwaltungsbezirke Gänserndorf, Hollabrunn, Korneuburg und Mistelbach; das links der Donau gelegene Gebiet des Verwaltungsbezirks Wien-Umgebung;
+21. und 22. Wiener Gemeindebezirk; die Verwaltungsbezirke Gänserndorf, Hollabrunn, Korneuburg und Mistelbach;
 - 7. Aufsichtsbezirk:
 die Stadt Wiener Neustadt; die Verwaltungsbezirke Baden, Neunkirchen und Wiener Neustadt;
 - 8. Aufsichtsbezirk:
@@ -77,7 +77,7 @@ für den 18. Aufsichtsbezirk in Vöcklabruck;
 für den 19. Aufsichtsbezirk in Wels.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12106862","since":"1993-04-01"} -->
+<!-- {"label":"§ 3","id":"NOR40188827","since":"2017-01-01","amended_by":"BGBl. II Nr. 400/2016"} -->
 
 **Arbeitsinspektorat für Bauarbeiten**
 § 3. (1) Die Wahrnehmung des Arbeitnehmerschutzes bei Bauarbeiten im Gebiet des 1. bis 6. Aufsichtsbezirkes wird dem Arbeitsinspektorat für Bauarbeiten mit Sitz in Wien übertragen. Dies gilt für Bau-, Erd- und Wasserbauarbeiten einschließlich aller mit diesen Arbeiten verbundenen baugewerblichen Arbeiten, Bauneben- und Bauhilfsarbeiten.
@@ -85,18 +85,18 @@ für den 19. Aufsichtsbezirk in Wels.
 (3) Erstreckt sich eine Baustelle über diesen örtlichen Wirkungsbereich hinaus auch auf andere Aufsichtsbezirke, so ist für die Wahrnehmung des Arbeitnehmerschutzes auf der gesamten Baustelle das Arbeitsinspektorat für Bauarbeiten zuständig, wenn sich die Leitung der Baustelle in seinem örtlichen Wirkungsbereich befindet. Befindet sich die Leitung der Baustelle außerhalb des örtlichen Wirkungsbereiches, so ist für die Wahrnehmung des Arbeitnehmerschutzes auf der gesamten Baustelle jenes allgemeine Arbeitsinspektorat zuständig, in dessen Aufsichtsbezirk sich die Leitung befindet.
 (4) Die Befugnisse nach § 8 Abs. 1 und 2 ArbIG (Einsichtnahme in Unterlagen, Anfertigung von Ablichtungen, Abschriften oder Auszügen) stehen dem Arbeitsinspektorat für Bauarbeiten hinsichtlich aller Unterlagen zu, die sich auf den im örtlichen Wirkungsbereich gelegenen Baustellen befinden. Die Befugnisse nach § 8 Abs. 3 ArbIG (Anforderung von Unterlagen) stehen dem Arbeitsinspektorat für Bauarbeiten hinsichtlich aller Unterlagen zu, die mit dem Schutz der auf den im örtlichen Wirkungsbereich gelegenen Baustellen beschäftigten Arbeitnehmer/innen im Zusammenhang stehen, unabhängig davon, ob sich diese Unterlagen im örtlichen Wirkungsbereich befinden.
 (5) Die Befugnisse nach § 9 ArbIG (Feststellung und Anzeige von Übertretungen) stehen hinsichtlich der im örtlichen Wirkungsbereich gelegenen Baustellen sowohl dem Arbeitsinspektorat für Bauarbeiten als auch jenem allgemeinen Arbeitsinspektorat zu, in dessen Aufsichtsbezirk die Betriebsstätte liegt, der diese Baustelle organisatorisch zuzurechnen ist.
-(6) In Verwaltungsstrafverfahren, die ohne Anzeige eines Arbeitsinspektorates eingeleitet wurden, ist im Sinne des § 15 Abs. 6 ArbIG das Arbeitsinspektorat für Bauarbeiten zuständig, wenn sich das Verwaltungsstrafverfahren auf Baustellen bezieht, die in seinem örtlichen Wirkungsbereich gelegen sind. Ist in einem Verwaltungsstrafverfahren das Arbeitsinspektorat für Bauarbeiten zu beteiligen und findet im Berufungsverfahren eine mündliche Verhandlung außerhalb seines örtlichen Wirkungsbereiches statt, so kann sich das Arbeitsinspektorat für Bauarbeiten durch ein Organ jenes allgemeinen Arbeitsinspektorates vertreten lassen, das am Verhandlungsort seinen Sitz hat.
+(6) In Verwaltungsstrafverfahren, die ohne Anzeige eines Arbeitsinspektorates eingeleitet wurden, ist im Sinne des § 15 Abs. 6 ArbIG das Arbeitsinspektorat für Bauarbeiten zuständig, wenn sich das Verwaltungsstrafverfahren auf Baustellen bezieht, die in seinem örtlichen Wirkungsbereich gelegen sind. Ist in einem Verwaltungsstrafverfahren das Arbeitsinspektorat für Bauarbeiten zu beteiligen und findet im Beschwerdeverfahren eine mündliche Verhandlung außerhalb seines örtlichen Wirkungsbereiches statt, so kann sich das Arbeitsinspektorat für Bauarbeiten durch ein Organ jenes allgemeinen Arbeitsinspektorates vertreten lassen, das am Verhandlungsort seinen Sitz hat.
 (7) Wird ein Verwaltungsverfahren im Sinne des § 12 ArbIG ohne Antrag eines Arbeitsinspektorates eingeleitet, so ist das Arbeitsinspektorat für Bauarbeiten zu beteiligen, wenn sich das Verfahren auch auf eine oder mehrere im örtlichen Wirkungsbereich gelegene Baustelle bezieht.
 (8) Für die Durchführung von Verwaltungsverfahren ist das Arbeitsinspektorat für Bauarbeiten nur zuständig, wenn sich das Verfahren auf im örtlichen Wirkungsbereich gelegene Baustellen bezieht und diese Baustellen keiner Betriebsstätte organisatorisch zuzurechnen sind. Die Aufgaben und Befugnisse nach § 10 Abs. 3 bis 6 stehen dem Arbeitsinspektorat für Bauarbeiten hinsichtlich aller im örtlichen Wirkungsbereich gelegenen Baustellen unabhängig davon zu, ob diese Baustelle einer Betriebsstätte organisatorisch zuzurechnen sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40050372","since":"2004-03-04","amended_by":"BGBl. II Nr. 106/2004"} -->
+<!-- {"label":"§ 4","id":"NOR40188828","since":"2017-01-01","amended_by":"BGBl. II Nr. 400/2016"} -->
 
 **Wahrnehmung des Arbeitnehmerschutzes nach dem Heimarbeitsgesetz 1960**
-§ 4. (1) Für die Wahrnehmung des Arbeitnehmerschutzes nach dem Heimarbeitsgesetz 1960, BGBl. Nr. 105/1961, in der jeweils geltenden Fassung, stehen die Befugnisse nach dem Arbeitsinspektionsgesetz 1993 und dem Heimarbeitsgesetz 1960 den Arbeitsinspektoraten für den 7. bis 19. Aufsichtsbezirk nach Maßgabe der nachstehenden Bestimmungen hinsichtlich aller Auftraggeber/innen, Heimarbeiter/innen, Zwischenmeister/innen und Mittelspersonen zu, die im Aufsichtsbezirk ihren Standort bzw. Aufenthalt haben. Dem Arbeitsinspektorat für den 6. Aufsichtsbezirk stehen diese Befugnisse hinsichtlich aller Auftraggeber/innen, Heimarbeiter/innen, Zwischenmeister/innen und Mittelspersonen zu, die im 1. bis 6. Aufsichtsbezirk (örtlicher Wirkungsbereich) ihren Standort bzw. Aufenthalt haben. Die Entgeltberechnung hinsichtlich aller Auftraggeber/innen, Heimarbeiter/innen, Zwischenmeister/innen und Mittelspersonen die im 1. bis 6. Aufsichtsbezirk (örtlicher Wirkungsbereich) ihren Standort bzw. Aufenthalt haben, kann auch vom Arbeitsinspektorat für den 3. Aufsichtsbezirk vorgenommen werden.
-(2) Wenn Auftraggeber/innen außerhalb jenes Aufsichtsbezirkes bzw. örtlichen Wirkungsbereiches (Abs. 1), in dem sie ihren Standort haben, Heimarbeiter/innen, Zwischenmeister/innen oder Mittelspersonen beschäftigen, so stehen die Befugnisse auch jenem Arbeitsinspektorat zu, in dessen Aufsichtsbezirk bzw. örtlichem Wirkungsbereich diese Personen ihren Aufenthalt haben.
-(3) Die Anzeige bei erstmaliger Vergabe von Heimarbeit gemäß § 5 Abs. 1 und die Vorlage der nach § 7 Abs. 1 des Heimarbeitsgesetzes 1960 zu führenden Liste hat an jenes Arbeitsinspektorat zu erfolgen, in dessen Aufsichtsbezirk bzw. örtlichem Wirkungsbereich der/die Verpflichtete seinen/ihren Standort hat.
-(4) In Verwaltungsstrafverfahren wegen Übertretung des Heimarbeitsgesetzes 1960, die ohne Anzeige eines Arbeitsinspektorates eingeleitet wurden, ist im Sinne des § 15 Abs. 6 ArbIG jenes Arbeitsinspektorat zuständig, in dessen Aufsichtsbezirk bzw. örtlichem Wirkungsbereich der Auftraggeber/die Auftraggeberin, auf die sich das Verfahren bezieht, seinen/ihren Standort hat. Ist in einem Verwaltungsstrafverfahren nicht das Arbeitsinspektorat für den 3. Aufsichtsbezirk zu beteiligen, sondern ein anderes Arbeitsinspektorat, und findet im Berufungsverfahren eine mündliche Verhandlung in Wien statt, so kann sich das zuständige Arbeitsinspektorat durch ein Organ des Arbeitsinspektorates für den 3. Aufsichtsbezirk vertreten lassen.
+§ 4. (1) Für die Wahrnehmung des Arbeitnehmerschutzes nach §§ 16 und 17 des Heimarbeitsgesetzes 1960, BGBl. Nr. 105/1961, in der jeweils geltenden Fassung, stehen die Befugnisse nach dem Arbeitsinspektionsgesetz 1993 und dem Heimarbeitsgesetz 1960 den Arbeitsinspektoraten für den 7. bis 18. Aufsichtsbezirk hinsichtlich aller Auftraggeber/innen und Heimarbeiter/innen zu, die im Aufsichtsbezirk ihren Standort bzw. Aufenthalt haben. Dem Arbeitsinspektorat für den 6. Aufsichtsbezirk stehen diese Befugnisse hinsichtlich aller Auftraggeber/innen und Heimarbeiter/innen zu, die im 2., 3., 5. und 6. Aufsichtsbezirk (örtlicher Wirkungsbereich) ihren Standort bzw. Aufenthalt haben. Der örtliche Wirkungsbereich des Arbeitsinspektorates für den 6. Aufsichtsbezirk umfasst bis zum Ablauf des 30. April 2017 auch den 1. Aufsichtsbezirk und bis zum Ablauf des 31. Oktober 2019 auch den 4. Aufsichtsbezirk.
+(2) Wenn Auftraggeber/innen außerhalb jenes Aufsichtsbezirkes bzw. örtlichen Wirkungsbereiches (Abs. 1), in dem sie ihren Standort haben, Heimarbeiter/innen beschäftigen, so stehen die Befugnisse auch jenem Arbeitsinspektorat zu, in dessen Aufsichtsbezirk bzw. örtlichem Wirkungsbereich diese Personen ihren Aufenthalt haben.
+(Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 400/2016)
+(4) In Verwaltungsstrafverfahren wegen Übertretung von §§ 16 oder 17 des Heimarbeitsgesetzes 1960, die ohne Anzeige eines Arbeitsinspektorates eingeleitet wurden, ist im Sinne des § 15 Abs. 6 ArbIG jenes Arbeitsinspektorat zuständig, in dessen Aufsichtsbezirk bzw. örtlichem Wirkungsbereich der Auftraggeber/die Auftraggeberin, auf die sich das Verfahren bezieht, seinen/ihren Standort hat.
 
 ## § 4a
 <!-- {"label":"§ 4a","id":"NOR40174835","since":"2015-10-01","amended_by":"BGBl. II Nr. 269/2015"} -->
