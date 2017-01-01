@@ -20,9 +20,9 @@ language_status: "official"
 (3) Die Beihilfe für die Träger des öffentlichen Fürsorgewesens ergibt sich weiters aus einem Ausgleich für die Kürzung der Beihilfe bei Kranken- oder Kuranstalten auf Grund von Leistungen an den Träger des öffentlichen Fürsorgewesens, sofern der Kürzungsbetrag dem Träger des öffentlichen Fürsorgewesens in der über diese Leistung gelegten Rechnung bekanntgegeben wird.
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40137501","since":"2014-03-01","amended_by":"BGBl. I Nr. 22/2012"} -->
+<!-- {"label":"§ 1a","id":"NOR40190529","since":"2017-01-01","amended_by":"BGBl. I Nr. 17/2017"} -->
 
-§ 1a. Zusätzlich zur Beihilfe nach § 1 ist einzelnen Sozialversicherungsträgern und dem Ausgleichsfonds der Gebietskrankenkassen eine pauschalierte Beihilfe in der Höhe von 122 Millionen Euro pro Jahr zu gewähren. Ab dem Folgejahr der erstmaligen Gewährung richtet sich die Höhe dieser pauschalierten Beihilfe nach dem mit der Aufwertungszahl für dieses Kalenderjahr nach § 108 Abs. 2 ASVG vervielfachten Vorjahreswert. Von dieser pauschalierten Beihilfe sind 76% dem Ausgleichsfonds der Gebietskrankenkassen und der verbleibende Betrag einzelnen Sozialversicherungsträgern zu überweisen. Diese Sozialversicherungsträger und der auf sie entfallende Anteil der pauschalierten Beihilfe sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Gesundheit durch Verordnung festzusetzen.
+§ 1a. Zusätzlich zur Beihilfe nach § 1 ist dem Ausgleichsfonds der Gebietskrankenkassen eine pauschalierte Beihilfe in der Höhe von 122 Millionen Euro pro Jahr zu gewähren. Ab dem Folgejahr der erstmaligen Gewährung richtet sich die Höhe dieser pauschalierten Beihilfe nach dem mit der Aufwertungszahl für dieses Kalenderjahr nach § 108 Abs. 2 ASVG vervielfachten Vorjahreswert.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40189413","since":"2016-12-31","amended_by":"BGBl. I Nr. 116/2016"} -->
