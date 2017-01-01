@@ -646,12 +646,13 @@ Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels d
 
 **Beiträge zur Zusatzversicherung in der Krankenversicherung**
 § 31. (1) Versicherte, die gemäß § 9 eine Zusatzversicherung abgeschlossen haben, haben für die Dauer dieser Versicherung den Beitrag nach Maßgabe des Abs. 2 zu entrichten.
-(2) Der Beitrag nach Abs. 1 ist durch die Satzung festzusetzen. Er darf höchstens 100 % des Beitrages der Versicherten zur Pflichtversicherung auf Grund der vorläufigen Beitragsgrundlage (§ 25a) betragen. Unterschreitet die vorläufige Beitragsgrundlage den Betrag von 1 088 € (Anm. 1), so kommt anstelle der vorläufigen Beitragsgrundlage, dieser Betrag zur Anwendung. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2013, der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag. Die Beiträge sind so festzusetzen, dass mit dem sich hieraus ergebenden Beitragsaufkommen der laufende Aufwand der Zusatzversicherung gedeckt und weiters die Ansammlung bzw. die Erhaltung einer gesonderten Barreserve in der Höhe des dreifachen durchschnittlichen Monatsaufwandes der Zusatzversicherung der letzten zwei Geschäftsjahre sichergestellt erscheint.
-(______________
-Anm. 1: gemäß BGBl. II Nr. 441/2012 für 2013: 1 118,46 €
-gemäß BGBl. II Nr. 434/2013 für 2014: 1 143,07 €
-gemäß BGBl. II Nr. 288/2014 für 2015: 1 173,93 €
-gemäß BGBl. II Nr. 417/2015 für 2016: 1 202,10 €)
+(2) Der Beitrag nach Abs. 1 ist durch die Satzung festzusetzen (Anm. 1). Er darf höchstens 100 % des Beitrages der Versicherten zur Pflichtversicherung auf Grund der vorläufigen Beitragsgrundlage (§ 25a) betragen. Erforderlichenfalls kann zur Sicherstellung einer ausgeglichenen Gebarung durch die Satzung ein Mindestbeitrag festgesetzt werden. Die Beiträge sind so festzusetzen, dass mit dem sich hieraus ergebenden Beitragsaufkommen der laufende Aufwand der Zusatzversicherung gedeckt und weiters die Ansammlung bzw. die Erhaltung einer gesonderten Barreserve in der Höhe des dreifachen durchschnittlichen Monatsaufwandes der Zusatzversicherung der letzten zwei Geschäftsjahre sichergestellt erscheint.
+(_____________________
+Anm. 1: gemäß BGBl. II Nr. 391/2016 für 2017: 1 230,95 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 1 266,65 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 1 291,98 €
+gemäß BGBl. II Nr. 348/2019 für 2020: 1 332,03 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 1 375,99 €; jedoch entfallen mit 28.1.2021 gemäß BGBl. II Nr. 36/2021)
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40174393","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
@@ -1719,13 +1720,17 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 (3) Krankengeld ist bis zur Höchstdauer von 26 Wochen für ein und dieselbe Krankheit, auch wenn während dieser Zeit zu der Krankheit, für die Krankengeld zuerst gewährt wurde, eine neue Krankheit hinzugetreten ist, zu gewähren. Auf die Höchstdauer sind die ersten drei Tage der Arbeitsunfähigkeit anzurechnen. Werden anspruchsberechtigte Versicherte nach Beendigung des Krankengeldbezuges vor Ablauf der Höchstdauer neuerlich, und zwar innerhalb einer Frist von 26 Wochen, infolge der Krankheit, für die bereits Krankengeld gewährt wurde, arbeitsunfähig, so gilt dies als Fortsetzung und sind diese Zeiten zur Feststellung der Höchstdauer zusammenzurechnen.
 (4) Anspruchsberechtigte Versicherte, die bereits für 26 Wochen hintereinander oder insgesamt für ein und dieselbe Krankheit Krankengeld bezogen haben, erlangen erst wieder nach Ablauf von 26 Wochen (gerechnet vom Tag der Aussteuerung nach Abs. 3 an) für dieselbe Krankheit, für die der weggefallene Anspruch auf Krankengeld bestanden hat, einen neuen Anspruch in dem im Abs. 3 angeführten Ausmaß.
 (5) Die Satzung kann die im Abs. 3 erster Satz vorgesehene Höchstdauer auf 52 Wochen verlängern.
-(6) Das tägliche Krankengeld wird durch die Satzung festgesetzt und darf 80 % der vorläufigen Beitragsgrundlage (§ 25a), geteilt durch 30, nicht überschreiten. Es gebührt jedoch mindestens in Höhe von 26,97 € (Anm. 1). An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2013, der unter Bedachtnahme auf § 51 mit dem jeweiligen Anpassungsfaktor (§ 47) vervielfachte Betrag.
-_________________
-Anm. 1: gemäß BGBl. II Nr. 441/2012 für 2013: 27,73 €
-gemäß BGBl. II Nr. 434/2013 für 2014: 28,40 €
-gemäß BGBl. II Nr. 288/2014 für 2015: 28,88 €
-gemäß BGBl. II Nr. 417/2015 für 2016: 29,23 €
-gemäß BGBl. II Nr. 391/2016 für 2017: 29,46 €)
+(6) Das tägliche Krankengeld wird durch die Satzung festgesetzt und darf 80 % der vorläufigen Beitragsgrundlage (§ 25a), geteilt durch 30, nicht überschreiten (Anm. 1). Dabei ist darauf Bedacht zu nehmen, dass der sich daraus ergebende Leistungsaufwand das zu erwartende Beitragsaufkommen aus der Zusatzversicherung nicht überschreitet.
+(_____________________
+Anm. 1: gemäß BGBl. II Nr. 339/2017 für 2018: 29,93 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 30,53 €
+gemäß BGBl. II Nr. 348/2019 für 2020: 31,08 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 31,55 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 32,12 €
+gemäß BGBl. II Nr. 459/2022 für 2023: 33,98 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 37,28 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 38,99 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 40,04 €)
 
 ## § 107
 <!-- {"label":"§ 107","id":"NOR40146868","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
