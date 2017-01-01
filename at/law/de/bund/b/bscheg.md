@@ -13,7 +13,7 @@ language_status: "official"
 # Bauarbeiter-Schlechtwetterentschädigungsgesetz 1957
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40068662","since":"2005-09-01","amended_by":"BGBl. I Nr. 104/2005"} -->
+<!-- {"label":"§ 1","id":"NOR40185938","since":"2017-01-01","amended_by":"BGBl. I Nr. 72/2016"} -->
 
 **Geltungsbereich.**
 § 1. (1) Unter den Geltungsbereich dieses Bundesgestzes fallen Betriebe folgender Art:
@@ -26,14 +26,15 @@ Zimmereibetriebe,
 Gipserbetriebe,
 Dachdeckerbetriebe,
 Pflastererbetriebe,
-Gerüsteaufbau- und Gerüstverleihbetriebe.
+Gerüsteaufbau- und Gerüstverleihbetriebe,
+Brunnenmeisterbetriebe.
 (2) Unter den Geltungsbereich dieses Bundesgesetzes fallen auch Betriebe der im Abs. 1 genannten Art, die von öffentlich-rechtlichen Körperschaften geführt werden.
 (3) Der Geltungsbereich dieses Bundesgesetzes erstreckt sich auch auf Arbeiten, die von öffentlich-rechtlichen Körperschaften sowie den von diesen verwalteten Anstalten, Stiftungen und Fonds in Eigenregie durchgeführt werden, soweit diese Arbeiten ihrer Art nach in die Gewerbeberechtigung eines der im Abs. 1 angeführten Betriebe fallen würden. Güterwegebauten, die von öffentlich-rechtlichen Körperschaften mit eigenen land- und fortwirtschaftlichen Arbeitskräften in Eigenregie durchgeführt werden, fallen jedoch nicht unter den Geltungsbereich dieses Bundesgesetz.
 (4) Wenn Arbeitnehmer in anderen als den im Abs. 1 angeführten Betrieben in ähnlicher Weise arbeitsbehindernden Einwirkungen durch Schlechtwetter ausgesetzt sind, die die Gewährung einer Schlechtwetterentschädigung notwendig machen, sind diese Betriebe durch Verordnung des des Bundesministers für Wirtschaft und Arbeit in den Geltungsbereich dieses Bundesgesetzes einzubeziehen.
 (5) Arbeitskräfteüberlassungsbetriebe fallen bezüglich jener Arbeitnehmer, die gemäß § 2 Abs. 1 lit. h des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes (BUAG) in den Sachbereich der Urlaubsregelung einbezogen sind, in den Geltungsbereich dieses Bundesgesetzes.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40028066","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 2","id":"NOR40185939","since":"2017-01-01","amended_by":"BGBl. I Nr. 72/2016"} -->
 
 § 2. Die Bestimmungen dieses Bundesgesetzes finden keine Anwendung auf Personen,
 - a) die vorwiegend Angestelltentätigkeit im Sinne des Angestelltengesetzes, BGBl. Nr. 292/1921, verrichten;
@@ -42,16 +43,16 @@ Gerüsteaufbau- und Gerüstverleihbetriebe.
 - d) die bis zur Höchstdauer von drei Monaten zu Ausbildungszwecken beschäftigt werden;
 - e) die in einem öffentlich-rechtlichen Dienstverhältnis stehen;
 - f) die Arbeitnehmer öffentlicher Eisenbahnen einschließlich der Straßenbahnen sind;
-- g) die bei Eigenregiearbeiten öffentlich-rechtlicher Körperschaften (§ 1 Abs. 3) beschäftigt werden, wenn für sie auf Grund einer anderen gesetzlichen Vorschrift, einer dienstrechtlichen Regelung (Dienstordnung und dergleichen) oder eines Kollektivvertrages eine Schlechtwetterregelung besteht, die nicht ungünstiger ist als die in diesem Bundesgesetz vorgesehene Regelung;
-- h) die in einem Lehrverhältnis stehen.
+- g) die bei Eigenregiearbeiten öffentlich-rechtlicher Körperschaften (§ 1 Abs. 3) beschäftigt werden, wenn für sie auf Grund einer anderen gesetzlichen Vorschrift, einer dienstrechtlichen Regelung (Dienstordnung und dergleichen) oder eines Kollektivvertrages eine Schlechtwetterregelung besteht, die nicht ungünstiger ist als die in diesem Bundesgesetz vorgesehene Regelung.
+(Anm.: lit. h aufgehoben durch BGBl. I Nr. 72/2016)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40144366","since":"2013-01-01","amended_by":"BGBl. I Nr. 117/2012"} -->
+<!-- {"label":"§ 3","id":"NOR40185940","since":"2017-01-01","amended_by":"BGBl. I Nr. 72/2016"} -->
 
 **Schlechtwetter.**
 § 3. (1) Schlechtwetter im Sinne dieses Bundesgesetzes liegt vor, wenn:
 - a) arbeitsbehindernde atmosphärische Einwirkungen (Regen, Schnee, Frost, Hitze und dergleichen) so stark oder so nachhaltig sind, daß die Arbeit nicht aufgenommen oder fortgesetzt oder die Aufnahme oder Fortsetzung der Arbeit den Arbeitnehmern nicht zugemutet werden kann oder
-- b) die Folgewirkungen dieser arbeitsbehindernden atmosphärischen Einwirkungen die Arbeit so erschweren, daß die Aufnahme und Fortsetzung der Arbeit technisch unmöglich ist oder den Arbeitnehmern nicht zugemutet werden kann.
+- b) die Folgewirkungen dieser arbeitsbehindernden atmosphärischen Einwirkungen die Arbeit so erschweren, daß die Aufnahme und Fortsetzung der Arbeit technisch unmöglich ist oder den Arbeitnehmern nicht zugemutet werden kann. Dies gilt nicht in Bezug auf Hitze.
 (2) Die Bauarbeiter-Urlaubs- und Abfertigungskasse hat Kriterien festzulegen, die das Vorliegen von Schlechtwetter im Sinne des Abs. 1 lit. a näher bestimmen (Schlechtwetterkriterien), und dies in geeigneter Weise kundzumachen.
 
 ## § 4
@@ -190,7 +191,7 @@ Gerüsteaufbau- und Gerüstverleihbetriebe.
 (11) §§ 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2016 treten mit 1. Jänner 2017 in Kraft.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40142975","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
+<!-- {"label":"§ 20","id":"NOR40190580","since":"2017-01-01","amended_by":"BGBl. I Nr. 32/2017"} -->
 
 **Übergangsbestimmungen**
 § 20. Zur Deckung des Aufwandes ist in den nachstehend genannten Jahren ein jährlicher Beitrag aus der Gebarung Arbeitsmarktpolitik zu leisten. Dieser beträgt in den Jahren 2007 bis 2014 jeweils 2,5 Mio. € und in den Jahren 2015 und 2016 jeweils 3 Mio. €. § 12 Abs. 3, 6 und 7 sind während dieser Zeit nicht anzuwenden.
