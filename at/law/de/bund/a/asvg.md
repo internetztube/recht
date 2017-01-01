@@ -5671,9 +5671,13 @@ gelten als Versicherungsmonate im Sinne dieses Bundesgesetzes, wenn sie im Über
 <!-- {"label":"§ 319b","id":"NOR40188799","since":"2017-01-01"} -->
 
 **Ersatzanspruch der Sozialversicherungsanstalt der gewerblichen Wirtschaft**
-§ 319b. (1) Die Allgemeine Unfallversicherungsanstalt hat der Sozialversicherungsanstalt der gewerblichen Wirtschaft den Aufwand für eine Unterstützungsleistung nach § 104a GSVG bis zum Höchstausmaß von 20,420 900 86 Mio. € jährlich zu ersetzen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2014, der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a) vervielfachte Betrag.
+§ 319b. (1) Die Allgemeine Unfallversicherungsanstalt hat der Sozialversicherungsanstalt der gewerblichen Wirtschaft den Aufwand für eine Unterstützungsleistung nach § 104a GSVG bis zum Höchstausmaß von 19 Millionen Euro (Anm. 1) jährlich zu ersetzen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2014, der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a) vervielfachte Betrag.
 (2) Regresseinnahmen sowie rückgeforderte, zu Unrecht erbrachte Leistungen der Sozialversicherungsanstalt der gewerblichen Wirtschaft sowie anteilige Verwaltungskosten der Allgemeinen Unfallversicherungsanstalt sind auf die Ersatzleistung anzurechnen.
 (3) Der Aufwandersatz hat quartalsmäßig jeweils bis zum Ende des Folgemonats nach entsprechender Rechnungslegung nach § 182b GSVG zu erfolgen.
+(______________
+Anm. 1: gemäß BGBl. II Nr. 391/2016 für 2017: 20,911 002 48 Mio. €
+gemäß BGBl. II Nr. 339/2017 für 2018: 21,517 421 55 Mio. €
+gemäß BGBl. II Nr. 329/2018 für 2019: 21,947 769 98 Mio. €)
 
 ## § 320
 <!-- {"label":"§ 320","id":"NOR12093855","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
@@ -7780,7 +7784,7 @@ Zu diesem Sicherungsbeitrag ist ein Zusatzbeitrag nach § 31 Abs. 3 Z 9 zu leist
 <!-- {"label":"§ 471c","id":"NOR40190827","since":"2017-01-01"} -->
 
 **Pflichtversicherung**
-§ 471c. Die Pflichtversicherung tritt nur ein, wenn das dem Dienstnehmer im betreffenden Beitragszeitraum für einen Arbeitstag im Durchschnitt gebührende Entgelt den nach § 5 Abs. 2 Z 1 geltenden Betrag übersteigt.
+§ 471c. Die Pflichtversicherung tritt nur dann ein, wenn das dem Dienstnehmer/der Dienstnehmerin im betreffenden Kalendermonat gebührende Entgelt den nach § 5 Abs. 2 geltenden Betrag übersteigt.
 
 ## § 471d
 <!-- {"label":"§ 471d","id":"NOR40088204","since":"2008-01-01"} -->
