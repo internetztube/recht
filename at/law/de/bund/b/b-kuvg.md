@@ -68,7 +68,7 @@ wenn sie auf Grund ihrer letzten Beschäftigung vor dem Anfall der Pension oder 
 (4) Der Wohnsitz in Grenzorten der benachbarten Staaten ist dem Wohnsitz im Inland gleichzuhalten. Als Grenzort gilt ein im Ausland gelegener Ort, wenn die Ortsgrenze von der österreichischen Staatsgrenze nicht mehr als zehn Kilometer in der Luftlinie entfernt ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40146678","since":"2012-09-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+<!-- {"label":"§ 2","id":"NOR40172681","since":"2017-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
 
 **Ausnahmen von der Krankenversicherung**
 § 2. (1) Von der Krankenversicherung sind – unbeschadet Abs. 2 – jeweils nur hinsichtlich der, von den folgenden Ausnahmetatbeständen umfassten Tätigkeiten ausgenommen:
@@ -93,7 +93,7 @@ Kranken- und Unfallfürsorge der Tiroler Gemeindebeamten,
 Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 (Anm.: Z 3 aufgehoben durch BGBl. Nr. 414/1996)
 - 4. die Versicherungsvertreter in den Verwaltungskörpern der Versicherungsanstalt öffentlich Bediensteter sowie die Mitglieder des Beirates gemäß den §§ 149a ff.;
-- 5. die in § 1 Abs. 1 Z 1 bis 5, 8 bis 11, 14a, 16, 17, 21 und 22 bezeichneten Personen, wenn ihre Beitragsgrundlage oder die Summe ihrer Beitragsgrundlagen nach § 19 den im § 5 Abs. 2 Z 2 ASVG genannten Betrag nicht übersteigen würden;
+- 5. die in § 1 Abs. 1 Z 1 bis 5, 8 bis 11, 14a, 16, 17, 21 und 22 bezeichneten Personen, wenn ihre Beitragsgrundlage oder die Summe ihrer Beitragsgrundlagen nach § 19 den im § 5 Abs. 2 ASVG genannten Betrag nicht übersteigen würden;
 - 6. die ehrenamtlich tätigen Bewährungshelfer im Sinne des Bewährungshilfegesetzes sowie die ehrenamtlich tätigen Sachwalter im Sinne des Vereinssachwalter- und Patientenanwaltsgesetzes;
 - 7. die Mitglieder der Vollzugskommissionen nach § 18 des Strafvollzugsgesetzes;
 - 8. die im § 1 Abs. 1 bezeichneten Personen, die Zivildienst im Sinne des Zivildienstgesetzes 1986, BGBl. Nr. 679, leisten.
@@ -174,13 +174,13 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 - 3. wenn der fällige Beitrag nicht binnen zwei Monaten nach Ablauf des Monates, für den er gelten soll, gezahlt worden ist, mit dem Ende des Monates, für den zuletzt ein Beitrag entrichtet worden ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40066225","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 8","id":"NOR40172682","since":"2017-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
 
 **Formalversicherung**
 § 8. (1) Hat die Versicherungsanstalt bei einer nicht der Versicherung nach diesem oder einem anderen Bundesgesetz unterliegenden Person auf Grund der bei ihr vorbehaltlos erstatteten, nicht vorsätzlich unrichtigen Anmeldung den Bestand der Versicherung als gegeben angesehen und für den vermeintlich Versicherten sechs Monate ununterbrochen die Beiträge unbeanstandet angenommen, so besteht ab dem Zeitpunkt, für den erstmals die Beiträge entrichtet worden sind, eine Formalversicherung.
 (2) Die Formalversicherung endet, wenn nicht eine frühere Beendigung gemäß § 6 eintritt, mit dem Tage der Zustellung des Bescheides der Versicherungsanstalt über das Ausscheiden aus der Versicherung.
 (3) Die Formalversicherung hat die gleichen Rechtswirkungen wie eine zu Recht bestehende Versicherung.
-(4) Hat eine nach § 2 Abs. 1 Z 5 von der Krankenversicherung ausgenommene Person dem Versicherungsträger glaubhaft mitgeteilt, dass die Summe ihrer Beitragsgrundlagen nach § 19 aus mehreren versicherungspflichtigen Tätigkeiten nach diesem Bundesgesetz den im § 5 Abs. 2 Z 2 ASVG angeführten Betrag im monatlichen Durchschnitt voraussichtlich übersteigen wird, so besteht ab dem Zeitpunkt, für den erstmals die Beiträge entrichtet worden sind, eine Formalversicherung. Die Abs. 2 und 3 sind anzuwenden
+(4) Hat eine nach § 2 Abs. 1 Z 5 von der Krankenversicherung ausgenommene Person dem Versicherungsträger glaubhaft mitgeteilt, dass die Summe ihrer Beitragsgrundlagen nach § 19 aus mehreren versicherungspflichtigen Tätigkeiten nach diesem Bundesgesetz den im § 5 Abs. 2 ASVG angeführten Betrag im monatlichen Durchschnitt voraussichtlich übersteigen wird, so besteht ab dem Zeitpunkt, für den erstmals die Beiträge entrichtet worden sind, eine Formalversicherung. Die Abs. 2 und 3 sind anzuwenden
 (5) Abs. 1 gilt entsprechend für den Antrag eines vermeintlich Versicherungsberechtigten auf Selbstversicherung. Die Abs. 2 und 3 sind mit der Maßgabe anzuwenden, dass die Formalversicherung auch dann endet, wenn die Person ihre Mitteilung widerruft.
 
 ## § 9
@@ -291,7 +291,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 18. Die Mittel zur Bestreitung der Aufwendungen in der Krankenversicherung nach diesem Bundesgesetz werden, soweit sie nicht durch sonstige Einnahmen gedeckt sind, durch Beiträge der Dienstgeber und der Dienstnehmer aufgebracht.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40178546","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 19","id":"NOR40178545","since":"2017-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Beitragsgrundlage**
 § 19. (1) Grundlage für die Bemessung der allgemeinen Beiträge ist
@@ -331,7 +331,7 @@ Anm. 1: ab 1.1.2015 beträgt die Höchstbeitragsgrundlage 4 650,00 € vgl. BGBl
 (3) Weist der Versicherte/die Versicherte für die geringfügige Tätigkeit bis zum 30. Juni des Kalenderjahres, das dem Jahr der Beitragsgrundlagenbildung gemäß den Abs. 1 und 2 folgt, die tatsächlichen allgemeinen monatlichen Beitragsgrundlagen für die einzelnen Kalendermonate nach, so sind diese für die Feststellung der Vollversicherungspflicht und für die Bemessung der Beiträge maßgeblich.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40174439","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"§ 20","id":"NOR40174438","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Allgemeine Beiträge**
 § 20. (1) Als allgemeiner Beitrag sind, sofern sich nicht aus Abs. 2 etwas anderes ergibt, 7,305% der Beitragsgrundlage (§ 19) zu leisten.
@@ -366,7 +366,7 @@ Anm. 1: ab 1.1.2015 beträgt die Höchstbeitragsgrundlage 4 650,00 € vgl. BGBl
 (2) Der Pauschalbeitrag nach § 20d ist unter Bedachtnahme auf Abs. 1 auch von den Sonderzahlungen zu leisten.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40174443","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"§ 22","id":"NOR40174442","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Aufteilung der Beitragslast**
 § 22. (1) Von den nach den §§ 20 Abs. 1 und 21 festgesetzten Beiträgen entfallen auf den Versicherten 4,1% der Beitragsgrundlage und auf den Dienstgeber 3,205% der Beitragsgrundlage; ist die Beitragsgrundlage ein Waisenversorgungsgenuss, so hat der Dienstgeber den Beitrag zur Gänze allein zu tragen.
@@ -1886,7 +1886,7 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 (6) Beschließt die Generalversammlung ungeachtet eines Antrages der Kontrollversammlung auf Verfolgung von Ansprüchen gegen Mitglieder des Vorstandes von einer Verfolgung abzusehen, so hat die Kontrollversammlung hievon die Aufsichtsbehörde in Kenntnis zu setzen. Diese kann in einem solchen Falle auf Antrag der Kontrollversammlung deren Vorsitzenden beauftragen, die Verfolgung namens der Versicherungsanstalt einzuleiten.
 
 ## § 147a
-<!-- {"label":"§ 147a","id":"NOR40150983","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
+<!-- {"label":"§ 147a","id":"NOR40190429","since":"2017-01-01","amended_by":"BGBl. I Nr. 26/2017"} -->
 
 **Zustimmung der Kontrollversammlung**
 § 147a. (1) In folgenden Angelegenheiten bedürfen Beschlüsse des Vorstandes zu ihrer Wirksamkeit der Zustimmung der Kontrollversammlung:
