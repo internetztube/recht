@@ -52,15 +52,15 @@ nicht anzuwenden.
 (3) Die Höhe des Sockelbetrages und der Zuschläge ist in Werteinheiten festgesetzt. Eine Werteinheit entspricht 4,4% des Referenzbetrages gemäß § 3 Abs. 4 des Gehaltsgesetzes 1956.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40172081","since":"2015-06-30","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40189304","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
 
 **Sockelbetrag**
 § 3. (1) Der Sockelbetrag wird durch die Zulagengruppe bestimmt, in die der Bedienstete auf Grund seiner tatsächlichen Verwendung im Ausland einzureihen ist. Ist für die tatsächliche Verwendung im Ausland eine niedrigere Zulagengruppe vorgesehen, als der Verwendungs(Entlohnungs)gruppe eines Bediensteten im Inland entspricht, so ist der Bedienstete in die nächstniedrigere Zulagengruppe einzureihen.
 (2) Die Bediensteten sind einzureihen:
 | in der Verwendungs(Entlohnungs)gruppe | in die Zulagengruppe |
 | A 6, A 7, E/e, v5, P 4/p 4, h4, P 5/p 5, h5 und M ZCh | 1 |
-| A 4, A 5, D/d, v4, P 2/p 2, h2, P 3/p 3, h3, M BUO 2, M ZUO 2 und K 6/k 6 | 2 |
-| A 3, C/c, v3, P 1/p 1, h1, E 2a, E 2b, W 2, M BUO 1, M ZUO 1, K 3/k 3, K 4/k 4 und K 5/k 5 | 3 |
+| A 4, A 5, D/d, v4, P 2/p 2, h2, P 3/p 3, h3 und K 6/k 6 | 2 |
+| A 3, C/c, v3, P 1/p 1, h1, E 2a, E 2b, W 2, M BUO, M ZUO, K 3/k 3, K 4/k 4 und K 5/k 5 | 3 |
 | A 1, A 2, A/a, v1, B/b, v2, E 1, W 1, M BO 1, M ZO 1, M BO 2, M ZO 2, M ZO 3, H 1, H 2, K 1/k 1 und K 2/k 2 | 4 |
 (3) Der Sockelbetrag beträgt:
 | in der Zulagengruppe | Werteinheiten |
@@ -204,7 +204,7 @@ nicht für einen vollen Kalendermonat, so gebühren diese nur mit dem verhältni
 § 14. Bei berücksichtigungswürdigen Gründen, oder wenn es die Verhältnisse erfordern, ist dem Bediensteten auf Verlangen ein Vorschuss auf die monatlich gebührende Auslandszulage bis zu zwei Drittel der Zulage zu gewähren. Der Vorschuss ist bei der nächsten Auszahlung durch Abzug hereinzubringen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40172082","since":"2015-06-30","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 15","id":"NOR40189305","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
 
 **2. Abschnitt**
 **Dienstverhältnis aus Anlaß der Entsendung**
@@ -227,8 +227,8 @@ der für sie jeweils nach Abs. 3 in Betracht kommenden Entlohnungsgruppe.
 - 1. Diese Personen dürfen auch in einem aktiven Dienstverhältnis zum Bund stehen. Diese sind für die Dauer des Dienstvertrages nach Abs. 1 gegen Entfall der Bezüge oder des Monatsentgelts beurlaubt (Karenzurlaub). In diesen Fällen sind die bundesgesetzlichen Bestimmungen über die Auswirkungen des Karenzurlaubes und der Karenz auf den Arbeitsplatz nicht anzuwenden.
 - 2. Abweichend von Abs. 3 und 4 beträgt das nicht steigerungsfähige Monatsentgelt für Personen mit dem während einer Entsendung zu führenden Dienstgrad
   - a) Rekrut bis Zugsführer die Gehaltsstufe 10 der Verwendungsgruppe M ZCh,
-  - b) Wachtmeister und Oberwachtmeister die Gehaltsstufe 10 der Verwendungsgruppe M BUO 2,
-  - c) Stabswachtmeister bis Vizeleutnant die Gehaltsstufe 10 der Verwendungsgruppe M BUO 1,
+  - b) Wachtmeister und Oberwachtmeister die Gehaltsstufe 6 der Verwendungsgruppe M BUO,
+  - c) Stabswachtmeister bis Vizeleutnant die Gehaltsstufe 10 der Verwendungsgruppe M BUO,
   - d) Leutnant bis Hauptmann die Gehaltsstufe 8 der Verwendungsgruppe M BO 2 und
   - e) Major bis General die Gehaltsstufe 8 der Verwendungsgruppe M BO 1
 einer Beamtin oder eines Beamten gemäß den §§ 85 und 89 des Gehaltsgesetzes 1956.
