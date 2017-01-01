@@ -42,6 +42,20 @@ eingerichtet.
 - 4. die Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zuletzt geändert durch die Richtlinie 2014/67/EU, ABl. Nr. L 159 vom 28.5.2014 S. 11;
 umgesetzt.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR40192677","since":"2017-01-01","amended_by":"BGBl. I Nr. 54/2017"} -->
+
+**2. Abschnitt**
+**Gesundheitsberuferegister**
+**Registrierungsbehörden**
+§ 4. (1) Angehörige eines Gesundheitsberufs gemäß § 1 Abs. 2, die auf Grund der Ausübung ihres Berufs Mitglieder der Arbeiterkammer gemäß § 10 Arbeiterkammergesetz 1992, BGBl. Nr. 626/1991, sind, sind durch die Bundesarbeitskammer im übertragenen Wirkungsbereich zu registrieren. Die Bundesarbeitskammer hat die übertragenen Aufgaben unabhängig von ihren im eigenen Wirkungsbereich wahrzunehmenden Aufgaben gemäß Arbeiterkammergesetz 1992 ohne Unterschied der zu registrierenden Personen durchzuführen.
+(2) Die Bundesarbeitskammer kann die Arbeiterkammern mit der Durchführung der Verwaltungsverfahren gemäß Abs. 1 betrauen, die im Namen der Bundesarbeitskammer durchzuführen sind.
+(3) Die Bundesarbeitskammer und die Arbeiterkammern sind bei der Wahrnehmung der Aufgaben gemäß Abs. 1 und 2 Dienstleister im Sinne des § 4 Z 5 Datenschutzgesetz 2000 (DSG 2000), BGBl. I Nr. 165/1999.
+(4) Der Gesundheit Österreich GmbH obliegt die Durchführung des Registrierungsverfahrens für jene Angehörigen eines Gesundheitsberufs gemäß § 1 Abs. 2, die nicht von Abs. 1 erfasst sind.
+(5) Für Angehörige der Gesundheitsberufe gemäß § 1 Abs. 2, die sowohl unter Abs. 1 fallen als auch freiberuflich ihren Beruf ausüben, richtet sich die Zuständigkeit der Registrierungsbehörde gemäß Abs. 1 oder 4 nach der überwiegenden Art der Berufsausübung (freiberuflich, im Dienstverhältnis).
+(6) Zugriffsberechtigt auf das Register sind ausschließlich autorisierte Mitarbeiter/innen der Bundesarbeitskammer, der Arbeiterkammern und der Gesundheit Österreich GmbH. Die Erteilung der Zugriffsberechtigungen ist durch die Registrierungsbehörden nachvollziehbar zu dokumentieren. Die Dokumentation ist dem Bundesministerium für Gesundheit und Frauen auf dessen Verlangen zu übermitteln.
+(7) Der/Die Bundesminister/in für Gesundheit und Frauen hat zur Gewährleistung einer qualitativ hochwertigen und einheitlichen Registrierung dafür Sorge zu tragen, dass die Vernetzung und der Austausch der Registrierungsbehörden erfolgen.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40186847","since":"2017-01-01"} -->
 
@@ -134,6 +148,36 @@ auf deren Verlangen und Kosten, anonymisierte Datensätze bzw. -auswertungen zur
 (2) Die Gesundheit Österreich GmbH hat dem/der Bundesminister/in für Gesundheit und Frauen auf dessen/deren Aufforderung Auswertungen und Berichte über die Registrierung in nicht personenbezogener bzw. in anonymisierter Form zu übermitteln.
 (3) Die Gesundheit Österreich GmbH hat Angehörige von Gesundheitsberufen gemäß § 1 Abs. 2 in den eHealth-Verzeichnisdienst (§§ 9, 10 Gesundheitstelematikgesetz 2012 – GTelG 2012, BGBl. I Nr. 111/2012) einzutragen. Die Eintragung sowie die Berichtigung der Eintragungen erfolgt durch laufende elektronische Übermittlung der Daten aus dem Gesundheitsberuferegister an den/die Bundesminister/in für Gesundheit und Frauen.
 
+## § 13
+<!-- {"label":"§ 13","id":"NOR40192680","since":"2017-01-01","amended_by":"BGBl. I Nr. 54/2017"} -->
+
+**3. Abschnitt**
+**Registrierungsbeirat**
+**Registrierungsbeirat**
+§ 13. (1) Beim Bundesministerium für Gesundheit und Frauen ist ein Registrierungsbeirat einzurichten.
+(2) Dem Registrierungsbeirat gehören folgende Mitglieder an:
+- 1. ein/e rechtskundige/r Vertreter/in des Bundesministeriums für Gesundheit und Frauen als Vorsitzende/r,
+- 2. ein/e weitere/r Vertreter/in des Bundesministeriums für Gesundheit und Frauen,
+- 3. ein/e Vertreter/in der Gesundheit Österreich GmbH,
+- 4. ein/e Vertreter/in der Bundesarbeitskammer,
+- 5. ein/e Vertreter/in der Wirtschaftskammer Österreich,
+- 5a. ein/e Vertreter/in der Sozialwirtschaft Österreich,
+- 6. zwei von der Verbindungsstelle der Bundesländer nominierte Vertreter/innen der Länder,
+- 7. ein/e Vertreter/in des Österreichischen Gewerkschaftsbundes,
+- 8. ein/e vom Österreichischen Gewerkschaftsbund nominierte/r Berufsangehörige/r der Gesundheits- und Krankenpflegeberufe,
+- 9. sechs Vertreter/innen des Österreichischen Gesundheits- und Krankenpflegeverbands,
+- 10. drei vom Österreichischen Gewerkschaftsbund nominierte Berufsangehörige verschiedener Sparten der gehobenen medizinisch-technischen Dienste,
+- 11. je ein/e vom Dachverband der gehobenen medizinisch-technischen Dienste nominierte/r Vertreter/in der sieben Sparten der gehobenen medizinisch-technischen Dienste.
+Für jedes Mitglied ist ein stellvertretendes Mitglied zu nominieren.
+(3) Die Mitglieder gemäß Abs. 2 Z 3 bis 5a und 7 bis 11 sowie deren Stellvertreter/innen sind vom/von der Bundesminister/in für Gesundheit und Frauen für einen Zeitraum von fünf Jahren zu ernennen. Eine Wiederernennung ist möglich.
+(4) Die Mitglieder des Registrierungsbeirates üben ihre Aufgaben ehrenamtlich aus.
+(5) Die Mitglieder und stellvertretenden Mitglieder des Registrierungsbeirates sind zur Verschwiegenheit über alle ihnen aus ihrer Tätigkeit nach diesem Bundesgesetz bekannt gewordenen Tatsachen verpflichtet.
+(6) Der Registrierungsbeirat hat eine Geschäftsordnung zu beschließen, die die Erfüllung der ihm übertragenen Aufgaben sicherstellt. Die Geschäftsordnung hat nähere Bestimmungen insbesondere über die Einberufung, den Ablauf, die Anwesenheit, die Vertretung, die Beschlussfassung sowie die Anforderungen an die zu erstattenden Berichte gemäß Abs. 7 zu enthalten und bedarf für ihre Wirksamkeit der Genehmigung durch den/die Bundesminister/in für Gesundheit und Frauen.
+(7) Die Gesundheit Österreich GmbH und die Bundesarbeitskammer haben dem Registrierungsbeirat
+- 1. regelmäßig über die Durchführung der Registrierung gemäß §§ 15 bis 25, insbesondere über die Führung des Gesundheitsberuferegisters, die Eintragungen, die Versagungen der Eintragung, die Streichungen, die Zahl der ausgestellten Berufsausweise sowie die Qualitätssicherungsmaßnahmen, zu berichten und
+- 2. die zur Erfüllung seiner Aufgaben benötigten Informationen zur Verfügung zu stellen und Auskünfte zu erteilen.
+(8) Der Registrierungsbeirat kann für Angelegenheiten der Gesundheits- und Krankenpflegeberufe bzw. der gehobenen medizinisch-technischen Dienste Ausschüsse einrichten. Diese Ausschüsse dienen der Vorberatung von speziell die jeweilige Berufsgruppe betreffenden Angelegenheiten.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40186856","since":"2017-01-01"} -->
 
@@ -144,12 +188,52 @@ auf deren Verlangen und Kosten, anonymisierte Datensätze bzw. -auswertungen zur
 - 3. Beratung und Empfehlungen hinsichtlich der Steigerung der Akzeptanz und der generellen Ausrichtung der Registrierung,
 - 4. Empfehlungen über die Weiterentwicklung der Registrierung.
 
+## § 26
+<!-- {"label":"§ 26","id":"NOR40192689","since":"2017-01-01","amended_by":"BGBl. I Nr. 54/2017"} -->
+
+**6. Abschnitt**
+**Übergangs-, Straf- und Schlussbestimmungen**
+**Bestandsregistrierung**
+§ 26. (1) Personen, die am 1. Juli 2018 zur Ausübung eines Gesundheitsberufs gemäß § 1 Abs. 2 berechtigt sind und diesen ausüben, haben sich bis 30. Juni 2019 bei der zuständigen Registrierungsbehörde registrieren zu lassen.
+(2) Bei Personen gemäß Abs. 1 kann von der Vorlage der Nachweise gemäß § 15 Abs. 1a Z 5 bis 7 abgesehen werden.
+(3) Die Gesundheit Österreich GmbH kann im Rahmen der Bestandsregistrierung gegen Kostenersatz und mit Zustimmung der betroffenen Berufsangehörigen Datensätze aus bestehenden Datenbanken übernehmen.
+(4) Im Rahmen der Bestandsregistrierung ist § 15 Abs. 6 sinngemäß anzuwenden. Die Vorlage des Qualifikationsnachweises im Original oder in beglaubigter Kopie kann weiters entfallen, sofern
+- 1. der/die Antragsteller/in in einem Beschäftigungsverhältnis zu einem Arbeitgeber steht, der einer inländischen behördlichen Aufsicht unterliegt oder Genehmigung bedarf, oder
+- 2. der Qualifikationsnachweis im Rahmen der Meldung der Freiberuflichkeit bei der Bezirksverwaltungsbehörde geprüft worden ist und die freiberufliche Berufsausübung nicht untersagt wurde.
+
+## § 26a
+<!-- {"label":"§ 26a","id":"NOR40192692","since":"2017-01-01","amended_by":"BGBl. I Nr. 54/2017"} -->
+
+**Entscheidungsfrist**
+§ 26a. Anträge auf Eintragung in das Gesundheitsberuferegister (§ 15), die bis 30. Juni 2019 bei den Registrierungsbehörden eingebracht werden, sind ohne unnötigen Aufschub, spätestens innerhalb von sechs Monaten nach vollständiger Vorlage der Unterlagen, zu erledigen.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40192690","since":"2017-01-01","amended_by":"BGBl. I Nr. 54/2017"} -->
+
+**Bestandsmeldung**
+§ 27. Die Dienstgeber/innen können die im § 12 genannten Daten für die in § 26 Abs. 1 genannten Personen mittels elektronischer Datenfernübertragung in vom Hauptverband der österreichischen Sozialversicherungsträger festgelegten einheitlichen Datensätzen melden.
+
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40186870","since":"2017-01-01"} -->
 
 **Strafbestimmungen**
 § 28. (1) Wer der Verschwiegenheitspflicht gemäß § 8 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 3 000 Euro zu bestrafen.
 (2) Der Versuch ist strafbar.
+
+## § 28a
+<!-- {"label":"§ 28a","id":"NOR40192693","since":"2017-01-01","amended_by":"BGBl. I Nr. 54/2017"} -->
+
+**Gebühren und Verwaltungsabgaben**
+§ 28a. Alle im Verfahren nach diesem Bundesgesetz erforderlichen Schriften sind von den Stempelgebühren und Verwaltungsabgaben des Bundes befreit.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR40192691","since":"2017-01-01","amended_by":"BGBl. I Nr. 54/2017"} -->
+
+**Inkrafttreten**
+§ 29. (1) Das Inhaltsverzeichnis, der 1. Abschnitt, die §§ 4 bis 9 und 11 sowie der 3. und 6. Abschnitt in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2017 treten mit 1. Jänner 2017 in Kraft.
+(2) § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2016 tritt rückwirkend mit 1. Jänner 2017 außer Kraft und in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2017 mit 1. Jänner 2018 in Kraft.
+(3) § 10 sowie der 4. und 5. Abschnitt in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2017, treten mit 1. Juli 2018 in Kraft.
+(4) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden. Sie treten frühestens mit 1. Juli 2018 in Kraft.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40186872","since":"2017-01-01"} -->
