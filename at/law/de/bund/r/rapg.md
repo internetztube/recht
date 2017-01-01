@@ -26,12 +26,14 @@ language_status: "official"
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40190435","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
-§ 3. Die Rechtsanwaltsprüfung ist vor einem Senat der Rechtsanwaltsprüfungskommission abzulegen. Die Rechtsanwaltsprüfungskommissionen bestehen bei den Oberlandesgerichten für den jeweiligen Oberlandesgerichtssprengel. Ihr gehören an der Präsident des Oberlandesgerichts als Präses, der Vizepräsident des Oberlandesgerichts als sein Stellvertreter und als weitere Mitglieder (Prüfungskommissäre) die erforderliche, durch den Präses im Einvernehmen mit den beteiligten Rechtsanwaltskammern zu bestimmende Anzahl von Richtern und die gleiche Anzahl von Rechtsanwälten.
+§ 3. Die Rechtsanwaltsprüfung ist vor einem Senat der Rechtsanwaltsprüfungskommission abzulegen. Die Rechtsanwaltsprüfungskommissionen bestehen bei den Oberlandesgerichten für den jeweiligen Oberlandesgerichtssprengel. Ihr gehören an der Präsident des Oberlandesgerichts als Präses, der Vizepräsident des Oberlandesgerichts als sein Stellvertreter und als weitere Mitglieder (Prüfungskommissäre) die erforderliche, durch den Präses im Einvernehmen mit den beteiligten Rechtsanwaltskammern zu bestimmende Anzahl von zum Richteramt befähigten (§ 26 RStDG) und dem Aktivstand angehörenden Personen (Anm. 1) und die gleiche Anzahl von Rechtsanwälten.
+__________________
+(Anm. 1: Art. 6 Z 1 der Novelle BGBl. I Nr. 10/2017 lautet: „In § 3 zweiter Satz wird das Wort „Richter“ durch die Wendung „zum Richteramt befähigten (§ 26 RStDG) und dem Aktivstand angehörenden Personen“ ersetzt.“. Richtig wäre: „In § 3 dritter Satz wird das Wort „Richtern“ durch die Wendung „zum Richteramt befähigten (§ 26 RStDG) und dem Aktivstand angehörenden Personen“ ersetzt.“. Vgl. Textgegenüberstellung der Parlamentarischen Materialien S. 56.)
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40190335","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
-§ 4. Die Prüfungskommissäre aus dem Kreis der Rechtsanwälte werden von den Plenarversammlungen der beteiligten Rechtsanwaltskammern entsprechend dem Verhältnis ihrer Mitgliederzahl für jeweils vier Jahre gewählt. Die Prüfungskommissäre aus dem Kreis der Richter werden vom Präsidenten des Oberlandesgerichts im Einvernehmen mit den beteiligten Rechtsanwaltskammern für den gleichen Zeitraum bestellt.
+§ 4. Die Prüfungskommissäre aus dem Kreis der Rechtsanwälte werden von den Plenarversammlungen der beteiligten Rechtsanwaltskammern entsprechend dem Verhältnis ihrer Mitgliederzahl für jeweils vier Jahre gewählt. Die Prüfungskommissäre aus dem Kreis der zum Richteramt befähigten Personen werden vom Präsidenten des Oberlandesgerichts im Einvernehmen mit den beteiligten Rechtsanwaltskammern für den gleichen Zeitraum bestellt. Hinsichtlich der Personen, die nicht dem Personalstand des jeweiligen Oberlandesgerichts angehören, hat der Präses das Einvernehmen mit deren Dienstbehörde zu pflegen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12033887","since":"1986-07-01"} -->
@@ -67,7 +69,7 @@ language_status: "official"
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40190336","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
-§ 11. Der Prüfungssenat besteht aus vier Mitgliedern, davon zwei aus dem Kreis der Richter und zwei aus dem Kreis der Rechtsanwälte; den Vorsitz führt der Präses oder sein Stellvertreter, bei deren Verhinderung der an Lebensjahren älteste Prüfungskommissär aus dem Kreis der Richter.
+§ 11. Der Prüfungssenat besteht aus vier Mitgliedern, davon zwei aus dem Kreis der richterlichen Prüfungskommissäre und zwei aus dem Kreis der Rechtsanwälte; den Vorsitz führt der Präses oder sein Stellvertreter, bei deren Verhinderung der an Lebensjahren älteste Prüfungskommissär aus dem Kreis der richterlichen Mitglieder des Prüfungssenats.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40154454","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
@@ -81,7 +83,7 @@ language_status: "official"
 
 § 13. Bei der schriftlichen Prüfung hat der Prüfungswerber auszuarbeiten:
 - 1. im Zivilrecht auf Grund einer schriftlichen Information Klage, Klagebeantwortung und Entscheidung oder Antrag, allfällige Gegenäußerung und Entscheidung im außerstreitigen Verfahren oder an Hand von Gerichtsakten eine Rechtsmittelschrift gegen eine Entscheidung erster Instanz,
-- 2. im Verwaltungsrecht (mit Einschluß des Abgabenrechts) auf Grund eines Bescheides eine Rechtsmittelschrift oder eine Beschwerde an den Verfassungs- oder an den Verwaltungsgerichtshof,
+- 2. Im Verwaltungsrecht (einschließlich des Abgabenrechts) eine Rechtsmittelschrift aufgrund eines Bescheides, eine Revision gegen eine Entscheidung eines Verwaltungsgerichts, eine Beschwerde nach Art. 144 B-VG oder einen Parteiantrag nach Art. 139 Abs. 1 Z 4, Art. 139a, Art. 140 Abs. 1 Z 1 lit. d und Art. 140a B-VG.
 - 3. im Strafrecht an Hand von Gerichtsakten eine Rechtsmittelschrift gegen eine Entscheidung erster Instanz.
 
 ## § 14
@@ -143,7 +145,8 @@ language_status: "official"
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40190456","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
-§ 24. Der Prüfungssenat entscheidet mit Stimmenmehrheit. Die Rechtsanwälte stimmen (der Jüngere vor dem Älteren) vor den Richtern; der Vorsitzende stimmt als letzter ab. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag.
+§ 24. Der Prüfungssenat entscheidet mit Stimmenmehrheit. Die Rechtsanwälte stimmen (der Jüngere vor dem Älteren) vor den richterlichen Prüfungskommissären (Anm.: 1); der Vorsitzende stimmt als letzter ab. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag.
+(Anm.: 1 Art. 6 Z 7 der Novelle BGBl. I Nr. 10/2017 lautet: „In § 24 zweiter Satz wird das Wort „Richter“ durch die Wortfolge „richterlichen Prüfungskommissären“ ersetzt.“. Richtig wäre: „In § 3 zweiter Satz wird das Wort „Richtern“ durch die Wortfolge „richterlichen Prüfungskommissären“ ersetzt.“. Vgl. Textgegenüberstellung der Parlamentarischen Materialien S. 56.)
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40058261","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
