@@ -37,6 +37,11 @@ language_status: "official"
 (4) Die Bestimmungen der Abs. 2 und 3 gelten auch, wenn die Stelle des Präsidenten unbesetzt ist.
 (5) Der Präsident kann dem Vizepräsidenten auch, abgesehen vom Fall des Abs. 2, den Vorsitz bei Verhandlungen und Beratungen übertragen. Der Vizepräsident ist berechtigt, an den Verhandlungen, in denen er nicht den Vorsitz führt, als Stimmführer teilzunehmen.
 
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40189035","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
+
+§ 3a. Die §§ 1 bis 4 und 16 des Gerichtsorganisationsgesetzes – GOG, RGBl. Nr. 217/1896, gelten sinngemäß mit der Maßgabe, dass die Hausordnung durch Bereitstellung im Internet kundzumachen ist.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40147795","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
@@ -873,7 +878,7 @@ beträgt sechs Wochen. Sie beginnt mit dem Zeitpunkt, in dem der Betroffene Kenn
 (2) In dem Verfahren vor dem Verfassungsgerichtshof hat auch der Vertretungskörper (die gesetzliche berufliche Vertretung) Parteistellung.
 (3) Die Anfechtung hat aufschiebende Wirkung.
 (4) Der Verfassungsgerichtshof hat der Anfechtung stattzugeben und den angefochtenen Bescheid, die angefochtene Entscheidung, das angefochtene Erkenntnis bzw. den angefochtenen Beschluss aufzuheben, wenn die behauptete Rechtswidrigkeit stattgefunden hat.
-(5) Auf das Verfahren sind im Übrigen die §§ 82 Abs. 2 und 3, 83, 84 Abs. 1, 86 und 88 sinngemäß anzuwenden. Zur öffentlichen mündlichen Verhandlung sind der Anfechtungswerber sowie die Behörde zu laden.
+(5) Auf das Verfahren sind im Übrigen die §§ 82 Abs. 2 bis 3b, 83, 84 Abs. 1, 86 und 88 sinngemäß anzuwenden. Zur öffentlichen mündlichen Verhandlung sind der Anfechtungswerber sowie die Behörde zu laden.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40166686","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
@@ -942,15 +947,17 @@ beträgt sechs Wochen. Sie beginnt mit dem Zeitpunkt, in dem der Betroffene Kenn
 
 **L. Bei Beschwerden wegen Verletzung in verfassungsgesetzlich gewährleisteten Rechten oder Verletzung in Rechten wegen Anwendung einer gesetzwidrigen Verordnung, einer gesetzwidrigen Kundmachung über die Wiederverlautbarung eines Gesetzes (Staatsvertrages), eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages (Art. 144 B-VG)**
 § 82. (1) Die Frist zur Erhebung einer Beschwerde gegen ein Erkenntnis eines Verwaltungsgerichtes gemäß Art. 144 B-VG (Beschwerdefrist) beträgt sechs Wochen. Sie beginnt mit dem Tag der Zustellung des Erkenntnisses.
-(2) Ist das Erkenntnis bereits einer anderen Partei zugestellt oder verkündet worden, kann die Beschwerde bereits ab dem Zeitpunkt erhoben werden, in dem der Beschwerdeführer von dem Erkenntnis Kenntnis erlangt hat.
+(2) Ist das Erkenntnis bereits einer anderen Partei zugestellt worden, kann die Beschwerde bereits ab dem Zeitpunkt erhoben werden, in dem der Beschwerdeführer von dem Erkenntnis Kenntnis erlangt hat.
 (3) Hat die Partei innerhalb der Beschwerdefrist die Bewilligung der Verfahrenshilfe beantragt (§ 64 ZPO), so beginnt für sie die Beschwerdefrist mit der Zustellung des Bescheides über die Bestellung des Rechtsanwaltes an diesen. Der Bescheid ist durch den Verfassungsgerichtshof zuzustellen. Wird der rechtzeitig gestellte Antrag auf Bewilligung der Verfahrenshilfe abgewiesen, so beginnt die Beschwerdefrist mit der Zustellung des abweisenden Beschlusses an die Partei.
+(3a) Wurde das Erkenntnis des Verwaltungsgerichts mündlich verkündet (§ 29 Abs. 2 des Verwaltungsgerichtsverfahrensgesetzes – VwGVG, BGBl. I Nr. 33/2013), ist ein Antrag auf Verfahrenshilfe nur nach einem Antrag auf Ausfertigung des Erkenntnisses gemäß § 29 Abs. 4 VwGVG durch mindestens einen der hiezu Berechtigten zulässig. Ein Nachweis über einen rechtzeitigen Antrag auf Ausfertigung des Erkenntnisses gemäß § 29 Abs. 4 VwGVG ist anzuschließen.
+(3b) Die Beschwerde ist nicht mehr zulässig, wenn nach Verkündung oder Zustellung des Erkenntnisses oder Beschlusses ausdrücklich auf die Beschwerde verzichtet wurde. Der Verzicht ist bis zur Zustellung der Ausfertigung des Erkenntnisses oder Beschlusses dem Verwaltungsgericht, nach Zustellung der Ausfertigung des Erkenntnisses oder Beschlusses dem Verfassungsgerichtshof schriftlich bekanntzugeben oder zu Protokoll zu erklären. Wurde der Verzicht nicht von einem berufsmäßigen Parteienvertreter oder im Beisein eines solchen abgegeben, so kann er binnen drei Tagen schriftlich oder zur Niederschrift widerrufen werden. Ein Verzicht ist nur zulässig, wenn die Partei zuvor über die Folgen des Verzichts belehrt wurde. Wurde das Erkenntnis des Verwaltungsgerichts mündlich verkündet (§ 29 Abs. 2 VwGVG), ist eine Beschwerde nur nach einem Antrag auf Ausfertigung des Erkenntnisses gemäß § 29 Abs. 4 VwGVG durch mindestens einen der hiezu Berechtigten zulässig.
 (4) Die Beschwerde hat zu enthalten:
 - 1. die Bezeichnung des angefochtenen Erkenntnisses und des Verwaltungsgerichtes, das es erlassen hat;
 - 2. den Sachverhalt;
 - 3. die Angabe, ob der Beschwerdeführer durch das angefochtene Erkenntnis in verfassungsgesetzlich gewährleisteten Rechten oder wegen Anwendung einer gesetzwidrigen Verordnung, einer gesetzwidrigen Kundmachung über die Wiederverlautbarung eines Gesetzes (Staatsvertrages), eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages in seinen Rechten verletzt zu sein behauptet, im letzteren Fall auch die Bezeichnung der für rechtswidrig erachteten Rechtsvorschrift;
 - 4. ein bestimmtes Begehren;
 - 5. die Angaben, die erforderlich sind, um zu beurteilen, ob die Beschwerde rechtzeitig eingebracht ist.
-(5) Der Beschwerde ist eine Ausfertigung, Abschrift oder Kopie des angefochtenen Erkenntnisses anzuschließen, wenn es dem Beschwerdeführer zugestellt worden ist.
+(5) Der Beschwerde ist eine Ausfertigung, Abschrift oder Kopie des angefochtenen Erkenntnisses anzuschließen, wenn es dem Beschwerdeführer zugestellt worden ist. Andernfalls ist das Vorliegen der Voraussetzungen des Abs. 1 letzter Satz oder des Abs. 2 nachzuweisen.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40168086","since":"2015-07-01","amended_by":"BGBl. I Nr. 23/2015"} -->

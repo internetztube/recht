@@ -75,6 +75,12 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 (2) Dem Präsidenten obliegt es auch, bei voller Wahrung der richterlichen Unabhängigkeit der Mitglieder auf eine möglichst einheitliche Rechtsprechung Bedacht zu nehmen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 33/2013)
 
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR40189085","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
+
+**Sicherheit im Amtsgebäude**
+§ 9a. Die §§ 1 bis 14 und 16 des Gerichtsorganisationsgesetzes – GOG, RGBl. Nr. 217/1896, gelten sinngemäß mit der Maßgabe, dass die darin vorgesehenen Befugnisse der Gerichtspräsidenten bzw. der Dienststellenleitung dem Präsidenten zukommen, und dass die Hausordnung durch Auflage zur öffentlichen Einsicht im Amtsgebäude und Bereitstellung im Internet kundzumachen ist.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40148115","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
@@ -128,13 +134,13 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 (4) Dem Berichter (Mitberichter) darf eine Rechtssache nur im Fall seiner Verhinderung oder dann abgenommen werden, wenn er wegen des Umfangs seiner Aufgaben an deren Erledigung innerhalb einer angemessenen Frist gehindert ist.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40148119","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 15","id":"NOR40189076","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 **Beratung und Abstimmung**
 § 15. (1) Die Beratungen und Abstimmungen der Vollversammlung und der Senate sind nicht öffentlich.
 (2) Der Vorsitzende leitet die Beratung und die Abstimmung. Der Berichter gibt seine Stimme zuerst ab, die Mitberichter unmittelbar danach in der Reihenfolge, in der sie Bericht erstattet haben, der Vorsitzende, der sich an der Abstimmung gleich jedem anderen Mitglied zu beteiligen hat, zuletzt. Außerdem stimmen die dem Dienstrang nach älteren Mitglieder vor den jüngeren. Kein Mitglied darf die Abstimmung über die zur Beschlussfassung gestellte Frage verweigern, und zwar auch dann nicht, wenn es bei der Abstimmung über eine Vorfrage in der Minderheit geblieben ist.
 (3) Hat ein Antrag im Senat oder in der Vollversammlung mehr als die Hälfte der Stimmen auf sich vereinigt, so gilt er, soweit das Gesetz nicht anderes vorschreibt, als beschlossen. Hat sich für keine Meinung die erforderliche Mehrheit ergeben, so ist die Umfrage zu wiederholen. Ergibt sich auch hiebei nicht die erforderliche Stimmenanzahl, so ist eine neuerliche Abstimmung vorzunehmen, bei der die Anträge nötigenfalls in mehrere Fragepunkte zu zerlegen sind. In der Vollversammlung gibt bei Stimmengleichheit die Stimme des Vorsitzenden den Ausschlag.
-(4) Der Vorsitzende kann die Beratung und Beschlussfassung in den Fällen des § 12 Abs. 1 Z 1 lit. a, b, c und f und Z 2 durch Einholung der Zustimmung der anderen Mitglieder des Dreiersenates im Umlaufweg ersetzen, wenn keines dieser Mitglieder widerspricht. Die Zustimmung kann nur schriftlich erteilt werden.
+(4) Der Vorsitzende kann die Beratung und Beschlussfassung in Rechtssachen, in denen ein Strafsenat (§ 11 Abs. 1) oder ein Dreiersenat (§ 12 Abs. 1) entscheidet, durch Einholung der Zustimmung der anderen Mitglieder des Strafsenates bzw. des Dreiersenates im Umlaufweg ersetzen, wenn keines dieser Mitglieder widerspricht. Die Zustimmung kann nur schriftlich erteilt werden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40148054","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -222,7 +228,7 @@ Partei im Sinne des § 21 Abs. 1 Z 2 ist.
 (2) Soweit sie dies nicht bereits bei Vorlage von Akten an das Verwaltungsgericht getan haben, können die Behörden anlässlich der Vorlage von Akten durch das Verwaltungsgericht an den Verwaltungsgerichtshof verlangen, dass bestimmte Akten oder Aktenbestandteile im öffentlichen Interesse von der Akteneinsicht ausgenommen werden. Hält der Berichter das Verlangen für zu weitgehend, hat er die Behörde über seine Bedenken zu hören und allenfalls einen Beschluss des Senates einzuholen. In Aktenbestandteile, die im Verwaltungsverfahren von der Akteneinsicht ausgenommen waren, darf Akteneinsicht jedoch nicht gewährt werden. Die Behörde hat die in Betracht kommenden Aktenbestandteile anlässlich der Vorlage der Akten zu bezeichnen.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR40148124","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 25a","id":"NOR40189077","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 **Revision**
 § 25a. (1) Das Verwaltungsgericht hat im Spruch seines Erkenntnisses oder Beschlusses auszusprechen, ob die Revision gemäß Art. 133 Abs. 4 B-VG zulässig ist. Der Ausspruch ist kurz zu begründen.
@@ -235,10 +241,11 @@ Partei im Sinne des § 21 Abs. 1 Z 2 ist.
 - 1. eine Geldstrafe von bis zu 750 Euro und keine Freiheitsstrafe verhängt werden durfte und
 - 2. im Erkenntnis eine Geldstrafe von bis zu 400 Euro verhängt wurde,
 ist eine Revision wegen Verletzung in Rechten (Art. 133 Abs. 6 Z 1 B-VG) nicht zulässig.
+(4a) Die Revision ist nicht mehr zulässig, wenn nach Verkündung oder Zustellung des Erkenntnisses oder Beschlusses ausdrücklich auf die Revision verzichtet wurde. Der Verzicht ist dem Verwaltungsgericht schriftlich bekanntzugeben oder zu Protokoll zu erklären. Wurde der Verzicht nicht von einem berufsmäßigen Parteienvertreter oder im Beisein eines solchen abgegeben, so kann er binnen drei Tagen schriftlich oder zur Niederschrift widerrufen werden. Ein Verzicht ist nur zulässig, wenn die Partei zuvor über die Folgen des Verzichts belehrt wurde. Wurde das Erkenntnis des Verwaltungsgerichts mündlich verkündet (§ 29 Abs. 2 VwGVG), ist eine Revision nur nach einem Antrag auf Ausfertigung des Erkenntnisses gemäß § 29 Abs. 4 VwGVG durch mindestens einen der hiezu Berechtigten zulässig.
 (5) Die Revision ist beim Verwaltungsgericht einzubringen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40148061","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 26","id":"NOR40189078","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 **Revisionsfrist**
 § 26. (1) Die Frist zur Erhebung einer Revision gegen ein Erkenntnis eines Verwaltungsgerichtes (Revisionsfrist) beträgt sechs Wochen. Sie beginnt
@@ -247,13 +254,13 @@ ist eine Revision wegen Verletzung in Rechten (Art. 133 Abs. 6 Z 1 B-VG) nicht z
 - 3. in den Fällen des Art. 133 Abs. 6 Z 3 B-VG dann, wenn das Erkenntnis dem zuständigen Bundesminister zugestellt wurde, mit dem Tag der Zustellung, sonst mit dem Zeitpunkt, in dem er von dem Erkenntnis Kenntnis erlangt hat;
 - 4. in den Fällen des Art. 133 Abs. 6 Z 4 B-VG dann, wenn das Erkenntnis der Schulbehörde zugestellt wurde, mit dem Tag der Zustellung, sonst mit dem Zeitpunkt, in dem sie von dem Erkenntnis Kenntnis erlangt hat;
 - 5. in den Fällen des Art. 133 Abs. 8 B-VG dann, wenn das Erkenntnis dem auf Grund des Bundes- oder Landesgesetzes zur Erhebung der Revision befugten Organ zugestellt wurde, mit dem Tag der Zustellung, sonst mit dem Zeitpunkt, in dem es von dem Erkenntnis Kenntnis erlangt hat.
-(2) Ist das Erkenntnis bereits einer anderen Partei zugestellt oder verkündet worden, kann die Revision bereits ab dem Zeitpunkt erhoben werden, in dem der Revisionswerber von dem Erkenntnis Kenntnis erlangt hat.
+(2) Ist das Erkenntnis bereits einer anderen Partei zugestellt worden, kann die Revision bereits ab dem Zeitpunkt erhoben werden, in dem der Revisionswerber von dem Erkenntnis Kenntnis erlangt hat.
 (3) Hat die Partei innerhalb der Revisionsfrist die Bewilligung der Verfahrenshilfe beantragt (§ 61), so beginnt für sie die Revisionsfrist mit der Zustellung des Bescheides über die Bestellung des Rechtsanwaltes an diesen. Wird der rechtzeitig gestellte Antrag auf Bewilligung der Verfahrenshilfe abgewiesen, so beginnt die Revisionsfrist mit der Zustellung des abweisenden Beschlusses an die Partei.
 (4) Hat der Verfassungsgerichtshof eine Beschwerde gemäß Art. 144 Abs. 3 B-VG dem Verwaltungsgerichtshof abgetreten, so beginnt die Revisionsfrist mit der Zustellung des Erkenntnisses oder Beschlusses des Verfassungsgerichtshofes oder, wenn der Antrag auf Abtretung der Beschwerde erst nach dessen Zustellung gestellt wurde, mit der Zustellung des Beschlusses gemäß § 87 Abs. 3 VfGG.
 (5) Auf die Beschlüsse der Verwaltungsgerichte sind die für ihre Erkenntnisse geltenden Bestimmungen dieses Paragraphen sinngemäß anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40148062","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 28","id":"NOR40189079","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 **Inhalt der Revision**
 § 28. (1) Die Revision hat zu enthalten
@@ -266,7 +273,7 @@ ist eine Revision wegen Verletzung in Rechten (Art. 133 Abs. 6 Z 1 B-VG) nicht z
 - 7. die Angaben, die erforderlich sind, um zu beurteilen, ob die Revision rechtzeitig eingebracht ist.
 (2) Bei Revisionen gegen Erkenntnisse, die nicht wegen Verletzung in Rechten erhoben werden, und bei Revisionen gegen Erkenntnisse über Weisungen gemäß Art. 81a Abs. 4 B-VG tritt an die Stelle der Revisionspunkte die Erklärung über den Umfang der Anfechtung.
 (3) Hat das Verwaltungsgericht im Erkenntnis ausgesprochen, dass die Revision nicht gemäß Art. 133 Abs. 4 B-VG zulässig ist, hat die Revision auch gesondert die Gründe zu enthalten, aus denen entgegen dem Ausspruch des Verwaltungsgerichtes die Revision für zulässig erachtet wird (außerordentliche Revision).
-(4) Der Revision ist eine Ausfertigung, Abschrift oder Kopie des angefochtenen Erkenntnisses anzuschließen, wenn es dem Revisionswerber zugestellt worden ist.
+(4) Der Revision ist eine Ausfertigung, Abschrift oder Kopie des angefochtenen Erkenntnisses anzuschließen, wenn es dem Revisionswerber zugestellt worden ist. Andernfalls ist das Vorliegen der Voraussetzungen des § 25a Abs. 4a letzter Satz oder des § 26 Abs. 2 nachzuweisen.
 (5) Auf die Beschlüsse der Verwaltungsgerichte sind die für ihre Erkenntnisse geltenden Bestimmungen dieses Paragraphen sinngemäß anzuwenden.
 
 ## § 29
@@ -630,10 +637,11 @@ Alle Anträge sind schriftlich zu stellen und zu begründen.
 (4) In der Entscheidung über den Antrag auf Zuerkennung von Aufwandersatz hat der Verwaltungsgerichtshof eine Leistungsfrist von zwei Wochen festzusetzen. Die Exekution dieser Entscheidungen wird von den ordentlichen Gerichten durchgeführt. Der Verwaltungsgerichtshof hat durch seine Geschäftsstelle auf einer Ausfertigung der Entscheidung über den Aufwandersatz der anspruchsberechtigten Partei die Vollstreckbarkeit dieser Entscheidung zu bestätigen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40148145","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 61","id":"NOR40189080","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 **Verfahrenshilfe**
 § 61. (1) Soweit im Folgenden nicht anderes bestimmt ist, sind die Voraussetzungen und die Wirkungen der Bewilligung der Verfahrenshilfe nach den Vorschriften der Zivilprozessordnung – ZPO, RGBl. Nr. 113/1895, zu beurteilen. Die Bewilligung der Verfahrenshilfe schließt das Recht ein, dass der Partei ohne weiteres Begehren zur Abfassung und Einbringung der Revision, des Fristsetzungsantrages, des Antrages auf Wiederaufnahme des Verfahrens oder auf Wiedereinsetzung in den vorigen Stand oder des Antrages auf Entscheidung eines Kompetenzkonfliktes und zur Vertretung bei der Verhandlung (§ 40) ein Rechtsanwalt beigegeben wird.
+(1a) Wurde das Erkenntnis des Verwaltungsgerichts mündlich verkündet (§ 29 Abs. 2 VwGVG), ist ein Antrag auf Verfahrenshilfe nur nach einem Antrag auf Ausfertigung des Erkenntnisses gemäß § 29 Abs. 4 VwGVG durch mindestens einen der hiezu Berechtigten zulässig. Ein Nachweis über einen rechtzeitigen Antrag auf Ausfertigung des Erkenntnisses gemäß § 29 Abs. 4 VwGVG ist anzuschließen.
 (2) Hat das Verwaltungsgericht in seinem Erkenntnis oder Beschluss ausgesprochen, dass die Revision gemäß Art. 133 Abs. 4 B-VG zulässig ist, entscheidet über den Antrag auf Verfahrenshilfe das Verwaltungsgericht mit Beschluss. Die Erfolgsaussichten der Rechtsverfolgung (§ 63 Abs. 1 ZPO) sind für seine Entscheidung nicht maßgeblich.
 (3) Hat das Verwaltungsgericht in seinem Erkenntnis oder Beschluss ausgesprochen, dass die Revision gemäß Art. 133 Abs. 4 B-VG nicht zulässig ist, entscheidet über den Antrag auf Verfahrenshilfe der Verwaltungsgerichtshof. Im Antrag ist, soweit dies dem Antragsteller zumutbar ist, kurz zu begründen, warum entgegen dem Ausspruch des Verwaltungsgerichtes die Revision für zulässig erachtet wird.
 (4) Über Anträge auf Verfahrenshilfe für die Abfassung und Einbringung eines Fristsetzungsantrages oder eines Antrages auf Entscheidung eines Kompetenzkonfliktes entscheidet der Verwaltungsgerichtshof.
@@ -713,11 +721,11 @@ fassen.
 § 71. Im Verfahren zur Entscheidung von Kompetenzkonflikten zwischen Verwaltungsgerichten oder zwischen einem Verwaltungsgericht und dem Verwaltungsgerichtshof gemäß Art. 133 Abs. 1 Z 3 B-VG sind die §§ 43 bis 46, 48, 49, 51 und 52 des Verfassungsgerichtshofgesetzes 1953 – VfGG, BGBl. Nr. 85/1953, sinngemäß anzuwenden.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40148148","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 72","id":"NOR40189081","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 **4. Unterabschnitt**
 **Elektronischer Rechtsverkehr**
-§ 72. (1) Die Schriftsätze können auch im Weg des nach diesem Unterabschnitt eingerichteten elektronischen Rechtsverkehrs wirksam eingebracht werden. Anstelle schriftlicher Ausfertigungen der Erledigungen sowie anstelle von Gleichschriften von Eingaben, die elektronisch eingebracht worden sind, kann der Verwaltungsgerichtshof die darin enthaltenen Daten an Einschreiter, die Eingaben im elektronischen Rechtsverkehr nach diesem Unterabschnitt einbringen, im Weg des elektronischen Rechtsverkehrs übermitteln.
+§ 72. (1) Die Schriftsätze können auch im Weg des nach diesem Unterabschnitt eingerichteten elektronischen Rechtsverkehrs wirksam eingebracht werden. Anstelle schriftlicher Ausfertigungen der Erledigungen sowie anstelle von Gleichschriften von Eingaben, die elektronisch eingebracht worden sind, kann der Verwaltungsgerichtshof die darin enthaltenen Daten im Weg des elektronischen Rechtsverkehrs übermitteln.
 (2) Ist die Zustellung im elektronischen Rechtsverkehr nach den folgenden Bestimmungen nicht möglich, kann sie auch über elektronische Zustelldienste nach den Bestimmungen des 3. Abschnittes des Zustellgesetzes – ZustG, BGBl. Nr. 200/1982, erfolgen.
 
 ## § 73
@@ -726,13 +734,13 @@ fassen.
 § 73. Der Präsident hat nach Anhörung der Vollversammlung nach Maßgabe der technischen und organisatorischen Möglichkeiten sowie unter Bedachtnahme auf eine einfache und sparsame Verwaltung und eine Sicherung vor Missbrauch die nähere Vorgangsweise bei der elektronischen Einbringung von Schriftsätzen und Übermittlung von Ausfertigungen von Erledigungen des Verwaltungsgerichtshofes durch Verordnung zu regeln. Dazu gehören insbesondere die zulässigen elektronischen Formate und Signaturen, die Regelungen für die Ausgestaltung der automationsunterstützt hergestellten Ausfertigungen einschließlich der technischen Vorgaben für die Amtssignatur und deren Überprüfung sowie Bestimmungen über den Anschriftcode. In der Verordnung kann vorgeschrieben werden, dass sich der Einbringer einer Übermittlungsstelle zu bedienen hat. Diese Verordnung hat nach Maßgabe der technischen und organisatorischen Möglichkeiten den Zeitpunkt zu bestimmen, ab dem Schriftsätze und Ausfertigungen von Erledigungen im Weg des elektronischen Rechtsverkehrs eingebracht bzw. übermittelt werden können.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40182083","since":"2016-07-01","amended_by":"BGBl. I Nr. 50/2016"} -->
+<!-- {"label":"§ 74","id":"NOR40189082","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 § 74. (1) Soweit dies in der Verordnung gemäß § 73 angeordnet ist,
 - 1. sind die Schriftsätze mit einer geeigneten elektronischen Signatur zu unterschreiben;
 - 2. kann auch ein anderes sicheres Verfahren, das die Authentizität und die Integrität des übermittelten elektronischen Dokuments sicherstellt, angewandt werden;
 - 3. sind Beilagen zu elektronisch eingebrachten Schriftsätzen in Form von elektronischen Urkunden (Urschriften oder elektronischen Abschriften von Papierurkunden) anzuschließen.
-(2) Die Ausfertigungen von Erledigungen des Verwaltungsgerichtshofes, die im elektronischen Rechtsverkehr übermittelt werden sollen, sind mit der Amtssignatur des Verwaltungsgerichtshofes (§§ 19 und 20 des EGovernment-Gesetzes – E-GovG, BGBl. I Nr. 10/2004), zu versehen, soweit dies in der Verordnung nach § 73 vorgesehen ist. Die Bestimmungen des Signatur- und Vertrauensdienstegesetzes – SVG, BGBl. I Nr. 50/2016, und der Verordnung (EU) Nr. 910/2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, ABl. Nr. L 257 vom 28.08.2014 S. 73, in der Fassung der Berichtigung ABl. Nr. L 257 vom 29.01.2015 S. 19, sind sinngemäß anzuwenden.
+(2) Die Ausfertigungen von Erledigungen des Verwaltungsgerichtshofes, die im elektronischen Rechtsverkehr übermittelt werden sollen, sind mit der Amtssignatur des Verwaltungsgerichtshofes (§§ 19 und 20 des EGovernment-Gesetzes – E-GovG, BGBl. I Nr. 10/2004), zu versehen, soweit dies in der Verordnung nach § 73 vorgesehen ist. Die Bestimmungen des Signatur- und Vertrauensdienstegesetzes – SVG, BGBl. I Nr. 50/2016, und der Verordnung (EU) Nr. 910/2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, ABl. Nr. L 257 vom 28.08.2014 S. 73, in der Fassung der Berichtigung ABl. Nr. L 155 vom 14.06.2016 S. 44, sind sinngemäß anzuwenden.
 (3) Nach Maßgabe der technischen Möglichkeiten sind Rechtsanwälte sowie Steuerberater und Wirtschaftsprüfer zur Teilnahme am elektronischen Rechtsverkehr verpflichtet. Ein Verstoß gegen diese Vorschrift wird wie ein Formmangel behandelt, der zu verbessern ist.
 
 ## § 75
@@ -742,9 +750,9 @@ fassen.
 (2) Als Zustellungszeitpunkt elektronisch übermittelter Ausfertigungen von Erledigungen des Verwaltungsgerichtshofes und Eingaben (§ 72 Abs. 1) gilt jeweils der auf das Einlangen in den elektronischen Verfügungsbereich des Empfängers folgende Werktag, wobei Samstage nicht als Werktage gelten.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40148152","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 76","id":"NOR40189083","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
-§ 76. Im Übrigen sind die §§ 89a bis 89g des Gerichtsorganisationsgesetzes – GOG, RGBl. Nr. 217/1896, sinngemäß anzuwenden.
+§ 76. Im Übrigen sind die §§ 89a bis 89g GOG sinngemäß anzuwenden.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40148153","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->

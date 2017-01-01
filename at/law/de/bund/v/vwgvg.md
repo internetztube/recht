@@ -90,6 +90,21 @@ language_status: "official"
 - 1. die Zeit, während deren das Verfahren bis zur rechtskräftigen Entscheidung einer Vorfrage ausgesetzt ist;
 - 2. die Zeit eines Verfahrens vor dem Verwaltungsgerichtshof, vor dem Verfassungsgerichtshof oder vor dem Gerichtshof der Europäischen Union.
 
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR40189052","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
+
+**Verfahrenshilfe**
+§ 8a. (1) Soweit durch Bundes- oder Landesgesetz nicht anderes bestimmt ist, ist einer Partei Verfahrenshilfe zu bewilligen, soweit dies auf Grund des Art. 6 Abs. 1 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, oder des Art. 47 der Charta der Grundrechte der Europäischen Union, ABl. Nr. C 83 vom 30.03.2010 S. 389, geboten ist, die Partei außerstande ist, die Kosten der Führung des Verfahrens ohne Beeinträchtigung des notwendigen Unterhalts zu bestreiten, und die beabsichtigte Rechtsverfolgung oder Rechtsverteidigung nicht als offenbar mutwillig oder aussichtslos erscheint. Juristischen Personen ist Verfahrenshilfe sinngemäß mit der Maßgabe zu bewilligen, dass an die Stelle des Bestreitens der Kosten der Führung des Verfahrens ohne Beeinträchtigung des notwendigen Unterhalts das Aufbringen der zur Führung des Verfahrens erforderlichen Mittel durch die Partei oder die an der Führung des Verfahrens wirtschaftlich Beteiligten tritt.
+(2) Soweit in diesem Paragraphen nicht anderes bestimmt ist, sind die Voraussetzungen und die Wirkungen der Bewilligung der Verfahrenshilfe nach den Vorschriften der Zivilprozessordnung – ZPO, RGBl. Nr. 113/1895, zu beurteilen. Die Bewilligung der Verfahrenshilfe schließt das Recht ein, dass der Partei ohne weiteres Begehren zur Abfassung und Einbringung der Beschwerde, des Vorlageantrags, des Antrags auf Wiederaufnahme des Verfahrens oder des Antrags auf Wiedereinsetzung in den vorigen Stand oder zur Vertretung bei der Verhandlung ein Rechtsanwalt beigegeben wird.
+(3) Der Antrag auf Bewilligung der Verfahrenshilfe ist schriftlich zu stellen. Er ist bis zur Vorlage der Beschwerde bei der Behörde, ab Vorlage der Beschwerde beim Verwaltungsgericht einzubringen. Für Verfahren über Beschwerden gemäß Art. 130 Abs. 1 Z 2 BVG ist der Antrag unmittelbar beim Verwaltungsgericht einzubringen.
+(4) Der Antrag auf Bewilligung der Verfahrenshilfe kann ab Erlassung des Bescheides bzw. ab dem Zeitpunkt, in dem der Betroffene Kenntnis von der Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt erlangt hat, gestellt werden. Wird die Bewilligung der Verfahrenshilfe zur Abfassung und Einbringung einer Säumnisbeschwerde beantragt, kann dieser Antrag erst nach Ablauf der Entscheidungsfrist gestellt werden. Sobald eine Partei Säumnisbeschwerde erhoben hat, kann der Antrag auf Bewilligung der Verfahrenshilfe auch von den anderen Parteien gestellt werden.
+(5) In dem Antrag auf Bewilligung der Verfahrenshilfe ist die Rechtssache bestimmt zu bezeichnen, für die die Bewilligung der Verfahrenshilfe begehrt wird.
+(6) Die Behörde hat dem Verwaltungsgericht den Antrag auf Bewilligung der Verfahrenshilfe und die Akten des Verfahrens unverzüglich vorzulegen. Hat das Verwaltungsgericht die Bewilligung der Verfahrenshilfe beschlossen, so hat es den Ausschuss der zuständigen Rechtsanwaltskammer zu benachrichtigen, damit der Ausschuss einen Rechtsanwalt zum Vertreter bestelle. Dabei hat der Ausschuss Wünschen der Partei zur Auswahl der Person des Vertreters im Einvernehmen mit dem namhaft gemachten Rechtsanwalt nach Möglichkeit zu entsprechen.
+(7) Hat die Partei innerhalb der Beschwerdefrist die Bewilligung der Verfahrenshilfe beantragt, so beginnt für sie die Beschwerdefrist mit dem Zeitpunkt zu laufen, in dem der Beschluss über die Bestellung des Rechtsanwalts zum Vertreter und der anzufechtende Bescheid diesem zugestellt sind. Wird der rechtzeitig gestellte Antrag abgewiesen, so beginnt die Beschwerdefrist mit der Zustellung des abweisenden Beschlusses an die Partei zu laufen. Entsprechendes gilt für die Fristen, die sich auf die sonstigen in Abs. 2 genannten Anträge beziehen.
+(8) Die Bestellung des Rechtsanwalts zum Vertreter erlischt mit dem Einschreiten eines Bevollmächtigten.
+(9) In Verfahrenshilfesachen ist die Wiederaufnahme des Verfahrens nicht zulässig.
+(10) Der Aufwand ist von jenem Rechtsträger zu tragen, in dessen Namen das Verwaltungsgericht in der Angelegenheit handelt.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40147922","since":"2014-01-01"} -->
 
@@ -131,12 +146,12 @@ language_status: "official"
 § 12. Bis zur Vorlage der Beschwerde an das Verwaltungsgericht sind die Schriftsätze bei der belangten Behörde einzubringen. Dies gilt nicht in Rechtssachen gemäß Art. 130 Abs. 1 Z 2 B-VG.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40153319","since":"2014-01-01","amended_by":"BGBl. I Nr. 122/2013"} -->
+<!-- {"label":"§ 13","id":"NOR40189038","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 **Aufschiebende Wirkung**
 § 13. (1) Eine rechtzeitig eingebrachte und zulässige Beschwerde gemäß Art. 130 Abs. 1 Z 1 B-VG hat aufschiebende Wirkung.
 (2) Die Behörde kann die aufschiebende Wirkung mit Bescheid ausschließen, wenn nach Abwägung der berührten öffentlichen Interessen und Interessen anderer Parteien der vorzeitige Vollzug des angefochtenen Bescheides oder die Ausübung der durch den angefochtenen Bescheid eingeräumten Berechtigung wegen Gefahr im Verzug dringend geboten ist. Ein solcher Ausspruch ist tunlichst schon in den über die Hauptsache ergehenden Bescheid aufzunehmen.
-(3) Beschwerden gemäß Art. 130 Abs. 1 Z 4 und Abs. 2 Z 1 B-VG haben keine aufschiebende Wirkung. Die Behörde hat jedoch auf Antrag des Beschwerdeführers die aufschiebende Wirkung mit Bescheid zuzuerkennen, wenn dem nicht zwingende öffentliche Interessen entgegenstehen und nach Abwägung der berührten öffentlichen Interessen und Interessen anderer Parteien mit der sofortigen Verbindlichkeit der Weisung oder mit dem Andauern des Verhaltens der Behörde für den Beschwerdeführer ein unverhältnismäßiger Nachteil verbunden wäre.
+(3) Beschwerden gemäß Art. 130 Abs. 1 Z 4 B-VG haben keine aufschiebende Wirkung. Die Behörde hat jedoch auf Antrag des Beschwerdeführers die aufschiebende Wirkung mit Bescheid zuzuerkennen, wenn dem nicht zwingende öffentliche Interessen entgegenstehen und nach Abwägung der berührten öffentlichen Interessen und Interessen anderer Parteien mit der sofortigen Verbindlichkeit der Weisung oder mit dem Andauern des Verhaltens der Behörde für den Beschwerdeführer ein unverhältnismäßiger Nachteil verbunden wäre.
 (4) Die Behörde kann Bescheide gemäß Abs. 2 und 3 von Amts wegen oder auf Antrag einer Partei aufheben oder abändern, wenn sich der maßgebliche Sachverhalt so geändert hat, dass seine neuerliche Beurteilung einen im Hauptinhalt des Spruchs anderslautenden Bescheid zur Folge hätte.
 (5) Die Beschwerde gegen einen Bescheid gemäß Abs. 2 oder 3 hat keine aufschiebende Wirkung. Sofern die Beschwerde nicht als verspätet oder unzulässig zurückzuweisen ist, hat die Behörde dem Verwaltungsgericht die Beschwerde unter Anschluss der Akten des Verfahrens unverzüglich vorzulegen. Das Verwaltungsgericht hat über die Beschwerde ohne weiteres Verfahren unverzüglich zu entscheiden und der Behörde, wenn diese nicht von der Erlassung einer Beschwerdevorentscheidung absieht, die Akten des Verfahrens zurückzustellen.
 
@@ -217,19 +232,20 @@ belangte Behörde ist.
 § 23. Das Verwaltungsgericht ist berechtigt, auch Personen, die ihren Aufenthalt (Sitz) außerhalb des Sprengels des Verwaltungsgerichtes haben und deren Erscheinen nötig ist, vorzuladen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40147937","since":"2014-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR40189039","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 **Verhandlung**
 § 24. (1) Das Verwaltungsgericht hat auf Antrag oder, wenn es dies für erforderlich hält, von Amts wegen eine öffentliche mündliche Verhandlung durchzuführen.
 (2) Die Verhandlung kann entfallen, wenn
 - 1. der das vorangegangene Verwaltungsverfahren einleitende Antrag der Partei oder die Beschwerde zurückzuweisen ist oder bereits auf Grund der Aktenlage feststeht, dass der mit Beschwerde angefochtene Bescheid aufzuheben, die angefochtene Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt oder die angefochtene Weisung für rechtswidrig zu erklären ist oder
-- 2. die Säumnisbeschwerde zurückzuweisen oder abzuweisen ist.
+- 2. die Säumnisbeschwerde zurückzuweisen oder abzuweisen ist;
+- 3. wenn die Rechtssache durch einen Rechtspfleger erledigt wird.
 (3) Der Beschwerdeführer hat die Durchführung einer Verhandlung in der Beschwerde oder im Vorlageantrag zu beantragen. Den sonstigen Parteien ist Gelegenheit zu geben, binnen angemessener, zwei Wochen nicht übersteigender Frist einen Antrag auf Durchführung einer Verhandlung zu stellen. Ein Antrag auf Durchführung einer Verhandlung kann nur mit Zustimmung der anderen Parteien zurückgezogen werden.
-(4) Soweit durch Bundes- oder Landesgesetz nicht anderes bestimmt ist, kann das Verwaltungsgericht ungeachtet eines Parteiantrags von einer Verhandlung absehen, wenn die Akten erkennen lassen, dass die mündliche Erörterung eine weitere Klärung der Rechtssache nicht erwarten lässt, und einem Entfall der Verhandlung weder Art. 6 Abs. 1 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, noch Art. 47 der Charta der Grundrechte der Europäischen Union, ABl. Nr. C 83 vom 30.03.2010 S. 389 entgegenstehen.
+(4) Soweit durch Bundes- oder Landesgesetz nicht anderes bestimmt ist, kann das Verwaltungsgericht ungeachtet eines Parteiantrags von einer Verhandlung absehen, wenn die Akten erkennen lassen, dass die mündliche Erörterung eine weitere Klärung der Rechtssache nicht erwarten lässt, und einem Entfall der Verhandlung weder Art. 6 Abs. 1 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten noch Art. 47 der Charta der Grundrechte der Europäischen Union entgegenstehen.
 (5) Das Verwaltungsgericht kann von der Durchführung (Fortsetzung) einer Verhandlung absehen, wenn die Parteien ausdrücklich darauf verzichten. Ein solcher Verzicht kann bis zum Beginn der (fortgesetzten) Verhandlung erklärt werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40147938","since":"2014-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR40189040","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 **Öffentlichkeit der Verhandlung und Beweisaufnahme**
 § 25. (1) Die Öffentlichkeit darf von der Verhandlung nur so weit ausgeschlossen werden, als dies aus Gründen der Sittlichkeit, der öffentlichen Ordnung oder der nationalen Sicherheit, der Wahrung von Geschäfts- und Betriebsgeheimnissen sowie im Interesse des Schutzes Jugendlicher oder des Privatlebens einer Partei, eines Opfers, eines Zeugen oder eines Dritten geboten ist.
@@ -238,6 +254,7 @@ belangte Behörde ist.
 (4) Wenn die Öffentlichkeit von einer Verhandlung ausgeschlossen wurde, ist es so weit untersagt, daraus Umstände weiterzuverbreiten, als dies aus den in Abs. 1 angeführten Gründen geboten ist.
 (5) Der Verhandlungsleiter eröffnet und leitet die Verhandlung und handhabt die Sitzungspolizei. Der Verhandlungsleiter hat von Amts wegen für die vollständige Erörterung der Rechtssache zu sorgen. Ist durch Bundes- oder Landesgesetz bestimmt, dass das Verwaltungsgericht durch den Senat entscheidet, sind auch die sonstigen Mitglieder des Senates befugt, Fragen zu stellen. Über Einwendungen gegen Anordnungen, die das Verfahren betreffen, sowie über Anträge, die im Laufe des Verfahrens gestellt werden, entscheidet das Verwaltungsgericht durch verfahrensleitenden Beschluss.
 (6) In der Verhandlung sind die zur Entscheidung der Rechtssache erforderlichen Beweise aufzunehmen.
+(6a) Das Verwaltungsgericht kann nach Maßgabe der technischen Möglichkeiten eine Einvernahme unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung durchführen, es sei denn, das persönliche Erscheinen vor dem Gericht ist unter Berücksichtigung der Verfahrensökonomie zweckmäßiger oder aus besonderen Gründen erforderlich.
 (7) Das Erkenntnis kann nur von denjenigen Mitgliedern des Verwaltungsgerichtes gefällt werden, die an der Verhandlung teilgenommen haben. Ändert sich die Zusammensetzung des Senates oder wurde die Rechtssache einem anderen Richter zugewiesen, ist die Verhandlung zu wiederholen. Bei Fällung des Erkenntnisses ist nur auf das Rücksicht zu nehmen, was in dieser Verhandlung vorgekommen ist.
 (8) Die Beratung und Abstimmung der Senate ist nicht öffentlich.
 
@@ -278,33 +295,39 @@ belangte Behörde ist.
 (8) Durch die Aufhebung der angefochtenen Weisung tritt jener Rechtszustand ein, der vor der Erlassung der Weisung bestanden hat; infolge der Weisung aufgehobene Verordnungen treten jedoch dadurch nicht wieder in Kraft. Die Behörde ist verpflichtet, in dem betreffenden Fall mit den ihr zu Gebote stehenden rechtlichen Mitteln unverzüglich den der Rechtsanschauung des Verwaltungsgerichtes entsprechenden Rechtszustand herzustellen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40147942","since":"2014-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR40189041","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 **Verkündung und Ausfertigung der Erkenntnisse**
 § 29. (1) Die Erkenntnisse sind im Namen der Republik zu verkünden und auszufertigen. Sie sind zu begründen.
 (2) Hat eine Verhandlung in Anwesenheit von Parteien stattgefunden, so hat in der Regel das Verwaltungsgericht das Erkenntnis mit den wesentlichen Entscheidungsgründen sogleich zu verkünden.
+(2a) Das Verwaltungsgericht hat im Fall einer mündlichen Verkündung die Niederschrift den zur Erhebung einer Revision beim Verwaltungsgerichtshof oder einer Beschwerde beim Verfassungsgerichtshof legitimierten Parteien und Organen auszufolgen oder zuzustellen. Der Niederschrift ist eine Belehrung anzuschließen:
+- 1. über das Recht, binnen zwei Wochen nach Ausfolgung bzw. Zustellung der Niederschrift eine Ausfertigung gemäß Abs. 4 zu verlangen;
+- 2. darüber, dass ein Antrag auf Ausfertigung des Erkenntnisses gemäß Abs. 4 eine Voraussetzung für die Zulässigkeit der Revision beim Verwaltungsgerichtshof und der Beschwerde beim Verfassungsgerichtshof darstellt.
+(2b) Ist das Erkenntnis bereits einer Partei verkündet worden, kann ein Antrag auf Ausfertigung des Erkenntnisses gemäß Abs. 4 bereits ab dem Zeitpunkt gestellt werden, in dem der Antragsteller von dem Erkenntnis Kenntnis erlangt hat. Ein Antrag auf Ausfertigung des Erkenntnisses gemäß Abs. 4 ist den übrigen Antragsberechtigten zuzustellen.
 (3) Die Verkündung des Erkenntnisses entfällt, wenn
 - 1. eine Verhandlung nicht durchgeführt (fortgesetzt) worden ist oder
 - 2. das Erkenntnis nicht sogleich nach Schluss der mündlichen Verhandlung gefasst werden kann
 und jedermann die Einsichtnahme in das Erkenntnis gewährleistet ist.
 (4) Den Parteien ist eine schriftliche Ausfertigung des Erkenntnisses zuzustellen. Eine schriftliche Ausfertigung des Erkenntnisses ist in den in Art. 132 Abs. 1 Z 2 B-VG genannten Rechtssachen auch dem zuständigen Bundesminister zuzustellen.
+(5) Wird auf die Revision beim Verwaltungsgerichtshof und die Beschwerde beim Verfassungsgerichtshof von den Parteien verzichtet oder nicht binnen zwei Wochen nach Ausfolgung bzw. Zustellung der Niederschrift gemäß Abs. 2a eine Ausfertigung des Erkenntnisses gemäß Abs. 4 von mindestens einem der hiezu Berechtigten beantragt, so kann das Erkenntnis in gekürzter Form ausgefertigt werden. Die gekürzte Ausfertigung hat den Spruch sowie einen Hinweis auf den Verzicht oder darauf, dass eine Ausfertigung des Erkenntnisses gemäß Abs. 4 nicht beantragt wurde, zu enthalten.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40147943","since":"2014-01-01"} -->
+<!-- {"label":"§ 30","id":"NOR40189042","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 **Belehrung über die Beschwerde beim Verfassungsgerichtshof und die Revision beim Verwaltungsgerichtshof**
 § 30. Jedes Erkenntnis hat eine Belehrung über die Möglichkeit der Erhebung einer Beschwerde beim Verfassungsgerichtshof und einer ordentlichen oder außerordentlichen Revision beim Verwaltungsgerichtshof zu enthalten. Das Verwaltungsgericht hat ferner hinzuweisen:
 - 1. auf die bei der Einbringung einer solchen Beschwerde bzw. Revision einzuhaltenden Fristen;
 - 2. auf die gesetzlichen Erfordernisse der Einbringung einer solchen Beschwerde bzw. Revision durch einen bevollmächtigten Rechtsanwalt;
-- 3. auf die für eine solche Beschwerde bzw. Revision zu entrichtenden Eingabengebühren.
+- 3. auf die für eine solche Beschwerde bzw. Revision zu entrichtenden Eingabengebühren;
+- 4. auf die Möglichkeit, auf die Revision beim Verwaltungsgerichtshof und die Beschwerde beim Verfassungsgerichtshof zu verzichten, und die Folgen des Verzichts.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40147944","since":"2014-01-01"} -->
+<!-- {"label":"§ 31","id":"NOR40189043","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 **Beschlüsse**
 § 31. (1) Soweit nicht ein Erkenntnis zu fällen ist, erfolgen die Entscheidungen und Anordnungen durch Beschluss.
 (2) An seine Beschlüsse ist das Verwaltungsgericht insoweit gebunden, als sie nicht nur verfahrensleitend sind.
-(3) Auf die Beschlüsse des Verwaltungsgerichtes sind § 29 Abs. 1 zweiter Satz, Abs. 4 und § 30 sinngemäß anzuwenden. Dies gilt nicht für verfahrensleitende Beschlüsse.
+(3) Auf die Beschlüsse des Verwaltungsgerichtes sind § 29 Abs. 1 zweiter Satz, 2a, 2b, 4 und 5 und § 30 sinngemäß anzuwenden. Dies gilt nicht für verfahrensleitende Beschlüsse.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40147945","since":"2014-01-01"} -->
@@ -321,7 +344,7 @@ und jedermann die Einsichtnahme in das Erkenntnis gewährleistet ist.
 (5) Auf die Beschlüsse des Verwaltungsgerichtes sind die für seine Erkenntnisse geltenden Bestimmungen dieses Paragraphen sinngemäß anzuwenden. Dies gilt nicht für verfahrensleitende Beschlüsse.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40147946","since":"2014-01-01"} -->
+<!-- {"label":"§ 33","id":"NOR40189044","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 **Wiedereinsetzung in den vorigen Stand**
 § 33. (1) Wenn eine Partei glaubhaft macht, dass sie durch ein unvorhergesehenes oder unabwendbares Ereignis – so dadurch, dass sie von einer Zustellung ohne ihr Verschulden keine Kenntnis erlangt hat – eine Frist oder eine mündliche Verhandlung versäumt und dadurch einen Rechtsnachteil erleidet, so ist dieser Partei auf Antrag die Wiedereinsetzung in den vorigen Stand zu bewilligen. Dass der Partei ein Verschulden an der Versäumung zur Last liegt, hindert die Bewilligung der Wiedereinsetzung nicht, wenn es sich nur um einen minderen Grad des Versehens handelt.
@@ -331,14 +354,18 @@ und jedermann die Einsichtnahme in das Erkenntnis gewährleistet ist.
 - 2. nach dem Zeitpunkt, in dem die Partei von der Zulässigkeit der Stellung eines Antrags auf Vorlage Kenntnis erlangt hat,
 bei der Behörde zu stellen. Die versäumte Handlung ist gleichzeitig nachzuholen.
 (4) Bis zur Vorlage der Beschwerde hat über den Antrag die Behörde mit Bescheid zu entscheiden. § 15 Abs. 3 ist sinngemäß anzuwenden. Ab Vorlage der Beschwerde hat über den Antrag das Verwaltungsgericht mit Beschluss zu entscheiden. Die Behörde oder das Verwaltungsgericht kann dem Antrag auf Wiedereinsetzung die aufschiebende Wirkung zuerkennen.
+(4a) Die Wiedereinsetzung in den vorigen Stand wegen Versäumung der Frist zur Stellung eines Antrags auf Ausfertigung einer Entscheidung gemäß § 29 Abs. 4 ist auch dann zu bewilligen, wenn die Frist versäumt wurde, weil auf das Erfordernis eines solchen Antrags als Voraussetzung für die Erhebung einer Revision beim Verwaltungsgerichtshof und einer Beschwerde beim Verfassungsgerichtshof nicht hingewiesen wurde oder dabei die zur Verfügung stehende Frist nicht angeführt war. Der Antrag ist binnen zwei Wochen
+- 1. nach Zustellung einer Entscheidung, die einen Antrag auf Ausfertigung der Entscheidung gemäß § 29 Abs. 4, eine Revision beim Verwaltungsgerichtshof oder eine Beschwerde beim Verfassungsgerichtshof als unzulässig zurückgewiesen hat, bzw.
+- 2. nach dem Zeitpunkt, in dem die Partei von der Zulässigkeit eines Antrags auf Ausfertigung der Entscheidung gemäß § 29 Abs. 4 Kenntnis erlangt hat,
+beim Verwaltungsgericht zu stellen. Die versäumte Handlung ist gleichzeitig nachzuholen. Über den Antrag entscheidet das Verwaltungsgericht.
 (5) Durch die Bewilligung der Wiedereinsetzung tritt das Verfahren in die Lage zurück, in der es sich vor dem Eintritt der Versäumung befunden hat.
 (6) Gegen die Versäumung der Frist zur Stellung des Wiedereinsetzungsantrags findet keine Wiedereinsetzung statt.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40147947","since":"2014-01-01"} -->
+<!-- {"label":"§ 34","id":"NOR40189045","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 **Entscheidungspflicht**
-§ 34. (1) Soweit durch Bundes- oder Landesgesetz nicht anderes bestimmt ist, ist das Verwaltungsgericht verpflichtet, über verfahrenseinleitende Anträge von Parteien und Beschwerden ohne unnötigen Aufschub, spätestens aber sechs Monate nach deren Einlangen zu entscheiden. Im Verfahren über Beschwerden gemäß Art. 130 Abs. 1 und Abs. 2 Z 1 B-VG beginnt die Entscheidungsfrist mit der Vorlage der Beschwerde und in den Fällen des § 28 Abs. 7 mit Ablauf der vom Verwaltungsgericht gesetzten Frist. Soweit sich in verbundenen Verfahren (§ 39 Abs. 2a AVG) aus den anzuwendenden Rechtsvorschriften unterschiedliche Entscheidungsfristen ergeben, ist die zuletzt ablaufende maßgeblich.
+§ 34. (1) Soweit durch Bundes- oder Landesgesetz nicht anderes bestimmt ist, ist das Verwaltungsgericht verpflichtet, über verfahrenseinleitende Anträge von Parteien und Beschwerden ohne unnötigen Aufschub, spätestens aber sechs Monate nach deren Einlangen zu entscheiden. Im Verfahren über Beschwerden gemäß Art. 130 Abs. 1 B-VG beginnt die Entscheidungsfrist mit der Vorlage der Beschwerde und in den Fällen des § 28 Abs. 7 mit Ablauf der vom Verwaltungsgericht gesetzten Frist. Soweit sich in verbundenen Verfahren (§ 39 Abs. 2a AVG) aus den anzuwendenden Rechtsvorschriften unterschiedliche Entscheidungsfristen ergeben, ist die zuletzt ablaufende maßgeblich.
 (2) In die Frist werden nicht eingerechnet:
 - 1. die Zeit, während deren das Verfahren bis zur rechtskräftigen Entscheidung einer Vorfrage ausgesetzt ist;
 - 2. die Zeit eines Verfahrens vor dem Verwaltungsgerichtshof, vor dem Verfassungsgerichtshof oder vor dem Gerichtshof der Europäischen Union.
@@ -397,16 +424,11 @@ Gleichzeitig hat das Verwaltungsgericht dem Verwaltungsgerichtshof das Aussetzen
 § 39. Der Beschuldigte kann während einer Anhaltung einen Beschwerdeverzicht (§ 7 Abs. 2) nicht wirksam abgeben.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40147953","since":"2014-01-01"} -->
+<!-- {"label":"§ 40","id":"NOR40189046","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 **Verfahrenshilfeverteidiger**
-§ 40. (1) Ist ein Beschuldigter außerstande, ohne Beeinträchtigung des für ihn und Personen, für deren Unterhalt er zu sorgen hat, zu einer einfachen Lebensführung notwendigen Unterhalts die Kosten der Verteidigung zu tragen, so hat das Verwaltungsgericht auf Antrag des Beschuldigten zu beschließen, dass diesem ein Verteidiger beigegeben wird, dessen Kosten der Beschuldigte nicht zu tragen hat, soweit dies im Interesse der Rechtspflege, vor allem im Interesse einer zweckentsprechenden Verteidigung, erforderlich ist.
-(2) Der Antrag auf Beigebung eines Verteidigers kann schriftlich oder mündlich gestellt werden. Er ist ab Erlassung des Bescheides bis zur Vorlage der Beschwerde bei der Behörde, ab Vorlage der Beschwerde beim Verwaltungsgericht einzubringen. Wird der Antrag innerhalb der Beschwerdefrist beim Verwaltungsgericht eingebracht, so gilt er als rechtzeitig gestellt. In dem Antrag ist die Strafsache bestimmt zu bezeichnen, für die die Beigebung eines Verteidigers begehrt wird.
-(3) Die Behörde hat dem Verwaltungsgericht den Antrag auf Beigebung eines Verteidigers und die Akten des Verfahrens unverzüglich vorzulegen. Hat das Verwaltungsgericht die Beigebung eines Verteidigers beschlossen, so hat es den Ausschuss der nach dem Sitz des Verwaltungsgerichtes zuständigen Rechtsanwaltskammer zu benachrichtigen, damit der Ausschuss einen Rechtsanwalt zum Verteidiger bestelle. Dabei hat der Ausschuss Wünschen des Beschuldigten zur Auswahl der Person des Verteidigers im Einvernehmen mit dem namhaft gemachten Rechtsanwalt nach Möglichkeit zu entsprechen.
-(4) Hat der Beschuldigte innerhalb der Beschwerdefrist die Beigebung eines Verteidigers beantragt, so beginnt für ihn die Beschwerdefrist mit dem Zeitpunkt zu laufen, in dem der Beschluss über die Bestellung des Rechtsanwalts zum Verteidiger und der anzufechtende Bescheid diesem zugestellt sind. Wird der rechtzeitig gestellte Antrag auf Beigebung eines Verteidigers abgewiesen, so beginnt die Beschwerdefrist mit der Zustellung des abweisenden Beschlusses an den Beschuldigten zu laufen.
-(5) Die Bestellung eines Verteidigers erlischt mit dem Einschreiten eines Bevollmächtigten.
-(6) In Privatanklagesachen sind die Abs. 1 bis 5 mit der Maßgabe anzuwenden, dass der Antrag auf Beigebung eines Verteidigers auch gestellt werden kann, wenn der Bescheid nicht innerhalb der Entscheidungsfrist erlassen worden ist. Er kann frühestens gleichzeitig mit der Erhebung einer Säumnisbeschwerde gestellt werden und ist bis zur Vorlage der Beschwerde bei der Behörde, ab Vorlage der Beschwerde beim Verwaltungsgericht einzubringen.
-(7) In Verfahrenshilfesachen ist die Wiederaufnahme des Verfahrens nicht zulässig.
+§ 40. (1) Ist ein Beschuldigter außerstande, die Kosten der Verteidigung ohne Beeinträchtigung des notwendigen Unterhalts zu bestreiten, so hat das Verwaltungsgericht auf Antrag des Beschuldigten zu beschließen, dass diesem ein Verteidiger beigegeben wird, dessen Kosten der Beschuldigte nicht zu tragen hat, soweit dies im Interesse der Rechtspflege, vor allem im Interesse einer zweckentsprechenden Verteidigung, erforderlich und auf Grund des Art. 6 Abs. 1 und Abs. 3 lit. c der Konvention zum Schutze der Menschenrechte und Grundfreiheiten oder des Art. 47 der Charta der Grundrechte der Europäischen Union geboten ist.
+(2) § 8a Abs. 3 bis 10 ist sinngemäß anzuwenden, § 8 Abs. 3 mit der Maßgabe, dass der Antrag auch mündlich gestellt werden kann.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40147954","since":"2014-01-01"} -->
@@ -428,7 +450,7 @@ Gleichzeitig hat das Verwaltungsgericht dem Verwaltungsgerichtshof das Aussetzen
 (2) In die Frist gemäß Abs. 1 werden die Zeiten gemäß § 34 Abs. 2 und § 51 nicht eingerechnet.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40147957","since":"2014-01-01"} -->
+<!-- {"label":"§ 44","id":"NOR40189047","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 **Verhandlung**
 § 44. (1) Das Verwaltungsgericht hat eine öffentliche mündliche Verhandlung durchzuführen.
@@ -439,23 +461,23 @@ Gleichzeitig hat das Verwaltungsgericht dem Verwaltungsgerichtshof das Aussetzen
 - 3. im angefochtenen Bescheid eine 500 Euro nicht übersteigende Geldstrafe verhängt wurde oder
 - 4. sich die Beschwerde gegen einen verfahrensrechtlichen Bescheid richtet
 und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Beschwerdeführer hat die Durchführung einer Verhandlung in der Beschwerde oder im Vorlageantrag zu beantragen. Den sonstigen Parteien ist Gelegenheit zu geben, einen Antrag auf Durchführung einer Verhandlung zu stellen. Ein Antrag auf Durchführung einer Verhandlung kann nur mit Zustimmung der anderen Parteien zurückgezogen werden.
-(4) Soweit durch Bundes- oder Landesgesetz nicht anderes bestimmt ist, kann das Verwaltungsgericht ungeachtet eines Parteiantrages von einer Verhandlung absehen, wenn es einen Beschluss zu fassen hat, die Akten erkennen lassen, dass die mündliche Erörterung eine weitere Klärung der Sache nicht erwarten lässt, und einem Entfall der Verhandlung weder Art. 6 Abs. 1 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, noch Art. 47 der Charta der Grundrechte der Europäischen Union, ABl. Nr. C 83 vom 30.03.2010 S. 389 entgegenstehen.
+(4) Soweit durch Bundes- oder Landesgesetz nicht anderes bestimmt ist, kann das Verwaltungsgericht ungeachtet eines Parteiantrages von einer Verhandlung absehen, wenn es einen Beschluss zu fassen hat, die Akten erkennen lassen, dass die mündliche Erörterung eine weitere Klärung der Rechtssache nicht erwarten lässt, und einem Entfall der Verhandlung weder Art. 6 Abs. 1 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten noch Art. 47 der Charta der Grundrechte der Europäischen Union entgegenstehen.
 (5) Das Verwaltungsgericht kann von der Durchführung (Fortsetzung) einer Verhandlung absehen, wenn die Parteien ausdrücklich darauf verzichten. Ein solcher Verzicht kann bis zum Beginn der (fortgesetzten) Verhandlung erklärt werden.
 (6) Die Parteien sind so rechtzeitig zur Verhandlung zu laden, dass ihnen von der Zustellung der Ladung an mindestens zwei Wochen zur Vorbereitung zur Verfügung stehen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40147958","since":"2014-01-01"} -->
+<!-- {"label":"§ 45","id":"NOR40189048","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 **Durchführung der Verhandlung**
-§ 45. (1) Die Verhandlung beginnt mit dem Aufruf der Sache. Zeugen haben daraufhin das Verhandlungszimmer zu verlassen.
+§ 45. (1) Die Verhandlung beginnt mit dem Aufruf der Rechtssache. Zeugen haben daraufhin das Verhandlungszimmer zu verlassen.
 (2) Wenn eine Partei trotz ordnungsgemäßer Ladung nicht erschienen ist, dann hindert dies weder die Durchführung der Verhandlung noch die Fällung des Erkenntnisses.
 (3) Zu Beginn der Verhandlung ist der Gegenstand der Verhandlung zu bezeichnen und der bisherige Gang des Verfahrens zusammenzufassen. Sodann ist den Parteien Gelegenheit zu geben, sich zu äußern.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40147959","since":"2014-01-01"} -->
+<!-- {"label":"§ 46","id":"NOR40189049","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 **Beweisaufnahme**
-§ 46. (1) Das Verwaltungsgericht hat die zur Entscheidung der Sache erforderlichen Beweise aufzunehmen.
+§ 46. (1) Das Verwaltungsgericht hat die zur Entscheidung der Rechtssache erforderlichen Beweise aufzunehmen.
 (2) Außer dem Verhandlungsleiter sind die Parteien und ihre Vertreter, insbesondere der Beschuldigte, im Verfahren vor dem Senat auch die sonstigen Mitglieder berechtigt, an jede Person, die vernommen wird, Fragen zu stellen. Der Verhandlungsleiter erteilt ihnen hiezu das Wort. Er kann Fragen, die nicht der Aufklärung des Sachverhaltes dienen, zurückweisen.
 (3) Niederschriften über die Vernehmung des Beschuldigten oder von Zeugen sowie die Gutachten der Sachverständigen dürfen nur verlesen werden, wenn
 - 1. die Vernommenen in der Zwischenzeit gestorben sind, ihr Aufenthalt unbekannt ist oder ihr persönliches Erscheinen wegen ihres Alters, wegen Krankheit oder Behinderung oder wegen entfernten Aufenthaltes oder aus anderen erheblichen Gründen nicht verlangt werden kann oder
@@ -465,11 +487,11 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Beschwer
 (4) Sonstige Beweismittel, wie Augenscheinsaufnahmen, Fotos oder Urkunden, müssen dem Beschuldigten vorgehalten werden. Es ist ihm Gelegenheit zu geben, sich dazu zu äußern.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40147960","since":"2014-01-01"} -->
+<!-- {"label":"§ 47","id":"NOR40189050","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 **Schluss der Verhandlung**
 § 47. (1) Das Verfahren ist möglichst in einer Verhandlung abzuschließen. Wenn sich die Einvernahme des der Verhandlung ferngebliebenen Beschuldigten oder die Aufnahme weiterer Beweise als notwendig erweist, dann ist die Verhandlung zu vertagen.
-(2) Wenn die Sache reif zur Entscheidung ist, dann ist die Beweisaufnahme zu schließen.
+(2) Wenn die Rechtssache reif zur Entscheidung ist, dann ist die Beweisaufnahme zu schließen.
 (3) Nach Schluss der Beweisaufnahme ist den Parteien Gelegenheit zu ihren Schlussausführungen zu geben. Dem Beschuldigten steht das Recht zu, sich als letzter zu äußern. Niederschriften bedürfen nicht der Unterschrift der Zeugen.
 (4) Hierauf ist die Verhandlung zu schließen. Im Verfahren vor dem Senat zieht sich dieser zur Beratung und Abstimmung zurück. Der Spruch des Erkenntnisses und seine wesentliche Begründung sind nach Möglichkeit sofort zu beschließen und zu verkünden.
 
@@ -486,10 +508,13 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Beschwer
 § 49. § 26 gilt nicht für Beteiligte.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40147963","since":"2014-01-01"} -->
+<!-- {"label":"§ 50","id":"NOR40189053","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 **Erkenntnisse**
-§ 50. Sofern die Beschwerde nicht zurückzuweisen oder das Verfahren einzustellen ist, hat das Verwaltungsgericht über Beschwerden gemäß Art. 130 Abs. 1 Z 1 B-VG in der Sache selbst zu entscheiden.
+§ 50. (1) Sofern die Beschwerde nicht zurückzuweisen oder das Verfahren einzustellen ist, hat das Verwaltungsgericht über Beschwerden gemäß Art. 130 Abs. 1 Z 1 B-VG in der Sache selbst zu entscheiden.
+(2) Die gekürzte Ausfertigung des Erkenntnisses hat überdies zu enthalten:
+- 1. im Fall der Verhängung einer Strafe die vom Verwaltungsgericht als erwiesen angenommenen Tatsachen in gedrängter Darstellung sowie die für die Strafbemessung maßgebenden Umstände in Schlagworten;
+- 2. im Fall des § 45 Abs. 1 VStG eine gedrängte Darstellung der dafür maßgebenden Gründe.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40147964","since":"2014-01-01"} -->
