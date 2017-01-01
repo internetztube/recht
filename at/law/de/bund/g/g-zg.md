@@ -1,0 +1,602 @@
+---
+title: "Gesundheits-Zielsteuerungsgesetz"
+short: "G-ZG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 26/2017"
+source_id: "20009791"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Gesundheits-Zielsteuerungsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40190689","since":"2017-01-01"} -->
+
+**1. Abschnitt**
+**Allgemeine Bestimmungen**
+**Gegenstand**
+§ 1. (1) Der Bund und die gesetzliche Krankenversicherung haben nach Maßgabe der folgenden Bestimmungen gemeinsam mit den Ländern, im Rahmen derer kompetenzrechtlichen Zuständigkeiten, die integrative partnerschaftliche Zielsteuerung-Gesundheit für die Struktur und Organisation der österreichischen Gesundheitsversorgung fortzuführen und weiterzuentwickeln. Dieses Bundesgesetz berührt nicht die Zuständigkeiten der Länder zur Gesetzgebung und Vollziehung.
+(2) Die Konkretisierung dieser Zielsteuerung-Gesundheit hat auf Grundlage vergleichbarer wirkungsorientierter qualitativ und quantitativ festzulegender
+- 1. Versorgungsziele,
+- 2. Planungswerte,
+- 3. Versorgungsprozesse und -strukturen und
+- 4. Ergebnis- und Qualitätsparameter
+zu erfolgen. Darauf aufbauend ist als integraler Bestandteil die bereits etablierte
+- 5. Finanzzielsteuerung
+fortzuführen und weiterzuentwickeln.
+(3) Die Durchführung der partnerschaftlichen Zielsteuerung-Gesundheit hat durch die Weiterentwicklung von Organisation und Steuerungsmechanismen auf Bundes- und Landesebene das Prinzip der Wirkungsorientierung in der Gesundheitsversorgung zu gewährleisten.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40190690","since":"2017-01-01"} -->
+
+**Geltungsbereich**
+§ 2. Die partnerschaftliche Zielsteuerung-Gesundheit hat in struktureller und organisatorischer Hinsicht alle intra- und extramuralen Bereiche des österreichischen Gesundheitswesens sowie etwaige betroffene Nahtstellen zu umfassen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40190691","since":"2017-01-01"} -->
+
+**Begriffsbestimmungen**
+§ 3. Im Sinne dieses Bundesgesetzes bedeuten die Begriffe:
+- 1. „Ambulanter Bereich“: Die ambulante Gesundheitsversorgung (insbesondere ärztliche Hilfe und gleichgestellte Leistungen im Sinne des SV-Rechts) im niedergelassenen Bereich, in selbstständigen Ambulatorien und in Spitalsambulanzen.
+- 2. „Ambulante Fachversorgung“: Die ambulante Fachversorgung umfasst ambulante Leistungserbringung aus den Fachbereichen. Die Fachbereiche orientieren sich an der Systematik der Sonderfächer gemäß Ärzteausbildungsordnung (ÄAO 2015) und schließen auch andere Gesundheitsberufe mit ein.
+- 3. „Best point of service“: Die kurative Versorgung ist jeweils zum richtigen Zeitpunkt am richtigen Ort mit optimaler medizinischer und pflegerischer Qualität gesamtwirtschaftlich möglichst kostengünstig zu erbringen.
+- 4. „Health in all Policies (Gesundheit in allen Politikfeldern)“: Durch verstärktes Berücksichtigen des Themas Gesundheit und der Gesundheitsdeterminanten in anderen als den unmittelbar dafür zuständigen politischen Sektoren soll die Gesundheit der Bevölkerung wirksam und nachhaltig gefördert werden.
+- 5. „Health Technology Assessment (HTA)“: Prozess zur systematischen Bewertung medizinischer Technologien, Prozeduren und Hilfsmittel, aber auch Organisationsstrukturen, in denen medizinische Leistungen erbracht werden. Untersucht werden dabei Kriterien wie Wirksamkeit, Sicherheit und Kosten, jeweils unter Berücksichtigung sozialer, rechtlicher und ethischer Aspekte.
+- 6. „Integrative Versorgungsplanung“: Es werden alle Elemente des Versorgungssystems sowie deren Beziehungen und Wechselwirkungen gleichzeitig in eine Gesamtschau einbezogen. Damit wird die herkömmliche isolierte Analyse und Planung einzelner Systemelemente (z. B. Krankenanstalten) ohne Berücksichtigung der Auswirkungen auf andere Elemente abgelöst.
+- 7. „Integrierte Versorgung“: Darunter wird eine patientenorientierte, kontinuierliche, sektorenübergreifende, interdisziplinäre und/oder multiprofessionelle und nach standardisierten Versorgungskonzepten ausgerichtete Versorgung verstanden.
+- 8. „Interdisziplinäre Versorgungsmodelle“: Zusammenarbeit von Ärztinnen/Ärzten unterschiedlicher Fachbereiche (Allgemeinmedizin, Innere Medizin, Gynäkologie, Labor, Radiologie etc.) sowie von nicht-ärztlichen Gesundheitsdiensteanbietern (diplomiertes Pflegepersonal, Physiotherapeutinnen/Physiotherapeuten, etc.) in Gruppenpraxen oder selbstständigen Ambulatorien sowie ggf. in weiter zu entwickelnden Organisationsformen.
+- 9. „Primärversorgung (Primary Health Care)“: Die allgemeine und direkt zugängliche erste Kontaktstelle für alle Menschen mit gesundheitlichen Problemen im Sinne einer umfassenden Grundversorgung. Sie soll den Versorgungsprozess koordinieren und gewährleistet ganzheitliche und kontinuierliche Betreuung. Sie berücksichtigt auch gesellschaftliche Bedingungen.
+- 10. „Public Health“: Schaffung von gesellschaftlichen Bedingungen, Umweltbedingungen und Bedingungen einer bedarfsgerechten sowie effektiven und effizienten gesundheitlichen Versorgung unter denen Bevölkerungsgruppen gesund leben können.
+- 11. „Versorgungstyp“: Anbieterstruktur, die entsprechend den örtlichen Verhältnissen an einem Standort oder als Netzwerk an mehreren Standorten eingerichtet sein kann.
+- 12. „Zielsteuerungsübereinkommen auf Landesebene“: die von Land und gesetzlicher Krankenversicherung beschlossenen Übereinkommen zur gemeinsamen Umsetzung der Zielsteuerung-Gesundheit, wobei für die Streitigkeiten der Zielsteuerungspartner auf Landesebene ausschließlich das Regime des 9. Abschnitts zur Verfügung steht.
+- 13. „Zielsteuerungsverträge“: die von Bund, Ländern und gesetzlicher Krankenversicherung abgeschlossenen privatrechtlichen Verträge zur gemeinsamen Umsetzung der Zielsteuerung-Gesundheit, wobei für die Streitigkeiten der Vertragspartner ausschließlich das Regime des 9. Abschnitts zur Verfügung steht.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40190692","since":"2017-01-01"} -->
+
+**2. Abschnitt**
+**Gesundheitspolitische Grundsätze**
+**Rahmen-Gesundheitsziele, Gesundheit in allen Politikfeldern und Public Health-Orientierung**
+§ 4. (1) Der Bund und die gesetzliche Krankenversicherung haben sich bei der Durchführung ihrer Maßnahmen an den vom Ministerrat und der Bundesgesundheitsagentur beschlossenen Rahmen-Gesundheitszielen zu orientieren, um Voraussetzungen zu schaffen, die die Gesundheit der Bevölkerung durch Maßnahmen in allen Politikfeldern erhalten, fördern und wieder herstellen.
+(2) Der Bund und die gesetzliche Krankenversicherung haben sich auf Bundes- und Landesebene bei der Durchführung ihrer Maßnahmen im Rahmen der Zielsteuerung-Gesundheit an Public Health Grundsätzen der WHO zu orientieren und die Multiprofessionalität in der Versorgung, Prävention, Gesundheitsförderung sowie in der Forschung und Lehre zu stärken.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40190693","since":"2017-01-01"} -->
+
+**Prinzipien der Zielsteuerung-Gesundheit**
+§ 5. (1) Mit der Fortführung der Zielsteuerung-Gesundheit ist eine gemeinsame „Governance“ im Gesundheitsbereich weiterhin sicherzustellen. Dabei ist den Prinzipien Wirkungsorientierung, Verantwortlichkeit, Rechenschaftspflicht, Offenheit und Transparenz von Strukturen bzw. Prozessen und Fairness zu entsprechen und dadurch qualitativ bestmögliche Gesundheitsdienstleistungen und deren nachhaltigen Finanzierung sicherzustellen.
+(2) Zur Steigerung der Effektivität und Effizienz sowie der Patientenorientierung sind als weitere Prinzipien zu befolgen:
+- 1. die Forcierung der Gesundheitsförderung und Prävention,
+- 2. im Krankheitsfall die kurative Versorgung am „Best Point of Service“,
+- 3. die verbindliche Zusage zur aktiven Zusammenarbeit und wechselseitigen Unterstützung zwischen Bund, Ländern und Sozialversicherung bei der Umsetzung der gemeinsam vereinbarten Ziele,
+- 4. patientenorientierte Qualität im Gesundheitswesen,
+- 5. auf allen Versorgungsebenen ist der Einrichtung von multiprofessionellen und integrativen Versorgungsformen Vorrang gegenüber Einzelleistungserbringern zu geben und
+- 6. Sicherstellung einer nachhaltigen Sachleistungsversorgung.
+(3) Sowohl für vertraglich vereinbarte als auch für einseitige, zwischen Land und Sozialversicherung nicht akkordierte Leistungsverschiebungen zwischen dem intra- und dem extramuralen Bereich, welche finanziell belastende Auswirkungen auf den jeweils anderen Partner haben, sind im Zielsteuerungsvertrag finanzielle Folgen zu definieren.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40190694","since":"2017-01-01"} -->
+
+**Ziele und Handlungsfelder der Zielsteuerung-Gesundheit**
+§ 6. (1) Zur Verwirklichung der in § 5 genannten Prinzipien werden im Rahmen der Zielsteuerung-Gesundheit insbesondere folgende Ziele umgesetzt:
+- 1. Zielgerichtete Gesundheitsförderung und Prävention, Stärkung von evidenzbasierter Früherkennung und Frühintervention,
+- 2. Abbau des akutstationären Bereichs bei gleichzeitigem Ausbau der ambulanten Versorgung unter Sicherstellung des Zugangs zu und der Verfügbarkeit von allen notwendigen Leistungen,
+- 3. Optimierung der Prozesse und des Ressourceneinsatzes,
+- 4. hohe Behandlungsqualität sicherstellen und gegenüber der Bevölkerung transparent darstellen und
+- 5. Stärkung des Sachleistungsprinzips im ambulanten und stationären Bereich.
+(2) Die Zielsteuerung-Gesundheit umfasst insbesondere folgende Handlungsfelder:
+- 1. Der stationäre Bereich in den Akutkrankenanstalten ist durch medizinisch und gesamtwirtschaftlich begründete Verlagerung von Leistungen in den tagesklinischen bzw. ambulanten Bereich zu entlasten. Die Leistungserbringung ist insbesondere im ambulanten Bereich bedarfsgerecht weiter zu entwickeln und hinsichtlich der Leistungsangebote (Spitalsambulanzen, selbstständige Ambulatorien sowie niedergelassener Bereich) aufeinander abzustimmen und festzulegen. Darüber hinaus sind auf der Grundlage von objektiven Bewertungen unter Berücksichtigung bestehender Auslastungen Leistungsverlagerungen in Richtung effizienterer Strukturalternativen vorzunehmen und ineffiziente Strukturen zu reduzieren. Parallelstrukturen – v. a. ambulante Facharztversorgung im niedergelassenen und spitalsambulanten Bereich – sind abzubauen.
+- 2. Im Bereich der Primärversorgung („Primary Health Care“) sind Primärversorgungseinheiten gemäß bundesgesetzlicher Grundlage zu schaffen.
+- 3. Zur Verbesserung der integrierten Versorgung, insbesondere bei chronischen Erkrankungen, sind interdisziplinäre und multiprofessionelle sowie intersektorale Zusammenarbeitsformen auszubauen sowie Behandlungsprozesse und Versorgungsstandards zu definieren.
+- 4. Die „Best Points of Service“ sind mittels Versorgungsaufträgen zu definieren und die richtigen Anlauf- und Weiterbehandlungsstellen sind transparent zu machen. Die Finanzierung ist sektorenübergreifend an Leistungsverschiebungen anzupassen.
+- 5. Das für die Versorgung der Bevölkerung erforderliche Gesundheitspersonal ist sicherzustellen, bei gleichzeitiger Neuausrichtung der Aufgabenteilung im Hinblick auf die Aufgabenprofile der Gesundheitsberufe und bei gleichzeitiger Aufrechterhaltung einer hohen Behandlungsqualität.
+- 6. Ein umfassendes, vergleichbares, systematisches und standardisiertes Qualitätsmanagement (mit umfassender Messung der Ergebnisqualität sowohl im ambulanten als auch im stationären Bereich) ist sowohl im intramuralen als auch im extramuralen Bereich weiterzuentwickeln und fortzusetzen.
+- 7. Finanzierungs- und Honorierungssysteme sind stärker am Versorgungsbedarf auszurichten und so zu gestalten, dass die Ziele der Zielsteuerung-Gesundheit (insbesondere Versorgung am „Best Point of Service“) und die Anforderungen an die Versorgungsformen unterstützt werden.
+Bei der Bearbeitung des Handlungsfeldes gemäß Z 3 werden unter Berücksichtigung wissenschaftlicher Evidenz unter anderem die betroffenen gesetzlichen Interessensvertretungen und Patientenorganisationen und -anwaltschaften sowie die allenfalls betroffenen medizinischen Fachgesellschaften einbezogen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40190695","since":"2017-01-01"} -->
+
+**Qualitätsarbeit im österreichischen Gesundheitswesen**
+§ 7. (1) Das Gesundheitsqualitätsgesetz, BGBl. I Nr. 179/2004 in der jeweils geltenden Fassung, sowie die zwischen Bund, Ländern und Sozialversicherung vereinbarte Qualitätsstrategie bilden die Grundlagen der Qualitätsarbeit im österreichischen Gesundheitswesen. Die Qualitätsarbeit hat die Ebenen der Struktur-, Prozess- und Ergebnisqualität zu umfassen, wobei diese Ebenen in einem direkten und ausgewogenen Verhältnis zu einander zu stehen haben. Die Weiterentwicklung, die Sicherung und Evaluierung des flächendeckenden österreichischen Qualitätssystems haben bundeseinheitlich, bundesländer-, sektoren- und berufsgruppenübergreifend, insbesondere auch einschließlich des ambulanten Bereichs zu erfolgen. Die Patientensicherheitsstrategie ist ein wesentlicher Teil der Qualitätsarbeit.
+(2) Die Qualitätsarbeit ist umsetzungs- und praxisorientiert zu gestalten. Bei der Qualitätsarbeit und den vereinbarten bzw. zu vereinbarenden Qualitätsanforderungen ist eine Ausgewogenheit zwischen dem stationären und ambulanten Bereich sicherzustellen. Sämtliche Festlegungen zum Qualitätssystem haben jedenfalls auch den Anforderungen der Zielsteuerung-Gesundheit zu entsprechen. Qualitätsarbeit hat auch einen wesentlichen Beitrag zur mittel- bis langfristigen Steigerung der Effektivität und Effizienz im Gesundheitswesen zu leisten und somit zur Verbesserung der Gesundheitsversorgung der Bevölkerung und zu deren langfristigen Finanzierbarkeit beizutragen.
+(3) Zur Ergebnisqualitätsmessung wird Folgendes festgelegt:
+- 1. Für den stationären Bereich ist die bereits bestehende, auf Routinedokumentation basierende Ergebnisqualitätsmessung und -sicherung (A-IQI inklusive Peer-Review-Verfahren, ergänzt durch Qualitäts-Register auf Bundesebene) fortzusetzen und auszubauen.
+- 2. Die Ergebnisqualitätsmessung im ambulanten Bereich ist auf Grundlage des beschlossenen Konzeptes weiter zu entwickeln und umzusetzen.
+- 3. Regelmäßige sektorenübergreifende Befragungen zur Patientenzufriedenheit mit den Leistungen im Gesundheitswesen sind durchzuführen.
+(4) Im Bereich der Strukturqualität werden die Kriterien im Österreichischen Strukturplan Gesundheit (ÖSG) festgelegt.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40190696","since":"2017-01-01"} -->
+
+**Patientenorientierung und Transparenzmachung von Qualitätsinformationen**
+§ 8. Im Sinne der Patientenorientierung ist die Gesundheitskompetenz der Bevölkerung so zu stärken, dass die aktive Beteiligung der Betroffenen in Entscheidungsprozessen möglich ist. Der Bund und die gesetzliche Krankenversicherung haben den Einsatz von digitalen Informationssystemen aus dem Bereich eHealth sicherzustellen. Solche umfassen insbesondere transparente Informationen über Angebote, Leistungen und Ergebnisse von Gesundheitsdiensteanbietern.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40190697","since":"2017-01-01"} -->
+
+**Stärkung zielgerichteter und abgestimmter Gesundheitsförderung**
+§ 9. (1) Die gesetzliche Krankenversicherung hat sicherzustellen, dass die zur Stärkung der Gesundheitsförderung und Prävention in allen Landesgesundheitsfonds eingerichteten „Gesundheitsförderungsfonds“ (ohne Rechtspersönlichkeit mit eigenem Verrechnungskreis) fortgeführt werden. Die gesetzliche Krankenversicherung hat weiters nach Maßgabe der Mittelaufbringung der Länder entsprechend den Bestimmungen in Art. 10 der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens in diese Gesundheitsförderungsfonds für zehn Jahre (2013 bis 2022) 130 Millionen Euro in gleichen Jahrestranchen einzubringen. Die Mittel werden nach dem Versichertenschlüssel (§ 447g des Allgemeinen Sozialversicherungsgesetzes) aufgebracht und auf die Landesgesundheitsfonds verteilt. Dabei ist Folgendes sicherzustellen:
+- 1. Die Verwendung der Mittel hat sich an den von der Bundesgesundheitsagentur beschlossenen Rahmen-Gesundheitszielen zu orientieren.
+- 2. Die Ziele, priorisierten Schwerpunkte und die Grundsätze zur Mittelvergabe der Gesundheitsförderungsstrategie sind verbindlich für die Mittelvergabe der Gesundheitsförderungsfonds.
+- 3. Die Vergabe von zu mindestens 66 % der Mittel der Gesundheitsförderungsfonds hat für die priorisierten Schwerpunkte der Gesundheitsförderungsstrategie zu erfolgen.
+- 4. Die gesetzten Maßnahmen haben sich an der vorhandenen Evidenz, Wirksamkeit und den Qualitätskriterien für Gesundheitsförderung und Prävention zu orientieren.
+(2) Auf Landesebene erfolgt die Entscheidung über die Verwendung der Mittel aus dem Gesundheitsförderungsfonds in der Landes-Zielsteuerungskommission im Einvernehmen zwischen Land und gesetzlicher Krankenversicherung.
+(3) Im Geschäftsjahr nicht verwendete Mittel sind im Folgejahr den zur Verfügung stehenden Gesundheitsförderungsmitteln zuzuschlagen.
+(4) Die Verwendung dieser Gesundheitsförderungsmittel hat den von der Bundes-Zielsteuerungskommission beschlossenen Grundsätzen und Zielen zu entsprechen. Es ist insbesondere sicherzustellen, dass Gesundheitsförderungsprojekte den grundsätzlichen Zielsetzungen des Zielsteuerungsvertrages auf Bundesebene und der Landes-Zielsteuerungsübereinkommen nicht widersprechen.
+(5) Die aus Mitteln der Gesundheitsförderungsfonds finanzierten Gesundheitsförderungsmaßnahmen werden entsprechend dem Beschluss der Bundes-Zielsteuerungskommission im gemeinsamen „Monitoring der Gesundheitsförderungsstrategie“ dokumentiert und in zweckmäßigen Intervallen (alle drei Jahre) in einem Bundes-Monitoringbericht zusammengefasst und analysiert. Ein mit den Partnern der Zielsteuerung-Gesundheit abgestimmtes Ergebnis ist nach Beschluss in der Bundes-Zielsteuerungskommission zu publizieren.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40190698","since":"2017-01-01"} -->
+
+**3. Abschnitt**
+**Aufbau und Ablauf der Zielsteuerung-Gesundheit**
+**Mehrstufigkeit des Zielsteuerungsprozesses**
+§ 10. (1) Die strategischen und operativen Ziele sowie die auf Bundes- und Landesebene zu setzenden Maßnahmen zur Zielerreichung sind in periodenbezogenen (vierjährigen) Zielsteuerungsverträgen auf Bundesebene zu vereinbaren und verbindlich festzulegen, wobei gesamtwirtschaftliche Auswirkungen und regionale Erfordernisse zu berücksichtigen sind. Im Zielsteuerungsvertrag auf Bundesebene sind ausgehend von den Zielen und Handlungsfeldern der Zielsteuerung-Gesundheit auf Grundlage der in den Abschnitten 4 und 5 festgelegten Inhalte eine Priorisierung und eine Festlegung von Themenschwerpunkten vorzunehmen sowie Maßnahmen zur Umsetzung festzulegen. Die im Zielsteuerungsvertrag festgelegten und auf Bundesebene zu realisierenden Maßnahmen zu den Steuerungsbereichen Ergebnisorientierung, Versorgungsstrukturen und Versorgungsprozessen und zur Finanzzielsteuerung sind im Hinblick auf ihre termingerechte Umsetzung im Rahmen von Bundes-Jahresarbeitsprogrammen zu operationalisieren.
+(2) Auf der Landesebene hat die gesetzliche Krankenversicherung aufbauend auf den Festlegungen im Zielsteuerungsvertrag mit dem jeweiligen Land vierjährige Landes-Zielsteuerungsübereinkommen zu vereinbaren und verbindlich festzulegen. Diese Landes-Zielsteuerungsübereinkommen können weitere über den Zielsteuerungsvertrag hinausgehende strategische und operative Ziele sowie die für deren Erreichung zu setzenden Maßnahmen beinhalten. Die im Zielsteuerungsvertrag auf Bundesebene festgelegten und auf Landesebene zu realisierenden Maßnahmen zu den Steuerungsbereichen Ergebnisorientierung, Versorgungsstrukturen und Versorgungsprozessen und zur Finanzzielsteuerung sind im Hinblick auf ihre termingerechte Umsetzung in diesen Landes-Zielsteuerungsübereinkommen zu operationalisieren.
+(3) Auf Bundesebene sind im Sinne einer strategischen Kooperation und Koordination insbesondere folgende Prozessschritte vorzunehmen:
+- 1. In der Bundes-Zielsteuerungskommission ist der Entwurf für den Zielsteuerungsvertrag zu beraten und zur Beschlussfassung dem Bund, dem Hauptverband der österreichischen Sozialversicherungsträger und den Ländern einvernehmlich zu empfehlen. Der Zielsteuerungsvertrag ist nach Genehmigung durch die jeweils zuständigen Organe vom Bund und für die gesetzliche Krankenversicherung durch den Hauptverband nach Beschlussfassung durch die Trägerkonferenz ehestmöglich rechtsverbindlich zu unterfertigen und erlangt nach rechtsverbindlicher Unterfertigung durch die Länder Rechtsgültigkeit. Der unterfertigte Zielsteuerungsvertrag ist binnen eines Monats der Bundes-Zielsteuerungskommission und den Landes-Zielsteuerungskommissionen zur Kenntnis zu bringen.
+- 2. Der periodenbezogene Zielsteuerungsvertrag hat bis zum Ende des dritten Quartals des der Periode vorangehenden Jahres vorzuliegen. Allfällige Adaptierungen des bestehenden Zielsteuerungsvertrages haben bis spätestens Ende des dritten Quartals des Jahres vorzuliegen, das dem Jahr vorangeht, in dem diese Adaptierungen für die Zielsteuerung relevant werden.
+- 3. Die Bundes-Jahresarbeitsprogramme bzw. deren Adaptierungen für die Maßnahmen auf Bundesebene sind spätestens Ende des Jahres vor Beginn der jeweiligen Geltungsperiode durch die Bundes-Zielsteuerungskommission zu vereinbaren.
+(4) Die gesetzliche Krankenversicherung ist auf Landesebene im Sinne einer strategischen Kooperation und Koordination gemeinsam mit den Ländern für die Erreichung und Umsetzung der in der Zielsteuerung-Gesundheit festgelegten Ziele und Kooperationen verantwortlich. Dazu sind insbesondere folgende Prozessschritte vorzunehmen:
+- 1. In der Landes-Zielsteuerungskommission sind vierjährige Landes-Zielsteuerungsübereinkommen zu beschließen, die von den Co-Vorsitzenden für den jeweils eigenen Wirkungsbereich zu unterfertigen sind. Wenn diese Landes-Zielsteuerungsübereinkommen dem Zielsteuerungsvertrag bzw. sonstigen bundesrechtlichen Vorschriften widersprechen, hat der Bund ein Vetorecht. Die vierjährigen Landes-Zielsteuerungsübereinkommen sind binnen eines Monats der Bundesgesundheitsagentur zur Kenntnis zu bringen.
+- 2. Die vierjährigen Landes-Zielsteuerungsübereinkommen bzw. deren Adaptierungen sind spätestens Ende des Jahres vor Beginn der jeweiligen Geltungsperiode durch die Landes-Zielsteuerungskommission zu vereinbaren.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40190699","since":"2017-01-01"} -->
+
+**Wechselseitige Datenbereitstellung durch die Partner der Zielsteuerung-Gesundheit**
+§ 11. Die für die gemeinsam im Zielsteuerungsvertrag auf Bundesebene und in den vierjährigen Landes-Zielsteuerungsübereinkommen vereinbarten Ziele, Maßnahmen bzw. Projekte erforderlichen Daten sind einvernehmlich zu definieren. Auf dieser Basis sind die erforderlichen projektspezifischen Rohdaten wechselseitig den Zielsteuerungspartnern in ausreichender Qualität zur Verfügung zu stellen, gemeinsam zu analysieren und zu interpretieren. Diese Daten dürfen nach Beendigung der Vorhaben bzw. der Projekte nicht mehr verwendet werden und sind vom Empfänger zu löschen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40190700","since":"2017-01-01"} -->
+
+**4. Abschnitt**
+**Konkretisierung der partnerschaftlichen Zielsteuerung-Gesundheit**
+**Ausrichtung der Zielsteuerung-Gesundheit**
+§ 12. (1) Auf Basis der im 2. Abschnitt dargestellten Prinzipien und Ziele ist die Zielsteuerung-Gesundheit in den Steuerungsbereichen
+- 1. Ergebnisorientierung,
+- 2. Versorgungsstrukturen,
+- 3. Versorgungsprozesse und
+- 4. Finanzziele gemäß 5. Abschnitt
+zu konkretisieren.
+(2) Für die im Rahmen der Zielsteuerung-Gesundheit durch die Steuerungsbereiche erfassten Zielvereinbarungen sind Messgrößen und Zielwerte zu definieren. Die Messgrößen sollen auch für internationale Vergleiche und Leistungsmessungen verwendbar sein.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40190701","since":"2017-01-01"} -->
+
+**Steuerungsbereich Ergebnisorientierung**
+§ 13. (1) Der Steuerungsbereich Ergebnisorientierung umfasst insbesondere folgende Inhalte:
+- 1. Bundesweite Rahmenvorgaben für ergebnisorientierte Versorgungsziele und wirkungsorientierte Gesundheitsziele abgeleitet aus den Rahmen-Gesundheitszielen,
+- 2. Fortsetzung und Weiterentwicklung einer regelmäßigen, systematischen, international vergleichbaren und regionalisierten Messung der Outcomes im Gesundheitssystem,
+- 3. Weiterentwicklung und Durchführung einer abgestimmten Ergebnisqualitätsmessung, sowohl sektorenübergreifend als auch in den jeweiligen Sektoren,
+- 4. Evidenzbasierung (HTA) von Diagnose- und Behandlungsmethoden und
+- 5. Gesundheitsförderung und Prävention gemäß Gesundheitsförderungsstrategie.
+(2) In den vierjährigen Landes-Zielsteuerungsübereinkommen werden – soweit nicht schon erfolgt bzw. Adaptierungsbedarf gegeben – regionale Gesundheits- und Versorgungsziele sowie Schwerpunkte aus der Gesundheitsförderungsstrategie festgelegt, sodass die bundesweiten Vorgaben für die ergebnisorientierten Versorgungsziele und wirkungsorientierten Gesundheitsziele erreicht werden können.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40190702","since":"2017-01-01"} -->
+
+**Steuerungsbereich Versorgungsstrukturen**
+§ 14. (1) Der Steuerungsbereich Versorgungsstrukturen umfasst insbesondere folgende Inhalte:
+- 1. Entlastung des vollstationären Bereichs in den Akut-Krankenanstalten durch medizinisch und gesamtwirtschaftlich begründete Verlagerung von Leistungen in den tagesklinischen oder in den ambulanten Bereich (Spitalsambulanzen, selbstständige Ambulatorien sowie niedergelassener Bereich) inklusive Vereinbarung entsprechender Zielvorgaben und
+- 2. Umsetzung neuer multiprofessioneller und interdisziplinärer Primärversorgungseinheiten sowie multiprofessioneller und interdisziplinärer Versorgungsformen in der ambulanten Fachversorgung im Bereich der Sachleistung unter anderem mit der Zielsetzung der Erhöhung des Anteils ambulanter Versorgungsstrukturen mit Öffnungszeiten zu Tagesrand- und Wochenendzeiten.
+(2) Im Rahmen der vierjährigen Landes-Zielsteuerungsübereinkommen werden die Inhalte gemäß Abs. 1 ausgehend vom regionalen Bedarf konkretisiert und Zielwerte für die jeweilige Betrachtungsperiode einvernehmlich festgelegt. Zudem werden in diesen Übereinkommen Festlegungen über die maßnahmenbezogene Umsetzung sowohl in qualitativer als auch in quantitativer Hinsicht getroffen, wobei insbesondere folgende Maßnahmen hinsichtlich Versorgungsstrukturen, die wesentliche Auswirkungen auf die Leistungserbringung im jeweils anderen Sektor bewirken, berücksichtigt werden:
+- 1. Erhöhung der Effektivität und Effizienz bzw. die Überwindung von kleinteiligen Organisationsformen im Sinne des § 18 Abs. 7 Z 3 durch die Bündelung komplexer Leistungen an geeigneten Standorten und die Nutzung der im KAKuG und im ÖSG vorgesehenen Möglichkeiten.
+- 2. Gemeinsame Planung der ambulanten fachärztlichen Versorgung im RSG (niedergelassene Fachärztinnen/Fachärzte, selbstständige Ambulatorien und Spitalsambulanzen) – soweit noch nicht vorliegend – gesamthaft bis Ende 2018 unter der Voraussetzung, dass die Grundlagen auf Bundesebene vorliegen.
+- 3. Ergänzung einer konkretisierten Planung zur Einrichtung von Primärversorgungseinheiten im RSG bis spätestens Ende 2018 unter der Voraussetzung, dass die Grundlagen auf Bundesebene vorliegen.
+- 4. Festlegen der Aufgabengebiete und Versorgungsaufträge pro ambulanter Versorgungsstufe im Sinne von „Best Points of Service“ und verbindliche sektorenübergreifende Angebotsplanung über die Regionalen Strukturpläne Gesundheit.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40190703","since":"2017-01-01"} -->
+
+**Steuerungsbereich Versorgungsprozesse**
+§ 15. (1) Der Steuerungsbereich Versorgungsprozesse umfasst insbesondere folgende Inhalte:
+- 1. Gemeinsame Beobachtung, Planung und Steuerung der erforderlichen Personalressourcen für das gesamte Gesundheitssystem und Weiterentwicklung der Kompetenzprofile in Hinblick auf die Aufgabenteilung,
+- 2. Festlegungen zum gezielten Einsatz von IKT zur Systemsteuerung und -innovation gemäß Art. 7 der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens,
+- 3. Optimierung der intersektoralen Behandlungsprozesse (BQLL Präoperative Diagnostik, BQLL Aufnahme- und Entlassungsmanagement) unter Nutzung der Instrumente des Gesundheitsqualitätsgesetzes,
+- 4. Entwicklung und Festlegung von bundesweit einheitlichen Qualitätsstandards für priorisierte Bereiche, wobei die Sicherstellung einer integrierten Versorgung von chronischen Erkrankungen ein wesentlicher Schwerpunkt ist,
+- 5. Maßnahmen zum effektiven und effizienten Einsatz von Medikamenten und
+- 6. Forcierung der ärztlichen bzw. der Gesundheitsversorgung von Menschen in Pflegeeinrichtungen und in häuslicher Pflege vor Ort in Abstimmung zwischen Gesundheits- und Sozialbereich.
+(2) In den vierjährigen Landes-Zielsteuerungsübereinkommen werden die Inhalte gemäß Abs. 1 ausgehend vom regionalen Bedarf konkretisiert und für die jeweilige Betrachtungsperiode einvernehmlich festgelegt. Zudem werden in diesen Übereinkommen Festlegungen über die maßnahmenbezogene Umsetzung sowohl in qualitativer als auch in quantitativer Hinsicht getroffen, wobei insbesondere folgende Maßnahmen hinsichtlich der Versorgungsprozesse berücksichtigt werden:
+- 1. Festlegung von Roll-out-Plänen zum gezielten Einsatz von IKT zur Systemsteuerung und –innovation gemäß Art. 7 der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens,
+- 2. Umsetzung der intersektoralen Behandlungsprozesse (BQLL Präoperative Diagnostik, BQLL Aufnahme- und Entlassungsmanagement) und
+- 3. Umsetzung von bundesweit einheitlichen Qualitätsstandards für priorisierte Bereiche, wobei die Sicherstellung einer integrierten und sektorenübergreifenden Versorgung von chronischen Erkrankungen ein wesentlicher Schwerpunkt ist.
+(3) Im Rahmen der Zielsteuerung-Gesundheit ist eine sektoren- und bundesländerübergreifend abgestimmte, effektive und effiziente Versorgung mit Medikamenten unter Berücksichtigung des Art. 14 Abs. 3 der Vereinbarung gemäß Art. 15a B-VG Zielsteuerung-Gesundheit sicherzustellen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40190704","since":"2017-01-01"} -->
+
+**5. Abschnitt**
+**Festlegung der Finanzzielsteuerung**
+**Finanzzielsteuerung – allgemeine Bestimmungen**
+§ 16. (1) Die im 4. Abschnitt konkretisierten Steuerungsbereiche sind um eine Finanzzielsteuerung als integralem Bestandteil der Zielsteuerung-Gesundheit zu ergänzen. Ziel der Finanzzielsteuerung ist es, den Anstieg der öffentlichen Gesundheitsausgaben für den Zeitraum von 2017 bis 2021 stufenweise soweit zu dämpfen, dass der jährliche Ausgabenzuwachs im Jahr 2021 einen Wert von 3,2 Prozent (durchschnittliche Entwicklung des nominellen Bruttoinlandprodukts gemäß Mittelfristprognose für das Bundesfinanzrahmengesetz) nicht überschreitet. In den weiteren Perioden soll sich der jährliche Ausgabenzuwachs an der durchschnittlichen Entwicklung des Bruttoinlandproduktes orientieren. Die Finanzzielsteuerung ist auf Bundes- und Landesebene im periodenbezogenen Zielsteuerungsvertrag und in den vierjährigen Landes-Zielsteuerungsübereinkommen, zu konkretisieren. Die Finanzzielsteuerung hat die von den Vertragsparteien im Rahmen der Zielsteuerung-Gesundheit zu verantwortenden Gesundheitsausgaben, die hinkünftig einer gemeinsamen Finanzverantwortung von Ländern und gesetzlicher Krankenversicherung hinsichtlich der Mittelverwendung unterliegen, zu umfassen.
+(2) Grundlage der Finanzzielsteuerung sind sektorenübergreifend vereinbarte nominelle Ausgabenobergrenzen. Diese Ausgabenobergrenzen sind für den Bereich der Sozialversicherung und für den Bereich der Länder sowohl auf Bundes- als auch auf Landesebene darzustellen und auf Landesebene zu sektorenübergreifenden Ausgabenobergrenzen zusammenzuführen. Gesundheitsausgaben aus dem Bereich der Pensionsversicherung, Unfallversicherung, Krankenfürsorgeanstalten und des Bundes sowie Investitionen sind gesondert darzustellen.
+(3) Ausgangsbasis für die Ermittlung der nominellen Ausgabenobergrenzen auf Bundesebene ist die in der Vereinbarung gemäß Art. 15a B-VG Zielsteuerung-Gesundheit für die erste Periode von 2012 bis 2016, BGBl. I Nr. 200/2013, vereinbarte Ausgabenobergrenze für das Jahr 2016 in Höhe von 25.563 Millionen Euro.
+(4) Die Einhaltung der Ausgabenobergrenzen auf Bundes- und Landesebene ist durch partnerschaftlich vereinbarte Maßnahmenpakete im Rahmen der Zielsteuerung-Gesundheit sicherzustellen. Dazu haben der Bund und die gesetzliche Krankenversicherung gemeinsam mit den Ländern solche Maßnahmen zu vereinbaren, die in Summe geeignet sind, die vereinbarten Ausgabenobergrenzen einzuhalten.
+(5) Die Ermittlung der für die Finanzzielsteuerung als zielsteuerungsrelevant definierten Gesundheitsausgaben im Bereich von Bund, Ländern und Sozialversicherung hat transparent und umfassend zu erfolgen. Die Methodik der österreichweiten Darstellung und die Ausgangszahlen für die Zielsteuerung-Gesundheit werden entsprechend den Festlegungen im Abschnitt 5 der Vereinbarung gemäß Art. 15a B-VG Zielsteuerung-Gesundheit in den periodenbezogenen Zielsteuerungsverträgen auf Bundesebene festgelegt. Die für die Ermittlung der öffentlichen Gesundheitsausgaben und für das nachfolgende Monitoring erforderlichen Rechenwerke sind gegenseitig offen zu legen und die entsprechenden Datenherkünfte sind auszuweisen.
+(6) Die Verteilung der Ausgabenobergrenzen innerhalb der Länder wird durch die Länder vorgenommen und im Zielsteuerungsvertrag auf Bundesebene und in den jeweiligen vierjährigen Landes-Zielsteuerungsübereinkommen dokumentiert. Bei der Festlegung der Ausgangsbasis werden
+- 1. für Vorarlberg der im Jahr 2016 die Ausgabenobergrenze überschreitende Betrag in Höhe von 28,8 Millionen Euro und
+- 2. für Tirol ein Betrag in Höhe von 30,8 Millionen Euro (das entspricht der Steigerung der Ausgabenobergrenze im Jahr 2017)
+additiv zugeschlagen und bei den Ausgabenobergrenzen über die Laufzeit und bei der Verteilung der Ausgabenobergrenzen zwischen den Ländern als zusätzliche Beträge berücksichtigt.
+(7) Die Verteilung der Ausgabenobergrenzen innerhalb der Sozialversicherungsträger sowie die länderweise Zuordnung der Ausgabenobergrenzen sind durch die Sozialversicherung vorzunehmen und im Zielsteuerungsvertrag auf Bundesebene und in den jeweiligen vierjährigen Landes-Zielsteuerungsübereinkommen zu dokumentieren.
+(8) Die Träger der gesetzlichen Krankenversicherung haben eine einnahmenorientierte Ausgabenpolitik anzustreben.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40190705","since":"2017-01-01"} -->
+
+**Inhalt und Gegenstand der Finanzzielsteuerung**
+§ 17. (1) Auf Bundesebene hat die Finanzzielsteuerung für die jeweilige Periode der Zielsteuerung-Gesundheit jedenfalls folgende Inhalte zu umfassen:
+- 1. Für den bundesweiten sektorenübergreifenden Ausgabendämpfungspfad der öffentlichen Gesundheitsausgaben ohne Langzeitpflege:
+  - a) den Ausgangswert für das erste Jahr der jeweiligen Periode und
+  - b) die jährlichen Ausgabenobergrenzen.
+- 2. Für die bundesweiten sektoralen Ausgabendämpfungspfade der für die Finanzzielsteuerung relevanten laufenden öffentlichen Gesundheitsausgaben:
+  - a) die Ausgangswerte für das erste Jahr der jeweiligen Periode und
+  - b) die jährlichen Ausgabenobergrenzen.
+- 3. Die Aufteilung der in Z 2 lit. b dargestellten Ausgabenobergrenzen
+  - a) auf die neun Bundesländer,
+  - b) auf alle Träger der sozialen Krankenversicherung sowie die
+  - c) bundesländerweise Zusammenführung von lit. b.
+- 4. Gesondert darzustellen sind:
+  - a) Investitionen,
+  - b) Gesundheitsausgaben der Pensionsversicherung (insbesondere Rehabilitation),
+  - c) Gesundheitsausgaben der Unfallversicherung,
+  - d) Gesundheitsausgaben der Krankenfürsorgeanstalten,
+  - e) Gesundheitsausgaben des Bundes und
+  - f) Ausgaben der Krankenversicherungsträger zur Erbringung der Leistungen von Kieferregulierungen für Kinder und Jugendliche nach § 153a ASVG, § 94a GSVG, § 95a BSVG und § 69a B-KUVG.
+(2) Auf Landesebene hat die Finanzzielsteuerung für die jeweilige Periode der Zielsteuerung-Gesundheit für alle neun Bundesländer jedenfalls folgende Inhalte zu umfassen:
+- 1. Darstellung des Ausgabendämpfungspfades der für die Finanzzielsteuerung relevanten laufenden öffentlichen Gesundheitsausgaben des jeweiligen Landes:
+  - a) der Ausgangswert für das erste Jahr der jeweiligen Periode und
+  - b) die jährlichen Ausgabenobergrenzen.
+- 2. Darstellung des Ausgabendämpfungspfades der für die Finanzzielsteuerung relevanten laufenden öffentlichen Gesundheitsausgaben der Sozialversicherung im jeweiligen Land:
+  - a) den Ausgangswert für das erste Jahr der jeweiligen Periode und
+  - b) die jährlichen Ausgabenobergrenzen der Sozialversicherung.
+- 3. Die Darstellung des zusammengeführten Ausgabendämpfungspfades gemäß Z 1 und Z 2 für das jeweilige Bundesland.
+- 4. Die auf das jeweilige Bundesland entfallenden Investitionen getrennt nach Land und Sozialversicherung.
+- 5. Die Darstellung der Ausgaben beider Sektoren erfolgt nach einer funktionalen Gliederung aufgrund einer bundeseinheitlichen Berichtsvorlage: Für den extramuralen Bereich ist eine differenzierte Darstellung der Ausgaben entsprechend der bisherigen funktionalen Gliederung vorzunehmen. Für den intramuralen Bereich ist jedenfalls eine differenzierte Darstellung der wesentlichen Finanzierungspositionen der Landesgesundheitsfonds und der Länder/Gemeinden vorzunehmen. Darüber hinaus ist für den intramuralen Bereich ausgehend von den Voranschlägen und Rechnungsabschlüssen der Krankenanstaltenträger und ausgehend von den bundesweit einheitlichen Datengrundlagen zur Krankenanstalten-Kostenrechnung eine nach materiellen und funktionellen Gesichtspunkten differenzierte aus diesen Rechenwerken ableitbare Ausgaben- bzw. Kostendarstellung (Ausgaben/Kosten für Personal, für medizinische und nichtmedizinische Ge- und Verbrauchsgüter einschließlich einer gesonderten Darstellung der Heilmittel, für den Bezug von medizinischen und nichtmedizinischen Fremdleistungen und für Investitionen) zu definieren und zu ergänzen. Eine differenzierte Darstellung nach Funktions- und Fachbereichen ist anzustreben.
+(3) Die für die Finanzzielsteuerung einschließlich des Monitorings gemäß des 8. Abschnitts notwendigen Daten sind vom Bund, dem Hauptverband der österreichischen Sozialversicherungsträger und von den Ländern zur Verfügung zu stellen.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40190706","since":"2017-01-01"} -->
+
+**6. Abschnitt**
+**Planung der österreichischen Gesundheitsversorgungsstruktur**
+**Grundsätze der Planung**
+§ 18. (1) Die integrative Planung der österreichischen Gesundheitsversorgungsstruktur hat den von der Zielsteuerung-Gesundheit vorgegebenen Anforderungen zu entsprechen sowie auf Basis vorhandener Evidenzen und sektorenübergreifend zu erfolgen. Sie umfasst alle Ebenen und Teilbereiche der Gesundheitsversorgung und Nahtstellen zu angrenzenden Bereichen. Die integrative Planung hat insbesondere die folgenden Versorgungsbereiche zu umfassen:
+- 1. Ambulanter Bereich der Sachleistung, d.h. niedergelassene Ärztinnen/Ärzte und Zahnärztinnen/-ärzte mit Kassenverträgen, Gruppenpraxen mit Kassenverträgen und sonstige in der Gesundheitsversorgung frei praktizierende Berufsgruppen mit Kassenverträgen, selbstständige Ambulatorien mit Kassenverträgen einschließlich der eigenen Einrichtungen der Versicherungsträger, Spitalsambulanzen;
+- 2. akutstationärer Bereich und tagesklinischer Bereich (d.h. landesgesundheitsfondsfinanzierte Krankenanstalten und Unfallkrankenhäuser), sofern dieser aus Mitteln der Gebietskörperschaften und/oder der Sozialversicherung zur Gänze oder teilweise finanziert wird;
+- 3. ambulanter und stationärer Rehabilitationsbereich mit besonderer Berücksichtigung des bedarfsgerechten Auf- und Ausbaus von Rehabilitationsangeboten für Kinder und Jugendliche.
+(2) Als Rahmenbedingungen bei der integrativen Versorgungsplanung sind mit zu berücksichtigen:
+- 1. Die Versorgungswirksamkeit von WahlärztInnen, WahltherapeutInnen, Sanatorien und sonstigen Wahleinrichtungen, sofern von diesen sozialversicherungsrechtlich erstattungsfähige Leistungen erbracht werden;
+- 2. der Sozialbereich, soweit dieser im Rahmen des Nahtstellenmanagements und hinsichtlich komplementärer Versorgungsstrukturen (im Sinne „kommunizierender Gefäße“) für die Gesundheitsversorgung von Bedeutung ist (z. B. psychosozialer Bereich, Pflegebereich);
+- 3. das Rettungs- und Krankentransportwesen (inklusive präklinischer Notfallversorgung) im Sinne bodengebundener Rettungsmittel und Luftrettungsmittel (sowohl inklusive als auch exklusive der notärztlichen Komponente) sowie der Krankentransportdienst.
+(3) Die integrative Versorgungsplanung hat die Beziehungen zwischen allen in Abs. 1 und 2 genannten Versorgungsbereichen zu berücksichtigen. Im Sinne von gesamtwirtschaftlicher Effektivität und Effizienz der Gesundheitsversorgung haben Teilbereichsplanungen die Wechselwirkung zwischen den Teilbereichen dahingehend zu berücksichtigen, dass die gesamtökonomischen Aspekte vor den ökonomischen Aspekten des Teilbereiches ausschlaggebend sind.
+(4) Die integrative Versorgungsplanung hat patientenorientiert zu erfolgen. Die Versorgungsqualität ist durch das Verschränken der Gesundheitsstrukturplanung mit einzuhaltenden Qualitätskriterien sicherzustellen.
+(5) Die integrative Versorgungsplanung hat insbesondere das Ziel einer schrittweisen Verlagerung der Versorgungsleistungen von der akutstationären hin zu tagesklinischer und ambulanter Leistungserbringung im Sinne der Leistungserbringung am jeweiligen „Best Point of Service“ unter Sicherstellung hochwertiger Qualität zu verfolgen.
+(6) Eine möglichst rasche und lückenlose Behandlungskette ist durch verbessertes Nahtstellenmanagement und den nahtlosen Übergang zwischen den Einrichtungen bzw. den Bereichen, u.a. durch gesicherten Informationstransfer mittels effektiven und effizienten Einsatzes von Informations- und Kommunikationstechnologien, sicherzustellen.
+(7) Die integrative Versorgungsplanung hat entsprechend den Prinzipien der Zielsteuerung-Gesundheit insbesondere folgende Prioritäten zu setzen:
+- 1. Reorganisation aller in Abs. 1 angeführten Bereiche in Richtung eines effektiveren und effizienteren Ressourceneinsatzes.
+- 2. Stärkung des ambulanten Bereichs insbesondere durch rasche flächendeckende Entwicklung von Primärversorgungsstrukturen und ambulanten Fachversorgungsstrukturen, wobei in der Umsetzung vor allem bestehende Vertragspartner berücksichtigt werden.
+- 3. Weiterentwicklung des akutstationären und tagesklinischen Bereichs: insbesondere durch Bündelung komplexer Leistungen an geeigneten Standorten, die Überwindung von kleinteiligen Organisationsformen.
+- 4. Ausbau einer österreichweit gleichwertigen, flächendeckenden abgestuften Versorgung im Palliativ- und Hospizbereich für Erwachsene sowie für Kinder und Jugendliche; im Rahmen der Umsetzung integrierter Palliativ- und Hospizversorgung hat eine Abstimmung zwischen Gesundheits- und Sozialbereich sowie der Sozialversicherung zu erfolgen.
+- 5. Gemeinsame überregionale und sektorenübergreifende Planung der für die vorgesehenen Versorgungsstrukturen und -prozesse erforderlichen Personalressourcen unter optimaler Nutzung der Kompetenzen der jeweiligen Berufsgruppen.
+- 6. Sicherstellung einer nachhaltigen Sachleistungsversorgung.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40190707","since":"2017-01-01"} -->
+
+**Österreichischer Strukturplan Gesundheit und Regionale Strukturpläne Gesundheit**
+§ 19. (1) Die zentralen Planungsinstrumente für die integrative Versorgungsplanung sind der Österreichische Strukturplan Gesundheit (ÖSG) und die Regionalen Strukturpläne Gesundheit (RSG). Der ÖSG ist gemäß der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens der österreichweit verbindliche Rahmenplan für die in den RSG vorzunehmende konkrete Gesundheitsstrukturplanung und Leistungsangebotsplanung.
+(2) Der ÖSG hat verbindliche Vorgaben für RSG im Hinblick auf die in § 18 Abs. 1 angeführten Bereiche zu umfassen, die Zielsetzungen gemäß § 18 Abs. 3 bis 7 zu verfolgen, die Kriterien für die Gewährleistung der bundesweit einheitlichen Versorgungsqualität festzulegen.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40190708","since":"2017-01-01"} -->
+
+**Inhalte des ÖSG**
+§ 20. (1) Der ÖSG hat insbesondere folgende Inhalte zu umfassen:
+- 1. Informationen zur aktuellen regionalen Versorgungssituation;
+- 2. Grundsätze und Ziele der integrativen Versorgungsplanung;
+- 3. Quantitative und qualitative Planungsvorgaben und -grundlagen für die bedarfsgerechte Dimensionierung der Versorgungskapazitäten bzw. der Leistungsvolumina;
+- 4. Versorgungsmodelle für die abgestufte bzw. modulare Versorgung in ausgewählten Versorgungsbereichen sowie inhaltliche Vorgaben für Organisationsformen und Betriebsformen;
+- 5. Vorgaben von verbindlichen Mindestfallzahlen für ausgewählte medizinische Leistungen zur Sicherung der Behandlungsqualität sowie Mindestfallzahlen als Orientierungswerte für die Leistungsangebotsplanung;
+- 6. Kriterien zur Strukturqualität und Prozessqualität sowie zum sektorenübergreifenden Prozessmanagement als integrale Bestandteile der Planungsaussagen;
+- 7. Grundlagen für die Festlegung von Versorgungsaufträgen für die ambulante und stationäre Akutversorgung unabhängig von einer Zuordnung auf konkrete Anbieterstrukturen: Leistungsmatrizen, Aufgabenprofile und Qualitätskriterien;
+- 8. Kriterien für die Bedarfsfeststellung und die Planung von Angeboten für multiprofessionelle und interdisziplinäre Primärversorgung sowie für die multiprofessionelle und/oder interdisziplinäre ambulante Fachversorgung gemäß Art. 6 der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens;
+- 9. Verbindliche überregionale Versorgungsplanung für hochspezialisierte komplexe Leistungen von überregionaler Bedeutung in Form von Bedarfszahlen zu Kapazitäten sowie der Festlegung von Leistungsstandorten und deren jeweiliger Zuständigkeit für zugeordnete Versorgungsregionen;
+- 10. Festlegung der von der Planung zu erfassenden, der öffentlichen Versorgung dienenden medizinisch-technischen Großgeräte inklusive österreichweiter Planungsgrundlagen, Planungsrichtwerte (insbesondere auch hinsichtlich der von diesen Großgeräten zu erbringenden Leistungen bzw. deren Leistungsspektrum sowie deren Verfügbarkeit) und Qualitätskriterien; Festlegung der bundesweit sowie je Bundesland jeweils erforderlichen Anzahl der Großgeräte (Bandbreiten);
+- 11. Standort- und Kapazitätsplanung von Großgeräten mit überregionaler Bedeutung (insbesondere Strahlentherapiegeräte, Coronarangiographie-Anlagen und Positronen-Emissions-Tomographiegeräte) ist auf Bundesebene zu vereinbaren; weiters die standortbezogene und mit den Versorgungsaufträgen auf regionaler Ebene abgestimmte Planung der übrigen medizinisch-technischen Großgeräte;
+- 12. Vorgaben für Aufbau, Inhalte, Struktur, Planungsmethoden, Darstellungsform und Planungshorizont der RSG in bundesweit einheitlicher Form.
+(2) Die Qualitätskriterien des ÖSG gelten gemäß der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens bundesweit einheitlich.
+(3) Der ÖSG ist auf Bundesebene zwischen dem Bund, den Länder und der Sozialversicherung einvernehmlich abzustimmen.
+(4) In der Bundes-Zielsteuerungskommission ist sicherzustellen, dass der Österreichischen Ärztekammer und den betroffenen gesetzlichen Interessensvertretungen frühzeitig und strukturiert, mindestens aber vier Wochen vor Beschlussfassung des ÖSG in der Bundes-Zielsteuerungskommission die Möglichkeit zur Stellungnahme eingeräumt wird. Dazu sind die für die Beschlussfassung vorgesehenen Planungsunterlagen zu übermitteln.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40190709","since":"2017-01-01"} -->
+
+**Inhalte des RSG**
+§ 21. (1) Die Sozialversicherungsträger haben sicherzustellen, dass die RSG gemeinsam mit den Ländern entsprechend den Vorgaben des ÖSG bezüglich Inhalten, Planungshorizonten und Planungsrichtwerten kontinuierlich weiterentwickelt und regelmäßig revidiert werden.
+(2) (Grundsatzbestimmung) Die Landesgesetzgebung hat in Angelegenheiten des Art. 12 Abs. 1 Z 1 B-VG sicherzustellen, dass die RSG in der Landes-Zielsteuerungskommission entsprechend den Vorgaben des ÖSG bezüglich Inhalten, Planungshorizonten und Planungsrichtwerten kontinuierlich weiterentwickelt und regelmäßig revidiert werden.
+(3) Die Sozialversicherungsträger haben sicherzustellen, dass der RSG jedenfalls Folgendes beinhaltet:
+- 1. Festlegung der Kapazitätsplanungen standortbezogen für den akutstationären Bereich mit Angabe der Kapazitäten, Organisationsformen, Versorgungsstufen, Referenz-, Spezial- und Expertisezentren je Fachbereich (im Sinne des ÖSG);
+- 2. Festlegung der Kapazitätsplanungen für die ambulante Versorgung für die Leistungserbringer im Sinne des § 18 Abs. 1 Z1 – soweit noch nicht vorliegend – gesamthaft mit Angabe der Kapazitäten und Betriebsformen von Spitalsambulanzen sowie Versorgungstypen im ambulanten Bereich sowie Versorgungsaufträgen nach Fachbereichen auf Ebene der Versorgungsregionen (im Sinne des ÖSG);
+- 3. Stärkung der Primärversorgung durch Ausbau von wohnortnahen multiprofessionellen und/oder interdisziplinären Versorgungsangeboten entsprechend Art. 6 der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens sowie § 18 Abs. 7 Z 2 und Bereinigung von Parallelstrukturen;
+- 4. Abbildung der überregionalen Versorgungsplanung gemäß § 20 Abs. 1 Z 9 inklusive Definition von Versorgungsgebieten je Standort;
+- 5. Transparente Berücksichtigung der Versorgung inländischer und ausländischer Gastpatientinnen und -patienten.
+Dabei ist auf die Bestimmungen in Abs. 3 und 5 des Art. 6 der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens sowie in § 3 Abs. 2, 2b und 2c und § 3a Abs. 2 und 3 KAKuG Bedacht zu nehmen.
+(4) (Grundsatzbestimmung) Die Landesgesetzgebung hat in Angelegenheiten des Art. 12 Abs. 1 Z 1 B-VG sicherzustellen, dass der RSG jedenfalls die in Abs. 3 genannten Inhalte umfasst.
+(5) Die Sozialversicherungsträger haben darauf zu achten, dass im Umsetzung des Art. 6 der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens die Kapazitätsplanung für den gesamten ambulanten Bereich in den RSG insbesondere auf die Stärkung der ambulanten Versorgung durch Ausbau von wohnortnahen multiprofessionellen und/oder interdisziplinären Versorgungsangeboten und die Bereinigung von Parallelstrukturen abzielt.
+(6) (Grundsatzbestimmung) Die Landesgesetzgebung hat in Angelegenheiten des Art. 12 Abs. 1 Z 1 B-VG sicherzustellen, dass bei der Kapazitätsplanung für den gesamten ambulanten Bereich die Vorgaben des Abs. 5 eingehalten werden.
+(7) Die RSG sind gemäß der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens auf Landesebene zwischen dem jeweiligen Land und der Sozialversicherung festzulegen. Der Bund ist bereits im Entwurfsstadium eines RSG entsprechend zu informieren und es ist mit dem Bund vor Einbringung zur Beschlussfassung insbesondere das Vorliegen der Rechts- und ÖSG-Konformität abzustimmen.
+(8) Die Vertreterinnen und Vertreter des Bundes und der Sozialversicherung haben in der jeweiligen Landes-Zielsteuerungskommission sicherzustellen, dass der jeweiligen Landesärztekammer und den betroffenen gesetzlichen Interessensvertretungen frühzeitig und strukturiert mindestens aber vier Wochen vor Beschlussfassung des RSG in der jeweiligen Landes-Zielsteuerungskommission die Möglichkeit zur Stellungnahme eingeräumt wird, der Ärztekammer insbesondere hinsichtlich der Umsetzbarkeit im Stellenplan (§ 342 Abs. 1 Z 1 ASVG). Dazu sind die für die Beschlussfassung vorgesehenen Planungsunterlagen zu übermitteln.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40190710","since":"2017-01-01"} -->
+
+**Kundmachung des ÖSG und der RSG**
+§ 22. (1) Die/Der für das Gesundheitswesen zuständige Bundesministerin/Bundesminister hat die jeweils aktuelle Fassung des ÖSG jedenfalls im RIS (www.ris.bka.gv.at) zu veröffentlichen.
+(2) Der Landeshauptmann hat die jeweils aktuelle Fassung des RSG im RIS (www.ris.bka.gv.at) zu veröffentlichen.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR40190711","since":"2017-01-01"} -->
+
+**Verbindlichkeitserklärung von Inhalten des ÖSG und der RSG**
+§ 23. (1) Die Bundes-Zielsteuerungskommission hat im Sinne des öffentlichen Interesses jene für die nachhaltige Versorgung der Bevölkerung unerlässlichen Teile des ÖSG, dazu zählen insbesondere definierte Planungsrichtwerte und -kriterien sowie die überregionale Versorgungsplanung, die eine rechtlich verbindliche Grundlage für Planungsentscheidungen des RSG bilden sollen, als solche auszuweisen. Die Verbindlichkeit wird durch eine Verordnung der Gesundheitsplanungs GmbH gemäß Abs. 3 hergestellt. Jene Teile, die Verbindlichkeit erlangen sollen, sind vorab von der Gesundheitsplanungs GmbH einem allgemeinen, als solches ausgewiesenen, Begutachtungsverfahren zu unterziehen. Ergeben sich nach der Begutachtung Änderungen ist eine nochmalige Beschlussfassung in der Bundes-Zielsteuerungskommission herbeizuführen.
+(2) Die Vertreterinnen und Vertreter des Bundes und der Sozialversicherung haben in der jeweiligen Landes-Zielsteuerungskommission sicherzustellen, dass jene Planungsvorgaben des RSG, die rechtliche Verbindlichkeit erlangen sollen, dazu zählen insbesondere Festlegungen zur Kapazitätsplanung im Sinne des § 21 Abs. 3 sowie die überregionale Versorgungsplanung, als solche ausgewiesen werden. Die rechtliche Verbindlichkeit wird durch eine Verordnung der Gesundheitsplanungs GmbH gemäß Abs. 3 hergestellt. Die Planungsvorgaben sind jedenfalls so konkret festzulegen, dass sie für die Bedarfsprüfung herangezogen werden können. Jene Teile, die rechtliche Verbindlichkeit erlangen sollen, sind von der Gesundheitsplanungs GmbH vorab einem allgemeinen, als solches ausgewiesenen, Begutachtungsverfahren zu unterziehen. Ergeben sich nach der Begutachtung Änderungen ist eine nochmalige Beschlussfassung in der Landes-Zielsteuerungskommission herbeizuführen.
+(3) Die/Der für das Gesundheitswesen zuständige Bundesministerin/Bundesminister hat eine Gesellschaft mit beschränkter Haftung zur Verbindlicherklärung von in der Bundes-Zielsteuerungskommission oder den Landes-Zielsteuerungskommissionen beschlossenen Planungen im Gesundheitsbereich zu gründen. Die Gesellschaft führt die Firma „Gesundheitsplanungs GmbH“. Gesellschafter/innen der Gesundheitsplanungs GmbH sind der Bund, die Länder und der Hauptverband der österreichischen Sozialversicherungsträger, die jeweils einen Vertreter/eine Vertreterin in die Generalversammlung entsenden. Die Beschlussfassung in der Generalversammlung erfolgt einstimmig. Der Sitz der Gesellschaft ist Wien. Die Gesellschaft ist nicht gewinnorientiert. Die Geschäftsführung wird durch die Gesellschafter bestellt, wobei die Geschäftsführung aus einer Geschäftsführerin/einem Geschäftsführer und zwei Stellvertreterinnen/Stellvertretern besteht. Die Tätigkeit des/der Geschäftsführers/Geschäftsführerin und dessen/deren Stellvertreter/innen ist unentgeltlich. Die Stammeinlage wird vom Bund für die Gesellschafter entrichtet. Die Gesundheitsplanungs GmbH ist von allen Gebühren und Abgaben befreit. Voraussetzung für die Gründung der Gesellschaft ist, dass sich die künftigen Gesellschafter vertraglich dazu verpflichten, als Gesellschafter der Gesundheitsplanungs GmbH für die Dauer der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens anzugehören. Ein vorzeitiger Austritt oder eine Auflösung der GmbH ist ausgeschlossen.
+(4) Die Gesundheitsplanungs GmbH erklärt die von der Bundes-Zielsteuerungskommission nach Abs. 1 und den jeweiligen Landes-Zielsteuerungskommissionen nach Abs. 2 ausgewiesenen Teile des ÖSG und der jeweiligen RSG – insoweit dies Angelegenheiten des Art. 10 B-VG betrifft – durch Verordnung für verbindlich.
+(5) (Grundsatzbestimmung) Insoweit die ausgewiesenen Teile des ÖSG und der jeweiligen RSG Angelegenheiten des Art. 12 B-VG betreffen, ist durch die Landesgesetzgebung vorzusehen, dass die Gesundheitsplanungs GmbH diese Teile ebenfalls durch Verordnung für verbindlich erklärt.
+(6) Die Gesundheitsplanungs GmbH hat die für verbindlich zu erklärenden Teile im Wege einer Verordnung zu erlassen und im RIS (www.ris.bka.gv.at) kundzumachen.
+(7) Die Tätigkeit der Gesellschaft unterliegt – insoweit Angelegenheiten des Art. 10 B-VG berührt sind – der Aufsicht der/des für das Gesundheitswesen zuständigen Bundesministerin/Bundesministers. Die Gesellschaft ist bei der Besorgung der ihr diesbezüglich zukommenden Aufgaben an die Weisungen der/des für das Gesundheitswesen zuständigen Bundesministerin/Bundesministers gebunden und auf dessen/deren Verlangen zur jederzeitigen Information verpflichtet.
+(8) (Grundsatzbestimmung) Durch die Landesgesetzgebung ist vorzusehen, dass die Tätigkeit der Gesellschaft – insoweit Angelegenheiten des Art. 12 B-VG berührt sind – der Aufsicht und den Weisungen der jeweiligen Landesregierung unterliegt und auf deren Verlangen zur jederzeitigen Information verpflichtet ist.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40190712","since":"2017-01-01"} -->
+
+**Landeskrankenanstaltenpläne**
+§ 24. (Grundsatzbestimmung) Die Landesgesetzgebung hat vorzusehen, dass in Fällen, in denen kein Einvernehmen über die verbindlich zu erklärenden Teile des RSG bzw. deren Änderungen entsprechend den Bestimmungen im § 23 Abs. 2 in der Landes-Zielsteuerungskommission zustande kommt, hinsichtlich der Erlassung eines Landeskrankenanstaltenplanes § 10a KAKuG anzuwenden ist.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40190713","since":"2017-01-01"} -->
+
+**7. Abschnitt**
+**Entscheidungsstrukturen und -organisation**
+**Organisation der Bundesgesundheitsagentur (gemäß § 56a des Bundesgesetzes über Krankenanstalten und Kuranstalten)**
+§ 25. (1) Organe in der Bundesgesundheitsagentur sind:
+- 1. Bundes-Zielsteuerungskommission
+- 2. Ständiger Koordinierungsausschuss.
+(2) Die Führung der Geschäfte der Bundesgesundheitsagentur obliegt dem für das Gesundheitswesen zuständigen Bundesministerium.
+(3) Bei der Erfüllung der Aufgaben hat die Bundesgesundheitsagentur darauf zu achten, dass eine qualitativ hochwertige, effektive und effiziente, allen frei zugängliche und gleichwertige Gesundheitsversorgung in Österreich insbesondere durch die Zielsteuerung-Gesundheit sichergestellt und die Finanzierbarkeit des österreichischen Gesundheitswesens unter Einhaltung der Vorgaben der Finanzzielsteuerung abgesichert wird.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR40190714","since":"2017-01-01"} -->
+
+**Bundes-Zielsteuerungskommission**
+§ 26. (1) Der Bundes-Zielsteuerungskommission gehören vier Vertreterinnen/Vertreter des Bundes, vier Vertreterinnen/Vertreter der Sozialversicherung sowie neun Vertreterinnen/Vertreter der Länder an.
+(2) Den Vorsitz in der Bundes-Zielsteuerungskommission führt die/der für das Gesundheitswesen zuständige Bundesministerin/Bundesminister, die erste Vorsitzenden-Stellvertreterin/der erste Vorsitzenden-Stellvertreter wird von der Sozialversicherung und die zweite Vorsitzenden-Stellvertreterin/der zweite Vorsitzenden-Stellvertreter wird von den Ländern bestellt.
+(3) Hinsichtlich der Beschlussfassung in der Bundes-Zielsteuerungskommission gilt Folgendes:
+- 1. Für die Beschlussfassungen in allen Angelegenheiten ausgenommen Z 2 ist ein Einvernehmen zwischen der Kurie des Bundes, der Kurie der Länder und der Kurie der Sozialversicherung erforderlich, wobei die Kurien jeweils eine Stimme haben.
+- 2. Beschlussfassungen in den Angelegenheiten gemäß Abs. 4 Z 2 lit. a sowie Abs. 4 Z 2 lit. b, sofern es sich um Mittel gemäß §§ 59d und 59f KAKuG handelt, erfolgen mit Bundesmehrheit; in diesen Fällen verfügt die Kurie des Bundes über vier Stimmen.
+(4) In der Bundes-Zielsteuerungskommission erfolgen zu nachstehenden Punkten Festlegungen (Beschlüsse):
+- 1. In den Angelegenheiten der Zielsteuerung-Gesundheit
+  - a) Beratung über den Entwurf für den Zielsteuerungsvertrag gemäß § 10,
+  - b) Koordination, Abstimmungen und Festlegungen aller aus dem Zielsteuerungsvertrag inklusive Finanzzielsteuerung resultierenden Aufgaben,
+  - c) Jahresarbeitsprogramme für Maßnahmen auf Bundesebene zur konkreten Umsetzung des Zielsteuerungsvertrags,
+  - d) Monitoring und Berichtswesen gemäß dem achten Abschnitt einschließlich des Finanzzielsteuerungsmonitorings,
+  - e) Wahrnehmung von Agenden zum Sanktionsmechanismus gemäß dem neunten Abschnitt,
+  - f) Rahmenregelungen für vertragliche und gemeinsam von Sozialversicherung und Ländern zu verantwortende sektorenübergreifende Finanzierungs- und Verrechnungsmechanismen auf Landesebene; Erarbeitung, Erprobung von Abrechnungsmodellen für eine sektorenübergreifende Finanzierung des ambulanten Bereichs,
+  - g) (Weiter-)Entwicklung von Vergütungssystemen,
+  - h) Qualität,
+  - i) Grundsätze, Ziele und Methoden für die Planungen einschließlich Planung Großgeräte intra- und extramural im Österreichischen Strukturplan Gesundheit und in den Regionalen Strukturplänen Gesundheit,
+  - j) Angelegenheiten des Österreichischen Strukturplans Gesundheit einschließlich Planung Großgeräte (intra- und extramural) sowie einschließlich der abschließenden Festlegung der verbindlich zu machenden Teile gemäß § 23 Abs. 1,
+  - k) Angelegenheiten der transparenten Darstellung, der vollständigen Budgetierung und der Rechnungsabschlüsse der Krankenanstalten bzw. Krankenanstaltenverbände sowie der transparenten Darstellung der Voranschläge und Rechnungsabschlüsse der Sozialversicherung für den extramuralen Bereich,
+  - l) Grundsätze und Ziele für die Verwendung der Mittel zur Stärkung der Gesundheitsförderung
+  - m) Richtlinien über die wesentlichen Eckpunkte für die Verwendung der Mittel gemäß Art. 31 der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens,
+  - n) Entwicklung von Projekten zur Gesundheitsförderung und
+  - o) Evaluierung der von der Bundes-Zielsteuerungskommission wahrgenommenen Aufgaben.
+- 2. Zu Angelegenheiten der Bundesgesundheitsagentur als Fonds:
+  - a) Voranschlag und Rechnungsabschluss der Bundesgesundheitsagentur,
+  - b) Vorgaben für die Verwendung von zweckgewidmeten Mitteln der Bundesgesundheitsagentur nach Maßgabe der Bestimmungen in §§ 59d bis 59f KAKuG,
+  - c) Vorgaben für die Verwendung von zweckgewidmeten Mitteln zur Reallokation nach Maßgabe der Bestimmungen im § 59g KAKuG und
+  - d) laufende Wartung und Aktualisierung sowie Weiterentwicklung des leistungsorientierten Krankenanstaltenfinanzierungsmodells (LKF) für den stationären und spitalsambulanten Bereich inklusive seiner Grundlagen.
+- 3. Zu allgemeinen gesundheitspolitischen Belangen:
+  - a) Stärkung der nachhaltigen Umsetzung der (Rahmen-)Gesundheitsziele samt Festlegung der Indikatoren und Monitoring gemäß Art. 4 der Vereinbarung gemäß Art. 15a B-VG Zielsteuerung-Gesundheit (inklusive Strategien zur Umsetzung),
+  - b) Rahmenvorgaben für das Nahtstellenmanagement zwischen den verschiedenen Sektoren des Gesundheitswesens,
+  - c) Auf- und Ausbau der für das Gesundheitswesen maßgeblichen Informations- und Kommunikationstechnologien gemäß Art. 7 der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens und
+  - d) Richtlinien für eine bundesweite, alle Sektoren des Gesundheitswesens umfassende Dokumentation, sowie Weiterentwicklung des Dokumentations- und Informationssystems für Analysen im Gesundheitswesen (DIAG).
+(5) Die Bundes-Zielsteuerungskommission kann die Besorgung der Aufgaben gemäß Abs. 4 Z 1 lit. b, d, h und k, Z 2 lit. a und d sowie Z 3 lit. a und c an den Ständigen Koordinierungsausschuss übertragen.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40190715","since":"2017-01-01"} -->
+
+**Ständiger Koordinierungsausschuss**
+§ 27. (1) Zur Vorbereitung und Koordination der Agenden der Bundes-Zielsteuerungskommission sowie zur Unterstützung der Umsetzung von Beschlüssen der Bundes-Zielsteuerungskommission ist ein Ständiger Koordinierungsausschuss einzurichten. Im Ständigen Koordinierungsausschuss hat eine laufende wechselseitige Information und Konsultation der Mitglieder zu erfolgen.
+(2) Dem Ständigen Koordinierungsausschuss gehören je neun Vertreterinnen/Vertreter des Bundes, der Länder und der Sozialversicherung an. Den Vorsitz führt eine Vertreterin/ein Vertreter des für das Gesundheitswesen zuständigen Bundesministeriums. Der Ständige Koordinierungsausschuss tritt regelmäßig, mindestens jedoch alle zwei Monate zusammen.
+(3) Für Beschlussfassungen im Ständigen Koordinierungsausschuss sind die Bestimmungen des § 26 Abs. 3 analog anzuwenden.
+(4) Der Ständige Koordinierungsausschuss hat folgende Aufgaben:
+- 1. Beschlussfassung in den von der Bundes-Zielsteuerungskommission übertragenen Aufgaben,
+- 2. Entscheidung über die geplante Einführung und inhaltliche Umsetzung von neuen oder inhaltlich erweiterten Monitoring-Systemen im Gesundheitswesen, sofern diese nicht aufgrund rechtlicher Vorgaben oder aufgrund international bestehender Verpflichtungen durchzuführen sind,
+- 3. Akkordierung gemeinsamer Standpunkte von Bund, Ländern und der Sozialversicherung,
+- 4. Abstimmung konkreter Arbeitsaufträge einschließlich Verantwortlichkeit und Zeitplan,
+- 5. Klärung von Fragen, die von anderen Gremien der Zielsteuerung-Gesundheit an ihn herangetragen werden,
+- 6. Abstimmung der eHealth-Entwicklung im Bereich der öffentlichen Gesundheitsversorgung insbesondere zur Umsetzung des Art. 7 der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens; gemeinsame Festlegung von eHealth Anwendungen der Zielsteuerungspartner, um Parallelstrukturen und -entwicklungen zu vermeiden und
+- 7. Abstimmung der strategischen Ausrichtung der gemeinsamen Gesundheitsdatenbewirtschaftung insbesondere hinsichtlich Aufbau und Weiterentwicklung der Datenhaltung, -auswertung und -interpretation gemäß Art. 15 Abs. 9 der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR40190716","since":"2017-01-01"} -->
+
+**Mitwirkung des Bundes in den Organen und Gremien der Landesgesundheitsfonds**
+§ 28. (1) Die/Der für das Gesundheitswesen zuständige Bundesministerin/Bundesminister hat eine Vertreterin/einen Vertreter in die jeweilige Gesundheitsplattform und eine Vertreterin/einen Vertreter in die jeweilige Landes-Zielsteuerungskommission im Rahmen der Landesgesundheitsfonds zu entsenden.
+(2) Die Vertreterin/Der Vertreter des Bundes kann gegen Beschlüsse, die gegen geltendes Recht, die geltenden Vereinbarungen gemäß Art. 15a B-VG, den Zielsteuerungsvertrag auf Bundesebene oder gegen Beschlüsse der Organe der Bundesgesundheitsagentur verstoßen, ein Veto einlegen.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR40190717","since":"2017-01-01"} -->
+
+**Mitwirkung der gesetzlichen Krankenversicherung in den Organen und Gremien der Landesgesundheitsfonds**
+§ 29. (1) Der Hauptverband hat eine Vertreterin/einen Vertreter ohne Stimmrecht in die jeweilige Gesundheitsplattform im Rahmen der Landesgesundheitsfonds zu entsenden.
+(2) Die gesetzlichen Krankenversicherungsträger haben insgesamt fünf Vertreterinnen/Vertreter in die Gesundheitsplattformen und die Landes-Zielsteuerungskommissionen der Landesgesundheitsfonds zu entsenden und zwar vier Vertreterinnen/Vertreter der örtlich zuständigen Gebietskrankenkasse, darunter jedenfalls die Obfrau/der Obmann, und eine Vertreterin/ein Vertreter der bundesweiten Träger je Bundesland. Bei der Entsendung von Vertreterinnen/Vertretern und der Wahrnehmung der Aufgaben ist auf die Wahrung der aus der Selbstverwaltung erfließenden Rechte zu achten und auf die Interessen der Betriebskrankenkassen Bedacht zu nehmen.
+(3) In der Landes-Zielsteuerungskommission bilden die von der gesetzlichen Krankenversicherung nominierten Vertreterinnen/Vertreter eine Kurie mit einer Stimme. Die gemeinsamen Positionen zu den Themen der Landes-Zielsteuerungskommission sind innerhalb der Kurie der gesetzlichen Krankenversicherung zu akkordieren.
+(4) Die Obfrau/der Obmann der jeweils örtlich zuständigen Gebietskrankenkasse hat
+- 1. die Funktion der ersten Stellvertreterin/des ersten Stellvertreters der/des Vorsitzenden der Gesundheitsplattform wahrzunehmen und
+- 2. gleichberechtigt mit dem vom Land bestellten Mitglied der Landesregierung den Vorsitz in der Landes-Zielsteuerungskommission (Co-Vorsitz) zu führen sowie
+- 3. die Stimmabgabe für die Kurie der gesetzlichen Krankenversicherung gemäß Abs. 3 wahrzunehmen.
+(5) Ist zur Vorbereitung der Sitzungen der Gesundheitsplattform und der Landes-Zielsteuerungskommission ein Präsidium vorgesehen, hat die gesetzliche Krankenversicherung in dieses Vertreterinnen/Vertreter zu entsenden. Dabei ist auf die Wahrung der aus der Selbstverwaltung erfließenden Rechte zu achten und auf die Interessen der Betriebskrankenkassen Bedacht zu nehmen.
+(6) Zur Wahrnehmung der Aufgaben der Landes-Zielsteuerungskommission ist von der gesetzlichen Krankenversicherung eine Koordinatorin/ein Koordinator namhaft zu machen. Diese/dieser ist gleichberechtigt mit der/dem vom Land bestellten Koordinatorin/Koordinator für alle Angelegenheiten der Landes-Zielsteuerungskommission zuständig. Die/Der von der gesetzlichen Krankenversicherung bestellte Koordinatorin/Koordinator ist als solcher ausschließlich der Obfrau/dem Obmann der jeweils örtlich zuständigen Gebietskrankenkasse in ihrer/seiner Funktion als Co-Vorsitzende/Co-Vorsitzender verantwortlich.
+(7) Die Vertreterinnen/Vertreter des Bundes, der Länder und der gesetzlichen Krankenversicherung informieren einander in den Organen der Landesgesundheitsfonds wechselseitig über alle relevanten Maßnahmen im intra- und extramuralen Bereich. Darüber hinaus erfolgt in der Landes-Zielsteuerungskommission rechtzeitig eine Information und Konsultation über Festlegungen zu wesentlichen operativen und finanziellen Angelegenheiten der Leistungserbringung im Gesundheitswesen.
+(8) Im Fall eines vertragslosen Zustandes in Folge Kündigung eines Gesamtvertrages tragen die landesgesundheitsfondsfinanzierten Krankenanstalten unter Berücksichtigung von § 26 Abs. 1 Z 3 KAKuG dazu bei, schwerwiegende Folgen in der medizinischen Versorgung für die Bevölkerung zu vermeiden. Zur Abgeltung bei Mehrleistungen ist eine Vereinbarung zwischen dem Landesgesundheitsfonds und der gesetzlichen Krankenversicherung zu schließen, wobei die gesetzliche Krankenversicherung Zahlungen maximal im Ausmaß der vergleichbaren ersparten Aufwendungen für ärztliche Hilfe zu leisten hat.
+(9) Bei der Erfüllung der Aufgaben des Landesgesundheitsfonds hat die gesetzliche Krankenversicherung im Rahmen ihrer Tätigkeit im Landesgesundheitsfonds insbesondere darauf zu achten, dass dieser eine qualitativ hochwertige, effektive und effiziente, allen frei zugängliche und gleichwertige Gesundheitsversorgung in Österreich insbesondere auch durch die Zielsteuerung-Gesundheit sicherstellt und die Finanzierbarkeit des österreichischen Gesundheitswesens unter Einhaltung der Finanzrahmenverträge absichert.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR40190718","since":"2017-01-01"} -->
+
+**Bundesgesundheitskommission**
+§ 30. (1) Zur Beratung der Gebietskörperschaften (Bund, Länder, Städte und Gemeinden) sowie der Sozialversicherung in gesundheitspolitischen Themen ist eine Bundesgesundheitskommission einzurichten.
+(2) Der Bundesgesundheitskommission gehören an:
+- 1. vier Vertreterinnen/Vertreter des Bundes,
+- 2. neun Vertreterinnen/Vertreter der Länder,
+- 3. je eine Vertreterin/ein Vertreter der Interessenvertretung der Städte und Gemeinden,
+- 4. neun Vertreterinnen/Vertreter der Sozialversicherung,
+- 5. eine Vertreterin/ein Vertreter der Träger der öffentlichen und eine Vertreterin/ein Vertreter der konfessionellen Krankenanstalten,
+- 6. drei Vertreterinnen/Vertreter der Österreichischen Ärztekammer, je zwei Vertreterinnen/Vertreter der Österreichischen Zahnärztekammer, der Österreichischen Apothekerkammer und jeweils eine Vertreterin/ein Vertreter der bundesweiten Berufsvertretungen der nichtärztlichen Gesundheitsberufe,
+- 7. eine Vertreterin/ein Vertreter der Österreichischen Patientenanwaltschaft,
+- 8. je eine Vertreterin/ein Vertreter der Dachverbände der österreichischen Selbsthilfeorganisationen,
+- 9. je eine Vertreterin/ein Vertreter der Bundesarbeitskammer und der Wirtschaftskammer Österreich (Fachverband der Gesundheitsbetriebe),
+- 10. eine Vertreterin/ein Vertreter des Österreichischen Gewerkschaftsbundes,
+- 11. eine Vertreterin/ein Vertreter der Bundesarbeitsgemeinschaft Freie Wohlfahrt,
+- 12. zwei Vertreterinnen/Vertreter des Österreichischen Seniorenrates,
+- 13. eine Vertreterin/ein Vertreter einschlägiger außeruniversitären Forschungseinrichtungen auf Vorschlag der/des für das Gesundheitswesen zuständigen Bundesministerin/Bundesministers,
+- 14. eine Vertreterin/ein Vertreter der Medizinischen Universitäten/Fakultäten,
+- 15. eine Vertreterin/ein Vertreter der pharmazeutischen Industrie und
+- 16. je eine Vertreterin/ein Vertreter der Parlamentsklubs.
+(3) Den Vorsitz in der Bundesgesundheitskommission führt die/der für das Gesundheitswesen zuständige Bundesministerin/Bundesminister.
+(4) Das für das Gesundheitswesen zuständige Bundesministerium hat
+- 1. die Sitzungen der Bundesgesundheitskommission vorzubereiten,
+- 2. die Ergebnisse der Sitzungen der Bundesgesundheitskommission festzuhalten und
+- 3. der Bundesgesundheitskommission über die Aktivitäten der Bundesgesundheitsagentur zu berichten.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR40190719","since":"2017-01-01"} -->
+
+**8. Abschnitt**
+**Festlegungen zum Monitoring und Berichtswesen**
+**Durchführung eines Monitorings und Berichtswesens**
+§ 31. (1) Auf Bundesebene ist ein nach Sektoren und Regionen differenziertes österreichweites Monitoring der Zielsteuerung-Gesundheit durchzuführen und inhaltlich weiterzuentwickeln. Hierfür sind die im Zielsteuerungsvertrag vereinbarten Ziele auf Bundes- und Landesebene so zu definieren, dass ein laufendes Monitoring klar festgelegter Messgrößen und Zielwerte möglich ist.
+(2) Die Ergebnisse des Monitorings der Zielsteuerung-Gesundheit sind in Form von strukturierten Berichten aufzubereiten und zusammenzuführen. Diese Monitoringberichte zur Zielerreichung gliedern sich in Bezug auf Inhalte und Periodizität wie folgt:
+- 1. halbjährlich: Ergebnisse des Monitorings zur Finanzzielsteuerung als Kurzbericht
+- 2. jährlich: Ergebnisse des Monitorings zur Finanzzielsteuerung und Darstellung der Entwicklungen der definierten und steuerungsrelevanten Messgrößen und Gegenüberstellung mit vereinbarten Zielwerten aus der Zielsteuerung-Gesundheit (Monitoring der Steuerungsbereiche)
+(3) Es hat jedenfalls jährliche eine Information über den Stand der Umsetzung der im Zielsteuerungsvertrag vereinbarten Maßnahmen auf Bundes- und Landesebene zu erfolgen, um eine koordinierte Vorgehensweise bei der Bearbeitung der im Rahmen der Zielsteuerung-Gesundheit vereinbarten Ziele sicherzustellen. Dieses Berichtswesen hat jedenfalls auch eine Einschätzung zur Maßnahmenumsetzung zu umfassen.
+(4) Durch das Monitoring ist Transparenz, Vergleichbarkeit und Aktualität zu schaffen und dabei ist jedenfalls darauf zu achten, dass
+- 1. die Handhabung des Monitorings und der darauf basierenden Evaluierung einfach und ohne großen Aufwand möglich ist,
+- 2. primär bestehende Routinedokumentationen und Datenmeldeschienen genutzt werden und
+- 3. bundesweit akkordierte einheitliche Messgrößen verwendet werden.
+(5) Die für das Monitoring und die darauf basierende Evaluierung erforderlichen Daten sind zeitgerecht zur Verfügung zu stellen.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR40190720","since":"2017-01-01"} -->
+
+**Ablauf des Monitorings**
+§ 32. (1) Das Monitoring hat in folgenden klar voneinander getrennten Prozessschritten zu erfolgen:
+- 1. Das Monitoring (Datensammlung, Aufbereitung und Auswertung) erfolgt durch die Gesundheit Österreich GmbH auf Basis einer einheitlichen und standardisierten Erhebung unter Berücksichtigung bereits bestehender Routinedokumentationen und Datenmeldeschienen.
+- 2. Die organisatorische Ausgestaltung und die Inhalte zu dem Berichtswesen gemäß § 31 sind im Zielsteuerungsvertrag zu vereinbaren.
+- 3. Die auf Basis der von der GÖG erhobenen Daten erstellten halbjährlichen und jährlichen Monitoringberichte zur Zielerreichung sind den Landes-Zielsteuerungskommissionen sowie der Bundes-Zielsteuerungskommission binnen einer von der Bundes-Zielsteuerungskommission festzulegenden Frist zur Stellungnahme zu übermitteln.
+(2) Bei festgestellten Zielverfehlungen sind Begründungen und handlungsleitende Empfehlungen seitens der verantwortlichen Stellen im Rahmen der Stellungnahmen innerhalb einer von der Bundes-Zielsteuerungskommission festzulegenden Frist einzubringen.
+(3) Die Abnahme der Monitoringberichte zur Zielerreichung erfolgt unter Berücksichtigung der Stellungnahmen durch die Bundes-Zielsteuerungskommission. Anschließend sind diese Monitoringberichte zu veröffentlichen.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR40190721","since":"2017-01-01"} -->
+
+**Detailregelungen zum Monitoring und Berichtswesen**
+§ 33. Die detaillierten Regelungen zum Monitoring und zur darauf basierenden Evaluierung, insbesondere hinsichtlich der erforderlichen Daten, deren Form und Datenquellen, sind weiterhin im Zielsteuerungsvertrag zu vereinbaren. Diese Regelungen sind regelmäßig den Erfordernissen, die sich aus der Zielsteuerung-Gesundheit ergeben, insbesondere in Hinblick auf die Sicherstellung der Datenverfügbarkeit anzupassen.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR40190722","since":"2017-01-01"} -->
+
+**9. Abschnitt**
+**Regelungen zum Sanktionsmechanismus**
+**Allgemeines**
+§ 34. Für folgende Fälle wird ein Sanktionsmechanismus festgelegt:
+- 1. Im Zuge des Monitorings festgestellte Nicht-Erreichung von Zielen, die in der Vereinbarung gemäß Art. 15a B-VG Zielsteuerung-Gesundheit, im Zielsteuerungsvertrag oder in den vierjährigen Landes-Zielsteuerungsübereinkommen festgelegt sind
+- 2. Verstoß gegen die Vereinbarung gemäß Art. 15a B-VG Zielsteuerung-Gesundheit, den Zielsteuerungsvertrag oder die vierjährigen Landes- Zielsteuerungsübereinkommen
+- 3. Nicht-Zustandekommen des Zielsteuerungsvertrages oder der vierjährigen Landes- Zielsteuerungsübereinkommen
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR40190723","since":"2017-01-01"} -->
+
+**Regelungen bei Nicht-Erreichung von festgelegten Zielen**
+§ 35. Wird im Zuge des Monitorings durch die Bundes-Zielsteuerungskommission festgestellt, dass die Ziele, die in der Vereinbarung gemäß Art. 15a B-VG Zielsteuerung-Gesundheit, im Zielsteuerungsvertrag oder in den vierjährigen Landes-Zielsteuerungsübereinkommen festgelegt sind, nicht erreicht wurden, gilt zur Umsetzung der partnerschaftlichen Zielsteuerung-Gesundheit nach Maßgabe des § 1 Abs. 1 Folgendes:
+- 1. Bei Nicht-Erreichung der im Zielsteuerungsvertrag festgelegten gemeinsamen Ziele auf Landesebene wird von der jeweiligen Landes-Zielsteuerungskommission, in deren Land das Ziel nicht erreicht wurde, binnen acht Wochen nach Feststellung der Nicht-Erreichung der Ziele der Bundes-Zielsteuerungskommission ein schriftlicher Bericht vorgelegt. Betrifft die Nichterreichung den Bund, trifft die Berichtspflicht an die Bundes-Zielsteuerungskommission den Bund.
+- 2. Bei Nicht-Erreichung der in den vierjährigen Landes-Zielsteuerungsübereinkommen festgelegten gemeinsamen Ziele wird von der jeweiligen Landes-Zielsteuerungskommission binnen acht Wochen nach Feststellung der Nicht-Erreichung der Ziele der Bundes-Zielsteuerungskommission ein schriftlicher Bericht vorgelegt.
+- 3. Die unter Z 1 und 2 genannten Berichte haben jedenfalls die Gründe für die Nicht-Erreichung der festgelegten Ziele und jene zu setzenden Maßnahmen zu enthalten, die die Erreichung der Ziele zum ehestmöglichen Zeitpunkt gewährleisten.
+- 4. Die Bundes-Zielsteuerungskommission hat die unter Z 1 und 2 genannten Berichte insbesondere hinsichtlich der vorgeschlagenen Maßnahmen und dem vorgeschlagenen Zeitplan zur Erreichung des Ziels zu genehmigen. Bei Nichtgenehmigung sind überarbeitete Berichte vorzulegen.
+- 5. Die gemäß Z 4 von der Bundes-Zielsteuerungskommission genehmigten oder nicht genehmigten Berichte sind mit entsprechender Kommentierung der Bundes-Zielsteuerungskommission und mit Stellungnahme der jeweils Betroffenen vom für das Gesundheitswesen zuständigen Bundesministerium zu veröffentlichen.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR40190724","since":"2017-01-01"} -->
+
+**Regelungen bei Verstößen gegen die Vereinbarung gemäß Art. 15a B-VG Zielsteuerung-Gesundheit, den Zielsteuerungsvertrag oder die vierjährigen Landes-Zielsteuerungsübereinkommen**
+§ 36. (1) Liegt aus Sicht eines Partners der Zielsteuerung-Gesundheit ein Verstoß gegen die Vereinbarung gemäß Art. 15a B-VG Zielsteuerung-Gesundheit oder gegen den Zielsteuerungsvertrag vor, so kann dieser Verstoß von diesem Partner in der Bundes-Zielsteuerungskommission schriftlich und begründet aufgezeigt werden. Die aufgezeigten Verstöße sind in der Bundes-Zielsteuerungskommission zu behandeln. Bei festgestellten Verstößen sind durch die Bundes-Zielsteuerungskommission umgehend handlungsleitende Maßnahmen zur Wiederherstellung des vereinbarungs- oder vertragskonformen Zustandes in die Wege zu leiten.
+(2) Liegt aus Sicht einer Kurie der Landes-Zielsteuerungskommission ein Verstoß gegen das vierjährige Landes-Zielsteuerungsübereinkommen vor, so kann zur Umsetzung der partnerschaftlichen Zielsteuerung-Gesundheit nach Maßgabe des § 1 Abs. 1 dieser Verstoß von dieser Kurie in der Landes-Zielsteuerungskommission schriftlich und begründet aufgezeigt werden, damit die aufgezeigten Verstöße in der Landes-Zielsteuerungskommission behandelt und bei festgestellten Verstößen durch die Landes-Zielsteuerungskommission umgehend handlungsleitende Maßnahmen zur Wiederherstellung des übereinkommenskonformen Zustandes in die Wege geleitet werden.
+(3) Lässt sich innerhalb von zwei Monaten in der Bundes-Zielsteuerungskommission bzw. in der Landes-Zielsteuerungskommission kein Einvernehmen darüber herstellen, ob ein Verstoß vorliegt bzw. über die zu ergreifenden Maßnahmen, kann der den Verstoß Aufzeigende das Schlichtungsverfahren gemäß § 38 einleiten.
+(4) Sofern aus einem im Schlichtungsverfahren festgestellten Verstoß gegen den Zielsteuerungsvertrag oder die vierjährigen Landes-Zielsteuerungsübereinkommen Mehrausgaben resultieren, sind diese vom dafür Verantwortlichen zu tragen. Die daraus resultierenden Mehrausgaben sind den finanzzielsteuerungsrelevanten Ausgaben des für den Verstoß Verantwortlichen zuzuschlagen.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR40190725","since":"2017-01-01"} -->
+
+**Regelungen bei Nicht-Zustandekommen des Zielsteuerungsvertrages oder der vierjährigen Landes-Zielsteuerungsübereinkommen**
+§ 37. (1) Liegt bis zum im § 10 Abs. 4 Z 2 festgelegten Zeitpunkt kein vierjähriges Landes-Zielsteuerungsübereinkommen vor, kann auf begründeten Antrag der jeweiligen Landes-Zielsteuerungskommission eine angemessene Nachfrist für die Beschlussfassung des vierjährigen Landes-Zielsteuerungsübereinkommen durch den Bund eingeräumt werden. Darüber ist die Bundes-Zielsteuerungskommission zu informieren.
+(2) Wird innerhalb der eingeräumten Frist weiterhin kein vierjähriges Landes-Zielsteuerungsübereinkommen beschlossen, gilt Folgendes:
+- 1. In der Landes-Zielsteuerungskommission werden zur Umsetzung der partnerschaftlichen Zielsteuerung-Gesundheit nach Maßgabe des § 1 Abs. 1 die Konsens- und Dissens-Punkte festgestellt und der Bundes-Zielsteuerungskommission vorgelegt.
+- 2. Die Bundes-Zielsteuerungskommission hat handlungsleitende Vorgaben im Hinblick auf die bestehenden Dissens-Punkte bzw. auf allenfalls aus dem Zielsteuerungsvertrag abzuleitende fehlende Punkte festzulegen.
+- 3. Die Bundes-Zielsteuerungskommission hat einen Bericht über Z 1 und 2 durch Veröffentlichung transparent zu machen. Die Stellungnahmen der beteiligten Parteien sind darin vollumfänglich zu integrieren.
+(3) Liegt bis zum im § 10 Abs. 3 Z 2 festgelegten Zeitpunkt kein unterfertigter Zielsteuerungsvertrag vor, gilt nach erfolgloser Verstreichung einer Nachfrist von zwei Monaten Folgendes:
+- 1. In der Bundes-Zielsteuerungskommission sind die Konsens- und Dissens-Punkte festzustellen und durch Veröffentlichung transparent zu machen.
+- 2. Kommt innerhalb von drei Monaten nach Veröffentlichung kein Zielsteuerungsvertrag zustande, hat die/der für das Gesundheitswesen zuständige Bundesministerin/Bundesminister befristet für ein Jahr handlungsleitende Vorgaben im Hinblick auf die bestehenden Dissens-Punkte bzw. auf allenfalls fehlende Punkte festzulegen. Bei finanziellen Auswirkungen ist das Einvernehmen mit der Bundesministerin/dem Bundesminister für Finanzen herzustellen. Bei diesen Festlegungen hat die/der für das Gesundheitswesen zuständige Bundesministerin/Bundesminister von den bereits bestehenden Vorarbeiten und von den handlungsleitenden Vorgaben, die geeignet sind die wesentlichen Ziele zu erreichen, auszugehen. Diese handlungsleitenden Vorgaben sind durch Veröffentlichung transparent zu machen.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR40190726","since":"2017-01-01"} -->
+
+**Schlichtungsverfahren für Streitigkeiten aus dem Zielsteuerungsvertrag oder den vierjährigen Landes-Zielsteuerungsübereinkommen im Rahmen der Zielsteuerung-Gesundheit**
+§ 38. (1) Für Streitigkeiten aus dem Zielsteuerungsvertrag oder den vierjährigen Landes-Zielsteuerungsübereinkommen wird beim für das Gesundheitswesen zuständigen Bundesministerium im Zusammenhang mit der Zielsteuerung-Gesundheit eine Schlichtungsstelle eingerichtet.
+(2) Der Schlichtungsstelle gehören folgende auf vier Jahre bestellte Mitglieder an:
+- 1. Eine/ein von der Bundes-Zielsteuerungskommission bestellte/bestellter ausgewiesene/ausgewiesener und unabhängige/unabhängiger Gesundheitsexpertin/Gesundheitsexperte als Vorsitzende/Vorsitzender
+- 2. zwei vom Bund entsandte Mitglieder
+- 3. zwei von den Ländern gemeinsam entsandte Mitglieder
+- 4. zwei vom Hauptverband der österreichischen Sozialversicherungsträger entsandte Mitglieder
+Für Entscheidungen der Schlichtungsstelle ist die einfache Mehrheit erforderlich, wobei allen Mitgliedern je eine Stimme zukommt, bei Entscheidungen über Streitigkeiten aus den vierjährigen Landes-Zielsteuerungsübereinkommen haben die vom Bund entsandten Mitglieder kein Stimmrecht.
+(3) Wird die Schlichtungsstelle angerufen, hat sie unter Anhörung der Betroffenen in der Sache zu entscheiden und diese Entscheidung durch Veröffentlichung transparent zu machen. Diese Entscheidung ist von den Betroffenen anzuerkennen. Die Schlichtungsstelle hat diese Entscheidung
+- 1. den Betroffenen und
+- 2. der Bundes-Zielsteuerungskommission sowie
+- 3. der jeweils betroffenen Landes-Zielsteuerungskommission bei Streitigkeiten aus dem vierjährigen Landes-Zielsteuerungsübereinkommen
+zur Kenntnis zu bringen.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR40190727","since":"2017-01-01"} -->
+
+**10. Abschnitt**
+**Schluss- und Übergangsbestimmungen**
+**Zitierung anderer Bundesgesetze**
+§ 39. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze Bezug genommen wird, sind diese, sofern nichts anderes bestimmt ist, in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR40190728","since":"2017-01-01"} -->
+
+**Vollzug des Bundesgesetzes**
+§ 40. Mit der Vollziehung dieses Bundesgesetzes ist, soweit darin nichts anderes angeordnet ist, die/der für das Gesundheitswesen zuständige Bundesministerin/Bundesminister betraut.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR40190729","since":"2017-01-01"} -->
+
+**Inkrafttreten und Außerkrafttreten**
+§ 41. (1) Dieses Gesetz tritt mit 1. Jänner 2017 in Kraft.
+(2) Das Bundesgesetz zur partnerschaftlichen Zielsteuerung-Gesundheit, BGBl. I Nr. 81/2013, tritt mit Ablauf des 31. Dezember 2016 außer Kraft.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR40190730","since":"2017-01-01"} -->
+
+**Übergangsbestimmungen**
+§ 42. (1) Beschlüsse der mit Bundesgesetz BGBl. I Nr. 81/2013 eingerichteten Bundesgesundheitskommission und Bundes-Zielsteuerungskommission sowie daraus abgeleitete Rechte und Verbindlichkeiten bleiben aufrecht, sofern die auf Grund dieses Gesetzes einzurichtende Bundes-Zielsteuerungskommission nichts Gegenteiliges beschließt.
+(2) Ein bestelltes Mitglied der mit Bundesgesetz BGBl. I Nr. 81/2013 eingerichteten Bundes-Zielsteuerungskommission ist so lange Mitglied der auf Grund dieses Gesetzes einzurichtenden Bundes-Zielsteuerungskommission, bis für dieses ein anderes Mitglied bestellt wird.
+(3) Auf einen Regressanspruch der Bundesgesundheitsagentur gegen Mitglieder der Bundes-Zielsteuerungskommission oder Mitglieder des Ständigen Koordinierungsausschusses ist das Dienstnehmerhaftpflichtgesetz (BGBl. Nr. 80/1965 in der Fassung BGBl. Nr. 169/1983) sinngemäß anzuwenden.
+(4) Die Verbindlichmachung von Teilen des ÖSG und RSG durch Verordnungen gemäß § 23 kann jedenfalls für den ambulanten Bereich erst nach Vorliegen der auf Grund der §§ 18 bis 22 neu beschlossenen ÖSG und RSG erfolgen.
