@@ -194,4 +194,4 @@ Brunnenmeisterbetriebe.
 <!-- {"label":"§ 20","id":"NOR40190580","since":"2017-01-01","amended_by":"BGBl. I Nr. 32/2017"} -->
 
 **Übergangsbestimmungen**
-§ 20. Zur Deckung des Aufwandes ist in den nachstehend genannten Jahren ein jährlicher Beitrag aus der Gebarung Arbeitsmarktpolitik zu leisten. Dieser beträgt in den Jahren 2007 bis 2014 jeweils 2,5 Mio. € und in den Jahren 2015 und 2016 jeweils 3 Mio. €. § 12 Abs. 3, 6 und 7 sind während dieser Zeit nicht anzuwenden.
+§ 20. Zur Deckung des Aufwandes ist in den nachstehend genannten Jahren ein jährlicher Beitrag aus der Gebarung Arbeitsmarktpolitik zu leisten. Dieser beträgt in den Jahren 2007 bis 2014 jeweils 2,5 Mio. €, in den Jahren 2015 und 2016 jeweils 3 Mio. € und in den Jahren 2017, 2018 und 2019 jeweils 5 Mio. €. § 12 Abs. 3, 6 und 7 sind während dieser Zeit nicht anzuwenden.
