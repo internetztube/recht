@@ -19,7 +19,7 @@ language_status: "official"
 § 1. Der Stabilitätsabgabe unterliegt der Betrieb von Kreditinstituten. Kreditinstitute im Sinne dieses Bundesgesetzes sind solche, die über eine Konzession nach dem Bankwesengesetz (BWG), BGBl. Nr. 532/1993, verfügen und Zweigstellen von ausländischen Kreditinstituten, die gemäß BWG berechtigt sind, Dienstleistungen im Wege einer Zweigstelle in Österreich anzubieten. BV-Kassen im Sinne des Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetzes (BMSVG), BGBl. I Nr. 100/2002, sind keine Kreditinstitute im Sinne dieses Bundesgesetzes.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40190063","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40190064","since":"2017-01-01","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Bemessungsgrundlage der Abgabe**
 § 2. (1) Bemessungsgrundlage für die Stabilitätsabgabe ist die durchschnittliche unkonsolidierte Bilanzsumme (Abs. 2) des Kreditinstitutes, vermindert um die in Abs. 2 genannten Beträge. Für die Kalenderjahre 2011, 2012 und 2013 ist die durchschnittliche unkonsolidierte Bilanzsumme jenes Geschäftsjahres zugrunde zu legen, das im Jahr 2010 endet. Ab dem darauf folgenden Kalenderjahr ist die durchschnittliche unkonsolidierte Bilanzsumme jenes Geschäftsjahres, das im Jahr vor dem Kalenderjahr endet, für das die Stabilitätsabgabe zu entrichten ist, zugrunde zu legen.
@@ -39,12 +39,23 @@ language_status: "official"
 (6) Für Kreditinstitute gemäß § 1 mit Sitz in einem anderen Mitgliedstaat (§ 2 Z 5 BWG), die in Österreich im Wege einer Zweigstelle tätig sind, ist eine fiktive Bilanzsumme des dieser Zweigstelle zuzurechnenden Geschäftsvolumens nach den Bestimmungen des Abs. 1 bis 5 zu errechnen und bildet diese die Bemessungsgrundlage.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40161363","since":"2014-04-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 3","id":"NOR40190065","since":"2017-01-01","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Höhe der Stabilitätsabgabe**
 § 3. Die Stabilitätsabgabe beträgt für jene Teile der Bemessungsgrundlage gemäß § 2,
-- 1. die einen Betrag von einer Milliarde Euro überschreiten und 20 Milliarden Euro nicht überschreiten, 0,09%,
-- 2. die einen Betrag von 20 Milliarden Euro überschreiten, 0,11%.
+- 1. die einen Betrag von 300 Millionen Euro überschreiten und 20 Milliarden Euro nicht überschreiten, 0,024%,
+- 2. die einen Betrag von 20 Milliarden Euro überschreiten, 0,029%.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40190068","since":"2017-01-01","amended_by":"BGBl. I Nr. 117/2016"} -->
+
+**Begrenzung der Stabilitätsabgabe**
+§ 4. Die gemäß § 2 und § 3 errechnete Stabilitätsabgabe wird nach Maßgabe der folgenden Bestimmungen begrenzt:
+- 1. Die Stabilitätsabgabe darf höchstens 20% des Jahresüberschusses/Jahresfehlbetrages gemäß Anlage 2 zu Artikel I § 43 BWG zuzüglich des im Jahresüberschuss/Jahresfehlbetrag enthaltenen Aufwands für die Stabilitätsabgabe und die Sonderzahlung sowie unter Außerachtlassung des außerordentlichen Ergebnisses aus der Dotierung/Auflösung des Fonds für allgemeine Bankrisiken gemäß § 57 Abs. 3 BWG betragen (Zumutbarkeitsgrenze). Dabei ist der Jahresüberschuss/Jahresfehlbetrag jenes Geschäftsjahres heranzuziehen, das vor dem Kalenderjahr endet, für das die Stabilitätsabgabe zu entrichten ist.
+- 2. Die Stabilitätsabgabe darf 50% des arithmetischen Mittels der letzten drei nach Z 1 ermittelten Jahresergebnisse nicht übersteigen (Belastungsobergrenze). Für die Berechnung des arithmetischen Mittels sind negative Jahresergebnisse mit Null anzusetzen.
+- 3. Die zu entrichtende Stabilitätsabgabe beträgt mindestens 5% der nach den Bestimmungen der §§ 2 und 3 errechneten Stabilitätsabgabe, auch wenn damit die Zumutbarkeitsgrenze der Z 1 oder die Belastungsobergrenze der Z 2 überschritten werden (Mindestbeitrag).
+- 4. Für die Ermittlung der Zumutbarkeitsgrenze und der Belastungsobergrenze sind im Fall eines Rumpfwirtschaftsjahres die nach Z 1 ermittelten Jahresüberschüsse/Jahresfehlbeträge auf ein volles Wirtschaftsjahr hochzurechnen.
+- 5. Wird ein Kreditinstitut neu gegründet und ist § 2 Abs. 5 nicht anzuwenden, sind die Z 1 bis 3 für die Berechnung der Stabilitätsabgabe für das Jahr der Neugründung nicht anzuwenden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40190069","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
@@ -119,7 +130,7 @@ Auf den Sonderbeitrag zur Stabilitätsabgabe sind die §§ 6, 7 und 8 sinngemä�
 (9) § 10 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2016 tritt mit 1. Jänner 2017 in Kraft und ist, wenn ein Kreditinstitut § 5 Abs. 1 Z 4 in Anspruch nimmt, bereits bei der Körperschaftsteuerveranlagung für das Jahr 2016 anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40190070","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
+<!-- {"label":"§ 10","id":"NOR40190067","since":"2017-01-01","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Schlussbestimmungen**
 § 10. (1) Die Stabilitätsabgabe und der Sonderbeitrag zur Stabilitätsabgabe sind Betriebsausgaben (§ 4 Abs. 4 des Einkommensteuergesetzes 1988, BGBl. Nr. 400).
