@@ -44,7 +44,7 @@ language_status: "official"
 (3) Der Bürgermeister ist Fundbehörde nach den Bestimmungen dieses Bundesgesetzes. Inwieweit Organe der Gemeinde sonst als Sicherheitsbehörden einzuschreiten haben, bestimmen andere Bundesgesetze.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40162530","since":"2014-07-01","amended_by":"BGBl. I Nr. 43/2014"} -->
+<!-- {"label":"§ 5","id":"NOR40185351","since":"2017-01-01","amended_by":"BGBl. I Nr. 61/2016"} -->
 
 **Besorgung des Exekutivdienstes**
 § 5. (1) Die Organe des öffentlichen Sicherheitsdienstes versehen für die Sicherheitsbehörden den Exekutivdienst.
@@ -54,9 +54,10 @@ language_status: "official"
 - 3. Angehörige des rechtskundigen Dienstes bei Sicherheitsbehörden, wenn diese Organe zur Ausübung unmittelbarer Befehls- und Zwangsgewalt ermächtigt sind, und
 - 4. sonstige Angehörige der Landespolizeidirektionen und des Bundesministeriums für Inneres, wenn diese Organe die Grundausbildung für den Exekutivdienst (Polizeigrundausbildung) absolviert haben und zur Ausübung unmittelbarer Befehls- und Zwangsgewalt ermächtigt sind.
 (3) Der sicherheitspolizeiliche Exekutivdienst besteht aus dem Streifen- und Überwachungsdienst, der Ausübung der ersten allgemeinen Hilfeleistungspflicht und der Gefahrenabwehr mit den Befugnissen nach dem 3. Teil sowie aus dem Ermittlungs- und dem Erkennungsdienst.
-(4) Der Streifendienst ist im Rahmen der Sprengel der Landespolizeidirektionen, insoweit diese für das Gebiet einer Gemeinde zugleich Sicherheitsbehörde erster Instanz sind, und Bezirksverwaltungsbehörden sowie sprengelübergreifend innerhalb des Landes zu besorgen. Für den Funkstreifendienst sind die notwendigen Einsatzzentralen zu unterhalten, die rund um die Uhr über das öffentliche Fernsprechnetz zum Ortstarif für Notrufe erreichbar sind.
+(4) Der Streifendienst ist im Rahmen der Sprengel der Landespolizeidirektionen, insoweit diese für das Gebiet einer Gemeinde zugleich Sicherheitsbehörde erster Instanz sind, und der Bezirksverwaltungsbehörden sowie sprengelübergreifend innerhalb des Landes zu besorgen.
 (5) Die Sicherheitsexekutive besteht aus den Sicherheitsbehörden und den diesen beigegebenen oder unterstellten Wachkörpern.
 (6) Der Wachkörper Bundespolizei besteht aus den Bediensteten der Besoldungsgruppen Exekutivdienst und Wachebeamte sowie allen in vertraglicher Verwendung stehenden Exekutivbediensteten, unbeschadet der Zugehörigkeit zu einer bestimmten Dienststelle.
+(7) Von den Landespolizeidirektionen sind zur Besorgung des Exekutivdienstes Einsatzzentralen zu unterhalten, die rund um die Uhr für Notrufe erreichbar sind und die Koordination von Einsätzen unterstützen.
 
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR40060681","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
@@ -1008,6 +1009,14 @@ Nach Ablauf von zwei weiteren Jahren sind die Daten auch physisch zu löschen. W
 Darüber hinaus dürfen tat- und fallbezogene Daten inklusive Spuren, Beziehungsdaten und Hinweise, Objektdaten und andere sachbezogene Daten, etwa zu Waffen oder Kraftfahrzeugen sowie Verwaltungsdaten verarbeitet werden. Die Abfrageberechtigungen sind auf jenen Personenkreis zu beschränken, der mit der Bearbeitung der zu erfassenden Deliktsbereiche befasst ist.
 (2) Die Übermittlung von Daten ist an Staatsanwaltschaften und ordentliche Gerichte für Zwecke der Strafrechtspflege und an Justizanstalten nach Maßgabe des Strafvollzugsgesetzes zulässig. Im Übrigen sind Übermittlungen nur zulässig, soweit hierfür eine ausdrückliche gesetzliche Ermächtigung besteht.
 (3) Die Daten von Vermissten sind zu löschen, wenn der Grund für ihre Speicherung weggefallen ist, längstens aber nach 20 Jahren. Daten von Opfern sind längstens 20 Jahre, von Verdächtigen längstens 30 Jahre nach Aufnahme in die Datei zu löschen.
+
+## § 58e
+<!-- {"label":"§ 58e","id":"NOR40185379","since":"2017-01-01","amended_by":"BGBl. I Nr. 61/2016"} -->
+
+**Zentrale Datenanwendung zur Einsatzunterstützung**
+§ 58e. (1) Der Bundesminister für Inneres und die Landespolizeidirektionen sind ermächtigt, für die Administration von Notrufen (§§ 5 Abs. 7, 92a) sowie für die Unterstützung bei der Koordination von Einsätzen in einem vom Bundesminister für Inneres betriebenen Informationsverbundsystem Daten über Personen sowie Sachen und Gebäude zu verarbeiten. Es dürfen zu Personen, die von einem Notruf oder Einsatz betroffen sind, die erforderlichen Identifikations- und Erreichbarkeitsdaten einschließlich Daten gemäß § 98 TKG 2003 und soweit erforderlich sensible Daten nach § 4 Z 2 DSG 2000 verarbeitet werden. Darüber hinaus dürfen die erforderlichen Sachdaten einschließlich KFZ-Kennzeichen, der Mindestdatensatz eines eCalls, Daten zu Zeit, Ort, Grund und Art des Einsatzes, Erreichbarkeitsdaten von sonstigen zu verständigenden Stellen (Abs. 3) sowie Verwaltungsdaten verarbeitet werden.
+(2) Die gemäß § 93 Abs. 3 TKG 2003 im Rahmen der Entgegennahme von Notrufen aufgezeichneten Gespräche sind nach drei Monaten, die übrigen Daten nach Beendigung und Evaluierung des Einsatzes, längstens jedoch nach 18 Monaten zu löschen.
+(3) Übermittlungen der gemäß Abs. 1 und 2 verarbeiteten Daten sind an Sicherheitsbehörden für Zwecke der Sicherheitsverwaltung und Strafrechtspflege, an Staatsanwaltschaften und ordentliche Gerichte für Zwecke der Strafrechtspflege, an sonstige Notrufdienste sowie an sonstige Stellen zulässig, soweit dies zur Abwehr einer Gefahr, zur Hilfeleistung oder für die Verrechnung erforderlich ist.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40179872","since":"2016-03-01","amended_by":"BGBl. I Nr. 5/2016"} -->
