@@ -46,6 +46,19 @@ language_status: "official"
 (4) Abgänge in der Gebarung Arbeitsmarktpolitik sind vom Bund zu tragen.
 (5) Die Mittel der Gebarung Arbeitsmarktpolitik sind insbesondere auch zur Förderung der Beschäftigung älterer Personen mit dem Ziel, eine dem Anteil älterer Personen an der Bevölkerung im erwerbsfähigen Alter entsprechende Beschäftigungsquote älterer Personen zu erreichen, einzusetzen.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40176626","since":"2017-01-01"} -->
+
+**Beschäftigung älterer Personen**
+§ 1a. (1) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat die Beschäftigungsquoten der 55- bis 59-jährigen Männer, der 60- bis 64-jährigen Männer sowie der 55- bis 59-jährigen Frauen zum 30. Juni 2017 zu ermitteln.
+(2) Als Beschäftigungsquote gilt der Anteil der Erwerbstätigen an der Bevölkerung der jeweiligen Altersgruppe laut Bundesanstalt „Statistik Österreich“. Als erwerbstätig gelten alle unselbständig Beschäftigten (nach der Abgrenzung des Hauptverbandes der österreichischen Sozialversicherungsträger einschließlich der Beamt/inn/en, jedoch ohne geringfügig Beschäftigte, basierend auf den Daten des Hauptverbandes) und alle selbständig Beschäftigten (auf Basis des Hauptverbandes, der Sozialversicherungsanstalt der gewerblichen Wirtschaft und nach der Abgrenzung im Data Warehouse des Arbeitsmarktservice und im Sozialministeriums-Informationssystem BALI). Die Ermittlung der Zahl der Erwerbstätigen und der Zahl der Bevölkerung in den jeweiligen Altersgruppen erfolgt als Monatsbetrachtung zum 30. Juni 2017. Dabei wird in der Monatsbetrachtung der jeweilige Monatsendbestand zum 30. Juni 2017 der unselbständigen und selbständigen Beschäftigung zum Jahresdurchschnittsbestand der Bevölkerung im Jahr 2017 in Beziehung gesetzt.
+(3) Die Zielwerte für die Beschäftigung älterer Personen zum 30. Juni 2017 betragen:
+- 1. für 55- bis 59-jährige Männer 73,6%,
+- 2. für 60- bis 64-jährige Männer 33,1%,
+- 3. für 55- bis 59-jährige Frauen 60,1%.
+(4) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat bis spätestens 31. Oktober 2017 die ermittelten Beschäftigungsquoten gemäß Abs. 1 und allfällige Abweichungen von den Zielwerten gemäß Abs. 3 Z 1 bis 3 sowie das Über- oder Unterschreiten eines oder mehrerer dieser Zielwerte im Bundesgesetzblatt kundzumachen.
+(5) Bei Unterschreitung eines oder mehrerer Zielwerte gemäß Abs. 3 gilt für Dienstgeber, die durchschnittlich mindestens 25 vollversicherte (freie) DienstnehmerInnen, ausgenommen RehabilitationsgeldbezieherInnen und Lehrlinge, beschäftigen und deren Dienstgeberquote gemäß § 31 Abs. 14 Z 3 ASVG die für das davor liegende Jahr festgestellte Branchenquote gemäß § 31 Abs. 14 Z 2 ASVG nicht erreicht, dass sich die Auflösungsabgabe gemäß § 2b Abs. 1 im darauf folgenden Kalenderjahr jeweils auf den doppelten Betrag erhöht.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40174090","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
