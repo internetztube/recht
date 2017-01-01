@@ -711,20 +711,20 @@ der Verwendungsgruppe P5 die Entlohnungsgruppe gh5.
 **§ 57**
 **Monatsentgelt des Entlohnungsschemas I**
 Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungsschemas I beträgt:
-| in der Entlohnungs- stufe | in der Entlohnungsgruppe |
+| Entlohnungs- stufe | Entlohnungsgruppe |
 | gv1 | gv2 | gv3 | gv4 | gv5 |
-| 1 | 3.271,30 | 2.483,40 | 2.014,20 | 1.879,70 | 1.815,30 |
-| 2 | 3.438,40 | 2.594,40 | 2.067,80 | 1.912,10 | 1.841,50 |
-| 3 | 3.605,60 | 2.705,40 | 2.121,40 | 1.944,60 | 1.867,80 |
-| 4 | 3.772,70 | 2.816,40 | 2.175,00 | 1.977,00 | 1.894,00 |
-| 5 | 3.939,90 | 2.927,50 | 2.228,70 | 2.009,40 | 1.920,20 |
-| 6 | 4.107,00 | 3.038,60 | 2.282,40 | 2.041,80 | 1.946,50 |
-| 7 | 4.274,30 | 3.149,60 | 2.336,00 | 2.074,20 | 1.972,70 |
-| 8 | 4.441,40 | 3.260,50 | 2.389,60 | 2.106,50 | 1.999,00 |
-| 9 | 4.608,40 | 3.371,60 | 2.443,20 | 2.139,10 | 2.025,20 |
-| 10 | 4.775,70 | 3.482,60 | 2.496,80 | 2.171,40 | 2.051,40 |
-| 11 | 4.838,40 | 3.593,60 | 2.550,50 | 2.203,80 | 2.077,70 |
-| 12 | - | 3.663,00 | 2.590,70 | 2.228,20 | 2.097,30 |
+| 1 | 3.313,80 | 2.515,70 | 2.040,40 | 1.904,10 | 1.838,90 |
+| 2 | 3.483,10 | 2.628,10 | 2.094,70 | 1.937,00 | 1.865,40 |
+| 3 | 3.652,50 | 2.740,60 | 2.149,00 | 1.969,90 | 1.892,10 |
+| 4 | 3.821,70 | 2.853,00 | 2.203,30 | 2.002,70 | 1.918,60 |
+| 5 | 3.991,10 | 2.965,60 | 2.257,70 | 2.035,50 | 1.945,20 |
+| 6 | 4.160,40 | 3.078,10 | 2.312,10 | 2.068,30 | 1.971,80 |
+| 7 | 4.329,90 | 3.190,50 | 2.366,40 | 2.101,20 | 1.998,30 |
+| 8 | 4.499,10 | 3.302,90 | 2.420,70 | 2.133,90 | 2.025,00 |
+| 9 | 4.668,30 | 3.415,40 | 2.475,00 | 2.166,90 | 2.051,50 |
+| 10 | 4.837,80 | 3.527,90 | 2.529,30 | 2.199,60 | 2.078,10 |
+| 11 | 4.901,30 | 3.640,30 | 2.583,70 | 2.232,40 | 2.104,70 |
+| 12 | - | 3.710,60 | 2.624,40 | 2.257,20 | 2.124,60 |
 
 ## § 58
 <!-- {"label":"§ 58","id":"LBG40019167","since":"2017-01-01","amended_by":"LGBl. Nr. 32/2017"} -->
@@ -732,20 +732,20 @@ Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungssch
 **§ 58**
 **Monatsentgelt des Entlohnungsschemas II**
 (1) Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungsschemas II beträgt:
-| in der Entlohnungs- stufe | in der Entlohnungsgruppe |
+| Entlohnungs- stufe | Entlohnungsgruppe |
 | gh1 | gh2 | gh3 | gh4 | gh5 |
-| 1 | 1.969,00 | 1.886,50 | 1.851,50 | 1.815,30 | 1.776,70 |
-| 2 | 2.017,10 | 1.926,30 | 1.885,30 | 1.841,50 | 1.791,30 |
-| 3 | 2.065,10 | 1.966,10 | 1.919,20 | 1.867,80 | 1.805,80 |
-| 4 | 2.113,20 | 2.006,00 | 1.953,10 | 1.894,00 | 1.820,40 |
-| 5 | 2.161,30 | 2.045,90 | 1.986,90 | 1.920,20 | 1.834,80 |
-| 6 | 2.209,40 | 2.085,60 | 2.020,70 | 1.946,50 | 1.849,40 |
-| 7 | 2.257,60 | 2.125,50 | 2.054,70 | 1.972,70 | 1.863,90 |
-| 8 | 2.305,60 | 2.165,30 | 2.088,60 | 1.999,00 | 1.878,50 |
-| 9 | 2.353,70 | 2.205,10 | 2.122,40 | 2.025,20 | 1.893,00 |
-| 10 | 2.401,70 | 2.245,00 | 2.156,40 | 2.051,40 | 1.907,60 |
-| 11 | 2.437,80 | 2.284,80 | 2.190,20 | 2.077,70 | 1.922,10 |
-| 12 | 2.485,90 | 2.314,60 | 2.215,50 | 2.097,30 | 1.933,00 |
+| 1 | 1.994,60 | 1.911,00 | 1.875,60 | 1.838,90 | 1.799,80 |
+| 2 | 2.043,30 | 1.951,30 | 1.909,80 | 1.865,40 | 1.814,60 |
+| 3 | 2.091,90 | 1.991,70 | 1.944,10 | 1.892,10 | 1.829,30 |
+| 4 | 2.140,70 | 2.032,10 | 1.978,50 | 1.918,60 | 1.844,10 |
+| 5 | 2.189,40 | 2.072,50 | 2.012,70 | 1.945,20 | 1.858,70 |
+| 6 | 2.238,10 | 2.112,70 | 2.047,00 | 1.971,80 | 1.873,40 |
+| 7 | 2.286,90 | 2.153,10 | 2.081,40 | 1.998,30 | 1.888,10 |
+| 8 | 2.335,60 | 2.193,40 | 2.115,80 | 2.025,00 | 1.902,90 |
+| 9 | 2.384,30 | 2.233,80 | 2.150,00 | 2.051,50 | 1.917,60 |
+| 10 | 2.432,90 | 2.274,20 | 2.184,40 | 2.078,10 | 1.932,40 |
+| 11 | 2.481,60 | 2.314,50 | 2.218,70 | 2.104,70 | 1.947,10 |
+| 12 | 2.518,20 | 2.344,70 | 2.244,30 | 2.124,60 | 1.958,10 |
 (2) Ergibt sich die Notwendigkeit, Gemeindebedienstete des Entlohnungsschemas II vorübergehend zu Arbeiten heranzuziehen, die von Gemeindebediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas II versehen werden, so gebührt ihnen für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das sie in der höheren Entlohnungsgruppe Anspruch hätten, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als einen Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
 
 ## § 59
@@ -789,10 +789,10 @@ Nicht vollbeschäftigte Gemeindebedienstete erhalten den ihrer Arbeitszeit entsp
 **Funktionszulage**
 (1) Die Leiterinnen und Leiter der Gemeindeämter beziehen ab dem dem Zeitpunkt des Wirksamwerdens ihrer Bestellung folgenden Monatsersten, wird die Bestellung mit einem Monatsersten wirksam, ab diesem Tag, für die Dauer der Ausübung dieser Funktion eine Funktionszulage; sie beträgt in Euro monatlich:
 | in der Funktionszulagen- gruppe | in Gemeinden | Euro |
-| 1 | bis 2000 Einwohner | 464,00 |
-| 2 | von 2001 bis 3500 Einwohner | 567,00 |
-| 3 | von 3501 bis 5000 Einwohner | 670,10 |
-| 4 | über 5000 Einwohner | 773,20 |
+| 1 | bis 2000 Einwohner | 470,00 |
+| 2 | von 2001 bis 3500 Einwohner | 574,40 |
+| 3 | von 3501 bis 5000 Einwohner | 678,80 |
+| 4 | über 5000 Einwohner | 783,30 |
 Die Ermittlung der Einwohnerzahl richtet sich nach § 25 des Burgenländischen Gemeindebezügegesetzes.
 (2) Eine Zulage gemäß der der Einwohnerzahl der Gemeinde nach nächsthöheren Funktionszulagengruppe beziehen Leiterinnen und Leiter von Gemeindeämtern, die auf Grund des Umfangs der Gemeindegeschäfte im Hinblick auf die wirtschaftliche, touristische oder kulturelle Bedeutung der Gemeinde ein besonderes Maß an Verantwortung für die Führung der Gemeindegeschäfte zu tragen haben und diese Verantwortung über dem Maß an Verantwortung liegt, das Leiterinnen und Leiter von Gemeindeämtern in Gemeinden der gleichen Funktionszulagengruppe zu tragen haben. Dies trifft auf folgende Leiterinnen und Leiter von Gemeindeämtern zu:
 - 1. Leiterinnen und Leiter von Gemeindeämtern jener Gemeinden, die nach der Anlage A zur Verordnung der Burgenländischen Landesregierung, mit der ein Landesentwicklungsprogramm 2011 erlassen wird (LEP 2011), LGBl. Nr. 71/2011, als
@@ -811,6 +811,7 @@ gelten;
 (8) Die Abberufung von der einen Anspruch auf Funktionszulage begründenden Funktion bedarf nicht der Zustimmung der Gemeindebediensteten. § 20 Abs. 1 wird hiedurch nicht berührt.
 (9) Durch die Funktionszulage gelten alle Mehraufwendungen (§ 85) der Gemeindebediensteten mit Ausnahme der Mehraufwendungen im Zusammenhang mit auswärtigen Dienstverrichtungen (§ 85 Abs. 2) oder im Zusammenhang mit der Tätigkeit als Standesbeamtin oder -beamter als abgegolten.
 (10) Abs. 4 gilt nicht, wenn Abs. 2 oder 3 anzuwenden ist.
+(11) Für die Dauer des Ruhens der Funktion der Leiterin oder des Leiters des Gemeindeamts (§ 47 Abs. 2 Bgld. GemO 2003) ruht die für Leiterinnen und Leiter von Gemeindeämtern vorgesehene Funktionszulage sowie die für beamtete Leiterinnen und Leiter von Gemeindeämtern vorgesehene Verwendungszulage und Aufwandsentschädigung nach dem LBBG 2001.
 
 ## § 63
 <!-- {"label":"§ 63","id":"LBG40016422","since":"2015-01-01"} -->
@@ -1142,7 +1143,7 @@ Nach Maßgabe der vorhandenen Mittel können Gemeindebediensteten für besondere
 (1) Gemeindebediensteten gebührt ein Fahrtkostenzuschuss, wenn
 - 1. die kürzeste einfache Wegstrecke zwischen der Dienststelle und der nächstgelegenen Wohnung mindestens elf Kilometer beträgt und
 - 2. sie diese Wegstrecke an den Arbeitstagen regelmäßig zurücklegen.
-(2) Der Fahrtkostenzuschuss beträgt für jeden vollen Kalendermonat 1,21 Euro pro Kilometer der kürzesten einfachen Wegstrecke nach Abs. 1 Z 1 und darf jenen Betrag nicht übersteigen, der für eine Wegstrecke nach Abs. 1 Z 1 von 80 km gebührt.
+(2) Der Fahrtkostenzuschuss beträgt für jeden vollen Kalendermonat 1,29 Euro pro Kilometer der kürzesten einfachen Wegstrecke nach Abs. 1 Z 1 und darf jenen Betrag nicht übersteigen, der für eine Wegstrecke nach Abs. 1 Z 1 von 80 km gebührt.
 (3) Für die Ermittlung der Kilometerzahl ist die Wegstrecke im Sinne des Abs. 1 Z 1 - mit Ausnahme einer Wegstrecke von weniger als elf Kilometern - auf volle Kilometer kaufmännisch zu runden.
 (4) Der Betrag nach Abs. 2 ändert sich um den Prozentsatz, um den sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 ändert. Der geänderte Betrag ist nötigenfalls auf ganze Cent kaufmännisch zu runden.
 (5) Auf den Anspruch und das Ruhen des Fahrtkostenzuschusses ist § 74 Abs. 1, 5, 6 und 7 sinngemäß anzuwenden.
@@ -2038,25 +2039,25 @@ Unbeschadet des § 32 Abs. 1 des Gemeindebedienstetengesetzes 1971 ist dieser Ab
 | in der Entlohnungsstufe | in der Entlohnungsgruppe |
 | l2b1 | l3 |
 | Euro |
-| 1 | 1.853,60 | 1.664,70 |
-| 2 | 1.887,00 | 1.691,40 |
-| 3 | 1.921,10 | 1.718,10 |
-| 4 | 1.957,10 | 1.745,00 |
-| 5 | 2.036,80 | 1.779,10 |
-| 6 | 2.132,30 | 1.832,30 |
-| 7 | 2.228,20 | 1.899,30 |
-| 8 | 2.323,30 | 1.969,90 |
-| 9 | 2.418,70 | 2.042,60 |
-| 10 | 2.514,10 | 2.116,50 |
-| 11 | 2.636,80 | 2.190,00 |
-| 12 | 2.768,80 | 2.263,60 |
-| 13 | 2.900,50 | 2.338,10 |
-| 14 | 3.031,90 | 2.426,20 |
-| 15 | 3.152,20 | 2.528,20 |
-| 16 | 3.272,60 | 2.630,00 |
-| 17 | 3.401,50 | 2.731,40 |
-| 18 | 3.523,80 | 2.833,00 |
-| 19 | 3.553,70 | 2.883,70 |
+| 1 | 1.877,70 | 1.686,30 |
+| 2 | 1.911,50 | 1.713,40 |
+| 3 | 1.946,10 | 1.740,40 |
+| 4 | 1.982,50 | 1.767,70 |
+| 5 | 2.063,30 | 1.802,20 |
+| 6 | 2.160,00 | 1.856,10 |
+| 7 | 2.257,20 | 1.924,00 |
+| 8 | 2.353,50 | 1.995,50 |
+| 9 | 2.450,10 | 2.069,20 |
+| 10 | 2.546,80 | 2.144,00 |
+| 11 | 2.671,10 | 2.218,50 |
+| 12 | 2.804,80 | 2.293,00 |
+| 13 | 2.938,20 | 2.368,50 |
+| 14 | 3.071,30 | 2.457,70 |
+| 15 | 3.193,20 | 2.561,10 |
+| 16 | 3.315,10 | 2.664,20 |
+| 17 | 3.445,70 | 2.766,90 |
+| 18 | 3.569,60 | 2.869,80 |
+| 19 | 3.599,90 | 2.921,20 |
 (2) Abweichend von § 66 Abs. 2 beträgt der Vorrückungszeitraum zwei Jahre.
 
 ## § 150d
@@ -2084,18 +2085,18 @@ Das Monatsentgelt der Gemeindebediensteten des Entlohnungsschemas gb, Entlohnung
 | in der Entlohnungsstufe | in der Entlohnungsgruppe |
 | gb1 | gb2 |
 | Euro |
-| 1 | 2.334,40 | 2.094,80 |
-| 2 | 2.438,70 | 2.150,50 |
-| 3 | 2.543,10 | 2.206,30 |
-| 4 | 2.647,40 | 2.262,00 |
-| 5 | 2.751,90 | 2.317,80 |
-| 6 | 2.856,30 | 2.373,70 |
-| 7 | 2.960,60 | 2.429,40 |
-| 8 | 3.064,90 | 2.485,20 |
-| 9 | 3.169,30 | 2.540,90 |
-| 10 | 3.273,60 | 2.596,70 |
-| 11 | 3.378,00 | 2.652,50 |
-| 12 | 3.443,20 | 2.694,30 |
+| 1 | 2.364,70 | 2.122,00 |
+| 2 | 2.470,40 | 2.178,50 |
+| 3 | 2.576,20 | 2.235,00 |
+| 4 | 2.681,80 | 2.291,40 |
+| 5 | 2.787,70 | 2.347,90 |
+| 6 | 2.893,40 | 2.404,60 |
+| 7 | 2.999,10 | 2.461,00 |
+| 8 | 3.104,70 | 2.517,50 |
+| 9 | 3.210,50 | 2.573,90 |
+| 10 | 3.316,20 | 2.630,50 |
+| 11 | 3.421,90 | 2.687,00 |
+| 12 | 3.488,00 | 2.729,30 |
 
 ## § 151a
 <!-- {"label":"§ 151a","id":"LBG40018069","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
@@ -2126,18 +2127,18 @@ Das Monatsentgelt der Gemeindebediensteten des Entlohnungsschemas gb, Entlohnung
 (1a) Helferinnen und Helfer sind in das Entlohnungsschema gb, Entlohnungsgruppe gb3, einzustufen. Das Monatsentgelt in der Entlohnungsgruppe gb3 beträgt:
 | in der Entlohnungsstufe | in der Entlohnungsgruppe gb3 |
 | Euro |
-| 1 | 1.879,70 |
-| 2 | 1.912,10 |
-| 3 | 1.944,60 |
-| 4 | 1.977,00 |
-| 5 | 2.009,40 |
-| 6 | 2.041,80 |
-| 7 | 2.074,20 |
-| 8 | 2.106,50 |
-| 9 | 2.139,10 |
-| 10 | 2.171,40 |
-| 11 | 2.203,80 |
-| 12 | 2.228,20 |
+| 1 | 1.904,10 |
+| 2 | 1.937,00 |
+| 3 | 1.969,90 |
+| 4 | 2.002,70 |
+| 5 | 2.035,50 |
+| 6 | 2.068,30 |
+| 7 | 2.101,20 |
+| 8 | 2.133,90 |
+| 9 | 2.166,90 |
+| 10 | 2.199,60 |
+| 11 | 2.232,40 |
+| 12 | 2.257,20 |
 (2) Im Dienstvertrag ist die Anzahl der Stunden
 - 1. der gesicherten Verwendung und
 - 2. der nicht gesicherten Verwendung
@@ -2455,6 +2456,13 @@ Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach �
 **§ 157j**
 **Übergangsbestimmung zur Novelle LGBl. Nr. 83/2016**
 Auf Dienstverhältnisse, die vor dem 1. Jänner 2017 begründet worden sind, ist § 5 in der bis zum Ablauf des 31. Dezember 2016 geltenden Fassung anzuwenden.
+
+## § 157k
+<!-- {"label":"§ 157k","id":"LBG40019196","since":"2017-01-01","amended_by":"LGBl. Nr. 32/2017"} -->
+
+**§ 157k**
+**Anpassung der Wahrungszulagen für das Jahr 2017**
+Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach § 157a Abs. 6 oder 8 erhöhen sich bei übergeleiteten Gemeindebediensteten mit 1. Jänner 2017 um 1,3% und werden sodann kaufmännisch auf ganze Cent gerundet. Die bereits erfolgte Überleitung bleibt davon unberührt.
 
 ## § 157l
 <!-- {"label":"§ 157l","id":"LBG40019197","since":"2016-09-01","amended_by":"LGBl. Nr. 32/2017"} -->
