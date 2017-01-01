@@ -21,7 +21,7 @@ language_status: "official"
 (2) Die Parlamentsdirektion stellt jedem Abgeordneten, für den der Wahlschein hinterlegt ist, eine amtliche Legitimation mit seinem Lichtbild aus.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40166709","since":"2015-01-01","amended_by":"BGBl. I Nr. 99/2014"} -->
+<!-- {"label":"§ 2","id":"NOR40180906","since":"2017-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
 
 **§ 2**
 (1) Ein Abgeordneter wird seines Mandates verlustig:
@@ -29,13 +29,18 @@ language_status: "official"
 - 2. wenn er durch 30 Tage den Eintritt in den Nationalrat verzögert hat oder 30 Tage ohne einen vom Nationalrat anerkannten triftigen Grund (§ 11 Abs. 4) von den Sitzungen des Nationalrates ausgeblieben ist und der nach Ablauf der 30 Tage an ihn öffentlich und im Nationalrat gerichteten Aufforderung des Präsidenten, binnen weiterer 30 Tage zu erscheinen oder seine Abwesenheit zu rechtfertigen, nicht Folge geleistet hat;
 - 3. wenn er nach erfolgter Wahl die Wählbarkeit verliert;
 - 4. in den Fällen der §§ 9 und 10 des Unvereinbarkeits- und Transparenz-Gesetzes, BGBl. Nr. 330/1983.
-(2) Wird einer der im Abs. 1 Z. 1 bis 3 vorgesehenen Fälle dem Präsidenten zur Kenntnis gebracht, so hat er dies dem Nationalrat bekanntzugeben, der mit einfacher Mehrheit über den im Art. 141 Abs. 1 B-VG vorgesehenen Antrag beschließt. Dieser Beschluß ist durch den Hauptausschuß vorzubereiten.
+(2) Wird einer der im Abs. 1 Z. 1 und 2 vorgesehenen Fälle dem Präsidenten zur Kenntnis gebracht, so hat er dies dem Nationalrat bekanntzugeben, der mit einfacher Mehrheit über den im Art. 141 Abs. 1 B-VG vorgesehenen Antrag beschließt. Dieser Beschluß ist durch den Hauptausschuß vorzubereiten.
+(2a) Wird der in Abs. 1 Z 3 vorgesehene Fall dem Präsidenten zur Kenntnis gebracht, so hat der Präsident dies unverzüglich dem Zweiten und Dritten Präsidenten und dem Nationalrat in der nächsten Sitzung bekanntzugeben. Der Präsident hat anschließend nach Rücksprache mit den Mitgliedern der Präsidialkonferenz binnen vier Wochen einen Antrag gemäß Art. 141 Abs. 1 lit. c B-VG beim Verfassungsgerichtshof einzubringen. Ist der Präsident selbst betroffen, richtet sich die Vertretung nach § 15.
+(2b) Kommt der Präsident seinen Verpflichtungen gemäß Abs. 2a nicht nach, so unterrichtet unverzüglich der Zweite oder Dritte Präsident den Nationalrat. Dieser beschließt mit einfacher Mehrheit binnen vier Wochen über den im Art. 141 Abs. 1 lit. c B-VG vorgesehenen Antrag. Dieser Beschluss ist durch den Hauptausschuss vorzubereiten. Der Präsident hat im Namen des Vertretungskörpers den Antrag beim Verfassungsgerichtshof einzubringen.
+(2c) Fasst der Nationalrat keinen Beschluss gemäß Abs. 2b oder kommt der Präsident seiner Einbringungspflicht gemäß Abs. 2b nicht nach, kann ein Drittel der Abgeordneten einen Antrag gemäß Art. 141 Abs. 1 lit. c B-VG beim Verfassungsgerichtshof stellen.
 (3) Wird ein Beschluß nach Abs. 2 vom Nationalrat gefaßt, so hat dessen Präsident den Antrag namens des Vertretungskörpers beim Verfassungsgerichtshof einzubringen.
 (4) In den Fällen des Abs. 1 Z 4 finden die Vorschriften des § 10 des Unvereinbarkeits- und Transparenz-Gesetzes, Anwendung.
 (5) Nach Einlangen eines Erkenntnisses des Verfassungsgerichtshofes beim Präsidenten des Nationalrates, mit dem der Verlust eines Mandates ausgesprochen wird, hat der Präsident jene Person, die durch das Erkenntnis des Verfassungsgerichtshofes ihres Mandates für verlustig erklärt worden ist, hievon zu verständigen. Der Verlust des Mandates tritt ein mit dem auf die Zustellung des diesen Ausspruch enthaltenden Erkenntnisses des Verfassungsgerichtshofes an den Präsidenten des Nationalrates folgenden Tag. Der Präsident hat in der nächsten Sitzung des Nationalrates das Erkenntnis bekanntzugeben.
 (6) Abs. 5 gilt sinngemäß auch für den Fall, daß der Verfassungsgerichtshof einer Wahlanfechtung stattgegeben hat, weil eine nicht wählbare Person für gewählt erklärt oder einer wählbaren Person die Wählbarkeit zu Unrecht aberkannt worden ist.
 (7) Im Falle des Art. 141 Abs. 2 B-VG verlieren die betroffenen Abgeordneten ihr Mandat erst mit dem Zeitpunkt der Hinterlegung der Wahlscheine der bei der Wiederholungswahl gewählten Abgeordneten in der Parlamentsdirektion.
-(8) Verzichtet ein Abgeordneter auf die weitere Ausübung seines Mandates, so wird dieser Verzicht mit dem Einlangen der Mitteilung der Bundeswahlbehörde hierüber beim Präsidenten des Nationalrates rechtswirksam, sofern in der Verzichtserklärung nicht ein späterer Zeitpunkt angeführt ist.
+(8) Auf die Verfahren gemäß Art. 141 Abs. 1 lit. e B-VG sind die Bestimmungen der Abs. 2, 3 und 5 sinngemäß anzuwenden.
+(9) Richtet sich ein Verfahren gemäß Abs. 1 gegen einen der Präsidenten, darf dieser die Verhandlungen zu den betreffenden Gegenständen der Tagesordnung nicht führen. Die Vertretung des betroffenen Präsidenten richtet sich nach § 15.
+(10) Verzichtet ein Abgeordneter auf die weitere Ausübung seines Mandates, so wird dieser Verzicht mit dem Einlangen der Mitteilung der Bundeswahlbehörde hierüber beim Präsidenten des Nationalrates rechtswirksam, sofern in der Verzichtserklärung nicht ein späterer Zeitpunkt angeführt ist.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12008309","since":"1975-10-01"} -->
@@ -78,7 +83,7 @@ language_status: "official"
 (4) Die Ergebnisse der Konstituierung eines Klubs sowie Veränderungen derselben sind dem Präsidenten unverzüglich schriftlich mitzuteilen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40166710","since":"2015-01-01","amended_by":"BGBl. I Nr. 99/2014"} -->
+<!-- {"label":"§ 8","id":"NOR40180907","since":"2017-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
 
 **§ 8**
 (1) Die Präsidenten und die Obmänner der Klubs bilden die Präsidialkonferenz. Die Obmänner der Klubs können sich vertreten lassen.
@@ -87,8 +92,7 @@ language_status: "official"
 - 1. die Erlassung der Hausordnung (§ 14 Abs. 1),
 - 2. die Anwendung des Shapley’schen Verfahrens (§ 32 Abs. 2),
 - 3. die Erstellung einer Liste von Personen zur Wahl des Verfahrensrichters, des Verfahrensanwalts bzw. deren Stellvertreter gemäß § 7 Abs. 1 der Anlage 1: „Verfahrensordnung für parlamentarische Untersuchungsausschüsse“ (VO-UA),
-- 4. die Vorschläge an den Geschäftsordnungsausschuss zur Wahl des Verfahrensrichters, des Verfahrensanwalts bzw. deren Stellvertreter gemäß § 7 Abs. 2 VO-UA sowie
-- 5. die Festlegung des Ablaufs einer Enquete gemäß § 98b.
+- 4. die Vorschläge an den Geschäftsordnungsausschuss zur Wahl des Verfahrensrichters, des Verfahrensanwalts bzw. deren Stellvertreter gemäß § 7 Abs. 2 VO-UA.
 (4) Ebenso bedürfen die Verfügungen des Präsidenten hinsichtlich
 - 1. der Liste der Abgeordneten (§ 14 Abs. 7),
 - 2. der Anzahl der Verlangen gemäß § 28b Abs. 4 und § 31c Abs. 13,

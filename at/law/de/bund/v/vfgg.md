@@ -246,7 +246,7 @@ Wird eine der in den Z 1 und 2 genannten Tätigkeiten nach erfolgter Bestellung 
 § 18. Schriftsätze, die den Anforderungen der §§ 15, 17, 57 Abs. 2 letzter Satz, § 57a Abs. 3 und 4, § 62 Abs. 3 letzter Satz und § 62a Abs. 3 und 4 oder anderen durch dieses Gesetz aufgestellten Formerfordernissen nicht entsprechen, sind, sofern die Mängel voraussichtlich zu beheben sind, vom Referenten dem Einbringer zur Verbesserung innerhalb einer Frist zurückzustellen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40166289","since":"2015-01-01","amended_by":"BGBl. I Nr. 92/2014"} -->
+<!-- {"label":"§ 19","id":"NOR40180909","since":"2017-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
 
 § 19. (1) Die Erkenntnisse des Verfassungsgerichtshofes werden mit Ausnahme der Erkenntnisse nach § 10, § 36d, § 92 und § 93 in Verbindung mit § 92 nach einer öffentlichen mündlichen Verhandlung geschöpft, zu der der Antragsteller, die Gegenpartei und die etwa sonst Beteiligten zu laden sind.
 (2) Die Erkenntnisse werden im Namen der Republik verkündet und ausgefertigt.
@@ -260,7 +260,7 @@ Wird eine der in den Z 1 und 2 genannten Tätigkeiten nach erfolgter Bestellung 
   - e) Mangels der Legitimation;
 - 3. die Einstellung des Verfahrens wegen Zurücknahme des Antrages oder wegen Klaglosstellung (§ 86);
 - 4. die Entscheidung in Rechtsachen (Anm.: richtig: Rechtssachen), in denen die Rechtsfrage durch die bisherige Rechtsprechung des Verfassungsgerichtshofes bereits genügend klargestellt ist.
-(4) Der Verfassungsgerichtshof kann von einer mündlichen Verhandlung absehen, wenn die Schriftsätze der Parteien des verfassungsgerichtlichen Verfahrens und die dem Verfassungsgerichtshof vorgelegten Akten erkennen lassen, dass die mündliche Erörterung eine weitere Klärung der Rechtssache nicht erwarten lässt.
+(4) Der Verfassungsgerichtshof kann von einer mündlichen Verhandlung absehen, wenn die Schriftsätze der Parteien des verfassungsgerichtlichen Verfahrens und die dem Verfassungsgerichtshof vorgelegten Akten erkennen lassen, dass die mündliche Erörterung eine weitere Klärung der Rechtssache nicht erwarten lässt. Dies gilt nicht bei Anträgen auf Mandatsverlust gemäß Art. 141 Abs. 1 lit. c B-VG.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 92/2014)
 
 ## § 19a
@@ -302,12 +302,12 @@ Wird eine der in den Z 1 und 2 genannten Tätigkeiten nach erfolgter Bestellung 
 § 23. Das Ausbleiben der Geladenen steht der Verhandlung und Entscheidung nicht entgegen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40166680","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
+<!-- {"label":"§ 24","id":"NOR40180910","since":"2017-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
 
 § 24. (1) Die Parteien können unbeschadet des § 17 Abs. 2 ihre Sache vor dem Verfassungsgerichtshof selbst führen oder sich durch einen Rechtsanwalt vertreten lassen.
 (2) Der Bund, die Länder, die Gemeinden und die Gemeindeverbände, die Stiftungen, Fonds und Anstalten, die von Organen dieser Körperschaften oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von diesen Körperschaften bestellt sind, und die sonstigen Selbstverwaltungskörperschaften sowie deren Behörden werden durch ihre vertretungsbefugten oder bevollmächtigten Organe vertreten.
 (3) Mit der Vertretung des Bundes, der Länder und der Stiftungen, Fonds und Anstalten, die von Organen des Bundes oder der Länder oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen dieser Körperschaften bestellt sind, sowie deren Behörden kann auch die Finanzprokuratur, mit der Vertretung der Länder, der Gemeinden und Gemeindeverbände und der Stiftungen, Fonds und Anstalten, die von Organen dieser Körperschaften oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen dieser Körperschaften bestellt sind, sowie deren Behörden können auch Organe der sachlich in Betracht kommenden Bundesministerien betraut werden. Die Finanzprokuratur und die Organe der Bundesministerien dürfen jedoch die Vertretung eines anderen Rechtsträgers als des Bundes nur übernehmen, wenn weder eine Bundesbehörde noch der Bund selbst am Verfahren beteiligt ist und bei der Vertretung von Behörden der sachlich in Betracht kommende Bundesminister, sonst der Bundesminister für Finanzen zustimmt.
-(4) In Anträgen gemäß den §§ 56c bis 56h und in Anträgen gemäß § 62, die von Mitgliedern des Nationalrates, des Bundesrates oder eines Landtages gestellt und nicht von einem bevollmächtigten Rechtsanwalt eingebracht werden, haben die Antragsteller einen oder mehrere Bevollmächtigte namhaft zu machen. Wird ein solcher nicht ausdrücklich namhaft gemacht, so gilt der erstangeführte Antragsteller als Bevollmächtigter.
+(4) In Anträgen gemäß den §§ 56c bis 56h und in Anträgen gemäß § 62 und § 71, die von Mitgliedern des Nationalrates, des Bundesrates oder eines Landtages gestellt und nicht von einem bevollmächtigten Rechtsanwalt eingebracht werden, haben die Antragsteller einen oder mehrere Bevollmächtigte namhaft zu machen. Wird ein solcher nicht ausdrücklich namhaft gemacht, so gilt der erstangeführte Antragsteller als Bevollmächtigter.
 (5) Die Vertretung durch einen Rechtsanwalt oder durch die Finanzprokuratur schließt nicht aus, dass auch die Parteien selbst erscheinen und im eigenen Namen Erklärungen abgeben.
 (6) Die für die Parteien auftretenden Organe und Vertreter haben ihre Bevollmächtigung nachzuweisen.
 (7) Durch Verordnung der Bundesregierung wird bestimmt, ob und für welche in den Abs. 1 und 3 bezeichneten Vertreter das Tragen von Amtskleidern bei den Verhandlungen des Verfassungsgerichtshofes vorgeschrieben oder für zulässig erklärt wird.
@@ -857,15 +857,17 @@ beträgt sechs Wochen. Sie beginnt mit dem Zeitpunkt, in dem der Betroffene Kenn
 (5) In den Fällen der Abs. 1 bis 3 ist das Erkenntnis des Verfassungsgerichtshofes dem Vorsitzenden des betreffenden Vertretungskörpers (der gesetzlichen beruflichen Vertretung selbst) unverzüglich zuzustellen. Jene Personen, deren Wahl durch das Erkenntnis als aufgehoben oder als nichtig erklärt anzusehen ist, haben von dem dieser Zustellung folgenden Tag an den Beratungen des betreffenden Vertretungskörpers fernzubleiben und sich der Führung der Geschäfte in der Landesregierung (im Gemeindevorstand, in der gesetzlichen beruflichen Vertretung) zu enthalten. Ist jedoch auf Grund des aufhebenden Erkenntnisses des Verfassungsgerichtshofes die teilweise oder gänzliche Wiederholung der Wahl zu einem allgemeinen Vertretungskörper, zum Europäischen Parlament oder zu einem satzungsgebenden Organ (Vertretungskörper) einer gesetzlichen beruflichen Vertretung erforderlich, so verlieren die betroffenen Mitglieder dieses Vertretungskörpers ihr Mandat erst im Zeitpunkt der Übernahme desselben durch die in der Wiederholungswahl gewählten Mitglieder.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40147895","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 71","id":"NOR40180911","since":"2017-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
 
-§ 71. (1) Die allgemeinen Vertretungskörper können jederzeit beim Verfassungsgerichtshof den Antrag stellen, ein Mitglied des Vertretungskörpers aus einem gesetzlich vorgesehenen Grund seines Mandates für verlustig zu erklären. Dies gilt entsprechend für die Gemeinderäte gegenüber den Mitgliedern des Gemeindevorstandes hinsichtlich dieser Funktion und für die in den Wahlordnungen der gesetzlichen beruflichen Vertretungen hiezu bestimmten Organe gegenüber den satzungsgebenden Organen (Vertretungskörpern) einer gesetzlichen beruflichen Vertretung. Wird ein solcher Beschluss von einem dieser Vertretungskörper gefasst, so hat dessen Vorsitzender, wenn es sich aber um ihn selbst handelt, sein Stellvertreter den Antrag namens des Vertretungskörpers beim Verfassungsgerichtshof einzubringen.
+§ 71. (1) Die allgemeinen Vertretungskörper oder – sofern in den das Verfahren des jeweiligen Vertretungskörpers regelnden Rechtsvorschriften vorgesehen – der Vorsitzende oder ein Drittel der Mitglieder des Vertretungskörpers können beim Verfassungsgerichtshof den Antrag stellen, ein Mitglied des Vertretungskörpers aus einem gesetzlich vorgesehenen Grund seines Mandates für verlustig zu erklären. Dies gilt entsprechend für die Gemeinderäte gegenüber den Mitgliedern des Gemeindevorstandes hinsichtlich dieser Funktion und für die in den Wahlordnungen der gesetzlichen beruflichen Vertretungen hiezu bestimmten Organe gegenüber den satzungsgebenden Organen (Vertretungskörpern) einer gesetzlichen beruflichen Vertretung. Wird ein solcher Beschluss von einem dieser Vertretungskörper gefasst, so hat dessen Vorsitzender, wenn es sich aber um ihn selbst handelt, sein Stellvertreter den Antrag namens des Vertretungskörpers beim Verfassungsgerichtshof einzubringen.
 (2) Tritt der Verlust der Wählbarkeit infolge strafgerichtlicher Verurteilung ein, ist der Verfassungsgerichtshof an das rechtskräftige Strafurteil gebunden.
 (3) Auf das Verfahren finden die Bestimmungen über Wahlanfechtungen sinngemäß Anwendung. Zur öffentlichen mündlichen Verhandlung ist auch diejenige Person, die ihres Mandates verlustig erklärt werden soll, zu laden.
 (4) Die Abs. 1 bis 3 sind sinngemäß anzuwenden, wenn der Antrag auf Mandatsverlust gemäß den §§ 9 und 10 des Unvereinbarkeits- und Transparenz-Gesetzes – Unv-Transparenz-G, BGBl. Nr. 330/1983, gestellt wird.
+(5) Stellt der Vorsitzende eines Vertretungskörpers einen Antrag auf Mandatsverlust, ist dieser vom Vorsitzenden zu unterzeichnen.
+(6) Die Abs. 1 bis 3 sind auf Anträge auf Amtsverlust gemäß Art. 141 Abs. 1 lit. d, e und f BVG sinngemäß anzuwenden.
 
 ## § 71a
-<!-- {"label":"§ 71a","id":"NOR40166300","since":"2014-12-17","amended_by":"BGBl. I Nr. 92/2014"} -->
+<!-- {"label":"§ 71a","id":"NOR40189031","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 § 71a. (1) Die Anfechtung eines Bescheides oder einer Entscheidung einer Verwaltungsbehörde oder eines Erkenntnisses oder Beschlusses eines Verwaltungsgerichtes, mit dem bzw. mit der der Verlust des Mandates in einem allgemeinen Vertretungskörper, der Funktion in einem Gemeindevorstand oder in einem satzungsgebenden Organ (Vertretungskörper) einer gesetzlichen beruflichen Vertretung ausgesprochen wird, ist binnen sechs Wochen nach seiner bzw. ihrer Zustellung einzubringen.
 (2) In dem Verfahren vor dem Verfassungsgerichtshof hat auch der Vertretungskörper (die gesetzliche berufliche Vertretung) Parteistellung.
@@ -936,7 +938,7 @@ beträgt sechs Wochen. Sie beginnt mit dem Zeitpunkt, in dem der Betroffene Kenn
 § 81. Auf das Verfahren über die gemäß den Art. 142 und 143 B-VG erhobenen Anklagen ist, soweit in diesem Gesetz nicht anderes bestimmt ist, die Strafprozeßordnung 1975 – StPO, BGBl. Nr. 631/1975, sinngemäß anzuwenden.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40166687","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
+<!-- {"label":"§ 82","id":"NOR40189032","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 **L. Bei Beschwerden wegen Verletzung in verfassungsgesetzlich gewährleisteten Rechten oder Verletzung in Rechten wegen Anwendung einer gesetzwidrigen Verordnung, einer gesetzwidrigen Kundmachung über die Wiederverlautbarung eines Gesetzes (Staatsvertrages), eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages (Art. 144 B-VG)**
 § 82. (1) Die Frist zur Erhebung einer Beschwerde gegen ein Erkenntnis eines Verwaltungsgerichtes gemäß Art. 144 B-VG (Beschwerdefrist) beträgt sechs Wochen. Sie beginnt mit dem Tag der Zustellung des Erkenntnisses.
