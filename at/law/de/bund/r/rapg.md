@@ -18,18 +18,18 @@ language_status: "official"
 § 1. Die Rechtsanwaltsprüfung soll die für die Ausübung des Rechtsanwaltsberufs notwendigen Fähigkeiten und Kenntnisse des Prüfungswerbers, im besonderen seine Gewandtheit bei der Einleitung und Besorgung der einem Rechtsanwalt übertragenen öffentlichen und privaten Angelegenheiten sowie seine Eignung zur Abfassung von Rechtsurkunden und Rechtsgutachten sowie zum geordneten schriftlichen und mündlichen Vortrag einer Rechts- und Sachlage nachweisen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40124544","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40180959","since":"2017-01-01","amended_by":"BGBl. I Nr. 39/2016"} -->
 
-§ 2. (1) Die Rechtsanwaltsprüfung kann nach Abschluss eines Studiums des österreichischen Rechts (§ 3 RAO) und einer praktischen Verwendung im Ausmaß von drei Jahren, hievon mindestens fünf Monate bei Gericht oder einer Staatsanwaltschaft und mindestens zwei Jahre bei einem Rechtsanwalt, abgelegt werden.
+§ 2. (1) Die Rechtsanwaltsprüfung kann nach Abschluss eines Studiums des österreichischen Rechts (§ 3 RAO) und einer praktischen Verwendung im Ausmaß von drei Jahren, hievon mindestens sieben Monate bei Gericht oder einer Staatsanwaltschaft und mindestens zwei Jahre bei einem Rechtsanwalt, abgelegt werden.
 (2) Voraussetzung für die Ablegung der Rechtsanwaltsprüfung ist überdies die Teilnahme an den für Rechtsanwaltsanwärter verbindlichen Ausbildungsveranstaltungen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12033857","since":"1986-07-01"} -->
+<!-- {"label":"§ 3","id":"NOR40190435","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 3. Die Rechtsanwaltsprüfung ist vor einem Senat der Rechtsanwaltsprüfungskommission abzulegen. Die Rechtsanwaltsprüfungskommissionen bestehen bei den Oberlandesgerichten für den jeweiligen Oberlandesgerichtssprengel. Ihr gehören an der Präsident des Oberlandesgerichts als Präses, der Vizepräsident des Oberlandesgerichts als sein Stellvertreter und als weitere Mitglieder (Prüfungskommissäre) die erforderliche, durch den Präses im Einvernehmen mit den beteiligten Rechtsanwaltskammern zu bestimmende Anzahl von Richtern und die gleiche Anzahl von Rechtsanwälten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40154453","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
+<!-- {"label":"§ 4","id":"NOR40190335","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 4. Die Prüfungskommissäre aus dem Kreis der Rechtsanwälte werden von den Plenarversammlungen der beteiligten Rechtsanwaltskammern entsprechend dem Verhältnis ihrer Mitgliederzahl für jeweils vier Jahre gewählt. Die Prüfungskommissäre aus dem Kreis der Richter werden vom Präsidenten des Oberlandesgerichts im Einvernehmen mit den beteiligten Rechtsanwaltskammern für den gleichen Zeitraum bestellt.
 
@@ -65,7 +65,7 @@ language_status: "official"
 § 10. Umstände, die geeignet sind, die Unbefangenheit eines Mitgliedes des Prüfungssenats dem Prüfungswerber gegenüber in Zweifel zu ziehen, sowie eine Verhinderung aus anderen Gründen haben diese und der Prüfungswerber unverzüglich dem Präses anzuzeigen. Der Präses hat in begründeten Fällen den in der alphabetischen Reihenfolge nächsten Prüfungskommissär zu bestimmen. Ist der Präses selbst betroffen, so hat er sich durch seinen Stellvertreter vertreten zu lassen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12033864","since":"1986-07-01"} -->
+<!-- {"label":"§ 11","id":"NOR40190336","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 11. Der Prüfungssenat besteht aus vier Mitgliedern, davon zwei aus dem Kreis der Richter und zwei aus dem Kreis der Rechtsanwälte; den Vorsitz führt der Präses oder sein Stellvertreter, bei deren Verhinderung der an Lebensjahren älteste Prüfungskommissär aus dem Kreis der Richter.
 
@@ -77,7 +77,7 @@ language_status: "official"
 (3) Bei den mündlichen Prüfungen sind die Mitglieder des Prüfungssenats berechtigt, Fragen auch aus den von ihnen nicht übernommenen Prüfungsgegenständen zu stellen, sofern sie mit ihrem Prüfungsgegenstand in Zusammenhang stehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12036533","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
+<!-- {"label":"§ 13","id":"NOR40190337","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 13. Bei der schriftlichen Prüfung hat der Prüfungswerber auszuarbeiten:
 - 1. im Zivilrecht auf Grund einer schriftlichen Information Klage, Klagebeantwortung und Entscheidung oder Antrag, allfällige Gegenäußerung und Entscheidung im außerstreitigen Verfahren oder an Hand von Gerichtsakten eine Rechtsmittelschrift gegen eine Entscheidung erster Instanz,
@@ -141,7 +141,7 @@ language_status: "official"
 § 23. Das gemäß § 1 zu beurteilende Prüfungsergebnis lautet „bestanden“ oder „nicht bestanden“. Zeigt der Prüfungswerber Kenntnisse und Fähigkeiten, die den Zweck der Ausbildung beträchtlich oder außergewöhnlich übersteigen, so ist das Ergebnis mit „sehr gut“ beziehungsweise mit „ausgezeichnet“ zu bewerten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40058259","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 24","id":"NOR40190456","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 24. Der Prüfungssenat entscheidet mit Stimmenmehrheit. Die Rechtsanwälte stimmen (der Jüngere vor dem Älteren) vor den Richtern; der Vorsitzende stimmt als letzter ab. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag.
 
