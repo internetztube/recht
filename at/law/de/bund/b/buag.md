@@ -353,7 +353,7 @@ Die Summe der Zahl der Monatsentgelte aus zwei- oder mehrmaliger Geltendmachung 
 (5) Zur Durchführung der Winterfeiertagsregelung hat die Urlaubs- und Abfertigungskasse einen eigenen Sachbereich einzurichten. Als Geschäftsjahr gilt in diesem Sachbereich jeweils der Zeitraum von 1. April bis 31. März.
 
 ## § 13l
-<!-- {"label":"§ 13l","id":"NOR40173982","since":"2015-08-14","amended_by":"BGBl. I Nr. 113/2015"} -->
+<!-- {"label":"§ 13l","id":"NOR40173981","since":"2017-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
 
 **Abschnitt IIIb**
 **Überbrückungsgeld**
@@ -521,7 +521,7 @@ zu fördern.
 (4) Die Urlaubs- und Abfertigungskasse hat der Betrieblichen Vorsorgekasse nach § 33b von den eingehobenen Zuschlägen nach Abs. 3 binnen zwei Wochen nach deren Fälligkeit die Abfertigungsbeiträge zu überweisen.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR40173984","since":"2015-08-14","amended_by":"BGBl. I Nr. 113/2015"} -->
+<!-- {"label":"§ 21a","id":"NOR40185925","since":"2017-01-01","amended_by":"BGBl. I Nr. 72/2016"} -->
 
 **Zuschlagsentrichtung**
 § 21a. (1) Der Arbeitgeber hat für jeden Arbeitnehmer die gemäß § 21 festgesetzten Zuschläge nach Maßgabe der Abs. 2 bis 8 bargeldlos zu entrichten.
@@ -531,7 +531,7 @@ zu fördern.
   - a) ab 1. Jänner 2014 der um 22%,
   - b) ab 1. Jänner 2015 der um 20%,
 - 2. für den Sachbereich der Abfertigungsregelung betrifft, der um 20%
-erhöhte kollektivvertragliche Stundenlohn zu Grunde zu legen, der sich für den einzelnen Arbeitnehmer auf Grund der gesetzlichen oder vertraglich vereinbarten wöchentlichen Arbeitszeit für die Arbeitsstunde ergibt. Besteht keine kollektivvertragliche Regelung des Stundenlohnes, gilt der vereinbarte Stundenlohn als Berechnungsbasis.
+erhöhte kollektivvertragliche Stundenlohn zu Grunde zu legen, der sich für den einzelnen Arbeitnehmer auf Grund der gesetzlichen oder vertraglich vereinbarten wöchentlichen Arbeitszeit für die Arbeitsstunde ergibt. Für die Berechnung des für Lehrlinge für den Sachbereich der Urlaubsregelung zu leistenden Zuschlags ist der kollektivvertragliche Stundenlohn zu Grunde zu legen, der sich für den einzelnen Lehrling auf Grund der gesetzlichen oder vertraglich vereinbarten wöchentlichen Arbeitszeit für die Arbeitsstunde ergibt. Besteht keine kollektivvertragliche Regelung des Stundenlohnes, gilt der vereinbarte Stundenlohn als Berechnungsbasis.
 (4) Unterschreitet die vereinbarte Wochenarbeitszeit im Durchschnitt die gesetzliche Normalarbeitszeit oder eine durch Normen der kollektiven Rechtsgestaltung festgelegte kürzere Normalarbeitszeit (Teilzeitvereinbarung), so ist der gemäß Abs. 3 erhöhte kollektivvertragliche Stundenlohn mit der Anzahl der für den Arbeitnehmer auf Grund der Vereinbarung geltenden wöchentlichen Arbeitsstunden zu multiplizieren und das Produkt durch die Anzahl der für die übrigen Arbeitnehmer des Betriebes geltenden regelmäßigen wöchentlichen Arbeitsstunden zu dividieren.
 (5) War der Arbeitnehmer in einer Anwartschaftswoche im Akkord oder Leistungslohn (§ 96 Abs. 1 Z 4 des Arbeitsverfassungsgesetzes) beschäftigt, so ist der Berechnung des Zuschlages für den Sachbereich der Urlaubsregelung, sofern durch Kollektivvertrag nicht anderes bestimmt wird, die Bestimmung des Abs. 3 zugrunde zu legen. Abs. 2 letzter Satz ist anzuwenden.
 (6) Der Zuschlag nach Abs. 5 ist auch für die Dauer des Krankenstandes eines Arbeitnehmers zu entrichten (§ 5 lit. c), sofern der Arbeitnehmer in der dem Krankenstand vorausgehenden Anwartschaftswoche mehr als die Hälfte der gesetzlichen oder vertraglich vereinbarten Arbeitszeit im Akkord beschäftigt war.
@@ -647,6 +647,17 @@ erhöhte kollektivvertragliche Stundenlohn zu Grunde zu legen, der sich für den
 § 26. (1) Dem Arbeitgeber sind von der Urlaubs- und Abfertigungskasse die im Zusammenhang mit der Urlaubsgewährung auf das Urlaubsentgelt entfallenden Sozialversicherungsbeiträge und lohnabhängigen gesetzlichen Abgaben und Beiträge (Nebenleistungen) zu vergüten. Die Auszahlung dieser Nebenleistungen, die bei gleichzeitiger Überweisung mit dem Urlaubsentgelt getrennt auszuweisen sind, hat zur Voraussetzung, dass der Arbeitgeber alle fälligen Zuschläge entrichtet hat. Der Gesamtbetrag der zu vergütenden Nebenleistungen ist auf Antrag der zuständigen kollektivvertragsfähigen Körperschaften der Arbeitnehmer und Arbeitgeber durch Verordnung des Bundesministers für Arbeit, Soziales und Konsumentenschutz festzusetzen.
 (2) Im Falle der Rückzahlung eines Urlaubsentgeltes gemäß § 8 Abs. 6 und 7 hat der Arbeitgeber gleichzeitig auch die darauf entfallenden und von der Urlaubs- und Abfertigungskasse erhaltenen Nebenleistungen rückzuerstatten.
 
+## § 27
+<!-- {"label":"§ 27","id":"NOR40185937","since":"2017-01-01","amended_by":"BGBl. I Nr. 72/2016"} -->
+
+**Einbeziehung ins System der Urlaubs- und Abfertigungskasse bei Nichteinhaltung der Meldepflicht**
+§ 27. (1) Verletzt der Arbeitgeber die Meldepflicht nach § 22 mindestens drei Zuschlagszeiträume hindurch, erfolgt die Einbeziehung in das System der Urlaubs- und Abfertigungskasse nach Maßgabe der Abs. 2 bis 6. Der Arbeitgeber ist zur Entrichtung der Zuschlagsleistungen gemäß §§ 13k, 13o und 21a ab dem Zeitpunkt der Einbeziehung verpflichtet. Im Übrigen gelten § 25 Abs. 2 bis 8, § 25a und § 28. Die Urlaubs- und Abfertigungskasse hat den Arbeitgeber schriftlich über die einzubeziehenden Arbeitnehmer, deren Beschäftigungszeiten sowie den Zeitpunkt der Einbeziehung zu informieren (Einbeziehungsinformation). Ab dem Zeitpunkt der Zustellung der Einbeziehungsinformation an den Arbeitgeber (Erfassungszeitpunkt) richtet sich die Verpflichtung zur Zuschlagsleistung nach § 25. Die Zustellung gilt als am dritten Werktag nach der Übergabe an das Zustellorgan bewirkt. Im Zweifel hat die Urlaubs- und Abfertigungskasse die Tatsache und den Zeitpunkt der Zustellung festzustellen.
+(2) Für den Sachbereich der Urlaubsregelung erfolgt die Einbeziehung der Arbeitnehmer in das System der Urlaubs- und Abfertigungskasse mit dem dem Erfassungszeitpunkt zweitvorangegangenen Kalenderjahr (Einbeziehungszeitpunkt), sofern das Arbeitsverhältnis bereits begründet war, sonst mit Beginn des Arbeitsverhältnisses. Binnen vier Wochen ab Zustellung der Einbeziehungsinformation kann der Arbeitgeber an den Arbeitnehmer tatsächlich geleistetes Urlaubsentgelt sowie Urlaubszuschuss für den im Zeitraum ab dem Einbeziehungszeitpunkt bis zum Erfassungszeitpunkt gebührenden Urlaub durch Vorlage entsprechender Unterlagen der Urlaubs- und Abfertigungskasse nachweisen. Die Urlaubs- und Abfertigungskasse kann bereits in der Einbeziehungsinformation die Vorlage entsprechender Unterlagen verlangen. Die Urlaubs- und Abfertigungskasse hat die nachgewiesenen Leistungen auf die offenen Zuschläge anzurechnen, sofern der Nachweis in der im zweiten Satz genannten Frist erfolgt. Bei der Berechnung der anzurechnenden Leistungen und der zu leistenden Zuschläge sind die Zuschläge gemäß § 21a Abs. 2 zweiter Satz und die Nebenleistungen zu berücksichtigen. Die durch die Urlaubs- und Abfertigungskasse errechneten Zuschläge sind dem Arbeitgeber vorzuschreiben und sofort fällig. Das tatsächlich geleistete Urlaubsentgelt und der Urlaubszuschuss sind auf den Urlaubsanspruch des Arbeitnehmers und dessen Urlaubsanwartschaften anzurechnen. Die Urlaubs- und Abfertigungskasse hat den Arbeitnehmer schriftlich über den gegenüber der Urlaubs- und Abfertigungskasse bestehenden Urlaubsanspruch und die Urlaubsanwartschaften zu informieren.
+(3) Für den Sachbereich der Abfertigungsregelung erfolgt die Einbeziehung gemäß Abs. 2 erster Satz. Für Arbeitnehmer, die Abschnitt III unterliegen, gilt § 13b Abs. 7. Beiträge, die der Arbeitgeber von Arbeitnehmern, die § 33a unterliegen, gemäß § 6 BMSVG in die Betriebliche Vorsorgekasse ab dem Einbeziehungszeitpunkt bis zum Erfassungszeitpunkt tatsächlich geleistet hat, sind auf die ausstehenden Zuschläge anzurechnen. Abs. 2 zweiter bis siebenter Satz ist sinngemäß anzuwenden.
+(4) Für den Sachbereich der Winterfeiertagsregelung erfolgt die Einbeziehung mit Beginn des Kalenderjahres, in dem die Einbeziehungsinformation zugestellt wird, sofern das Arbeitsverhältnis bereits begründet war, sonst mit Beginn des Arbeitsverhältnisses.
+(5) Für den Sachbereich des Überbrückungsgeldes erfolgt die Einbeziehung mit 1. Jänner 2014, sofern das Arbeitsverhältnis bereits begründet war, sonst mit Beginn des Arbeitsverhältnisses. Die Einbeziehung darf nicht länger als sieben Jahre vor dem Zeitpunkt der Zustellung der Einbeziehungsinformation erfolgen.
+(6) Im selben Arbeitsverhältnis zurückgelegte (Vor)dienstzeiten sind für die Ermittlung der Höhe des Urlaubsanspruchs gemäß § 4 Abs. 1 anzurechnen. Der vom Arbeitgeber für vor dem Einbeziehungszeitpunkt zurückgelegte (Vor)dienstzeiten zu entrichtende Zuschlag ist durch Vorstandsbeschluss festzusetzen. § 4a ist nicht anzuwenden.
+
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40040296","since":"1987-10-01","amended_by":"BGBl. Nr. 618/1987"} -->
 
@@ -703,18 +714,18 @@ Die Urlaubs- und Abfertigungskasse gilt für die in Z 1 bis 4 genannten Daten al
 (2) Zum Zweck der Kontrolle von Baustellen sind die Abgabenbehörden des Bundes und die Krankenversicherungsträger berechtigt, in die Baustellendatenbank auf automationsunterstütztem Weg Einsicht zu nehmen. Diese Einsichtsberechtigung kommt auch der Allgemeinen Unfallversicherungsanstalt zum Zwecke der Prävention von Arbeitsunfällen zu.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40166373","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
+<!-- {"label":"§ 32","id":"NOR40185933","since":"2017-01-01","amended_by":"BGBl. I Nr. 72/2016"} -->
 
 **Strafbestimmungen**
 § 32. (1) Wer
-- 1. als Arbeitgeber den ihm gemäß § 22 obliegenden Meldeverpflichtungen gegenüber der Urlaubs- und Abfertigungskasse nicht oder nicht rechtzeitig nachkommt oder wissentlich unwahre Angaben macht,
-- 2. als Arbeitgeber oder Auftraggeber oder Beschäftiger den ihm gemäß § 23b obliegenden Auskunftspflichten gegenüber der Urlaubs- und Abfertigungskasse nicht nachkommt oder wissentlich unwahre Angaben macht,
-- 3. als Arbeitgeber oder als in § 33g Abs. 1 Z 3 bezeichneter Beauftragter oder als Beschäftiger gemäß § 33d Abs. 1 den ihm gemäß § 33g obliegenden Meldeverpflichtungen nicht oder nicht rechtzeitig nachkommt oder wissentlich unwahre Angaben macht,
+- 1. als Arbeitgeber den ihm gemäß § 22 obliegenden Meldeverpflichtungen gegenüber der Urlaubs- und Abfertigungskasse nicht oder nicht rechtzeitig nachkommt oder vorsätzlich unrichtige Angaben macht,
+- 2. als Arbeitgeber oder Auftraggeber oder Beschäftiger den ihm gemäß § 23b obliegenden Auskunftspflichten gegenüber der Urlaubs- und Abfertigungskasse nicht nachkommt oder vorsätzlich unrichtige Angaben macht,
+- 3. als Arbeitgeber oder als in § 33g Abs. 1 Z 3 bezeichneter Beauftragter oder als Beschäftiger gemäß § 33d Abs. 1 den ihm gemäß § 33g obliegenden Meldeverpflichtungen nicht oder nicht rechtzeitig nachkommt oder vorsätzlich unrichtige Angaben macht,
 - 4. als Arbeitgeber oder als Vertreter im Sinne des § 25a Abs. 7 der ihm zukommenden Verpflichtung zur Abfuhr der Zuschläge nach § 21a nicht nachkommt,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung, und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 500 Euro bis 5 000 Euro, im Wiederholungsfall von 1 000 Euro bis 10 000 Euro zu bestrafen. Zuwiderhandlungen gegen die durch Z 1 und 3 erfassten Verpflichtungen sind hinsichtlich jedes davon betroffenen Arbeitnehmers gesondert als Verwaltungsübertretung zu bestrafen.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung, und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 1 000 Euro bis 10 000 Euro, im Wiederholungsfall von 2 000 Euro bis 20 000 Euro zu bestrafen. Zuwiderhandlungen gegen die durch Z 1 und 3 erfassten Verpflichtungen sind hinsichtlich jedes davon betroffenen Arbeitnehmers gesondert als Verwaltungsübertretung zu bestrafen.
 (2) Wer
 - 1. als Arbeitgeber oder als Beschäftiger gemäß § 33d Abs. 1 den ihm gemäß § 23 obliegenden Verpflichtungen zur Gewährung der Einsicht in die Lohnaufzeichnungen und sonstigen Unterlagen gemäß § 23 gegenüber der Urlaubs- und Abfertigungskasse nicht nachkommt,
-- 2. als Arbeitgeber oder als in § 23a Abs. 3 bezeichneter Bevollmächtigter oder als Beschäftiger gemäß § 33d Abs. 1 den ihm gemäß § 23a obliegenden Auskunftspflichten oder Verpflichtungen zur Gewährung der Einsicht in die erforderlichen Unterlagen gegenüber der Urlaubs- und Abfertigungskasse nicht nachkommt oder wissentlich unwahre Angaben macht,
+- 2. als Arbeitgeber oder als in § 23a Abs. 3 bezeichneter Bevollmächtigter oder als Beschäftiger gemäß § 33d Abs. 1 den ihm gemäß § 23a obliegenden Auskunftspflichten oder Verpflichtungen zur Gewährung der Einsicht in die erforderlichen Unterlagen gegenüber der Urlaubs- und Abfertigungskasse nicht nachkommt oder vorsätzlich unrichtige Angaben macht,
 - 3. entgegen § 23a das Betreten der Baustelle oder der Aufenthaltsräume der Arbeitnehmer verweigert oder die Kontrolle sonst erschwert oder behindert,
 begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung, und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 1 000 Euro bis 10 000 Euro, im Wiederholungsfall von 2 000 Euro bis 20 000 Euro zu bestrafen. Zuwiderhandlungen gegen die durch Z 1 erfassten Verpflichtungen sind hinsichtlich jedes davon betroffenen Arbeitnehmers gesondert als Verwaltungsübertretung zu bestrafen.
 (3) Verwaltungsübertretungen nach Abs. 1 und 2 sind auch dann strafbar, wenn sie nicht im Inland begangen wurden. In diesem Fall gelten sie als an jenem Ort begangen, an dem sie festgestellt werden.
