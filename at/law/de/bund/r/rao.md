@@ -54,11 +54,11 @@ language_status: "official"
 (2) Die Bezeichnung des Rechtsanwaltsunternehmens, das in Form einer Rechtsanwalts-Partnerschaft oder einer Gesellschaft mit beschränkter Haftung fortgesetzt wird, darf – jedoch nur mit einem die neue Rechtsform andeutenden Zusatz – weitergeführt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40177132","since":"2016-01-01","amended_by":"BGBl. I Nr. 156/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40180952","since":"2017-01-01","amended_by":"BGBl. I Nr. 39/2016"} -->
 
 **§. 2.**
 (1) Die zur Ausübung der Rechtsanwaltschaft erforderliche praktische Verwendung hat in der rechtsberuflichen Tätigkeit bei Gericht oder einer Staatsanwaltschaft und bei einem Rechtsanwalt zu bestehen; sie kann außerdem in der rechtsberuflichen Tätigkeit bei einem Notar oder, wenn die Tätigkeit für die Ausübung der Rechtsanwaltschaft dienlich ist, bei einer Verwaltungsbehörde, an einer Hochschule oder bei einem Wirtschaftsprüfer oder Steuerberater bestehen. Die Tätigkeit bei der Finanzprokuratur ist der bei einem Rechtsanwalt gleichzuhalten. Die praktische Verwendung bei einem Rechtsanwalt ist nur anrechenbar, soweit diese Tätigkeit hauptberuflich und ohne Beeinträchtigung durch eine andere berufliche Tätigkeit ausgeübt wird; anrechenbar sind insoweit auch Zeiten des gesetzlichen Urlaubs oder der Verhinderung wegen Krankheit, Unfalls oder eines Beschäftigungsverbots nach dem Mutterschutzgesetz. In den Fällen der Herabsetzung der Normalarbeitszeit nach den §§ 14a und 14b AVRAG oder nach dem Behinderteneinstellungsgesetz für begünstigte Behinderte sowie in den Fällen einer Teilzeitbeschäftigung nach dem Mutterschutzgesetz oder dem Väter-Karenzgesetz ist die Ausbildungszeit anzurechnen, auf die die Normalarbeitszeit herabgesetzt wurde.
-(2) Die praktische Verwendung im Sinn des Abs. 1 hat fünf Jahre zu dauern. Hievon sind im Inland mindestens fünf Monate bei Gericht oder einer Staatsanwaltschaft und mindestens drei Jahre bei einem Rechtsanwalt zu verbringen.
+(2) Die praktische Verwendung im Sinn des Abs. 1 hat fünf Jahre zu dauern. Hievon sind im Inland mindestens sieben Monate bei Gericht oder einer Staatsanwaltschaft und mindestens drei Jahre bei einem Rechtsanwalt zu verbringen.
 (3) Auf die Dauer der praktischen Verwendung, die nicht zwingend bei Gericht, einer Staatsanwaltschaft oder einem Rechtsanwalt im Inland zu verbringen ist, sind auch anzurechnen:
 - 1. Zeiten einer an ein Studium des österreichischen Rechts (§ 3) anschließenden universitären Ausbildung bis zum Höchstausmaß von sechs Monaten, wenn damit im Zusammenhang ein weiterer rechtswissenschaftlicher akademischer Grad erlangt wurde;
 - 2. eine im Sinn des Abs. 1 gleichartige praktische Verwendung im Ausland, wenn diese Tätigkeit für die Ausübung der Rechtsanwaltschaft dienlich gewesen ist;
@@ -135,7 +135,7 @@ Ich gelobe bei meinem Gewissen und bei meiner staatsbürgerlichen Ehre, der (Anm
 (5) Wird ein Rechtsanwalt als Mediator tätig oder führt er eine öffentliche Versteigerung nach § 87c NO durch, so hat er auch dabei die ihn als Rechtsanwalt treffenden Berufspflichten einzuhalten. Besondere Regelungen für Mediatoren nach anderen Rechtsvorschriften werden dadurch nicht berührt.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40114086","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+<!-- {"label":"§ 8a","id":"NOR40190382","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 8a. (1) Der Rechtsanwalt ist im Hinblick auf die hier besonders hohe Gefahr der Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) verpflichtet, alle Geschäfte besonders sorgfältig zu prüfen, bei denen er im Namen und auf Rechnung seiner Partei Finanz- oder Immobilientransaktionen durchführt oder für seine Partei an deren Planung oder Durchführung mitwirkt und die Folgendes betreffen:
 - 1. den Kauf oder den Verkauf von Immobilien oder Unternehmen,
@@ -144,7 +144,7 @@ Ich gelobe bei meinem Gewissen und bei meiner staatsbürgerlichen Ehre, der (Anm
 (2) Der Rechtsanwalt hat angemessene und geeignete Strategien und Verfahren zur Erfüllung der ihm im Rahmen der Bekämpfung von Geldwäscherei (§ 165 StGB) und Terrorismusfinanzierung (§ 278d StGB) auferlegten Sorgfaltspflichten in Ansehung von Parteien, Verdachtsmeldungen, der Aufbewahrung von Aufzeichnungen, interner Kontrolle, Risikobewertung und Risikomanagement sowie zur Sicherstellung der Einhaltung der einschlägigen Vorschriften und der Kommunikation innerhalb seiner Kanzlei einzuführen und aufrechtzuerhalten, um Transaktionen, die mit Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) zusammenhängen, vorzubeugen und diese zu verhindern.
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR40118697","since":"2010-07-01","amended_by":"BGBl. I Nr. 38/2010"} -->
+<!-- {"label":"§ 8b","id":"NOR40190383","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 8b. (1) Bei Vorliegen eines der in § 8a Abs. 1 angeführten Geschäfte ist der Rechtsanwalt verpflichtet, die Identität seiner Partei und jene des wirtschaftlichen Eigentümers (§ 8d) festzustellen und zu prüfen:
 - 1. bei Anknüpfung eines auf gewisse Dauer angelegten Auftragsverhältnisses (Geschäftsbeziehung) vor Annahme des Auftrags,
@@ -159,7 +159,7 @@ Ich gelobe bei meinem Gewissen und bei meiner staatsbürgerlichen Ehre, der (Anm
 (7) Ist der Rechtsanwalt nicht oder nicht mehr in der Lage, die Identität der Partei und jene des wirtschaftlichen Eigentümers festzustellen und zu prüfen oder Informationen über den Zweck und die angestrebte Art der Geschäftsbeziehung einzuholen, darf das Auftragsverhältnis nicht begründet und die Transaktion nicht durchgeführt werden; eine bereits bestehende Geschäftsbeziehung ist zu beenden. Überdies ist eine Meldung an den Bundesminister für Inneres (Bundeskriminalamt, Geldwäschemeldestelle gemäß § 4 Abs. 2 Bundeskriminalamt-Gesetz) in Erwägung zu ziehen. Kommt die Partei mutwillig einem berechtigten Auskunftsverlangen des Rechtsanwalts im Rahmen seiner Identifizierungsverpflichtung nicht nach, so ist der Bundesminister für Inneres (Bundeskriminalamt, Geldwäschemeldestelle gemäß § 4 Abs. 2 Bundeskriminalamt-Gesetz) zu verständigen. § 8c Abs. 1 zweiter Satz gilt sinngemäß.
 
 ## § 8c
-<!-- {"label":"§ 8c","id":"NOR40155908","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"§ 8c","id":"NOR40190384","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 8c. (1) In den Fällen des § 8a Abs. 1 hat der Rechtsanwalt unverzüglich den Bundesminister für Inneres (Bundeskriminalamt, Geldwäschemeldestelle gemäß § 4 Abs. 2 Bundeskriminalamt-Gesetz) zu informieren, wenn er weiß, den Verdacht oder berechtigten Grund zu der Annahme hat, dass das Geschäft der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) dient (Verdachtsmeldung). Der Rechtsanwalt ist aber nicht zur Verdachtsmeldung hinsichtlich solcher Tatsachen verpflichtet, die er von einer oder über eine Partei im Rahmen der Rechtsberatung oder im Zusammenhang mit ihrer Vertretung vor einem Gericht oder einer diesem vorgeschalteten Behörde oder Staatsanwaltschaft erfahren hat, es sei denn, dass die Partei für den Rechtsanwalt erkennbar die Rechtsberatung offenkundig zum Zweck der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) in Anspruch nimmt.
 (1a) Von einer Verdachtsmeldung oder einer Meldung an den Bundesminister für Inneres (Bundeskriminalamt, Geldwäschemeldestelle gemäß § 4 Abs. 2 Bundeskriminalamt-Gesetz) nach § 8b darf der Rechtsanwalt nur die zur Bekämpfung der Geldwäscherei und Terrorismusfinanzierung zuständigen Behörden, die Rechtsanwaltskammer und die Strafverfolgungsbehörden in Kenntnis setzen (Verbot der Informationsweitergabe). Die Weitergabe dieser Information innerhalb der Rechtsanwaltskanzlei sowie gegebenenfalls der Rechtsanwalts-Gesellschaft ist zulässig. Das Verbot der Informationsweitergabe steht Bemühungen des Rechtsanwalts nicht entgegen, die Partei davon abzuhalten, eine rechtswidrige Handlung zu begehen. Ist die Partei auch Auftraggeber eines anderen Rechtsanwalts aus einem Mitgliedstaat der Europäischen Union oder einem Drittland, in dem der Richtlinie 2005/60/EG gleichwertige Anforderungen sowie gleichwertige Verschwiegenheits- und Datenschutzpflichten gelten, oder ist ein solcher Rechtsanwalt sonst an der Transaktion der Partei beteiligt, so können Informationen, die sich auf diese Transaktion beziehen, zwischen den Rechtsanwälten weitergegeben werden. Die ausgetauschten Informationen dürfen jedoch ausschließlich zur Verhinderung der Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) verwendet werden.
@@ -230,7 +230,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 (5) Die gutgläubige Mitteilung an den Bundesminister für Inneres (Bundeskriminalamt, Geldwäschemeldestelle gemäß § 4 Abs. 2 Bundeskriminalamt-Gesetz) gemäß §§ 8b und 8c gilt nicht als Verletzung der Verschwiegenheitspflicht sowie anderer vertraglicher oder durch Rechts- und Verwaltungsvorschriften geregelter Bekanntmachungsbeschränkungen (Geheimhaltungspflichten) und zieht für den Rechtsanwalt keinerlei nachteilige Rechtsfolgen nach sich.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40118700","since":"2010-07-01","amended_by":"BGBl. I Nr. 38/2010"} -->
+<!-- {"label":"§ 9a","id":"NOR40190388","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 9a. Abweichend von § 40a Abs. 4 BWG gilt bei Anderkonten von Rechtsanwälten, dass die Identität der Personen, auf deren Rechnung die Gelder erliegen, vom Rechtsanwalt festzustellen ist (§ 8b Abs. 2). Informationen über die tatsächliche Identität dieser Personen sind dem Kreditinstitut auf Anforderung bekannt zu geben. Die Unterlagen zum Nachweis von deren Identität sind vom Rechtsanwalt aufzubewahren (§ 8b Abs. 5).
 
@@ -263,7 +263,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 (3) Diese Verpflichtung entfällt, wenn die Partei dem Rechtsanwalt das Mandat widerruft.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40094732","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 12","id":"NOR40190389","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 12. (1) Wenn die Vertretung aufgehört hat, ist der Rechtsanwalt verpflichtet, der Partei über Verlangen die ihr gehörigen Urkunden und Acten im Originale auszuhändigen, ist aber berechtigt, falls seine Vertretungskosten nicht berichtigt wären, die zu deren Feststellung nöthigen Abschriften der auszufolgenden Schriftstücke auf Kosten der Partei anzufertigen und zurückzubehalten.
 (2) Schriftenentwürfe, Briefe der Partei an den Rechtsanwalt und andere Handacten, endlich Nachweise über geleistete und ihm noch nicht rückersetzte Zahlungen der Partei auszufolgen, ist der Rechtsanwalt niemals verpflichtet, wohl aber gehalten, derselben auf ihr Verlangen und ihre Kosten Abschriften hievon auszuhändigen. Diese Verpflichtungen, sowie die Verbindlichkeit zur Aufbewahrung der Acten erlöschen nach fünf Jahren, von dem Zeitpuncte an gerechnet, als die Vertretung aufgehört hat.
@@ -281,10 +281,10 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 § 14. Der Rechtsanwalt ist berechtigt, im Verhinderungsfalle einen andern Rechtsanwalt unter gesetzlicher Haftung zu substituiren; in Fällen von andauernder Verhinderung oder längerer Abwesenheit ist die Substitution dem Ausschusse der Rechtsanwaltskammer anzuzeigen, welcher dieß auch dem betreffenden Oberlandesgerichte zur Verständigung an die ihm unterstehenden Gerichte mitzutheilen hat. Einer Urlaubsbewilligung zu einer längeren Abwesenheit bedarf der Rechtsanwalt nicht.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40124543","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 15","id":"NOR40180953","since":"2017-01-01","amended_by":"BGBl. I Nr. 39/2016"} -->
 
 § 15. (1) Ist die Beiziehung eines Rechtsanwalts gesetzlich vorgeschrieben, so kann sich der Rechtsanwalt vor allen Gerichten und Behörden auch durch einen bei ihm in Verwendung stehenden, substitutionsberechtigten Rechtsanwaltsanwärter unter seiner Verantwortung vertreten lassen; die Unterfertigung von Eingaben an Gerichte und Behörden durch einen Rechtsanwaltsanwärter ist jedoch unzulässig.
-(2) Substitutionsberechtigt ist ein Rechtsanwaltsanwärter, der die Rechtsanwaltsprüfung mit Erfolg abgelegt hat. Das Erfordernis der Rechtsanwaltsprüfung kann auf Ansuchen eines Rechtsanwalts vom Ausschuß der Rechtsanwaltskammer aus rücksichtswürdigen Gründen denjenigen bei ihm in Verwendung stehenden Rechtsanwaltsanwärtern erlassen werden, die ein Studium des österreichischen Rechts (§ 3) abgeschlossen haben und mindestens eine fünfmonatige Praxis bei Gericht oder einer Staatsanwaltschaft sowie eine achtzehnmonatige praktische Verwendung bei einem Rechtsanwalt oder bei der Finanzprokuratur nachzuweisen vermögen. Die Nachsicht der Rechtsanwaltsprüfung gilt jedoch nur für die Dauer der Verwendung des Rechtsanwaltsanwärters bei demjenigen Rechtsanwalt, auf dessen Ansuchen sie bewilligt wurde.
+(2) Substitutionsberechtigt ist ein Rechtsanwaltsanwärter, der die Rechtsanwaltsprüfung mit Erfolg abgelegt hat. Das Erfordernis der Rechtsanwaltsprüfung kann auf Ansuchen eines Rechtsanwalts vom Ausschuß der Rechtsanwaltskammer aus rücksichtswürdigen Gründen denjenigen bei ihm in Verwendung stehenden Rechtsanwaltsanwärtern erlassen werden, die ein Studium des österreichischen Rechts (§ 3) abgeschlossen haben und mindestens eine siebenmonatige Praxis bei Gericht oder einer Staatsanwaltschaft sowie eine achtzehnmonatige praktische Verwendung bei einem Rechtsanwalt oder bei der Finanzprokuratur nachzuweisen vermögen. Die Nachsicht der Rechtsanwaltsprüfung gilt jedoch nur für die Dauer der Verwendung des Rechtsanwaltsanwärters bei demjenigen Rechtsanwalt, auf dessen Ansuchen sie bewilligt wurde.
 (3) Ist die Beiziehung eines Rechtsanwalts gesetzlich nicht vorgeschrieben, so kann sich der Rechtsanwalt vor allen Gerichten und Behörden auch durch einen anderen bei ihm in Verwendung stehenden Rechtsanwaltsanwärter unter seiner Verantwortung vertreten lassen; die Unterfertigung von Eingaben an Gerichte und Behörden durch einen Rechtsanwaltsanwärter ist jedoch unzulässig.
 (4) Der Ausschuß der Rechtsanwaltskammer hat den bei einem Rechtsanwalt in Verwendung stehenden Rechtsanwaltsanwärtern Legitimationsurkunden auszustellen, aus denen die Substitutionsberechtigung nach Abs. 2 (große Legitimationsurkunde) oder die Vertretungsbefugnis nach Abs. 3 (kleine Legitimationsurkunde) ersichtlich ist.
 
@@ -353,13 +353,13 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 (6) Die Versicherer sind verpflichtet, der zuständigen Rechtsanwaltskammer unaufgefordert und umgehend jeden Umstand zu melden, der eine Beendigung oder Einschränkung des Versicherungsschutzes oder eine Abweichung von der ursprünglichen Versicherungsbestätigung bedeutet oder bedeuten kann, und auf Verlangen der zuständigen Rechtsanwaltskammer über solche Umstände Auskunft zu erteilen, und zwar bei sonstigem Fortbestand der Deckungspflicht des Versicherers bis zwei Wochen nach der Verständigung.
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR40045405","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 21b","id":"NOR40190390","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 21b. (1) Der Rechtsanwalt hat für eine umfassende Ausbildung des Rechtsanwaltsanwärters entsprechend dem Berufsbild des Rechtsanwalts Sorge zu tragen und ihn dementsprechend hauptberuflich zu verwenden.
 (2) Der Rechtsanwalt hat den Rechtsanwaltsanwärter sowie die sonstigen bei ihm Beschäftigten durch geeignete Maßnahmen mit den Bestimmungen, die der Verhinderung oder der Bekämpfung der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) dienen, vertraut zu machen. Diese Maßnahmen schließen unter anderem die Teilnahme des Rechtsanwalts und des Rechtsanwaltsanwärters an besonderen Fortbildungsprogrammen (§ 28 Abs. 2) zur Erkennung mit Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) zusammenhängender Geschäfte und richtigem Verhalten in solchen Fällen ein.
 
 ## § 21c
-<!-- {"label":"§ 21c","id":"NOR40154309","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
+<!-- {"label":"§ 21c","id":"NOR40190391","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 21c. Bei Gesellschaften zur Ausübung der Rechtsanwaltschaft müssen jederzeit folgende Erfordernisse erfüllt sein:
 - 1. Gesellschafter dürfen nur sein
@@ -412,7 +412,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 (3) Zum Zweck der elektronischen Unterfertigung bei Führung der Geschäfte der Rechtsanwaltskammer hat sich der Präsident seiner elektronischen Anwaltssignatur unter Beisetzung einer bildlichen Darstellung des Amtssiegels der Rechtsanwaltskammer (§ 19 Abs. 3 E-GovG) und des Vermerks „als Präsident der Rechtsanwaltskammer“ zu bedienen; entsprechendes gilt sinngemäß auch für seine Stellvertreter.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40155909","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"§ 23","id":"NOR40190392","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 23. (1) Der Wirkungsbereich der Rechtsanwaltskammer erstreckt sich auf das Bundesland, für das sie errichtet wurde, sowie auf alle Rechtsanwälte und Rechtsanwaltsanwärter, die in die Listen dieser Rechtsanwaltskammer eingetragen sind. Die Rechtsanwaltskammer besorgt ihre Geschäfte teils unmittelbar in Plenarversammlungen teils mittelbar durch ihren Ausschuss.
 (2) Die Rechtsanwaltskammer hat innerhalb ihres Wirkungsbereiches die beruflichen, sozialen und wirtschaftlichen Interessen der der Rechtsanwaltskammer angehörenden Rechtsanwälte und Rechtsanwaltsanwärter wahrzunehmen, zu fördern und zu vertreten. Dabei obliegt der Rechtsanwaltskammer insbesondere auch die Wahrung der Ehre, des Ansehens und der Unabhängigkeit des Rechtsanwaltsstandes sowie die Wahrung der Rechte und die Überwachung der Pflichten ihrer Mitglieder.
@@ -482,7 +482,7 @@ in den Ausschuss zu wählen sind.
 (6) In dringenden Fällen können Beschlüsse des Ausschusses oder der Abteilung auch schriftlich, mittels Telefax oder auf elektronischem Weg unter Verwendung der elektronischen Anwaltssignatur gefasst werden, ohne dass der Ausschuss oder die Abteilung zu einer Sitzung zusammentritt (Umlaufverfahren), wenn alle stimmberechtigten Mitglieder des Ausschusses oder der Abteilung der Beschlussfassung in dieser Form vorab zugestimmt haben.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40114094","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+<!-- {"label":"§ 27","id":"NOR40190393","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 **§ 27.**
 (1) Der Plenarversammlung sind folgende Angelegenheiten zugewiesen:
@@ -500,7 +500,7 @@ in den Ausschuss zu wählen sind.
 (6) Die Geschäftsordnungen der Rechtsanwaltskammern und der Ausschüsse sowie die Satzungen der Versorgungseinrichtungen bedürfen zu ihrer Rechtswirksamkeit der Genehmigung durch den Bundesminister für Justiz. Sie sind diesem innerhalb eines Monats nach der Beschlußfassung vorzulegen. Die Genehmigung ist zu erteilen, wenn die Geschäftsordnungen und die Satzungen dem Gesetz entsprechen. Wird die Genehmigung nicht innerhalb von drei Monaten versagt, so gilt sie als erteilt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40177133","since":"2016-01-01","amended_by":"BGBl. I Nr. 156/2015"} -->
+<!-- {"label":"§ 28","id":"NOR40190394","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 28. (1) Zu dem Wirkungskreise des Ausschusses gehören:
 - a) die Führung der Rechtsanwaltsliste (§§ 1 und 5 ff), insbesondere die Entscheidung über die Eintragung in dieselbe, sowie über die Resignation eines Mitgliedes, die Ausstellung der Ausweiskarte für die elektronische Anwaltssignatur (amtliche Lichtbildausweise), die Überwachung der Rückstellungspflichten in Ansehung der Ausweiskarte und die Führung der Liste der Rechtsanwalts-Gesellschaften, insbesondere die Entscheidung über die Verweigerung der Eintragung oder die Streichung einer Gesellschaft;
@@ -550,7 +550,7 @@ in den Ausschuss zu wählen sind.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 141/2009)
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40155913","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"§ 34","id":"NOR40190395","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 **IV. Abschnitt.**
 **Erlöschung der Rechtsanwaltschaft.**
@@ -581,7 +581,7 @@ in den Ausschuss zu wählen sind.
 (4) Der Österreichische Rechtsanwaltskammertag hat bei der Einstellung von Urkunden in das anwaltliche Urkundenarchiv (§ 91c und § 91d GOG) jene Rechtsanwälte als Organe im Sinn des § 91d GOG heranzuziehen, an die eine Ausweiskarte mit elektronischer Anwaltssignatur ausgegeben worden ist.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40154313","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
+<!-- {"label":"§ 36","id":"NOR40190396","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 36. (1) Dem Österreichischen Rechtsanwaltskammertag obliegen besonders
 - 1. die Erstattung von Gesetzesvorschlägen und Gutachten zu Gesetzesentwürfen sowie die Anzeige von Mängeln der Rechtspflege und Verwaltung bei der zuständigen Stelle und die Erstattung von Vorschlägen zur Verbesserung von Rechtspflege und Verwaltung;
@@ -597,7 +597,7 @@ in den Ausschuss zu wählen sind.
 (5) Die Rechtsanwaltskammern haben dem Österreichischen Rechtsanwaltskammertag die von ihnen im Rahmen ihres gesetzlichen Wirkungsbereichs zulässigerweise ermittelten und verarbeiteten Daten zur Verfügung zu stellen, soweit der Österreichische Rechtsanwaltskammertag diese zur Erfüllung der ihm gesetzlich zugewiesenen oder nach Abs. 3 zur Wahrnehmung übertragenen Aufgaben benötigt. Sobald die übermittelten Daten nicht mehr zur Erfüllung einer dieser Aufgaben benötigt werden, hat sie der Österreichische Rechtsanwaltskammertag zu löschen oder zu vernichten.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40114100","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+<!-- {"label":"§ 37","id":"NOR40190397","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 37. (1) Der Österreichische Rechtsanwaltskammertag kann Richtlinien erlassen
 - 1. zur Ausübung des Rechtsanwaltsberufs;
@@ -618,7 +618,7 @@ in den Ausschuss zu wählen sind.
 § 38. Die Organe des Österreichischen Rechtsanwaltskammertags sind die Vertreterversammlung, der Präsidentenrat und das Präsidium.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40154314","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
+<!-- {"label":"§ 39","id":"NOR40190398","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 39. (1) Delegierte der Vertreterversammlung sind
 - 1. die Präsidenten der Rechtsanwaltskammern,
@@ -628,7 +628,7 @@ Die Präsidenten der Rechtsanwaltskammern haben der Vertreterversammlung jedenfa
 (2) Die Vertretung eines Delegierten durch einen anderen derselben oder einer anderen Rechtsanwaltskammer ist zulässig.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40045412","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 40","id":"NOR40190399","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 40. (1) Die Vertreterversammlung ist beschlussfähig, wenn mindestens sechs Rechtsanwaltskammern durch die Mehrheit ihrer Delegierten oder deren Bevollmächtigte (§ 39 Abs. 3) vertreten sind.
 (2) Die Vertreterversammlung fasst ihre Beschlüsse mit einfacher Mehrheit. Hierbei hat jeder Delegierte eine Stimme. Für das Zustandekommen eines Beschlusses ist überdies erforderlich, dass für ihn jeweils die Mehrheit der Delegierten von mindestens sechs Rechtsanwaltskammern stimmt. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden (§ 41 Abs. 3) den Ausschlag; ist der Vorsitzende nicht auch Delegierter, so hat er nur bei Stimmengleichheit ein Stimmrecht.
@@ -693,7 +693,7 @@ Die Präsidenten der Rechtsanwaltskammern haben der Vertreterversammlung jedenfa
 § 44. Die Rechtsanwaltskammern haben im Verhältnis der Anzahl ihrer Mitglieder aus dem Kreis der Rechtsanwälte zueinander die Kosten des Österreichischen Rechtsanwaltskammertags zu tragen. Die Höhe dieser Kosten ist von der Vertreterversammlung jährlich festzustellen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40058243","since":"2004-12-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 45","id":"NOR40190400","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 **VI. ABSCHNITT**
 **Bestellung von Rechtsanwälten, besonders zur Verfahrenshilfe**
@@ -740,7 +740,7 @@ Anm. 1: gemäß BGBl. II Nr. 318/2026 für das Jahr 2021: 947 759,85 Euro)
 (2) Die Rechtsanwaltskammern haben die Pauschalvergütung nach § 47 Abs. 1 bis 3 für die Alters-, Berufsunfähigkeits- und Hinterbliebenenversorgung der Rechtsanwälte und Rechtsanwaltsanwärter zu verwenden.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40114109","since":"2011-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+<!-- {"label":"§ 49","id":"NOR40190401","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 49. (1) Die Rechtsanwaltskammern haben Einrichtungen zur Versorgung der Rechtsanwälte und Rechtsanwaltsanwärter für den Fall des Alters und der Berufsunfähigkeit sowie zur Versorgung der Hinterbliebenen für den Fall des Todes des Rechtsanwalts oder des Rechtsanwaltsanwärters mit einer zu beschließenden Satzung zu schaffen und aufrechtzuerhalten. Die Satzungen der auf dem Umlagesystem beruhenden Versorgungseinrichtungen haben – unter Wahrung bereits erworbener Rechtspositionen – vorzusehen, dass alle Leistungen aus der Versorgungseinrichtung in Abhängigkeit von der Anzahl der erworbenen Beitragsmonate festgesetzt werden, dass bei Erreichen einer bestimmten Anzahl von Beitragsmonaten (Normbeitragsmonate) der Anspruch auf eine in der Leistungsordnung betraglich festgesetzte Altersrente (Basisaltersrente) erworben wird und dass sich bei Über- oder Unterschreiten der Normbeitragsmonate die zuzuerkennende Altersrente gegenüber der Basisaltersrente erhöht oder reduziert. Bei ihrer erstmaligen Festsetzung darf die Basisaltersrente die nach 35-jähriger Eintragung in die Liste der Rechtsanwälte nach der bis dahin gültigen Leistungsordnung vorgesehene Altersrente nicht unterschreiten. Änderungen der Satzungen der Versorgungseinrichtungen sind unter Berücksichtigung wohlerworbener Rechte und unter Wahrung des Vertrauensschutzes vorzunehmen.
 (1a) In den Satzungen kann auch vorgesehen werden, dass aus diesen Einrichtungen der Beitrag nach § 3 Abs. 5 Bundespflegegeldgesetz, BGBl. Nr. 110/1993 in der jeweils geltenden Fassung, geleistet wird. Dieser Beitrag ist von den Rechtsanwaltskammern nach der Anzahl der am vorangegangenen 31. Dezember in die Liste der Rechtsanwälte, die Liste der Rechtsanwaltsanwärter und die Liste der niedergelassenen europäischen Rechtsanwälte eingetragenen Rechtsanwälte und Rechtsanwaltsanwärter zu entrichten, wobei bei der Ermittlung der insoweit maßgeblichen Gesamtzahl die Anzahl der Rechtsanwaltsanwärter nur zur Hälfte zu berücksichtigen ist.
@@ -748,7 +748,7 @@ Anm. 1: gemäß BGBl. II Nr. 318/2026 für das Jahr 2021: 947 759,85 Euro)
 (3) Kommt eine Rechtsanwaltskammer ihrer Pflicht zur Schaffung und Aufrechterhaltung der Versorgungseinrichtung trotz Aufforderung durch den Bundesminister für Justiz nicht oder nicht in einer dem Gesetz entsprechenden Weise nach, so hat der Bundesminister für Justiz durch Verordnung die Satzung zu erlassen. Eine solche Verordnung tritt außer Kraft, sobald die Rechtsanwaltskammer den gesetzgemäßen Zustand herstellt. Der Bundesminister für Justiz hat das Außerkrafttreten im Bundesgesetzblatt kundzumachen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40154315","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
+<!-- {"label":"§ 50","id":"NOR40190402","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 50. (1) Jeder Rechtsanwalt und Rechtsanwaltsanwärter sowie deren Hinterbliebene haben bei Vorliegen der Voraussetzungen und bei Eintritt des Versorgungsfalls Anspruch auf Alters-, Berufsunfähigkeits- und Hinterbliebenenversorgung.
 (2) Dieser Anspruch ist in den Satzungen der Versorgungseinrichtungen nach festen Regeln festzusetzen. Hierbei sind folgende Grundsätze zu beachten:
@@ -777,7 +777,7 @@ Die unter lit. bb und cc genannten Voraussetzungen entfallen, wenn der Ehegatte 
 (5) Bei der Bemessung von zusätzlichen Leistungen nach Abs. 3 und 4 ist auf die wirtschaftliche Leistungsfähigkeit der Kammermitglieder Bedacht zu nehmen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40012491","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+<!-- {"label":"§ 51","id":"NOR40190403","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 51. Die Plenarversammlung der Rechtsanwaltskammer hat alljährlich eine Leistungsordnung und eine Umlagenordnung zu beschließen. In der Leistungsordnung ist die Höhe der von der Versorgungseinrichtung zu erbringenden Leistungen festzusetzen, in der Umlagenordnung die Höhe der Beiträge zur Aufbringung der dazu notwendigen Mittel.
 
@@ -790,7 +790,7 @@ Die unter lit. bb und cc genannten Voraussetzungen entfallen, wenn der Ehegatte 
 (4) Die Leistungsordnung kann über die vorstehenden Bestimmungen hinausgehende Leistungen vorsehen, besonders höhere Versorgungsleistungen, um den Anspruchsberechtigten eine den durchschnittlichen Lebensverhältnissen eines Rechtsanwalts oder Rechtsanwaltsanwärters angemessene Lebensführung zu ermöglichen, sowie angemessene Todfallsbeiträge und Abfindungsleistungen. Sie kann auch nach der Dauer der Eintragung in die Liste einer Rechtsanwaltskammer oder der Dauer der Beitragszahlung in eine Versorgungseinrichtung einer Rechtsanwaltskammer oder dem Zeitpunkt der Inanspruchnahme der Versorgungsleistung abgestufte Leistungen vorsehen. Bei der Bemessung solcher zusätzlicher Leistungen ist jedoch auf die wirtschaftliche Leistungsfähigkeit der Kammermitglieder Bedacht zu nehmen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40162402","since":"2014-07-01","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 53","id":"NOR40190404","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 53. (1) Die Umlagenordnung hat die Beiträge für die Versorgungseinrichtung so zu bemessen, dass unter Berücksichtigung des der betreffenden Rechtsanwaltskammer zukommenden Teils der Pauschalvergütung die Auszahlung der Leistungen langfristig gesichert ist. Zu diesem Zweck sind unter Berücksichtigung mittelfristiger Finanzierungserfordernisse nach versicherungsmathematischen Grundsätzen zu berechnende Rücklagen zu bilden. In der Umlagen- und Leistungsordnung kann für Bezieher von Leistungen aus der Alters-, der Berufsunfähigkeits- sowie der Hinterbliebenenversorgung jeweils befristet für eine Höchstdauer von zehn Jahren ein Pensionssicherungsbeitrag von nicht mehr als 2,5 vH der jeweils zur Auszahlung gelangenden monatlichen Bruttoleistung festgesetzt werden, wenn nach versicherungsmathematischen Grundsätzen die Deckung der Versorgungsleistungen kurzfristig nur durch eine außergewöhnliche Erhöhung der Umlagen erreicht werden könnte, die die wirtschaftliche Leistungsfähigkeit der Kammermitglieder übersteigen würde.
 (1a) Abs. 1 gilt nicht für Versorgungseinrichtungen nach dem Kapitaldeckungsverfahren.
@@ -826,7 +826,7 @@ In der Umlagenordnung kann ferner vorgesehen werden, dass die Beiträge der Rech
 (2) Die Rechtsanwaltskammern haben diese Register durch sieben Jahre vom Schluß des jeweiligen Kalenderjahrs aufzubewahren und dem Bundesminister für Justiz auf dessen Verlangen jederzeit vorzulegen.
 
 ## § 56a
-<!-- {"label":"§ 56a","id":"NOR40155915","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"§ 56a","id":"NOR40190405","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 56a. (1) Auf die Leistungen der nach § 45a bestellten Rechtsanwälte sind die §§ 55 und 56 mit der Maßgabe sinngemäß anzuwenden, dass an die Stelle des Bundesministers für Justiz der Bundeskanzler tritt.
 (2) Der Bund hat dem Österreichischen Rechtsanwaltskammertag jährlich spätestens zum 30. September für die im abgelaufenen Kalenderjahr erbrachten Leistungen der nach § 45a bestellten Rechtsanwälte eine angemessene Pauschalvergütung zu zahlen, deren Höhe durch Verordnung des Bundeskanzlers festzusetzen ist. Übersteigt die voraussichtliche Höhe der Pauschalvergütung den Betrag von 25 000 Euro, hat der Bundeskanzler dazu das Einvernehmen mit dem Bundesminister für Finanzen und dem Hauptausschuss des Nationalrats herzustellen.
