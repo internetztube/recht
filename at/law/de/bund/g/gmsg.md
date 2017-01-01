@@ -735,7 +735,7 @@ je nachdem, welcher Zeitraum kürzer ist.
 § 86. Der Ausdruck „Neukonto von Rechtsträgern“ bedeutet ein Neukonto, dessen Inhaber ein Rechtsträger ist oder mehrere Rechtsträger sind.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40174234","since":"2016-01-01"} -->
+<!-- {"label":"§ 87","id":"NOR40189926","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Ausgenommenes Konto**
 § 87. Der Ausdruck „ausgenommenes Konto“ bedeutet eines der folgenden Konten:
@@ -779,7 +779,7 @@ Ein Finanzkonto, das die in lit. d genannte Voraussetzung grundsätzlich erfüll
     - – Der Kontoinhaber hat innerhalb der letzten drei Jahre keine Transaktion hinsichtlich dieses Kontos oder eines anderen, mit diesem Konto gemäß § 51 zusammengefassten Konto, beim meldenden Finanzinstitut veranlasst;
     - – der Kontoinhaber ist innerhalb der letzten sechs Jahre mit dem meldenden Finanzinstitut betreffend das ruhende Konto oder ein anderes, mit diesem Konto gemäß § 51 zusammengefassten Konto, nicht in Kontakt getreten; und,
     - – im Fall eines rückkaufsfähigen Versicherungsvertrags, ist das meldende Finanzinstitut nicht mit dem Kontoinhaber hinsichtlich dieses Kontos oder eines anderen, mit diesem Konto gemäß § 51 zusammengefassten Kontos innerhalb der letzten sechs Jahre in Kontakt getreten.
-  - b) ein Konto mit einem den Gegenwert von 10 000 US-Dollar nicht überschreitenden Wert, für das § 40 Abs. 5 BWG oder § 40 Abs. 7 BWG gilt.
+  - b) ein Konto mit einem den Gegenwert von 10 000 US-Dollar nicht überschreitenden Wert, für das § 7 Abs. 8 und 10 Finanzmarkt-Geldwäschegesetz – FM-GwG, BGBl. I Nr. 118/2016 gilt.
 Jedes meldende Finanzinstitut kann auf ruhende Konten auch die Bestimmungen für meldepflichtige Konten anwenden; und
 - 8. ein sonstiges Konto, bei dem ein geringes Risiko besteht, dass es zur Steuerhinterziehung missbraucht wird, das im Wesentlichen ähnliche Eigenschaften wie die in Z 1 bis 6 beschriebenen Konten aufweist. Der Bundesminister für Finanzen wird ermächtigt mit Verordnung festzulegen, welche Konten diese Voraussetzungen erfüllen.
 
@@ -863,12 +863,12 @@ Jedes meldende Finanzinstitut kann auf ruhende Konten auch die Bestimmungen für
   - e) Nach dem geltenden Recht des Ansässigkeitsstaats oder den Gründungsunterlagen des NFE müssen bei seiner Abwicklung oder Auflösung alle seine Vermögenswerte an einen staatlichen Rechtsträger oder eine andere gemeinnützige Organisation verteilt werden oder fallen der Regierung des Ansässigkeitsstaats des NFE oder einer seiner Gebietskörperschaften anheim.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40174243","since":"2016-01-01"} -->
+<!-- {"label":"§ 96","id":"NOR40189927","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **5. Abschnitt**
 **Sonstige Begriffsbestimmungen**
 **Kontoinhaber**
-§ 96. Der Ausdruck „Kontoinhaber“ bedeutet die Person, die vom kontoführenden Finanzinstitut als Inhaber eines Finanzkontos geführt oder identifiziert wird. Eine Person, die kein Finanzinstitut ist und als Treuhänder, Vertreter, Verwahrer, Bevollmächtigter, Unterzeichner, Anlageberater oder Intermediär zugunsten oder für Rechnung einer anderen Person ein Finanzkonto unterhält, gilt nicht als Kontoinhaber im Sinne dieses Gesetzes, stattdessen gilt die andere Person als Kontoinhaber. Im Fall eines rückkaufsfähigen Versicherungsvertrags oder eines Rentenversicherungsvertrags ist der Kontoinhaber jede Person, die berechtigt ist, auf den Barwert zuzugreifen oder den Begünstigten des Vertrags zu ändern. Kann niemand auf den Barwert zugreifen oder den Begünstigten des Vertrags ändern, so ist der Kontoinhaber jede Person, die im Vertrag als Eigentümer genannt ist, und jede Person, die nach den Vertragsbedingungen einen unverfallbaren Zahlungsanspruch hat. Bei Fälligkeit eines rückkaufsfähigen Versicherungsvertrags oder eines Rentenversicherungsvertrags gilt jede Person, die vertragsgemäß einen Anspruch auf Erhalt einer Zahlung hat, als Kontoinhaber. Für Zwecke dieses Bundesgesetzes gilt bei Spareinlagen gemäß § 31 Abs. 3 BWG der gemäß § 40 Abs. 1 BWG identifizierte Kunde als Kontoinhaber.
+§ 96. Der Ausdruck „Kontoinhaber“ bedeutet die Person, die vom kontoführenden Finanzinstitut als Inhaber eines Finanzkontos geführt oder identifiziert wird. Eine Person, die kein Finanzinstitut ist und als Treuhänder, Vertreter, Verwahrer, Bevollmächtigter, Unterzeichner, Anlageberater oder Intermediär zugunsten oder für Rechnung einer anderen Person ein Finanzkonto unterhält, gilt nicht als Kontoinhaber im Sinne dieses Gesetzes, stattdessen gilt die andere Person als Kontoinhaber. Im Fall eines rückkaufsfähigen Versicherungsvertrags oder eines Rentenversicherungsvertrags ist der Kontoinhaber jede Person, die berechtigt ist, auf den Barwert zuzugreifen oder den Begünstigten des Vertrags zu ändern. Kann niemand auf den Barwert zugreifen oder den Begünstigten des Vertrags ändern, so ist der Kontoinhaber jede Person, die im Vertrag als Eigentümer genannt ist, und jede Person, die nach den Vertragsbedingungen einen unverfallbaren Zahlungsanspruch hat. Bei Fälligkeit eines rückkaufsfähigen Versicherungsvertrags oder eines Rentenversicherungsvertrags gilt jede Person, die vertragsgemäß einen Anspruch auf Erhalt einer Zahlung hat, als Kontoinhaber. Für Zwecke dieses Bundesgesetzes gilt bei Spareinlagen gemäß § 31 Abs. 3 BWG der gemäß den Bestimmungen des FM-GwG identifizierte Kunde als Kontoinhaber.
 
 ## § 97
 <!-- {"label":"§ 97","id":"NOR40174244","since":"2016-01-01"} -->
