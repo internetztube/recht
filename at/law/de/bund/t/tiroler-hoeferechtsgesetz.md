@@ -86,24 +86,24 @@ language_status: "official"
 (Anm.: Die §§ 1 bis 14 sehen Beschränkungen der Verfügungsfreiheit des Eigentümers eines „geschlossenen Hofes“ vor. Diese Bestimmungen sind in Gesetzgebung und Vollziehung gemäß Art. 15 Abs. 1 B-VG, BGBl. Nr. 1/1930, Landessache.)
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12035052","since":"1990-01-01","amended_by":"BGBl. Nr. 657/1989"} -->
+<!-- {"label":"§ 15","id":"NOR40173249","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **4. Erbteilungsvorschriften**
 **Bestimmung des Anerben bei der gesetzlichen Erbfolge**
 § 15. (1) Sind zur gesetzlichen Erbfolge nach dem Alleineigentümer eines geschlossenen Hofes mehrere Miterben berufen, so kann der Hof samt Zugehör (§ 20 Abs. 4) nur einem von ihnen, dem Anerben (Übernehmer), zufallen. Können sich die Miterben nicht einigen, wer von ihnen Anerbe werden soll, so hat diesen das Verlassenschaftsgericht nach folgenden Regeln zu bestimmen:
-- 1. Nachkommen des Erblassers, die auf dem Hof aufwachsen oder aufgewachsen sind, gehen dem überlebenden Ehegatten vor; dieser reiht vor den übrigen Verwandten. Stammt der Hof jedoch ganz oder zum größten Teil von der Seite des überlebenden Ehegatten, so steht diesem und den Nachkommen des Erblassers aus der Ehe mit diesem der Vorrang vor anderen Nachkommen zu.
-- 2. Stammt der Hof ganz oder zum größten Teil von der Seite eines früheren Ehegatten des Erblassers, so gehen die Nachkommen des Erblassers aus der Ehe mit diesem Ehegatten anderen Miterben vor.
-- 3. Hat ein zur Hofnachfolge berufener vorverstorbener Nachkomme des Erblassers Nachkommen hinterlassen, die auf dem Hof aufwachsen, so gehen diese anderen Miterben vor.
-- 4. Hat der Erblasser weder Nachkommen noch einen Ehegatten hinterlassen und stammt der Hof ganz oder zum größten Teil von der Seite eines Elternteils, so gehen die Miterben von dieser Seite vor.
+- 1. Nachkommen des Verstorbenen, die auf dem Hof aufwachsen oder aufgewachsen sind, gehen dem überlebenden Ehegatten vor; dieser reiht vor den übrigen Verwandten. Stammt der Hof jedoch ganz oder zum größten Teil von der Seite des überlebenden Ehegatten, so steht diesem und den Nachkommen des Verstorbenen aus der Ehe mit diesem der Vorrang vor anderen Nachkommen zu.
+- 2. Stammt der Hof ganz oder zum größten Teil von der Seite eines früheren Ehegatten des Verstorbenen, so gehen die Nachkommen des Verstorbenen aus der Ehe mit diesem Ehegatten anderen Miterben vor.
+- 3. Hat ein zur Hofnachfolge berufener vorverstorbener Nachkomme des Verstorbenen Nachkommen hinterlassen, die auf dem Hof aufwachsen, so gehen diese anderen Miterben vor.
+- 4. Hat der Verstorbene weder Nachkommen noch einen Ehegatten hinterlassen und stammt der Hof ganz oder zum größten Teil von der Seite eines Elternteils, so gehen die Miterben von dieser Seite vor.
 (2) Miterben, die zur Land- oder Forstwirtschaft erzogen werden oder worden sind, gehen anderen nach Abs. 1 noch gleichberechtigten Miterben vor. Unter mehreren zur Land- oder Forstwirtschaft erzogenen Miterben werden diejenigen bevorzugt, die auf dem Hof aufwachsen oder aufgewachsen sind; unter mehreren solchen Miterben gehen diejenigen vor, die noch unversorgt sind.
 (3) Unter mehreren nach den Abs. 1 und 2 noch gleichberechtigten Miterben gehen die im Grad näher Verwandten vor. Unter gleich nahen Verwandten gibt das höhere Alter den Ausschlag.
 (4) Bleiben nach diesen Auswahlregeln noch immer mehrere Miterben übrig, so hat das Verlassenschaftsgericht denjenigen zum Anerben zu bestimmen, der als Landwirt am fähigsten ist oder zu werden verspricht. Dabei sind die Wünsche des überlebenden Ehegatten nach Tunlichkeit zu berücksichtigen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12035053","since":"1990-01-01","amended_by":"BGBl. Nr. 657/1989"} -->
+<!-- {"label":"§ 16","id":"NOR40173250","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 § 16. (1) Ist ein geschlossener Hof im Miteigentum von Ehegatten oder eines Elternteils und eines Kindes (§ 42 ABGB) gestanden, so ist der überlebende Miteigentümer, der ein gesetzliches Erbrecht hat, Übernehmer des erledigten Anteils.
-(2) Hat der überlebende Miteigentümer kein gesetzliches Erbrecht, so ist der Übernehmer des erledigten Anteils unter den gesetzlichen Erben des Erblassers nach § 15 zu bestimmen.
+(2) Hat der überlebende Miteigentümer kein gesetzliches Erbrecht, so ist der Übernehmer des erledigten Anteils unter den gesetzlichen Erben des Verstorbenen nach § 15 zu bestimmen.
 (3) Sind die Ehegatten gleichzeitig verstorben, so ist der Anerbe des ganzen Hofes nach § 15 zu bestimmen. Wenn in diesem Fall nach einem Ehegatten Erben vorhanden sind, die nicht zugleich Erben des anderen Ehegatten sind, sind sie hinsichtlich der Übernahme des Hofes so zu behandeln, als ständen sie zum anderen Ehegatten im gleichen Verwandtschaftsverhältnis. Stammt der Hof aber ganz oder zum größten Teil von der Seite eines Ehegatten, so gehen dessen Verwandte vor.
 (4) Sind der Elternteil und das Kind gleichzeitig verstorben, so ist das Kind als Anerbe des Hofes anzusehen. An die Stelle des Kindes treten dessen gesetzliche Erben, unter denen der Anerbe des ganzen Hofes nach § 15 zu bestimmen ist.
 
@@ -128,27 +128,27 @@ language_status: "official"
 (3) Das Verlassenschaftsgericht hat vor seiner Entscheidung eine Stellungnahme der Höfebehörde einzuholen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12035056","since":"1990-01-01","amended_by":"BGBl. Nr. 657/1989"} -->
+<!-- {"label":"§ 19","id":"NOR40173251","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **Zurücktreten des Anerben**
 **Wahlrecht der Miterben**
 § 19. (1) Ein nach § 15 berufener Anerbe, der zur Zeit des Erbanfalls bereits allein oder gemeinsam mit seinem Ehegatten, einem Elternteil oder einem Kind Eigentümer eines geschlossenen Hofes ist, hat als Übernehmer hinter den anderen Miterben zurückzustehen. Das Anerbenrecht geht auf den nach § 15 Nächstberufenen über. Der Anerbe behält jedoch sein Recht, wenn er seinen Hof, erforderlichenfalls mit Zustimmung seines Miteigentümers, dem Nächstberufenen um den nach § 21 zu ermittelnden Preis überläßt. Wenn keiner der Miterben diesen Hof übernehmen will, erlischt ihr Recht, das Zurückstehen des Anerben zu verlangen.
-(2) Wenn zu einem Nachlaß mehrere geschlossene Höfe gehören und mehrere Miterben nach § 15 eintreten, sind diese in der dort festgelegten Reihenfolge zur Übernahme je eines Hofes nach ihrer Wahl berufen. Gleiches gilt, wenn mehr Höfe als Erben vorhanden sind. Die gesetzlichen Erben eines Miterben treten an dessen Stelle. Unter ihnen hat derjenige die Wahl, dem nach der erwähnten Reihenfolge der Vorrang zukommt.
+(2) Wenn zu einer Verlassenschaft mehrere geschlossene Höfe gehören und mehrere Miterben nach § 15 eintreten, sind diese in der dort festgelegten Reihenfolge zur Übernahme je eines Hofes nach ihrer Wahl berufen. Gleiches gilt, wenn mehr Höfe als Erben vorhanden sind. Die gesetzlichen Erben eines Miterben treten an dessen Stelle. Unter ihnen hat derjenige die Wahl, dem nach der erwähnten Reihenfolge der Vorrang zukommt.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40046942","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
+<!-- {"label":"§ 20","id":"NOR40173252","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **Erbteilung**
 § 20. (1) Die Erbteilung erfolgt durch ein Übereinkommen zwischen dem Übernehmer und den übrigen Miterben, das vom Verlassenschaftsgericht zu genehmigen ist. Können sich die Miterben nicht einigen, so hat das Verlassenschaftsgericht nach Durchführung einer mündlichen Verhandlung die Erbteilung vorzunehmen.
 (2) Bei der Erbteilung ist der Hof (der erledigte Anteil) samt Zugehör (Abs. 4) dem Übernehmer zuzuweisen, der bis zur Höhe des Übernahmswertes Schuldner der Verlassenschaft wird. Anstelle des Hofes (des erledigten Anteils) ist dieser Betrag in die Erbteilung als Forderung der Verlassenschaft einzubeziehen; die übrigen Miterben sind in Geld abzufinden. Der Hof (der erledigte Anteil) scheidet mit der Rechtskraft des Zuweisungsbeschlusses aus der Verlassenschaft aus.
-(3) Diejenigen übrigen Miterben, die auf dem geschlossenen Hof mitgearbeitet haben, haben Anspruch auf angemessene Abgeltung ihrer in den letzten drei Jahren vor dem Tod des Erblassers geleisteten Dienste; dabei ist auf Art, Umfang und Dauer der Mitarbeit sowie auf die örtlichen Verhältnisse Bedacht zu nehmen. Können sich die Miterben nicht einigen, so hat das Verlassenschaftsgericht die Mitarbeit bei der Bestimmung der Abfindungsansprüche nach billigem Ermessen zu berücksichtigen.
-(4) Als Zugehör des geschlossenen Hofes im Sinn der §§ 294 bis 297 ABGB gelten alle zur ordentlichen Bewirtschaftung des Hofes erforderlichen beweglichen körperlichen Sachen, die im Eigentum des Erblassers gestanden sind. Können sich die Miterben nicht darüber einigen, welche Sachen zum Hof gehören, so hat das Verlassenschaftsgericht zu entscheiden.
+(3) Diejenigen übrigen Miterben, die auf dem geschlossenen Hof mitgearbeitet haben, haben Anspruch auf angemessene Abgeltung ihrer in den letzten drei Jahren vor dem Tod des Verstorbenen geleisteten Dienste; dabei ist auf Art, Umfang und Dauer der Mitarbeit sowie auf die örtlichen Verhältnisse Bedacht zu nehmen. Können sich die Miterben nicht einigen, so hat das Verlassenschaftsgericht die Mitarbeit bei der Bestimmung der Abfindungsansprüche nach billigem Ermessen zu berücksichtigen.
+(4) Als Zugehör des geschlossenen Hofes im Sinn der §§ 294 bis 297 ABGB gelten alle zur ordentlichen Bewirtschaftung des Hofes erforderlichen beweglichen körperlichen Sachen, die im Eigentum des Verstorbenen gestanden sind. Können sich die Miterben nicht darüber einigen, welche Sachen zum Hof gehören, so hat das Verlassenschaftsgericht zu entscheiden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12035058","since":"1990-01-01","amended_by":"BGBl. Nr. 657/1989"} -->
+<!-- {"label":"§ 21","id":"NOR40173253","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **Übernahmswert**
-§ 21. (1) Hat der Erblasser keine Verfügung über den Übernahmswert getroffen und können sich auch die Miterben darüber nicht einigen, so hat das Verlassenschaftsgericht den Wert des Hofes (des erledigten Anteils) nach billigem Ermessen so festzusetzen, daß der Übernehmer wohl bestehen kann. Dabei ist der Ertragswert des Hofes (des erledigten Anteils) angemessen zu berücksichtigen. Das Zugehör (§ 20 Abs. 4) ist bei der Feststellung des Übernahmswertes zu berücksichtigen, aber nicht selbständig zu schätzen.
+§ 21. (1) Hat der Verstorbene keine Verfügung über den Übernahmswert getroffen und können sich auch die Miterben darüber nicht einigen, so hat das Verlassenschaftsgericht den Wert des Hofes (des erledigten Anteils) nach billigem Ermessen so festzusetzen, daß der Übernehmer wohl bestehen kann. Dabei ist der Ertragswert des Hofes (des erledigten Anteils) angemessen zu berücksichtigen. Das Zugehör (§ 20 Abs. 4) ist bei der Feststellung des Übernahmswertes zu berücksichtigen, aber nicht selbständig zu schätzen.
 (2) Ein Unternehmen, das auf dem geschlossenen Hof betrieben wird und wirtschaftlich nicht unbedeutend ist, ist jedoch selbständig zu schätzen und nach dem Verkehrswert zu berücksichtigen.
 (3) Das Verlassenschaftsgericht hat der Schätzung mindestens zwei Sachverständige beizuziehen. Die Miterben können der Schätzung beiwohnen und ihre Einwendungen vorbringen.
 
@@ -161,19 +161,19 @@ language_status: "official"
 (3) Überträgt der Anerbe das Eigentum am Hof oder an dessen Teilen vor Ablauf der nach Abs. 1 vereinbarten oder bestimmten Frist durch ein Rechtsgeschäft unter Lebenden auf einen anderen, so werden die Abfindungsansprüche ohne Rücksicht auf die dem Anerben gewährte Frist sogleich fällig. Dies gilt nicht, wenn der Ehegatte, ein Elternteil oder ein Kind des Anerben das Eigentum am Hof oder an dessen Teilen erwirbt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12035060","since":"1990-01-01","amended_by":"BGBl. Nr. 657/1989"} -->
+<!-- {"label":"§ 23","id":"NOR40173254","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **Versorgungsansprüche**
-§ 23. (1) Minderjährige Nachkommen des Erblassers, die auf dem Hof aufwachsen und mit dem Anerben als Miterben eintreten, sind bis zu ihrer Selbsterhaltungsfähigkeit, längstens aber bis zum Eintritt der Volljährigkeit, weiter angemessen auf dem Hof zu erhalten, soweit sie ihren Unterhalt ohne Berücksichtigung bereits ausgezahlter Abfindungen weder aus eigenem Einkommen oder Vermögen bestreiten noch von anderer Seite erhalten können. Solange die Nachkommen des Erblassers auf dem Hof erhalten werden, werden ihre Abfindungsansprüche nicht fällig. Sie sind bei sonstigem Verlust ihrer Versorgungsansprüche zu einer ihren Kräften entsprechenden üblichen Mithilfe auf dem Hof verpflichtet.
-(2) Abs. 1 ist auf volljährige Nachkommen des Erblassers, die sich infolge einer psychischen Krankheit, einer geistigen Behinderung oder eines körperlichen Gebrechens auch unter Berücksichtigung bereits ausgezahlter Abfindungen nicht selbst erhalten können, insoweit anzuwenden, als dies mit der Leistungsfähigkeit des Hofes vereinbar ist.
-(3) Wenn minderjährige Nachkommen des Erblassers (Abs. 1) eine auswärtige Berufsausbildung erhalten oder erhalten sollen, deren Kosten durch ihr Einkommen und Vermögen nicht gedeckt werden, hat der Anerbe von den ihnen zustehenden und gestundeten Abfindungsansprüchen das Fehlende in monatlichen Raten zu leisten. Reichen die Abfindungsansprüche nicht aus, so hat der Anerbe die Kosten der Berufsausbildung insoweit zu bestreiten, als dies mit der Leistungsfähigkeit des Hofes vereinbar ist.
+§ 23. (1) Minderjährige Nachkommen des Verstorbenen, die auf dem Hof aufwachsen und mit dem Anerben als Miterben eintreten, sind bis zu ihrer Selbsterhaltungsfähigkeit, längstens aber bis zum Eintritt der Volljährigkeit, weiter angemessen auf dem Hof zu erhalten, soweit sie ihren Unterhalt ohne Berücksichtigung bereits ausgezahlter Abfindungen weder aus eigenem Einkommen oder Vermögen bestreiten noch von anderer Seite erhalten können. Solange die Nachkommen des Verstorbenen auf dem Hof erhalten werden, werden ihre Abfindungsansprüche nicht fällig. Sie sind bei sonstigem Verlust ihrer Versorgungsansprüche zu einer ihren Kräften entsprechenden üblichen Mithilfe auf dem Hof verpflichtet.
+(2) Abs. 1 ist auf volljährige Nachkommen des Verstorbenen, die sich infolge einer psychischen Krankheit, einer geistigen Behinderung oder eines körperlichen Gebrechens auch unter Berücksichtigung bereits ausgezahlter Abfindungen nicht selbst erhalten können, insoweit anzuwenden, als dies mit der Leistungsfähigkeit des Hofes vereinbar ist.
+(3) Wenn minderjährige Nachkommen des Verstorbenen (Abs. 1) eine auswärtige Berufsausbildung erhalten oder erhalten sollen, deren Kosten durch ihr Einkommen und Vermögen nicht gedeckt werden, hat der Anerbe von den ihnen zustehenden und gestundeten Abfindungsansprüchen das Fehlende in monatlichen Raten zu leisten. Reichen die Abfindungsansprüche nicht aus, so hat der Anerbe die Kosten der Berufsausbildung insoweit zu bestreiten, als dies mit der Leistungsfähigkeit des Hofes vereinbar ist.
 (4) Das Verlassenschaftsgericht hat auf Antrag der Beteiligten in Streitigkeiten über die in den Abs. 1 bis 3 angeführten Versorgungsansprüche auch nach der Einantwortung im Verfahren außer Streitsachen zu entscheiden. In der Einantwortungsurkunde ist anzuordnen, daß diese Ansprüche als Reallasten mit dem Eigentum des Anerben einzuverleiben sind, wobei sie Abfindungsansprüchen (§ 22) im Rang vorgehen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12035061","since":"1990-01-01","amended_by":"BGBl. Nr. 657/1989"} -->
+<!-- {"label":"§ 24","id":"NOR40173255","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
 
-§ 24. (1) Dem auf dem Hof lebenden Ehegatten des Erblassers, der nicht Anerbe ist, gebührt ein den ortsüblichen Lebensumständen und der Leistungsfähigkeit des Hofes angemessener Unterhalt auf Lebenszeit (Ausgedinge), soweit er sich weder aus eigenem Einkommen oder Vermögen noch aus den Einkünften einer zumutbaren Erwerbstätigkeit erhalten kann. Das Ausgedinge kann aus berücksichtigungswürdigen Gründen vermindert, erhöht oder anders gestaltet werden; berücksichtigungswürdige Gründe liegen insbesondere vor, wenn der Anerbe das Ausgedinge infolge einer unverschuldeten Verschlechterung seiner wirtschaftlichen Verhältnisse nicht mehr im selben Ausmaß tragen kann, der Ausgedingsberechtigte mit den ihm zustehenden Leistungen infolge einer unverschuldeten Erhöhung seiner Bedürfnisse nicht mehr auskommen kann oder den Beteiligten auf Grund ständiger Streitigkeiten das weitere Verbleiben des Ausgedingsberechtigten auf dem geschlossenen Hof nicht mehr zugemutet werden kann.
-(2) Dem auf dem Hof lebenden Ehegatten des Erblassers steht daran ein Fruchtgenußrecht bis zur Volljährigkeit des Anerben zu, wenn dieser ein Nachkomme des Erblassers oder des Ehegatten ist. Der Ehegatte ist bei sonstigem Verlust seines Rechtes zur Bewirtschaftung des Hofes verpflichtet. Solange er das Fruchtgenußrecht in Anspruch nimmt, kann er das Ausgedinge (Abs. 1) nicht verlangen. Er hat den Anerben und die Nachkommen des Erblassers zu versorgen (§ 23) und aus den Erträgnissen des Hofes die dem Anerben sonst auferlegten Leistungen zu erbringen. Reichen die Erträgnisse nicht aus, so bleibt der Anerbe für den Rest verpflichtet.
+§ 24. (1) Dem auf dem Hof lebenden Ehegatten des Verstorbenen, der nicht Anerbe ist, gebührt ein den ortsüblichen Lebensumständen und der Leistungsfähigkeit des Hofes angemessener Unterhalt auf Lebenszeit (Ausgedinge), soweit er sich weder aus eigenem Einkommen oder Vermögen noch aus den Einkünften einer zumutbaren Erwerbstätigkeit erhalten kann. Das Ausgedinge kann aus berücksichtigungswürdigen Gründen vermindert, erhöht oder anders gestaltet werden; berücksichtigungswürdige Gründe liegen insbesondere vor, wenn der Anerbe das Ausgedinge infolge einer unverschuldeten Verschlechterung seiner wirtschaftlichen Verhältnisse nicht mehr im selben Ausmaß tragen kann, der Ausgedingsberechtigte mit den ihm zustehenden Leistungen infolge einer unverschuldeten Erhöhung seiner Bedürfnisse nicht mehr auskommen kann oder den Beteiligten auf Grund ständiger Streitigkeiten das weitere Verbleiben des Ausgedingsberechtigten auf dem geschlossenen Hof nicht mehr zugemutet werden kann.
+(2) Dem auf dem Hof lebenden Ehegatten des Verstorbenen steht daran ein Fruchtgenußrecht bis zur Volljährigkeit des Anerben zu, wenn dieser ein Nachkomme des Verstorbenen oder des Ehegatten ist. Der Ehegatte ist bei sonstigem Verlust seines Rechtes zur Bewirtschaftung des Hofes verpflichtet. Solange er das Fruchtgenußrecht in Anspruch nimmt, kann er das Ausgedinge (Abs. 1) nicht verlangen. Er hat den Anerben und die Nachkommen des Verstorbenen zu versorgen (§ 23) und aus den Erträgnissen des Hofes die dem Anerben sonst auferlegten Leistungen zu erbringen. Reichen die Erträgnisse nicht aus, so bleibt der Anerbe für den Rest verpflichtet.
 (3) § 23 Abs. 4 gilt für die in den Abs. 1 und 2 genannten Ansprüche des überlebenden Ehegatten sinngemäß. Das Fruchtgenußrecht (Abs. 2) ist jedoch als Dienstbarkeit einzuverleiben.
 
 ## § 25
@@ -189,7 +189,7 @@ language_status: "official"
 (5) Die Durchführung einer Nachtragserbteilung können die übrigen Miterben des Anerben und deren gesetzliche Erben beantragen. Dieses Recht erlischt drei Jahre nach der Einverleibung des Eigentums des Erwerbers.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12035063","since":"1990-01-01","amended_by":"BGBl. Nr. 657/1989"} -->
+<!-- {"label":"§ 26","id":"NOR40173257","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **Verfügungen des Hofeigentümers**
 **Pflichtteilsrecht**
@@ -197,7 +197,7 @@ language_status: "official"
 (2) Die Erbteilungsvorschriften sind mit Ausnahme der §§ 15, 16, 18 und 19 bei der gewillkürten Rechtsnachfolge von Todes wegen anzuwenden, wenn
 - 1. der Alleineigentümer eines geschlossenen Hofes eine der unter die gesetzlichen Erben fallenden Personen allein oder gemeinsam mit ihrem Ehegatten, Elternteil oder Kind als Übernehmer berufen hat, oder
 - 2. der Miteigentümer eines Ehegatten- oder Elternteil-Kind-Hofes den überlebenden Miteigentümer allein oder gemeinsam mit dessen Ehegatten, Elternteil oder Kind als Übernehmer berufen hat.
-(3) Das Pflichtteilsrecht wird durch die Erbteilungsvorschriften nicht berührt. Der Pflichtteilsberechnung ist in den im Abs. 2 genannten Fällen der Übernahmswert des Hofes (des erledigten Anteils) zugrunde zu legen. Die den Miterben und deren gesetzlichen Erben in den §§ 20 Abs. 3 und 21 bis 25 eingeräumten Rechte stehen auch den Noterben und deren gesetzlichen Erben zu, wobei eine Aufschiebung der Fälligkeit ihrer Ansprüche nicht als Einschränkung oder Verkürzung der Pflichtteile anzusehen ist.
+(3) Das Pflichtteilsrecht wird durch die Erbteilungsvorschriften nicht berührt. Der Pflichtteilsberechnung ist in den im Abs. 2 genannten Fällen der Übernahmswert des Hofes (des erledigten Anteils) zugrunde zu legen. Die den Miterben und deren gesetzlichen Erben in den §§ 20 Abs. 3 und 21 bis 25 eingeräumten Rechte stehen auch den Pflichtteilsberechtigten und deren gesetzlichen Erben zu, wobei eine Aufschiebung der Fälligkeit ihrer Ansprüche nicht als Einschränkung oder Verkürzung der Pflichtteile anzusehen ist.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12022783","since":"1947-05-29","amended_by":"BGBl. Nr. 85/1947"} -->
