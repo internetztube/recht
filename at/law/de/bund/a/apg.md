@@ -49,12 +49,12 @@ versicherten Personen.
 (2) Als Zeiten einer Pflichtversicherung nach Abs. 1 Z 1 gelten auch Zeiten einer Pflichtversicherung nach § 225 Abs. 1 Z 4 bis 7 ASVG, für die ein Überweisungs- oder Anrechnungsbetrag geleistet wurde, sowie Zeiten einer Anhaltung nach § 506a ASVG.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40154108","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 4","id":"NOR40190576","since":"2017-01-01","amended_by":"BGBl. I Nr. 29/2017"} -->
 
 **ABSCHNITT 2**
 **Leistungen**
 **Alterspension, Anspruch**
-§ 4. (1) Anspruch auf Alterspension hat die versicherte Person nach Vollendung des 65. Lebensjahres (Regelpensionsalter), wenn bis zum Stichtag (§ 223 Abs. 2 ASVG) mindestens 180 Versicherungsmonate nach diesem Bundesgesetz (§ 3) vorliegen, von denen mindestens 84 auf Grund einer Erwerbstätigkeit erworben wurden (Mindestversicherungszeit).
+§ 4. (1) Anspruch auf Alterspension hat die versicherte Person nach Vollendung des 65. Lebensjahres (Regelpensionsalter), wenn bis zum Stichtag (§ 223 Abs. 2 ASVG) mindestens 180 Versicherungsmonate nach diesem oder einem anderen Bundesgesetz vorliegen, von denen mindestens 84 auf Grund einer Erwerbstätigkeit erworben wurden (Mindestversicherungszeit).
 (2) Abweichend von Abs. 1 kann die Alterspension bereits nach Vollendung des 62. Lebensjahres beansprucht werden (Korridorpension), wenn die versicherte Person
 - 1. mindestens 480 für die Leistung zu berücksichtigende Versicherungsmonate nach diesem oder einem anderen Bundesgesetz erworben hat und
 - 2. am Stichtag (§ 223 Abs. 2 ASVG) weder einer Pflichtversicherung in der Pensionsversicherung auf Grund einer Erwerbstätigkeit unterliegt noch ein Erwerbseinkommen bezieht, welches das nach § 5 Abs. 2 ASVG jeweils in Betracht kommende Monatseinkommen übersteigt.
@@ -165,7 +165,7 @@ Das Ausmaß der Leistung ergibt sich aus der Leistung nach Z 1, wenn die Zahl de
 (4) Die Abs. 1 bis 3 sind nicht auf die Kontoerstgutschrift nach § 15 anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40060238","since":"2005-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40191787","since":"2017-01-01","amended_by":"BGBl. I Nr. 38/2017"} -->
 
 **Übertragung von Gutschriften bei Kindererziehung**
 § 14. (1) Der nicht nach § 8 Abs. 1 Z 2 lit. g ASVG oder nach § 3 Abs. 3 Z 4 GSVG oder nach § 4a Z 4 BSVG versicherte Elternteil kann auf Antrag bis zu 50% seiner Teilgutschrift nach § 11 Z 4, soweit sich diese auf eine Erwerbstätigkeit gründet, auf das Pensionskonto des nach § 8 Abs. 1 Z 2 lit. g ASVG oder nach § 3 Abs. 3 Z 4 GSVG oder nach § 4a Z 4 BSVG versicherten Elternteiles übertragen lassen. Die Übertragung ist nur dann zulässig, wenn noch keiner der Elternteile Anspruch auf eine Pension aus eigener Pensionsversicherung hat.
