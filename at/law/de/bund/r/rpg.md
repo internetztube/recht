@@ -21,7 +21,7 @@ language_status: "official"
 (3) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke umfassen Frauen und Männer gleichermaßen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12034227","since":"1988-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40189302","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
 
 **Zulassung zur Gerichtspraxis**
 § 2. (1) Auf die Zulassung zur Gerichtspraxis besteht in dem Ausmaß ein Rechtsanspruch, in dem die Gerichtspraxis gesetzlich als Berufs-, Ernennungs- oder Eintragungserfordernis vorgesehen ist. Die Zulassung für einen längeren Zeitraum kann nach Maßgabe der budgetären, personellen und räumlichen Möglichkeiten erfolgen.
@@ -57,11 +57,11 @@ language_status: "official"
 (4) Wünschen des Rechtspraktikanten zu der vom Präsidenten des Oberlandesgerichtes und vom Vorsteher des Gerichtes zu treffenden Auswahl soll nach Maßgabe der Erfordernisse der Ausbildung und der dienstlichen Interessen tunlichst entsprochen werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40168029","since":"2015-07-01","amended_by":"BGBl. I Nr. 13/2015"} -->
+<!-- {"label":"§ 6","id":"NOR40180939","since":"2017-01-01","amended_by":"BGBl. I Nr. 39/2016"} -->
 
 **Gestaltung der Ausbildung**
 § 6. (1) Die Ausbildung ist so zu gestalten, daß der Rechtspraktikant durch Mithilfe an der Bearbeitung der bei Gericht vorkommenden Angelegenheiten der Rechtspflege einen möglichst umfassenden Einblick in die richterliche Tätigkeit sowie in die Aufgaben der Geschäftsstelle erhält und die sonstigen gerichtlichen Einrichtungen kennenlernt. Er ist soviel wie möglich zur Ausarbeitung von Entscheidungsentwürfen und zu anderer konzeptiver Vorarbeit heranzuziehen. Er ist – soweit dies mit dem Zweck der Ausbildung vereinbar ist – auch als Schriftführer einzusetzen. Die Verwendung als Schriftführer hat grundsätzlich nicht im bloßen Schreiben nach Ansage zu bestehen.
-(2) Nach Absolvierung der Gerichtspraxis in jenem Ausmaß, in dem die Gerichtspraxis als Berufs-, Ernennungs- oder Eintragungserfordernis vorgesehen ist (§ 2 Abs. 1), gilt § 10 Abs. 1 RStDG sinngemäß.
+(2) Ab dem sechsten Ausbildungsmonat der Gerichtspraxis ist § 10 Abs. 1 RStDG sinngemäß anzuwenden.
 (3) Rechtspraktikantinnen und Rechtspraktikanten können nach einer fünfmonatigen Ausbildung bei einem Bezirks- und Landesgericht (bzw. bei einer Staatsanwaltschaft) unter sinngemäßer Anwendung dieses Bundesgesetzes auch
 - 1. bei einem Oberlandesgericht,
 - 2. bei einer Oberstaatsanwaltschaft,
@@ -148,10 +148,10 @@ ausgebildet werden.
 § 16. Den Rechtspraktikanten gebührt für die Dauer der Gerichtspraxis ein Ausbildungsbeitrag.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40124630","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 17","id":"NOR40180940","since":"2017-01-01","amended_by":"BGBl. I Nr. 39/2016"} -->
 
 **Höhe des Ausbildungsbeitrages**
-§ 17. (1) Der Ausbildungsbeitrag beträgt für einen Kalendermonat 1 035 Euro.
+§ 17. (1) Der Ausbildungsbeitrag beträgt für einen Kalendermonat 50% des Monatsentgelts einer Vertragsbediensteten oder eines Vertragsbediensteten während der Ausbildungsphase (§ 72 Abs. 1 VBG) der Entlohnungsgruppe v1, Entlohnungsstufe 1.
 (2) Für je drei Monate der Gerichtspraxis gebührt eine Sonderzahlung in Höhe von 50 vH des Ausbildungsbeitrages gemäß Abs. 1 und der Kinderzulage gemäß § 19.
 
 ## § 18
@@ -216,10 +216,10 @@ ausgebildet werden.
 § 26a. Der Bundesminister für Justiz ist ermächtigt, die ausbildungsbezogenen und sonstigen mit dem Ausbildungsverhältnis in unmittelbarem Zusammenhang stehenden personenbezogenen Daten der Rechtspraktikanten automationsunterstützt zu verarbeiten. Soweit eine derartige Verarbeitung nicht als Standardanwendung im Sinne des § 17 Abs. 2 Z 6 des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, zu melden ist, darf sie erst nach ihrer Registrierung im Datenverarbeitungsregister aufgenommen werden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40160165","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 27","id":"NOR40180941","since":"2017-01-01","amended_by":"BGBl. I Nr. 39/2016"} -->
 
 **Zuständigkeit und Verfahren**
-§ 27. Auf die nach diesem Bundesgesetz durchzuführenden Verfahren ist das Allgemeine Verwaltungsverfahrensgesetz 1991 – AVG, BGBl. Nr. 51/1991, anzuwenden. Zuständige Behörde ist die Präsidentin bzw. der Präsident des Oberlandesgerichts. Beschwerden gegen Bescheide, mit denen die Ausschließung von der Gerichtspraxis verfügt wird oder mit denen der Ausbildungsbeitrag gekürzt wird, haben keine aufschiebende Wirkung.
+§ 27. Zuständige Behörde für die nach diesem Bundesgesetz durchzuführenden Verfahren ist die Präsidentin bzw. der Präsident des Oberlandesgerichts. Beschwerden gegen Bescheide, mit denen die Ausschließung von der Gerichtspraxis verfügt wird oder mit denen der Ausbildungsbeitrag gekürzt wird, haben keine aufschiebende Wirkung.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12034253","since":"1988-01-01"} -->
