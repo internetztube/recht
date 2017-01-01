@@ -29,12 +29,12 @@ language_status: "official"
 - 2. Auftraggeber, wer Waren durch Heimarbeiter herstellen, bearbeiten, verarbeiten oder verpacken lässt, und zwar auch dann, wenn keine Gewinnerzielung beabsichtigt ist oder die Waren für den Verbrauch bzw. Gebrauch durch die eigenen Dienstnehmer bestimmt sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40108503","since":"2009-08-01","amended_by":"BGBl. I Nr. 74/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40181302","since":"2017-01-01","amended_by":"BGBl. I Nr. 44/2016"} -->
 
 **II. Hauptstück**
 **Allgemeine Schutzbestimmungen**
 **Meldung bei Vergabe von Heimarbeit**
-§ 5. (1) Auftraggeber haben anlässlich der erstmaligen Vergabe von Heimarbeit hierüber dem nach dem Standort des Auftraggebers zuständigen Arbeitsinspektorat Meldung zu erstatten.
+§ 5. (1) Auftraggeber haben anlässlich der erstmaligen Vergabe von Heimarbeit hierüber dem nach dem Standort des Auftraggebers zuständigen Träger der Krankenversicherung Meldung zu erstatten.
 (2) Die Meldung hat folgende Angaben über den Auftraggeber zu enthalten:
 - 1. Name,
 - 2. Art des Betriebes,
@@ -46,7 +46,7 @@ language_status: "official"
 - 3. Art der Beschäftigung: Art des Arbeitsstückes und Art der Bearbeitung, Verarbeitung, Herstellung oder Verpackung und
 - 4. Datum des Beginns des Beschäftigungsverhältnisses.
 (4) Die Meldung ist innerhalb einer Woche nach der erstmaligen Vergabe von Heimarbeit zu erstatten.
-(5) Bis zum 15. Jänner eines jeden Jahres ist dem Arbeitsinspektorat, in dessen Aufsichtsbezirk der Auftraggeber seinen Standort hat, eine Liste der beschäftigten Heimarbeiter vorzulegen. Außerhalb dieses Termins ist die Liste der beschäftigten Heimarbeiter dem Arbeitsinspektorat auf Verlangen vorzulegen.
+(5) Bis zum 15. Jänner eines jeden Jahres ist dem zuständigen Träger der Krankenversicherung eine Liste der beschäftigten Heimarbeiter vorzulegen. Außerhalb dieses Termins ist die Liste der beschäftigten Heimarbeiter dem Träger der Krankenversicherung auf Verlangen vorzulegen.
 (6) Meldungen nach Abs. 1 und 5 sind von Stempelgebühren des Bundes befreit.
 
 ## § 8
@@ -65,7 +65,7 @@ language_status: "official"
 (2) Meldet der Auftraggeber den Heimarbeiter von der Krankenversicherung ab, so hat er diesem unverzüglich eine Durchschrift der Abmeldung zu übermitteln.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40108508","since":"2009-08-01","amended_by":"BGBl. I Nr. 74/2009"} -->
+<!-- {"label":"§ 10","id":"NOR40181303","since":"2017-01-01","amended_by":"BGBl. I Nr. 44/2016"} -->
 
 **Ausgabe- und Abrechnungsnachweise**
 § 10. (1) Der Auftraggeber hat über jede unmittelbare Ausgabe (Zustellung) von Heimarbeit an Heimarbeiter, über jede Übernahme (Abholung) der durchgeführten Heimarbeit und über die Entgeltzahlung (§ 9) Nachweise in zweifacher Ausfertigung zu führen. Für Ausgabe (Zustellung), Übernahme (Abholung) und Entgeltzahlung kann ein gemeinsamer Nachweis geführt werden. Werden gesonderte Nachweise für die Ausgabe und Übernahme geführt, sind diese Nachweise dem Abrechnungsnachweis anzuschließen.
@@ -94,7 +94,7 @@ language_status: "official"
 - 14. Höhe des auszuzahlenden Betrages,
 - 15. Datum der Auszahlung (Überweisung).
 (5) Der mit Heimarbeit Beschäftigte hat den Erhalt des auszuzahlenden Betrages auf dem Abrechnungsnachweis zu bestätigen. Erfolgt die Entgeltauszahlung mittels Überweisung, so ist die Unterschrift, des mit Heimarbeit Beschäftigten durch den vom Auftraggeber einzutragenden Hinweis auf die Überweisung zu ersetzen.
-(6) Die gemäß Abs. 1 bis 4 zu führenden Nachweise sind jeweils mit fortlaufenden Nummern zu versehen. Für jeden Heimarbeiter ist ein eigener namentlich zuordenbarer Nachweis zu verwenden. Die Erstausfertigung ist drei Jahre im Betrieb des Auftraggebers nach Heimarbeitern und Namen geordnet aufzubewahren und auf Verlangen den Organen der Arbeitsinspektion, dem zuständigen Krankenversicherungsträger und den zuständigen gesetzlichen und freiwilligen Interessenvertretungen vorzulegen. Die Zweitausfertigung ist dem mit Heimarbeit Beschäftigten zu übergeben und von diesem aufzubewahren. Der Auftraggeber hat dem mit Heimarbeit Beschäftigten eine entsprechende Vorrichtung zur Abheftung der Zweitausfertigungen zur Verfügung zu stellen.
+(6) Die gemäß Abs. 1 bis 4 zu führenden Nachweise sind jeweils mit fortlaufenden Nummern zu versehen. Für jeden Heimarbeiter ist ein eigener namentlich zuordenbarer Nachweis zu verwenden. Die Erstausfertigung ist drei Jahre im Betrieb des Auftraggebers nach Heimarbeitern und Namen geordnet aufzubewahren und auf Verlangen dem zuständigen Krankenversicherungsträger und den zuständigen gesetzlichen und freiwilligen Interessenvertretungen vorzulegen. Die Zweitausfertigung ist dem mit Heimarbeit Beschäftigten zu übergeben und von diesem aufzubewahren. Der Auftraggeber hat dem mit Heimarbeit Beschäftigten eine entsprechende Vorrichtung zur Abheftung der Zweitausfertigungen zur Verfügung zu stellen.
 (7) Auftraggeber, die die Lohnverrechnung mittels automationsunterstützter Datenverarbeitung durchführen, können die Nachweise gemäß Abs. 1 bis 4 im gleichen Verfahren erstellen. Die Nachvollziehbarkeit und Überprüfbarkeit der Berechnung der Entgelte muß durch einen schriftlichen Ausdruck gewährleistet sein.
 (8) Abs. 2 Z 3 findet bei der Herstellung neuer Muster, die als Einzelstücke erst auszuarbeiten sind, keine Anwendung.
 
@@ -243,10 +243,10 @@ language_status: "official"
 (15) Der Abschnitt 2 des Art. I des Entgeltfortzahlungsgesetzes gilt sinngemäß, sofern der Heimarbeiter während der letzten 14 Tage vor Eintritt der Arbeitsverhinderung beim zuständigen Krankenversicherungsträger gemäß § 33 ASVG angemeldet war. Nimmt ein Heimarbeiter nach einer kürzer als 61 Tage dauernden Arbeitsunterbrechung seine Tätigkeit bei demselben Auftraggeber wieder auf, so besteht ab diesem Zeitpunkt der Erstattungsanspruch des Auftraggebers, sofern der Heimarbeiter während der letzten 14 Tage vor der Arbeitsunterbrechung beim zuständigen Krankenversicherungsträger angemeldet war.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40108527","since":"2009-08-01","amended_by":"BGBl. I Nr. 74/2009"} -->
+<!-- {"label":"§ 26","id":"NOR40181304","since":"2017-01-01","amended_by":"BGBl. I Nr. 44/2016"} -->
 
 **Leistung im Pflegefall**
-§ 26. (1) Ist ein Zeitpunkt des Eintritts des Verhinderungsfalles dem Versicherungsschutz gemäß § 122 ASVG unterliegender Heimarbeiter an der Leistung seiner Arbeit wegen der notwendigen Pflege seines im gemeinsamen Haushalt lebenden erkrankten Kindes (Wahl- oder Pflegekindes), welches das zwölfte Lebensjahr noch nicht überschritten hat, nachweislich verhindert, so hat er gegenüber dem zuständigen Krankenversicherungsträger Anspruch auf Entgeltersatz aus den Mitteln der Krankenversicherung bis zum Höchstausmaß von sechs Tagen. Dieser Anspruch besteht nur einmal innerhalb eines Kalenderjahres.
+§ 26. (1) Ist ein Zeitpunkt des Eintritts des Verhinderungsfalles dem Versicherungsschutz gemäß § 122 ASVG unterliegender Heimarbeiter an der Leistung seiner Arbeit wegen der notwendigen Pflege seines im gemeinsamen Haushalt lebenden erkrankten Kindes (Wahl- oder Pflegekindes) oder im gemeinsamen Haushalt lebenden leiblichen Kindes des anderen Ehegatten oder eingetragenen Partners oder Lebensgefährten, welches das zwölfte Lebensjahr noch nicht überschritten hat, nachweislich verhindert, so hat er gegenüber dem zuständigen Krankenversicherungsträger Anspruch auf Entgeltersatz aus den Mitteln der Krankenversicherung bis zum Höchstausmaß von sechs Tagen. Dieser Anspruch besteht nur einmal innerhalb eines Kalenderjahres.
 (2) Das Ausmaß des Entgeltersatzes richtet sich nach dem täglichen Wochengeld gemäß § 102a Abs. 5 GSVG, BGBl. Nr. 560/1978, in der jeweils geltenden Fassung.
 (3) Der Heimarbeiter ist verpflichtet, ohne Verzug die Arbeitsverhinderung dem zuständigen Krankenversicherungsträger unter Vorlage einer ärztlichen Bestätigung über die Notwendigkeit der Pflege (Abs. 1) und deren Dauer bekanntzugeben. Er ist weiters verpflichtet, ohne Verzug die Arbeitsverhinderung dem Auftraggeber bekanntzugeben und auf dessen Verlangen eine Ablichtung der ärztlichen Bestätigung vorzulegen.
 (4) Durch Arbeitsverhinderungen gemäß Abs. 1 wird das Heimarbeitsverhältnis nicht unterbrochen. Ein allfällig vereinbarter Liefertermin verschiebt sich entsprechend der Dauer der Arbeitsverhinderung.
@@ -310,14 +310,14 @@ language_status: "official"
 - 3. § 149 ArbVG mit der Maßgabe, dass auch ein Recht zur Einsichtnahme in die vom Bundeseinigungsamt beschlossenen Heimarbeitstarife und die beim Bundesminister für Arbeit, Soziales und Konsumentenschutz hinterlegten Heimarbeitsgesamtverträge besteht.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40108537","since":"2009-08-01","amended_by":"BGBl. I Nr. 74/2009"} -->
+<!-- {"label":"§ 34","id":"NOR40181305","since":"2017-01-01","amended_by":"BGBl. I Nr. 44/2016"} -->
 
 **Abschnitt 2**
 **Heimarbeitstarife**
 § 34. (1) Das Bundeseinigungsamt hat auf Antrag einer kollektivvertragsfähigen Körperschaft der Arbeitnehmer Heimarbeitstarife zu erlassen, durch die Arbeits- und Lieferungsbedingungen für Heimarbeiter geregelt werden. Ein Heimarbeitstarif kann nur erlassen werden, wenn für die von dem Heimarbeitstarif zu erfassenden Personen die im Heimarbeitstarif festzulegenden Arbeits- und Lieferungsbedingungen nicht bereits in einem Heimarbeitsgesamtvertrag geregelt sind.
 (2) Im Beschluß sind der Inhalt, der Geltungsumfang, der Beginn der Wirksamkeit und die Geltungsdauer des Heimarbeitstarifes festzusetzen. Enthält ein Heimarbeitstarif Bestimmungen, wonach die Höhe des Entgelts bzw. die Höhe allfälliger Sonderzahlungen den für Betriebsarbeiter des betreffenden Erzeugungszweiges vorgenommenen kollektivvertraglichen Abänderungen anzugleichen sind, so kann als Beginn der Wirksamkeit des Heimarbeitstarifes, in dem die Angleichung beschlossen wird, der Zeitpunkt des Inkrafttretens des die Abänderung für Betriebsarbeiter enthaltenden Kollektivvertrages festgesetzt werden.
 (3) Der Heimarbeitstarif ist im Bundesgesetzblatt II kundzumachen.
-(4) Je eine Abschrift des Heimarbeitstarifes ist vom Bundeseinigungsamt dem Bundesminister für Arbeit, Soziales und Konsumentenschutz, den nach dem örtlichen Wirkungsbereich des Heimarbeitstarifes zuständigen Arbeitsinspektoraten und den in Betracht kommenden Interessenvertretungen der Arbeitnehmer und der Arbeitgeber zu übermitteln. Eine Ausfertigung ist vom Bundeseinigungsamt dem Kataster der Heimarbeitstarife einzuverleiben.
+(4) Je eine Abschrift des Heimarbeitstarifes ist vom Bundeseinigungsamt dem Bundesminister für Arbeit, Soziales und Konsumentenschutz, den nach dem örtlichen Wirkungsbereich des Heimarbeitstarifes zuständigen Trägern der Krankenversicherung und den in Betracht kommenden Interessenvertretungen der Arbeitnehmer und der Arbeitgeber zu übermitteln. Eine Ausfertigung ist vom Bundeseinigungsamt dem Kataster der Heimarbeitstarife einzuverleiben.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40108538","since":"2009-08-01","amended_by":"BGBl. I Nr. 74/2009"} -->
@@ -367,11 +367,11 @@ language_status: "official"
 (3) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat den Abschluss eines jeden bei ihm hinterlegten Heimarbeitsgesamtvertrages durch Einschaltung im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Die Kundmachung ist binnen einer Woche nach Vorlage des Heimarbeitsgesamtvertrages zu veranlassen. Die Kosten der Kundmachung sind von den vertragschließenden Parteien zu gleichen Teilen zu tragen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40108550","since":"2009-08-01","amended_by":"BGBl. I Nr. 74/2009"} -->
+<!-- {"label":"§ 47","id":"NOR40181306","since":"2017-01-01","amended_by":"BGBl. I Nr. 44/2016"} -->
 
 § 47. Der Hinterleger eines Heimarbeitsgesamtvertrages hat je eine Ausfertigung des Heimarbeitsgesamtvertrages zu übermitteln:
 - 1. der Bundesanstalt Statistik Österreich,
-- 2. den nach dem örtlichen Wirkungsbereich des Heimarbeitsgesamtvertrages zuständigen Arbeitsinspektoraten,
+- 2. den nach dem örtlichen Wirkungsbereich des Heimarbeitsgesamtvertrages zuständigen Trägern der Krankenversicherung,
 - 3. den nach dem Geltungsbereich des Heimarbeitsgesamtvertrages in Betracht kommenden gesetzlichen Interessenvertretungen der Auftraggeber und der Heimarbeiter, sofern diese nicht selbst vertragschließende Parteien sind.
 
 ## § 48
@@ -380,7 +380,7 @@ language_status: "official"
 § 48. Die Bestimmungen der §§ 45 bis 47 gelten sinngemäß auch für Abänderungen und Verlängerungen von Heimarbeitsgesamtverträgen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40108552","since":"2009-08-01","amended_by":"BGBl. I Nr. 74/2009"} -->
+<!-- {"label":"§ 49","id":"NOR40181307","since":"2017-01-01","amended_by":"BGBl. I Nr. 44/2016"} -->
 
 **Geltungsdauer des Heimarbeitsgesamtvertrages**
 § 49. (1) Enthält der Heimarbeitsgesamtvertrag keine Vorschriften über seine Geltungsdauer, so kann er nach Ablauf eines Jahres jederzeit mit einer Frist von drei Monaten zum Letzten eines Kalendermonates gekündigt werden; die Kündigung muß zu ihrer Rechtswirksamkeit gegenüber der anderen vertragschließenden Partei mittels eingeschriebenen Briefes ausgesprochen werden.
@@ -388,36 +388,12 @@ language_status: "official"
 (3) Verliert eine Berufsvereinigung die Kollektivvertragsfähigkeit, so erlöschen die von dieser Berufsvereinigung abgeschlossenen Heimarbeitsgesamtverträge mit dem Tag, an dem die Entscheidung über das Erlöschen der Kollektivvertragsfähigkeit im „Amtsblatt zur Wiener Zeitung“ kundgemacht wird.
 (4) Ein von einer gesetzlichen Interessenvertretung abgeschlossener Heimarbeitsgesamtvertrag erlischt für die Mitglieder einer zum Abschluß eines Heimarbeitsgesamtvertrages fähigen Berufsvereinigung mit dem Tag, an dem ein von der Berufsvereinigung abgeschlossener Heimarbeitsgesamtvertrag in Wirksamkeit tritt.
 (5) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat das Erlöschen des Heimarbeitsgesamtvertrages jeweils binnen einer Woche nach Einlagen der Anzeige gemäß Abs. 2 sowie nach dem in Abs. 3 und 4 bezeichneten Tag im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Die Bestimmungen des § 46 Abs. 3 gelten sinngemäß.
-(6) Das Erlöschen eines Heimarbeitsgesamtvertrages hat der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Kataster der Heimarbeitsgesamtverträge vorzumerken. Gleichzeitig sind hievon die zuständigen Arbeitsinspektorate zu verständigen.
+(6) Das Erlöschen eines Heimarbeitsgesamtvertrages hat der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Kataster der Heimarbeitsgesamtverträge vorzumerken. Gleichzeitig sind hievon die zuständigen Träger der Krankenversicherung zu verständigen.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12094791","since":"1961-04-27"} -->
 
 § 50. Die Rechtswirkungen des Heimarbeitsgesamtvertrages bleiben nach seinem Erlöschen für Vertragsverhältnisse, die unmittelbar vor seinem Erlöschen durch ihn erfaßt waren, so lange aufrecht, als für diese Vertragsverhältnisse nicht ein neuer Heimarbeitsgesamtvertrag oder ein Heimarbeitstarif wirksam oder nicht ein neuer Einzelvertrag abgeschlossen wird.
-
-## § 51
-<!-- {"label":"§ 51","id":"NOR40108554","since":"2009-08-01"} -->
-
-**VI. Hauptstück**
-**Entgeltschutz**
-**Auskunft über Entgelte**
-§ 51. Auftraggeber und Heimarbeiter sind verpflichtet, über alle die Arbeits- und Lieferungsbedingungen berührenden Fragen den Arbeitsinspektoraten Auskunft zu geben, auf Verlangen in Ausgabe- und Abrechnungsnachweise und sonstige für die Entgeltermittlung notwendige Unterlagen Einsicht zu gewähren und, sofern es erforderlich ist, diese sowie Arbeitsstücke und Stoffproben vorzulegen.
-
-## § 52
-<!-- {"label":"§ 52","id":"NOR40108555","since":"2009-08-01"} -->
-
-**Überwachung der Entgeltzahlung**
-§ 52. (1) Das Arbeitsinspektorat hat, unbeschadet der Bestimmung des Abs. 3, die Einhaltung der durch gesetzliche Vorschriften, Heimarbeitsgesamtvertrag, Heimarbeitstarif (Kollektivvertrag, Tarifordnung) oder Einzelvertrag festgesetzten Entgeltbestimmungen und sonstigen Arbeits- und Lieferungsbedingungen zu überwachen.
-(2) Bei der Überwachung der Entgeltzahlung hat das Arbeitsinspektorat auch zu prüfen, ob eine Unterentlohnung vorliegt. Eine Unterentlohnung liegt vor, wenn infolge Anwendung unrichtiger Entgeltsätze im Vergleich zu dem nach diesem Bundesgesetz, nach Heimarbeitsgesamtvertrag oder Heimarbeitstarif (Kollektivvertrag, Tarifordnung) oder nach Einzelvertrag gebührenden Entgelt ein geringeres Entgelt gezahlt wurde oder die Ansprüche auf Feiertagsentgelt, Urlaubsentgelt, Abfindung, Entgelt gemäß § 25, Weihnachtsremuneration oder Urlaubszuschuss nicht ordnungsgemäß erfüllt werden.
-(3) Stellt das Arbeitsinspektorat eine Unterentlohnung fest, so hat es den Auftraggeber aufzufordern, den Minderbetrag nachzuzahlen und dem Arbeitsinspektorat innerhalb einer von diesem festzusetzenden angemessenen Frist den Zahlungsnachweis vorzulegen.
-
-## § 54
-<!-- {"label":"§ 54","id":"NOR40108557","since":"2009-08-01"} -->
-
-§ 54. (1) Das Arbeitsinspektorat hat, wenn es eine erhebliche oder eine wiederholte Unterentlohnung im Sinne des § 52 Abs. 2 feststellt, die Anzeige an die zuständige Bezirksverwaltungsbehörde zu erstatten.
-(2) Mit der Anzeige kann auch ein Antrag hinsichtlich des Strafausmaßes gestellt werden.
-(3) Die zuständige Bezirksverwaltungsbehörde hat über die Anzeige längstens binnen zwei Wochen das Strafverfahren einzuleiten; gelangt die Bezirksverwaltungsbehörde auf Grund des durchgeführten Ermittlungsverfahrens zu der Ansicht, daß das Strafverfahren einzustellen oder eine niedrigere Strafe als vom Arbeitsinspektorat beantragt wurde, zu verhängen ist, so hat sie vor Fällung des Erkenntnisses dem Arbeitsinspektorat Gelegenheit zur Stellungnahme zu geben. Eine schriftliche Ausfertigung des erlassenen Bescheides ist dem Arbeitsinspektorat zuzustellen. Im übrigen gelten die Bestimmungen des § 9 des Arbeitsinspektionsgesetzes 1993, BGBl. Nr. 27, in der jeweils geltenden Fassung sinngemäß.
-(4) Bezieht sich die Anzeige auf die Nichtbefriedigung oder die nicht ordnungsgemäße Befriedigung der Ansprüche auf Weihnachtsremuneration, Urlaubszuschuß oder Entgelt gemäß § 27, so hat die Bezirksverwaltungsbehörde auf Antrag des Auftraggebers, wenn über diese Ansprüche ein Verfahren beim Arbeitsgericht anhängig ist oder gleichzeitig anhängig gemacht wird, das Strafverfahren hinsichtlich dieser Ansprüche bis zur rechtskräftigen Entscheidung durch das Arbeitsgericht auszusetzen.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12094798","since":"1975-07-01","amended_by":"BGBl. Nr. 303/1975"} -->
@@ -434,16 +410,16 @@ language_status: "official"
 § 58. Ansprüche, die den in Heimarbeit Beschäftigten nach diesem Bundesgesetze zustehen, können durch Einzelvertrag und – soweit dieses Bundesgesetz nicht anderes bestimmt – durch Heimarbeitsgesamtvertrag oder Heimarbeitstarif weder aufgehoben noch beschränkt werden.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40022261","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 64","id":"NOR40181308","since":"2017-01-01","amended_by":"BGBl. I Nr. 44/2016"} -->
 
 **Strafbestimmungen**
-§ 64. Personen, die den Vorschriften dieses Bundesgesetzes, mit Ausnahme der §§ 26, 27a und 27b, oder einer auf Grund dieses Bundesgesetzes erlassenen Vorschrift (Verordnungen oder Bescheide) zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften strenger zu bestrafen ist, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 2 180 Euro, im Wiederholungsfall von 145 Euro bis 4 360 Euro zu bestrafen. In gleicher Weise ist zu bestrafen, wer sich einer erheblichen oder wiederholten Unterentlohnung (§ 52 Abs. 2) schuldig macht. Verstöße gegen § 14 Abs. 1 sind, sofern die Tat nicht nach anderen Vorschriften strenger zu bestrafen ist, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 7 260 Euro zu bestrafen.
+§ 64. Personen, die den Vorschriften dieses Bundesgesetzes, mit Ausnahme der §§ 26, 27a und 27b, oder einer auf Grund dieses Bundesgesetzes erlassenen Vorschrift (Verordnungen oder Bescheide) zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften strenger zu bestrafen ist, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 2 180 Euro, im Wiederholungsfall von 145 Euro bis 4 360 Euro zu bestrafen. Verstöße gegen § 14 Abs. 1 sind, sofern die Tat nicht nach anderen Vorschriften strenger zu bestrafen ist, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 7 260 Euro zu bestrafen.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12094807","since":"1961-04-27"} -->
+<!-- {"label":"§ 65","id":"NOR40181309","since":"2017-01-01","amended_by":"BGBl. I Nr. 44/2016"} -->
 
 **Verbot der Ausgabe von Heimarbeit**
-§ 65. Auf Antrag des Arbeitsinspektorates kann die zuständige Verwaltungsbehörde Personen, die mehr als einmal wegen Zuwiderhandlungen nach § 64 bestraft oder nur deshalb nicht nach dieser Bestimmung bestraft wurde, weil die Tat nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, die Ausgabe oder Weitergabe von Heimarbeit dauernd oder für bestimmte Zeit verbieten.
+§ 65. Auf Antrag des Trägers der Krankenversicherung kann die zuständige Verwaltungsbehörde Personen, die mehr als einmal wegen Zuwiderhandlungen nach § 64 bestraft oder nur deshalb nicht nach dieser Bestimmung bestraft wurde, weil die Tat nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, die Ausgabe oder Weitergabe von Heimarbeit dauernd oder für bestimmte Zeit verbieten.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR12094814","since":"1961-04-27"} -->
