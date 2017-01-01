@@ -33,7 +33,7 @@ language_status: "official"
 (3) Grundsätzlich bildet jeder politische Bezirk, in den Bundesländern Niederösterreich und Vorarlberg jeder Verwaltungsbezirk, und jede Stadt mit eigenem Statut einen Stimmbezirk. In der Stadt Wien ist jeder Gemeindebezirk ein Stimmbezirk.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40143422","since":"2013-01-01","amended_by":"BGBl. I Nr. 106/2012"} -->
+<!-- {"label":"§ 3","id":"NOR40188335","since":"2017-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Regionalwahlkreise**
 § 3. (1) Die Stimmbezirke der Landeswahlkreise werden in einem oder mehreren Regionalwahlkreisen zusammengefaßt. Die Regionalwahlkreise führen die Nummer ihres Landeswahlkreises und werden zusätzlich mit Buchstaben in alphabetischer Reihenfolge bezeichnet.
@@ -91,7 +91,7 @@ language_status: "official"
 (5) Jeder Regionalwahlkreis erhält soviele der dem jeweiligen Landeswahlkreis zugewiesenen Nationalratsmandate zur Vergabe, wie die Berechnung in sinngemäßer Anwendung der Abs. 3 und 4 ergibt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40088027","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
+<!-- {"label":"§ 5","id":"NOR40188336","since":"2017-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Verlautbarung der Mandatszahlen**
 § 5. (1) Die Zahl der auf jeden Wahlkreis gemäß § 4 entfallenden Mandate ist vom Bundesminister für Inneres unmittelbar nach endgültiger Feststellung des Ergebnisses der jeweils letzten Volkszählung zu ermitteln und im Bundesgesetzblatt kundzumachen.
@@ -407,7 +407,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (3) Fallen bei einem Wahlberechtigten nachträglich die Voraussetzungen für die Inanspruchnahme einer Wahlkarte aus Gründen des Abs. 2 weg, so hat er die Gemeinde, in deren Bereich er sich aufgehalten hat, rechtzeitig vor dem Wahltag zu verständigen, daß er auf einen Besuch durch eine gemäß § 73 eingerichtete besondere Wahlbehörde verzichtet.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40177074","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
+<!-- {"label":"§ 39","id":"NOR40188344","since":"2017-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Ausstellung der Wahlkarte**
 § 39. (1) Die Ausstellung der Wahlkarte ist bei der Gemeinde, von der der Wahlberechtigte in das Wählerverzeichnis eingetragen wurde, beginnend mit dem Tag der Wahlausschreibung schriftlich oder mündlich unter Angabe des Grundes gemäß § 38 Abs. 1 zu beantragen. Eine telefonische Beantragung ist nicht zulässig. Der Antrag muss spätestens am vierten Tag vor dem Wahltag bei der zuständigen Behörde einlangen. Mündlich kann der Antrag bis spätestens am zweiten Tag vor dem Wahltag, 12.00 Uhr, gestellt werden. Ebenfalls bis zum letztgenannten Zeitpunkt kann ein Antrag schriftlich gestellt werden, wenn eine persönliche Übergabe der Wahlkarte an eine vom Antragsteller bevollmächtigte Person möglich ist. Im Ausland kann die Ausstellung und Ausfolgung der Wahlkarte auch im Weg einer österreichischen Vertretungsbehörde beantragt werden. Beim mündlich gestellten Antrag ist die Identität, sofern der Antragsteller nicht amtsbekannt ist, durch ein Dokument glaubhaft zu machen. Beim schriftlich gestellten Antrag kann die Identität, sofern der Antragsteller nicht amtsbekannt ist oder der Antrag im Fall einer elektronischen Einbringung nicht mit einer qualifizierten elektronischen Signatur versehen ist, auch auf andere Weise, insbesondere durch Angabe der Passnummer, durch Vorlage der Ablichtung eines amtlichen Lichtbildausweises oder einer anderen Urkunde glaubhaft gemacht werden. Die Gemeinde ist ermächtigt, die Passnummer im Weg einer Passbehörde und Lichtbildausweise oder andere Urkunden im Weg der für die Ausstellung dieser Dokumente zuständigen Behörde zu überprüfen. Sofern die technischen Voraussetzungen gegeben sind, ist die Gemeinde auch ermächtigt, die Passnummer selbstständig anhand der zentralen Evidenz gemäß § 22b des Passgesetzes 1992, BGBl. Nr. 839/1992, zu überprüfen. Im Fall des § 38 Abs. 2 hat der Antrag das ausdrückliche Ersuchen um den Besuch durch eine besondere Wahlbehörde gemäß § 73 Abs. 1 und die genaue Angabe der Räumlichkeiten, wo der Antragsteller den Besuch durch eine besondere Wahlbehörde erwartet, zu enthalten. Bei Personen, die sich in öffentlichem Gewahrsam befinden, hat der Antrag eine behördliche Bestätigung über die Unterbringung aufzuweisen.
@@ -437,14 +437,14 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (4) Ob und in welcher Weise für Wahlkartenwähler besondere Wahllokale zu bestimmen sind, ist in den §§ 56, 72 und 73 angeordnet. Über die Ausübung der Wahl durch Wahlkartenwähler enthalten die §§ 60, 68, 70 und 82 die näheren Vorschriften.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40129349","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 41","id":"NOR40180913","since":"2017-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
 
 **III. HAUPTSTÜCK**
 **Wählbarkeit, Wahlbewerbung**
 **1. Abschnitt**
 **Wählbarkeit**
-§ 41. (1) Wählbar sind alle Männer und Frauen, die am Stichtag die österreichische Staatsbürgerschaft besitzen, am Tag der Wahl das 18. Lebensjahr vollendet haben und nicht durch ein inländisches Gericht wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe rechtskräftig verurteilt worden sind. Der Ausschluss von der Wählbarkeit endet nach sechs Monaten. Die Frist beginnt, sobald die Strafe vollstreckt ist und mit Freiheitsentziehung verbundene vorbeugende Maßnahmen vollzogen oder weggefallen sind; ist die Strafe nur durch Anrechnung einer Vorhaft verbüßt worden, so beginnt die Frist mit Rechtskraft des Urteils.
-(2) Ist nach anderen gesetzlichen Bestimmungen der Eintritt von Rechtsfolgen ausgeschlossen, sind die Rechtsfolgen erloschen oder sind dem Verurteilten alle Rechtsfolgen nachgesehen worden, so ist er auch von der Wählbarkeit nicht ausgeschlossen. Der Ausschluss von der Wählbarkeit tritt ferner nicht ein, soweit das Gericht die Strafe bedingt nachgesehen hat. Wird die bedingte Nachsicht widerrufen, so tritt mit dem Tag der Rechtskraft dieses Beschlusses der Ausschluss von der Wählbarkeit ein.
+§ 41. (1) Wählbar sind alle Männer und Frauen, die am Stichtag die österreichische Staatsbürgerschaft besitzen und am Tag der Wahl das 18. Lebensjahr vollendet haben. Nicht wählbar ist, wer durch ein inländisches Gericht wegen einer oder mehrerer mit Vorsatz begangener und von Amts wegen zu verfolgender gerichtlich strafbarer Handlungen rechtskräftig zu einer nicht bedingt nachgesehenen sechs Monate übersteigenden Freiheitsstrafe oder zu einer bedingt nachgesehenen ein Jahr übersteigenden Freiheitsstrafe verurteilt wurde. Der Ausschluss von der Wählbarkeit endet nach sechs Monaten. Die Frist beginnt, sobald die Strafe vollstreckt ist und mit Freiheitsentziehung verbundene vorbeugende Maßnahmen vollzogen oder weggefallen sind; ist die Strafe nur durch Anrechnung einer Vorhaft verbüßt worden oder zur Gänze bedingt nachgesehen worden, so beginnt die Frist mit Rechtskraft des Urteils.
+(2) Ist nach anderen gesetzlichen Bestimmungen der Eintritt von Rechtsfolgen ausgeschlossen, sind die Rechtsfolgen erloschen oder sind dem Verurteilten alle Rechtsfolgen nachgesehen worden, so ist er auch von der Wählbarkeit nicht ausgeschlossen. Wird die bedingte Nachsicht widerrufen, so tritt mit dem Tag der Rechtskraft dieses Beschlusses der Ausschluss von der Wählbarkeit ein.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40148867","since":"2013-04-18","amended_by":"BGBl. I Nr. 66/2013"} -->
@@ -458,12 +458,12 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (4) Die Gemeinden sind verpflichtet, eine Bestätigung gemäß Abs. 3 unverzüglich und ohne Einhebung von Verwaltungsabgaben, sonstigen Abgaben oder Gebühren auszufertigen. Eine solche Bestätigung darf für eine Person nur einmal ausgestellt werden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40116255","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
+<!-- {"label":"§ 43","id":"NOR40180914","since":"2017-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
 
 **Inhalt der Landeswahlvorschläge**
 § 43. (1) Der Landeswahlvorschlag hat zu enthalten:
 - 1. die unterscheidende Parteibezeichnung in Worten und eine allfällige Kurzbezeichnung, bestehend aus nicht mehr als fünf Buchstaben, die ein Wort ergeben können;
-- 2. die Landesparteiliste, das ist ein Verzeichnis von höchstens doppelt so vielen Bewerbern, wie im Landeswahlkreis Abgeordnete zu wählen sind, und zumindest eine Regionalparteiliste, das ist ein Verzeichnis von höchstens zwölf oder doppelt so vielen Bewerbern, wie in den Regionalwahlkreisen des Landeswahlkreises Abgeordnete zu wählen sind, jeweils in der beantragten, mit arabischen Ziffern bezeichneten Reihenfolge unter Angabe des Familiennamens oder Nachnamens, Vornamens, Geburtsjahres, Berufes und der Adresse jedes Bewerbers, wobei ein Bewerber nicht auf mehreren Regionalparteilisten gleichzeitig aufscheinen darf;
+- 2. die Landesparteiliste, das ist ein Verzeichnis von höchstens doppelt so vielen Bewerbern, wie im Landeswahlkreis Abgeordnete zu wählen sind, und zumindest eine Regionalparteiliste, das ist ein Verzeichnis von höchstens zwölf oder doppelt so vielen Bewerbern, wie in den Regionalwahlkreisen des Landeswahlkreises Abgeordnete zu wählen sind, jeweils in der beantragten, mit arabischen Ziffern bezeichneten Reihenfolge unter Angabe des Familiennamens oder Nachnamens, Vornamens, Geburtsdatums, Geburtsortes, Berufes und der Adresse jedes Bewerbers, wobei ein Bewerber nicht auf mehreren Regionalparteilisten gleichzeitig aufscheinen darf;
 - 3. die Bezeichnung des zustellungsbevollmächtigten Vertreters (Vorname, Familienname oder Nachname, Beruf, Adresse), der die Voraussetzungen des § 41 erfüllen muss.
 (2) In den Wahlvorschlag darf ein Bewerber nur dann aufgenommen werden, wenn er hierzu seine Zustimmung schriftlich erklärt hat. Die Erklärung hat die Bezeichnung der jeweiligen Parteiliste des Wahlvorschlages zu enthalten, auf der der Bewerber aufscheint, und ist dem Wahlvorschlag anzuschließen.
 (3) Die Landeswahlbehörde hat Abschriften der bei ihr eingebrachten Landeswahlvorschläge unverzüglich der Bundeswahlbehörde und den anderen Landeswahlbehörden zu übermitteln. Desgleichen sind auch nachträgliche Änderungen, die in den gemäß § 49 veröffentlichten Landeswahlvorschlägen berücksichtigt wurden, der Bundeswahlbehörde und den anderen Landeswahlbehörden ungesäumt bekanntzugeben.
@@ -486,10 +486,10 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (2) Die Partei kann den zustellungsbevollmächtigten Vertreter jederzeit durch einen anderen Vertreter ersetzen. Solche an die Landeswahlbehörde zu richtende Erklärungen bedürfen nur der Unterschrift des letzten zustellungsbevollmächtigten Vertreters. Stimmt dieser nicht zu, so muss die Erklärung von mehr als der Hälfte der auf dem Landeswahlvorschlag genannten Bewerber unterschrieben sein.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40148868","since":"2013-04-18","amended_by":"BGBl. I Nr. 66/2013"} -->
+<!-- {"label":"§ 46","id":"NOR40180915","since":"2017-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
 
 **Überprüfung der Landeswahlvorschläge**
-§ 46. (1) Die Landeswahlbehörde hat unverzüglich zu überprüfen, ob die eingelangten Landeswahlvorschläge von wenigstens drei Mitgliedern des Nationalrates unterschrieben oder von der gemäß § 42 Abs. 2 erforderlichen Zahl der Wahlberechtigten des Landeswahlkreises unterstützt und die in den Landesparteilisten sowie Regionalparteilisten vorgeschlagenen Wahlwerber wählbar sind. Die Landeswahlbehörde hat, wenn ein Wahlberechtigter mehrere Landeswahlvorschläge unterstützt hat, dessen Unterstützung für den als ersten eingelangten Wahlvorschlag als gültig anzuerkennen. Die Unterstützungen für die anderen Landeswahlvorschläge gelten als nicht eingebracht.
+§ 46. (1) Die Landeswahlbehörde hat unverzüglich zu überprüfen, ob die eingelangten Landeswahlvorschläge von wenigstens drei Mitgliedern des Nationalrates unterschrieben oder von der gemäß § 42 Abs. 2 erforderlichen Zahl der Wahlberechtigten des Landeswahlkreises unterstützt und die in den Landesparteilisten sowie Regionalparteilisten vorgeschlagenen Wahlwerber wählbar sind. Hierzu hat der Landeswahlleiter die Daten der Wahlwerber, gegebenenfalls unter Heranziehung einer vom Zustellungsbevollmächtigten zur Verfügung gestellten Datei, elektronisch zu erfassen und zur Prüfung hinsichtlich des Vorliegens eines Ausschlusses von der Wählbarkeit (§ 41 Abs. 1) eine gemäß § 6 des Tilgungsgesetzes 1972, BGBl. Nr. 68/1972, beschränkte Auskunft aus dem Strafregister einzuholen. Die Landeswahlbehörde hat, wenn ein Wahlberechtigter mehrere Landeswahlvorschläge unterstützt hat, dessen Unterstützung für den als ersten eingelangten Wahlvorschlag als gültig anzuerkennen. Die Unterstützungen für die anderen Landeswahlvorschläge gelten als nicht eingebracht.
 (2) Eine Zurückziehung einzelner Unterstützungserklärungen nach Einlangen des Landeswahlvorschlages ist von der Landeswahlbehörde nicht zur Kenntnis zu nehmen, es sei denn, daß der Unterstützer der Landeswahlbehörde glaubhaft macht, daß er durch einen wesentlichen Irrtum oder durch arglistige Täuschung oder Drohung zur Unterstützung des Wahlvorschlages bestimmt worden ist, und die Zurückziehung der Unterstützungserklärung spätestens am fünfundfünfzigsten Tag vor dem Wahltag erfolgt ist.
 (3) Weist ein Landeswahlvorschlag nicht die erforderliche Zahl von Unterstützungen (§ 42 Abs. 2) auf oder entspricht er mit Ausnahme der Regionalparteilisten nicht den im § 43 Abs. 1 geforderten Voraussetzungen, so ist er spätestens am zweiundfünfzigsten Tag vor dem Wahltag von der Landeswahlbehörde zurückzuweisen. Regionalparteilisten, die diesen Voraussetzungen nicht entsprechen, gelten als nicht eingebracht und sind von der Veröffentlichung gemäß § 49 Abs. 1 auszunehmen. Bewerber, die nicht wählbar sind oder deren schriftliche Erklärungen (§ 43 Abs. 2) nicht vorliegen, werden im Wahlvorschlag gestrichen. Hiervon ist der zustellungsbevollmächtigte Vertreter der Partei zu verständigen.
 
@@ -507,7 +507,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (2) Weisen Landeswahlvorschläge in zwei oder mehreren Landeswahlkreisen den Namen desselben Bewerbers auf, so ist das Einvernehmen zwischen den betroffenen Landeswahlbehörden herzustellen und sinngemäß nach Abs. 1 vorzugehen. Gelingt ein Einvernehmen nicht, so entscheidet die Bundeswahlbehörde. Die gefällte Entscheidung ist von der Bundeswahlbehörde den betroffenen Landeswahlbehörden bis spätestens am zweiundfünfzigsten Tag vor dem Wahltag bekanntzugeben und ist für die Landeswahlbehörden verbindlich.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40148871","since":"2013-04-18","amended_by":"BGBl. I Nr. 66/2013"} -->
+<!-- {"label":"§ 49","id":"NOR40180916","since":"2017-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
 
 **Abschließung und Veröffentlichung der Landeswahlvorschläge**
 § 49. (1) Spätestens am zweiundfünfzigsten Tag vor dem Wahltag hat die Landeswahlbehörde die Wahlvorschläge abzuschließen. Falls eine Landesparteiliste oder Regionalparteiliste überzählige Bewerber enthält, sind diese zu streichen. Anschließend sind die Wahlvorschläge zu veröffentlichen und der Bundeswahlbehörde unverzüglich auf elektronischem Weg zur Kenntnis zu bringen.
@@ -515,7 +515,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (3) In der Veröffentlichung nach Abs. 1 hat sich die Reihenfolge der Parteien, die im zuletzt gewählten Nationalrat vertreten waren, nach der Zahl der Mandate, die die Parteien bei der letzten Nationalratswahl im ganzen Bundesgebiet erreicht haben, zu richten. Ist die Zahl der Mandate gleich, so bestimmt sich die Reihenfolge nach der bei der letzten Nationalratswahl ermittelten Gesamtsumme der Parteistimmen; sind auch diese gleich, so hat die Bundeswahlbehörde durch das Los, das von dem an Jahren jüngsten Mitglied zu ziehen ist, zu entscheiden. Die so ermittelte Reihenfolge ist von der Bundeswahlbehörde den Landeswahlbehörden bis spätestens am zweiundfünfzigsten Tag vor dem Wahltag bekanntzugeben und ist für die Landeswahlbehörden verbindlich.
 (4) Im Anschluß an die nach Abs. 3 gereihten Parteien sind die übrigen wahlwerbenden Parteien anzuführen, wobei sich ihre Reihenfolge nach dem Zeitpunkt der Einbringung des Wahlvorschlages zu richten hat. Bei gleichzeitig eingebrachten Wahlvorschlägen entscheidet über die Reihenfolge die Landeswahlbehörde durch das Los, das von dem an Jahren jüngsten Mitglied zu ziehen ist.
 (5) Den unterscheidenden Parteibezeichnungen sind die Worte „Liste 1, 2, 3 usw.“ in fortlaufender Numerierung voranzusetzen. Beteiligt sich eine im zuletzt gewählten Nationalrat vertretene Partei nicht an der Wahlwerbung, so hat in der Veröffentlichung nur die ihr nach Abs. 3 zukommende Listennummer und daneben das Wort „leer“ aufzuscheinen.
-(6) Die Veröffentlichung hat in ortsüblicher Weise zu erfolgen. Aus ihr müssen alle Listennummern sowie der Inhalt der Wahlvorschläge (§ 43 Abs. 1 Z 1 bis 3), abgesehen von Straßennamen und Ordnungsnummern, zur Gänze ersichtlich sein.
+(6) Die Veröffentlichung hat in ortsüblicher Weise zu erfolgen. Aus ihr müssen alle Listennummern sowie der Inhalt der Wahlvorschläge (§ 43 Abs. 1 Z 1 bis 3), abgesehen von Geburtstagen, Geburtsmonaten, Geburtsorten, Straßennamen und Ordnungsnummern, zur Gänze ersichtlich sein.
 (7) Bei allen wahlwerbenden Parteien sind die Parteibezeichnungen einschließlich allfälliger Kurzbezeichnungen mit gleich großen Druckbuchstaben in für jede wahlwerbende Partei gleich große Rechtecke mit schwarzer Druckfarbe einzutragen. Für die Kurzbezeichnung sind hierbei einheitlich große schwarze Druckbuchstaben zu verwenden. Vor jeder Parteibezeichnung ist in schwarzem Druck das Wort „Liste“ und darunter größer die jeweilige fortlaufende Ziffer anzuführen. Bei mehr als dreizeiligen Parteibezeichnungen kann die Größe der Druckbuchstaben dem zur Verfügung stehenden Raum entsprechend angepaßt werden.
 (8) Die Landeswahlbehörden haben den für die Ausstellung der Wahlkarten zuständigen Behörden spätestens am dreißigsten Tag vor der Wahl Aufstellungen (§ 39 Abs. 4), in denen die veröffentlichten Wahlvorschläge des Landeswahlkreises angeführt sind, im Ausmaß der bereitgestellten Wahlkarten-Formulare (§ 39 Abs. 3) zur Verfügung zu stellen.
 
@@ -601,7 +601,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 § 59. Der Beginn und die Dauer der Stimmabgabe (Wahlzeit) ist unter Beachtung des § 52 Abs. 2 so festzusetzen, daß die Ausübung des Wahlrechts für alle Wähler gesichert wird.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40177075","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
+<!-- {"label":"§ 60","id":"NOR40188347","since":"2017-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Vorgang bei der Briefwahl**
 § 60. (1) Das Wahlrecht kann von denjenigen Wählern, denen entsprechend den §§ 38 und 39 Wahlkarten ausgestellt wurden, auch im Weg der Übermittlung der verschlossenen Wahlkarte an eine zur Entgegennahme berechtigte Wahlbehörde ausgeübt werden (Briefwahl). Die Stimmabgabe mittels Briefwahl kann unmittelbar nach Erhalt der Wahlkarte erfolgen.
@@ -678,7 +678,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (3) Besitzt der Wähler eine Urkunde oder Bescheinigung der in Abs. 2 bezeichneten Art nicht, so ist er dennoch zur Abstimmung zuzulassen, wenn er der Mehrheit der Mitglieder der Wahlbehörde persönlich bekannt ist und kein Einspruch gemäß § 71 Abs. 1 erhoben wird. Dieser Umstand ist in der Niederschrift über den Wahlvorgang ausdrücklich zu vermerken.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40152578","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"§ 68","id":"NOR40188348","since":"2017-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Stimmabgabe**
 § 68. (1) Der Wähler hat sich zuerst entsprechend auszuweisen (§§ 67 und 70 Abs. 1). Ist er im Wählerverzeichnis eingetragen, so hat ihm der Wahlleiter das leere Wahlkuvert und den amtlichen Stimmzettel zu übergeben. Dem Wahlkartenwähler hat der Wahlleiter nach Öffnung des ihm von diesem zu übergebenden Briefumschlages (§ 39 Abs. 4) den inliegenden amtlichen Stimmzettel samt dem verschließbaren Wahlkuvert auszuhändigen. Dem Wahlkartenwähler aus dem eigenen Regionalwahlkreis hat der Wahlleiter anstelle des entnommenen verschließbaren Wahlkuverts das leere Wahlkuvert zu übergeben. Das verschließbare Wahlkuvert hat der Wahlleiter zu vernichten. Der Wahlleiter hat jeden Wahlkartenwähler ausdrücklich darauf aufmerksam zu machen, daß zur Stimmabgabe der bereits bei der Ausstellung der Wahlkarte ausgefolgte Stimmzettel zu verwenden ist. Hat jedoch ein Wahlkartenwähler diesen Stimmzettel nicht mehr zur Verfügung, so ist ihm, wenn seine Wahlkarte die Bezeichnung des Regionalwahlkreises aufweist, in der auch der Wahlort liegt, ein amtlicher Stimmzettel des Regionalwahlkreises (§ 75), wenn es sich aber um einen Wahlkartenwähler aus einem anderen Regionalwahlkreis handelt, ein leerer amtlicher Stimmzettel auszufolgen (§ 76). Auf den leeren amtlichen Stimmzettel hat der Wahlleiter, bevor er ihn dem Wähler übergibt, die Nummer des Landeswahlkreises und den Buchstaben des Regionalwahlkreises einzusetzen, die auf der Wahlkarte eingetragen sind. Hat ein Wahlkartenwähler aus einem anderen Regionalwahlkreis nicht mehr das verschließbare Wahlkuvert zur Verfügung, so ist ihm ein neues verschließbares Wahlkuvert seines Landeswahlkreises auszufolgen.
@@ -926,7 +926,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (3) Die Bezirkswahlbehörde hat zunächst die von Wahlkartenwählern aus anderen Regionalwahlkreisen abgegebenen Wahlkuverts sowie die gemäß § 70 Abs. 3 entgegengenommenen Wahlkarten aus anderen Regionalwahlkreisen nach Landeswahlkreisen zu ordnen und zu zählen. Anschließend sind diese Wahlkuverts gemeinsam mit den Wahlkarten zu verpacken und unverzüglich der Landeswahlbehörde zu übermitteln.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40177081","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
+<!-- {"label":"§ 90","id":"NOR40188349","since":"2017-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Feststellung des Wahlergebnisses im Stimmbezirk und Übermittlung der Wahlakten an die Landeswahlbehörde**
 § 90. (1) Am Tag nach der Wahl, 9.00 Uhr, prüft der Bezirkswahlleiter unter Beobachtung durch die anwesenden Beisitzer die gemäß § 60 im Weg der Briefwahl bis zum Wahltag, 17.00 Uhr, eingelangten sowie die gemäß § 70 Abs. 3 von den örtlichen Wahlbehörden entgegengenommenen und an die Bezirkswahlbehörde weitergeleiteten Wahlkarten des eigenen Regionalwahlkreises auf die Unversehrtheit des Verschlusses sowie auf Sichtbarkeit der Daten und der Unterschrift des Wählers. Anschließend prüft er, ob die auf den Wahlkarten aufscheinenden eidesstattlichen Erklärungen (§ 60 Abs. 2) vorliegen. Wahlkarten, die diese Voraussetzungen nicht erfüllen, dürfen in die Ergebnisermittlung nicht miteinbezogen werden. Danach öffnet der Bezirkswahlleiter die Wahlkarten, entnimmt die darin enthaltenen miteinzubeziehenden beige-farbenen Wahlkuverts und legt diese in ein hierfür vorbereitetes Behältnis. Wahlkarten, bei denen ein Nichtigkeitsgrund gemäß § 60 Abs. 3 Z 2 bis 5 vorliegt, dürfen in die Ergebnisermittlung ebenfalls nicht miteinbezogen werden. Nicht miteinzubeziehende Wahlkarten sind dem Wahlakt unter Verschluss beizufügen. Die Gründe für das Nicht-Miteinbeziehen der Wahlkarten sind in einer Niederschrift festzuhalten. Nach gründlichem Mischen der miteinzubeziehenden Wahlkuverts hat die Bezirkswahlbehörde diese zu öffnen, die amtlichen Stimmzettel zu entnehmen, deren Gültigkeit zu überprüfen, die ungültigen amtlichen Stimmzettel mit fortlaufender Nummer zu versehen und für die mittels Briefwahl abgegebenen Stimmen festzustellen:
@@ -981,7 +981,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (3) Jede Landeswahlbehörde hat die von Wahlkartenwählern aus anderen Landeswahlkreisen abgegebenen Wahlkuverts sowie die gemäß § 85 Abs. 3 lit. k eingelangten Wahlkarten nach den acht anderen Landeswahlkreisen zu ordnen und für jeden der Landeswahlkreise die Feststellungen nach Abs. 1 in einer gesonderten Niederschrift zu beurkunden. Diese Niederschriften sind von den Mitgliedern der Landeswahlbehörde zu unterfertigen und mit den zugehörigen Wahlkuverts und Wahlkarten den zuständigen Landeswahlbehörden in versiegelten Umschlägen auf die schnellstmögliche Art nachweislich so zu übermitteln, dass diese spätestens am dritten Tag nach dem Wahltag, 12.00 Uhr, einlangen. Eine Durchschrift dieser Niederschrift verbleibt bei der Landeswahlbehörde. Abs. 2 zweiter Satz gilt sinngemäß.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40177084","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
+<!-- {"label":"§ 95","id":"NOR40188350","since":"2017-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Ermittlung des vorläufigen Wahlergebnisses durch die Bundeswahlbehörde**
 § 95. (1) Die Bundeswahlbehörde hat auf Grund der bei ihr von den Landeswahlbehörden gemäß § 93 Abs. 2 und § 94 Abs. 2 einlangenden Berichte zunächst für jeden der neununddreißig Regionalwahlkreise, der neun Landeswahlkreise und das gesamte Bundesgebiet vorläufig festzustellen:
@@ -993,7 +993,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (3) Auf Wunsch hat der Bundeswahlleiter allenfalls anwesenden Wahlbeobachtern (§ 20a Abs. 1) eine von ihm unterfertigte Zusammenstellung des Stimmenergebnisses der Wahlbehörde auszufolgen.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40177085","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
+<!-- {"label":"§ 96","id":"NOR40188351","since":"2017-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **2. Abschnitt**
 **Ermittlungen der Landeswahlbehörde**
@@ -1101,7 +1101,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (2) Die Wahlakten der Landeswahlbehörde sind hierauf unverzüglich der Bundeswahlbehörde unter Verschluss zu übermitteln.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40148887","since":"2013-04-18","amended_by":"BGBl. I Nr. 66/2013"} -->
+<!-- {"label":"§ 106","id":"NOR40180917","since":"2017-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
 
 **3. Abschnitt**
 **Aufgaben der Bundeswahlbehörde**
@@ -1114,8 +1114,8 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 - 2. die Bundesparteiliste, das ist ein Verzeichnis der Bewerber für die Zuweisung von Mandaten im dritten Ermittlungsverfahren;
 - 3. die Bezeichnung des zustellungsbevollmächtigten Vertreters (Vorname, Familienname oder Nachname, Beruf, Adresse), der die Voraussetzungen des § 41 erfüllen muss.
 (4) In der Bundesparteiliste sind die Bewerber in der beantragten Reihenfolge mit arabischen Ziffern unter Angabe des Vornamens, Familiennamens oder Nachnamens, Geburtsjahres, Berufs und der Adresse jedes Bewerbers anzuführen. Es darf höchstens die dreifache Anzahl an Bewerbern angeführt werden, wie auf den Landeswahlvorschlägen der jeweiligen Partei insgesamt aufscheint. In den Bundeswahlvorschlag können auch Personen aufgenommen werden, die als Bewerber dieser Partei in einem der Landeswahlkreise in einem Landeswahlvorschlag angeführt sind. Bei einem Bewerber, der bereits in einem der Landeswahlkreise in einem Landeswahlvorschlag der den Bundeswahlvorschlag einbringenden Partei aufscheint, ist auch anzugeben, auf welchen Parteilisten (Landesparteiliste, Regionalparteiliste) er als Bewerber eines Landeswahlvorschlags angeführt ist. Ein Bewerber, der in keinem Landeswahlvorschlag angeführt ist, darf in die Bundesparteiliste nur aufgenommen werden, wenn er hierzu schriftlich seine Zustimmung erklärt hat. Scheint der Name eines Bewerbers auf dem Bundeswahlvorschlag einer Partei bereits auf einem Landeswahlvorschlag einer anderen Partei auf, so ist er auf diesem Bundeswahlvorschlag zu streichen. Weisen mehrere Bundeswahlvorschläge den Namen eines Wahlwerbers auf, der auf keinem Landeswahlvorschlag aufscheint, so ist dieser von der Bundeswahlbehörde aufzufordern, binnen achtundvierzig Stunden zu erklären, für welchen der Bundeswahlvorschläge er sich entscheidet, auf allen anderen Bundeswahlvorschlägen ist er zu streichen. Wenn er sich in der vorgesehenen Frist nicht erklärt, ist er auf dem als ersten eingelangten Bundeswahlvorschlag, der seinen Namen trug, zu belassen.
-(5) Die Bundeswahlbehörde hat die Bundeswahlvorschläge unverzüglich nach ihrem Einlangen zu überprüfen, ob sie den Vorschriften der Abs. 2 und 3 entsprechen. Der Bundeswahlleiter hat hierbei in sinngemäßer Anwendung des § 42 Abs. 1 vorzugehen. Bundeswahlvorschläge, die diesen Vorschriften nicht entsprechen, gelten als nicht eingebracht.
-(6) Spätestens am vierundvierzigsten Tag vor dem Wahltag hat die Bundeswahlbehörde die Bundeswahlvorschläge abzuschließen und unter Weglassung von Straßennamen und Ordnungsnummern auf der Amtstafel des Bundesministeriums für Inneres sowie im Internet zu verlautbaren. Gleichzeitig hat sie die veröffentlichten Wahlvorschläge den Landeswahlbehörden auf elektronischem Weg zur Kenntnis zu bringen.
+(5) Die Bundeswahlbehörde hat die Bundeswahlvorschläge unverzüglich nach ihrem Einlangen zu überprüfen, ob sie den Vorschriften der Abs. 2 und 3 entsprechen. Der Bundeswahlleiter hat hierbei in sinngemäßer Anwendung des § 42 Abs. 1 vorzugehen. Bundeswahlvorschläge, die diesen Vorschriften nicht entsprechen, gelten als nicht eingebracht. Weiters hat der Bundeswahlleiter die Daten jener Bewerber, die in keinem Landeswahlvorschlag angeführt sind, gegebenenfalls unter Heranziehung einer vom Zustellungsbevollmächtigten zur Verfügung gestellten Datei, elektronisch zu erfassen und zur Prüfung hinsichtlich des Vorliegens eines Ausschlusses von der Wählbarkeit (§ 41 Abs. 1) eine gemäß § 6 des Tilgungsgesetzes 1972, BGBl. Nr. 68/1972, beschränkte Auskunft aus dem Strafregister einzuholen.
+(6) Spätestens am vierundvierzigsten Tag vor dem Wahltag hat die Bundeswahlbehörde die Bundeswahlvorschläge abzuschließen und unter Weglassung von Geburtstagen, Geburtsmonaten, Geburtsorten, Straßennamen und Ordnungsnummern auf der Amtstafel des Bundesministeriums für Inneres sowie im Internet zu verlautbaren. Gleichzeitig hat sie die veröffentlichten Wahlvorschläge den Landeswahlbehörden auf elektronischem Weg zur Kenntnis zu bringen.
 (7) Die Bundeswahlbehörde hat den für die Ausstellung der Wahlkarten zuständigen Behörden spätestens am dreißigsten Tag vor der Wahl Aufstellungen, in denen die veröffentlichten Bundeswahlvorschläge angeführt sind, im Ausmaß der bereitgestellten Wahlkarten-Formulare (§ 39 Abs. 3) zur Verfügung zu stellen.
 (8) Die Partei kann den zustellungsbevollmächtigten Vertreter des Bundeswahlvorschlags jederzeit durch einen anderen Vertreter ersetzen. Solche an die Bundeswahlbehörde zu richtende Erklärungen bedürfen nur der Unterschrift des letzten zustellungsbevollmächtigten Vertreters. Stimmt dieser nicht zu, so muss die Erklärung von mehr als der Hälfte der auf dem Wahlvorschlag genannten Bewerber unterschrieben sein.
 
@@ -1307,7 +1307,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 § 126. Wenn Funktionen nach diesem Bundesgesetz von Frauen ausgeübt werden, so kann die weibliche Form der Bezeichnung, die für die jeweilige Funktion vorgesehen ist, verwendet werden.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40143426","since":"2012-12-14","amended_by":"BGBl. I Nr. 106/2012"} -->
+<!-- {"label":"§ 127","id":"NOR40188353","since":"2017-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Änderungen bei den Gebieten der Stimmbezirke**
 § 127. Wird zwischen dem Stichtag und dem Wahltag eine Änderung bei den Gebieten der Stimmbezirke wirksam, so gilt:
@@ -1359,7 +1359,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 (11) Die § 23 Abs. 1 bis 3, § 25 Abs. 3, § 26 Abs. 3, die Wortfolge „Ausdrucke“ in der Überschrift zu § 27, § 27 Abs. 1 und 4, § 28 Abs. 3, § 31, § 33 samt Überschrift, § 34 Abs. 2, § 36 Abs. 4, § 39 Abs. 2 und 5, § 40 Abs. 1 und 3, § 42 Abs. 4, § 116 Abs. 2 sowie die Anlage 2 in der Fassung BGBl. I Nr. 106/2016 treten mit 1. Jänner 2018 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40143425","since":"2013-01-01","amended_by":"BGBl. I Nr. 106/2012"} -->
+<!-- {"label":"Anl. 1","id":"NOR40188355","since":"2017-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Anlage 1**
 | Wahlkreis | Regional-wahlkreis | Bezeichnung | umfaßt |
@@ -1410,7 +1410,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 /Dokumente/Bundesnormen/NOR40129375/image001.jpg
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40177098","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
+<!-- {"label":"Anl. 3","id":"NOR40188357","since":"2017-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 | Anlage 3, Vorderseite | Papierfarbe: weiß |
 /Dokumente/Bundesnormen/NOR40177098/image001.png
