@@ -62,7 +62,7 @@ Ausspielungen nach diesem Absatz dürfen nur an ortsfesten Veranstaltungsorten u
 Eine Ausspielung mit Kartenspielen in Turnierform zum bloßen Zeitvertreib ist ab 1. Jänner 2011 vor ihrer Durchführung dem Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel in elektronischem Weg anzuzeigen. Der Bundesminister für Finanzen kann dabei im Verordnungsweg nähere Details der elektronischen Übermittlung regeln.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40189733","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 5","id":"NOR40189734","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Landesausspielungen mit Glücksspielautomaten**
 § 5. (1) Landesausspielungen mit Glücksspielautomaten sind Ausspielungen nach § 2 Abs. 3 an ortsfesten, öffentlich zugänglichen Betriebsstätten unter Einhaltung ordnungspolitischer Mindestanforderungen an Bewilligungswerber (Abs. 2) sowie besonderer Begleitmaßnahmen der Spielsuchtvorbeugung (Abs. 3 bis 5), der Geldwäschevorbeugung (Abs. 6) und der Aufsicht (Abs. 7)
@@ -175,10 +175,10 @@ Dabei darf ein höchstzulässiges Verhältnis von einem Glücksspielautomat pro 
 § 12. Nummernlotterien sind Ausspielungen, bei denen die Spielanteile durch fortlaufende Nummern gekennzeichnet sind. Die Treffer werden in einer öffentlichen Ziehung ermittelt.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40143641","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 12a","id":"NOR40189735","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Elektronische Lotterien, Bingo und Keno**
-§ 12a. (1) Elektronische Lotterien sind Ausspielungen, bei denen die Spielteilnahme unmittelbar durch den Spieler über elektronische Medien erfolgt und die Entscheidung über das Spielergebnis zentralseitig herbeigeführt sowie über elektronische Medien zur Verfügung gestellt wird. Auf den Konzessionär gemäß § 14 Abs. 1 sind bei der Durchführung von elektronischen Lotterien die Bestimmungen des § 25 Abs. 6 bis 8 und des § 25a über die Geldwäschevorbeugung sinngemäß anzuwenden.
+§ 12a. (1) Elektronische Lotterien sind Ausspielungen, bei denen die Spielteilnahme unmittelbar durch den Spieler über elektronische Medien erfolgt und die Entscheidung über das Spielergebnis zentralseitig herbeigeführt sowie über elektronische Medien zur Verfügung gestellt wird.
 (2) Wird der Zugang zu elektronischen Lotterien über zentralseitig vernetzte Terminals (Video Lotterie Terminals – VLT) an ortsfesten, öffentlich zugänglichen Betriebsstätten angeboten, sind in diesen VLT-Outlets mindestens 10 und höchstens 50 Video Lotterie Terminals zu betreiben. Für die Eröffnung von VLT-Outlets an neuen Standorten ist eine Standortbewilligung des Bundesministers für Finanzen erforderlich. Im Bewilligungsantrag hat der Konzessionär die folgenden Angebotsbeschränkungen nachzuweisen:
 - 1. In Gemeinden mit mehr als 500 000 Einwohnern hat die Entfernung eines VLT-Outlets mit mehr als 15 Video Lotterie Terminals zu einer Spielbank zumindest 2 Kilometer Luftlinie zu betragen, ansonsten zumindest 15 Kilometer zwischen einem VLT-Outlet mit mehr als 15 Video Lotterie Terminals und einer Spielbank.
 - 2. Liegt ein VLT-Outlet mit mehr als 15 Video Lotterie Terminals in einer Gemeinde mit mehr als 500 000 Einwohnern, die Spielbank jedoch außerhalb dieser Gemeinde, so muss deren Entfernung voneinander auf dem Gebiet dieser Gemeinde jedoch jedenfalls nicht mehr als 2 Kilometer Luftlinie betragen.
@@ -324,7 +324,7 @@ Bei der Vergabe ist insbesondere auf die für einen befriedigenden Vertrieb erfo
 (6) Bei der Feststellung der Stimmrechte hinsichtlich Abs. 1 ist § 91 Abs. 1a bis Abs. 2a in Verbindung mit §§ 92 und 92a Abs. 2 und 3 BörseG, BGBl. Nr. 555/1989 idF BGBl. Nr. 558/1990, in der jeweils geltenden Fassung, anzuwenden. Stimmrechte oder Kapitalanteile, die Wertpapierfirmen oder Kreditinstitute infolge einer Übernahme der Emission von Finanzinstrumenten oder Platzierung von Finanzinstrumenten mit fester Übernahmeverpflichtung gemäß § 1 Z 2 lit. f WAG 2007 halten, sind insoweit nicht zu berücksichtigen und unterliegen auch nicht der glücksspielrechtlichen Genehmigungspflicht, wenn diese Rechte nicht ausgeübt oder anderweitig benutzt werden, um in die Geschäftsführung des Emittenten einzugreifen, und innerhalb eines Jahres nach dem Zeitpunkt des Erwerbs veräußert werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40189740","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 19","id":"NOR40189743","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Aufsicht**
 § 19. (1) Der Bundesminister für Finanzen hat den Konzessionär auf die Einhaltung der Bestimmungen dieses Bundesgesetzes oder des Konzessionsbescheides oder sonstiger Bescheide oder Verordnungen, die auf Grund dieses Bundesgesetzes erlassen worden sind, zu überwachen. Zu diesem Zweck kann der Bundesminister für Finanzen in die Bücher und Schriften des Konzessionärs Einsicht nehmen; er kann Überprüfungen an Ort und Stelle vornehmen oder durch Abschlußprüfer oder sonstige sachverständige Personen vornehmen lassen und vom Konzessionär Auskünfte über Geschäftsvorfälle, die Vorlage von Zwischenabschlüssen und von Ausweisen in bestimmter Form und Gliederung verlangen; solchen Verlangen hat der Konzessionär unverzüglich nachzukommen. Organe und Personen, deren sich der Bundesminister für Finanzen zur Ausübung seines Aufsichtsrechtes bedient, dürfen die Geschäftsräume des Konzessionärs betreten und haben sich zu Beginn der Amtshandlung unaufgefordert durch Vorlage eines schriftlichen Prüfungsauftrages auszuweisen. Die Kosten der Überwachung trägt der Konzessionär; der Bundesminister für Finanzen hat den jährlichen Personal- und Sachaufwand für die Überwachung des Konzessionärs gemäß der WFA-FinAV, BGBl. II Nr. 490/2012, in der Fassung der Kundmachung BGBl. II Nr. 81/2016, mit Bescheid zu bemessen und dem Konzessionär innerhalb von drei Monaten nach Ablauf jedes Quartals zur Zahlung innerhalb von 14 Tagen vorzuschreiben.
@@ -393,10 +393,10 @@ diese ist mit mindestens 10 vH des Grundkapitals des Konzessionärs festzusetzen
 § 24a. Die Erweiterung des Geschäftsgegenstandes des Konzessionärs bedarf der Bewilligung des Bundesministers für Finanzen. Die Bewilligung ist zu erteilen, wenn keine Beeinträchtigung des Spielbankenabgabeaufkommens zu erwarten ist.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40161341","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 25","id":"NOR40189746","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Spielbankbesucher**
-§ 25. (1) Der Besuch der Spielbank ist nur volljährigen Personen gestattet, die ihre Identität durch Vorlage eines amtlichen Lichtbildausweises nachgewiesen haben, der den Anforderungen des § 40 Abs. 1 BWG entspricht. Der Konzessionär hat die Identität des Besuchers und die Daten des amtlichen Lichtbildausweises, mit dem diese Identität nachgewiesen wurde, festzuhalten und diese Aufzeichnungen mindestens fünf Jahre aufzubewahren.
+§ 25. (1) Der Besuch der Spielbank ist nur Personen gestattet, die das achtzehnte Lebensjahr vollendet haben.
 (2) Die Spielbankleitung kann Personen ohne Angabe von Gründen vom Besuch der Spielbank ausschließen. Die Spielbankleitung hat ihre Mitarbeiter in Zusammenarbeit mit zumindest einer Spielerschutzeinrichtung im Umgang mit Spielsucht zu schulen.
 (3) Entsteht bei einem Staatsbürger eines Mitgliedstaates der Europäischen Union oder eines Staates des Europäischen Wirtschaftsraumes die begründete Annahme, dass Häufigkeit und Intensität seiner Teilnahme am Spiel für den Zeitraum, in welchem er mit dieser Intensität und Häufigkeit spielt, das Existenzminimum gefährden, hat die Spielbankleitung wie folgt vorzugehen:
 - 1. Es sind Auskünfte bei einer unabhängigen Einrichtung einzuholen, die Bonitätsauskünfte erteilt (unabhängige Bonitätsauskünfte).
@@ -412,17 +412,7 @@ Die Haftung ist innerhalb von drei Jahren nach dem jeweiligen Verlust gerichtlic
 Dieser Absatz regelt abschließend alle Ansprüche des Spielteilnehmers gegen die Spielbankleitung im Zusammenhang mit der Gültigkeit des Spielvertrages oder mit Verlusten aus dem Spiel.
 (4) Den Spielbankbesuchern ist das Mitführen technischer Hilfsmittel, die geeignet sind, sich oder anderen einen Spielvorteil zu verschaffen, nicht gestattet.
 (5) Ergeben sich begründete Anhaltspunkte dafür, daß eine Person technische Hilfsmittel im Sinne des Abs. 4 mit sich führt, so hat die Spielbankleitung diese vom Besuch der Spielbank auszuschließen.
-(6) Der Konzessionär hat jeder Tätigkeit und jeder Transaktion besondere Aufmerksamkeit zu widmen und schriftlich festzuhalten, deren Art seines Erachtens besonders nahe legt, dass sie mit Geldwäscherei oder Terrorismusfinanzierung zusammenhängen könnte. Ergibt sich der Verdacht oder der berechtigte Grund zur Annahme,
-- 1. dass eine Transaktion des Besuchers in der Spielbank der Geldwäscherei dient, oder
-- 2. dass der Besucher der Spielbank einer terroristischen Vereinigung gemäß § 278b StGB angehört oder eine Transaktion des Besuchers in der Spielbank der Terrorismusfinanzierung gemäß § 278d StGB dient,
-so hat der Konzessionär unverzüglich die Behörde (Geldwäschemeldestelle (§ 4 Abs. 2 des Bundeskriminalamt-Gesetzes, BGBl. I Nr. 22/2002)) in Kenntnis zu setzen. In diesen Fällen dürfen laufende Transaktionen bis zur Entscheidung der Behörde nicht abgewickelt werden. § 41 Abs. 1 bis 4, 7 und 8 BWG sind sinngemäß auf den Konzessionär nach Maßgabe der gemäß Richtlinie 2005/60/EG für Kasinos geltenden Pflichten anzuwenden.
-(7) Ergibt sich der Verdacht oder der berechtigte Grund zur Annahme, dass der Besucher der Spielbank nicht auf eigene Rechnung handelt, so hat der Konzessionär den Besucher aufzufordern, die Identität des Treugebers mit den gemäß § 40 Abs. 2 BWG erforderlichen Mitteln nachzuweisen. Wird dieser Aufforderung nicht nachgekommen oder ist der Identitätsnachweis ungenügend, so ist der Besuch der Spielbank zu versagen und die Behörde (Geldwäschemeldestelle (§ 4 Abs. 2 des Bundeskriminalamt-Gesetzes, BGBl. I Nr. 22/2002)) in Kenntnis zu setzen.
-(8) Ergibt sich bei einer zur Überwachung oder Beaufsichtigung der Spielbanken zuständigen Behörde der Verdacht oder der berechtigte Grund zur Annahme, dass eine Transaktion der Geldwäscherei oder Terrorismusfinanzierung dient, so hat sie die Behörde (Geldwäschemeldestelle (§ 4 Abs. 2 des Bundeskriminalamt-Gesetzes, BGBl. I Nr. 22/2002)) hievon unverzüglich in Kenntnis zu setzen.
-
-## § 25a
-<!-- {"label":"§ 25a","id":"NOR40120810","since":"2010-08-19"} -->
-
-§ 25a. Der Konzessionär hat zur Vorbeugung und Verhinderung von Transaktionen, die mit Geldwäscherei oder Terrorismusfinanzierung zusammenhängen, § 41 Abs. 4 BWG nach Maßgabe der gemäß Richtlinie 2005/60/EG für Kasinos geltenden Pflichten anzuwenden. Die Behörde (Geldwäschemeldestelle (§ 4 Abs. 2 des Bundeskriminalamt-Gesetzes, BGBl. I Nr. 22/2002)) hat dem Konzessionär Zugang zu aktuellen Informationen über Methoden der Geldwäscherei und der Terrorismusfinanzierung und über Anhaltspunkte zu verschaffen, an denen sich verdächtige Transaktionen erkennen lassen. Ebenso sorgt sie dafür, dass eine zeitgerechte Rückmeldung in Bezug auf die Wirksamkeit von Verdachtsmeldungen nach § 25 Abs. 6 und 7 und die daraufhin getroffenen Maßnahmen erfolgt, soweit dies praktikabel ist.
+(Anm.: Abs. 6 bis 8 aufgehoben durch BGBl. I Nr. 118/2016)
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12050489","since":"1990-01-01"} -->
@@ -471,7 +461,7 @@ so hat der Konzessionär unverzüglich die Behörde (Geldwäschemeldestelle (§ 
 (6) Bei der Feststellung der Stimmrechte hinsichtlich Abs. 1 ist § 91 Abs. 1a bis Abs. 2a in Verbindung mit §§ 92 und 92a Abs. 2 und 3 BörseG, BGBl. Nr. 555/1989 idF BGBl. Nr. 558/1990, in der jeweils geltenden Fassung, anzuwenden. Stimmrechte oder Kapitalanteile, die Wertpapierfirmen oder Kreditinstitute infolge einer Übernahme der Emission von Finanzinstrumenten oder Platzierung von Finanzinstrumenten mit fester Übernahmeverpflichtung gemäß § 1 Z 2 lit. f WAG 2007 halten, sind insoweit nicht zu berücksichtigen und unterliegen auch nicht der glücksspielrechtlichen Genehmigungspflicht, wenn diese Rechte nicht ausgeübt oder anderweitig benutzt werden, um in die Geschäftsführung des Emittenten einzugreifen, und innerhalb eines Jahres nach dem Zeitpunkt des Erwerbs veräußert werden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40189751","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 31","id":"NOR40189752","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Aufsicht**
 § 31. (1) Der Bundesminister für Finanzen hat den Konzessionär auf die Einhaltung der Bestimmungen dieses Bundesgesetzes oder des Konzessionsbescheides oder sonstiger Bescheide oder Verordnungen, die auf Grund dieses Bundesgesetzes erlassen worden sind, zu überwachen. Zu diesem Zweck kann der Bundesminister für Finanzen auch in die Bücher und Schriften des Konzessionärs Einschau nehmen; er kann Überprüfungen an Ort und Stelle vornehmen oder durch Abschlußprüfer oder sonstige sachverständige Personen vornehmen lassen und vom Konzessionär Auskünfte über Geschäftsvorfälle, die Vorlage von Zwischenabschlüssen und von Ausweisen in bestimmter Form und Gliederung verlangen; solchen Verlangen hat der Konzessionär unverzüglich zu entsprechen. Organe und Personen, deren sich der Bundesminister für Finanzen zur Ausübung seines Aufsichtsrechtes bedient, dürfen die Geschäftsräume des Konzessionärs betreten und haben sich zu Beginn der Amtshandlung unaufgefordert durch Vorlage eines schriftlichen Prüfungsauftrages auszuweisen. Die Kosten der Überwachung trägt der Konzessionär; der Bundesminister für Finanzen hat den jährlichen Personal- und Sachaufwand für die Überwachung des Konzessionärs gemäß der WFA-FinAV), BGBl. II Nr. 490/2012, in der Fassung der Kundmachung BGBl. II Nr. 81/2016, mit Bescheid zu bemessen und dem Konzessionär innerhalb von drei Monaten nach Ablauf jedes Kalenderjahres zur Zahlung innerhalb von 14 Tagen vorzuschreiben.
@@ -510,6 +500,23 @@ so hat der Konzessionär unverzüglich die Behörde (Geldwäschemeldestelle (§ 
 - 3. das Aufsichtsratsmitglied ist fachlich geeignet und hat die für die Ausübung der Funktion erforderlichen Erfahrungen; die fachliche Eignung setzt für den betreffenden Konzessionär angemessene Kenntnisse im Bereich des Glücksspiel- und Gesellschaftsrechts voraus;
 - 4. gegen das Aufsichtsratsmitglied, das nicht Staatsbürger ist, liegen in dem Staat, dessen Staatsangehörigkeit es besitzt, keine Ausschließungsgründe als Aufsichtsratsmitglied im Sinne der Z 1 bis 3 vor; dies ist durch die Behörden des Heimatlandes zu bestätigen; kann jedoch eine solche Bestätigung nicht erlangt werden, so hat das betreffende Aufsichtsratsmitglied dies glaubhaft zu machen, das Fehlen der genannten Ausschließungsgründe zu bescheinigen und eine Erklärung abzugeben, ob die genannten Ausschließungsgründe vorliegen.
 (9) Jede Änderung in der Person der Geschäftsleiter und Aufsichtsratsmitglieder ist dem Bundesminister für Finanzen unverzüglich schriftlich anzuzeigen. Zudem sind dem Bundesminister für Finanzen Änderungen in der Person der Geschäftsleiter oder der Person des Vorsitzenden des Aufsichtsrates sowie dessen Stellvertretung unter Bescheinigung der in Abs. 7 und 8 genannten Anforderungen schriftlich binnen zwei Wochen nachzureichen. Änderungen aller anderen genannten Personen sind auf Verlangen des Bundesministers für Finanzen unter Bescheinigung der in Abs. 7 und 8 genannten Anforderungen schriftlich binnen vier Wochen nach Einlangen des Verlangens der Behörde zu übermitteln. Treten Umstände auf, die darauf schließen lassen, dass die in Abs. 7 und 8 verlangte Zuverlässigkeit dieser Personen nicht gegeben ist, so kann der Bundesminister für Finanzen den Geschäftsleitern des Konzessionärs die Geschäftsführung oder aber die Ausübung des Stimmrechtes im Aufsichtsrat durch Bescheid ganz oder teilweise untersagen.
+
+## § 31c
+<!-- {"label":"§ 31c","id":"NOR40189757","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+
+§ 31c. (1) Die Konzessionäre nach den §§ 14 und 21 haben die potentiellen Risiken der Geldwäscherei und Terrorismusfinanzierung, denen ihr Unternehmen ausgesetzt ist, nach § 4 FM-GwG zu ermitteln, zu bewerten und aufzuzeichnen. Die Konzessionäre haben § 8 Abs. 1 bis 4 und § 9 Abs. 1 FM-GwG anzuwenden.
+(2) Die Konzessionäre nach § 21 haben:
+- 1. stets die Sorgfaltspflichten nach § 6 Abs. 1 Z 1, Abs. 2 Z 1 und Abs. 3 FM-GwG (Identitätsfeststellung der Besucher) bei Besuch der Spielbank sowie die Bestimmungen der § 11 Abs. 1 Z 1, § 16 Abs. 1, 2 und 5, § 17, §§ 19 bis 23 und 40 FM-GwG anzuwenden;
+- 2. wenn sich der Verdacht oder der berechtigte Grund zur Annahme ergibt, dass der Besucher der Spielbank nicht auf eigene Rechnung handelt, den Besucher aufzufordern, die Identität des Treugebers mit den gemäß § 6 Abs. 3 Schlussteil FM-GwG erforderlichen Mitteln nachzuweisen. Wird dieser Aufforderung nicht nachgekommen oder ist der Identitätsnachweis ungenügend, so ist der Besuch der Spielbank zu versagen und die Geldwäschemeldestelle (§ 2 Z 14 FM-GwG) in Kenntnis zu setzen;
+- 3. bei Spielbankbesuchern aus einem Drittland mit hohem Risiko gemäß Art. 9 Abs. 2 der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 05.06.2015 S 73, (§ 2 Z 16 FM-GwG) die Bestimmungen des § 9 Abs. 1 FM-GwG anzuwenden;
+- 4. bei Wechslungen von Bargeld in Spielmarken oder umgekehrt sowie Einsätze in Höhe von EUR 2 000 oder mehr pro Spielbankbesucher und Spieltag oder ergibt sich dieser Betrag durch mehrere anscheinend zusammenhängende Vorgänge, die Bestimmungen des § 6 Abs. 1 Z 2 bis 5 FM-GwG anzuwenden;
+- 5. im Fall eines im Zuge der Risikoanalyse nach Abs. 1 festgestellten erhöhten Risikos die Bestimmungen des § 9 Abs. 3 FM-GwG (iVm Anlage III) anzuwenden;
+- 6. im Fall von politisch exponierten Personen die Bestimmungen des § 11 FM-GwG anzuwenden.
+(3) Der Konzessionär nach § 14 hat:
+- 1. die Bestimmungen der § 11 Abs. 1 Z 1, § 16 Abs. 1, 2 und 5, § 17, der §§ 19 bis 23 und 40 FM-GwG anzuwenden;
+- 2. wenn die Risikoanalyse nach Abs. 1 für den Bereich der Elektronischen Lotterien nach § 12a Abs. 1 ein erhöhtes Risiko ergibt, die Bestimmungen des § 6 Abs. 1 Z 1, Abs. 2 Z 1 und Abs. 3 sowie des § 9 Abs. 3 FM-GwG (iVm Anlage III) anzuwenden;
+- 3. auf Elektronische Lotterien nach § 12a Abs. 2 die Bestimmungen des Abs. 2 anzuwenden.
+(4) Der Bundesminister für Finanzen hat den Konzessionären nach den §§ 14 und 21 Zugang zu aktuellen Informationen über Methoden der Geldwäscherei und der Terrorismusfinanzierung und über Anhaltspunkte zu verschaffen, an denen sich verdächtige Transaktionen erkennen lassen. Ebenso sorgt er dafür, dass eine zeitgerechte Rückmeldung in Bezug auf die Wirksamkeit von Verdachtsmeldungen bei Geldwäscherei oder Terrorismusfinanzierung und die daraufhin getroffenen Maßnahmen erfolgt, soweit dies praktikabel ist.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40119841","since":"2010-07-20","amended_by":"BGBl. I Nr. 54/2010"} -->
@@ -660,7 +667,7 @@ so hat der Konzessionär unverzüglich die Behörde (Geldwäschemeldestelle (§ 
 (11) Verwaltungsbehörden haben die zu ihrer Kenntnis gelangenden begründeten Verdachtsfälle verbotener Ausspielungen den Bezirksverwaltungsbehörden, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, der Landespolizeidirektion, unverzüglich anzuzeigen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40120818","since":"2010-08-19","amended_by":"BGBl. I Nr. 73/2010"} -->
+<!-- {"label":"§ 51","id":"NOR40189760","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Spielgeheimnis**
 § 51. (1) Die Veranstalter von dem Glücksspielmonopol unterliegenden Glücksspielen, ihre Organmitglieder, Beschäftigte, Vertragspartner sowie sonst für die Veranstalter tätige Personen, haben über die Spieler und deren Teilnahme am Spiel (Gewinn oder Verlust) Verschwiegenheit zu bewahren (Spielgeheimnis). Werden Organen von Behörden bei ihrer dienstlichen Tätigkeit Tatsachen bekannt, die dem Spielgeheimnis unterliegen, so haben sie das Spielgeheimnis als Amtsgeheimnis zu wahren.
@@ -669,12 +676,12 @@ so hat der Konzessionär unverzüglich die Behörde (Geldwäschemeldestelle (§ 
 - 2. gegenüber Verlassenschaftsabhandlungs- und Pflegschaftsgerichten;
 - 3. gegenüber Abgaben- und Finanzstrafbehörden für Zwecke von Abgabenverfahren und verwaltungsbehördlichen Finanzstrafverfahren;
 - 4. wenn der Spielteilnehmer der Offenbarung des Geheimnisses ausdrücklich zustimmt;
-- 5. in Fällen des § 25 Abs. 6 und 7;
+- 5. in Fällen des § 31c Abs. 2 und 3;
 - 6. in den Fällen der §§ 19 und 31 sowie
 - 7. in Ermittlungs- und Verwaltungsverfahren nach §§ 52 bis 54.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40166785","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 52","id":"NOR40189761","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Verwaltungsstrafbestimmungen**
 § 52. (1) Es begeht eine Verwaltungsübertretung und ist von der Behörde in den Fällen der Z 1 mit einer Geldstrafe von bis zu 60 000 Euro und in den Fällen der Z 2 bis 11 mit bis zu 22 000 Euro zu bestrafen,
@@ -685,7 +692,7 @@ so hat der Konzessionär unverzüglich die Behörde (Geldwäschemeldestelle (§ 
 - 5. wer gegen eine Bestimmung der in § 2 Abs. 3, § 12a Abs. 4 und § 21 Abs. 10 vorgesehenen Verordnung, gegen die Auflageverpflichtung von Spielbeschreibungen, die Anzeigeverpflichtung gemäß § 4 Abs. 6 oder eine Duldungs- oder Mitwirkungspflicht nach § 50 Abs. 4 verstößt;
 - 6. wer die Teilnahme an verbotenen Ausspielungen im Sinne des § 2 Abs. 4 – insbesondere durch die Vermittlung der Spielteilnahme, das Bereithalten von anderen Eingriffsgegenständen als Glücksspielautomaten oder die unternehmerische Schaltung von Internet-Links – fördert oder ermöglicht;
 - 7. wer technische Hilfsmittel (z. B. eine entsprechend geeignete Fernbedienung) bereit hält, mit sich führt oder einsetzt, die geeignet sind, sich selbst oder anderen einen unlauteren Spielvorteil zu verschaffen oder den Spielablauf zu beeinflussen;
-- 8. wer die Pflichten der Geldwäschevorbeugung gemäß § 25 Abs. 6 und 7 oder § 25a verletzt;
+- 8. wer die Pflichten der Geldwäschevorbeugung gemäß § 31c Abs. 1 bis 3 verletzt;
 - 9. wer verbotene Ausspielungen (§ 2 Abs. 4) im Inland bewirbt oder deren Bewerbung ermöglicht, es sei denn es liegt eine Bewilligung des Bundesministers für Finanzen gemäß § 56 Abs. 2 vor;
 - 10. wer als Kreditinstitut wissentlich die vermögenswerte Leistung eines Spielers an den Veranstalter oder Anbieter verbotener Ausspielungen weiterleitet, wenn dies im vorsätzlichen unmittelbaren Zusammenwirken mit dem Veranstalter oder Anbieter geschieht;
 - 11. wer bei der Durchführung von Ausspielungen Trinkgelder direkt annimmt.
