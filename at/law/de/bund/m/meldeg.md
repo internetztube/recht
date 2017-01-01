@@ -46,10 +46,11 @@ language_status: "official"
 (4) Wer zum Schutz vor Gefährdung seiner körperlichen Unversehrtheit, Freiheit oder sexuellen Selbstbestimmung in einer Wohnung einer Betreuungseinrichtung, die mit einer Gebietskörperschaft eine dem Schutzzweck entsprechende Kooperationsvereinbarung abgeschlossen hat, Unterkunft nimmt, kann an Stelle der Adresse dieser Unterkunft, an der Adresse der Betreuungseinrichtung angemeldet werden, wenn die Betreuungseinrichtung der Meldebehörde das Bestehen einer Kooperationsvereinbarung glaubhaft macht und die Unterkunftnahme des betroffenen Menschen durch die Unterschrift als Unterkunftgeber auf dem Meldezettel bestätigt. Diese Adresse gilt als Abgabestelle im Sinne des Zustellgesetzes, BGBl. Nr. 200/1982; für den betroffenen Menschen ist von Amts wegen eine Auskunftssperre zu verfügen oder zu verlängern.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40169872","since":"2015-05-01","amended_by":"BGBl. I Nr. 52/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40189415","since":"2017-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Unterkunft in Wohnungen; Anmeldung**
 § 3. (1) Wer in einer Wohnung Unterkunft nimmt, ist innerhalb von drei Tagen danach bei der Meldebehörde anzumelden.
+(1a) Nach Maßgabe der technischen Möglichkeiten hat der Bundesminister für Inneres durch Verordnung festzulegen, dass Anmeldungen oder Ummeldungen (§ 11 Abs. 2 letzter Satz) auch unter Verwendung der Funktion Bürgerkarte im Datenfernverkehr im Wege des ZMR durchgeführt werden können. Darüber hinaus hat der Bundesminister für Inneres die nähere Ausgestaltung der technischen Vorgänge und Voraussetzungen bei Vornahme der An- oder Ummeldung unter Inanspruchnahme der Bürgerkartenfunktion sowie den Zeitpunkt, ab dem diese Anmeldung vorgenommen werden kann, durch Verordnung festzulegen.
 (2) Für jeden anzumeldenden Menschen ist der Meldezettel entsprechend vollständig auszufüllen. Befindet sich die Wohnung in einem Gebäude mit mehreren Adressen, so ist die Bezeichnung der Wohnung gemäß § 34 Abs. 5 des Postmarktgesetzes, BGBl. I Nr. 123/2009, zu verwenden.
 (3) Für die Anmeldung sind der entsprechend ausgefüllte Meldezettel und öffentliche Urkunden erforderlich, aus denen die Identitätsdaten (§ 1 Abs. 5a) des Unterkunftnehmers – ausgenommen die Melderegisterzahl – hervorgehen; dieser ist verpflichtet, an der Feststellung seiner Identität mitzuwirken. Erfolgt die Anmeldung mit Hauptwohnsitz und ist der zu Meldende bereits im Bundesgebiet mit Hauptwohnsitz angemeldet, so ist die Abmeldung oder Ummeldung (§ 11 Abs. 2) für diese Unterkunft gleichzeitig bei der nunmehr für den Hauptwohnsitz zuständigen Meldebehörde vorzunehmen.
 (4) Die Meldebehörde hat die Anmeldung und gegebenenfalls die Um- oder Abmeldung schriftlich zu bestätigen. Dies hat durch Anbringung des Meldevermerkes auf einer Ausfertigung zu erfolgen, auf der die aufrechten Anmeldungen aus dem Gesamtdatensatz ausgewiesen sind, oder – auf Verlangen des Meldepflichtigen – auf einer Ausfertigung der zuletzt geänderten Meldedaten. Erfolgt im Zuge einer Anmeldung eine Ummeldung bei einer gemäß Abs. 3 zuständigen Meldebehörde, so erfolgt die Berichtigung des Zentralen Melderegisters durch diese; der betroffenen Meldebehörde (Abs. 1) ist im Wege des Zentralen Melderegisters die Möglichkeit zu bieten, sich darüber in Kenntnis zu setzen.
@@ -113,11 +114,11 @@ language_status: "official"
 § 9. Der Meldezettel hat hinsichtlich Inhalt und Form der Anlage A zu entsprechen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40147367","since":"2016-04-01","amended_by":"BGBl. I Nr. 16/2013"} -->
+<!-- {"label":"§ 10","id":"NOR40189418","since":"2017-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Gästeverzeichnis**
 § 10. (1) Der Inhaber eines Beherbergungsbetriebes oder dessen Beauftragter hat ein Verzeichnis über die bei ihm untergebrachten Gäste zu führen (Gästeverzeichnis), aus dem die Daten gemäß § 5 Abs. 1 und 3 sowie das Datum der Ankunft und der Abreise ersichtlich sind. Der Bundesminister für Inneres ist ermächtigt, durch Verordnung die näheren Bestimmungen betreffend die Verfahren zur Einbringung der Daten in das Gästeverzeichnis, dessen Form sowie Datensicherheitsmaßnahmen festzulegen.
-(2) Die Aufzeichnungen gemäß Abs. 1 sind drei Jahre ab dem Zeitpunkt der Eintragung aufzubewahren. Der Meldebehörde und den Organen des öffentlichen Sicherheitsdienstes ist auf Verlangen jederzeit in diese Aufzeichnungen Einsicht zu gewähren. Bei automationsunterstützter Verarbeitung sind auf deren Verlangen schriftliche Ausfertigungen aus dem Gästeverzeichnis auszuhändigen oder die Daten im Datenfernverkehr zu übermitteln.
+(2) Die Aufzeichnungen gemäß Abs. 1 sind sieben Jahre ab dem Zeitpunkt der Eintragung aufzubewahren. Der Meldebehörde und den Organen des öffentlichen Sicherheitsdienstes ist auf Verlangen jederzeit in diese Aufzeichnungen Einsicht zu gewähren. Bei automationsunterstützter Verarbeitung sind auf deren Verlangen schriftliche Ausfertigungen aus dem Gästeverzeichnis auszuhändigen oder die Daten im Datenfernverkehr zu übermitteln.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40113340","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
@@ -159,12 +160,13 @@ In den Fällen der Z 1 ist die Auskunftspflicht erfüllt, wenn der Unterkunftgeb
 (4) Die im Melderegister evident gehaltenen Meldedaten sind von der Meldebehörde nach Ablauf von 30 Jahren ab der Abmeldung zu löschen. Personenbezogene Daten, die darüber hinaus gemäß Abs. 1 und 2 verarbeitet wurden, sind zu löschen, sobald sie für die Erfüllung der Aufgabe, für die sie verwendet worden sind, nicht mehr benötigt werden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40169875","since":"2015-05-01","amended_by":"BGBl. I Nr. 52/2015"} -->
+<!-- {"label":"§ 15","id":"NOR40189419","since":"2017-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Berichtigung des Melderegisters**
 § 15. (1) Erhält die Meldebehörde vom Tod eines angemeldeten Menschen Kenntnis, hat sie die Abmeldung durchzuführen. Hat sie Grund zur Annahme, dass eine Meldung entgegen den Bestimmungen dieses Bundesgesetzes vorgenommen oder unterlassen wurde, so hat sie die An- oder Abmeldung, in den Fällen des § 11 Abs. 1 auch die Ummeldung von Amts wegen vorzunehmen. Im übrigen hat sie das Melderegister, soweit es unrichtige oder unvollständige Meldedaten enthält, zu berichtigen. Die Berichtigung der Wohnsitzqualität einer Unterkunft (§ 1 Abs. 6 oder 7) ist nur nach einem Verfahren gemäß § 15 Abs. 7 oder nach einem Reklamationsverfahren (§ 17) zulässig; sie hat unter ausdrücklicher Bezugnahme auf die Weisung oder den Bescheid zu erfolgen.
 (1a) Zur Überprüfung der Meldedaten dürfen die Meldebehörden in den Fällen des Abs. 1 in öffentliche Register Einschau halten.
 (2) Von einer beabsichtigten An-, Ab- oder Ummeldung von Amts wegen hat die Meldebehörde den Meldepflichtigen zu verständigen und ihm Gelegenheit zur Stellungnahme zu geben. Erhebt der Meldepflichtige gegen eine solche Maßnahme Einwendungen, so ist die An-, Ab- oder Ummeldung, falls die Einwendungen nicht berücksichtigt werden, mit Bescheid vorzunehmen.
+(2a) Beruht eine beabsichtigte Abmeldung auf einer Mitteilung über die erfolgte Abschiebung (§ 46 FPG), kann diese Meldung ohne das in Abs. 2 vorgesehene Verfahren vorgenommen werden.
 (3) Im Falle der Ab- oder Ummeldung von Amts wegen hat der Meldepflichtige die bei der Anmeldung ausgefolgten Meldezettel der Meldebehörde unverzüglich vorzulegen; diese hat gemäß § 4 Abs. 4 vorzugehen.
 (4) Die Meldebehörde, die eine Um- oder Anmeldung von Amts wegen vornimmt, hat dem Meldepflichtigen zwei von ihr ausgefertigte und mit dem Anmeldevermerk versehene Meldezettel auszufolgen. Erfolgte die amtliche Anmeldung deshalb, weil sich der Unterkunftgeber zu Unrecht weigert, die Meldezettel zu unterschreiben (§ 8 Abs. 1), so hat die Meldebehörde das Beziehen der Unterkunft auf dem Meldezettel zu bestätigen.
 (5) Meldebehörden, die ohne Zusammenhang mit einem Reklamationsverfahren (§ 17) Grund zur Annahme haben, daß ein bei ihnen mit Hauptwohnsitz angemeldeter Mensch dort keinen Mittelpunkt seiner Lebensbeziehungen hat, haben dies dem Bürgermeister mitzuteilen.
@@ -251,13 +253,13 @@ innerhalb von fünf Wochen nach dem Ende des Kalenderquartals zu übermitteln.
 (6) Gegen den Bescheid können die Bürgermeister, die im Verfahren Parteienstellung hatten, Beschwerde wegen Rechtswidrigkeit an das Landesverwaltungsgericht und gegen dessen Erkenntnis Revision an den Verwaltungsgerichtshof erheben. Örtlich zuständig ist das Landesverwaltungsgericht jenes Landes in dem der Betroffene bei Einleitung des Reklamationsverfahrens mit Hauptwohnsitz angemeldet war.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40169878","since":"2015-05-01","amended_by":"BGBl. I Nr. 52/2015"} -->
+<!-- {"label":"§ 18","id":"NOR40189421","since":"2017-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Meldeauskunft**
 § 18. (1) Die Meldebehörde hat auf Verlangen gegen Nachweis der Identität im Umfang des § 16 Abs. 1 aus dem Zentralen Melderegister Auskunft zu erteilen, ob und zutreffendenfalls wo innerhalb des Bundesgebietes ein eindeutig bestimmbarer Mensch angemeldet ist oder war. Scheint für den gesuchten Menschen kein angemeldeter oder zuletzt gemeldeter Hauptwohnsitz auf oder besteht in Bezug auf ihn eine Auskunftssperre, so hat die Auskunft der Meldebehörde zu lauten: „Es liegen über den/die Gesuchte(n) keine Daten für eine Meldeauskunft vor.“ Können die Angaben dessen, der das Verlangen gestellt hat, nicht nur einem Gemeldeten zugeordnet werden, hat die Auskunft der Meldebehörde zu lauten: „Auf Grund der Angaben zur Identität ist der Gesuchte nicht eindeutig bestimmbar; es kann keine Auskunft erteilt werden.“ Für die Zuständigkeit zur Erteilung einer Auskunft ist der Wohnsitz (Sitz) oder Aufenthalt (§ 3 Z 3 AVG) dessen maßgeblich, der das Verlangen stellt.
 (1a) Nach Maßgabe der technischen Möglichkeiten kann eine Meldeauskunft auch im Datenfernverkehr aus dem Zentralen Melderegister unter Verwendung der Bürgerkarte (E-GovG, BGBl. I Nr. 10/2004) verlangt und erteilt werden. Die Höhe der dafür zu entrichtenden Verwaltungsabgabe ist in der Verordnung gem. § 16a Abs. 8 festzulegen.
 (1b) Bei Nachweis eines berechtigten Interesses hat die Meldebehörde auf Verlangen, soweit nicht eine Auskunftssperre besteht, auch andere gemeldete Wohnsitze aus dem zentralen oder lokalen Melderegister zu beauskunften. Neben den sonst für Meldeauskünfte anfallenden Verwaltungsabgaben kann auch ein angemessener Ersatz der Kosten verlangt werden, muss für die Auskunftserteilung auf elektronisch nicht verfügbare Daten zurückgegriffen werden. Für die Auskunftserteilung gilt Abs. 1 sinngemäß; für die Festsetzung der Verwaltungsabgaben gilt Abs. 6.
-(2) Jeder gemeldete Mensch kann bei der Meldebehörde beantragen, daß Meldeauskünfte über ihn nicht erteilt werden (Auskunftssperre). Dem Antrag ist stattzugeben, soweit ein schutzwürdiges Interesse glaubhaft gemacht wird. Ist ein solches Interesse offenkundig, so kann die Auskunftssperre auch von Amts wegen verfügt oder verlängert werden. Die Auskunftssperre kann für die Dauer von höchstens zwei Jahren verfügt oder verlängert werden; sie gilt während dieser Zeit auch im Falle der Abmeldung.
+(2) Jeder gemeldete Mensch kann bei der Meldebehörde beantragen, daß Meldeauskünfte über ihn nicht erteilt werden (Auskunftssperre). Dem Antrag ist stattzugeben, soweit ein schutzwürdiges Interesse glaubhaft gemacht wird. Ist ein solches Interesse offenkundig, so kann die Auskunftssperre auch von Amts wegen verfügt oder verlängert werden. Die Auskunftssperre kann für die Dauer von höchstens fünf Jahren verfügt oder verlängert werden; sie gilt während dieser Zeit auch im Falle der Abmeldung.
 (2a) Für Meldungen auf Grund von Haftzetteln (Haftentlassungszetteln) besteht von Amts wegen eine Auskunftssperre.
 (3) Ein Antrag auf Erlassung oder Verlängerung einer Auskunftssperre kann auch bei der Meldebehörde einer früheren meldepflichtigen Unterkunft eingebracht werden; im übrigen gilt Abs. 2.
 (4) Die Auskunftssperre ist zu widerrufen, sobald sich herausstellt, daß
@@ -319,7 +321,7 @@ Anm. 1: Artikel II Z 15 der Novelle BGBl. I Nr. 28/2001 lautet: „In § 20 Abs.
 § 21b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in der männlichen Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40147369","since":"2016-04-01","amended_by":"BGBl. I Nr. 16/2013"} -->
+<!-- {"label":"§ 22","id":"NOR40189422","since":"2017-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **3. ABSCHNITT:**
 **Straf-, Übergangs- und Schlußbestimmungen**
@@ -343,7 +345,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 726 Euro, im W
 - 6. als Inhaber eines Beherbergungsbetriebes oder als dessen Beauftragter gegen seine Verpflichtungen nach § 7 Abs. 6 verstößt,
 begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 360 Euro, im Wiederholungsfall mit Geldstrafe bis zu 1 090 Euro, zu bestrafen.
 (2a) Wer vorsätzlich und gegen Entgelt veranlasst, dass sich ein anderer ohne tatsächlich Unterkunft genommen zu haben an einer Unterkunft anmeldet, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1500 Euro zu bestrafen. Der Versuch ist strafbar.
-(3) Eine Verwaltungsübertretung liegt nicht vor, wenn eine Tat nach dem Abs. 1, 2 oder 2a den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet.
+(3) Eine Verwaltungsübertretung liegt nicht vor, wenn eine Tat nach den Abs. 1, 2 oder 2a den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet.
 (4) Eine Verwaltungsübertretung gemäß Abs. 1 Z 1 liegt nicht vor, wenn die Behörde von dem Sachverhalt auf Grund einer Mitteilung des Unterkunftgebers gemäß § 8 Abs. 2 Kenntnis erlangt und es sich um einen Verwandten oder Verschwägerten des Unterkunftgebers in auf- oder absteigender Linie, seine Geschwisterkinder oder Personen, die mit ihm noch näher verwandt oder im gleichen Grade verschwägert sind, den anderen Eheteil oder den anderen eingetragenen Partner oder um seine Wahl- und Pflegeeltern handelt. In diesen Fällen hat der Meldepflichtige die amtlichen Urkunden, die er gemäß § 3 Abs. 2 vorzulegen gehabt hätte, der Meldebehörde für die Anmeldung von Amts wegen binnen drei Tagen nachzubringen; § 15 Abs. 4 gilt.
 (5) Wegen einer nicht oder nicht rechtzeitig vorgenommenen An-, Ab- oder Ummeldung ist ein Betroffener nicht strafbar, wenn die Übertretung der Behörde im Zusammenhang mit Erhebungen gemäß § 21a Abs. 3 oder im Zusammenhang mit einer Wohnsitzerklärung (§§ 15a und 21a Abs. 1) bekannt wurde und der Betroffene innerhalb eines Monats ab Erteilung der Auskunft die Richtigstellung vorgenommen hat.
 (6) Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden.
