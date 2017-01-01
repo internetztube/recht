@@ -534,6 +534,7 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 (3) Für die gemäß § 2 Abs. 1 Z. 2 Pflichtversicherten, die das 18. Lebensjahr noch nicht vollendet haben, ist die Hälfte des sich gemäß Abs. 1 bzw. gemäß Abs. 2 Z 1 ergebenden Beitrages zu leisten. Der Prozentsatz nach Abs. 2 Z 2 ist diesfalls so zu erhöhen, dass insgesamt 22,8% erreicht werden.
 (4) In den Fällen des § 2 Abs. 5 ist für alle gemäß § 2 Abs. 1 Z. 1 als pflichtversichert geltenden Personen ein Beitrag zur Krankenversicherung in dem Ausmaß zu leisten, in dem er zuletzt für den verstorbenen Pflichtversicherten fällig wurde. Für die weiterhin als gemäß § 2 Abs. 1 Z. 2 pflichtversichert geltenden Angehörigen sind die Beiträge im gleichen Ausmaß zu leisten, in dem sie vor dem Tod des gemäß § 2 Abs. 1 Z. 1 Pflichtversicherten fällig wurden. Ändert sich dadurch der Prozentsatz nach Abs. 2 Z 1, so ist der Prozentsatz nach Abs. 2 Z 2 so zu erhöhen, dass insgesamt 22,8% erreicht werden.
 (5) Der Beitrag gemäß den Abs. 1 bis 3 ist auf Cent zu runden.
+(6) Abweichend von Abs. 2 ist für Personen, deren Alterspension sich wegen Aufschubes der Geltendmachung des Anspruches erhöht (§ 134a, § 5 Abs. 4 APG), für jeden für diese Erhöhung zu berücksichtigenden Monat die Hälfte des auf die pflichtversicherte Person entfallenden Beitragsteiles aus Mitteln der Pensionsversicherung zu zahlen.
 
 ## § 24b
 <!-- {"label":"§ 24b","id":"NOR40110710","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
@@ -2445,64 +2446,44 @@ für 2019: 60,00 €)
 ## § 141
 <!-- {"label":"§ 141","id":"NOR40190628","since":"2017-01-01","amended_by":"BGBl. I Nr. 29/2017"} -->
 
-Richtsätze
+**Richtsätze**
 § 141. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
 - a) für Pensionsberechtigte aus eigener Pensionsversicherung,
   - aa) wenn sie mit dem Ehegatten (der Ehegattin) oder dem/der eingetragenen PartnerIn im gemeinsamen Haushalt leben 1 120,00 € (Anm. 1),
-  - bb) wenn die Voraussetzungen nach aa) nicht zutreffen 747,00 € (Anm. 2),
+  - bb) wenn die Voraussetzungen nach sublit. aa nicht zutreffen und sublit. cc nicht anzuwenden ist 882,78 € (Anm. 2),
+  - cc) wenn die Voraussetzungen nach sublit. aa nicht zutreffen und die pensionsberechtigte Person mindestens 360 Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit erworben hat 1 000 € (Anm. 3),
 - b) für Pensionsberechtigte auf Witwen(Witwer)pension oder Pension nach § 128 747,00 € (Anm. 2),
 - c) für Pensionsberechtigte auf Waisenpension:
-  - aa) bis zur Vollendung des 24. Lebensjahres 274,76 € (Anm. 3),
-falls beide Elternteile verstorben sind 412,54 € (Anm. 4),
-  - bb) nach Vollendung des 24. Lebensjahres 488,24 € (Anm. 5),
+  - aa) bis zur Vollendung des 24. Lebensjahres 274,76 € (Anm. 4),
+falls beide Elternteile verstorben sind 412,54 € (Anm. 5),
+  - bb) nach Vollendung des 24. Lebensjahres 488,24 € (Anm. 6),
 falls beide Elternteile verstorben sind 747,00 € (Anm. 2).
-Der Richtsatz nach lit. a erhöht sich um 120,96 € (Anm. 6) für jedes Kind (§ 119), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
+Der Richtsatz nach lit. a erhöht sich um 120,96 € (Anm. 7) für jedes Kind (§ 119), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
 (2) An die Stelle der Richtsätze und der Richtsatzerhöhung gemäß Abs. 1 treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 47 mit dem Anpassungsfaktor (§ 45) vervielfachten Beträge. Ist die Erhöhung auf Grund der Anpassung mit dem Anpassungsfaktor niedriger als die Erhöhung der Verbraucherpreise nach § 147a Abs. 2, so ist die Erhöhung der Richtsätze auf Grund der Erhöhung der Verbraucherpreise nach § 147a Abs. 2 vorzunehmen.
 (3) Hat eine Person Anspruch auf mehrere Pensionen aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz, so ist der höchste der in Betracht kommenden Richtsätze anzuwenden. In diesem Fall gebührt die Ausgleichszulage zu der Pension, zu der vor Anfall der weiteren Pension Anspruch auf Ausgleichszulage bestanden hat, sonst zur höheren Pension.
 (4) Haben beide Ehegatten oder eingetragene PartnerInnen Anspruch auf eine Pension aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz und leben sie im gemeinsamen Haushalt, so besteht der Anspruch auf Ausgleichszulage bei der Pension, bei der er früher entstanden ist.
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 413/1996)
-(________________
-Anm. 1: gemäß BGBl. II Nr. 450/2009 für 2010: 1 175,45 €
-gemäß BGBl. II Nr. 403/2010 für 2011: 1 189,56 €
-gemäß BGBl. II Nr. 398/2011 für 2012: 1 221,68 €
-gemäß BGBl. II Nr. 441/2012 für 2013: 1 255,89 €
-gemäß BGBl. II Nr. 434/2013 für 2014: 1 286,03 €
-gemäß BGBl. II Nr. 288/2014 für 2015: 1 307,89 €
-gemäß BGBl. II Nr. 417/2015 für 2016: 1 323,58 €
-Anm. 2: für 2010: 783,99 €
-für 2011: 793,40 €
-für 2012: 814,82 €
-für 2013: 837,63 €
-für 2014: 857,73 €
-für 2015: 872,31 €
-für 2016: 882,78 €
-Anm. 3: für 2010: 288,36 €
-für 2011: 291,82 €
-für 2012: 299,70 €
-für 2013: 308,09 €
-für 2014: 315,48 €
-für 2015: 320,84 €
-für 2016: 324,69 €
-Anm. 4: für 2010: 432,97 €
-für 2011: 438,17 €
-für 2012: 450,00 €
-für 2013: 462,60 €
-für 2014: 473,70 €
-für 2015: 481,75 €
-für 2016: 487,53 €
-Anm. 5: für 2010: 512,41 €
-für 2011: 518,56 €
-für 2012: 532,56 €
-für 2013: 547,47 €
-für 2014: 560,61 €
-für 2015: 570,14 €
-für 2016: 576,98 €
-Anm. 6: für 2011: 122,41 €
-für 2012: 125,72 €
-für 2013: 129,24 €
-für 2014: 132,34 €
-für 2015: 134,59 €
-für 2016: 136,21 €)
+(_______________
+Anm. 1: gemäß BGBl. II Nr. 391/2016 für 2017: 1 334,17 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 1 363,52 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 1 398,97 €
+Anm. 2: für 2017: 889,84 €
+für 2018: 909,42 €
+für 2019: 933,06 €
+Anm. 3: für 2018: 1 022,00 €
+für 2019: 1 048,57 €
+Anm. 4: für 2017: 327,29 €
+für 2018: 334,49 €
+für 2019: 343,19 €
+Anm. 5: für 2017: 491,43 €
+für 2018: 502,24 €
+für 2019: 515,30 €
+Anm. 6: für 2017: 581,60 €
+für 2018: 594,40 €
+für 2019: 609,85 €
+Anm. 7: für 2017: 137,30 €
+für 2018: 140,32 €
+für 2019: 143,97 €)
 
 ## § 142
 <!-- {"label":"§ 142","id":"NOR40114626","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
