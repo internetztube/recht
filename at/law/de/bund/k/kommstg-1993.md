@@ -37,11 +37,12 @@ language_status: "official"
 (4) Die ÖBB-Holding AG und ihre im Bundesbahngesetz, BGBl. Nr. 825/1992 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004, namentlich angeführten Tochter- und Enkelgesellschaften gelten als ein Unternehmen (ÖBB-Gesellschaften).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12052700","since":"1993-12-01"} -->
+<!-- {"label":"§ 4","id":"NOR40189601","since":"2017-01-01","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Betriebsstätte**
 § 4. (1) Als Betriebsstätte gilt jede feste örtliche Anlage oder Einrichtung, die mittelbar oder unmittelbar der Ausübung der unternehmerischen Tätigkeit dient. § 29 Abs. 2 und § 30 der Bundesabgabenordnung sind sinngemäß mit der Maßgabe anzuwenden, daß bei Eisenbahn- und Bergbauunternehmen auch Mietwohnhäuser, Arbeiterwohnstätten, Erholungsheime und dergleichen als Betriebsstätten gelten.
 (2) Bei einem Schiffahrtsunternehmen gilt als im Inland gelegene Betriebsstätte auch der inländische Heimathafen oder der inländische Ort, an dem ein Schiff in einem Schiffsregister eingetragen ist. Gleiches gilt für auf solchen Schiffen befindliche Einrichtungen zur Ausübung einer unternehmerischen Tätigkeit.
+(3) Bei Arbeitskräfteüberlassungen wird erst nach Ablauf von sechs Kalendermonaten in der Betriebsstätte des Beschäftigers eine Betriebsstätte des Arbeitskräfte überlassenden Unternehmens begründet.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40130730","since":"2012-01-01","amended_by":"BGBl. I Nr. 76/2011"} -->
@@ -74,10 +75,10 @@ language_status: "official"
 (3) Die in Abs. 2 bezeichneten Personen haften für die Kommunalsteuer insoweit, als diese Abgabe infolge ihrer Einflussnahme nicht ohne Schwierigkeiten eingebracht werden kann, insbesondere im Falle der Eröffnung des Insolvenzverfahrens.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40062127","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 7","id":"NOR40189602","since":"2017-01-01","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Erhebungsberechtigte Gemeinde**
-§ 7. (1) Das Unternehmen unterliegt der Kommunalsteuer in der Gemeinde, in der eine Betriebsstätte unterhalten wird. Werden Personen von einer inländischen Betriebsstätte eines Unternehmens einem Beschäftiger länger als sechs Kalendermonate zur Arbeitsleistung überlassen, so ist die Gemeinde, in der sich die Unternehmensleitung des Beschäftigers befindet, für Zeiträume nach Ablauf des sechsten Kalendermonates erhebungsberechtigt. Im Falle einer Arbeitsunterbrechung, die länger als einen Kalendermonat dauert, beginnt die Frist nach Ablauf des Kalendermonates der Beendigung der Arbeitsunterbrechung neu zu laufen. Wird eine neue Sechsmonatsfrist in Gang gesetzt, bleibt die bisherige Gemeinde
+§ 7. (1) Das Unternehmen unterliegt der Kommunalsteuer in der Gemeinde, in der eine Betriebsstätte unterhalten wird. Werden Personen von einer inländischen Betriebsstätte eines Unternehmens einem Beschäftiger länger als sechs Kalendermonate zur Arbeitsleistung überlassen, bleibt die Gemeinde, in der sich die Betriebsstätte des Überlassers befindet, für sechs Kalendermonate erhebungsberechtigt. Für Zeiträume nach Ablauf des sechsten Kalendermonates ist die Gemeinde, in der sich die Unternehmensleitung des inländischen Beschäftigers befindet, erhebungsberechtigt.. Im Falle einer Arbeitsunterbrechung, die länger als einen Kalendermonat dauert, beginnt die Frist nach Ablauf des Kalendermonates der Beendigung der Arbeitsunterbrechung neu zu laufen. Wird eine neue Sechsmonatsfrist in Gang gesetzt, bleibt die bisherige Gemeinde
 - – bei Beschäftigerwechsel für den Kalendermonat des Beschäftigerwechsels,
 - – bei mehr als einmonatiger Arbeitsunterbrechung für die Kalendermonate, in denen die Arbeit unterbrochen ist,
 noch erhebungsberechtigt.
