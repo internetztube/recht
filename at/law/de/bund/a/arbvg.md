@@ -582,12 +582,12 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 § 60. Die Nichtigkeit der Wahl kann bei Vorliegen eines rechtlichen Interesses jederzeit auch durch Klage auf Feststellung beim Gericht geltend gemacht werden. Das Urteil des Gerichtes über die Nichtigkeit der Wahl hat bindende Wirkung.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12109779","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+<!-- {"label":"§ 61","id":"NOR40188837","since":"2017-01-01","amended_by":"BGBl. I Nr. 12/2017"} -->
 
 **Tätigkeitsdauer des Betriebsrates**
-§ 61. (1) Die Tätigkeitsdauer des Betriebsrates beträgt vier Jahre. Sie beginnt mit dem Tage der Konstituierung oder mit Ablauf der Tätigkeitsdauer des früheren Betriebsrates, wenn die Konstituierung vor diesem Zeitpunkt erfolgte.
+§ 61. (1) Die Tätigkeitsdauer des Betriebsrates beträgt fünf Jahre. Sie beginnt mit dem Tage der Konstituierung oder mit Ablauf der Tätigkeitsdauer des früheren Betriebsrates, wenn die Konstituierung vor diesem Zeitpunkt erfolgte.
 (2) Erklärt das Gericht die Wahl eines Betriebsrates auf Grund einer Anfechtung nach § 59 Abs. 1 oder 2 für ungültig, so führt – vorbehaltlich des Abs. 2a – der frühere Betriebsrat die laufenden Geschäfte bis zur Konstituierung des neu gewählten Betriebsrates, höchstens jedoch bis zum Ablauf von drei Monaten, ab dem Tag der Ungültigkeitserklärung gerechnet, weiter. Dies gilt nicht, wenn die Tätigkeitsdauer des früheren Betriebsrates gemäß § 62 vorzeitig geendet hat.
-(2a) Erklärt ein erstes Urteil eines Gerichts erster Instanz die Wahl eines Betriebsrates auf Grund einer Anfechtung nach § 59 Abs. 1 für ungültig, so hat der Betriebsrat seine Tätigkeit bis zur rechtskräftigen Entscheidung über die Anfechtungsklage, längstens aber bis zum Ablauf der vierjährigen Tätigkeitsdauer (Abs. 1) fortzusetzen, es sei denn, es wird ein neuer Betriebsrat gewählt. Für die Einberufung der Betriebs(Gruppen-, Betriebshaupt)versammlung zur Wahl des Wahlvorstandes gelten die Bestimmungen des § 45 Abs. 2. Wird ein neuer Betriebsrat gewählt, so endet die Fortsetzungsbefugnis des Betriebsrates, dessen Wahl angefochten worden ist, mit der Konstituierung des neu gewählten Betriebsrates.
+(2a) Erklärt ein erstes Urteil eines Gerichts erster Instanz die Wahl eines Betriebsrates auf Grund einer Anfechtung nach § 59 Abs. 1 für ungültig, so hat der Betriebsrat seine Tätigkeit bis zur rechtskräftigen Entscheidung über die Anfechtungsklage, längstens aber bis zum Ablauf der fünfjährigen Tätigkeitsdauer (Abs. 1) fortzusetzen, es sei denn, es wird ein neuer Betriebsrat gewählt. Für die Einberufung der Betriebs(Gruppen-, Betriebshaupt)versammlung zur Wahl des Wahlvorstandes gelten die Bestimmungen des § 45 Abs. 2. Wird ein neuer Betriebsrat gewählt, so endet die Fortsetzungsbefugnis des Betriebsrates, dessen Wahl angefochten worden ist, mit der Konstituierung des neu gewählten Betriebsrates.
 (3) Die nach Beginn der Tätigkeitsdauer (Abs. 1) gesetzten Rechtshandlungen eines Betriebsrates werden in ihrer Gültigkeit durch die zufolge einer Wahlanfechtung nachträglich erfolgte Aufhebung der Betriebsratswahl nicht berührt.
 
 ## § 62
@@ -751,11 +751,11 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 (14) Ein nach Durchführung der Auflösung verbleibender Vermögensüberschuß ist von der zuständigen gesetzlichen Interessenvertretung der Arbeitnehmer für Wohlfahrtsmaßnahmen oder Wohlfahrtseinrichtungen der Arbeitnehmer zu verwenden.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12097046","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
+<!-- {"label":"§ 75","id":"NOR40188838","since":"2017-01-01","amended_by":"BGBl. I Nr. 12/2017"} -->
 
 **Rechnungsprüfer**
 § 75. (1) Zur Überprüfung der Verwaltung und Gebarung des Betriebsratsfonds hat die Betriebs(Gruppen)versammlung aus ihrer Mitte mit Mehrheit der abgegebenen Stimmen, einen in Betrieben (Arbeitnehmergruppen) mit mehr als 20 Arbeitnehmern zwei Rechnungsprüfer (Stellvertreter) zu wählen. Diese dürfen dem Betriebsrat nicht angehören. § 58 Z 4 ist sinngemäß anzuwenden. Die erstmalige Wahl der Rechnungsprüfer hat anläßlich der Beschlußfassung über die Einhebung eine Betriebsratsumlage zu erfolgen.
-(2) Die Tätigkeit der Rechnungsprüfer (Stellvertreter) dauert vier Jahre, es sei denn, die Wahl gemäß Abs. 3 und 4 findet vor ihrem Ablauf statt. Die Wiederwahl ist zulässig.
+(2) Die Tätigkeit der Rechnungsprüfer (Stellvertreter) dauert fünf Jahre, es sei denn, die Wahl gemäß Abs. 3 und 4 findet vor ihrem Ablauf statt. Die Wiederwahl ist zulässig.
 (3) In Betrieben (Arbeitnehmergruppen), in denen mehr als zwei Betriebsratsmitglieder zu wählen sind, kann die Betriebs(Gruppen)versammlung anläßlich der Wahl des Wahlvorstandes (§ 54) beschließen, die Wahl der Rechnungsprüfer zugleich mit der Wahl des Betriebsrates durchzuführen.
 (4) Liegt ein Beschluß im Sinne des Abs. 3 vor, so hat der Wahlvorstand auch die Wahl der Rechnungsprüfer vorzubereiten und durchzuführen. Die Wahlkundmachung (§ 55 Abs. 2) hat auch die Ausschreibung der Wahl der Rechnungsprüfer zu enthalten. Auf die Vorschläge für die Wahl der Rechnungsprüfer ist § 55 Abs. 4 sinngemäß anzuwenden. Die Wahl des Betriebsrates und der Rechnungsprüfer kann mittels gemeinsamen Stimmzettels erfolgen. § 58 Z 4 ist sinngemäß anzuwenden.
 
@@ -822,10 +822,10 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 (5) Auf die Berufung des Zentralbetriebsrates sind die Vorschriften der §§ 51 Abs. 3, 54 Abs. 2, 56 Abs. 1, 57, 59 und 60 sinngemäß anzuwenden.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12097052","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+<!-- {"label":"§ 82","id":"NOR40188839","since":"2017-01-01","amended_by":"BGBl. I Nr. 12/2017"} -->
 
 **Tätigkeitsdauer**
-§ 82. (1) Die Tätigkeitsdauer des Zentralbetriebsrates beträgt vier Jahre. § 61 Abs. 1 zweiter Satz und Abs. 2 sind sinngemäß anzuwenden.
+§ 82. (1) Die Tätigkeitsdauer des Zentralbetriebsrates beträgt fünf Jahre. § 61 Abs. 1 zweiter Satz und Abs. 2 sind sinngemäß anzuwenden.
 (2) Vor Ablauf der im Abs. 1 bezeichneten Zeit endet die Tätigkeit des Zentralbetriebsrates, wenn
 - 1. das Unternehmen aufgelöst wird;
 - 2. dem Unternehmen nur mehr ein Betrieb angehört;
@@ -877,11 +877,11 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 § 87. Der Zentralbetriebsratsfonds ist aufzulösen, wenn die Voraussetzungen für die Errichtung eines Zentralbetriebsrates dauernd weggefallen sind. In diesem Fall ist das Vermögen auf jene Betriebsratsfonds des Unternehmens, aus deren Betriebsratsumlage Beiträge zum Zentralbetriebsratsfonds geleistet wurden, aufzuteilen. Die Aufteilung erfolgt nach dem Verhältnis der Zahlen der zu den einzelnen Betriebsratsfonds beitragspflichtigen Arbeitnehmer. § 74 Abs. 2, 4 bis 6 und 12 sind sinngemäß anzuwenden.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR12097058","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
+<!-- {"label":"§ 88","id":"NOR40188846","since":"2017-01-01","amended_by":"BGBl. I Nr. 12/2017"} -->
 
 **Rechnungsprüfer für den Zentralbetriebsratsfonds**
 § 88. (1) Zur Überprüfung der Verwaltung und Gebarung des Zentralbetriebsratsfonds hat die Betriebsräteversammlung aus ihrer Mitte mit Mehrheit der abgegebenen Stimmen zwei Rechnungsprüfer (Stellvertreter) zu wählen. Diese dürfen dem Zentralbetriebsrat nicht angehören. § 58 Z 4 ist sinngemäß anzuwenden. Die erstmalige Wahl der Rechnungsprüfer hat anläßlich der Beschlußfassung über die Einhebung einer Zentralbetriebsratsumlage zu erfolgen.
-(2) Die Tätigkeit der Rechnungsprüfer (Stellvertreter) dauert vier Jahre. Wiederwahl ist zulässig.
+(2) Die Tätigkeit der Rechnungsprüfer (Stellvertreter) dauert fünf Jahre. Wiederwahl ist zulässig.
 
 ## § 88a
 <!-- {"label":"§ 88a","id":"NOR12097059","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
@@ -901,7 +901,7 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 (10) Bestehen in einem Konzern im Sinne des § 15 des Aktiengesetzes 1965 oder des § 115 des Gesetzes über Gesellschaften mit beschränkter Haftung Teilkonzerne, so nehmen aus den Teilkonzernen die in diesen errichteten Konzernvertretungen an der Errichtung der Konzernvertretung unter sinngemäßer Anwendung der Abs. 1 bis 7 und 9 teil.
 
 ## § 88b
-<!-- {"label":"§ 88b","id":"NOR12097060","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+<!-- {"label":"§ 88b","id":"NOR40188840","since":"2017-01-01","amended_by":"BGBl. I Nr. 12/2017"} -->
 
 **Konstituierung, Geschäftsführung, Tätigkeitsdauer**
 § 88b. (1) Der Einberufer der Versammlung der Zentralbetriebsratsvorsitzenden hat die gemäß § 88a Abs. 4 bekanntgegebenen Delegierten zur konstituierenden Sitzung der Konzernvertretung einzuladen und diese bis zur Wahl des Vorsitzenden der Konzernvertretung zu leiten.
@@ -912,7 +912,7 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 - 2. die Bezeichnung der Angelegenheiten, in denen dem Präsidium oder dem Leitungsausschuß das Recht auf selbständige Beschlußfassung, allenfalls nach Rahmenvorgaben der Konzernvertretung, zukommt;
 - 3. die Festlegung von Art und Umfang der Vertretungsmacht der Vorsitzenden (Stellvertreter) des Präsidiums oder Leitungsausschusses;
 - 4. die Beiziehung anderer Betriebsratsmitglieder, die nicht Mitglieder der Konzernvertretung sind, mit beratender Stimme in Angelegenheiten, die die Arbeitnehmer des betreffenden Betriebes berühren.
-(5) Die Tätigkeitsdauer der Konzernvertretung dauert vier Jahre.
+(5) Die Tätigkeitsdauer der Konzernvertretung beträgt fünf Jahre.
 § 61 Abs. 1 zweiter Satz und Abs. 2 sind sinngemäß anzuwenden. Sie wird vorzeitig beendet
 - 1. durch die Auflösung des Konzerns,
 - 2. durch einen Auflösungsbeschluß im Sinne des § 88a Abs. 9,
@@ -1384,10 +1384,10 @@ Beratungs- und Informationsrechte der Konzernvertretung richten sich an die Konz
 (6) Sinkt im Zuge einer rechtlichen Verselbständigung (§ 62b) die Anzahl der Arbeitnehmer unter die für den Freistellungsanspruch gemäß Abs. 1 bis 3 erforderliche Anzahl, so bleibt die Freistellung bis zum Ablauf der Tätigkeitsdauer des Betriebsrates, dem der Freigestellte angehört, aufrecht. Die Freistellung endet jedoch, wenn ein Betriebsratsmitglied gemäß Abs. 5 freigestellt wird.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR12097093","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+<!-- {"label":"§ 118","id":"NOR40188841","since":"2017-01-01","amended_by":"BGBl. I Nr. 12/2017"} -->
 
 **Bildungsfreistellung**
-§ 118. (1) Jedes Mitglied des Betriebsrates hat Anspruch auf Freistellung von der Arbeitsleistung zur Teilnahme an Schulungs- und Bildungsveranstaltungen bis zum Höchstausmaß von drei Wochen innerhalb einer Funktionsperiode unter Fortzahlung des Entgeltes; in Betrieben, in denen dauernd weniger als 20 Arbeitnehmer beschäftigt sind, hat jedes Mitglied des Betriebsrates Anspruch auf eine solche Freistellung gegen Entfall des Entgeltes.
+§ 118. (1) Jedes Mitglied des Betriebsrates hat Anspruch auf Freistellung von der Arbeitsleistung zur Teilnahme an Schulungs- und Bildungsveranstaltungen bis zum Höchstausmaß von drei Wochen und drei Arbeitstagen innerhalb einer Funktionsperiode unter Fortzahlung des Entgeltes; in Betrieben, in denen dauernd weniger als 20 Arbeitnehmer beschäftigt sind, hat jedes Mitglied des Betriebsrates Anspruch auf eine solche Freistellung gegen Entfall des Entgeltes.
 (2) Die Dauer der Freistellung kann in Ausnahmefällen bei Vorliegen eines Interesses an einer besonderen Ausbildung bis zu fünf Wochen ausgedehnt werden.
 (3) Die Schulungs- und Bildungsveranstaltungen müssen von kollektivvertragsfähigen Körperschaften der Arbeitnehmer oder der Arbeitgeber veranstaltet sein oder von diesen übereinstimmend als geeignet anerkannt werden und vornehmlich die Vermittlung von Kenntnissen zum Gegenstand haben, die der Ausübung der Funktion als Mitglied des Betriebsrates dienen.
 (4) Der Betriebsrat hat den Betriebsinhaber mindestens vier Wochen vor Beginn des Zeitraumes, für den die Freistellung beabsichtigt ist, in Kenntnis zu setzen. Der Zeitpunkt der Freistellung ist im Einvernehmen zwischen Betriebsinhaber und Betriebsrat festzusetzen, wobei die Erfordernisse des Betriebes einerseits und die Interessen des Betriebsrates und des Betriebsratsmitgliedes andererseits zu berücksichtigen sind. Im Streitfall entscheidet das Gericht.
@@ -2136,10 +2136,10 @@ ist ein Europäischer Betriebsrat nach den Bestimmungen dieses Hauptstückes zu 
 § 195. Der Europäische Betriebsrat hat aus seiner Mitte einen engeren Ausschuss zu wählen, der aus einem Vorsitzenden und höchstens vier weiteren Mitgliedern bestehen darf. Der engere Ausschuss führt die laufenden Geschäfte des Europäischen Betriebsrates; er hat sich eine Geschäftsordnung zu geben. Für den engeren Ausschuss gilt § 194 Abs. 4.
 
 ## § 196
-<!-- {"label":"§ 196","id":"NOR12112311","since":"1996-09-22","amended_by":"BGBl. Nr. 601/1996"} -->
+<!-- {"label":"§ 196","id":"NOR40188842","since":"2017-01-01","amended_by":"BGBl. I Nr. 12/2017"} -->
 
 **Tätigkeitsdauer, Dauer der Mitgliedschaft**
-§ 196. (1) Die Tätigkeitsdauer des Europäischen Betriebsrates beträgt vier Jahre. Sie beginnt mit dem Tage der Konstituierung oder mit Ablauf der Tätigkeitsdauer des früheren Europäischen Betriebsrates, wenn die Konstituierung vor diesem Zeitpunkt erfolgte.
+§ 196. (1) Die Tätigkeitsdauer des Europäischen Betriebsrates beträgt fünf Jahre. Sie beginnt mit dem Tage der Konstituierung oder mit Ablauf der Tätigkeitsdauer des früheren Europäischen Betriebsrates, wenn die Konstituierung vor diesem Zeitpunkt erfolgte.
 (2) Die Tätigkeitsdauer des Europäischen Betriebsrates endet
 - 1. wenn das Unternehmen bzw. die Unternehmensgruppe die Voraussetzungen des § 171 Abs. 1 nicht mehr erfüllt;
 - 2. wenn der Europäische Betriebsrat seinen Rücktritt beschließt;
@@ -2184,12 +2184,12 @@ ist ein Europäischer Betriebsrat nach den Bestimmungen dieses Hauptstückes zu 
 (3) Die Sitzung zur Unterrichtung und Anhörung erfolgt unverzüglich auf der Grundlage eines Berichtes der zentralen Leitung oder einer anderen geeigneten Leitungsebene innerhalb des Unternehmens bzw. der Unternehmensgruppe, zu dem der Europäische Betriebsrat binnen einer angemessenen Frist seine Stellungnahme abgeben kann. Diese Sitzung läßt die Vorrechte der zentralen Leitung unberührt.
 
 ## § 201
-<!-- {"label":"§ 201","id":"NOR40123126","since":"2011-06-06","amended_by":"BGBl. I Nr. 101/2010"} -->
+<!-- {"label":"§ 201","id":"NOR40188843","since":"2017-01-01","amended_by":"BGBl. I Nr. 12/2017"} -->
 
 **4. Hauptstück**
 **Sonstige Bestimmungen**
 **Beschluß über die Aufnahme von Verhandlungen**
-§ 201. (1) Der Europäische Betriebsrat hat vier Jahre nach seiner konstituierenden Sitzung einen Beschluß darüber zu fassen, ob eine Vereinbarung gemäß den §§ 189 oder 190 ausgehandelt werden soll oder ob die Bestimmungen dieses Hauptstückes weiterhin anzuwenden sind.
+§ 201. (1) Der Europäische Betriebsrat hat fünf Jahre nach seiner konstituierenden Sitzung einen Beschluß darüber zu fassen, ob eine Vereinbarung gemäß den §§ 189 oder 190 ausgehandelt werden soll oder ob die Bestimmungen dieses Hauptstückes weiterhin anzuwenden sind.
 (2) Wenn der Europäische Betriebsrat den Beschluß faßt, eine solche Vereinbarung auszuhandeln, so finden die §§ 187, 189 und 190 mit der Maßgabe Anwendung, daß anstelle des besonderen Verhandlungsgremiums der Europäische Betriebsrat diese Vereinbarung aushandelt.
 
 ## § 202
@@ -2554,10 +2554,10 @@ ist ein SE-Betriebsrat nach den Bestimmungen dieses Hauptstückes zu errichten.
 § 236. Sofern es die Zahl seiner Mitglieder rechtfertigt, hat der SE-Betriebsrat aus seiner Mitte einen engeren Ausschuss zu wählen, der aus einem Vorsitzenden und höchstens zwei weiteren Mitgliedern bestehen darf. Der engere Ausschuss führt die laufenden Geschäfte des SE-Betriebsrates; für ihn gilt § 235 Abs. 4 mit der Maßgabe, dass der engere Ausschuss in den Fällen des § 241 Abs. 2 das Recht hat, auch in der dort festgelegten Zusammensetzung zu der vorbereitenden Sitzung zusammenzutreten.
 
 ## § 237
-<!-- {"label":"§ 237","id":"NOR40053890","since":"2004-10-08","amended_by":"BGBl. I Nr. 82/2004"} -->
+<!-- {"label":"§ 237","id":"NOR40188844","since":"2017-01-01","amended_by":"BGBl. I Nr. 12/2017"} -->
 
 **Tätigkeitsdauer, Dauer der Mitgliedschaft**
-§ 237. (1) Die Tätigkeitsdauer des SE-Betriebsrates beträgt vier Jahre. Sie beginnt mit dem Tag der Konstituierung oder mit Ablauf der Tätigkeitsdauer des früheren SE-Betriebsrates, wenn die Konstituierung vor diesem Zeitpunkt erfolgte.
+§ 237. (1) Die Tätigkeitsdauer des SE-Betriebsrates beträgt fünf Jahre. Sie beginnt mit dem Tag der Konstituierung oder mit Ablauf der Tätigkeitsdauer des früheren SE-Betriebsrates, wenn die Konstituierung vor diesem Zeitpunkt erfolgte.
 (2) Vor Ablauf des im Abs. 1 bezeichneten Zeitraumes endet die Tätigkeitsdauer des SE-Betriebsrates, wenn
 - 1. die Löschung der Europäischen Gesellschaft ins Firmenbuch eingetragen wird;
 - 2. der SE-Betriebsrat durch Mehrheitsbeschluss seinen Rücktritt beschließt;
@@ -2608,11 +2608,11 @@ ist ein SE-Betriebsrat nach den Bestimmungen dieses Hauptstückes zu errichten.
 § 242. Unbeschadet des § 250 haben die Mitglieder des SE-Betriebsrates die Arbeitnehmervertreter der Europäischen Gesellschaft, ihrer Tochtergesellschaften und Betriebe über Inhalt und Ergebnisse der gemäß den Bestimmungen dieses Abschnittes durchgeführten Unterrichtung und Anhörung zu informieren.
 
 ## § 243
-<!-- {"label":"§ 243","id":"NOR40053896","since":"2004-10-08","amended_by":"BGBl. I Nr. 82/2004"} -->
+<!-- {"label":"§ 243","id":"NOR40188845","since":"2017-01-01","amended_by":"BGBl. I Nr. 12/2017"} -->
 
 **Beschluss über die Aufnahme von Verhandlungen**
 § 243. (1) Der SE-Betriebsrat hat
-- 1. vier Jahre nach seiner konstituierenden Sitzung oder
+- 1. fünf Jahre nach seiner konstituierenden Sitzung oder
 - 2. im Fall wesentlicher Änderungen der Struktur der Europäischen Gesellschaft (§ 228 Abs. 2) unverzüglich
 einen Beschluss darüber zu fassen, ob eine Vereinbarung nach den §§ 230 oder 231 ausgehandelt werden soll oder ob die Bestimmungen dieses Hauptstückes weiterhin anzuwenden sind.
 (2) Wenn der SE-Betriebsrat den Beschluss fasst, eine solche Vereinbarung auszuhandeln, so finden die §§ 225, 230 und 231 mit der Maßgabe Anwendung, dass anstelle des besonderen Verhandlungsgremiums der SE-Betriebsrat diese Vereinbarung aushandelt. Wenn innerhalb des für die Verhandlungen vorgesehenen Zeitraumes (§ 226) keine Vereinbarung zustande gekommen ist, finden die Bestimmungen dieses Hauptstückes weiterhin Anwendung.
