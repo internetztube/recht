@@ -60,11 +60,11 @@ Die FMA kann sich bei der Durchführung ihrer Aufgaben geeigneter dritter Person
 (3) Ergibt die Prüfung durch die FMA keine Beanstandungen, so teilt die FMA dies dem Unternehmen mit.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40146528","since":"2013-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40190050","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Anzeigepflicht**
 § 6. (1) Die FMA hat Tatsachen, die auf das Vorliegen einer Berufspflichtverletzung durch den Abschlussprüfer schließen lassen, der Kammer der Wirtschaftstreuhänder zu berichten. Tatsachen, die auf das Vorliegen eines Verstoßes gegen börserechtliche Vorschriften schließen lassen, hat sie von Amts wegen wahrzunehmen und dem Börseunternehmen mitzuteilen. Die FMA hat bei begründetem Verdacht des Vorliegens von wesentlichen Mängeln bei den Qualitätssicherungsmaßnahmen eines Abschlussprüfers dies dem Arbeitsausschuss für externe Qualitätsprüfungen mitzuteilen. Dieser hat der FMA sowie der Qualitätskontrollbehörde binnen vier Wochen mitzuteilen, ob und wann eine Sonderprüfung nach § 16 Abs. 2 Z 3 Abschlussprüfungs-Qualitätssicherungsgesetz – A-QSG, BGBl. I Nr. 84/2005, durchgeführt wird. In Bezug auf Tatsachen, die den Verdacht einer Straftat im Zusammenhang mit der Rechnungslegung eines Unternehmens begründen, kann eine Anzeige im Sinne des § 78 StPO insbesondere unterbleiben, wenn und so lange ein Prüfverfahren durch die Prüfstelle oder die FMA anhängig und kein schwerwiegender Schaden für das Unternehmen oder seine Gläubiger zu befürchten ist; die Bekanntmachung festgestellter Fehler gemäß § 5 Abs. 2 gilt für Zwecke des Absehens von der Anzeige jedenfalls als schadensbereinigende Maßnahme gemäß § 78 Abs. 2 Z 2 StPO.
-(2) Ergibt sich der FMA bei Ausübung ihrer Tätigkeit gemäß diesem Bundesgesetz der Verdacht, dass eine Transaktion der Geldwäscherei oder der Terrorismusfinanzierung dient, so hat sie die Behörde (§ 6 SPG) hievon unverzüglich in Kenntnis zu setzen.
+(2) Ergibt sich der FMA bei Ausübung ihrer Tätigkeit gemäß diesem Bundesgesetz der Verdacht, dass eine Transaktion der Geldwäscherei oder der Terrorismusfinanzierung dient, so hat sie die Geldwäschemeldestelle (§ 4 Abs. 2 des Bundeskriminalamt-Gesetzes – BKA-G, BGBl. I Nr. 22/2002) hievon unverzüglich in Kenntnis zu setzen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40146529","since":"2013-01-01"} -->
