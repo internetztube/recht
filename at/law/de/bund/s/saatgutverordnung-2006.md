@@ -13,7 +13,7 @@ language_status: "official"
 # Saatgutverordnung 2006
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40183844","since":"2016-07-01","amended_by":"BGBl. II Nr. 174/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40183848","since":"2017-01-01","amended_by":"BGBl. II Nr. 174/2016"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -25,7 +25,7 @@ language_status: "official"
 - 3. Richtlinie 2002/53/EG über einen gemeinsamen Sortenkatalog für landwirtschaftliche Pflanzenarten, ABl. Nr. L vom 20.7.2002 S. 1, zuletzt geändert durch die Verordnung 2003/1829, ABl. Nr. L 268 vom 18.10.2003 S.1;
 - 4. Richtlinie 2002/54/EG über den Verkehr mit Betarübensaat, ABl. Nr. L 193 vom 20.7.2002 S. 7, zuletzt geändert durch die Richtlinie 2004/117/EG, ABl. Nr. L 14 vom 18.1.2005 S. 18;
 - 5. Richtlinie 2002/55/EG über den Verkehr mit Gemüsesaatgut, ABl. Nr. L 193 vom 20.7.2002 S. 33, zuletzt geändert durch die Richtlinie 2013/45/EU, ABl. Nr. L 213 vom 8.8.2013 S. 20;
-- 6. Richtlinie 2002/56/EG über den Verkehr mit Pflanzkartoffeln, ABl. Nr. L 193 vom 20.7.2002 S. 60, zuletzt geändert durch die Richtlinie 2013/63/EU, ABl. Nr. L 341 vom 18.12.2013 S. 52;
+- 6. Richtlinie 2002/56/EG über den Verkehr mit Pflanzkartoffeln, ABl. Nr. L 193 vom 20.7.2002 S. 60, zuletzt geändert durch die Durchführungsrichtlinie (EU) 2016/11, ABl. Nr. L 3 vom 6.1.2016 S. 48 und durch die Durchführungsrichtlinie (EU) 2016/317, ABl. Nr. L 60 vom 5.3.2016 S. 72;
 - 7. Richtlinie 2002/57/EG über den Verkehr mit Saatgut von Öl- und Faserpflanzen, ABl. Nr. L 193 vom 20.7.2002 S. 74, zuletzt geändert durch die Richtlinie 2009/74/EG, ABl. Nr. L 166 vom 27.6.2009 S. 40;
 - 8. Richtlinie 2003/90/EG mit Durchführungsbestimmungen zu Artikel 7 der Richtlinie 2002/53/EG des Rates hinsichtlich der Merkmale, auf welche sich die Prüfungen mindestens zu erstrecken haben, und der Mindestanforderungen für die Prüfung bestimmter Sorten landwirtschaftlicher Pflanzenarten, ABl. Nr. L 254 vom 8.10.2003 S. 7, zuletzt geändert durch die Richtlinie 2015/1168/EU, ABl. Nr. L 188 vom 16.7.2015 S. 39;
 - 9. Richtlinie 2003/91/EG mit Durchführungsbestimmungen zu Artikel 7 der Richtlinie 2002/55/EG des Rates hinsichtlich der Merkmale, auf welche sich die Prüfungen mindestens zu erstrecken haben, und der Mindestanforderungen für die Prüfung bestimmter Sorten von Gemüsearten, ABl. Nr. L 254 vom 8.10.2003 S. 11, zuletzt geändert durch die Richtlinie 2015/1168/EU, ABl. Nr. L 188 vom 16.7.2015 S. 39;
