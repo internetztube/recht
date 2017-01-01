@@ -312,10 +312,10 @@ beschäftigt sind.
 § 32. Die Nichtigkeit der Wahl kann bei Vorliegen eines rechtlichen Interesses jederzeit auch durch Klage auf Feststellung beim Gericht geltend gemacht werden. Das Urteil des Gerichts über die Nichtigkeit der Wahl hat bindende Wirkung.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12111797","since":"1996-07-01"} -->
+<!-- {"label":"§ 33","id":"NOR40191743","since":"2017-01-01","amended_by":"BGBl. I Nr. 35/2017"} -->
 
 **Tätigkeitsdauer der Personalvertretungsorgane**
-§ 33. (1) Die Tätigkeitsdauer der Personalvertretungsorgane beträgt vier Jahre. Sie beginnt mit dem Tag der Konstituierung oder mit Ablauf der Tätigkeitsdauer des früheren Personalvertretungsorgans, wenn die Konstituierung vor diesem Zeitpunkt erfolgte. Im Fall der Neuwahl eines Personalvertretungsorgans während der Funktionsperiode dauert die Funktionsperiode der neu gewählten Personalvertretungsorgane jedoch längstens bis zum Ablauf der allgemeinen Funktionsperiode.
+§ 33. (1) Die Tätigkeitsdauer der Personalvertretungsorgane beträgt fünf Jahre. Sie beginnt mit dem Tag der Konstituierung oder mit Ablauf der Tätigkeitsdauer des früheren Personalvertretungsorgans, wenn die Konstituierung vor diesem Zeitpunkt erfolgte. Im Fall der Neuwahl eines Personalvertretungsorgans während der Funktionsperiode dauert die Funktionsperiode der neu gewählten Personalvertretungsorgane jedoch längstens bis zum Ablauf der allgemeinen Funktionsperiode.
 (2) Erklärt das Gericht die Wahl eines Personalvertretungsorgans auf Grund einer Anfechtung nach § 31 Abs. 1 oder 2 für ungültig, so führt das frühere Personalvertretungsorgan die laufenden Geschäfte bis zur Konstituierung des neu gewählten Personalvertretungsorgans, höchstens jedoch bis zum Ablauf von drei Monaten, ab dem Tag der Ungültigkeitserklärung gerechnet, weiter. Dies gilt nicht, wenn die Tätigkeitsdauer des früheren Personalvertretungsorgans gemäß § 34 vorzeitig geendet hat.
 (3) Die nach Beginn der Tätigkeitsdauer (Abs. 1) gesetzten Rechtshandlungen eines Personalvertretungsorgans werden in ihrer Gültigkeit durch die zufolge einer Wahlanfechtung nachträglich erfolgte Aufhebung der Wahl nicht berührt.
 
@@ -480,11 +480,11 @@ Der Beschluß bedarf im Fall der Z 1 der Mehrheit der Stimmen aller Mitglieder d
 (13) Ein nach Durchführung der Auflösung verbleibender Vermögensüberschuß ist von der zuständigen gesetzlichen Interessenvertretung der Arbeitnehmer für Wohlfahrtsmaßnahmen oder Wohlfahrtseinrichtungen der Arbeitnehmer zu verwenden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12111814","since":"1996-07-01"} -->
+<!-- {"label":"§ 50","id":"NOR40191744","since":"2017-01-01","amended_by":"BGBl. I Nr. 35/2017"} -->
 
 **Rechnungsprüfer**
 § 50. (1) Zur Überprüfung der Verwaltung und Gebarung des Personalvertretungsfonds hat die Personalvertreterversammlung aus der Mitte der Arbeitnehmerschaft drei Rechnungsprüfer (Stellvertreter) zu wählen. Diese dürfen keinem Personalvertretungsorgan angehören. Die erstmalige Wahl der Rechnungsprüfer hat anläßlich der Beschlußfassung über die Einhebung einer Personalvertretungsumlage zu erfolgen. Die Personalvertreterversammlung kann die Rechnungsprüfer entheben. Auf die Wahl und Enthebung der Rechnungsprüfer findet § 48 Abs. 2 zweiter und vierter Satz sinngemäß Anwendung.
-(2) Die Tätigkeitsdauer der Rechnungsprüfer (Stellvertreter) beträgt vier Jahre; im übrigen gelten die Bestimmungen des § 33 Abs. 1. Die Wiederwahl ist zulässig.
+(2) Die Tätigkeitsdauer der Rechnungsprüfer (Stellvertreter) beträgt fünf Jahre; im Übrigen gelten die Bestimmungen des § 33 Abs. 1. Die Wiederwahl ist zulässig.
 (3) Die Rechnungsprüfer haben sich bei ihrer Tätigkeit eines oder mehrerer sachverständiger Abschlußprüfer zu bedienen. Die Prüfung der Abschlußprüfer hat die rechnerische Richtigkeit und die ordnungsgemäße Buchführung zu umfassen. Den Abschlußprüfern sind alle zur Durchführung der Prüfung erforderlichen Unterlagen vorzulegen und die entsprechenden Auskünfte zu erteilen.
 
 ## § 51
@@ -505,7 +505,7 @@ Der Beschluß bedarf im Fall der Z 1 der Mehrheit der Stimmen aller Mitglieder d
 (10) Bestehen in einem Konzern im Sinne des § 15 des Aktiengesetzes 1965 oder des § 115 des Gesetzes über Gesellschaften mit beschränkter Haftung Teilkonzerne, so nehmen aus den Teilkonzernen die in diesen errichteten Konzernvertretungen an der Errichtung der Konzernvertretung unter sinngemäßer Anwendung der Abs. 1 bis 7 und 9 teil.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12111816","since":"1996-07-01"} -->
+<!-- {"label":"§ 52","id":"NOR40191745","since":"2017-01-01","amended_by":"BGBl. I Nr. 35/2017"} -->
 
 **Konstituierung, Geschäftsführung, Tätigkeitsdauer**
 § 52. (1) Der Einberufer der Versammlung der Zentralausschußvorsitzenden (und Zentralbetriebsratsvorsitzenden) hat die gemäß § 51 Abs. 4 bekanntgegebenen Delegierten zur konstituierenden Sitzung der Konzernvertretung einzuladen und diese bis zur Wahl des Vorsitzenden der Konzernvertretung zu leiten.
@@ -516,7 +516,7 @@ Der Beschluß bedarf im Fall der Z 1 der Mehrheit der Stimmen aller Mitglieder d
 - 2. die Bezeichnung der Angelegenheiten, in denen dem Präsidium oder dem Leitungsausschuß das Recht auf selbständige Beschlußfassung, allenfalls nach Rahmenvorgaben der Konzernvertretung zukommt;
 - 3. die Festlegung von Art und Umfang der Vertretungsmacht der Vorsitzenden (Stellvertreter) des Präsidiums oder Leitungsausschusses;
 - 4. die Beiziehung anderer Mitglieder von Personalvertretungsorganen (und anderer Betriebsratsmitglieder), die nicht Mitglieder der Konzernvertretung sind, mit beratender Stimme in Angelegenheiten, die Arbeitnehmer des betreffenden Betriebs bzw. des Wirkungsbereichs des betreffenden Personalvertretungsorgans berühren.
-(5) Die Tätigkeitsdauer der Konzernvertretung dauert vier Jahre.
+(5) Die Tätigkeitsdauer des Konzernvertretung beträgt fünf Jahre.
 § 33 Abs. 1 zweiter Satz und Abs. 2 ist sinngemäß anzuwenden. Sie wird vorzeitig beendet
 - 1. durch die Auflösung des Konzerns,
 - 2. durch einen Auflösungsbeschluß im Sinne des § 51 Abs. 9,
@@ -705,10 +705,10 @@ gelegen ist.
 (3) Sinkt im Zuge einer rechtlichen Verselbständigung (§ 36) die Anzahl der Arbeitnehmer unter die für den Freistellungsanspruch gemäß Abs. 1 erforderliche Anzahl, so bleibt die Freistellung bis zum Ablauf der Tätigkeitsdauer des Personalvertretungsorgans, dem der Freigestellte angehört, aufrecht.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12111832","since":"1996-07-01"} -->
+<!-- {"label":"§ 68","id":"NOR40191746","since":"2017-01-01","amended_by":"BGBl. I Nr. 35/2017"} -->
 
 **Bildungsfreistellung**
-§ 68. (1) Jedes Mitglied eines Personalvertretungsorgans hat Anspruch auf Freistellung von der Arbeitsleistung zur Teilnahme an Schulungs- und Bildungsveranstaltungen bis zum Höchstausmaß von drei Wochen innerhalb einer Funktionsperiode unter Fortzahlung des Entgelts.
+§ 68. (1) Jedes Mitglied eines Personalvertretungsorgans hat Anspruch auf Freistellung von der Arbeitsleistung zur Teilnahme an Schulungs- und Bildungsveranstaltungen bis zum Höchstausmaß von drei Wochen und drei Arbeitstagen innerhalb einer Funktionsperiode unter Fortzahlung des Entgeltes.
 (2) Die Dauer der Freistellung kann in Ausnahmefällen bei Vorliegen eines Interesses an einer besonderen Ausbildung bis zu fünf Wochen ausgedehnt werden.
 (3) Die Schulungs- und Bildungsveranstaltungen müssen von kollektivvertragsfähigen Körperschaften der Arbeitnehmer oder der Arbeitgeber veranstaltet sein oder von diesen übereinstimmend als geeignet anerkannt werden und vornehmlich die Vermittlung von Kenntnissen zum Gegenstand haben, die der Ausübung der Funktion als Mitglied eines Personalvertretungsorgans dienen.
 (4) Das Personalvertretungsorgan hat den Betriebsinhaber mindestens vier Wochen vor Beginn des Zeitraums, für den die Freistellung beabsichtigt ist, in Kenntnis zu setzen. Der Zeitpunkt der Freistellung ist im Einvernehmen zwischen Betriebsinhaber und dem Personalvertretungsorgan festzusetzen, wobei die Erfordernisse des Betriebes (Unternehmens) einerseits und die Interessen des Personalvertretungsorgans und des Mitglieds des Personalvertretungsorgans andererseits zu berücksichtigen sind. Im Streitfall entscheidet das Gericht.
