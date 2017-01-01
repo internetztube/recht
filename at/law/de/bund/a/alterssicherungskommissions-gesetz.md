@@ -1,0 +1,136 @@
+---
+title: "Alterssicherungskommissions-Gesetz"
+short: "Alterssicherungskommissions-Gesetz"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 29/2017"
+source_id: "20009788"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Alterssicherungskommissions-Gesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40190558","since":"2017-01-01"} -->
+
+**Gegenstand**
+§ 1. Dieses Bundesgesetz regelt die Aufgaben, die Zusammensetzung, die Geschäftsordnung und die Kosten der beim Bundesministerium für Arbeit, Soziales und Konsumentenschutz einzurichtenden Kommission zur langfristigen Finanzierung der Alterssicherungssysteme (im Folgenden „Alterssicherungskommission“).
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40190559","since":"2017-01-01"} -->
+
+**Aufgaben und daraus resultierende Berichtspflichten**
+§ 2. (1) Die Alterssicherungskommission hat folgende Aufgaben:
+- 1. Erstattung eines Gutachtens über die voraussichtliche Gebarung der gesetzlichen Pensionsversicherung sowie über die Kostenentwicklung der Pensionen der Beamten und Beamtinnen des Bundes, der Länder und der Gemeinden für die folgenden fünf Jahre, längstens bis zum 30. November eines jeden Jahres;
+- 2. Erstattung eines Berichtes über die langfristige Entwicklung und Finanzierbarkeit der gesetzlichen Pensionsversicherung sowie der Pensionen der Beamten und Beamtinnen des Bundes, der Länder und der Gemeinden bis zum Jahr 2050, längstens bis zum 30. November eines jeden dritten Jahres, erstmals im Jahr 2017;
+- 3. Ermittlung im Bereich der gesetzlichen Pensionsversicherung einer allfälligen Abweichung der für den Bericht nach Z 2 angenommenen durchschnittlichen periodenbezogenen Lebenserwartung zum Alter 65 für den gesamten Zeitraum bis zum Jahr 2050 von der in der Anlage 12 zum ASVG festgehaltenen Referenzlebenserwartung desselben Zeitraumes; wird für den Zeitraum, ab dem die erste Abweichung festgestellt wird, bis zum Jahr 2050 eine Abweichung von durchschnittlich mehr als 3% festgestellt, so hat die Alterssicherungskommission den sich daraus bis zum Jahr 2050 ergebenden Mehraufwand im Bericht nach Z 2 festzuhalten; ferner hat die Alterssicherungskommission im Bericht Vorschläge darüber zu erstatten, wie dieser Mehraufwand durch nachhaltige Reformmaßnahmen gleichmäßig auf die Parameter „Beitragssatz“, „Kontoprozentsatz“, „Anfallsalter“, „Pensionsanpassung“ und „Bundesbeitrag“ aufgeteilt werden kann (Nachhaltigkeitsfaktoren), und zwar unter Bedachtnahme auf deren unterschiedliche zeitliche Wirkungsweise;
+- 4. Ermittlung im Bereich der gesetzlichen Pensionsversicherung von allfälligen Abweichungen der für den Bericht nach Z 2 aufgestellten sonstigen demographischen und wirtschaftlichen Annahmen von jenen Annahmen, die in der Anlage 13 zum ASVG festgehalten sind, insbesondere in Bezug auf die Faktoren Erwerbsbeteiligung und Produktivität; ergibt sich durch die festgestellten Abweichungen ein finanzieller Mehrbedarf, so hat die Alterssicherungskommission Vorschläge zur Sicherstellung der Finanzierbarkeit der gesetzlichen Pensionsversicherung zu erstatten, wobei Z 3 letzter Halbsatz anzuwenden ist;
+- 5. Ermittlung im Bereich der Pensionen der Beamten und Beamtinnen des Bundes, der Länder und der Gemeinden von Abweichungen hinsichtlich des jeweils vorangegangenen Berichtes nach Z 2. Ergibt sich durch die festgestellten Abweichungen ein finanzieller Mehrbedarf, so kann die Alterssicherungskommission Vorschläge zur Sicherstellung der Finanzierbarkeit der Pensionen der Beamten und Beamtinnen des Bundes, der Länder und der Gemeinden erstatten.
+(2) Die Darstellung der gesetzlichen Pensionsversicherung sowie der Pensionen der Beamten und Beamtinnen des Bundes, der Länder und der Gemeinden hat in den Gutachten und Berichten nach Abs. 1 Z 1 und 2 jeweils getrennt zu erfolgen.
+(3) Die Bundesregierung hat auf der Grundlage der Berichte und Vorschläge der Alterssicherungskommission (Abs. 1 Z 2 bis 5) dem Nationalrat jedes dritte Kalenderjahr, erstmals im Kalenderjahr 2017, bis längstens 31. Dezember einen „Bericht über die langfristige Entwicklung der gesetzlichen Pensionsversicherung“ sowie einen „Bericht über die langfristige Entwicklung der Pensionen der Beamten und Beamtinnen des Bundes, der Länder und der Gemeinden“ vorzulegen.
+(4) Die Berichte nach Abs. 3 haben im Fall der Erstattung von Vorschlägen nach Abs. 1 Z 3 bis 5 auch Vorschläge zu deren Umsetzung zu enthalten oder alternativ darzulegen, durch welche Maßnahmen die Bundesregierung die Aufrechterhaltung der langfristigen Finanzierbarkeit (Nachhaltigkeit) des öffentlichen Pensionssystems gewährleisten will, und zwar bis längstens 30. Juni des dem Berichtsjahr nach Abs. 3 folgenden Jahres.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40190560","since":"2017-01-01"} -->
+
+**Zusammensetzung**
+§ 3. (1) Der Alterssicherungskommission gehören an:
+- 1. als Mitglieder mit vollem Stimmrecht
+  - a) je ein Experte/eine Expertin der Bundesarbeitskammer und der Wirtschaftskammer Österreich;
+  - b) zwei Experten/Expertinnen des Österreichischen Gewerkschaftsbundes;
+  - c) ein Experte/eine Expertin der Industriellenvereinigung;
+  - d) ein Experte/eine Expertin der Präsidentenkonferenz der Landwirtschaftskammern Österreichs;
+  - e) je zwei Experten/Expertinnen des Österreichischen Seniorenrates und der Bundesjugendvertretung;
+- 2. als Mitglieder mit Teilstimmrecht je ein Experte/eine Expertin des Bundeskanzleramtes und des Bundesministeriums für Finanzen;
+- 3. als Mitglieder ohne Stimmrecht
+  - a) je ein Experte/eine Expertin des Bundesministeriums für Wissenschaft, Forschung und Wirtschaft sowie des Bundesministeriums für Arbeit, Soziales und Konsumentenschutz;
+  - b) je ein Experte/eine Expertin der Pensionsversicherungsanstalt und der Versicherungsanstalt öffentlich Bediensteter;
+  - c) je ein Experte/eine Expertin des Österreichischen Instituts für Wirtschaftsforschung und des Instituts für Höhere Studien;
+  - d) zwei Experten/Expertinnen auf dem Gebiet der Wirtschafts- und Sozialwissenschaften oder des Arbeits- und Sozialrechts, tunlich mit internationaler akademischer Lehrbefugnis.
+(2) Für jedes Mitglied ist gleichzeitig ein/e StellvertreterIn zu bestellen.
+(3) Das Teilstimmrecht nach Abs. 1 Z 2 bezieht sich auf die Aufgaben nach § 2 Abs. 1 Z 1 und 2, soweit davon die Pensionen der Beamten und Beamtinnen des Bundes, der Länder und der Gemeinden betroffen sind, sowie auf § 2 Abs. 1 Z 5.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40190561","since":"2017-01-01"} -->
+
+**Vorsitz**
+§ 4. (1) Den Vorsitz in der Alterssicherungskommission führt ein Experte/eine Expertin auf dem Gebiet der Wirtschafts- und Sozialwissenschaften oder des Arbeits- und Sozialrechts, der/die vom Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen zu bestellen ist. Ebenso ist für den Vorsitzenden/die Vorsitzende gleichzeitig ein/e StellvertreterIn aus dem Kreis der stimmberechtigten Mitglieder der Alterssicherungskommission zu bestellen.
+(2) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat den Vorsitzenden/die Vorsitzende und den/die Vorsitzenden-StellvertreterIn bei ihrem Amtsantritt zur Amtsverschwiegenheit und zur gewissenhaften und unparteiischen Amtsausübung zu verpflichten (Angelobung).
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40190562","since":"2017-01-01"} -->
+
+**Bestellung und Abberufung der Mitglieder und ihrer StellvertreterInnen**
+§ 5. (1) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat die Mitglieder der Alterssicherungskommission und ihre StellvertreterInnen zu bestellen und abzuberufen. Soweit es sich um die Mitglieder und ihre StellvertreterInnen der im § 3 Abs. 1 Z 1 sowie Z 2 lit. a, b und c genannten Stellen handelt, erfolgt die Bestellung und Abberufung auf Vorschlag der jeweils in Betracht kommenden Stelle. Die Bestellung und Abberufung der im § 3 Abs. 1 Z 2 lit. d genannten Experten/Expertinnen erfolgt durch den Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen.
+(2) Der/die Vorsitzende hat die Mitglieder der Alterssicherungskommission sowie ihre StellvertreterInnen bei ihrem Amtsantritt zur Amtsverschwiegenheit und zur gewissenhaften und unparteiischen Amtsausübung zu verpflichten (Angelobung).
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40190563","since":"2017-01-01"} -->
+
+**Sitzungen**
+§ 6. (1) Die Sitzungen der Alterssicherungskommission werden vom/von der Vorsitzenden anberaumt und geleitet. Zu den Sitzungen ist spätestens eine Woche vor dem jeweiligen Sitzungstermin unter Bekanntgabe von Ort, Beginn und Beratungsgegenständen schriftlich einzuladen. Die Sitzungsunterlagen sind den Mitgliedern der Alterssicherungskommission sowie deren Stellvertreter/inne/n ebenfalls spätestens eine Woche vor dem jeweiligen Sitzungstermin zu übermitteln.
+(2) Ist ein Mitglied verhindert, an der Sitzung teilzunehmen, so hat es seine/n StellvertreterIn davon zu benachrichtigen; diese/r hat die Tatsache der Verhinderung des Mitgliedes dem/der Vorsitzenden vor der Sitzung mitzuteilen.
+(3) Die Sitzungen der Alterssicherungskommission sind nicht öffentlich.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40190564","since":"2017-01-01"} -->
+
+**Willensbildung**
+§ 7. Die Alterssicherungskommission fasst ihre Beschlüsse mit einfacher Stimmenmehrheit der anwesenden Stimmberechtigten. Bei Stimmengleichheit kommt kein Beschluss zustande.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40190565","since":"2017-01-01"} -->
+
+**Protokoll**
+§ 8. (1) Über jede Sitzung der Alterssicherungskommission ist ein Protokoll zu führen, vom/von der Vorsitzenden und der protokollführenden Person zu unterzeichnen und den Mitgliedern sowie ihren Stellvertreter/inne/n zuzustellen.
+(2) Mit der Protokollführung hat der/die Vorsitzende eine mit der Führung der Bürogeschäfte der Alterssicherungskommission beauftragte Person zu betrauen.
+(3) Jedes Protokoll hat zu enthalten:
+- 1. Ort, Tag und Zeitpunkt des Beginns und des Endes der Sitzung;
+- 2. die Namen der anwesenden Mitglieder (ihrer StellvertreterInnen);
+- 3. die Beratungsgegenstände;
+- 4. die Darstellung des wesentlichen Sitzungsverlaufes und den Wortlaut der gefassten Beschlüsse.
+(4) Das Protokoll ist in der nächsten Sitzung der Alterssicherungskommission zu genehmigen. Innerhalb von zwei Wochen nach Zustellung des Protokolls sind allfällige Richtigstellungen schriftlich zu beantragen. Über die beantragten Richtigstellungen ist in der nächsten Sitzung der Alterssicherungskommission Beschluss zu fassen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40190566","since":"2017-01-01"} -->
+
+**Amtsdauer**
+§ 9. Die Amtsdauer der Alterssicherungskommission beträgt jeweils fünf Jahre. Nach Ablauf der Amtsdauer hat die alte Kommission die Geschäfte so lange weiterzuführen, bis die neue Kommission zusammentritt. Die Zeit der Weiterführung der Geschäfte durch die alte Kommission wird auf die fünfjährige Amtsdauer der neuen Kommission angerechnet.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40190567","since":"2017-01-01"} -->
+
+**Büros**
+§ 10. (1) Die Bürogeschäfte der Alterssicherungskommission sind zu führen:
+- 1. bezüglich der gesetzlichen Pensionsversicherung vom Bundesministerium für Arbeit, Soziales und Konsumentenschutz;
+- 2. bezüglich der Pensionen der Beamten und Beamtinnen des Bundes, der Länder und der Gemeinden vom Bundesministerium für Finanzen.
+(2) Die Behörden des Bundes, die gesetzlichen beruflichen Vertretungen der Versicherten und der Dienstgeber, die Träger der Unfall- und der Pensionsversicherung sowie der Hauptverband der österreichischen Sozialversicherungsträger sind verpflichtet, den Büros auf Verlangen alle ihnen zur Verfügung stehenden Unterlagen vorzulegen und Daten zu übermitteln, die zur Erfüllung der Aufgaben der Alterssicherungskommission erforderlich sind.
+(3) Die beiden Büros haben sich bezüglich der ihrer Tätigkeit zugrunde zu legenden wissenschaftlichen Prognosen abzustimmen und die von ihnen erstellten Gutachtens- und Berichtsentwürfe bis spätestens 1. November eines jeden Jahres wechselseitig auszutauschen.
+(4) Das Bundesministerium für Arbeit, Soziales und Konsumentenschutz hat die von den Büros erstellten Unterlagen der Alterssicherungskommission zu übermitteln; dafür bedarf es des Einvernehmens mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40190568","since":"2017-01-01"} -->
+
+**Gutachten und Berichte**
+§ 11. Die von der Alterssicherungskommission erstatteten Gutachten und Berichte sind dem Bundeskanzleramt, dem Bundesministerium für Finanzen und dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz vorzulegen sowie allen Mitgliedern und ihren Stellvertreter/inne/n zuzustellen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40190569","since":"2017-01-01"} -->
+
+**Kosten**
+§ 12. (1) Die Kosten für die Tätigkeit der Alterssicherungskommission trägt der Bund.
+(2) Die Mitglieder der Alterssicherungskommission üben ihre Tätigkeit ehrenamtlich aus; sie haben Anspruch auf Ersatz der Reise- und Aufenthaltskosten im Sinne der Reisegebührenvorschrift 1955, BGBl. Nr. 133/1955, (Gebührenstufe 3). Den mit der Führung der Bürogeschäfte beauftragten Bediensteten können Entschädigungen gewährt werden, deren Höhe der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen hat.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40190570","since":"2017-01-01"} -->
+
+**Zitierungen**
+§ 13. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40190571","since":"2017-01-01"} -->
+
+**Wirksamkeitsbeginn**
+§ 14. Dieses Bundesgesetz tritt mit 1. Jänner 2017 in Kraft.
