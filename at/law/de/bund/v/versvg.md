@@ -164,13 +164,13 @@ zugegangen sind.
 (4) Eine Vereinbarung, durch welche der Versicherer von der Verpflichtung, Verzugszinsen zu zahlen, befreit wird, ist unwirksam.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR40138453","since":"2012-10-01","amended_by":"BGBl. I Nr. 34/2012"} -->
+<!-- {"label":"§ 11a","id":"NOR40189181","since":"2017-01-01","amended_by":"BGBl. I Nr. 112/2016"} -->
 
 § 11a. (1) Der Versicherer darf im Zusammenhang mit Versicherungsverhältnissen, bei welchen der Gesundheitszustand des Versicherten oder eines Geschädigten erheblich ist, personenbezogene Gesundheitsdaten verwenden, soweit dies
 - 1. zur Beurteilung, ob und zu welchen Bedingungen ein Versicherungsvertrag abgeschlossen oder geändert wird, oder
 - 2. zur Verwaltung bestehender Versicherungsverträge oder
 - 3. zur Beurteilung und Erfüllung von Ansprüchen aus einem Versicherungsvertrag
-unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67 Gentechnikgesetz bleibt unberührt.
+unerläßlich ist. Das Verbot der Verwendung von Daten aus genetischen Analysen gemäß § 67 Gentechnikgesetz bleibt unberührt.
 (2) Versicherer dürfen personenbezogene Gesundheitsdaten für die in Abs. 1 genannten Zwecke nur auf folgende Art ermitteln:
 - 1. durch Befragung der Person, die versichert werden soll oder bereits versichert ist, beziehungsweise durch Befragung des Geschädigten oder
 - 2. anhand der vom Versicherungsnehmer oder vom Geschädigten beigebrachten Unterlagen oder
