@@ -295,7 +295,7 @@ language_status: "official"
 (6) Die Bundesministerin oder der Bundesminister für Finanzen ist ermächtigt, durch Verordnung nähere Bestimmungen im Hinblick auf technische Standards der Entscheidungsdokumentation festzulegen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40166762","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 24","id":"NOR40189654","since":"2017-01-01","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **2. Teil**
 **Verfahren und Vollstreckung**
@@ -304,7 +304,7 @@ language_status: "official"
 (2) Die von den Richterinnen und Richtern im Verfahren zu verwendenden elektronischen Formulare sind in der Geschäftsordnung zu regeln.
 (3) Wer im Senatsverfahren die Ausfertigung der Entscheidung auszuarbeiten hat, ist in der Geschäftsordnung zu regeln.
 (4) Die Erkenntnisse sind im Namen der Republik zu verkünden und auszufertigen.
-(5) Nach Maßgabe der vorhandenen technischen und organisatorischen Voraussetzungen sind die Akten in elektronischer Form vorzulegen und können Erkenntnisse und Beschlüsse an Finanzämter und Zollämter elektronisch zugestellt werden.
+(5) Nach Maßgabe der vorhandenen technischen und organisatorischen Voraussetzungen sind die Akten in elektronischer Form vorzulegen und können Erkenntnisse und Beschlüsse an Finanzämter und Zollämter elektronisch zugestellt werden. § 96 letzter Satz BAO ist für solche Zustellungen nicht anzuwenden.
 (6) Die §§ 1 bis 14 GOG sind sinngemäß anzuwenden.
 
 ## § 25
