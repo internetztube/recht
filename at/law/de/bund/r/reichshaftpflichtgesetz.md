@@ -57,17 +57,17 @@ Vertragsbestimmungen, welche dieser Vorschrift entgegenstehen, haben keine recht
 (2) Die Geldrente ist für einen Monat im voraus zu zahlen. Statt der Rente kann der Ersatzberechtigte aus wichtigen Gründen eine Abfindung in Kapital verlangen, wenn die einmalige Zahlung dem Ersatzpflichtigen wirtschaftlich zumutbar ist. Der Anspruch auf die Geldrente wird nicht dadurch ausgeschlossen, daß ein Dritter dem Verletzten Unterhalt zu gewähren hat. Für die Geldrente gilt § 1418 Satz 3 ABGB sinngemäß.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40134660","since":"2012-01-01","amended_by":"BGBl. I Nr. 138/2011"} -->
+<!-- {"label":"§ 7a","id":"NOR40190516","since":"2017-01-01","amended_by":"BGBl. I Nr. 19/2017"} -->
 
 **§. 7a.**
-Der im §. 1a bezeichnete Inhaber der Anlage und der im § 2 bezeichnete Unternehmer haften im Falle des § 7 Abs. 1 nur bis zu einer Jahresrente von 120 000 Euro.
+Der im §. 1a bezeichnete Inhaber der Anlage und der im § 2 bezeichnete Unternehmer haften im Falle des § 7 Abs. 1 nur bis zu einer Jahresrente von 130 000 Euro.
 
 ## § 7b
-<!-- {"label":"§ 7b","id":"NOR40134661","since":"2012-01-01","amended_by":"BGBl. I Nr. 138/2011"} -->
+<!-- {"label":"§ 7b","id":"NOR40190517","since":"2017-01-01","amended_by":"BGBl. I Nr. 19/2017"} -->
 
 **§. 7b.**
-(1) Im Falle des § 1a haftet der Inhaber der Anlage für Sachschaden nur bis zum Betrag von 1 200 000 Euro, auch wenn durch dasselbe Ereignis mehrere Sachen beschädigt werden.
-(2) Sind auf Grund desselben Ereignisses an mehrere Personen Entschädigungen zu leisten, die insgesamt den Höchstbetrag von 1 200 000 Euro übersteigen, so verringern sich die einzelnen Entschädigungen in dem Verhältnis, in dem ihr Gesamtbetrag zu dem Höchstbetrag steht.
+(1) Im Falle des § 1a haftet der Inhaber der Anlage für Sachschaden nur bis zum Betrag von 1 300 000 Euro, auch wenn durch dasselbe Ereignis mehrere Sachen beschädigt werden.
+(2) Sind auf Grund desselben Ereignisses an mehrere Personen Entschädigungen zu leisten, die insgesamt den Höchstbetrag von 1 300 000 Euro übersteigen, so verringern sich die einzelnen Entschädigungen in dem Verhältnis, in dem ihr Gesamtbetrag zu dem Höchstbetrag steht.
 (3) Abs. 1 und 2 gelten nicht für die Beschädigung von Grundstücken.
 
 ## § 8
