@@ -1503,17 +1503,17 @@ an Dienstleistung entfallen.
 § 46c. (1) Vertragslehrpersonen, die in die Funktion Abteilungs- oder Fachvorstehung bestellt oder mit einer solchen Funktion provisorisch betraut sind, gebührt eine Dienstzulage.
 (2) Die Dienstzulage gemäß Abs. 1 beträgt:
 - 1. für die Abteilungsvorstehung an berufsbildenden mittleren und höheren Schulen mit Ausnahme der Bildungsanstalten für Elementarpädagogik und der Bildungsanstalten für Sozialpädagogik:
-  - a) 736,5 €, wenn die Minderung der Unterrichtsverpflichtung bis sechs Wochenstunden beträgt,
-  - b) 894,5 €, wenn die Minderung der Unterrichtsverpflichtung mehr als sechs Wochenstunden beträgt;
+  - a) 746,1 €, wenn die Minderung der Unterrichtsverpflichtung bis sechs Wochenstunden beträgt,
+  - b) 906,1 €, wenn die Minderung der Unterrichtsverpflichtung mehr als sechs Wochenstunden beträgt;
 - 2. für die Abteilungsvorstehung an Bildungsanstalten für Elementarpädagogik und für Sozialpädagogik:
-  - a) 736,5 €, wenn die Minderung der Unterrichtsverpflichtung zwölf Wochenstunden beträgt,
-  - b) 894,5 €, wenn die Minderung der Unterrichtsverpflichtung achtzehn Wochenstunden beträgt;
+  - a) 746,1 €, wenn die Minderung der Unterrichtsverpflichtung zwölf Wochenstunden beträgt,
+  - b) 906,1 €, wenn die Minderung der Unterrichtsverpflichtung achtzehn Wochenstunden beträgt;
 - 3. für die Abteilungsvorstehung an Bundessportakademien:
-  - a) 736,5 €, wenn die Minderung der Unterrichtsverpflichtung zwölf Wochenstunden beträgt,
-  - b) 894,5 €, wenn die Minderung der Unterrichtsverpflichtung achtzehn Wochenstunden beträgt.
+  - a) 746,1 €, wenn die Minderung der Unterrichtsverpflichtung zwölf Wochenstunden beträgt,
+  - b) 906,1 €, wenn die Minderung der Unterrichtsverpflichtung achtzehn Wochenstunden beträgt.
 - 4. für die Fachvorstehung:
-  - a) 316,1 €, wenn die Minderung der Unterrichtsverpflichtung sechs Wochenstunden beträgt,
-  - b) 474,1 €, wenn die Minderung der Unterrichtsverpflichtung zwölf oder achtzehn Wochenstunden beträgt.
+  - a) 320,2 €, wenn die Minderung der Unterrichtsverpflichtung sechs Wochenstunden beträgt,
+  - b) 480,3 €, wenn die Minderung der Unterrichtsverpflichtung zwölf oder achtzehn Wochenstunden beträgt.
 
 ## § 46d
 <!-- {"label":"§ 46d","id":"NOR40160614","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
@@ -1739,11 +1739,11 @@ gewährt werden. Die Zeit der Freistellung nach Z 2 ist für Rechte, die von der
 - 3. in der Entlohnungsgruppe ph 3 die Bestimmungen des § 90e Abs. 1 über das Monatsentgelt der Entlohnungsgruppe l 2a 2.
 (2) Vertragshochschullehrpersonen in der Funktion Assistenz gebührt abweichend von Abs. 1 ein Fixentgelt im Ausmaß von 80% des Monatsentgelts der Entlohnungsgruppe l 1, Entlohnungsstufe 1. Mit dem Fixentgelt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Die § 16 bis 18 GehG sind nicht anzuwenden.
 (3) Der Vertragshochschullehrperson, auf die Abs. 2 nicht anzuwenden ist, gebührt eine Dienstzulage. Sie beträgt
-- 1. in der Entlohnungsgruppe ph 1: 474,1 €,
-- 2. in den übrigen Entlohnungsgruppen: 263,4 €.
+- 1. in der Entlohnungsgruppe ph 1: 480,3 €,
+- 2. in den übrigen Entlohnungsgruppen: 266,8 €.
 71,35% der Dienstzulage gelten als Abgeltung für zeitliche Mehrleistungen.
 (4) Durch das Monatsentgelt und die Dienstzulage gemäß Abs. 3 sind alle Mehrleistungen in zeitlicher und mengenmäßiger Hinsicht abgegolten. Auf Vertragshochschullehrpersonen sind die §§ 16 bis 18 GehG nicht anzuwenden.
-(5) Der Vertragshochschullehrperson, die mit der Leitung eines Instituts einer Pädagogischen Hochschule betraut ist, gebührt eine Dienstzulage in der Höhe von 587,5 €.
+(5) Der Vertragshochschullehrperson, die mit der Leitung eines Instituts einer Pädagogischen Hochschule betraut ist, gebührt eine Dienstzulage in der Höhe von 595,1 €.
 (6) Vertragshochschullehrpersonen der Entlohnungsgruppe ph 3, die die Anstellungserfordernisse für die Entlohnungsgruppe ph 2 gemäß Anlage 1 Z 22b BDG 1979 erfüllen, gebührt eine Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Monatsentgelt und dem Entgelt der Entlohnungsgruppe ph 2 in der Entlohnungsstufe, die sich im Falle einer Überstellung in diese Entlohnungsgruppe ergeben würde. § 59e GehG ist für die Bemessung der Differenzzulagen sinngemäß anzuwenden.
 (7) Während der Dauer einer Dienstzuteilung gemäß § 48f Abs. 2 ruht der Anspruch auf Dienstzulage gemäß Abs. 3 und sind die für Lehrpersonen geltenden besoldungsrechtlichen Bestimmungen (Abschnitt II) anzuwenden.
 (8) Bei der erstmaligen Einreihung in die Entlohnungsgruppen ph 2 und ph 3 gelten Vertragshochschullehrpersonen, die
@@ -3289,25 +3289,25 @@ aufweisen.
 | Entloh- | Entlohnungsgruppe |
 | nungs- | l ph | l 1 | l 2a 2 | l 2a 1 | l 2b 1 | l 3 |
 | stufe | Euro |
-| 1 | 2 582,1 | 2 432,2 | 2 210,4 | 2 069,6 | 1 853,8 | 1 663,3 |
-| 2 | 2 634,8 | 2 509,2 | 2 274,2 | 2 127,3 | 1 887,2 | 1 690,7 |
-| 3 | 2 847,5 | 2 614,6 | 2 336,0 | 2 186,1 | 1 921,7 | 1 717,0 |
-| 4 | 3 060,3 | 2 794,9 | 2 415,0 | 2 259,0 | 1 958,1 | 1 743,4 |
-| 5 | 3 274,0 | 2 983,3 | 2 548,7 | 2 378,5 | 2 037,1 | 1 778,8 |
-| 6 | 3 487,8 | 3 169,7 | 2 700,7 | 2 501,1 | 2 133,4 | 1 832,5 |
-| 7 | 3 703,5 | 3 353,0 | 2 859,7 | 2 628,7 | 2 229,6 | 1 899,4 |
-| 8 | 3 919,3 | 3 542,5 | 3 034,9 | 2 767,5 | 2 323,8 | 1 970,3 |
-| 9 | 4 134,1 | 3 731,9 | 3 211,2 | 2 908,3 | 2 419,0 | 2 044,2 |
-| 10 | 4 350,8 | 3 908,2 | 3 389,5 | 3 051,2 | 2 515,3 | 2 117,2 |
-| 11 | 4 568,6 | 4 095,6 | 3 567,8 | 3 192,0 | 2 635,8 | 2 191,1 |
-| 12 | 4 785,4 | 4 283,0 | 3 746,1 | 3 334,8 | 2 766,5 | 2 264,1 |
-| 13 | 5 001,2 | 4 471,4 | 3 924,4 | 3 477,6 | 2 897,2 | 2 339,0 |
-| 14 | 5 239,2 | 4 657,8 | 4 097,6 | 3 616,4 | 3 026,8 | 2 427,1 |
-| 15 | 5 538,1 | 4 854,3 | 4 258,7 | 3 743,0 | 3 147,4 | 2 528,4 |
-| 16 | 5 825,8 | 5 032,6 | 4 428,8 | 3 876,8 | 3 265,9 | 2 629,7 |
-| 17 | 6 112,4 | 5 120,7 | 4 601,0 | 4 014,5 | 3 393,6 | 2 729,0 |
-| 18 | 6 327,2 | 5 388,1 | 4 724,6 | 4 111,8 | 3 515,1 | 2 830,3 |
-| 19 | -- | -- | -- | -- | 3 543,5 | 2 881,0 |
+| 1 | 2 615,7 | 2 463,8 | 2 239,1 | 2 096,5 | 1 877,9 | 1 684,9 |
+| 2 | 2 669,1 | 2 541,8 | 2 303,8 | 2 155,0 | 1 911,7 | 1 712,7 |
+| 3 | 2 884,5 | 2 648,6 | 2 366,4 | 2 214,5 | 1 946,7 | 1 739,3 |
+| 4 | 3 100,1 | 2 831,2 | 2 446,4 | 2 288,4 | 1 983,6 | 1 766,1 |
+| 5 | 3 316,6 | 3 022,1 | 2 581,8 | 2 409,4 | 2 063,6 | 1 801,9 |
+| 6 | 3 533,1 | 3 210,9 | 2 735,8 | 2 533,6 | 2 161,1 | 1 856,3 |
+| 7 | 3 751,6 | 3 396,6 | 2 896,9 | 2 662,9 | 2 258,6 | 1 924,1 |
+| 8 | 3 970,3 | 3 588,6 | 3 074,4 | 2 803,5 | 2 354,0 | 1 995,9 |
+| 9 | 4 187,8 | 3 780,4 | 3 252,9 | 2 946,1 | 2 450,4 | 2 070,8 |
+| 10 | 4 407,4 | 3 959,0 | 3 433,6 | 3 090,9 | 2 548,0 | 2 144,7 |
+| 11 | 4 628,0 | 4 148,8 | 3 614,2 | 3 233,5 | 2 670,1 | 2 219,6 |
+| 12 | 4 847,6 | 4 338,7 | 3 794,8 | 3 378,2 | 2 802,5 | 2 293,5 |
+| 13 | 5 066,2 | 4 529,5 | 3 975,4 | 3 522,8 | 2 934,9 | 2 369,4 |
+| 14 | 5 307,3 | 4 718,4 | 4 150,9 | 3 663,4 | 3 066,1 | 2 458,7 |
+| 15 | 5 610,1 | 4 917,4 | 4 314,1 | 3 791,7 | 3 188,3 | 2 561,3 |
+| 16 | 5 901,5 | 5 098,0 | 4 486,4 | 3 927,2 | 3 308,4 | 2 663,9 |
+| 17 | 6 191,9 | 5 187,3 | 4 660,8 | 4 066,7 | 3 437,7 | 2 764,5 |
+| 18 | 6 409,5 | 5 458,1 | 4 786,0 | 4 165,3 | 3 560,8 | 2 867,1 |
+| 19 | -- | -- | -- | -- | 3 589,6 | 2 918,5 |
 (2) Den Vertragslehrpersonen des Entlohnungsschemas I L gebühren Dienstzulagen, die Vertretungsabgeltung und die Erzieherzulage im Ausmaß der um 5 vH erhöhten Dienstzulagen bzw. Erzieherzulage oder Vertretungsabgeltung, auf die die vergleichbaren Lehrpersonen, die im öffentlich-rechtlichen Dienstverhältnis stehen, nach den §§ 57 bis 60b GehG, Anspruch haben. Hiebei ist § 60a Abs. 1 Z 2 und Abs. 5 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß die dort angeführte Erziehertätigkeit nicht neben einer unterrichtlichen Verwendung ausgeübt werden muß. § 17 bleibt unberührt. Die Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b oder § 60 Abs. 6 bis 8 des Gehaltsgesetzes 1956 anzuwenden sind, und die Erzieherzulage bleiben vom § 21 unberührt.
 (3) Vertragslehrer des Entlohnungsschemas I L, die an land- und forstwirtschaftlichen Lehranstalten zwar für eine dauernde Beschäftigung aufgenommen werden, aber nur während eines Teiles des Schuljahres zur Unterrichtserteilung herangezogen werden oder deren Beschäftigungsausmaß sich während des Schuljahres ändert, gebührt während der Zeit der Unterrichtserteilung das Monatsentgelt nach dem tatsächlichen Beschäftigungsausmaß. In den Monaten Juli und August gebührt ein Monatsentgelt in der Höhe von je einem Zehntel der Summe der während der Unterrichtserteilung im betreffenden Schuljahr bezogenen Monatsentgelte.
 (4) Den Vertragslehrern des Entlohnungsschemas I L gebühren bei Vorliegen der gesetzlichen Voraussetzungen
