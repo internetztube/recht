@@ -783,12 +783,12 @@ Arzneispezialitäten und Stoffe für magistrale Zubereitungen können nur dann a
 - 15. für das Zusammenwirken der Versicherungsträger untereinander und mit dem Hauptverband im Bereich des Vertragspartnerrechtes, der Leistungserbringung und Leistungsverrechnung sowie mit den Abgabenbehörden bei der Sozialversicherungsprüfung nach § 41a;
 - 16. für die Befreiung von der Rezeptgebühr (Herabsetzung der Rezeptgebühr) sowie für die Befreiung vom Service-Entgelt bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten; in diesen Richtlinien ist der für die Befreiung (Herabsetzung) in Betracht kommende Personenkreis nach allgemeinen Gruppenmerkmalen zu umschreiben; darüber hinaus ist eine Befreiungs-(Herabsetzungs-)Möglichkeit im Einzelfall in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des (der) Versicherten sowie der Art und Dauer der Erkrankung vorzusehen; weiters ist nach Einbindung der Österreichischen Apothekerkammer und der Österreichischen Ärztekammer eine Obergrenze für die Entrichtung von Rezeptgebühren vorzusehen; diese ist ohne Berücksichtigung der Sonderzahlungen mit zwei Prozent am jährlichen Nettoeinkommen der versicherten Person für diese und ihre anspruchsberechtigten Angehörigen zu bemessen und über ein vom Hauptverband einzurichtendes Rezeptgebührenkonto zu verwalten;
 - 16a. für die Befreiung vom Zusatzbeitrag (Herabsetzung des Zusatzbeitrages) für Angehörige nach § 51d bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten; in diesen Richtlinien ist der für die Befreiung (Herabsetzung) in Betracht kommende Personenkreis nach allgemeinen Gruppenmerkmalen zu umschreiben; darüber hinaus ist eine Befreiungs-(Herabsetzungs-)Möglichkeit im Einzelfall in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des (der) Versicherten vorzusehen;
-- 16b. für Gesundheitsförderung und Prävention mit Bezug zu gesundheitsrelevanten Verhaltensweisen oder Verhältnissen sowie Krankheitsrisiken, präventiv beeinflussbaren Krankheiten oder Bedarfen spezifischer Bevölkerungsgruppen nach § 19 des Gesundheits-Zielsteuerungsgesetzes – G-ZG, BGBl. I Nr. 81/2013;
+- 16b. für Gesundheitsförderung und Prävention mit Bezug zu gesundheitsrelevanten Verhaltensweisen oder Verhältnissen sowie Krankheitsrisiken, präventiv beeinflussbaren Krankheiten oder Bedarfen spezifischer Bevölkerungsgruppen nach § 19 des Gesundheits-Zielsteuerungsgesetzes – G-ZG, BGBl. I Nr. 26/2017;
 - 17. für die Durchführung und Auswertung der Ergebnisse der Jugendlichenuntersuchungen (§ 132a);
 - 18. für die Durchführung und Auswertung der Ergebnisse der Vorsorge(Gesunden)untersuchungen (§ 132b);
 - 19. für die Koordinierung der Aufgaben der Kranken-, Unfall- und Pensionsversicherungsträger bei der Gewährung freiwilliger Leistungen, insbesondere für das koordinierte Zusammenwirken bei der Behandlung von Anträgen;
 - 20. für die Vorgangsweise, insbesondere das koordinierte Zusammenwirken, der Träger der Kranken-, Unfall- und Pensionsversicherung bei der Behandlung und Beurteilung von Leistungsansprüchen und der Erbringung von Leistungen im Rahmen der Rehabilitation; bei der Aufstellung dieser Richtlinien ist insbesondere auf den § 307c und auf den Rehabilitationsplan nach Abs. 2 Z 5 Bedacht zu nehmen;
-- 21. für das Zusammenwirken des Hauptverbandes und der Versicherungsträger zur Erreichung einer optimalen Auslastung der Sonderkrankenanstalten (Rehabilitationszentren), Kurheime und ähnlichen Einrichtungen im Bereich der Kranken-, Unfall- und Pensionsversicherung; bei der Aufstellung dieser Richtlinien ist insbesondere auf den Rehabilitationsplan nach Abs. 2 Z 5 Bedacht zu nehmen;
+- 21. für das Zusammenwirken des Hauptverbandes und der Versicherungsträger zur Erreichung einer optimalen Auslastung der Sonderkrankenanstalten (Rehabilitationszentren) sowie die Koordinierung der Aufgaben der Krankenversicherungsträger im Bereich der Frühintervention zur Verhinderung des Ausscheidens aus dem Erwerbsleben, Kurheime und ähnlichen Einrichtungen im Bereich der Kranken-, Unfall- und Pensionsversicherung; bei der Aufstellung dieser Richtlinien ist insbesondere auf den Rehabilitationsplan nach Abs. 2 Z 5 Bedacht zu nehmen;
 - 22. über die Zusammenarbeit der Träger der Kranken- und Unfallversicherung bei der Durchführung der Unfallheilbehandlung im Sinne des § 194;
 - 23. im übertragenen Wirkungsbereich für die einheitliche Anwendung des Bundespflegegeldgesetzes; bei der Erlassung unterliegt der Hauptverband den Weisungen des Bundesministers für Arbeit, Soziales und Konsumentenschutz;
 - 24. für die Beurteilung von Vermögensanlagen im Sinne des § 446 Abs. 1 und 2;
@@ -2322,6 +2322,7 @@ Alle Daten sind vor der Übermittlung an die Bundesgesundheitsagentur, die Lande
 - b) in der Unfallversicherung und in der Pensionsversicherung mit dem Tod des Anspruchsberechtigten, mit der Verheiratung oder mit der Begründung einer eingetragenen Partnerschaft der renten(pensions)berechtigten Witwe oder hinterbliebenen eingetragenen Partnerin [des renten(pensions)berechtigten Witwers oder hinterbliebenen eingetragenen Partners], mit dem Wegfall der Voraussetzungen für die Annahme der Verschollenheit, mit der Vollendung des 18. Lebensjahres bei Waisenrenten (-pensionen), Geschwisterrenten und Kinderzuschüssen, mit dem Wegfall der Voraussetzungen für die Gewährung von Übergangsgeld sowie nach Ablauf der Dauer, für die eine Rente (Pension) zuerkannt wurde. Für den Kalendermonat, in dem der Grund des Wegfalles eingetreten ist, gebührt nur der verhältnismäßige Teil der Rente (Pension), der Ausgleichszulage, des Kinderzuschusses und des Übergangsgeldes, wobei der Kalendermonat einheitlich mit 30 Tagen anzunehmen ist und der verhältnismäßige Teil sich nach der Anzahl der Tage im betreffenden Kalendermonat bis zum Eintritt des Wegfallgrundes bestimmt;
 - c) in der Pensionsversicherung überdies in den Fällen des § 310; die Pension und allfällige Zuschüsse gebühren noch für den Monat, der dem Einlangen des Antrages nach § 308 Abs. 1 dieses Bundesgesetzes, nach § 172 Abs. 1 des Gewerblichen Sozialversicherungsgesetzes oder nach § 164 Abs. 1 des Bauern-Sozialversicherungsgesetzes beim zuständigen Versicherungsträger folgt.
 (2) Der Anspruch auf eine laufende Leistung aus eigener Pensionsversicherung erlischt ferner mit dem Anfall eines Anspruches auf eine andere laufende Leistung aus eigener Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz; § 275 Abs. 2 erster Satz und § 277 Abs. 3 erster Satz bleiben hievon unberührt. Beträge, die nach Erlöschen des früheren Anspruches noch geleistet wurden, sind von den aus dem neuen Anspruch für den gleichen Zeitraum zu leistenden Beträgen einzubehalten und gegebenenfalls dem aus dem früheren Anspruch verpflichteten Versicherungsträger zu überweisen.
+(3) Der Anspruch auf Rehabilitationsgeld aus der Krankenversicherung (§ 143a) erlischt mit dem Anfall einer (vorzeitigen) Alterspension nach diesem oder einem anderen Bundesgesetz.
 
 ## § 101
 <!-- {"label":"§ 101","id":"NOR12093565","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
@@ -4060,7 +4061,8 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 - 2. aus den Versicherungsfällen der geminderten Arbeitsfähigkeit
   - a) medizinische Maßnahmen der Rehabilitation (§§ 253f, 270b),
   - b) bei Invalidität die Invaliditätsrente aus der Pensionsversicherung der Arbeiter (§ 254),
-  - c) bei Berufsunfähigkeit die Berufsunfähigkeitsrente aus der Pensionsversicherung der Angestellten (§ 271);
+  - c) bei Berufsunfähigkeit die Berufsunfähigkeitsrente aus der Pensionsversicherung der Angestellten (§ 271),
+  - d) berufliche Maßnahmen der Rehabilitation (§§ 253e, 270a);
 - 3. aus dem Versicherungsfall des Todes
   - a) die Hinterbliebenenrenten (§§ 257, 259, 270),
   - b) die Abfindung (§§ 269, 270).
@@ -4074,13 +4076,15 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 - 2. aus den Versicherungsfällen der geminderten Arbeitsfähigkeit
   - a) medizinische Maßnahmen der Rehabilitation (§ 276f),
   - b) bei Dienstunfähigkeit die Knappschaftsrente (§ 277),
-  - c) bei Invalidität die Knappschaftsvollrente (§ 279);
+  - c) bei Invalidität die Knappschaftsvollrente (§ 279),
+  - d) berufliche Maßnahmen der Rehabilitation (§ 276e);
 - 3. aus dem Versicherungsfall des Todes
   - a) die Hinterbliebenenrenten (§ 282),
   - b) die Abfindung (§ 291);
 (Anm.: Z 4 aufgehoben durch BGBl. Nr. 17/1969)
 - 5. aus einem der Versicherungsfälle nach Z. 1 bis 3 auch das Bergmannstreuegeld (§ 281).
 (3) Die Pensionsversicherungsträger treffen überdies – unbeschadet der Leistung nach Abs. 1 Z 2 lit. a und Abs. 2 Z 2 lit. a aus dem Versicherungsfall der geminderten Arbeitsfähigkeit – Maßnahmen der Rehabilitation (§ 301) einschließlich der Feststellung des Berufsfeldes sowie Maßnahmen der Gesundheitsvorsorge. Nach Maßgabe des § 73 haben sie Beiträge zur Krankenversicherung der Pensionisten zu entrichten bzw. den Aufwand für diese Krankenversicherung zu tragen.
+(4) Stellen die Pensionsversicherungsträger nach § 367 Abs. 4 Z 1 fest, dass bei Versicherten mit aufrechtem Dienstverhältnis bei Fortsetzung der bisherigen Erwerbstätigkeit in absehbarer Zeit Invalidität (Berufsunfähigkeit) eintreten wird, so ist eine Zuweisung zum Informations-, Beratungs- und Unterstützungsangebot nach § 1 Abs. 1 des Arbeit-und-Gesundheit-Gesetzes (AGG), BGBl. I Nr. 111/2010, mit dem Ziel vorzunehmen, das Dienstverhältnis zu erhalten.
 
 ## § 223
 <!-- {"label":"§ 223","id":"NOR40134256","since":"2011-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
@@ -4678,6 +4682,21 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 101/2000)
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 71/2003)
 
+## § 253e
+<!-- {"label":"§ 253e","id":"NOR40191772","since":"2017-01-01","amended_by":"BGBl. I Nr. 38/2017"} -->
+
+**Anspruch auf berufliche Rehabilitation bei (drohender) Invalidität, Feststellung des Berufsfeldes**
+§ 253e. (1) Anspruch auf berufliche Maßnahmen der Rehabilitation haben versicherte Personen, wenn sie infolge ihres Gesundheitszustandes die Voraussetzungen für die Invaliditätspension (§ 254 Abs. 1) oder das Rehabilitationsgeld (§ 255b) – mit Ausnahme der Voraussetzung nach § 254 Abs. 1 Z 2 – erfüllen, wahrscheinlich erfüllen oder in absehbarer Zeit erfüllen werden. Der Anspruch besteht auch dann, wenn zwar die erforderlichen Pflichtversicherungsmonate nach § 255 Abs. 2 und § 273 Abs. 1 nicht vorliegen, jedoch
+- 1. innerhalb der letzten 36 Kalendermonate vor dem Stichtag (§ 223 Abs. 2) in zumindest zwölf Pflichtversicherungsmonaten eine Erwerbstätigkeit nach § 255 Abs. 1 oder als Angestellte/r ausgeübt wurde oder
+- 2. mindestens 36 Pflichtversicherungsmonate auf Grund einer Erwerbstätigkeit nach § 255 Abs. 1 oder als Angestellte/r in den letzten 180 Kalendermonaten vor dem Stichtag vorliegen.
+Dabei sind Versicherungsmonate nach § 8 Abs. 1 Z 2 lit. a, d und e als Pflichtversicherungsmonate nach Z 1 und höchstens zwölf Versicherungsmonate nach § 8 Abs. 1 Z 2 lit. g als Pflichtversicherungsmonate nach Z 2 zu berücksichtigen.
+(2) Maßnahmen nach Abs. 1 sind nur solche, durch die mit hoher Wahrscheinlichkeit auf Dauer Invalidität im Sinne des § 255 beseitigt oder vermieden werden kann und die geeignet sind, mit hoher Wahrscheinlichkeit eine Wiedereingliederung in den Arbeitsmarkt auf Dauer sicherzustellen.
+(3) Die Maßnahmen nach Abs. 1 müssen ausreichend und zweckmäßig sein, sie dürfen jedoch das Maß des Notwendigen nicht überschreiten. Sie sind vom Pensionsversicherungsträger unter Berücksichtigung des Arbeitsmarktes und ihrer Zumutbarkeit für die versicherte Person zu erbringen.
+(4) Die Maßnahmen nach Abs. 1 sind der versicherten Person nur dann zumutbar, wenn sie unter Berücksichtigung ihrer Neigung, ihrer physischen und psychischen Eignung, ihrer bisherigen Tätigkeit sowie der Dauer und des Umfanges ihrer bisherigen Ausbildung (Qualifikationsniveau) sowie ihres Alters, ihres Gesundheitszustandes und der Dauer eines Pensionsbezuges festgesetzt und durchgeführt werden. Maßnahmen der Rehabilitation, die eine Ausbildung zu einer Berufstätigkeit umfassen, durch deren Ausübung das bisherige Qualifikationsniveau wesentlich unterschritten wird, dürfen nur mit Zustimmung der versicherten Person durchgeführt werden. Hat die versicherte Person eine Tätigkeit ausgeübt, die einen Lehrabschluss oder einen mittleren Schulabschluss erfordert, oder hat sie durch praktische Arbeit qualifizierte Kenntnisse oder Fähigkeiten erworben, die einem Lehrabschluss oder mittleren Schulabschluss gleichzuhalten sind, so ist eine Rehabilitation auf Tätigkeiten, die keine gleichwertige Ausbildung vorsehen, jedenfalls unzulässig.
+(5) Das Qualifikationsniveau im Sinne des Abs. 4 erster Satz bestimmt sich nach der für die Tätigkeit notwendigen beruflichen Ausbildung sowie nach den für die Ausübung der Tätigkeit erforderlichen Kenntnissen und Fähigkeiten (Fachkompetenz).
+(6) Die §§ 305 bis 307 sowie 307a bis 307c sind anzuwenden.
+(7) Die Pensionsversicherungsträger haben bei der Prüfung der Voraussetzungen für den Anspruch nach Abs. 1, für den Anspruch auf Invaliditätspension (§ 254 Abs. 1), für den Anspruch auf Rehabilitationsgeld (§ 255b) und der Voraussetzungen für dessen Entziehung (§ 99 Abs. 3 Z 1 lit. b sublit. cc) sowie bei der Feststellungsverpflichtung nach § 367 Abs. 4 zu prüfen, ob berufliche Maßnahmen der Rehabilitation hinsichtlich des Berufsfeldes (§ 222 Abs. 3) zweckmäßig (Abs. 3) und zumutbar (Abs. 4) sind.
+
 ## § 253f
 <!-- {"label":"§ 253f","id":"NOR40147040","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
@@ -4959,6 +4978,12 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 2 547,91 €)
 **Leistungen mit Ausnahme der Berufsunfähigkeitspension**
 § 270. In der Pensionsversicherung der Angestellten gelten für die Begründung der Ansprüche auf die Alterspension, die erhöhte Alterspension, die Hinterbliebenenpensionen und die Abfindung sowie für die Bemessung dieser Leistungen, für die Gewährung von Zuschüssen zu diesen und für die Abfertigung der Witwen(Witwer)pension die in Abschnitt II für die bezüglichen Leistungen aus der Pensionsversicherung der Arbeiter getroffenen Bestimmungen entsprechend.
 
+## § 270a
+<!-- {"label":"§ 270a","id":"NOR40191773","since":"2017-01-01","amended_by":"BGBl. I Nr. 38/2017"} -->
+
+**Anspruch auf berufliche Rehabilitation bei (drohender) Berufsunfähigkeit, Feststellung des Berufsfeldes**
+§ 270a. Anspruch auf berufliche Maßnahmen der Rehabilitation haben versicherte Personen, wenn sie infolge ihres Gesundheitszustandes die Voraussetzungen für die Berufsunfähigkeitspension (§ 271 Abs. 1) oder das Rehabilitationsgeld (§ 273b) – mit Ausnahme der Voraussetzung nach § 271 Abs. 1 Z 2 – erfüllen, wahrscheinlich erfüllen oder in absehbarer Zeit erfüllen werden. § 253e Abs. 1 zweiter und dritter Satz sowie Abs. 2 bis 7 ist entsprechend anzuwenden.
+
 ## § 270b
 <!-- {"label":"§ 270b","id":"NOR40147042","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
@@ -5020,6 +5045,12 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 2 547,91 €)
 **Knappschaftsalterspension**
 § 276. (1) Für die Begründung des Anspruches auf Knappschaftsalterspension gilt § 253 entsprechend. Bei Anwendung der Berechnungsvorschriften der §§ 261 und 261c sind die §§ 284 und 284c zu beachten.
 (2) Anspruch auf Knappschaftsalterspension hat ferner der männliche Versicherte nach Vollendung des 60. Lebensjahres, wenn er die Wartezeit (§ 236) für den Knappschaftssold erfüllt hat.
+
+## § 276e
+<!-- {"label":"§ 276e","id":"NOR40191774","since":"2017-01-01","amended_by":"BGBl. I Nr. 38/2017"} -->
+
+**Anspruch auf berufliche Rehabilitation bei (drohender) Invalidität, Feststellung des Berufsfeldes**
+§ 276e. Anspruch auf berufliche Maßnahmen der Rehabilitation haben versicherte Personen, wenn sie infolge ihres Gesundheitszustandes die Voraussetzungen für die Knappschaftsvollpension (§ 279 Abs. 1) oder das Rehabilitationsgeld (§ 280b) – mit Ausnahme der Voraussetzung nach § 279 Abs. 1 Z 2 – erfüllen, wahrscheinlich erfüllen oder in absehbarer Zeit erfüllen werden. § 253e Abs. 1 zweiter und dritter Satz sowie Abs. 2 bis 7 ist entsprechend anzuwenden.
 
 ## § 276f
 <!-- {"label":"§ 276f","id":"NOR40147044","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
@@ -5330,9 +5361,9 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 **ABSCHNITT VI**
 **Rehabilitation und Maßnahmen der Gesundheitsvorsorge**
 **Aufgaben der Rehabilitation**
-§ 300. (1) Die Pensionsversicherungsträger treffen Vorsorge für die Rehabilitation von Versicherten und Beziehern einer Pension aus einem Versicherungsfall der geminderten Arbeitsfähigkeit, ausgenommen eine Knappschaftspension, deren Arbeitskraft infolge einer körperlichen, geistigen oder psychischen Beeinträchtigung herabgesunken ist.
+§ 300. (1) Die Pensionsversicherungsträger treffen Vorsorge für die Rehabilitation von Versicherten, Bezieher/inne/n von Rehabilitationsgeld sowie Bezieher/inne/n einer Pension aus einem Versicherungsfall der geminderten Arbeitsfähigkeit, ausgenommen eine Knappschaftspension, deren Arbeitskraft infolge einer körperlichen, geistigen oder psychischen Beeinträchtigung herabgesunken ist.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 111/2010)
-(3) Die Rehabilitation umfaßt medizinische und berufliche Maßnahmen und, soweit dies zu ihrer Ergänzung erforderlich ist, soziale Maßnahmen mit dem Ziel, die zu rehabilitierenden Personen bis zu einem solchen Grad ihrer Leistungsfähigkeit herzustellen oder wiederherzustellen, der sie in die Lage versetzt, im beruflichen und wirtschaftlichen Leben und in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd einnehmen zu können.
+(3) Die Rehabilitation umfaßt medizinische und berufliche Maßnahmen und, soweit dies zu ihrer Ergänzung erforderlich ist, soziale Maßnahmen mit dem Ziel, die zu rehabilitierenden Personen bis zu einem solchen Grad ihrer Leistungsfähigkeit herzustellen oder wiederherzustellen, der sie in die Lage versetzt, im beruflichen und wirtschaftlichen Leben und in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd einnehmen zu können. Diese Maßnahmen dienen nach Möglichkeit dem Ziel, die Erwerbsfähigkeit in Bezug auf die bisher ausgeübte Tätigkeit wiederherzustellen.
 (4) Die Gewährung von Maßnahmen zur Festigung der Gesundheit bzw. von Maßnahmen der Gesundheitsvorsorge (§§ 155 und 307d) zählt nicht zu den Aufgaben der Rehabilitation.
 
 ## § 301
@@ -5349,6 +5380,7 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 § 302. (1) Die medizinischen Maßnahmen der Rehabilitation umfassen:
 - 1. die Unterbringung in Krankenanstalten, die vorwiegend der Rehabilitation dienen;
 - 1a. Maßnahmen der ambulanten Rehabilitation;
+- 1b. Maßnahmen der medizinisch-berufsorientierten Rehabilitation;
 - 2. die Gewährung von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln einschließlich der notwendigen Änderung, Instandsetzung und Ersatzbeschaffung sowie der Ausbildung im Gebrauch der Hilfsmittel in sinngemäßer Anwendung des § 202;
 - 3. die Gewährung ärztlicher Hilfe sowie die Versorgung mit Heilmitteln und Heilbehelfen, wenn diese Leistungen unmittelbar im Anschluß an eine oder im Zusammenhang mit einer der in Z 1 bis 2 genannten Maßnahmen erforderlich sind.
 (Anm.: Z 4 aufgehoben durch BGBl. Nr. 411/1996)
@@ -5361,11 +5393,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 <!-- {"label":"§ 303","id":"NOR40191777","since":"2017-01-01","amended_by":"BGBl. I Nr. 38/2017"} -->
 
 **Berufliche Maßnahmen**
-§ 303. (1) Berufliche Maßnahmen der Rehabilitation werden versicherten Personen nach pflichtgemäßem Ermessen unter sinngemäßer Anwendung des § 198 – mit Ausnahme des Abs. 2 Z 2 dieser Bestimmung – gewährt, wenn dies infolge ihres Gesundheitszustandes zweckmäßig (Abs. 3) und zumutbar (Abs. 4) ist.
-(2) Maßnahmen nach Abs. 1 sind nur solche, durch die mit hoher Wahrscheinlichkeit auf Dauer Invalidität oder Berufsunfähigkeit beseitigt oder vermieden werden kann und die geeignet sind, mit hoher Wahrscheinlichkeit eine Wiedereingliederung in den Arbeitsmarkt auf Dauer sicherzustellen.
-(3) Die Maßnahmen nach Abs. 1 müssen ausreichend und zweckmäßig sein, sie dürfen jedoch das Maß des Notwendigen nicht überschreiten. Sie können vom Pensionsversicherungsträger unter Berücksichtigung des Arbeitsmarktes und ihrer Zumutbarkeit für die versicherte Person erbracht werden.
-(4) Die Maßnahmen nach Abs. 1 sind der versicherten Person nur dann zumutbar, wenn sie unter Berücksichtigung ihrer physischen und psychischen Eignung, ihrer bisherigen Tätigkeit sowie der Dauer und des Umfanges ihrer bisherigen Ausbildung (Qualifikationsniveau) sowie ihres Alters, ihres Gesundheitszustandes und der Dauer eines Pensionsbezuges festgesetzt und durchgeführt werden. Maßnahmen der Rehabilitation, die eine Ausbildung zu einer Berufstätigkeit umfassen, durch deren Ausübung das bisherige Qualifikationsniveau wesentlich unterschritten wird, dürfen nur mit Zustimmung der versicherten Person durchgeführt werden. Hat die versicherte Person eine Tätigkeit ausgeübt, die einen Lehrabschluss oder einen mittleren Schulabschluss erfordert, oder hat sie durch praktische Arbeit qualifizierte Kenntnisse oder Fähigkeiten erworben, die einem Lehrabschluss oder mittleren Schulabschluss gleichzuhalten sind, so ist eine Rehabilitation auf Tätigkeiten, die keine gleichwertige Ausbildung vorsehen, jedenfalls unzulässig.
-(5) Das Qualifikationsniveau im Sinne des Abs. 4 erster Satz bestimmt sich nach der für die Tätigkeit notwendigen beruflichen Ausbildung sowie nach den für die Ausübung der Tätigkeit erforderlichen Kenntnissen und Fähigkeiten (Fachkompetenz).
+§ 303. Berufliche Maßnahmen der Rehabilitation werden versicherten Personen und Bezieher/inne/n von Rehabilitationsgeld auf deren Antrag nach pflichtgemäßem Ermessen erbracht. §198 ist anzuwenden. Die beruflichen Maßnahmen umfassen insbesondere auch Berufsfindungs- und Berufsorientierungsmaßnahmen sowie Arbeitstrainings.
 
 ## § 304
 <!-- {"label":"§ 304","id":"NOR12093829","since":"1990-07-01","amended_by":"BGBl. Nr. 294/1990"} -->
@@ -5403,9 +5431,10 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 
 **Übertragung der Durchführung von Maßnahmen der Rehabilitation, Kostenersatz**
 § 307a. (1) Der Pensionsversicherungsträger kann die Durchführung von medizinischen Maßnahmen der Rehabilitation – mit Ausnahme der Fälle der §§ 253f, 270b und 276f – einem Krankenversicherungsträger übertragen. Er hat dem Krankenversicherungsträger die ausgewiesenen tatsächlichen Kosten zu ersetzen.
-(2) Der Pensionsversicherungsträger kann die Durchführung von medizinischen bzw. beruflichen Maßnahmen der Rehabilitation dem Arbeitsmarktservice übertragen. Er hat dem Arbeitsmarktservice die ausgewiesenen tatsächlichen Kosten soweit zu ersetzen, als sie über das hinausgehen, was dieses an Leistungen gewährt hätte, wäre ein Begehren auf derartige Maßnahmen gestellt worden.
+(2) Der Pensionsversicherungsträger kann die Durchführung von medizinischen bzw. beruflichen Maßnahmen der Rehabilitation dem Arbeitsmarktservice und Einrichtungen übertragen, die solche Maßnahmen durchführen. Er hat dem Arbeitsmarktservice und diesen Einrichtungen die ausgewiesenen tatsächlichen Kosten soweit zu ersetzen, als sie über das hinausgehen, was diese an Leistungen gewährt hätten, wäre ein Begehren auf solche Maßnahmen gestellt worden.
 (3) Die beteiligten Versicherungsträger bzw. der Pensionsversicherungsträger und das Arbeitsmarktservice können zur Abgeltung der Ersatzansprüche unter Bedachtnahme auf die Zahl der in Betracht kommenden Fälle und auf die Höhe der durchschnittlichen Kosten der in diesen Fällen gewährten beruflichen Maßnahmen der Rehabilitation die Zahlung jährlicher Pauschalbeträge vereinbaren.
-(4) Die Pensionsversicherungsträger haben für Fälle, in denen sie nach § 367 Abs. 4 festgestellt haben, dass die Invalidität (Berufsunfähigkeit) voraussichtlich mindestens sechs Monate andauern wird und berufliche Maßnahmen der Rehabilitation zweckmäßig und zumutbar sind, dem Arbeitsmarktservice jährlich die Kosten zu ersetzen, die diesem aus der Erbringung von beruflichen Maßnahmen der Rehabilitation entstehen. Akontierung und Abrechnung dieses Kostenersatzes richten sich nach § 16 des Arbeitsmarktpolitik-Finanzierungsgesetzes (AMPFG), BGBl. Nr. 315/1994.
+(4) Die Pensionsversicherungsträger haben für Fälle, in denen sie nach § 367 Abs. 4 festgestellt haben, dass die Invalidität (Berufsunfähigkeit) voraussichtlich mindestens sechs Monate andauern wird und Anspruch auf berufliche Maßnahmen der Rehabilitation besteht, dem Arbeitsmarktservice jährlich die Kosten zu ersetzen, die diesem aus der Erbringung von beruflichen Maßnahmen der Rehabilitation entstehen. Akontierung und Abrechnung dieses Kostenersatzes richten sich nach § 16 des Arbeitsmarktpolitik-Finanzierungsgesetzes (AMPFG), BGBl. Nr. 315/1994.
+(5) Der Pensionsversicherungsträger hat die Durchführung von beruflichen Maßnahmen der Rehabilitation nach § 253e (§ 270a, § 276e) dem Arbeitsmarktservice zu übertragen. Er hat dem Arbeitsmarktservice jährlich die Kosten zu ersetzen, die diesem aus der Erbringung von beruflichen Maßnahmen der Rehabilitation entstehen. Akontierung und Abrechnung dieses Kostenersatzes richten sich nach § 16 AMPFG.
 
 ## § 307b
 <!-- {"label":"§ 307b","id":"NOR12093834","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -6332,7 +6361,8 @@ Die Empfehlungen der Heilmittel-Evaluierungs-Kommission haben den Kriterien der 
 - 3. Streitigkeiten über Ersatzansprüche der Träger der Sozialhilfe gemäß Abschnitt II des Fünften Teiles,
 - 4. Feststellung von Versicherungs- und Schwerarbeitszeiten außerhalb des Leistungsfeststellungsverfahrens auf Antrag des Versicherten (§ 247),
 - 4a. die Feststellung der Invalidität (§§ 255a, 280a) oder der Berufsunfähigkeit (§ 273a),
-- 5. die Feststellung der Kontoerstgutschrift sowie einer Ergänzungsgutschrift oder eines Nachtragsabzuges (§ 15 APG).
+- 5. die Feststellung der Kontoerstgutschrift sowie einer Ergänzungsgutschrift oder eines Nachtragsabzuges (§ 15 APG),
+- 6. die Feststellung des Rechtsanspruches auf berufliche Maßnahmen der Rehabilitation nach § 253e (§ 270a, § 276e).
 
 ## § 355
 <!-- {"label":"§ 355","id":"NOR12093904","since":"1983-01-01","amended_by":"BGBl. Nr. 647/1982"} -->
@@ -6486,7 +6516,7 @@ Der Träger der Unfallversicherung hat die Daten nach den Abs. 1 und 2 sowie die
 § 366. (1) Anspruchswerber und Anspruchsberechtigte sind verpflichtet, sich einer ärztlichen Untersuchung oder einer Beobachtung in einer Krankenanstalt zu unterziehen, die der zuständige Versicherungsträger anordnet, um das Vorliegen und den Grad von gesundheitlichen Schädigungen festzustellen, die Voraussetzung für den Anspruch auf eine Leistung sind.
 (2) Wird einer Anordnung des Versicherungsträgers im Sinne des Abs. 1 nicht entsprochen, so kann er der Entscheidung über den Leistungsanspruch den Sachverhalt, soweit er festgestellt ist, zugrunde legen. Dies darf jedoch nur geschehen, wenn die Anordnung unter Androhung der Säumnisfolgen und mit Setzung einer angemessenen Frist vorgenommen wird. Die Anordnung ist aufzuheben, wenn die aufgeforderte Person glaubhaft macht, daß sie durch ein unvorhergesehenes oder unabwendbares Ereignis ohne ihr Verschulden verhindert war, der Anordnung fristgerecht nachzukommen.
 (3) Zur Klärung der Frage, ob ein Krankheitszustand ganz oder teilweise als Berufskrankheit anzusehen ist, kann der Träger der Unfallversicherung eine gutächtliche Äußerung des Arbeitsinspektionsarztes beim Zentralarbeitsinspektorate einholen. Einem Antrage des Arbeitsinspektionsarztes auf Vornahme von Ermittlungen, erforderlichenfalls von weiteren ärztlichen Untersuchungen hat der Versicherungsträger zu entsprechen.
-(4) Zur Klärung der Frage, ob berufliche Maßnahmen der Rehabilitation nach § 303 Abs. 4 zumutbar sind, hat der Träger der Pensionsversicherung unter persönlicher Mitwirkung der antragstellenden Person eine berufskundliche Beurteilung durchzuführen und sie zu den Feststellungen anzuhören, soweit sich diese Frage nicht bereits auf Grund der ärztlichen Untersuchung nach Abs. 1 beantworten lässt. Können wegen mangelnder Mitwirkung der antragstellenden Person die Feststellungen nach § 367 Abs. 4 Z 3 nicht getroffen werden, so gilt der Antrag auf eine Pension aus den Versicherungsfällen der geminderten Arbeitsfähigkeit als Antrag auf Feststellung der Invalidität nach § 255a (§ 280a) oder der Berufsunfähigkeit nach § 273a.
+(4) Zur Klärung der Frage, ob berufliche Maßnahmen der Rehabilitation nach § 253e Abs. 4 zumutbar sind, hat der Träger der Pensionsversicherung unter persönlicher Mitwirkung der antragstellenden Person eine berufskundliche Beurteilung durchzuführen und sie zu den Feststellungen anzuhören, soweit sich diese Frage nicht bereits auf Grund der ärztlichen Untersuchung nach Abs. 1 beantworten lässt. Können wegen mangelnder Mitwirkung der antragstellenden Person die Feststellungen nach § 367 Abs. 4 Z 1 nicht getroffen werden, so gilt der Antrag auf eine Pension aus den Versicherungsfällen der geminderten Arbeitsfähigkeit als Antrag auf Feststellung der Invalidität nach § 255a (§ 280a) oder der Berufsunfähigkeit nach § 273a.
 
 ## § 367
 <!-- {"label":"§ 367","id":"NOR40190825","since":"2017-01-01","amended_by":"BGBl. I Nr. 29/2017"} -->
@@ -6530,7 +6560,7 @@ Die unter den Z 1 und 2 genannten Feststellungen hat der Versicherungsträger vo
 <!-- {"label":"§ 368a","id":"NOR40191781","since":"2017-01-01","amended_by":"BGBl. I Nr. 38/2017"} -->
 
 **Übermittlung von Bescheiden der Pensionsversicherungsträger an die Träger der Krankenversicherung**
-§ 368a. Die Pensionsversicherungsträger haben Bescheide, in denen festgestellt wurde, dass vorübergehende Invalidität (Berufsunfähigkeit) voraussichtlich im Ausmaß von zumindest sechs Monaten vorliegt (§ 367 Abs. 4) und berufliche Maßnahmen der Rehabilitation nicht zweckmäßig (§ 303 Abs. 3) oder nicht zumutbar (§ 303 Abs. 4) sind, unverzüglich dem für die Leistung von Rehabilitationsgeld nach § 143a zuständigen Krankenversicherungsträger zu übermitteln.
+§ 368a. Die Pensionsversicherungsträger haben Bescheide, in denen festgestellt wurde, dass vorübergehende Invalidität (Berufsunfähigkeit) voraussichtlich im Ausmaß von zumindest sechs Monaten vorliegt (§ 367 Abs. 4) und berufliche Maßnahmen der Rehabilitation nicht zweckmäßig (§ 253e Abs. 3) oder nicht zumutbar (§ 253e Abs. 4) sind, unverzüglich dem für die Leistung von Rehabilitationsgeld nach § 143a zuständigen Krankenversicherungsträger zu übermitteln.
 
 ## § 369
 <!-- {"label":"§ 369","id":"NOR12093918","since":"1980-01-01","amended_by":"BGBl. Nr. 530/1979"} -->
