@@ -73,7 +73,7 @@ Das Zurückbehaltungsrecht steht dem Bund schon vor dem Entstehen der Zahlungspf
 (4) Nach fruchtlosem Ablauf der im Zahlungsauftrag bestimmten Leistungsfrist (§ 6a) verwandelt sich das Zurückbehaltungsrecht in ein gesetzliches Pfandrecht im Range des Zurückbehaltungsrechts.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40177058","since":"2015-12-29","amended_by":"BGBl. I Nr. 156/2015"} -->
+<!-- {"label":"§ 6","id":"NOR40177061","since":"2017-01-01","amended_by":"BGBl. I Nr. 156/2015"} -->
 
 **2. Abschnitt**
 **Vorschreibungsverfahren, Stundung und Nachlass**
@@ -135,12 +135,12 @@ Das Zurückbehaltungsrecht steht dem Bund schon vor dem Entstehen der Zahlungspf
 (4) Der Anspruch auf Rückzahlung nach § 6c Abs. 1 erlischt fünf Jahre nach Ablauf des Kalenderjahrs, in dem die Beträge entrichtet wurden. Die Verjährung wird durch die Einbringung des Rückzahlungsantrags und jede Verfahrenshandlung im Rückzahlungsverfahren unterbrochen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40167970","since":"2015-07-01","amended_by":"BGBl. I Nr. 19/2015"} -->
+<!-- {"label":"§ 9","id":"NOR40187975","since":"2017-01-01","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Stundung und Nachlass**
 § 9. (1) Auf Antrag kann die vorgeschriebene Zahlungsfrist verlängert oder die Entrichtung in Teilbeträgen gestattet werden (Stundung), wenn die Einbringung mit besonderer Härte für den Zahlungspflichtigen verbunden wäre und entweder die Einbringlichkeit durch die Stundung nicht gefährdet oder Sicherheit geleistet wird. Wird eine Rate nicht oder verspätet bezahlt, so wird die Stundung wirkungslos (Terminverlust).
 (2) Gebühren und Kosten können auf Antrag nachgelassen werden, wenn die Einbringung mit besonderer Härte für den Zahlungspflichtigen verbunden wäre oder wenn der Nachlass im öffentlichen Interesse gelegen ist. Eine besondere Härte kann auch dann vorliegen, wenn sich aus dem Grundverfahren oder aus den Ergebnissen eines Sachwalterschaftsverfahrens ergibt, dass der Zahlungspflichtige zum Zeitpunkt der Gebühren auslösenden Verfahrenshandlung nicht einsichts- und urteilsfähig war und die Verfahrenshandlung in der Folge nicht genehmigt wurde.
-(3) Ein Stundungs- oder Nachlassantrag hat keine aufschiebende Wirkung. Auf Antrag ist jedoch die Einbringung bis zur Entscheidung über das Stundungs- oder Nachlassbegehren aufzuschieben, sofern nicht dadurch die Einbringlichkeit gefährdet würde oder das Begehren wenig erfolgversprechend erscheint.
+(3) Ein Stundungs- oder Nachlassantrag hat keine aufschiebende Wirkung. Die Behörde hat, wenn sonst der Zweck der Entscheidung ganz oder teilweise vereitelt werden könnte, auf Antrag oder von Amts wegen die Einbringung bis zur Entscheidung über das Stundungs- oder Nachlassbegehren aufzuschieben, wenn das Begehren einen ausreichenden Erfolg verspricht und nicht die Einbringlichkeit gefährdet wird.
 (4) Über Anträge nach Abs. 1 bis 3 entscheidet der Präsident des Oberlandesgerichts Wien im Justizverwaltungsverfahren durch Bescheid; er kann den Leiter oder andere Bedienstete der Einbringungsstelle ermächtigen, diese Angelegenheiten in seinem Namen zu erledigen und zu unterfertigen. Bei Beträgen über 30 000 Euro bedarf die Gewährung einer Stundung oder eines Nachlasses der Zustimmung des Bundesministeriums für Justiz. Über Anträge auf Stundung und Nachlass von Beträgen aus Grundverfahren beim Bundesministerium für Justiz entscheidet die Bundesministerin für Justiz. Auf das Verfahren in Stundungs- und Nachlassangelegenheiten sind § 6b, § 7 Abs. 3 bis 7 sinngemäß anzuwenden.
 (5) Die Bestimmungen der Abs. 1 bis 4 gelten nicht für die in § 1 Z 3, 4 und 6 angeführten Beträge. Über Stundung, Nachlass und Uneinbringlichkeit der in § 1 Z 2 angeführten Beträge ist von jenem Gericht oder jener Behörde zu entscheiden, das bzw. die das Grundverfahren geführt hat.
 
@@ -153,14 +153,16 @@ Das Zurückbehaltungsrecht steht dem Bund schon vor dem Entstehen der Zahlungspf
 Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40167973","since":"2015-07-01","amended_by":"BGBl. I Nr. 19/2015"} -->
+<!-- {"label":"§ 11","id":"NOR40187976","since":"2017-01-01","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **3. Abschnitt**
 **Vollstreckung der im Vorschreibungsverfahren bestimmten Beträge**
 **Einbringungsstelle**
 § 11. (1) Ist der Zahlungspflichtige säumig, so sind die nach dem zweiten Abschnitt bestimmten Beträge samt der unberichtigten Verfahrenskosten im Wege der gerichtlichen Zwangsvollstreckung durch die Einbringungsstelle namens des Bundes einzutreiben. Die Einbringungsstelle ist beim Oberlandesgericht Wien eingerichtet und untersteht dem Präsidenten dieses Gerichts.
 (2) Soll nicht nur Zwangsvollstreckung auf bewegliche körperliche Sachen (§§ 249 bis 289 EO) geführt werden, so kann die Einbringungsstelle die Finanzprokuratur ersuchen, die Exekution zu führen.
-(Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 19/2015)
+(3) Das Exekutionsgericht hat die Exekution aufzuschieben,
+- 1. auf Antrag der Einbringungsstelle, wenn ein Antrag auf Stundung oder Nachlass gestellt wurde und die Einbringung aufgeschoben wird (§ 9 Abs. 3);
+- 2. auf Antrag der Einbringungsstelle und des Verpflichteten, wenn bei dem Gericht oder der Behörde des Grundverfahrens (§ 6 Abs. 1) ein Verfahren anhängig gemacht wurde, dessen Ergebnis zum Wegfall einer bereits rechtskräftig festgestellten Zahlungspflicht führen kann.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40167974","since":"2015-07-01","amended_by":"BGBl. I Nr. 19/2015"} -->
