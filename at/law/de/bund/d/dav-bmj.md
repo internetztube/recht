@@ -25,9 +25,9 @@ language_status: "official"
 § 2. Der Dienstausweis (Anlage 1) ist eine beidseitig bedruckte Kunststoffkarte, die auf der Vorderseite die Merkmale eines Dienstabzeichens hat.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40101448","since":"2008-09-01"} -->
+<!-- {"label":"§ 3","id":"NOR40188383","since":"2017-01-01","amended_by":"BGBl. II Nr. 373/2016"} -->
 
-§ 3. (1) Auf Wunsch des/der Bediensteten ist der Dienstausweis mit einem Signaturzertifikat mit Schlüsselpaar zur Erstellung qualifizierter elektronischer Signaturen gemäß § 2 Z 3a Signaturgesetz, BGBl. I Nr. 190/1999, und zusätzlich einem vom Signaturzertifikat unabhängigen einfachen Zertifikat mit Geheimhaltungsschlüsselpaar zu versehen. Auf dem Dienstausweis wird bei der Ausgabe die Personenbindung gemäß § 4 EGovernment-Gesetz, BGBl. I Nr. 10/2004, eingetragen.
+§ 3. (1) Auf Wunsch des/der Bediensteten ist der Dienstausweis mit einem Signaturzertifikat mit Schlüsselpaar zur Erstellung qualifizierter elektronischer Signaturen gemäß Art. 3 Z 12 Verordnung (EU) Nr. 910/2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, ABl. Nr. L 257 vom 28.08.2014 S. 73, in der Fassung der Berichtigung ABl. Nr. L 257 vom 29.01.2015 S. 19 und zusätzlich einem vom Signaturzertifikat unabhängigen einfachen Zertifikat mit Geheimhaltungsschlüsselpaar zu versehen. Auf dem Dienstausweis wird bei der Ausgabe die Personenbindung gemäß § 4 EGovernment-Gesetz, BGBl. I Nr. 10/2004, eingetragen.
 (2) Nach Maßgabe der technischen Vorkehrungen ist der Dienstausweis auch zur Identifikation bei der Anmeldung in Verfahren der elektronischen Datenverarbeitung zu verwenden.
 
 ## § 4
@@ -36,11 +36,11 @@ language_status: "official"
 § 4. Bediensteten des Dienststandes ist auf deren Wunsch nach Maßgabe der nachfolgenden Bestimmungen ein Dienstausweis auszustellen. Sind die technischen Vorkehrungen zur Identifikation gemäß § 3 Abs. 2 gegeben, ist der Dienstausweis von Amts wegen auszustellen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40101450","since":"2008-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR40188384","since":"2017-01-01","amended_by":"BGBl. II Nr. 373/2016"} -->
 
 § 5. (1) Im Falle des Abhandenkommens des Dienstausweises hat der/die Bedienstete umgehend die Sperre des Dienstausweises zu veranlassen und bei einer Sicherheitsdienststelle (Verlust)Anzeige zu erstatten. Eine Bestätigung der Anzeige ist der Dienstbehörde/Personalstelle unverzüglich vorzulegen.
 (2) Treten Umstände ein, die eine Änderung der auf dem Dienstausweis aufgedruckten Daten erforderlich machen, ist der Dienstausweis durch die Dienstbehörde/Personalstelle einzuziehen und nach Maßgabe des § 4 ein neuer Dienstausweis auszustellen.
-(3) Die Gültigkeitsdauer des Dienstausweises ist längstens mit dem Ablauf des zehnten Jahres nach dem Jahr der Ausstellung zu befristen.
+(3) Die Gültigkeit des Dienstausweises ist zu befristen.
 (4) Scheidet ein/e öffentlich-rechtlich Bedienstete/r aus dem Dienststand oder ein/e Bedienstete/r aus dem privatrechtlichen Dienstverhältnis aus, ist der Dienstausweis von der bisherigen Dienstbehörde/Personalstelle einzuziehen.
 
 ## § 6
@@ -78,7 +78,7 @@ BMJ-Zentralleitung, Oberster Gerichtshof, Generalprokuratur, OLG Wien, OLG-Spren
 § 7. Der Dienstausweis eines Gerichtsvollziehers oder einer Gerichtsvollzieherin ersetzt den Gerichtsvollzieherausweis und das Abzeichen gemäß § 41 der Geschäftsordnung für die Gerichte I. und II. Instanz, BGBl. Nr. 264/1951.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40150677","since":"2013-06-01","amended_by":"BGBl. II Nr. 127/2013"} -->
+<!-- {"label":"§ 7a","id":"NOR40188385","since":"2017-01-01","amended_by":"BGBl. II Nr. 373/2016"} -->
 
 **Sonstige Ausweise**
 § 7a. (1) Unter sinngemäßer Anwendung der Bestimmungen dieser Verordnung können nach Maßgabe der jeweiligen ausbildungs- bzw. aufgabenmäßigen Erfordernisse gemäß den folgenden Maßgaben jeweils als ‚Ausweis‘ bezeichnete Kunststoffkarten
@@ -86,7 +86,7 @@ BMJ-Zentralleitung, Oberster Gerichtshof, Generalprokuratur, OLG Wien, OLG-Spren
 - 2. an die von der Justizbetreuungsagentur nach Maßgabe der Bestimmungen des Justizbetreuungsagentur-Gesetzes, BGBl. I Nr. 101/2008, beschäftigten Personen (Anlage 3)
 ausgestellt werden.
 (2) Für die in Abs. 1 Z 1 genannten Personen sind folgende Funktionsbezeichnungen vorgesehen: Rechtspraktikantin, Rechtspraktikant, Verwaltungspraktikantin, Verwaltungspraktikant, Verwaltungsassistentin, Verwaltungsassistent.
-(3) Hinsichtlich der in Abs. 1 Z 2 genannten Personen sind die nach der vorliegenden Verordnung den Dienstbehörden/Personalstellen zukommenden Aufgaben von der Justizbetreuungsagentur wahrzunehmen. Die Justizbetreuungsagentur trägt auch alle mit der Herstellung, Ausgabe und Administrierung von Ausweisen verbundenen Kosten einschließlich jener für den Vertrag mit dem Zertifizierungsdiensteanbieter (vgl. § 60 Abs. 2b BDG 1979). Abweichend von § 6 Abs. 1 Z 1 lit. g ist der Schriftzug ‚Nummer‘ anzuführen. Für die Ausweise ist jeweils die Bereichsbezeichnung ‚Justizbetreuungsagentur‘ zu verwenden. Folgende Funktionsbezeichnungen sind vorgesehen: Betreuungsdienst, Familiengerichtshilfe, Dolmetscherin, Dolmetscher, Expertin, Experte.
+(3) Hinsichtlich der in Abs. 1 Z 2 genannten Personen sind die nach der vorliegenden Verordnung den Dienstbehörden/Personalstellen zukommenden Aufgaben von der Justizbetreuungsagentur wahrzunehmen. Die Justizbetreuungsagentur trägt auch alle mit der Herstellung, Ausgabe und Administrierung von Ausweisen verbundenen Kosten einschließlich jener für den Vertrag mit dem Zertifizierungsdiensteanbieter (vgl. § 60 Abs. 2b BDG 1979). Abweichend von § 6 Abs. 1 Z 1 lit. g ist der Schriftzug ‚Nummer‘ anzuführen. Für die Ausweise ist jeweils die Bereichsbezeichnung ‚Justizbetreuungsagentur‘ zu verwenden. Folgende Funktionsbezeichnungen sind vorgesehen: Betreuungsdienst, Familien- und Jugendgerichtshilfe, Dolmetscherin, Dolmetscher, Expertin, Experte.
 (4) Personen, die auf Grund einer sonstigen privatrechtlichen Vereinbarung vorübergehend Dienstleistungen für die Justiz erbringen, kann unter sinngemäßer Anwendung der Bestimmungen dieser Verordnung nach Maßgabe der jeweiligen aufgabenmäßigen Erfordernisse für die erforderliche Dauer eine als solche bezeichnete ‚Arbeitskarte‘ (Anlage 4) für die Zutritts- und Zugangskontrolle zur Verfügung gestellt werden. Abweichend von § 6 Abs. 1 Z 1 lit. g ist der Schriftzug ‚Nummer‘ anzuführen; als Funktionsbezeichnung ist ‚Externe Mitarbeiterin‘ oder ‚Externer Mitarbeiter‘ vorgesehen.
 
 ## § 8
@@ -118,13 +118,13 @@ Rückseite:
 /Dokumente/Bundesnormen/NOR40150678/image002.png
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40150679","since":"2013-06-01","amended_by":"BGBl. II Nr. 127/2013"} -->
+<!-- {"label":"Anl. 3","id":"NOR40188387","since":"2017-01-01","amended_by":"BGBl. II Nr. 373/2016"} -->
 
 **Anlage 3**
 Vorderseite:
-/Dokumente/Bundesnormen/NOR40150679/image001.png
+/Dokumente/Bundesnormen/NOR40188387/image001.png
 Rückseite:
-/Dokumente/Bundesnormen/NOR40150679/image002.png
+/Dokumente/Bundesnormen/NOR40188387/image002.png
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40150680","since":"2013-06-01","amended_by":"BGBl. II Nr. 127/2013"} -->
