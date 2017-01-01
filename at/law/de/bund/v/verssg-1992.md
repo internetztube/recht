@@ -205,7 +205,7 @@ Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 (4) § 14 Abs. 2 Z 1, § 14 Abs. 3 und § 22 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/1998 treten mit 1. Jänner 1999 in Kraft.
 (5) § 1 Abs. 1, § 4 Abs. 1, 2 Z 1 und Abs. 3, § 5 Abs. 1 und 2, § 7 Abs. 1, 3 und 4, § 8 Abs. 1 und 4, § 9 Abs. 1, § 14, § 15 Abs. 1 und 2, § 16 Abs. 1 Z 1, § 18 Abs. 1, § 21 Abs. 5 und 6, § 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2001 treten mit 1. Jänner 2002 in Kraft.
 (6) § 14 Abs. 2 Z 1 und Abs. 3, § 19, § 21 Abs. 6, § 22 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2006 treten mit 1. Jänner 2007 in Kraft.
-(7) Dieses Bundesgesetz tritt mit Ablauf des 31. Dezember 2016 außer Kraft.
+(7) Dieses Bundesgesetz tritt mit Ablauf des 31. Dezember 2026 außer Kraft.
 (8) § 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 (9) Die § 1 Abs. 1, § 2 Z 1 und 3, § 4 Abs. 1, 2 und 3, § 5 Abs. 1 und 2, § 6, § 7 Abs. 1, 3 und 4, § 8 Abs. 1 und 4, § 9 Abs. 1, § 14 Abs. 1 Z 1 und Abs. 2 Z 1 und Abs. 3, § 15 Abs. 1 und 2, § 16 Abs. 1 Z 1 und Z 2, § 18 Abs. 1a, § 21 Abs. 7, § 22 Z 2 und 6 und § 23 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2016 treten mit 1. Jänner 2017 in Kraft.
 
