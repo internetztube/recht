@@ -43,11 +43,11 @@ Die Gemeinden und Gemeindeverbände (III. Teil) haben ihre in diesem Gesetz gere
 (5) Auf Gemeindebeamtinnen und Gemeindebeamte ist anstelle des § 51 Abs. 3 LBDG 1997 der § 33 Abs. 4 Bgld. GemBG 2014 anzuwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40017492","since":"2015-01-01","amended_by":"LGBl. Nr. 49/2015"} -->
+<!-- {"label":"§ 4","id":"LBG40018512","since":"2017-01-01","amended_by":"LGBl. Nr. 84/2016"} -->
 
 **§ 4**
 **Bestellung zur Leiterin oder zum Leiter des Gemeindeamtes**
-Zur Leiterin oder zum Leiter des Gemeindeamtes (§ 47 Abs. 1 Bgld. GemO 2003) oder des Amtes eines Gemeindeverbandes kann eine Gemeindebeamtin oder ein Gemeindebeamter nur dann bestellt werden, wenn sie oder er die Gemeindeverwaltungsdienstprüfung (3. Abschnitt) mit Erfolg abgelegt hat.
+Zur Leiterin oder zum Leiter des Gemeindeamtes (§ 47 Abs. 1 Bgld. GemO 2003) oder des Amtes eines Gemeindeverbandes kann eine Gemeindebeamtin oder ein Gemeindebeamter nur dann bestellt werden, wenn sie oder er die Gemeindeverwaltungsdienstprüfung (3. Abschnitt) mit Erfolg abgelegt hat. Auf die Bestellung zur Leiterin oder zum Leiter des Gemeindeamtes ist § 18 Abs. 3 bis 10 Bgld. GemBG 2014 anzuwenden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"LBG40016544","since":"2015-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
@@ -104,7 +104,7 @@ Gemeindeoberamtsrätin statt Gemeindeoberamtsrat
 Leiterin des Gemeindeamtes statt Leiter des Gemeindeamtes.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40016547","since":"2015-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
+<!-- {"label":"§ 11","id":"LBG40018513","since":"2017-01-01","amended_by":"LGBl. Nr. 84/2016"} -->
 
 **3. Abschnitt**
 **Ausbildung der Gemeindebeamtinnen und Gemeindebeamte**
@@ -112,7 +112,7 @@ Leiterin des Gemeindeamtes statt Leiter des Gemeindeamtes.
 **Grundausbildung**
 (1) Die dienstliche Ausbildung der Gemeindebeamtinnen und Gemeindebeamten richtet sich nach den sinngemäß anzuwendenden Bestimmungen des 4. Abschnittes des 1. Hauptstückes des Landesbeamten-Dienstrechtsgesetzes 1997 - LBDG 1997, LGBl. Nr. 17/1998, nach Maßgabe der Abs. 2 bis 5 und des § 12.
 (2) Die Gemeindebeamtinnen und -beamten sind verpflichtet, innerhalb von vier Jahren nach Beginn des Dienstverhältnisses eine Grundausbildung zu absolvieren.
-(3) Die Grundausbildung ist durch Verordnung der Landesregierung zu regeln. In dieser Verordnung ist bei der Festlegung der Gegenstände des Ausbildungslehrganges und der Prüfungsgegenstände auf die von der Gemeinde zu vollziehenden Rechtsvorschriften besonders Bedacht zu nehmen. Vor Erlassung dieser Verordnung sind die Interessensvertretungen der Gemeinden und der Gemeindebediensteten zu hören.
+(3) Auf die Grundausbildung der Gemeindebeamtinnen und Gemeindebeamten ist die Grundausbildungsverordnung Gemeinden - GAusbV-Gem, LGBl. Nr. 54/2016, mit der Maßgabe anzuwenden, dass die Verwendungsgruppe B der Entlohnungsgruppe b und die Verwendungsgruppe A der Entlohnungsgruppe a entspricht.
 (4) Der Dienstgeber hat dafür zu sorgen, dass den Gemeindebeamtinnen und -beamten die Grundausbildung so rechtzeitig vermittelt wird, dass sie die Dienstprüfung innerhalb der gesetzlichen oder vertraglichen Frist ablegen können.
 (5) Die Frist zur Absolvierung der Grundausbildung nach Abs. 2 verlängert sich um
 - 1. höchstens drei Jahre
