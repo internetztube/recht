@@ -305,10 +305,10 @@ Pflichten des Empfängers
 (7) Bei der Berechnung der Steuer gemäß § 20 ist dem ermittelten Betrag der nach Abs. 5 geschuldete Betrag hinzuzurechnen.
 
 ## Art. 25a
-<!-- {"label":"Art. 25a","id":"NOR40162407","since":"2015-01-01","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"Art. 25a","id":"NOR40189971","since":"2017-01-01","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Sonderregelung für im Gemeinschaftsgebiet ansässige Unternehmer, die elektronisch erbrachte sonstige Leistungen oder Telekommunikations-, Rundfunk- oder Fernsehdienstleistungen an Nichtunternehmer im Gemeinschaftsgebiet erbringen**
-**Art. 25a.**
+Art. 25a.
 **Im Inland ansässige Unternehmer**
 **Voraussetzungen für die Inanspruchnahme der Sonderregelung**
 (1) Folgende Unternehmer können auf Antrag für Umsätze gemäß § 3a Abs. 13, die in anderen Mitgliedstaaten ausgeführt werden, in denen sie weder ihr Unternehmen betreiben noch eine Betriebsstätte haben, abweichend von den allgemeinen Vorschriften, die nachstehende Sonderregelung in Anspruch nehmen, wenn dies nicht nach Abs. 8, § 25a Abs. 10 oder einer vergleichbaren Sperrfrist in einem anderen Mitgliedstaat ausgeschlossen ist:
@@ -351,7 +351,7 @@ Ist eine elektronische Übermittlung über FinanzOnline nicht möglich, so hat s
 **Änderung der Bemessungsgrundlage**
 (12) Änderungen der Bemessungsgrundlage von Umsätzen gemäß Abs. 11 durch den Unternehmer sind innerhalb von drei Jahren ab dem Tag, an dem die ursprüngliche Erklärung abzugeben war, durch Berichtigung der ursprünglichen Erklärung elektronisch vorzunehmen und wirken auf den ursprünglichen Erklärungszeitraum zurück.
 **Entstehung der Steuerschuld, Fälligkeit, Entrichtung**
-(13) Die Steuerschuld für Umsätze gemäß Abs. 11 entsteht in dem Zeitpunkt, in dem die sonstigen Leistungen ausgeführt werden. Die Steuer ist spätestens am zwanzigsten Tag (Fälligkeitstag) des auf den Erklärungszeitraum, in dem die sonstige Leistung ausgeführt worden ist, folgenden Monates zu entrichten. Für diese Umsätze ist § 21 Abs. 1 bis 6 nicht anzuwenden.
+(13) Die Steuerschuld für Umsätze gemäß Abs. 11 entsteht in dem Zeitpunkt, in dem die sonstigen Leistungen ausgeführt werden. Die Steuer ist spätestens am zwanzigsten Tag (Fälligkeitstag) des auf den Erklärungszeitraum, in dem die sonstige Leistung ausgeführt worden sind § 19 Abs. 1 zweiter Satz und, folgenden Monates zu entrichten. Für diese Umsätze ist § 21 Abs. 1 bis 6 nicht anzuwenden.
 **Festsetzung der Steuer**
 (14) Unterlässt der Unternehmer die Einreichung der Steuererklärung pflichtwidrig oder erweist sich die Steuererklärung als unvollständig oder die Selbstberechnung als unrichtig, so hat das Finanzamt die Steuer für Umsätze im Sinne des Abs. 11 festzusetzen. Die festgesetzte Steuer hat den im Abs. 13 genannten Fälligkeitstag.
 **Vorsteuerabzug**
