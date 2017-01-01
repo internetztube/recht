@@ -46,13 +46,13 @@ language_status: "official"
 § 4. Die Bestimmungen dieses Bundesgesetzes sind auch auf die in die Liste der Rechtsanwaltsanwärter eingetragenen Rechtsanwaltsanwärter anzuwenden, soweit im folgenden nichts anderes bestimmt ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40114652","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40190462","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 **Zweiter Abschnitt**
 **Disziplinarrat und Kammeranwalt**
 § 5. (1) Am Sitz jeder Rechtsanwaltskammer ist ein Disziplinarrat zu errichten.
-(2) Der Disziplinarrat besteht einschließlich des Präsidenten aus acht Mitgliedern aus dem Kreis der Rechtsanwälte, wenn in die Liste der Rechtsanwälte am 31. Dezember des der Wahl des Disziplinarrats vorangegangenen Kalenderjahrs nicht mehr als 50 Rechtsanwälte eingetragen sind, aus elf Mitgliedern, wenn 51 bis 100 Rechtsanwälte eingetragen sind, aus 14 Mitgliedern, wenn 101 bis 200 Rechtsanwälte eingetragen sind, aus 21 Mitgliedern, wenn 201 bis 800 Rechtsanwälte eingetragen sind, und aus 35 Mitgliedern, wenn mehr als 800 Rechtsanwälte eingetragen sind. Zusätzlich gehören dem Disziplinarrat zwei Mitglieder aus dem Kreis der Rechtsanwaltsanwärter an.
-(3) Beim Disziplinarrat sind ein Kammeranwalt und ein Stellvertreter desselben aus dem Kreis der in die Liste der Rechtsanwälte eingetragenen Kammermitglieder zu bestellen. Bei einem Disziplinarrat mit 21 Mitgliedern sind neben dem Kammeranwalt zwei Stellvertreter, bei einem Disziplinarrat mit 35 Mitgliedern fünf Stellvertreter jeweils aus dem Kreis der Rechtsanwälte zu bestellen.
+(2) Der Disziplinarrat besteht einschließlich des Präsidenten aus elf Mitgliedern aus dem Kreis der Rechtsanwälte, wenn in die Liste der Rechtsanwälte am 31. Dezember des der Wahl des Disziplinarrats vorangegangenen Kalenderjahrs nicht mehr als 100 Rechtsanwälte eingetragen sind, aus 14 Mitgliedern, wenn 101 bis 200 Rechtsanwälte eingetragen sind, aus 21 Mitgliedern, wenn 201 bis 800 Rechtsanwälte eingetragen sind, aus 35 Mitgliedern, wenn 801 bis 1 600 Rechtsanwälte eingetragen sind, und aus 42 Mitgliedern, wenn mehr als 1 600 Rechtsanwälte eingetragen sind. Zusätzlich gehören dem Disziplinarrat zwei oder, wenn in die Liste der Rechtsanwaltsanwärter am 31. Dezember des der Wahl des Disziplinarrats vorangegangenen Kalenderjahrs mehr als 1 000 Rechtsanwaltsanwärter eingetragen sind, drei Mitglieder aus dem Kreis der Rechtsanwaltsanwärter an.
+(3) Beim Disziplinarrat sind ein Kammeranwalt und ein Stellvertreter desselben aus dem Kreis der in die Liste der Rechtsanwälte eingetragenen Kammermitglieder zu bestellen. Bei einem Disziplinarrat mit 21 oder 35 Mitgliedern sind neben dem Kammeranwalt zwei Stellvertreter, bei einem Disziplinarrat mit 42 Mitgliedern sechs Stellvertreter jeweils aus dem Kreis der Rechtsanwälte zu bestellen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12035247","since":"1991-01-01"} -->
@@ -62,7 +62,7 @@ language_status: "official"
 (3) Ist ein gemeinsamer Disziplinarrat errichtet, so sind die Beitragsleistungen der beteiligten Rechtsanwaltskammern zu den Kosten des Disziplinarrats, sofern zwischen ihnen nichts anderes vereinbart wird, nach dem Verhältnis der Anzahl der in die Liste dieser Kammern eingetragenen Rechtsanwälte zu bestimmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40155536","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"§ 7","id":"NOR40190463","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 7. (1) In der Vollversammlung werden
 - 1. der Präsident, der Kammeranwalt und dessen Stellvertreter durch alle Kammermitglieder,
@@ -71,7 +71,7 @@ language_status: "official"
 gewählt (§ 24 RAO), wobei die Amtsdauer bei den in Z 1 und 2 genannten Funktionen vier Jahre, bei der in Z 3 genannten Funktion zwei Jahre beträgt. Im Fall eines gemeinsamen Disziplinarrats (§ 6) ist die Wahl in einer gemeinsamen Vollversammlung der beteiligten Rechtsanwaltskammern vorzunehmen. Diese Vollversammlung ist von der Rechtsanwaltskammer einzuberufen, an deren Sitz der gemeinsame Disziplinarrat zu errichten ist.
 (2) Ein Rechtsanwalt oder Rechtsanwaltsanwärter, gegen den rechtskräftig eine Disziplinarstrafe verhängt worden ist, kann vor deren Tilgung nicht zu einem der im Abs. 1 genannten Ämter gewählt werden.
 (3) Ein Mitglied des Ausschusses darf nicht zugleich Mitglied des Disziplinarrats sein.
-(4) Der Disziplinarrat hat aus seiner Mitte einen, bei 21 Mitgliedern zwei und bei 35 Mitgliedern vier Vizepräsidenten aus dem Kreis der Rechtsanwälte zu wählen.
+(4) Der Disziplinarrat hat aus seiner Mitte einen, bei 21 Mitgliedern zwei, bei 35 Mitgliedern vier und bei 42 Mitgliedern fünf Vizepräsidenten aus dem Kreis der Rechtsanwälte zu wählen.
 (5) Das Ergebnis der Wahlen ist im Internet auf der Website der Rechtsanwaltskammer unverzüglich und allgemein zugänglich zu veröffentlichen.
 
 ## § 8
@@ -113,12 +113,17 @@ gewählt (§ 24 RAO), wobei die Amtsdauer bei den in Z 1 und 2 genannten Funktio
 (2) Die Mitglieder des Disziplinarrats, der Kammeranwalt und dessen Stellvertreter üben ihre Tätigkeit als Ehrenamt aus. Barauslagen sind ihnen nach Maßgabe der Geschäftsordnung aus der Kammerkasse zu ersetzen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40154434","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
+<!-- {"label":"§ 15","id":"NOR40190464","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
-§ 15. (1) Der Disziplinarrat verhandelt und entscheidet in Senaten, die aus einem Vorsitzenden und, außer im Fall des § 29, aus vier weiteren Mitgliedern aus dem Kreis der Rechtsanwälte bestehen. Jedem Senat gehört ferner eines der beiden Mitglieder des Disziplinarrats aus dem Kreis der Rechtsanwaltsanwärter an. Diese haben an den Verhandlungen und Entscheidungen des Senats nur unter der Voraussetzung mitzuwirken, dass ein Rechtsanwaltsanwärter Beschuldigter ist, wobei das betreffende Senatsmitglied entsprechend einer im Vorhinein in der Geschäftsverteilung (Abs. 2) zu treffenden Regelung an die Stelle eines der Mitglieder aus dem Kreis der Rechtsanwälte tritt; in dieser Zusammensetzung hat der Senat auch dann zu verhandeln und zu entscheiden, wenn die gegen einen Rechtsanwalt und einen Rechtsanwaltsanwärter wegen Beteiligung an demselben Disziplinarvergehen anhängigen Disziplinarverfahren gemeinsam geführt werden. Den Vorsitz führt der Präsident oder ein Vizepräsident, bei deren Verhinderung das Mitglied des Senats mit der längsten Amtsdauer; bei gleicher Amtsdauer ist das Lebensalter maßgeblich. Jedes Mitglied des Disziplinarrats darf mehreren Senaten angehören.
-(2) Der Präsident des Disziplinarrats hat die Senate, die über einstweilige Maßnahmen beschließen (§ 19), sowie die erkennenden Senate (§ 30) jährlich nach der Vollversammlung der Rechtsanwaltskammer zu bilden und die Geschäfte unter ihnen im vorhinein zu verteilen. Gleichzeitig ist die Reihenfolge zu bestimmen, in der die weiteren Mitglieder des Disziplinarrats bei Verhinderung eines Senatsmitglieds in die Senate eintreten. Die Geschäftsverteilung ist durch Anschlag in der Rechtsanwaltskammer bekanntzugeben. Die Zusammensetzung der Senate darf nur im Fall unbedingten Bedarfs abgeändert werden.
-(3) Alle anderen zu bildenden Senate hat der Präsident des Disziplinarrats unter Bedachtnahme auf eine möglichst gleichmäßige Belastung der einzelnen Mitglieder sowie auf mögliche Ausschließungs- und Befangenheitsgründe zusammenzusetzen.
-(4) Die Entscheidungen des Disziplinarrats (Erkenntnisse, Beschlüsse) werden mit einfacher Stimmenmehrheit gefaßt. Die Disziplinarstrafen der Streichung von der Liste und der Untersagung der Ausübung der Rechtsanwaltschaft darf der Disziplinarrat nur verhängen, die einstweilige Maßnahme der vorläufigen Untersagung der Ausübung der Rechtsanwaltschaft nur beschließen, wenn mindestens vier Senatsmitglieder dafür stimmen.
+§ 15. (1) Der Disziplinarrat verhandelt und entscheidet in Senaten, die aus einem Vorsitzenden und aus zwei weiteren Mitgliedern aus dem Kreis der Rechtsanwälte bestehen. Jedem Senat gehört ferner eines der beiden Mitglieder des Disziplinarrats aus dem Kreis der Rechtsanwaltsanwärter an. Diese haben an den Verhandlungen und Entscheidungen des Senats nur unter der Voraussetzung mitzuwirken, dass ein Rechtsanwaltsanwärter Beschuldigter ist, wobei das betreffende Senatsmitglied entsprechend einer im Vorhinein in der Geschäftsverteilung (Abs. 2) zu treffenden Regelung an die Stelle eines der Mitglieder aus dem Kreis der Rechtsanwälte tritt; in dieser Zusammensetzung hat der Senat auch dann zu verhandeln und zu entscheiden, wenn die gegen einen Rechtsanwalt und einen Rechtsanwaltsanwärter wegen Beteiligung an demselben Disziplinarvergehen anhängigen Disziplinarverfahren gemeinsam geführt werden. Den Vorsitz führt der Präsident oder ein Vizepräsident, bei deren Verhinderung das Mitglied des Senats mit der längsten Amtsdauer; bei gleicher Amtsdauer ist das Lebensalter maßgeblich. Jedes Mitglied des Disziplinarrats darf mehreren Senaten angehören.
+(2) Wird ein Einleitungsbeschluss gefasst (§ 28 Abs. 2), so haben dem Senat zwei weitere Mitglieder des Disziplinarrats aus dem Kreis der Rechtsanwälte anzugehören (erweiteter Senat), wenn dies der Beschuldigte oder der Kammeranwalt innerhalb von sieben Tagen ab Zustellung des Einleitungsbeschlusses schriftlich beantragt.
+(3) Eine Entscheidung im erweiterten Senat hat ferner bei Beschlussfassungen über die Verhängung einstweiliger Maßnahmen zu ergehen, wenn
+- 1. dies vom Kammeranwalt zugleich mit seinem Antrag gemäß § 19 oder vom Rechtsanwalt innerhalb der ihm gemäß § 19 Abs. 2 erster Satz gesetzten Stellungnahmefrist beantragt oder
+- 2. dem Rechtsanwalt gemäß § 19 Abs. 2 zweiter Satz wegen Gefahr im Verzug keine Möglichkeit zur Stellungnahme vor der Beschlussfassung eingeräumt wird.
+Die erweiterte Senatsbesetzung gilt diesfalls auch für Beschlussfassungen des Disziplinarrats gemäß § 19 Abs. 4.
+(4) Der Präsident des Disziplinarrats hat die Senate, die über einstweilige Maßnahmen beschließen (§ 19), sowie die erkennenden Senate (§ 30) jährlich nach der Vollversammlung der Rechtsanwaltskammer zu bilden und die Geschäfte unter ihnen im vorhinein zu verteilen. Gleichzeitig ist die Reihenfolge zu bestimmen, in der die weiteren Mitglieder des Disziplinarrats bei Erweiterung des Senats (Abs. 2) oder bei Verhinderung eines Senatsmitglieds in die Senate eintreten. Die Geschäftsverteilung ist durch Anschlag in der Rechtsanwaltskammer bekanntzugeben. Die Zusammensetzung der Senate darf nur im Fall unbedingten Bedarfs abgeändert werden.
+(5) Alle anderen zu bildenden Senate hat der Präsident des Disziplinarrats unter Bedachtnahme auf eine möglichst gleichmäßige Belastung der einzelnen Mitglieder sowie auf mögliche Ausschließungs- und Befangenheitsgründe zusammenzusetzen.
+(6) Die Entscheidungen des Disziplinarrats (Erkenntnisse, Beschlüsse) werden mit einfacher Stimmenmehrheit gefaßt. Die Disziplinarstrafen der Streichung von der Liste und der Untersagung der Ausübung der Rechtsanwaltschaft darf der Disziplinarrat nur verhängen, die einstweilige Maßnahme der vorläufigen Untersagung der Ausübung der Rechtsanwaltschaft nur beschließen, wenn alle oder wenn im Fall der Entscheidung im erweiterten Senat mindestens vier Senatsmitglieder dafür stimmen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40021400","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
@@ -150,7 +155,7 @@ gewählt (§ 24 RAO), wobei die Amtsdauer bei den in Z 1 und 2 genannten Funktio
 § 18. Nach Verhängung der Disziplinarstrafe der Streichung von der Liste kann ein Rechtsanwalt erst dann erneut in die Liste einer Rechtsanwaltskammer eingetragen werden, wenn er seit der Streichung die Rechtsanwaltschaft insgesamt drei Jahre nicht ausgeübt hat. Wegen Vertrauensunwürdigkeit kann die erneute Eintragung auch nach Ablauf dieses Zeitraums von jeder Rechtsanwaltskammer verweigert werden (§ 5 Abs. 2 der Rechtsanwaltsordnung).
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40154435","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
+<!-- {"label":"§ 19","id":"NOR40190466","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 **Vierter Abschnitt**
 **Einstweilige Maßnahmen**
@@ -161,7 +166,7 @@ gewählt (§ 24 RAO), wobei die Amtsdauer bei den in Z 1 und 2 genannten Funktio
 - 4. gegen den Rechtsanwalt ein Antrag auf Eröffnung eines Insolvenzverfahrens gestellt wird
 und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des dem Rechtsanwalt zur Last gelegten Disziplinarvergehens wegen zu besorgender schwerer Nachteile, besonders für die Interessen der rechtsuchenden Bevölkerung oder das Ansehen des Standes, erforderlich ist.
 (1a) Der Disziplinarrat kann weiters gegen einen Rechtsanwalt die einstweiligen Maßnahmen der Überwachung der Kanzleiführung durch den Ausschuß oder der vorläufigen Untersagung der Ausübung der Rechtsanwaltschaft beschließen, wenn vom Ausschuß unter Vorlage der betreffenden Unterlagen bestimmte Tatsachen angezeigt werden, auf Grund derer der Verdacht eines Disziplinarvergehens und die dringende Besorgnis besteht, daß die weitere Berufsausübung zu einer erheblichen Beeinträchtigung anvertrauten fremden Vermögens, insbesondere im Zusammenhang mit der Fremdgeldgebarung des Rechtsanwalts, führen könnte.
-(2) Vor der Beschlußfassung über eine einstweilige Maßnahme muß der Rechtsanwalt Gelegenheit zur Stellungnahme zu den gegen ihn erhobenen Anschuldigungen sowie zu den Voraussetzungen für die Anordnung einer einstweiligen Maßnahme gehabt haben. Hievon kann bei Gefahr im Verzug abgesehen werden, doch ist in diesem Fall dem Rechtsanwalt nach der Beschlußfassung unverzüglich Gelegenheit zur Stellungnahme zu geben.
+(2) Vor der Beschlußfassung über eine einstweilige Maßnahme muß der Rechtsanwalt Gelegenheit zur Stellungnahme zu den gegen ihn erhobenen Anschuldigungen sowie zu den Voraussetzungen für die Anordnung einer einstweiligen Maßnahme gehabt haben; eine mündliche Verhandlung hat dann stattzufinden, wenn dies der Disziplinarrat für erforderlich erachtet oder der Rechtsanwalt beantragt. Hievon kann bei Gefahr im Verzug abgesehen werden, doch ist in diesem Fall dem Rechtsanwalt nach der Beschlußfassung unverzüglich Gelegenheit zur Stellungnahme zu geben.
 (3) Einstweilige Maßnahmen sind:
 - 1. bei Rechtsanwälten
   - a) die Überwachung der Kanzleiführung durch den Ausschuß der Rechtsanwaltskammer;
@@ -198,10 +203,11 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 (5) Solange der Angezeigte keine Äußerung erstattet hat, kann der Kammeranwalt unabhängig davon, ob die Voraussetzungen für eine Wiederaufnahme vorliegen, auch nach Zurücklegung der Anzeige einen Antrag auf Bestellung eines Untersuchungskommissärs stellen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40094894","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 23","id":"NOR40190467","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 23. (1) Begründet das einem Rechtsanwalt angelastete Disziplinarvergehen den Verdacht einer von Amts wegen zu verfolgenden gerichtlich strafbaren Handlung, so hat der Disziplinarrat Anzeige an die Staatsanwaltschaft zu erstatten.
 (2) Wird wegen eines dem angelasteten Disziplinarvergehen zugrunde liegenden Sachverhalts ein Strafverfahren nach der StPO geführt, so darf bis zu dessen rechtskräftigem Abschluss wegen dieses Vergehens kein Disziplinarerkenntnis gefällt werden.
+(3) Stoßen der Disziplinarrat, der Kammeranwalt oder der Untersuchungskommissär im Rahmen ihrer Tätigkeiten auf Tatsachen, die mit Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) zusammenhängen, so gilt insoweit § 8c Abs. 1 RAO sinngemäß.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40094895","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
@@ -489,9 +495,9 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 § 69. Ist eine Entscheidung, mit der die Streichung von der Liste oder die Untersagung der Ausübung der Rechtsanwaltschaft ausgesprochen wurde, zu vollziehen, so hat der Ausschuß für den Rechtsanwalt unverzüglich und tunlichst nach dessen Anhörung einen mittlerweiligen Stellvertreter zu bestellen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40154438","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
+<!-- {"label":"§ 70","id":"NOR40190468","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
-§ 70. (1) In den Fällen des § 69 hat der Ausschuß dem Bundesministerium für Justiz und den Präsidenten des Obersten Gerichtshofs, des Verfassungsgerichtshofs, des Verwaltungsgerichtshofs sowie der Oberlandesgerichte die über den Rechtsanwalt verhängte Disziplinarstrafe sowie die Bestellung des mittlerweiligen Stellvertreters mitzuteilen. Außerdem sind diese Umstände im Internet auf der Homepage des Österreichischen Rechtsanwaltskammertags (http://www.rechtsanwaelte.at) und im „Österreichischen Anwaltsblatt“ bekanntzumachen.
+§ 70. (1) In den Fällen des § 69 hat der Ausschuß dem Bundesministerium für Justiz und den Präsidenten des Obersten Gerichtshofs, des Verfassungsgerichtshofs, des Verwaltungsgerichtshofs sowie der Oberlandesgerichte die über den Rechtsanwalt verhängte Disziplinarstrafe sowie die Bestellung des mittlerweiligen Stellvertreters mitzuteilen. Außerdem sind diese Umstände im Internet auf der Website des Österreichischen Rechtsanwaltskammertags (http://www.rechtsanwaelte.at) und im „Österreichischen Anwaltsblatt“ bekanntzumachen.
 (2) In den Fällen der Entziehung des Vertretungsrechts vor bestimmten oder allen Gerichten, Staatsanwaltschaften oder Verwaltungsbehörden und der Entziehung des Rechts, einen Rechtsanwalt vor bestimmten oder allen Gerichten, Staatsanwaltschaften oder Verwaltungsbehörden zu vertreten, sind die betreffenden Gerichte, Staatsanwaltschaften oder Verwaltungsbehörden, soweit dies erforderlich ist, zu verständigen.
 
 ## § 71
