@@ -35,7 +35,7 @@ language_status: "official"
 (4) Bei der Erfüllung dieser Aufgaben hat sich das Bundesamt für Soziales und Behindertenwesen nach Maßgabe der Bestimmungen der §§ 4 und 5 der Landesstellen zu bedienen.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40163676","since":"2014-08-12","amended_by":"BGBl. I Nr. 66/2014"} -->
+<!-- {"label":"§ 2a","id":"NOR40190446","since":"2017-01-01","amended_by":"BGBl. I Nr. 18/2017"} -->
 
 **Kontaktdatenbank (KDB)**
 § 2a. (1) Das Bundesamt für Soziales und Behindertenwesen hat zur Erfüllung der ihm gesetzlich übertragenen Aufgaben eine Kontaktdatenbank zu führen. Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, die in der Kontaktdatenbank gespeicherten, personenbezogenen Daten zur Erfüllung dieser Aufgabe zu verwenden.
@@ -47,7 +47,7 @@ language_status: "official"
 - 5. Unternehmen, deren Rechnungen vom Bundesamt für Soziales und Behindertenwesen zu Gunsten von Kunden des Bundesamtes für Soziales und Behindertenwesen bezahlt werden oder wurden oder die eine Ausgleichstaxe im Sinne des § 9 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970 bezahlen,
 - 6. Antragsteller/Antragstellerinnen beim Bundesamt für Soziales und Behindertenwesen,
 - 7. Rechtsträger, die Leistungen im Auftrag des Bundesamtes für Soziales und Behindertenwesen erbringen.
-(3) Auftraggeber der Kontaktdatenbank ist das Bundesamt für Soziales und Behindertenwesen. Die Zugriffsberechtigung auf die in der Kontaktdatenbank gespeicherten Daten wird ausschließlich Bediensteten des Bundesamtes für Soziales und Behindertenwesen eingeräumt. Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, soweit gemäß Abs. 4 gesetzlich erforderlich und soweit es sich dabei nicht um sensible Daten gemäß § 4 Z 2 des Datenschutzgesetzes 2000, BGBl. 165/1999, handelt, aus der nachstehenden Liste der Datenarten die jeweils in Betracht kommenden Daten zu den in Abs. 2 angeführten Betroffenen zu ermitteln und in der Kontaktdatenbank zu verwenden:
+(3) Auftraggeber der Kontaktdatenbank ist das Bundesamt für Soziales und Behindertenwesen. Die Zugriffsberechtigung auf die in der Kontaktdatenbank und die in den Fachapplikationen gespeicherten Daten wird ausschließlich Bediensteten des Bundesamtes für Soziales und Behindertenwesen zur Erfüllung der in Abs. 4 genannten gesetzlichen Aufgaben eingeräumt. Für den Zweck der Erfüllung der gesetzlichen Aufgaben wird bestimmten Bediensteten des Bundesministeriums für Arbeit, Soziales und Konsumentenschutz eine Leseberechtigung auf die in der Kontaktdatenbank, in den Fachapplikationen sowie in den Reportingsystemen des Bundesamtes für Soziales und Behindertenwesen gespeicherten Daten eingeräumt. Die Zugriffsberechtigung auf die in der Kontaktdatenbank gespeicherten Daten wird ausschließlich Bediensteten des Bundesamtes für Soziales und Behindertenwesen eingeräumt. Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, soweit gemäß Abs. 4 gesetzlich erforderlich und soweit es sich dabei nicht um sensible Daten gemäß § 4 Z 2 des Datenschutzgesetzes 2000, BGBl. 165/1999, handelt, aus der nachstehenden Liste der Datenarten die jeweils in Betracht kommenden Daten zu den in Abs. 2 angeführten Betroffenen zu ermitteln und in der Kontaktdatenbank zu verwenden:
 - 1. Allgemeine Kontaktdaten natürlicher Personen:
   - a. Namen,
   - b. Titel,
