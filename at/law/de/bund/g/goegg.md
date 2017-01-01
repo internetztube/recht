@@ -56,7 +56,7 @@ Weitere Geschäftsbereiche können durch die Generalversammlung eingerichtet wer
 (4) Zur Sicherstellung der fachlichen Unabhängigkeit der Gesellschaft haben die Beschäftigten und die Mitglieder in den wissenschaftlichen Beiräten alle Beziehungen zu Interessenvertretungen, Auftraggebern/Auftraggeberinnen, insbesondere der pharmazeutischen Industrie und der Medizinprodukteindustrie einschließlich Art und Höhe allfälliger Zuwendungen offenzulegen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40180925","since":"2016-06-03","amended_by":"BGBl. I Nr. 31/2016"} -->
+<!-- {"label":"§ 4","id":"NOR40185261","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2016"} -->
 
 **Aufgaben der Gesellschaft**
 § 4. (1) Dem Geschäftsbereich ÖBIG obliegen im Rahmen der Erarbeitung von Informationsgrundlagen, Methoden und Instrumenten betreffend überregionale oder bundesweite Planungs-, Steuerungs- und Evaluierungsmaßnahmen im Gesundheitswesen und der Zurverfügungstellung derselben an den Entscheidungsträger folgende Aufgaben:
@@ -68,7 +68,7 @@ Weitere Geschäftsbereiche können durch die Generalversammlung eingerichtet wer
 - 6. Koordination und Abwicklung von Vorhaben im Bereich des Organ- und Stammzelltransplantationswesens, die Wahrnehmung der Funktion des österreichischen Stammzellregisters nach Maßgabe des § 4a, die Organvigilanz und das Berichtswesen im Bereich der Organtransplantation,
 - 7. Entwicklung von Grundlagen für die Weiterentwicklung von Gesundheitsberufen einschließlich Ausarbeitung von Curricula,
 - 8. Führung des IVF-Registers gemäß § 7 des Bundesgesetzes, mit dem ein Fonds zur Finanzierung der In-vitro-Fertilisation eingerichtet wird (IVF-Fonds-Gesetz), BGBl. I Nr. 180/1999 idF BGBl. I Nr. 3/2010, des Widerspruchsregisters gemäß § 6 des Organtransplantationsgesetzes, BGBl. I Nr. 108/2012, und weiterer Register auf dem Gebiet des Gesundheitswesens nach Maßgabe besonderer gesetzlicher Bestimmungen,
-- 9. Führung von Verzeichnissen der zur Ausübung nichtärztlicher Gesundheitsberufe Berechtigten nach Maßgabe besonderer gesetzlicher Bestimmungen,
+- 9. Führung des Gesundheitsberuferegisters nach Maßgabe besonderer gesetzlicher Bestimmungen,
 - 10. Durchführung internationaler Arzneimittelpreisvergleiche und -analysen als Unterstützung der Preiskommission bei der Ermittlung des EU-Durchschnittspreises gemäß § 351c Abs. 6 Allgemeines Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, und
 - 11. Führung der Vergiftungsinformationszentrale.
 (2) Dem Geschäftsbereich BIQG obliegen unter Bedachtnahme auf die Bundeseinheitlichkeit im Rahmen der bundesländer-, sektoren- und berufsübergreifenden Entwicklung, Umsetzung und regelmäßigen Evaluation eines Qualitätssystems basierend auf den Prinzipien der Patientenorientierung/Patientinnenorientierung, Transparenz, Effektivität und Effizienz, folgende Aufgaben:
