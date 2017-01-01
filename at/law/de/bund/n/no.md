@@ -75,7 +75,7 @@ language_status: "official"
 § 5a. Sieht das Gesetz vor, dass eine Privaturkunde vor einem Notar zu errichten ist, ohne ein Beglaubigungserfordernis zu verlangen, so hat der Notar die Identität der Partei an Hand eines amtlichen Lichtbildausweises zu überprüfen, die Partei umfassend über die mögliche Gestaltung der Urkunde und deren Rechtswirkungen zu belehren und sich zu vergewissern, dass die Partei die Tragweite und die Auswirkungen ihrer rechtsgeschäftlichen Verfügung verstanden hat. Zum Nachweis der Erfüllung dieser Pflicht ist die Urkunde auch vom Notar unter Hinweis auf diese Gesetzesstelle zu unterfertigen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40132266","since":"2011-11-22","amended_by":"BGBl. I Nr. 104/2011"} -->
+<!-- {"label":"§ 6","id":"NOR40190346","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 **II. Hauptstück**
 **Verleihung und Erlöschen des Amtes eines Notars, Urlaub.**
@@ -363,7 +363,7 @@ Diese Wissensgebiete sind in einem zur Sicherstellung der für die Ausübung des
 § 36. Findet der Notar wegen Mangels der nöthigen Vollmacht oder aus anderen Gründen Bedenken gegen die Berechtigung der Partei zu dem in Frage stehenden Geschäfte, so hat er seine Bedenken zu äußern, übrigens aber, wenn die Partei darauf besteht, die Notariatsurkunde aufzunehmen und die von ihm gemachten Vorstellungen darin ausdrücklich anzuführen.
 
 ## § 36a
-<!-- {"label":"§ 36a","id":"NOR40114713","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+<!-- {"label":"§ 36a","id":"NOR40190347","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 36a. (1) Der Notar ist im Hinblick auf die hier besonders hohe Gefahr der Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) verpflichtet, alle Geschäfte besonders sorgfältig zu prüfen, bei denen er im Namen und auf Rechnung seiner Partei Finanz- oder Immobilientransaktionen durchführt oder für seine Partei an deren Planung oder Durchführung mitwirkt und die Folgendes betreffen:
 - 1. den Kauf oder den Verkauf von Immobilien oder Unternehmen,
@@ -372,7 +372,7 @@ Diese Wissensgebiete sind in einem zur Sicherstellung der für die Ausübung des
 (2) Der Notar hat angemessene und geeignete Strategien und Verfahren zur Erfüllung der ihm im Rahmen der Bekämpfung von Geldwäscherei (§ 165 StGB) und Terrorismusfinanzierung (§ 278d StGB) auferlegten Sorgfaltspflichten in Ansehung von Parteien, Verdachtsmeldungen, der Aufbewahrung von Aufzeichnungen, interner Kontrolle, Risikobewertung und Risikomanagement sowie zur Sicherstellung der Einhaltung der einschlägigen Vorschriften und der Kommunikation innerhalb seiner Kanzlei einzuführen und aufrechtzuerhalten, um Transaktionen, die mit Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) zusammenhängen, vorzubeugen und diese zu verhindern.
 
 ## § 36b
-<!-- {"label":"§ 36b","id":"NOR40118671","since":"2010-07-01","amended_by":"BGBl. I Nr. 38/2010"} -->
+<!-- {"label":"§ 36b","id":"NOR40190348","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 36b. (1) Bei Vorliegen eines der in § 36a Abs. 1 angeführten Geschäfte ist der Notar verpflichtet, die Identität seiner Partei und jene des wirtschaftlichen Eigentümers (§ 36d) festzustellen und zu prüfen:
 - 1. bei Anknüpfung eines auf gewisse Dauer angelegten Auftragsverhältnisses (Geschäftsbeziehung) vor Annahme des Auftrags,
@@ -387,7 +387,7 @@ Diese Wissensgebiete sind in einem zur Sicherstellung der für die Ausübung des
 (7) Ist der Notar nicht oder nicht mehr in der Lage, die Identität der Partei und jene des wirtschaftlichen Eigentümers festzustellen und zu prüfen oder Informationen über den Zweck und die angestrebte Art der Geschäftsbeziehung einzuholen, darf das Auftragsverhältnis nicht begründet und die Transaktion nicht durchgeführt werden; eine bereits bestehende Geschäftsbeziehung ist zu beenden. Überdies ist eine Meldung an den Bundesminister für Inneres (Bundeskriminalamt, Geldwäschemeldestelle gemäß § 4 Abs. 2 Bundeskriminalamt-Gesetz) in Erwägung zu ziehen. Kommt die Partei mutwillig einem berechtigten Auskunftsverlangen des Notars im Rahmen seiner Identifizierungsverpflichtung nicht nach, so ist der Bundesminister für Inneres (Bundeskriminalamt, Geldwäschemeldestelle gemäß § 4 Abs. 2 Bundeskriminalamt-Gesetz) zu verständigen. § 36c Abs. 1 zweiter Satz gilt sinngemäß.
 
 ## § 36c
-<!-- {"label":"§ 36c","id":"NOR40156005","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"§ 36c","id":"NOR40190349","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 36c. (1) Der Notar hat unverzüglich den Bundesminister für Inneres (Bundeskriminalamt, Geldwäschemeldestelle gemäß § 4 Abs. 2 Bundeskriminalamt-Gesetz) zu informieren, wenn er weiß, den Verdacht oder berechtigten Grund zu der Annahme hat, dass das Geschäft der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) dient (Verdachtsmeldung). Der Notar ist aber nicht zur Verdachtsmeldung hinsichtlich solcher Tatsachen verpflichtet, die er von einer oder über eine Partei im Rahmen der Rechtsberatung oder im Zusammenhang mit ihrer Vertretung vor einem Gericht oder einer diesem vorgeschalteten Behörde oder Staatsanwaltschaft erfahren hat, es sei denn, dass die Partei für den Notar erkennbar die Rechtsberatung offenkundig zum Zweck der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) in Anspruch nimmt.
 (1a) Von einer Verdachtsmeldung oder einer Meldung an den Bundesminister für Inneres (Bundeskriminalamt, Geldwäschemeldestelle gemäß § 4 Abs. 2 Bundeskriminalamt-Gesetz) nach § 36b darf der Notar nur die zur Bekämpfung der Geldwäscherei und Terrorismusfinanzierung zuständigen Behörden, die Notariatskammer und die Strafverfolgungsbehörden in Kenntnis setzen (Verbot der Informationsweitergabe). Die Weitergabe dieser Information innerhalb der Kanzlei sowie gegebenenfalls der Notar-Partnerschaft ist zulässig. Das Verbot der Informationsweitergabe steht Bemühungen des Notars nicht entgegen, die Partei davon abzuhalten, eine rechtswidrige Handlung zu begehen. Ist die Partei auch Auftraggeber eines anderen Notars aus einem Mitgliedstaat der Europäischen Union oder einem Drittland, in dem der Richtlinie 2005/60/EG gleichwertige Anforderungen sowie gleichwertige Verschwiegenheits- und Datenschutzpflichten gelten, oder ist ein solcher Notar sonst an der Transaktion der Partei beteiligt, so können Informationen, die sich auf diese Transaktion beziehen, zwischen den Notaren weitergegeben werden. Die ausgetauschten Informationen dürfen jedoch ausschließlich zur Verhinderung der Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) verwendet werden.
@@ -457,7 +457,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 (5) Die gutgläubige Mitteilung an den Bundesminister für Inneres (Bundeskriminalamt, Geldwäschemeldestelle gemäß § 4 Abs. 2 Bundeskriminalamt-Gesetz) gemäß §§ 36b und 36c gilt nicht als Verletzung der Verschwiegenheitspflicht sowie anderer vertraglicher oder durch Rechts- und Verwaltungsvorschriften geregelter Bekanntmachungsbeschränkungen (Geheimhaltungspflichten) und zieht für den Notar keinerlei nachteilige Rechtsfolgen nach sich.
 
 ## § 37a
-<!-- {"label":"§ 37a","id":"NOR40118674","since":"2010-07-01","amended_by":"BGBl. I Nr. 38/2010"} -->
+<!-- {"label":"§ 37a","id":"NOR40190353","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 37a. Abweichend von § 40a Abs. 4 BWG gilt bei Anderkonten von Notaren, dass die Identität der Personen, auf deren Rechnung die Gelder erliegen, vom Notar festzustellen ist (§ 36b Abs. 2). Informationen über die tatsächliche Identität dieser Personen sind dem Kreditinstitut auf Anforderung bekannt zu geben. Die Unterlagen zum Nachweis von deren Identität sind vom Notar aufzubewahren (§ 36b Abs. 5).
 
@@ -531,7 +531,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 (3) Elektronische Beilagen, deren Inhalt von den Parteien zum Bestandteil ihrer Erklärungen in der elektronisch errichteten Notariatsurkunde gemacht werden sollen, sind von den Beteiligten sowie den etwa zugezogenen Zeugen, sofern diese nach den Bestimmungen dieses Gesetzes zur Unterfertigung berufen sind, und sodann vom Notar mit dieser gemeinsam wie eine Notariatsurkunde elektronisch zu unterzeichnen (§ 47 Abs. 3) oder der bereits errichteten Notariatsurkunde beizufügen, indem sie mit dieser gemeinsam elektronisch unterzeichnet werden. Andere elektronische Beilagen sind gemeinsam mit der Notariatsurkunde aufzubewahren.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40094855","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 49","id":"NOR40190354","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 49. (1) In der Regel werden die nicht elektronisch errichteten Notariatsurkunden in Urschrift, und zwar von demjenigen Notare aufbewahrt, der sie aufgenommen hat. Statt der Urschriften erhalten die Parteien Ausfertigungen. Bei elektronisch errichteten Notariatsurkunden sind den Parteien beglaubigte Ausdrucke auszufolgen.
 (2) Die Fälle, in welchen die Herausgabe der Urschrift der nicht elektronisch errichteten Notariatsurkunde stattfindet, sind in diesem Gesetz bestimmt. Außer den in diesem Gesetz angeführten Fällen darf ein Zugriff auf die vom Notar nach § 110 Abs. 3 im Urkundenarchiv des österreichischen Notariats nach § 140e zu speichernden Urkunden nur über gerichtlichen Auftrag dem Gericht oder über Auftrag der Notariatskammer dieser ermöglicht werden.
@@ -641,7 +641,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 (3) Die Vorschriften des §. 60, Absatz 3 und 4, finden auch in diesem Falle Anwendung.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40097902","since":"2008-07-01","amended_by":"BGBl. I Nr. 68/2008"} -->
+<!-- {"label":"§ 62","id":"NOR40190355","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 62. (1) Ein Notariatsakt darf in einer fremden Sprache nur dann aufgenommen werden, wenn die Parteien es ausdrücklich verlangen und wenn der Notar oder sein Substitut, der den Akt aufnimmt, als allgemein beeideter und gerichtlich zertifizierter Dolmetscher in der betreffenden Sprache bestellt ist oder die Diplomprüfung für Dolmetscher oder die Fachprüfung für Übersetzer bestanden hat. Daß dies der Fall ist, muß im Akt ausdrücklich angeführt werden.
 (2) In einem solchen Falle hat der Notar oder sein Substitut, nachdem er die Willensmeinung der Parteien erforscht hat, den Act in der fremden Sprache aufzunehmen und demselben eine vollständige Uebersetzung in einer der Landessprachen seines Sprengels beizuheften oder in elektronischer Form beizufügen. Die Übersetzung kann unterbleiben, wenn der fremdsprachige Notariatsakt vom Notar errichtet wird, alle Parteien darauf verzichten und die Übersetzung nicht von einem inländischen Gericht oder einer inländischen Behörde verlangt wird.
@@ -652,7 +652,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 § 62a. Auf Verlangen einer Partei kann auf den einzelnen Seiten eines Notariatsakts oder notariellen Protokolls dem von allen Parteien als verbindlich anerkannten Text eine von den Parteien gemeinsam vorgelegte fremdsprachige Übersetzung gegenübergestellt werden. Die fremdsprachige Übersetzung hat dabei nicht die Kraft einer öffentlichen Urkunde. Der Umstand der Gegenüberstellung ist am Beginn des deutschen und fremdsprachigen Urkundentexts in der jeweiligen Sprache hervorgehoben ersichtlich zu machen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40015712","since":"1999-06-01","amended_by":"BGBl. I Nr. 72/1999"} -->
+<!-- {"label":"§ 63","id":"NOR40190356","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 63. (1) Ist eine der Parteien der Sprache nicht kundig, in welcher der Notariatsact aufgenommen wird, so muß der Verhandlung ein allgemein beeideter und gerichtlich zertifizierter Dolmetscher für die betreffende Sprache beigezogen werden, welcher zugleich alle Eigenschaften eines fähigen Actszeugen besitzen muß.
 (2) Die Zuziehung eines Dolmetsches ist jedoch nicht nötig, wenn der Notar und die beiden Zeugen oder der statt der Zeugen einschreitende zweite Notar der Sprache der Partei kundig sind und wenn der die Verhandlung leitende Notar als allgemein beeideter und gerichtlich zertifizierter Dolmetscher bestellt ist oder wenn der Notar die Diplomprüfung für Dolmetscher oder die Fachprüfung für Übersetzer bestanden hat. In einem solchen Falle können die Zeugen von der Anwesenheit bei der Vorlesung des Actes seinem ganzen Inhalte nach nicht ausgeschlossen werden, und es muß in dem Acte ausdrücklich angeführt werden, daß die obigen Voraussetzungen für die Aufnahme desselben ohne Zuziehung eines Dolmetsches vorhanden seien.
@@ -715,22 +715,22 @@ Kann eine Partei auch ein Handzeichen nicht beifügen, so muss das entgegenstehe
 (5) Der Notar hat die Parteien bei Errichtung des Notariatsakts auf das Nichtvorliegen einer ordnungsgemäßen Vollmacht hinzuweisen, sie über die damit verbundenen Rechtsfolgen zu belehren und dies im Akt ausdrücklich anzuführen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40072185","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+<!-- {"label":"§ 70","id":"NOR40173222","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **II. Abschnitt.**
-**Aufnahme von letztwilligen Anordnungen mit der Kraft gerichtlicher letztwilliger Anordnungen.**
-§ 70. Letztwillige Anordnungen, welche vor zwei Notaren oder vor einem Notare und zwei Zeugen mündlich errichtet oder schriftlich übergeben werden, sind den gerichtlichen letztwilligen Anordnungen gleichzuachten, wenn dieselben mit Beobachtung der allgemeinen Vorschriften über die Amtsführung der Notare aufgenommen, beziehungsweise entgegengenommen, und hiebei die für die Aufnahme gerichtlicher letztwilliger Anordnungen in den §§. 569, 587 bis 591 und 594 bis 596 des a. b. G. B. gegebenen Vorschriften und die in den §§. 72 und 73 dieses Gesetzes gebotenen Förmlichkeiten beobachtet worden sind. In elektronischer Form können letztwillige Anordnungen nicht wirksam errichtet werden.
+**Aufnahme letztwilliger Anordnungen**
+§ 70. Bei der Auf- und Entgegennahme letztwilliger Anordnungen sind die allgemeinen Vorschriften über die Amtsführung der Notare und die §§ 569, 581, 582 und 587 bis 591 ABGB sowie die in den §§ 72 und 73 dieses Bundesgesetzes gebotenen Förmlichkeiten zu beachten. In elektronischer Form können letztwillige Anordnungen nicht wirksam errichtet werden.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40015721","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 71","id":"NOR40173223","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
 
-§ 71. (1) Bei Aufnahme mündlicher letztwilliger Anordnungen hat der Notar, wenn der Erblasser dunkle oder zweideutige Bestimmungen aufnehmen will, welche leicht Anlaß zu einem Rechtsstreite geben könnten, oder welche die von dem Erblasser beabsichtigte Wirkung zu äußern nicht geeignet wären, denselben in angemessener Weise zu belehren.
-(2) Besteht der Erblasser dessenungeachtet auf diesen Bestimmungen, so hat der Notar zwar die letztwillige Anordnung aufzunehmen, jedoch die von ihm gemachte Vorstellung darin ausdrücklich anzuführen.
+§ 71. (1) Bei Aufnahme mündlicher letztwilliger Anordnungen hat der Notar, wenn der letztwillig Verfügende dunkle oder zweideutige Bestimmungen aufnehmen will, welche leicht Anlaß zu einem Rechtsstreite geben könnten, oder welche die von dem letztwillig Verfügenden beabsichtigte Wirkung zu äußern nicht geeignet wären, denselben in angemessener Weise zu belehren.
+(2) Besteht der letztwillig Verfügende dessenungeachtet auf diesen Bestimmungen, so hat der Notar zwar die letztwillige Anordnung aufzunehmen, jedoch die von ihm gemachte Vorstellung darin ausdrücklich anzuführen.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40015722","since":"1947-03-07","amended_by":"BGBl. Nr. 30/1947"} -->
+<!-- {"label":"§ 72","id":"NOR40173224","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
 
-§ 72. Ist der Erblasser blind, taub, stumm oder taubstumm, so müssen auch in diesem Falle die in den §§. 59-61 gegebenen Vorschriften, und wenn wegen der Sprachunkenntniß desselben einer der in den §§. 62-64 bezeichneten Fälle eintritt, auch die dort gegebenen Vorschriften beobachtet werden.
+§ 72. Ist der letztwillig Verfügende blind, taub, stumm oder taubstumm, so müssen auch in diesem Falle die in den §§. 59-61 gegebenen Vorschriften, und wenn wegen der Sprachunkenntniß desselben einer der in den §§. 62-64 bezeichneten Fälle eintritt, auch die dort gegebenen Vorschriften beobachtet werden.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR40015723","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -789,7 +789,7 @@ Kann eine Partei auch ein Handzeichen nicht beifügen, so muss das entgegenstehe
 (5) Die vorstehenden Bestimmungen gelten sinngemäß für die Beglaubigung eines unter Aufsicht des Notars mittels technischer Vorrichtungen hergestellten Ausdrucks aus einer automationsunterstützt geführten Datenbank.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40097904","since":"2008-07-01","amended_by":"BGBl. I Nr. 68/2008"} -->
+<!-- {"label":"§ 78","id":"NOR40190357","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 **Beglaubigung von Uebersetzungen.**
 § 78. (1) Notare oder deren Substituten, die für eine fremde Sprache als allgemein beeideter und gerichtlich zertifizierter Dolmetscher bestellt sind oder die Diplomprüfung für Dolmetscher oder
@@ -1019,12 +1019,12 @@ Dies gilt auch für Handlungsbevollmächtigte der im ersten Satz angeführten ju
 (3) Dritten Personen darf die Einsichtnahme, sowie die Erhebung von einfachen oder beglaubigten Abschriften nur mit Zustimmung derjenigen Interessenten, welche selbst die Einsicht oder Abschriftnahme begehren könnten, außerdem aber dann ertheilt werden, wenn sie ein rechtliches Interesse an der Sache darthun, und zugleich ein Bedenken gegen die Bewilligung nicht besteht. Verweigert der Notar wegen eines solchen Bedenkens die Einsicht oder Abschriftnahme, so kann die Partei die Beschwerde an die Notariatskammer ergreifen.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40072202","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+<!-- {"label":"§ 96","id":"NOR40173225","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 § 96. (1) Von Notariatsakten, die letztwillige Anordnungen enthalten, können Ausfertigungen sowie beglaubigte und einfache Abschriften, von den über letztwillige Anordnungen aufgenommenen Protokollen und den dem Notar übergebenen schriftlichen letztwilligen Anordnungen können Beurkundungen sowie beglaubigte und einfache Abschriften erteilt werden.
 (2) Die im ersten Absatz genannten Ausfertigungen, Beurkundungen und Abschriften dürfen erteilt werden,
-- a) bei Lebzeiten des Erblassers nur an ihn oder an seinen mit einer gemäß § 69 beglaubigten, auf dieses Geschäft lautenden Vollmacht versehenen Machthaber;
-- b) nach dem Tode des Erblassers erst dann, wenn die letztwillige Anordnung durch den Gerichtskommissär übernommen worden ist;
+- a) bei Lebzeiten des letztwillig Verfügenden nur an ihn oder an seinen mit einer gemäß § 69 beglaubigten, auf dieses Geschäft lautenden Vollmacht versehenen Machthaber;
+- b) nach dem Tode des letztwillig Verfügenden erst dann, wenn die letztwillige Anordnung durch den Gerichtskommissär übernommen worden ist;
 der Tag der Übernahme der letztwilligen Anordnung ist auf der Ausfertigung, Beurkundung oder Abschrift anzumerken.
 
 ## § 97
@@ -1199,7 +1199,7 @@ Das Tagebuch und das Kassabuch können auch in Karteiform geführt werden.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 68/2008)
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40094857","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 117","id":"NOR40190358","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 **VII. Hauptstück.**
 **Notariatskandidaten, Notarsubstituten und Notariatssubstituten**
@@ -1220,7 +1220,7 @@ Das Tagebuch und das Kassabuch können auch in Karteiform geführt werden.
 (6) Ein Notariatskandidat kann mit seiner Zustimmung und mit Zustimmung der beteiligten Notare innerhalb desselben Kammersprengels neben dem Notar, bei dem er eingetragen ist, auch bei einem zweiten Notar, im Fall einer Gesellschaft nach den §§ 22 bis 29 bei allen an der Gesellschaft beteiligten Notaren, in praktischer Verwendung stehen. Eine solche Verwendung ist nur zulässig, wenn bei allen beteiligten Notaren eine Ausbildung im Sinn des § 118 gewährleistet ist. Der Notar, bei dem der Notariatskandidat eingetragen ist, hat die Notariatskammer von der zusätzlichen praktischen Verwendung zu verständigen.
 
 ## § 117a
-<!-- {"label":"§ 117a","id":"NOR40156006","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"§ 117a","id":"NOR40180961","since":"2017-01-01","amended_by":"BGBl. I Nr. 39/2016"} -->
 
 § 117a. (1) Die Notariatskammer hat ein Verzeichnis über sämtliche Notariatskandidaten ihres Sprengels zu führen.
 (2) Auf Anzeige des Notars (§ 117 Abs. 2) darf als Notariatskandidat in dieses Verzeichnis nur eingetragen werden, wer nachweist, dass er Staatsangehöriger eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft und von ehrenhaftem Vorleben ist, ein Studium des österreichischen Rechts (§ 6a) abgeschlossen und mindestens fünf Monate bei Gericht oder einer Staatsanwaltschaft in rechtsberuflicher Tätigkeit verbracht hat. Außerdem darf er an dem Tag, mit dem seine erstmalige Eintragung wirksam würde, das 35. Lebensjahr nicht vollendet haben; eine neuerliche Eintragung in ein Verzeichnis nach dem 35. Lebensjahr ist nur zulässig, wenn der Betreffende bereits insgesamt mindestens ein Jahr als Notariatskandidat in einem Verzeichnis eingetragen gewesen ist. Der Nachweis der mindestens fünfmonatigen Gerichtspraxis ist nur bei der erstmaligen Eintragung zu erbringen.
@@ -1629,7 +1629,7 @@ anzugeben. Der registrierende Notar oder Rechtsanwalt hat den Vollmachtgeber, Ve
 (5) Der § 132 gilt sinngemäß.
 
 ## § 141b
-<!-- {"label":"§ 141b","id":"NOR40156013","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"§ 141b","id":"NOR40190359","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 **§. 141b.**
 (1) Der Delegiertentag hat aus seiner Mitte den Präsidenten der Österreichischen Notariatskammer, einen ersten, zweiten und dritten Präsidenten-Stellvertreter sowie einen Kassier zu wählen, die dem Notarenstand angehören müssen. Zwei der drei Präsidenten-Stellvertreter dürfen nicht derselben Kammer angehören wie der Präsident der Österreichischen Notariatskammer. Dem Delegiertentag obliegt auch die Abberufung des Präsidenten der Österreichischen Notariatskammer.
@@ -1714,10 +1714,10 @@ anzugeben. Der registrierende Notar oder Rechtsanwalt hat den Vollmachtgeber, Ve
 (2) Verwahrungsaufträge gelten als für den Übernehmer erteilt. Verwahrnisse, die nicht übernommen werden, sind unverzüglich bei Gericht zu erlegen.
 
 ## § 148
-<!-- {"label":"§ 148","id":"NOR40097929","since":"2008-07-01","amended_by":"BGBl. I Nr. 68/2008"} -->
+<!-- {"label":"§ 148","id":"NOR40173226","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 § 148. (1) Der Übernehmer hat die Vollständigkeit der notariellen Urkunden, Geschäftsregister und Verzeichnisse zu untersuchen. Stellt er fest, dass eine notarielle Urkunde fehlt, so hat er nach § 110b vorzugehen.
-(2) Die Kosten der Vervollständigung hat in jedem Falle der Übergeber oder sein Nachlass zu tragen.
+(2) Die Kosten der Vervollständigung hat in jedem Falle der Übergeber oder seine Verlassenschaft zu tragen.
 
 ## § 153
 <!-- {"label":"§ 153","id":"NOR40015832","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -1809,7 +1809,7 @@ begeht eine Standespflichtverletzung.
 (4) In einfachen Fällen kann sie ohne Bestellung eines Untersuchungskommissärs sogleich eine mündliche Verhandlung anberaumen oder eine Strafverfügung (§ 166) erlassen.
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR40114739","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+<!-- {"label":"§ 162","id":"NOR40190363","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 162. (1) Der Untersuchungskommissär hat alle zur vollständigen Aufklärung des Sachverhaltes erforderlichen Umstände von Amts wegen zu erheben. Zu diesem Zweck kann er insbesondere den Beschuldigten und Zeugen laden und vernehmen, Sachverständige beiziehen sowie Beweisgegenstände in Augenschein nehmen. Die Weigerung des Beschuldigten, einer Ladung Folge zu leisten oder sich zu den Beschuldigungspunkten zu äußern, hat auf das Verfahren keinen Einfluß.
 (2) Der Untersuchungskommissär hat, wenn es dem Untersuchungszweck nicht widerspricht, den Beschuldigten von seinen Erhebungen zeitgerecht im Voraus zu informieren und ihm binnen angemessener Frist Gelegenheit zur Stellungnahme zu geben. Andernfalls ist der Beschuldigte umgehend im Nachhinein zu informieren, sobald es der Erhebungszweck gestattet.
