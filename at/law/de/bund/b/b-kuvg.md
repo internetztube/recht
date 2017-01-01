@@ -318,9 +318,11 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (5) Grundlage für die Bemessung der Beiträge bei Kürzung, teilweisem oder gänzlichem Entfall der Bezüge sowie teilweisem oder gänzlichem Verzicht auf die Bezüge bildet die letzte vor der Herabsetzung der Bezüge bestandene Beitragsgrundlage im Sinne des Abs. 1.
 (6) Die Beitragsgrundlage darf die Höchstbeitragsgrundlage nicht überschreiten. Als monatliche Höchstbeitragsgrundlage gilt das 30fache des nach § 108 Abs. 3 ASVG festgesetzten Betrages. Der sich hienach ergebende Betrag ist kundzumachen. (Anm. 1)
 (7) Ist ein Versicherter in der Krankenversicherung nach diesem Bundesgesetz mehrfach versichert, so ist für die Bemessung der allgemeinen Beiträge jede der jeweils nach den Abs. 1 bis 5 in Frage kommenden Beitragsgrundlagen gesondert und bis zur Höchstbeitragsgrundlage zu berücksichtigen.
-(8) Monatliche Beitragsgrundlage für die in der Krankenversicherung nach § 7a Selbstversicherten ist der Betrag gemäß § 5 Abs. 2 Z 2 ASVG.
+(8) Monatliche Beitragsgrundlage für die in der Krankenversicherung nach § 7a Selbstversicherten ist der Betrag gemäß § 5 Abs. 2 ASVG.
 (__________________
-Anm. 1: ab 1.1.2015 beträgt die Höchstbeitragsgrundlage 4 650,00 € vgl. BGBl. II Nr. 289/2014)
+Anm. 1: ab 1.1.2017 beträgt die Höchstbeitragsgrundlage 4 980,00 €, vgl. BGBl. II Nr. 391/2016
+ab 1.1.2018 beträgt die Höchstbeitragsgrundlage 5 130,00 €, vgl. BGBl. II Nr. 339/2017
+ab 1.1.2019 beträgt die Höchstbeitragsgrundlage 5 220,00 €, vgl. BGBl. II Nr. 329/2018)
 
 ## § 19a
 <!-- {"label":"§ 19a","id":"NOR40066228","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
@@ -334,9 +336,14 @@ Anm. 1: ab 1.1.2015 beträgt die Höchstbeitragsgrundlage 4 650,00 € vgl. BGBl
 <!-- {"label":"§ 20","id":"NOR40174438","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Allgemeine Beiträge**
-§ 20. (1) Als allgemeiner Beitrag sind, sofern sich nicht aus Abs. 2 etwas anderes ergibt, 7,305% der Beitragsgrundlage (§ 19) zu leisten.
+§ 20. (1) Als allgemeiner Beitrag sind, sofern sich nicht aus Abs. 2 etwas anderes ergibt, 7,635% der Beitragsgrundlage (§ 19) zu leisten.
 (2) Versicherte gemäß § 1 Abs. 1 Z 7, 12 und 14 lit. b haben zusätzlich 0,8 % der Beitragsgrundlage (Abs. 1) als Beitrag zu leisten.
-(3) Der monatliche Beitrag für Selbstversicherte nach § 7a beträgt hinsichtlich der Krankenversicherung 16,24 Euro. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2016, der unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachte Betrag.
+(3) Der monatliche Beitrag für Selbstversicherte nach § 7a beträgt hinsichtlich der Krankenversicherung 16,24 Euro (Anm. 1). An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2016, der unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachte Betrag.
+___________________
+(Anm. 1: gemäß BGBl. II Nr. 417/2015 für 2016: 16,63 €
+gemäß BGBl. II Nr. 391/2016 für 2017: 17,03 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 17,52 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 17,87 €)
 
 ## § 20b
 <!-- {"label":"§ 20b","id":"NOR40110470","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
@@ -369,7 +376,7 @@ Anm. 1: ab 1.1.2015 beträgt die Höchstbeitragsgrundlage 4 650,00 € vgl. BGBl
 <!-- {"label":"§ 22","id":"NOR40174442","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Aufteilung der Beitragslast**
-§ 22. (1) Von den nach den §§ 20 Abs. 1 und 21 festgesetzten Beiträgen entfallen auf den Versicherten 4,1% der Beitragsgrundlage und auf den Dienstgeber 3,205% der Beitragsgrundlage; ist die Beitragsgrundlage ein Waisenversorgungsgenuss, so hat der Dienstgeber den Beitrag zur Gänze allein zu tragen.
+§ 22. (1) Von den nach den §§ 20 Abs. 1 und 21 festgesetzten Beiträgen entfallen auf den Versicherten 4,1% der Beitragsgrundlage und auf den Dienstgeber 3,535% der Beitragsgrundlage; ist die Beitragsgrundlage ein Waisenversorgungsgenuss, so hat der Dienstgeber den Beitrag zur Gänze allein zu tragen.
 (2) In den Fällen des § 7 Abs. 2 Z. 1 und 3 sind die Beiträge zur Gänze vom Versicherten, in den Fällen des § 7 Abs. 2 Z. 2 zur Gänze vom Dienstgeber zu tragen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 101/2007)
 (4) Bei Kürzung oder teilweisem oder gänzlichem Entfall der Bezüge – mit Ausnahme einer Verminderung der Bezüge auf Grund einer Herabsetzung der Dienstzeit (Teilzeitbeschäftigung) – hat der Dienstgeber den Beitrag, der auf den Unterschiedsbetrag zwischen dem Bezug des Versicherten und der letzten unmittelbar vor der Herabsetzung der Bezüge bestandenen Beitragsgrundlage (§ 19 Abs. 5) entfällt, zur Gänze allein zu tragen. Dies gilt auch bei teilweisem oder gänzlichem Verzicht auf die Bezüge.
