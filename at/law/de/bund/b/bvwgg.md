@@ -24,7 +24,7 @@ language_status: "official"
 (2) Das Bundesverwaltungsgericht hat Außenstellen in Graz, Innsbruck und Linz.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40146337","since":"2014-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40189054","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 **Zusammensetzung des Bundesverwaltungsgerichtes und Ernennung der Mitglieder**
 § 2. (1) Das Bundesverwaltungsgericht besteht aus folgenden Mitgliedern:
@@ -34,18 +34,22 @@ language_status: "official"
 (2) Der Präsident, der Vizepräsident und die sonstigen Mitglieder werden vom Bundespräsidenten auf Vorschlag der Bundesregierung ernannt.
 (3) Vor der Erstattung von Vorschlägen für die Stellen des Präsidenten und des Vizepräsidenten sind die Bewerber von einer Kommission bestehend aus einem Vertreter des Bundeskanzlers, einem weiteren Vertreter eines Bundesministeriums, zwei Vertretern der Wissenschaft mit akademischer Lehrbefugnis eines rechtswissenschaftlichen Faches an einer Universität sowie den Präsidenten des Verfassungsgerichtshofes, des Verwaltungsgerichtshofes und des Obersten Gerichtshofes oder einer von diesen jeweils beauftragten Person zu einer Anhörung einzuladen. Die Kommission hat der Bundesregierung mindestens drei Bewerber zur Vorschlagserstattung zu empfehlen.
 (4) Vor der Erstattung von Vorschlägen für die Stellen der sonstigen Mitglieder hat die Bundesregierung Dreiervorschläge des Personalsenates einzuholen.
+(5) Der Personalsenat hat die Besetzungsvorschläge an das Bundeskanzleramt weiterzuleiten. Unverzüglich nach Einlangen der Besetzungsvorschläge beim Bundeskanzleramt sind auf der Internethomepage des Bundesverwaltungsgerichtes zu veröffentlichen:
+- 1. geschlechterweise aufgeschlüsselt die Anzahl der für die Ausübung der ausgeschriebenen Funktion oder die Erfüllung der Aufgaben des ausgeschriebenen Arbeitsplatzes als geeignet angesehenen Bewerberinnen und Bewerber und
+- 2. die Namen der Mitglieder des Personalsenates, die an diesem Besetzungsvorschlag mitgewirkt haben.
+Die §§ 31 Abs. 1 und Abs. 2 letzter Satz, 32 Abs. 5 und 6, 32a Abs. 1 erster Satz, 32b, 33 Abs. 2 erster Satz, Abs. 4 und Abs. 5 und 35 des Richter- und Staatsanwaltschaftsdienstgesetzes – RStDG, BGBl. Nr. 305/1961, gelten sinngemäß.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40146338","since":"2014-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40189055","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 **2. Abschnitt**
 **Organe des Bundesverwaltungsgerichtes**
 **Präsident**
-§ 3. (1) Der Präsident leitet das Bundesverwaltungsgericht, übt die Dienstaufsicht über das gesamte Personal aus und führt die Justizverwaltungsgeschäfte für das Bundesverwaltungsgericht, soweit diese nicht auf Grund dieses Bundesgesetzes durch andere Organe zu erledigen sind. Insbesondere nimmt er auch die dienstbehördlichen Aufgaben und die Aufgaben der inneren Revision (§ 78a des Gerichtsorganisationsgesetzes – GOG, RGBl. Nr. 217/1896) wahr. Dem Präsidenten obliegt es auch, bei voller Wahrung der richterlichen Unabhängigkeit auf eine möglichst einheitliche Rechtsprechung Bedacht zu nehmen.
+§ 3. (1) Der Präsident leitet das Bundesverwaltungsgericht, übt die Dienstaufsicht über das gesamte Personal aus und führt die Justizverwaltungsgeschäfte für das Bundesverwaltungsgericht, soweit diese nicht auf Grund dieses oder anderer Bundesgesetze durch andere Organe zu erledigen sind. Insbesondere nimmt er auch die dienstbehördlichen Aufgaben und die Aufgaben der inneren Revision (§ 78a des Gerichtsorganisationsgesetzes – GOG, RGBl. Nr. 217/1896) wahr. Dem Präsidenten obliegt es auch, bei voller Wahrung der richterlichen Unabhängigkeit auf eine möglichst einheitliche Rechtsprechung Bedacht zu nehmen.
 (2) Der Präsident wird bei seinen Aufgaben nach Maßgabe der von ihm zu erlassenden Geschäftseinteilung für Justizverwaltungssachen vom Vizepräsidenten, von den Kammervorsitzenden und erforderlichenfalls von sonstigen Mitgliedern des Bundesverwaltungsgerichtes unterstützt und vertreten. Eine Einbeziehung bedarf – außer im Fall des Vizepräsidenten und der Kammervorsitzenden – der Zustimmung des betreffenden sonstigen Mitgliedes und kann vom Präsidenten jederzeit widerrufen werden. Bei der Besorgung der ihnen übertragenen Aufgaben sind die sonstigen Mitglieder an die Weisungen des Präsidenten gebunden.
 (3) Ist der Präsident verhindert, so wird er vom Vizepräsidenten, wenn auch dieser verhindert ist, von dem nach der Geschäftseinteilung für Justizverwaltungssachen hiezu berufenen Kammervorsitzenden oder sonstigen Mitglied in seinem gesamten Wirkungsbereich vertreten. Dies gilt auch dann, wenn die Stelle des Präsidenten oder des Vizepräsidenten nicht besetzt ist.
 (4) Der Präsident und der Vizepräsident können neben ihren Justizverwaltungsaufgaben auch in der Rechtsprechung tätig sein, soweit die Besorgung ihrer Justizverwaltungsaufgaben dadurch nicht beeinträchtigt wird.
-(5) Die §§ 1 bis 14 GOG sind sinngemäß anzuwenden.
+(5) Die §§ 1 bis 14 und 16 GOG gelten sinngemäß mit der Maßgabe, dass die darin vorgesehenen Befugnisse der Gerichtspräsidenten bzw. der Dienststellenleitung dem Präsidenten zukommen, und dass die Hausordnung durch Auflage zur öffentlichen Einsicht im Amtsgebäude und Bereitstellung im Internet kundzumachen ist.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40146339","since":"2014-01-01"} -->
@@ -123,12 +127,12 @@ language_status: "official"
 (2) Im Übrigen sind auf die Zusammensetzung, die Wahl und die Geschäftsführung des Geschäftsverteilungsausschusses die Bestimmungen des RStDG über die Personalsenate sinngemäß anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40146347","since":"2014-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40189056","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 **Fachkundige Laienrichter**
 § 12. (1) Das Amt als fachkundiger Laienrichter ist ein Ehrenamt. Niemand ist zur Annahme eines solchen Amtes verpflichtet.
 (2) Fachkundige Laienrichter müssen österreichische Staatsbürger und voll handlungsfähig sein. Sie dürfen nicht wegen einer vorsätzlich begangenen strafbaren Handlung rechtskräftig verurteilt worden sein, außer die Strafe ist getilgt oder die Voraussetzungen des § 6 des Tilgungsgesetzes 1972, BGBl. Nr. 68/1972, liegen vor. § 208 Abs. 1 RStDG gilt sinngemäß.
-(3) Die fachkundigen Laienrichter sind vom Bundeskanzler jeweils für die Dauer von sechs Jahren zu bestellen. Sie sind vor Antritt ihres Amtes vom Präsidenten zu beeiden. Das Amt beginnt mit der Angelobung. Eine Wiederbestellung ist zulässig.
+(3) Die fachkundigen Laienrichter sind vom Bundeskanzler jeweils für die Dauer von sechs Jahren zu bestellen. Sie sind vor Antritt ihres Amtes vom Präsidenten zu beeiden. Die fachkundigen Laienrichter können auch von den Leitern der Außenstellen oder den Kammervorsitzenden beeidet werden, sofern ihnen diese Aufgabe vom Präsidenten übertragen wurde. Das Amt beginnt mit der Angelobung. Eine Wiederbestellung ist zulässig.
 (4) Für jeden fachkundigen Laienrichter ist in gleicher Weise und unter den gleichen Voraussetzungen mindestens ein Ersatzrichter zu bestellen. Der Ersatzrichter hat den fachkundigen Laienrichter im Fall von dessen Verhinderung zu vertreten.
 (5) Das Amt als fachkundiger Laienrichter oder Ersatzrichter endet
 - 1. mit Ablauf der Bestelldauer, wenn aber die Bestellung des nachfolgenden fachkundigen Laienrichters oder Ersatzrichters nach diesem Zeitpunkt erfolgt, mit dem Amtsantritt des nachfolgenden fachkundigen Laienrichters oder Ersatzrichters, und wenn aber der fachkundige Laienrichter oder Ersatzrichter an einer öffentlichen mündlichen Verhandlung im Verfahren teilgenommen hat, erst mit Beendigung dieses Verfahrens,
@@ -232,7 +236,7 @@ Die Geschäftsverteilungsübersicht ist durch Aushang an der Amtstafel zur öffe
 § 20. Erkenntnisse und Beschlüsse, die nicht bloß verfahrensleitend sind, sind in anonymisierter Form im Rechtsinformationssystem des Bundes (RIS) zu veröffentlichen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40182026","since":"2016-07-01","amended_by":"BGBl. I Nr. 50/2016"} -->
+<!-- {"label":"§ 21","id":"NOR40189057","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 **4. Abschnitt**
 **Elektronischer Rechtsverkehr**
@@ -247,7 +251,7 @@ Die Geschäftsverteilungsübersicht ist durch Aushang an der Amtstafel zur öffe
 (6) Nach Maßgabe der technischen Möglichkeiten sind Rechtsanwälte sowie Steuerberater und Wirtschaftsprüfer zur Teilnahme am elektronischen Rechtsverkehr verpflichtet. Ein Verstoß gegen diese Vorschrift wird wie ein Formmangel behandelt, der zu verbessern ist.
 (7) Schriftsätze, die im Wege des elektronischen Rechtsverkehrs eingebracht werden, gelten als bei einer Bundesbehörde oder beim Bundesverwaltungsgericht eingebracht, wenn ihre Daten zur Gänze bei der Bundesrechenzentrum GmbH eingelangt sind. Ist vorgesehen, dass die Schriftsätze über eine Übermittlungsstelle zu leiten sind (Abs. 3), und sind sie auf diesem Weg bei der Bundesrechenzentrum GmbH tatsächlich zur Gänze eingelangt, so gelten sie als bei der Bundesbehörde oder beim Bundesverwaltungsgericht mit demjenigen Zeitpunkt eingebracht, an dem die Übermittlungsstelle dem Einbringer rückgemeldet hat, dass sie die Daten des Schriftsatzes zur Weiterleitung an die Bundesrechenzentrum GmbH übernommen hat.
 (8) Als Zustellungszeitpunkt elektronisch übermittelter Ausfertigungen von Erledigungen des Bundesverwaltungsgerichtes und Eingaben (Abs. 1) gilt jeweils der auf das Einlangen in den elektronischen Verfügungsbereich des Empfängers folgende Werktag, wobei Samstage nicht als Werktage gelten.
-(9) Im Übrigen sind die §§ 89a bis 89g des Gerichtsorganisationsgesetzes – GOG, RGBl. Nr. 217/1896, sinngemäß anzuwenden.
+(9) Im Übrigen sind die §§ 89a bis 89g und 89o des Gerichtsorganisationsgesetzes – GOG, RGBl. Nr. 217/1896, sinngemäß anzuwenden.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40146357","since":"2014-01-01"} -->
@@ -269,10 +273,10 @@ Die Geschäftsverteilungsübersicht ist durch Aushang an der Amtstafel zur öffe
 § 23. Die Einzelrichter und Vorsitzenden der Senate haben dem Präsidenten vierteljährlich über die Anzahl der in den letzten drei Monaten erledigten Rechtssachen und die Art der in diesen Rechtssachen getroffenen Erledigung zu berichten und nach Ablauf eines jeden Kalenderjahres alle am 1. Jänner anhängigen Rechtssachen auszuweisen (Geschäftsausweis). Im Einzelfall haben sie dem Präsidenten auf begründetes Ersuchen gesondert zu berichten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40146359","since":"2014-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR40189058","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 **Tätigkeitsbericht**
-§ 24. Das Bundesverwaltungsgericht hat für jedes Kalenderjahr einen Bericht über seine Tätigkeit und die dabei gesammelten Erfahrungen zu verfassen. Der Präsident hat den Entwurf eines Tätigkeitsberichts der Vollversammlung zur Beschlussfassung vorzulegen. Der von der Vollversammlung beschlossene Tätigkeitsbericht ist vom Präsidenten dem Bundeskanzler vorzulegen. Aus Anlass der Vorlage des Tätigkeitsberichtes hat der Präsident dem Bundeskanzler auch über den Bereich der Justizverwaltung zu berichten.
+§ 24. Das Bundesverwaltungsgericht hat für jedes Geschäftsverteilungsjahr einen Bericht über seine Tätigkeit und die dabei gesammelten Erfahrungen zu verfassen. Der Präsident hat den Entwurf eines Tätigkeitsberichts der Vollversammlung zur Beschlussfassung vorzulegen. Der von der Vollversammlung beschlossene Tätigkeitsbericht ist vom Präsidenten dem Bundeskanzler vorzulegen. Aus Anlass der Vorlage des Tätigkeitsberichtes hat der Präsident dem Bundeskanzler auch über den Bereich der Justizverwaltung zu berichten.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40146360","since":"2014-01-01"} -->
