@@ -35,7 +35,7 @@ umfasst den im Folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
 - 9. Arbeitsmarktservice Wien in Wien für das Bundesland Wien.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40167526","since":"2015-01-01","amended_by":"BGBl. II Nr. 365/2014"} -->
+<!-- {"label":"§ 3","id":"NOR40188888","since":"2017-01-01","amended_by":"BGBl. II Nr. 412/2016"} -->
 
 § 3. Die regionalen Geschäftsstellen (RGS) des Arbeitsmarktservice sind für folgende Bereiche zuständig:
 - 1. im Bereich der LGS Burgenland
@@ -58,7 +58,7 @@ umfasst den im Folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
 - 3. im Bereich der LGS Niederösterreich:
   - a) Arbeitsmarktservice Amstetten in Amstetten für die Gemeinden Amstetten, Ardagger, Aschbach Markt, Behamberg, Ennsdorf, Ernsthofen, Euratsfeld, Ferschnitz, Haag, Haidershofen, Neuhofen an der Ybbs, Neustadtl an der Donau, Oed-Oehling, Sankt Georgen am Ybbsfelde, Sankt Pantaleon-Erla, Sankt Peter in der Au, Sankt Valentin, Seitenstetten, Strengberg, Viehdorf, Wallsee-Sindelburg, Weistrach, Winklarn, Wolfsbach, Zeillern
   - b) Arbeitsmarktservice Baden in Baden für den Verwaltungsbezirk Baden
-  - c) Arbeitsmarktservice Bruck an der Leitha in Bruck an der Leitha für den Verwaltungsbezirk Bruck an der Leitha und die Gemeinde Bruckneudorf des Bundeslandes Burgenland
+  - c) Arbeitsmarktservice Bruck an der Leitha in Bruck an der Leitha für den Verwaltungsbezirk Bruck an der Leitha mit Ausnahme des Gerichtsbezirkes Schwechat und für die Gemeinde Bruckneudorf des Bundeslandes Burgenland
   - d) Arbeitsmarktservice Gänserndorf in Gänserndorf für den Verwaltungsbezirk Gänserndorf
   - e) Arbeitsmarktservice Gmünd in Gmünd für den Verwaltungsbezirk Gmünd
   - f) Arbeitsmarktservice Hollabrunn in Hollabrunn für den Verwaltungsbezirk Hollabrunn
@@ -67,13 +67,13 @@ umfasst den im Folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
   - i) Arbeitsmarktservice Krems in Krems an der Donau für die Stadt Krems an der Donau und den Verwaltungsbezirk Krems
   - j) Arbeitsmarktservice Lilienfeld in Lilienfeld für den Verwaltungsbezirk Lilienfeld
   - k) Arbeitsmarktservice Melk in Melk für den Verwaltungsbezirk Melk
-  - l) Arbeitsmarktservice Mistelbach in Mistelbach für den Verwaltungsbezirk Mistelbach und die Gemeinde Gerasdorf bei Wien
+  - l) Arbeitsmarktservice Mistelbach in Mistelbach für den Verwaltungsbezirk Mistelbach
   - m) Arbeitsmarktservice Mödling in Mödling für den Verwaltungsbezirk Mödling
   - n) Arbeitsmarktservice Neunkirchen in Neunkirchen für den Verwaltungsbezirk Neunkirchen
   - o) Arbeitsmarktservice St. Pölten in St. Pölten für die Stadt St. Pölten und den Verwaltungsbezirk St. Pölten
   - p) Arbeitsmarktservice Scheibbs in Scheibbs für den Verwaltungsbezirk Scheibbs
   - q) Arbeitsmarktservice Schwechat in Schwechat für den Gerichtsbezirk Schwechat
-  - r) Arbeitsmarktservice Tulln in Tulln für den Verwaltungsbezirk Tulln und die Gemeinden Gablitz, Klosterneuburg, Mauerbach, Pressbaum, Purkersdorf, Tullnerbach, Wolfsgraben
+  - r) Arbeitsmarktservice Tulln in Tulln für den Verwaltungsbezirk Tulln
   - s) Arbeitsmarktservice Waidhofen an der Thaya in Waidhofen an der Thaya für den Verwaltungsbezirk Waidhofen an der Thaya
   - t) Arbeitsmarktservice Waidhofen an der Ybbs in Waidhofen an der Ybbs für die Gemeinden Allhartsberg, Biberbach, Ertl, Hollenstein an der Ybbs, Kematen an der Ybbs, Opponitz, Sankt Georgen am Reith, Sonntagberg, Ybbsitz und Waidhofen an der Ybbs
   - u) Arbeitsmarktservice Wiener Neustadt in Wiener Neustadt für die Stadt Wiener Neustadt und den Verwaltungsbezirk Wiener Neustadt
