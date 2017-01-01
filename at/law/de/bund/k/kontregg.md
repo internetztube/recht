@@ -25,7 +25,7 @@ language_status: "official"
 - 3. Zweigstellen von Wertpapierfirmen gemäß § 12 des Wertpapieraufsichtsgesetzes 2007 – WAG, BGBl. I Nr. 60/2007, die berechtigt sind, im Inland Nebendienstleistungen gemäß Nr. 1 des Abschnitts B des Anhangs I der Richtlinie 2004/39/EG, über Märkte für Finanzinstrumente, zur Änderung der Richtlinien 85/611/EWG und 93/6/EWG und der Richtlinie 2000/12/EG und zur Aufhebung der Richtlinie 93/22/EWG, ABl. Nr. L 145 vom 30.04.2004 S. 1, zuletzt geändert durch die Richtlinie 2010/78/EU, ABl. Nr. L 331 vom 15.12.2010 S. 120, in der Fassung der Berichtigung ABl. Nr. L 54 vom 22.02.2014 S. 23, zu erbringen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40185976","since":"2016-08-02","amended_by":"BGBl. I Nr. 77/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40190037","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Inhalt des Kontenregisters**
 § 2. (1) In das Kontenregister sind folgende Daten betreffend die in § 1 Abs. 1 angeführten Konten und Depots aufzunehmen:
@@ -35,7 +35,7 @@ language_status: "official"
 - 4. die Kontonummer bzw. Depotnummer,
 - 5. der Tag der Eröffnung und der Auflösung des Kontos bzw. des Depots,
 - 6. die Bezeichnung des konto- bzw. depotführenden Kreditinstitutes.
-(2) Bei Sparurkunden im Sinne des § 31 Abs. 3 BWG ist der identifizierte Kunde als Kontoinhaber zu melden. Sparkonten gemäß § 40 Abs. 7 BWG und Depots gemäß § 40 Abs. 5 BWG sind dann zu melden, wenn eine Identitätsfeststellung des Kunden im Sinn des § 40 erfolgt ist.
+(2) Bei Sparurkunden im Sinne des § 31 Abs. 3 BWG ist der identifizierte Kunde als Kontoinhaber zu melden. Sparkonten gemäß § 7 Abs. 10 Finanzmarkt-Geldwäschegesetz – FM-GwG, BGBl. I Nr. 118/2016, und Depots gemäß § 7 Abs. 8 FM-GwG sind dann zu melden, wenn eine Identitätsfeststellung des Kunden gemäß den Bestimmungen des FM-GwG erfolgt ist.
 (3) Für Zwecke der Abgabenerhebung und im Zusammenhang mit dem Abgleich der Grunddatenverwaltung der Finanzverwaltung mit den im Kontenregister gespeicherten Daten sind die Abgabenbehörden berechtigt, auf automationsgestütztem Weg in das automationsgestützt geführte Ergänzungsregister für sonstige Betroffene (§ 6 Abs. 4 E-GovG) Einsicht zu nehmen.
 (4) Sofern bei natürlichen Personen das bPK SA übermittelt wurde, dürfen im Kontenregister auch folgende Daten gespeichert werden, und zwar Vorname, Zuname, Geburtsdatum, Geschlecht, Adresse und Ansässigkeitsstaat.
 (5) Sofern bei Rechtsträgern die Stammzahl des Unternehmens oder ein Ordnungsbegriff, mit dem diese Stammzahl ermittelt werden kann, übermittelt wurde, dürfen im Kontenregister auch folgende Daten gespeichert werden, und zwar Name, Adresse, Ansässigkeitsstaat sowie Ordnungsbegriffe für die Entität: Kennziffer des Unternehmensregisters (KUR), Firmenbuchnummer, Vereinsregisterzahl, Ordnungsnummer im Ergänzungsregister für sonstige Betroffene, Global Location Number (GLN).
