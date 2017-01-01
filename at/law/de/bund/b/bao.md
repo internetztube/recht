@@ -2175,7 +2175,7 @@ so ist der angefochtene Bescheid nach jeder Richtung abzuändern, aufzuheben ode
 (4) § 281 gilt sinngemäß für Beschwerdevorentscheidungen; § 281 Abs. 2 allerdings nur, soweit sich aus der in § 278 Abs. 3 oder in § 279 Abs. 3 angeordneten Bindung nicht anderes ergibt.
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR40166804","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 264","id":"NOR40189978","since":"2017-01-01","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **10. Vorlageantrag**
 § 264. (1) Gegen eine Beschwerdevorentscheidung kann innerhalb eines Monats ab Bekanntgabe (§ 97) der Antrag auf Entscheidung über die Bescheidbeschwerde durch das Verwaltungsgericht gestellt werden (Vorlageantrag). Der Vorlageantrag hat die Bezeichnung der Beschwerdevorentscheidung zu enthalten.
@@ -2191,6 +2191,8 @@ so ist der angefochtene Bescheid nach jeder Richtung abzuändern, aufzuheben ode
 - e) § 260 Abs. 1 (Unzulässigkeit, nicht fristgerechte Einbringung),
 - f) § 274 Abs. 3 Z 1 und 2 sowie Abs. 5 (Unterbleiben einer mündlichen Verhandlung).
 (5) Die Zurückweisung nicht zulässiger oder nicht fristgerecht eingebrachter Vorlageanträge obliegt dem Verwaltungsgericht.
+(6) Erfolgt die Vorlage der Bescheidbeschwerde an das Verwaltungsgericht nicht innerhalb von zwei Monaten ab Einbringung des Vorlageantrages bzw. in den Fällen des § 262 Abs. 3 und 4 (Unterbleiben einer Beschwerdevorentscheidung) ab Einbringung der Bescheidbeschwerde, so kann die Partei (§ 78) beim Verwaltungsgericht eine Vorlageerinnerung einbringen. Diese wirkt wie eine Vorlage der Beschwerde. Sie hat die Bezeichnung des angefochtenen Bescheides, der Beschwerdevorentscheidung und des Vorlageantrages zu enthalten.
+(7) Durch die Aufhebung einer Beschwerdevorentscheidung scheidet der Vorlageantrag aus dem Rechtsbestand aus.
 
 ## § 265
 <!-- {"label":"§ 265","id":"NOR40145100","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -2251,7 +2253,7 @@ so ist der angefochtene Bescheid nach jeder Richtung abzuändern, aufzuheben ode
 (3) Von der Abgabenbehörde erlassene Aussetzungsbescheide verlieren ihre Wirksamkeit, sobald die Partei (§ 78) die Fortsetzung des Beschwerdeverfahrens beantragt.
 
 ## § 272
-<!-- {"label":"§ 272","id":"NOR40161290","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 272","id":"NOR40189979","since":"2017-01-01","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **17. Verfahren**
 § 272. (1) Sind für die Erledigung von Beschwerden durch Bundesgesetz oder durch Landesgesetz Senate vorgesehen, so richtet sich das Verfahren, soweit gesetzlich nicht anderes angeordnet ist, nach den folgenden Bestimmungen.
@@ -2263,7 +2265,7 @@ so ist der angefochtene Bescheid nach jeder Richtung abzuändern, aufzuheben ode
   - d) wenn ein Bescheid gemäß § 253 an die Stelle eines mit Bescheidbeschwerde angefochtenen Bescheides tritt, innerhalb eines Monats nach Bekanntgabe (§ 97) des späteren Bescheides oder
 - 2. wenn dies der Einzelrichter verlangt.
 (3) Ein Verlangen nach Abs. 2 Z 2 ist zulässig, wenn der Entscheidung grundsätzliche Bedeutung zukommt, insbesondere weil der Bescheid von der Rechtsprechung des Verwaltungsgerichts abweicht, eine solche Rechtsprechung fehlt, die zu lösende Rechtsfrage in der bisherigen Rechtsprechung nicht einheitlich beantwortet wird oder wenn ein Antrag des Verwaltungsgerichtes beim Verfassungsgerichtshof wegen Gesetzwidrigkeit von Verordnungen oder wegen Verfassungswidrigkeit von Gesetzen gestellt werden soll oder bei Annahme einer Verdrängung nationalen Rechts durch Unionsrecht. Ein solches Verlangen ist weiters zulässig, wenn die Verbindung von Beschwerden, über die der Senat zu entscheiden hat, mit Beschwerden, über die ansonsten der Einzelrichter zu entscheiden hätte, zu einem gemeinsamen Verfahren insbesondere zur Vereinfachung und Beschleunigung des Verfahrens zweckmäßig ist. Das Verlangen ist zu begründen; es kann bis zur Bekanntgabe (§ 97) der Entscheidung über die Beschwerde gestellt werden.
-(4) Obliegt die Entscheidung über Beschwerden dem Senat, so können die dem Verwaltungsgericht gemäß § 269 eingeräumten Rechte zunächst vom Berichterstatter ausgeübt werden. Diesem obliegen auch zunächst die Erlassung von Mängelbehebungsaufträgen (§ 85 Abs. 2), von Aufträgen gemäß § 86a Abs. 1 und von Gegenstandsloserklärungen (§ 256 Abs. 3) sowie die Verfügung der Aussetzung der Entscheidung gemäß § 271 Abs. 1.
+(4) Obliegt die Entscheidung über Beschwerden dem Senat, so können die dem Verwaltungsgericht gemäß § 269 eingeräumten Rechte zunächst vom Berichterstatter ausgeübt werden. Diesem obliegen auch zunächst die Erlassung von Mängelbehebungsaufträgen (§ 85 Abs. 2) und von Aufträgen gemäß § 86a Abs. 1 sowie Zurückweisungen (§ 260), Zurücknahmeerklärungen (§ 85 Abs. 2, § 86a Abs. 1), Gegenstandsloserklärungen (§ 256 Abs. 3, § 261), Verfügungen der Aussetzung der Entscheidung (§ 271 Abs. 1) und Beschlüsse gemäß § 300 Abs. 1 lit. b.
 (5) Berichtigungen (§ 293, § 293a und § 293b) und Aufhebungen zur Klaglosstellung (§ 289) der vom Einzelrichter erlassenen Erkenntnisse und Beschlüsse obliegen dem Einzelrichter, wenn jedoch der Senat entschieden hat, dem Senat.
 
 ## § 273
@@ -2339,15 +2341,16 @@ so kann das Verwaltungsgericht mit Beschluss die Beschwerde durch Aufhebung des 
 (3) Im Verfahren betreffend Bescheide, die Erkenntnisse (Abs. 1) abändern, aufheben oder ersetzen, sind die Abgabenbehörden an die für das Erkenntnis maßgebliche, dort dargelegte Rechtsanschauung gebunden. Dies gilt auch dann, wenn das Erkenntnis einen kürzeren Zeitraum als der spätere Bescheid umfasst.
 
 ## § 280
-<!-- {"label":"§ 280","id":"NOR40161292","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 280","id":"NOR40189980","since":"2017-01-01","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 § 280. (1) Ausfertigungen von Erkenntnissen und Beschlüssen der Verwaltungsgerichte haben zu enthalten:
 - a) den Namen des Richters,
 - b) die Namen der Parteien des Beschwerdeverfahrens und ihrer Vertreter,
 - c) die Bezeichnung des angefochtenen Bescheides,
 - d) den Spruch, einschließlich der Entscheidung, ob eine Revision beim Verwaltungsgerichtshof nach Art. 133 Abs. 4 B-VG zulässig ist,
-- e) die Begründung.
-(2) Ausfertigungen von Erkenntnissen und Beschlüssen der Senate haben überdies die Namen der Senatsmitglieder und des etwa beigezogenen Schriftführers zu enthalten. Sie sind vom Senatsvorsitzenden zu unterfertigen.
+- e) die Begründung,
+- f) im Verfahren eines Senates die Unterschrift des Senatsvorsitzenden, in den übrigen Fällen die Unterschrift des Einzelrichters.
+(2) Ausfertigungen von Erkenntnissen und Beschlüssen der Senate haben überdies die Namen der Senatsmitglieder und des etwa beigezogenen Schriftführers zu enthalten.
 (3) Erkenntnisse sind im Namen der Republik zu verkünden und auszufertigen
 (4) Ausfertigungen von Erkenntnissen und Beschlüssen haben eine Belehrung über die Möglichkeit der Erhebung einer Beschwerde an den Verfassungsgerichtshof und einer ordentlichen oder außerordentlichen Revision an den Verwaltungsgerichtshof zu enthalten. Das Verwaltungsgericht hat ferner hinzuweisen:
 - a) auf die bei der Einbringung einer solchen Beschwerde bzw. Revision einzuhaltenden Fristen;
@@ -2368,7 +2371,7 @@ so kann das Verwaltungsgericht mit Beschluss die Beschwerde durch Aufhebung des 
 § 282. Die Abgabenbehörden sind verpflichtet, in dem betreffenden Fall mit den ihnen zu Gebote stehenden rechtlichen Mitteln unverzüglich den der Rechtsanschauung des Verwaltungsgerichtes entsprechenden Rechtszustand herzustellen.
 
 ## § 283
-<!-- {"label":"§ 283","id":"NOR40189977","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
+<!-- {"label":"§ 283","id":"NOR40189981","since":"2017-01-01","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **20. Maßnahmenbeschwerde**
 § 283. (1) Gegen die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt durch Abgabenbehörden kann wegen Rechtswidrigkeit Beschwerde (Maßnahmenbeschwerde) erheben, wer durch sie in seinen Rechten verletzt zu sein behauptet.
@@ -2468,10 +2471,44 @@ so kann das Verwaltungsgericht mit Beschluss die Beschwerde durch Aufhebung des 
 (3) Erachtet das Verwaltungsgericht die noch nicht ergangene Vorabentscheidung für ihre Entscheidung in der Sache nicht mehr für erforderlich, so hat sie ihren Antrag unverzüglich zurückzuziehen. Hievon sind die Parteien in Kenntnis zu setzen.
 
 ## § 291
-<!-- {"label":"§ 291","id":"NOR40145125","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 291","id":"NOR40189982","since":"2017-01-01","amended_by":"BGBl. I Nr. 117/2016"} -->
 
-§ 291. (1) Soweit die Bundes- oder Landesgesetze nicht anderes vorsehen, ist das Verwaltungsgericht verpflichtet, über Anträge der Parteien und über Beschwerden ohne unnötigen Aufschub, spätestens aber sechs Monate nach deren Einlangen zu entscheiden. Im Verfahren über Bescheidbeschwerden beginnt die Entscheidungsfrist mit der Vorlage der Beschwerde (§ 265). In den Fällen des § 284 Abs. 5 beginnt die Entscheidungsfrist mit Ablauf der vom Verwaltungsgericht gesetzten Frist.
+**26. Entscheidungspflicht**
+§ 291. (1) Soweit die Bundes- oder Landesgesetze nicht anderes vorsehen, ist das Verwaltungsgericht verpflichtet, über Anträge der Parteien und über Beschwerden ohne unnötigen Aufschub, spätestens aber sechs Monate nach deren Einlangen zu entscheiden. Im Verfahren über Bescheidbeschwerden beginnt die Entscheidungsfrist mit der Vorlage der Beschwerde (§ 265) oder nach Einbringung einer Vorlageerinnerung (§ 264 Abs. 6). In den Fällen des § 284 Abs. 5 beginnt die Entscheidungsfrist mit Ablauf der vom Verwaltungsgericht gesetzten Frist.
 (2) Die Zeit eines Verfahrens vor dem Verfassungsgerichtshof gemäß Art. 139, 139a, 140 und 140a B-VG oder eines Vorabentscheidungsverfahrens vor dem Gerichtshof der Europäischen Union ist in die Entscheidungsfrist nach Abs. 1 nicht einzurechnen.
+
+## § 292
+<!-- {"label":"§ 292","id":"NOR40189985","since":"2017-01-01","amended_by":"BGBl. I Nr. 117/2016"} -->
+
+**27. Verfahrenshilfe**
+§ 292. (1) Auf Antrag einer Partei (§ 78) ist, wenn zu entscheidende Rechtsfragen besondere Schwierigkeiten rechtlicher Art aufweisen, ihr für das Beschwerdeverfahren Verfahrenshilfe vom Verwaltungsgericht insoweit zu bewilligen,
+- 1. als die Partei außerstande ist, die Kosten der Führung des Verfahrens ohne Beeinträchtigung des notwendigen Unterhalts zu bestreiten und
+- 2. als die beabsichtigte Rechtsverfolgung oder Rechtsverteidigung nicht als offenbar mutwillig oder aussichtslos erscheint.
+(2) Als notwendiger Unterhalt ist derjenige Unterhalt anzusehen, den die Partei für sich und ihre Familie, für deren Unterhalt sie zu sorgen hat, zu einer einfachen Lebensführung benötigt.
+(3) Einer juristischen Person oder einer Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit ist die Verfahrenshilfe insoweit zu bewilligen,
+- 1. als die zur Führung des Verfahrens erforderlichen Mittel weder von ihr noch von den an der Führung des Verfahrens wirtschaftlich Beteiligten aufgebracht werden können und
+- 2. als die beabsichtigte Rechtsverfolgung oder Rechtsverteidigung nicht als offenbar mutwillig oder aussichtslos erscheint.
+(4) Ein wirtschaftlich Beteiligter (Abs. 3 Z 1) ist eine Person, auf deren Vermögenssphäre sich der Ausgang des Beschwerdeverfahrens nicht ganz unerheblich auswirkt und bei der es – auch aus diesem Grund – als zumutbar angesehen werden kann, von dieser Person eine Finanzierung der Verfahrenskosten zu verlangen.
+(5) Offenbar aussichtslos ist eine Beschwerde insbesondere bei Unschlüssigkeit des Begehrens oder bei unbehebbarem Beweisnotstand. Bei einer nicht ganz entfernten Möglichkeit des Erfolges liegt keine Aussichtslosigkeit vor. Mutwillig ist eine Beschwerde dann, wenn sich die Partei der Unrichtigkeit ihres Standpunktes bewusst ist oder bewusst sein muss.
+(6) Der Antrag auf Bewilligung der Verfahrenshilfe ist bis zur Vorlage der Bescheidbeschwerde bei der Abgabenbehörde, ab Vorlage der Beschwerde beim Verwaltungsgericht einzubringen. Wird der Antrag vor Ablauf der Frist zur Einbringung einer Bescheidbeschwerde beim Verwaltungsgericht eingebracht, so gilt dies als rechtzeitige Einbringung. Für Verfahren über Maßnahmenbeschwerden (§ 283) und über Säumnisbeschwerden (§ 284) ist der Antrag beim Verwaltungsgericht einzubringen. Wird der Antrag vor Ablauf der Frist zur Einbringung einer Maßnahmenbeschwerde bei der Abgabenbehörde eingebracht, so gilt dies als rechtzeitige Einbringung.
+(7) Der Antrag kann gestellt werden
+- 1. ab Erlassung des Bescheides, der mit Beschwerde angefochten werden soll bzw.
+- 2. ab dem Zeitpunkt, in dem der Betroffene Kenntnis von der Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt erlangt hat bzw.
+- 3. nach Ablauf der für Säumnisbeschwerden nach § 284 Abs. 1 maßgebenden Frist.
+(8) Der Antrag hat zu enthalten
+- 1. die Bezeichnung des Bescheides (Abs. 7 Z 1) bzw. der Amtshandlung (Abs. 7 Z 2) bzw. der unterlassenen Amtshandlung (Abs. 7 Z 3),
+- 2. die Gründe, auf die sich die Behauptung der Rechtswidrigkeit stützt,
+- 3. die Entscheidung der Partei, ob der Kammer der Wirtschaftstreuhänder oder der Rechtsanwaltskammer die Bestellung des Verfahrenshelfers obliegt,
+- 4. eine Darstellung der Einkommens- und Vermögensverhältnisse des Antragstellers und der wirtschaftlich Beteiligten.
+(9) Ein bei der Abgabenbehörde vor Vorlage der Bescheidbeschwerde eingebrachter Antrag ist unter Anschluss der Verwaltungsakten unverzüglich dem Verwaltungsgericht vorzulegen.
+(10) Das Verwaltungsgericht hat über den Antrag mit Beschluss zu entscheiden. Hat das Gericht die Bewilligung der Verfahrenshilfe beschlossen, so hat es die Kammer der Wirtschaftstreuhänder bzw. die Rechtsanwaltskammer hievon zu benachrichtigen.
+(11) Die Kammer der Wirtschaftstreuhänder bzw. die Rechtsanwaltskammer hat mit Beschluss den Wirtschaftstreuhänder bzw. Rechtsanwalt zu bestellen, dessen Kosten die Partei nicht zu tragen hat. Wünschen der Partei über die Auswahl der Person des Wirtschaftstreuhänders oder Rechtsanwaltes ist im Einvernehmen mit dem namhaft gemachten Wirtschaftstreuhänder bzw. Rechtsanwalt nach Möglichkeit zu entsprechen. Von der Bestellung sind die Abgabenbehörde und das Verwaltungsgericht zu verständigen.
+(12) Wird der Antrag auf Verfahrenshilfe innerhalb einer für die Einbringung der Beschwerde (§ 243, § 283), des Vorlageantrages (§ 264) oder einer im Beschwerdeverfahren gegenüber dem Verwaltungsgericht einzuhaltenden Frist gestellt, so beginnt diese Frist mit dem Zeitpunkt, in dem
+- 1. der Beschluss über die Bestellung des Wirtschaftstreuhänders bzw. Rechtsanwaltes zum Vertreter und der anzufechtende Bescheid dem Wirtschaftstreuhänder bzw. Rechtsanwalt bzw.
+- 2. der den Antrag nicht stattgebende Beschluss der Partei
+zugestellt wurde, von neuem zu laufen.
+(13) Die Bewilligung der Verfahrenshilfe ist vom Verwaltungsgericht zu widerrufen, wenn die Voraussetzungen für die Bewilligung nicht mehr gegeben sind oder wenn das Vorhandensein der Voraussetzungen auf Grund unrichtiger oder irreführender Angaben der Partei zu Unrecht angenommen worden ist.
+(14) Der Bund hat der Kammer der Wirtschaftstreuhänder und dem Österreichischen Rechtsanwaltskammertag jährlich spätestens zum 30. September für die im abgelaufenen Kalenderjahr erbrachten Leistungen der nach Abs. 11 bestellten Wirtschaftstreuhänder und Rechtsanwälte eine angemessene Pauschalvergütung zu zahlen, deren Höhe durch Verordnung des Bundesministers für Finanzen festzusetzen ist. Die Festsetzung hat anhand der Anzahl der jährlichen Bestellungen und des Umfanges der erbrachten Leistungen zu erfolgen.
 
 ## § 293
 <!-- {"label":"§ 293","id":"NOR40032042","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
@@ -2545,15 +2582,15 @@ gerichtet ist, als nicht zulässig zurückgewiesen, weil das Dokument kein Besch
 Abgabenbehörden im Sinn des § 299 im Anwendungsbereich des § 288 sind nur Abgabenbehörden erster Instanz.
 
 ## § 300
-<!-- {"label":"§ 300","id":"NOR40145132","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 300","id":"NOR40189983","since":"2017-01-01","amended_by":"BGBl. I Nr. 117/2016"} -->
 
-§ 300. (1) Ab Stellung des Vorlageantrages bzw. in den Fällen des § 262 Abs. 2 bis 4 (Unterbleiben einer Beschwerdevorentscheidung) ab Einbringung der Bescheidbeschwerde können Abgabenbehörden beim Verwaltungsgericht mit Bescheidbeschwerde angefochtene Bescheide und allfällige Beschwerdevorentscheidungen bei sonstiger Nichtigkeit weder abändern noch aufheben. Sie können solche Bescheide, wenn sich ihr Spruch als nicht richtig erweist, nur dann aufheben,
+§ 300. (1) Ab Vorlage der Beschwerde (§ 265) bzw. ab Einbringung einer Vorlageerinnerung (§ 264 Abs. 6) bzw. in den Fällen des § 262 Abs. 2 bis 4 (Unterbleiben einer Beschwerdevorentscheidung) ab Einbringung der Bescheidbeschwerde können Abgabenbehörden beim Verwaltungsgericht mit Bescheidbeschwerde angefochtene Bescheide und allfällige Beschwerdevorentscheidungen bei sonstiger Nichtigkeit weder abändern noch aufheben. Sie können solche Bescheide, wenn sich ihr Spruch als nicht richtig erweist, nur dann aufheben,
 - a) wenn der Beschwerdeführer einer solchen Aufhebung gegenüber dem Verwaltungsgericht nach Vorlage der Beschwerde zugestimmt hat und
 - b) wenn das Verwaltungsgericht mit Beschluss die Zustimmungserklärung an die Abgabenbehörde unter Setzung einer angemessenen Frist zur Aufhebung weitergeleitet hat und
 - c) wenn die Frist (lit. b) noch nicht abgelaufen ist.
 (2) Vor Ablauf der Frist des Abs. 1 lit. b kann das Verwaltungsgericht über die Beschwerde weder mit Erkenntnis noch mit Beschluss absprechen, es sei denn, die Abgabenbehörde teilt mit, dass sie keine Aufhebung vornehmen wird.
-(3) Mit dem aufhebenden Bescheid ist der den aufgehobenen Bescheid ersetzende Bescheid zu verbinden.
-(4) Aufhebungen (Abs. 1) sind bis zur abschließenden Erledigung der Bescheidbeschwerde durch das Verwaltungsgericht zulässig.
+(3) Mit dem aufhebenden Bescheid ist der den aufgehobenen Bescheid ersetzende Bescheid zu verbinden. Dies gilt nur, wenn dieselbe Abgabenbehörde zur Erlassung beider Bescheide zuständig ist.
+(Anm.: Abs. 4 aufgehoben durch Art. 8 Z 12c, BGBl. I Nr. 117/2016)
 (5) Durch die Bekanntgabe der Aufhebung (Abs. 1) lebt die Entscheidungspflicht des § 291 wieder auf. Die Abgabenbehörde hat das Verwaltungsgericht unverzüglich von der Aufhebung zu verständigen.
 
 ## § 302
