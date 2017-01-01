@@ -432,6 +432,6 @@ gelten als Stiftungen oder Fonds im Sinne dieses Bundesgesetzes. Auf solche Stif
 <!-- {"label":"§ 32","id":"NOR40189401","since":"2017-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Inkrafttreten**
-§ 32. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2016 in Kraft; zeitgleich tritt das Bundes-Stiftungs- und Fondsgesetz, BGBl. Nr. 11/1975, außer Kraft. Auf die Fälle des § 28 Abs. 2 letzter Satz ist das Bundes-Stiftungs- und Fondsgesetz, BGBl. Nr. 11/1975, in der Fassung des Verwaltungsgerichtsbarkeits-Anpassungsgesetzes-Inneres, BGBl. I Nr. 161/2013, weiterhin anzuwenden.
+§ 32. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2016 in Kraft; zeitgleich tritt das Bundes-Stiftungs- und Fondsgesetz, BGBl. Nr. 11/1975, außer Kraft. Auf die Fälle des § 28 Abs. 2 dritter Satz ist das Bundes-Stiftungs- und Fondsgesetz, BGBl. Nr. 11/1975, in der Fassung des Verwaltungsgerichtsbarkeits-Anpassungsgesetzes-Inneres, BGBl. I Nr. 161/2013, weiterhin anzuwenden.
 (2) Verordnungen aufgrund dieses Bundesgesetzes in seiner jeweiligen Fassung können bereits von dem Tag an erlassen werden, der der Kundmachung des jeweiligen Bundesgesetzes folgt; sie treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
 (3) § 5 Abs. 5 Z 3, § 7 Abs. 2 Z 8, § 11 Abs. 4, § 12 Abs. 2 und 3, § 18 Abs. 1, § 20 Abs. 1, 3, 5 und 7, § 22 Abs. 2a, § 23 Abs. 3, § 28 Abs. 2 sowie § 32 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2016 treten mit 1. Jänner 2017 in Kraft, gleichzeitig tritt § 12 Abs. 4 außer Kraft.
