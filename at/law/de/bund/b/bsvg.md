@@ -517,7 +517,7 @@ gemäß BGBl. II Nr. 391/2016 für 2017: 1 776,70 €)
 - 3. nach § 2 Abs. 1 Z 4 bis zum Höchstausmaß von 50 % des auf die Nebentätigkeit entfallenden Beitragsgrundlagenteiles zulässig. Die Zurechnung ist hinsichtlich jeder betrieblichen Tätigkeit nur auf jeweils eine Person bis zu deren jeweils maßgeblicher Höchstbeitragsgrundlage zulässig.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40174413","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"§ 24","id":"NOR40190617","since":"2017-01-01","amended_by":"BGBl. I Nr. 29/2017"} -->
 
 **Beiträge zur Pflichtversicherung in der Krankenversicherung und Pensionsversicherung**
 § 24. (1) Die in der Krankenversicherung Pflichtversicherten haben, sofern sich nicht aus den Abs. 3 und 4 etwas anderes ergibt, für die Dauer der Beitragspflicht (§ 32) als Beitrag 7,65% der Beitragsgrundlage zu leisten.
@@ -2068,7 +2068,7 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 (6) Die §§ 155 bis 160 sind anzuwenden.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40125274","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 123","id":"NOR40172576","since":"2017-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
 
 **Erwerbsunfähigkeitspension**
 § 123. (1) Anspruch auf Erwerbsunfähigkeitspension hat der (die) Versicherte, wenn
@@ -2084,7 +2084,7 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 - 4. er zu dieser Erwerbstätigkeit durch die Rehabilitation in der Unfallversicherung oder in der Pensionsversicherung nach diesem Bundesgesetz befähigt wurde.
 Für die Feststellung des Eintrittes des Versicherungsfalles gilt § 104 Abs. 1 Z. 2 entsprechend.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 132/2005)
-(5) Bezieht eine Person, die Anspruch auf Erwerbsunfähigkeitspension hat, in einem Kalendermonat ein Erwerbseinkommen (§ 56), das den Betrag gemäß § 5 Abs. 2 Z 2 des Allgemeinen Sozialversicherungsgesetzes übersteigt, so wandelt sich der Anspruch auf die gemäß § 130 ermittelte Pension für diesen Kalendermonat in einen Anspruch auf Teilpension.
+(5) Bezieht eine Person, die Anspruch auf Erwerbsunfähigkeitspension hat, in einem Kalendermonat ein Erwerbseinkommen (§ 56), das den Betrag gemäß § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes übersteigt, so wandelt sich der Anspruch auf die gemäß § 130 ermittelte Pension für diesen Kalendermonat in einen Anspruch auf Teilpension.
 (6) Die Höhe der Teilpension wird wie folgt ermittelt:
 - 1. Zunächst ist das Gesamteinkommen zu ermitteln, das ist die Summe aus der gemäß § 130 ermittelten Pension ohne den besonderen Steigerungsbetrag (§ 132) und dem Erwerbseinkommen.
 - 2. Die Teilpension gebührt in Höhe der gemäß § 130 ohne den besonderen Steigerungsbetrag (§ 132) ermittelten Pension, wenn das Gesamteinkommen 897,58 € (Anm. 1) nicht übersteigt; andernfalls ist die gemäß § 130 ohne den besonderen Steigerungsbetrag (§ 132) ermittelte Pension um einen Anrechnungsbetrag zu vermindern.
@@ -2100,24 +2100,36 @@ An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter 
 - 2. bei jeder Neuaufnahme einer Erwerbstätigkeit;
 - 3. auf besonderen Antrag des Pensionisten.
 (____________________
-Anm. 1: gemäß BGBl. II Nr. 403/2010 für 2011: 1 049,65 €
-gemäß BGBl. II Nr. 398/2011 für 2012: 1 077,99 €
-gemäß BGBl. II Nr. 441/2012 für 2013: 1 108,17 €
-gemäß BGBl. II Nr. 434/2013 für 2014: 1 134,77 €
-gemäß BGBl. II Nr. 288/2014 für 2015: 1 154,06 €
-gemäß BGBl. II Nr. 417/2015 für 2016: 1 167,91 €
-Anm. 2: für 2011: 1 574,52 €
-für 2012: 1 617,03 €
-für 2013: 1 662,31 €
-für 2014: 1 702,21 €
-für 2015: 1 731,15 €
-für 2016: 1 751,92 €
-Anm. 3: für 2011: 2 099,29 €
-für 2012: 2 155,97 €
-für 2013: 2 216,34 €
-für 2014: 2 269,53 €
-für 2015: 2 308,11 €
-für 2016: 2 335,81 €)
+Anm. 1: gemäß BGBl. II Nr. 391/2016 für 2017: 1 177,25 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 1 196,09 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 1 220,01 €
+gemäß BGBl. II Nr. 348/2019 für 2020: 1 241,97 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 1 260,60 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 1 283,29 €
+gemäß BGBl. II Nr. 459/2022 für 2023: 1 357,72 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 1 489,42 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 1 557,93 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 1 599,99 €
+Anm. 2: für 2017: 1 765,94 €
+für 2018: 1 794,20 €
+für 2019: 1 830,08 €
+für 2020: 1 863,02 €
+für 2021: 1 890,97 €
+für 2022: 1 925,01 €
+für 2023: 2 036,66 €
+für 2024: 2 234,22 €
+für 2025: 2 336,99 €
+für 2026: 2 400,09 €
+Anm. 3: für 2017: 2 354,50 €
+für 2018: 2 392,17 €
+für 2019: 2 440,01 €
+für 2020: 2 483,93 €
+für 2021: 2 521,19 €
+für 2022: 2 566,57 €
+für 2023: 2 715,43 €
+für 2024: 2 978,83 €
+für 2025: 3 115,86 €
+für 2026: 3 199,99 €)
 
 ## § 124
 <!-- {"label":"§ 124","id":"NOR40178522","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
@@ -2409,7 +2421,7 @@ für 2018: 59,00 €
 für 2019: 60,00 €)
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40120844","since":"2010-09-01","amended_by":"BGBl. I Nr. 63/2010"} -->
+<!-- {"label":"§ 141","id":"NOR40190628","since":"2017-01-01","amended_by":"BGBl. I Nr. 29/2017"} -->
 
 Richtsätze
 § 141. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
@@ -3630,7 +3642,7 @@ soweit nicht die Besorgung darauf Bezug nehmender bestimmter laufender Angelegen
 (6) Beschließt die Generalversammlung ungeachtet eines Antrages der Kontrollversammlung auf Verfolgung von Ansprüchen gegen Mitglieder des Vorstandes von einer Verfolgung abzusehen, so hat die Kontrollversammlung hievon die Aufsichtsbehörde in Kenntnis zu setzen. Diese kann in einem solchen Fall auf Antrag der Kontrollversammlung deren Vorsitzenden beauftragen, die Verfolgung namens des Versicherungsträgers einzuleiten.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR40150977","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
+<!-- {"label":"§ 198","id":"NOR40190614","since":"2017-01-01"} -->
 
 **Zustimmung der Kontrollversammlung**
 § 198. (1) In folgenden Angelegenheiten bedürfen Beschlüsse des Vorstandes zu ihrer Wirksamkeit der Zustimmung der Kontrollversammlung:
@@ -5634,14 +5646,14 @@ vermindert wird.
 Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die aus einer bereits zuerkannten Leistung abgeleitet sind, der Stichtag dieser Leistung maßgebend.
 
 ## § 337
-<!-- {"label":"§ 337","id":"NOR40144716","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 337","id":"NOR40191783","since":"2017-01-01","amended_by":"BGBl. I Nr. 38/2017"} -->
 
 **Übergangsbestimmungen zur Hauptfeststellung 2014**
 § 337. (1) Personen, die am 31. Dezember 2016 nicht der Pflichtversicherung in der Kranken- und Pensionsversicherung nach diesem Bundesgesetz unterliegen und nur durch das sozialversicherungsrechtliche Wirksamwerden der Hauptfeststellung der Einheitswerte für wirtschaftliche Einheiten des land- und forstwirtschaftlichen Vermögens zum 1. Jänner 2014 gemäß § 20c des Bewertungsgesetzes 1955 die Versicherungsgrenze von 1 500 Euro gemäß § 2 Abs. 2 dieses Bundesgesetzes überschreiten, bleiben weiterhin aus der Kranken- und Pensionsversicherung ausgenommen, solange nicht eine flächenmäßige Vergrößerung der am 31. Dezember 2016 bewirtschafteten Betriebsfläche erfolgt.
 (2) Personen, die am 31. Dezember 2016 der Pflichtversicherung in der Kranken- und Pensionsversicherung nach diesem Bundesgesetz unterliegen und nur durch das sozialversicherungsrechtliche Wirksamwerden der Hauptfeststellung der Einheitswerte für wirtschaftliche Einheiten des land- und forstwirtschaftlichen Vermögens zum 1. Jänner 2014 gemäß § 20c des Bewertungsgesetzes 1955 die Versicherungsgrenze von 1 500 Euro gemäß § 2 Abs. 2 dieses Bundesgesetzes unterschreiten, können bis zum 31. Dezember 2017 bei der Sozialversicherungsanstalt der Bauern beantragen, dass ihre Pflichtversicherung aufrecht bleibt, solange nicht eine flächenmäßige Verringerung der am 31. Dezember 2016 bewirtschafteten Betriebsfläche erfolgt.
 
 ## § 338
-<!-- {"label":"§ 338","id":"NOR40144717","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 338","id":"NOR40191784","since":"2017-01-01","amended_by":"BGBl. I Nr. 38/2017"} -->
 
 § 338. (1) Personen, die am 31. Dezember 2016 nicht der Pflichtversicherung in der Unfallversicherung nach diesem Bundesgesetz unterliegen und nur durch das sozialversicherungsrechtliche Wirksamwerden der Hauptfeststellung der Einheitswerte für wirtschaftliche Einheiten des land- und forstwirtschaftlichen Vermögens zum 1. Jänner 2014 gemäß § 20c des Bewertungsgesetzes 1955 die Versicherungsgrenze von 150 Euro gemäß § 3 Abs. 2 dieses Bundesgesetzes überschreiten, bleiben weiterhin aus der Unfallversicherung ausgenommen, solange nicht eine flächenmäßige Vergrößerung der am 31. Dezember 2016 bewirtschafteten Betriebsfläche erfolgt.
 (2) Personen, die am 31. Dezember 2016 der Pflichtversicherung in der Unfallversicherung nach diesem Bundesgesetz unterliegen und nur durch das sozialversicherungsrechtliche Wirksamwerden der Hauptfeststellung der Einheitswerte für wirtschaftliche Einheiten des land- und forstwirtschaftlichen Vermögens zum 1. Jänner 2014 gemäß § 20c des Bewertungsgesetzes 1955 die Versicherungsgrenze von 150 Euro gemäß § 3 Abs. 2 dieses Bundesgesetzes unterschreiten, können bis zum 31. Dezember 2017 bei der Sozialversicherungsanstalt der Bauern beantragen, dass ihre Pflichtversicherung aufrecht bleibt, solange nicht eine flächenmäßige Verringerung der am 31. Dezember 2016 bewirtschafteten Betriebsfläche erfolgt.
@@ -5763,7 +5775,7 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 (3) § 81 Abs. 4 tritt mit Ablauf des 31. Dezember 2015 außer Kraft. Der Kostenersatz nach § 81 Abs. 4 für das Kalenderjahr 2015 ist nicht zu entrichten.
 
 ## § 354
-<!-- {"label":"§ 354","id":"NOR40178533","since":"2015-12-29","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 354","id":"NOR40191785","since":"2017-01-01","amended_by":"BGBl. I Nr. 38/2017"} -->
 
 **Schlussbestimmungen zu Art. 3 Teil 1 des Bundesgesetzes BGBI. I Nr. 162/2015 (44. Novelle)**
 § 354. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015 in Kraft:
