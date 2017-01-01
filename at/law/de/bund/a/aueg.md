@@ -136,19 +136,6 @@ die überlassenen Arbeitskräfte als Fachkräfte erforderlich sind und der Wert 
 (5) Bei Kündigung des Vertrages zwischen Arbeitskraft und Überlasser ist eine Kündigungsfrist von 14 Tagen einzuhalten, sofern nicht durch Gesetz, Normen der kollektiven Rechtsgestaltung oder Arbeitsvertrag eine längere Frist festgesetzt ist.
 (6) Der Beschäftiger hat der überlassenen Arbeitskraft Zugang zu den Wohlfahrtseinrichtungen und -maßnahmen in seinem Betrieb unter den gleichen Bedingungen wie seinen eigenen Arbeitskräften zu gewähren, es sei denn, eine unterschiedliche Behandlung ist aus sachlichen Gründen gerechtfertigt. Zu den Wohlfahrtseinrichtungen und -maßnahmen zählen insbesondere Kinderbetreuungseinrichtungen, Gemeinschaftsverpflegung und Beförderungsmittel.
 
-## § 10a
-<!-- {"label":"§ 10a","id":"NOR40142949","since":"2013-01-01"} -->
-
-**Ergänzende Regelungen für die grenzüberschreitende Überlassung**
-§ 10a. (1) Eine Arbeitskraft, die aus dem Ausland nach Österreich überlassen wird, hat unbeschadet des auf das Arbeitsverhältnis anzuwendenden Rechts für die Dauer der Überlassung zwingend Anspruch auf bezahlten Urlaub nach § 2 des Urlaubsgesetzes (UrlG), BGBl. Nr. 390/1976, sofern das Urlaubsausmaß nach den Rechtsvorschriften des Heimatstaates geringer ist. Nach Beendigung der Überlassung behält diese Arbeitskraft den der Dauer der Überlassung entsprechenden aliquoten Teil der Differenz zwischen dem nach österreichischem Recht höheren Urlaubsanspruch und dem Urlaubsanspruch, der ihr nach den Rechtsvorschriften des Heimatstaates zusteht. Ausgenommen von dieser Urlaubsregelung sind Arbeitnehmer, für die die Urlaubsregelung des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes (BUAG), BGBl. Nr. 414/1972, gilt.
-(2) Eine Arbeitskraft, die aus dem Ausland nach Österreich überlassen wird, hat unbeschadet des auf das Arbeitsverhältnis anzuwendenden Rechts für die Dauer der Überlassung zwingend Anspruch auf
-- 1. Entgeltfortzahlung bei Krankheit oder Unfall einschließlich der Ansprüche bei Beendigung des Arbeitsverhältnisses, bei Feiertagen und bei Dienstverhinderung aus sonstigen wichtigen persönlichen Gründen in der für vergleichbare Arbeitnehmer gültigen Dauer und Höhe,
-- 2. Beachtung der für vergleichbare Arbeitnehmer gültigen Kündigungsfristen und Kündigungstermine sowie der Normen über den besonderen Kündigungs- und Entlassungsschutz und
-- 3. Kündigungsentschädigung,
-soweit dies günstiger ist als die Ansprüche nach den Rechtsvorschriften des Heimatstaates.
-(3) Die für gewerblich überlassene Arbeitskräfte in Österreich geltenden Kollektivverträge sind auch auf aus dem Ausland nach Österreich überlassene Arbeitskräfte anzuwenden.
-(4) Ansprüche gemäß § 10 bleiben unberührt.
-
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40142950","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
 
@@ -294,26 +281,11 @@ des Betriebes zulässig ist;
 § 16a. Auf Überlassungen innerhalb des Europäischen Wirtschaftsraumes (EWR) ist § 16 nicht anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40166384","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
+<!-- {"label":"§ 17","id":"NOR40181289","since":"2017-01-01","amended_by":"BGBl. I Nr. 44/2016"} -->
 
 **Meldepflichten**
 § 17. (1) Der Überlasser, der gemäß § 135 Abs. 2 Z 1 der Gewerbeordnung 1994 (GewO) kein reglementiertes Gewerbe gemäß § 94 Z 72 GewO ausübt, hat die Überlassung von Arbeitskräften spätestens bis zum Ablauf des auf die erstmalige Überlassung folgenden Monates der zuständigen Gewerbebehörde zu melden.
-((2) Der Überlasser hat bei bewilligungsfreier Überlassung von Arbeitskräften vom Ausland nach Österreich die grenzüberschreitende Überlassung der Zentralen Koordinationsstelle für die Kontrolle der illegalen Beschäftigung (nach dem AuslBG und dem AVRAG) des Bundesministeriums für Finanzen zu melden. Die Meldung ist jeweils spätestens eine Woche vor der Arbeitsaufnahme in Österreich zu erstatten; in Katastrophenfällen, bei unaufschiebbaren Arbeiten und bei kurzfristig zu erledigenden Aufträgen genügt die Meldung unverzüglich vor Arbeitsaufnahme. Änderungen der gemeldeten Daten sind unverzüglich zu erstatten. Die Übermittlung der Meldungen hat ausschließlich automationsunterstützt über die elektronischen Formulare des Bundesministeriums für Finanzen zu erfolgen.
-(3) Die Meldung gemäß Abs. 2 hat folgende Daten zu enthalten:
-- 1. Namen und Anschrift des Überlassers,
-- 2. Namen und Anschrift der zur Vertretung nach außen Berufenen des Überlassers,
-- 3. Namen und Anschrift des Beschäftigers sowie dessen Umsatzsteueridentifikationsnummer und dessen Gewerbebefugnis oder Unternehmensgegenstand,
-- 4. Namen, Anschriften, Geburtsdaten, Sozialversicherungsnummern und Sozialversicherungsträger sowie Staatsangehörigkeit der überlassenen Arbeitskräfte,
-- 5. Beginn und voraussichtliche Dauer der Beschäftigung der einzelnen überlassenen Arbeitskräfte beim Beschäftiger,
-- 6. Orte der Beschäftigung, jeweils unter genauer Angabe der Anschrift, in Österreich,
-- 7. Höhe des jeder einzelnen Arbeitskraft nach den österreichischen Rechtsvorschriften gebührenden Entgelts,
-- 8. Art der Tätigkeit und Verwendung der einzelnen Arbeitskräfte unter Berücksichtigung des maßgeblichen österreichischen Kollektivvertrages,
-- 9. sofern für die Beschäftigung der überlassenen Arbeitskräfte im Sitzstaat des Überlassers eine behördliche Genehmigung erforderlich ist, jeweils die ausstellende Behörde sowie die Geschäftszahl, das Ausstellungsdatum und die Geltungsdauer oder eine Abschrift der Genehmigung,
-- 10. sofern die überlassenen Arbeitskräfte im Sitzstaat des Überlassers eine Aufenthaltsgenehmigung benötigen, jeweils die ausstellende Behörde sowie die Geschäftszahl, das Ausstellungsdatum und die Geltungsdauer oder eine Abschrift der Genehmigung.
-(4) Die Zentrale Koordinationsstelle für die Kontrolle der illegalen Beschäftigung hat die Meldungen gemäß Abs. 2 der zuständigen Gewerbebehörde zu übermitteln. Die Zentrale Koordinationsstelle hat die Meldungen an den zuständigen Krankenversicherungsträger (§§ 26 und 30 ASVG), an die Bauarbeiter-Urlaubs- und Abfertigungskasse (BUAK) und an den Bundesminister für Arbeit, Soziales und Konsumentenschutz zu übermitteln.
-(5) Die gemäß Abs. 1 zuständige Behörde hat, sofern es sich um Bautätigkeiten handelt, die Meldungen der Bauarbeiter- Urlaubs- und Abfertigungskasse zu übermitteln.
-(6) Die zu übermittelnden Meldungen sind elektronisch zur Verfügung zu stellen.
-(7) Der Beschäftiger hat für jede nicht in Österreich sozialversicherungspflichtige überlassene Arbeitskraft Unterlagen über die Anmeldung der Arbeitskraft zur Sozialversicherung (Sozialversicherungsdokument A 1 nach der Verordnung (EG) Nr. 883/04 zur Koordinierung der Systeme der sozialen Sicherheit, ABl. Nr. L 166 vom 30.04.2004 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 465/2012, ABl. Nr. L 149 vom 8.6.2012 S. 4) sowie die Meldung gemäß den Abs. 2 und 3 am Arbeits(Einsatz)Ort in geeigneter Form zur Überprüfung bereitzuhalten oder zugänglich zu machen.
+(Anm.: Abs. 2 bis 7 aufgehoben durch BGBl. I Nr. 44/2016)
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40142957","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
@@ -353,7 +325,7 @@ des Betriebes zulässig ist;
 übermitteln.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40166385","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
+<!-- {"label":"§ 22","id":"NOR40181290","since":"2017-01-01","amended_by":"BGBl. I Nr. 44/2016"} -->
 
 **Strafbestimmungen**
 § 22. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde zu bestrafen
@@ -362,7 +334,7 @@ des Betriebes zulässig ist;
   - b) Arbeitskräfte in von Streik oder Aussperrung betroffene Betriebe überlässt (§ 9),
   - c) als Überlasser oder Beschäftiger an einer unzulässigen grenzüberschreitenden Überlassung (§ 16) beteiligt ist,
   - d) trotz Untersagung der Überlassungstätigkeit (§ 18) Arbeitskräfte überlässt;
-- 2. mit Geldstrafe von 500 € bis zu 5 000 €, im Wiederholungsfall von 1 000 € bis zu 10 000 €, wer die Meldungen gemäß § 17 Abs. 2 nicht oder nicht rechtzeitig oder nicht vollständig oder wissentlich unrichtig erstattet oder die erforderlichen Unterlagen entgegen § 17 Abs. 7 nicht zur Überprüfung bereithält oder nicht zugänglich macht;
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 44/2016)
 - 3. mit Geldstrafe bis zu 1 000 €, im Wiederholungsfall von 500 € bis zu 2 000 €, wer
   - a) eine Arbeitskraft ohne Ausstellung eines Dienstzettels, der den Vorschriften des § 11 entspricht, überlässt,
   - b) die Mitteilungspflichten (§ 12 Abs. 1 bis 5 und § 12a) nicht einhält, wenn dadurch die Gefahr eines Schadens für die Arbeitskraft besteht,
@@ -376,7 +348,7 @@ des Betriebes zulässig ist;
 (2) Bei der Bemessung der Höhe der Geldstrafe nach Abs. 1 ist insbesondere auf den durch die Überlassung erzielten Ertrag oder sonstigen wirtschaftlichen Vorteil Bedacht zu nehmen.
 (3) Die Eingänge aus den gemäß Abs. 1 verhängten Geldstrafen fließen dem Arbeitsmarktservice zu.
 (4) Bei grenzüberschreitender Arbeitskräfteüberlassung gilt die Verwaltungsübertretung als in jenem Sprengel der Bezirksverwaltungsbehörde begangen, in dem der Arbeits(Einsatz)ort der nach Österreich überlassenen Arbeitnehmer/innen liegt, bei wechselnden Arbeits(Einsatz)orten am Ort der Kontrolle.
-(5) Die Abgabenbehörden und deren Prüforgane (Finanzpolizei) haben Parteistellung in Verwaltungsstrafverfahren nach Abs. 1.
+(5) Die Abgabenbehörden und deren Prüforgane (Finanzpolizei) haben Parteistellung in Verwaltungsstrafverfahren nach Abs. 1 und können gegen den Bescheid einer Verwaltungsbehörde Beschwerde beim Verwaltungsgericht und gegen das Erkenntnis oder den Beschluss eines Verwaltungsgerichts Revision beim Verwaltungsgerichtshof erheben.
 
 ## § 22a
 <!-- {"label":"§ 22a","id":"NOR40166386","since":"2014-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
