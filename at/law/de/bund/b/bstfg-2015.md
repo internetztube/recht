@@ -44,7 +44,7 @@ language_status: "official"
 (2) Hat eine Stiftung oder ein Fonds mehrere Gründer, so können die dem Gründer zustehenden oder vorbehaltenen Rechte nur von allen Gründern gemeinsam oder deren Rechtsnachfolgern ausgeübt werden, es sei denn, die Gründungserklärung sieht etwas anderes vor.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40178242","since":"2016-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40189391","since":"2017-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Geschäftsführung und Vertretung**
 § 5. (1) Mit der Führung der Geschäfte darf nur eine natürliche Person betraut werden, die der Bestellung zugestimmt hat. Ausgeschlossen sind Personen, die nicht vertrauenswürdig sind. Die mit der Geschäftsführung betrauten Personen haben ihre Aufgaben sparsam und mit der Sorgfalt gewissenhafter Geschäftsleiter zu erfüllen.
@@ -54,7 +54,7 @@ language_status: "official"
 (5) Im eigenen Namen oder für einen anderen geschlossene Geschäfte eines organschaftlichen Vertreters mit der Stiftung oder dem Fonds (Insichgeschäfte) können, sofern es sich um Geschäfte untergeordneter Bedeutung handelt, mit Zustimmung eines anderen zur Vertretung oder Geschäftsführung befugten Organwalters geschlossen werden. Für andere Insichgeschäfte ist
 - 1. die Zustimmung des Aufsichtsorgans,
 - 2. wenn kein Aufsichtsorgan bestellt ist, die Zustimmung des Stiftungs- oder Fondsprüfers, und
-- 3. wenn kein Stiftungs- oder Fondprüfer bestellt ist, die Zustimmung aller Rechnungsprüfer
+- 3. wenn kein Stiftungs- oder Fondsprüfer bestellt ist, die Zustimmung aller Rechnungsprüfer
 notwendig.
 
 ## § 6
@@ -67,7 +67,7 @@ notwendig.
 (2) Eine Stiftung oder ein Fonds entsteht als Rechtsperson mit der Eintragung in das Stiftungs- und Fondsregister. Für Handlungen im Namen der Stiftung oder des Fonds vor Eintragung in das Stiftungs- und Fondsregister haften die Handelnden zu ungeteilter Hand.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40178244","since":"2016-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40189392","since":"2017-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Gründungserklärung**
 § 7. (1) Die Gründungserklärung stellt die Satzung der Stiftung oder des Fonds dar und hat jedenfalls zu enthalten:
@@ -120,7 +120,7 @@ für jedes Mitglied des Aufsichtsorgans (§ 21),
 - 5. über Abs. 1 Z 16 hinaus Bestimmungen über die Befugnisse sowie über die allfällige Zuerkennung von Entschädigungen an die Verwaltungs- und Vertretungsorgane der Stiftung oder des Fonds,
 - 6. Bestimmungen über die rechtmäßige Möglichkeit einer Umwandlung von Stiftungen in Fonds,
 - 7. den Ausschluss der Verwendung des Vermögens gemäß § 2 Abs. 1 zweiter Satz sowie
-- 8. Regelungen über den Rechtsnachfolger.
+- 8. Regelungen über den Rechtsnachfolger des Gründers.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40178245","since":"2016-01-01"} -->
@@ -154,7 +154,7 @@ für jedes Mitglied des Aufsichtsorgans (§ 21),
 (3) Im Verfahren über die Zulässigkeit der Errichtung kommt der Finanzprokuratur Parteistellung zu.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40178248","since":"2016-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40189393","since":"2017-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Änderung der Gründungserklärung**
 § 11. (1) Die §§ 1 bis 10 gelten sinngemäß auch für Änderungen der Gründungserklärung. Ein Registerauszug ist nur dann zu übermitteln, wenn sich durch die Gründungserklärung der Registerstand geändert hat.
@@ -162,20 +162,20 @@ für jedes Mitglied des Aufsichtsorgans (§ 21),
 - 1. dies in der Gründungserklärung vorgesehen ist oder
 - 2. der ursprüngliche Gründungszweck nicht mehr erfüllt werden kann, wobei der Gründerwille nicht außer Acht gelassen werden darf.
 (3) Die Stiftung oder der Fonds hat bei einer Änderung der Gründungserklärung alle seine organschaftlichen Vertreter unter Angabe der Funktion, des Namens, des Geburtsdatums, des Geburtsorts und der für Zustellungen maßgeblichen Anschrift sowie des Beginns und des Endes der Vertretungsbefugnis jeweils binnen vier Wochen nach der Bestellung der Stiftungs- und Fondsbehörde bekannt zu geben.
-(4) Die Stiftung oder der Fonds hat der Stiftungs- und Fondsbehörde auch jede Änderung der für Zustellungen maßgeblichen Anschrift binnen vier Wochen mitzuteilen.
+(4) Besteht die Änderung der Gründungserklärung lediglich in der Änderung der Person, des Namens oder der Adresse eines Vorstandsmitgliedes, eines Rechnungsprüfers, eines Stiftungs- und Fondsprüfers oder eines Mitgliedes des Aufsichtsorganes oder in der Änderung der für die Zustellung maßgeblichen Anschrift, hat die Stiftung oder der Fonds diesen Umstand binnen vier Wochen nach der Änderung der Stiftungs- und Fondsbehörde abweichend von Abs. 1 bekannt zu geben. Die Mitteilung gilt als Anhang der Gründungserklärung.
 (5) Die Stiftungs- und Fondsbehörde hat Änderungen der Gründungserklärungen dem Stiftungs- und Fondsregister mitzuteilen. Diese sind in das Stiftungs- und Fondsregister einzutragen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40178249","since":"2016-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40189394","since":"2017-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Errichtung von Todes wegen**
 § 12. (1) Eine Stiftung oder ein Fonds von Todes wegen wird durch letztwillige Gründungserklärung errichtet, die den Formvorschriften einer letztwilligen Verfügung zu entsprechen hat. Abweichend von § 7 reicht es für eine letztwillige Gründungserklärung aus, wenn ein bestimmtes oder bestimmbares Vermögen für einen gemeinnützigen oder mildtätigen Zweck im Sinne des § 2 Abs. 3 oder 4 gewidmet wurde.
-(2) Liegt eine solche Gründungserklärung vor, so sind die gegebenenfalls bestellten ersten organschaftlichen Vertreter im Verlassenschaftsverfahren zu verständigen, die die Anzeige der Errichtung vorzunehmen und erforderlichenfalls für das Entstehen der Stiftung oder des Fonds Sorge zu tragen haben.
-(3) Wurden in der Gründungserklärung einer Stiftung oder eines Fonds von Todes wegen keine organschaftlichen Vertreter bestimmt oder stimmen diese ihrer Bestellung nicht zu, so ist auf Antrag oder von Amts wegen durch die Stiftungs- und Fondsbehörde die Bestellung eines Verlassenschaftskurators zu veranlassen und wird dieser als Stiftungs- oder Fondskurator tätig. Dieser hat
-- 1. für das Entstehen der Stiftung oder des Fonds und die allenfalls erforderliche Erstellung einer Satzung zur Erfüllung der Voraussetzungen des § 7 Sorge zu tragen,
+(2) Bei Stiftungen oder Fonds von Todes wegen hat das Verlassenschaftsgericht die Finanzprokuratur von der letztwilligen Verfügung zu verständigen. Dieser obliegen die Abgabe der Erbantrittserklärung oder die Erklärung über die Annahme des Vermächtnisses zugunsten der letztwillig bedachten Stiftung oder des letztwillig bedachten Fonds sowie die Vertretung der Stiftung oder des Fonds bis zur Bestellung des Stiftungs- oder Fondskurators. Der Finanzprokuratur kommt überdies im Verfahren über die Zulässigkeit der Errichtung Parteistellung zu.
+(3) Unter Berücksichtigung der letztwilligen Gründungserklärung ist ein Stiftungs- oder Fondskurator von der Stiftungsbehörde zu bestellen, der
+- 1. für die allenfalls erforderliche Erstellung einer Satzung zur Erfüllung der Voraussetzungen des § 7 und die Registrierung der Stiftung oder des Fonds Sorge zu tragen,
 - 2. erforderlichenfalls den ersten Vorstand und das erste Prüfungsorgan zu bestellen sowie
-- 3. bis zur Bestellung des Stiftungs- oder Fondsvorstands die Stiftung oder den Fonds nach außen zu vertreten und das gewidmete Vermögen zu verwalten.
-(4) Bei Stiftungen oder Fonds von Todes wegen hat das Verlassenschaftsgericht die Finanzprokuratur von der letztwilligen Verfügung zu verständigen. Der Finanzprokuratur kommt im Verfahren über die Zulässigkeit der Errichtung Parteistellung zu.
+- 3. bis zur Bestellung des Stiftungs- oder Fondsvorstands die Stiftung oder den Fonds nach außen zu vertreten und das gewidmete Vermögen zu verwalten hat.
+(Anm.: § 4 aufgehoben durch BGBl. I Nr. 120/2016).
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40178250","since":"2016-01-01"} -->
@@ -226,13 +226,13 @@ für jedes Mitglied des Aufsichtsorgans (§ 21),
 (3) Dem Stiftungs- oder Fondsvorstand obliegt die Beschlussfassung in allen Angelegenheiten, die nicht ausdrücklich einem anderen Organ der Stiftung oder des Fonds vorbehalten sind.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40178255","since":"2016-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40189395","since":"2017-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Rechnungsprüfer**
 § 18. (1) Wenn
 - 1. weder ein Stiftungs- oder Fondsprüfer gemäß § 19 Abs. 2 zu bestellen ist noch
 - 2. ein Stiftungs- oder Fondsprüfer gemäß § 19 Abs. 1 bestellt wird,
-sind mindestens zwei Rechnungsprüfer zu bestellen.
+sind mindestens zwei fachlich geeignete Rechnungsprüfer zu bestellen.
 (2) Ist ein Aufsichtsorgan eingerichtet, bestellt dieses die Rechnungsprüfer. Ist kein Aufsichtsorgan eingerichtet, sind die Rechnungsprüfer
 - 1. zu Lebzeiten der Gründer von diesen und
 - 2. danach vom Stiftungs- oder Fondskurator (§ 13)
@@ -258,16 +258,16 @@ bestellt werden, bei denen keine Befangenheit oder Ausgeschlossenheit im Sinne d
 (6) Als Stiftungs- oder Fondsprüfer ausgeschlossen ist, wer einen Bestätigungsvermerk gemäß § 20 über die Prüfung des Jahresabschlusses der Stiftung oder des Fonds bereits in fünf Fällen gezeichnet hat. Dies gilt nicht nach einer Unterbrechung der Prüfungstätigkeit für zumindest zwei aufeinander folgende Geschäftsjahre.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40178257","since":"2016-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40189396","since":"2017-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Rechnungslegung und Kontrolltätigkeit**
-§ 20. (1) Der Stiftungs- oder Fondsvorstand hat dafür zu sorgen, dass die Finanzlage der Stiftung oder des Fonds rechtzeitig und hinreichend erkennbar ist. Er hat ein den Anforderungen der Stiftung oder des Fonds entsprechendes Rechnungswesen einzurichten und insbesondere für die laufende Aufzeichnung der Einnahmen und Ausgaben zu sorgen. Zum Ende des Rechnungsjahres hat der Stiftungs- oder Fondsvorstand innerhalb von fünf Monaten eine Einnahmen- und Ausgabenrechnung oder einen Jahresabschluss samt Vermögensübersicht zu erstellen.
+§ 20. (1) Der Stiftungs- oder Fondsvorstand hat dafür zu sorgen, dass die Finanzlage der Stiftung oder des Fonds rechtzeitig und hinreichend erkennbar ist. Er hat ein den Anforderungen der Stiftung oder des Fonds entsprechendes Rechnungswesen einzurichten und insbesondere für die laufende Aufzeichnung der Einnahmen und Ausgaben zu sorgen. Zum Ende des Rechnungsjahres hat der Stiftungs- oder Fondsvorstand innerhalb von fünf Monaten eine Einnahmen- und Ausgabenrechnung samt Vermögensübersicht oder einen Jahresabschluss zu erstellen.
 (2) Die Rechnungsprüfer oder der Stiftungs- oder Fondsprüfer haben die Finanzgebarung der Stiftung oder des Fonds im Hinblick auf die Ordnungsmäßigkeit der Rechnungslegung und die der Gründungserklärung entsprechende Verwendung der Mittel innerhalb von vier Monaten ab Erstellung der Einnahmen- und Ausgabenrechnung oder des Jahresabschlusses zu prüfen. Der Stiftungs- oder Fondsvorstand hat den Rechnungsprüfern oder dem Stiftungs- oder Fondsprüfer die erforderlichen Unterlagen vorzulegen und die erforderlichen Auskünfte zu erteilen.
-(3) Der Prüfungsbericht hat die Ordnungsmäßigkeit der Rechnungslegung und die der Gründungserklärung entsprechende Verwendung der Mittel zu bestätigen oder festgestellte Gebarungsmängel oder Gefahren für den Bestand der Stiftung oder des Fonds aufzuzeigen. Auf ungewöhnliche Einnahmen oder Ausgaben, vor allem auf Insichgeschäfte (§ 5 Abs. 5), ist besonders einzugehen.
+(3) Der Prüfungsbericht hat die Ordnungsmäßigkeit der Rechnungslegung und die der Gründungserklärung entsprechende Verwendung der Mittel zu bestätigen oder festgestellte Gebarungsmängel oder Gefahren für den Bestand der Stiftung oder des Fonds aufzuzeigen. Auf ungewöhnliche Einnahmen oder Ausgaben, vor allem auf Insichgeschäfte (§ 5 Abs. 5), ist besonders einzugehen. Für den Bestätigungsvermerk ist § 274 UGB sinngemäß anzuwenden.
 (4) Die Rechnungsprüfer oder der Stiftungs- oder Fondsprüfer haben den Prüfbericht nach Erstellung unverzüglich an den Stiftungs- oder Fondsvorstand sowie an das Aufsichtsorgan zu übermitteln. Der Stiftungs- oder Fondsvorstand hat die von den Rechnungsprüfern oder vom Stiftungs- oder Fondsprüfer aufgezeigten Gebarungsmängel zu beseitigen und Maßnahmen gegen aufgezeigte Gefahren zu treffen. Das Aufsichtsorgan hat die Umsetzung zu überwachen.
-(5) Bei groben Pflichtverletzungen haben die Rechnungsprüfer oder der Stiftungs- oder Fondsprüfer das Aufsichtsorgan zu informieren und dem Stiftungs- oder Fondsvorstand aufzutragen, binnen sechs Monaten ab Benachrichtigung die aufgezeigten Mängel zu beseitigen. Wird dem nicht entsprochen, haben die Rechnungsprüfer oder der Stiftungs- oder Fondsprüfer dies der Stiftungs- und Fondsbehörde mitzuteilen. Diese hat den Stiftungs- oder Fondsvorstand abzuberufen und den Gründer mit der Neubestellung zu beauftragen. Einem Rechtsmittel gegen die Abberufung kommt keine aufschiebende Wirkung zu.
+(5) Bei groben Pflichtverletzungen haben die Rechnungsprüfer oder der Stiftungs- oder Fondsprüfer das Aufsichtsorgan zu informieren und dem Stiftungs- oder Fondsvorstand aufzutragen, binnen sechs Monaten ab Benachrichtigung die aufgezeigten Mängel zu beseitigen. Wird dem nicht entsprochen, haben die Rechnungsprüfer oder der Stiftungs- oder Fondsprüfer dies der Stiftungs- und Fondsbehörde mitzuteilen. Diese hat den Stiftungs- oder Fondsvorstand abzuberufen und das allenfalls bestellte Aufsichtsorgan, oder, wenn ein solches nicht besteht, den Gründer, oder in Ermangelung eines solchen, den gemäß § 13 zu bestellenden Kurator mit der Neubestellung zu beauftragen. Einem Rechtsmittel gegen die Abberufung kommt keine aufschiebende Wirkung zu.
 (6) Der Stiftungs- oder Fondsvorstand von Stiftungen oder Fonds, bei denen die gewöhnlichen Ausgaben oder die Ausschüttungen jährlich in zwei aufeinander folgenden Rechnungsjahren jeweils höher als 1 Million Euro sind, hat ab dem folgenden Rechnungsjahr an Stelle der Einnahmen- und Ausgabenrechnung einen Jahresabschluss (Bilanz, Gewinn- und Verlustrechnung) aufzustellen. Die §§ 190 bis 216, 222 bis 226 Abs. 1, 226 Abs. 3 bis 234, 236 bis 239 Abs. 1 und 2 sowie § 243 UGB sind sinngemäß anzuwenden. Die Verpflichtung zur Aufstellung eines Jahresabschlusses entfällt, sobald der Schwellenwert in zwei aufeinander folgenden Rechnungsjahren nicht mehr überschritten wird.
-(7) Der Stiftungs- oder Fondsvorstand hat die Einnahmen- und Ausgabenrechnung oder den Jahresabschluss samt Vermögensübersicht, den Prüfbericht sowie einen Tätigkeitsbericht bis spätestens neun Monate nach Abschluss des Rechnungsjahres der Stiftungs- und Fondsbehörde zu übermitteln.
+(7) Der Stiftungs- oder Fondsvorstand hat die Einnahmen- und Ausgabenrechnung samt Vermögensübersicht oder den Jahresabschluss, den Prüfbericht sowie einen Tätigkeitsbericht bis spätestens neun Monate nach Abschluss des Rechnungsjahres der Stiftungs- und Fondsbehörde zu übermitteln.
 (8) Die Einnahmen- und Ausgabenrechnung oder der Jahresabschluss sind zudem dem Stiftungs- und Fondsregister zu übermitteln.
 
 ## § 21
@@ -316,7 +316,7 @@ bestellt werden, bei denen keine Befangenheit oder Ausgeschlossenheit im Sinne d
 (12) § 110 des Arbeitsverfassungsgesetzes (ArbVG), BGBl. Nr. 22/1974, sowie § 25 Abs. 2 des Privatstiftungsgesetzes, wenn ein Aufsichtsorgan ausschließlich gemäß Abs. 2 Z 3 einzurichten ist, gelten für Stiftungen und Fonds sinngemäß, wobei die Arbeitnehmervertreter bei Beschlüssen, die die besondere Zweckbestimmung im Sinne des § 132 Abs. 1 ArbVG betreffen, nicht stimmberechtigt sind.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40178259","since":"2016-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40189397","since":"2017-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **4. Abschnitt**
 **Stiftungs- und Fondsregister**
@@ -330,15 +330,16 @@ bestellt werden, bei denen keine Befangenheit oder Ausgeschlossenheit im Sinne d
 - 5. die Gründungserklärung sowie allfällige Änderungen der Gründungserklärung,
 - 6. Angaben zur Umwandlung oder Auflösung der Stiftung oder des Fonds sowie
 - 7. die Einnahmen- und Ausgabenrechnung oder den Jahresabschluss.
+(2a) Von einer Auskunft gemäß Abs. 1 sind personenbezogene Daten Dritter, die nach Abs. 2 Z 7 verarbeitet werden, auszunehmen.
 (3) Der Bundesminister für Inneres ist ermächtigt, zur Erfüllung seiner Aufgaben nach diesem Bundesgesetz die von ihm im Register gespeicherten Daten zu verwenden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40178260","since":"2016-01-01"} -->
+<!-- {"label":"§ 23","id":"NOR40189398","since":"2017-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Eintragung, Aufbewahrung und Verständigungspflichten**
 § 23. (1) In das Stiftungs- und Fondsregister sind die Entstehung einer Stiftung oder eines Fonds sowie unter einer laufenden Nummer jeweils das Datum und die Geschäftszahl der Bescheide oder der Erklärungen einzutragen, mit dem die im Abs. 3 angeführten Verfügungen der Stiftungs- und Fondsbehörde erfolgten. Bei einer Eintragung, die durch eine spätere Eintragung ihre Bedeutung verloren hat, ist dies deutlich erkennbar zu machen. In Auszüge (Abschriften) aus dem Stiftungs- und Fondsregister sind solche Eintragungen nur aufzunehmen, soweit dies beantragt oder nach den Umständen erforderlich ist.
 (2) Das Stiftungs- und Fondsregister ist dauernd aufzubewahren.
-(3) Die für Stiftungen und Fonds gemäß § 14 zuständigen Stiftungs- und Fondsbehörden haben alle Angaben, die in das Stiftungs- und Fondsregister aufzunehmen sind, dem Bundesminister für Inneres zu übermitteln. Von der erfolgten Eintragung in das Stiftungs- und Fondsregister sind die Stiftungs- und Fondsbehörden sowie die Stiftungen und Fonds zu verständigen.
+(3) Die für Stiftungen und Fonds gemäß § 14 zuständigen Stiftungs- und Fondsbehörden haben alle Angaben, die in das Stiftungs- und Fondsregister aufzunehmen sind, dem Bundesminister für Inneres zu übermitteln, der diese Informationen in das Stiftungs- und Fondsregister einzutragen hat. Von der erfolgten Eintragung in das Stiftungs- und Fondsregister sind die Stiftungs- und Fondsbehörden sowie die Stiftungen und Fonds zu verständigen.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40178261","since":"2016-01-01"} -->
@@ -388,7 +389,7 @@ bestellt werden, bei denen keine Befangenheit oder Ausgeschlossenheit im Sinne d
 (7) Der Stiftungs- oder Fondsvorstand hat die Gläubiger der Stiftung oder des Fonds unter Hinweis auf die Auflösung aufzufordern, ihre Ansprüche spätestens innerhalb eines Monats nach Veröffentlichung der Aufforderung anzumelden. Diese Aufforderung an die Gläubiger ist ohne Verzug im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen. § 213 des Aktiengesetzes 1965 über den Gläubigerschutz ist anzuwenden. Das verbleibende Vermögen der aufgelösten Stiftung oder des aufgelösten Fonds ist dem Letztbegünstigten zu übertragen und in Ermangelung eines solchen für vergleichbare Zwecke heranzuziehen. Soweit in der Gründungserklärung nichts anderes vorgesehen ist, teilen mehrere Letztbegünstigte zu gleichen Teilen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40178265","since":"2016-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR40189399","since":"2017-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **6. Abschnitt**
 **Übergangs- und Schlussbestimmungen**
@@ -398,7 +399,7 @@ bestellt werden, bei denen keine Befangenheit oder Ausgeschlossenheit im Sinne d
 - 2. in den Anwendungsbereich dieses Bundesgesetzes fallen und
 - 3. vor Inkrafttreten dieses Bundesgesetzes errichtet wurden,
 gelten als Stiftungen oder Fonds im Sinne dieses Bundesgesetzes. Auf solche Stiftungen und Fonds ist § 9 nicht anzuwenden.
-(2) Sofern Satzungen von Stiftungen und Fonds den Erfordernissen einer Gründungserklärung (§ 7) widersprechen, sind diese binnen 24 Monaten ab Inkrafttreten dieses Bundesgesetzes abzuändern und danach der Stiftungs- und Fondsbehörde vorzulegen. § 10 gilt sinngemäß. Für zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängige Verfahren sowie für Stiftungen oder Fonds von Todes wegen, die bereits vor Inkrafttreten dieses Bundesgesetzes letztwillig angeordnet wurden, gelten die Bestimmungen des Bundes-Stiftungs- und Fondsgesetzes, BGBl. Nr. 11/1975, in der Fassung des Verwaltungsgerichtsbarkeits-Anpassungsgesetzes-Inneres, BGBl. I Nr. 161/2013.
+(2) Sofern Satzungen von Stiftungen und Fonds den Erfordernissen einer Gründungserklärung (§ 7) widersprechen, sind diese binnen 24 Monaten ab Inkrafttreten dieses Bundesgesetzes abzuändern und danach der Stiftungs- und Fondsbehörde vorzulegen. § 10 gilt sinngemäß. Für zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängige Verfahren sowie für anhängige Verfahren über die Errichtung von Stiftungen oder Fonds von Todes wegen, die bereits vor Inkrafttreten dieses Bundesgesetzes letztwillig angeordnet wurden, gelten die Bestimmungen des Bundes-Stiftungs- und Fondsgesetzes, BGBl. Nr. 11/1975, in der Fassung des Verwaltungsgerichtsbarkeits-Anpassungsgesetzes-Inneres, BGBl. I Nr. 161/2013.
 (3) Auf bestehende Stiftungen oder Fonds, die Zwecken einer gesetzlich anerkannten Kirche oder Religionsgemeinschaft dienen und von Organen einer gesetzlich anerkannten Kirche oder Religionsgemeinschaft verwaltet werden, sind die Bestimmungen dieses Bundesgesetzes nicht anzuwenden. Ob es sich um solche Stiftungen oder Fonds handelt, ist auf Antrag der zuständigen kirchlichen Oberbehörde oder des Verwaltungsorgans dieser Stiftung oder dieses Fonds vom Bundeskanzler mit Bescheid festzustellen.
 
 ## § 29
@@ -428,7 +429,7 @@ gelten als Stiftungen oder Fonds im Sinne dieses Bundesgesetzes. Auf solche Stif
 § 31. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40189400","since":"2016-12-31","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 32","id":"NOR40189401","since":"2017-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Inkrafttreten**
 § 32. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2016 in Kraft; zeitgleich tritt das Bundes-Stiftungs- und Fondsgesetz, BGBl. Nr. 11/1975, außer Kraft. Auf die Fälle des § 28 Abs. 2 letzter Satz ist das Bundes-Stiftungs- und Fondsgesetz, BGBl. Nr. 11/1975, in der Fassung des Verwaltungsgerichtsbarkeits-Anpassungsgesetzes-Inneres, BGBl. I Nr. 161/2013, weiterhin anzuwenden.
