@@ -186,7 +186,7 @@ sicherzustellen, wenn sie Grund zur Annahme haben, daß deren Besitzer durch mi�
 § 16b. Schusswaffen und Munition sind sicher zu verwahren. Der Bundesminister für Inneres ist ermächtigt, durch Verordnung nähere Bestimmungen über die Anforderungen an eine sichere Verwahrung zu erlassen, sodass Waffen und Munition in zumutbarer Weise vor unberechtigtem Zugriff geschützt sind.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40119228","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
+<!-- {"label":"§ 17","id":"NOR40189778","since":"2017-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **3. Abschnitt**
 **Waffen der Kategorie A (Verbotene Waffen und Kriegsmaterial)**
@@ -200,6 +200,10 @@ sicherzustellen, wenn sie Grund zur Annahme haben, daß deren Besitzer durch mi�
 - 6. der unter der Bezeichnung „Schlagringe“, „Totschläger“ und „Stahlruten“ bekannten Hiebwaffen.
 (2) Der Bundesminister für Inneres ist ermächtigt, durch Verordnung Erwerb, Besitz, Einfuhr und Führen von Waffen oder Erwerb, Besitz und Einfuhr von Munition, die auf Grund ihrer Beschaffenheit, Wirkung oder Wirkungsweise eine besondere Gefahr für Leben oder Gesundheit von Menschen oder für fremdes Eigentum darstellen könnten, zu verbieten. Der Bundesminister für Inneres hat Munition für Faustfeuerwaffen mit Expansivgeschossen sowie Geschosse für diese Munition mit Ausnahme solcher für Jagd- und Sportwaffen, durch Verordnung zu verbieten.
 (3) Die Behörde kann verläßlichen Menschen, die das 21. Lebensjahr vollendet haben und überwiegendes berechtigtes Interesse an Erwerb, Einfuhr, Besitz oder Führen nachweisen, Ausnahmen von Verboten der Abs. 1 und 2 bewilligen. Diese Bewilligung kann befristet und an Auflagen gebunden werden. Die Bewilligung zum Besitz ist durch Ausstellung einer Waffenbesitzkarte, die Bewilligung zum Führen durch Ausstellung eines Waffenpasses zu erteilen. Im übrigen gelten für den Besitz und das Führen solcher Waffen oder Vorrichtungen die §§ 21 Abs. 4 sowie 25 bis 27.
+(3a) Sofern ein Arbeitgeber den Nachweis erbringt, dass
+- 1. er Arbeitnehmer hauptberuflich beschäftigt, zu deren wesentlicher Verpflichtung der Abschuss von Wild und Schädlingen gehört und
+- 2. die Verwendung von Vorrichtungen zur Dämpfung des Schussknalles für Schusswaffen der Kategorie C und D zweckmäßig und zum Schutz der Gesundheit dieser Arbeitnehmer im Sinne des ArbeitnehmerInnenschutzgesetzes – ASchG, BGBl. I Nr. 450/1994, oder dem Landarbeitsgesetz – LAG, BGBl. Nr. 287/1984, im Rahmen der Berufsausübung geboten ist,
+kann die Behörde auf Antrag des Arbeitgebers Ausnahmen vom Verbot des Erwerbs und Besitzes einer bestimmten Anzahl an Vorrichtungen nach Z 2 erteilen. Diese Bewilligung kann befristet und an Auflagen gebunden werden. Der Besitz und das Führen von Vorrichtungen zur Dämpfung des Schussknalles für Schusswaffen der Kategorie C und D ist Arbeitnehmern dieses Arbeitgebers bei der Ausübung der Jagd im Rahmen des Arbeitsverhältnisses ohne Bewilligung erlaubt. Der Arbeitgeber hat Name, Adresse und Geburtsdatum der Arbeitnehmer, die solche Vorrichtungen verwenden dürfen, evident zu halten und auf Verlangen der Behörde bekannt zu geben.
 (4) Gegenstände, auf die sich eine Verordnung gemäß Abs. 2 bezieht und die sich bereits im Besitz von Personen befinden, gelten ab Inkrafttreten der Verordnung als verfallen und sind binnen 3 Monaten der Behörde abzuliefern. Die Behörde hat dem Betroffenen auf Antrag für die verfallenen Waffen, soweit er deren rechtmäßigen Erwerb glaubhaft macht, mittels Bescheides eine angemessene Entschädigung zuzuerkennen. Ein solcher Antrag ist binnen einem Jahr ab Inkrafttreten der Verordnung nach Abs. 2 zu stellen.
 
 ## § 18
@@ -244,11 +248,13 @@ sicherzustellen, wenn sie Grund zur Annahme haben, daß deren Besitzer durch mi�
 (6) Für die drucktechnische und elektronische Einbringung der Daten in die Waffenbesitzkarte und den Waffenpass bedienen sich die Behörden eines gemeinsamen Dienstleisters. Dieser hat die ihm überlassenen Daten zu löschen, sobald er diese nicht mehr benötigt, spätestens jedoch nach Ablauf von zwei Monaten nach Versendung der Waffenbesitzkarte oder des Waffenpasses. Der Dienstleister hat die Versendung der Waffenbesitzkarte oder des Waffenpasses entsprechend der Zustellverfügung der Behörde für diese zu veranlassen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40119233","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
+<!-- {"label":"§ 22","id":"NOR40189779","since":"2017-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Rechtfertigung und Bedarf**
 § 22. (1) Eine Rechtfertigung im Sinne des § 21 Abs. 1 ist jedenfalls als gegeben anzunehmen, wenn der Betroffene glaubhaft macht, daß er die Schusswaffe der Kategorie B innerhalb von Wohn- oder Betriebsräumen oder seiner eingefriedeten Liegenschaften zur Selbstverteidigung bereithalten will.
-(2) Ein Bedarf im Sinne des § 21 Abs. 2 ist jedenfalls als gegeben anzunehmen, wenn der Betroffene glaubhaft macht, daß er außerhalb von Wohn- oder Betriebsräumen oder seiner eingefriedeten Liegenschaften besonderen Gefahren ausgesetzt ist, denen am zweckmäßigsten mit Waffengewalt wirksam begegnet werden kann.
+(2) Ein Bedarf im Sinne des § 21 Abs. 2 ist jedenfalls als gegeben anzunehmen, wenn
+- 1. der Betroffene glaubhaft macht, dass er außerhalb von Wohn- oder Betriebsräumen oder seiner eingefriedeten Liegenschaften besonderen Gefahren ausgesetzt ist, denen am zweckmäßigsten mit Waffengewalt wirksam begegnet werden kann oder
+- 2. es sich um ein Organ des öffentlichen Sicherheitsdienstes handelt (§ 5 Abs. 2 SPG). Diesfalls ist der Waffenpass dahingehend zu beschränken, dass nur Waffen mit Kaliber 9 mm oder darunter geführt werden dürfen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40154791","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
@@ -347,6 +353,14 @@ Der Gewerbetreibende hat das Unterlassen der Registrierung dem Betroffenen mitzu
 (9) Ist der Besitz an einer Schusswaffe im Ausland entstanden, so entsteht die Registrierungspflicht gemäß Abs. 1 oder Abs. 2 mit dem Verbringen oder der Einfuhr dieser Waffe ins Bundesgebiet.
 (10) Die Behörde hat auf Grund der in der Zentralen Informationssammlung (§ 55) enthaltenen Registrierungsdaten auf Antrag zu bescheinigen, welche Schusswaffen aktuell und seit wann diese auf den Antragsteller registriert sind (Waffenregisterbescheinigung).
 (11) Nach Maßgabe der technischen Möglichkeiten kann die Waffenregisterbescheinigung auch im Datenfernverkehr aus dem ZWR unter Verwendung der Funktion der Bürgerkarte (§§ 4 ff E-GovG) kostenfrei beantragt und ausgestellt werden.
+
+## § 33a
+<!-- {"label":"§ 33a","id":"NOR40189788","since":"2017-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+
+**Register traditioneller Schützenvereinigungen**
+§ 33a. (1) Von der Registrierungspflicht gemäß § 33 sind Schusswaffen traditioneller Schützenvereinigungen der Kategorie C und D ausgenommen, die von diesen in einem elektronischen Register verwaltet werden, wenn die jeweilige Schützenvereinigung dem Bundesminister für Inneres anzeigt, dass sie ein solches Register führt.
+(2) Im Fall des Abs. 1 hat die traditionelle Schützenvereinigung jede Änderung eines Verantwortlichen (§ 33 Abs. 1) und jeden Erwerb nach Kategorie, Marke, Type, Kaliber und Herstellungsnummer bestimmter Schusswaffen zumindest alle sechs Monate der nach dem Sitz der traditionellen Schützenvereinigung zuständigen Waffenbehörde zur Eintragung in die Zentrale Informationssammlung (§ 55) zu melden.
+(3) Auf Verlangen der Behörde oder eines Organs des öffentlichen Sicherheitsdienstes ist die traditionelle Schützenvereinigung verpflichtet, diesen Zugriff auf den Datenbestand des Registers zu gewähren und einen Ausdruck auszuhändigen.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40119242","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
@@ -594,7 +608,7 @@ ist vom ordentlichen Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geld
 (4) Gemäß Abs. 3 abgelieferte Waffen oder Gegenstände gelten als verfallen. Sie sind dem Betroffenen jedoch wieder auszufolgen, sofern dieser innerhalb von sechs Monaten die Erlangung der für den Besitz dieser Waffen oder Gegenstände erforderlichen behördlichen Bewilligung nachweist. § 43 Abs. 3 gilt mit der Maßgabe, daß keine Entschädigung gebührt, wenn sie dem zustehen würde, der das tatbestandmäßige Verhalten verwirklicht hat oder an diesem beteiligt war.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40169891","since":"2015-05-01","amended_by":"BGBl. I Nr. 52/2015"} -->
+<!-- {"label":"§ 51","id":"NOR40189782","since":"2017-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Verwaltungsübertretungen**
 § 51. (1) Sofern das Verhalten nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 3 600 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen, wer entgegen diesem Bundesgesetz oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung
@@ -606,7 +620,7 @@ ist vom ordentlichen Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geld
 - 6. gegen Auflagen verstößt, die gemäß §§ 17 Abs. 3 oder 18 Abs. 3 erteilt worden sind;
 - 7. eine gemäß § 33 erforderliche Registrierung unterlässt;
 - 8. eine gemäß § 41 Abs. 1 erforderliche Meldung unterlässt oder einem mit Bescheid erlassenen Verwahrungsverbot (§ 41 Abs. 3) zuwiderhandelt;
-- 9. Schusswaffen nicht gemäß § 16a sicher verwahrt;
+- 9. Schusswaffen nicht gemäß § 16b sicher verwahrt;
 - 10. es unterlässt, eine Kennzeichnung gemäß § 58 Abs. 6 durchführen zu lassen,
 - 11. entgegen einer gemäß § 42 Abs. 5a mit Verordnung getroffenen Anordnung einen Gefahrenbereich nicht verlässt oder entgegen der Untersagung betritt.
 Der Versuch ist strafbar.
@@ -624,10 +638,10 @@ Der Versuch ist strafbar.
 (2) Die verfallenen Gegenstände gehen in das Eigentum des Bundes über.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12066090","since":"1997-07-01"} -->
+<!-- {"label":"§ 53","id":"NOR40189783","since":"2017-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Durchsuchungsermächtigung**
-§ 53. Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, eine Durchsuchung der Kleidung von Menschen und der von diesen mitgeführten Fahrzeuge und Behältnisse (Koffer, Taschen u. dgl.) an Orten vorzunehmen, an denen auf Grund eines konkreten Hinweises oder sonstiger bestimmter Tatsachen der dringende Verdacht besteht, daß einem Verbot der Einfuhr, der Ausfuhr, des Besitzes oder des Führens von Kriegsmaterial oder von Waffen und Munition, die nicht Kriegsmaterial sind, nach diesem oder anderen Bundesgesetzen zuwidergehandelt wird. Die §§ 50 SPG und 142 Abs. 1 der Strafprozeßordnung 1975, BGBl. Nr. 631, gelten.
+§ 53. Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, eine Durchsuchung der Kleidung von Menschen und der von diesen mitgeführten Fahrzeuge und Behältnisse (Koffer, Taschen u. dgl.) an Orten vorzunehmen, an denen auf Grund eines konkreten Hinweises oder sonstiger bestimmter Tatsachen der dringende Verdacht besteht, daß einem Verbot der Einfuhr, der Ausfuhr, des Besitzes oder des Führens von Kriegsmaterial oder von Waffen und Munition, die nicht Kriegsmaterial sind, nach diesem oder anderen Bundesgesetzen zuwidergehandelt wird. Die §§ 50 SPG und 121 Abs. 3 der Strafprozeßordnung 1975, BGBl. Nr. 631, gelten.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40119259","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
@@ -724,7 +738,7 @@ ermitteln und im Rahmen einer Zentralen Informationssammlung gemeinsam verarbeit
 (2) Soweit in anderen Bundesgesetzen auf Bestimmungen des Waffengesetzes 1986 verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40140678","since":"2013-01-01","amended_by":"BGBl. I Nr. 63/2012"} -->
+<!-- {"label":"§ 61","id":"NOR40189785","since":"2017-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Vollziehung**
 § 61. Mit der Vollziehung ist betraut hinsichtlich
@@ -733,12 +747,12 @@ ermitteln und im Rahmen einer Zentralen Informationssammlung gemeinsam verarbeit
 - 3. der §§ 5 und 18 der Bundesminister für Landesverteidigung und Sport im Einvernehmen mit dem Bundesminister für Inneres;
 - 3a. des § 42a der Bundesminister für Landesverteidigung und Sport im Einvernehmen mit dem Bundesminister für Finanzen;
 - 3b. des § 42 Abs. 5 bis 7 der Bundesminister für Landesverteidigung und Sport;
-- 3c. der §§ 42b und 58 Abs. 6 bis 9 der Bundesminister für Landesverteidigung und Sport soweit Kriegsmaterial betroffen ist;
+- 3c. der §§ 42b, 44 und 58 Abs. 6 bis 9 der Bundesminister für Landesverteidigung und Sport soweit Kriegsmaterial betroffen ist;
 - 4. der übrigen Bestimmungen der Bundesminister für Inneres, und zwar hinsichtlich
   - a) der §§ 17 Abs. 3, 30, 32 bis 34 im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend;
   - b) des § 39 Abs. 1 im Einvernehmen mit dem Bundesminister für Finanzen;
   - c) des § 39 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten;
-  - d) des § 42 – soweit nicht die Vollziehung nach Z 3b dem Bundesminister für Landesverteidigung und Sport obliegt – im Einvernehmen mit dem Bundesminister für Justiz und soweit Kriegsmaterial betroffen ist mit dem Bundesminister für Landesverteidigung und Sport;
+  - d) des § 42 – soweit nicht die Vollziehung nach Z 3b dem Bundesminister für Landesverteidigung und Sport obliegt – im Einvernehmen mit dem Bundesminister für Justiz und – soweit Kriegsmaterial betroffen ist – mit dem Bundesminister für Landesverteidigung und Sport;
   - e) des § 43 im Einvernehmen mit dem Bundesminister für Landesverteidigung und Sport, sofern Kriegsmaterial betroffen ist;
   - f) des § 47 Abs. 2 und 3 im Einvernehmen mit den Bundesministern für Wirtschaft, Familie und Jugend und europäische und internationale Angelegenheiten.
 
