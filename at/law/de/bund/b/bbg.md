@@ -318,10 +318,10 @@ Bei gleicher sonstiger Eignung ist einem Menschen mit Behinderung bei der Bestel
 (2) Bei Vorliegen berücksichtigungswürdiger Umstände, insbesondere im Bereich der Familien-, Einkommens- und Vermögensverhältnisse des Empfängers, kann auf die Rückzahlung verzichtet, die Forderung gestundet oder die Abstattung in Raten bewilligt werden. Alle noch aushaftenden Teilbeträge werden aber sofort fällig, wenn der Ersatzpflichtige mit mindestens zwei Raten im Verzug ist.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40059703","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 27","id":"NOR40190449","since":"2017-01-01","amended_by":"BGBl. I Nr. 18/2017"} -->
 
 **Zuständigkeit**
-§ 27. Die Ansuchen um Gewährung von Zuwendungen sind unter Anschluss der Nachweise für das Vorliegen der Voraussetzungen beim Bundesministerium für soziale Sicherheit und Generationen oder beim Bundesamt für Soziales und Behindertenwesen einzubringen.
+§ 27. Die Ansuchen um Gewährung von Zuwendungen sind unter Anschluss der Nachweise für das Vorliegen der Voraussetzungen beim Bundesministerium für Arbeit, Soziales und Konsumentenschutz, beim Bundesamt für Soziales und Behindertenwesen oder bei einem Rehabilitationsträger gemäß § 3 einzubringen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12104713","since":"1990-07-01"} -->
