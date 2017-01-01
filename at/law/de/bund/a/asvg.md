@@ -1192,7 +1192,7 @@ Der Dienstgeber hat dafür zu sorgen, dass bei seiner Abwesenheit von der Betrie
 - 6. bei den nach § 4 Abs. 1 Z 6 pflichtversicherten Personen die Bezüge, die diese Personen aus der die Pflichtversicherung begründenden Tätigkeit erzielen;
 - 7. bei den nach § 8 Abs. 1 Z 1 lit. e pflichtversicherten Personen das Monatsgeld, die Dienstgradzulage, die Anerkennungsprämie, die Monatsprämie, die Einsatzvergütung, die Ausbildungsprämie, die Journaldienstvergütung und die Auslandsübungszulage nach dem Heeresgebührengesetz 2001, BGBl. I Nr. 31;
 - 8. bei den nach § 4 Abs. 1 Z 10 pflichtversicherten Personen der Ausbildungsbeitrag (§ 2c Abs. 2 und 3 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86);
-- 8a. bei den nach § 4 Abs. 1 Z 11 pflichtversicherten Personen der Betrag nach § 5 Abs. 2 Z 2;
+- 8a. bei den nach § 4 Abs. 1 Z 11 pflichtversicherten Personen der Betrag nach § 5 Abs. 2;
 - 9. bei den nach § 4 Abs. 1 Z 12 pflichtversicherten Personen die Geldleistung gemäß § 4 Abs. 1 des Militärberufsförderungsgesetzes;
 - 10. bei Dienstnehmern, für die dem Dienstgeber ein Altersteilzeitgeld, eine Altersteilzeitbeihilfe oder eine Beihilfe zum Solidaritätsprämienmodell gewährt wird – abweichend von Z 1 –, die Beitragsgrundlage vor Herabsetzung der Normalarbeitszeit;
 - 11. bei den nach § 8 Abs. 1 Z 2 lit. h pflichtversicherten Personen der Ausbildungsbeitrag nach § 6f des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste einschließlich einer gesonderten Abgeltung für die Mitwirkung an der Durchführung der Aufgaben der Universität (Universität der Künste) im Rahmen der Teilrechtsfähigkeit;
@@ -1202,12 +1202,12 @@ Der Dienstgeber hat dafür zu sorgen, dass bei seiner Abwesenheit von der Betrie
   - b) bei Bezug von Notstandshilfe oder erweiterter Überbrückungshilfe sowie bei Nichtbezug von Notstandshilfe oder erweiterter Überbrückungshilfe ausschließlich wegen Anrechnung des Einkommens des Partners/der Partnerin 92% des Wertes nach lit. a;
   - c) bei Ruhen des Anspruches auf Arbeitslosengeld oder Überbrückungshilfe oder Notstandshilfe oder erweiterte Überbrückungshilfe für Zeiten des Anspruches auf Urlaubsentschädigung nach § 16 Abs. 1 lit. l AlVG, in denen keine Pflichtversicherung in der Sozialversicherung besteht, 70% des durchschnittlichen monatlichen Entgelts (§ 49), ermittelt aus der letzten vor dem Ruhen liegenden Jahresbeitragsgrundlage;
   - d) bei Bezug einer Sonderunterstützung nach dem Sonderunterstützungsgesetz oder eines Bildungsteilzeitgeldes oder einer Beihilfe zur Deckung des Lebensunterhaltes (auch in Form eines Fachkräftestipendiums) diese Geldleistung;
-- 14. bei den nach § 8 Abs. 1 Z 2 lit. c pflichtversicherten Bezieher/inne/n von Krankengeld sowie den nach § 8 Abs. 1 Z 1 lit. d pflichtversicherten Bezieher/inne/n von Rehabilitationsgeld das Dreißigfache der Bemessungsgrundlage nach § 125 oder – soweit es sich um Krankengeldbezug von Personen nach § 8 Abs. 1 Z 2 lit. b handelt – das für die jeweilige Leistung nach Z 13 lit. a bis d Geltende oder – soweit es sich um den Krankengeldbezug von Selbstversicherten handelt, die nach § 19a Abs. 6 als Pflichtversicherte gelten – der Betrag nach § 5 Abs. 2 Z 2,
-- 15. bei den nach § 8 Abs. 1 Z 2 lit. d sublit. aa pflichtversicherten Präsenz- oder Ausbildungsdienst Leistenden 1 735,06 €;
+- 14. bei den nach § 8 Abs. 1 Z 2 lit. c pflichtversicherten Bezieher/inne/n von Krankengeld sowie den nach § 8 Abs. 1 Z 1 lit. d pflichtversicherten Bezieher/inne/n von Rehabilitationsgeld das Dreißigfache der Bemessungsgrundlage nach § 125 oder – soweit es sich um Krankengeldbezug von Personen nach § 8 Abs. 1 Z 2 lit. b handelt – das für die jeweilige Leistung nach Z 13 lit. a bis d Geltende oder – soweit es sich um den Krankengeldbezug von Selbstversicherten handelt, die nach § 19a Abs. 6 als Pflichtversicherte gelten – der Betrag nach § 5 Abs. 2,
+- 15. bei den nach § 8 Abs. 1 Z 2 lit. d sublit. aa pflichtversicherten Präsenz- oder Ausbildungsdienst Leistenden 1 350 € (Anm.: gemäß BGBl. II Nr. 391/2016 für das Kalenderjahr 2017: 1 776,70 €);
 - 15a. bei den nach § 8 Abs. 1 Z 2 lit. d sublit. bb pflichtversicherten Ausbildungsdienst Leistenden, 133 % des Monatsgeldes, der Dienstgradzulage, der Anerkennungsprämie, der Monatsprämie, der Einsatzvergütung, der Ausbildungsprämie, der Journaldienstvergütung und der Auslandsübungszulage nach dem Heeresgebührengesetz 2001;
-- 16. bei den nach § 8 Abs. 1 Z 2 lit. e pflichtversicherten Zivildienstleistenden 1 735,06 €;
+- 16. bei den nach § 8 Abs. 1 Z 2 lit. e pflichtversicherten Zivildienstleistenden 1 350 € (Anm.: für 2017: 1 776,70 €);
 - 17. bei den nach § 8 Abs. 1 Z 2 lit. f pflichtversicherten ÜbergangsgeldbezieherInnen das Übergangsgeld;
-- 18. bei den nach § 8 Abs. 1 Z 2 lit. g pflichtversicherten Erziehenden 1 735,06 €;
+- 18. bei den nach § 8 Abs. 1 Z 2 lit. g pflichtversicherten Erziehenden 1 350 € (Anm.: für 2017: 1 776,70 €);
 - 19. bei den nach § 8 Abs. 1 Z 2 lit. j Pflichtversicherten das aliquote Pflegekarenzgeld sowie die Kinderzuschläge nach § 21c des Bundespflegegeldgesetzes;
 - 19a. bei den nach § 8 Abs. 1 Z 4a pflichtversicherten Personen der Betrag nach § 5 Abs. 2;
 - 20. bei den nach § 8 Abs. 1 Z 5 Pflichtversicherten das Überbrückungsgeld.
@@ -1217,9 +1217,9 @@ An die Stelle des in den Z 15, 16 und 18 genannten Betrages tritt ab 1. Jänner 
 (4) Zur allgemeinen Beitragsgrundlage gehören bei den in einem Ausbildungsverhältnis stehenden Pflichtversicherten (§ 4 Abs. 1 Z 4 und 5) nicht Bezüge im Sinne des § 49 Abs. 3 und 4.
 (5) Die allgemeine Beitragsgrundlage erhöht sich um den Betrag der auf den Versicherten entfallenden Beiträge zu einer nach diesem Bundesgesetz geregelten Versicherung sowie der auf den Versicherten entfallenden Abgaben, soweit diese vom Dienstgeber zur Zahlung übernommen werden.
 (6) Als täglicher Arbeitsverdienst ist anzunehmen:
-- a) bei Pflichtversicherten nach § 4 Abs. 1 Z. 8 und bei Pflichtversicherten nach § 8 Abs. 1 Z 2, die Umschulungsgeld beziehen, der Betrag von 70,28 €;
-- b) bei Pflichtversicherten nach § 8 Abs. 1 Z 4 der Betrag von 36,71 €;
-- c) bei Pflichtversicherten, die kein Entgelt oder keine Bezüge der im Abs. 1 Z. 2 bezeichneten Art erhalten, der Betrag von 26,09 €.
+- a) bei Pflichtversicherten nach § 4 Abs. 1 Z. 8 und bei Pflichtversicherten nach § 8 Abs. 1 Z 2, die Umschulungsgeld beziehen, der Betrag von 50,07 € (Anm.: für 2017: 71,97 €);
+- b) bei Pflichtversicherten nach § 8 Abs. 1 Z 4 der Betrag von 26,16 € (Anm.: für 2017: 37,59 €);
+- c) bei Pflichtversicherten, die kein Entgelt oder keine Bezüge der im Abs. 1 Z. 2 bezeichneten Art erhalten, der Betrag von 18,60 € (Anm.: für 2017: 26,72 €).
 An die Stelle dieser Beträge treten ab Beginn eines jeden Beitragsjahres (§ 242 Abs. 10) die unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
 (7) Im Falle einer abweichenden Vereinbarung der Arbeitszeit gilt das Entgelt für jene Zeiträume als erworben, die der Versicherte eingearbeitet hat. Dies gilt auch dann, wenn bei Durchrechnung der Normalarbeitszeit gemäß § 4 Abs. 4 und 6 des Arbeitszeitgesetzes festgelegt ist, daß der Dienstnehmer nach der jeweils tatsächlich geleisteten Arbeitszeit entlohnt wird.
 (8) Gebührt Versicherten gemäß § 4 Abs. 4 der Arbeitsverdienst für längere Zeiträume als einen Kalendermonat, so ist der im Beitragszeitraum gebührende Arbeitsverdienst durch Teilung des gesamten Arbeitsverdienstes durch die Anzahl der Kalendermonate der Pflichtversicherung auf Grund der Tätigkeit (Leistungserbringung) zu ermitteln. Dabei sind Kalendermonate, die nur zum Teil von der vereinbarten Tätigkeit (Leistung) ausgefüllt werden, als volle Kalendermonate zu zählen.
@@ -1405,7 +1405,7 @@ der allgemeinen Beitragsgrundlage.
 
 **Allgemeine Beiträge für Teilversicherte.**
 § 52. (1) Für Teilversicherte nach § 7 ist in den Versicherungen, in die sie einbezogen sind, unbeschadet der Sondervorschriften des § 71, als allgemeiner Beitrag der nach § 51 Abs. 1 in Betracht kommende Hundertsatz von deren allgemeiner Beitragsgrundlage zu entrichten. In der Unfallversicherung der öffentlichen Verwalter (§ 7 Z. 3 lit. c) ist der Beitrag zur Gänze vom Versicherten zu tragen. Im übrigen gilt für die Aufteilung der Beiträge zwischen Versicherten und Dienstgebern § 51 Abs. 3 unbeschadet der Sondervorschriften des § 53.
-(2) Für Teilversicherte nach § 8 Abs. 1 Z 4 sind in der Krankenversicherung die Beiträge mit dem gleichen Hundertsatz der Beitragsgrundlage (§ 44 Abs. 6 lit. b) zu bemessen, wie er im § 51 Abs. 1 Z 1 lit. f festgesetzt ist; für die Unfallversicherung beläuft sich der monatliche Beitrag auf 5,17 €; an die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. Diese Beiträge sind zur Gänze vom Bund zu tragen.
+(2) Für Teilversicherte nach § 8 Abs. 1 Z 4 sind in der Krankenversicherung die Beiträge mit dem gleichen Hundertsatz der Beitragsgrundlage (§ 44 Abs. 6 lit. b) zu bemessen, wie er im § 51 Abs. 1 Z 1 lit. f festgesetzt ist; für die Unfallversicherung beläuft sich der monatliche Beitrag auf 5,05 € (Anm. 1); an die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. Diese Beiträge sind zur Gänze vom Bund zu tragen.
 (2a) Für Teilversicherte nach § 8 Abs. 1 Z 4a sind die Beiträge nach dem gleichen Hundertsatz der Beitragsgrundlage (§ 44 Abs. 1 Z 19a) zu bemessen, wie er im § 51 Abs. 1 Z 1 lit. f bzw. Z 2 festgesetzt ist. Hinsichtlich der Krankenversicherung ist der Beitrag zur Gänze vom jeweiligen Träger nach dem Freiwilligengesetz zu tragen, hinsichtlich der Unfallversicherung ist der Beitrag zur Gänze vom Bund zu tragen.
 (3) Für Teilversicherte nach § 8 Abs. 1 Z 1 lit. e sind die Beiträge mit dem gleichen Hundertsatz der Beitragsgrundlage (§ 44 Abs. 1 Z 7) zu bemessen, wie er in § 51 Abs. 1 Z 1 lit. a bzw. Z 3 festgesetzt ist; diese Beiträge sind zur Gänze aus Mitteln des Bundesministeriums für Landesverteidigung und Sport zu tragen.
 (3a) Für Teilversicherte nach § 8 Abs. 1 Z 5 sind die Beiträge mit dem gleichen Hundertsatz der Beitragsgrundlage (§ 44 Abs. 1 Z 20) zu bemessen, wie er in § 51 Abs. 1 Z 1 lit. b bzw. Z 3 festgesetzt ist; diese Beiträge sind zur Gänze aus Mitteln der BauarbeiterUrlaubs- und Abfertigungskasse zu tragen.
@@ -1419,6 +1419,8 @@ der allgemeinen Beitragsgrundlage.
 - 6. für Teilversicherte nach § 8 Abs. 1 Z 2 lit. j
   - a) aus Mitteln des Bundes für Pflegegeldaufwendungen, wenn es sich um Fälle des § 21c Abs. 1 des Bundespflegegeldgesetzes handelt;
   - b) aus Mitteln des Bundes, wenn es sich um Fälle des § 21c Abs. 3 des Bundespflegegeldgesetzes handelt.
+(________________
+Anm. 1: gemäß BGBl. II Nr. 391/2016 für 2017: 5,29 €)
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40154344","since":"2014-01-01","amended_by":"BGBl. I Nr. 187/2013"} -->
