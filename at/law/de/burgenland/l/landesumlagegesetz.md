@@ -19,17 +19,17 @@ language_status: "official"
 Von den Gemeinden (einschließlich der Städte mit eigenem Statut) des Landes Burgenland ist an das Land eine Umlage (Landesumlage) zu entrichten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40017572","since":"2016-01-01","amended_by":"LGBl. Nr. 60/2015"} -->
+<!-- {"label":"§ 2","id":"LBG40018743","since":"2017-01-01","amended_by":"LGBl. Nr. 8/2017"} -->
 
 **§ 2**
-Die Höhe der Landesumlage wird für das Jahr 2016 mit 7,6% der ungekürzten rechnungsmäßigen Ertragsanteile der Gemeinden an den gemeinschaftlichen Bundesabgaben mit Ausnahme der Werbeabgabe und des Ausgleichs für die Abschaffung der Selbstträgerschaft festgesetzt.
+Die Höhe der Landesumlage wird für das Jahr 2017 mit 7,6% der ungekürzten rechnungsmäßigen Ertragsanteile der Gemeinden an den gemeinschaftlichen Bundesabgaben festgesetzt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40010011","since":"2010-01-01","amended_by":"LGBl. Nr. 15/2010"} -->
+<!-- {"label":"§ 3","id":"LBG40018744","since":"2017-01-01","amended_by":"LGBl. Nr. 8/2017"} -->
 
 **§ 3**
 (1) Die Landesumlage wird auf die Gemeinden im Verhältnis ihrer Finanzkraft aufgeteilt.
-(2) Die Finanzkraft wird nach § 11 Abs. 4 des Finanzausgleichsgesetzes 2008, BGBl. I Nr. 103/2007 ermittelt.
+(2) Die Finanzkraft wird nach § 25 Abs. 2 Z 2 des Finanzausgleichsgesetzes 2017, BGBl. I Nr. 116/2016 ermittelt.
 (3) Eine rechnungsmäßig unter Null sinkende Finanzkraft ist gleich Null zu setzen.
 
 ## § 4
@@ -40,7 +40,7 @@ Die Höhe der Landesumlage wird für das Jahr 2016 mit 7,6% der ungekürzten rec
 (2) Die endgültige Abrechnung der Landesumlage erfolgt anläßlich der Abrechnung der Ertragsanteile der Gemeinden auf Grund des Rechnungsabschlusses des Bundes.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40017573","since":"2016-01-01","amended_by":"LGBl. Nr. 60/2015"} -->
+<!-- {"label":"§ 5","id":"LBG40018745","since":"2017-01-01","amended_by":"LGBl. Nr. 8/2017"} -->
 
 **§ 5**
 (1) Dieses Gesetz tritt am 1. Jänner 1993 in Kraft.
@@ -53,3 +53,4 @@ Die Höhe der Landesumlage wird für das Jahr 2016 mit 7,6% der ungekürzten rec
 (8) § 2 in der Fassung der Novelle LGBl. Nr. 71/2013 tritt mit 1. Jänner 2014 in Kraft.
 (9) § 2 in der Fassung der Novelle LGBl. Nr. 4/2015 tritt mit 1. Jänner 2015 in Kraft.
 (10) § 2 in der Fassung der Novelle LGBl. Nr. 60/2015 tritt mit 1. Jänner 2016 in Kraft.
+(11) § 2 und § 3 Abs. 2 in der Fassung der Novelle LGBl. Nr. 8/2017 treten mit 1. Jänner 2017 in Kraft.
