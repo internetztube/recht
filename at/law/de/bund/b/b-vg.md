@@ -878,9 +878,9 @@ Artikel 60. (1) Der Bundespräsident wird vom Bundesvolk auf Grund des gleichen,
 (6) Vor Ablauf der Funktionsperiode kann der Bundespräsident durch Volksabstimmung abgesetzt werden. Die Volksabstimmung ist durchzuführen, wenn die Bundesversammlung es verlangt. Die Bundesversammlung ist zu diesem Zweck vom Bundeskanzler einzuberufen, wenn der Nationalrat einen solchen Antrag beschlossen hat. Zum Beschluss des Nationalrates ist die Anwesenheit von mindestens der Hälfte der Mitglieder und eine Mehrheit von zwei Dritteln der abgegebenen Stimmen erforderlich. Durch einen derartigen Beschluss des Nationalrates ist der Bundespräsident an der ferneren Ausübung seines Amtes verhindert. Die Ablehnung der Absetzung durch die Volksabstimmung gilt als neue Wahl und hat die Auflösung des Nationalrates (Art. 29 Abs. 1) zur Folge. Auch in diesem Fall darf die gesamte Funktionsperiode des Bundespräsidenten nicht mehr als zwölf Jahre dauern.
 
 ## Art. 61
-<!-- {"label":"Art. 61","id":"NOR12002735","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 61","id":"NOR40180894","since":"2017-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
 
-Artikel 61. (1) Der Bundespräsident darf während seiner Amtstätigkeit keinem allgemeinen Vertretungskörper angehören und keinen anderen Beruf ausüben.
+Artikel 61. (1) Der Bundespräsident darf während seiner Amtstätigkeit keinem allgemeinen Vertretungskörper angehören, keinen anderen Beruf ausüben und muss zum Nationalrat wählbar sein.
 (2) Der Titel „Bundespräsident“ darf auch mit einem Zusatz oder im Zusammenhange mit anderen Bezeichnungen von niemandem anderen geführt werden. Er ist gesetzlich geschützt.
 
 ## Art. 62
@@ -935,11 +935,12 @@ Artikel 67a. (1) Zur Unterstützung des Bundespräsidenten bei der Besorgung sei
 (2) Art. 67 gilt nicht für die Erlassung der Geschäftsordnung der Präsidentschaftskanzlei, für die Ernennung von Bediensteten der Präsidentschaftskanzlei und die Verleihung von Amtstiteln an diese sowie für Akte des Bundespräsidenten in Ausübung der Diensthoheit diesen gegenüber.
 
 ## Art. 68
-<!-- {"label":"Art. 68","id":"NOR40045788","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 68","id":"NOR40180895","since":"2017-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
 
 Artikel 68. (1) Der Bundespräsident ist für die Ausübung seiner Funktionen der Bundesversammlung gemäß Art. 142 verantwortlich.
 (2) Zur Geltendmachung dieser Verantwortung ist die Bundesversammlung auf Beschluss des Nationalrates oder des Bundesrates vom Bundeskanzler einzuberufen.
 (3) Zu einem Beschluss, mit dem eine Anklage im Sinne des Art. 142 erhoben wird, bedarf es der Anwesenheit von mehr als der Hälfte der Mitglieder jedes der beiden Vertretungskörper und einer Mehrheit von zwei Dritteln der abgegebenen Stimmen.
+(4) Auf das Verfahren gemäß Art. 141 Abs. 1 lit. d sind die Abs. 2 und 3 sinngemäß anzuwenden.
 
 ## Art. 69
 <!-- {"label":"Art. 69","id":"NOR40086393","since":"2007-02-23","amended_by":"BGBl. I Nr. 5/2007"} -->
@@ -950,10 +951,10 @@ Artikel 69. (1) Mit den obersten Verwaltungsgeschäften des Bundes sind, soweit 
 (3) Die Bundesregierung ist beschlussfähig, wenn mehr als die Hälfte ihrer Mitglieder anwesend ist.
 
 ## Art. 70
-<!-- {"label":"Art. 70","id":"NOR40045790","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 70","id":"NOR40180896","since":"2017-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
 
 Artikel 70. (1) Der Bundeskanzler und auf seinen Vorschlag die übrigen Mitglieder der Bundesregierung werden vom Bundespräsidenten ernannt. Zur Entlassung des Bundeskanzlers oder der gesamten Bundesregierung ist ein Vorschlag nicht erforderlich; die Entlassung einzelner Mitglieder der Bundesregierung erfolgt auf Vorschlag des Bundeskanzlers. Die Gegenzeichnung erfolgt, wenn es sich um die Ernennung des Bundeskanzlers oder der gesamten Bundesregierung handelt, durch den neubestellten Bundeskanzler; die Entlassung bedarf keiner Gegenzeichnung.
-(2) Zum Bundeskanzler, Vizekanzler oder Bundesminister kann nur ernannt werden, wer zum Nationalrat wählbar ist; die Mitglieder der Bundesregierung müssen nicht dem Nationalrat angehören.
+(2) Die Mitglieder der Bundesregierung müssen nicht dem Nationalrat angehören, aber zum Nationalrat wählbar sein.
 (3) Wird vom Bundespräsidenten eine neue Bundesregierung zu einer Zeit bestellt, in welcher der Nationalrat nicht tagt, so hat er den Nationalrat zum Zweck der Vorstellung der neuen Bundesregierung zu einer außerordentlichen Tagung (Art. 28 Abs. 2) einzuberufen, und zwar so, dass der Nationalrat binnen einer Woche zusammentritt.
 
 ## Art. 71
@@ -1002,10 +1003,10 @@ Artikel 77. (1) Zur Besorgung der Geschäfte der Bundesverwaltung sind die Bunde
 (4) Der Bundeskanzler und die übrigen Bundesminister können ausnahmsweise auch mit der Leitung eines zweiten Bundesministeriums betraut werden.
 
 ## Art. 78
-<!-- {"label":"Art. 78","id":"NOR40086395","since":"2007-02-23","amended_by":"BGBl. I Nr. 5/2007"} -->
+<!-- {"label":"Art. 78","id":"NOR40180897","since":"2017-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
 
 Artikel 78. (1) In besonderen Fällen können Bundesminister auch ohne gleichzeitige Betrauung mit der Leitung eines Bundesministeriums bestellt werden.
-(2) Den Bundesministern können zur Unterstützung in der Geschäftsführung und zur parlamentarischen Vertretung Staatssekretäre beigegeben werden, die in gleicher Weise wie die Bundesminister bestellt werden und aus dem Amt scheiden. Der Bundeskanzler kann seine Angelegenheiten im Nationalrat und im Bundesrat im Einvernehmen mit dem Vizekanzler, der mit der Leitung eines Bundesministeriums betraut ist, durch einen Staatssekretär, der diesem beigegeben ist, wahrnehmen lassen. Der Vizekanzler, der mit der Leitung eines Bundesministeriums betraut ist, kann seine Angelegenheiten im Nationalrat und im Bundesrat im Einvernehmen mit dem Bundeskanzler durch einen Staatssekretär, der diesem beigegeben ist, wahrnehmen lassen.
+(2) Den Bundesministern können zur Unterstützung in der Geschäftsführung und zur parlamentarischen Vertretung Staatssekretäre beigegeben werden, die unter denselben Voraussetzungen und in gleicher Weise wie die Bundesminister bestellt werden und aus dem Amt scheiden. Der Bundeskanzler kann seine Angelegenheiten im Nationalrat und im Bundesrat im Einvernehmen mit dem Vizekanzler, der mit der Leitung eines Bundesministeriums betraut ist, durch einen Staatssekretär, der diesem beigegeben ist, wahrnehmen lassen. Der Vizekanzler, der mit der Leitung eines Bundesministeriums betraut ist, kann seine Angelegenheiten im Nationalrat und im Bundesrat im Einvernehmen mit dem Bundeskanzler durch einen Staatssekretär, der diesem beigegeben ist, wahrnehmen lassen.
 (3) Der Bundesminister kann den Staatssekretär mit dessen Zustimmung auch mit der Besorgung bestimmter Aufgaben betrauen. Der Staatssekretär ist dem Bundesminister auch bei Erfüllung dieser Aufgaben unterstellt und an seine Weisungen gebunden.
 
 ## Art. 78a
@@ -1232,10 +1233,10 @@ Artikel 100. (1) Jeder Landtag kann auf Antrag der Bundesregierung mit Zustimmun
 (2) Im Falle der Auflösung sind nach den Bestimmungen der Landesverfassung binnen drei Wochen Neuwahlen auszuschreiben; die Einberufung des neugewählten Landtages hat binnen vier Wochen nach der Wahl zu erfolgen.
 
 ## Art. 101
-<!-- {"label":"Art. 101","id":"NOR12002775","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 101","id":"NOR40180899","since":"2017-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
 
 Artikel 101. (1) Die Vollziehung jedes Landes übt eine vom Landtag zu wählende Landesregierung aus.
-(2) Die Mitglieder der Landesregierung müssen nicht dem Landtag angehören. Jedoch kann in die Landesregierung nur gewählt werden, wer zum Landtag wählbar ist.
+(2) Die Mitglieder der Landesregierung müssen nicht dem Landtag angehören, aber zum Landtag wählbar sein.
 (3) Die Landesregierung besteht aus dem Landeshauptmann, der erforderlichen Zahl von Stellvertretern und weiteren Mitgliedern.
 (4) Der Landeshauptmann wird vom Bundespräsidenten, die anderen Mitglieder der Landesregierung werden vom Landeshauptmann vor Antritt des Amtes auf die Bundesverfassung angelobt. Die Beifügung einer religiösen Beteuerung ist zulässig.
 
@@ -1434,13 +1435,13 @@ Artikel 121. (1) Zur Überprüfung der Gebarung des Bundes, der Länder, der Gem
 (4) Der Rechnungshof hat bei Unternehmungen und Einrichtungen, die seiner Kontrolle unterliegen und für die eine Berichterstattungspflicht an den Nationalrat besteht, jedes zweite Jahr die durchschnittlichen Einkommen einschließlich aller Sozial- und Sachleistungen sowie zusätzliche Leistungen für Pensionen von Mitgliedern des Vorstandes und des Aufsichtsrates sowie aller Beschäftigten durch Einholung von Auskünften bei diesen Unternehmungen und Einrichtungen zu erheben und darüber dem Nationalrat zu berichten. Die durchschnittlichen Einkommen der genannten Personenkreise sind hiebei für jede Unternehmung und jede Einrichtung gesondert auszuweisen.
 
 ## Art. 122
-<!-- {"label":"Art. 122","id":"NOR40094814","since":"2008-10-28","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"Art. 122","id":"NOR40180900","since":"2017-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
 
 Artikel 122. (1) Der Rechnungshof untersteht unmittelbar dem Nationalrat. Er ist in Angelegenheiten der Bundesgebarung und der Gebarung der gesetzlichen beruflichen Vertretungen, soweit sie in die Vollziehung des Bundes fallen, als Organ des Nationalrates, in Angelegenheiten der Länder-, Gemeindeverbände- und Gemeindegebarung sowie der Gebarung der gesetzlichen beruflichen Vertretungen, soweit sie in die Vollziehung der Länder fallen, als Organ des betreffenden Landtages tätig.
 (2) Der Rechnungshof ist von der Bundesregierung und den Landesregierungen unabhängig und nur den Bestimmungen des Gesetzes unterworfen.
 (3) Der Rechnungshof besteht aus einem Präsidenten und den erforderlichen Beamten und Hilfskräften.
 (4) Der Präsident des Rechnungshofes wird auf Vorschlag des Hauptausschusses vom Nationalrat für eine Funktionsperiode von zwölf Jahren gewählt; eine Wiederwahl ist unzulässig. Er leistet vor Antritt seines Amtes dem Bundespräsidenten die Angelobung.
-(5) Der Präsident des Rechnungshofes darf weder einem allgemeinen Vertretungskörper noch dem Europäischen Parlament angehören und in den letzten fünf Jahren nicht Mitglied der Bundesregierung oder einer Landesregierung gewesen sein.
+(5) Der Präsident des Rechnungshofes muss zum Nationalrat wählbar sein, darf weder einem allgemeinen Vertretungskörper noch dem Europäischen Parlament angehören und in den letzten fünf Jahren nicht Mitglied der Bundesregierung oder einer Landesregierung gewesen sein.
 
 ## Art. 123
 <!-- {"label":"Art. 123","id":"NOR40045829","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
@@ -1754,22 +1755,25 @@ Artikel 140a. Der Verfassungsgerichtshof erkennt über Rechtswidrigkeit von Staa
 - 2. Ferner treten mit Ablauf des Tages der Kundmachung des Erkenntnisses eine Anordnung, dass der Staatsvertrag durch die Erlassung von Verordnungen zu erfüllen ist, oder ein Beschluss, dass der Staatsvertrag durch die Erlassung von Gesetzen zu erfüllen ist, außer Kraft.
 
 ## Art. 141
-<!-- {"label":"Art. 141","id":"NOR40152555","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"Art. 141","id":"NOR40180901","since":"2017-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
 
 Artikel 141. (1) Der Verfassungsgerichtshof erkennt
 - a) über die Anfechtung der Wahl des Bundespräsidenten, von Wahlen zu den allgemeinen Vertretungskörpern, zum Europäischen Parlament und zu den satzungsgebenden Organen (Vertretungskörpern) der gesetzlichen beruflichen Vertretungen;
 - b) über Anfechtungen von Wahlen in die Landesregierung und in die mit der Vollziehung betrauten Organe einer Gemeinde;
-- c) auf Antrag eines allgemeinen Vertretungskörpers auf Mandatsverlust eines seiner Mitglieder; auf Antrag von mindestens der Hälfte der in Österreich gewählten Mitglieder des Europäischen Parlaments auf Mandatsverlust eines dieser Mitglieder des Europäischen Parlaments;
-- d) auf Antrag eines Gemeinderates auf Mandatsverlust eines Mitgliedes des mit der Vollziehung betrauten Organs der Gemeinde hinsichtlich dieser Funktion und auf Antrag eines satzungsgebenden Organs (Vertretungskörpers) einer gesetzlichen beruflichen Vertretung auf Mandatsverlust eines seiner Mitglieder;
-- e) über die Anfechtung des Ergebnisses von Volksbegehren, Volksabstimmungen, Volksbefragungen und Europäischen Bürgerinitiativen;
-- f) über die Aufnahme von Personen in Wählerevidenzen und die Streichung von Personen aus Wählerevidenzen;
-- g) über die Anfechtung von selbstständig anfechtbaren Bescheiden und Entscheidungen der Verwaltungsbehörden sowie – sofern bundes- oder landesgesetzlich vorgesehen – der Verwaltungsgerichte in den Fällen der lit. a bis f.
-Die Anfechtung gemäß lit. a, b, e, f und g kann auf die behauptete Rechtswidrigkeit des Verfahrens gegründet werden, der Antrag gemäß lit. c und d auf einen gesetzlich vorgesehenen Grund für den Verlust der Mitgliedschaft in einem allgemeinen Vertretungskörper, im Europäischen Parlament, in einem mit der Vollziehung betrauten Organ einer Gemeinde oder in einem satzungsgebenden Organ (Vertretungskörper) einer gesetzlichen beruflichen Vertretung. Der Verfassungsgerichtshof hat einer Anfechtung stattzugeben, wenn die behauptete Rechtswidrigkeit des Verfahrens erwiesen wurde und auf das Verfahrensergebnis von Einfluss war. In einem Verfahren vor der Verwaltungsbehörde haben auch der allgemeine Vertretungskörper und das satzungsgebende Organ (Vertretungskörper) der gesetzlichen beruflichen Vertretung Parteistellung.
+- c) auf Antrag eines allgemeinen Vertretungskörpers auf Mandatsverlust eines seiner Mitglieder oder – sofern in den das Verfahren des jeweiligen Vertretungskörpers regelnden Rechtsvorschriften vorgesehen – auf Antrag des Vorsitzenden oder eines Drittels der Mitglieder des Vertretungskörpers; auf Antrag von mindestens der Hälfte der in Österreich gewählten Mitglieder des Europäischen Parlaments auf Mandatsverlust eines dieser Mitglieder des Europäischen Parlaments;
+- d) auf Antrag der Bundesversammlung auf Amtsverlust des Bundespräsidenten;
+- e) auf Antrag des Nationalrates auf Amtsverlust eines Mitgliedes der Bundesregierung, eines Staatssekretärs, des Präsidenten des Rechnungshofes oder eines Mitgliedes der Volksanwaltschaft;
+- f) auf Antrag eines Landtages auf Amtsverlust eines Mitgliedes der Landesregierung;
+- g) auf Antrag eines Gemeinderates auf Mandatsverlust eines Mitgliedes des mit der Vollziehung betrauten Organs der Gemeinde hinsichtlich dieser Funktion und auf Antrag eines satzungsgebenden Organs (Vertretungskörpers) einer gesetzlichen beruflichen Vertretung auf Mandatsverlust eines seiner Mitglieder;
+- h) über die Anfechtung des Ergebnisses von Volksbegehren, Volksabstimmungen, Volksbefragungen und Europäischen Bürgerinitiativen;
+- i) über die Aufnahme von Personen in Wählerevidenzen und die Streichung von Personen aus Wählerevidenzen;
+- j) über die Anfechtung von selbstständig anfechtbaren Bescheiden und Entscheidungen der Verwaltungsbehörden sowie – sofern bundes- oder landesgesetzlich vorgesehen – der Verwaltungsgerichte in den Fällen der lit. a bis c und g bis i.
+Die Anfechtung gemäß lit. a, b, h, i und j kann auf die behauptete Rechtswidrigkeit des Verfahrens gegründet werden, der Antrag gemäß lit. c und g auf einen gesetzlich vorgesehenen Grund für den Verlust der Mitgliedschaft in einem allgemeinen Vertretungskörper, im Europäischen Parlament, in einem mit der Vollziehung betrauten Organ einer Gemeinde oder in einem satzungsgebenden Organ (Vertretungskörper) einer gesetzlichen beruflichen Vertretung, der Antrag gemäß lit. d, e und f auf einen gesetzlich vorgesehenen Grund für den Amtsverlust. Der Verfassungsgerichtshof hat einer Anfechtung stattzugeben, wenn die behauptete Rechtswidrigkeit des Verfahrens erwiesen wurde und auf das Verfahrensergebnis von Einfluss war. In einem Verfahren vor der Verwaltungsbehörde haben auch der allgemeine Vertretungskörper und das satzungsgebende Organ (Vertretungskörper) der gesetzlichen beruflichen Vertretung Parteistellung.
 (2) Wird einer Anfechtung gemäß Abs. 1 lit. a stattgegeben und dadurch die teilweise oder gänzliche Wiederholung der Wahl zu einem allgemeinen Vertretungskörper, zum Europäischen Parlament oder zu einem satzungsgebenden Organ der gesetzlichen beruflichen Vertretungen erforderlich, so verlieren die betroffenen Mitglieder dieses Vertretungskörpers ihr Mandat im Zeitpunkt der Übernahme desselben durch jene Mitglieder, die bei der innerhalb von 100 Tagen nach der Zustellung des Erkenntnisses des Verfassungsgerichtshofes durchzuführenden Wiederholungswahl gewählt wurden.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 51/2012)
 
 ## Art. 142
-<!-- {"label":"Art. 142","id":"NOR40180902","since":"2014-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
+<!-- {"label":"Art. 142","id":"NOR40180905","since":"2017-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
 
 Artikel 142. (1) Der Verfassungsgerichtshof erkennt über die Anklage, mit der die verfassungsmäßige Verantwortlichkeit der obersten Bundes- und Landesorgane für die durch ihre Amtstätigkeit erfolgten schuldhaften Rechtsverletzungen geltend gemacht wird.
 (2) Die Anklage kann erhoben werden:
@@ -1867,13 +1871,14 @@ Artikel 148d. (1) Die Volksanwaltschaft hat dem Nationalrat und dem Bundesrat j�
 Artikel 148f. Entstehen zwischen der Volksanwaltschaft und der Bundesregierung oder einem Bundesminister Meinungsverschiedenheiten über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit der Volksanwaltschaft regeln, so entscheidet auf Antrag der Bundesregierung oder der Volksanwaltschaft der Verfassungsgerichtshof.
 
 ## Art. 148g
-<!-- {"label":"Art. 148g","id":"NOR40135024","since":"2012-07-01","amended_by":"BGBl. I Nr. 1/2012"} -->
+<!-- {"label":"Art. 148g","id":"NOR40180903","since":"2017-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
 
 Artikel 148g. (1) Die Volksanwaltschaft hat ihren Sitz in Wien. Sie besteht aus drei Mitgliedern, von denen jeweils eines den Vorsitz ausübt. Die Funktionsperiode beträgt sechs Jahre. Eine mehr als einmalige Wiederwahl der Mitglieder der Volksanwaltschaft ist unzulässig.
 (2) Die Mitglieder der Volksanwaltschaft werden vom Nationalrat auf Grund eines Gesamtvorschlages des Hauptausschusses gewählt. Der Hauptausschuss erstellt seinen Gesamtvorschlag bei Anwesenheit von mindestens der Hälfte seiner Mitglieder, wobei die drei mandatsstärksten Parteien des Nationalrates das Recht haben, je ein Mitglied für diesen Gesamtvorschlag namhaft zu machen. Bei Mandatsgleichheit gibt die Zahl der bei der letzten Nationalratswahl abgegebenen Stimmen den Ausschlag. Die Mitglieder der Volksanwaltschaft leisten vor Antritt ihres Amtes dem Bundespräsidenten die Angelobung.
 (3) Der Vorsitz in der Volksanwaltschaft wechselt jährlich zwischen den Mitgliedern in der Reihenfolge der Mandatsstärke, bei Mandatsgleichheit der Stimmenstärke, der die Mitglieder namhaft machenden Parteien. Diese Reihenfolge wird während der Funktionsperiode der Volksanwaltschaft unverändert beibehalten.
 (4) Im Falle des vorzeitigen Ausscheidens eines Mitgliedes der Volksanwaltschaft hat jene im Nationalrat vertretene Partei, die dieses Mitglied namhaft gemacht hat, ein neues Mitglied namhaft zu machen. Die Neuwahl für den Rest der Funktionsperiode ist gemäß Abs. 2 durchzuführen. Bis zur allfälligen Erlassung einer neuen Geschäftsverteilung ist die geltende Geschäftsverteilung auf das neue Mitglied sinngemäß anzuwenden.
 (5) Die Mitglieder der Volksanwaltschaft müssen zum Nationalrat wählbar sein und über Kenntnisse der Organisation und Funktionsweise der Verwaltung und Kenntnisse auf dem Gebiet der Menschenrechte verfügen. Sie dürfen während ihrer Amtstätigkeit weder einem allgemeinen Vertretungskörper noch dem Europäischen Parlament angehören, nicht Mitglied der Bundesregierung oder einer Landesregierung sein und keinen anderen Beruf ausüben.
+(6) Jedes Mitglied der Volksanwaltschaft ist hinsichtlich der Verantwortlichkeit gemäß Art. 142 den Mitgliedern der Bundesregierung gleichgestellt.
 
 ## Art. 148h
 <!-- {"label":"Art. 148h","id":"NOR40135025","since":"2012-07-01","amended_by":"BGBl. I Nr. 1/2012"} -->
