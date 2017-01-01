@@ -1379,6 +1379,7 @@ der allgemeinen Beitragsgrundlage.
 (4) Die Bestimmungen der Abs. 1 und 3 gelten auch für die in einem Ausbildungsverhältnis stehenden Pflichtversicherten (§ 4 Abs. 1 Z. 4 und 5), für die pflichtversicherten Heimarbeiter und die diesen gleichgestellten Personen (§ 4 Abs. 1 Z. 7), für Entwicklungshelfer und Experten (§ 4 Abs. 1 Z. 9) sowie für Teilnehmer/innen des Freiwilligen Sozialjahres, des Freiwilligen Umweltschutzjahres, des Gedenkdienstes und des Friedens- und Sozialdienstes im Ausland (§ 4 Abs. 1 Z 11) mit der Maßgabe, daß der auf den Dienstgeber entfallende Teil des Beitrages vom Träger der Einrichtung, in der die Ausbildung erfolgt, bzw. vom Auftraggeber im Sinne der gesetzlichen Vorschriften über die Heimarbeit bzw. von der Entwicklungshilfeorganisation, in der die Pflichtversicherten beschäftigt oder ausgebildet werden, bzw. vom jeweiligen Träger nach dem Freiwilligengesetz zu tragen ist.
 (5) Für die gemäß § 4 Abs. 1 Z 6 Vollversicherten sind die Beiträge mit den gleichen Hundertsätzen der allgemeinen Beitragsgrundlage zu bemessen, wie sie für vollversicherte Dienstnehmer in der betreffenden Versicherung für die in Betracht kommende Versichertengruppe gemäß Abs. 1 festgesetzt sind. Diese Beiträge sind zur Gänze vom Versicherten zu tragen, jedoch hat dieser gegenüber der Unternehmung, bei der er tätig ist, Anspruch auf Erstattung der Hälfte der Beiträge.
 (6) Abweichend von Abs. 3 Einleitung ist für Lehrlinge für die Dauer des gesamten Lehrverhältnisses sowie für Personen, die das 60. Lebensjahr vollendet haben, der allgemeine Beitrag zur Unfallversicherung aus Mitteln der Unfallversicherung zu zahlen.
+(7) Abweichend von Abs. 3 Z 2 ist für Personen, deren Alterspension sich wegen Aufschubes der Geltendmachung des Anspruches erhöht (§ 261c, § 5 Abs. 4 APG), für jeden für diese Erhöhung zu berücksichtigenden Monat die Hälfte des auf den Dienstgeber und die versicherte Person entfallenden Beitragsteiles aus Mitteln der Pensionsversicherung zu zahlen.
 
 ## § 51a
 <!-- {"label":"§ 51a","id":"NOR40060013","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
@@ -1440,12 +1441,11 @@ Anm. 1: gemäß BGBl. II Nr. 391/2016 für 2017: 5,29 €)
 **Beiträge für Versicherte, die in geringfügigen Beschäftigungsverhältnissen stehen**
 § 53a. (1) Der Dienstgeber hat für alle bei ihm nach § 5 Abs. 2 beschäftigten Personen einen Beitrag zur Unfallversicherung in der Höhe von 1,3 % der allgemeinen Beitragsgrundlage zu leisten.
 (Anm.: Abs. 2 aufgehoben durch VfGH, BGBl. I Nr. 74/2002)
-(3) Vollversicherte, die in einem oder mehreren geringfügigen Beschäftigungsverhältnissen nach diesem Bundesgesetz oder dem Dienstleistungsscheckgesetz stehen, haben hinsichtlich dieser geringfügigen Beschäftigungsverhältnisse einen Pauschalbeitrag zu leisten. Für jeden Kalendermonat beträgt dieser Pauschalbeitrag für die im § 51 Abs. 1 Z 1 lit. a genannten Personen 13,65%, für alle anderen Personen 14,2% der allgemeinen Beitragsgrundlage. Davon entfallen
-- a) auf die Krankenversicherung als allgemeiner Beitrag
-  - – für die im § 51 Abs. 1 Z 1 lit. a genannten Personen 3,40%,
-  - – für alle anderen Personen 3,95%,
+(3) Vollversicherte, die in einem oder mehreren geringfügigen Beschäftigungsverhältnissen nach diesem Bundesgesetz oder dem Dienstleistungsscheckgesetz stehen, haben hinsichtlich dieser geringfügigen Beschäftigungsverhältnisse einen Pauschalbeitrag zu leisten. Für jeden Kalendermonat beträgt dieser Pauschalbeitrag 14,12% der allgemeinen Beitragsgrundlage. Davon entfallen
+- a) auf die Krankenversicherung als allgemeiner Beitrag 3,87%,
 - b) auf die Pensionsversicherung als allgemeiner Beitrag 9,25% und als Zusatzbeitrag 1%.
 (3a) Für in der Pensionsversicherung teilversicherte Personen nach § 7 Z 4 lit. a bis e, die in einem oder mehreren geringfügigen Beschäftigungsverhältnissen stehen, ist Abs. 3 lit. b entsprechend anzuwenden.
+(Anm.: Abs. 3b tritt mit 1.1.2018 in Kraft)
 (4) Beiträge zur Krankenversicherung und zur Pensionsversicherung für Vollversicherte gemäß Abs. 3 oder für Teilversicherte gemäß Abs. 3a sind nur so weit vorzuschreiben, als die Summe der allgemeinen Beitragsgrundlagen aus allen Beschäftigungsverhältnissen im Kalendermonat das Dreißigfache der Höchstbeitragsgrundlage (§ 45 Abs. 1) nicht überschreitet.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 142/2004)
 
@@ -2007,10 +2007,7 @@ An die Stelle der Beträge von 12 451,13 € und 18 768,61 € treten ab 1. Jän
 **4. UNTERABSCHNITT**
 **Maßnahmen zur nachhaltigen Finanzierbarkeit der Pensionsversicherung**
 § 79a. (1) Die Finanzierung der gesetzlichen Pensionsversicherung ist durch Beiträge der Versicherten, durch Beiträge des Bundes, durch Beiträge des Arbeitsmarktservice sowie durch Beiträge von Fonds sicherzustellen.
-(2) Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat der Bundesregierung auf der Grundlage der Berichte und Vorschläge der Kommission zur langfristigen Pensionssicherung (§ 108e Abs. 9 Z 3 bis 5) jedes dritte Kalenderjahr, erstmals im Kalenderjahr 2007, bis längstens 30. November, einen Bericht über die langfristige Finanzierung der Pensionsversicherung vorzulegen:
-- 1. Wird im Bericht der Kommission eine Abweichung bei den Annahmen in Bezug auf die periodenbezogene Lebenserwartung und daraus resultierende Mehraufwendungen für das Pensionssystem festgestellt (§ 108e Abs. 9 Z 4), so hat der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz der Bundesregierung Vorschläge zur Sicherung der Nachhaltigkeit der Finanzierung zu erstatten. Dabei ist auf eine gleichmäßige Verteilung der Maßnahmen auf die Parameter „Beitragssatz“, „Kontoprozentsatz“, „Anfallsalter“, „Pensionsanpassung“ und „Bundesbeitrag“ zu achten.
-- 2. Wird im Bericht der Kommission eine Abweichung bei den – den Langfristszenarien zugrunde liegenden – sonstigen demographischen und wirtschaftlichen Annahmen festgestellt (§ 108e Abs. 9 Z 5), so hat der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz Maßnahmen zur Sicherung der langfristigen Finanzierung vorzuschlagen. Dabei ist auf eine gleichmäßige Verteilung der Maßnahmen auf die Parameter „Beitragssatz“, „Kontoprozentsatz“, „Anfallsalter“, „Pensionsanpassung“ und „Bundesbeitrag“ zu achten.
-(3) Die Bundesregierung hat auf der Grundlage der Berichte nach Abs. 2 dem Nationalrat einen „Bericht über die finanzielle Lage des Pensionssystems und die zu seiner Sicherung dienenden Maßnahmen“ vorzulegen.
+(Anm.: Abs. 2 und 3 aufgehoben durch Art. 1 Z 6, BGBl. I Nr. 29/2017)
 
 ## § 79c
 <!-- {"label":"§ 79c","id":"NOR40147008","since":"2016-01-01"} -->
@@ -2486,48 +2483,11 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 1,073)
 | 1967 | 3,656 | 1991 | 1,041. |
 | 1968 | 3,469 |
 
-## § 108e
-<!-- {"label":"§ 108e","id":"NOR12093579","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
-
-**Kommission zur langfristigen Pensionssicherung**
-§ 108e. (1) Beim Bundesministerium für soziale Sicherheit und Generationen ist eine Kommission zur langfristigen Pensionssicherung (im Folgenden kurz „Kommission“ genannt) einzurichten.
-(2) Der Kommission gehören als stimmberechtigte Mitglieder an:
-- 1. je ein Vertreter/eine Vertreterin der im Nationalrat vertretenen politischen Parteien;
-- 2. je ein Vertreter/eine Vertreterin des Bundeskanzleramtes, des Bundesministeriums für Finanzen, des Bundesministeriums für Wirtschaft und Arbeit, des Bundesministeriums für Gesundheit und Frauen und des Bundesministeriums für soziale Sicherheit, Generationen und Konsumentenschutz;
-- 3. je ein Vertreter/eine Vertreterin der Bundesarbeitskammer und der Wirtschaftskammer Österreich;
-- 4. ein Vertreter/eine Vertreterin des Hauptverbandes;
-- 5. zwei VertreterInnen des Österreichischen Gewerkschaftsbundes, davon ein Vertreter/eine Vertreterin einer der Gewerkschaften des öffentlichen Dienstes;
-- 6. je ein Vertreter/eine Vertreterin der Industriellenvereinigung, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs und des Österreichischen Landarbeiterkammertages;
-- 7. ein Vertreter/eine Vertreterin des Bundeskomitees Freie Berufe Österreichs;
-- 8. je ein Experte/eine Expertin auf dem Gebiet der Wirtschafts- und Sozialwissenschaften oder des Arbeits- und Sozialrechts – tunlich mit akademischer Lehrbefugnis –, der/die vom Bundesminister für Finanzen, vom Bundesminister für öffentliche Leistung und Sport, vom Bundesminister für Wirtschaft und Arbeit und vom Bundesminister für soziale Sicherheit und Generationen zu entsenden ist;
-- 9. je ein Vertreter/eine Vertreterin des Österreichischen Wirtschaftsforschungsinstitutes und des Institutes für Höhere Studien und wissenschaftliche Forschung;
-- 10. ein Vertreter/eine Vertreterin des Verbandes der Versicherungsunternehmen Österreichs;
-- 11. ein Vertreter/eine Vertreterin der Länder, der/die von der Verbindungsstelle der Bundesländer zu entsenden ist;
-- 12. ein Jugendvertreter/eine Jugendvertreterin, der/die vom Bundesminister für soziale Sicherheit und Generationen zu entsenden ist;
-- 13. drei SeniorenvertreterInnen, die vom Österreichischen Seniorenrat zu entsenden sind;
-- 14. ein Behindertenvertreter/eine Behindertenvertreterin, der/die vom Bundesminister für soziale Sicherheit und Generationen nach Anhörung des Bundesbehindertenbeirates zu entsenden ist;
-- 15. ein Vertreter/eine Vertreterin der Statistik Austria.
-Für jedes Mitglied ist gleichzeitig ein(e) Stellvertreter(in) zu entsenden.
-(3) Den Vorsitz in der Kommission führt ein Experte/eine Expertin auf dem Gebiet der Wirtschafts- und Sozialwissenschaften oder des Arbeits- und Sozialrechts – tunlich mit akademischer Lehrbefugnis –, der/die vom Bundesminister für soziale Sicherheit und Generationen zu bestellen ist. Ebenso ist für den Vorsitzenden (die Vorsitzende) gleichzeitig ein(e) Stellvertreter(in) aus dem Kreis der Mitglieder der Kommission zu bestellen.
-(4) Der Bundesminister für soziale Sicherheit und Generationen hat den (die) Vorsitzende(n) und die Mitglieder der Kommission bei Antritt ihres Amtes zur Amtsverschwiegenheit und zur gewissenhaften und unparteiischen Amtsausübung zu verpflichten.
-(5) Die Amtsdauer der Kommission beträgt jeweils vier Jahre. Nach Ablauf der Amtsdauer hat die alte Kommission die Geschäfte so lange weiterzuführen, bis die neue Kommission zusammentritt. Die Zeit der Weiterführung der Geschäfte durch die alte Kommission wird auf die vierjährige Amtsdauer der neuen Kommission angerechnet.
-(6) Die Kommission ist bei Anwesenheit von mindestens 18 Mitgliedern beschlussfähig. Beschlüsse der Kommission bedürfen grundsätzlich der einfachen Stimmenmehrheit der anwesenden Kommissionsmitglieder unter Einschluss des (der) Vorsitzenden. Das Nähere regelt die Geschäftsordnung der Kommission, die vom Bundesminister für soziale Sicherheit und Generationen durch Verordnung zu erlassen ist.
-(7) Die Bürogeschäfte der Kommission sind vom Bundesministerium für soziale Sicherheit und Generationen zu führen.
-(8) Die Mitglieder der Kommission haben Anspruch auf Ersatz der Reise- und Aufenthaltskosten unter Anwendung der Richtlinien nach § 31 Abs. 5 Z 31. Den mit der Führung der Bürogeschäfte beauftragten Bediensteten können Entschädigungen gewährt werden, deren Höhe der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen hat. Die Kosten der Tätigkeit der Kommission trägt der Bund.
-(9) Die Kommission hat folgende Aufgaben:
-- 1. Berechnung des Richtwertes nach § 108f Abs. 2, der Aufwertungszahl nach § 108 Abs. 2, der Höchstbeitragsgrundlage nach § 108 Abs. 3 und der Aufwertungsfaktoren nach § 108 Abs. 4 für das folgende Kalenderjahr bis zum 31. Oktober eines jeden Jahres, erstmals für das Jahr 2016;
-- 2. Erstattung eines Gutachtens über die voraussichtliche Gebarung der gesetzlichen Pensionsversicherung für die folgenden fünf Jahre, längstens bis zum 30. November eines jeden Jahres;
-- 3. Erstattung eines Berichtes über die langfristige Entwicklung und Finanzierbarkeit der gesetzlichen Pensionsversicherung bis zum Jahr 2050 sowie über die Gebarungsvorschau nach Z 2, längstens bis zum 30. November eines jeden dritten Jahres, erstmals im Jahr 2014;
-- 4. Ermittlung einer allfälligen Abweichung der für den Bericht nach Z 3 angenommenen durchschnittlichen periodenbezogenen Lebenserwartung zum Alter 65 für den gesamten Zeitraum bis zum Jahr 2050 von der in der Anlage 12 zu diesem Bundesgesetz festgehaltenen Referenzlebenserwartung desselben Zeitraumes; wird für den Zeitraum, ab dem die erste Abweichung festgestellt wird, bis zum Jahr 2050 eine Abweichung von durchschnittlich mehr als 3% festgestellt, so hat die Kommission den sich daraus bis zum Jahr 2050 ergebenden Mehraufwand im Bericht nach Z 3 festzuhalten; ferner hat die Kommission im Bericht Vorschläge darüber zu erstatten, wie dieser Mehraufwand durch nachhaltige Reformmaßnahmen gleichmäßig auf die Parameter „Beitragssatz“, „Kontoprozentsatz“, „Anfallsalter“, „Pensionsanpassung“ und „Bundesbeitrag“ aufgeteilt werden kann (Nachhaltigkeitsfaktoren), und zwar unter Bedachtnahme auf deren unterschiedliche zeitliche Wirkungsweise;
-- 5. Ermittlung von allfälligen Abweichungen der für den Bericht nach Z 3 aufgestellten sonstigen demographischen und wirtschaftlichen Annahmen von jenen Annahmen, die in der Anlage 13 zu diesem Bundesgesetz festgehalten sind, insbesondere in Bezug auf die Faktoren Erwerbsbeteiligung und Produktivität. Ergibt sich durch die festgestellten Abweichungen ein finanzieller Mehrbedarf, so hat die Kommission Vorschläge zur Sicherstellung der Finanzierbarkeit der gesetzlichen Pensionsversicherung zu erstatten, wobei Z 4 letzter Halbsatz anzuwenden ist.
-(10) Die Behörden des Bundes, die gesetzlichen beruflichen Vertretungen der Versicherten und der Dienstgeber, die Träger der Unfall- und der Pensionsversicherung und der Hauptverband sind verpflichtet, der Kommission und dem Büro der Kommission auf Verlangen alle ihnen zur Verfügung stehenden Unterlagen vorzulegen und Daten zu übermitteln, die zur Erfüllung der Aufgaben der Kommission erforderlich sind.
-(11) Bei der Festsetzung der demographischen und wirtschaftlichen Annahmen für die Erstattung des Gutachtens nach Abs. 9 Z 2 und des Berichtes nach Abs. 9 Z 3 ist vorrangig auf Prognosen von Statistik Austria und der Wirtschaftsforschungsinstitute zurückzugreifen.
-
 ## § 108f
 <!-- {"label":"§ 108f","id":"NOR40190813","since":"2017-01-01","amended_by":"BGBl. I Nr. 29/2017"} -->
 
 **Festsetzung des Anpassungsfaktors**
-§ 108f. (1) Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat für jedes Kalenderjahr den Anpassungsfaktor unter Bedachtnahme auf den Richtwert nach § 108e Abs. 9 Z 1 festzusetzen.
+§ 108f. (1) Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat für jedes Kalenderjahr den Anpassungsfaktor unter Bedachtnahme auf den Richtwert festzusetzen.
 (2) Der Richtwert ist so festzusetzen, dass die Erhöhung der Pensionen auf Grund der Anpassung mit dem Richtwert der Erhöhung der Verbraucherpreise nach Abs. 3 entspricht. Er ist auf drei Dezimalstellen zu runden.
 (3) Die Erhöhung der Verbraucherpreise ist auf Grund der durchschnittlichen Erhöhung in zwölf Kalendermonaten bis zum Juli des Jahres, das dem Anpassungsjahr vorangeht, zu ermitteln, wobei der Verbraucherpreisindex 2000 oder ein an seine Stelle tretender Index heranzuziehen ist. Dazu ist das arithmetische Mittel der für den Berechnungszeitraum von der Statistik Austria veröffentlichten Jahresinflationsraten zu bilden.
 
@@ -4732,7 +4692,7 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 **Invaliditätsrente.**
 § 254. (1) Anspruch auf Invaliditätspension hat der (die) Versicherte, wenn
 - 1. die Invalidität (§ 255) auf Grund des körperlichen oder geistigen Zustandes voraussichtlich dauerhaft vorliegt,
-- 2. berufliche Maßnahmen der Rehabilitation bezogen auf das Berufsfeld nach § 222 Abs. 3 nicht zweckmäßig (§ 303 Abs. 3) oder nicht zumutbar(§ 303 Abs. 4) sind,
+- 2. kein Rechtsanspruch auf zumutbare und zweckmäßige Maßnahmen im Sinne des § 253e besteht,
 - 3. die Wartezeit erfüllt ist (§ 236) und
 - 4. er (sie) am Stichtag (§ 223 Abs. 2) noch nicht die Voraussetzungen für eine Alterspension nach diesem oder einem anderen Bundesgesetz, mit Ausnahme der Alterspension nach § 4 Abs. 2 APG, erfüllt hat.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 111/2010)
@@ -4744,14 +4704,14 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 - 4. er zu den in dieser Beschäftigung ausgeübten Berufen durch die Rehabilitation in der Unfallversicherung oder in der Pensionsversicherung befähigt wurde.
 Für die Feststellung des Eintrittes des Versicherungsfalles gilt § 223 Abs. 1 Z. 2 lit. a entsprechend.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 132/2005)
-(6) Bezieht eine Person, die Anspruch auf Invaliditätspension hat, in einem Kalendermonat ein Erwerbseinkommen (§ 91), das den Betrag gemäß § 5 Abs. 2 Z 2 übersteigt, so wandelt sich der Anspruch auf die gemäß § 261 ermittelte Pension für diesen Kalendermonat in einen Anspruch auf Teilpension.
+(6) Bezieht eine Person, die Anspruch auf Invaliditätspension hat, in einem Kalendermonat ein Erwerbseinkommen (§ 91), das den Betrag gemäß § 5 Abs. 2 übersteigt, so wandelt sich der Anspruch auf die gemäß § 261 ermittelte Pension für diesen Kalendermonat in einen Anspruch auf Teilpension.
 (7) Die Höhe der Teilpension wird wie folgt ermittelt:
 - 1. Zunächst ist das Gesamteinkommen zu ermitteln, das ist die Summe aus der gemäß § 261 ohne den besonderen Steigerungsbetrag (§ 248) ermittelten Pension und dem Erwerbseinkommen.
-- 2. Die Teilpension gebührt in Höhe der gemäß § 261 ohne den besonderen Steigerungsbetrag (§ 248) ermittelten Pension, wenn das Gesamteinkommen 1 167,91 € nicht übersteigt; andernfalls ist die gemäß § 261 ohne den besonderen Steigerungsbetrag (§ 248) ermittelte Pension um einen Anrechnungsbetrag zu vermindern.
+- 2. Die Teilpension gebührt in Höhe der gemäß § 261 ohne den besonderen Steigerungsbetrag (§ 248) ermittelten Pension, wenn das Gesamteinkommen 897,58 € (Anm. 1) nicht übersteigt; andernfalls ist die gemäß § 261 ohne den besonderen Steigerungsbetrag (§ 248) ermittelte Pension um einen Anrechnungsbetrag zu vermindern.
 - 3. Der Anrechnungsbetrag gemäß Z 2 setzt sich aus Teilen des Gesamteinkommens zusammen: Für Gesamteinkommensteile von
-  - a) über 1 167,91 € bis 1 751,92 € sind 30%,
-  - b) über 1 751,92 € bis 2 335,81 € sind 40% und
-  - c) über 2 335,81 € sind 50%
+  - a) über 897,58 € (Anm. 1) bis 1 346,41 € (Anm. 2) sind 30%,
+  - b) über 1 346,41 € (Anm. 2) bis 1 795,16 € (Anm. 3) sind 40% und
+  - c) über 1 795,16 € (Anm. 3) sind 50%
 dieser Gesamteinkommensteile anzurechnen.
 - 4. Der Anrechnungsbetrag darf jedoch weder 50% der gemäß § 261 ohne den besonderen Steigerungsbetrag (§ 248) ermittelten Pension noch das Erwerbseinkommen übersteigen.
 An die Stelle dieser Eurobeträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1999, die unter Bedachtnahme auf § 108 Abs. 6 mit dem Anpassungsfaktor (§ 108f) vervielfachten Beträge.
@@ -4759,6 +4719,37 @@ An die Stelle dieser Eurobeträge treten ab 1. Jänner eines jeden Jahres, erstm
 - 1. aus Anlaß jeder Anpassung von Pensionen gemäß § 108h;
 - 2. bei jeder Neuaufnahme einer Erwerbstätigkeit;
 - 3. auf besonderen Antrag des Pensionisten.
+(________________________
+Anm. 1: gemäß BGBl. II Nr. 391/2016 für 2017: 1 177,25 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 1 196,09 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 1 220,01 €
+gemäß BGBl. II Nr. 348/2019 für 2020: 1 241,97 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 1 260,60 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 1 283,29 €
+gemäß BGBl. II Nr. 459/2022 für 2023: 1 357,72 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 1 489,42 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 1 557,93 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 1 599,99 €
+Anm. 2: für 2017: 1 765,94 €
+für 2018: 1 794,20 €
+für 2019: 1 830,08 €
+für 2020: 1 863,02 €
+für 2021: 1 890,97 €
+für 2022: 1 925,01 €
+für 2023: 2 036,66 €
+für 2024: 2 234,22 €
+für 2025: 2 336,99 €
+für 2026: 2 400,09 €
+Anm. 3: für 2017: 2 354,50 €
+für 2018: 2 392,17 €
+für 2019: 2 440,01 €
+für 2020: 2 483,93 €
+für 2021: 2 521,19 €
+für 2022: 2 566,57 €
+für 2023: 2 715,43 €
+für 2024: 2 978,83 €
+für 2025: 3 115,86 €
+für 2026: 3 199,99 €)
 
 ## § 255
 <!-- {"label":"§ 255","id":"NOR40178781","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
@@ -4786,7 +4777,7 @@ An die Stelle dieser Eurobeträge treten ab 1. Jänner eines jeden Jahres, erstm
 <!-- {"label":"§ 255a","id":"NOR40190816","since":"2017-01-01","amended_by":"BGBl. I Nr. 29/2017"} -->
 
 **Feststellung der Invalidität**
-§ 255a. Die versicherte Person ist ausschließlich zum Zweck der Prüfung der Durchführbarkeit von medizinischen oder beruflichen Maßnahmen der Rehabilitation berechtigt, vor Stellung eines Antrages auf Pension einen gesonderten Antrag auf Feststellung zu stellen, ob Invalidität im Sinne des § 255 Abs. 1 und 2 oder im Sinne des § 255 Abs. 3 voraussichtlich dauerhaft vorliegt. Über diesen Antrag hat der Versicherungsträger in einem gesonderten Verfahren (§ 354 Z 4a) zu entscheiden.
+§ 255a. Die versicherte Person ist ausschließlich zum Zweck der Prüfung der Durchführbarkeit von medizinischen oder beruflichen Maßnahmen der Rehabilitation berechtigt, vor Stellung eines Antrages auf Pension einen gesonderten Antrag auf Feststellung zu stellen, ob Invalidität im Sinne des § 255 Abs. 1 und 2 oder im Sinne des § 255 Abs. 3 voraussichtlich dauerhaft vorliegt oder in absehbarer Zeit eintreten wird. Über diesen Antrag hat der Versicherungsträger in einem gesonderten Verfahren (§ 354 Z 4a) zu entscheiden.
 
 ## § 255b
 <!-- {"label":"§ 255b","id":"NOR40206242","since":"2014-01-01","amended_by":"BGBl. I Nr. 59/2018"} -->
@@ -4982,7 +4973,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 2 547,91 €)
 **Berufsunfähigkeitsrente.**
 § 271. (1) Anspruch auf Berufsunfähigkeitspension hat der (die) Versicherte, wenn
 - 1. die Berufsunfähigkeit (§ 273) auf Grund des körperlichen oder geistigen Zustandes voraussichtlich dauerhaft vorliegt,
-- 2. berufliche Maßnahmen der Rehabilitation bezogen auf das Berufsfeld nach § 222 Abs. 3 nicht zweckmäßig (§ 303 Abs. 3) oder nicht zumutbar (§ 303 Abs. 4) sind,
+- 2. kein Rechtsanspruch auf zumutbare und zweckmäßige Maßnahmen im Sinne des § 270a besteht,
 - 3. die Wartezeit erfüllt ist (§ 236) und
 - 4. er (sie) am Stichtag (§ 223 Abs. 2) noch nicht die Voraussetzungen für eine Alterspension nach diesem oder einem anderen Bundesgesetz, mit Ausnahme der Alterspension nach § 4 Abs. 2 APG, erfüllt hat.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 111/2010)
@@ -5000,7 +4991,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 2 547,91 €)
 <!-- {"label":"§ 273a","id":"NOR40190818","since":"2017-01-01","amended_by":"BGBl. I Nr. 29/2017"} -->
 
 **Feststellung der Berufsunfähigkeit**
-§ 273a. Die versicherte Person ist ausschließlich zum Zweck der Prüfung der Durchführbarkeit von medizinischen oder beruflichen Maßnahmen der Rehabilitation berechtigt, vor Stellung eines Antrages auf Pension einen gesonderten Antrag auf Feststellung zu stellen, ob Berufsunfähigkeit im Sinne des § 273 Abs. 1 oder im Sinne des § 273 Abs. 2 voraussichtlich dauerhaft vorliegt. Über diesen Antrag hat der Versicherungsträger in einem gesonderten Verfahren (§ 354 Z 4a) zu entscheiden.
+§ 273a. Die versicherte Person ist ausschließlich zum Zweck der Prüfung der Durchführbarkeit von medizinischen oder beruflichen Maßnahmen der Rehabilitation berechtigt, vor Stellung eines Antrages auf Pension einen gesonderten Antrag auf Feststellung zu stellen, ob Berufsunfähigkeit im Sinne des § 273 Abs. 1 oder im Sinne des § 273 Abs. 2 voraussichtlich dauerhaft vorliegt oder in absehbarer Zeit eintreten wird. Über diesen Antrag hat der Versicherungsträger in einem gesonderten Verfahren (§ 354 Z 4a) zu entscheiden.
 
 ## § 273b
 <!-- {"label":"§ 273b","id":"NOR40206243","since":"2014-01-01","amended_by":"BGBl. I Nr. 59/2018"} -->
@@ -5060,7 +5051,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 2 547,91 €)
 **Knappschaftsvollrente.**
 § 279. (1) Anspruch auf Knappschaftsvollpension hat der (die) Versicherte, wenn
 - 1. die Invalidität (§ 280) auf Grund des körperlichen oder geistigen Zustandes voraussichtlich dauerhaft vorliegt,
-- 2. berufliche Maßnahmen der Rehabilitation bezogen auf das Berufsfeld nach § 222 Abs. 3 nicht zweckmäßig (§ 303 Abs. 3) oder nicht zumutbar (§ 303 Abs. 4) sind,
+- 2. kein Rechtsanspruch auf zumutbare und zweckmäßige Maßnahmen im Sinne des § 276e besteht,
 - 3. die Wartezeit erfüllt ist (§ 236) und
 - 4. er (sie) am Stichtag (§ 223 Abs. 2) noch nicht die Voraussetzungen für eine Knappschaftsalterspension nach diesem Bundesgesetz erfüllt hat.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 111/2010)
@@ -5076,7 +5067,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 2 547,91 €)
 <!-- {"label":"§ 280a","id":"NOR40190820","since":"2017-01-01","amended_by":"BGBl. I Nr. 29/2017"} -->
 
 **Feststellung der Invalidität**
-§ 280a. Die versicherte Person ist ausschließlich zum Zweck der Prüfung der Durchführbarkeit von medizinischen oder beruflichen Maßnahmen der Rehabilitation berechtigt, vor Stellung eines Antrages auf Pension einen gesonderten Antrag auf Feststellung zu stellen, ob Invalidität im Sinne des § 255 Abs. 1 und 2 oder im Sinne des § 255 Abs. 3 voraussichtlich dauerhaft vorliegt. Über diesen Antrag hat der Versicherungsträger in einem gesonderten Verfahren (§ 354 Z 4a) zu entscheiden.
+§ 280a. Die versicherte Person ist ausschließlich zum Zweck der Prüfung der Durchführbarkeit von medizinischen oder beruflichen Maßnahmen der Rehabilitation berechtigt, vor Stellung eines Antrages auf Pension einen gesonderten Antrag auf Feststellung zu stellen, ob Invalidität im Sinne des § 255 Abs. 1 und 2 oder im Sinne des § 255 Abs. 3 voraussichtlich dauerhaft vorliegt oder in absehbarer Zeit eintreten wird. Über diesen Antrag hat der Versicherungsträger in einem gesonderten Verfahren (§ 354 Z 4a) zu entscheiden.
 
 ## § 280b
 <!-- {"label":"§ 280b","id":"NOR40206244","since":"2014-01-01","amended_by":"BGBl. I Nr. 59/2018"} -->
@@ -5238,19 +5229,41 @@ gerundet auf Cent. Diese Beträge vermindern sich für Einheitswerte unter 5 600
 **Richtsätze**
 § 293. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
 - a) für Pensionsberechtigte aus eigener Pensionsversicherung,
-  - aa) wenn sie mit dem Ehegatten (der Ehegattin) oder dem/der eingetragenen PartnerIn im gemeinsamen Haushalt leben 1 323,58 €,
-  - bb) wenn die Voraussetzungen nach aa) nicht zutreffen 882,78 €,
-- b) für Pensionsberechtigte auf Witwen(Witwer)pension oder Pension nach § 259 882,78 €,
+  - aa) wenn sie mit dem Ehegatten (der Ehegattin) oder dem/der eingetragenen PartnerIn im gemeinsamen Haushalt leben 1 120,00 € (Anm. 1),
+  - bb) wenn die Voraussetzungen nach sublit. aa nicht zutreffen und sublit. cc nicht anzuwenden ist 882,78 € (Anm. 2),
+  - cc) wenn die Voraussetzungen nach sublit. aa nicht zutreffen und die pensionsberechtigte Person mindestens 360 Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit erworben hat 1 000 € (Anm. 3),
+- b) für Pensionsberechtigte auf Witwen(Witwer)pension oder Pension nach § 259 747,00 € (Anm. 2),
 - c) für Pensionsberechtigte auf Waisenpension:
-  - aa) bis zur Vollendung des 24. Lebensjahres 324,69 €,
-falls beide Elternteile verstorben sind 487,53 €,
-  - bb) nach Vollendung des 24. Lebensjahres 576,98 €,
-falls beide Elternteile verstorben sind 882,78 €.
-Der Richtsatz nach lit. a erhöht sich um 136,21 € für jedes Kind (§ 252), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
+  - aa) bis zur Vollendung des 24. Lebensjahres 274,76 € (Anm. 4),
+falls beide Elternteile verstorben sind 412,54 € (Anm. 5),
+  - bb) nach Vollendung des 24. Lebensjahres 488,24 € (Anm. 6),
+falls beide Elternteile verstorben sind 747,00 € (Anm. 2).
+Der Richtsatz nach lit. a erhöht sich um 120,96 € (Anm. 7) für jedes Kind (§ 252), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
 (2) An die Stelle der Richtsätze und der Richtsatzerhöhung gemäß Abs. 1 treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2001, die unter Bedachtnahme auf § 108 Abs. 6 mit dem Anpassungsfaktor (§ 108f) vervielfachten Beträge.
 (3) Hat eine Person Anspruch auf mehrere Pensionen aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz, so ist der höchste der in Betracht kommenden Richtsätze anzuwenden. In diesem Fall gebührt die Ausgleichszulage zu der Pension, zu der vor Anfall der weiteren Pension Anspruch auf Ausgleichszulage bestanden hat, sonst zur höheren Pension.
 (4) Haben beide Ehegatten oder eingetragenen PartnerInnen Anspruch auf eine Pension aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz und leben sie im gemeinsamen Haushalt, so besteht der Anspruch auf Ausgleichszulage bei der Pension, bei der er früher entstanden ist.
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 411/1996)
+(________________________
+Anm. 1: gemäß BGBl. II Nr. 391/2016 für 2017: 1 334,17 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 1 363,52 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 1 398,97 €
+Anm. 2: für 2017: 889,84 €
+für 2018: 909,42 €
+für 2019: 933,06 €
+Anm. 3: für 2018: 1 022,00 €
+für 2019: 1 048,57 €
+Anm. 4: für 2017: 327,29 €
+für 2018: 334,49 €
+für 2019: 343,19 €
+Anm. 5: für 2017: 491,43 €
+für 2018: 502,24 €
+für 2019: 515,30 €
+Anm. 6: für 2017: 581,60 €
+für 2018: 594,40 €
+für 2019: 609,85 €
+Anm. 7: für 2017: 137,30 €
+für 2018: 140,32 €
+für 2019: 143,97 €)
 
 ## § 294
 <!-- {"label":"§ 294","id":"NOR40114498","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
@@ -5326,7 +5339,7 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 <!-- {"label":"§ 301","id":"NOR40190822","since":"2017-01-01","amended_by":"BGBl. I Nr. 29/2017"} -->
 
 **Maßnahmen der Rehabilitation**
-§ 301. (1) Zur Erreichung des im § 300 Abs. 3 angestrebten Zieles dienen die Maßnahmen nach den §§ 302 bis 304. Die Pensionsversicherungsträger gewähren diese Maßnahmen – unbeschadet der §§ 253f, 270b und 276f – nach pflichtgemäßem Ermessen.
+§ 301. (1) Zur Erreichung des im § 300 Abs. 3 angestrebten Zieles dienen die Maßnahmen nach den §§ 302 bis 304. Die Pensionsversicherungsträger gewähren diese Maßnahmen – unbeschadet der §§ 253e, 253f, 270a, 270b, 276e und 276f – nach pflichtgemäßem Ermessen.
 (2) Unter Berücksichtigung der Auslastung der eigenen Einrichtungen können die Pensionsversicherungsträger auch Angehörigen (§ 123) eines Versicherten oder eines Pensionisten oder Beziehern von Waisenpensionen (§ 260), die an einer körperlichen, geistigen oder psychischen Behinderung leiden, Maßnahmen der Rehabilitation gemäß § 302 Abs. 1 Z. 1 und § 304 gewähren; ihre Gewährung ist an die Voraussetzung geknüpft, daß ohne diese Maßnahmen dem Versicherten (Pensionisten) Auslagen erwachsen würden, die seine wirtschaftlichen Verhältnisse übersteigen.
 
 ## § 302
@@ -6490,11 +6503,11 @@ Der Träger der Unfallversicherung hat die Daten nach den Abs. 1 und 2 sowie die
 - b) von Vervielfachungen fester Beträge mit der jeweiligen Aufwertungszahl beziehungsweise mit dem jeweiligen Anpassungsfaktor
 nur zu erlassen, wenn der Berechtigte dies bis zum Ablauf des Kalenderjahres verlangt, für das die Anpassung (Vervielfachung) vorgenommen wurde.
 (4) Wird eine beantragte Leistung aus dem Versicherungsfall der geminderten Arbeitsfähigkeit abgelehnt, weil dauernde Invalidität (§ 254) oder dauernde Berufsunfähigkeit (§ 271) auf Grund des körperlichen oder geistigen Zustandes nicht anzunehmen ist, so hat der Versicherungsträger von Amts wegen festzustellen,
-- 1. ob Invalidität (Berufsunfähigkeit) im Sinne des § 255 Abs. 1 und 2 (§ 273 Abs. 1) oder im Sinne des § 255 Abs. 3 (§ 273 Abs. 2) vorliegt und wann sie eingetreten ist (§ 223 Abs. 1 Z 2 lit. a);
+- 1. ob und seit wann Invalidität (Berufsunfähigkeit) im Sinne des § 255 Abs. 1 und 2 (§ 273 Abs. 1) oder im Sinne des § 255 Abs. 3 (§ 273 Abs. 2) vorliegt und ob ein Rechtsanspruch auf berufliche Maßnahmen der Rehabilitation nach § 253e (§ 270a, § 276e) besteht und für welches Berufsfeld die versicherte Person durch diese Maßnahmen qualifiziert werden kann;
 - 2. ob die Invalidität (Berufsunfähigkeit) voraussichtlich mindestens sechs Monate andauern wird;
-- 3. ob berufliche Maßnahmen der Rehabilitation zweckmäßig (§ 303 Abs. 3) und zumutbar (§ 303 Abs. 4) sind und für welches Berufsfeld die versicherte Person durch diese Maßnahmen qualifiziert werden kann;
+(Anm.: Z 3 aufgehoben durch Art. 1 Z 24, BGBl. I Nr. 29/2017)
 - 4. ob Anspruch auf Rehabilitationsgeld (§ 255b, § 273b, § 280b) besteht oder nicht.
-Die unter den Z 1 und 2 genannten Feststellungen hat der Versicherungsträger von Amts wegen zu treffen, wenn nach § 255a (§ 273a, § 280a) festgestellt wird, dass die Invalidität (Berufsunfähigkeit) voraussichtlich nicht dauerhaft vorliegt. Bei Anspruch auf Rehabilitationsgeld können die Feststellungen nach Z 3 auch erst im Bescheid zur Entziehung des Rehabilitationsgeldes (§ 99 Abs. 3 Z 1 lit. b) erfolgen.
+Die unter den Z 1 und 2 genannten Feststellungen hat der Versicherungsträger von Amts wegen zu treffen, wenn nach § 255a (§ 273a, § 280a) festgestellt wird, dass die Invalidität (Berufsunfähigkeit) voraussichtlich nicht dauerhaft vorliegt. Bei Anspruch auf Rehabilitationsgeld können die Feststellungen nach Z 1 auch erst im Bescheid zur Entziehung des Rehabilitationsgeldes (§ 99 Abs. 3 Z 1 lit. b) erfolgen.
 
 ## § 367a
 <!-- {"label":"§ 367a","id":"NOR40150993","since":"2014-01-01","amended_by":"BGBl. I Nr. 86/2013"} -->
@@ -7555,7 +7568,7 @@ Name (Familien- oder Nachname und Vorname), Versicherungsnummer und Anschrift
 - 1. Name, Versicherungsnummer und Anschrift jener Personen, die eine Leistung aus dem Versicherungsfall der geminderten Arbeitsfähigkeit beantragt haben;
 - 2. Name, Versicherungsnummer und Anschrift jener Personen, die einer Anordnung des Versicherungsträgers nach § 366 Abs. 1 nicht entsprochen haben;
 - 3. die nach § 367 Abs. 4 erlassenen Bescheide.
-(2) Die Pensionsversicherungsträger haben mit dem Bescheid nach Abs. 1 Z 3 die von ihnen erstellten Gutachten und getroffenen Feststellungen, die der berufskundlichen Beurteilung der versicherten Person zugrunde liegen, dem Arbeitsmarktservice zu übermitteln. Erstellte Gutachten sind dem Arbeitsmarktservice auch dann zu übermitteln, wenn der Pensionsantrag im Leistungsfeststellungsverfahren nach der ärztlichen Begutachtung und vor Erlassung des Bescheides zurückgezogen wird oder eine Feststellung nach § 367 Abs. 4 Z 3 mangels Mitwirkung der versicherten Person nicht getroffen werden kann. Wurde vom Pensionsversicherungsträger im Rahmen der berufskundlichen Beurteilung nach § 366 Abs. 4 festgestellt, dass Maßnahmen der beruflichen Rehabilitation zumutbar sind, so sind diese Feststellungen mit dem Ergebnis der Berufsfindung nach § 305 ASVG ebenfalls dem Arbeitsmarktservice zu übermitteln.
+(2) Die Pensionsversicherungsträger haben mit dem Bescheid nach Abs. 1 Z 3 die von ihnen erstellten Gutachten und getroffenen Feststellungen, die der berufskundlichen Beurteilung der versicherten Person zugrunde liegen, dem Arbeitsmarktservice zu übermitteln. Erstellte Gutachten sind dem Arbeitsmarktservice auch dann zu übermitteln, wenn der Pensionsantrag im Leistungsfeststellungsverfahren nach der ärztlichen Begutachtung und vor Erlassung des Bescheides zurückgezogen wird oder eine Feststellung nach § 367 Abs. 4 Z 1 mangels Mitwirkung der versicherten Person nicht getroffen werden kann. Wurde vom Pensionsversicherungsträger im Rahmen der berufskundlichen Beurteilung nach § 366 Abs. 4 festgestellt, dass Maßnahmen der beruflichen Rehabilitation zumutbar sind, so sind diese Feststellungen mit dem Ergebnis der Berufsfindung nach § 305 ASVG ebenfalls dem Arbeitsmarktservice zu übermitteln.
 (3) Nach Ende des Bezuges des Rehabilitationsgeldes haben die Pensionsversicherungsträger für arbeitslose Versicherte (§ 12 AlVG) die von ihnen erstellten Gutachten und getroffenen Feststellungen, die der berufskundlichen Beurteilung zugrunde liegen, dem Arbeitsmarktservice auf Anfrage zu übermitteln. Hat der Pensionsversicherungsträger im Rahmen der berufskundlichen Beurteilung nach § 366 Abs. 4 festgestellt, dass Maßnahmen der beruflichen Rehabilitation zumutbar sind, so sind diese Feststellungen mit dem Ergebnis der Berufsfindung nach § 305 ASVG dem Arbeitsmarktservice auf Anfrage ebenfalls zu übermitteln.
 (4) Das Arbeitsmarktservice darf die nach den Abs. 1 bis 3 übermittelten Daten nur dann verwenden, wenn die betroffene Person eine Leistung nach dem AlVG bezieht oder beantragt oder ihre Wiederbeschäftigung nach § 29 Abs. 4 AMSG gefördert werden soll.
 
@@ -10747,9 +10760,9 @@ Ein besonderer Steigerungsbetrag (§ 248) ist jedenfalls mit dem Anpassungsfakto
 **Schlussbestimmungen zu Art. 48 Teil 1 des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35 (77. Novelle)**
 § 665. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2012 in Kraft:
 - 1. mit 1. Jänner 2013 § 8 Abs. 1 Z 3 lit. e;
-- 2. rückwirkend mit 1. Jänner 2012 bis zum Ablauf des 31. Dezember 2020 die §§ 447a Abs. 4 erster Satz und Abs. 6 sowie 447f Abs. 11;
+- 2. rückwirkend mit 1. Jänner 2012 die §§ 447a Abs. 4 erster Satz und Abs. 6 sowie 447f Abs. 11;
 - 3. rückwirkend mit 1. Jänner 2012 § 658 Abs. 4.
-(2) Die §§ 447a Abs. 4 erster Satz und Abs. 6 sowie 447f Abs. 11 treten mit 1. Jänner 2021 in der am 31. Dezember 2011 geltenden Fassung in Kraft.
+(Anm.: Abs. 2 aufgehoben durch Art. 1 Z 27b, BGBl. I Nr. 29/2017)
 (3) Die §§ 32a bis 32g samt Überschriften, 593 Abs. 7 sowie der Abschnitt IVb des Achten Teiles samt Überschriften treten mit Ablauf des 31. Dezember 2012 außer Kraft.
 
 ## § 666
