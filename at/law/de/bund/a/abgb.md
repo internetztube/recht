@@ -3791,9 +3791,8 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 ## § 750
 <!-- {"label":"§ 750","id":"NOR40173051","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
 
-**(Anm.: Aneignung durch den Bund**
-tritt mit 1.1.2017 in Kraft)
-§ 750. (Anm.: Abs. 1 tritt mit 1.1.2017 in Kraft)
+**Aneignung durch den Bund**
+§ 750. (1) Wenn kein zur Erbfolge Berechtigter vorhanden ist und auch sonst niemand die Verlassenschaft erwirbt, hat der Bund das Recht, sie sich anzueignen.
 (2) Soweit eine Verlassenschaft, die sich im Zeitpunkt des Todes des Verstorbenen in Österreich befindet, weder auf einen durch Verfügung von Todes wegen eingesetzten Erben oder Vermächtnisnehmer noch auf eine natürliche Person als gesetzlicher Erbe übergeht, hat der Bund das Recht, sie sich anzueignen, auch wenn sich die Erbfolge nicht nach österreichischem Recht richtet.
 
 ## § 751

@@ -135,7 +135,7 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 § 5. (1) Von der Vollversicherung nach § 4 sind – unbeschadet einer nach § 7 oder nach § 8 eintretenden Teilversicherung – ausgenommen:
 - 1. Die Kinder, Enkel, Wahlkinder, Stiefkinder und Schwiegerkinder eines selbständigen Landwirtes im Sinne des § 2 Abs. 1 Z. 1 des Bauern-Sozialversicherungsgesetzes, wenn sie hauptberuflich in dessen land(forst)wirtschaftlichem Betrieb beschäftigt sind;
 - 2. Dienstnehmer und ihnen gemäß § 4 Abs. 4 gleichgestellte Personen, ferner Heimarbeiter und ihnen gleichgestellte Personen sowie die im § 4 Abs. 1 Z 6 genannten Personen, wenn das ihnen aus einem oder mehreren Beschäftigungsverhältnissen im Kalendermonat gebührende Entgelt den Betrag gemäß Abs. 2 nicht übersteigt (geringfügig beschäftigte Personen);
-  - 3. a) Dienstnehmer hinsichtlich einer Beschäftigung in einem öffentlich-rechtlichen oder unkündbaren privatrechtlichen Dienstverhältnis zum Bund, zu einem Bundesland, einem Bezirk oder einer Gemeinde sowie zu von diesen Körperschaften verwalteten Betrieben, Anstalten, Stiftungen oder Fonds, ferner die dauernd angestellten Dienstnehmer der gesetzlich anerkannten Religionsgesellschaften und die dauernd angestellten Dienstnehmer und die Vorstandsmitglieder Salzburger Sparkasse sowie deren Rechtsnachfolger alle diese, wenn
+  - 3. a) Dienstnehmer hinsichtlich einer Beschäftigung in einem öffentlich-rechtlichen oder unkündbaren privatrechtlichen Dienstverhältnis zum Bund, zu einem Bundesland, einem Bezirk oder einer Gemeinde sowie zu von diesen Körperschaften verwalteten Betrieben, Anstalten, Stiftungen oder Fonds, ferner die dauernd angestellten Dienstnehmer der gesetzlich anerkannten Religionsgesellschaften und die dauernd angestellten Dienstnehmer und die Vorstandsmitglieder der Salzburger Sparkasse sowie deren Rechtsnachfolger alle diese, wenn
     - aa) ihnen aus ihrem Dienstverhältnis die Anwartschaft auf Ruhe- und Versorgungsgenüsse, die den Leistungen der betreffenden Unfall- und Pensionsversicherung gleichwertig sind – im Falle des Vorbereitungsdienstes spätestens mit Ablauf dieses Dienstes – zusteht und
     - bb) sie im Erkrankungsfalle Anspruch auf Weiterzahlung ihrer Dienstbezüge durch mindestens sechs Monate haben;
   - b) nicht schon unter lit. a fallende Dienstnehmer hinsichtlich einer Beschäftigung in einem Dienstverhältnis, das die Krankenversicherung nach den Vorschriften über die Krankenversicherung öffentlich Bediensteter bei der Versicherungsanstalt öffentlich Bediensteter oder bei der Versicherungsanstalt für Eisenbahnen und Bergbau begründet, wenn ihnen aus ihrem Dienstverhältnis die Anwartschaft auf Ruhe- und Versorgungsgenüsse, die den Leistungen der betreffenden Unfall- und Pensionsversicherung gleichwertig sind – im Falle des Vorbereitungsdienstes spätestens mit Ablauf dieses Dienstes – zusteht;
@@ -151,7 +151,7 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 - 6. die ständigen Arbeiter des Hauptmünzamtes, die den Bestimmungen über die Ruhe- und Versorgungsgenüsse der Münzarbeiterschaft sowie deren Hinterbliebenen unterstellt sind;
 - 7. Priester der Katholischen Kirche hinsichtlich der Seelsorgetätigkeit und der sonstigen Tätigkeit, die sie in Erfüllung ihrer geistlichen Verpflichtung ausüben, zum Beispiel des Religionsunterrichtes, ferner Angehörige der Orden und Kongregationen der Katholischen Kirche sowie der Anstalten der Evangelischen Diakonie, alle diese Personen, wenn sie nicht in einem Dienstverhältnis zu einer anderen Körperschaft (Person) als ihrer Kirche bzw. deren Einrichtungen (Orden, Kongregation, Anstalt der Evangelischen Diakonie) stehen;
 - 8. Notariatskandidaten im Sinne des Notarversicherungsgesetzes 1972, hinsichtlich einer Beschäftigung, welche die Pensionsversicherung für das Notariat begründet, sowie Rechtsanwaltsanwärter;
-- 9. Dienstnehmer nicht österreichischer Staatsangehörigkeit hinsichtlich einer Beschäftigung bei Dienstgebern, denen Exterritorialität zukommt;
+(Anm.: Z 9 aufgehoben durch BGBl. I Nr. 162/2015)
 - 10. den Heimarbeitern nach den jeweiligen gesetzlichen Vorschriften über die Heimarbeit gleichgestellte Zwischenmeister (Stückmeister), die als solche in der Gewerblichen Selbständigenkrankenversicherung versichert sind;
 - 11. Präsenz- oder Ausbildungsdienst Leistende nach dem Wehrgesetz 2001, BGBl. I Nr. 146;
 - 12. in einem befristeten öffentlich-rechtlichen Dienstverhältnis ohne Pensionsanwartschaft zu einem Land (zur Gemeinde Wien) stehende Mitglieder eines Landesverwaltungsgerichtes, wenn sie zum Zweck der Ausübung dieser Mitgliedschaft in einem pensionsversicherungsfreien Dienstverhältnis gegen Entfall der Bezüge beurlaubt sind (Karenzurlaub) und die Zeit dieses Karenzurlaubes für den Ruhegenuß wirksam ist;
@@ -162,16 +162,10 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
   - a) sie nach § 8 Abs. 1 Z 2 lit. b in der Pensionsversicherung teilversichert sind,
   - b) ihre Ausbildung im Rahmen eines der Vollversicherung unterliegenden Dienstverhältnisses nach § 25 MABG durchgeführt wird oder
   - c) sie ihre Ausbildung zu einem Pflegeassistenzberuf (§ 82 GuKG) an einer Schule im Sinne des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, oder an einer Privatschule im Sinne des Privatschulgesetzes, BGBl. Nr. 244/1962, absolvieren.
-(2) Ein Beschäftigungsverhältnis gilt als geringfügig, wenn es
-- 1. für eine kürzere Zeit als einen Kalendermonat vereinbart ist und für einen Arbeitstag im Durchschnitt ein Entgelt von höchstens € 31,92, insgesamt jedoch von höchstens 415,72 € gebührt oder
-- 2. für mindestens einen Kalendermonat oder auf unbestimmte Zeit vereinbart ist und im Kalendermonat kein höheres Entgelt als 415,72 € gebührt.
-Keine geringfügige Beschäftigung liegt hingegen vor, wenn das im Kalendermonat gebührende Entgelt den in Z 2 genannten Betrag nur deshalb nicht übersteigt, weil
-- – infolge Arbeitsmangels im Betrieb die sonst übliche Zahl von Arbeitsstunden nicht erreicht wird (Kurzarbeit) oder
-- – die Beschäftigung im Laufe des betreffenden Kalendermonates begonnen oder geendet hat oder unterbrochen wurde.
-Auch gilt eine Beschäftigung als Hausbesorger nach dem Hausbesorgergesetz, BGBl. Nr. 16/1970, nicht als geringfügig, außer während der Zeit
-- – eines Beschäftigungsverbotes gemäß den §§ 3 und 5 des Mutterschutzgesetzes (MSchG), BGBl. Nr. 221/1979, oder
-- – einer Karenz nach dem Mutterschutzgesetz 1979 (MSchG), BGBl. Nr. 221/1979, oder dem Väter-Karenzgesetz – VKG, BGBl. Nr. 651/1989 oder bei Anspruch auf Wochengeld.
-Auf Beschäftigungsverhältnisse, die mit Dienstleistungsscheck entlohnt werden, ist ausschließlich die monatliche Geringfügigkeitsgrenze (Z 2) anzuwenden. An die Stelle der im ersten Satz genannten Beträge treten ab Beginn jedes Beitragsjahres (§ 242 Abs. 10) die unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
+(2) Ein Beschäftigungsverhältnis gilt als geringfügig, wenn daraus im Kalendermonat kein höheres Entgelt als 405,98 € (Anm.: gemäß BGBl. II Nr. 391/2016 für das Kalenderjahr 2017: 425,70 €), vervielfacht mit den Aufwertungszahlen für die Jahre 2016 und 2017, gebührt. An die Stelle dieses Betrages tritt ab Beginn jedes Beitragsjahres (§ 242 Abs. 10) der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
+(3) Kein geringfügiges Beschäftigungsverhältnis liegt vor, wenn
+- 1. das im Kalendermonat gebührende Entgelt den in Abs. 2 genannten Betrag nur deshalb nicht übersteigt, weil infolge Arbeitsmangels im Betrieb die sonst übliche Zahl von Arbeitsstunden nicht erreicht wird (Kurzarbeit) oder die für mindestens einen Monat oder auf unbestimmte Zeit vereinbarte Beschäftigung im Lauf des betreffenden Kalendermonates begonnen oder geendet hat oder unterbrochen wurde;
+- 2. es sich um eine Beschäftigung als HausbesorgerIn nach dem Hausbesorgergesetz, BGBl. Nr. 16/1970, handelt, außer während der Zeit eines Beschäftigungsverbotes nach den §§ 3 und 5 des Mutterschutzgesetzes 1979 (MSchG), BGBl. Nr. 221/1979, oder einer Karenz nach dem MSchG oder dem Väter-Karenzgesetz (VKG), BGBl. Nr. 651/1989, oder bei Anspruch auf Wochengeld.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12093441","since":"1956-01-01"} -->
@@ -201,7 +195,7 @@ Auf Beschäftigungsverhältnisse, die mit Dienstleistungsscheck entlohnt werden,
   - b) die am 31. Dezember 2003 bei den Österreichischen Bundesbahnen beschäftigten Dienstnehmer/innen mit Anwartschaft auf Ruhe- und Versorgungsgenuss nach dem Bundesbahn-Pensionsgesetz, auch wenn ihre Dienstverhältnisse nach dem 31. Dezember 2003 infolge eines (auch mehrmaligen) Betriebsüberganges auf ein anderes Unternehmen übergehen oder solange sie bei einem der in Art. I des Bundesbahnstrukturgesetzes 2003 genannten Unternehmen oder einer Rechtsnachfolgerin eines dieser Unternehmen oder bei einem Unternehmen, das durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus einer der Gesellschaften hervorgegangen ist, beschäftigt sind;
   - c) die öffentlichen Verwalter, soweit sie unmittelbar vor ihrer Bestellung zu öffentlichen Verwaltern ausschließlich selbständig erwerbstätig gewesen sind;
 (Anm.: lit. d aufgehoben durch BGBl. I Nr. 139/1997)
-- 4. in der Pensionsversicherung, wenn das ihnen aus einem oder mehreren Beschäftigungsverhältnissen im Sinne der lit. a bis e im Kalendermonat gebührende Entgelt den im § 5 Abs. 2 Z 2 genannten Betrag übersteigt
+- 4. in der Pensionsversicherung, wenn das ihnen aus einem oder mehreren Beschäftigungsverhältnissen im Sinne der lit. a bis e im Kalendermonat gebührende Entgelt den im § 5 Abs. 2 genannten Betrag übersteigt
   - a) die Vertragsbediensteten des Bundes, deren Dienstverhältnis gemäß dem Vertragsbedienstetengesetz 1948 nach Ablauf des 31. Dezember 1998 begründet wird;
 (Anm.: lit. b aufgehoben durch BGBl. I Nr. 62/2010)
   - c) Bedienstete der Länder, Gemeindeverbände und Gemeinden,
@@ -1898,13 +1892,13 @@ für 2019: 25 568,51 €)
 **Beiträge zur freiwilligen Versicherung.**
 **Beitragsgrundlage für Selbstversicherte in der Krankenversicherung**
 § 76. (1) Die Beitragsgrundlage für den Kalendertag beläuft sich
-- 1. für alle mit Ausnahme der in Z 2 genannten Selbstversicherten auf 175,43 €;
-- 2. für jene Selbstversicherten, die der Personengruppe nach § 16 Abs. 2 angehören, auf 24,46 €; an die Stelle dieser Beitragsgrundlage tritt jedoch die Beitragsgrundlage nach Z 1, wenn der Selbstversicherte
+- 1. für alle mit Ausnahme der in Z 2 genannten Selbstversicherten auf 125 € (Anm. 1);
+- 2. für jene Selbstversicherten, die der Personengruppe nach § 16 Abs. 2 angehören, auf 17,44 € (Anm. 2); an die Stelle dieser Beitragsgrundlage tritt jedoch die Beitragsgrundlage nach Z 1, wenn der Selbstversicherte
   - a) ein Einkommen bezieht, das den im § 49 Abs. 3 des Studienförderungsgesetzes 1992 genannten Betrag übersteigt, oder
   - b) vor dem gegenwärtigen Studium das Studium im Sinne des § 17 des Studienförderungsgesetzes 1992 gewechselt hat oder die gesamte Anspruchsdauer auf Studienbeihilfe für die Studienrichtung im Sinne des § 18 Abs. 1 und 5 des Studienförderungsgesetzes 1992 ohne wichtige Gründe (§ 19 Abs. 2 bis 4 des Studienförderungsgesetzes 1992) um mehr als vier Semester überschritten hat oder
   - c) vor dem gegenwärtigen Studium schon ein Hochschulstudium im Sinne der §§ 13 bis 15 des Studienförderungsgesetzes 1992 absolviert hat;
 lit. c ist nicht anzuwenden für Hörer (Lehrgangsteilnehmer) der Diplomatischen Akademie sowie für Selbstversicherte, sofern sie während des Hochschulstudiums keine selbständige oder unselbständige Erwerbstätigkeit ausüben; eine Erwerbstätigkeit, auf Grund derer ein Erwerbseinkommen bezogen wird, das das nach § 5 Abs. 2 jeweils in Betracht kommende Monatseinkommen nicht übersteigt, bleibt hiebei unberücksichtigt. Die lit. a und b sind auf Bezieher eines Studienabschluss-Stipendiums nach § 52b des Studienförderungsgesetzes 1992 nicht anzuwenden.
-- 3. für jene Selbstversicherten, die der Personengruppe nach § 16 Abs. 2a und 2b angehören, auf 24,46 €; an die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2013, der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag;
+- 3. für jene Selbstversicherten, die der Personengruppe nach § 16 Abs. 2a und 2b angehören, auf 22,14 € (Anm. 2); an die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2013, der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag;
 An die Stelle der in den Z 1 und 2 genannten Beträge treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
 (2) Für Selbstversicherte außerhalb der Personengruppe nach § 16 Abs. 2 sind die Beiträge unbeschadet des Abs. 3
 - a) auf Antrag der/des Versicherten,
@@ -1917,6 +1911,27 @@ von einer niedrigeren als der im Abs. 1 Z 1 genannten Beitragsgrundlage zu bemes
 (4) Die Abs. 2 und 3 gelten nicht für die im § 16 Abs. 2 bezeichneten Personen, sofern ihre Beiträge von der Beitragsgrundlage nach Abs. 1 Z 2 erster Halbsatz berechnet werden.
 (5) Abs. 2 dritter Satz und Abs. 3 zweiter bis vierter Satz gelten nicht für Personen, deren Antrag auf Notstandshilfe wegen Anrechnung von Unterhalt nach § 36 Abs. 3 lit. a AlVG bescheidmäßig abgewiesen worden ist, wenn und solange sie der Arbeitsvermittlung zur Verfügung stehen. Darüber hinaus kann von der Anwendung der zitierten Bestimmungen abgesehen werden, wenn die antragstellende Person nach Scheidung ihrer Ehe auf Grund ihrer geringen Einkommens- und Vermögensverhältnisse eines besonderen sozialen Schutzes bedarf.
 (6) Beitragszeitraum ist der Kalendermonat; er ist einheitlich mit 30 Kalendertagen anzunehmen.
+(___________
+Anm. 1: gemäß BGBl. II Nr. 391/2016 für 2017: 179,64 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 184,85 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 188,55 €
+gemäß BGBl. II Nr. 348/2019 für 2020: 194,40 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 200,82 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 205,04 €
+gemäß BGBl. II Nr. 459/2022 für 2023: 211,40 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 218,80 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 232,58 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 249,56 €
+Anm. 2: für 2017: 25,05 €
+für 2018: 25,78 €
+für 2019: 26,30 €
+für 2020: 27,12 €
+für 2021: 28,01 €
+für 2022: 28,60 €
+für 2023: 29,49 €
+für 2024: 30,52 €
+für 2025: 32,44 €
+für 2026: 34,81 €)
 
 ## § 76a
 <!-- {"label":"§ 76a","id":"NOR40188771","since":"2017-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
@@ -1971,17 +1986,68 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 24,49 €)
 **Ausmaß und Entrichtung.**
 § 77. (1) Der Beitragssatz beträgt für die in der Krankenversicherung Selbstversicherten, ausgenommen für Selbstversicherte nach § 19a, 7,55%. § 51d ist anzuwenden. Zahlungen, die für Gruppen von Selbstversicherten von einer Einrichtung zur wirtschaftlichen Selbsthilfe auf Grund einer Vereinbarung mit dem den Beitrag einziehenden Versicherungsträger geleistet werden, sind auf den Beitrag anzurechnen.
 (2) In der Pensionsversicherung ist der Beitragssatz für alle Weiter- und Selbstversicherten, ausgenommen für Selbstversicherte nach § 19a, jener nach § 51 Abs. 1 Z 3. Für die Höherversicherung in der Pensionsversicherung sind Beiträge in einer vom Versicherten gewählten Höhe zu entrichten; der jährliche Beitrag darf das Sechzigfache der Höchstbeitragsgrundlage nach § 45 Abs. 1 nicht übersteigen.
-(2a) Der monatliche Beitrag für Selbstversicherte in der Kranken- und Pensionsversicherung gemäß § 19a beträgt 58,68 €, wovon auf die Krankenversicherung 27,3% und auf die Pensionsversicherung 72,7% entfallen. An die Stelle des Betrages von 58,68 € tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
+(2a) Der monatliche Beitrag für Selbstversicherte in der Kranken- und Pensionsversicherung gemäß § 19a beträgt 41,79 € (Anm. 1), wovon auf die Krankenversicherung 27,3% und auf die Pensionsversicherung 72,7% entfallen. An die Stelle des Betrages von 41,79 € (Anm. 1) tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
 (3) Der Beitragssatz für Selbstversicherte in der Unfallversicherung (§ 19) wird durch die Satzung des Versicherungsträgers im Rahmen des Erforderlichen festgesetzt.
 (4) Die Beiträge für die Höherversicherung in der Unfallversicherung gemäß § 20 Abs. 1 betragen unter Zugrundelegung der zusätzlichen Bemessungsgrundlage (§ 181 Abs. 1 letzter Satz) von
-12 451,13 € für das Kalenderjahr 109,32 €,
-18 768,61 € für das Kalenderjahr 164,22 €.
-An die Stelle der Beträge von 12 451,13 € und 18 768,61 € treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachten Beträge. An die Stelle der Beträge von 109,32 € und 164,22 € treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
+9 550,66 € (Anm. 2) für das Kalenderjahr 77,91 € (Anm. 4),
+14 396,49 € (Anm. 3) für das Kalenderjahr 117,00 € (Anm. 5).
+An die Stelle der Beträge von 9 550,66 € (Anm. 2) und 14 396,49 € (Anm. 3) treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachten Beträge. An die Stelle der Beträge von 77,91 € (Anm. 4) und 117,00 € (Anm. 5) treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
 (5) Die Beiträge nach den Abs. 1 bis 4 sind zur Gänze vom Versicherten zu tragen, soweit in den folgenden Absätzen nichts anderes bestimmt wird.
 (6) Für Weiterversicherte nach § 17, die aus der Pflichtversicherung ausgeschieden sind, um einen nahen Angehörigen oder eine nahe Angehörige mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes oder nach den Landespflegegeldgesetzen unter gänzlicher Beanspruchung ihrer Arbeitskraft in häuslicher Umgebung zu pflegen, sind die Beiträge zur Gänze aus Mitteln des Bundes zu tragen. Eine solche Beitragstragung durch den Bund kommt pro Pflegefall nur für eine einzige Person in Betracht und erfolgt auch während eines zeitweiligen stationären Pflegeaufenthaltes der pflegebedürftigen Person.
 (7) Für die nach § 16 Abs. 2a und 2b Selbstversicherten sind die Beiträge zur Gänze aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen. Für die nach § 18a Selbstversicherten sind die Beiträge zu zwei Dritteln aus Mitteln des Ausgleichsfonds für Familienbeihilfen und zu einem Drittel aus Mitteln des Bundes zu tragen.
 (8) Für die nach § 18b Selbstversicherten sind die Beiträge zur Gänze aus Mitteln des Bundes zu tragen.
 (Anm.: Abs. 9 aufgehoben durch BGBl. I Nr. 83/2009)
+(____________________
+Anm. 1: gemäß BGBl. II Nr. 391/2016 für 2017: 60,09 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 61,83 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 63,07 €
+gemäß BGBl. II Nr. 348/2019 für 2020: 65,03 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 67,18 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 68,59 €
+gemäß BGBl. II Nr. 459/2022 für 2023: 70,72 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 73,20 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 77,81 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 83,49 €
+Anm. 2: für 2017: 12 550,74 €
+für 2018: 12 751,55 €
+für 2019: 13 006,58 €
+für 2020: 13 240,70 €
+für 2021: 13 439,31 €
+für 2022: 13 681,22 €
+für 2023: 14 474,73 €
+für 2024: 15 878,78 €
+für 2025: 16 609,20 €
+für 2026: 17 057,65 €
+Anm. 3: für 2017: 18 918,76 €
+für 2018: 19 221,46 €
+für 2019: 19 605,89 €
+für 2020: 19 958,80 €
+für 2021: 20 258,18 €
+für 2022: 20 622,83 €
+für 2023: 21 818,95 €
+für 2024: 23 935,39 €
+für 2025: 25 036,42 €
+für 2026: 25 712,40 €
+Anm. 4: für 2017: 111,94 €
+für 2018: 115,19 €
+für 2019: 117,49 €
+für 2020: 121,13 €
+für 2021: 125,13 €
+für 2022: 127,76 €
+für 2023: 131,72 €
+für 2024: 136,33 €
+für 2025: 144,92 €
+für 2026: 155,50 €
+Anm. 5: für 2017: 168,16 €
+für 2018: 173,04 €
+für 2019: 176,50 €
+für 2020: 181,97 €
+für 2021: 187,98 €
+für 2022: 191,93 €
+für 2023: 197,88 €
+für 2024: 204,81 €
+für 2025: 217,71 €
+für 2026: 233,60 €)
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12113465","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -2718,8 +2784,10 @@ eingetreten ist (§ 120). Die Leistungen aus dem Versicherungsfall der Krankheit
 (Anm.: Z 4 aufgehoben durch BGBl. I Nr. 102/2010)
 (3) Über die Bestimmungen des Abs. 2 hinaus sind die Leistungen aus dem Versicherungsfall der Mutterschaft auch zu gewähren, wenn der Versicherungsfall nach dem Ende der Pflichtversicherung eintritt und der Beginn der 32. Woche vor dem Eintritt des Versicherungsfalles in den Zeitraum des Bestandes der beendeten Pflichtversicherung, die mindestens 13 Wochen bzw. drei Kalendermonate ununterbrochen gedauert haben muß, fällt; fallen in diesen Zeitraum auch Zeiten der Arbeitsunfähigkeit infolge Krankheit oder Zeiten eines Leistungsbezuges aus dem Versicherungsfall der Mutterschaft, so gelten solche Zeiten bei der Anwendung dieser Bestimmung als Zeiten der Pflichtversicherung. Dies gilt jedoch nicht, wenn die Pflichtversicherung auf Grund einer einvernehmlichen Lösung des Dienstverhältnisses, einer Kündigung durch die Dienstnehmerin, eines unberechtigten vorzeitigen Austrittes oder einer verschuldeten Entlassung der Dienstnehmerin geendet hat oder wenn die Dienstnehmerin aus einem dieser Gründe unmittelbar im Anschluß an einen Zeitraum des Bezuges eines Karenzgeldes nach dem KGG ihre vorherige Beschäftigung nicht wieder aufgenommen hat. Die Voraussetzung von mindestens 13 Wochen bzw. drei Kalendermonaten entfällt, wenn die Versicherte in den letzten 36 Monaten vor dem Ausscheiden aus der Pflichtversicherung mindestens zwölf Monate in der Krankenversicherung nach diesem oder einem anderen Bundesgesetz pflichtversichert war. Tritt in der Zeit zwischen dem Ende der Pflichtversicherung und dem Eintritt des Versicherungsfalles oder danach während der Zeit, für die Anspruch auf Leistungen aus dem Versicherungsfall der Mutterschaft besteht, der Versicherungsfall der Krankheit ein, gebühren die Leistungen aus diesem Versicherungsfall.
 (3a) Über die Bestimmungen des Abs. 2 hinaus sind weiters Leistungen aus dem Versicherungsfall der Krankheit sowie Leistungen der chirurgischen und konservierenden Zahnbehandlung zu gewähren, wenn Versicherungsschutz aufgrund einer Pflichtversicherung oder einer Anspruchsberechtigung als Angehörige/r bestanden hat, die Erkrankung innerhalb von sechs Wochen nach dem Ende der Anspruchsberechtigung eintritt und kein anderer Anspruch auf Leistungen einer gesetzlichen Krankenversicherung oder einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers gegeben ist.
-(4) Erwerbslosigkeit im Sinne des Abs. 2 Z. 2 liegt auch vor, wenn bei einem mehrfach Versicherten (§ 128) ein versicherungspflichtiges Beschäftigungsverhältnis endet und das Entgelt aus den weiterbestehenden Beschäftigungs(Lehr)verhältnissen den Betrag von 498,25 € monatlich nicht übersteigt; das gleiche gilt, wenn der aus der Pflichtversicherung Ausgeschiedene eine selbständige Erwerbstätigkeit ausübt, aus der er ein 498,25 € monatlich nicht übersteigendes Einkommen erzielt. An die Stelle des Betrages von 498,25 € tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. In sonstigen Fällen werden Leistungen nach Abs. 2 Z. 2 sowie nach Abs. 3 und 3a nicht gewährt, sobald die betreffende Person auf Grund dieses Bundesgesetzes oder auf Grund anderer gesetzlicher Vorschrift in der Krankenversicherung versichert ist oder wenn sie sich ins Ausland begibt. Die Selbstversicherung in der Krankenversicherung (§ 16), die Krankenversicherung wegen Bezuges einer Pension aus der Sozialversicherung oder eines Ruhe- bzw. Versorgungsbezuges aus einem öffentlich-rechtlichen Dienstverhältnis, ferner die Krankenversicherung der Kriegshinterbliebenen nach dem Kriegsopferversorgungsgesetz 1957 und die Krankenversicherung der Hinterbliebenen nach dem Heeresversorgungsgesetz lassen den Anspruch auf Leistungen nach Abs. 2 Z. 2 sowie nach Abs. 3 unberührt.
+(4) Erwerbslosigkeit im Sinne des Abs. 2 Z. 2 liegt auch vor, wenn bei einem mehrfach Versicherten (§ 128) ein versicherungspflichtiges Beschäftigungsverhältnis endet und das Entgelt aus den weiterbestehenden Beschäftigungs(Lehr)verhältnissen den Betrag von 355,01 € (Anm. 1) monatlich nicht übersteigt; das gleiche gilt, wenn der aus der Pflichtversicherung Ausgeschiedene eine selbständige Erwerbstätigkeit ausübt, aus der er ein 355,01 € (Anm. 1) monatlich nicht übersteigendes Einkommen erzielt. An die Stelle des Betrages von 355,01 € (Anm. 1) tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. In sonstigen Fällen werden Leistungen nach Abs. 2 Z. 2 sowie nach Abs. 3 und 3a nicht gewährt, sobald die betreffende Person auf Grund dieses Bundesgesetzes oder auf Grund anderer gesetzlicher Vorschrift in der Krankenversicherung versichert ist oder wenn sie sich ins Ausland begibt. Die Selbstversicherung in der Krankenversicherung (§ 16), die Krankenversicherung wegen Bezuges einer Pension aus der Sozialversicherung oder eines Ruhe- bzw. Versorgungsbezuges aus einem öffentlich-rechtlichen Dienstverhältnis, ferner die Krankenversicherung der Kriegshinterbliebenen nach dem Kriegsopferversorgungsgesetz 1957 und die Krankenversicherung der Hinterbliebenen nach dem Heeresversorgungsgesetz lassen den Anspruch auf Leistungen nach Abs. 2 Z. 2 sowie nach Abs. 3 unberührt.
 (5) Wo im folgenden Versicherte als Anspruchsberechtigte genannt werden, sind hierunter, soweit nichts anderes bestimmt wird, auch die im Abs. 2 bezeichneten aus der Versicherung ausgeschiedenen anspruchsberechtigten Personen zu verstehen.
+(________________
+Anm. 1: gemäß BGBl. II Nr. 391/2016 für 2017: 510,21 €)
 
 ## § 123
 <!-- {"label":"§ 123","id":"NOR40178767","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
@@ -3079,7 +3147,7 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 § 143a. (1) Personen, für die auf Antrag bescheidmäßig festgestellt wurde, dass die Anspruchsvoraussetzungen nach § 255b (§ 273b, § 280b) erfüllt sind, haben ab dem Stichtag (§ 223 Abs. 2) für die Dauer der vorübergehenden Invalidität (Berufsunfähigkeit) Anspruch auf Rehabilitationsgeld. Das weitere Vorliegen der vorübergehenden Invalidität (Berufsunfähigkeit) ist vom Krankenversicherungsträger jeweils bei Bedarf, jedenfalls aber nach Ablauf eines Jahres nach der Zuerkennung des Rehabilitationsgeldes oder der letzten Begutachtung, im Rahmen des Case Managements zu überprüfen, und zwar unter Inanspruchnahme des Kompetenzzentrums Begutachtung (§ 307g). Die Feststellung, ob Anspruch auf Rehabilitationsgeld besteht (§ 255b, § 273b, § 280b), sowie dessen Entziehung (§ 99) erfolgt durch Bescheid des Pensionsversicherungsträgers.
 (2) Das Rehabilitationsgeld gebührt im Ausmaß des Krankengeldes nach § 141 Abs. 1 und ab dem 43. Tag im Ausmaß des erhöhten Krankengeldes nach § 141 Abs. 2, das aus der letzten eine Pflichtversicherung in der Krankenversicherung nach diesem Bundesgesetz oder nach dem BKUVG begründende Erwerbstätigkeit gebührt hätte, wobei bei Vorliegen von unmittelbar vorangehenden Zeiten des Krankengeldanspruches die nach § 141 Abs. 2 ermittelten Tage anzurechnen sind. Jedenfalls gebührt es jedoch in der Höhe des Richtsatzes nach § 293 Abs. 1 lit. a sublit. bb. Die Erhöhung bis zu diesem Richtsatz ist nur zu gewähren, so lange die das Rehabilitationsgeld beziehende Person ihren rechtmäßigen, gewöhnlichen Aufenthalt im Inland hat.
 (3) Trifft der Anspruch auf Rehabilitationsgeld mit einem Anspruch auf Entgeltfortzahlung aus einer für die Bemessung des Rehabilitationsgeldes maßgeblichen Erwerbstätigkeit zusammen, so ist § 143 Abs. 1 Z 3 sinngemäß anzuwenden. Trifft der Anspruch auf Rehabilitationsgeld mit einem Anspruch auf Krankengeld aus einer für die Bemessung des Rehabilitationsgeldes maßgeblichen Erwerbstätigkeit zusammen, so ruht der Anspruch auf Krankengeld. Zeiten, für die der Anspruch auf Krankengeld auf Grund des Rehabilitationsgeldbezuges ruht, sind auf die Höchstdauer nach § 139 nicht anzurechnen.
-(4) Trifft der Anspruch auf Rehabilitationsgeld mit einem Anspruch auf Erwerbseinkommen, das den Betrag nach § 5 Abs. 2 Z 2 übersteigt, zusammen, so gebührt ein Teilrehabilitationsgeld, dessen Höhe sinngemäß nach § 254 Abs. 7 zu bestimmen ist. Resultieren aus dieser Erwerbstätigkeit Ansprüche auf Entgeltfortzahlung oder Krankengeld, so sind Abs. 3 erster und zweiter Satz nicht anzuwenden.
+(4) Trifft der Anspruch auf Rehabilitationsgeld mit einem Anspruch auf Erwerbseinkommen, das den Betrag nach § 5 Abs. 2 übersteigt, zusammen, so gebührt ein Teilrehabilitationsgeld, dessen Höhe sinngemäß nach § 254 Abs. 7 zu bestimmen ist. Resultieren aus dieser Erwerbstätigkeit Ansprüche auf Entgeltfortzahlung oder Krankengeld, so sind Abs. 3 erster und zweiter Satz nicht anzuwenden.
 (5) Vereitelt oder verzögert die zu rehabilitierende Person die im Rahmen des Case Managements vorgesehenen Abläufe oder Maßnahmen, indem sie ihren Mitwirkungsverpflichtungen wiederholt nicht nachkommt, so kann der Krankenversicherungsträger verfügen, dass das Rehabilitationsgeld auf Dauer oder für eine bestimmte Zeit zur Gänze oder teilweise ruht, wenn die versicherte Person vorher auf die Folgen ihres Verhaltens schriftlich hingewiesen worden ist.
 
 ## § 143b
@@ -3242,10 +3310,20 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 (5) Die Krankenversicherungsträger haben die von ihnen jeweils zu treffenden medizinischen Maßnahmen der Rehabilitation mit den in Frage kommenden Versicherungsträgern, Dienststellen und Einrichtungen im Sinne des § 307c zu koordinieren und aufeinander abzustimmen.
 (6) Die Gewährung von Maßnahmen zur Festigung der Gesundheit bzw. von Maßnahmen der Gesundheitsvorsorge (§§ 155 und 307d) zählt nicht zu den Aufgaben der medizinischen Maßnahmen der Rehabilitation.
 (7) Werden Versicherte (PensionsbezieherInnen, Angehörige) für Rechnung des Krankenversicherungsträgers in einer der in Abs. 2 Z 1 angeführten Einrichtungen untergebracht, so haben diese eine Zuzahlung zu leisten. Die Zuzahlung beträgt pro Verpflegstag
-- 1. 7,78 €, wenn das Erwerbseinkommen oder die Pension monatlich den Betrag nach § 293 Abs. 1 lit. a sublit. bb zuzüglich 581,38 € nicht übersteigt;
-- 2. 13,33 €, wenn das Erwerbseinkommen oder die Pension monatlich den Gesamtbetrag nach Z 1, nicht aber den Betrag nach § 293 Abs. 1 lit. a sublit. bb zuzüglich 1 162,77 € übersteigt;
-- 3. 18,90 €, wenn das Erwerbseinkommen oder die Pension monatlich den Gesamtbetrag nach Z 2 übersteigt.
+- 1. 7,00 € (Anm. 1), wenn das Erwerbseinkommen oder die Pension monatlich den Betrag nach § 293 Abs. 1 lit. a sublit. bb zuzüglich 581,38 € nicht übersteigt;
+- 2. 12,00 € (Anm. 2), wenn das Erwerbseinkommen oder die Pension monatlich den Gesamtbetrag nach Z 1, nicht aber den Betrag nach § 293 Abs. 1 lit. a sublit. bb zuzüglich 1 162,77 € übersteigt;
+- 3. 17,00 € (Anm. 3), wenn das Erwerbseinkommen oder die Pension monatlich den Gesamtbetrag nach Z 2 übersteigt.
 An die Stelle dieser Zuzahlungsbeträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2012, die unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge. Der Krankenversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit der versicherten (pensionsbeziehenden) Person von der Einhebung der Zuzahlung abzusehen oder diese herabzusetzen, und zwar nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im Voraus an den Krankenversicherungsträger zu leisten und darf für jede versicherte (pensionsbeziehende, angehörige) Person für höchstens 28 Tage pro Kalenderjahr eingehoben werden.
+(__________________
+Anm. 1: gemäß BGBl. II Nr. 391/2016 für 2017: 7,97 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 8,20 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 8,36 €
+Anm. 2: für 2017: 13,65 €
+für 2018: 14,05 €
+für 2019: 14,33 €
+Anm. 3: für 2017: 19,35 €
+für 2018: 19,91 €
+für 2019: 20,31 €)
 
 ## § 154b
 <!-- {"label":"§ 154b","id":"NOR40150944","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
