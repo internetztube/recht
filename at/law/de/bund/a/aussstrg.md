@@ -500,13 +500,13 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 - 3. das Gericht nicht vorschriftsmäßig besetzt war.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40167551","since":"2015-08-01","amended_by":"BGBl. I Nr. 1/2015"} -->
+<!-- {"label":"§ 59","id":"NOR40173144","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **Ausspruch des Rekursgerichts**
 § 59. (1) Das Rekursgericht hat in seinem Beschluss auszusprechen,
 - 1. dass der Revisionsrekurs nach § 62 Abs. 2 jedenfalls unzulässig ist;
 - 2. falls Z 1 nicht zutrifft, ob der ordentliche Revisionsrekurs nach § 62 Abs. 1 zulässig ist.
-(2) Hat das Rekursgericht nach Abs. 1 Z 2 ausgesprochen, dass der ordentliche Revisionsrekurs nicht zulässig ist, und besteht ein Entscheidungsgegenstand rein vermögensrechtlicher Natur nicht ausschließlich in einem Geldbetrag, so hat das Rekursgericht ferner auszusprechen, ob der Wert des Entscheidungsgegenstands insgesamt 20 000 Euro übersteigt oder nicht.
+(2) Hat das Rekursgericht nach Abs. 1 Z 2 ausgesprochen, dass der ordentliche Revisionsrekurs nicht zulässig ist, und besteht ein Entscheidungsgegenstand rein vermögensrechtlicher Natur nicht ausschließlich in einem Geldbetrag, so hat das Rekursgericht ferner auszusprechen, ob der Wert des Entscheidungsgegenstands insgesamt 30 000 Euro übersteigt oder nicht.
 (3) Bei dem Ausspruch nach Abs. 2 sind die §§ 54 Abs. 2, 55 Abs. 1 bis 3, 56 Abs. 3, 57, 58 JN sinngemäß anzuwenden. Der Ausspruch nach Abs. 1 Z 1 bindet weder die Parteien noch die Gerichte. Der Ausspruch nach Abs. 1 Z 2 ist kurz zu begründen.
 (4) Gegen die Aussprüche nach Abs. 1 Z 1 und Abs. 2 findet kein Rechtsmittel statt. Die Unrichtigkeit eines Ausspruchs nach Abs. 1 Z 2 kann außer in einer Zulassungsvorstellung nur in einem außerordentlichen Revisionsrekurs, allenfalls in der Beantwortung eines ordentlichen Revisionsrekurses geltend gemacht werden.
 
@@ -1182,7 +1182,7 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (4) Der Beschluss über die Einstellung ist der betroffenen Person, ihrem Vertreter und ihren nächsten Angehörigen, deren Vertretungsbefugnis im Österreichischen Zentralen Vertretungsverzeichnis registriert ist (§ 284e Abs. 2 ABGB), zuzustellen. Gerichte oder Behörden, die die Einleitung des Verfahrens angeregt haben, sind von der Einstellung zu verständigen; dabei ist der Schutz des Privat- oder Familienlebens der betroffenen Person zu gewährleisten.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40079145","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
+<!-- {"label":"§ 123","id":"NOR40173145","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **Bestellung**
 § 123. (1) Der Beschluss über die Bestellung des Sachwalters hat zu enthalten:
@@ -1190,7 +1190,7 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 - 2. die Umschreibung der Angelegenheiten, die der Sachwalter zu besorgen hat;
 - 3. gegebenenfalls, inwieweit die betroffene Person frei verfügen oder sich verpflichten kann;
 - 4. die Bezeichnung der Person des Sachwalters;
-- 5. den Hinweis auf die besondere Formvorschrift für die Errichtung einer letztwilligen Verfügung (§ 568 ABGB);
+(Anm.: Z 5 aufgehoben durch BGBl. I Nr. 87/2015)
 - 6. den Ausspruch über die Kosten;
 - 7. gegebenenfalls, ob daneben die Vertretungsbefugnis nächster Angehöriger (§§ 284b bis 284e ABGB) besteht.
 (2) Der Beschluss über die Bestellung eines Sachwalters auf Antrag der betroffenen Person ist stets zu begründen.
@@ -1425,7 +1425,7 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (3) Der Gerichtskommissär hat den Akt unverzüglich dem Gericht vorzulegen, wenn es dies verlangt oder eine Entscheidung des Gerichtes erforderlich ist.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR40046773","since":"2005-01-01"} -->
+<!-- {"label":"§ 145","id":"NOR40173147","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **Todesfallaufnahme**
 § 145. (1) Der Gerichtskommissär (§ 2 GKoärG) hat die Todesfallaufnahme zu errichten. Dazu hat er alle Umstände zu erheben, die für die Verlassenschaftsabhandlung und allfällige pflegschaftsgerichtliche Maßnahmen erforderlich sind.
@@ -1433,15 +1433,23 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 - 1. Vor- und Familiennamen, Familienstand, Staatsangehörigkeit, Beschäftigung, Tag und Ort der Geburt und des Todes des Verstorbenen, seinen letzten Wohnsitz oder gewöhnlichen Aufenthaltsort und alle übrigen für die Zuständigkeit erheblichen Umstände;
 - 2. das hinterlassene Vermögen samt Rechten und Verbindlichkeiten;
 - 3. die Begräbniskosten und die Person, die sie allenfalls vorgestreckt hat;
-- 4. die Urkunden über letztwillige Anordnungen (Testamente, Kodizille) und deren Widerruf, Vermächtnis-, Erb- und Pflichtteilsverträge, Erb- und Pflichtteilsverzichtsverträge und deren Aufhebung sowie den Vor- und Familiennamen und die Anschrift der Zeugen mündlicher letztwilliger Verfügungen;
+- 4. die Urkunden über letztwillige Anordnungen (Testamente, sonstige letztwillige Verfügungen) und deren Widerruf, Vermächtnis-, Erb- und Pflichtteilsverträge, Erb- und Pflichtteilsverzichtsverträge und deren Aufhebung sowie den Vor- und Familiennamen und die Anschrift der Zeugen mündlicher letztwilliger Verfügungen;
 - 5. Vor- und Familiennamen, Anschrift und Tag der Geburt der gesetzlichen und der auf Grund einer letztwilligen Verfügung berufenen Erben;
 - 6. Vor- und Familiennamen, Anschrift und Tag der Geburt derjenigen, deren gesetzlicher Vertreter der Verstorbene war.
-(3) Der Wert des hinterlassenen Vermögens ist auf einfache Weise, insbesondere durch Befragung von Auskunftspersonen, und ohne weitwendige Erhebungen, tunlichst ohne Beiziehung eines Sachverständigen, zu ermitteln.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 87/2015)
 
-## § 146
-<!-- {"label":"§ 146","id":"NOR40046774","since":"2005-01-01"} -->
+## § 145a
+<!-- {"label":"§ 145a","id":"NOR40173166","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **Erhebungen**
+§ 145a. (1) Umfang und Wert des hinterlassenen Vermögens sind auf einfache Weise und ohne weitwendige Erhebungen, tunlichst ohne Beiziehung eines Sachverständigen, zu ermitteln. Dies kann insbesondere auf folgende Weise erfolgen:
+- 1. durch Befragung von Auskunftspersonen;
+- 2. durch Abfragen im Grundbuch und Firmenbuch und, soweit erforderlich, in anderen öffentlichen Registern und Datenbanken.
+(2) Der Gerichtskommissär hat eine Abfrage des Österreichischen Zentralen Testamentsregisters und des Testamentsregisters der österreichischen Rechtsanwälte durchzuführen und das Ergebnis zu dokumentieren.
+
+## § 146
+<!-- {"label":"§ 146","id":"NOR40173148","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
+
 § 146. (1) Der Gerichtskommissär kann zum Zweck der Erhebungen die Wohnung, das Geschäftslokal und Schrankfächer des Verstorbenen, seine Schränke und sonstigen Behältnisse schonend öffnen. Dazu sind zwei volljährige Personen, vorzugsweise Angehörige, Mitbewohner oder Nachbarn des Verstorbenen, als Vertrauenspersonen beizuziehen; diese sind zur Hilfeleistung verpflichtet.
 (2) Findet der Gerichtskommissär Fremdgelder, Kassenschlüssel, Schriftstücke oder Akten, die sich auf die Tätigkeit des Verstorbenen im öffentlichen Dienst beziehen, so hat er diese ohne nähere Einsicht sicherzustellen und der Dienstbehörde zu übergeben.
 (3) Der Gerichtskommissär hat den Tod von Personen, die aus öffentlichen Kassen fortlaufende Zahlungen erhalten haben, der auszahlenden Stelle unverzüglich zu melden, wenn diese nicht schon offenkundig Kenntnis davon hat.
@@ -1476,15 +1484,15 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 § 150. Im Fall des Art. 10 Abs. 2 EuErbVO hat das Gericht das im Inland gelegene bewegliche Vermögen auf Antrag einer Person, die auf Grund einer Erklärung der Heimatbehörde des Verstorbenen oder der Behörde des Staates, in dem der Verstorbene seinen letzten gewöhnlichen Aufenthalt hatte, zur Übernahme berechtigt ist, mit Beschluss auszufolgen, wenn eine Abhandlung unterbleibt.
 
 ## § 151
-<!-- {"label":"§ 151","id":"NOR40046779","since":"2005-01-01"} -->
+<!-- {"label":"§ 151","id":"NOR40173151","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **Übermittlung und Übernahme letztwilliger Verfügungen**
-§ 151. Wer vom Tod einer Person erfährt, deren Urkunden über letztwillige Anordnungen (Testamente, Kodizille) und deren Widerruf, Vermächtnis-, Erb- und Pflichtteilsverträge, Erb- und Pflichtteilsverzichtsverträge und deren Aufhebung sowie Aufzeichnungen über eine mündliche Erklärung des letzten Willens sich bei ihm befinden, ist verpflichtet, diese Urkunden unverzüglich dem Gerichtskommissär zu übermitteln, selbst wenn das Geschäft seiner Ansicht nach unwirksam, gegenstandslos oder widerrufen sein sollte.
+§ 151. Wer vom Tod einer Person erfährt, deren Urkunden über letztwillige Anordnungen (Testamente, sonstige letztwillige Verfügungen) und deren Widerruf, Vermächtnis-, Erb- und Pflichtteilsverträge, Erb- und Pflichtteilsverzichtsverträge und deren Aufhebung sowie Aufzeichnungen über eine mündliche Erklärung des letzten Willens sich bei ihm befinden, ist verpflichtet, diese Urkunden unverzüglich dem Gerichtskommissär zu übermitteln, selbst wenn das Geschäft seiner Ansicht nach unwirksam, gegenstandslos oder widerrufen sein sollte.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR40046780","since":"2005-01-01"} -->
+<!-- {"label":"§ 152","id":"NOR40173152","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
 
-§ 152. (1) Der Gerichtskommissär hat Urkunden über letztwillige Anordnungen (Testamente, Kodizille) und deren Widerruf, Vermächtnis-, Erb- und Pflichtteilsverträge, Erb- und Pflichtteilsverzichtsverträge und deren Aufhebung oder sonstige Erklärungen auf den Todesfall zu übernehmen und in einem Übernahmeprotokoll alle für die Beurteilung der Echtheit und Gültigkeit allenfalls bedeutenden Umstände, wie etwa, ob das Schriftstück verschlossen war und ob ihm äußere Mängel anhafteten, anzuführen.
+§ 152. (1) Der Gerichtskommissär hat Urkunden über letztwillige Anordnungen (Testamente, sonstige letztwillige Verfügungen) und deren Widerruf, Vermächtnis-, Erb- und Pflichtteilsverträge, Erb- und Pflichtteilsverzichtsverträge und deren Aufhebung oder sonstige Erklärungen auf den Todesfall zu übernehmen und in einem Übernahmeprotokoll alle für die Beurteilung der Echtheit und Gültigkeit allenfalls bedeutenden Umstände, wie etwa, ob das Schriftstück verschlossen war und ob ihm äußere Mängel anhafteten, anzuführen.
 (2) Eine beglaubigte Abschrift der Urkunde ist zum Verlassenschaftsakt zu nehmen. Der Tag der Aufnahme in den Akt ist auf der Abschrift zu vermerken. Den Parteien und jenen, die nach der Aktenlage auf Grund des Gesetzes zur Erbfolge berufen wären, sind unbeglaubigte Abschriften zuzustellen.
 (3) Die Urschrift ist bei Gericht zu verwahren, soweit sich aus § 111 Abs. 2 NO nichts anderes ergibt.
 (4) Wird das Vorliegen einer mündlichen Erklärung des letzten Willens behauptet, so hat der Gerichtskommissär die Zeugen über den Inhalt der Erklärung und über die Umstände, von denen ihre Gültigkeit abhängt, zu befragen und dies im Übernahmeprotokoll anzuführen.
@@ -1507,10 +1515,10 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 - 3. schließlich an alle übrigen Gläubiger, jeweils im Verhältnis der Höhe ihrer unbestrittenen oder durch unbedenkliche Urkunden bescheinigten Forderungen.
 
 ## § 155
-<!-- {"label":"§ 155","id":"NOR40046783","since":"2005-01-01"} -->
+<!-- {"label":"§ 155","id":"NOR40173155","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
 
-§ 155. (1) Übersteigt der Wert der Aktiven voraussichtlich 4 000 Euro, so hat der Gerichtskommissär vor der Überlassung an Zahlungs statt die aktenkundigen Gläubiger und jene aktenkundigen Personen, die als Erben oder Noterben in Frage kommen, zu verständigen, soweit deren Aufenthalt bekannt ist, und ihnen Gelegenheit zur Äußerung zu geben.
-(2) Übersteigt der Wert der Aktiven voraussichtlich 20 000 Euro, so sind die Verlassenschaftsgläubiger einzuberufen (§ 174).
+§ 155. (1) Übersteigt der Wert der Aktiven voraussichtlich 5 000 Euro, so hat der Gerichtskommissär vor der Überlassung an Zahlungs statt die aktenkundigen Gläubiger und jene aktenkundigen Personen, die als Erben oder Pflichtteilberechtigte in Frage kommen, zu verständigen, soweit deren Aufenthalt bekannt ist, und ihnen Gelegenheit zur Äußerung zu geben.
+(2) Übersteigt der Wert der Aktiven voraussichtlich 25 000 Euro, so sind die Verlassenschaftsgläubiger aufzufordern (§ 174).
 (3) Der Beschluss auf Überlassung an Zahlungs statt hat zu enthalten:
 - 1. die Gegenstände, die übergeben werden;
 - 2. Vor- und Familiennamen sowie Anschrift der Personen, denen die Gegenstände an Zahlungs statt überlassen werden;
@@ -1518,12 +1526,12 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 - 4. allenfalls zur bücherlichen Durchführung erforderliche sonstige Angaben.
 
 ## § 156
-<!-- {"label":"§ 156","id":"NOR40046784","since":"2005-01-01"} -->
+<!-- {"label":"§ 156","id":"NOR40173156","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **2. Abschnitt**
 **Verlassenschaftsabhandlung**
 **Vertretungsvorsorge**
-§ 156. (1) Zur Durchführung der Abhandlung hat das Verlassenschaftsgericht über die Bestellung von Kuratoren in den Fällen des § 5 Abs. 2 Z 1 lit. a und Z 2 lit. a sowie für die Verlassenschaft von Amts wegen oder auf Antrag zu entscheiden. Ist der Aufenthalt bekannter Erben oder Noterben unbekannt, so hat das Verlassenschaftsgericht für sie einen Kurator im Sinne des § 5 Abs. 2 Z 2 lit. b zu bestellen.
+§ 156. (1) Zur Durchführung der Abhandlung hat das Verlassenschaftsgericht über die Bestellung von Kuratoren in den Fällen des § 5 Abs. 2 Z 1 lit. a und Z 2 lit. a sowie für die Verlassenschaft von Amts wegen oder auf Antrag zu entscheiden. Ist der Aufenthalt bekannter Erben oder Pflichtteilsberechtigter unbekannt, so hat das Verlassenschaftsgericht für sie einen Kurator im Sinne des § 5 Abs. 2 Z 2 lit. b zu bestellen.
 (2) Ist die Bestellung eines Verlassenschaftskurators erforderlich und hat der Verstorbene in seinem letzten Willen eine Person zur Vertretung der Verlassenschaft bestimmt, so ist diese tunlichst zum Verlassenschaftskurator zu bestellen.
 (3) Bedarf ein Minderjähriger oder sonst Pflegebefohlener eines gesetzlichen Vertreters, so ist für dessen Bestellung durch das Pflegschaftsgericht zu sorgen.
 
@@ -1537,11 +1545,11 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (4) Wird keine Erbantrittserklärung abgegeben, so ist sofern dies nicht schon geschehen ist zur Vorbereitung des Verfahrens nach § 184 ein Verlassenschaftskurator zu bestellen.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR40046786","since":"2005-01-01"} -->
+<!-- {"label":"§ 158","id":"NOR40173157","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
 
-**Unbekannte Erben und Noterben**
-§ 158. (1) Sind keine Erben bekannt oder bestehen nach der Aktenlage Anhaltspunkte dafür, dass neben den bekannten Personen noch andere als Erben oder Noterben in Betracht kommen, so hat sie der Gerichtskommissär durch öffentliche Bekanntmachung aufzufordern, ihre Ansprüche binnen sechs Monaten geltend zu machen.
-(2) Wird diese Frist versäumt, so kann die Verlassenschaft ohne Rücksicht auf die Ansprüche der unbekannten Erben oder Noterben den bekannten Erben eingeantwortet oder für erblos erklärt werden. Auf diese Rechtsfolge ist in der Bekanntmachung hinzuweisen.
+**Unbekannte Erben und Pflichtteilsberechtigte**
+§ 158. (1) Sind keine Erben bekannt oder bestehen nach der Aktenlage Anhaltspunkte dafür, dass neben den bekannten Personen noch andere als Erben oder Pflichtteilsberechtigte in Betracht kommen, so hat sie der Gerichtskommissär durch öffentliche Bekanntmachung aufzufordern, ihre Ansprüche binnen sechs Monaten geltend zu machen.
+(2) Wird diese Frist versäumt, so kann die Verlassenschaft ohne Rücksicht auf die Ansprüche der unbekannten Erben oder Pflichtteilsberechtigten den bekannten Erben eingeantwortet oder für erblos erklärt werden. Auf diese Rechtsfolge ist in der Bekanntmachung hinzuweisen.
 
 ## § 159
 <!-- {"label":"§ 159","id":"NOR40046787","since":"2005-01-01"} -->
@@ -1590,7 +1598,7 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 § 164. Gibt eine Partei erst nach Feststellung des Erbrechts, aber bevor das Gericht an den Beschluss über die Einantwortung gebunden ist, eine Erbantrittserklärung ab, so ist neuerlich im Sinne der §§ 160 bis 163 vorzugehen, wobei auch eine Abweisung der Erbantrittserklärung, die Grundlage der früheren Entscheidung über das Erbrecht war, zulässig ist. Später sind erbrechtliche Ansprüche nur noch mit Klage geltend zu machen.
 
 ## § 165
-<!-- {"label":"§ 165","id":"NOR40173158","since":"2015-08-17","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 165","id":"NOR40173168","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **Inventar**
 § 165. (1) Ein Inventar ist zu errichten,
@@ -1604,11 +1612,11 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (2) In den Fällen des Abs. 1 Z 1 sind von Amts wegen die Verlassenschaftsgläubiger einzuberufen (§ 174).
 
 ## § 166
-<!-- {"label":"§ 166","id":"NOR40046794","since":"2005-01-01"} -->
+<!-- {"label":"§ 166","id":"NOR40173159","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 § 166. (1) Das Inventar dient als vollständiges Verzeichnis der Verlassenschaft (§ 531 ABGB), nämlich aller körperlichen Sachen und aller vererblichen Rechte und Verbindlichkeiten des Verstorbenen und ihres Wertes im Zeitpunkt seines Todes.
 (2) Wird die Behauptung bestritten, dass eine Sache zum Verlassenschaftsvermögen zählt, so hat das Gericht darüber zu entscheiden, ob diese Sache in das Inventar aufgenommen beziehungsweise ausgeschieden wird. Befand sich die Sache zuletzt im Besitz des Verstorbenen, so ist sie nur dann auszuscheiden, wenn durch unbedenkliche Urkunden bewiesen wird, dass sie nicht zum Verlassenschaftsvermögen zählt.
-(3) Zur Feststellung der Nachlasszugehörigkeit sind Dritte verpflichtet, Zutritt zu den strittigen Gegenständen zu gewähren und deren Besichtigung und Beschreibung zu gestatten.
+(3) Zur Feststellung der Zugehörigkeit zur Verlassenschaft sind Dritte verpflichtet, Zutritt zu den strittigen Gegenständen zu gewähren und deren Besichtigung und Beschreibung zu gestatten.
 
 ## § 167
 <!-- {"label":"§ 167","id":"NOR40046795","since":"2005-01-01"} -->
@@ -1618,10 +1626,10 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (3) Schulden sind mit ihren ziffernmäßigen Rückständen samt Nebengebühren zum Todestag anzuführen, sofern dies ohne weitläufige Erhebungen und großen Zeitverlust möglich ist.
 
 ## § 168
-<!-- {"label":"§ 168","id":"NOR40046796","since":"2005-01-01"} -->
+<!-- {"label":"§ 168","id":"NOR40173160","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **Verfahren zur Errichtung des Inventars**
-§ 168. (1) Bei der Errichtung des Inventars hat der Gerichtskommissär die gleichen Befugnisse wie bei der Todesfallaufnahme (§ 146 Abs. 1).
+§ 168. (1) Bei der Errichtung des Inventars hat der Gerichtskommissär die gleichen Befugnisse wie bei der Todesfallaufnahme (§ 146 Abs. 1). Den Pflichtteilsberechtigten steht es frei, der Schätzung beizuwohnen und sich dazu zu äußern.
 (2) Zum Zweck der Errichtung eines Inventars kann der Gerichtskommissär Sachverständige auch außerhalb des Sprengels des Verlassenschaftsgerichts beiziehen und die Parteien zur direkten Zahlung der Gebühren auffordern. Werden die Gebühren direkt entrichtet, so unterbleibt ein Beschluss über die Bestimmung der Gebühren.
 (3) Die Kosten der Errichtung eines Inventars trägt die Verlassenschaft.
 
@@ -1654,11 +1662,17 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (2) Ändern sich die Vertretungsverhältnisse während des Verfahrens, so hat der Gerichtskommissär die dadurch überholten Amtsbestätigungen von den Empfängern abzufordern.
 
 ## § 174
-<!-- {"label":"§ 174","id":"NOR40046802","since":"2005-01-01"} -->
+<!-- {"label":"§ 174","id":"NOR40173161","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 **Rechte der Gläubiger**
-§ 174. (1) Wird bei Einberufung der Verlassenschaftsgläubiger (§§ 813 bis 815 ABGB) eine mündliche Verhandlung anberaumt, so hat der Gerichtskommissär deren Termin öffentlich bekannt zu machen und die vermutlichen Erben, Noterben sowie allenfalls bestellte Verlassenschaftskuratoren und Testamentsvollstrecker zu laden.
+§ 174. (1) Wird bei Aufforderung der Verlassenschaftsgläubiger (§§ 813 bis 815 ABGB) eine mündliche Verhandlung anberaumt, so hat der Gerichtskommissär deren Termin öffentlich bekannt zu machen und die vermutlichen Erben, Pflichtteilsberechtigten sowie allenfalls bestellte Verlassenschaftskuratoren und Testamentsvollstrecker zu laden.
 (2) Der Gerichtskommissär hat in der Verhandlung auf die Herstellung von Einvernehmen über die angemeldeten Forderungen hinzuwirken.
+
+## § 174a
+<!-- {"label":"§ 174a","id":"NOR40173169","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
+
+**Pflegeleistungen**
+§ 174a. Macht eine Person ein Pflegevermächtnis (§§ 677 und 678 ABGB) geltend, so hat der Gerichtskommissär auf die Herstellung des Einvernehmens über die Erfüllung des Vermächtnisses hinzuwirken. Zur Vorbereitung des Einigungsversuchs hat der Gerichtskommissär die nötigen Informationen und Unterlagen für das vom Verstorbenen bezogene Pflegegeld von den zuständigen Trägern einzuholen.
 
 ## § 175
 <!-- {"label":"§ 175","id":"NOR40046803","since":"2005-01-01"} -->
@@ -1680,7 +1694,7 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 § 177. Stehen die Erben und ihre Quoten fest und ist die Erfüllung der übrigen Voraussetzungen nachgewiesen, so hat das Gericht den Erben die Verlassenschaft einzuantworten (§ 797 ABGB).
 
 ## § 178
-<!-- {"label":"§ 178","id":"NOR40046806","since":"2005-01-01"} -->
+<!-- {"label":"§ 178","id":"NOR40173162","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
 
 § 178. (1) Der Beschluss über die Einantwortung hat zu enthalten:
 - 1. die Bezeichnung der Verlassenschaft durch Vor- und Familiennamen des Verstorbenen, den Tag seiner Geburt und seines Todes und seinen letzten Wohnsitz;
@@ -1688,11 +1702,11 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 - 3. den Erbrechtstitel, die Erbquoten und den Hinweis auf ein allfälliges Erbteilungsübereinkommen;
 - 4. die Art der abgegebenen Erbantrittserklärung (§ 800 ABGB).
 (2) Weiters ist gegebenenfalls aufzunehmen:
-- 1. jede Beschränkung der Rechte der Erben durch fideikommissarische Substitutionen oder gleichgestellte Anordnungen (§§ 707 bis 709 ABGB);
+- 1. jede Beschränkung der Rechte der Erben durch Nacherbschaften oder gleichgestellte Anordnungen (§§ 707 bis 709 ABGB);
 - 2. jeder Grundbuchskörper, auf dem auf Grund der Einantwortung die Grundbuchsordnung herzustellen sein wird; dabei ist anzugeben, ob diejenigen, denen eingeantwortet wird, zum Kreis der gesetzlichen Erben zählen.
 (3) Gleichzeitig mit der Einantwortung sollen auch alle übrigen noch offenen Verfahrenshandlungen, insbesondere die Aufhebung von Sperren, Sicherstellungen (§ 176 Abs. 2) und die Bestimmung von Gebühren, vorgenommen werden.
-(4) Wer glaubhaft macht, dass es sonst zu einer Beeinträchtigung der Privatsphäre des Erblassers oder der Parteien käme, kann die gesonderte Ausfertigung der Anordnungen verlangen.
-(5) Der Einantwortungsbeschluss ist den Parteien, bei pflegebefohlenen Erben, Noterben oder Vermächtnisnehmern auch dem Pflegschaftsgericht und auf Antrag auch anderen Personen, die ein rechtliches Interesse daran dartun, insbesondere Gläubigern, zuzustellen.
+(4) Wer glaubhaft macht, dass es sonst zu einer Beeinträchtigung der Privatsphäre des Verstorbenen oder der Parteien käme, kann die gesonderte Ausfertigung der Anordnungen verlangen.
+(5) Der Einantwortungsbeschluss ist den Parteien, bei pflegebefohlenen Erben, Pflichtteilsberechtigten oder Vermächtnisnehmern auch dem Pflegschaftsgericht und auf Antrag auch anderen Personen, die ein rechtliches Interesse daran dartun, insbesondere Gläubigern, zuzustellen.
 (6) Enthält der Einantwortungsbeschluss eine Begründung zur Erbrechtsfeststellung, so hat die für Personen, die nicht Partei des Feststellungsverfahrens waren, bestimmte Ausfertigung insoweit keine Begründung zu enthalten.
 (7) Auf Antrag ist den Parteien auch eine Amtsbestätigung (§ 186 Abs. 1) mit den Angaben nach Abs. 1 auszustellen.
 
@@ -1708,10 +1722,10 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (2) Nach Rechtskraft der Einantwortung findet kein Abänderungsverfahren statt.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR40046809","since":"2005-01-01"} -->
+<!-- {"label":"§ 181","id":"NOR40173163","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
 
-**Erbteilungsübereinkommen**
-§ 181. (1) Mehrere Erben können vor der Einantwortung ihre Vereinbarung über die Erbteilung oder die Benützung der Verlassenschaftsgegenstände auch beim Gerichtskommissär zu Protokoll geben. Derartigen Vereinbarungen kommt die Wirkung eines vor Gericht geschlossenen Vergleichs zu.
+**Übereinkommen über die Erbteilung, die Pflegeleistungen und die Stundung des Pflichtteils**
+§ 181. (1) Mehrere Erben können vor der Einantwortung ihre Vereinbarung über die Erbteilung oder die Benützung der Verlassenschaftsgegenstände auch beim Gerichtskommissär zu Protokoll geben. Das Gleiche gilt für Vereinbarungen über Pflegeleistungen und für Vereinbarungen über die Stundung des Pflichtteils (§§ 766 ff. ABGB). Derartigen Vereinbarungen kommt die Wirkung eines vor Gericht geschlossenen Vergleichs zu.
 (2) Sind Pflegebefohlene beteiligt, so bedarf die Vereinbarung der Genehmigung durch das Pflegschaftsgericht.
 (3) Die vorstehenden Bestimmungen gelten sinngemäß auch für auf die Verlassenschaft bezogene Vereinbarungen mit sonstigen am Verlassenschaftsverfahren beteiligten Personen.
 
