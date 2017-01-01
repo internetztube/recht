@@ -137,11 +137,11 @@ Der Sanitätsausschuß hat mit der Führung der Kanzleigeschäfte des Sanitätsk
 (4) Der Gemeindearzt ist insbesondere verpflichtet, auf Anordnung des Bürgermeisters (des Obmannes des Sanitätsausschusses) die Vertretung für einen benachbarten Gemeindearzt (Kreisarzt) zu übernehmen.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"LBG40000026","since":"1999-04-01","amended_by":"LGBl. Nr. 76/1999"} -->
+<!-- {"label":"§ 12a","id":"LBG40018517","since":"2017-01-01","amended_by":"LGBl. Nr. 85/2016"} -->
 
 **§ 12a**
 **Besondere Pflichten**
-Die §§ 45, 46, 48, 49, 66, 67, 72 und 73 LBDG 1997 sind sinngemäß anzuwenden.
+Die §§ 45, 46, 48, 49, 66, 67, 67a, 72, 73 und 75 Abs. 1 LBDG 1997 sind sinngemäß anzuwenden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"LBG12001669","since":"1972-01-01"} -->
