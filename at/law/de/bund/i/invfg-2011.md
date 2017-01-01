@@ -177,7 +177,7 @@ nach Maßgabe von § 69 mit Ausnahme der in § 73 genannten Techniken und Instru
 § 9. Der Bundesminister für Finanzen hat bei jeder Verwaltungsgesellschaft einen Staatskommissär und dessen Stellvertreter für eine Funktionsperiode von längstens fünf Jahren zu bestellen; die Wiederbestellung ist zulässig. Die Staatskommissäre und deren Stellvertreter handeln als Organe der FMA und sind in dieser Funktion ausschließlich deren Weisungen unterworfen. § 76 Abs. 2 bis 9 BWG ist anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40174379","since":"2016-03-18","amended_by":"BGBl. I Nr. 117/2015"} -->
+<!-- {"label":"§ 10","id":"NOR40189987","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Allgemeine organisatorische Anforderungen**
 § 10. (1) Eine Verwaltungsgesellschaft hat
@@ -194,7 +194,7 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäftstätigkeit der 
 (3) Die Verwaltungsgesellschaft hat angemessene Vorkehrungen zu treffen, um die Kontinuität und Regelmäßigkeit der Geschäftstätigkeit zu gewährleisten. Zu diesem Zweck hat sie geeignete und angemessene Systeme, Ressourcen und Verfahren einzurichten und sonstige angemessene Vorkehrungen zu treffen, die bei einer Unterbrechung ihrer Systeme und Verfahren gewährleisten, dass wesentliche Daten und Funktionen erhalten bleiben und Dienstleistungen und Tätigkeiten fortgeführt werden können. Sollte dies nicht möglich sein, müssen diese Daten und Funktionen rechtzeitig wieder hergestellt werden können, damit die Dienstleistungen und Tätigkeiten rechtzeitig wieder aufgenommen werden können.
 (4) Die Angemessenheit und Wirksamkeit der nach Abs. 1 bis 3 geschaffenen Systeme, internen Kontrollmechanismen und Vorkehrungen sind zu überwachen, regelmäßig zu bewerten und die zur Behebung etwaiger Mängel erforderlichen Maßnahmen sind zu ergreifen.
 (5) Verwaltungsgesellschaften, die auch zur Erbringungen von Dienstleistungen gemäß § 5 Abs. 2 Z 3 oder 4 berechtigt sind, haben weiters hinsichtlich dieser Tätigkeiten die Bestimmungen gemäß §§ 16 bis 26 und 29 bis 51, 52 Abs. 2 bis 4, 54 Abs. 1 und 94 bis 96 WAG 2007 einzuhalten. Verwaltungsgesellschaften, die auch Anteile vertreiben, die nicht von ihnen selbst verwaltet werden, haben weiters hinsichtlich dieser Tätigkeit die §§ 36, 38 bis 59 sowie 61 bis 66 WAG 2007 einzuhalten.
-(6) Verwaltungsgesellschaften haben die §§ 2, 20 bis 21, 28 bis 28b, 29 bis 30, 35 bis 39, 40 bis 41, 43 Abs. 1, 2 und 3, 44 bis 68, 70a, 74 bis 76, 81 bis 91, 99g Abs. 1 und 103q BWG sowie Teil 1, 2 und 4 der Verordnung (EU) Nr. 575/2013 und den 3. Teil des Einlagensicherungs- und Anlegerentschädigungsgesetzes (ESAEG), BGBl. I Nr. 117/2015 einzuhalten. Die §§ 39 Abs. 3 und Abs. 4, 57 Abs. 5 und 74 Abs. 1 in Verbindung mit 74 Abs. 6 Z 3 lit. a BWG finden keine Anwendung.
+(6) Verwaltungsgesellschaften haben die §§ 2, 20 bis 21, 28 bis 28b, 29 bis 30, 35 bis 39, 41, 43 Abs. 1, 2 und 3, 44 bis 68, 70a, 74 bis 76, 81 bis 91, 99g Abs. 1 und 103q BWG sowie Teil 1, 2 und 4 der Verordnung (EU) Nr. 575/2013 und den 3. Teil des Einlagensicherungs- und Anlegerentschädigungsgesetzes (ESAEG), BGBl. I Nr. 117/2015 einzuhalten. Die §§ 39 Abs. 3 und Abs. 4, 57 Abs. 5 und 74 Abs. 1 in Verbindung mit 74 Abs. 6 Z 3 lit. a BWG finden keine Anwendung.
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 59/2014)
 
 ## § 11
@@ -269,7 +269,7 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäfte sowie der Art 
 (4) Die in Abs. 3 Z 3 und 4 genannten Anforderungen müssen nicht erfüllt werden, wenn die Verwaltungsgesellschaft nachweist, dass diese aufgrund der Art, des Umfangs und der Komplexität ihrer Geschäfte sowie der Art und des Spektrums ihrer Dienstleistungen und Tätigkeiten unverhältnismäßig sind und dass die Compliance-Funktion dennoch ihre Aufgabe erfüllt.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40130765","since":"2011-07-01"} -->
+<!-- {"label":"§ 16","id":"NOR40189989","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Interne Revision (Innenrevision)**
 § 16. (1) Die Verwaltungsgesellschaft hat dauerhaft eine Innenrevisionsfunktion einzurichten, die unmittelbar den Geschäftsleitern untersteht und ausschließlich der laufenden und umfassenden Prüfung der Gesetzmäßigkeit, Ordnungsmäßigkeit und Zweckmäßigkeit des gesamten Unternehmens dient und – soweit dies angesichts der Art, des Umfangs und der Komplexität ihrer Geschäfte sowie der Art und des Spektrums der im Zuge dieser Geschäfte erbrachten kollektiven Portfolioverwaltungsdienste angemessen und verhältnismäßig ist – von den übrigen Funktionen und Tätigkeiten der Verwaltungsgesellschaft getrennt und unabhängig ist. Mit den Aufgaben der internen Revision dürfen Personen, bei denen Ausschließungsgründe vorliegen, nicht betraut werden.
@@ -283,7 +283,7 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäfte sowie der Art 
 - 4. Erstellung von Berichten zu Fragen der Innenrevision gemäß § 14 Abs. 4 Z 2.
 (4) Die Innenrevision betreffende Verfügungen müssen von mindestens zwei Geschäftsleitern gemeinsam getroffen werden. Die Innenrevision hat auch zu prüfen:
 - 1. Die inhaltliche Richtigkeit und Vollständigkeit der Anzeigen und Meldungen an die FMA und an die Oesterreichische Nationalbank;
-- 2. die Einhaltung der §§ 40, 40a, 40b, 40c, 40d und 41 BWG;
+- 2. die Einhaltung des § 41 BWG und der Bestimmungen des Finanzmarkt-Geldwäschegesetzes –FM-GwG (BGBl. I Nr. 118/2016);
 - 3. die Zweckmäßigkeit und Anwendung der Verfahren gemäß § 39 Abs. 2 BWG.
 (5) Die Innenrevision hat einen jährlichen Revisionsplan aufzustellen und die Prüfungen danach durchzuführen. Sie hat weiters anlassbezogen ungeplante Prüfungen vorzunehmen.
 
@@ -321,7 +321,7 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäfte sowie der Art 
 (3) Der Vergütungsausschuss hat zumindest eine Sitzung im Jahr abzuhalten.
 
 ## § 17c
-<!-- {"label":"§ 17c","id":"NOR40173489","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
+<!-- {"label":"§ 17c","id":"NOR40189990","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Grundsätze der Vergütungspolitik**
 § 17c. (1) Bei der Festlegung und Anwendung der in § 17a Abs. 1 und 2 genannten Vergütungspolitik hat die Verwaltungsgesellschaft folgende Grundsätze in einer Art und einem Ausmaß anzuwenden, die ihrer Größe, ihrer internen Organisation und der Art, dem Umfang und der Komplexität ihrer Geschäfte angemessen sind:
@@ -334,7 +334,7 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäfte sowie der Art 
 - 7. die Leistungsbewertung erfolgt in einem mehrjährigen Rahmen, der der Haltedauer, die den Anteilinhabern des von der Verwaltungsgesellschaft verwalteten OGAW empfohlen wurde, angemessen ist, um zu gewährleisten, dass die Bewertung auf die längerfristige Leistung des OGAW und seiner Anlagerisiken abstellt und die tatsächliche Auszahlung erfolgsabhängiger Vergütungskomponenten über denselben Zeitraum verteilt ist;
 - 8. eine garantierte variable Vergütung wird nur ausnahmsweise bei der Einstellung neuer Mitarbeiter gezahlt und ist auf das erste Jahr ihrer Beschäftigung beschränkt;
 - 9. die festen und variablen Bestandteile der Gesamtvergütung stehen in einem angemessenen Verhältnis zueinander, wobei der Anteil des festen Bestandteils an der Gesamtvergütung hoch genug ist, um in Bezug auf die variablen Vergütungskomponenten völlige Flexibilität zu bieten, einschließlich der Möglichkeit, auf die Zahlung einer variablen Komponente zu verzichten;
-- 9. Zahlungen im Zusammenhang mit der vorzeitigen Beendigung eines Vertrags spiegeln den Erfolg im Laufe der Zeit wider und sind so gestaltet, dass sie Versagen nicht belohnen;
+- 9a. Zahlungen im Zusammenhang mit der vorzeitigen Beendigung eines Vertrags spiegeln den Erfolg im Laufe der Zeit wider und sind so gestaltet, dass sie Versagen nicht belohnen;
 - 10. die Erfolgsmessung, anhand deren variable Vergütungskomponenten oder Pools von variablen Vergütungskomponenten berechnet werden, schließt einen umfassenden Berichtigungsmechanismus für alle Arten laufender und künftiger Risiken ein;
 - 11. je nach rechtlicher Struktur des OGAW und seinen Fondsbestimmungen muss ein erheblicher Anteil, mindestens jedoch 50 vH der variablen Vergütungskomponente aus Anteilen des betreffenden OGAW, gleichwertigen Beteiligungen oder mit Anteilen verknüpften Instrumenten oder gleichwertigen unbaren Instrumenten mit Anreizen bestehen, die gleichermaßen wirksam sind wie jedwedes der in dieser Bestimmung genannten Instrumente; der Mindestwert von 50 vH kommt nicht zur Anwendung, wenn weniger als 50 vH des von der Verwaltungsgesellschaft verwalteten Gesamtportfolios auf OGAW entfallen;
 - 12. für die unter Z 11 genannten Instrumente gilt eine geeignete Zurückstellungspolitik, die darauf abstellt, die Anreize an den Interessen der Verwaltungsgesellschaft und der von ihr verwalteten OGAW sowie den Interessen der Anteilinhaber auszurichten;
@@ -593,7 +593,7 @@ und hat dabei alle angemessenen Maßnahmen zu ergreifen, um das bestmögliche Er
 (3) Die Verwaltungsgesellschaft darf für die Zwecke von Abs. 2 Z 2 lit. a, die wesentlichen Bestimmungen der Vereinbarungen über Gebühren, Provisionen und nicht in Geldform angebotene Zuwendungen in zusammengefasster Form offenlegen. Die Verwaltungsgesellschaft hat auf Wunsch des Anteilinhabers weitere Einzelheiten offenzulegen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40173454","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
+<!-- {"label":"§ 36","id":"NOR40189991","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **3. Abschnitt**
 **Niederlassungsfreiheit und freier Dienstleistungsverkehr**
@@ -601,7 +601,7 @@ und hat dabei alle angemessenen Maßnahmen zu ergreifen, um das bestmögliche Er
 § 36. (1) Die Tätigkeiten einer Verwaltungsgesellschaft gemäß § 5 Abs. 2 können von einer Verwaltungsgesellschaft gemäß Art. 6 der Richtlinie 2009/65/EG, die in einem anderen Mitgliedstaat konzessioniert ist, nach Maßgabe der Richtlinie 2009/65/EG in Österreich über eine Zweigstelle oder im Wege der Dienstleistungsfreiheit erbracht werden, soweit ihre Konzession sie dazu berechtigt. Beabsichtigt eine Verwaltungsgesellschaft die kollektive Portfolioverwaltung von in Österreich bewilligten OGAW, so hat sie, abgesehen von der Einhaltung der in dieser Bestimmung vorgesehenen Verfahren auch einen Antrag gemäß § 50 Abs. 3 bei der FMA zu stellen.
 (2) Die Errichtung einer Zweigstelle in Österreich ist zulässig, wenn die zuständige Behörde des Herkunftmitgliedstaates der FMA alle Angaben gemäß § 37 Abs. 1 übermittelt hat und die FMA den Erhalt derselben gegenüber der Herkunftmitgliedstaatsbehörde bestätigt hat, spätestens jedoch zwei Monate nach Eingang der Angaben gemäß § 37 Abs. 1 bei der FMA. Innerhalb der Frist gemäß Satz 1 kann die FMA Vorbereitungen zur Beaufsichtigung der Einhaltung der unter ihre Zuständigkeit fallenden Bestimmungen, die von der Zweigstelle einzuhalten sind, treffen.
 (3) Die Erbringung von Tätigkeiten im Rahmen der Dienstleistungsfreiheit in Österreich ist – abgesehen von Abs. 6 – zulässig, wenn die zuständige Behörde des Herkunftmitgliedstaates der Verwaltungsgesellschaft der FMA alle Angaben gemäß § 37 Abs. 5 und gegebenenfalls Abs. 6 übermittelt hat und die FMA den Erhalt derselben bestätigt hat, spätestens jedoch einen Monat, nachdem die Behörde des Herkunftmitgliedstaates der Verwaltungsgesellschaft die Angaben erhalten hat. Im Falle der kollektiven Portfolioverwaltung von in Österreich bewilligten OGAW ist zudem die Bewilligung der FMA gemäß § 50 Abs. 4 abzuwarten. Im Falle des geplanten Vertriebes von OGAW-Anteilen ist § 140 einzuhalten.
-(4) Verwaltungsgesellschaften, die Tätigkeiten in Österreich über eine Zweigstelle ausüben, haben die §§ 10 bis 35, die Bestimmungen des 4. Hauptstückes, die §§ 151 bis 153 dieses Bundesgesetzes sowie die §§ 40 bis 41 BWG einzuhalten. Verwaltungsgesellschaften, die Tätigkeiten der kollektiven Portfolioverwaltung in Österreich über eine Zweigstelle ausüben, haben weiters die Bestimmungen des 3. Hauptstückes sowie die in den Fondsbestimmungen und im Prospekt des OGAW enthaltenen Verpflichtungen einzuhalten. Verwaltungsgesellschaften, die Tätigkeiten der kollektiven Portfolioverwaltung in Österreich im Rahmen der Dienstleistungsfreiheit ausüben, haben die §§ 10 bis 28, die Bestimmungen des 3. und 4. Hauptstückes sowie die §§ 151 bis 153 dieses Bundesgesetzes sowie die §§ 40 bis 41 BWG und die in den Fondsbestimmungen und im Prospekt des OGAW enthaltenen Verpflichtungen einzuhalten.
+(4) Verwaltungsgesellschaften, die Tätigkeiten in Österreich über eine Zweigstelle ausüben, haben die §§ 10 bis 35, die Bestimmungen des 4. Hauptstückes, die §§ 151 bis 153 dieses Bundesgesetzes sowie den § 41 BWG einzuhalten. Verwaltungsgesellschaften, die Tätigkeiten der kollektiven Portfolioverwaltung in Österreich über eine Zweigstelle ausüben, haben weiters die Bestimmungen des 3. Hauptstückes sowie die in den Fondsbestimmungen und im Prospekt des OGAW enthaltenen Verpflichtungen einzuhalten. Verwaltungsgesellschaften, die Tätigkeiten der kollektiven Portfolioverwaltung in Österreich im Rahmen der Dienstleistungsfreiheit ausüben, haben die §§ 10 bis 28, die Bestimmungen des 3. und 4. Hauptstückes sowie die §§ 151 bis 153 dieses Bundesgesetzes sowie den § 41 BWG und die in den Fondsbestimmungen und im Prospekt des OGAW enthaltenen Verpflichtungen einzuhalten.
 (5) Die Verwaltungsgesellschaft hat der FMA jede Änderung der nach § 37 Abs. 1 übermittelten Angaben mindestens einen Monat vor deren Vornahme und jede Änderung der gemäß § 37 Abs. 5 übermittelten Angaben vor deren Vornahme schriftlich mitzuteilen, damit die FMA eine Entscheidung zu jeder Änderung betreffend Angaben gemäß § 36 Abs. 2 treffen kann.
 (6) Falls die kollektive Portfolioverwaltung eines in Österreich bewilligten OGAW beabsichtigt wird, hat die Verwaltungsgesellschaft dies bei der FMA gemäß § 50 zu beantragen und folgende Unterlagen vorzulegen:
 - 1. Den schriftlichen Vertrag mit der Verwahrstelle gemäß Artikel 22 Abs. 2 der Richtlinie 2009/65/EG und
@@ -674,12 +674,12 @@ Jede Maßnahme gemäß diesem Absatz ist zu begründen und der Verwaltungsgesell
 (4) Die Depotbank ist berechtigt und verpflichtet, im eigenen Namen gemäß § 37 EO durch Klage Widerspruch zu erheben, wenn auf einen zu einem OGAW gehörigen Vermögenswert Exekution geführt wird, sofern es sich nicht um eine gemäß §§ 80 bis 84 begründete Forderung gegen den OGAW handelt.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40173457","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
+<!-- {"label":"§ 41","id":"NOR40189992","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Anforderungen an die Depotbank**
 § 41. (1) Als Depotbank kann nur ein Kreditinstitut, das zum Betrieb des Depotgeschäftes (§ 1 Abs. 1 Z 5 BWG) berechtigt ist, oder eine gemäß § 9 Abs. 4 BWG errichtete inländische Zweigstelle eines EWR-Kreditinstitutes bestellt werden. Die Bestellung bedarf der Bewilligung der FMA. Sie darf nur erteilt werden, wenn anzunehmen ist, dass das Kreditinstitut die Erfüllung der Aufgaben der Depotbank gewährleistet. Die Bestellung der Depotbank ist zu veröffentlichen; die Veröffentlichung hat den Bewilligungsbescheid anzuführen.
 (2) Im Rahmen des Verfahrens zur Bewilligung der Depotbank hat die FMA auch zu prüfen, ob die Geschäftsleiter der Depotbank eine ausreichende Erfahrung in Bezug auf den Typ des zu verwahrenden OGAW haben.
-(3) Die Depotbank hat sicherzustellen, dass die FMA oder die zuständige Behörde des Herkunftmitgliedstaates des OGAW auf Verlangen alle Informationen erhält, die die Depotbank bei der Wahrnehmung ihrer Aufgaben erhalten hat und die die FMA zur Überwachung der Einhaltung der Bestimmungen dieses Bundesgesetzes, des BWG und der EU-Verordnungen zur Durchführung der Richtlinie 2009/65/EG benötigt.
+(3) Die Depotbank hat sicherzustellen, dass die FMA oder die zuständige Behörde des Herkunftmitgliedstaates des OGAW auf Verlangen alle Informationen erhält, die die Depotbank bei der Wahrnehmung ihrer Aufgaben erhalten hat und die die FMA zur Überwachung der Einhaltung der Bestimmungen dieses Bundesgesetzes, des BWG, der EU-Verordnungen zur Durchführung der Richtlinie 2009/65/EG und der Delegierten Verordnung (EU) 2016/438 benötigt.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 115/2015)
 
 ## § 42
@@ -2091,13 +2091,13 @@ Die FMA kann bei der Übermittlung der Informationen darauf hinweisen und im Fal
 (5) Liegt eine Konzessionsvoraussetzung gemäß § 6 Abs. 1 nach Erteilung der Konzession nicht mehr vor oder verletzt eine Verwaltungsgesellschaft gemäß § 5 Abs. 1 Bestimmungen gemäß § 143 Abs. 1 dieses Bundesgesetzes oder des BWG oder einer auf Grund dieses Bundesgesetzes oder des BWG erlassenen Verordnung oder eines Bescheides oder eine Bestimmung der Verordnung (EU) Nr. 583/2010, der Verordnung (EU) Nr. 584/2010 oder der Verordnung (EU) Nr. 575/2013 oder einer aufgrund dieser Verordnungen erlassenen Bescheide, so hat die FMA die in § 70 Abs. 4 Z 1 bis 3 BWG genannten Maßnahmen in Bezug auf diese Verwaltungsgesellschaft zu ergreifen und gegebenenfalls die Konzession gemäß § 5 Abs. 1 oder die Bewilligung gemäß § 50 zu entziehen. Verletzt die Depotbank Bestimmungen dieses Bundesgesetzes oder einer aufgrund dieses Bundesgesetzes erlassenen Verordnung oder eines Bescheides, so sind die §§ 70 Abs. 3 und 96 BWG mit der Maßgabe anzuwenden, dass an die Stelle des Konzessionsentzuges gemäß § 70 Abs. 4 Z 3 BWG die Rücknahme der Bewilligung gemäß § 50 tritt.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR40130898","since":"2011-09-01"} -->
+<!-- {"label":"§ 149","id":"NOR40189994","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Zusammenarbeit mit Gerichten und Sicherheitsbehörden**
 § 149. (1) Zur Abwendung einer Gefahr für die finanziellen Belange der Anteilinhaber eines OGAW gemäß § 50 oder der Kunden einer Verwaltungsgesellschaft gemäß § 5 Abs. 1 im Zusammenhang mit deren Tätigkeit oder zur Wahrnehmung ihrer sonstigen Aufgaben nach diesem Bundesgesetz kann die FMA
 - 1. bereits existierende Aufzeichnungen von Telefongesprächen und Datenübermittlungen anfordern;
 - 2. bei der zuständigen Staatsanwaltschaft beantragen, dass diese bei Gericht einen Antrag auf Sicherstellung gemäß §§ 109 Z 1 und 110 Abs. 1 Z 3 oder Beschlagnahme gemäß §§ 109 Z 2 und 115 Abs. 1 Z 3 Strafprozessordnung 1975 – StPO (BGBl. Nr. 631/1975) stellt.
-(2) Ergibt sich für die FMA bei der Wahrnehmung ihrer Aufgaben der Verdacht, dass eine Transaktion der Geldwäscherei oder der Terrorismusfinanzierung dient, so hat sie die Geldwäschemeldestelle (§ 4 Abs. 2 des Bundeskriminalamt-Gesetzes, BGBl. I Nr. 22/2002) hievon unverzüglich in Kenntnis zu setzen. § 41 Abs. 6 BWG ist anzuwenden.
+(Anm.: Abs. 2 aufgehoben durch Art. 16 Z 8, BGBl. I Nr. 118/2016)
 
 ## § 150
 <!-- {"label":"§ 150","id":"NOR40173473","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
@@ -2198,7 +2198,7 @@ Stellt der Abschlussprüfer sonstige Mängel, nicht besorgniserregende Veränder
 § 156. Sind Master-OGAW und/oder Feeder-OGAW in Österreich bewilligt, so hat die FMA den Feeder-OGAW unmittelbar über jede Entscheidung, Maßnahme, Feststellung von Zuwiderhandlungen gegen die Bestimmungen des 3. Hauptstückes 5. Abschnitt sowie alle gemäß § 154 Abs. 1 und 4 mitgeteilten Informationen, die den Master-OGAW oder seine Verwaltungsgesellschaft, seine Verwahrstelle oder seinen Abschlussprüfer betreffen, zu unterrichten und gegebenenfalls eine entsprechende Information der weiteren Anteilinhaber des Master-OGAW sicherzustellen.
 
 ## § 157
-<!-- {"label":"§ 157","id":"NOR40130906","since":"2011-09-01"} -->
+<!-- {"label":"§ 157","id":"NOR40189995","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **2. Abschnitt**
 **Europäische und Internationale Zusammenarbeit**
@@ -2207,7 +2207,7 @@ Stellt der Abschlussprüfer sonstige Mängel, nicht besorgniserregende Veränder
 (2) Die FMA kann mit
 - 1. zuständigen Behörden anderer Mitgliedstaaten,
 - 2. der Europäischen Zentralbank sowie den Zentralbanken anderer Mitgliedstaaten in ihrer Eigenschaft als Währungs- und Aufsichtsbehörden und
-- 3. anderen Behörden, die in anderen Mitgliedstaaten für die Aufsicht über Zahlungs- und Abwicklungssysteme, Clearingstellen, den Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten oder zur Bekämpfung der Geldwäsche und der Terrorismusfinanzierung zuständig sind, sowie
+- 3. anderen Behörden, die in anderen Mitgliedstaaten für die Aufsicht über Zahlungs- und Abwicklungssysteme, Clearingstellen oder den Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten zuständig sind, sowie
 - 4. ESMA
 zusammenarbeiten, wenn dies zur Wahrnehmung von in den Richtlinien 2009/65/EG, 2010/43/EU oder 2010/44/EU, oder in den Verordnungen (EU) Nr. 583/2010 oder (EU) Nr. 584/2010 oder (EU) Nr. 1095/2010 festgelegten Aufgaben oder im Wege der Amts- und Rechtshilfe erforderlich ist und soweit die an diese Behörden übermittelten Informationen bei diesen dem Berufsgeheimnis gemäß Art. 102 der Richtlinie 2009/65/EG unterliegen; in diesem Zusammenhang kann die FMA insbesondere auch Ersuchen auf Befragung von Personen an die zuständige Behörde in einem anderen Mitgliedstaat richten.
 (3) Die FMA kann für die Zwecke der Zusammenarbeit und zur Weiterleitung von Daten nach diesem Hauptstück von ihren Befugnissen Gebrauch machen, auch wenn die Verhaltensweise, die Gegenstand der Ermittlung ist, keinen Verstoß gegen eine in Österreich geltende Vorschrift darstellt; die FMA hat von den vorgenannten Befugnissen Gebrauch zu machen, um den Behörden des Aufnahmemitgliedstaates einer Verwaltungsgesellschaft gemäß § 37 die Erhebung der in Art. 21 Abs. 2 der Richtlinie 2009/65/EG genannten Angaben zu ermöglichen und um die zuständigen Behörden des Herkunftmitgliedstaates einer Verwaltungsgesellschaft gemäß § 36 über alle gemäß § 38 Abs. 5 ergriffenen Maßnahmen zu unterrichten, die Maßnahmen oder Sanktionen gegen die Verwaltungsgesellschaft oder eine Beschränkung ihrer Tätigkeiten beinhalten. Von ihren Befugnissen nach § 147 Abs. 2 Z 1 und 2 kann die FMA für die Zwecke der Zusammenarbeit auch gegenüber juristischen Personen Gebrauch machen, die in ihrem Herkunftmitgliedstaat zur Erbringung von Dienstleistungen der Vermögensverwaltung als Verwaltungsgesellschaft im Sinne von Art. 6 Abs. 1 der Richtlinie 2009/65/EG konzessioniert sind.
@@ -2222,7 +2222,7 @@ zusammenarbeiten, wenn dies zur Wahrnehmung von in den Richtlinien 2009/65/EG, 2
 - 2. gegebenenfalls anderen staatlichen Behörden, die mit der Überwachung oder mit der gesetzlichen Kontrolle der Rechnungslegung von Kreditinstituten, Wertpapierfirmen, Versicherungsunternehmen oder anderen Finanzinstituten oder der Finanzmärkte betraut sind; oder
 - 3. Organen, die mit der Liquidation oder dem Konkurs von OGAW befasst werden; oder
 - 4. ESMA,
-- 5. der Europäischen Bankenaufsichtsbehörde EBA (Verordnung (EU) Nr. 1093/2010 vom 24. November 2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/78/EG der Kommission – ABl. Nr. L 331 vom 15.12.2010, S. 12),
+- 5. der Europäischen Bankenaufsichtsbehörde – EBA (Verordnung (EU) Nr. 1093/2010 vom 24. November 2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/78/EG der Kommission – ABl. Nr. L 331 vom 15.12.2010, S. 12),
 - 6. der Europäischen Versicherungsaufsichtsbehörde – EIOPA (Verordnung (EU) Nr. 1094/2010 vom 24. November 2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/79/EG der Kommission – ABl. Nr. L 331 vom 15.12.2010, S. 48); oder
 - 7. dem ESRB.
 Das Amtsgeheimnis, die Abs. 2 bis 4 sowie § 145 Abs. 3 und 5 stehen dieser Weiterleitung von Informationen oder einer Weiterleitung durch die Behörden oder Stellen gemäß Z 1 bis 7 an die zuständigen Behörden oder an die mit der Verwaltung von Anlegerentschädigungssystemen betrauten Stellen, die diese Informationen zur Erfüllung ihrer Aufgaben gemäß der Richtlinie 2009/65/EG benötigen, nicht entgegen, sofern diese Behörden oder Stellen dem Berufsgeheimnis im Sinne von Art. 102 der Richtlinie 2009/65/EG unterliegen.
@@ -2632,10 +2632,10 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 - 4. wenn gegen diese Personen aufgrund derselben Tat bereits ein rechtskräftiges Urteil ergangen ist.
 
 ## § 191
-<!-- {"label":"§ 191","id":"NOR40173480","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
+<!-- {"label":"§ 191","id":"NOR40189996","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Verstöße gegen das BWG**
-§ 191. Die §§ 96, 97, 98 Abs. 1, Abs. 1a, Abs. 2 Z 4a, 5, 8, 10 und 11 im Hinblick auf § 44 BWG, § 98 Abs. 3 Z 10, § 98 Abs. 5a Z 1 bis 3 und 6 sowie § 99 Abs. 1 Z 3 bis 8, 10 und 15 und Abs. 2 sowie die §§ 99a, 99b, 99c, 99d, 100 und 101 BWG sind auf Verwaltungsgesellschaften anzuwenden.
+§ 191. Die §§ 96, 97, 98 Abs. 1, Abs. 1a, Abs. 2 Z 4a, 5, 8, 10 und 11 im Hinblick auf § 44 BWG, § 98 Abs. 3 Z 10, § 98 Abs. 5a Z 1 bis 2 und 6 sowie § 99 Abs. 1 Z 3 bis 8, 10 und 15 sowie die §§ 99a, 99b, 99c, 99d, 100 und 101 BWG sind auf Verwaltungsgesellschaften anzuwenden.
 
 ## § 192
 <!-- {"label":"§ 192","id":"NOR40130941","since":"2011-09-01"} -->
@@ -2681,7 +2681,7 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 - 4. Die Herausgabeansprüche gemäß Z 3 verjähren mit Ablauf des 31. Dezember 2032.
 
 ## § 196
-<!-- {"label":"§ 196","id":"NOR40185950","since":"2016-10-13","amended_by":"BGBl. I Nr. 73/2016"} -->
+<!-- {"label":"§ 196","id":"NOR40189997","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Verweise und Verordnungen**
 § 196. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, außer es ist ausdrücklich anderes angeordnet.
@@ -2697,10 +2697,10 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 - 9. Verordnung (EU) Nr. 1287/2006 zur Durchführung der Richtlinie 2004/39/EG betreffend Aufzeichnungspflichten für Wertpapierfirmen, die Meldung von Geschäften, die Markttransparenz, die Zulassung von Finanzinstrumenten zum Handel und bestimmte Begriffe im Sinne dieser Richtlinie (ABl. Nr. L 241 vom 2.9.2006, S. 1);
 - 10. Verordnung (EU) Nr. 1095/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/77/EG, ABl. Nr. L 331 vom 15.12.2010 S. 84, in der Fassung der Richtlinie 2014/51/EU, ABl. Nr. L 153 vom 22.05.2014 S. 1;
 - 11. Verordnung (EU) Nr. 1092/2010 vom 24. November 2010 über die Finanzaufsicht der Europäischen Union auf Makroebene und zur Errichtung eines Europäischen Ausschusses für Systemrisiken (ABl. Nr. L 331 vom 15.12.2010, S. 1);
-- 12. Richtlinie 2005/60 vom 26. Oktober 2005 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, ABl. Nr. L 309 vom 25.11.2005, S. 15, in der Fassung der Richtlinie 2010/78/EU zur Änderung der Richtlinien 98/26/EG, 2002/87/EG, 2003/6/EG, 2003/41/EG, 2003/71/EG, 2004/39/EG, 2004/109/EG, 2005/60/EG, 2006/48/EG, 2006/49/EG und 2009/65/EG im Hinblick auf die Befugnisse der Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), der Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung) und der Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde) – ABl. Nr. L 331 vom 15.12.2010, S. 120);
+(Anm.: Z 12 aufgehoben durch Art. 16 Z 11, BGBl. I Nr. 118/2016)
 - 13. Richtlinie 95/46 vom 24. Oktober 1995 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten und zum freien Datenverkehr, ABl. Nr. L 281 vom 23.11. 1995, S. 31, in der Fassung der Verordnung (EG) Nr. 1882/2003 vom 29. September 2003 (ABl. Nr. L 284 vom 31.10.2003, S. 1);
 - 14. Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG, ABl. Nr. L 182 vom 29.06.2013 S. 19, in der Fassung der Richtlinie 2014/95/EU, ABl. Nr. L 330 vom 15.11.2014 S. 1;
-- 15. Verordnung (EG) Nr. 1781/2006 vom 15. November 2006 über die Übermittlung von Angaben zum Auftraggeber bei Geldtransfers (ABl. Nr. L 345 vom 08.12. 2006, S. 1);
+(Anm.: Z 15 aufgehoben durch Art. 16 Z 11, BGBl. I Nr. 118/2016)
 - 16. Richtlinie 2007/16/EG vom 19. März 2007 zur Durchführung der Richtlinie 85/611/EWG des Rates zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) im Hinblick auf die Erläuterung gewisser Definitionen (ABl. Nr. L 79 vom 20.3.2007, S. 11);
 - 17. Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1;
 - 18. Richtlinie 98/26/EG über die Wirksamkeit von Abrechnungen in Zahlungs- sowie Wertpapierliefer- und -abrechnungssystemen, ABl. Nr. L 166 vom 11.06.1998 S. 45;
