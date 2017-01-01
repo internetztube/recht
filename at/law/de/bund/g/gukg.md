@@ -371,7 +371,7 @@ einzelne ärztliche Tätigkeiten weiter zu übertragen, sofern und soweit diese 
 - 9. der Förderung der Gesundheitskompetenz.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40185027","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 17","id":"NOR40185064","since":"2017-01-01","amended_by":"BGBl. I Nr. 75/2016"} -->
 
 **Spezialisierungen**
 § 17. (1) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege können
@@ -1152,18 +1152,14 @@ innerhalb von jeweils fünf Jahren Fortbildungen in der Dauer von mindestens 60 
 (6) Die erfolgreiche Absolvierung einer Weiterbildung berechtigt zur Führung einer Zusatzbezeichnung gemäß § 11 Abs. 2.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40185036","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 65","id":"NOR40185068","since":"2017-01-01"} -->
 
 **Spezialisierungen – Ausbildung**
-§ 65. (1) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege sind verpflichtet, eine Sonderausbildung zu absolvieren, sofern sie in einem erweiterten Tätigkeitsbereich gemäß § 17 Abs. 1 tätig werden. Sonderausbildungen haben die zur Ausübung von
-- 1. Spezialaufgaben oder
-- 2. Lehraufgaben oder
-- 3. Führungsaufgaben
-erforderlichen theoretischen und praktischen Kenntnisse und Fertigkeiten zu vermitteln.
+§ 65. (1) Sonderausbildungen haben die für die Ausübung der entsprechenden Spezialisierung erforderlichen theoretischen und praktischen Kenntnisse und Fertigkeiten zu vermitteln.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 6/2004)
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 69/2005)
-(4) Sonderausbildungen haben unter der Leitung eines diplomierten Gesundheits- und Krankenpflegers zu stehen, der zur Ausübung von Lehraufgaben berechtigt ist. Bei Sonderausbildungen gemäß Abs. 1 Z 1 und 3 ist zusätzlich die Berechtigung zur Ausübung von Führungsaufgaben oder der entsprechenden Spezialaufgaben erforderlich.
-(5) Die Abhaltung von Sonderausbildungen gemäß Abs. 1 bedarf der Bewilligung des Landeshauptmannes. Die Bewilligung ist zu erteilen, wenn die Voraussetzungen für die Vermittlung der für Spezial-, Lehr- und Führungsaufgaben erforderlichen Kenntnisse und Fertigkeiten gewährleistet sind. § 50 Abs. 3 ist anzuwenden.
+(4) Sonderausbildungen haben unter der Leitung eines diplomierten Gesundheits- und Krankenpflegers zu stehen, der zur Ausübung von Lehraufgaben berechtigt ist.
+(5) Die Abhaltung von Sonderausbildungen gemäß Abs. 1 bedarf der Bewilligung des Landeshauptmannes. Die Bewilligung ist zu erteilen, wenn die Voraussetzungen für die Vermittlung der für die entsprechende Spezialisierung erforderlichen Kenntnisse und Fertigkeiten gewährleistet sind. § 50 Abs. 3 ist anzuwenden.
 (6) Prüfungen und Praktika, die im Rahmen
 - 1. eines Universitäts- oder Fachhochschulstudiums,
 - 2. einer Sonderausbildung oder Weiterbildung nach den Bestimmungen dieses Bundesgesetzes oder
@@ -1174,25 +1170,24 @@ erfolgreich absolviert wurden, sind auf die entsprechenden Prüfungen und Prakti
 (Anm.: Abs. 9 aufgehoben durch BGBl. I Nr. 6/2004)
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR40155739","since":"2015-07-01","amended_by":"BGBl. I Nr. 185/2013"} -->
+<!-- {"label":"§ 65a","id":"NOR40185037","since":"2017-01-01","amended_by":"BGBl. I Nr. 75/2016"} -->
 
-**Gleichhaltungsverordnung**
-§ 65a. (1) Der Bundesminister für Gesundheit und Frauen hat durch
-Verordnung
-- 1. Universitätslehrgänge gemäß Universitäts-Studiengesetz – UniStG, BGBl. I Nr. 48/1997, und gemäß Universitätsgesetz 2002, BGBl. I Nr. 120,
-- 1a. Universitätslehrgänge gemäß dem Bundesgesetz über die Errichtung des Universitätszentrums für Weiterbildung mit der Bezeichnung Donau-Universität Krems – DUK-Gesetz, BGBl. Nr. 269/1994, und gemäß dem Bundesgesetz über die Universität für Weiterbildung Krems – DUK-Gesetz 2004, BGBl. I Nr. 22,
-- 2. Lehrgänge universitären Charakters gemäß UniStG,
-- 3. ordentliche Studien gemäß UniStG und Universitätsgesetz 2002,
-- 4. Fachhochschul-Studiengänge oder Lehrgänge zur Weiterbildung gemäß Fachhochschul-Studiengesetz – FHStG, BGBl. Nr. 340/1993, und
-- 5. Studien gemäß Universitäts-Akkreditierungsgesetz – UniAkkG, BGBl. I Nr. 168/1999, und gemäß Privatuniversitätengesetz – PUG, BGBl. I Nr. 74/2011,
-der Sonderausbildung für Lehraufgaben oder für Führungsaufgaben gemäß § 65 Abs. 1 gleichzuhalten, sofern sie die Vermittlung einer die Erfordernisse des gehobenen Dienstes für Gesundheits- und Krankenpflege berücksichtigenden ausreichenden Ausbildung gewährleisten. Zur Beurteilung der Gleichwertigkeit kann ein Gutachten des Gesundheits- und Krankenpflege-Beirats gemäß § 65c eingeholt werden.
-(2) Dem Bundesminister für Gesundheit und Frauen sind
-- 1. alle Änderungen von Studienplänen von Ausbildungen, die gemäß Abs. 1 gleichgehalten sind und
-- 2. Studienpläne von Ausbildungen, die für eine Gleichhaltung gemäß Abs. 1 geeignet erscheinen,
-innerhalb von vier Wochen nach deren In-Kraft-Treten zur Kenntnis zu bringen.
+**Anerkennung – Lehr- und Führungsaufgaben**
+§ 65a. (1) Der Bundesminister für Gesundheit hat durch Verordnung
+- 1. ordentliche Studien und Universitätslehrgänge gemäß Universitätsgesetz 2002 (UG 2002), BGBl. I Nr. 120/2002,
+- 2. Universitätslehrgänge gemäß Bundesgesetz über die Universität für Weiterbildung Krems (DUK-Gesetz 2004), BGBl. I Nr. 22/2004,
+- 3. Lehrgänge universitären Charakters gemäß Universitäts-Studiengesetz (UniStG), BGBl. I Nr. 48/1997,
+- 4. Fachhochschul-Studiengänge oder Lehrgänge zur Weiterbildung gemäß Fachhochschul-Studiengesetz und
+- 5. Studien gemäß Privatuniversitätengesetz (PUG), BGBl. I Nr. 74/2011,
+als Ausbildung für Lehraufgaben bzw. für Führungsaufgaben gemäß § 17 anzuerkennen, sofern sie die Vermittlung der für die Ausübung von Lehraufgaben bzw. für Führungsaufgaben gemäß § 23 bzw. §§ 24 f. erforderlichen Kenntnisse und Fertigkeiten gewährleisten.
+(2) Zur fachlichen Beurteilung ist ein Gutachten des Gesundheits- und Krankenpflege-Beirats gemäß § 65c einzuholen.
+(3) Dem Bundesminister für Gesundheit sind
+- 1. alle Änderungen von Studienplänen von Ausbildungen, die gemäß Abs. 1 anerkannt sind, und
+- 2. Studienpläne von Ausbildungen, die für eine Anerkennung gemäß Abs. 1 geeignet erscheinen,
+von der jeweiligen Ausbildungseinrichtung innerhalb von vier Wochen nach deren Inkrafttreten zur Kenntnis zu bringen.
 
 ## § 65c
-<!-- {"label":"§ 65c","id":"NOR40185455","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 65c","id":"NOR40185038","since":"2017-01-01","amended_by":"BGBl. I Nr. 75/2016"} -->
 
 **Gesundheits- und Krankenpflege-Beirat**
 § 65c. (1) Beim Bundesministerium für Gesundheit ist ein Gesundheits- und Krankenpflege-Beirat einzurichten, der insbesondere folgende Aufgaben wahrnimmt:
@@ -1325,35 +1320,6 @@ umfassen eine gemeinsame Basisausbildung und eine darauf aufbauende spezielle Zu
 (2) Das Niveau 1 (ohne Befugniserweiterung) umfasst die medizinische, pflegerische und wissenschaftliche Vertiefung in den entsprechenden Fachbereichen im Umfang von mindestens 30 ECTS.
 (3) Das Niveau 2 (mit Befugniserweiterung) setzt das Niveau 1 voraus und umfasst die medizinische, pflegerische und wissenschaftliche Erweiterung in den entsprechenden Fachbereichen im Umfang von mindestens 60 ECTS.
 (4) Spezialisierungen mit mehreren Fachbereichen können im Niveau 1 auch getrennt voneinander angeboten und absolviert werden, sind jedoch im Niveau 2 zusammenzuführen.
-
-## § 71
-<!-- {"label":"§ 71","id":"NOR12140642","since":"1997-09-01"} -->
-
-**Sonderausbildung für Lehraufgaben**
-§ 71. (1) Die Sonderausbildung für Lehraufgaben dauert mindestens ein Jahr und umfaßt mindestens 1 600 Stunden theoretische und praktische Ausbildung.
-(2) Sie beinhaltet insbesondere folgende Sachgebiete:
-- 1. Gesundheits- und Krankenpflege, einschließlich Pflegeforschung
-- 2. Berufskunde und Ethik
-- 3. Pädagogik, Psychologie und Soziologie
-- 4. Unterrichtslehre und Lehrpraxis
-- 5. Kommunikation, Verhandlungsführung und Konfliktbewältigung
-- 6. Management, Organisationslehre und Statistik
-- 7. Rechtskunde.
-
-## § 72
-<!-- {"label":"§ 72","id":"NOR12140643","since":"1997-09-01"} -->
-
-**Sonderausbildung für Führungsaufgaben**
-§ 72. (1) Die Sonderausbildung für Führungsaufgaben dauert mindestens ein Jahr und umfaßt mindestens 1 600 Stunden theoretische und praktische Ausbildung.
-(2) Sie beinhaltet insbesondere folgende Sachgebiete:
-- 1. Gesundheits- und Krankenpflege, einschließlich Pflegeforschung
-- 2. Berufskunde und Ethik
-- 3. Psychologie, Soziologie und Pädagogik
-- 4. Kommunikation, Verhandlungsführung und Konfliktbewältigung
-- 5. Management, Organisationslehre und Statistik
-- 6. Betriebswirtschaftliche Grundlagen
-- 7. Betriebsführung in Einrichtungen des Gesundheitswesens
-- 8. Rechtskunde und Arbeitnehmerschutz.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR40185040","since":"2016-08-02"} -->
