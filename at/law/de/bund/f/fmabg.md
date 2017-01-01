@@ -21,7 +21,7 @@ language_status: "official"
 (3) Die Bestimmungen der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, sind auf die FMA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40185916","since":"2016-09-18","amended_by":"BGBl. I Nr. 73/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40189920","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 § 2. (1) Zur Bankenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Bankwesengesetz – BWG, BGBl. Nr. 532/1993 Art. I,
@@ -42,6 +42,7 @@ language_status: "official"
 - 16. im 2. Teil des Zentralverwahrer-Vollzugsgesetzes – ZvVG, BGBl. I Nr. 69/2015,
 - 17. im Verbraucherzahlungskontogesetz – VZKG, BGBl. I Nr. 35/2016,
 - 18. im SFT-Vollzugsgesetz, BGBl. I Nr. 73/2016,
+- 19. im Finanzmarkt-Geldwäschegesetz – FM-GwG, BGBl. I Nr. 118/2016,
 geregelt und der FMA zugewiesen sind.
 (2) Zur Versicherungsaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Versicherungsaufsichtsgesetz 2016 (VAG 2016), BGBl. I Nr. 34/2015,
@@ -51,6 +52,7 @@ geregelt und der FMA zugewiesen sind.
 - 5. im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004,
 - 6. im Ratingagenturenvollzugsgesetz – RAVG, BGBl. I Nr. 68/2010,
 - 7. im SFT-Vollzugsgesetz, BGBl. I Nr. 73/2016,
+- 8. im FM-GwG,
 geregelt und der FMA zugewiesen sind.
 (3) Zur Wertpapieraufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Wertpapieraufsichtsgesetz 2007 – WAG 2007, BGBl. I Nr. 60/2007,
@@ -66,6 +68,7 @@ geregelt und der FMA zugewiesen sind.
 - 11. im Alternative Investmentfonds Manager-Gesetz – AIFMG, BGBl. I Nr. 135/2013,
 - 12. im 1. Teil des ZvVG,
 - 13. im SFT-Vollzugsgesetz, BGBl. I Nr. 73/2016,
+- 14. im FM-GwG,
 geregelt und der FMA zugewiesen sind.
 (4) Zur Pensionskassenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Pensionskassengesetz – PKG, BGBl. Nr. 281/1990,
@@ -370,10 +373,10 @@ berechtigt und verpflichtet.
 (2) Insofern die FMA eine Empfehlung, eine Aufforderung oder einen Beschluss der Europäischen Aufsichtsbehörde oder der Europäischen Kommission gemäß Art. 17, 18 oder 19 der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 oder (EU) Nr. 1095/2010 befolgt, kann sie den Bescheid abweichend von § 68 Abs. 3 AVG unter den in Art. 17, 18 oder 19 vorgesehenen Voraussetzungen auch zum Nachteil der Partei oder von Beteiligten abändern.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40155648","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 22","id":"NOR40189921","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Verfahrensbestimmungen**
-§ 22. (1) Die FMA ist zur Vollstreckung der von ihr erlassenen Bescheide, mit Ausnahme der Verwaltungsstrafbescheide, zuständig. Weiters ist die FMA zur Vollstreckung sämtlicher Entscheidungen, ausgenommen Verwaltungsstrafen, der Teilnehmer des ESFS im Rahmen jeweils des Art. 28 der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 oder (EU) Nr. 1095/2010 befugt. Das Verwaltungsvollstreckungsgesetz 1991 – VVG, BGBl. Nr. 53, ist, soweit sich aus Abs. 2 nichts anderes ergibt, anzuwenden.
+§ 22. (1) Die FMA ist zur Vollstreckung der von ihr erlassenen Bescheide, mit Ausnahme der Verwaltungsstrafbescheide, zuständig. Weiters ist die FMA zur Vollstreckung sämtlicher Entscheidungen, ausgenommen Verwaltungsstrafen, der Teilnehmer des ESFS im Rahmen jeweils des Art. 28 der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 oder (EU) Nr. 1095/2010 befugt. Das Verwaltungsvollstreckungsgesetz 1991 – VVG, BGBl. Nr. 53, ist, soweit sich aus Abs. 2 nichts anderes ergibt, anzuwenden. An die Stelle der Behörde in § 53 Abs. 1 erster Satz VStG und § 53a erster Satz VStG tritt die gemäß dem VVG zuständige Vollstreckungsbehörde.
 (2) Beschwerden gegen Bescheide der FMA und Vorlageanträge haben, ausgenommen in Verwaltungsstrafsachen, keine aufschiebende Wirkung. Auf Antrag ist der Beschwerde die aufschiebende Wirkung durch das Bundesverwaltungsgericht nach Anhörung der FMA mit Beschluss zuzuerkennen, insoweit dem nicht zwingende öffentliche Interessen entgegenstehen und nach Abwägung aller berührten Interessen mit dem Vollzug für den Beschwerdeführer ein unverhältnismäßiger Nachteil verbunden wäre. Wird die aufschiebende Wirkung zuerkannt, ist der Vollzug des angefochtenen Bescheides aufzuschieben und sind die hiezu erforderlichen Verfügungen zu treffen. Wenn sich die Voraussetzungen, die für den Beschluss über die aufschiebende Wirkung maßgebend waren, wesentlich geändert haben, ist auf Antrag einer Partei neu zu entscheiden.
 (2a) Über Beschwerden gegen Bescheide der FMA entscheidet das Bundesverwaltungsgericht durch Senat, ausgenommen in Verwaltungsstrafsachen bei Bescheiden bei denen weder eine primäre Freiheitsstrafe noch eine 600 Euro übersteigende Geldstrafe verhängt wurde. Über eine Beschwerde ist, ausgenommen in Verwaltungsstrafsachen, innerhalb der Frist zu erkennen, innerhalb der in erster Instanz zu entscheiden ist, spätestens jedoch nach sechs Monaten; die Frist beginnt mit Einlangen der Beschwerde beim Bundesverwaltungsgericht zu laufen.
 (3) Verordnungen der FMA sind im Bundesgesetzblatt kundzumachen.
@@ -414,22 +417,24 @@ berechtigt und verpflichtet.
 nicht rechtzeitig nach, so kann die FMA dem Unternehmen oder der sonstigen Person oder Einrichtung gleichzeitig mit der Aufforderung zur Nachholung für den Fall, dass sie erfolglos bleibt, oder nach vorangegangener erfolgloser Aufforderung die Zahlung einer Säumnisgebühr bis 7 000 Euro an den Bund vorschreiben. Hiebei ist auf das Ausmaß der Verspätung sowie auf die Behinderung der Überwachung der Geschäftsgebarung und die Mehrkosten Bedacht zu nehmen, die durch die verspätete Vorlage verursacht werden. Der Vorgang der Vorschreibung der Säumnisgebühr kann bis zum Wegfall der Säumnis mehrmals wiederholt werden.
 
 ## § 22b
-<!-- {"label":"§ 22b","id":"NOR40171408","since":"2016-01-01","amended_by":"BGBl. I Nr. 69/2015"} -->
+<!-- {"label":"§ 22b","id":"NOR40189922","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Unerlaubter Geschäftsbetrieb und Verstöße im Zusammenhang mit der Bekämpfung von Geldwäscherei und Terrorismusfinanzierung**
-§ 22b. (1) Zur Verfolgung der in § 98 Abs. 1, 1a und 5 BWG, § 99 Abs. 1 Z 9 und Abs. 2 BWG, § 66 Abs. 1 ZaDiG, § 67 Abs. 11 ZaDiG, § 29 Abs. 1, 3, 4 Z 3 und Abs. 11 E-Geldgesetz 2010, § 60 Abs. 1 Z 1 AIFMG, § 94 Abs. 1 WAG 2007 und § 95 Abs. 10 WAG 2007, § 48 Abs. 1 Z 1 und Abs. 6 BörseG, § 4 Abs. 1 Z 1 ZvVG, § 47 PKG, § 322 und § 329 VAG 2016 genannten Übertretungen ist die FMA berechtigt, von natürlichen und juristischen Personen sowie von sonstigen Einrichtungen mit Rechtspersönlichkeit die erforderlichen Auskünfte einzuholen und die erforderlichen Daten zu verarbeiten; dieses Recht umfasst auch die Befugnis, in Bücher, Schriftstücke und EDV-Datenträger vor Ort Einsicht zu nehmen und sich Auszüge davon herstellen zu lassen.
+§ 22b. (1) Zur Verfolgung der in § 98 Abs. 1 und 1a BWG, § 66 Abs. 1 ZaDiG, § 29 Abs. 1 E-Geldgesetz 2010, § 60 Abs. 1 Z 1 AIFMG, § 94 Abs. 1 WAG 2007, § 48 Abs. 1 Z 1 und Abs. 6 BörseG, § 4 Abs. 1 Z 1 ZvVG, § 47 PKG und § 329 VAG 2016 genannten Übertretungen ist die FMA berechtigt, von natürlichen und juristischen Personen sowie von sonstigen Einrichtungen mit Rechtspersönlichkeit die erforderlichen Auskünfte einzuholen und die erforderlichen Daten zu verarbeiten; dieses Recht umfasst auch die Befugnis, in Bücher, Schriftstücke und EDV-Datenträger vor Ort Einsicht zu nehmen und sich Auszüge davon herstellen zu lassen.
 (2) Nach anderen als in Abs. 1 genannten Bundesgesetzen bestehende Vorschriften über das Berufsgeheimnis bleiben von den Bestimmungen dieses Bundesgesetzes unberührt.
 
 ## § 22c
-<!-- {"label":"§ 22c","id":"NOR40168732","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
+<!-- {"label":"§ 22c","id":"NOR40189923","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
-§ 22c. (1) Die FMA kann Maßnahmen oder Sanktionen, die wegen Verstößen gemäß § 98 Abs. 1a BWG, § 66 Abs. 1 ZaDiG, § 67 Abs. 11 ZaDiG, § 29 Abs. 1, 3, 4 Z 3 und Abs. 11 E-Geldgesetz 2010, § 60 Abs. 1 Z 1 AIFMG, § 94 Abs. 1 WAG 2007 und § 95 Abs. 10 WAG 2007, § 48 Abs. 1 Z 1 und Abs. 6 BörseG, § 47 PKG, § 322 und § 329 VAG 2016 gesetzt wurden, nur nach Maßgabe der Z 1 bis 3 beauskunften oder öffentlich bekannt geben.
+§ 22c. (1) Die FMA kann Maßnahmen oder Sanktionen, die wegen Verstößen gemäß § 98 Abs. 1a BWG, § 66 Abs. 1 ZaDiG, § 29 Abs. 1 E-Geldgesetz 2010, § 60 Abs. 1 Z 1 AIFMG, § 94 Abs. 1 WAG 2007, § 48 Abs. 1 Z 1 und Abs. 6 BörseG,(Anm. 1) § 47 PKG, § 329 VAG 2016 gesetzt wurden, nur nach Maßgabe der Z 1 bis 3 beauskunften oder öffentlich bekannt geben:
 - 1. Im Falle einer Amtshandlung in einem laufenden Verfahren hat die FMA die Nennung der Namen der betroffenen Beteiligten zu unterlassen, es sei denn, diese sind bereits öffentlich bekannt oder es besteht ein überwiegendes Interesse der Öffentlichkeit an der Kenntnis dieser Namen.
 - 2. Im Falle der Verhängung einer Sanktion kann die FMA die Namen der Personen oder Unternehmen, gegen die die Sanktion verhängt wurde, die Namen der Unternehmen, für die Personen verantwortlich sind, gegen die eine Sanktion verhängt wurde, sowie die verhängte Sanktion beauskunften oder veröffentlichen. Als Sanktionen im Sinne dieser Bestimmung gelten alle von der FMA nach Abschluss eines Verfahrens mit Bescheid gesetzten Rechtsakte.
 - 3. Die FMA hat von der Erteilung einer Auskunft über Amtshandlungen oder einer diesbezüglichen Veröffentlichung abzusehen, wenn
   - a) die Erteilung der Auskunft oder die Veröffentlichung die Stabilität der Finanzmärkte ernsthaft gefährden würde, oder
   - b) die Erteilung der Auskunft oder die Veröffentlichung zu einem unverhältnismäßigen Schaden bei einem von der Auskunft oder der Veröffentlichung betroffenen Beteiligten führen würde, oder
   - c) durch die Erteilung der Auskunft die Durchführung eines Verfahrens oder Maßnahmen, die im öffentlichen Interesse liegen, vereitelt, erschwert, verzögert oder gefährdet werden könnten.
+______________
+(Anm. 1: Art. 20 Z 12 der Novelle BGBl. I Nr. 107/2017 lautet: „In § 22c Abs. 1 wird die Wortfolge „§ 94 Abs. 1 WAG 2007 und § 95 Abs. 10 WAG 2007, § 48 Abs. 1 Z 1 und Abs. 6 BörseG,“ durch die Wortfolge „§ 94 WAG 2018, § 105 Abs. 1 Z 1 und 2 und § 107 Abs. 8 BörseG 2018,“ ersetzt.“ Die Novelle konnte nicht eingearbeitet werden.
 (2) Der von der Veröffentlichung oder Beauskunftung Betroffene kann eine Überprüfung der Rechtmäßigkeit der Veröffentlichung oder Beauskunftung gemäß Abs. 1 in einem bescheidmäßig zu erledigenden Verfahren bei der FMA beantragen. Die FMA hat diesfalls die Einleitung eines solchen Verfahrens in gleicher Weise bekannt zu machen. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Veröffentlichung oder Beauskunftung festgestellt, so hat die FMA die Veröffentlichung oder Beauskunftung richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen. Wird einer Beschwerde gegen einen Bescheid, der gemäß Abs. 1 bekannt gemacht worden ist, in einem Verfahren vor den Gerichtshöfen öffentlichen Rechts aufschiebende Wirkung zuerkannt, so hat die FMA dies in gleicher Weise bekannt zu machen. Die Veröffentlichung oder Beauskunftung ist richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen, wenn der Bescheid aufgehoben wird.
 
 ## § 22d
