@@ -267,6 +267,14 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 **Härteregelung bei ruhenden Pensionsansprüchen von inhaftierten Gewalttätern**
 § 14b. Sofern sich eine besondere Härte daraus ergibt, dass schadenersatzrechtliche Opferansprüche auf Grund eines Exekutionstitels betreffend eine vom Wirkungsbereich dieses Bundesgesetzes umfasste Vorsatztat wegen Ruhens eines Pensionsanspruches, eines Rentenanspruches oder einer ähnlichen Leistung nach bundesgesetzlichen Regelungen bei Verbüßung einer zwei Jahre übersteigenden Strafhaft oder Anhaltung in den Fällen der §§ 21 Abs. 2, 22 und 23 des StGB nicht hereingebracht werden können und auch sonst unbefriedigt sind, kann dieser Schadenersatzanspruch auf Antrag teilweise oder zur Gänze bis höchstens zum zehnfachen Betrag des jeweiligen Richtsatzes für Pensionsberechtigte aus eigener Pensionsversicherung gemäß § 293 Abs. 1 erster Satz lit. a sublit. bb des ASVG pro Antragsteller übernommen werden.
 
+## § 14c
+<!-- {"label":"§ 14c","id":"NOR40190443","since":"2017-01-01","amended_by":"BGBl. I Nr. 18/2017"} -->
+
+**Förderung von Projekten für Verbrechensopfer**
+14c. (1) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann Projekte, die sich der Beratung, Betreuung und Unterstützung von Opfern von Verbrechen widmen, jener Opferhilfeeinrichtung fördern, welche in der allgemeinen Opferhilfe führend tätig ist.
+(2) Auf die Gewährung von Förderungen gemäß Abs. 1 besteht kein Rechtsanspruch. Sie erfolgen in Form von Zuschüssen im Rahmen der jeweils im Bundesfinanzgesetz für diesen Zweck verfügbaren Mittel.
+(3) Vor der Gewährung eines Zuschusses hat sich der Förderungswerber dem Bund gegenüber zu verpflichten, über die widmungsgemäße Verwendung Bericht zu erstatten, Rechnung zu legen und zum Zweck der Überprüfung der widmungsgemäßen Verwendung des Zuschusses Organen des Bundes die erforderlichen Auskünfte zu erteilen sowie Einsicht in die Bücher und Belege und Besichtigungen an Ort und Stelle zu gestatten. Ferner hat sich der Förderungswerber zu verpflichten, bei widmungswidriger Verwendung von Zuschüssen oder Nichteinhaltung der erwähnten Verpflichtungen die Zuschüsse an den Bund zurückzuzahlen, wobei der zurückzuzahlende Betrag für die Zeit von der Auszahlung bis zur Rückzahlung mit einem Zinsfuß zu verzinsen ist, der 3 vH über dem Basiszinssatz (Art. I § 1 des 1. Euro-Justiz-Begleitgesetzes, BGBl. I Nr. 125/1998) liegt.
+
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40149751","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
 
