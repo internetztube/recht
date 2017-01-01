@@ -1005,21 +1005,19 @@ in den Fällen der Z 2, 3 und 4 einschließlich der allenfalls nötigen Abwehr v
 § 56. Die näheren Vorschriften über die im § 55 vorgesehenen Kostenersätze des Bundes werden bei Medizinischen Universitäten bzw. Universitäten, an denen eine Medizinische Fakultät eingerichtet ist, vom Bundesminister für Wissenschaft, Forschung und Wirtschaft im Einvernehmen mit dem Bundesminister für Finanzen nach Anhörung der in Betracht kommenden Landesregierung durch Verordnung bestimmt.
 
 ## § 56a
-<!-- {"label":"§ 56a","id":"NOR40150354","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
+<!-- {"label":"§ 56a","id":"NOR40190594","since":"2017-01-01","amended_by":"BGBl. I Nr. 26/2017"} -->
 
 **Bundesgesundheitsagentur**
-§ 56a. Zur Wahrnehmung der Aufgaben gemäß der §§ 21 und 22 des Bundesgesetzes zur partnerschaftlichen Zielsteuerung-Gesundheit sowie der Aufgaben im Sinne der nachfolgenden Bestimmungen dieses Gesetzes ist beim Bundesministerium für Gesundheit die Bundesgesundheitsagentur als Fonds mit eigener Rechtspersönlichkeit einzurichten.
+§ 56a. Zur Wahrnehmung der Aufgaben gemäß § 26 des Gesundheits-Zielsteuerungsgesetzes sowie der Aufgaben im Sinne der nachfolgenden Bestimmungen dieses Gesetzes ist beim für das Gesundheitswesen zuständigen Bundesministerium die Bundesgesundheitsagentur als Fonds mit eigener Rechtspersönlichkeit einzurichten.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40093969","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 57","id":"NOR40190595","since":"2017-01-01","amended_by":"BGBl. I Nr. 26/2017"} -->
 
 **Zweckzuschüsse des Bundes**
-§ 57. (1) Der Bund hat der Bundesgesundheitsagentur gemäß § 56a im Jahr 2008 folgende Mittel für die Finanzierung von öffentlichen Krankenanstalten gemäß § 2 Abs. 1 Z 1 und 2 mit Ausnahme der Pflegeabteilungen in öffentlichen Krankenanstalten für Psychiatrie und private Krankenanstalten der im § 2 Abs. 1 Z 1 bezeichneten Art, die gemäß § 16 gemeinnützig geführte Krankenanstalten sind, zu gewähren:
-- 1. 1,416% des Aufkommens an der Umsatzsteuer im Jahr 2008 nach Abzug des im § 8 Abs. 2 Z 1 des Finanzausgleichsgesetzes 2008, BGBl. I Nr. 103/2007, genannten Betrages und
-- 2. 258.426.240,71 Euro.
-(2) Der Bund hat der Bundesgesundheitsagentur gemäß § 56a ab dem Jahr 2009 jährlich folgende Mittel für die Finanzierung von öffentlichen Krankenanstalten gemäß § 2 Abs. 1 Z 1 und 2 mit Ausnahme der Pflegeabteilungen in öffentlichen Krankenanstalten für Psychiatrie und private Krankenanstalten der im § 2 Abs. 1 Z 1 bezeichneten Art, die gemäß § 16 gemeinnützig geführte Krankenanstalten sind, zu gewähren:
-- 1. Einen Betrag in Höhe eines Anteiles am Aufkommen an den Abgaben mit einheitlichem Schlüssel (§ 9 Abs. 1 FAG 2008) ohne die vor der Teilung abgezogenen Beträge gemäß § 8 Abs. 2 FAG 2008, wobei dieser Anteil als Verhältnis des Betrages gemäß Abs. 1 Z 1 zu den Aufkommen an diesen Abgaben im Jahr 2008 ohne die vor der Teilung abgezogenen Beträge gemäß § 8 Abs. 2 FAG 2008 ermittelt wird und
-- 2. einen Betrag in Höhe eines Anteiles am Aufkommen an den Abgaben mit einheitlichem Schlüssel (§ 9 Abs. 1 FAG 2008) ohne die vor der Teilung abgezogenen Beträge gemäß § 8 Abs. 2 FAG 2008, wobei dieser Anteil als Verhältnis des Betrages von 258.426.240,71 Euro zu den Aufkommen an diesen Abgaben im Jahr 2008 ohne die vor der Teilung abgezogenen Beträge gemäß § 8 Abs. 2 FAG 2008 ermittelt wird.
+§ 57. (1) Der Bund hat der Bundesgesundheitsagentur gemäß § 56a jährlich folgende Mittel für die Finanzierung von öffentlichen Krankenanstalten gemäß § 2 Abs. 1 Z 1 und 2 mit Ausnahme der Pflegeabteilungen in öffentlichen Krankenanstalten für Psychiatrie und private Krankenanstalten der im § 2 Abs. 1 Z 1 bezeichneten Art, die gemäß § 16 gemeinnützig geführte Krankenanstalten sind, zu gewähren:
+- 1. 0,453115 % des Nettoaufkommens an den Abgaben mit einheitlichem Schlüssel (§ 10 Abs. 1 FAG 2017) und
+- 2. 0,411633 % des Nettoaufkommens an den Abgaben mit einheitlichem Schlüssel (§ 10 Abs. 1 FAG 2017).
+(2) Der Bund hat sich an den Kosten, die aus dem Absehen von einem Kostenbeitrag nach § 27a Abs. 7 und § 447f Z 4 ASVG resultieren, mit einem Betrag in der Höhe von fünf Millionen Euro jährlich zu beteiligen und diesen Betrag der Bundesgesundheitsagentur jeweils bis zum 13. April zu überweisen. Die Bundesgesundheitsagentur hat diese Mittel entsprechend der Volkszahl nach § 10 Abs. 7 FAG 2017, wobei die entsprechenden Hundertsätze auf drei Kommastellen kaufmännisch gerundet zu errechnen sind, den Landesgesundheitsfonds jeweils am 20. April zu überweisen.
 (3) Der Hauptverband der österreichischen Sozialversicherungsträger leistet für Rechnung der in ihm zusammengefassten Sozialversicherungsträger an die Bundesgesundheitsagentur gemäß § 56a jährlich Mittel in der Höhe von 83.573.759,29 Euro.
 (4) Die Bundesgesundheitsagentur leistet an die Landesgesundheitsfonds zur Finanzierung der in Abs. 1 genannten Krankenanstalten jährlich folgende Beiträge:
 - 1. Mittel gemäß Abs. 1 Z 1 bzw. Abs. 2 Z 1,
@@ -1039,7 +1037,7 @@ in den Fällen der Z 2, 3 und 4 einschließlich der allenfalls nötigen Abwehr v
 (5) Ab dem Jahr 2009 sind die Mittel gemäß § 57 Abs. 4 Z 2, 3, 5 und 6 in Vorschüssen zu erbringen. Die Höhe der Teilbeträge richtet sich nach der jeweils letzten Prognose über die Entwicklung der Einnahmen an den Abgaben mit einheitlichem Schlüssel; wenn die tatsächliche Entwicklung der Einnahmen eine deutliche Abweichung von dieser Prognose erwarten lässt, kann der letzte Teilbetrag entsprechend angepasst werden. Die Zwischenabrechnung und die endgültige Abrechnung haben im Rahmen der Abrechnung der Vorschüsse auf die Ertragsanteile an den gemeinschaftlichen Bundesabgaben gemäß § 12 Abs. 1 FAG 2008, BGBl. I Nr. 103/2007, oder der an die Stelle dieser Bestimmung tretenden Norm in der jeweils geltenden Fassung zu erfolgen. Dabei entstehende Übergenüsse oder Guthaben der Bundesgesundheitsagentur sind auszugleichen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40150355","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
+<!-- {"label":"§ 59","id":"NOR40190596","since":"2017-01-01","amended_by":"BGBl. I Nr. 26/2017"} -->
 
 § 59. (1) Die Mittel gemäß § 57 Abs. 4 Z 1 und 2 sind auf die Landesgesundheitsfonds nach folgendem Hundertsatzverhältnis aufzuteilen:
 | Burgenland | 2,572 |
@@ -1070,12 +1068,13 @@ in den Fällen der Z 2, 3 und 4 einschließlich der allenfalls nötigen Abwehr v
   - b) 4,36 Mio. Euro für den Landesgesundheitsfonds Steiermark
   - c) 3,63 Mio. Euro für den Landesgesundheitsfonds Tirol.
 - 2. Sodann sind
-  - a) die Mittel zur Förderung des Transplantationswesens im Ausmaß von 2,9 Mio. Euro jährlich, im Bedarfsfall aufgrund eines einvernehmlich zwischen Bund, Ländern und Sozialversicherung gefassten Beschlusses der Bundesgesundheitskommission von maximal 3,4 Mio. Euro jährlich,
-  - b) die Mittel für die Finanzierung von Projekten und Planungen im Ausmaß von 5 Mio. Euro jährlich,
-  - c) die Mittel zur Finanzierung weiterer Projekte und Planungen und zur Förderung wesentlicher Gesundheitsförderungs- und Vorsorgeprogramme sowie Behandlungsmaßnahmen mit überregionaler Bedeutung, insbesondere mit Bezug zu den Rahmen-Gesundheitszielen im Ausmaß von 3,5 Millionen Euro jährlich und
-  - d) nach Vorliegen einer Kosten-Nutzenbewertung sowie nach Maßgabe von einvernehmlich zwischen Bund, Ländern und Sozialversicherung gefassten Beschlüssen der Bundesgesundheitskommission maximal insgesamt 10 Millionen Euro (für den Zeitraum 2008 bis 2013) für die Konzeption, Umsetzung und den Betrieb der Architekturkomponenten gemäß den Planungen für die erste Umsetzungsphase der elektronischen Gesundheitsakte (ELGA) und nach Maßgabe von Beschlüssen der Bundesgesundheitskommission maximal insgesamt 10 Millionen Euro (für den Zeitraum 2014 bis 2016) zur Finanzierung der ELGA abzuziehen und von der Bundesgesundheitsagentur einzubehalten und gemäß § 59d und § 59e bzw. entsprechend der Beschlüsse der Bundesgesundheitskommission zu verwenden.
-abzuziehen und von der Bundesgesundheitsagentur einzubehalten und gemäß § 59d und § 59e bzw. entsprechender Beschlüsse der Bundesgesundheitskommission zu verwenden.
-- 3. Von den nach den Abzügen gemäß Z 2 verbleibenden Mitteln sind weiters allfällige für Anstaltspflege im Ausland aufzuwendende Mittel jährlich abzuziehen und gemäß Art. 45 Abs. 2 der für die Jahre 2008 bis einschließlich 2013 abgeschlossenen Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens zu verwenden.
+  - a) jährlich 3,4 Millionen Euro zur Förderung des Transplantationswesens,
+  - b) jährlich 5 Millionen Euro zur Finanzierung von Projekten und Planungen sowie zur Abgeltung von Leistungen, die von der Gesundheit Österreich GmbH für die Bundesgesundheitsagentur erbracht werden,
+  - c) jährlich 3,5 Millionen Euro zur Finanzierung weiterer Projekte und Planungen im Sinne der lit. a und für wesentliche Gesundheitsförderungs- und Vorsorgeprogramme sowie Behandlungsmaßnahmen von überregionaler Bedeutung, deren Verwendung im Einvernehmen mit den Ländern und der Sozialversicherung festgelegt wird,
+  - d) jährlich 10 Millionen Euro zur Finanzierung von überregionalen Vorhaben gemäß § 59g und nach Maßgabe entsprechender Beschlüsse der Bundes-Zielsteuerungskommission und
+  - e) 13,667 Millionen Euro (für den Zeitraum 2017 bis 2020) zur Finanzierung von ELGA nach Maßgabe entsprechender Beschlüsse der Bundes-Zielsteuerungskommission
+einzubehalten und gemäß den §§ 59d bis 59g bzw. entsprechend der Beschlüsse der Bundes-Zielsteuerungskommission zu verwenden.
+- 3. Von den nach den Abzügen gemäß Z 2 verbleibenden Mitteln sind weiters allfällige für Anstaltspflege im Ausland aufzuwendende Mittel jährlich abzuziehen und gemäß Art. 44 Abs. 2 der für die Jahre ab 2017 abgeschlossenen Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens zu verwenden.
 - 4. Die nach den Abzügen gemäß Z 2 und 3 verbleibenden Mittel sind entsprechend der Volkszahl, die sich nach dem von der Statistik Österreich auf Grund der ordentlichen Volkszählung 2001 festgestellten Ergebnis bestimmt, wobei die entsprechenden Hundertsätze auf drei Kommastellen kaufmännisch gerundet zu errechnen sind, den Landesgesundheitsfonds nach Maßgabe des § 59c zu überweisen.
 - 5. Im Ausmaß der Landesquoten gemäß Z 4 sind die Vermögenserträge der Bundesgesundheitsagentur und allenfalls in einem Rechnungsjahr nicht ausgeschöpfte Mittel zur Förderung des Transplantationswesens, für Projekte und Planungen sowie für wesentliche Vorsorgeprogramme und Behandlungsmaßnahmen von überregionaler Bedeutung und für die Finanzierung der ELGA den einzelnen Landesgesundheitsfonds zuzuteilen.
 (7) Die Mittel gemäß Abs. 6 Z 1 und 4 sind in vier gleich hohen Teilbeträgen jeweils am 20. April, 20. Juli, 20. Oktober und 20. Jänner des Folgejahres, wobei die erste Rate am 20. April 2008 fällig ist, an die Landesgesundheitsfonds zu überweisen, sofern die Voraussetzungen des § 59c erfüllt sind.
@@ -1099,10 +1098,10 @@ abzuziehen und von der Bundesgesundheitsagentur einzubehalten und gemäß § 59d
 (10) Ab dem Jahr 2009 sind die Mittel gemäß § 57 Abs. 4 Z 2, 3, 5 und 6 – mit Ausnahme der Vorweganteile gemäß Abs. 6 Z 1 und Abs. 8 Z 1 – in Vorschüssen an die Landesgesundheitsfonds zu überweisen. Die Höhe der Teilbeträge richtet sich nach der jeweils letzten Prognose über die Entwicklung der Einnahmen an den Abgaben mit einheitlichem Schlüssel; wenn die tatsächliche Entwicklung der Einnahmen eine deutliche Abweichung von dieser Prognose erwarten lässt, kann der letzte Teilbetrag entsprechend angepasst werden. Die Zwischenabrechnung und die endgültige Abrechnung haben im Rahmen der Abrechnung der Vorschüsse auf die Ertragsanteile an den gemeinschaftlichen Bundesabgaben gemäß § 12 Abs. 1 FAG 2008, BGBl. I Nr. 103/2007, oder der an die Stelle dieser Bestimmung tretenden Norm in der jeweils geltenden Fassung zu erfolgen. Dabei entstehende Übergenüsse oder Guthaben der Landesgesundheitsfonds sind auszugleichen.
 
 ## § 59a
-<!-- {"label":"§ 59a","id":"NOR40150356","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
+<!-- {"label":"§ 59a","id":"NOR40190597","since":"2017-01-01","amended_by":"BGBl. I Nr. 26/2017"} -->
 
 § 59a. Aufgaben der Bundesgesundheitsagentur sind:
-(1) Die Bundesgesundheitsagentur hat im Rahmen der partnerschaftlichen Zielsteuerung-Gesundheit zur Planung, Steuerung und Finanzierung des Gesundheitswesens in Österreich die Aufgaben gemäß § 21 Abs. 1 und § 22 Abs. 1 bis 3 des Bundesgesetzes zur partnerschaftlichen Zielsteuerung-Gesundheit unter Berücksichtigung gesamtökonomischer Auswirkungen sowie regionaler und länderspezifischer Erfordernisse wahrzunehmen.
+(1) Die Bundesgesundheitsagentur hat im Rahmen der partnerschaftlichen Zielsteuerung-Gesundheit zur Planung, Steuerung und Finanzierung des Gesundheitswesens in Österreich die Aufgaben gemäß § 27 Abs. 4 des Gesundheits-Zielsteuerungsgesetzes unter Berücksichtigung gesamtökonomischer Auswirkungen sowie regionaler und länderspezifischer Erfordernisse wahrzunehmen.
 (2) Bei der Erfüllung der Aufgaben hat die Bundesgesundheitsagentur insbesondere darauf zu achten, dass eine qualitativ hochwertige, effektive und effiziente, allen frei zugängliche und gleichwertige Gesundheitsversorgung in Österreich sichergestellt und die Finanzierbarkeit des österreichischen Gesundheitswesens unter Berücksichtigung der finanziellen Rahmenbedingungen und möglicher Kosteneinsparungen abgesichert wird.
 
 ## § 59b
@@ -1116,7 +1115,7 @@ abzuziehen und von der Bundesgesundheitsagentur einzubehalten und gemäß § 59d
 § 59c. Bei maßgeblichen Verstößen gegen festgelegte Pläne (z. B. ÖSG) und Vorgaben im Zusammenhang mit der Qualität oder der Dokumentation (zB des Bundesgesetzes über die Dokumentation im Gesundheitswesen, BGBl. Nr. 745/1996, in der jeweils geltenden Fassung) hat die Bundesgesundheitsagentur den entsprechenden Länderanteil an den Mitteln gemäß § 57 Abs. 4 Z 5 zurückzuhalten, bis das Land oder der Landesgesundheitsfonds nachweislich die zur Herstellung des den Vorgaben gemäß dieser Vereinbarung entsprechenden Zustandes erforderlichen Maßnahmen gesetzt hat.
 
 ## § 59d
-<!-- {"label":"§ 59d","id":"NOR40093974","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 59d","id":"NOR40190598","since":"2017-01-01","amended_by":"BGBl. I Nr. 26/2017"} -->
 
 § 59d. (1) Die Bundesgesundheitsagentur hat die Mittel zur Förderung des Transplantationswesens (§ 59 Abs. 6 Z 2 lit. a) zur Erreichung folgender Ziele einzusetzen:
 - 1. Im Bereich des Organspendewesens ist die Kontinuität im Spenderinnen- und Spenderaufkommen auf hohem Niveau sicherzustellen. Darüber hinaus ist eine Steigerung der Anzahl der Organspender anzustreben (auf ca. 30 Organspenderinnen/Organspender pro Mio. EW).
@@ -1140,15 +1139,15 @@ gemäß Abs. 3 bis 5 zu verteilen.
 - 3. Der Förderungsgeber kann auf Vorschlag des im GÖG eingerichteten Transplantationsbeirates (für den jeweiligen Bereich) beschließen, die Mittel auch für andere als die unter
 Z 1 und 2 genannten Maßnahmen einzusetzen.
 - 4. Die Abrechnung der Beitragsleistungen hat jeweils bis zum 30. Juni des Folgejahres zu erfolgen. Allenfalls nicht ausgeschöpfte Mittel sind entsprechend der Volkszahl gemäß ordentlicher Volkszählung 2001 an die einzelnen Landesgesundheitsfonds zu überweisen.
-(4) In der Bundesgesundheitskommission werden Richtlinien über die Verwendung der Mittel zur Förderung des Transplantationswesens erlassen.
+(4) In der Bundes-Zielsteuerungskommission werden Richtlinien über die Verwendung der Mittel zur Förderung des Transplantationswesens erlassen.
 (5) Der jährlich erfolgte Mitteleinsatz ist in einer Jahresabrechnung zu dokumentieren und hinsichtlich der Effizienz zu evaluieren.
 
 ## § 59e
-<!-- {"label":"§ 59e","id":"NOR40150358","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
+<!-- {"label":"§ 59e","id":"NOR40190599","since":"2017-01-01","amended_by":"BGBl. I Nr. 26/2017"} -->
 
 § 59e. (1) Zur Finanzierung weiterer Projekte und Planungen und zur Förderung wesentlicher Gesundheitsförderungs- und Vorsorgeprogramme sowie Behandlungsmaßnahmen mit überregionaler Bedeutung, insbesondere mit Bezug zu den Rahmen-Gesundheitszielen können von der Bundesgesundheitsagentur höchstens 3,5 Millionen Euro jährlich verwendet werden.
-(2) Die geförderten Maßnahmen haben sich an den von der Bundesgesundheitskommission beschlossenen Grundsätzen der Mittelvergabe und den Vergabe- und Qualitätskriterien der „Strategie zur Verwendung der Vorsorgemittel“ zu orientieren. Des Weiteren sind auch ergänzende von der Bundesgesundheitskommission beschlossene Richtlinien einzuhalten. Die Maßnahmen haben der Umsetzung der Rahmen-Gesundheitsziele zu dienen.
-(3) Die Verwendung der Mittel gemäß Abs. 1 wird in der Bundesgesundheitskommission festgelegt.
+(2) Die geförderten Maßnahmen haben sich an den von der Bundes-Zielsteuerungskommission beschlossenen Grundsätzen der Mittelvergabe und den Vergabe- und Qualitätskriterien der „Strategie zur Verwendung der Vorsorgemittel“ zu orientieren. Des Weiteren sind auch ergänzende von der Bundes-Zielsteuerungskommission beschlossene Richtlinien einzuhalten. Die Maßnahmen haben der Umsetzung der Rahmen-Gesundheitsziele zu dienen.
+(3) Die Verwendung der Mittel gemäß Abs. 1 wird in der Bundes-Zielsteuerungskommission festgelegt.
 (4) Die Abrechnung der Beitragsleistungen hat jeweils bis zum 30. Juni des Folgejahres zu erfolgen. Allenfalls nicht ausgeschöpfte Mittel sind entsprechend der Volkszahl gemäß ordentlicher Volkszählung 2001 an die einzelnen Landesgesundheitsfonds zu überweisen.
 
 ## § 59f
@@ -1157,30 +1156,51 @@ Z 1 und 2 genannten Maßnahmen einzusetzen.
 § 59f. Über den Einsatz der für die Finanzierung von Projekten und Planungen gemäß § 59 Abs. 6 Z 2 lit. b einzubehaltenden Mittel (max. 5 Mio. Euro) entscheidet die Bundesgesundheitsagentur.
 
 ## § 59g
-<!-- {"label":"§ 59g","id":"NOR40150359","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
+<!-- {"label":"§ 59g","id":"NOR40190606","since":"2017-01-01","amended_by":"BGBl. I Nr. 26/2017"} -->
 
-§ 59g. Für die Organisation der Bundesgesundheitsagentur gelten die §§ 20 bis 22 des Bundesgesetzes zur partnerschaftlichen Zielsteuerung-Gesundheit.
+§ 59g. (1) Die Bundesgesundheitsagentur hat die Mittel gemäß § 59 Abs. 6 Z 2 lit. d zur Finanzierung von Vorhaben zum Aufbau von überregionalen Versorgungsangeboten für folgende Zwecke einzusetzen:
+- 1. Vorhaben zum Aufbau von neuen überregionalen Versorgungsangeboten, wie z. B.
+  - a) Isoliereinheiten für hochkontagiöse lebensbedrohliche Erkrankungen (HKLE, z. B. Ebola)
+  - b) Expertisezentren für ausgewählte Gruppen von seltenen Erkrankungen
+  - c) neue Leistungsangebote im Rahmen der Überregionalen Versorgungsplanung (ÜRVP gemäß ÖSG, z. B. Schwerbrandverletztenversorgung)
+- 2. Aufbringung des Anteils der Länder an der Finanzierung von Vorhaben zum Aufbau von überregional erforderlicher Infrastruktur, sofern dafür nicht bereits eigene Finanzierungsregeln vereinbart sind, wie z. B.
+  - a) Telefon- und webbasiertes Erstkontakt- und Beratungsservice (TEWEB)
+  - b) weitere Telegesundheitsdienste
+- 3. Aufbringung des Anteils der Länder an der Finanzierung von Leistungen zur Durchführung Molekulargenetischer Analysen zur Identifikation von Familien mit erblichem Brust- und Eierstockkrebs (BRCA 1,2) einschließlich humangenetischer Beratungen durch Zentren für Humangenetik
+- 4. Aufbringung des Anteils der Länder an der Finanzierung von Medikamenten im Falle einer gemeinsam vereinbarten sektorenübergreifenden und/oder überregionalen Finanzierungslösung
+(2) Die Mittel dienen bei diesen Vorhaben insbesondere zur Abdeckung des Finanzierungsbedarfs für folgende Finanzierungsinhalte:
+- 1. Anschubfinanzierung bei neuen Vorhaben (z. B. einmalige Investitionskosten zur Schaffung notwendiger Infrastruktur – HKLE, TEWEB)
+- 2. Finanzierung des Mehraufwands gegenüber dem Status Quo (z. B. entstehender Aufwand für Krankenanstaltenträger bei Auftreten eines HKLE-Falles)
+- 3. Finanzierung des Länderanteils für Leistungen gemäß Abs. 1 Z 2 bis 4
+(3) Anträge zu den Vorhaben gemäß Abs. 1 Z 1 und 2 können von den Zielsteuerungspartnern in der Bundes-Zielsteuerungskommission eingebracht werden. Diese Anträge haben eine Beschreibung des konkreten Vorhabens und deren Finanzierungsbedarf gemäß Abs. 2 im Hinblick auf Anschubfinanzierung und Mehraufwand im Vergleich zur bisherigen Versorgungssituation zu beinhalten.
+(4) Durch die Bundes-Zielsteuerungskommission sind Grundsätze für die Verwendung und die Abrechnung dieser zweckgewidmeten Mittel zu beschließen. Unter der Voraussetzung, dass diese Vorhaben diesen Grundsätzen entsprechen, gibt die Bundes-Zielsteuerungskommission die entsprechenden Mittel für diese Vorhaben frei.
+(5) Sofern in einzelnen Jahren das Höchstausmaß von 10 Millionen Euro nicht ausgeschöpft wird, so kann dieser Differenzbetrag bis zu einem Betrag von insgesamt 20 Millionen Euro zweckgewidmet für Mittelverwendungen in den Folgejahren einer Rücklage zugeführt werden. Bis zum Ende der Laufzeit der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens nicht für konkrete Vorhaben gebundene und nicht verbrauchte Mittel fließen an die Landesgesundheitsfonds.
 
 ## § 59h
-<!-- {"label":"§ 59h","id":"NOR40060901","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 59h","id":"NOR40190600","since":"2017-01-01","amended_by":"BGBl. I Nr. 26/2017"} -->
 
-§ 59h. Die Gebarung der Bundesgesundheitsagentur unterliegt der Kontrolle durch den Rechnungshof.
+§ 59h. Für die Organisation der Bundesgesundheitsagentur gelten die §§ 25 bis 27 des Bundesgesetzes zur partnerschaftlichen Zielsteuerung-Gesundheit.
 
 ## § 59i
-<!-- {"label":"§ 59i","id":"NOR40060902","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 59i","id":"NOR40190601","since":"2017-01-01","amended_by":"BGBl. I Nr. 26/2017"} -->
 
-§ 59i. (1) Die Bundesgesundheitsagentur ist mit Ausnahme der Gerichts- und Justizverwaltungsgebühren von allen Abgaben befreit.
-(2) Die von der Bundesgesundheitsagentur in unmittelbarer Erfüllung ihrer Aufgaben ausgestellten Schriften und die von ihr abgeschlossenen Rechtsgeschäfte sind von den Stempel- und Rechtsgebühren befreit.
-(3) Die finanziellen Leistungen der Bundesgesundheitsagentur an die Landesgesundheitsfonds und die Mittel gemäß §§ 59d und 59e unterliegen weder der Umsatzsteuer noch den Steuern vom Einkommen und Vermögen.
+§ 59i. Die Gebarung der Bundesgesundheitsagentur unterliegt der Kontrolle durch den Rechnungshof.
 
 ## § 59j
-<!-- {"label":"§ 59j","id":"NOR40150360","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
+<!-- {"label":"§ 59j","id":"NOR40190602","since":"2017-01-01","amended_by":"BGBl. I Nr. 26/2017"} -->
 
-§ 59j. Die/Der für das Gesundheitswesen zuständige Bundesministerin/Bundesminister hat auf der Homepage des Bundesministeriums jedenfalls
+§ 59j. (1) Die Bundesgesundheitsagentur ist mit Ausnahme der Gerichts- und Justizverwaltungsgebühren von allen Abgaben befreit.
+(2) Die von der Bundesgesundheitsagentur in unmittelbarer Erfüllung ihrer Aufgaben ausgestellten Schriften und die von ihr abgeschlossenen Rechtsgeschäfte sind von den Stempel- und Rechtsgebühren befreit.
+(3) Die finanziellen Leistungen der Bundesgesundheitsagentur an die Landesgesundheitsfonds und die Mittel gemäß §§ 59d bis 59g unterliegen weder der Umsatzsteuer noch den Steuern vom Einkommen und Vermögen.
+
+## § 59k
+<!-- {"label":"§ 59k","id":"NOR40190603","since":"2017-01-01","amended_by":"BGBl. I Nr. 26/2017"} -->
+
+§ 59k. Die/Der für das Gesundheitswesen zuständige Bundesministerin/Bundesminister hat auf der Homepage des Bundesministeriums jedenfalls
 - 1. den als objektiviertes Sachverständigengutachten anzusehenden aktuellen Österreichischen Strukturplan Gesundheit,
 - 2. das aktuelle Modell der leistungsorientierten Krankenanstaltenfinanzierung,
 - 3. die aktuellen Grundlagen für die Dokumentation auf Grund des Bundesgesetzes über die Dokumentation im Gesundheitswesen und
-- 4. den aktuellen Bundes-Zielsteuerungsvertrag gemäß § 8 des Bundesgesetzes zur partnerschaftlichen Zielsteuerung-Gesundheit
+- 4. den aktuellen Zielsteuerungsvertrag auf Bundesebene gemäß § 10 Gesundheits-Zielsteuerungsgesetz
 zu veröffentlichen.
 
 ## § 60
@@ -1309,15 +1329,15 @@ Selbständige Ambulatorien haben diese Form der Überprüfung unter Vorlage des 
 - 8. Abschnitt C der Ersten Ausführungsanordnung zur XVII. Verordnung zur Einführung steuergesetzlicher Vorschriften in Österreich, RMBliV Nr. 34/1939, S. 1727.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40179641","since":"2016-02-24","amended_by":"BGBl. I Nr. 3/2016"} -->
+<!-- {"label":"§ 67","id":"NOR40190605","since":"2017-01-01","amended_by":"BGBl. I Nr. 26/2017"} -->
 
 § 67. (1) Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG hinsichtlich der im Ersten Teil und im § 63a dieses Bundesgesetzes enthaltenen Angelegenheiten ist der Bundesminister für soziale Sicherheit und Generationen betraut.
 (2) Mit der Vollziehung
 - 1. der §§ 43 und 44 ist der Bundesminister für Wissenschaft, Forschung und Wirtschaft,
 - 2. der §§ 46, 55 und 56 ist der Bundesminister für Wissenschaft, Forschung und Wirtschaft im Einvernehmen mit dem Bundesminister für Finanzen,
 - 3. der §§ 48 und 50 ist der Bundesminister für Justiz,
-- 4. der §§ 56a bis 59h ist der Bundesminister für Gesundheit im Einvernehmen mit dem Bundesminister für Finanzen,
-- 5. der §§ 59i und 64 ist der Bundesminister für Finanzen und
+- 4. der §§ 56a bis 59i ist die Bundesministerin/der Bundesminister für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für Finanzen,
+- 5. der §§ 59j und 64 ist der Bundesminister für Finanzen und
 - 6. ist im übrigen hinsichtlich des zweiten Teiles der Bundesminister für Gesundheit und Frauen
 betraut.
 
