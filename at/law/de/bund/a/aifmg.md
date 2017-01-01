@@ -241,7 +241,7 @@ zu verfügen.
 (3) Wird die Konzession des AIFM von der FMA entzogen, so geht das Recht zur Verwaltung des AIF auf die Verwahrstelle über. Mit dem Übergang des Rechts zur Verwaltung des AIF auf die Verwahrstelle ist die Auszahlung von Anteilen unzulässig. Die Verwahrstelle hat den AIF unverzüglich abzuwickeln und das Vermögen an die Anleger zu verteilen. Die für den AIF gehaltenen Vermögenswerte sind so rasch, als dies bei Wahrung der Interessen der Anteilinhaber möglich ist, in Geld umzusetzen. Die Verteilung des Vermögens auf die Anteilinhaber ist erst nach Erfüllung der Verbindlichkeiten des AIF sowie der nach den Fondsbestimmungen zulässigen Zahlungen an den AIFM und die Verwahrstelle vorzunehmen. Während der Abwicklung gilt § 22 Abs. 1 bis 4 für die Verwahrstelle sinngemäß. Mit Bewilligung der FMA kann die Verwahrstelle von der Abwicklung des AIF und der Verteilung des Vermögens absehen und binnen eines Monats nach dem Übergang des Rechts zur Verwaltung des AIF auf die Verwahrstelle einem anderen AIFM die Verwaltung des AIF nach Maßgabe der Anlagebedingungen übertragen. Die FMA kann die Bewilligung mit entsprechenden Bedingungen und Auflagen versehen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40174403","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
+<!-- {"label":"§ 10","id":"NOR40189789","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **3. Teil**
 **Bedingungen für die Ausübung der Tätigkeit des AIFM**
@@ -257,7 +257,7 @@ zu verfügen.
 - 6. alle Anleger der AIF fair zu behandeln.
 Der AIFM hat Anleger der von ihm verwalteten AIF gleich zu behandeln und die Interessen einer bestimmten Gruppe von Anlegern nicht über die Interessen einer anderen Gruppe von Anlegern zu stellen, es sei denn, eine solche Vorzugsbehandlung ist in den Vertragsbedingungen oder in der Satzung des entsprechenden AIF vorgesehen.
 (2) Ein AIFM, dessen Konzession sich auch auf die individuelle Portfolioverwaltung mit Ermessensspielraum gemäß § 4 Abs. 4 Z 1 erstreckt, darf das Portfolio des Kunden weder ganz noch teilweise in Anteilen der von ihm verwalteten AIF anlegen, es sei denn, er hat zuvor eine allgemeine Zustimmung des Kunden erhalten und unterliegt in Bezug auf die Dienstleistungen gemäß § 4 Abs. 4 den Vorschriften der §§ 75 bis 78 WAG 2007. Hält der AIFM zusätzlich eine Konzession gemäß § 1 Abs. 1 Z 13 BWG in Verbindung mit § 6 Abs. 2 InvFG 2011, so ist stattdessen § 45 Abs. 1 ESAEG beachtlich.
-(3) Die §§ 40, 40a, 40b und 41 BWG sind auf AIFM anzuwenden. § 40 Abs. 2 und 2a Z 1 BWG ist auch auf jene Personen anzuwenden, die Anteilsscheine oder Anteile vom AIFM erwerben.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 118/2016)
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40153856","since":"2013-07-22"} -->
@@ -373,7 +373,7 @@ Der AIFM hat jederzeit die von Beauftragten erbrachten Dienstleistungen zu über
 (5) Wenn der Unterbeauftragte an ihn übertragene Funktionen weiterüberträgt, ist Abs. 4 anzuwenden und einzuhalten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40163807","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
+<!-- {"label":"§ 19","id":"NOR40189790","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **4. Abschnitt**
 **Verwahrstelle**
@@ -393,7 +393,7 @@ zu sein. Nur bei Nicht-EU-AIF und unbeschadet des Abs. 5 Z 2 kann die Verwahrste
 (6) Unbeschadet der Anforderungen von Abs. 3 unterliegt die Bestellung einer Verwahrstelle mit Sitz in einem Drittland den folgenden Bedingungen:
 - 1. die zuständigen Behörden des Mitgliedstaats, in dem die Anteile des Nicht-EU-AIF vertrieben werden sollen, und, falls es sich um unterschiedliche Behörden handelt, die Behörden des Herkunftsmitgliedstaats des AIFM, haben Vereinbarungen über die Zusammenarbeit und den Informationsaustausch mit den zuständigen Behörden der Verwahrstelle unterzeichnet;
 - 2. die Verwahrstelle unterliegt einer wirksamen aufsichtlichen Regulierung, einschließlich Mindesteigenkapitalanforderungen, und Aufsicht, die den Rechtsvorschriften der Union entsprechen und die wirksam durchgesetzt werden;
-- 3. das Drittland, in dem die Verwahrstelle ihren Sitz hat, ist kein Land oder Gebiet, in dem gemäß § 40b Abs. 1 letzter Satz BWG jedenfalls ein erhöhtes Risiko der Geldwäscherei oder Terrorismusfinanzierung besteht;
+- 3. das Drittland, in dem die Verwahrstelle ihren Sitz hat, ist kein Drittland mit hohem Risiko gemäß § 2 Z 16 des Finanzmarkt-Geldwäschegesetzes (FM-GwG), BGBl. I Nr. 118/2016;
 - 4. die Mitgliedstaaten, in denen die Anteile des Nicht-EU-AIF vertrieben werden sollen, und, soweit verschieden, der Herkunftsmitgliedstaat des AIFM, haben mit dem Drittland, in dem die Verwahrstelle ihren Sitz hat, eine Vereinbarung unterzeichnet, die den Standards des Art. 26 des OECD-Musterabkommens zur Vermeidung der Doppelbesteuerung von Einkommen und Vermögen vollständig entspricht und einen wirksamen Informationsaustausch in Steuerangelegenheiten, einschließlich multilateraler Steuerabkommen, gewährleistet;
 - 5. die Verwahrstelle haftet vertraglich gegenüber dem AIF oder gegenüber den Anlegern des AIF, in Übereinstimmung mit den Abs. 12 und 13, und erklärt sich ausdrücklich zur Einhaltung von Abs. 11 bereit.
 Ist die FMA nicht mit der Bewertung der Anwendung von Z 1 bis 4 durch die zuständigen Behörden des Herkunftsmitgliedstaats des AIFM einverstanden, so kann sie die Angelegenheit ESMA zur Kenntnis bringen und zwar im Hinblick auf die ihr gemäß Art. 19 der Verordnung (EU) Nr. 1095/2010 übertragenen Befugnisse.
@@ -693,14 +693,26 @@ Darüber hinaus hat der AIFM, der den betreffenden AIF verwaltet, den Vorstand d
 - 1. der AIFM alle in diesem Bundesgesetz oder in der Richtlinie 2011/61/EU für diese AIF festgelegten Anforderungen mit Ausnahme der Anforderungen in den §§ 19 und 20 oder den Art. 21 und 22 der Richtlinie 2011/61/EU erfüllt, und
 - 2. geeignete Vereinbarungen über die Zusammenarbeit zwischen der FMA als zuständiger Behörde des Herkunftsmitgliedstaats des AIFM und den Aufsichtsbehörden des Drittlands bestehen, in dem der Nicht-EU-AIF seinen Sitz hat, damit zumindest ein effizienter Informationsaustausch gewährleistet ist, der es der FMA als zuständiger Behörde des Herkunftsmitgliedstaats des AIFM ermöglicht, ihre Aufgaben gemäß diesem Bundesgesetz und der Richtlinie 2011/61/EU wahrzunehmen.
 
+## § 35
+<!-- {"label":"§ 35","id":"NOR40197256","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+
+(Anm.: § 35.)
+- 2. das Drittland, in dem der Nicht-EU-AIF seinen Sitz hat, ist kein Drittland mit hohem Risiko gemäß § 2 Z 16 FM-GwG;
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR40197257","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+
+(Anm.: § 36.)
+- 2. das Drittland, in dem der Nicht-EU-AIF seinen Sitz hat, ist kein Drittland mit hohem Risiko gemäß § 2 Z 16 FM-GwG;
+
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40163813","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
+<!-- {"label":"§ 38","id":"NOR40189793","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Bedingungen für den ohne Pass erfolgenden Vertrieb in Österreich von durch EU-AIFM verwalteten Nicht-EU-AIF**
 § 38. (1) Unbeschadet § 35 darf ein EU-AIFM den ausschließlich im Inland erfolgenden Vertrieb von Anteilen an einem von ihm verwalteten Nicht-EU-AIF sowie von EU-Feeder-AIF, die nicht die Anforderungen gemäß § 29 Abs. 1 zweiter Satz erfüllen, an professionelle Anleger durchführen, sofern folgende Voraussetzungen eingehalten sind:
 - 1. der EU-AIFM erfüllt mit Ausnahme von § 19 alle in diesem Bundesgesetz festgelegten Anforderungen. Der EU-AIFM benennt eine oder mehrere Stellen, welche die Aufgaben gemäß § 19 Abs. 7, 8 und 9 wahrnehmen, und teilt dies der FMA sowie den Aufsichtsbehörden des Drittlandes, in dem der Nicht-EU-AIF seinen Sitz hat, unverzüglich mit. Die Anforderungen des § 19 Abs. 7, 8 und 9 können nicht vom EU-AIFM selbst übernommen werden.
 - 2. Es bestehen geeignete, der Überwachung von Systemrisiken dienende und im Einklang mit den internationalen Standards stehende Vereinbarungen über die Zusammenarbeit zwischen der FMA sowie den Aufsichtsbehörden des Drittlandes, in dem der Nicht-EU-AIF seinen Sitz hat, sodass ein effizienter Informationsaustausch gewährleistet ist, der es der FMA ermöglicht, ihre in diesem Bundesgesetz festgelegten Aufgaben zu erfüllen.
-- 3. Das Drittland, in dem der Nicht-EU-AIF seinen Sitz hat, ist kein Land oder Gebiet, in dem gemäß § 40b Abs. 1 letzter Satz BWG jedenfalls ein erhöhtes Risiko der Geldwäscherei oder Terrorismusfinanzierung besteht.
+- 3. Das Drittland, in dem der Nicht-EU-AIF seinen Sitz hat, ist kein Drittland mit hohem Risiko gemäß § 2 Z 16 FM-GwG.
 (2) Beabsichtigt ein EU-AIFM, Anteile eines Nicht-EU-AIF in Österreich zu vertreiben, so hat er der FMA für jeden Nicht-EU-AIF ein Anzeigeschreiben zu übermitteln. Dieses Anzeigeschreiben umfasst die Dokumentation und die Angaben gemäß Anlage 3 sowie eine Bestätigung der zuständigen Behörde des Herkunftsstaates des Nicht-EU-AIF, dass dieser alle in diesem Bundesgesetz oder der Richtlinie 2011/61/EU sowie auf Basis dieser Richtlinie erlassenen delegierten Rechtsakten festgelegten Anforderungen mit Ausnahme derer im 6. Teil erfüllt. Weiters ist ein Nachweis über die Entrichtung der Gebühr gemäß Abs. 3 beizulegen.
 (3) Für die Bearbeitung der Anzeige gemäß Abs. 2 ist an die FMA eine Gebühr von 2 200 Euro zu entrichten. Diese Gebühr erhöht sich bei Nicht-EU-AIF, die mehrere Teilfonds enthalten (Umbrella-Fonds), ab dem zweiten Teilfonds für jeden Fonds um 440 Euro. Für die Prüfung der nach Abs. 6 vorgeschriebenen Unterlagen ist weiters zu Beginn eines jeden Kalenderjahres, spätestens bis zum 15. Jänner dieses Jahres, eine jährliche Gebühr von 1 200 Euro an die FMA zu entrichten; diese Gebühr erhöht sich bei Fonds, die mehrere Teilfonds enthalten (Umbrella-Fonds), ab dem zweiten Teilfonds für jeden Teilfonds um 400 Euro. Gebührenbeiträge, die nicht spätestens am Fälligkeitstag entrichtet wurden, sind vollstreckbar. Die FMA hat einen als Exekutionstitel geltenden Rückstandsausweis auszufertigen. Dieser hat Namen und Anschrift des Gebührenpflichtigen, den Betrag der Schuld und den Vermerk zu enthalten, dass die Schuld vollstreckbar geworden ist. Die nicht fristgerechte Entrichtung der Gebühr ist ein Vertriebsuntersagungsgrund gemäß Abs. 8.
 (4) Die FMA hat die Anzeige auf ihre formale Vollständigkeit zu prüfen, eine darüber hinausgehende inhaltliche Prüfung hat nicht zu erfolgen. Spätestens zwei Monate nach Eingang des vollständigen Anzeigeschreibens nach Abs. 2 hat die FMA dem EU-AIFM mitzuteilen, ob er im Inland mit dem Vertrieb des im Anzeigeschreiben nach Abs. 2 genannten Nicht-EU-AIF beginnen kann, wobei der Vertrieb mit dem Tag jener Mitteilung erfolgen darf. § 13 Abs. 3 letzter Satz AVG kommt hinsichtlich der Berechnung der Frist von zwei Monaten nicht zur Anwendung. Die FMA hat den Vertrieb des Nicht-EU-AIF zu untersagen, wenn die Verwaltung des Nicht-EU-AIF durch den EU-AIFM oder der EU-AIFM im Allgemeinen gegen dieses Bundesgesetz oder die Richtlinie 2011/61/EU oder auf Basis dieser Richtlinie erlassene delegierte Rechtsakte verstößt. Die Aufnahme des Vertriebes ist weiters zu untersagen, wenn der EU-AIFM oder der Nicht-EU-AIF eine Voraussetzung dieser Bestimmung nicht erfüllt oder die Anzeige nach Abs. 2 nicht ordnungsgemäß erstattet wurde.
@@ -718,8 +730,20 @@ Darüber hinaus hat der AIFM, der den betreffenden AIF verwaltet, den Vorstand d
 (10) Die FMA kann bei Umbrella-Konstruktionen auch den Vertrieb von Anteilen eines Nicht-EU-AIF, die im Geltungsbereich dieses Bundesgesetzes vertrieben werden dürfen, unter Beachtung des Abs. 8 untersagen, wenn weitere Anteile von Teilfonds derselben Umbrella-Konstruktion im Geltungsbereich dieses Bundesgesetzes vertrieben werden, die die Anzeige nach Abs. 2 nicht ordnungsgemäß erstattet haben.
 (11) Diese Bestimmung gilt gleichermaßen für EU-Feeder-AIF, die nicht die Anforderungen gemäß § 29 Abs. 1 zweiter Satz erfüllen.
 
+## § 39
+<!-- {"label":"§ 39","id":"NOR40197258","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+
+(Anm.: § 39.)
+- 4. das Drittland, in dem der Nicht-EU-AIFM seinen Sitz hat, ist kein Drittland mit hohem Risiko gemäß § 2 Z 16 FM-GwG;
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR40197261","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+
+(Anm.: § 42.)
+- 2. das Drittland, in dem der Nicht-EU-AIF seinen Sitz hat, ist kein Drittland mit hohem Risiko gemäß § 2 Z 16 FM-GwG;
+
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40163816","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
+<!-- {"label":"§ 47","id":"NOR40189796","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Bedingungen für den ohne Pass in Österreich erfolgenden Vertrieb von AIF, die von Nicht-EU-AIFM verwaltet werden**
 § 47. (1) Unbeschadet der §§ 39, 40 und 42 kann ein Nicht-EU-AIFM Anteile der von ihm verwalteten AIF an professionelle Anleger ausschließlich im Inland vertreiben, sofern der Nicht-EU-AIFM mit Ausnahme des 6. Teils alle in diesem Bundesgesetz, der Richtlinie 2011/61/EU sowie den auf Basis der Richtlinie erlassenen delegierten Rechtsakten festgelegten Anforderungen erfüllt.
@@ -734,7 +758,7 @@ Darüber hinaus hat der AIFM, der den betreffenden AIF verwaltet, den Vorstand d
 (4) Das in Abs. 3 genannte Anzeigeschreiben des Nicht-EU-AIFM sowie die Beilagen haben in deutscher Sprache oder in englischer Sprache oder in einer gemäß § 7b Abs. 1 KMG in der Finanzwelt gebräuchlichen Sprache bereitgestellt zu werden. Die FMA als zuständige Behörde hat die elektronische Übermittlung und Archivierung der in Abs. 3 genannten Unterlagen zu akzeptieren.
 (5) Die FMA hat die Anzeige auf ihre formale Vollständigkeit zu prüfen, eine darüber hinausgehende inhaltliche Prüfung hat nicht zu erfolgen. Spätestens 4 Kalendermonate nach Eingang des vollständigen Anzeigeschreibens nach Abs. 3 hat die FMA dem Nicht-EU-AIFM mitzuteilen, ob er im Inland mit dem Vertrieb des im Anzeigeschreiben nach Abs. 3 genannten AIF beginnen kann. § 13 Abs. 3 AVG kommt hinsichtlich der Berechnung der Frist nicht zur Anwendung. Im Falle einer positiven Entscheidung kann der Nicht-EU-AIFM ab dem Datum der diesbezüglichen Mitteilung der FMA mit dem Vertrieb des AIF beginnen. Die Aufnahme des Vertriebes ist zu untersagen, wenn der Nicht-EU-AIFM oder der AIF eine Voraussetzung dieser Bestimmung nicht erfüllt oder die Anzeige nach Abs. 3 nicht ordnungsgemäß erstattet. Die FMA hat die Zulassung zum Vertrieb des AIF dann zu erteilen, wenn die folgenden zusätzlichen Bedingungen eingehalten sind:
 - 1. es bestehen geeignete, insbesondere der Überwachung der Systemrisiken dienende und im Einklang mit den internationalen Standards stehende Vereinbarungen über die Zusammenarbeit zwischen der FMA, den zuständigen Behörden des Herkunftsmitgliedstaats des betreffenden AIF und den Aufsichtsbehörden des Drittlands, in dem der Nicht-EU-AIFM seinen Sitz hat, damit ein effizienter Informationsaustausch gewährleistet ist, der den zuständigen Behörden ermöglicht, ihre Aufgaben gemäß diesem Bundesgesetz und der Richtlinie 2011/61/EU wahrzunehmen;
-- 2. das Drittland, in dem der Nicht-EU-AIFM seinen Sitz hat, ist kein Land oder Gebiet, in dem gemäß § 40b Abs. 1 letzter Satz BWG jedenfalls ein erhöhtes Risiko der Geldwäscherei oder Terrorismusfinanzierung besteht;
+- 2. das Drittland, in dem der Nicht-EU-AIFM seinen Sitz hat, ist kein Drittland mit hohem Risiko gemäß § 2 Z 16 FM-GwG;
 - 3. das Drittland, in dem der Nicht-EU-AIFM seinen Sitz hat, hat mit Österreich eine Vereinbarung unterzeichnet, die den Standards gemäß Art. 26 des OECD-Musterabkommens zur Vermeidung der Doppelbesteuerung von Einkommen und Vermögen vollständig entspricht und einen wirksamen Informationsaustausch in Steuerangelegenheiten, gegebenenfalls einschließlich multilateraler Abkommen über die Besteuerung, gewährleistet;
 - 4. die auf Nicht-EU-AIFM anwendbaren Rechts- und Verwaltungsvorschriften eines Drittlands oder die Beschränkungen der Aufsichts- und Ermittlungsbefugnisse der Aufsichtsbehörden dieses Drittlands hindern die zuständigen Behörden nicht an der effektiven Wahrnehmung ihrer Aufsichtsfunktionen gemäß dieser Richtlinie.
 (6) Für die Bearbeitung der Anzeige gemäß Abs. 3 ist an die FMA eine Gebühr von 4 500 Euro zu entrichten. Diese Gebühr erhöht sich bei AIF, die mehrere Teilfonds enthalten (Umbrella-Fonds), ab dem zweiten Teilfonds für jeden Fonds um 1 000 Euro. Für die Prüfung der nach den Abs. 3 und 4 vorgeschriebenen Unterlagen ist weiters zu Beginn eines jeden Kalenderjahres, spätestens bis zum 15. Jänner dieses Jahres, eine jährliche Gebühr von 2 500 Euro an die FMA zu entrichten; diese Gebühr erhöht sich bei Fonds, die mehrere Teilfonds enthalten (Umbrella-Fonds), ab dem zweiten Teilfonds für jeden Teilfonds um 600 Euro. Gebührenbeiträge, die nicht spätestens am Fälligkeitstag entrichtet wurden, sind vollstreckbar. Die FMA hat einen als Exekutionstitel geltenden Rückstandsausweis auszufertigen. Dieser hat Namen und Anschrift des Gebührenpflichtigen, den Betrag der Schuld und den Vermerk zu enthalten, dass die Schuld vollstreckbar geworden ist. Die nicht fristgerechte Entrichtung der Gebühr ist ein Vertriebsuntersagungsgrund gemäß Abs. 9.
@@ -1003,7 +1027,7 @@ Die AIFM haben der FMA alle erforderlichen Auskünfte über die Grundlagen der K
 (4) Die FMA als zuständige Behörde des Referenzmitgliedstaats des betreffenden Nicht-EU-AIFM kann ESMA auffordern, einen Beschluss gemäß Art. 47 Abs. 5 ff der Richtlinie 2011/61/EU zu überprüfen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40177454","since":"2015-12-29","amended_by":"BGBl. I Nr. 150/2015"} -->
+<!-- {"label":"§ 60","id":"NOR40189797","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Verwaltungsstrafen und Veröffentlichungen**
 § 60. (1) Wer
@@ -1034,8 +1058,7 @@ begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldst
 - 20. gegen eine Bestimmung der auf Basis der Richtlinie 2011/61/EU erlassenen delegierten Rechtsakte verstößt oder
 - 21. gegen eine gemäß diesem Bundesgesetz von der FMA erlassene Verordnung verstößt,
 begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen.
-(3) Wer als Verantwortlicher (§ 9 VStG) eines AIFM gemäß § 10 Abs. 3 die Pflichten gemäß § 40, § 40a, § 40b, § 41 Abs. 1 bis 4 BWG verletzt, begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe bis zu 150 000 Euro zu bestrafen.
-(4) Wer als Treuhänder gegenüber einem AIFM gemäß § 10 Abs. 3 seiner Offenlegungsverpflichtung gemäß § 40 Abs. 2 BWG nicht nachkommt, begeht eine Verwaltungsübertretung und ist von der FMA mit einer Freiheitsstrafe bis zu sechs Wochen oder mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen.
+(Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 118/2016)
 (5) Sofern die Tat nicht den Tatbestand einer unter Abs. 1 fallenden Verwaltungsübertretung bildet, begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen, wer gegen die Bestimmungen der Verordnung (EU) Nr. 345/2013, der Verordnung (EU) Nr. 346/2013 oder der Verordnung (EU) 2015/760 verstößt.
 (6) Die FMA als zuständige Behörde kann jede Maßnahme oder Sanktion, die bei einem Verstoß gegen die nach diesem Bundesgesetz oder der Richtlinie 2011/61/EU erlassenen Vorschriften oder gegen die Verordnung (EU) Nr. 345/2013, die Verordnung (EU) Nr. 346/2013 oder die Verordnung (EU) 2015/760 verhängt wird, öffentlich bekannt machen, sofern eine solche Bekanntgabe die Stabilität der Finanzmärkte nicht ernstlich gefährdet, die Interessen der Anleger nicht beeinträchtigt oder den Beteiligten keinen unverhältnismäßig hohen Schaden zufügt.
 (7) Der von der Veröffentlichung Betroffene kann eine Überprüfung der Rechtmäßigkeit der Veröffentlichung gemäß Abs. 6 in einem bescheidmäßig zu erledigenden Verfahren bei der FMA beantragen. Die FMA hat diesfalls die Einleitung eines solchen Verfahrens in gleicher Weise bekannt zu machen. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Veröffentlichung festgestellt, so hat die FMA die Veröffentlichung richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen. Wird einer Beschwerde gegen einen Bescheid, der gemäß Abs. 6 bekannt gemacht worden ist, in einem Verfahren vor den Gerichtshöfen öffentlichen Rechts aufschiebende Wirkung zuerkannt, so hat die FMA dies in gleicher Weise bekannt zu machen. Die Veröffentlichung ist richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen, wenn der Bescheid aufgehoben wird.
