@@ -540,7 +540,7 @@ oder
 § 49a. Die gesetzlichen Zinsen für Forderungen im Zusammenhang mit einem Arbeitsverhältnis (§ 50 Abs. 1) betragen 9,2 vom Hundert pro Jahr über dem am Tag nach dem Eintritt der Fälligkeit geltenden Basiszinssatz. Beruht aber die Verzögerung der Zahlung auf einer vertretbaren Rechtsansicht des Schuldners, so sind nur die sonstigen Bestimmungen über die gesetzlichen Zinsen anzuwenden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40091870","since":"2007-12-15","amended_by":"BGBl. I Nr. 77/2007"} -->
+<!-- {"label":"§ 50","id":"NOR40181312","since":"2017-01-01","amended_by":"BGBl. I Nr. 44/2016"} -->
 
 **Gegenstand der Arbeitsrechtssachen**
 § 50. (1) Arbeitsrechtssachen sind bürgerliche Rechtsstreitigkeiten
@@ -552,7 +552,8 @@ oder
 - 5a. Über Ansprüche nach dem Bauarbeiter-Schlechtwetterentschädigungsgesetz, BGBl. Nr. 129/1957, in der jeweils geltenden Fassung, zwischen der Urlaubs- und Abfertigungskasse und Arbeitgebern;
 - 6. über Ansprüche gegen die Gehaltskasse auf Zahlung der nach dem Gehaltskassengesetz 1959, BGBl. Nr. 254, gebührenden Bezüge;
 - 7. zwischen Arbeitnehmern und der Mitarbeitervorsorgekasse (MV-Kasse) oder gleichartigen Leistungsträgern im Zusammenhang mit gesetzlichen Abfertigungsansprüchen;
-- 8. zwischen Arbeitnehmern und einer Gebietskrankenkasse über Entgeltansprüche aus der Einlösung von Dienstleistungsschecks nach dem Dienstleistungsscheckgesetz, BGBl. I Nr. 45/2005.
+- 8. zwischen Arbeitnehmern und einer Gebietskrankenkasse über Entgeltansprüche aus der Einlösung von Dienstleistungsschecks nach dem Dienstleistungsscheckgesetz, BGBl. I Nr. 45/2005;
+- 9. zwischen Arbeitnehmern und Personen, die aufgrund der §§ 8 bis 10 des Lohn- und Sozialdumping-Bekämpfungsgesetzes, BGBl. I Nr. 44/2016, für Entgeltansprüche haften.
 (2) Ferner sind Arbeitsrechtssachen Streitigkeiten über Rechte oder Rechtsverhältnisse, die sich aus dem II., V., VI., VII. oder VIII. Teil des ArbVG (betriebsverfassungsrechtliche Streitigkeiten), oder aus gleichartigen österreichischen Rechtsvorschriften ergeben.
 
 ## § 51
