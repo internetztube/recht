@@ -3081,7 +3081,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 **Haupt-, Landes- und Außenstellen**
 § 195. (1) Die Verwaltung des Versicherungsträgers ist durch die Hauptstelle, durch Landesstellen nach Maßgabe der Abs. 3, 5 und 7 und, soweit dies nach Abs. 4 vorgesehen ist, durch Außenstellen zu führen.
 (2) Die Hauptstelle ist am Sitz des Versicherungsträgers eingerichtet. Die Hauptstelle hat die Verwaltung des Versicherungsträgers zu führen, soweit nicht einzelne Aufgaben durch Gesetz den Landesstellen zugewiesen sind.
-(3) Der Versicherungsträger führt die Verwaltung durch Landesstellen in Wien für das Land Wien und das Land Niederösterreich, in Linz für das Land Oberösterreich, in Salzburg für das Land Salzburg, in Innsbruck für das Land Tirol, in Feldkirch für das Land Vorarlberg, in Klagenfurt für das Land Kärnten, in Graz für das Land Steiermark und in Eisenstadt für das Land Burgenland.
+(3) Der Versicherungsträger führt die Verwaltung durch Landesstellen in Wien für das Land Wien, in St. Pölten für das Land Niederösterreich, in Linz für das Land Oberösterreich, in Salzburg für das Land Salzburg, in Innsbruck für das Land Tirol, in Feldkirch für das Land Vorarlberg, in Klagenfurt für das Land Kärnten, in Graz für das Land Steiermark und in Eisenstadt für das Land Burgenland.
 (4) Der Versicherungsträger kann, soweit eine im Verhältnis zu den Versicherten örtlich nahe Verwaltung zweckmäßig ist, Außenstellen einrichten.
 (5) Die Landesstellen haben für den Bereich ihres Sprengels folgende Aufgaben zu besorgen:
 - 1. Entgegennahme der Meldungen;
