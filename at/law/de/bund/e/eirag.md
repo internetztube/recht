@@ -253,12 +253,12 @@ language_status: "official"
 § 30. Die Eignungsprüfung besteht aus einem schriftlichen und einem mündlichen Teil. Sie ist in deutscher Sprache abzulegen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40094950","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 31","id":"NOR40190325","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 **Schriftliche Prüfung**
 § 31. (1) Die schriftliche Prüfung umfasst zwei Arbeiten.
 (2) Eine Arbeit ist zwingend auf dem Gebiet des österreichischen Zivilrechts abzulegen. Dabei hat der Prüfungswerber entweder an Hand von Gerichtsakten eine Rechtsmittelschrift gegen eine Entscheidung erster Instanz oder auf Grund einer schriftlichen Information Klage, Klagebeantwortung und Entscheidung auszuarbeiten.
-(3) Die andere Arbeit ist nach Wahl des Bewerbers entweder auf dem Gebiet des österreichischen Strafrechts oder auf dem Gebiet des österreichischen Verwaltungsrechts abzulegen. Bei Wahl des Gebietes österreichisches Strafrecht ist an Hand von Gerichtsakten eine Rechtsmittelschrift gegen eine Entscheidung erster Instanz, bei Wahl des Gebietes österreichisches Verwaltungsrecht auf Grund eines Bescheides eine Rechtsmittelschrift oder eine Beschwerde an den Verfassungs- oder an den Verwaltungsgerichtshof auszuarbeiten.
+(3) Die andere Arbeit ist nach Wahl des Bewerbers entweder auf dem Gebiet des österreichischen Strafrechts oder auf dem Gebiet des österreichischen Verwaltungsrechts abzulegen. Bei Wahl des Gebietes österreichisches Strafrecht ist an Hand von Gerichtsakten eine Rechtsmittelschrift gegen eine Entscheidung erster Instanz, bei Wahl des Gebietes österreichisches Verwaltungsrecht eine Rechtsmittelschrift auf Grund eines Bescheides, eine Revision gegen eine Entscheidung eines Verwaltungsgerichts, eine Beschwerde nach Art. 144 B-VG oder ein Parteiantrag nach Art. 139 Abs. 1 Z 4, Art. 139a, Art. 140 Abs. 1 Z 1 lit. d und Art. 140a B-VG auszuarbeiten.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40094951","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
