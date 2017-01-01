@@ -29,13 +29,13 @@ haben Anspruch auf eine Leistung nach Maßgabe der Bestimmungen dieses Bundesges
 § 2. Von der in diesem Bundesgesetz vorgesehenen Geldleistung sind Personen ausgeschlossen, deren Verhalten in Wort oder Tat mit den Gedanken und Zielen eines freien, demokratischen Österreich unvereinbar war.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40067182","since":"2005-07-01","amended_by":"BGBl. I Nr. 90/2005"} -->
+<!-- {"label":"§ 4","id":"NOR40190433","since":"2017-01-01","amended_by":"BGBl. I Nr. 18/2017"} -->
 
 **Leistung**
-§ 4. (1) Anspruchsberechtigten nach diesem Bundesgesetz gebührt zwölfmal jährlich eine monatliche Geldleistung in Höhe von 15,00 Euro, sofern die Gefangenschaft im Sinne des § 1 mindestens drei Monate andauerte,
-22,50 Euro, sofern die Gefangenschaft im Sinne des § 1 mindestens zwei Jahre andauerte,
-29,50 Euro, sofern die Gefangenschaft im Sinne des § 1 mindestens vier Jahre andauerte und
-37,00 Euro, sofern die Gefangenschaft im Sinne des § 1 mindestens sechs Jahre andauerte.
+§ 4. (1) Anspruchsberechtigten nach diesem Bundesgesetz gebührt zwölfmal jährlich eine monatliche Geldleistung in Höhe von 17,50 Euro, sofern die Gefangenschaft im Sinne des § 1 mindestens drei Monate andauerte,
+26,00 Euro, sofern die Gefangenschaft im Sinne des § 1 mindestens zwei Jahre andauerte,
+34,00 Euro, sofern die Gefangenschaft im Sinne des § 1 mindestens vier Jahre andauerte und
+43,00 Euro, sofern die Gefangenschaft im Sinne des § 1 mindestens sechs Jahre andauerte.
 (2) Die Leistung nach Abs. 1 gilt bei der Bemessung von Ausgleichszulagen aus der gesetzlichen Sozialversicherung und vergleichbarer Leistungen nicht als Einkommen.
 
 ## § 5
