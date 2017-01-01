@@ -13,7 +13,7 @@ language_status: "official"
 # Abbuchungs- und Einziehungs-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40186772","since":"2016-09-14","amended_by":"BGBl. II Nr. 251/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40186774","since":"2017-01-01","amended_by":"BGBl. II Nr. 251/2016"} -->
 
 **Justizkonten**
 § 1. Als Justizkonten, auf die die durch Abbuchung und Einziehung entrichteten Gerichts- und Justizverwaltungsgebühren zugunsten des Bundes gutgeschrieben werden, werden folgende Konten bei der BAWAG P.S.K. Bank für Arbeit und Wirtschaft und Österreichische Postsparkasse Aktiengesellschaft bestimmt:
@@ -21,7 +21,8 @@ language_status: "official"
 - 2. für den Geschäftsbereich des Oberlandesgerichts Wien das Konto mit der Bezeichnung „OLG Wien“ mit BIC: BUNDATWW und dem IBAN-Code: AT 110100000005460009;
 - 3. für den Geschäftsbereich des Oberlandesgerichts Linz das Konto mit der Bezeichnung „OLG Linz“ mit dem BIC: BUNDATWW und dem IBAN-Code: AT 550100000005450002;
 - 4. für den Geschäftsbereich des Oberlandesgerichts Graz das Konto mit der Bezeichnung „OLG Graz“ mit dem BIC: BUNDATWW und dem IBAN-Code: AT 430100000005470006;
-- 5. für den Geschäftsbereich des Oberlandesgerichts Innsbruck das Konto mit der Bezeichnung „OLG Innsbruck“ mit dem BIC: BUNDATWW und dem IBAN-Code: AT 750100000005480003.
+- 5. für den Geschäftsbereich des Oberlandesgerichts Innsbruck das Konto mit der Bezeichnung „OLG Innsbruck“ mit dem BIC: BUNDATWW und dem IBAN-Code: AT 750100000005480003.;
+- 6. für den Geschäftsbereich des Obersten Gerichtshofs das Konto mit der Bezeichnung „OGH/GP“ mit dem BIC: BUNDATWW und dem IBAN-Code: AT360100000005490017.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40147995","since":"2013-02-01","amended_by":"BGBl. II Nr. 56/2013"} -->
