@@ -25,7 +25,7 @@ language_status: "official"
 (2) Der Richteramtsanwärter ist ohne Bestimmung eines Dienstortes für einen Oberlandesgerichtssprengel zu ernennen. Eine spätere Ernennung für einen anderen Oberlandesgerichtssprengel ist auf Ansuchen des Richteramtsanwärters zulässig.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40125863","since":"2012-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40189229","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
 
 **Aufnahmeerfordernisse**
 § 2. (1) Erfordernisse für die Aufnahme in den richterlichen Vorbereitungsdienst sind:
@@ -36,7 +36,10 @@ language_status: "official"
   - b) die Zurücklegung des rechtswissenschaftlichen Diplomstudiums nach dem Bundesgesetz über die Studien an den Universitäten, BGBl. I Nr. 48/1997, oder nach dem Bundesgesetz über das Studium der Rechtswissenschaften, BGBl. Nr. 140/1978, und der auf Grund dieses Studiums erlangte akademische Grad eines Magisters der Rechtswissenschaften oder
   - c) die Zurücklegung der rechts- und staatswissenschaftlichen Studien nach der juristischen Studien- und Staatsprüfungsordnung, StGBl. Nr. 164/1945,
 und
-- 5. eine Gerichtspraxis als Rechtspraktikant in der Dauer von fünf Monaten.
+- 5. eine Gerichtspraxis als Rechtspraktikant in der Dauer von sieben Monaten.
+(1a) Von der Aufnahme in den richterlichen Vorbereitungsdienst sind Personen ausgeschlossen,
+- 1. die wegen einer mit Vorsatz begangenen strafbaren Handlung zu einer drei Monate übersteigenden Freiheitsstrafe verurteilt worden sind, solange die Verurteilung nicht der Beschränkung der Auskunft aus dem Strafregister unterliegt oder getilgt ist oder
+- 2. gegen die wegen eines Verbrechens ein Strafverfahren eingeleitet ist.
 (2) Vom Erfordernis einer Gerichtspraxis kann bei einem Aufnahmewerber, der als Rechtspfleger tätig war, teilweise abgesehen werden. Das Ausmaß der Nachsicht hat sich nach dem Verwendungserfolg, dem Arbeitsgebiet und der Dauer der bisherigen Rechtspflegertätigkeit zu richten.
 
 ## § 2a
@@ -58,13 +61,13 @@ Diese Wissensgebiete sind in einem zur Sicherstellung der für die Ausübung des
 (4) Ein von einem österreichischen Staatsangehörigen an einer Universität zurückgelegtes und mit einem rechtswissenschaftlichen akademischen Grad abgeschlossenes anderes rechtswissenschaftliches Studium entspricht nur bei Gleichwertigkeit den Erfordernissen nach Abs. 1. Die Gleichwertigkeit der Ausbildung und ihrer Inhalte ist dann gegeben, wenn die Kenntnisse und Fähigkeiten des Studienabsolventen den durch Absolvierung eines Studiums des österreichischen Rechts nach den Abs. 2 und 3 bescheinigten Kenntnissen und Fähigkeiten entsprechen. Die Prüfung der Gleichwertigkeit, gegebenenfalls auch deren Herstellung bei nur teilweiser Entsprechung hat nach den Vorschriften des ersten Abschnittes des Ausbildungs- und Berufsprüfungsanrechnungsgesetzes (ABAG), BGBl. Nr. 523/1987, zu erfolgen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40093722","since":"2009-09-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 3","id":"NOR40189230","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
 
 **Aufnahmeverfahren**
-§ 3. (1) Der Präsident des Oberlandesgerichtes hat das Vorliegen der Aufnahmeerfordernisse zu prüfen. Der Prüfung sind die Äußerungen der während der Gerichtspraxis mit der Ausbildung des Aufnahmewerbers beauftragt gewesenen Richter und der Leiter der Übungskurse für Rechtspraktikanten zugrunde zu legen. Hat der Aufnahmewerber weitere gemäß § 15 einrechenbare Praxiszeiten zurückgelegt, ist auch auf die hierüber ausgestellten Zeugnisse oder Verwendungsbestätigungen Bedacht zu nehmen. In jedem Fall hat sich der Präsident des Oberlandesgerichtes persönlich oder durch beauftragte Richter in einem Gespräch mit dem Aufnahmewerber von dessen Eignung zu vergewissern und sich einen Eindruck über die Gesamtpersönlichkeit zu verschaffen.
-(2) Der Präsident des Oberlandesgerichtes hat nach Maßgabe der zur Verfügung stehenden Planstellen dem Bundesminister für Justiz Aufnahmewerber zur Ernennung vorzuschlagen. Der Vorschlag ist zu begründen und samt den Aufnahmegesuchen und den Nachweisen über die Aufnahmeerfordernisse vorzulegen.
+§ 3. (1) Die Präsidentin oder der Präsident des Oberlandesgerichtes hat das Vorliegen der Aufnahmeerfordernisse zu prüfen und dabei durch die dafür erforderliche Einsichtnahme in die Verfahrensautomation Justiz zu erheben, ob der Ausschlussgrund nach § 2 Abs. 1a Z 2 vorliegt. Die abgefragten Daten dürfen nur solange verarbeitet werden, als dies zur Zweckerreichung unbedingt erforderlich ist. Die Präsidentin oder der Präsident des Oberlandesgerichtes hat überdies eine Strafregisterauskunft gemäß § 9 des Strafregistergesetzes 1968, BGBl. Nr. 277/1968, einzuholen und diese nach ihrer Überprüfung unverzüglich zu löschen. Der weiteren Prüfung sind die Äußerungen der während der Gerichtspraxis mit der Ausbildung der Aufnahmewerberin oder des Aufnahmewerbers beauftragt gewesenen Richterinnen und Richter sowie der Leiterinnen und Leiter der Übungskurse zugrunde zu legen. Hat die Aufnahmewerberin oder der Aufnahmewerber weitere gemäß § 15 einrechenbare Praxiszeiten zurückgelegt, ist auch auf die darüber ausgestellten Zeugnisse oder Verwendungsbestätigungen Bedacht zu nehmen. In jedem Fall hat sich die Präsidentin oder der Präsident des Oberlandesgerichtes persönlich oder durch beauftragte Richterinnen und Richter in einem Gespräch mit der Aufnahmewerberin oder dem Aufnahmewerber von deren oder dessen Eignung zu vergewissern und einen Eindruck über die Gesamtpersönlichkeit zu verschaffen.
+(2) Die Präsidentin oder der Präsident des Oberlandesgerichtes hat nach Maßgabe der zur Verfügung stehenden Planstellen dem Bundesminister für Justiz Aufnahmewerber zur Ernennung vorzuschlagen. Der Vorschlag ist zu begründen und samt den Aufnahmegesuchen und den Nachweisen über die Aufnahmeerfordernisse vorzulegen.
 (3) Unter mehreren Aufnahmewerbern ist denjenigen der Vorzug zu geben, bei denen nach Abwägung der sich aus § 54 Abs. 1 ergebenden Eignungskriterien die Eignung für den Richterberuf in höherem Maße gegeben ist.
-(4) Ist fraglich, ob das vom Aufnahmewerber abgeschlossene Studium des österreichischen Rechts den Voraussetzungen des § 2a entspricht, kann der Präsident des Oberlandesgerichtes als oder im Wege des Präses der gemäß § 5 Abs. 3 Ausbildungs- und Berufsprüfungs-Anrechnungsgesetz ABAG, BGBl. Nr. 523/1987, zuständigen Ausbildungsprüfungskommission ein Gutachten eines oder mehrerer Prüfungskommissäre aus dem Kreis der Universitätsprofessoren (§ 3 Abs. 2 ABAG) einholen.
+(4) Ist fraglich, ob das vom Aufnahmewerber abgeschlossene Studium des österreichischen Rechts den Voraussetzungen des § 2a entspricht, kann die Präsidentin oder der Präsident des Oberlandesgerichtes als oder im Wege des Präses der gemäß § 5 Abs. 3 Ausbildungs- und Berufsprüfungs-Anrechnungsgesetz – ABAG, BGBl. Nr. 523/1987, zuständigen Ausbildungsprüfungskommission ein Gutachten eines oder mehrerer Prüfungskommissäre aus dem Kreis der Universitätsprofessoren (§ 3 Abs. 2 ABAG) einholen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12094556","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
@@ -806,7 +809,7 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 | 15. | Präsident des Obersten Gerichtshofes |
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR40185737","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 65a","id":"NOR40189231","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
 
 **Sprengelrichter**
 § 65a. (1) Die Zahl der Sprengelrichter eines Oberlandesgerichtssprengels darf 3 vH der bei den Bezirksgerichten und Gerichtshöfen erster Instanz systemisierten Richterplanstellen nicht übersteigen. Die Verwendung der Sprengelrichter in der Gerichtsbarkeit ist vom Außensenat des Oberlandesgerichtes zu bestimmen; dieser kann sie nur bei den unterstellten Gerichten und beim Oberlandesgericht selbst für folgende Aufgaben einsetzen:
@@ -815,30 +818,30 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 - 3. Entlastung von Richtern, in deren Gerichtsabteilungen Rückstände bestehen oder zu entstehen drohen,
 - 4. Vertretung von suspendierten oder enthobenen Richtern,
 - 5. Vertretung von Richterinnen, die Beschäftigungsverboten nach dem MSchG unterliegen.
-(2) Für die Sprengelrichter dürfen keine eigenen Gerichtsabteilungen eröffnet werden.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 119/2016)
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40179155","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 66","id":"NOR40189232","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
 
 **Gehalt des Richters**
 § 66. (1) Das Gehalt der Richterin oder des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
 | in der | in der Gehaltsgruppe |
 | Gehalts- | R 1a | R 1b | R 1c | R 2 | R 3 |
 | stufe | Euro |
-| 1 | 3 711,6 | 3 711,6 | 3 711,6 | -- | -- |
-| 2 | 4 052,0 | 4 052,0 | 4 052,0 | -- | -- |
-| 3 | 4 564,6 | 4 564,6 | 4 564,6 | -- | -- |
-| 4 | 5 058,9 | 5 058,9 | 5 211,9 | 5 837,9 | -- |
-| 5 | 5 553,3 | 5 645,4 | 5 881,5 | 6 208,7 | 7 815,3 |
-| 6 | 6 017,2 | 6 165,1 | 6 474,1 | 6 801,3 | 8 247,8 |
-| 7 | 6 399,1 | 6 548,0 | 6 943,1 | 7 393,9 | 8 939,7 |
-| 8 | 6 715,2 | 6 863,1 | 7 290,6 | 7 957,1 | 9 895,0 |
-| 9 | 6 826,6 | 6 974,5 | 7 407,1 | 8 161,7 | 10 314,4 |
+| 1 | 3 759,9 | 3 759,9 | 3 759,9 | -- | -- |
+| 2 | 4 104,7 | 4 104,7 | 4 104,7 | -- | -- |
+| 3 | 4 623,9 | 4 623,9 | 4 623,9 | -- | -- |
+| 4 | 5 124,7 | 5 124,7 | 5 279,7 | 5 913,8 | -- |
+| 5 | 5 625,5 | 5 718,8 | 5 958,0 | 6 289,4 | 7 916,9 |
+| 6 | 6 095,4 | 6 245,2 | 6 558,3 | 6 889,7 | 8 355,0 |
+| 7 | 6 482,3 | 6 633,1 | 7 033,4 | 7 490,0 | 9 055,9 |
+| 8 | 6 802,5 | 6 952,3 | 7 385,4 | 8 060,5 | 10 023,6 |
+| 9 | 6 915,3 | 7 065,2 | 7 503,4 | 8 267,8 | 10 448,5 |
 Ein festes Gehalt gebührt:
-- 1. der Präsidentin oder dem Präsidenten des Oberlandesgerichtes im Ausmaß von 11 396,3 €,
-- 2. der Vizepräsidentin oder dem Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 11 354,7 €,
-- 3. der Präsidentin oder dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 12 528,8 €,
-- 4. der Präsidentin oder dem Präsidenten des Bundesverwaltungsgerichts und des Bundesfinanzgerichts im Ausmaß von 10 313,4 €.
+- 1. der Präsidentin oder dem Präsidenten des Oberlandesgerichtes im Ausmaß von 11 544,5 €,
+- 2. der Vizepräsidentin oder dem Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 11 502,3 €,
+- 3. der Präsidentin oder dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 12 691,7 €,
+- 4. der Präsidentin oder dem Präsidenten des Bundesverwaltungsgerichts und des Bundesfinanzgerichts im Ausmaß von 10 447,5 €.
 (2) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach dem für die Vorrückung in höhere Bezüge maßgebenden Besoldungsdienstalter. Für die Vorrückungen ist § 8 Abs. 1 und 2 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, dass anstelle eines zweijährigen Zeitraumes ein vierjähriger Zeitraum erforderlich ist.
 (3) Mit dem Gehalt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Ausgenommen sind bei Richtern der für Strafsachen zuständigen Gerichtshöfe erster Instanz Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft.
 (4) Die Richterin oder der Richter der Gehaltsgruppe R 1a oder R 1b erreicht die Gehaltsstufe 4 nur dann, wenn sie oder er mindestens eine ihrem oder seinem Besoldungsdienstalter entsprechende Durchschnittsleistung erbringt.
@@ -858,33 +861,33 @@ Ein festes Gehalt gebührt:
 (Anm.: Abs. 9 aufgehoben durch BGBl. I Nr. 140/2011)
 (10) Durch die Ernennung einer Richterin oder eines Richters zur Richterin oder zum Richter einer anderen Gehaltsgruppe ändert sich das Besoldungsdienstalter nicht. Bei einer Ernennung zur Richterin oder zum Richter der Gehaltsgruppe R 3 wird das Besoldungsdienstalter jedoch mit 17 Jahren und sechs Monaten im Zeitpunkt des Wirksamwerdens der Ernennung festgesetzt, wenn ihr oder sein Besoldungsdienstalter diese Dauer nicht überschreitet. In diesem Fall wird bei späterer Ernennung auf eine nicht der Gehaltsgruppe R 3 zugeordnete Planstelle das Besoldungsdienstalter wieder mit dem vor Wirksamwerden der Ernennung auf die Planstelle der Gehaltsgruppe R 3 erreichten Ausmaß festgesetzt, wobei die seitdem vergangene für die Vorrückung wirksame Zeit entsprechend zu berücksichtigen ist.
 (Anm.: Abs. 11 aufgehoben durch BGBl. I Nr. 65/2015)
-(12) Der Präsidentin oder dem Präsidenten eines Gerichtshofes erster Instanz gebührt statt des Gehalts nach Abs. 1 ein Gehalt im Ausmaß von 7 617,8 €. Dieses Gehalt erhöht sich ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten auf das Ausmaß von 8 161,7 €.
+(12) Der Präsidentin oder dem Präsidenten eines Gerichtshofes erster Instanz gebührt statt des Gehalts nach Abs. 1 ein Gehalt im Ausmaß von 7 716,8 €. Dieses Gehalt erhöht sich ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten auf das Ausmaß von 8 267,8 €.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40179156","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 67","id":"NOR40189233","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
 
 **Gehalt des Richteramtsanwärters**
 § 67. Das Gehalt beträgt
-- 1. für Richteramtsanwärter ohne Prüfung 2 442,3 € und
-- 2. für Richteramtsanwärter mit Prüfung 2 507,2 €.
+- 1. für Richteramtsanwärter ohne Prüfung 2 474,0 € und
+- 2. für Richteramtsanwärter mit Prüfung 2 539,8 €.
 § 66 Abs. 3 erster Satz ist anzuwenden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40185738","since":"2016-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 68","id":"NOR40189234","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
 
 **Dienstzulage**
 § 68. Eine ruhegenussfähige Dienstzulage gebührt folgenden Richterinnen und Richtern im nachgenannten Ausmaß:
-- 1. Vorsteherin oder Vorsteher eines Bezirksgerichtes, bei dem zumindest eine ganze Richterplanstelle und 0,6 Richterplanstellenanteile systemisiert sind 150,9 €,
-- 2. Vorsteherin oder Vorsteher eines Bezirksgerichtes, bei dem zumindest drei ganze Richterplanstellen systemisiert sind 220,8 €,
-- 3. Vorsteherin oder Vorsteher eines Bezirksgerichtes, bei dem zumindest zehn ganze Richterplanstellen systemisiert sind 340,4 €,
-- 4. Vorsteherin oder Vorsteher eines Bezirksgerichtes, bei dem zumindest 20 ganze Richterplanstellen systemisiert sind 401,1 €,
-- 5. Vorsteherin oder Vorsteher des Bezirksgerichtes Innere Stadt Wien 510,6 €,
-- 6. Vizepräsidentin oder Vizepräsident eines Gerichtshofes erster Instanz 340,4 €,
-- 7. Präsidentin oder Präsident eines Gerichtshofes erster Instanz, soweit er nicht unter Z 8 angeführt ist 940,1 €,
+- 1. Vorsteherin oder Vorsteher eines Bezirksgerichtes, bei dem zumindest eine ganze Richterplanstelle und 0,6 Richterplanstellenanteile systemisiert sind 152,9 €,
+- 2. Vorsteherin oder Vorsteher eines Bezirksgerichtes, bei dem zumindest drei ganze Richterplanstellen systemisiert sind 223,7 €,
+- 3. Vorsteherin oder Vorsteher eines Bezirksgerichtes, bei dem zumindest zehn ganze Richterplanstellen systemisiert sind 344,8 €,
+- 4. Vorsteherin oder Vorsteher eines Bezirksgerichtes, bei dem zumindest 20 ganze Richterplanstellen systemisiert sind 406,3 €,
+- 5. Vorsteherin oder Vorsteher des Bezirksgerichtes Innere Stadt Wien 517,2 €,
+- 6. Vizepräsidentin oder Vizepräsident eines Gerichtshofes erster Instanz 344,8 €,
+- 7. Präsidentin oder Präsident eines Gerichtshofes erster Instanz, soweit er nicht unter Z 8 angeführt ist 952,3 €,
 - 8. a) Präsidentin oder Präsident des Landesgerichtes für Zivilrechtssachen Wien,
-- b) Präsidentin oder Präsident des Landesgerichtes für Strafsachen Wien 1 170,0 €,
-- 9. Vizepräsidentin oder Vizepräsident eines Oberlandesgerichtes, des Bundesverwaltungsgerichtes und des Bundesfinanzgerichtes 860,0 €,
-- 10. für die Leitung der Controllingstelle des Bundesverwaltungsgerichtes 600,7 €.
+- b) Präsidentin oder Präsident des Landesgerichtes für Strafsachen Wien 1 185,2 €,
+- 9. Vizepräsidentin oder Vizepräsident eines Oberlandesgerichtes, des Bundesverwaltungsgerichtes und des Bundesfinanzgerichtes 871,2 €,
+- 10. für die Leitung der Controllingstelle des Bundesverwaltungsgerichtes 608,5 €.
 
 ## § 68a
 <!-- {"label":"§ 68a","id":"NOR40171956","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
@@ -2083,7 +2086,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
 
 ## § 168
-<!-- {"label":"§ 168","id":"NOR40179160","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 168","id":"NOR40189235","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
 
 **Planstellen und ihre Zuordnung zu den Gehaltsgruppen I bis III**
 § 168. (1) Für die in den Gehaltsgruppen I bis III ernannten Richter sind folgende Planstellen vorgesehen:
@@ -2101,26 +2104,26 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 | III | Hofrat des Obersten Gerichtshofes |
 | Senatspräsident des Obersten Gerichtshofes |
 (2) Das Gehalt der Richter der Gehaltsgruppen I bis III wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
-| in der Gehaltsstufe | in der Gehaltsgruppe |
-| I | II | III |
-| Euro |
-| 1 | 2 568,0 | -- | -- |
-| 2 | 2 633,8 | -- | -- |
-| 3 | 2 896,2 | -- | -- |
-| 4 | 3 159,5 | -- | -- |
-| 5 | 3 422,9 | -- | -- |
-| 6 | 3 689,3 | -- | -- |
-| 7 | 3 953,7 | -- | -- |
-| 8 | 4 197,9 | 4 551,4 | -- |
-| 9 | 4 391,4 | 4 617,3 | 4 877,6 |
-| 10 | 4 642,6 | 4 881,6 | 4 943,4 |
-| 11 | 4 895,8 | 5 148,1 | 5 275,7 |
-| 12 | 5 148,1 | 5 412,5 | 5 873,4 |
-| 13 | 5 400,3 | 5 678,9 | 6 536,9 |
-| 14 | 5 656,6 | 6 010,1 | 6 802,3 |
-| 15 | 5 921,0 | 6 540,9 | 7 067,7 |
-| 16 | 6 187,4 | 7 004,9 | 7 332,1 |
-| 17 | 6 386,0 | 7 204,5 | 7 532,7 |
+| in der | in der Gehaltsgruppe |
+| Gehalts- | I | II | III |
+| stufe | Euro |
+| 1 | 2 601,4 | -- | -- |
+| 2 | 2 668,0 | -- | -- |
+| 3 | 2 933,9 | -- | -- |
+| 4 | 3 200,6 | -- | -- |
+| 5 | 3 467,4 | -- | -- |
+| 6 | 3 737,3 | -- | -- |
+| 7 | 4 005,1 | -- | -- |
+| 8 | 4 252,5 | 4 610,6 | -- |
+| 9 | 4 448,5 | 4 677,3 | 4 941,0 |
+| 10 | 4 703,0 | 4 945,1 | 5 007,7 |
+| 11 | 4 959,4 | 5 215,0 | 5 344,3 |
+| 12 | 5 215,0 | 5 482,9 | 5 949,8 |
+| 13 | 5 470,5 | 5 752,7 | 6 621,9 |
+| 14 | 5 730,1 | 6 088,2 | 6 890,7 |
+| 15 | 5 998,0 | 6 625,9 | 7 159,6 |
+| 16 | 6 267,8 | 7 096,0 | 7 427,4 |
+| 17 | 6 469,0 | 7 298,2 | 7 630,6 |
 (3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach dem für die Vorrückung in höhere Bezüge maßgebenden Besoldungsdienstalter.
 (4) Die Richterin oder der Richter der Gehaltsgruppe I erreicht die Gehaltsstufe 8 nur dann, wenn sie oder er mindestens eine ihrem oder seinem Dienstalter entsprechende Durchschnittsleistung erbringt.
 (5) Durch die Ernennung eines Richters zum Richter einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs. 6 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
@@ -2157,32 +2160,32 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 | b) Präsidenten eines Gerichtshofes erster Instanz | 14,12. |
 
 ## § 169a
-<!-- {"label":"§ 169a","id":"NOR40179161","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 169a","id":"NOR40189236","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
 
 **Dienstalterszulage der Richterinnen und Richter der Gehaltsgruppen I bis III**
 § 169a. Der Richterin oder dem Richter der Gehaltsgruppe I, II oder III gebührt nach zwei Jahren, die sie oder er in der jeweils höchsten Gehaltsstufe verbracht hat, eine ruhegenussfähige Dienstalterszulage („kleine Daz“). Die Dienstalterszulage erhöht sich nach vier in der jeweils höchsten Gehaltsstufe verbrachten Jahren („große Daz“). Die §§ 8 und 10 sind auf diese Zeiten anzuwenden. Die Dienstalterszulage beträgt:
 | Zulage | Euro |
-| kleine Daz | 102,3 |
-| große Daz | 410,3 |
+| kleine Daz | 103,6 |
+| große Daz | 415,6 |
 
 ## § 170
-<!-- {"label":"§ 170","id":"NOR40179163","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 170","id":"NOR40189237","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
 
 **Leistungsstrukturzulage für bestimmte Richter der Gehaltsgruppen I und II**
 § 170. (1) Eine Leistungsstrukturzulage gebührt in folgendem Ausmaß:
 - 1. den Richterinnen und Richtern der Gehaltsgruppe I
-- a) ab einem Besoldungsdienstalter von 19 Jahren und sechs Monaten 125,6 €,
-- b) ab einem Besoldungsdienstalter von 21 Jahren und sechs Monaten 115,5 €,
-- c) ab einem Besoldungsdienstalter von 23 Jahren und sechs Monaten 105,4 €,
-- d) ab einem Besoldungsdienstalter von 25 Jahren und sechs Monaten 96,2 €,
-- e) ab einem Besoldungsdienstalter von 27 Jahren und sechs Monaten 86,1 €,
-- f) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 75,0 €,
-- g) ab einem Besoldungsdienstalter von 31 Jahren und sechs Monaten 65,8 €,
+- a) ab einem Besoldungsdienstalter von 19 Jahren und sechs Monaten 127,2 €,
+- b) ab einem Besoldungsdienstalter von 21 Jahren und sechs Monaten 117,0 €,
+- c) ab einem Besoldungsdienstalter von 23 Jahren und sechs Monaten 106,8 €,
+- d) ab einem Besoldungsdienstalter von 25 Jahren und sechs Monaten 97,5 €,
+- e) ab einem Besoldungsdienstalter von 27 Jahren und sechs Monaten 87,2 €,
+- f) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 76,0 €,
+- g) ab einem Besoldungsdienstalter von 31 Jahren und sechs Monaten 66,7 €,
 - 2. den Richterinnen und Richtern der Gehaltsgruppe II
-- a) ab einem Besoldungsdienstalter von 25 Jahren und sechs Monaten 90,2 €,
-- b) ab einem Besoldungsdienstalter von 27 Jahren und sechs Monaten 81,0 €,
-- c) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 70,9 €,
-- d) ab einem Besoldungsdienstalter von 31 Jahren und sechs Monaten 60,8 €.
+- a) ab einem Besoldungsdienstalter von 25 Jahren und sechs Monaten 91,4 €,
+- b) ab einem Besoldungsdienstalter von 27 Jahren und sechs Monaten 82,1 €,
+- c) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 71,8 €,
+- d) ab einem Besoldungsdienstalter von 31 Jahren und sechs Monaten 61,6 €.
 (2) Steht dem Richter die Dienstalterszulage zu, gebührt keine Leistungsstrukturzulage.
 
 ## § 170a
@@ -2374,23 +2377,23 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 § 189. Die Bewerbungsgesuche und deren Auswertung sind vertraulich zu behandeln. Über sie ist gegen jedermann, dem gegenüber keine Verpflichtung zu einer amtlichen Mitteilung besteht, Stillschweigen zu beobachten. Nicht untersagt ist jedoch die Bekanntgabe der Namen und einer Reihung der Bewerber.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR40179165","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 190","id":"NOR40189238","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
 
 **Gehalt des Staatsanwaltes**
 § 190. (1) Das Gehalt der Staatsanwältin oder des Staatsanwalts wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
-| in der Gehaltsstufe | in der Gehaltsgruppe |
-| St 1 | St 2 | St 3 |
-| Euro |
-| 1 | 3 938,5 | -- | -- |
-| 2 | 4 278,9 | -- | -- |
-| 3 | 4 792,5 | -- | -- |
-| 4 | 5 285,8 | 5 837,9 | -- |
-| 5 | 5 781,2 | 6 208,7 | 7 815,3 |
-| 6 | 6 244,1 | 6 801,3 | 8 247,8 |
-| 7 | 6 627,0 | 7 393,9 | 8 939,7 |
-| 8 | 6 943,1 | 7 957,1 | 9 895,0 |
-| 9 | 7 054,5 | 8 161,7 | 10 314,4 |
-Ein festes Gehalt gebührt der Leiterin oder dem Leiter der Generalprokuratur im Ausmaß von 11 599,9 €.
+| in der | in der Gehaltsgruppe |
+| Gehalts- | St 1 | St 2 | St 3 |
+| stufe | Euro |
+| 1 | 3 989,7 | -- | -- |
+| 2 | 4 334,5 | -- | -- |
+| 3 | 4 854,8 | -- | -- |
+| 4 | 5 354,5 | 5 913,8 | -- |
+| 5 | 5 856,4 | 6 289,4 | 7 916,9 |
+| 6 | 6 325,3 | 6 889,7 | 8 355,0 |
+| 7 | 6 713,2 | 7 490,0 | 9 055,9 |
+| 8 | 7 033,4 | 8 060,5 | 10 023,6 |
+| 9 | 7 146,2 | 8 267,8 | 10 448,5 |
+Ein festes Gehalt gebührt der Leiterin oder dem Leiter der Generalprokuratur im Ausmaß von 11 750,7 €.
 (2) Es haben Anspruch auf ein Gehalt der
 - 1. Gehaltsgruppe St 1:
   - a) Staatsanwälte für den Sprengel der Oberstaatsanwaltschaft (Sprengelstaatsanwälte),
@@ -2414,30 +2417,30 @@ Ein festes Gehalt gebührt der Leiterin oder dem Leiter der Generalprokuratur im
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 65/2015)
 (7) Als monatliches Gehalt gebühren abweichend von der Tabelle in Abs. 1
 - 1. der Leiterin oder dem Leiter der Oberstaatsanwaltschaft
-- a) bis zu einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 9 199,1 €
-- b) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 10 314,4 €
+- a) bis zu einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 9 318,7 €
+- b) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 10 448,5 €
 - 2. der Ersten Stellvertreterin oder dem Ersten Stellvertreter der Leiterin oder des Leiters der Oberstaatsanwaltschaft
-- a) bis zu einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 7 617,8 €
-- b) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 8 161,7 €
+- a) bis zu einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 7 716,8 €
+- b) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 8 267,8 €
 - 3. der Leiterin oder dem Leiter der Staatsanwaltschaft
-- a) bis zu einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 7 617,8 €
-- b) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 8 161,7 €.
+- a) bis zu einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 7 716,8 €
+- b) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 8 267,8 €.
 
 ## § 192
-<!-- {"label":"§ 192","id":"NOR40179166","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 192","id":"NOR40189239","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
 
 **Dienstzulage**
 § 192. Eine ruhegenussfähige Dienstzulage gebührt folgenden Staatsanwälten in folgendem Ausmaß:
-| 1. | Leiter einer staatsanwaltschaftlichen Gruppe (Gruppenleiter) ....................... | 270,5 €, |
-| 2. | Erster Stellvertreter des Leiters einer Staatsanwaltschaft ............................... | 340,4 €, |
-| 3. | Leiter einer Staatsanwaltschaft, der nicht unter Z 4 oder 5 angeführt ist, ...... | 710,1 €, |
+| 1. | Leiter einer staatsanwaltschaftlichen Gruppe (Gruppenleiter) ....................... | 274,0 €, |
+| 2. | Erster Stellvertreter des Leiters einer Staatsanwaltschaft ............................... | 344,8 €, |
+| 3. | Leiter einer Staatsanwaltschaft, der nicht unter Z 4 oder 5 angeführt ist, ...... | 719,3 €, |
 | 4. | a) Leiter einer Staatsanwaltschaft am Sitz eines Oberlandesgerichtes, soweit er nicht unter Z 5 angeführt ist, |
 | b) Leiter der Staatsanwaltschaft Klagenfurt, |
-| c) Leiter der Staatsanwaltschaft Salzburg ....................................................... | 940,1 €, |
-| 5. | Leiter der Staatsanwaltschaft Wien ................................................................ | 1 170,0 €, |
-| 6. | Erster Stellvertreter des Leiters einer Oberstaatsanwaltschaft ....................... | 860,0 €, |
-| 7. | Leiter einer Oberstaatsanwaltschaft ............................................................... | 110,4 €, |
-| 8. | Erster Stellvertreter des Leiters der Generalprokuratur .................................. | 311,0 €. |
+| c) Leiter der Staatsanwaltschaft Salzburg ....................................................... | 952,3 €, |
+| 5. | Leiter der Staatsanwaltschaft Wien ................................................................ | 1 185,2 €, |
+| 6. | Erster Stellvertreter des Leiters einer Oberstaatsanwaltschaft ....................... | 871,2 €, |
+| 7. | Leiter einer Oberstaatsanwaltschaft ............................................................... | 111,8 €, |
+| 8. | Erster Stellvertreter des Leiters der Generalprokuratur .................................. | 315,0 €. |
 
 ## § 193
 <!-- {"label":"§ 193","id":"NOR40093764","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
@@ -2470,7 +2473,7 @@ Ein festes Gehalt gebührt der Leiterin oder dem Leiter der Generalprokuratur im
 (4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
 
 ## § 197
-<!-- {"label":"§ 197","id":"NOR40179168","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 197","id":"NOR40189240","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
 
 **Planstellen für Staatsanwälte der Gehaltsgruppen I bis III**
 § 197. (1) Für die in den Gehaltsgruppen I bis III ernannten Staatsanwälte sind folgende Planstellen vorgesehen:
@@ -2490,26 +2493,26 @@ Ein festes Gehalt gebührt der Leiterin oder dem Leiter der Generalprokuratur im
 | Erster Stellvertreter des Leiters der Generalprokuratur |
 (2) Das Gehalt der Staatsanwälte der Gehaltsgruppen I bis III wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt.
 Es beträgt:
-| in der Gehaltsstufe | in der Gehaltsgruppe |
-| I | II | III |
-| Euro |
-| 1 | 2 568,0 | -- | -- |
-| 2 | 2 633,8 | -- | -- |
-| 3 | 2 896,2 | -- | -- |
-| 4 | 3 159,5 | -- | -- |
-| 5 | 3 422,9 | -- | -- |
-| 6 | 3 689,3 | -- | -- |
-| 7 | 3 953,7 | -- | -- |
-| 8 | 4 197,9 | 4 551,4 | -- |
-| 9 | 4 391,4 | 4 617,3 | 4 877,6 |
-| 10 | 4 642,6 | 4 881,6 | 4 943,4 |
-| 11 | 4 895,8 | 5 148,1 | 5 275,7 |
-| 12 | 5 148,1 | 5 412,5 | 5 873,4 |
-| 13 | 5 400,3 | 5 678,9 | 6 536,9 |
-| 14 | 5 656,6 | 6 010,1 | 6 802,3 |
-| 15 | 5 921,0 | 6 540,9 | 7 067,7 |
-| 16 | 6 187,4 | 7 004,9 | 7 332,1 |
-| 17 | 6 386,0 | 7 204,5 | 7 532,7 |
+| in der | in der Gehaltsgruppe |
+| Gehalts- | I | II | III |
+| stufe | Euro |
+| 1 | 2 601,4 | -- | -- |
+| 2 | 2 668,0 | -- | -- |
+| 3 | 2 933,9 | -- | -- |
+| 4 | 3 200,6 | -- | -- |
+| 5 | 3 467,4 | -- | -- |
+| 6 | 3 737,3 | -- | -- |
+| 7 | 4 005,1 | -- | -- |
+| 8 | 4 252,5 | 4 610,6 | -- |
+| 9 | 4 448,5 | 4 677,3 | 4 941,0 |
+| 10 | 4 703,0 | 4 945,1 | 5 007,7 |
+| 11 | 4 959,4 | 5 215,0 | 5 344,3 |
+| 12 | 5 215,0 | 5 482,9 | 5 949,8 |
+| 13 | 5 470,5 | 5 752,7 | 6 621,9 |
+| 14 | 5 730,1 | 6 088,2 | 6 890,7 |
+| 15 | 5 998,0 | 6 625,9 | 7 159,6 |
+| 16 | 6 267,8 | 7 096,0 | 7 427,4 |
+| 17 | 6 469,0 | 7 298,2 | 7 630,6 |
 (3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach dem für die Vorrückung in höhere Bezüge maßgebenden Besoldungsdienstalter.
 (4) Durch die Ernennung eines Staatsanwalts zum Staatsanwalt einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs. 5 oder 6 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
 (5) Abweichend vom Abs. 4 gebührt dem Staatsanwalt, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe II nach Maßgabe der gemäß Abs. 3 für die Vorrückung ermittelten Dienstzeit, in der Gehaltsgruppe III nach Maßgabe des § 8 Abs. 2 GehG zwei Jahre nach der Ernennung. Bei späterer Ernennung auf eine Planstelle der Gehaltsgruppe I oder II gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs. 3 ergeben.
@@ -2518,13 +2521,13 @@ Es beträgt:
 (8) Dem Leiter der Oberstaatsanwaltschaft gebührt eine ruhegenussfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe III.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR40179167","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 198","id":"NOR40189241","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
 
 **Dienstalterszulage der Staatsanwältinnen und Staatsanwälte der Gehaltsgruppen I bis III**
 § 198. Der Staatsanwältin oder dem Staatsanwalt der Gehaltsgruppe I, II oder III gebührt nach zwei Jahren, die sie oder er in der jeweils höchsten Gehaltsstufe verbracht hat, eine ruhegenussfähige Dienstalterszulage („kleine Daz“). Die Dienstalterszulage erhöht sich nach vier in der jeweils höchsten Gehaltsstufe verbrachten Jahren („große Daz“). Die §§ 8 und 10 sind auf diese Zeiten anzuwenden. Die Dienstalterszulage beträgt:
 | Zulage | Euro |
-| kleine Daz | 102,3 |
-| große Daz | 410,3 |
+| kleine Daz | 103,6 |
+| große Daz | 415,6 |
 
 ## § 199
 <!-- {"label":"§ 199","id":"NOR40168564","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
@@ -2548,23 +2551,23 @@ Es beträgt:
 | 4. Leiter einer Oberstaatsanwaltschaft | 28,24 |
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40179172","since":"2016-01-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 200","id":"NOR40189242","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
 
 **Leistungsstrukturzulage für bestimmte Staatsanwälte der Gehaltsgruppen I und II**
 § 200. (1) Eine Leistungsstrukturzulage gebührt in folgendem Ausmaß:
 - 1. den Staatsanwältinnen und Staatsanwälten der Gehaltsgruppe I
-- a) ab einem Besoldungsdienstalter von 19 Jahren und sechs Monaten 125,6 €,
-- b) ab einem Besoldungsdienstalter von 21 Jahren und sechs Monaten 115,5 €,
-- c) ab einem Besoldungsdienstalter von 23 Jahren und sechs Monaten 105,4 €,
-- d) ab einem Besoldungsdienstalter von 25 Jahren und sechs Monaten 96,2 €,
-- e) ab einem Besoldungsdienstalter von 27 Jahren und sechs Monaten 86,1 €,
-- f) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 75,0 €,
-- g) ab einem Besoldungsdienstalter von 31 Jahren und sechs Monaten 65,8 €,
+- a) ab einem Besoldungsdienstalter von 19 Jahren und sechs Monaten 127,2 €,
+- b) ab einem Besoldungsdienstalter von 21 Jahren und sechs Monaten 117,0 €,
+- c) ab einem Besoldungsdienstalter von 23 Jahren und sechs Monaten 106,8 €,
+- d) ab einem Besoldungsdienstalter von 25 Jahren und sechs Monaten 97,5 €,
+- e) ab einem Besoldungsdienstalter von 27 Jahren und sechs Monaten 87,2 €,
+- f) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 76,0 €,
+- g) ab einem Besoldungsdienstalter von 31 Jahren und sechs Monaten 66,7 €,
 - 2. den Staatsanwältinnen und Staatsanwälten der Gehaltsgruppe II
-- a) ab einem Besoldungsdienstalter von 25 Jahren und sechs Monaten 90,2 €,
-- b) ab einem Besoldungsdienstalter von 27 Jahren und sechs Monaten 81,0 €,
-- c) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 70,9 €,
-- d) ab einem Besoldungsdienstalter von 31 Jahren und sechs Monaten 60,8 €.
+- a) ab einem Besoldungsdienstalter von 25 Jahren und sechs Monaten 91,4 €,
+- b) ab einem Besoldungsdienstalter von 27 Jahren und sechs Monaten 82,1 €,
+- c) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 71,8 €,
+- d) ab einem Besoldungsdienstalter von 31 Jahren und sechs Monaten 61,6 €.
 (2) Steht dem Staatsanwalt die Dienstalterszulage zu, gebührt keine Leistungsstrukturzulage.
 
 ## § 201
