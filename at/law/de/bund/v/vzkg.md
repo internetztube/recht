@@ -211,7 +211,7 @@ language_status: "official"
 § 22. Ein Verbraucher mit rechtmäßigem Aufenthalt in der Europäischen Union, der ein Zahlungskonto oder den Zugang zu einem solchen Konto in Österreich beantragt, darf vom Kreditinstitut nicht wegen seiner Staatsangehörigkeit, seines Wohnsitzes, Geschlechts, Alters, seiner Rasse, Hautfarbe, ethnischen oder sozialen Herkunft, genetischen Merkmale, der Sprache, der Religion oder der Weltanschauung, der politischen oder sonstigen Anschauung, der Zugehörigkeit zu einer nationalen Minderheit, des Vermögens, der Geburt, einer Behinderung oder der sexuellen Ausrichtung diskriminiert werden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40181599","since":"2016-09-18"} -->
+<!-- {"label":"§ 23","id":"NOR40189949","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Recht auf Zugang zu einem Zahlungskonto mit grundlegenden Funktionen**
 § 23. (1) Jeder Verbraucher mit rechtmäßigem Aufenthalt in der Europäischen Union hat unabhängig von seinem Wohnort das Recht, ein Zahlungskonto mit grundlegenden Funktionen bei einem in Österreich ansässigen Kreditinstitut zu eröffnen und zu nutzen.
@@ -219,16 +219,16 @@ language_status: "official"
 (3) Der Zugang zu einem Zahlungskonto mit grundlegenden Funktionen darf nicht vom Erwerb zusätzlicher Dienste oder von Geschäftsanteilen an dem Kreditinstitut abhängig gemacht werden, es sei denn, der Erwerb von Geschäftsanteilen wird von allen Kunden des Kreditinstituts verlangt.
 (4) Ein Kreditinstitut, das in Österreich Verbrauchern im Rahmen seiner Konzession Zahlungskonten im Sinne des § 3 Abs. 1 anbietet, darf den Antrag eines gemäß Abs. 1 oder 2 berechtigten Verbrauchers auf Eröffnung eines Zahlungskontos mit grundlegenden Funktionen nur dann ablehnen, wenn einer der in § 24 Abs. 1 angeführten Gründe vorliegt.
 (5) Ein Kreditinstitut, das die in Abs. 4 angeführten Voraussetzungen erfüllt, hat unverzüglich und spätestens zehn Geschäftstage, nachdem der vollständige Antrag des Verbrauchers eingegangen ist, das Zahlungskonto mit grundlegenden Funktionen zu eröffnen oder den Antrag abzulehnen.
-(6) Steht einem Verbraucher bei Abschluss eines Rahmenvertrags über ein Zahlungskonto mit grundlegenden Funktionen kein anderer amtlicher Lichtbildausweis zur Verfügung, der den Vorgaben des § 40 Abs. 1 dritter Satz Bankwesengesetz – BWG, BGBl. Nr. 532/1993, entspricht, hat das Kreditinstitut bei der Erfüllung seiner Sorgfaltspflichten zur Bekämpfung von Geldwäscherei und Terrorismusfinanzierung
+(6) Steht einem Verbraucher bei Abschluss eines Rahmenvertrags über ein Zahlungskonto mit grundlegenden Funktionen kein anderer amtlicher Lichtbildausweis zur Verfügung, der den Vorgaben des § 6 Abs. 2 des Finanzmarkt-Geldwäschegesetzes – FM-GwG, BGBl. I Nr. 118/2016, entspricht, hat das Kreditinstitut bei der Erfüllung seiner Sorgfaltspflichten zur Bekämpfung von Geldwäscherei und Terrorismusfinanzierung
 - 1. die Identität eines Asylwerbers anhand einer gemäß den §§ 50 und 51 AsylG 2005 ausgestellten Verfahrenskarte oder Aufenthaltsberechtigungskarte festzustellen;
 - 2. die Identität eines Verbrauchers ohne Aufenthaltsrecht, der aus rechtlichen oder tatsächlichen Gründen nicht abschiebbar ist, anhand einer gemäß § 46a Abs. 4 des Fremdenpolizeigesetzes 2005 – FPG, BGBl. I Nr. 100/2005, ausgestellten Karte für Geduldete festzustellen.
 (7) Die Bestimmungen dieses Hauptstücks berühren nicht die Pflichten des Kreditinstituts
-- 1. nach den §§ 40 bis 41 BWG zur Bekämpfung von Geldwäscherei und Terrorismusfinanzierung,
+- 1. nach den Bestimmungen des FM-GwG,
 - 2. aufgrund von Maßnahmen des Rats oder der Österreichischen Nationalbank nach den §§ 3 und 4 des Devisengesetzes 2004, BGBl. I Nr. 123/2003, durch die der Kapital- und Zahlungsverkehr mit dem Ausland beschränkt wird, und
 - 3. aufgrund völkerrechtlich verpflichtender Sanktionsmaßnahmen der Vereinten Nationen oder der Europäischen Union gemäß § 1 des Sanktionengesetzes 2010 – SanktG, BGBl. I Nr. 36/2010.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40181600","since":"2016-09-18"} -->
+<!-- {"label":"§ 24","id":"NOR40189950","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Ablehnungsgründe**
 § 24. (1) Das Kreditinstitut kann den Antrag auf ein Zahlungskonto mit grundlegenden Funktionen ablehnen, wenn
@@ -236,7 +236,7 @@ language_status: "official"
 - 2. gegen den Verbraucher wegen einer strafbaren vorsätzlichen Handlung zum Nachteil des Kreditinstituts oder eines seiner Mitarbeiter ein Strafverfahren anhängig ist, in dem Anklage gemäß § 210 Abs. 1 Strafprozessordnung 1975 – StPO, BGBl. Nr. 631/1975, erhoben wurde, oder der Verbraucher wegen einer solchen Tat verurteilt worden ist und die Verurteilung noch nicht getilgt ist.
 (2) Das Kreditinstitut darf vor der Eröffnung eines Zahlungskontos mit grundlegenden Funktionen nachprüfen, ob der Verbraucher bereits Inhaber eines Zahlungskontos bei einem in Österreich ansässigen Kreditinstitut ist, das dem Verbraucher die Nutzung der in § 25 Abs. 1 genannten Dienste ermöglicht. Zu diesem Zweck darf das Kreditinstitut verlangen, dass der Verbraucher eine ehrenwörtliche Erklärung unterschreibt, nicht Inhaber eines solchen Kontos zu sein.
 (3) Lehnt das Kreditinstitut den Antrag des Verbrauchers auf ein Zahlungskonto mit grundlegenden Funktionen ab, hat es den Verbraucher unmittelbar nach seiner Entscheidung schriftlich und unentgeltlich über Folgendes zu informieren:
-- 1. über die Ablehnung und deren genaue Gründe, es sei denn, eine solche Mitteilung würde den Zielen der nationalen Sicherheit, der öffentlichen Ordnung oder den Bestimmung der §§ 40 bis 41 BWG über die Verhinderung der Geldwäsche und die Bekämpfung der Terrorismusfinanzierung zuwiderlaufen;
+- 1. über die Ablehnung und deren genaue Gründe, es sei denn, eine solche Mitteilung würde den Zielen der nationalen Sicherheit, der öffentlichen Ordnung oder den Bestimmungen des FM-GwG zuwiderlaufen;
 - 2. über die Möglichkeit, gemäß § 29 Abs. 3 Z 1 bei der FMA eine Beschwerde gegen die Ablehnung einzulegen oder seine Rechte bei der außergerichtlichen FIN-NET Schlichtungsstelle geltend zu machen, wobei dem Verbraucher die Kontaktdaten dieser Einrichtungen mitzuteilen sind.
 
 ## § 25
