@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländisches Kulturförderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12002483","since":"1981-03-14"} -->
+<!-- {"label":"§ 1","id":"LBG40018396","since":"2017-01-01","amended_by":"LGBl. Nr. 81/2016"} -->
 
 **§ 1**
 **Förderung der kulturellen Tätigkeit**
@@ -23,7 +23,7 @@ language_status: "official"
 (4) Die Kulturförderung der Gemeinden ist eine Angelegenheit ihres eigenen Wirkungsbereiches. Soweit die Bestimmungen dieses Gesetzes für die Förderung im örtlichen Bereich in Betracht kommen, sollen auch die Gemeinden eine angemessene Kulturförderung vornehmen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG12002484","since":"1981-03-14"} -->
+<!-- {"label":"§ 2","id":"LBG40018397","since":"2017-01-01","amended_by":"LGBl. Nr. 81/2016"} -->
 
 **§ 2**
 **Bereiche der Förderung**
@@ -50,7 +50,7 @@ Im Sinne des § 1 sind insbesondere zu fördern:
 - t) Wissenschaftliches Archiv- und Bibliothekswesen
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG12002485","since":"1981-03-14"} -->
+<!-- {"label":"§ 3","id":"LBG40018398","since":"2017-01-01","amended_by":"LGBl. Nr. 81/2016"} -->
 
 **§ 3**
 **Arten der Förderung**
@@ -70,7 +70,7 @@ Im Sinne des § 1 sind insbesondere zu fördern:
 (3) Bei der Errichtung von baulichen Anlagen des Landes, die öffentlichen Zwecken dienen, ist ein angemessener Teil der Bausumme für die künstlerische Ausgestaltung zu verwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG12002486","since":"1981-03-14"} -->
+<!-- {"label":"§ 4","id":"LBG40018399","since":"2017-01-01","amended_by":"LGBl. Nr. 81/2016"} -->
 
 **§ 4**
 **Allgemeine Grundsätze der Förderung**
@@ -81,7 +81,7 @@ Im Sinne des § 1 sind insbesondere zu fördern:
 (5) Durch die Förderung der kulturellen Betätigung nach diesem Gesetz wird die Förderung der Kultur durch andere öffentliche Förderungsträger sowie die private Förderungstätigkeit nicht berührt. Eine Abstimmung der Förderungsmaßnahmen mit solchen anderer Förderungsträger ist aber anzustreben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG12002487","since":"1981-03-14"} -->
+<!-- {"label":"§ 5","id":"LBG40018400","since":"2017-01-01","amended_by":"LGBl. Nr. 81/2016"} -->
 
 **§ 5**
 **Kulturbeiräte**
@@ -95,7 +95,7 @@ Im Sinne des § 1 sind insbesondere zu fördern:
 (2) Den Kulturbeiräten gehören acht in den im Abs. 1 lit. a bis f genannten Bereichen tätige oder sonst fachlich befähigte Mitglieder an. Diese Mitglieder sind von der Landesregierung nach Anhörung der überregionalen Kultur- und Bildungsvereinigungen über Vorschlag des für die kulturellen Angelegenheiten zuständigen Mitgliedes der Landesregierung zu bestellen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG12002488","since":"1981-03-14"} -->
+<!-- {"label":"§ 6","id":"LBG40018401","since":"2017-01-01","amended_by":"LGBl. Nr. 81/2016"} -->
 
 **§ 6**
 **Amtsdauer, Geschäftsführung**
@@ -117,8 +117,15 @@ Der Verzicht ist dem Vorsitzenden schriftlich zu erklären. Er wird mit dem Einl
 (12) Die Geschäftsstelle der Kulturbeiräte ist die nach der Geschäftseinteilung des Amtes der Landesregierung für die Förderung der Kultur zuständige Abteilung.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12002489","since":"1981-03-14"} -->
+<!-- {"label":"§ 7","id":"LBG40018402","since":"2017-01-01","amended_by":"LGBl. Nr. 81/2016"} -->
 
 **§ 7**
 **Kulturberichte**
 Die Landesregierung hat jährlich einen Kulturbericht mit einer Darlegung der auf Grund dieses Gesetzes durchgeführten Förderungsmaßnahmen herauszugeben. Dieser Bericht ist den Abgeordneten zum Burgenländischen Landtag und den Kulturbeiräten zu übermitteln.
+
+## § 8
+<!-- {"label":"§ 8","id":"LBG40018403","since":"2017-01-01"} -->
+
+**§ 8**
+**Inkrafttreten**
+§ 1 Abs. 2, 2a und 4, §§ 2, 3 Abs. 1 und 2, § 4 Abs. 1, 2, 4, 5, 6, 7, 8 und 9, § 5 Abs. 1 und 2, § 6 Abs. 2, 4, 7, 8 und 11 und § 7 in der Fassung des Gesetzes LGBl. Nr. 81/2016 treten mit 1. Jänner 2017 in Kraft.
