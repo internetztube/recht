@@ -496,7 +496,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 2. zuzüglich der vom Versicherungsträger im Beitragsjahr im Durchschnitt der Monate der Erwerbstätigkeit vorgeschriebenen Beiträge zur Kranken-, Arbeitslosen- und Pensionsversicherung nach diesem oder einem anderen Bundesgesetz; letztere nur soweit sie als Betriebsausgaben im Sinne des § 4 Abs. 4 Z 1 lit. a EStG 1988 gelten;
 - 3. vermindert um die auf einen Sanierungsgewinn oder auf Veräußerungsgewinne nach den Vorschriften des EStG 1988 entfallenden Beträge im Durchschnitt der Monate der Erwerbstätigkeit; diese Minderung tritt jedoch nur dann ein, wenn der Versicherte es beantragt und bezüglich der Berücksichtigung von Veräußerungsgewinnen überdies nur soweit, als der auf derartige Gewinne entfallende Betrag dem Sachanlagevermögen eines Betriebes des Versicherten oder einer Gesellschaft mit beschränkter Haftung, an der der Versicherte mit mehr als 25% beteiligt ist, zugeführt worden ist; diese Minderung ist bei der Feststellung der Ausnahme von der Pflichtversicherung gemäß § 4 Abs. 1 Z 5 nicht zu berücksichtigen; ein Antrag auf Minderung ist binnen einem Jahr ab dem Zeitpunkt des Eintritts der Fälligkeit des ersten Teilbetrags (§ 35 Abs. 3) der endgültigen Beiträge für jenen Zeitraum, für den eine Verminderung um den Veräußerungsgewinn oder Sanierungsgewinn begehrt wird, zu stellen.
 (3) Hat der Pflichtversicherte Einkünfte aus mehreren die Pflichtversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeiten, so ist die Summe der Einkünfte aus diesen Erwerbstätigkeiten für die Ermittlung der Beitragsgrundlage heranzuziehen.
-(4) Die Beitragsgrundlage nach Abs. 2 beträgt für jeden Beitragsmonat mindestens den für das jeweilige Beitragsjahr geltenden Betrag nach § 5 Abs. 2 Z 2 ASVG (Mindestbeitragsgrundlage).
+(4) Die Beitragsgrundlage nach Abs. 2 beträgt für jeden Beitragsmonat mindestens den für das jeweilige Beitragsjahr geltenden Betrag nach § 5 Abs. 2 ASVG (Mindestbeitragsgrundlage).
 (Anm.: Abs. 4a aufgehoben durch BGBl. I Nr. 162/2015)
 (5) Die Beitragsgrundlage darf die Höchstbeitragsgrundlage nicht überschreiten. Höchstbeitragsgrundlage für den Beitragsmonat ist der gemäß § 48 jeweils festgesetzte Betrag.
 (6) Die endgültige Beitragsgrundlage tritt an die Stelle der vorläufigen Beitragsgrundlage, sobald die hiefür notwendigen Nachweise vorliegen.
@@ -572,6 +572,7 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 (4) Beginnt in den Fällen der Fortführung des Betriebes durch die Witwe (den Witwer) die Berechtigung zur Fortführung der Erwerbstätigkeit des verstorbenen Ehegatten (der verstorbenen Ehegattin) oder das Gesellschaftsverhältnis der Witwe (des Witwers) bereits im Monat des Ablebens des Ehegatten (der Ehegattin), so beginnt die Beitragspflicht in der Pensionsversicherung mit dem auf das Ableben des versicherten Ehegatten (der versicherten Ehegattin) folgenden Monatsersten, sofern für den verstorbenen Ehegatten (die verstorbene Ehegattin) im Monat des Ablebens Beitragspflicht bestanden hat. Dies gilt entsprechend für die Fälle des § 115 Abs. 4. Die Beitragspflicht in der Kranken- und Pensionsversicherung endet mit dem Ende der Pflichtversicherung gemäß § 7.
 (4a) Abs. 4 ist sinngemäß auch auf eingetragene PartnerInnen nach dem EPG anzuwenden.
 (5) Kommt der Pflichtversicherte seiner Auskunftspflicht gemäß § 22 nicht rechtzeitig nach, so hat er, solange er dieser Pflicht nicht nachkommt, einen von der Höchstbeitragsgrundlage (§ 25 Abs. 5) bemessenen Beitrag zu leisten. Bei nachträglicher Erfüllung der Auskunftspflicht ändert sich der Beitrag auf jenen Betrag, der bei ihrer rechtzeitigen Erfüllung anzuwenden gewesen wäre.
+(6) Abweichend von Abs. 2 ist für Personen, deren Alterspension sich wegen Aufschubes der Geltendmachung des Anspruches erhöht (§ 143a, § 5 Abs. 4 APG), für jeden für diese Erhöhung zu berücksichtigenden Monat die Hälfte des auf die pflichtversicherte Person entfallenden Beitragsteiles aus Mitteln der Pensionsversicherung zu zahlen.
 
 ## § 27c
 <!-- {"label":"§ 27c","id":"NOR40110434","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
@@ -2522,64 +2523,44 @@ für 2019: 60,00 €)
 ## § 150
 <!-- {"label":"§ 150","id":"NOR40190641","since":"2017-01-01","amended_by":"BGBl. I Nr. 29/2017"} -->
 
-Richtsätze
+**Richtsätze**
 § 150. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
 - a) für Pensionsberechtigte aus eigener Pensionsversicherung,
   - aa) wenn sie mit dem Ehegatten (der Ehegattin) oder dem (der) eingetragenen PartnerIn im gemeinsamen Haushalt leben 1 120,00 € (Anm. 1),
-  - bb) wenn die Voraussetzungen nach aa) nicht zutreffen 726,00 € (Anm. 2),
+  - bb) wenn die Voraussetzungen nach sublit. aa nicht zutreffen und sublit. cc nicht anzuwenden ist 726,00 € (Anm. 2),
+  - cc) wenn die Voraussetzungen nach sublit. aa nicht zutreffen und die pensionsberechtigte Person mindestens 360 Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit erworben hat 1 000 € (Anm. 3),
 - b) für Pensionsberechtigte auf Witwen(Witwer)pension oder Pension nach § 137 726,00 € (Anm. 2),
 - c) für Pensionsberechtigte auf Waisenpension:
-  - aa) bis zur Vollendung des 24. Lebensjahres 274,76 € (Anm. 3),
-falls beide Elternteile verstorben sind 412,54 € (Anm. 4),
-  - bb) nach Vollendung des 24. Lebensjahres 488,24 € (Anm. 5),
+  - aa) bis zur Vollendung des 24. Lebensjahres 274,76 € (Anm. 4),
+falls beide Elternteile verstorben sind 412,54 € (Anm. 5),
+  - bb) nach Vollendung des 24. Lebensjahres 488,24 € (Anm. 6),
 falls beide Elternteile verstorben sind 726,00 € (Anm. 2).
-Der Richtsatz nach lit. a erhöht sich um 120,96 € (Anm. 6) für jedes Kind (§ 128), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
+Der Richtsatz nach lit. a erhöht sich um 120,96 € (Anm. 7) für jedes Kind (§ 128), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
 (2) An die Stelle der Richtsätze und der Richtsatzerhöhung gemäß Abs. 1 treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 51 mit dem Anpassungsfaktor (§ 47) vervielfachten Beträge. Ist die Erhöhung auf Grund der Anpassung mit dem Anpassungsfaktor niedriger als die Erhöhung der Verbraucherpreise nach § 156a Abs. 2, so ist die Erhöhung der Richtsätze auf Grund der Erhöhung der Verbraucherpreise nach § 156a Abs. 2 vorzunehmen.
 (3) Hat eine Person Anspruch auf mehrere Pensionen aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz, so ist der höchste der in Betracht kommenden Richtsätze anzuwenden. In diesem Fall gebührt die Ausgleichszulage zu der Pension, zu der vor Anfall der weiteren Pension Anspruch auf Ausgleichszulage bestanden hat, sonst zur höheren Pension.
 (4) Haben beide Ehegatten oder eingetragene PartnerInnen Anspruch auf eine Pension aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz und leben sie im gemeinsamen Haushalt, so besteht der Anspruch auf Ausgleichszulage bei der Pension, bei der er früher entstanden ist.
 (Anm.: Abs. 5 aufgehoben durch Z 68 BGBl. Nr. 412/1996)
 (__________________
-Anm. 1: gemäß BGBl. II Nr. 450/2009 für 2010: 1 175,45 €
-gemäß BGBl. II Nr. 403/2010 für 2011: 1 189,56 €
-gemäß BGBl. II Nr. 398/2011 für 2012: 1 221,68 €
-gemäß BGBl. II Nr. 441/2012 für 2013: 1 255,89 €
-gemäß BGBl. II Nr. 434/2013 für 2014: 1 286,03 €
-gemäß BGBl. II Nr. 288/2014 für 2015: 1 307,89 €
-gemäß BGBl. II Nr. 417/2015 für 2016: 1 323,58 €
-Anm. 2: für 2010: 783,99 €
-für 2011: 793,40 €
-für 2012: 814,82 €
-für 2013: 837,63 €
-für 2014: 857,73 €
-für 2015: 872,31 €
-für 2016: 882,78 €
-Anm. 3: für 2010: 288,36 €
-für 2011: 291,82 €
-für 2012: 299,70 €
-für 2013: 308,09 €
-für 2014: 315,48 €
-für 2015: 320,84 €
-für 2016: 324,69 €
-Anm. 4: für 2010: 432,97 €
-für 2011: 438,17 €
-für 2012: 450,00 €
-für 2013: 462,60 €
-für 2014: 473,70 €
-für 2015: 481,75 €
-für 2016: 487,53 €
-Anm. 5: für 2010: 512,41 €
-für 2011: 518,56 €
-für 2012: 532,56 €
-für 2013: 547,47 €
-für 2014: 560,61 €
-für 2015: 570,14 €
-für 2016: 576,98 €
-Anm. 6: für 2011: 122,41 €
-für 2012: 125,72 €
-für 2013: 129,24 €
-für 2014: 132,34 €
-für 2015: 134,59 €
-für 2016: 136,21 €)
+Anm. 1: gemäß BGBl. II Nr. 391/2016 für 2017: 1 334,17 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 1 363,52 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 1 398,97 €
+Anm. 2: für 2017: 889,84 €
+für 2018: 909,42 €
+für 2019: 933,06 €
+Anm. 3: für 2018: 1 022,00 €
+für 2019: 1 048,57 €
+Anm. 4: für 2017: 327,29 €
+für 2018: 334,49 €
+für 2019: 343,19 €
+Anm. 5: für 2017: 491,43 €
+für 2018: 502,24 €
+für 2019: 515,30 €
+Anm. 6: für 2017: 581,60 €
+für 2018: 594,40 €
+für 2019: 609,85 €
+Anm. 7: für 2017: 137,30 €
+für 2018: 140,32 €
+für 2019: 143,97 €)
 
 ## § 151
 <!-- {"label":"§ 151","id":"NOR40114555","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
