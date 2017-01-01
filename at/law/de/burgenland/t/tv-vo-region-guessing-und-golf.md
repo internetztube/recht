@@ -13,10 +13,10 @@ language_status: "official"
 # TV-VO Region Güssing und Golf- und Thermenregion Stegersbach
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40017607","since":"2016-01-01"} -->
+<!-- {"label":"§ 1","id":"LBG40018526","since":"2017-01-01","amended_by":"LGBl. Nr. 88/2016"} -->
 
 **§ 1**
-(1) Für die Gemeinden Bildein, Eberau, Gerersdorf-Sulz, Großmürbisch, Güssing, Güttenbach, Heiligenbrunn, Inzenhof, Kleinmürbisch, Kukmirn, Moschendorf, Neustift bei Güssing, Rauchwart, Rohr im Burgenland, Sankt Michael im Burgenland, Strem, Tobaj und Tschanigraben wird ein Tourismusverband errichtet.
+(1) Für die Gemeinden Bildein, Eberau, Gerersdorf-Sulz, Großmürbisch, Güssing, Güttenbach, Heiligenbrunn, Heugraben, Inzenhof, Kleinmürbisch, Kukmirn, Moschendorf, Neustift bei Güssing, Rauchwart, Rohr im Burgenland, Sankt Michael im Burgenland, Strem, Tobaj und Tschanigraben wird ein Tourismusverband errichtet.
 (2) Der Tourismusverband führt die Bezeichnung „Tourismusverband Region Güssing“. Er hat seinen Sitz in Güssing.
 
 ## § 2
@@ -39,7 +39,8 @@ Die örtlichen Tourismusverbände in den Gemeinden Bildein, Bocksdorf, Burgauber
 Der Regionalverband Güssing wird aufgelöst.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40017611","since":"2016-01-01"} -->
+<!-- {"label":"§ 5","id":"LBG40018527","since":"2017-01-01","amended_by":"LGBl. Nr. 88/2016"} -->
 
 **§ 5**
-Diese Verordnung tritt mit 1. Jänner 2016 in Kraft.
+(1) Diese Verordnung tritt mit 1. Jänner 2016 in Kraft.
+(2) § 1 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 88/2016 tritt mit 1. Jänner 2017 in Kraft.
