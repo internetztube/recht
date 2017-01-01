@@ -3342,7 +3342,7 @@ An die Stelle dieser Zuzahlungsbeträge treten ab 1. Jänner eines jeden Jahres,
 - c) Zeiten, während deren die Versicherte nach den §§ 14a, 14b, 14c, oder 14d AVRAG oder einer gleichartigen Regelung zum Zwecke der Sterbebegleitung eines (einer) nahen Verwandten, der Begleitung eines schwersterkrankten Kindes oder der Pflege eines/einer nahen Angehörigen (Pflegekarenz) nicht das volle oder kein Arbeitsentgelt bezogen hat,
 so bleiben diese Zeiten bei der Ermittlung des durchschnittlichen Arbeitsverdienstes außer Betracht. Liegen in dem maßgebenden Zeitraum nur Zeiten der in lit. a, b oder c bezeichneten Art vor, so verlängert sich der maßgebende Zeitraum um diese Zeiten; diese Zeiten bleiben bei der Berechnung des durchschnittlichen Arbeitsverdienstes außer Betracht. In den Fällen des § 122 Abs. 3 erster Satz sind, wenn dies für die Versicherte günstiger ist, für die Ermittlung der Höhe des Wochengeldes nicht die letzten 13 Wochen bzw. drei Kalendermonate vor dem Eintritt des Versicherungsfalles der Mutterschaft heranzuziehen, sondern die letzten 13 Wochen bzw. drei Kalendermonate vor dem Ende der Pflichtversicherung oder vor dem Ende des Dienstverhältnisses.
 (3a) Abweichend von Abs. 3 gebührt das Wochengeld
-- 1. den nach § 19a Abs. 6 als Pflichtversicherte geltenden Selbstversicherten in der Höhe von 8,91 € täglich;
+- 1. den nach § 19a Abs. 6 als Pflichtversicherte geltenden Selbstversicherten in der Höhe von 6,83 € (Anm. 1) täglich;
 - 2. den Bezieherinnen von pauschalem Kinderbetreuungsgeld in der Höhe des um 80% erhöhten pauschalen Kinderbetreuungsgeldes. Berechnungsgrundlage ist der im § 3 Abs. 1 KBGG genannte Betrag;
 - 3. den Bezieherinnen von Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens (§ 24a Abs. 1 KBGG) in der Höhe des jeweiligen um 25% erhöhten Kinderbetreuungsgeldes als Ersatz des Erwerbseinkommens.
 An die Stelle des in der Z 1 genannten Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag.
@@ -3351,6 +3351,8 @@ An die Stelle des in der Z 1 genannten Betrages tritt ab 1. Jänner eines jeden 
 - 1. Pflichtversicherte, die nach § 138 Abs. 2 lit. a bis e und h vom Anspruch auf Krankengeld ausgeschlossen sind,
 - 2. Selbstversicherte (§ 16),
 - 3. Teilversicherte nach § 8 Abs. 1 Z 1 lit. f außer jene, die aufgrund der dem Kinderbetreuungsgeld-Bezug zugrundeliegenden Entbindung Anspruch auf Wochengeld hatten oder deren Kinderbetreuungsgeld-Bezug eine Inpflegenahme oder Adoption zu Grunde liegt und denen Wochengeld gebührt hätte, wenn an Stelle der Inpflegenahme oder Adoption eine Entbindung stattgefunden hätte.
+(_________________
+Anm. 1: gemäß BGBl. II Nr. 391/2016 für 2017: 8,98 €)
 
 ## § 165
 <!-- {"label":"§ 165","id":"NOR12093652","since":"1968-01-01","amended_by":"BGBl. Nr. 6/1968"} -->
