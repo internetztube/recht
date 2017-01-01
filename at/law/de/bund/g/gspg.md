@@ -81,7 +81,7 @@ Dabei darf ein höchstzulässiges Verhältnis von einem Glücksspielautomat pro 
 (3) Spielsuchtvorbeugende Maßnahmen bei Landesausspielungen mit Glücksspielautomaten bestehen aus Spielerschutz begleitenden Rahmenbedingungen und einem spielerschutzorientierten Spielverlauf.
 (4) Als Spielerschutz begleitende Rahmenbedingungen nach Abs. 3 sind zumindest verpflichtend vorzusehen
 - a) für Automatensalons:
-  - 1. die Einrichtung eines Zutrittssystems, das sicherstellt, dass jeder Besuch des Automatensalons nur volljährigen Personen gestattet ist, die ihre Identität durch Vorlage eines amtlichen Lichtbildausweises nachgewiesen haben, der den Anforderungen des § 40 Abs. 1 BWG entspricht, wobei der Bewilligungsinhaber die Identität des Besuchers und die Daten des amtlichen Lichtbildausweises, mit dem diese Identität nachgewiesen wurde, festzuhalten und diese Aufzeichnungen mindestens fünf Jahre aufzubewahren hat;
+- 1. die Einrichtung eines Zutrittssystems, das sicherstellt, dass jeder Besuch des Automatensalons nur Personen gestattet ist, die das achtzehnte Lebensjahr vollendet haben;
   - 2. die Vorlage eines Konzepts über die Schulung der Mitarbeiter im Umgang mit Spielsucht und über die Zusammenarbeit mit einer oder mehreren Spielerschutzeinrichtung(en);
   - 3. die Einrichtung eines Warnsystems mit abgestuften Spielerschutzmaßnahmen von der Spielerinformation bis zur Spielersperre abhängig vom Ausmaß der Besuche des Spielteilnehmers in den Automatensalons eines Bewilligungsinhabers;
   - 4. die Anzeige der mathematisch ermittelten Gewinnausschüttungsquote des jeweiligen Spielprogramms bei der gewählten Einsatzgröße am Glücksspielautomat, wobei diese ausgehend von einer unendlichen Serie an Einzelspielen in einer Bandbreite von 85 bis 95 vH liegen muss und nur nach vorheriger Bekanntgabe an die zuständige Landesbehörde geändert werden darf; werden dem Spielteilnehmer in einem Spielprogramm verschiedene Gewinnchancen zur Auswahl angeboten, so darf keine dieser Gewinnchancen für sich alleine betrachtet, ausgehend von einer unendlichen Serie an Einzelspielen, über 95 vH liegen;
@@ -114,9 +114,7 @@ Dabei darf ein höchstzulässiges Verhältnis von einem Glücksspielautomat pro 
   - 5. eine Einsatz- oder Gewinnsteigerung oder Vervielfachung über den Höchsteinsatz nach Z 1 oder Höchstgewinn nach Z 2 mit vor oder nach dem Spiel oder während des Spieles durchgeführter Begleitspiele nicht möglich ist;
   - 6. keine Jackpots ausgespielt werden und
   - 7. das Spielen auf Glücksspielautomaten in Einzelaufstellung nur höchstens für drei Stunden je Spielteilnehmer innerhalb von 24 Stunden möglich ist (höchstzulässige Tagesspieldauer).
-(6) Als Maßnahmen zur Geldwäschevorbeugung sind zumindest
-- a) in Fällen von Automatensalons die sinngemäße Einhaltung der Bestimmungen der § 25 Abs. 4 bis 8 sowie § 25a vorzusehen;
-- b) in Fällen der Einzelaufstellung die sinngemäße Einhaltung der Bestimmungen der § 25 Abs. 6 bis 8 sowie § 25a vorzusehen.
+(6) Als Maßnahmen zur Vorbeugung gegen Geldwäscherei und Terrorismusfinanzierung sind in Fällen von Automatensalons und in Fällen der Einzelaufstellung zumindest die sinngemäße Einhaltung der Bestimmungen des § 31c Abs. 1, 2 und 4 sowie die Aufsicht nach einem risikobasierten Ansatz im Sinne der Bestimmungen des § 25 Abs. 2 FM-GwG vorzusehen.
 (7) Als Aufsicht sichernde Maßnahmen sind zumindest vorzusehen
 - 1. eine über einen Zentralcomputer vernetzt durchgeführte Abrechnung von Glücksspielautomaten und die Sicherstellung der verpflichtenden elektronischen Anbindung an die Bundesrechenzentrum GmbH gemäß § 2 Abs. 3;
 - 2. dass in Automatensalons und an Standorten mit Einzelaufstellung keine anderen Glücksspiele als solche des Bewilligungsinhabers im Sinne dieser Bestimmung angeboten werden dürfen;
@@ -333,6 +331,12 @@ Bei der Vergabe ist insbesondere auf die für einen befriedigenden Vertrieb erfo
 (4) Der geprüfte Jahresabschluß, Lagebericht, Konzernabschluß und Konzernlagebericht sowie der Prüfungsbericht über den Jahresabschluß, Lagebericht, Konzernabschluß und Konzernlagebericht sind vom Konzessionär längstens innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres dem Bundesminister für Finanzen vorzulegen.
 (5) Der Konzessionär hat den öffentlichen Notar nach § 16 Abs. 10 und 11 spätestens zwei Monate vor Ablauf eines Kalenderjahres nach vorheriger Anzeige der beabsichtigten Bestellung an den Bundesminister für Finanzen für das folgende Kalenderjahr zu bestellen. Der bestellte öffentliche Notar hat dem Bundesminister für Finanzen bis spätestens zwei Monate nach Ablauf des Kalenderjahres, für das er bestellt wurde, über die Ergebnisse seiner Überprüfungen zu berichten. Der Bundesminister für Finanzen kann die Bestellung nach dem ersten Satz untersagen, wenn eine ordnungsgemäße Aufsicht und Überwachung durch den zur Bestellung vorgesehenen öffentlichen Notar nicht gewährleistet erscheint.
 (6) Der Bundesminister für Finanzen kann im Rahmen seines Aufsichtsrechtes Bescheide erlassen.
+(7) Der Bundesminister für Finanzen hat bei der Aufsicht nach Abs. 1 zur Verhinderung der Geldwäscherei und Terrorismusfinanzierung die Bestimmungen der §§ 18 und 25 Abs. 2, 5 und 6 sowie §§ 26 und 27 FM-GwG sinngemäß anzuwenden.
+(8) Der Bundesminister für Finanzen hat bei der Ausübung seiner Aufgaben und Aufsichtsbefugnisse gemäß diesem Bundesgesetz nach einem risikobasierten Ansatz vorzugehen. Er hat
+- 1. die im Inland bestehenden Risiken der Geldwäscherei und Terrorismusfinanzierung zu analysieren und zu bewerten,
+- 2. sich hinsichtlich der Häufigkeit und Intensität von Prüfungen vor Ort und außerhalb der Räumlichkeiten des Konzessionärs an dessen Risikoprofil und den im Inland vorhandenen Risiken von Geldwäscherei und Terrorismusfinanzierung zu orientieren,
+- 3. das Risikoprofil des Konzessionärs im Hinblick auf Geldwäscherei und Terrorismusfinanzierung, einschließlich der Risiken der Nichteinhaltung einschlägiger Vorschriften, in regelmäßigen Abständen und bei Eintritt wichtiger Ereignisse oder Entwicklungen in der Geschäftsleitung und Geschäftstätigkeit des Konzessionärs neu zu bewerten und
+- 4. den Ermessensspielräumen, die dem Konzessionär zustehen, Rechnung zu tragen und die Risikobewertungen, die diesem Ermessensspielraum zugrunde liegen, sowie die Eignung und Umsetzung der internen Strategien, Kontrollen und Verfahren des Konzessionärs in angemessener Weise überprüfen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40189744","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
@@ -468,6 +472,12 @@ Dieser Absatz regelt abschließend alle Ansprüche des Spielteilnehmers gegen di
 (2) Der Bundesminister für Finanzen hat zur Ausübung seines Aufsichtsrechtes unbeschadet des Abs. 1 bei der Spielbankunternehmung einen Staatskommissär und dessen Stellvertreter zu bestellen. § 76 BWG in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
 (3) Der geprüfte Jahresabschluß, Lagebericht, Konzernabschluß und Konzernlagebericht sowie der Prüfungsbericht über den Jahresabschluß, Lagebericht, Konzernabschluß und Konzernlagebericht sind vom Konzessionär längstens innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres dem Bundesminister für Finanzen vorzulegen.
 (4) Der Bundesminister für Finanzen kann im Rahmen seines Aufsichtsrechtes Bescheide erlassen.
+(5) Der Bundesminister für Finanzen hat bei der Aufsicht nach Abs. 1 zur Verhinderung der Geldwäscherei und Terrorismusfinanzierung die Bestimmungen der §§ 18 und 25 Abs. 2, 5 und 6 sowie §§ 26 und 27 FM-GwG sinngemäß anzuwenden.
+(6) Der Bundesminister für Finanzen hat bei der Ausübung seiner Aufgaben und Aufsichtsbefugnisse gemäß diesem Bundesgesetz nach einem risikobasierten Ansatz vorzugehen. Er hat
+- 1. die im Inland bestehenden Risiken der Geldwäscherei und Terrorismusfinanzierung zu analysieren und zu bewerten,
+- 2. sich hinsichtlich der Häufigkeit und Intensität von Prüfungen vor Ort und außerhalb der Räumlichkeiten der Konzessionäre an deren Risikoprofil und den im Inland vorhandenen Risiken von Geldwäscherei und Terrorismusfinanzierung zu orientieren,
+- 3. das Risikoprofil der Konzessionäre im Hinblick auf Geldwäscherei und Terrorismusfinanzierung, einschließlich der Risiken der Nichteinhaltung einschlägiger Vorschriften, in regelmäßigen Abständen und bei Eintritt wichtiger Ereignisse oder Entwicklungen in der Geschäftsleitung und Geschäftstätigkeit der Konzessionäre neu zu bewerten und
+- 4. den Ermessensspielräumen, die den Konzessionären zustehen, Rechnung zu tragen und die Risikobewertungen, die diesem Ermessensspielraum zugrunde liegen, sowie die Eignung und Umsetzung der internen Strategien, Kontrollen und Verfahren der Konzessionäre in angemessener Weise überprüfen.
 
 ## § 31a
 <!-- {"label":"§ 31a","id":"NOR40173871","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
