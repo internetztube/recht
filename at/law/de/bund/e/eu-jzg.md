@@ -205,14 +205,16 @@ language_status: "official"
 (2) In allen anderen Fällen hat das Bundesministerium für Inneres zu prüfen, ob im Weg eines automationsunterstützt geführten Fahndungssystems, im Weg der Internationalen Kriminalpolizeilichen Organisation – INTERPOL oder sonst im Weg der kriminalpolizeilichen Amtshilfe eingelangte Ersuchen anderer Mitgliedstaaten um Übergabe einer Person Anlass für deren Ausschreibung in den Fahndungsbehelfen zur Ausforschung zum Zwecke der Festnahme und Einlieferung in die Justizanstalt des zuständigen Gerichts geben.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40154900","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 16a","id":"NOR40189584","since":"2017-01-01","amended_by":"BGBl. I Nr. 121/2016"} -->
 
 **Rechtsbelehrung nach Festnahme**
-§ 16a. Wer aufgrund eines Europäischen Haftbefehls festgenommen wurde, ist sogleich schriftlich in einer für ihn verständlichen Sprache über seine Rechte zu informieren (§ 171 Abs. 4 StPO). Die Belehrung hat jedenfalls zu umfassen:
+§ 16a. (1) Wer aufgrund eines Europäischen Haftbefehls festgenommen wurde, ist sogleich schriftlich in einer für ihn verständlichen Sprache über seine Rechte zu informieren (§ 171 Abs. 4 StPO). Die Belehrung hat jedenfalls zu umfassen:
 - 1. Das Recht, anlässlich der Vernehmung durch das Gericht über den Inhalt des Europäischen Haftbefehls informiert zu werden (§ 18, § 29 Abs. 3 ARHG);
 - 2. das Recht, eine schriftliche Übersetzung des Europäischen Haftbefehls zu erhalten (§ 56 StPO);
-- 3. das Recht, im Fall der Verhängung der Übergabehaft durch einen Verteidiger vertreten zu werden (notwendige Verteidigung; § 18, § 29 ARHG, § 61 Abs. 1 StPO);
-- 4. die Möglichkeit, sich mit der Übergabe nach Beratung mit einem Verteidiger frühestens in der ersten Haftverhandlung einverstanden zu erklären, und die Rechtsfolgen einer derartigen Erklärung (vereinfachte Übergabe; § 20, § 32 Abs. 1 bis 3 ARHG).
+- 3. das Recht, im Fall der Festnahme einen Verteidiger beizuziehen (§ 18, § 29 Abs. 3 ARHG, § 59 StPO), sowie das Recht, im Fall der Verhängung der Übergabehaft durch einen Verteidiger vertreten zu werden (notwendige Verteidigung; § 18, § 29 Abs. 4 ARHG, § 61 Abs. 1 StPO);
+- 4. die Möglichkeit, sich mit der Übergabe nach Beratung mit einem Verteidiger frühestens in der ersten Haftverhandlung einverstanden zu erklären, und die Rechtsfolgen einer derartigen Erklärung (vereinfachte Übergabe; § 20, § 32 Abs. 1 bis 3 ARHG);
+- 5. das Recht, im Ausstellungsstaat durch einen Verteidiger vertreten zu werden, dessen Aufgabe darin besteht, den inländischen Verteidiger durch Information und Beratung zu unterstützen.
+(2) Die Staatsanwaltschaft hat die ausstellende Justizbehörde unverzüglich in Kenntnis zu setzen, wenn die betroffene Person von dem in § 16a Abs. 1 Z 5 erwähnten Recht Gebrauch machen will und im Ausstellungsstaat noch nicht durch einen Verteidiger vertreten ist.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40095342","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
@@ -248,11 +250,12 @@ language_status: "official"
 (4) Das Gericht hat die ausstellende Justizbehörde binnen 10 Tagen nach Einwilligung der betroffenen Person über den Verfahrensstand zu unterrichten oder ihr unverzüglich eine Ausfertigung des rechtskräftigen Beschlusses als Entscheidung über den Europäischen Haftbefehl zu übermitteln.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40134698","since":"2012-01-01","amended_by":"BGBl. I Nr. 134/2011"} -->
+<!-- {"label":"§ 21","id":"NOR40189585","since":"2017-01-01","amended_by":"BGBl. I Nr. 121/2016"} -->
 
 **Entscheidung über die Übergabe**
 § 21. (1) Das Gericht hat über die Bewilligung oder Ablehnung der Übergabe der betroffenen Person binnen 30 Tagen nach deren Festnahme durch Beschluss zu entscheiden, der schriftlich auszufertigen ist. Die Verfahrensvorschriften über die Zulässigkeit der Auslieferung nach § 31 Abs. 1 erster Satz, Abs. 2 bis 5 und Abs. 6 erster bis dritter Satz ARHG gelten sinngemäß.
 (2) Wurde über die betroffene Person auf Grund eines Europäischen Haftbefehls die Übergabehaft nach § 18 verhängt, so ist über die Vollstreckung des Europäischen Haftbefehls binnen 60 Tagen rechtskräftig zu entscheiden. Kann diese Frist insbesondere auf Grund der besonderen Schwierigkeiten des Falles nicht eingehalten werden, so hat das Gericht die ausstellende Justizbehörde darüber vor Ablauf der Frist in Kenntnis zu setzen. In diesem Fall verlängert sich die Entscheidungsfrist um weitere 30 Tage.
+(2a) Die Fristen nach Abs. 1 und 2 werden durch das Recht der betroffenen Person nach § 16a Abs. 1 Z 5 nicht berührt.
 (3) Über die nach Abs. 2 letzter Satz verlängerte Frist hinaus darf die Übergabehaft nur aufrecht erhalten werden, wenn dies wegen besonderer Schwierigkeiten oder besonderen Umfangs der Prüfung der Voraussetzungen einer Vollstreckung des Haftbefehls im Hinblick auf das Gewicht des Haftgrundes unvermeidbar ist. Die Fristen nach § 18 Abs. 2 bleiben unberührt.
 (4) Eine Ausfertigung des rechtskräftigen Beschlusses hat das Gericht der ausstellenden Justizbehörde unverzüglich als Entscheidung über den Europäischen Haftbefehl zu übermitteln.
 
@@ -339,6 +342,13 @@ language_status: "official"
 § 30. (1) Der Europäische Haftbefehl ist unter Verwendung des Formblatts laut Anhang II dieses Bundesgesetzes auszufertigen und hat die dort angeführten Angaben zu enthalten.
 (2) Der Europäische Haftbefehl ist in die oder eine der Amtssprachen des Vollstreckungsstaats zu übersetzen.
 (3) Wenn Mitgliedstaaten den Europäischen Haftbefehl auch in anderen als ihren eigenen Amtssprachen akzeptieren, hat der Bundesminister für Justiz dies durch Verordnung zu verlautbaren.
+
+## § 30a
+<!-- {"label":"§ 30a","id":"NOR40189588","since":"2017-01-01","amended_by":"BGBl. I Nr. 121/2016"} -->
+
+**Recht auf einen Verteidiger**
+§ 30a. (1) Eine Person, die aufgrund eines von einer österreichischen Justizbehörde erlassenen Europäischen Haftbefehls festgenommen wurde, hat das Recht, einen Verteidiger zu bevollmächtigen.
+(2) Teilt die vollstreckende Justizbehörde mit, dass die betroffene Person von diesem Recht Gebrauch machen will, hat die Staatsanwaltschaft unverzüglich die betroffene Person über die Möglichkeit der Kontaktaufnahme mit einem „Verteidiger in Bereitschaft“ (§ 59 Abs. 3 StPO) und Möglichkeiten zur Bevollmächtigung eines Verteidigers zu informieren.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40095352","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
@@ -1994,7 +2004,7 @@ vorliegen;
 (7) Der Zweite Abschnitt des III. Hauptstücks tritt mit 1. Jänner 2005 in Kraft.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR40166640","since":"2014-12-30","amended_by":"BGBl. I Nr. 107/2014"} -->
+<!-- {"label":"§ 140","id":"NOR40189586","since":"2017-01-01","amended_by":"BGBl. I Nr. 121/2016"} -->
 
 **Inkrafttretens- und Übergangsbestimmungen zu Novellen**
 § 140. (1) Die §§ 24 und 29 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2004, treten mit 1. Jänner 2005 in Kraft.
@@ -2017,12 +2027,14 @@ die Zustimmung des Verurteilten voraus.
 (12) Die §§ 1 Abs. 1 Z 1 lit. e und f, 2 Z 2, Z 3, Z 3a, Z 7 lit. c, d, f und g sowie Z 11, 5a, 16a, 24 Abs. 4, 29 Abs. 2a, 41j Z 1, 42b, 42e Abs. 1 und 3, 42f Abs. 1, 45 Abs. 2, 47 Abs. 1 Z 3, 52, 52a Abs. 1 Z 9, 52b Abs. 2, 52c Abs. 2 Z 4 und Abs. 4, 52e Abs. 1 Z 3 und Abs. 3 (Anm.: richtig: Abs. 2), 52f Z 2, 52i Z 6, 52l Abs. 3, 52m, 53 Abs. 3, 57a, 59a bis 59c, 63, 64, 65 Abs. 2, 67, 68, 68a, 69, 70 Abs. 1 und 2, sowie §§ 81 bis 99 und 100 bis 121 und die Anhänge X bis XIII in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2013 treten mit 1. August 2013 in Kraft.
 (13) Im Verhältnis zum Vereinigten Königreich Großbritannien und Nordirland sind die §§ 59a bis 59c und 81 bis 99 in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2013 nicht anzuwenden.
 (14) § 1 Abs. 1 Z 1 lit. g, § 2 Z 3a, Z 7 lit. h, Z 12 und 13, die §§ 5a, 39 Abs. 1 Z 1 und 3, 41i Abs. 3, 41j Z 1, 42 Abs. 1 Z 1, 42b Abs. 4, 42c Z 2, 57 Abs. 3, 59a Abs. 3, 59b sowie die §§ 122 bis 137 und die Anhänge XV und XVI in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2014 treten mit 1.1.2015 in Kraft.
+(15) § 16a Abs. 1 Z 3 und 5 sowie Abs. 2, § 21 Abs. 2a und § 30a in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2016 treten mit 1. Jänner 2017 in Kraft.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40166658","since":"2014-12-30","amended_by":"BGBl. I Nr. 107/2014"} -->
+<!-- {"label":"§ 141","id":"NOR40189587","since":"2017-01-01","amended_by":"BGBl. I Nr. 121/2016"} -->
 
 **Umsetzung von Richtlinien der Europäischen Union**
-§ 141. § 1 Abs. 1 Z 1 lit. g, § 2 Z 3a, Z 7 lit. h, Z 12 und 13, die §§ 122 bis 138 sowie die Anhänge XV und XVI in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2014 dienen der Umsetzung der Richtlinie 2011/99/EU über die Europäische Schutzanordnung, ABl. L 2011/338, 2.
+§ 141. (1) § 1 Abs. 1 Z 1 lit. g, § 2 Z 3a, Z 7 lit. h, Z 12 und 13, die §§ 122 bis 138 sowie die Anhänge XV und XVI in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2014 dienen der Umsetzung der Richtlinie 2011/99/EU über die Europäische Schutzanordnung, ABl. L 2011/338, 2.
+(2) § 16a Abs. 1 Z 3 und 5 sowie Abs. 2, § 21 Abs. 2a und § 30a in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2016 dienen der Umsetzung der Richtlinie 2013/48/EU über das Recht auf Zugang zu einem Rechtsbeistand in Strafverfahren und in Verfahren zur Vollstreckung des Europäischen Haftbefehls sowie über das Recht auf Benachrichtigung eines Dritten bei Freiheitsentzug und das Recht auf Kommunikation mit Dritten und mit Konsularbehörden während des Freiheitsentzugs, ABl. Nr. L 294 vom 06.11.2013 S. 1.
 
 ## § 142
 <!-- {"label":"§ 142","id":"NOR40166641","since":"2014-12-30","amended_by":"BGBl. I Nr. 107/2014"} -->
