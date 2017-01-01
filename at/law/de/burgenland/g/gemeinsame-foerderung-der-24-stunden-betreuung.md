@@ -13,7 +13,7 @@ language_status: "official"
 # Gemeinsame Förderung der 24-Stunden-Betreuung
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"LBG40009195","since":"2008-01-01"} -->
+<!-- {"label":"Art. 1","id":"LBG40019515","since":"2017-01-01"} -->
 
 **Artikel 1**
 **Gegenstand der Vereinbarung**
@@ -95,11 +95,11 @@ Die Vertragsparteien kommen überein, die für die Durchführung der Förderunge
 Eine Abänderung dieser Vereinbarung ist nur schriftlich im Einvernehmen der Vertragsparteien möglich.
 
 ## Art. 9
-<!-- {"label":"Art. 9","id":"LBG40017101","since":"2015-04-03","amended_by":"LGBl. Nr. 24/2015"} -->
+<!-- {"label":"Art. 9","id":"LBG40019509","since":"2017-01-01","amended_by":"LGBl. Nr. 53/2017"} -->
 
 **Artikel 9**
 **Geltungsdauer, Kündigung**
-Diese Vereinbarung gilt bis zum Ende der laufenden Finanzausgleichsperiode. Die Vertragsparteien verzichten für diesen Zeitraum auf eine Kündigung.
+Diese Vereinbarung tritt gleichzeitig mit dem Finanzausgleichsgesetz 2017, BGBl. I Nr. 116/2016, außer Kraft. Die Vertragsparteien verzichten für diesen Zeitraum auf eine Kündigung.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"LBG40009204","since":"2008-01-01"} -->
