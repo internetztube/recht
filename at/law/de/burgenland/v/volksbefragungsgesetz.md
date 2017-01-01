@@ -203,11 +203,11 @@ Die Landeswahlbehörde ermittelt auf Grund der Berichte der Bezirkswahlbehörden
 (2) Vertrauenspersonen und ihre Stellvertreterinnen oder Stellvertreter haben sich mit einer von der oder dem Bevollmächtigten des Einleitungsantrages ausgestellten Bescheinigung auszuweisen. Die Vertrauenspersonen sind berechtigt, das Ermittlungsverfahren der Wahlbehörden zu beobachten; ein Einfluß auf die Entscheidung der Wahlbehörden steht ihnen jedoch nicht zu.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40005570","since":"2005-07-27","amended_by":"LGBl. Nr. 58/2005"} -->
+<!-- {"label":"§ 19","id":"LBG40018509","since":"2017-01-01","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 19**
 **Anfechtung**
-Innerhalb einer Woche vom Tag der Verlautbarung (§ 17) an können die in den Wahlbehörden (§ 2) vertretenen Parteien und die oder der Bevollmächtigte des Antrages wegen Gesetzwidrigkeit schriftlich Einspruch bei der zuständigen Bezirkswahlbehörde erheben. Die Ergebnisse sind gegebenenfalls nach Art und Ausmaß der unterlaufenen und erwiesenen Gesetzwidrigkeit zu berichten. Liegt eine solche nicht vor, hat die Bezirkswahlbehörde an alle Einspruchswerbenden einen schriftlichen Bescheid zu erlassen. Gegen den Bescheid ist die Berufung an die Landeswahlbehörde zulässig.
+Innerhalb einer Woche vom Tag der Verlautbarung (§ 17) an können die in den Wahlbehörden (§ 2) vertretenen Parteien und die oder der Bevollmächtigte des Antrags wegen Gesetzwidrigkeit schriftlich Einspruch bei der zuständigen Bezirkswahlbehörde erheben. Die Ergebnisse sind gegebenenfalls nach Art und Ausmaß der unterlaufenen und erwiesenen Gesetzwidrigkeit zu berichten. Die Bezirkswahlbehörde hat unverzüglich die dazugehörigen Akten der Landeswahlbehörde vorzulegen, die das vorläufige Ergebnis mit Bescheid feststellt. Gegen diesen Bescheid ist die Beschwerde an das Landesverwaltungsgericht zulässig.
 
 ## § 20
 <!-- {"label":"§ 20","id":"LBG12002534","since":"1982-10-04"} -->
@@ -240,12 +240,13 @@ Die Bestimmungen der §§ 88 und 90 LTWO 1995 über die Fristen und die Wahlkost
 Sofern in diesem Gesetz auf andere Landesgesetze verwiesen wird, so sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40015818","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 23","id":"LBG40018510","since":"2017-01-01","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 23**
 **Inkrafttreten**
 (1) Dieses Gesetz tritt am 4. Oktober 1982 in Kraft.
 (2) § 9 Abs. 3 und § 21 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
+(3) § 19 in der Fassung des Gesetzes LGBl. Nr. 83/2016 tritt mit 1. Jänner 2017 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40011954","since":"2005-07-27","amended_by":"LGBl. Nr. 58/2005"} -->

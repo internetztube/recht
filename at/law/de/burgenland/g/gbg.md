@@ -57,23 +57,23 @@ Außer den Bezügen gebührt dem Organ der Gemeinde für jedes Kalenderviertelja
 (3) Das Organ der Gemeinde hat dafür zu sorgen, daß die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Der auszuzahlende Nettobetrag ist auf volle 10 Cent zu runden; dabei sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Beträge von 5 Cent oder mehr auf volle 10 Cent zu ergänzen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40008284","since":"2008-01-01","amended_by":"LGBl. Nr. 17/2008"} -->
+<!-- {"label":"§ 6","id":"LBG40018502","since":"2017-01-01","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **3. Abschnitt**
 **Höhe der Bezüge der Organe, die nach der Burgenländischen Gemeindeordnung, LGBl. Nr. 37/1965, vorgesehen sind**
 **§ 6**
 **Bezug der Bürgermeisterin oder des Bürgermeisters**
-Der Bürgermeisterin oder dem Bürgermeister gebührt ein Bezug in der Höhe des nachstehenden Prozentsatzes des Ausgangsbetrags gemäß § 2:
-in Gemeinden bis 500 Einwohnerinnen oder Einwohner 20 %
-in Gemeinden von 501 bis 1000 Einwohnerinnen oder Einwohner 24 %
-in Gemeinden von 1001 bis 1500 Einwohnerinnen oder Einwohner 27 %
-in Gemeinden von 1501 bis 2000 Einwohnerinnen oder Einwohner 30 %
-in Gemeinden von 2001 bis 2500 Einwohnerinnen oder Einwohner 33 %
-in Gemeinden von 2501 bis 3000 Einwohnerinnen oder Einwohner 36 %
-in Gemeinden von 3001 bis 4000 Einwohnerinnen oder Einwohner 39 %
-in Gemeinden von 4001 bis 5000 Einwohnerinnen oder Einwohner 42 %
-in Gemeinden von 5001 bis 7000 Einwohnerinnen oder Einwohner 45 %
-in Gemeinden über 7000 Einwohnerinnen oder Einwohner 50 %
+Der Bürgermeisterin oder dem Bürgermeister gebührt ein Bezug in der Höhe des nachstehenden Prozentsatzes des Ausgangsbetrages gemäß § 2:
+in Gemeinden bis 500 Einwohnerinnen oder Einwohner 25 %
+in Gemeinden von 501 bis 1000 Einwohnerinnen oder Einwohner 29 %
+in Gemeinden von 1001 bis 1500 Einwohnerinnen oder Einwohner 32 %
+in Gemeinden von 1501 bis 2000 Einwohnerinnen oder Einwohner 34 %
+in Gemeinden von 2001 bis 2500 Einwohnerinnen oder Einwohner 36 %
+in Gemeinden von 2501 bis 3000 Einwohnerinnen oder Einwohner 39 %
+in Gemeinden von 3001 bis 4000 Einwohnerinnen oder Einwohner 42 %
+in Gemeinden von 4001 bis 5000 Einwohnerinnen oder Einwohner 45 %
+in Gemeinden von 5001 bis 7000 Einwohnerinnen oder Einwohner 48 %
+in Gemeinden über 7000 Einwohnerinnen oder Einwohner 53 %
 
 ## § 7
 <!-- {"label":"§ 7","id":"LBG12006984","since":"1998-07-01"} -->
@@ -152,13 +152,13 @@ Der Gemeinderat kann den sonstigen Mitgliedern des Gemeinderates einen einheitli
 Der Gemeinderat kann dem Stadtbezirksvorsteher einen Bezug bis zur Höhe von 20 % des Bezuges eines Bürgermeisters zuerkennen. Hierbei sind die Einwohnerzahl der Stadtbezirke, sonstige für das Ausmaß der Arbeitsbelastung maßgebenden Umstände und ein etwaiger Verdienstentgang pauschal zu berücksichtigen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40008287","since":"2008-01-01","amended_by":"LGBl. Nr. 17/2008"} -->
+<!-- {"label":"§ 17","id":"LBG40018503","since":"2017-01-01","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **5. Abschnitt**
 **Höhe der Bezüge der Organe, die nach dem Ruster Stadtrecht, LGBl. Nr. 39/1965, vorgesehen sind**
 **§ 17**
 **Bezug der Bürgermeisterin oder des Bürgermeisters**
-Der Bürgermeisterin oder dem Bürgermeister gebührt ein Bezug in der Höhe von 33 % des Ausgangsbetrags gemäß § 2.
+Der Bürgermeisterin oder dem Bürgermeister gebührt ein Bezug in der Höhe von 37 % des Ausgangsbetrags gemäß § 2.
 
 ## § 18
 <!-- {"label":"§ 18","id":"LBG12006995","since":"1998-07-01"} -->
@@ -189,13 +189,13 @@ Der Gemeinderat kann den mit anderen besonderen Aufgaben betrauten Mitgliedern d
 Der Gemeinderat kann den sonstigen Mitgliedern des Gemeinderates einen einheitlichen Bezug bis jeweils zur Höhe von 2 % des Bezuges des Bürgermeisters zuerkennen. Hierbei sind die für das Ausmaß der Arbeitsbelastung maßgebenden Umstände und ein etwaiger Verdienstentgang pauschal zu berücksichtigen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40008288","since":"2008-01-01","amended_by":"LGBl. Nr. 17/2008"} -->
+<!-- {"label":"§ 22","id":"LBG40018504","since":"2017-01-01","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **6. Abschnitt**
 **Gemeinsame Bestimmungen für die Organe der Gemeinden**
 **§ 22**
 **Sitzungsgeld**
-Den Mitgliedern des Gemeinderates und der Gemeinderatsausschüsse gebührt - sofern sie nicht einen Bezug nach den §§ 6 bis 21 erhalten - für die Teilnahme an einer Sitzung ein Sitzungsgeld in der Höhe von 35 Euro.
+Den Mitgliedern des Gemeinderates und der Gemeinderatsausschüsse gebührt - sofern sie nicht einen Bezug nach den §§ 6 bis 21 erhalten - für die Teilnahme an einer Sitzung ein Sitzungsgeld in der Höhe von 1 % des Ausgangsbetrages gemäß § 2.
 
 ## § 23
 <!-- {"label":"§ 23","id":"LBG40014153","since":"2012-07-01","amended_by":"LGBl. Nr. 8/2013"} -->
@@ -214,11 +214,11 @@ Den Mitgliedern des Gemeinderates und der Gemeinderatsausschüsse gebührt - sof
 Nach mehr als zweimonatiger Verhinderung der Organe ruhen für die Dauer der weiteren Verhinderung die Bezüge und allfällige Reisepauschalien. In diesem Fall gebühren für die Dauer der Vertretung dem Stellvertreter des Bürgermeisters anstelle seiner Bezüge und Reisepauschalien jene des Bürgermeisters.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40009716","since":"2009-12-03","amended_by":"LGBl. Nr. 76/2009"} -->
+<!-- {"label":"§ 25","id":"LBG40018505","since":"2017-01-01","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 25**
 **Ermittlung der Einwohnerzahlen**
-Als Einwohnerzahl gilt die Zahl der nach dem endgültigen Ergebnis der jeweils letzten Volkszählung kundgemachte Volkszahl.
+Die Einwohnerzahl bestimmt sich nach dem von der Bundesanstalt Statistik Österreich in der Statistik des Bevölkerungsstandes festgestellten Ergebnisses zum Stichtag 31. Oktober, das auf der Internet-Homepage der Bundesanstalt Statistik Österreich bis zum November des dem Stichtag nächstfolgenden Kalenderjahres kundzumachen ist, und wirkt mit dem Beginn des dem Stichtag folgenden übernächsten Kalenderjahres.
 
 ## § 25a
 <!-- {"label":"§ 25a","id":"LBG40003989","since":"2004-07-01","amended_by":"LGBl. Nr. 17/2004"} -->
@@ -226,6 +226,39 @@ Als Einwohnerzahl gilt die Zahl der nach dem endgültigen Ergebnis der jeweils l
 **§ 25a**
 **Bezugskürzung**
 Bestehen neben dem Anspruch auf Bezug nach den §§ 6 bis 21 ein Anspruch bzw. Ansprüche auf Ruhebezüge nach den bezügerechtlichen Regelungen des Bundes, der Länder und bzw. oder ein Ruhegehalt als Mitglied der Kommission der Europäischen Gemeinschaften, so ist der Bezug nach den §§ 6 bis 21 nur in dem Ausmaß auszuzahlen, um den er die Summe dieser Ansprüche übersteigt. Würde unter Anwendung des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2001, die Summe der nach diesem Bundesverfassungsgesetz verbleibenden Ansprüche den Bezug nach den §§ 6 bis 21 unterschreiten, erhöht sich das Ausmaß des auszuzahlenden Bezuges nach den §§ 6 bis 21 um den Betrag, um den dieser Bezug nach Anwendung dieses Bundesverfassungsgesetzes unterschritten würde.
+
+## § 25b
+<!-- {"label":"§ 25b","id":"LBG40018507","since":"2017-01-01","amended_by":"LGBl. Nr. 83/2016"} -->
+
+**§ 25b**
+**Hauptberuflichkeit**
+(1) Die Bürgermeisterin oder der Bürgermeister hat innerhalb von vier Wochen nach Angelobung schriftlich zu erklären, ob sie oder er die Funktion haupt- oder nebenberuflich ausübt. Eine einmal abgegebene Erklärung gilt für die Dauer der jeweiligen Funktionsperiode der Bürgermeisterin oder des Bürgermeisters. Sofern sich eine Änderung der beruflichen Situation während der Funktionsdauer ergibt, ist binnen vier Wochen ab Eintritt dieser Änderung eine neuerliche Erklärung abzugeben.
+(2) Der Bürgermeisterin oder dem Bürgermeister, die oder der gemäß Abs. 1 erklärt hat, die Funktion hauptberuflich auszuüben, gebührt ein um 25 % erhöhter Bezug nach § 6 für die hauptberufliche Ausübung der Funktion, wenn Abs. 3 nicht anzuwenden ist. Die hauptberufliche Ausübung der Funktion ist unzulässig, wenn die Bürgermeisterin oder der Bürgermeister steuerpflichtige Einkünfte nach § 2 Abs. 3 Z 1 bis 7 EStG 1988, BGBl. Nr. 400/1988, idF. BGBl. I Nr. 77/2016, bezieht, die das Einkommen von geringfügigen beschäftigten Arbeitnehmerinnen oder Arbeitnehmern, welche weder Sozialversicherungsbeiträge noch Lohnsteuer abzuführen haben, übersteigen. Die Aufsichtsbehörde ist befugt, sich von der hauptberuflichen Bürgermeisterin oder vom hauptberuflichen Bürgermeister alle erforderlichen Unterlagen vorlegen zu lassen.
+(3) Der Bürgermeisterin oder dem Bürgermeister gebührt der Bezug für die nebenberufliche Ausübung der Funktion nach § 6, wenn sie oder er
+- 1. gemäß Abs. 1 erklärt hat, dass sie oder er die Funktion nebenberuflich ausübt oder
+- 2. keine Erklärung gemäß Abs. 1 abgegeben hat oder
+- 3. während der Funktionsausübung einen Anspruch auf Geldleistung für die Ausübung der Funktion eines Mitglieds einer gesetzgebenden Körperschaft oder des Europäischen Parlaments hat.
+
+## § 25c
+<!-- {"label":"§ 25c","id":"LBG40018508","since":"2017-01-01","amended_by":"LGBl. Nr. 83/2016"} -->
+
+**§ 25c**
+**Bezugsfortzahlung für Bürgermeisterinnen und Bürgermeister nach § 25b**
+(1) Haben Bürgermeisterinnen oder Bürgermeister gemäß § 25b keinen Anspruch auf die Fortsetzung einer Erwerbstätigkeit, gebührt ihnen bei Beendigung ihrer Funktionsausübung auf Antrag eine Fortzahlung von 75 % der monatlichen Bezüge unter anteilsmäßiger Berücksichtigung der Sonderzahlungen.
+(1a) Bestehen Einkünfte nach § 2 Abs. 3 Z 5 bis Z 7 des Einkommensteuergesetzes 1988, BGBl. Nr. 400/1988, bzw. Ansprüche auf solche Einkünfte, ist jeweils ein Zwölftel dieser Jahreseinkünfte von den monatlichen Bezugsfortzahlungsansprüchen nach Abs. 1 in Abzug zu bringen.
+(2) Der Anspruch auf Bezugsfortzahlung besteht nur solange, als nicht ein Anspruch auf Geldleistungen
+- 1. für die Ausübung einer neuerlichen Funktion nach diesem Landesgesetz, nach vergleichbaren bundes- oder landesrechtlichen Vorschriften oder für eine Funktion im Rahmen der Europäischen Gemeinschaften,
+- 2. für eine sonstige Erwerbstätigkeit oder
+- 3. aus einer Pension
+besteht.
+(3) Die Bezugsfortzahlung gebührt
+- 1. Anspruchsberechtigten, die nach dem § 2 des Unvereinbarkeits- und Transparenz-Gesetzes 1983, BGBl. Nr. 330/1983, keinen anderen Beruf ausüben dürfen, für die Dauer von höchstens 6 Monaten,
+- 2. sonstigen Anspruchsberechtigten für die Dauer von höchstens 3 Monaten.
+(4) Der Anspruch auf Bezugsfortzahlung besteht nicht, wenn ein Anspruch
+- 1. auf eine Geldleistung nach Abs. 2 Z 1 bis Z 3 deswegen nicht besteht, weil das Organ darauf verzichtet hat, oder
+- 2. ein Anspruch auf Pension deswegen nicht besteht, weil das Organ einen hiefür erforderlichen Antrag nicht gestellt hat.
+(5) Hat ein Anspruchsberechtigter auf Grund einer früheren Tätigkeit eine dem Abs. 1 vergleichbare Leistung nach diesem Landesgesetz, nach anderen landesrechtlichen Vorschriften, nach bundesrechtlichen Vorschriften oder nach Vorschriften der Europäischen Gemeinschaften erhalten, ist diese auf den nunmehr gebührenden Anspruch anzurechnen.
+(6) Im Übrigen gelten die Bestimmungen dieses Landesgesetzes über die Bezüge auch für die Bezugsfortzahlung.
 
 ## § 26
 <!-- {"label":"§ 26","id":"LBG40014154","since":"2013-01-01","amended_by":"LGBl. Nr. 8/2013"} -->
@@ -335,7 +368,7 @@ Ein Verzicht auf Bezüge und Sitzungsgelder ist zulässig.
 Die Gemeinden haben ihre in diesem Gesetz geregelten Aufgaben im eigenen Wirkungsbereich zu besorgen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40016033","since":"2014-01-01","amended_by":"LGBl. Nr. 7/2014"} -->
+<!-- {"label":"§ 33","id":"LBG40018506","since":"2017-01-01","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 33**
 **Inkrafttreten**
@@ -348,6 +381,7 @@ Die Gemeinden haben ihre in diesem Gesetz geregelten Aufgaben im eigenen Wirkung
 (5) § 35 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 67/2013 tritt mit 1. Jänner 2014 in Kraft.
 (6) Die in § 2 Abs. 2 vorgesehene Anpassung des Ausgangsbetrags gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre richtet sich für das Kalenderjahr 2014 nach § 11 Abs. 21 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre.
 (7) § 31 Abs. 1 Z 1 bis 3 und § 33 Abs. 6 in der Fassung des Gesetzes LGBl. Nr. 7/2014 treten mit 1. Jänner 2014 in Kraft.
+(8) §§ 6, 17, 22, 25, 25b und 25c in der Fassung des Gesetzes LGBl. Nr. 83/2016 treten mit 1. Jänner 2017 in Kraft.
 
 ## § 34
 <!-- {"label":"§ 34","id":"LBG12007010","since":"1998-07-01"} -->

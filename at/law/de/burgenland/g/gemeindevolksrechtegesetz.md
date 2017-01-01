@@ -51,14 +51,14 @@ Bei der Durchführung von Volksbefragungen und Volksabstimmungen haben die Gemei
 (2) Für die Berechnung der Fristen gilt § 32 des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, zuletzt geändert mit Bundesgesetz BGBl. Nr. 471/1995. Die Tage des Postenlaufes werden in die Frist eingerechnet.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG12003191","since":"1988-10-12"} -->
+<!-- {"label":"§ 5","id":"LBG40018492","since":"2017-01-01","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **II. Hauptstück**
 **Gemeindeversammlung**
 **§ 5**
 **Allgemeine Bestimmungen**
 (1) Gemeindeversammlungen dienen der Information und Kommunikation zwischen der Gemeindeverwaltung und den Gemeindemitgliedern.
-(2) Der Bürgermeister hat mindestens einmal im Jahr in einer Gemeindeversammlung über die wichtigsten Angelegenheiten des eigenen Wirkungsbereiches, mit denen sich die Gemeindeverwaltung im abgelaufenen Jahr beschäftigt hat und mit denen sie sich in nächster Zukunft befassen muß, zu berichten. Anschließend an den Bericht ist den Gemeindemitgliedern Gelegenheit zur Stellungnahme zu geben.
+(2) Der Bürgermeister kann in einer Gemeindeversammlung über die wichtigsten Angelegenheiten des eigenen Wirkungsbereiches, mit denen sich die Gemeindeverwaltung im abgelaufenen Jahr beschäftigt hat und mit denen sie sich in nächster Zukunft befassen muß, zu berichten. Anschließend an den Bericht ist den Gemeindemitgliedern Gelegenheit zur Stellungnahme zu geben.
 (3) Eine Gemeindeversammlung kann auch für einzelne Teile der Gemeinde (Ortsverwaltungsteile, Stadtbezirk) gesondert abgehalten werden.
 (4) An einer Gemeindeversammlung dürfen nur die zum Gemeinderat Wahlberechtigten teilnehmen.
 (5) In einer Gemeindeversammlung dürfen keine Beschlüsse gefaßt werden.
@@ -808,8 +808,9 @@ Für die in den §§ 8 Abs. 3 lit. b und c, 49 Abs. 1 lit. a und b, 50 Abs. 2 li
 (3) Bei Übertretungen nach Abs. 1 lit. e können die betreffenden Stimmzettel für verfallen erklärt werden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"LBG40015580","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 68","id":"LBG40018493","since":"2017-01-01","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 68**
 **Inkrafttreten, Außerkrafttreten**
-§ 67 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 79/2013 tritt mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 18 Abs. 3.
+(1) § 67 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 79/2013 tritt mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 18 Abs. 3.
+(2) § 5 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 83/2016 tritt mit Ablauf des in der nächsten, im Landesgesetzblatt kundgemachten Verordnung der Landesregierung über die Ausschreibung der allgemeinen Wahlen des Gemeinderats und des Bürgermeisters im Land Burgenland festgelegten Wahltags in Kraft.

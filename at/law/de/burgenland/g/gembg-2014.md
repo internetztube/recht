@@ -56,13 +56,13 @@ Zuständiges Organ zur Vertretung der Gemeinden in Dienstrechtsangelegenheiten d
 (3) Durch die Abs. 1 und 2 werden die wechselseitigen Rechtsbeziehungen zwischen Gemeinde und Gemeindebediensteten nicht berührt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40016364","since":"2015-01-01"} -->
+<!-- {"label":"§ 5","id":"LBG40018495","since":"2017-01-01","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 5**
 **Stellenausschreibung**
 (1) Jeder unbefristeten oder länger als sechs Monate befristeten Erstaufnahme von Gemeindebediensteten hat eine öffentliche Ausschreibung voranzugehen. In der Ausschreibung ist eine Bewerbungsfrist von mindestens zwei Wochen vorzusehen. Die Ausschreibung ist vom Beginn bis zum Ende der Bewerbungsfrist durch Anschlag an der Amtstafel der Gemeinde oder sonst in zweckentsprechender Weise kundzumachen.
 (2) Das Gesuch ist mit der Geburtsurkunde, dem Staatsbürgerschaftsnachweis und mit dem Nachweis der Erfüllung der gesetzlichen Anstellungserfordernisse und der in der Stellenausschreibung darüber hinaus geforderten Kenntnisse und Fähigkeiten zu belegen.
-(3) Die befristete oder unbefristete Verlängerung des Dienstverhältnisses einer oder eines nicht länger als sechs Monate befristet aufgenommenen Gemeindebediensteten ist nicht ausschreibungspflichtig.
+(3) Auch die befristete oder unbefristete Verlängerung des Dienstverhältnisses einer oder eines nicht länger als sechs Monate befristet aufgenommenen Gemeindebediensteten ist ausschreibungspflichtig.
 
 ## § 6
 <!-- {"label":"§ 6","id":"LBG40017456","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
@@ -212,7 +212,7 @@ beinhalten.
 (3) Sofern dem nicht wichtige dienstliche Interessen entgegenstehen, ist seitens der Gemeinde sicherzustellen, dass Gemeindebedienstete des Entlohnungsschemas I an mindestens drei Fortbildungsveranstaltungen pro Jahr teilnehmen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40017468","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 18","id":"LBG40018496","since":"2017-01-01","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **5. Abschnitt**
 **Leiterin oder Leiter des Gemeindeamtes**
@@ -232,8 +232,8 @@ beinhalten.
 (5) Die Bestellung zur Leiterin oder zum Leiter erfolgt durch den Gemeinderat. Die erfolgte Bestellung ist unverzüglich der Aufsichtsbehörde mitzuteilen.
 (6) Der Gemeinderat kann für die Leiterin oder den Leiter des Gemeindeamtes eine Stellvertreterin oder einen Stellvertreter bestellen, wenn dies der Umfang der Gemeindegeschäfte im Hinblick auf die Einwohnerzahl und die wirtschaftliche, touristische und kulturelle Bedeutung der Gemeinde erfordert. Abs. 3 und 4 sind sinngemäß anzuwenden.
 (7) Die Bürgermeisterin oder der Bürgermeister hat für die Dauer der Vakanz der Leiterinnen- oder Leiterstelle oder für die Dauer der Verhinderung der Leiterin oder des Leiters des Gemeindeamtes aus dem Stand der Gemeindebediensteten eine oder einen im Sinne der Abs. 3 und 4 geeignete Stellvertreterin oder geeigneten Stellvertreter zu bestimmen, wenn eine solche oder ein solcher nicht bereits vom Gemeinderat gemäß Abs. 6 bestellt worden und diese Maßnahme im Interesse der ordnungsgemäßen Besorgung der Gemeindegeschäfte geboten ist. Stehen solche qualifizierte Gemeindebedienstete nicht zur Verfügung, können Gemeindebedienstete einer anderen Gemeinde, die die Erfordernisse der Abs. 3 und 4 erfüllen, im Rahmen einer Nebenbeschäftigung oder einer Personalzuweisung (§ 31) von der Bürgermeisterin oder vom Bürgermeister zur Stellvertreterin oder zum Stellvertreter bestellt und darüber hinaus auch zur Einschulung zukünftiger Gemeindeamtsleiterinnen oder -leiter als Mentorin oder Mentor herangezogen werden.
-(8) Wird die Stelle einer Gemeindeamtsleiterin oder eines Gemeindeamtsleiters frei, hat die Bürgermeisterin oder der Bürgermeister die Stelle im Landesamtsblatt für das Burgenland derart auszuschreiben, dass Bewerberinnen und Bewerbern eine Frist von mindestens sechs Wochen nach Ausschreibung offen steht. Das Gesuch ist mit der Geburtsurkunde, dem Staatsbürgerschaftsnachweis und mit dem Nachweis der Erfüllung der Anstellungserfordernisse und der in der Stellenausschreibung darüber hinaus geforderten Kenntnisse und Fähigkeiten zu belegen. Die Bewerberinnen und Bewerber haben ihrem Gesuch überdies ein amtsärztliches Zeugnis über ihren Gesundheitszustand anzuschließen.
-(9) Jede freie Stelle der Leiterin oder des Leiters des Gemeindeamtes ist nach Maßgabe entsprechender Dienstpostenpläne (§ 4) so rasch wie möglich nachzubesetzen.
+(8) Wird die Stelle einer Gemeindeamtsleiterin oder eines Gemeindeamtsleiters frei oder ruht die Funktion als Gemeindeamtsleiterin oder Gemeindeamtsleiter gemäß § 47 Abs. 2 der Burgenländischen Gemeindeordnung 2003 - Bgld. GemO 2003, LGBl. Nr. 55/2003, hat die Bürgermeisterin oder der Bürgermeister die Stelle im Landesamtsblatt für das Burgenland derart auszuschreiben, dass Bewerberinnen und Bewerbern eine Frist von mindestens sechs Wochen nach Ausschreibung offen steht. Das Gesuch ist mit der Geburtsurkunde, dem Staatsbürgerschaftsnachweis und mit dem Nachweis der Erfüllung der Anstellungserfordernisse und der in der Stellenausschreibung darüber hinaus geforderten Kenntnisse und Fähigkeiten zu belegen. Die Bewerberinnen und Bewerber haben ihrem Gesuch überdies ein amtsärztliches Zeugnis über ihren Gesundheitszustand anzuschließen.
+(9) Jede freie Stelle der Leiterin oder des Leiters des Gemeindeamtes ist nach Maßgabe entsprechender Dienstpostenpläne (§ 4) so rasch wie möglich nachzubesetzen. Dies gilt auch im Fall des Ruhens der Funktion (§ 18 Abs. 8 erster Satz). In diesem Fall hat die Nachbesetzung befristet auf die Dauer des Ruhens der Funktion der Gemeindeamtsleiterin oder des Gemeindeamtsleiters zu erfolgen.
 (10) Die Nichterfüllung des Bestellungserfordernisses des Abs. 3 Z 5 kann nachgesehen werden, wenn eine Bewerberin oder ein Bewerber, die oder der dieses Erfordernis erfüllt, nicht vorhanden ist. In diesem Fall hat die Gemeinde dafür zu sorgen, dass die oder der zur Leiterin oder zum Leiter des Gemeindeamtes bestellte Bewerberin oder Bewerber von einer Gemeindeamtsleiterin oder einem Gemeindeamtsleiter einer anderen Gemeinde eingeschult und bei der Wahrnehmung ihrer oder seiner Aufgaben entsprechend betreut wird. Abs. 7 zweiter Satz ist sinngemäß anzuwenden.
 
 ## § 19
@@ -245,7 +245,7 @@ beinhalten.
 (2) Leiterinnen und Leiter von Gemeindeämtern der in § 62 Abs. 2 Z 1 angeführten Gemeinden, die das Studium der Rechtswissenschaften oder der Wirtschaftswissenschaften (Master, Magister oder Doktor) an einer Universität oder Fachhochschule erfolgreich abgeschlossen haben, können in die Entlohnungsgruppe gv1 eingestuft werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40016379","since":"2015-01-01"} -->
+<!-- {"label":"§ 20","id":"LBG40018497","since":"2017-01-01","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 20**
 **Abberufung von der Leitung des Gemeindeamtes**
@@ -254,6 +254,7 @@ beinhalten.
 - 2. wenn die Leiterin oder der Leiter des Gemeindeamtes Dienstpflichten verletzt hat und wegen der Art und Schwere der von ihr oder ihm begangenen Dienstpflichtverletzungen die Belassung in der Leitungsfunktion nicht vertretbar erscheint oder
 - 3. wenn die Leiterin oder der Leiter des Gemeindeamtes sich für die Erfüllung der mit der Leitungsfunktion verbundenen Aufgaben als gesundheitlich ungeeignet erweist.
 (2) Der abberufenen Leiterin oder dem abberufenen Leiter des Gemeindeamtes ist eine Verwendung zuzuweisen, die ihrer oder seiner bisherigen Entlohnungsgruppe entspricht. Steht eine solche Verwendung nicht zur Verfügung, so ist ihr oder ihm auch ohne ihre oder seine Zustimmung eine Verwendung der nächstniedrigeren Entlohnungsgruppe zuzuweisen. Hiedurch ändert sich die Einstufung und die Entlohnung. §§ 68 und 69 sind anzuwenden.
+(3) Im Fall des Ruhens der Funktion der Gemeindeamtsleiterin oder des Gemeindeamtsleiters gemäß § 47 Abs. 2 Bgld. GemO 2003 ist Abs. 2 erster Satz anzuwenden. Abs. 1 und 2 zweiter bis vierter Satz sind nicht anzuwenden.
 
 ## § 21
 <!-- {"label":"§ 21","id":"LBG40016380","since":"2015-01-01"} -->
@@ -705,7 +706,7 @@ der Verwendungsgruppe P4 die Entlohnungsgruppe gh4,
 der Verwendungsgruppe P5 die Entlohnungsgruppe gh5.
 
 ## § 57
-<!-- {"label":"§ 57","id":"LBG40018058","since":"2016-01-01","amended_by":"LGBl. Nr. 52/2016"} -->
+<!-- {"label":"§ 57","id":"LBG40019166","since":"2017-01-01","amended_by":"LGBl. Nr. 32/2017"} -->
 
 **§ 57**
 **Monatsentgelt des Entlohnungsschemas I**
@@ -726,7 +727,7 @@ Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungssch
 | 12 | - | 3.663,00 | 2.590,70 | 2.228,20 | 2.097,30 |
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40018059","since":"2016-01-01","amended_by":"LGBl. Nr. 52/2016"} -->
+<!-- {"label":"§ 58","id":"LBG40019167","since":"2017-01-01","amended_by":"LGBl. Nr. 32/2017"} -->
 
 **§ 58**
 **Monatsentgelt des Entlohnungsschemas II**
@@ -782,7 +783,7 @@ Nicht vollbeschäftigte Gemeindebedienstete erhalten den ihrer Arbeitszeit entsp
 (5) Die Gemeindebediensteten sind verpflichtet, alle Tatsachen, die für den Anfall, die Änderung oder die Einstellung der Kinderzulage von Bedeutung sind, binnen einem Monat nach dem Eintritt der Tatsache, wenn sie aber nachweisen, dass sie von dieser Tatsache erst später Kenntnis erlangt haben, binnen einem Monat nach Kenntnis, ihrer Gemeinde zu melden.
 
 ## § 62
-<!-- {"label":"§ 62","id":"LBG40018060","since":"2016-01-01","amended_by":"LGBl. Nr. 52/2016"} -->
+<!-- {"label":"§ 62","id":"LBG40019168","since":"2017-01-01","amended_by":"LGBl. Nr. 32/2017"} -->
 
 **§ 62**
 **Funktionszulage**
@@ -1132,7 +1133,7 @@ Nach Maßgabe der vorhandenen Mittel können Gemeindebediensteten für besondere
 (5) Die Abs. 1 bis 4 sind auf Gemeindebedienstete, die eine Dienstzulage gemäß § 151e Abs. 1 beziehen, und auf Gemeindebedienstete, die die Sprache einer Volksgruppe im Sinne des Abs. 1 ausschließlich in ihrer Eigenschaft als hiefür bestellte Dolmetscherinnen oder Dolmetscher oder Übersetzerinnen oder Übersetzer verwenden, nicht anzuwenden.
 
 ## § 88
-<!-- {"label":"§ 88","id":"LBG40017448","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 88","id":"LBG40019172","since":"2017-01-01","amended_by":"LGBl. Nr. 32/2017"} -->
 
 **3. Abschnitt**
 **Sonstige Zuwendungen**
@@ -1816,7 +1817,7 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 Beim Ausscheiden aus dem Dienstverhältnis ist den Gemeindebediensteten ein schriftliches Zeugnis über die Dauer und die Art ihrer Dienstleistung auszustellen.
 
 ## § 134
-<!-- {"label":"§ 134","id":"LBG40017429","since":"2015-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 134","id":"LBG40018499","since":"2017-01-01","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **V. HAUPTSTÜCK**
 **Zuständigkeit**
@@ -1825,21 +1826,22 @@ Beim Ausscheiden aus dem Dienstverhältnis ist den Gemeindebediensteten ein schr
 Zuständiges Organ zur Vertretung der Gemeinde in Dienstrechtsangelegenheiten der Gemeindebediensteten ist, unbeschadet der Bestimmung des § 2,
 - 1. der Gemeindevorstand
   - a) zur Bewilligung eines Sonderurlaubs von mehr als zwei Wochen und zur Bewilligung eines Karenzurlaubs, auf den kein Rechtsanspruch besteht,
-  - b) zur befristeten Aufnahme von Bediensteten für länger als sechs Monate, jedoch nicht für mehr als ein Jahr, sowie zur Änderung ihrer Dienstverträge,
+  - b) zur befristeten Aufnahme von Bediensteten für länger als sieben Monate, jedoch nicht für mehr als ein Jahr, sowie zur Änderung ihrer Dienstverträge,
   - c) zur befristeten Aufnahme von Bediensteten zur Vertretung, wenn der Vertretungsfall ein Beschäftigungsverbot oder eine Karenz nach dem Bgld. MVKG oder nach gleichartigen bundesgesetzlichen Vorschriften ist, sowie zur Änderung ihrer Dienstverträge,
   - d) zur befristeten Verlängerung von Dienstverhältnissen, wenn hiedurch eine Gesamtdauer des Dienstverhältnisses von sechs Monaten aber nicht von einem Jahr überschritten wird, sowie in den Fällen der lit. c,
-  - e) zur einverständlichen Lösung des Dienstverhältnisses gemäß § 125 Abs. 1 Z 2, soweit nicht gemäß § 25 Abs. 2 Z 4 der Burgenländischen Gemeindeordnung 2003 – Bgld. GemO 2003, LGBl. Nr. 55/2003, die Bürgermeisterin oder der Bürgermeister zuständig ist, sowie zum Abschluss einer Vereinbarung über eine Abfertigung gemäß § 130 Abs. 2 Z 7,
-  - f) zur vorzeitige Auflösung des Dienstverhältnisses gemäß § 126, soweit nicht gemäß § 25 Abs. 2 Z 4 Bgld. GemO 2003 die Bürgermeisterin oder der Bürgermeister zuständig ist,
-  - g) zur Kündigung des Dienstverhältnisses gemäß § 127,
+  - e) zur einverständlichen Lösung von Dienstverhältnissen (§ 125 Abs. 1 Z 2) gemäß § 24 Abs. 1 Z 2 lit. b Bgld. GemO 2003 sowie zum Abschluss einer Vereinbarung über eine Abfertigung gemäß § 130 Abs. 2 Z 7 anlässlich der einverständlichen Lösung derartiger Dienstverhältnisse,
+  - f) zur vorzeitigen Auflösung von Dienstverhältnissen (§ 126) gemäß § 24 Abs. 1 Z 2 lit. b Bgld. GemO 2003,
+  - g) (Anm.: entfallen mit LGBl. Nr. 83/2016)
   - h) zur Zuerkennung und Bemessung von Erschwerniszulagen (§ 83), Gefahrenzulagen (§ 84) und Aufwandsentschädigungen (§ 85).
 - 2. der Gemeinderat
   - a) zur Erlassung von Verordnungen,
   - b) zur Entsendung von Gemeindebediensteten (§ 30),
-  - c) zur unbefristeten oder zur befristeten Aufnahme von Gemeindebediensteten für länger als ein Jahr sowie zur Änderung ihrer Dienstverträge,
+  - c) zur unbefristeten oder zur befristeten Aufnahme von Gemeindebediensteten für länger als ein Jahr, zur Änderung ihrer Dienstverträge sowie zur einverständlichen Lösung (§ 125 Abs. 1 Z 2) einschließlich des Abschlusses einer Abfertigungsvereinbarung (§ 130 Abs. 2 Z 7) und zur vorzeitigen Auflösung (§ 126) ihrer Dienstverhältnisse,
   - d) zur unbefristeten oder zur befristeten Verlängerung von Dienstverhältnissen, wenn hiedurch eine Gesamtdauer des Dienstverhältnisses von einem Jahr überschritten wird,
   - e) zum Abschluss von Sonderverträgen (§ 14),
   - f) zur Bestellung und Abberufung von Leiterinnen oder Leitern des Gemeindeamtes (§§ 18 und 20),
-  - g) sowie zur Zuerkennung und Bemessung von Belohnungen (§ 82) und von sonstigen in diesem Gesetz vorgesehenen Leistungen, auf die kein Rechtsanspruch besteht, sowie von freiwilligen Sozialleistungen.
+  - g) zur Zuerkennung und Bemessung von Belohnungen (§ 82) und von sonstigen in diesem Gesetz vorgesehenen Leistungen, auf die kein Rechtsanspruch besteht, sowie von freiwilligen Sozialleistungen,
+  - h) sowie zur Kündigung von Dienstverhältnissen gemäß § 127.
 
 ## § 135
 <!-- {"label":"§ 135","id":"LBG40016494","since":"2015-01-01"} -->
@@ -2028,7 +2030,7 @@ Bei Betreuungspersonen mit einer Gesamtverwendungsdauer von weniger als fünf Ja
 Unbeschadet des § 32 Abs. 1 des Gemeindebedienstetengesetzes 1971 ist dieser Abschnitt auf jene Betreuungspersonen anzuwenden, die bereits am 31. August 2016 als Betreuungsperson oder als pädagogische Fachkraft (§ 151a Abs. 1) in einem Dienstverhältnis zu einer burgenländischen Gemeinde gestanden sind und keine Erklärung nach § 157g abgegeben haben.
 
 ## § 150c
-<!-- {"label":"§ 150c","id":"LBG40018086","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
+<!-- {"label":"§ 150c","id":"LBG40019180","since":"2017-01-01","amended_by":"LGBl. Nr. 32/2017"} -->
 
 **§ 150c**
 **Monatsentgelt**
@@ -2074,7 +2076,7 @@ Dieser Abschnitt ist auf jene Betreuungspersonen anzuwenden, die ab dem 1. Septe
 Mindestens die Hälfte der Vor- und Nachbereitungszeit (§ 148 Abs. 2 und 4) ist in der Schule abzuleisten. Die in der Schule abzuleistende Vor- und Nachbereitungszeit ist unter Berücksichtigung der dienstlichen Erfordernisse durch einen Dienstplan möglichst gleichmäßig bleibend aufzuteilen. § 151o Abs. 2 und 3 ist mit der Maßgabe sinngemäß anzuwenden, dass an die Stelle einer wöchentlichen Aufsichtspflicht von zwei Stunden eine solche von einer Stunde tritt.
 
 ## § 151
-<!-- {"label":"§ 151","id":"LBG40018098","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
+<!-- {"label":"§ 151","id":"LBG40019181","since":"2017-01-01","amended_by":"LGBl. Nr. 32/2017"} -->
 
 **§ 151**
 **Monatsentgelt**
@@ -2116,7 +2118,7 @@ Das Monatsentgelt der Gemeindebediensteten des Entlohnungsschemas gb, Entlohnung
 (2) Auf Helferinnen und Helfer sind die Aufnahmevoraussetzungen des § 14 Abs. 2 Bgld. KBBG 2009 anzuwenden.
 
 ## § 151c
-<!-- {"label":"§ 151c","id":"LBG40018071","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
+<!-- {"label":"§ 151c","id":"LBG40019182","since":"2017-01-01","amended_by":"LGBl. Nr. 32/2017"} -->
 
 **§ 151c**
 **Einstufung**
@@ -2157,7 +2159,7 @@ getrennt festzulegen.
 (2) Der Dienstvertrag hat den Namen der vertretenen Person (die Namen der vertretenen Personen) zu enthalten.
 
 ## § 151e
-<!-- {"label":"§ 151e","id":"LBG40019183","since":"2016-09-01","amended_by":"LGBl. Nr. 32/2017"} -->
+<!-- {"label":"§ 151e","id":"LBG40019193","since":"2017-01-01","amended_by":"LGBl. Nr. 32/2017"} -->
 
 **§ 151e**
 **Dienstzulagen**
@@ -2447,6 +2449,13 @@ Auf die am 31. Oktober 2015 in einem Dienstverhältnis zur Gemeinde stehenden Ge
 **Anpassung der Wahrungszulagen für das Jahr 2016**
 Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach § 157a Abs. 6 oder Abs. 8 erhöhen sich bei übergeleiteten Gemeindebediensteten.
 
+## § 157j
+<!-- {"label":"§ 157j","id":"LBG40018501","since":"2017-01-01","amended_by":"LGBl. Nr. 83/2016"} -->
+
+**§ 157j**
+**Übergangsbestimmung zur Novelle LGBl. Nr. 83/2016**
+Auf Dienstverhältnisse, die vor dem 1. Jänner 2017 begründet worden sind, ist § 5 in der bis zum Ablauf des 31. Dezember 2016 geltenden Fassung anzuwenden.
+
 ## § 157l
 <!-- {"label":"§ 157l","id":"LBG40019197","since":"2016-09-01","amended_by":"LGBl. Nr. 32/2017"} -->
 
@@ -2535,7 +2544,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
 
 ## § 162
-<!-- {"label":"§ 162","id":"LBG40018082","since":"2016-07-22","amended_by":"LGBl. Nr. 52/2016"} -->
+<!-- {"label":"§ 162","id":"LBG40018500","since":"2017-01-01","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 162**
 **Inkrafttreten, Außerkrafttreten**
@@ -2564,6 +2573,7 @@ in Kraft; gleichzeitig treten § 6 Abs. 4 und 5, § 7 Abs. 3 Z 2, § 55 Abs. 5, 
 - 4. §§ 57, 58 Abs. 1, § 62 Abs. 1 und 3, § 144 Abs. 1 und § 151e Abs. 1 und 3 mit 1. Jänner 2016,
 - 5. das Inhaltsverzeichnis, §§ 88a und 90 Abs. 3, der 1. Abschnitt des VII. Hauptstückes, § 142, die Überschrift des § 143, §§ 143, 148 Abs. 2 und 4, § 149 Abs. 1, § 150a, der 2. Abschnitt des VII. Hauptstückes, §§ 150b und 150c, der 3. Abschnitt des VII. Hauptstückes, §§ 150d, 150e und 151, der 1. Abschnitt des VIIa. Hauptstückes, § 151a Abs. 1, §§ 151b, 151c Abs. 1, 1a, 3 und 5, § 151g Abs. 1 und 4, §§ 151h, 151i Abs. 1, § 151k, der 2. Abschnitt des VIIa. Hauptstückes, §§ 151l und 151m, der 3. Abschnitt des VIIa. Hauptstückes, §§ 151n, 151o, 151p, 157g, 157h, 157i, 158 Abs. 2 und § 160 Z 10 mit 1. September 2016; gleichzeitig treten § 15 Abs. 6 und § 144 außer Kraft.
 § 90 in der Fassung des Gesetzes LGBl. Nr. 52/2016, ist auf Dienstreisen und Dienstverrichtungen im Dienstort anzuwenden, die nach dem 31. August 2016 geendet haben.
+(11) Die Änderung des Inhaltsverzeichnisses, § 5 Abs. 3, § 18 Abs. 8 und 9, § 20 Abs. 3, § 62 Abs. 11, §§ 134 und 157j in der Fassung des Gesetzes LGBl. Nr. 83/2016 treten mit 1. Jänner 2017 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40018083","since":"2015-11-01"} -->
