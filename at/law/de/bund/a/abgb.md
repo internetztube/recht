@@ -3516,10 +3516,10 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 § 703. Um eine unter einer aufschiebenden Bedingung zugedachte Verlassenschaft zu erwerben, muss die bedachte Person den Eintritt der Bedingung erleben und in diesem Zeitpunkt erbfähig sein.
 
 ## § 705
-<!-- {"label":"§ 705","id":"NOR40172932","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 705","id":"NOR40193074","since":"2017-01-02","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **2. Befristung**
-§ 705. Ist der Eintritt des Ereignisses, auf das der Verstorbene das zugedachte Recht einschränkt hat, gewiss, so geht das zugedachte Recht wie andere unbedingte Rechte auch auf die Erben der bedachten Person über. In einem solchen Fall wird nur die Übergabe bis zum gesetzten Termin aufgeschoben.
+§ 705. Ist der Eintritt des Ereignisses, auf das der Verstorbene das zugedachte Recht eingeschränkt hat, gewiss, so geht das zugedachte Recht wie andere unbedingte Rechte auch auf die Erben der bedachten Person über. In einem solchen Fall wird nur die Übergabe bis zum gesetzten Termin aufgeschoben.
 
 ## § 706
 <!-- {"label":"§ 706","id":"NOR40172933","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
@@ -3802,10 +3802,10 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 § 751. Abweichungen von der in diesem Hauptstück bestimmten gesetzlichen Erbfolge, insbesondere für land- und forstwirtschaftliche Betriebe, sind gesondert geregelt.
 
 ## § 752
-<!-- {"label":"§ 752","id":"NOR40173046","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 752","id":"NOR40193075","since":"2017-01-02","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **V. Anrechnung beim Erbteil**
-§ 752. Bei der gewillkürten und bei der gesetzlichen Erbfolge muss sich der Erbe eine Schenkung unter Lebenden (§ 781) anrechnen lassen, wenn der Verstorben das letztwillig angeordnet oder mit dem Geschenknehmer vereinbart hat. Dieser Vertrag und seine Aufhebung bedürfen der Schriftform, bei Abschluss erst nach erfolgter Schenkung aber der Formvorschriften für einen Erbverzicht.
+§ 752. Bei der gewillkürten und bei der gesetzlichen Erbfolge muss sich der Erbe eine Schenkung unter Lebenden (§ 781) anrechnen lassen, wenn der Verstorbene das letztwillig angeordnet oder mit dem Geschenknehmer vereinbart hat. Dieser Vertrag und seine Aufhebung bedürfen der Schriftform, bei Abschluss erst nach erfolgter Schenkung aber der Formvorschriften für einen Erbverzicht.
 
 ## § 753
 <!-- {"label":"§ 753","id":"NOR40173047","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
@@ -3839,10 +3839,10 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 § 757. Pflichtteilsberechtigt sind die Nachkommen sowie der Ehegatte oder eingetragene Partner des Verstorbenen.
 
 ## § 758
-<!-- {"label":"§ 758","id":"NOR40172971","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 758","id":"NOR40193076","since":"2017-01-02","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 § 758. (1) Einer in § 757 angeführten Person steht ein Pflichtteil zu, wenn ihr bei gesetzlicher Erbfolge ein Erbrecht zustünde, sie nicht enterbt wurde und nicht auf den Pflichtteil verzichtet worden ist.
-(2) Den Nachkommen einer erbunfähigen oder enterbten vorverstorbenen Person steht ein Pflichtteil zu, wenn sie die Voraussetzungen des Abs. 1 erfüllen. Der Verzicht auf den Pflichtteil und die Ausschlagung der Erbschaft erstrecken sich im Zweifel auch auf die Nachkommen. Die Nachkommen eines vorverstorbenen Pflichtteilsberechtigten, dessen Pflichtteil gemindert worden ist, müssen sich mit dem geminderten Pflichtteil begnügen, wenn auch für sie die Voraussetzungen für die Minderung vorliegen (§ 776 Abs. 1 und 2).
+(2) Den Nachkommen einer erbunfähigen, enterbten oder vorverstorbenen Person steht ein Pflichtteil zu, wenn sie die Voraussetzungen des Abs. 1 erfüllen. Der Verzicht auf den Pflichtteil und die Ausschlagung der Erbschaft erstrecken sich im Zweifel auch auf die Nachkommen. Die Nachkommen eines vorverstorbenen Pflichtteilsberechtigten, dessen Pflichtteil gemindert worden ist, müssen sich mit dem geminderten Pflichtteil begnügen, wenn auch für sie die Voraussetzungen für die Minderung vorliegen (§ 776 Abs. 1 und 2).
 (3) Eine in ihrem Pflichtteil verkürzte Person kann sich auch dann auf ihre Pflichtteilsberechtigung stützen, wenn ihr ein Erbrecht aus einem Erbvertrag, einem letzten Willen oder dem Gesetz gebührt.
 
 ## § 759
@@ -7738,10 +7738,10 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1444. In allen Fällen, in welchen der Gläubiger berechtiget ist, sich seines Rechtes zu begeben, kann er demselben auch zum Vortheile seines Schuldners entsagen, und hierdurch die Verbindlichkeit des Schuldners aufheben.
 
 ## § 1445
-<!-- {"label":"§ 1445","id":"NOR12019191","since":"1812-01-01"} -->
+<!-- {"label":"§ 1445","id":"NOR40193082","since":"2017-01-02","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **4) Vereinigung.**
-§ 1445. So oft auf was immer für eine Art das Recht mit der Verbindlichkeit in Einer Person vereiniget wird, erlöschen beyde; außer, wenn es dem Gläubiger noch frey steht, eine Absonderung seiner Rechte zu verlangen, (§§. 802 und 812), oder wenn Verhältnisse von ganz verschiedener Art eintreten. Daher wird durch die Nachfolge des Schuldners in die Verlassenschaft seines Gläubigers in den Rechten der Erbschaftsgläubiger, der Miterben oder Legatare, und durch die Beerbung des Schuldners und Bürgen in den Rechten des Gläubigers nichts geändert.
+§ 1445. So oft auf was immer für eine Art das Recht mit der Verbindlichkeit in Einer Person vereiniget wird, erlöschen beyde; außer, wenn es dem Gläubiger noch frey steht, eine Absonderung seiner Rechte zu verlangen, (§§. 802 und 812), oder wenn Verhältnisse von ganz verschiedener Art eintreten. Daher wird durch die Nachfolge des Schuldners in die Verlassenschaft seines Gläubigers in den Rechten der Erbschaftsgläubiger, der Miterben oder Vermächtnisnehmer, und durch die Beerbung des Schuldners und Bürgen in den Rechten des Gläubigers nichts geändert.
 
 ## § 1446
 <!-- {"label":"§ 1446","id":"NOR12019192","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
