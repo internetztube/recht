@@ -4330,7 +4330,8 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 **Internationales Exekutionsrecht**
 **Erster Abschnitt**
 **Allgemeine Bestimmungen**
-(Anm.: § 403 tritt mit 2.1.2017 in Kraft)
+**Allgemeines**
+§ 403. Akte und Urkunden, die im Ausland errichtet wurden (ausländische Exekutionstitel), bedürfen zur Vollstreckung einer Vollstreckbarerklärung im Inland, soweit sie nicht aufgrund einer völkerrechtlichen Vereinbarung oder eines Rechtsakts der Europäischen Union ohne gesonderte Vollstreckbarerklärung zu vollstrecken sind.
 
 ## § 404
 <!-- {"label":"§ 404","id":"NOR40187934","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
@@ -4355,7 +4356,7 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 
 **Zweiter Abschnitt**
 **Vollstreckbarerklärung und Anerkennung von Akten und Urkunden, die im Ausland errichtet wurden**
-(Anm.: § 406 tritt mit 2.1.2017 in Kraft)
+§ 406. Akte und Urkunden sind für vollstreckbar zu erklären, wenn die Akte und Urkunden nach den Bestimmungen des Staates, in dem sie errichtet wurden, vollstreckbar sind und die Gegenseitigkeit durch Staatsverträge oder durch Verordnungen verbürgt ist.
 
 ## § 407
 <!-- {"label":"§ 407","id":"NOR40187889","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
@@ -4443,28 +4444,42 @@ so sind die vorstehenden Bestimmungen sinngemäß anzuwenden.
 
 **Dritter Abschnitt**
 **Exekution auf Grund von Akten und Urkunden supranationaler Organisationen**
-(Anm.: § 417 tritt mit 2.1.2017 in Kraft)
+§ 417. Akte und Urkunden supranationaler Organisationen, denen Österreich angehört, sind, unabhängig davon, ob sie im Geltungsgebiet oder außerhalb des Geltungsgebiets dieses Gesetzes errichtet worden sind, ausländischen Akten und Urkunden gleichgestellt.
 
 ## § 418
 <!-- {"label":"§ 418","id":"NOR40187936","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Vierter Abschnitt**
 **Keine Vollstreckbarerklärung**
-(Anm.: § 418 tritt mit 2.1.2017 in Kraft)
+**Frist für Versagungsanträge**
+§ 418. (1) Setzt die Bewilligung der Exekution aufgrund von ausländischen Exekutionstiteln nicht eine Vollstreckbarerklärung voraus, so kann die verpflichtete Partei Gründe, die der Vollstreckung im Inland entgegenstehen (Versagungsgründe), mit Einstellungsantrag geltend machen.
+(2) Die Einstellung nach Abs. 1 kann nur innerhalb von acht Wochen nach Zustellung der Exekutionsbewilligung beantragt werden.
+(3) Sofern Versagungsgründe auf Tatsachen beruhen, die erst nach Zustellung der Exekutionsbewilligung entstanden sind oder von denen die verpflichtete Partei durch ein unvorhergesehenes oder unabwendbares Ereignis ohne ihr Verschulden oder auf Grund eines minderen Grades des Versehens keine Kenntnis erlangt hat, beginnt die Frist mit dem Tag zu laufen, an dem die verpflichtete Partei von diesen Tatsachen Kenntnis erlangen konnte. Die verpflichtete Partei hat diese Umstände in ihrem Einstellungsantrag anzuführen und die Mittel zu ihrer Glaubhaftmachung anzugeben.
+(4) Ein weiterer Rekurs gegen die Entscheidung, mit der über einen Rekurs gegen die Entscheidung über die Versagung der Vollstreckung oder Abweisung eines solchen Antrags entschieden wird, ist nicht deshalb unzulässig, weil das Gericht zweiter Instanz die angefochtene Entscheidung zur Gänze bestätigt hat.
 
 ## § 419
 <!-- {"label":"§ 419","id":"NOR40187885","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Fünfter Abschnitt**
 **Bestätigung über die Vollstreckbarkeit**
-(Anm.: § 419 tritt mit 2.1.2017 in Kraft)
+**Europäischer Vollstreckungstitel**
+§ 419. (1) Eine für die Vollstreckung im Ausland erforderliche Bestätigung über die Vollstreckbarkeit oder den Inhalt eines in § 1 Z 1 bis 9 genannten Exekutionstitels wird auf Antrag von jenem Gericht erteilt, das in erster Instanz zuständig war. Auf die Aufhebung oder Berichtigung einer solchen Bestätigung ist § 7 Abs. 3 entsprechend anzuwenden.
+(2) Bei den in § 1 Z 10 bis 15 genannten Exekutionstiteln obliegt die Erteilung, Aufhebung oder Berichtigung der in Abs. 1 genannten Bestätigung jener Stelle, die den Exekutionstitel erlassen oder beurkundet hat.
+(3) Bei den in § 1 Z 17 genannten Exekutionstiteln obliegt die Erteilung der in Abs. 1 genannten Bestätigung und deren Berichtigung jenem Notar, der den Notariatsakt aufgenommen hat, im Verhinderungsfall dem nach §§ 119, 146, 149 NO berufenen Amtsträger. Für die Aufhebung der vom Notar erteilten Bestätigung ist das nach den Prozessgesetzen zur Entscheidung über die Bestreitung der Exekutionskraft eines Notariatsakts berufene Gericht zuständig (§ 4 NO).
 
 ## § 420
 <!-- {"label":"§ 420","id":"NOR40187900","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Sechster Abschnitt**
 **Begleitregelungen zur EuSchMaVO**
-(Anm.: § 420 tritt mit 2.1.2017 in Kraft)
+**Zuständigkeit**
+§ 420. (1) Das Bezirksgericht, bei dem die geschützte Person ihren allgemeinen Gerichtsstand in Streitsachen hat, ist zuständig für
+- 1. die Anordnung der Vollstreckung einer ausländischen Schutzmaßnahme nach der Verordnung (EU) Nr. 606/2013 über die gegenseitige Anerkennung von Schutzmaßnahmen in Zivilsachen (EuSchMaVO) und die Entscheidung über den Exekutionsantrag aufgrund einer solchen Schutzmaßnahme sowie
+- 2. die Anpassung nach Art. 11 EuSchMaVO.
+Hat die geschützte Person ihren allgemeinen Gerichtsstand in Streitsachen nicht im Inland, so ist das Bezirksgericht Innere Stadt Wien zuständig.
+(2) Das Bezirksgericht, das die Vollstreckung einer Schutzmaßnahme angeordnet oder das die Exekution bewilligt hat, ist zuständig für
+- 1. die Versagung der Anerkennung oder der Vollstreckung nach Art. 13 EuSchMaVO und
+- 2. die Aufhebung der Anerkennung oder der Vollstreckung nach Art. 14 Abs. 2 EuSchMaVO.
 
 ## § 421
 <!-- {"label":"§ 421","id":"NOR40187901","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
