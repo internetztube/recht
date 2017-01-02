@@ -160,7 +160,7 @@ language_status: "official"
 - 6. Entscheidungen, bei denen ausländisches Recht anzuwenden ist.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40066101","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
+<!-- {"label":"§ 17","id":"NOR40187856","since":"2017-01-02","amended_by":"BGBl. I Nr. 98/2016"} -->
 
 **Wirkungskreis in Zivilprozeß- und Exekutionssachen**
 § 17. (1) Der Wirkungskreis in Zivilprozeßsachen umfaßt ausschließlich die Geschäfte nach § 16 Abs. 1.
@@ -170,12 +170,13 @@ language_status: "official"
   - b) auf das bewegliche Vermögen nach den §§ 249 bis 345 EO;
 - 2. die Exekution zur Sicherstellung nach den §§ 371, 372 EO sowie auf Grund von Sicherstellungsaufträgen nach den §§ 232, 233 BAO oder diesen vergleichbaren Bestimmungen durch die im § 374 Abs. 1 EO angeführten Exekutionsmittel, ausgenommen die Zwangsverwaltung;
 - 3. die Aufnahme eines Vermögensverzeichnisses;
-- 4. im Zusammenhang mit den in Z 1 und 2 angeführten Geschäften die Entscheidung über Aufschiebungsanträge nach § 42 Abs. 1 Z 2 a, 3, 4 und 6 EO, nach den §§ 7 Abs. 2 dritter Satz und 9 Abs. 3 GEG 1962 oder über Aufschiebungsanträge anläßlich eines Antrages auf Aufhebung einer gesetzwidrig oder irrtümlich erteilten Bestätigung der Vollstreckbarkeit;
-- 5. die Beschlüsse nach § 21 Abs. 2 GGG sowie die Berichtigung solcher Beschlüsse (§ 6a Abs. 2 zweiter Satz GEG 1962);
+- 4. im Zusammenhang mit den in Z 1 und 2 angeführten Geschäften die Entscheidung über Aufschiebungsanträge nach § 42 Abs. 1 Z 2a, 3, 4 und 6, § 45a sowie § 264a EO, nach den §§ 7 Abs. 2 dritter Satz und 9 Abs. 3 GEG 1962 oder über Aufschiebungsanträge anläßlich eines Antrages auf Aufhebung einer gesetzwidrig oder irrtümlich erteilten Bestätigung der Vollstreckbarkeit;
+- 5. die Beschlüsse nach § 21 Abs. 2 GGG sowie die Berichtigung solcher Beschlüsse;
 - 6. die Entscheidung über Vollzugsbeschwerden im Zusammenhang mit der Exekution auf bewegliche körperliche Sachen.
 (3) Dem Richter bleiben vorbehalten:
-- 1. die Vollstreckbarerklärung ausländischer Exekutionstitel und das Exekutionsverfahren bis zum Eintritt der Rechtskraft dieser Entscheidung einschließlich der Bewilligung der Exekution sowie
-- 2. die Festsetzung des Schadens sowie die Auferlegung einer Mutwillensstrafe nach § 54g EO.
+- 1. die Vollstreckbarerklärung und die Anpassung eines ausländischen Exekutionstitels sowie das Exekutionsverfahren bis zum Eintritt der Rechtskraft dieser Entscheidungen einschließlich der Bewilligung der Exekution,
+- 2. die Versagung der Vollstreckung eines ausländischen Exekutionstitels sowie
+- 3. die Festsetzung des Schadens und die Auferlegung einer Mutwillensstrafe nach § 54g EO.
 
 ## § 17a
 <!-- {"label":"§ 17a","id":"NOR40118721","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
