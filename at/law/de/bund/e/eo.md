@@ -88,14 +88,6 @@ Executionstitel im Sinne des gegenwärtigen Gesetzes sind die nachfolgenden im G
 (5) Mit dem Antrage auf Aufhebung der Bestätigung kann der Antrag auf Einstellung (§ 39 Z 9) oder auf Aufschiebung (§ 42 Absatz 2) verbunden werden; diese Anträge sind, wenn sie nicht beim Exekutionsgericht gestellt werden, an dieses zur Erledigung zu leiten.
 (6) Das Recht, die Exekutionsbewilligung auf Grund eines ausländischen Exekutionstitels oder auf Grund von Schiedssprüchen durch Rekurs oder durch die Klage nach § 36 anzufechten, bleibt unberührt.
 
-## § 7a
-<!-- {"label":"§ 7a","id":"NOR40066124","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
-
-**Europäischer Vollstreckungstitel**
-§ 7a. (1) Eine für die Vollstreckung im Ausland erforderliche Bestätigung über die Vollstreckbarkeit oder den Inhalt eines in § 1 Z 1 bis 9 genannten Exekutionstitels wird auf Antrag von jenem Gericht erteilt, das in erster Instanz zuständig war. Auf die Aufhebung oder Berichtigung einer solchen Bestätigung ist § 7 Abs. 3 entsprechend anzuwenden.
-(2) Bei den in § 1 Z 10 bis 15 genannten Exekutionstiteln obliegt die Erteilung, Aufhebung oder Berichtigung der in Abs. 1 genannten Bestätigung jener Stelle, die den Exekutionstitel erlassen oder beurkundet hat.
-(3) Bei den in § 1 Z 17 genannten Exekutionstiteln obliegt die Erteilung der in Abs. 1 genannten Bestätigung und deren Berichtigung jenem Notar, der den Notariatsakt aufgenommen hat, im Verhinderungsfall dem nach §§ 119, 146, 149 NO berufenen Amtsträger. Für die Aufhebung der vom Notar erteilten Bestätigung ist das nach den Prozessgesetzen zur Entscheidung über die Bestreitung der Exekutionskraft eines Notariatsakts berufene Gericht zuständig (§ 4 NO).
-
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12020929","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
 
@@ -233,13 +225,13 @@ Wenn die Execution auf ein unbewegliches, in einer Landtafel, in einem Berg- ode
 (2) Sind bei einem Gericht zumindest zwei Gerichtsvollzieher tätig, so sind die Geschäfte nach Gebieten aufzuteilen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40096245","since":"2008-03-01","amended_by":"BGBl. I Nr. 37/2008"} -->
+<!-- {"label":"§ 25","id":"NOR40187886","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Thätigkeit der Vollstreckungsorgane.**
 **§. 25.**
 (1) Die Vollstreckungsorgane haben sich bei Ausübung ihrer Tätigkeit innerhalb des ihnen durch das Gesetz zugewiesenen Wirkungskreises und der erteilten Aufträge zu halten. Die Vollstreckungsorgane haben die ihnen zugeteilten Aufträge ohne Verzug und unter Bedachtnahme auf eine Minimierung der Wegstrecken möglichst nach der Reihenfolge ihrer Zuteilung zu vollziehen.
-(2) Die Übergabe des Exekutionsakts an das Vollstreckungsorgan enthält den Auftrag, Exekutionshandlungen so lange vorzunehmen, bis der Auftrag erfüllt ist oder feststeht, dass er nicht erfüllt werden kann. Hat das Vollstreckungsorgan Vollzugshandlungen erst nach Erlag einer Sicherheit zu setzen, so ist der Vollzugsauftrag erst nach Erlag der Sicherheit zu erteilen.
-(3) Das Vollstreckungsorgan hat die erste Vollzugshandlung innerhalb von vier Wochen ab Erhalt des Vollzugsauftrags durchzuführen. Das Vollstreckungsorgan darf, soweit nichts anderes im Gesetz vorgesehen ist, den Verpflichteten von einer bevorstehenden Vollzugshandlung nicht benachrichtigen.
+(2) Die Übergabe des Exekutionsakts an das Vollstreckungsorgan enthält den Auftrag, Exekutionshandlungen so lange vorzunehmen, bis der Auftrag erfüllt ist oder feststeht, dass er nicht erfüllt werden kann. Hat das Vollstreckungsorgan Vollzugshandlungen erst nach Erlag einer Sicherheit zu setzen, so ist der Vollzugsauftrag erst nach Erlag der Sicherheit zu erteilen. Sonst ist der Vollzugsauftrag sofort zu erteilen, auch bei Bewilligung im vereinfachten Bewilligungsverfahren.
+(3) Das Vollstreckungsorgan hat die erste Vollzugshandlung innerhalb von vier Wochen ab Erhalt des Vollzugsauftrags durchzuführen. Die Frist beträgt sechs Wochen, wenn das Vollzugsgebiet zum überwiegenden Teil in einem dünn und verstreut besiedelten ländlichen Gebiet liegt. Das Vollstreckungsorgan darf, soweit nichts anderes im Gesetz vorgesehen ist, den Verpflichteten von einer bevorstehenden Vollzugshandlung nicht benachrichtigen.
 
 ## § 25a
 <!-- {"label":"§ 25a","id":"NOR40041552","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
@@ -426,7 +418,7 @@ so hat er seine bezüglichen Einwendungen, falls sie nicht mittels Recurs gegen 
 (2) Außerdem ist die Execution einzuschränken, wenn sie in größerem Umfange vollzogen wurde, als zur Erzielung vollständiger Befriedigung des Gläubigers nothwendig ist. Der Entscheidung über einen darauf gerichteten Antrag hat eine Einvernehmung des betreibenden Gläubigers voranzugehen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40163854","since":"2015-01-01","amended_by":"BGBl. I Nr. 69/2014"} -->
+<!-- {"label":"§ 42","id":"NOR40187887","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **§. 42.**
 (1) Die Aufschiebung (Hemmung) der Execution kann auf Antrag angeordnet werden:
@@ -439,7 +431,8 @@ so hat er seine bezüglichen Einwendungen, falls sie nicht mittels Recurs gegen 
 - 6. wenn eine Einberufung der Verlassenschaftsgläubiger (§. 813 a. b. G. B.) bewilligt wird;
 - 7. wenn der die Execution bewilligende Beschluss des Gerichtes mittels Recurs angefochten wird;
 - 8. wenn gegen einen Vorgang des Executionsvollzuges Beschwerde geführt wird und die für die Entscheidung darüber erforderliche Einvernehmung der Parteien oder sonstigen Betheiligten nicht unverzüglich stattfinden kann (§. 68);
-- 9. wenn die Aufhebung oder Abänderung der rechtskräftigen Vollstreckbarerklärung beantragt wird.
+- 9. wenn die Aufhebung oder Abänderung der rechtskräftigen Vollstreckbarerklärung beantragt wird;
+- 10. wenn gegen die Anpassung des Exekutionstitels Widerspruch erhoben wird.
 (2) Die Aufschiebung der Exekution kann ferner in den Fällen des § 7 Absatz 3 und 4, auf Begehren der Stelle, der die Aufhebung obliegt, oder auf Antrag eines Beteiligten angeordnet werden.
 (3) Mit dem Antrag auf Aufhebung der Bestätigung der Vollstreckbarkeit kann der Antrag auf Aufschiebung der Exekution verbunden werden. Dieser Antrag ist, wenn er nicht bei dem Gericht eingebracht wird, das die Bestätigung der Vollstreckbarkeit erteilt hat, an dieses zur Erledigung zu leiten.
 
@@ -834,118 +827,6 @@ Wenn sich mit Rücksicht auf die Höhe der Beträge, die wahrscheinliche Dauer d
 **§. 78.**
 (1) Soweit in diesem Gesetze nichts anderes angeordnet ist, haben auch im Executionsverfahren die allgemeinen Bestimmungen der Civilprocessordnung über die Parteien, das Verfahren und die mündliche Verhandlung, über den Beweis, die Beweisaufnahme und über die einzelnen Beweismittel, über richterliche Beschlüsse und über das Rechtsmittel des Recurses zur Anwendung zu kommen.
 (2) Nicht anzuwenden sind die Bestimmungen über die Hemmung von Fristen und die Erstreckung von Tagsatzungen nach § 222 ZPO.
-
-## § 79
-<!-- {"label":"§ 79","id":"NOR40188009","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
-
-§ 79. (1) Die Bewilligung der Exekution auf Grund von Akten und Urkunden, die im Ausland errichtet wurden und nicht zu den in § 2 bezeichneten Exekutionstiteln gehören (ausländische Exekutionstitel), setzt voraus, daß sie für Österreich für vollstreckbar erklärt wurden.
-(2) Akte und Urkunden sind für vollstreckbar zu erklären, wenn die Akte und Urkunden nach den Bestimmungen des Staates, in dem sie errichtet wurden, vollstreckbar sind und die Gegenseitigkeit durch Staatsverträge oder durch Verordnungen verbürgt ist.
-
-## § 80
-<!-- {"label":"§ 80","id":"NOR40124511","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
-
-**§. 80.**
-Einem Antrag auf Vollstreckbarerklärung, der sich auf ein Erkenntnis eines ausländischen Gerichts oder einer sonstigen Behörde, auf einen vor diesen geschlossenen Vergleich oder auf eine ausländische öffentliche Urkunde gründet, ist überdies nur dann stattzugeben:
-- 1. wenn die Rechtssache nach Maßgabe der im Inlande über die Zuständigkeit geltenden Bestimmungen im auswärtigen Staate anhängig gemacht werden konnte;
-- 2. wenn die Ladung oder Verfügung, durch die das Verfahren vor dem auswärtigen Gerichte oder der auswärtigen Behörde eingeleitet wurde, der Person, wider welche Execution geführt werden soll, entweder in dem betreffenden auswärtigen Gebiete oder mittels Gewährung der Rechtshilfe in einem anderen Staatsgebiete oder im Inlande nach den für die Zustellung von Klagen geltenden Vorschriften zugestellt wurde;
-- 3. wenn das Erkenntnis gemäß dem darüber vorliegenden Zeugnisse der ausländischen Gerichts- oder sonstigen Behörde nach dem für letztere geltenden Rechte einem die Vollstreckbarkeit hemmenden Rechtszuge nicht mehr unterliegt.
-
-## § 81
-<!-- {"label":"§ 81","id":"NOR12038102","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
-
-**Versagungsgründe**
-§ 81. Die Vollstreckbarerklärung ist ungeachtet des Vorhandenseins der in §§ 79 und 80 angeführten Bedingungen zu versagen:
-- 1. wenn es dem Antragsgegner wegen einer Unregelmäßigkeit des Verfahrens nicht möglich war, sich an dem vor dem ausländischen Gericht oder der ausländischen Behörde stattfindenden Verfahren zu beteiligen;
-- 2. wenn durch die Vollstreckbarerklärung eine Handlung erzwungen werden soll, die nach dem Recht des Inlands entweder überhaupt unerlaubt oder nicht erzwingbar ist;
-- 3. wenn durch die Vollstreckbarerklärung ein Rechtsverhältnis zur Anerkennung oder ein Anspruch zur Verwirklichung gelangen soll, dem durch das inländische Gesetz im Inland aus Rücksichten der öffentlichen Ordnung oder der Sittlichkeit die Gültigkeit oder Klagbarkeit versagt ist.
-
-## § 82
-<!-- {"label":"§ 82","id":"NOR40009499","since":"2002-03-01","amended_by":"BGBl. I Nr. 59/2000"} -->
-
-**Zuständigkeit**
-§ 82. Für die Vollstreckbarerklärung ist zuständig:
-- 1. das Bezirksgericht, bei dem der Verpflichtete seinen Wohnsitz oder Sitz hat, oder
-- 2. das nach §§ 18 und 19 bezeichnete Bezirksgericht, in Wien das nach dem Bezirksgerichts-Organisationsgesetz für Wien in Exekutionssachen zuständige Gericht.
-
-## § 83
-<!-- {"label":"§ 83","id":"NOR12038104","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
-
-**Verfahren**
-§ 83. (1) Über den Antrag auf Vollstreckbarerklärung ist ohne vorhergehende mündliche Verhandlung und ohne Einvernehmung des Gegners mit Beschluß zu entscheiden.
-(2) Soweit nicht in diesem Titel etwas anderes bestimmt ist, sind die Bestimmungen über die Exekution inländischer Akte und Urkunden sinngemäß anzuwenden.
-
-## § 84
-<!-- {"label":"§ 84","id":"NOR40009500","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
-
-**Rekurs**
-§ 84. (1) Im Verfahren über einen Rekurs gegen einen Beschluss über den Antrag auf Vollstreckbarerklärung ist § 521a ZPO mit der Maßgabe sinngemäß anzuwenden, dass die Fristen für Rekurs und Rekursbeantwortung jeweils einen Monat betragen.
-(2) Wird dem Antrag auf Vollstreckbarerklärung ganz oder teilweise stattgegeben, so gilt für den Rekurs des Antragsgegners an das Gericht zweiter Instanz Folgendes:
-- 1. Befindet sich der Wohnsitz oder Sitz des Antragsgegners nicht im Inland und stellt der Rekurs dessen erste Möglichkeit dar, sich am Verfahren zu beteiligen, so beträgt die Frist für den Rekurs zwei Monate. Die Frist für die Rekursbeantwortung beträgt auch in diesem Fall einen Monat.
-- 2. Im Rekurs gegen die Vollstreckbarerklärung können Gründe für deren Versagung auch dann geltend gemacht werden, wenn sie in erster Instanz nicht aktenkundig waren. Der Antragsgegner ist dabei zur gleichzeitigen Geltendmachung aller nicht aktenkundigen Versagungsgründe bei sonstigem Ausschluss verpflichtet.
-(3) Wird der Antrag auf Vollstreckbarerklärung ganz oder teilweise abgewiesen und erhebt der Antragsteller dagegen Rekurs, so ist auf die Rekursbeantwortung des Antragsgegners Abs. 2 Z 1 erster Satz und Z 2 entsprechend anzuwenden.
-(4) Gegen die Entscheidung über einen wegen der Erteilung oder Versagung der Vollstreckbarerklärung erhobenen Rekurs ist ein weiterer Rekurs nicht deshalb unzulässig, weil das Gericht zweiter Instanz die angefochtene erstinstanzliche Entscheidung zur Gänze bestätigt hat.
-(5) Ist der ausländische Exekutionstitel nach den Rechtsvorschriften des Ursprungsstaates noch nicht rechtskräftig, so kann das mit einem Rekurs gegen die Entscheidung über den Antrag auf Vollstreckbarerklärung befasste Gericht auf Antrag des Antragsgegners das Verfahren zur Vollstreckbarerklärung bis zum Eintritt der Rechtskraft des ausländischen Exekutionstitels unterbrechen, wobei es dem Antragsgegner eine angemessene Frist für das Einlegen eines Rechtsmittels im Ursprungsstaat setzen kann. Das Gericht kann außerdem die Vornahme bereits zulässiger Exekutionshandlungen davon abhängig machen, dass der betreibende Gläubiger eine vom Gericht nach freiem Ermessen zu bestimmende Sicherheit für den dem Verpflichteten drohenden Schaden leistet.
-
-## § 84a
-<!-- {"label":"§ 84a","id":"NOR12038106","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
-
-**Exekutionsantrag und Vollzug**
-§ 84a. (1) Mit dem Antrag auf Vollstreckbarerklärung kann der Antrag auf Bewilligung der Exekution verbunden werden. Über beide Anträge hat das Gericht zugleich zu entscheiden.
-(2) Wenn bis zur Vornahme von Verwertungshandlungen über den Antrag auf Vollstreckbarerklärung nicht rechtskräftig entschieden ist, hat das Exekutionsgericht von Amts wegen mit dem weiteren Vollzug bis zum Eintritt der Rechtskraft dieser Entscheidung innezuhalten.
-
-## § 84b
-<!-- {"label":"§ 84b","id":"NOR12038107","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
-
-**Wirkung der Vollstreckbarerklärung**
-§ 84b. Nach Eintritt der Rechtskraft der Vollstreckbarerklärung ist der ausländische Exekutionstitel wie ein inländischer zu behandeln. Ihm kommt aber nie mehr Wirkung als im Ursprungsstaat zu.
-
-## § 84c
-<!-- {"label":"§ 84c","id":"NOR12038108","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
-
-**Aufhebung und Abänderung der Vollstreckbarerklärung**
-§ 84c. (1) Wird der Exekutionstitel im Ursprungsstaat nach Rechtskraft der Vollstreckbarerklärung aufgehoben oder abgeändert, so kann der Verpflichtete die Aufhebung oder Abänderung der Vollstreckbarerklärung beantragen. Dieser Antrag kann mit einem Antrag auf Einstellung oder Einschränkung der Exekution verbunden werden.
-(2) Über den Antrag auf Aufhebung oder Abänderung der Vollstreckbarerklärung hat das für die Vollstreckbarerklärung in erster Instanz zuständige Gericht nach Anhörung des betreibenden Gläubigers mit Beschluß zu entscheiden.
-
-## § 85
-<!-- {"label":"§ 85","id":"NOR12038109","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
-
-**Anerkennung**
-§ 85. Wird die Feststellung beantragt, ob Akte und Urkunden anzuerkennen sind, die
-- 1. im Ausland errichtet wurden,
-- 2. eine vermögensrechtliche Angelegenheit zum Gegenstand haben und
-- 3. einer Vollstreckung nicht zugänglich sind,
-so sind die vorstehenden Bestimmungen sinngemäß anzuwenden.
-
-## § 86
-<!-- {"label":"§ 86","id":"NOR40041567","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
-
-§ 86. (1) Die vorstehenden Bestimmungen sind nicht anzuwenden, soweit nach Völkerrecht oder in Rechtsakten der Europäischen Union anderes bestimmt ist.
-(2) Ist zur Vollstreckbarerklärung eines ausländischen Titels auf Grund besonderer Vorschriften eine andere Behörde als das nach § 82 zuständige Gericht berufen, so sind von den Bestimmungen des Zweiten Titels § 84a Abs. 2 und § 84b anzuwenden.
-
-## § 86a
-<!-- {"label":"§ 86a","id":"NOR40188010","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
-
-§ 86a. Akte und Urkunden supranationaler Organisationen, denen Österreich angehört, sind, unabhängig davon, ob sie im Geltungsgebiet oder außerhalb des Geltungsgebiets dieses Gesetzes errichtet worden sind, ausländischen Akten und Urkunden gleichgestellt.
-
-## § 86b
-<!-- {"label":"§ 86b","id":"NOR40187988","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
-
-**Zuständigkeit**
-§ 86b. (1) Das Bezirksgericht, bei dem die geschützte Person ihren allgemeinen Gerichtsstand in Streitsachen hat, ist zuständig für
-- 1. die Anordnung der Vollstreckung einer ausländischen Schutzmaßnahme nach der Verordnung (EU) Nr. 606/2013 über die gegenseitige Anerkennung von Schutzmaßnahmen in Zivilsachen (EuSchMaVO) und die Entscheidung über den Exekutionsantrag aufgrund einer solchen Schutzmaßnahme sowie
-- 2. die Anpassung nach Art. 11 EuSchMaVO.
-Hat die geschützte Person ihren allgemeinen Gerichtsstand in Streitsachen nicht im Inland, so ist das Bezirksgericht Innere Stadt Wien zuständig.
-(2) Das Bezirksgericht, das die Vollstreckung einer Schutzmaßnahme angeordnet oder das die Exekution bewilligt hat, ist zuständig für
-- 1. die Versagung der Anerkennung oder der Vollstreckung nach Art. 13 EuSchMaVO und
-- 2. die Aufhebung der Anerkennung oder der Vollstreckung nach Art. 14 Abs. 2 EuSchMaVO.
-
-## § 86c
-<!-- {"label":"§ 86c","id":"NOR40163858","since":"2015-01-11","amended_by":"BGBl. I Nr. 69/2014"} -->
-
-**Verfahren bei der Anpassung von Schutzmaßnahmen**
-§ 86c. (1) Die geschützte Person hat im Antrag auf Anpassung der Schutzmaßnahme (Art. 11 EuSchMaVO) die begehrte Anpassung anzugeben.
-(2) Das Gericht hat über den Antrag ohne Anhörung der gefährdenden Person zu entscheiden; diese kann gegen den Beschluss auf Anpassung Widerspruch im Sinne des § 397 Abs. 2 erheben.
-(3) Die Kostenersatzpflicht im Verfahren über die Anpassung der Schutzmaßnahme richtet sich nach den Bestimmungen der ZPO.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR40096253","since":"2008-03-01","amended_by":"BGBl. I Nr. 37/2008"} -->
@@ -2589,11 +2470,12 @@ Auskünfte aus dem Pfändungsregister sind allen Personen zu ertheilen, welche g
 (2) Wenn die Sache vor rechtskräftiger Entscheidung über die Klage im Executionszuge verkauft wird und der klägerische Anspruch genügend bescheinigt ist, kann auf Antrag vom Gerichte die einstweilige Hinterlegung des Erlöses angeordnet werden.
 
 ## § 259
-<!-- {"label":"§ 259","id":"NOR40041578","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+<!-- {"label":"§ 259","id":"NOR40187903","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Verwahrung.**
 **§. 259.**
 (1) Die Pfandstücke sind auf Antrag des betreibenden Gläubigers in Verwahrung zu nehmen, Gegenstände, die sich zum gerichtlichen Erlag eignen, können auch von Amts wegen verwahrt werden. Ist eine sofortige Verwahrung nicht möglich, so können zur Vorbereitung der Verwahrung auch Maßnahmen gesetzt werden, die eine Verbringung der Pfandsache oder Verfügungen hierüber verhindern.
+(1a) Zum gerichtlichen Erlag eignen sich kleine Gegenstände, insbesondere technische Geräte, wertvolle Bild- und Tonträger, Zeitschriften, Bücher und Musikinstrumente.
 (2) Der Antrag auf Einleitung einer Verwahrung kann mit dem Antrage auf Bewilligung der Pfändung verbunden werden. Müssen die Gegenstände durch Transportmittel zum Verwahrer gebracht werden, so wird die Verwahrung nur vollzogen, wenn der betreibende Gläubiger die Transportmittel bereitstellt.
 (3) Die Verwahrung geschieht, sofern sich die gepfändeten Sachen hiezu eignen, durch deren gerichtlichen Erlag, sonst durch Übergabe an eine sich mit derlei Verwahrungen befassende, unter staatlicher Aufsicht stehende Anstalt oder durch Übergabe an einen auf Gefahr des betreibenden Gläubigers zu bestellenden Verwahrer (§. 968 a. b. G. B.). Im letzteren Fall kann auch der betreibende Gläubiger oder – bei einer Mehrheit von solchen – einer derselben als Verwahrer bestellt werden. Ist der voraussichtlich erzielbare Erlös der Sache höher als die betriebene Forderung, so ist hiezu die Zustimmung des Verpflichteten erforderlich. Die Sachen können, soweit sie nicht nach § 274 Abs. 3 ausgeschlossen sind, auch in einer Auktionshalle verwahrt werden, wenn die vorhandenen Räume dies erlauben. Ob diese Voraussetzung zutrifft, entscheidet der Leiter der Auktionshalle. Diese Verwahrung gilt als Verwahrung in einer unter staatlicher Aufsicht stehenden Anstalt.
 (4) Die Kosten der Verwahrung sind einstweilen vom betreibenden Gläubiger und beim Vorhandensein mehrerer betreibender Gläubiger von allen nach Verhältnis ihrer vollstreckbaren Forderungen zu tragen.
@@ -2748,7 +2630,7 @@ Hat der betreibende Gläubiger eine bewegliche körperliche Sache des Verpflicht
 (2) Das zur Vornahme der Versteigerung oder bei der Versteigerung in einem Versteigerungshaus das zur Überstellung berufene Vollstreckungsorgan hat sich rechtzeitig vor dem Termin von der Zustellung der Versteigerungsbewilligung an die Beteiligten und von der ordnungsgemäßen Bekanntmachung des Versteigerungstermins zu überzeugen und wahrgenommene Mängel dem Exekutionsgericht mitzuteilen. Das Executionsgericht hat infolge einer solchen Anzeige im Sinne des §. 175 vorzugehen.
 
 ## § 274
-<!-- {"label":"§ 274","id":"NOR40096468","since":"2008-03-01","amended_by":"BGBl. I Nr. 37/2008"} -->
+<!-- {"label":"§ 274","id":"NOR40187904","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Versteigerungsort**
 § 274. (1) Die Versteigerung kann erfolgen
@@ -2756,7 +2638,10 @@ Hat der betreibende Gläubiger eine bewegliche körperliche Sache des Verpflicht
 - 2. im Versteigerungshaus,
 - 3. in der Auktionshalle oder
 - 4. an dem Ort, an dem sich die gepfändeten Gegenstände befinden.
-(2) Das Vollstreckungsorgan bestimmt den Versteigerungsort. Hiebei ist zu berücksichtigen, wo voraussichtlich der höchste Erlös zu erzielen sein wird und welche Kosten auflaufen werden. Bei Gegenständen von großem Wert, bei Gold- und Silbersachen oder anderen Kostbarkeiten, bei Kunstobjekten, Briefmarken, Münzen, hochwertigen Möbelstücken, Sammlungen und dergleichen kommt insbesondere die Versteigerung in einem Versteigerungshaus oder im Internet in Betracht. Ist offenkundig, dass der Erlös der Gegenstände niedriger sein wird als die Kosten der Überstellung, der Verkaufsverwahrung und der Versteigerung, so dürfen die Gegenstände nicht zur Versteigerung überstellt werden. Zur Durchführung einer Versteigerung im Internet hat das Vollstreckungsorgan einen Versteigerer zu bestellen. Hievon ist abzusehen, wenn die hiefür anfallenden Kosten die Hälfte des voraussichtlichen Erlöses übersteigen.
+(2) Das Vollstreckungsorgan bestimmt den Versteigerungsort. Hiebei ist zu berücksichtigen, wo voraussichtlich der höchste Erlös zu erzielen sein wird und welche Kosten auflaufen werden.
+- 1. Technische Geräte, wertvolle Bild- und Tonträger, Zeitschriften, Bücher und Musikinstrumente sind insbesondere im Internet auf der Plattform Justiz-Auktion.at zu versteigern.
+- 2. Bei Gegenständen von großem Wert, bei Gold- und Silbersachen oder anderen Kostbarkeiten, bei Kunstobjekten, Briefmarken, Münzen, hochwertigen Möbelstücken, Sammlungen und dergleichen kommt insbesondere die Versteigerung in einem Versteigerungshaus oder im Internet in Betracht.
+Bei Versteigerungen über die Plattform Justiz-Auktion.at ist kein Versteigerer zu bestellen; bei Versteigerungen auf einer anderen Plattform kann ein Versteigerer bestellt werden. Diese andere Plattform darf jedoch nur dann herangezogen werden, wenn zu erwarten ist, dass dort offenkundig unter Berücksichtigung der Kosten ein höherer Erlös erzielt werden kann. Ist offenkundig, dass die Kosten der Überstellung, der Verkaufsverwahrung und der Versteigerung den Erlös der Gegenstände übersteigen, so dürfen die Gegenstände nicht zur Versteigerung überstellt werden.
 (3) Ausgeschlossen von der Aufnahme zum Verkauf in Auktionshallen und Versteigerungshäusern sind:
 - 1. feuer- und explosionsgefährliche Sachen sowie Sachen, die gesundheitsschädigende Strahlen aussenden, Gifte,
 - 2. Sachen aus Wohnungen, in denen ansteckende Krankheiten herrschen oder geherrscht haben, solange nicht die vorgeschriebene Desinfektion stattgefunden hat,
@@ -2853,7 +2738,7 @@ Hat der betreibende Gläubiger eine bewegliche körperliche Sache des Verpflicht
 (3) Die Bediensteten der Auktionshalle und des Versteigerungshauses sind vom Bieten ausgeschlossen.
 
 ## § 277a
-<!-- {"label":"§ 277a","id":"NOR40096474","since":"2008-03-01","amended_by":"BGBl. I Nr. 37/2008"} -->
+<!-- {"label":"§ 277a","id":"NOR40187905","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Sonderbestimmungen für die Versteigerung im Internet**
 § 277a. (1) Die gepfändeten Gegenstände dürfen erst dann im Internet ausgeboten werden, wenn sie
@@ -2868,20 +2753,21 @@ Hat der betreibende Gläubiger eine bewegliche körperliche Sache des Verpflicht
 - 5. der Hinweis, ob der Ersteher eine Versendung des Gegenstands auf seine Kosten verlangen kann,
 - 6. die Adresse des Lagerungsorts des Gegenstandes und ein Hinweis, ob und wann er besichtigt werden kann,
 - 7. ein Hinweis auf den Gewährleistungsausschluss und darauf, dass es kein Rücktrittsrecht gibt und dass die Versendung auf Gefahr des Erstehers erfolgt, sowie
-- 8. ein Betrag, der den Schätzwert um ein Viertel übersteigt, unter Hinweis auf die Möglichkeit eines Sofortkaufs nach § 277b.
+- 8. ein Hinweis auf die Möglichkeit eines Sofortkaufs und den dafür nach § 277b zu zahlenden Preis oder ein Hinweis auf den Ausschluss eines Sofortkaufs.
 (4) Der Bekanntmachung ist eine Beschreibung und zumindest ein Foto des Pfandstücks und ein vorhandenes schriftliches Schätzgutachten anzuschließen.
+(5) Bei Internetversteigerungen kann vorgesehen werden, dass das vom Bieter abgegebene Gebot ein Höchstgebot ist, innerhalb dessen Gebote als abgegeben gelten, bis das von einem anderen Bieter abgegebene Gebot übertroffen wird. § 179 Abs. 2 zweiter Satz ist nicht anzuwenden. Unzulässig ist die Abgabe von Geboten mittels eines automatisierten Datenverarbeitungsprogramms, das die Gebote beobachtet und unmittelbar vor Ablauf der Frist, innerhalb der Gebote zulässig sind, ein Gebot abgibt, das im Rahmen einer oberen Grenze nach Möglichkeit das aktuelle Höchstgebot überbietet, sodass dem Bieter, der das Programm verwendet, der Zuschlag erteilt wird (Sniper-Programm). Gebote von Personen, die ein solches Programm verwenden, sind unwirksam.
 
 ## § 277b
-<!-- {"label":"§ 277b","id":"NOR40096475","since":"2008-03-01","amended_by":"BGBl. I Nr. 37/2008"} -->
+<!-- {"label":"§ 277b","id":"NOR40187906","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Sofortkauf**
-§ 277b. Solange kein Gebot abgegeben wurde, kann bei einer Versteigerung im Internet der Gegenstand unter Entfall der Versteigerung zu einem Preis, der den Schätzwert um ein Viertel übersteigt, erworben werden. Dem Käufer ist der Zuschlag zu erteilen.
+§ 277b. Solange kein Gebot abgegeben wurde, kann bei einer Versteigerung im Internet der Gegenstand unter Entfall der Versteigerung zu einem Preis, der den Schätzwert um ein Viertel übersteigt, erworben werden. Dem Käufer ist der Zuschlag zu erteilen. Bei Sachen mit Liebhaberwert kann der Sofortkauf ausgeschlossen werden. Dies ist den Parteien bei Übermittlung des Versteigerungsediktes bekannt zu geben.
 
 ## § 277c
-<!-- {"label":"§ 277c","id":"NOR40096476","since":"2008-03-01","amended_by":"BGBl. I Nr. 37/2008"} -->
+<!-- {"label":"§ 277c","id":"NOR40187907","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Abbruch der Versteigerung**
-§ 277c. Bei einer Versteigerung im Internet hat der Versteigerer einem Ersuchen des Gerichts oder Vollstreckungsorgans auf Abbruch der Versteigerung zu entsprechen, solange noch kein Gebot abgegeben wurde.
+§ 277c. Bei Einstellung oder Aufschiebung der Exekution ist die Versteigerung im Internet abzubrechen, solange kein Gebot abgegeben wurde; danach nur bei einer Einstellung oder Aufschiebung aufgrund eines Widerspruchs Dritter. Der Versteigerer hat in diesen Fällen einem Ersuchen des Gerichts oder Vollstreckungsorgans auf Abbruch der Versteigerung zu entsprechen.
 
 ## § 278
 <!-- {"label":"§ 278","id":"NOR40163868","since":"2014-10-01","amended_by":"BGBl. I Nr. 69/2014"} -->
@@ -2924,19 +2810,19 @@ Hat der betreibende Gläubiger eine bewegliche körperliche Sache des Verpflicht
 (3) Meldet sich im Versteigerungstermin eine Person, die ein Interesse am Erwerb eines Gegenstands, für den bei der Versteigerung das geringste Gebot nicht erzielt wurde, hat, so ist der Gegenstand im selben Termin neuerlich auszubieten.
 
 ## § 281
-<!-- {"label":"§ 281","id":"NOR12038167","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 281","id":"NOR40187908","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Ausfolgung und Verwertung unverkaufter Gegenstände**
-§ 281. (1) Wenn Gegenstände nach § 280 Abs. 2 nicht verkauft werden können, ist der Verpflichtete schriftlich aufzufordern, sie binnen 14 Tagen abzuholen. Die Gegenstände sind ihm auszufolgen, wenn er der Auktionshalle oder dem Versteigerungshaus die entstandenen Kosten zahlt.
+§ 281. (1) Wenn Gegenstände nach § 280 Abs. 1 nicht verkauft oder Gegenstände nach § 280 Abs. 2 nicht versteigert werden können, ist der Verpflichtete schriftlich aufzufordern, sie binnen 14 Tagen abzuholen. Die Gegenstände sind ihm auszufolgen, wenn er der Auktionshalle oder dem Versteigerungshaus die entstandenen Kosten zahlt.
 (2) Wenn der Verpflichtete die Sachen nicht innerhalb der Frist des Abs. 1 abholt oder die Kosten nach Abs. 1 nicht zahlt, können die Gegenstände auch unter dem geringsten Gebot verkauft werden. Darauf ist der Verpflichtete in der Aufforderung zur Abholung nach Abs. 1 hinzuweisen.
 (3) Können die Sachen nicht binnen vier Wochen verkauft werden, so kann das Exekutionsgericht anordnen, daß die Sachen auf Gefahr und Kosten des Verpflichteten einem Dritten in Verwahrung gegeben werden.
 
 ## § 281a
-<!-- {"label":"§ 281a","id":"NOR40096480","since":"2008-03-01","amended_by":"BGBl. I Nr. 37/2008"} -->
+<!-- {"label":"§ 281a","id":"NOR40187909","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Versendung und Ausschluss derselben**
 § 281a. (1) Die Versandkosten für die Versendung des im Internet versteigerten Gegenstandes hat der Ersteher zu tragen. Dem Ersteher sind die Versandkosten bekannt zu geben; er hat binnen 14 Tagen das Meistbot samt den Versandkosten zu bezahlen. Nach Zahlungseingang ist der Gegenstand auf Gefahr des Erstehers zu versenden.
-(2) Obliegt dem Vollstreckungsorgan die Versteigerung, so darf es die Übersendung an den Ersteher ausschließen, wenn sie einen erheblichen Aufwand erfordert. Der Ausschluss ist den Parteien möglichst bei Bekanntgabe des Versteigerungstermins bekannt zu geben.
+(2) Die Übersendung von Gegenständen an den Ersteher darf ausgeschlossen werden, wenn es sich nicht um Gegenstände nach § 259 Abs. 1a handelt und die Übersendung einen erheblichen Aufwand erfordert. Der Ausschluss ist den Parteien möglichst bei Bekanntgabe des Versteigerungstermins bekannt zu geben.
 (3) Wird die Versendung ausgeschlossen oder begehrt der Ersteher die Selbstabholung, so hat dieser binnen 14 Tagen ab Verständigung von der Zuschlagserteilung den Gegenstand gegen Bezahlung des Meistbots abzuholen.
 
 ## § 281b
@@ -2946,11 +2832,11 @@ Hat der betreibende Gläubiger eine bewegliche körperliche Sache des Verpflicht
 § 281b. Ist der Ersteher bei einer Versteigerung im Internet mit der Abholung oder Bezahlung des Meistbots und der Transportkosten säumig, so ist der Gegenstand neuerlich auszubieten. § 278 Abs. 4 Sätze 2 und 3 sind anzuwenden.
 
 ## § 282
-<!-- {"label":"§ 282","id":"NOR40009612","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+<!-- {"label":"§ 282","id":"NOR40187910","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Einstellung des Verkaufsverfahrens**
 **§. 282.**
-(1) In Ansehung des Abstehens von der Exekution sowie der Einstellung des Verkaufsverfahrens ist § 200 Z 3 und 4 sinngemäß anzuwenden.
+(1) In Ansehung des Abstehens von der Exekution sowie der Einstellung des Verkaufsverfahrens ist § 200 Z 3 und 4 sinngemäß anzuwenden. Bei der Versteigerung im Internet kommt es nicht auf den Beginn der Versteigerung, sondern auf die Abgabe von Geboten an.
 (2) Im Falle der Fortsetzung des Verkaufsverfahrens gemäß § 206 Absatz 1, sind die Gläubiger, wider welche der Einstellungs- oder Aufschiebungsgrund wirkt, nach Maßgabe des ihnen allenfalls zustehenden Pfandrechtes aus dem Verkaufserlöse zu befriedigen (§ 285 Absatz 3).
 (3) Von der Einstellung des Verkaufsverfahrens sind nur der Verpflichtete und die betreibenden Gläubiger zu verständigen.
 
@@ -3056,7 +2942,7 @@ Die Bestimmungen der §§. 283 bis 287 haben für die Verwendung des Erlöses si
 (3) Die Unpfändbarkeit von Renten und Beihilfen nach Abs. 1 Z 14 gilt nicht bei einer Exekution wegen einer Forderung nach § 291b Abs. 1 Z 1.
 
 ## § 290a
-<!-- {"label":"§ 290a","id":"NOR40134795","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
+<!-- {"label":"§ 290a","id":"NOR40187911","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Beschränkt pfändbare Forderungen**
 § 290a. (1) Forderungen auf folgende Leistungen dürfen nur nach Maßgabe des § 291a oder des § 291b gepfändet werden:
@@ -3070,7 +2956,8 @@ Die Bestimmungen der §§. 283 bis 287 haben für die Verwendung des Erlöses si
   - c) Übergangsrente,
   - d) Übergangsgeld,
   - e) Familien- und Taggeld,
-  - f) Krankengeld;
+  - f) Krankengeld,
+  - g) Rehabilitationsgeld;
 - 6. Leistungen der gesetzlichen Sozialversicherung aus dem Versicherungsfall der Mutterschaft, insbesondere das Wochengeld und die Betriebshilfe, sowie das Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens nach dem Kinderbetreuungsgeldgesetz;
 - 7. Leistungen, die für die Dauer der Arbeitslosigkeit zu gewähren sind, wie das Arbeitslosengeld, die Notstandshilfe, die Überbrückungshilfe und die erweiterte Überbrückungshilfe nach dem Überbrückungshilfegesetz, das Weiterbildungsgeld sowie die Sonderunterstützung nach dem Sonderunterstützungsgesetz;
 - 8. Beihilfen des Arbeitsmarktservice, die zur Deckung des Lebensunterhalts gewährt werden;
@@ -3176,12 +3063,13 @@ hat dem Verpflichteten jenes Vielfache des unpfändbaren Freibetrags zu verbleib
 (2) Abs. 1 gilt entsprechend für gepfändete Vergütungen, die dem Verpflichteten für die Gewährung einer Wohngelegenheit oder für die sonstige Benützung einer Sache geschuldet werden, aber zu einem nicht unwesentlichen Teil auch als Entgelt für Arbeitsleistungen, die vom Verpflichteten erbracht wurden, anzusehen sind.
 
 ## § 292
-<!-- {"label":"§ 292","id":"NOR40066150","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
+<!-- {"label":"§ 292","id":"NOR40187912","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Zusammenrechnung – Sachleistungen**
 § 292. (1) Hat der Verpflichtete gegen einen Drittschuldner mehrere beschränkt pfändbare Geldforderungen oder beschränkt pfändbare Geldforderungen und Ansprüche auf Sachleistungen, so hat sie der Drittschuldner zusammenzurechnen.
 (2) Hat der Verpflichtete gegen verschiedene Drittschuldner beschränkt pfändbare Geldforderungen oder beschränkt pfändbare Geldforderungen und Ansprüche auf Sachleistungen, so hat das Gericht auf Antrag die Zusammenrechnung anzuordnen.
 (3) Bei der Zusammenrechnung mehrerer beschränkt pfändbarer Geldforderungen gegen verschiedene Drittschuldner sind die unpfändbaren Grundbeträge in erster Linie für die Forderung zu gewähren, die die wesentliche Grundlage der Lebenshaltung des Verpflichteten bildet. Das Gericht hat den Drittschuldner zu bezeichnen, der die unpfändbaren Grundbeträge zu gewähren hat.
+(3a) Übersteigt keine der beschränkt pfändbaren Geldforderungen die unpfändbaren Grundbeträge, so hat das Gericht die unpfändbaren Grundbeträge aufzuteilen und die Höhe des von den Drittschuldnern zu gewährenden Teils festzulegen. Ist ein Unterschreiten des zu gewährenden Teils der unpfändbaren Grundbeträge zu erwarten, so hat das Gericht dem Drittschuldner aufzutragen, ein solches Unterschreiten bekanntzugeben. Das Gericht hat sodann die unpfändbaren Grundbeträge von Amts wegen neu aufzuteilen. Beantragt der Verpflichtete bei seiner Einvernahme eine Erhöhung des unpfändbaren Betrages wegen zu erwartender Steuermehrbelastungen, so ist darüber zugleich mit dem Zusammenrechnungsbeschluss zu entscheiden.
 (4) Bei der Zusammenrechnung von beschränkt pfändbaren Geldforderungen mit Ansprüchen auf Sachleistungen vermindert sich der unpfändbare Freibetrag der Gesamtforderung um den Wert der dem Verpflichteten verbleibenden Sachleistungen. Dem Verpflichteten hat jedoch von den Geldforderungen mindestens der halbe allgemeine Grundbetrag nach § 291a Abs. 1 oder § 291b Abs. 2 in Verbindung mit § 291a Abs. 1 zu verbleiben.
 (5) Das Exekutionsgericht hat den Wert der Sachleistungen bei einer Zusammenrechnung
 - 1. nach Abs. 1 auf Antrag,
@@ -3379,13 +3267,13 @@ Ein für die gepfändete Forderung bestelltes Handpfand ist auf Antrag des betre
 (3) Ein Pfandrecht wird auch dann begründet, wenn eine Gehaltsforderung oder eine andere in fortlaufenden Bezügen bestehende Forderung zwar nicht im Zeitpunkt der Zustellung des Zahlungsverbots, aber später den unpfändbaren Betrag übersteigt.
 
 ## § 299a
-<!-- {"label":"§ 299a","id":"NOR12021247","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 299a","id":"NOR40187913","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Anspruch auf einen Entgeltteil gegen einen Dritten**
 § 299a. (1) Hat auf Grund gesetzlicher Bestimmungen oder vertraglicher Vereinbarung der Arbeitnehmer Anspruch auf einen Teil des Entgelts nicht gegen den Arbeitgeber, sondern gegen einen Dritten, dann erstrecken sich die Wirkungen des dem Arbeitgeber zugestellten Zahlungsverbots auch auf den Anspruch gegen den Dritten. Der Arbeitgeber hat den Dritten vom Zahlungsverbot zu verständigen. Ab diesem Zeitpunkt hat der Dritte das Zahlungsverbot zu beachten. Er hat den Teil des Entgelts, der dem Arbeitnehmer gegen ihn zusteht, dem Arbeitgeber zu zahlen. Diese Zahlung wirkt schuldbefreiend. Der Arbeitgeber hat beide Teile des Entgelts zusammenzurechnen und die Zahlungen vorzunehmen.
 (2) Während der Dauer eines Arbeitsverhältnisses darf der dem Arbeitnehmer gegen den Dritten zustehende Anspruch auf einen Teil des Entgelts nur durch Abs. 1 Satz 1 in Exekution gezogen werden.
 (3) Bei einer vertraglich vereinbarten oder im Gesetz vorgesehenen Direktzahlung des Dritten an den Arbeitnehmer kann der Dritte anstelle der Zahlung des Entgeltteils an den Arbeitgeber diesem lediglich dessen Höhe mitteilen und die Zahlungen nach den Angaben und Berechnungen des Arbeitgebers schuldbefreiend selbst vornehmen.
-(4) Abs. 1 bis 3 gelten nicht für die Abfindung und die Abfertigung nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz.
+(4) Abs. 1 bis 3 gelten nicht für die Abfindung, die Abfertigung, die Urlaubsersatzleistung und das Überbrückungsgeld nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz.
 
 ## § 300
 <!-- {"label":"§ 300","id":"NOR12021248","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
@@ -3420,13 +3308,12 @@ Ein für die gepfändete Forderung bestelltes Handpfand ist auf Antrag des betre
 (4) Wurde eine wiederkehrende Forderung gepfändet, so hat der Drittschuldner den betreibenden Gläubiger von der nach wie vor bestehenden Beendigung des der Forderung zugrunde liegenden Rechtsverhältnisses innerhalb einer Woche nach Ende des Monats, der dem Monat folgt, in dem das Rechtsverhältnis beendet wurde, zu verständigen. Abs. 3 ist anzuwenden, wobei die Haftung auf 1 000 Euro je Bezugsende beschränkt ist.
 
 ## § 302
-<!-- {"label":"§ 302","id":"NOR40009616","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+<!-- {"label":"§ 302","id":"NOR40187914","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Kosten des Drittschuldners für seine Erklärung**
 § 302. (1) Für die mit der Abgabe der Erklärung verbundenen Kosten stehen dem Drittschuldner als Ersatz zu:
-- 1. 25 Euro, wenn eine wiederkehrende Forderung gepfändet wurde und diese besteht;
-- 2. 15 Euro in den sonstigen Fällen.
-In diesen Beträgen ist die Umsatzsteuer enthalten.
+- 1. 35 Euro, wenn eine wiederkehrende Forderung gepfändet wurde und diese besteht;
+- 2. 25 Euro in den sonstigen Fällen.
 (2) Die Kosten sind vorläufig vom betreibenden Gläubiger zu tragen; ihm ist deren Ersatz an den Drittschuldner vom Gericht aufzuerlegen. Die zuerkannten Beträge sind von Amts wegen als Kosten des Exekutionsverfahrens zu bestimmen. Mehrere betreibende Gläubiger haben die Kosten zu gleichen Teilen zu tragen.
 (3) Der Drittschuldner ist im Fall des Abs. 1 berechtigt, den ihm als Kostenersatz zustehenden Betrag von dem dem Verpflichteten zustehenden Betrag der überwiesenen Forderung einzubehalten, sofern dadurch der unpfändbare Betrag nicht geschmälert wird; sonst von dem dem betreibenden Gläubiger zustehenden Betrag. § 292h Abs. 3 ist anzuwenden.
 
@@ -4437,7 +4324,7 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 (4) Im übrigen sind die Bestimmungen über das Exekutionsverfahren sinngemäß anzuwenden, sofern nicht in diesem Teil etwas anderes bestimmt ist.
 
 ## § 403
-<!-- {"label":"§ 403","id":"NOR40187982","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
+<!-- {"label":"§ 403","id":"NOR40187933","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Dritter Teil**
 **Internationales Exekutionsrecht**
@@ -4445,40 +4332,147 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 **Allgemeine Bestimmungen**
 (Anm.: § 403 tritt mit 2.1.2017 in Kraft)
 
+## § 404
+<!-- {"label":"§ 404","id":"NOR40187934","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
+
+**Anpassung ausländischer Exekutionstitel**
+§ 404. (1) Ausländische Exekutionstitel, die eine Maßnahme oder Anordnung enthalten, die in der österreichischen Rechtsordnung nicht vorgesehen ist, sind auf Antrag oder, soweit sich das aus einem unmittelbar anwendbaren internationalen Rechtsakt ergibt, von Amts wegen zugleich mit Bewilligung der Exekution an eine in der österreichischen Rechtsordnung vorgesehene Maßnahme oder Anordnung anzupassen, mit der vergleichbare Wirkungen verbunden sind und die ähnliche Ziele und Interessen verfolgt. Die Anpassung darf nicht zu Wirkungen führen, die über die im Recht des Ursprungsstaates vorgesehenen Wirkungen hinausgehen.
+(2) Vor der Entscheidung über die Anpassung können der Verpflichtete und der betreibende Gläubiger einvernommen werden.
+(3) Gegen die Anpassung der Entscheidung kann die Partei, die nicht bereits vor der Beschlussfassung einvernommen wurde, Widerspruch erheben.
+(4) Der Widerspruch muss innerhalb von vierzehn Tagen nach Zustellung des Beschlusses erhoben werden. Zufolge erhobenen Widerspruches ist über die Rechtmäßigkeit der Anpassung mündlich zu verhandeln und mit Beschluss zu entscheiden.
+
+## § 405
+<!-- {"label":"§ 405","id":"NOR40187935","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
+
+**Anpassung von Bruchteilstiteln**
+§ 405. (1) Wird aufgrund von ausländischen Exekutionstiteln Unterhalt oder eine Forderung auf sonstige wiederkehrende Leistungen, die auf demselben Rechtsgrund beruhen, in einem Bruchteil der Bezüge geschuldet, so hat das Gericht vor Bewilligung der Exekution der vom betreibenden Gläubiger bekannt gegebenen oder der vom Hauptverband der österreichischen Sozialversicherungsträger erhobenen bezugauszahlenden Person aufzutragen, sich binnen vier Wochen über das Ausmaß der Bezüge zu erklären. Der Beschluss kann durch ein Rechtsmittel nicht angefochten werden. Bei Säumnis hat das Gericht von Amts wegen eine neuerliche Frist zu bestimmen und für den Fall der erneuten Säumnis eine Ordnungsstrafe anzudrohen. Nach fruchtlosem Ablauf dieser neuerlichen Frist ist die Ordnungsstrafe zu vollziehen und zugleich unter jeweiliger Bestimmung einer weiteren Frist eine Ordnungsstrafe anzudrohen. Der Vollzug erfolgt von Amts wegen. § 301 Abs. 2 und 3 dritter und vierter Satz sind anzuwenden.
+(2) Das Gericht hat aufgrund der Erklärung der bezugauszahlenden Person den Umfang der zu vollstreckenden Forderung in der Exekutionsbewilligung festzusetzen, den laufenden Unterhalt mit einem Durchschnittswert aus den letzten sechs Monaten. Gegen die Höhe des festgesetzten Betrages können die Parteien Widerspruch erheben. § 404 Abs. 4 ist anzuwenden.
+(3) Bei einer wesentlichen Verschlechterung der Bezüge ist auf Antrag des Verpflichteten die Exekution einzuschränken. Ein Exekutionsantrag nach Abs. 1 darf vor Ablauf eines Jahres nach seiner Einbringung nur dann wiederholt werden, wenn glaubhaft gemacht wird, dass sich die Bezüge wesentlich geändert haben.
+(4) Für die mit der Abgabe der Erklärung verbundenen Kosten stehen der bezugauszahlenden Person 35 Euro als Ersatz zu. § 302 Abs. 2 ist anzuwenden.
+
 ## § 406
-<!-- {"label":"§ 406","id":"NOR40187983","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
+<!-- {"label":"§ 406","id":"NOR40187888","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Zweiter Abschnitt**
 **Vollstreckbarerklärung und Anerkennung von Akten und Urkunden, die im Ausland errichtet wurden**
 (Anm.: § 406 tritt mit 2.1.2017 in Kraft)
 
+## § 407
+<!-- {"label":"§ 407","id":"NOR40187889","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
+
+**§. 407.**
+Einem Antrag auf Vollstreckbarerklärung, der sich auf ein Erkenntnis eines ausländischen Gerichts oder einer sonstigen Behörde, auf einen vor diesen geschlossenen Vergleich oder auf eine ausländische öffentliche Urkunde gründet, ist überdies nur dann stattzugeben:
+- 1. wenn die Rechtssache nach Maßgabe der im Inlande über die Zuständigkeit geltenden Bestimmungen im auswärtigen Staate anhängig gemacht werden konnte;
+- 2. wenn die Ladung oder Verfügung, durch die das Verfahren vor dem auswärtigen Gerichte oder der auswärtigen Behörde eingeleitet wurde, der Person, wider welche Execution geführt werden soll, entweder in dem betreffenden auswärtigen Gebiete oder mittels Gewährung der Rechtshilfe in einem anderen Staatsgebiete oder im Inlande nach den für die Zustellung von Klagen geltenden Vorschriften zugestellt wurde;
+- 3. wenn das Erkenntnis gemäß dem darüber vorliegenden Zeugnisse der ausländischen Gerichts- oder sonstigen Behörde nach dem für letztere geltenden Rechte einem die Vollstreckbarkeit hemmenden Rechtszuge nicht mehr unterliegt.
+
+## § 408
+<!-- {"label":"§ 408","id":"NOR40187890","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
+
+**Versagungsgründe**
+§ 408. Die Vollstreckbarerklärung ist ungeachtet des Vorhandenseins der in §§ 406 und 407 angeführten Bedingungen zu versagen:
+- 1. wenn es dem Antragsgegner wegen einer Unregelmäßigkeit des Verfahrens nicht möglich war, sich an dem vor dem ausländischen Gericht oder der ausländischen Behörde stattfindenden Verfahren zu beteiligen;
+- 2. wenn durch die Vollstreckbarerklärung eine Handlung erzwungen werden soll, die nach dem Recht des Inlands entweder überhaupt unerlaubt oder nicht erzwingbar ist;
+- 3. wenn durch die Vollstreckbarerklärung ein Rechtsverhältnis zur Anerkennung oder ein Anspruch zur Verwirklichung gelangen soll, dem durch das inländische Gesetz im Inland aus Rücksichten der öffentlichen Ordnung oder der Sittlichkeit die Gültigkeit oder Klagbarkeit versagt ist.
+
+## § 409
+<!-- {"label":"§ 409","id":"NOR40187891","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
+
+**Zuständigkeit**
+§ 409. Für die Vollstreckbarerklärung ist zuständig:
+- 1. das Bezirksgericht, bei dem der Verpflichtete seinen Wohnsitz oder Sitz hat, oder
+- 2. das nach §§ 18 und 19 bezeichnete Bezirksgericht, in Wien das nach dem Bezirksgerichts-Organisationsgesetz für Wien in Exekutionssachen zuständige Gericht.
+
+## § 410
+<!-- {"label":"§ 410","id":"NOR40187892","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
+
+**Verfahren**
+§ 410. (1) Über den Antrag auf Vollstreckbarerklärung ist ohne vorhergehende mündliche Verhandlung und ohne Einvernehmung des Gegners mit Beschluß zu entscheiden.
+(2) Soweit nicht in diesem Titel etwas anderes bestimmt ist, sind die Bestimmungen über die Exekution inländischer Akte und Urkunden sinngemäß anzuwenden.
+
+## § 411
+<!-- {"label":"§ 411","id":"NOR40187893","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
+
+**Rekurs**
+§ 411. (1) Im Verfahren über einen Rekurs gegen einen Beschluss über den Antrag auf Vollstreckbarerklärung ist § 521a ZPO mit der Maßgabe sinngemäß anzuwenden, dass die Fristen für Rekurs und Rekursbeantwortung jeweils vier Wochen betragen.
+(2) Wird dem Antrag auf Vollstreckbarerklärung ganz oder teilweise stattgegeben, so gilt für den Rekurs des Antragsgegners an das Gericht zweiter Instanz Folgendes:
+- 1. Befindet sich der Wohnsitz oder Sitz des Antragsgegners nicht im Inland und stellt der Rekurs dessen erste Möglichkeit dar, sich am Verfahren zu beteiligen, so beträgt die Frist für den Rekurs acht Wochen. Die Frist für die Rekursbeantwortung beträgt auch in diesem Fall vier Wochen.
+- 2. Im Rekurs gegen die Vollstreckbarerklärung können Gründe für deren Versagung auch dann geltend gemacht werden, wenn sie in erster Instanz nicht aktenkundig waren. Der Antragsgegner ist dabei zur gleichzeitigen Geltendmachung aller nicht aktenkundigen Versagungsgründe bei sonstigem Ausschluss verpflichtet.
+(3) Wird der Antrag auf Vollstreckbarerklärung ganz oder teilweise abgewiesen und erhebt der Antragsteller dagegen Rekurs, so ist auf die Rekursbeantwortung des Antragsgegners Abs. 2 Z 1 erster Satz und Z 2 entsprechend anzuwenden.
+(4) Gegen die Entscheidung über einen wegen der Erteilung oder Versagung der Vollstreckbarerklärung erhobenen Rekurs ist ein weiterer Rekurs nicht deshalb unzulässig, weil das Gericht zweiter Instanz die angefochtene erstinstanzliche Entscheidung zur Gänze bestätigt hat.
+(5) Ist der ausländische Exekutionstitel nach den Rechtsvorschriften des Ursprungsstaates noch nicht rechtskräftig, so kann das mit einem Rekurs gegen die Entscheidung über den Antrag auf Vollstreckbarerklärung befasste Gericht auf Antrag des Antragsgegners das Verfahren zur Vollstreckbarerklärung bis zum Eintritt der Rechtskraft des ausländischen Exekutionstitels unterbrechen, wobei es dem Antragsgegner eine angemessene Frist für das Einlegen eines Rechtsmittels im Ursprungsstaat setzen kann. Das Gericht kann außerdem die Vornahme bereits zulässiger Exekutionshandlungen davon abhängig machen, dass der betreibende Gläubiger eine vom Gericht nach freiem Ermessen zu bestimmende Sicherheit für den dem Verpflichteten drohenden Schaden leistet.
+
+## § 412
+<!-- {"label":"§ 412","id":"NOR40187894","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
+
+**Exekutionsantrag und Vollzug**
+§ 412. (1) Mit dem Antrag auf Vollstreckbarerklärung kann der Antrag auf Bewilligung der Exekution verbunden werden. Über beide Anträge hat das Gericht zugleich zu entscheiden.
+(2) Wenn bis zur Vornahme von Verwertungshandlungen über den Antrag auf Vollstreckbarerklärung nicht rechtskräftig entschieden ist, hat das Exekutionsgericht von Amts wegen mit dem weiteren Vollzug bis zum Eintritt der Rechtskraft dieser Entscheidung innezuhalten.
+
+## § 413
+<!-- {"label":"§ 413","id":"NOR40187895","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
+
+**Wirkung der Vollstreckbarerklärung**
+§ 413. Nach Eintritt der Rechtskraft der Vollstreckbarerklärung ist der ausländische Exekutionstitel wie ein inländischer zu behandeln. Ihm kommt aber nie mehr Wirkung als im Ursprungsstaat zu.
+
+## § 414
+<!-- {"label":"§ 414","id":"NOR40187896","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
+
+**Aufhebung und Abänderung der Vollstreckbarerklärung**
+§ 414. (1) Wird der Exekutionstitel im Ursprungsstaat nach Rechtskraft der Vollstreckbarerklärung aufgehoben oder abgeändert, so kann der Verpflichtete die Aufhebung oder Abänderung der Vollstreckbarerklärung beantragen. Dieser Antrag kann mit einem Antrag auf Einstellung oder Einschränkung der Exekution verbunden werden.
+(2) Über den Antrag auf Aufhebung oder Abänderung der Vollstreckbarerklärung hat das für die Vollstreckbarerklärung in erster Instanz zuständige Gericht nach Anhörung des betreibenden Gläubigers mit Beschluß zu entscheiden.
+
+## § 415
+<!-- {"label":"§ 415","id":"NOR40187897","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
+
+**Anerkennung**
+§ 415. Wird die Feststellung beantragt, ob Akte und Urkunden anzuerkennen sind, die
+- 1. im Ausland errichtet wurden,
+- 2. eine vermögensrechtliche Angelegenheit zum Gegenstand haben und
+- 3. einer Vollstreckung nicht zugänglich sind,
+so sind die vorstehenden Bestimmungen sinngemäß anzuwenden.
+
+## § 416
+<!-- {"label":"§ 416","id":"NOR40187898","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
+
+§ 416. (1) Die vorstehenden Bestimmungen sind nicht anzuwenden, soweit nach Völkerrecht oder in Rechtsakten der Europäischen Union anderes bestimmt ist.
+(2) Ist zur Vollstreckbarerklärung eines ausländischen Titels auf Grund besonderer Vorschriften eine andere Behörde als das nach § 409 zuständige Gericht berufen, so sind von den Bestimmungen des Zweiten Abschnitts § 412 Abs. 2 und § 413 anzuwenden.
+
 ## § 417
-<!-- {"label":"§ 417","id":"NOR40187984","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
+<!-- {"label":"§ 417","id":"NOR40187899","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Dritter Abschnitt**
 **Exekution auf Grund von Akten und Urkunden supranationaler Organisationen**
 (Anm.: § 417 tritt mit 2.1.2017 in Kraft)
 
 ## § 418
-<!-- {"label":"§ 418","id":"NOR40187985","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
+<!-- {"label":"§ 418","id":"NOR40187936","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Vierter Abschnitt**
 **Keine Vollstreckbarerklärung**
 (Anm.: § 418 tritt mit 2.1.2017 in Kraft)
 
 ## § 419
-<!-- {"label":"§ 419","id":"NOR40187986","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
+<!-- {"label":"§ 419","id":"NOR40187885","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Fünfter Abschnitt**
 **Bestätigung über die Vollstreckbarkeit**
 (Anm.: § 419 tritt mit 2.1.2017 in Kraft)
 
 ## § 420
-<!-- {"label":"§ 420","id":"NOR40187987","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
+<!-- {"label":"§ 420","id":"NOR40187900","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Sechster Abschnitt**
 **Begleitregelungen zur EuSchMaVO**
 (Anm.: § 420 tritt mit 2.1.2017 in Kraft)
+
+## § 421
+<!-- {"label":"§ 421","id":"NOR40187901","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
+
+**Verfahren bei der Anpassung von Schutzmaßnahmen**
+§ 421. (1) Die geschützte Person hat im Antrag auf Anpassung der Schutzmaßnahme (Art. 11 EuSchMaVO) die begehrte Anpassung anzugeben.
+(2) Das Gericht hat über den Antrag ohne Anhörung der gefährdenden Person zu entscheiden; diese kann gegen den Beschluss auf Anpassung Widerspruch im Sinne des § 397 Abs. 2 erheben.
+(3) Die Kostenersatzpflicht im Verfahren über die Anpassung der Schutzmaßnahme richtet sich nach den Bestimmungen der ZPO.
 
 ## § 422
 <!-- {"label":"§ 422","id":"NOR40187992","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
