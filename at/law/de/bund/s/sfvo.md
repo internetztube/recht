@@ -162,21 +162,22 @@ zu vermeiden.
 (4) Fahrzeuge, die zur Beförderung von Fahrgästen bestimmt sind, dürfen nicht mehr Fahrgäste an Bord haben als von der zuständigen Behörde zugelassen sind. Wenn dies nicht von der Behörde festgelegt ist, darf ein Fahrzeug bzw. Schwimmkörper nicht so belastet werden, dass seine Sicherheit oder die Sicherheit von Personen beeinträchtigt ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40149503","since":"2013-04-16"} -->
+<!-- {"label":"§ 10","id":"NOR40190082","since":"2017-01-03","amended_by":"BGBl. II Nr. 6/2017"} -->
 
 **Bau, Ausrüstung und Besatzung der Fahrzeuge**
 § 10. (1) Fahrzeuge und Schwimmkörper müssen so gebaut und ausgerüstet sein, dass die Sicherheit der an Bord befindlichen Personen und der Schifffahrt gewährleistet ist und die Verpflichtungen aus dieser Verordnung erfüllt werden können.
 (2) Alle Fahrzeuge, ausgenommen die geschobenen Fahrzeuge eines Schubverbandes, müssen eine Besatzung haben, die nach Zahl und Eignung ausreicht, um die Sicherheit der an Bord befindlichen Personen und der Schifffahrt zu gewährleisten. Fahrzeuge ohne Maschinenantrieb in einem Koppelverband und bestimmte Fahrzeuge, die in einer Gruppe starr verbundener Fahrzeuge geschleppt werden, müssen keine Besatzung haben, wenn die Besatzung des Fahrzeugs, das für die Fortbewegung oder das sichere Stillliegen eines Koppelverbandes oder einer Gruppe starr verbundener Fahrzeuge sorgt, nach Zahl und Eignung ausreicht, um die Sicherheit der an Bord befindlichen Personen und der Schifffahrt zu gewährleisten.
 (3) Die Voraussetzungen der Abs. 1 und 2 gelten als erfüllt, wenn das Fahrzeug mit einer Zulassungsurkunde gemäß dem 6. Teil des Schifffahrtsgesetzes versehen ist und Bau und Ausrüstung des Fahrzeugs sowie dessen Besatzung den Angaben in der Zulassungsurkunde entsprechen.
-(4) Fahrzeuge mit einer Rumpflänge von 2,5 m bis 24 m, die für Sport- und Freizeitzwecke eingesetzt werden, dürfen nur in Betrieb genommen werden, wenn sie den Bestimmungen der Verordnung des Bundesministers für Wirtschaft und Arbeit über Anforderungen an Sportboote, BGBl. II Nr. 276/2004 in der jeweils geltenden Fassung, entsprechen. Dies gilt nicht für
-- 1. ausschließlich für Rennen bestimmte und vom Hersteller entsprechend gekennzeichnete Wasserfahrzeuge, einschließlich Rennruderboote und Trainingsruderboote;
-- 2. Kanus, Kajaks, Gondeln und Tretboote;
-- 3. Originalfahrzeuge und vorwiegend mit Originalmaterialien angefertigte und vom Hersteller entsprechend gekennzeichnete einzelne Nachbauten von vor 1950 entworfenen historischen Wasserfahrzeugen;
-- 4. Versuchsboote, soweit sie nicht in der EU/im EWR in Verkehr gebracht wurden;
-- 5. für den Eigengebrauch gebaute Boote, soweit sie während eines Zeitraumes von fünf Jahren nach ihrer Fertigstellung nicht in der EU/im EWR in Verkehr gebracht wurden;
-- 6. Tragflügelboote;
-- 7. Fahrzeuge, die vor dem 16. Juni 1998 nachweislich in der EU/im EWR in Verkehr gebracht oder in Betrieb genommen worden sind;
-- 8. im Ausland zugelassene Sportfahrzeuge, die die im § 1 genannten Gewässer für die Dauer von nicht mehr als drei Monaten im Kalenderjahr befahren.
+(4) Fahrzeuge mit einer Rumpflänge von 2,5 m bis 24 m, die für Sport- und Freizeitzwecke eingesetzt werden, dürfen nur in Betrieb genommen werden, wenn sie den Bestimmungen der Sportbooteverordnung 2015 – SpBV 2015, BGBl. II Nr. 41/2016 idgF, entsprechen. Dies gilt nicht für
+  - a) ausschließlich für Rennen bestimmte und vom Hersteller entsprechend gekennzeichnete Wasserfahrzeuge, einschließlich Rennruderboote und Trainingsruderboote;
+  - b) Kanus und Kajaks, die für den Vortrieb ausschließlich durch Muskalkraft ausgelegt sind, sowie Gondeln und Tretboote;
+  - c) historische Original-Wasserfahrzeuge und vorwiegend mit Originalmaterialien angefertigte und vom Hersteller entsprechend gekennzeichnete einzelne Nachbauten von vor 1950 entworfenen historischen Wasserfahrzeugen;
+  - d) Versuchszwecken dienende Wasserfahrzeuge, sofern sie nicht auf dem Unionsmarkt in Verkehr gebracht wurden;
+  - e) für den Eigengebrauch gebaute Wasserfahrzeuge, sofern sie während eines Zeitraums von fünf Jahren, gerechnet ab der Inbetriebnahme des Wasserfahrzeugs, nicht nachfolgend auf dem Unionsmarkt in Verkehr gebracht wurden;
+  - f) Tragflügelboote;
+  - g) Wasserfahrzeuge mit auf äußerer Verbrennung beruhendem Dampfantrieb, die mit Kohle, Koks, Holz, Öl oder Gas betrieben werden;
+  - h) Fahrzeuge, die vor dem 16. Juni 1998 nachweislich in der EU/im EWR in Verkehr gebracht oder in Betrieb genommen worden sind;
+  - i) im Ausland zugelassene Sportfahrzeuge, die die im § 0.01 Z 1 genannten Gewässer für die Dauer von nicht mehr als drei Monaten im Kalenderjahr befahren.
 (5) Für die Fahrgäste müssen die geeigneten in der Zulassungsurkunde eingetragenen Rettungsmittel an Bord verfügbar sein. Rettungsmittel müssen in einer der Verteilung der Fahrgäste entsprechenden Anzahl für Erwachsene und für Kinder vorhanden sein.
 (6) Durch den Betrieb von Fahrzeugen oder Schwimmkörpern darf nicht mehr Lärm, Rauch oder Abgas erzeugt werden, als dies nach dem Stand der Technik bei ordnungsgemäßem Zustand und sachgemäßem Betrieb des Fahrzeuges unvermeidbar ist.
 (7) Der Betrieb von Sportfahrzeugen, deren Betriebsgeräusch nicht dem jeweiligen Stand der Technik entsprechend gedämpft ist, ist verboten. Dies gilt als erfüllt, wenn bei einer Messung nach ÖNORM EN ISO 14 509-1:2009 „Kleine Wasserfahrzeuge – Von motorgetriebenen Sportbooten abgestrahlter Luftschall – Teil 1: Vorbeifahrtmessungen“ ein A-bewerteter Schalldruckpegel von 70 dB nicht überschritten wird.
@@ -420,10 +421,13 @@ Ausnahmen gestatten.
 § 31. Die nach den Bestimmungen dieses Kapitels vorgeschriebenen Meldungen an die zuständige Behörde sind bei der nächsten erreichbaren Sicherheitsdienststelle zu erstatten.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40149525","since":"2013-04-16"} -->
+<!-- {"label":"§ 32","id":"NOR40190083","since":"2017-01-03","amended_by":"BGBl. II Nr. 6/2017"} -->
 
 **Transport gefährlicher Güter**
-§ 32. (1) Der Transport gefährlicher Güter gemäß ADN, ausgenommen Freimengen, mit Fahrzeugen oder Schwimmkörpern ist verboten.
+§ 32. (1) Der Transport gefährlicher Güter gemäß ADN, ausgenommen
+- 1. Freistellungen gemäß 1.1.3 des ADN mit Fahrzeugen oder Schwimmkörpern,
+- 2. UN 3166 FAHRZEUG MIT ANTRIEB DURCH ENTZÜNDBARES GAS oder FAHRZEUG MIT ANTRIEB DURCH ENTZÜNDBARE FLÜSSIGKEIT oder BRENNSTOFFZELLEN-FAHRZEUG MIT ANTRIEB DURCH ENTZÜNDBARES GAS oder BRENNSTOFFZELLEN-FAHRZEUG MIT ANTRIEB DURCH ENTZÜNDBARE FLÜSSIGKEIT und UN 3171 BATTERIEBETRIEBENES FAHRZEUG oder BATTERIEBETRIEBENES GERÄT mit für die Beförderung von Straßenfahrzeugen zugelassenen Fahrzeugen oder Schwimmkörpern
+ist verboten.
 (2) Das Verbot des Abs. 1 gilt nicht für die Versorgung von Fahrzeugen oder Schwimmkörpern mit Treibstoffen und Betriebsstoffen im Rahmen einer Konzession gemäß § 77 Abs. 1 Z 7 des Schifffahrtsgesetzes.
 
 ## § 33
@@ -932,11 +936,13 @@ Bei Tag:
 (3) Wenn der Schiffsführer die Gefahr einer Kollision erkennt, muss er „eine Folge sehr kurzer Töne“ geben.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40149570","since":"2013-04-16"} -->
+<!-- {"label":"§ 77","id":"NOR40190084","since":"2017-01-03","amended_by":"BGBl. II Nr. 6/2017"} -->
 
 **Kreuzen**
-§ 77. (1) Kreuzen sich die Kurse zweier Fahrzeuge so, dass die Gefahr eines Zusammenstoßes besteht, muss das Fahrzeug, das das andere Fahrzeug an Steuerbord hat, diesem ausweichen und, wenn es die Umstände erlauben, ein Kreuzen des Kurses vor diesem Fahrzeug vermeiden. Jedoch muss das Fahrzeug, das den Gewässerrand an seiner Steuerbordseite hat und diesem folgt, den Kurs beibehalten. Dies gilt nicht für Kleinfahrzeuge gegenüber Fahrzeugen, die nicht Kleinfahrzeuge sind.
-(2) Abs. 1 gilt nicht in den Fällen der §§ 82 (Wenden) und 83 (Ein- und Ausfahrt aus Nebengewässern; Liegeplätze).
+§ 77. (1) Kreuzen sich die Kurse zweier Fahrzeuge so, dass die Gefahr eines Zusammenstoßes besteht, muss das Fahrzeug, das das andere Fahrzeug an Steuerbord hat, diesem ausweichen und, wenn es die Umstände erlauben, ein Kreuzen des Kurses vor diesem Fahrzeug vermeiden. Jedoch muss das Fahrzeug, das nahe am Rand des Gewässers fährt und diesen Rand an seiner Steuerbordseite hat, den Kurs beibehalten; das andere Fahrzeug muss ausweichen.
+(2) Abs. 1 gilt nicht:
+- 1. für Kleinfahrzeuge gegenüber Fahrzeugen, die nicht Kleinfahrzeuge sind, und
+- 2. in den Fällen der §§ 82 (Wenden) und 83 (Ein- und Ausfahrt aus Nebengewässern; Liegeplätze).
 (3) Kreuzen sich die Kurse zweier Kleinfahrzeuge unterschiedlicher Antriebsarten so, dass die Gefahr eines Zusammenstoßes besteht, müssen abweichend von Abs. 1
 - 1. Kleinfahrzeuge mit Maschinenantrieb allen anderen Kleinfahrzeugen und
 - 2. Kleinfahrzeuge ohne Maschinenantrieb, die nicht unter Segel fahren, den unter Segel fahrenden Kleinfahrzeugen
@@ -949,7 +955,7 @@ Jedoch muss ein Kleinfahrzeug, das den Gewässerrand an seiner Steuerbordseite h
 Jedoch muss ein Fahrzeug, das den Gewässerrand an seiner Steuerbordseite hat und diesem folgt, seinen Kurs beibehalten.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40149571","since":"2013-04-16"} -->
+<!-- {"label":"§ 78","id":"NOR40190085","since":"2017-01-03","amended_by":"BGBl. II Nr. 6/2017"} -->
 
 **Begegnen**
 § 78. (1) Begegnen zwei Fahrzeuge einander so, dass die Gefahr eines Zusammenstosses besteht, muss jedes Fahrzeug nach Steuerbord ausweichen, damit sie einander an der Backbordseite passieren.
@@ -957,6 +963,8 @@ Jedoch muss ein Fahrzeug, das den Gewässerrand an seiner Steuerbordseite hat un
 (3) Abweichend von Abs. 1 kann der Schiffsführer in Ausnahmefällen verlangen, dass die Vorbeifahrt Steuerbord an Steuerbord erfolgt, wenn er sich vergewissert hat, dass dies ohne Gefahr möglich ist. In diesem Fall sind zwei kurze Töne zu geben. Das entgegenkommende Fahrzeug hat gleichfalls zwei kurze Töne zu geben und an Steuerbord den erforderlichen Raum zu lassen.
 (4) Die Z 1 bis 3 gelten nicht für Kleinfahrzeuge gegenüber Fahrzeugen, die nicht Kleinfahrzeuge sind, und nicht für das Begegnen von Kleinfahrzeugen untereinander.
 (5) Wenn zwei Kleinfahrzeuge einander begegnen und die Gefahr einer Kollision bestehen könnte, muss jedes Fahrzeug nach Steuerbord ausweichen, um an der Backbordseite des anderen vorbeizufahren.
+(6) Begegnen sich die Kurse zweier Kleinfahrzeuge unterschiedlicher Antriebsarten so, dass die Gefahr eines Zusammenstoßes besteht, müssen abweichend von Abs. 5 Kleinfahrzeuge mit Maschinenantrieb allen anderen Kleinfahrzeugen und Kleinfahrzeuge ohne Maschinenantrieb, die nicht unter Segel fahren, den unter Segel fahrenden Kleinfahrzeugen ausweichen.
+Jedoch muss das Fahrzeug, das nahe am Rand des Gewässers fährt und diesen Rand an seiner Steuerbordseite hat, den Kurs beibehalten; das andere Fahrzeug muss ausweichen.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR40149572","since":"2013-04-16"} -->
@@ -1038,12 +1046,12 @@ Dies gilt nicht, wenn ein Kleinfahrzeug ein Fahrzeug überholt, das nicht Kleinf
 (5) Auf Antrag des bzw. der Verfügungsberechtigten kann für ein Fahrzeug, das wegen seines Zustandes oder seiner Verwendung eines besonderen Schutzes vor übermäßigem Wellenschlag oder übermäßiger Sogwirkung bedarf (z. B. Taucherarbeiten, Bohrungen in der Stromsohle), mit Bescheid die Erlaubnis zum Führen der Zeichen gemäß § 57 erteilt werden; diese Erlaubnis ist bei Inanspruchnahme des Schutzes an Bord mitzuführen.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40149580","since":"2013-04-16"} -->
+<!-- {"label":"§ 87","id":"NOR40190086","since":"2017-01-03","amended_by":"BGBl. II Nr. 6/2017"} -->
 
 **Verbände**
 § 87. (1) Fahrzeuge mit Maschinenantrieb, die einen Verband fortbewegen, müssen über eine ausreichende Antriebsleistung verfügen, um die gute Manövrierfähigkeit des Verbandes zu gewährleisten.
 (2) Schiebende Fahrzeuge von Schubverbänden müssen den Verband rechtzeitig anhalten und ihn dabei gut manövrierfähig halten können. Auf Fließgewässern muss dies ohne aufzudrehen möglich sein.
-(3) Fahrzeuge mit Maschinenantrieb dürfen, ausgenommen zur Rettung oder Hilfeleistung für ein Fahrzeug in Not, nicht zum Schleppen, Schieben oder Fortbewegen eines Koppelverbandes verwendet werden, wenn eine solche Verwendung nicht im Schiffszeugnis erlaubt ist. Fahrzeuge mit Maschinenantrieb, die andere Fahrzeuge schleppen, schieben oder gekuppelt mitführen, dürfen diese beim Festmachen oder Ankern nicht verlassen, ehe das Fahrwasser frei gemacht ist und sich der Führer des Verbandes vergewissert hat, dass sie sich in Sicherheit befinden.
+(3) Fahrzeuge mit Maschinenantrieb dürfen, ausgenommen zur Rettung oder Hilfeleistung für ein Fahrzeug in Not, nicht zum Schleppen, Schieben oder Fortbewegen eines Koppelverbandes verwendet werden, wenn eine solche Verwendung nicht im Schiffszeugnis erlaubt ist. Fahrzeuge mit Maschinenantrieb, die andere Fahrzeuge schleppen, schieben oder gekoppelt mitführen, dürfen diese beim Festmachen oder Ankern erst verlassen, wenn sich der Führer des Verbandes vergewissert hat, dass sie gemäß den Bestimmungen des 7. Kapitels für das Stillliegen sicher ankern oder festgemacht sind.
 (4) Schubverbände dürfen nicht schleppen.
 (5) Fahrzeuge mit Ruderanlage dürfen, ausgenommen zum Verholen, in Verbänden nur so mitgeführt werden, dass ihr Bug zur Spitze des Verbandes zeigt.
 (6) Der Einsatz von Schub- und Koppelverbänden, die mehr als ein Fahrzeug mit Maschinenantrieb gemäß § 3 Abs. 1 Z 2 enthalten, ist nur zulässig, wenn die Fahrzeuge mit Maschinenantrieb ausdrücklich dafür zugelassen sind.
@@ -1135,7 +1143,7 @@ Ist sie nach Z 2 gekennzeichnet, ist die Durchfahrt in der Gegenrichtung verbote
 § 95. Ausweichpflichtige Fahrzeuge oder Schwimmkörper müssen den anderen Fahrzeugen oder Schwimmkörpern den für deren Kurs und zum Manövrieren notwendigen Raum lassen.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40149589","since":"2013-04-16"} -->
+<!-- {"label":"§ 96","id":"NOR40190087","since":"2017-01-03","amended_by":"BGBl. II Nr. 6/2017"} -->
 
 **Wasserschifahren und ähnliche Aktivitäten**
 § 96. (1) Die Bestimmungen dieses Paragraphen gelten für das Wasserschifahren und ähnliche Aktivitäten, bei denen eine oder mehrere Personen von einem Fahrzeug geschleppt werden
@@ -1143,7 +1151,7 @@ Ist sie nach Z 2 gekennzeichnet, ist die Durchfahrt in der Gegenrichtung verbote
 (3) Der Schiffsführer des Fahrzeugs, das den Wasserschifahrer bzw. die Wasserschifahrerin zieht, muss von einer Person begleitet sein, die für den Schleppvorgang und für die Beaufsichtigung der geschleppten Person verantwortlich ist, und in der Lage ist, diese Aufgabe wahrzunehmen. Die Begleitperson muss das 14. Lebensjahr vollendet haben und für diese Aufgabe geeignet sein. Außer der Begleitperson und dem Schiffsführer dürfen nur Personen an Bord sein, die an der Sportausübung beteiligt sind.
 (4) Die Verwendung unbemannter, mechanisch angetriebener Schleppgeräte und das Schleppen von Land aus sind verboten.
 (5) Wenn sie nicht in einem Bereich fahren, der ausschließlich ihnen vorbehalten ist, müssen ziehende Fahrzeuge und Wasserskifahrer bzw. fahrerinnen einen Abstand von mindestens 20 m zu anderen Fahrzeugen, zum Ufer und zu Badenden einhalten.
-(6) Das Schleppseil muss schwimmfähig und darf nicht elastisch sein.
+(6) Das Schleppseil muss schwimmfähig und darf nicht elastisch sein. Sofern sich das Schleppseil nicht unter Last lösen lässt, muss ein Messer oder eine andere Vorrichtung zum raschen Lösen der Verbindung unter Last griffbereit mitgeführt werden.
 (7) Das Schleppseil darf nicht leer nachgezogen werden.
 (8) Das gleichzeitige Schleppen von mehr als zwei Wasserschifahrern bzw. fahrerinnen durch ein Fahrzeug ist verboten. .
 (9) Wenn schleppende Fahrzeuge anderen Fahrzeugen begegnen oder sie überholen, müssen sich geschleppte Personen im Kielwasser ihres Fahrzeuges halten.
@@ -1266,10 +1274,10 @@ Dies gilt nicht für das Baden und Schwimmen an öffentlichen Badeplätzen mit g
 § 106. Auf Liegestellen, die durch eines der Tafelzeichen E.5.9 oder E.5.13 (Anlage 3) gekennzeichnet sind, dürfen nur die Arten von Fahrzeugen stillliegen, für die das Zeichen gilt.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40149600","since":"2013-04-16"} -->
+<!-- {"label":"§ 107","id":"NOR40190088","since":"2017-01-03","amended_by":"BGBl. II Nr. 6/2017"} -->
 
 **Wache und Aufsicht**
-§ 107. (1) An Bord von Fahrzeugen, die im Fahrwasser stillliegen, muss sich ständig eine einsatzfähige Wache aufhalten; dies gilt auch für Fahrzeuge, die leck sind.
+§ 107. (1) An Bord von Fahrzeugen, die im Fahrwasser außerhalb gekennzeichneter Liegeplätze stillliegen, muss sich ständig eine einsatzfähige Wache aufhalten.
 (2) An Bord stillliegender Fahrzeuge, auf denen sich Fahrgäste befinden, muss sich ständig eine einsatzfähige Wache aufhalten.
 (3) Alle anderen stillliegenden Fahrzeuge, Schwimmkörper und schwimmenden Anlagen müssen, sofern es die örtlichen Umstände erfordern oder die zuständigen Behörden dies vorschreiben, unter Aufsicht einer Person stehen, die in der Lage ist, im Bedarfsfall unverzüglich einzugreifen. Eine Person kann mehrere Fahrzeuge bzw. Schwimmkörper beaufsichtigen, wenn diese nahe beieinander liegen und ein sicherer Zugang zu jedem gewährleistet ist.
 (4) Befindet sich kein Schiffsführer auf dem Fahrzeug, so ist für den Einsatz der Wache oder der Aufsicht der Betreiber bzw. die Betreiberin oder, wenn dieser bzw. diese nicht ermittelt werden kann, der Eigentümer bzw. die Eigentümerin zuständig.
@@ -1439,10 +1447,11 @@ Als Übergangsmaßnahme kann der Schiffskörper bis zur vollständigen Entfernun
 § 126. Mit Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für öffentliche Wirtschaft und Verkehr über eine Schiffahrts-Verkehrsordnung für Seen und Flüsse (Seen- und Fluß-Verkehrsordnung), BGBl. Nr. 42/1990, zuletzt geändert durch BGBl. II Nr. 81/2012, außer Kraft.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40169505","since":"2015-03-10","amended_by":"BGBl. II Nr. 46/2015"} -->
+<!-- {"label":"§ 127","id":"NOR40190089","since":"2017-01-03","amended_by":"BGBl. II Nr. 6/2017"} -->
 
 **Inkrafttreten**
-§ 127. § 34 Abs. 5 und 6, § 101 Abs. 3 und § 125 Abs. 2 treten mit dem auf die Kundmachung der Verordnung BGBl. II Nr. 46/2015 folgenden Tag in Kraft.
+§ 127. (1) § 34 Abs. 5 und 6, § 101 Abs. 3 und § 125 Abs. 2 treten mit dem auf die Kundmachung der Verordnung BGBl. II Nr. 46/2015 folgenden Tag in Kraft.
+(2) § 32 Abs. 1, § 77 Abs. 1 und 2, § 78 Abs. 6, § 87 Abs. 3, § 96 Abs. 6 und § 107 Abs. 1 in der Fassung des Bundesgesetzblattes BGBl. II Nr. 6/2017 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40149620","since":"2013-04-16"} -->
