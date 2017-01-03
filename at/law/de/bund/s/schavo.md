@@ -92,7 +92,7 @@ ein Hafen, der auch gewerblichen Zwecken dient, gilt nicht als Sporthafen;
 (5) Während der Durchführung von Betankungen dürfen keine wirksamen Zündquellen vorhanden sein; der Gebrauch von Feuer und offenem Licht sowie das Rauchen sind verboten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40169283","since":"2015-02-21","amended_by":"BGBl. II Nr. 27/2015"} -->
+<!-- {"label":"§ 7","id":"NOR40190075","since":"2017-01-03","amended_by":"BGBl. II Nr. 6/2017"} -->
 
 **Zusätzliche Bestimmungen für Länden für gefährliche Güter**
 § 7. (1) Der Umschlag von gefährlichen Gütern darf nur an Umschlagsländen vorgenommen werden, die für den Umschlag dieser Güter bewilligt wurden.
@@ -107,6 +107,9 @@ ein Hafen, der auch gewerblichen Zwecken dient, gilt nicht als Sporthafen;
 (10) Motorfahrzeuge, die mit gefährlichen Gütern als Massengut beladene Tankfahrzeuge oder Fahrzeuge, die mit solchen Flüssigkeiten beladen waren und deren Ladetanks nicht entgast sind, an einer Lände für den Umschlag oder das Entgasen dieser Stoffe abstellen oder von dort wegholen, dürfen an dieser Lände nicht stillliegen.
 (11) An Länden dürfen mit gefährlichen Gütern beladene Fahrzeuge oder Fahrzeuge, die mit solchen Gütern beladen waren und deren Ladetanks nicht entgast sind, nicht länger als acht Tage stillliegen. In Notfällen kann diese Frist von den gemäß § 38 Abs. 2 des Schifffahrtsgesetzes zuständigen Organen im unumgänglichen Ausmaß verlängert oder verkürzt werden.
 (12) Im Bereich von Länden für das Verheften von Schiffen, die einen oder mehrere blaue Kegel gemäß § 3.14 der Wasserstraßen-Verkehrsordnung führen, an Senkrechtverbauten sind am Ufer in einem Bereich von 10 m von der Kaikante Feuer, offenes Licht und Rauchen verboten. Insbesondere im Bereich von landseitig öffentlich zugänglichen Länden kann auf dieses Verbot durch die Schilder „Feuer, offenes Licht und Rauchen verboten“ gemäß Anhang 1 der Kennzeichnungsverordnung – KennV, BGBl. II Nr. 101/1997, hingewiesen werden.
+(13) Die Bestimmungen des Abs. 9 gelten nicht für den Umschlag von folgenden gefährlichen Gütern gemäß ADN:
+- 1. UN 3166 FAHRZEUG MIT ANTRIEB DURCH ENTZÜNDBARES GAS oder FAHRZEUG MIT ANTRIEB DURCH ENTZÜNDBARE FLÜSSIGKEIT oder BRENNSTOFFZELLEN-FAHRZEUG MIT ANTRIEB DURCH ENTZÜNDBARES GAS oder BRENNSTOFFZELLEN-FAHRZEUG MIT ANTRIEB DURCH ENTZÜNDBARE FLÜSSIGKEIT;
+- 2. UN 3171 BATTERIEBETRIEBENES FAHRZEUG oder BATTERIEBETRIEBENES GERÄT.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40169284","since":"2015-02-21","amended_by":"BGBl. II Nr. 27/2015"} -->
