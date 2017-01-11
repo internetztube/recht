@@ -330,10 +330,10 @@ und jedermann die Einsichtnahme in das Erkenntnis gewährleistet ist.
 (3) Auf die Beschlüsse des Verwaltungsgerichtes sind § 29 Abs. 1 zweiter Satz, 2a, 2b, 4 und 5 und § 30 sinngemäß anzuwenden. Dies gilt nicht für verfahrensleitende Beschlüsse.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40147945","since":"2014-01-01"} -->
+<!-- {"label":"§ 32","id":"NOR40190188","since":"2017-01-11","amended_by":"BGBl. I Nr. 2/2017"} -->
 
 **Wiederaufnahme des Verfahrens**
-§ 32. (1) Dem Antrag einer Partei auf Wiederaufnahme eines durch Erkenntnis des Verwaltungsgerichtes abgeschlossenen Verfahrens ist stattzugeben, wenn eine Revision beim Verwaltungsgerichtshof gegen das Erkenntnis nicht mehr zulässig ist und
+§ 32. (1) Dem Antrag einer Partei auf Wiederaufnahme eines durch Erkenntnis des Verwaltungsgerichtes abgeschlossenen Verfahrens ist stattzugeben, wenn
 - 1. das Erkenntnis durch Fälschung einer Urkunde, falsches Zeugnis oder eine andere gerichtlich strafbare Handlung herbeigeführt oder sonstwie erschlichen worden ist oder
 - 2. neue Tatsachen oder Beweismittel hervorkommen, die im Verfahren ohne Verschulden der Partei nicht geltend gemacht werden konnten und allein oder in Verbindung mit dem sonstigen Ergebnis des Verfahrens voraussichtlich ein im Hauptinhalt des Spruchs anders lautendes Erkenntnis herbeigeführt hätten, oder
 - 3. das Erkenntnis von Vorfragen (§ 38 AVG) abhängig war und nachträglich über eine solche Vorfrage von der zuständigen Verwaltungsbehörde bzw. vom zuständigen Gericht in wesentlichen Punkten anders entschieden wurde oder
