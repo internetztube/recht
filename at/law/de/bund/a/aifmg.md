@@ -1027,7 +1027,7 @@ Die AIFM haben der FMA alle erforderlichen Auskünfte über die Grundlagen der K
 (4) Die FMA als zuständige Behörde des Referenzmitgliedstaats des betreffenden Nicht-EU-AIFM kann ESMA auffordern, einen Beschluss gemäß Art. 47 Abs. 5 ff der Richtlinie 2011/61/EU zu überprüfen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40189797","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 60","id":"NOR40189799","since":"2017-01-13","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Verwaltungsstrafen und Veröffentlichungen**
 § 60. (1) Wer
@@ -1055,7 +1055,9 @@ begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldst
 - 17. gegen die Bestimmungen der §§ 52 oder 53 verstößt;
 - 18. entgegen § 57 Abs. 1 die Unterrichtung der FMA unterlässt;
 - 19. entgegen § 57 Abs. 2 nicht die Bestellung für die Verwaltung des betroffenen AIF zurücklegt oder einen AIF weiter vertreibt;
-- 20. gegen eine Bestimmung der auf Basis der Richtlinie 2011/61/EU erlassenen delegierten Rechtsakte verstößt oder
+- 20. gegen eine Bestimmung der auf Basis der Richtlinie 2011/61/EU erlassenen delegierten Rechtsakte verstößt;
+- 20a. gegen Art. 13 der Verordnung (EU) 2015/2365 über die Transparenz von Wertpapierfinanzierungsgeschäften und der Weiterverwendung sowie zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 337 vom 23.12.2015 S. 1, verstößt;
+(Anm.: Z 20b tritt mit 13.7.2017 in Kraft).
 - 21. gegen eine gemäß diesem Bundesgesetz von der FMA erlassene Verordnung verstößt,
 begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen.
 (Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 118/2016)
