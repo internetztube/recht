@@ -172,6 +172,12 @@ __________________
 (2) Die Prüfungswerber haben Prüfungsgebühren (Justizverwaltungsgebühren) zu entrichten.
 (3) Die Höhe der Vergütungen und der Prüfungsgebühren im Sinn der Abs. 1 und 2 ist durch Verordnung des Bundesministers für Justiz im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen. Bei der Festsetzung der Höhe der Vergütungen für die Mitglieder der Rechtsanwaltsprüfungskommission, die Aufsichtspersonen und die Schreibkräfte ist auf Art und Umfang ihrer Tätigkeit, bei der Festsetzung der Prüfungsgebühren auf den mit der Vorbereitung und Durchführung der Prüfungen verbundenen Aufwand, insbesondere auch auf die Höhe der Vergütungen, Bedacht zu nehmen.
 
+## § 29
+<!-- {"label":"§ 29","id":"NOR40190339","since":"2017-01-14","amended_by":"BGBl. I Nr. 10/2017"} -->
+
+**Inkrafttreten und Übergangsbestimmungen ab 1. Jänner 2017**
+§ 29. §§ 3, 4, 11, 13 und 24 in der Fassung des Berufsrechts-Änderungsgesetzes 2016, BGBl. I Nr. 10/2017, treten mit 1. Jänner 2017 in Kraft.
+
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12160377","since":"1999-06-01"} -->
 
