@@ -2019,13 +2019,15 @@ begeht eine Standespflichtverletzung.
 (3) Die Organe der Schiedsgerichte sind bei der Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR40182072","since":"2016-07-09","amended_by":"BGBl. I Nr. 50/2016"} -->
+<!-- {"label":"§ 189","id":"NOR40190364","since":"2017-01-14","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 **XIII. Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 2015**
 § 189. (1) §§ 70, 71, 72, 96 und 148 in der Fassung des Erbrechts-Änderungsgesetzes 2015, BGBl. I Nr. 87/2015, treten mit 1. Jänner 2017 in Kraft. § 70 ist auf letztwillige Verfügungen anzuwenden, die nach dem 31. Dezember 2016 errichtet wurden.
 (2) § 117a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 39/2016 tritt mit 1. Jänner 2017 in Kraft. Auf Personen, die bis spätestens 31. Dezember 2016 einen Antrag auf Zulassung zur Gerichtspraxis gestellt und zum Zeitpunkt der Antragstellung alle Zulassungsvoraussetzungen nach § 1 Abs. 1 und § 2 des Rechtspraktikantengesetzes, BGBl. Nr. 644/1987, erfüllt haben, ist § 117a Abs. 2 erster und letzter Satz – auch im Falle späterer Unterbrechungen der Gerichtspraxis – jeweils in der bis zum 31. Dezember 2016 geltenden Fassung weiter anzuwenden.
 (3) § 1a, § 13 Abs. 1, 2 und 5, § 41, § 68 Abs. 1 lit. g, § 79 Abs. 3, § 119 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 treten mit 1. Juli 2016 in Kraft.
+(4) § 6 Abs. 3 und 3a, § 36a Abs. 1, § 36b Abs. 3, 6 erster bis dritter Satz und Abs. 9 bis 11, § 36c Abs. 1, 1a, 2 und 5, § 37a, § 49 Abs. 3 erster und zweiter Satz, § 62 Abs. 1, § 63 Abs. 2, § 78 Abs. 1, § 117 Abs. 1, 4 und 5, § 141b Abs. 1 und 2 sowie § 162 Abs. 1 in der Fassung des Berufsrechts-Änderungsgesetzes 2016, BGBl. I Nr. 10/2017, treten mit 1. Jänner 2017 in Kraft. § 36a Abs. 2 bis 4, § 36b Abs. 4, 6 letzter Satz und Abs. 8, § 36d, § 36e, § 36f, § 49 Abs. 3 dritter bis fünfter Satz, § 154 Abs. 1, § 158 Abs. 1 sowie § 159 Abs. 3 in der Fassung des Berufsrechts-Änderungsgesetzes 2016 treten mit 26. Juni 2017 in Kraft.
+(5) Hat ein Notariatskandidat auf der Grundlage der bis zum 31. Dezember 2016 maßgeblichen Rechtslage beschäftigungslose Zeiten im Sinn des § 6 Abs. 3 Z 4 in der Fassung vor dem Berufsrechts-Änderungsgesetz 2016 verbracht, so ist auf Antrag des Notars oder Notariatskandidaten auf diese Zeiten bereits § 6 Abs. 3 Z 4 in der Fassung des Berufsrechts-Änderungsgesetzes 2016 anzuwenden. Zeiten, die der Notariatskandidat auf der Grundlage einer gemäß § 117 Abs. 5 Z 6 getroffenen Vereinbarung verbracht hat, sind im Rahmen des § 6 Abs. 3 Z 4 und Abs. 3a unter der Voraussetzung zu berücksichtigen, dass diese Zeiten nach dem 31. Dezember 2016 zurückgelegt worden sind.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40015640","since":"1871-09-14"} -->
@@ -2100,10 +2102,12 @@ Durch Art. I (§§ 8a, 8b, 8c, 9 Abs. 4 und 5, 9a, 12 Abs. 3 und 4 sowie 21b Abs
 (2) Die bei Eintritt der Wirksamkeit dieser Notariatsordnung für andere, als die in derselben bestimmten Personen bereits erworbenen Rechte auf den Bezug eines Antheiles an den Notariatsgebühren werden durch dieses Gesetz nicht berührt.
 
 ## Art. 9
-<!-- {"label":"Art. 9","id":"NOR40015648","since":"1871-09-14"} -->
+<!-- {"label":"Art. 9","id":"NOR40190368","since":"2017-01-14"} -->
 
-**Artikel IX.**
-Mit dem Vollzuge dieses Gesetzes ist der Justizminister beauftragt.
+**Artikel 9**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 10/2017, zu den §§ 6, 36a - 36f, 37a, 49, 62,63, 78,117, 141b, 154, 158, 159 und 162, BGBl. Nr. 75/1871)**
+Mit Art. 1, 2 und 4 dieses Bundesgesetzes wird die Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 5.6.2015 S. 73 umgesetzt.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR40030074","since":"2003-01-01"} -->
