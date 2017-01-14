@@ -358,11 +358,12 @@ elektronisch zugänglich sind und in regelmäßigen Abständen aktualisiert werd
 § 43. Die in diesem Bundesgesetz verwendete Bezeichnung „international tätiger Rechtsanwalt“ darf als Berufsbezeichnung und in der Werbung nicht verwendet werden.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40177152","since":"2015-12-29","amended_by":"BGBl. I Nr. 156/2015"} -->
+<!-- {"label":"§ 44","id":"NOR40190326","since":"2017-01-14","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 **6. Teil**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Jänner 2016**
-§ 44. §§ 27, 37 und 37a in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2015 treten mit 1. Jänner 2016 in Kraft.
+§ 44. (1) §§ 27, 37 und 37a in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2015 treten mit 1. Jänner 2016 in Kraft.
+(2) § 31 Abs. 3 in der Fassung des Berufsrechts-Änderungsgesetzes 2016, BGBl. I Nr. 10/2017, tritt mit 1. Jänner 2017 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40052546","since":"2004-06-22"} -->
