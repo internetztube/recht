@@ -559,6 +559,15 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 **Mitteilungen an die Öffentlichkeit**
 § 79. Mit Ausnahme der im § 70 vorgesehenen Mitteilungen und Bekanntmachungen sind Mitteilungen an die Öffentlichkeit über den Verlauf und die Ergebnisse eines Disziplinarverfahrens, über den Inhalt der Disziplinarakten sowie über den Inhalt einer nichtöffentlichen mündlichen Verhandlung und der Disziplinarentscheidungen untersagt. Die Bestimmungen über die Entscheidungsdokumentation Justiz (§ 15 OGH-Gesetz) bleiben unberührt. Der Rechtsanwalt, auf den sich das Disziplinarverfahren bezogen hat, darf jedoch über den Ausgang des Disziplinarverfahrens soweit berichten, als er damit nicht seine berufliche Verschwiegenheit verletzt.
 
+## § 80
+<!-- {"label":"§ 80","id":"NOR40190470","since":"2017-01-14","amended_by":"BGBl. I Nr. 10/2017"} -->
+
+**Dreizehnter Abschnitt**
+**Inkrafttreten und Übergangsbestimmungen ab 1. Jänner 2017**
+§ 80. (1) § 5 Abs. 2 und 3, § 7 Abs. 4, § 15, § 19 Abs. 2, § 23 Abs. 3 sowie § 70 Abs. 1 in der Fassung des Berufsrechts-Änderungsgesetzes 2016, BGBl. I Nr. 10/2017, treten mit 1. Jänner 2017 in Kraft. § 16 Abs. 1 und § 70 Abs. 3 in der Fassung des Berufsrechts-Änderungsgesetzes 2016 treten mit 26. Juni 2017 in Kraft.
+(2) §§ 5 Abs. 2 und 3 sowie § 7 Abs. 4 in der Fassung des Berufsrechts-Änderungsgesetzes 2016 sind anzuwenden, wenn die Wahlen des Disziplinarrats nach dem 31. Dezember 2016 durchgeführt werden; die Amtsdauer der vor dem 1. Jänner 2017 gewählten Organe des Disziplinarrats bleibt unberührt.
+(3) § 15 Abs. 1 bis 4 und 6 in der Fassung des Berufsrechts-Änderungsgesetzes 2016 sind auf Disziplinarsachen anzuwenden, bei denen der Kammeranwalt oder der Disziplinarrat vom Verdacht des Disziplinarvergehens nach dem 31. Dezember 2016 Kenntnis erlangt.
+
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12160378","since":"1999-06-01"} -->
 
@@ -579,6 +588,14 @@ Mit der Vollziehung dieses Bundesgesetzes sind betraut
 2. hinsichtlich des Art. II Z 3 und 4 der Bundesminister für Justiz im Einvernehmen mit den beteiligten Bundesministern,
 3. hinsichtlich des Art. II Z 5, 16 bis 19 der Bundeskanzler im Einvernehmen mit dem Bundesminister für Justiz,
 4. hinsichtlich des Art. II Z 5, 17 bis 19 der Bundeskanzler im Einvernehmen mit dem Bundesminister für Justiz und mit dem Bundesminister für Finanzen.
+
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR40190471","since":"2017-01-14"} -->
+
+**Artikel 9**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 10/2017, zu den §§ 5, 7, 15, 16, 19, 23 und 70, BGBl. Nr. 474/1990)**
+Mit Art. 1, 2 und 4 dieses Bundesgesetzes wird die Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 5.6.2015 S. 73 umgesetzt.
 
 ## Art. 11 § 3
 <!-- {"label":"Art. 11 § 3","id":"NOR40114660","since":"2009-12-31"} -->
