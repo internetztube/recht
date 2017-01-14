@@ -219,3 +219,9 @@ Kann eine der Informationen gemäß Z 1 bis 5 nicht auf der Primärverpackung an
 - 1. die Richtlinie 2006/86/EG der Kommission vom 24. Oktober 2006 zur Umsetzung der Richtlinie 2004/23/EG des Europäischen Parlaments und des Rates hinsichtlich der Anforderungen an die Rückverfolgbarkeit, der Meldung schwerwiegender Zwischenfälle und unerwünschter Reaktionen sowie bestimmter technischer Anforderungen an die Kodierung, Verarbeitung, Konservierung, Lagerung und Verteilung von menschlichen Geweben und Zellen, ABl. Nr. L 294 vom 25. Oktober 2006 S 32, und
 - 2. die Richtlinie 2006/17/EG der Kommission vom 8. Februar 2006 zur Durchführung der Richtlinie 2004/23/EG des Europäischen Parlaments und des Rates hinsichtlich technischer Vorschriften für die Spende, Beschaffung und Testung von menschlichen Geweben und Zellen, ABl. Nr. L 38 vom 9. Februar 2006 S. 40,
 umgesetzt.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40190374","since":"2017-01-14","amended_by":"BGBl. II Nr. 18/2017"} -->
+
+**Inkrafttreten**
+§ 16. § 7 Abs. 6, § 13 Abs. 1 und Abs. 2 Z 8, 9 und 10, § 13a samt Überschrift, § 15 samt Überschrift und die Anlage in der Fassung der Verordnung BGBl. II Nr. 18/2017 treten mit 29. April 2017 in Kraft.
