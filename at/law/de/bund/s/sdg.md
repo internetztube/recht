@@ -293,6 +293,11 @@ eingetragen werden.
 
 § 16g. § 3a Abs. 4 und 6 sowie § 8 Abs. 3 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 treten mit 1. Juli 2016 in Kraft.
 
+## § 16h
+<!-- {"label":"§ 16h","id":"NOR40190427","since":"2017-01-14","amended_by":"BGBl. I Nr. 10/2017"} -->
+
+§ 16h. § 2 Abs. 2 Z 1 lit. d, § 4 Abs. 2 und 3, § 4a Abs. 2, § 4b Abs. 1 und 2 samt Paragrafenüberschrift, § 6 Abs. 1, 3 und 4, § 6a, § 8 Abs. 3, § 10 Abs. 4 und § 14 in der Fassung des Berufsrechts-Änderungsgesetzes 2016, BGBl. I Nr. 10/2017, treten mit 1. Jänner 2017, § 2 Abs. 2 Z 1 lit. c in der Fassung des Berufsrechts-Änderungsgesetzes 2016 tritt mit 1. Juli 2018 in Kraft. §§ 6 Abs. 1 und 8 Abs. 3 sind in der Fassung des Berufsrechts-Änderungsgesetzes 2016 anzuwenden, wenn die Eintragung oder die Ausstellung der Ausweiskarte nach dem 31. Dezember 2016 erfolgt.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40095163","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
 
