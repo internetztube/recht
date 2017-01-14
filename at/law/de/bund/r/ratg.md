@@ -264,6 +264,12 @@ ab 1.5.2023: 9,50 Euro)
 (5) § 10 Z 5 in der Fassung des Gesellschaftsrechts-Änderungsgesetzes 2013, BGBl. I Nr. 109/2013, tritt mit 1. Juli 2013 in Kraft und ist auf Anträge anzuwenden, die nach dem 30. Juni 2013 bei Gericht eingebracht werden.
 (6) § 10 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 tritt mit 1. März 2014 in Kraft und ist auf Anträge anzuwenden, die nach dem 28. Februar 2014 bei Gericht eingebracht werden.
 
+## § 26a
+<!-- {"label":"§ 26a","id":"NOR40190344","since":"2017-01-14","amended_by":"BGBl. I Nr. 10/2017"} -->
+
+**Inkrafttreten und Übergangsbestimmungen ab 1. Jänner 2017**
+§ 26a. §§ 10 und 23 Abs. 5 sowie die Tarifposten 1 und 3 C in der Fassung des Berufsrechts-Änderungsgesetzes 2016, BGBl. I Nr. 10/2017, treten mit 1. Jänner 2017 in Kraft. Die Tarifposten 1 und 3 C in der Fassung des Berufsrechts-Änderungsgesetzes 2016 sind auf Leistungen anzuwenden, die nach dem 31. Dezember 2016 erbracht werden.
+
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40016667","since":"1969-07-01"} -->
 
