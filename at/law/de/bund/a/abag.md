@@ -95,11 +95,11 @@ Hat der Absolvent sein rechtswissenschaftliches Studium, das kein Studium des ö
 (3) Dem Antrag auf Zulassung zur Ergänzungsprüfung sind das Zeugnis über die bestandene andere Berufsprüfung, der Staatsbürgerschaftsnachweis sowie der Beleg über die Einzahlung der Prüfungsgebühr beizuschließen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40154403","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
+<!-- {"label":"§ 12","id":"NOR40190340","since":"2017-01-14","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 12. Gegenstand der Ergänzungsprüfung sind für einen Prüfungswerber,
 - 1. der die Notariatsprüfung bestanden hat und die Rechtsanwaltsprüfung ablegen will:
-  - a) (Anm.: aufgehoben durch BGBl. I Nr. 159/2013);
+(Anm.: lit. a aufgehoben durch BGBl. I Nr. 159/2013);
   - b) Falllösung im Rahmen der Rechtsberatung, Rechtsdurchsetzung und Rechtsverteidigung im Bereich des österreichischen Strafrechts sowie Verteidigung und Vertretung vor österreichischen Strafgerichten (§ 20 Z 3 RAPG);
   - c) Vertretung im Anwendungsbereich des österreichischen Strafvollzugsgesetzes (§ 20 Z 4 RAPG);
   - d) Falllösung im Rahmen der Rechtsberatung, Rechtsdurchsetzung und Rechtsverteidigung im Bereich des österreichischen Immaterialgüterrechts sowie Vertretung im Verfahren über den gewerblichen Rechtsschutz (§ 20 Z 5 RAPG);
@@ -109,7 +109,7 @@ Hat der Absolvent sein rechtswissenschaftliches Studium, das kein Studium des ö
   - a) Falllösung im Rahmen der Tätigkeit des Notars als Gerichtskommissär (§ 20 Abs. 1 Z 1 NPG);
   - b) Falllösung im Bereich des notariellen Beurkundungsrechts (§ 20 Abs. 1 Z 3 NPG);
   - c) Berufs- und Standesrecht der Notare (§ 20 Abs. 1 Z 6 NPG);
-  - d) Vorschriften über die Amtsführung der Notare sowie Tarifrecht (§ 20 Abs. 2 Z 7 NPG);
+  - d) Vorschriften über die Amtsführung der Notare sowie Tarifrecht (§ 20 Abs. 2 Z 6 NPG);
 - 3. der die Notariats- oder die Rechtsanwaltsprüfung bestanden hat und die Richteramtsprüfung ablegen will:
   - a) Verfassung und innere Einrichtung der Gerichte einschließlich der wichtigsten Bestimmungen der Geschäftsordnung für die Gerichte I. und II. Instanz (§ 16 Abs. 4 Z 5 RStDG);
   - b) Dienstrecht der Richter und Staatsanwälte unter Berücksichtigung der Grundzüge des Dienstrechts der anderen Bundesbediensteten (§ 16 Abs. 4 Z 7 RStDG);
