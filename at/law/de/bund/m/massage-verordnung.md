@@ -13,10 +13,10 @@ language_status: "official"
 # Massage-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40157298","since":"2013-10-22","amended_by":"BGBl. II Nr. 308/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40190451","since":"2017-01-17","amended_by":"BGBl. II Nr. 20/2017"} -->
 
 **Zugangsvoraussetzungen**
-§ 1. (1) Durch die folgenden Belege ist die fachliche Qualifikation zum Gewerbe der Massage (§ 94 Z 48 GewO 1994), ausgenommen Shiatsu, Ayurveda-Wohlfühlpraktik, Tuina An Mo Praktik und andere ganzheitlich in sich geschlossene Systeme, als erfüllt anzusehen:
+§ 1. (1) Durch die folgenden Belege ist die fachliche Qualifikation zum Gewerbe der Massage (§ 94 Z 48 GewO 1994), ausgenommen Shiatsu, Ayurveda-Wohlfühlpraktik, Tuina An Mo Praktik, Tibetische Jamche-Kunye Praktik und andere ganzheitlich in sich geschlossene Systeme, als erfüllt anzusehen:
   - 1. a) Zeugnisse über den erfolgreichen Abschluss der Studienrichtung Humanmedizin und eine mindestens sechsmonatige fachliche Tätigkeit (§ 18 Abs. 3 GewO 1994) oder
   - b) Zeugnisse über die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Masseur, eine nachfolgende mindestens zweijährige fachliche Tätigkeit sowie den erfolgreichen Besuch des in der Anlage 2 festgesetzten Lehrgangs über die weiterführende Fachausbildung der Masseure, mit dem der Prüfungswerber nicht vor Ablauf von eineinhalb Jahren der fachlichen Tätigkeit begonnen hat, oder
   - c) Zeugnisse über den erfolgreichen Besuch des in der Anlage 1 festgesetzten Lehrganges über die Grundausbildung der Masseure, eine mindestens dreijährige fachliche Tätigkeit sowie den erfolgreichen Besuch des in der Anlage 2 festgesetzten Lehrganges über die weiterführende Fachausbildung der Masseure, mit dem der Prüfungswerber nicht vor Ablauf von zwei Jahren der fachlichen Tätigkeit begonnen hat, oder
@@ -25,24 +25,26 @@ language_status: "official"
 - 2. das Zeugnis über die erfolgreich abgelegte Befähigungsprüfung oder
 - 3. Das Zeugnis über die erfolgreich absolvierte Ausbildung zum Physiotherapeuten oder Heilmasseur und die Unternehmerprüfung. Unbeschadet § 23 Abs. 2 GewO 1994 entfällt die Unternehmerprüfung, wenn der Nachweis einer ununterbrochenen dreijährigen freiberuflichen Tätigkeit als Physiotherapeut oder als Heilmasseur erbracht wird.
 (2) Unter einer fachlichen Tätigkeit im Sinne des Abs. 1 ist eine hauptberufliche, nicht im Rahmen eines Lehrverhältnisses zurückgelegte Beschäftigung im Rahmen einer befugten Berufsausübung zu verstehen; diese Beschäftigung muss überwiegend klassische Massage sowie Reflexzonenmassage (Segmentmassage, Bindegewebsmassage, Fußreflexzonenmassage), Akupunktmassage und Lymphdrainage zum Gegenstand haben.
-(3) (Anm.: aufgehoben durch BGBl. II Nr. 135/2009)
+(Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 135/2009)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40105654","since":"2009-05-07","amended_by":"BGBl. II Nr. 135/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40190452","since":"2017-01-17","amended_by":"BGBl. II Nr. 20/2017"} -->
 
 § 2. (1) Für eine auf das ganzheitlich in sich geschlossene System
 - 1. Shiatsu beschränkte gewerbliche Tätigkeit ist die erfolgreiche Absolvierung des in der Anlage 3 festgelegten Ausbildungsprofils,
 - 2. Ayurveda-Wohlfühlpraktik beschränkte gewerbliche Tätigkeit ist die erfolgreiche Absolvierung des in der Anlage 4 festgelegten Ausbildungsprofils,
-- 3. Tuina An Mo Praktik beschränkte gewerbliche Tätigkeit ist die erfolgreiche Absolvierung des in der Anlage 5 festgelegten Ausbildungsprofils
+- 3. Tuina An Mo Praktik beschränkte gewerbliche Tätigkeit ist die erfolgreiche Absolvierung des in der Anlage 5 festgelegten Ausbildungsprofils,
+- 4. Tibetische Jamche-Kunye Praktik beschränkte gewerbliche Tätigkeit ist die erfolgreiche Absolvierung des in der Anlage 6 festgelegten Ausbildungsprofils
 erforderlich.
-(2) Für die Ausübung anderer als im Abs. 1 genannter ganzheitlich in sich geschlossener Systeme ist die erfolgreiche Absolvierung des in der Anlage 6 festgelegten Ausbildungsprofils erforderlich.
+(2) Für die Ausübung anderer als im Abs. 1 genannter ganzheitlich in sich geschlossener Systeme ist die erfolgreiche Absolvierung des in der Anlage 7 festgelegten Ausbildungsprofils erforderlich.
 (3) Ausübungsberechtigte für ganzheitlich in sich geschlossene Systeme sind zur Vertiefung der in der Ausbildung erworbenen Kenntnisse und Fertigkeiten verpflichtet, innerhalb von jeweils fünf Jahren, Fortbildungen in der Dauer von mindestens 40 Stunden zu besuchen. über den Besuch einer Fortbildung ist eine Bestätigung auszustellen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40105655","since":"2009-05-07","amended_by":"BGBl. II Nr. 135/2009"} -->
+<!-- {"label":"§ 3","id":"NOR40190453","since":"2017-01-17","amended_by":"BGBl. II Nr. 20/2017"} -->
 
 **Übergangsbestimmung**
-§ 3. Zeugnisse über erfolgreich abgelegte Prüfungen, die gemäß der Verordnung des Bundesministers für Handel, Gewerbe und Industrie vom 4. März 1986, BGBl. Nr. 175, über den Befähigungsnachweis für das gebundene Gewerbe der Masseure, in der Fassung der Verordnung BGBl. Nr. 397/1989, oder gemäß der Verordnung des Bundesministers für wirtschaftliche Angelegenheiten über den Befähigungsnachweis für das gebundene Gewerbe der Masseure, BGBl. Nr. 618/1993, erworben wurden, gelten als Zeugnisse gemäß § 1 Abs. 1 Z 2 dieser Verordnung.
+§ 3. (1) Zeugnisse über erfolgreich abgelegte Prüfungen, die gemäß der Verordnung des Bundesministers für Handel, Gewerbe und Industrie vom 4. März 1986, BGBl. Nr. 175, über den Befähigungsnachweis für das gebundene Gewerbe der Masseure, in der Fassung der Verordnung BGBl. Nr. 397/1989, oder gemäß der Verordnung des Bundesministers für wirtschaftliche Angelegenheiten über den Befähigungsnachweis für das gebundene Gewerbe der Masseure, BGBl. Nr. 618/1993, erworben wurden, gelten als Zeugnisse gemäß § 1 Abs. 1 Z 2 dieser Verordnung.
+(2) Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40105656","since":"2009-05-07","amended_by":"BGBl. II Nr. 135/2009"} -->
@@ -130,9 +132,24 @@ Die gesamte theoretische und praktische Ausbildung umfasst mindestens 765 Ausbil
 Die gesamte theoretische und praktische Ausbildung umfasst mindestens 775 Ausbildungsstunden während einer Dauer von drei Jahren. Zudem müssen mindestens 150 dokumentierte Tuina An Mo Anwendungen, davon mindestens 50 unter Supervision, nachgewiesen werden.
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40105661","since":"2009-05-07","amended_by":"BGBl. II Nr. 135/2009"} -->
+<!-- {"label":"Anl. 6","id":"NOR40190455","since":"2017-01-17","amended_by":"BGBl. II Nr. 20/2017"} -->
 
 **Anlage 6**
+**Ausbildungsprofil für das ganzheitlich in sich geschlossene System Tibetische Jamche-Kunye Praktik**
+| Gegenstand | Mindestzahl der Lehrstunden |
+| 1. Einführung, Schulmedizinische Grundlagen Anatomie, Physiologie, Allgemeine Pathologie Hygiene Erste Hilfe | 130 20 20 |
+| 2. Allgemeine Theorie und Prinzipien der Traditionellen Tibetischen Medizin (TTM) Einführung und Geschichte; Grundlagentexte – die vier tibetischen Medizintantras Kommentare; der allegorische Baum; Lehre der drei Nyes-pa (Körpersäfte/-energien); Theorie der fünf Elemente; Ernährung Lebensstil; Körper-Geist-Beziehungen; Bedeutung des bLa (Lebensenergie), Störungen der drei Nyes-pa ausgleichen; traditionelle Anwendungen; tibetische Kräuter- und Mineralienkunde | 160 |
+| 3. Tibetische Jamche-Kunye Praktik und ihre Methoden (Anwendungstechniken) Allgemeine Einführung; Geschichte Entwicklung; Erkennen der Anwendungsmöglichkeiten; Erkennen der Kontraindikationen; Erstellen eines Anwendungskonzepts; Durchführung von Ganzkörperanwendungen; Durchführung von Teilkörperanwendungen | 270 |
+| 4. Dokumentation und Ethik | 15 |
+| 5. Recht (ua. Abgrenzung zu den gesetzlich geregelten Gesundheitsberufen und deren Berufs-, Tätigkeits- und Bezeichnungsvorbehalten) | 10 |
+| 6. Einführung in die buddhistische Meditation | 30 |
+| 7. Praktische Übungen der Anwendungstechniken | 130 |
+Die gesamte theoretische und praktische Ausbildung umfasst mindestens 785 Ausbildungsstunden während einer Dauer von drei Jahren. Zudem müssen mindestens 150 dokumentierte Jamche-Kunye Anwendungen, davon mindestens 50 unter Supervision, nachgewiesen werden.
+
+## Anl. 7
+<!-- {"label":"Anl. 7","id":"NOR40190454","since":"2017-01-17","amended_by":"BGBl. II Nr. 20/2017"} -->
+
+**Anlage 7**
 **Ausbildungsprofil für andere ganzheitlich in sich geschlossene Systeme**
 | Gegenstand | Mindestzahl der Lehrstunden |
 | 1. Einführung, Schulmedizinische Grundlagen Anatomie, Physiologie und Allgemeine Pathologie Hygiene Erste Hilfe | 130 20 20 |
