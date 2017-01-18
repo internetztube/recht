@@ -56,7 +56,7 @@ Weitere Geschäftsbereiche können durch die Generalversammlung eingerichtet wer
 (4) Zur Sicherstellung der fachlichen Unabhängigkeit der Gesellschaft haben die Beschäftigten und die Mitglieder in den wissenschaftlichen Beiräten alle Beziehungen zu Interessenvertretungen, Auftraggebern/Auftraggeberinnen, insbesondere der pharmazeutischen Industrie und der Medizinprodukteindustrie einschließlich Art und Höhe allfälliger Zuwendungen offenzulegen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40185261","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2016"} -->
+<!-- {"label":"§ 4","id":"NOR40190524","since":"2017-01-18","amended_by":"BGBl. I Nr. 26/2017"} -->
 
 **Aufgaben der Gesellschaft**
 § 4. (1) Dem Geschäftsbereich ÖBIG obliegen im Rahmen der Erarbeitung von Informationsgrundlagen, Methoden und Instrumenten betreffend überregionale oder bundesweite Planungs-, Steuerungs- und Evaluierungsmaßnahmen im Gesundheitswesen und der Zurverfügungstellung derselben an den Entscheidungsträger folgende Aufgaben:
@@ -96,6 +96,12 @@ Weitere Geschäftsbereiche können durch die Generalversammlung eingerichtet wer
 (5) Die Gesellschaft darf Leistungen gemäß Abs. 1, 2 und 4 ausschließlich dem Gesellschafter erbringen. Der Gesellschafter ist verpflichtet, Leistungen gemäß Abs. 1 und 2 nur von der Gesellschaft zu beziehen. Der Gesellschafter ist jedoch berechtigt, Leistungen gemäß Abs. 1 und 2 an Dritte zu vergeben, wenn
 - 1. der betreffende Auftrag nicht im Arbeitsprogramm enthalten ist und
 - 2. die Gesellschaft schriftlich erklärt, dass sie mangels Verfügbarkeit der notwendigen Ressourcen nicht in der Lage ist, die Leistungen entsprechend den inhaltlichen und zeitlichen Anforderungen des Gesellschafters zu erbringen.
+(6) Zur Gewährleistung der Steuerung, Planung und Finanzierung des Gesundheitswesen erfolgt die unentgeltliche Bereitstellung von Dokumentationsdaten (LKF-Daten für den stationären Bereich bzw. Leistungsdokumentation für den ambulanten Bereich) der Krankenanstalten durch die Landesgesundheitsfonds sowie die unentgeltliche Bereitstellung von Abrechnungsdaten durch die Sozialversicherungsträger an die Gesundheit Österreich GmbH. Für die Datenhaltung, -auswertung und -interpretation gelten folgende Grundsätze:
+- 1. Die gemeinsame Datenhaltung erfolgt bei der Gesundheit Österreich GmbH.
+- 2. Der Aufbau der Datenhaltung erfolgt sukzessive und im Einvernehmen zwischen Bund, Ländern und Sozialversicherung.
+- 3. In Abstimmung zwischen Bund, Ländern und Sozialversicherung wird für Routineauswertungen eine gemeinsame Analyse- und Auswertungsplattform unter Bedachtnahme auf bestehende Systeme etabliert, die allen Zielsteuerungspartnern zugänglich ist.
+- 4. Sofern eine Abfrage außerhalb der Routineauswertungen von einem Zielsteuerungspartner gewünscht wird, sind die anderen Zielsteuerungspartner unmittelbar zu informieren. In begründeten Fällen kann ein Partner einen Einwand gegen die Abfrage geltend machen und diese hemmen. Die Auswertungsergebnisse solcher Abfragen sind allen Zielsteuerungspartnern zugänglich zu machen. Eine allfällige Interpretation und Verwendung der Auswertungen kann nur in gemeinsamer Abstimmung zwischen den Zielsteuerungspartnern erfolgen.
+- 5. Die Koordination des in Z 3 beschriebenen Abfrageprozesses obliegt der Gesundheit Österreich GmbH. Dem Ständigen Koordinierungsausschuss gemäß § 27 des Bundesgesetzes zur partnerschaftlichen Zielsteuerung-Gesundheit, BGBl. I Nr. 26/2017, ist über die in Z 1 bis 3 beschriebenen Aktivitäten in regelmäßigen Abständen ein Bericht vorzulegen.
 
 ## § 4a
 <!-- {"label":"§ 4a","id":"NOR40180929","since":"2016-06-03","amended_by":"BGBl. I Nr. 31/2016"} -->
@@ -225,10 +231,10 @@ Weitere Geschäftsbereiche können durch die Generalversammlung eingerichtet wer
 (4) Die Gesellschaft hat auf der Grundlage des Unternehmenskonzepts bis spätestens 31. Dezember jeden Jahres ein Arbeitsprogramm für das folgende Kalenderjahr zu erstellen und der Generalversammlung zur Genehmigung vorzulegen. Das Arbeitsprogramm hat auch das nach Geschäftsbereichen gegliederte Budget mit Investitions-, Personal- und Finanzplan zu umfassen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40080802","since":"2006-08-01"} -->
+<!-- {"label":"§ 15","id":"NOR40190525","since":"2017-01-18","amended_by":"BGBl. I Nr. 26/2017"} -->
 
 **Datenschutz und Verschwiegenheit**
-§ 15. (1) Die gemäß § 4 Abs. 1 bis 4 verwendeten Daten dürfen nicht auf Betroffene im Sinne des § 4 Z 3 Datenschutzgesetz 2000 (DSG 2000), BGBl. I Nr. 165/1999, rückführbar sein.
+§ 15. (1) Die gemäß § 4 Abs. 1 bis 4 und 6 verwendeten Daten dürfen nicht auf Betroffene im Sinne des § 4 Z 3 Datenschutzgesetz 2000 (DSG 2000), BGBl. I Nr. 165/1999, rückführbar sein.
 (2) Sofern für die Erfüllung gesetzlich übertragener Aufgaben die Verwendung anonymisierter Daten im Sinne des Abs. 1 nicht ausreicht, ist die Verwendung indirekt personenbezogener Daten im Sinne des § 4 Z 1 zweiter Satzteil DSG 2000 zulässig.
 (3) Sofern die Erfüllung gesetzlich übertragener Aufgaben nur unter Herstellung eines Personenbezugs möglich ist, dürfen nicht-sensible Daten direkt personenbezogen verwendet werden. Unter denselben Voraussetzungen dürfen für Zwecke der
 - 1. Koordination und Abwicklung von Vorhaben im Bereich des Organ- und des Stammzelltransplantationswesens gemäß § 4 Abs. 1 Z 6,
@@ -373,7 +379,7 @@ zu weiteren Geschäftsführern/Geschäftsführerinnen der Gesellschaft zu bestel
 § 24. Der Eintritt der Gesellschaft in bestehende Hauptmietrechte, die im Wege der Gesamtrechtsnachfolge auf die Gesellschaft übergehen, lösen die Rechtsfolgen nach § 12a Mietrechtsgesetz (MRG), BGBl. Nr. 520/1981, keinesfalls aus.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40185262","since":"2016-09-28","amended_by":"BGBl. I Nr. 87/2016"} -->
+<!-- {"label":"§ 25","id":"NOR40190526","since":"2017-01-18","amended_by":"BGBl. I Nr. 26/2017"} -->
 
 **3. Abschnitt**
 **In-Kraft-Treten und Vollzugsbestimmungen**
@@ -381,6 +387,7 @@ zu weiteren Geschäftsführern/Geschäftsführerinnen der Gesellschaft zu bestel
 § 25. (1) Dieses Bundesgesetz tritt mit dem auf seine Kundmachung folgenden Tag in Kraft.
 (2) Die §§ 4 Abs. 1 Z 6, 4a, 14 Abs. 4, 15b Abs. 2, und 15c in der Fassung des BGBl. I Nr. 31/2016 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (3) § 4 Abs. 1 Z 9 in der Fassung des BGBl. I Nr. 87/2016 tritt mit 1. Jänner 2017 in Kraft.
+(4) Die § 4 Abs. 6 und § 15 Abs. 1 in der Fassung des BGBl. I Nr. 26/2017 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40080813","since":"2006-08-01"} -->
