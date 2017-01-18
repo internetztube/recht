@@ -5816,6 +5816,12 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 (4) Durch die Beitragsgutschrift gelten die im Abs. 1 genannten Beiträge als im Sinne des § 33 entrichtet, und zwar im Ausmaß nach Abs. 2.
 (5) Die Gutschrift für die Beiträge zur Pensions- und Unfallversicherung einschließlich der darauf entfallenden Beiträge im Fall einer Beitragsgrundlagenoption nach § 24c erfolgt aus Mitteln der allgemeinen Rücklage der Krankenversicherung.
 
+## § 358
+<!-- {"label":"§ 358","id":"NOR40190615","since":"2017-01-18","amended_by":"BGBl. I Nr. 26/2017"} -->
+
+**Schlussbestimmung zu Art. 5 des Bundesgesetzes BGBl. I Nr. 26/2017**
+§ 358. § 198 Abs. 1 Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2017 tritt mit 1. Jänner 2017 in Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
