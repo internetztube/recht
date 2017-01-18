@@ -987,7 +987,7 @@ zugrunde zu legen, sofern die Person, die die selbständige Erwerbstätigkeit au
 § 59. Die im § 56 Abs. 2 Z 3 angeführten Eurobeträge sind erstmals mit Wirkung ab 1. Jänner 2002 mit dem jeweiligen Anpassungsfaktor nach § 108f ASVG zu vervielfachen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40141317","since":"2012-08-03","amended_by":"BGBl. I Nr. 76/2012"} -->
+<!-- {"label":"§ 60","id":"NOR40189104","since":"2017-01-18","amended_by":"BGBl. I Nr. 13/2017"} -->
 
 **Übergangsbestimmungen**
 § 60. (1) Die §§ 55 bis 59 und die Abs. 2 und 3 sind nur auf Pensionen anzuwenden, die nach dem 31. Dezember 2000 erstmals gebühren.
@@ -1014,6 +1014,7 @@ der Vollpension nicht überschreiten.
 (12) § 638 Abs. 1 bis 3 und 5 ASVG ist sinngemäß anzuwenden.
 (13) Die §§ 14 und 31 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2011 sowie die Aufhebung des § 11 lit. a durch das Bundesgesetz BGBl. I Nr. 140/2011 gelten auch für Personen, die zum Zeitpunkt des In-Kraft-Tretens dieser Bestimmungen Anspruch auf wiederkehrende Leistungen nach diesem Bundesgesetz haben.
 (14) § 667 ASVG ist sinngemäß anzuwenden.
+(15) § 700a ASVG ist sinngemäß mit der Maßgabe anzuwenden, dass die Einmalzahlung zum 30. Dezember 2016 zur höchsten monatlich wiederkehrenden Geldleistung nach diesem Bundesgesetz, auf die im Dezember 2016 Anspruch bestand, nachzuzahlen ist, sofern im Dezember 2016 kein Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung oder aufgrund des Pensionsgesetzes 1965, BGBl. Nr. 340/1965, besteht.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40020664","since":"2000-10-01"} -->
