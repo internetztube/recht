@@ -55,17 +55,15 @@ language_status: "official"
 (2) Im Fall des § 4 Abs. 1 Z 5 sind die Entschädigungsleistungen mit 0,5 vom Hundert des gesamten Prämienaufkommens aller Kraftfahrzeug-Haftpflichtversicherer in jedem Kalenderjahr begrenzt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40144628","since":"2013-01-01","amended_by":"BGBl. I Nr. 12/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40190521","since":"2017-01-18","amended_by":"BGBl. I Nr. 19/2017"} -->
 
 **Entschädigung bei nicht versicherungspflichtigen Fahrzeugen**
 § 6. (1) Der Fachverband hat Entschädigung für Personen- und Sachschäden zu leisten, die im Inland durch
 - 1. ein Fahrzeug im Sinn des § 1 Abs. 2 lit. a, b und d sowie des Abs. 2a KFG 1967 oder
-- 2. ein Fahrzeug, das seinen gewöhnlichen Standort nach Art. 1 Z 4 der Richtlinie 72/166/EWG, ABl. Nr. L 103 vom 2. 5. 1972, S. 1, zuletzt geändert durch die Richtlinie 2005/14/EG, ABl. Nr. L 149 vom 11. 6. 2005, S. 14, in einem anderen EWR-Vertragsstaat hat und nach Art. 4 lit. b dieser Richtlinie nicht der Versicherungspflicht unterliegt,
+- 2. ein Fahrzeug, das seinen gewöhnlichen Standort nach Art. 1 Z 4 der Richtlinie 2009/103/EG über die Kraftfahrzeug-Haftpflichtversicherung und die Kontrolle der entsprechenden Versicherungspflicht, ABl. Nr. L 263 vom 07. 10. 2009, S. 11, in einem anderen EWR-Vertragsstaat hat und nach Art. 5 Abs. 2 dieser Richtlinie nicht der Versicherungspflicht unterliegt,
 verursacht wurden.
 (2) Der Fachverband hat Leistungen nach Abs. 1 so zu erbringen, als ob ihnen ein Schadenersatzanspruch des Verkehrsopfers und das Bestehen einer Kraftfahrzeug-Haftpflichtversicherung im Rahmen der in den kraftfahrrechtlichen Bestimmungen festgesetzten Versicherungspflicht zugrunde lägen. Der Fachverband kann gegen einen Entschädigungsanspruch nicht einwenden, dass ein Haftpflichtiger Ersatz zu leisten habe, oder dass ein Haftpflichtversicherer einzutreten habe, wenn dieser seine Deckungspflicht bestreitet.
-(3) Der Geschädigte ist nach Abs. 1 nicht zu entschädigen, wenn
-- 1. das Fahrzeug als ortsgebundene Kraftquelle oder für ähnliche Zwecke verwendet wird oder
-- 2. der Schaden durch einen Unfall von in § 1 Abs. 2 lit. a und b KFG 1967 angeführten Fahrzeugen im geschlossenen Bereich zwischen in den Arbeitsbetrieb eingebundenen Personen herbeigeführt wird.
+(3) Der Geschädigte ist nach Abs. 1 nicht zu entschädigen, wenn das Fahrzeug als ortsgebundene Kraftquelle oder für ähnliche Zwecke verwendet wird.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40088429","since":"2007-07-01"} -->
@@ -80,12 +78,12 @@ verursacht wurden.
 - 2. das Fahrzeug benützte oder mit ihm befördert wurde, obwohl er wusste, dass dies gegen den Willen des Halters geschah.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40088431","since":"2007-07-01"} -->
+<!-- {"label":"§ 8","id":"NOR40190522","since":"2017-01-18","amended_by":"BGBl. I Nr. 19/2017"} -->
 
 **Entschädigung für Auslandsunfälle (Entschädigungsstelle)**
-§ 8. (1) Der Fachverband hat im Umfang der Leistungspflicht des Haftpflichtversicherers an dessen Stelle als Entschädigungsstelle Entschädigung für Personen- oder Sachschäden zu leisten, die einer Person mit inländischem Wohnsitz (Sitz) in einem anderen Staat, dessen nationales Versicherungsbüro (Art. 1 Z 3 der Richtlinie 72/166/EWG) dem System der Grünen Karte beigetreten ist, mit einem Fahrzeug zugefügt wurden, das seinen gewöhnlichen Standort in einem anderen EWR-Vertragsstaat hat und bei einem Haftpflichtversicherer versichert ist, der in einem anderen EWR-Vertragsstaat mit Sitz oder Zweigniederlassung niedergelassen ist.
+§ 8. (1) Der Fachverband hat im Umfang der Leistungspflicht des Haftpflichtversicherers an dessen Stelle als Entschädigungsstelle Entschädigung für Personen- oder Sachschäden zu leisten, die einer Person mit inländischem Wohnsitz (Sitz) in einem anderen Staat, dessen nationales Versicherungsbüro (Art. 1 Z 3 der Richtlinie 2009/103/EG) dem System der Grünen Karte beigetreten ist, mit einem Fahrzeug zugefügt wurden, das seinen gewöhnlichen Standort in einem anderen EWR-Vertragsstaat hat und bei einem Haftpflichtversicherer versichert ist, der in einem anderen EWR-Vertragsstaat mit Sitz oder Zweigniederlassung niedergelassen ist.
 (2) Entschädigung nach Abs. 1 ist dann zu leisten, wenn
-- 1. der Haftpflichtversicherer oder sein Schadenregulierungsbeauftragter nicht seiner Verpflichtung nachkommt, innerhalb von drei Monaten nach der Geltendmachung des Entschädigungsanspruchs begründet auf die im Begehren enthaltenen Darlegungen zu antworten (Art. 6 Abs. 1 zweiter Unterabsatz lit. a der Richtlinie 2000/26/EG, ABl. Nr. L 181 vom 20. 7. 2000, S. 65),
+- 1. der Haftpflichtversicherer oder sein Schadenregulierungsbeauftragter nicht seiner Verpflichtung nachkommt, innerhalb von drei Monaten nach der Geltendmachung des Entschädigungsanspruchs begründet auf die im Begehren enthaltenen Darlegungen zu antworten (Art. 24 zweiter Unterabsatz lit. a der Richtlinie 2009/103/EG, ABl. Nr. L 263 vom 07. 10. 2009, S. 11),
 - 2. der Haftpflichtversicherer für das Inland keinen solchen Schadenregulierungsbeauftragten bestellt hat und der Geschädigte seinen Anspruch nicht unmittelbar gegen den Versicherer geltend gemacht hat.
 (3) Der Geschädigte hat seinen Anspruch im Fall des Abs. 2 Z 1 innerhalb von vier Wochen nach Ablauf der dreimonatigen Frist, im Fall des Abs. 2 Z 2 aber innerhalb von vier Wochen ab dem Zeitpunkt geltend zu machen, in dem er davon Kenntnis erlangte oder hätte erlangen müssen, dass kein Schadenregulierungsbeauftragter bestellt ist.
 (4) Der Geschädigte ist nicht nach Abs. 1 zu entschädigen, wenn er gegen den Schädiger oder dessen Haftpflichtversicherer gerichtliche Schritte eingeleitet hat. Die Pflicht zur Entschädigung erlischt, wenn der Haftpflichtversicherer oder der Schadenregulierungsbeauftragte der in Abs. 2 Z 1 genannten Verpflichtung nachkommt.
@@ -146,15 +144,15 @@ verursacht wurden.
 (2) Wurde durch ein Fahrzeug im Sinn des § 6 Abs. 1 Z 1 in einem anderen EWR-Vertragsstaat ein Schaden verursacht, den die dort entschädigungspflichtige Einrichtung ersetzt hat, so hat der Fachverband nach Maßgabe der Rechtsvorschriften dieses Vertragsstaats der Einrichtung diese Ersatzleistung zu erstatten. Mit der Leistung der Erstattung geht der Anspruch des Geschädigten gegen den Schädiger auf den Fachverband über.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40088447","since":"2007-07-01"} -->
+<!-- {"label":"§ 16","id":"NOR40190523","since":"2017-01-18","amended_by":"BGBl. I Nr. 19/2017"} -->
 
 **Erstattung bei Auslandsunfällen**
 § 16. (1) Soweit der Fachverband eine Entschädigung nach § 8 geleistet hat, hat er Anspruch auf Erstattung dieser Leistung durch die Entschädigungsstelle im Staat der Niederlassung (Sitz oder Zweigniederlassung) des Haftpflichtversicherers, bei dem der Versicherungsvertrag abgeschlossen wurde.
-(2) Der Fachverband hat der Entschädigungsstelle eines anderen EWR-Vertragsstaats, die eine Leistung nach Art. 6 Abs. 1 der Richtlinie 2000/26/EG erbracht hat, nach Maßgabe der Rechtsvorschriften dieses EWR-Vertragsstaats diese Leistung zu erstatten, wenn der Versicherungsvertrag bei einem inländischen Haftpflichtversicherer oder einer im Inland gelegenen Zweigniederlassung eines ausländischen Haftpflichtversicherers abgeschlossen wurde. Mit der Leistung der Erstattung geht der Anspruch des Geschädigten gegen den Schädiger und dessen Haftpflichtversicherer auf den Fachverband über.
+(2) Der Fachverband hat der Entschädigungsstelle eines anderen EWR-Vertragsstaats, die eine Leistung nach Art. 24 Abs. 1 der Richtlinie 2009/103/EG erbracht hat, nach Maßgabe der Rechtsvorschriften dieses EWR-Vertragsstaats diese Leistung zu erstatten, wenn der Versicherungsvertrag bei einem inländischen Haftpflichtversicherer oder einer im Inland gelegenen Zweigniederlassung eines ausländischen Haftpflichtversicherers abgeschlossen wurde. Mit der Leistung der Erstattung geht der Anspruch des Geschädigten gegen den Schädiger und dessen Haftpflichtversicherer auf den Fachverband über.
 (3) Soweit der Fachverband eine Entschädigung nach § 9 geleistet hat, hat er Anspruch auf Erstattung dieser Leistung durch
 - 1. die Entschädigungsstelle in dem EWR-Vertragsstaat, in dem das Fahrzeug, mit dem der Schaden verursacht wurde, seinen gewöhnlichen Standort hat, im Fall des § 4 Abs. 1 Z 1,
 - 2. die Entschädigungsstelle in dem EWR-Vertragsstaat, in dem das Schadensereignis eintrat, wenn der Schaden im Fall des § 4 Abs. 1 Z 2 durch ein Fahrzeug mit gewöhnlichem Standort in einem EWR-Vertragsstaat oder im Fall des § 4 Abs. 1 Z 1 oder 2 durch ein Fahrzeug mit gewöhnlichem Standort außerhalb der EWR-Vertragsstaaten verursacht wurde.
-(4) Der Fachverband hat der Entschädigungsstelle in einem anderen EWR-Vertragsstaat, die eine Leistung nach Art. 7 der Richtlinie 2000/26/EG erbracht hat, nach Maßgabe der Rechtsvorschriften dieses EWR-Vertragsstaats diese Leistung zu erstatten, wenn das Fahrzeug, mit dem der Schaden verursacht wurde, im Inland zugelassen ist oder das Schadensereignis im Inland eintrat. Mit der Leistung der Erstattung geht der Anspruch des Geschädigten gegen den Schädiger und dessen Haftpflichtversicherer auf den Fachverband über.
+(4) Der Fachverband hat der Entschädigungsstelle in einem anderen EWR-Vertragsstaat, die eine Leistung nach Art. 25 Abs. 1 der Richtlinie 2009/103/EG erbracht hat, nach Maßgabe der Rechtsvorschriften dieses EWR-Vertragsstaats diese Leistung zu erstatten, wenn das Fahrzeug, mit dem der Schaden verursacht wurde, im Inland zugelassen ist oder das Schadensereignis im Inland eintrat. Mit der Leistung der Erstattung geht der Anspruch des Geschädigten gegen den Schädiger und dessen Haftpflichtversicherer auf den Fachverband über.
 (5) Auf Erstattungsleistungen nach den Abs. 2 und 4 ist § 14 anzuwenden.
 
 ## § 17
