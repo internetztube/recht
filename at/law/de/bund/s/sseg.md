@@ -13,7 +13,7 @@ language_status: "official"
 # Seeschiffahrts-Erfüllungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12157026","since":"1996-08-01"} -->
+<!-- {"label":"§ 1","id":"NOR40188551","since":"2017-01-18","amended_by":"BGBl. I Nr. 14/2017"} -->
 
 **Begriffsbestimmungen**
 § 1. Im Sinne dieses Gesetzes gelten als:
@@ -24,13 +24,18 @@ language_status: "official"
 - 5. „STCW-Übereinkommen“: Internationales Übereinkommen von 1978 über Normen für die Ausbildung, die Erteilung von Befähigungszeugnissen und den Wachdienst von Seeleuten in der jeweils geltenden Fassung;
 - 6. „Österreichisches Seeschiff“: Seeschiff, das nach dem Seeschiffahrtsgesetz, BGBl. Nr. 174/1981 in der jeweils geltenden Fassung, zur Seeschiffahrt zugelassen ist;
 - 7. „Reeder“: der Eigentümer eines ihm zum Erwerb durch die Seefahrt dienenden österreichischen Seeschiffes (§ 484 HGB);
-- 8. „Klassifikationsgesellschaft“: eine Schiffsüberprüfungs- und -besichtigungsorganisation, die Sicherheitsüberprüfungen für die Behörde gemäß der Richtlinie 94/57/EG des Rates vom 22. November 1994 über gemeinsame Vorschriften für Schiffsüberprüfungs- und -besichtigungsorganisationen und die einschlägigen Maßnahmen der Seebehörden vornimmt.
+- 8. „Klassifikationsgesellschaft“: eine Schiffsüberprüfungs- und -besichtigungsorganisation, die Sicherheitsüberprüfungen für die Behörde gemäß der Richtlinie 94/57/EG des Rates vom 22. November 1994 über gemeinsame Vorschriften für Schiffsüberprüfungs- und -besichtigungsorganisationen und die einschlägigen Maßnahmen der Seebehörden vornimmt;
+- 9. „Seefrachtcontainer“: ein Container gemäß Art. II des Internationalen Übereinkommens über sichere Container (CSC), BGBl. Nr. 552/1987, der zur Verladung auf ein Seeschiff bestimmt ist, das unter Kapitel VI des SOLAS-Übereinkommens fällt, mit Ausnahme von Ro-Ro-Schiffen, die in der beschränkten Auslandsfahrt eingesetzt sind, bei denen die Container auf einem Fahrgestell oder einem Anhänger befördert und zum Be- und Entladen an oder von Bord des Schiffes gefahren werden;
+- 10. „Befrachter“: eine juristische oder eine natürliche Person, die im Konnossement oder Seefrachtbrief oder in einem äquivalenten multimodalen Beförderungsdokument (zB Durchkonnossement) als Befrachter oder als diejenige Person eingetragen ist, in deren Namen oder in deren Auftrag ein Beförderungsvertrag mit einer Reederei geschlossen wurde;
+- 11. „bestätigte Bruttomasse“: die Gesamtbruttomasse eines beladenen Seefrachtcontainers, die nach einer der in einer gemäß § 7 Abs. 1 Z 3a erlassenen Verordnung beschriebenen Methode bestimmt wird.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12157027","since":"1996-08-01"} -->
+<!-- {"label":"§ 2","id":"NOR40188552","since":"2017-01-18","amended_by":"BGBl. I Nr. 14/2017"} -->
 
 **Sachlicher Geltungsbereich**
-§ 2. (1) Das SOLAS-Übereinkommen findet auf österreichische Seeschiffe Anwendung, soweit sie nicht gemäß Kapitel I Regel 3 der Anlage zum SOLAS-Übereinkommen ausgenommen sind.
+§ 2. (1) Das SOLAS-Übereinkommen findet Anwendung
+- 1. auf österreichische Seeschiffe, soweit sie nicht gemäß Kapitel I Regel 3 der Anlage zum SOLAS-Übereinkommen ausgenommen sind, sowie
+- 2. auf Seefrachtcontainer im Bundesgebiet der Republik Österreich.
 (2) Das MARPOL-Übereinkommen findet auf österreichische Seeschiffe Anwendung, soweit sie nicht gemäß Art. 3 des MARPOL-Übereinkommens ausgenommen sind.
 (3) Das COLREG-Übereinkommen findet auf alle österreichischen Seeschiffe Anwendung.
 (4) Das LOAD LINE-Übereinkommen findet auf österreichische Seeschiffe Anwendung, soweit sie nicht gemäß Art. 5 des LOAD LINE-Übereinkommens ausgenommen sind.
@@ -83,18 +88,21 @@ hat der Reeder bei der Behörde eine derartige Bewilligung zu beantragen.
 - 2. der Stand der Technik berücksichtigt ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12157032","since":"1996-08-01"} -->
+<!-- {"label":"§ 7","id":"NOR40188553","since":"2017-01-18","amended_by":"BGBl. I Nr. 14/2017"} -->
 
 **Verordnungen**
 § 7. (1) Sofern das SOLAS-, MARPOL- oder LOAD LINE-Übereinkommen
 - 1. für bestimmte Schiffskategorien die Möglichkeit der Befreiung von einzelnen ihrer Bestimmungen,
 - 2. Vorschriften über die Ausgestaltung bestimmter Schiffsbauteile und Ausrüstungsgegenstände,
-- 3. Vorschriften über Klassifikation, Kennzeichnung, Bezeichnung und Verpackung sowie Stauung gefährlicher Güter oder
+- 3. Vorschriften über Klassifikation, Kennzeichnung, Bezeichnung und Verpackung sowie Stauung gefährlicher Güter,
+- 3a. Vorschriften über die Bestimmung der bestätigten Bruttomasse von Seefrachtcontainern im Bundesgebiet der Republik Österreich sowie über die Einrichtung und Führung eines Verzeichnisses der juristischen oder natürlichen Personen, welche eine bestätigte Bruttomasse nach einer festgelegten Methode bestimmen dürfen, oder
 - 4. betriebliche Maßnahmen zum Schutz des Lebens der an Bord befindlichen Personen
 vorsehen, können entsprechende Vorschriften unter Bedachtnahme auf die in § 6 Abs. 2 genannten Erfordernisse durch Verordnung erlassen werden.
 (2) Soweit im SOLAS- oder MARPOL-Übereinkommen vorgesehen, sind bestimmte Schiffsbauteile oder Ausrüstungsgegenstände unter Beachtung der in § 6 Abs. 2 genannten Erfordernisse einer Baumusterprüfung (Typengenehmigung), erforderlichenfalls in bestimmten Zeitabständen auch einer wiederkehrenden Überprüfung, hinsichtlich ihrer Verwendbarkeit zu unterwerfen. Derartige Teile und Gegenstände dürfen nur dann auf einem Seeschiff eingebaut oder verwendet werden, wenn für sie ein Typengenehmigungsbescheid vorliegt und ihre Verwendbarkeit fristgerecht nachgewiesen wurde. Liegt für einen solchen Teil oder Gegenstand die Typengenehmigung einer hiefür zuständigen Stelle eines anderen Staates vor, der dem SOLAS- oder MARPOL-Übereinkommen angehört, gilt diese Genehmigung als Typengenehmigung.
 (3) Soweit im SOLAS-, MARPOL- oder STCW-Übereinkommen vorgesehen, können durch Verordnung Vorschriften über die Ausbildung von Mitgliedern der Schiffsbesatzung sowie für darüber abzulegende Prüfungen und auszustellende Zeugnisse erlassen werden. Die von der zuständigen Stelle eines anderen Staates, der dem SOLAS-, MARPOLoder STCW-Übereinkommen angehört, ausgestellten Zeugnisse gelten als derartige Zeugnisse.
+(3a) Durch Verordnung können unter Bedachtnahme auf die in § 6 Abs. 2 genannten Erfordernisse Vorschriften über die Zulassung von Einrichtungen, die Seeleute ausbilden, erlassen werden.
 (4) Durch Verordnung sind Bestimmungen über die Ausgestaltung von Seeschiffen, einzelner Schiffsbauteile und Ausrüstungsgegenstände, über die Mindestanzahl der Rettungsmittel, Feuerlöschgeräte und Navigationsmittel, über die Instandhaltung und Überprüfung dieser Seeschiffe, Bauteile und Gegenstände sowie über den Betrieb der Seeschiffe insoweit zu erlassen, als das SOLAS-, MARPOL- oder LOAD LINE-Übereinkommen solche Bestimmungen nicht enthalten, oder die betreffenden Seeschiffe diesen Übereinkommen nicht unterliegen und derartige Vorschriften zum Schutz des menschlichen Lebens und der Sachwerte auf See notwendig sind. Die Bestimmungen dieser Verordnung müssen dem Stand der Technik entsprechen.
+(5) Durch Verordnung können unter Bedachtnahme auf die in § 6 Abs. 2 genannten Erfordernisse Vorschriften über die Zulassung von Konformitätsbewertungsstellen, die Konformitätsbewertungen für Schiffsausrüstung für Seeschiffe durchführen, erlassen werden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12157033","since":"1996-08-01"} -->
@@ -170,17 +178,17 @@ auszustellen.
 (2) Erwachsen dem Bund aus der Durchführung des Eiswachdienstes gemäß Kapitel V Regel 6 der Anlage zum SOLAS-Übereinkommen Kosten, so hat er diese Kosten dem Reeder des österreichischen Seeschiffes, das den Eiswachdienst in Anspruch genommen hat, zum Ersatz vorzuschreiben.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12157040","since":"1996-08-01"} -->
+<!-- {"label":"§ 15","id":"NOR40188554","since":"2017-01-18","amended_by":"BGBl. I Nr. 14/2017"} -->
 
 **Behörden**
-§ 15. (1) Behörde im Sinne dieses Bundesgesetzes - ausgenommen für Verwaltungsstrafverfahren - ist der Bundesminister für Wissenschaft, Verkehr und Kunst.
-(2) Für Verwaltungsstrafverfahren nach diesem Bundesgesetz ist die Bezirksverwaltungsbehörde zuständig, in deren Sprengel die Geschäftsstelle der Reederei (§ 17 Abs. 1 des Seeschiffahrtsgesetzes, BGBl. Nr. 174/1981 in der jeweils geltenden Fassung) liegt.
+§ 15. (1) Behörde im Sinne dieses Bundesgesetzes – ausgenommen für Verwaltungsstrafverfahren – ist der Bundesminister für Wissenschaft, Verkehr und Kunst.
+(2) Für Verwaltungsstrafverfahren nach diesem Bundesgesetz ist die Bezirksverwaltungsbehörde zuständig, in deren Sprengel die Geschäftsstelle der Reederei (§ 17 Abs. 1 des Seeschiffahrtsgesetzes, BGBl. Nr. 174/1981 in der jeweils geltenden Fassung) oder des Befrachters liegt.
 (3) Die Kosten für die Tätigkeiten der Klassifikationsgesellschaften, einschließlich der in § 5 genannten Überprüfungen, Untersuchungen, Besichtigungen, Anmarkungen und Ausstellung von Zeugnissen und Gutachten sind vom Reeder zu tragen.
 (4) Hat die Behörde wegen eines österreichischen Seeschiffes Amtshandlungen im Ausland durchzuführen, sind deren Kosten, einschließlich der Reise- und Aufenthaltskosten, der Behörde vom Reeder zu ersetzen.
 (5) Hat die Behörde wegen der Kontrolle von Klassifikationsgesellschaften Amtshandlungen im Ausland durchzuführen, sind deren Kosten, einschließlich der Reise- und Aufenthaltskosten, der Behörde von der Klassifikationsgesellschaft zu ersetzen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40026676","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
+<!-- {"label":"§ 16","id":"NOR40188555","since":"2017-01-18","amended_by":"BGBl. I Nr. 14/2017"} -->
 
 **Strafbestimmungen**
 § 16. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht, auch wenn die Tat im Ausland begangen wird, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 7 267 Euro zu bestrafen, wer
@@ -192,22 +200,23 @@ auszustellen.
 - 6. als Reeder eines österreichischen Seeschiffes die Behörde von einem Unfall, den ein österreichisches Seeschiff erleidet oder der von einem österreichischen Seeschiff verursacht wird, nicht ehestmöglich verständigt oder die zur Aufklärung des Unfalles zur Verfügung stehenden Unterlagen nicht vorlegt (§ 13);
 - 7. als Kapitän eines österreichischen Seeschiffes die im SOLASund MARPOL-Übereinkommen vorgesehenen Tagebücher nicht führt (§ 12 Abs. 5);
 - 8. als Kapitän eines österreichischen Seeschiffes mit diesem ausläuft, obwohl am Seeschiff nicht die nach dem LOAD LINE-Übereinkommen vorgesehenen Freibordzeichen und Lademarken angebracht sind oder das Seeschiff nicht über die nach dem SOLAS-, MARPOL- und LOAD LINE-Übereinkommen erforderlichen Zeugnisse verfügt (§ 12 Abs. 6);
-- 9. als Kapitän eines österreichischen Seeschiffes gegen die Bestimmungen des SOLAS-, MARPOL-, LOAD LINE-, COLREG- oder des STCW-Übereinkommens oder der auf Grund der §§ 6, 7, 10 und 11 erlassenen Verordnungen und Bewilligungen verstößt (§ 12 Abs. 7);
+- 9. als Kapitän eines österreichischen Seeschiffes oder als Befrachter eines Seeschiffes gegen die Bestimmungen des SOLAS-, MARPOL-, LOAD LINE-, COLREG- oder des STCW-Übereinkommens oder der auf Grund der §§ 6, 7, 10 und 11 erlassenen Verordnungen und Bewilligungen verstößt (§ 12 Abs. 7);
 - 10. als Kapitän eines österreichischen Seeschiffes dem Reeder einen Unfall, den ein österreichisches Seeschiff erleidet oder der von einem österreichischen Seeschiff verursacht wird, nicht unverzüglich mitteilt (§ 13);
 - 11. nach einer Besichtigung oder Überprüfung eines Seeschiffes an der Bauausführung, dem Schiffskörper, der Maschinenanlage, den Steuer-, Regel- und Überwachungseinrichtungen, der Ausrüstung, der allgemeinen Anordnung, den Werkstoffen und den Materialstärken, auf die sich die Besichtigung oder Überprüfung erstreckt hat, ohne Bewilligung der Behörde gemäß § 6 Änderungen vornimmt (§ 3 Abs. 2).
-(2) Wurde gegen den Kapitän eines österreichischen Seeschiffes ein Verwaltungsstrafverfahren wegen einer Verwaltungsübertretung eingeleitet, so ist der Reeder - im Falle einer juristischen Person das zur Vertretung nach außen befugte Organ - als Vertreter bzw. Zustellungsbevollmächtigter gemäß § 10 AVG bzw. § 9 Zustellgesetz, BGBl. Nr. 200/1982 in der jeweils geltenden Fassung, anzusehen. Dies gilt nicht, wenn der Kapitän im Einzelfall eine andere Person mit dem Wohnsitz im Inland als Vertreter bzw. Zustellungsbevollmächtigten gemäß § 10 AVG bzw. § 9 Zustellgesetz, BGBl. Nr. 200/1982 in der jeweils geltenden Fassung, bevollmächtigt.
+(2) Wurde gegen den Kapitän eines österreichischen Seeschiffes ein Verwaltungsstrafverfahren wegen einer Verwaltungsübertretung eingeleitet, so ist der Reeder – im Falle einer juristischen Person das zur Vertretung nach außen befugte Organ – als Vertreter bzw. Zustellungsbevollmächtigter gemäß § 10 AVG bzw. § 9 Zustellgesetz, BGBl. Nr. 200/1982 in der jeweils geltenden Fassung, anzusehen. Dies gilt nicht, wenn der Kapitän im Einzelfall eine andere Person mit dem Wohnsitz im Inland als Vertreter bzw. Zustellungsbevollmächtigten gemäß § 10 AVG bzw. § 9 Zustellgesetz, BGBl. Nr. 200/1982 in der jeweils geltenden Fassung, bevollmächtigt.
 (3) Verstößt der Kapitän eines österreichischen Seeschiffes gegen die Bestimmungen des SOLAS-, MARPOL-, LOAD LINE- oder COLREG-Übereinkommens in den Hoheitsgewässern eines anderen Staates, der dem SOLAS-, MARPOL-, LOAD LINE- oder COLREG-Übereinkommen angehört, und hat dieser Staat den Kapitän wegen dieser Handlung bestraft, ist die ausländische Strafe in die von der Behörde zu verhängende einzurechnen oder von der Verhängung abzusehen, wenn die von der Behörde zu verhängende Strafe gegenüber der ausländischen nicht ins Gewicht fiele.
 (4) Die Durchführung eines Verwaltungsstrafverfahrens gemäß Abs. 1 steht der Erlassung und Vollstreckung eines Bescheides, mit dem der Auftrag erteilt wird, einen Zustand zu beseitigen, der den Vorschriften des SOLAS-, MARPOL- oder LOAD LINE-Übereinkommens oder den auf Grund der §§ 6 und 7 erlassenen Verordnungen und Bewilligungen zuwiderläuft, nicht entgegen.
 (5) Die wegen Verwaltungsübertretungen nach diesem Bundesgesetz eingehobenen Strafgelder fließen dem Bund zu.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40026677","since":"2002-01-19","amended_by":"BGBl. I Nr. 32/2002"} -->
+<!-- {"label":"§ 17","id":"NOR40188556","since":"2017-01-18","amended_by":"BGBl. I Nr. 14/2017"} -->
 
 **Inkrafttreten**
 § 17. (1) Dieses Bundesgesetz tritt mit dem auf seine Kundmachung folgenden Tag in Kraft.
 (2) Abweichend von Abs. 1 treten die §§ 2 Abs. 5 und 6, 7 Abs. 3, 11, 12 Abs. 4 und 7 sowie 16 Abs. 1 Z 4 und 9 hinsichtlich des STCW-Übereinkommens mit dem Tag in Kraft, an dem das Übereinkommen für Österreich in Kraft tritt.
 (3) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem in Abs. 1 bezeichneten Zeitpunkt in Kraft gesetzt werden.
 (4) § 16 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 tritt mit 1. Jänner 2002 in Kraft.
+(5) § 1 Z 9 bis 11, § 2 Abs. 1, § 7 Abs. 1 Z 3a, § 7 Abs. 3a, § 7 Abs. 5, § 15 Abs. 2 und § 16 Abs. 1 Z 9 in der Fassung BGBl. I Nr. 14/2017 treten mit dem auf seine Kundmachung folgenden Tag in Kraft; Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag erlassen werden.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12157043","since":"1996-08-01"} -->
