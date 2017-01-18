@@ -23,14 +23,14 @@ language_status: "official"
 (2) Die Gebühren sind entweder feste Gebühren oder Hundert(Tausend)satzgebühren. Als feste Gebühren gelten auch die mit einem bestimmten Betrag festgesetzten Pauschalgebühren. Die Gebühren für Abfragen aus öffentlichen Büchern, Urkundensammlungen sowie einsichtsfähigen Registern und anderen IT-Anwendungen aus dem Tarif sind so zu bemessen, dass sie wenigstens die laufenden Kosten sowie einen angemessenen Zuschlag zu den Wartungs-, Sicherungs- und Weiterentwicklungskosten decken.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40177047","since":"2016-01-01","amended_by":"BGBl. I Nr. 156/2015"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40187972","since":"2017-01-18","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Entstehung der Gebührenpflicht**
 § 2. Der Anspruch des Bundes auf die Gebühr wird, soweit im folgenden nichts anderes bestimmt wird, begründet:
 - 1. hinsichtlich der Pauschalgebühren
   - a) für das zivilgerichtliche Verfahren erster Instanz mit der Überreichung der Klage, in den in den Anmerkungen 1 und 2 zur Tarifpost 1 angeführten Verfahren mit der Überreichung des Antrags, bei Protokollaranträgen mit dem Beginn der Niederschrift, für Vergleiche in allen Verfahren mit der Beurkundung durch das Entscheidungsorgan;
   - b) für das zivilgerichtliche Verfahren, wenn das Klagebegehren erweitert wird, mit dem Zeitpunkt der Überreichung des Schriftsatzes; wird das Klagebegehren erweitert, ohne daß vorher die Klagserweiterung mit einem Schriftsatz dem Gericht mitgeteilt worden ist, so entsteht eine allfällige zusätzliche Pauschalgebühr mit dem Beginn der Protokollierung;
-  - c) für das zivilgerichtliche Verfahren zweiter und dritter Instanz sowie für das Verfahren zur Erlassung einstweiliger Verfügungen zweiter und dritter Instanz in einem und außerhalb eines Zivilprozesses mit der Überreichung der Rechtsmittelschrift, für das sozialgerichtliche Verfahren (Tarifpost 1 Z II) mit der Zustellung der Entscheidung jener Instanz, in der der Dolmetscher gemäß § 75 Abs. 4 ASGG beigezogen wurde, an den Versicherungsträger;
+  - c) für das zivilgerichtliche Verfahren zweiter und dritter Instanz sowie für die in der Anmerkung 1a zur Tarifpost 2 und in der Anmerkung 1a zur Tarifpost 3 angeführten Verfahren mit der Überreichung der Rechtsmittelschrift, für das sozialgerichtliche Verfahren (Tarifpost 1 Z II) mit der Zustellung der Entscheidung jener Instanz, in der der Dolmetscher gemäß § 75 Abs. 4 ASGG beigezogen wurde, an den Versicherungsträger;
 (Anm.: lit. d aufgehoben durch BGBl. I Nr. 1/2013)
   - e) für das Exekutionsverfahren mit der Überreichung des Exekutionsantrags, für das Verfahren nach § 7a EO und für Einwendungen nach § 35 Abs. 2 und § 36 Abs. 2 EO in Verfahren außer Streitsachen gegen Exekutionstitel in Unterhaltssachen und Unterhaltsvorschusssachen jeweils mit der Überreichung des Antrags, bei Protokollaranträgen mit dem Beginn der Niederschrift;
   - f) für das Insolvenz- und Reorganisationsverfahren:
@@ -397,7 +397,7 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sowie in der Tarifpost 4 Z I für die Gebührenstufe über 70 000 Euro sind bei der Neufestsetzung der Gebühren zusätzlich zu den Änderungen nach Abs. 1 jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40177056","since":"2016-01-01","amended_by":"BGBl. I Nr. 156/2015"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40187973","since":"2017-01-18","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes.
@@ -421,7 +421,7 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 | II. Pauschalgebühren im sozialgerichtlichen Verfahren für die Beiziehung eines vom Bundesministerium für Justiz (Justizbetreuungsagentur) zur Verfügung gestellten Dolmetschers | 175 Euro je Sprache |
 **Anmerkungen**
 1. Der Pauschalgebühr nach Tarifpost 1 unterliegen alle mittels Klage einzuleitenden gerichtlichen Verfahren in bürgerlichen Rechtssachen, Verfahren über Nichtigkeitsbeschwerden gegen Erkenntnisse der Börsenschiedsgerichte, Bestandverfahren, Verfahren über Anträge auf Erlass eines Europäischen Zahlungsbefehls und Verfahren über Beweissicherungsanträge.
-2. Die Pauschalgebühr nach Tarifpost 1 ist auch für prätorische Vergleiche (§ 433 ZPO) sowie für Verfahren zur Erlassung einstweiliger Verfügungen außerhalb eines Zivilprozesses zu entrichten; in diesen Fällen ermäßigt sich die Pauschalgebühr nach Tarifpost 1 auf die Hälfte. Für Verfahren zur Erlassung einstweiliger Verfügungen nach den §§ 382b, 382e und 382g EO fallen keine Gebühren nach Tarifpost 1 an.
+2. Die Pauschalgebühr nach Tarifpost 1 ist auch für prätorische Vergleiche (§ 433 ZPO) sowie für Verfahren zur Erlassung einstweiliger Verfügungen und Europäischer Beschlüsse zur vorläufigen Kontenpfändung außerhalb eines Zivilprozesses zu entrichten; in diesen Fällen ermäßigt sich die Pauschalgebühr nach Tarifpost 1 auf die Hälfte. Für Verfahren zur Erlassung einstweiliger Verfügungen nach den §§ 382b, 382e und 382g EO fallen keine Gebühren nach Tarifpost 1 an.
 2a. Die Pauschalgebühr nach Tarifpost 1 ist auch für einen Vergleich zu entrichten, dessen Gegenstand – allein oder neben anderen Vergleichsinhalten – eine bei selbständiger Geltendmachung im streitigen Verfahren zu begehrende Leistung ist, der aber gemäß § 30 Abs. 1 AußStrG dennoch in einem Verfahren außer Streitsachen geschlossen wird; die für das Außerstreitverfahren entrichtete Pauschalgebühr ist dabei nicht einzurechnen.
 3. Wird die Klage oder ein in den Anmerkungen 1 oder 2 zur Tarifpost 1 angeführter Antrag vor Zustellung an den Verfahrensgegner zurückgezogen, so ermäßigen sich die Pauschalgebühren auf ein Viertel. Das gleiche gilt auch, wenn die Klage oder der Antrag – ausgenommen den Fall einer Überweisung nach § 230a ZPO – von vornherein zurückgewiesen wird. Bereits entrichtete Mehrbeträge sind zurückzuzahlen.
 (Anm.: Z 4 bis 6 aufgehoben durch BGBl. I Nr. 156/2015)
@@ -445,7 +445,7 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 | über | 350 000 Euro | 1,8% vom jeweiligen Berufungsinteresse zuzüglich 4 295 Euro |
 **Anmerkungen**
 1. Der Pauschalgebühr nach Tarifpost 2 unterliegen folgende Rechtsmittelverfahren: Berufungsverfahren, Verfahren über Rekurse gegen Endbeschlüsse in Besitzstörungsverfahren (§ 459 ZPO), über Rekurse in Beweissicherungsverfahren und über Rekurse gegen Beschlüsse, mit denen über Nichtigkeitsbeschwerden gegen Erkenntnisse der Börsenschiedsgerichte (Artikel XXIII EGZPO) entschieden wird.
-1a. Die Pauschalgebühr nach Tarifpost 2 ist auch für Verfahren zweiter Instanz über die Erlassung einstweiliger Verfügungen zu entrichten; in diesem Fall ermäßigt sich die Pauschalgebühr nach Tarifpost 2 auf die Hälfte. Für Verfahren zur Erlassung einstweiliger Verfügungen nach den §§ 382b, 382e und 382g EO fallen keine Gebühren nach Tarifpost 2 an.
+1a. Die Pauschalgebühr nach Tarifpost 2 ist auch für Verfahren zweiter Instanz über die Erlassung einstweiliger Verfügungen und Europäischer Beschlüsse zur vorläufigen Kontenpfändung in einem und außerhalb eines Zivilprozesses zu entrichten; in diesen Fällen ermäßigt sich die Pauschalgebühr nach Tarifpost 2 auf die Hälfte. Für Verfahren zur Erlassung einstweiliger Verfügungen nach den §§ 382b, 382e und 382g EO fallen keine Gebühren nach Tarifpost 2 an.
 (Anm.: Z 2 bis 4 aufgehoben durch BGBl. I Nr. 156/2015)
 5. Gebührenfrei sind arbeitsrechtliche Rechtsmittelverfahren zweiter Instanz bei einem Berufungsinteresse bis 2 500 Euro.
 6. Für Verfahren zweiter Instanz, die sich auf die in § 49 Abs. 2 Z 2a und 2b JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 326 Euro. Die Anmerkungen 1 bis 4 gelten auch für diese Verfahren.
@@ -464,7 +464,7 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 | b) für Klagen, die gemäß § 615 ZPO in die Zuständigkeit des Obersten Gerichtshofs fallen | 5% vom jeweiligen Streitwert, mindestens jedoch 5 253 Euro |
 **Anmerkungen**
 1. Der Pauschalgebühr nach Tarifpost 3 lit. a unterliegen Revisionsverfahren und Verfahren über Rekurse nach § 519 Abs. 1 Z 2 ZPO.
-1a. Die Pauschalgebühr nach Tarifpost 3 lit. a ist auch für Verfahren dritter Instanz über die Erlassung einstweiliger Verfügungen zu entrichten; in diesem Fall ermäßigt sich die Pauschalgebühr nach Tarifpost 3 lit. a auf die Hälfte. Für Verfahren zur Erlassung einstweiliger Verfügungen nach den §§ 382b, 382e und 382g EO fallen keine Gebühren nach Tarifpost 3 lit. a an.
+1a. Die Pauschalgebühr nach Tarifpost 3 lit. a ist auch für Verfahren dritter Instanz über die Erlassung einstweiliger Verfügungen und Europäischer Beschlüsse zur vorläufigen Kontenpfändung in einem und außerhalb eines Zivilprozesses zu entrichten; in diesen Fällen ermäßigt sich die Pauschalgebühr nach Tarifpost 3 lit. a auf die Hälfte. Für Verfahren zur Erlassung einstweiliger Verfügungen nach den §§ 382b, 382e und 382g EO fallen keine Gebühren nach Tarifpost 3 lit. a an.
 (Anm.: Z 2 bis 4 aufgehoben durch BGBl. I Nr. 156/2015)
 5. Gebührenfrei sind arbeitsrechtliche Rechtsmittelverfahren dritter Instanz bei einem Revisionsinteresse bis 2 500 Euro.
 6. Für Verfahren dritter Instanz, die sich auf die in § 49 Abs. 2 Z 2a und 2b JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 486 Euro. Die Anmerkungen 1 bis 4 gelten auch für diese Verfahren.
