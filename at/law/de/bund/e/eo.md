@@ -4159,12 +4159,14 @@ soweit dem nicht schwerwiegende Interessen des Antragsgegners zuwiderlaufen.
 (3) Durch Eintragungen, welche nach Vollzug dieser Anmerkung auf Grund einer vom Gegner der gefährdeten Partei dem Verbote zuwider vorgenommenen freiwilligen Verfügung erfolgen, wird der gefährdeten Partei gegenüber nur für den Fall ein Recht bewirkt, als die von ihr geltend gemachte Geldforderung oder der von ihr auf die Liegenschaft oder das bücherliche Recht erhobene Anspruch rechtskräftig abgewiesen wird.
 
 ## § 385
-<!-- {"label":"§ 385","id":"NOR12021338","since":"1990-03-01","amended_by":"BGBl. Nr. 96/1990"} -->
+<!-- {"label":"§ 385","id":"NOR40187915","since":"2017-01-18","amended_by":"BGBl. I Nr. 100/2016"} -->
 
+**Drittverbot**
 **§. 385.**
 (1) Das im § 382 Abs. 1 Z 7 bezeichnete Verbot erlangt dem Inhaber der Sachen gegenüber erst mit der Zustellung an ihn Wirksamkeit.
 (2) Er haftet von da an für allen durch die Nichtbefolgung des gerichtlichen Verbotes entstandenen Schaden, kann sich jedoch von dieser Haftung durch gerichtlichen Erlag der durch das Verbot betroffenen Sachen oder durch deren Übergabe an einen auf seinen Antrag vom Gerichte zu bestellenden Verwahrer oder Verwalter befreien.
 (3) Diese Bestimmungen gelten in gleicher Weise für den Drittschuldner oder den Inhaber der Sachen, wenn das gerichtliche Verbot gemäß §. 379 Abs. 3 Z 3 erlassen wurde.
+(4) Das Gericht hat dem Drittschuldner auf Antrag der gefährdeten Partei gleichzeitig mit dem Drittverbot aufzutragen, binnen vier Wochen eine Erklärung nach § 301 abzugeben. Für die mit der Abgabe dieser Erklärung verbundenen Kosten stehen dem Drittschuldner als Ersatz 25 Euro zu. Das Gericht hat auf Antrag des Drittschuldners der gefährdeten Partei den Ersatz der Kosten an den Drittschuldner aufzuerlegen.
 
 ## § 386
 <!-- {"label":"§ 386","id":"NOR40060595","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
@@ -4200,6 +4202,15 @@ soweit dem nicht schwerwiegende Interessen des Antragsgegners zuwiderlaufen.
 **§. 389.**
 (1) Bei Stellung des Antrages auf Erlassung einstweiliger Verfügungen hat die gefährdete Partei die von ihr begehrte Verfügung, die Zeit, für welche diese in Antrag gebracht wird, sowie den von ihr behaupteten oder ihr bereits zuerkannten Anspruch genau zu bezeichnen und die den Antrag begründenden Thatsachen im einzelnen wahrheitsgemäß darzulegen. Falls nicht dem Antrage die nöthigen Bescheinigungen in urkundlicher Form beiliegen, sind diese Thatsachen und, sofern nicht schon ein den Anspruch zuerkennendes Urtheil vorliegt, auch der von der gefährdeten Partei behauptete Anspruch auf Verlangen des Gerichtes glaubhaft zu machen.
 (2) Bei Forderungen ist insbesondere der geschuldete Geldbetrag oder der Geldwert des sonst zu leistenden Gegenstandes und, falls die antragstellende Partei statt der beantragten einstweiligen Verfügung mit der Sicherstellung durch gerichtliche Hinterlegung einer bestimmten Geldsumme sich begnügen zu wollen erklärt, diese Geldsumme anzugeben.
+
+## § 389a
+<!-- {"label":"§ 389a","id":"NOR40187932","since":"2017-01-18","amended_by":"BGBl. I Nr. 100/2016"} -->
+
+**Bankguthaben**
+§ 389a. Beantragt die gefährdete Partei, zur Sicherung einer Geldforderung ein Drittverbot zu erlassen, weil der Gegner ein Guthaben bei einer Bank hat, so hat die gefährdete Partei im Antrag und während des Verfahrens zur Erlangung einer einstweiligen Verfügung unverzüglich das Gericht zu informieren, wenn
+- 1. sie gegen denselben Gegner der gefährdeten Partei im Hinblick auf die Sicherung derselben Geldforderung den Erlass eines Europäischen Beschlusses zur vorläufigen Kontenpfändung beantragte, einen solchen Beschluss erwirkte und inwieweit dieser ausgeführt wurde,
+- 2. ein solcher Antrag als unzulässig oder unbegründet abgelehnt wurde oder
+- 3. ein solcher Beschluss widerrufen oder abgeändert wurde.
 
 ## § 390
 <!-- {"label":"§ 390","id":"NOR40105214","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
@@ -4490,11 +4501,28 @@ Hat die geschützte Person ihren allgemeinen Gerichtsstand in Streitsachen nicht
 (3) Die Kostenersatzpflicht im Verfahren über die Anpassung der Schutzmaßnahme richtet sich nach den Bestimmungen der ZPO.
 
 ## § 422
-<!-- {"label":"§ 422","id":"NOR40187992","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
+<!-- {"label":"§ 422","id":"NOR40187937","since":"2017-01-18","amended_by":"BGBl. I Nr. 100/2016"} -->
 
 **Siebenter Abschnitt**
 **Begleitregelungen zur EuKoPfVO**
 (Anm.: § 422 tritt mit 18.1.2017 in Kraft)
+
+## § 423
+<!-- {"label":"§ 423","id":"NOR40187938","since":"2017-01-18","amended_by":"BGBl. I Nr. 100/2016"} -->
+
+**Zuständigkeit**
+§ 423. (1) Für ein Verfahren zur Erlangung eines Europäischen Beschlusses zur vorläufigen Kontenpfändung, der vor Einleitung eines Rechtsstreites in der Hauptsache oder nach dessen rechtskräftigem Abschluss, jedoch vor Beginn der Exekution, beantragt wird, sowie für dessen Vollstreckung und die Entscheidung über Rechtsbehelfe ist das Bezirksgericht Innere Stadt Wien zuständig; sonst gilt § 387 Abs. 1.
+(2) Für die Vollstreckung eines nicht im Inland erlassenen Europäischen Beschlusses zur vorläufigen Kontenpfändung ist das Bezirksgericht Innere Stadt Wien zuständig. Das Bezirksgericht Innere Stadt Wien ist auch zuständig, um dem Schuldner, allenfalls unter Beifügung einer gemäß Art. 49 Abs. 1 EuKoPfVO erforderlichen Übersetzung oder Transliteration, die in Art. 28 Abs. 3 EuKoPfVO genannten Schriftstücke zuzustellen.
+(3) Der Schuldner kann Anträge und Rechtsbehelfe nach der EuKoPfVO beim Bezirksgericht seines Aufenthalts mündlich zu Protokoll erklären; dieses Bezirksgericht hat das Protokoll dem zuständigen Gericht unverzüglich zu übersenden.
+
+## § 424
+<!-- {"label":"§ 424","id":"NOR40187939","since":"2017-01-18","amended_by":"BGBl. I Nr. 100/2016"} -->
+
+**Einholung von Kontoinformationen**
+§ 424. (1) Zur Einholung einer Kontoinformation in einem nicht im Inland anhängigen Verfahren zur Erlangung eines Europäischen Beschlusses zur vorläufigen Kontenpfändung ist das Bezirksgericht, in dessen Sprengel der Schuldner seinen Wohnsitz oder gewöhnlichen Aufenthalt hat, zuständig. Hat der Schuldner im Inland weder seinen Wohnsitz noch seinen gewöhnlichen Aufenthalt, so ist das Bezirksgericht Innere Stadt Wien zuständig.
+(2) Das Gericht hat mit Beschluss den Schuldner zur Bekanntgabe seiner im Inland geführten Bankkonten aufzufordern. Der Beschluss hat das Verbot an den Schuldner zu enthalten, über die vom Europäischen Beschluss zur vorläufigen Kontenpfändung betroffenen, im Inland geführten Bankkonten bis zu dem Betrag, der mit dem Beschluss vorläufig gepfändet werden soll, zu verfügen. Mit dem Beschluss ist dem Schuldner auch aufzutragen, sämtliche Einzugsermächtigungen und Daueraufträge, aufgrund derer Geldbeträge von dem vorläufig zu pfändenden Konto abgebucht werden, aufzulösen, soweit sie die Einbringlichkeit des Betrages, der mit dem Europäischen Beschluss zur vorläufigen Kontenpfändung vorläufig gepfändet werden soll, gefährden und nicht aus dem unpfändbaren Freibetrag erfüllt werden können.
+(3) Hat der Schuldner im Inland seinen Wohnsitz oder seinen gewöhnlichen Aufenthalt, so hat er vor dem Gericht oder dem Vollstreckungsorgan in einem Vermögensverzeichnis seine Bankkonten anzugeben oder anzugeben, dass solche nicht vorhanden sind. Das Vollstreckungsorgan hat den Beschluss nach Abs. 2 dem Schuldner zuzustellen und mit dem Schuldner das Vermögensverzeichnis aufzunehmen. Auf die Kontoangabe sind § 47 Abs. 2 über die Belehrung, die Protokolleinsicht und die Bestätigung durch den Schuldner sowie § 48 anzuwenden.
+(4) Das Gericht hat über den Schuldner, der gegen den Beschluss nach Abs. 2 verstößt, eine Ordnungsstrafe bis zu 5 000 Euro zu verhängen.
 
 ## § 431
 <!-- {"label":"§ 431","id":"NOR40187916","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
