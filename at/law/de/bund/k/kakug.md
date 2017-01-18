@@ -50,40 +50,29 @@ bestimmt sind.
 (4) Soweit in diesem Bundesgesetz die Begriffe „Medizinische Universität“ oder „Universität, an der eine medizinische Fakultät eingerichtet ist“ verwendet werden, sind darunter die gemäß § 6 des Universitätsgesetzes 2002, BGBl. I Nr. 120/2002, errichteten Universitäten zu verstehen.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40179617","since":"2016-02-24","amended_by":"BGBl. I Nr. 3/2016"} -->
+<!-- {"label":"§ 2a","id":"NOR40190588","since":"2017-01-18","amended_by":"BGBl. I Nr. 26/2017"} -->
 
 § 2a. (1) Allgemeine Krankenanstalten sind einzurichten als
-- a) Standardkrankenanstalten nach Maßgabe der Abs. 4 und 5 mit Abteilungen zumindest für:
-  - 1. Chirurgie und
-  - 2. Innere Medizin;
-ferner müssen Einrichtungen für Anästhesiologie, für Röntgendiagnostik und für die Vornahme von Obduktionen vorhanden sein und durch Fachärzte des betreffenden Sonderfaches betreut werden; auf den nach dem Anstaltszweck und dem Leistungsangebot in Betracht kommenden weiteren medizinischen Sonderfächern muß eine ärztliche Betreuung durch Fachärzte als Konsiliarärzte gesichert sein;
-- b) Schwerpunktkrankenanstalten nach Maßgabe des Abs. 5 mit Abteilungen zumindest für:
-  - 1. Augenheilkunde,
+- a) Standardkrankenanstalten nach Maßgabe des Abs. 5 mit zumindest zwei Abteilungen, davon eine für Innere Medizin. Weiters muss zumindest eine ambulante Basisversorgung für chirurgische und/oder unfallchirurgische Akutfälle im Sinne der Leistungsmatrix des Österreichischen Strukturplanes Gesundheit (ÖSG) gewährleistet werden. Ferner müssen Einrichtungen für Anästhesiologie, für Röntgendiagnostik und für die Vornahme von Obduktionen vorhanden sein und durch Fachärzte des betreffenden Sonderfaches betreut werden. Auf den nach dem Anstaltszweck und dem Leistungsangebot in Betracht kommenden weiteren medizinischen Sonderfächern muss eine ärztliche Betreuung durch Fachärzte als Konsiliarärzte gesichert sein.
+- b) Schwerpunktkrankenanstalten nach Maßgabe des Abs. 4 mit Abteilungen zumindest für:
+  - 1. Augenheilkunde und Optometrie,
   - 2. Chirurgie,
-  - 3. Frauenheilkunde und Geburtshilfe einschließlich Perinatologie,
-  - 4. Hals-, Nasen- und Ohrenkrankheiten,
-  - 5. Haut- und Geschlechtskrankheiten,
-  - 6. Innere Medizin,
-  - 7. Kinderheilkunde einschließlich Neonatologie,
-  - 8. Neurologie und Psychiatrie,
-  - 9. Orthopädie,
-  - 10. Unfallchirurgie und
-  - 11. Urologie;
-ferner müssen Einrichtungen für Anästhesiologie, für Hämodialyse, für Strahlendiagnostik und -therapie sowie Nuklearmedizin, für Physikalische Medizin, und für Intensivpflege vorhanden sein und durch Fachärzte des entsprechenden Sonderfaches betreut werden; entsprechend dem Bedarf hat die Betreuung auf dem Sonderfach Mund-, Kiefer- und Gesichtschirurgie durch eigene Einrichtungen oder durch Fachärzte als Konsiliarärzte zu erfolgen. Auf den nach dem Anstaltszweck und dem Leistungsangebot in Betracht kommenden weiteren medizinischen Sonderfächern muss eine ärztliche Betreuung durch Fachärzte als Konsiliarärzte gesichert sein; schließlich müssen eine Anstaltsapotheke, ein Pathologisches Institut sowie ein Institut für medizinische und chemische Labordiagnostik geführt werden;
+  - 3. Frauenheilkunde und Geburtshilfe,
+  - 4. Hals-, Nasen- und Ohrenheilkunde,
+  - 5. Innere Medizin
+  - 6. Kinder- und Jugendheilkunde
+  - 7. Neurologie,
+  - 8. Orthopädie und Traumatologie,
+  - 9. Psychiatrie und Psychotherapeutische Medizin und
+  - 10. Urologie;
+ferner müssen Einrichtungen für Anästhesiologie, für Hämodialyse, für Strahlendiagnostik und -therapie sowie Nuklearmedizin, für Physikalische Medizin, und für Intensivpflege (inklusive Intensivpflege für Neonatologie und Pädiatrie) vorhanden sein und durch Fachärzte des entsprechenden Sonderfaches betreut werden; entsprechend dem Bedarf hat die Betreuung auf dem Sonderfach Mund-, Kiefer- und Gesichtschirurgie durch eigene Einrichtungen oder durch Fachärzte als Konsiliarärzte zu erfolgen. Auf den nach dem Anstaltszweck und dem Leistungsangebot in Betracht kommenden weiteren medizinischen Sonderfächern muss eine ärztliche Betreuung durch Fachärzte als Konsiliarärzte gesichert sein; schließlich müssen eine Anstaltsapotheke, ein Pathologisches Institut sowie ein Institut für medizinische und chemische Labordiagnostik geführt werden.
 - c) Zentralkrankenanstalten mit grundsätzlich allen dem jeweiligen Stand der medizinischen Wissenschaft entsprechenden spezialisierten Einrichtungen.
 (2) Krankenanstalten, die neben den Aufgaben gemäß § 1 ganz oder teilweise der Forschung und Lehre einer Medizinischen Universität bzw. einer Universität, an der eine Medizinische Fakultät eingerichtet ist, dienen, sind Zentralkrankenanstalten im Sinne des Abs. 1 lit. c.
-(3) Die Landesgesetzgebung kann bestimmen, dass die Voraussetzungen des Abs. 1 auch erfüllt sind, wenn die dort vorgesehenen Abteilungen oder sonstigen Organisationseinheiten örtlich getrennt untergebracht sind, sofern diese Abteilungen oder sonstigen Organisationseinheiten funktionell-organisatorisch verbunden sind. Dabei ist die örtlich getrennte Unterbringung auch in einem anderen Bundesland und unter den in § 3d geregelten Voraussetzungen auch auf dem Gebiet eines anderen Staates zulässig. Ferner kann die Landesgesetzgebung bestimmen, dass von der Errichtung einzelner im Abs. 1 lit. b vorgesehenen Abteilungen abgesehen werden kann, wenn in jenem Einzugsbereich, in dem die Krankenanstalt vorgesehen ist, die betreffenden Abteilungen, Departments oder Fachschwerpunkte in einer anderen Krankenanstalt bereits bestehen und ein zusätzlicher Bedarf nicht gegeben ist.
-(4) Die Landesgesetzgebung kann vorsehen, dass Standardkrankenanstalten, die mit 1. Jänner 2011 über eine rechtskräftige Errichtungs- und Betriebsbewilligung verfügen, als Standardkrankenanstalten der Basisversorgung geführt werden dürfen, wenn sie über einen natürlichen Einzugsbereich von weniger als 50.000 Einwohnern verfügen und/oder wenn eine rasche Erreichbarkeit einer Standardkrankenanstalt gemäß Abs. 1 lit. a oder einer Krankenanstalt höherer Versorgungsstufe gemäß Abs. 1 lit. b oder c vorliegt. Für Standardkrankenanstalten der Basisversorgung gilt Folgendes:
-- 1. Standardkrankenanstalten der Basisversorgung müssen zumindest:
-  - a) eine Abteilung für Innere Medizin ohne weitere Spezialisierung führen,
-  - b) eine auf Basisversorgungsleistungen im Sinne der Leistungsmatrix des Österreichischen Strukturplan Gesundheit (ÖSG) beschränkte und in einer reduzierten Organisationsform gemäß § 2b Abs. 2 Z 3 oder 4 geführte Organisationseinheit zur Sicherstellung der Basisversorgung in der Chirurgie führen und
-  - c) eine permanente Erstversorgung von Akutfällen samt Beurteilung des weiteren Behandlungsbedarfes und Weiterleitung zur Folgebehandlung in die dafür zuständige Versorgungsstruktur gewährleisten.
-- 2. Darüber hinaus können weitere auf Basisversorgungsleistungen im Sinne der Leistungsmatrix des ÖSG beschränkte reduzierte Organisationsformen gemäß § 2b in Verbindung mit Abs. 5 für operativ tätige Fachrichtungen geführt werden.
-- 3. Die Organisation der entsprechend dem Patientenbedarf erforderlichen komplexeren medizinischen Versorgung ist durch Kooperation mit einer Standardkrankenanstalt gemäß Abs. 1 lit. a, einer Krankenanstalt höherer Versorgungsstufe gemäß Abs. 1 lit. b oder c oder einer geeigneten Sonderkrankenanstalt gemäß § 2 Abs. 1 Z 2 sicherzustellen.
-- 4. Eine Erweiterung des Leistungsspektrums über die Basisversorgungsleistungen im Sinne der Leistungsmatrix des ÖSG hinaus ist unzulässig.
-- 5. Bei Bedarf sind entsprechend § 18 ergänzende Einrichtungen für Akutgeriatrie/Remobilisation oder Remobilisation/Nachsorge mit zu berücksichtigen. Die Fortführung sonstiger bestehender Fachrichtungen, soweit sie konservativ tätig sind, in einer Organisationsform gemäß § 2b ist nur in Ausnahmefällen zulässig und wenn dies im jeweiligen Regionalen Strukturplan Gesundheit vorgesehen ist.
-- 6. Standardkrankenanstalten der Basisversorgung können auch als dislozierte Betriebsstätten einer räumlich nahen Standardkrankenanstalt gemäß Abs. 1 lit. a oder einer Krankenanstalt einer höheren Versorgungsstufe gemäß Abs. 1 lit. b oder c geführt werden.
-(5) Die Landesgesetzgebung kann für Krankenanstalten gemäß Abs. 1 lit. a und b sowie Abs. 4, soweit dort vorgesehen, und nach Maßgabe des § 2b die Errichtung folgender reduzierter Organisationsformen vorsehen:
+(3) (3) Die Landesgesetzgebung kann bestimmen, dass
+- 1. die Voraussetzungen des Abs. 1 auch erfüllt sind, wenn die dort vorgesehenen Abteilungen oder sonstigen Organisationseinheiten örtlich getrennt untergebracht sind, sofern diese Abteilungen oder sonstigen Organisationseinheiten funktionell-organisatorisch verbunden sind; dabei ist die örtlich getrennte Unterbringung auch in einem anderen Bundesland und unter den in § 3d geregelten Voraussetzungen auch auf dem Gebiet eines anderen Staates zulässig,
+- 2. in Standardkrankenanstalten die ambulante Basisversorgung für chirurgische und/oder unfallchirurgische Akutfälle im Sinne der Leistungsmatrix des ÖSG auch durch eine Zentrale Aufnahme- und Erstversorgungseinheit oder eine Ambulante Erstversorgungseinheit oder durch Kooperation mit anderen geeigneten Gesundheitsdiensteanbietern in vertretbarer Entfernung im selben Einzugsbereich sichergestellt werden kann und
+- 3. von der Errichtung einzelner im Abs. 1 lit. b vorgesehenen Abteilungen und sonstiger Einrichtungen abgesehen werden kann, wenn in jenem Einzugsbereich, in dem die Krankenanstalt vorgesehen ist, die betreffenden Abteilungen, Departments, Fachschwerpunkte oder sonstigen Einrichtungen mit einem Leistungsangebot der jeweils erforderlichen Versorgungsstufe und Erfüllung der zugehörigen Anforderungen in einer anderen Krankenanstalt bereits bestehen und ein zusätzlicher Bedarf nicht gegeben ist.
+(Anm.: Abs. 4 aufgehoben durch Art. 2 Z 3, BGBl. I Nr. 26/2017)(5) Die Landesgesetzgebung kann für Krankenanstalten gemäß Abs. 1 lit. a und b sowie Abs. 4, soweit dort vorgesehen, und nach Maßgabe des § 2b die Errichtung folgender reduzierter Organisationsformen vorsehen:
 - 1. Departments
   - a) für Unfallchirurgie in Form von Satellitendepartments (§ 2b Abs. 2 Z 1),
   - b) für Akutgeriatrie/Remobilisation im Rahmen von Abteilungen für Innere Medizin oder Abteilungen für Neurologie,
@@ -116,7 +105,7 @@ Die Einrichtung reduzierter Organisationsformen ist mit Ausnahme von Departments
 - 2. Herzchirurgie, Transplantationschirurgie, Interventionelle Kardiologie, Onkologische Versorgung und Stammzelltransplantation für Kinder, die das 15. Lebensjahr noch nicht vollendet haben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40179619","since":"2016-02-24","amended_by":"BGBl. I Nr. 3/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40190589","since":"2017-01-18","amended_by":"BGBl. I Nr. 26/2017"} -->
 
 **Hauptstück B.**
 **Allgemeine Bestimmungen für die Errichtung und den Betrieb von Krankenanstalten.**
@@ -127,8 +116,9 @@ Die Einrichtung reduzierter Organisationsformen ist mit Ausnahme von Departments
 - b) das Eigentumsrecht oder sonstige Rechte zur Benützung der für die Anstalt in Aussicht genommenen Betriebsanlage nachgewiesen sind;
 - c) das für die Unterbringung der Anstalt geplante oder bereits vorhandene Gebäude den hinsichtlich der Aufführung oder Verwendung solcher Gebäude vorgesehenen bau-, feuer- und gesundheitspolizeilichen Vorschriften entspricht und
 - d) gegen den Bewerber keine Bedenken bestehen.
+Sofern ein Vertragsvergabeverfahren der Sozialversicherung über den verfahrensgegenständlichen Leistungsumfang anhängig ist oder innerhalb von drei Monaten nach Zustellung der Entscheidung über den Bedarf eingeleitet wird, ist Voraussetzung für die Erteilung der Errichtungsbewilligung darüber hinaus auch eine Vertragszusage der Sozialversicherung auf Grund dieses Vertragsvergabeverfahrens.
 (2a) Die Landesregierung hat von einer Prüfung des Bedarfs abzusehen, wenn nach dem vorgesehenen Leistungsangebot in der Krankenanstalt ausschließlich sozialversicherungsrechtlich nicht erstattungsfähige Leistungen erbracht werden sollen. Die örtlich zuständige Gebietskrankenkasse ist zur Frage, ob es sich beim Leistungsangebot um ausschließlich sozialversicherungsrechtlich nicht erstattungsfähige Leistungen handelt, zu hören. Darüber hinaus ist von der Prüfung des Bedarfes abzusehen, wenn bereits eine Errichtungsbewilligung erteilt wurde und die Verlegung des Standortes innerhalb desselben Einzugsgebietes erfolgt.
-(2b) Für Krankenanstalten, die über Landesgesundheitsfonds abgerechnet werden (im Folgenden: Fondskrankenanstalten), ist ein Bedarf gegeben, wenn die Errichtung nach dem Anstaltszweck und in Aussicht genommenen Leistungsangebot dem jeweiligen mit dem Regionalen Strukturplan Gesundheit (RSG) abgestimmten Landeskrankenanstaltenplan (§10a) entspricht.
+(2b) Wenn der verfahrensgegenständliche Leistungsumfang in den Verordnungen gemäß § 23 oder § 24 des Bundesgesetzes zur partnerschaftlichen Zielsteuerung-Gesundheit, BGBl. I Nr. 26/2017, geregelt ist, ist hinsichtlich des Bedarfs die Übereinstimmung des Vorhabens mit diesen Verordnungen zu prüfen. Ist das Vorhaben nicht in den genannten Verordnungen geregelt, ist Abs. 2c sinngemäß anzuwenden.
 (2c) Für sonstige bettenführende Krankenanstalten ist ein Bedarf gegeben, wenn unter Berücksichtigung der Ergebnisse der Planungen des jeweiligen RSG hinsichtlich
 - 1. der örtlichen Verhältnisse (regionale rurale oder urbane Bevölkerungsstruktur und Besiedlungsdichte),
 - 2. der für die Versorgung bedeutsamen Verkehrsverbindungen,
@@ -136,6 +126,7 @@ Die Einrichtung reduzierter Organisationsformen ist mit Ausnahme von Departments
 - 4. der Entwicklungstendenzen in der Medizin bzw. Zahnmedizin
 eine wesentliche Verbesserung des Versorgungsangebots nachgewiesen werden kann.
 (3) Die Vorlage von Unterlagen zum Nachweis der Voraussetzungen nach Abs. 2 lit. b bis d ist nicht erforderlich, wenn eine Vorabfeststellung zur Frage des Bedarfs beantragt wird.
+(3a) Weist eine Krankenanstalt mehrere Standorte auf (Mehrstandortkrankenanstalt), ist im Bescheid, mit dem die Errichtungsbewilligung erteilt wird, für jeden Standort gemäß dem zugeordneten Leistungsspektrum die Versorgungsstufe gemäß § 2a Abs. 1 festzulegen. Am jeweiligen Standort sind die für die festgelegte Versorgungsstufe je Leistungsbereich geltenden Vorgaben einzuhalten.
 (4) Eine Bewilligung zum Betriebe einer Krankenanstalt darf nur erteilt werden, wenn insbesondere
 - a) die Bewilligung zur Errichtung im Sinne des Abs. 2 in Verbindung mit Abs. 2b oder 2c erteilt worden ist;
 - b) die für den unmittelbaren Betrieb der Krankenanstalt erforderlichen medizinischen Apparate und technischen Einrichtungen vorhanden sind und die Betriebsanlage sowie alle medizinischen Apparate und technischen Einrichtungen den sicherheitspolizeilichen und gesundheitspolizeilichen Vorschriften entsprechen sowie überdies die Vorgaben des jeweiligen Landeskrankenanstaltenplanes erfüllt sind;
@@ -148,7 +139,7 @@ eine wesentliche Verbesserung des Versorgungsangebots nachgewiesen werden kann.
 (7) Durch die Landesgesetzgebung sind nähere Vorschriften über die Voraussetzungen zur Bewilligung der Errichtung und des Betriebes sowie die Sperre einer Krankenanstalt, die entgegen den Bestimmungen der Abs. 2 bis 4 betrieben wird, zu erlassen.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40179620","since":"2016-02-24","amended_by":"BGBl. I Nr. 3/2016"} -->
+<!-- {"label":"§ 3a","id":"NOR40190590","since":"2017-01-18","amended_by":"BGBl. I Nr. 26/2017"} -->
 
 **Zulassungsverfahren für selbstständige Ambulatorien**
 § 3a. (1) Selbständige Ambulatorien bedürfen, sofern § 42d nicht anderes bestimmt, sowohl zu ihrer Errichtung als auch zu ihrem Betrieb einer Bewilligung der Landesregierung. Anträge auf Erteilung der Bewilligung zur Errichtung haben den Anstaltszweck und das in Aussicht genommene Leistungsangebot (Leistungsspektrum, Öffnungszeiten unter Berücksichtigung von Tagesrand- und Nachtzeiten, Sams-, Sonn- und Feiertagen sowie Leistungsvolumen einschließlich vorgesehener Personalausstattung, insbesondere vorgesehene Anzahl von Ärzten bzw. Zahnärzten) genau zu bezeichnen. Eine Vorabfeststellung zu den Voraussetzungen des Abs. 3 ist zulässig.
@@ -160,12 +151,14 @@ eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht 
 - 2. das Eigentumsrecht oder sonstige Rechte zur Benützung der für die Anstalt in Aussicht genommenen Betriebsanlage nachgewiesen sind,
 - 3. das für die Unterbringung der Anstalt geplante oder bereits vorhandene Gebäude den hinsichtlich der Aufführung oder Verwendung solcher Gebäude vorgesehenen bau-, feuer- und gesundheitspolizeilichen Vorschriften entspricht und
 - 4. gegen den Bewerber keine Bedenken bestehen.
+Sofern ein Vertragsvergabeverfahren der Sozialversicherung über den verfahrensgegenständlichen Leistungsumfang anhängig ist oder innerhalb von drei Monaten nach Zustellung der Entscheidung über den Bedarf eingeleitet wird, ist Voraussetzung für die Erteilung der Errichtungsbewilligung darüber hinaus auch eine Vertragszusage der Sozialversicherung auf Grund dieses Vertragsvergabeverfahrens.
 (3) Bei der Beurteilung, ob eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht werden kann, sind ausgehend von den Ergebnissen der Planungen des jeweiligen RSG folgende Kriterien zu berücksichtigen:
 - 1. örtliche Verhältnisse (regionale rurale oder urbane Bevölkerungsstruktur und Besiedlungsdichte),
 - 2. die für die Versorgung bedeutsamen Verkehrsverbindungen,
 - 3. das Inanspruchnahmeverhalten und die Auslastung von bestehenden Leistungsanbietern, die sozialversicherungsrechtlich erstattungsfähige Leistungen erbringen, durch Pfleglinge,
 - 4. die durchschnittliche Belastung bestehender Leistungsanbieter gemäß Z 3 und
 - 5. der Entwicklungstendenzen in der Medizin bzw. Zahnmedizin.
+(3a) Wenn der verfahrensgegenständliche Leistungsumfang in den Verordnungen gemäß § 23 oder § 24 des Bundesgesetzes zur partnerschaftlichen Zielsteuerung-Gesundheit, BGBl. I Nr. 26/2017, geregelt ist, ist hinsichtlich des Bedarfs die Übereinstimmung des Vorhabens mit diesen Verordnungen zu prüfen. Ist das Vorhaben nicht in den genannten Verordnungen geregelt, ist Abs. 3 sinngemäß anzuwenden.
 (4) Die Landesregierung hat von einer Prüfung nach Abs. 2 Z 1 in Verbindung mit Abs. 3 abzusehen, wenn nach dem vorgesehenen Leistungsangebot im selbstständigen Ambulatorium ausschließlich sozialversicherungsrechtlich nicht erstattungsfähige Leistungen erbracht werden sollen. Die örtlich zuständige Gebietskrankenkasse ist zur Frage, ob es sich beim Leistungsangebot um ausschließlich sozialversicherungsrechtlich nicht erstattungsfähige Leistungen handelt, zu hören. Darüber hinaus ist von der Prüfung des Bedarfes abzusehen, wenn bereits eine Errichtungsbewilligung erteilt wurde und die Verlegung des Standortes innerhalb desselben Einzugsgebietes erfolgt.
 (5) Im Bewilligungsverfahren bzw. Verfahren zur Vorabfeststellung ist ein Gutachten der Gesundheit Österreich GesmbH oder eines vergleichbaren Planungsinstituts sowie eine begründete Stellungnahme des jeweiligen Landesgesundheitsfonds zum Vorliegen der Kriterien gemäß Abs. 3 einzuholen.
 (6) Die Vorlage von Unterlagen zum Nachweis der Voraussetzungen nach Abs. 2 Z 2 bis 4 ist nicht erforderlich, wenn eine gesonderte Vorabfeststellung zu den Voraussetzungen nach Abs. 3 beantragt wird.
@@ -468,10 +461,9 @@ Für jedes Mitglied ist ein in gleicher Weise qualifizierter Vertreter zu bestel
 (5) Die Landesgesetzgebung kann die Rechtsträger von Krankenanstalten ermächtigen, die Speicherung, Verarbeitung und Aufbewahrung von Krankengeschichten anderen Rechtsträgern zu übertragen, wenn für diese Rechtsträger und die in ihnen beschäftigten Personen eine gesetzliche Verschwiegenheitspflicht besteht oder durch die Landesgesetzgebung auferlegt wird. Die Ermächtigung kann auch die Speicherung, Verarbeitung und Aufbewahrung mittels automationsunterstützter Datenverarbeitung beinhalten. Weitergaben von personenbezogenen Daten durch Rechtsträger, denen die Speicherung, Verarbeitung und Aufbewahrung übertragen wurde, sind nur an Ärzte oder Zahnärzte oder Krankenanstalten zulässig, in deren Behandlung der Betroffene steht.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40179632","since":"2016-02-24","amended_by":"BGBl. I Nr. 3/2016"} -->
+<!-- {"label":"§ 10a","id":"NOR40190591","since":"2017-01-18","amended_by":"BGBl. I Nr. 26/2017"} -->
 
-§ 10a. (1) Die Landesgesetzgebung hat die Landesregierung zu verpflichten, auf Basis der gemeinsamen Festlegungen in der partnerschaftlichen Zielsteuerung-Gesundheit im Rahmen eines Regionalen Strukturplanes Gesundheit für Fondskrankenanstalten einen Landeskrankenanstaltenplan durch Verordnung zu erlassen, der sich im Rahmen des Bundes-Zielsteuerungsvertrages gemäß § 8 des Bundesgesetzes zur partnerschaftlichen Zielsteuerung-Gesundheit, BGBl. I Nr. 81/2013 und des Österreichischen Strukturplanes Gesundheit (ÖSG) befindet. Dabei sind, um eine verbindliche österreichweit auf einheitlichen Grundsätzen basierende Krankenanstalten- und Großgeräteplanung mit integrierter Leistungsangebotsplanung zu gewährleisten, die im ÖSG vereinbarten Zielvorstellungen, Planungsgrundsätze und -methoden zu berücksichtigen.
-(2) Im Landeskrankenanstaltenplan ist jedenfalls festzulegen:
+§ 10a. (1) Die Landesgesetzgebung hat die Landesregierung zu verpflichten, dass in Fällen, in denen kein Einvernehmen über die verbindlich zu erklärenden Teile des RSG bzw. deren Änderungen entsprechend den Bestimmungen im § 23 Abs. 2 des Bundesgesetzes zur partnerschaftlichen Zielsteuerung-Gesundheit, BGBl. I Nr. 26/2017 in der Landes-Zielsteuerungskommission zustande kommt, auf Basis der gemeinsamen Festlegungen in der partnerschaftlichen Zielsteuerung-Gesundheit im Rahmen eines Regionalen Strukturplanes Gesundheit für Fondskrankenanstalten einen Landeskrankenanstaltenplan durch Verordnung zu erlassen. Dieser Landeskrankenanstaltenplan hat sich im Rahmen des Zielsteuerungsvertrages gemäß § 10 des Bundesgesetzes zur partnerschaftlichen Zielsteuerung-Gesundheit und des Österreichischen Strukturplanes Gesundheit (ÖSG) zu befinden. Dabei sind, um eine verbindliche österreichweit auf einheitlichen Grundsätzen basierende Krankenanstaltenplanung mit integrierter Leistungsangebotsplanung zu gewährleisten, die im ÖSG vereinbarten Zielvorstellungen, Planungsgrundsätze und -methoden zu berücksichtigen.(2) Im Landeskrankenanstaltenplan ist jedenfalls festzulegen:
 - 1. die Standorte der Fondskrankenanstalten,
 - 2. die maximale Gesamtbettenzahlen (für Normalpflege und Intensivbereich) je Standort,
 - 3. die medizinischen Fachbereiche je Standort,
@@ -577,11 +569,11 @@ Für jedes Mitglied ist ein in gleicher Weise qualifizierter Vertreter zu bestel
 (2) Bei Erweiterung einer öffentlichen Krankenanstalt durch Einrichtung einer neuen Abteilung, sonstigen bettenführenden Organisationseinheiten oder eines neuen Ambulatoriums, bei ihrer Verlegung und bei sonstigen erheblichen Veränderungen in ihrem Betriebe sind die Voraussetzungen für das Öffentlichkeitsrecht erneut zu überprüfen. Der Fortbestand oder das Erlöschen des Öffentlichkeitsrechtes ist im Sinne des Abs. 1 zu verlautbaren.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40134462","since":"2011-12-30","amended_by":"BGBl. I Nr. 147/2011"} -->
+<!-- {"label":"§ 18","id":"NOR40190592","since":"2017-01-18","amended_by":"BGBl. I Nr. 26/2017"} -->
 
 **Sicherstellung öffentlicher Krankenanstaltspflege.**
 § 18. (1) Jedes Land ist verpflichtet, unter Bedachtnahme auf den Landes-Krankenanstaltenplan (§ 10 a) Krankenanstaltspflege für anstaltsbedürftige Personen (§ 22 Abs. 3) im eigenen Land entweder durch Errichtung und Betrieb öffentlicher Krankenanstalten oder durch Vereinbarung mit Rechtsträgern anderer Krankenanstalten sicherzustellen. Dabei sind auch der Bedarf auf dem Gebiet der Langzeitversorgung und die in diesem Zusammenhang zu erwartende künftige Entwicklung zu berücksichtigen. Für Personen, die im Grenzgebiet zweier oder mehrerer Länder wohnen, kann die Anstaltspflege auch dadurch sichergestellt werden, daß diese Personen im Falle der Anstaltsbedürftigkeit in Krankenanstalten eines benachbarten Landes eingewiesen werden.
-(2) Je nach den örtlichen Verhältnissen ist für 50.000 bis 90.000 Bewohner eine Standardkrankenanstalt (§ 2a Abs. 1 lit. a und Abs. 4) und für 250.000 bis 300.000 Bewohner eine Schwerpunktkrankenanstalt (§ 2a Abs. 1 lit. b) einzurichten; von der Errichtung einer Standardkrankenanstalt kann abgesehen werden, wenn im jeweiligen Einzugsgebiet die Voraussetzungen des § 2a Abs. 1 lit. a oder Abs. 4 durch Abteilungen oder sonstige Organisationseinheiten erfüllt werden, die von einer Schwerpunktkrankenanstalt disloziert geführt werden; in jedem Land, dessen Einwohnerzahl eine Million übersteigt, soll ferner eine Zentralkrankenanstalt (§ 2a Abs. 1 lit. c) eingerichtet werden. Die Landesgesetzgebung kann bestimmen, dass bei Vorliegen besonderer topographischer oder verkehrsmäßiger Verhältnisse diese Zahlen sowohl unter- als auch überschritten werden dürfen, jedoch ist in jedem Land mindestens eine Schwerpunktkrankenanstalt einzurichten.
+(Anm.: Abs. 2 aufgehoben durch Art. 2 Z 11, BGBl. I Nr. 26/2017)
 (3) Durch die Landesgesetzgebung ist sicherzustellen, daß für anstaltsbedürftige Personen (§ 22 Abs. 3), insbesondere für unabweisbare Kranke (§ 22 Abs. 4), eine zureichende Zahl an Betten der allgemeinen Gebührenklasse vorhanden ist.
 (4) Zur Sicherstellung einer ordnungsgemäßen Krankenanstaltspflege kann die Landesgesetzgebung für die Errichtung und den Ausbau öffentlicher Krankenanstalten die Enteignung von Grundstücken und anderer dinglicher Rechte, vorsehen.
 
@@ -703,7 +695,7 @@ notwendig ist.
 (6) In den Fällen des § 23 Abs. 2 erster Satz werden die LKF-Gebühren oder die Pflegegebühren nur für eine Person in Rechnung gestellt. Im Übrigen dürfen in der allgemeinen Gebührenklasse Begleitpersonen zur Entrichtung eines Entgelts bis zur Höhe der durch ihre Unterbringung in der Krankenanstalt entstehenden Kosten verpflichtet werden.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40161731","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 27a","id":"NOR40190593","since":"2017-01-18","amended_by":"BGBl. I Nr. 26/2017"} -->
 
 § 27a. (1) Von sozialversicherten Pfleglingen der allgemeinen Gebührenklasse, für deren Anstaltspflege als Sachleistung entweder LKF-Gebührenersätze durch den Landesgesundheitsfonds oder Gebührenersätze zur Gänze durch einen Träger der Sozialversicherung getragen werden, ist durch den Träger der Krankenanstalt ein Kostenbeitrag in der Höhe von 3,63 Euro pro Verpflegstag einzuheben. Dieser Beitrag darf pro Pflegling für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden. Von der Kostenbeitragspflicht sind jedenfalls Personen, für die bereits ein Kostenbeitrag nach anderen bundesgesetzlichen Regelungen geleistet wird, die Anstaltspflege im Fall der Mutterschaft, im Krankheitsfall im Zusammenhang mit der Mutterschaft oder als Folge der Niederkunft in Anspruch nehmen, die Anstaltspflege im Zusammenhang mit einer Organspende in Anspruch nehmen, sowie jene Personen ausgenommen, für die eine besondere soziale Schutzbedürftigkeit gegeben ist, wobei die Familien-, Einkommens- und Vermögensverhältnisse sowie die Art und Dauer der Erkrankung zu berücksichtigen sind. Im Falle einer Transferierung ist der Kostenbeitrag für den Tag der Transferierung nur von jener Krankenanstalt einzuheben, in welche der Pflegling transferiert wird.
 (2) Die Landesgesetzgebung wird ermächtigt, ab dem Jahr 2005 den in Abs. 1 genannten Betrag so weit zu erhöhen, dass die Summe aller Kostenbeiträge nach Abs. 1 bis 6 maximal zehn Euro (Basis 2005) beträgt.
@@ -711,6 +703,7 @@ notwendig ist.
 (4) Der Kostenbeitrag gemäß Abs. 1 in Verbindung mit Abs. 2 vermindert oder erhöht sich jährlich in dem Maß, das sich aus der Veränderung des vom Österreichischen Statistischen Zentralamt verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index gegenüber dem Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes, BGBl. Nr. 282/1988, ergibt. Sofern die Landesgesetzgebung von der Möglichkeit der Erhöhung des Kostenbeitrages gemäß Abs. 2 insoweit Gebrauch macht, dass dadurch für das Jahr 2005 die Summe aller Beiträge nach Abs. 1 bis 6 unter Berücksichtigung der Valorisierung zehn Euro übersteigen würde, ist diese erstmals für das Jahr 2006 vorzunehmen.
 (5) Zusätzlich zum Kostenbeitrag gemäß Abs. 1 und zum Beitrag gemäß Abs. 3 ist von sozialversicherten Pfleglingen der allgemeinen Gebührenklasse und von Pfleglingen der Sonderklasse ein Beitrag von 0,73 Euro einzuheben. Dieser Beitrag darf pro Pflegling für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden. Von der Beitragspflicht sind jedenfalls Personen, für die – abgesehen von der Sonderklassegebühr gemäß § 27 Abs. 4 Z 1 – bereits ein Kostenbeitrag nach anderen bundesgesetzlichen Regelungen geleistet wird, die Anstaltspflege im Fall der Mutterschaft, im Krankheitsfall im Zusammenhang mit der Mutterschaft oder als Folge der Niederkunft in Anspruch nehmen, die Anstaltspflege im Zusammenhang mit einer Organspende in Anspruch nehmen, sowie jene Personen ausgenommen, für die eine besondere soziale Schutzbedürftigkeit gegeben ist, wobei die Familien-, Einkommens- und Vermögensverhältnisse sowie die Art und Dauer der Erkrankung zu berücksichtigen sind. Im Falle einer Transferierung ist der Kostenbeitrag für den Tag der Transferierung nur von jener Krankenanstalt einzuheben, in welche der Pflegling transferiert wird.
 (6) Der Beitrag gemäß Abs. 5 wird von den Trägern der Krankenanstalten eingehoben und zur Entschädigung nach Schäden, die durch die Behandlung in diesen Krankenanstalten entstanden sind und bei denen eine Haftung des Rechtsträgers nicht eindeutig gegeben ist, zur Verfügung gestellt. Die Landesgesetzgebung hat eine Entschädigung auch für Fälle vorzusehen, bei denen eine Haftung des Rechtsträgers nicht gegeben ist, wenn es sich um eine seltene, schwerwiegende Komplikation handelt, die zu einer erheblichen Schädigung geführt hat.
+(7) Die Kostenbeiträge gemäß Abs. 1, 3 und 5 sind für Personen, die das 18. Lebensjahr noch nicht vollendet haben, nicht einzuheben.
 
 ## § 27b
 <!-- {"label":"§ 27b","id":"NOR40150353","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
@@ -1303,11 +1296,15 @@ Selbständige Ambulatorien haben diese Form der Überprüfung unter Vorlage des 
 (4) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu § 2 Abs. 1 Z 6, § 2 Abs. 2 lit. f, § 2 Abs. 4, § 2a Abs. 2, § 2a Abs. 5 Z 1, § 2b Abs. 2 Z 1, § 3 Abs. 1 und 6, § 3a Abs. 1, 5 und 8, § 3b Abs. 2, § 3c, § 4 Abs. 2, § 5b Abs. 4, § 6 Abs. 1 lit. i und Abs. 4, § 6a Abs. 2, § 7 Abs. 4a, § 7b Abs. 2, § 8 Abs. 1 Z 2 und Z 8, § 8c Abs. 8, § 8g samt Überschrift, § 10 Abs. 1 Z 3, § 10a Abs. 4, § 19a Abs. 3 Z 4, § 26 Abs. 1 Z 5 sowie zum Hauptstück G in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2016 innerhalb von sechs Monaten zu erlassen.
 
 ## § 65b
-<!-- {"label":"§ 65b","id":"NOR40150361","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
+<!-- {"label":"§ 65b","id":"NOR40190604","since":"2017-01-18","amended_by":"BGBl. I Nr. 26/2017"} -->
 
 § 65b. (1) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu den Änderungen in § 3 Abs. 2a, § 3a Abs. 4, § 5a Abs. 1 Z 2, § 5b Abs. 6, § 10a Abs. 1, § 19a Abs. 3 und § 27b Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 innerhalb von sechs Monaten zu erlassen.
 (2) Die §§ 56a, 59, 59a, 59c, 59e, 59g und 59j in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 treten mit 1. Jänner 2013 in Kraft.
 (3) Das Vermögen der mit dem Bundesgesetz zur Anpassung von Rechtsvorschriften an die Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens für die Jahre 2008 bis 2013, BGBl. I Nr. 101/2007, eingerichteten Bundesgesundheitsagentur geht mit allen Rechten und Verbindlichkeiten auf die aufgrund dieses Gesetzes einzurichtende Bundesgesundheitsagentur über.
+(4) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu den Änderungen in § 2a Abs. 1, Abs. 3 und Abs. 4, § 3 Abs. 2, Abs. 2b, Abs. 3a, § 3a Abs. 2 und Abs. 3a, § 10a Abs. 1, § 18 Abs. 2 und § 27a Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2017 innerhalb von sechs Monaten zu erlassen. Die Landesgesetzgebung hat die Ausführungsbestimmungen zu den Änderungen in § 27a rückwirkend mit 1. Jänner 2017 in Kraft zu setzen.
+(5) (Grundsatzbestimmung) Die Landesgesetzgebung hat vorzusehen, dass die vor dem 1. Jänner 2017 bestehenden Standardkrankenanstalten der Basisversorgung gemäß § 2a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2016 bis 1. Jänner 2020 in Standardkrankenanstalten gemäß § 2a Abs. 1 lit. a umzuwandeln sind.
+(6) Die §§ 56a, 57 Abs. 1 und 2, 59, 59a, 59d, 59e, 59g bis 59k und 67 Abs. 2 Z 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2017 treten mit 1. Jänner 2017 in Kraft.
+(7) Das Vermögen der mit Bundesgesetz BGBl. I Nr. 81/2013 eingerichteten Bundesgesundheitsagentur geht mit allen Rechten und Verbindlichkeiten auf die aufgrund dieses Gesetzes einzurichtende Bundesgesundheitsagentur über.
 
 ## § 65c
 <!-- {"label":"§ 65c","id":"NOR40161736","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
