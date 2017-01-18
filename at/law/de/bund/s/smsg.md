@@ -35,7 +35,7 @@ language_status: "official"
 (4) Bei der Erfüllung dieser Aufgaben hat sich das Bundesamt für Soziales und Behindertenwesen nach Maßgabe der Bestimmungen der §§ 4 und 5 der Landesstellen zu bedienen.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40190446","since":"2017-01-01","amended_by":"BGBl. I Nr. 18/2017"} -->
+<!-- {"label":"§ 2a","id":"NOR40190448","since":"2017-01-18","amended_by":"BGBl. I Nr. 18/2017"} -->
 
 **Kontaktdatenbank (KDB)**
 § 2a. (1) Das Bundesamt für Soziales und Behindertenwesen hat zur Erfüllung der ihm gesetzlich übertragenen Aufgaben eine Kontaktdatenbank zu führen. Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, die in der Kontaktdatenbank gespeicherten, personenbezogenen Daten zur Erfüllung dieser Aufgabe zu verwenden.
@@ -138,7 +138,7 @@ language_status: "official"
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40163675","since":"2014-08-12","amended_by":"BGBl. I Nr. 66/2014"} -->
+<!-- {"label":"§ 10","id":"NOR40190447","since":"2017-01-18","amended_by":"BGBl. I Nr. 18/2017"} -->
 
 **In-Kraft-Treten**
 § 10. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2003 in Kraft.
@@ -148,6 +148,7 @@ language_status: "official"
 (5) (Verfassungsbestimmung) § 1a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2012 tritt mit 1. Jänner 2014 in Kraft.
 (6) Der Kurztitel und die Abkürzung sowie die §§ 1 Abs. 1, 8 Abs. 3 und 9 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013 treten zu dem Zeitpunkt in Kraft, in dem der Bundesminister für Arbeit, Soziales und Konsumentenschutz durch Verordnung (Anm.: vgl. BGBl. II Nr. 59/2014) feststellt, dass die notwendigen organisatorischen und technischen Voraussetzungen für die Vollziehung dieser Bestimmungen gegeben sind.
 (7) § 2a in der Fassung des Bundesgesetzes, BGBl. I Nr. 66/2014, tritt mit Ablauf des Tages seiner Kundmachung in Kraft.
+(8) § 2a Abs. 3 in der Fassung des Bundesgesetzes, BGBl. I Nr. 18/2017 tritt mit 1. Jänner 2017 in Kraft.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40035698","since":"2003-01-01"} -->
