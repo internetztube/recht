@@ -558,6 +558,14 @@ Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bes
 
 § 17j. § 113h des Kriegsopferversorgungsgesetzes 1957 ist sinngemäß anzuwenden.
 
+## § 17k
+<!-- {"label":"§ 17k","id":"NOR40189099","since":"2017-01-18","amended_by":"BGBl. I Nr. 16/2017"} -->
+
+**Einmalzahlung**
+§ 17k. (1) Versorgungsberechtigten mit gewöhnlichem Aufenthalt im Inland, die im Dezember 2016 Anspruch auf eine ungekürzte einkommensabhängige Rente nach diesem Bundesgesetz haben, gebührt eine Einmalzahlung in Höhe von 100,00 Euro.
+(2) Die Einmalzahlung ist im 1. Quartal 2017 auszuzahlen.
+(3) Die Einmalzahlung gilt nicht als Einkommen im Sinne der Sozialentschädigungsgesetze. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40136932","since":"2012-04-01"} -->
 
