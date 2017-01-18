@@ -340,8 +340,16 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 
 § 15i. § 113h des Kriegsopferversorgungsgesetzes 1957 ist sinngemäß anzuwenden.
 
+## § 15j
+<!-- {"label":"§ 15j","id":"NOR40189101","since":"2017-01-18","amended_by":"BGBl. I Nr. 16/2017"} -->
+
+**Einmalzahlung**
+§ 15j. (1) Personen mit gewöhnlichem Aufenthalt im Inland, die im Dezember 2016 Anspruch auf eine ungekürzte einkommensabhängige Leistung gemäß § 3a haben, gebührt eine Einmalzahlung in Höhe von 100,00 Euro.
+(2) Die Einmalzahlung ist im 1. Quartal 2017 auszuzahlen.
+(3) Die Einmalzahlung gilt nicht als Einkommen im Sinne der Sozialentschädigungsgesetze. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten.
+
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40170138","since":"2015-05-21","amended_by":"BGBl. I Nr. 57/2015"} -->
+<!-- {"label":"§ 16","id":"NOR40190442","since":"2017-01-18","amended_by":"BGBl. I Nr. 18/2017"} -->
 
 **Inkrafttreten**
 § 16. Dieses Bundesgesetz tritt am 1. September 1972 in Kraft.
