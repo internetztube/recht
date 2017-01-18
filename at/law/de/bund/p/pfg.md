@@ -120,7 +120,7 @@ Multiprofessionelle Teams können eingesetzt werden.
 (3) Ab dem Berichtsjahr 2018 haben die Länder jedes zweite Jahr in dem gemäß Art. 12 der Vereinbarung zwischen dem Bund und den Ländern gemäß Art. 15a B-VG über gemeinsame Maßnahmen des Bundes und der Länder für pflegebedürftige Personen zu erstellenden Jahresbericht des Arbeitskreises für Pflegevorsorge über die Ergebnisse der in Abs. 2 genannten Planungen, erstmalig im Österreichischen Pflegevorsorgebericht 2018, entsprechend den Vorgaben der Anlage 2 zu berichten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40188862","since":"2017-01-01","amended_by":"BGBl. I Nr. 22/2017"} -->
+<!-- {"label":"§ 5","id":"NOR40190508","since":"2017-01-18","amended_by":"BGBl. I Nr. 22/2017"} -->
 
 **Pflegedienstleistungsdatenbank und -statistiken**
 § 5. (1) Die Bundesanstalt Statistik Österreich hat im Auftrag des Bundesministeriums für Arbeit, Soziales und Konsumentenschutz eine Pflegedienstleistungsdatenbank zum Zweck der Erstellung von Pflegedienstleistungsstatistiken und von weiterführenden statistischen Auswertungen einzurichten und ab 1. Juli 2012 zu führen. Die Erstellung der Pflegedienstleistungsstatistiken erfolgt durch die Bundesanstalt Statistik Österreich nach den Bestimmungen des Bundesstatistikgesetzes 2000, BGBl. I Nr. 163/1999. Die Pflegedienstleistungsstatistiken sind in Form von Vergleichsstatistiken den jährlichen Abrechnungen gemäß § 7 zu Grunde zu legen.
@@ -180,6 +180,13 @@ sind die Zweckzuschussanteile für das Jahr 2021 unverzüglich an den Bund zurü
 **Vollziehung**
 § 10. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister/die Bundesministerin für Arbeit, Soziales und Konsumentenschutz, in Hinblick auf § 1 Abs. 1, § 5 Abs. 4 und § 6 Abs. 3 im Einvernehmen mit dem Bundesminister/der Bundesministerin für Finanzen, betraut.
 (2) Mit der Vollziehung des § 1a dieses Bundesgesetzes ist der Bundesminister/die Bundesministerin für Finanzen betraut.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40188867","since":"2017-01-18","amended_by":"BGBl. I Nr. 22/2017"} -->
+
+**Inkrafttreten**
+§ 11. (1) Der Titel sowie die §§ 2 Abs. 2 erster Satz, 2a, 3 Abs. 1 bis 4, 4 erster Satz, 5 Abs. 1 letzter Satz, 6 Abs. 3 letzter Satz und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 173/2013 treten rückwirkend mit 30. Juli 2011 in Kraft.
+„(2) Der Titel sowie § 1 Abs. 1 zweiter und dritter Satz und Abs. 2 Z 1, § 1a samt Überschrift, § 2 samt Überschrift, § 2a samt Überschrift, § 3 Abs. 1 Z 6 und 7, Abs. 3 und Abs. 11, § 3a samt Überschrift, § 4 samt Überschrift, § 5 Abs. 1 zweiter Satz, Abs. 4 erster Satz und Abs. 6 erster Satz, § 6 Abs. 3, § 7 Abs. 1 bis 3 und Abs. 5 bis 7, § 9 samt Überschrift, § 10 samt Überschrift sowie die Anlagen 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2017 treten mit 1. Jänner 2017 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40191415","since":"2017-01-01","amended_by":"BGBl. I Nr. 22/2017"} -->
