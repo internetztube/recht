@@ -870,7 +870,7 @@ voraus.
 - 1. der Aufrechterhaltung einer qualitativ hochwertigen, ausgewogenen und allgemein zugänglichen ambulanten Gesundheitsversorgung und
 - 2. des finanziellen Gleichgewichts des Systems der sozialen Sicherheit
 diese als Gruppenpraxis zur Leistungserbringung im Rahmen der ambulanten öffentlichen Gesundheitsversorgung bei Vorliegen der Voraussetzungen des Abs. 2 mit Bescheid zuzulassen. Dabei ist im Rahmen des Antrags durch Auflagen der Versorgungsauftrag der Gruppenpraxis hinsichtlich des Leistungsangebots (Leistungsvolumen einschließlich Personalausstattung, Leistungsspektrum und Öffnungszeiten unter Berücksichtigung von Tagesrand- und Nachtzeiten, Sams-, Sonn- und Feiertagen sowie erforderlichenfalls Bereitschaftszeiten) zu bestimmen.
-(2) Eine Gesellschaft oder Vorgesellschaft ist als Gruppenpraxis zuzulassen, wenn unter Berücksichtigung der Ergebnisse der Planungen des jeweiligen RSG hinsichtlich
+(2) Eine Gesellschaft oder Vorgesellschaft ist als Gruppenpraxis zuzulassen, wenn unter Berücksichtigung der Ergebnisse der Planungen des jeweiligen RSG, insbesondere allfälliger rechtsverbindlich festgelegter Teile, hinsichtlich
 - 1. der örtlichen Verhältnisse (regionale rurale oder urbane Bevölkerungsstruktur und Besiedlungsdichte) und der für die ambulante öffentliche Gesundheitsversorgung bedeutsamen Verkehrsverbindungen,
 - 2. des Inanspruchnahmeverhaltens und der Auslastung von bestehenden Leistungsanbietern, die sozialversicherungsrechtlich erstattungsfähige Leistungen erbringen, durch Patienten,
 - 3. der durchschnittlichen Belastung bestehender Leistungsanbieter gemäß Z 2 sowie
