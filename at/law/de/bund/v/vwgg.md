@@ -769,7 +769,7 @@ fassen.
 § 78. Mit der Vollziehung des § 24a ist, soweit darin nicht anderes bestimmt ist, der Bundesminister für Finanzen betraut, mit der Vollziehung der sonstigen Bestimmungen dieses Bundesgesetzes, soweit in den §§ 49 und 54 bis 56 nicht anderes bestimmt ist, die Bundesregierung.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40182084","since":"2016-07-09","amended_by":"BGBl. I Nr. 50/2016"} -->
+<!-- {"label":"§ 79","id":"NOR40189084","since":"2017-01-18","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 **Inkrafttreten**
 § 79. (1) § 24 Abs. 1 und Abs. 2 bis 4, § 34 Abs. 2 und 4, § 36 Abs. 2 dritter Satz, § 39 Abs. 2 Z 6, § 43 Abs. 8 sowie die Absatzbezeichnung des Abs. 9, § 48 Abs. 1 Z 1, § 49 Abs. 1, die Änderung in § 55 Abs. 1, § 55 Abs. 4, die Absatzänderung in § 58 und § 58 Abs. 2 und § 72 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 treten mit 1. September 1997 in Kraft. § 33a samt Überschrift in der Fassung des genannten Bundesgesetzes tritt mit 1. Jänner 1998 in Kraft.
@@ -796,6 +796,7 @@ Soweit durch das Verwaltungsgerichtsbarkeits-Übergangsgesetz – VwGbk-ÜG, BGB
 - 2. § 80 (§ 78 neu) mit 1. Jänner 2014;
 - 3. die sonstigen Bestimmungen mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes.
 (13) § 74 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 tritt mit 1. Juli 2016 in Kraft.
+(14) § 9a samt Überschrift, § 15 Abs. 4, § 25a Abs. 4a, § 26 Abs. 2, § 28 Abs. 4 letzter Satz, § 61 Abs. 1a, § 72 Abs. 1 zweiter Satz, § 74 Abs. 2 und § 76 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2017 treten mit 1. Jänner 2017 in Kraft.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40148113","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
