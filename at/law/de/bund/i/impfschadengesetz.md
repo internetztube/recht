@@ -143,6 +143,14 @@ zu leisten.
 
 § 8h. § 113h des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152/1957, ist sinngemäß anzuwenden.
 
+## § 8i
+<!-- {"label":"§ 8i","id":"NOR40189100","since":"2017-01-18","amended_by":"BGBl. I Nr. 16/2017"} -->
+
+**Einmalzahlung**
+§ 8i. (1) Versorgungsberechtigten mit gewöhnlichem Aufenthalt im Inland, die im Dezember 2016 Anspruch auf eine ungekürzte einkommensabhängigen Rente oder auf einen solchen Erhöhungsbetrag nach diesem Bundesgesetz haben, gebührt eine Einmalzahlung in Höhe von 100,00 Euro.
+(2) Die Einmalzahlung ist im 1. Quartal 2017 auszuzahlen.
+(3) Die Einmalzahlung gilt nicht als Einkommen im Sinne der Sozialentschädigungsgesetze. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40149328","since":"2013-04-18","amended_by":"BGBl. I Nr. 71/2013"} -->
 
