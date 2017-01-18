@@ -421,7 +421,7 @@ Darüber hinaus kann der Bundesminister für Gesundheit hinsichtlich der praktis
 (3) Die Österreichische Ärztekammer hat eine Verordnung über die Ausgestaltung und Form einschließlich der Einführung von Ausbildungsbüchern als integrative Bestandteile der Rasterzeugnisse sowie über die Ausgestaltung der Prüfungszertifikate zu erlassen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40179657","since":"2016-02-27","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 27","id":"NOR40190738","since":"2017-01-18","amended_by":"BGBl. I Nr. 25/2017"} -->
 
 **Ärzteliste und Eintragungsverfahren**
 § 27. (1) Die Österreichische Ärztekammer hat in Zusammenarbeit mit den Ärztekammern in den Bundesländern die Anmeldungen für die Ausübung des ärztlichen Berufes entgegenzunehmen und eine Liste der zur Berufsausübung berechtigten Ärzte und Gruppenpraxen (Ärzteliste) jedenfalls mit folgenden Daten zu führen:
@@ -442,8 +442,8 @@ Darüber hinaus kann der Bundesminister für Gesundheit hinsichtlich der praktis
 - 15. Hinweise auf Einstellung, Verzicht, Wiederaufnahme, Untersagung und Erlöschen der Berufsausübung,
 - 16. Hinweise auf Eröffnung, Erweiterung und Schließung von Ordinationen, Ordinations- und Apparategemeinschaften sowie Hinweise auf Beginn und Ende der Beteiligung an einer solchen sowie
 - 17. Hinweise auf Eröffnung, Erweiterung und Schließung von Gruppenpraxen sowie Beginn und Ende der Beteiligung an einer solchen.
-Die Liste ist hinsichtlich der Daten gemäß Z 1, 2, 5 und 8 bis 13 öffentlich, wobei in Ärzteverzeichnissen und bei Auskünften aus der Ärzteliste von den Ärzten bekannt gegebene medizinische Tätigkeitsbereiche sowie über die Ordinationstelefonnummer hinausgehende Kommunikationseinrichtungen ebenfalls veröffentlicht werden dürfen. Die Einsichtnahme in den öffentlichen Teil der Ärzteliste sowie die Anfertigung von Abschriften ist jedermann gestattet; für Kopien ist ein von der Österreichischen Ärztekammer festzusetzender Kostenersatz zu leisten.
-(2) Personen, die den ärztlichen Beruf als Arzt für Allgemeinmedizin, Facharzt oder Turnusarzt auszuüben beabsichtigen, haben sich vor Aufnahme ihrer ärztlichen Tätigkeit bei der Österreichischen Ärztekammer im Wege der Ärztekammern in den Bundesländern zur Eintragung in die Ärzteliste anzumelden und die erforderlichen Unterlagen (Personal- und Ausbildungsnachweise sowie sonstige Urkunden) zum Nachweis der entsprechenden allgemeinen und besonderen Erfordernisse für die selbständige oder unselbständige Ausübung des ärztlichen Berufes gemäß § 4 vorzulegen. Erforderlichenfalls haben diese Personen auf Verlangen der Österreichischen Ärztekammer den Ausbildungsnachweisen eine Bescheinigung der zuständigen Behörde des Herkunftsstaates, aus der hervorgeht, dass die vorgelegten Ausbildungsnachweise den in der Richtlinie 2005/36/EG vorgeschriebenen Nachweisen entsprechen, sowie eine Bescheinigung des Herkunftsstaats, dass die Berufsausübung nicht vorübergehend oder endgültig untersagt wurde, vorzulegen. Für Verfahren zur Anerkennung von EWR-Berufsqualifikationen ist § 28 anzuwenden. Die für die Eintragung in die Ärzteliste erforderlichen Unterlagen sind im Original oder in beglaubigter Abschrift und fremdsprachige Urkunden erforderlichenfalls in beglaubigter Übersetzung vorzulegen. Im Übrigen ist die Anmeldung zur Eintragung in die Ärzteliste in deutscher Sprache einzubringen. Vor Aufnahme einer unselbständigen Ausübung des ärztlichen Berufes ist vom Dienstgeber auf dieses Erfordernis hinzuweisen.
+Die Liste ist hinsichtlich der Daten gemäß Z 1, 2, 5, 7 bis 13, 15 (§§ 62 und 138) und 16 (§ 56) öffentlich, wobei in Ärzteverzeichnissen und bei Auskünften aus der Ärzteliste von den Ärzten bekannt gegebene medizinische Tätigkeitsbereiche sowie über die Ordinationstelefonnummer hinausgehende Kommunikationseinrichtungen ebenfalls veröffentlicht werden dürfen. Die Einsichtnahme in den öffentlichen Teil der Ärzteliste sowie die Anfertigung von Abschriften ist jedermann gestattet; für Kopien ist ein von der Österreichischen Ärztekammer festzusetzender Kostenersatz zu leisten.
+(2) Personen, die den ärztlichen Beruf als Arzt für Allgemeinmedizin, Facharzt oder Turnusarzt auszuüben beabsichtigen, haben sich vor Aufnahme ihrer ärztlichen Tätigkeit bei der Österreichischen Ärztekammer im Wege der Ärztekammern in den Bundesländern zur Eintragung in die Ärzteliste anzumelden und im Rahmen ihrer Mitwirkungspflicht alle erforderlichen Unterlagen (Personal- und Ausbildungsnachweise sowie sonstige Urkunden) zum Nachweis der entsprechenden allgemeinen und besonderen Erfordernisse für die selbständige oder unselbständige Ausübung des ärztlichen Berufes gemäß § 4 vorzulegen. Erforderlichenfalls haben diese Personen auf Verlangen der Österreichischen Ärztekammer den Ausbildungsnachweisen eine Bescheinigung der zuständigen Behörde des Herkunftsstaates, aus der hervorgeht, dass die vorgelegten Ausbildungsnachweise den in der Richtlinie 2005/36/EG vorgeschriebenen Nachweisen entsprechen, sowie eine Bescheinigung des Herkunftsstaats, dass die Berufsausübung nicht vorübergehend oder endgültig untersagt wurde, vorzulegen. Für Verfahren zur Anerkennung von EWR-Berufsqualifikationen ist § 28 anzuwenden. Die für die Eintragung in die Ärzteliste erforderlichen Unterlagen sind im Original oder in beglaubigter Abschrift und fremdsprachige Urkunden erforderlichenfalls in beglaubigter Übersetzung vorzulegen. Im Übrigen ist die Anmeldung zur Eintragung in die Ärzteliste in deutscher Sprache einzubringen. Vor Aufnahme einer unselbständigen Ausübung des ärztlichen Berufes ist vom Dienstgeber auf dieses Erfordernis hinzuweisen.
 (3) Eintragungswerber gemäß Abs. 2, die die Ausübung des ärztlichen Berufes im Rahmen eines Dienstverhältnisses anstreben und unter die Bestimmungen des Ausländerbeschäftigungsgesetzes (AuslBG), BGBl. Nr. 218/1975, fallen, haben bei der Anmeldung gemäß Abs. 2 zusätzlich die Erfüllung der ausländerbeschäftigungsrechtlichen Voraussetzungen für eine Beschäftigung in Österreich nachzuweisen. Diese gelten als Erfordernisse für die Ausübung des ärztlichen Berufes.
 (4) Der Nachweis der gesundheitlichen Eignung ist vom Eintragungswerber durch ein ärztliches Zeugnis zu erbringen, aus dem hervorgeht, dass er an keinen gesundheitlichen Beeinträchtigungen leidet, die die Erfüllung der Berufspflichten nicht erwarten lassen. Das ärztliche Zeugnis darf zum Zeitpunkt der Anmeldung zur Eintragung nicht älter als drei Monate sein.
 (5) Der Nachweis der Vertrauenswürdigkeit ist vom Eintragungswerber durch
@@ -519,7 +519,7 @@ ab Einlangen der vollständigen erforderlichen Dokumente beim einheitlichen Ansp
 (6) Der Bundesminister für Gesundheit oder die Österreichische Ärztekammer haben im Rahmen der Anwendung der Richtlinie 2005/36/EG mit den zuständigen Behörden der anderen Mitgliedstaaten der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft zusammenzuarbeiten, Amtshilfe zu leisten und die erforderlichen Auskünfte unter Sicherstellung der Vertraulichkeit der ausgetauschten Informationen, insbesondere im Wege des Binnenmarktinformationssystems (IMI) im Sinne der IMI-Verordnung, einzuholen und zu erteilen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40106860","since":"2009-07-16","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 31","id":"NOR40190739","since":"2017-01-18","amended_by":"BGBl. I Nr. 25/2017"} -->
 
 **Selbständige Berufsausübung**
 § 31. (1) Ärzte, die die Erfordernisse für die Ausübung des ärztlichen Berufes als Arzt für Allgemeinmedizin oder als approbierter Arzt erfüllt haben, sind zur selbständigen Ausübung einer allgemeinärztlichen Berufstätigkeit als Arzt für Allgemeinmedizin oder als approbierter Arzt berechtigt, gleichgültig, ob diese Berufstätigkeit freiberuflich oder im Rahmen eines Dienstverhältnisses ausgeübt wird.
@@ -527,8 +527,9 @@ ab Einlangen der vollständigen erforderlichen Dokumente beim einheitlichen Ansp
 (3) Fachärzte haben ihre fachärztliche Berufstätigkeit auf ihr Sonderfach zu beschränken. Dies gilt nicht für
 - 1. Tätigkeiten als Arbeitsmediziner im Sinne des ArbeitnehmerInnenschutzgesetzes,
 - 2. Fachärzte, die unter den Voraussetzungen des § 40 in organisierten Notarztdiensten (Notarztwagen bzw. Notarzthubschrauber) fächerüberschreitend tätig werden,
-- 3. Fachärzte für Anästhesiologie und Intensivmedizin, Chirurgie, Innere Medizin und Unfallchirurgie, sofern diese auf Grund krankenanstaltenrechtlicher Organisationsvorschriften im Rahmen sofortiger notfallmedizinischer Versorgung tätig werden und eine Fortbildung gemäß § 40 absolviert haben sowie für
-- 4. Fachärzte in Ausbildung in einem Additivfach, sofern diese Ausbildung an einer für ein anderes Sonderfach anerkannten Ausbildungsstätte erfolgt, diese Ausbildungsstätte aber auch als Ausbildungsstätte für das angestrebte Additivfach anerkannt ist.
+- 3. Fachärzte für Anästhesiologie und Intensivmedizin, Chirurgie, Innere Medizin und Unfallchirurgie, sofern diese auf Grund krankenanstaltenrechtlicher Organisationsvorschriften im Rahmen sofortiger notfallmedizinischer Versorgung tätig werden und eine Fortbildung gemäß § 40 absolviert haben,
+- 4. Fachärzte in Ausbildung in einem Additivfach, sofern diese Ausbildung an einer für ein anderes Sonderfach anerkannten Ausbildungsstätte erfolgt, diese Ausbildungsstätte aber auch als Ausbildungsstätte für das angestrebte Additivfach anerkannt ist sowie für
+- 5. Fachärztinnen/Fachärzte klinischer Sonderfächer im Hinblick auf notwendige Impfungen im Kontext epidemiologischer Situationen, insbesondere bei einer Pandemie.
 (Anm.: Abs. 4 und 5 aufgehoben durch BGBl. I Nr. 156/2005)
 
 ## § 34
@@ -713,10 +714,10 @@ aufgenommen werden.
 § 46. Der zur selbständigen Ausübung des Berufes berechtigte Arzt (§ 31), der seinen Beruf in einem Anstellungsverhältnis auszuüben beabsichtigt, hat anläßlich der Anmeldung bei der Österreichischen Ärztekammer (§ 27) seinen Dienstort bekanntzugeben.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40106878","since":"2009-07-16","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 47","id":"NOR40190741","since":"2017-01-18","amended_by":"BGBl. I Nr. 25/2017"} -->
 
 **Wohnsitzarzt**
-§ 47. (1) Zur selbstständigen Berufsausübung berechtigte Ärzte, die ausschließlich solche regelmäßig wiederkehrende ärztliche Tätigkeiten auszuüben beabsichtigen, die weder eine Ordinationsstätte (§ 45 Abs. 2) erfordern noch in einem Anstellungsverhältnis (§ 46) ausgeübt werden, haben der Österreichischen Ärztekammer zusätzlich zu diesen Tätigkeiten den Wohnsitz, sollte ein solcher im Bundesgebiet nicht gegeben sein, den Ort dieser Tätigkeiten, unverzüglich bekannt zu geben. Dieser Ort entspricht der Wohnadresse gemäß § 27 Abs. 1 sowie dem Wohnsitz gemäß §§ 27 Abs. 10, 29 Abs. 2, 63, 68 Abs. 4 Z 1 und 145 Abs. 1 Z 3.
+§ 47. (1) Zur selbständigen Berufsausübung berechtigte Ärztinnen/Ärzte, die ausschließlich solche ärztliche Tätigkeiten auszuüben beabsichtigen, die weder eine Ordinationsstätte (§ 45 Abs. 2) erfordern noch in einem Angestelltenverhältnis (§ 46) ausgeübt werden, wie insbesondere Erstellung von Aktengutachten, Vertretungen in Ordinationsstätten, arbeitsmedizinische und schulärztliche Tätigkeiten, Teilnahme an ärztlichen Notdiensten oder organisierten Notarztdiensten, haben der Österreichischen Ärztekammer den Wohnsitz, sollte ein solcher im Bundesgebiet nicht gegeben sein, den Ort der Tätigkeiten, unverzüglich bekannt zu geben. Dieser Ort entspricht der Wohnadresse gemäß § 27 Abs. 1 sowie dem Wohnsitz gemäß §§ 27 Abs. 10, 29 Abs. 2, 63, 68 Abs. 4 Z 1 und 145 Abs. 1 Z 3.
 (2) Werden die im Abs. 1 genannten Tätigkeiten jedoch von einem niedergelassenen oder angestellten Arzt ausgeübt, ist dieser als niedergelassener oder angestellter Arzt in die Ärzteliste einzutragen.
 (3) Vor der Eintragung in die Ärzteliste (§ 27) hat die Österreichische Ärztekammer zu prüfen, ob die Voraussetzungen der Abs. 1 oder 2 gegeben sind.
 
@@ -727,11 +728,11 @@ aufgenommen werden.
 § 48. Der Arzt darf die Erste Hilfe im Falle drohender Lebensgefahr nicht verweigern.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40165461","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
+<!-- {"label":"§ 49","id":"NOR40190742","since":"2017-01-18","amended_by":"BGBl. I Nr. 25/2017"} -->
 
 **Behandlung der Kranken und Betreuung der Gesunden**
 § 49. (1) Ein Arzt ist verpflichtet, jeden von ihm in ärztliche Beratung oder Behandlung übernommenen Gesunden und Kranken ohne Unterschied der Person gewissenhaft zu betreuen. Er hat sich laufend im Rahmen anerkannter Fortbildungsprogramme der Ärztekammern in den Bundesländern oder der Österreichischen Ärztekammer oder im Rahmen anerkannter ausländischer Fortbildungsprogramme fortzubilden und nach Maßgabe der ärztlichen Wissenschaft und Erfahrung sowie unter Einhaltung der bestehenden Vorschriften und der fachspezifischen Qualitätsstandards, insbesondere aufgrund des Gesundheitsqualitätsgesetzes (GQG), BGBl. I Nr. 179/2004, das Wohl der Kranken und den Schutz der Gesunden zu wahren.
-(2) Der Arzt hat seinen Beruf persönlich und unmittelbar, allenfalls in Zusammenarbeit mit anderen Ärzten auszuüben. Zur Mithilfe kann er sich jedoch Hilfspersonen bedienen, wenn diese nach seinen genauen Anordnungen und unter seiner ständigen Aufsicht handeln.
+(2) Die Ärztin/Der Arzt hat ihren/seinen Beruf persönlich und unmittelbar, erforderlichenfalls in Zusammenarbeit mit anderen Ärztinnen/Ärzten und Vertreterinnen/Vertretern einer anderen Wissenschaft oder eines anderen Berufes, auszuüben. Zur Mithilfe kann sie/er sich jedoch Hilfspersonen bedienen, wenn diese nach ihren/seinen genauen Anordnungen und unter ihrer/seiner ständigen Aufsicht handeln.
 (2a) Ärzte und Gruppenpraxen haben regelmäßig eine umfassende Evaluierung der Qualität durchzuführen und die jeweiligen Ergebnisse der Österreichischen Gesellschaft für Qualitätssicherung Qualitätsmanagement in der Medizin GmbH nach Maßgabe der technischen Ausstattung im Wege der elektronischen Datenfernübertragung zu übermitteln.
 (2b) Ergibt die Evaluierung oder Kontrolle eine unmittelbare Gefährdung der Gesundheit oder unterbleibt aus Gründen, die der Arzt oder die Gruppenpraxis zu vertreten hat, die Evaluierung gemäß Abs. 2a, so stellt dies als schwerwiegende Berufspflichtverletzung auch einen Kündigungsgrund im Sinne des § 343 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, dar, sofern die fachspezifischen Qualitätsstandards im Hinblick auf die Prozess- oder Strukturqualität betroffen sind.
 (2c) Ärzte, die zur selbstständigen Berufsausübung berechtigt sind, haben ihre absolvierte Fortbildung zumindest alle drei Jahre gegenüber der Österreichischen Ärztekammer glaubhaft zu machen. Ärzte haben diese Meldungen spätestens bis zum Ablauf von drei Monaten nach dem jeweiligen Fortbildungszeitraum (Sammelzeitraum) zu erstatten. Die Österreichische Ärztekammer hat diese Meldungen zu überprüfen und auszuwerten sowie als Grundlage für die Berichterstattung gemäß § 117b Abs. 1 Z 21 lit. e heranzuziehen. Zur Aufgabenerfüllung kann sich die Österreichische Ärztekammer einer Tochtergesellschaft bedienen.
@@ -743,7 +744,7 @@ aufgenommen werden.
 - 3. Blutabnahme aus der Vene,
 - 4. die Vornahme intramuskulärer und subkutaner Injektionen und
 - 5. einzelne weitere ärztliche Tätigkeiten, sofern deren Beherrschung zum erfolgreichen Abschluss des Studiums der Medizin zwingend erforderlich ist und die in Ausbildung stehenden Studenten der Medizin nachweislich bereits über die zur gewissenhaften Durchführung erforderlichen Kenntnisse und Erfahrungen im Hinblick auf den Schwierigkeitsgrad dieser Tätigkeiten verfügen.
-(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 156/2005)
+(6) Die Abs. 4 und 5 finden sinngemäß auch Anwendung auf Personen, zu deren Antrag auf Nostrifizierung eines im Ausland abgeschlossenen Studiums der Humanmedizin ein Nostrifizierungsverfahren an einer österreichischen Medizinischen Universität oder österreichischen Universität, an der eine Medizinische Fakultät eingerichtet ist, anhängig ist.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12142688","since":"1998-11-11"} -->
@@ -862,7 +863,7 @@ voraus.
 (4) Wenn eine Gruppenpraxis gemäß Abs. 1 Z 2 lit. b sozialversicherungsrechtlich erstattungsfähige Leistungen erbringt, sind diesbezüglich geschlossene Behandlungsverträge hinsichtlich des Honorars nichtig, worüber der Patient vor Inanspruchnahme der Leistung nachweislich aufzuklären ist. Gleiches gilt, wenn eine Gruppenpraxis gemäß Abs. 1 Z 2 lit. a oder eine gemäß § 52c zugelassene Gruppenpraxis über das zugelassene Leistungsangebot hinaus sozialversicherungsrechtlich erstattungsfähige Leistungen erbringt.
 
 ## § 52c
-<!-- {"label":"§ 52c","id":"NOR40150175","since":"2014-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
+<!-- {"label":"§ 52c","id":"NOR40190515","since":"2017-01-18","amended_by":"BGBl. I Nr. 26/2017"} -->
 
 **Zulassungsverfahren für Gruppenpraxen im Rahmen der ambulanten öffentlichen Gesundheitsversorgung**
 § 52c. (1) Der Landeshauptmann hat auf Antrag einer Gesellschaft oder Vorgesellschaft, die die Gründung einer Gruppenpraxis gemäß § 52b beabsichtigt, unter Wahrung der Zielsetzung
@@ -3196,7 +3197,7 @@ in Lehrpraxen oder Lehrgruppenpraxen niedergelassener Ärzte sowie in Lehrambula
 § 237. § 3a Z 1, 2, 10 und 11, § 4 Abs. 3a, § 5 Z 3 lit. b, § 13b Z 3, § 27 Abs. 2, § 28, § 30, § 37 Abs. 3 Z 2, 4 und 5, § 37 Abs. 10a sowie § 117b Abs. 1 Z 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2016 treten mit 18. Jänner 2016 in Kraft.
 
 ## § 238
-<!-- {"label":"§ 238","id":"NOR40190765","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
+<!-- {"label":"§ 238","id":"NOR40190767","since":"2017-01-18","amended_by":"BGBl. I Nr. 25/2017"} -->
 
 **Schluss- und Inkrafttretensbestimmungen des Bundesgesetzes BGBl. I Nr. 25/2017**
 § 238. (1) Abweichend von § 118c Abs. 1 endet die Geltungsdauer der am 16.12.2011 gemäß § 117c Abs. 2 Z 8 in Verbindung mit § 118c beschlossenen Verordnung der Österreichischen Ärztekammer zur Qualitätssicherung der ärztlichen Versorgung durch niedergelassene Ärzte und Ärztinnen sowie Gruppenpraxen (Qualitätssicherungsverordnung 2012 – QS-VO 2012), zuletzt geändert durch die 1. Novelle der QS-VO 2012, Kundmachung der Österreichischen Ärztekammer Nr. 07/2012, am 31. Dezember 2017.
