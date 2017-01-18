@@ -1091,7 +1091,7 @@ Anm. 1: Gemäß § 105 Abs. 2 Bankwesengesetz, BGBl. Nr. 532/1993, treten bei Ve
 § 125. Die Geschäftsführer oder die Liquidatoren, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen unternehmensrechtlichen Vorschriften, zur Befolgung der §§ 30d, 30j Abs. 2 und 3, 91 Abs. 1 erster Satz und 93 Abs. 3 dieses Bundesgesetzes vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 24 Abs. 2 bis 5 FBG ist anzuwenden.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40181339","since":"2016-06-14","amended_by":"BGBl. I Nr. 43/2016"} -->
+<!-- {"label":"§ 127","id":"NOR40189225","since":"2017-01-18","amended_by":"BGBl. I Nr. 20/2017"} -->
 
 **§ 127.**
 (1) Mit dem Vollzuge dieses Gesetzes, das drei Monate nach seiner Kundmachung in Wirksamkeit tritt, und mit der Erlassung der zu dessen Durchführung erforderlichen Vorschriften sind Mein Justizminister und Meine Minister des Innern, der Finanzen, des Handels, der Eisenbahnen und des Ackerbaues beauftragt.
@@ -1114,6 +1114,7 @@ Anm. 1: Gemäß § 105 Abs. 2 Bankwesengesetz, BGBl. Nr. 532/1993, treten bei Ve
 (18) § 30a Abs. 2 und 3, § 30e Abs. 1, § 30j Abs. 5 und § 125 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015 treten mit 20. Juli 2015 in Kraft und sind erstmalig auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen. Auf Geschäftsjahre, die vor dem 1. Jänner 2016 begonnen haben, sind die Bestimmungen in der Fassung vor dem Bundesgesetzes BGBl. I Nr. 22/2015 weiterhin anzuwenden. § 125 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015 ist auf Verstöße gegen die in § 125 genannten Pflichten anzuwenden, die nach dem 19. Juli 2015 gesetzt werden oder fortdauern.
 (19) § 25 in der Fassung des Bundesgesetzes BGB. I Nr. 112/2015 (Anm.: richtig: BGBl. I Nr. 112/2015) tritt mit 1. Jänner 2016 in Kraft; § 122 tritt mit Ablauf des 31. Dezember 2015 außer Kraft.
 (20) § 29 Abs. 1 und § 30g Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 treten mit 17. Juni 2016 in Kraft; der zusätzliche Bericht (Z 2 erster Satz) ist erstmals über die Prüfung von Geschäftsjahren zu erstellen, die nach dem 16. Juni 2016 beginnen.
+(21) § 30k in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2017 tritt mit 6. Dezember 2016 in Kraft und ist erstmalig auf Unterlagen für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2016 beginnen.
 
 ## Art. 3 § 2
 <!-- {"label":"Art. 3 § 2","id":"NOR12160160","since":"1984-01-01"} -->
