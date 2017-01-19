@@ -710,7 +710,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (5) Die für das Land Wien bestehende Gebietskrankenkasse ist ausschließliche Trägerin der Krankenversicherung aller im § 3 Abs. 2 lit. f genannten Personen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40191857","since":"2017-01-01","amended_by":"BGBl. I Nr. 38/2017"} -->
+<!-- {"label":"§ 31","id":"NOR40191769","since":"2017-01-19","amended_by":"BGBl. I Nr. 38/2017"} -->
 
 **3. UNTERABSCHNITT.**
 **Hauptverband der österreichischen Sozialversicherungsträger**
@@ -2294,7 +2294,7 @@ Alle Daten sind vor der Übermittlung an die Bundesgesundheitsagentur, die Lande
 § 90. Trifft ein Pensionsanspruch aus eigener Pensionsversicherung, ausgenommen ein Anspruch auf Teilpension oder auf Alterspension (Knappschaftsalterspension), mit einem Anspruch auf Krankengeld zusammen, so ruht der Pensionsanspruch für die weitere Dauer des Krankengeldanspruches mit dem Betrag des Krankengeldes. Das Ruhen des Pensionsanspruches tritt auch dann ein, wenn während der Dauer der Verwirkung (§ 88 Abs. 1) oder Versagung (§ 142) des Krankengeldanspruches die Pension anfällt oder wieder auflebt.
 
 ## § 90a
-<!-- {"label":"§ 90a","id":"NOR40146952","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+<!-- {"label":"§ 90a","id":"NOR40190878","since":"2017-01-19","amended_by":"BGBl. I Nr. 30/2017"} -->
 
 **Zusammentreffen eines Anspruchs auf Versehrtenrente mit einem Anspruch auf Krankengeld oder Unterstützungsleistung bei lang andauernder Krankheit nach § 104a GSVG**
 § 90a. (1) Trifft der Bezug von Krankengeld oder einer Unterstützungsleistung bei lang andauernder Krankheit nach § 104a GSVG mit einem Anspruch auf Versehrtenrente aus der Unfallversicherung zusammen, so ruht, wenn die Arbeitsunfähigkeit Folge des Arbeitsunfalles oder der Berufskrankheit ist, die Versehrtenrente für die weitere Dauer des Bezuges von Krankengeld oder einer Unterstützungsleistung mit dem Betrag des Krankengeldes oder der Unterstützungsleistung; hiebei sind der Bezug von Versehrtengeld dem Anspruch auf Versehrtenrente und die Zeit, für die nach § 138 Abs. 1 Anspruch auf Krankengeld nicht besteht, sowie ein ruhender Anspruch auf Krankengeld oder Unterstützungsleistung dem Bezug des Krankengeldes oder der Unterstützungsleistung gleichzuhalten.
@@ -2843,7 +2843,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (3) Ist der Rentner (§ 8 Abs. 1 Z. 1) oder ein Angehöriger des Rentners (§ 123) in einer Versorgungsanstalt oder in einer Anstalt der Sozialhilfe, in der er im Rahmen seiner gesamten Betreuung ärztliche Hilfe und Heilmittel erhält, untergebracht, so besteht während der Dauer dieser Unterbringung für seine Person kein Anspruch auf diese Leistungen der Krankenversicherung.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40121010","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 125","id":"NOR40190885","since":"2017-01-19","amended_by":"BGBl. I Nr. 30/2017"} -->
 
 **Bemessungsgrundlage.**
 § 125. (1) Bemessungsgrundlage für das Krankengeld ist der für die Beitragsermittlung heranzuziehende und auf einen Kalendertag entfallende Arbeitsverdienst, der dem/der Versicherten in jenem Beitragszeitraum (§ 44 Abs. 2) gebührte, der dem Ende des vollen Entgeltanspruches voranging; bei freien Dienstnehmern/Dienstnehmerinnen ist die Bemessungsgrundlage aus dem Durchschnitt der drei letzten Beitragszeiträume zu bilden. Liegen solche Beitragszeiträume nicht vor, so ist der laufende Beitragszeitraum maßgebend. Lohn- und Gehaltserhöhungen auf Grund von Normen kollektiver Rechtsgestaltung sind zu berücksichtigen.
@@ -3401,7 +3401,7 @@ für 2019: 20,31 €)
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 13/1962)
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR40188783","since":"2017-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 162","id":"NOR40190870","since":"2017-01-19","amended_by":"BGBl. I Nr. 30/2017"} -->
 
 **Wochengeld.**
 § 162. (1) Weiblichen Versicherten gebührt für die letzten acht Wochen vor der voraussichtlichen Entbindung, für den Tag der Entbindung und für die ersten acht Wochen nach der Entbindung ein tägliches Wochengeld. Weibliche Versicherte nach Frühgeburten, Mehrlingsgeburten oder Kaiserschnittentbindungen erhalten das Wochengeld nach der Entbindung durch zwölf Wochen. Über die vorstehenden Fristen vor und nach der Entbindung hinaus gebührt das Wochengeld ferner für jenen Zeitraum, während dessen Dienstnehmerinnen und Bezieherinnen einer Leistung nach dem AlVG oder KBGG im Einzelfall bei Dienstnehmerinnen nach § 4 Abs. 2 auf Grund eines arbeitsinspektions- oder amtsärztlichen, bei Dienstnehmerinnen nach § 4 Abs. 4 auf Grund eines amtsärztlichen Zeugnisses nachgewiesen wird, dass das Leben oder die Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung oder Aufnahme einer Beschäftigung gefährdet wäre. Dienstnehmerinnen nach § 4 Abs. 2 und 4 haben weiters für den Zeitraum eines Beschäftigungsverbotes für werdende Mütter nach § 13a Abs. 5 Tabakgesetz Anspruch auf Wochengeld.
@@ -3425,7 +3425,7 @@ An die Stelle des in der Z 1 genannten Betrages tritt ab 1. Jänner eines jeden 
 Anm. 1: gemäß BGBl. II Nr. 391/2016 für 2017: 8,98 €)
 
 ## § 165
-<!-- {"label":"§ 165","id":"NOR12093652","since":"1968-01-01","amended_by":"BGBl. Nr. 6/1968"} -->
+<!-- {"label":"§ 165","id":"NOR40190890","since":"2017-01-19","amended_by":"BGBl. I Nr. 30/2017"} -->
 
 **Zusammentreffen von Ansprüchen auf Wochengeld und Krankengeld**
 § 165. Treffen Ansprüche auf Wochengeld und Krankengeld zusammen, so gebührt nur das Wochengeld. Die Dauer des Wochengeldanspruches wird auf die Höchstdauer des Krankengeldanspruches nicht angerechnet.
@@ -3798,7 +3798,7 @@ In den Fällen der Z 1 bis 4 sowie im Zusammenhang mit der körpergerechten Anpa
 § 194a. Der Träger der Unfallversicherung kann unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit durch die Satzung bestimmen, ob, unter welchen Voraussetzungen und inwieweit Versehrten, für die kein Anspruch auf Leistungen aus einer gesetzlichen Krankenversicherung besteht und die die Unfallheilbehandlung nicht in Anspruch genommen haben, an deren Stelle Geldleistungen zu gewähren sind.
 
 ## § 195
-<!-- {"label":"§ 195","id":"NOR40146958","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+<!-- {"label":"§ 195","id":"NOR40190892","since":"2017-01-19","amended_by":"BGBl. I Nr. 30/2017"} -->
 
 **Familien- und Taggeld bei Gewährung von Anstaltspflege**
 § 195. (1) Gewährt der Träger der Unfallversicherung als Unfallheilbehandlung Pflege in einer Kranken-, Kur- oder sonstigen Anstalt oder gewährt ein Träger der Krankenversicherung Anstaltspflege wegen der Folgen eines Arbeitsunfalles oder wegen einer Berufskrankheit, so gebührt dem Versehrten Familiengeld für seine Angehörigen (§ 123 Abs. 2, 4 und 7) bzw. Taggeld nach Maßgabe der Abs. 2 bis 6. Das Familiengeld kann unmittelbar den Angehörigen ausgezahlt werden.
@@ -3838,7 +3838,7 @@ In den Fällen der Z 1 bis 4 sowie im Zusammenhang mit der körpergerechten Anpa
 (4) Bei der Durchführung der Maßnahmen der beruflichen Rehabilitation hat der Träger der Unfallversicherung, soweit er die Durchführung dieser Maßnahmen nicht nach § 200 überträgt, mit dem Arbeitsmarktservice zusammenzuarbeiten.
 
 ## § 199
-<!-- {"label":"§ 199","id":"NOR40121021","since":"2010-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 199","id":"NOR40190893","since":"2017-01-19","amended_by":"BGBl. I Nr. 30/2017"} -->
 
 **Übergangsgeld**
 § 199. (1) Der Unfallversicherungsträger hat dem Versehrten für die Dauer einer Ausbildung gemäß § 198 Abs. 2 Z. 1 ein Übergangsgeld zu leisten.
@@ -11203,6 +11203,17 @@ Nach Vorliegen der Information nach Z 2 hat der Bundesminister für Arbeit, Sozi
 
 **Schlussbestimmung zu Artikel 2 des Bundesgesetzes BGBl. I Nr. 75/2016**
 § 699. Die §§ 4 Abs. 1 Z 5, 5 Abs. 1 Z 16 und 350 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2016 treten mit 1. September 2016 in Kraft.
+
+## § 700
+<!-- {"label":"§ 700","id":"NOR40190835","since":"2017-01-19","amended_by":"BGBl. I Nr. 29/2017"} -->
+
+**Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 29/2017 (87. Novelle)**
+§ 700. (1) Die §§ 51 Abs. 7, 53a Abs. 3 zweiter Satz und Abs. 3 lit. a, 108f Abs. 1, 222 Abs. 4, 253e samt Überschrift, 254 Abs. 1 Z 2, 255a, 270a samt Überschrift, 271 Abs. 1 Z 2, 273a, 276e samt Überschrift, 279 Abs. 1 Z 2, 280a, 293 Abs. 1 lit. a, 301 Abs. 1, 307a Abs. 4, 366 Abs. 4, 367 Abs. 4, 459h Abs. 2, 471c und 665 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2017 treten mit mit 1. Jänner 2017 in Kraft.
+(2) Die §§ 53a Abs. 3b und 58 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2017 treten mit 1. Jänner 2018 in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
+(3) Die §§ 79a Abs. 2 und 3, 108e, 367 Abs. 4 Z 3 und 665 Abs. 2 treten mit Ablauf des 31. Dezember 2016 außer Kraft.
+(4) Der Hauptverband hat die Auswirkungen des § 53a Abs. 3b für die Kalenderjahre 2018 und 2019 bis zum Ablauf des 31. März 2020 im übertragenen Wirkungsbereich zu evaluieren. Er ist dabei an die Weisungen des Bundesministers für Arbeit, Soziales und Konsumentenschutz gebunden.
+(5) Der Richtsatz nach § 293 Abs. 1 lit. a sublit. cc ist abweichend von den §§ 108 Abs. 6 und 293 Abs. 2 erstmals mit 1. Jänner 2018 mit dem Anpassungsfaktor (§ 108f) zu vervielfachen.
+(6) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat die Aufwendungen, die durch die Einführung des Richtsatzes nach § 293 Abs. 1 lit. a sublit. cc entstanden sind, bis zum 31. Dezember 2021 zu evaluieren.
 
 ## § 701
 <!-- {"label":"§ 701","id":"NOR40190804","since":"2017-01-18","amended_by":"BGBl. I Nr. 26/2017"} -->
