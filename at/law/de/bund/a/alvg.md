@@ -1021,7 +1021,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 § 78. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40182409","since":"2016-07-09","amended_by":"BGBl. I Nr. 53/2016"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40190612","since":"2017-01-19","amended_by":"BGBl. I Nr. 31/2017"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1178,6 +1178,9 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (152) § 16 Abs. 1 lit. o in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015 tritt mit 1. Jänner 2016 in Kraft.
 (153) § 26 Abs. 3 und § 26a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015 treten mit 1. Jänner 2016 in Kraft und gelten für Anträge auf Weiterbildungsgeld und auf Bildungsteilzeitgeld, die nach Ablauf des 31. Dezember 2015 gestellt werden.
 (154) § 15 Abs. 3 Z 6 und § 26 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2016 treten mit 1. März 2017 in Kraft.
+(155) Die §§ 21 Abs. 2b sowie 39b Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2017 treten mit 1. Jänner 2017 in Kraft.
+(156) § 21 Abs. 2a, § 26a Abs. 6, § 27 Abs. 2a und § 27a Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2017 treten mit 1. Juli 2017 in Kraft.
+(157) § 69 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2017 tritt mit 1. Jänner 2017 in Kraft.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40150342","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
