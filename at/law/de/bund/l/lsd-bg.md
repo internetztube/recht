@@ -790,8 +790,9 @@ Das gemäß § 40 Abs. 4 örtlich zuständige Amt der Landesregierung hat nach �
 - 3. hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40181759","since":"2017-01-01"} -->
+<!-- {"label":"§ 72","id":"NOR40190489","since":"2017-01-19","amended_by":"BGBl. I Nr. 30/2017"} -->
 
 **Inkrafttreten**
 § 72. (1) Dieses Bundesgesetzes tritt mit 1. Jänner 2017 in Kraft und ist auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2016 ereignen.
 (2) (Verfassungsbestimmung) § 1 Abs. 3 dieses Bundesgesetzes tritt mit 1. Jänner 2017 in Kraft und ist auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2016 ereignen.
+(3) Die §§ 53 Abs. 1, 53 Abs. 2 und 67 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2017 treten mit 1. Jänner 2017 in Kraft.
