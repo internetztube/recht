@@ -359,6 +359,13 @@ die §§ 25 Abs. 7 GSVG und 23 Abs. 12 BSVG sind in diesen Fällen nicht anzuwen
 **Schlussbestimmung zu Art. 10 des Bundesgesetzes BGBl. I Nr. 53/2016 (13. Novelle)**
 § 29. § 3 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2016 tritt mit 1. März 2017 in Kraft.
 
+## § 30
+<!-- {"label":"§ 30","id":"NOR40190578","since":"2017-01-19","amended_by":"BGBl. I Nr. 29/2017"} -->
+
+**Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 29/2017 (14. Novelle)**
+§ 30. (1) Die §§ 4 Abs. 1 sowie 14 Abs. 2a, 2b, 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2017 treten mit 1. Jänner 2017 in Kraft.
+(2) § 14 Abs. 2a, 2b, 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2017 ist auch auf die Übertragung von Teilgutschriften für Kalenderjahre vor dem 1. Jänner 2017 anzuwenden.
+
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40110395","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
