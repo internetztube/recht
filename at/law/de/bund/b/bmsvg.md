@@ -891,7 +891,7 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 - 8. des 4. und 5. Teiles der Bundesminister für Wirtschaft und Arbeit und der Bundesminister für Finanzen im Rahmen ihres Wirkungsbereiches betraut.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40189861","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 73","id":"NOR40190486","since":"2017-01-19","amended_by":"BGBl. I Nr. 30/2017"} -->
 
 **Inkrafttreten**
 § 73. (1) § 30 Abs. 2 Z 6, § 30 Abs. 3 Z 9, § 31 Abs. 1 Z 5 und die Anlagen 1 und 2 zu § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 treten mit 1. September 2003 in Kraft.
@@ -920,9 +920,10 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 (24) § 41 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2014 ist auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2013 beginnen.
 (25) § 17 Abs. 1 Z 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
 (26) Die §§ 6 Abs. 1b und 2a, 14 Abs. 8 und 9, 16 Abs. 1, 25 Abs. 2, 3, 5 und 7, 27 Abs. 5 und 8, 60 Abs. 2 Z 2 und 69 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2015 treten mit 1. Jänner 2018 in Kraft und gelten für Beitragszeiträume nach 31. Dezember 2017.
-(27) § 6 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2015 (Anm.: richtig: BGBl. I Nr. 44/2016) tritt mit 1. Jänner 2017 in Kraft.
 (27) Das Inhaltsverzeichnis hinsichtlich der §§ 42a bis 45 und § 42a in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(28) § 6 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2016 tritt mit 1. Jänner 2017 in Kraft.
 (29) § 27 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 tritt mit 1. Jänner 2017 in Kraft. § 27a Abs. 7 tritt mit Ablauf des 31. Dezember 2016 außer Kraft.
+(30) § 6 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2017 tritt mit 1. Juli 2017 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40189863","since":"2016-12-31"} -->
