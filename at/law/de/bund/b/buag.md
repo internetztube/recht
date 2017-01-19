@@ -895,7 +895,7 @@ zu übermitteln.
 - 2. Die Durchführungsverordnung zum Bauarbeiter-Urlaubsgesetz vom 26. Mai 1946, BGBl. Nr. 114, in der Fassung der Verordnungen BGBl. Nr. 192/1946, 260/1956 und 445/1971.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40185935","since":"2016-08-02","amended_by":"BGBl. I Nr. 72/2016"} -->
+<!-- {"label":"§ 40","id":"NOR40190573","since":"2017-01-19","amended_by":"BGBl. I Nr. 32/2017"} -->
 
 **Wirksamkeitsbeginn**
 § 40. (1) Dieses Bundesgesetz tritt am 1. Jänner 1973 in Kraft. §§ 13a Abs. 1 Z 5 und 5a, 13e Abs. 1 erster Satz und Abs. 3, 13f Abs. 2, 25a Abs. 7 und 29 Abs. 1 lit. a in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -945,6 +945,7 @@ zu übermitteln.
 (30) § 13k Abs. 1, § 13l Abs. 1 Z 2, § 13o Abs. 1 und § 21a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2015 treten mit dem der Kundmachung folgenden Tag in Kraft. § 22 Abs. 5, § 23b Abs. 4, § 23c, 23d, § 31a Abs. 1a und § 33h Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2015 treten mit 1. Jänner 2016 in Kraft. § 13l Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2015 gilt für Antragstellungen, die sich auf einen Bezugsbeginn nach dem 31. Dezember 2015 beziehen; für Antragstellungen, die sich auf einen Bezugsbeginn vor dem 1. Jänner 2016 beziehen, gilt § 13l Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2014.
 (31) §§ 13a Abs. 1 Z 10 bis 12 und 13c Abs. 5 in der Fassung des Bundesgsetzes BGBl. I Nr. 152/2015 treten mit mit 1. Jänner 2016 in Kraft.
 (32) § 1 Abs. 1, § 2 Abs. 1a lit. a, § 13a Abs. 1, § 13m Abs. 1, § 13n Abs. 2 bis 4, § 13q, § 15 Abs. 6, § 16 Abs. 1, § 22 Abs. 5, § 25a Abs. 1, § 29, § 29a, § 31 Abs. 2 und 4 sowie § 33h Abs. 2a und 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2016 treten mit dem der Kundmachung folgenden Tag in Kraft. § 13n Abs. 2 und 3 sowie § 13q in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2016 sind auf Antragstellungen nach dem Ablauf des 31. Dezember 2016 anzuwenden. Die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes laufende Amtsdauer der Verwaltungsorgane endet mit der Beschlussfassung über die Rechnungsabschlüsse für das Geschäftsjahr 2016. § 24 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2016 tritt mit 1. Jänner 2018 in Kraft. § 21a Abs. 3, § 27 und § 32 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2016 treten mit 1. Jänner 2017 in Kraft. § 31a tritt mit 1. April 2017 in Kraft. § 33h Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2016 ist auf Gerichtsverfahren anzuwenden, die nach dem Inkrafttreten dieses Bundesgesetzes eingeleitet werden.
+(33) § 17a in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2017 tritt mit 1. Jänner 2017 in Kraft.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40040313","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
