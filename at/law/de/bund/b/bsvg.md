@@ -5803,6 +5803,14 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 **Schlussbestimmung zu Art. 5 des Bundesgesetzes BGBl. I Nr. 53/2016**
 § 356. Die §§ 4 Z 3 und 4, 4a Abs. 1 Z 4 und 5, 6 Abs. 1 Z 6 und 7 sowie Abs. 3a Z 4 und 5, 7 Abs. 1 Z 5 und 6, 16 Abs. 5 Z 4 und 5, 23a, 24e Z 2 und 107a Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2016 treten mit 1. März 2017 in Kraft und sind auf Geburten nach dem 28. Februar 2017 anzuwenden.
 
+## § 357
+<!-- {"label":"§ 357","id":"NOR40190629","since":"2017-01-19","amended_by":"BGBl. I Nr. 29/2017"} -->
+
+**Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 29/2017 (45. Novelle)**
+§ 357. (1) Die §§ 24 Abs. 6 und 141 Abs. 1 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2017 treten mit 1. Jänner 2017 in Kraft.
+(2) Der Richtsatz nach § 141 Abs. 1 lit. a sublit. cc ist abweichend von den §§ 47 und 141 Abs. 2 erstmals mit 1. Jänner 2018 mit dem Anpassungsfaktor (§ 45) zu vervielfachen.
+(3) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat die Aufwendungen, die durch die Einführung des Richtsatzes nach § 141 Abs. 1 lit. a sublit. cc entstanden sind, bis zum 31. Dezember 2021 zu evaluieren.
+
 ## § 357b
 <!-- {"label":"§ 357b","id":"NOR40190528","since":"2017-01-18","amended_by":"BGBl. I Nr. 17/2017"} -->
 
