@@ -5401,6 +5401,14 @@ gemäß BGBl. II Nr. 576/2020 idF BGBl. II Nr. 36/2021für 2021: gleichbleibend 
 **Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 53/2016**
 § 364. Die §§ 3 Abs. 1 Z 3 und 4 sowie Abs. 3 Z 4 und 5, 4 Abs. 1 Z 10 und 11, 6 Abs. 1 Z 7 und 8 sowie Abs. 3 Z 4 lit. f, 7 Abs. 1 Z 7 und 8, 18 Abs. 3a Z 5 und 6, 26a, 27e Z 2 und 116a Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2016 treten mit 1. März 2017 in Kraft und sind auf Geburten nach dem 28. Februar 2017 anzuwenden.
 
+## § 365
+<!-- {"label":"§ 365","id":"NOR40190642","since":"2017-01-19","amended_by":"BGBl. I Nr. 29/2017"} -->
+
+**Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 29/2017 (45. Novelle)**
+§ 365. (1) Die §§ 25 Abs. 4, 27 Abs. 6 und 150 Abs. 1 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2017 treten mit 1. Jänner 2017 in Kraft.
+(2) Der Richtsatz nach § 150 Abs. 1 lit. a sublit. cc ist abweichend von den §§ 51 und 150 Abs. 2 erstmals mit 1. Jänner 2018 mit dem Anpassungsfaktor (§ 47) zu vervielfachen.
+(3) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat die Aufwendungen, die durch die Einführung des Richtsatzes nach § 150 Abs. 1 lit. a sublit. cc entstanden sind, bis zum 31. Dezember 2021 zu evaluieren.
+
 ## § 366
 <!-- {"label":"§ 366","id":"NOR40190638","since":"2017-01-18","amended_by":"BGBl. I Nr. 26/2017"} -->
 
