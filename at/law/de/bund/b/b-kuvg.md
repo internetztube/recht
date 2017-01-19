@@ -2906,6 +2906,12 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 § 248. (1) § 147a Abs. 1 Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2017 tritt mit 1. Jänner 2017 in Kraft.
 (2) Von der Einmalzahlung nach § 700a ASVG, § 95d des Pensionsgesetzes 1965, § 11 Abs. 4 des Bundestheaterpensionsgesetzes, § 60 Abs. 15 des Bundesbahnpensionsgesetzes oder gleichartigen landesgesetzlichen Bestimmungen sind keine Beiträge zu entrichten.
 
+## § 249
+<!-- {"label":"§ 249","id":"NOR40190432","since":"2017-01-19","amended_by":"BGBl. I Nr. 30/2017"} -->
+
+**Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 30/2017**
+§ 249. § 84 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2017 tritt mit 1. Juli 2017 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
