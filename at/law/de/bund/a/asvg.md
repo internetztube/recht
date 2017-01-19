@@ -11226,6 +11226,12 @@ Nach Vorliegen der Information nach Z 2 hat der Bundesminister für Arbeit, Sozi
 § 701. (1) Die §§ 31 Abs. 5 Z 16b, 84a, 84c, 351g Abs. 2, 437 Abs. 1 Z 9, 441d Abs. 2 Z 14, 447a Abs. 10, 447f Abs. 7 Z 4 und Abs. 7a sowie § 447g in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2017 treten mit 1. Jänner 2017 in Kraft.
 (2) Die §§ 149 Abs. 3a, 322a Abs. 2 und 4, 447a Abs. 10 sowie 447f Abs. 1, 6, 14 und 16 treten nach Ablauf von sechs Monaten nach Außer-Kraft-Treten der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens, in der jeweils geltenden Fassung außer Kraft. Den Zeitpunkt des Außer-Kraft-Tretens hat die Bundesministerin für Gesundheit und Frauen durch eine im Einvernehmen mit dem Bundesminister für Finanzen zu erlassende Verordnung festzustellen.
 
+## § 702
+<!-- {"label":"§ 702","id":"NOR40190900","since":"2017-01-19","amended_by":"BGBl. I Nr. 32/2017"} -->
+
+**Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 32/2017**
+§ 702. § 679 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2017 tritt mit 1. Jänner 2017 in Kraft.
+
 ## § 703
 <!-- {"label":"§ 703","id":"NOR40190896","since":"2017-01-19","amended_by":"BGBl. I Nr. 30/2017"} -->
 
