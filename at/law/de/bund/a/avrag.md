@@ -342,15 +342,15 @@ begründet ist.
 § 18a. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen noch nicht geschlechtsneutral formuliert sind, gilt die gewählte Form für beide Geschlechter.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40181301","since":"2016-06-14","amended_by":"BGBl. I Nr. 44/2016"} -->
+<!-- {"label":"§ 19","id":"NOR40190483","since":"2017-01-19","amended_by":"BGBl. I Nr. 30/2017"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum 1) in Kraft.
-- 1. Die §§ 8 bis 10 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 450/1994 treten mit 1. Jänner 1995 in Kraft. (Anm.: In der Aufzählung fehlt die Umbenennung der §§ 8 bis 10 in §§ 11 bis 13)
+- 1. Die §§ 8 bis 10 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 450/1994 treten mit 1. Jänner 1995 in Kraft. (Anm.: in der Aufzählung fehlt die Umbenennung der §§ 8 bis 10 in §§ 11 bis 13)
 - 2. § 7 Abs. 2, 4 und 5 und § 7a dieses Bundesgesetzes, in der Fassung des Bundesgesetzes BGBl. Nr. 895/1995, treten mit 1. Jänner 1996 in Kraft.
 - 3. § 5 Abs. 2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 754/1996 tritt mit 1. Jänner 1997 in Kraft.
 - 4. § 9 Abs. 3 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 9/1997 tritt mit 1. Jänner 1997 in Kraft.
-- 5. § 1 Abs. 4 und die §§ 11 bis 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit 1. Jänner 1998 in Kraft. (Anm.: In der Aufzählung fehlt sowohl die Umnummerierung der §§ als auch die Änderung des § 19 Abs. 1.)
+- 5. § 1 Abs. 4 und die §§ 11 bis 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit 1. Jänner 1998 in Kraft. (Anm.: in der Aufzählung fehlt sowohl die Umnummerierung der §§ als auch die Änderung des § 19 Abs. 1)
 - 6. Die §§ 7 bis 7c und 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/1999 treten mit 1. Oktober 1999 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 30. September 1999 ereignen.
 - 7. § 7b Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 tritt mit 1. Oktober 1999 in Kraft und ist auf Sachverhalte anzuwenden, die sich nach dem 30. September 1999 ereignen. § 11 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 tritt mit 1. Jänner 2000 in Kraft.
 - 8. § 11 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Jänner 2001 in Kraft.
@@ -386,6 +386,7 @@ begründet ist.
 - 37. § 7n Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2015 gilt für nach dem Inkrafttreten dieses Bundesgesetzes gestellte Auskunftsverlangen öffentlicher Auftraggeber/innen. § 7m Abs. 2 und Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2015 gilt für nach dem Inkrafttreten dieses Bundesgesetzes beantragte Sicherheitsleistungen.
 - 38. Die §§ 7 bis 7o in der Fassung vor dem Bundesgesetz BGBl. I Nr. 44/2016 treten mit Ablauf des 31. Dezember 2016 mit der Maßgabe außer Kraft, dass diese Bestimmungen weiter auf Sachverhalte Anwendung finden, die sich vor dem 1. Jänner 2017 ereignet haben.
 - 39. § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2016 tritt mit 1. Jänner 2017 in Kraft.
+- 40. Die § 13a samt Überschrift, § 14b sowie § 15 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2017 treten mit 1. Juli 2017 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz, § 7b Abs. 3 und 6 sowie des § 7f der/die Bundesminister/in für Finanzen;
 - 2. hinsichtlich der übrigen Bestimmungen
