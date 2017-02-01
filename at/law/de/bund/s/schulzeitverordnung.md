@@ -88,10 +88,12 @@ language_status: "official"
 (4) Soweit der fachpraktische Unterricht an den in Abs. 1, 2 und 3 genannten Schulen ein Abweichen von § 3 Abs. 2 des Schulzeitgesetzes 1985 erfordert, ist dies mit Zustimmung der zuständigen Schulbehörde zulässig. Die Zustimmung darf für Schülerinnen und Schüler bis zum vollendeten 15. Lebensjahr nur bis 20.00 Uhr und für Schülerinnen und Schüler bis zum vollendeten 18. Lebensjahr nur bis 22.00 Uhr erteilt werden. Für ältere Schülerinnen und Schüler darf die Zustimmung nach 22.00 Uhr nur ausnahmsweise und unter gleichzeitiger Festlegung eines entsprechend späteren Unterrichtsbeginnes am nächsten Tag erteilt werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40186439","since":"2016-09-01","amended_by":"BGBl. II Nr. 223/2016"} -->
+<!-- {"label":"§ 9","id":"NOR40186441","since":"2017-02-01","amended_by":"BGBl. II Nr. 223/2016"} -->
 
 **Sonderbestimmungen für die Schulen für wirtschaftliche Berufe**
 § 9. Für die Schüler des III. Jahrganges sowie des 2. Semesters des Kollegs beginnen die Hauptferien am 1. Juni. Für die Schüler des IV. Jahrganges beginnt das Schuljahr am 1. Montag im Oktober.
+(Anm.: Abs. 2 und 3 treten jahrgangsweise mit 1.9.2018 bzw. 1.9.2019 in Kraft.)
+(4) An Kollegs für wirtschaftliche Berufe, ausgenommen die Fachrichtung „Kommunikations- und Mediendesign“, beginnen die Hauptferien für Studierende des 2. Semesters am 1. Juni.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40061157","since":"2007-09-01","amended_by":"BGBl. II Nr. 519/2004"} -->
