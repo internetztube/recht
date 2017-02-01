@@ -224,12 +224,12 @@ Wird eine der in den Z 1 und 2 genannten Tätigkeiten nach erfolgter Bestellung 
 § 16. Der Präsident weist jede anfallende Rechtssache einem ständigen Referenten zu. Er kann aber ausnahmsweise auch ein anderes Mitglied des Verfassungsgerichtshofes mit einem Referat betrauen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40166678","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
+<!-- {"label":"§ 17","id":"NOR40189025","since":"2017-02-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 § 17. (1) Alle Schriftsätze und Beilagen können einfach eingebracht werden. Der Referent kann der Partei unter Setzung einer angemessenen Frist die Beibringung so vieler Ausfertigungen in Papierform auftragen, dass jeder nach dem Gesetz zu ladenden Partei (Behörde) ein Exemplar zugestellt werden kann.
 (2) Klagen gemäß § 37, Anträge gemäß den §§ 46, 48, 50, 57, 57a, 62, 62a und 66 und Beschwerden gemäß den §§ 56i und 82 sind durch einen bevollmächtigten Rechtsanwalt abzufassen und einzubringen (Anwaltspflicht).
 (3) Der Anwaltspflicht unterliegen nicht
-- 1. Anträge der in § 24 Abs. 2 genannten Körperschaften sowie deren Behörden;
+- 1. Anträge der in § 24 Abs. 2 genannten Körperschaften sowie von deren Behörden;
 - 2. Anträge gemäß § 62, die von Mitgliedern des Nationalrates, des Bundesrates oder eines Landtages gestellt werden.
 (4) Die Schriftsätze können auch Rechtsausführungen enthalten.
 
@@ -246,12 +246,12 @@ Wird eine der in den Z 1 und 2 genannten Tätigkeiten nach erfolgter Bestellung 
 - 7. Im Übrigen sind auf die Gebühr die Bestimmungen des Gebührengesetzes 1957, BGBl. Nr. 267/1957, über Eingaben mit Ausnahme der §§ 11 Z 1 und 14 anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40166288","since":"2015-01-01","amended_by":"BGBl. I Nr. 92/2014"} -->
+<!-- {"label":"§ 18","id":"NOR40189026","since":"2017-02-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
-§ 18. Schriftsätze, die den Anforderungen der §§ 15, 17, 57 Abs. 2 letzter Satz, § 57a Abs. 3 und 4, § 62 Abs. 3 letzter Satz und § 62a Abs. 3 und 4 oder anderen durch dieses Gesetz aufgestellten Formerfordernissen nicht entsprechen, sind, sofern die Mängel voraussichtlich zu beheben sind, vom Referenten dem Einbringer zur Verbesserung innerhalb einer Frist zurückzustellen.
+§ 18. Schriftsätze, die den Anforderungen der §§ 15, 17, 57 Abs. 2 letzter Satz, 57a Abs. 3 und 4, 62 Abs. 2 letzter Satz und 62a Abs. 3 und 4 oder anderen durch dieses Gesetz aufgestellten Formerfordernissen nicht entsprechen, sind, sofern die Mängel voraussichtlich zu beheben sind, vom Referenten dem Einbringer zur Verbesserung innerhalb einer Frist zurückzustellen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40180909","since":"2017-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
+<!-- {"label":"§ 19","id":"NOR40189027","since":"2017-02-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 § 19. (1) Die Erkenntnisse des Verfassungsgerichtshofes werden mit Ausnahme der Erkenntnisse nach § 10, § 36d, § 92 und § 93 in Verbindung mit § 92 nach einer öffentlichen mündlichen Verhandlung geschöpft, zu der der Antragsteller, die Gegenpartei und die etwa sonst Beteiligten zu laden sind.
 (2) Die Erkenntnisse werden im Namen der Republik verkündet und ausgefertigt.
@@ -264,7 +264,7 @@ Wird eine der in den Z 1 und 2 genannten Tätigkeiten nach erfolgter Bestellung 
   - d) rechtskräftig entschiedener Sache und
   - e) Mangels der Legitimation;
 - 3. die Einstellung des Verfahrens wegen Zurücknahme des Antrages oder wegen Klaglosstellung (§ 86);
-- 4. die Entscheidung in Rechtsachen (Anm.: richtig: Rechtssachen), in denen die Rechtsfrage durch die bisherige Rechtsprechung des Verfassungsgerichtshofes bereits genügend klargestellt ist.
+- 4. die Entscheidung in Rechtssachen, in denen die Rechtsfrage durch die bisherige Rechtsprechung des Verfassungsgerichtshofes bereits genügend klargestellt ist.
 (4) Der Verfassungsgerichtshof kann von einer mündlichen Verhandlung absehen, wenn die Schriftsätze der Parteien des verfassungsgerichtlichen Verfahrens und die dem Verfassungsgerichtshof vorgelegten Akten erkennen lassen, dass die mündliche Erörterung eine weitere Klärung der Rechtssache nicht erwarten lässt. Dies gilt nicht bei Anträgen auf Mandatsverlust gemäß Art. 141 Abs. 1 lit. c B-VG.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 92/2014)
 
@@ -275,14 +275,13 @@ Wird eine der in den Z 1 und 2 genannten Tätigkeiten nach erfolgter Bestellung 
 (2) Ist die beantragte Vorabentscheidung noch nicht ergangen und hat der Verfassungsgerichtshof die Bestimmung, die Gegenstand seines Vorabentscheidungsantrages war, nicht mehr anzuwenden, so hat er diesen unverzüglich zurückzuziehen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40166290","since":"2015-01-01","amended_by":"BGBl. I Nr. 92/2014"} -->
+<!-- {"label":"§ 20","id":"NOR40189028","since":"2017-02-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 § 20. (1) Verfahrensleitende Anordnungen im Vorverfahren und verfahrensleitende Anordnungen, die nur zur Vorbereitung der Entscheidung dienen, trifft der Referent ohne Gerichtsbeschluss.
-(1a) Entscheidungen über die Gewährung von Verfahrenshilfe einschließlich jener über den Ersatz von Barauslagen trifft der Referent, solche über die Ab- oder die Zurückweisung eines Antrages auf Verfahrenshilfe im Falle, dass der Verfassungsgerichtshof nicht versammelt ist, der Präsident auf Antrag des Referenten.
-(2) Insbesondere kann der Referent zur Vorbereitung der Verhandlung die Vernehmung von Beteiligten, Zeugen, Sachverständigen und Auskunftspersonen, die Vornahme eines Augenscheines, die Herbeischaffung von Urkunden sowie Amts- und Gerichtsakten anordnen sowie Auskünfte von Verwaltungsbehörden und Gerichten einholen.
-(3) Die Verwaltungsbehörden und Gerichte können anlässlich der Vorlage von Akten an den Verfassungsgerichtshof verlangen, dass bestimmte Akten oder Aktenbestandteile im öffentlichen Interesse von der Akteneinsicht ausgenommen werden. Hält der Referent das Verlangen für zu weitgehend, hat er die Verwaltungsbehörde bzw. das Gericht über seine Bedenken zu hören und allenfalls einen in nichtöffentlicher Sitzung zu fassenden Beschluss des Gerichtshofes einzuholen. In Aktenbestandteile, die im Verwaltungsverfahren oder im Verfahren vor dem Gericht von der Akteneinsicht ausgenommen waren, darf Akteneinsicht jedoch nicht gewährt werden. Die Verwaltungsbehörde bzw. das Gericht hat die in Betracht kommenden Aktenbestandteile anlässlich der Vorlage der Akten zu bezeichnen.
-(4) Der Referent kann die vorbereitenden Erhebungen selbst durchführen oder die zuständige Verwaltungsbehörde oder das zuständige Gericht darum ersuchen.
-(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 92/2014)
+(2) Entscheidungen über die Gewährung von Verfahrenshilfe einschließlich jener über den Ersatz von Barauslagen trifft der Referent, solche über die Ab- oder die Zurückweisung eines Antrages auf Verfahrenshilfe im Falle, dass der Verfassungsgerichtshof nicht versammelt ist, der Präsident auf Antrag des Referenten.
+(3) Insbesondere kann der Referent zur Vorbereitung der Verhandlung die Vernehmung von Beteiligten, Zeugen, Sachverständigen und Auskunftspersonen, die Vornahme eines Augenscheines, die Herbeischaffung von Urkunden sowie Amts- und Gerichtsakten anordnen sowie Auskünfte von Verwaltungsbehörden und Gerichten einholen.
+(4) Die Verwaltungsbehörden und Gerichte können anlässlich der Vorlage von Akten an den Verfassungsgerichtshof verlangen, dass bestimmte Akten oder Aktenbestandteile im öffentlichen Interesse von der Akteneinsicht ausgenommen werden. Hält der Referent das Verlangen für zu weitgehend, hat er die Verwaltungsbehörde bzw. das Gericht über seine Bedenken zu hören und allenfalls einen in nichtöffentlicher Sitzung zu fassenden Beschluss des Gerichtshofes einzuholen. In Aktenbestandteile, die im Verwaltungsverfahren oder im Verfahren vor dem Gericht von der Akteneinsicht ausgenommen waren, darf Akteneinsicht jedoch nicht gewährt werden. Die Verwaltungsbehörde bzw. das Gericht hat die in Betracht kommenden Aktenbestandteile anlässlich der Vorlage der Akten zu bezeichnen.
+(5) Der Referent kann die vorbereitenden Erhebungen selbst durchführen oder die zuständige Verwaltungsbehörde oder das zuständige Gericht darum ersuchen.
 (6) Die schriftlichen Ausfertigungen der Erkenntnisse, Beschlüsse und sonstigen Erledigungen des Verfassungsgerichtshofes werden unter Wiedergabe der auf der Urschrift beigesetzten Fertigungen von der Kanzlei mit dem Vermerk „Für die Richtigkeit der Ausfertigung“ beglaubigt.
 
 ## § 20a
@@ -297,7 +296,7 @@ Wird eine der in den Z 1 und 2 genannten Tätigkeiten nach erfolgter Bestellung 
 (2) Die Verlegung wird durch den Gerichtshof beschlossen, wenn dieser versammelt ist, sonst von dem Präsidenten verfügt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40147811","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 22","id":"NOR40189029","since":"2017-02-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 § 22. Der Präsident ordnet die Verhandlung an. Die Verhandlung ist an der Amtstafel und im „Amtsblatt zur Wiener Zeitung“ vorher kundzumachen. Darüber hinaus kann sie im Internet auf der Website www.vfgh.gv.at bekannt gemacht werden.
 
@@ -567,9 +566,9 @@ die Zuständigkeit abgelehnt haben (verneinender Kompetenzkonflikt), kann nur vo
 (2) Zugleich mit der Anberaumung der Verhandlung werden die an der Sache beteiligten Regierungen aufgefordert, eine schriftliche Äußerung dem Verfassungsgerichtshof so rechtzeitig vorzulegen, dass sie spätestens eine Woche vor der Verhandlung dem Gerichtshof vorliegt. Der Verfassungsgerichtshof kann auch die anderen an der Vereinbarung beteiligten Regierungen zur Abgabe von Äußerungen auffordern.
 
 ## § 56c
-<!-- {"label":"§ 56c","id":"NOR40166690","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
+<!-- {"label":"§ 56c","id":"NOR40189030","since":"2017-02-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
-**E. Bei Anträgen betreffend die Einsetzung und die Tätigkeit von Untersuchungsausschüssen des Nationalrates und bei Anfechtung von Entscheidungen des Präsidenten des Nationalrates und des Vorsitzenden des Bundesrates betreffend die Klassifizierung von Informationen, die dem Nationalrat bzw. dem Bundesrat zur Verfügung stehen**
+**E. Bei Anträgen betreffend die Einsetzung und die Tätigkeit von Untersuchungsausschüssen des Nationalrates und bei Anfechtung von Entscheidungen des Präsidenten des Nationalrates und des Vorsitzenden des Bundesrates betreffend die Klassifizierung von Informationen, die dem Nationalrat bzw. dem Bundesrat zur Verfügung stehen (Art. 138b BVG)**
 **a) Bei Anfechtung von Beschlüssen des Geschäftsordnungsausschusses des Nationalrates, mit denen ein Verlangen auf Einsetzung eines Untersuchungsausschusses des Nationalrates für ganz oder teilweise unzulässig erklärt wird**
 § 56c. (1) Die Frist zur Anfechtung eines Beschlusses des Geschäftsordnungsausschusses des Nationalrates, mit dem ein Verlangen auf Einsetzung eines Untersuchungsausschusses des Nationalrates für ganz oder teilweise unzulässig erklärt wird, beträgt zwei Wochen. Sie beginnt mit dem Zeitpunkt, den der Präsident des Nationalrates gemäß § 4 Abs. 2 der Anlage 1 zum Bundesgesetz über die Geschäftsordnung des Nationalrates: „Verfahrensordnung für parlamentarische Untersuchungsausschüsse“ festgestellt hat. Wurde ein Verlangen für gänzlich unzulässig erklärt, beginnt die Frist mit Beginn der Behandlung des Berichts des Geschäftsordnungsausschusses im Nationalrat.
 (2) Die Anfechtung hat zu enthalten:
@@ -960,11 +959,11 @@ beträgt sechs Wochen. Sie beginnt mit dem Zeitpunkt, in dem der Betroffene Kenn
 (5) Der Beschwerde ist eine Ausfertigung, Abschrift oder Kopie des angefochtenen Erkenntnisses anzuschließen, wenn es dem Beschwerdeführer zugestellt worden ist. Andernfalls ist das Vorliegen der Voraussetzungen des Abs. 1 letzter Satz oder des Abs. 2 nachzuweisen.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40168086","since":"2015-07-01","amended_by":"BGBl. I Nr. 23/2015"} -->
+<!-- {"label":"§ 83","id":"NOR40189033","since":"2017-02-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 § 83. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 23/2015)
 (2) Der Verfassungsgerichtshof kann die Parteien auffordern, binnen angemessener Frist weitere schriftliche Äußerungen und Gegenäußerungen zu erstatten. Die Parteien können auch unaufgefordert schriftliche Äußerungen und Gegenäußerungen erstatten.
-(3) § 20 Abs. 3 ist sinngemäß mit der Maßgabe anzuwenden, dass die belangte Behörde, soweit sie dies nicht bereits bei Vorlage von Akten an das Verwaltungsgericht getan hat, anlässlich der Vorlage von Akten durch das Verwaltungsgericht an den Verfassungsgerichtshof verlangen kann, dass bestimmte Akten oder Aktenbestandteile im öffentlichen Interesse von der Akteneinsicht ausgenommen werden.
+(3) § 20 Abs. 4 ist sinngemäß mit der Maßgabe anzuwenden, dass die belangte Behörde, soweit sie dies nicht bereits bei Vorlage von Akten an das Verwaltungsgericht getan hat, anlässlich der Vorlage von Akten durch das Verwaltungsgericht an den Verfassungsgerichtshof verlangen kann, dass bestimmte Akten oder Aktenbestandteile im öffentlichen Interesse von der Akteneinsicht ausgenommen werden.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR40147899","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -1055,7 +1054,7 @@ Es dürfen nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen
 - 2. zwischen einem Landesvolksanwalt und der Landesregierung oder einem Mitglied der Landesregierung über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Landesvolksanwalts regeln (Art. 148i Abs. 2 B-VG).
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40189034","since":"2017-01-18","amended_by":"BGBl. I Nr. 24/2017"} -->
+<!-- {"label":"§ 94","id":"NOR40189356","since":"2017-02-01","amended_by":"BGBl. I Nr. 24/2017"} -->
 
 **3. Teil**
 **Schlussbestimmungen**
