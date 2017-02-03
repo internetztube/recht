@@ -5409,6 +5409,14 @@ gemäß BGBl. II Nr. 576/2020 idF BGBl. II Nr. 36/2021für 2021: gleichbleibend 
 (2) Der Richtsatz nach § 150 Abs. 1 lit. a sublit. cc ist abweichend von den §§ 51 und 150 Abs. 2 erstmals mit 1. Jänner 2018 mit dem Anpassungsfaktor (§ 47) zu vervielfachen.
 (3) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat die Aufwendungen, die durch die Einführung des Richtsatzes nach § 150 Abs. 1 lit. a sublit. cc entstanden sind, bis zum 31. Dezember 2021 zu evaluieren.
 
+## § 365a
+<!-- {"label":"§ 365a","id":"NOR40191188","since":"2017-02-03","amended_by":"BGBl. I Nr. 33/2017"} -->
+
+**Einmalzahlung**
+§ 365a. (1) Allen Personen mit gewöhnlichem Aufenthalt im Inland, die im Dezember 2016 Anspruch auf eine oder mehrere Pensionen haben, gebührt eine Einmalzahlung in der Höhe von 100 €.
+(2) Die Einmalzahlung ist kein Pensionsbestandteil, sie ist aber zusammen mit der (höchsten) laufenden Pensionszahlung zum 30. Dezember 2016 auszuzahlen.
+(3) Die Einmalzahlung gilt nicht als Nettoeinkommen im Sinne des § 149 Abs. 3. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten. Die Einmalzahlung ist von der Einkommensteuer befreit und unpfändbar.
+
 ## § 366
 <!-- {"label":"§ 366","id":"NOR40190638","since":"2017-01-18","amended_by":"BGBl. I Nr. 26/2017"} -->
 
