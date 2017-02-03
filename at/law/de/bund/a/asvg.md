@@ -11219,6 +11219,14 @@ Nach Vorliegen der Information nach Z 2 hat der Bundesminister für Arbeit, Sozi
 (5) Der Richtsatz nach § 293 Abs. 1 lit. a sublit. cc ist abweichend von den §§ 108 Abs. 6 und 293 Abs. 2 erstmals mit 1. Jänner 2018 mit dem Anpassungsfaktor (§ 108f) zu vervielfachen.
 (6) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat die Aufwendungen, die durch die Einführung des Richtsatzes nach § 293 Abs. 1 lit. a sublit. cc entstanden sind, bis zum 31. Dezember 2021 zu evaluieren.
 
+## § 700a
+<!-- {"label":"§ 700a","id":"NOR40191185","since":"2017-02-03","amended_by":"BGBl. I Nr. 33/2017"} -->
+
+**Einmalzahlung**
+§ 700a. (1) Allen Personen mit gewöhnlichem Aufenthalt im Inland, die im Dezember 2016 Anspruch auf eine oder mehrere Pensionen haben, gebührt eine Einmalzahlung in der Höhe von 100 €.
+(2) Die Einmalzahlung ist kein Pensionsbestandteil, sie ist aber zusammen mit der (höchsten) laufenden Pensionszahlung zum 30. Dezember 2016 auszuzahlen.
+(3) Die Einmalzahlung gilt nicht als Nettoeinkommen im Sinne des § 292 Abs. 3. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten. Die Einmalzahlung ist von der Einkommensteuer befreit und unpfändbar.
+
 ## § 701
 <!-- {"label":"§ 701","id":"NOR40190804","since":"2017-01-18","amended_by":"BGBl. I Nr. 26/2017"} -->
 
