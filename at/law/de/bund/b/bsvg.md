@@ -5811,6 +5811,14 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 (2) Der Richtsatz nach § 141 Abs. 1 lit. a sublit. cc ist abweichend von den §§ 47 und 141 Abs. 2 erstmals mit 1. Jänner 2018 mit dem Anpassungsfaktor (§ 45) zu vervielfachen.
 (3) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat die Aufwendungen, die durch die Einführung des Richtsatzes nach § 141 Abs. 1 lit. a sublit. cc entstanden sind, bis zum 31. Dezember 2021 zu evaluieren.
 
+## § 357a
+<!-- {"label":"§ 357a","id":"NOR40191190","since":"2017-02-03","amended_by":"BGBl. I Nr. 33/2017"} -->
+
+**Einmalzahlung**
+§ 357a. (1) Allen Personen mit gewöhnlichem Aufenthalt im Inland, die im Dezember 2016 Anspruch auf eine oder mehrere Pensionen haben, gebührt eine Einmalzahlung in der Höhe von 100 €.
+(2) Die Einmalzahlung ist kein Pensionsbestandteil, sie ist aber zusammen mit der (höchsten) laufenden Pensionszahlung zum 30. Dezember 2016 auszuzahlen.
+(3) Die Einmalzahlung gilt nicht als Nettoeinkommen im Sinne des § 140 Abs. 3. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten. Die Einmalzahlung ist von der Einkommensteuer befreit und unpfändbar.
+
 ## § 357b
 <!-- {"label":"§ 357b","id":"NOR40190528","since":"2017-01-18","amended_by":"BGBl. I Nr. 17/2017"} -->
 
