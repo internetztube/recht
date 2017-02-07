@@ -31,7 +31,7 @@ language_status: "official"
 Führerscheine dürfen nur von einem von der Bundesministerin für Verkehr, Innovation und Technologie bestimmten Dienstleister hergestellt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40169657","since":"2015-03-13","amended_by":"BGBl. II Nr. 54/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40191223","since":"2017-02-07","amended_by":"BGBl. II Nr. 46/2017"} -->
 
 **Eintragungen in den Führerschein**
 § 2. (1) Der Führerschein enthält:
@@ -54,155 +54,131 @@ Führerscheine dürfen nur von einem von der Bundesministerin für Verkehr, Inno
   - e) ein Feld, in das bei der Verlegung des ordentlichen Wohnsitzes in einen anderen Mitgliedstaat der Aufnahmemitgliedstaat Angaben aufnehmen kann, die für die Verwaltung des Führerscheines erforderlich sind;
 - 3. auf Seite 1 die Aufschrift „Modell der Europäischen Union“ und die Aufschrift „Führerschein“ in allen Sprachen der Europäischen Union in rosafarbenem Druck. Im Übrigen muss ausreichend Raum für die eventuelle Einführung eines Microprozessors frei bleiben.
 (2) Die Behörde hat für die in § 13 Abs. 5 FSG genannten Eintragungen Zahlencodes gemäß den Abs. 3 und 4 zu verwenden. Soweit die Codes ergänzende Angaben vorsehen, sind diese in Klammern neben den Codes auf Grund des Einzelfalles einzutragen.
-(3) Für Eintragungen in den Führerschein stehen folgende durch Gemeinschaftsrecht harmonisierte Zahlencodes und Untercodes zur Verfügung:
+(3) Für Eintragungen in den Führerschein stehen folgende durch Unionsrecht harmonisierte Zahlencodes und Untercodes zur Verfügung:
 LENKER (medizinische Gründe)
 - 01. Korrektur des Sehvermögens und/oder Augenschutz
-  - 01.01 Brillen
-  - 01.02 Kontaktlinsen
-  - 01.03 Schutzgläser
-  - 01.04 Opakgläser
-  - 01.05 Augenschutz
-  - 01.06 Brillen oder Kontaktlinsen
+- 01.01. Brille
+- 01.02. Kontaktlinse(n)
+- 01.05. Augenschutz
+- 01.06. Brille oder Kontaktlinsen
+- 01.07. Spezifische optische Hilfe
 - 02. Hörprothese/Kommunikationshilfe
-  - 02.01 Hörprothese an einem Ohr
-  - 02.02 Hörprothese an beiden Ohren
 - 03. Prothese/Orthese der Gliedmaßen
-  - 03.01 Prothese/Orthese der Arme
-  - 03.02 Prothese/Orthese der Beine
-- 05. Beschränkte Gültigkeit
-  - 05.01 Beschränkung auf Fahrten bei Tag (eine Stunde nach Sonnenaufgang bis eine Stunde vor Sonnenuntergang)
-  - 05.02 Beschränkung auf Fahrten in einem Umkreis von.. km des Wohnsitzes oder innerorts..../ innerhalb der Region
-  - 05.03 Fahren ohne Beifahrer/Mitfahrer
-  - 05.04 Beschränkt auf höchstzulässige Geschwindigkeit von nicht mehr als... km/h
-  - 05.05 Fahren nur mit Beifahrer, der im Besitz eines Führerscheins sein muss
-  - 05.06 Ohne Anhänger
-  - 05.07 Fahren auf Autobahnen nicht erlaubt
-  - 05.08 Kein Alkohol
+- 03.01. Prothese/Orthese der Arme
+- 03.02. Prothese/Orthese der Beine
 FAHRZEUGANPASSUNGEN
 - 10. Angepasste Schaltung
-  - 10.01 Handschaltung
-  - 10.02 Fahrzeuge ohne Kupplungspedal (oder Schalthebel bei Fahrzeugen der Klasse A oder A1)
-  - 10.03 Elektronisches Wechselgetriebe
-  - 10.04 Anpassung des Schalthebels
-  - 10.05 Zusätzliches Kraftübertragungsgetriebe nicht erlaubt
+- 10.02. Automatische Wahl des Getriebegangs
+- 10.04. Angepasste Schalteinrichtung
 - 15. Angepasste Kupplung
-  - 15.01 Angepasstes Kupplungspedal
-  - 15.02 Handkupplung
-  - 15.03 Automatische Kupplung
-  - 15.04 Trennwand vor abgeteiltem/heruntergeklapptem Kupplungspedal
-- 20. Angepasste Bremsmechanismen
-  - 20.01 Angepasstes Bremspedal
-  - 20.02 Verbreitertes Bremspedal
-  - 20.03 Bremspedal geeignet für Gebrauch mit dem linken Fuß
-  - 20.04 Bremspedal (Fußraste)
-  - 20.05 Bremspedal (Kipppedal)
-  - 20.06 Angepasste Handbremse
-  - 20.07 Betriebsbremse mit verstärkter Servobremse
-  - 20.08 Verstärkte Hilfsbremse, in die Betriebsbremse integriert
-  - 20.09 Angepasste Feststellbremse
-  - 20.10 Feststellbremse mit elektrischer Bedienung
-  - 20.11 (Angepasste) Feststellbremse mit Fußbedienung
-  - 20.12 Trennwand vor abgenommenem/heruntergeklapptem Bremspedal
-  - 20.13 Mit dem Knie betriebene Bremse
-  - 20.14 Elektrisch betriebene Bremse
-- 25. Angepasste Beschleunigungsmechanismen
-  - 25.01 Angepasstes Gaspedal
-  - 25.02 Gaspedal (Fußraste)
-  - 25.03 Gaspedal (Kipppedal)
-  - 25.04 Handgas
-  - 25.05 Beschleunigung mit dem Knie
-  - 25.06 Servogas (elektronisches, pneumatisches usw.)
-  - 25.07 Gaspedal links vom Bremspedal
-  - 25.08 Gaspedal links
-  - 25.09 Trennwand vor abgenommenem/heruntergeklapptem Gaspedal
-- 30. Angepasste kombinierte Gas- und Bremsmechanismen
-  - 30.01 Parallelpedale
-  - 30.02 Pedale auf der gleichen oder fast gleichen Ebene
-  - 30.03 Handgas und Handbremse mit Gleitschiene
-  - 30.04 Handgas und Handbremse mit Gleitschiene mit Orthese
-  - 30.05 Abgenommenes/heruntergeklapptes Gas- und Bremspedal
-  - 30.06 Bodenerhöhung
-  - 30.07 Trennwand seitlich des Bremspedals
-  - 30.08 Trennwand seitlich des Bremspedals mit Prothese
-  - 30.09 Trennwand vor Gas- und Bremspedal
-  - 30.10 Mit Fersen-/Beinstütze
-  - 30.11 Elektrisch betriebene Beschleunigung und Bremse
+- 15.01. Angepasstes Kupplungspedal
+- 15.02. Handkupplung
+- 15.03. Automatische Kupplung
+- 15.04. Maßnahme, um eine Blockierung oder Betätigung des Kupplungspedals zu verhindern
+- 20. Angepasste Bremsvorrichtungen
+- 20.01. Angepasstes Bremspedal
+- 20.03. Bremspedal, geeignet für Betätigung mit dem linken Fuß
+- 20.04. Bremspedal mit Gleitschiene
+- 20.05. Bremspedal (Kipppedal)
+- 20.06. Mit der Hand betätigte Bremse
+- 20.07. Bremsbetätigung mit maximaler Kraft von … N (*) (z. B.: ‚20.07(300N)‘)
+- 20.09. Angepasste Feststellbremse
+- 20.12. Maßnahme, um eine Blockierung oder Betätigung des Bremspedals zu verhindern
+- 20.13. Mit dem Knie betätigte Bremse
+- 20.14. Durch Fremdkraft unterstützte Bremsanlage
+- 25. Angepasste Beschleunigungsvorrichtung
+- 25.01. Angepasstes Gaspedal
+- 25.03. Gaspedal (Kipppedal)
+- 25.04. Handgas
+- 25.05. Mit dem Knie betätigter Gashebel
+- 25.06. Durch Fremdkraft unterstützte Betätigung des Gaspedals/-hebels
+- 25.08. Gaspedal links
+- 25.09. Maßnahme, um eine Blockierung oder Betätigung des Gaspedals zu verhindern
+- 31. Anpassungen und Sicherungen der Pedale
+- 31.01. Extrasatz Parallelpedale
+- 31.02. Pedale auf der gleichen (oder fast gleichen) Ebene
+- 31.03. Maßnahme, um eine Blockierung oder Betätigung des Gas- und des Bremspedals zu verhindern, wenn Pedale nicht mit dem Fuß betätigt werden
+- 31.04. Bodenerhöhung
+- 32. Kombinierte Beschleunigungs- und Betriebsbremsvorrichtungen
+- 32.01. Gas und Betriebsbremse als kombinierte, mit einer Hand betätigte Vorrichtung
+- 32.02. Gas und Betriebsbremse als kombinierte, mit Fremdkraft betätigte Vorrichtung
+- 33. Kombinierte Betriebsbrems-, Beschleunigungs- und Lenkvorrichtungen
+- 33.01. Gas, Betriebsbremse und Lenkung als kombinierte, mit Fremdkraft mit einer Hand betätigte Vorrichtung
+- 33.02. Gas, Betriebsbremse und Lenkung als kombinierte, mit Fremdkraft mit zwei Händen betätigte Vorrichtung
 - 35. Angepasste Bedienvorrichtungen (Schalter für Licht, Scheibenwischer/-waschanlage, akustisches Signal, Fahrtrichtungsanzeiger usw.)
-  - 35.01 Bedienung der Schaltvorrichtungen ohne die Lenkung und die Bedienung nachteilig zu beeinflussen
-  - 35.02 Bedienung der Schaltvorrichtungen ohne das Lenkrad/Zubehör (Drehknopf, Drehgabel usw.) loszulassen
-  - 35.03 Bedienung der Schaltvorrichtungen mit der linken Hand, ohne das Lenkrad/Zubehör (Drehknopf, Drehgabel usw.) loszulassen
-  - 35.04 Bedienung der Schaltvorrichtungen mit der rechten Hand, ohne das Lenkrad/Zubehör (Drehknopf, Drehgabel usw.) loszulassen
-  - 35.05 Bedienung der Schaltvorrichtungen und Gas- und Bremsschaltung, ohne das Lenkrad/Zubehör (Drehknopf, Drehgabel usw.) loszulassen
+- 35.02. Gebrauch der Bedienvorrichtung möglich, ohne Lenkvorrichtung loszulassen
+- 35.03. Gebrauch der Bedienvorrichtung mit der linken Hand möglich, ohne Lenkvorrichtung loszulassen
+- 35.04. Gebrauch der Bedienvorrichtung mit der rechten Hand möglich, ohne Lenkvorrichtung loszulassen
+- 35.05. Gebrauch der Bedienvorrichtung möglich, ohne Lenkvorrichtung und Beschleunigungs- und Bremsvorrichtungen loszulassen
 - 40. Angepasste Lenkung
-  - 40.01 Standardservolenkung
-  - 40.02 Verstärkte Servolenkung
-  - 40.03 Lenkung mit Hilfssystem erforderlich
-  - 40.04 Verlängerte Lenksäule
-  - 40.05 Angepasstes Lenkrad (mit verbreitertem und/oder verstärktem Teil, verkleinertem Lenkraddurchmesser usw.)
-  - 40.06 Höhenverstellbares Lenkrad
-  - 40.07 Senkrechtes Lenkrad
-  - 40.08 Waagrechtes Lenkrad
-  - 40.09 Fußlenkung
-  - 40.10 Andersartig angepasste Lenkung (Steuerknüppel usw.)
-  - 40.11 Drehknopf am Lenkrad
-  - 40.12 Drehgabel am Lenkrad
-  - 40.13 mit Orthese, Tenodese
-- 42. Angepasste(r) Rückspiegel
-  - 42.01 (linker oder) rechter Außenrückspiegel
-  - 42.02 Außenrückspiegel auf dem Kotflügel
-  - 42.03 Zusätzlicher Innenrückspiegel mit Sichterweiterung
-  - 42.04 Innenrückspiegel mit Rundsicht
-  - 42.05 Rückspiegel für toten Winkel
-  - 42.06 Elektrisch bedienbare Außenrückspiegel
-- 43. Angepasster Lenkersitz
-  - 43.01 In der Höhe angepasster Lenkersitz in normalem Abstand zur Lenkung und zu den Pedalen
-  - 43.02 Der Körperform angepasster Lenkersitz
-  - 43.03 Lenkersitz mit Seitenstützen zur Verbesserung der Sitzstabilität
-  - 43.04 Lenkersitz mit Armlehne
-  - 43.05 Verlängerte Gleitschiene des Lenkersitzes
-  - 43.06 Angepasster Sicherheitsgurt
-  - 43.07 Hosenträgergurt
-- 44. Anpassungen an Krafträdern
-  - 44.01 Einzeln gesteuerte Bremsen
-  - 44.02 (angepasste) Handbremse (Vorder- und/oder Hinterrad)
-  - 44.03 (angepasste) Fußbremse (Hinterrad)
-  - 44.04 (angepasster) Beschleunigungsmechanismus
-  - 44.05 (angepasste) Handschaltung und Handkupplung
-  - 44.06 (angepasste) Rückspiegel
-  - 44.07 (angepasste) Bedienungselemente (Fahrtrichtungsanzeiger, Bremsleuchten,...)
-  - 44.08 Sitzhöhe muss im Sitzen die Berührung des Bodens mit beiden Füßen gleichzeitig ermöglichen
+- 40.01. Lenkung mit maximaler Kraft von … N (*) (z. B.: ‚40.01(140N)‘)
+- 40.05. Angepasstes Lenkrad (mit verbreitertem/verstärktem Lenkradteil; verkleinertem Durchmesser usw.)
+- 40.06. Angepasste Position des Lenkrads
+- 40.09. Fußlenkung
+- 40.11. Assistenzeinrichtung am Lenkrad
+- 40.14. Andersartig angepasstes, mit einer Hand/einem Arm bedientes Lenksystem
+- 40.15. Andersartig angepasstes, mit zwei Händen/Armen bedientes Lenksystem
+- 42. Angepasste Einrichtung für die Sicht nach hinten/zur Seite
+- 42.01. Angepasste Einrichtung für die Sicht nach hinten
+- 42.03. Zusätzliche Innenvorrichtung zur Erweiterung der Sicht zur Seite
+- 42.05. Einrichtung für die Sicht in den toten Winkel
+- 43. Sitzposition des Fahrzeugführers
+- 43.01. Höhe des Führersitzes für normale Sicht und in normalem Abstand zum Lenkrad und zu den Pedalen
+- 43.02. Der Körperform angepasster Sitz
+- 43.03. Führersitz mit Seitenstützen zur Verbesserung der Stabilität
+- 43.04. Führersitz mit Armlehne
+- 43.06. Angepasster Sicherheitsgurt
+- 43.07. Sicherheitsgurte mit Unterstützung zur Verbesserung der Stabilität
+- 44. Anpassungen an Krafträdern (obligatorische Verwendung von Untercodes)
+- 44.01. Einzeln gesteuerte Bremsen
+- 44.02. Angepasste Vorderradbremse
+- 44.03. Angepasste Hinterradbremse
+- 44.04. Angepasste Beschleunigungsvorrichtung
+- 44.08. Sitzhöhe muss im Sitzen die Berührung des Bodens mit beiden Füßen gleichzeitig sowie das Balancieren des Kraftrades beim Anhalten und Stehen ermöglichen
+- 44.09. Maximale Betätigungskraft der Vorderradbremse … N (*) (z. B. ‚44.09(140N)‘)
+- 44.10. Maximale Betätigungskraft der Hinterradbremse … N (*) (z. B. ‚44.10(240N)‘)
+- 44.11. Angepasste Fußraste
+- 44.12. Angepasster Handgriff
 - 45. Kraftrad nur mit Seitenwagen
 - 46. Nur dreirädrige Kraftfahrzeuge
-- 50. Beschränkung auf ein bestimmtes Fahrzeug (Angabe der Fahrgestellnummer)
-- 51. Beschränkung auf ein Fahrzeug (unter Angabe des amtlichen Kennzeichens)
-VERWALTUNGSANGELEGENHEITEN
-- 70. Umtausch des Führerscheins Nummer... ausgestellt durch... (ECE-Symbol im Falle eines Drittlandes; zB 70.0123456789.NL)
-- 71. Duplikat des Führerscheins Nummer... (ECE-Symbol im Falle eines Drittlandes; zB 71.987654321.HR)
-- 72. (Anm.: aufgehoben durch BGBl. II Nr. 472/2012)
-- 73. Nur vierrädrige Kraftfahrzeuge der Klasse B1
-- 74. bis 77. (Anm.: aufgehoben durch BGBl. II Nr. 472/2012)
-- 78. Nur Fahrzeuge ohne Kupplungspedal (oder Schalthebel bei Fahrzeugen der Klasse A oder A1)
-- 79. (…) Nur Fahrzeuge, die im Rahmen der Anwendung des Artikels 13 der Richtlinie 2006/126/EG den in Klammern angegebenen Spezifikationen entsprechen
-  - 79.01 Beschränkung auf zweirädrige Kraftfahrzeuge mit und ohne Beiwagen
-  - 79.02 Beschränkung auf dreirädrige Kraftfahrzeuge oder vierrädrige Leichtkraftfahrzeuge der Klasse AM
-  - 79.03 Beschränkung auf dreirädrige Kraftfahrzeuge
-  - 79.04 Beschränkung auf dreirädrige Kraftfahrzeuge mit einem Anhänger mit einer höchstzulässigen Gesamtmasse von 750 kg
-  - 79.05 Krafträder der Klasse A1 mit einem Leistungsgewicht von mehr als 0,1 kW/kg
-  - 79.06 Fahrzeuge der Klasse BE, bei denen die höchstzulässige Gesamtmasse des Anhängers 3500 kg übersteigt
-- 80. Beschränkung auf Besitzer eines Führerscheines, der zum Lenken von dreirädrigen Kraftfahrzeugen der Klasse A berechtigt ist und das 24 Lebensjahr nicht vollendet hat
-- 81. Beschränkung auf Besitzer eines Führerscheines, der zum Lenken von zweirädrigen Kraftfahrzeugen der Klasse A berechtigt ist und das 21. Lebensjahr nicht vollendet hat
-- 90. Codes zur Verwendung in Kombination mit Codes zur Definition von Anpassungen des Fahrzeuges
-  - 90.01 nach links
-  - 90.02 nach rechts
-  - 90.03 links
-  - 90.04 rechts
-  - 90.05 Hand
-  - 90.06 Fuß
-  - 90.07 verwendbar
-- 95. Kraftfahrer, der Inhaber eines Befähigungsnachweises ist und die Befähigungspflicht gemäß Artikel 3 der Richtlinie 2003/59/EG des Rates (Abl. Nr. 226 vom 10. September 2003) bis zum ... erfüllt (zB 95(01.01.2012))
+- 47. Beschränkt auf Fahrzeuge mit mehr als zwei Rädern, die vom Fahrer beim Anfahren, Anhalten und Stehen nicht im Gleichgewicht ausbalanciert werden müssen
+- 50. Beschränkung auf ein bestimmtes Fahrzeug/eine bestimmte Fahrgestellnummer (Angabe der Fahrzeugidentifizierungsnummer)
+In Kombination mit den Codes 01 bis 44 für eine weitere Präzisierung verwendete Buchstaben:
+- a links
+- b rechts
+- c Hand
+- d Fuß
+- e Mitte
+- f Arm
+- g Daumen
+CODES MIT BEGRENZTER VERWENDUNG
+- 61. Beschränkung auf Fahrten bei Tag (z. B. eine Stunde nach Sonnenaufgang und eine Stunde vor Sonnenuntergang)
+- 62. Beschränkung auf Fahrten in einem Umkreis von … km vom Wohnsitz oder innerorts in …/innerhalb der Region …
+- 63. Fahren ohne Beifahrer
+- 64. Beschränkt auf Fahrten mit einer zulässigen Höchstgeschwindigkeit von nicht mehr als … km/h
+- 65. Fahren nur mit Beifahrer, der im Besitz eines Führerscheins von mindestens der gleichwertigen Klasse sein muss
+- 66. Ohne Anhänger
+- 67. Fahren auf Autobahnen nicht erlaubt
+- 68. Kein Alkohol
+- 69. Beschränkt auf Fahrzeuge mit einer alkoholempfindlichen Wegfahrsperre gemäß EN 50436. Angabe eines Ablaufdatums ist fakultativ (z. B. ‚69‘ oder ‚69(01.01.2016)‘)
+ANGABEN FÜR BEHÖRDLICHE ZWECKE
+- 70. Umtausch des Führerscheins Nummer …, ausgestellt durch … (EU/UN-Kennzeichnung im Falle eines Drittlandes, z. B. ‚70.0123456789.NL‘)
+- 71. Duplikat des Führerscheins Nummer … (EU/UN-Kennzeichnung im Falle eines Drittlandes, z. B. ‚71.987654321.HR‘)
+- 73. Nur für vierrädrige Kraftfahrzeuge der Klasse B (B1)
+- 78. Nur Fahrzeuge mit Automatikgetriebe
+- 79. (…) Im Rahmen der Anwendung des Artikels 13 dieser Richtlinie nur Fahrzeuge, die den in Klammern angegebenen Spezifikationen entsprechen.
+- 79.01. Beschränkung auf zweirädrige Kraftfahrzeuge mit oder ohne Beiwagen
+- 79.02. Beschränkung auf dreirädrige Kraftfahrzeuge oder vierrädrige Leichtkraftfahrzeuge der Klasse AM
+- 79.03. Beschränkung auf dreirädrige Kraftfahrzeuge
+- 79.04. Beschränkung auf dreirädrige Kraftfahrzeuge mit einem Anhänger mit einer höchstzulässigen Gesamtmasse von 750 kg
+- 79.05. Krafträder der Klasse A1 mit einem Leistungsgewicht von mehr als 0,1 kW/kg
+- 79.06. Fahrzeuge der Klasse BE, bei denen die höchstzulässige Gesamtmasse des Anhängers 3 500 kg übersteigt
+- 80. Beschränkung auf Inhaber eines Führerscheins, der zum Führen von dreirädrigen Kraftfahrzeugen der Klasse A berechtigt ist und das 24. Lebensjahr nicht vollendet hat
+- 81. Beschränkung auf Inhaber eines Führerscheins, der zum Führen von zweirädrigen Kraftfahrzeugen der Klasse A berechtigt ist und das 21. Lebensjahr nicht vollendet hat
+- 95. Kraftfahrer, der Inhaber eines Befähigungsnachweises ist und die Befähigungspflicht gemäß der Richtlinie 2003/59/EG bis zum … erfüllt (z. B. ‚95(01.01.12)‘)
 - 96. Fahrzeuge der Klasse B mit einem Anhänger mit einer höchstzulässigen Gesamtmasse von mehr als 750 kg, wobei die höchstzulässige Gesamtmasse dieser Fahrzeugkombination mehr als 3 500 kg, jedoch nicht mehr als 4 250 kg beträgt
-- 97. Berechtigt nicht zum Lenken eines Fahrzeuges der Klasse C1, das in den Geltungsbereich der Verordnung (EWG) Nr. 3821/85 des Rates vom 20. Dezember 1985 über das Kontrollgerät im Straßenverkehr fällt
-Bei den Codes 01, 05 und 44 sind Untercodes jedenfalls zu verwenden.
+- 97. Berechtigt nicht zum Führen eines Fahrzeugs der Klasse C1, das in den Geltungsbereich der Verordnung (EWG) Nr. 3821/85 des Rates fällt
+Bei den Codes 01 und 44 sind Untercodes jedenfalls zu verwenden.
 (4) Folgende Zahlencodes mit ausschließlicher Geltung für Österreich sind zu verwenden:
 - 104 Lenkberechtigung ist auf Grund ärztlicher Kontrolluntersuchungen gemäß § 2 Abs. 3 letzter Satz der Führerscheingesetz-Gesundheitsverordnung (FSG-GV) zu verlängern
 - 110 Verlängerung der Probezeit
@@ -213,26 +189,26 @@ Bei den Codes 01, 05 und 44 sind Untercodes jedenfalls zu verwenden.
 - 112 Berufskraftfahrer gemäß § 15 Abs. 1 Z 2 Betriebsordnung für den nichtlinienmäßigen Personenverkehr – BO 1994; BGBl. Nr. 951/1993 idF BGBl. Nr. 1028/1994.
 - 113 Gewerbeprüfung Personenbeförderung gemäß § 15 Abs. 1 Z 2 BO 1994
 - 114. Berechtigung zum Lenken von dreirädrigen Kraftfahrzeugen mit einer Lenkberechtigung für die Klasse B vor Vollendung des 21. Lebensjahres
-- 115. Berechtigung zum Lenken von (allen) Motorrädern mit einer Motorleistung von nicht mehr als 25 kW und einem Verhältnis von Leistung/Leergewicht von nicht mehr als 0,16kW/kg mit einer Lenkberechtigung für die Klasse A2
+- 115. Berechtigung zum Lenken von (allen) Motorrädern mit einer Motorleistung von nicht mehr als 25 kW und einem Verhältnis von Leistung/Leergewicht von nicht mehr als 0,16 kW/kg mit einer Lenkberechtigung für die Klasse A2
 - 116. Berechtigung zum Lenken von vierrädrigen Kraftfahrzeugen mit einer Eigenmasse von nicht mehr als 400 kg mit einer Lenkberechtigung für die Klasse A
-(5) Wird die Lenkberechtigung unter einer Auflage, Befristung oder Beschränkung erteilt, sind die Zahlencodes 01 bis 51 sowie 72 bis 79 zu verwenden.
+(5) Wird die Lenkberechtigung unter einer Auflage, Befristung oder Beschränkung erteilt, sind die Zahlencodes 01 bis 69 sowie 73 bis 79 zu verwenden.
 (6) Wird einer Person ein Führerschein ausgehändigt, in dem ein oder mehrere der in Abs. 3 oder 4 genannten Zahlencodes vermerkt sind, so ist ihr deren Bedeutung in einem Merkblatt zur Kenntnis zu bringen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40146653","since":"2013-01-19","amended_by":"BGBl. II Nr. 472/2012"} -->
+<!-- {"label":"§ 3","id":"NOR40191224","since":"2017-02-07","amended_by":"BGBl. II Nr. 46/2017"} -->
 
 **Vorgangsweise bei der Eintragung**
 § 3. (1) Das Datum der Ersterteilung einer Lenkberechtigung ist für jede Klasse oder Unterklasse bei der Ausstellung von Duplikatführerscheinen oder einem Umtausch gemäß § 40 Abs. 2 oder 4 FSG auf Seite 2 in Spalte 10 erneut einzutragen. Im Fall der Wiedererteilung der Lenkberechtigung ist das Datum der Wiedererteilung einzutragen. Bei der Erteilung einer Lenkberechtigung gemäß § 23 Abs. 3 FSG ist außerdem der Code 70 sowie in Klammern das internationale Unterscheidungszeichen des Staates einzutragen, der die ausländische Lenkberechtigung erteilt hat.
-(2) Bei der Erteilung der Klasse AM ist gegebenenfalls der Berechtigungsumfang am Führerschein mit den Zahlencodes 117 oder 118 einzuschränken. Bei der Erteilung der Klasse A1, A2 oder A sind jeweils auch die Klasse AM sowie die Motorradklassen mit dem geringeren Berechtigungsumfang einzutragen. Ebenso ist die Klasse AM bei der Erteilung der Klassen B und/oder F einzutragen. Die in § 17a Abs. 1 FSG vorgesehene Frist ist auf Seite 1 des Führerscheines unter Punkt 4b einzutragen. Anlässlich jeder Neuausstellung eines Führerscheines ist gleichzeitig die in § 17a Abs. 1 FSG vorgesehene Frist neuerlich zu berechnen und einzutragen.
-(3) Bei der Absolvierung der praktischen Fahrprüfung für die Klasse C(CE) oder D(DE) vor Erreichen des für diese Klassen vorgesehenen Mindestalters (§ 20 Abs. 1 letzter Satz FSG) ist auf Seite 2 des Führerscheines bei der Klasse C1(C1E) oder D1(D1E) in der Spalte 10 das Datum der Erteilung der Lenkberechtigung einzutragen und bei der Klasse C(CE) das Datum des 21. bzw. 24. Geburtstages des Führerscheinbesitzers. In Spalte 11 auf Seite 2 des Führerscheines ist bei der Klasse C1(C1E) oder D1(D1E) das Ende der Gültigkeit dieser Lenkberechtigung, gerechnet ab Erteilung der Lenkberechtigung für die Klasse C1(C1E) oder D1(D1E) und bei der Klasse C(CE) oder D(DE) das gleiche Datum einzutragen. Anlässlich der ersten Wiederholungsuntersuchung für die Klasse C(CE), D(DE) sind die Gültigkeitsdauer für die Klasse C(CE), D(DE) einerseits und C1(C1E), D1(D1E) andererseits gleichzuschalten.
-(4) (Anm.: aufgehoben durch BGBl. II Nr. 472/2012)
+(2) Bei der Erteilung der Klasse AM ist gegebenenfalls der Berechtigungsumfang am Führerschein mit den Zahlencodes 79.01 oder 79.02 einzuschränken. Bei der Erteilung der Klasse A1, A2 oder A sind jeweils auch die Klasse AM sowie die Motorradklassen mit dem geringeren Berechtigungsumfang einzutragen. Ebenso ist die Klasse AM bei der Erteilung der Klassen B und/oder F einzutragen. Die in § 17a Abs. 1 FSG vorgesehene Frist ist auf Seite 1 des Führerscheines unter Punkt 4b einzutragen. Anlässlich jeder Neuausstellung eines Führerscheines ist gleichzeitig die in § 17a Abs. 1 FSG vorgesehene Frist neuerlich zu berechnen und einzutragen.
+(3) Bei der Absolvierung der praktischen Fahrprüfung für die Klasse C(CE) oder D(DE) vor Erreichen des für diese Klassen vorgesehenen Mindestalters (§ 20 Abs. 1 letzter Satz FSG) ist auf Seite 2 des Führerscheines bei der Klasse C1(C1E) oder D1(D1E) in der Spalte 10 das Datum der Erteilung der Lenkberechtigung einzutragen und bei der Klasse C(CE) das Datum des 21. bzw. bei der Klasse D(DE) das Datum des 24. Geburtstages des Führerscheinbesitzers. In Spalte 11 auf Seite 2 des Führerscheines ist bei der Klasse C1(C1E) oder D1(D1E) das Ende der Gültigkeit dieser Lenkberechtigung, gerechnet ab Erteilung der Lenkberechtigung für die Klasse C1(C1E) oder D1(D1E) und bei der Klasse C(CE) oder D(DE) das gleiche Datum einzutragen. Anlässlich der ersten Wiederholungsuntersuchung für die Klasse C(CE), D(DE) sind die Gültigkeitsdauer für die Klasse C(CE), D(DE) einerseits und C1(C1E), D1(D1E) andererseits gleichzuschalten.
+(Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 472/2012)
 (5) Besitzern einer Lenkberechtigung der Klasse B ist auf Antrag ein neuer Führerschein, der den Zahlencode 111 beinhaltet, auszustellen, wenn die Voraussetzungen des § 2 Abs. 1 Z 5 lit. c FSG und des § 7 erfüllt sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40146654","since":"2013-01-19","amended_by":"BGBl. II Nr. 472/2012"} -->
+<!-- {"label":"§ 4","id":"NOR40191225","since":"2017-02-07","amended_by":"BGBl. II Nr. 46/2017"} -->
 
 **Kostenbeitrag**
-§ 4. Im Fall der Verlängerung der Lenkberechtigung für die Klassen C(C1), CE(C1E), D(D1) und DE (D1E) gemäß § 17a Abs. 2 FSG hat der Führerscheinbesitzer einen Kostenbeitrag in der Höhe von 11 Euro an die Behörde zu leisten.
+§ 4. Im Fall der Verlängerung der Lenkberechtigung für die Klassen C(C1), CE(C1E), D(D1) und DE (D1E) gemäß § 17a Abs. 2 FSG hat der Führerscheinbesitzer einen Kostenbeitrag in der Höhe von 12,50 Euro an die Behörde zu leisten.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40146655","since":"2012-12-22","amended_by":"BGBl. II Nr. 472/2012"} -->
@@ -288,11 +264,17 @@ Bei den Codes 01, 05 und 44 sind Untercodes jedenfalls zu verwenden.
 - 15. eine Bescheinigung über die Absolvierung der „Erste Hilfe Ausbildung“ gemäß den „Erste Hilfe Ausbildungsrichtlinien“ der Österreichischen Wasserrettung.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40146658","since":"2013-01-19","amended_by":"BGBl. II Nr. 472/2012"} -->
+<!-- {"label":"§ 6a","id":"NOR40191226","since":"2017-02-07","amended_by":"BGBl. II Nr. 46/2017"} -->
 
 **Praktische Ausbildung zum Erwerb der Lenkberechtigungsklasse A2 und A im stufenweisen Zugang (§ 18a Abs. 1 und 2)**
-§ 6a. (1) Die praktische Ausbildung gemäß § 18a Abs. 1 Z 2 und § 18a Abs. 2 Z 2 FSG hat aus allen im Prüfungsprotokoll für die praktische Fahrprüfung für die Klassen A1, A2 und A angeführten Themenbereichen und Übungen zu bestehen und umfasst sieben Unterrichtseinheiten zu je 50 Minuten. Drei Unterrichtseinheiten entfallen auf Übungen im verkehrsfreien Raum und vier Unterrichtseinheiten auf Fahrten im Verkehr, wobei die Verschiebung von einer Unterrichtseinheit in die eine oder andere Richtung zulässig ist. Die Übungen im verkehrsfreien Raum haben in Gruppen von maximal zehn Personen, die Fahrten im Verkehr in Gruppen von maximal zwei Personen stattzufinden. Jeder Teilnehmer muss während der gesamten Dauer der praktischen Ausbildung über ein Motorrad der Lenkberechtigungsklasse verfügen, die er erwerben möchte und zu dessen Lenken die Lenkberechtigung der jeweils niedrigeren Klasse nicht berechtigt.
-(2) Die in Abs. 1 genannte praktische Ausbildung hat in Fahrschulen stattzufinden und ist von einem Fahrlehrer durchzuführen. Nach Absolvierung der praktischen Ausbildung ist von der Fahrschule eine Bestätigung auszustellen.
+§ 6a. (1) Die praktische Ausbildung gemäß § 18a Abs. 1 Z 2 und § 18a Abs. 2 Z 2 FSG hat aus allen im Prüfungsprotokoll für die praktische Fahrprüfung für die Klassen A1, A2 und A angeführten Themenbereichen und Übungen zu bestehen und umfasst sieben Unterrichtseinheiten zu je 50 Minuten. Drei Unterrichtseinheiten entfallen auf Übungen im verkehrsfreien Raum und vier Unterrichtseinheiten auf Fahrten im Verkehr, wobei die Verschiebung von einer Unterrichtseinheit in die eine oder andere Richtung zulässig ist. Die Übungen im verkehrsfreien Raum haben in Gruppen von maximal zehn Personen, die Fahrten im Verkehr in Gruppen von maximal zwei Personen stattzufinden. Jeder Teilnehmer muss während der gesamten Dauer der praktischen Ausbildung über ein Motorrad der Lenkberechtigungsklasse verfügen, die er erwerben möchte und zu dessen Lenken die Lenkberechtigung der jeweils niedrigeren Klasse nicht berechtigt. Bei den Fahrten im Verkehr hat der Fahrlehrer oder Instruktor die Kandidaten auf einem einspurigen Kraftfahrzeug zu begleiten.
+(2) Die in Abs. 1 genannte praktische Ausbildung hat in Fahrschulen oder in Vereinen von Kraftfahrzeugbesitzern, die Mitglieder des Kraftfahrbeirates sind, stattzufinden und ist von einem Fahrlehrer für die Klasse A oder einem besonders geeigneten Instruktor für die Klasse A gemäß § 4a Abs. 6 FSG durchzuführen. Nach Absolvierung der praktischen Ausbildung ist von der durchführenden Stelle eine Bestätigung auszustellen.
+(3) Die Instruktoren haben während der praktischen Ausbildung eine Bestätigung der Feststellung ihrer Eignung gemäß § 4a Abs. 6 FSG der durchführenden Stelle mitzuführen. Diese hat zu enthalten:
+- 1. die Bezeichnung der durchführenden Stelle,
+- 2. den Namen des Instruktors,
+- 3. das Datum der Entscheidung der Kommission über die Eignung als Instruktor gemäß § 4a Abs. 6 FSG für die Klasse A.
+(4) Für die praktische Ausbildung gilt § 114 Abs. 3 KFG 1967 sinngemäß mit der Maßgabe, dass bei der Durchführung durch geeignete Instruktoren anstelle der Aufschrift „Fahrschule“ die Abkürzung des Vereins von Kraftfahrzeugbesitzern zu verwenden ist.
+(5) Über die praktische Ausbildung sind Aufzeichnungen unter sinngemäßer Anwendung des § 64b Abs. 8 bis 8b KDV 1967 zu führen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40146661","since":"2012-12-22","amended_by":"BGBl. II Nr. 472/2012"} -->
@@ -319,13 +301,13 @@ Bei den Codes 01, 05 und 44 sind Untercodes jedenfalls zu verwenden.
 (4) Wurde einer Person mit Wohnsitz (§ 5 Abs. 1 Z 1 FSG) in Österreich vor In-Kraft-Treten des FSG auf Grund einer im EWR erteilten Lenkberechtigung ein österreichischer Führerschein ausgestellt, der jedoch nicht alle Klassen der ausländischen Lenkberechtigung umfasst, so kann diese Person beantragen, dass ihr ein neuer Führerschein ausgestellt wird, der auch diese im alten österreichischen Führerschein nicht eingetragenen Klassen des ausländischen Führerscheines umfasst, sofern die Gültigkeit dieser ausländischen Lenkberechtigung nicht bereits abgelaufen ist. Die Fristberechnung gemäß § 15 Abs. 3 zweiter Satz FSG ist zu beachten. Lenkberechtigungen der Klassen C(C1), CE(C1E), D(D1) und DE(D1E) sind jedoch auf fünf Jahre, ab dem vollendeten 60. Lebensjahr nur mehr auf zwei Jahre, gerechnet ab dem Datum der Erteilung, zu befristen. Für diese Neuausstellung eines Führerscheines sind sowohl der bisherige österreichische Führerschein als auch der nationale Führerschein, sofern er dem Antragsteller überlassen wurde, der Behörde abzuliefern.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40169659","since":"2015-03-13","amended_by":"BGBl. II Nr. 54/2015"} -->
+<!-- {"label":"§ 9","id":"NOR40191227","since":"2017-02-07","amended_by":"BGBl. II Nr. 46/2017"} -->
 
 **Gleichwertigkeit von Nicht-EWR-Führerscheinen**
 § 9. (1) Die Lenkberechtigung folgender Nicht-EWR-Staaten gilt gemäß § 23 Abs. 3 Z 5 FSG als unter den gleichen Voraussetzungen erteilt wie in Österreich:
-- 1. für alle Klassen: Andorra, Guernsey, Insel Man, Japan, Jersey, Monaco, San Marino, Schweiz;
+- 1. für alle Klassen: Andorra, Guernsey, Insel Man, Japan, Jersey, Monaco, San Marino, Schweiz, Serbien;
 - 2. für die Klasse B: Australien, Bosnien-Herzegowina, Hong Kong, Israel, Kanada, Makedonien, Republik Südafrika, Republik Südkorea (wenn sie nach dem 1. Jänner 1997 erteilt wurde), Vereinigte Arabische Emirate, Vereinigte Staaten von Amerika.
-(2) Der umgeschriebene Führerschein ist von der Behörde einzubehalten und der Ausstellungsbehörde zu übermitteln. Wird ein Führerschein nicht für alle darin eingetragenen Klassen umgeschrieben, so ist bei den umgeschriebenen Klassen der Vermerk „gilt nicht in Österreich“ anzubringen und der Führerschein dem Besitzer wieder auszuhändigen. Kann der Vermerk auf Grund der Beschaffenheit des Führerscheines nicht angebracht werden, so ist der Führerschein von der Behörde aufzubewahren und dem Besitzer bei einer etwaigen Wiederausreise oder Aufgabe des österreichischen Wohnsitzes (§ 5 Abs. 1 Z 1 FSG) diesem auf Antrag im Austausch gegen den österreichischen Führerschein wieder auszuhändigen.
+(2) Der umgeschriebene Führerschein ist von der Behörde einzubehalten und der Ausstellungsbehörde zu übermitteln. In besonders berücksichtigungswürdigen Fällen kann von der Übermittlung der Führerscheine abgesehen werden. Wird ein Führerschein nicht für alle darin eingetragenen Klassen umgeschrieben, so ist bei den umgeschriebenen Klassen der Vermerk „gilt nicht in Österreich“ anzubringen und der Führerschein dem Besitzer wieder auszuhändigen. Kann der Vermerk auf Grund der Beschaffenheit des Führerscheines nicht angebracht werden, so ist der Führerschein von der Behörde aufzubewahren und dem Besitzer bei einer etwaigen Wiederausreise oder Aufgabe des österreichischen Wohnsitzes (§ 5 Abs. 1 Z 1 FSG) diesem auf Antrag im Austausch gegen den österreichischen Führerschein wieder auszuhändigen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40156573","since":"2013-10-03","amended_by":"BGBl. II Nr. 290/2013"} -->
@@ -351,7 +333,7 @@ Bei den Codes 01, 05 und 44 sind Untercodes jedenfalls zu verwenden.
 (5) Die ausbildende Stelle hat die Aufzeichnungen über die Ausbildung und Prüfung von Bewerbern um eine Lenkberechtigung für die Klasse AM drei Jahre lang aufzubewahren und auf Verlangen der Behörde zur Einsichtnahme vorzulegen.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40169660","since":"2015-03-16","amended_by":"BGBl. II Nr. 54/2015"} -->
+<!-- {"label":"§ 13a","id":"NOR40191228","since":"2017-02-07","amended_by":"BGBl. II Nr. 46/2017"} -->
 
 **5. Abschnitt**
 **Zweite Ausbildungsphase**
@@ -391,12 +373,18 @@ Die Fahrten gemäß Z 1 und 3 sind im Fall der Absolvierung der Perfektionsfahrt
 - 7. Anwenden des Sekundentrainings und der Blicktechnik,
 - 8. Gefahrenvermeidungstraining,
 - 9. Dynomentraining und 3A-Training.
-Die Perfektionsfahrt und das Gespräch sind nach Möglichkeit in Gruppen durchzuführen, deren Größe höchstens zwei Teilnehmer betragen darf. Die Dauer der Perfektionsfahrt hat insgesamt zwei Unterrichtseinheiten zu betragen, wobei auf die Fahrt und auf das Gespräch je eine Unterrichtseinheit entfallen. Nach Wahl der Teilnehmer kann die Perfektionsfahrt auch in Gruppen von bis zu vier Teilnehmern durchgeführt werden. Diesfalls hat der Umfang der Perfektionsfahrt vier Unterrichtseinheiten zu umfassen, wobei auf die Fahrt drei Unterrichtseinheiten und auf das Gespräch eine Unterrichtseinheit zu entfallen haben. Unabhängig von der gewählten Variante ist das Gespräch nach Möglichkeit auf die Pausen zwischen der Fahrt aufzuteilen. Während der Perfektionsfahrt muss vom Ausbildner zu den Teilnehmern eine Funkverbindung bestehen, mittels derer Anweisungen und Hinweise gegeben werden können. Die Teilnehmer haben die Perfektionsfahrt auf einem Motorrad zu absolvieren, zu dessen Lenken sie unbeschadet des § 4a Abs. 5 letzter Satz FSG befugt sind. Dabei sollte nach Möglichkeit unter Berücksichtigung der Fähigkeiten des Teilnehmers ein Fahrzeug der jeweils höchsten Lenkberechtigungsklasse verwendet werden, die der Betreffende besitzt.
-(4) Die Perfektionsfahrt darf auch mit anderen als Schulfahrzeugen durchgeführt werden und ist im Rahmen des Betriebes einer Fahrschule abzuhalten. Die Perfektionsfahrt darf nur von folgenden Personen durchgeführt werden:
+Die Perfektionsfahrt und das Gespräch sind nach Möglichkeit in Gruppen durchzuführen, deren Größe höchstens zwei Teilnehmer betragen darf. Die Dauer der Perfektionsfahrt hat insgesamt zwei Unterrichtseinheiten zu betragen, wobei auf die Fahrt und auf das Gespräch je eine Unterrichtseinheit entfallen. Nach Wahl der Teilnehmer kann die Perfektionsfahrt auch in Gruppen von bis zu vier Teilnehmern durchgeführt werden. Diesfalls hat der Umfang der Perfektionsfahrt vier Unterrichtseinheiten zu umfassen, wobei auf die Fahrt drei Unterrichtseinheiten und auf das Gespräch eine Unterrichtseinheit zu entfallen haben. Unabhängig von der gewählten Variante ist das Gespräch nach Möglichkeit auf die Pausen zwischen der Fahrt aufzuteilen. Während der Perfektionsfahrt muss vom Ausbildner zu den Teilnehmern eine Funkverbindung bestehen, mittels derer Anweisungen und Hinweise gegeben werden können. Die Teilnehmer haben die Perfektionsfahrt auf einem Motorrad zu absolvieren, zu dessen Lenken sie unbeschadet des § 4a Abs. 5 letzter Satz FSG befugt sind. Dabei sollte nach Möglichkeit unter Berücksichtigung der Fähigkeiten des Teilnehmers ein Fahrzeug der jeweils höchsten Lenkberechtigungsklasse verwendet werden, die der Betreffende besitzt. Bei der Perfektionsfahrt hat der Fahrlehrer oder Instruktor die Kandidaten auf einem einspurigen Kraftfahrzeug zu begleiten.
+(4) Die Perfektionsfahrt darf auch mit anderen als Schulfahrzeugen durchgeführt werden und ist im Rahmen des Betriebes einer Fahrschule abzuhalten. Perfektionsfahrten für die Klassen A1, A2 und A dürfen auch von Vereinen von Kraftfahrzeugbesitzern, sofern sie im Kraftfahrbeirat vertreten sind, abgehalten werden. Die Perfektionsfahrt darf nur von folgenden Personen durchgeführt werden:
 - 1. Fahrlehrer oder Fahrschullehrer im Sinne des § 7 Abs. 1 der Verordnung über die vorgezogene Lenkberechtigung für die Klasse B (FSG-VBV, BGBl. II Nr. 54/1999 in der Fassung BGBl. II Nr. 496/2002)
 - 2. Fahrlehrer, die folgende Voraussetzungen erfüllen:
   - a. eine mindestens einjährige praktische Tätigkeit als Fahrlehrer und
-  - b. die Absolvierung einer Schulung im Ausmaß von acht Stunden (wovon sechs Stunden auf die fachspezifischen Inhalte und gesetzlichen Grundlagen und zwei Stunden auf die psychologischen Grundlagen zur Gesprächsführung, die auch in Gruppen von bis zu drei Teilnehmern durchgeführt werden können, entfallen) absolviert haben.
+  - b. die Absolvierung einer Schulung im Ausmaß von acht Stunden (wovon sechs Stunden auf die fachspezifischen Inhalte und gesetzlichen Grundlagen und zwei Stunden auf die psychologischen Grundlagen zur Gesprächsführung, die auch in Gruppen von bis zu drei Teilnehmern durchgeführt werden können, entfallen) absolviert haben
+- 3. besonders geeignete Instruktoren für die Klasse A gemäß § 4a Abs. 6 FSG.
+(4a) Die Instruktoren haben während der Perfektionsfahrt eine Bestätigung der Feststellung ihrer Eignung gemäß § 4a Abs. 6 FSG der durchführenden Stelle mitzuführen. Diese hat zu enthalten:
+- 1. die Bezeichnung der durchführenden Stelle,
+- 2. den Namen des Instruktors,
+- 3. das Datum der Entscheidung der Kommission über die Eignung als Instruktor gemäß § 4a Abs. 6 FSG für die Klasse A.
+(4b) Über die Durchführung der Perfektionsfahrten sind Aufzeichnungen unter sinngemäßer Anwendung des § 64b Abs. 8 bis 8b KDV 1967 zu führen.
 (5) Eine Unterrichtseinheit im Sinne der §§ 13a bis 13c hat 50 Minuten zu betragen.
 
 ## § 13b
@@ -543,11 +531,11 @@ Der praktische Teil hat zwei Unterrichtseinheiten zu umfassen und hat die richti
 Diese Stellen haben über geeignete Vortragende, geeignete Kursräume und entsprechendes Lehrmaterial zu verfügen.
 
 ## § 13f
-<!-- {"label":"§ 13f","id":"NOR40109662","since":"2009-09-01","amended_by":"BGBl. II Nr. 274/2009"} -->
+<!-- {"label":"§ 13f","id":"NOR40191229","since":"2017-02-07","amended_by":"BGBl. II Nr. 46/2017"} -->
 
 **Anordnung besonderer Maßnahmen**
 § 13f. (1) Für die in § 30a Abs. 2 FSG genannten Delikte sind von der Behörde besondere Maßnahmen wie folgt anzuordnen:
-- 1. bei Delikten gemäß § 30a Abs. 2 Z 1, 2, 3 und 5 FSG eine Nachschulung gemäß § 4a FSG-NV;
+- 1. bei Delikten gemäß § 30a Abs. 2 Z 1, 2 und 5 FSG eine Nachschulung gemäß § 4a FSG-NV;
 - 1a. bei Delikten gemäß § 30a Abs. 2 Z 13 FSG einen Kurs über geeignete Maßnahmen zur Kindersicherung;
 - 2. bei Delikten gemäß § 30a Abs. 2 Z 4, 6, 7 und 11 FSG eine Perfektionsfahrt gemäß § 13a, bei Delikten gemäß § 30a Abs. 2 Z 4, 6 und 7 FSG kann anstelle der Perfektionsfahrt ein Fahrsicherheitstraining angeordnet werden, wenn die Deliktsbegehung auf mangelnde Fahrzeugbeherrschung zurückzuführen ist;
 - 3. bei Delikten gemäß § 30a Abs. 2 Z 9, 10 und 12 FSG, bei letzterem sofern ein Kraftfahrzeug mit nicht entsprechend gesicherter Beladung gelenkt wurde, einen Vortrag oder ein Seminar über geeignete Ladungssicherung gemäß § 13e Abs. 2, bei Delikten gemäß § 30a Abs. 2 Z 12 FSG, sofern ein Kraftfahrzeug gelenkt wurde, dessen technischer Zustand eine Gefährdung der Verkehrssicherheit darstellt, ein Fahrsicherheitstraining gemäß § 13b oder, wenn vor Fahrtantritt keine Fahrzeugkontrolle durchgeführt worden ist, eine Perfektionsfahrt gemäß § 13a;
@@ -589,7 +577,7 @@ Die Kursbesuchsbestätigung hat Ort und Datum der Absolvierung des Verkehrscoach
 In diesen Preisen sind alle Zuschläge enthalten („Inklusivpreise“). Im Fall von fremdsprachigen Kursteilnehmern kann von der organisierenden Institution ein Dolmetscher beigezogen werden. Die Kosten dafür sind von dem oder den Kursteilnehmern zu tragen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40169664","since":"2015-03-13","amended_by":"BGBl. II Nr. 54/2015"} -->
+<!-- {"label":"§ 16","id":"NOR40191230","since":"2017-02-07","amended_by":"BGBl. II Nr. 46/2017"} -->
 
 **VIII. Abschnitt**
 **Inkrafttreten**
@@ -607,6 +595,7 @@ Führerscheine, die nicht dem § 1 und dem Muster der Anlage 1 in der Fassung BG
 (9) § 2 Abs. 1, 3 und 4, § 3 Abs. 2, 3 und 5, § 4, § 6 Abs. 1, § 6a, § 8 Abs. 1 und 4, die Überschrift des IV. Abschnittes, § 11 Abs. 1, 4 und 5, § 13a Abs. 3a, § 13b Abs. 3, die Überschrift des § 13c, § 13c Abs. 1, 2, 5 und 6 und die Anlagen 1 bis 3 treten mit 19. Jänner 2013 in Kraft. § 8 Abs. 2 und 3, § 10, § 12 und § 13 sowie Anlage 4 treten mit 19. Jänner 2013 außer Kraft.
 (10) Anlage 1 in der Fassung BGBl. II Nr. 290/2013 tritt mit 1. November 2013 in Kraft. Führerscheine nach dem Muster der bisherigen Rechtslage dürfen bis 1. März 2014 ausgegeben (versendet) werden.
 (11) § 2 Abs. 1, § 6 Abs. 6, § 9 Abs. 1, § 13b Abs. 5 und 6, § 13c Abs. 3 und § 15 Abs. 3 jeweils in der Fassung BGBl. II Nr. 54/2015 treten mit Ablauf des Tages der Kundmachung in Kraft. § 13a Abs. 3a in der Fassung BGBl. II Nr. 54/2015 tritt mit 16. März 2015 in Kraft und gilt für alle Perfektionsfahrten, die ab diesem Zeitpunkt durchgeführt werden. Berechtigungen gemäß § 13b Abs. 6 über die vor dem Inkrafttreten des § 13b Abs. 6 in der Fassung der Verordnung BGBl II. Nr. 54/2015 entschieden wurde, bleiben nach dem Inkrafttreten für weitere 10 Jahre aufrecht.
+(12) § 2 Abs. 3 und 5, § 3 Abs. 2 und 3, § 4, § 6a Abs. 1 bis 5, § 9 Abs. 1 und 2, § 13a Abs. 3a und Abs. 4 bis 4b und § 13f Abs. 1 jeweils in der Fassung BGBl. II Nr. 46/2017 treten am Tag nach der Kundmachung der genannten Verordnung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40156576","since":"2013-11-01","amended_by":"BGBl. II Nr. 290/2013"} -->
