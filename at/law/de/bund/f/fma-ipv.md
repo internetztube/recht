@@ -41,7 +41,7 @@ language_status: "official"
 § 2. Die Incoming-Plattform ist eine webbasierte Applikation der FMA und der OeNB, welche über die Webauftritte von OeNB und FMA erreichbar ist und die, soweit gesetzlich vorgesehen, der gleichzeitigen Übermittlung von Daten, Meldungen und Dokumenten an beide Institutionen ausschließlich auf elektronischem Weg dient. Sie gewährleistet ein hohes Sicherheitsniveau durch ein mehrstufiges, vollständiges Source-Code-Audit bei der Zertifizierung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40174553","since":"2015-08-26","amended_by":"BGBl. II Nr. 238/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40191409","since":"2017-02-18","amended_by":"BGBl. II Nr. 52/2017"} -->
 
 **In-Kraft-Treten**
 § 3. (1) Diese Verordnung tritt mit 1. Juli 2010 in Kraft.
@@ -49,3 +49,4 @@ language_status: "official"
 (3) § 1 Z 7 und § 2 erster Satz in der Fassung der Verordnung BGBl. II Nr. 384/2012 treten mit 1. Jänner 2013 in Kraft. § 1 Z 8 in der Fassung der Verordnung BGBl. II Nr. 384/2012 tritt mit 1. Juli 2013 in Kraft.
 (4) § 1 Z 1, 1a, 7, 8 und 9 in der Fassung der Verordnung BGBl. II Nr. 319/2013 tritt mit 1. Jänner 2014 in Kraft.
 (5) § 1 Abs. 1 Z 10 und Abs. 2 Z 1 in der Fassung der Verordnung BGBl. II Nr. 238/2015 tritt mit 1. September 2015 in Kraft. § 1 Abs. 1 Z 11 und Abs. 2 Z 2 und 3 in der Fassung der Verordnung BGBl. II Nr. 238/2015 tritt mit 1. Jänner 2016 in Kraft.
+(6) § 1 Abs. 1 Z 1 bis 13 und Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 52/2017 tritt mit 1. April 2017 in Kraft.
