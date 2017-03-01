@@ -38,7 +38,7 @@ In diesem Fall darf jedenfalls ein leichter Anhänger gezogen werden. Ein andere
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 61/2011)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40184995","since":"2016-10-01","amended_by":"BGBl. I Nr. 68/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40188559","since":"2017-03-01","amended_by":"BGBl. I Nr. 15/2017"} -->
 
 **Umfang der Lenkberechtigung**
 § 2. (1) Die Lenkberechtigung darf nur für folgende Klassen von Kraftfahrzeugen gemäß § 2 KFG 1967 erteilt werden:
@@ -85,6 +85,12 @@ In diesem Fall darf jedenfalls ein leichter Anhänger gezogen werden. Ein andere
 jeweils mit einer Bauartgeschwindigkeit von nicht mehr als 50 km/h sowie
   - f) Einachszugmaschinen, die mit einem anderen Fahrzeug oder Gerät so verbunden sind, dass sie mit diesem ein einziges Kraftfahrzeug bilden, das nach seiner Eigenmasse und seiner Bauartgeschwindigkeit einer Zugmaschine mit einer Bauartgeschwindigkeit von nicht mehr als 25 km/h entspricht und
   - g) Sonderkraftfahrzeuge.
+(1a) Abweichend von Abs. 1 Z 5 lit. a umfasst die Klasse B auch Kraftwagen, deren höchstzulässige Gesamtmasse mehr als 3500 kg, aber nicht mehr als 4250 kg beträgt, sofern
+- 1. sie elektrisch angetrieben werden,
+- 2. sie für den Gütertransport eingesetzt werden,
+- 3. mit diesem Kraftwagen keine Anhänger gezogen werden und
+- 4. der Lenker eine zusätzliche Ausbildung im Ausmaß von fünf Unterrichtseinheiten absolviert hat und der Code 120 in den Führerschein eingetragen ist.
+Diese Berechtigung gilt nur für den Verkehr in Österreich. Die näheren Bestimmungen über den Inhalt der Ausbildung gemäß Z 4 und die Ausbildungsbestätigung sind vom Bundesminister für Verkehr, Innovation und Technologie durch Verordnung festzusetzen.
 (2) Das Ziehen eines Anhängers mit Kraftfahrzeugen der nachfolgend genannten Klassen ist in folgendem Umfang gestattet:
 - 1. Klassen AM, A1, A2, A: ein Anhänger gemäß § 104 Abs. 5 KFG 1967;
 - 2. mit einem Zugfahrzeug der Klasse B:
@@ -238,7 +244,7 @@ Der Bewerber um eine Lenkberechtigung hat den Antrag auf Erteilung einer Lenkber
 (7) Vor der Erteilung einer Lenkberechtigung an einen Antragsteller aus einem anderen EWR-Staat, der seinen Wohnsitz (Abs. 1 Z 1) nach Österreich verlegt hat, hat sich die Behörde durch Anfrage bei der zuständigen Behörde des Herkunftstaates des Antragstellers zu vergewissern, dass dieser keine Lenkberechtigung für die betreffende Klasse besitzt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40172236","since":"2016-01-01","amended_by":"BGBl. I Nr. 74/2015"} -->
+<!-- {"label":"§ 6","id":"NOR40188561","since":"2017-03-01","amended_by":"BGBl. I Nr. 15/2017"} -->
 
 **2. Abschnitt**
 **Voraussetzungen für die Erteilung einer Lenkberechtigung**
@@ -258,7 +264,7 @@ Der Bewerber um eine Lenkberechtigung hat den Antrag auf Erteilung einer Lenkber
 - 11. Klasse F:
   - a) vollendetes 16. Lebensjahr, beschränkt auf landwirtschaftliche Fahrzeuge unter Nachweis der erforderlichen geistigen und körperlichen Reife und unter Vorschreibung von nach den Erfordernissen der Verkehrs- und Betriebssicherheit nötigen Auflagen oder zeitlichen, örtlichen oder sachlichen Beschränkungen der Gültigkeit dieser Lenkberechtigung,
   - b) vollendetes 18. Lebensjahr.
-(2) Bewerber um eine Lenkberechtigung dürfen unbeschadet der Bestimmungen des Abs. 5, des § 18a Abs. 4 und des § 19 Abs. 1 frühestens sechs Monate vor Vollendung des für die angestrebte Lenkberechtigung erforderlichen Mindestalters mit der theoretischen und praktischen Ausbildung in Fahrschulen beginnen.
+(2) Bewerber um eine Lenkberechtigung dürfen unbeschadet der Bestimmungen des Abs. 5, des § 18 Abs. 1, des § 18a Abs. 4 und des § 19 Abs. 1 frühestens sechs Monate vor Vollendung des für die angestrebte Lenkberechtigung erforderlichen Mindestalters mit der theoretischen und praktischen Ausbildung in Fahrschulen beginnen.
 (3) Bewerber um eine Lenkberechtigung dürfen bei Fahrten, die sie im Zuge ihrer Ausbildung durchführen, ein Kraftfahrzeug nur in Betrieb nehmen und lenken, wenn der Alkoholgehalt des Blutes nicht mehr als 0,1 g/l (0,1 Promille) oder der Alkoholgehalt der Atemluft nicht mehr als 0,05 mg/l beträgt. Diese Bestimmung gilt ebenfalls für Besitzer einer Lenkberechtigung für die Klasse F bis zur Vollendung des 20. Lebensjahres.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 152/2005)
 (5) Für Lehrlinge für den Beruf „Berufskraftfahrer“ gemäß der Verordnung des Bundesministers für wirtschaftliche Angelegenheiten, BGBl. II Nr. 190/2007, gilt abweichend von den Abs. 2 und 4:
@@ -655,7 +661,7 @@ Spätestens mit Ablauf des Kalenderjahres, in dem die logische Löschung erfolgt
 (3) Die in Abs. 1 und 2 genannten Fristen sind vom Zeitpunkt der behördlichen Entscheidung der Verlängerung des Führerscheines oder der Lenkberechtigung zu berechnen. Im Fall der Ausdehnung der Klasse B auf eine der in Abs. 2 genannten Klassen sind stets auch die Fristen der in Abs. 1 genannten Lenkberechtigungsklassen ausgehend vom Erteilungsdatum der neu erteilten Klassen neu zu berechnen. Dies gilt auch für den Fall der Verlängerung oder der Wiedererteilung der Lenkberechtigung für die Klassen C(C1), CE (C1E), D(D1) und DE(D1E).
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40188564","since":"2017-01-18","amended_by":"BGBl. I Nr. 15/2017"} -->
+<!-- {"label":"§ 18","id":"NOR40188570","since":"2017-03-01","amended_by":"BGBl. I Nr. 15/2017"} -->
 
 **Lenkberechtigung für die Klasse AM**
 § 18. (1) Eine Lenkberechtigung für die Klasse AM darf nur erteilt werden, wenn der Antragsteller
