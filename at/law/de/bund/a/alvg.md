@@ -235,7 +235,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 (8) Sonstige Zeiten der Versicherung in der Arbeitslosenversicherung gemäß Abs. 4 lit. a sind auf die Anwartschaft nur anzurechnen, soweit für diese Beiträge entrichtet wurden.
 
 ## Art. 2 § 15
-<!-- {"label":"Art. 2 § 15","id":"NOR40176618","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"Art. 2 § 15","id":"NOR40182407","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 § 15. (1) Die Rahmenfrist (§ 14 Abs. 1 bis 3) verlängert sich um höchstens fünf Jahre um Zeiträume, in denen der Arbeitslose im Inland
 - 1. in einem arbeitslosenversicherungsfreien Dienstverhältnis gestanden ist;
@@ -260,7 +260,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 - 3. wegen Invalidität, Berufsunfähigkeit oder Minderung der Erwerbsfähigkeit, die nach ihrem Ausmaß der Arbeitsunfähigkeit gemäß § 8 gleichkommt, eine Pension aus der gesetzlichen Pensionsversicherung bezogen hat;
 - 4. einen nahen Angehörigen (eine nahe Angehörige) mit Anspruch auf Pflegegeld mindestens in Höhe der Stufe 3 gemäß § 5 des Bundespflegegeldgesetzes (BPGG), BGBl. Nr. 110/1993, oder nach den Bestimmungen der Landespflegegeldgesetze in häuslicher Umgebung gepflegt hat und gemäß § 18b ASVG oder § 77 Abs. 6 ASVG oder § 28 Abs. 6 BSVG oder § 33 Abs. 9 GSVG in der Pensionsversicherung versichert war;
 - 5. ein behindertes Kind gepflegt hat und entweder gemäß § 18a ASVG oder gemäß § 8 Abs. 1 Z 2 lit. g ASVG, § 3 Abs. 3 Z 4 GSVG oder § 4a Z 4 BSVG in der Pensionsversicherung versichert war oder Ersatzzeiten für Kindererziehung gemäß § 227a ASVG erworben hat;
-- 6. Kinderbetreuungsgeld bezogen hat.
+- 6. Kinderbetreuungsgeld oder Familienzeitbonus nach dem Familienzeitbonusgesetz (FamZeitbG), BGBl. I Nr. 53/2016, bezogen hat.
 (4) Die Rahmenfrist verlängert sich weiters um Zeiträume, in denen der Arbeitslose im Ausland eine der in Abs. 3 angeführten vergleichbaren Leistungen wegen Invalidität, Berufsunfähigkeit oder Minderung der Erwerbsfähigkeit oder Krankheit bezogen hat, soweit mit dem betreffenden Staat zwischenstaatliche Regelungen über Arbeitslosenversicherung getroffen wurden oder dies in internationalen Verträgen festgelegt ist.
 (5) Die Rahmenfrist verlängert sich um Zeiträume einer der Pflichtversicherung in der Pensionsversicherung unterliegenden oder gemäß § 5 GSVG von der Pflichtversicherung in der Pensionsversicherung ausgenommenen Erwerbstätigkeit, wenn davor mindestens fünf Jahre arbeitslosenversicherungspflichtiger Beschäftigung liegen. In den übrigen Fällen verlängert sich die Rahmenfrist um höchstens fünf Jahre um Zeiträume einer der Pflichtversicherung in der Pensionsversicherung unterliegenden oder gemäß § 5 GSVG von der Pflichtversicherung in der Pensionsversicherung ausgenommenen Erwerbstätigkeit.
 (6) Der Bundesminister für Arbeit, Gesundheit und Soziales kann, wenn sich die Notwendigkeit hiezu herausstellt, durch Verordnung bestimmen, daß auch andere Tatbestände eine Verlängerung der Rahmenfrist bewirken.
@@ -444,12 +444,12 @@ beantragt haben, kann bis zur Entscheidung über ihren Antrag auf diese Leistung
 (Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 77/2004)
 
 ## Art. 2 § 26
-<!-- {"label":"Art. 2 § 26","id":"NOR40178437","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"Art. 2 § 26","id":"NOR40182408","since":"2017-03-01"} -->
 
 **Abschnitt 2**
 **Leistungen zur Beschäftigungsförderung**
 **Weiterbildungsgeld**
-§ 26. (1) Personen, die eine Bildungskarenz gemäß § 11 oder eine Freistellung gegen Entfall des Arbeitsentgeltes gemäß § 12 AVRAG in Anspruch nehmen und die Anwartschaft auf Arbeitslosengeld erfüllen, gebührt für die vereinbarte Dauer ein Weiterbildungsgeld in der Höhe des Arbeitslosengeldes, mindestens jedoch in der Höhe des Kinderbetreuungsgeldes gemäß § 3 Abs. 1 KBGG, bei Erfüllung der nachstehenden Voraussetzungen:
+§ 26. (1) Personen, die eine Bildungskarenz gemäß § 11 oder eine Freistellung gegen Entfall des Arbeitsentgeltes gemäß § 12 AVRAG in Anspruch nehmen und die Anwartschaft auf Arbeitslosengeld erfüllen, gebührt für die vereinbarte Dauer ein Weiterbildungsgeld in der Höhe des Arbeitslosengeldes, mindestens jedoch in der Höhe von 14,53 Euro täglich, bei Erfüllung der nachstehenden Voraussetzungen:
 - 1. Bei einer Bildungskarenz gemäß § 11 AVRAG muss die Teilnahme an einer im Wesentlichen der Dauer der Bildungskarenz entsprechenden Weiterbildungsmaßnahme nachgewiesen werden. Das Ausmaß der Weiterbildungsmaßnahme muss mindestens 20 Wochenstunden, bei Personen mit Betreuungsverpflichtungen für Kinder bis zum vollendeten siebenten Lebensjahr, für die keine längere Betreuungsmöglichkeit besteht, mindestens 16 Wochenstunden betragen. Umfasst die Weiterbildungsmaßnahme nur eine geringere Wochenstundenanzahl, so ist nachzuweisen, dass zur Erreichung des Ausbildungszieles zusätzliche Lern- und Übungszeiten in einem Ausmaß erforderlich sind, dass insgesamt eine vergleichbare zeitliche Belastung besteht. Eine praktische Ausbildung darf nicht beim karenzierenden Arbeitgeber stattfinden, es sei denn, dass die Ausbildung nur dort möglich ist.
 - 2. Bei einer Freistellung gegen Entfall des Arbeitsentgeltes gemäß § 12 AVRAG muss die Einstellung einer nicht nur geringfügig beschäftigten Ersatzarbeitskraft, die zuvor Arbeitslosengeld oder Notstandshilfe bezogen hat, nachgewiesen werden.
 - 3. Innerhalb einer Rahmenfrist von vier Jahren kann, unabhängig davon ob eine Bildungskarenz oder eine Freistellung gegen Entfall des Arbeitsentgelts vorliegt, insgesamt längstens ein Jahr Weiterbildungsgeld bezogen werden. Wenn die Weiterbildungsmaßnahme in Teilen stattfindet, kann das Weiterbildungsgeld innerhalb einer Rahmenfrist von vier Jahren fortbezogen werden. Wurde innerhalb der Rahmenfrist bereits Bildungsteilzeitgeld (§ 26a) bezogen, so ist der Zeitraum, in dem Bildungsteilzeitgeld bezogen wurde, zur Hälfte auf die Bezugsdauer für Weiterbildungsgeld anzurechnen. Bruchteile von Tagen bleiben außer Betracht. Die Anwartschaft ist nur bei der ersten Inanspruchnahme von Weiterbildungsgeld oder Bildungsteilzeitgeld innerhalb des Vierjahreszeitraumes zu erbringen. Wurde innerhalb der Rahmenfrist zuerst Bildungsteilzeitgeld bezogen, so ist das Weiterbildungsgeld zum Zeitpunkt der ersten Geltendmachung des Weiterbildungsgeldes innerhalb des Vierjahreszeitraumes zu bemessen.
