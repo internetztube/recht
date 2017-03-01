@@ -118,6 +118,15 @@ language_status: "official"
 (4) Rechtsgeschäfte, die dem Verbot des Abs. 1 zuwiderlaufen, sind nichtig, soweit keine Ausnahme gemäß Abs. 2 bewilligt wurde.
 (5) Sportliche Zwecke im Sinne des Abs. 2 umfassen auch die Mitgliedschaft in einer traditionellen Schützenvereinigung; eine Bewilligung gemäß Abs. 2 für ein Mitglied einer traditionellen Schützenvereinigung ist auf den in § 35 Abs. 2 Z 3 umschriebenen Umfang beschränkt.
 
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR40189787","since":"2017-03-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+
+**Drittstaatsangehörige**
+§ 11a. Der Erwerb, der Besitz und das Führen von Schusswaffen und Munition ist verboten:
+- 1. unrechtmäßig im Bundesgebiet aufhältigen Drittstaatsangehörigen,
+- 2. sonstigen Drittstaatsangehörigen, die den Mittelpunkt ihrer Lebensbeziehungen im Bundesgebiet haben und nicht über einen Aufenthaltstitel „Daueraufenthalt – EU“ (§ 8 Abs. 1 Z 7 Niederlassungs- und Aufenthaltsgesetz – NAG, BGBl. I Nr. 100/2005) verfügen; eine Hauptwohnsitzmeldung gilt dabei jedenfalls als Begründung des Mittelpunkts der Lebensbeziehungen im Bundesgebiet,
+- 3. Asylwerbern (§ 2 Abs. 1 Z 14 Asylgesetz 2005 – AsylG 2005, BGBl. I Nr. 100/2005).
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40154790","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
@@ -363,14 +372,15 @@ Der Gewerbetreibende hat das Unterlassen der Registrierung dem Betroffenen mitzu
 (3) Auf Verlangen der Behörde oder eines Organs des öffentlichen Sicherheitsdienstes ist die traditionelle Schützenvereinigung verpflichtet, diesen Zugriff auf den Datenbestand des Registers zu gewähren und einen Ausdruck auszuhändigen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40119242","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
+<!-- {"label":"§ 34","id":"NOR40189780","since":"2017-03-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Überlassen und Besitz von Schusswaffen der Kategorien C und D**
 § 34. (1) Erfolgt der Erwerb einer Schusswaffe der Kategorie C oder D bei einem einschlägigen Gewerbetreibenden, darf dieser die Waffe nach Abschluss des maßgeblichen Rechtsgeschäfts nur dann sofort überlassen, wenn der Erwerber
 - 1. Inhaber eines Waffenpasses, einer Waffenbesitzkarte oder einer Jagdkarte ist oder
 - 2. die unverzügliche Ausfuhr dieser Waffe, insbesondere durch einen Erlaubnisschein gemäß § 37, glaubhaft machen kann.
 (2) In allen anderen Fällen darf der Gewerbetreibende den Besitz solcher Waffen erst drei Werktage nach Abschluss des maßgeblichen Rechtsgeschäftes einräumen. Der Gewerbetreibende hat den Erwerber nach Abschluss des Rechtsgeschäfts auf die ihn gemäß § 56 treffende Verpflichtung hinzuweisen.
-(3) Erfolgt der Erwerb bei einem Gewerbetreibenden und ergibt die Anfrage gemäß § 33 Abs. 4, dass gegen den Betroffenen ein Waffenverbot besteht, wird das bezughabende Rechtsgeschäft nichtig.
+(2a) Sofern ein Drittstaatsangehöriger eine Schusswaffe der Kategorie C oder D bei einem einschlägigen Gewerbetreibenden erwirbt, hat dieser in den Fällen des Abs. 2 bei der nach dem Ort der Betriebsstätte zuständigen Landespolizeidirektion unter Angabe der für die Feststellung des Aufenthaltsstatus erforderlichen Daten des Erwerbers anzufragen, ob die Voraussetzungen des § 11a vorliegen. § 56 gilt sinngemäß. Der Erwerber hat bei der Aufnahme der Daten mitzuwirken.
+(3) Erfolgt der Erwerb bei einem Gewerbetreibenden und ergibt die Anfrage gemäß § 33 Abs. 4, dass gegen den Betroffenen ein Waffenverbot besteht oder soweit die Voraussetzungen des § 11a erfüllt sind, wird das bezughabende Rechtsgeschäft nichtig.
 (4) Wer – ohne ein ermächtigter Gewerbetreibender gemäß § 32 Abs. 1 zu sein – einem anderen eine Schusswaffe der Kategorie C oder D überlässt, sodass dieser der Registrierungspflicht unterliegt, hat dem Übernehmer der Waffe die Registrierungsdaten in geeigneter Form bekannt zu geben.
 (5) Wer Schusswaffen der Kategorie C oder D besitzt, hat der Behörde auf Verlangen die Erfüllung der Registrierungspflicht oder jene Tatsache nachzuweisen, aus der sich ergibt, dass die Frist für die Registrierung noch nicht abgelaufen ist.
 
@@ -590,25 +600,26 @@ zur Beförderung oder Aufbewahrung von Gütern befugt sind.
 (2) Über alle anderen Beschwerden gegen Bescheide nach diesem Bundesgesetz entscheidet das Landesverwaltungsgericht.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40154798","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 50","id":"NOR40189781","since":"2017-03-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **10. Abschnitt**
 **Strafbestimmungen und Durchsuchungsermächtigung**
 **Gerichtlich strafbare Handlungen**
 § 50. (1) Wer, wenn auch nur fahrlässig,
-- 1. unbefugt Schusswaffen der Kategorie B besitzt oder führt;
-- 2. verbotene Waffen oder Munition (§ 17) unbefugt besitzt;
-- 3. Waffen oder Munition besitzt, obwohl ihm dies gemäß § 12 verboten ist;
-- 4. Kriegsmaterial (ausgenommen Gewehrpatronen mit Vollmantelgeschoß) unbefugt erwirbt, besitzt oder führt;
+- 1. unbefugt Schusswaffen der Kategorie B besitzt oder führt,
+- 2. verbotene Waffen oder Munition (§ 17) unbefugt besitzt,
+- 3. Waffen oder Munition besitzt, obwohl ihm dies gemäß § 12 verboten ist,
+- 4. Kriegsmaterial (ausgenommen Gewehrpatronen mit Vollmantelgeschoß) unbefugt erwirbt, besitzt oder führt,
 - 5. Schusswaffen der Kategorie B, verbotene Waffen oder Kriegsmaterial (ausgenommen Gewehrpatronen mit Vollmantelgeschoß) einem Menschen überläßt, der zu deren Besitz nicht befugt ist,
-ist vom ordentlichen Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(1a) Mit Freiheitsstrafe bis zu zwei Jahren ist zu bestrafen, wer vorsätzlich eine oder mehrere der in Abs. 1 mit Strafe bedrohten Handlungen in Bezug auf eine größere Zahl von Schusswaffen oder Kriegsmaterial begeht. Ebenso ist zu bestrafen, wer die nach Abs. 1 Z 5 mit Strafe bedrohte Handlung in der Absicht begeht, sich durch die wiederkehrende Begehung der Tat eine fortlaufende Einnahme zu verschaffen.
+- 6. Schusswaffen oder Munition erwirbt, besitzt oder führt, obwohl ihm dies nach § 11a verboten ist,
+ist vom ordentlichen Gericht in den Fällen der Z 2, 3 und 6 mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen und in den Fällen der Z 1, 4 und 5 mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 720 Tagessätzen zu bestrafen.
+(1a) Mit Freiheitsstrafe bis zu drei Jahren ist zu bestrafen, wer vorsätzlich eine oder mehrere der in Abs. 1 mit Strafe bedrohten Handlungen in Bezug auf eine größere Zahl von Schusswaffen oder Kriegsmaterial begeht. Ebenso ist zu bestrafen, wer die nach Abs. 1 Z 5 mit Strafe bedrohte Handlung in der Absicht begeht, sich durch die wiederkehrende Begehung der Tat eine fortlaufende Einnahme zu verschaffen.
 (2) Abs. 1 ist auf den unbefugten Besitz von Teilen von Schußwaffen (§ 2 Abs. 2) nicht anzuwenden.
 (3) Nach Abs. 1 und Abs. 1a ist nicht zu bestrafen, wer freiwillig, bevor eine zur Strafverfolgung berufene Behörde (§ 151 Abs. 3 des Strafgesetzbuches, BGBl. Nr. 60/1974) von seinem Verschulden erfahren hat, die Waffen oder sonstigen Gegenstände der Behörde (§ 48) abliefert.
 (4) Gemäß Abs. 3 abgelieferte Waffen oder Gegenstände gelten als verfallen. Sie sind dem Betroffenen jedoch wieder auszufolgen, sofern dieser innerhalb von sechs Monaten die Erlangung der für den Besitz dieser Waffen oder Gegenstände erforderlichen behördlichen Bewilligung nachweist. § 43 Abs. 3 gilt mit der Maßgabe, daß keine Entschädigung gebührt, wenn sie dem zustehen würde, der das tatbestandmäßige Verhalten verwirklicht hat oder an diesem beteiligt war.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40189782","since":"2017-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 51","id":"NOR40189801","since":"2017-03-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Verwaltungsübertretungen**
 § 51. (1) Sofern das Verhalten nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 3 600 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen, wer entgegen diesem Bundesgesetz oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung
@@ -702,7 +713,7 @@ ermitteln und im Rahmen einer Zentralen Informationssammlung gemeinsam verarbeit
 (6) Ausnahmebewilligungen gemäß § 11 Abs. 2 des Waffengesetzes 1986 behalten ihre Gültigkeit. Beziehen sich diese Bewilligungen auch auf den Besitz verbotener Waffen, so gilt dies nur bis zum Ablauf eines Jahres nach Inkrafttreten dieses Bundesgesetzes. In diesen Fällen stellt die Behörde auf Antrag eine entsprechende Waffenbesitzkarte aus, wenn nicht wesentliche Änderungen in den Voraussetzungen, die zur Erteilung der Ausnahmebewilligung geführt haben, eingetreten sind. Bis zur Rechtskraft der Entscheidung ist der Betroffene zum Besitz berechtigt.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40154801","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 58","id":"NOR40189784","since":"2017-03-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Übergangsbestimmungen**
 § 58. (1) Der Bundesminister für Inneres legt durch Verordnung den Zeitpunkt fest, ab dem die Registrierungspflicht gemäß § 33 eintritt.
@@ -715,6 +726,7 @@ ermitteln und im Rahmen einer Zentralen Informationssammlung gemeinsam verarbeit
 (8) Abweichend von § 18 Abs. 1 gilt der Besitz von Kriegsmaterial gemäß Abs. 6 bis zum Ablauf der jeweiligen Fristen nach Abs. 6 und 7 oder bis zur erfolgten Kennzeichnung durch ermächtigte Gewerbetreibende oder Fachorgane gemäß § 42b Abs. 3 oder bis zur rechtskräftigen Beendigung des Verfahrens zur Erteilung einer Ausnahmebewilligung als erlaubt, sofern dieser Besitz vor dem Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 63/2012 begründet wurde.
 (9) Wird in den Fällen des Abs. 7 das betreffende Kriegsmaterial bei der Behörde abgeliefert, so geht das Eigentum daran auf den Bund über. Dem ehemaligen Besitzer ist dabei vom Bundesminister für Landesverteidigung und Sport eine angemessene Entschädigung zu leisten, wenn dies binnen sechs Monaten ab Eigentumsübergang verlangt wird.
 (10) Für die Aufhebung eines vor dem 1. Jänner 2014 erlassenen Waffenverbotes gemäß § 12 ist jene Behörde zuständig, die das Waffenverbot in erster Instanz erlassen hat.
+(11) Auf strafbare Handlungen, die vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 120/2016 begangen worden sind, ist § 50 Abs. 1 und 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2016 weiter anzuwenden.
 
 ## § 58a
 <!-- {"label":"§ 58a","id":"NOR40119269","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
