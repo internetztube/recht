@@ -13,17 +13,19 @@ language_status: "official"
 # Kinderbetreuungsgeldgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40111552","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40182272","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Abschnitt 1**
 **Leistungsarten**
 § 1. Als Leistungen werden nach Maßgabe dieses Bundesgesetzes gewährt:
-- 1. das pauschale Kinderbetreuungsgeld in vier Varianten;
+- 1. das pauschale Kinderbetreuungsgeld als Konto;
 - 2. das Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens;
-- 3. die Beihilfe zum pauschalen Kinderbetreuungsgeld.
+- 3. die Beihilfe zum pauschalen Kinderbetreuungsgeld;
+- 4. der Partnerschaftsbonus.
+Der Bezug von pauschalem Kinderbetreuungsgeld als Konto schließt einen Bezug von Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens aus und umgekehrt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40182273","since":"2017-01-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40182306","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Abschnitt 2**
 **Pauschales Kinderbetreuungsgeld**
@@ -48,99 +50,104 @@ Für nachgeborene Kinder wird das Kinderbetreuungsgeld rückwirkend gewährt. Gl
 (Anm.: Abs. 9 tritt mit 1.3.2017 in Kraft)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40091828","since":"2008-01-01","amended_by":"BGBl. I Nr. 76/2007"} -->
+<!-- {"label":"§ 3","id":"NOR40182274","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
-**Höhe**
-§ 3. (1) Das Kinderbetreuungsgeld beträgt 14,53 Euro täglich.
-(2) Werden die im § 7 Abs. 2 vorgesehenen Mutter-Kind-Pass-Untersuchungen nicht nachgewiesen, so beträgt das Kinderbetreuungsgeld ab dem 25. Lebensmonat des Kindes 7,27 Euro täglich.
+**Höhe und Anspruchsdauer**
+§ 3. (1) Das Kinderbetreuungsgeld beträgt bei einer Anspruchsdauer von bis zu 365 Tagen ab der Geburt des Kindes 33,88 Euro täglich. Eine kürzere Inanspruchnahme erhöht nicht den Tagesbetrag. Eine verlängerte Inanspruchnahme ist gemäß § 5 möglich.
+(2) Der Bezug von Kinderbetreuungsgeld nach Abs. 1 kann abwechselnd durch beide Elternteile erfolgen, wodurch sich die Anspruchsdauer über den 365. Tag ab der Geburt hinaus um die bereits bezogenen Tage des jeweils anderen Elternteiles verlängert, maximal jedoch auf bis zu 456 Tage ab der Geburt des Kindes. Jedem Elternteil ist hierbei eine Anspruchsdauer von 91 Tagen unübertragbar vorbehalten. Pro Kind ist nur ein zweimaliger Wechsel zwischen den Elternteilen zulässig.
+(3) Ist der beziehende Elternteil durch ein unvorhersehbares und unabwendbares Ereignis für eine nicht bloß verhältnismäßig kurze Zeit verhindert, das Kind im gemeinsamen Haushalt (§ 2 Abs. 6) zu betreuen, kann ein Wechsel über das in Abs. 2 angeführte Ausmaß erfolgen.
+(4) Werden die im § 7 Abs. 2 vorgesehenen Mutter-Kind-Pass-Untersuchungen nicht bis zu den vorgesehenen Zeitpunkten nachgewiesen, so reduziert sich der Anspruch auf Kinderbetreuungsgeld für jeden Elternteil um 1 300 Euro.
+(5) Das Kinderbetreuungsgeld kann stets, also unabhängig von einem Wechsel, jeweils nur in Blöcken von mindestens 61 Tagen beansprucht werden. Als beansprucht gelten ausschließlich Zeiträume des tatsächlichen Bezuges der Leistung.
+(6) Der Anspruch auf Kinderbetreuungsgeld endet spätestens mit Ablauf jenes Tages, welcher der Geburt eines weiteren Kindes bzw. der Adoption (In-Pflege-Nahme) eines jüngeren Kindes vorangeht. Endet der Anspruch für das weitere Kind vorzeitig, lebt der Anspruch für jenes Kind, für welches davor Kinderbetreuungsgeld bezogen wurde, wieder auf.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40111554","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
+<!-- {"label":"§ 3a","id":"NOR40182275","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Mehrlingsgeburten**
-§ 3a. (1) Bei Mehrlingsgeburten erhöht sich das Kinderbetreuungsgeld für das zweite und jedes weitere Kind je nach der gewählten Leistungsart (§§ 3, 5a, 5b oder 5c) um 50 % des Betrages gemäß §§ 3 Abs. 1, 5a Abs. 1, 5b Abs. 1 oder 5c Abs. 1. Voraussetzung für den Anspruch auf den Erhöhungsbetrag ist, dass ein Anspruch auf Auszahlung des Kinderbetreuungsgeldes besteht.
-(2) Bei einem neuen Anspruch auf Kinderbetreuungsgeld für ein weiteres Kind gebührt unbeschadet des § 5 Abs. 5 der Zuschlag nach Abs. 1 je nach der gewählten Leistungsart (§§ 3, 5a, 5b oder 5c) bis maximal zur Vollendung des 36., 24., 18. oder 14. Lebensmonates des Mehrlingskindes weiter.
-(3) Werden für das zweite oder weitere Mehrlingskind die im § 7 Abs. 2 bzw. 3 vorgesehenen Mutter-Kind-Pass-Untersuchungen nicht nachgewiesen, so reduziert sich der Zuschlag für dieses Mehrlingskind je nach der für die Mehrlingskinder gewählten Leistungsart (§§ 3, 5a, 5b oder 5c) gemäß Abs. 1 ab dem 25., 17., 13. oder 10. Lebensmonat um 50 %.
+§ 3a. (1) Bei Mehrlingsgeburten erhöht sich das Kinderbetreuungsgeld für das zweite und jedes weitere Kind um 50 % des Betrages gemäß § 3 Abs. 1. Voraussetzung für den Anspruch auf den Erhöhungsbetrag ist, dass ein Anspruch auf Auszahlung des Kinderbetreuungsgeldes besteht.
+(2) Werden für das zweite oder weitere Mehrlingskind die in § 7 Abs. 2 vorgesehenen Mutter-Kind-Pass-Untersuchungen nicht bis zu den vorgesehenen Zeitpunkten nachgewiesen, so reduziert sich das Kinderbetreuungsgeld für jeden Elternteil um 650 Euro pro weiterem Mehrlingskind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40021455","since":"2002-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40182276","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Bezugsbeginn**
 § 4. (1) Das Kinderbetreuungsgeld gebührt auf Antrag, frühestens ab dem Tag der Geburt des Kindes, bei Adoptiv- und Pflegekindern frühestens ab dem Tag, ab dem das Kind in Pflege genommen wird.
-(2) Wird der Antrag erst später gestellt, so gebührt das Kinderbetreuungsgeld rückwirkend bis zum Höchstausmaß von sechs Monaten.
+(2) Wird der Antrag erst später gestellt, so gebührt das Kinderbetreuungsgeld rückwirkend bis zum Höchstausmaß von 182 Tagen.
+
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40182307","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+
+**Bezugsende**
+§ 4a. (1) Der Anspruch auf Kinderbetreuungsgeld endet mit Ablauf des letzten Tages der beantragten Dauer, spätestens jedoch nach der in diesem Bundesgesetz festgelegten Höchstanspruchsdauer.
+(2) Der Bezug des Kinderbetreuungsgeldes kann durch Verzicht (§ 2 Abs. 5, § 24b Abs. 7) vorübergehend oder durch gesonderte Meldung vorzeitig beendet werden. Im Fall der vorzeitigen Beendigung ist ein neuerlicher Bezug nur nach erneuter Antragstellung und nach Ablauf einer Frist von mindestens einem Kalendermonat möglich. Der Beendigungszeitpunkt muss im Vorhinein bekanntgegeben werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40111555","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40182277","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
-**Anspruchsdauer**
-§ 5. (1) Das Kinderbetreuungsgeld gebührt längstens bis zur Vollendung des 36. Lebensmonates des Kindes, soweit im Folgenden nicht anderes bestimmt ist.
-(2) Nimmt nur ein Elternteil Kinderbetreuungsgeld in Anspruch, gebührt dieses längstens bis zur Vollendung des 30. Lebensmonates des Kindes. Nimmt auch der zweite Elternteil Kinderbetreuungsgeld in Anspruch, so verlängert sich die Anspruchsdauer über die Vollendung des 30. Lebensmonates hinaus um jenen Zeitraum, den der zweite Elternteil Kinderbetreuungsgeld beansprucht, höchstens jedoch bis zur Vollendung des 36. Lebensmonates des Kindes. Als beansprucht gelten ausschließlich Zeiträume des tatsächlichen Bezuges der Leistung.
-(3) Der Bezug von Kinderbetreuungsgeld kann abwechselnd durch beide Elternteile erfolgen, wobei ein zweimaliger Wechsel pro Kind zulässig ist.
-(4) Das Kinderbetreuungsgeld kann jeweils nur in Blöcken von mindestens zwei Monaten beansprucht werden, es sei denn, dass der beziehende Elternteil durch ein unvorhersehbares und unabwendbares Ereignis für eine nicht bloß verhältnismäßig kurze Zeit verhindert ist, das Kind zu betreuen. In diesem Fall kann ein Wechsel über das in Abs. 3 angeführte Ausmaß erfolgen.
-(4a) Ist ein Elternteil aufgrund eines unabwendbaren und unvorhersehbaren Ereignisses, dessen Dauer den Wegfall des gemeinsamen Haushaltes mit dem Kind bewirkt, je nach gewählter Variante ab dem 30. (§ 5 Abs. 2), 20. (§ 5a Abs. 3), 15. (§ 5b Abs. 3) oder 12. (§ 5c Abs. 3 und § 24b) Lebensmonat des Kindes am Bezug des Kinderbetreuungsgeldes für dieses Kind verhindert, so verlängert sich das Höchstausmaß der Bezugsdauer des anderen Elternteils im Zeitraum der Verhinderung auf Antrag um die Anzahl der Verhinderungstage, maximal aber um zwei Monate. Ein unvorhersehbares und unabwendbares Ereignis liegt nur vor bei:
+**Flexible Inanspruchnahme**
+§ 5. (1) Die Anspruchsdauer nach § 3 Abs. 1 kann auf bis zu 851 Tage ab Geburt des Kindes verlängert werden, wodurch sich der Tagesbetrag im gleichen Verhältnis verringert. § 3a Abs. 1 ist sinngemäß und verhältnismäßig anzuwenden.
+(2) Der Bezug von Kinderbetreuungsgeld nach Abs. 1 kann abwechselnd durch beide Elternteile erfolgen, § 3 Abs. 2 erster und zweiter Satz ist dabei sinngemäß und verhältnismäßig anzuwenden. Die Anspruchsdauer verlängert sich maximal auf bis zu 1063 Tage ab der Geburt des Kindes.
+(3) § 3 Abs. 3 bis 6 und § 3a Abs. 2 sind anzuwenden.
+
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40182278","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+
+**Festlegung und Änderung der Anspruchsdauer**
+§ 5a. (1) Die Anspruchsdauer (§ 3 Abs. 1 und 2, § 5 Abs. 1 und 2) ist bei der erstmaligen Antragstellung verbindlich festzulegen. Nicht in Anspruch genommene Tage verfallen ausnahmslos. Der antragstellende Elternteil ist an den sich aus dieser gewählten Anspruchsdauer ergebenden Tagesbetrag gebunden. Der andere Elternteil ist ebenfalls an diesen Tagesbetrag gebunden. Der Anspruch besteht nur für volle Tage.
+(2) Eine spätere Änderung der festgelegten Anspruchsdauer ist nur einmal pro Kind auf Antrag und nur bis spätestens 91 Tage vor Ablauf der ursprünglich beantragten Anspruchsdauer möglich. Die Änderung kann nur auf Antrag des beziehenden Elternteiles erfolgen. Die Änderung bindet auch den anderen Elternteil. Die Änderung der Anspruchsdauer ist nur unter Einhaltung der Reziprozität und aller gesetzlichen Bedingungen möglich und sie ist ausgeschlossen, sofern dadurch vergangene Bezugszeiträume nachträglich geändert werden sollen. Die Änderung bewirkt, dass die Eltern so zu stellen sind, wie sie stünden, wenn von Anfang an die nun geänderte Anspruchsdauer festgelegt worden wäre, weshalb die durch die Änderung ausgelöste Neubemessung des Tagesbetrages einen Nachzahlungsanspruch oder eine Rückzahlungsverpflichtung für vergangene Zeiträume auslöst. Im Falle einer Rückzahlungsverpflichtung ist die Änderung nur dann wirksam, sofern binnen 61 Tagen ab Antragstellung der gesamte Rückzahlungsbetrag beim Krankenversicherungsträger einlangt. Hat der andere Elternteil bereits Kinderbetreuungsgeld bezogen, so ist eine Änderung nur bei ausdrücklicher Zustimmung dieses Elternteiles möglich; weiters ist im Falle einer Rückzahlungsverpflichtung die Änderung nur dann wirksam, sofern binnen 61 Tagen ab Beantragung der Änderung die gesamten Rückzahlungsbeträge beider Elternteile beim Krankenversicherungsträger einlangen. Eine unwirksame Änderung eröffnet keine weitere Änderungsmöglichkeit.
+
+## § 5b
+<!-- {"label":"§ 5b","id":"NOR40182279","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+
+**Partnerschaftsbonus**
+§ 5b. Haben die Eltern das Kinderbetreuungsgeld für dasselbe Kind zu annähernd gleichen Teilen, mindestens jedoch im Ausmaß von je 124 Tagen, beansprucht, so gebührt jedem Elternteil nach Ende des Anspruchszeitraumes auf Antrag ein Partnerschaftsbonus in Höhe von 500 Euro als Einmalzahlung. Zu annähernd gleichen Teilen im Sinne dieses Bundesgesetzes beziehen Eltern nur dann, wenn der eine Elternteil mindestens 40 % und der andere Elternteil maximal 60 % bezieht. Nach Auszahlung des Partnerschaftsbonus besteht kein Anspruch mehr auf Kinderbetreuungsgeld für dieses Kind, weder für künftige, noch für vergangene Zeiträume. Der Anspruch besteht pro Kind nur einmal, wobei den Vorrang jene Eltern haben, die zuerst bezogen haben. Der Antrag ist spätestens binnen 124 Tagen ab Ende des letzten Bezugsteiles beim Krankenversicherungsträger zu stellen. In Angelegenheiten des Partnerschaftsbonus ist jener Krankenversicherungsträger zuständig, bei dem zuletzt Kinderbetreuungsgeld für dieses Kind bezogen worden ist. Eine Rückforderung von zu Unrecht bezogenem Kinderbetreuungsgeld für dieses Kind bei einem Elternteil löst zugleich eine Rückforderung der beiden Partnerschaftsboni aus, sofern dadurch die geforderte Anspruchsdauer eines Elternteiles oder die vorgeschriebene Aufteilungsquote nicht mehr vorliegt.
+
+## § 5c
+<!-- {"label":"§ 5c","id":"NOR40182280","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+
+**Härtefälleverlängerung**
+§ 5c. (1) Ist ein Elternteil aufgrund eines unabwendbaren und unvorhersehbaren Ereignisses, dessen Dauer den Wegfall des gemeinsamen Haushaltes mit dem Kind bewirkt, am Bezug des pauschalen Kinderbetreuungsgeldes für dieses Kind verhindert, so verlängert sich die Bezugsdauer des anderen Elternteiles im Zeitraum der Verhinderung auf Antrag um die Anzahl der Verhinderungstage, maximal aber um 91 Tage. Ein unvorhersehbares und unabwendbares Ereignis im Sinne dieses Gesetzes liegt nur vor bei:
 - 1. Tod,
 - 2. Aufenthalt in einer Heil- und Pflegeanstalt,
 - 3. Gerichtlich oder behördlich festgestellter häuslicher Gewalt sowie Aufenthalt im Frauenhaus aufgrund häuslicher Gewalt,
 - 4. Verbüßung einer Freiheitsstrafe sowie bei einer anderweitigen auf gerichtlicher oder behördlicher Anordnung beruhenden Anhaltung.
-Der Verlängerungszeitraum endet spätestens je nach gewählter Variante mit dem 32., 22., 17. oder 14. Lebensmonat des Kindes. Hat der verhinderte Elternteil bereits Kinderbetreuungsgeld für dieses Kind bezogen, so wird seine Bezugszeit auf den Verlängerungszeitraum des anderen Elternteiles angerechnet. Der andere Elternteil hat Beginn und (voraussichtliche) Dauer der Verhinderung des verhinderten Elternteiles bekannt zu geben und die anspruchsbegründenden Umstände nachzuweisen. Die Verlängerung nach diesem Absatz endet bei vorzeitigem Ende der Verhinderung. Der Wegfall des gemeinsamen Haushaltes mit dem Kind ist nur bei einer nicht bloß vorübergehenden Dauer des Ereignisses anzunehmen (§ 2 Abs. 6). Dem Wegfall des gemeinsamen Haushaltes mit dem Kind gleichzustellen ist der Wegfall des gemeinsamen Haushaltes mit der mit diesem Kind schwangeren Frau. Kein Anspruch auf Verlängerung besteht, sofern der nicht verhinderte Elternteil eine Ehe oder nicht eheliche Lebensgemeinschaft mit einer anderen Person als der Kindesmutter oder dem Kindesvater eingeht.
-(4b) Eine Verlängerung im Sinne des Abs. 4a erfolgt auch dann, wenn ein alleinstehender Elternteil (§ 11 Abs. 1), einen Antrag auf Festsetzung des Unterhaltes für das Kind, für das Kinderbetreuungsgeld bezogen wird, gestellt hat, jedoch noch kein tatsächlicher Unterhalt geleistet wird, sofern während der letzten vier Monate vor der Verlängerung sowie während der zwei Verlängerungsmonate das Einkommen des alleinstehenden Elternteils im monatlichen Durchschnitt den Betrag von 1.200 € netto nicht übersteigt. Ab einer dritten und weiteren im gemeinsamen Haushalt lebenden Person, für die aufgrund einer rechtlichen oder sittlichen Pflicht vom alleinstehenden Elternteil Unterhalt geleistet wird, erhöht sich dieser Betrag um jeweils 300 € netto monatlich. Zum Einkommen zählen alle Einkünfte gemäß § 2 Abs. 3 EStG 1988, Leistungen aus der gesetzlichen und freiwilligen Pensionsversicherung, Leistungen aus der Arbeitslosenversicherung, dem Kinderbetreuungsgeldgesetz, die Familienbeihilfe, der Ehegattenunterhalt sowie einkommensähnliche bundes- oder landesgesetzlich geregelte Beihilfen und Zuschüsse (zB Sozialhilfe). Die Einkommenssituation der letzten vier Monate ist bereits zum Zeitpunkt der Antragstellung nachzuweisen, für den Verlängerungszeitraum ist die Glaubhaftmachung vorläufig ausreichend.
-(5) Der Anspruch auf Kinderbetreuungsgeld endet spätestens mit Ablauf jenes Tages, welcher der Geburt eines weiteren Kindes bzw. der Adoption (In-Pflege-Nahme) eines jüngeren Kindes vorangeht. Endet der Anspruch für das weitere Kind vorzeitig, lebt der Anspruch für jenes Kind, für welches davor Kinderbetreuungsgeld bezogen wurde, wieder auf.
-(6) Der Anspruch auf Kinderbetreuungsgeld endet vorübergehend bzw. vorzeitig mit einem für einen bestimmten Zeitraum ausgesprochenen Verzicht (§ 2 Abs. 5). Zeitpunkt und Dauer müssen im Vorhinein zu Beginn eines Kalendermonats bekanntgegeben werden.
+Hat der verhinderte Elternteil bereits Kinderbetreuungsgeld für dieses Kind bezogen, so werden seine Bezugstage auf den Verlängerungszeitraum des anderen Elternteiles angerechnet. Der andere Elternteil hat Beginn und (voraussichtliche) Dauer der Verhinderung des verhinderten Elternteiles bekannt zu geben und die anspruchsbegründenden Umstände nachzuweisen. Die Verlängerung nach diesem Absatz endet bei vorzeitigem Ende der Verhinderung. Der Wegfall des gemeinsamen Haushaltes mit dem Kind ist nur bei einer nicht bloß vorübergehenden Dauer des Ereignisses anzunehmen (§ 2 Abs. 6). Dem Wegfall des gemeinsamen Haushaltes mit dem Kind gleichzustellen ist der Wegfall des gemeinsamen Haushaltes mit der mit diesem Kind schwangeren Frau. Kein Anspruch auf Verlängerung besteht, sofern der nicht verhinderte Elternteil eine Ehe oder nicht-eheliche Lebensgemeinschaft mit einer anderen Person als der Kindesmutter oder dem Kindesvater eingeht.
+(2) Eine Verlängerung im Sinne des Abs. 1 erfolgt auch dann, wenn ein alleinstehender Elternteil (§ 11 Abs. 1) einen Antrag auf Festsetzung des Unterhaltes für das Kind, für das Kinderbetreuungsgeld bezogen wird, gestellt hat, jedoch noch kein tatsächlicher Unterhalt geleistet wird oder ein vom Gericht vorläufig zugesprochener Unterhalt 100 Euro nicht übersteigt, sofern während der letzten 121 Tage vor der Verlängerung sowie während der 91 Verlängerungstage das Einkommen des alleinstehenden Elternteiles im monatlichen Durchschnitt den Betrag von 1 400 Euro netto nicht übersteigt. Ab einer dritten und weiteren im gemeinsamen Haushalt lebenden Person, für die aufgrund einer rechtlichen oder sittlichen Pflicht vom alleinstehenden Elternteil Unterhalt geleistet wird, erhöht sich dieser Betrag um jeweils 300 Euro monatlich. Zum Einkommen zählen alle Einkünfte gemäß § 2 Abs. 3 EStG 1988, Leistungen aus der gesetzlichen und freiwilligen Pensionsversicherung, Leistungen aus der Arbeitslosenversicherung, dem Kinderbetreuungsgeldgesetz, die Familienbeihilfe, der Ehegattenunterhalt sowie einkommensähnliche bundes- oder landesgesetzlich geregelte Beihilfen und Zuschüsse (z. B. Mindestsicherung). Die Einkommenssituation der letzten 121 Tage ist bereits zum Zeitpunkt der Antragstellung nachzuweisen, für den Verlängerungszeitraum ist die Glaubhaftmachung zum Zeitpunkt der Antragstellung vorläufig ausreichend.
 
-## § 5a
-<!-- {"label":"§ 5a","id":"NOR40111556","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
+## § 5d
+<!-- {"label":"§ 5d","id":"NOR40182308","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
-**Kurzleistungen**
-§ 5a. (1) Abweichend von § 3 Abs. 1 beträgt das Kinderbetreuungsgeld 20,8 € täglich, sofern es im Zuge der Antragstellung als Kurzleistung im Sinne des Abs. 3 geltend gemacht wird.
-(2) Werden die im § 7 Abs. 3 vorgesehenen Mutter-Kind-Pass-Untersuchungen nicht nachgewiesen, beträgt das Kinderbetreuungsgeld als Kurzleistung in der Höhe des Abs. 1 ab dem 17. Lebensmonat des Kindes 10,4 € täglich.
-(3) Nimmt nur ein Elternteil Kinderbetreuungsgeld als Kurzleistung in der Höhe des Abs. 1 in Anspruch, gebührt dieses längstens bis zur Vollendung des 20. Lebensmonates des Kindes. Nimmt auch der zweite Elternteil diese Leistung in Anspruch, so verlängert sich die Anspruchsdauer über die Vollendung des 20. Lebensmonates hinaus um jenen Zeitraum, den der zweite Elternteil beansprucht, höchstens jedoch bis zur Vollendung des 24. Lebensmonates des Kindes. Als beansprucht gelten ausschließlich Zeiträume des tatsächlichen Bezuges der Leistung.
-(4) Im Falle einer Mehrlingsgeburt ist unabhängig von Abs. 1 § 3a anzuwenden.
-
-## § 5b
-<!-- {"label":"§ 5b","id":"NOR40111557","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
-
-§ 5b. (1) Abweichend von § 3 Abs. 1 beträgt das Kinderbetreuungsgeld 26,6 € täglich, sofern es im Zuge der Antragstellung als Kurzleistung im Sinne des Abs. 3 geltend gemacht wird.
-(2) Werden die im § 7 Abs. 3 vorgesehenen Mutter-Kind-Pass-Untersuchungen nicht nachgewiesen, beträgt das Kinderbetreuungsgeld als Kurzleistung in der Höhe des Abs. 1 ab dem 13. Lebensmonat des Kindes 13,3 € täglich.
-(3) Nimmt nur ein Elternteil Kinderbetreuungsgeld als Kurzleistung in der Höhe des Abs. 1 in Anspruch, gebührt dieses längstens bis zur Vollendung des 15. Lebensmonates des Kindes. Nimmt auch der zweite Elternteil diese Leistung in Anspruch, so verlängert sich die Anspruchsdauer über die Vollendung des 15. Lebensmonates hinaus um jenen Zeitraum, den der zweite Elternteil beansprucht, höchstens jedoch bis zur Vollendung des 18. Lebensmonates des Kindes. Als beansprucht gelten ausschließlich Zeiträume des tatsächlichen Bezuges der Leistung.
-(4) Im Falle einer Mehrlingsgeburt ist unabhängig von Abs. 1 § 3a anzuwenden.
-
-## § 5c
-<!-- {"label":"§ 5c","id":"NOR40111585","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
-
-§ 5c. (1) Abweichend von § 3 Abs. 1 beträgt das Kinderbetreuungsgeld 33 € täglich, sofern es im Zuge der Antragstellung als Kurzleistung im Sinne des Abs. 3 geltend gemacht wird.
-(2) Werden die im § 7 Abs. 3 vorgesehenen Mutter-Kind-Pass-Untersuchungen nicht nachgewiesen, beträgt das Kinderbetreuungsgeld als Kurzleistung in der Höhe des Abs. 1 ab dem 10. Lebensmonat des Kindes 16,5 € täglich.
-(3) Nimmt nur ein Elternteil Kinderbetreuungsgeld als Kurzleistung in der Höhe des Abs. 1 in Anspruch, gebührt dieses längstens bis zur Vollendung des 12. Lebensmonates des Kindes. Nimmt auch der zweite Elternteil diese Leistung in Anspruch, so verlängert sich die Anspruchsdauer über die Vollendung des 12. Lebensmonates hinaus um jenen Zeitraum, den der zweite Elternteil beansprucht, höchstens jedoch bis zur Vollendung des 14. Lebensmonates des Kindes. Als beansprucht gelten ausschließlich Zeiträume des tatsächlichen Bezuges der Leistung.
-(4) Im Falle einer Mehrlingsgeburt ist unabhängig von Abs. 1 § 3a anzuwenden.
+**Gleichzeitiger Bezug**
+§ 5d. Abweichend von § 2 Abs. 2 können die Eltern aus Anlass des erstmaligen Wechsels gleichzeitig Kinderbetreuungsgeld in der Dauer von bis zu 31 Tagen in Anspruch nehmen, wodurch sich die Anspruchsdauer um diese Tage reduziert.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40111558","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
+<!-- {"label":"§ 6","id":"NOR40182281","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Ruhen**
-§ 6. (1) Der Anspruch auf Kinderbetreuungsgeld ruht, sofern ein Anspruch auf Wochengeld gemäß § 162 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, oder gleichartige Leistungen nach anderen österreichischen oder ausländischen Rechtsvorschriften oder ein Anspruch auf Wochengeld gemäß § 102a des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder § 98 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, besteht, in der Höhe des Wochengeldes.
+§ 6. (1) Der Anspruch auf Kinderbetreuungsgeld ruht, sofern ein Anspruch auf Wochengeld gemäß § 162 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, oder vergleichbare Leistungen nach anderen österreichischen oder ausländischen Rechtsvorschriften besteht, in der Höhe des Wochengeldes bzw. in der Höhe der vergleichbaren Leistungen.
+(1a) Der Anspruch auf Kinderbetreuungsgeld ruht, sofern ein Anspruch auf eine Leistung gemäß § 102a des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder § 98 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, oder vergleichbare Leistungen nach anderen österreichischen oder ausländischen Rechtsvorschriften besteht, in der Höhe des Wochengeldes gemäß § 102a Abs. 5 GSVG.
 (2) Der Anspruch auf Kinderbetreuungsgeld für ein Kind ruht für den Vater nicht, sofern für die Mutter ein Anspruch gemäß Abs. 1 anlässlich der Geburt eines weiteren Kindes besteht.
-(3) Der Anspruch auf Kinderbetreuungsgeld ruht, sofern Anspruch auf vergleichbare ausländische Familienleistungen besteht, in der Höhe der ausländischen Leistungen. Der Differenzbetrag zwischen den vergleichbaren ausländischen Familienleistungen und dem Kinderbetreuungsgeld wird nach Ende der ausländischen Familienleistungen auf das Kinderbetreuungsgeld angerechnet.
+(3) Der Anspruch auf Leistungen nach diesem Bundesgesetz ruht, sofern Anspruch auf ausländische Familienleistungen besteht, in der Höhe der ausländischen Leistungen. Der Differenzbetrag zwischen den ausländischen Familienleistungen und den Leistungen nach diesem Bundesgesetz wird nach Ende der ausländischen Familienleistungen auf die laufenden Leistungen nach diesem Bundesgesetz angerechnet. Das Ruhen und die Anrechnung erfolgen jedoch jeweils nur in der Höhe, in der sie nicht bereits eine andere österreichische Familienleistung zum Ruhen gebracht und auf diese angerechnet wurden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40156278","since":"2013-11-01","amended_by":"BGBl. I Nr. 197/2013"} -->
+<!-- {"label":"§ 7","id":"NOR40182282","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Mutter-Kind-Pass-Untersuchungen**
-§ 7. (1) Im Zusammenhang mit der Geburt eines Kindes sowie der Gewährung des Kinderbetreuungsgeldes hat der Bundesminister für Gesundheit im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend ein Mutter-Kind-Pass-Untersuchungsprogramm für die Schwangere und das Kind mittels Verordnung festzulegen und einen Mutter-Kind-Pass aufzulegen. Die Verordnung hat den Umfang, die Art und den Zeitpunkt der ärztlichen Untersuchungen sowie der Hebammenberatung zu bestimmen, wobei auf den jeweiligen Stand der medizinischen Erkenntnisse zur Sicherung der Gesundheit der Schwangeren und des Kindes Bedacht zu nehmen ist. In der Verordnung sind die Untersuchungen der Schwangeren und weitere Untersuchungen des Kindes bis zur Vollendung des 62. Lebensmonats sowie eine einstündige Beratung durch eine Hebamme innerhalb der 18. bis 22. Schwangerschaftswoche vorzusehen. Für den Nachweis der ärztlichen Untersuchungen sowie der Hebammenberatung hat der Mutter-Kind-Pass einen entsprechenden Vordruck zu enthalten.
-(2) Anspruch auf Kinderbetreuungsgeld gemäß § 3 Abs. 1 und § 3a Abs. 1 ab dem 25. Lebensmonat besteht, sofern fünf Untersuchungen während der Schwangerschaft und weitere fünf Untersuchungen des Kindes bis zum 14. Lebensmonat nach der im Abs. 1 genannten Verordnung vorgenommen und spätestens bis zum Ende des 18. Lebensmonates des Kindes durch Vorlage der entsprechenden Untersuchungsbestätigungen nachgewiesen werden.
-(3) Anspruch auf Kinderbetreuungsgeld als Kurzleistung
-- 1. gemäß § 5a Abs. 1 und § 3a Abs. 1 ab dem 17. Lebensmonat
-- 2. gemäß § 5b Abs. 1 und § 3a Abs. 1 ab dem 13. Lebensmonat
-- 3. gemäß § 5c Abs. 1 und § 3a Abs. 1 ab dem 10. Lebensmonat
-besteht, sofern fünf Untersuchungen während der Schwangerschaft und weitere fünf Untersuchungen des Kindes bis zum 14. Lebensmonat nach der im Abs. 1 genannten Verordnung vorgenommen werden. Die ersten 9 Untersuchungen müssen spätestens bis zum Ende des 10. Lebensmonates des Kindes und die 10. Untersuchung muss spätestens bis zum Ende des 18. Lebensmonates des Kindes durch Vorlage der entsprechenden Untersuchungsbestätigungen nachgewiesen werden.
-(4) Ungeachtet der Abs. 2 und 3 besteht der Anspruch auf Kinderbetreuungsgeld gemäß § 3 Abs. 1, § 5a Abs. 1, § 5b Abs. 1, § 5c Abs. 1 und § 3a Abs. 1, wenn
-- 1. die Vornahme oder der Nachweis der Untersuchungen aus Gründen, die nicht vom beziehenden Elternteil zu vertreten sind, unterbleibt oder
-- 2. der Nachweis bis spätestens zur Vollendung des dritten Lebensjahres des Kindes nachgebracht wird.
+§ 7. (1) Im Zusammenhang mit der Geburt eines Kindes sowie der Gewährung des Kinderbetreuungsgeldes hat die Bundesministerin für Gesundheit im Einvernehmen mit der Bundesministerin für Familien und Jugend ein Mutter-Kind-Pass-Untersuchungsprogramm für die Schwangere und das Kind mittels Verordnung festzulegen und einen Mutter-Kind-Pass aufzulegen. Die Verordnung hat den Umfang, die Art und den Zeitpunkt der ärztlichen Untersuchungen sowie der Hebammenberatung zu bestimmen, wobei auf den jeweiligen Stand der medizinischen Erkenntnisse zur Sicherung der Gesundheit der Schwangeren und des Kindes Bedacht zu nehmen ist. In der Verordnung sind die Untersuchungen der Schwangeren und weitere Untersuchungen des Kindes bis zur Vollendung des 62. Lebensmonats sowie eine einstündige Beratung durch eine Hebamme innerhalb der 18. bis 22. Schwangerschaftswoche vorzusehen. Für den Nachweis der ärztlichen Untersuchungen sowie der Hebammenberatung hat der Mutter-Kind-Pass einen entsprechenden Vordruck zu enthalten.
+(2) Anspruch auf Kinderbetreuungsgeld in voller Höhe besteht nur, sofern
+- 1. die fünf Untersuchungen während der Schwangerschaft sowie die erste Untersuchung des Kindes nach der in Abs. 1 genannten Verordnung vorgenommen und bei der Beantragung des Kinderbetreuungsgeldes durch Vorlage der entsprechenden Untersuchungsbestätigungen nachgewiesen werden und
+- 2. die zweite bis fünfte Untersuchung des Kindes bis zur Vollendung des 14. Lebensmonates nach der in Abs. 1 genannten Verordnung vorgenommen und spätestens bis zur Vollendung des 15. Lebensmonates des Kindes durch Vorlage der entsprechenden Untersuchungsbestätigungen nachgewiesen werden.
+(3) Ungeachtet des Abs. 2 besteht Anspruch auf Kinderbetreuungsgeld in voller Höhe, wenn
+- 1. die Vornahme oder der Nachweis der Untersuchungen nur aus Gründen, die nicht von den Eltern zu vertreten sind, unterbleibt oder
+- 2. die jeweiligen Nachweise bis spätestens zur Vollendung des 18. Lebensmonates des Kindes nachgebracht werden.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 53/2016)
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40152711","since":"2012-01-01","amended_by":"BGBl. I Nr. 117/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40182283","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Gesamtbetrag der maßgeblichen Einkünfte**
-§ 8. (1) Maßgebliche Einkünfte sind die Einkünfte gemäß § 2 Abs. 3 Z 1 bis 4 des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400. Der Gesamtbetrag der maßgeblichen Einkünfte (§ 2 Abs. 1 Z 3) ist wie folgt zu ermitteln:
-- 1. Soweit im Gesamtbetrag der maßgeblichen Einkünfte solche aus nichtselbständiger Arbeit (§ 25 EStG 1988) enthalten sind, ist von jenen Einkünften auszugehen, die während der Kalendermonate mit Anspruch auf Auszahlung des Kinderbetreuungsgeldes (Anspruchszeitraum) erzielt werden und gemäß § 19 EStG 1988 diesem Anspruchszeitraum zuzuordnen sind. Sonstige Bezüge im Sinne des § 67 EStG 1988 bleiben außer Ansatz. Der danach ermittelte Betrag ist um 30 % zu erhöhen und sodann auf einen Jahresbetrag umzurechnen. Besteht der Anspruch auf Auszahlung des Kinderbetreuungsgeldes für den ganzen Kalendermonat, so zählt dieser Kalendermonat zum Anspruchszeitraum, andernfalls ist dieser Kalendermonat nicht in den Anspruchszeitraum einzubeziehen. Das Arbeitslosengeld und die Notstandshilfe gelten als Einkünfte aus nichtselbständiger Arbeit, abweichend vom vorletzten Satz ist der ermittelte Betrag um 15 % zu erhöhen. Dem Wochengeld gleichartige Leistungen bleiben außer Ansatz. Die auf Grund von völkerrechtlichen Verträgen steuerbefreiten Einkünfte sowie die einem Abgeordneten zum Europäischen Parlament oder seinem Hinterbliebenen nach Artikel 9 des Abgeordnetenstatuts des Europäischen Parlaments gebührenden Bezüge sind bei der Ermittlung des Gesamtbetrages der maßgeblichen Einkünfte wie steuerpflichtige Einkünfte zu behandeln.
+§ 8. (1) Maßgebliche Einkünfte sind die Einkünfte gemäß § 2 Abs. 3 Z 1 bis 4 des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400. Der Gesamtbetrag der maßgeblichen Einkünfte ist wie folgt zu ermitteln:
+- 1. Soweit im Gesamtbetrag der maßgeblichen Einkünfte solche aus nichtselbständiger Arbeit (§ 25 EStG 1988) enthalten sind, ist von jenen Einkünften auszugehen, die während der Kalendermonate mit Anspruch auf Auszahlung des Kinderbetreuungsgeldes (Anspruchszeitraum) erzielt werden und gemäß § 19 EStG 1988 diesem Anspruchszeitraum zuzuordnen sind. Sonstige Bezüge im Sinne des § 67 EStG 1988 bleiben außer Ansatz. Der danach ermittelte Betrag ist um 30 % zu erhöhen und sodann auf einen Jahresbetrag umzurechnen. Besteht der Anspruch auf Auszahlung des Kinderbetreuungsgeldes für den ganzen Kalendermonat, so zählt dieser Kalendermonat zum Anspruchszeitraum, andernfalls ist dieser Kalendermonat nicht in den Anspruchszeitraum einzubeziehen. Leistungen aus der Arbeitslosenversicherung gelten als Einkünfte aus nichtselbständiger Arbeit, abweichend vom vorletzten Satz ist der ermittelte Betrag um 15 % zu erhöhen. Dem Wochengeld gleichartige Leistungen bleiben außer Ansatz. Die auf Grund von völkerrechtlichen Verträgen steuerbefreiten Einkünfte sowie die einem Abgeordneten zum Europäischen Parlament oder seinem Hinterbliebenen nach Artikel 9 des Abgeordnetenstatuts des Europäischen Parlaments gebührenden Bezüge sind bei der Ermittlung des Gesamtbetrages der maßgeblichen Einkünfte wie steuerpflichtige Einkünfte zu behandeln.
 - 2. Andere maßgebliche Einkünfte (§§ 21 bis 23 EStG 1988) sind mit jenem Betrag zu berücksichtigen, der in die Ermittlung des Einkommens für das betreffende Kalenderjahr eingeht. Einkünfte aus Betätigungen, die die Grundlage für Pflichtbeiträge in der gesetzlichen Sozialversicherung darstellen, sind um 30 % zu erhöhen. Wird bis zum Ablauf des zweiten auf das betreffende Kalenderjahr folgenden Kalenderjahres dem Krankenversicherungsträger nachgewiesen, in welchem Ausmaß Einkünfte vor Beginn oder nach Ende des Anspruchszeitraumes (Z 1) angefallen sind, sind nur jene Einkünfte zu berücksichtigen, die während des Anspruchszeitraumes angefallen sind. Im Falle eines derartigen Nachweises, der den steuerrechtlichen Bestimmungen zu entsprechen hat, sind die während des Anspruchszeitraumes angefallenen Einkünfte auf einen Jahresbetrag umzurechnen. Z 1 vierter Satz ist anzuwenden.
 (2) Wird auf den Anspruch auf Kinderbetreuungsgeld oder auf den Anspruch auf Beihilfe zum pauschalen Kinderbetreuungsgeld verzichtet (§ 2 Abs. 5 und § 9 Abs. 4), so bleiben die während der Dauer des Verzichtes erzielten Einkünfte bei der Ermittlung des Gesamtbetrages der maßgeblichen Einkünfte gemäß Abs. 1 außer Ansatz.
 
@@ -152,16 +159,16 @@ besteht, sofern fünf Untersuchungen während der Schwangerschaft und weitere f�
 (2) Übersteigt der Gesamtbetrag der maßgeblichen Einkünfte gemäß § 8 den Grenzbetrag nach § 9 Abs. 3 oder § 12, so verringert sich die für das betreffende Kalenderjahr gebührende Beihilfe zum pauschalen Kinderbetreuungsgeld um die Summe der übersteigenden Beträge, sofern beide Grenzbeträge jeweils um nicht mehr als 15 % überstiegen werden. Bei einer Überschreitung auch nur eines Grenzbetrages von mehr als 15 %, ist die gesamte in dem Kalenderjahr bezogene Beihilfe zurückzuzahlen.
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR40134778","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
+<!-- {"label":"§ 8b","id":"NOR40182284","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Individueller Grenzbetrag**
 § 8b. (1) Der individuelle Grenzbetrag beträgt 60 % des Gesamtbetrages der maßgeblichen Einkünfte. Maßgebliche Einkünfte sind die Einkünfte gemäß § 2 Abs. 3 Z 1 bis 4 des EStG 1988. Der Gesamtbetrag der maßgeblichen Einkünfte nach dieser Bestimmung ist wie folgt zu ermitteln:
-- 1. Soweit im Gesamtbetrag der maßgeblichen Einkünfte solche aus nichtselbständiger Arbeit (§ 25 EStG 1988) enthalten sind, ist von jenen Einkünften auszugehen, die für das letzte Kalenderjahr vor der Geburt des Kindes, in dem kein Kinderbetreuungsgeld bezogen wurde, maximal jedoch in dem für das der Geburt drittvorangegangenen Kalenderjahr (relevanter Zeitraum), in dem zum Zeitpunkt der Antragstellung geltenden Einkommensteuerbescheid für das betreffende Kalenderjahr ausgewiesen sind. Liegt zum Zeitpunkt der Antragstellung noch kein Einkommensteuerbescheid für das betreffende Kalenderjahr vor, so ist der erste erlassene Einkommensteuerbescheid für das betreffende Kalenderjahr heranzuziehen. Sonstige Bezüge im Sinne des § 67 EStG 1988 bleiben außer Ansatz. Der danach ermittelte Betrag ist um 30 % zu erhöhen. Das Arbeitslosengeld und die Notstandshilfe gelten als Einkünfte aus nichtselbständiger Arbeit, abweichend vom letzten Satz ist der ermittelte Betrag um 15% zu erhöhen. Dem Wochengeld gleichartige Leistungen bleiben außer Ansatz. Die auf Grund von völkerrechtlichen Verträgen steuerbefreiten Einkünfte sowie die einem Abgeordneten zum Europäischen Parlament oder seinem Hinterbliebenen nach Artikel 9 des Abgeordnetenstatuts des Europäischen Parlaments gebührenden Bezüge sind bei der Ermittlung des individuellen Grenzbetrages wie steuerpflichtige Einkünfte zu behandeln.
+- 1. Soweit im Gesamtbetrag der maßgeblichen Einkünfte solche aus nichtselbständiger Arbeit (§ 25 EStG 1988) enthalten sind, ist von jenen Einkünften auszugehen, die für das letzte Kalenderjahr vor der Geburt des Kindes, in dem kein Kinderbetreuungsgeld bezogen wurde, maximal jedoch in dem für das der Geburt drittvorangegangenen Kalenderjahr (relevanter Zeitraum), in dem zum Zeitpunkt der Antragstellung geltenden Einkommensteuerbescheid für das betreffende Kalenderjahr ausgewiesen sind. Liegt zum Zeitpunkt der Antragstellung noch kein Einkommensteuerbescheid für das betreffende Kalenderjahr vor, so ist der erste erlassene Einkommensteuerbescheid für das betreffende Kalenderjahr heranzuziehen. Sonstige Bezüge im Sinne des § 67 EStG 1988 bleiben außer Ansatz. Der danach ermittelte Betrag ist um 30 % zu erhöhen. Leistungen aus der Arbeitslosenversicherung gelten als Einkünfte aus nichtselbständiger Arbeit, abweichend vom letzten Satz ist der ermittelte Betrag um 15% zu erhöhen. Dem Wochengeld gleichartige Leistungen bleiben außer Ansatz. Die auf Grund von völkerrechtlichen Verträgen steuerbefreiten Einkünfte sowie die einem Abgeordneten zum Europäischen Parlament oder seinem Hinterbliebenen nach Artikel 9 des Abgeordnetenstatuts des Europäischen Parlaments gebührenden Bezüge sind bei der Ermittlung des individuellen Grenzbetrages wie steuerpflichtige Einkünfte zu behandeln.
 - 2. Andere maßgebliche Einkünfte (§§ 21 bis 23 EStG 1988) sind mit jenem Betrag zu berücksichtigen, der in die Ermittlung des Einkommens für den relevanten Zeitraum (Z 1) eingeht und der im zum Zeitpunkt der Antragstellung geltenden Einkommensteuerbescheid für das betreffende Kalenderjahr ausgewiesen ist. Z 1 zweiter Satz ist anzuwenden. Einkünfte aus Betätigungen, die Grundlage für Pflichtbeiträge in der gesetzlichen Sozialversicherung darstellen, sind um 30 % zu erhöhen.
 (2) Spätere Abänderungen und Aufhebungen des nach Z 1 und 2 relevanten Einkommensteuerbescheides (insbesondere nach den §§ 276 Absatz 1, 293 bis 303 Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961) wirken sich bei der Überprüfung der Einhaltung des Grenzbetrages nur dann aus, sofern dies bis spätestens zum Ende des Leistungsbezuges ausdrücklich verlangt wird oder eine von Amts wegen eingeleitete Überprüfung ergibt, dass die Abänderung und Aufhebung des Bescheides nicht auf ein überwiegendes Verschulden der Abgabenbehörde zurückzuführen ist. Liegt binnen drei Jahren ab Bezugsbeginn kein Einkommensteuerbescheid vor, ist der Grenzbetrag von 16.200 € maßgeblich.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40182285","since":"2017-01-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+<!-- {"label":"§ 9","id":"NOR40182309","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Abschnitt 3**
 **Beihilfe zum pauschalen Kinderbetreuungsgeld**
@@ -203,10 +210,10 @@ besteht, sofern fünf Untersuchungen während der Schwangerschaft und weitere f�
 (3) Hinsichtlich der Einkünfte gilt § 12 entsprechend.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40111567","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
+<!-- {"label":"§ 14","id":"NOR40182286","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Dauer**
-§ 14. Die Beihilfe gebührt längstens für 12 Monate ab erstmaliger Antragstellung und nur solange auf die im § 9 Abs. 2 genannte Leistung Anspruch besteht. Steht diese Leistung nur für einzelne Tage eines Monates zu, gebührt die Beihilfe nur anteilig. Bezugsunterbrechungen, Verzicht auf die Beihilfe oder ein abwechselnder Bezug der Elternteile bewirken keine Verlängerung der Bezugsdauer, weiters kann die Beihilfe jeweils nur in Blöcken von mindestens zwei Monaten beansprucht werden.
+§ 14. Die Beihilfe gebührt längstens für 365 Tage ab erstmaliger Antragstellung und nur solange Anspruch auf pauschales Kinderbetreuungsgeld besteht. Steht diese Leistung nur für einzelne Tage eines Monats zu, gebührt die Beihilfe nur anteilig. Bezugsunterbrechungen, Verzicht auf die Beihilfe oder ein abwechselnder Bezug der Elternteile bewirken keine Verlängerung der Bezugsdauer, weiters kann die Beihilfe jeweils nur in Blöcken von mindestens 61 Tagen beansprucht werden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40111568","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
@@ -227,7 +234,7 @@ besteht, sofern fünf Untersuchungen während der Schwangerschaft und weitere f�
 § 17. Die Krankenversicherungsträger haben den Abgabenbehörden die Daten, die für die Finanzämter zur Wahrnehmung der ihnen durch dieses Gesetz übertragenen Aufgaben eine wesentliche Voraussetzung bilden, im Wege automationsunterstützter Datenübermittlung mitzuteilen. Dies sind insbesondere Name, Sozialversicherungsnummer, Geschlecht und Adresse der bezugsberechtigten Person, Name und Sozialversicherungsnummer des Kindes, für welches Kinderbetreuungsgeld bezogen wird, Anspruchsvoraussetzung gemäß § 9, die Höhe des Auszahlungsbetrages, die Länge des Bezugszeitraumes dieser Leistung sowie Name, Geschlecht und Sozialversicherungsnummer des zweiten Elternteils bei Abgabepflicht gemäß § 18 Abs. 1 Z 1 und 2.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40182287","since":"2017-01-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+<!-- {"label":"§ 24","id":"NOR40182310","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Abschnitt 5**
 **Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens**
@@ -239,7 +246,7 @@ besteht, sofern fünf Untersuchungen während der Schwangerschaft und weitere f�
 (2) Unter Erwerbstätigkeit im Sinne dieses Bundesgesetzes versteht man die tatsächliche Ausübung einer in Österreich sozialversicherungspflichtigen Erwerbstätigkeit. Als der Ausübung einer sozialversicherungspflichtigen Erwerbstätigkeit gleichgestellt gelten Zeiten der vorübergehenden Unterbrechung dieser zuvor mindestens 6 Monate andauernden Erwerbstätigkeit während eines Beschäftigungsverbotes nach dem Mutterschutzgesetz 1979 (MSchG), BGBl. Nr. 221, oder gleichartigen anderen österreichischen Rechtsvorschriften, sowie Zeiten der vorübergehenden Unterbrechung dieser zuvor mindestens 6 Monate andauernden Erwerbstätigkeit zum Zwecke der Kindererziehung während Inanspruchnahme einer Karenz nach dem MSchG oder Väter-Karenzgesetz (VKG), BGBl. Nr. 651/1989, oder gleichartigen anderen österreichischen Rechtsvorschriften, bis maximal zum Ablauf des zweiten Lebensjahres eines Kindes.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR40134781","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
+<!-- {"label":"§ 24a","id":"NOR40182288","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Höhe**
 § 24a. (1) Das Kinderbetreuungsgeld beträgt täglich
@@ -251,30 +258,45 @@ besteht, sofern fünf Untersuchungen während der Schwangerschaft und weitere f�
 | Summe der maßgeblichen Einkünfte x 0,62 + 4000 365 |
 Die Berechnung des fiktiven Wochengeldes nach Z 3 und 4 erfolgt mit der Maßgabe, dass auf den Zeitraum vor den letzten acht Wochen vor Geburt des Kindes und nicht auf den Eintritt des Versicherungsfalles der Mutterschaft abzustellen ist.
 (2) Das Kinderbetreuungsgeld nach Abs. 1 beträgt in jedem Fall mindestens den Tagsatz nach Abs. 1 Z 5, höchstens jedoch 66 € täglich.
-(3) Maßgebliche Einkünfte sind jene Einkünfte gemäß § 2 Abs. 3 Z 1 bis 3 des EStG 1988 sowie Einkünfte gemäß § 2 Abs. 3 Z 4 des EStG 1988, wenn sie auf Grund eines bestehenden Dienstverhältnisses erzielt wurden, die im zum Zeitpunkt der Antragstellung geltenden Einkommensteuerbescheid für das letzte Kalenderjahr vor der Geburt des Kindes, in dem kein Kinderbetreuungsgeld bezogen wurde, maximal jedoch in dem der Geburt drittvorangegangenen Kalenderjahr, ausgewiesen sind. Danach sind die Einkünfte gemäß § 2 Abs. 3 Z 1 bis 3 EStG 1988 um 3,5 % zu erhöhen. Liegt zum Zeitpunkt der Antragstellung noch kein Einkommensteuerbescheid für das betreffende Kalenderjahr vor, ist der erste erlassene Einkommensteuerbescheid für das betreffende Kalenderjahr heranzuziehen. Bis zur Feststellung der tatsächlichen Höhe gebührt Kinderbetreuungsgeld vorläufig in der nach § 33 Abs. 5 festgelegten Höhe. Abweichend von § 30 erfolgt eine Berichtigung der Leistungshöhe aufgrund späterer Abänderungen und Aufhebungen dieses Einkommensteuerbescheides (insbesondere nach den §§ 276 Absatz 1, 293 bis 303 BAO), sofern die Berichtigung ausdrücklich verlangt wird oder eine von Amts wegen eingeleitete Überprüfung ergibt, dass die Abänderung und Aufhebung des Bescheides nicht auf ein überwiegendes Verschulden der Abgabenbehörde zurückzuführen ist. Die auf Grund von völkerrechtlichen Verträgen steuerbefreiten Einkünfte sowie die einem Abgeordneten zum Europäischen Parlament oder seinem Hinterbliebenen nach Artikel 9 des Abgeordnetenstatuts des Europäischen Parlaments gebührenden Bezüge sind bei der Ermittlung der Höhe des Kinderbetreuungsgeldes wie steuerpflichtige Einkünfte zu behandeln.
-(4) Werden die im § 24c vorgesehenen Mutter-Kind-Pass-Untersuchungen nicht nachgewiesen, wird der Tagesbetrag ab dem 10. Lebensmonat des Kindes um 16,5 € reduziert.
+(3) Maßgebliche Einkünfte sind jene Einkünfte gemäß § 2 Abs. 3 Z 1 bis 3 des EStG 1988 sowie Einkünfte gemäß § 2 Abs. 3 Z 4 des EStG 1988, wenn sie auf Grund eines bestehenden Dienstverhältnisses erzielt wurden, die im zum Zeitpunkt der Antragstellung geltenden Einkommensteuerbescheid für das letzte Kalenderjahr vor der Geburt des Kindes ausgewiesen sind. Liegt zum Zeitpunkt der Antragstellung noch kein Einkommensteuerbescheid für dieses Kalenderjahr vor, ist der erste erlassene Einkommensteuerbescheid für dieses Kalenderjahr heranzuziehen. Bis zur Feststellung der tatsächlichen Höhe gebührt Kinderbetreuungsgeld vorläufig in der nach § 33 Abs. 5 festgelegten Höhe. Abweichend von § 30 erfolgt eine Berichtigung der Leistungshöhe aufgrund späterer Abänderungen und Aufhebungen dieses Einkommensteuerbescheides (insbesondere nach den §§ 276 Abs. 1, 293 bis 303 BAO), sofern die Berichtigung ausdrücklich verlangt wird oder eine von Amts wegen eingeleitete Überprüfung ergibt, dass die Abänderung und Aufhebung des Bescheides nicht auf ein überwiegendes Verschulden der Abgabenbehörde zurückzuführen ist.
+(4) Werden die in § 24c vorgesehenen Mutter-Kind-Pass-Untersuchungen nicht bis zu den vorgesehen Zeitpunkten nachgewiesen, so reduziert sich der Anspruch auf Kinderbetreuungsgeld für jeden Elternteil um 1 300 Euro.
 
 ## § 24b
-<!-- {"label":"§ 24b","id":"NOR40111589","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
+<!-- {"label":"§ 24b","id":"NOR40182289","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Anspruchsdauer**
-§ 24b. Nimmt nur ein Elternteil Kinderbetreuungsgeld in der Höhe des § 24a Abs. 1 in Anspruch, gebührt dieses längstens bis zur Vollendung des 12. Lebensmonates des Kindes. Nimmt auch der zweite Elternteil diese Leistung in Anspruch, so verlängert sich die Anspruchsdauer über die Vollendung des 12. Lebensmonates hinaus um jenen Zeitraum, den der zweite Elternteil beansprucht, höchstens jedoch bis zur Vollendung des 14. Lebensmonates des Kindes. Als beansprucht gelten ausschließlich Zeiträume des tatsächlichen Bezuges der Leistung.
+§ 24b. (1) Das Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens gebührt einem Elternteil längstens für 365 Tage ab Geburt des Kindes.
+(2) Der Bezug kann abwechselnd durch beide Elternteile erfolgen, wodurch sich die Anspruchsdauer über den 365. Tag ab der Geburt hinaus um die bereits in Anspruch genommenen Tage des jeweils anderen Elternteiles verlängert, maximal jedoch auf bis zu 426 Tage ab der Geburt des Kindes. Jedem Elternteil ist hierbei eine Anspruchsdauer von 61 Tagen unübertragbar vorbehalten. Pro Kind ist nur ein zweimaliger Wechsel zwischen den Elternteilen zulässig. Nicht in Anspruch genommene Tage verfallen ausnahmslos. Eine kürzere Inanspruchnahme ist möglich, erhöht aber nicht den Tagesbetrag.
+(3) Für ein Kind ist ein gleichzeitiger Bezug von Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens durch beide Elternteile ausgeschlossen. Abweichend davon können die Eltern aus Anlass des erstmaligen Wechsels gleichzeitig Kinderbetreuungsgeld in der Dauer von bis zu 31 Tagen in Anspruch nehmen, wodurch sich die Anspruchsdauer um diese Tage reduziert.
+(4) Das Kinderbetreuungsgeld kann stets, also unabhängig von einem Wechsel, jeweils nur in Blöcken von mindestens 61 Tagen beansprucht werden. Als beansprucht gelten ausschließlich Zeiträume des tatsächlichen Bezuges der Leistung.
+(5) Ist der beziehende Elternteil durch ein unvorhersehbares und unabwendbares Ereignis für eine nicht bloß verhältnismäßig kurze Zeit verhindert, das Kind im gemeinsamen Haushalt (§ 2 Abs. 6) zu betreuen, kann ein Wechsel über das in Abs. 2 angeführte Ausmaß erfolgen.
+(6) In Zweifelsfällen hat das Vorrecht auf Kinderbetreuungsgeld derjenige Elternteil, der die Betreuung des Kindes, für das Kinderbetreuungsgeld bezogen wird, überwiegend durchführt.
+(7) Auf den Anspruch auf Kinderbetreuungsgeld kann verzichtet werden, wodurch sich der Anspruchszeitraum (§ 8) um den Zeitraum des Verzichtes verkürzt. Ein Verzicht ist nur für ganze Kalendermonate möglich. Der Verzicht kann widerrufen werden. Ein Widerruf ist nur für ganze Kalendermonate und maximal für 182 Tage rückwirkend möglich. Zeitpunkt und Dauer müssen im Vorhinein bekanntgegeben werden.
+(8) Der Anspruch auf Kinderbetreuungsgeld endet spätestens mit Ablauf jenes Tages, welcher der Geburt eines weiteren Kindes bzw. der Adoption (In-Pflege-Nahme) eines jüngeren Kindes vorangeht. Endet der Anspruch für das weitere Kind vorzeitig, lebt der Anspruch für jenes Kind, für welches davor Kinderbetreuungsgeld bezogen wurde, wieder auf.
 
 ## § 24c
-<!-- {"label":"§ 24c","id":"NOR40111590","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
+<!-- {"label":"§ 24c","id":"NOR40182290","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Mutter-Kind-Pass-Untersuchungen**
-§ 24c. (1) Anspruch auf Kinderbetreuungsgeld gemäß § 24a Abs. 1 ab dem 10. Lebensmonat besteht, sofern fünf Untersuchungen während der Schwangerschaft und weitere fünf Untersuchungen des Kindes bis zum 14. Lebensmonat nach der in § 7 Abs. 1 genannten Verordnung vorgenommen werden. Die ersten 9 Untersuchungen müssen spätestens bis zum Ende des 10. Lebensmonates des Kindes und die 10. Untersuchung muss spätestens bis zum Ende des 18. Lebensmonates des Kindes durch Vorlage der entsprechenden Untersuchungsbestätigungen nachgewiesen werden.
-(2) Ungeachtet des Abs. 1 besteht der Anspruch auf Kinderbetreuungsgeld gemäß § 24a Abs. 1, wenn
-- 1. die Vornahme oder der Nachweis der Untersuchungen aus Gründen, die nicht vom beziehenden Elternteil zu vertreten sind, unterbleibt oder
-- 2. der Nachweis bis spätestens zur Vollendung des dritten Lebensjahres des Kindes nachgebracht wird.
+§ 24c. (1) Anspruch auf Kinderbetreuungsgeld in voller Höhe besteht nur, sofern
+- 1. die fünf Untersuchungen während der Schwangerschaft sowie die erste Untersuchung des Kindes nach der in § 7 Abs. 1 genannten Verordnung vorgenommen und bei der Beantragung des Kinderbetreuungsgeldes durch Vorlage der entsprechenden Untersuchungsbestätigungen nachgewiesen werden und
+- 2. die zweite bis fünfte Untersuchung des Kindes bis zur Vollendung des 14. Lebensmonates nach der in § 7 Abs. 1 genannten Verordnung vorgenommen und spätestens bis zur Vollendung des 15. Lebensmonates des Kindes durch Vorlage der entsprechenden Untersuchungsbestätigungen nachgewiesen werden.
+(2) Ungeachtet des Abs. 2 besteht Anspruch auf Kinderbetreuungsgeld in voller Höhe, wenn
+- 1. die Vornahme oder der Nachweis der Untersuchungen nur aus Gründen, die nicht von den Eltern zu vertreten sind, unterbleibt oder
+- 2. die jeweiligen Nachweise bis spätestens zur Vollendung des 18. Lebensmonates des Kindes nachgebracht werden.
 
 ## § 24d
-<!-- {"label":"§ 24d","id":"NOR40152754","since":"2014-01-01","amended_by":"BGBl. I Nr. 117/2013"} -->
+<!-- {"label":"§ 24d","id":"NOR40182291","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+
+**Sonderleistungen**
+§ 24d. (1) Liegt der nach § 24a Abs. 1 ermittelte Tagesbetrag unter 33,88 Euro oder erfüllt der Elternteil die Anspruchsvoraussetzungen nach § 24 Abs. 1 Z 2 nicht, so gebührt bei Erfüllung sämtlicher anderer Anspruchsvoraussetzungen auf Antrag des Elternteiles ein Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens in Höhe von 33,88 Euro täglich.
+(2) Wurde gegen die Ablehnung des Kinderbetreuungsgeldes als Ersatz des Erwerbseinkommens mangels Erfüllung des Erfordernisses der tatsächlichen Ausübung einer sozialversicherungspflichtigen Erwerbstätigkeit Klage erhoben, so hat der Krankenversicherungsträger bei Erfüllung sämtlicher anderer Anspruchsvoraussetzungen auf Antrag des klagenden Elternteiles ein Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens in Höhe von 33 Euro täglich zu gewähren. Diese Leistung ist auf das nach rechtskräftiger Beendigung des Gerichtsverfahrens allfällig zu gewährende Kinderbetreuungsgeld anzurechnen.
+
+## § 24e
+<!-- {"label":"§ 24e","id":"NOR40182311","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Anzuwendende Bestimmungen**
-§ 24d. (1) § 1, § 2 Abs. 2, 3, 5 und 6, § 4, § 5 Abs. 3 bis 6, § 6, § 7 Abs. 1, § 8, § 8a Abs. 1 sowie Abschnitte 5a bis 12 sind neben dem pauschalen Kinderbetreuungsgeld auch auf das Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens anzuwenden. Ein einmaliger Umstieg vom Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens auf das pauschale Kinderbetreuungsgeld nach § 5c ist pro Elternteil binnen drei Jahren ab der erstmaligen Antragstellung dieses Elternteiles möglich, sofern der für diesen Elternteil nach § 24a Abs. 1 ermittelte Tagesbetrag unter 33 € liegt oder dieser Elternteil die Anspruchsvoraussetzung nach § 24 Abs. 1 Z 2 nicht erfüllt. Der Umstieg bewirkt einen Anspruch auf Kinderbetreuungsgeld nach § 5c, so als ob diese Leistungsart anstatt des Kinderbetreuungsgeldes als Ersatz des Erwerbseinkommens beantragt und bezogen worden wäre, der Antrag auf Umstieg bindet jedoch abweichend von § 26a nicht den anderen Elternteil. Abweichend von § 42 gilt das Kinderbetreuungsgeld nach diesem Abschnitt als Einkommen des beziehenden Elternteiles und mindert dessen Unterhaltsansprüche. Der Bezug von Kinderbetreuungsgeld nach diesem Abschnitt schließt einen Bezug von Kinderbetreuungsgeld nach Abschnitt 2 aus.
-(2) Wurde gegen die Ablehnung des Kinderbetreuungsgeldes als Ersatz des Erwerbseinkommens mangels Erfüllung des Erfordernisses der sozialversicherungspflichtigen Erwerbstätigkeit (§ 24 Abs. 1 Z 2) Klage erhoben, so hat der Krankenversicherungsträger bei Erfüllung sämtlicher anderer Anspruchsvoraussetzungen auf Antrag des klagenden Elternteiles ein Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens in der Höhe des pauschalen Kinderbetreuungsgeldes nach § 5c Abs. 1 bis 3 zu gewähren. Diese Leistung ist auf das nach rechtskräftiger Beendigung des Gerichtsverfahrens allfällig zu gewährende Kinderbetreuungsgeld anzurechnen.
+§ 24e. § 1, § 2 Abs. 6 bis 9, § 4, § 4a, § 5b, § 6, § 7 Abs. 1, § 8, § 8a Abs. 1 sowie Abschnitte 5a bis 12 sind neben dem pauschalen Kinderbetreuungsgeld als Konto auch auf das Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens anzuwenden. Ein Umstieg von Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens auf das pauschale Kinderbetreuungsgeld als Konto oder umgekehrt ist ausgenommen im Fall des § 26a dritter Satz nicht möglich. Abweichend von § 42 gilt das Kinderbetreuungsgeld nach diesem Abschnitt als Einkommen des beziehenden Elternteiles und mindert dessen Unterhaltsansprüche.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40134782","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
@@ -288,34 +310,35 @@ Die Berechnung des fiktiven Wochengeldes nach Z 3 und 4 erfolgt mit der Maßgabe
 (4) Der Hauptverband der österreichischen Sozialversicherungsträger hat den Betrieb eines entsprechenden Datennetzes bis längstens 1. Oktober 2001 sicherzustellen.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR40111576","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
+<!-- {"label":"§ 25a","id":"NOR40182292","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Verfahren**
-§ 25a. In Angelegenheiten des Kinderbetreuungsgeldes sowie der Beihilfe zu dieser Leistung sind, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, die für Leistungssachen in der Krankenversicherung geltenden verfahrensrechtlichen Bestimmungen des ASVG, GSVG, BSVG und Beamten-Kranken- und Unfallversicherungsgesetzes (B-KUVG), BGBl. Nr. 200/1967, anzuwenden.
+§ 25a. Soweit dieses Bundesgesetz nichts anderes bestimmt, sind die für Leistungssachen in der Krankenversicherung geltenden verfahrensrechtlichen Bestimmungen des ASVG, GSVG, BSVG und Beamten-Kranken- und Unfallversicherungsgesetzes (B-KUVG), BGBl. Nr. 200/1967, anzuwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40021477","since":"2002-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR40182293","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Geltendmachung und Prüfung des Anspruches**
 § 26. (1) Für die Geltendmachung des Anspruches ist ein bundeseinheitliches Antragsformular zu verwenden. Der Krankenversicherungsträger hat dem Antragsteller oder seinem Vertreter auf deren Verlangen das Einlangen des Antrages zu bestätigen.
-(2) Wird der Bezug einer Leistung nach diesem Bundesgesetz unterbrochen oder ruht der Anspruch und ist das Ende des Unterbrechungs- oder Ruhenszeitraumes ungewiss, so ist der Fortbezug der Leistung durch Wiedermeldung geltend zu machen. § 4 Abs. 2 gilt auch für die Wiedermeldung.
+(2) Wird der Bezug einer Leistung nach diesem Bundesgesetz unterbrochen oder ruht der Anspruch und ist das Ende des Unterbrechungs- oder Ruhenszeitraumes ungewiss, so ist der Fortbezug der Leistung durch Wiedermeldung geltend zu machen. § 4 Abs. 2 gilt auch für die Wiedermeldung. Nach einer vorzeitigen Beendigung (§ 4a Abs. 2) ist für einen weiteren Bezug ein neuer Antrag zu stellen, eine bloße Wiedermeldung reicht nicht aus.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR40152715","since":"2014-01-01","amended_by":"BGBl. I Nr. 117/2013"} -->
+<!-- {"label":"§ 26a","id":"NOR40182294","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Wahl der Leistungsart**
-§ 26a. Die Wahl der Leistungsart (§ 3 Abs. 1, § 5a Abs. 1, § 5b Abs. 1, § 5c Abs. 1 oder § 24a Abs. 1) ist bei der erstmaligen Antragstellung zu treffen. Diese Entscheidung bindet neben dem antragstellenden Elternteil auch den anderen Elternteil. Eine spätere Änderung dieser getroffenen Entscheidung ist nicht möglich, es sei denn, der antragstellende Elternteil gibt dem zuständigen Krankenversicherungsträger die, einmal mögliche, Änderung binnen 14 Kalendertagen ab der erstmaligen Antragstellung bekannt.
+§ 26a. Die Wahl der Leistungsart (Abschnitt 2 oder Abschnitt 5) ist bei der erstmaligen Antragstellung zu treffen. Diese Entscheidung bindet neben dem antragstellenden Elternteil auch den anderen Elternteil. Eine spätere Änderung dieser getroffenen Entscheidung ist nicht möglich, es sei denn, der antragstellende Elternteil gibt dem zuständigen Krankenversicherungsträger die, einmal mögliche, Änderung binnen 14 Kalendertagen ab der erstmaligen Antragstellung bekannt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40021478","since":"2002-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR40182295","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Entscheidung**
 § 27. (1) Besteht Anspruch auf eine Leistung nach diesem Bundesgesetz, so ist dem Antragsteller eine Mitteilung auszustellen, aus der insbesondere Beginn, voraussichtliches Ende und Höhe des Leistungsanspruches hervorgehen. Die Mitteilung hat eine Aufschlüsselung der Leistungen zu enthalten.
-(2) Der Mitteilung gemäß Abs. 1 ist eine vom Bundesminister für soziale Sicherheit und Generationen zu erstellende Information, aus der insbesondere Rechte und Pflichten der Bezugsberechtigten hervorgehen, anzuschließen.
+(2) Der Mitteilung über den Anspruch auf Kinderbetreuungsgeld ist eine von der Bundesministerin für Familien und Jugend zu erstellende Information, aus der insbesondere Rechte und Pflichten der Bezugsberechtigten hervorgehen, anzuschließen.
 (3) Ein Bescheid ist auszustellen,
 - 1. wenn ein Anspruch auf eine Leistung gar nicht oder nur teilweise anerkannt wird oder
 - 2. bei Rückforderung einer Leistung gemäß § 31 oder
 - 3. bei Widerruf oder rückwirkender Berichtigung einer Leistung gemäß § 30 Abs. 2, wenn die Bescheiderstellung ausdrücklich verlangt wird.
+(4) Abweichend von § 67 Abs. 1 Z 2 Arbeits- und Sozialgerichtsgesetz (ASGG), BGBl. Nr. 104/1985, liegt eine Säumnis des Krankenversicherungsträgers nur dann vor, wenn die Sache entscheidungsreif ist, also insbesondere wesentliche Vorfragen rechtskräftig geklärt sind und Mitwirkungspflichten erfüllt wurden.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40021479","since":"2002-01-01"} -->
@@ -347,28 +370,32 @@ Als versichert im Sinne der Z 2 gelten auch Angehörige, für die Anspruch auf L
 (2) Wenn sich die Zuerkennung oder die Bemessung einer Leistung nach diesem Bundesgesetz nachträglich als gesetzlich nicht begründet herausstellt, ist die Zuerkennung zu widerrufen oder die Bemessung rückwirkend zu berichtigen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40152716","since":"2013-01-01","amended_by":"BGBl. I Nr. 117/2013"} -->
+<!-- {"label":"§ 31","id":"NOR40182296","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Rückforderung**
-§ 31. (1) Bei Einstellung, Herabsetzung, Widerruf oder Berichtigung einer Leistung ist der Leistungsbezieher zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn er den Bezug durch unwahre Angaben oder durch Verschweigung maßgebender Tatsachen herbeigeführt hat oder wenn er erkennen musste, dass die Leistung nicht oder nicht in dieser Höhe gebührte.
-(2) Die Verpflichtung zum Ersatz der empfangenen Leistung besteht auch dann, wenn rückwirkend eine Tatsache festgestellt wurde, bei deren Vorliegen kein Anspruch besteht oder die zur Ermittlung des Gesamtbetrages der maßgeblichen Einkünfte (§§ 8, 8b) erforderliche Mitwirkung trotz Aufforderung innerhalb angemessener Frist verweigert wird. Der Empfänger einer Leistung nach diesem Bundesgesetz ist auch dann zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn sich ohne dessen Verschulden auf Grund des von der Abgabenbehörde an die Niederösterreichische Gebietskrankenkasse übermittelten Gesamtbetrages der maßgeblichen Einkünfte ergibt, dass die Leistung nicht oder nicht in diesem Umfang gebührt hat.
-(3) Wenn eine dritte Person eine ihr obliegende Anzeige vorsätzlich oder grob fahrlässig unterlassen oder falsche Angaben gemacht und hiedurch einen unberechtigten Bezug verursacht hat, kann sie zum Ersatz verpflichtet werden. Hat der Partner (§§ 12, 13) den unberechtigten Bezug der Beihilfe zum pauschalen Kinderbetreuungsgeld verursacht, kann er zum Ersatz der Leistung verpflichtet werden. § 31 Abs. 2 letzter Satz gilt sinngemäß auch für den Partner.
+§ 31. (1) Bei Einstellung, Herabsetzung, Widerruf oder Berichtigung einer Leistung ist der Leistungsbezieher zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn er den Bezug durch unrichtige Angaben oder durch Verschweigung von Tatsachen herbeigeführt hat oder wenn er erkennen musste, dass die Leistung nicht oder nicht in dieser Höhe gebührte.
+(2) Die Verpflichtung zum Ersatz der empfangenen Leistung besteht auch dann, wenn hervorkommt, dass eine oder mehrere Anspruchsvoraussetzungen bereits zum Zeitpunkt der Antragstellung nicht vorgelegen oder nachträglich weggefallen sind, oder die Auszahlung von Leistungen irrtümlich erfolgte, oder die zur Ermittlung des Gesamtbetrages der maßgeblichen Einkünfte (§§ 8, 8b) erforderliche Mitwirkung trotz Aufforderung innerhalb angemessener Frist verweigert wird. Der Empfänger einer Leistung nach diesem Bundesgesetz ist auch dann zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn sich ohne dessen Verschulden auf Grund des von der Abgabenbehörde an die Niederösterreichische Gebietskrankenkasse übermittelten Gesamtbetrages der maßgeblichen Einkünfte ergibt, dass die Leistung nicht oder nicht in diesem Umfang gebührt hat.
+(3) Wenn eine dritte Person eine Anzeige unterlassen oder falsche Angaben gemacht und hiedurch einen unberechtigten Bezug verursacht oder ermöglicht hat, kann sie zum Ersatz verpflichtet werden.
+(3a) Wird der Tod des Kindes nicht rechtzeitig gemeldet und ist daraus ein unrechtmäßiger Bezug einer Leistung nach diesem Bundesgesetz entstanden, so ist von Amts wegen von der Rückforderung abzusehen, sofern die Meldung binnen 31 Tagen ab dem Tod des Kindes erfolgt.
+(3b) Der Partner kann bis zur Hälfte zum Ersatz unberechtigt bezogener Leistungen nach diesem Bundesgesetz verpflichtet werden, soweit der unberechtigte Bezug während aufrechter Wirtschaftsgemeinschaft mit dem beziehenden Elternteil erfolgte. Hat der Partner den unberechtigten Bezug jedoch ermöglicht oder sogar verursacht, kann er zum vollen Ersatz der unberechtigt bezogenen Leistungen verpflichtet werden. Hat der Partner den unberechtigten Bezug der Beihilfe zum pauschalen Kinderbetreuungsgeld verursacht, kann er zum Ersatz der Leistung verpflichtet werden. § 31 Abs. 2 gilt sinngemäß auch für den Partner.
+(3c) Rückforderungen nach dem FamZeitbG werden auf die diesem Elternteil nach diesem Bundesgesetz zu erbringenden Leistungen voll, dem anderen Elternteil bis zur Hälfte aufgerechnet, sie vermindern den Leistungsanspruch nach diesem Bundesgesetz entsprechend.
 (4) Rückforderungen, die gemäß den Abs. 1 bis 3 vorgeschrieben wurden, können auf die zu erbringenden Leistungen bis zur Hälfte derselben aufgerechnet werden; sie vermindern den Leistungsanspruch entsprechend. Zum Zwecke der Forderungssicherung kann eine vorläufige Aufrechnung bis zur Hälfte der zu erbringenden Leistungen erfolgen. Der Krankenversicherungsträger kann unter Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des Empfängers
 - 1. die Erstattung des zu Unrecht gezahlten Betrages in Teilbeträgen (Ratenzahlungen) zulassen,
 - 2. die rechtskräftige Rückforderung stunden,
 - 3. auf die rechtskräftige Rückforderung ganz oder teilweise verzichten.
-Dabei sind die §§ 72 bis 74 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl. I Nr. 139/2009, anzuwenden, sofern in diesem Bundesgesetz keine abweichenden Regelungen vorgesehen sind.
+Dabei sind die §§ 72 bis 74 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl. I Nr. 139/2009, anzuwenden, sofern in diesem Bundesgesetz keine abweichenden Regelungen vorgesehen sind. Abweichend von § 89 Abs. 4 letzter Satz ASGG obliegt den Gerichten in Angelegenheiten der Leistungen nach diesem Bundesgesetz nicht das Recht, Ratenzahlungen anzuordnen, sondern ist dies ausschließlich dem Krankenversicherungsträger im nachgeschalteten Verwaltungsverfahren vorbehalten.
 (5) Ratenzahlungen sind zu gewähren, wenn auf Grund der wirtschaftlichen Verhältnisse des Schuldners die Hereinbringung der rechtskräftigen Forderung in einem Betrag nicht möglich ist. Die Höhe der Raten ist unter Berücksichtigung der wirtschaftlichen Verhältnisse des Schuldners festzusetzen.
 (6) Werden Ratenzahlungen bewilligt oder Rückforderungen gestundet, so dürfen keine Zinsen ausbedungen werden.
 (7) Die Ausstellung von Bescheiden über Rückforderungen von Leistungen nach diesem Bundesgesetz ist nur binnen 7 Jahren, gerechnet ab Ablauf des Kalenderjahres, in welchem diese Leistungen zu Unrecht bezogen wurden, zulässig. Ein Bescheid über eine Rückforderung tritt nach Ablauf von 3 Jahren ab dem Eintritt der Rechtskraft außer Kraft, wenn er bis zu diesem Zeitpunkt nicht vollzogen wurde; § 68 Abs. 2 ASVG zweiter und dritter Satz gelten sinngemäß. Das Recht auf Berichtigung (§ 30) der vorläufigen Auszahlung gemäß § 33 Abs. 5 mangels Vorliegen eines erlassenen Einkommensteuerbescheides für das betreffende Kalenderjahr sowie das Recht auf Berichtigung aufgrund Abänderungen und Aufhebungen des Einkommensteuerbescheides nach § 24a Abs. 2 verjähren nach Ablauf von 3 Jahren ab Bezugsbeginn.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40134784","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
+<!-- {"label":"§ 32","id":"NOR40182297","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Mitwirkungspflichten**
 § 32. (1) Der Antragsteller und der andere Elternteil haben bei der Feststellung des für den Anspruch auf Leistungen nach diesem Bundesgesetz maßgeblichen Sachverhaltes mitzuwirken.
 (2) Dienstgeber (§ 35 ASVG, § 13 B-KUVG) und sonstige meldepflichtige Personen und Stellen (§ 36 ASVG) sind verpflichtet, den Krankenversicherungsträgern alle für den Vollzug dieses Bundesgesetzes erforderlichen Auskünfte zu erteilen.
-(3) Wer seinen Mitteilungs- oder Mitwirkungspflichten (§ 29, § 32 Abs. 1 und 2) trotz Aufforderung nicht oder nicht gehörig nachkommt, kann zum Ersatz der dadurch ausgelösten Verwaltungs- und Verfahrenskosten dem Krankenversicherungsträger gegenüber verpflichtet werden.
+(3) Wer seinen Mitteilungs- oder Mitwirkungspflichten (§ 29, § 32 Abs. 1 und 2) trotz Aufforderung nicht oder nicht gehörig nachkommt, kann zum Ersatz der dadurch ausgelösten Verwaltungs- und Verfahrenskosten (§ 77 Abs. 3 ASGG) dem Krankenversicherungsträger gegenüber verpflichtet werden.
+(4) Kommt der antragstellende Elternteil trotz zweimaliger, schriftlicher Aufforderung seinen persönlichen Mitwirkungs- oder Mitteilungspflichten nicht nach und wird hierdurch die Aufklärung des Sachverhalts erheblich erschwert oder verhindert, kann der Krankenversicherungsträger den Leistungsanspruch ohne weitere Ermittlungen ablehnen. Dieser Elternteil kann einen neuen Antrag stellen, der jedoch nur dann nicht sofort zurückgewiesen wird, wenn gleichzeitig mit der Antragstellung die Mitwirkungs- und Meldepflichten in vollem Umfang erfüllt werden; § 4 Abs. 2 gilt auch für den neuen Antrag.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40162123","since":"2012-03-31","amended_by":"BGBl. I Nr. 35/2014"} -->
@@ -390,7 +417,7 @@ Dabei sind die §§ 72 bis 74 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl.
 (2) Ist der Bezugsberechtigte trunk-, spiel- oder rauschgiftsüchtig, so kann die Leistung verlässlichen Familienangehörigen oder der Aufenthaltsgemeinde zur Verwendung für das Kind, für das Kinderbetreuungsgeld bezogen wird, ausgezahlt werden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40156279","since":"2013-11-01","amended_by":"BGBl. I Nr. 197/2013"} -->
+<!-- {"label":"§ 35","id":"NOR40182298","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Abschnitt 9**
 **Mutter-Kind-Pass-Verfahren**
@@ -399,24 +426,25 @@ Dabei sind die §§ 72 bis 74 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl.
 - 2. bei Personen, für die als Angehörige ein Anspruch auf Leistungen der gesetzlichen Krankenversicherung besteht, von dem Versicherungsträger, gegen den sich dieser Leistungsanspruch richtet;
 - 3. bei allen übrigen Personen von der nach dem Wohnsitz zuständigen Gebietskrankenkasse.
 (2) Für die Durchführung der Untersuchungen kommen insbesondere Vertragsärzte, Einrichtungen der Vertragsärzte oder sonstige Vertragspartner, Schwangeren- oder Mütter- und Elternberatungsstellen der Länder oder eigene Einrichtungen der Krankenversicherungsträger in Betracht.
-(3) Zwischen dem Hauptverband der österreichischen Sozialversicherungsträger und der Österreichischen Ärztekammer mit Vollmacht und mit Zustimmung der Ärztekammern in den Bundesländern ist ein Gesamtvertrag abzuschließen, der die Durchführung der gemäß § 7 vorgesehenen ärztlichen Untersuchungen und die Vergütung der ärztlichen Leistungen regelt. Der Gesamtvertrag bedarf nicht der Zustimmung der Träger der gesetzlichen Krankenversicherung. Die Bestimmungen der §§ 338 bis 351 ASVG, des § 181 BSVG, des § 193 GSVG und des § 128 B-KUVG gelten sinngemäß. Der Gesamtvertrag bedarf zu seiner Gültigkeit der Genehmigung des Bundesministers für soziale Sicherheit und Generationen. Die Genehmigung ist zu versagen, wenn die im Vertrag vorgesehene Vergütung der ärztlichen Leistungen, gemessen an der Vergütung vergleichbarer Leistungen in der gesetzlichen Krankenversicherung, unangemessen ist. Bis zum Abschluss eines neuen Vertrages gilt der bezugnehmend auf § 39e Abs. 6 FLAG 1967 in der am 31. Dezember 2001 geltenden Fassung abgeschlossene Gesamtvertrag weiter.
-(3a) Zwischen dem Hauptverband der österreichischen Sozialversicherungsträger und dem Österreichischen Hebammengremium ist ein Gesamtvertrag abzuschließen, der die Durchführung der gemäß § 7 vorgesehenen Hebammenberatung und deren Vergütung regelt. Der Gesamtvertrag bedarf nicht der Zustimmung der Träger der gesetzlichen Krankenversicherung. Die Bestimmungen des § 349 ASVG, des § 181 BSVG, des § 193 GSVG und des § 128 B-KUVG gelten sinngemäß. Der Gesamtvertrag bedarf zu seiner Gültigkeit der Genehmigung des Bundesministers für Gesundheit im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend. Die Genehmigung ist zu versagen, wenn die im Vertrag vorgesehene Vergütung, gemessen an der Vergütung vergleichbarer Leistungen in der gesetzlichen Krankenversicherung, unangemessen ist. Bis zum Abschluss einer entsprechenden Vereinbarung gilt § 131b ASVG sinngemäß.
+(3) Zwischen dem Hauptverband der österreichischen Sozialversicherungsträger und der Österreichischen Ärztekammer mit Vollmacht und mit Zustimmung der Ärztekammern in den Bundesländern ist ein Gesamtvertrag abzuschließen, der die Durchführung der gemäß § 7 vorgesehenen ärztlichen Untersuchungen und die Vergütung der ärztlichen Leistungen regelt. Der Gesamtvertrag bedarf nicht der Zustimmung der Träger der gesetzlichen Krankenversicherung. Die Bestimmungen der §§ 338 bis 351 ASVG, des § 181 BSVG, des § 193 GSVG und des § 128 B-KUVG gelten sinngemäß. Der Gesamtvertrag bedarf zu seiner Gültigkeit der Genehmigung der Bundesministerin für Gesundheit im Einvernehmen mit der Bundesministerin für Familien und Jugend. Die Genehmigung ist zu versagen, wenn die im Vertrag vorgesehene Vergütung der ärztlichen Leistungen, gemessen an der Vergütung vergleichbarer Leistungen in der gesetzlichen Krankenversicherung, unangemessen ist. Bis zum Abschluss eines neuen Vertrages gilt der bezugnehmend auf § 39e Abs. 6 FLAG 1967 in der am 31. Dezember 2001 geltenden Fassung abgeschlossene Gesamtvertrag weiter.
+(3a) Zwischen dem Hauptverband der österreichischen Sozialversicherungsträger und dem Österreichischen Hebammengremium ist ein Gesamtvertrag abzuschließen, der die Durchführung der gemäß § 7 vorgesehenen Hebammenberatung und deren Vergütung regelt. Der Gesamtvertrag bedarf nicht der Zustimmung der Träger der gesetzlichen Krankenversicherung. Die Bestimmungen des § 349 ASVG, des § 181 BSVG, des § 193 GSVG und des § 128 B-KUVG gelten sinngemäß. Der Gesamtvertrag bedarf zu seiner Gültigkeit der Genehmigung der Bundesministerin für Gesundheit im Einvernehmen mit der Bundesministerin für Familien und Jugend. Die Genehmigung ist zu versagen, wenn die im Vertrag vorgesehene Vergütung, gemessen an der Vergütung vergleichbarer Leistungen in der gesetzlichen Krankenversicherung, unangemessen ist. Bis zum Abschluss einer entsprechenden Vereinbarung gilt § 131b ASVG sinngemäß.
 (4) Die Kosten für die gemäß § 7 vorgesehenen ärztlichen Untersuchungen sind für die im Abs. 1 Z 3 genannten Personen zur Gänze vom Ausgleichsfonds für Familienbeihilfen zu tragen; für die übrigen Personen sind die Untersuchungskosten zu zwei Dritteln vom Ausgleichsfonds für Familienbeihilfen und zu einem Drittel von den Trägern der gesetzlichen Krankenversicherung zu tragen. Die vom Ausgleichsfonds für Familienbeihilfen zu tragenden Kosten sind gegen Rechnungslegung dem Hauptverband der österreichischen Sozialversicherungsträger zu überweisen, welcher die Aufteilung auf die einzelnen Träger der gesetzlichen Krankenversicherung vorzunehmen hat. Der vom Ausgleichsfonds für Familienbeihilfen zu leistende Kostenersatz kann pauschaliert werden. Auf den Kostenersatz können angemessene Vorschüsse geleistet werden.
 (5) Die gemäß § 7 vorgesehenen ärztlichen Untersuchungen können bei den im § 2 Abs. 1 Z 2 B-KUVG genannten Personen und deren Angehörigen, für die Krankenfürsorge seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers vorgesehen ist, auch von dieser durchgeführt werden. Die Kosten für die Untersuchungen werden den Krankenfürsorgeeinrichtungen zu zwei Dritteln vom Ausgleichsfonds für Familienbeihilfen ersetzt, soweit sie die zwischen dem Hauptverband der österreichischen Sozialversicherungsträger und der Österreichischen Ärztekammer vereinbarten Untersuchungskosten nicht überschreiten (Abs. 3). Der vom Ausgleichsfonds für Familienbeihilfen zu leistende Kostenersatz kann pauschaliert werden. Auf den Kostenersatz können angemessene Vorschüsse geleistet werden.
 (6) Die Kosten für den Mutter-Kind-Pass (§ 7) sind vom Ausgleichsfonds für Familienbeihilfen zu tragen.
-(7) Der Bundesminister für soziale Sicherheit und Generationen oder von diesem beauftragte Experten sind im Sinne des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, zur Ermittlung und Verarbeitung von persönlichen gesundheitsbezogenen Daten von Müttern und Kindern im Zusammenhang mit dem Mutter-Kind-Pass-Untersuchungsprogramm ermächtigt. Dabei können zum ausschließlichen Zweck der Evaluierung Auskünfte über die Mutter-Kind-Pass-Untersuchungen einschließlich der Vorlage des Mutter-Kind-Passes verlangt werden. Eine Weitergabe personenbezogener Daten ist untersagt.
-(8) Der Hauptverband der österreichischen Sozialversicherungsträger hat auf Verlangen die in seinem Wirkungsbereich befindlichen Daten betreffend das Mutter-Kind-Pass-Untersuchungsprogramm dem Bundesminister für soziale Sicherheit und Generationen oder von diesem Bundesminister beauftragten Experten für den ausschließlichen Zweck der Evaluierung des Mutter-Kind-Pass-Untersuchungsprogrammes zur Verfügung zu stellen. Eine Weitergabe personenbezogener Daten ist untersagt.
+(7) Die Bundesministerin für Gesundheit und die Bundesministerin für Familien und Jugend sowie von diesen beauftragte Experten sind im Sinne des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, zur Ermittlung und Verarbeitung von persönlichen gesundheitsbezogenen Daten von Müttern und Kindern im Zusammenhang mit dem Mutter-Kind-Pass-Untersuchungsprogramm ermächtigt. Dabei können zum ausschließlichen Zweck der Evaluierung Auskünfte über die Mutter-Kind-Pass-Untersuchungen einschließlich der Vorlage des Mutter-Kind-Passes verlangt werden. Eine Weitergabe personenbezogener Daten ist untersagt.
+(8) Der Hauptverband der österreichischen Sozialversicherungsträger hat auf Verlangen die in seinem Wirkungsbereich befindlichen Daten betreffend das Mutter-Kind-Pass-Untersuchungsprogramm der Bundesministerin für Gesundheit und der Bundesministerin für Familien und Jugend oder von diesen Bundesministerinnen beauftragten Experten für den ausschließlichen Zweck der Evaluierung des Mutter-Kind-Pass-Untersuchungsprogrammes zur Verfügung zu stellen. Eine Weitergabe personenbezogener Daten ist untersagt.
 (9) Die Träger der gesetzlichen Krankenversicherung haben Personen gemäß § 35 Abs. 1 eine einstündige Beratung mit einer Hebamme gemäß § 7 Abs. 1 insbesondere durch Vertragshebammen zu ermöglichen. Die Kosten für die Beratung sind zu zwei Dritteln vom Familienlastenausgleichsfonds und zu einem Drittel von den Trägern der gesetzlichen Krankenversicherung zu tragen. Die vom Familienlastenausgleichsfonds zu tragenden Kosten sind dem Hauptverband der österreichischen Sozialversicherungsträger gegen Rechnungslegung zu überweisen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40152717","since":"2014-01-01","amended_by":"BGBl. I Nr. 117/2013"} -->
+<!-- {"label":"§ 36","id":"NOR40182299","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Abschnitt 10**
+**Daten**
 **Datenerhebung**
 § 36. (1) Im Verfahren zur Gewährung von Kinderbetreuungsgeld sind die Krankenversicherungsträger berechtigt, die hiefür notwendigen personenbezogenen Daten der antragstellenden Personen (des Kinderbetreuungsgeldempfängers), der im gemeinsamen Haushalt lebenden Ehegatten oder Lebensgefährten und der Kinder automationsunterstützt zu ermitteln und zu verarbeiten; das sind folgende Daten:
 - 1. Namen, Titel, Anschrift und Telefonnummer;
 - 2. Geburtsdatum und Sozialversicherungsnummer;
-- 3. Staatsbürgerschaft;
+- 3. Staatsbürgerschaft samt aufenthaltsrechtlichem Status bei nichtösterreichischer Staatsbürgerschaft;
 - 4. Familienstand und Geschlecht;
 - 5. Beruf bzw. Tätigkeit;
 - 6. Firmenbuchnummern, Namen und Anschrift des Dienstgebers;
@@ -426,26 +454,33 @@ Dabei sind die §§ 72 bis 74 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl.
 - 10. Bankverbindung und Kontonummer;
 - 11. Vertreter, Zahlungsempfänger sowie die Art und Dauer der Vollmacht;
 - 12. Zahlungsbeträge.
-(2) Die mit der Vollziehung betrauten Krankenversicherungsträger sind verpflichtet, im Wege der Niederösterreichischen Gebietskrankenkasse dem Bundesminister für Wirtschaft, Familie und Jugend insbesondere folgende Daten zur automationsunterstützten Besorgung der Statistik zu übermitteln:
+(2) Die mit der Vollziehung betrauten Krankenversicherungsträger sind verpflichtet, im Wege der Niederösterreichischen Gebietskrankenkasse der Bundesministerin für Familien und Jugend insbesondere folgende Daten zur automationsunterstützten Besorgung der Statistik zu übermitteln:
 - 1. Anzahl der Bezieher aufgegliedert nach Geschlecht und Varianten;
 - 2. Dauer des Bezuges;
 - 3. Häufigkeit des Wechsels;
 - 4. Anzahl der Bezieher von Beihilfe;
-- 5. Anzahl der Personen mit Anspruch auf Kinderbetreuungsgeld gemäß §§ 3 Abs. 2, 3a Abs. 3, 5a Abs. 2, 5b Abs. 2, 5c Abs. 2 und 24a Abs. 1 und 3;
-- 6. Anzahl der Bezieher nach § 5 Abs. 4a und 4b;
-- 7. Anzahl der Bezieher nach § 24d Abs. 2, aufgeschlüsselt nach Geschlecht;
-- 8. Anzahl der Bezieher, die die Variante geändert haben, aufgeschlüsselt nach Geschlecht.
+- 5. Anzahl der Personen mit Anspruch auf Kinderbetreuungsgeld gemäß §§ 3 Abs. 5, 3a Abs. 2 und 24a Abs. 3;
+- 6. Anzahl der Bezieher nach § 5b Abs. 1 und 2;
+- 7. Anzahl der Bezieher nach § 24d, aufgeschlüsselt nach Abs. 1 und 2 und nach Geschlecht;
+- 8. Anzahl der Bezieher, die die Leistungsart geändert haben, aufgeschlüsselt nach Geschlecht;
+- 9. Anzahl der Bezieher des pauschalen Kinderbetreuungsgeldes als Konto, die eine Änderung der Anspruchsdauer vorgenommen haben;
+- 10. Anzahl der Bezieher des Partnerschaftsbonus, aufgeschlüsselt nach Beruf bzw. Tätigkeit, Familienstand und Staatsbürgerschaft samt aufenthaltsrechtlichen Status bei nichtösterreichischen Staatsbürgern;
+- 11. Anzahl der Bezieher des pauschalen und einkommensabhängigen Kinderbetreuungsgeldes, bei denen eine Reduktion um einen bezogenen Familienzeitbonus nach dem FamZeitbG oder vergleichbarer Leistungen nach anderen in- oder ausländischen Rechtsvorschriften, erfolgte.
+(3) Die mit der Vollziehung betrauten Krankenversicherungsträger sind verpflichtet, im Wege der Niederösterreichischen Gebietskrankenkasse als Verbindungsstelle der Bundesministerin für Familien und Jugend folgende Daten zur jährlichen Weiterleitung an die Europäische Kommission zu übermitteln:
+- 1. Anzahl aller Bezieher, Anzahl aller Kinder, für die Leistungen bezogen wurden und die Gesamtsumme der diesbezüglichen Auszahlungen;
+- 2. Anzahl der Bezieher und Anzahl der Kinder, für die Leistungen bezogen wurden mit Wohnort in einem anderen Mitgliedstaat, und die Gesamtsumme der diesbezüglichen Auszahlungen, aufgeschlüsselt nach Wohnort der Kinder sowie vorrangiger und nachrangiger Zuständigkeit Österreichs nach den Bestimmungen der Verordnung (EG) Nr. 883/2004,
+jeweils bezogen auf das von der Europäischen Kommission abgefragte Jahr.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40134786","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
+<!-- {"label":"§ 37","id":"NOR40182300","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Datenübermittlung**
-§ 37. (1) Die Abgabenbehörden haben den Krankenversicherungsträgern jene Daten, die eine wesentliche Voraussetzung zur Wahrnehmung der ihnen durch dieses Bundesgesetz übertragenen Aufgaben darstellen, elektronisch zu übermitteln. Der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend wird ermächtigt, Art und Weise des Verfahrens der elektronischen Übermittlung durch Verordnung festzulegen.
+§ 37. (1) Die Abgabenbehörden haben den Krankenversicherungsträgern jene Daten, die eine wesentliche Voraussetzung zur Wahrnehmung der ihnen durch dieses Bundesgesetz übertragenen Aufgaben darstellen, elektronisch zu übermitteln. Der Bundesminister für Finanzen im Einvernehmen mit der Bundesministerin für Familien und Jugend wird ermächtigt, Art und Weise des Verfahrens der elektronischen Übermittlung durch Verordnung festzulegen.
 (2) Im Sinne des Abs. 1 haben die Abgabenbehörden für Personen, deren Einkünfte zur Feststellung des Anspruches auf Leistungen nach diesem Bundesgesetz heranzuziehen ist, im Rahmen ihres Wirkungsbereiches im Ermittlungsverfahren festgestellte Daten gemäß §§ 8, 8b sowie 24a sowie jene Daten, aus denen Ansprüche auf Familienbeihilfe hervorgehen, auf Anfrage den Krankenversicherungsträgern bekannt zu geben. Die abgabenrechtliche Geheimhaltungspflicht des § 48a BAO ist zu beachten.
 (3) Die Krankenversicherungsträger sind verpflichtet, den anderen Krankenversicherungsträgern auf deren Ersuchen die für die ordnungsgemäße Vollziehung dieses Bundesgesetzes erforderlichen Daten gemäß Abs. 1 und 2 sowie § 36 im Wege automationsunterstützter Datenübermittlung zur Verfügung zu stellen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40182301","since":"2017-01-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+<!-- {"label":"§ 38","id":"NOR40182312","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Abschnitt 11**
 **Finanzierung**
@@ -472,16 +507,16 @@ Dabei sind die §§ 72 bis 74 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl.
 (3) Die Krankenversicherungsträger sind berechtigt, auf automationsunterstütztem Weg Einsicht in das automationsunterstützt geführte Grundbuch, in das zentrale Gewerberegister und in das automationsunterstützt geführte Firmenbuch zu nehmen, soweit dies zur Erfüllung der Aufgaben nach diesem Bundesgesetz notwendig ist. Die Berechtigung zur Einsicht in das Grundbuch umfasst auch die Einsichtnahme in das Personenverzeichnis. Die Berechtigung zur Einsicht in das Firmenbuch umfasst auch die bundesweite Suche nach im Zusammenhang mit den Rechtsträgern gespeicherten Personen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40134789","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
+<!-- {"label":"§ 42","id":"NOR40182302","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Unterhaltsanspruch**
-§ 42. Das Kinderbetreuungsgeld und die Beihilfe zum pauschalen Kinderbetreuungsgeld gelten weder als eigenes Einkommen des Kindes noch des beziehenden Elternteils und mindern nicht deren Unterhaltsansprüche.
+§ 42. Das Kinderbetreuungsgeld, der Partnerschaftsbonus zum pauschalen Kinderbetreuungsgeld und die Beihilfe zum pauschalen Kinderbetreuungsgeld gelten weder als eigenes Einkommen des Kindes noch des beziehenden Elternteils und mindern nicht deren Unterhaltsansprüche.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40134790","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
+<!-- {"label":"§ 43","id":"NOR40182303","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Pfändungsverbot und Steuerbefreiung**
-§ 43. (1) Das pauschale Kinderbetreuungsgeld und die Beihilfe zum pauschalen Kinderbetreuungsgeld sind gemäß § 290 der Exekutionsordnung (EO), RGBl. Nr. 79/1896, nicht pfändbar.
+§ 43. (1) Das pauschale Kinderbetreuungsgeld, der Partnerschaftsbonus zum pauschalen Kinderbetreuungsgeld und die Beihilfe zum pauschalen Kinderbetreuungsgeld sind gemäß § 290 der Exekutionsordnung (EO), RGBl. Nr. 79/1896, nicht pfändbar.
 (2) Das Kinderbetreuungsgeld und die Beihilfe zum pauschalen Kinderbetreuungsgeld sind von der Einkommensteuer befreit und gehören auch nicht zur Bemessungsgrundlage für sonstige Abgaben und öffentlich-rechtliche Beiträge.
 
 ## § 44
@@ -515,12 +550,12 @@ sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 § 47. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, soweit nicht ausdrücklich anderes bestimmt ist, in der jeweils geltenden Fassung anzuwenden.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40134792","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
+<!-- {"label":"§ 48","id":"NOR40182304","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Vollzug**
 § 48. Mit der Vollziehung dieses Bundesgesetzes sind betraut
 - 1. hinsichtlich des § 37 Abs. 1 und 2 der Bundesminister für Finanzen,
-- 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für Wirtschaft, Familie und Jugend.
+- 2. hinsichtlich der übrigen Bestimmungen die Bundesministerin für Familien und Jugend.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40111584","since":"2009-11-18","amended_by":"BGBl. I Nr. 116/2009"} -->
