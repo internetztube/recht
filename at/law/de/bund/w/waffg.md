@@ -628,6 +628,7 @@ ist vom ordentlichen Gericht in den Fällen der Z 2, 3 und 6 mit Freiheitsstrafe
 - 3. Waffen oder Munition besitzt, obwohl ihm dies gemäß § 13 Abs. 4 verboten ist;
 - 4. Waffen (ausgenommen Kriegsmaterial) einführt oder anderen Menschen überläßt;
 - 5. Munition anderen Menschen überläßt;
+- 5a. Schusswaffen oder Munition jemandem wissentlich überlässt, dem der Erwerb, der Besitz und das Führen von Schusswaffen oder Munition gemäß § 11a nicht erlaubt ist,
 - 6. gegen Auflagen verstößt, die gemäß §§ 17 Abs. 3 oder 18 Abs. 3 erteilt worden sind;
 - 7. eine gemäß § 33 erforderliche Registrierung unterlässt;
 - 8. eine gemäß § 41 Abs. 1 erforderliche Meldung unterlässt oder einem mit Bescheid erlassenen Verwahrungsverbot (§ 41 Abs. 3) zuwiderhandelt;
@@ -637,6 +638,7 @@ ist vom ordentlichen Gericht in den Fällen der Z 2, 3 und 6 mit Freiheitsstrafe
 Der Versuch ist strafbar.
 (2) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis zu 360 Euro zu bestrafen, wer gegen dieses Bundesgesetz verstößt, sofern das Verhalten nicht nach den §§ 50 oder 51 Abs. 1 zu ahnden oder § 32 Abs. 3 anzuwenden ist.
 (3) Wegen Abs. 1 Z 7 ist nicht zu bestrafen, wer freiwillig und bevor die Behörde von seinem Verschulden erfahren hat, die gemäß § 33 erforderliche Registrierung durchführt.
+(4) Eine Bestrafung gemäß Abs. 1 Z 5a schließt eine solche wegen der zugleich gemäß Abs. 1 Z 4 oder 5 begangenen Verwaltungsübertretung aus.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40119258","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
