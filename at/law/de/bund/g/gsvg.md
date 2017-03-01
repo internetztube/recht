@@ -68,13 +68,14 @@ language_status: "official"
 aus, so erstreckt sich ihre Pflichtversicherung in der Kranken- und Pensionsversicherung auf jede dieser Tätigkeiten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40176675","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40182363","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Teilversicherung in der Kranken- bzw. Pensionsversicherung**
 § 3. (1) Pflichtversichert in der Krankenversicherung sind
 - 1. die Bezieher einer Pension (Übergangspension) und die Bezieher von Übergangsgeld gemäß § 164, wenn sie nicht gemäß Abs. 2 oder gemäß § 4 Abs. 1 Z 8 des Allgemeinen Sozialversicherungsgesetzes versichert sind, solange sich diese Personen ständig im Inland aufhalten;
 - 2. Personen im Sinne des § 2 Abs. 1 Z 4 dritter Satz, wenn sie die Pflichtversicherung in der Krankenversicherung ausdrücklich beantragen;
-- 3. BezieherInnen von Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2001, wenn nach § 28 KBGG die Sozialversicherungsanstalt der gewerblichen Wirtschaft zuständig ist.
+- 3. BezieherInnen von Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2001, wenn nach § 28 KBGG die Sozialversicherungsanstalt der gewerblichen Wirtschaft zuständig ist;
+- 4. Bezieher von Familienzeitbonus nach dem Familienzeitbonusgesetz (FamZeitbG), BGBl. I Nr. 53/2016, wenn nach § 4 FamZeitbG die Sozialversicherungsanstalt der gewerblichen Wirtschaft zuständig ist.
 (2) Soweit es sich nicht um einen Pflichtversicherten im Sinne des § 2 Abs. 1 und 2 bzw. um einen Pflichtversicherten gemäß § 8 Abs. 1 Z. 1 lit. d und Z. 4 lit. a bis c des Allgemeinen Sozialversicherungsgesetzes handelt, stehen den Pflichtversicherten in der Krankenversicherung gemäß § 2 Abs. 1 Personen gleich, denen im Rahmen beruflicher Maßnahmen der Rehabilitation gemäß § 161 berufliche Ausbildung gewährt wird, wenn die Ausbildung nicht auf Grund eines Dienst- oder Lehrverhältnisses erfolgt.
 (3) Pflichtversichert in der Pensionsversicherung sind:
 - 1. Personen, die nach dem Wehrgesetz 2001
@@ -84,14 +85,15 @@ wenn sie zuletzt nach dem GSVG oder FSVG, nicht jedoch nach dem ASVG pensionsver
 - 2. Personen, die auf Grund des Zivildienstgesetzes ordentlichen oder außerordentlichen Zivildienst leisten, wenn sie zuletzt nach dem GSVG oder FSVG, nicht jedoch nach dem ASVG, pensionsversichert waren;
 - 3. Personen, die Übergangsgeld aus der Pensionsversicherung nach diesem Bundesgesetz beziehen, wenn sie nicht nach § 3 Abs. 5 pflichtversichert sind;
 - 3a. Personen, die Wochengeld nach diesem Bundesgesetz beziehen, soweit sie nicht nach Z 4 oder § 2 pflichtversichert sind;
-- 4. Personen, die ihr Kind (§ 116a Abs. 2) in den ersten 48 Kalendermonaten nach der Geburt oder im Fall einer Mehrlingsgeburt ihre Kinder in den ersten 60 Kalendermonaten nach der Geburt tatsächlich und überwiegend im Sinne des § 116a Abs. 4 bis 7 im Inland erziehen, wenn sie zuletzt nach dem GSVG oder FSVG, nicht jedoch nach dem ASVG, pensionsversichert waren.
+- 4. Personen, die ihr Kind (§ 116a Abs. 2) in den ersten 48 Kalendermonaten nach der Geburt oder im Fall einer Mehrlingsgeburt ihre Kinder in den ersten 60 Kalendermonaten nach der Geburt tatsächlich und überwiegend im Sinne des § 116a Abs. 4 bis 7 im Inland erziehen, wenn sie zuletzt nach dem GSVG oder FSVG, nicht jedoch nach dem ASVG, pensionsversichert waren;
+- 5. Bezieher des Familienzeitbonus, wenn sie zuletzt nach dem GSVG oder FSVG, nicht jedoch nach dem ASVG, pensionsversichert waren.
 (4) Abs. 3 Z 1, 2 und 4 ist nicht auf Personen in einem pensionsversicherungsfreien Dienstverhältnis (§ 308 Abs. 2 ASVG) anzuwenden, die
 - 1. nach dem 31. Dezember 1954 geboren sind und vor dem 1. Jänner 2005 in das pensionsversicherungsfreie Dienstverhältnis aufgenommen wurden;
 - 2. nach dem 31. Dezember 2004 oder nach § 136b des BeamtenDienstrechtsgesetzes 1979 in das pensionsversicherungsfreie Dienstverhältnis aufgenommen wurden.
 (5) Soweit es sich nicht um einen Pflichtversicherten im Sinne des § 2 Abs. 1 und 2 handelt, stehen den Pflichtversicherten in der Pensionsversicherung gemäß § 2 Abs. 1 Personen gleich, denen im Rahmen beruflicher Maßnahmen der Rehabilitation gemäß § 161 berufliche Ausbildung gewährt wird, wenn die Ausbildung nicht auf Grund eines Dienst- oder Lehrverhältnisses erfolgt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40178442","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 4","id":"NOR40182364","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Ausnahmen von der Pflichtversicherung**
 § 4. (1) Von der Pflichtversicherung in der Kranken- und Pensionsversicherung sind ausgenommen:
@@ -108,7 +110,8 @@ wenn sie zuletzt nach dem GSVG oder FSVG, nicht jedoch nach dem ASVG pensionsver
 Die Ausnahme tritt frühestens mit Beginn des Kalenderjahres, in dem der Antrag gestellt und die Voraussetzungen glaubhaft gemacht werden, ein. Wird die Ausnahme im Kalenderjahr rückwirkend geltend gemacht, so beginnt sie mit dem Ersten des Kalendermonates, der auf die Antragstellung folgt, sofern im Kalenderjahr bereits Leistungen aus der Kranken- oder Pensionsversicherung bezogen wurden. Für die Dauer eines Kinderbetreuungsgeldbezuges oder der Kindererziehung nach § 3 Abs. 3 Z 4 ist unabhängig von den Voraussetzungen der lit. a, b und c die Antragstellung möglich; der erste Satz ist so anzuwenden, dass an die Stelle des Kalenderjahres lediglich jene Kalendermonate treten, für die die Ausnahme festgestellt wird; entsprechend dieser Zahl an Kalendermonaten sind die Umsatz- und Einkünftegrenze herabzusetzen und diesen Grenzbeträgen nur die in diesen Monaten erzielten Einkünfte und Umsätze gegenüberzustellen; die Ausnahme kann nur für jene Monate festgestellt werden, in denen zumindest für einen Tag Kinderbetreuungsgeld bezogen wird oder eine Kindererziehungszeit vorliegt; im Übrigen gilt für den Beginn der Ausnahme der vierte Satz sinngemäß;
 - 8. Personen hinsichtlich ihrer Pflichtversicherung nach § 2 Abs. 1 Z 1 bis 3 sowie Personen hinsichtlich der nach § 2 Abs. 1 Z 4 festgestellten Pflichtversicherung, wenn für sie weder eine Abgabestelle im Sinne des Zustellgesetzes vorliegt noch eine zustellbevollmächtigte Person bestellt ist und seit dem Zeitpunkt, in dem der Versicherungsträger von der Aufgabe der zuletzt bekannten Abgabestelle Kenntnis erhielt, sechs Monate abgelaufen sind, für die weitere Dauer des unbekannten Aufenthaltes;
 - 9. KünstlerInnen nach § 2 Abs. 1 des KünstlerSozialversicherungsfondsgesetzes (KSVFG), BGBl. I Nr. 131/2000, die das Ruhen ihrer selbständigen künstlerischen Erwerbstätigkeit nach § 22a KSVFG gemeldet haben, für die Dauer der Wirksamkeit des Ruhens nach § 22a Abs. 4 KSVFG;
-- 10. Personen nach § 2 Abs. 1 Z 4, die im Zeitraum nach § 102a Abs. 1 die selbständige Erwerbstätigkeit unterbrechen; die Ausnahme tritt mit der Anzeige der Unterbrechung beim Versicherungsträger ein, frühestens jedoch mit Beginn des Zeitraumes nach § 102a Abs. 1; sie fällt mit der Wiederaufnahme der selbständigen Erwerbstätigkeit weg, spätestens jedoch mit dem Ende des Zeitraumes nach § 102a Abs. 1.
+- 10. Personen nach § 2 Abs. 1 Z 4, die im Zeitraum nach § 102a Abs. 1 die selbständige Erwerbstätigkeit unterbrechen; die Ausnahme tritt mit der Anzeige der Unterbrechung beim Versicherungsträger ein, frühestens jedoch mit Beginn des Zeitraumes nach § 102a Abs. 1; sie fällt mit der Wiederaufnahme der selbständigen Erwerbstätigkeit weg, spätestens jedoch mit dem Ende des Zeitraumes nach § 102a Abs. 1;
+- 11. Personen nach § 2 Abs. 1 Z 4, die nach § 3 Abs. 2 Familienzeitbonusgesetz, BGBl. I Nr. 53/2016, die Ausübung ihrer selbständigen Erwerbstätigkeit für die Dauer der Familienzeit unterbrechen; die Ausnahme tritt mit der Anzeige der Unterbrechung beim Versicherungsträger ein und fällt mit der Wiederaufnahme der selbständigen Erwerbstätigkeit weg.
 (2) Von der Pflichtversicherung in der Krankenversicherung sind überdies ausgenommen:
 (Anm.: Z 1 aufgehoben durch BGBl. I Nr. 123/2012)
 - 2. die Bezieher einer Pension nach diesem Bundesgesetz,
@@ -134,7 +137,7 @@ und die für das Bundesgebiet jeweils in Betracht kommende gesetzliche beruflich
 (4) Die Sozialversicherungsträger haben auf Ersuchen jener gesetzlichen beruflichen Vertretungen (Kammern), deren Mitglieder nach den Abs. 1 bis 3 von der Pflichtversicherung in der Krankenversicherung nach diesem Bundesgesetz ausgenommen sind, Auskünfte auf automationsunterstütztem Weg über den Hauptverband (§ 183) darüber zu erteilen, ob und bei welchem Versicherungsträger nach Abs. 1 Z 2 ein Kammermitglied in der Krankenversicherung nach § 14b pflichtversichert bzw. nach § l4a oder nach dem ASVG verpflichtend selbstversichert ist. Kosten, die dem Hauptverband dadurch erwachsen, sind diesem von der ersuchenden Stelle zur Gänze zu erstatten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40178443","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 6","id":"NOR40182365","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Beginn der Pflichtversicherung**
 § 6. (1) Die Pflichtversicherung in der Krankenversicherung beginnt
@@ -144,7 +147,8 @@ und die für das Bundesgebiet jeweils in Betracht kommende gesetzliche beruflich
 - 4. bei den im § 3 Abs. 2 genannten Pflichtversicherten mit dem Tag des Beginnes der Ausbildung;
 - 5. mit dem Tag nach Wegfall eines Ausnahmegrundes; bei Wegfall der Ausnahme nach § 4 Abs. 1 Z 1 auf Grund einer spätestens ab Ende des Wochengeldbezuges wirksamen Meldung der Wiederaufnahme der selbständigen Tätigkeit mit dem Ersten des Kalendermonates, in dem die selbständige Tätigkeit wieder aufgenommen wird; wird das Wochengeld für den in § 102a Abs. 1 erster Halbsatz genannten Zeitraum bezogen, so beginnt die Pflichtversicherung frühestens vier Kalendermonate nach dem Ende der Pflichtversicherung nach § 7 Abs. 1 Z 7;
 - 6. bei den im § 3 Abs. 1 Z 1 genannten Personen mit dem Tage des Anfalls der Pension oder mit dem Tage, ab dem das Übergangsgeld gebührt;
-- 7. bei den im § 3 Abs. 1 Z 3 genannten Pflichtversicherten mit dem Tag, ab dem das Kinderbetreuungsgeld gebührt oder nur deshalb nicht gebührt, weil der Anspruch nach § 6 Abs. 1 Z 1 KBGG ruht.
+- 7. bei den im § 3 Abs. 1 Z 3 genannten Pflichtversicherten mit dem Tag, ab dem das Kinderbetreuungsgeld gebührt oder nur deshalb nicht gebührt, weil der Anspruch nach § 6 Abs. 1 Z 1 KBGG ruht;
+- 8. bei den in § 3 Abs. 1 Z 4 genannten Pflichtversicherten mit dem Tag, ab dem der Familienzeitbonus gebührt.
 (2) Wurde ein Antrag auf Zuerkennung einer Pension (Übergangspension) gestellt, deren Bezug die Krankenversicherung nach § 3 Abs. 1 begründet, und liegt kein Ausnahmegrund vor, so hat der Versicherungsträger zu prüfen, ob die Zuerkennung der Pension wahrscheinlich ist. Trifft dies zu, so hat er eine Bescheinigung darüber auszustellen, daß die Krankenversicherung vorläufig mit dem Tage des voraussichtlichen Pensionsanfalles beginnt. Eine solche Bescheinigung ist mit der gleichen Rechtswirkung und unter der gleichen Voraussetzung auch auszustellen, wenn der Pensionswerber ein Verfahren in Sozialrechtssachen anhängig gemacht hat. Die Bescheinigung ist dem Pensionswerber zuzustellen. Die Ausstellung oder die Ablehnung der Bescheinigung kann durch ein Rechtsmittel nicht angefochten werden.
 (3) Die Pflichtversicherung in der Pensionsversicherung beginnt
 - 1. bei den im § 2 Abs. 1 Z. 1 genannten pflichtversicherten Kammermitgliedern mit dem Tag der Erlangung einer die Pflichtversicherung begründenden Berechtigung;
@@ -157,6 +161,7 @@ und die für das Bundesgebiet jeweils in Betracht kommende gesetzliche beruflich
   - e) bei den im § 3 Abs. 3 Z 4 genannten Personen
     - – mit dem der Geburt des Kindes folgenden Kalendermonat,
     - – mit dem Kalendermonat, in dem die Annahme an Kindes Statt oder die Übernahme der unentgeltlichen Pflege erfolgt;
+  - f) bei den im § 3 Abs. 3 Z 5 genannten Personen mit dem Tag, ab dem der Familienzeitbonus bezogen wird;
 - 5. bei den im § 3 Abs. 5 genannten Pflichtversicherten mit dem Tag des Beginnes der Ausbildung;
 - 6. mit dem Tag nach Wegfall eines Ausnahmegrundes; bei Wegfall der Ausnahme nach § 4 Abs. 1 Z 1 auf Grund einer spätestens ab Ende des Wochengeldbezuges wirksamen Meldung der Wiederaufnahme der selbständigen Tätigkeit mit dem Ersten des Kalendermonates, in dem die selbständige Tätigkeit wieder aufgenommen wird; wird das Wochengeld für den in § 102a Abs. 1 erster Halbsatz genannten Zeitraum bezogen, so beginnt die Pflichtversicherung frühestens vier Kalendermonate nach dem Ende der Pflichtversicherung nach § 7 Abs. 2 Z 6.
 (4) Bei den im § 2 Abs. 1 Z 4 genannten Personen beginnt die Pflichtversicherung in der Kranken- und Pensionsversicherung
@@ -167,7 +172,7 @@ und die für das Bundesgebiet jeweils in Betracht kommende gesetzliche beruflich
 (5) Bei den in § 3 Abs. 1 Z 2 genannten Personen beginnt die Pflichtversicherung in der Krankenversicherung mit dem Einlangen der Meldung beim Versicherungsträger, frühestens jedoch mit dem ersten Tag nach Ablauf des Zeitraumes, in dem in der Insolvenzdatei nach § 256 der Insolvenzordnung Einsicht in den betreffenden Insolvenzfall gewährt wird.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40178444","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 7","id":"NOR40182366","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Ende der Pflichtversicherung**
 § 7. (1) Die Pflichtversicherung in der Krankenversicherung endet
@@ -177,7 +182,8 @@ und die für das Bundesgebiet jeweils in Betracht kommende gesetzliche beruflich
 - 4. bei den im § 3 Abs. 2 genannten Pflichtversicherten mit dem Tag der Beendigung der Ausbildung;
 - 5. bei den im § 3 Abs. 1 Z 3 genannten Pflichtversicherten mit Ablauf des Kalendertages, für den letztmalig Kinderbetreuungsgeld gebührt;
 - 6. bei den im § 3 Abs. 1 Z 1 genannten Personen mit dem Ablauf des Kalendermonates, für den letztmalig die Pension oder das Übergangsgeld ausgezahlt wird bzw. in dem die Voraussetzung gemäß § 3 Abs. 1 Z 1 letzter Halbsatz weggefallen ist. Die vorläufige Krankenversicherung (§ 6 Abs. 2) endet spätestens mit der Zustellung des abweisenden Pensionsbescheides bzw. mit der rechtskräftigen Beendigung des Leistungsstreitverfahrens.
-- 7. bei Eintritt eines Ausnahmegrundes mit dem Letzten des Kalendermonates, in dem der Ausnahmegrund eintritt; bei Eintritt der Ausnahme nach § 4 Abs. 1 Z 1 auf Grund einer frühestens ab Eintritt des Versicherungsfalles der Mutterschaft wirksamen Ruhendmeldung mit dem letzten Tag des Kalendermonates, der dem Eintritt des Ausnahmegrundes vorangeht.
+- 7. bei Eintritt eines Ausnahmegrundes mit dem Letzten des Kalendermonates, in dem der Ausnahmegrund eintritt; bei Eintritt der Ausnahme nach § 4 Abs. 1 Z 1 auf Grund einer frühestens ab Eintritt des Versicherungsfalles der Mutterschaft wirksamen Ruhendmeldung mit dem letzten Tag des Kalendermonates, der dem Eintritt des Ausnahmegrundes vorangeht;
+- 8. bei den in § 3 Abs. 1 Z 4 genannten Pflichtversicherten mit Ablauf des Kalendertages, für den letztmalig der Familienzeitbonus gebührt.
 (2) Die Pflichtversicherung in der Pensionsversicherung endet
 - 1. bei den im § 2 Abs. 1 Z. 1 genannten pflichtversicherten Kammermitgliedern mit dem Letzten des Kalendermonates, in dem die die Pflichtversicherung begründende Berechtigung erloschen ist;
 - 2. bei den im § 2 Abs. 1 Z 2 genannten Gesellschaftern nach Maßgabe des Abs. 3 mit dem Letzten des Kalendermonates, in dem die die Pflichtversicherung begründende Berechtigung der Gesellschaft erloschen ist, beim Ausscheiden des Gesellschafters aus der Gesellschaft mit dem Letzten des Kalendermonates, in dem die Löschung der Eintragung des Gesellschafters im Firmenbuch beantragt worden ist;
@@ -425,7 +431,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Der allgemeine Gerichtsstand des Versicherungsträgers ist das sachlich und örtlich zuständige Gericht seines Sitzes.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40176678","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 18","id":"NOR40182367","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **ABSCHNITT IV**
 **Meldungen und Auskunftspflicht**
@@ -438,7 +444,8 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 2. für die nach § 3 Abs. 3 Z 2 pflichtversicherten Zivildienstleistenden dem Bundesministerium für Inneres;
 - 3. für die nach § 3 Abs. 3 Z 3 pflichtversicherten BezieherInnen von Übergangsgeld dem Pensionsversicherungsträger;
 - 4. für die nach § 3 Abs. 3 Z 4 pflichtversicherten Erziehenden dem Krankenversicherungsträger;
-- 5. für die nach § 3 Abs. 3 Z 3a pflichtversicherten Bezieherinnen von Wochengeld dem Krankenversicherungsträger.
+- 5. für die nach § 3 Abs. 3 Z 3a pflichtversicherten Bezieherinnen von Wochengeld dem Krankenversicherungsträger;
+- 6. für die nach § 3 Abs. 3 Z 5 pflichtversicherten Bezieher des Familienzeitbonus dem Krankenversicherungsträger.
 (4) Von der Ausstellung von Ausweisen über Berechtigungen zur Ausübung der die Pflichtversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeit sowie vom Erlöschen solcher Berechtigungen hat die zuständige Behörde den Versicherungsträger unverzüglich zu verständigen. Dies gilt auch für jene Daten, die gemäß § 365c der Gewerbeordnung 1994, BGBl. Nr. 194, für eine Verarbeitung im Gewerberegister vorgesehen sind, soweit diese zur Wahrnehmung der den Versicherungsträgern gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bilden.
 
 ## § 19
@@ -546,15 +553,20 @@ nicht den Betrag nach § 25 Abs. 4 oder nach § 236 lit. b, so ist Beitragsgrund
 (7) Bezieht eine nach diesem Bundesgesetz pflichtversicherte Person auch eine Pension nach dem ASVG oder diesem Bundesgesetz oder eine der in § 1 Abs. 1 Z 7, 12 und 14 lit. b B-KUVG genannten Leistungen, so sind bei der Ermittlung der Beitragsgrundlage in der Krankenversicherung nach § 25 und § 25a die Vorschriften des § 25 Abs. 4 und des § 236 lit. b nicht anzuwenden. Die Abs. 4 und 6 sind so anzuwenden, dass als Beitragsgrundlage nach dem ASVG die Pension nach § 73 ASVG und nach diesem Bundesgesetz die Pension nach § 29 heranzuziehen ist.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR40151026","since":"2013-07-01","amended_by":"BGBl. I Nr. 86/2013"} -->
+<!-- {"label":"§ 26a","id":"NOR40182368","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
-§ 26a. Beitragsgrundlage für die nach § 3 Abs. 3 Z 1 lit. a, 2 und 4 Pflichtversicherten ist der Betrag von 1 560,98 € (Anm. 1), Beitragsgrundlage für die nach § 3 Abs. 3 Z 3 Pflichtversicherten ist das Übergangsgeld. Beitragsgrundlage für die nach § 3 Abs. 3 Z 1 lit. b pflichtversicherten Ausbildungsdienst Leistenden sind 133 % des Monatsgeldes, der Dienstgradzulage, der Anerkennungsprämie, der Monatsprämie, der Einsatzvergütung, der Ausbildungsprämie, der Journaldienstvergütung und der Auslandsübungszulage nach dem Heeresgebührengesetz 2001. Beitragsgrundlage für die nach § 3 Abs. 3 Z 3a Pflichtversicherten ist das Dreißigfache des täglichen Wochengeldes nach § 102a Abs. 5. An die Stelle des im ersten Satz genannten Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2012, der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag.
-(_____________
-Anm. 1: gemäß BGBl. II Nr. 441/2012 für 2013: 1 614,32 €
-gemäß BGBl. II Nr. 434/2013 für 2014: 1 649,84 €
-gemäß BGBl. II Nr. 288/2014 für 2015: 1 694,39 €
-gemäß BGBl. II Nr. 417/2015 für 2016: 1 735,06 €
-gemäß BGBl. II Nr. 391/2016 für2017: 1 776,70 €)
+§ 26a. Beitragsgrundlage für die nach § 3 Abs. 3 Z 1 lit. a, 2 und 4 Pflichtversicherten ist der Betrag von 1 560,98 € (Anm. 1), Beitragsgrundlage für die nach § 3 Abs. 3 Z 3 Pflichtversicherten ist das Übergangsgeld. Beitragsgrundlage für die nach § 3 Abs. 3 Z 1 lit. b pflichtversicherten Ausbildungsdienst Leistenden sind 133 % des Monatsgeldes, der Dienstgradzulage, der Anerkennungsprämie, der Monatsprämie, der Einsatzvergütung, der Ausbildungsprämie, der Journaldienstvergütung und der Auslandsübungszulage nach dem Heeresgebührengesetz 2001. Beitragsgrundlage für die nach § 3 Abs. 3 Z 3a Pflichtversicherten ist das Dreißigfache des täglichen Wochengeldes nach § 102a Abs. 5. Beitragsgrundlage für die nach § 3 Abs. 3 Z 5 Pflichtversicherten ist der Familienzeitbonus. An die Stelle des im ersten Satz genannten Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2012, der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag.
+(_____________________
+Anm. 1: gemäß BGBl. II Nr. 391/2016 für 2017: 1 776,70 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 1 828,22 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 1 864,78 €
+gemäß BGBl. II Nr. 348/2019 für 2020: 1 922,59 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 1 986,04 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 2 027,75 €
+gemäß BGBl. II Nr. 459/2022 für 2023: 2 090,61 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 2 163,78 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 2 300,10 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 2 468,01 €)
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40190643","since":"2017-01-01","amended_by":"BGBl. I Nr. 29/2017"} -->
@@ -588,13 +600,13 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 (4) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 16a ASVG) von der Einhebung des Zusatzbeitrages nach Abs. 1 abzusehen oder diesen herabzusetzen. Eine besondere soziale Schutzbedürftigkeit liegt jedenfalls dann vor, wenn das Nettoeinkommen im Sinne des § 149 des (der) Versicherten den Richtsatz nach § 150 Abs. 1 lit. a sublit. aa nicht übersteigt.
 
 ## § 27e
-<!-- {"label":"§ 27e","id":"NOR40151027","since":"2013-07-01","amended_by":"BGBl. I Nr. 86/2013"} -->
+<!-- {"label":"§ 27e","id":"NOR40182369","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Beitrag für Teilversicherte in der Pensionsversicherung**
 § 27e. Die Beiträge für Teilversicherte nach § 3 Abs. 3 sind mit 22,8% der Beitragsgrundlage (§ 26a) zu bemessen. Diese Beiträge sind zu tragen
 - 1. für Teilversicherte nach § 3 Abs. 3 Z 1 lit. a sowie Z 2, 3 und 3a vom Bund;
 - 1a. für Teilversicherte nach § 3 Abs. 3 Z 1 lit. b aus Mitteln des Bundesministeriums für Landesverteidigung;
-- 2. für Teilversicherte nach § 3 Abs. 3 Z 4 zu 75% aus Mitteln des Familienlastenausgleichsfonds und zu 25% aus Mitteln des Bundes.
+- 2. für Teilversicherte nach § 3 Abs. 3 Z 4 und 5 zu 75% aus Mitteln des Familienlastenausgleichsfonds und zu 25% aus Mitteln des Bundes.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40125186","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -1843,7 +1855,7 @@ Sie können jedoch nach Maßgabe der folgenden Bestimmungen durch Beitragsentric
 Die dem eingezahlten Betrag entsprechenden Versicherungszeiten werden mit seinem Einlangen beim Versicherungsträger anspruchs- bzw. leistungswirksam.
 
 ## § 116a
-<!-- {"label":"§ 116a","id":"NOR40151032","since":"2013-02-01","amended_by":"BGBl. I Nr. 86/2013"} -->
+<!-- {"label":"§ 116a","id":"NOR40182370","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Ersatzzeiten für Zeiten der Kindererziehung aus der Zeit nach dem 31. Dezember 1955 und vor dem 1. Jänner 2005**
 § 116a. (1) Als Ersatzzeiten aus der Zeit nach dem 31. Dezember 1955 und vor dem 1. Jänner 2005 gelten unter der Voraussetzung, daß eine Beitragszeit nach diesem Bundesgesetz vorangeht oder nachfolgt, überdies bei einer (einem) Versicherten, die (der) ihr (sein) Kind (Abs. 2) tatsächlich und überwiegend erzogen hat, die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten, gezählt ab der Geburt des Kindes. Im Fall einer Mehrlingsgeburt verlängert sich diese Frist auf 60 Kalendermonate.
@@ -1859,7 +1871,7 @@ Die dem eingezahlten Betrag entsprechenden Versicherungszeiten werden mit seinem
 - 1. der im maßgeblichen Zeitraum Kinderbetreuungsgeld, Karenzgeld, Sondernotstandshilfe oder eine Leistung nach dem Betriebshilfegesetz bezogen hat, oder
 - 2. der im maßgeblichen Zeitraum nicht der Pflichtversicherung in der Pensionsversicherung unterlag, während der andere Elternteil in der Pensionsversicherung pflichtversichert war,
 besteht die Vermutung, daß er das Kind tatsächlich und überwiegend erzogen hat. Hinsichtlich der in Z 2 genannten Personen kann der Elternteil, der im maßgeblichen Zeitraum der Pflichtversicherung in der Pensionsversicherung unterlegen ist, diese Vermutung widerlegen.
-(6) Waren beide Elternteile in der Pensionsversicherung pflichtversichert oder lag bei keinem der Elternteile eine Pflichtversicherung in der Pensionsversicherung bzw. ein Kinderbetreuungsgeldbezug oder Karenzgeldbezug vor oder bezogen beide Elternteile Karenzgeld (Karenzgeld bei Teilzeitbeschäftigung), besteht die Vermutung, daß die weibliche Versicherte das Kind tatsächlich und überwiegend erzogen hat. Diese Vermutung kann widerlegt werden.
+(6) Waren beide Elternteile in der Pensionsversicherung pflichtversichert oder lag bei keinem der Elternteile eine Pflichtversicherung in der Pensionsversicherung bzw. ein Kinderbetreuungsgeldbezug oder Karenzgeldbezug vor oder bezogen beide Elternteile Kinderbetreuungsgeld oder Karenzgeld (Karenzgeld bei Teilzeitbeschäftigung), besteht die Vermutung, daß die weibliche Versicherte das Kind tatsächlich und überwiegend erzogen hat. Diese Vermutung kann widerlegt werden.
 (Anm.: Z 7 aufgehoben durch VfGH, BGBl. I Nr. 2/2003)
 (8) Für jeden Ersatzmonat auf Grund der Erziehung eines Wahl- oder Pflegekindes (Abs. 2 Z 5 und 6) ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen ein Beitrag in der Höhe von 22,8% der Beitragsgrundlage zu entrichten. Als Beitragsgrundlage gilt die im § 227a Abs. 8 zweiter Satz des Allgemeinen Sozialversicherungsgesetzes genannte.
 
