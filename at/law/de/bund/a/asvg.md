@@ -206,7 +206,7 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
   - e) die ArbeitnehmerInnen der Universitäten nach dem Universitätsgesetz 2002.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40178744","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 8","id":"NOR40182315","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Sonstige Teilversicherung.**
 § 8. (1) Nur in den nachstehend angeführten Versicherungen sind überdies auf Grund dieses Bundesgesetzes versichert (teilversichert):
@@ -219,6 +219,7 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
   - d) die BezieherInnen von Rehabilitationsgeld (§ 143a) mit Ausnahme der im § 1 Abs. 1 Z 17 bis 19 und 21 bis 23 BKUVG genannten Personen,
   - e) Ausbildungsdienst Leistende nach dem Wehrgesetz 2001 ab dem 13. Monat des Ausbildungsdienstes,
   - f) BezieherInnen von Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2001, wenn nach § 28 KBGG ein Krankenversicherungsträger nach diesem Bundesgesetz zuständig ist,
+  - g) Bezieher von Familienzeitbonus nach dem Familienzeitbonusgesetz (FamZeitbG), BGBl. I Nr. 53/2016, wenn nach § 4 FamZeitbG ein Krankenversicherungsträger nach diesem Bundesgesetz zuständig ist,
 die unter lit. a, b und d genannten Personen jedoch nur, wenn und solange sie sich ständig im Inland aufhalten;
 - 2. in der Pensionsversicherung
   - a) Personen, die Wochengeld beziehen oder deren Anspruch auf Wochengeld ruht;
@@ -234,6 +235,7 @@ wenn sie zuletzt nach diesem Bundesgesetz pensionsversichert oder noch nicht pen
   - h) die Wissenschaftlichen (Künstlerischen) MitarbeiterInnen (in Ausbildung) nach § 6 des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste, BGBl. Nr. 463/1974;
   - i) die zur Fremdsprachenassistenz nach § 3a des Lehrbeauftragtengesetzes bestellten Personen;
   - j) pflegeteilzeitbeschäftigte Personen, die ein aliquotes Pflegekarenzgeld nach § 21c des Bundespflegegeldgesetzes beziehen, wenn sie auf Grund des Dienstverhältnisses, in dem Pflegeteilzeit vereinbart wurde, der Pflichtversicherung in der Pensionsversicherung unterliegen;
+  - k) die Bezieher des Familienzeitbonus nach dem Familienzeitbonusgesetz, wenn sie zuletzt nach diesem Bundesgesetz pensionsversichert oder noch nicht pensionsversichert waren;
 - 3. in der Unfallversicherung hinsichtlich der nachstehend bezeichneten Tätigkeiten (Beschäftigungsverhältnisse):
   - a) alle selbständig Erwerbstätigen, die
     - – Mitglieder einer Wirtschaftskammer oder
@@ -258,6 +260,7 @@ sind; ferner die Gesellschafter/Gesellschafterinnen einer offenen Gesellschaft, 
 (1a) Abs. 1 Z 2 lit. d, e und g ist nicht auf Personen in einem pensionsversicherungsfreien Dienstverhältnis (§ 308 Abs. 2) anzuwenden, die
 - 1. nach dem 31. Dezember 1954 geboren sind und vor dem 1. Jänner 2005 in das pensionsversicherungsfreie Dienstverhältnis aufgenommen wurden;
 - 2. nach dem 31. Dezember 2004 oder nach § 136b des BeamtenDienstrechtsgesetzes 1979 in das pensionsversicherungsfreie Dienstverhältnis aufgenommen wurden.
+(1b) Abs. 1 Z 1 lit. g und Z 2 lit. k ist nicht auf Personen anzuwenden, deren Pflichtversicherung nach § 11 Abs. 3 lit. b weiter besteht.
 (2) Die Bestimmungen des Abs. 1 Z. 3 lit. a finden keine Anwendung
 - a) auf die nach § 4 Abs. 1 Z. 7 und § 7 Z. 2 lit. b versicherten, den Heimarbeitern nach den jeweiligen gesetzlichen Vorschriften über die Heimarbeit gleichgestellten Zwischenmeister (Stückmeister), sofern ihre Kammermitgliedschaft ausschließlich auf der ihrer Tätigkeit als Zwischenmeister (Stückmeister) zugrunde liegenden Gewerbeberechtigung beruht;
 (Anm.: lit. b aufgehoben durch BGBl. I Nr. 139/1997)
@@ -276,7 +279,7 @@ sind; ferner die Gesellschafter/Gesellschafterinnen einer offenen Gesellschaft, 
 § 9. Das Bundesministerium für soziale Verwaltung kann nach Anhörung der in Betracht kommenden Interessenvertretungen und des Hauptverbandes (§ 31) Gruppen von Personen, die keinem Erwerbe nachgehen oder als Grenzgänger in einem benachbarten Staat unselbständig erwerbstätig sind und einer gesetzlichen Pflichtversicherung für den Fall der Krankheit nicht unterliegen, aber eines Versicherungsschutzes bedürfen, durch Verordnung in die Krankenversicherung nach diesem Bundesgesetz einbeziehen, wenn der Einbeziehung nicht öffentliche Rücksichten vom Gesichtspunkt der Sozialversicherung entgegenstehen. Die Verordnung bedarf der Zustimmung des Hauptausschusses des Nationalrates.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40176630","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 10","id":"NOR40182316","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Beginn der Pflichtversicherung.**
 § 10. (1) Die Pflichtversicherung der Dienstnehmer, der Personen hinsichtlich einer geringfügigen Beschäftigung nach § 5 Abs. 2, der in § 4 Abs. 4 bezeichneten Personen, ferner der gemäß § 4 Abs. 1 Z 9, 10 und 13 Pflichtversicherten, der gemäß § 4 Abs. 1 Z. 3 pflichtversicherten, nicht als Dienstnehmer beschäftigten Personen, der in einem Lehr- oder Ausbildungsverhältnis stehenden Personen, der Personen, denen eine Leistung der beruflichen Ausbildung gewährt wird, sowie der Heimarbeiter und der diesen gleichgestellten Personen beginnt unabhängig von der Erstattung einer Anmeldung mit dem Tag des Beginnes der Beschäftigung bzw. des Lehr- oder Ausbildungsverhältnisses. Für das Ausscheiden aus einem öffentlich-rechtlichen Dienstverhältnis, ohne daß dem Ausgeschiedenen ein Ruhegenuß und seinen Hinterbliebenen ein Versorgungsgenuß aus dem Dienstverhältnis zusteht, gilt hinsichtlich des Beginnes der Pflichtversicherung nach diesem Bundesgesetz die Bestimmung des § 11 Abs. 5 entsprechend.
@@ -289,7 +292,7 @@ sind; ferner die Gesellschafter/Gesellschafterinnen einer offenen Gesellschaft, 
 (5b) Die Pflichtversicherung der im § 8 Abs. 1 Z 5 bezeichneten Personen beginnt mit dem Tag, ab dem das Überbrückungsgeld gebührt.
 (5c) Die Pflichtversicherung der im § 8 Abs. 1 Z 4a bezeichneten Personen beginnt mit dem Beginn des Freiwilligen Integrationsjahres.
 (6) Die Krankenversicherung der Pensionisten (§ 8 Abs. 1 Z 1 lit. a, b und d) beginnt mit dem Tage des Anfalls der Pension, die Krankenversicherung der Übergangsgeldbezieher (§ 8 Abs. 1 Z 1 lit. a) beginnt mit dem Tage, ab dem das Übergangsgeld gebührt.
-(6a) Die Krankenversicherung der KinderbetreuungsgeldbezieherInnen (§ 8 Abs. 1 Z 1 lit. f) beginnt mit dem Tag, ab dem das Kinderbetreuungsgeld gebührt oder nur deshalb nicht gebührt, weil der Anspruch nach § 6 Abs. 1 Z 1 KBGG ruht.
+(6a) Die Krankenversicherung der KinderbetreuungsgeldbezieherInnen (§ 8 Abs. 1 Z 1 lit. f) beginnt mit dem Tag, ab dem das Kinderbetreuungsgeld gebührt oder nur deshalb nicht gebührt, weil der Anspruch nach § 6 Abs. 1 Z 1 KBGG ruht. Die Krankenversicherung der Familienzeitbonusbezieher (§ 8 Abs. 1 Z 1 lit. g) beginnt mit dem Tag, ab dem der Familienzeitbonus gebührt.
 (6b) Die Pensionsversicherung nach § 8 Abs. 1 Z 2 beginnt
 - 1. bei den in lit. a genannten Personen mit dem Tag, ab dem Wochengeld bezogen wird;
 - 2. bei den in lit. b genannten Personen mit dem Tag, ab dem die Geldleistung bezogen wird oder die Notstandshilfe ausschließlich wegen Anrechnung des Einkommens des Partners/der Partnerin nicht bezogen wird;
@@ -301,18 +304,19 @@ sind; ferner die Gesellschafter/Gesellschafterinnen einer offenen Gesellschaft, 
   - a) mit dem der Geburt des Kindes folgenden Kalendermonat,
   - b) mit dem Kalendermonat, in dem die Annahme an Kindes Statt oder die Übernahme der unentgeltlichen Pflege erfolgt;
 - 8. bei den in lit. h genannten Personen mit dem Eintritt des Tatbestandes, der den Grund der Versicherung bildet;
-- 9. bei den in lit. j genannten Personen mit dem Tag, ab dem das aliquote Pflegekarenzgeld bezogen wird.
+- 9. bei den in lit. j genannten Personen mit dem Tag, ab dem das aliquote Pflegekarenzgeld bezogen wird;
+- 10. bei den in lit. k genannten Personen mit dem Tag, ab dem der Familienzeitbonus bezogen wird.
 (7) Wurde ein Antrag auf Zuerkennung einer Pension gestellt, deren Bezug die Krankenversicherung nach § 8 Abs. 1 Z. 1 lit. a, b oder d dieses Bundesgesetzes oder nach § 1 Abs. 1 Z 18 B-KUVG begründet, so hat der in Betracht kommende Pensionsversicherungsträger bzw. Träger der zusätzlichen Pensionsversicherung zu prüfen, ob die Zuerkennung der Pension wahrscheinlich ist. Trifft dies zu, so hat er eine Bescheinigung darüber auszustellen, daß die Krankenversicherung vorläufig mit dem Tage des voraussichtlichen Pensionsanfalles beginnt. Eine solche Bescheinigung ist mit der gleichen Rechtswirkung und unter der gleichen Voraussetzung auch auszustellen, wenn der Pensionswerber ein Verfahren in Sozialrechtssachen anhängig gemacht hat. Die Bescheinigung ist sowohl dem Antragsteller als auch dem zuständigen Träger der Krankenversicherung zuzustellen. Die Ausstellung oder die Ablehnung der Bescheinigung kann durch ein Rechtsmittel nicht angefochten werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40178745","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 11","id":"NOR40182317","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Ende der Pflichtversicherung.**
 § 11. (1) Die Pflichtversicherung der im § 10 Abs. 1 bezeichneten Personen erlischt, soweit in den Abs. 2 bis 6 nichts anderes bestimmt wird, mit dem Ende des Beschäftigungs-, Lehr- oder Ausbildungsverhältnisses. Fällt jedoch der Zeitpunkt, an dem der Anspruch auf Entgelt endet, nicht mit dem Zeitpunkt des Endes des Beschäftigungsverhältnisses zusammen, so erlischt die Pflichtversicherung mit dem Ende des Entgeltanspruches.
 (2) Wird ein gerichtlicher oder außergerichtlicher Vergleich über den dem Dienstnehmer nach Beendigung des Dienstverhältnisses gebührenden Arbeitslohn oder Gehalt abgeschlossen, so verlängert sich die Pflichtversicherung um den Zeitraum, der durch den Vergleichsbetrag (Pauschbetrag) nach Ausscheidung allfälliger, gemäß § 49 nicht zum Entgelt im Sinne dieses Bundesgesetzes gehörender Bezüge, gemessen an den vor dem Austritt aus der Beschäftigung gebührenden Bezügen, gedeckt ist. Die Pflichtversicherung besteht weiter für die Zeit des Bezuges einer Ersatzleistung für Urlaubsentgelt (Urlaubsabfindung, Urlaubsentschädigung) sowie für die Zeit des Bezuges einer Kündigungsentschädigung. Die zum Zeitpunkt der Beendigung des Dienstverhältnisses fällig werdende pauschalierte Kündigungsentschädigung ist auf den entsprechenden Zeitraum der Kündigungsfrist umzulegen. Gebühren sowohl eine Kündigungsentschädigung als auch eine Ersatzleistung für Urlaubsentgelt (Urlaubsabfindung, Urlaubsentschädigung), so ist zur Bestimmung des maßgeblichen Zeitraumes zunächst die Kündigungsentschädigung heranzuziehen und im Anschluss daran die Ersatzleistung für Urlaubsentgelt (Urlaubsabfindung, Urlaubsentschädigung). Wird Urlaubsabfindung nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz gewährt, so ist für die Versicherung die Wiener Gebietskrankenkasse zuständig. Die Versicherung beginnt mit dem achten Tag, der auf die Zahlbarstellung durch die Bauarbeiter-Urlaubs- und Abfertigungskasse folgt. Wird Urlaubsersatzleistung nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz ausgezahlt, so ist für die Versicherung jene Gebietskrankenkasse örtlich zuständig, die für das letzte dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz unterliegende Beschäftigungsverhältnis zuständig war. Der Dienstgeberanteil (§ 51) ist von der Bauarbeiter-Urlaubs- und Abfertigungskasse zu entrichten.
 (2a) Die Pflichtversicherung besteht für die Zeit des Bezuges einer Winterfeiertagsvergütung (§ 13j des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes); sofern die Winterfeiertagsvergütung nicht gemeinsam mit dem Urlaubsentgelt ausbezahlt wird, gelten im übrigen die Bestimmungen wie für die Urlaubsabfindung nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz.
 (3) Die Pflichtversicherung besteht, wenn das Beschäftigungsverhältnis nicht früher beendet wird, weiter
-- a) für die Zeit einer Arbeitsunterbrechung infolge Urlaubes ohne Entgeltzahlung, sofern dieser Urlaub die Dauer eines Monates nicht überschreitet,
+- a) für die Zeit einer Arbeitsunterbrechung infolge Urlaubes ohne Entgeltzahlung, sofern dieser Urlaub die Dauer eines Monates nicht überschreitet und es sich dabei nicht um eine Unterbrechung der Erwerbsausübung zum Zwecke der Inanspruchnahme einer Familienzeit nach dem FamZeitbG handelt,
 - b) für die Zeit einer Arbeitsunterbrechung infolge eines Frühkarenzurlaubes nach § 29o VBG oder nach gleichartigen landesgesetzlichen Regelungen,
 - c) für die Zeit einer Arbeitsunterbrechung infolge Heranziehung zum Dienst als Schöffe oder Geschworner sowie als Vertrauensperson in den im Geschwornen- und Schöffenlistengesetz zur Bildung der Ur- und Jahreslisten berufenen Kommissionen nach dem Bundesgesetz vom 13. Juni 1946, BGBl. Nr. 135, in der jeweils geltenden Fassung,
 - d) für die Zeit einer Arbeitsunterbrechung auf Grund einer Maßnahme nach den §§ 7, 11, 17, 20, 22 oder 24 des Epidemiegesetzes 1950, BGBl. Nr. 186, und für die Dauer der Verhängung einer Sperre wegen Maul- und Klauenseuche nach dem Tierseuchengesetz, RGBl. Nr. 177/1909;
@@ -325,7 +329,7 @@ sind; ferner die Gesellschafter/Gesellschafterinnen einer offenen Gesellschaft, 
 - 2. wenn sie nicht glaubhaft machen können, dass sie tatsächlich Arbeitsleistungen verrichtet haben.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40176631","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 12","id":"NOR40182318","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 § 12. (1) Die Pflichtversicherung der in § 10 Abs. 2 bezeichneten Personen erlischt mit dem Letzten des Kalendermonats, in dem die die Pflichtversicherung begründende Tätigkeit aufgegeben wird, bei den nach § 2 Abs. 1 Z 4 GSVG oder nach § 3 Abs. 1 Z 2 GSVG pflichtversicherten Personen mit dem Tag, an dem die Pflichtversicherung in der Kranken- bzw. Pensionsversicherung endet.
 (2) Die Pflichtversicherung der im § 10 Abs. 3 bezeichneten Personen endet mit der Entziehung der amtlichen Bewilligung zur Ausübung der versicherungspflichtigen Tätigkeit, mit der Enthebung als öffentlicher Verwalter bzw. mit dem Ausscheiden des Vorstandsmitgliedes (Geschäftsleiters), Kommissions- oder Beiratsmitgliedes bzw. mit dem Ende der Funktionsausübung eines Versicherungsvertreters.
@@ -335,21 +339,21 @@ sind; ferner die Gesellschafter/Gesellschafterinnen einer offenen Gesellschaft, 
 (4b) Die Pflichtversicherung der im § 10 Abs. 5b bezeichneten Personen endet mit dem Wegfall des Überbrückungsgeldes.
 (4c) Die Pflichtversicherung der im § 8 Abs. 1 Z 4a bezeichneten Personen endet mit dem Ende des Freiwilligen Integrationsjahres.
 (5) Die Krankenversicherung der Pensionisten und der Übergangsgeldbezieher (§ 10 Abs. 6) endet mit dem Ablauf des Kalendermonates, für den letztmalig die Pension oder das Übergangsgeld im Inland ausgezahlt wird. Die vorläufige Krankenversicherung (§ 10 Abs. 7) endet spätestens mit der Zustellung des abweisenden Pensionsbescheides bzw. mit der rechtskräftigen Beendigung des Leistungsstreitverfahrens.
-(5a) Die Krankenversicherung der im § 10 Abs. 6a bezeichneten Personen endet mit Ablauf des Kalendertages, für den letztmalig Kinderbetreuungsgeld gebührt.
+(5a) Die Krankenversicherung der im § 10 Abs. 6a bezeichneten Personen endet mit Ablauf des Kalendertages, für den letztmalig Kinderbetreuungsgeld oder Familienzeitbonus gebührt.
 (5b) Die Pensionsversicherung der im § 10 Abs. 6b bezeichneten Personen endet mit dem Wegfall des für die Versicherung maßgeblichen Tatbestandes, wobei sich das Ende der Pensionsversicherung nach § 8 Abs. 1 Z 2 lit. g nach den Bestimmungen des § 227a Abs. 3 richtet.
 (6) Mit dem Antritt des Präsenz- oder Ausbildungsdienstes auf Grund des Wehrgesetzes 2001 endet die Pflichtversicherung in der Unfall- und Pensionsversicherung mit Ausnahme der Unfallversicherung der im § 8 Abs. 1 Z 3 lit. a bezeichneten Personen und mit Ausnahme der Pensionsversicherung nach § 8 Abs. 1 Z 2 lit. d.
 (7) Die Pflichtversicherung von Personen, die mit Dienstleistungsscheck entlohnt werden, endet bezüglich dieses Beschäftigungsverhältnisses mit Ablauf des Kalendermonates, für den ein Dienstleistungsscheck bei der örtlich zuständigen Gebietskrankenkasse eingelöst wurde.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40164381","since":"2014-07-01","amended_by":"BGBl. I Nr. 68/2014"} -->
+<!-- {"label":"§ 13","id":"NOR40182319","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **2. UNTERABSCHNITT.**
 **Versicherungszugehörigkeit der Pflichtversicherten zu den einzelnen Arten der Pensionsversicherung.**
 **a) Pensionsversicherung der Arbeiter.**
-§ 13. Zur Pensionsversicherung der Arbeiter gehören die in der Pensionsversicherung pflichtversicherten Personen hinsichtlich jener Beschäftigungen, die nicht die Zugehörigkeit zur Pensionsversicherung der Angestellten nach § 14 oder zur knappschaftlichen Pensionsversicherung nach § 15 begründen. Zur Pensionsversicherung der Arbeiter gehören auch die nach § 8 Abs. 1 Z 2 lit. a bis g sowie Z 5 versicherten Personen, die zuletzt in diesem Zweig der Pensionsversicherung pflichtversichert waren.
+§ 13. Zur Pensionsversicherung der Arbeiter gehören die in der Pensionsversicherung pflichtversicherten Personen hinsichtlich jener Beschäftigungen, die nicht die Zugehörigkeit zur Pensionsversicherung der Angestellten nach § 14 oder zur knappschaftlichen Pensionsversicherung nach § 15 begründen. Zur Pensionsversicherung der Arbeiter gehören auch die nach § 8 Abs. 1 Z 2 lit. a bis g und k sowie Z 5 versicherten Personen, die zuletzt in diesem Zweig der Pensionsversicherung pflichtversichert waren.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40178746","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 14","id":"NOR40182320","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **b) Pensionsversicherung der Angestellten.**
 § 14. (1) Zur Pensionsversicherung der Angestellten gehören die in der Pensionsversicherung pflichtversicherten Personen hinsichtlich jener Beschäftigungen, die nicht die Zugehörigkeit zur knappschaftlichen Pensionsversicherung nach § 15 begründen,
@@ -370,7 +374,7 @@ sind; ferner die Gesellschafter/Gesellschafterinnen einer offenen Gesellschaft, 
 (2) Das Bundesministerium für soziale Verwaltung kann nach Anhörung der in Betracht kommenden gesetzlichen Interessenvertretungen und des Hauptverbandes (§ 31) durch Verordnung die Berufsgruppen bezeichnen, welche nach Abs. 1 zur Pensionsversicherung der Angestellten zugehörig sind. Diese Verordnung bedarf der Zustimmung des Hauptausschusses des Nationalrates.
 (3) Über den im Abs. 1 bezeichneten Personenkreis hinaus gehören auch Arbeiter, die eine besondere Fachausbildung aufweisen und entsprechend dieser Ausbildung in gehobener Verwendung stehen, zur Pensionsversicherung der Angestellten. Das Bundesministerium für soziale Verwaltung stellt durch Verordnung, die der Zustimmung des Hauptausschusses des Nationalrates bedarf, die Personengruppen fest, bei denen diese Voraussetzungen zutreffen.
 (4) Zur Pensionsversicherung der Angestellten gehören ferner die Vertragsbediensteten öffentlich-rechtlicher Körperschaften, die nach den für sie geltenden Entlohnungsvorschriften in ein Entlohnungsschema eingereiht sind, das einen gleichartigen Kreis von Bediensteten wie ein im Abs. 1 Z. 2 bezeichnetes Entlohnungsschema erfaßt.
-(5) Zur Pensionsversicherung der Angestellten gehören auch die nach § 8 Abs. 1 Z 2 lit. a bis g versicherten Personen, die zuletzt in diesem Zweig der Pensionsversicherung pflichtversichert waren oder bisher nicht in der Pensionsversicherung pflichtversichert waren.
+(5) Zur Pensionsversicherung der Angestellten gehören auch die nach § 8 Abs. 1 Z 2 lit. a bis g und k versicherten Personen, die zuletzt in diesem Zweig der Pensionsversicherung pflichtversichert waren oder bisher nicht in der Pensionsversicherung pflichtversichert waren.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40060004","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
@@ -882,11 +886,11 @@ Ebenso kann die Trägerkonferenz mit einer Mehrheit von drei Vierteln seiner Mit
 (4) Näheres über die Organisation und Technik des ELSY sowie über seine Verwendung ist durch Verordnung des Hauptverbandes nach Maßgabe der technischen Entwicklung und der volkswirtschaftlichen Zweckmäßigkeit von Chipkartensystemen zu regeln. Diese Verordnung bedarf der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Sie ist im Internet zu verlautbaren (§ 31 Abs. 9).
 
 ## § 31c
-<!-- {"label":"§ 31c","id":"NOR40178752","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 31c","id":"NOR40182321","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Service-Entgelt**
 § 31c. (1) Eine innerhalb des ELSY zu verwendende Chipkarte (insbesondere die e-card) hat alle Arten von Krankenscheinen (Krankenkassenschecks, Behandlungsscheine, Patientenscheine, Arzthilfescheine) zu ersetzen. Sie ist zu diesem Zweck ab dem Zeitpunkt ihrer Verfügbarkeit bei jeder Inanspruchnahme eines/einer mit der entsprechenden technischen Infrastruktur ausgestatteten Vertragspartners/Vertragspartnerin (§§ 338 ff.) vorzulegen. Die Bundesministerin für Gesundheit und Frauen ist ermächtigt, im Einführungszeitraum regional jeweils den Zeitpunkt festzulegen, ab dem von der Vorlage des Krankenscheines wegen der gesicherten Verfügbarkeit der technischen Infrastruktur der ecard abzusehen ist.
-(2) Für die ecard ist vom Versicherten/von der Versicherten ein Service-Entgelt von 10 Euro (Anm.: gemäß BGBl. II Nr. 391/2016 für das Kalenderjahr 2017: 11,10 €) pro Kalenderjahr für Rechnung des Versicherungsträgers zu zahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals mit 1. Jänner 2013, der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. Der vervielfachte Betrag ist auf fünf Cent zu runden. Das Service-Entgelt ist nicht zu zahlen von
+(2) Für die ecard ist vom Versicherten/von der Versicherten ein Service-Entgelt von 10 Euro (Anm. 1) pro Kalenderjahr für Rechnung des Versicherungsträgers zu zahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals mit 1. Jänner 2013, der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. Der vervielfachte Betrag ist auf fünf Cent zu runden. Das Service-Entgelt ist nicht zu zahlen von
 - 1. Bezieherinnen und Beziehern einer Pension nach diesem Bundesgesetz oder dem GSVG,
 - 2. Versicherten nach § 479a Abs. 1 Z 2,
 - 3. Bezieherinnen und Beziehern von Sonderunterstützung nach § 1 Abs. 1 des Sonderunterstützungsgesetzes, BGBl. Nr. 642/1973,
@@ -896,6 +900,10 @@ Ebenso kann die Trägerkonferenz mit einer Mehrheit von drei Vierteln seiner Mit
 - 7. Versicherten nach § 8 Abs. 1 Z 4,
 - 8. Versicherten nach § 8 Abs. 1 Z 1 lit. c.
 (Anm.: Z 9 aufgehoben durch BGBl. I Nr. 123/2012)
+____________________
+(Anm. 1: gemäß BGBl. II Nr. 391/2016 für das Kalenderjahr 2017: 11,10 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 11,70 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 11,95 €)
 (3) Das Service-Entgelt für ein Kalenderjahr ist jeweils am 15. November des vorangegangenen Jahres, erstmals am 15. November 2005, fällig und vom Versicherten/von der Versicherten einzuheben durch
 - 1. den Dienstgeber/die Dienstgeberin von in einem Beschäftigungsverhältnis (Dienst-, Lehr- oder Ausbildungsverhältnis) stehenden Personen,
 - 2. das Arbeitsmarktservice von krankenversicherten Leistungsbezieherinnen und Leistungsbeziehern nach dem AlVG,
@@ -907,6 +915,7 @@ Ebenso kann die Trägerkonferenz mit einer Mehrheit von drei Vierteln seiner Mit
   - d) Bezieherinnen und Beziehern von Krankengeld, wenn der Anspruch nicht zur Gänze oder zur Hälfte nach § 143 Abs. 1 Z 3 ruht,
   - e) Bezieherinnen von Wochengeld,
   - f) Bezieherinnen und Beziehern von Rehabilitationsgeld, wenn der Anspruch nicht zur Gänze oder zur Hälfte nach § 143a Abs. 3 ruht oder Teilrehabilitationsgeld nach § 143a Abs. 4 geleistet wird,
+  - g) Beziehern von Familienzeitbonus (§ 8 Abs. 1 Z 1 lit. g),
 - 4. die sonst zur Ausstellung von Krankenscheinen (Abs. 1) verpflichtete Stelle bzw. nach Ablösung des Krankenscheines durch die ecard zuletzt verpflichtet gewesene Stelle.
 (4) Auf das Service-Entgelt sind die Vorschriften über die allgemeinen Beiträge entsprechend anzuwenden. Der Hauptverband kann für die Einhebung und Abfuhr der Service-Entgelte abweichende Bestimmungen in den Richtlinien nach § 31 Abs. 5 Z 34 vorsehen.
 (5) Das Service-Entgelt ist auf Antrag der/des Betroffenen vom Krankenversicherungsträger rückzuerstatten,
@@ -1005,7 +1014,7 @@ Ebenso kann die Trägerkonferenz mit einer Mehrheit von drei Vierteln seiner Mit
 (3) Haben Personen, die der Aufforderung zum persönlichen Erscheinen beim Krankenversicherungsträger nach § 43 Abs. 4 rechtzeitig nachgekommen sind, glaubhaft gemacht, (für bestimmte Zeiträume) tatsächlich Arbeitsleistungen im Bereich eines Scheinunternehmens verrichtet zu haben, so hat der Krankenversicherungsträger den Dienstgeber dieser Personen zu ermitteln. Ist dies nicht möglich, so gilt – ab der rechtskräftigen Feststellung des Scheinunternehmens – als Dienstgeber das Auftrag gebende Unternehmen, wenn es wusste oder wissen musste, dass es sich beim Auftrag nehmenden Unternehmen um ein Scheinunternehmen nach § 8 SBBG handelt, und nicht beweist, von diesen Personen keine Arbeitsleistungen erhalten zu haben oder zu erhalten. § 49 ist in solchen Fällen sinngemäß anzuwenden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40176637","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 36","id":"NOR40182322","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Sonstige meldepflichtige Personen (Stellen).**
 § 36. (1) Die in den §§ 33 und 34 bezeichneten Pflichten obliegen:
@@ -1029,6 +1038,7 @@ Ebenso kann die Trägerkonferenz mit einer Mehrheit von drei Vierteln seiner Mit
 - 17. für die nach § 8 Abs. 1 Z 2 lit. g pflichtversicherten Erziehenden dem Krankenversicherungsträger;
 - 18. für die nach § 8 Abs. 1 Z 2 lit. i pflichtversicherten Fremdsprachenassistentinnen und Fremdsprachenassistenten dem Bundesministerium für Unterricht, Kunst und Kultur;
 - 19. für die nach § 8 Abs. 1 Z 2 lit. j pflichtversicherten BezieherInnen eines aliquoten Pflegekarenzgeldes dem Bundesamt für Soziales und Behindertenwesen;
+- 19a. für die nach § 8 Abs. 1 Z 2 lit. k pflichtversicherten Bezieher des Familienzeitbonus dem Krankenversicherungsträger;
 - 20. für die nach § 8 Abs. 1 Z 5 pflichtversicherten BezieherInnen eines Überbrückungsgeldes der BauarbeiterUrlaubs- und Abfertigungskasse.
 (2) § 35 Abs. 3 gilt entsprechend.
 (3) Die im § 4 Abs. 1 Z 6 genannten Vorstandsmitglieder (Geschäftsleiter) sowie die den Heimarbeitern nach den jeweiligen gesetzlichen Vorschriften über die Heimarbeit arbeitsrechtlich gleichgestellten Personen (§ 4 Abs. 1 Z. 7) haben die in den §§ 33 und 34 vorgeschriebenen Meldungen selbst zu erstatten. Die Bestimmungen der §§ 33 Abs. 1 und 34 Abs. 1 sind hiebei entsprechend anzuwenden.
@@ -1170,7 +1180,7 @@ Der Dienstgeber hat dafür zu sorgen, dass bei seiner Abwesenheit von der Betrie
 § 43a. Der zuständige Krankenversicherungsträger (§ 23 Abs. 1) hat auf Anfrage der Beteiligten im Sinne des § 42 Abs. 1 Z 1 bis 4 schriftlich darüber Auskunft zu geben, ob und inwieweit im einzelnen Fall die Vorschriften über das Melde-, Versicherungs- und Beitragswesen anzuwenden sind. Die Auskunft hat mit Rücksicht auf die Auswirkungen für den Versicherten tunlichst innerhalb der in § 42 Abs. 1 genannten Frist zu erfolgen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40185117","since":"2017-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 44","id":"NOR40182324","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **ABSCHNITT V.**
 **Mittel der Sozialversicherung.**
@@ -1197,13 +1207,14 @@ Der Dienstgeber hat dafür zu sorgen, dass bei seiner Abwesenheit von der Betrie
   - c) bei Ruhen des Anspruches auf Arbeitslosengeld oder Überbrückungshilfe oder Notstandshilfe oder erweiterte Überbrückungshilfe für Zeiten des Anspruches auf Urlaubsentschädigung nach § 16 Abs. 1 lit. l AlVG, in denen keine Pflichtversicherung in der Sozialversicherung besteht, 70% des durchschnittlichen monatlichen Entgelts (§ 49), ermittelt aus der letzten vor dem Ruhen liegenden Jahresbeitragsgrundlage;
   - d) bei Bezug einer Sonderunterstützung nach dem Sonderunterstützungsgesetz oder eines Bildungsteilzeitgeldes oder einer Beihilfe zur Deckung des Lebensunterhaltes (auch in Form eines Fachkräftestipendiums) diese Geldleistung;
 - 14. bei den nach § 8 Abs. 1 Z 2 lit. c pflichtversicherten Bezieher/inne/n von Krankengeld sowie den nach § 8 Abs. 1 Z 1 lit. d pflichtversicherten Bezieher/inne/n von Rehabilitationsgeld das Dreißigfache der Bemessungsgrundlage nach § 125 oder – soweit es sich um Krankengeldbezug von Personen nach § 8 Abs. 1 Z 2 lit. b handelt – das für die jeweilige Leistung nach Z 13 lit. a bis d Geltende oder – soweit es sich um den Krankengeldbezug von Selbstversicherten handelt, die nach § 19a Abs. 6 als Pflichtversicherte gelten – der Betrag nach § 5 Abs. 2,
-- 15. bei den nach § 8 Abs. 1 Z 2 lit. d sublit. aa pflichtversicherten Präsenz- oder Ausbildungsdienst Leistenden 1 350 € (Anm.: gemäß BGBl. II Nr. 391/2016 für das Kalenderjahr 2017: 1 776,70 €);
+- 15. bei den nach § 8 Abs. 1 Z 2 lit. d sublit. aa pflichtversicherten Präsenz- oder Ausbildungsdienst Leistenden 1 350 (Anm.: gemäß BGBl. II Nr. 391/2016 für das Kalenderjahr 2017: 1 735,06 €);
 - 15a. bei den nach § 8 Abs. 1 Z 2 lit. d sublit. bb pflichtversicherten Ausbildungsdienst Leistenden, 133 % des Monatsgeldes, der Dienstgradzulage, der Anerkennungsprämie, der Monatsprämie, der Einsatzvergütung, der Ausbildungsprämie, der Journaldienstvergütung und der Auslandsübungszulage nach dem Heeresgebührengesetz 2001;
-- 16. bei den nach § 8 Abs. 1 Z 2 lit. e pflichtversicherten Zivildienstleistenden 1 350 € (Anm.: für 2017: 1 776,70 €);
+- 16. bei den nach § 8 Abs. 1 Z 2 lit. e pflichtversicherten Zivildienstleistenden 1 350 € (Anm.: für 2017: 1 735,06 €);
 - 17. bei den nach § 8 Abs. 1 Z 2 lit. f pflichtversicherten ÜbergangsgeldbezieherInnen das Übergangsgeld;
-- 18. bei den nach § 8 Abs. 1 Z 2 lit. g pflichtversicherten Erziehenden 1 350 € (Anm.: für 2017: 1 776,70 €);
+- 18. bei den nach § 8 Abs. 1 Z 2 lit. g pflichtversicherten Erziehenden 1 350 € (Anm.: für 2017: 1 735,06 €);
 - 19. bei den nach § 8 Abs. 1 Z 2 lit. j Pflichtversicherten das aliquote Pflegekarenzgeld sowie die Kinderzuschläge nach § 21c des Bundespflegegeldgesetzes;
-- 19a. bei den nach § 8 Abs. 1 Z 4a pflichtversicherten Personen der Betrag nach § 5 Abs. 2;
+- 19a. bei den nach § 8 Abs. 1 Z 2 lit. k Pflichtversicherten der Familienzeitbonus;
+- 19b. bei den nach § 8 Abs. 1 Z 4a pflichtversicherten Personen der Betrag nach § 5 Abs. 2;
 - 20. bei den nach § 8 Abs. 1 Z 5 Pflichtversicherten das Überbrückungsgeld.
 An die Stelle des in den Z 15, 16 und 18 genannten Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2006, der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
 (2) Beitragszeitraum ist der Kalendermonat, der einheitlich mit 30 Tagen anzunehmen ist. Bei geringfügigen Beschäftigungsverhältnissen gemäß § 5 Abs. 2 ist Beitragszeitraum das Kalenderjahr. Ausgenommen hievon sind Fälle einer glaubhaft gemachten Vollversicherung bei doppelter oder mehrfacher geringfügiger Beschäftigung sowie einer besonderen Formalversicherung gemäß § 471g, bei denen für den Versicherten Beitragszeitraum der Kalendermonat ist. Aus Gründen der Verwaltungsvereinfachung oder wenn dies zur Sicherung des Beitragseinzuges erforderlich ist, kann die Satzung des Trägers der Krankenversicherung auch längere Beitragszeiträume bis zu einem Vierteljahr bestimmen.
@@ -1211,7 +1222,7 @@ An die Stelle des in den Z 15, 16 und 18 genannten Betrages tritt ab 1. Jänner 
 (4) Zur allgemeinen Beitragsgrundlage gehören bei den in einem Ausbildungsverhältnis stehenden Pflichtversicherten (§ 4 Abs. 1 Z 4 und 5) nicht Bezüge im Sinne des § 49 Abs. 3 und 4.
 (5) Die allgemeine Beitragsgrundlage erhöht sich um den Betrag der auf den Versicherten entfallenden Beiträge zu einer nach diesem Bundesgesetz geregelten Versicherung sowie der auf den Versicherten entfallenden Abgaben, soweit diese vom Dienstgeber zur Zahlung übernommen werden.
 (6) Als täglicher Arbeitsverdienst ist anzunehmen:
-- a) bei Pflichtversicherten nach § 4 Abs. 1 Z. 8 und bei Pflichtversicherten nach § 8 Abs. 1 Z 2, die Umschulungsgeld beziehen, der Betrag von 50,07 € (Anm.: für 2017: 71,97 €);
+- a) bei Pflichtversicherten nach § 4 Abs. 1 Z. 8 und bei Pflichtversicherten nach § 8 Abs. 1 Z 2, die Umschulungsgeld beziehen, der Betrag von 50,07 € (Anm.: für 2017: 71,97);
 - b) bei Pflichtversicherten nach § 8 Abs. 1 Z 4 der Betrag von 26,16 € (Anm.: für 2017: 37,59 €);
 - c) bei Pflichtversicherten, die kein Entgelt oder keine Bezüge der im Abs. 1 Z. 2 bezeichneten Art erhalten, der Betrag von 18,60 € (Anm.: für 2017: 26,72 €).
 An die Stelle dieser Beträge treten ab Beginn eines jeden Beitragsjahres (§ 242 Abs. 10) die unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
@@ -1396,26 +1407,35 @@ der allgemeinen Beitragsgrundlage.
 (4) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 16a) von der Einhebung des Zusatzbeitrages nach Abs. 1 abzusehen oder diesen herabzusetzen. Eine besondere soziale Schutzbedürftigkeit liegt jedenfalls dann vor, wenn das Nettoeinkommen im Sinne des § 292 des (der) Versicherten den Richtsatz nach § 293 Abs. 1 lit. a sublit. aa nicht übersteigt.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40188743","since":"2017-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 52","id":"NOR40182325","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Allgemeine Beiträge für Teilversicherte.**
 § 52. (1) Für Teilversicherte nach § 7 ist in den Versicherungen, in die sie einbezogen sind, unbeschadet der Sondervorschriften des § 71, als allgemeiner Beitrag der nach § 51 Abs. 1 in Betracht kommende Hundertsatz von deren allgemeiner Beitragsgrundlage zu entrichten. In der Unfallversicherung der öffentlichen Verwalter (§ 7 Z. 3 lit. c) ist der Beitrag zur Gänze vom Versicherten zu tragen. Im übrigen gilt für die Aufteilung der Beiträge zwischen Versicherten und Dienstgebern § 51 Abs. 3 unbeschadet der Sondervorschriften des § 53.
 (2) Für Teilversicherte nach § 8 Abs. 1 Z 4 sind in der Krankenversicherung die Beiträge mit dem gleichen Hundertsatz der Beitragsgrundlage (§ 44 Abs. 6 lit. b) zu bemessen, wie er im § 51 Abs. 1 Z 1 lit. f festgesetzt ist; für die Unfallversicherung beläuft sich der monatliche Beitrag auf 5,05 € (Anm. 1); an die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. Diese Beiträge sind zur Gänze vom Bund zu tragen.
-(2a) Für Teilversicherte nach § 8 Abs. 1 Z 4a sind die Beiträge nach dem gleichen Hundertsatz der Beitragsgrundlage (§ 44 Abs. 1 Z 19a) zu bemessen, wie er im § 51 Abs. 1 Z 1 lit. f bzw. Z 2 festgesetzt ist. Hinsichtlich der Krankenversicherung ist der Beitrag zur Gänze vom jeweiligen Träger nach dem Freiwilligengesetz zu tragen, hinsichtlich der Unfallversicherung ist der Beitrag zur Gänze vom Bund zu tragen.
+(2a) Für Teilversicherte nach § 8 Abs. 1 Z 4a sind die Beiträge nach dem gleichen Hundertsatz der Beitragsgrundlage (§ 44 Abs. 1 Z 19b) zu bemessen, wie er im § 51 Abs. 1 Z 1 lit. f bzw. Z 2 festgesetzt ist. Hinsichtlich der Krankenversicherung ist der Beitrag zur Gänze vom jeweiligen Träger nach dem Freiwilligengesetz zu tragen, hinsichtlich der Unfallversicherung ist der Beitrag zur Gänze vom Bund zu tragen.
 (3) Für Teilversicherte nach § 8 Abs. 1 Z 1 lit. e sind die Beiträge mit dem gleichen Hundertsatz der Beitragsgrundlage (§ 44 Abs. 1 Z 7) zu bemessen, wie er in § 51 Abs. 1 Z 1 lit. a bzw. Z 3 festgesetzt ist; diese Beiträge sind zur Gänze aus Mitteln des Bundesministeriums für Landesverteidigung und Sport zu tragen.
 (3a) Für Teilversicherte nach § 8 Abs. 1 Z 5 sind die Beiträge mit dem gleichen Hundertsatz der Beitragsgrundlage (§ 44 Abs. 1 Z 20) zu bemessen, wie er in § 51 Abs. 1 Z 1 lit. b bzw. Z 3 festgesetzt ist; diese Beiträge sind zur Gänze aus Mitteln der BauarbeiterUrlaubs- und Abfertigungskasse zu tragen.
-(4) Die Beiträge für Teilversicherte nach § 8 Abs. 1 Z 2 sind mit 22,8% der Beitragsgrundlage (§ 44 Abs. 1 Z 11 bis 19) zu bemessen. Diese Beiträge sind zu tragen
+(4) Die Beiträge für Teilversicherte nach § 8 Abs. 1 Z 2 sind mit 22,8% der Beitragsgrundlage (§ 44 Abs. 1 Z 11 bis 19a) zu bemessen. Diese Beiträge sind zu tragen
 - 1. für Teilversicherte nach § 8 Abs. 1 Z 2 lit. a, c, d sublit. aa sowie lit. e und f vom Bund;
 - 2. für Teilversicherte nach § 8 Abs. 1 Z 2 lit. b vom Arbeitsmarktservice;
 - 2a. für Teilversicherte nach § 8 Abs. 1 Z 2 lit. d sublit. bb aus Mitteln des Bundesministeriums für Landesverteidigung;
-- 3. für Teilversicherte nach § 8 Abs. 1 Z 2 lit. g zu 75% aus Mitteln des Familienlastenausgleichsfonds und zu 25% aus Mitteln des Bundes;
+- 3. für Teilversicherte nach § 8 Abs. 1 Z 2 lit. g und k zu 75% aus Mitteln des Familienlastenausgleichsfonds und zu 25% aus Mitteln des Bundes;
 - 4. für Teilversicherte nach § 8 Abs. 1 Z 2 lit. h wie in § 51 Abs. 3 Z 2, wobei als Dienstgeber die Universität (Universität der Künste) gilt, der die versicherte Person angehört;
 - 5. für Teilversicherte nach § 8 Abs. 1 Z 2 lit. i wie in § 51 Abs. 3 Z 2, wobei als Dienstgeber das Bundesministerium für Unterricht, Kunst und Kultur gilt;
 - 6. für Teilversicherte nach § 8 Abs. 1 Z 2 lit. j
   - a) aus Mitteln des Bundes für Pflegegeldaufwendungen, wenn es sich um Fälle des § 21c Abs. 1 des Bundespflegegeldgesetzes handelt;
   - b) aus Mitteln des Bundes, wenn es sich um Fälle des § 21c Abs. 3 des Bundespflegegeldgesetzes handelt.
-(________________
-Anm. 1: gemäß BGBl. II Nr. 391/2016 für 2017: 5,29 €)
+(____________________
+Anm. 1: gemäß BGBl. II Nr. 391/2016 für 2017: 5,29 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 5,44 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 5,55 €
+gemäß BGBl. II Nr. 348/2019 für 2020: 5,72 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 5,91 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 6,03 €
+gemäß BGBl. II Nr. 459/2022 für 2023: 6,22 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 6,44 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 6,85 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 7,35 €)
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40154344","since":"2014-01-01","amended_by":"BGBl. I Nr. 187/2013"} -->
@@ -3040,7 +3060,7 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 6,10 €)
 (9) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Heilbehelfen erwachsen, gilt § 135 Abs. 4 und 5 entsprechend.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR40178770","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 138","id":"NOR40182326","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **3. UNTERABSCHNITT.**
 **Krankengeld.**
@@ -3054,7 +3074,8 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 6,10 €)
 - e) die nach § 4 Abs. 1 Z 11 und § 8 Abs. 1 Z 4a pflichtversicherten Personen;
 - f) die nach § 8 Abs. 1 Z 1 lit. d Teilversicherten;
 - g) die nach § 8 Abs. 1 Z 1 lit. f Teilversicherten;
-- h) die nach § 8 Abs. 1 Z 5 Teilversicherten.
+- h) die nach § 8 Abs. 1 Z 5 Teilversicherten;
+- i) die nach § 8 Abs. 1 Z 1 lit. g Teilversicherten.
 (3) Nach Abs. 1 Anspruchsberechtigte, die Pflichtmitglieder der Tierärztekammern und die der Österreichischen Zahnärztekammer angehörenden Dentisten/Dentistinnen haben den Beginn der Arbeitsunfähigkeit infolge Krankheit dem Versicherungsträger innerhalb einer Woche zu melden. Die Meldung der Arbeitsunfähigkeit durch den behandelnden Arzt oder durch eine Krankenanstalt ist der Meldung durch den Anspruchsberechtigten gleichzuhalten.
 
 ## § 139
@@ -3403,7 +3424,7 @@ für 2019: 20,31 €)
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 13/1962)
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR40190870","since":"2017-01-19","amended_by":"BGBl. I Nr. 30/2017"} -->
+<!-- {"label":"§ 162","id":"NOR40190889","since":"2017-03-01","amended_by":"BGBl. I Nr. 30/2017"} -->
 
 **Wochengeld.**
 § 162. (1) Weiblichen Versicherten gebührt für die letzten acht Wochen vor der voraussichtlichen Entbindung, für den Tag der Entbindung und für die ersten acht Wochen nach der Entbindung ein tägliches Wochengeld. Weibliche Versicherte nach Frühgeburten, Mehrlingsgeburten oder Kaiserschnittentbindungen erhalten das Wochengeld nach der Entbindung durch zwölf Wochen. Über die vorstehenden Fristen vor und nach der Entbindung hinaus gebührt das Wochengeld ferner für jenen Zeitraum, während dessen Dienstnehmerinnen und Bezieherinnen einer Leistung nach dem AlVG oder KBGG im Einzelfall bei Dienstnehmerinnen nach § 4 Abs. 2 auf Grund eines arbeitsinspektions- oder amtsärztlichen, bei Dienstnehmerinnen nach § 4 Abs. 4 auf Grund eines amtsärztlichen Zeugnisses nachgewiesen wird, dass das Leben oder die Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung oder Aufnahme einer Beschäftigung gefährdet wäre. Dienstnehmerinnen nach § 4 Abs. 2 und 4 haben weiters für den Zeitraum eines Beschäftigungsverbotes für werdende Mütter nach § 13a Abs. 5 Tabakgesetz Anspruch auf Wochengeld.
@@ -3527,7 +3548,7 @@ Zuschüsse zur teilweisen Vergütung des Aufwandes für die Entgeltfortzahlung n
 (6) Verbotswidriges Handeln schließt die Annahme eines Arbeitsunfalles nicht aus.
 
 ## § 176
-<!-- {"label":"§ 176","id":"NOR40146957","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+<!-- {"label":"§ 176","id":"NOR40182328","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Arbeitsunfällen gleichgestellte Unfälle.**
 § 176. (1) Den Arbeitsunfällen sind Unfälle gleichgestellt, die sich bei nachstehenden Tätigkeiten ereignen:
@@ -3540,7 +3561,7 @@ Zuschüsse zur teilweisen Vergütung des Aufwandes für die Entgeltfortzahlung n
 - 7.
   - a) in Ausübung der den Mitgliedern von freiwilligen Feuerwehren (Feuerwehrverbänden), freiwilligen Wasserwehren, des Österreichischen Roten Kreuzes, der freiwilligen Rettungsgesellschaften, der Rettungsflugwacht, des Österreichischen Bergrettungsdienstes, der Österreichischen Wasser-Rettung, der Lawinenwarnkommissionen, der Österreichischen Rettungshunde-Brigade und der Strahlenspür- und meßtrupps im Rahmen der Ausbildung, der Übungen und des Einsatzfalles obliegenden Pflichten sowie bei Tätigkeiten von freiwilligen Helfern dieser Organisationen und der Pflichtfeuerwehren im Einsatzfall bzw. bei derartigen Tätigkeiten von bei diesen Organisationen ehrenamtlich tätigen Sanitätern im Sinne des § 14 Abs. 1 Z 1 des Sanitätergesetzes, BGBl. I Nr. 30/2002; des weiteren bei Tätigkeiten im Rahmen organisierter Rettungsdienste im Einsatzfall, sofern diese Organisationen nach ihrer Zweckbestimmung auf Einsätze zur Leistung erster ärztlicher Hilfe in Notfällen im Inland ausgerichtet sind und sie die Erzielung eines Gewinnes nicht bezwecken;
   - b) bei Tätigkeiten, die die Mitglieder der in lit. a genannten Organisationen darüber hinaus im Rahmen ihres gesetzlichen oder satzungsmäßigen Wirkungsbereiches ausüben, wenn sie für diese Tätigkeiten keine Bezüge erhalten, in die Zusatzversicherung in der Unfallversicherung einbezogen sind und einen Antrag gemäß § 22a Abs. 4 erster Satz stellen;
-- 8. bei der Inanspruchnahme von Leistungen nach dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, dem Arbeitsmarktförderungsgesetz, BGBl. Nr. 31/1969, dem Kinderbetreuungsgeldgesetz, BGBl. I Nr. 103/2001, oder dem Arbeitsmarktservicegesetz, BGBl. Nr. 313/1994, sowie in den Fällen, in denen Personen auf Veranlassung des Arbeitsmarktservice eine Arbeits- oder Ausbildungsstelle aufsuchen oder sich einer Eignungsuntersuchung oder Eignungsprüfung unterziehen;
+- 8. bei der Inanspruchnahme von Leistungen nach dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, dem Arbeitsmarktförderungsgesetz, BGBl. Nr. 31/1969, dem Kinderbetreuungsgeldgesetz, BGBl. I Nr. 103/2001, dem Familienzeitbonusgesetz, BGBl. I Nr. 53/2016, oder dem Arbeitsmarktservicegesetz, BGBl. Nr. 313/1994, sowie in den Fällen, in denen Personen auf Veranlassung des Arbeitsmarktservice eine Arbeits- oder Ausbildungsstelle aufsuchen oder sich einer Eignungsuntersuchung oder Eignungsprüfung unterziehen;
 - 9. bei der Ausübung des Wahlrechtes zu einer gesetzlichen beruflichen Vertretung bzw. Betriebsvertretung;
 - 10. in Ausübung der den mit der Sicherung des Schulweges betrauten Personen im Sinne des § 97a der Straßenverkehrsordnung 1960 obliegenden Pflichten;
 - 11. bei Tätigkeiten im Rahmen der Schülermitverwaltung bzw. der Schulgemeinschaftsausschüsse im Sinne der §§ 58, 59, 64 und 65 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, sowie im Rahmen der überschulischen Schülervertretung im Sinne des Schülervertretungengesetzes, BGBl. Nr. 284/1990;
@@ -4263,7 +4284,7 @@ Die dem eingezahlten Betrag entsprechenden Versicherungszeiten werden mit seinem
 (Anm.: Abs. 6 aufgehoben durch BGBl. Nr. 20/1994)
 
 ## § 227a
-<!-- {"label":"§ 227a","id":"NOR40192729","since":"2015-01-01","amended_by":"BGBl. I Nr. 49/2017"} -->
+<!-- {"label":"§ 227a","id":"NOR40192730","since":"2017-03-01","amended_by":"BGBl. I Nr. 49/2017"} -->
 
 **Ersatzzeiten für Zeiten der Kindererziehung aus der Zeit nach dem 31. Dezember 1955 und vor dem 1. Jänner 2005**
 § 227a. (1) Als Ersatzzeiten aus der Zeit nach dem 31. Dezember 1955 und vor dem 1. Jänner 2005 gelten überdies in dem Zweig der Pensionsversicherung, in dem die letzte vorangegangene Beitragszeit bzw. beim Fehlen einer solchen, in dem die erste nachfolgende Beitragszeit vorliegt, bei einer (einem) Versicherten, die (der) ihr (sein) Kind (Abs. 2) tatsächlich und überwiegend erzogen hat, die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten, gezählt ab der Geburt des Kindes. Im Fall einer Mehrlingsgeburt verlängert sich diese Frist auf 60 Kalendermonate.
