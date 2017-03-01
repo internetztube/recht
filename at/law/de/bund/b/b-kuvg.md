@@ -13,7 +13,7 @@ language_status: "official"
 # Beamten-Kranken- und Unfallversicherungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40151012","since":"2013-07-01","amended_by":"BGBl. I Nr. 86/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40182398","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **ERSTER TEIL**
 **Allgemeine Bestimmungen**
@@ -58,7 +58,8 @@ wenn sie auf Grund ihrer letzten Beschäftigung vor dem Anfall der Pension oder 
 - 20. BezieherInnen von Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2001, wenn nach § 28 KBGG die Versicherungsanstalt öffentlich Bediensteter zuständig ist;
 - 21. ArbeitnehmerInnen der Universitäten nach dem Universitätsgesetz 2002, BGBl. I Nr. 120/2002;
 - 22. Dienstnehmer und Dienstnehmerinnen der Versicherungsanstalt öffentlich Bediensteter, soweit sie nicht schon nach Z 5 versichert sind;
-- 23. die zur Fremdsprachenassistenz nach § 3a des Lehrbeauftragtengesetzes, BGBl. Nr. 656/1987, bestellten Personen.
+- 23. die zur Fremdsprachenassistenz nach § 3a des Lehrbeauftragtengesetzes, BGBl. Nr. 656/1987, bestellten Personen;
+- 24. Bezieher von Familienzeitbonus nach dem Familienzeitbonusgesetz (FamZeitbG), BGBl. I Nr. 53/2016, wenn nach § 4 FamZeitbG die Versicherungsanstalt öffentlich Bediensteter zuständig ist.
 (2) Die Unfallversicherung erstreckt sich bei Personen
 - 1. nach Abs. 1 Z 1 bis 5, 17 und 22 auf ihr Dienstverhältnis zu den dort bezeichneten Dienstgebern,
 - 2. nach Abs. 1 Z 6, 8 bis 11, 13, 15, 19 und 23 auf die Tätigkeiten, die sie auf Grund der dort bezeichneten Funktionen ausüben,
@@ -66,6 +67,7 @@ wenn sie auf Grund ihrer letzten Beschäftigung vor dem Anfall der Pension oder 
 - 4. nach Abs. 1 Z 21 auf ihr Arbeitsverhältnis zur Universität.
 (3) Durch das Ruhen der in Abs. 1 Z 7, 14 lit. b und 18 angeführten Pensionsleistungen bzw. durch das Ruhen des Übergangsgeldes gemäß Abs. 1 Z 18 lit. b wird die Versicherung in der Krankenversicherung nicht berührt.
 (4) Der Wohnsitz in Grenzorten der benachbarten Staaten ist dem Wohnsitz im Inland gleichzuhalten. Als Grenzort gilt ein im Ausland gelegener Ort, wenn die Ortsgrenze von der österreichischen Staatsgrenze nicht mehr als zehn Kilometer in der Luftlinie entfernt ist.
+(5) § 1 Abs. 1 Z 24 ist nicht auf Personen anzuwenden, deren Pflichtversicherung nach § 7 Abs. 2 Z 2 weiter besteht.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40172681","since":"2017-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
@@ -100,7 +102,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 (2) Die Versicherung der Lehrer des Bundeslandes Wien und der Bezieher einer im Zusammenhang mit einem solchen Dienstverhältnis gewährten Pensionsleistung der in § 1 Abs. 1 Z. 7 bezeichneten Art wird durch die Bestimmung des Abs. 1 Z. 2 nicht berührt. Ebenso werden durch § 1 Abs. 1 Z 17 lit. b sublit. cc nicht berührt die Lehrer/innen des Bundeslandes Wien nach dem Landesvertragslehrergesetz 1966 einschließlich der Bezieher/innen einer aus dieser Tätigkeit herrührenden Pension oder eines aus dieser Tätigkeit herrührenden Übergangsgeldes.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40027189","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
+<!-- {"label":"§ 3","id":"NOR40182399","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Ausnahmen von der Unfallversicherung**
 § 3. Von der Unfallversicherung sind ausgenommen:
@@ -108,7 +110,8 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 - 2. Personen, denen bei einem Dienstunfall oder einer Berufskrankheit Anspruch auf Leistungen zusteht, die den Leistungen der Unfallversicherung nach diesem Bundesgesetz mindestens gleichwertig sind, sofern dieser Anspruch auf einem der in § 1 bezeichneten Dienstverhältnisse oder auf einer der dort bezeichneten Funktionen beruht. Die Gleichwertigkeit ist als gegeben anzunehmen, wenn die Leistungsansprüche auf einer landesgesetzlichen Regelung über Unfallfürsorge beruhen. Andernfalls entscheidet das Bundesministerium für soziale Verwaltung über die Gleichwertigkeit, wobei die Gesamtansprüche mit Rücksicht auf den besonderen Personenkreis nach Billigkeit zu veranschlagen sind.
 - 3. Personen, die Anspruch auf eine Pensionsleistung bzw. auf Übergangsgeld der in § 1 Abs. 1 Z. 7, 12, 14 lit. b oder 18 bezeichneten Art haben, es sei denn, daß sie gleichzeitig eine der in § 1 Abs. 1 Z. 8 bis 11 angeführten Funktionen ausüben; sowie die im § 2 Abs. 1 Z 8 bezeichneten Personen;
 - 4. Personen, die Anspruch auf einen Emeritierungsbezug haben;
-- 5. Personen, die Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz beziehen.
+- 5. Personen, die Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz beziehen;
+- 6. Personen, die Familienzeitbonus nach dem Familienzeitbonusgesetz beziehen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12095344","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
@@ -117,7 +120,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 § 4. Die Dienstnehmer einer gesetzlichen beruflichen Vertretung, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs sowie der Wiener Börsekammer und der Kammer der Börse für landwirtschaftliche Produkte in Wien, auf die die in § 1 Abs. 1 Z. 2 lit. a und b genannten Voraussetzungen zutreffen und bei denen nicht ein Ausnahmegrund nach § 2 Abs. 1 Z. 2 bzw. § 3 Z. 2 gegeben ist, sind auf Antrag des Dienstgebers durch Verordnung des Bundesministers für soziale Verwaltung in die Kranken- bzw. Unfallversicherung nach diesem Bundesgesetz einzubeziehen, wenn der Einbeziehung nicht öffentliche Rücksichten vom Gesichtspunkt der Sozialversicherung entgegenstehen. Im Falle der Einbeziehung der Dienstnehmer einer gesetzlichen beruflichen Vertretung, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs sowie der Wiener Börsekammer und der Kammer der Börse für landwirtschaftliche Produkte in Wien in die Krankenversicherung sind auch diejenigen Personen versichert, die auf Grund eines früheren Dienstverhältnisses von dieser gesetzlichen beruflichen Vertretung (der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, der Wiener Börsekammer bzw. der Kammer der Börse für landwirtschaftliche Produkte in Wien) Ruhe(Versorgungs)bezüge erhalten, sofern sie ihren Wohnsitz im Inland haben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40110460","since":"2008-10-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40182400","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Beginn der Versicherung**
 § 5. (1) Die Versicherung beginnt, unabhängig von der Erstattung der Anmeldung,
@@ -126,12 +129,13 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 - 3. bei den in § 1 Abs. 1 Z. 7, 12, 14 lit. b und 18 genannten Versicherten mit dem Tag des Entstehens des Anspruches auf die dort bezeichneten Pensionsleistungen bzw. auf Übergangsgeld;
 - 4. bei den in § 1 Abs. 1 Z 6, 8 bis 11, 13, 15, 16, 19 und 23 genannten Versicherten mit dem Tag der Wirksamkeit der Bestellung;
 - 5. bei den nach § 4 durch Verordnung einbezogenen Versicherten mit dem Tag der Aufnahme in das Dienstverhältnis beziehungsweise mit dem Tag des Entstehens des Anspruches auf Ruhe(Versorgungs)bezug, frühestens mit dem Tag des Wirksamkeitsbeginnes der Verordnung;
-- 6. bei den im § 1 Abs. 1 Z 20 genannten Pflichtversicherten mit dem Tag, ab dem das Kinderbetreuungsgeld gebührt oder nur deshalb nicht gebührt, weil der Anspruch nach § 6 Abs. 1 Z 1 KBGG ruht.
+- 6. bei den im § 1 Abs. 1 Z 20 genannten Pflichtversicherten mit dem Tag, ab dem das Kinderbetreuungsgeld gebührt oder nur deshalb nicht gebührt, weil der Anspruch nach § 6 Abs. 1 Z 1 KBGG ruht;
+- 7. bei den im § 1 Abs. 1 Z 24 genannten Pflichtversicherten mit dem Tag, ab dem der Familienzeitbonus gebührt.
 (2) Die Aufnahme in ein öffentlich-rechtliches Dienstverhältnis im Anschluß an eine Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz wird hinsichtlich der Kranken- und Unfallversicherung mit dem Tag des Dienstantrittes wirksam.
 (3) Nach Wegfall eines Ausnahmegrundes nach den §§ 2 und 3 beziehungsweise nach dem Ende des Urlaubes gegen Einstellung der Bezüge, der die Unterbrechung der Krankenversicherung bewirkt (§ 7), beginnt die Versicherung mit dem dem Wegfall des Ausnahme(Unterbrechungs)grundes folgenden Tag. Abweichend davon beginnt die Versicherung nach Wegfall des Ausnahmegrundes nach § 2 Abs. 1 Z 5 mit dem Tag des Wegfalles dieses Ausnahmegrundes.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40110461","since":"2008-10-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 6","id":"NOR40182401","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Ende der Versicherung**
 § 6. (1) Die Versicherung endet
@@ -139,7 +143,8 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 - 2. bei den in § 1 Abs. 1 Z. 7, 12, 14 lit. b und 18 genannten Versicherten mit dem Ablauf des Kalendermonates, für den letztmalig die dort bezeichneten Pensionsleistungen ausgezahlt werden bzw. das Übergangsgeld ausgezahlt wird;
 - 3. bei den in § 1 Abs. 1 Z 6, 8 bis 11, 13, 15, 16, 19 und 23 genannten Versicherten, sofern im Abs. 3 nichts anderes bestimmt wird, mit dem Ende der die Versicherung begründenden Tätigkeit;
 - 4. bei den nach § 4 durch Verordnung einbezogenen Versicherten mit dem Tag der Beendigung des Dienstverhältnisses beziehungsweise mit dem Ablauf des Kalendermonates, für den letztmalig der Ruhe(Versorgungs)bezug ausgezahlt wird;
-- 5. bei den im § 1 Abs. 1 Z 20 genannten Pflichtversicherten mit Ablauf des Kalendertages, für den letztmalig Kinderbetreuungsgeld gebührt.
+- 5. bei den im § 1 Abs. 1 Z 20 genannten Pflichtversicherten mit Ablauf des Kalendertages, für den letztmalig Kinderbetreuungsgeld gebührt;
+- 6. bei den in § 1 Abs. 1 Z 24 genannten Pflichtversicherten mit Ablauf des Kalendertages, für den letztmalig der Familienzeitbonus gebührt.
 (2) Die Unfallversicherung endet bei den in § 1 Abs. 1 Z. 1 und 2 genannten Versicherten überdies mit dem Tag des Wirksamwerdens der Versetzung oder des Übertrittes in den Ruhestand.
 (3) Bei den in § 1 Abs. 1 Z. 8 bis 11 genannten Versicherten bleibt die Versicherung auch nach Beendigung der die Versicherung begründenden Tätigkeit für die Zeit weiterbestehen, für die auf Grund dieser Tätigkeit eine Entschädigung weiter gewährt wird. Bei den in § 1 Abs. 1 Z 8 und 9 genannten Versicherten bleibt die Versicherung auch nach der Beendigung der die Versicherung begründenden Tätigkeit bis zum Ende des betreffenden Monats dann weiterbestehen, wenn ihnen oder ihren Hinterbliebenen ab Beginn des folgenden Monats auf Grund dieser Tätigkeit Ruhe- oder Versorgungsbezüge gebühren.
 (4) Abweichend von Abs. 1 Z 1 endet die Versicherung bei den in § 1 Abs. 1 Z 17 genannten Versicherten erst mit dem Ende des Entgeltanspruches, wenn der Zeitpunkt, in dem der Anspruch auf Entgelt endet, nicht mit dem Zeitpunkt des Endes des Dienstverhältnisses zusammenfällt.
@@ -532,12 +537,12 @@ gemäß BGBl. II Nr. 339/2017 für 2018: 21,90 €)
 § 30. Für die Befreiung von Abgaben gelten die Bestimmungen der §§ 109 und 110 des Allgemeinen Sozialversicherungsgesetzes entsprechend.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40110465","since":"2008-10-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 30a","id":"NOR40182402","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Abschnitt VI**
 **Sonderbestimmungen über das Versicherungs-, Melde- und Beitragsrecht der Versicherten nach § 1 Abs. 1 Z 17 bis 19 und 21 bis 23**
 **Anwendung von Bestimmungen der Abschnitte II, IV und V des Ersten Teiles des Allgemeinen Sozialversicherungsgesetzes**
-§ 30a. Unbeschadet der Geltung der Bestimmungen des Ersten Teiles für die gemäß § 1 Abs. 1 Z 17 bis 19 und 21 bis 23 Versicherten sind für diesen Personenkreis folgende Bestimmungen des Allgemeinen Sozialversicherungsgesetzes anzuwenden:
+§ 30a. Unbeschadet der Geltung der Bestimmungen des Ersten Teiles für die gemäß § 1 Abs. 1 Z 17 bis 19 und 21 bis 24 Versicherten sind für diesen Personenkreis folgende Bestimmungen des Allgemeinen Sozialversicherungsgesetzes anzuwenden:
 Vorläufiger Beginn der Krankenversicherung für Pensionisten gemäß § 10 Abs. 7,
 Verlängerung bzw. Weiterbestand der Pflichtversicherung gemäß § 11 Abs. 2,
 Wirkung der An- und Abmeldung der Pflichtversicherten gemäß § 33 Abs. 1 zweiter Satz,
@@ -1197,12 +1202,12 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 § 83a. § 31c ASVG ist mit der Maßgabe anzuwenden, dass in der Satzung vorzusehen ist, von welchen anspruchsberechtigten Personen ein Service-Entgelt einzuheben ist. Die Satzung hat hiebei auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt Bedacht zu nehmen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40146686","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+<!-- {"label":"§ 84","id":"NOR40182403","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **3. Unterabschnitt**
 **Sonderbestimmungen über das Leistungsrecht der Versicherten nach § 1 Abs. 1 Z 17 bis 23 sowie der Selbstversicherten nach § 7a Abs. 2 Z 1 mit Ausnahme der in § 1 Abs. 1 Z 5 genannten Personen**
 **Anwendung von Bestimmungen des Abschnittes VI des Ersten Teiles und des Zweiten Teiles des Allgemeinen Sozialversicherungsgesetzes**
-§ 84. (1) Unbeschadet der Geltung der Bestimmungen des Zweiten Teiles für die gemäß § 1 Abs. 1 Z 17 bis 19 und 21 bis 23 Versicherten sind für diesen Personenkreis folgende Bestimmungen des Allgemeinen Sozialversicherungsgesetzes anzuwenden:
+§ 84. (1) Unbeschadet der Geltung der Bestimmungen des Zweiten Teiles für die gemäß § 1 Abs. 1 Z 17 bis 19 und 21 bis 24 Versicherten sind für diesen Personenkreis folgende Bestimmungen des Allgemeinen Sozialversicherungsgesetzes anzuwenden:
 Verwirkung des Leistungsanspruches gemäß § 88,
 Zusammentreffen eines Pensionsanspruches aus eigener Pensionsversicherung mit einem Anspruch auf Krankengeld gemäß § 90,
 Berücksichtigung von Erwerbseinkommen bei Leistungen gemäß § 91,
@@ -1217,8 +1222,8 @@ Anspruchsberechtigung während der Dauer der Versicherung und nach dem Ausscheid
 Satzungsermächtigung über das Verfahren zur Feststellung des Versicherungsfalles bei Arbeitsunfähigkeit infolge Krankheit gemäß § 131 Abs. 2 erster Satz,
 Jugendlichenuntersuchungen gemäß § 132a,
 Dauer der Krankenbehandlung gemäß § 134,
-Krankengeld gemäß den §§ 138 bis 143 und Rehabilitationsgeld gemäß § 143a und
-Wochengeld gemäß den §§ 162 sowie 165 bis 168.
+Krankengeld gemäß den §§ 138 bis 143 und Rehabilitationsgeld gemäß § 143a
+und Wochengeld gemäß den §§ 162 sowie 165 bis 168.
 (2) Für Selbstversicherte nach § 7a Abs. 2 Z 1 mit Ausnahme der in § 1 Abs. 1 Z 5 genannten Personen ist Abs. 1 mit der Maßgabe anzuwenden, dass der Höhe nach Krankengeld nach § 141 Abs. 5 ASVG und Wochengeld nach § 162 Abs. 3a Z 1 ASVG gebührt.
 (3) Auf Personen nach § 1 Abs. 1 Z 20 sind die Bestimmungen über das Wochengeld nach den §§ 162 bis 168 ASVG anzuwenden.
 
