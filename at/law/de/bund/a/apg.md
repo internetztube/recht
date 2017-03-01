@@ -39,12 +39,12 @@ versicherten Personen.
 § 2. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes bestimmt wird, in der jeweils geltenden Fassung anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40154107","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40182464","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
 **Versicherungszeiten**
 § 3. (1) Versicherungszeiten nach diesem Bundesgesetz sind nach dem 31. Dezember 2004 erworbene
 - 1. Zeiten einer Pflichtversicherung in der Pensionsversicherung nach dem ASVG, GSVG, FSVG und BSVG auf Grund einer Erwerbstätigkeit,
-- 2. Zeiten einer Pflichtversicherung in der Pensionsversicherung nach § 8 Abs. 1 Z 2 lit. a bis g und j ASVG, nach § 3 Abs. 3 GSVG, nach § 4a BSVG und nach Art. II Abschnitt 2a AlVG, für die der Bund, das Bundesministerium für Landesverteidigung, das Arbeitsmarktservice oder ein öffentlicher Fonds Beiträge zu zahlen hat,
+- 2. Zeiten einer Pflichtversicherung in der Pensionsversicherung nach § 8 Abs. 1 Z 2 lit. a bis g, j und k ASVG, nach § 3 Abs. 3 GSVG, nach § 4a BSVG und nach Art. II Abschnitt 2a AlVG, für die der Bund, das Bundesministerium für Landesverteidigung, das Arbeitsmarktservice oder ein öffentlicher Fonds Beiträge zu zahlen hat,
 - 3. Zeiten einer freiwilligen Versicherung in der Pensionsversicherung nach dem ASVG, GSVG, FSVG und BSVG.
 (2) Als Zeiten einer Pflichtversicherung nach Abs. 1 Z 1 gelten auch Zeiten einer Pflichtversicherung nach § 225 Abs. 1 Z 4 bis 7 ASVG, für die ein Überweisungs- oder Anrechnungsbetrag geleistet wurde, sowie Zeiten einer Anhaltung nach § 506a ASVG.
 
