@@ -54,7 +54,7 @@ language_status: "official"
   - e) die Pflege und Betreuung der öffentlichen Freizeitinfrastruktur, insbesondere von Wander-, Radwander- und Reitwegen, im Einvernehmen mit der Gemeinde.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40017048","since":"2015-03-31"} -->
+<!-- {"label":"§ 3","id":"LBG40018706","since":"2017-03-02","amended_by":"LGBl. Nr. 4/2017"} -->
 
 **II. Abschnitt**
 **Die Vollversammlung**
@@ -62,19 +62,19 @@ language_status: "official"
 **Mitglieder der Vollversammlung**
 (1) Die Vollversammlung besteht aus
 - 1. sämtlichen den Tourismusverband bildenden Unternehmern oder aus den Delegierten der Unternehmern gemäß Abs. 2,
-- 2. den freiwilligen Mitgliedern,
+- 2. den freiwilligen Mitgliedern und
 - 3. je drei von den beteiligten Gemeinden nach dem Grundsatz der Verhältniswahl entsendeten Gemeinderatsmitgliedern. Diese bleiben bis zum Ablauf der Funktionsperiode des Gemeinderats, jedenfalls aber bis zur Neuwahl der Mitglieder durch den Gemeinderat im Amt. Sie sind bei der Wahl der Vorstandsmitglieder durch die Vollversammlung nicht stimmberechtigt.
-(2) Erstreckt sich der Tourismusverband auf zwei oder mehrere Gemeinden und beträgt die Anzahl der den Tourismusverband bildenden Mitglieder mehr als 300, so haben die Mitglieder der beteiligten Gemeinden für je angefangene 10 Unternehmer aus ihrer Mitte einen Delegierten und für diesen einen Ersatzdelegierten in die Vollversammlung zu wählen.
+(2) Erstreckt sich der Tourismusverband auf zwei oder mehrere Gemeinden und beträgt die Anzahl der den Tourismusverband bildenden Mitglieder mehr als 300, so haben die Mitglieder der beteiligten Gemeinden für je angefangene 20 Unternehmer aus ihrer Mitte einen Delegierten und für diesen einen Ersatzdelegierten in die Vollversammlung zu wählen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40017049","since":"2015-03-31"} -->
+<!-- {"label":"§ 4","id":"LBG40018707","since":"2017-03-02","amended_by":"LGBl. Nr. 4/2017"} -->
 
 **§ 4**
 **Aufgabenbereich**
 Die Aufgaben der Vollversammlung sind:
 - 1. Wahl der Vorstandsmitglieder (Ersatzmitglieder) und der beiden Rechnungsprüfer;
 - 2. Genehmigung des Voranschlags und des Rechnungsabschlusses;
-- 3. Entsendung eines Delegierten für jedes begonnene Hundert von Mitgliedern in die Tourismuskonferenz des Landesverbands „Burgenland Tourismus“;
+- 3. (Anm.: entfallen mit LGBl. Nr. 4/2017)
 - 4. Entwicklung, Umsetzung und Evaluierung von Tourismusstrategien für ihren örtlichen Wirkungsbereich unter Berücksichtigung der Strategien des Landes;
 - 5. Beratung von grundsätzlichen Angelegenheiten auf dem Gebiet der Tourismuswirtschaft;
 - 6. Beschlussfassung über die Aufnahme von freiwilligen Mitgliedern in den Tourismusverband;
@@ -107,19 +107,19 @@ Die Aufgaben der Vollversammlung sind:
 (4) Über die Reihenfolge der Abstimmung über diese Wahlvorschläge entscheidet der Vorsitzende. § 5 Abs. 9 gilt sinngemäß.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40017052","since":"2015-03-31"} -->
+<!-- {"label":"§ 7","id":"LBG40018708","since":"2017-03-02","amended_by":"LGBl. Nr. 4/2017"} -->
 
 **§ 7**
-**Wahl der zwei Gemeindevertreter in den Vorstand**
-(1) Erstreckt sich der Tourismusverband auf das Gebiet einer einzelnen Gemeinde, werden die zwei Gemeindevertreter vom Gemeinderat nach dem Grundsatz der Verhältniswahl entsendet.
-(2) Erstreckt sich der Tourismusverband auf mehrere Gemeinden, sind die zwei Gemeindevertreter von den in die Vollversammlung entsendeten Gemeindevertretern nach dem Grundsatz der Verhältniswahl im Rahmen einer Fraktionswahl in der Vollversammlung zu wählen. Die Bestimmungen der Burgenländischen Gemeindeordnung 2003 über die Wahl der Mitglieder des Gemeindevorstands gelten sinngemäß.
+**Entsendung von zwei Gemeindevertretern in den Vorstand**
+(1) Erstreckt sich der Tourismusverband auf das Gebiet einer einzelnen Gemeinde, werden zwei Gemeindevertreter vom Gemeinderat nach dem Grundsatz der Verhältniswahl entsendet.
+(2) Erstreckt sich der örtliche Wirkungsbereich des Tourismusverbands über mehrere Gemeinden, sind zwei Gemeindevertreter von der Gemeinde mit der größten Anzahl an abgabepflichtigen Nächtigungen im Durchschnitt der letzten drei Jahre nach dem Grundsatz der Verhältniswahl zu entsenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40017053","since":"2015-03-31"} -->
+<!-- {"label":"§ 8","id":"LBG40018709","since":"2017-03-02","amended_by":"LGBl. Nr. 4/2017"} -->
 
 **§ 8**
 **Einberufung zur konstituierenden Sitzung der Vollversammlung**
-(1) Der Bürgermeister der Sitzgemeinde hat binnen acht Wochen nach Errichtung des Tourismusverbands die Vollversammlung zur konstituierenden Sitzung (Wahl der Organe) einzuberufen. Er führt bis zur Wahl des Obmanns durch den Vorstand den Vorsitz.
+(1) Wurde ein Tourismusverband für mehrere Gemeinden errichtet, so hat der Bürgermeister der Sitzgemeinde binnen acht Wochen nach Errichtung des Tourismusverbands die Vollversammlung zur konstituierenden Sitzung (Wahl der Organe) einzuberufen. Er führt bis zur Wahl des Obmanns durch den Vorstand den Vorsitz.
 (2) In den übrigen Fällen hat der Obmann innerhalb von drei Monaten nach dem Tag der allgemeinen Wahlen des Gemeinderats die Vollversammlung zur konstituierenden Sitzung (Neuwahl der Organe) einzuberufen.
 (3) Die Einberufung zur konstituierenden Sitzung ist durch Anschlag an der Amtstafel der beteiligten Gemeinden kundzumachen.
 (4) Die Einberufung zur konstituierenden Sitzung hat durch schriftliche Einladung, welche den Mitgliedern spätestens am 14. Tag vor der Sitzung zugehen muss, unter Bekanntgabe von Zeit, Ort und Tagesordnung zu erfolgen. Sofern das Mitglied seine E-Mail-Adresse bekannt gibt, kann es auch per E-Mail zur Sitzung eingeladen werden.
@@ -257,12 +257,14 @@ Sofern nachstehend nichts anderes bestimmt wird, gelten die Geschäftsordnungsbe
 (3) Die Wahl des Obmanns und des Obmannstellvertreters erfolgt mittels Stimmzettel in getrennten Wahlgängen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40017066","since":"2015-03-31"} -->
+<!-- {"label":"§ 21","id":"LBG40018710","since":"2017-03-02","amended_by":"LGBl. Nr. 4/2017"} -->
 
 **§ 21**
-**Geschäftsführer des Tourismusverbands**
-(1) Der Vorstand des Tourismusverbands hat zur Besorgung der Verbandsgeschäfte eine Geschäftsstelle einzurichten und das erforderliche Personal einzustellen. Die Geschäftsstelle ist der Leitung eines fachlich geeigneten Geschäftsführers zu unterstellen. Ein Vorstandsmitglied kann nicht zum Geschäftsführer bestellt werden.
-(2) Der Geschäftsführer ist bei der Besorgung der Geschäfte an die Beschlüsse der Vollversammlung und des Vorstands gebunden.
+**Geschäftsführer und Personalaufwand des Tourismusverbands**
+(1) Der Vorstand des Tourismusverbands hat zur Besorgung der Verbandsgeschäfte eine Geschäftsstelle einzurichten und das erforderliche Personal einzustellen. Die Geschäftsstelle ist der Leitung eines fachlich geeigneten Geschäftsführers zu unterstellen. Der Geschäftsführer ist an die Weisungen des Vorsitzenden sowie an die Beschlüsse des Vorstands und der Vollversammlung gebunden. Ein Vorstandsmitglied kann nicht zum Geschäftsführer bestellt werden.
+(2) Der Geschäftsführer leitet die Geschäftsstelle des Tourismusverbands und seiner sonstigen Einrichtungen und ist Vorgesetzter aller Bediensteten des Tourismusverbands.
+(3) Der Geschäftsführer hat Konzepte für die Aufgabenerfüllung des Tourismusverbands zu entwickeln und diese dem Vorstand vorzulegen. Ihm obliegt die Umsetzung der vom Vorstand beschlossenen Konzepte.
+(4) Der Tourismusverband hat seine Geschäftsführung derart auszurichten, dass höchstens 40% seiner Einnahmen für Personalkosten aufgewendet werden dürfen. Darüber hinausgehende Kosten haben die Gemeinden des örtlichen Wirkungsbereichs des Tourismusverbands in Form eines finanziellen Beitrags gemäß § 29 Abs. 8 Burgenländisches Tourismusgesetz 2014 - Bgld. TG 2014, LGBl. Nr. 63/2014 in der geltenden Fassung, zu leisten.
 
 ## § 22
 <!-- {"label":"§ 22","id":"LBG40017067","since":"2015-03-31"} -->
