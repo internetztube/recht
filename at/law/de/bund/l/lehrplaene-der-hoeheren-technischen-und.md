@@ -53,9 +53,9 @@ language_status: "official"
 § 2. Die Unterrichtsgegenstände der in den Anlagen zu dieser Verordnung enthaltenen Lehrpläne werden, soweit sie nicht schon in den Anlagen 1 bis 6 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr. 244/1965, in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013, erfasst sind, in die in den schulautonomen Lehrplanbestimmungen sowie in den Rubriken „Lehrverpflichtungsgruppe“ der Stundentafeln der Lehrpläne angeführten Lehrverpflichtungsgruppen eingereiht. Hinsichtlich jener Unterrichtsgegenstände, die bereits in den Anlagen 1 bis 6 des genannten Bundesgesetzes erfasst sind, wird in den Stundentafeln die Lehrverpflichtungsgruppe in Klammern gesetzt.
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR40174960","since":"2015-09-18"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR40191446","since":"2017-03-03","amended_by":"BGBl. II Nr. 55/2017"} -->
 
-§ 3. Diese Verordnung samt Anlagen tritt (mit Ausnahme der Lehrpläne für den Religionsunterricht sowie mit Ausnahme der Festlegung der Bildungs- und Lehraufgaben, der Lehrstoffe und der didaktischen Grundsätze ab der 10. Schulstufe als Kompetenzmodule und deren Aufteilung auf der 10. bis zur vorletzten Schulstufe auf die einzelnen Semester) hinsichtlich des I. Jahrganges mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt, hinsichtlich des II. Jahrganges mit 1. September 2016 sowie hinsichtlich der weiteren Jahrgänge jeweils mit 1. September der Folgejahre jahrgangsweise aufsteigend in Kraft. Die Festlegung der Bildungs- und Lehraufgaben, der Lehrstoffe und der didaktischen Grundsätze ab der 10. Schulstufe als Kompetenzmodule und deren Aufteilung auf der 10. bis zur vorletzten Schulstufe auf die einzelnen Semester treten hinsichtlich des II. Jahrganges mit 1. September 2017 sowie hinsichtlich der weiteren Jahrgänge jeweils mit 1. September der Folgejahre jahrgangsweise aufsteigend in Kraft.
+§ 3. Diese Verordnung samt Anlagen (Anlagen 1 und 1.11 in der Fassung der Verordnung BGBl. II Nr. 55/2017) tritt (mit Ausnahme der Lehrpläne für den Religionsunterricht sowie mit Ausnahme der Festlegung der Bildungs- und Lehraufgaben, der Lehrstoffe und der didaktischen Grundsätze ab der 10. Schulstufe als Kompetenzmodule und deren Aufteilung auf der 10. bis zur vorletzten Schulstufe auf die einzelnen Semester) hinsichtlich des I. Jahrganges mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt, hinsichtlich des II. Jahrganges mit 1. September 2016 sowie hinsichtlich der weiteren Jahrgänge jeweils mit 1. September der Folgejahre jahrgangsweise aufsteigend in Kraft. Die Festlegung der Bildungs- und Lehraufgaben, der Lehrstoffe und der didaktischen Grundsätze ab der 10. Schulstufe als Kompetenzmodule und deren Aufteilung auf der 10. bis zur vorletzten Schulstufe auf die einzelnen Semester treten hinsichtlich des II. Jahrganges mit 1. September 2017 sowie hinsichtlich der weiteren Jahrgänge jeweils mit 1. September der Folgejahre jahrgangsweise aufsteigend in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40175337","since":"2015-09-18"} -->
@@ -65,7 +65,7 @@ language_status: "official"
 Die in den Anlagen unter Abschnitt V enthaltenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 36/2012 (Anm.: richtig: BGBl. I Nr. 36/2012), bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40174962","since":"2015-09-18"} -->
+<!-- {"label":"Anl. 1","id":"NOR40191447","since":"2017-03-03","amended_by":"BGBl. II Nr. 55/2017"} -->
 
 **Anlage 1**
 **ALLGEMEINES BILDUNGSZIEL, SCHULAUTONOME LEHRPLANBESTIMMUNGEN, DIDAKTISCHE GRUNDSÄTZE, BILDUNGS- UND LEHRAUFGABE SOWIE LEHRSTOFF DER GEMEINSAMEN UNTERRICHTSGEGENSTÄNDE AN DEN HÖHEREN TECHNISCHEN UND GEWERBLICHEN (EINSCHLIESSLICH KUNSTGEWERBLICHEN) LEHRANSTALTEN**
@@ -193,7 +193,7 @@ Im Bereich „Schreiben“ wird folgendes Lernergebnis erreicht:
 Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 Schulorganisationsgesetz) eröffnen in dem vorgegebenen Rahmen Freiräume im Bereich der Stundentafel, der durch den Lehrplan geregelten Inhalte des Unterrichts (Lehrpläne der einzelnen Unterrichtsgegenstände), der Lern- und Arbeitsformen sowie der Lernorganisation. Die Nutzung dieser Freiräume hat auf der Grundlage eines Konzeptes zu erfolgen. Das Konzept hat die Anforderungen des regionalen Umfelds, insbesondere aber die Erfordernisse des Arbeitsmarktes im Bereich der gehobenen Berufe auf technischem, gewerblichem und kunstgewerblichem Gebiet, die Bedürfnisse der Schülerinnen und Schüler, der Schulpartner insgesamt sowie die personellen und materiellen Möglichkeiten des Schulstandortes zu berücksichtigen.
 Schulautonome Lehrplanbestimmungen haben auf das allgemeine Bildungsziel und das fachbezogene Qualifikationsprofil, die damit verbundenen Berechtigungen, die Erhaltung der Übertrittsmöglichkeiten im Rahmen des Schulwesens sowie die Erfüllung der Bildungs- und Lehraufgaben Bedacht zunehmen.
 **Schulautonome Abweichungen von der Stundentafel und vom Lehrstoff**
-Durch schulautonome Lehrplanbestimmungen können im Bereich der Pflichtgegenstände „Angewandte Mathematik“ und „Angewandte Informatik“ sowie im Bereich der Verbindlichen Übung „Soziale und personale Kompetenz“ Abweichungen von der Stundentafel unter Beachtung der Bildungs- und Lehraufgaben vorgenommen werden, indem die Aufteilung der Wochenstunden und die Verteilung des Lehrstoffs auf die Jahrgänge bzw. Semester abweichend vorgenommen wird.
+Durch schulautonome Lehrplanbestimmungen können im Bereich der Pflichtgegenstände „Angewandte Mathematik“, „Angewandte Informatik“ und „Naturwissenschaften“ sowie im Bereich der Verbindlichen Übung „Soziale und personale Kompetenz“ Abweichungen von der Stundentafel unter Beachtung der Bildungs- und Lehraufgaben vorgenommen werden, indem die Aufteilung der Wochenstunden und die Verteilung des Lehrstoffs auf die Jahrgänge bzw. Semester abweichend vorgenommen werden.
 Anstelle des Pflichtgegenstandes Englisch kann eine andere lebende Fremdsprache als Pflichtgegenstand festgelegt werden. In diesem Fall beziehen sich die Bestimmungen bezüglich integriertes Fremdsprachenlernen auf diese lebende Fremdsprache.
 Durch schulautonome Lehrplanbestimmungen können im Bereich der fachtheoretischen und fachpraktischen Pflichtgegenstände Abweichungen von der Stundentafel unter Beachtung der Bildungs- und Lehraufgaben und nach Maßgabe der folgenden Bestimmungen vorgenommen werden:
 - 1. In den betreffenden Pflichtgegenständen ist es zulässig, die Aufteilung der Wochenstunden und die Verteilung des Lehrstoffs auf die Jahrgänge bzw. Semester abweichend vorzunehmen.
@@ -16836,7 +16836,7 @@ Siehe BGBl. Nr. 37/1989 idgF.
 Siehe Anlage 1.
 
 ## Anl. 1/11
-<!-- {"label":"Anl. 1/11","id":"NOR40175007","since":"2015-09-18"} -->
+<!-- {"label":"Anl. 1/11","id":"NOR40191448","since":"2017-03-03","amended_by":"BGBl. II Nr. 55/2017"} -->
 
 **Anlage 1.11**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR INFORMATIONSTECHNOLOGIE**
@@ -17267,20 +17267,20 @@ II. Jahrgang:
 3. Semester – Kompetenzmodul 3:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Betriebliche Ziele
+Bereich Grundlagen des Betriebes
 - – die Aufgaben und Strukturen eines Wirtschaftsbetriebes verstehen und die Bedeutung der einzelnen betrieblichen Teilbereiche erklären;
 - – die Bedeutung wirtschaftlichen Handelns erklären und die Funktionsweise des Marktes erläutern.
 **Lehrstoff:**
-Bereich Betriebliche Ziele:
+Bereich Grundlagen des Betriebes:
 Wirtschaft, Markt, Betrieb, Unternehmen, Firma, Organigramm.
 4. Semester – Kompetenzmodul 4:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Grundlagen des Betriebes
+Bereich Betriebliche Ziele
 - – in einer gegebenen Situation betriebliche Zielvorstellungen begründen und entwickeln;
 - – typische Zielkonflikte, wie sie in Unternehmen vorkommen, beschreiben und analysieren.
 **Lehrstoff:**
-Bereich Grundlagen des Betriebes:
+Bereich Betriebliche Ziele:
 Monetäre und nichtmonetäre Ziele, Zielformulierung.
 III. Jahrgang:
 5. Semester – Kompetenzmodul 5:
@@ -17840,35 +17840,6 @@ Bereich Übertragungsmedien und Netztopologien:
 WLAN-Implementierungen in SOHO-Netzen unter Berücksichtigung von Sicherheitsaspekten.
 Bereich Switching und Routing:
 Weiterführende Übungen zu Switching und Routing.
-IV. Jahrgang:
-7. Semester – Kompetenzmodul 7:
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler können im
-Bereich Netzwerkmanagement
-- – den Einsatz von Netzwerkplanungs- und Netzwerkmanagementkomponenten erklären;
-- – Kosten von Netzwerkkomponenten und Netzwerkteilen abschätzen.
-Bereich Netzwerksicherheit (in Verbindung mit den Bereichen Algebra und Geometrie des Pflichtgegenstandes Angewandte Mathematik)
-- – die Notwendigkeit für den Einsatz von Netzwerksicherheitssystemen begründen;
-- – grundlegende Funktionsprinzipien einer Firewall erklären.
-**Lehrstoff:**
-Bereich Netzwerkmanagement:
-Grundlagen des Netzwerkmanagements (Protokolle; Fehlersuche); Fernwartungskonzepte.
-Bereich Netzwerksicherheit:
-Theoretische Grundlagen der Netzwerksicherheit; Firewalls; IT-Grundschutzhandbuch.
-8. Semester – Kompetenzmodul 8:
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler können im
-Bereich Netzwerkmanagement
-- – die Funktionalität eines Netzwerkes mit Netzwerktools überprüfen und die Ergebnisse interpretieren;
-- – für ein Netzwerk Betriebsführungs- und Netzwerkmanagementkonzepte erstellen.
-Bereich Netzwerksicherheit
-- – Netzwerksicherheitssysteme in SOHO-Netzwerken installieren, den Output von Netzwerksicherheitssystemen bewerten und Entscheidungen über geeignete Abwehrmaßnahmen treffen und einfache Angriffsszenarien analysieren;
-- – Strategien zur Realisierung eines Sicherheitskonzeptes für Midrange-Netzwerke erarbeiten.
-**Lehrstoff:**
-Bereich Netzwerkmanagement:
-Netzwerkmanagementtools.
-Bereich Netzwerksicherheit:
-Erweiterte Firewallkonzepte; Überblick über Verschlüsselungsverfahren; Bedrohungsszenarien und deren Abwehr.
 **7. COMPUTERPRAKTIKUM**
 **Bildungs- und Lehraufgabe aller Bereiche:**
 Die Schülerinnen und Schüler können
