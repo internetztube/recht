@@ -1,0 +1,49 @@
+---
+title: "Speichelvortestgeräteverordnung 2017"
+short: "Speichelvortestgeräteverordnung 2017"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 61/2017"
+source_id: "20009823"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Speichelvortestgeräteverordnung 2017
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40191489","since":"2017-03-09"} -->
+
+**Gerät**
+§ 1. Als zur Überprüfung des Speichels von Fahrzeuglenkern auf das Vorhandensein von Suchtgift im Sinne des § 5 Abs. 9a StVO 1960 geeignetes Gerät wird bestimmt:
+Gerätebezeichnung: Speicheltest P.I.A.² 613S
+Hersteller: Protzek Gesellschaft für Biomedizinische Technik mbH
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40191490","since":"2017-03-09"} -->
+
+**Organe der Straßenaufsicht**
+§ 2. (1) Die Behörde darf zur Überprüfung des Speichels auf das Vorliegen von Suchtgiftspuren nur hiefür besonders geschulte Organe der Straßenaufsicht ermächtigen.
+(2) Der Inhalt der Ermächtigung ist in einer dem Organ zu übergebenden Urkunde anzuführen. Das Organ ist verpflichtet, diese Urkunde auf Verlangen jener Person, deren Speichel überprüft werden soll, bei der Amtshandlung vorzuweisen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40191491","since":"2017-03-09"} -->
+
+**Schulung**
+§ 3. Die für die Ermächtigung erforderliche Schulung hat sich
+- 1. auf die Feststellung der gesetzlichen Voraussetzungen für die Vornahme der Überprüfung des Speichels gemäß § 5 Abs. 9a StVO und auf die Bedeutung des Ergebnisses dieser Überprüfung für den Betroffenen und
+- 2. auf die Wirkungsweise, die Handhabung und die zweckmäßige Anwendung der Vortestgeräte
+zu erstrecken.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40191492","since":"2017-03-09"} -->
+
+**Überprüfung**
+§ 4. Die Überprüfung des Speichels auf das Vorliegen von Suchtgiftspuren ist am Ort der Amtshandlung unter größtmöglicher Schonung des Ansehens des Probanden vorzunehmen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40191493","since":"2017-03-09"} -->
+
+**Inkrafttreten**
+§ 5. Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft.
