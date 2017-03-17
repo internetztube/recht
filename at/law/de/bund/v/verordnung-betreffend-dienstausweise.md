@@ -25,10 +25,10 @@ language_status: "official"
 § 2. Der Dienstausweis dient dem Nachweis der Identität des Inhabers sowie der Berechtigung als Organ des Ressorts, für dieses tätig zu werden. Allfällige darüber hinaus gehende Bestimmungen über Berechtigungen zur Durchführung einer Amtshandlung bleiben davon unberührt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40073907","since":"2006-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40191661","since":"2017-03-17","amended_by":"BGBl. II Nr. 79/2017"} -->
 
 § 3. (1) Die Dienstausweise sind beidseitig bedruckte Kunststoffkarten, die auf der Vorderseite die Merkmale eines Dienstabzeichens tragen.
-(2) Auf dem Dienstausweis erhalten alle Ressortbediensteten ein qualifiziertes Signaturzertifikat mit Schlüsselpaar zur Erstellung sicherer elektronischer Signaturen gemäß § 2 Z 3 Signaturgesetz, BGBl. I Nr. 190/1999 in der Fassung des BGBl. I Nr. 137/2000 und zusätzlich ein vom Signaturzertifikat unabhängiges einfaches Zertifikat mit Geheimhaltungsschlüsselpaar. Auf dem Dienstausweis wird bei der Ausgabe auch die Personenbindung gemäß § 4 EGovernment-Gesetz, BGBl. I Nr. 10/2004, Art. I eingetragen. Der Dienstausweis ist daher auch zur Identifikation bei der Anmeldung am PC und bei IT-Verfahren zu verwenden.
+(2) Auf dem Dienstausweis erhalten alle Ressortbediensteten ein qualifiziertes Signaturzertifikat mit Schlüsselpaar zur Erstellung sicherer elektronischer Signaturen gemäß Art. 3 Z 12 der Verordnung (EU) Nr. 910/2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, ABl. Nr. L 257 vom 28.08.2014 S. 73, in der Fassung der Berichtigung ABl. Nr. L 155 vom 14.06.2016 S. 44, und zusätzlich ein vom Signaturzertifikat unabhängiges einfaches Zertifikat mit Geheimhaltungsschlüsselpaar. Auf dem Dienstausweis wird bei der Ausgabe auch die Personenbindung gemäß § 4 EGovernment-Gesetz, BGBl. I Nr. 10/2004, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 50/2016, eingetragen. Der Dienstausweis ist daher auch zur Identifikation bei der Anmeldung am PC und bei IT-Verfahren zu verwenden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40073908","since":"2006-01-01"} -->
@@ -75,13 +75,6 @@ language_status: "official"
   - k) Schriftzug „Gebühr entrichtet“
 - 3. Folgende Bezeichnungen der Behörde sind vorgesehen: Bundesfinanzakademie, Bundesfinanzgericht, Bundesministerium für Finanzen, Central Liaison Office, Finanzamt, Finanzpolizei, Finanzprokuratur, Großbetriebsprüfung, Steuerfahndung und Zollamt.
 (2) Ferner kann der Dienstausweis auf der Vorderseite (Bildseite) die Bezeichnung der Funktion, der Organisationseinheit und/oder einer bestimmten Befugnis beinhalten.
-
-## § 8
-<!-- {"label":"§ 8","id":"NOR40073912","since":"2006-01-01"} -->
-
-**Bedienstete im Unabhängigen Finanzsenat**
-§ 8. (1) Aktiven Bediensteten des Unabhängigen Finanzsenates ist bis spätestens 31. Dezember 2006 zum Nachweis ihrer dienstlichen Verwendung ein Dienstausweis nach Maßgabe der Anlage 2 (graues Formular) auszustellen, sofern dies dienstlich erforderlich ist und die Voraussetzung zur Ausstellung eines Dienstausweises nach Maßgabe der Anlage 1 noch nicht vorliegen. Anderenfalls kann ein solcher ausgestellt werden, wenn keine dienstlichen Gründe entgegenstehen, der Bedienstete dies beantragt und die Kosten von ihm getragen werden.
-(2) Abweichend von § 6 Abs. 1 und 4 sind die im Dienstausweis enthaltenen Daten erforderlichenfalls zu berichtigen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40073913","since":"2006-01-01"} -->
