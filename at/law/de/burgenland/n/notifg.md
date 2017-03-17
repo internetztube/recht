@@ -20,7 +20,7 @@ language_status: "official"
 Entwürfe von technischen Vorschriften und wesentliche Änderungen dieser aus dem Bereich der Landesvollziehung, für die nach unionsrechtlichen oder völkerrechtlichen Bestimmungen eine Notifikationspflicht besteht, sind einem Notifikationsverfahren nach diesem Gesetz zu unterziehen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40014580","since":"2013-07-09","amended_by":"LGBl. Nr. 39/2013"} -->
+<!-- {"label":"§ 2","id":"LBG40018750","since":"2017-03-17","amended_by":"LGBl. Nr. 10/2017"} -->
 
 **§ 2**
 **Begriffsbestimmungen**
@@ -30,7 +30,7 @@ Im Geltungsbereich dieses Landesgesetzes sind folgende Begriffsbestimmungen maß
   - a) im Fernabsatz erbrachte Dienstleistung: eine Dienstleistung, die ohne gleichzeitige physische Anwesenheit der Vertragsparteien erbracht wird, wobei Dienste, bei deren Erbringung die Erbringerin bzw. der Erbringer oder die Empfängerin bzw. der Empfänger gleichzeitig physisch anwesend sind, selbst wenn dabei elektronische Geräte benutzt werden, nicht unter diese Bestimmung fallen;
   - b) elektronisch erbrachte Dienstleistung: eine Dienstleistung, die mittels Geräten für die elektronische Verarbeitung, einschließlich digitaler Kompression, und Speicherung von Daten am Ausgangspunkt gesendet und am Endpunkt empfangen und vollständig über Draht, über Funk, auf optischem oder anderem elektromagnetischem Wege gesendet, weitergeleitet und empfangen wird, wobei Dienste, die zwar mit elektronischen Geräten, aber in materieller Form erbracht werden, nicht unter diese Bestimmung fallen;
   - c) auf individuellen Abruf einer Empfängerin oder eines Empfängers erbrachte Dienstleistung: eine Dienstleistung, die durch die Übertragung von Daten auf individuelle Anforderung erbracht wird, wobei Dienste, die im Wege einer Übertragung von Daten ohne individuellen Abruf gleichzeitig für eine unbegrenzte Zahl von einzelnen Empfängerinnen oder Empfängern erbracht werden (Punkt-zu-Mehrpunkt-Übertragung), nicht unter diese Bestimmung fallen.
-- 3. Technische Spezifikationen: Spezifikationen, die in einem Schriftstück enthalten sind, das Merkmale für ein Erzeugnis vorschreibt, wie Qualitätsstufen, Gebrauchstauglichkeit, Sicherheit oder Abmessungen, einschließlich der Vorschriften über Verkaufsbezeichnung, Terminologie, Symbole, Prüfungen und Prüfverfahren, Verpackung, Kennzeichnung und Beschriftung des Erzeugnisses sowie über Konformitätsbewertungsverfahren. Unter den Begriff „technische Spezifikationen“ fallen ferner die Herstellungsmethoden und -verfahren für die landwirtschaftlichen Erzeugnisse gemäß Art. 38 Abs. 1 des Vertrages über die Arbeitsweise der Europäischen Union (AEUV), ABl. Nr. C 83 vom 30.03.2010 S. 47, für die Erzeugnisse, die zur menschlichen und tierischen Ernährung bestimmt sind, für die Arzneimittel gemäß Art. 1 der Richtlinie 65/65/EWG zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über Arzneispezialitäten, ABl. Nr. L 022 vom 09.02.1965 S 369, aufgehoben durch die Richtlinie 2001/83/EG, ABl. Nr. L 311 vom 28.11.2001 S 67, sowie die Herstellungsmethoden und -verfahren für andere Erzeugnisse, sofern sie die Merkmale dieser Erzeugnisse beeinflussen.
+- 3. Technische Spezifikationen: Spezifikationen, die in einem Schriftstück enthalten sind, das Merkmale für ein Erzeugnis vorschreibt, wie Qualitätsstufen, Gebrauchstauglichkeit, Sicherheit oder Abmessungen, einschließlich der Vorschriften über Verkaufsbezeichnung, Terminologie, Symbole, Prüfungen und Prüfverfahren, Verpackung, Kennzeichnung und Beschriftung des Erzeugnisses sowie über Konformitätsbewertungsverfahren. Unter den Begriff „technische Spezifikationen“ fallen ferner die Herstellungsmethoden und -verfahren für die landwirtschaftlichen Erzeugnisse gemäß Art. 38 Abs. 1 des Vertrages über die Arbeitsweise der Europäischen Union (AEUV), ABl. Nr. C 83 vom 30.03.2010 S. 47, für die Erzeugnisse, die zur menschlichen und tierischen Ernährung bestimmt sind, für die Arzneimittel gemäß Art. 1 der Richtlinie 2001/83/EG, ABl. Nr. L 311 vom 28.11.2001 S 67, sowie die Herstellungsmethoden und -verfahren für andere Erzeugnisse, sofern sie die Merkmale dieser Erzeugnisse beeinflussen.
 - 4. Sonstige Vorschriften: Vorschriften für ein Erzeugnis, die keine technischen Spezifikationen sind und die insbesondere zum Schutz der Verbraucherinnen und Verbraucher oder der Umwelt erlassen werden und die den Lebenszyklus des Erzeugnisses nach dem Inverkehrbringen betreffen, wie Vorschriften für Gebrauch, Wiederverwertung, Wiederverwendung oder Beseitigung, sofern diese Vorschriften die Zusammensetzung oder die Art des Erzeugnisses oder dessen Vermarktung wesentlich beeinflussen können.
 - 5. Vorschriften betreffend Dienste: allgemein gehaltene Vorschriften über den Zugang zu den in Z 2 genannten Diensten und über deren Betreibung, insbesondere Bestimmungen über die Erbringerin oder den Erbringer von Diensten, die Empfängerin oder den Empfänger von Diensten und über die Dienste selbst, nicht jedoch Vorschriften, die nicht speziell auf diese Dienste abzielen. Im Sinne dieser Definition gilt eine Vorschrift als speziell auf Dienste der Informationsgesellschaft abzielend, wenn sie nach ihrer Begründung und ihrem Wortlaut insgesamt oder in Form einzelner Bestimmungen ausdrücklich und gezielt auf die Regelung dieser Dienste abstellt. Im Sinne dieser Definition ist eine Vorschrift nicht als speziell auf die Dienste der Informationsgesellschaft abzielend zu betrachten, wenn sie sich lediglich indirekt oder im Sinne eines Nebeneffekts auf diese Dienste auswirkt.
 - 6. Technische Vorschriften: technische Spezifikationen oder sonstige Vorschriften oder Vorschriften betreffend Dienste, einschließlich der einschlägigen Verwaltungsvorschriften, deren Beachtung de jure oder de facto (Z 7) für das Inverkehrbringen, die Erbringung des Dienstes, die Niederlassung einer Erbringerin oder eines Erbringers von Diensten oder die Verwendung im Landesgebiet verbindlich ist, sowie - vorbehaltlich der Bestimmungen des § 3 Abs. 4 - der Rechts- und Verwaltungsvorschriften, mit denen die Herstellung, die Einfuhr, das Inverkehrbringen oder die Verwendung eines Erzeugnisses oder Erbringung oder Nutzung eines Dienstes oder Niederlassung als Erbringerin oder Erbringer von Diensten verboten werden.
@@ -49,7 +49,7 @@ Im Geltungsbereich dieses Landesgesetzes sind folgende Begriffsbestimmungen maß
   - b) im Fall von Vorschriften betreffend Dienste gemäß Z 5 den freien Verkehr von Dienstleistungen oder die Niederlassungsfreiheit der Betreiberinnen und Betreiber im Rahmen des Binnenmarktes beeinträchtigen können.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40014581","since":"2013-07-09","amended_by":"LGBl. Nr. 39/2013"} -->
+<!-- {"label":"§ 3","id":"LBG40018751","since":"2017-03-17","amended_by":"LGBl. Nr. 10/2017"} -->
 
 **§ 3**
 **Notifikationsverfahren**
@@ -62,24 +62,24 @@ Im Geltungsbereich dieses Landesgesetzes sind folgende Begriffsbestimmungen maß
 - 5. die Begründung für die vertrauliche Behandlung, sofern diese ausdrücklich verlangt wird.
 (3) Zielt der Entwurf einer technischen Vorschrift oder einer wesentlichen Änderung einer solchen Vorschrift insbesondere darauf ab, das Inverkehrbringen oder die Verwendung eines Stoffes, einer Zubereitung oder eines chemischen Erzeugnisses aus Gründen des Gesundheits-, Verbraucher- oder Umweltschutzes einzuschränken, so ist
 - 1. eine Zusammenfassung aller zweckdienlichen Angaben über die betroffenen Stoffe, Zubereitungen oder Erzeugnisse sowie über bekannte und erhältliche Substitutionsprodukte und
-- 2. - sofern verfügbar - die Fundstellen dieser Angaben sowie Angaben über die zu erwartenden Auswirkungen dieser Maßnahme auf Gesundheit, Umwelt und Verbraucherschutz, sofern zweckmäßig mit einer Risikoanalyse, zu übermitteln. Die Risikoanalyse ist im Fall eines bereits existierenden Stoffes nach den allgemeinen Grundsätzen für die Beurteilung der Gefahren chemischer Erzeugnisse im Sinne des Art. 10 Abs. 4 der Verordnung (EWG) Nr. 793/93 zur Bewertung und Kontrolle der Umweltrisiken chemischer Altstoffe, ABl. Nr. L 084 vom 05.04.1993 S 1, aufgehoben durch die Verordnung (EG) Nr. 1907/2006, ABl. Nr. L 396 vom 30.12.2006 S 1, und im Falle eines neuen Stoffes nach den Grundsätzen im Sinne des Art. 3 Abs. 2 der Richtlinie 67/548/EWG zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, ABl. Nr. L 196 vom 16.08.1967 S 1, zuletzt geändert durch die Richtlinie 2009/6/EG, ABl. Nr. L 036 vom 05.02.2009 S 15, durchzuführen.
+- 2. - sofern verfügbar - die Fundstellen dieser Angaben sowie Angaben über die zu erwartenden Auswirkungen dieser Maßnahme auf Gesundheit, Umwelt und Verbraucherschutz, sofern zweckmäßig mit einer Risikoanalyse, zu übermitteln. Die Risikoanalyse ist im Fall eines bereits existierenden Stoffes nach den allgemeinen Grundsätzen entsprechend des betreffenden Teiles von Abschnitt II.3 des Anhangs XV der Verordnung (EG) Nr. 1907/2006, ABl. Nr. L 396 vom 30.12.2006 S. 1, durchzuführen.
 (4) Die Notifikationspflicht besteht nicht für Entwürfe von technischen Vorschriften oder von wesentlichen Änderungen solcher Vorschriften, sofern diese
 - 1. verbindliche Unionsrechtsakte umsetzen, mit denen technische Spezifikationen oder sonstige Vorschriften oder Vorschriften betreffend Dienste umgesetzt werden;
 - 2. Verpflichtungen aus einem internationalen Übereinkommen erfüllen, wodurch gemeinsame technische Spezifikationen oder sonstige Vorschriften oder Vorschriften betreffend Dienste in der Union in Kraft gesetzt werden;
 - 3. Schutzklauseln in Anspruch nehmen, die in verbindlichen Unionsrechtsakten enthalten sind;
-- 4. Art. 8 Abs. 1 der Richtlinie 92/59/EWG über die allgemeine Produktsicherheit, ABl. Nr. L 228 vom 11.08.1992 S 24, aufgehoben durch die Richtlinie 2001/95/EG, ABl. Nr. L 011 vom 15.01.2002 S 4, anwenden;
+- 4. Art. 12 Abs. 2 der Richtlinie 2001/95/EG über die allgemeine Produktsicherheit, ABl. Nr. L 011 vom 15.01.2002 S 4, anwenden;
 - 5. lediglich einem Urteil des Gerichtshofs der Europäischen Union nachkommen;
 - 6. lediglich eine technische Vorschrift nach § 2 Z 3 und 4 zum Zwecke der Beseitigung eines Handelshemmnisses oder - in Bezug auf Vorschriften betreffend Dienste - eines Hemmnisses für den freien Dienstleistungsverkehr oder die Niederlassungsfreiheit von Betreiberinnen oder Betreibern entsprechend einem Antrag der Europäischen Kommission ändern;
-- 7. Angelegenheiten betreffen, die einer Unionsregelung im Bereich der Telekommunikationsdienste gemäß der Richtlinie 90/387/EWG zur Verwirklichung des Binnenmarktes für Telekommunikationsdienste durch Einführung eines offenen Netzzuganges, ABl. Nr. L 192 vom 24.07.1990 S 1, zuletzt geändert durch die Richtlinie 97/51/EG, ABl. Nr. L 295 vom 29.10.1997 S 23, unterliegen;
-- 8. Angelegenheiten betreffen, die einer Unionsregelung im Bereich der Finanzdienstleistungen unterliegen, die im Anhang VI der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S 37, in der Fassung der Richtlinien 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S 18, und 2006/96/EG, ABl. Nr. L 363 vom 20.12.2006 S 81, nicht abschließend aufgezählt sind;
+- 7. Angelegenheiten betreffen, die einer Unionsregelung im Bereich der Telekommunikationsdienste gemäß der Richtlinie 2002/21/EG über einen gemeinsamen Rechtsrahmen für elektronische Kommunikationsnetze und -dienste (Rahmenrichtlinie), ABl. Nr. L 108 vom 24.04.2002 S. 33, unterliegen;
+- 8. Angelegenheiten betreffen, die einer Unionsregelung im Bereich der Finanzdienstleistungen unterliegen, die im Anhang II der Richtlinie 2015/1535/EU, nicht abschließend aufgezählt sind;
 - 9. Hörfunkdienste betreffen;
-- 10. Fernsehdienste gemäß Art. 1 lit. a der Richtlinie 89/552/EWG zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Ausübung der Fernsehtätigkeit, ABl. Nr. L 298 vom 17.10.1989 S 23, zuletzt geändert durch die Richtlinie 97/36/EG, ABl. Nr. L 202 vom 30.07.1997 S 1, betreffen;
-- 11. Maßnahmen betreffen, die im Rahmen des AEUV zum Schutz von Personen, insbesondere von Dienstnehmerinnen und Dienstnehmern bei der Verwendung von Erzeugnissen für erforderlich gehalten werden, sofern diese Maßnahme keine Auswirkungen auf die Erzeugnisse haben.
-(5) Auf Vorschriften, die von geregelten Märkten im Sinne der Richtlinie 93/22/EWG über Wertpapierdienstleistungen, ABl. Nr. L 141 vom 11.06.1993 S 27, aufgehoben durch die Richtlinie 2004/39/EG, ABl. Nr. L 145 vom 30.04.2004 S 1, anderen Märkten oder Stellen, die auf diesem Gebiet Clearing- oder Abrechnungsaufgaben wahrnehmen, erlassen werden oder für diese gelten, ist nur § 8 Abs. 2 dieses Gesetzes anzuwenden.
+- 10. Fernsehdienste gemäß Art. 1 Abs. 1 lit. e der Richtlinie 2010/13/EU zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Bereitstellung audiovisueller Mediendienste, ABl. Nr. L 95 vom 15.04.2010 S. 1, betreffen;
+- 11. Maßnahmen betreffen, die im Rahmen der Verträge der Europäischen Union zum Schutz von Personen, insbesondere von Arbeitnehmerinnen und Arbeitnehmern bei der Verwendung von Erzeugnissen für erforderlich gehalten werden, sofern diese Maßnahme keine Auswirkungen auf die Erzeugnisse haben.
+(5) Auf Vorschriften, die von geregelten Märkten im Sinne der Richtlinie 2004/39/EG über Märkte für Finanzinstrumente, zur Änderung der Richtlinien 86/611/EWG und 93/6/EWG und der Richtlinie 2000/12/EG zur Aufhebung der Richtlinie 93/22/EWG, ABl. Nr. L 145 vom 30.04.2004 S. 1, anderen Märkten oder Stellen, die auf diesem Gebiet Clearing- oder Abrechnungsaufgaben wahrnehmen, erlassen werden oder für diese gelten, ist nur § 8 Abs. 2 dieses Gesetzes anzuwenden.
 (6) Abs. 4 und 5 gelten nicht, wenn nach Maßgabe anderer völkerrechtlicher Verpflichtungen auch in diesen Fällen eine Notifikationspflicht besteht.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40014582","since":"2013-07-09","amended_by":"LGBl. Nr. 39/2013"} -->
+<!-- {"label":"§ 4","id":"LBG40018752","since":"2017-03-17","amended_by":"LGBl. Nr. 10/2017"} -->
 
 **§ 4**
 **Stillhaltefristen**
@@ -90,12 +90,12 @@ Im Geltungsbereich dieses Landesgesetzes sind folgende Begriffsbestimmungen maß
 - 3. sechs Monate in allen nicht von Z 1 und 2 erfassten Fällen, wenn innerhalb der Dreimonatsfrist eine ausführliche Stellungnahme abgegeben wird;
 - 4. zwölf Monate, wenn die Europäische Kommission innerhalb der Dreimonatsfrist
   - a) im Fall einer technischen Spezifikation oder sonstigen Vorschrift die Absicht bekanntgibt, für den gleichen Gegenstand eine Richtlinie, eine Verordnung oder einen Beschluss im Sinne des Art. 288 AEUV vorzuschlagen oder zu erlassen, oder
-  - b) bekanntgibt, dass der Entwurf einer technischen Vorschrift einen Gegenstand betrifft, für den dem Rat der Europäischen Union ein Vorschlag für eine Richtlinie, eine Verordnung oder einen Beschluss im Sinne des Art. 288 AEUV vorgelegt worden ist;
-- 5. 18 Monate, wenn der Rat der Europäischen Gemeinschaft innerhalb der Stillhaltefrist gemäß Z 4 einen gemeinsamen Standpunkt festlegt.
+  - b) bekanntgibt, dass der Entwurf einer technischen Vorschrift einen Gegenstand betrifft, für den dem Europäischen Parlament oder dem Rat der Europäischen Union ein Vorschlag für eine Richtlinie, eine Verordnung oder einen Beschluss im Sinne des Art. 288 AEUV vorgelegt worden ist;
+- 5. 18 Monate, wenn der Rat der Europäischen Union innerhalb der Stillhaltefrist gemäß Z 4 einen gemeinsamen Standpunkt festlegt.
 (3) Die Fristen nach Abs. 2 Z 4 und 5 enden vorzeitig,
 - 1. wenn die Europäische Kommission mitteilt, dass sie auf ihre Absicht verzichtet, einen verbindlichen Unionsrechtsakt vorzuschlagen oder zu erlassen, oder
 - 2. wenn die Europäische Kommission die Rücknahme ihres Entwurfs oder Vorschlags mitteilt, oder
-- 3. sobald ein verbindlicher Unionsrechtsakt von der Europäischen Kommission oder vom Rat der Europäischen Union erlassen worden ist.
+- 3. sobald ein verbindlicher Unionsrechtsakt von der Europäischen Kommission oder vom Europäischen Parlament und vom Rat der Europäischen Union erlassen worden ist.
 (4) Die Stillhaltefristen nach Abs. 1 gelten nicht,
 - 1. wenn es notwendig ist, eine technische Vorschrift aus dringenden Gründen, die durch
   - a) eine ernste und unvorhersehbare Situation entstanden sind, und
@@ -108,7 +108,7 @@ Im Geltungsbereich dieses Landesgesetzes sind folgende Begriffsbestimmungen maß
 (5) Die Dringlichkeit der Maßnahme gemäß Z 1 oder Z 2 ist im Ersuchen um Notifikation nach § 3 Abs. 1 zu begründen.
 (6) Abs. 2 Z 4 und 5 gelten nicht für freiwillige Vereinbarungen gemäß § 2 Z 7 lit. b.
 (7) Während der Stillhaltefristen eingelangte Bemerkungen und Stellungnahmen der Europäischen Kommission oder eines Mitgliedstaats sind bei der weiteren Ausarbeitung der technischen Vorschrift soweit wie möglich zu berücksichtigen.
-(8) Zu einer ausführlichen Stellungnahme der Europäischen Kommission oder eines Mitgliedstaats sind die Maßnahmen, die aufgrund der ausführlichen Stellungnahme zu ergreifen beabsichtigt sind, der Europäischen Kommission unverzüglich mitzuteilen.
+(8) Zu einer ausführlichen Stellungnahme der Europäischen Kommission oder eines Mitgliedstaats sind die Maßnahmen, die aufgrund der ausführlichen Stellungnahme zu ergreifen beabsichtigt sind, der Europäischen Kommission unverzüglich mitzuteilen. Im Hinblick auf Vorschriften betreffend Dienste sind gegebenenfalls jene Gründe zu nennen, aus denen die ausführliche Stellungnahme nicht berücksichtigt werden kann.
 (9) Sind Berichte, Mitteilungen oder Stellungnahmen an die Kommission erforderlich, so hat die Übermittlung - unbeschadet des § 6 - nach § 3 Abs. 1 zu erfolgen.
 (10) Sofern andere unionsrechtliche oder staatsvertragliche Bestimmungen ausdrücklich andere Fristen festlegen, müssen auch diese eingehalten werden.
 
@@ -138,25 +138,27 @@ Im Geltungsbereich dieses Landesgesetzes sind folgende Begriffsbestimmungen maß
 Soweit die Gemeinden technische Vorschriften im eigenen Wirkungsbereich erlassen, sind die in diesem Gesetz bezeichneten Aufgaben solche des eigenen Wirkungsbereichs.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40009925","since":"2010-01-13"} -->
+<!-- {"label":"§ 8","id":"LBG40018753","since":"2017-03-17","amended_by":"LGBl. Nr. 10/2017"} -->
 
 **§ 8**
 **Kundmachung und Übermittlung des endgültigen Wortlauts**
-(1) Wird eine technische Vorschrift erlassen, so ist in diese Vorschrift ein Hinweis aufzunehmen, dass die betreffende Vorschrift dem Informationsverfahren im Sinne der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S 37, in der Fassung der Richtlinien 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S 18, und 2006/96/EG, ABl. Nr. L 363 vom 20.12.2006 S 81, unterzogen wurde.
+(1) Wird eine technische Vorschrift erlassen, so ist in diese Vorschrift ein Hinweis aufzunehmen, dass die betreffende Vorschrift dem Informationsverfahren im Sinne der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, unterzogen wurde.
 (2) Der Wortlaut der endgültigen Vorschrift ist der zuständigen europäischen oder internationalen Organisation entsprechend § 3 Abs. 1 unverzüglich mitzuteilen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40014583","since":"2013-07-09","amended_by":"LGBl. Nr. 39/2013"} -->
+<!-- {"label":"§ 9","id":"LBG40018754","since":"2017-03-17","amended_by":"LGBl. Nr. 10/2017"} -->
 
 **§ 9**
 **Inkrafttreten**
 (1) Dieses Gesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) (Verfassungsbestimmung) § 6 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (3) §§ 1 und 2 Z 3, § 3 Abs. 4 Z 1 bis 3, 5, 7, 8 und 11, § 4 Abs. 1, § 4 Abs. 2 Z 4 lit. a und b, § 4 Abs. 3 Z 1 und 3 und § 4 Abs. 10 in der Fassung des Gesetzes LGBl. Nr. 39/2013 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(4) § 2 Z 3, § 3 Abs. 3 Z 2, § 3 Abs. 4 Z 4, 7, 8, 10 und 11, § 3 Abs. 5, § 4 Abs. 2 Z 4 und 5, § 4 Abs. 3 Z 3, § 4 Abs. 8, § 8 Abs. 1 und § 10 in der Fassung des Gesetzes LGBl. Nr. 10/2017 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40009927","since":"2010-01-13"} -->
+<!-- {"label":"§ 10","id":"LBG40018755","since":"2017-03-17","amended_by":"LGBl. Nr. 10/2017"} -->
 
 **§ 10**
 **Umsetzungshinweis**
-Durch dieses Gesetz wird die Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S 37, in der Fassung der Richtlinien 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S 18, und 2006/96/EG, ABl. Nr. L 363 vom 20.12.2006 S 81, umgesetzt.
+(1) Durch dieses Gesetz wird die Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S 37, in der Fassung der Richtlinien 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S 18, und 2006/96/EG, ABl. Nr. L 363 vom 20.12.2006 S 81, umgesetzt.
+(2) Mit den Änderungen durch das Gesetz LGBl. Nr. 10/2017 wird die Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, umgesetzt.
