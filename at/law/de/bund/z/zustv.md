@@ -181,7 +181,7 @@ In die Zulassungsakten sind jedenfalls folgende Unterlagen aufzunehmen:
 (4) Die Formblätter gemäß Abs. 1 und 3 sind auch bei den den Behörden vorbehaltenen Verfahren zu verwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40170300","since":"2015-05-11","amended_by":"BGBl. II Nr. 101/2015"} -->
+<!-- {"label":"§ 13","id":"NOR40191654","since":"2017-03-17","amended_by":"BGBl. II Nr. 76/2017"} -->
 
 **Zulassungsbescheinigung**
 § 13. (1) Die von den Zulassungsstellen ausgestellte Zulassungsbescheinigung entspricht funktionell dem bisherigen Zulassungsschein. Die Zulassungsbescheinigung hat nach Form und Inhalt dem Muster der Anlage 6 zu entsprechen; ihre Farbe ist gelb, wobei auf der Außenseite jeweils der untere Bereich bei Teil I rot und bei Teil II blau gefärbt ist; ihre Gesamtabmessungen haben zu betragen:
@@ -207,7 +207,7 @@ Im Falle der Beantragung einer Zulassungsbescheinigung Teil I im Chipkartenforma
 (4) Zulassungsbescheinigungen weisen eine fortlaufende Nummer auf. Der Name der Behörde ist durch die Zulassungsstelle auf der Vorderseite der Zulassungsbescheinigung im Papierformat mittels Stampiglie aufzubringen, im Falle einer Zulassungsbescheinigung Teil I im Chipkartenformat unter anderem im Bereich des Feldes C 4 zusammen mit der Zulassungsstellennummer auf der Karte aufzudrucken. Im Feld A 1 der Zulassungsbescheinigung im Papierformat muss mindestens die Zulassungsstellennummer angegeben sein. Wird gemäß § 33 Abs. 3 oder 3a KFG 1967 eine neue Zulassungsbescheinigung durch den Landeshauptmann ausgestellt, so ist auf der Vorderseite der Zulassungsbescheinigung im Papierformat anstelle des Namens der zuständigen Behörde der jeweilige Amtsstempel des Landeshauptmannes anzubringen. Im Feld A 1 ist in diesem Fall anstelle der Zulassungsstelle einzutragen, dass die Ausstellung vom Landeshauptmann für die jeweils zuständige Zulassungsbehörde erfolgt ist. Die Zulassungsstelle hat über verdruckte, beschädigte oder sonst unbrauchbar gewordene Zulassungsbescheinigungsformulare genaue Aufzeichnungen (Eintragung in eine Liste) zu führen.
 (4a) Auf Antrag des Zulassungsbesitzers bei zugelassenen Fahrzeugen oder auf Antrag des früheren Zulassungsbesitzers bei nicht zugelassenen Fahrzeugen kann ein Duplikat des jeweils verlorenen Teiles I oder II der Zulassungsbescheinigung ausgestellt werden. Einen derartigen Antrag auf Ausstellung eines Duplikates kann bei nicht zugelassenen Fahrzeugen auch der rechtmäßige, mit dem früheren Zulassungsbesitzer nicht idente Besitzer stellen, sofern er bei der Antragstellung seinen rechtmäßigen Besitz glaubhaft macht (§ 7a Abs. 2 Z 3). Bei bereits abgemeldeten Fahrzeugen kann ein Duplikat der Zulassungsbescheinigung nur im Papierformat ausgestellt werden.
 (5) Zulassungsbescheinigungen nach dem Muster der Anlage 6, beziehungsweise nach dem Muster der Anlagen 7 und 7a im Falle einer Zulassungsbescheinigung Teil I im Chipkartenformat, sind auch bei den den Behörden vorbehaltenen Verfahren zu verwenden.
-(6) Bei Abmeldung, bei Änderungen, Berichtigungen und Ergänzungen der Daten in der Zulassungsbescheinigung, bei Ein- bzw. Ausschluss eines Fahrzeuges zu einem Wechselkennzeichen, bei Zuweisung eines Ersatzkennzeichens nach Diebstahl oder Verlust, bei Zuweisung eines Wunschkennzeichens bei bereits aufrechter Zulassung und bei Neuausgabe von beschädigten Zulassungsbescheinigungen sind grundsätzlich beide Teile der Zulassungsbescheinigung abzuliefern. Können diese nicht vorgelegt werden, so ist eine Erklärung des Zulassungsbesitzers über den Grund darüber abzugeben. Die Abmeldung ist auf der Zulassungsbescheinigung Teil 1 zu bestätigen und diese ist dem Antragsteller wieder auszufolgen, sofern nicht im Zuge der gleichen Amtshandlung eine neuerliche Zulassung des Fahrzeuges erfolgt oder einer der in § 43 Abs. 2 KFG genannten Fälle für die Nicht-Wiederausfolgung vorliegt. Bei einer Zulassungsbescheinigung Teil I im Chipkartenformat erfordert jede Veränderung der Eintragungen die Beantragung einer neuen Zulassungsbescheinigung Teil I im Chipkartenformat, sofern nicht der Umstieg auf eine Zulassungsbescheinigung Teil I im Papierformat beantragt wird. Nach einer Abmeldung oder sonst ungültig gewordenen Zulassungsbescheinigungen Teil I im Chipkartenformat werden diese mittels Lochung entwertet und sodann dem Antragsteller wieder ausgefolgt. Die Lochung muss derart erfolgen, dass der Mikrochip dabei unversehrt bleibt.
+(6) Bei Abmeldung, bei Änderungen, Berichtigungen und Ergänzungen der Daten in der Zulassungsbescheinigung, bei Ausschluss eines Fahrzeuges von einem Wechselkennzeichen, sofern die Eintragung „Wechselkennzeichen“ für ein verbliebenes Fahrzeug dann nicht mehr zutrifft, bei Zuweisung eines Ersatzkennzeichens nach Diebstahl oder Verlust, bei Zuweisung eines Wunschkennzeichens bei bereits aufrechter Zulassung und bei Neuausgabe von beschädigten Zulassungsbescheinigungen sind grundsätzlich beide Teile der Zulassungsbescheinigung abzuliefern. Können diese nicht vorgelegt werden, so ist eine Erklärung des Zulassungsbesitzers über den Grund darüber abzugeben. Die Abmeldung ist auf der Zulassungsbescheinigung Teil 1 zu bestätigen und diese ist dem Antragsteller wieder auszufolgen, sofern nicht im Zuge der gleichen Amtshandlung eine neuerliche Zulassung des Fahrzeuges erfolgt oder einer der in § 43 Abs. 2 KFG genannten Fälle für die Nicht-Wiederausfolgung vorliegt. Bei einer Zulassungsbescheinigung Teil I im Chipkartenformat erfordert jede Veränderung der Eintragungen die Beantragung einer neuen Zulassungsbescheinigung Teil I im Chipkartenformat, sofern nicht der Umstieg auf eine Zulassungsbescheinigung Teil I im Papierformat beantragt wird. Nach einer Abmeldung oder sonst ungültig gewordenen Zulassungsbescheinigungen Teil I im Chipkartenformat werden diese mittels Lochung entwertet und sodann dem Antragsteller wieder ausgefolgt. Die Lochung muss derart erfolgen, dass der Mikrochip dabei unversehrt bleibt.
 
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR40087853","since":"2007-07-01","amended_by":"BGBl. II Nr. 131/2007"} -->
@@ -217,7 +217,7 @@ Im Falle der Beantragung einer Zulassungsbescheinigung Teil I im Chipkartenforma
 (2) Wird der Verlust des Fahrzeug-Genehmigungsdokumentes glaubhaft gemacht, so hat die Zulassungsstelle bei Fahrzeugen, deren Daten vollständig in der Genehmigungsdatenbank enthalten sind, auf Antrag des Zulassungsbesitzers oder bei nicht zugelassenen Fahrzeugen auf Antrag des letzten Zulassungsbesitzers des Fahrzeuges einen aktuellen Datenausdruck aus der Genehmigungsdatenbank herzustellen und mit einer neuerlich ausgedruckten Zulassungsbescheinigung Teil 2 zu einem Duplikat-Genehmigungsdokument zu verbinden. Handelt es sich bei dem Antragsteller um einen Leasingnehmer, so ist dem Antrag eine Zustimmungserklärung des Leasinggebers anzuschließen. In allen anderen Fällen hat der Antragsteller schriftlich zu erklären, ob er der Eigentümer des Fahrzeuges ist oder bei nicht zugelassenen Fahrzeugen der Eigentümer während der Zulassung des Fahrzeuges gewesen ist und, falls er nicht der Eigentümer des Fahrzeuges ist oder war, eine Zustimmungserklärung des Eigentümers anzuschließen. Bei Fahrzeugen, deren Daten nicht vollständig in der Genehmigungsdatenbank enthalten sind, ist vom jeweiligen Aussteller des bisherigen Genehmigungsnachweises ein Duplikat dieses Nachweises herzustellen und von der Zulassungsstelle mit einer neuerlich ausgedruckten Zulassungsbescheinigung Teil 2 zu einem Duplikat-Genehmigungsdokument zu verbinden. Das Duplikat-Genehmigungsdokument ist als solches zu bezeichnen und es ist jeweils anzugeben, um das wievielte Duplikat es sich handelt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40170301","since":"2015-05-08","amended_by":"BGBl. II Nr. 101/2015"} -->
+<!-- {"label":"§ 14","id":"NOR40191655","since":"2017-03-17","amended_by":"BGBl. II Nr. 76/2017"} -->
 
 **In-Kraft-Treten**
 § 14. (1) § 7a Abs. 2 Z 6, § 7a Abs. 2 Z 7 lit. c, § 8 Abs. 1 Z 6 und die Anlage 4, jeweils in der Fassung der Verordnung BGBl. II Nr. 33/2005, treten mit 1. März 2005 in Kraft.
@@ -225,6 +225,7 @@ Im Falle der Beantragung einer Zulassungsbescheinigung Teil I im Chipkartenforma
 (3) § 7a Abs. 2 Z 5.1, in der Fassung der Verordnung BGBl. II Nr. 92/2010, tritt mit 1. April 2010 in Kraft.
 (4) § 13 Abs. 1a, § 13 Abs. 5, Anlage 3, Anlage 4 Kennziffer 22, 26, 27, 33 und 70, Anlage 7 und Anlage 7a jeweils in der Fassung der Verordnung BGBl. II Nr. 350/2010, treten mit 1. Dezember 2010 in Kraft. Zulassungsbescheinigungen im Chipkartenformat können ab Inkrafttreten dieser Bestimmungen beantragt werden. Die Erstausgabe der Zulassungsbescheinigungen im Chipkartenformat erfolgt ab dem 1. Jänner 2011.
 (5) § 7a Abs. 2 Z 2, § 7a Abs. 2 Z 7 lit. e, § 12 Abs. 1, § 12 Abs. 3 und Anlage 6 jeweils in der Fassung der Verordnung BGBl. II Nr. 101/2015 treten mit Ablauf des Tages der Kundmachung der genannten Verordnung in Kraft. § 13 Abs. 1a in der Fassung der Verordnung BGBl. II Nr. 101/2015 tritt mit 11. Mai 2015 in Kraft. Anlage 3, Anlage 4 und Anlage 5 jeweils in der Fassung der Verordnung BGBl. II Nr. 101/2015 treten mit 1. Juli 2015 in Kraft.
+(6) § 13 Abs. 6 und Anlage 4 jeweils in der Fassung der Verordnung BGBl. II Nr. 76/2017 treten mit Ablauf des Tages der Kundmachung dieser Verordnung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12159186","since":"1998-12-31"} -->
@@ -248,10 +249,9 @@ Im Falle der Beantragung einer Zulassungsbescheinigung Teil I im Chipkartenforma
 (Anm.: Anlage 3 als PDF dokumentiert)
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40170303","since":"2015-07-01","amended_by":"BGBl. II Nr. 101/2015"} -->
+<!-- {"label":"Anl. 4","id":"NOR40191656","since":"2017-03-17","amended_by":"BGBl. II Nr. 76/2017"} -->
 
-**Anlage 4**
-**(§ 12 Abs. 2)**
+**Anlage 4 (§ 12 Abs. 2)**
 | Kennziffer | Verwendungsbestimmung |
 | 01 | zu keiner besonderen Verwendung bestimmt |
 | 10 | zur Verwendung im Rahmen eines land- und forstwirtschaftlichen Betriebes bestimmt |
@@ -265,11 +265,12 @@ Im Falle der Beantragung einer Zulassungsbescheinigung Teil I im Chipkartenforma
 | 27 | zur Verwendung als Schulfahrzeug gemäß § 112 Abs. 3 KFG 1967 bestimmt |
 | 28 | zur Verwendung im Rahmen des Schaustellergewerbes bestimmt |
 | 29 | zur Verwendung für die entgeltliche Personenbeförderung im Rahmen des Ausflugswagen, Stadtrundfahrten-, Mietwagen-, oder Gästewagengewerbes bestimmt |
-| 30 | zur Verwendung im Bereich des Straßendienstes gemäß § 27 Abs. 1 StVO 1960 bestimmt |
+| 30 | zur Verwendung im Bereich des Straßendienstes gemäß § 27 Abs. 1 StVO 1960 BGBl. Nr. 159/1960, zuletzt geändert mit BGBl. I Nr. 6/2017 (StVO 1960) bestimmt |
 | 31 | ausschließlich oder vorwiegend zur Verwendung für Arbeiten des Straßendienstes auf beleuchteten Straßen bestimmt |
 | 32 | zur Verwendung im Bereich der Kanalwartung und –revision gemäß § 27 Abs. 5 StVO 1960 bestimmt |
 | 33 | zur kommunalen Verwendung in einer Gebietskörperschaft oder in einem Gemeindeverband bestimmt |
 | 40 | zur Verwendung für den Pannenhilfsdienst bestimmt |
+| 41 | zur Begleitung von Sondertransporten durch gemäß § 97 Abs. 2 StVO 1960 beeidete Straßenaufsichtsorgane bestimmt |
 | 50 | zur Verwendung für Diplomaten bestimmt |
 | 51 | zur Verwendung für Konsuln bestimmt |
 | 60 | ausschließlich oder vorwiegend zur Verwendung für den öffentlichen Hilfsdienst bestimmt |
