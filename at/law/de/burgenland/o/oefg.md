@@ -22,12 +22,12 @@ language_status: "official"
 (3) Der Burgenländische Ökoenergiefonds wird auf unbestimmte Zeit errichtet.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40007860","since":"2007-06-26"} -->
+<!-- {"label":"§ 2","id":"LBG40018746","since":"2017-03-17","amended_by":"LGBl. Nr. 9/2017"} -->
 
 **§ 2**
 **Mittel und Leistungen des Burgenländischen Ökoenergiefonds**
 (1) Die Mittel des Burgenländischen Ökoenergiefonds werden aufgebracht aus:
-- 1. den Zuweisungen gemäß § 22b Abs. 6 Ökostromgesetz, BGBl. I Nr. 149/2002, zuletzt geändert durch das Gesetz BGBl. I Nr. 10/2007,
+- 1. den Zuweisungen gemäß § 43 Abs. 1 Ökostromgesetz 2012 - ÖSG 2012, BGBl. I Nr. 75/2011, in der Fassung des Gesetzes BGBl. I Nr. 11/2012,
 - 2. Zuwendungen des Landes und anderer öffentlich rechtlicher Körperschaften und
 - 3. freiwilligen Beiträgen, sonstigen Zuwendungen und sonstigen Einkünften.
 (2) Die Leistungen des Burgenländischen Ökoenergiefonds erfolgen nach Maßgabe der zur Verfügung stehenden Mittel. Auf die Gewährung einer Förderung besteht kein Rechtsanspruch.
@@ -53,16 +53,18 @@ language_status: "official"
 (3) Die Funktionsperiode beträgt fünf Jahre.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40007862","since":"2007-06-26"} -->
+<!-- {"label":"§ 4","id":"LBG40018747","since":"2017-03-17","amended_by":"LGBl. Nr. 9/2017"} -->
 
 **§ 4**
 **Vorstand des Burgenländischen Ökoenergiefonds**
 (1) Dem Vorstand gehören als Mitglieder mit beschließender Stimme an:
 - 1. die Landeshauptfrau oder der Landeshauptmann als Vorsitzende oder Vorsitzender,
-- 2. eine Vertreterin oder ein Vertreter der Burgenländischen Elektrizitätswirtschafts-Aktiengesellschaft (BEWAG),
+- 2. das für das Energiewesen zuständige Mitglied der Landesregierung,
 - 3. eine Vertreterin oder ein Vertreter der Wirtschaftskammer Burgenland,
 - 4. eine Vertreterin oder ein Vertreter der Kammer für Arbeiter und Angestellte für das Burgenland und
-- 5. eine Expertin oder ein Experte auf dem Gebiet Energie- und Umweltmanagement der Fachhochschulstudiengänge Burgenland – Standort Pinkafeld.
+- 5. eine Expertin oder ein Experte auf dem Gebiet Energie- und Umweltmanagement der Fachhochschule Burgenland GmbH,
+- 6. eine Expertin oder ein Experte für Technologiefragen, die oder der vom Land Burgenland namhaft gemacht wird und
+- 7. eine Vertreterin oder ein Vertreter der Energie Burgenland AG.
 (2) Die Mitglieder gemäß Abs. 1 sind bei der Behörde gemäß § 22 Burgenländisches Stiftungs- und Fondsgesetz, LGBl. Nr. 37/1995, namhaft zu machen.
 (3) Für jedes Mitglied gemäß Abs. 1 ist für den Verhinderungsfall ein Ersatzmitglied bei der Behörde gemäß § 22 Burgenländisches Stiftungs- und Fondsgesetz, LGBl. Nr. 37/1995, namhaft zu machen.
 (4) Dem Vorstand obliegen folgende Aufgaben:
@@ -73,11 +75,11 @@ language_status: "official"
 (7) Der Vorstand ist von der oder dem Vorsitzenden nach Bedarf zu Sitzungen einzuberufen. Die Sitzungen sind nicht öffentlich.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40007863","since":"2007-06-26"} -->
+<!-- {"label":"§ 5","id":"LBG40018748","since":"2017-03-17","amended_by":"LGBl. Nr. 9/2017"} -->
 
 **§ 5**
 **Administratorin oder Administrator des Burgenländischen Ökoenergiefonds**
-(1) Die Administratorin oder der Administrator des Burgenländischen Ökoenergiefonds ist die oder der Technologiebeauftragte des Landes Burgenland.
+(1) Die Administratorin oder der Administrator des Ökoenergiefonds ist eine Landesbedienstete oder ein Landesbediensteter jener Abteilung des Amtes der Landesregierung, welche für die Angelegenheiten der Wohnbauförderung zuständig ist und vom Land Burgenland namhaft gemacht wird.
 (2) Der Burgenländische Ökoenergiefonds wird von der Administratorin oder vom Administrator nach außen vertreten und führt die gesamten Geschäfte des Burgenländischen Ökoenergiefonds.
 
 ## § 6
@@ -104,3 +106,10 @@ Zur Kuratorin oder zum Kurator des Burgenländischen Ökoenergiefonds wird die L
 **§ 8**
 **Auflösung des Burgenländischen Ökoenergiefonds**
 Der Burgenländische Ökoenergiefonds ist aufzulösen, wenn einer der im § 20 Burgenländischen Stiftungs- und Fondsgesetz, LGBl. Nr. 37/1995, genannten Auflösungsgründe eintritt. Ein sonstiges, bei Auflösung des Burgenländischen Ökoenergiefonds noch vorhandenes, Fondsvermögen ist auf einen gemeinnützigen Rechtsträger zu übertragen, der ähnliche Zwecke wie dieser Fonds verfolgt.
+
+## § 9
+<!-- {"label":"§ 9","id":"LBG40018749","since":"2017-03-17","amended_by":"LGBl. Nr. 9/2017"} -->
+
+**§ 9**
+**Inkrafttreten**
+§ 2 Abs. 1 Z 1, § 4 Abs. 1 Z 2, 5 bis 7 und § 5 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 9/2017 treten mit dem der Kundmachung folgenden Tag in Kraft.
