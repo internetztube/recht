@@ -103,7 +103,7 @@ language_status: "official"
 § 12. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40161211","since":"2014-01-19","amended_by":"BGBl. II Nr. 27/2014"} -->
+<!-- {"label":"§ 13","id":"NOR40191662","since":"2017-03-18","amended_by":"BGBl. II Nr. 79/2017"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 13. (1) Diese Verordnung tritt mit Wirksamkeit vom 1. Jänner 2006 in Kraft.
@@ -112,6 +112,7 @@ language_status: "official"
 (4) § 7 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 59/2007 tritt mit der Verlautbarung im Bundesgesetzblatt in Kraft.
 (5) § 7 Abs. 1 Z 3 in der Fassung der Verordnung BGBl. II Nr. 170/2013 tritt mit 1. Juli 2013 in Kraft.
 (6) § 7 Abs. 1 Z 2 lit. a und Z 3 in der Fassung der Verordnung BGBl. II Nr. 27/2014 tritt mit 1. Jänner 2014 in Kraft.
+(7) § 3 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 79/2017 tritt mit der Verlautbarung im Bundesgesetzblatt in Kraft. Gleichzeitig tritt § 8 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40073918","since":"2006-01-01"} -->
