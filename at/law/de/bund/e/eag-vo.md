@@ -538,7 +538,7 @@ und
 § 26. Für Meldungen nach dieser Verordnung ist das in der ON-Regel 192150 „Datenstrukturen für den elektronischen Datenaustausch in der Abfallwirtschaft“, ausgegeben am 1. November 2007, definierte Datenmodell (die Datenstruktur, die Datentypdefinitionen und die Feldlängen) zu verwenden. Die daraus abgeleiteten XML-Datenformatstrukturen für einzelne Aufzeichnungsinhalte, Auszüge, Zusammenfassungen und Meldungen, einschließlich Buchungsarten und Prüfregeln, werden auf dem EDM-Portal, edm.gv.at, veröffentlicht. Für die Identifikation von Personen, Standorten, Anlagen und Anlagenteilen sind die im Register gemäß § 22 AWG 2002 enthaltenen Identifikationsnummern zu verwenden. Die auf dem EDM-Portal veröffentlichten Referenztabellen mit Identifikationsnummern und standardisierten Zuordnungen sind zu verwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40180450","since":"2016-03-26","amended_by":"BGBl. II Nr. 71/2016"} -->
+<!-- {"label":"§ 27","id":"NOR40191667","since":"2017-03-22","amended_by":"BGBl. II Nr. 81/2017"} -->
 
 **Umsetzung von Gemeinschaftsrecht**
 § 27. Mit dieser Verordnung werden
@@ -583,8 +583,11 @@ S. 65,
 - 39. die delegierte Richtlinie 2014/69/EU zur Änderung des Anhangs IV der Richtlinie 2011/65/EU hinsichtlich einer Ausnahme für Blei in dielektrischer Keramik in Kondensatoren für eine Nennspannung von weniger als 125 V AC oder 250 V DC für industrielle Überwachungs- und Kontrollinstrumente, ABl. Nr. L 148 vom 20. Mai 2014, S 72,
 - 40. die delegierte Richtlinie 2014/72/EU zur Änderung des Anhangs III der Richtlinie 2011/65/EU hinsichtlich einer Ausnahme für Blei in Loten und Anschlussbeschichtungen von elektrischen und elektronischen Bauteilen und Beschichtungen von Leiterplatten zur Verwendung in Zündungsmodulen und anderen elektrischen und elektronischen Motorsteuerungssystemen, ABl. Nr. L 148 vom 20. Mai 2014, S 78,
 - 41. die delegierte Richtlinie (EU) 2015/573 zur Änderung – zwecks Anpassung an den technischen Fortschritt – des Anhangs IV der Richtlinie 2011/65/EU hinsichtlich einer Ausnahme für Blei in Polyvinylchlorid-Sensoren in medizinischen In-vitro-Diagnostika, ABl. Nr. L 94 vom 10.04.2015 S 4,
-- 42. die delegierte Richtlinie (EU) 2015/574 zur Änderung – zwecks Anpassung an den technischen Fortschritt – des Anhangs IV der Richtlinie 2011/65/EU hinsichtlich einer Ausnahme für Quecksilber in intravaskulären Ultraschallbildgebungssystemen, ABl. Nr. L 94 vom 10.04.2015 S 6, und
+- 42. die delegierte Richtlinie (EU) 2015/574 zur Änderung – zwecks Anpassung an den technischen Fortschritt – des Anhangs IV der Richtlinie 2011/65/EU hinsichtlich einer Ausnahme für Quecksilber in intravaskulären Ultraschallbildgebungssystemen, ABl. Nr. L 94 vom 10.04.2015 S 6,
 - 43. die delegierte Richtlinie (EU) 2015/863 zur Änderung von Anhang II der Richtlinie 2011/65/EU hinsichtlich der Liste der Stoffe, die Beschränkungen unterliegen, ABl. Nr. L 137 vom 04.06.2015 S 10,
+- 44. die delegierte Richtlinie (EU) 2016/585 zur Änderung – zwecks Anpassung an den technischen Fortschritt – des Anhangs IV der Richtlinie 2011/65/EU bezüglich einer Ausnahmeregelung für Blei, Cadmium, sechswertiges Chrom und polybromierte Diphenylether (PBDE) in Ersatzteilen, die aus medizinischen Geräten oder Elektronenmikroskopen ausgebaut und für die Reparatur oder Wiederinstandsetzung von derartigen Geräten oder Mikroskopen verwendet werden, ABl. Nr. L 101 vom 16.04.2016 S 12,
+- 45. die delegierte Richtlinie (EU) 2016/1028 zur Änderung – zwecks Anpassung an den technischen Fortschritt – des Anhangs IV der Richtlinie 2011/65/EU hinsichtlich einer Ausnahme für Blei in Loten elektrischer Verbindungen mit Sensoren zur Temperaturmessung in bestimmten Geräten, ABl. Nr. L 168 vom 25.06.2016 S 13, und
+- 46. die delegierte Richtlinie (EU) 2016/1029 zur Änderung – zwecks Anpassung an den technischen Fortschritt – des Anhangs IV der Richtlinie 2011/65/EU hinsichtlich einer Ausnahme für Cadmium-Anoden in Hersch-Zellen für bestimmte Sauerstoffsensoren, die in industriellen Überwachungs- und Kontrollinstrumenten verwendet werden, ABl. Nr. L 168 vom 25.06.2016 S 15,
 umgesetzt.
 
 ## § 27a
@@ -595,7 +598,7 @@ umgesetzt.
 (2) Abweichend zu § 23 Abs. 4 und § 24 Abs. 1 entfallen die Meldepflichten betreffend Elektro- und Elektronikgeräte der Sammel- und Behandlungskategorie Photovoltaikmodule für die Kalenderjahre 2014 und 2015.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40180451","since":"2016-03-26","amended_by":"BGBl. II Nr. 71/2016"} -->
+<!-- {"label":"§ 28","id":"NOR40191668","since":"2017-03-22","amended_by":"BGBl. II Nr. 81/2017"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten**
 § 28. (1) Diese Verordnung tritt, sofern Abs. 2 nicht anderes bestimmt, mit dem der Kundmachung folgenden Tag in Kraft.
@@ -610,6 +613,8 @@ umgesetzt.
 (10) § 2 Abs. 2, § 3 Z 15 bis 25, § 4 Abs. 1 bis 2b, die §§ 4a und 4b samt Überschriften, § 27 Z 11 bis 13 und die Anhänge 2 bis 2b in der Fassung der Verordnung BGBl. II Nr. 397/2012 treten mit 1. Jänner 2013 in Kraft.
 (11) Das Inhaltsverzeichnis, § 1 Z 2, § 2 Abs. 1 und 2, § 3, § 5 Abs. 2, § 6 Abs. 6, § 7, § 7a, § 8 Abs. 1, § 9, § 10 Abs. 1 und 2, § 11, § 11a, § 12, § 14, § 15, § 16 Abs. 2a, 3, 3a und 5, § 17 Abs. 1, 2 und 3, § 18 Abs. 1 Z 1, § 19 Abs. 2 Z 2 lit. b und Z 2a, § 21 Abs. 1, 3 und 4, § 21a, § 21b, § 21c, § 22, § 23, § 24, § 25, § 27, § 27a, die Anhänge 1, 1a, 2, 3, Anhang 5 und Anhang 6, in der Fassung der Verordnung BGBl. II Nr. 193/2014 treten mit 1. Juli 2014 in Kraft.
 (12) § 3 Z 13, § 4 Abs. 1 und Abs. 1a bis 1d, § 4a Abs. 3, § 17 Abs. 3, § 20 Abs. 1, 2, 3 und 5, § 21 Abs. 1, § 27, Anhang 2a Z 41 und 42 sowie Anhang 5 Punkt 5. in der Fassung der Verordnung BGBl. II Nr. 71/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(13) § 27 sowie Anhang 2a Z 26 und 43 in der Fassung der Verordnung BGBl. II Nr. 81/2017 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(14) Anhang 2a Z 31a in der Fassung der Verordnung BGBl. II Nr. 81/2017 tritt mit 6. November 2017 in Kraft. Zugleich tritt Anhang 2a Z 31 in der zu diesem Zeitpunkt geltenden Fassung außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40164270","since":"2014-07-01","amended_by":"BGBl. II Nr. 193/2014"} -->
@@ -755,7 +760,7 @@ zB Mobiltelefone, GPS-Geräte, Taschenrechner, Router, PCs, Drucker, Telefone.
 | 41. | Blei in Loten und Anschlussbeschichtungen von elektrischen und elektronischen Bauteilen und Beschichtungen von Leiterplatten zur Verwendung in Zündungsmodulen und anderen elektrischen und elektronischen Motorsteuerungssystemen, die aus technischen Gründen direkt auf dem oder im Kurbelgehäuse oder Zylinder von handgeführten Verbrennungsmotoren (Klassen SH:1, SH:2, SH:3 der Richtlinie 97/68/EG des Europäischen Parlaments und des Rates) angebracht werden müssen | Läuft am 31. Dezember 2018 ab.“ |
 
 ## Anl. 2a
-<!-- {"label":"Anl. 2a","id":"NOR40180452","since":"2016-03-26","amended_by":"BGBl. II Nr. 71/2016"} -->
+<!-- {"label":"Anl. 2a","id":"NOR40191669","since":"2017-03-22","amended_by":"BGBl. II Nr. 81/2017"} -->
 
 **Anhang 2a**
 **Von der Beschränkung gemäß § 4 Abs. 1 ausgenommene Verwendungen in Bezug auf medizinische Geräte und Überwachungs- und Kontrollinstrumente**
@@ -791,12 +796,13 @@ zB Mobiltelefone, GPS-Geräte, Taschenrechner, Router, PCs, Drucker, Telefone.
 - 23. Blei als Legierungselement für ionisierender Strahlung ausgesetzte Lager und Verschleißflächen in medizinischen Geräten. Läuft am 30. Juni 2021 ab.
 - 24. Blei zur Herstellung vakuumdichter Verbindungen zwischen Aluminium und Stahl in Röntgenbildverstärkern. Läuft am 31. Dezember 2019 ab.
 - 25. Blei in Oberflächenbeschichtungen von Einsteckpressverbindern, die nicht magnetische Verbinder erfordern und dauerhaft bei einer Temparatur von unter 20°C unter normalen Betriebs- und Lagerbedingungen verwendet werden. Läuft am 30. Juni 2021 ab.
-- 26. Blei
-  - – in Loten auf Leiterplatten,
-  - – in der Beschichtung von Anschlüssen von elektrischen und elektronischen Komponenten und in Beschichtungen von Leiterplatten,
-  - – in Loten zur Verbindung von Drähten und Kabeln,
-  - – in Loten zur Verbindung von Wandlern und Sensoren,
-die dauerhaft bei einer Temparatur von unter 20°C unter normalen Betriebs- und Lagerbedingungen verwendet werden. Läuft am 30. Juni 2021 ab.
+- 26. Blei bei folgenden Verwendungen, die dauerhaft bei einer Temperatur von unter –20 °C unter normalen Betriebs- und Lagerbedingungen erfolgen:
+  - a) in Loten auf Leiterplatten,
+  - b) in der Beschichtung von Anschlüssen von elektrischen und elektronischen Komponenten und in Beschichtungen von Leiterplatten,
+  - c) in Loten zur Verbindung von Drähten und Kabeln,
+  - d) in Loten zur Verbindung von Wandlern und Sensoren.
+Blei in Loten elektrischer Verbindungen mit Sensoren zur Temperaturmessung in Geräten, die für den regelmäßigen Einsatz bei Temperaturen von unter –150 °C konzipiert sind.
+Diese Ausnahmen laufen am 30. Juni 2021 ab.
 - 27. Blei
   - – in Loten,
   - – in der Beschichtung von Anschlüssen von elektrischen und elektronischen Komponenten und von Leiterplatten,
@@ -839,6 +845,7 @@ Die Ausnahme läuft ab am
 - 40. Blei in dielektrischer Keramik in Kondensatoren für eine Nennspannung von weniger als 125 V AC oder 250 V DC für industrielle Überwachungs- und Kontrollinstrumente. Läuft am 31. Dezember 2020 ab. Verwendung nach diesem Zeitpunkt gestattet in Ersatzteilen für vor dem 1. Jänner 2021 in Verkehr gebrachte industrielle Überwachungs- und Kontrollinstrumente.
 - 41. Blei als thermischer Stabilisator in Polyvinylchlorid (PVC), das als Grundwerkstoff für amperometrische, potentiometrische und konduktometrische elektrochemische Sensoren dient, die in medizinischen In-vitro-Diagnostika für die Analyse von Blut, anderen Körperflüssigkeiten und Körpergasen verwendet werden. Die Ausnahme läuft am 31. Dezember 2018 ab.
 - 42. Quecksilber in Drehübertragern in intravaskulären Ultraschallbildgebungssystemen, die für Betriebsarten mit hoher Betriebsfrequenz ( 50 MHz) geeignet sind. Die Ausnahme läuft am 30. Juni 2019 ab.
+- 43. Cadmium-Anoden in Hersch-Zellen für Sauerstoffsensoren in industriellen Überwachungs- und Kontrollinstrumenten, wenn eine Empfindlichkeit von unter 10 ppm gegeben sein muss. Die Ausnahme läuft am 15. Juli 2023 ab.
 
 ## Anl. 2b
 <!-- {"label":"Anl. 2b","id":"NOR40143963","since":"2013-01-01","amended_by":"BGBl. II Nr. 397/2012"} -->
