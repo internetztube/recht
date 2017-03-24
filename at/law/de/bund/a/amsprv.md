@@ -238,3 +238,8 @@ und örtlich für ganz Wien zuständig.
 <!-- {"label":"§ 18","id":"NOR40188889","since":"2016-12-22","amended_by":"BGBl. II Nr. 412/2016"} -->
 
 § 18. § 3 Z 3 lit. c, l und r in der Fassung der Verordnung BGBl. II Nr. 412/2016 tritt mit 1. Jänner 2017 in Kraft.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40191710","since":"2017-03-24","amended_by":"BGBl. II Nr. 83/2017"} -->
+
+§ 19. § 4 Abs. 2 Z 10 in der Fassung der Verordnung BGBl. II Nr. 83/2017 tritt mit 24. April 2017 in Kraft.
