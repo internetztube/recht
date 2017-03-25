@@ -852,11 +852,17 @@ zu erfolgen.
 - 2. die Geflügelpest-Biosicherheitsverordnung 2006, BGBl. II Nr. 189/2006, idF BGBl. II Nr. 211/2006.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40190118","since":"2017-01-10","amended_by":"BGBl. II Nr. 10/2017"} -->
+<!-- {"label":"Anl. 1","id":"NOR40191742","since":"2017-03-25","amended_by":"BGBl. II Nr. 84/2017"} -->
 
 **Anlage 1**
+**(zu § 8)**
 **Gebiete mit erhöhtem Geflügelpest-Risiko**
-Das gesamte Bundesgebiet der Republik Österreich.
+**I. Gebiete mit erhöhtem Risiko auf Grund der hohen Geflügeldichte**
+(dzt. keine Gebiete)
+**II. Gebiete mit erhöhtem Risiko auf Grund ihrer Lage im Umkreis von Geflügelschlachthöfen**
+(dzt. keine Gebiete)
+**III. Gebiete mit erhöhtem Risiko auf Grund ihrer Lage an Gewässern**
+(dzt. keine Gebiete)
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40092023","since":"2007-11-10"} -->
