@@ -1021,7 +1021,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 § 78. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40190612","since":"2017-01-19","amended_by":"BGBl. I Nr. 31/2017"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40191794","since":"2017-03-30","amended_by":"BGBl. I Nr. 38/2017"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1181,6 +1181,9 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (155) Die §§ 21 Abs. 2b sowie 39b Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2017 treten mit 1. Jänner 2017 in Kraft.
 (156) § 21 Abs. 2a, § 26a Abs. 6, § 27 Abs. 2a und § 27a Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2017 treten mit 1. Juli 2017 in Kraft.
 (157) § 69 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2017 tritt mit 1. Jänner 2017 in Kraft.
+(158) § 39b Abs. 1 erster Satz und Abs. 2 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2017 tritt rückwirkend mit 1. Jänner 2017 in Kraft.
+(159) § 24 Abs. 2 und § 25 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2017 treten mit 1. Mai 2017 in Kraft und gelten, soweit Anträge auf Berichtigung oder Nachzahlung betroffen sind, für nach Ablauf des 30. April 2017 gestellte Anträge; auf vor dem 1. Mai 2017 gestellte Anträge sind § 24 Abs. 2 und § 25 Abs. 6 weiterhin in der Fassung vor dem Bundesgesetz BGBl. I Nr. 38/2017 anzuwenden.
+(160) § 47 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2017 tritt mit 1. Mai 2017 in Kraft und gilt für Ansprüche, die nach Ablauf des 30. April 2017 mit Bescheid oder Mitteilung erledigt werden; auf vor dem 1. Mai 2017 mit Bescheid oder Mitteilung erledigte Ansprüche ist § 47 Abs. 1 weiterhin in der Fassung vor dem Bundesgesetz BGBl. I Nr. 38/2017 anzuwenden.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40150342","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
