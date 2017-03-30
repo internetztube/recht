@@ -1145,7 +1145,7 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 (2) Die Rechtsunwirksamkeit einer entgegen Abs. 1 getroffenen Vereinbarung ist innerhalb einer Woche nach Ablauf der Frist gemäß Abs. 1 schriftlich geltend zu machen. Eine gerichtliche Geltendmachung hat innerhalb von drei Monaten nach Ablauf der Frist gemäß Abs. 1 zu erfolgen.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40123097","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
+<!-- {"label":"§ 105","id":"NOR40191763","since":"2017-03-30","amended_by":"BGBl. I Nr. 37/2017"} -->
 
 **Anfechtung von Kündigungen**
 § 105. (1) Der Betriebsinhaber hat vor jeder Kündigung eines Arbeitnehmers den Betriebsrat zu verständigen, der innerhalb einer Woche hierzu Stellung nehmen kann.
@@ -1168,7 +1168,7 @@ erfolgt ist oder
   - b) durch betriebliche Erfordernisse, die einer Weiterbeschäftigung des Arbeitnehmers entgegenstehen,
 begründet ist.
 (3a) Umstände gemäß Abs. 3 Z 2 lit. a, die ihre Ursache in einer langjährigen Beschäftigung als Nachtschwerarbeiter (Art. VII NSchG) haben, dürfen zur Rechtfertigung der Kündigung nicht herangezogen werden, wenn der Arbeitnehmer ohne erheblichen Schaden für den Betrieb weiter beschäftigt werden kann.
-(3b) Umstände gemäß Abs. 3 Z 2 lit. a, die ihre Ursache in einem höheren Lebensalter eines Arbeitnehmers haben, der im Betrieb oder Unternehmen, dem der Betrieb angehört, langjährig beschäftigt ist, dürfen zur Rechtfertigung der Kündigung des älteren Arbeitnehmers nur dann herangezogen werden, wenn durch die Weiterbeschäftigung betriebliche Interessen erheblich nachteilig berührt werden. Bei älteren Arbeitnehmern sind sowohl bei der Prüfung, ob eine Kündigung sozial ungerechtfertigt ist, als auch beim Vergleich sozialer Gesichtspunkte der Umstand einer vieljährigen ununterbrochenen Beschäftigungszeit im Betrieb oder Unternehmen, dem der Betrieb angehört, sowie die wegen des höheren Lebensalters zu erwartenden Schwierigkeiten bei der Wiedereingliederung in den Arbeitsprozess besonders zu berücksichtigen. Dies gilt für Arbeitnehmer, die im Zeitpunkt ihrer Einstellung das 50. Lebensjahr vollendet haben, erst ab Vollendung des zweiten Beschäftigungsjahres im Betrieb oder Unternehmen, dem der Betrieb angehört.
+(3b) Umstände gemäß Abs. 3 Z 2 lit. a, die ihre Ursache in einem höheren Lebensalter eines Arbeitnehmers haben, der im Betrieb oder Unternehmen, dem der Betrieb angehört, langjährig beschäftigt ist, dürfen zur Rechtfertigung der Kündigung des älteren Arbeitnehmers nur dann herangezogen werden, wenn durch die Weiterbeschäftigung betriebliche Interessen erheblich nachteilig berührt werden. Bei älteren Arbeitnehmern sind sowohl bei der Prüfung, ob eine Kündigung sozial ungerechtfertigt ist, als auch beim Vergleich sozialer Gesichtspunkte der Umstand einer vieljährigen ununterbrochenen Beschäftigungszeit im Betrieb oder Unternehmen, dem der Betrieb angehört, sowie die wegen des höheren Lebensalters zu erwartenden Schwierigkeiten bei der Wiedereingliederung in den Arbeitsprozess besonders zu berücksichtigen. Dies gilt nicht für Arbeitnehmer, die zum Zeitpunkt ihrer Einstellung das 50. Lebensjahr vollendet haben.
 (3c) Hat der Betriebsrat gegen eine Kündigung gemäß Abs. 3 Z 2 lit. b ausdrücklich Widerspruch erhoben, so ist die Kündigung des Arbeitnehmers sozial ungerechtfertigt, wenn ein Vergleich sozialer Gesichtspunkte für den Gekündigten eine größere soziale Härte als für andere Arbeitnehmer des gleichen Betriebes und derselben Tätigkeitssparte, deren Arbeit der Gekündigte zu leisten fähig und willens ist, ergibt.
 (4) Der Betriebsinhaber hat den Betriebsrat vom Ausspruch der Kündigung zu verständigen. Der Betriebsrat kann auf Verlangen des gekündigten Arbeitnehmers binnen einer Woche nach Verständigung vom Ausspruch der Kündigung diese beim Gericht anfechten, wenn er der Kündigungsabsicht ausdrücklich widersprochen hat. Kommt der Betriebsrat dem Verlangen des Arbeitnehmers nicht nach, so kann dieser innerhalb von zwei Wochen nach Ablauf der für den Betriebsrat geltenden Frist die Kündigung selbst beim Gericht anfechten. Hat der Betriebsrat innerhalb der Frist des Abs. 1 keine Stellungnahme abgegeben, so kann der Arbeitnehmer innerhalb von zwei Wochen nach Zugang der Kündigung diese beim Gericht selbst anfechten; in diesem Fall ist ein Vergleich sozialer Gesichtspunkte im Sinne des Abs. 3c nicht vorzunehmen. Nimmt der Betriebsrat die Anfechtungsklage ohne Zustimmung des gekündigten Arbeitnehmers zurück, so tritt die Wirkung der Klagsrücknahme erst ein, wenn der vom Gericht hiervon verständigte Arbeitnehmer nicht innerhalb von 14 Tagen ab Verständigung in den Rechtsstreit eintritt. Hat der Betriebsrat der beabsichtigten Kündigung innerhalb der in Abs. 1 genannten Frist ausdrücklich zugestimmt, so kann der Arbeitnehmer innerhalb von zwei Wochen nach Zugang der Kündigung diese beim Gericht anfechten, soweit Abs. 6 nicht anderes bestimmt.
 (4a) Bringt der Arbeitnehmer die Anfechtungsklage innerhalb offener Frist bei einem örtlich unzuständigen Gericht ein, so gilt die Klage damit als rechtzeitig eingebracht.
@@ -2834,7 +2834,7 @@ zu erfolgen hat.
 § 263. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR40188847","since":"2017-01-18","amended_by":"BGBl. I Nr. 12/2017"} -->
+<!-- {"label":"§ 264","id":"NOR40191764","since":"2017-03-30","amended_by":"BGBl. I Nr. 37/2017"} -->
 
 **IX. Teil**
 **Wirksamkeitsbeginn und Vollziehung**
@@ -2881,6 +2881,7 @@ zu erfolgen hat.
 (28) § 114 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2013 tritt mit 1. Juli 2013 in Kraft.
 (29) §§ 144 Abs. 2a, 146 Abs. 2 und 158 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 treten mit 1. Jänner 2014 in Kraft.
 (30) Die §§ 61 Abs. 1 erster Satz und Abs. 2a, 75 Abs. 2, 82 Abs. 1 erster Satz, 88 Abs. 2, 88b Abs. 5 erster Satz, 118 Abs. 1, 196 Abs. 1 erster Satz, 201 Abs. 1, 237 Abs. 1 erster Satz und 243 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2017 treten mit 1. Jänner 2017 in Kraft und gelten für Organe der Arbeitnehmerschaft, deren Konstituierung nach dem 31. Dezember 2016 erfolgt.
+(31) § 105 Abs. 3b letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2017 gilt für Arbeitnehmer, die nach dem 30. Juni 2017 eingestellt werden.
 _________________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen
 
