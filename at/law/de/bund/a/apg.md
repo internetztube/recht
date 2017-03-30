@@ -366,6 +366,12 @@ die §§ 25 Abs. 7 GSVG und 23 Abs. 12 BSVG sind in diesen Fällen nicht anzuwen
 § 30. (1) Die §§ 4 Abs. 1 sowie 14 Abs. 2a, 2b, 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2017 treten mit 1. Jänner 2017 in Kraft.
 (2) § 14 Abs. 2a, 2b, 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2017 ist auch auf die Übertragung von Teilgutschriften für Kalenderjahre vor dem 1. Jänner 2017 anzuwenden.
 
+## § 31
+<!-- {"label":"§ 31","id":"NOR40191788","since":"2017-03-30","amended_by":"BGBl. I Nr. 38/2017"} -->
+
+**Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 38/2017 (15. Novelle)**
+§ 31. § 14 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2017 tritt rückwirkend mit 1. Jänner 2017 in Kraft.
+
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40110395","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
