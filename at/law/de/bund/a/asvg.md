@@ -11267,6 +11267,12 @@ Nach Vorliegen der Information nach Z 2 hat der Bundesminister für Arbeit, Sozi
 **Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 30/2017**
 § 703. Die §§ 8 Abs. 1 Z 2 lit. c, 10 Abs. 6b Z 3, 36 Abs. 1 Z 13b, 40 Abs. 1 Z 1, 44 Abs. 1 Z 14a, 99 Abs. 1b, 116 Abs. 1 Z 2a, 117 Z 3a, 120 Z 2a, 122 Abs. 2 Z 1 lit. b, 125 Abs. 1a, 138 Abs. 2 lit. i und j, 143a Abs. 2, der 3b. Unterabschnitt samt Überschriften und § 178 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2017 treten mit 1. Juli 2017 in Kraft.
 
+## § 704
+<!-- {"label":"§ 704","id":"NOR40191782","since":"2017-03-30","amended_by":"BGBl. I Nr. 38/2017"} -->
+
+**Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 38/2017**
+§ 704. Die §§ 31 Abs. 5 Z 20, 100 Abs. 3, 222 Abs. 1 Z 2 lit. c und d sowie Abs. 2 Z 2 lit. c und d, 253e Abs. 1 und 7, 270a, 276e, 300 Abs. 1 und 3, 302 Abs. 1 Z 1b, 303, 307a Abs. 2 und 5, 354 Z 5 und 6, 366 Abs. 4 und 368a sowie die Überschriften zu den §§ 253e, 270a und 276e in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2017 treten rückwirkend mit 1. Jänner 2017 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
