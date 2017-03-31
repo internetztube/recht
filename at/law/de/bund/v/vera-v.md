@@ -13,7 +13,7 @@ language_status: "official"
 # Vermögens-, Erfolgs- und Risikoausweis-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40188362","since":"2016-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40188517","since":"2017-03-31","amended_by":"BGBl. II Nr. 372/2016"} -->
 
 **Vermögensausweis**
 § 1. (1) Kreditinstitute haben den Vermögensausweis gemäß § 74 Abs. 1 BWG entsprechend folgender Anlagen zu gliedern:
@@ -178,15 +178,6 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 **unkonsolidiert**
 **gemäß § 1 Abs. 1 VERA-V**
 (Anm.: Anlage A1a als PDF dokumentiert)
-
-## Anl. 1/1b
-<!-- {"label":"Anl. 1/1b","id":"NOR40116839","since":"2010-03-19"} -->
-
-**Anlage A1b**
-**Vermögensausweis Beteiligungen**
-**Unkonsolidiert**
-**gemäß § 1 Abs. 1 VERA-V**
-(Anm.: Anlage A1b als PDF dokumentiert)
 
 ## Anl. 1/1c
 <!-- {"label":"Anl. 1/1c","id":"NOR40188373","since":"2016-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
