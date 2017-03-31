@@ -364,6 +364,14 @@ Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerke
 - 1. Für bereits im Grenzkataster enthaltene Grundstücke haben die Grenzverhandlungen gemäß §§ 24 bis 26 und die Vermessung gemäß § 27 zu entfallen; anstelle der Niederschriften und der Vermessungen treten die Angaben des Grenzkatasters.
 - 2. Für Grenzen zwischen den in der Z. 1 angeführten und den anderen Grundstücken haben die Festlegungen (§ 25 Abs. 1) zu entfallen; an ihre Stelle treten die Angaben des Grenzkatasters.
 
+## § 32a
+<!-- {"label":"§ 32a","id":"NOR40181971","since":"2017-03-31","amended_by":"BGBl. I Nr. 51/2016"} -->
+
+§ 32a. (1) Ergibt sich im Zuge einer Vermessung, dass Grundstücke durch andauernde und großräumige Bodenbewegungen in ihrer Lage verändert sind, so ist dieser Umstand bei den betroffenen Grundstücken anzumerken.
+(2) Bei Grundstücken, die im Grenzkataster eingetragen sind, ist die Umwandlung mit Bescheid aufzuheben. Bei Grundstücken, die nicht im Grenzkataster eingetragen sind, bewirkt die Anmerkung, dass eine Umwandlung nicht mehr möglich ist.
+(3) Nähere Vorschriften, unter welchen Bedingungen Grenzen von Grundstücken durch Bodenbewegungen als verändert anzusehen sind, erlässt nach dem jeweiligen Stand der Wissenschaft und Technik vermessungstechnischer und geologischer Methoden der Bundesminister für Wissenschaft, Forschung und Wirtschaft mit Verordnung.
+(4) Sind die Bodenbewegungen zum Stillstand gekommen, ist bei den betroffenen Grundstücken die Anmerkung gemäß Abs. 1 zu löschen und diese Grundstücke sind wieder in das Verfahren zur Neuanlegung des Grenzkatasters einzubeziehen.
+
 ## § 32b
 <!-- {"label":"§ 32b","id":"NOR40181972","since":"2016-11-01","amended_by":"BGBl. I Nr. 51/2016"} -->
 
@@ -396,14 +404,14 @@ Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerke
 - 2. wenn sowohl im Grenzkataster als auch im Grundsteuerkataster enthaltene Grundstücke betroffen werden, überdies eine Grenzverhandlung gemäß §§ 24 bis 26 insoweit, als dies zur Festlegung der über den bisherigen Umfang hinausgehenden Grenzen der im Grenzkataster enthaltenen Grundstücke erforderlich ist.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40181982","since":"2016-11-01","amended_by":"BGBl. I Nr. 51/2016"} -->
+<!-- {"label":"§ 36","id":"NOR40182001","since":"2017-03-31","amended_by":"BGBl. I Nr. 51/2016"} -->
 
 § 36. (1) Die Vermessungen sind unter Anschluss an das Festpunktfeld derart vorzunehmen, dass die Lage der Grenzpunkte durch Zahlenangaben gesichert und der Grenzverlauf in der Katastralmappe darstellbar ist.
 (2) Für die Vermessungen in den übrigen Katastralgemeinden ist der Abs. 1 mit der Maßgabe anzuwenden, daß anstelle des Anschlusses an das Festpunktfeld seit ihrer letzten Vermessung unverändert gebliebene Punkte in die Vermessung einzubeziehen sind.
 (3) Die näheren Vorschriften über die Vermessungen gemäß Abs. 1 und 2 sowie über die Fehlergrenzen erläßt nach dem jeweiligen Stand der Wissenschaft und der Technik sowie den Erfordernissen der Wirtschaftlichkeit im Hinblick auf Bodenwert und technische Gegebenheiten der Bundesminister für Wissenschaft, Forschung und Wirtschaft durch Verordnung.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40181983","since":"2016-11-01","amended_by":"BGBl. I Nr. 51/2016"} -->
+<!-- {"label":"§ 37","id":"NOR40182002","since":"2017-03-31","amended_by":"BGBl. I Nr. 51/2016"} -->
 
 § 37. (1) Pläne im Sinne des § 35 haben zu enthalten
 - 1. das Datum der Vermessung und der Planausfertigung,
