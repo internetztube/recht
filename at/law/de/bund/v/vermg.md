@@ -407,7 +407,7 @@ Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerke
 <!-- {"label":"§ 36","id":"NOR40182001","since":"2017-03-31","amended_by":"BGBl. I Nr. 51/2016"} -->
 
 § 36. (1) Die Vermessungen sind unter Anschluss an das Festpunktfeld derart vorzunehmen, dass die Lage der Grenzpunkte durch Zahlenangaben gesichert und der Grenzverlauf in der Katastralmappe darstellbar ist.
-(2) Für die Vermessungen in den übrigen Katastralgemeinden ist der Abs. 1 mit der Maßgabe anzuwenden, daß anstelle des Anschlusses an das Festpunktfeld seit ihrer letzten Vermessung unverändert gebliebene Punkte in die Vermessung einzubeziehen sind.
+(2) Für die Vermessungen in Gebieten gemäß § 32a ist der Abs. 1 mit der Maßgabe anzuwenden, dass zusätzlich zum Anschluss an das Festpunktfeld Grenzpunkte oder sonstige Punkte in die Vermessung einzubeziehen sind, deren Kennzeichnung seit ihrer letzten Vermessung unverändert geblieben sind.
 (3) Die näheren Vorschriften über die Vermessungen gemäß Abs. 1 und 2 sowie über die Fehlergrenzen erläßt nach dem jeweiligen Stand der Wissenschaft und der Technik sowie den Erfordernissen der Wirtschaftlichkeit im Hinblick auf Bodenwert und technische Gegebenheiten der Bundesminister für Wissenschaft, Forschung und Wirtschaft durch Verordnung.
 
 ## § 37
@@ -418,7 +418,7 @@ Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerke
 - 2. sofern die Vermessung länger als zwei Jahre zurückliegt, eine Erklärung, dass der dargestellte Grenzverlauf mit dem Naturstand übereinstimmt, wobei die Erklärung auch auf einer Beilage zum Plan erfolgen kann,
 - 3. Angaben über die Art der Kennzeichnung der Grenzen,
 - 4. im Falle von Veränderungen eine Gegenüberstellung des Katasterstandes unter Berücksichtigung der angemerkten Geschäftsfälle und des Standes nach der Vermessung, wobei die vom Vermessungsamt vorläufig festgesetzten Grundstücksnummern anzugeben sind,
-- 5. die vermessungstechnischen Angaben zur Lagebestimmung der von der Vermessung betroffenen Grenzen und
+- 5. die vermessungstechnischen Angaben zur Lagebestimmung der von der Vermessung betroffenen Grenzen sowie in Fällen des § 36 Abs. 2 überdies die Situation in der Natur und
 - 6. die rechtlich erforderliche elektronische Signatur des Vermessungsbefugten.
 (2) Enthält ein Plan nur Grundstücke, die durch eine neue Flureinteilung bei einem Verfahren der Agrarbehörden in den Angelegenheiten der Bodenreform in der Natur nicht mehr bestehen, sind die die Vermessung und die Kennzeichnung der Grenzen betreffenden Angaben nicht erforderlich.
 (3) Die näheren Vorschriften über die gemäß Abs. 1 Z 3 bis 6 erforderlichen Angaben, die zulässigen Formate und technischen Anforderungen für die Einbringung von Plänen sowie die Inhalte des Protokolls über die Grenzfestlegung gemäß § 43 Abs. 6 erlässt nach dem jeweiligen Stand der Wissenschaft und der Technik sowie den Erfordernissen der Wirtschaftlichkeit im Hinblick auf Bodenwert und technische Gegebenheiten der Bundesminister für Wissenschaft, Forschung und Wirtschaft durch Verordnung.
