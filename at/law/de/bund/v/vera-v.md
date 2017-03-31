@@ -18,7 +18,7 @@ language_status: "official"
 **Vermögensausweis**
 § 1. (1) Kreditinstitute haben den Vermögensausweis gemäß § 74 Abs. 1 BWG entsprechend folgender Anlagen zu gliedern:
 - 1. Anlage A1a;
-- 2. Anlage A1b;
+(Anm.: Z 2 gemäß § 17 Abs. 14 außer Kraft getreten)
 - 3. Anlage A1c;
 - 4. Anlage A1d, sofern es sich um ein Kreditinstitut gemäß Art. 4 Abs. 1 Nr. 1 der Verordnung (EU) Nr. 575/2013 handelt.
 (2) Kreditinstitute, die über Zweigstellen in Mitgliedstaaten (§ 10 Abs. 1 BWG) oder über Zweigstellen in Drittländern tätig werden, haben die Meldung gemäß der Anlage A1c zusätzlich bezogen auf jeden Mitgliedstaat und jedes Drittland, in dem das Kreditinstitut über eine Zweigstelle tätig wird und diesbezüglich einer österreichischen Sicherungseinrichtung unterliegt, zu erstatten.
