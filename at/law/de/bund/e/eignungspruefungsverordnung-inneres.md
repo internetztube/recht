@@ -141,13 +141,13 @@ language_status: "official"
 (6) Leistet ein Aufnahmewerber oder eine Aufnahmewerberin nach wiederholter Aufforderung den Anweisungen der Testleiter nicht Folge (z. B. durch Vor- bzw. Nacharbeiten außerhalb der erlaubten Bearbeitungszeit) und erscheint das Verhalten geeignet, das Testergebnis zu beeinflussen, so rechtfertigt dies die Feststellung, dass die Mindestpunktezahl nicht erreicht wurde. Bei Bewerbern oder Bewerberinnen für Sonderverwendungen kann ein solches Verhalten den Ausschluss vom weiteren Auswahlverfahren rechtfertigen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40144014","since":"2013-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40191887","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Dokumentation durch den Psychologischen Dienst**
 § 12. (1) Soweit dies nicht bereits durch die computerunterstützte Durchführung des Testverfahrens (§ 9) gewährleistet ist, hat der Psychologische Dienst für die Durchführung und Auswertung der psychologisch-diagnostischen Tests folgende Unterlagen zu dokumentieren:
 - 1. die gesamten Testunterlagen (Antwortblätter) in einer durch eine Kennzahl gemäß § 5 Abs. 2 personalisierten Form,
 - 2. eine Gesamtliste der Kennzahlen (§ 5 Abs. 2) zur Eintragung der Testergebnisse,
-- 3. eine alphabetisch geordnete Liste der Aufnahmewerbenden oder Bewerber und Bewerberinnen für Sonderverwendungen unter Anführung des Familien- oder Nachnamens, des Vornamens und des Geburtsdatums zum Zweck des Teilnehmernachweises,
+- 3. eine alphabetisch geordnete Liste der Aufnahmewerbenden oder Bewerber und Bewerberinnen für Sonderverwendungen unter Anführung des Familiennamens, des Vornamens und des Geburtsdatums zum Zweck des Teilnehmernachweises,
 - 4. der Testleiterfragebogen gemäß § 11 Abs. 4,
 - 5. bei mündlichen Aufnahmegesprächen (Exploration) die den jeweiligen Kennzahlen zugeordneten Explorationsergebnisse.
 (2) Das Ergebnis der psychologisch-diagnostischen Eignungsuntersuchung ist ebenfalls in Form eines Punktewertes – gewichtet nach den spezifischen Anforderungen der angestrebten Verwendung – zu dokumentieren und an die gemäß § 4 zur Eignungsfeststellung berufene Stelle zu übermitteln.
@@ -181,12 +181,12 @@ language_status: "official"
 - 2. „Das Ergebnis weist in folgenden Bereichen (Skalen) im Sinne des § 14 Abs. 2 der Verordnung der Bundesministerin für Inneres über die Durchführung von Prüfungen zur Feststellung der geistigen und körperlichen Eignung von Aufnahmewerbern in den Exekutivdienst und von Bewerbern für bestimmte Verwendungen eine Überschreitung des Normwerts auf: [betroffene Skalen sind einzusetzen!].“
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40144017","since":"2013-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40191888","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Dokumentation der ärztlichen Untersuchung**
 § 15. (1) Die Polizeiärzte haben über die ärztliche Untersuchung schriftliche Aufzeichnungen zu führen. Diese haben zu enthalten:
 - 1. die einer Kennzahl gemäß § 5 Abs. 2 zugeordnete Dokumentation der erhobenen medizinischen Vorgeschichte sowie der klinisch-ärztlichen Untersuchung,
-- 2. eine alphabetisch geordnete Liste der Aufnahmewerbenden unter Anführung des Familien- oder Nachnamens, des Vornamens und des Geburtsdatums zum Zweck des Untersuchungsnachweises und
+- 2. eine alphabetisch geordnete Liste der Aufnahmewerbenden unter Anführung des Familiennamens, des Vornamens und des Geburtsdatums zum Zweck des Untersuchungsnachweises und
 - 3. die einer Kennzahl gemäß § 5 Abs. 2 zugeordneten Feststellung im Sinne des § 14 Abs. 5.
 (2) Das Ergebnis der ärztlichen Eignungsuntersuchung ist in Form einer zusammenfassenden Beurteilung des körperlichen und geistigen Eignungszustands zu dokumentieren und an die gemäß § 4 zur Eignungsfeststellung berufene Stelle zu übermitteln.
 (3) Die Aufzeichnungen sind für vier Jahre unter Verschluss aufzubewahren und anschließend zu vernichten.
@@ -224,10 +224,11 @@ Bei der Überprüfung des konditionellen Zustands von Bewerbern und Bewerberinne
 (2) Aufnahmewerbende haben darüber hinaus keinen Anspruch auf Abgeltung aufgelaufener Reise- und Aufenthaltskosten, die aus Anlaß des Aufnahmeverfahrens entstanden sind.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40144021","since":"2013-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40191889","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Inkrafttreten**
-§ 19. Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
+§ 19. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
+(2) § 12 Abs. 1 Z 3 und § 15 Abs. 1 Z 2 in der Fassung der Verordnung BGBl. II Nr. 87/2017 treten mit 1. April 2017 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40144022","since":"2013-01-01"} -->
