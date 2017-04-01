@@ -67,7 +67,7 @@ verfügen.
 (6) Die Schulungseinrichtung hat zu gewährleisten, dass der Lehrgang bei normalem Ausbildungsgang innerhalb von einem Monat abgeschlossen werden kann.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40114815","since":"2010-01-04"} -->
+<!-- {"label":"§ 3","id":"NOR40192041","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Prüfungen**
 § 3. (1) Zur Erlangung eines Nachweises der Sachkunde oder Fachkenntnis im Sinne des § 17 Abs. 1 oder 2 PyroTG 2010 durch Lehrgangsteilnehmer muss die Ausbildungseinrichtung Prüfungen durchführen, die alle zum jeweiligen Lehrgang in Anlage I angeführten Unterrichtsgebiete umfassen. Zu den Prüfungen dürfen nur Personen zugelassen werden, die einen von der Ausbildungseinrichtung gemäß dieser Verordnung durchgeführten Pyrotechnik-Lehrgang absolviert haben. Die Ausbildungseinrichtung hat für jeden Lehrgangstyp im Sinne der Anlage I einen Prüfungskatalog zu erstellen, der zumindest 120 in Betracht kommende theoretische Prüfungsfragen über den vorgetragenen Lehrinhalt enthält.
@@ -78,7 +78,7 @@ verfügen.
 - 1. Art des Lehrganges unter Angabe der ausbildungsgegenständlichen Kategorie gemäß § 17 Abs. 1 oder 2 PyroTG 2010,
 - 2. Namen der Mitglieder der Prüfungskommission und der prüfenden Personen des Lehrpersonals,
 - 3. Datum und Ort der Prüfung,
-- 4. Vor- und Familien- oder Nachname sowie Geburtsdatum der geprüften Person und
+- 4. Vor- und Familienname sowie Geburtsdatum der geprüften Person und
 - 5. Ergebnisse des theoretischen und des praktischen Prüfungsteils sowie das Prüfungsendergebnis.
 (6) Das Prüfungsprotokoll ist von den Mitgliedern der Prüfungskommission und den prüfenden Personen des Lehrpersonals zu unterfertigen und von der Ausbildungseinrichtung mindestens 40 Jahre aufzubewahren oder automationsunterstützt zu speichern. Schriftliche Prüfungsunterlagen sind mindestens 5 Jahre aufzubewahren.
 
@@ -171,11 +171,12 @@ Der Nachweis der Mitwirkung nach Z 2 oder 3 ist in Form einer schriftlichen Best
 § 12. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40142164","since":"2012-08-31","amended_by":"BGBl. II Nr. 287/2012"} -->
+<!-- {"label":"§ 13","id":"NOR40192042","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Inkrafttreten**
 § 13. (1) Diese Verordnung tritt am 4. Jänner 2010 in Kraft.
 (2) Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 287/2012 tritt mit 1. September 2012 in Kraft.
+(3) § 3 Abs. 5 Z 4 sowie Anlage II in der Fassung der Verordnung BGBl. II Nr. 87/2017 treten mit 1. April 2017 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40114826","since":"2010-01-04"} -->
@@ -214,11 +215,12 @@ Der Nachweis der Mitwirkung nach Z 2 oder 3 ist in Form einer schriftlichen Best
 | Gesamt-Unterrichtseinheiten | 36 UE |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40142165","since":"2012-09-01","amended_by":"BGBl. II Nr. 287/2012"} -->
+<!-- {"label":"Anl. 2","id":"NOR40192043","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Anlage II**
 (Anm.: Anlage II ist als PDF dokumentiert.
-Die Novellierungsanweisung in Artikel 5 Z 1 der Novelle BGBl. II Nr. 287/2012 konnte nicht eingearbeitet werden und lautet: „1. In der Anlage 2 wird jeweils das Wort „Bundespolizeidirektion“ durch das Wort „Landespolizeidirektion“ ersetzt.“.)
+1. Die Novellierungsanweisung in Artikel 5 Z 1 der Novelle BGBl. II Nr. 287/2012 konnte nicht eingearbeitet werden und lautet: „1. In der Anlage 2 wird jeweils das Wort „Bundespolizeidirektion“ durch das Wort „Landespolizeidirektion“ ersetzt.“.
+2. Die Novellierungsanweisungen in Artikel 4 Z 1 und 3 der Novelle BGBl. II Nr. 87/2017 konnten nicht eingearbeitet werden und lauten: „1. In § 3 Abs. 5 Z 4 sowie Anlage II wird die Wortfolge „Familien- oder Nachname“ durch das Wort „Familienname“ ersetzt. 3. In Anlage II wird die Wendung „Familienname/Nachname“ durch das Wort „Familienname“ ersetzt.)
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40114828","since":"2010-01-04"} -->
