@@ -66,13 +66,13 @@ umgesetzt.
 (4) Die Gesundheit Österreich GmbH kann für die Führung des Gesundheitsberuferegisters und den damit verbundenen Aufwendungen von den Registrierungsbehörden einen Ersatz der Kosten verlangen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40186848","since":"2017-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40191086","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Inhalt des Gesundheitsberuferegisters**
 § 6. (1) Das Gesundheitsberuferegister ist nach den erfassten Gesundheitsberufen zu gliedern.
 (2) Das Gesundheitsberuferegister hat folgende Daten der Berufsangehörigen zu enthalten:
 - 1. Eintragungsnummer und Datum der Erstregistrierung;
-- 2. Vor- und Familien- bzw. Nachnamen, gegebenenfalls Geburtsname;
+- 2. Vor- und Familiennamen, gegebenenfalls Geburtsname;
 - 3. akademische Grade;
 - 4. Geschlecht;
 - 5. Geburtsdatum;
