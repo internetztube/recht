@@ -54,14 +54,14 @@ language_status: "official"
 (3) Ändert sich der Personenstand eines dem Personenkreis des § 35 Abs. 2 PStG 2013 angehörenden Kindes, dessen Geburt nicht bei einer inländischen Personenstandsbehörde beurkundet wurde, hat die verfahrensführende Personenstandsbehörde aufgrund vorzulegender Personenstandsurkunden und allenfalls nach Erhebungen im ZMR und im ZSR eine Eintragung nach § 36 Abs. 3 PStG 2013 vorzunehmen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40157686","since":"2013-11-01"} -->
+<!-- {"label":"§ 5","id":"NOR40191894","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **3. Abschnitt**
 **Eheschließung und eingetragene Partnerschaft**
 **Verfahren und Nacherfassung bei Eheschließung und Begründung einer eingetragenen Partnerschaft**
 § 5. (1) Die Personenstandsbehörde, bei der ein Antrag auf Eheschließung, auf Ausstellung eines Ehefähigkeitszeugnisses, auf Begründung einer eingetragenen Partnerschaft oder auf Ausstellung eines Zeugnisses über die Fähigkeit, eine eingetragene Partnerschaft begründen zu können, eingebracht wurde, hat die Niederschrift gemäß §§ 14 oder 21 PStG 2013 aufgrund von Erhebungen im ZPR, ZMR und ZSR und den ihr vorliegenden Urkunden zu errichten. Sofern das Geburtenbuch der Verlobten oder Partnerschaftswerber nicht im ZPR erfasst ist, hat sie jene Behörden, bei denen die Geburtenbücher der Verlobten oder der Partnerschaftswerber aufliegen, im Wege des ZPR über die Antragseinbringung zu verständigen. Diese haben sobald als möglich, spätestens jedoch innerhalb einer im Hinblick auf den Abschluss des Verfahrens angemessenen Frist, die für die Erledigung des Personenstandsfalles notwendigen Daten zu den Verlobten oder zu den Partnerschaftswerbern aus dem Geburtenbuch nachzuerfassen.
 (2) Bei Bestehen von Vorehen oder früheren eingetragenen Partnerschaften hat die Personenstandsbehörde, bei der das Geburtenbuch aufliegt, jene Behörde zu verständigen, in deren Büchern die letzte Eheschließung oder eingetragene Partnerschaft eingetragen ist; diese hat sobald als möglich, spätestens jedoch innerhalb einer im Hinblick auf den Abschluss des Verfahrens angemessenen Frist, die für die Erledigung des Personenstandsfalles notwendigen Daten der letzten Eheschließung oder eingetragenen Partnerschaft nachzuerfassen.
-(3) Wurde die Geburt eines dem Personenkreis des § 35 Abs. 2 PStG 2013 angehörenden Verlobten nicht bei einer inländischen Personenstandsbehörde beurkundet, hat die verfahrensführende Personenstandsbehörde aufgrund vorzulegender Personenstandsurkunden und allenfalls nach Erhebungen im ZMR und im ZSR eine Eintragung nach § 36 Abs. 3 PStG 2013 vorzunehmen. Wurde die Geburt eines dem Personenkreis des § 35 Abs. 2 PStG 2013 angehörenden Partnerschaftswerbers nicht bei einer inländischen Personenstandsbehörde beurkundet, hat die Bezirksverwaltungsbehörde den Betroffenen aufzufordern, eine Eintragung vornehmen zu lassen (§ 36 Abs. 3 PStG 2013).
+(3) Wurde die Geburt eines dem Personenkreis des § 35 Abs. 2 PStG 2013 angehörenden Verlobten oder Partnerschaftswerbers nicht bei einer inländischen Personenstandsbehörde beurkundet, hat die verfahrensführende Personenstandsbehörde aufgrund vorzulegender Personenstandsurkunden und allenfalls nach Erhebungen im ZMR und im ZSR eine Eintragung nach § 36 Abs. 3 PStG 2013 vorzunehmen.
 (4) Von einem Verfahren nach Abs. 1 bis 3 vor Eheschließung oder Begründung der eingetragenen Partnerschaft ist abzusehen, wenn
 - 1. der Betroffene glaubhaft macht, dass besonders berücksichtigungswürdige Umstände vorliegen;
 - 2. die für die Ermittlung der Ehefähigkeit oder der Fähigkeit eine eingetragene Partnerschaft zu begründen benötigten Daten der verfahrensführenden Behörde zur Verfügung stehen.
@@ -128,13 +128,13 @@ language_status: "official"
 (5) § 2 Abs. 4 und 5 gelten sinngemäß.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40157692","since":"2013-11-01"} -->
+<!-- {"label":"§ 11","id":"NOR40191895","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **5. Abschnitt**
 **Allgemeine Bestimmungen zu Eintragungen**
 **Übersetzungen und Transliterationen**
 § 11. (1) Ist auf Grund einer fremdsprachigen Urkunde einzutragen, so hat die Partei eine von einem allgemein beeideten gerichtlichen Dolmetscher oder Übersetzer angefertigte Übersetzung vorzulegen. Treten Zweifel bezüglich der Richtigkeit der Übersetzung auf, kann die Vorlage einer durch eine in der Gerichtsdolmetscherliste (§ 2 Abs. 1 des Sachverständigen- und Dolmetschergesetzes – SDG, BGBl. Nr. 137/1975) eingetragene Person angefertigten Urkunde aufgetragen werden. Trifft die Vorlagepflicht nicht eine Partei, so hat die Personenstandsbehörde die Übersetzung selbst anfertigen zu lassen. Die im Volksgruppengesetz – VoGrG, BGBl. Nr. 396/1976, und den dazu ergangenen Durchführungsbestimmungen enthaltenen besonderen Regelungen für die Übersetzung von in der Sprache der Volksgruppe abgefassten Urkunden bleiben unberührt.
-(2) Ist die fremdsprachige Urkunde in lateinischer oder in der früher gebräuchlichen deutschen Schrift abgefasst, so kann auf eine Übersetzung verzichtet werden, wenn die für die Eintragung maßgebenden Daten auch ohne Übersetzung verständlich sind oder wenn der Standesbeamte die fremde Sprache hinreichend beherrscht.
+(2) Ist die fremdsprachige Urkunde in lateinischer oder in der früher gebräuchlichen deutschen Schrift abgefasst, so kann auf eine Übersetzung verzichtet werden, wenn die für die Eintragung maßgebenden Daten auch ohne Übersetzung verständlich sind oder wenn der Standesbeamte die fremde Sprache hinreichend beherrscht. Auf die Vorlage einer Übersetzung kann im Einzelfall auch verzichtet werden, wenn die zuständige österreichische Vertretungsbehörde bestätigt, dass es sich bei dem auf der Urkunde angegebenen Übersetzer um einen im Amtsbereich der Vertretungsbehörde staatlich anerkannten Übersetzer handelt oder wenn eine Übersetzung durch die zuständige österreichische Vertretungsbehörde vorliegt.
 (3) Wird auf Grund einer Urkunde eingetragen, die Personen- oder Ortsnamen in lateinischer oder in der früher gebräuchlichen deutschen Schrift enthält, so müssen die Namen buchstaben- und zeichengetreu wiedergegeben werden. Entspricht einem früheren deutschen Schriftzeichen kein lateinisches, so ist eine Transliteration vorzunehmen.
 (4) Bei einer Übersetzung nach Abs. 1 ist bei Widersprüchen oder im Zweifelsfall für die Eintragung eine Transliteration nach folgenden Normen vorzunehmen:
 - 1. ISO/R 9 (zyrillisch-lateinisch);
@@ -152,22 +152,22 @@ language_status: "official"
 (3) Wenn ein ausländischer akademischer Grad in Österreich nostrifiziert wurde, ist ausschließlich der im entsprechenden Bescheid genannte österreichische akademische Grad einzutragen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40157694","since":"2013-11-01"} -->
+<!-- {"label":"§ 13","id":"NOR40191896","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Gebräuchlich gewordene Schreibweise**
 § 13. (1) Einem Antrag nach § 38 Abs. 4 und 5 PStG 2013 sind anzuschließen:
 - 1. Nachweise über die Zugehörigkeit zum Personenkreis des § 35 Abs. 2 PStG 2013;
-- 2. Nachweise darüber, dass eine vom rechtmäßigen Familien- oder Nachnamen oder Vornamen abweichende Schreibweise gebräuchlich geworden ist;
+- 2. Nachweise darüber, dass eine vom rechtmäßigen Familiennamen oder Vornamen abweichende Schreibweise gebräuchlich geworden ist;
 - 3. gegebenenfalls die Zustimmungserklärung des anderen Ehegatten.
 (2) Eine Pflicht zur Vorlage von Urkunden nach Abs. 1 besteht nicht, wenn die zu beweisenden Tatsachen und Rechtsverhältnisse durch Einsicht in das ZPR, in die bei der ermittelnden Behörde befindlichen Personenstandsbücher oder in andere den Behörden zur Verfügung stehende Register festgestellt werden können.
 (3) Als Nachweise nach Abs. 1 Z 2 kommen alle öffentlichen Urkunden inländischer Behörden in Betracht; dies sind beispielsweise Staatsbürgerschaftsnachweise, Reisepässe, Heimatscheine, Schulzeugnisse.
 (4) Der Namensträger ist nach Erledigung seines Antrags davon in Kenntnis zu setzen, dass die beantragte Schreibweise in Hinkunft für alle weiteren Eintragungen maßgebend sein wird, die ihn, gegebenenfalls auch seinen Ehegatten und die zur Zeit der Erledigung seines Antrags minderjährigen Kinder, betreffen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40157695","since":"2013-11-01"} -->
+<!-- {"label":"§ 14","id":"NOR40191897","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Berichtigung**
-§ 14. Wird einem Antrag auf Berichtigung nach § 42 Abs. 3 PStG 2013 nicht stattgegeben, ist darüber mit Bescheid abzusprechen.
+§ 14. Erhebt der Betroffene in einem amtswegig eingeleiteten Berichtigungsverfahren Einwände oder wird einem Antrag auf Berichtigung nach § 42 Abs. 3 PStG 2013 nicht stattgegeben, hat die Personenstandsbehörde darüber mit Bescheid abzusprechen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40157696","since":"2013-11-01"} -->
@@ -272,15 +272,15 @@ language_status: "official"
 § 27. Soweit sich aus der Datenverarbeitung selbst oder einem allenfalls beim Datenverkehr mit dem ZPR bekannt zu gebenden Bezug nicht die Nachvollziehbarkeit der Verwendungsvorgänge ergibt, sind Aufzeichnungen zu führen, die die Zulässigkeit der tatsächlich im Bereich des ZPR durchgeführten Verwendungsvorgänge im notwendigen Ausmaß überprüfbar machen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40157709","since":"2013-11-01"} -->
+<!-- {"label":"§ 28","id":"NOR40191898","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **7. Abschnitt**
 **Urkunden, Auskunft, Datenübertragung**
 **Ausgestaltung der Urkunden**
-§ 28. (1) Personenstandsurkunden werden nach dem Muster der Anlagen 4, 5 und 5a (Geburtsurkunde), 6, 6a, 6b, 6c (Heiratsurkunde), 7, 7a, 7b, 7c (Partnerschaftsurkunde), 8 und 8a (Sterbeurkunde) und 9 und 9a (zu Totgeburten) ausgestellt. Nach Maßgabe der technischen Möglichkeiten wird eine schematische Abbildung des Bundesadlers angedruckt.
+§ 28. (1) Personenstandsurkunden werden nach dem Muster der Anlagen 4 bis 5c (Geburtsurkunde), 6 bis 6g (Heiratsurkunde), 7 bis 7g (Partnerschaftsurkunde), 8 bis 8c (Sterbeurkunde) und 9 bis 9g (Urkunden zu Tot- und Fehlgeburten) ausgestellt. Die Fertigung der Anlagen 4a, 5b, 5c, 6d, 6e, 6f, 6g, 7d, 7e, 7f, 7g, 8b, 8c, 9b, 9c, 9f, 9g und 10a erfolgt mittels Amtssignatur (§§ 19 f des E-Government-Gesetzes – E-GovG, BGBl. I Nr. 10/2004). Nach Maßgabe der technischen Möglichkeiten wird eine schematische Abbildung des Bundeswappens angedruckt.
 (2) Personenstandsurkunden nach § 53 Abs. 5 PStG 2013 sind auf weißem Papier mit Mindestgewicht 100g/m2, Schriftart Arial, Amtssiegel, Name und Unterschrift auszustellen.
 (3) Die sich aus zwischenstaatlichen Übereinkommen ergebende Pflicht zur Verwendung darin vorgesehener Vordrucke wird durch Abs. 1 nicht berührt.
-(4) Bestätigungen über das Bestehen oder Nichtbestehen einer Ehe sowie das Bestehen oder Nichtbestehen einer eingetragenen Partnerschaft gemäß § 58 PStG 2013 haben dem Muster der Anlage 10 zu entsprechen.
+(4) Bestätigungen über das Bestehen oder Nichtbestehen einer Ehe sowie das Bestehen oder Nichtbestehen einer eingetragenen Partnerschaft gemäß § 58 PStG 2013 haben dem Muster der Anlage 10 oder 10a zu entsprechen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40157710","since":"2013-11-01"} -->
@@ -314,14 +314,14 @@ language_status: "official"
 (4) Über die letzte Eheschließung oder die letzte eingetragene Partnerschaft hinaus ist nur auf Verlangen nachzuerfassen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40157714","since":"2013-11-01"} -->
+<!-- {"label":"§ 33","id":"NOR40191899","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **8. Abschnitt**
 **Abfrage des Sterbedatums**
 **Abfrage**
 § 33. (1) Soweit eine nach dem 1. November 2013 verstorbene Person durch Namen oder ein zusätzliches Merkmal, wie etwa das Geburtsdatum, eindeutig bestimmt werden kann, ist über das Datum und den Ort des Todes Auskunft zu erteilen:
 - 1. jeder Person durch die Personenstandsbehörde auf Verlangen gegen Nachweis der Identität;
-- 2. jeder Person nach Maßgabe der technischen Möglichkeiten im Datenfernverkehr unter Verwendung der Bürgerkarte (§§ 4 ff des EGovernment-Gesetzes – E-GovG, BGBl. I Nr. 10/2004);
+- 2. jeder Person nach Maßgabe der technischen Möglichkeiten im Datenfernverkehr unter Verwendung der Bürgerkarte (§§ 4 ff E-GovG);
 - 3. nach Maßgabe der technischen Möglichkeiten den gemäß § 16a Abs. 5 MeldeG zur Abfrage im ZMR Berechtigten;
 - 4. den nach Maßgabe der technischen Möglichkeiten sonstigen auf Antrag Abfrageberechtigten.
 (2) Personen nach Abs. 1 Z 4 haben einen Antrag im Wege des Verantwortlichen an den Betreiber zu richten. Dieser Antrag hat den Hinweis zu enthalten, dass die beantragende Stelle den notwendigen technischen und organisatorischen Vorgaben des Betreibers für die Einräumung einer Abfrageberechtigung zustimmt. Darüber hinaus ist nachzuweisen, dass der Antragsteller zur Verarbeitung personenbezogener Daten berechtigt ist.
@@ -357,161 +357,302 @@ language_status: "official"
 § 37. Die Personenstandsbücher sind gemäß § 61 Abs. 4 PStG 2013 bis 1. November 2014 weiterzuführen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40157719","since":"2013-11-01"} -->
+<!-- {"label":"§ 38","id":"NOR40191900","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Inkrafttreten**
-§ 38. Diese Verordnung tritt mit 1. November 2013 in Kraft. Für die Weiterführung der Personenstandsbücher nach § 37 gilt die Verordnung des Bundesministers für Inneres vom 14. November 1983 zur Durchführung des Personenstandsgesetzes (Personenstandsverordnung – PStV), BGBl. Nr. 629/1983, einschließlich der Anlagen. Dies gilt insbesondere auch für die damit im Zusammenhang stehenden Verständigungen und Übermittlungen, wie etwa an die Bundesanstalt Statistik Österreich.
+§ 38. (1) Diese Verordnung tritt mit 1. November 2013 in Kraft. Für die Weiterführung der Personenstandsbücher nach § 37 gilt die Verordnung des Bundesministers für Inneres vom 14. November 1983 zur Durchführung des Personenstandsgesetzes (Personenstandsverordnung – PStV), BGBl. Nr. 629/1983, einschließlich der Anlagen. Dies gilt insbesondere auch für die damit im Zusammenhang stehenden Verständigungen und Übermittlungen, wie etwa an die Bundesanstalt Statistik Österreich.
+(2) § 5 Abs. 3, § 11 Abs. 2, § 13 Abs. 1 Z 2, § 14, § 28 Abs. 1 und 4 und § 33 Abs. 1 Z 2 sowie die Anlagen 1 bis 10a in der Fassung der Verordnung BGBl. II Nr. 87/2017 treten mit 1. April 2017 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40157720","since":"2013-11-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40191907","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Anlage 1**
 **ANZEIGE DER GEBURT**
-(Anlage 1 ist als PDF dokumentiert)
+(Anm.: Anlage 1 ist als PDF dokumentiert)
 
 ## Anl. 1a
-<!-- {"label":"Anl. 1a","id":"NOR40157721","since":"2013-11-01"} -->
+<!-- {"label":"Anl. 1a","id":"NOR40191908","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Anlage 1a**
 **Angaben der Hebamme – Geburt**
-(Anlage 1a ist als PDF dokumentiert)
+(Anm.: Anlage 1a ist als PDF dokumentiert)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40157722","since":"2013-11-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40191909","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Anlage 2**
 **ANZEIGE DES TODES**
-(Anlage 2 ist als PDF dokumentiert)
+(Anm.: Anlage 2 ist als PDF dokumentiert)
 
 ## Anl. 2a
-<!-- {"label":"Anl. 2a","id":"NOR40157723","since":"2013-11-01"} -->
+<!-- {"label":"Anl. 2a","id":"NOR40191910","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Anlage 2a**
 **TODESURSACHE**
-(Anlage 2a ist als PDF dokumentiert)
+(Anm.: Anlage 2a ist als PDF dokumentiert)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40157724","since":"2013-11-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40191911","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Anlage 3**
 **ANZEIGE DER TOTGEBURT**
-(Anlage 3 ist als PDF dokumentiert)
+(Anm.: Anlage 3 ist als PDF dokumentiert)
 
 ## Anl. 3a
-<!-- {"label":"Anl. 3a","id":"NOR40157725","since":"2013-11-01"} -->
+<!-- {"label":"Anl. 3a","id":"NOR40191912","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Anlage 3a**
 **Angaben der Hebamme – Totgeburt**
-(Anlage 3a ist als PDF dokumentiert)
+(Anm.: Anlage 3a ist als PDF dokumentiert)
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40157726","since":"2013-11-01"} -->
+<!-- {"label":"Anl. 4","id":"NOR40191913","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Anlage 4**
 **Geburtsurkunde**
-(Anlage 4 ist als PDF dokumentiert)
+(Anm.: Anlage 4 ist als PDF dokumentiert)
+
+## Anl. 4a
+<!-- {"label":"Anl. 4a","id":"NOR40191914","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+
+**Anlage 4a**
+**Geburtsurkunde**
+(Anm.: Anlage 4a ist als PDF dokumentiert)
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40157727","since":"2013-11-01"} -->
+<!-- {"label":"Anl. 5","id":"NOR40191931","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Anlage 5**
 **Geburtsurkunde**
 (Anm.: Anlage 5 ist als PDF dokumentiert)
 
 ## Anl. 5a
-<!-- {"label":"Anl. 5a","id":"NOR40157728","since":"2013-11-01"} -->
+<!-- {"label":"Anl. 5a","id":"NOR40191932","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Anlage 5a**
 **Geburtsurkunde**
 (Anm.: Anlage 5a ist als PDF dokumentiert)
 
+## Anl. 5b
+<!-- {"label":"Anl. 5b","id":"NOR40191941","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+
+**Anlage 5b**
+**Geburtsurkunde**
+(Anm.: Anlage 5b ist als PDF dokumentiert)
+
+## Anl. 5c
+<!-- {"label":"Anl. 5c","id":"NOR40191942","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+
+**Anlage 5c**
+**Geburtsurkunde**
+(Anm.: Anlage 5c ist als PDF dokumentiert)
+
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40157729","since":"2013-11-01"} -->
+<!-- {"label":"Anl. 6","id":"NOR40191933","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Anlage 6**
 **Heiratsurkunde**
 (Anm.: Anlage 6 ist als PDF dokumentiert)
 
 ## Anl. 6a
-<!-- {"label":"Anl. 6a","id":"NOR40157730","since":"2013-11-01"} -->
+<!-- {"label":"Anl. 6a","id":"NOR40191934","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Anlage 6a**
 **Heiratsurkunde**
 (Anm.: Anlage 6a ist als PDF dokumentiert)
 
 ## Anl. 6b
-<!-- {"label":"Anl. 6b","id":"NOR40157731","since":"2013-11-01"} -->
+<!-- {"label":"Anl. 6b","id":"NOR40191935","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Anlage 6b**
 **Heiratsurkunde**
 (Anm.: Anlage 6b ist als PDF dokumentiert)
 
 ## Anl. 6c
-<!-- {"label":"Anl. 6c","id":"NOR40157732","since":"2013-11-01"} -->
+<!-- {"label":"Anl. 6c","id":"NOR40191936","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Anlage 6c**
 **Heiratsurkunde**
 (Anm.: Anlage 6c ist als PDF dokumentiert)
 
+## Anl. 6d
+<!-- {"label":"Anl. 6d","id":"NOR40191943","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+
+**Anlage 6d**
+**Heiratsurkunde**
+(Anm.: Anlage 6d ist als PDF dokumentiert)
+
+## Anl. 6e
+<!-- {"label":"Anl. 6e","id":"NOR40191944","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+
+**Anlage 6e**
+**Heiratsurkunde**
+(Anm.: Anlage 6e ist als PDF dokumentiert)
+
+## Anl. 6f
+<!-- {"label":"Anl. 6f","id":"NOR40191945","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+
+**Anlage 6f**
+**Heiratsurkunde**
+(Anm.: Anlage 6f ist als PDF dokumentiert)
+
+## Anl. 6g
+<!-- {"label":"Anl. 6g","id":"NOR40191946","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+
+**Anlage 6g**
+**Heiratsurkunde**
+(Anm.: Anlage 6g ist als PDF dokumentiert)
+
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40157733","since":"2013-11-01"} -->
+<!-- {"label":"Anl. 7","id":"NOR40191937","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Anlage 7**
 **Partnerschaftsurkunde**
 (Anm.: Anlage 7 ist als PDF dokumentiert)
 
 ## Anl. 7a
-<!-- {"label":"Anl. 7a","id":"NOR40157734","since":"2013-11-01"} -->
+<!-- {"label":"Anl. 7a","id":"NOR40191938","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Anlage 7a**
 **Partnerschaftsurkunde**
 (Anm.: Anlage 7a ist als PDF dokumentiert)
 
 ## Anl. 7b
-<!-- {"label":"Anl. 7b","id":"NOR40157735","since":"2013-11-01"} -->
+<!-- {"label":"Anl. 7b","id":"NOR40191939","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Anlage 7b**
 **Partnerschaftsurkunde**
 (Anm.: Anlage 7b ist als PDF dokumentiert)
 
 ## Anl. 7c
-<!-- {"label":"Anl. 7c","id":"NOR40157736","since":"2013-11-01"} -->
+<!-- {"label":"Anl. 7c","id":"NOR40191940","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Anlage 7c**
 **Partnerschaftsurkunde**
 (Anm.: Anlage 7c ist als PDF dokumentiert)
 
+## Anl. 7d
+<!-- {"label":"Anl. 7d","id":"NOR40191947","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+
+**Anlage 7d**
+**Partnerschaftsurkunde**
+(Anm.: Anlage 7d ist als PDF dokumentiert)
+
+## Anl. 7e
+<!-- {"label":"Anl. 7e","id":"NOR40191948","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+
+**Anlage 7e**
+**Partnerschaftsurkunde**
+(Anm.: Anlage 7e ist als PDF dokumentiert)
+
+## Anl. 7f
+<!-- {"label":"Anl. 7f","id":"NOR40191949","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+
+**Anlage 7f**
+**Partnerschaftsurkunde**
+(Anm.: Anlage 7f ist als PDF dokumentiert)
+
+## Anl. 7g
+<!-- {"label":"Anl. 7g","id":"NOR40191950","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+
+**Anlage 7g**
+**Partnerschaftsurkunde**
+(Anm.: Anlage 7g ist als PDF dokumentiert)
+
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40157737","since":"2013-11-01"} -->
+<!-- {"label":"Anl. 8","id":"NOR40191957","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Anlage 8**
 **Sterbeurkunde**
 (Anm.: Anlage 8 ist als PDF dokumentiert)
 
 ## Anl. 8a
-<!-- {"label":"Anl. 8a","id":"NOR40157738","since":"2013-11-01"} -->
+<!-- {"label":"Anl. 8a","id":"NOR40191958","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Anlage 8a**
 **Sterbeurkunde**
 (Anm.: Anlage 8a ist als PDF dokumentiert)
 
+## Anl. 8b
+<!-- {"label":"Anl. 8b","id":"NOR40191962","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+
+**Anlage 8b**
+**Sterbeurkunde**
+(Anm.: Anlage 8b ist als PDF dokumentiert)
+
+## Anl. 8c
+<!-- {"label":"Anl. 8c","id":"NOR40191963","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+
+**Anlage 8c**
+**Sterbeurkunde**
+(Anm.: Anlage 8c ist als PDF dokumentiert)
+
 ## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR40157739","since":"2013-11-01"} -->
+<!-- {"label":"Anl. 9","id":"NOR40191959","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Anlage 9**
 **Urkunde gemäß § 57 Abs. 2 PStG 2013**
 (Anm.: Anlage 9 ist als PDF dokumentiert)
 
 ## Anl. 9a
-<!-- {"label":"Anl. 9a","id":"NOR40157740","since":"2013-11-01"} -->
+<!-- {"label":"Anl. 9a","id":"NOR40191960","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Anlage 9a**
 **Urkunde gem. § 57 Abs. 2 PStG 2013**
 (Anm.: Anlage 9a ist als PDF dokumentiert)
 
+## Anl. 9b
+<!-- {"label":"Anl. 9b","id":"NOR40191965","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+
+**Anlage 9b**
+**Urkunde gem. § 57 Abs. 2 PStG 2013**
+(Anm.: Anlage 9b ist als PDF dokumentiert)
+
+## Anl. 9c
+<!-- {"label":"Anl. 9c","id":"NOR40191966","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+
+**Anlage 9c**
+**Urkunde gem. § 57 Abs. 2 PStG 2013**
+(Anm.: Anlage 9c ist als PDF dokumentiert)
+
+## Anl. 9d
+<!-- {"label":"Anl. 9d","id":"NOR40191964","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+
+**Anlage 9d**
+**Urkunde gem. § 57 Abs. 2 PStG 2013**
+(Anm.: Anlage 9d ist als PDF dokumentiert)
+
+## Anl. 9e
+<!-- {"label":"Anl. 9e","id":"NOR40191968","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+
+**Anlage 9e**
+**Urkunde gem. § 57 Abs. 2 PStG 2013**
+(Anm.: Anlage 9e ist als PDF dokumentiert)
+
+## Anl. 9f
+<!-- {"label":"Anl. 9f","id":"NOR40191967","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+
+**Anlage 9f**
+**Urkunde gem. § 57 Abs. 2 PStG 2013**
+(Anm.: Anlage 9f ist als PDF dokumentiert)
+
+## Anl. 9g
+<!-- {"label":"Anl. 9g","id":"NOR40191969","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+
+**Anlage 9g**
+**Urkunde gem. § 57 Abs. 2 PStG 2013**
+(Anm.: Anlage 9g ist als PDF dokumentiert)
+
 ## Anl. 10
-<!-- {"label":"Anl. 10","id":"NOR40157741","since":"2013-11-01"} -->
+<!-- {"label":"Anl. 10","id":"NOR40191961","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Anlage 10**
 **Teilauszug gemäß § 58 PStG 2013 über das Bestehen einer Ehe oder einer eingetragenen Partnerschaft**
 (Anm.: Anlage 10 ist als PDF dokumentiert)
+
+## Anl. 10a
+<!-- {"label":"Anl. 10a","id":"NOR40191970","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+
+**Anlage 10a**
+**Teilauszug gemäß § 58 PStG 2013 über das Bestehen einer Ehe oder einer eingetragenen Partnerschaft**
+(Anm.: Anlage 10a ist als PDF dokumentiert)
