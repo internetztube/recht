@@ -1025,20 +1025,23 @@ treffen im Fall der lit. a oder b diese Voraussetzungen nicht auf alle Umsätze 
 - 2. Die Abgabenbehörde kann Erleichterungen von der Pflicht zur Führung von Büchern und Aufzeichnungen bewilligen, wenn die Bücher und Aufzeichnungen des Abgabepflichtigen die Gewähr für eine leichte Überprüfbarkeit bieten.
 
 ## § 131b
-<!-- {"label":"§ 131b","id":"NOR40186198","since":"2016-07-01","amended_by":"BGBl. I Nr. 77/2016"} -->
+<!-- {"label":"§ 131b","id":"NOR40186000","since":"2017-04-01","amended_by":"BGBl. I Nr. 77/2016"} -->
 
 § 131b. (1)
 - 1. Betriebe haben alle Bareinnahmen zum Zweck der Losungsermittlung mit elektronischer Registrierkasse, Kassensystem oder sonstigem elektronischen Aufzeichnungssystem unter Beachtung der Grundsätze des § 131 Abs. 1 Z 6 einzeln zu erfassen.
 - 2. Die Verpflichtung zur Verwendung eines elektronischen Aufzeichnungssystems (Z 1) besteht ab einem Jahresumsatz von 15 000 Euro je Betrieb, sofern die Barumsätze dieses Betriebes 7 500 Euro im Jahr überschreiten.
 - 3. Barumsätze im Sinn dieser Bestimmung sind Umsätze, bei denen die Gegenleistung (Entgelt) durch Barzahlung erfolgt. Als Barzahlung gilt auch die Zahlung mit Bankomat- oder Kreditkarte oder durch andere vergleichbare elektronische Zahlungsformen, die Hingabe von Barschecks, sowie vom Unternehmer ausgegebener und von ihm an Geldes statt angenommener Gutscheine, Bons, Geschenkmünzen und dergleichen.
-(Anm.: Abs. 2 tritt mit 1.4.2017 in Kraft)
-Dabei ist die Unveränderbarkeit der Aufzeichnungen durch kryptographische Signatur bzw. durch kryptographisches Siegel jedes Barumsatzes mittels einer dem Steuerpflichtigen zugeordneten Signatur- bzw. Siegelerstellungseinheit zu gewährleisten und die Nachprüfbarkeit durch Erfassung der Signatur bzw. des Siegels auf den einzelnen Belegen sicherzustellen.
+(2) Das elektronische Aufzeichnungssystem (Abs. 1 Z 1) ist durch eine technische Sicherheitseinrichtung gegen Manipulation zu schützen. Dabei ist die Unveränderbarkeit der Aufzeichnungen durch kryptographische Signatur bzw. durch kryptographisches Siegel jedes Barumsatzes mittels einer dem Steuerpflichtigen zugeordneten Signatur- bzw. Siegelerstellungseinheit zu gewährleisten und die Nachprüfbarkeit durch Erfassung der Signatur bzw. des Siegels auf den einzelnen Belegen sicherzustellen.
 (3) Die Verpflichtungen nach Abs. 1 sowie Abs. 2 bestehen mit Beginn des viertfolgenden Monats nach Ablauf des Voranmeldungszeitraums, in dem die Grenzen des Abs. 1 Z 2 erstmals überschritten wurden. Werden die Umsatzgrenzen (Abs. 1 Z 2) in einem Folgejahr nicht überschritten und ist aufgrund besonderer Umstände absehbar, dass diese Grenzen auch künftig nicht überschritten werden, fällt die Verpflichtung zur Losungsermittlung mit elektronischem Aufzeichnungssystem gemäß § 131b BAO mit Beginn der nächstfolgenden Kalenderjahres weg.
-(Anm.: Abs. 4 tritt mit 1.4.2017 in Kraft)
+(4) Das für die Erhebung der Umsatzsteuer zuständige Finanzamt hat auf Antrag des Unternehmers mit Feststellungsbescheid die Manipulationssicherheit eines geschlossenen Gesamtsystems, das im Unternehmen als elektronisches Aufzeichnungssystem verwendet wird, zu bestätigen, wenn eine solche Sicherheit auch ohne Verwendung einer in Abs. 2 geforderten Signatur- bzw. Siegelerstellungseinheit besteht.
+Antragsbefugt sind nur Unternehmer, die ein solches geschlossenes Gesamtsystem verwenden und eine hohe Anzahl von Registrierkassen im Inland in Verwendung haben. Dem Antrag ist ein Gutachten eines gerichtlich beeideten Sachverständigen, in dem das Vorliegen der technischen und organisatorischen Voraussetzungen für die Manipulationssicherheit des geschlossenen Gesamtsystems bescheinigt wird, anzuschließen.
+Die Wirksamkeit des Feststellungsbescheides erlischt, wenn sich die für seine Erlassung maßgeblichen tatsächlichen Verhältnisse geändert haben.
+Unternehmer haben jede Änderung der tatsächlichen Verhältnisse für die Erlassung des Feststellungbescheides über die Manipulationssicherheit geschlossener Gesamtsysteme dem Finanzamt binnen einem Monat, gerechnet vom Eintritt des meldepflichtigen Ereignisses, zu melden.
 (5) Der Bundesminister für Finanzen kann durch Verordnung festlegen:
 - 1. Einzelheiten zur technischen Sicherheitseinrichtung, zur Signatur- bzw. Siegelerstellungseinheit, zur kryptografischen Signatur bzw. zum kryptographischen Siegel, sowie zu anderen, der Datensicherheit dienenden Maßnahmen,
 - 2. Erleichterungen bezüglich der zeitlichen Erfassung der Bareinnahmen hinsichtlich betrieblicher Umsätze, die außerhalb der Betriebstätte getätigt werden,
-(Anm.: Z 3 und 4 treten mit 1.4.2017 in Kraft)
+- 3. Einzelheiten über die Erlassung von Feststellungsbescheiden (Abs. 4), insbesondere über die technischen und organisatorischen Anforderungen zur Gewährleistung der Manipulationssicherheit geschlossener Gesamtsysteme, die im Unternehmen als elektronische Aufzeichnungssysteme verwendet werden, sowie die im Abs. 4 genannte Anzahl von Registrierkassen,
+- 4. Einzelheiten von Form und Inhalt der Meldungen nach Abs. 4 letzter Unterabsatz.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR12057374","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
@@ -1048,7 +1051,7 @@ Dabei ist die Unveränderbarkeit der Aufzeichnungen durch kryptographische Signa
 (3) Wer Aufbewahrungen in Form des Abs. 2 vorgenommen hat, muß, soweit er zur Einsichtgewährung verpflichtet ist, auf seine Kosten innerhalb angemessener Frist diejenigen Hilfsmittel zur Verfügung stellen, die notwendig sind, um die Unterlagen lesbar zu machen, und, soweit erforderlich, ohne Hilfsmittel lesbare, dauerhafte Wiedergaben beibringen. Werden dauerhafte Wiedergaben erstellt, so sind diese auf Datenträgern zur Verfügung zu stellen.
 
 ## § 132a
-<!-- {"label":"§ 132a","id":"NOR40173929","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"§ 132a","id":"NOR40173931","since":"2017-04-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 § 132a. (1) Unternehmer (§ 2 Abs. 1 UStG 1994) haben unbeschadet anderer gesetzlicher Vorschriften dem die Barzahlung Leistenden einen Beleg über empfangene Barzahlungen für Lieferungen und sonstige Leistungen (§ 1 Abs. 1 Z 1 UStG 1994) zu erteilen. Als Beleg gilt auch ein entsprechender elektronischer Beleg, welcher unmittelbar nach erfolgter Zahlung für den Zugriff durch den die Barzahlung Leistenden verfügbar ist. Erfolgt die Gegenleistung mit Bankomat- oder Kreditkarte oder durch andere vergleichbare elektronische Zahlungsformen, so gilt dies als Barzahlung. Als Barzahlung gilt weiters die Hingabe von Barschecks sowie vom Unternehmer ausgegebener und von ihm an Geldes statt angenommener Gutscheine, Bons, Geschenkmünzen und dergleichen.
 (2) Die Belegerteilungsverpflichtung kann im Falle einer Organschaft (§ 2 Abs. 2 Z 2 UStG 1994) auch von der Organgesellschaft, im Falle der Unternehmereinheit im Sinn des Umsatzsteuerrechtes auch von einer der in der Unternehmereinheit zusammengeschlossenen Personengesellschaften (Personengemeinschaften) erfüllt werden.
@@ -1064,7 +1067,7 @@ Dabei ist die Unveränderbarkeit der Aufzeichnungen durch kryptographische Signa
 - 1. Vom Beleg ist eine Durchschrift oder im selben Arbeitsgang mit der Belegerstellung eine sonstige Zweitschrift anzufertigen und aufzubewahren. Als Zweitschrift im Sinn dieser Bestimmung gilt auch die Speicherung auf Datenträgern, wenn die Geschäftsvorfälle spätestens gleichzeitig mit der Belegerstellung erfasst werden. Die Aufbewahrungsverpflichtung gilt neben Zweitschriften auch für die in Abs. 4 genannten Unterlagen, beginnt mit der Belegerstellung und beträgt sieben Jahre ab Schluss des Kalenderjahres, in dem der Beleg ausgestellt wurde.
 - 2. Die Durchschrift (Zweitschrift) zählt zu den zu den Büchern oder Aufzeichnungen gehörigen Belegen.
 (7) Die Angaben des Abs. 3 Z 2 und 3 sowie die Anfertigung und Aufbewahrung einer Durchschrift (Zweitschrift) können bei Berechtigungsausweisen (insbesondere bei Eintrittskarten und Fahrausweisen) unterbleiben, wenn deren vollständige Erfassung gewährleistet ist.
-(Anm.: Abs. 8 tritt mit 1.4.2017 in Kraft)
+(8) Bei Verwendung von elektronischen Registrierkassen, Kassensystemen oder sonstigen elektronischen Aufzeichnungssystemen nach § 131b hat der Beleg zusätzlich zu den in Abs. 3 angeführten Mindestangaben weitere Angaben, die insbesondere zur Nachvollziehbarkeit des einzelnen Geschäftsvorfalles und der Identifizierung des belegausstellenden Unternehmers dienen, zu enthalten. Der Bundesminister für Finanzen kann diese weiteren Angaben durch Verordnung festlegen.
 
 ## § 132b
 <!-- {"label":"§ 132b","id":"NOR40185997","since":"2016-01-01","amended_by":"BGBl. I Nr. 77/2016"} -->
