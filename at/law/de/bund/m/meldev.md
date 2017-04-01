@@ -147,22 +147,22 @@ language_status: "official"
 § 16. Der Echtbetrieb des ZMR wird am 1. März 2002 aufgenommen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40180026","since":"2016-02-18","amended_by":"BGBl. II Nr. 50/2016"} -->
+<!-- {"label":"§ 17","id":"NOR40191863","since":"2017-04-01","amended_by":"BGBl. II Nr. 88/2017"} -->
 
 **Änderungsdienst ZMR**
 § 17. (1) Ein Verlangen nach § 16c MeldeG hat die Anzahl der personenbezogenen Datensätze der jeweiligen Datenanwendung zu enthalten. Dem Verlangen ist der von der Stammzahlenregisterbehörde genehmigte Antrag auf Erstausstattung mit bPK anzuschließen.
 (2) Die Höhe der für die Anbindung und der für den laufenden Betrieb zu entrichtenden Kostenersätze richtet sich nach der Anzahl der personenbezogenen Datensätze der teilnehmenden Datenanwendung und beträgt:
 - 1. für die Anbindung bei
-- a. 0 – 100.000 Datensätzen € 3.000
-- b. 100.001 – 500.000 Datensätzen € 4.000
-- c. mehr als 500.000 Datensätzen € 5.000
+  - a. 0 – 100.000 Datensätzen € 3.000
+  - b. 100.001 – 500.000 Datensätzen € 4.000
+  - c. mehr als 500.000 Datensätzen € 5.000
 - 2. für den laufenden Betrieb bei
-- a. 0 – 100.000 Datensätzen € 4.000 / Kalenderjahr
-- b. 100.001 – 500.000 Datensätzen € 11.000 / Kalenderjahr
-- c. mehr als 500.000 Datensätzen € 21.000 / Kalenderjahr
+  - a. 0 – 100.000 Datensätzen € 4.000 / Kalenderjahr
+  - b. 100.001 – 500.000 Datensätzen € 11.000 / Kalenderjahr
+  - c. mehr als 500.000 Datensätzen € 21.000 / Kalenderjahr
 - 3. für die Lieferung der ZMR-Daten gemäß § 16c letzter Satz MeldeG einen Cent pro Datensatz.
 (3) Die Bereitstellung von Information über Änderungen von Meldedaten erfolgt durch die tägliche Bereitstellung einer Tabelle über die im ZMR erfolgten Änderungen. Diese enthält die verschlüsselten bereichsspezifischen Personenkennzeichen (bPK-ZP und bPK der teilnehmenden Datenanwendung) jener Datensätze des ZMR, die sich innerhalb des letzten Tages geändert haben.
-(4) Der Bundesminister für Inneres kann die technischen Spezifikationen zur Bereitstellung und Nutzung des Änderungsdienstes in einer technischen Leistungsbeschreibung veröffentlichen. Die Abfrage der geänderten Datensätze hat unter Verwendung des verschlüsselten bPK-ZPs, sowie, um sicherzustellen, dass ein teilnehmendes Register betroffen ist, des Nach- oder Familiennamens innerhalb von 14 Tagen ab Bereitstellung der Tabelle gemäß Abs. 3 in einem Anfrageverfahren entsprechend der technischen Leistungsbeschreibung zu erfolgen.
+(4) Der Bundesminister für Inneres kann die technischen Spezifikationen zur Bereitstellung und Nutzung des Änderungsdienstes in einer technischen Leistungsbeschreibung veröffentlichen. Die Abfrage der geänderten Datensätze hat unter Verwendung des verschlüsselten bPK-ZPs, sowie, um sicherzustellen, dass ein teilnehmendes Register betroffen ist, des Familiennamens innerhalb von 14 Tagen ab Bereitstellung der Tabelle gemäß Abs. 3 in einem Anfrageverfahren entsprechend der technischen Leistungsbeschreibung zu erfolgen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40180027","since":"2016-04-01","amended_by":"BGBl. II Nr. 50/2016"} -->
@@ -188,7 +188,7 @@ language_status: "official"
 (6) Der gemäß § 23 Abs. 12 MeldeG festzulegende Zeitpunkt, ab dem Gästeverzeichnisse nach § 10 MeldeG zu führen sind, ist der 1. April 2016. Zu diesem Zeitpunkt im Beherbergungsbetrieb vorhandene Gästeblätter und elektronische Gästeblattsammlungen die der Anlage B des MeldeG in der Fassung des Bundesgesetzes BGBl I Nr. 50/2012 entsprechen, dürfen bis zum 31. Juli 2017 weiterverwendet werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40180025","since":"2016-02-18","amended_by":"BGBl. II Nr. 50/2016"} -->
+<!-- {"label":"§ 20","id":"NOR40191865","since":"2017-04-01","amended_by":"BGBl. II Nr. 88/2017"} -->
 
 **In- und Außer-Kraft-Treten sowie Übergangsbestimmungen**
 § 20. (1) Diese Verordnung tritt mit 1. März 2002 in Kraft, gleichzeitig tritt die Meldedatensicherheitsmaßnahmen-Verordnung, BGBl. II Nr. 174/2001, außer Kraft.
@@ -196,7 +196,7 @@ language_status: "official"
 (3) Bereits auf Grund der Meldedatensicherheitsmaßnahmen-Verordnung benannte Verantwortliche gelten als nach dieser Verordnung benannt und erteilte Zertifikate als nach dieser Verordnung erteilt. Ebenso bleiben Datensicherheitsmaßnahmen, die bereits für den Aufbau des ZMR ergriffen wurden, in Geltung.
 (4) Die §§ 1 Z 3, 6a, 8 Abs. 4, 14 Abs. 2 und 3, 15 Abs. 2, 3 und 5 in der Fassung der Verordnung BGBl. II Nr. 247/2004 treten mit 1. Juli 2004 in Kraft. § 15 Abs. 3a in der Fassung der Verordnung BGBl. II Nr. 247/2004 tritt mit 1. Jänner 2005 in Kraft.
 (5) Die §§ 14 Abs.1, 15, 18 sowie 19 samt Überschriften in der Fassung der Verordnung BGBl. II Nr. 50/2016 sowie die Anlage A in der Fassung der Verordnung BGBl. II Nr. 50/2016, treten mit 1. April 2016 in Kraft. § 17 in der Fassung der Verordnung BGBl. II Nr. 50/2016, tritt an dem der Kundmachung folgenden Tag in Kraft.
-(Anm.: Abs. 6 bis 8 aufgehoben durch BGBl. II Nr. 65/2010)
+(6) § 17 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 88/2017 tritt mit 1. April 2017 in Kraft. § 19 Abs. 4 und 5 in der Fassung der Verordnung BGBl. II Nr. 88/2017 sowie die Anlage A in der Fassung der Verordnung BGBl. II Nr. 88/2017 treten mit 1. Mai 2017 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40180029","since":"2016-04-01","amended_by":"BGBl. II Nr. 50/2016"} -->
