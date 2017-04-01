@@ -600,10 +600,10 @@ abzulegen.
 § 55. Der Studierende hat außer den sonst gesetzlich festgelegten Rechten das Recht, sich im Rahmen der Förderung der Unterrichtsarbeit (§ 43) an der Gestaltung des Unterrichtes und der Wahl der Unterrichtsmittel zu beteiligen; ferner hat er das Recht auf Anhörung sowie auf Abgabe von Vorschlägen und Stellungnahmen.
 
 ## § 55a
-<!-- {"label":"§ 55a","id":"NOR40182211","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 55a","id":"NOR40190996","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Studierendenkarte**
-§ 55a. (1) Auf Verlangen und gegen Ersatz der Gestehungskosten ist der oder dem Studierenden eine Studierendenkarte auszustellen. Die Studierendenkarte dient dem Nachweis der Eigenschaft als Studierende oder Studierender an der betreffenden Schule. Sie hat jedenfalls die Bezeichnung der Schule, den oder die Vor- sowie Familien- oder Nachnamen und ein Lichtbild der oder des Studierenden, deren bzw. dessen Geburtsdatum und das Ausstellungsdatum zu enthalten.
+§ 55a. (1) Auf Verlangen und gegen Ersatz der Gestehungskosten ist der oder dem Studierenden eine Studierendenkarte auszustellen. Die Studierendenkarte dient dem Nachweis der Eigenschaft als Studierende oder Studierender an der betreffenden Schule. Sie hat jedenfalls die Bezeichnung der Schule, den oder die Vor- sowie Familiennamen und ein Lichtbild der oder des Studierenden, deren bzw. dessen Geburtsdatum und das Ausstellungsdatum zu enthalten.
 (2) Die Studierendenkarte kann mit Zustimmung der oder des Studierenden darüber hinaus mit weiteren Funktionalitäten ausgestattet sein und elektronische Verknüpfungen zu anderen Dienstleistern aufweisen. Die Zustimmung hiefür ist schriftlich zu erteilen und kann jederzeit schriftlich widerrufen werden. Informationen über Verknüpfungen zu anderen Dienstleistern dürfen seitens der Schule nicht gespeichert werden.
 (3) Das Verlangen gemäß Abs. 1 sowie die Zustimmung gemäß Abs. 2 gelten als Zustimmung im Sinne des § 4 Z 14 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999.
 

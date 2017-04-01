@@ -200,24 +200,24 @@ Für die Informationspflichten im Zusammenhang mit Sicherheit und Gesundheitssch
 § 12a. Der Beschäftiger ist verpflichtet, den Überlasser über die für die Überlassung wesentlichen Umstände vor deren Beginn in Kenntnis zu setzen, insbesondere über die benötigte Qualifikation der überlassenen Arbeitskraft und die damit verbundene kollektivvertragliche Einstufung in den im Beschäftigerbetrieb für vergleichbare Arbeitnehmer für vergleichbare Tätigkeiten anzuwendenden Kollektivvertrag sowie über die im Beschäftigerbetrieb geltenden wesentlichen Arbeits- und Beschäftigungsbedingungen, welche in verbindlichen Bestimmungen allgemeiner Art festgelegt sind und sich auf Aspekte der Arbeitszeit und des Urlaubs beziehen. Gleiches gilt im Fall des § 10 Abs. 1 letzter Satz auch für verbindliche Bestimmungen allgemeiner Art das Entgelt betreffend.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40166383","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
+<!-- {"label":"§ 13","id":"NOR40190977","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Aufzeichnungen**
 § 13. (1) Der Überlasser hat ab Aufnahme der Überlassungstätigkeit laufend Aufzeichnungen über die Überlassung von Arbeitskräften zu führen.
 (2) Die Aufzeichnungen haben zu enthalten:
-- 1. Vor- und Nach- oder Familiennamen, Sozialversicherungsnummer, Geburtsdatum, Geschlecht und Staatsangehörigkeit sowie Art der Verwendung (Arbeiter oder Angestellte) der überlassenen Arbeitskräfte,
+- 1. Vor- und Familiennamen, Sozialversicherungsnummer, Geburtsdatum, Geschlecht und Staatsangehörigkeit sowie Art der Verwendung (Arbeiter oder Angestellte) der überlassenen Arbeitskräfte,
 - 2. Namen und Anschrift der Beschäftiger sowie deren Umsatzsteueridentifikationsnummer und deren gesetzliche Interessenvertretung, bei Zugehörigkeit zu einer Wirtschaftskammer auch den zuständigen Fachverband der Wirtschaftskammer Österreich, mangels einer gesetzlichen Interessenvertretung jene freiwillige Berufsvereinigung, die den Kollektivvertrag abgeschlossen hat, der oder dessen Satzung für vergleichbare Arbeitnehmer des Beschäftigers wirksam ist (Berufsvereinigung),
 - 3. Beginn und Ende der Überlassungen für jede überlassene Arbeitskraft.
 (3) Der Überlasser hat die Aufzeichnungen gemäß Abs. 2 sowie die Ausfertigungen der Dienstzettel gemäß § 11 Abs. 4 und der Mitteilungen gemäß § 12 bis zum Ablauf von fünf Jahren nach der letzten Eintragung aufzubewahren.
 (4) Der Überlasser hat dem vom Bundesminister für Arbeit, Soziales und Konsumentenschutz beauftragten Dienstleister auf elektronischem Weg in einem leicht verarbeitbaren Format jährlich mit Ende Juli für das jeweils vorangegangene Jahr folgende Daten zu übermitteln:
-- 1. Vor- und Nach- oder Familiennamen, Geburtsdatum, Geschlecht, Staatsangehörigkeit und Arbeiter- oder Angestelltenverhältnis der von ihm beschäftigten überlassenen Arbeitskräfte und
+- 1. Vor- und Familiennamen, Geburtsdatum, Geschlecht, Staatsangehörigkeit und Arbeiter- oder Angestelltenverhältnis der von ihm beschäftigten überlassenen Arbeitskräfte und
 - 2. je beschäftigter Arbeitskraft jeweils Beginn und Ende der einzelnen Überlassungen sowie
   - a) Namen und Anschrift des Beschäftigers sowie dessen Umsatzsteueridentifikationsnummer und
   - b) bei Zugehörigkeit des Beschäftigers zu einer Wirtschaftskammer den jeweiligen Fachverband oder
   - c) bei Nichtzugehörigkeit des Beschäftigers zu einer Wirtschaftskammer die sonstige gesetzliche Interessenvertretung oder die Berufsvereinigung und deren allfällige fachliche Untergliederung, der der Beschäftiger angehört, und
 - 3. das Bundesland (bei Überlassungen außerhalb Österreichs den Staat), in dem der Betrieb des Beschäftigers liegt.
 (5) Werden die Daten gemäß Abs. 4 nicht innerhalb von zwei Monaten ab Fälligkeit vollständig übermittelt, gilt dies als Nichtmeldung im Sinne des § 22 Abs. 1 Z 3 lit. c.
-(6) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann geeignete Unternehmen und Einrichtungen mit der Durchführung, Überprüfung und Auswertung der Erhebung gemäß Abs. 4 beauftragen. Datenschutzrechtlicher Auftraggeber bei derartigen Aufträgen ist der Bundesminister für Arbeit, Soziales und Konsumentenschutz. Der direkte Personenbezug (Vor- und Nach- oder Familiennamen, Geburtsmonat und -tag) ist vom Bundesminister für Arbeit, Soziales und Konsumentenschutz oder vom beauftragten Dienstleister unmittelbar nach Erzeugung und Zuordnung des bereichsspezifischen Personenkennzeichens zu löschen.
+(6) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann geeignete Unternehmen und Einrichtungen mit der Durchführung, Überprüfung und Auswertung der Erhebung gemäß Abs. 4 beauftragen. Datenschutzrechtlicher Auftraggeber bei derartigen Aufträgen ist der Bundesminister für Arbeit, Soziales und Konsumentenschutz. Der direkte Personenbezug (Vor- und Familiennamen, Geburtsmonat und -tag) ist vom Bundesminister für Arbeit, Soziales und Konsumentenschutz oder vom beauftragten Dienstleister unmittelbar nach Erzeugung und Zuordnung des bereichsspezifischen Personenkennzeichens zu löschen.
 (7) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat jährlich eine Statistik zur Arbeitskräfteüberlassung zu erstellen. Darüber hinaus dürfen Verlaufsstatistiken erstellt werden.
 - 1. In der jährlichen Statistik zur Arbeitskräfteüberlassung sind folgende Daten zu veröffentlichen:
   - a) Gesamtzahl der unselbständig Beschäftigten;
@@ -395,7 +395,7 @@ des Betriebes zulässig ist;
 (8) Die Zentrale Koordinationsstelle für die Kontrolle der illegalen Beschäftigung nach dem Ausländerbeschäftigungsgesetz und dem Arbeitsvertragsrechts-Anpassungsgesetz des Bundesministeriums für Finanzen hat dem Fonds oder einem von diesem beauftragten Dienstleister für die Einhebung von Beiträgen nach § 22d Abs. 2 und 4 und für die Erbringung von Leistungen für vom Ausland überlassene Arbeitnehmer die Daten gemäß § 17 Abs. 3 zur Verfügung zu stellen.
 
 ## § 22d
-<!-- {"label":"§ 22d","id":"NOR40166389","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
+<!-- {"label":"§ 22d","id":"NOR40191795","since":"2017-04-01","amended_by":"BGBl. I Nr. 38/2017"} -->
 
 **Aufbringung der Mittel**
 § 22d. (1) Die Überlasser haben für die von ihnen zum Zweck der Überlassung an Dritte beschäftigten Arbeitnehmer einen Beitrag an den Fonds zu entrichten. Der Beitragssatz beträgt im Jahr 2013 0,25 vH, im Jahr 2014 0,35 vH, im Jahr 2015 0,6 vH und ab 2016 0,8 vH der Beitragsgrundlage. Die Beitragsgrundlage ist die nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, geltende allgemeine Beitragsgrundlage bis zur Höhe der gemäß § 45 ASVG festgelegten Höchstbeitragsgrundlage. Von Sonderzahlungen (§ 49 Abs. 2 ASVG) sind Sonderbeiträge an den Fonds mit dem jeweils gleichen Hundertsatz zu entrichten.
