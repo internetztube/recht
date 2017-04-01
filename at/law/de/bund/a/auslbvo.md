@@ -13,7 +13,7 @@ language_status: "official"
 # Ausländerbeschäftigungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40184808","since":"2016-07-15","amended_by":"BGBl. II Nr. 178/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40191867","since":"2017-04-01","amended_by":"BGBl. II Nr. 89/2017"} -->
 
 § 1. Vom Geltungsbereich des Ausländerbeschäftigungsgesetzes sind ausgenommen:
 - 1. das ausländische Personal des auf Grund eines Übereinkommens zwischen den Vereinten Nationen und der Österreichischen Bundesregierung errichteten Europäischen Zentrums für Ausbildung und Forschung auf dem Gebiet der sozialen Wohlfahrt (BGBl. Nr. 31/1982) hinsichtlich seiner wissenschaftlichen, pädagogischen, kulturellen und sozialen Tätigkeiten im Rahmen dieses Zentrums;
@@ -30,10 +30,11 @@ language_status: "official"
 - 12. Ausländer hinsichtlich ihrer Tätigkeiten als Bedienstete der International Federation for Information Processing (IFIP), des Instituts für Chinesische Kultur – Taipei Wirtschafts- und Kulturbüro, der Internationalen Biathlon Union (IBU), des Internationalen Jagdrats (CIC), der Internationalen Organisation der Obersten Rechnungskontrollbehörden (INTOSAI), des Internationalen Presseinstituts (IPI) sowie der Partnerschaft für erneuerbare Energie und Energieeffizienz (Renewable Energy and Energy Efficiency Partnership – REEEP), des International Peace Institute – Internationales Friedensinstitut (IPI), des World Institute for Nuclear Security (WINS), des Vienna Center for Disarmament and Non-Proliferation (VCDNP), des Vienna Economic Forum (VEF), der International Union of Forest Research Organisations (IUFRO), Sustainable Energy for All (SE4All), Ground Truth Solutions und des World Public Forum – Dialogue of Civilizations (WPFDC);
 - 13. Ehegatten, eingetragene PartnerInnen und ledige Kinder bis zum vollendeten 21. Lebensjahr von Mitgliedern diplomatischer oder berufskonsularischer Vertretungen (einschließlich ständiger Vertretungen bei zwischenstaatlichen Organisationen) von Argentinien, Australien, Brasilien, Indien, Israel, Mexiko, Kanada, Südafrika, der Ukraine und den Vereinigten Staaten von Amerika in der Republik Österreich, die mit diesen Mitgliedern in einem gemeinsamen Haushalt im Bundesgebiet leben, sofern auch die Angehörigen von Mitgliedern österreichischer diplomatischer oder berufskonsularischer Vertretungen (einschließlich ständiger Vertretungen bei zwischenstaatlichen Organisationen) in Argentinien, Australien, Brasilien, Indien, Israel, Mexiko, Kanada, Südafrika, der Ukraine und den Vereinigten Staaten von Amerika – jeweils auf Basis der Gegenseitigkeit – unter den gleichen Voraussetzungen eine Beschäftigung in diesen Staaten aufnehmen dürfen; für Kinder mit Behinderung gilt keine Altersbeschränkung;
 - 14. Staatsangehörige von Australien, Israel, Japan, der Republik Korea und von Neuseeland sowie Personen mit einem von den zuständigen Behörden in Chinesisch Taipeh oder in Hongkong ausgestellten Reisepass, die das 18. Lebensjahr vollendet und das 31. Lebensjahr nicht überschritten haben, hinsichtlich ihrer Beschäftigung während eines längstens sechsmonatigen Ferienaufenthalts im Bundesgebiet, sofern österreichische StaatsbürgerInnen in diesen Staaten und Gebieten jeweils auf Basis der Gegenseitigkeit unter den gleichen Voraussetzungen eine Beschäftigung aufnehmen dürfen.
-- 15. Staatsangehörige der Volksrepublik China, die nachweislich ausgebildete Spezialitätenköche/köchinnen in der gehobenen Gastronomie sind, für eine Beschäftigung als Spezialitätenkoch/köchin in der gehobenen Gastronomie über einen Zeitraum von längstens drei Jahren, sofern österreichische Staatsbürger/innen in der Volksrepublik China auf Basis der Gegenseitigkeit unter den gleichen Voraussetzungen eine Beschäftigung aufnehmen dürfen.
+- 15. Staatsangehörige der Volksrepublik China, die nachweislich ausgebildete Spezialitätenköche/köchinnen in der gehobenen Gastronomie sind, für eine Beschäftigung als Spezialitätenkoch/köchin in der gehobenen Gastronomie über einen Zeitraum von längstens drei Jahren, sofern österreichische Staatsbürger/innen in der Volksrepublik China auf Basis der Gegenseitigkeit unter den gleichen Voraussetzungen eine Beschäftigung aufnehmen dürfen;
+- 16. AusländerInnen, die seit mindestens drei Monaten zum Asylverfahren zugelassen sind, hinsichtlich der Erbringung von einfachen haushaltstypischen Dienstleistungen in Privathaushalten gemäß § 1 Abs. 1 des Dienstleistungsscheckgesetzes (DLSG), BGBl. I Nr. 45/2005.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40184809","since":"2016-07-08","amended_by":"BGBl. II Nr. 178/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40191868","since":"2017-04-01","amended_by":"BGBl. II Nr. 89/2017"} -->
 
 § 2. (1) Diese Verordnung tritt mit 1. Oktober 1990 in Kraft.
 (2) § 1 Z 4, 7 und 8 in der Fassung der Verordnung BGBl. Nr. 729/1993 treten mit 1. November 1993 in Kraft.
@@ -41,3 +42,4 @@ language_status: "official"
 (4) § 1 Z 6 in der Fassung der Verordnung BGBl. II Nr. 405/2006 tritt mit 1. November 2006 in Kraft.
 (5) § 1 Z 14 in der Fassung der Verordnung BGBl. II Nr. 367/2014 tritt mit 1. Jänner 2015 in Kraft.
 (6) § 1 Z 2, 12,13,14 und 15 in der Fassung der Verordnung BGBl. II Nr. 178/2016 tritt mit 15. Juli 2016 in Kraft.
+(7) § 1 Z 15 und Z 16 in der Fassung der Verordnung BGBl. II Nr. 89/2017 tritt mit 1. April 2017 in Kraft.
