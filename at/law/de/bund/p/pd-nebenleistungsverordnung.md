@@ -49,9 +49,9 @@ gleichzuhalten.
 (4) Jede Fachrichtung einer Höheren technischen oder gewerblichen Lehranstalt eingegliederten technischen oder gewerblichen Fachschule ist als eine Fachrichtung im Sinne des Abs. 1 Z 6 zu werten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40177679","since":"2015-09-01"} -->
+<!-- {"label":"§ 4","id":"NOR40192151","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
-§ 4. (1) Ist eine Vertragslehrperson mit der pädagogischen Betreuung von Informationstechnologie-Arbeitsplätzen (IT-Arbeitsplätzen) für pädagogisch-fachliche Einsatzbereiche an berufsbildenden mittleren und höheren Schulen, an allgemein bildenden höheren Schulen, an den Bildungsanstalten für Kindergartenpädagogik und an den Bildungsanstalten für Sozialpädagogik sowie am Bundes-Blindenerziehungsinstitut und am Bundesinstitut für Gehörlosenbildung betraut, ist diese Tätigkeit in dem in Abs. 2 angeführten Ausmaß der Unterrichtserteilung gleichzuhalten. Diese Betreuung umfasst im pädagogisch-fachlichen Bereich insbesondere
+§ 4. (1) Ist eine Vertragslehrperson mit der pädagogischen Betreuung von Informationstechnologie-Arbeitsplätzen (IT-Arbeitsplätzen) für pädagogisch-fachliche Einsatzbereiche an berufsbildenden mittleren und höheren Schulen, an allgemein bildenden höheren Schulen sowie am Bundes-Blindenerziehungsinstitut und am Bundesinstitut für Gehörlosenbildung betraut, ist diese Tätigkeit in dem in Abs. 2 angeführten Ausmaß der Unterrichtserteilung gleichzuhalten. Diese Betreuung umfasst im pädagogisch-fachlichen Bereich insbesondere
 - 1. die Betreuung von IT-Anlagen für alle Unterrichtsbereiche und pädagogische Maßnahmen am Schulstandort, vor allem auch hinsichtlich wichtiger und abschließender Prüfungen, und die Durchführung einer standortbezogenen Internetpolicy einschließlich eines Ausbildungsübereinkommens für die Schülerinnen und Schüler,
 - 2. die unterrichtsorganisatorische Betreuung des IT-Unterrichts und die Umsetzung einer zeitgemäßen Medienpädagogik,
 - 3. die Betreuung der Lehrpersonen sowie der Schülerinnen und Schüler im e-learning-, Web- und IT-Betrieb der Schule unter besonderer Beachtung von Sicherheitsmaßnahmen inventarisierter IT-Arbeitsplätze,
@@ -136,15 +136,15 @@ Die Anzahl der Schülerinnen und Schüler bemisst sich für das jeweilige Schulj
 § 8. Werden dieselben IT-Arbeitsplätze von mehreren Schulen gemeinsam benutzt, so darf die Gesamtgleichhaltung gemäß den §§ 4 bis 6 nur einmal erfolgen, wobei im Fall der §§ 5 und 6 die Schülerinnen und Schüler der betreffenden Schulen zusammenzuzählen sind.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40177684","since":"2015-09-01"} -->
+<!-- {"label":"§ 9","id":"NOR40192152","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
 § 9. (1) Ist eine Vertragslehrperson mit der Betreuung einer nach dem Modell „Schulbibliothek an höheren Schulen unter Mitarbeit von Schülern“ eingerichteten Schulbibliothek an allgemein bildenden höheren Schulen oder (gemeinsam für mehr als eine Schule) an Schulzentren, denen eine allgemein bildende höhere Schule angehört, betraut, ist diese Tätigkeit in folgendem Ausmaß der Unterrichtserteilung gleichzuhalten:
 - 1. als 7,293 Wochenstunden die Betreuung einer Schulbibliothek der Größenklasse I (bis 600 Schülerinnen und Schüler, rund 5000 Bände, wöchentliche Öffnungszeit: neun Stunden),
 - 2. als 9,116 Wochenstunden die Betreuung einer Schulbibliothek der Größenklasse II (über 600 Schülerinnen und Schüler, rund 7500 Bände, wöchentliche Öffnungszeit: elf Stunden),
 - 3. als 10,94 Wochenstunden die Betreuung einer Schulbibliothek der Größenklasse III (über 1000 Schülerinnen und Schüler, rund 10000 Bände, wöchentliche Öffnungszeit: 13,5 Stunden).
-(2) Ist eine Vertragslehrperson mit der Betreuung einer nach dem Modell „Schulbibliothek an Bildungsanstalten für Kindergartenpädagogik/Bildungsanstalten für Sozialpädagogik unter Mitarbeit von Schülern“ eingerichteten Schulbibliothek an Bildungsanstalten für Kindergartenpädagogik oder Bildungsanstalten für Sozialpädagogik oder (gemeinsam für mehr als eine Schule) an Schulzentren, denen eine Bildungsanstalt und eine berufsbildende mittlere oder höhere Schule angehört, betraut, ist diese Tätigkeit gemäß Abs. 1 der Unterrichtserteilung gleichzuhalten, wenn die Schule bzw. die Schulen gemeinsam mehr als 300 Schülerinnen und/oder Schüler aufweist bzw. aufweisen.
+(Anm.: § 2 aufgehoben durch Art. 17 Z 2, BGBl. II Nr. 90/2017)
 (3) Ist eine Vertragslehrperson mit der Betreuung einer nach dem Modell „Schulbibliothek an berufsbildenden mittleren und höheren Schulen“ eingerichteten Schulbibliothek an einer berufsbildenden mittleren oder höheren Schule oder (gemeinsam für mehr als eine Schule) an Schulzentren, denen nur berufsbildende mittlere oder höhere Schulen angehören, betraut, ist diese Tätigkeit gemäß Abs. 1 der Unterrichtserteilung gleichzuhalten, wenn die Schule bzw. das Schulzentrum mehr als 300 Schülerinnen und/oder Schüler aufweist.
-(4) Das in den Abs. 1 bis 3 für die jeweilige Größenklasse festgelegte Gleichhaltungsausmaß erhöht sich für die Betreuung von Bibliotheken, zu deren Betreuungsbereich neben anderen Schülerinnen und Schülern zusätzlich Schülerinnen und Schüler an mittleren und höheren Schulen für Berufstätige, § 5 des Schulzeitgesetzes 1985 (im Folgenden: Abendschülerinnen und Abendschüler) gehören, sodass neben den Öffnungszeiten der Schulbibliothek tagsüber auch Öffnungszeiten an bestimmten Abenden erforderlich sind, in folgendem Ausmaß:
+(4) Das in den Abs. 1 bis 3 für die jeweilige Größenklasse festgelegte Gleichhaltungsausmaß erhöht sich für die Betreuung von Bibliotheken, zu deren Betreuungsbereich neben anderen Schülerinnen und Schülern zusätzlich Schülerinnen und Schüler an mittleren und höheren Schulen für Berufstätige, § 5 des Schulzeitgesetzes 1985, BGBl. Nr. 77/1985, (im Folgenden: Abendschülerinnen und Abendschüler) gehören, sodass neben den Öffnungszeiten der Schulbibliothek tagsüber auch Öffnungszeiten an bestimmten Abenden erforderlich sind, in folgendem Ausmaß:
 - 1. bei bis zu 100 Abendschülerinnen und -schüler um 0,608 Wochenstunden (zusätzliche wöchentliche Öffnungszeit: eine Stunde),
 - 2. bei 101 bis 200 Abendschülerinnen und -schüler um 1,216 Wochenstunden (zusätzliche wöchentliche Öffnungszeit: zwei Stunden),
 - 3. bei 201 bis 300 Abendschülerinnen und -schüler um 1,823 Wochenstunden (zusätzliche wöchentliche Öffnungszeit: drei Stunden),
@@ -165,6 +165,7 @@ Die Anzahl der Schülerinnen und Schüler bemisst sich für das jeweilige Schulj
 § 11. Soweit die Betreuung von Aufgaben durch andere Bedienstete als Vertragsbedienstete im Pädagogischen Dienst oder Lehrpersonen, die nicht dem Abschnitt II des VBG unterliegen, erfolgt, ist eine Gleichhaltung solcher Aufgaben mit der Unterrichtserteilung ausgeschlossen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40177687","since":"2015-09-01"} -->
+<!-- {"label":"§ 12","id":"NOR40192153","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
-§ 12. Diese Verordnung tritt mit 1. September 2015 in Kraft. § 3 in der Fassung der Verordnung BGBl. II Nr. 448/2015 tritt mit Ablauf des 31. August 2019 außer Kraft.
+§ 12. (1) Diese Verordnung tritt mit 1. September 2015 in Kraft. § 3 in der Fassung der Verordnung BGBl. II Nr. 448/2015 tritt mit Ablauf des 31. August 2019 außer Kraft.
+(2) § 4 Abs. 1, § 9 Abs. 4 und § 12 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 90/2017 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig tritt § 9 Abs. 2 außer Kraft.
