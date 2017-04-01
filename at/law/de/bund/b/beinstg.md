@@ -626,7 +626,7 @@ im Wege der automationsunterstützten Datenverarbeitung erlassen worden sind, ka
 § 21. Wer trotz nachweislicher Aufforderung durch das Bundesamt für Soziales und Behindertenwesen die Abschrift des Verzeichnisses über die Beschäftigung von begünstigten Behinderten (§ 2) bzw. von Inhabern einer Amtsbescheinigung oder eines Opferausweises (§ 5 Abs. 3) gemäß § 16 Abs. 2 nicht vorlegt, wer in die Verzeichnisabschrift vorsätzlich unwahre Angaben aufnimmt oder wer die Anzeigeverpflichtung nach § 15 Abs. 2 verletzt, begeht, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 727 Euro zu bestrafen. Die Geldstrafen fließen dem Ausgleichstaxfonds zu.
 
 ## Art. 2 § 22
-<!-- {"label":"Art. 2 § 22","id":"NOR40149380","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
+<!-- {"label":"Art. 2 § 22","id":"NOR40190988","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Mitwirkung bei der Durchführung des Gesetzes**
 § 22. (1) Alle Behörden, Ämter, Anstalten und Körperschaften des öffentlichen Rechtes sind verpflichtet, im Ermittlungsverfahren zur Durchführung dieses Bundesgesetzes mitzuwirken.
@@ -635,7 +635,7 @@ im Wege der automationsunterstützten Datenverarbeitung erlassen worden sind, ka
 (4) Das Bundesministerium für Arbeit, Soziales und Konsumentenschutz und das Bundesamt für Soziales und Behindertenwesen sind insoweit zur Verwendung von personenbezogenen Daten im Sinne des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, betreffend Dienstgeber, einschließlich deren Dienstnehmer, begünstigte Personen (§§ 2 und 5 Abs. 3), Förderungswerber (§ 10a), Integrative Betriebe (§ 11) sowie Ausbildungseinrichtungen (§ 11a) ermächtigt, als dies zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben (§§ 1, 6, 7k, 7l, 7m, 7n, 8, 8a, 9, 9a, 10, 10a, 11, 11a, 12, 14, 15, 17, 17a, 18 und 26) eine wesentliche Voraussetzung ist. Daten betreffend eine Behinderung im Sinne der Z 3 dürfen vom Bundesministerium für Arbeit, Soziales und Konsumentenschutz und dem Bundesamt für Soziales und Behindertenwesen nur für Zwecke der Angelegenheiten der Feststellung des Grades der Behinderung und der Zugehörigkeit zum Kreis der begünstigten Behinderten (§§ 2 und 14), der Schlichtungsverfahren (§§ 7k, 7l, 7m, 7n), der Zustimmung zur Kündigung (§ 8) sowie der Gewährung von Fördermaßnahmen und Unterstützungsmaßnahmen (§§ 6, 10a, 11, 11a und 15) verarbeitet werden. Für Zwecke der Angelegenheiten der Überprüfung der Beschäftigungspflicht (§§ 1, 9, 9a, 16 bis 18) dürfen vom Bundesministerium für Arbeit, Soziales und Konsumentenschutz und dem Bundesamt für Soziales und Behindertenwesen die Daten im Sinne der Z 3 betreffend die Zugehörigkeit zum Kreis der begünstigten Behinderten verarbeitet werden. Verpflichtungen, die sich auf Grund anderer Rechtsvorschriften ergeben, bleiben unberührt.
 Die in Frage kommenden Datenarten sind:
 - 1. Stammdaten der begünstigten Personen, einschließlich antragstellender Personen (§§ 2 und 5 Abs. 3) und Förderungswerber (§ 10a):
-  - a) Namen (Vornamen, Nachnamen),
+  - a) Namen (Vornamen, Familiennamen),
   - b) Sozialversicherungsnummer und Geburtsdatum,
   - c) Geschlecht,
   - d) Staatsangehörigkeit, Aufenthalts- und Arbeitsberechtigungen,
