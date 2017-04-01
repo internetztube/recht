@@ -137,12 +137,12 @@ language_status: "official"
 (2) In den Fällen des § 4 Abs. 2 Z 5 bis 7 und ansonsten bei Bedarf ist zur Gewährleistung der bestmöglichen Ausbildung ein auf die Bedürfnisse der jeweiligen Jugendlichen abgestimmter Perspektiven- und Betreuungsplan zu erstellen. Diese Aufgabe obliegt abhängig von der Zielgruppe dem AMS oder dem SMS und kann von diesen an Beratungs- oder Betreuungseinrichtungen übertragen werden. Bei der Erstellung des Perspektiven- und Betreuungsplans ist zu erörtern, ob die Möglichkeit besteht, dass der Schulbesuch oder eine Lehre fortgesetzt oder neu aufgenommen werden kann, oder, wenn dies nicht möglich ist, in welcher Weise die Ausbildungspflicht erfüllt werden kann. Dies hat – soweit erforderlich oder zweckmäßig – in Zusammenarbeit mit in Betracht kommenden Schulen, Erwachsenenbildungseinrichtungen, Lehr- und Ausbildungsbetrieben, Lehrlingsstellen, Trägern der Kinder- und Jugendhilfe, Jugendeinrichtungen und sonstigen Beratungs- und Betreuungseinrichtungen zu erfolgen. Die Schulen haben im Rahmen der Erstellung des Perspektiven- und Betreuungsplanes ihre Unterstützung zu leisten und soweit dies zweckmäßig ist, die Wiederaufnahme oder Fortsetzung eines Schulbesuches zu ermöglichen. Die Lehrlingsstellen haben bei der Umsetzung des Perspektiven- und Betreuungsplanes ihre Unterstützung zu leisten und, soweit dies zweckmäßig ist, die Wiederaufnahme oder Fortsetzung einer Lehrausbildung zu ermöglichen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40185564","since":"2016-08-01"} -->
+<!-- {"label":"§ 15","id":"NOR40190978","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Datenverarbeitungen**
 § 15. (1) Das SMS und die Koordinierungsstellen sind zur Verarbeitung von personenbezogenen Daten im Sinne des Datenschutzgesetzes, BGBl. I Nr. 165/1999, insoweit ermächtigt, als diese zur Erfüllung der gesetzlichen Aufgaben eine wesentliche Voraussetzung sind. Eine gegenseitige Übermittlung der Daten ist zulässig. Die in Frage kommenden Datenarten sind:
 - 1. Stammdaten der Jugendlichen:
-  - a) Namen (Vornamen, Nachnamen),
+  - a) Namen (Vornamen, Familiennamen),
   - b) Sozialversicherungsnummer und Geburtsdatum,
   - c) Geschlecht,
   - d) Staatsangehörigkeit und Aufenthaltsberechtigungen,
@@ -164,7 +164,7 @@ language_status: "official"
   - a) Pläne und Ergebnisse der Betreuung,
   - b) Hindernisse, welche die Betreuung erschweren oder verhindern,
 - 4. Stammdaten der Eltern oder sonstigen Erziehungsberechtigten:
-  - a) Namen (Vornamen, Nachnamen),
+  - a) Namen (Vornamen, Familiennamen),
   - b) Sozialversicherungsnummer und Geburtsdatum,
   - c) Geschlecht,
   - d) Staatsangehörigkeit und Aufenthaltsberechtigungen,
