@@ -1138,11 +1138,11 @@ Weiters muss gewährleistet sein, dass die ausländische Zollbehörde im Falle e
 Die Daten, die in die Kategorien Z 1 bis 8 eingegeben werden, werden mit Verordnung des Bundesministers für Finanzen festgelegt.
 
 ## § 119d
-<!-- {"label":"§ 119d","id":"NOR40166828","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 119d","id":"NOR40191010","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 § 119d. (1) In der in § 119c Z 5 genannten Kategorie dürfen keine Daten zu Personen verarbeitet werden.
 (2) In den in § 119c Z 1 bis 4 genannten Kategorien dürfen nur folgende Daten zu Personen verarbeitet werden:
-- 1. Name, Geburtsname, Vornamen, frühere Nachnamen und angenommene Namen;
+- 1. Name, Geburtsname, Vornamen, frühere Familiennamen und angenommene Namen;
 - 2. Geburtsdatum und Geburtsort;
 - 3. Staatsangehörigkeit;
 - 4. Geschlecht;
@@ -1153,9 +1153,9 @@ Die Daten, die in die Kategorien Z 1 bis 8 eingegeben werden, werden mit Verordn
 - 9. vorgeschlagene Maßnahmen;
 - 10. Warncode mit Hinweis auf frühere Erkenntnisse hinsichtlich Bewaffnung, Gewalttätigkeit oder Flucht;
 - 11. amtliches Kennzeichen des Transportmittels.
-(3) In der in § 119c Z 6 genannten Kategorie dürfen nur der Nachname und der Vorname des Sachverständigen als personenbezogene Angabe verarbeitet werden.
+(3) In der in § 119c Z 6 genannten Kategorie dürfen nur der Familienname und der Vorname des Sachverständigen als personenbezogene Angabe verarbeitet werden.
 (4) In den in § 119c Z 7 und 8 genannten Kategorien dürfen nur folgende Daten zu Personen verarbeitet werden:
-- 1. Name, Geburtsname, Vornamen, frühere Nachnamen und angenommene Namen;
+- 1. Name, Geburtsname, Vornamen, frühere Familiennamen und angenommene Namen;
 - 2. Geburtsdatum und Geburtsort;
 - 3. Staatsangehörigkeit;
 - 4. Geschlecht;
@@ -1217,7 +1217,7 @@ bedroht sind, verarbeitet werden.
 (3) Der Bundesminister für Finanzen legt mit Verordnung ein Verzeichnis schwerer Zuwiderhandlungen gegen Rechtsvorschriften im Sinne von Abs. 2 fest.
 
 ## § 119k
-<!-- {"label":"§ 119k","id":"NOR40166835","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 119k","id":"NOR40191011","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Betrieb und Nutzung des Aktennachweissystems für Zollzwecke**
 § 119k. (1) Das Aktennachweissystem umfasst folgende Kategorien von Daten:
@@ -1229,7 +1229,7 @@ bedroht sind, verarbeitet werden.
 - 3. den Namen, die Staatsangehörigkeit, Adresse der aktenführenden Behörde zusammen mit dem Aktenzeichen.
 Die in Z 1 bis 3 genannten Daten werden für jede Person oder jedes Unternehmen in einem gesonderten Datensatz eingegeben. Eine Verknüpfung der Datensätze ist nicht zulässig.
 (2) Im Aktennachweissystem dürfen nur folgende Daten zu Personen und Unternehmen gemäß Abs. 1 Z 1 verarbeitet werden:
-- 1. bei Personen: Nachname, Geburtsname, Vornamen, frühere Nachnamen und angenommene Namen, Geburtsdatum und Geburtsort, Staatsangehörigkeit und Geschlecht;
+- 1. bei Personen: Familienname, Geburtsname, Vornamen, frühere Familiennamen und angenommene Namen, Geburtsdatum und Geburtsort, Staatsangehörigkeit und Geschlecht;
 - 2. bei Unternehmen: Firma, der im Geschäftsverkehr benutzte Firmenname, Anschrift und Umsatzsteuer-Identifikationsnummer sowie Verbrauchsteuer-Registriernummer.
 (3) Die Verarbeitung von Daten im Aktennachweissystem für Zollzwecke hat nicht zu erfolgen wenn dadurch
 - 1. die öffentliche Ordnung oder andere wesentliche Interessen beeinträchtigt würden
@@ -1237,11 +1237,11 @@ Die in Z 1 bis 3 genannten Daten werden für jede Person oder jedes Unternehmen 
 - 3. eine laufende Ermittlung beeinträchtigt würde.
 
 ## § 119l
-<!-- {"label":"§ 119l","id":"NOR40166836","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 119l","id":"NOR40191012","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 § 119l. (1) Die gemäß § 58 Abs. 1 lit. a und b FinStrG zuständigen Zollämter und die gemäß § 119g Abs. 3 ermächtigten Behörden sind berechtigt, Daten in das Aktennachweissystem für Zollzwecke einzugeben und abzufragen.
 (2) Eine Abfrage im Aktennachweissystem für Zollzwecke enthält folgende personenbezogene Daten:
-- 1. bei Personen: den Vornamen und/oder den Nachnamen und/ oder den Geburtsnamen und/oder frühere Nachnamen und/ oder angenommene Namen und/oder das Geburtsdatum;
+- 1. bei Personen: den Vornamen und/oder den Familiennamen und/ oder den Geburtsnamen und/oder frühere Familiennamen und/ oder angenommene Namen und/oder das Geburtsdatum;
 - 2. bei Unternehmen: die Firma und/oder den im Geschäftsverkehr benutzten Firmennamen und/oder die Anschrift und/ oder die Umsatzsteuer-Identifikationsnummer und/oder die Verbrauchsteuer-Registriernummer.
 
 ## § 119m
