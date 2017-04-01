@@ -2144,11 +2144,11 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von den in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
 
 ## § 159e
-<!-- {"label":"§ 159e","id":"NOR40123312","since":"2010-12-15","amended_by":"BGBl. I Nr. 102/2010"} -->
+<!-- {"label":"§ 159e","id":"NOR40190976","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Mitwirkung der Abgabenbehörden des Bundes hinsichtlich des Bezuges ausländischer Renten (§ 22b)**
 § 159e. (1) Die Abgabenbehörden des Bundes haben der Versicherungsanstalt und den pensionsauszahlenden Stellen nach Maßgabe des Abs. 3 zu Personen, die eine ausländische Rente (§ 22b Abs. 1) beziehen oder eine solche bezogen haben und die Anspruch auf Leistungen eines Krankenversicherungsträgers haben, aus den bei ihnen vorhandenen und aus einer Abgabenerklärung unmittelbar ableitbaren Daten folgende Angaben zu übermitteln:
-- 1. Namen (Familien- oder Nachname und Vorname), Anschrift, Geburtsdatum, in- und ausländische Sozialversicherungsnummer;
+- 1. Namen (Familienname und Vorname), Anschrift, Geburtsdatum, in- und ausländische Sozialversicherungsnummer;
 - 2. Art und Höhe der ausländischen Rentenbezüge;
 - 3. rentenauszahlende Stelle.
 (2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges von Leistungen und für die Feststellung von Beitragspflichten nach diesem Bundesgesetz verwendet werden.
