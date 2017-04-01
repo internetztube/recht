@@ -239,7 +239,7 @@ zu informieren. Im Rahmen der Aufklärung über die Kosten der Behandlung ist in
 (7) Für die vorübergehende Erbringung von Dienstleistungen in einem gehobenen medizinisch-technischen Dienst gemäß § 8a ist die Begründung eines Berufssitzes in Österreich nicht erforderlich.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40179747","since":"2016-06-01","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 8a","id":"NOR40191127","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Vorübergehende Erbringung von Dienstleistungen**
 § 8a. (1) Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die einen gehobenen medizinisch-technischen Dienst in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft rechtmäßig ausüben, sind berechtigt, von ihrem ausländischen Berufssitz oder Dienstort aus im Rahmen des Dienstleistungsverkehrs vorübergehend Dienstleistungen des entsprechenden gehobenen medizinisch-technischen Dienstes in Österreich zu erbringen.
@@ -257,7 +257,7 @@ zu informieren. Im Rahmen der Aufklärung über die Kosten der Behandlung ist in
 - 1. unterliegen bei Erbringung der Dienstleistung den für in Österreich zur Berufsausübung berechtigte Angehörigen der gehobenen medizinisch-technischen Dienste geltenden Berufspflichten und
 - 2. haben die Dienstleistung unter der Berufsbezeichnung gemäß § 10 zu erbringen.
 (9) Der (Die) Landeshauptmann(-frau) hat die Bundesarbeitskammer über die gemäß Abs. 2 gemeldeten Personen innerhalb von zwei Wochen nach Abschluss des Verfahrens unter Anführung folgender Daten des Dienstleistungserbringers zu benachrichtigen:
-- 1. Vor- und Familien- bzw. Nachnamen, gegebenenfalls Geburtsname,
+- 1. Vor- und Familiennamen, gegebenenfalls Geburtsname,
 - 2. allfällige akademische Grade,
 - 3. Geburtsdatum und Geburtsort,
 - 4. Staatsangehörigkeit,
