@@ -37,14 +37,14 @@ Bei einer Expositur mit 1 bis 3 Klassen im Ausmaß von 8 Wochenstunden, mit 4 bi
 (2) Sind an einer Schule jeweils mehrere Lehrer mit der Wahrnehmung der in Z 1 bis 3 genannten Tätigkeiten betraut, so ist die in diesen Ziffern bestimmte Gesamteinrechnung auf diese Lehrer in aliquotem Ausmaß aufzuteilen. Die in Abs. 1 Z 3 vorgesehene Einrechnung je Schülerin bzw. je Schüler gebührt für Abschlussklassen bis zum Beginn der Hauptferien.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40111373","since":"2009-09-01","amended_by":"BGBl. II Nr. 358/2009"} -->
+<!-- {"label":"§ 4","id":"NOR40192130","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
 § 4. (1) Für
 - 1. Gymnasien für Berufstätige, Realgymnasien für Berufstätige und Wirtschaftskundliche Realgymnasien für Berufstätige,
 - 2. Höhere technische und gewerbliche Lehranstalten für Berufstätige und
 - 3. Handelsakademien für Berufstätige
 sind, sofern es sich um öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Schulen handelt, denen der Bund Subventionen zum Personalaufwand gemäß Abschnitt IV des Privatschulgesetzes, BGBl. Nr. 244/1962, gewährt, Studienkoordinatoren zu bestellen, wenn für diese Schulen keine andragogischen Berater, Fernstudien- oder Fachkoordinatoren oder Abteilungsvorstände für Berufstätigen-Abteilungen bestehen.
-(2) Die Tätigkeit eines Lehrers als Studienkoordinator gemäß § 52 des Bundesgesetzes, mit dem die Unterrichtsordnung für Schulen für Berufstätige erlassen wird (Schulunterrichtsgesetz für Berufstätige – SchUG-B), BGBl. I Nr. 33/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 99/1999, an einer Schule im Sinne des Abs. 1 ist im folgenden Ausmaß in die Lehrverpflichtung einzurechnen:
+(2) Die Tätigkeit eines Lehrers als Studienkoordinator gemäß § 52 des Bundesgesetzes, mit dem die Unterrichtsordnung für Schulen für Berufstätige, Kollegs und Vorbereitungslehrgänge erlassen wird (Schulunterrichtsgesetz für Berufstätige, Kollegs und Vorbereitungslehrgänge – SchUG-BKV), BGBl. I Nr. 33/1997, an einer Schule im Sinne des Abs. 1 ist im folgenden Ausmaß in die Lehrverpflichtung einzurechnen:
 - 1. Bei einer Anzahl von 60 bis einschließlich 100 Schülern im Ausmaß von 0,5 Werteinheiten,
 - 2. bei einer Anzahl von 101 bis einschließlich 200 Schülern im Ausmaß von 1 Werteinheit,
 - 3. bei einer Anzahl von 201 bis einschließlich 300 Schülern im Ausmaß von 1,5 Werteinheiten,
@@ -68,9 +68,9 @@ sind, sofern es sich um öffentliche oder mit dem Öffentlichkeitsrecht ausgesta
 (4) Jede Fachrichtung einer Höheren technischen oder gewerblichen Lehranstalt eingegliederten technischen oder gewerblichen Fachschule ist als eine Fachrichtung im Sinne des Abs. 1 Z 6 zu werten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40164777","since":"2014-09-01","amended_by":"BGBl. II Nr. 212/2014"} -->
+<!-- {"label":"§ 6","id":"NOR40192131","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
-§ 6. (1) Die pädagogische Betreuung von Informationstechnologie-Arbeitsplätzen (IT-Arbeitsplätzen) für pädagogisch-fachliche Einsatzbereiche an berufsbildenden mittleren und höheren Schulen, an allgemein bildenden höheren Schulen, an den Bildungsanstalten für Kindergartenpädagogik und an den Bildungsanstalten für Sozialpädagogik sowie am Bundes-Blindenerziehungsinstitut und am Bundesinstitut für Gehörlosenbildung ist in dem in Abs. 2 angeführten Ausmaß in die Lehrverpflichtung einzurechnen. Diese Betreuung umfasst im pädagogisch-fachlichen Bereich insbesondere
+§ 6. (1) Die pädagogische Betreuung von Informationstechnologie-Arbeitsplätzen (IT-Arbeitsplätzen) für pädagogisch-fachliche Einsatzbereiche an berufsbildenden mittleren und höheren Schulen, an allgemein bildenden höheren Schulen sowie am Bundes-Blindenerziehungsinstitut und am Bundesinstitut für Gehörlosenbildung ist in dem in Abs. 2 angeführten Ausmaß in die Lehrverpflichtung einzurechnen. Diese Betreuung umfasst im pädagogisch-fachlichen Bereich insbesondere
 - 1. die Betreuung von IT-Anlagen für alle Unterrichtsbereiche und pädagogische Maßnahmen am Schulstandort, vor allem auch hinsichtlich wichtiger und abschließender Prüfungen, und die Durchführung einer standortbezogenen Internetpolicy einschließlich eines Ausbildungsübereinkommens für die Schülerinnen und Schüler,
 - 2. die unterrichtsorganisatorische Betreuung des IT-Unterrichts und die Umsetzung einer zeitgemäßen Medienpädagogik,
 - 3. die Betreuung der Lehrkräfte sowie der Schülerinnen und Schüler im e-learning-, Web- und IT-Betrieb der Schule unter besonderer Beachtung von Sicherheitsmaßnahmen inventarisierter IT-Arbeitsplätze,
@@ -115,9 +115,9 @@ Die Anzahl der Schülerinnen und Schüler bemisst sich für das jeweilige Schulj
 (6) Die Einrechnungen in die Lehrverpflichtung gemäß Abs. 3 und 4 gebühren zusätzlich zu den sich gemäß den Abs. 1 und 2 für die genannten Schulen ergebenden Einrechnungen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40164778","since":"2014-09-01","amended_by":"BGBl. II Nr. 212/2014"} -->
+<!-- {"label":"§ 7","id":"NOR40192132","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
-§ 7. Die pädagogisch-fachliche Betreuung der für den lehrplanmäßigen Unterricht an Handelsakademien, Handelsschulen, deren Sonderformen sowie an Lehranstalten für Tourismus (nicht jedoch dem Vorbereitungslehrgang für Tourismus), an Lehranstalten für wirtschaftliche Berufe und an Lehranstalten für Mode und Bekleidungstechnik und für künstlerische Gestaltung erforderlichen facheinschlägigen betriebswirtschaftlichen und im Rechnungswesen eingesetzten serverunterstützten Software und webbasierten Arbeitsumgebungen wie mySAP, einschließlich der laufend zu aktualisierenden Programme und Datenbestände (beispielsweise im computerunterstützten Rechnungswesen: Finanzbuchführung, Anlagenbuchführung, Fakturierung, Kostenrechnung und Personalverrechnung) sowie der für die Ausbildungsschwerpunkte notwendigen facheinschlägigen praxisrelevanten Anwendersoftware wie Kundenbetreuungs-, Buchungs- und Rezeptionsprogramme und eCommerce-Plattformen, ist zusätzlich zu den gemäß §§ 6 bzw. 6a gebührenden Einrechnungen wie folgt in die Lehrverpflichtung einzurechnen:
+§ 7. Die pädagogisch-fachliche Betreuung der für den lehrplanmäßigen Unterricht an Handelsakademien, Handelsschulen, deren Sonderformen sowie an Lehranstalten für Tourismus (nicht jedoch dem Vorbereitungslehrgang für Tourismus), an Lehranstalten für wirtschaftliche Berufe und an Lehranstalten für Mode und Bekleidungstechnik und für künstlerische Gestaltung erforderlichen facheinschlägigen betriebswirtschaftlichen und im Rechnungswesen eingesetzten serverunterstützten Software und webbasierten Arbeitsumgebungen wie mySAP, einschließlich der laufend zu aktualisierenden Programme und Datenbestände (beispielsweise im computerunterstützten Rechnungswesen: Finanzbuchführung, Anlagenbuchführung, Fakturierung, Kostenrechnung und Personalverrechnung) sowie der für die Ausbildungsschwerpunkte notwendigen facheinschlägigen praxisrelevanten Anwendersoftware wie Kundenbetreuungs-, Buchungs- und Rezeptionsprogramme und eCommerce-Plattformen, ist zusätzlich zu den gemäß § 6 gebührenden Einrechnungen wie folgt in die Lehrverpflichtung einzurechnen:
 | Anzahl der Schülerinnen und Schüler je Schulstandort | Werteinheiten |
 | bis 150 | 1,105 |
 | 151 bis 300 | 1,658 |
@@ -147,12 +147,17 @@ Die Anzahl der Schülerinnen und Schüler bemisst sich für das jeweilige Schulj
 § 9. Sind an einer Schule mehrere Lehrer mit der Betreuung von IT-Arbeitsplätzen befasst, so sind die nach den §§ 6 bis 8 bestimmten Einrechnungen auf diese Lehrer unter Bedachtnahme auf die übertragenen Aufgaben aufzuteilen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40164779","since":"2014-09-01","amended_by":"BGBl. II Nr. 212/2014"} -->
+<!-- {"label":"§ 10","id":"NOR40192133","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
-§ 10. Werden dieselben IT-Arbeitsplätze von mehreren Schulen gemeinsam benutzt, so darf die Gesamteinrechnung gemäß den §§ 6 bis 8 nur einmal erfolgen, wobei im Fall der §§ 6 und 7 bzw. §§ 6a und 7 die Schülerinnen und Schüler der betreffenden Schulen zusammenzuzählen sind.
+§ 10. Werden dieselben IT-Arbeitsplätze von mehreren Schulen gemeinsam benutzt, so darf die Gesamteinrechnung gemäß den §§ 6 bis 8 nur einmal erfolgen, wobei im Fall der §§ 6 und 7 die Schülerinnen und Schüler der betreffenden Schulen zusammenzuzählen sind.
+
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR40192135","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
+
+§ 10a. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40164780","since":"2014-08-30","amended_by":"BGBl. II Nr. 212/2014"} -->
+<!-- {"label":"§ 11","id":"NOR40192134","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
 § 11. (1) Diese Verordnung tritt mit 1. Dezember 2004 in Kraft.
 (2) Die Verordnung des Bundesministers für Unterricht und Kunst vom 29. Juni 1973 über die Einrechnung von Nebenleistungen in die Lehrverpflichtung der Bundeslehrer, BGBl. Nr. 346/1973 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000, und die Verordnung des Bundesministers für Unterricht, Kunst und Sport über das Ausmaß der Lehrverpflichtung der Bundeslehrer an Pädagogischen Akademien, Berufspädagogischen Akademien und Pädagogischen Instituten, BGBl. Nr. 688/1990 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000, treten mit Ablauf des 30. November 2004 außer Kraft.
@@ -163,3 +168,4 @@ Die Anzahl der Schülerinnen und Schüler bemisst sich für das jeweilige Schulj
 (5) § 3 Abs. 2 sowie § 14 Abs. 4 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 288/2011 treten mit 31. August 2011 in Kraft.
 (6) § 14 Abs. 4 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 251/2013 tritt mit dem der Kundmachung folgenden Tag in Kraft; §§ 11, 12 und 13 dieser Verordnung treten mit Ablauf des 30. September 2013 außer Kraft.
 (7) Der Titel, §§ 6, 6a, 7 und 10 in der Fassung der Verordnung BGBl. II Nr. 212/2014 treten mit 1. September 2014 in Kraft. § 6a in der Fassung der Verordnung BGBl. II Nr. 212/2014 tritt mit Ablauf des 31. August 2015 außer Kraft.
+(8) § 4 Abs. 2, § 6 Abs. 1, § 7, § 10 und § 10a in der Fassung der Verordnung BGBl. II Nr. 90/2017 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
