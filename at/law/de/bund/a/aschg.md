@@ -1556,7 +1556,7 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter von Österreichs Ener
 (2) Eisenbahnunternehmen mit Sitz im Ausland, deren Fahrzeuge auf dem österreichischen Schienennetz verkehren, kann im Wege des Triebfahrzeugführers oder des Personals eines Fahrzeuges des Unternehmens wirksam zugestellt werden.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40130050","since":"2012-04-01","amended_by":"BGBl. I Nr. 51/2011"} -->
+<!-- {"label":"§ 97","id":"NOR40185952","since":"2017-04-01","amended_by":"BGBl. I Nr. 72/2016"} -->
 
 **Meldung von Bauarbeiten**
 § 97. (1) Arbeitgeber sind verpflichtet, dem zuständigen Arbeitsinspektorat Bauarbeiten, die voraussichtlich länger als fünf Arbeitstage dauern, nachweislich zu melden. Zum Zweck der Kontrolle von Baustellen ist die Meldung auch an die Bauarbeiter-Urlaubs- und Abfertigungskasse (§ 14 des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes – BUAG, BGBl. Nr. 414/1972) zu übermitteln.
@@ -1566,7 +1566,7 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter von Österreichs Ener
 (5) Werden auf einer Baustelle Bauarbeiten von mehreren Arbeitgebern unmittelbar aufeinanderfolgend ausgeführt, obliegt die Meldepflicht jenem Arbeitgeber, der zuerst mit den Arbeiten auf der Baustelle beginnt.
 (6) Mit besonderen Gefahren verbundene Bauarbeiten sind abweichend von Abs. 4 und 5 jedenfalls gesondert durch die betreffenden Arbeitgeber zu melden.
 (7) Bauarbeiten, bei denen die Arbeitnehmer Einwirkungen von schwachgebundenen Asbestprodukten ausgesetzt sein können, sind abweichend von Abs. 1 und 4 bis 6 unabhängig von ihrer Dauer zu melden. Die Meldung hat auch Angaben über die Arbeitsweise und die zum Schutz der Arbeitnehmer vorgesehenen Maßnahmen zu enthalten. Die Meldung muß abweichend von Abs. 2 jedenfalls vor Beginn der Arbeiten erfolgen.
-(8) Meldungen nach Abs. 1, 6 und 7 können auch elektronisch mittels Webanwendung vorgenommen werden.
+(8) Erfolgt die Meldung nach Abs. 1, 6 oder 7 elektronisch mittels Webanwendung an die Baustellendatenbank (§ 31a des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes – BUAG, BGBl. Nr. 414/1972, in der geltenden Fassung), gilt sie als Meldung an das zuständige Arbeitsinspektorat. Ab 1. Jänner 2019 müssen Meldungen nach Abs. 1, 6 und 7 elektronisch mittels Webanwendung an die Baustellendatenbank erfolgen.
 
 ## § 98
 <!-- {"label":"§ 98","id":"NOR40026487","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
