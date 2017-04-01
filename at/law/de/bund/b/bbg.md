@@ -397,9 +397,9 @@ Bei gleicher sonstiger Eignung ist einem Menschen mit Behinderung bei der Bestel
 (3) Entspricht ein Behindertenpasswerber oder der Inhaber eines Behindertenpasses ohne triftigen Grund einer schriftlichen Aufforderung zum Erscheinen zu einer zumutbaren ärztlichen Untersuchung nicht, verweigert er eine für die Entscheidungsfindung unerlässliche ärztliche Untersuchung oder weigert er sich, die zur Durchführung des Verfahrens unerlässlichen Angaben zu machen, ist das Verfahren einzustellen. Er ist nachweislich auf die Folgen seines Verhaltens hinzuweisen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40163654","since":"2014-08-12","amended_by":"BGBl. I Nr. 66/2014"} -->
+<!-- {"label":"§ 42","id":"NOR40190951","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
-§ 42. (1) Der Behindertenpass hat den Vornamen sowie den Familien- oder Nachnamen, das Geburtsdatum eine allfällige Versicherungsnummer und den festgestellten Grad der Behinderung oder der Minderung der Erwerbsfähigkeit zu enthalten und ist mit einem Lichtbild auszustatten. Zusätzliche Eintragungen, die dem Nachweis von Rechten und Vergünstigungen dienen, sind auf Antrag des behinderten Menschen zulässig. Die Eintragung ist vom Bundesamt für Soziales und Behindertenwesen vorzunehmen.
+§ 42. (1) Der Behindertenpass hat den Vornamen sowie den Familiennamen, das Geburtsdatum eine allfällige Versicherungsnummer und den festgestellten Grad der Behinderung oder der Minderung der Erwerbsfähigkeit zu enthalten und ist mit einem Lichtbild auszustatten. Zusätzliche Eintragungen, die dem Nachweis von Rechten und Vergünstigungen dienen, sind auf Antrag des behinderten Menschen zulässig. Die Eintragung ist vom Bundesamt für Soziales und Behindertenwesen vorzunehmen.
 (2) Der Behindertenpaß ist unbefristet auszustellen, wenn keine Änderung in den Voraussetzungen zu erwarten ist.
 
 ## § 43
@@ -470,7 +470,7 @@ Bei gleicher sonstiger Eignung ist einem Menschen mit Behinderung bei der Bestel
 (2) Die Träger der Sozialversicherung sind verpflichtet, auf Ersuchen des Bundesamtes für Soziales und Behindertenwesen in Ermittlungsverfahren im Sinne dieses Bundesgesetzes mitzuwirken. Im Rahmen dieser Mitwirkungspflicht haben sie für die im Folgenden genannten Zwecke die erforderlichen Daten im Sinne des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, betreffend Generalien der Antragswerber, Versicherungsnummer, Minderung der Erwerbsfähigkeit/Grad der Behinderung, Gesundheitsschädigungen sowie Art und Höhe von Geldleistungen an das Bundesamt für Soziales und Behindertenwesen zum Zweck der Gewährung von Zuwendungen aus dem Unterstützungsfonds für Menschen mit Behinderung, der Ausstellung eines Behindertenpasses, Förder-, Beratungs- und Unterstützungsmaßnahmen oder der Einräumung einer Fahrpreisermäßigung zu übermitteln.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40149403","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
+<!-- {"label":"§ 53","id":"NOR40190952","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Ermittlung und Verarbeitung von Daten**
 § 53. (1) Die zur Durchführung des Behinderteneinstellungsgesetzes automationsunterstützt verarbeiteten Daten über begünstigte Personen und Förderungswerber betreffend Name, Adresse, Versicherungsnummer, Grad der Behinderung, Gesundheitsschädigungen und Einkommen dürfen vom Bundesamt für Soziales und Behindertenwesen zu den im § 52 Abs. 2 angeführten Zwecken verwendet werden.
@@ -478,7 +478,7 @@ Bei gleicher sonstiger Eignung ist einem Menschen mit Behinderung bei der Bestel
 (3) Das Bundesministerium für Arbeit, Soziales und Konsumentenschutz und das Bundesamt für Soziales und Behindertenwesen sind insoweit zur Verwendung von personenbezogenen Daten im Sinne des Datenschutzgesetzes 2000 ermächtigt, als dies zur Erfüllung der ihnen gesetzlich zum Zweck der Angelegenheiten der Gewährung von Zuwendungen aus dem Unterstützungsfonds für Menschen mit Behinderung, der Ausstellung eines Behindertenpasses, der Einräumung einer Fahrpreisermäßigung oder der Vollziehung dieses Bundesgesetzes übertragenen Aufgaben eine wesentliche Voraussetzung ist. Daten betreffend eine Behinderung im Sinne der Z 3 dürfen vom Bundesministerium für Arbeit, Soziales und Konsumentenschutz und dem Bundesamt für Soziales und Behindertenwesen nur für Zwecke der Angelegenheiten der Gewährung von Zuwendungen aus dem Unterstützungsfonds für Menschen mit Behinderung, der Ausstellung eines Behindertenpasses, der Einräumung einer Fahrpreisermäßigung oder der Förder-, Beratungs- und Unterstützungsmaßnahmen verarbeitet werden. Verpflichtungen, die sich auf Grund anderer Rechtsvorschriften ergeben, bleiben unberührt.
 Die in Frage kommenden Datenarten sind:
 - 1. Stammdaten der Behindertenpassinhaber, einschließlich antragsstellende Personen (§§ 40ff), Beratung suchende Menschen mit Behinderung (§§14, 17) und Förderungswerber (§ 22):
-  - a) Namen (Vornamen, Nachnamen),
+  - a) Namen (Vornamen, Familiennamen),
   - b) Sozialversicherungsnummer und Geburtsdatum,
   - c) Geschlecht,
   - d) Staatsangehörigkeit, Aufenthalts- und Arbeitsberechtigungen,
