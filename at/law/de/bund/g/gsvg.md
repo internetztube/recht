@@ -3515,11 +3515,11 @@ Für die Beurteilung der Bonität können Mindest-Ratings der vom Markt anerkann
 § 229. Die Finanzämter, die Behörden der Kriegsopferversorgung und die gesetzlichen beruflichen Vertretungen der nach diesem Bundesgesetz Pflichtversicherten haben dem Versicherungsträger die für die Durchführung der Pflichtversicherung und für die Leistungsansprüche der einzelnen Versicherten bedeutenden, von diesen Stellen im Rahmen ihres Wirkungsbereiches festgestellten Tatsachen bekanntzugeben.
 
 ## § 229a
-<!-- {"label":"§ 229a","id":"NOR40120900","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 229a","id":"NOR40190970","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Mitwirkung der Abgabenbehörden des Bundes**
 § 229a. (1) Die Abgabenbehörden des Bundes haben dem Versicherungsträger auf dessen Ersuchen im Einzelfall nach Maßgabe des Abs. 3 folgende, zur Bemessung der Beiträge nach diesem Bundesgesetz erforderlichen Daten zu übermitteln:
-- 1. Vorname, Familien- oder Nachname, Anschrift, Beitragsnummer, Steuernummer, Versicherungsnummer und Geburtsdatum des Versicherten;
+- 1. Vorname, Familienname, Anschrift, Beitragsnummer, Steuernummer, Versicherungsnummer und Geburtsdatum des Versicherten;
 - 2. Einkünfte aus Land- und Forstwirtschaft;
 - 3. Einkünfte aus selbständiger Arbeit;
 - 4. Einkünfte aus Gewerbebetrieb;
@@ -3532,12 +3532,12 @@ Als Einkünfte nach den Z 2 bis 4 gelten auch ausländische Einkünfte, die im I
 (3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von in den Abs. 1 und 2 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit, Gesundheit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen. Für die Erfassung der pflichtversicherten Selbständigen sind die im Abs. 2 genannten Einkünfte (aus selbständiger Arbeit und aus Gewerbebetrieb) der Sozialversicherungsanstalt der gewerblichen Wirtschaft auch für Kalenderjahre zu übermitteln, die vor dem 1. Jänner 1998 liegen. Diese Kalenderjahre sowie das Verfahren zur Übermittlung der Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit, Gesundheit und Soziales zu bestimmen.
 
 ## § 229b
-<!-- {"label":"§ 229b","id":"NOR40120901","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 229b","id":"NOR40190971","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Mitwirkung der Abgabenbehörden des Bundes hinsichtlich land(forst)wirtschaftlicher Daten**
 § 229b. (1) Die Abgabenbehörden des Bundes haben dem Versicherungsträger nach Maßgabe des Abs. 3 folgende Daten von land(forst)wirtschaftlichem Vermögen (§ 29 des Bewertungsgesetzes) zu übermitteln:
 - 1. Ordnungsbegriff und Lagebeschreibung der wirtschaftlichen Einheit,
-- 2. Name (Familien- oder Nachname und Vorname) des Eigentümers der wirtschaftlichen Einheit mit Geburtsdatum und Anschrift sowie dessen Eigentumsanteil an der wirtschaftlichen Einheit,
+- 2. Name (Familienname und Vorname) des Eigentümers der wirtschaftlichen Einheit mit Geburtsdatum und Anschrift sowie dessen Eigentumsanteil an der wirtschaftlichen Einheit,
 - 3. Ausmaß des Einheitswertes und die im Bescheid ausgewiesenen Berechnungsgrundlagen,
 - 4. Art und Rechtsgrundlage der Änderung des Einheitswertes, Stichtag der Rechtswirksamkeit sowie Ausfertigungsdatum des Bescheides,
 - 5. Name und Anschrift eines allfälligen Zustellungsbevollmächtigten,
@@ -3546,11 +3546,11 @@ Als Einkünfte nach den Z 2 bis 4 gelten auch ausländische Einkünfte, die im I
 (3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
 
 ## § 229c
-<!-- {"label":"§ 229c","id":"NOR40120902","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 229c","id":"NOR40190972","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Mitwirkung der Abgabenbehörden des Bundes hinsichtlich des Bezuges einer Familienbeihilfe**
 § 229c. (1) Die Abgabenbehörden des Bundes haben dem Versicherungsträger nach Maßgabe des Abs. 3 folgende Daten zu übermitteln:
-Name (Familien- oder Nachname und Vorname), Versicherungsnummer und Anschrift
+Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 - 1. der Person, für die Anspruch auf Familienbeihilfe nach § 2 Abs. 1 lit. b, c und f sowie nach § 8 Abs. 4 bis 7 des Familienlastenausgleichsgesetzes 1967 besteht, und
 - 2. des Anspruchsberechtigten gemäß § 2 Abs. 2 des Familienlastenausgleichsgesetzes 1967.
 (2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges von Leistungen nach diesem Bundesgesetz verwendet werden.
@@ -3581,11 +3581,11 @@ Name (Familien- oder Nachname und Vorname), Versicherungsnummer und Anschrift
 (2) Der KünstlerSozialversicherungsfonds hat darüber hinaus dem Versicherungsträger im Einzelfall auf Anfrage die für die Wahrnehmung der Aufgaben nach den §§ 189b und 189c erforderlichen Auskünfte zu erteilen.
 
 ## § 229g
-<!-- {"label":"§ 229g","id":"NOR40134330","since":"2011-12-28","amended_by":"BGBl. I Nr. 122/2011"} -->
+<!-- {"label":"§ 229g","id":"NOR40190973","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Mitwirkung der Abgabenbehörden des Bundes hinsichtlich des Bezuges ausländischer Renten (§ 29a)**
 § 229g. (1) Die Abgabenbehörden des Bundes haben dem Versicherungsträger nach Maßgabe des Abs. 3 zu Personen, die eine ausländische Rente (§ 29a Abs. 1) beziehen oder eine solche bezogen haben und die Anspruch auf Leistungen eines Krankenversicherungsträgers haben, aus den bei ihnen vorhandenen und aus einer Abgabenerklärung unmittelbar ableitbaren Daten folgende Angaben zu übermitteln:
-- 1. Namen (Familien- oder Nachname und Vorname), Anschrift, Geburtsdatum, in- und ausländische Sozialversicherungsnummer;
+- 1. Namen (Familienname und Vorname), Anschrift, Geburtsdatum, in- und ausländische Sozialversicherungsnummer;
 - 2. Art und Höhe der ausländischen Rentenbezüge;
 - 3. rentenauszahlende Stelle.
 (2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges von Leistungen und für die Feststellung von Beitragspflichten nach diesem Bundesgesetz verwendet werden.
