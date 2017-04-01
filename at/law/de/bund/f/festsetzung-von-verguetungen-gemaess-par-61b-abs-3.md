@@ -13,9 +13,9 @@ language_status: "official"
 # Festsetzung von Vergütungen gemäß § 61b Abs. 3 des Gehaltsgesetzes 1956
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40091098","since":"2007-10-01","amended_by":"BGBl. II Nr. 257/2007"} -->
+<!-- {"label":"§ 1","id":"NOR40192158","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
-§ 1. (1) Für die Verwaltung folgender organisationsmäßig vorgesehener und tatsächlich bestehender Lehrmittelsammlungen (Kustodiate) sowie für folgende von einem Lehrer auftragsgemäß erbrachte Nebenleistungen an den mittleren und höheren Schulen für wirtschaftliche Berufe, an den mittleren und höheren Schulen für Fremdenverkehrsberufe sowie an den Fachschulen für Sozialberufe, gebührt eine monatliche Vergütung im nachstehend angeführten Hundertsatz der Vergütung gemäß § 61b Abs. 1 Z 1 lit. a bzw. lit. b Gehaltsgesetz 1956 für die dem jeweiligen Lehrer entsprechende Verwendungsgruppe:
+§ 1. (1) Für die Verwaltung folgender organisationsmäßig vorgesehener und tatsächlich bestehender Lehrmittelsammlungen (Kustodiate) sowie für folgende von einem Lehrer auftragsgemäß erbrachte Nebenleistungen an den mittleren und höheren Schulen für wirtschaftliche Berufe, an den mittleren und höheren Schulen für Fremdenverkehrsberufe sowie an den Fachschulen für Sozialberufe, gebührt eine monatliche Vergütung im nachstehend angeführten Hundertsatz der Vergütung gemäß § 61b Abs. 1 Z 1 lit. a bzw. lit. b Gehaltsgesetz 1956, BGBl. Nr. 54/1956, für die dem jeweiligen Lehrer entsprechende Verwendungsgruppe:
 | 1. Die Verwaltung des Inventars der Schulküchen, in denen lehrplanmäßiger Unterricht erteilt wird, einschließlich des zugehörigen Speisesaals: a) Lehrküchen: ...................................... | 64 vH |
 | je Lehrküche mit mindestens acht Arbeitseinheiten (Herden), bei weniger Arbeitseinheiten anteilsmäßig nach der Anzahl der Arbeitseinheiten (Herde). |
 | b) Betriebsküche: .................................. | 80 vH |
@@ -57,9 +57,9 @@ sofern es sich um vollorganisierte mittlere Schulen handelt, auch bei einer Sch�
 § 3. Für die Tätigkeit als Sicherheitstechniker an technischen und gewerblichen mittleren und höheren Schulen gebührt eine monatliche Vergütung gemäß § 1 Abs. 1 erster Satz im Ausmaß von 80 vH.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40021787","since":"2001-09-01"} -->
+<!-- {"label":"§ 4","id":"NOR40192159","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
-§ 4. Für die Verwaltung einer organisationsmäßig vorgesehenen und tatsächlich bestehenden Lehrmittelsammlung (Kustodiat) sowie für folgende von einem Lehrer auftragsgemäß erbrachten Nebenleistungen an den Bildungsanstalten für Kindergartenpädagogik sowie an den Bildungsanstalten für Sozialpädagogik gebührt eine monatliche Vergütung gemäß § 1 Abs. 1 erster Satz im nachstehenden Ausmaß:
+§ 4. Für die Verwaltung einer organisationsmäßig vorgesehenen und tatsächlich bestehenden Lehrmittelsammlung (Kustodiat) sowie für folgende von einem Lehrer auftragsgemäß erbrachten Nebenleistungen an den Bildungsanstalten für Elementarpädagogik sowie an den Bildungsanstalten für Sozialpädagogik gebührt eine monatliche Vergütung gemäß § 1 Abs. 1 erster Satz im nachstehenden Ausmaß:
 - 1. 100 vH für Biologie und Umweltkunde einschließlich Gesundheitslehre;
 - 2. 80 vH für
   - a) Didaktik und Kindergartenpraxis bzw. Didaktik und Hort- und Heimpraxis,
@@ -67,7 +67,7 @@ sofern es sich um vollorganisierte mittlere Schulen handelt, auch bei einer Sch�
   - c) Werkerziehung,
   - d) Lehrküche,
   - e) Ergänzende Unterrichtsveranstaltungen, soweit die dafür bestehende Sammlung getrennt von den audio-visuellen Unterrichtsbehelfen und der Lehrküche verwaltet wird;
-- 3. 40 vH für die Einrichtung und Ausstattung der Übungsstätten, sofern diese eine auf eine Übungskindergartengruppe oder Übungshortgruppe bezogene räumliche und ausstattungsmäßige Einheit bilden.
+- 3. 40 vH für die Einrichtung und Ausstattung der Übungsstätten, sofern diese eine auf eine Praxiskindergartengruppe oder Praxishortgruppe bezogene räumliche und ausstattungsmäßige Einheit bilden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40121600","since":"2010-09-01","amended_by":"BGBl. II Nr. 292/2010"} -->
@@ -108,8 +108,14 @@ Schrankverbau mit Kühlladen, Kühlschrank, Abwäsche, Espressomaschine, Mixger�
 - 9. 80 vH für die Verwaltung der gewerblichen Werkstätten im Bereich der Lehramtsausbildung für den Fachbereich Mode und Design an berufsbildenden mittleren und höheren Schulen einschließlich der Verwaltung der Lehrmittelsammlungen für Textilchemie und Kunsthandwerkliche Übungen.
 - 10. 160 vH für die Verwaltung der industriellen Werkstätten im Bereich der Lehramtsausbildung für den Fachbereich Mode und Design an berufsbildenden mittleren und höheren Schulen.
 
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40192161","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
+
+**Schlussbestimmung**
+§ 6a. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
+
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40121599","since":"2010-09-01","amended_by":"BGBl. II Nr. 292/2010"} -->
+<!-- {"label":"§ 7","id":"NOR40192160","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
 § 7. (1) Diese Verordnung tritt am 1. September 2001 in Kraft.
 (2) Die Promulgationsklausel sowie § 5 Z 1 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 24/2003 treten mit 1. Februar 2003 in Kraft.
@@ -120,3 +126,4 @@ Schrankverbau mit Kühlladen, Kühlschrank, Abwäsche, Espressomaschine, Mixger�
 (5) § 5 in der Fassung der Verordnung BGBl. II Nr. 292/2010 ist anzuwenden
 - 1. ab dem Schuljahr 2010/2011 auf jene Schulen, für die die Änderungen des Schulunterrichtsgesetzes für Berufstätige, BGBl. I Nr. 33/1997, durch das Bundesgesetz BGBl. I Nr. 53/2010 gemäß Verordnung der Bundesministerin für Unterricht, Kunst und Kultur ab dem Schuljahr 2010/2011 Anwendung finden,
 - 2. ab dem Schuljahr 2011/2012 auf die übrigen Schulen.
+(6) §1 Abs. 1, § 4 und § 6a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 90/2017 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
