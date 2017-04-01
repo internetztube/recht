@@ -19,9 +19,9 @@ language_status: "official"
 Auf Grund des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 96/1999, insbesondere dessen §§ 6 und 95 Abs. 3, sowie des § 7 Abs. 1 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr. 244/1965, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 127/1999, wird verordnet:
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40000813","since":"1999-09-01"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40192078","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
-§ 1. Für den Lehrgang für Sonderkindergartenpädagogik (einschließlich der Lehrgänge für Berufstätige) wird der in der Anlage enthaltene Lehrplan (mit Ausnahme der Lehrpläne für den Religionsunterricht) erlassen.
+§ 1. Für den Lehrgang für Inklusive Elementarpädagogik (einschließlich der Lehrgänge für Berufstätige) wird der in der Anlage enthaltene Lehrplan (mit Ausnahme der Lehrpläne für den Religionsunterricht) erlassen.
 
 ## Art. 1 § 2
 <!-- {"label":"Art. 1 § 2","id":"NOR40000814","since":"1999-09-01"} -->
@@ -44,10 +44,11 @@ Auf Grund des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, zuletzt geändert 
 § 5. Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Unterricht und Kunst über den Lehrplan des Lehrganges für Sonderkindergartenpädagogik, BGBl. Nr. 379/1991, zuletzt geändert durch die Verordnung BGBl. Nr. 351/1994, sowie die Anlage zu dieser Verordnung hinsichtlich des ersten Semesters mit Ablauf des 31. August 1999, hinsichtlich der weiteren Semester semesterweise auslaufend außer Kraft.
 
 ## Art. 1 § 6
-<!-- {"label":"Art. 1 § 6","id":"NOR40079634","since":"2006-07-11","amended_by":"BGBl. II Nr. 256/2006"} -->
+<!-- {"label":"Art. 1 § 6","id":"NOR40192079","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
 § 6. (1) Der Abschnitt IV (Stundentafel) der Anlage [Lehrplan des Lehrganges für Sonderkindergartenpädagogik (einschließlich Lehrgang für Berufstätige)] dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 283/2003 tritt mit 1. September 2003 in Kraft.
 (2) Abschnitt IV der Anlage dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 256/2006 tritt mit 1. September 2006 in Kraft.
+(3) Der Titel, Art. I § 1 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 90/2017 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40000818","since":"1999-09-01"} -->
@@ -57,16 +58,16 @@ Auf Grund des § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, 
 Die in der Anlage unter Abschnitt V wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40187044","since":"2016-10-11","amended_by":"BGBl. II Nr. 278/2016"} -->
+<!-- {"label":"Anl. 1","id":"NOR40192080","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
 **Anlage**
-**LEHRPLAN DES LEHRGANGES FÜR SONDERKINDERGARTENPÄDAGOGIK**
+**LEHRPLAN DES LEHRGANGES FÜR INKLUSIVE ELEMENTARPÄDAGOGIK**
 **(EINSCHLIESSLICH LEHRGÄNGE FÜR BERUFSTÄTIGE)**
 **I. ALLGEMEINES BILDUNGSZIEL**
-Der Lehrgang für Sonderkindergartenpädagogik hat gemäß § 95 Abs. 3, § 96 Abs. 2 und § 97 Abs. 2 sowie unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes die Aufgabe, Kindergärtner oder Kindergärtnerinnen für die sonderpädagogische Erziehungs- und Bildungsarbeit mit Kleinkindern (Frühförderung) heranzubilden. Die Absolventen sollen befähigt sein, in den verschiedenen Berufsfeldern der Kleinkindpädagogik mit entsprechendem Berufswissen, Berufskönnen und Berufsethos, integrative Erziehungs- und Bildungsarbeit durch die Förderung des einzelnen Kindes im sozialen System Familie, im sozialen System Kindergarten sowie in anderen Institutionen der Kleinkinderziehung zu planen und durchzuführen.
+Der Lehrgang für Inklusive Elementarpädagogik hat gemäß § 95 Abs. 3, § 96 Abs. 2 und § 97 Abs. 2 sowie unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes die Aufgabe, Kindergärtner oder Kindergärtnerinnen für die sonderpädagogische Erziehungs- und Bildungsarbeit mit Kleinkindern (Frühförderung) heranzubilden. Die Absolventen sollen befähigt sein, in den verschiedenen Berufsfeldern der Kleinkindpädagogik mit entsprechendem Berufswissen, Berufskönnen und Berufsethos, integrative Erziehungs- und Bildungsarbeit durch die Förderung des einzelnen Kindes im sozialen System Familie, im sozialen System Kindergarten sowie in anderen Institutionen der Kleinkinderziehung zu planen und durchzuführen.
 Der Lehrgang soll weiters zu selbständigem Handeln in den verschiedenen Praxisfeldern der Kleinkinderziehung, zu fachkompetentem Umgang mit Eltern sowie zur interdisziplinären Zusammenarbeit befähigen.
 **II. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE**
-Um das allgemeine Bildungsziel zu erreichen, sind Unterrichtsveranstaltungen im Lehrgang für Sonderkindergartenpädagogik nach den Prinzipien und Methoden der Erwachsenenbildung zu gestalten. Fachspezifische Handlungskompetenz soll dadurch erwirkt werden, dass dem eigenständigen Erarbeiten von Sachzusammenhängen (allein oder in Gruppen), einem kompetenten Umgang mit Fachliteratur und einem selbständigen aufbereitenden Reflektieren der Praxiserfahrungen immer der Vorrang gegenüber bloßer Unterweisung gegeben werden muss.
+Um das allgemeine Bildungsziel zu erreichen, sind Unterrichtsveranstaltungen im Lehrgang für Inklusive Elementarpädagogik nach den Prinzipien und Methoden der Erwachsenenbildung zu gestalten. Fachspezifische Handlungskompetenz soll dadurch erwirkt werden, dass dem eigenständigen Erarbeiten von Sachzusammenhängen (allein oder in Gruppen), einem kompetenten Umgang mit Fachliteratur und einem selbständigen aufbereitenden Reflektieren der Praxiserfahrungen immer der Vorrang gegenüber bloßer Unterweisung gegeben werden muss.
 **III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN**
 Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen im vorgegebenen Rahmen Freiräume im Bereich der Stundentafel, im Bereich der unverbindlichen Unterrichtsangebote (Freigegenstände, unverbindliche Übungen) und im Bereich der durch den Lehrplan geregelten Inhalte des Unterrichts (Lehrpläne der einzelnen Unterrichtsgegenstände), der Lehr- und Arbeitsformen sowie der Lernorganisation.
 Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder in der Klasse an einem bestimmten Schulstandort sowie an den daraus resultierenden Wunsch- und Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schüler bzw. der Studierenden, der Schulpartner insgesamt sowie des schulischen Umfeldes orientierten Konzeptes.
@@ -76,9 +77,9 @@ Durch schulautonome Lehrplanbestimmungen können ferner – ausgenommen im Pflic
 Darüber hinaus kann die Ausbildungsdauer von Lehrgängen für Berufstätige um ein oder zwei Semester verlängert werden.
 Durch schulautonome Lehrplanbestimmungen kann bei Lehrgängen für Berufstätige im Bereich der Pflichtgegenstände festgelegt werden, dass die Ausbildung unter Einbeziehung von Formen des Fernunterrichtes erfolgt. In diesem Fall ist das Ausmaß des Fernunterrichtes entsprechend den regionalen Gegebenheiten und fachlichen Erfordernissen festzulegen; dabei soll die Anzahl der Unterrichtseinheiten der Individualphase jene der Sozialphase nicht übertreffen.
 Die Ausbildung unter Einbeziehung von Formen des Fernunterrichtes ist in einer Sozial- und in einer Individualphase so durchzuführen, dass die für diesen Bildungsgang erforderlichen Kenntnisse und Fertigkeiten erworben werden können. Die Individualphase hat grundsätzlich der selbständigen Erarbeitung und Vertiefung des Lehrstoffes anhand der während der Sozialphase vorgestellten Materialien und Unterlagen in Form des Selbststudiums zu dienen, wobei die Studierenden fachlich und andragogisch zu betreuen sind. In hiefür geeigneten Fällen kann die Individualphase auch zur Vorbereitung der Sozialphase dienen.
-In der verbindlichen Übung „Ergänzende Unterrichtsveranstaltungen“ und soweit im Rahmen schulautonomer Lehrplanbestimmungen Freigegenstände und unverbindliche Übungen geschaffen werden, sind dafür die Lehrplanbestimmungen (Bildungs- und Lehraufgabe sowie Lehrstoff) zu erlassen, wobei das Bildungsziel des Lehrganges für Sonderkindergartenpädagogik, besondere einschlägige Interessen der Schüler bzw. der Studierenden sowie Bereiche des späteren Berufsfeldes zu beachten sind.
+In der verbindlichen Übung „Ergänzende Unterrichtsveranstaltungen“ und soweit im Rahmen schulautonomer Lehrplanbestimmungen Freigegenstände und unverbindliche Übungen geschaffen werden, sind dafür die Lehrplanbestimmungen (Bildungs- und Lehraufgabe sowie Lehrstoff) zu erlassen, wobei das Bildungsziel des Lehrganges für Inklusive Elementarpädagogik, besondere einschlägige Interessen der Schüler bzw. der Studierenden sowie Bereiche des späteren Berufsfeldes zu beachten sind.
 Falls im Rahmen schulautonomer Lehrplanbestimmungen lehrstoffmäßige Schwerpunktsetzungen im Bereich der Pflichtgegenstände oder verbindlichen Übungen vorgenommen werden, haben die schulautonomen Lehrplanbestimmungen auch die Bildungs- und Lehraufgabe, die Lehrstoffumschreibung sowie die didaktischen Grundsätze zu enthalten. Sofern durch die schulautonomen Lehrplanbestimmungen in Pflichtgegenständen und verbindlichen Übungen ein höheres Stundenmaß vorgesehen ist, können durch die zusätzlichen Lehrplanbestimmungen zusätzliche Bildungs- und Lehraufgaben, didaktische Grundsätze und Lehrstoffumschreibungen vorgenommen werden. In allen Fällen sind in diesem Zusammenhang folgende Gesichtspunkte von grundsätzlicher Bedeutung:
-- 1. Auf die Bildungsaufgabe des Lehrganges für Sonderkindergartenpädagogik ist Bedacht zu nehmen.
+- 1. Auf die Bildungsaufgabe des Lehrganges für Inklusive Elementarpädagogik ist Bedacht zu nehmen.
 - 2. Bei der Erweiterung des Lernangebotes im Rahmen bestehender Pflichtgegenstände und verbindlicher Übungen hat es sich um eine vertiefende, besondere Interessen und Begabungen der Schüler bzw. der Studierenden sowie Bereiche des späteren Berufsfeldes berücksichtigende Erweiterung zu handeln.
 - 3. Bei der Lehrplangestaltung der verbindlichen Übung „Ergänzende Unterrichtsveranstaltungen“ und bei der Schaffung von Freigegenständen und unverbindlichen Übungen mit interdisziplinärem Charakter (Unterrichtsgegenstände, die Lernfelder mit fächerübergreifendem Charakter umfassen) ist auf die Vermeidung von Stoffwiederholungen zu achten und sind Entlastungsmöglichkeiten durch eine fächerübergreifende Abstimmung des Lehrstoffangebotes zu nützen.
 - 4. Die verbindliche Übung „Ergänzende Unterrichtsveranstaltungen“ ist entsprechend ihrem Lehrstoffinhalt einem in der Stundentafel genannten Unterrichtsgegenstand zuzuzuordnen.
@@ -175,7 +176,7 @@ Siehe die Bekanntmachung BGBl. Nr. 255/1992.
 **LEHRSTOFF**
 **Ausbildungsbereich A**
 **Bildungs- und Lehraufgabe:**
-Ziel des Unterrichtes im Ausbildungsbereich A ist es, den Absolventen des Lehrganges für Sonderkindergartenpädagogik theoretisches Grundlagenwissen zum Verständnis von Entstehungsbedingungen und von Erscheinungsformen von Behinderung und devianten Verhaltensweisen zu vermitteln. Weiters sollen grundlegende Kenntnisse über Möglichkeiten der Behandlung, Förderung und Unterstützung von behinderten und auffälligen Kindern und deren Angehörigen im gesellschaftlichen Kontext vermittelt werden; dadurch sollen die Schüler bzw. die Studierenden befähigt werden, adäquate pädagogische Handlungsmöglichkeiten zu entwickeln und zu verwirklichen.
+Ziel des Unterrichtes im Ausbildungsbereich A ist es, den Absolventen des Lehrganges für Inklusive Elementarpädagogik theoretisches Grundlagenwissen zum Verständnis von Entstehungsbedingungen und von Erscheinungsformen von Behinderung und devianten Verhaltensweisen zu vermitteln. Weiters sollen grundlegende Kenntnisse über Möglichkeiten der Behandlung, Förderung und Unterstützung von behinderten und auffälligen Kindern und deren Angehörigen im gesellschaftlichen Kontext vermittelt werden; dadurch sollen die Schüler bzw. die Studierenden befähigt werden, adäquate pädagogische Handlungsmöglichkeiten zu entwickeln und zu verwirklichen.
 Die Schüler bzw. die Studierenden sollen sich mit theoretischen Konzepten und Modellen kritisch auseinander setzen und unter Berücksichtigung der individuellen Bedürfnisse des einzelnen Kindes, deren Relevanz für die Problembewältigung im Rahmen der Praxis kennen lernen.
 **Didaktische Grundsätze:**
 Der Unterricht in den Pflichtgegenständen des Ausbildungsbereiches A verlangt nach einer urteils- und erkenntnisbildenden Auseinandersetzung sowohl in den einzelnen Unterrichtsgegenständen als auch im interdisziplinären und fächerübergreifenden (ausbildungsbereichsübergreifenden) Austausch.
