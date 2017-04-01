@@ -62,11 +62,11 @@ language_status: "official"
 (4) Der Rechtsträger der Einrichtung hat Beginn und Dauer der Stimmabgabe sowie das Wahllokal so zu bestimmen, und an einer für alle Zivildienstleistenden zugänglichen Stelle kundzumachen, dass jeder Wahlberechtigte von seinem Wahlrecht Gebrauch machen kann.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40122434","since":"2010-11-01","amended_by":"BGBl. II Nr. 339/2010"} -->
+<!-- {"label":"§ 8","id":"NOR40192054","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Wahlkommission und Wählerliste**
 § 8. (1) Die Einrichtung (Einsatzstelle) hat sich zur Durchführung der Wahl einer Wahlkommission zu bedienen, die sie spätestens bis zum Stichtag bildet. Erforderlichenfalls können mehrere Wahlkommissionen eingerichtet werden. Der Vorsitzende der Wahlkommission (Wahlleiter) ist der an Lebensjahren älteste Zivildienstleistende der Einrichtung (Einsatzstelle) oder im Falle seiner dauernden Verhinderung der nächstälteste Zivildienstleistende. Weitere Mitglieder der Wahlkommission sind der Leiter bzw. die Leiterin der Einrichtung oder ein(e) namhaft gemachte(r) Stellvertreter(in) sowie ein weiterer Zivildienstleistender der Einrichtung (Einsatzstelle). Für letztgenanntes Mitglied ist der jeweils nächstälteste Zivildienstleistende heranzuziehen, oder bei dauernder Verhinderung ein von ihm namhaft gemachter Zivildienstleistender als Stellvertreter.
-(2) Der Rechtsträger der Einrichtung hat für den jeweiligen Wahlbereich (§ 2) eine Wählerliste zu erstellen und der Wahlkommission unverzüglich nach dem Stichtag, spätestens jedoch am neunten Tag vor dem Wahltag vorzulegen. Sie ist außerdem im Wahlbereich an einer für alle Zivildienstleistenden zugänglichen Stelle aufzulegen. In der Wählerliste sind alle Zivildienstleistenden, die am Stichtag (§ 7 Abs. 2) wahlberechtigt sind, in alphabetischer Reihenfolge ihrer Familien- oder Nachnamen und Vornamen unter Beifügung des Geburtsjahres einzutragen.
+(2) Der Rechtsträger der Einrichtung hat für den jeweiligen Wahlbereich (§ 2) eine Wählerliste zu erstellen und der Wahlkommission unverzüglich nach dem Stichtag, spätestens jedoch am neunten Tag vor dem Wahltag vorzulegen. Sie ist außerdem im Wahlbereich an einer für alle Zivildienstleistenden zugänglichen Stelle aufzulegen. In der Wählerliste sind alle Zivildienstleistenden, die am Stichtag (§ 7 Abs. 2) wahlberechtigt sind, in alphabetischer Reihenfolge ihrer Familiennamen und Vornamen unter Beifügung des Geburtsjahres einzutragen.
 (3) Der Wahlkommission obliegen
 - 1. der Abschluss und die Bekanntgabe der Wahlvorschläge,
 - 2. die Durchführung der Wahl und
@@ -94,13 +94,13 @@ zu übermitteln oder persönlich auszuhändigen.
 (3) Die Unterlagen nach Abs. 1 sind den Wahlberechtigten so zeitgerecht zu übermitteln oder auszuhändigen, dass ihre Stimmen unter Berücksichtigung des Postweges bis zur Beendigung der Stimmabgabe am Wahltag bei der Wahlkommission einlangen können.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40122441","since":"2010-11-01","amended_by":"BGBl. II Nr. 399/2010"} -->
+<!-- {"label":"§ 11","id":"NOR40192055","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Wahlvorgang im Wahllokal**
 § 11. (1) Der Wahlleiter hat für die Aufrechterhaltung der Ruhe und Ordnung beim Wahlvorgang und für die Einhaltung der Bestimmungen dieser Verordnung zu sorgen.
 (2) Wahlberechtigte, die nicht von der Ausübung ihres Wahlrechts mittels Briefwahl Gebrauch gemacht haben, haben zur Ausübung ihres Wahlrechts zur festgesetzten Zeit im Wahllokal vor der Wahlkommission persönlich zu erscheinen und sich dem Wahlleiter gegenüber auszuweisen.
 (3) Für die Wahl sind Stimmzettel und undurchsichtige Briefumschläge (Wahlkuverts) je von gleicher Beschaffenheit und einheitlichem Format zu verwenden. Die Stimmzettel haben der Anlage 4a oder 4b zu entsprechen. In der Anlage 4b sind die Namen in der Reihenfolge der in der Zusammenfassung der Wahlvorschläge aufscheinenden Kandidaten einzutragen. Der Wahlleiter hat jedem Wahlberechtigten einen Stimmzettel und ein Wahlkuvert zu übergeben.
-(4) Der Wahlberechtigte hat sich allein in die vorgesehene Wahlzelle zu begeben, die so einzurichten ist, dass die Stimmabgabe unbeobachtet durchgeführt werden kann. Der Wahlberechtigte hat im Stimmzettel den Vor- und Familien- oder Nachnamen des von ihm Gewählten einzutragen oder anzukreuzen (Anlage 4a oder 4b). Sodann hat er den Stimmzettel in das Wahlkuvert zu geben. Das Wahlkuvert ist dem Wahlleiter zu übergeben, der es ungeöffnet in die Wahlurne zu legen hat. Der Name des Wählers ist in der Wählerliste zu kennzeichnen und in das Abstimmungsverzeichnis einzutragen.
+(4) Der Wahlberechtigte hat sich allein in die vorgesehene Wahlzelle zu begeben, die so einzurichten ist, dass die Stimmabgabe unbeobachtet durchgeführt werden kann. Der Wahlberechtigte hat im Stimmzettel den Vor- und Familiennamen des von ihm Gewählten einzutragen oder anzukreuzen (Anlage 4a oder 4b). Sodann hat er den Stimmzettel in das Wahlkuvert zu geben. Das Wahlkuvert ist dem Wahlleiter zu übergeben, der es ungeöffnet in die Wahlurne zu legen hat. Der Name des Wählers ist in der Wählerliste zu kennzeichnen und in das Abstimmungsverzeichnis einzutragen.
 (5) Jeder Wahlberechtigte ist berechtigt, wegen Nichtaufnahme in die Wählerliste, Nichtentgegennahme eines Wahlvorschlages oder Verletzung der Vorschriften über den Wahlvorgang Einspruch beim Wahlleiter zu erheben. Die Wahlkommission hat diese Einsprüche unverzüglich zu prüfen. Der Wahlleiter hat über sie nach Anhörung der übrigen Mitglieder der Wahlkommission zu entscheiden. Wurde die im Einspruch behauptete Rechtswidrigkeit erwiesen und war sie auf das Wahlergebnis von Einfluss, so hat der Rechtsträger der Einrichtung die Neudurchführung der Wahl zu veranlassen.
 (6) Nach Ablauf der festgesetzten Wahlzeit oder sobald alle Wahlberechtigten gewählt haben, hat der Wahlleiter den Wahlvorgang für beendet zu erklären.
 
@@ -183,11 +183,12 @@ festzustellen.
 (6) Die Entscheidung der Bezirksverwaltungsbehörde kann durch kein ordentliches Rechtsmittel angefochten werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40122436","since":"2010-10-30","amended_by":"BGBl. II Nr. 339/2010"} -->
+<!-- {"label":"§ 20","id":"NOR40192056","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **In-Kraft-Treten**
 § 20. (1) Diese Verordnung tritt mit 1. Jänner 2006 in Kraft. Die Verordnung des Bundesministers für Inneres über die Wahl des Vertrauensmannes der Zivildienstleistenden (Vertrauensmänner-Wahlordnung), BGBl. II Nr. 95/2001, tritt mit Ablauf des 31. Dezember 2005 außer Kraft.
 (2) Die §§ 7 Abs. 1, 8 Abs. 2, 11 Abs. 4 sowie die Anlagen 2, 3 4b und 5 in der Fassung der Verordnung BGBl. II Nr. 339/2010 treten mit 1. November 2010 in Kraft.
+(3) § 8 Abs. 2, § 11 Abs. 4 sowie die Anlagen 2, 3, 4b und 5 in der Fassung der Verordnung BGBl. II Nr. 87/2017 treten mit 1. April 2017 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40072949","since":"2006-01-01"} -->
@@ -212,7 +213,7 @@ festzustellen.
 - 14. Datum und Unterschriften der Mitglieder der Wahlkommission
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40122437","since":"2010-11-01","amended_by":"BGBl. II Nr. 339/2010"} -->
+<!-- {"label":"Anl. 2","id":"NOR40192057","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 | Anlage 2 |
 | Wählerliste |
@@ -221,10 +222,10 @@ festzustellen.
 Wahlbereich (Einrichtung bzw. Einsatzstelle):
 Einrichtung:
 Rechtsträger:
-| Nr. | Familien- oder Nachname und Vorname | Geburtsjahr |
+| Nr. | Familienname und Vorname | Geburtsjahr |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40122438","since":"2010-11-01","amended_by":"BGBl. II Nr. 339/2010"} -->
+<!-- {"label":"Anl. 3","id":"NOR40192058","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 | Anlage 3 |
 | Abstimmungsverzeichnis |
@@ -233,7 +234,7 @@ Rechtsträger:
 Wahlbereich (Einrichtung bzw. Einsatzstelle):
 Einrichtung:
 Rechtsträger:
-| Laufende Nr. | Familien- oder Nachname und Vorname | Nr. in der Wählerliste |
+| Laufende Nr. | Familienname und Vorname | Nr. in der Wählerliste |
 
 ## Anl. 4a
 <!-- {"label":"Anl. 4a","id":"NOR40072952","since":"2006-01-01"} -->
@@ -245,26 +246,26 @@ Rechtsträger:
 | Ich wähle zur Vertrauensperson |
 
 ## Anl. 4b
-<!-- {"label":"Anl. 4b","id":"NOR40122439","since":"2010-11-01","amended_by":"BGBl. II Nr. 339/2010"} -->
+<!-- {"label":"Anl. 4b","id":"NOR40192059","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 | Anlage 4b |
 | Stimmzettel |
 | für die |
 | Wahl zur Vertrauensperson am |
-| Für die gewählte Person im Kreis ein X einsetzen! | Vorname und Familien- oder Nachname des Kandidaten |
-| /Dokumente/Bundesnormen/NOR40122439/image001.png |
-| /Dokumente/Bundesnormen/NOR40122439/image001.png |
-| /Dokumente/Bundesnormen/NOR40122439/image001.png |
-| /Dokumente/Bundesnormen/NOR40122439/image001.png |
-| /Dokumente/Bundesnormen/NOR40122439/image001.png |
-| /Dokumente/Bundesnormen/NOR40122439/image001.png |
-| /Dokumente/Bundesnormen/NOR40122439/image001.png |
-| /Dokumente/Bundesnormen/NOR40122439/image001.png |
-| /Dokumente/Bundesnormen/NOR40122439/image001.png |
-| /Dokumente/Bundesnormen/NOR40122439/image001.png |
+| Für die gewählte Person im Kreis ein X einsetzen! | Vorname und Familienname des Kandidaten |
+| /Dokumente/Bundesnormen/NOR40192059/image001.png |
+| /Dokumente/Bundesnormen/NOR40192059/image001.png |
+| /Dokumente/Bundesnormen/NOR40192059/image001.png |
+| /Dokumente/Bundesnormen/NOR40192059/image001.png |
+| /Dokumente/Bundesnormen/NOR40192059/image001.png |
+| /Dokumente/Bundesnormen/NOR40192059/image001.png |
+| /Dokumente/Bundesnormen/NOR40192059/image001.png |
+| /Dokumente/Bundesnormen/NOR40192059/image001.png |
+| /Dokumente/Bundesnormen/NOR40192059/image001.png |
+| /Dokumente/Bundesnormen/NOR40192059/image001.png |
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40122440","since":"2010-11-01","amended_by":"BGBl. II Nr. 339/2010"} -->
+<!-- {"label":"Anl. 5","id":"NOR40192060","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 | Anlage 5 |
 | Wahlvorschlag |
@@ -273,4 +274,4 @@ Rechtsträger:
 Wahlbereich (Einrichtung bzw. Einsatzstelle):
 Einrichtung:
 Rechtsträger:
-| Familien- oder Nachname und Vorname | Geburtsdatum |
+| Familienname und Vorname | Geburtsdatum |
