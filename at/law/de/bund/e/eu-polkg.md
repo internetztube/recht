@@ -286,13 +286,13 @@ Diese Daten dürfen auch verarbeitet werden, wenn noch kein Personenbezug besteh
 (5) Die österreichischen Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, ihre Uniformen, Dienstwaffen, Munition, sonstige Zwangsmittel, Transportmittel und sonstige für den Einsatz notwendige Ausrüstungsgegenstände zu dem Einsatz, zu dem sie zur Unterstützung entsandt wurden, mitzunehmen, sofern dies nach dem Recht des ersuchenden Mitgliedstaates zulässig ist und bindendes Völkerrecht dem nicht entgegen steht.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40113881","since":"2010-01-01"} -->
+<!-- {"label":"§ 30","id":"NOR40190968","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **4. Teil**
 **Nutzung des Visa-Informationssystems durch Sicherheitsbehörden**
 **Zugriffsberechtigung auf VIS-Daten**
 § 30. (1) Die Sicherheitsbehörden werden ermächtigt, folgende Daten aus dem Visa-Informationssystem (VIS) abzufragen, wenn dies im Einzelfall für Zwecke der Verhütung, Aufdeckung und Ermittlung terroristischer Straftaten nach den §§ 278b und 278c StGB sowie sonstiger schwerwiegender Straftaten, wie sie im Anhang 1 Teil A des EU-JZG angeführt sind, erforderlich ist:
-- 1. Nachname, Geburtsname, frühere Nachnamen, Vorname(n), Geschlecht, Datum, Ort und Land der Geburt;
+- 1. Familienname, Geburtsname, frühere Familiennamen, Vorname(n), Geschlecht, Datum, Ort und Land der Geburt;
 - 2. gegenwärtige Staatsangehörigkeit und Staatsangehörigkeit zum Zeitpunkt der Geburt;
 - 3. Art und Nummer des Reisedokuments, ausstellende Behörde, Ausstellungsdatum und Ablauf der Gültigkeit;
 - 4. Hauptreiseziel und Dauer des geplanten Aufenthalts;
@@ -302,7 +302,7 @@ Diese Daten dürfen auch verarbeitet werden, wenn noch kein Personenbezug besteh
 - 8. Wohnort;
 - 9. Fingerabdrücke;
 - 10. Art und Nummer des Visums;
-- 11. zur Person, die eine Einladung ausgesprochen hat sowie zur Person, die verpflichtet ist, die Kosten für den Lebensunterhalt des Antragstellers während des Aufenthalts zu tragen: Nachname, frühere Nachnamen, Vorname(n), Geschlecht, Datum, Ort und Land der Geburt und Staatsangehörigkeit.
+- 11. zur Person, die eine Einladung ausgesprochen hat sowie zur Person, die verpflichtet ist, die Kosten für den Lebensunterhalt des Antragstellers während des Aufenthalts zu tragen: Familienname, frühere Familiennamen, Vorname(n), Geschlecht, Datum, Ort und Land der Geburt und Staatsangehörigkeit.
 (2) Stimmen die Daten mit den zu einer Person gespeicherten Daten überein, sind die Sicherheitsbehörden ermächtigt, auch
 - 1. alle sonstigen, für Zwecke der Ausstellung eines Visums vorliegende Daten;
 - 2. Lichtbilder;
@@ -325,14 +325,14 @@ zu verwenden.
 (2) Liegen Anhaltspunkte vor, wonach im VIS verarbeitete Daten unrichtig oder unrechtmäßig gespeichert sein könnten, so ist jene Stelle davon in Kenntnis zu setzen, die die Daten in das VIS eingegeben hat.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40185320","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
+<!-- {"label":"§ 33","id":"NOR40190969","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **5. Teil**
 **Schengener Informationssystem**
 **Schengener Informationssystem**
 § 33. (1) Der Bundesminister für Inneres führt als Auftraggeber im Sinne des § 4 DSG 2000 zum Zweck der Ausschreibung von Personen und Sachen eine zentrale Datenanwendung, das nationale Schengener Informationssystem (N.SIS II). Er hat diese Daten anderen Mitgliedstaaten im Wege des zentralen Schengener Informationssystems (zentrales SIS II) zur Verfügung zu stellen. Er ist ermächtigt, Ausschreibungen der zuständigen Stellen anderer Mitgliedstaaten im Wege des zentralen Schengener Informationssystems zu ermitteln und mit den anderen Daten im N.SIS II weiter zu verarbeiten und zu verwenden.
 (2) Im Schengener Informationssystem dürfen nur folgende Daten zu Personen verarbeitet werden:
-- 1. Nachname(n) und Vorname(n), Geburtsname(n) und frühere(r) Name(n) sowie Aliasnamen;
+- 1. Familienname(n) und Vorname(n), Geburtsname(n) und frühere(r) Name(n) sowie Aliasnamen;
 - 2. besondere unveränderliche körperliche Merkmale;
 - 3. Geburtsort und -datum;
 - 4. Geschlecht;
