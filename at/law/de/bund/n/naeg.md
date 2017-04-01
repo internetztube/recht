@@ -13,10 +13,10 @@ language_status: "official"
 # Namensänderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12065053","since":"1995-05-01","amended_by":"BGBl. Nr. 25/1995"} -->
+<!-- {"label":"§ 1","id":"NOR40189447","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Antrag auf Namensänderung**
-§ 1. (1) Eine Änderung des Familiennamens oder Vornamens ist auf Antrag zu bewilligen, wenn ein Grund im Sinn des § 2 vorliegt, § 3 der Bewilligung nicht entgegensteht und die Namensänderung betrifft
+§ 1. (1) Eine Änderung des Namens (§ 38 Abs. 2 PStG 2013) ist auf Antrag zu bewilligen, wenn ein Grund im Sinn des § 2 vorliegt, § 3 der Bewilligung nicht entgegensteht und die Namensänderung betrifft
 - 1. einen österreichischen Staatsbürger;
 - 2. einen Staatenlosen oder eine Person ungeklärter Staatsangehörigkeit, wenn sie ihren gewöhnlichen Aufenthalt im Inland haben;
 - 3. einen Flüchtling im Sinn der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955 und des Protokolls über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 78/1974, wenn er seinen Wohnsitz, mangels eines solchen seinen gewöhnlichen Aufenthalt im Inland hat.
@@ -24,7 +24,7 @@ language_status: "official"
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 25/1995)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40147155","since":"2013-04-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40189448","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Voraussetzungen der Bewilligung**
 § 2. (1) Ein Grund für die Änderung des Familiennamens liegt vor, wenn
@@ -35,7 +35,7 @@ language_status: "official"
 - 5. der Antragsteller einen Familiennamen erhalten will, den er früher zu Recht geführt hat;
 - 6. die Vor- und Familiennamen sowie der Tag der Geburt des Antragstellers mit den entsprechenden Daten einer anderen Person derart übereinstimmen, daß es zu Verwechslungen der Personen kommen kann;
 - 7. der Antragsteller nach bereits erfolgter Namensbestimmung (§ 93b ABGB) einen Familiennamen nach §§ 93 bis 93c des Allgemeinen bürgerlichen Gesetzbuches – ABGB, JGS Nr. 946/1811 erhalten will;
-- 7a. der Antragsteller einen Nachnamen nach §§ 93 bis 93c ABGB erhalten will;
+(Anm.: Z 7a aufgehoben durch BGBl. I Nr. 120/2016)
 - 8. der Antragsteller nach bereits erfolgter Namensbestimmung (§ 157 Abs. 1 ABGB) einen Familiennamen nach § 155 ABGB erhalten will;
 - 9. der Antragsteller einen § 155 ABGB entsprechenden Familiennamen der Person erhalten will, der die Obsorge für ihn zukommt oder in deren Pflege er sich befindet und das Pflegeverhältnis nicht nur für kurze Zeit beabsichtigt ist;
 - 9a. der Antragsteller, der neben der österreichischen Staatsbürgerschaft eine weitere Staatsangehörigkeit besitzt, einen Familiennamen erhalten will, den er nach einem anderen Personalstatut bereits rechtmäßig führt und Ziel der Namensänderung ist, nach den beiden Heimatrechten denselben Namen zu führen;
@@ -45,6 +45,7 @@ language_status: "official"
 - 1. das minderjährige Wahlkind andere als die bei der Geburt gegebenen Vornamen erhalten soll und der Antrag innerhalb von zwei Jahren nach der Bewilligung der Annahme an Kindesstatt oder dem Erwerb der österreichischen Staatsbürgerschaft eingebracht wird;
 - 2. der Antragsteller nach Änderung seiner Religionszugehörigkeit einen zur nunmehrigen Religionsgemeinschaft in besonderer Beziehung stehenden Vornamen erhalten oder einen zur früheren Religionsgemeinschaft in besonderer Beziehung stehenden Vornamen ablegen will und der Antrag innerhalb von zwei Jahren nach der Änderung der Religionszugehörigkeit eingebracht wird;
 - 3. ein Vorname nicht dem Geschlecht des Antragstellers entspricht.
+(3) Sonstige Namen (§ 38 Abs. 2 PStG 2013) können auf Antrag aus dem aktuellen Namen entfernt werden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40154695","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
@@ -106,11 +107,6 @@ language_status: "official"
 § 9. Die Behörde hat die Änderung eines Familiennamens oder eines Vornamens im Wege des Zentrales Personenstandsregisters (ZPR) zur Verfügung zu stellen
 - 1. allen Verwaltungsbehörden und Gerichten, für die die Kenntnis davon eine wesentliche Voraussetzung für die Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben bildet;
 - 2. dem Hauptverband der österreichischen Sozialversicherungsträger.
-
-## § 9a
-<!-- {"label":"§ 9a","id":"NOR40113325","since":"2010-01-01"} -->
-
-§ 9a. Soweit in diesem Bundesgesetz auf Familiennamen Bezug genommen wird, gelten diese Regelungen für Nachnamen entsprechend.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12065061","since":"1995-05-01","amended_by":"BGBl. Nr. 25/1995"} -->
