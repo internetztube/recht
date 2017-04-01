@@ -78,14 +78,14 @@ Das gleiche gilt auch für eine Gesundheitsschädigung, die eine Frau im Ausbild
 (2) Die Allgemeine Unfallversicherungsanstalt hat über die Geld- und Sachleistungen einen gesonderten Rechnungskreis zu führen. Die Allgemeine Unfallversicherungsanstalt hat die jährlichen Aufwendungen jeweils bis zum 31. März des Folgejahres beim Bund anzusprechen. Der Kostenersatz ist innerhalb von zwei Monaten nach Rechnungslegung zu leisten. Der Bund hat den Kostenersatz im erforderlichen Ausmaß unter Bedachtnahme auf seine Kassenlage zu bevorschussen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40178393","since":"2016-07-01"} -->
+<!-- {"label":"§ 5","id":"NOR40191083","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Mitwirkungspflicht und Datenverwendung**
 § 5. (1) Die militärischen Dienststellen, die Träger der Sozialversicherung, die Gemeinden, die öffentlichen und privaten Krankenanstalten, die Krankenfürsorgeanstalten, die Österreichischen Bundesbahnen und die Abgabenbehörden des Bundes sind im Rahmen ihres Zuständigkeitsbereiches verpflichtet, auf Ersuchen der Allgemeinen Unfallversicherungsanstalt im Ermittlungsverfahren zur Durchführung dieses Bundesgesetzes mitzuwirken.
 (2) Die Mitwirkungspflicht umfasst auch die Übermittlung von Daten im Sinne des Datenschutzgesetzes betreffend Stammdaten, Art und Ausmaß von Gesundheitsschädigungen (das sind Daten aus ärztlichen Befunden und Gutachten) sowie Einkommens- und Beschäftigungsverhältnisse der Entschädigungswerber und Entschädigungsberechtigten, sofern diese Daten eine wesentliche Voraussetzung für die Klärung der Kausalität der Gesundheitsschädigung (§ 1 Abs. 1), die ärztliche Beurteilung, die Feststellung der Gebührlichkeit und Höhe von Entschädigungsleistungen (§ 1 Abs. 1, 7 und 8) sowie die Durchsetzung von Regressansprüchen (§ 1 Abs. 9) bilden. Eine wesentliche Voraussetzung liegt dann vor, wenn ohne diese Daten ein gesetzeskonformer Vollzug nicht erfolgen kann. Die Datenübermittlung erfolgt gegebenenfalls unter Einhaltung der Pflicht zur Verschlüsselung auf elektronischem Weg.
 (3) Die in Frage kommenden Datenarten sind:
 - 1. Stammdaten der antragstellenden Personen:
-  - a) Namen (Vornamen, Nachnamen),
+  - a) Namen (Vornamen, Familiennamen),
   - b) Sozialversicherungsnummer und Geburtsdatum,
   - c) Geschlecht,
   - d) Adresse des Wohnsitzes oder Aufenthaltsortes,
