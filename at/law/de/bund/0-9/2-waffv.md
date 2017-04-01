@@ -110,10 +110,10 @@ language_status: "official"
 § 11. Der Betreiber kann im Zusammenwirken mit der Waffenbehörde durch Stichproben überprüfen, ob die Verwendung der Daten des ZWR im dortigen Bereich den einschlägigen Bestimmungen entsprechend erfolgt und die erforderlichen Datensicherheitsmaßnahmen ergriffen worden sind.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40142343","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
+<!-- {"label":"§ 12","id":"NOR40192061","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Verwenden des Zentralen Melderegisters**
-§ 12. (1) Zur Identifizierung eines Betroffenen gemäß § 55 Abs. 8 WaffG darf eine Abfrage im Zentralen Melderegister nur erfolgen, wenn der Betroffene durch Vor- und Nach- oder Familienname sowie das Geburtsdatum und allenfalls auch einen bisherigen Wohnsitz eindeutig bestimmt werden kann.
+§ 12. (1) Zur Identifizierung eines Betroffenen gemäß § 55 Abs. 8 WaffG darf eine Abfrage im Zentralen Melderegister nur erfolgen, wenn der Betroffene durch Vor- und Familienname sowie das Geburtsdatum und allenfalls auch einen bisherigen Wohnsitz eindeutig bestimmt werden kann.
 (2) Die Bestimmungen der Meldegesetz-Durchführungsverordnung, BGBl. II Nr. 66/2002, in der geltenden Fassung, gelten sinngemäß für gemäß § 32 Abs. 1 WaffG ermächtigte Gewerbetreibende.
 
 ## § 13
@@ -145,7 +145,7 @@ language_status: "official"
 (7) Eine Bescheinigung gemäß §§ 39 und 40 WaffG hat inhaltlich dem Muster der Anlage 10 zu entsprechen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40163179","since":"2014-07-01","amended_by":"BGBl. II Nr. 166/2014"} -->
+<!-- {"label":"§ 16","id":"NOR40192062","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Inkrafttreten**
 § 16. (1) § 1 tritt für Bundespolizeidirektionen mit 1. Jänner 1999 in Kraft.
@@ -153,6 +153,7 @@ language_status: "official"
 (3) § 5 tritt am 1. Jänner 1999 in Kraft.
 (4) Der Zeitpunkt gemäß § 58 Abs. 1 WaffG, ab dem die Registrierungspflicht gemäß § 33 Abs. 1 WaffG eintritt, ist der 1. Oktober 2012; die §§ 3 Abs. 3, 7 Abs. 1 und 8 bis 15 sowie die Anlagen 1 bis 10 in der Fassung der Verordnung BGBl. II Nr. 301/2012, treten zu diesem Zeitpunkt in Kraft.
 (5) § 14 sowie die Anlage 3 in der Fassung der Verordnung BGBl. II Nr. 166/2014 treten am 1. Juli 2014 in Kraft.
+(6) § 12 Abs. 1 sowie Anlage 6 in der Fassung der Verordnung BGBl. II Nr. 87/2017 treten mit 1. April 2017 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40142347","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
@@ -204,7 +205,7 @@ registriert am:
 | Datum | Unterschrift Waffenfachhändler |
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40142353","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
+<!-- {"label":"Anl. 6","id":"NOR40192063","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Anlage 6**
 **BEHÖRDE**
@@ -213,7 +214,7 @@ registriert am:
 | Tel:/Fax: |
 | Email: |
 | An | DVR: |
-| Titel Nachname Vorname | Bearbeiter: |
+| Titel Familienname Vorname | Bearbeiter: |
 | Strasse |
 | PLZ Ort |
 | DATUM |
