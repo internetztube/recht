@@ -2242,11 +2242,12 @@ ___________________
 (Anm.: Anhang VIII ist als PDF dokumentiert.)
 
 ## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR40134748","since":"2012-04-27","amended_by":"BGBl. I Nr. 134/2011"} -->
+<!-- {"label":"Anl. 9","id":"NOR40191125","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Anhang IX**
 **Formblatt nach den Artikeln 6, 7, 8, 9 und 10 des Rahmenbeschlusses des Rates 2009/315/JI des Rates über die Durchführung und den Inhalt des Austauschs von Informationen aus dem Strafregister zwischen den Mitgliedstaaten**
-(Anm.: Anhang IX ist als PDF dokumentiert.)
+(Anm.: Anhang IX ist als PDF dokumentiert.
+Die Novellierungsanweisung Art. 7 der Novelle BGBl. I Nr. 120/2016 konnte nicht eingearbeitet werden und lautet: „Soweit in Bundesgesetzen auf den Begriff „Nachname“ in der jeweiligen grammatikalischen Form Bezug genommen wird, tritt mit Wirkung vom 1. April 2017 an dessen Stelle der Begriff „Familienname“ in der jeweiligen grammatikalisch richtigen Form.“.)
 
 ## Anl. 10
 <!-- {"label":"Anl. 10","id":"NOR40154946","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
