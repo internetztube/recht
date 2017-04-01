@@ -425,14 +425,15 @@ der Zeitpunkt der Wirksamkeit.
 (2) Nachzuerfassen ist jedenfalls anlässlich des Erwerbs und Verlusts der Staatsbürgerschaft, sowie der Ausstellung von Staatsbürgerschaftsnachweisen und staatsbürgerschaftsrechtlichen Bestätigungen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40157584","since":"2013-10-30","amended_by":"BGBl. II Nr. 323/2013"} -->
+<!-- {"label":"§ 40","id":"NOR40192049","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Schlußbestimmung**
 § 40. (1) Die Staatsbürgerschaftsverordnung 1983, BGBl. Nr. 432, tritt außer Kraft.
 (2) Durch einen Dienstleister hergestellte Vordrucke auf Sicherheitspapier gemäß § 8 Abs. 2 (Anlage 13) sind spätestens ab dem 1. April 2010 zu verwenden.
-(3) Soweit in dieser Verordnung auf den Familiennamen Bezug genommen wird, gelten diese Bestimmungen für den Nachnamen sinngemäß.
+(Anm.: Abs. 3 aufgehoben durch Art. 6 Z 1, BGBl. II Nr. 87/2017)
 (4) § 2 Abs. 1 Z 4, 5, 7 und 8 sowie Abs. 3, §§ 4, 8 Abs. 1, 18 Abs. 1 und 2, die Überschriften zu den §§ 25, 28, 29, 30 und 32 und § 25 Abs. 1 Z 6 und 7 sowie die Anlage 8b in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 307/2013 treten mit Ablauf des Tages der Kundmachung dieser Verordnung in Kraft. Die §§ 4 Abs. 2 und 33 samt Überschrift sowie die Anlagen 7 und 11 in der Fassung vor der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 307/2013 treten mit Ablauf des Tages der Kundmachung dieser Verordnung außer Kraft. Die Anlagen 1 bis 3, 5, 8 und 8a in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 307/2013 treten mit 1. Jänner 2014 in Kraft. § 8 Abs. 1 Z 9 und die Anlage 8b in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 307/2013 treten mit Ablauf des 31. Dezember 2013 außer Kraft.
 (5) Die Staatsbürgerschaftsevidenzen sind gemäß § 64a Abs. 16 StbG zwischen dem 1. November 2013 und dem 1. November 2014 weiterzuführen. Die §§ 8 Abs. 2, 14, 16, 19, 24, 25 Abs. 1 und 3, 34, 36 samt Überschrift, 37 und 38 samt Überschriften, 39a und 39b samt Überschriften sowie die Anlagen 4 und 6 in der Fassung der Verordnung BGBl. II Nr. 323/2013 treten mit 1. November 2014 in Kraft; gleichzeitig treten die §§ 6 und 7 samt Überschrift, 9, 11, 12, 13, 15, 31, 32 Abs. 3 und die Anlagen 9 und 10 außer Kraft.
+(6) Die Anlagen 4 und 6 in der Fassung der Verordnung BGBl. II Nr. 87/2017 treten mit 1. April 2017 in Kraft. Gleichzeitig tritt § 40 Abs. 3 außer Kraft.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40116179","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
@@ -469,11 +470,11 @@ Restbestände an Drucksorten, die auf Grund der Bestimmungen der Verordnung BGBl
 (Anm.: Anlage 3 als PDF dokumentiert.)
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40157585","since":"2014-11-01","amended_by":"BGBl. II Nr. 323/2013"} -->
+<!-- {"label":"Anl. 4","id":"NOR40192050","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Anlage 4**
 **Bestätigung über das Ausscheiden aus dem Staatsverband**
-(Anm.: Anlage 4 ist als PDF dokumentiert)
+(Anm.: Anlage 4 als PDF dokumentiert)
 
 ## Anl. 5
 <!-- {"label":"Anl. 5","id":"NOR40157344","since":"2013-01-01","amended_by":"BGBl. II Nr. 307/2013"} -->
@@ -483,11 +484,11 @@ Restbestände an Drucksorten, die auf Grund der Bestimmungen der Verordnung BGBl
 (Anm.: Anlage 5 als PDF dokumentiert.)
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40157586","since":"2014-11-01","amended_by":"BGBl. II Nr. 323/2013"} -->
+<!-- {"label":"Anl. 6","id":"NOR40192051","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Anlage 6**
 **Staatsbürgerschaftsnachweis**
-(Anm.: Anlage 6 ist als PDF dokumentiert)
+(Anm.: Anlage 6 als PDF dokumentiert)
 
 ## Anl. 8
 <!-- {"label":"Anl. 8","id":"NOR40157345","since":"2014-01-01"} -->
