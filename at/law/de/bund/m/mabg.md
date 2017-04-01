@@ -497,12 +497,12 @@ vorzulegen.
 (5) Die Mitglieder des Trainingstherapiebeirats üben ihre Aufgaben gemäß Abs. 1 ehrenamtlich aus.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40179766","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 32","id":"NOR40191126","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Liste der zur Ausübung der Trainingstherapie berechtigten Sportwissenschafter/innen**
 § 32. (1) Der/Die Bundesminister/in für Gesundheit hat zur Wahrung des öffentlichen Interesses an einer geordneten Erfassung eine elektronische Liste der zur Ausübung der Trainingstherapie berechtigten Sportwissenschafter/innen zu führen, die folgende Daten zu enthalten hat:
 - 1. Eintragungsnummer,
-- 2. Vor- und Familien- bzw. Nachnamen, gegebenenfalls Geburtsname,
+- 2. Vor- und Familiennamen, gegebenenfalls Geburtsname,
 - 3. akademischer Grad,
 - 4. Geburtsdatum und Geburtsort,
 - 5. Staatsangehörigkeit,

@@ -134,11 +134,11 @@ erbringen. Als freiwilliges Engagement gelten auch Maßnahmen zur persönlichen 
 (3) Für die Zwecke der Evaluierung des Freiwilligen Sozialjahres und der Überprüfung der Anerkennungsvoraussetzungen der Träger ist der Hauptverband der österreichischen Sozialversicherungsträger verpflichtet, dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz und dem Bundesministerium für Wirtschaft, Familie und Jugend auf Anfrage, mindestens jedoch einmal jährlich Anzahl, Alter, Geschlecht und Dauer des Einsatzes der Teilnehmer/innen am Freiwilligen Sozialjahr und deren Einsatzstelle im jeweiligen Bundesland, gegliedert nach Trägern, sowie die Gesamtanzahl der in der jeweiligen Einsatzstelle beschäftigten Arbeitnehmer/innen bekannt zu geben.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40137443","since":"2012-06-01"} -->
+<!-- {"label":"§ 12","id":"NOR40191085","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Vereinbarung, Zertifikat**
 § 12. (1) Der nach § 8 anerkannte Träger und der/die Teilnehmer/in am Freiwilligen Sozialjahr schließen vor Beginn des Einsatzes eine schriftliche Vereinbarung ab. Sie muss enthalten:
-- 1. Vor- und Familien- bzw. Nachname, Geburtsdatum und Anschrift des Teilnehmers/der Teilnehmerin,
+- 1. Vor- und Familienname, Geburtsdatum und Anschrift des Teilnehmers/der Teilnehmerin,
 - 2. die Bezeichnung des Trägers des Freiwilligen Sozialjahres und der Einsatzstelle,
 - 3. die Dauer des Freiwilligen Sozialjahres sowie Regelungen für den Fall der vorzeitigen Beendigung des Einsatzes, wobei die Rückerstattung von Ausbildungskosten nicht vereinbart werden darf,
 - 4. die beiderseitige Erklärung, dass die Bestimmungen dieses Gesetzes während der Durchführung des Freiwilligen Sozialjahres einzuhalten sind,
