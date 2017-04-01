@@ -13,7 +13,7 @@ language_status: "official"
 # Schulzeitverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40186437","since":"2016-09-01","amended_by":"BGBl. II Nr. 223/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40191921","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
 **Allgemeine Bestimmungen**
 § 1. (1) Diese Verordnung gilt für die
@@ -26,7 +26,7 @@ language_status: "official"
 - 7. Schulen für Tourismus,
 - 8. Schulen für wirtschaftliche Berufe,
 - 9. Höhere land- und forstwirtschaftliche Lehranstalten,
-- 10. Für als Schulen für Berufstätige geführte Kollegs und Lehrgänge an Bildungsanstalten für Kindergartenpädagogik sowie an Bildungsanstalten für Sozialpädagogik.
+- 10. Für als Schulen für Berufstätige geführte Kollegs und Lehrgänge an Bildungsanstalten für Elementarpädagogik sowie an Bildungsanstalten für Sozialpädagogik.
 (2) Soweit nicht in den folgenden Paragraphen im Hinblick auf die besonderen Erfordernisse der betreffenden Schulart Sonderbestimmungen getroffen werden, gelten die §§ 2 bis 4 des Schulzeitgesetzes 1985 einschließlich der darin enthaltenen Verordnungsermächtigungen für die im Abs. 1 genannten Schularten.
 
 ## § 2
@@ -62,9 +62,9 @@ language_status: "official"
 § 5. Bei der Durchführung von Pflichtpraktika tritt an die Stelle der Unterrichtsstunde die Arbeitsstunde in der Dauer von 60 Minuten. Wenn an einem Tag Unterrichtsstunden und im Rahmen der Pflichtpraktika Arbeitsstunden vorgesehen sind, darf die Gesamtzeit von neun vollen Stunden nicht überschritten werden. Wenn es die Art des Pflichtpraktikums erfordert, kann es auch an einem der nach § 2 Abs. 4 des Schulzeitgesetzes 1985 schulfreien Tage stattfinden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12123448","since":"1991-04-12"} -->
+<!-- {"label":"§ 6","id":"NOR40191922","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
-**Sonderbestimmungen für die berufsbildenden mittleren und höheren Schulen für Berufstätige**
+**Sonderbestimmungen für die berufsbildenden mittleren und höheren Schulen für Berufstätige (ausgenommen als Schulen für Berufstätige geführte Kollegs und Lehrgänge an den Bildungsanstalten)**
 § 6. (1) Für die berufsbildenden mittleren und höheren Schulen für Berufstätige ist zusätzlich zu den schulfreien Tagen des § 2 Abs. 4 des Schulzeitgesetzes 1985 der 23. Dezember schulfrei.
 (2) Der Unterrichtsbeginn ist von Montag bis Freitag unter Bedachtnahme auf den ortsüblichen Arbeitsschluß und eine für die Mehrzahl der Schüler allenfalls erforderliche Zufahrtszeit festzulegen. An Samstagen darf der Unterricht frühestens um 8 Uhr beginnen, sofern der Samstagvormittag für die Mehrzahl der Schüler arbeitsfrei ist; andernfalls darf der Unterricht erst nach dem ortsüblichen Arbeitsschluß unter Bedachtnahme auf eine entsprechende Mittagspause beginnen. Der Unterricht darf von Montag bis Freitag bis längstens 22 Uhr, an Samstagen bis längstens 18 Uhr dauern.
 (3) Eine Unterrichtsstunde hat 45 Minuten zu dauern.
@@ -117,17 +117,23 @@ vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 (2) Folgende Tage des Unterrichtsjahres sind schulfrei: Der 23. Dezember und der 7. Jänner.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR12126416","since":"1996-09-28","amended_by":"BGBl. Nr. 514/1996"} -->
+<!-- {"label":"§ 10a","id":"NOR40191923","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
-**Sonderbestimmungen für als Schulen für Berufstätige geführte Kollegs und Lehrgänge an Bildungsanstalten für Kindergartenpädagogik sowie an Bildungsanstalten für Sozialpädagogik**
-§ 10a. (1) Für Kollegs und Lehrgänge an Bildungsanstalten für Kindergartenpädagogik sowie an Bildungsanstalten für Sozialpädagogik (Berufstätigenform) ist zusätzlich zu den schulfreien Tagen des § 2 Abs. 4 des Schulzeitgesetzes 1985 der 23. Dezember schulfrei.
+**Sonderbestimmungen für als Schulen für Berufstätige geführte Kollegs und Lehrgänge an Bildungsanstalten für Elementarpädagogik sowie an Bildungsanstalten für Sozialpädagogik**
+§ 10a. (1) Für Kollegs und Lehrgänge an Bildungsanstalten für Elementarpädagogik sowie an Bildungsanstalten für Sozialpädagogik (Berufstätigenform) ist zusätzlich zu den schulfreien Tagen des § 2 Abs. 4 des Schulzeitgesetzes 1985 der 23. Dezember schulfrei.
 (2) Der Unterrichtsbeginn ist von Montag bis Samstag unter Bedachtnahme auf den ortsüblichen Arbeitsschluß und eine für die Mehrzahl der Schüler allenfalls erforderliche Zufahrtszeit festzulegen. Der Unterricht darf von Montag bis Freitag bis längstens 22.00 Uhr, an Samstagen bis längstens 18.00 Uhr dauern.
 (3) Eine Unterrichtsstunde hat 45 Minuten zu dauern.
 
-## § 12
-<!-- {"label":"§ 12","id":"NOR40186440","since":"2016-08-11","amended_by":"BGBl. II Nr. 223/2016"} -->
+## § 11
+<!-- {"label":"§ 11","id":"NOR40191925","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
-**In-Kraft-Treten, Außer-Kraft-Treten**
+**Schlussbestimmung**
+§ 11. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40191924","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
+
+**Inkrafttreten, Außerkrafttreten**
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Schulzeitverordnung, BGBl. Nr. 262/1965, in der Fassung der Verordnungen BGBl. Nr. 155/1970, 57/1975, 566/1975, 638/1976 und 451/1978 außer Kraft.
 (3) § 8 Z 1 und 2 sowie § 11 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 347/1994 treten wie folgt in Kraft:
@@ -150,3 +156,4 @@ vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 - 5. § 9 Abs. 1 tritt mit 1. September 2017 in Kraft;
 - 6. § 9 Abs. 2 und 3 tritt hinsichtlich der III. Jahrgänge mit 1. September 2018 und hinsichtlich der IV. Jahrgänge mit 1. September 2019 in Kraft;
 - 7. § 9 Abs. 4 tritt mit 1. Februar 2017 in Kraft.
+(9) § 1 Abs. 1 Z 10, die Überschrift des § 6, die Überschrift des § 10a, § 10a Abs. 1, § 11 samt Überschrift sowie die Überschrift des § 12 in der Fassung der Verordnung BGBl. II Nr. 90/2017 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
