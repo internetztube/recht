@@ -255,7 +255,7 @@ ohne unnötigen Aufschub bekannt zu geben.
 <!-- {"label":"§ 19","id":"NOR40179452","since":"2017-04-01"} -->
 
 **Kontrolle und Prüfung der Datensicherheit für die Registrierkassen**
-§ 19. (Anm.: Abs. 1 tritt mit 1.4.2017 in Kraft)
+§ 19. (1) Der Unternehmer hat auf Verlangen der Organe der Abgabenbehörde einen Barumsatz mit Betrag Null (0) zu erfassen und den dafür von der Registrierkasse ausgefertigten Beleg zu Kontrollzwecken zu übergeben. Bei Registrierkassen mit einer Vorrichtung zur elektronischen Übermittlung von Zahlungsbelegen ist der Beleg elektronisch zur Verfügung zu stellen.
 (2) Auf Verlangen der Organe der Abgabenbehörde hat der Unternehmer das Datenerfassungsprotokoll für einen vom Organ der Abgabenbehörde vorgegebenen Zeitraum auf einen externen Datenträger zu exportieren und zu übergeben. Der Datenträger ist vom Unternehmer bereitzustellen.
 
 ## § 20
