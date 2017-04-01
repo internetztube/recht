@@ -13,9 +13,9 @@ language_status: "official"
 # Ausmaß der Lehrverpflichtung der Bundeslehrer an Bundessportakademien
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40058342","since":"2004-10-01"} -->
+<!-- {"label":"§ 1","id":"NOR40192108","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
-§ 1. Soweit die Unterrichtsgegenstände an den Schulen zur Ausbildung von Leibeserziehern und Sportlehrern nicht in den Anlagen 1 bis 6 des Bundesgesetzes über das Ausmaß der Lehrverpflichtung der Bundeslehrer erfasst sind, werden sie in die Lehrverpflichtungsgruppen II bis V (§ 2 Abs. 1 des genannten Gesetzes) wie folgt eingereiht:
+§ 1. Soweit die Unterrichtsgegenstände an den Bundessportakademien nicht in den Anlagen 1 bis 6 des Bundesgesetzes über das Ausmaß der Lehrverpflichtung der Bundeslehrer erfasst sind, werden sie in die Lehrverpflichtungsgruppen II bis V (§ 2 Abs. 1 des genannten Gesetzes) wie folgt eingereiht:
 **Lehrverpflichtungsgruppe II**
 - 1. Allgemeine Datenverarbeitung im Sport
 - 2. Funktionelle Anatomie und Haltungsdeformitäten
@@ -192,7 +192,8 @@ language_status: "official"
 - 9. Spezielle praktische Übungen
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40058343","since":"2004-10-01"} -->
+<!-- {"label":"§ 2","id":"NOR40192109","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
 § 2. (1) Diese Verordnung tritt mit 1. Oktober 2004 in Kraft.
 (2) Mit dem In-Kraft-Treten dieser Verordnung tritt die Verordnung des Bundesministers für Unterricht, Kunst und Sport über das Ausmaß der Lehrverpflichtung der Bundeslehrer an Schulen zur Ausbildung von Leibeserziehern und Sportlehrern, BGBl. Nr. 348/1988, außer Kraft.
+(Anm.: (3)) Der Titel sowie § 1 in der Fassung der Verordnung BGBl. II Nr. 90/2017 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
