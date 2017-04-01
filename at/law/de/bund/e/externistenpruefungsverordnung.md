@@ -40,7 +40,7 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 (6) Zusatzprüfungen zur Reifeprüfung, die in der Form einer Externistenprüfung abgelegt werden, sind als Externistenprüfungen über den Lehrstoff eines Unterrichtsgegenstandes (Abs. 1 Z 1) abzulegen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40186468","since":"2016-09-01","amended_by":"BGBl. II Nr. 230/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40186469","since":"2017-04-01","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Ansuchen um Zulassung zur Externistenprüfung**
 § 2. (1) Der Prüfungskandidat hat das Ansuchen um Zulassung zu einer Externistenprüfung schriftlich bei der Schule, an der die Prüfungskommission ihren Sitz hat, einzubringen. An der Schule müssen die für die gewählte Externistenprüfung erforderlichen Fachprüfer zur Verfügung stehen. Das Ansuchen hat zu enthalten:
@@ -81,7 +81,7 @@ Die Studienberechtigungsprüfung (§ 1 Abs. 5a) ist an der Schule abzulegen, die
 (2) Die Kurse gemäß Abs. 1 dürfen für ein Prüfungsgebiet das Ausmaß von insgesamt 20 Unterrichtsstunden nicht überschreiten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40186472","since":"2016-09-01","amended_by":"BGBl. II Nr. 230/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40186475","since":"2017-04-01","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Voraussetzung für die Zulassung zur Externistenprüfung**
 § 3. (1) Grundvoraussetzung für die Zulassung zur Ablegung einer Externistenprüfung ist, daß der Prüfungskandidat zum (ersten) Prüfungstermin nicht jünger ist als ein Schüler bei Absolvierung des betreffenden Bildungsganges ohne Wiederholen oder Überspringen von Schulstufen, auch an den Nahtstellen, wäre.
@@ -116,7 +116,7 @@ eine eindeutig über die Erfüllung der allgemeinen Schulpflicht hinausgehende e
 Eine Befreiung ist nur in dem Maß zulässig, als zumindest eine Teilprüfung der Hauptprüfung vor der zuständigen Prüfungskommission (§ 5) abzulegen ist. Bei lit. c und d ist jeweils der Lehrplan der betreffenden Schulart (Form, Fachrichtung) ab der 9. Schulstufe zu berücksichtigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40186477","since":"2016-08-20","amended_by":"BGBl. II Nr. 230/2016"} -->
+<!-- {"label":"§ 5","id":"NOR40186478","since":"2017-04-01","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Prüfungskommissionen**
 § 5. (1) Die Externistenprüfungen sind vor Prüfungskommissionen abzulegen.
@@ -172,32 +172,32 @@ Eine Befreiung ist nur in dem Maß zulässig, als zumindest eine Teilprüfung de
 (2) § 6 Abs. 3 bis 5 sowie § 7 Abs. 2 und 3 sind anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40102351","since":"2008-11-01","amended_by":"BGBl. II Nr. 385/2008"} -->
+<!-- {"label":"§ 9","id":"NOR40186480","since":"2017-04-01","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Prüfungsgebiete, Form und Dauer der Externistenreifeprüfung, der Externistenreife- und Diplomprüfung, der Externistendiplomprüfung und der Externistenabschlußprüfung**
 § 9. (1) Die Externistenreifeprüfungen, die Externistenreife- und Diplomprüfungen, die Externistendiplomprüfungen und die Externistenabschlußprüfungen (§ 1 Abs. 1 Z 4) bestehen aus Zulassungsprüfungen, allfälligen Vorprüfungen und der Hauptprüfung.
-(1a) Externistenreifeprüfungen, Externistenreife- und Diplomprüfungen, Externistendiplomprüfungen und Externistenabschlußprüfungen können nur über den Lehrstoff eines Lehrplanes abgelegt werden, der nicht länger als drei Jahre vor der Ablegung der Hauptprüfung außer Kraft getreten ist. Hat ein Prüfungskandidat einen Teil der betreffenden Externistenprüfung nach einem länger als drei Jahre nicht mehr geltenden Lehrplan abgelegt, so hat er eine Prüfung über den durch den neuen Lehrplan gegenüber dem außer Kraft getretenen Lehrplan vorgesehenen zusätzlichen Lehrstoff abzulegen; dies gilt auch bei Anrechnungen gemäß § 4.
-(2) Auf die Hauptprüfung sind die Bestimmungen über die Prüfungsgebiete der Verordnung über jene Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung bzw. Abschlußprüfung anzuwenden, der die Externistenprüfung entspricht; hiebei ist jene Fassung der betreffenden Verordnung anzuwenden, die gleichzeitig mit jenem Lehrplan in Geltung steht oder gestanden ist, über den der Prüfungskandidat die betreffende Externistenprüfung ablegt. Nicht anzuwenden sind die Bestimmungen über
-- a. die Jahresprüfungen,
-- b. die Vorprüfungen in Form der Fachbereichsarbeit bei Externistenreifeprüfungen der allgemein bildenden höheren Schulen und
-- c. die Diplomarbeiten oder Abschlussarbeiten bei Externistenreifeprüfungen der berufsbildenden mittleren und höheren Schulen.
-Die Festsetzung der nicht vom Prüfungskandidaten zu wählenden Prüfungsgebiete im Rahmen einer Hauptprüfung gemäß § 1 Abs. 1 Z 4 ist vom Vorsitzenden der Prüfungskommission vorzunehmen und dem Prüfungskandidaten zusammen mit der Zulassung zur ersten Zulassungsprüfung bekanntzugeben.
+(1a) Externistenreifeprüfungen, Externistenreife- und Diplomprüfungen, Externistendiplomprüfungen und Externistenabschlussprüfungen können nur über den Lehrstoff eines Lehrplanes und nach einer Prüfungsordnung abgelegt werden, die nicht länger als drei Jahre vor der Ablegung der Hauptprüfung nicht mehr anzuwenden sind. Hat ein Prüfungskandidat einen Teil der betreffenden Externistenprüfung nach einem länger als drei Jahre nicht mehr geltenden Lehrplan abgelegt, so hat er eine Prüfung über den durch den neuen Lehrplan gegenüber dem außer Kraft getretenen Lehrplan vorgesehenen zusätzlichen Lehrstoff abzulegen; dies gilt auch bei Anrechnungen gemäß § 4.
+(2) Auf die Hauptprüfung sind die Bestimmungen über die Prüfungsgebiete der Verordnung über jene Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung bzw. Abschlußprüfung anzuwenden, der die Externistenprüfung entspricht; hiebei ist jene Fassung der betreffenden Verordnung anzuwenden, die gleichzeitig mit jenem Lehrplan in Geltung steht oder gestanden ist, über den der Prüfungskandidat die betreffende Externistenprüfung ablegt. Kommen für einen Lehrplan mehrere Prüfungsordnungen in Betracht, so ist die jüngere Prüfungsordnung anzuwenden. Nicht anzuwenden sind jene Bestimmungen der Prüfungsordnungen, die mit dem Schulbesuch im Zusammenhang stehen. Die Festsetzung der nicht vom Prüfungskandidaten zu wählenden Prüfungsgebiete im Rahmen einer Hauptprüfung gemäß § 1 Abs. 1 Z 4 ist vom Vorsitzenden der Prüfungskommission vorzunehmen und dem Prüfungskandidaten zusammen mit der Zulassung zur ersten Zulassungsprüfung bekanntzugeben.
 (3) Zulassungsprüfungen sind abzulegen
 - 1. über den im Lehrplan vorgeschriebenen Lehrstoff aller Pflichtgegenstände, die nicht ein Prüfungsgebiet der mündlichen Vorprüfung im Sinne des Abs. 4 oder des mündlichen Teiles der Hauptprüfung bilden, im Umfang aller Stufen ab der 9. Schulstufe, wobei auf § 1 Abs. 2 und § 2 Abs. 3 Bedacht zu nehmen ist,
 - 2. bei Prüfungsgebieten, die mehrere Pflichtgegenstände umfassen, über den Lehrstoff jener Pflichtgegenstände, die nicht Gegenstand der Hauptprüfung sein werden, im Umfang aller Stufen ab der 9. Schulstufe,
+- 2a. in nicht durch Z 1 und 2 erfassten, nicht oder mit „Nicht genügend“ beurteilten Pflichtgegenständen über jene im Lehrplan ab der 10. Schulstufe vorgeschriebenen Lehrstoffe, über die eine erfolgreiche Ablegung einer Semesterprüfung nicht nachgewiesen wird,
 - 3. in nicht durch Z 1 und 2 erfaßten Pflichtgegenständen, sofern sie lehrplanmäßig ab der neunten Schulstufe in mehr als zwei Schuljahren unterrichtet werden, über den im Lehrplan vorgesehenen Lehrstoff für die den letzten zwei Stufen des betreffenden Pflichtgegenstandes vorangehenden Stufen ab der 9. Schulstufe und
 - 4. in den nicht durch Z 1 und 2 erfaßten Pflichtgegenständen, in denen lehrplanmäßig Schularbeiten vorgeschrieben sind, über den im Lehrplan vorgesehenen Lehrstoff der letzten beiden Stufen, sofern bei der Vorprüfung im Sinne des Abs. 4 oder bei der Hauptprüfung keine schriftliche Klausurarbeit abzulegen ist.
 Sofern auf Zulassungsprüfungen ein bisheriger Schulbesuch oder frühere Prüfungen gemäß § 4 Abs. 2 Z 1 angerechnet werden, gelten sie als im Zeitpunkt des Abschlusses des betreffenden Schulbesuches oder der betreffenden Prüfung als abgelegt.
-(4) Sofern für Schularten Vorprüfungen gemäß § 36 Abs. 6 des Schulunterrichtsgesetzes vorgeschrieben sind, müssen diese neben den Zulassungsprüfungen gemäß Abs. 3 abgelegt werden. Für die Prüfungsgebiete dieser Vorprüfungen gelten die Regelungen der Verordnung über die entsprechende Vorprüfung; hiebei ist jene Fassung der betreffenden Verordnung anzuwenden, die gleichzeitig mit jenem Lehrplan in Geltung steht oder gestanden ist, über den der Prüfungskandidat die Vorprüfung ablegt.
-(5) Auf die Hauptprüfung sowie eine allfällige Vorprüfung gemäß Abs. 4 finden hinsichtlich der Dauer die Bestimmungen der entsprechenden Verordnungen über die Reifeprüfung, die Reife- und Diplomprüfung, die Diplomprüfung, die Abschlußprüfung bzw. die Vorprüfung mit der Maßgabe Anwendung, daß für die mündlichen Prüfungen statt der in diesen Verordnungen vorgeschriebenen Höchstdauer § 6 Abs. 5 gilt und jene Fassung der betreffenden Verordnung anzuwenden ist, die gleichzeitig mit jenem Lehrplan in Geltung steht oder gestanden ist, über den der Prüfungskandidat die betreffende Externistenprüfung ablegt.
+(4) Auf eine allfällige Vorprüfung sind die Bestimmungen über die Prüfungsgebiete der Verordnung über jene Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung bzw. Abschlussprüfung anzuwenden, der die Externistenprüfung entspricht; hiebei ist jene Fassung der betreffenden Verordnung anzuwenden, die gleichzeitig mit jenem Lehrplan in Geltung steht oder gestanden ist, über den der Prüfungskandidat oder die Prüfungskandidatin die betreffende Externistenprüfung ablegt. Kommen für einen Lehrplan mehrere Prüfungsordnungen in Betracht, so ist die jüngere Prüfungsordnung anzuwenden. Nicht anzuwenden sind jene Bestimmungen der Prüfungsordnungen, die mit dem Schulbesuch im Zusammenhang stehen.
+(5) Auf die Hauptprüfung sowie eine allfällige Vorprüfung gemäß Abs. 4 finden hinsichtlich der Dauer die Bestimmungen der entsprechenden Verordnungen über die Reifeprüfung, die Reife- und Diplomprüfung, die Diplomprüfung, die Abschlußprüfung bzw. die Vorprüfung mit der Maßgabe Anwendung, daß für die mündlichen Prüfungen statt der in diesen Verordnungen vorgeschriebenen Höchstdauer § 6 Abs. 5 gilt und jene Fassung der betreffenden Verordnung anzuwenden ist, die gleichzeitig mit jenem Lehrplan in Geltung steht oder gestanden ist, über den der Prüfungskandidat die betreffende Externistenprüfung ablegt. Kommen für einen Lehrplan mehrere Prüfungsordnungen in Betracht, so ist die jüngere Prüfungsordnung anzuwenden. Nicht anzuwenden sind jene Bestimmungen der Prüfungsordnungen, die mit dem Schulbesuch im Zusammenhang stehen.
 (6) Auf die Form und Dauer der Zulassungsprüfung gemäß Abs. 3 Z 1 bis 3 sind § 6 Abs. 3 bis 5 anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12127185","since":"1997-05-10","amended_by":"BGBl. II Nr. 125/1997"} -->
+<!-- {"label":"§ 10","id":"NOR40186481","since":"2017-04-01","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Prüfungstermine**
 § 10. (1) Die Prüfungstermine für die Externistenprüfungen gemäß § 1 Abs. 1 Z 1 bis 3 sowie die Zulassungs- und Vorprüfungen im Rahmen der Externistenprüfungen gemäß § 1 Abs. 1 Z 4 sind vom Vorsitzenden der Prüfungskommission festzusetzen. Die Festsetzung hat dem Antrag des Prüfungskandidaten zu entsprechen, sofern Bestimmungen dieser Verordnung nicht entgegenstehen, es sich nicht um schulfreie Tage handelt sowie der Vorsitzende und die Prüfer voraussichtlich zur Verfügung stehen.
-(2) Die Prüfungstermine der Hauptprüfung im Rahmen der Externistenprüfung gemäß § 1 Abs. 1 Z 4 hat der Vorsitzende der Prüfungskommission gemäß den diesbezüglichen Bestimmungen des Schulunterrichtsgesetzes und der Verordnungen über jene Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung bzw. Abschlußprüfung, der die Externistenprüfung entspricht, festzusetzen.
+(2) Die Prüfungstermine der Hauptprüfung im Rahmen der Externistenprüfung gemäß § 1 Abs. 1 Z 4 hat
+- 1. hinsichtlich der gemäß den Prüfungsordnungen standardisierten Klausurarbeiten und mündlichen Kompensationsprüfungen von standardisierten Klausurarbeiten der Bundesminister oder die Bundesministerin für Bildung und
+- 2. hinsichtlich der übrigen Prüfungsgebiete der oder die Vorsitzende der Prüfungskommission gemäß den diesbezüglichen Bestimmungen des Schulunterrichtsgesetzes und der Verordnungen über jene Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung bzw. Abschlussprüfung, der die Externistenprüfung entspricht,
+festzusetzen. Der oder die Vorsitzende der Prüfungskommission hat weiters die konkreten Termine für die Vorlage der im Rahmen der abschließenden Arbeit zu erstellenden schriftlichen Arbeit (bei entsprechender Aufgabenstellung auch unter Einbeziehung praktischer und/oder grafischer Arbeitsformen) festzulegen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12127186","since":"1997-05-10","amended_by":"BGBl. II Nr. 125/1997"} -->
@@ -207,28 +207,34 @@ Sofern auf Zulassungsprüfungen ein bisheriger Schulbesuch oder frühere Prüfun
 (2) Vorgetäuschte Leistungen (z. B. wegen Gebrauches unerlaubter Hilfsmittel oder Hilfen) sind nicht zu beurteilen. Sofern dies im betreffenden Prüfungstermin möglich ist, ist eine neue Aufgabe zu stellen; ist dies nicht möglich, so ist auf Antrag des Prüfungskandidaten ein neuer Prüfungstermin vom Vorsitzenden der Prüfungskommission festzusetzen; bei Externistenprüfungen gemäß § 1 Abs. 1 Z 4 sind, sofern im Rahmen der Hauptprüfung gemäß § 9 Abs. 2 oder der Vorprüfung gemäß § 9 Abs. 4 Leistungen vorgetäuscht werden, die diesbezüglichen Bestimmungen der Verordnung über jene Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung, Abschlußprüfung und Vorprüfung anzuwenden, der die Externistenprüfung entspricht.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12127194","since":"1997-05-10","amended_by":"BGBl. II Nr. 125/1997"} -->
+<!-- {"label":"§ 12","id":"NOR40186482","since":"2017-04-01","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Durchführung der schriftlichen Klausurarbeiten**
-§ 12. (1) Die Festlegung der Aufgabenstellungen für die schriftliche Klausurarbeit im Rahmen einer Externistenprüfung gemäß § 1 Abs. 1 Z 1 bis 3 obliegt dem für das Prüfungsgebiet bestellten Prüfer nach Maßgabe der für vergleichbare Schularbeiten geltenden Bestimmungen, bei Studienberechtigungsprüfungen nach Maßgabe der Anlage 12. Auf die Auswahl der Aufgabenstellungen für die schriftlichen Klausurarbeiten im Rahmen einer Externistenprüfung gemäß § 1 Abs. 1 Z 4 sind die diesbezüglichen Bestimmungen der Verordnung über jene Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung bzw. Abschlußprüfung anzuwenden, der die Externistenprüfung entspricht.
+§ 12. (1) Die Festlegung der Aufgabenstellungen für die schriftliche Klausurarbeit im Rahmen einer Externistenprüfung gemäß § 1 Abs. 1 Z 1 bis 3 obliegt dem für das Prüfungsgebiet bestellten Prüfer nach Maßgabe der für vergleichbare Schularbeiten geltenden Bestimmungen, bei Studienberechtigungsprüfungen nach Maßgabe der Anlage 12. Auf die Festlegung und die Auswahl der Aufgabenstellungen für die schriftlichen Klausurarbeiten im Rahmen einer Externistenprüfung gemäß § 1 Abs. 1 Z 4 sind die diesbezüglichen Bestimmungen des Schulunterrichtsgesetzes und der Verordnung über jene Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung bzw. Abschlussprüfung anzuwenden, der die Externistenprüfung entspricht.
 (2) Der Vorsitzende der Prüfungskommission, bei Externistenprüfungen gemäß § 1 Abs. 1 Z 4 der Schulleiter, hat die für die ordnungsgemäße Durchführung der schriftlichen Klausurarbeiten notwendigen Vorkehrungen, wie die Aufsichtsführung durch die Mitglieder der Prüfungskommission in jedem Prüfungsraum, zu treffen; dabei ist die Zahl der Prüfungskandidaten zu berücksichtigen.
-(3) Bei den schriftlichen Klausurarbeiten dürfen jene Hilfsmittel verwendet werden, die auch bei vergleichbaren Arbeiten bei ordentlichem Schulbesuch verwendet werden. Unerlaubte Hilfsmittel, deren sich ein Prüfungskandidat bedienen könnte, sind diesem abzunehmen und nach dem betreffenden Prüfungstermin zurückzugeben.
+(3) Bei den schriftlichen Klausurarbeiten dürfen, sofern die Verordnung über die Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung bzw. Abschlussprüfung, der die Externistenprüfung entspricht, nicht anderes anordnet, jene Hilfsmittel verwendet werden, die auch bei vergleichbaren Arbeiten bei ordentlichem Schulbesuch verwendet werden. Unerlaubte Hilfsmittel, deren sich ein Prüfungskandidat bedienen könnte, sind diesem abzunehmen und nach dem betreffenden Prüfungstermin zurückzugeben.
 (4) Für die schriftliche Klausurarbeit dürfen nur besonders gekennzeichnetes Papier, das der Prüfungskandidat unmittelbar nach der Ausgabe mit seinem Namen zu versehen hat, und allfällige erlaubte Arbeitsbehelfe verwendet werden.
 (5) Die Aufgabenstellungen und Hinweise sind den Prüfungskandidaten mündlich mitzuteilen und schriftlich vorzulegen. Die für die Mitteilung der Aufgabenstellung verwendete Zeit ist in die Arbeitszeit nicht einzurechnen.
 (6) Das Verlassen des Prüfungsraumes während der schriftlichen Prüfung ist nur in dringenden Fällen und nur einzeln zu gestatten. Das Verlassen jenes Teiles des Schulgebäudes, in dem die Prüfung stattfindet, ist während der vorgesehenen Arbeitszeit unzulässig, sofern die Klausurarbeit noch nicht abgeliefert ist. Bis zum Abschluß der Prüfung dürfen weder Arbeiten noch Teile davon oder Abschriften aus dem Prüfungsraum fortgenommen werden.
 (7) Jeder Prüfungskandidat hat nach Beendigung der schriftlichen Klausurarbeit diese sowie alle Entwürfe und Aufzeichnungen einschließlich des zur Verfügung gestellten besonders gekennzeichneten Papiers gemäß Abs. 4 abzugeben und den Prüfungsraum unverzüglich zu verlassen.
 (8) Tritt während der schriftlichen Klausurarbeit ein unvorhergesehenes Ereignis ein, das die körperliche Sicherheit oder die Gesundheit der Prüfungskandidaten gefährdet, oder den ordnungsgemäßen Ablauf der schriftlichen Klausurarbeit schwerwiegend beeinträchtigt, so ist diese Klausurarbeit unverzüglich abzubrechen. In diesem Falle ist diese Klausurarbeit nach Möglichkeit im selben Prüfungstermin, andernfalls in einem neuen Prüfungstermin, jedenfalls mit neuer Aufgabenstellung zu wiederholen.
-(9) Die vorstehenden Absätze sind auch auf die Projektarbeit im Rahmen einer Externistenprüfung, die einer Reife- und Diplomprüfung an Höheren technischen und gewerblichen Lehranstalten oder an höheren land- und forstwirtschaftlichen Lehranstalten oder einer Abschlußprüfung an technischen, gewerblichen und kunstgewerblichen Fachschulen entspricht, anzuwenden, Abs. 8 jedoch mit der Maßgabe, daß die Projektarbeit nach Möglichkeit im selben Prüfungstermin mit derselben Aufgabenstellung fortzusetzen ist.
+(9) Sofern eine Teilbeurteilung der Klausurprüfung mit „Nicht genügend“ festgesetzt wird, ist diese Entscheidung dem Prüfungskandidaten oder der Prüfungskandidatin frühestmöglich, spätestens jedoch eine Woche vor dem festgesetzten Termin für die mündliche Kompensationsprüfung nachweislich bekannt zu geben.
+
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR40186484","since":"2017-04-01","amended_by":"BGBl. II Nr. 230/2016"} -->
+
+**Durchführung der mündlichen Kompensationsprüfungen**
+§ 12a. Für mündliche Kompensationsprüfungen im Rahmen von Externistenprüfungen gemäß § 1 Abs. 1 Z 4 sind die Bestimmungen des Schulunterrichtsgesetzes und der Verordnung über jene Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung bzw. Abschlussprüfung anzuwenden, der die Externistenprüfung entspricht.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12127187","since":"1997-05-10","amended_by":"BGBl. II Nr. 125/1997"} -->
+<!-- {"label":"§ 13","id":"NOR40186483","since":"2017-04-01","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Durchführung der mündlichen Prüfungen**
 § 13. (1) Der Vorsitzende der Prüfungskommission hat die für die ordnungsgemäße Durchführung der mündlichen Prüfung notwendigen Vorkehrungen zu treffen.
 (2) Dem Vorsitzenden der Prüfungskommission obliegt die Leitung der mündlichen Prüfung.
-(3) Dem Prüfungskandidaten sind in jedem Prüfungsgebiet mindestens zwei voneinander unabhängige Fragen vom Prüfer schriftlich vorzulegen. Auf die Hauptprüfung sind die diesbezüglichen Bestimmungen der Verordnung über jene Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung bzw. Abschlußprüfung anzuwenden, der die Externistenprüfung entspricht, ausgenommen die Bestimmungen über die Dauer der mündlichen Prüfung.
+(3) Dem Prüfungskandidaten oder der Prüfungskandidatin sind in jedem Prüfungsgebiet der Zulassungsprüfung mindestens zwei voneinander unabhängige Fragen vom Prüfer oder von der Prüferin schriftlich vorzulegen. Auf die Hauptprüfung sind die diesbezüglichen Bestimmungen des Schulunterrichtsgesetzes und der Verordnung über jene Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung bzw. Abschlussprüfung anzuwenden, der die Externistenprüfung entspricht, ausgenommen die Bestimmungen über die Dauer der mündlichen Prüfung.
 (4) Zur Vorbereitung auf jede mündliche Prüfung ist bei Bedarf jedem Prüfungskandidaten eine angemessene Frist einzuräumen.
-(5) Bei den mündlichen Prüfungen dürfen jene Hilfsmittel verwendet werden, die auch bei vergleichbaren mündlichen Prüfungen bei ordentlichem Schulbesuch verwendet werden. Unerlaubte Hilfsmittel, deren sich ein Prüfungskandidat bedienen könnte, sind diesem abzunehmen und nach dem betreffenden Prüfungstermin zurückzugeben.
+(5) Bei den mündlichen Prüfungen dürfen, sofern die Verordnung über die Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung bzw. Abschlussprüfung, der die Externistenprüfung entspricht, nicht anderes anordnet, jene Hilfsmittel verwendet werden, die auch bei vergleichbaren mündlichen Prüfungen bei ordentlichem Schulbesuch verwendet werden. Unerlaubte Hilfsmittel, deren sich ein Prüfungskandidat bedienen könnte, sind diesem abzunehmen und nach dem betreffenden Prüfungstermin zurückzugeben.
 (6) Der Vorsitzende der Prüfungskommission ist berechtigt, sich an den mündlichen Prüfungen im Zusammenhang mit den vom Prüfer gestellten Fragen zu beteiligen und die Dauer der Prüfung festzulegen.
 (7) Die mündliche Prüfung ist so zu gestalten, daß der Prüfungskandidat bei der Lösung der Aufgaben seine Kenntnis des Prüfungsgebietes, seine Einsicht in die Zusammenhänge zwischen verschiedenen Sachgebieten sowie seine Eigenständigkeit im Denken und in der Anwendung des Lehrstoffes nachweisen kann. Auf eine sachlich und sprachlich richtige Ausdrucksweise des Prüfungskandidaten ist Wert zu legen.
 
@@ -239,7 +245,7 @@ Sofern auf Zulassungsprüfungen ein bisheriger Schulbesuch oder frühere Prüfun
 § 14. Auf die Durchführung der praktischen Prüfungen sind die Bestimmungen des § 13 sinngemäß anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40186485","since":"2016-08-20","amended_by":"BGBl. II Nr. 230/2016"} -->
+<!-- {"label":"§ 15","id":"NOR40186486","since":"2017-04-01","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Beurteilung der Leistungen bei den Externistenprüfungen**
 § 15. (1) Grundlage für die Leistungsbeurteilung sind die vom Prüfungskandidaten bei der Lösung der Aufgaben erwiesene Kenntnis des Prüfungsgebietes, seine Einsicht in die Zusammenhänge zwischen verschiedenen Sachgebieten sowie seine Eigenständigkeit im Denken und in der Anwendung des Lehrstoffes. Im Übrigen finden die Bestimmungen des § 11 Abs. 2, 5 bis 7, 9 und 10 erster Satz sowie der §§ 12 bis 16 der Leistungsbeurteilungsverordnung Anwendung.
@@ -276,16 +282,17 @@ Sofern auf Zulassungsprüfungen ein bisheriger Schulbesuch oder frühere Prüfun
 (2) Mit der Führung des Prüfungsprotokolles hat der Vorsitzende ein Mitglied der Prüfungskommission zu beauftragen, sofern er nicht selbst das Prüfungsprotokoll führt.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12120570","since":"1979-09-01"} -->
+<!-- {"label":"§ 19","id":"NOR40186489","since":"2017-04-01","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Sonderbestimmungen bei körperlicher Behinderung**
 § 19. (1) Kann ein Prüfungskandidat zufolge einer schweren körperlichen Behinderung eine entsprechende Leistung nicht erbringen, oder ist er durch die Leistungsfeststellung gesundheitlich gefährdet, so sind seine Leistungen entsprechend den Forderungen des Lehrplanes unter Bedachtnahme auf den wegen der körperlichen Behinderung bzw. auf die gesundheitliche Gefährdung erreichbaren Stand zu beurteilen, soweit die Bildungs- und Lehraufgabe des betreffenden Prüfungsgebietes grundsätzlich erreicht wird.
 (2) Kann ein Prüfungskandidat zufolge einer schweren körperlichen Behinderung die Klausurarbeit nicht in entsprechendem Ausmaß durchführen, so ist ihm nach Möglichkeit bei der mündlichen Prüfung Gelegenheit zu geben, die bei der Klausurarbeit für ihn nicht erbringbaren Leistungen in der mündlichen Prüfung, allenfalls auch in schriftlicher Form, nachzuweisen.
 (3) Kann ein Prüfungskandidat zufolge einer schweren körperlichen Behinderung die mündliche Prüfung nicht in entsprechendem Ausmaß durchzuführen, so ist ihm nach Möglichkeit im Rahmen einer schriftlichen Klausurarbeit Gelegenheit zu geben, die bei der mündlichen Prüfung für ihn nicht erbringbaren Leistungen schriftlich nachzuweisen.
+(3a) Bei Externistenprüfungen gemäß § 1 Abs. 1 Z 4 sind im Falle einer Beeinträchtigung durch eine Körper- oder Sinnesbehinderung, die geeignet ist, das Prüfungsergebnis zu beeinflussen, durch den Vorsitzenden oder die Vorsitzende Vorkehrungen im organisatorischen Ablauf und in der Durchführung der Prüfung festzulegen, die ohne Änderung des Anforderungsniveaus eine nach Möglichkeit barrierefreie Ablegung der Prüfung durch den betreffenden Prüfungskandidaten oder die betreffende Prüfungskandidatin ermöglichen.
 (4) Prüfungskandidaten, die bei einem Schulbesuch wegen eines körperlichen Gebrechens oder einer gesundheitlichen Gefährdung gemäß der Verordnung über die Befreiung von der Teilnahme an einzelnen Pflichtgegenständen, BGBl. Nr. 368/1974, von der Teilnahme am Unterricht in einem oder mehreren Pflichtgegenständen ohne Verlust der Eigenschaft eines ordentlichen Schülers auf Dauer ohne Ablegung einer Prüfung zu befreien wären, sind auf Ansuchen vom Vorsitzenden der Prüfungskommission unter sinngemäßer Anwendung dieser Bestimmungen von den entsprechenden Prüfungsgebieten der Externistenprüfung zu befreien.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40186490","since":"2016-08-20","amended_by":"BGBl. II Nr. 230/2016"} -->
+<!-- {"label":"§ 20","id":"NOR40186491","since":"2017-04-01","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Externistenprüfungszeugnis**
 § 20. (1) Das Externistenprüfungszeugnis hat zu enthalten:
@@ -341,6 +348,11 @@ Zusatzprüfung(en): ................. Beurteilung: ...........”
 
 **Übergangs- und Schlußbestimmungen**
 § 22. Zeugnisformulare gemäß den Anlagen 2 bis 9 sind unter Zugrundelegung der Neuregelung der deutschen Rechtsschreibung abzufassen und es sind die ersten beiden Ziffern der Jahreszahl im Datumsfeld entsprechend zu ändern.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR40186495","since":"2017-04-01","amended_by":"BGBl. II Nr. 230/2016"} -->
+
+§ 23. Für Externistenreifeprüfungen, Externistenreife- und Diplomprüfungen, Externistendiplomprüfungen und Externistenabschlussprüfungen (einschließlich allfälliger Zusatzprüfungen) sowie Wiederholungen dieser Prüfungen, die nach den Prüfungsordnungen BGBl. II Nr. 432/1990, 58/2000 und 70/2000 abgelegt wurden, sind abweichend von § 20 Abs. 19 die Zeugnisformulare entsprechend der Anlage 8 in der Fassung vor der Novelle BGBl. II Nr. 230/2016 zu gestalten.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40186497","since":"2016-08-20","amended_by":"BGBl. II Nr. 230/2016"} -->
@@ -411,18 +423,11 @@ Zusatzprüfung(en): ................. Beurteilung: ...........”
 (Anm.: Anlage 7 ist als PDF dokumentiert)
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR12127201","since":"1997-05-10","amended_by":"BGBl. II Nr. 125/1997"} -->
+<!-- {"label":"Anl. 8","id":"NOR40186507","since":"2017-04-01","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Anlage 8**
-**Externistenreifeprüfungszeugnis Externistenbefähigungsprüfungszeugnis Externistenabschlußprüfungszeugnis**
-(Anm.: Anlage 8 ist als PDF dokumentiert.
-Die Novellierungsanweisung der Novelle BGBl. Nr. 130/1989 konnte nicht eingearbeitet werden und lautet: „In der Anlage 8
-- a) wird nach dem Wort „Externistenreifeprüfungszeugnis“ die Wendung „/Externistenreife- und Befähigungsprüfungszeugnis“ eingefügt;
-- b) tritt jeweils an die Stelle der Wendung „Externistenreifeprüfung/Externistenabschlußprüfung“ die Wendung „Externistenreifeprüfung/Externistenreife- und Befähigungsprüfung/Externistenbefähigungsprüfung/Externistenabschlußprüfung“.
-Die Novellierungsanweisung der Novelle BGBl. Nr. 671/1993 konnte nicht eingearbeitet werden und lautet: „In der Anlage 8 zweite Seite wird nach dem die Leistungen in den Prüfungsgebieten betreffenden Abschnitt eingefügt: „Die Leistungen in den Prüfungsgebieten der Vorprüfung wurden wie folgt beurteilt:
-| Prüfungsgebiete/Beurteilung |
-“
-Die Novellierungsanweisung der Novelle BGBl. II Nr. 125/1997 konnte nicht eingearbeitet werden und lautet: „In der Anlage 8 werden die Wendungen „Externistenreife- und Befähigungsprüfungszeugnis“ und „Externistenreife- und Befähigungsprüfung“ sowie die Worte „Externistenbefähigungsprüfungszeugnis“ und „Externistenbefähigungsprüfung“ jeweils durch die Wendungen „Externistenreife- und Diplomprüfungszeugnis“ und „Externistenreife- und Diplomprüfung“ bzw. durch die Worte „Externistendiplomprüfungszeugnis“ und „Externistendiplomprüfung“ ersetzt.“)
+**Externistenreifeprüfungszeugnis/Externistenreife- und Diplomprüfungszeugnis/Externistendiplomprüfungszeugnis/ Externistenabschlussprüfungszeugnis**
+(Anm.: Anlage 8 ist als PDF dokumentiert).
 
 ## Anl. 9
 <!-- {"label":"Anl. 9","id":"NOR40186508","since":"2016-08-20","amended_by":"BGBl. II Nr. 230/2016"} -->
