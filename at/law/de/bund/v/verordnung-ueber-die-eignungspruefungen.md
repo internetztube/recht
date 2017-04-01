@@ -13,11 +13,11 @@ language_status: "official"
 # Verordnung über die Eignungsprüfungen, Abschlussprüfungen und Befähigungsprüfungen an Bundessportakademien
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40132675","since":"2011-10-01"} -->
+<!-- {"label":"§ 1","id":"NOR40192094","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
 **1. Abschnitt**
 **Geltungsbereich**
-§ 1. Diese Verordnung gilt für die an den öffentlichen und mit dem Öffentlichkeitsrecht ausgestatteten Schulen zur Ausbildung von Leibeserziehern und Sportlehrern durchzuführenden Eignungsprüfungen, Abschlussprüfungen und Befähigungsprüfungen.
+§ 1. Diese Verordnung gilt für die an den öffentlichen und mit dem Öffentlichkeitsrecht ausgestatteten Bundessportakademien durchzuführenden Eignungsprüfungen, Abschlussprüfungen und Befähigungsprüfungen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40132676","since":"2011-10-01"} -->
@@ -116,10 +116,10 @@ bereits mit Erfolg abgelegt haben und
 - 2. die Schulleiterin oder der Schulleiter die Gleichwertigkeit der Prüfung feststellt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40132685","since":"2011-10-01"} -->
+<!-- {"label":"§ 11","id":"NOR40192095","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
 **Prüfungsgebiete**
-§ 11. Das Prüfungsgebiet der Abschlussprüfung und der Befähigungsprüfung umfasst jeweils den gesamten Lehrstoff des entsprechenden Pflichtgegenstandes gemäß der Verordnung, mit welcher Lehrpläne für Schulen zur Ausbildung von Leibeserziehern und Sportlehrern erlassen werden, im Falle des § 10 Abs. 2 jedoch nur den Lehrstoff des letzten Semesters.
+§ 11. Das Prüfungsgebiet der Abschlussprüfung und der Befähigungsprüfung umfasst jeweils den gesamten Lehrstoff des entsprechenden Pflichtgegenstandes gemäß der Verordnung, mit welcher Lehrpläne für Bundessportakademien erlassen werden, im Falle des § 10 Abs. 2 jedoch nur den Lehrstoff des letzten Semesters.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40132686","since":"2011-10-01"} -->
@@ -148,14 +148,15 @@ bereits mit Erfolg abgelegt haben und
 (2) Bei Entfall von Prüfungsgebieten gemäß § 11 ist in das Prüfungszeugnis ein entsprechender Vermerk aufzunehmen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40132689","since":"2011-10-01"} -->
+<!-- {"label":"§ 15","id":"NOR40192096","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
 **Schlussbestimmungen**
 § 15. (1) Diese Verordnung tritt mit 1. Oktober 2011 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung über die Eignungsprüfungen, Abschlussprüfungen und Befähigungsprüfungen an Schulen zur Ausbildung von Leibeserziehern und Sportlehrern, BGBl. Nr. 530/1992, in der Fassung der Verordnungen BGBl. II Nr. 49/1993, 265/1996, 83/2000, 141/1985, 287/2004 und 306/2006 außer Kraft. Die zuletzt genannte Verordnung gilt jedoch für Lehrgänge, die vor dem 1. Oktober 2011 eingerichtet wurden.
+(3) Der Titel, die §§ 1 und 11 sowie der Titel der Anlage A.2 in der Fassung der Verordnung BGBl. II Nr. 90/2017 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40132691","since":"2011-10-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40192097","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
 **Anlage A.1**
 **Abschlussprüfung im Lehrgang zur Ausbildung von Sportlehrerinnen und Sportlehrern**
@@ -167,7 +168,7 @@ Die Abschlussprüfung im Lehrgang zur Ausbildung von Sportlehrerinnen und Sportl
   - a) Allgemeine Körperausbildung (Inhalte aus: Pädagogik, Didaktik und Methodik, Bewegungslehre, Sportphysiologie, Trainingslehre sowie sportkundliches Seminar),
   - b) Spezielle Trainingslehre, Spezielle Bewegungslehre und Biomechanik sowie Spezielle Didaktik und Methodik in der von der Schülerin bzw. dem Schüler im Rahmen des Lehrganges gewählten Sportart.
 **Anlage A.2**
-**Abschlussprüfung im Lehrgang zur Ausbildung von Lehrerinnen und Lehrern für Bewegung und Sport an Schulen**
+**Befähigungsprüfung im Lehrgang zur Ausbildung von Lehrerinnen und Lehrern für Bewegung und Sport an Schulen**
 Die Abschlussprüfung im Lehrgang zur Ausbildung von Lehrerinnen und Lehrern für Bewegung und Sport an Schulen hat zu umfassen:
 - 1. Je eine schriftliche Klausurarbeit aus den Inhalten des Speziellen Faches Bewegung und Sport an Schulen.
 - 2. Je eine mündliche Prüfung aus den Inhalten des Speziellen Faches Bewegung und Sport an Schulen.
@@ -189,8 +190,8 @@ Die Abschlussprüfung im Lehrgang zur Ausbildung von Reitlehrerinnen und Reitleh
   - c) Reittheorie,
   - d) Exterieurlehre und Veterinärkunde.
 - 3. Je eine praktische Prüfung in
-  - a) Praktisch-methodische Übungen (Lehrauftritt - Dressur),
-  - b) Praktisch-methodische Übungen (Lehrauftritt - Springen oder Vielseitigkeit).
+  - a) Praktisch-methodische Übungen (Lehrauftritt – Dressur),
+  - b) Praktisch-methodische Übungen (Lehrauftritt – Springen oder Vielseitigkeit).
 **Anlage A.5**
 **Abschlussprüfung im Lehrgang zur Ausbildung von Voltigierlehrerinnen und Voltigierlehrern**
 Die Abschlussprüfung im Lehrgang zur Ausbildung von Voltigierlehrerinnen und Voltigierlehrern umfasst:
@@ -520,8 +521,8 @@ Die Abschlussprüfung im Lehrgang zur Ausbildung von Reitinstruktorinnen und Rei
   - c) Reittheorie,
   - d) Exterieurlehre und Veterinärkunde.
 - 3. Je eine praktische Prüfung in
-  - a) Praktisch-methodische Übungen (Lehrauftritt - Dressur),
-  - b) Praktisch-methodische Übungen (Lehrauftritt - Springen).
+  - a) Praktisch-methodische Übungen (Lehrauftritt – Dressur),
+  - b) Praktisch-methodische Übungen (Lehrauftritt – Springen).
 **Anlage C.14**
 **Abschlussprüfung im Lehrgang zur Ausbildung von Voltigierinstruktorinnen und Voltigierinstruktoren**
 Die Abschlussprüfung im Lehrgang zur Ausbildung von Voltigierinstruktorinnen und Voltigierinstruktoren umfasst:
@@ -581,7 +582,7 @@ Die Abschlussprüfung im Lehrgang zur Ausbildung von Instruktorinnen und Instruk
   - a) Bewegungslehre und Biomechanik,
   - b) Trainingslehre.
 - 2. Je eine praktische Prüfung in
-  - a) Klettern an künstlicher Wand - Eigenkönnen,
+  - a) Klettern an künstlicher Wand – Eigenkönnen,
   - b) Spezielle praktisch-methodische Übungen (Lehrauftritt).
 **Anlage C.20**
 **Abschlussprüfung im Lehrgang zur Ausbildung von Instruktorinnen und Instruktoren für Mountainbike**
