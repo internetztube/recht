@@ -13,9 +13,9 @@ language_status: "official"
 # Verordnung über die Schulzeit an Bundessportakademien
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12120687","since":"1980-10-01"} -->
+<!-- {"label":"§ 1","id":"NOR40192102","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
-§ 1. Gemäß § 10 Abs. 3 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern gelten für die Schulen zur Ausbildung von Leibeserziehern und Sportlehrern hinsichtlich der Unterrichtszeit die Bestimmungen des Schulzeitgesetzes, BGBl. Nr. 193/1964, für die mittleren Anstalten der Lehrerbildung und der Erzieherbildung nach Maßgabe der folgenden Abweichungen.
+§ 1. Gemäß § 10 Abs. 3 des Bundessportakademiengesetzes gelten für die Bundessportakademien hinsichtlich der Unterrichtszeit die Bestimmungen des Schulzeitgesetzes, BGBl. Nr. 77/1985, für die berufsbildenden mittleren Schulen nach Maßgabe der folgenden Abweichungen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40081655","since":"2006-08-31","amended_by":"BGBl. II Nr. 327/2006"} -->
@@ -45,11 +45,18 @@ language_status: "official"
 
 § 5. Eine Unterrichtsstunde hat 45 Minuten zu dauern; wenn es jedoch auf Grund der Eigenart von Unterrichtsveranstaltungen – insbesondere wegen der in den Wettkampfregeln vorgeschriebenen Dauer – erforderlich ist, kann hievon abgewichen werden. Längere als im § 4 Abs. 2 und 3 Schulzeitgesetz vorgesehene Pausen sind zu halten, wenn dies nach einzelnen Unterrichtsstunden aus sportmedizinischen Gründen erforderlich ist.
 
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40192104","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
+
+**Schlussbestimmung**
+§ 5a. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
+
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40081656","since":"2006-08-31","amended_by":"BGBl. II Nr. 327/2006"} -->
+<!-- {"label":"§ 6","id":"NOR40192103","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
 § 6. (1) Diese Verordnung tritt mit 1. Oktober 1980 in Kraft.
 (2) § 2 Abs. 2 und § 3 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 774/1995 treten wie folgt in Kraft:
 - 1. § 2 Abs. 2 mit 1. Februar 1997 und
 - 2. § 3 mit 1. Jänner 1996.
 (3) § 2 Abs. 2 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 327/2006 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(4) Der Titel, § 1 und § 5a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 90/2017 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.

@@ -13,7 +13,7 @@ language_status: "official"
 # Schulveranstaltungenverordnung 1995
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12125986","since":"1995-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR40191951","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -22,7 +22,7 @@ language_status: "official"
 - 1. unmittelbaren und anschaulichen Kontakt zum wirtschaftlichen, gesellschaftlichen und kulturellen Leben (zB Betriebserkundungen oder andere Begegnungen mit der Arbeitswelt, Wettbewerbe, Besuch von Museen, Besuch von politischen Einrichtungen, Besuch von Ausstellungen, Besuch von Bühnenaufführungen, Veranstaltungen zur Vermittlung einer praxisnahen Berufsorientierung, Kontakte mit ausländischen Partnern),
 - 2. die Förderung der musischen Anlagen der Schüler (insbesondere musikalische Veranstaltungen) und
 - 3. die körperliche Ertüchtigung der Schüler (die Förderung der Bewegungsfähigkeit und Bewegungsbereitschaft sowie die Verbesserung der motorischen Leistungsfähigkeit der Schüler zB durch Wanderungen, Sportwochen, Bewegungsangebote im Zusammenhang mit anderen Formen von Schulveranstaltungen).
-Im Rahmen der Z 1 bis 3 sind gemeinschaftserzieherische Aufgaben wahrzunehmen. Weiters kann eine praktische Auseinandersetzung mit Bildungsgütern, die im Rahmen des lehrplanmäßigen Unterrichtes nicht oder nur unvollkommen nähergebracht werden können, sowie eine Vertiefung bestimmter Lehrplaninhalte erfolgen (zB Besuch von Schulungszentren, Sprachlabors, Bibliotheken). An den Bildungsanstalten für Kindergartenpädagogik und für Sozialpädagogik sind darüber hinaus didaktisch-methodische Kenntnisse zu vermitteln.
+Im Rahmen der Z 1 bis 3 sind gemeinschaftserzieherische Aufgaben wahrzunehmen. Weiters kann eine praktische Auseinandersetzung mit Bildungsgütern, die im Rahmen des lehrplanmäßigen Unterrichtes nicht oder nur unvollkommen nähergebracht werden können, sowie eine Vertiefung bestimmter Lehrplaninhalte erfolgen (zB Besuch von Schulungszentren, Sprachlabors, Bibliotheken). An den Bildungsanstalten für Elementarpädagogik und für Sozialpädagogik sind darüber hinaus didaktisch-methodische Kenntnisse zu vermitteln.
 (2) Als Schulveranstaltungen kommen insbesondere in Betracht:
 - 1. Lehrausgänge,
 - 2. Exkursionen,
@@ -32,7 +32,7 @@ Im Rahmen der Z 1 bis 3 sind gemeinschaftserzieherische Aufgaben wahrzunehmen. W
 - 6. Projektwochen (zB Wien-Aktion, Musikwochen, Ökologiewochen, Intensivsprachwochen, Kreativwochen, Schüleraustausch, Fremdsprachenwochen, Abschlußlehrfahrten).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12125987","since":"1995-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR40191952","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
 **Planung von Schulveranstaltungen**
 § 2. (1) Bei der Planung von Schulveranstaltungen ist auf die Zielsetzungen des § 1 Abs. 1, auf die Sicherheit und die körperliche Leistungsfähigkeit der Schüler sowie auf die Zahl der für die Durchführung der Schulveranstaltungen zur Verfügung stehenden Lehrer und sonstigen Begleitpersonen sowie auf die finanzielle Leistungsfähigkeit der Schüler (Unterhaltspflichtigen) Bedacht zu nehmen.
@@ -50,7 +50,7 @@ Im Rahmen der Z 1 bis 3 sind gemeinschaftserzieherische Aufgaben wahrzunehmen. W
   - a) mit überwiegend leibeserziehlichen Inhalten je eine Begleitperson ab 12 bis 16 teilnehmenden Schülern und für je weitere 12 bis 16 teilnehmende Schüler,
   - b) mit überwiegend projektbezogenen Inhalten je eine Begleitperson ab 17 bis 22 teilnehmenden Schülern und für je weitere 17 bis 22 teilnehmende Schüler und
   - c) mit überwiegend sprachlichen Schwerpunkten je eine Begleitperson ab 23 bis 27 teilnehmenden Schülern und für je weitere 23 bis 27 teilnehmende Schüler.
-Bei Veranstaltungen bis zu einem Tag kann der Schulleiter, bei mehrtägigen Veranstaltungen das Klassen- oder Schulforum bzw. der Schulgemeinschaftsausschuß (§ 63a und § 64 des Schulunterrichtsgesetzes) abweichende Festlegungen treffen.
+Bei Veranstaltungen bis zu einem Tag kann der Schulleiter, bei mehrtägigen Veranstaltungen das Klassen- oder Schulforum bzw. der Schulgemeinschaftsausschuß (§ 63a und § 64 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986) abweichende Festlegungen treffen.
 (5) Die Festlegung der Zahl der Begleitpersonen gemäß Abs. 4 Z 2 lit. a bis c sowie eine von Abs. 4 Z 1 und 2 abweichende Festlegung der Zahl der Begleitpersonen gemäß Abs. 4 letzter Satz hat vorwiegend im Hinblick auf die Gewährleistung der Sicherheit der Schüler sowie auf den pädagogischen Ertrag der Veranstaltung zu erfolgen, wobei auf
 - 1. die Schulstufe und die Schulart,
 - 2. die Zusammensetzung der Klasse (zB Integrationsklasse) und die Reife der Schüler sowie
@@ -106,7 +106,7 @@ Bedacht zu nehmen ist. Weiters sind die Grundsätze der Sparsamkeit, der Wirtsch
 (3) Die Schüler sind auf relevante Rechtsvorschriften wie zB Schulunterrichtsrecht, Jugendschutz, Straßenverkehrsordnung, Bestimmungen des Arbeitnehmerschutzes und arbeitshygienische Vorschriften hinzuweisen. Auf die Einhaltung dieser relevanten Rechtsvorschriften ist zu achten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12125993","since":"1995-09-01"} -->
+<!-- {"label":"§ 8","id":"NOR40191953","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
 **3. Abschnitt**
 **Mehrtägige Veranstaltungen**
@@ -120,14 +120,14 @@ Bedacht zu nehmen ist. Weiters sind die Grundsätze der Sparsamkeit, der Wirtsch
 | Berufsschule | insgesamt 3 |
 | ab der 9. Schulstufe (außer Polytechnischer Lehrgang und Berufsschule) | je Schulstufe 6 (an Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung zusätzlich 6 mit Schwerpunktbezug), wobei eine Zusammenfassung unter Anrechnung auf das Gesamtausmaß zulässig ist |
 Von den mehrtägigen Schulveranstaltungen ist im Zeitraum der 5. bis 8. Schulstufe sowie im Zeitraum ab der 9. Schulstufe jeweils mindestens eine Veranstaltung bewegungsorientiert durchzuführen.
-(2) Sofern für die Durchführung von Auslandsveranstaltungen mit dem auf Grund des Abs. 1 zur Verfügung stehendem Ausmaß nicht das Auslangen gefunden wird, kann die Schulbehörde erster Instanz im Rahmen der zur Verfügung stehenden finanziellen und personellen Möglichkeiten ab der 9. Schulstufe (außer Polytechnischer Lehrgang) insgesamt bis zu 15 Kalendertage zusätzlich bewilligen.
+(2) Sofern für die Durchführung von Auslandsveranstaltungen mit dem auf Grund des Abs. 1 zur Verfügung stehendem Ausmaß nicht das Auslangen gefunden wird, kann die zuständige Schulbehörde im Rahmen der zur Verfügung stehenden finanziellen und personellen Möglichkeiten ab der 9. Schulstufe (außer Polytechnischer Lehrgang) insgesamt bis zu 15 Kalendertage zusätzlich bewilligen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12125994","since":"1995-09-01"} -->
+<!-- {"label":"§ 9","id":"NOR40191954","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
 **Entscheidung über die Durchführung**
 § 9. (1) Über Ziel, Inhalt, Dauer und allenfalls erforderliche Durchführungsbestimmungen von mehrtägigen Veranstaltungen gemäß § 4 Z 2 entscheidet das Klassen- oder Schulforum bzw. der Schulgemeinschaftsausschuß gemäß § 63a und § 64 des Schulunterrichtsgesetzes.
-(2) Die Einbeziehung einer Klasse in eine mehrtägige Veranstaltung setzt die Teilnahme von zumindest 70% der Schüler der Klasse voraus. Sofern sich die Schulveranstaltung hauptsächlich auf Unterrichtsgegenstände bezieht, die in Schülergruppen unterrichtet werden, setzt die Einbeziehung einer Schülergruppe in eine mehrtägige Veranstaltung die Teilnahme von zumindest 70% der Schüler dieser Gruppe voraus. Mit Bewilligung der Schulbehörde erster Instanz kann die Prozentzahl unterschritten werden, sofern wegen der gerechtfertigten Nichtteilnahme von Schülern die Durchführung der Veranstaltung nicht gewährleistet ist und kein Mehraufwand verursacht wird.
+(2) Die Einbeziehung einer Klasse in eine mehrtägige Veranstaltung setzt die Teilnahme von zumindest 70% der Schüler der Klasse voraus. Sofern sich die Schulveranstaltung hauptsächlich auf Unterrichtsgegenstände bezieht, die in Schülergruppen unterrichtet werden, setzt die Einbeziehung einer Schülergruppe in eine mehrtägige Veranstaltung die Teilnahme von zumindest 70% der Schüler dieser Gruppe voraus. Mit Bewilligung der zuständigen Schulbehörde kann die Prozentzahl unterschritten werden, sofern wegen der gerechtfertigten Nichtteilnahme von Schülern die Durchführung der Veranstaltung nicht gewährleistet ist und kein Mehraufwand verursacht wird.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12125995","since":"1995-09-01"} -->
@@ -147,11 +147,18 @@ Von den mehrtägigen Schulveranstaltungen ist im Zeitraum der 5. bis 8. Schulstu
 **Übergangsbestimmung**
 § 11. Bereits für das Schuljahr 1995/96 festgelegte Schulveranstaltungen dürfen auch dann durchgeführt werden, wenn diese die in den §§ 5 und 8 vorgesehenen Ausmaße überschreiten und die finanzielle Bedeckung gegeben ist.
 
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR40191956","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
+
+**Verweise**
+§ 11a. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
+
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12125997","since":"1995-09-01"} -->
+<!-- {"label":"§ 12","id":"NOR40191955","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
 **Inkrafttreten**
-§ 12. Diese Verordnung tritt mit 1. September 1995 in Kraft.
+§ 12. (1) Diese Verordnung tritt mit 1. September 1995 in Kraft.
+(2) § 1 Abs. 1, § 2 Abs. 4, § 8 Abs. 2, § 9 Abs. 2, § 11a samt Überschrift und § 12 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 90/2017 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12125998","since":"1995-09-01"} -->
