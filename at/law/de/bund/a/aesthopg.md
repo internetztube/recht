@@ -136,12 +136,12 @@ Bei der Verwendung von Fotografien, die mittels Bildbearbeitungsprogrammen verä
 (7) Die Österreichische Ärztekammer, die Ärztekammern in den Bundesländern und die gesetzlich eingerichteten Patientenvertretungen sind berechtigt, Ansprüche auf Unterlassung wettbewerbswidrigen Verhaltens (insbesondere gemäß § 14 des Bundesgesetzes gegen den unlauteren Wettbewerb 1984 – UWG, BGBl. Nr. 448/1984) vor den Gerichten geltend zu machen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40141705","since":"2013-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40190967","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Operationspass**
 § 9. (1) Für jede Patientin (jeden Patienten), an der (dem) beabsichtigt ist, eine oder mehrere ästhetische Operationen durchzuführen, ist im Rahmen der ersten ärztlichen Konsultation ein Operationspass anzulegen.
 (2) Der Operationspass gemäß Abs. 1 hat insbesondere folgende Angaben zu enthalten:
-- 1. Vornamen und Familien- oder Nachname, Geburtsdatum und gegebenenfalls Sozialversicherungsnummer der Patientin (des Patienten),
+- 1. Vornamen und Familienname, Geburtsdatum und gegebenenfalls Sozialversicherungsnummer der Patientin (des Patienten),
 - 2. Name und Qualifikation (§ 4 Abs. 3) der behandelnden Ärztin (des behandelnden Arztes),
 - 3. Datum und Grund der ersten sowie aller folgenden ärztlichen Konsultationen sowie gegebenenfalls der Abklärung gemäß § 5 Abs. 2 oder § 7 Abs. 2,
 - 4. Datum der ästhetischen Operation,
