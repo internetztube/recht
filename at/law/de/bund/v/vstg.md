@@ -254,9 +254,9 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (3) Eine Verfolgungshandlung, die gegen einen zur Vertretung nach außen Berufenen (§ 9 Abs. 1) gerichtet ist, gilt auch als Verfolgungshandlung gegen die anderen zur Vertretung nach außen Berufenen und die verantwortlichen Beauftragten. Eine Verfolgungshandlung, die gegen den Unternehmer (§ 9 Abs. 3) gerichtet ist, gilt auch als Verfolgungshandlung gegen die verantwortlichen Beauftragten.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40132464","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
+<!-- {"label":"§ 33","id":"NOR40191002","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
-§ 33. (1) Jeder Beschuldigte ist bei Beginn seiner ersten Vernehmung über den Vornamen und den Familiennamen oder Nachnamen, Tag und Ort der Geburt, die Staatsangehörigkeit, den Personenstand, die Beschäftigung und den Wohnort sowie über die Einkommens- und Vermögensverhältnisse und allfällige Sorgepflichten zu befragen. Sind die Angaben darüber schon in den Akten enthalten, so sind sie dem Beschuldigten zur Anerkennung oder Richtigstellung vorzuhalten.
+§ 33. (1) Jeder Beschuldigte ist bei Beginn seiner ersten Vernehmung über den Vornamen und den Familiennamen, Tag und Ort der Geburt, die Staatsangehörigkeit, den Personenstand, die Beschäftigung und den Wohnort sowie über die Einkommens- und Vermögensverhältnisse und allfällige Sorgepflichten zu befragen. Sind die Angaben darüber schon in den Akten enthalten, so sind sie dem Beschuldigten zur Anerkennung oder Richtigstellung vorzuhalten.
 (2) Der Beschuldigte kann zur Beantwortung der an ihn gestellten Fragen nicht gezwungen werden.
 (3) Eine Mutwillensstrafe darf gegen ihn nicht verhängt werden.
 
@@ -364,11 +364,11 @@ Besondere Ermächtigungen in den Verwaltungsvorschriften bleiben unberührt. § 
 (3) Der Beschuldigte kann zur mündlichen Verhandlung eine an der Sache nicht beteiligte Person seines Vertrauens beiziehen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40147725","since":"2013-07-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 44","id":"NOR40191003","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 § 44. (1) Die Niederschrift über den Gang der mündlichen Verhandlung hat zu enthalten:
 - 1. die Behörde;
-- 2. den Vornamen und den Familiennamen oder Nachnamen, Tag und Ort der Geburt, die Staatsangehörigkeit, den Personenstand, die Beschäftigung und den Wohnort des Beschuldigten;
+- 2. den Vornamen und den Familiennamen, Tag und Ort der Geburt, die Staatsangehörigkeit, den Personenstand, die Beschäftigung und den Wohnort des Beschuldigten;
 - 3. die deutliche Bezeichnung der dem Beschuldigten zur Last gelegten Tat;
 - 4. die wesentlichen Aussagen der Zeugen und Sachverständigen und die sonstigen Beweisergebnisse;
 - 5. die Rechtfertigung oder das Geständnis des Beschuldigten;
@@ -406,10 +406,10 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 (2) Wird die Einstellung verfügt, so genügt ein Aktenvermerk mit Begründung, es sei denn, daß einer Partei gegen die Einstellung Beschwerde beim Verwaltungsgericht zusteht oder die Erlassung eines Bescheides aus anderen Gründen notwendig ist. Die Einstellung ist, soweit sie nicht bescheidmäßig erfolgt, dem Beschuldigten mitzuteilen, wenn er nach dem Inhalt der Akten von dem gegen ihn gerichteten Verdacht wußte.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40147727","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 46","id":"NOR40191004","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 § 46. (1) Den Parteien, denen gegen den Bescheid Beschwerde beim Verwaltungsgericht zusteht, ist von Amts wegen eine Ausfertigung des Bescheides zuzustellen, wenn ihnen der Bescheid nicht mündlich verkündet worden ist. Sonst ist eine schriftliche Ausfertigung nur auf Verlangen einer Partei zuzustellen.
-(2) Die schriftliche Ausfertigung des Bescheides hat die Bezeichnung der Behörde, den Vornamen und den Familiennamen oder Nachnamen sowie den Wohnort der Parteien, den Spruch, die Begründung, die Rechtsmittelbelehrung und das Datum des Bescheides zu enthalten.
+(2) Die schriftliche Ausfertigung des Bescheides hat die Bezeichnung der Behörde, den Vornamen und den Familiennamen sowie den Wohnort der Parteien, den Spruch, die Begründung, die Rechtsmittelbelehrung und das Datum des Bescheides zu enthalten.
 (3) Wird über einen Soldaten eine Strafe verhängt, so ist davon dem Disziplinarvorgesetzten Mitteilung zu machen.
 
 ## § 47
@@ -421,11 +421,11 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 (2) Die Behörde kann durch Verordnung zur Verfahrensbeschleunigung einzelne Tatbestände von Verwaltungsübertretungen bestimmen, für die sie unter Verwendung automationsunterstützter Datenverarbeitung durch Strafverfügung eine unter Bedachtnahme auf § 19 Abs. 1 in der Verordnung im Vorhinein festgesetzte Geldstrafe bis zu 500 Euro verhängen darf.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40147729","since":"2013-07-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 48","id":"NOR40191005","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 § 48. In der Strafverfügung müssen angegeben sein:
 - 1. die Behörde, die die Strafverfügung erläßt;
-- 2. der Vorname und der Familienname oder Nachname sowie der Wohnort des Beschuldigten;
+- 2. der Vorname und der Familienname sowie der Wohnort des Beschuldigten;
 - 3. die Tat, die als erwiesen angenommen ist, ferner die Zeit und der Ort ihrer Begehung;
 - 4. die Verwaltungsvorschrift, die durch die Tat verletzt worden ist;
 - 5. die verhängte Strafe und die angewendete Gesetzesbestimmung;
