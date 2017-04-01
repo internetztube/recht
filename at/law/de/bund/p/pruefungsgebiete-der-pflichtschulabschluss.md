@@ -13,7 +13,7 @@ language_status: "official"
 # Prüfungsgebiete der Pflichtschulabschluss-Prüfung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40142141","since":"2012-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR40191971","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
 **Umfang und Inhalt der Prüfungsgebiete**
 § 1. (1) Diese Verordnung legt in der Anlage den Umfang und den Inhalt der nachstehend genannten Prüfungsgebiete der Pflichtschulabschluss-Prüfung fest:
@@ -25,12 +25,12 @@ language_status: "official"
 - 6. Weitere Sprache,
 - 7. Natur und Technik sowie
 - 8. Berufsorientierung.
-(2) Den einzelnen in Abs. 1 genannten Prüfungsgebieten werden Bildungs- und Lehraufgaben sowie die Lehrstoffe von Unterrichtsgegenständen des Lehrplanes der Neuen Mittelschule gemäß Anlage 1 zur Verordnung über die Lehrpläne der Neuen Mittelschule, BGBl. II Nr. 185/2012, und des Lehrplanes der Polytechnischen Schule (auf der 8. Schulstufe) gemäß der Anlage zur Verordnung über den Lehrplan der Polytechnischen Schule, BGBl. II Nr. 236/1997 idF BGBl. II Nr. 308/2006, zugeordnet.
+(2) Den einzelnen in Abs. 1 genannten Prüfungsgebieten werden Bildungs- und Lehraufgaben sowie die Lehrstoffe von Unterrichtsgegenständen des Lehrplanes der Neuen Mittelschule gemäß Anlage 1 zur Verordnung über die Lehrpläne der Neuen Mittelschule, BGBl. II Nr. 185/2012, und des Lehrplanes der Polytechnischen Schule (auf der 8. Schulstufe) gemäß der Anlage zur Verordnung über den Lehrplan der Polytechnischen Schule, BGBl. II Nr. 236/1997, zugeordnet.
 (3) Die den Prüfungsgebieten zugeordneten Bildungs- und Lehraufgaben der Lehrpläne bilden insofern die Grundlage der Pflichtschulabschluss-Prüfung, als die dort beschriebenen, durch den Unterricht in der Neuen Mittelschule oder in der Polytechnischen Schule (auf der 8. Schulstufe) den Schülerinnen und Schülern zu vermittelnden Kompetenzen bei den Prüfungskandidatinnen und Prüfungskandidaten der Pflichtschulabschluss-Prüfung als gegeben anzunehmen sind.
 (4) Die den Prüfungsgebieten zugeordneten Lehrstoffe des Lehrplanes bilden den Prüfungsstoff. Der Nachweis der Erfüllung der Kompetenzanforderungen bestätigt die Annahme des Vorliegens der vom betreffenden Prüfungsgebiet umfassten Kompetenzen gemäß Abs. 3.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40142142","since":"2012-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR40191972","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
 **Für die Aufnahme in mittlere und höhere Schulen relevante Prüfungsgebiete**
 § 2. Die erfolgreiche Ablegung nachstehend genannter Prüfungsgebiete gemäß § 3 Abs. 1 Z 4 des Pflichtschulabschluss-Prüfungs-Gesetzes (Prüfungsgebiete nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten) ist Voraussetzung für die Aufnahme in folgende mittlere und höhere Schulen:
@@ -42,7 +42,7 @@ language_status: "official"
 | Fachschule für wirtschaftliche Berufe | Natur und Technik |
 | Fachschule für Sozialberufe | Gesundheit und Soziales |
 | Forstfachschule | Natur und Technik |
-| Allgemein bildende höhere Schule - Realgymnasium | Natur und Technik |
+| Allgemein bildende höhere Schule – Realgymnasium | Natur und Technik |
 | Höhere technische Lehranstalt | Natur und Technik |
 | Höhere Lehranstalt für Mode | Kreativität und Gestaltung |
 | Höhere Lehranstalt für künstlerische Gestaltung | Kreativität und Gestaltung |
@@ -50,21 +50,28 @@ language_status: "official"
 | Höhere Lehranstalt für wirtschaftliche Berufe | Natur und Technik |
 | Höhere Lehranstalt für Tourismus | Weitere Sprache |
 | Höhere land- und forstwirtschaftliche Lehranstalt | Natur und Technik |
-| Bildungsanstalt für Kindergartenpädagogik | Gesundheit und Soziales |
+| Bildungsanstalt für Elementarpädagogik | Gesundheit und Soziales |
 | Bildungsanstalt für Sozialpädagogik | Gesundheit und Soziales |
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40191975","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
+
+**Schlussbestimmung**
+§ 2a. Soweit in dieser Verordnung auf Bestimmungen anderer Verordnungen verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40142143","since":"2012-09-01"} -->
+<!-- {"label":"§ 3","id":"NOR40191973","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
 **Inkrafttreten**
-§ 3. Diese Verordnung tritt mit 1. September 2012 in Kraft.
+§ 3. (1) Diese Verordnung tritt mit 1. September 2012 in Kraft.
+(2) § 1 Abs. 2, § 2, § 2a samt Überschrift, § 3 Abs. 1 und die Anlage in der Fassung der Verordnung BGBl. II Nr. 90/2017 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40142144","since":"2012-09-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40191974","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
 
 **Anlage**
 **Umfang und Inhalt der Prüfungsgebiete der Pflichtschulabschluss-Prüfung**
-Die als „Kompetenzanforderungen“ den Prüfungsgebieten zugeordneten (Teile von) Bildungs- und Lehraufgaben der Lehrpläne der Neuen Mittelschule (Anlage 1 zur Verordnung BGBl. II Nr. 185/2012) und der Polytechnischen Schule auf der 8. Schulstufe (Anlage zur Verordnung BGBl. II Nr. 236/1997 idF BGBl. II Nr. 308/2006) sind im Sinne des § 1 Abs. 3 dieser Verordnung zu verstehen und der Prüfung zu Grunde zu legen. Der Kompetenznachweis erfolgt durch die positive Beurteilung des Prüfungsgebietes nach den Anforderungen der grundlegenden oder der vertieften Allgemeinbildung gemäß dem Lehrplan der Neuen Mittelschule.
+Die als „Kompetenzanforderungen“ den Prüfungsgebieten zugeordneten (Teile von) Bildungs- und Lehraufgaben der Lehrpläne der Neuen Mittelschule (Anlage 1 zur Verordnung BGBl. II Nr. 185/2012) und der Polytechnischen Schule auf der 8. Schulstufe (Anlage zur Verordnung BGBl. II Nr. 236/1997) sind im Sinne des § 1 Abs. 3 dieser Verordnung zu verstehen und der Prüfung zu Grunde zu legen. Der Kompetenznachweis erfolgt durch die positive Beurteilung des Prüfungsgebietes nach den Anforderungen der grundlegenden oder der vertieften Allgemeinbildung gemäß dem Lehrplan der Neuen Mittelschule.
 Als Prüfungsstoff sind den Prüfungsgebieten Lehrstoffe oder Teile von Lehrstoffen der Lehrpläne der Neuen Mittelschule und der Polytechnischen Schule (auf der 8. Schulstufe) zugeordnet.
 Sofern sich die den genannten Lehrplänen (wortgetreu) entnommenen Passagen auf Unterricht und auf Schülerinnen und Schüler beziehen, gelten sie unter sinngemäßer Anwendung auf die Externistenprüfungssituation für Prüfungskandidatinnen und Prüfungskandidaten der Pflichtschulabschluss-Prüfung.
 **1. Deutsch – Kommunikation und Gesellschaft**
@@ -72,10 +79,10 @@ Sofern sich die den genannten Lehrplänen (wortgetreu) entnommenen Passagen auf 
 Deutsch:
 Der Deutschunterricht hat die Aufgabe, Kommunikations- und Handlungsfähigkeit durch Lernen mit und über Sprache zu fördern.
 Im Besonderen soll befähigt werden,
-- - mit Sprache Erfahrungen und Gedanken auszutauschen, Beziehungen zu gestalten und Interessen wahrzunehmen;
-- - Sachinformationen aufzunehmen, zu bearbeiten und zu vermitteln und sich mit Sachthemen auseinander zu setzen;
-- - Ausdrucksformen von Texten und Medien und deren Wirkung zu verstehen sowie sprachliche Gestaltungsmittel kreativ einzusetzen.
-- - Gestaltungserfahrungen mit Sprache zu machen und sinnliche Zugänge mit kognitiven Erkenntnissen zu verbinden.
+- – mit Sprache Erfahrungen und Gedanken auszutauschen, Beziehungen zu gestalten und Interessen wahrzunehmen;
+- – Sachinformationen aufzunehmen, zu bearbeiten und zu vermitteln und sich mit Sachthemen auseinander zu setzen;
+- – Ausdrucksformen von Texten und Medien und deren Wirkung zu verstehen sowie sprachliche Gestaltungsmittel kreativ einzusetzen.
+- – Gestaltungserfahrungen mit Sprache zu machen und sinnliche Zugänge mit kognitiven Erkenntnissen zu verbinden.
 Der Deutschunterricht soll Urteils- und Kritikfähigkeit, Entscheidungs- und Handlungskompetenzen weiterentwickeln. Er soll die Auseinandersetzung mit Werten im Hinblick auf ein ethisch vertretbares Menschen- und Weltbild fördern.
 Geschichte und Sozialkunde/Politische Bildung:
 Der Unterricht in Geschichte und Sozialkunde/Politische Bildung beschäftigt sich mit Vergangenheit, Gegenwart und Zukunftsperspektiven. Er leistet somit einen wichtigen Beitrag zur Orientierung der Schülerinnen und Schüler in Zeit und Raum, zur Identitätsfindung in einer pluralistisch verfassten Gesellschaft sowie zur Entwicklung selbständigen Denkens und Handelns. Kontroverse Interessen in Geschichte und Politik sind im Unterricht ebenso kontrovers darzustellen. Lehrkräfte haben darauf zu achten, dass Schülerinnen und Schüler eine kritisch-abwägende Distanz aufrecht erhalten können. Der Vermittlung von historischen und politischen Kompetenzen ist besondere Beachtung zu schenken. Das Kennenlernen verschiedener Modelle menschlichen Zusammenlebens in Vergangenheit und Gegenwart soll zu Verständnis der eigenen Situation und Toleranz gegenüber dem Anderen führen.
@@ -84,11 +91,11 @@ Der Unterricht soll sich mit folgenden Grundbereichen der Geschichte, Sozialkund
 Deutsch:
 Sprache als Grundlage von Beziehungen
 Erlebnisse, Erfahrungen, Gedanken austauschen: Erlebnisse, Erfahrungen und Gedanken mündlich und schriftlich partnergerecht mitteilen.
-Beziehungen aufnehmen, ausbauen und gemeinsames Handeln ermöglichen: Eigenes Gesprächsverhalten in seiner Wirkung abschätzen und situations- und partnergerecht einsetzen können. Sich in verschiedenen Gesprächsformen - versuchsweise auch leitend - angemessen verhalten. In vielfältigen Situationen und unter verschiedenen Bedingungen ausdrucksvoll und verständlich sprechen. Texte verfassen um persönliche Beziehungen ausdrücken; entsprechende Formen der Übermittlung kennen lernen und einsetzen.
+Beziehungen aufnehmen, ausbauen und gemeinsames Handeln ermöglichen: Eigenes Gesprächsverhalten in seiner Wirkung abschätzen und situations- und partnergerecht einsetzen können. Sich in verschiedenen Gesprächsformen – versuchsweise auch leitend – angemessen verhalten. In vielfältigen Situationen und unter verschiedenen Bedingungen ausdrucksvoll und verständlich sprechen. Texte verfassen um persönliche Beziehungen ausdrücken; entsprechende Formen der Übermittlung kennen lernen und einsetzen.
 Interessen wahrnehmen: Verschiedene, auch versteckte Absichten erkennen und zuordnen; entsprechend reagieren. Anliegen sprachlich differenziert vorbringen; auch mit Anforderungen im öffentlichen und institutionellen Bereich vertraut werden.
 Sprache als Trägerin von Sachinformationen aus verschiedenen Bereichen
 Informationsquellen erschließen: Informationen von Personen gezielt einholen (auch in Form von Interviews); entsprechende sprachliche und technische Mittel einsetzen. Mit Ordnungs- und Suchhilfen vertraut werden; Bibliotheken, Medien bzw. andere Informationssysteme zur Erarbeitung von Themen nützen.
-Informationen aufnehmen und verstehen: Die Fähigkeit zum sinnerfassenden Lesen weiterentwickeln und das individuelle Lesetempo steigern; Lesetechniken zur Informationsentnahme kennen lernen und anwenden. Aus Gehörtem und Gesehenem - auch größeren Umfangs - Informationen entnehmen und gezielt Merkhilfen einsetzen.
+Informationen aufnehmen und verstehen: Die Fähigkeit zum sinnerfassenden Lesen weiterentwickeln und das individuelle Lesetempo steigern; Lesetechniken zur Informationsentnahme kennen lernen und anwenden. Aus Gehörtem und Gesehenem – auch größeren Umfangs – Informationen entnehmen und gezielt Merkhilfen einsetzen.
 Informationen für bestimmte Zwecke bearbeiten sowie schriftlich und mündlich vermitteln: Das Wesentliche aus Gehörtem, Gesehenem und Gelesenem wirkungsvoll und anschaulich mündlich und schriftlich präsentieren und erklären.
 Sich mit Sachthemen auseinander setzen: Zu Sachverhalten und Äußerungen (auch aus Texten) Argumente sammeln, ordnen und zu ausführlicheren mündlichen und schriftlichen Stellungnahmen zusammenfassen. Standpunkte anderer in zunehmendem Maß berücksichtigen.
 Sprache als Gestaltungsmittel
@@ -101,20 +108,20 @@ Sprachliche Erscheinungsformen betrachten und anwenden
 Wissen über Sprache erwerben und anwenden, wie es für einen möglichst fehlerfreien Sprachgebrauch notwendig ist. Rechtschreiben
 Den Gebrauchswortschatz entsprechend dem jeweiligen Thema stetig erweitern und orthographisch sichern. Die Regelhaftigkeit von Sprachformen und Schreibung in zunehmendem Maße erkennen und verstehen. Neben anderen Hilfen Wortbedeutungen und Wortbildung zum Erschließen der richtigen Schreibung nützen lernen. Individuelle Rechtschreibschwächen herausfinden und durch regelmäßige Übungen abbauen. Hilfsmittel (Wörterbücher, elektronische Programme ua.) benützen lernen und regelmäßig verwenden.
 Geschichte und Sozialkunde/Politische Bildung:
-- - Menschen- und Kinderrechte und ihre Durchsetzung gestern und heute.
-- - Kultur und Gesellschaft als Globalgeschichte, zB Afrika, Südamerika und Asien.
-- - Herausbildung verschiedener politischer Ordnungskonzeptionen; Liberalismus, Nationalismus, Sozialismus.
-- - Wirtschaft und Gesellschaft im 20. und 21. Jahrhundert – Veränderungen in Arbeitswelt und Freizeit, Wirtschaftskrisen.
-- - Selbstverständnis der Geschlechter (Analyse von unterschiedlichen Zugängen zu Weiblichkeit und Männlichkeit) und Generationen (Familie im Wandel).
-- - Entstehung und Bedingungen diktatorischer Systeme, Methoden totalitärer Herrschaft: Faschismus, Nationalsozialismus, Kommunismus; Bezüge zu modernen Formen des politischen Extremismus.
-- - Entwicklung und Krise der Demokratie in Österreich - Verfassung, Parteien, Wehrverbände, autoritäres System, Bürgerkrieg, NS-Zeit.
-- - Erinnerungskulturen und deren Wandel; Erinnerungen an jüdisches Leben vor und nach dem Holocaust.
-- - Der Zweite Weltkrieg und die internationale Politik nach 1945 – Kalter Krieg, Blockbildung und Entspannung, das Ende der bipolaren Welt, die UNO; Die USA und die Sowjetunion – ein Vergleich verschiedener politischer und gesellschaftlicher Systeme.
-- - Die Auflösung der Kolonialreiche und neue Hegemonien; Globalisierung als kultureller, wirtschaftlicher, politischer Wandel (Migration, Konsumverhalten, Nichtregierungsorganisationen).
-- - Österreich - die Zweite Republik: politisches System, außenpolitische Orientierung, Wirtschafts- und Sozialpolitik im Wandel; Neue Soziale Bewegungen (Umweltbewegung, Frauenbewegung).
-- - Europa und die EU; politische Mitbestimmung und Mitverantwortung Österreichs in der EU.
-- - Medien und deren Auswirkung auf das Politische; Manifestationen des Politischen (mediale Berichterstattung, politische Inszenierungen, Wahlwerbung).
-- - Demokratie und Möglichkeiten ihrer Weiterentwicklung (Formen der Mitbestimmung, e- Democracy); Zukunftschancen im Spannungsfeld zwischen persönlichen und gesellschaftlichen Anliegen.
+- – Menschen- und Kinderrechte und ihre Durchsetzung gestern und heute.
+- – Kultur und Gesellschaft als Globalgeschichte, zB Afrika, Südamerika und Asien.
+- – Herausbildung verschiedener politischer Ordnungskonzeptionen; Liberalismus, Nationalismus, Sozialismus.
+- – Wirtschaft und Gesellschaft im 20. und 21. Jahrhundert – Veränderungen in Arbeitswelt und Freizeit, Wirtschaftskrisen.
+- – Selbstverständnis der Geschlechter (Analyse von unterschiedlichen Zugängen zu Weiblichkeit und Männlichkeit) und Generationen (Familie im Wandel).
+- – Entstehung und Bedingungen diktatorischer Systeme, Methoden totalitärer Herrschaft: Faschismus, Nationalsozialismus, Kommunismus; Bezüge zu modernen Formen des politischen Extremismus.
+- – Entwicklung und Krise der Demokratie in Österreich – Verfassung, Parteien, Wehrverbände, autoritäres System, Bürgerkrieg, NS-Zeit.
+- – Erinnerungskulturen und deren Wandel; Erinnerungen an jüdisches Leben vor und nach dem Holocaust.
+- – Der Zweite Weltkrieg und die internationale Politik nach 1945 – Kalter Krieg, Blockbildung und Entspannung, das Ende der bipolaren Welt, die UNO; Die USA und die Sowjetunion – ein Vergleich verschiedener politischer und gesellschaftlicher Systeme.
+- – Die Auflösung der Kolonialreiche und neue Hegemonien; Globalisierung als kultureller, wirtschaftlicher, politischer Wandel (Migration, Konsumverhalten, Nichtregierungsorganisationen).
+- – Österreich – die Zweite Republik: politisches System, außenpolitische Orientierung, Wirtschafts- und Sozialpolitik im Wandel; Neue Soziale Bewegungen (Umweltbewegung, Frauenbewegung).
+- – Europa und die EU; politische Mitbestimmung und Mitverantwortung Österreichs in der EU.
+- – Medien und deren Auswirkung auf das Politische; Manifestationen des Politischen (mediale Berichterstattung, politische Inszenierungen, Wahlwerbung).
+- – Demokratie und Möglichkeiten ihrer Weiterentwicklung (Formen der Mitbestimmung, e- Democracy); Zukunftschancen im Spannungsfeld zwischen persönlichen und gesellschaftlichen Anliegen.
 **2. Englisch – Globalität und Transkulturalität**
 **A. Kompetenzanforderungen:**
 Lebende Fremdsprache (Englisch):
@@ -124,11 +131,11 @@ Der Prozess des Fremdsprachenerwerbs bietet auch zahlreiche Möglichkeiten der A
 Erwerb von Lernstrategien
 Der Fremdsprachenunterricht hat darüber hinaus die Aufgabe, fachliche Grundlagen, Lernstrategien und Lerntechniken für den weiteren selbstständigen Spracherwerb, insbesondere im Hinblick auf lebensbegleitendes und autonomes Lernen, zu vermitteln und zu trainieren.
 Allgemeine Fachziele sind
-- - das Verstehen von gesprochener Sprache bei Standardaussprache und durchschnittlicher Sprechgeschwindigkeit
-- - das selbstständige Erschließen und Erfassen schriftlicher fremdsprachlicher Texte verschiedener Art mit Hilfe angemessener Lesestrategien
-- - der produktive mündliche Einsatz der erworbenen Redemittel in adressatenadäquater Form in für die Schülerinnen und Schüler relevanten Gesprächssituationen
-- - die produktive schriftliche Anwendung der erworbenen Sprachmittel in adressatenadäquater und mediengerechter, dh. der jeweiligen Textsorte entsprechender, Form
-- - eine zielorientierte, dh. auf den Fremdsprachenunterricht abgestimmte, Einbeziehung der neuen Informationstechnologien (zB Textverarbeitung, Internet, E-Mail, digitale Medien).
+- – das Verstehen von gesprochener Sprache bei Standardaussprache und durchschnittlicher Sprechgeschwindigkeit
+- – das selbstständige Erschließen und Erfassen schriftlicher fremdsprachlicher Texte verschiedener Art mit Hilfe angemessener Lesestrategien
+- – der produktive mündliche Einsatz der erworbenen Redemittel in adressatenadäquater Form in für die Schülerinnen und Schüler relevanten Gesprächssituationen
+- – die produktive schriftliche Anwendung der erworbenen Sprachmittel in adressatenadäquater und mediengerechter, dh. der jeweiligen Textsorte entsprechender, Form
+- – eine zielorientierte, dh. auf den Fremdsprachenunterricht abgestimmte, Einbeziehung der neuen Informationstechnologien (zB Textverarbeitung, Internet, E-Mail, digitale Medien).
 Bei der Vermittlung der Fremdsprache ist Denken und Handeln im politischen, sozialen, wirtschaftlichen, kulturellen und weltanschaulichen Umfeld zu fördern.
 Geographie und Wirtschaftskunde:
 Aufbau von Orientierungs- und Bezugssystemen mit Hilfe fachbezogener Arbeitsmittel und Arbeitstechniken, um Wissen selbstständig erwerben, einordnen und umsetzen zu können.
@@ -140,7 +147,7 @@ Beschreibung der Auswirkungen klimatischer Veränderungen auf die Lebenswelt, ve
 **B. Prüfungsstoff:**
 Lebende Fremdsprache (Englisch):
 Kompetenzniveaus des Europäischen Referenzrahmens (GER)
-Die kommunikativen Teilkompetenzen folgen den international standardisierten Kompetenzniveaus A2 und teilweise B1 des Gemeinsamen Europäischen Referenzrahmens für Sprachen entsprechend der Empfehlung des Ministerkomitees des Europarates an die Mitgliedsstaaten Nr. R (98) 6 vom 17. März 1998 zum Gemeinsamen Europäischen Referenzrahmen für Sprachen - GER und umfassen die Kann-Beschreibungen des Rasters zu den Fertigkeitsbereichen Hören, Lesen, an Gesprächen teilnehmen, zusammenhängend Sprechen und Schreiben.
+Die kommunikativen Teilkompetenzen folgen den international standardisierten Kompetenzniveaus A2 und teilweise B1 des Gemeinsamen Europäischen Referenzrahmens für Sprachen entsprechend der Empfehlung des Ministerkomitees des Europarates an die Mitgliedsstaaten Nr. R (98) 6 vom 17. März 1998 zum Gemeinsamen Europäischen Referenzrahmen für Sprachen – GER und umfassen die Kann-Beschreibungen des Rasters zu den Fertigkeitsbereichen Hören, Lesen, an Gesprächen teilnehmen, zusammenhängend Sprechen und Schreiben.
 Kompetenzniveaus:
 An Gesprächen teilnehmen:
 A2: Die Schülerinnen und Schüler können sich in einfachen, routinemäßigen Situationen verständigen, in denen es um einen einfachen, direkten Austausch von Informationen und um vertraute Themen und Tätigkeiten geht. Sie können ein sehr kurzes Kontaktgespräch führen, verstehen aber normalerweise nicht genug, um selbst ein Gespräch in Gang zu halten.
@@ -176,7 +183,7 @@ Erfassen von Möglichkeiten für die Wahrung von Verbraucherinteressen in der Ma
 Volkswirtschaftliche Zusammenhänge:
 Erfassen grundlegender Zusammenhänge der Marktprozesse.
 Erkennen der Aussagekraft wichtiger Kennzahlen zum Vergleich von Volkswirtschaften.
-Gemeinsames Europa - vielfältiges Europa:
+Gemeinsames Europa – vielfältiges Europa:
 Informationen über ausgewählte Regionen und Staaten gezielt sammeln und strukturiert auswerten.
 Erkennen, dass manche Gegenwarts- und Zukunftsprobleme nur überregional zu lösen sind, um damit die Bereitschaft zur Auseinandersetzung mit gesamteuropäischen Fragen zu fördern.
 Zentren und Peripherien in der Weltwirtschaft:
@@ -185,75 +192,75 @@ Entwicklungsunterschiede zwischen Regionen wahrnehmen und Erklärungsansätze f�
 Leben in einer vielfältigen Welt:
 Erfassen der kulturellen, sozialen und politischen Differenzierung in unterschiedlichen Regionen der Erde.
 Bereitschaft anbahnen, sich mit „dem Anderen“ vorurteilsfrei auseinander zu setzen.
-Leben in der „Einen Welt“ - Globalisierung:
+Leben in der „Einen Welt“ – Globalisierung:
 Zunehmende Verflechtungen und Abhängigkeiten in der Weltwirtschaft und deren Auswirkungen auf die Gesellschaft erkennen. Die Bedeutung der „neuen Mächtigen“, wie multinationaler Unternehmen, internationaler Organisationen und anderer „global players“, erfassen.
 Die Verantwortung der Menschen für die „Eine Erde“ erkennen.
 **3. Mathematik**
 **A. Kompetenzanforderungen:**
-- - In den verschiedenen Bereichen des Mathematikunterrichts Handlungen und Begriffe nach Möglichkeit mit vielfältigen Vorstellungen verbinden und somit Mathematik als beziehungsreichen Tätigkeitsbereich erleben;
-- - mathematisches Können und Wissen aus verschiedenen Bereichen ihrer Erlebnis- und Wissenswelt nutzen sowie durch Verwenden von Informationsquellen weiter entwickeln. Das Bilden mathematischer Modelle und das Erkennen ihrer Grenzen soll zu einem verantwortungsvollen Umgang mit Aussagen führen, die mittels mathematischer Methoden entstanden sind;
-- - durch Reflektieren mathematischen Handelns und Wissens Einblicke in Zusammenhänge gewinnen und Begriffe bilden;
-- - Argumentieren und exaktes Arbeiten, Darstellen und Interpretieren als mathematische Grundtätigkeiten durchführen, wobei dazu hingeführt werden soll, Lernprozesse selbstständig zu gestalten;
-- - durch das Benutzen entsprechender Arbeitstechniken, Lernstrategien und heuristischer Methoden Lösungswege und -schritte bei Aufgaben und Problemstellungen planen und in der Durchführung erproben;
-- - verschiedene Technologien (zB Computer) einsetzen können;
-- - Kritisches Denken, insbesondere: Überprüfen von Vermutungen.
+- – In den verschiedenen Bereichen des Mathematikunterrichts Handlungen und Begriffe nach Möglichkeit mit vielfältigen Vorstellungen verbinden und somit Mathematik als beziehungsreichen Tätigkeitsbereich erleben;
+- – mathematisches Können und Wissen aus verschiedenen Bereichen ihrer Erlebnis- und Wissenswelt nutzen sowie durch Verwenden von Informationsquellen weiter entwickeln. Das Bilden mathematischer Modelle und das Erkennen ihrer Grenzen soll zu einem verantwortungsvollen Umgang mit Aussagen führen, die mittels mathematischer Methoden entstanden sind;
+- – durch Reflektieren mathematischen Handelns und Wissens Einblicke in Zusammenhänge gewinnen und Begriffe bilden;
+- – Argumentieren und exaktes Arbeiten, Darstellen und Interpretieren als mathematische Grundtätigkeiten durchführen, wobei dazu hingeführt werden soll, Lernprozesse selbstständig zu gestalten;
+- – durch das Benutzen entsprechender Arbeitstechniken, Lernstrategien und heuristischer Methoden Lösungswege und -schritte bei Aufgaben und Problemstellungen planen und in der Durchführung erproben;
+- – verschiedene Technologien (zB Computer) einsetzen können;
+- – Kritisches Denken, insbesondere: Überprüfen von Vermutungen.
 Überprüfen von Ergebnissen; Erkennen von Unzulänglichkeiten mathematischer Modelle; Erkennen von Mängeln in Darstellungen oder Begründungen; Überlegen von Bedeutungen mathematischer Methoden und Denkweisen; Überlegen der Bedeutung des Mathematikunterrichts für die eigene Person.
 Durch Erwerb und Nutzung grundlegender Kenntnisse, Fertigkeiten und Fähigkeiten Einsichten in die Gebiete Arithmetik, elementare Algebra und Geometrie gewinnen.
-- - Arithmetik: Mit rationalen Zahlen rechnen, Rechenergebnisse abschätzen, elektronische Hilfsmittel benutzen können, Gesetzmäßigkeiten des Rechnens kennen und anwenden können.
-- - Elementare Algebra: Variablen als Mittel zum Beschreiben von Sachverhalten, insbesondere von Gesetzmäßigkeiten und funktionalen Beziehungen, und zum Lösen von Problemen verwenden können; algebraische Ausdrücke und Formeln bzw. Gleichungen umformen können.
-- - Geometrie: Mit grundlegenden geometrischen Objekten und mit Beziehungen zwischen diesen Objekten vertraut werden, zeichnerische Darstellungen von ebenen und räumlichen Gebilden anfertigen können, räumliches Vorstellungsvermögen entwickeln und Längen-, Flächen- und Volumsberechnungen durchführen können, geeignete Sachverhalte geometrisch darstellen und umgekehrt solche Darstellungen deuten können.
+- – Arithmetik: Mit rationalen Zahlen rechnen, Rechenergebnisse abschätzen, elektronische Hilfsmittel benutzen können, Gesetzmäßigkeiten des Rechnens kennen und anwenden können.
+- – Elementare Algebra: Variablen als Mittel zum Beschreiben von Sachverhalten, insbesondere von Gesetzmäßigkeiten und funktionalen Beziehungen, und zum Lösen von Problemen verwenden können; algebraische Ausdrücke und Formeln bzw. Gleichungen umformen können.
+- – Geometrie: Mit grundlegenden geometrischen Objekten und mit Beziehungen zwischen diesen Objekten vertraut werden, zeichnerische Darstellungen von ebenen und räumlichen Gebilden anfertigen können, räumliches Vorstellungsvermögen entwickeln und Längen-, Flächen- und Volumsberechnungen durchführen können, geeignete Sachverhalte geometrisch darstellen und umgekehrt solche Darstellungen deuten können.
 **B. Prüfungsstoff:**
 Arbeiten mit Zahlen und Maßen
-- - Rechnen mit Prozenten in vielfältigen Zusammenhängen,
-- - durch zusammenfassendes Betrachten das Zahlenverständnis vertiefen,
-- - anhand einfacher Beispiele erkennen, dass es Rechensituationen gibt, die nicht mit Hilfe der rationalen Zahlen lösbar sind,
-- - Näherungswerte oder Schranken für irrationale Zahlen angeben können, auch unter Verwendung elektronischer Hilfsmittel,
-- - bei Anwendungen Überlegungen zur sinnvollen Genauigkeit anstellen.
+- – Rechnen mit Prozenten in vielfältigen Zusammenhängen,
+- – durch zusammenfassendes Betrachten das Zahlenverständnis vertiefen,
+- – anhand einfacher Beispiele erkennen, dass es Rechensituationen gibt, die nicht mit Hilfe der rationalen Zahlen lösbar sind,
+- – Näherungswerte oder Schranken für irrationale Zahlen angeben können, auch unter Verwendung elektronischer Hilfsmittel,
+- – bei Anwendungen Überlegungen zur sinnvollen Genauigkeit anstellen.
 Arbeiten mit Variablen
-- - Sicherheit beim Arbeiten mit Variablen, Termen, Formeln und Gleichungen steigern,
-- - Arbeiten mit einfachen Bruchtermen,
-- - lineare Gleichungen mit zwei Variablen graphisch darstellen und Lösungen angeben können,
-- - Verfahren zum Lösen von linearen Gleichungssystemen (zwei Gleichungen mit zwei Variablen) nutzen können,
-- - durch das Arbeiten mit funktionalen Abhängigkeiten einen intuitiven Funktionsbegriff erarbeiten.
+- – Sicherheit beim Arbeiten mit Variablen, Termen, Formeln und Gleichungen steigern,
+- – Arbeiten mit einfachen Bruchtermen,
+- – lineare Gleichungen mit zwei Variablen graphisch darstellen und Lösungen angeben können,
+- – Verfahren zum Lösen von linearen Gleichungssystemen (zwei Gleichungen mit zwei Variablen) nutzen können,
+- – durch das Arbeiten mit funktionalen Abhängigkeiten einen intuitiven Funktionsbegriff erarbeiten.
 Aufgabenstellungen aus Sachbereichen wie:
 Bauen und Wohnen: Betriebskosten, Flächen- und Körperberechnungen, Maßstab, Maßverwandlungen
 Rund ums Geld: Sparen und Kredite, Währungen, Lohn, Lebenshaltungskosten
 Reisen: Fahrplan, Geschwindigkeit, Wechselkurse, Kalkulation
 Rund ums Kraftfahrzeug: Kosten, Steuer, Versicherung, Anhalteweg, Diagramme
 Arbeiten mit Figuren und Körpern
-- - den Lehrsatz des Pythagoras für Berechnungen in ebenen Figuren und in Körpern nutzen können,
-- - eine Begründung des Lehrsatzes des Pythagoras verstehen,
-- - Berechnungsmöglichkeiten mit Variablen darstellen können;
-- - Schranken für Umfang und Inhalt des Kreises angeben können,
-- - Formeln für die Berechnung von Umfang und Flächeninhalt des Kreises wissen und anwenden können,
-- - Formeln für die Länge eines Kreisbogens und für die Flächeninhalte von Kreisteilen herleiten und anwenden können,
-- - Formeln für die Berechnung der Oberfläche und des Volumens von Drehzylindern und Drehkegeln sowie für die Kugel erarbeiten und nutzen können.
+- – den Lehrsatz des Pythagoras für Berechnungen in ebenen Figuren und in Körpern nutzen können,
+- – eine Begründung des Lehrsatzes des Pythagoras verstehen,
+- – Berechnungsmöglichkeiten mit Variablen darstellen können;
+- – Schranken für Umfang und Inhalt des Kreises angeben können,
+- – Formeln für die Berechnung von Umfang und Flächeninhalt des Kreises wissen und anwenden können,
+- – Formeln für die Länge eines Kreisbogens und für die Flächeninhalte von Kreisteilen herleiten und anwenden können,
+- – Formeln für die Berechnung der Oberfläche und des Volumens von Drehzylindern und Drehkegeln sowie für die Kugel erarbeiten und nutzen können.
 Arbeiten mit Modellen, Statistik
-- - Wachstums- und Abnahmeprozesse mit verschiedenen Annahmen unter Zuhilfenahme von elektronischen Rechenhilfsmitteln untersuchen können,
-- - funktionale Abhängigkeiten untersuchen und darstellen,
-- - Untersuchen und Darstellen von Datenmengen unter Verwendung statistischer Kennzahlen (zB Mittelwert, Median, Quartil, relative Häufigkeit, Streudiagramm).
+- – Wachstums- und Abnahmeprozesse mit verschiedenen Annahmen unter Zuhilfenahme von elektronischen Rechenhilfsmitteln untersuchen können,
+- – funktionale Abhängigkeiten untersuchen und darstellen,
+- – Untersuchen und Darstellen von Datenmengen unter Verwendung statistischer Kennzahlen (zB Mittelwert, Median, Quartil, relative Häufigkeit, Streudiagramm).
 **4. Kreativität und Gestaltung**
 **A. Kompetenzanforderungen:**
 Bildnerische Erziehung:
 Der Unterrichtsgegenstand Bildnerische Erziehung stellt sich die Aufgabe, grundlegende Erfahrungen in visueller Kommunikation und Gestaltung zu vermitteln und Zugänge zu den Bereichen bildende Kunst, visuelle Medien, Umweltgestaltung und Alltagsästhetik zu erschließen.
 Auf dieser Grundlage sollen Wahrnehmungs-, Kommunikations- und Erlebnisfähigkeit gesteigert und Vorstellungskraft, Fantasie, individueller Ausdruck und Gestaltungsvermögen entwickelt und das reflektorische und kritische Potenzial von Kunstwerken bewusst gemacht werden. In gleicher Weise soll eine sachliche Basis für die kreative und verantwortungsbewusste Nutzung der neuen Medien und das persönliche Engagement in Fragen der Umweltgestaltung gelegt werden.
-- - Einblicke in historische, ethische und ökonomische Bedingungsfelder künstlerischer Prozesse.
+- – Einblicke in historische, ethische und ökonomische Bedingungsfelder künstlerischer Prozesse.
 Wechselbeziehung zwischen Kunst und gesellschaftlichen Entwicklungen; Zusammenhang von Kunst und kultureller Identität.
 Musikerziehung:
 Der Musikunterricht soll einen selbstständigen, weiterführenden Umgang mit Musik auf der Basis von Handlungsorientiertheit, Aktualität, kultureller Tradition und Lebensnähe vermitteln. Dies soll in der aktiven Auseinandersetzung mit möglichst vielen musikalischen Bereichen, Epochen und Ausdrucksformen erfolgen. Dabei sollen Wahrnehmungsfähigkeit, Vorstellungskraft, Ausdrucksfähigkeit und Fantasie eine Erweiterung und Differenzierung erfahren.
 Dazu gehört auch das Erfahren und das Wissen um die psychischen, physischen, sozialen, manipulierenden und therapeutischen Wirkungen von Musik und deren Nutzung.
 Kritikfähigkeit und Bewertung musikalischen Geschehens und künstlerischer Leistungen sollen geschult werden. Musik soll als Faktor individueller Lebensgestaltung sowie als Möglichkeit für die eigene Berufswahl erkannt werden.
-Musik als Spiegel der Gesellschaft, Jugendkultur; kritisches Konsumverhalten – sinnvolle Freizeitgestaltung; gesellschaftliches Verhalten und Erleben im Kulturbetrieb - Verständnis für künstlerische Lebenswelt.
+Musik als Spiegel der Gesellschaft, Jugendkultur; kritisches Konsumverhalten – sinnvolle Freizeitgestaltung; gesellschaftliches Verhalten und Erleben im Kulturbetrieb – Verständnis für künstlerische Lebenswelt.
 **B. Prüfungsstoff:**
 Bildnerische Erziehung:
-- - Erweitertes Wissen über Form-Wirkungs-Zusammenhänge erwerben und selbst anwenden lernen;
-- - visuelle Phänomene strukturiert beschreiben und analysieren können;
-- - die Auseinandersetzung mit Kunstwerken durch Vernetzung unterschiedlicher Betrachtungsaspekte und durch Einbeziehung gesicherter Sachinformation intensivieren und Kriterien für die Werkanalyse entwickeln;
-- - ästhetisch bestimmte Aspekte des Alltagslebens erkennen und im persönlichen Bereich gestalten lernen;
-- - Grundgesetze visueller Kommunikation mit den damit verbundenen Möglichkeiten der Manipulation kennen und kritisch beurteilen lernen;
-- - die neuen Bildmedien in komplexe Gestaltungsaufgaben integrieren können;
-- - Wissen über kunsthistorische Zusammenhänge und ihre gesellschaftlichen Ursachen erwerben;
-- - Projekte der Umweltgestaltung durch Nutzung der ästhetischen Zugänge analysieren lernen und in eigenen Gestaltungsversuchen Alternativen entwickeln.
+- – Erweitertes Wissen über Form-Wirkungs-Zusammenhänge erwerben und selbst anwenden lernen;
+- – visuelle Phänomene strukturiert beschreiben und analysieren können;
+- – die Auseinandersetzung mit Kunstwerken durch Vernetzung unterschiedlicher Betrachtungsaspekte und durch Einbeziehung gesicherter Sachinformation intensivieren und Kriterien für die Werkanalyse entwickeln;
+- – ästhetisch bestimmte Aspekte des Alltagslebens erkennen und im persönlichen Bereich gestalten lernen;
+- – Grundgesetze visueller Kommunikation mit den damit verbundenen Möglichkeiten der Manipulation kennen und kritisch beurteilen lernen;
+- – die neuen Bildmedien in komplexe Gestaltungsaufgaben integrieren können;
+- – Wissen über kunsthistorische Zusammenhänge und ihre gesellschaftlichen Ursachen erwerben;
+- – Projekte der Umweltgestaltung durch Nutzung der ästhetischen Zugänge analysieren lernen und in eigenen Gestaltungsversuchen Alternativen entwickeln.
 Sachgebiete:
 Bildende Kunst:
 Malerei, Grafik, Plastik/Objekt, Architektur, zeitgenössische künstlerische Medien und Ausdrucksformen;
@@ -291,9 +298,9 @@ Anwenden, Festigen und Erweitern der Grundbegriffe; Ensembles und Besetzungen in
 **A. Kompetenzanforderungen:**
 Erweiterte Gesundheitslehre:
 Der Schüler/Die Schülerin soll
-- - den Zusammenhang von Gesundheit, Umwelt und Gesellschaft erkennen;
-- - die Bedeutung von persönlicher Hilfeleistung erkennen und
-- - ein Bewusstsein für gesunde Lebensführung in Beruf und Freizeit erlangen.
+- – den Zusammenhang von Gesundheit, Umwelt und Gesellschaft erkennen;
+- – die Bedeutung von persönlicher Hilfeleistung erkennen und
+- – ein Bewusstsein für gesunde Lebensführung in Beruf und Freizeit erlangen.
 Personale und soziale Kompetenzen wie Kommunikationsfähigkeit, Kooperation, Konflikt- und Teamfähigkeit, emotionale Intelligenz sollen erworben bzw. gefördert werden.
 Ernährung und Haushalt:
 Die Bedeutung der Ernährungssicherheit erkennen; Einstellung für eine gesundheitsfördernde und sozial verträgliche Lebensweise entwickeln; soziokulturelle Einflüsse auf das Ernährungsverhalten und die Gestaltung des Zusammenlebens erkennen; sich den Stellenwert unentgeltlich geleisteter Arbeit bewusst machen; emotionale Bedeutung der Kultur des Zusammenlebens erkennen.
@@ -321,10 +328,10 @@ Mensch und Gesundheit:
 Bau und Funktion des menschlichen Körpers (einschließlich der Themenfelder Gesundheit und Krankheit, Psychosomatik und Immunsystem).
 Sexualität als biologisches, psychologisches und soziales Phänomen, Empfängnisregelung, Schwangerschaft, Geburt; AIDS-Prophylaxe.
 Geschichte und Sozialkunde/Politische Bildung:
-- - Soziale Konflikte, ihre Ursachen und Lösungsversuche an ausgewählten Beispielen.
-- - Selbstverständnis der Geschlechter (Analyse von unterschiedlichen Zugängen zu Weiblichkeit und Männlichkeit) und Generationen (Familie im Wandel).
-- - Globalisierung (Migration, Konsumverhalten, Nichtregierungsorganisationen).
-- - Sozialpolitik im Wandel; Neue Soziale Bewegungen (Umweltbewegung, Frauenbewegung).
+- – Soziale Konflikte, ihre Ursachen und Lösungsversuche an ausgewählten Beispielen.
+- – Selbstverständnis der Geschlechter (Analyse von unterschiedlichen Zugängen zu Weiblichkeit und Männlichkeit) und Generationen (Familie im Wandel).
+- – Globalisierung (Migration, Konsumverhalten, Nichtregierungsorganisationen).
+- – Sozialpolitik im Wandel; Neue Soziale Bewegungen (Umweltbewegung, Frauenbewegung).
 **6. Weitere Sprache**
 **A. Kompetenzanforderungen:**
 Siehe die Kompetenzanforderungen des Prüfungsgebietes „2. Englisch – Globalität und Transkulturalität“, ausgenommen den Bereich „Geographie und Wirtschaftskunde“.
@@ -345,26 +352,26 @@ A2: Die Schülerinnen und Schüler können kurze, einfache Notizen und Mitteilun
 **7. Natur und Technik**
 **A. Kompetenzanforderungen:**
 Biologie und Umweltkunde:
-- - Zentrale biologische Erkenntnisse gewinnen, Prinzipien, Zusammenhänge, Kreisläufe und Abhängigkeiten sehen lernen und Verständnis für biologische bzw. naturwissenschaftliche Denk- und Arbeitsweisen erwerben;
-- - die Abhängigkeit der Menschen von Natur und Umwelt begreifen und Wissen, Fähigkeiten/Fertigkeiten erwerben, die sie für einen umweltbewussten, nachhaltigen Umgang mit unseren Lebensgrundlagen motivieren und befähigen (ökologische Handlungskompetenz);
-- - ein biologisches “Grundverständnis” erwerben, welches sie bei ihrer zukünftigen Partizipation an gesellschaftlichen Entscheidungen unterstützen kann. Werte und Normen, Fragen der Verantwortung bei der Anwendung naturwissenschaftlicher bzw. biologischer Erkenntnisse sollen thematisiert werden.
+- – Zentrale biologische Erkenntnisse gewinnen, Prinzipien, Zusammenhänge, Kreisläufe und Abhängigkeiten sehen lernen und Verständnis für biologische bzw. naturwissenschaftliche Denk- und Arbeitsweisen erwerben;
+- – die Abhängigkeit der Menschen von Natur und Umwelt begreifen und Wissen, Fähigkeiten/Fertigkeiten erwerben, die sie für einen umweltbewussten, nachhaltigen Umgang mit unseren Lebensgrundlagen motivieren und befähigen (ökologische Handlungskompetenz);
+- – ein biologisches „Grundverständnis“ erwerben, welches sie bei ihrer zukünftigen Partizipation an gesellschaftlichen Entscheidungen unterstützen kann. Werte und Normen, Fragen der Verantwortung bei der Anwendung naturwissenschaftlicher bzw. biologischer Erkenntnisse sollen thematisiert werden.
 Chemie:
-- - Bewusstes Beobachten chemischer Vorgänge;
-- - Kennenlernen chemischer Prinzipien und Arbeitstechniken;
-- - Schulung des einfachen Modelldenkens;
-- - Erfassung der Zusammenhänge zwischen Mikrokosmos und alltäglichem Erfahrungsbereich;
-- - Verstehen der Bedeutung der Chemie für alle Lebensformen und Lebensvorgänge.
+- – Bewusstes Beobachten chemischer Vorgänge;
+- – Kennenlernen chemischer Prinzipien und Arbeitstechniken;
+- – Schulung des einfachen Modelldenkens;
+- – Erfassung der Zusammenhänge zwischen Mikrokosmos und alltäglichem Erfahrungsbereich;
+- – Verstehen der Bedeutung der Chemie für alle Lebensformen und Lebensvorgänge.
 Physik:
 Ausgehend von fachspezifischen Aspekten wird die enge Verflechtung der Physik mit anderen Naturwissenschaften bearbeitet:
-- - Bewusstes Beobachten physikalischer Vorgänge;
-- - Verstehen und Anwenden von typischen Denk- und Arbeitsweisen der Physik;
-- - Erkennen von Gültigkeitsgrenzen physikalischer Gesetzmäßigkeiten in alltagsbezogenen Situationen;
-- - eigenständige und handlungsorientierte Auseinandersetzung mit Problemen aus dem Erfahrungsbereich;
-- - Entwickeln von Erklärungsversuchen beziehungsweise Modellvorstellungen und deren Anwendungen bei physikalischen Vorgängen in Natur und Technik;
-- - Erkennen von Gefahren, die durch die Anwendung naturwissenschaftlich-technischer Erkenntnisse verursacht werden, und Auseinandersetzung mit problemadäquaten Maßnahmen zur Minimierung (Unfallverhütung, Verkehrserziehung, Strahlenschutz, Zivilschutz, Friedenserziehung ...);
-- - Einsicht gewinnen in die Bedeutung technischer Entwicklungen für Gesellschaft und Umwelt;
-- - Darlegung eines Zusammenhanges zwischen Modellbildung und Weltanschauung;
-- - Anwendung physikalischer Aussagen bei der Interpretation philosophischer und religiöser Erklärungsversuche über den Ursprung und die Entwicklung des Universums.
+- – Bewusstes Beobachten physikalischer Vorgänge;
+- – Verstehen und Anwenden von typischen Denk- und Arbeitsweisen der Physik;
+- – Erkennen von Gültigkeitsgrenzen physikalischer Gesetzmäßigkeiten in alltagsbezogenen Situationen;
+- – eigenständige und handlungsorientierte Auseinandersetzung mit Problemen aus dem Erfahrungsbereich;
+- – Entwickeln von Erklärungsversuchen beziehungsweise Modellvorstellungen und deren Anwendungen bei physikalischen Vorgängen in Natur und Technik;
+- – Erkennen von Gefahren, die durch die Anwendung naturwissenschaftlich-technischer Erkenntnisse verursacht werden, und Auseinandersetzung mit problemadäquaten Maßnahmen zur Minimierung (Unfallverhütung, Verkehrserziehung, Strahlenschutz, Zivilschutz, Friedenserziehung ...);
+- – Einsicht gewinnen in die Bedeutung technischer Entwicklungen für Gesellschaft und Umwelt;
+- – Darlegung eines Zusammenhanges zwischen Modellbildung und Weltanschauung;
+- – Anwendung physikalischer Aussagen bei der Interpretation philosophischer und religiöser Erklärungsversuche über den Ursprung und die Entwicklung des Universums.
 Einfluss von Physik und Technik auf gesellschaftliche, ökonomische und ökologische Entwicklungen; kritische Auseinandersetzung mit unwissenschaftlichen bzw. technikfeindlichen Meinungen; Einfluss moderner Technologien; Aufzeigen möglicher Gefahren bei der Umsetzung von naturwissenschaftlichen Erkenntnissen in technische Anwendungen;
 **B. Prüfungsstoff:**
 Biologie und Umweltkunde:
@@ -375,8 +382,8 @@ An Beispielen ausgewählter Vertreter aus dem Tier- und Pflanzenreich sind Zusam
 Die Schwerpunkte bilden diejenigen Organismen, die für die menschliche Ernährung eine besondere Rolle spielen (Nutztiere, Nutzpflanzen) und die für den Themenbereich Stadtökologie und das gewählte Ökosystem einer anderen Region von Bedeutung sind. Auf die Bedeutung der Pflanzen für die Existenz des Lebens auf der Erde ist einzugehen.
 Grundlagen der Vererbung und deren Anwendungsmöglichleiten (zB Gentechnik) auch im Hinblick auf gesellschaftliche und ethische Fragen diskutieren.
 Ökologie und Umwelt:
-Ökologische Grundbegriffe (biologisches Gleichgewicht, Nahrungsbeziehungen, ökologische Nische, Produzent - Konsument - Destruent, Stoffkreisläufe) erarbeiten und vertiefen.
-Anhand von Stadtökologie und einem Ökosystem einer anderen Region (zB Meer, Regenwald) sind ökologische Grundbegriffe (biologisches Gleichgewicht, Nahrungsbeziehungen, ökologische Nische, Produzent - Konsument - Destruent, Stoffkreisläufe) zu vertiefen.
+Ökologische Grundbegriffe (biologisches Gleichgewicht, Nahrungsbeziehungen, ökologische Nische, Produzent – Konsument – Destruent, Stoffkreisläufe) erarbeiten und vertiefen.
+Anhand von Stadtökologie und einem Ökosystem einer anderen Region (zB Meer, Regenwald) sind ökologische Grundbegriffe (biologisches Gleichgewicht, Nahrungsbeziehungen, ökologische Nische, Produzent – Konsument – Destruent, Stoffkreisläufe) zu vertiefen.
 Positive wie negative Folgen menschlichen Wirkens sind hinsichtlich ihrer Auswirkungen auf das Ökosystem Boden zu analysieren und zu hinterfragen. Umweltprobleme, deren Ursachen und Lösungsvorschläge sind zu erarbeiten. Umwelt-, Natur- und Biotopschutz sollen an konkreten Beispielen demonstriert werden.
 Chemie:
 Einteilung und Eigenschaften der Stoffe:
@@ -401,31 +408,31 @@ Verständnis erlangen für die Zusammensetzung und Anwendung hygienerelevanter S
 Einschätzung von Stoffen in Hinblick auf deren Gefährlichkeit und Erlernen des verantwortungsvollen und sicheren Umgangs mit (Haushalts )Chemikalien.
 Physik:
 Unser Leben im „Wärmebad“:
-- - Die Alltagsbegriffe „Wärme“ und „Kälte“ als Bewegungsenergie der Aufbauteilchen der Körper sowie den Unterschied zwischen „Wärme“ und „Temperatur“ verstehen;
-- - modellartig verschiedene Formen des Wärmetransportes und wichtige Folgerungen erklären können; Wärmeleitung, Wärmeströmung, Wärmestrahlung;
-- - die Bedeutung der Wärmeenergie für Lebewesen in ihrer Umwelt erkennen;
-- - die Bedeutung der Wärmeenergie im wirtschaftlichen und ökologischen Zusammenhang sehen;
-- - Zustandsänderungen mit Hilfe des Teilchenmodells erklären können;
+- – Die Alltagsbegriffe „Wärme“ und „Kälte“ als Bewegungsenergie der Aufbauteilchen der Körper sowie den Unterschied zwischen „Wärme“ und „Temperatur“ verstehen;
+- – modellartig verschiedene Formen des Wärmetransportes und wichtige Folgerungen erklären können; Wärmeleitung, Wärmeströmung, Wärmestrahlung;
+- – die Bedeutung der Wärmeenergie für Lebewesen in ihrer Umwelt erkennen;
+- – die Bedeutung der Wärmeenergie im wirtschaftlichen und ökologischen Zusammenhang sehen;
+- – Zustandsänderungen mit Hilfe des Teilchenmodells erklären können;
 Elektrizität bestimmt unser Leben:
-- - verschiedene Spannungsquellen als Energieumformer und einfache Stromkreise verstehen; Gleichstrom und Wechselstrom, Stromstärke, Spannung, Widerstand, das Ohm‘sche Gesetz;
-- - elektrische Erscheinungen in Natur und Technik erklären können;
-- - Einsicht in den Zusammenhang zwischen elektrischer und magnetischer Energie gewinnen; Permanentmagnet und Elektromagnet; elektromagnetische Induktion;
-- - grundlegendes Wissen über Herstellung, Transport und “Verbrauch” elektrischer Energie erwerben (Generator und Transformator);
-- - Gefahren des elektrischen Stromflusses erkennen und sicherheitsbewusstes Handeln erreichen;
-- - Einsichten in Funktionsprinzipien technischer Geräte gewinnen (Elektromotor);
-- - Einsicht in die ökologische Bedeutung von Energiesparmaßnahmen gewinnen und ökologische Handlungskompetenz aufbauen;
+- – verschiedene Spannungsquellen als Energieumformer und einfache Stromkreise verstehen; Gleichstrom und Wechselstrom, Stromstärke, Spannung, Widerstand, das Ohm‘sche Gesetz;
+- – elektrische Erscheinungen in Natur und Technik erklären können;
+- – Einsicht in den Zusammenhang zwischen elektrischer und magnetischer Energie gewinnen; Permanentmagnet und Elektromagnet; elektromagnetische Induktion;
+- – grundlegendes Wissen über Herstellung, Transport und „Verbrauch“ elektrischer Energie erwerben (Generator und Transformator);
+- – Gefahren des elektrischen Stromflusses erkennen und sicherheitsbewusstes Handeln erreichen;
+- – Einsichten in Funktionsprinzipien technischer Geräte gewinnen (Elektromotor);
+- – Einsicht in die ökologische Bedeutung von Energiesparmaßnahmen gewinnen und ökologische Handlungskompetenz aufbauen;
 Die Welt des Sichtbaren:
-- - Die Voraussetzungen für die Sichtbarkeit von Körpern erkennen und die Folgeerscheinungen der geradlinigen Lichtausbreitung verstehen;
-- - Funktionsprinzipien optischer Geräte und deren Grenzen bei der Bilderzeugung verstehen und Einblicke in die kulturhistorische Bedeutung gewinnen (ebener und gekrümmter Spiegel; Brechung und Totalreflexion, Fernrohr und Mikroskop);
-- - grundlegendes Wissen über das Zustandekommen von Farben in der Natur erwerben.
+- – Die Voraussetzungen für die Sichtbarkeit von Körpern erkennen und die Folgeerscheinungen der geradlinigen Lichtausbreitung verstehen;
+- – Funktionsprinzipien optischer Geräte und deren Grenzen bei der Bilderzeugung verstehen und Einblicke in die kulturhistorische Bedeutung gewinnen (ebener und gekrümmter Spiegel; Brechung und Totalreflexion, Fernrohr und Mikroskop);
+- – grundlegendes Wissen über das Zustandekommen von Farben in der Natur erwerben.
 Gekrümmte Wege auf der Erde und im Weltall:
-- - Eine Bewegung längs einer gekrümmten Bahn als Folge der Einwirkung einer Querkraft verstehen; Zentripetalkraft;
-- - die Gewichtskraft als Gravitationskraft deuten können;
-- - Bewegungen von Planeten und Satelliten grundlegend erklären können.
+- – Eine Bewegung längs einer gekrümmten Bahn als Folge der Einwirkung einer Querkraft verstehen; Zentripetalkraft;
+- – die Gewichtskraft als Gravitationskraft deuten können;
+- – Bewegungen von Planeten und Satelliten grundlegend erklären können.
 Das radioaktive Verhalten der Materie:
-- - Einsichten in Veränderungen im Atomkern als Ursache der “Radioaktivität” gewinnen (Eigenschaften von Alpha-, Beta- und Gammastrahlen);
-- - radioaktiven Zerfall als ständig auftretenden Vorgang erkennen;
-- - grundlegende Vorgänge bei der Energieumsetzung in der Sonne, in Sternen und bei Kernreaktionen verstehen können (Kernfusion, Kernspaltung).
+- – Einsichten in Veränderungen im Atomkern als Ursache der „Radioaktivität“ gewinnen (Eigenschaften von Alpha-, Beta- und Gammastrahlen);
+- – radioaktiven Zerfall als ständig auftretenden Vorgang erkennen;
+- – grundlegende Vorgänge bei der Energieumsetzung in der Sonne, in Sternen und bei Kernreaktionen verstehen können (Kernfusion, Kernspaltung).
 **8. Berufsorientierung**
 **A. Kompetenzanforderungen:**
 Der Unterricht in Berufsorientierung strebt die Entscheidungsfähigkeit der Schülerinnen und Schüler an und soll zwei Hauptkomponenten integrieren: Selbstkompetenz und Wissen um die bzw. Auseinandersetzung mit der Berufswelt (Sach- und Methodenkompetenz). Sozialkompetenz gewinnt steigende Bedeutung in der Berufswelt: Sie soll sowohl Gegenstand der Untersuchung als auch der Einübung im Rahmen der Berufsorientierung sein.
@@ -434,46 +441,46 @@ Gewinnung von und kritische Auseinandersetzung mit bildungs- und berufsrelevante
 Arbeits- und Berufswelt unter kulturellen, wirtschaftlichen, sozialen und ökologischen Gesichtspunkten kennen lernen.
 Dimensionen der Gesundheit als Faktor in Arbeit und Beruf.
 **B. Prüfungsstoff:**
-- - die eigenen Wünsche, Interessen und Neigungen entdecken, erforschen und hinterfragen lernen sowie Begabungen und Fähigkeiten wahrnehmen können, um persönliche Erwartungen reflektieren und einschätzen zu lernen:
+- – die eigenen Wünsche, Interessen und Neigungen entdecken, erforschen und hinterfragen lernen sowie Begabungen und Fähigkeiten wahrnehmen können, um persönliche Erwartungen reflektieren und einschätzen zu lernen:
 Erfahrungen mit Tätigkeiten, in denen Fähigkeiten angesprochen werden (kognitive, affektive, psychomotorische), Auseinandersetzung mit Berufsbiographien, kulturelle Thematisierung von Arbeit (Dichtung, Musik, Werkzeug, Kleidung, Sozialformen, ...);
 persönliche Lebens- und Berufsplanung kritisch reflektieren und überprüfen (Präkonzepte, eigenes Rollenverständnis, geschlechtsspezifische Sozialisation, ...);
 Selbstreflexion in Bezug auf Interessen, Neigungen, Fähigkeiten aus den verschiedenen Lebensbereichen (Freizeit, Schule, ...) und Verknüpfung mit der Berufswahl;
 Veränderbarkeit des Berufswunsches, Berufswunschverlauf;
 Anforderungsprofile für berufliche Tätigkeiten und Ausbildungen;
 Berufswunsch und Realisierbarkeit im Wirkungsgefüge von zB Eltern, Freundinnen und Freunden, Wirtschaft und Gesellschaft.
-- - Arbeit in ihrer vielfältigen Bedeutung und Form als Elementarfaktor für die Menschen und ihren Lebensraum erkennen und ihr einen persönlichen Stellenwert zuordnen können:
+- – Arbeit in ihrer vielfältigen Bedeutung und Form als Elementarfaktor für die Menschen und ihren Lebensraum erkennen und ihr einen persönlichen Stellenwert zuordnen können:
 Eigene und die Erfahrung anderer mit Arbeit;
 Vergleich von Arbeit in verschiedenen Lebens- und Wirtschaftsräumen; Weltwirtschaft und globale Entwicklungen, volkswirtschaftliche Zusammenhänge (Lohn- und Preisentwicklung, Wirtschafts- und Sozialpolitik), europäische Entwicklungen;
-die vielfältigen Formen von Arbeit, zB: unbezahlte Arbeit (Hausarbeit, Arbeit für Gemeinschaft und Familie, informeller Sektor) - Erwerbsarbeit, selbstbestimmte Arbeit - fremdbestimmte Arbeit;
+die vielfältigen Formen von Arbeit, zB: unbezahlte Arbeit (Hausarbeit, Arbeit für Gemeinschaft und Familie, informeller Sektor) – Erwerbsarbeit, selbstbestimmte Arbeit – fremdbestimmte Arbeit;
 Arbeit und Gesundheit, Arbeitsbedingungen und Gesundheitssicherung.
-- - durch Auseinandersetzung mit der Problematik der geschlechtsspezifischen Konzentration auf bestimmte Ausbildungswege und des nach Geschlechtern geteilten Arbeitsmarkts die daraus resultierenden Konsequenzen für die weitere Lebens- und Berufslaufbahn einschätzen lernen:
+- – durch Auseinandersetzung mit der Problematik der geschlechtsspezifischen Konzentration auf bestimmte Ausbildungswege und des nach Geschlechtern geteilten Arbeitsmarkts die daraus resultierenden Konsequenzen für die weitere Lebens- und Berufslaufbahn einschätzen lernen:
 Stärkung des Selbstwertgefühls hinsichtlich der Eignung für ein breites Ausbildungs- und Berufsspektrum Doppelbelastung von berufstätigen Frauen und Lösungsansätze;
 Partnerschaft und Aufgabenteilung in Familie, Ehe und Lebensgemeinschaften;
 Rollenverständnis (soziale Rolle, Berufsrolle) von Frauen und Männern;
 gesetzliche Grundlagen, zB Gleichbehandlungsgesetz;
 Bezahlung, Aufstiegsmöglichkeiten, Wiedereinstiegsproblematik, Teilzeitbeschäftigung, Weiterbildungschancen.
-- - aktuelle Formen sowie die Veränderbarkeit von Arbeit und Berufen erkennen, Entwicklungen einschätzen lernen und eine persönliche Strategie für die eigene Berufs- und Lebensplanung aufbauen können:
+- – aktuelle Formen sowie die Veränderbarkeit von Arbeit und Berufen erkennen, Entwicklungen einschätzen lernen und eine persönliche Strategie für die eigene Berufs- und Lebensplanung aufbauen können:
 Veränderungen und Weiterentwicklung von Arbeit und Berufen unter historischen, politischen, wirtschaftlichen, sozialen, ergonomischen und ökologischen Aspekten;
 Auswirkungen neuer Technologien auf die verschiedenen Berufs- und Lebensbereiche im Zusammenhang mit Arbeit erforschen;
-Arbeitslosigkeit als strukturelles Phänomen - mögliche persönliche Strategien und Fördermaßnahmen am Arbeitsmarkt;
+Arbeitslosigkeit als strukturelles Phänomen – mögliche persönliche Strategien und Fördermaßnahmen am Arbeitsmarkt;
 Interessenvertretungen und Grundlagen des Arbeits- und Sozialrechts;
 Basisqualifikationen als Ausgangspunkt für Spezialisierungen und Weiterbildungsmöglichkeiten;
 Bedeutung von sozialen Kompetenzen (Kommunikations- und Kooperationsfähigkeit, Tragen von Verantwortung usw.) im Berufs- und Wirtschaftsleben.
-- - sich in den verschiedenen Berufsbereichen zurecht finden lernen, Charakteristika erkennen und nach eigenem Interesse vertiefte Einblicke in ausgewählte Berufe gewinnen:
+- – sich in den verschiedenen Berufsbereichen zurecht finden lernen, Charakteristika erkennen und nach eigenem Interesse vertiefte Einblicke in ausgewählte Berufe gewinnen:
 Persönlich ausgewählte Berufe und Arbeitsbereiche erkunden, Erkenntnisse ableiten und mit persönlichen Einstellungen und Haltungen in Zusammenhang bringen;
 die Arbeits- und Berufswelt erfahren;
 selbstständiges Einholen und kritisches Auseinandersetzen mit berufsrelevanten Informationen.
-- - Erwartungshaltungen und Beeinflussungen von außen wahrnehmen, ergründen und in ihrer Wirkung einschätzen lernen:
+- – Erwartungshaltungen und Beeinflussungen von außen wahrnehmen, ergründen und in ihrer Wirkung einschätzen lernen:
 Äußere Einflüsse auf die Entwicklung des Berufswunsches;
 geschlechtsspezifische Vorurteile (Rollenbilder, geschlechtsspezifische Arbeitsteilung usw.);
 Lebens- und Berufsbiographien;
 Statistiken und Datenmaterial zu beruflichen Positionen, Einkommenshöhen, Arbeitsplatz- und Ausbildungsangebot usw.
-- - die vielfältigen Ausbildungswege in Österreich mit ihren besonderen Anforderungen und Bildungsabschlüssen charakterisieren können sowie über Eintritts- und Übertrittsprobleme Bescheid wissen, um einen für sie richtigen Ausbildungsweg zu finden und sich darauf vorbereiten zu können:
+- – die vielfältigen Ausbildungswege in Österreich mit ihren besonderen Anforderungen und Bildungsabschlüssen charakterisieren können sowie über Eintritts- und Übertrittsprobleme Bescheid wissen, um einen für sie richtigen Ausbildungsweg zu finden und sich darauf vorbereiten zu können:
 Angebotsprofile und Eingangsvoraussetzungen der weiterführenden Schulen bzw. Schulstufen sowie der Lehre, Inhalte und Abschlüsse;
 Aufnahmeverfahren der Schulen und Betriebe, zB Tests, Bewerbungen;
 Schulabbruch und daraus resultierende Konsequenzen;
 Bildungsabschlüsse und Berufschancen;
 Umstiegsmöglichkeiten und Anrechenbarkeiten, Zugangsbedingungen in weitere aufbauende Ausbildungen (Kolleg, Fachhochschule, ...) exemplarisch kennenlernen;
 Notwendigkeit und Angebote lebensbegleitender Weiterbildung.
-- - Beratungseinrichtungen, die Hilfe für die Planung der beruflichen Ausbildung anbieten, kennen und das Angebot für sich nutzen können.
-- - schwierige berufliche Situationen für bestimmte Gruppen erkennen, Zusammenhänge und mögliche Gründe dafür überlegen, Veränderungsmöglichkeiten aufzeigen und diskutieren können.
+- – Beratungseinrichtungen, die Hilfe für die Planung der beruflichen Ausbildung anbieten, kennen und das Angebot für sich nutzen können.
+- – schwierige berufliche Situationen für bestimmte Gruppen erkennen, Zusammenhänge und mögliche Gründe dafür überlegen, Veränderungsmöglichkeiten aufzeigen und diskutieren können.
