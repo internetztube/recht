@@ -135,10 +135,10 @@ language_status: "official"
 (5) Der Gemeindewahlleiter hat Wahlbeobachtern (§ 9a Abs. 1) auch nach Ende des Einsichtszeitraumes zu den Amtsstunden Einsicht in die Wählerverzeichnisse sowie in Akten über Berichtigungsanträge (§ 16) und Beschwerdeverfahren (§ 20) zu gewähren.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40152887","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"§ 14","id":"NOR40190979","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Kundmachung in den Häusern**
-§ 14. (1) In Gemeinden mit mehr als 10 000 Einwohnern ist vor dem Beginn des Einsichtszeitraums in jedem Haus an einer den Hausbewohnern zugänglichen Stelle (zB im Hausflur) eine Kundmachung anzuschlagen, welche die Zahl der Wahlberechtigten, nach Lage oder Türnummer der Wohnung geordnet, oder ihre Familiennamen oder Nachnamen und Vornamen sowie die Amtsstelle angibt, bei der Berichtigungsanträge gegen das Wählerverzeichnis eingebracht werden können.
+§ 14. (1) In Gemeinden mit mehr als 10 000 Einwohnern ist vor dem Beginn des Einsichtszeitraums in jedem Haus an einer den Hausbewohnern zugänglichen Stelle (zB im Hausflur) eine Kundmachung anzuschlagen, welche die Zahl der Wahlberechtigten, nach Lage oder Türnummer der Wohnung geordnet, oder ihre Familiennamen und Vornamen sowie die Amtsstelle angibt, bei der Berichtigungsanträge gegen das Wählerverzeichnis eingebracht werden können.
 (2) Solche Kundmachungen können auch in anderen Gemeinden angeschlagen werden; sie sind jedenfalls anzuschlagen, wenn es die zuständige Bezirkshauptmannschaft, in Städten mit eigenem Statut der Landeshauptmann, anordnet.
 
 ## § 15
@@ -207,12 +207,12 @@ language_status: "official"
 (2) Desgleichen sind auch die Änderungen der Zahl der wahlberechtigten Personen, die sich durch das Berichtigungs- und Beschwerdeverfahren ergeben, nach Abschluß des Wählerverzeichnisses der Landeswahlbehörde, und von dieser unverzüglich der Bundeswahlbehörde zu berichten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40161129","since":"2014-02-18","amended_by":"BGBl. I Nr. 9/2014"} -->
+<!-- {"label":"§ 24","id":"NOR40190980","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Teilnahme an der Wahl**
 § 24. (1) An der Wahl nehmen nur Wahlberechtigte teil, deren Namen im abgeschlossenen Wählerverzeichnis enthalten sind.
 (2) Jeder Wahlberechtigte hat nur eine Stimme.
-(3) In Gemeinden mit mehr als 1 000 Einwohnern ist den Wahlberechtigten bis spätestens am dreizehnten Tag vor dem Wahltag eine amtliche Wahlinformation im ortsüblichen Umfang zuzustellen, der zumindest der Familienname oder Nachname und Vorname des Wahlberechtigten, sein Geburtsjahr und seine Anschrift, der Wahlort (Wahlsprengel), die fortlaufende Zahl auf Grund seiner Eintragung in das Wählerverzeichnis, der Wahltag, die Wahlzeit und das Wahllokal zu entnehmen sein muß.
+(3) In Gemeinden mit mehr als 1 000 Einwohnern ist den Wahlberechtigten bis spätestens am dreizehnten Tag vor dem Wahltag eine amtliche Wahlinformation im ortsüblichen Umfang zuzustellen, der zumindest der Familienname und Vorname des Wahlberechtigten, sein Geburtsjahr und seine Anschrift, der Wahlort (Wahlsprengel), die fortlaufende Zahl auf Grund seiner Eintragung in das Wählerverzeichnis, der Wahltag, die Wahlzeit und das Wahllokal zu entnehmen sein muß.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12015679","since":"1996-03-15"} -->
@@ -267,23 +267,23 @@ language_status: "official"
 (2) Ist nach anderen gesetzlichen Bestimmungen der Eintritt von Rechtsfolgen ausgeschlossen, sind die Rechtsfolgen erloschen oder sind dem Verurteilten alle Rechtsfolgen nachgesehen worden, so ist er auch von der Wählbarkeit nicht ausgeschlossen. Wird die bedingte Nachsicht widerrufen, so tritt mit dem Tag der Rechtskraft dieses Beschlusses der Ausschluss von der Wählbarkeit ein.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40129403","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 30","id":"NOR40190981","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Einbringung, erste Überprüfung und Unterstützung der Wahlvorschläge**
 § 30. (1) Eine wahlwerbende Partei hat ihren Wahlvorschlag spätestens am vierundvierzigsten Tag vor dem Wahltag bis 17 Uhr der Bundeswahlbehörde vorzulegen. Der Bundeswahlleiter hat nach sofortiger Überprüfung des Wahlvorschlags auf offensichtliche Mängel auf diesem den Tag und die Uhrzeit seines Einlangens zu vermerken. Fallen dem Bundeswahlleiter an einem rechtzeitig vorgelegten Wahlvorschlag offensichtliche Mängel auf, so hat der Bundeswahlleiter der wahlwerbenden Partei über ihr Verlangen die Möglichkeit zur Verbesserung einzuräumen, wobei die Wiedervorlage des verbesserten Wahlvorschlags gleichfalls innerhalb der für die Einbringung von Wahlvorschlägen vorgeschriebenen Frist erfolgen muß, und erst danach den Eingangsvermerk anzubringen.
 (2) Der Wahlvorschlag muss von wenigstens drei Abgeordneten zum Nationalrat oder von wenigstens einem auf Grund dieses Bundesgesetzes bei der letzten Wahl zum Europäischen Parlament gewählten Mitglied unterschrieben oder von 2 600 Personen, die am Stichtag in der Europa-Wählerevidenz eingetragen und wahlberechtigt (§ 10) waren, unterstützt sein; hat ein Abgeordneter oder ein Mitglied mehrere Wahlvorschläge unterschrieben, so ist nur jene Unterschrift gültig, die sich auf dem ersteingebrachten Antrag befindet. Dem Wahlvorschlag sind die nach Muster Anlage 3 ausgefüllten und gemäß Abs. 3 eigenhändig unterschriebenen Unterstützungserklärungen anzuschließen.
-(3) Die Unterstützungserklärung hat die Bestätigung der Gemeinde zu enthalten, dass die in der Erklärung genannte Person am Stichtag in der Europa-Wählerevidenz eingetragen und wahlberechtigt (§ 10) war. Diese Bestätigung ist von der Gemeinde nur dann zu erteilen, wenn die in der Erklärung genannte Person vor der zur Führung der Europa-Wählerevidenz zuständigen Gemeindebehörde persönlich erscheint, ihre Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zum Beispiel Personalausweise, Pässe und Führerscheine) nachgewiesen hat, die Unterstützungserklärung die Angaben über Vornamen, Familiennamen oder Nachnamen, Geburtsdatum und Wohnadresse sowie die Namen der zu unterstützenden wahlwerbenden Partei enthält und die eigenhändige Unterschrift der in der Unterstützungserklärung genannten Person vor der Gemeindebehörde geleistet wurde.
+(3) Die Unterstützungserklärung hat die Bestätigung der Gemeinde zu enthalten, dass die in der Erklärung genannte Person am Stichtag in der Europa-Wählerevidenz eingetragen und wahlberechtigt (§ 10) war. Diese Bestätigung ist von der Gemeinde nur dann zu erteilen, wenn die in der Erklärung genannte Person vor der zur Führung der Europa-Wählerevidenz zuständigen Gemeindebehörde persönlich erscheint, ihre Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zum Beispiel Personalausweise, Pässe und Führerscheine) nachgewiesen hat, die Unterstützungserklärung die Angaben über Vornamen, Familiennamen, Geburtsdatum und Wohnadresse sowie die Namen der zu unterstützenden wahlwerbenden Partei enthält und die eigenhändige Unterschrift der in der Unterstützungserklärung genannten Person vor der Gemeindebehörde geleistet wurde.
 (4) Die Gemeinden sind verpflichtet, eine Bestätigung gemäß Abs. 3 unverzüglich und ohne Einhebung von Verwaltungsabgaben, sonstigen Abgaben oder Gebühren auszufertigen.
 (5) Eine Bestätigung gemäß Abs. 3 darf für eine Person nur einmal ausgestellt werden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40180920","since":"2017-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
+<!-- {"label":"§ 31","id":"NOR40190982","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Inhalt der Wahlvorschläge**
 § 31. (1) Der Wahlvorschlag hat zu enthalten:
 - 1. die Parteibezeichnung in Worten sowie allenfalls eine Kurzbezeichnung bestehend aus nicht mehr als sieben Buchstaben, die ein Wort ergeben können;
-- 2. die Parteiliste, das ist ein Verzeichnis von höchstens 42 Bewerbern, in der beantragten, mit arabischen Ziffern bezeichneten Reihenfolge unter Angabe des Vornamens, Familiennamens oder Nachnamens, des Geburtsdatums, des Geburtsortes, des Berufes und der Adresse jedes Bewerbers;
-- 3. die Bezeichnung des zustellungsbevollmächtigten Vertreters (Vorname, Familienname oder Nachname, Beruf, Adresse), der die Voraussetzungen des § 29 erfüllen muss.
+- 2. die Parteiliste, das ist ein Verzeichnis von höchstens 42 Bewerbern, in der beantragten, mit arabischen Ziffern bezeichneten Reihenfolge unter Angabe des Vornamens, Familiennamens, des Geburtsdatums, des Geburtsortes, des Berufes und der Adresse jedes Bewerbers;
+- 3. die Bezeichnung des zustellungsbevollmächtigten Vertreters (Vorname, Familienname, Beruf, Adresse), der die Voraussetzungen des § 29 erfüllen muss.
 (2) In den Wahlvorschlag darf ein Bewerber nur dann aufgenommen werden, wenn er hierzu seine Zustimmung schriftlich erklärt hat. Die Erklärung hat die Bezeichnung der Parteiliste zu enthalten, auf der der Bewerber aufscheint, und ist dem Wahlvorschlag anzuschließen.
 (3) Ein Unionsbürger mit Hauptwohnsitz im Inland, der nicht die österreichische Staatsbürgerschaft besitzt, hat als Bewerber überdies bis zum vierundvierzigsten Tag vor der Wahl, 17.00 Uhr, gemäß Art. 10 der Richtlinie 93/109/EG vom 6. Dezember 1993 über die Einzelheiten der Ausübung des aktiven und passiven Wahlrechts bei den Wahlen zum Europäischen Parlament für Unionsbürger mit Wohnsitz in einem Mitgliedstaat, dessen Staatsangehörigkeit sie nicht besitzen, ABl. L 329 vom 30.12.1993 S. 34, in der Fassung der Richtlinie 2013/1/EU vom 20. Dezember 2012, ABl. L 26 vom 26.1.2013 S. 27, eine förmliche Erklärung abzugeben, aus der seine Staatsangehörigkeit, sein Geburtsdatum, sein Geburtsort, seine letzte Anschrift im Herkunftsmitgliedstaat sowie sein Hauptwohnsitz hervorgeht. Mit der förmlichen Erklärung hat er auch bekanntzugeben, im Wählerverzeichnis welcher Gebietskörperschaft oder welchen Wahlkreises des Herkunftsmitgliedstaates er gegebenenfalls zuletzt eingetragen gewesen ist. Mit der förmlichen Erklärung hat er weiters mitzuteilen, dass er in seinem Herkunftsmitgliedstaat nicht infolge einer Einzelfallentscheidung einer Justizbehörde oder einer Einzelfallentscheidung einer Verwaltungsbehörde, die vor Gericht angefochten werden kann, des passiven Wahlrechts verlustig gegangen ist und dass er nicht gleichzeitig in einem anderen Mitgliedstaat bei den Wahlen zum Europäischen Parlament kandidiert.
 (4) Gemäß Art. 6 Abs. 3 der Richtlinie 93/109/EG in der Fassung der Richtlinie 2013/1/EU hat die Bundeswahlbehörde die förmliche Erklärung gemäß Abs. 3 bei einem Bewerber mit Hauptwohnsitz im Inland, der nicht die österreichische Staatsbürgerschaft besitzt, dem Herkunftsmitgliedstaat zum Zweck der Überprüfung, ob der Bewerber des passiven Wahlrechts im Herkunftsmitgliedstaat nicht infolge einer Einzelfallentscheidung einer Justizbehörde oder einer Einzelfallentscheidung einer Verwaltungsbehörde, die vor Gericht angefochten werden kann, verlustig gegangen ist, dem Herkunftsmitgliedstaat an die gemäß Art. 6 Abs. 5 der Richtlinie 93/109/EG in der Fassung der Richtlinie 2013/1/EU benannte Kontaktstelle zu übermitteln. Ergehen seitens des Herkunftsmitgliedstaates innerhalb von fünf Arbeitstagen ab Einlangen der förmlichen Erklärung keine Informationen des Herkunftsmitgliedstaates, so kann der Name des Bewerbers ohne Abwarten einer Information auf dem Wahlvorschlag verbleiben.
@@ -558,11 +558,11 @@ language_status: "official"
 (2) Der Stimmzettel ist aber auch dann gültig ausgefüllt, wenn der Wille des Wählers auf andere Weise, zum Beispiel durch Anhaken, Unterstreichen, sonstige entsprechende Kennzeichnung einer wahlwerbenden Partei, durch Durchstreichen der übrigen wahlwerbenden Parteien oder durch Bezeichnung mindestens eines Bewerbers einer Parteiliste eindeutig zu erkennen ist.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40152900","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"§ 63","id":"NOR40190983","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Vergabe von Vorzugsstimmen**
 § 63. (1) Der Wähler kann eine Vorzugsstimme für einen Bewerber der Parteiliste der von ihm gewählten Partei vergeben.
-(2) Hierzu kann der Wähler in dem auf dem amtlichen Stimmzettel hierfür vorgesehenen freien Raum den Namen oder die Reihungsnummer eines Bewerbers der von ihm gewählten Parteiliste eintragen. Die Eintragung ist gültig, wenn aus ihr eindeutig hervorgeht, welchen Bewerber der gewählten Partei der Wähler bezeichnen wollte. Dies ist insbesondere dann der Fall, wenn die Eintragung mindestens den Familiennamen oder Nachnamen des Bewerbers oder die Reihungsnummer der jeweiligen Parteiliste oder bei Bewerbern derselben Parteiliste mit gleichen Namen jedenfalls die Reihungsnummer enthält.
+(2) Hierzu kann der Wähler in dem auf dem amtlichen Stimmzettel hierfür vorgesehenen freien Raum den Namen oder die Reihungsnummer eines Bewerbers der von ihm gewählten Parteiliste eintragen. Die Eintragung ist gültig, wenn aus ihr eindeutig hervorgeht, welchen Bewerber der gewählten Partei der Wähler bezeichnen wollte. Dies ist insbesondere dann der Fall, wenn die Eintragung mindestens den Familiennamen des Bewerbers oder die Reihungsnummer der jeweiligen Parteiliste oder bei Bewerbern derselben Parteiliste mit gleichen Namen jedenfalls die Reihungsnummer enthält.
 (3) Die Bezeichnung eines Bewerbers durch den Wähler gilt als nicht beigesetzt, wenn mehrere Bewerber bezeichnet wurden oder der Bezeichnete Bewerber einer Partei ist, die der Wähler nicht gewählt hat.
 
 ## § 64
