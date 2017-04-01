@@ -40,14 +40,15 @@ language_status: "official"
 § 4. Die Kompetenzbilanz ist nach dem Muster in der Anlage auszustellen und hat die angeführten Elemente in übersichtlicher Form zu beinhalten. Es ist zulässig, die Kompetenzbilanz bei Bedarf auf mehrere Seiten auszudehnen sowie Zeilen einzufügen. Sie ist mit Ort und Datum der Ausstellung, Namen, Funktion und Unterschrift des Ausstellungsbefugten sowie allenfalls dem Stempel und weiteren Kontaktdaten des Rechtsträgers der Einrichtung zu versehen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40156541","since":"2013-10-01"} -->
+<!-- {"label":"§ 5","id":"NOR40192064","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Inkrafttreten**
-§ 5. Diese Verordnung tritt mit 1. Oktober 2013 in Kraft.
+§ 5. (1) Diese Verordnung tritt mit 1. Oktober 2013 in Kraft.
+(2) Die Anlage in der Fassung der Verordnung BGBl. II Nr. 87/2017 tritt mit 1. April 2017 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40156543","since":"2013-10-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40192065","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
 
 **Anlage**
 **Zivildienst Kompetenzbilanz**
-(Anm.: Die Anlage ist als PDF dokumentiert.)
+(Anm.: Anlage als PDF dokumentiert)
