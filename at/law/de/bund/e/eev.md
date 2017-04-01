@@ -91,7 +91,7 @@ language_status: "official"
 § 11. Mit dem In-Kraft-Treten dieser Verordnung treten § 27 und die Anlagen 1 bis 4 der Luftreinhalteverordnung für Kesselanlagen – LRV-K 1989, BGBl. Nr. 19/1989, zuletzt geändert durch die Verordnung BGBl. II Nr. 55/2005, außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40153246","since":"2013-07-12","amended_by":"BGBl. I Nr. 127/2013"} -->
+<!-- {"label":"Anl. 1","id":"NOR40190992","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Anlage 1**
 **Inhalt der Emissionserklärung**
@@ -116,7 +116,7 @@ Typ der Berichtseinheit 1, Name der Berichtseinheit, die mit BE_EEV gekennzeichn
 - 2. Anlagenbetreiber 1:
 GLN des Anlagenbetreibers, Firmenbuchnummer, Name, Straße, Nummer, Postleitzahl, Ort, ÖSTAT-Gemeindekennzahl
 - 3. Kontaktperson:
-Vorname, Nachname, Telefon, Telefax, Email
+Vorname, Familienname, Telefon, Telefax, Email
 - 4. Standort 1:
 GLN des Standortes, Bezeichnung des Standortes, Straße, Nummer, Postleitzahl, Ort, ÖSTATGemeindekennzahl, Bundesland, Bezirk, Katastralgemeinde – Grundstücksnummern
 - 5. Art der Anlage:
