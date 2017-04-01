@@ -358,7 +358,7 @@ dürfen dadurch weder im Zugang zur medizinischen Versorgung noch hinsichtlich d
 (4) Personen, die für die ELGA-Ombudsstelle tätig werden, dürfen in ELGA-Angelegenheiten auf Verlangen von ELGA-Teilnehmer/inne/n für diese gemäß § 5 Abs. 3 E-GovG vertretungsweise handeln. Die Stammzahlenregisterbehörde hat auf Antrag der für die ELGA-Ombudsstelle tätigen Personen an Stelle der Stammzahl, ein bPK des/der Vertretenen zur Verfügung zu stellen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40144693","since":"2013-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40191088","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Überprüfung der Identität von ELGA-Teilnehmer/inne/n**
 § 18. (1) Der Hauptverband hat im übertragenen Wirkungsbereich einen Patientenindex einzurichten und zu betreiben. Dieser dient:
@@ -367,7 +367,7 @@ dürfen dadurch weder im Zugang zur medizinischen Versorgung noch hinsichtlich d
 (2) Im Patientenindex sind folgende Daten natürlicher Personen zu verarbeiten:
 - 1. Namensangaben:
   - a) Vorname(n)
-  - b) Familien- oder Nachname
+  - b) Familienname
   - c) Geburtsname
   - d) akademische Grade
 - 2. Personenmerkmale:
