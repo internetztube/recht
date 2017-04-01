@@ -78,7 +78,7 @@ language_status: "official"
 - 33. Zertifikat für elektronische Signaturen: elektronische Bescheinigung, die elektronische Signaturvalidierungsdaten mit einer natürlichen Person verknüpft und die mindestens den Namen oder das Pseudonym dieser Person bestätigt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40176890","since":"2016-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40185853","since":"2017-04-01","amended_by":"BGBl. II Nr. 210/2016"} -->
 
 **2. Abschnitt Anforderungen an die Registrierkasse**
 **Allgemeine Anforderungen**
@@ -95,7 +95,7 @@ language_status: "official"
 (4) Der Unternehmer hat unmittelbar nach der Registrierung (§ 16) die Erstellung der Signatur bzw. des Siegels (§ 9 Abs. 3) und die Verschlüsselung des Umsatzzählers (§ 9 Abs. 2 Z 5) unter Zuhilfenahme des Startbeleges zu überprüfen. Entspricht die Erstellung der Signatur bzw. des Siegels oder die Verschlüsselung des Umsatzzählers nicht den Erfordernissen des § 9, so ist die Registrierkasse unmittelbar als Registrierkasse mit ausgefallener Signatur- bzw. Siegelerstellungseinheit im Sinne des § 17 Abs. 4 zu behandeln. Das Prüfergebnis ist zu protokollieren und mit dem Startbeleg gemäß § 132 BAO aufzubewahren.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40176892","since":"2016-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40185855","since":"2017-04-01","amended_by":"BGBl. II Nr. 210/2016"} -->
 
 **Datenerfassungsprotokoll**
 § 7. (1) Jede Registrierkasse hat ein Datenerfassungsprotokoll zu führen, in dem jeder einzelne Barumsatz zu erfassen und abzuspeichern ist. Für jeden Barumsatz sind zumindest die Belegdaten gemäß § 132a Abs. 3 BAO festzuhalten.
@@ -122,7 +122,7 @@ Eine Verwendung des Zertifikates über das Ende seiner Gültigkeit hinaus ist zu
 (2) Erst nach Prüfung, ob für jede gemeldete Signatur- bzw. Siegelerstellungseinheit unter der angegebenen Seriennummer des Signatur- bzw. Siegelzertifikates und dem gültigen Ordnungsbegriff des Unternehmers der VDA in der öffentlichen Trust-List und das Signatur- bzw. Siegelzertifikat im Verzeichnis des VDA vorhanden sind, werden diese Daten an die Datenbank über Sicherheitseinrichtungen in Registrierkassen (§ 18) übergeben.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40176902","since":"2016-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40185865","since":"2017-04-01","amended_by":"BGBl. II Nr. 210/2016"} -->
 
 **Bekanntgabe der Außerbetriebnahme der Sicherheitseinrichtung für die Registrierkasse**
 § 17. (Anm.: Abs. 1 bis 4 treten mit 1.4.2017 in Kraft)
@@ -150,7 +150,7 @@ Eine Verwendung des Zertifikates über das Ende seiner Gültigkeit hinaus ist zu
 (3) Der Bundesminister für Finanzen ist datenschutzrechtlicher Auftraggeber im Sinne des § 4 Z 4 des Datenschutzgesetzes 2000 – DSG 2000, BGBl. I Nr. 165/1999, für die Datenbank über Sicherheitseinrichtungen für die Registrierkassen. Er hat dessen Einrichtung und Betrieb zu gewährleisten. Die Bundesrechenzentrum Gesellschaft mit beschränkter Haftung (BRZ GmbH) ist für die Datenbank über Sicherheitseinrichtungen für die Registrierkassen gesetzliche Dienstleisterin im Sinne der § 4 Z 5 und § 10 Abs. 2 DSG 2000.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40176904","since":"2016-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40179452","since":"2017-04-01"} -->
 
 **Kontrolle und Prüfung der Datensicherheit für die Registrierkassen**
 § 19. (Anm.: Abs. 1 tritt mit 1.4.2017 in Kraft)
@@ -178,3 +178,17 @@ Eine Verwendung des Zertifikates über das Ende seiner Gültigkeit hinaus ist zu
 (2) Mit Feststellungsbescheid bestätigte geschlossene Gesamtsysteme werden in der Datenbank über Sicherheitseinrichtungen (§ 18) registriert.
 (3) Kann die Manipulationssicherheit des geschlossenen Gesamtsystems durch das Finanzamt nicht bestätigt werden, ist dem Unternehmer eine einmalige Nachfrist von einem Monat für die Nachholung der die Manipulationssicherheit gewährleistenden Maßnahmen unter Beibringung eines diese Maßnahmen bestätigenden Gutachtens einzuräumen. Das Finanzamt hat diesfalls unter Zugrundelegung des vorliegenden Sachverhaltes zu entscheiden.
 (4) Wird die Manipulationssicherheit des geschlossenen Gesamtsystems mit rechtskräftigem Bescheid des Finanzamtes nicht bestätigt, hat der Unternehmer innerhalb von drei Monaten ab Eintritt der Rechtskraft die Manipulationssicherheit unter Verwendung einer Signatur- bzw. Siegelerstellungseinheit (§ 131b Abs. 2 BAO) herbeizuführen, andernfalls mit Ablauf dieser Frist die Verpflichtungen nach § 131b Abs. 2 BAO als nicht erfüllt gelten.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR40176908","since":"2017-04-01"} -->
+
+**Änderung der tatsächlichen Verhältnisse**
+§ 23. (1) Änderungen des mit Bescheid bestätigten geschlossenen Gesamtsystems sind vor ihrer Durchführung dem für die Erhebung der Umsatzsteuer zuständigen Finanzamt unter Vorlage eines neuen Gutachtens (§ 21) zu melden, wenn eine umfassende Umstellung des geschlossenen Gesamtsystems (z. B. Technologiewechsel) oder eine Änderung der Softwarekomponenten der Sicherheitseinrichtung gemäß § 20 Abs. 1 geplant ist oder die Antragsvoraussetzungen im Sinne der §§ 20 Abs. 4 oder 21 Abs. 5 nicht mehr vorliegen. Über solche Änderungen des geschlossenen Gesamtsystems ist mit Feststellungsbescheid abzusprechen.
+(2) Die Meldung dieser beabsichtigten Änderungen hat über FinanzOnline zu erfolgen.
+(3) Werden dem Unternehmer nach Erlassung des Feststellungsbescheides Tatsachen bekannt, die Zweifel an der Manipulationssicherheit des geschlossenen Gesamtsystems hervorrufen, hat er diese ohne unnötigen Aufschub über FinanzOnline zu melden.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40176909","since":"2017-04-01"} -->
+
+**Kontrolle der Identität der Softwarekomponente laut § 21 Abs. 2**
+§ 24. Die Organe der Abgabenbehörde sind berechtigt, die Übereinstimmung der im Gutachten ausgewiesenen Softwarekomponente laut § 21 Abs. 2 mit der im geschlossenen Gesamtsystem im Einsatz befindlichen Softwarekomponente zu überprüfen. Dazu muss das geschlossene Gesamtsystem eine Eingabemöglichkeit eines Startwertes zur lokalen Abfrage der Softwaresignaturwertes zur Verfügung stellen sowie den Softwaresignaturwert der Komponente berechnen und anzeigen.
