@@ -181,10 +181,10 @@ In den Fällen der Z 1 ist die Auskunftspflicht erfüllt, wenn der Unterkunftgeb
 (2) Die mit der Wohnsitzerklärung ermittelten Daten sind vier Monate nach Einlangen beim Bürgermeister zu löschen, es sei denn, dieser hatte die Einleitung eines Reklamationsverfahrens beantragt. Nach Beendigung eines Reklamationsverfahrens sind die Daten jedenfalls zu löschen. Eine weitere Wohnsitzerklärung darf von einem solchen Menschen in dieser Gemeinde erst nach Ablauf von drei Jahren verlangt werden, es sei denn, dass sich die tatsächlichen Verhältnisse, die für den Mittelpunkt der Lebensbeziehungen des Betroffenen maßgeblich sind, offensichtlich geändert haben.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40169876","since":"2015-05-01","amended_by":"BGBl. I Nr. 52/2015"} -->
+<!-- {"label":"§ 16","id":"NOR40199390","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Zentrales Melderegister; Informationsverbundsystem**
-§ 16. (1) Das zentrale Melderegister ist insofern ein öffentliches Register, als der Hauptwohnsitz eines Menschen oder jener Wohnsitz, an dem dieser Mensch zuletzt mit Hauptwohnsitz gemeldet war, abgefragt werden kann, wenn der Anfragende den Menschen durch Vor- und Nach- oder Familiennamen sowie zumindest ein weiteres Merkmal, wie etwa das bPK für die Verwendung im privaten Bereich (§ 14 des EGovernment-Gesetzes), Geburtsdatum, Geburtsort oder einen bisherigen Wohnsitz, im Hinblick auf alle im ZMR verarbeiteten Gesamtdatensätze eindeutig bestimmen kann. Wird ein bPK zur Identifizierung des Betroffenen angegeben, so muss der Anfragende auch seine eigene Stammzahl zwecks Überprüfung der Richtigkeit des bPK zur Verfügung stellen.
+§ 16. (1) Das zentrale Melderegister ist insofern ein öffentliches Register, als der Hauptwohnsitz eines Menschen oder jener Wohnsitz, an dem dieser Mensch zuletzt mit Hauptwohnsitz gemeldet war, abgefragt werden kann, wenn der Anfragende den Menschen durch Vor- und Familiennamen sowie zumindest ein weiteres Merkmal, wie etwa das bPK für die Verwendung im privaten Bereich (§ 14 des EGovernment-Gesetzes), Geburtsdatum, Geburtsort oder einen bisherigen Wohnsitz, im Hinblick auf alle im ZMR verarbeiteten Gesamtdatensätze eindeutig bestimmen kann. Wird ein bPK zur Identifizierung des Betroffenen angegeben, so muss der Anfragende auch seine eigene Stammzahl zwecks Überprüfung der Richtigkeit des bPK zur Verfügung stellen.
 (2) Datenschutzrechtlicher Auftraggeber des Zentralen Melderegisters sind die Meldebehörden. Das Zentrale Melderegister wird als Informationsverbundsystem (§ 4 Z 13 DSG 2000) geführt, wobei das Bundesministerium für Inneres sowohl die Funktion des Betreibers gemäß § 50 DSG 2000 als auch die eines Dienstleisters im Sinne des § 4 Z 5 DSG 2000 für diese Datenanwendung ausübt. Die Meldebehörden haben dem Bundesminister für die Zwecke des Zentralen Melderegisters ihre Meldedaten – mit Ausnahme der Angaben zum Religionsbekenntnis – samt allenfalls bestehenden Auskunftssperren sowie zugehörigen Abmeldungen zu überlassen.
 (3) Sofern eine Behörde Daten von Menschen, die auf Grund einer Entscheidung eines ordentlichen Gerichtes oder einer Verwaltungsbehörde angehalten werden, in Häftlingsevidenzen automationsunterstützt verarbeitet, hat sie diese durch maschinenlesbare Datenträger oder im Wege der Datenfernübertragung an das Zentrale Melderegister zum Zwecke der Verarbeitung für die Meldebehörden zu übermitteln. Der Bundesminister für Inneres bestimmt nach dem Stand der technischen Möglichkeiten durch Verordnung den Zeitpunkt, ab dem die jeweils zuständigen Behörden diese Übermittlungen vorzunehmen haben. Bis zu diesem Zeitpunkt sind die Angehaltenen von der Anstaltsleitung den Meldebehörden mittels Haftzettel (Haftentlassungszettel), die inhaltlich dem Meldezettel zu entsprechen haben, zu melden.
 (4) Der Bundesminister für Inneres ist zur Sicherung der Unverwechselbarkeit der An- und Abgemeldeten ermächtigt, bei Führung des Zentralen Melderegisters für die Meldebehörden jedem Gesamtdatensatz eine Melderegisterzahl (ZMR-Zahl) beizugeben, die keine Informationen über den Betroffenen enthält.
@@ -233,10 +233,10 @@ innerhalb von fünf Wochen nach dem Ende des Kalenderquartals zu übermitteln.
 (4) Soweit für die Zwecke der §§ 46 und 47 DSG 2000 Daten von mehr als einem Auftraggeber zu beauskunften sind, kommt diese Aufgabe dem Bundesminister für Inneres zu.
 
 ## § 16c
-<!-- {"label":"§ 16c","id":"NOR40169877","since":"2015-05-01","amended_by":"BGBl. I Nr. 52/2015"} -->
+<!-- {"label":"§ 16c","id":"NOR40191142","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Änderungsdienst**
-§ 16c. Soweit Organe einer Gebietskörperschaft, Gemeindeverbände, Gerichtskommissäre oder Sozialversicherungsträger zulässigerweise eine mit bPK ausgestattete, personenbezogene Datenanwendung führen, kann der Bundesminister für Inneres diese auf Verlangen von Änderungen der im ZMR gespeicherten Daten derart verständigen, dass das verschlüsselte bPK für den jeweiligen Bereich dieses Organs gegen Kostenersatz zur Verfügung gestellt wird. Der Bundesminister für Inneres ist ermächtigt, durch Verordnung insbesondere die nähere organisatorische und technische Ausgestaltung, die Höhe des Kostenersatzes sowie den Zeitpunkt, ab dem der Änderungsdienst zur Verfügung steht, festzulegen. Im Zuge der Aufnahme des Änderungsdienstes kann der Bundesminister für Inneres auf Verlangen zu allen Datensätzen des teilnehmenden Registers, für die ein bPK berechnet wurde, die aktuellen Namen (Familien- oder Nachname, Vornamen), die akademischen Grade, das Geburtsdatum, den Geburtsort, das Geschlecht, die Staatsangehörigkeit und die Wohnadresse aus dem ZMR übermitteln.
+§ 16c. Soweit Organe einer Gebietskörperschaft, Gemeindeverbände, Gerichtskommissäre oder Sozialversicherungsträger zulässigerweise eine mit bPK ausgestattete, personenbezogene Datenanwendung führen, kann der Bundesminister für Inneres diese auf Verlangen von Änderungen der im ZMR gespeicherten Daten derart verständigen, dass das verschlüsselte bPK für den jeweiligen Bereich dieses Organs gegen Kostenersatz zur Verfügung gestellt wird. Der Bundesminister für Inneres ist ermächtigt, durch Verordnung insbesondere die nähere organisatorische und technische Ausgestaltung, die Höhe des Kostenersatzes sowie den Zeitpunkt, ab dem der Änderungsdienst zur Verfügung steht, festzulegen. Im Zuge der Aufnahme des Änderungsdienstes kann der Bundesminister für Inneres auf Verlangen zu allen Datensätzen des teilnehmenden Registers, für die ein bPK berechnet wurde, die aktuellen Namen (Familienname, Vornamen), die akademischen Grade, das Geburtsdatum, den Geburtsort, das Geschlecht, die Staatsangehörigkeit und die Wohnadresse aus dem ZMR übermitteln.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40154692","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
@@ -404,17 +404,16 @@ Artikel I Z 6 tritt am 1. Jänner 1997 in Kraft; Meldezettel in der bis dahin ge
 (2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40147359","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
+<!-- {"label":"Anl. 1","id":"NOR40191143","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Anlage A**
-(Anm.: Die Novellierungsanweisungen Z 7 bis 10 der Novelle BGBl. I Nr. 135/2009 konnten nicht eingearbeitet werden und lauten:
-7. In Anlage A und D wird jeweils die Wendung „FAMILIENNAME (in Blockschrift)“ durch die Wendung „FAMILIENNAME oder NACHNAME (in Blockschrift)“ ersetzt.
+(Anm.: Die Novellierungsanweisungen Z 8 bis 10 der Novelle BGBl. I Nr. 135/2009 konnten nicht eingearbeitet werden und lauten:
 8. In Anlage A und C wird jeweils das Wort „Familienstand“ durch das Wort „Personenstand“ ersetzt.
 9. In Anlage A und C wird jeweils nach der Kategorie „verheiratet“ die Kategorie „in eingetragener Partnerschaft lebend“, nach der Kategorie „geschieden“ die Kategorie „aufgelöste eingetragene Partnerschaft“ sowie nach der Kategorie „verwitwet“ die Kategorie „hinterbliebener eingetragener Partner“ eingefügt.
 Die Novellierungsanweisungen Z 31 und 32 der Novelle BGBl. I Nr. 16/2013 konnten nicht eingearbeitet werden und lauten:
 31. In Anlage A wird das Wort „Personenstand“ durch das Wort „Familienstand“ ersetzt.
 32. In Anlage A wird im Feld Familienstand (bisheriges Feld Personenstand) nach der Kategorie „geschieden“ die Kategorie „Ehe aufgehoben oder für nichtig erklärt“ eingefügt und die Kategorie „aufgelöste eingetragene Partnerschaft“ durch „eingetragene Partnerschaft aufgelöst oder für nichtig erklärt“ ersetzt.)
-/Dokumente/Bundesnormen/NOR40147359/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40191143/hauptdokument.img1is.png
 **Information für den Meldepflichtigen**
 - 1. Eine Anmeldung ist innerhalb von drei Tagen ab Beziehen der Unterkunft, eine Abmeldung innerhalb von drei Tagen vor oder nach Aufgabe der Unterkunft vorzunehmen.
 - 2. Bei der Anmeldung benötigen Sie folgende Dokumente:
@@ -428,18 +427,17 @@ Aufenthaltsdauer, Lage des Arbeitsplatzes oder der Ausbildungsstätte, Ausgangsp
 **Rückseite**
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40147360","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
+<!-- {"label":"Anl. 3","id":"NOR40191144","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Anlage C**
-(Anm.: Die Novellierungsanweisungen Z 8, 9 und 12 der Novelle BGBl. I Nr. 135/2009konnten nicht durchgeführt werden und lauten:
+(Anm.: Die Novellierungsanweisungen Z 8 und 9 der Novelle BGBl. I Nr. 135/2009konnten nicht durchgeführt werden und lauten:
 8. In Anlage A und C wird jeweils das Wort „Familienstand“ durch das Wort „Personenstand“ ersetzt.
 9. In Anlage A und C wird jeweils nach der Kategorie „verheiratet“ die Kategorie „in eingetragener Partnerschaft lebend“, nach der Kategorie „geschieden“ die Kategorie „aufgelöste eingetragene Partnerschaft“ sowie nach der Kategorie „verwitwet“ die Kategorie „hinterbliebener eingetragener Partner“ eingefügt.
-12. In Anlage C wird das Wort „Familienname“ durch die Wortfolge „Familien- oder Nachname“ ersetzt.
 Die Novellierungsanweisungen Z 34 und 35 der Novelle BGBl. I Nr. 16/2013 konnten nicht eingearbeitet werden und lauten:
 34. In Anlage C wird jeweils das Wort „Personenstand“ durch das Wort „Familienstand“ ersetzt.
 35. In Anlage C wird nach der Kategorie „geschieden“ die Kategorie „Ehe aufgehoben oder für nichtig erklärt“ eingefügt sowie die Kategorie „aufgelöste eingetragene Partnerschaft“ durch die Kategorie „eingetragene Partnerschaft aufgelöst oder für nichtig erklärt“ ersetzt.)
-/Dokumente/Bundesnormen/NOR40147360/hauptdokument.img1is.png
-/Dokumente/Bundesnormen/NOR40147360/hauptdokument.img2is.png
+/Dokumente/Bundesnormen/NOR40191144/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40191144/hauptdokument.img2is.png
 **Erläuterungen zur Wohnsitzerklärung**
 | ALLGEMEINES |
 Der Frage, ob Sie an einem Ort mit Wohnsitz oder Hauptwohnsitz gemeldet sind, kommt nicht nur aus melderechtlicher Sicht Bedeutung zu. Die entsprechende Meldung hat Auswirkungen auf viele Bereiche des täglichen Lebens. Sie ist nicht nur ausschlaggebend für die Ausübung Ihres Wahlrechts oder die Anmeldung eines Kraftfahrzeuges, sondern hat auch maßgebliche Auswirkungen, wenn es darum geht, Förderungen und Unterstützungen in Anspruch nehmen zu wollen. Es ist daher nicht nur für die Behörden und Ämter wichtig, wo Sie einen Wohnsitz oder Ihren Hauptwohnsitz haben, sondern auch für die Wahrnehmung Ihrer Anliegen.
@@ -464,9 +462,7 @@ Es ist nicht erforderlich, die ausgeübte Funktion anzuführen, sondern die Frag
 Für die Beurteilung des überwiegenden Antrittes des Arbeits- oder Schulweges ist der Zeitraum eines Kalenderjahres maßgeblich.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40113366","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"Anl. 4","id":"NOR40191145","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Anlage D**
-Die Novellierungsanweisung Z 7der Novelle BGBl. I Nr. 135/2009 kann nicht eingearbeitet werden und lautet:
-7. In Anlage A und D wird jeweils die Wendung „FAMILIENNAME (in Blockschrift)“ durch die Wendung „FAMILIENNAME oder NACHNAME (in Blockschrift)“ ersetzt.
-/Dokumente/Bundesnormen/NOR40113366/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40191145/hauptdokument.img1is.png
