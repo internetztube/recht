@@ -25,13 +25,14 @@ language_status: "official"
 (2) Soweit in der Anlage enthaltene Prüfmodule auf ein E-Geld-Institut nicht zutreffen, ist dieser Umstand im betroffenen Prüfmodul mit „nicht anwendbar“, „keine Geschäftsfälle“ oder einer gleichwertigen Kennzeichnung darzustellen und zu erläutern.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40175990","since":"2015-11-19","amended_by":"BGBl. II Nr. 345/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40192089","since":"2017-04-04","amended_by":"BGBl. II Nr. 94/2017"} -->
 
 § 3. (1) Diese Verordnung ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2011 enden.
 (2) § 2 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 345/2015 sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2015 enden.
+(3) Die Anlage in der Fassung der Verordnung BGBl. II Nr. 94/2017 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2017 enden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40175991","since":"2015-11-19","amended_by":"BGBl. II Nr. 345/2015"} -->
+<!-- {"label":"Anl. 1","id":"NOR40192090","since":"2017-04-04","amended_by":"BGBl. II Nr. 94/2017"} -->
 
 **Anlage gemäß § 14 Abs. 3 E-Geldgesetz 2010 zum Prüfungsbericht (AzP)**
 Als Abschlussprüfer der (des) ………………………………………………………………………. (Firma des E-Geld-Instituts) ……………………………………………………………………….. übermittle(n) ich (wir) über das Geschäftsjahr des E-Geld-Instituts vom xx. xx. xxxx bis zum xx. xx. xxxx sowie über dessen Jahresabschluss die nachstehende Anlage zum Prüfungsbericht.
@@ -43,7 +44,7 @@ Name, Telefonnummer und E-Mail-Adresse des Sachbearbeiters:
 Prüfungsdauer (in Personentagen):
 Zusammenfassende Kurzdarstellung der Gesamtsituation des E-Geld-Instituts (insbesondere zu Geschäfts-entwicklung, Risikolage, Ertrags- und Vermögenslage):
 | Allgemeine Ausführungen (Zutreffendes ankreuzen) | ja | nein |
-| 1 | Ist das E-Geld-Institut einer Finanzholdinggesellschaft gemäß Art. 4 Nr. 20 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, zuletzt geändert durch die Delegierte Verordnung (EU) 2015/62, ABl. Nr. L 11 vom 17.01.2015 S. 37, oder einer gemischten Finanzholdinggesellschaft gemäß Art. 4 Nr. 21 der Verordnung (EU) Nr. 575/2013 nachgeordnet? | /Dokumente/Bundesnormen/NOR40175991/image001.png | /Dokumente/Bundesnormen/NOR40175991/image001.png |
+| 1 | Ist das E-Geld-Institut einer Finanzholdinggesellschaft gemäß Art. 4 Nr. 20 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, zuletzt geändert durch die Verordnung (EU) 2016/1014, ABl. Nr. L 171 vom 29.06.2016 S. 153, oder einer gemischten Finanzholdinggesellschaft gemäß Art. 4 Nr. 21 der Verordnung (EU) Nr. 575/2013 nachgeordnet? | /Dokumente/Bundesnormen/NOR40192090/image001.png | /Dokumente/Bundesnormen/NOR40192090/image001.png |
 **Teil II**
 **(Bei Feststellungen ist jedenfalls eine Gesetzesreferenz anzugeben)**
 | 1. Konsolidierung |
@@ -77,7 +78,7 @@ Zusammenfassende Kurzdarstellung der Gesamtsituation des E-Geld-Instituts (insbe
 | 4.1. |
 | 5. Sorgfaltspflichten zur Bekämpfung von Geldwäscherei und Terrorismusfinanzierung |
 | Prüfungshandlungen des Abschlussprüfers: |
-| Prüfungsergebnis des Abschlussprüfers in Zusammenhang mit den Sorgfaltspflichten zur Bekämpfung von Geldwäscherei und Terrorismusfinanzierung gemäß § 4 Abs. 1 E-Geldgesetz 2010 in Verbindung mit § 6 Abs. 1 Z 6 ZaDiG und den §§ 40, 40a, 40b, 40c, 40d und 41 BWG sowie der Verordnung (EG) Nr. 1781/2006: |
+| Prüfungsergebnis des Abschlussprüfers in Zusammenhang mit den Sorgfaltspflichten zur Bekämpfung von Geldwäscherei und Terrorismusfinanzierung gemäß § 4 Abs. 1 E-Geldgesetz 2010 in Verbindung mit § 6 Abs. 1 Z 6 ZaDiG und den §§ 4 bis 17, 19 Abs. 2, 20 bis 24, 29 und 40 Abs. 1 des Finanzmarkt-Geldwäschegesetzes (FM-GwG), BGBl. I Nr. 118/2016, sowie der Verordnung (EU) 2015/847 über die Übermittlung von Angaben bei Geldtransfers und zur Aufhebung der Verordnung (EU) Nr. 1781/2006, ABl. Nr. L 141 vom 05.06.2015 S. 1: |
 | Feststellungen: | Gesetzesreferenz |
 | 5.1. |
 | Anzahl der Verdachtsmeldungen: |
