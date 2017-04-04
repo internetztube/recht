@@ -22,14 +22,14 @@ language_status: "official"
 (4) Wird eine Pensionskassenzusage von mehreren Pensionskassen gemeinsam verwaltet, hat jede daran beteilige Pensionskasse insoweit eine Verwaltungskostenrückstellung zu bilden als sie auch die Pensionsleistung abwickelt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40158624","since":"2013-11-29"} -->
+<!-- {"label":"§ 2","id":"NOR40192039","since":"2017-04-04","amended_by":"BGBl. II Nr. 92/2017"} -->
 
 **Berechnung der Verwaltungskostenrückstellung**
 § 2. (1) Die Verwaltungskostenrückstellung ist nach einem international anerkannten versicherungsmathematischen Verfahren zu berechnen, wobei die zukünftig zu erwartenden Steigerungen der Verwaltungskosten zu berücksichtigen sind.
-(2) Alternativ zu Abs. 1 ist auch die Berechnung der Verwaltungskostenrückstellung nach dem Teilwertverfahren zulässig. Der Nettorechnungszins darf jeweils höchstens 3,0% betragen.
+(2) Alternativ zu Abs. 1 ist auch die Berechnung der Verwaltungskostenrückstellung nach dem Teilwertverfahren zulässig. Der Nettorechnungszins darf jeweils höchstens 2,0% betragen.
 (3) Der Mindeststandard hinsichtlich der verwendeten biometrischen Rechnungsgrundlagen wird mit Generationentafeln in der Ausprägung für Angestellte festgelegt.
 (4) Bei Eintritt einer wesentlichen Änderung der für die Wahl der Rechnungsgrundlagen (§ 20 Abs. 2 Z 3 PKG) maßgeblichen Verhältnisse sind die Pensionskassen verpflichtet, die Rechnungsgrundlagen umgehend anzupassen.
-(5) Unter- oder Überdeckungen, die auf Grund unzutreffender Annahmen in den Rechnungsgrundlagen (§ 20 Abs. 2 Z 3 PKG) entstanden sind, sind binnen längstens zehn Jahren auszugleichen; der Ausgleich hat für die am Ende des jeweiligen Geschäftsjahres noch bestehenden Verpflichtungen jährlich mit mindestens je einem Zehntel des ursprünglichen Betrages zu erfolgen.
+(5) Unter- oder Überdeckungen, die auf Grund unzutreffender Annahmen in den Rechnungsgrundlagen (§ 20 Abs. 2 Z 3 PKG) entstanden sind, sind binnen längstens zehn Jahren, beginnend mit dem Geschäftsjahr, in dem die Annahmen erstmals zu berichtigen waren, auszugleichen; der Ausgleich hat für die am Ende des jeweiligen Geschäftsjahres noch bestehenden Verpflichtungen jährlich mit mindestens je einem Zehntel des ursprünglichen Betrages zu erfolgen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40158625","since":"2013-11-29"} -->
@@ -48,7 +48,8 @@ language_status: "official"
 § 4. Entsteht zum ersten Bilanzstichtag nach Inkrafttreten dieser Verordnung aufgrund der Anwendung der Berechnungsmethoden dieser Verordnung auf die Verwaltungskostenrückstellung eine Unter- oder Überdeckung gegenüber der bisher gebildeten Verwaltungskostenrückstellung, so ist diese Unter- oder Überdeckung binnen längstens zehn Jahren auszugleichen; der Ausgleich hat für die am Ende des jeweiligen Geschäftsjahres noch bestehenden Verpflichtungen jährlich mit mindestens je einem Zehntel des ursprünglichen Betrages zu erfolgen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40158627","since":"2013-11-29"} -->
+<!-- {"label":"§ 5","id":"NOR40192040","since":"2017-04-04","amended_by":"BGBl. II Nr. 92/2017"} -->
 
 **In- und Außerkrafttreten**
-§ 5. Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft und ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2012 beginnen; zugleich tritt die Verordnung des Bundesministers für Finanzen zur Durchführung des Pensionskassengesetzes (Verwaltungskostenrückstellungsverordnung), BGBl. II Nr. 16/2001, außer Kraft.
+§ 5. (1) Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft und ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2012 beginnen; zugleich tritt die Verordnung des Bundesministers für Finanzen zur Durchführung des Pensionskassengesetzes (Verwaltungskostenrückstellungsverordnung), BGBl. II Nr. 16/2001, außer Kraft.
+(2) § 2 Abs. 2 zweiter Satz und Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 92/2017 tritt mit dem der Kundmachung folgenden Tag in Kraft und ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Juni 2017 enden.
