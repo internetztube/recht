@@ -358,6 +358,27 @@ Für alle Nicht-Wohngebäude der Gebäudekategorien 1 bis 12 gemäß der OIB-Ric
 (7) Neubauten von konditionierten Gebäuden sind ab dem 1. Jänner 2021 (Datum der Bewilligung) als Niedrigstenergiegebäude auszuführen. Davon ausgenommen sind die von der Energieausweispflicht ausgenommenen Neubauten gemäß § 17 Abs. 2 und § 18 Abs. 2 des Burgenländischen Baugesetzes 1997, LGBl. Nr. 10/1998, in der Fassung des Gesetzes LGBl. Nr. 79/2013, und solche, bei denen die Kosten-Nutzen-Analyse über die wirtschaftliche Lebensdauer des Gebäudes negativ ausfällt.
 (8) Neubauten von konditionierten Gebäuden, die von Behörden als Eigentümer benutzt werden, sind ab dem 1. Jänner 2019 (Datum der Bewilligung) als Niedrigstenergiegebäude auszuführen. Davon ausgenommen sind die von der Energieausweispflicht ausgenommenen Neubauten gemäß § 17 Abs. 2 und § 18 Abs. 2 des Burgenländischen Baugesetzes 1997, LGBl. Nr. 10/1998, in der Fassung des Gesetzes LGBl. Nr. 79/2013, und solche, bei denen die Kosten-Nutzen-Analyse über die wirtschaftliche Lebensdauer des Gebäudes negativ ausfällt.
 
+## § 34a
+<!-- {"label":"§ 34a","id":"LBG40018834","since":"2017-04-07","amended_by":"LGBl. Nr. 17/2017"} -->
+
+**§ 34a**
+**Energieausweisdatenbank**
+(1) Die Landesregierung hat eine Datenbank einzurichten und zu führen, die alle Energieausweise für Gebäude und Nutzungseinheiten in Burgenland umfasst (Energieausweisdatenbank) und eine geeignete Online-Applikation für die unentgeltliche Registrierung, Dateneinbringung und -abfrage zur Verfügung zu stellen.
+(2) Jeder Aussteller von Energieausweisen ist verpflichtet, bestimmte Indikatoren (Abs. 7) sowie eine elektronische Fassung des Energieausweises in Dateiformat einschließlich der Berechnung in der Energieausweisdatenbank einzugeben und zu registrieren, wobei die technische Nachvollziehbarkeit der Berechnung gegeben sein muss.
+(3) Die Bestimmungen des Bundesgesetzes über das Gebäude- und Wohnungsregister (GWR-Gesetz), BGBl. I Nr. 9/2004, in der Fassung des Gesetzes BGBl. I Nr. 1/2013, sind zu berücksichtigen.
+(4) Der Aussteller von Energieausweisen und der Eigentümer des betreffenden Gebäudes oder der betreffenden Nutzungseinheit haben das Recht auf Online-Zugriff auf alle Daten des Energieausweises dieses Gebäudes bzw. dieser Nutzungseinheit.
+(5) Die Landesregierung hat unter Berücksichtigung der Vorgaben nach Anhang II der Richtlinie 2010/31/EU stichprobenartig die Energieausweise, die in der Energieausweisdatenbank registriert wurden, zu überprüfen. Die Aussteller von Energieausweisen und die Eigentümer der Gebäude oder Nutzungseinheiten, auf die sich der Energieausweis bezieht, haben den von der Landesregierung beauftragten Organen sowie den zugezogenen Sachverständigen auf Verlangen die zur Überprüfung der Energieausweise und den zugrunde liegenden Berichten erforderlichen Auskünfte zu erteilen.
+(6) Die Landesregierung kann mit der Überprüfung nach Abs. 5 geeignete und befugte Dritte als Dienstleister heranziehen.
+(7) Die in der Anlage 9 angeführten Indikatoren sind in der Energieausweisdatenbank zu registrieren.
+
+## § 34b
+<!-- {"label":"§ 34b","id":"LBG40018835","since":"2017-04-07","amended_by":"LGBl. Nr. 17/2017"} -->
+
+**§ 34b**
+**Verwendung der Daten**
+(1) Die Landesregierung ist ermächtigt, Daten von Energieausweisen automationsunterstützt zu verwenden.
+(2) Insbesondere darf die Landesregierung personenbezogene Daten des Energieausweises betreffend den Namen, die Anschrift und die Befugnis des Ausstellers zum Zweck der stichprobenartigen Kontrolle automationsunterstützt verwenden. Die nicht personenbezogenen Daten des Energieausweises dürfen automationsunterstützt verwendet werden, soweit dies zur Verfolgung statistischer, energiepolitischer oder förderungspolitischer Zwecke erforderlich ist.
+
 ## § 35
 <!-- {"label":"§ 35","id":"LBG40014199","since":"2013-02-08","amended_by":"LGBl. Nr. 12/2013"} -->
 
@@ -441,6 +462,13 @@ Für öffentliche Gebäude sowie Gaststätten udgl. ist eine dem Verwendungszwec
 ab zehn PKW-Abstellplätzen ist für je 50 angefangene PKW-Abstellplätze (unter Einrechnung der Garagen) mindestens ein PKW-Abstellplatz für Personen mit Behinderungen vorzusehen;
 - 2. bei Wohnhausanlagen ab neun Wohnungen sind entsprechende Freiflächen für Erholungs- und Spielzwecke vorzusehen.
 
+## § 40a
+<!-- {"label":"§ 40a","id":"LBG40018836","since":"2017-04-07","amended_by":"LGBl. Nr. 17/2017"} -->
+
+**§ 40a**
+**Ladestationen für Elektrofahrzeuge**
+Bei der Errichtung von PKW-Abstellplätzen mit jeweils mehr als 50 Stellplätzen sind, soweit dort nicht ohnehin entsprechende Elektroinstallationen errichtet werden, zumindest je 50 Stellplätze Vorkehrungen für eine nachträgliche Installation von Ladestationen für Elektrofahrzeuge (zB Leerverrohrungen) vorzusehen.
+
 ## § 41
 <!-- {"label":"§ 41","id":"LBG40008723","since":"2008-07-01"} -->
 
@@ -451,7 +479,7 @@ ab zehn PKW-Abstellplätzen ist für je 50 angefangene PKW-Abstellplätze (unter
 (3) Im Interesse der Sicherheit, des Anrainerinnen- oder Anrainerschutzes oder der Straßenansicht sind Ausnahmen von den Bestimmungen der Abs. 1 und 2 zulässig.
 
 ## § 42
-<!-- {"label":"§ 42","id":"LBG40018247","since":"2016-10-25","amended_by":"LGBl. Nr. 72/2016"} -->
+<!-- {"label":"§ 42","id":"LBG40018837","since":"2017-04-07","amended_by":"LGBl. Nr. 17/2017"} -->
 
 **9. Abschnitt**
 **Schlussbestimmungen**
@@ -461,7 +489,8 @@ ab zehn PKW-Abstellplätzen ist für je 50 angefangene PKW-Abstellplätze (unter
 - 1. Richtlinie 2002/91/EG über die Gesamtenergieeffizienz von Gebäuden, ABl. Nr. L 001 vom 16.12.2002 S. 65;
 - 2. Richtlinie 2010/31/EU über die Gesamtenergieeffizienz von Gebäuden, ABl. Nr. L 153 vom 18.06.2010 S. 13;
 - 3. Richtlinie 2014/61/EU über Maßnahmen zur Reduzierung der Kosten des Ausbaus von Hochgeschwindigkeitsnetzen für die elektronische Kommunikation, ABl. Nr. L 155 vom 23.05.2014 S. 1;
-- 4. Richtlinie 2014/33/EU zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Aufzüge und Sicherheitsbauteile für Aufzüge, ABl. Nr. L 96 vom 29.03.2014 S. 251.
+- 4. Richtlinie 2014/33/EU zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Aufzüge und Sicherheitsbauteile für Aufzüge, ABl. Nr. L 96 vom 29.03.2014 S. 251;
+- 5. Richtlinie 2014/94/EU über den Aufbau der Infrastruktur für alternative Kraftstoffe, ABl. Nr. L 307 vom 28.10.2014 S. 1.
 (2) Soweit in dieser Verordnung auf Richtlinien der Europäischen Union verwiesen wird, sind diese, wenn nicht eine bestimmte Fassung angeführt ist, in der in Abs. 1 angeführten Fassung anzuwenden.
 (3) Diese Rechtsvorschrift wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S. 18, und 2006/96/EG, ABl. Nr. L 363 vom 20.12.2006 S. 81, notifiziert:
 - 1. LGBl. Nr. 63/2008 (Notifikationsnummer 2008/088/A);
@@ -469,7 +498,7 @@ ab zehn PKW-Abstellplätzen ist für je 50 angefangene PKW-Abstellplätze (unter
 (4) Diese Rechtsvorschrift wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission notifiziert (Notifikationsnummer 2016/300/A).
 
 ## § 43
-<!-- {"label":"§ 43","id":"LBG40018248","since":"2016-10-25","amended_by":"LGBl. Nr. 72/2016"} -->
+<!-- {"label":"§ 43","id":"LBG40018838","since":"2017-04-07","amended_by":"LGBl. Nr. 17/2017"} -->
 
 **§ 43**
 **Inkrafttreten und Übergangsbestimmungen**
@@ -477,3 +506,4 @@ ab zehn PKW-Abstellplätzen ist für je 50 angefangene PKW-Abstellplätze (unter
 (2) Gleichzeitig tritt die Verordnung der Burgenländischen Landesregierung vom 2. Feber 1998, mit der Vorschriften über die Zulässigkeit von Bauvorhaben erlassen werden (Bauverordnung BauVO), LGBl. Nr. 11/1998, zuletzt geändert durch die Verordnung LGBl. Nr. 68/2003, außer Kraft.
 (3) Für die am 1. Juli 2008 anhängigen Verfahren sind die Bestimmungen der Bauverordnung BauVO, LGBl. Nr. 11/1998, zuletzt geändert durch die Verordnung LGBl. Nr. 68/2003, weiterhin anzuwenden.
 (4) § 24 Abs. 3, § 34 Abs. 5, 7 und 8, § 36 Abs. 1, §§ 37a, 40 Abs. 2, § 42 Abs. 1 und 4 sowie die Überschrift zu § 43 in der Fassung der Verordnung LGBl. Nr. 72/2016 treten mit dem auf die Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 36 Abs. 2 und 3 und § 39.
+(5) §§ 34a, 34b, 40a und 42 Abs. 1 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
