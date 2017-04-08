@@ -583,7 +583,7 @@ Zur Wahrnehmung, Förderung und Vertretung der Interessen der Fischerei ist die 
 (4) Die Zusammensetzung des Landesfischereibeirates wird durch Verordnung der Landesregierung bestimmt.
 
 ## § 68
-<!-- {"label":"§ 68","id":"LBG40015837","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 68","id":"LBG40018854","since":"2017-04-08","amended_by":"LGBl. Nr. 19/2017"} -->
 
 **VI. Behörden und Verfahren.**
 **§ 68.**
@@ -591,6 +591,7 @@ Zur Wahrnehmung, Förderung und Vertretung der Interessen der Fischerei ist die 
 (2) Die Bürgermeister, die Organe der öffentlichen Sicherheit, der Revierausschuß § 27) und die Fischereischutzorgane sind verpflichtet, die Beobachtung der Bestimmungen dieses Gesetzes zu überwachen und wahrgenommene Mißstände und Übertretungen zur Kenntnis der Bezirksverwaltungsbehörde zu bringen.
 (3) Die gleiche Verpflichtung obliegt insbesondere auch den Organen der Marktpolizei hinsichtlich der Einhaltung der Vorschriften des § 53.
 (4) Die Verwaltungsbehörden haben, wenn es sich um fachliche Fragen handelt, nach Anhörung der bgld. Landwirtschaftskammer vorzugehen.
+(5) Soweit der Geltungsbereich dieses Gesetzes betroffen ist, ist die zuständige Behörde für Maßnahmen nach der Verordnung (EU) Nr. 1143/2014 über die Prävention und das Management der Einbringung und Ausbreitung invasiver gebietsfremder Arten, ABl. Nr. L 317 vom 04.11.2014 S. 35, die Landesregierung. Die Landesregierung kann mit Verordnung einzelne Aufgaben an die Bezirksverwaltungsbehörde delegieren, wenn dies im Interesse der Zweckmäßigkeit, Einfachheit und Sparsamkeit gelegen ist.
 
 ## § 69
 <!-- {"label":"§ 69","id":"LBG12000321","since":"1935-07-01"} -->
@@ -619,7 +620,7 @@ Wenn die Freistadt Eisenstadt oder Freistadt Rust in Fischereiangelegenheiten al
 Die Landesregierung setzt durch Verordnung fest, für welche nach diesem Gesetze erfolgenden Amtshandlungen besondere Verwaltungsabgaben auf Grund des Gesetzes vom 3. Juli 1929, LGBl. Nr. 60, einzuheben sind und welche Tarifsätze hiebei zur Anwendung kommen.
 
 ## § 73
-<!-- {"label":"§ 73","id":"LBG40002051","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
+<!-- {"label":"§ 73","id":"LBG40018855","since":"2017-04-08","amended_by":"LGBl. Nr. 19/2017"} -->
 
 **VII. Übertretungen und Strafen**
 **§ 73.**
@@ -627,6 +628,7 @@ Die Landesregierung setzt durch Verordnung fest, für welche nach diesem Gesetze
 (2) Bei Übertretungen, die von Fischereiberechtigten selbst beim Fischfange oder von Händlern und Wirten durch unstatthafte Feilhaltung, Verabreichung oder Versendung von Fischen begangen werden, kann zugleich auf den Verfall der wider die Vorschriften gefangenen, feilgehaltenen, verabreichten oder versendeten Fische erkannt werden.
 (3) Bei Übertretungen, die mit Anwendung verbotener Fischereigeräte oder Vertilgungsmittel begangen wurden, kann auf deren Verfall erkannt werden, ohne Unterschied, ob sie dem Übertreter gehören oder nicht.
 (4) Bei Übertretungen der Vorschriften des § 63 dieses Gesetzes kann auf den Verfall der gefangenen Fische und der Fischereigeräte erkannt werden.
+(5) Wer im Rahmen des Geltungsbereiches dieses Gesetzes den Bestimmungen der Verordnung (EU) Nr. 1143/2014 über die Prävention und das Management der Einbringung und Ausbreitung invasiver gebietsfremder Arten, ABl. Nr. L 317 vom 04.11.2014 S. 35, oder aufgrund dieser Verordnung erlassenen Maßnahmen zuwiderhandelt, ist gemäß Abs. 1 zu bestrafen.
 
 ## § 74
 <!-- {"label":"§ 74","id":"LBG12000326","since":"1935-07-01"} -->
@@ -636,7 +638,7 @@ Die Landesregierung setzt durch Verordnung fest, für welche nach diesem Gesetze
 (2) Andernfalls sind diese Ansprüche auf den Zivilrechtsweg zu verweisen.
 
 ## § 75
-<!-- {"label":"§ 75","id":"LBG40015835","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 75","id":"LBG40018856","since":"2017-04-08","amended_by":"LGBl. Nr. 19/2017"} -->
 
 **VIII. Wirksamkeitsbeginn und Übergangsbestimmungen**
 **§ 75.**
@@ -644,6 +646,7 @@ Die Landesregierung setzt durch Verordnung fest, für welche nach diesem Gesetze
 (2) Der Gesetzartikel XIX vom Jahre 1888 über die Fischerei und die zu diesem Gesetze erlassenen Durchführungsvorschriften treten am 1. Juli 1935 außer Wirksamkeit.
 (3) Die Vorschriften des Gesetzes vom 28. Jänner 1926, LGBl. Nr. 16, betreffend die Jagd- und Fischereiarten im Burgenlande, in der Fassung der Gesetze vom 14. Dezember 1933, LGBl. Nr. 21, aus 1934, und vom 25. April 1934, LGBl. Nr. 71, bleiben unberührt.
 (4) § 4 Abs. 2, § 13 Abs. 1, § 17 Abs. 8, § 43 Abs. 4 und § 68 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 71.
+(5) § 68 Abs. 5 und § 73 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 19/2017 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"LBG12000249","since":"1935-07-01"} -->
