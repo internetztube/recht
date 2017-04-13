@@ -713,7 +713,7 @@ Für die Regelung der Gleichbehandlung im Arbeitsleben in der Land- und Forstwir
 § 62a. Der Bundeskanzler/die Bundeskanzlerin führt mindestens ein Mal pro Jahr einen Dialog mit Nichtregierungsorganisationen, deren Zielsetzung es ist, Diskriminierungen im Sinne dieses Gesetzes zu bekämpfen und die Einhaltung des Gleichbehandlungsgrundsatzes zu fördern.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40168773","since":"2015-02-21","amended_by":"BGBl. I Nr. 34/2015"} -->
+<!-- {"label":"§ 63","id":"NOR40192227","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Inkrafttreten**
 § 63. (1) Dieses Bundesgesetz tritt mit 1. Juli 2004 in Kraft.
@@ -725,6 +725,7 @@ Für die Regelung der Gleichbehandlung im Arbeitsleben in der Land- und Forstwir
 (7) § 10 Abs. 4, § 24 Abs. 4 und § 37 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 treten mit 1. Jänner 2014 in Kraft.
 (8) Das Inhaltsverzeichnis, § 1 Abs. 1 Z 2 und 4, § 3, § 4, § 9 Abs. 2, § 10, § 12 Abs. 14, § 15 Abs. 1 und 2, § 16 Abs. 1 Z 2 und 4, § 18 Z 1 und 3, § 23 Abs. 2, § 24 Abs. 1 bis 4, § 26 Abs. 14, § 31 Abs. 1, § 37, § 38 Abs. 4, 6 und 7, § 43 Abs. 1, § 49 Abs. 4 letzter Satz, § 51 Abs. 11, § 62, § 62a sowie § 64 Abs. 1 Z 1 und 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2013 treten mit 1. August 2013 in Kraft. Die Ausführungsgesetze zu § 43 Abs. 1, § 49 Abs. 4 letzter Satz und § 51 Abs. 11 sind binnen sechs Monaten ab dem der Kundmachung folgenden Tag zu erlassen.
 (9) § 30 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
+(10) Das Inhaltsverzeichnis in der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 40/2017, tritt mit 1. Juli 2017 in Kraft. § 60 samt Überschrift tritt mit Ablauf des 30. Juni 2017 außer Kraft.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40151391","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
