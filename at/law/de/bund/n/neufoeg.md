@@ -78,7 +78,7 @@ language_status: "official"
 - 3. Der Eintritt der Wirkungen der Z 2 sowie des § 1 Z 1, 3 und 5 entfällt nachträglich (rückwirkend), wenn die Betriebsinhabervoraussetzung im Sinne des § 5a Abs. 1 Z 2 nicht erfüllt wird oder der Betriebsinhaber innerhalb von fünf Jahren nach der Übergabe den übernommenen Betrieb oder wesentliche Grundlagen davon entgeltlich oder unentgeltlich überträgt, betriebsfremden Zwecken zuführt oder wenn der Betrieb aufgegeben wird. Der Betriebsinhaber ist verpflichtet, diesen Umstand allen vom Wegfall der Wirkungen betroffenen Behörden unverzüglich mitzuteilen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40143667","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 6","id":"NOR40192173","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Zeitlicher Anwendungsbereich**
 § 6. (1) Dieses Bundesgesetz ist anzuwenden auf
@@ -88,7 +88,8 @@ language_status: "official"
 (3) § 4 Abs. 5 und § 7 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2004 treten mit 1. Jänner 2005 in Kraft.
 (4) § 5a Abs. 2 in der Fassung vor seiner Änderung durch das Bundesgesetz BGBl. I Nr. 180/2004 ist hinsichtlich der Gerichtsgebühren für die Eintragungen in das Grundbuch noch auf Betriebsübertragungen anzuwenden, bei denen die Grundbuchseintragung vor dem 1. November 2004 vorgenommen wird.
 (5) § 1 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2011 ist für Neugründungen anzuwenden, die nach dem 31. Dezember 2011 erfolgen.
-(5) § 4 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2012 tritt mit 1. Jänner 2013 in Kraft.
+(6) § 4 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2012 tritt mit 1. Jänner 2013 in Kraft.
+(7) § 4 Abs. 3 und 4 in der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 40/2017, tritt mit 31. Juli 2017 in Kraft.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40062136","since":"2005-01-01","amended_by":"BGBl. I Nr. 180/2004"} -->
