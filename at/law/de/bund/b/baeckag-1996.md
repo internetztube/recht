@@ -256,7 +256,7 @@ während der Nacht mindestens drei Stunden arbeiten.
 § 22a. Die Normen der kollektiven Rechtsgestaltung im Sinne des § 8a Abs. 4 sind längstens bis zum Ablauf des 31. Dezember 2002 zu erlassen oder anzupassen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40044459","since":"2003-08-27","amended_by":"BGBl. I Nr. 76/2003"} -->
+<!-- {"label":"§ 23","id":"NOR40192220","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Vollziehung und Inkrafttreten**
 § 23. (1) Mit der Vollziehung dieses Bundesgesetzes ist der/die Bundesminister/in für Arbeit und Soziales betraut.
@@ -264,3 +264,4 @@ während der Nacht mindestens drei Stunden arbeiten.
 (3) § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 (4) Die §§ 8a, 8b, 8c, 8d, 18, 20 und 22a in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2002 treten mit 1. August 2002 in Kraft.
 (5) § 1 Abs. 2 und 3 sowie die §§ 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2003 treten mit 1. Juli 2003 in Kraft.
+(6) § 18 in der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 40/2017, tritt mit 1. Juli 2017 in Kraft.
