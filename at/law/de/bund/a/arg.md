@@ -508,7 +508,7 @@ zu bestrafen.
 - 9. Richtlinie 2014/112/EU zur Durchführung der von der Europäischen Binnenschifffahrts Union (EBU), der Europäischen Schifferorganisation (ESO) und der Europäischen Transportarbeiter-Föderation (ETF) geschlossenen Europäischen Vereinbarung über die Regelung bestimmter Aspekte der Arbeitszeitgestaltung in der Binnenschifffahrt, ABl. Nr. L 367 vom 23.12.2014 S. 86.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40188882","since":"2016-12-31","amended_by":"BGBl. I Nr. 114/2016"} -->
+<!-- {"label":"§ 33","id":"NOR40192205","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Inkrafttreten**
 § 33. (1) Dieses Bundesgesetz tritt mit 1. Juli 1984 in Kraft.
@@ -535,6 +535,7 @@ zu bestrafen.
 (1u) § 22c Z 1 und 2 und § 34 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2014 treten am Tag des Inkrafttretens der Durchführungsrechtsakte der Kommission der Europäischen Union gemäß Art. 4 Abs. 8, 6 Abs. 5, 11 Abs. 1, 12 Abs. 7, 14, 21 Abs. 3, 22 Abs. 5, 31 Abs. 5 sowie 39 Abs. 3 der Verordnung (EU) Nr. 165/2014 in Kraft, frühestens jedoch mit 2. März 2016. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat den Zeitpunkt des Inkrafttretens der genannten Durchführungsrechtsakte im Bundesgesetzblatt I kundzumachen.
 (1v) § 19 Abs. 3a und 4 sowie § 27 Abs. 2a in der Fassung BGBl. I Nr. 152/2015 treten mit 18. Februar 2016 in Kraft.
 (1w) § 19 Abs. 6 und § 32b Z 8 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2016 treten mit 1. Jänner 2017 in Kraft.
+(1x) § 22d in der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 40/2017, tritt mit 1. Juli 2017 in Kraft. § 23 samt Überschrift tritt mit Ablauf des 30. Juni 2017 außer Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Tag in Kraft gesetzt werden.
 
 ## § 34

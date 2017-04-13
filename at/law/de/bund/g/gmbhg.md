@@ -1091,7 +1091,7 @@ Anm. 1: Gemäß § 105 Abs. 2 Bankwesengesetz, BGBl. Nr. 532/1993, treten bei Ve
 § 125. Die Geschäftsführer oder die Liquidatoren, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen unternehmensrechtlichen Vorschriften, zur Befolgung der §§ 30d, 30j Abs. 2 und 3, 91 Abs. 1 erster Satz und 93 Abs. 3 dieses Bundesgesetzes vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 24 Abs. 2 bis 5 FBG ist anzuwenden.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40189225","since":"2017-01-18","amended_by":"BGBl. I Nr. 20/2017"} -->
+<!-- {"label":"§ 127","id":"NOR40192182","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **§ 127.**
 (1) Mit dem Vollzuge dieses Gesetzes, das drei Monate nach seiner Kundmachung in Wirksamkeit tritt, und mit der Erlassung der zu dessen Durchführung erforderlichen Vorschriften sind Mein Justizminister und Meine Minister des Innern, der Finanzen, des Handels, der Eisenbahnen und des Ackerbaues beauftragt.
@@ -1115,6 +1115,8 @@ Anm. 1: Gemäß § 105 Abs. 2 Bankwesengesetz, BGBl. Nr. 532/1993, treten bei Ve
 (19) § 25 in der Fassung des Bundesgesetzes BGB. I Nr. 112/2015 (Anm.: richtig: BGBl. I Nr. 112/2015) tritt mit 1. Jänner 2016 in Kraft; § 122 tritt mit Ablauf des 31. Dezember 2015 außer Kraft.
 (20) § 29 Abs. 1 und § 30g Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 treten mit 17. Juni 2016 in Kraft; der zusätzliche Bericht (Z 2 erster Satz) ist erstmals über die Prüfung von Geschäftsjahren zu erstellen, die nach dem 16. Juni 2016 beginnen.
 (21) § 30k in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2017 tritt mit 6. Dezember 2016 in Kraft und ist erstmalig auf Unterlagen für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2016 beginnen.
+(22) § 9a sowie § 10 Abs. 2 und 3 in der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 40/2017, treten mit 1. Jänner 2018 in Kraft und sind auf Gesellschaften anzuwenden, die nach dem 31. Dezember 2017 zur Eintragung in das Firmenbuch angemeldet werden. Die Verordnungen nach § 9a Abs. 4, 5 und 7 dürfen bereits vor dem 1. Jänner 2018 erlassen, jedoch frühestens mit diesem Tag in Kraft gesetzt werden.
+(23) § 9a tritt mit Ablauf des 31. Dezember 2020 außer Kraft.
 
 ## Art. 3 § 2
 <!-- {"label":"Art. 3 § 2","id":"NOR12160160","since":"1984-01-01"} -->

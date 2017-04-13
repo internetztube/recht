@@ -28,13 +28,13 @@ befinden.
 (4) Soweit im übrigen dieses Bundesgesetz keine Regelungen enthält, gelten für die gewerbsmäßige Beförderung von Gütern in Rohrleitungen die Bestimmungen der Gewerbeordnung 1973.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40013099","since":"2000-12-02","amended_by":"BGBl. I Nr. 121/2000"} -->
+<!-- {"label":"§ 2","id":"NOR40192322","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Unter Rohrleitungsanlagen im Sinne dieses Bundesgesetzes sind alle jene Einrichtungen zu verstehen, welche das zu befördernde Gut allseits umschließen und als Transportweg für dieses Gut dienen; ferner alle mit dem Betrieb der Rohrleitung örtlich verbundenen Baulichkeiten und technischen Einrichtungen, welche ausschließlich für die Beförderung von Gütern in Rohrleitungen dienen. Insbesondere sind darunter auch örtlich gebundene Baulichkeiten und technische Einrichtungen zu verstehen, welche das zu befördernde Gut von der Abgabestelle aufnehmen, für die Beförderung in Rohrleitungen verteilen, zeitweise lagern oder nach der Beförderung von der Rohrleitung für eine weitere Beförderung, Verwendung oder Verarbeitung abgeben oder Wartungszwecken dienen.
 (2) Unter Änderung einer Rohrleitung oder einer Anlage ist jene Maßnahme zu verstehen, durch welche, über bloße für den ordnungsgemäßen Betrieb notwendige Erhaltung hinausgehend, mit der Rohrleitung oder einer Anlage in Verbindung stehende Baulichkeiten oder technische Einrichtungen den technischen Erkenntnissen oder neuen wirtschaftlichen Zielsetzungen des die Rohrleitung betreibenden Unternehmens angepaßt werden sollen.
 (3) Unter Erweiterung einer Rohrleitung oder einer Anlage ist jene Maßnahme zu verstehen, welche darauf abzielt, durch Änderung der Rohrleitung oder der mit der Rohrleitung oder einer Anlage in Verbindung stehenden Baulichkeiten oder technischen Einrichtungen eine Erhöhung der Durchsatzkapazität oder Durchsatzgeschwindigkeit zu erzielen.
-(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 121/2000)
+(4) Ein Kohlenstoffdioxidstrom ist ein Stofffluss, der sich aus den Verfahren der Abscheidung von Kohlenstoffdioxid ergibt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40025749","since":"2002-04-01","amended_by":"BGBl. I Nr. 151/2001"} -->
@@ -92,21 +92,19 @@ befinden.
 (3) Der Projektersteller hat für alle verursachten Vermögensnachteile Entschädigung zu leisten. Ansprüche können bis drei Monate nach dem Tag geltend gemacht werden, an dem der Projektersteller den Betroffenen die Beendigung der Vorarbeiten nachweislich bekannt gegeben hat.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40025751","since":"2002-04-01","amended_by":"BGBl. I Nr. 151/2001"} -->
+<!-- {"label":"§ 8","id":"NOR40192323","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Konzessionserteilungsverfahren**
 § 8. (1) Um die Erteilung der Konzession ist bei der Behörde anzusuchen. Dem Ansuchen sind eine allgemeine Darstellung des Vorhabens unter Angabe der beabsichtigten grundsätzlichen Trassenführung und allfälliger Anschlußstellen sowie der beabsichtigten Durchsatzkapazität, ferner ein Bau- und Betriebsprogramm sowie eine Wirtschaftlichkeitsberechnung anzuschließen. Im Ansuchen ist glaubhaft zu machen, daß der Konzessionswerber wirtschaftlich in der Lage ist, die Rohrleitungsanlage zu errichten, zu betreiben und zu erhalten.
 (2) Vor Erteilung der Konzession sind jedenfalls binnen einer von der Behörde festzusetzenden angemessenen Frist anzuhören:
-- 1. der Bundeskanzler,
-- 2. der Bundesminister für Land- und Forstwirtschaft,
-- 3. der Bundesminister für Landesverteidigung,
-- 4. der Bundesminister für Gesundheit und Umweltschutz,
-- 5. der Bundesminister für Handel, Gewerbe und Industrie,
-- 6. falls die Rohrleitungsanlage die Grenzen des Bundesgebietes überschreitet oder an eine Rohrleitung außerhalb des Bundesgebietes angeschlossen werden soll, der Bundesminister für Auswärtige Angelegenheiten,
-- 7. die nach der Lage der Rohrleitungsanlage in Betracht kommende Landeskammer der gewerblichen Wirtschaft, falls der Bundesminister für Verkehr Erteilungsbehörde ist, die Bundeskammer der gewerblichen Wirtschaft,
-- 8. die nach der Lage der Rohrleitungsanlage in Betracht kommende Kammer für Arbeiter und Angestellte, falls der Bundesminister für Verkehr Erteilungsbehörde ist, der Österreichische Arbeiterkammertag,
-- 9. die nach der Lage der Rohrleitungsanlage in Betracht kommende Landes-Landwirtschaftskammer, falls der Bundesminister für Verkehr Erteilungsbehörde ist, die Präsidentenkonferenz der Landwirtschaftskammern Österreichs,
-- 10. falls der Bundesminister für Verkehr Erteilungsbehörde ist, die Landesregierungen der Länder, auf deren Gebieten Rohrleitungen errichtet werden sollen.
+- 1. der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft;
+- 2. der Bundesminister für Landesverteidigung und Sport;
+- 3. der Bundesminister für Wissenschaft, Forschung und Wirtschaft;
+- 4. falls die Rohrleitungsanlage die Grenzen des Bundesgebietes überschreitet oder an eine Rohrleitung außerhalb des Bundesgebietes angeschlossen werden soll, der Bundesminister für Europa, Integration und Äußeres;
+- 5. die nach der Lage der Rohrleitungsanlage in Betracht kommende Landeskammer der Wirtschaftskammerorganisation, falls der Bundesminister für Verkehr, Innovation und Technologie Erteilungsbehörde ist, die Wirtschaftskammer Österreich;
+- 6. die nach der Lage der Rohrleitungsanlage in Betracht kommende Kammer für Arbeiter und Angestellte, falls der Bundesminister für Verkehr, Innovation und Technologie Erteilungsbehörde ist, die Bundesarbeitskammer;
+- 7. die nach der Lage der Rohrleitungsanlage in Betracht kommende Landes-Landwirtschaftskammer, falls der Bundesminister für Verkehr, Innovation und Technologie Erteilungsbehörde ist, die Präsidentenkonferenz der Landwirtschaftskammern Österreichs;
+- 8. falls der Bundesminister für Verkehr, Innovation und Technologie Erteilungsbehörde ist, die Landesregierungen der Länder, auf deren Gebieten Rohrleitungen errichtet werden sollen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12070990","since":"1976-01-01"} -->
@@ -200,7 +198,7 @@ Die Verordnung kann zum Gegenstand haben:
 (3) Um die Genehmigung zur Errichtung und Inbetriebnahme der Rohrleitungsanlage ist bei der Behörde anzusuchen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40025756","since":"2002-04-01","amended_by":"BGBl. I Nr. 151/2001"} -->
+<!-- {"label":"§ 18","id":"NOR40192324","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Technischer Bauentwurf**
 § 18. (1) Der Genehmigungswerber hat der Behörde gleichzeitig mit dem Ansuchen um Genehmigung zur Errichtung und Inbetriebnahme der Rohrleitungsanlage einen technischen Bauentwurf vorzulegen.
@@ -215,7 +213,7 @@ Die Verordnung kann zum Gegenstand haben:
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 151/2001)
 (4) Die Behörde kann bei genehmigungspflichtigen Erweiterungen und Änderungen der Rohrleitungsanlage, bei genehmigungspflichtiger Wiederaufnahme eines unterbrochenen Betriebes einer Rohrleitungsanlage (§ 32) und genehmigungspflichtiger Wiederaufnahme eines eingestellten Betriebes einer Rohrleitungsanlage (§ 33 Abs. 3) von der Beibringung einzelner im Abs. 2 angeführten Angaben und Unterlagen absehen, sofern diese für das Genehmigungsverfahren nicht erforderlich sind.
 (5) Der Genehmigungswerber haftet für die Beeinträchtigung von Sachen und Privatrechten solcher Parteien, die von der mündlichen Verhandlung nicht persönlich verständigt wurden, weil sie der Behörde entgegen der Vorschrift des Abs. 2 Z. 3 bis 7 nicht bekanntgegeben worden sind und ohne ihr Verschulden außerstande waren, ihre Einwendungen rechtzeitig geltend zu machen.
-(6) Der Bundesminister für Verkehr kann verordnen, in welchem Umfang und wie die im Abs. 2 angeführten Unterlagen beigebracht werden müssen.
+(6) Der Bundesminister für Verkehr, Innovation und Technologie kann verordnen, in welchem Umfang und wie die im Abs. 2 angeführten Unterlagen beigebracht werden müssen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40025757","since":"2002-04-01","amended_by":"BGBl. I Nr. 151/2001"} -->
@@ -273,11 +271,11 @@ Des weiteren können auch solche Auflagen vorgeschrieben werden, die gewährleis
 (2) Sofern es aus Gründen der Vermeidung von Gefährdungen der ober- und unterirdischen Gewässer, zur Vermeidung der Verschlechterung der physikalischen und biologischen Beschaffenheit der Grundstücke oder im Interesse der Landesverteidigung, insbesondere zur Verhinderung einer Versorgungsmöglichkeit aus der Rohrleitung erforderlich ist, hat die Behörde mit Bescheid zusätzliche Sperreinrichtungen vorzuschreiben.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12071007","since":"1976-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR40192325","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Bestellung eines Geschäftsführers**
 § 26. (1) Juristische Personen und Personengesellschaften des Handelsrechtes (offene Handelsgesellschaften und Kommanditgesellschaften) müssen zur Ausübung der mit § 1 genannten Tätigkeiten einen Geschäftsführer bestellen. Der Geschäftsführer muß den in § 5 Abs. 1 Z. 1 aufgestellten persönlichen Voraussetzungen entsprechen. § 5 Abs. 2 findet sinngemäß Anwendung.
-(2) Die Bestellung eines Geschäftsführers bedarf der Genehmigung durch die Behörde, um die der Konzessionsinhaber anzusuchen hat. Diese ist zu erteilen, wenn gegen die Zuverlässigkeit keine Bedenken bestehen.
+(2) Die Bestellung eines Geschäftsführers ist der Behörde anzuzeigen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40013102","since":"2000-12-02","amended_by":"BGBl. I Nr. 121/2000"} -->
@@ -297,33 +295,26 @@ Des weiteren können auch solche Auflagen vorgeschrieben werden, die gewährleis
 sind von der Inanspruchnahme durch die Enteignung ausgenommen, sofern hiedurch ihre zweckmäßige Verwendung wesentlich beeinträchtigt würde.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40048290","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
+<!-- {"label":"§ 28","id":"NOR40192326","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Durchführung von Enteignungen**
-§ 28. Auf das Enteignungsverfahren und die behördliche Ermittlung der Entschädigung sind die Bestimmungen des Eisenbahnenteignungsgesetzes 1954, BGBl. Nr. 71, sinngemäß mit nachstehenden Abweichungen anzuwenden:
-- 1. Über den Inhalt, den Gegenstand und den Umfang entscheidet der Landeshauptmann des Bundeslandes, in dem die Sache liegt, deren Enteignung durchgeführt werden soll.
-- 2. Die Höhe der Entschädigung ist auf Grund der Schätzung wenigstens eines beeidigten Sachverständigen im Enteignungsbescheid oder in einem gesonderten Bescheid zu bestimmen; im letzteren Fall ist ohne weitere Erhebung im Enteignungsbescheid ein vorläufiger Sicherstellungsbetrag festzulegen.
-- 3. Jede der beiden Parteien kann binnen drei Monaten ab Erlassung des die Entschädigung bestimmenden Bescheides (Z. 2) die Feststellung des Entschädigungsbetrages bei jenem Landesgericht begehren, in dessen Sprengel sich der Gegenstand der Enteignung befindet. Der Bescheid des Landeshauptmannes tritt hinsichtlich des Anspruches über die Entschädigung mit Anrufung des Gerichtes außer Kraft. Der Antrag an das Gericht auf Feststellung der Entschädigung kann nur mit Zustimmung des Antraggegners zurückgezogen werden.
-- 4. Ein erlassener Enteignungsbescheid ist erst vollstreckbar, sobald der im Enteignungsbescheid oder einem gesonderten Bescheid bestimmte Entschädigungsbetrag oder der im Enteignungsbescheid festgelegte vorläufige Sicherstellungsbetrag (Z. 2) gerichtlich hinterlegt oder an den Enteigneten ausbezahlt ist.
-- 5. Auf Antrag des Enteigneten kann an die Stelle einer Geldentschädigung eine Entschädigung in Form einer gleichartigen und gleichwertigen Naturalleistung treten, wenn diese dem Enteignungswerber unter Abwägung des Einzelfalles wirtschaftlich zugemutet werden kann. Hierüber entscheidet der Landeshauptmann in einem gesonderten Bescheid gemäß Z. 2.
-- 6. Die Einleitung eines Enteignungsverfahrens, das sich auf verbücherte Liegenschaften oder verbücherte Rechte bezieht, ist vom Landeshauptmann dem zuständigen Grundbuchsgericht bekanntzugeben. Das Grundbuchsgericht hat die Einleitung des Enteignungsverfahrens anzumerken. Die Anmerkung hat zur Folge, daß der Enteignungsbescheid gegen jedermann rechtswirksam wird, zu dessen Gunsten im Range nach der Anmerkung ein bücherliches Recht eingetragen wird. Auf Grund eines rechtskräftigen Bescheides, mit dem das Enteignungsverfahren ganz oder hinsichtlich der in Anspruch genommenen Liegenschaft oder hinsichtlich des verbücherten Rechtes eingestellt wurde, ist die Anmerkung jedoch zu löschen. Der Landeshauptmann hat das Grundbuchsgericht von der Einstellung des Enteignungsverfahrens zu verständigen.
-- 7. Wird die Rohrleitungsanlage nach erfolgter Betriebseinstellung abgetragen, so kann der Eigentümer des belasteten Gutes die ausdrückliche Aufhebung der für diese Leitungsanlage im Wege der Enteignung eingeräumten Dienstbarkeit beim Landeshauptmann beantragen. Der Landeshauptmann hat über seinen Antrag die für die Rohrleitungsanlage im Enteignungswege eingeräumten Dienstbarkeiten unter Vorschreibung einer der geleisteten Entschädigung angemessenen Rückvergütung durch Bescheid aufzuheben.
-- 8. Hat zufolge eines Enteignungsbescheides die Übertragung des Eigentums an einem Grundstück für Zwecke einer Rohrleitungsanlage stattgefunden, so hat der Landeshauptmann über den binnen einem Jahr ab der nach Betriebseinstellung erfolgten Abtragung der Rohrleitungsanlage gestellten Antrag des früheren Eigentümers oder seines Rechtsnachfolgers zu dessen Gunsten die Rückübereignung gegen angemessene Entschädigung auszusprechen. Für die Feststellung dieser Entschädigung gilt Ziffer 3.
+§ 28. Auf das Enteignungsverfahren und die behördliche Ermittlung der Entschädigung sind die Bestimmungen des Eisenbahn-Enteignungsentschädigungsgesetzes, BGBl. Nr. 71/1954, sinngemäß mit der Maßgabe anzuwenden, dass über den Inhalt, den Gegenstand und den Umfang der Enteignung der Landeshauptmann des Bundeslandes entscheidet, in dem die Sache liegt, deren Enteignung durchgeführt werden soll.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12071010","since":"1976-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR40192327","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Zusammentreffen von Enteignungsrechten**
-§ 29. (1) Wenn Grundstücke und dingliche Rechte an Grundstücken, die Zwecken dienen, für die auch nach einem anderen Gesetz ein Enteignungsrecht zusteht, enteignet werden sollen, so ist die zur Vollziehung jenes Gesetzes berufene Behörde von dem gemäß § 28 Z. 1 zuständigen Landeshauptmann aufzufordern, binnen drei Monaten mitzuteilen, ob gegen die Enteignung Einwendungen erhoben werden. Wenn solche Einwendungen fristgerecht mitgeteilt werden, so kann eine Enteignung nach den Bestimmungen dieses Bundesgesetzes nur durchgeführt werden, wenn die Einwendungen nachträglich zurückgezogen werden oder innerhalb einer Frist von zwei Jahren nicht mit den Arbeiten zur Durchführung jenes Vorhabens, das den Grund für die Erhebung der Einwendung gebildet hat, begonnen wird.
+§ 29. (1) Wenn Grundstücke und dingliche Rechte an Grundstücken, die Zwecken dienen, für die auch nach einem anderen Gesetz ein Enteignungsrecht zusteht, enteignet werden sollen, so ist die zur Vollziehung jenes Gesetzes berufene Behörde von dem gemäß § 28 zuständigen Landeshauptmann aufzufordern, binnen drei Monaten mitzuteilen, ob gegen die Enteignung Einwendungen erhoben werden. Wenn solche Einwendungen fristgerecht mitgeteilt werden, so kann eine Enteignung nach den Bestimmungen dieses Bundesgesetzes nur durchgeführt werden, wenn die Einwendungen nachträglich zurückgezogen werden oder innerhalb einer Frist von zwei Jahren nicht mit den Arbeiten zur Durchführung jenes Vorhabens, das den Grund für die Erhebung der Einwendung gebildet hat, begonnen wird.
 (2) Wenn es sich um einen Bergbau handelt, so kann die Enteignung auch nach Ablauf der Frist von zwei Jahren nur durchgeführt werden, wenn die örtlich zuständige Berghauptmannschaft zustimmt.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12071011","since":"1976-01-01"} -->
+<!-- {"label":"§ 30","id":"NOR40192328","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Bewilligungspflichtige Vorhaben Dritter**
 § 30. (1) Zum Schutze von Rohrleitungsanlagen bedürfen Vorhaben Dritter, welche vermöge ihrer räumlichen Lage, ihrer Gefährlichkeit, ihres Verwendungszweckes oder des in ihnen ausgeübten Betriebes die Sicherheit einer Rohrleitungsanlage oder ihres Betriebes beeinträchtigen könnten, unbeschadet sonstiger Bewilligungen einer Genehmigung des Landeshauptmannes des Bundeslandes, in welchem das Vorhaben wirksam werden soll.
 (2) Eine nach Abs. 1 erforderliche Genehmigung ist zu erteilen, wenn nach fachmännischer Voraussicht durch das Vorhaben keine Gefährdung der Rohrleitungsanlage oder ihres Betriebes zu erwarten ist.
 (3) Von der Genehmigung nach Abs. 1 sind Vorhaben im Rahmen von Einsätzen des Bundesheeres gemäß § 2 Abs. 1 des Wehrgesetzes, BGBl. Nr. 181/1955, oder der Vorbereitung dieser Einsätze sowie die Errichtung und Erhaltung von Landesbefestigungsanlagen und militärischen Sperrvorsorgen ausgenommen.
+(4) Wird ein gemäß Abs. 1 genehmigungspflichtiges Vorhaben ohne Genehmigung wirksam, hat der Landeshauptmann, der für die Bewilligung eines solchen Vorhabens zuständig ist, dessen Beseitigung von Amts wegen anzuordnen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40025762","since":"2002-04-01","amended_by":"BGBl. I Nr. 151/2001"} -->
@@ -336,6 +327,23 @@ sind von der Inanspruchnahme durch die Enteignung ausgenommen, sofern hiedurch i
 
 **Neuerliche Genehmigung zur Errichtung und Inbetriebnahme**
 § 32. Wird der Betrieb der Rohrleitungsanlage durch mehr als fünf Jahre unterbrochen, so ist zu seiner Wiederaufnahme eine neuerliche Genehmigung zur Errichtung und Inbetriebnahme gemäß § 17 erforderlich.
+
+## § 32a
+<!-- {"label":"§ 32a","id":"NOR40192332","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
+
+**Anschluss- und Weiterbeförderungspflicht**
+§ 32a. (1) Der Inhaber einer Konzession für die gewerbsmäßige Beförderung eines Kohlenstoffdioxidstromes in einer bestehenden Rohrleitung hat einem anderen Inhaber einer solchen Konzession, der dies begehrt, unter transparenten und nichtdiskriminierenden Bedingungen
+- 1. gegen Kostenersatz den Anschluss von dessen Rohrleitung an seine Rohrleitung zu gewähren und
+- 2. gegen Kostenersatz und angemessenen Gewinn die Weiterbeförderung des in einer angeschlossenen Rohrleitung beförderten Kohlenstoffdioxidstromes durchzuführen.
+(2) Der Inhaber einer Konzession gemäß Abs. 1 kann Begehren auf Rohrleitungsanschluss oder Weiterbeförderung von Kohlenstoffdioxidstrom ganz oder teilweise ablehnen,
+- 1. wenn der weiterzubefördernde Kohlenstoffdioxidstrom nicht der geologischen Speicherung zugeführt werden soll oder
+- 2. wenn Beförderungskapazität in seiner Rohrleitung nicht im begehrten Ausmaß verfügbar ist oder nicht unter zumutbaren Bedingungen verfügbar gemacht werden kann oder
+- 3. wenn die technischen Spezifikationen seiner Rohrleitung mit den technischen Spezifikationen der anzuschließenden Rohrleitung nicht unter zumutbaren Bedingungen in Einklang gebracht werden können oder
+- 4. wenn dies zur Wahrung gebührend belegter eigener Interessen oder Interessen anderer Inhaber einer Konzession gemäß Abs. 1, für die er bereits Kohlenstoffdioxidstrom weiterbefördert, notwendig ist.
+(3) An Inhaber einer Konzession gemäß Abs. 1 gerichtete Begehren auf Rohrleitungsanschluss oder Weiterbeförderung von Kohlenstoffdioxidstrom bedürfen der Schriftform.
+(4) Der Inhaber einer Konzession gemäß Abs. 1, an den ein Begehren auf Rohrleitungsanschluss oder Weiterbeförderung von Kohlenstoffdioxidstrom gerichtet ist, hat das Begehren zu prüfen und Verhandlungen mit dem Einbringer des Begehrens zu führen. Er hat über das Begehren ohne unnötigen Aufschub, spätestens aber innerhalb einer Frist von zwei Monaten im Falle einer begehrten Weiterbeförderung von Kohlenstoffdioxidstrom und spätestens innerhalb einer Frist von sechs Monaten im Falle eines begehrten Rohrleitungsanschlusses zu entscheiden. Lehnt er das Begehren ganz oder teilweise ab, hat er dies ausreichend zu begründen.
+(5) Kommt eine Einigung zwischen dem Inhaber einer Konzession gemäß Abs. 1 und dem Einbringer eines Begehrens auf Weiterbeförderung eines Kohlenstoffdioxidstromes oder auf Rohrleitungsanschluss nicht zustande, so hat die Behörde auf Antrag des Einbringers des Begehrens über Gegenstand und Umfang der begehrten Weiterbeförderung eines Kohlenstoffdioxidstromes oder des begehrten Rohrleitungsanschlusses zu entscheiden. Zuständig ist die Behörde, die gemäß § 39 für die im Antrag bezeichnete Rohrleitung zuständig ist, in der ein Kohlenstoffdioxidstrom weiterbefördert werden soll oder an die ein Rohrleitungsanschluss erfolgen soll.
+(6) Kommt eine Einigung zwischen dem Inhaber einer Konzession gemäß Abs. 1 und dem Einbringer eines Begehrens auf Weiterbeförderung eines Kohlenstoffdioxidstromes oder auf Rohrleitungsanschluss über den zu leistenden Kostenersatz und den zu leistenden angemessenen Gewinn nicht zustande, ist § 6 Abs. 5 sinngemäß anzuwenden. Über sonstige Streitigkeiten ist im streitigen Verfahren zu entscheiden.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40025764","since":"2002-04-01","amended_by":"BGBl. I Nr. 151/2001"} -->
@@ -377,10 +385,10 @@ sind von der Inanspruchnahme durch die Enteignung ausgenommen, sofern hiedurch i
 - 2. durch Zurücklegung der Konzession.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12071018","since":"1976-01-01"} -->
+<!-- {"label":"§ 37","id":"NOR40192329","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
-**Widerruf der Genehmigung der Bestellung des Geschäftsführers**
-§ 37. (1) Beziehen sich die im § 35 Z. 1 angeführten Umstände auf den Geschäftsführer, so hat die Behörde die Genehmigung der Bestellung des Geschäftsführers zu widerrufen.
+**Widerruf derBestellung des Geschäftsführers**
+§ 37. (1) Beziehen sich die im § 35 Z 1 angeführten Umstände auf den Geschäftsführer, so ist die Bestellung des Geschäftsführers zu widerrufen.
 (2) Ist der Konzessionsinhaber eine juristische Person oder Personengesellschaft des Handelsrechtes und beziehen sich die im § 35 Z. 4 angeführten Umstände sinngemäß auf eine natürliche Person, der ein maßgebender Einfluß auf die Geschäftsführung des Rohrleitungsunternehmens zusteht, so hat die Behörde, wenn der Konzessionsinhaber diese Person nicht innerhalb einer von der Behörde gesetzten Frist entfernt, die Konzession zurückzunehmen.
 
 ## § 38
@@ -394,11 +402,12 @@ sind von der Inanspruchnahme durch die Enteignung ausgenommen, sofern hiedurch i
 (5) Die Inhaber einer Konzession gemäß § 3 und eines Unternehmens, welches unter die Ausnahmebestimmung des § 4 fällt, haben über ihren Geschäftsbetrieb im Rahmen der gesetzlichen Vorschriften so Buch zu führen, daß die Behörde jederzeit die für die Wahrnehmung ihres Aufsichtsrechtes erforderlichen Feststellungen treffen kann. Den sich ausweisenden Aufsichtsorganen sind alle einschlägigen geschäftlichen Aufzeichnungen, Bücher und sonstige Belege zur Einsicht vorzulegen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12071020","since":"1976-01-01"} -->
+<!-- {"label":"§ 39","id":"NOR40192330","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Behörden**
-§ 39. (1) Behörden im Sinne dieses Bundesgesetzes sind der Landeshauptmann, bei Rohrleitungen, die sich über das Gebiet mehrerer Bundesländer erstrecken oder die Grenzen des Bundesgebietes überschreiten, der Bundesminister für Verkehr.
-(2) Bei Rohrleitungen, die sich nicht über das Gebiet von mehr als einem Bundesland erstrecken, jedoch die Grenzen des Bundesgebietes überschreiten, kann der Bundesminister für Verkehr mit Verordnung den Landeshauptmann zur Erteilung der Genehmigung zur Errichtung der Rohrleitungsanlage und der Betriebsaufnahmebewilligung in seinem Namen ermächtigen, sofern dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
+§ 39. (1) Behörden im Sinne dieses Bundesgesetzes sind der Landeshauptmann, bei Rohrleitungen, die sich über das Gebiet mehrerer Bundesländer erstrecken oder die Grenzen des Bundesgebietes überschreiten, der Bundesminister für Verkehr, Innovation und Technologie.
+(2) Bei Rohrleitungen, die sich nicht über das Gebiet von mehr als einem Bundesland erstrecken, jedoch die Grenzen des Bundesgebietes überschreiten, kann der Bundesminister für Verkehr, Innovation und Technologie mit Verordnung den Landeshauptmann zur Erteilung der Genehmigung zur Errichtung der Rohrleitungsanlage und der Betriebsaufnahmebewilligung in seinem Namen ermächtigen, sofern dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
+(3) Zuständige Behörde gemäß Art. 23 der Richtlinie 2009/31/EG über die geologische Speicherung von Kohlendioxid und zur Änderung der Richtlinie 85/337/EWG sowie der Richtlinien 2000/60/EG, 2001/80/EG, 2004/35/EG, 2006/12/EG und 2008/1/EG sowie der Verordnung (EG) Nr. 1013/2006, ABl. L 140 vom 05.06.2009 S 114, für Aufgaben nach Kapitel 5 dieser Richtlinie, soweit dieses Kapitel den Zugang zum Transportnetz betrifft, ist der Bundesminister für Verkehr, Innovation und Technologie.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12071021","since":"1976-01-01"} -->
@@ -448,10 +457,16 @@ sind von der Inanspruchnahme durch die Enteignung ausgenommen, sofern hiedurch i
 (9) Der Inhaber einer Konzession gemäß § 3 und der Inhaber eines Unternehmens, welches unter die Ausnahmebestimmung des § 4 fällt, haben für eine Rohrleitungsanlage, für deren Inbetriebnahme zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 151/2001 bereits eine Betriebsaufnahmebewilligung erteilt wurde, den Bestimmungen des § 14a spätestens fünf Jahre nach In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 151/2001 erstmals nachzukommen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40190520","since":"2017-01-18","amended_by":"BGBl. I Nr. 19/2017"} -->
+<!-- {"label":"§ 44","id":"NOR40192333","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
+
+**Bezugnahme auf Rechtsakte der Europäischen Union**
+§ 44. Mit diesem Bundesgesetz wird die Richtlinie 2009/31/EG über die geologische Speicherung von Kohlendioxid und zur Änderung der Richtlinie 85/337/EWG sowie der Richtlinien 2000/60/EG, 2001/80/EG, 2004/35/EG, 2006/12/EG und 2008/1/EG sowie der Verordnung (EG) Nr. 1013/2006, ABl. L 140 vom 05.06.2009 S 114, umgesetzt.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR40192331","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Vollziehung**
-§ 44. (1) Dieses Bundesgesetz tritt sechs Monate nach dem seiner Kundmachung folgenden Monatsersten in Kraft. §§ 5 Abs. 1 Z 1 lit. c, 6a, 41 Abs. 2 Z 6a und 42 zweiter Halbsatz treten mit Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *) in Kraft.
+§ 45. (1) Dieses Bundesgesetz tritt sechs Monate nach dem seiner Kundmachung folgenden Monatsersten in Kraft. §§ 5 Abs. 1 Z 1 lit. c, 6a, 41 Abs. 2 Z 6a und 42 zweiter Halbsatz treten mit Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *) in Kraft.
 (1a) § 3 Abs. 2, § 7, § 8 Abs. 1, § 13 Abs. 1, § 14a samt Überschrift, § 16 erster bis dritter Satz, § 17 samt Überschrift, § 18 Abs. 1, § 18 Abs. 4, § 19, die Überschrift zu § 20, § 20 Abs. 1 und 2 erster Satz sowie Abs. 5, § 21 samt Überschrift, § 22 erster Satz, § 23, § 31, § 32 samt Überschrift, § 33 Abs. 1 Z 1 und Abs. 3, § 41 Abs. 1 Z 1 und Abs. 2, § 43 Abs. 6 bis 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2001, treten drei Monate nach dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 151/2001 folgenden Monatsersten in Kraft; gleichzeitig treten die §§ 18 Abs. 3, 42 samt Überschrift und 43 Abs. 3 und 4 außer Kraft.
 (1b) Die §§ 11 und 43 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2004 treten mit 1. Oktober 2004 in Kraft. Die geänderten Bestimmungen des § 11 sind nur auf Schadenereignisse anzuwenden, die sich nach dem 30. September 2004 ereignet haben. Bestehende Versicherungsverträge sind mit diesem Zeitpunkt an die geänderten Bestimmungen anzupassen.
 (1c) § 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2007 tritt mit 1. Juli 2007 in Kraft. Die geänderten Bestimmungen sind nur auf Schadenereignisse anzuwenden, die sich nach dem 30. Juni 2007 ereignet haben. Bestehende Versicherungsverträge sind mit diesem Zeitpunkt an die geänderten Bestimmungen anzupassen.
@@ -459,11 +474,11 @@ sind von der Inanspruchnahme durch die Enteignung ausgenommen, sofern hiedurch i
 (1e) § 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2011 tritt mit 1. Jänner 2012 in Kraft. Die geänderten Bestimmungen sind nur auf Schadenereignisse anzuwenden, die sich nach dem 31. Dezember 2011 ereignet haben. Bestehende Versicherungsverträge sind mit diesem Zeitpunkt an die geänderten Bestimmungen anzupassen.
 (1f) § 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 19/2017 tritt mit 1. Jänner 2017 in Kraft. Die geänderten Bestimmungen sind nur auf Schadenereignisse anzuwenden, die sich nach dem 31. Dezember 2016 ereignet haben. Bestehende Versicherungsverträge sind mit diesem Zeitpunkt an die geänderten Bestimmungen anzupassen.
 (2) Verordnungen auf Grund der Vorschriften dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Zeitpunkt in Kraft gesetzt werden.
-(3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Verkehr betraut und zwar
-- 1. im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft hinsichtlich des § 16, soweit Verordnungen über die Vermeidung der Verunreinigung der ober- und unterirdischen Gewässer, der Vermeidung von Beeinträchtigungen von Wasseranlagen und der Vermeidung der Verschlechterung der physikalischen und biologischen Beschaffenheit der Grundstücke in Betracht kommen;
-- 2. im Einvernehmen mit dem Bundesminister für Handel, Gewerbe und Industrie hinsichtlich des § 16, soweit Verordnungen zur Abwendung von Gefahren, von die Sicherheit bedrohenden Betriebsarten und zur Vermeidung von Gefährdungen des Bergbaues in Betracht kommen.
-(4) Mit der Vollziehung der §§ 6 Abs. 5, 10 bis 13 und 28 Z. 3 und 6 zweiter bis vierter Satz ist der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Verkehr betraut.
-(5) Mit der Vollziehung des § 29 Abs. 2 ist der Bundesminister für Handel, Gewerbe und Industrie betraut.
+(3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Verkehr, Innovation und Technologie betraut und zwar
+- 1. im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hinsichtlich des § 16, soweit Verordnungen über die Vermeidung der Verunreinigung der ober- und unterirdischen Gewässer, der Vermeidung von Beeinträchtigungen von Wasseranlagen und der Vermeidung der Verschlechterung der physikalischen und biologischen Beschaffenheit der Grundstücke in Betracht kommen;
+- 2. im Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft hinsichtlich des § 16, soweit Verordnungen zur Abwendung von Gefahren, von die Sicherheit bedrohenden Betriebsarten und zur Vermeidung von Gefährdungen des Bergbaues in Betracht kommen.
+(4) Mit der Vollziehung der §§ 6 Abs. 5, 10 bis 13 und 28 Z. 3 und 6 zweiter bis vierter Satz ist der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie betraut.
+(5) Mit der Vollziehung des § 29 Abs. 2 ist der Bundesminister für Wissenschaft, Forschung und Wirtschaft betraut.
 _______________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 

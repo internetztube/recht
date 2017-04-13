@@ -399,7 +399,7 @@ Für Bescheide gemäß § 44 Abs. 2 sind die Abgabenbehörden zuständig, denen 
 § 48. Das Bundesministerium für Finanzen kann bei Abgabepflichtigen, die der Abgabenhoheit mehrerer Staaten unterliegen, soweit dies zur Ausgleichung der in- und ausländischen Besteuerung oder zur Erzielung einer den Grundsätzen der Gegenseitigkeit entsprechenden Behandlung erforderlich ist, anordnen, bestimmte Gegenstände der Abgabenerhebung ganz oder teilweise aus der Abgabepflicht auszuscheiden oder ausländische, auf solche Gegenstände entfallende Abgaben ganz oder teilweise auf die inländischen Abgaben anzurechnen. Dies gilt nur für bundesrechtlich geregelte Abgaben, die von Abgabenbehörden des Bundes einzuheben sind.
 
 ## § 48a
-<!-- {"label":"§ 48a","id":"NOR40104631","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 48a","id":"NOR40192197","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **E. Abgabenrechtliche Geheimhaltungspflicht.**
 § 48a. (1) Im Zusammenhang mit der Durchführung von Abgabenverfahren, Monopolverfahren (§ 2 lit. b) oder Finanzstrafverfahren besteht die Verpflichtung zur abgabenrechtlichen Geheimhaltung.
@@ -415,14 +415,24 @@ unbefugt offenbart oder verwertet.
 anvertraut oder zugänglich geworden sind, unbefugt offenbart oder verwertet.
 (4) Die Offenbarung oder Verwertung von Verhältnissen oder Umständen ist befugt,
 - a) wenn sie der Durchführung eines Abgaben- oder Monopolverfahrens oder eines Finanzstrafverfahrens dient,
-- b) wenn sie auf Grund einer gesetzlichen Verpflichtung erfolgt oder wenn sie im zwingenden öffentlichen Interesse gelegen ist oder
-- c) wenn ein schutzwürdiges Interesse offensichtlich nicht vorliegt oder ihr diejenigen zustimmen, deren Interessen an der Geheimhaltung verletzt werden könnten.
+- b) wenn sie auf Grund einer gesetzlichen Verpflichtung erfolgt oder wenn sie im zwingenden öffentlichen Interesse gelegen ist,
+- c) wenn ein schutzwürdiges Interesse offensichtlich nicht vorliegt oder ihr diejenigen zustimmen, deren Interessen an der Geheimhaltung verletzt werden könnten oder
+- d) soweit sie nach § 48b Abs. 3 befugt ist.
 
 ## § 48b
-<!-- {"label":"§ 48b","id":"NOR40104632","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 48b","id":"NOR40192198","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 § 48b. (1) Die Abgabenbehörden sind verpflichtet, von ihnen aufgegriffene Umstände über Personen, die unter § 4 Abs. 4 oder 5 ASVG fallen könnten, im Wege des Austausches von Nachrichten für Zwecke der Durchführung des Versicherungs-, Melde- und Beitragswesens den örtlich zuständigen Gebietskrankenkassen mitzuteilen.
 (2) Die Abgabenbehörden sind berechtigt, die zuständigen Behörden zu verständigen, wenn sie im Rahmen ihrer Tätigkeit zu einem begründeten Verdacht gelangen, dass eine Übertretung arbeitsrechtlicher, sozialversicherungsrechtlicher, gewerberechtlicher oder berufsrechtlicher Vorschriften oder eine Übertretung der vorgeschriebenen Auflagen für die Zulassung oder Bewilligung einer Probe- oder Überstellungsfahrt oder eine widerrechtliche Verwendung von Kraftfahrzeugen und Anhängern mit ausländischem Kennzeichen vorliegt.
+  - (3) 1. Der Bundesminister für Finanzen ist zur Übermittlung des bei der Stammzahlenregisterbehörde gemäß § 10 Abs. 2 des EGovernment-Gesetzes, BGBl. I Nr. 10/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016, angeforderten verschlüsselten bereichsspezifischen Personenkennzeichens Zustellungen (vbPK-ZU) an
+    - a) einen Auftraggeber des öffentlichen Bereichs (§ 5 Abs. 2 des Datenschutzgesetzes 2000),
+    - b) einen zugelassenen Zustelldienst (§ 30 des Zustellgesetzes – ZustG),
+    - c) ein Unternehmen, das einen Universaldienst (§ 3 Z 4 des Postmarktgesetzes, BGBl. I Nr. 123/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2015) betreibt, und
+    - d) einen Betreiber eines Anzeigemoduls (§ 37b ZustG)
+berechtigt. Voraussetzung dafür ist, dass der Bundesminister für Finanzen zur Anforderung und Übermittlung des vbPK-ZU unter Verwendung der einem Teilnehmer an FinanzOnline von den Abgabenbehörden gemäß § 1 der FinanzOnline-Verordnung 2006 – FOnV 2006, BGBl. II Nr. 97/2006, in der Fassung der Verordnung BGBl. II Nr. 46/2016, erteilten Teilnehmeridentifikation, Benutzeridentifikation und des persönlichen Passworts in der dafür vorgesehenen Weise elektronisch aufgefordert wurde.
+  - 2. Der Bundesminister für Finanzen ist für Zwecke der Durchführung elektronischer Zustellungen zur Übermittlung an den Ermittlungs- und Zustelldienst, der die Leistungen gemäß § 29 Abs. 2 Z 1 und Z 2 ZustG erbringt, von in den Datenbeständen der Finanzverwaltung erfassten elektronischen Verständigungsadressen berechtigt. Nähere Regelungen können durch eine Verordnung des Bundesministers für Finanzen erfolgen.
+  - 3. Im Zug einer elektronischen Zustellung kann der Bundesminister für Finanzen dem Betreiber eines Anzeigemoduls die in den Datenbeständen der Finanzverwaltung aktuell erfassten elektronischen Verständigungsadressen des Empfängers übermitteln.
+  - 4. Der Betreiber des Anzeigemoduls hat dem Bundesminister für Finanzen das verschlüsselte bPK-ZU einer Person zu übermitteln, sobald sich diese Person gegenüber dem Anzeigemodul identifiziert. Der Bundesminister für Finanzen hat dem Betreiber des Anzeigemoduls die das Dokument beschreibenden Daten rückzuübermitteln und die Anzeige dieses Dokuments direkt an diese Person zuzulassen.
 
 ## § 48c
 <!-- {"label":"§ 48c","id":"NOR40104633","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
@@ -797,7 +807,7 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 § 113. Die Abgabenbehörden haben den Parteien, die nicht durch berufsmäßige Parteienvertreter vertreten sind, auf Verlangen die zur Vornahme ihrer Verfahrenshandlungen nötigen Anleitungen zu geben und sie über die mit ihren Handlungen oder Unterlassungen unmittelbar verbundenen Rechtsfolgen zu belehren; diese Anleitungen und Belehrungen können auch mündlich erteilt werden, worüber erforderlichenfalls ein Aktenvermerk aufzunehmen ist.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR40104652","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 114","id":"NOR40192199","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **4. ABSCHNITT.**
 **Allgemeine Bestimmungen über die Erhebung der Abgaben.**
@@ -805,6 +815,7 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 § 114. (1) Die Abgabenbehörden haben darauf zu achten, daß alle Abgabepflichtigen nach den Abgabenvorschriften erfaßt und gleichmäßig behandelt werden, sowie darüber zu wachen, daß Abgabeneinnahmen nicht zu Unrecht verkürzt werden. Sie haben alles, was für die Bemessung der Abgaben wichtig ist, sorgfältig zu erheben und die Nachrichten darüber zu sammeln, fortlaufend zu ergänzen und auszutauschen.
 (2) Hiefür darf eine elektronische Dokumentation angelegt werden (Dokumentationsregister). Diese Dokumentation hat insbesondere Daten betreffend die Identität des Abgabepflichtigen und die Klassifizierung seiner Tätigkeit zu umfassen.
 (3) Die Abgabenbehörde kann Anbringen und andere das Verfahren betreffende Unterlagen mit automationsunterstützter Datenverarbeitung erfassen. Diese Erfassung beeinträchtigt nicht die Beweiskraft, wenn sichergestellt ist, dass die so erfassten Unterlagen nachträglich nicht unbemerkbar verändert werden können.
+(4) Soweit es zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist, dürfen die Abgabenbehörden Daten automationsunterstützt verarbeiten, die ihnen im Rahmen ihrer Zuständigkeit entweder aufgrund gesetzlicher Verpflichtungen oder freiwillig überlassen oder sonst bei Vollziehung von Abgabenvorschriften und der Wahrnehmung ihrer Aufgaben gewonnen werden. Die Verarbeitung von personenbezogenen Daten ist nach dem Grundsatz der Verhältnismäßigkeit nur dann erlaubt, wenn sie zur Verhinderung und zur Aufklärung abgabenrechtlicher Gesetzesverletzungen geeignet, erforderlich und angemessen ist.
 
 ## § 115
 <!-- {"label":"§ 115","id":"NOR12043888","since":"1962-01-01"} -->
@@ -1232,13 +1243,21 @@ Unternehmer haben jede Änderung der tatsächlichen Verhältnisse für die Erlas
 § 157. In Abgabenvorschriften enthaltene Bestimmungen über besondere Überwachungsmaßnahmen bleiben unberührt.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR40166802","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 158","id":"NOR40192200","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **E. Beistandspflicht.**
 § 158. (1) Die Abgabenbehörden sind für Zwecke der Abgabenerhebung berechtigt, mit allen Dienststellen der Körperschaften des öffentlichen Rechtes (soweit sie nicht als gesetzliche Berufsvertretungen tätig sind) und mit der Oesterreichischen Nationalbank (in ihrer Eigenschaft als Überwachungsstelle für die Devisenbewirtschaftung) unmittelbares Einvernehmen durch Ersuchschreiben zu pflegen. Derartigen Ersuchschreiben ist mit möglichster Beschleunigung zu entsprechen oder es sind die entgegenstehenden Hindernisse sogleich bekanntzugeben; erforderlichenfalls ist Akteneinsicht zu gewähren.
 (2) Die Beantwortung von Ersuchschreiben gemäß Abs. 1 darf mit dem Hinweis auf gesetzliche Verpflichtungen zur Verschwiegenheit nur dann abgelehnt werden, wenn diese Verpflichtungen Abgabenbehörden gegenüber ausdrücklich auferlegt sind.
 (3) Die Dienststellen der Gebietskörperschaften sind ferner verpflichtet, den Abgabenbehörden jede zur Durchführung der Abgabenerhebung dienliche Hilfe zu leisten. Insbesondere haben die Gerichte Abschriften von abgabenrechtlich bedeutsamen Urteilen, Beschlüssen oder sonstigen Aktenstücken nach näherer Anordnung des Bundesministeriums für Justiz, die im Einvernehmen mit dem Bundesministerium für Finanzen zu treffen ist, den zuständigen Abgabenbehörden zu übermitteln.
-(4) Für Zwecke der Abgabenerhebung sind die Abgabenbehörden berechtigt, auf automationsunterstütztem Weg Einsicht in das automationsunterstützt geführte Grundbuch, in das automationsunterstützt geführte Firmenbuch, in das automationsunterstützt geführte zentrale Melderegister, in das automationsunterstützt geführte zentrale Gewerberegister, in das automationsunterstützt geführte zentrale Vereinsregister, in das automationsunterstützt geführte zentrale Zulassungsregister für Kraftfahrzeuge gemäß § 47 Abs. 4 und § 47 Abs. 4a des Kraftfahrgesetzes 1967 und in die automationsunterstützt geführten KFZ Genehmigungs- und Informationsregister der Landesregierungen oder der von den Landesregierungen beauftragten Stellen für Fahrzeuge gemäß §§ 28, 28a, 28b, 29, 31 bis 35 des Kraftfahrgesetzes 1967 zu nehmen. Die Berechtigung zur Einsicht in das Grundbuch umfasst auch die Einsichtnahme in das Personenverzeichnis des Grundbuchs. Die Berechtigung zur Einsicht in das Firmenbuch umfasst auch die bundesweite Suche nach im Zusammenhang mit den Rechtsträgern gespeicherten Personen. Die Berechtigung zur Einsicht in das Zentrale Melderegister umfasst auch Verknüpfungsabfragen im Sinne des § 16a Abs. 3 Meldegesetz 1991. Die Einsichtnahme in die KFZ Genehmigungs- und Informationsregister der Landesregierungen oder der von ihnen beauftragten Stellen umfasst auch eine automationsunterstützte Weitergabe der Bescheiddaten (Name, Adresse, KFZ-Marke, Type, Fahrgestellnummer und Fahrzeugidentifikationsnummer).
+(4) Für Zwecke der Abgabenerhebung sind die Abgabenbehörden berechtigt, auf automationsunterstütztem Weg Einsicht zu nehmen
+- 1. in das automationsunterstützt geführte Grundbuch; die Berechtigung zur Einsicht in das Grundbuch umfasst auch die Einsichtnahme in das Personenverzeichnis des Grundbuchs;
+- 2. in das automationsunterstützt geführte Firmenbuch; die Berechtigung zur Einsicht in das Firmenbuch umfasst auch die bundesweite Suche nach im Zusammenhang mit den Rechtsträgern gespeicherten Personen;
+- 3. in das zentrale Melderegister. Die Berechtigung zur Einsicht in das Zentrale Melderegister umfasst auch Verknüpfungsanfragen im Sinne des § 16a Abs. 3 des Meldegesetzes 1991;
+- 4. in das automationsunterstützt geführte Gewerbeinformationssystem Austria – GISA;
+- 5. in das automationsunterstützt geführte zentrale Vereinsregister;
+- 6. in das automationsunterstützt geführte zentrale Zulassungsregister für Kraftfahrzeuge gemäß § 47 Abs. 4 und § 47 Abs. 4a des Kraftfahrgesetzes 1967 – KFG 1967;
+- 7. in die automationsunterstützt geführten KFZ-Genehmigungs- und Informationsregister der Landesregierungen oder der von den Landesregierungen beauftragten Stellen für Fahrzeuge gemäß §§ 28, 28a, 28b, 29, 31 bis 35 KFG 1967. Die Einsichtnahme in die KFZ-Genehmigungs- und Informationsregister der Landesregierungen oder der von ihnen beauftragten Stellen umfasst auch eine automationsunterstützte Weitergabe der Bescheiddaten (Name, Adresse, KFZ-Marke, Type, Fahrgestellnummer und Fahrzeugidentifikationsnummer);
+- 8. in das automationsunterstützt geführte Unternehmensregister (§ 25 des Bundesstatistikgesetzes 2000).
 (4a) Das Bundesministerium für Inneres ist verpflichtet, dem Bundesministerium für Finanzen in geeigneter elektronischer Form aus dem Zentralen Melderegister einmal die Identitätsdaten sowie die Daten zur Unterkunft aller im Bundesgebiet Angemeldeten und danach periodisch die Änderungen dieser Daten zu übermitteln. Daten, die nicht mehr die aktuelle Wohnsitzsituation eines Menschen wiedergeben oder für die Vollziehung dieses Bundesgesetzes nicht mehr benötigt werden, sind im Datenbestand des Bundesministeriums für Finanzen sofort zu löschen.
 (4b) Das Bundesministerium für Inneres ist verpflichtet, in geeigneter elektronischer Form die im Kraftfahrzeugzentralregister nach Kraftfahrgesetz 1967 gespeicherten Daten über die Zulassung von Kraftfahrzeugen im Bundesgebiet dem Bundesministerium für Finanzen vierteljährlich zum Zwecke der Erhebung von Abgaben zu übermitteln.
 (4c) Der Verband der Versicherungsunternehmen Österreichs ist verpflichtet, in geeigneter elektronischer Form die in der Genehmigungsdatenbank und der Zulassungsevidenzdatenbank nach Kraftfahrgesetz 1967 geführten Daten über die Zulassung von Kraftfahrzeugen im Bundesgebiet dem Bundesministerium für Finanzen zum Zwecke der Erhebung von Abgaben vierteljährlich zu übermitteln.
@@ -2765,7 +2784,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40189984","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
+<!-- {"label":"§ 323","id":"NOR40192201","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -2824,6 +2843,7 @@ Die §§ 212 Abs. 2 und 212a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr
 (49) § 131 Abs. 4 Z 1, § 131b Abs. 3 und § 132b, jeweils in der Fassung BGBl. I Nr. 77/2016, treten mit 1. Jänner 2016 in Kraft.
 (50) § 131b Abs. 2, 4 und 5, jeweils in der Fassung BGBl. I Nr. 77/2016, treten mit 1. Juli 2016 in Kraft.
 (51) Die §§ 264 Abs. 6 und 7, 272 Abs. 4, 280 Abs. 1 und 2, 283 Abs. 2, 291, 292 und 300, jeweils in der Fassung des Bundesgesetzes, BGBl. I Nr. 117/2016, treten mit 1. Jänner 2017 in Kraft.
+(52) § 48a Abs. 4, § 48b Abs. 3, § 114 Abs. 4 und § 158 Abs. 4 in der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 40/2017, treten mit dem auf die Kundmachung folgenden Tag in Kraft. Der Bundesminister für Finanzen kann zur Vorbereitung einer umfassenden Umsetzung des § 48b Abs. 3 in einer Verordnung Pilotierungen mit Betreibern von in § 48b Abs. 3 Z 1 lit. a bis d genannten Institutionen vorsehen, wobei § 48b Abs. 3 sinngemäß zur Anwendung kommt. Zusätzlich zum vbPK-ZU kann ein indirekt personenbezogenes Identifikationsmerkmal übermittelt werden. Die Pilotierungsphase kann nach Maßgabe der technischen und organisatorischen Voraussetzungen auch zeitlich befristet werden.
 
 ## § 323a
 <!-- {"label":"§ 323a","id":"NOR40118966","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
