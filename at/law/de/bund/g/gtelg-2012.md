@@ -267,7 +267,7 @@ ermöglicht.
 (7) Ist aus Gründen, die nicht vom ELGA-Gesundheitsdiensteanbieter verschuldet sind, im konkreten Einzelfall eine Verwendung von ELGA technisch nicht möglich oder ist durch den mit der Suche verbundenen Zeitaufwand das Leben oder die Gesundheit des ELGA-Teilnehmers/der ELGA-Teilnehmerin ernstlich gefährdet, ist der ELGA-Gesundheitsdiensteanbieter nicht verpflichtet, ELGA-Gesundheitsdaten im Wege von ELGA zu ermitteln.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40144688","since":"2013-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40192281","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Grundsätze der Datenverwendung**
 § 14. (1) Die Verwendung (speichern und ermitteln) von ELGA-Gesundheitsdaten ist nur zulässig, wenn
@@ -299,7 +299,8 @@ verwendet werden.
 - 1. diese ELGA-Teilnehmer/innen zuvor ausdrücklich auf die Teilnehmer/innen/rechte gemäß § 16 hingewiesen haben und
 - 2. durch technische Mittel sichergestellt haben, dass innerhalb von ELGA-Gesundheitsdiensteanbietern nur Personen auf ELGA-Gesundheitsdaten zugreifen können, die in den konkreten Behandlungs- oder Betreuungsprozess des jeweiligen ELGA Teilnehmers/der jeweiligen ELGA-Teilnehmerin eingebunden sind.
 (4) ELGA-Gesundheitsdiensteanbieter, die ELGA-Ombudsstelle sowie deren Dienstleister und Mitarbeiter/innen – das sind Arbeitnehmer/innen (Dienstnehmer/innen) und Personen in einem arbeitnehmerähnlichen (dienstnehmerähnlichen) Verhältnis – haben ELGA-Gesundheitsdaten, die ihnen aufgrund ihrer berufsmäßigen Beschäftigung anvertraut wurden oder zugänglich geworden sind, unbeschadet sonstiger gesetzlicher Verschwiegenheitspflichten, geheim zu halten.
-(5) Der Bundesminister für Gesundheit nimmt in Vertretung für die ELGA-Gesundheitsdiensteanbieter die Meldepflicht gemäß § 17 DSG 2000 wahr.
+(5) Für die nach diesem Abschnitt vorzunehmenden Datenanwendungen besteht, insbesondere für die Bundesministerin für Gesundheit und Frauen sowie die ELGA-Gesundheitsdiensteanbieter, entsprechend dem Art. 18 Abs. 2 1. Anstrich der Richtlinie 95/46/EG zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten und zum freien Datenverkehr, ABl. Nr. L 281 vom 23.11.1995 S. 31, keine Meldepflicht gemäß § 17 Abs. 1 DSG 2000.
+(6) Die aufgrund dieses Abschnittes vorzunehmenden Datenverarbeitungen erfüllen die Voraussetzungen des Art. 35 Abs. 10 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, für einen Entfall der Datenschutz-Folgenabschätzung, sodass insbesondere weder die ELGA-Systempartner noch die ELGA-Gesundheitsdiensteanbieter eine Datenschutz-Folgenabschätzung durchführen müssen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40144689","since":"2013-01-01"} -->
@@ -495,7 +496,7 @@ muss.
 (4) Das Gesundheitsportal kann den Zugang zu anderen gesundheitsbezogenen elektronischen Diensten anbieten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40144699","since":"2013-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR40192282","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Nutzungsrechte an ELGA**
 § 24. (1) Zur Wahrung des finanziellen Gleichgewichts des Systems der sozialen Sicherheit ist die Nutzung der ELGA-Komponenten
@@ -508,6 +509,12 @@ muss.
 - 7. Zugangsportal (§ 23)
 zur Ermittlung der durch ELGA verfügbar gemachten ELGA-Gesundheitsdaten gemäß § 14 Abs. 2 unentgeltlich.
 (2) Betreiber von Datenspeichern und Verweisregistern dürfen ungeachtet ihrer Rechtsform nicht als Dienstleister für ELGA ausgeschlossen werden, sobald sie die Voraussetzungen des § 28 Abs. 2 erfüllen.
+(3) ELGA-Gesundheitsdiensteanbieter sind nicht Auftraggeber (§ 4 DSG 2000)
+- 1. des Patientenindexes (§ 18),
+- 2. des Gesundheitsdiensteanbieterindexes (§ 19),
+- 3. des Berechtigungssystems (§ 21),
+- 4. des Protokollierungssystems (§ 22) sowie
+- 5. des Zugangsportals (§ 23).
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40144700","since":"2013-01-01"} -->
@@ -531,12 +538,13 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (3) In den Fällen des Abs. 1 Z 8 und des Abs. 2 ist auch der Versuch strafbar.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40182036","since":"2016-07-09","amended_by":"BGBl. I Nr. 50/2016"} -->
+<!-- {"label":"§ 26","id":"NOR40192283","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Inkrafttreten**
 § 26. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2013 in Kraft.
 (2) Das Gesundheitstelematikgesetz, BGBl. I Nr. 179/2004, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 36/2010, tritt mit Ablauf des 31. Dezember 2012 außer Kraft.
 (3) § 7 Abs. 1 und § 28 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 treten mit 1. Juli 2016 in Kraft.
+(4) § 14 Abs. 5 und 6, § 24 Abs. 3 sowie § 28 Abs. 2 Z 5 in der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 40/2017, treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40144702","since":"2013-01-01"} -->
@@ -596,7 +604,7 @@ zu dokumentieren. Die Angaben zur Erreichbarkeit sind laufend aktuell zu halten.
 (15) Bis zum 30. Juni 2016 ist § 6 nicht auf die Weitergabe von Gesundheitsdaten per Funk zum Zwecke der Einsatzorganisation bei Rettungsdiensten anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40182037","since":"2016-07-01","amended_by":"BGBl. I Nr. 50/2016"} -->
+<!-- {"label":"§ 28","id":"NOR40192284","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Verordnungsermächtigungen und Weisungsrechte**
 § 28. (1) Der Bundesminister für Gesundheit hat auf Grundlage dieses Gesetzes mit Verordnung festzulegen:
@@ -624,7 +632,7 @@ in ELGA zu verwenden sind, wobei international anerkannte Standards, die wirtsch
   - b) automationsunterstützt erstellte Angaben gemäß Art. 14 Abs. 2 lit. b sublit. i der Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung (§ 2 Z 9 lit. f)
 in ELGA zu verwenden sind, wobei nach Abschluss eines einheitlichen Standardisierungsverfahrens unter Mitwirkung der ELGA-Systempartner sowie gesetzlicher Interessenvertretungen, sofern diese in den von ihnen wahrzunehmenden Aufgaben betroffen sind, Struktur und Format nach den Kriterien der Z 1 festzulegen sind,
 - 4. den jeweiligen Zeitpunkt, ab dem die in Z 1 lit. a bis d sowie die in Z 3 lit. a und b genannten Daten in ELGA gemäß § 13 Abs. 2 und 3 in Verbindung mit Abs. 1 Z 1 zu speichern bzw. zu ermitteln sind,
-- 5. Standards für die Suchfunktion gemäß § 13 Abs. 5, die zeitliche Verfügbarkeit, die Sicherheitsanforderungen und den Zugriffsschutz der für ELGA verwendeten Komponenten, wobei sichergestellt sein muss, dass Wartungsarbeiten protokolliert werden und dabei entweder nur verschlüsselte Daten eingesehen werden können oder ein Vier-Augen-Prinzip sichergestellt ist,
+- 5. Standards für die Suchfunktion gemäß § 13 Abs. 5, die zeitliche Verfügbarkeit, die Sicherheitsanforderungen, wie insbesondere Regelungen zum Risikomanagement, und den Zugriffsschutz der für ELGA verwendeten Komponenten, wobei sichergestellt sein muss, dass Wartungsarbeiten protokolliert werden und dabei entweder nur verschlüsselte Daten eingesehen werden können oder ein Vier-Augen-Prinzip sichergestellt ist,
 - 6. Umfang und Detaillierungsgrad der Information sowie Mindestanforderungen für den Inhalt des Aushanges gemäß § 16 Abs. 4,
 - 7. jene Stellen, gegenüber denen der Widerspruch gemäß § 15 Abs. 2 zu erfolgen hat so rechtzeitig, dass der Teilnahme jedenfalls schon vor Inbetriebnahme von ELGA widersprochen werden kann und bei denen ELGA-Teilnehmer/innen Unterstützung bei der Wahrnehmung ihrer Teilnehmer/innen/rechte erhalten,
 - 8. die Einrichtung einer ELGA-Ombudsstelle gemäß § 17,
