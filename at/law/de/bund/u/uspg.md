@@ -23,7 +23,7 @@ language_status: "official"
 (3) Dieses Bundesgesetz regelt weiters die Einrichtung einer Anwendung, die Beschreibungen zu Informationsverpflichtungen für Bürgerinnen und Bürger oder Unternehmen enthält und sicherstellen soll, dass keine über das unbedingt notwendige Ausmaß hinausgehenden Verwaltungslasten aus Informationsverpflichtungen für Bürgerinnen und Bürger und Unternehmen verursacht werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40176566","since":"2016-02-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40192175","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes bedeutet:
@@ -35,26 +35,27 @@ language_status: "official"
 - 6. Anwendung: Unterstützung des elektronischen Datenverkehrs zwischen Teilnehmern; Anwendungen können Online-Anwendungen oder Webservices darstellen.
 - 7. USP-Administratorin/USP-Administrator: eine von einem Teilnehmer gemäß § 5 Abs. 1 Z 1 und 2 bevollmächtigte natürliche Person, die Rollen und Rechte für die Benutzerinnen/Benutzer und Webservicekonten dieses Teilnehmers verwaltet, andere USP-Administratorinnen/USP-Administratoren anlegen, ihnen alle oder Teile ihrer/seiner Aufgaben übertragen und selbst in den Anwendungen für den Teilnehmer tätig werden kann.
 - 8. Vertretungsmanagement: eine Funktion des Unternehmensserviceportals, die es Teilnehmern gemäß § 5 Abs. 1 technisch ermöglicht, für andere Teilnehmer gemäß § 5 Abs. 1 im Unternehmensserviceportal und nach Maßgabe der für die jeweilige Anwendung anzuwendenden Rechtsvorschriften in den im Unternehmensserviceportal eingebundenen Anwendungen und anderen Anwendungen für die der Zugang zu den hinterlegten Vollmachten ermöglicht wird, tätig zu werden.
+- 9. Melde- und Kommunikationsinfrastruktur: eine Funktion des Unternehmensserviceportals und des Bürgerserviceportals, die es Teilnehmern ermöglicht Anträge und Mitteilungen abzusenden und zu empfangen, und die das Anzeigemodul gemäß § 37b des Zustellgesetzes einbindet.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40176567","since":"2016-02-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40192176","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Einrichtung und Betrieb des Unternehmensserviceportals und Betrieb des Bürgerserviceportals**
-§ 3. (1) Die Bundesministerin/der Bundesminister für Finanzen hat die Bundesrechenzentrum GmbH zu beauftragen, ein Unternehmensserviceportal einzurichten und zu betreiben. Die Bundesministerin/der Bundesminister für Finanzen hat nähere Bedingungen für die Nutzung des Unternehmensserviceportals durch Verordnung festzulegen. Diese hat insbesondere die nähere Ausgestaltung der Registrierung von Teilnehmern gemäß § 5 Abs. 1 am Unternehmensserviceportal sowie der Rechte und Pflichten der Benutzerinnen/Benutzer und der USP-Administratorin/des USP-Administrators, der Nutzung der Meldeinfrastruktur und des Vertretungsmanagements des Unternehmensserviceportals zu enthalten.
+§ 3. (1) Die Bundesministerin/der Bundesminister für Finanzen hat die Bundesrechenzentrum GmbH zu beauftragen, ein Unternehmensserviceportal einzurichten und zu betreiben. Die Bundesministerin/der Bundesminister für Finanzen hat nähere Bedingungen für die Nutzung des Unternehmensserviceportals durch Verordnung festzulegen. Diese hat insbesondere die nähere Ausgestaltung der Registrierung von Teilnehmern gemäß § 5 Abs. 1 am Unternehmensserviceportal sowie der Rechte und Pflichten der Benutzerinnen/Benutzer und der USP-Administratorin/des USP-Administrators, der Nutzung der Melde- und Kommunikationsinfrastruktur und des Vertretungsmanagements des Unternehmensserviceportals zu enthalten.
 (2) Die Bundeskanzlerin/der Bundeskanzler hat das Internetserviceportal für Bürgerinnen und Bürger (Bürgerserviceportal) zu führen.
 (3) Jede Bundesministerin/jeder Bundesminister ist verpflichtet, innerhalb ihres/seines jeweiligen Wirkungsbereiches an der Einrichtung und am Betrieb des Unternehmensserviceportals durch Bereitstellung von Informationen und Unterstützung bei Transaktionen im Sinne des § 1 Abs. 1 sowie am Betrieb des Bürgerserviceportals (§ 1 Abs. 2) durch Bereitstellung von Information mitzuwirken.
 (3a) Teilnehmer gemäß § 5 Abs. 2 Z 1 und 2 können innerhalb ihres jeweiligen Wirkungsbereiches am Unternehmensserviceportal durch Bereitstellung von Informationen und Unterstützung bei Transaktionen mitwirken.
 (4) Die Bundesministerin/der Bundesminister für Finanzen kann zur Sicherstellung einer einheitlichen Vorgangsweise bei der Mitwirkung am Unternehmensserviceportal gemäß Abs. 3 im Einvernehmen mit der Bundeskanzlerin/dem Bundeskanzler durch Verordnung die näheren Bestimmungen insbesondere über Vorkehrungen zur Datensicherheit, zu Schnittstellen, zu Datenformaten sowie zur Informationsaufbereitung und -übermittlung regeln.
-(5) Die Bundeskanzlerin/der Bundeskanzler kann zur Sicherstellung einer einheitlichen Vorgangsweise bei der Mitwirkung am Bürgerserviceportal gemäß Abs. 3 im Einvernehmen mit der Bundesministerin/dem Bundesminister für Finanzen durch Verordnung die näheren Bestimmungen insbesondere zur Informationsaufbereitung und –übermittlung regeln.
+(5) Die Bundeskanzlerin/der Bundeskanzler kann zur Sicherstellung einer einheitlichen Vorgangsweise bei der Mitwirkung am Bürgerserviceportal gemäß Abs. 3 im Einvernehmen mit der Bundesministerin/dem Bundesminister für Finanzen durch Verordnung die näheren Bestimmungen insbesondere zur Informationsaufbereitung und -übermittlung regeln.
 (6) Bei der Einrichtung des Unternehmensserviceportals sind technische Voraussetzungen zu schaffen, die auch eine Einbeziehung von Anwendungen der Länder, Gemeinden und Sozialversicherungsträger ermöglichen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40176568","since":"2016-02-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 4","id":"NOR40192177","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Dienstleisterstellung des Betreibers des Unternehmensserviceportals**
 § 4. (1) Der Betreiber des Unternehmensserviceportals ist hinsichtlich der für die Authentifizierung und Identifikation der Benutzerinnen/Benutzer von im Unternehmensserviceportal eingebundenen Anwendungen gesetzlicher Dienstleister im Sinne des § 4 Z 5 und des § 10 Abs. 2 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, in der jeweils geltenden Fassung, für Teilnehmer gemäß § 5 Abs. 2 Z 1 und 2 und kann sich dabei eines weiteren Dienstleisters oder FinanzOnline als Authentifizierungsprovider bedienen. Die im Unternehmensserviceportal eingebundenen Anwendungen und die für diese zuständigen Teilnehmer gemäß § 5 Abs. 2 Z 1 und 2 sind gemäß § 10 des Datenschutzgesetzes 2000 festzulegen und von der Bundesministerin/vom Bundesminister für Finanzen im Internet kundzumachen.
 (2) Für Teilnehmer gemäß § 5 Abs. 2 Z 1 und 2 hat, insoweit sie gemäß § 3 Abs. 3a mitwirken, im Rahmen des Unternehmensserviceportals die Authentifizierung und Identifikation der Benutzerinnen und Benutzer unentgeltlich zu erfolgen sowie diesen Benutzerinnen und Benutzern direkter Zugang auf das Unternehmensserviceportal gewährt zu werden.
-(3) Teilnehmern gemäß § 5 Abs. 1 kann technisch ermöglicht werden, nach Maßgabe der anzuwendenden Rechtsvorschriften elektronisch Anträge und Mitteilungen über die Meldeinfrastruktur des Unternehmensserviceportals an jene Teilnehmer gemäß § 5 Abs. 2 abzusenden, die diese nutzen. Weitere Bestimmungen sind in der Verordnung gemäß § 3 Abs. 1 zu regeln.
+(3) Teilnehmern gemäß § 5 Abs. 1 kann technisch ermöglicht werden, nach Maßgabe der anzuwendenden Rechtsvorschriften elektronisch Anträge und Mitteilungen über die Melde- und Kommunikationsinfrastruktur des Unternehmensserviceportals an jene Teilnehmer gemäß § 5 Abs. 2 abzusenden und zu empfangen, die diese nutzen. Weitere Bestimmungen sind in der Verordnung gemäß § 3 Abs. 1 zu regeln.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40176569","since":"2016-02-01","amended_by":"BGBl. I Nr. 144/2015"} -->
@@ -89,13 +90,14 @@ können von der Teilnahme am Unternehmensserviceportal ausgeschlossen werden.
 § 7. Bei der Ausarbeitung von Entwürfen für ein Gesetz, eine Verordnung oder eine Maßnahme grundsätzlicher Art, welche eine Informationsverpflichtung für Bürgerinnen und Bürger oder Unternehmen enthalten soll, ist von der jeweils zuständigen Bundesministerin/vom jeweils zuständigen Bundesminister beim Betreiber der Informationsverpflichtungsdatenbank anzufragen, ob eine diesbezügliche oder ähnliche Informationsverpflichtung bereits von einem bestehenden Gesetz, von einer bestehenden Verordnung oder von einer bestehenden Maßnahme grundsätzlicher Art begründet wird. Diesfalls hat die mit der Ausarbeitung des Entwurfs betraute Bundesministerin/der mit der Ausarbeitung des Entwurfs betraute Bundesminister zu prüfen, ob eine gemeinsame Nutzung der Informationsverpflichtung möglich ist und gegebenenfalls dies ihrem/seinem Entwurf zugrunde zu legen. Ist eine gemeinsame Nutzung nicht möglich, so ist zu prüfen, ob die für seinen Entwurf erforderliche Informationsverpflichtung auf die bereits bestehende abgestimmt werden kann.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40176570","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 8","id":"NOR40192178","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Verweisungen und Inkrafttreten**
 § 8. (1) Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen, soweit in den einzelnen Verweisungen nicht auf eine bestimmte Fassung verwiesen wird.
 (2) Dieses Bundesgesetz tritt mit 1. Jänner 2010 in Kraft.
 (3) § 3 Abs. 1 und 3a, § 4 Abs. 1 und 2 sowie § 5 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 (4) § 2 Z 3, 6, 7 und 8, § 3 Abs. 1 und 3, § 4 Abs. 1 und 3 sowie § 5 Abs. 1 Z 2 und 3 in der Fassung des Budgetbegleitgesetzes 2016, BGBl. I Nr. 144/2015, treten mit 1. Februar 2016 in Kraft. Gleichzeitig verlieren die auf der Grundlage des § 3 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, erlassenen Nutzungsbedingungen ihre Gültigkeit.
+(5) § 2 Z 9, § 3 Abs. 1 letzter Satz und § 4 Abs. 3 in der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 40/2017, treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40106275","since":"2010-01-01"} -->
