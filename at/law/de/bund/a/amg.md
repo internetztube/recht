@@ -1574,7 +1574,7 @@ Dabei ist insbesondere Bedacht zu nehmen, dass jeglicher Anschein der unsachlich
 (2) Wird bei einer Kontrolle gemäß Abs. 1 festgestellt, oder erhält das Bundesamt für Sicherheit im Gesundheitswesen sonst davon Kenntnis, dass gegen die Bestimmungen dieses Abschnittes verstoßen wird, so hat es alle Maßnahmen zu verfügen, die zur Herstellung eines gesetzeskonformen Zustands erforderlich sind.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40148014","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
+<!-- {"label":"§ 57","id":"NOR40192290","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **VI. ABSCHNITT**
 **Vertrieb**
@@ -1592,8 +1592,9 @@ Dabei ist insbesondere Bedacht zu nehmen, dass jeglicher Anschein der unsachlich
 - 6. Einrichtungen des Österreichischen Bundesheeres, die der Arzneimittelversorgung des Bundesheeres dienen,
 - 6a. das Bundesministerium für Inneres, die ihm nachgeordneten Behörden und Betreuungseinrichtungen zur Notfallversorgung, Vorsorge und Betreuung von Einsätzen, sofern diese die Arzneimittel zur Erfüllung ihrer Aufgaben benötigen,
 - 7. Einrichtungen, die vorläufige gerichtliche Verwahrungen beziehungsweise Anhaltungen, gerichtliche Freiheitsstrafen beziehungsweise mit Freiheitsentziehung verbundene vorbeugende gerichtliche Maßnahmen vollziehen, sofern diese Arzneimittel zur Erfüllung ihrer Aufgaben benötigen,
-- 8. wissenschaftliche Institute und Untersuchungsanstalten der Gebietskörperschaften und der Universitäten und die Österreichische Agentur für Gesundheit und Ernährungssicherheit, sofern diese Arzneimittel zur Erfüllung ihrer Aufgaben benötigen, und
-- 9. organisierte Notarztdienste, sofern es sich um Suchtmittel handelt, die diese für ihre notärztliche Tätigkeit benötigen.
+- 8. wissenschaftliche Institute und Untersuchungsanstalten der Gebietskörperschaften und der Universitäten und die Österreichische Agentur für Gesundheit und Ernährungssicherheit, sofern diese Arzneimittel zur Erfüllung ihrer Aufgaben benötigen,
+- 9. organisierte Notarztdienste, sofern es sich um Suchtmittel handelt, die diese für ihre notärztliche Tätigkeit benötigen, und
+- 10. über einen mit Fragen des Suchtgiftmissbrauchs hinreichend vertrauten Arzt verfügende Einrichtungen nach § 15 des Suchtmittelgesetzes, BGBl. I Nr. 112/1997, zur evidenzbasierten und qualitätsgesicherten Betreuung von Klienten im Rahmen von Maßnahmen zur Schadenminimierung, ausgenommen suchtmittelhaltige Arzneimittel.
 (2) An Krankenanstalten ohne Anstaltsapotheke dürfen vom Hersteller, Depositeur oder Arzneimittel-Großhändler abgegeben werden:
 - 1. Vollblutkonserven, Suspensionen zellulärer oder korpuskulärer Blutbestandteile, Einzelspenderzubereitungen,
 - 2. natives menschliches oder tierisches Gewebe.
@@ -1696,15 +1697,16 @@ abgegeben werden.
 (8) Die Tätigkeit in der Abgrenzungskommission ist ehrenamtlich. Allfällige Reisekosten sind den Mitgliedern der Abgrenzungskommission oder deren Stellvertretern nach der höchsten Gebührenstufe der Reisegebührenvorschrift 1955 zu ersetzen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40107426","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
+<!-- {"label":"§ 61","id":"NOR40192291","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Abgabe in Handelspackungen**
 § 61. (1) Arzneispezialitäten dürfen nur in den vom Hersteller oder Depositeur vorgesehenen Handelspackungen abgegeben werden. Hievon sind ausgenommen:
 - 1. die Abgabe auf Grund besonderer Anordnung durch den Arzt, Zahnarzt oder Tierarzt,
 - 2. die Abgabe in Anstaltsapotheken für den Bedarf der von ihr zu versorgenden Krankenanstalt,
 - 3. die Abgabe von Fütterungsarzneimitteln bei Losebelieferung,
-- 4. die Abgabe von medizinischen Gasen, und
-- 5. die Abgabe durch Apotheken nach Neuverblisterung auf Grund besonderer Anordnung durch den Arzt oder im Auftrag des Patienten.
+- 4. die Abgabe von medizinischen Gasen,
+- 5. die Abgabe durch Apotheken nach Neuverblisterung auf Grund besonderer Anordnung durch den Arzt oder im Auftrag des Patienten und
+- 6. die Abgabe nach § 57 Abs. 1 Z 10 durch Einrichtungen nach § 15 des Suchtmittelgesetzes.
 (2) Bei der Abgabe nach Abs. 1 Z 1 ist vorzusorgen, daß jederzeit Art und Menge der Arzneispezialität festgestellt werden können.
 (3) Bei der Abgabe nach Abs. 1 Z 3 und 4 ist dem Verbraucher oder Anwender ein Begleitpapier zu übergeben, das den Text der Kennzeichnung (§§ 17 und 17a) und der Gebrauchsinformation (§§ 16 und 16a) enthalten muss.
 
@@ -2606,7 +2608,7 @@ abgegeben werden und
 (5) Arzneimittelvermittler, die ihre Tätigkeit vor Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2013 begonnen haben, müssen sich innerhalb von zwei Monaten nach Kundmachung des Bundesgesetzes BGBl. I Nr. 48/2013 beim Bundesamt für Sicherheit im Gesundheitswesen gemäß § 71a registrieren lassen.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40153275","since":"2013-08-03","amended_by":"BGBl. I Nr. 162/2013"} -->
+<!-- {"label":"§ 95","id":"NOR40192292","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 § 95. (1) Dieses Bundesgesetz tritt ein Jahr nach dem seiner Kundmachung folgenden Monatsersten in Kraft.
 (2) § 1 Abs. 3 Z 7 bis 10, § 1 Abs. 11 bis 14, § 2 Abs. 2, § 2 Abs. 6 Z 1, § 2 Abs. 7, § 2 Abs. 8 bis 11, § 2 Abs. 20, § 4 Abs. 2 Z 1, § 5, der Einleitungssatz des § 7 Abs. 1, § 7 Abs. 1 Z 5, § 7 Abs. 2 Z 15, § 7 Abs. 3 bis 5, § 8 Abs. 1, § 8 Abs. 2 Z 8, § 8 Abs. 3 Z 8 und 9, § 9a, § 10, § 11 Abs. 1 und 2, § 11 Abs. 2a Z 1, § 11 Abs. 3 Z 1, § 11 Abs. 4, § 11 Abs. 8, § 11 Abs. 9 Z 1, § 11c, § 12 Abs. 1 Z 3, § 14 Z 1, § 15 Abs. 1 Z 2 und 3, § 15 Abs. 1 Z 6 bis 19, § 15 Abs. 3, § 15a Abs. 1, § 15a Abs. 3, § 15a Abs. 4, der Einleitungssatz des § 16a Abs. 1, der Einleitungssatz des § 17 Abs. 1, § 17a Abs. 3, § 18, § 19, § 19a, §§ 21 bis 21b, § 22 Abs. 1 Z 6, § 22 Abs. 1 Z 11, § 22 Abs. 1 Z 13, § 23, § 24 Abs. 8, § 25 Abs. 1, § 26, § 26a, § 32 Abs. 1 Z 11, § 40 Abs. 2 Z 1 und 2, § 47 Abs. 8, § 48, § 49 Abs. 2 Z 1, § 49 Abs. 3 Z 5a, § 49 Abs. 11, § 56, § 57 Abs. 1 Z 2 und 3, § 57 Abs. 8, § 57 Abs. 10, § 59 Abs. 3 und 4, § 59 Abs. 8, § 60 Abs. 2 Z 3, § 60 Abs. 2 Z 7, § 61 Abs. 1 Z 2 bis 4, § 61 Abs. 3, § 62 Abs. 3 Z 1a, § 72 Abs. 4 Z 2 lit. e, § 79, § 83 Z 1 bis 3, § 83 Z 10, § 84 Z 3, § 84 Z 5a und 5b, § 84 Z 6a, § 84 Z 7 und 7a, § 89 Abs. 4 und 5, § 92, § 94a Abs. 3 und 4 und § 94b in der Fassung des Bundesgesetzes BGBl. Nr. 379/1996 treten mit dem der Kundmachung des Bundesgesetzes BGBl. Nr. 379/1996 folgenden Monatsersten in Kraft.
@@ -2632,6 +2634,7 @@ abgegeben werden und
 (11) § 5a, § 68a, § 76a Abs. 1 und 7, § 76b Abs. 1, § 84a, § 84b, § 87 in der Fassung BGBl. I Nr. 115/2008, treten mit 1. August 2008 in Kraft; wird dieses Bundesgesetz nach dem 31. Juli 2008 kundgemacht, mit Ablauf des Tages der Kundmachung.
 (12) Die §§ 48 Abs. 2 und 86 Abs. 4 Z 9 in der Fassung des Tierversuchsrechtsänderungsgesetzes, BGBl. I Nr. 114/2012, treten mit 1. Jänner 2013 in Kraft.
 (13) §§ 10 Abs. 3, 4, 6, 13, 14 und 15, 15 Abs. 6, 20 Abs. 3a, 24, 24a, 25, 25a, 83 Abs. 1 Z 4, 84 Abs. 1 Z 5, 12, 14 und 15 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2013 treten mit 4. August 2013 in Kraft; gleichzeitig tritt § 84 Abs.1 Z 11 außer Kraft.
+(14) § 57 Abs. 1 Z 8 bis 10 und § 61 Abs. 1 Z 4 bis 6 in der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 40/2017, treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 95a
 <!-- {"label":"§ 95a","id":"NOR40027594","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
