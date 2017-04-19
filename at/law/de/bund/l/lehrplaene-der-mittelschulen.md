@@ -43,7 +43,7 @@ language_status: "official"
 Die im Fünften Teil der Anlage 1 enthaltenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 36/2012, bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40181122","since":"2016-09-01","amended_by":"BGBl. II Nr. 113/2016"} -->
+<!-- {"label":"Anl. 1","id":"NOR40192800","since":"2017-04-19","amended_by":"BGBl. II Nr. 111/2017"} -->
 
 **Anlage 1**
 **LEHRPLAN DER NEUEN MITTELSCHULE**
@@ -535,7 +535,7 @@ i) Bemerkungen zu den Stundentafeln:
 **(Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)**
 **Folgende Lehrpläne sind sinngemäß mit der Maßgabe anzuwenden, dass die jeweiligen Bestimmungen für die Hauptschulen und die Unterstufe der allgemein bildenden höheren Schule bzw. die 5. bis 8. Schulstufe zur Anwendung kommen:**
 - 1. Katholischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der geltenden Fassung.
 - 2. Evangelischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 201/2002.
 - 3. Altkatholischer Religionsunterricht
