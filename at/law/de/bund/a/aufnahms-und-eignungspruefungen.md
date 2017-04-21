@@ -13,62 +13,38 @@ language_status: "official"
 # Aufnahms- und Eignungsprüfungen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40140168","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
+<!-- {"label":"§ 1","id":"NOR40192733","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
 
 **1. ABSCHNITT**
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
-§ 1. Diese Verordnung gilt für die an öffentlichen und mit dem Öffentlichkeitsrecht ausgestatteten höheren Anstalten der Lehrerbildung und der Erzieherbildung, berufsbildenden mittleren und höheren Schulen, allgemeinbildenden höheren Schulen, Schulen für Berufstätige sowie an den Sonderformen der Hauptschule, der Neuen Mittelschule und der allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der musischen oder sportlichen Ausbildung durchzuführenden Aufnahms- und Eignungsprüfungen.
+§ 1. Diese Verordnung gilt für die an öffentlichen und mit dem Öffentlichkeitsrecht ausgestatteten berufsbildenden mittleren und höheren Schulen, allgemeinbildenden höheren Schulen, Schulen für Berufstätige sowie an den Sonderformen der Hauptschule, der Neuen Mittelschule und der allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der musischen oder sportlichen Ausbildung durchzuführenden Aufnahms- und Eignungsprüfungen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12127019","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
+<!-- {"label":"§ 2","id":"NOR40192734","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
 
 **Zweck der Aufnahms- und Eignungsprüfung**
-§ 2. Die Aufnahms- und Eignungsprüfung dient der Feststellung, ob der Aufnahmsbewerber die Eignung für die betreffende Schule (§ 1) aufweist. Die geistige Eignung ist nach den §§ 4 bis 13, 15 bis 19, 21 bis 28, 30 bis 38, 40 bis 44 und 52 bis 54, die körperliche Eignung nach den §§ 14a und 46 bis 50 und die Eignung in künstlerischer Hinsicht nach § 20 festzustellen.
+§ 2. Die Aufnahms- und Eignungsprüfung dient der Feststellung, ob der Aufnahmsbewerber die Eignung für die betreffende Schule (§ 1) aufweist. Die geistige Eignung ist nach den §§ 4 bis 13, 15 bis 19, 21 bis 28, 30 bis 38 und 40 bis 44, die körperliche Eignung nach den §§ 14a und 46 bis 50 und die Eignung in künstlerischer Hinsicht nach § 20 festzustellen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40084819","since":"2006-11-22","amended_by":"BGBl. II Nr. 440/2006"} -->
+<!-- {"label":"§ 4","id":"NOR40192735","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
 
 **2. ABSCHNITT**
-**Eignungsprüfung an den Anstalten der Lehrerbildung und der Erzieherbildung**
+**Eignungsprüfung an den Bildungsanstalten für Elementarpädagogik und an den Bildungsanstalten für Sozialpädagogik (einschließlich der Kollegs)**
 **Umfang der Eignungsprüfung**
-§ 4. Die Eignungsprüfung an den Bildungsanstalten für Kindergartenpädagogik und an den Bildungsanstalten für Sozialpädagogik hat zu umfassen:
-- 1. eine praktische Prüfung,
-- 2. schriftliche Prüfungen,
-- 3. nach Maßgabe des § 5 Abs. 2 mündliche Prüfungen.
+§ 4. Die Eignungsprüfung an den Bildungsanstalten für Elementarpädagogik, den Bildungsanstalten für Sozialpädagogik, den Kollegs für Elementarpädagogik und den Kollegs für Sozialpädagogik hat eine praktische Prüfung zu umfassen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40140169","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40192736","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
 
-**Prüfungsgebiete der Eignungsprüfungen an den Bildungsanstalten für Kindergartenpädagogik und den Bildungsanstalten für Sozialpädagogik**
-§ 5. (1) Im Rahmen der Eignungsprüfung ist eine praktische Prüfung abzulegen. Die praktische Prüfung ist an jener Schule abzulegen, an welcher die Aufnahme angestrebt wird und dient der Feststellung, ob der Aufnahmsbewerber für die Anforderungen der zu vermittelnden berufsspezifischen Ausbildungsinhalte hinsichtlich
+**Prüfungsgebiete der Eignungsprüfungen**
+§ 5. (1) Als Eignungsprüfung ist eine praktische Prüfung abzulegen. Die praktische Prüfung ist an jener Schule abzulegen, an welcher die Aufnahme angestrebt wird, und dient der Feststellung, ob die Aufnahmswerberin oder der Aufnahmsbewerber für die Anforderungen der zu vermittelnden berufsspezifischen Ausbildungsinhalte hinsichtlich
 - 1. der musikalischen Bildbarkeit, insbesondere der Fähigkeit zum Erfassen und Nachvollziehen von Rhythmen und Melodien sowie der Voraussetzung für die Erlernung der im Lehrplan vorgesehenen Instrumente,
 - 2. der Fähigkeit zu schöpferischem Gestalten,
 - 3. der körperlichen Gewandtheit und Belastbarkeit sowie
 - 4. der Kontakt- und Kommunikationsfähigkeit
 geeignet ist. Die Arbeitszeit darf insgesamt vier Stunden nicht überschreiten.
-(2) Im Rahmen der Eignungsprüfung an den Bildungsanstalten für Kindergartenpädagogik und an den Bildungsanstalten für Sozialpädagogik ist eine schriftliche Prüfung abzulegen:
-- 1. in Deutsch,
-- 2. in Lebender Fremdsprache,
-- 3. in Mathematik.
-Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist im jeweiligen Prüfungsgebiet eine mündliche Prüfung abzulegen.
-(3) Die schriftlichen Prüfungen in Deutsch, Lebender Fremdsprache und Mathematik entfallen, wenn diese Pflichtgegenstände
-- 1. in der 4. Klasse der allgemein bildenden höheren Schule oder
-- 2. in der I. Leistungsgruppe der Hauptschule zumindest mit „Genügend“ oder in der II. Leistungsgruppe der Hauptschule zumindest mit „Gut“ beurteilt worden sind oder in der II. Leistungsgruppe der Hauptschule mit „Befriedigend“ beurteilt worden sind und die Klassenkonferenz der Hauptschule feststellt, dass der Schüler auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der höheren Anstalten der Lehrerbildung und der Erzieherbildung genügen wird oder
-- 3. in der Neuen Mittelschule nach dem Bildungsziel der Vertiefung beurteilt worden sind oder, sofern dies auf (nur) einen dieser Gegenstände nicht zutrifft, die Klassenkonferenz der Neuen Mittelschule feststellt, dass der Schüler mit großer Wahrscheinlichkeit den Anforderungen einer höheren Schule genügen wird.
-(4) Die Termine für
-- 1. die praktische Prüfung,
-- 2. die schriftlichen Prüfungen sowie
-- 3. die allenfalls mündlichen Prüfungen
-werden nach den organisatorischen Erfordernissen des Aufnahmsverfahrens durch die Schulbehörde erster Instanz gemäß § 9 der Verordnung über das Verfahren zur Aufnahme in Schulen, BGBl. II Nr. 317/2006, in der geltenden Fassung festgelegt.
-(5) Auf die Arbeitszeit der schriftlichen und mündlichen Prüfungen findet § 35 Anwendung.
-(6) Die Aufgaben für die schriftliche und die mündliche Prüfung gemäß Abs. 2 sind dem Bereich des Lehrstoffes der I. Leistungsgruppe der 4. Klasse der Hauptschule zu entnehmen.
-
-## § 6
-<!-- {"label":"§ 6","id":"NOR40084821","since":"2006-11-22"} -->
-
-**Prüfungsgebiete der Eignungsprüfung für Kollegs an Bildungsanstalten für Kindergartenpädagogik und für Kollegs an Bildungsanstalten für Sozialpädagogik**
-§ 6. Im Rahmen der Eignungsprüfung ist eine praktische Prüfung gemäß § 5 Abs. 1 abzulegen.
+(2) Die Termine für die praktische Prüfung werden nach den organisatorischen Erfordernissen des Aufnahmsverfahrens durch die zuständige Schulbehörde gemäß § 9 der Aufnahmsverfahrensverordnung, BGBl. II Nr. 317/2006, festgelegt.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12119896","since":"1975-06-05"} -->
@@ -76,57 +52,34 @@ werden nach den organisatorischen Erfordernissen des Aufnahmsverfahrens durch di
 **Auswahl der Aufgabenstellungen**
 § 8. Die für die einzelnen Prüfungsgebiete fachlich zuständigen Prüfer haben einen Vorschlag für die Aufgabenstellungen auszuarbeiten und diesen dem Schulleiter und den übrigen Prüfern zur Kenntnis zu bringen. Die Aufgabenstellungen sind sodann in einer vom Schulleiter einzuberufenden Konferenz der Prüfer festzusetzen. Die Übergabe der Vorschläge an den Schulleiter und die übrigen Prüfer hat so zeitgerecht vor der Abhaltung der Konferenz zu erfolgen, daß diesen ein angemessener Zeitraum zur Verfügung steht, um sich mit den Vorschlägen vertraut machen zu können.
 
-## § 9
-<!-- {"label":"§ 9","id":"NOR12119897","since":"1975-06-05"} -->
-
-**Durchführung der schriftlichen Prüfung**
-§ 9. (1) Der Schulleiter hat die für die ordnungsgemäße Durchführung der schriftlichen Prüfung notwendigen Vorkehrungen, wie die Aufsichtsführung durch Lehrer in jedem Prüfungsraum, zu treffen; dabei ist auf die Zahl der Prüfungskandidaten Bedacht zu nehmen.
-(2) Die Aufgabenstellungen sind den Prüfungskandidaten vor Beginn der schriftlichen Prüfung in vervielfältigter Form vorzulegen, ausgenommen kurze und einfache Themenstellungen (z. B. Aufsatzthemen). Die für die Vorlage der Aufgabenstellungen verwendete Zeit ist in die Arbeitszeit nicht einzurechnen.
-(3) Die Prüfungskandidaten sind vor Beginn der schriftlichen Prüfung auf die Folgen des Gebrauches unerlaubter Hilfsmittel oder Hilfen gemäß Abs. 4 hinzuweisen.
-(4) Vorgetäuschte Leistungen (z. B. wegen Gebrauches unerlaubter Hilfsmittel oder Hilfen) sind nicht zu beurteilen; in diesem Fall darf die schriftliche Prüfung in dem betreffenden Prüfungsgebiet im nächstfolgenden Prüfungstermin mit neuer Aufgabenstellung nochmals abgelegt werden.
-(5) Unerlaubte Hilfsmittel, deren sich der Prüfungskandidat bedienen könnte, sind diesem abzunehmen, dem Prüfungsprotokoll anzuschließen und nach dem betreffenden Prüfungstermin zurückzugeben.
-(6) Das Verlassen des Prüfungsraumes während der schriftlichen Prüfung ist nur in dringenden Fällen und nur einzeln zu gestatten; das Verlassen jenes Teiles des Schulgebäudes, in dem die Prüfung stattfindet, ist erst nach Ablieferung der Prüfungsarbeit zulässig. Bis zum Abschluß der Prüfung dürfen weder Arbeiten noch Teile davon oder Abschriften aus dem Prüfungsraum fortgenommen werden.
-(7) Jeder Prüfungskandidat hat nach Beendigung der Prüfungsarbeit diese, alle Entwürfe und Aufzeichnungen abzugeben und den Prüfungsraum unverzüglich zu verlassen.
-(8) Über den Verlauf der Prüfung hat der jeweils aufsichtsführende Lehrer ein Protokoll zu führen, in dem Beginn und Ende der Aufsicht, Beginn und Ende der Abwesenheit einzelner Prüfungskandidaten vom Prüfungsraum, der Zeitpunkt der Ablieferung der einzelnen Prüfungsarbeiten, die Anzahl der Beilagen sowie etwaige besondere Vorkommnisse, insbesondere solche nach Abs. 4 und 5, zu vermerken sind.
-(9) Tritt während der Prüfung ein unvorhergesehenes Ereignis ein, das die körperliche Sicherheit oder die Gesundheit der Prüfungskandidaten gefährdet oder den ordnungsgemäßen Ablauf der Prüfung schwerwiegend beeinträchtigt, so ist die Prüfung unverzüglich abzubrechen. In diesem Falle ist die Prüfung im selben Prüfungstermin mit neuer Aufgabenstellung nochmals durchzuführen.
-(10) Die schriftliche Prüfung ist an einem Tag durchzuführen. Sie darf nicht vor 7.30 Uhr beginnen und hat spätestens um 17.00 Uhr zu enden. Zwischen den schriftlichen Teilprüfungen ist eine angemessene Pause vorzusehen.
-
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40084822","since":"2006-11-22","amended_by":"BGBl. II Nr. 440/2006"} -->
+<!-- {"label":"§ 10","id":"NOR40192737","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
 
-**Durchführung der mündlichen und der praktischen Prüfung**
+**Durchführung der praktischen Prüfung**
 § 10. (Anm.: Abs. 1 aufgehoben durch BGBl. II Nr. 440/2006)
-(2) Der Schulleiter hat die für die ordnungsgemäße Durchführung der mündlichen und der praktischen Prüfung notwendigen Vorkehrungen zu treffen.
-(3) Im Rahmen einer mündlichen Teilprüfung dürfen zur selben Zeit nicht mehrere Prüfungskandidaten geprüft werden, doch ist während einer mündlichen Teilprüfung eines Prüfungskandidaten die Ausgabe von Aufgaben an andere Prüfungskandidaten zur Vorbereitung zulässig.
+(2) Der Schulleiter hat die für die ordnungsgemäße Durchführung der praktischen Prüfung notwendigen Vorkehrungen zu treffen.
+(Anm.: Abs. 3 aufgehoben durch Z 8, BGBl. I Nr. 114/2017)
 (4) Im Rahmen der praktischen Prüfung ist die Prüfung mehrerer Prüfungskandidaten, sofern es die Eigenart des Prüfungsgebietes ermöglicht, zulässig.
 (5) Bedient sich ein Prüfungskandidat bei der Lösung einer Aufgabe unerlaubter Hilfsmittel oder Hilfen, ist die betreffende Aufgabe nicht zu beurteilen und eine neue Aufgabe zu stellen.
-(6) Die dem Prüfungskandidaten im Rahmen der mündlichen und der praktischen Prüfung gestellten Aufgaben sind im Prüfungsprotokoll zu vermerken.
-
-## § 11
-<!-- {"label":"§ 11","id":"NOR12119899","since":"1976-06-05"} -->
-
-§ 11. (1) Dem Prüfungskandidaten sind im Rahmen der mündlichen Prüfung in jedem Prüfungsgebiet zwei voneinander unabhängige Aufgaben vorzulegen.
-(2) Ergibt sich aus der Lösung der Aufgaben keine sichere Beurteilungsgrundlage, so hat der Prüfer eine weitere Aufgabe zu stellen.
-(3) Zur Vorbereitung auf jede Aufgabe ist dem Prüfungskandidaten eine angemessene Frist einzuräumen.
-(4) Für die Prüfung ist jeweils nicht mehr Zeit zu verwenden, als für die Gewinnung einer sicheren Beurteilung erforderlich ist. Die Prüfungszeit darf für ein Prüfungsgebiet 20 Minuten nicht überschreiten, sofern nicht eine weitere Frage gemäß Abs. 2 gestellt wurde.
+(6) Die dem Prüfungskandidaten im Rahmen der praktischen Prüfung gestellten Aufgaben sind im Prüfungsprotokoll zu vermerken.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40084823","since":"2006-11-22","amended_by":"BGBl. II Nr. 440/2006"} -->
+<!-- {"label":"§ 12","id":"NOR40192738","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
 
 **Beurteilung der Leistungen bei der Eignungsprüfung**
-§ 12. (1) Die Leistungen des Prüfungskandidaten bei der Eignungsprüfung sind bei jedem Prüfungsgebiet vom Prüfer zu beurteilen (Einzelbeurteilungen). Grundlage der Beurteilung der Leistungen sind die vom Prüfungskandidaten bei der Lösung der Aufgabe erwiesene Kenntnis des Prüfungsgebietes und Eigenständigkeit im Denken. Im Übrigen finden die Bestimmungen des § 11 Abs. 2, 5 bis 7 und 9, des § 12 Abs. 1 Z 4, der §§ 13, 14 und 15 sowie des § 16 Abs. 1 Z 1, 2 und 4 und Abs. 2 der Leistungsbeurteilungsverordnung, BGBl. Nr. 371/1974, in der geltenden Fassung Anwendung. Wird die praktische Prüfung vor den schriftlichen Prüfungen bzw. allfälligen mündlichen Prüfungen abgelegt und wird diese mit „Nicht genügend“ beurteilt, so ist diese Einzelbeurteilung unverzüglich dem Prüfungskandidaten bekannt zu geben.
+§ 12. (1) Die Leistungen der Prüfungskandidatin oder des Prüfungskandidaten bei der praktischen Eignungsprüfung sind bei jedem Prüfungsteil gemäß § 5 Abs. 1 Z 1 bis 4 von der Prüferin oder dem Prüfer zu beurteilen (Einzelbeurteilungen). Grundlage der Beurteilung der Leistungen sind die von der Prüfungskandidatin oder dem Prüfungskandidaten bei der Lösung der Aufgabe erwiesene Kenntnis des Prüfungsgebietes und Eigenständigkeit im Denken. Im Übrigen sind die Bestimmungen des § 11 Abs. 2 und 5 bis 9, des § 12 Abs. 1 Z 4 sowie der §§ 13 und 14 der Leistungsbeurteilungsverordnung, BGBl. Nr. 371/1974, anzuwenden.
 (2) Auf Grund der Prüfungsergebnisse nach Abs. 1 ist unter Berücksichtigung der bisherigen Schulleistungen in einer Konferenz der Prüfer unter dem Vorsitz des Schulleiters mit unbedingter Mehrheit der abgegebenen Stimmen festzusetzen, ob der Prüfungskandidat die Prüfung „bestanden“ oder wegen mangelnder Eignung „nicht bestanden“ hat (Gesamtbeurteilung). Bei Stimmengleichheit entscheidet der Schulleiter.
-(3) Zur Festsetzung der Gesamtbeurteilung sind die überprüften schriftlichen Prüfungsarbeiten und die den Prüfungskandidaten im Rahmen der mündlichen und der praktischen Prüfung gestellten Aufgaben allen Prüfern und dem Schulleiter zu Beginn der gemäß Abs. 2 abzuhaltenden Konferenz zugänglich zu machen.
+(Anm.: Abs. 3 aufgehoben durch Z 11, BGBl. I Nr. 114/2017)
 (4) Die von der Konferenz der Prüfer (Abs. 2) festgesetzte Gesamtbeurteilung der Leistungen des Prüfungskandidaten ist diesem bekannt zu geben. Hat der Prüfungskandidat die Prüfung bestanden und wird er in die Schule aufgenommen, ist ihm die Gesamtbeurteilung zugleich mit der Aufnahme durch Anschlag an der Amtstafel der Schule oder in anderer geeigneter Weise bekannt zu geben. Hat der Prüfungskandidat die Prüfung nicht bestanden oder zwar bestanden, kann aber wegen Platzmangels oder mangels körperlicher Eignung nicht in die Schule aufgenommen werden, sind ihm die Einzelbeurteilungen sowie die Gesamtbeurteilung zugleich mit der Ablehnung der Aufnahme auf sein Verlangen schriftlich bekannt zu geben.
 (5) Die Einzelbeurteilungen (Abs. 1) und die Gesamtbeurteilung (Abs. 2) sind in das Prüfungsprotokoll aufzunehmen. Das Prüfungsprotokoll ist vom Vorsitzenden und von allen Prüfern zu unterfertigen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12119901","since":"1976-06-05"} -->
+<!-- {"label":"§ 13","id":"NOR40192739","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
 
 **Verhinderung und Rücktritt des Prüfungskandidaten**
-§ 13. (1) Ist ein Prüfungskandidat an der Ablegung einer schriftlichen Prüfungsarbeit (schriftlichen Teilprüfung) verhindert, darf er die betreffende schriftliche Teilprüfung in dem auf den Wegfall des Verhinderungsgrundes nächstfolgenden Prüfungstermin mit neuer Aufgabenstellung nachholen. Der Prüfungskandidat darf zu der anderen schriftlichen Teilprüfung und zur mündlichen Prüfung antreten, soweit das Prüfungsgebiet einer mündlichen Teilprüfung nicht auch Prüfungsgebiet der schriftlichen Teilprüfung, bei der der Prüfungskandidat verhindert war, ist. Im Prüfungsgebiet, in dem bei der schriftlichen Teilprüfung die Verhinderung bestand, darf die mündliche Teilprüfung erst im nächstfolgenden Prüfungstermin nach Nachholung der versäumten schriftlichen Teilprüfung abgelegt werden. Beurteilte schriftliche und mündliche Teilprüfungen behalten hiebei ihre Gültigkeit.
-(2) Ist ein Prüfungskandidat an der Ablegung einer mündlichen oder praktischen Teilprüfung in dem für die mündliche bzw. praktische Prüfung des betreffenden Termines vorgesehenen Zeitraum verhindert, so darf er die betreffende Teilprüfung in dem auf den Wegfall des Verhinderungsgrundes nächstfolgenden Prüfungstermin mit neuer Aufgabenstellung nachholen. Beurteilte schriftliche, mündliche oder praktische Teilprüfungen behalten hiebei ihre Gültigkeit. Ist ein Prüfungskandidat jedoch nur vorübergehend verhindert, ist ihm nach Möglichkeit Gelegenheit zur Fortsetzung der mündlichen bzw. praktischen Prüfung, erforderlichenfalls unter neuer Aufgabenstellung, zu geben.
-(3) Die Abs. 1 und 2 erster und zweiter Satz finden sinngemäß auf jene Fälle Anwendung, in denen der Prüfungskandidat von einer schriftlichen, einer mündlichen oder einer praktischen Teilprüfung zurücktritt. Nach Entgegennahme der Aufgabenstellung ist der Rücktritt nicht mehr zulässig; die betreffende Teilprüfung ist zu beurteilen.
+§ 13. (Anm.: Abs. 1 aufgehoben durch Z 12, BGBl. I Nr. 114/2017)
+(2) Ist eine Prüfungskandidatin oder ein Prüfungskandidat an der Ablegung der praktischen Prüfung oder eines Prüfungsteils der praktischen Prüfung verhindert, so darf sie oder er die praktische Prüfung oder den betreffenden Prüfungsteil in dem auf den Wegfall des Verhinderungsgrundes nächstfolgenden Prüfungstermin mit neuer Aufgabenstellung nachholen. Bereits erfolgte Einzelbeurteilungen (§ 12 Abs. 1) behalten hiebei ihre Gültigkeit. Ist eine Prüfungskandidatin oder ein Prüfungskandidat jedoch nur vorübergehend verhindert, ist ihr oder ihm nach Möglichkeit Gelegenheit zur Fortsetzung der praktischen Prüfung, erforderlichenfalls unter neuer Aufgabenstellung, zu geben.
+(3) Abs. 2 erster und zweiter Satz ist sinngemäß auf jene Fälle anzuwenden, in denen die Prüfungskandidatin oder der Prüfungskandidat von der praktischen Prüfung oder von einem Prüfungsteil der praktischen Prüfung zurücktritt. Nach Entgegennahme der Aufgabenstellung ist der Rücktritt nicht mehr zulässig; die Prüfung bzw. der betreffende Prüfungsteil ist zu beurteilen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12119902","since":"1976-06-05"} -->
@@ -136,17 +89,11 @@ werden nach den organisatorischen Erfordernissen des Aufnahmsverfahrens durch di
 (2) Das Zeugnisformular für das Zeugnis über die Eignungsprüfung ist entsprechend der einen Bestandteil dieser Verordnung bildenden Anlage 1 zu gestalten.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR12127023","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
+<!-- {"label":"§ 14a","id":"NOR40192740","since":"2017-04-21"} -->
 
 **Feststellung der körperlichen Eignung im Rahmen der Eignungsprüfung**
-§ 14a. (1) Zur Feststellung der körperlichen Eignung des Aufnahmsbewerbers ist im Rahmen der Eignungsprüfung an den Bildungsanstalten für Kindergartenpädagogik und den Bildungsanstalten für Sozialpädagogik eine schulärztliche Untersuchung durchzuführen, in deren Rahmen auch eine Aussage über den Grad etwaiger Sprachfehler und deren Behebbarkeit zu treffen ist. Hilfsbefunde von Fachärzten bzw. von Diplomierten Logopäden können eingeholt werden. Bei unbehebbaren Sprachfehlern ist die körperliche Eignung nicht gegeben.
+§ 14a. (1) Zur Feststellung der körperlichen Eignung des Aufnahmsbewerbers ist im Rahmen der Eignungsprüfung eine schulärztliche Untersuchung durchzuführen, in deren Rahmen auch eine Aussage über den Grad etwaiger Sprachfehler und deren Behebbarkeit zu treffen ist. Hilfsbefunde von Fachärzten bzw. von Diplomierten Logopäden können eingeholt werden. Bei unbehebbaren Sprachfehlern ist die körperliche Eignung nicht gegeben.
 (2) Sofern die Feststellung gemäß Abs. 1 ergibt, daß der Aufnahmsbewerber körperlich nicht geeignet ist, ist ihm dies zugleich mit der Bekanntgabe der Gesamtbeurteilung (§ 12 Abs. 4) schriftlich mitzuteilen.
-
-## § 14b
-<!-- {"label":"§ 14b","id":"NOR12128722","since":"1999-05-01"} -->
-
-**Berechtigungen**
-§ 14b. Die erfolgreiche Ablegung einer Eignungsprüfung gemäß § 4 und § 5 an einer Bildungsanstalt für Kindergartenpädagogik sowie einer Bildungsanstalt für Sozialpädagogik gilt als Aufnahmsprüfung im entsprechenden Prüfungsgebiet für alle berufsbildenden mittleren (einschließlich der Forstfachschule) und höheren Schulen sowie in die 5. Klasse einer allgemein bildenden höheren Schule.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40140170","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
@@ -170,10 +117,24 @@ Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist i
 (2) Die Aufgaben für die schriftliche und die mündliche Prüfung gemäß Abs. 1 sind für die berufsbildenden mittleren Schulen dem Bereich des Lehrstoffes der II. Leistungsgruppe der 4. Klasse der Hauptschule, für die berufsbildenden höheren Schulen dem Bereich des Lehrstoffes der I. Leistungsgruppe der 4. Klasse der Hauptschule zu entnehmen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12127026","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
+<!-- {"label":"§ 17","id":"NOR40192741","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
 
-**Auswahl der Aufgabenstellungen, Durchführung der schriftlichen Prüfung und die Verhinderung und Rücktritt des Prüfungskandidaten**
-§ 17. Auf die Auswahl der Aufgabenstellungen, Durchführung der schriftlichen Prüfung und die Verhinderung und den Rücktritt des Prüfungskandidaten von der Aufnahmsprüfung findet § 8, § 9 Abs. 1 bis 9 und § 13 Anwendung.
+**Auswahl der Aufgabenstellungen**
+§ 17. Auf die Auswahl der Aufgabenstellungen ist § 8 anzuwenden.
+
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR40192758","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
+
+**Durchführung der schriftlichen Prüfung**
+§ 17a. (1) Die Schulleiterin oder der Schulleiter hat die für die ordnungsgemäße Durchführung der schriftlichen Prüfung notwendigen Vorkehrungen, wie die Aufsichtsführung durch Lehrerinnen oder Lehrer in jedem Prüfungsraum, zu treffen; dabei ist auf die Zahl der Prüfungskandidaten Bedacht zu nehmen.
+(2) Die Aufgabenstellungen sind den Prüfungskandidatinnen oder Prüfungskandidaten bei Beginn der schriftlichen Prüfung vorzulegen. Die für die Vorlage der Aufgabenstellungen verwendete Zeit ist in die Arbeitszeit nicht einzurechnen.
+(3) Die Prüfungskandidatinnen oder Prüfungskandidaten sind vor Beginn der schriftlichen Prüfung auf die Folgen des Gebrauches unerlaubter Hilfsmittel oder Hilfen gemäß Abs. 4 hinzuweisen.
+(4) Vorgetäuschte Leistungen (zB wegen Gebrauches unerlaubter Hilfsmittel oder Hilfen) sind nicht zu beurteilen; in diesem Fall darf die schriftliche Prüfung in dem betreffenden Prüfungsgebiet im nächstfolgenden Prüfungstermin mit neuer Aufgabenstellung nochmals abgelegt werden.
+(5) Unerlaubte Hilfsmittel, deren sich die Prüfungskandidatin oder der Prüfungskandidat bedienen könnte, sind dieser oder diesem abzunehmen, dem Prüfungsprotokoll anzuschließen und nach dem betreffenden Prüfungstermin zurückzugeben.
+(6) Das Verlassen des Prüfungsraumes während der schriftlichen Prüfung ist nur in dringenden Fällen und nur einzeln zu gestatten; das Verlassen jenes Teiles des Schulgebäudes, in dem die Prüfung stattfindet, ist erst nach Ablieferung der Prüfungsarbeit zulässig. Bis zum Abschluss der Prüfung dürfen weder Arbeiten noch Teile davon oder Abschriften aus dem Prüfungsraum fortgenommen werden.
+(7) Jede Prüfungskandidatin oder jeder Prüfungskandidat hat nach Beendigung der Prüfungsarbeit diese, alle Entwürfe und alle Aufzeichnungen abzugeben und den Prüfungsraum unverzüglich zu verlassen.
+(8) Über den Verlauf der Prüfung hat die jeweils aufsichtsführende Lehrerin oder der jeweils aufsichtsführende Lehrer ein Protokoll zu führen, in dem Beginn und Ende der Aufsicht, Beginn und Ende der Abwesenheit einzelner Prüfungskandidatinnen oder Prüfungskandidaten vom Prüfungsraum, der Zeitpunkt der Ablieferung der einzelnen Prüfungsarbeiten, die Anzahl der Beilagen sowie etwaige besondere Vorkommnisse, insbesondere solche nach Abs. 4 und 5, zu vermerken sind.
+(9) Tritt während der Prüfung ein unvorhergesehenes Ereignis ein, das die körperliche Sicherheit oder die Gesundheit der Prüfungskandidatinnen oder Prüfungskandidaten gefährdet oder den ordnungsgemäßen Ablauf der Prüfung schwerwiegend beeinträchtigt, so ist die Prüfung unverzüglich abzubrechen. In diesem Falle ist die Prüfung nach Möglichkeit im selben Prüfungstermin mit neuer Aufgabenstellung nochmals durchzuführen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12127027","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
@@ -182,20 +143,27 @@ Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist i
 § 18. (1) Auf die Durchführung der mündlichen Prüfung, die Arbeitszeit, die Dauer der Aufnahmsprüfung, die Beurteilung der Leistungen bei der Aufnahmsprüfung und das Zeugnis finden die §§ 34 bis 37 und 39 Anwendung.
 (2) Die Konferenz der Prüfer kann bei Festsetzung des Prüfungsergebnisses für die Aufnahme in eine berufsbildende höhere Schule mit „nicht bestanden“ auf Grund der Leistung des Prüfungskandidaten bei der Aufnahmsprüfung unter Berücksichtigung der bisherigen Schulleistungen feststellen, daß die Aufnahmsprüfung für berufsbildende mittlere Schulen „bestanden“ wurde.
 
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR40192759","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
+
+**Verhinderung und Rücktritt der Prüfungskandidatin oder des Prüfungskandidaten**
+§ 18a. (1) Ist eine Prüfungskandidatin oder ein Prüfungskandidat an der Ablegung einer schriftlichen Prüfungsarbeit (schriftlichen Teilprüfung) verhindert, darf sie oder er die betreffende schriftliche Teilprüfung in dem auf den Wegfall des Verhinderungsgrundes nächstfolgenden Prüfungstermin mit neuer Aufgabenstellung nachholen. Die Prüfungskandidatin oder der Prüfungskandidat darf zu der anderen schriftlichen Teilprüfung und zur mündlichen Prüfung antreten, soweit das Prüfungsgebiet einer mündlichen Teilprüfung nicht auch Prüfungsgebiet der schriftlichen Teilprüfung, bei der die Prüfungskandidatin oder der Prüfungskandidat verhindert war, ist. Im Prüfungsgebiet, in dem bei der schriftlichen Teilprüfung die Verhinderung bestand, darf die mündliche Teilprüfung erst im nächstfolgenden Prüfungstermin nach Nachholung der versäumten schriftlichen Teilprüfung abgelegt werden. Beurteilte schriftliche und mündliche Teilprüfungen behalten hiebei ihre Gültigkeit.
+(2) Ist eine Prüfungskandidatin oder ein Prüfungskandidat an der Ablegung einer mündlichen Teilprüfung in dem für die mündliche Prüfung des betreffenden Termines vorgesehenen Zeitraum verhindert, so darf sie oder er die betreffende Teilprüfung in dem auf den Wegfall des Verhinderungsgrundes nächstfolgenden Prüfungstermin mit neuer Aufgabenstellung nachholen. Beurteilte schriftliche oder mündliche Teilprüfungen behalten hiebei ihre Gültigkeit. Ist eine Prüfungskandidatin oder ein Prüfungskandidat jedoch nur vorübergehend verhindert, ist ihr oder ihm nach Möglichkeit Gelegenheit zur Fortsetzung der mündlichen Prüfung, erforderlichenfalls unter neuer Aufgabenstellung, zu geben.
+(3) Die Abs. 1 und 2 erster und zweiter Satz sind sinngemäß auf jene Fälle anzuwenden, in denen die Prüfungskandidatin oder der Prüfungskandidat von einer schriftlichen oder einer mündlichen Teilprüfung zurücktritt. Nach Entgegennahme der Aufgabenstellung ist der Rücktritt nicht mehr zulässig; die betreffende Teilprüfung ist zu beurteilen.
+
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12128723","since":"1999-05-01","amended_by":"BGBl. II Nr. 172/1999"} -->
+<!-- {"label":"§ 19","id":"NOR40192742","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
 
 **Berechtigungen**
 § 19. (1) Die erfolgreiche Ablegung einer Aufnahmsprüfung gemäß § 15 und § 16 Abs. 1 an einer berufsbildenden mittleren Schule sowie die Feststellung gemäß § 18 Abs. 2 gelten als Aufnahmsprüfung im entsprechenden Prüfungsgebiet für alle berufsbildenden mittleren Schulen (einschließlich der Forstfachschule).
-(2) Die erfolgreiche Ablegung einer Aufnahmsprüfung gemäß § 15 und § 16 Abs. 1 an einer berufsbildenden höheren Schule gilt als Aufnahmsprüfung im entsprechenden Prüfungsgebiet für alle berufsbildenden mittleren (einschließlich der Forstfachschule) und höheren Schulen, in die 5. Klasse einer allgemein bildenden höheren Schule sowie als Eignungsprüfung im entsprechenden Prüfungsgebiet an den höheren Anstalten der Lehrerbildung und der Erzieherbildung.
+(2) Die erfolgreiche Ablegung einer Aufnahmsprüfung gemäß § 15 und § 16 Abs. 1 an einer berufsbildenden höheren Schule gilt als Aufnahmsprüfung im entsprechenden Prüfungsgebiet für alle berufsbildenden mittleren (einschließlich der Forstfachschule) und höheren Schulen sowie in die 5. Klasse einer allgemein bildenden höheren Schule.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40084824","since":"2006-11-22","amended_by":"BGBl. II Nr. 440/2006"} -->
+<!-- {"label":"§ 20","id":"NOR40192743","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
 
 **4. ABSCHNITT**
 **Eignungsprüfung an kunstgewerblichen Fachschulen, an höheren technischen und gewerblichen Lehranstalten mit besonderen Anforderungen in künstlerischer Hinsicht, an kunstgewerblichen Meisterschulen und Meisterklassen und an kunstgewerblichen Meisterschulen und Meisterklassen für Berufstätige**
-§ 20. (1) An den kunstgewerblichen Fachschulen und an den höheren technischen und gewerblichen Lehranstalten mit besonderen Anforderungen in künstlerischer Hinsicht einschließlich ihrer Sonderformen ist eine Eignungsprüfung durchzuführen. Diese Prüfung dient der Feststellung, ob der Aufnahmsbewerber den Anforderungen der zu vermittelnden Berufsausbildung in künstlerischer Hinsicht entspricht.
-(Anm.: Abs. 2 aufgehoben durch BGBl. II Nr. 440/2006)
+§ 20. An den kunstgewerblichen Fachschulen und an den höheren technischen und gewerblichen Lehranstalten mit besonderen Anforderungen in künstlerischer Hinsicht einschließlich ihrer Sonderformen ist eine Eignungsprüfung durchzuführen. Diese Prüfung dient der Feststellung, ob der Aufnahmsbewerber den Anforderungen der zu vermittelnden Berufsausbildung in künstlerischer Hinsicht entspricht.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12119909","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
@@ -232,10 +200,10 @@ Die Arbeitszeit hat 15 bis 30 Minuten zu betragen.
 § 23. Die für die Prüfungsgebiete fachlich zuständigen Prüfer haben die Aufgabenstellungen festzusetzen. Sie sind dem Schulleiter vor der Durchführung der Aufnahmsprüfung zur Kenntnis zu bringen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12119912","since":"1975-06-05"} -->
+<!-- {"label":"§ 24","id":"NOR40192744","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
 
 **Durchführung der schriftlichen Prüfung**
-§ 24. Auf die Durchführung der schriftlichen Prüfung finden die Bestimmungen des § 9 Abs. 1 bis 9 Anwendung.
+§ 24. Auf die Durchführung der schriftlichen Prüfung finden die Bestimmungen des § 17a Anwendung.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12119913","since":"1975-06-05"} -->
@@ -254,19 +222,19 @@ Die Arbeitszeit hat 15 bis 30 Minuten zu betragen.
 § 26. Die schriftliche Prüfung ist an einem Tag durchzuführen, wobei zwischen den schriftlichen Teilprüfungen eine angemessene Pause vorzusehen ist. Die mündliche Prüfung kann am Tag der schriftlichen Prüfung oder an dem der schriftlichen Prüfung folgenden Tag stattfinden. Die schriftliche und die mündliche Prüfung dürfen jeweils nicht vor 7.30 Uhr beginnen und haben spätestens um 17.00 Uhr zu enden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12127031","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
+<!-- {"label":"§ 27","id":"NOR40192745","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
 
 **Beurteilung der Leistungen bei der Aufnahmsprüfung**
-§ 27. (1) Die Leistungen des Prüfungskandidaten bei der Aufnahmsprüfung sind in jedem Prüfungsgebiet vom Prüfer zu beurteilen (Einzelbeurteilungen). Grundlage der Beurteilungen der Leistung sind die vom Prüfungskandidaten bei der Lösung der Aufgaben erwiesene Kenntnis des Prüfungsgebietes und Eigenständigkeit im Denken. Im übrigen finden die Bestimmungen des § 11 Abs. 2 und 5 bis 7, des § 14, des § 15 Abs. 1 lit. a und b und Abs. 2 bis 4, des § 16 Abs. 1 Z 1 und 4 und Abs. 2 sowie § 23a der Leistungsbeurteilungsverordnung Anwendung.
+§ 27. (1) Die Leistungen des Prüfungskandidaten bei der Aufnahmsprüfung sind in jedem Prüfungsgebiet vom Prüfer zu beurteilen (Einzelbeurteilungen). Grundlage der Beurteilungen der Leistung sind die vom Prüfungskandidaten bei der Lösung der Aufgaben erwiesene Kenntnis des Prüfungsgebietes und Eigenständigkeit im Denken. Im Übrigen sind die Bestimmungen des § 11 Abs. 2 und 5 bis 8, des § 14, des § 15, des § 16 Abs. 1 Z 1 und 4 sowie Abs. 2 der Leistungsbeurteilungsverordnung anzuwenden.
 (2) Der Gesamtbeurteilung der Leistungen des Prüfungskandidaten sind die Einzelbeurteilungen (Abs. 1) zugrunde zu legen. Die Aufnahmsprüfung ist „bestanden“, wenn die Einzelbeurteilungen zumindest mit „Genügend“ festgesetzt werden. Die Aufnahmsprüfung ist „nicht bestanden“, wenn auch nur eine Einzelbeurteilung mit „Nicht genügend“ festgesetzt wird.
 (3) Dem Prüfungskandidaten ist die Gesamtbeurteilung seiner Leistungen bekanntzugeben. Hat er die Aufnahmsprüfung bestanden und wird er in die Schule, an der er die Prüfung abgelegt hat, aufgenommen, ist ihm die Gesamtbeurteilung zugleich mit der Aufnahme durch Anschlag an der Amtstafel der Schule oder in anderer geeigneter Weise bekanntzugeben. Hat er die Aufnahmsprüfung nicht bestanden oder zwar bestanden, kann aber wegen Platzmangels nicht in die Schule aufgenommen werden, ist ihm die Gesamtbeurteilung zugleich mit der Ablehnung der Aufnahme schriftlich bekanntzugeben. Ferner ist dem Prüfungskandidaten die Gesamtbeurteilung schriftlich bekanntzugeben, wenn er die Aufnahmsprüfung bestanden hat, aber nicht die Aufnahme in die Schule anstrebt, an der er die Prüfung abgelegt hat.
 (4) Die Einzelbeurteilungen (Abs. 1) und die Gesamtbeurteilung (Abs. 2) sind in das Prüfungsprotokoll aufzunehmen. Das Prüfungsprotokoll ist vom Schulleiter und von den Prüfern zu unterfertigen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12119916","since":"1975-06-05"} -->
+<!-- {"label":"§ 28","id":"NOR40192746","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
 
-**Verhinderung und Rücktritt des Prüfungskandidaten**
-§ 28. Auf die Verhinderung des Prüfungskandidaten an der Ablegung der Aufnahmsprüfung und den Rücktritt des Prüfungskandidaten von der Aufnahmsprüfung finden die Bestimmungen des § 13 Anwendung.
+**Verhinderung und Rücktritt der Prüfungskandidatin oder des Prüfungskandidaten**
+§ 28. Auf die Verhinderung der Prüfungskandidatin oder des Prüfungskandidaten an der Ablegung der Aufnahmsprüfung und den Rücktritt der Prüfungskandidatin oder des Prüfungskandidaten von der Aufnahmsprüfung ist § 18a anzuwenden.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12119917","since":"1975-06-05"} -->
@@ -276,12 +244,12 @@ Die Arbeitszeit hat 15 bis 30 Minuten zu betragen.
 (2) Das Zeugnisformular für das Zeugnis über die Aufnahmsprüfung ist entsprechend der einen Bestandteil dieser Verordnung bildenden Anlage 3 zu gestalten.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12127032","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
+<!-- {"label":"§ 30","id":"NOR40192747","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
 
 **6. ABSCHNITT**
-**Aufnahmsprüfung in das Oberstufenrealgymnasium und das Aufbaugymnasium sowie das Aufbaurealgymnasium und das Realgymnasium für Berufstätige an der Theresianischen Militärakademie**
+**Aufnahmsprüfung in das Oberstufenrealgymnasium und das Aufbaugymnasium sowie das Aufbaurealgymnasium**
 **Umfang der Aufnahmsprüfung**
-§ 30. Die Aufnahmsprüfung gemäß § 40 Abs. 3 bis 6 des Schulorganisationsgesetzes in das Oberstufenrealgymnasium und das Aufbaugymnasium sowie das Aufbaurealgymnasium und das Realgymnasium für Berufstätige an der Theresianischen Militärakademie hat zu umfassen:
+§ 30. Die Aufnahmsprüfung gemäß § 40 Abs. 3 bis 6 des Schulorganisationsgesetzes in das Oberstufenrealgymnasium und das Aufbaugymnasium sowie das Aufbaurealgymnasium hat zu umfassen:
 - 1. schriftliche Prüfungen,
 - 2. mündliche Prüfungen.
 
@@ -304,10 +272,10 @@ Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist i
 § 32. Auf die Auswahl der Aufgabenstellungen findet § 8 Anwendung.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12119921","since":"1978-04-14","amended_by":"BGBl. Nr. 170/1978"} -->
+<!-- {"label":"§ 33","id":"NOR40192748","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
 
 **Durchführung der schriftlichen Prüfung**
-§ 33. Auf die Durchführung der schriftlichen Prüfung findet § 9 Abs. 1 bis 9 Anwendung.
+§ 33. Auf die Durchführung der schriftlichen Prüfung ist § 17a anzuwenden.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12119922","since":"1978-04-14","amended_by":"BGBl. Nr. 170/1978"} -->
@@ -331,20 +299,20 @@ Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist i
 § 36. Hinsichtlich der Dauer der Aufnahmsprüfung findet § 26 Anwendung.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12127034","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
+<!-- {"label":"§ 37","id":"NOR40192749","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
 
 **Beurteilung der Leistungen bei der Aufnahmsprüfung**
-§ 37. (1) Die Leistungen des Prüfungskandidaten bei der Aufnahmsprüfung sind in jedem Prüfungsgebiet vom Prüfer zu beurteilen (Einzelbeurteilungen). Grundlage der Beurteilung der Leistungen sind die vom Prüfungskandidaten bei der Lösung der Aufgaben erwiesene Kenntnis des Prüfungsgebietes und Eigenständigkeit im Denken. Im übrigen finden die Bestimmungen des § 11 Abs. 2 und 5 bis 7, des § 14, des § 15 Abs. 1 lit. a und b und Abs. 2 bis 4, des § 16 Abs. 1 Z 1, 2 und 4 und Abs. 2 und § 23a der Leistungsbeurteilungsverordnung Anwendung.
+§ 37. (1) Die Leistungen des Prüfungskandidaten bei der Aufnahmsprüfung sind in jedem Prüfungsgebiet vom Prüfer zu beurteilen (Einzelbeurteilungen). Grundlage der Beurteilung der Leistungen sind die vom Prüfungskandidaten bei der Lösung der Aufgaben erwiesene Kenntnis des Prüfungsgebietes und Eigenständigkeit im Denken. Im Übrigen sind die Bestimmungen des § 11 Abs. 2 und 5 bis 8, des § 14, des § 15, des § 16 Abs. 1 Z 1, 2 und 4 und Abs. 2 der Leistungsbeurteilungsverordnung anzuwenden.
 (2) Auf Grund der Prüfungsergebnisse nach Abs. 1 ist unter Berücksichtigung der bisherigen Schulleistungen in einer Konferenz der Prüfer unter dem Vorsitz des Schulleiters mit unbedingter Mehrheit der abgegebenen Stimmen festzusetzen, ob der Prüfungskandidat die Prüfung „bestanden“ oder wegen mangelnder Eignung „nicht bestanden“ hat (Gesamtbeurteilung). Bei Stimmengleichheit entscheidet der Schulleiter.
 (3) Zur Festsetzung der Gesamtbeurteilung sind die überprüften schriftlichen Prüfungsarbeiten und die den Prüfungskandidaten im Rahmen der mündlichen Prüfung gestellten Aufgaben allen Prüfern und dem Schulleiter zu Beginn der gemäß Abs. 2 abzuhaltenden Konferenz zugänglich zu machen.
 (4) Die von der Konferenz der Prüfer (Abs. 2) festgesetzte Gesamtbeurteilung der Leistungen des Prüfungskandidaten ist diesem bekanntzugeben. Hat der Prüfungskandidat die Prüfung bestanden und wird er in die Schule aufgenommen, ist ihm die Gesamtbeurteilung zugleich mit der Aufnahme durch Anschlag an der Amtstafel der Schule oder in anderer geeigneter Weise bekanntzugeben. Hat er die Prüfung nicht bestanden oder zwar bestanden, kann aber wegen Platzmangels nicht in die Schule aufgenommen werden, ist ihm die Gesamtbeurteilung zugleich mit der Ablehnung der Aufnahme schriftlich bekanntzugeben.
 (5) Die Einzelbeurteilungen (Abs. 1) und die Gesamtbeurteilung (Abs. 2) sind in das Prüfungsprotokoll aufzunehmen. Das Prüfungsprotokoll ist vom Vorsitzenden und von allen Prüfern zu unterfertigen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12119926","since":"1978-04-14","amended_by":"BGBl. Nr. 170/1978"} -->
+<!-- {"label":"§ 38","id":"NOR40192750","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
 
-**Verhinderung und Rücktritt des Prüfungskandidaten**
-§ 38. Auf die Verhinderung des Prüfungskandidaten an der Ablegung der Aufnahmsprüfung und den Rücktritt des Prüfungskandidaten von der Aufnahmsprüfung findet § 13 Anwendung.
+**Verhinderung und Rücktritt der Prüfungskandidatin oder des Prüfungskandidaten**
+§ 38. Auf die Verhinderung der Prüfungskandidatin oder des Prüfungskandidaten an der Ablegung der Aufnahmsprüfung und den Rücktritt der Prüfungskandidatin oder des Prüfungskandidaten von der Aufnahmsprüfung ist § 18a anzuwenden.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12119927","since":"1978-04-14","amended_by":"BGBl. Nr. 170/1978"} -->
@@ -354,10 +322,10 @@ Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist i
 (2) Das Zeugnisformular für das Zeugnis über die Aufnahmsprüfung ist entsprechend der einen Bestandteil dieser Verordnung bildenden Anlage 3 zu gestalten.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12128724","since":"1999-05-01","amended_by":"BGBl. II Nr. 172/1999"} -->
+<!-- {"label":"§ 40","id":"NOR40192751","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
 
 **Berechtigungen**
-§ 40. Die erfolgreiche Ablegung einer Aufnahmsprüfung gemäß § 30 und § 31 Abs. 1 gilt als Aufnahmsprüfung im entsprechenden Prüfungsgebiet für alle berufsbildenden mittleren (einschließlich der Forstfachschule) und höheren Schulen sowie als Eignungsprüfung im entsprechenden Prüfungsgebiet an den höheren Anstalten der Lehrerbildung und der Erzieherbildung.
+§ 40. Die erfolgreiche Ablegung einer Aufnahmsprüfung gemäß § 30 und § 31 Abs. 1 gilt als Aufnahmsprüfung im entsprechenden Prüfungsgebiet für alle berufsbildenden mittleren (einschließlich der Forstfachschule) und höheren Schulen.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40140171","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
@@ -378,19 +346,19 @@ Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist i
 (4) Zusätzlich zur Eignungsprüfung ist auch für die Sonderform an allgemeinbildenden höheren Schulen eine Aufnahmsprüfung nach den Bestimmungen des 5. Abschnittes bzw. des 6. Abschnittes abzulegen, wenn die Voraussetzungen des § 40 des Schulorganisationsgesetzes nicht gegeben sind.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12119931","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
+<!-- {"label":"§ 43","id":"NOR40192752","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
 
 **Durchführung der praktischen Eignungsprüfung**
 § 43. (1) Die praktische Eignungsprüfung ist so zu gestalten, daß sie eine Aussage über die voraussichtliche Eignung des Prüfungskandidaten für die Ausbildung im musikalischen bzw. bildnerischen Schwerpunkt der Sonderform ermöglichen.
 (2) Der Schulleiter hat die für die ordnungsgemäße Durchführung der praktischen Prüfung notwendigen Vorkehrungen unter Einbeziehung des Fachkoordinators zu treffen; dabei ist auf die Anzahl der Prüfungskandidaten Bedacht zu nehmen.
 (3) Über die erbrachten Prüfungsleistungen ist vom Prüfer ein Prüfungsprotokoll zu führen.
-(4) Tritt während der Prüfung ein unvorhergesehenes Ereignis ein, das die körperliche Sicherheit oder die Gesundheit der Prüfungskandidaten gefährdet oder den ordnungsgemäßen Ablauf der Prüfung schwerwiegend beeinträchtigt, so ist die Prüfung unverzüglich abzubrechen. In diesem Falle ist die Prüfung im selben Prüfungstermin mit neuer Aufgabenstellung nochmals durchzuführen.
+(4) Tritt während der Prüfung ein unvorhergesehenes Ereignis ein, das die körperliche Sicherheit oder die Gesundheit der Prüfungskandidaten gefährdet oder den ordnungsgemäßen Ablauf der Prüfung schwerwiegend beeinträchtigt, so ist die Prüfung unverzüglich abzubrechen. In diesem Falle ist die Prüfung nach Möglichkeit im selben Prüfungstermin mit neuer Aufgabenstellung nochmals durchzuführen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12119932","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
+<!-- {"label":"§ 44","id":"NOR40192753","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
 
 **Beurteilung der Leistungen bei der Eignungsprüfung**
-§ 44. (1) Die Leistungen des Prüfungskandidaten sind vom Prüfer zu beurteilen (Einzelbeurteilung). Grundlage der Beurteilung der Leistungen sind die vom Prüfungskandidaten bei der Lösung der Aufgaben erwiesenen Fähigkeiten im Hinblick auf die Eignung für die besonderen Anforderungen der Schule. Im übrigen finden die Bestimmungen des § 11 Abs. 2, 5 bis 7, des § 12 Abs. 1 Z 2 und 3, des § 13 und des § 14 der Verordnung BGBl. Nr. 371/1974 über die Leistungsbeurteilung in Pflichtschulen sowie mittleren und höheren Schulen sinngemäß Anwendung.
+§ 44. (1) Die Leistungen des Prüfungskandidaten sind vom Prüfer zu beurteilen (Einzelbeurteilung). Grundlage der Beurteilung der Leistungen sind die vom Prüfungskandidaten bei der Lösung der Aufgaben erwiesenen Fähigkeiten im Hinblick auf die Eignung für die besonderen Anforderungen der Schule. Im Übrigen sind die Bestimmungen des § 11 Abs. 2 und 5 bis 8, des § 12 Abs. 1 Z 2 und 3, des § 13 und des § 14 der Leistungsbeurteilungsverordnung anzuwenden.
 (2) Auf Grund der Prüfungsergebnisse nach Abs. 1 ist unter Berücksichtigung allfälliger einschlägiger bisheriger Schulleistungen in einer Konferenz der Prüfer unter dem Vorsitz des Schulleiters mit unbedingter Mehrheit der abgegebenen Stimmen festzusetzen, ob der Prüfungskandidat die Eignungsprüfung „bestanden“ oder wegen mangelnder Eignung „nicht bestanden“ hat (Gesamtbeurteilung). Zur Festsetzung der Gesamtbeurteilung sind die vom Prüfungskandidaten erbrachten Leistungen zu Beginn der Konferenz allen Prüfern und dem Vorsitzenden zugänglich zu machen.
 (3) Die von der Konferenz der Prüfer (Abs. 2) festgesetzte Gesamtbeurteilung der Leistungen des Prüfungskandidaten ist diesem bekanntzugeben. Hat der Prüfungskandidat die Prüfung bestanden und wird er in die Schule aufgenommen, ist ihm die Gesamtbeurteilung zugleich mit der Aufnahme in die Schule durch Anschlag an der Amtstafel oder in anderer geeigneter Weise bekanntzugeben. Hat der Prüfungskandidat die Prüfung nicht bestanden oder zwar bestanden, kann aber wegen Platzmangels nicht aufgenommen werden, ist die Gesamtbeurteilung zugleich mit der Ablehnung der Aufnahme dem Aufnahmsbewerber schriftlich bekanntzugeben.
 (4) Die Einzelbeurteilungen (Abs. 1) und die Gesamtbeurteilung (Abs. 2) sowie die erfolgte Aufnahme oder Ablehnung sind in das Prüfungsprotokoll aufzunehmen. Das Prüfungsprotokoll ist vom Vorsitzenden und allen Prüfern zu unterfertigen.
@@ -429,10 +397,10 @@ Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist i
 (4) Tritt während der Prüfung ein unvorhergesehenes Ereignis ein, das die körperliche Sicherheit oder die Gesundheit der Prüfungskandidaten gefährdet oder den ordnungsgemäßen Ablauf der Prüfung schwerwiegend beeinträchtigt, so ist die Prüfung unverzüglich abzubrechen. In diesem Fall ist die Prüfung nach Möglichkeit im selben Prüfungstermin bei gesicherten Bedingungen fortzusetzen, wobei bereits erbrachte Leistungen ihre Gültigkeit behalten.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12119937","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
+<!-- {"label":"§ 49","id":"NOR40192754","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
 
 **Beurteilung der Leistungen bei der Eignungsprüfung**
-§ 49. (1) Die Leistungen des Prüfungskandidaten sind in jedem Prüfungsgebiet vom Prüfer zu beurteilen (Einzelbeurteilung). Grundlage der Beurteilung sind jeweils die erbrachten Leistungen; sofern Mindestvoraussetzungen festgelegt worden sind, ist von diesen auszugehen. Im übrigen finden die Bestimmungen des § 11 Abs. 2, 4 und 5, des § 13 und des § 14 der Verordnung über die Leistungsbeurteilung in Pflichtschulen sowie mittleren und höheren Schulen sinngemäß Anwendung.
+§ 49. (1) Die Leistungen des Prüfungskandidaten sind in jedem Prüfungsgebiet vom Prüfer zu beurteilen (Einzelbeurteilung). Grundlage der Beurteilung sind jeweils die erbrachten Leistungen; sofern Mindestvoraussetzungen festgelegt worden sind, ist von diesen auszugehen. Im Übrigen sind die Bestimmungen des § 11 Abs. 2, 4, 5, 7 und 8, des § 13 und des § 14 der Leistungsbeurteilungsverordnung anzuwenden.
 (2) Auf Grund der Prüfungsergebnisse nach Abs. 1 ist in einer Konferenz der Prüfer gemäß § 8 Abs. 2 des Schulunterrichtsgesetzes festzusetzen, ob der Prüfungskandidat die Prüfung „bestanden“ oder wegen mangelnder Eignung „nicht bestanden“ hat (Gesamtbeurteilung).
 (3) Zur Festsetzung der Gesamtbeurteilung sind die vom Prüfungskandidaten erbrachten Leistungen zu Beginn der gemäß Abs. 2 abzuhaltenden Konferenz allen Prüfern zugänglich zu machen.
 (4) Die von der Konferenz der Prüfer (Abs. 2) festgesetzte Gesamtbeurteilung der Leistungen des Prüfungskandidaten ist diesem bekanntzugeben. Hat der Prüfungskandidat die Prüfung bestanden und wird er nach Feststellung der körperlichen Eignung in die Schule aufgenommen, ist ihm die Gesamtbeurteilung zugleich mit der Aufnahme in die Schule durch Anschlag an der Amtstafel der Schule oder in anderer geeigneter Weise bekanntzugeben. Hat der Prüfungskandidat die Prüfung zwar bestanden, kann aber wegen mangelnder Feststellung der körperlichen Eignung oder trotz körperlicher Eignung wegen Platzmangels nicht aufgenommen werden, ist die Gesamtbeurteilung zugleich mit der Ablehnung dem Aufnahmsbewerber schriftlich bekanntzugeben.
@@ -474,39 +442,17 @@ Thorax (Cor und Pulmo)
 § 51. (1) Kann ein Aufnahmsbewerber wegen Platzmangels nicht in die Schule aufgenommen werden, ist ihm auf sein Verlangen über die Einzelbeurteilungen durch die Prüfer und die Gesamtbeurteilung ein Zeugnis auszustellen.
 (2) Das Zeugnisformular für das Zeugnis über die Eignungsprüfung ist entsprechend der einen Bestandteil dieser Verordnung bildenden Anlage 1 zu gestalten.
 
-## § 52
-<!-- {"label":"§ 52","id":"NOR12127036","since":"1997-04-01"} -->
-
-**9. ABSCHNITT**
-**Aufnahmsprüfung in die Forstfachschule**
-**Umfang der Aufnahmsprüfung**
-§ 52. Die Aufnahmsprüfung in die Forstfachschule hat zu umfassen:
-- 1. schriftliche Prüfungen,
-- 2. mündliche Prüfungen.
-
-## § 53
-<!-- {"label":"§ 53","id":"NOR40140173","since":"2012-09-01"} -->
-
-**Prüfungsgebiete der Aufnahmsprüfung**
-§ 53. (1) Im Rahmen der Aufnahmsprüfung in die Forstfachschule ist eine schriftliche Prüfung abzulegen:
-- 1. in Deutsch,
-- 2. in Rechnen.
-Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist im jeweiligen Prüfungsgebiet eine mündliche Prüfung abzulegen.
-(2) Die schriftliche Prüfung in Deutsch und die schriftliche Prüfung in Rechnen sind nicht abzulegen, wenn der Aufnahmsbewerber die Polytechnische Schule in der 9. Schulstufe oder die Unterrichtsgegenstände Deutsch und Mathematik in der 4. Klasse der Hauptschule in der I. oder II. Leistungsgruppe, in der 8. Schulstufe der Neuen Mittelschule oder in der 4. Klasse der allgemeinbildenden höheren Schule erfolgreich besucht hat.
-(3) Die schriftliche Prüfung in Deutsch besteht aus einem Aufsatz mit berufsbezogener Themenstellung. Sie dient der Feststellung, ob der Aufnahmsbewerber über berufsadäquate Interessen, Einstellungen, Motivationen und Einfallsreichtum verfügt. Die Arbeitszeit hat eine Stunde zu betragen.
-(4) Die schriftliche Prüfung in Rechnen hat zwei bis vier voneinander unabhängige Aufgaben zu umfassen. Sie dient bei jeweils berufsbezogener Aufgabenstellung der Feststellung der Fähigkeit, mathematische Gesetzmäßigkeiten (von Zahlen und Raumgebilden) zu erkennen, und der Feststellung der Sicherheit und Geläufigkeit im Zahlenrechnen. Die Arbeitszeit hat eine Stunde zu betragen.
-(5) Die mündliche Prüfung in Deutsch und die mündliche Prüfung in Rechnen dient der ergänzenden Beurteilung der bei der schriftlichen Prüfung festzustellenden Fähigkeiten.
-
-## § 54
-<!-- {"label":"§ 54","id":"NOR12119942","since":"1985-05-24"} -->
-
-**Ergänzende Bestimmung**
-§ 54. Auf die Auswahl der Aufgabenstellungen, die Durchführung der schriftlichen und der mündlichen Prüfung, die Beurteilung der Leistungen bei der Aufnahmsprüfung, die Verhinderung und den Rücktritt des Prüfungskandidaten und das Zeugnis finden die §§ 8 bis 14 Anwendung, § 10 jedoch nur insoweit, als er sich auf die mündliche Prüfung bezieht, § 12 Abs. 1 mit der Einschränkung, daß die dort angeführten Bestimmungen des § 12 Abs. 1 Z 4 und des § 13 der Verordnung BGBl. Nr. 371/1974 über die Leistungsbeurteilung in Pflichtschulen sowie mittleren und höheren Schulen nicht anzuwenden sind.
-
-## § 55
-<!-- {"label":"§ 55","id":"NOR40140174","since":"2012-05-31","amended_by":"BGBl. II Nr. 185/2012"} -->
+## § 54a
+<!-- {"label":"§ 54a","id":"NOR40192760","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
 
 **10. ABSCHNITT**
+**Schlussbestimmungen**
+§ 54a. (1) Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
+(2) Soweit in dieser Verordnung auf Bestimmungen anderer Verordnungen verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR40192755","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
+
 **Inkrafttreten**
 § 55. (1) Diese Verordnung tritt mit dem dem Tag ihrer Kundmachung folgenden Tag in Kraft.
 (2) § 5a dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 575/1994 tritt mit Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt in Kraft.
@@ -514,15 +460,23 @@ Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist i
 (4) § 4 Z 3, § 5 samt Überschrift, § 6 samt Überschrift, § 12 Abs. 4, § 14b samt Überschrift, § 19 Abs. 2 und § 40 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 172/1999 treten mit 1. Mai 1999 in Kraft. § 5a sowie § 7 jeweils samt Überschrift treten mit Ablauf des 30. April 1999 außer Kraft.
 (5) §§ 4 und 5 jeweils samt Überschrift, § 6 und § 12 Abs. 1 der Verordnung in der Fassung der Verordnung BGBl. II Nr. 440/2006 treten jeweils mit Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt in Kraft; zugleich treten § 10 Abs. 1 und § 20 Abs. 2, in der zum genannten Zeitpunkt geltenden Fassung, außer Kraft.
 (6) § 1, § 5 Abs. 3, § 15, die Überschriften des 7. und des 8. Abschnitts sowie § 53 Abs. 2 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 185/2012 treten mit 1. September 2012 in Kraft.
+(7) § 1, die Überschrift des 2. Abschnitts, § 2, §§ 4 und 5 jeweils samt Überschrift, die Überschrift des § 10, § 10 Abs. 2 und 6, § 12 Abs. 1, § 13 Abs. 2 und 3, § 14a Abs. 1, § 17 samt Überschrift, § 17a, § 18a, § 19 Abs. 2, § 20, § 24, § 27 Abs. 1, § 28 samt Überschrift, die Überschrift des 6. Abschnitts, § 30, § 33 samt Überschrift, § 37 Abs. 1, § 38 samt Überschrift, § 40, § 43 Abs. 4, § 44 Abs. 1, § 49 Abs. 1, § 54a und die Anlagen 1 und 3 in der Fassung der Verordnung BGBl. II Nr. 114/2017 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Gleichzeitig treten die §§ 6 und 9 jeweils samt Überschrift, § 10 Abs. 3, § 11, § 12 Abs. 3, § 13 Abs. 1, § 14b samt Überschrift und der 9. Abschnitt außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12119944","since":"1975-06-05"} -->
+<!-- {"label":"Anl. 1","id":"NOR40192756","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
 
 **Anlage 1**
-/Dokumente/Bundesnormen/NOR12119944/image001.png
+(Anm.: Die Novellierungsanordnungen Z 35 bis 37 der Novelle BGBl. II Nr. 114/2017 konnten nicht eingearbeitet werden und lauten:
+35. In den Anlagen 1 und 3 der Verordnung wird jeweils in der Kopfzeile die Wendung „Schuljahr 19 ___/___“ durch die Wendung „Schuljahr 20 ___/___“ ersetzt.
+36. Im Text der Anlagen 1 und 3 wird jeweils nach „BGBl. Nr. 291/1975,“ die Wendung „in der jeweils geltenden Fassung,“ eingefügt.
+37. In der Fußzeile der Anlagen 1 und 3 wird jeweils die Wendung „19 ___“ durch die Wendung „20 ___“ ersetzt.)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12119946","since":"1975-06-05"} -->
+<!-- {"label":"Anl. 3","id":"NOR40192757","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
 
 **Anlage 3**
-/Dokumente/Bundesnormen/NOR12119946/image001.png
+(Anm.: Die Novellierungsanordnungen Z 35 bis 37 der Novelle BGBl. II Nr. 114/2017 konnten nicht eingearbeitet werden und lauten:
+35. In den Anlagen 1 und 3 der Verordnung wird jeweils in der Kopfzeile die Wendung „Schuljahr 19 ___/___“ durch die Wendung „Schuljahr 20 ___/___“ ersetzt.
+36. Im Text der Anlagen 1 und 3 wird jeweils nach „BGBl. Nr. 291/1975,“ die Wendung „in der jeweils geltenden Fassung,“ eingefügt.
+37. In der Fußzeile der Anlagen 1 und 3 wird jeweils die Wendung „19 ___“ durch die Wendung „20 ___“ ersetzt.)
+/Dokumente/Bundesnormen/NOR40192757/image001.png
