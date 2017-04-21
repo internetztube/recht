@@ -184,10 +184,10 @@ Der Vorsitzende des Dienststellenwahlausschusses hat für die Aufrechterhaltung 
 (4) Erscheint ein Bediensteter zur Wahl, der gemäß § 13 Abs. 2 und 4 des Burgenländischen Landes-Personalvertretungsgesetzes das Wahlrecht nicht mehr besitzt, so hat der Dienststellenwahlausschuß festzustellen, daß das Wahlrecht des Bediensteten erloschen ist.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG12002663","since":"1981-02-19"} -->
+<!-- {"label":"§ 19","id":"LBG40018880","since":"2017-04-21","amended_by":"LGBl. Nr. 21/2017"} -->
 
 **§ 19**
-(1) Der Wähler hat vor den Dienststellenwahlausschuß zu treten und seinen Namen zu nennen. Hierauf hat der Vorsitzende des Dienststellenwahlausschusses dem Wähler ein leeres Wahlkuvert (§ 12) und einen amtlichen Stimmzettel (§ 13) mit der Aufforderung zu übergeben, sich in die Wahlzelle zu begeben. Dort hat der Wähler den Stimmzettel auszufüllen und in das Wahlkuvert zu legen. Nach dem Verlassen der Wahlzelle hat der Wähler das Wahlkuvert dem Vorsitzenden des Dienststellenwahlausschusses zu übergeben, der es ungeöffnet in die Wahlurne zu legen hat.
+(1) Der Wähler hat vor den Dienststellenwahlausschuß zu treten und seinen Namen zu nennen. Hierauf hat der Vorsitzende des Dienststellenwahlausschusses dem Wähler ein leeres Wahlkuvert (§ 12) und einen amtlichen Stimmzettel (§ 13) mit der Aufforderung zu übergeben, sich in die Wahlzelle zu begeben. Dort hat der Wähler den Stimmzettel auszufüllen und in das Wahlkuvert zu legen. Anschließend hat der Wähler aus der Wahlzelle zu treten und das Wahlkuvert ungeöffnet in die Wahlurne zu legen. Will er das nicht, hat er das Wahlkuvert dem Vorsitzenden des Dienststellenwahlausschusses zu übergeben, worauf dieser das Wahlkuvert ungeöffnet in die Wahlurne legt.
 (2) Ist dem Wähler bei der Ausfüllung des amtlichen Stimmzettels ein Fehler unterlaufen und begehrt der Wähler die Aushändigung eines weiteren amtlichen Stimmzettels, so ist dies im Abstimmungsverzeichnis (Abs. 3) festzuhalten und dem Wähler ein weiterer Stimmzettel auszufolgen. Der Wähler hat den ihm zuerst ausgehändigten amtlichen Stimmzettel vor dem Dienststellenwahlausschuß durch Zerreißen unbrauchbar zu machen und zwecks Wahrung des Wahlgeheimnisses mit sich zu nehmen.
 (3) Die Abgabe der Stimme ist in der Wählerliste durch Abstreichen des Namens des Wählers kenntlich zu machen und in ein Abstimmungsverzeichnis unter Beisetzung der fortlaufenden Zahl der Wählerliste einzutragen.
 (4) Ein Bediensteter, der zur Briefwahl berechtigt ist (§ 9), kann seine Stimme auch unmittelbar persönlich vor dem Dienststellenwahlausschuß abgeben. Benützt er zur Stimmabgabe nicht das ihm zugestellte Wahlkuvert und den ihm zugestellten Stimmzettel, so hat ihm der Vorsitzende des Dienststellenwahlausschusses ein Wahlkuvert und einen Stimmzettel zu übergeben und dies in die Niederschrift (§ 17 Abs. 1) besonders zu vermerken. Die Abgabe der Stimme im Abstimmungsverzeichnis mit dem Hinweis “Briefwähler” einzutragen.
@@ -373,10 +373,11 @@ Für die Wahl der Vertrauenspersonen sind amtliche Stimmzettel aus blauem Papier
 (3) Jede wahlwerbende Gruppe ist berechtigt, ab dem Tag der Zulassung ihres Wahlvorschlages (§8) einen Vertreter in den Wahlausschuß zu entsenden. Dieser Vertreter ist im Wahlvorschlag zu nennen; er hat sich durch ein Schreiben des Zustellungsbevollmächtigten der wahlwerbenden Gruppe (§7 Abs.2) auszuweisen. Der Vertreter hat im Wahlausschuß Stimmrecht. Wird der Wahlvorschlag zurückgegeben (§8 Abs.4), so verliert der Vertreter das Recht der Teilnahme an den Sitzungen des Wahlausschusses.
 
 ## § 43
-<!-- {"label":"§ 43","id":"LBG40017756","since":"2016-03-01","amended_by":"LGBl. Nr. 14/2016"} -->
+<!-- {"label":"§ 43","id":"LBG40018881","since":"2017-04-21","amended_by":"LGBl. Nr. 21/2017"} -->
 
 **Abschnitt VI**
 **Schlussbestimmungen**
 **§ 43**
 (1) § 4 Abs. 1, 2 und 3, § 5 Abs. 1, § 6 Abs. 3, §§ 11 und 16 in der Fassung der Verordnung LGBl. Nr. 81/2010 treten mit 1. März 2011 in Kraft.
 (2) § 6 Abs. 3, § 8 Abs. 3, §§ 11 und 13 Abs. 3 in der Fassung der Verordnung LGBl. Nr. 14/2016 treten mit 1. März 2016 in Kraft.
+(3) § 19 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 21/2017 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
