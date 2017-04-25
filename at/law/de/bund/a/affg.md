@@ -13,9 +13,9 @@ language_status: "official"
 # Ausfuhrfinanzierungsförderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40145439","since":"2012-12-29","amended_by":"BGBl. I Nr. 122/2012"} -->
+<!-- {"label":"§ 1","id":"NOR40191829","since":"2017-04-25","amended_by":"BGBl. I Nr. 42/2017"} -->
 
-§ 1. (1) Der Bundesminister für Finanzen wird ermächtigt, bis 31. Dezember 2018 namens des Bundes Haftungen in Form von Garantien für Kreditoperationen (Anleihen, Darlehen, Kredite oder sonstige Verpflichtungen) zu übernehmen, die von dem Bevollmächtigten des Bundes gemäß § 5 Abs. 1 Ausfuhrförderungsgesetz, BGBl. Nr. 215/1981, in der jeweils geltenden Fassung, durchgeführt werden, wenn der Erlös der Kreditoperationen
+§ 1. (1) Der Bundesminister für Finanzen wird ermächtigt, bis 31. Dezember 2023 namens des Bundes Haftungen in Form von Garantien für Kreditoperationen (Anleihen, Darlehen, Kredite oder sonstige Verpflichtungen) zu übernehmen, die von dem Bevollmächtigten des Bundes gemäß § 5 Abs. 1 Ausfuhrförderungsgesetz, BGBl. Nr. 215/1981, in der jeweils geltenden Fassung, durchgeführt werden, wenn der Erlös der Kreditoperationen
 - (a) zur vollen oder teilweisen Finanzierung von Rechtsgeschäften oder Rechten, für die der Bund die Haftung nach dem Ausfuhrförderungsgesetz, BGBl. Nr. 215/1981, oder dem Ausfuhrförderungsgesetz 1964, BGBl. Nr. 200, in der jeweils geltenden Fassung, übernommen hat, oder
 - (b) zur vollen oder teilweisen Finanzierung von Rechtsgeschäften oder Rechten, die den gesetzlichen Voraussetzungen des Ausfuhrförderungsgesetzes, BGBl. Nr. 215/1981, in der jeweils geltenden Fassung, entsprechen und für die ein von dem Bevollmächtigten des Bundes überprüfter Kreditversicherer die Haftung übernommen hat, oder
 - (c) zur vollen oder teilweisen Finanzierung von Rechtsgeschäften oder Rechten, die den gesetzlichen Voraussetzungen des Ausfuhrförderungsgesetzes, BGBl. Nr. 215/1981, in der jeweils geltenden Fassung, entsprechen und für die eine Haftung der Austria Wirtschaftsservice G.m.b.H. übernommen wurde, oder
@@ -31,17 +31,16 @@ dient.
 (5) Zur Finanzierbarkeit von Rechtsgeschäften oder Rechten, für die eine Haftung gemäß § 1 Abs. 1 lit. b oder d vorliegt, muss die vorliegende Haftung für wirtschaftliche oder politische Risiken, die mit dem jeweiligen Rechtsgeschäft oder Recht verbunden sind, mit einer Haftung nach dem Ausfuhrförderungsgesetz, BGBl. Nr. 215/1981, in der jeweils geltenden Fassung, vergleichbar sein.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40103176","since":"2008-12-24","amended_by":"BGBl. I Nr. 144/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40191830","since":"2017-04-25","amended_by":"BGBl. I Nr. 42/2017"} -->
 
 § 2. (1) Der Bundesminister für Finanzen darf Haftungen gemäß § 1 nur übernehmen
-- 1. wenn der jeweils ausstehende Gesamtbetrag der Haftungen 45 Milliarden Euro nicht übersteigt; dieser Haftungsrahmen bezieht sich auf Grundbeträge der Haftungssummen ohne Zinsen und Kosten; einzurechnen ist ein Zuschlag für Kursrisiko mit 10 vH des Euro-Wertes der Kreditoperation;
+- 1. wenn der jeweils ausstehende Gesamtbetrag der Haftungen 40 Milliarden Euro nicht übersteigt; dieser Haftungsrahmen bezieht sich auf Grundbeträge der Haftungssummen ohne Zinsen und Kosten; einzurechnen ist ein Zuschlag für Kursrisiko mit 10 vH des Euro-Wertes der Kreditoperation;
 - 2. wenn die Kreditoperation im Einzelfall den Betrag (Gegenwert) von 3,3 Milliarden Euro nicht übersteigt; dieser Haftungsrahmen bezieht sich auf den Grundbetrag der Haftungssumme ohne Zinsen und Kosten; einzurechnen ist ein Zuschlag für Kursrisiko mit 10 vH des Euro-Wertes der Kreditoperation;
 - 3. wenn die Laufzeit der Kreditoperationen gemäß § 1 40 Jahre nicht übersteigt;
-- 4. wenn bei Kreditoperationen die prozentuelle Gesamtbelastung definiert als interner Zinsfuß gemäß § 2 Abs. 3 bezogen auf ein Jahr im nachhinein, für den Bund nicht mehr als 15 Prozentpunkte über der am Vortag der Festlegung der Konditionen geltenden Sekundärmarktrendite der entsprechenden Staatsschuldverschreibung beträgt; dabei ist jene in nationaler Währung begebene Staatsschuldverschreibung maßgeblich, deren Restlaufzeit der Laufzeit der Kreditoperation bei Begebung am nächsten kommt; existieren keine Staatsschuldverschreibungen mit vergleichbarer Restlaufzeit, so sind analog in der angegebenen Reihenfolge staatsgarantierte oder von Gebietskörperschaften emittierte Schuldverschreibungen, Schuldverschreibungen internationaler Emittenten oder die Zinssätze im Bankenmarkt maßgeblich (jeweils der „geltende marktübliche Referenzsatz“);
-- 5. wenn bei Kreditoperationen, bei welchen die Zins- oder Kapitalzahlungen variabel in Abhängigkeit von einem geltenden marktüblichen Referenzsatz oder Referenzpreis bestimmt sind, die in Prozent ausgedrückten Kostenbestandteile, definiert als Provisionen, Margen und Agios bezogen auf ein Jahr im nachhinein und berechnet am Vortag der Festlegung der Konditionen nicht mehr als 15 Prozentpunkte über dem am Vortag der Festlegung der Konditionen geltenden marktüblichen Referenzsatz oder Referenzpreis betragen;
-- 6. wenn bei Kreditoperationen, deren Kapital- und Zinszahlungen in verschiedenen Währungen denominiert sind oder sein können, die Währung der Zinsbeträge zur Beurteilung der Gesetzmäßigkeit herangezogen wird;
-- 7. wenn im Fall, daß eine vorzeitige Kündigung der Kreditoperation vereinbart ist, auch bei Kündigung die prozentuelle Gesamtbelastung nicht überschritten wird;
-- 8. wenn die Währung der Kreditoperation auf Euro oder eine Fremdwährung lautet.
+- 4. wenn bei Kreditoperationen die prozentuelle Gesamtbelastung unter Berücksichtigung eventueller Währungs- und Zinstauschverträge definiert als interner Zinsfuß gemäß § 2 Abs. 3 bezogen auf ein Jahr im nachhinein, für den Bund nicht mehr als 3 Prozentpunkte über der am Vortag der Festlegung der Konditionen geltenden Sekundärmarktrendite der entsprechenden Staatsschuldverschreibung beträgt; dabei ist jene in nationaler Währung begebene Staatsschuldverschreibung maßgeblich, deren Restlaufzeit der Laufzeit der Kreditoperation bei Begebung am nächsten kommt; existieren keine Staatsschuldverschreibungen mit vergleichbarer Restlaufzeit, so sind analog in der angegebenen Reihenfolge staatsgarantierte oder von Gebietskörperschaften emittierte Schuldverschreibungen, Schuldverschreibungen internationaler Emittenten oder die Zinssätze im Bankenmarkt maßgeblich (jeweils der „geltende marktübliche Referenzsatz“);
+- 5. wenn bei Kreditoperationen, bei welchen unter Berücksichtigung eventueller Währungs- und Zinstauschverträge die Zins- oder Kapitalzahlungen variabel in Abhängigkeit von einem geltenden marktüblichen Referenzsatz oder Referenzpreis bestimmt sind, die in Prozent ausgedrückten Kostenbestandteile, definiert als Provisionen, Margen und Agios bezogen auf ein Jahr im nachhinein und berechnet am Vortag der Festlegung der Konditionen nicht mehr als 3 Prozentpunkte über dem am Vortag der Festlegung der Konditionen geltenden marktüblichen Referenzsatz oder Referenzpreis betragen;
+- 6. wenn im Fall, daß eine vorzeitige Kündigung der Kreditoperation vereinbart ist, auch bei Kündigung die prozentuelle Gesamtbelastung nicht überschritten wird;
+- 7. wenn die Währung der Kreditoperation auf Euro oder eine Fremdwährung lautet.
 (2) Fremdwährungsbeträge sind zu dem von der Europäischen Zentralbank verlautbarten Referenzkurs für Devisen am Tag der Haftungsübernahme auf die genannten Haftungsbeträge anzurechnen; sollte für die Vertragswährung ein Referenzkurs von der Europäischen Zentralbank nicht verlautbart werden, so hat die Anrechnung zu einem im Markt festgestellten Kurs zu erfolgen.
 (3) Der interne Zinsfuß ist als jener jährliche, dekursive Zinsfuß definiert, der sich finanzmathematisch aus jenem Abzinsungsfaktor ableitet, zu dem sämtliche während der Laufzeit der Kreditoperation vertraglich bedungenen Zahlungen auf den Barwert zum Zeitpunkt der Begebung abgezinst dem Nettoerlös aus der Kreditoperation entsprechen.
 
@@ -78,11 +77,6 @@ dient.
 (2) Soweit sich die in diesem Bundesgesetz verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40162427","since":"2014-06-13"} -->
+<!-- {"label":"§ 8","id":"NOR40191831","since":"2017-04-25","amended_by":"BGBl. I Nr. 42/2017"} -->
 
-§ 8. § 5 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, tritt mit 1. Jänner 2015 in Kraft.
-
-## § 9
-<!-- {"label":"§ 9","id":"NOR40162426","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
-
-§ 9. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+§ 8. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
