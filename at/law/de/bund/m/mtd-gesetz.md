@@ -380,7 +380,8 @@ innerhalb von jeweils fünf Jahren Fortbildungen in der Dauer von mindestens 60 
 - 2. ein(e) weitere Vertreter(in) des Bundesministeriums für Gesundheit und Frauen
 - 3. ein(e) Vertreter(in) der Gesundheit Österreich GmbH (Österreichischen Bundesinstituts für Gesundheitswesen),
 - 4. je ein(e) Angehörige(r) der sieben Sparten der gehobenen medizinisch-technischen Dienste, der(die) aufgrund der beruflichen und wissenschaftlichen Qualifikation besonders für diese Tätigkeit geeignet ist.
-(4) Die Mitglieder gemäß Abs. 3 Z 3 und 4 sind vom Bundesminister für Gesundheit und Frauen für einen Zeitraum von fünf Jahren zu ernennen. Eine Wiederernennung ist möglich.
+Für jedes Mitglied gemäß Z 3 und 4 ist ein stellvertretendes Mitglied zu bestellen.
+(4) Die Mitglieder gemäß Abs. 3 Z 3 und 4 sowie deren Stellvertreter(innen) sind vom (von der) Bundesminister(in) für Gesundheit und Frauen für einen Zeitraum von fünf Jahren zu ernennen. Eine Wiederernennung ist möglich.
 (5) Der MTD-Beirat hat eine Geschäftsordnung zu beschließen, die die Erfüllung der ihm übertragenen Aufgaben sicherstellt. Die Geschäftsordnung hat nähere Bestimmungen insbesondere über die Einberufung, den Ablauf, die Anwesenheit, die Vertretung und die Beschlussfassung zu enthalten und bedarf für ihre Wirksamkeit der Genehmigung durch den Bundesminister für Gesundheit und Frauen.
 (6) Die Mitglieder des MTD-Beirats üben ihre Aufgaben gemäß Abs. 1 ehrenamtlich aus.
 
