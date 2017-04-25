@@ -28,7 +28,7 @@ language_status: "official"
 <!-- {"label":"§ 2","id":"NOR40192700","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 **Allgemeines**
-§ 2. (1) Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter. Die weibliche Form von „Krankenpfleger“ lautet „Krankenschwester“.
+§ 2. (1) Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 2a
@@ -69,7 +69,7 @@ nicht berührt.
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR40192701","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
-**Sozialbetreuungsberufe – Basisversorgung**
+**Unterstützung bei der Basisversorgung**
 § 3a. (1) Angehörige von Sozialbetreuungsberufen nach der Vereinbarung gemäß Artikel 15a Bundes-Verfassungsgesetz (B-VG) zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, BGBl. I Nr. 55/2005, die
 - 1. nicht zur Ausübung der Pflegeassistenz berechtigt sind und
 - 2. das Ausbildungsmodul gemäß Anlage 2 Punkt 2 der Vereinbarung über Sozialbetreuungsberufe absolviert haben,
@@ -486,13 +486,15 @@ insbesondere bei Nierenersatztherapie und Entgiftungsverfahren, ausgenommen Setz
 <!-- {"label":"§ 22b","id":"NOR40192703","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 **Hospiz- und Palliativversorgung**
-§ 22b. (1) Die Hospiz- und Palliativversorgung umfasst die Pflege und Begleitung von Menschen mit einer fortschreitenden unheilbaren und/oder lebensbedrohlichen Erkrankung und von sterbenden Menschen sowie von deren An- und Zugehörigen vor dem Hintergrund eines umfassenden bio-psycho-sozialen Verständnisses von Krankheit unter Wahrung des Selbstbestimmungsrechts und Berücksichtigung des Patientenwillens mit dem Ziel, die Lebensqualität zu verbessern, insbesondere
-- 1. das Erkennen und Vermindern von Risiken und Problembereichen,
-- 2. die Informationssammlung zum Lebenswerdegang und zu den Lebenserfahrungen als Teil des Pflegeassessments (Biografiearbeit in der Pflege),
-- 3. psychosoziale Interventionen, insbesondere mittels wahrnehmungs- und körperbezogenen sowie verhaltensorientierten Konzepten, kognitiver Stimulation bzw. kognitivem Training, Aktivitätsaufbau, Aromapflege und Entlastungsstrategien,
-- 4. den Schutz vor Selbst- und Fremdgefährdung,
-- 5. die Progressionsverzögerung und
-- 6. das Monitoring der medikamentösen Symptombehandlung.
+§ 22b. Die Hospiz- und Palliativversorgung beinhaltet die Pflege und Begleitung von Menschen mit einer fortschreitenden, unheilbaren und damit lebensbedrohlichen Erkrankung sowie die Betreuung von deren Angehörige und sonstige nahestehende Personen vor dem Hintergrund eines umfassenden Verständnisses von Krankheit unter Wahrung des Selbstbestimmungsrechts und Berücksichtigung des Patientenwillens, die das Ziel haben, die Lebensqualität zu verbessern, insbesondere durch
+- 1. Identifikation des Bedarfs an Hospizversorgung und spezialisierter Palliativpflege,
+- 2. vorausschauende Planung zur Erfassung und Berücksichtigung der Wünsche und Bedürfnisse für die letzte Lebensphase (advance care planning),
+- 3. Erfassung und Beurteilung von Intensität und Verlauf der Symptome,
+- 4. Mitwirkung beim Einsatz medikamentöser und nicht-medikamentöser Therapien zur Symptomlinderung im gesamten Krankheitsverlauf einschließlich kontinuierlicher Evaluierung deren Wirkung,
+- 5. Beratung und/oder Schulung der Palliativpatienten und -patientinnen sowie deren Angehörige und sonstige nahestehende Personen im Umgang mit den Symptomen,
+- 6. kontinuierliche und enge Zusammenarbeit und Kommunikation mit verschiedenen Professionen, Disziplinen sowie Einrichtungen,
+- 7. Mitwirkung in der umfassenden multiprofessionellen Versorgungsplanung und Unterstützung im Zugang zu externen Ressourcen,
+- 8. Beistand in der Auseinandersetzung mit Krankheit, Abschied, Sterben und Tod.
 
 ## § 22c
 <!-- {"label":"§ 22c","id":"NOR40185067","since":"2016-08-02"} -->
@@ -513,12 +515,12 @@ insbesondere bei Nierenersatztherapie und Entgiftungsverfahren, ausgenommen Setz
 **Lehraufgaben**
 § 23. Lehraufgaben umfassen
 - 1. Lehrtätigkeit in der Gesundheits- und Krankenpflege und
-- 2. Leitung von Gesundheits- und Krankenpflegeschulen, von Sonderausbildungen und von Pflegehilfelehrgängen.
+- 2. Leitung von Gesundheits- und Krankenpflegeschulen, von Sonderausbildungen und von Lehrgängen für Pflegeassistenz.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40192705","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
-§ 24. (1) Die Lehrtätigkeit in der Gesundheits- und Krankenpflege umfaßt die Planung, Durchführung und Auswertung des theoretischen und praktischen Unterrichts an Gesundheits- und Krankenpflegeschulen, an Pflegehilfelehrgängen, an sonstigen Ausbildungsgängen, in denen Gesundheits- und Krankenpflege gelehrt wird, sowie im Rahmen der Fort-, Weiter- und Sonderausbildung.
+§ 24. (1) Die Lehrtätigkeit in der Gesundheits- und Krankenpflege umfaßt die Planung, Durchführung und Auswertung des theoretischen und praktischen Unterrichts an Gesundheits- und Krankenpflegeschulen, an Lehrgängen für Pflegeassistenz, an sonstigen Ausbildungsgängen, in denen Gesundheits- und Krankenpflege gelehrt wird, sowie im Rahmen der Fort-, Weiter- und Sonderausbildung.
 (2) Hiezu zählen insbesondere:
 - 1. Erstellung des Lehr- und Stundenplanes,
 - 2. Planung, Vorbereitung, Nachbereitung und Evaluierung des Unterrichts in fachlicher, methodischer und didaktischer Hinsicht,
@@ -532,7 +534,7 @@ insbesondere bei Nierenersatztherapie und Entgiftungsverfahren, ausgenommen Setz
 § 25. (1) Die Leitung von
 - 1. Gesundheits- und Krankenpflegeschulen,
 - 2. Sonderausbildungen in der Gesundheits- und Krankenpflege und
-- 3. Pflegehilfelehrgängen
+- 3. Lehrgängen für Pflegeassistenz
 umfaßt die fachliche, pädagogische und organisatorische Leitung und die Dienstaufsicht im Rahmen der theoretischen und praktischen Ausbildung.
 (2) Hiezu zählen insbesondere:
 - 1. Planung, Organisation, Koordination und Kontrolle der gesamten theoretischen und praktischen Ausbildung,
@@ -581,7 +583,7 @@ umfaßt die Verantwortung für die Qualität der Pflege und für die Organisatio
 - 3. einer Schule für psychiatrische Gesundheits- und Krankenpflege nach den Bestimmungen dieses Bundesgesetzes oder
 - 4. einer Krankenpflegeschule, einer Kinderkrankenpflegeschule oder einer Ausbildungsstätte für die psychiatrische Krankenpflege nach den Bestimmungen des Krankenpflegegesetzes.
 (2) Einem Qualifikationsnachweis gemäß Abs. 1 Z 1 ist eine Urkunde über einen an einer österreichischen fachhochschulischen Einrichtung erfolgreich abgeschlossenen Fachhochschul-Bachelorstudiengang gemäß Fachhochschul-Studiengesetz – FHStG, BGBl. Nr. 340/1993, in der allgemeinen Gesundheits- und Krankenpflege gleichgehalten, sofern dieser
-- 1. unter der Leitung eines Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege, der zur Ausübung von Lehraufgaben in der Gesundheits- und Krankenpflege berechtigt ist, steht und
+- 1. unter der Leitung eines Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege steht und
 - 2. der Verordnung gemäß Abs. 3 entspricht.
 (3) Der Bundesminister für Gesundheit, Familie und Jugend hat für Ausbildungen gemäß Abs. 2 nähere Bestimmungen über die Kompetenzen, die im Rahmen des Fachhochschul-Bachelorstudienganges erworben werden müssen, einschließlich der Mindestanforderungen an die Ausbildungen durch Verordnung festzulegen. Vor Erlassung der Verordnung ist die gesetzliche Interessenvertretung der Dienstnehmer aus dem Bereich der Gesundheits- und Krankenpflege zu hören.
 (4) Die Agentur für Qualitätssicherung und Akkreditierung Austria hat
@@ -591,7 +593,7 @@ umfaßt die Verantwortung für die Qualität der Pflege und für die Organisatio
 - 4. einen jährlichen Bericht über den Stand der Entwicklungen betreffend Ausbildungen in der allgemeinen Gesundheits- und Krankenpflege im Fachhochschulbereich im abgelaufenen Kalenderjahr einschließlich Informationen über die einzelnen Studienbetriebe und den kurz-, mittel- und längerfristigen Bedarf bis 30. September eines jeden Jahres dem Bundesminister für Gesundheit zu erstatten.
 Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssicherung und Akkreditierung Austria im Rahmen der kontinuierlichen begleitenden Aufsicht über akkreditierte Fachhochschul-Bachelorstudiengänge mit der Evaluierung der Einhaltung der in der Verordnung gemäß Abs. 3 festgelegten Anforderungen zu beauftragen (§ 3 Abs. 3 Z 5 und 8 Hochschul-Qualitätssicherungsgesetz-HS-QSG, BGBl. I Nr. 74/2011). Bei der Evaluierung sind zwei vom Bundesminister für Gesundheit nominierte Sachverständige beizuziehen.
 (5) Die Urkunde gemäß Abs. 2 hat
-- 1. die Berufsbezeichnung „Diplomierte Gesundheits- und Krankenschwester“/“Diplomierter Gesundheits- und Krankenpfleger“ und
+- 1. die Berufsbezeichnung „Diplomierte Gesundheits- und Krankenpflegerin“/“Diplomierter Gesundheits- und Krankenpfleger“ und
 - 2. den Hinweis „Diplom gemäß Anhang V Nr. 5.2.2. der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen
 zu enthalten.
 
@@ -616,7 +618,7 @@ vorzulegen. Nachweise gemäß Z 3 und 4 dürfen bei ihrer Vorlage nicht älter a
 - 1. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG eine automatische Anerkennung vorgesehen ist (§ 29 Abs. 1 Z 1 bis 3), innerhalb von drei Monaten und
 - 2. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG keine automatische Anerkennung vorgesehen ist (§ 29 Abs. 1 Z 4 bis 6 und § 30), innerhalb von vier Monaten
 nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dienstleistungsgesetz, BGBl. I Nr. 100/2011, ist anzuwenden.
-(7) Personen, bei denen auf Grund wesentlicher Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation die Anerkennung im gehobenen Dienst für Gesundheits- und Krankenpflege unter der Bedingung der Absolvierung von Ausgleichsmaßnahmen erfolgt, sind berechtigt, innerhalb von zwei Jahre ab Erlassung des Anerkennungsbescheids die Pflegehilfe auszuüben; diese Frist ist nicht verlängerbar.
+(7) Personen, bei denen auf Grund wesentlicher Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation die Anerkennung im gehobenen Dienst für Gesundheits- und Krankenpflege unter der Bedingung der Absolvierung von Ausgleichsmaßnahmen erfolgt, sind berechtigt, innerhalb von zwei Jahre ab Erlassung des Anerkennungsbescheids die Pflegeassistenz auszuüben; diese Frist ist nicht verlängerbar.
 (8) In Fällen, in denen auf Grund wesentlicher Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation die Anerkennung an die Bedingung der erfolgreichen Absolvierung einer Ausgleichsmaßnahme geknüpft wird, ist die Erfüllung der vorgeschriebenen Ausgleichsmaßnahme vom Bundesminister für Gesundheit im Anerkennungsbescheid einzutragen. Die Berechtigung zur Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege entsteht erst mit Eintragung.
 (9) Sofern im Rahmen des Verfahrens festgestellt wird, dass der Antragsteller gefälschte Berufsqualifikationsnachweise verwendet hat, hat der Bundesminister für Gesundheit die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger gerichtlicher Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der Berufsangehörige schriftlich zu unterrichten, der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 (10) Der Bundesminister für Gesundheit hat im Rahmen der Anwendung der Richtlinie 2005/36/EG mit den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft zusammenzuarbeiten, Amtshilfe zu leisten und die erforderlichen Auskünfte unter Sicherstellung der Vertraulichkeit der ausgetauschten Informationen, insbesondere im Wege des Binnenmarktinformationssystems (IMI) im Sinne der IMI-Verordnung, einzuholen und zu erteilen.
@@ -645,7 +647,7 @@ nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dien
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40192710","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
-**EWR-Qualifikationsnachweise – Spezial-, Lehr- und Führungsaufgaben**
+**EWR-Qualifikationsnachweise – Spezialisierungen**
 § 30. (1) Als Qualifikationsnachweise
 - 1. in der Kinder- und Jugendlichenpflege,
 - 2. in der psychiatrischen Gesundheits- und Krankenpflege,
@@ -657,18 +659,18 @@ nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dien
 - 8. für Lehraufgaben und
 - 9. für Führungsaufgaben
 sind Qualifikationsnachweise gemäß § 28a Abs. 1 und 2 nach den Bestimmungen der Richtlinie 2005/36/EG anzuerkennen, sofern sie eine Ausbildung abschließen, die der entsprechenden österreichischen Ausbildung gleichwertig ist.
-(2) Die Anerkennung in Spezial-, Lehr- und Führungsaufgaben gemäß § 28a Abs. 1 ist an die Bedingung der erfolgreichen Absolvierung eines höchstens dreijährigen Anpassungslehrgangs oder einer Eignungsprüfung zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der entsprechenden österreichischen Ausbildung unterscheidet. Im Rahmen der Anerkennung in der Kinder- und Jugendlichenpflege und in der psychiatrischen Gesundheits- und Krankenpflege steht dem Antragsteller die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung zu.
-(3) Ein Anpassungslehrgang gemäß Abs. 2 ist die Ausübung der entsprechenden Spezial-, Lehr- oder Führungsaufgaben in Österreich unter der Verantwortung eines qualifizierten Angehörigen des entsprechenden gehobenen Dienstes für Gesundheits- und Krankenpflege, hat mit einer Zusatzausbildung einherzugehen, sofern diese fachlich erforderlich ist, und ist zu bewerten.
-(4) Eine Eignungsprüfung gemäß Abs. 2 ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des Antragstellers betreffende Prüfung, mit der die Fähigkeit des Antragstellers, in Österreich die jeweiligen Spezial-, Lehr- oder Führungsaufgaben auszuüben, beurteilt wird.
+(2) Die Anerkennung in Spezialisierungen gemäß § 28a Abs. 1 ist an die Bedingung der erfolgreichen Absolvierung eines höchstens dreijährigen Anpassungslehrgangs oder einer Eignungsprüfung zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der entsprechenden österreichischen Ausbildung unterscheidet. Im Rahmen der Anerkennung in der Kinder- und Jugendlichenpflege und in der psychiatrischen Gesundheits- und Krankenpflege steht dem Antragsteller die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung zu.
+(3) Ein Anpassungslehrgang gemäß Abs. 2 ist die Ausübung der entsprechenden Spezialisierungen in Österreich unter der Verantwortung eines qualifizierten Angehörigen des entsprechenden gehobenen Dienstes für Gesundheits- und Krankenpflege, hat mit einer Zusatzausbildung einherzugehen, sofern diese fachlich erforderlich ist, und ist zu bewerten.
+(4) Eine Eignungsprüfung gemäß Abs. 2 ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des Antragstellers betreffende Prüfung, mit der die Fähigkeit des Antragstellers, in Österreich die jeweiligen Spezialisierungen auszuüben, beurteilt wird.
 (5) Nähere Vorschriften über die Zulassung zu sowie Durchführung und Bewertung von Anpassungslehrgang und Eignungsprüfung hat der Bundesminister für Gesundheit, Familie und Jugend durch Verordnung festzulegen.
 
 ## § 30a
 <!-- {"label":"§ 30a","id":"NOR40192711","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 **EWR-Anerkennung – Partieller Zugang**
-§ 30a. (1) Der Bundesminister für Gesundheit hat auf entsprechenden Antrag im Einzelfall Personen, die in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft einen Qualifikationsnachweis in einer Spezialaufgabe ohne Grundausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege erworben haben und in diesem Staat ohne Einschränkung zur Ausübung der beruflichen Tätigkeit qualifiziert sind, einen partiellen Zugang zu einer Berufstätigkeit in der entsprechenden Spezialaufgabe zu gewähren, wenn folgende Bedingungen erfüllt sind:
-- 1. die Unterschiede zwischen der rechtmäßig ausgeübten Berufstätigkeit im Herkunftsmitgliedstaat und der Spezialaufgabe nach diesem Bundesgesetz sind so groß, dass die Anwendung von Ausgleichsmaßnahmen der Anforderung an den Antragsteller gleichkäme, das vollständige Ausbildungsprogramm in Österreich zu durchlaufen, um Zugang zur gesamten Spezialaufgabe in Österreich zu erlangen;
-- 2. die von der erworbenen Qualifikation umfassten Tätigkeiten lassen sich objektiv von anderen von der entsprechenden Spezialaufgabe erfassten Tätigkeiten trennen;
+§ 30a. (1) Der Bundesminister für Gesundheit hat auf entsprechenden Antrag im Einzelfall Personen, die in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft einen Qualifikationsnachweis in einer Spezialisierung ohne Grundausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege erworben haben und in diesem Staat ohne Einschränkung zur Ausübung der beruflichen Tätigkeit qualifiziert sind, einen partiellen Zugang zu einer Berufstätigkeit in der entsprechenden Spezialisierung zu gewähren, wenn folgende Bedingungen erfüllt sind:
+- 1. die Unterschiede zwischen der rechtmäßig ausgeübten Berufstätigkeit im Herkunftsmitgliedstaat und der Spezialisierung nach diesem Bundesgesetz sind so groß, dass die Anwendung von Ausgleichsmaßnahmen der Anforderung an den Antragsteller gleichkäme, das vollständige Ausbildungsprogramm in Österreich zu durchlaufen, um Zugang zur gesamten Spezialisierung in Österreich zu erlangen;
+- 2. die von der erworbenen Qualifikation umfassten Tätigkeiten lassen sich objektiv von anderen von der entsprechenden Spezialisierung erfassten Tätigkeiten trennen;
 - 3. dem partiellen Zugang stehen keine zwingenden Gründe des Allgemeininteresses entgegen.
 (2) § 28a Abs. 2, 5, 6 und 8 bis 10 sowie § 30 Abs. 2 bis 5 ist anzuwenden.
 (3) Personen, denen gemäß Abs. 1 ein partieller Zugang gewährt wurde, haben
@@ -722,7 +724,7 @@ gelegen ist, zu beantragen.
 - 5. der Voraussetzungen, unter denen Prüfungen wiederholt werden können,
 gelten die Regelungen über die Ausbildung an einer Schule für Gesundheits- und Krankenpflege.
 (3) Die Erfüllung der auferlegten Bedingungen gemäß § 32 Abs. 8 ist vom Landeshauptmann im Nostrifikationsbescheid einzutragen. Die Berechtigung zur Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege entsteht erst mit Eintragung.
-(4) Personen, deren außerhalb Österreichs erworbene Urkunden über eine mit Erfolg abgeschlossene Ausbildung im entsprechenden gehobenen Dienst für Gesundheits- und Krankenpflege gemäß § 32 Abs. 8 unter Bedingungen bescheidmäßig nostrifiziert wurde, können innerhalb von zwei Jahren ab Erlassung des Nostrifikationsbescheides im Rahmen eines Dienstverhältnisses als Pflegehelfer die erforderliche Ergänzungsausbildung absolvieren. Diese Frist ist nicht verlängerbar.
+(4) Personen, deren außerhalb Österreichs erworbene Urkunden über eine mit Erfolg abgeschlossene Ausbildung im entsprechenden gehobenen Dienst für Gesundheits- und Krankenpflege gemäß § 32 Abs. 8 unter Bedingungen bescheidmäßig nostrifiziert wurde, können innerhalb von zwei Jahren ab Erlassung des Nostrifikationsbescheides im Rahmen eines Dienstverhältnisses als Pflegeassistent die erforderliche Ergänzungsausbildung absolvieren. Diese Frist ist nicht verlängerbar.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40150014","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
@@ -762,7 +764,7 @@ zu beschränken.
 (2) Anlässlich der Meldung gemäß Abs. 1 hat die Bezirksverwaltungsbehörde das Vorliegen der Voraussetzungen für die Berufsausübung zu prüfen und die freiberufliche Berufsausübung unverzüglich, längstens binnen drei Monaten, zu untersagen, sofern eine oder mehrere Voraussetzungen nicht vorliegen. Im Falle der Untersagung der freiberuflichen Berufsausübung ist unverzüglich ein Verfahren betreffend die Entziehung der Berufsberechtigung gemäß § 40 einzuleiten.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 80/2013)
 (3a) Die freiberufliche Tätigkeit darf aufgenommen werden, sobald die Meldung gemäß Abs. 1 bei der Bezirksverwaltungsbehörde eingelangt ist.
-(4) Die freiberufliche Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege hat persönlich und unmittelbar zu erfolgen, allenfalls in Zusammenarbeit mit anderen Angehörigen von Gesundheitsberufen. Zur Unterstützung bei der Ausübung dieser beruflichen Tätigkeiten können Pflegehelfer herangezogen werden.
+(4) Die freiberufliche Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege hat persönlich und unmittelbar zu erfolgen, allenfalls in Zusammenarbeit mit anderen Angehörigen von Gesundheitsberufen. Zur Unterstützung bei der Ausübung dieser beruflichen Tätigkeiten können Angehörige der Pflegeassistenzberufe herangezogen werden.
 (5) Im Rahmen der freiberuflichen Berufsausübung haben Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege die zur Betreuung und Pflege übernommenen Menschen oder die zu ihrer gesetzlichen oder bevollmächtigten Vertretung befugten Personen insbesondere über
 - 1. die Pflegediagnose,
 - 2. den geplanten Ablauf der Betreuung und Pflege,
@@ -785,7 +787,7 @@ zu informieren. Im Rahmen der Aufklärung über die Kosten der Betreuung und Pfl
 <!-- {"label":"§ 38","id":"NOR40193106","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 **Werbebeschränkung**
-§ 38. Im Zusammenhang mit der freiberuflichen Berufsausübung und der Berufsausübung gemäß § 35 Abs. 1 Z 6 ist eine dem beruflichen Ansehen abträgliche, insbesondere jede vergleichende, diskriminierende oder unsachliche Anpreisung oder Werbung verboten.
+§ 38. Im Zusammenhang mit der freiberuflichen Berufsausübung ist eine dem beruflichen Ansehen abträgliche, insbesondere jede vergleichende, diskriminierende oder unsachliche Anpreisung oder Werbung verboten.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40179690","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
@@ -1178,7 +1180,7 @@ erfolgreich absolviert wurden, sind auf die entsprechenden Prüfungen und Prakti
 <!-- {"label":"§ 65a","id":"NOR40193108","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 **Anerkennung – Lehr- und Führungsaufgaben**
-§ 65a. (1) Der Bundesminister für Gesundheit hat durch Verordnung
+§ 65a. (1) Der Bundesminister für Gesundheit und Frauen hat durch Verordnung
 - 1. ordentliche Studien und Universitätslehrgänge gemäß Universitätsgesetz 2002 (UG 2002), BGBl. I Nr. 120/2002,
 - 2. Universitätslehrgänge gemäß Bundesgesetz über die Universität für Weiterbildung Krems (DUK-Gesetz 2004), BGBl. I Nr. 22/2004,
 - 3. Lehrgänge universitären Charakters gemäß Universitäts-Studiengesetz (UniStG), BGBl. I Nr. 48/1997,
@@ -1186,7 +1188,7 @@ erfolgreich absolviert wurden, sind auf die entsprechenden Prüfungen und Prakti
 - 5. Studien gemäß Privatuniversitätengesetz (PUG), BGBl. I Nr. 74/2011,
 als Ausbildung für Lehraufgaben bzw. für Führungsaufgaben gemäß § 17 anzuerkennen, sofern sie die Vermittlung der für die Ausübung von Lehraufgaben bzw. für Führungsaufgaben gemäß § 23 bzw. §§ 24 f. erforderlichen Kenntnisse und Fertigkeiten gewährleisten.
 (2) Zur fachlichen Beurteilung ist ein Gutachten des Gesundheits- und Krankenpflege-Beirats gemäß § 65c einzuholen.
-(3) Dem Bundesminister für Gesundheit sind
+(3) Dem Bundesminister für Gesundheit und Frauen sind
 - 1. alle Änderungen von Studienplänen von Ausbildungen, die gemäß Abs. 1 anerkannt sind, und
 - 2. Studienpläne von Ausbildungen, die für eine Anerkennung gemäß Abs. 1 geeignet erscheinen,
 von der jeweiligen Ausbildungseinrichtung innerhalb von vier Wochen nach deren Inkrafttreten zur Kenntnis zu bringen.
@@ -1195,7 +1197,7 @@ von der jeweiligen Ausbildungseinrichtung innerhalb von vier Wochen nach deren I
 <!-- {"label":"§ 65c","id":"NOR40193109","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 **Gesundheits- und Krankenpflege-Beirat**
-§ 65c. (1) Beim Bundesministerium für Gesundheit ist ein Gesundheits- und Krankenpflege-Beirat einzurichten, der insbesondere folgende Aufgaben wahrnimmt:
+§ 65c. (1) Beim Bundesministerium für Gesundheit und Frauen ist ein Gesundheits- und Krankenpflege-Beirat einzurichten, der insbesondere folgende Aufgaben wahrnimmt:
 - 1. Gutachten betreffend die Anerkennung von Ausbildungen für Lehraufgaben und für Führungsaufgaben gemäß § 65a und
 - 2. Beratung in fachlichen Angelegenheiten dieses Bundesgesetzes.
 (2) Mitglieder des Gesundheits- und Krankenpflege-Beirats sind:
@@ -1479,15 +1481,6 @@ Im Rahmen der Mitwirkung bei Diagnostik und Therapie hat die Durchführung der T
 - 3. anderer als der gesetzlich zugelassenen Berufsbezeichnung
 ist verboten.
 
-## § 84a
-<!-- {"label":"§ 84a","id":"NOR40113507","since":"2009-12-31"} -->
-
-§ 84a. (1) Die Ausübung der Pflegehilfe umfasst auch die Durchführung lebensrettender Sofortmaßnahmen, solange und soweit ein Arzt nicht zur Verfügung steht. Die Verständigung eines Arztes ist unverzüglich zu veranlassen.
-(2) Lebensrettende Sofortmaßnahmen im Sinne des Abs. 1 sind insbesondere
-- 1. die manuelle Herzdruckmassage und die Beatmung mit einfachen Beatmungshilfen,
-- 2. die Durchführung der Defibrillation mit halbautomatischen Geräten und
-- 3. die Verabreichung von Sauerstoff.
-
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40185581","since":"2016-09-01","amended_by":"BGBl. I Nr. 75/2016"} -->
 
@@ -1576,7 +1569,7 @@ gelten die Regelungen über die Ausbildung in der Pflegeassistenz bzw. Pflegefac
 - 3a. zu Gruppenpraxen gemäß § 52a ÄrzteG 1998,
 - 4. zu freiberuflich tätigen Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege,
 - 5. zu Einrichtungen oder Gebietskörperschaften, die Hauskrankenpflege anbieten, und
-- 6. im Dienstverhältnis zur Justizbetreuungsagentur gemäß Justizbetreuungsagenturgesetz, BGBl. I Nr. 101/2008
+- 6. zur Justizbetreuungsagentur gemäß Justizbetreuungsagenturgesetz, BGBl. I Nr. 101/2008
 erfolgen.
 (2) Eine Berufsausübung in der Pflegeassistenz bzw. Pflegefachassistenz ist auch im Wege der Arbeitskräfteüberlassung nach den Bestimmungen des AÜG unter der Voraussetzung zulässig, dass Beschäftiger im Sinne des § 3 Abs. 3 AÜG
 - 1. nicht mehr als 15 v.H. des Pflegepersonals durch Arbeitskräfteüberlassung einsetzen sowie
@@ -1663,7 +1656,7 @@ durchzuführen, welche die zur praktischen Unterweisung notwendigen Voraussetzun
 - 1. im Rahmen der theoretischen Ausbildung Prüfungen abzunehmen und
 - 2. im Rahmen der praktischen Ausbildung Überprüfungen durchzuführen.
 (3) Nach Abschluß der Gesamtausbildung ist eine Abschlußprüfung vor einer Prüfungskommission abzulegen. Im Rahmen der Abschlußprüfung ist zu beurteilen, ob sich der Auszubildende die für die Ausübung der Pflegeassistenz bzw. Pflegefachassistenz erforderlichen Kenntnisse und Fertigkeiten angeeignet hat und in der Lage ist, die berufliche Tätigkeit fachgerecht auszuführen.
-(4) Personen, die zwei Ausbildungsjahre in einem gehobenen Dienst für Gesundheits- und Krankenpflege oder ein Ausbildungsjahr in der Pflegefachassistenz erfolgreich absolviert haben, sind ohne Absolvierung einer ergänzenden Ausbildung zur kommissionellen Abschlußprüfung gemäß Abs. 3 zuzulassen.
+(4) Personen, die zwei Ausbildungsjahre in einem gehobenen Dienst für Gesundheits- und Krankenpflege oder ein Ausbildungsjahr in der Pflegefachassistenz erfolgreich absolviert haben, sind ohne Absolvierung einer ergänzenden Ausbildung zur kommissionellen Abschlußprüfung in der Pflegeassistenz gemäß Abs. 3 zuzulassen.
 
 ## § 103
 <!-- {"label":"§ 103","id":"NOR40185056","since":"2016-09-01","amended_by":"BGBl. I Nr. 75/2016"} -->
@@ -1676,7 +1669,7 @@ durchzuführen, welche die zur praktischen Unterweisung notwendigen Voraussetzun
 <!-- {"label":"§ 104","id":"NOR40193110","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 **Ausbildungs- und Prüfungsverordnung**
-§ 104. Der Bundesminister für Gesundheit hat nähere Bestimmungen über die Ausbildung in den Pflegeassistenzberufen, insbesondere über
+§ 104. Der Bundesminister für Gesundheit und Frauen hat nähere Bestimmungen über die Ausbildung in den Pflegeassistenzberufen, insbesondere über
 - 1. die Inhalte und den Mindestumfang der theoretischen und praktischen Ausbildung einschließlich der zu erwerbenden Qualifikationen,
 - 2. die fachlichen Voraussetzungen für die Leitung und Lehr- und Fachkräfte von Schulen für Gesundheits- und Krankenpflege bzw. Lehrgänge für Pflegeassistenz,
 - 3. die Qualitätssicherung von Schulen für Gesundheits- und Krankenpflege bzw. Lehrgängen für Pflegeassistenz,
@@ -1725,11 +1718,11 @@ innerhalb von jeweils fünf Jahren Fortbildungen in der Dauer von mindestens 40 
 
 **4. Hauptstück**
 **Strafbestimmungen**
-§ 105. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 3 600 Euro zu bestrafen, wer
+§ 105. (1) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis zu 3 600 Euro zu bestrafen, wer
 - 1. eine Tätigkeit des gehobenen Dienstes für Gesundheits- und Krankenpflege, der Pflegefachassistenz oder der Pflegeassistenz ausübt, ohne hiezu durch dieses Bundesgesetz oder eine andere gesetzliche Vorschrift berechtigt zu sein, oder
 - 2. jemanden, der hiezu durch dieses Bundesgesetz oder eine andere gesetzliche Vorschrift nicht berechtigt ist, zu einer Tätigkeit des gehobenen Dienstes für Gesundheits- und Krankenpflege, der Pflegefachassistenz oder der Pflegeassistenz heranzieht oder
-- 3. eine Tätigkeit unter einer der in diesem Bundesgesetz festgelegten Berufsbezeichnungen (§§ 12 und 83) ausübt, ohne hiezu berechtigt zu sein, oder
-- 4. einer oder mehreren in § 3b Abs. 3, 4 und 6, § 3c Abs. 2, 3 und 5, § 4 Abs. 3, § 6, § 12 Abs. 6, § 30a Abs. 3, § 35, § 36 Abs. 1 und 4, § 37 Abs. 2 bis 4, § 38, § 39 Abs. 2 und 3, § 50 Abs. 1, § 52 Abs. 3, § 64 Abs. 3, § 65 Abs. 5, § 83 Abs. 3, § 90, § 96 Abs. 1 oder § 104a Abs. 3 enthaltenen Anordnungen oder Verboten zuwiderhandelt oder
+- 3. eine Tätigkeit unter einer der in diesem Bundesgesetz festgelegten Berufsbezeichnungen (§§ 11 und 84) ausübt, ohne hiezu berechtigt zu sein, oder
+- 4. einer oder mehreren in § 3b Abs. 3, 4 und 6, § 3c Abs. 2, 3 und 5, § 4 Abs. 3, § 6, § 11 Abs. 4, § 30a Abs. 3, § 37 Abs. 4, § 38, § 39 Abs. 2 und 3, § 50 Abs. 1, § 52 Abs. 3, § 64 Abs. 3, § 65 Abs. 5, § 84 Abs. 5, § 90, § 95 Abs. 3 oder § 104a Abs. 3 enthaltenen Anordnungen oder Verboten zuwiderhandelt oder
 - 5. Anordnungen oder Verboten zuwiderhandelt, die in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthalten sind.
 (2) Der Versuch ist strafbar.
 
@@ -1769,6 +1762,7 @@ festzulegen.
 - 3. des Präsenzdienstes gemäß dem Wehrgesetz 1990 oder
 - 4. des Zivildienstes gemäß dem Zivildienstgesetz 1986, BGBl. Nr. 679,
 die in die achtjährige beziehungsweise fünfjährige Frist der Abs. 2 und 3 fallen, verlängern diese entsprechend.
+(6) Personen, die gemäß § 17 Abs. 8 in der Fassung vor der Novelle BGBl. I Nr. 75/2016 zur Ausübung der Anästhesiepflege berechtigt waren, sind auch nach dem 1. August 2016 zur Ausübung der Anästhesiepflege berechtigt. Gleiches gilt für Personen, die vor dem 1. März 2017 eine Sonderausbildung in der Intensivpflege begonnen haben, sobald sie diese erfolgreich absolviert haben.
 
 ## § 108a
 <!-- {"label":"§ 108a","id":"NOR40066092","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
@@ -1918,7 +1912,7 @@ in Kraft.
 (20) Mit 1. September 2016 treten
 - 1. die Einträge zu den §§ 15a und 44, zum 3. Hauptstück, zu §§ 83 bis 84, § 92, §§ 95 bis 97 und § 103 im Inhaltsverzeichnis sowie § 1, § 3a Abs. 1 Z 1, §§ 15a und 44 samt Überschriften, die Überschrift des 3. Hauptstücks, §§ 82 bis 84 samt Überschriften, §§ 85 bis 90, § 92 samt Überschrift, § 94, §§ 95 bis 97 samt Überschriften, § 100, § 103 samt Überschrift, §§ 104 bis 105 und 113a in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2016 in Kraft und
 - 2. die Einträge zu §§ 93, 98, 99, 101 und 102 im Inhaltsverzeichnis sowie §§ 93, 98, 99, 101 und 102 samt Überschriften außer Kraft.
-(21) Der Bundesminister für Gesundheit hat bis 31. Dezember 2023 die Umsetzung der Bestimmungen über die Gesundheits- und Krankenpflegeberufe, insbesondere hinsichtlich
+(21) Der Bundesminister für Gesundheit und Frauen hat bis 31. Dezember 2023 die Umsetzung der Bestimmungen über die Gesundheits- und Krankenpflegeberufe, insbesondere hinsichtlich
 - 1. der an den gehobenen Dienst für Gesundheits- und Krankenpflege übertragenen ärztlichen Tätigkeiten,
 - 2. der an die Pflegeassistenzberufe übertragenen pflegerischen und ärztlichen Tätigkeiten,
 - 3. der Sicherstellung der gesamten pflegerischen Versorgung,
@@ -1926,9 +1920,9 @@ in Kraft.
 - 5. der bedarfsdeckenden Ausbildungskapazitäten, insbesondere im gehobenen Dienst für Gesundheits- und Krankenpflege durch Fachhochschul-Bachelorstudiengänge und in der Pflegefachassistenz sowie
 - 6. des Bedarfs des Einsatzes der Pflegeassistenz in Krankenanstalten
 unter Einbeziehung der Länder (Z 1 bis 6) sowie der Träger der Langzeitpflegeinrichtungen und der Berufsvertretungen (Z 1 bis 5) zu evaluieren.
-(22) Der Bundesminister für Gesundheit hat bis 31. Dezember 2017 eine Kommission gemäß § 8 Bundesministeriengesetz 1986, BGBl. Nr. 76, einzurichten, der
+(22) Der Bundesminister für Gesundheit und Frauen hat bis 31. Dezember 2017 eine Kommission gemäß § 8 Bundesministeriengesetz 1986, BGBl. Nr. 76, einzurichten, der
 - 1. vier Experten der Länder,
-- 2. vier Experten des Bundesministeriums für Gesundheit und
+- 2. vier Experten des Bundesministeriums für Gesundheit und Frauen und
 - 3. ein Experte des Bundesministeriums für Finanzen
 angehören. Aufgabe dieser Kommission ist es, die Evaluierung gemäß Abs. 21 aus rechtlicher, fachlicher und finanzieller Sicht, insbesondere auch im Hinblick auf die Umsetzung des Gesundheits- und Krankenpflegegesetzes im Bereich der Krankenanstalten, zu begleiten sowie zum Bedarf des Einsatzes der Pflegeassistenz in Krankenanstalten (Abs. 21 Z 6) ein Gutachten zu erstatten.
 (23) Ab 1. Jänner 2025 ist die Berufsausübung der Pflegeassistenz in Krankenanstalten nur mehr für jene Angehörige der Pflegeassistenz möglich, die ihre Ausbildung bis 31. Dezember 2024 erfolgreich abgeschlossen haben. Der Bundesminister für Gesundheit hat durch Verordnung festzulegen, dass die Berufsausübung der Pflegeassistenz in Krankenanstalten weiterhin möglich ist, sofern
@@ -1947,9 +1941,9 @@ Spezielle Grundausbildungen in der Kinder- und Jugendlichenpflege und in der psy
 - 1. § 31 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2016 in Kraft und
 - 2. die Einträge zu §§ 32 und 33 im Inhaltsverzeichnis sowie §§ 32 und 33 samt Überschriften außer Kraft.
 Die zum Ablauf des 31. Dezember 2019 anhängigen Verfahren gemäß § 32 sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen. Ergänzungsausbildungen, die gemäß § 32 Abs. 8 in der Fassung vor der Novelle BGBl. I Nr. 75/2016 im Rahmen der Nostrifikation vorgeschrieben wurden, dürfen nach der vor diesem Zeitpunkt geltenden Rechtslage absolviert werden und sind bis spätestens 31. Dezember 2023 abzuschließen.
-(27) Mit 1. Jänner 2024 treten die Einträge des 4. Abschnitts des 2. Hauptstücks im Inhaltsverzeichnis sowie der 4. Abschnitt des 2. Hauptstücks außer Kraft. Ausbildungen in der allgemeinen Gesundheits- und Krankenpflege, die vor diesem Zeitpunkt begonnen worden sind, sind nach den bis zu diesem Zeitpunkt geltenden Bestimmungen fortzusetzen und abzuschließen. Der Bundesminister für Gesundheit hat durch Verordnung im Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft einen späteren Zeitpunkt des In- bzw. Außerkrafttretens zu bestimmen, sofern dies auf Grund der Ergebnisse der Evaluierung gemäß Abs. 21 erforderlich ist, insbesondere sofern die Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege durch Fachhochschul-Bachelorstudiengänge noch nicht ausreichend und bedarfsdeckend sichergestellt ist.
-(28) Mit 1. Jänner 2018 treten
-- 1. der Eintrag zu 116b im Inhaltsverzeichnis sowie § 27 Abs. 1, § 28a Abs. 5 und 8, § 28b Abs. 2, § 33 Abs. 3, § 39 Abs. 9, § 39a Abs. 2, § 40 Abs. 2 und 3, § 85 Abs. 1, § 87 Abs. 7, § 89 Abs. 5, § 91 Abs. 2 und 3 sowie § 116b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2016 in Kraft sowie
+(27) Mit 1. Jänner 2024 treten die Einträge des 4. Abschnitts des 2. Hauptstücks im Inhaltsverzeichnis sowie der 4. Abschnitt des 2. Hauptstücks außer Kraft. Ausbildungen in der allgemeinen Gesundheits- und Krankenpflege, die vor diesem Zeitpunkt begonnen worden sind, sind nach den bis zu diesem Zeitpunkt geltenden Bestimmungen fortzusetzen und abzuschließen. Der Bundesminister für Gesundheit und Frauen hat durch Verordnung im Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft einen späteren Zeitpunkt des In- bzw. Außerkrafttretens zu bestimmen, sofern dies auf Grund der Ergebnisse der Evaluierung gemäß Abs. 21 erforderlich ist, insbesondere sofern die Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege durch Fachhochschul-Bachelorstudiengänge noch nicht ausreichend und bedarfsdeckend sichergestellt ist.
+(28) Mit 1. Juli 2018 treten
+- 1. der Eintrag zu § 116b im Inhaltsverzeichnis sowie § 27 Abs. 1, § 28a Abs. 5 und 8, § 28b Abs. 2, § 33 Abs. 3, § 39 Abs. 9, § 39a Abs. 2, § 40 Abs. 2 und 3, § 85 Abs. 1, § 87 Abs. 7, § 89 Abs. 5, § 91 Abs. 2 und 3 sowie die Überschrift zu § 116b in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2016 in Kraft sowie § 116b in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2017 und
 - 2. der Eintrag zu § 10 im Inhaltsverzeichnis, § 10 samt Überschrift, § 36 Abs. 1 bis 3a, § 37 Abs. 3, § 40 Abs. 4 und § 91 Abs. 4 außer Kraft.
 
 ## § 118
