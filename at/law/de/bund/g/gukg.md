@@ -183,7 +183,7 @@ Einsicht in die Pflegedokumentation zu gewähren und gegen Kostenersatz die Hers
 - 2. ein Minderjähriger oder eine sonstige Person, die ihre Interessen nicht selbst wahrzunehmen vermag, mißhandelt, gequält, vernachlässigt oder sexuell mißbraucht wurde,
 sofern das Interesse an der Mitteilung das Geheimhaltungsinteresse überwiegt.
 (2) Im Falle des Abs. 1 Z 2 sind Angehörige der Gesundheits- und Krankenpflegeberufe verpflichtet,
-- 1. an den zuständigen Jugendwohlfahrtsträger bei Minderjährigen oder
+- 1. an den zuständigen Kinder- und Jugendhilfeträger bei Minderjährigen oder
 - 2. an das Pflegschaftsgericht bei sonstigen Personen, die ihre Interessen nicht selbst wahrzunehmen vermögen,
 Meldung zu erstatten, sofern dies zur Verhinderung einer weiteren erheblichen Gefährdung des Wohls der betroffenen Person erforderlich ist.
 
@@ -884,10 +884,7 @@ ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gem
 - 2. Einrichtungen, die der stationären Betreuung pflegebedürftiger Menschen dienen, und
 - 3. Einrichtungen, die Hauskrankenpflege, andere Gesundheitsdienste oder soziale Dienste anbieten,
 durchzuführen, welche die zur praktischen Unterweisung notwendigen Voraussetzungen erfüllen, mit den für die Erreichung des Ausbildungszieles erforderlichen Lehr- und Fachkräften sowie Lehrmitteln ausgestattet sind und entsprechende Räumlichkeiten für die auszubildenden Personen aufweisen.
-(2) Im Rahmen der praktischen Ausbildung sind Schüler berechtigt,
-- 1. Tätigkeiten des eigenverantwortlichen und interdisziplinären Tätigkeitsbereiches unter Anleitung und Aufsicht der Lehr- und Fachkräfte sowie
-- 2. Tätigkeiten des mitverantwortlichen Tätigkeitsbereiches nach Anordnung und unter Anleitung und Aufsicht eines Arztes oder nach Maßgabe des § 15 Abs. 6 Z 2 eines Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege
-durchzuführen.
+(2) Im Rahmen der praktischen Ausbildung sind Schüler berechtigt, Tätigkeiten des gehobenen Dienstes für Gesundheits- und Krankenpflege unter Anleitung und Aufsicht durchzuführen.
 (3) Die praktische Unterweisung der Schüler am Krankenbett und im Operationssaal darf erst nach Vollendung des 17. Lebensjahres erfolgen.
 (4) Schüler dürfen zu Tätigkeiten in Strahlenbereichen erst nach Vollendung des 18. Lebensjahres herangezogen werden.
 (5) Die Ausbildungszeit darf die jeweils gültige gesetzliche Arbeitszeit (Tages- und Wochenarbeitszeit) nicht überschreiten.
@@ -1120,7 +1117,7 @@ festzulegen.
 <!-- {"label":"§ 61","id":"NOR40193107","since":"2017-04-25"} -->
 
 **Diplom**
-§ 61. Personen, die die Diplomprüfung gemäß § 58 Abs. 5 mit Erfolg abgelegt haben, ist ein Diplom, in dem der Prüfungserfolg sowie die Berufsbezeichnung „Diplomierte Gesundheits- und Krankenschwester“/“Diplomierter Gesundheits- und Krankenpfleger“ anzuführen sind, auszustellen.
+§ 61. Personen, die die Diplomprüfung gemäß § 58 Abs. 5 mit Erfolg abgelegt haben, ist ein Diplom, in dem der Prüfungserfolg sowie die Berufsbezeichnung „Diplomierte Gesundheits- und Krankenpflegerin“/“Diplomierter Gesundheits- und Krankenpfleger“ anzuführen sind, auszustellen.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12140633","since":"1997-09-01"} -->
@@ -1363,7 +1360,7 @@ zu erlassen.
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40193112","since":"2017-04-25"} -->
 
-§ 77. Personen, die die Diplomprüfung mit Erfolg abgelegt haben, ist ein Diplom, in dem die Berufsbezeichnung „Diplomierte Kinderkrankenschwester“/“Diplomierter Kinderkrankenpfleger“ anzuführen ist, auszustellen.
+§ 77. Personen, die die Diplomprüfung mit Erfolg abgelegt haben, ist ein Diplom, in dem die Berufsbezeichnung „Diplomierte Gesundheits- und Krankenpflegerin (Kinder- und Jugendlichenpflege)“/„Diplomierter Gesundheits- und Krankenpfleger (Kinder- und Jugendlichenpflege)“ anzuführen ist, auszustellen.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12140649","since":"1997-09-01"} -->
@@ -1382,7 +1379,7 @@ zu erlassen.
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40193113","since":"2017-04-25"} -->
 
-§ 80. Personen, die die Diplomprüfung mit Erfolg abgelegt haben, ist ein Diplom, in dem die Berufsbezeichnung „Diplomierte psychiatrische Gesundheits- und Krankenschwester“/“Diplomierter psychiatrischer Gesundheits- und Krankenpfleger“ anzuführen ist, auszustellen.
+§ 80. Personen, die die Diplomprüfung mit Erfolg abgelegt haben, ist ein Diplom, in dem die Berufsbezeichnung „Diplomierte Gesundheits- und Krankenpflegerin (Psychiatrische Gesundheits- und Krankenpflege)“/„Diplomierter Gesundheits- und Krankenpfleger (Psychiatrische Gesundheits- und Krankenpflege)“ anzuführen ist, auszustellen.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12140652","since":"1997-09-01"} -->
