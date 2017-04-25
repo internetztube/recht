@@ -999,7 +999,7 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 (3) Maßnahmen nach Abs. 1 und 2 sind innerhalb von sechs Monaten ab dem Inkrafttreten dieser Bestimmung zulässig.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40182033","since":"2016-07-09","amended_by":"BGBl. I Nr. 50/2016"} -->
+<!-- {"label":"§ 98","id":"NOR40192193","since":"2017-04-25","amended_by":"BGBl. I Nr. 52/2017"} -->
 
 **§. 98.**
 (1) Die Bestimmungen des gegenwärtigen Gesetzes treten, soweit in demselben nichts anderes angeordnet ist, mit dem Beginne der Wirksamkeit der Civilprocessordnung in Kraft.
@@ -1036,6 +1036,7 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 (21) § 43 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2015 tritt mit 1. Jänner 2016 in Kraft.
 (22) § 89c Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2016 tritt mit 1. Juni 2016 in Kraft.
 (23) § 89c Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 treten mit 1. Juli 2016 in Kraft.
+(24) Die §§ 16 Abs. 1 und 3, 25 Abs. 1, 1a und 2, 26 Abs. 2, 28 Abs. 2, 32 Abs. 2, 35, 46a, 73a Abs. 1, 78c Abs. 3 und 89 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2017 treten mit 1. Mai 2017 in Kraft. Gleichzeitig tritt § 25 Abs. 3 außer Kraft.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12016083","since":"1997-05-01","amended_by":"BGBl. Nr. 760/1996"} -->
