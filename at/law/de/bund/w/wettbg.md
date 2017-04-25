@@ -13,17 +13,17 @@ language_status: "official"
 # Wettbewerbsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40146383","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40192531","since":"2017-04-25","amended_by":"BGBl. I Nr. 56/2017"} -->
 
 **Einrichtung der Bundeswettbewerbsbehörde**
 § 1. (1) Beim Bundesministerium für Wirtschaft, Familie und Jugend wird eine Bundeswettbewerbsbehörde mit dem Ziel eingerichtet,
 - a) funktionierenden Wettbewerb sicherzustellen und Wettbewerbsverzerrungen oder -beschränkungen im Sinne des KartG 2005, BGBl. I Nr. 62/2005, oder der Europäischen Wettbewerbsregeln (§ 4 Abs. 1) in Einzelfällen entgegenzutreten sowie
 - b) eine die Vereinbarkeit mit dem Unionsrecht und den Zusammenhang mit Entscheidungen der Regulatoren (§ 4 Abs. 2) wahrende Anwendung des KartG 2005, BGBl. I Nr. 62/2005, zu gewährleisten.
-(2) Die Bundeswettbewerbsbehörde wird vom Generaldirektor für Wettbewerb geleitet. Dieser wird im Verhinderungsfall vom Leiter der Geschäftsstelle vertreten. Der Generaldirektor für Wettbewerb hat eine Geschäftsordnung zu erlassen, in der insbesondere nähere Bestimmungen über die Aufgaben des Leiters der Geschäftsstelle zu treffen sind.
+(2) Die Bundeswettbewerbsbehörde wird vom Generaldirektor für Wettbewerb geleitet. Dieser wird im Verhinderungsfall vom Leiter der Geschäftsstelle oder bei dessen Verhinderung durch dessen Stellvertreter vertreten. Der Generaldirektor für Wettbewerb hat eine Geschäftsordnung zu erlassen, in der insbesondere nähere Bestimmungen über die Aufgaben des Leiters der Geschäftsstelle zu treffen sind.
 (3) Der Generaldirektor für Wettbewerb und im Verhinderungsfall der Stellvertreter sind bei der Besorgung der in § 2 genannten Aufgaben weisungsfrei und unabhängig.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40146384","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40192532","since":"2017-04-25","amended_by":"BGBl. I Nr. 56/2017"} -->
 
 **Aufgaben der Bundeswettbewerbsbehörde**
 § 2. (1) Zur Erreichung ihrer Ziele gemäß § 1 ist die Bundeswettbewerbsbehörde befugt zur Untersuchung und Bekämpfung vermuteter oder drohender Wettbewerbsverzerrungen oder -beschränkungen (§ 1), insbesondere durch Ausübung der in den folgenden Ziffern genannten Befugnisse:
@@ -33,11 +33,13 @@ language_status: "official"
 - 4. Leistung von Amtshilfe in Wettbewerbsangelegenheiten gegenüber Kartellgericht, Kartellobergericht, Gerichten und Verwaltungsbehörden einschließlich der Regulatoren sowie des Bundeskartellanwaltes,
 - 5. Abgabe von Stellungnahmen zu allgemeinen Fragen der Wirtschaftspolitik,
 - 6. Antragstellung nach § 7 Abs. 2 Bundesgesetz zur Verbesserung der Nahversorgung und der Wettbewerbsbedingungen,
-- 7. Geltendmachung von Unterlassungsansprüchen nach § 14 Abs. 1 des Bundesgesetzes gegen den unlauteren Wettbewerb 1984 – UWG, wobei die §§ 11 bis 14 WettbG keine Anwendung finden sowie
-- 8. Durchführung eines Wettbewerbsmonitorings, insbesondere über die Entwicklung der Wettbewerbsintensität in einzelnen Wirtschaftszweigen oder wettbewerbsrechtlich relevanten Märkten.
+- 7. Geltendmachung von Unterlassungsansprüchen nach § 14 Abs. 1 des Bundesgesetzes gegen den unlauteren Wettbewerb 1984 – UWG, wobei die §§ 11 bis 14 WettbG keine Anwendung finden,
+- 8. Durchführung eines Wettbewerbsmonitorings, insbesondere über die Entwicklung der Wettbewerbsintensität in einzelnen Wirtschaftszweigen oder wettbewerbsrechtlich relevanten Märkten,
+- 9. Wahrnehmung der Aufgaben nach § 6a des Bundesgesetzes über den Österreichischen Rundfunk (ORF-Gesetz), BGBl. Nr. 379/1984 sowie
+- 10. Wahrnehmung der Aufgaben nach § 3 Abs. 1 Z 3 Bundesgesetz über die Zusammenarbeit von Behörden im Verbraucherschutz (Verbraucherbehörden-Kooperationsgesetz – VBKG), BGBl. I Nr. 148/2006.
 (2) Der Bundeswettbewerbsbehörde obliegt die Geschäftsführung für die Wettbewerbskommission (§ 16).
 (3) Die Bundeswettbewerbsbehörde nimmt ihre Befugnisse von Amts wegen wahr.
-(4) Die Bundeswettbewerbsbehörde veröffentlicht in regelmäßigen Zeitabständen, zumindest aber jedes Jahr, einen Bericht über ihre Tätigkeit. Dieser Bericht ist nach Anhörung der Wettbewerbskommission vom Bundesminister für Wirtschaft, Familie und Jugend unverzüglich dem Nationalrat vorzulegen.
+(4) Die Bundeswettbewerbsbehörde veröffentlicht in regelmäßigen Zeitabständen, zumindest aber jedes Jahr, einen Bericht über ihre Tätigkeit. Dieser Bericht ist nach Anhörung der Wettbewerbskommission vom Bundesminister für Wirtschaft, Familie und Jugend unverzüglich dem Nationalrat vorzulegen. Im Übrigen kann die Bundeswettbewerbsbehörde über von ihr geführte Verfahren von öffentlicher Bedeutung, über Untersuchungen von Wirtschaftszweigen sowie über die Durchführung eines Wettbewerbsmonitorings unter Wahrung von Geschäfts- und Betriebsgeheimnissen informieren. § 35b Staatsanwaltschaftsgesetz über die Information der Medien ist sinngemäß anzuwenden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40146385","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
@@ -70,7 +72,7 @@ language_status: "official"
 § 6. Der Generaldirektor für Wettbewerb wird auf Vorschlag der Bundesregierung vom Bundespräsidenten für eine Funktionsperiode von fünf Jahren gemäß § 141 BDG 1979, BGBl. Nr. 333/1979, ernannt. Neuerliche Ernennungen sind zulässig. Dem Vorschlag der Bundesregierung hat eine Ausschreibung zur allgemeinen Bewerbung durch den Bundesminister für Wirtschaft und Arbeit voranzugehen, auf die das Ausschreibungsgesetz 1989, BGBl. Nr. 85/1989, anzuwenden ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40029442","since":"2002-04-17"} -->
+<!-- {"label":"§ 7","id":"NOR40192533","since":"2017-04-25","amended_by":"BGBl. I Nr. 56/2017"} -->
 
 **Ernennungsvoraussetzungen**
 § 7. (1) Zum Generaldirektor kann ernannt werden, wer
@@ -78,7 +80,7 @@ language_status: "official"
 - 2. das rechtswissenschaftliche oder wirtschaftswissenschaftliche Studium abgeschlossen hat und
 - 3. eine mindestens fünfjährige Berufserfahrung auf dem Gebiet des Wettbewerbsrechts hat.
 (2) Personen mit Anspruch auf Aktivbezüge nach den bezügerechtlichen Regelungen des Bundes und der Länder dürfen nicht zum Generaldirektor ernannt werden. Überdies darf nicht ernannt werden, wer in den letzten vier Jahren Mitglied der Bundesregierung oder einer Landesregierung oder Staatssekretär gewesen ist.
-(3) Der Generaldirektor der Bundeswettbewerbsbehörde darf für die Dauer seiner Funktion keine weitere Tätigkeit ausüben, die ihn an der Erfüllung seiner Aufgaben behindert oder geeignet ist, seine volle Unbefangenheit in Zweifel zu ziehen, oder sonstige wesentliche Interessen seiner Funktion gefährdet; dies gilt insbesondere für die in § 4 Unvereinbarkeitsgesetz 1983 umschriebenen Tätigkeiten.
+(3) Der Generaldirektor der Bundeswettbewerbsbehörde darf für die Dauer seiner Funktion keine weitere Tätigkeit ausüben, die ihn an der Erfüllung seiner Aufgaben behindert oder geeignet ist, seine volle Unbefangenheit in Zweifel zu ziehen, oder sonstige wesentliche Interessen seiner Funktion gefährdet; dies gilt insbesondere für die in § 4 Bundesgesetz über die Transparenz und Unvereinbarkeiten für oberste Organe und sonstige öffentliche Funktionäre (Unvereinbarkeits- und Transparenz-Gesetz), BGBl. Nr. 330/1983, umschriebenen Tätigkeiten.
 (4) Der Generaldirektor scheidet aus dem Amt aus
 - 1. mit Ablauf der Funktionsperiode, wenn keine neuerliche Ernennung erfolgt,
 - 2. durch Auflösung des Dienstverhältnisses,
@@ -101,13 +103,14 @@ language_status: "official"
 (5) Soweit das BDG 1979 dem Vorgesetzten oder Dienststellenleiter Aufgaben zuweist, sind diese vom Generaldirektor wahrzunehmen. Im Übrigen ist der Bundesminister für Wirtschaft und Arbeit Dienstbehörde.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40176571","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 9","id":"NOR40192534","since":"2017-04-25","amended_by":"BGBl. I Nr. 56/2017"} -->
 
 **Geschäftsstelle**
 § 9. (1) Die Unterstützung des Generaldirektors und seines Stellvertreters obliegt der Geschäftsstelle, für die der Generaldirektor eine Geschäfts- und Personaleinteilung zu erlassen hat.
-(2) Die Geschäftsstelle besteht aus einem Leiter der Geschäftsstelle und der erforderlichen Anzahl von sonstigen Bediensteten. In der Geschäftsstelle können Abteilungen eingerichtet werden. Dem Leiter der Geschäftsstelle obliegt die Leitung des inneren Dienstes. Die der Wettbewerbsabteilung des Bundesministeriums für Wirtschaft und Arbeit zugewiesenen Bediensteten gehören mit In-Kraft-Treten dieses Bundesgesetzes der Geschäftsstelle der Bundeswettbewerbsbehörde an.
+(2) Die Geschäftsstelle besteht aus einem Leiter der Geschäftsstelle, seinem Stellvertreter und der erforderlichen Anzahl von sonstigen Bediensteten. In der Geschäftsstelle können Abteilungen eingerichtet werden. Dem Leiter der Geschäftsstelle und in dessen Verhinderungsfall seinem Stellvertreter obliegt die Leitung des inneren Dienstes. Die der Wettbewerbsabteilung des Bundesministeriums für Wirtschaft und Arbeit zugewiesenen Bediensteten gehören mit In-Kraft-Treten dieses Bundesgesetzes der Geschäftsstelle der Bundeswettbewerbsbehörde an.
 (3) Die Bediensteten sind bei der Besorgung ihrer Aufgaben nur an die Anordnungen des Generaldirektors und im Verhinderungsfall des Stellvertreters gebunden. Sind Abteilungen eingerichtet (Abs. 2), sind die Bediensteten auch an die Anordnungen des Leiters und im Verhinderungsfall des Stellvertreters der Abteilung, der sie zugewiesen sind, gebunden.
 (4) Der Leiter der Wettbewerbsabteilung im Bundesministerium für Wirtschaft und Arbeit ist mit In-Kraft-Treten dieses Bundesgesetzes Leiter der Geschäftsstelle. Dem Leiter der Geschäftsstelle gebührt das Gehalt der Verwendungsgruppe A 1. Hinzu tritt die jeweilige Zulage der Funktionsgruppe 6.
+(5) Der Generaldirektor kann im Interesse einer raschen und zweckmäßigen Geschäftsbehandlung unbeschadet seiner Verantwortlichkeit einzelnen Bediensteten Angelegenheiten zur selbständigen Behandlung übertragen. Dabei ist auf die Bedeutung der einzelnen Angelegenheiten gebührend Bedacht zu nehmen. Angelegenheiten, zu deren selbständiger Behandlung ein Bediensteter ermächtigt wurde, sind im Namen des Generaldirektors zu erledigen und zu unterfertigen. § 10 Abs. 3 des Bundesgesetzes über die Zahl, den Wirkungsbereich und die Einrichtung der Bundesministerien (Bundesministeriengesetz 1986 – BMG), BGBl. Nr. 76/1986, gilt sinngemäß.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40146388","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
@@ -124,47 +127,37 @@ so hat die Bundeswettbewerbsbehörde dem Bundeskartellanwalt – und, hat sie ei
 (6) Die Bundeswettbewerbsbehörde trägt dafür Sorge, dass dem Bundeskartellanwalt eine Zusammenschlussanmeldung (§ 9 KartG 2005) unverzüglich nach dem Einlagen mit ihren Beilagen in zwei Gleichschriften weitergeleitet wird.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40065991","since":"2006-01-01","amended_by":"BGBl. I Nr. 62/2005"} -->
+<!-- {"label":"§ 10a","id":"NOR40192535","since":"2017-04-25","amended_by":"BGBl. I Nr. 56/2017"} -->
 
 **Anmeldegebühren**
-§ 10a. (1) Für Zusammenschlussanmeldungen (§ 9 KartG 2005) ist eine Pauschalgebühr von 1 500 Euro zu entrichten. Die Bundeswettbewerbsbehörde hat die zulässigen Entrichtungsarten nach Maßgabe der vorhandenen technisch-organisatorischen Voraussetzungen festzulegen und auf ihrer Website bekannt zu machen. Die Bundeswettbewerbsbehörde hat halbjährlich ein Neuntel der eingenommenen Anmeldegebühren an den Bundesminister für Justiz zu überweisen und dieser hat die überwiesenen Beträge als Justizverwaltungsgebühren zu vereinnahmen.
+§ 10a. (1) Für Zusammenschlussanmeldungen (§ 9 KartG 2005) ist eine Pauschalgebühr von 3 500 Euro zu entrichten. Die Bundeswettbewerbsbehörde hat die zulässigen Entrichtungsarten nach Maßgabe der vorhandenen technisch-organisatorischen Voraussetzungen festzulegen und auf ihrer Website bekannt zu machen. Die Bundeswettbewerbsbehörde hat halbjährlich ein Neuntel der eingenommenen Anmeldegebühren an den Bundesminister für Justiz zu überweisen und dieser hat die überwiesenen Beträge als Justizverwaltungsgebühren zu vereinnahmen.
 (2) Die Frist zur Stellung eines Prüfungsantrags (§ 11 Abs. 1 KartG 2005) beginnt erst mit ordnungsgemäßer Vergebührung zu laufen, frühestens aber mit Einlangen der Anmeldung. Die ordnungsgemäße Vergebührung ist in der Anmeldung nachzuweisen.
 
 ## § 10b
-<!-- {"label":"§ 10b","id":"NOR40146389","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
+<!-- {"label":"§ 10b","id":"NOR40192536","since":"2017-04-25","amended_by":"BGBl. I Nr. 56/2017"} -->
 
 **Bekanntmachungen**
 § 10b. (1) Die Bundeswettbewerbsbehörde kommt ihren in den §§ 10 Abs. 3, 11 Abs. 2 und 15 KartG 2005 festgelegten Bekanntmachungspflichten im Zusammenschlussverfahren durch Bekanntmachung auf ihrer Website nach.
 (2) Die Bundeswettbewerbsbehörde hat unter Wahrung von Geschäfts- und Betriebsgeheimnissen auf ihrer Website bekannt zu machen, dass sie oder der Bundeskartellanwalt einen Antrag gemäß §§ 26, 27 und 28 KartG 2005 an das Kartellgericht gestellt hat. Die Bekanntmachung kann die Namen des oder der betroffenen Unternehmen und in kurzer Form die Art der vermuteten Zuwiderhandlung und den betroffenen Geschäftszweig enthalten.
-(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 13/2013)
+(3) Die Bundeswettbewerbsbehörde hat auf ihrer Website unter Angabe der Geschäftszahl den Spruch rechtskräftiger Entscheidungen gemäß den §§ 26 bis 29 KartG 2005 unverzüglich zu veröffentlichen. Die Veröffentlichung kann die Namen des oder der betroffenen Unternehmen und den betroffenen Geschäftszweig enthalten. Wird in einer Entscheidung ein Verstoß gegen Art. 101 AEUV oder § 1 KartG 2005 zwar festgestellt, aber wegen des Vorgehens der Bundeswettbewerbsbehörde nach § 11b Abs. 1 Z 1 lit. a keine Geldbuße verhängt, hat die Veröffentlichung im Fall eines Kronzeugen iSd § 37e Abs. 3 KartG 2005 jedenfalls den Namen des Unternehmens sowie den Hinweis auf seinen Status zu enthalten. Mit dieser Veröffentlichung sieht die Bundeswettbewerbsbehörde in dieser Sache endgültig von einem Antrag auf Geldbuße ab.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40146390","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
+<!-- {"label":"§ 11","id":"NOR40192537","since":"2017-04-25","amended_by":"BGBl. I Nr. 56/2017"} -->
 
 **Ermittlungen**
 § 11. (1) Die Bundeswettbewerbsbehörde kann nach Maßgabe dieses Bundesgesetzes alle Ermittlungen führen, die ihr zur Wahrnehmung ihrer Aufgaben gemäß diesem Bundesgesetz zukommen. Die im Rahmen von Ermittlungen erlangten Kenntnisse dürfen – sofern nicht eine Berechtigung zur Zusammenarbeit nach § 10 Abs. 1 besteht – nur zu dem mit der Ermittlungshandlung verfolgten Zweck verwertet werden.
 (2) Die Bundeswettbewerbsbehörde ist befugt, sich unter sinngemäßer Anwendung des AVG, BGBl. Nr. 51/1991, Sachverständiger zu bedienen sowie Zeugen und Beteiligte heranzuziehen. Die §§ 7, 9 bis 16, 18 bis 20, 45 Abs. 1 und 2, 46 bis 51, 54, 55, 74 Abs. 1, 75 Abs. 1 und 2 sowie die Abschnitte 4, 5 und 6 des I. Teiles des AVG sind anzuwenden.
-(3) Die Bundeswettbewerbsbehörde kann davon Abstand nehmen, die Verhängung einer Geldbuße gegen Unternehmer oder Unternehmervereinigungen zu beantragen, die
-- 1.
-  - a) der Bundeswettbewerbsbehörde als Erste Informationen und Beweismittel vorlegen, die es ihr ermöglichen, unmittelbar wegen des Verdachts einer Zuwiderhandlung gegen § 1 KartG 2005 oder Art. 101 Abs. 1 AEUV einen begründeten Antrag nach § 12 Abs. 1 zu stellen, oder
-  - b) der Bundeswettbewerbsbehörde, sofern sie bereits über ausreichende Informationen und Beweismittel aus anderer Quelle verfügt, um eine Hausdurchsuchung zu beantragen, als Erste zusätzliche Informationen und Beweismittel vorlegen, die es ihr ermöglichen, unmittelbar einen begründeten Antrag nach § 36 Abs. 1a KartG 2005 vor dem Kartellgericht einzubringen,
-- 2. ihre Mitwirkung an der Zuwiderhandlung eingestellt haben,
-- 3. in der Folge wahrheitsgemäß, uneingeschränkt und zügig mit der Bundeswettbewerbsbehörde zwecks vollständiger Aufklärung des Sachverhaltes zusammenarbeiten sowie sämtliche Beweismittel für die vermutete Zuwiderhandlung, die sich in ihrem Besitz befinden oder auf die sie Zugriff haben, vorlegen und
-- 4. andere Unternehmer oder Unternehmervereinigungen nicht zur Teilnahme an der Zuwiderhandlung gezwungen haben.
-(4) Gegen Unternehmer oder Unternehmervereinigungen, die die Voraussetzungen von Abs. 3 Z 1 lit. a oder b nicht erfüllen, kann die Bundeswettbewerbsbehörde bei Vorliegen der übrigen Voraussetzungen (Z 2 bis 4) eine geminderte Geldbuße beantragen. Um für eine Ermäßigung der Geldbuße in Betracht zu kommen, müssen der Bundeswettbewerbsbehörde Informationen und Beweismittel für die vermutete Zuwiderhandlung vorgelegt werden, die gegenüber den bereits in ihrem Besitz befindlichen Informationen und Beweismitteln einen erheblichen Mehrwert darstellen. Bei der Bestimmung des Umfangs der jeweiligen Reduktion ist auf den Zeitpunkt der Abgabe der zusätzlichen Informationen und Beweismittel sowie das Ausmaß des Mehrwerts gegenüber der bereits bekannten Information abzustellen.
-(5) Die Bundeswettbewerbsbehörde hat ihre Praxis bei der Durchführung der Abs. 3 und 4 in einem Handbuch darzulegen. Darin ist jedenfalls zu erläutern, in welchen Fällen des § 1 KartG 2005 und Art. 101 Abs. 1 AEUV eine Aufdeckung durch ein Kronzeugenprogramm besonders förderlich ist, welche Informationen mindestens beizubringen sind, um eine Hausdurchsuchung durchführen zu können, welche Pflichten die Zusammenarbeit mit der Bundeswettbewerbsbehörde umfasst, unter welchen Voraussetzungen sie eine geminderte Geldbuße beantragt und in welchem Ausmaß diese Reduktion erfolgt. Das Handbuch ist auf der Website der Bundeswettbewerbsbehörde zu veröffentlichen.
-(6) Möchte ein Unternehmer oder eine Unternehmervereinigung Abs. 3 oder 4 in Anspruch nehmen, hat die Bundeswettbewerbsbehörde auf Verlangen in einer rechtsunverbindlichen Mitteilung bekannt zu geben, ob sie von diesen Absätzen Gebrauch machen wird. Die Bundeswettbewerbsbehörde hat den Bundeskartellanwalt zu benachrichtigen, wenn sie beabsichtigt, keine oder eine geminderte Geldbuße zu beantragen.
-(7) Informationen aus dem Netzwerk der Wettbewerbsbehörden infolge eines Ersuchens um Kronzeugenbehandlung dürfen nicht als Grundlage für einen Antrag auf Verhängung einer Geldbuße herangezogen werden. Die Befugnis der Bundeswettbewerbsbehörde, Ermittlungen aufgrund von Informationen aus anderen Quellen als dem Netzwerk der Wettbewerbsbehörden einzuleiten und auf Grundlage der Ermittlungsergebnisse insbesondere Anträge auf Verhängung einer Geldbuße zu stellen, bleibt unberührt.
+(Anm.: Abs. 3 bis Abs. 7 aufgehoben durch Art. 2 Z 12, BGBl. I Nr. 56/2017)
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR40150011","since":"2014-01-01","amended_by":"BGBl. I Nr. 129/2013"} -->
+<!-- {"label":"§ 11a","id":"NOR40192538","since":"2017-04-25","amended_by":"BGBl. I Nr. 56/2017"} -->
 
 **Auskunftsverlangen und Unterlagenvorlage**
 § 11a. (1) Die Bundeswettbewerbsbehörde ist, soweit dies zur Wahrnehmung ihrer Aufgaben gemäß diesem Bundesgesetz erforderlich ist, auch befugt:
 - 1. von Unternehmern und Unternehmervereinigungen die Erteilung von Auskünften innerhalb einer jeweils zu setzenden, angemessenen Frist anzufordern,
-- 2. geschäftliche Unterlagen, unabhängig davon, in welcher Form diese vorliegen, einzusehen und zu prüfen oder durch geeignete Sachverständige einsehen und prüfen zu lassen, Abschriften und Auszüge der Unterlagen anzufertigen sowie
+- 2. geschäftliche Unterlagen, auf die im oder vom Unternehmen aus zugegriffen werden kann, unabhängig davon, in welcher Form diese vorliegen, einzusehen und zu prüfen oder durch geeignete Sachverständige einsehen und prüfen zu lassen, Abschriften und Auszüge der Unterlagen anzufertigen sowie
 - 3. vor Ort alle für die Durchführung von Ermittlungshandlungen erforderlichen Auskünfte zu verlangen sowie von allen Vertretern oder Beschäftigten des Unternehmens oder der Unternehmensvereinigung Erläuterungen zu Sachverhalten oder Unterlagen zu verlangen, die mit Gegenstand und Zweck der Ermittlungen in Zusammenhang stehen.
-(2) Die Inhaber der Unternehmen und deren Vertreter, bei juristischen Personen und teilrechtsfähigen Personengesellschaften die nach Gesetz oder Satzung zur Vertretung berufenen Personen, sind – es sei denn, sie setzen sich dadurch der Gefahr strafgerichtlicher Verfolgung aus – verpflichtet, die verlangten Auskünfte (Abs. 1 Z 1 und 3) zu erteilen. Dies gilt auch für die Vorlage der geschäftlichen Unterlagen und die Erlaubnis zu ihrer Prüfung sowie das Anfertigen von Abschriften und Auszügen aus diesen Unterlagen.
+(2) Die Inhaber der Unternehmen und deren Vertreter, bei juristischen Personen und teilrechtsfähigen Personengesellschaften die nach Gesetz oder Satzung zur Vertretung berufenen Personen, sind – es sei denn, sie setzen sich dadurch der Gefahr strafgerichtlicher Verfolgung aus – verpflichtet, die verlangten Auskünfte (Abs. 1 Z 1 und 3) zu erteilen. Dies gilt auch für die Vorlage der geschäftlichen Unterlagen, hinsichtlich solcher in elektronischer Form die Ermöglichung des Zugriffs auf diese und auf Verlangen die Vorlage derselben auf einem elektronischen Datenträger in einem allgemein gebräuchlichen Dateiformat, und die Erlaubnis zur Prüfung der geschäftlichen Unterlagen sowie das Anfertigen von Abschriften und Auszügen aus diesen Unterlagen (Abs. 1 Z 2).
 (3) Die Erteilung der Auskünfte und die Vorlage von Unterlagen nach Abs. 1 kann unter Anwendung des AVG auch mit Bescheid angeordnet werden. Einer Beschwerde gegen diesen Bescheid kommt keine aufschiebende Wirkung zu. Auf Antrag ist die aufschiebende Wirkung von der Rechtsmittelbehörde binnen zwei Wochen nach Vorlage des Rechtsmittels zuzuerkennen, wenn diese unter Abwägung aller beteiligten Interessen gerechtfertigt ist.
 (4) Die Bundeswettbewerbsbehörde ist zur Vollstreckung der von ihr erlassenen Bescheide, mit Ausnahme der Verwaltungsstrafbescheide, zuständig. Es gilt das Verwaltungsvollstreckungsgesetz 1991 VVG, BGBl. Nr. 53/1991, mit der Maßgabe, dass die Zwangsmittel nach § 5 Abs. 3 VVG den Höchstbetrag von 5% des im vorausgegangenen Geschäftsjahr erzielten durchschnittlichen Tagesumsatzes für jeden Tag des Verzugs von dem im Bescheid bestimmten Zeitpunkt an nicht übersteigen dürfen.
 (5) Wer entgegen einem Bescheid nach Abs. 3 keine, unrichtige, irreführende oder unvollständige Auskünfte erteilt, begeht eine Verwaltungsübertretung und ist von der Bundeswettbewerbsbehörde mit einer Geldstrafe bis zu 75 000 Euro zu bestrafen. Eine mit bis zu 25 000 Euro zu bestrafende Verwaltungsübertretung begeht, wer in einer Auskunft nach Abs. 2 unrichtige oder irreführende Angaben macht. Es gilt das Verwaltungsstrafgesetz 1991 VStG, BGBl. Nr. 52/1991.
@@ -172,6 +165,24 @@ so hat die Bundeswettbewerbsbehörde dem Bundeskartellanwalt – und, hat sie ei
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 129/2013)
 (8) Hat die Erteilung von Auskünften oder die Vorlage von Unterlagen zum Zwecke einer Untersuchung gemäß § 2 Abs. 1 Z 3 zu erfolgen, so hat der Anwendung des Abs. 3 jedenfalls ein Verlangen gemäß Abs. 2 voranzugehen.
 (9) Das Wettbewerbsmonitoring gemäß § 2 Abs. 1 Z 8 wird ausschließlich aufgrund öffentlich verfügbarer Daten durchgeführt.
+
+## § 11b
+<!-- {"label":"§ 11b","id":"NOR40192541","since":"2017-04-25","amended_by":"BGBl. I Nr. 56/2017"} -->
+
+**Kronzeugen**
+§ 11b. (1) Die Bundeswettbewerbsbehörde kann davon Abstand nehmen, die Verhängung einer Geldbuße gegen Unternehmer oder Unternehmervereinigungen zu beantragen, die
+- 1.
+  - a) der Bundeswettbewerbsbehörde als Erste Informationen und Beweismittel vorlegen, die es ihr ermöglichen, unmittelbar wegen des Verdachts einer Zuwiderhandlung gegen § 1 KartG 2005 oder Art. 101 Abs. 1 AEUV einen begründeten Antrag nach § 12 Abs. 1 zu stellen, oder
+  - b) der Bundeswettbewerbsbehörde, sofern sie bereits über ausreichende Informationen und Beweismittel aus anderer Quelle verfügt, um eine Hausdurchsuchung zu beantragen, als Erste zusätzliche Informationen und Beweismittel vorlegen, die es ihr ermöglichen, unmittelbar einen begründeten Antrag nach § 36 Abs. 1a KartG 2005 vor dem Kartellgericht einzubringen,
+- 2. ihre Mitwirkung an der Zuwiderhandlung eingestellt haben,
+- 3. in der Folge wahrheitsgemäß, uneingeschränkt und zügig mit der Bundeswettbewerbsbehörde zwecks vollständiger Aufklärung des Sachverhaltes zusammenarbeiten sowie sämtliche Beweismittel für die vermutete Zuwiderhandlung, die sich in ihrem Besitz befinden oder auf die sie Zugriff haben, vorlegen und
+- 4. andere Unternehmer oder Unternehmervereinigungen nicht zur Teilnahme an der Zuwiderhandlung gezwungen haben.
+Beantragt die Bundeswettbewerbsbehörde gegen mindestens einen Teilnehmer an einer Zuwiderhandlung gegen § 1 KartG 2005 oder Art. 101 AEUV eine Geldbuße, so stellt sie gegen das Unternehmen, gegen das sie aufgrund der Anwendung von Abs. 1 Z 1 lit. a oder b keinen Antrag auf Geldbuße stellt, einen Feststellungsantrag nach § 28 Abs. 1a KartG 2005.
+(2) Gegen Unternehmer oder Unternehmervereinigungen, die die Voraussetzungen von Abs. 1 Z 1 lit. a oder b nicht erfüllen, kann die Bundeswettbewerbsbehörde bei Vorliegen der übrigen Voraussetzungen (Z 2 bis 4) eine geminderte Geldbuße beantragen. Um für eine Ermäßigung der Geldbuße in Betracht zu kommen, müssen der Bundeswettbewerbsbehörde Informationen und Beweismittel für die vermutete Zuwiderhandlung vorgelegt werden, die gegenüber den bereits in ihrem Besitz befindlichen Informationen und Beweismitteln einen erheblichen Mehrwert darstellen. Bei der Bestimmung des Umfangs der jeweiligen Reduktion ist auf den Zeitpunkt der Abgabe der zusätzlichen Informationen und Beweismittel sowie das Ausmaß des Mehrwerts gegenüber der bereits bekannten Information abzustellen.
+(3) Die Bundeswettbewerbsbehörde hat ihre Praxis bei der Durchführung der Abs. 1 und 2 in einem Handbuch darzulegen. Darin ist jedenfalls zu erläutern, in welchen Fällen des § 1 KartG 2005 und Art. 101 Abs. 1 AEUV eine Aufdeckung durch ein Kronzeugenprogramm besonders förderlich ist, welche Informationen mindestens beizubringen sind, um eine Hausdurchsuchung durchführen zu können, welche Pflichten die Zusammenarbeit mit der Bundeswettbewerbsbehörde umfasst, unter welchen Voraussetzungen sie eine geminderte Geldbuße beantragt und in welchem Ausmaß diese Reduktion erfolgt. Das Handbuch ist auf der Website der Bundeswettbewerbsbehörde zu veröffentlichen.
+(4) Möchte ein Unternehmer oder eine Unternehmervereinigung Abs. 1 oder 2 in Anspruch nehmen, hat die Bundeswettbewerbsbehörde innerhalb angemessener Frist in einer rechtsunverbindlichen Mitteilung bekannt zu geben, ob sie von diesen Absätzen Gebrauch machen wird. Die Bundeswettbewerbsbehörde hat den Bundeskartellanwalt zu benachrichtigen, wenn sie beabsichtigt, keine oder eine geminderte Geldbuße zu beantragen.
+(5) Informationen aus dem Netzwerk der Wettbewerbsbehörden infolge eines Ersuchens um Kronzeugenbehandlung dürfen nicht als Grundlage für einen Antrag auf Verhängung einer Geldbuße herangezogen werden. Die Befugnis der Bundeswettbewerbsbehörde, Ermittlungen aufgrund von Informationen aus anderen Quellen als dem Netzwerk der Wettbewerbsbehörden einzuleiten und auf Grundlage der Ermittlungsergebnisse insbesondere Anträge auf Verhängung einer Geldbuße zu stellen, bleibt unberührt.
+(6) Bei der Bundeswettbewerbsbehörde kann ein internetbasiertes Hinweisgebersystem, über welches begründete Hinweise über mögliche Wettbewerbsrechtsverletzungen im Sinne von § 37b KartG 2005 auch anonym gemeldet werden können, eingerichtet werden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40146392","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
@@ -185,11 +196,29 @@ so hat die Bundeswettbewerbsbehörde dem Bundeskartellanwalt – und, hat sie ei
 (6) Ist eine Bezeichnung einzelner Unterlagen im Zuge der Hausdurchsuchung nicht möglich, weil diese dadurch in unverhältnismäßiger Weise verzögert würde, so sind auf Verlangen des Betroffenen (Abs. 4) Kategorien von Unterlagen auf geeignete Art und Weise gegen unbefugte Einsichtnahme zu sichern und bei der Bundeswettbewerbsbehörde getrennt vom Ermittlungsakt zu hinterlegen. Der Betroffene (Abs. 4) ist von der Bundeswettbewerbsbehörde aufzufordern, innerhalb einer von ihr zu setzenden Frist von mindestens zwei Wochen die Unterlagen einzeln zu bezeichnen. Zu diesem Zweck ist er berechtigt, in die hinterlegten Unterlagen Einsicht zu nehmen. Unterlässt er fristgerecht die Bezeichnung von einzelnen Unterlagen, so werden die Unterlagen Bestandteil des Ermittlungsaktes der Bundeswettbewerbsbehörde. Hinsichtlich der einzeln bezeichneten Unterlagen ist im Sinne des Abs. 5 vorzugehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40065998","since":"2006-01-01","amended_by":"BGBl. I Nr. 62/2005"} -->
+<!-- {"label":"§ 13","id":"NOR40192539","since":"2017-04-25","amended_by":"BGBl. I Nr. 56/2017"} -->
 
 **Rechtliches Gehör**
 § 13. (1) Sind einem von der Bundeswettbewerbsbehörde beabsichtigten Antrag auf Einleitung eines kartellgerichtlichen Verfahrens nach §§ 26, 27 oder 28 KartG 2005 Ermittlungen nach §§ 11, 11a oder 12 WettbG vorausgegangen, so ist dem Antragsgegner Gelegenheit zu geben, von den Ermittlungsergebnissen Kenntnis und in angemessener Frist Stellung dazu zu nehmen.
-(2) Geben die im Hinblick auf eine Antragstellung der Bundeswettbewerbsbehörde durchgeführten Ermittlungen im Sinne des Abs. 1 keinen Anlass zu einer Antragstellung der Bundeswettbewerbsbehörde nach Abs. 1, ist dies dem Antragsgegner auf Verlangen mitzuteilen.
+(2) Geben die im Hinblick auf eine Antragstellung der Bundeswettbewerbsbehörde durchgeführten Ermittlungen im Sinne des Abs. 1 keinen Anlass zu einer Antragstellung der Bundeswettbewerbsbehörde nach Abs. 1, ist dies dem Antragsgegner innerhalb angemessener Frist mitzuteilen.
+
+## § 13a
+<!-- {"label":"§ 13a","id":"NOR40192542","since":"2017-04-25","amended_by":"BGBl. I Nr. 56/2017"} -->
+
+**Offenlegung von Beweismitteln der Bundeswettbewerbsbehörde in Schadenersatzverfahren**
+§ 13a. (1) Die Bundeswettbewerbsbehörde darf nur auf Anordnung der nationalen Gerichte und erst nach Beendigung eines Verfahrens wegen Zuwiderhandlungen gegen wettbewerbsrechtliche Bestimmungen durch Erlass einer Entscheidung oder in anderer Weise folgende Kategorien von Beweismitteln offenlegen:
+- 1. Informationen, die von einer natürlichen oder juristischen Person eigens für das wettbewerbsbehördliche Verfahren erstellt wurden,
+- 2. Informationen, die sie im Laufe ihrer Ermittlungen erstellt und den Parteien übermittelt hat sowie
+- 3. Vergleichsausführungen, die zurückgezogen wurden.
+Mit der ersten nach außen tretenden Ermittlungshandlung der Bundeswettbewerbsbehörde gegenüber einem Unternehmer oder einer Unternehmervereinigung gilt ein Verfahren als eingeleitet.
+(2) Die Bundeswettbewerbsbehörde muss Beweismittel, die in den Akten der Bundeswettbewerbsbehörde enthalten sind, auf Anordnung eines nationalen Gerichts nur dann offenlegen, wenn die Beweismittel nicht mit zumutbarem Aufwand von einer anderen Partei oder von Dritten erlangt werden können. Interne Schriftstücke der Bundeswettbewerbsbehörde und der Schriftverkehr zwischen den Wettbewerbsbehörden sowie zwischen Wettbewerbsbehörden und Strafverfolgungsbehörden sind zu keinem Zeitpunkt offen zu legen.
+(3) Die Bundeswettbewerbsbehörde legt zu keinem Zeitpunkt Kronzeugenerklärungen und Vergleichsausführungen offen.
+
+## § 13b
+<!-- {"label":"§ 13b","id":"NOR40192543","since":"2017-04-25","amended_by":"BGBl. I Nr. 56/2017"} -->
+
+**Kooperation der Bundeswettbewerbsbehörde in Schadenersatzverfahren**
+§ 13b. Die Bundeswettbewerbsbehörde kann auf Ersuchen eines nationalen Gerichts eine Stellungnahme im Rahmen eines Schadenersatzverfahrens nach §§ 37a ff. KartG 2005 abgeben, wenn die Bundeswettbewerbsbehörde dies für angebracht hält.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40146393","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
@@ -252,7 +281,7 @@ so hat die Bundeswettbewerbsbehörde dem Bundeskartellanwalt – und, hat sie ei
 (2) Sofern in diesem Bundesgesetz nichts anderes bestimmt ist, entscheidet die Bundeswettbewerbsbehörde in den Fällen, in denen sie zur Bescheiderlassung zuständig ist, in oberster Instanz und unterliegen ihre Bescheide nicht der Aufhebung oder Abänderung im Verwaltungsweg.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40150012","since":"2013-07-17","amended_by":"BGBl. I Nr. 129/2013"} -->
+<!-- {"label":"§ 21","id":"NOR40192540","since":"2017-04-25","amended_by":"BGBl. I Nr. 56/2017"} -->
 
 **Inkrafttreten**
 § 21. (1) Dieses Bundesgesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2005 tritt am 1. Jänner 2006 in Kraft.
@@ -261,6 +290,7 @@ so hat die Bundeswettbewerbsbehörde dem Bundeskartellanwalt – und, hat sie ei
 (4) Die Anordnung einer Hausdurchsuchung gemäß § 12 Abs. 1 hat auch bei Vorliegen des begründeten Verdachts einer Zuwiderhandlung gegen §§ 18 und 35 KartG 1988, BGBl. Nr. 600/1988, der Sachverhalte betrifft, die vor dem 1. Jänner 2006 verwirklicht wurden, zu erfolgen.
 (5) § 1 Abs. 1 und § 1 Abs. 1 lit. b, § 2 Abs. 1 Z 6 bis 8, § 2 Abs. 4, § 3 Abs. 2, § 4 Abs. 1 und § 4 Abs. 1 Z 3, § 5, § 10 Abs. 1, § 10b Abs. 1 und 2, § 11 Abs. 3 bis 7, § 11a Abs. 1 Z 3, § 11a Abs. 3 bis 9 § 12 Abs. 1, § 12 Abs. 4 bis 6, § 14 Abs. 1 bis 3, § 16 Abs. 2, § 17 Abs. 1, § 20 Abs. 2, die Überschrift zu § 21 und § 21 Abs. 3 bis 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2013 treten mit 1. März 2013 in Kraft.
 (6) § 11a Abs. 3 und § 11a Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2013 treten mit 1. Jänner 2014 in Kraft. § 11a Abs. 7 tritt mit 1.1.2014 außer Kraft.
+(7) Der § 13 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2017 gilt für alle Verfahren, die nach Inkrafttreten dieses Bundesgesetzes eingeleitet wurden.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR40096452","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
