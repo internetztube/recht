@@ -7260,7 +7260,7 @@ zu beschließen.
 - 5. Unbeschadet der Z 1 kann die Betriebskrankenkasse Sachkosten zur ordnungsgemäßen Verwaltung aus der ordentlichen Gebarung bestreiten, wenn die liquiden Mittel am Ende eines Geschäftsjahres zur Deckung von mindestens drei Monatsaufwendungen ausreichen; die so verwendeten Mittel dürfen pro Kalenderjahr nicht mehr als 3 vT der Beitragseinnahmen eines Geschäftsjahres betragen. Als liquide Mittel gelten die Barbestände zuzüglich der Einlagen bei Geldinstituten und der Bilanzwert der Wertpapiere abzüglich der noch nicht abgeführten, für fremde Rechnung eingehobenen Beiträge sowie der am Ende des Geschäftsjahres buchmäßig fälligen unberichtigten Versicherungsleistungen und sonstigen Verbindlichkeiten.
 
 ## § 446
-<!-- {"label":"§ 446","id":"NOR40178795","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 446","id":"NOR40192586","since":"2017-04-25","amended_by":"BGBl. I Nr. 53/2017"} -->
 
 **Vermögensanlage.**
 § 446. (1) Die zur Anlage verfügbaren Mittel der Versicherungsträger (des Hauptverbandes) sind grundsätzlich zinsenbringend anzulegen. Anlagesicherheit und Liquidität haben Vorrang gegenüber der Erzielung eines angemessenen Ertrages. Die Mittel dürfen im Sinne der Anlagesicherheit unbeschadet des Abs. 3 und des § 447 nur angelegt werden:
@@ -11272,6 +11272,19 @@ Nach Vorliegen der Information nach Z 2 hat der Bundesminister für Arbeit, Sozi
 
 **Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 38/2017**
 § 704. Die §§ 31 Abs. 5 Z 20, 100 Abs. 3, 222 Abs. 1 Z 2 lit. c und d sowie Abs. 2 Z 2 lit. c und d, 253e Abs. 1 und 7, 270a, 276e, 300 Abs. 1 und 3, 302 Abs. 1 Z 1b, 303, 307a Abs. 2 und 5, 354 Z 5 und 6, 366 Abs. 4 und 368a sowie die Überschriften zu den §§ 253e, 270a und 276e in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2017 treten rückwirkend mit 1. Jänner 2017 in Kraft.
+
+## § 705
+<!-- {"label":"§ 705","id":"NOR40192728","since":"2017-04-25","amended_by":"BGBl. I Nr. 49/2017"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 49/2017**
+§ 705. (1) Es treten in Kraft:
+- 1. rückwirkend mit 1. Jänner 2015 § 227a Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2017;
+- 2. rückwirkend mit 1. Jänner 2016 die §§ 420 Abs. 3 und 423 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2017;
+- 3. mit 1. Mai 2017 die §§ 351c Abs. 6, Abs. 7 Z 2, Abs. 10 bis 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2017;
+- 4. mit 1. Jänner 2018 § 351c Abs. 9a in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2017.
+(2) § 351c Abs. 6, 7 Z 2 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2017 sind auf Verfahren anzuwenden, in denen die Antragstellung durch das vertriebsberechtigte Unternehmen oder die Einleitung des Verfahrens durch den Hauptverband nach dem 1. April 2017 erfolgt.
+(3) § 351c Abs. 10 tritt mit 31. Dezember 2021 außer Kraft. § 351c Abs. 10 in der am 30. April 2017 geltenden Fassung tritt mit 1. Jänner 2022 in Kraft. Für Verfahren, in denen die Antragstellung durch das vertriebsberechtigte Unternehmen oder die Einleitung des Verfahrens durch den Hauptverband vor dem 1. Jänner 2022 erfolgt, ist § 351c Abs. 10 in der am 31. Dezember 2021 geltenden Fassung weiterhin anzuwenden.
+(4) Sofern die Preise für die vom § 351c Abs. 11 und 12 erfassten Arzneispezialitäten bis 1. Oktober 2017 beziehungsweise für die vom § 351c Abs. 13 erfassten Arzneispezialitäten bis 1. Oktober 2019 innerhalb des Preisbandes gesenkt werden, sind Streichungen für diese Arzneispezialitäten nach § 351f Abs. 1 aus gesundheitsökonomischen Gründen bis 1. Oktober 2020 ausgeschlossen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
