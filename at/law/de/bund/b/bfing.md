@@ -13,12 +13,12 @@ language_status: "official"
 # Bundesfinanzierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40189902","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40192551","since":"2017-04-25","amended_by":"BGBl. I Nr. 53/2017"} -->
 
 **Österreichische Bundesfinanzierungsagentur**
 § 1. (1) (Verfassungsbestimmung) Der Bundesminister für Finanzen ist ermächtigt, zur Durchführung der in § 2 bezeichneten Aufgaben eine Gesellschaft mit beschränkter Haftung zu gründen, die zur Gänze im Eigentum des Bundes steht. Der Sitz der Gesellschaft mit beschränkter Haftung ist Wien. Das Stammkapital beträgt eine Million Schilling.
 (2) Die Gesellschaft mit beschränkter Haftung führt die Firma „Österreichische Bundesfinanzierungsagentur“ (ÖBFA) und ist berechtigt, das Bundeswappen zu führen. Eine Gründermehrheit ist nicht erforderlich. Das GmbH-Gesetz ist auf die ÖBFA mit Ausnahme des § 5 Abs. 2 GmbH-Gesetz nach Maßgabe der Bestimmungen dieses Bundesgesetzes anzuwenden. § 30j Abs. 5 des GmbH-Gesetzes findet auf von der ÖBFA gemäß § 2 im Namen und auf Rechnung des Bundes zu besorgende Aufgaben keine Anwendung. Im Gesellschaftsvertrag ist die Einzelvertretungsmacht, eine Einzelprokura oder eine Einzelhandlungsvollmacht für den gesamten Geschäftsbetrieb auszuschließen.
-(3) Die Bestimmungen des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, finden mit Ausnahme des § 39 Abs. 1 und 2 BWG sowie des § 41 BWG keine Anwendung. Die Bestimmungen des Finanzmarkt-Geldwäschegesetzes – FM-GwG, BGBl. Nr. 118/2016, finden mit Ausnahme der §§ 5 bis 9, 11, 12, 16 bis 20, 21 Abs. 1 Z 1 und Abs. 2 bis 6 und § 23 Abs. 3 und 5 FM-GwG auf die Tätigkeiten der ÖBFA keine Anwendung. Ebenso sind die Bestimmungen des Wertpapieraufsichtsgesetzes 2007 – WAG 2007, BGBl. I Nr. 60/2007, und die Bestimmungen der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, auf die Tätigkeiten der ÖBFA nicht anzuwenden.
+(3) Die Bestimmungen des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, finden mit Ausnahme des § 39 Abs. 1 und 2 BWG sowie des § 41 BWG keine Anwendung. Die Bestimmungen des Finanzmarkt-Geldwäschegesetzes – FM-GwG, BGBl. I Nr. 118/2016, finden mit Ausnahme der §§ 5 bis 9, 11, 12, 16 bis 20, 21 Abs. 1 Z 1 und Abs. 2 bis 6 und § 23 Abs. 3 und 5 FM-GwG auf die Tätigkeiten der ÖBFA keine Anwendung. Ebenso sind die Bestimmungen des Wertpapieraufsichtsgesetzes 2007 – WAG 2007, BGBl. I Nr. 60/2007, und die Bestimmungen der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, auf die Tätigkeiten der ÖBFA nicht anzuwenden.
 (4) Von Ruhe- und Versorgungsgenüssen aus direkten Leistungszusagen der Gesellschaft, soweit diese die Höhe der monatlichen Höchstbeitragsgrundlage (§ 45 ASVG) überschreiten, ist von der Gesellschaft, für jene Anteile, welchen den aus dem ASVG stammenden Teil übersteigen, ein Pensionssicherungsbeitrag nach Maßgabe folgender Bestimmungen einzubehalten:
 - 1. 5% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 100% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 150% der monatlichen Höchstbeitragsgrundlage beträgt,
 - 2. 10% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 150% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 200% der monatlichen Höchstbeitragsgrundlage beträgt,
@@ -28,7 +28,7 @@ Dies gilt auch für Sonderzahlungen.
 (5) Bezugsberechtigte von Ruhe- und Versorgungsgenüssen aus direkten Leistungszusagen von Tochtergesellschaften der Gesellschaft, die der Kontrolle des Rechnungshofs unterliegen, haben, soweit ihre Ruhe- und Versorgungsgenüsse die Höhe der monatlichen Höchstbeitragsgrundlage (§ 45 ASVG) überschreiten, für jene Anteile, welchen den aus dem ASVG stammenden Teil übersteigen, einen Pensionssicherungsbeitrag an jene Tochtergesellschaft zu leisten, von der sie diese Bezüge beziehen. Dieser Pensionssicherungsbeitrag ist von der auszahlenden Tochtergesellschaft einzubehalten, seine Höhe bestimmt sich nach Abs. 4.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40137607","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 2","id":"NOR40192552","since":"2017-04-25","amended_by":"BGBl. I Nr. 53/2017"} -->
 
 § 2. (1) (Verfassungsbestimmung) Die ÖBFA hat im Namen und auf Rechnung des Bundes folgende Aufgaben unter Beachtung der in § 2 BHG festgelegten Ziele zu besorgen:
 - 1. Die Aufnahme von Finanzschulden des Bundes,
@@ -43,14 +43,32 @@ Dies gilt auch für Sonderzahlungen.
 (Anm.: Z 8 durch Art. 2 § 2 Abs. 3 Z 26, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.)
 - 9. die Veranlagung der Mittel für die Siedlungswasserwirtschaft gemäß § 7 Abs. 4 FAG 1993,
 - 10. (Verfassungsbestimmung) die Aufnahme von Schulden, den Abschluß von Währungstauschverträgen und die Durchführung von Veranlagungen für sonstige Rechtsträger und Sonderkonten des Bundes nach Aufforderung des Bundesministers für Finanzen.
-(2) Die ÖBFA hat sich nach Aufforderung des Bundesministers für Finanzen gutachtlich zu sonstigen Kreditoperationen mit Auswirkungen auf den Bundeshaushalt sowie zum Risikomanagement und zum Finanzcontrolling beim Bund zu äußern. Alle anderen Teilsektoren des Sektors Staat gemäß Europäischem System Volkswirtschaftlicher Gesamtrechnungen 95 (ESVG 95) sowie Rechtsträger, die jeweils im überwiegenden unmittelbaren oder mittelbaren Eigentum dieser Teilsektoren oder des Bundes stehen oder jeweils durch von ihnen bestellte Organe verwaltet oder beaufsichtigt werden, können sich nach Befassung des Bundesministers für Finanzen bei Kreditoperationen, dem Risikomanagement und dem Finanzcontrolling von der ÖBFA beraten lassen.
+(2) Die ÖBFA hat sich nach Aufforderung des Bundesministers für Finanzen gutachtlich zu sonstigen Kreditoperationen mit Auswirkungen auf den Bundeshaushalt sowie zum Risikomanagement und zum Finanzcontrolling beim Bund zu äußern. Alle anderen Einheiten des Sektors Staat (S. 13) gemäß Europäischem System Volkswirtschaftlicher Gesamtrechnungen (ESVG) sowie Rechtsträger, die jeweils im überwiegenden unmittelbaren oder mittelbaren Eigentum dieser Einheiten oder des Bundes stehen oder jeweils durch von ihnen bestellte Organe verwaltet oder beaufsichtigt werden, können sich nach Aufforderung des Bundesministers für Finanzen im Zusammenhang mit Finanzinstrumenten, dem Risikomanagement und dem Finanzcontrolling von der ÖBFA beraten lassen.
 (3) Die ÖBFA hat die Durchführung von Kreditoperationen gemäß § 5 Abs. 1 des Binnenschifffahrtsfondsgesetzes, BGBl. I Nr. 69/2000, zu besorgen.
-(4) Die Österreichische Bundesfinanzierungsagentur hat nach Aufforderung durch den Bundesminister für Finanzen im Namen und für Rechnung des Bundes unter Beachtung der Ziele gemäß § 2 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986,
-- 1. Kreditoperationen für Länder durchzuführen und abzuschließen und ihnen sodann aus diesen Mitteln Darlehen zu gewähren,
-- 2. Währungstauschverträge abzuschließen, um sodann Verträge mit Ländern einzugehen, um Verpflichtungen aus Kreditoperationen dieser Länder durch inhaltliche Überbindung der Forderungen und Verpflichtungen aus diesen Währungstauschverträgen nachträglich zu ändern.
+(4) Die ÖBFA hat nach Aufforderung durch den Bundesminister für Finanzen im Namen und auf Rechnung des Bundes unter Beachtung der Ziele gemäß § 2 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl. I Nr. 139/2009, für Rechtsträger des Sektors 1314 (Sozialversicherung) gemäß Europäischem System Volkswirtschaftlicher Gesamtrechnungen (ESVG) sowie für Länder gegen Kostenersatz
+- 1. Kreditoperationen durchzuführen und abzuschließen und diesen Rechtsträgern und Ländern sodann aus diesen Mitteln Darlehen zu gewähren,
+- 2. Währungstauschverträge abzuschließen, um sodann Verträge mit diesen Rechtsträgern und Ländern einzugehen, um Verpflichtungen aus Kreditoperationen dieser Länder und Rechtsträger durch inhaltliche Überbindung der Forderungen und Verpflichtungen aus diesen Währungstauschverträgen nachträglich zu ändern,
+- 3. Veranlagungen von Kassenmitteln dieser Rechtsträgern und Länder durchzuführen und abzuschließen,
+- 4. ein Cash Pooling zur Unterstützung der Liquiditätssteuerung von diesen Rechtsträgern und Ländern einzurichten und ihnen dieses anzubieten,
+- 5. Risikomanagementleistungen einschließlich Monitoring und Berichtswesen zu erbringen.
+Die Entscheidung, ob die Länder oder Rechtsträger bezüglich der Angelegenheiten gemäß Z 1 bis 5 an den Bund herantreten, obliegt diesen. Die ÖBFA kann weiters nach Aufforderung durch die Bundesministerin für Finanzen oder den Bundesminister für Finanzen im Namen und auf Rechnung des Bundes in Bezug auf die in Z 1 bis 4 angeführten Verträge mit diesen Rechtsträgern und Ländern die Bestellung von Sicherheiten vereinbaren.
 (5) Die ÖBFA kann auch im Namen und auf Rechnung sonstiger Rechtsträger, an denen der Bund mehrheitlich beteiligt ist, oder für deren Kreditoperationen der Bund aufgrund einer Ermächtigung im Bundesfinanzgesetz oder in einem besonderen Bundesgesetz gemäß Art. 42 Abs. 5 B-VG die Haftung als Bürge und Zahler gemäß § 1357 ABGB oder in Form von Garantien übernehmen darf, die Verwaltung und Abwicklung von Krediten, die Durchführung von Veranlagungen, Kontendispositionen, des Zahlungsverkehrs, sowie von sonstigen Finanzoperationen besorgen.
 (6) Die ÖBFA hat im Namen und auf Rechnung des Bundes die Finanzierung der Sonderdotation für die Forschungsmilliarde durchzuführen.
 (7) Die ÖBFA hat im Namen und auf Rechnung des Bundes die Aufgaben eines Auktionators gemäß Art. 23 der Verordnung (EU) Nr. 1031/2010 über den zeitlichen und administrativen Ablauf sowie sonstige Aspekte der Versteigerung von Treibhausgasemissionszertifikaten gemäß der Richtlinie 2003/87/EG über ein System für den Handel mit Treibhausemissionszertifikaten in der Gemeinschaft gegen Kostenersatz durch das Bundesministerium für Finanzen wahrzunehmen.
+
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40192555","since":"2017-04-25","amended_by":"BGBl. I Nr. 53/2017"} -->
+
+§ 2a. Bei Ausübung der Aufgaben gemäß § 2 sind jedenfalls folgende Grundsätze anzuwenden:
+- 1. Grundsatz der risikoaversen Finanzgebarung. Die mit der Finanzgebarung verbundenen Risiken sind auf ein Mindestmaß zu beschränken. Die Minimierung der Risiken ist stärker zu gewichten als die Optimierung der Erträge oder Kosten. Kreditaufnahmen zum Zweck mittel- und langfristiger Veranlagungen sowie der Erwerb von derivativen Finanzinstrumenten ohne entsprechendes Grundgeschäft sind unzulässig. Kreditaufnahmen in fremder Währung bei gleichzeitiger Absicherung des Wechselkursrisikos, die Veranlagung von Kassenmitteln bei Kontrahenten mit hoher Bonität und das Eingehen von Zinskostenrisiken des Schuldenportfolios innerhalb zuvor definierter Risikoschranken sind zulässig. Weiters bedeutet dies, dass Richtlinien für das Risikomanagement für alle relevanten Risikoarten vorliegen müssen, insbesondere für die Risikoarten Kredit-, Markt-, Liquiditäts-, Reputations-, Rechts- und operationelles Risiko.
+- 2. Grundsatz einer strategischen Planung bezüglich Schulden- und Liquiditätsmanagement entsprechend den Vorgaben durch die hiefür zuständigen Organe.
+- 3. Grundsatz der Umsetzung einer Aufbau- und Ablauforganisation unter Einhaltung der personellen Funktionstrennung von Front- und Backoffice bzw. Controlling (Vier-Augen-Prinzip). Die handelnden Personen müssen abhängig von ihren Aufgaben, Kompetenzen und Verantwortlichkeiten über die erforderlichen Kenntnisse und Erfahrungen verfügen.
+- 4. Grundsatz der Transparenz über getätigte Transaktionen gegenüber den hiefür zuständigen Organen.
+
+## § 2b
+<!-- {"label":"§ 2b","id":"NOR40192556","since":"2017-04-25","amended_by":"BGBl. I Nr. 53/2017"} -->
+
+§ 2b. Die in § 2a angeführten Grundsätze sind auch von den Rechtsträgern der Sektoren 1311 (Bund) und 1314 (Sozialversicherung) gemäß Europäischem System Volkswirtschaftlicher Gesamtrechnungen (ESVG) mit Ausnahme der im Hauptverband der österreichischen Sozialversicherungsträger zusammengefassten Träger der Sozialversicherung sowie mit Ausnahme der Vorsorge- und Pensionseinrichtungen der Kammern, die nicht aus öffentlichen Mitteln finanziert werden, sinngemäß anzuwenden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40120554","since":"2010-08-19","amended_by":"BGBl. I Nr. 67/2010"} -->
@@ -61,7 +79,7 @@ Dies gilt auch für Sonderzahlungen.
 (3) Der Bundesminister für Finanzen hat die Bestellung zum Geschäftsführer zu widerrufen, wenn ein Geschäftsführer eine Weisung gemäß Abs. 2 nicht befolgt. In diesen Fällen ist unverzüglich ein neuer Geschäftsführer zu bestellen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40123868","since":"2010-12-24","amended_by":"BGBl. I Nr. 107/2010"} -->
+<!-- {"label":"§ 4","id":"NOR40192553","since":"2017-04-25","amended_by":"BGBl. I Nr. 53/2017"} -->
 
 § 4. (1) Vorstandsbeschlüsse erfolgen mit einfacher Mehrheit. Kommt infolge Stimmengleichheit kein Beschluss zustande oder erfolgt in Handlungen gemäß Abs. 2 kein einstimmiger Beschluss, hat der Vorstand den Aufsichtsrat und den Bundesminister für Finanzen zu informieren.
 (1a) Der Vorstand führt die Geschäfte nach Maßgabe der Gesetze, des Gesellschaftsvertrages und der vom Aufsichtsrat zu genehmigenden Geschäftsordnung. Im Gesellschaftsvertrag ist die Einzelvertretungsmacht, eine Einzelprokura oder eine Einzelhandlungsvollmacht für den gesamten Geschäftsbetrieb auszuschließen. Die Vertretung der Gesellschaft erfolgt durch zwei Geschäftsführer gemeinsam oder durch einen Geschäftsführer gemeinsam mit einem Prokuristen.
@@ -71,7 +89,7 @@ Dies gilt auch für Sonderzahlungen.
 - 3. Beurteilung (Rating) der Vertragspartner bei Währungstauschverträgen,
 - 4. Neustrukturierungs- und Umschuldungsmaßnahmen,
 - 5. monatliche Festsetzung der Liquidität des Bundes,
-- 6. Festlegung der Risikomanagement-Richtlinien (einschließlich adäquater Steuerungsmechanismen für alle relevanten Risikoarten, insbesondere auch die Risikoarten Kreditrisiko, Marktrisiko, Rechtsrisiko, operationelles Risiko und Reputationsrisiko), der Veranlagungsrichtlinien und des Ratings der Schuldner bei Agenden gemäß § 2 Abs. 1 Z 2 bis 5,
+- 6. Festlegung der Risikomanagement-Richtlinien (einschließlich adäquater Steuerungsmechanismen für alle relevanten Risikoarten, insbesondere auch die Risikoarten Kreditrisiko, Marktrisiko, Liquiditätsrisiko, Rechtsrisiko, operationelles Risiko und Reputationsrisiko) unter Berücksichtigung des Gebots der risikoaversen Ausrichtung gemäß § 79 Abs. 6 BHG 2013, der Veranlagungsrichtlinien und des Ratings der Schuldner bei Agenden gemäß § 2 Abs. 1 Z 2 bis 5,
 - 7. die Durchführung sonstiger Kreditoperationen.
 (3) Der Vorstand hat dem Bundesminister für Finanzen und dem Aufsichtsrat jährlich Bericht über die Erfüllung der Aufgaben der ÖBFA gemäß § 2 Abs. 1 sowie vierteljährlich Zwischenbericht jeweils binnen vier Wochen nach Ablauf des Berichtszeitraumes zu erstatten.
 
@@ -124,7 +142,7 @@ Dies gilt auch für Sonderzahlungen.
 § 10. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40189903","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 11","id":"NOR40192554","since":"2017-04-25","amended_by":"BGBl. I Nr. 53/2017"} -->
 
 § 11. (1) § 2 tritt mit 1. Jänner 1993 in Kraft.
 (2) § 2 in der Fassung des Bundesgesetzes BGBl. Nr. 185/1993 tritt mit 1. Jänner 1993 in Kraft.
@@ -136,6 +154,7 @@ Dies gilt auch für Sonderzahlungen.
 (8) § 1 Abs. 2 und 3, § 4 Abs. 1 und 1a sowie § 4 Abs. 2 Z 6 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2010 treten mit 1. Oktober 2010 in Kraft.
 (9) § 1 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl I Nr. 46/2014 tritt mit 1. Jänner 2015 in Kraft.
 (10) § 1 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 tritt mit 1. Jänner 2017 in Kraft.
+(11) Der § 2 Abs. 4a tritt mit 1. August 2018 in Kraft und ist auf Sachverhalte anzuwenden, die sich nach Ablauf des 31. Juli 2018 ereignen.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40189904","since":"2016-12-31"} -->
