@@ -110,7 +110,7 @@ Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssi
 (4) Personen, die zur Ausübung des radiologisch-technischen Dienstes berechtigt sind, sind befugt, nach Maßgabe der ärztlichen Anordnung die angeordneten Tätigkeiten an Angehörige der Röntgenassistenz oder in Ausbildung zur Röntgenassistenz stehende Personen gemäß Medizinische Assistenzberufe-Gesetz weiterdelegieren und die Aufsicht über deren Durchführung wahrnehmen.
 
 ## § 6b
-<!-- {"label":"§ 6b","id":"NOR40179745","since":"2016-06-01","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 6b","id":"NOR40192694","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 **EWR-Anerkennung**
 § 6b. (1) Der (Die) Bundesminister(in) für Gesundheit hat von einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft ausgestellte Qualifikationsnachweise in einem gehobenen medizinisch-technischen Dienst, auf Antrag als Qualifikationsnachweis im entsprechenden gehobenen medizinisch-technischen Dienst anzuerkennen, sofern die erworbene Berufsqualifikation der entsprechenden österreichischen Ausbildung gleichwertig ist.
@@ -367,7 +367,7 @@ innerhalb von jeweils fünf Jahren Fortbildungen in der Dauer von mindestens 60 
 (4) Der (Die) Bundesminister(in) für Gesundheit hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die Entziehung der Berufsberechtigung gemäß Abs. 1 bzw. über die Wiedererteilung gemäß Abs. 3 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der (die) Berufsangehörige schriftlich zu unterrichten, der (die) eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40185278","since":"2016-09-28","amended_by":"BGBl. I Nr. 87/2016"} -->
+<!-- {"label":"§ 12a","id":"NOR40192695","since":"2017-04-25"} -->
 
 **MTD-Beirat**
 § 12a. (1) Beim Bundesministerium für Gesundheit und Frauen ist ein MTD-Beirat einzurichten.
@@ -788,11 +788,13 @@ Kurse einzurichten. Diese Kurse haben je nach Ausbildungsinhalt unter der Leitun
 § 34b. Ausbildungen an medizinisch-technischen Akademien, die vor dem 1. Jänner 2019 begonnen werden, sind nach den vor diesem Zeitpunkt geltenden Bestimmungen fortzusetzen und abzuschließen.
 
 ## § 34c
-<!-- {"label":"§ 34c","id":"NOR40168328","since":"2016-06-01","amended_by":"BGBl. I Nr. 33/2015"} -->
+<!-- {"label":"§ 34c","id":"NOR40193201","since":"2017-04-25","amended_by":"BGBl. I Nr. 87/2016"} -->
 
-**Übergangsbestimmung zum Gesundheitsberuferegister-Gesetz**
-§ 34c. (1) Personen, die am 31. Mai 2016 zur Berufsausübung in einem gehobenen medizinisch-technischen Dienst nach den Bestimmungen dieses Bundesgesetzes berechtigt sind, haben sich bis 31. Dezember 2017 bei der Bundesarbeitskammer registrieren zu lassen.
-(2) Angehörigen der gehobenen medizinisch-technischen Dienste vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 185/2013 ausgestellte Berufsausweise behalten bis zur Ausstellung eines Berufsausweises gemäß Gesundheitsberuferegister-Gesetz, längstens aber bis 31. Dezember 2017, ihre Gültigkeit.
+§ 34c. (1) Personen, die am 1. Jänner 2018 zur Berufsausübung in einem gehobenen medizinisch-technischen Dienst nach den Bestimmungen dieses Bundesgesetzes berechtigt sind, haben sich bis 31. Dezember 2018 bei der Registrierungsbehörde gemäß § 4 GBRG registrieren zu lassen.
+(2) Berufsausweise gemäß § 5 in der Fassung vor der Novelle BGBl. I Nr. 185/2013, die Angehörigen der gehobenen medizinisch-technischen Dienste vor dem 1. Juni 2016 ausgestellt wurden, verlieren mit Ausstellung eines Berufsausweises nach dem Gesundheitsberuferegister-Gesetz, spätestens aber mit Ablauf des 31. März 2019, ihre Gültigkeit.
+______________
+(Anm.: Es wird davon ausgegangen, dass der Gesetzgeber nicht wie in der Novellierungsanordnung ausgedrückt, § 34c nach § 34b einfügen, sondern § 34c idF BGBl. I Nr. 33/2015 ersetzen wollte.
+Diese Fassung ergibt sich aus dem Fehlen eines Inkrafttretensdatums in § 36 Abs. 21 idF BGBl. I Nr. 54/2017, dürfte jedoch nicht der gesetzgeberischen Absicht entsprechen, vgl. Erläuterungen zu den Parlamentarischen Materialien.)
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40155791","since":"2014-01-01"} -->
@@ -803,7 +805,7 @@ Kurse einzurichten. Diese Kurse haben je nach Ausbildungsinhalt unter der Leitun
 betraut.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40185277","since":"2016-09-28","amended_by":"BGBl. I Nr. 87/2016"} -->
+<!-- {"label":"§ 36","id":"NOR40192697","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 **Inkrafttreten**
 § 36. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
