@@ -13,11 +13,11 @@ language_status: "official"
 # Faire-Wettbewerbsbedingungen-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12031190","since":"1977-10-01"} -->
+<!-- {"label":"§ 1","id":"NOR40192530","since":"2017-04-25","amended_by":"BGBl. I Nr. 56/2017"} -->
 
 **Kaufmännisches Wohlverhalten**
 § 1. (1) Verhaltensweisen von Unternehmern im geschäftlichen Verkehr untereinander können untersagt werden, soweit sie geeignet sind, den leistungsgerechten Wettbewerb zu gefährden.
-(2) Solche Verhaltensweisen sind insbesondere das Anbieten oder Fordern, Gewähren oder Annehmen von Geld oder sonstigen Leistungen, auch Rabatten oder Sonderkonditionen, zwischen Lieferanten und Wiederverkäufern, die sachlich nicht gerechtfertigt sind, vor allem, wenn zusätzlichen Leistungen keine entsprechenden Gegenleistungen gegenüberstehen.
+(2) Solche Verhaltensweisen sind insbesondere das Anbieten oder Fordern, Gewähren oder Annehmen von Geld oder sonstigen Leistungen, auch von Rabatten, Sonderkonditionen, besonderen Ausstattungen, Rücknahmeverpflichtungen oder Haftungsübernahmen, zwischen Lieferanten und Wiederverkäufern, die sachlich nicht gerechtfertigt sind, vor allem, wenn zusätzlichen Leistungen keine entsprechenden Gegenleistungen gegenüberstehen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12031191","since":"1977-10-01"} -->
