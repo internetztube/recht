@@ -3380,10 +3380,10 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 § 217. Unbeschadet der Bestimmungen des § 216 Abs. 2 hat die Sozialversicherungsanstalt der gewerblichen Wirtschaft getrennte Aufzeichnungen über die Gebarung der in der Kranken- und Pensionsversicherung nach § 2 Abs. 1 Z 4 und § 3 Abs. 1 Z 2 pflichtversicherten Personen zu führen.
 
 ## § 218
-<!-- {"label":"§ 218","id":"NOR40178474","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 218","id":"NOR40192591","since":"2017-04-25"} -->
 
-**Vermögensanlage**
-§ 218. (1) Die zur Anlage verfügbaren Mittel des Versicherungsträgers sind grundsätzlich zinsenbringend anzulegen. Anlagesicherheit und Liquidität haben Vorrang gegenüber der Erzielung eines angemessenen Ertrages. Die Mittel dürfen im Sinne der Anlagesicherheit unbeschadet des Abs. 3 und des § 219 nur angelegt werden:
+**Schulden-, Vermögens- und Liquiditätsmanagement**
+§ 218. (1) Der Versicherungsträger hat bei der Vermögensverwaltung sowie beim Schulden- und Liquiditätsmanagement die Grundsätze nach § 2a des Bundesfinanzierungsgesetzes sinngemäß anzuwenden. Die zur Anlage verfügbaren Mittel des Versicherungsträgers sind grundsätzlich zinsbringend anzulegen. Anlagesicherheit und Liquidität haben Vorrang gegenüber der Erzielung eines angemessenen Ertrages. Die Mittel dürfen im Sinne der Anlagesicherheit unbeschadet des Abs. 3 und des § 219 nur angelegt werden:
 - 1. in verzinslichen Schuldverschreibungen (verzinslichen Wertpapieren), die in Euro von Mitgliedstaaten (bzw. deren Teilstaaten, Bundesländern, Provinzen) des EWR begeben wurden, deren Bonität als zweifelsfrei vorhanden erachtet wird, oder
 - 2. in verzinslichen Schuldverschreibungen, die in Euro von Kreditinstituten begeben wurden, deren Bonität als zweifelsfrei vorhanden erachtet wird und die ihren Sitz in einem Mitgliedstaat des EWR haben, oder
 - 3. in auf Euro lautenden Einlagen bei Kreditinstituten, deren Bonität als zweifelsfrei vorhanden erachtet wird und die ihren Sitz in einem Mitgliedstaat des EWR haben, oder
