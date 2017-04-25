@@ -958,7 +958,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (5) Bis zum Inkrafttreten des Bundesgesetzes BGBl I Nr. 109/2015 können Betriebe und andere selbständige berufsmäßige Verwender für Stoffe und Gemische, die mit „Akute Toxizität“ der Kategorie 3 eingestuft sind, eine Meldung gemäß § 41 Abs. 5 in der Fassung BGBl. I Nr. 14/2015 unter den dort festgelegten Bedingungen machen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40173851","since":"2015-11-26","amended_by":"BGBl. I Nr. 109/2015"} -->
+<!-- {"label":"§ 77","id":"NOR40191834","since":"2017-04-25","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Inkrafttreten**
 § 77. (1) Dieses Bundesgesetz tritt mit 1. März 1997 in Kraft. Gleichzeitig treten das Chemikaliengesetz, BGBl. Nr. 326/1987, und das Waschmittelgesetz, BGBl. Nr. 300/1984, außer Kraft.
@@ -979,6 +979,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (16) § 76 Abs. 5 tritt rückwirkend mit 1. Juni 2015 in Kraft.
 (17) Giftbezugslizenzen und Giftbezugsscheine gemäß § 42 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2015 gelten bis zum rechtlich festgelegten Ablauf ihrer Geltungsfrist weiter.
 (18) Die Giftliste-Meldeverordnung, BGBl. II Nr. 129/1999 und die Giftliste-Verordnung 2002, BGBl. II Nr. 126/2003 treten mit dem der Kundmachung folgenden Tag außer Kraft.
+(19) § 52 samt Überschrift, § 66 samt Überschrift sowie § 78 Abs. 3 und 3a in der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 58/2017, treten mit 1. Juli 2017 in Kraft.
 
 ## § 77a
 <!-- {"label":"§ 77a","id":"NOR40167899","since":"2015-01-14","amended_by":"BGBl. I Nr. 14/2015"} -->
