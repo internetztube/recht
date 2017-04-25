@@ -381,7 +381,7 @@ bei eingetragenen Personengesellschaften außerdem:
 § 42. Die §§ 39 bis 41 finden auf Erwerbs- und Wirtschaftsgenossenschaften mit der Maßgabe Anwendung, daß bei Genossenschaften, die einem Revisionsverband angeschlossen sind, im Fall des § 40 Abs. 1 und 2 der Revisionsverband an die Stelle der gesetzlichen Interessenvertretung tritt.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40177118","since":"2015-12-29","amended_by":"BGBl. I Nr. 156/2015"} -->
+<!-- {"label":"§ 43","id":"NOR40192673","since":"2017-04-25","amended_by":"BGBl. I Nr. 60/2017"} -->
 
 **In-Kraft-Treten**
 § 43. (1) §§ 5a, 6 Z 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2006 treten am 18. August 2006 in Kraft.“
@@ -395,7 +395,8 @@ bei eingetragenen Personengesellschaften außerdem:
 (9) § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 tritt mit 1. März 2014 in Kraft.
 (10) § 7 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
 (11) § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2015 tritt mit 1. Jänner 2016 in Kraft.
-(11) Die §§ 25 und 34 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2015 treten mit 1. Jänner 2016 in Kraft.
+(12) Die §§ 25 und 34 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2015 treten mit 1. Jänner 2016 in Kraft.
+(13) § 13 Abs. 2, § 22 Abs. 2, § 33 Abs. 5, § 34 Abs. 1b, § 37, § 40 Abs. 1, § 41 und § 42 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2017 treten mit 1. Juni 2017 in Kraft. In Verfahren, die vor diesem Zeitpunkt eingeleitet wurden, sind § 40 Abs. 1, § 41 und § 42 in der bisher geltenden Fassung weiter anzuwenden. Die Verordnung nach § 37 Abs. 4 darf bereits vor dem 1. Juni 2017 erlassen, jedoch frühestens mit diesem Tag in Kraft gesetzt werden.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40168754","since":"2015-02-21"} -->
@@ -421,6 +422,14 @@ Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/138/EG betreffend di
 **Artikel III**
 **(Anm.: aus BGBl. I Nr. 10/1997, zu § 13, BGBl. Nr. 10/1991)**
 § 13 Abs. 2 des Firmenbuchgesetzes in der Fassung des Art. II Z 1 dieses Bundesgesetzes ist erst nach Errichtung des zentralen Gewerberegisters anzuwenden.
+
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR40192675","since":"2017-04-25"} -->
+
+**Artikel 4**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 60/2017, zu den §§ 13, 22, 33, 34, 37, 40, 41 und 42, BGBl. Nr. 10/1991)**
+Mit diesem Bundesgesetz wird die Richtlinie 2012/17/EU zur Änderung der Richtlinie 89/666/EWG sowie der Richtlinien 2005/56/EG und 2009/101/EG in Bezug auf die Verknüpfung von Zentral-, Handels- und Gesellschaftsregistern, ABl. Nr. L 156 vom 16.06.2012 S. 1, umgesetzt.
 
 ## Art. 8 § 1
 <!-- {"label":"Art. 8 § 1","id":"NOR40061657","since":"2004-12-31"} -->
