@@ -221,13 +221,13 @@ language_status: "official"
 (3) Dem Verbraucher steht schließlich kein Rücktrittsrecht bei Verträgen zu, die auf einer öffentlichen Versteigerung geschlossen werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40162345","since":"2014-06-13"} -->
+<!-- {"label":"§ 19","id":"NOR40192493","since":"2017-04-25","amended_by":"BGBl. I Nr. 50/2017"} -->
 
 **4. Abschnitt**
 **Strafbestimmungen**
 § 19. Sofern die Tat nicht den Tatbestand einer gerichtlich strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht ein Unternehmer eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 1 450 Euro zu bestrafen, wenn er
 - 1. in die gemäß § 4 Abs. 1 gebotenen vorvertraglichen Informationen falsche Angaben aufnimmt oder die Informationspflichten gemäß § 4 Abs. 1 nicht oder nicht vollständig erfüllt,
-- 2. gegen eine der in § 5 Abs. 1, § 6 Abs. 2 und § 7 Abs. 1 und 2 getroffenen Anordnungen über die Art der Informationsverteilung verstößt,
+- 2. gegen eine der in § 5 Abs. 1, § 6 Abs. 2 und § 7 Abs. 1 und 2 getroffenen Anordnungen über die Art der Informationserteilung verstößt,
 - 3. dem Verbraucher entgegen § 5 Abs. 2 oder § 7 Abs. 3 keine Vertragsausfertigung oder bestätigung zur Verfügung stellt;
 - 4. seine besonderen vorvertraglichen Informationspflichten bei elektronisch geschlossenen Verträgen gemäß § 8 Abs. 1 und 3 nicht oder nicht vollständig erfüllt;
 - 5. ein Ferngespräch beginnt, ohne zu Beginn des Gesprächs den Namen (die Firma) des Unternehmers, gegebenenfalls den Namen der Person, in deren Auftrag er handelt, sowie den geschäftlichen Zweck des Gesprächs gemäß § 9 Abs. 1 offenzulegen;
@@ -235,13 +235,14 @@ language_status: "official"
 - 7. gegen seine Erstattungspflicht nach § 14 Abs. 1 verstößt.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40162346","since":"2014-06-13"} -->
+<!-- {"label":"§ 20","id":"NOR40192494","since":"2017-04-25","amended_by":"BGBl. I Nr. 50/2017"} -->
 
 **5. Abschnitt**
 **Schlussbestimmungen**
 **Inkrafttreten**
 § 20. (1) § 8 Abs. 4 tritt mit 1. Juli 2015 in Kraft und ist auf Fern- und Auswärtsgeschäfte anzuwenden, die ab diesem Zeitpunkt geschlossen werden.
 (2) Im Übrigen tritt dieses Bundesgesetz mit 13. Juni 2014 in Kraft und ist auf Fern- und Auswärtsgeschäfte anzuwenden, die ab diesem Zeitpunkt geschlossen werden.
+(3) § 1 Abs. 2 Z 8 und § 9 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2017 treten mit 1. Juli 2018 in Kraft.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40162347","since":"2014-06-13"} -->
