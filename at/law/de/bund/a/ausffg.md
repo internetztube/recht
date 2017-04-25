@@ -40,9 +40,9 @@ language_status: "official"
 § 2b. Der Bundesminister ist ferner ermächtigt, Haftungen für Verträge, welche zwischen Kreditunternehmungen zum Zwecke der Refinanzierung von Darlehens- und Kreditverträgen geschlossen werden, zu übernehmen, sofern für die zugrundeliegenden Darlehens- und Kreditverträge bereits Haftungen gemäß § 1 Abs. 1 Z 2 übernommen wurden (Verbriefung).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40103177","since":"2008-12-24","amended_by":"BGBl. I Nr. 145/2008"} -->
+<!-- {"label":"§ 3","id":"NOR40191808","since":"2017-04-25","amended_by":"BGBl. I Nr. 43/2017"} -->
 
-§ 3. (1) Der jeweils ausstehende Gesamtbetrag der gemäß §§ 1 und 2 übernommenen Haftungen darf 50 Milliarden Euro nicht übersteigen.
+§ 3. (1) Der jeweils ausstehende Gesamtbetrag der gemäß §§ 1 und 2 übernommenen Haftungen darf 40 Milliarden Euro nicht übersteigen.
 (2) Auf den Haftungsrahmen sind anzurechnen:
 - 1. die gedeckten Grundbeträge (Höchstbeträge im Ausmaß der Deckungsquote) aus Haftungen gemäß § 1 Abs. 1 und 3;
 - 2. die Summe des gemeldeten Finanzierungsbedarfes und der bei Nichtmeldung als Finanzierungsbedarf geltenden Höchstbeträge aus Haftungen gemäß § 2.
@@ -75,11 +75,11 @@ language_status: "official"
 § 6. Über das Ausmaß der auf Grund dieses Bundesgesetzes übernommenen Haftungen, über die Abwicklung der infolge Inanspruchnahme von Haftungen geleisteten Zahlungen und Rückflüsse sowie über übernommene Garantien für Großprojekte mit erheblichen ökologischen Auswirkungen hat der Bundesminister für Finanzen dem Hauptausschuss vierteljährlich schriftlich zu berichten. Über die Tätigkeit des Beirates gemäß § 5 Abs. 2 hat der Bundesminister für Finanzen dem Hauptausschuss jährlich einen Bericht vorzulegen, der nach Kenntnisnahme vom Bundesministerium für Finanzen veröffentlicht wird. Der Bundesminister für Finanzen hat über Haftungen von Projekten der Entwicklungsbank gemäß § 9 dem Hauptausschuss jährlich einen Bericht vorzulegen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40145442","since":"2012-12-29","amended_by":"BGBl. I Nr. 121/2012"} -->
+<!-- {"label":"§ 7","id":"NOR40191809","since":"2017-04-25","amended_by":"BGBl. I Nr. 43/2017"} -->
 
 § 7. (1) Das Haftungsentgelt sowie alle Eingänge zu Schadenszahlungen sind vom Bevollmächtigten des Bundes (§ 5 Abs. 1) zu vereinnahmen und laufend auf einem Konto des Bundes gut zu schreiben, das beim Bevollmächtigten des Bundes einzurichten ist. Der Bevollmächtigte ist ermächtigt, die ihm zustehende Entschädigung diesem Konto anzulasten.
 (2) Wird der Bund aus Haftungen gemäß §§ 1 und 2 in Anspruch genommen oder sind zur Abwendung von Haftungsfällen oder zur Schadensminimierung Zinsen und Kosten aufzuwenden, ist das jeweilige Guthaben auf dem Konto des Bundes für Zahlungen heranzuziehen. Ist kein Guthaben vorhanden, hat der Bund sonstige Budgetmittel für diese Zahlungen zur Verfügung zu stellen.
-(3) Solange das Guthaben nicht für Zahlungen verwendet wird, ist die Verwendung des diesem Guthaben des Bundes entsprechenden Betrages im Exportfinanzierungsverfahren des Bevollmächtigten einzusetzen. Im Ausmaß von bis zu 0,2 vH des gemäß § 3 Abs. 1 festgesetzten Haftungsrahmens kann das Guthaben für Zwecke der Entwicklungsfinanzierung des Bundes bei der Entwicklungsbank gemäß § 9 eingesetzt werden.
+(3) Solange das Guthaben nicht für Zahlungen verwendet wird, ist die Verwendung des diesem Guthaben des Bundes entsprechenden Betrages im Exportfinanzierungsverfahren des Bevollmächtigten einzusetzen. Im Ausmaß von bis zu 0,25 vH des gemäß § 3 Abs. 1 festgesetzten Haftungsrahmens kann das Guthaben für Zwecke der Entwicklungsfinanzierung des Bundes bei der Entwicklungsbank gemäß § 9 eingesetzt werden.
 (4) Übersteigt das Guthaben zum 31. Dezember eines Kalenderjahres 1 vH des gemäß § 3 Abs. 1 festgesetzten Haftungsrahmens oder eines allfällig höheren Rückstellungserfordernisses gemäß den haushaltsrechtlichen Bestimmungen des Bundes, ist der jeweils übersteigende Betrag bis zum 20. Jänner des folgenden Kalenderjahres an die Bundeskasse abzuführen.
 
 ## § 8
@@ -96,7 +96,7 @@ language_status: "official"
 (3) Die Bundesregierung hat die Oesterreichische Kontrollbank Aktiengesellschaft zumindest zwei Jahre vor Einleitung eines geplanten Vergabeverfahrens gemäß § 5 Abs. 1 hievon in Kenntnis zu setzen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40145443","since":"2012-12-29","amended_by":"BGBl. I Nr. 121/2012"} -->
+<!-- {"label":"§ 9","id":"NOR40191810","since":"2017-04-25","amended_by":"BGBl. I Nr. 43/2017"} -->
 
 **Österreichische Entwicklungsbank**
 § 9. (1) Der Bundesminister für Finanzen ist ermächtigt, ausschließlich mit einer Tochtergesellschaft des Bevollmächtigten des Bundes gemäß § 5 Abs. 1 einen Vertrag über den Aufbau und die Leistungen einer Entwicklungsbank abzuschließen.
@@ -113,16 +113,17 @@ language_status: "official"
 - 7. ein Vertreter der Bundesarbeitskammer;
 - 8. ein Vertreter der Entwicklungsbank ohne Stimmrecht.
 Das Gremium hat die Möglichkeit, Experten ohne Stimmrecht beizuziehen. Die Geschäftsordnung des Gremiums wird vom Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler, dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Wirtschaft und Arbeit erlassen.
-(6) Die Verrechnungen zwischen dem Bund und der Entwicklungsbank betreffend Haftungsentgelte und Haftungszahlungen erfolgen im Wege des Bevollmächtigten über das Konto gemäß § 7; dasselbe gilt für Guthabensverwendungen gemäß § 7 Abs. 3.
-(7) Alle Eingänge aus treuhändigen Beteiligungen der Entwicklungsbank zugunsten des Bundes sind von dieser zu vereinnahmen und laufend auf einem gesonderten Konto des Bundes gutzuschreiben, das beim Bevollmächtigten des Bundes gemäß § 5 Abs. 1 einzurichten ist. Die Entwicklungsbank ist ermächtigt, die mit dem Bund vereinbarte Entschädigung sowie die Zahlungen für Wiederveranlagungen und Ersatzveranlagungen im Zusammenhang mit treuhändigen Beteiligungen diesem gesonderten Konto anzulasten. Auf Grundlage von entsprechenden Vorschaurechnungen der Entwicklungsbank ist vom Bund Sorge zu tragen, dass das Konto immer eine ausreichende Deckung für bereits eingegangene Verpflichtungen ausweist.
-(8) Der Bundesminister für Finanzen kann zur Wahrung seiner Interessen im Zusammenhang mit der Übernahme von Haftungen und bei der Abwicklung von Maßnahmen gemäß Abs. 2 einen Beauftragten und einen Stellvertreter des Beauftragten bei der Entwicklungsbank bestellen. Diesen Personen steht das Recht zu, in alle Bücher, Urkunden und sonstigen Schriften der Gesellschaft Einsicht zu nehmen und an allen Hauptversammlungen und Sitzungen des Aufsichtsrates teilzunehmen. Für die Tätigkeit des Beauftragten und seines Stellvertreters kann der Gesellschaft die Entrichtung eines jeweils durch den Bundesminister für Finanzen zu bestimmenden, an den Bundesschatz zu entrichtenden jährlichen Pauschalbetrages vorgeschrieben werden. Die Gebühr hat in einem angemessenen Verhältnis zu den mit der Tätigkeit verbundenen Aufwendungen zu stehen.
+(6) Neben der wirtschaftlichen Bonitätsprüfung haben entwicklungspolitische Prinzipien zu gelten, welche die Einhaltung anerkannter internationaler Standards (insbesondere die Prinzipien der Weltbank-Gruppe, der Internationalen Arbeitsorganisation (ILO-Kernarbeitsnormen) sowie die OECD Leitsätze für multinationale Unternehmen) gewährleisten sollen.
+(7) Die Verrechnungen zwischen dem Bund und der Entwicklungsbank betreffend Haftungsentgelte und Haftungszahlungen erfolgen im Wege des Bevollmächtigten über das Konto gemäß § 7; dasselbe gilt für Guthabensverwendungen gemäß § 7 Abs. 3.
+(8) Alle Eingänge aus treuhändigen Beteiligungen der Entwicklungsbank zugunsten des Bundes sind von dieser zu vereinnahmen und laufend auf einem gesonderten Konto des Bundes gutzuschreiben, das beim Bevollmächtigten des Bundes gemäß § 5 Abs. 1 einzurichten ist. Die Entwicklungsbank ist ermächtigt, die mit dem Bund vereinbarte Entschädigung sowie die Zahlungen für Wiederveranlagungen und Ersatzveranlagungen im Zusammenhang mit treuhändigen Beteiligungen diesem gesonderten Konto anzulasten. Auf Grundlage von entsprechenden Vorschaurechnungen der Entwicklungsbank ist vom Bund Sorge zu tragen, dass das Konto immer eine ausreichende Deckung für bereits eingegangene Verpflichtungen ausweist.
+(9) Der Bundesminister für Finanzen kann zur Wahrung seiner Interessen im Zusammenhang mit der Übernahme von Haftungen und bei der Abwicklung von Maßnahmen gemäß Abs. 2 einen Beauftragten und einen Stellvertreter des Beauftragten bei der Entwicklungsbank bestellen. Diesen Personen steht das Recht zu, in alle Bücher, Urkunden und sonstigen Schriften der Gesellschaft Einsicht zu nehmen und an allen Hauptversammlungen und Sitzungen des Aufsichtsrates teilzunehmen. Für die Tätigkeit des Beauftragten und seines Stellvertreters kann der Gesellschaft die Entrichtung eines jeweils durch den Bundesminister für Finanzen zu bestimmenden, an den Bundesschatz zu entrichtenden jährlichen Pauschalbetrages vorgeschrieben werden. Die Gebühr hat in einem angemessenen Verhältnis zu den mit der Tätigkeit verbundenen Aufwendungen zu stehen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40145444","since":"2012-12-29","amended_by":"BGBl. I Nr. 121/2012"} -->
+<!-- {"label":"§ 10","id":"NOR40191811","since":"2017-04-25","amended_by":"BGBl. I Nr. 43/2017"} -->
 
 § 10. (1) Soweit sich die in diesem Bundesgesetz verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
-(2) Das Ausfuhrförderungsgesetz – AusfFG, BGBl. Nr. 215/1981 in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2012, tritt mit 31. Dezember 2017 außer Kraft. Vor diesem Zeitpunkt übernommene Haftungen bleiben hievon unberührt.
-(3) Das Ausfuhrförderungsgesetz, BGBl. Nr. 215/1981, in der Fassung BGBl. I Nr. 58/2007 tritt mit Ablauf des 31. Dezember 2012 außer Kraft. Vor diesem Zeitpunkt übernommene Haftungen bleiben hievon unberührt.
+(2) Dieses Bundesgesetz tritt mit 31. Dezember 2022 außer Kraft. Vor diesem Zeitpunkt übernommene Haftungen bleiben hievon unberührt.
+(Anm.: Abs. 3 aufgehoben durch Z 5, BGBl. I Nr. 43/2017)
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40093627","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
