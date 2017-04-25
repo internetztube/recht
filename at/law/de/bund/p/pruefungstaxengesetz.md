@@ -53,7 +53,7 @@ kann, und dem die Betreuung fortsetzenden Prüfer jeweils die in Z 2 lit. a und 
 (2) Ergeben sich bei der Ermittlung der Beträge gemäß Abs. 1 Beträge, die nicht durch 10 Cent teilbar sind, sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Restbeträge von 5 Cent und mehr auf volle 10 Cent aufzurunden („kaufmännische Rundung“). Der Berechnung einer allfälligen Erhöhung sind jedoch die ungerundeten Beträge zu Grunde zu legen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40182235","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 6","id":"NOR40192082","since":"2017-04-25","amended_by":"BGBl. I Nr. 47/2017"} -->
 
 § 6. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1976 in Kraft.
 (2) § 3 Abs. 3 und Abschnitt II Z 1 und 2 und Abschnitt V lit. d sublit. aa der Anlage I in der Fassung des Bundesgesetzes BGBl. Nr. 517/1993 treten mit 1. Mai 1993 in Kraft. Anlage I Abschnitt II Z 1 bis 3, Abschnitt III Z 1 bis 3, 6 und 7, Abschnitt V lit. d (Überschrift), Abschnitt V lit. d sublit. aa Z 1 und 2 und sublit. cc in der Fassung des Bundesgesetzes BGBl. Nr. 645/1994 treten mit 15. April 1994 in Kraft. Anlage I Abschnitt II Z 8 und Abschnitt III Z 1 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/1997 treten mit 1. März 1997 in Kraft.
@@ -77,6 +77,7 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 (14) In der Fassung des Bundesgesetzes BGBl. I Nr. 56/2016 treten in Kraft:
 - 1. § 6b mit 1. September 2015;
 - 2. der Titel, § 3 Abs. 1 bis 6, § 5 Abs. 1, § 7, Anlage I und Anlage Ia in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2016 mit 1. September 2016.
+(15) Anlage I Abschnitt II Z 3 lit. a, Anlage I Abschnitt III Z 3 lit. a, Anlage I Abschnitt III Z 5 lit. a, Anlage I Abschnitt III Z 4 sowie Anlage Ia Abschnitt II Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2017 treten mit 1. September 2016 in Kraft.
 
 ## § 6a
 <!-- {"label":"§ 6a","id":"NOR40146768","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
@@ -105,7 +106,7 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 § 7. Mit der Vollziehung dieses Bundesgesetzes ist, soweit sie nicht den Ländern obliegt, die Bundesministerin oder der Bundesminister für Bildung und Frauen, hinsichtlich der land- und forstwirtschaftlichen Schulen jedoch die Bundesministerin oder der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40192083","since":"2016-09-01","amended_by":"BGBl. I Nr. 47/2017"} -->
+<!-- {"label":"Anl. 1","id":"NOR40192085","since":"2017-04-25","amended_by":"BGBl. I Nr. 47/2017"} -->
 
 **Anlage I**
 **Prüfungen für die Pflichtschulen sowie für die mittleren und höheren Schulen ab Einführung der neuen Reifeprüfung, der neuen Reife- und Diplomprüfung, der neuen Diplomprüfung und der neuen Abschlussprüfung (BGBl. I Nr. 52/2010 und BGBl. I Nr. 38/2015)**
