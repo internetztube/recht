@@ -2029,10 +2029,10 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 (5) Die Versicherungsanstalt hat die von der Generalversammlung beschlossene Erfolgsrechnung binnen vier Monaten nach der Beschlußfassung im Internet zu verlautbaren.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR40178558","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 152","id":"NOR40192645","since":"2017-04-25","amended_by":"BGBl. I Nr. 53/2017"} -->
 
-**Vermögensanlage**
-§ 152. (1) Die zur Anlage verfügbaren Mittel des Versicherungsträgers sind grundsätzlich zinsenbringend anzulegen. Anlagesicherheit und Liquidität haben Vorrang gegenüber der Erzielung eines angemessenen Ertrages. Die Mittel dürfen im Sinne der Anlagesicherheit unbeschadet des Abs. 3 und des § 153 nur angelegt werden:
+**Schulden-, Vermögens- und Liquiditätsmanagement**
+§ 152. (1) Der Versicherungsträger hat bei der Vermögensverwaltung sowie beim Schulden- und Liquiditätsmanagement die Grundsätze nach § 2a des Bundesfinanzierungsgesetzes sinngemäß anzuwenden. Die zur Anlage verfügbaren Mittel des Versicherungsträgers sind grundsätzlich zinsbringend anzulegen. Anlagesicherheit und Liquidität haben Vorrang gegenüber der Erzielung eines angemessenen Ertrages. Die Mittel dürfen im Sinne der Anlagesicherheit unbeschadet des Abs. 3 und des § 153 nur angelegt werden:
 - 1. in verzinslichen Schuldverschreibungen (verzinslichen Wertpapieren), die in Euro von Mitgliedstaaten (bzw. deren Teilstaaten, Bundesländern, Provinzen) des EWR begeben wurden, deren Bonität als zweifelsfrei vorhanden erachtet wird, oder
 - 2. in verzinslichen Schuldverschreibungen, die in Euro von Kreditinstituten begeben wurden, deren Bonität als zweifelsfrei vorhanden erachtet wird und die ihren Sitz in einem Mitgliedstaat des EWR haben, oder
 - 3. in auf Euro lautenden Einlagen bei Kreditinstituten, deren Bonität als zweifelsfrei vorhanden erachtet wird und die ihren Sitz in einem Mitgliedstaat des EWR haben, oder
