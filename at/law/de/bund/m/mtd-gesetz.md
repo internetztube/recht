@@ -122,7 +122,8 @@ Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssi
 (6) Der (Die) Antragsteller(in) hat
 - 1. einen Nachweis der Staatsangehörigkeit,
 - 2. den Qualifikationsnachweis, den Nachweis über die Berufsberechtigung im Herkunftsstaat und gegebenenfalls den Nachweis über erworbene Berufserfahrung,
-(Anm.: Z 3 und 4 aufgehoben durch BGBl. I Nr. 185/2013)
+- 3. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung,
+- 4. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit,
 - 4a. eine Bescheinigung der zuständigen Behörde des Herkunftstaats, dass die Berufsausübung nicht vorübergehend oder endgültig untersagt wurde, und
 - 5. einen Nachweis eines Wohnsitzes oder eines (einer) Zustellungsbevollmächtigten in Österreich
 vorzulegen. Über eine Änderung des Wohnsitzes oder des (der) Zustellungsbevollmächtigten (Z 5) hat der (die) Antragsteller(in) die Behörde umgehend zu benachrichtigen.
@@ -842,6 +843,6 @@ Ergänzungsausbildung und prüfung“ außer Kraft.
 (19) Mit 18. Jänner 2016 treten
 - 1. das Inhaltsverzeichnis, § 1a samt Überschrift, § 6b Abs. 1 und 5, Abs. 6 Z 4 und 4a, Abs. 7, 10 und 11, §§ 6f und 6g samt Überschriften, § 8a Abs. 2 Z 2 bis 4, § 8b samt Überschrift; § 8c und § 12 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2016 in Kraft und
 - 2. § 35a samt Überschrift außer Kraft.
-(21) Mit 1. Jänner 2018 treten
-- 1. § 3 Abs. 1, § 6f Abs. 2, § 7a, § 8a Abs. 9, § 8b Abs. 2, § 12 Abs. 2 und 3 und § 34c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2016 in Kraft sowie
-- 2. § 8 Abs. 3 und § 12 Abs. 4 außer Kraft.
+(21) Mit 1. Juli 2018 treten
+- 1. § 3 Abs. 1, § 6f Abs. 2, § 7a, § 8a Abs. 9, § 8b Abs. 2, § 12 Abs. 2 und 3 und die Überschrift zu § 34c in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2016 in Kraft sowie § 34c in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2017 in Kraft und
+- 2. § 6b Abs. 6 Z 3 und 4, § 8 Abs. 3 und § 12 Abs. 4 außer Kraft.
