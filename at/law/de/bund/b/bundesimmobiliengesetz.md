@@ -2692,12 +2692,12 @@ betraut.
 2 mit Ausnahme jener Teilfläche des Grundstückes Nr. 1086/2 der als „Alpengarten“ bezeichnet wird.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40165367","since":"2014-10-31","amended_by":"BGBl. I Nr. 75/2014"} -->
+<!-- {"label":"Anl. 2","id":"NOR40192422","since":"2017-04-25","amended_by":"BGBl. I Nr. 55/2017"} -->
 
 **ANLAGE B zu Art. 1**
 **HISTORISCHE OBJEKTE**
 **Anlage B**
-(Anm.: Anlage B und Änderungen BGBl. I Nr. 71/2003, BGBl. I Nr. 86/2004, BGBl. I Nr. 144/2005 und BGBl. I Nr. 75/2014 als PDF dokumentiert)
+(Anm.: Anlage B und Änderungen BGBl. I Nr. 71/2003, BGBl. I Nr. 86/2004, BGBl. I Nr. 144/2005, BGBl. I Nr. 75/2014 und BGBl. I Nr. 55/2017 als PDF dokumentiert)
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40044046","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
