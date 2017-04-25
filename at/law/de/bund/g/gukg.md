@@ -25,7 +25,7 @@ language_status: "official"
 - 3. die Pflegeassistenz.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40097122","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40192700","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 **Allgemeines**
 § 2. (1) Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter. Die weibliche Form von „Krankenpfleger“ lautet „Krankenschwester“.
@@ -67,7 +67,7 @@ nicht berührt.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 57/2008)
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40185019","since":"2016-09-01","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 3a","id":"NOR40192701","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 **Sozialbetreuungsberufe – Basisversorgung**
 § 3a. (1) Angehörige von Sozialbetreuungsberufen nach der Vereinbarung gemäß Artikel 15a Bundes-Verfassungsgesetz (B-VG) zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, BGBl. I Nr. 55/2005, die
@@ -175,7 +175,7 @@ Einsicht in die Pflegedokumentation zu gewähren und gegen Kostenersatz die Hers
 (2) Die Anzeigepflicht besteht nicht, wenn die Anzeige in den Fällen schwerer Körperverletzung eine Tätigkeit der Gesundheits- und Krankenpflege beeinträchtigte, deren Wirksamkeit eines persönlichen Vertrauensverhältnisses bedarf. In diesem Fall hat der Angehörige des Gesundheits- und Krankenpflegeberufes die betroffene Person über bestehende anerkannte Opferschutzeinrichtungen zu informieren.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12143566","since":"1999-07-23","amended_by":"BGBl. I Nr. 116/1999"} -->
+<!-- {"label":"§ 8","id":"NOR40192702","since":"2017-04-25"} -->
 
 **Meldepflicht**
 § 8. (1) Angehörige der Gesundheits- und Krankenpflegeberufe sind ermächtigt, persönlich betroffenen Personen, Behörden oder öffentlichen Dienststellen Mitteilung zu machen, wenn sich in Ausübung ihres Berufes der Verdacht ergibt, daß
@@ -483,7 +483,7 @@ insbesondere bei Nierenersatztherapie und Entgiftungsverfahren, ausgenommen Setz
 (2) Die Stomaversorgung und -beratung umfasst neben der Wundversorgung die individuelle Pflege von Patienten mit Stoma, Inkontinenzleiden, Fisteln und sekundär heilenden Wunden.
 
 ## § 22b
-<!-- {"label":"§ 22b","id":"NOR40185066","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 22b","id":"NOR40192703","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 **Hospiz- und Palliativversorgung**
 § 22b. (1) Die Hospiz- und Palliativversorgung umfasst die Pflege und Begleitung von Menschen mit einer fortschreitenden unheilbaren und/oder lebensbedrohlichen Erkrankung und von sterbenden Menschen sowie von deren An- und Zugehörigen vor dem Hintergrund eines umfassenden bio-psycho-sozialen Verständnisses von Krankheit unter Wahrung des Selbstbestimmungsrechts und Berücksichtigung des Patientenwillens mit dem Ziel, die Lebensqualität zu verbessern, insbesondere
@@ -508,7 +508,7 @@ insbesondere bei Nierenersatztherapie und Entgiftungsverfahren, ausgenommen Setz
 - 6. das Monitoring der medikamentösen Symptombehandlung.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12140594","since":"1997-09-01"} -->
+<!-- {"label":"§ 23","id":"NOR40192704","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 **Lehraufgaben**
 § 23. Lehraufgaben umfassen
@@ -516,7 +516,7 @@ insbesondere bei Nierenersatztherapie und Entgiftungsverfahren, ausgenommen Setz
 - 2. Leitung von Gesundheits- und Krankenpflegeschulen, von Sonderausbildungen und von Pflegehilfelehrgängen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12140595","since":"1997-09-01"} -->
+<!-- {"label":"§ 24","id":"NOR40192705","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 § 24. (1) Die Lehrtätigkeit in der Gesundheits- und Krankenpflege umfaßt die Planung, Durchführung und Auswertung des theoretischen und praktischen Unterrichts an Gesundheits- und Krankenpflegeschulen, an Pflegehilfelehrgängen, an sonstigen Ausbildungsgängen, in denen Gesundheits- und Krankenpflege gelehrt wird, sowie im Rahmen der Fort-, Weiter- und Sonderausbildung.
 (2) Hiezu zählen insbesondere:
@@ -527,7 +527,7 @@ insbesondere bei Nierenersatztherapie und Entgiftungsverfahren, ausgenommen Setz
 - 5. pädagogische Betreuung der Auszubildenden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12140596","since":"1997-09-01"} -->
+<!-- {"label":"§ 25","id":"NOR40192706","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 § 25. (1) Die Leitung von
 - 1. Gesundheits- und Krankenpflegeschulen,
@@ -572,7 +572,7 @@ umfaßt die Verantwortung für die Qualität der Pflege und für die Organisatio
 - 2. wenn nach der Eigenart der strafbaren Handlung und nach der Persönlichkeit des Verurteilten die Begehung der gleichen oder einer ähnlichen strafbaren Handlung bei Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege zu befürchten ist.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40185029","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 28","id":"NOR40192707","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 **Qualifikationsnachweis – Inland**
 § 28. (1) Als Qualifikationsnachweis gilt ein Diplom über eine mit Erfolg abgeschlossene Ausbildung an
@@ -596,7 +596,7 @@ Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssi
 zu enthalten.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40179687","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 28a","id":"NOR40192708","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 **EWR-Anerkennung**
 § 28a. (1) Der Bundesminister für Gesundheit hat von einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft im gehobenen Dienst für Gesundheits- und Krankenpflege ausgestellte Qualifiaktionsnachweise gemäß §§ 29 oder 30 auf Antrag als Qualifiktionsnachweise im entsprechenden gehobenen Dienst für Gesundheits- und Krankenpflege anzuerkennen.
@@ -643,7 +643,7 @@ nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dien
 (2) Der Bundesminister für Gesundheit, Familie und Jugend hat durch Verordnung nähere Bestimmungen über die gemäß Abs. 1 Z 1 bis 6 anzuerkennenden Qualifikationsnachweise festzulegen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40179689","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 30","id":"NOR40192710","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 **EWR-Qualifikationsnachweise – Spezial-, Lehr- und Führungsaufgaben**
 § 30. (1) Als Qualifikationsnachweise
@@ -663,7 +663,7 @@ sind Qualifikationsnachweise gemäß § 28a Abs. 1 und 2 nach den Bestimmungen d
 (5) Nähere Vorschriften über die Zulassung zu sowie Durchführung und Bewertung von Anpassungslehrgang und Eignungsprüfung hat der Bundesminister für Gesundheit, Familie und Jugend durch Verordnung festzulegen.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40179699","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 30a","id":"NOR40192711","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 **EWR-Anerkennung – Partieller Zugang**
 § 30a. (1) Der Bundesminister für Gesundheit hat auf entsprechenden Antrag im Einzelfall Personen, die in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft einen Qualifikationsnachweis in einer Spezialaufgabe ohne Grundausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege erworben haben und in diesem Staat ohne Einschränkung zur Ausübung der beruflichen Tätigkeit qualifiziert sind, einen partiellen Zugang zu einer Berufstätigkeit in der entsprechenden Spezialaufgabe zu gewähren, wenn folgende Bedingungen erfüllt sind:
@@ -710,7 +710,7 @@ gelegen ist, zu beantragen.
 - 2. erfolgreiche Absolvierung eines Praktikums oder mehrerer Praktika an einer Schule für Gesundheits- und Krankenpflege.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40097143","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 33","id":"NOR40192843","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 **Ergänzungsausbildung und -prüfung**
 § 33. (1) Über die Zulassung der Nostrifikanten zur ergänzenden Ausbildung gemäß § 32 Abs. 8 entscheidet die Aufnahmekommission gemäß § 55 Abs. 1.
@@ -752,7 +752,7 @@ zu beschränken.
 - 2. die Pflegequalität und Pflegekontinuität nach Maßgabe der Struktur der Einrichtung und des Pflege- und Betreuungsbedarfs der Patienten, Klienten oder pflegebedürftigen Menschen gewährleisten.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40155730","since":"2014-01-01","amended_by":"BGBl. I Nr. 185/2013"} -->
+<!-- {"label":"§ 36","id":"NOR40193103","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 **Freiberufliche Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege**
 § 36. (1) Die beabsichtigte Aufnahme einer freiberuflichen Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege ist der auf Grund des in Aussicht genommenen Berufssitzes zuständigen Bezirksverwaltungsbehörde zu melden, wobei folgende Unterlagen vorzulegen sind:
@@ -782,7 +782,7 @@ zu informieren. Im Rahmen der Aufklärung über die Kosten der Betreuung und Pfl
 (5) Für die vorübergehende Erbringung von Dienstleistungen im gehobenen Dienst für Gesundheits- und Krankenpflege ist die Begründung eines Berufssitzes in Österreich nicht erforderlich.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12140609","since":"1997-09-01"} -->
+<!-- {"label":"§ 38","id":"NOR40193106","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 **Werbebeschränkung**
 § 38. Im Zusammenhang mit der freiberuflichen Berufsausübung und der Berufsausübung gemäß § 35 Abs. 1 Z 6 ist eine dem beruflichen Ansehen abträgliche, insbesondere jede vergleichende, diskriminierende oder unsachliche Anpreisung oder Werbung verboten.
@@ -874,7 +874,7 @@ ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gem
 - 19. Berufsspezifische Rechtsgrundlagen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40049969","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
+<!-- {"label":"§ 43","id":"NOR40193105","since":"2017-04-25"} -->
 
 **Praktische Ausbildung in der allgemeinen Gesundheits- und Krankenpflege**
 § 43. (1) Die praktische Ausbildung in der allgemeinen Gesundheits- und Krankenpflege ist an
@@ -1115,7 +1115,7 @@ festzulegen.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12140632","since":"1997-09-01"} -->
+<!-- {"label":"§ 61","id":"NOR40193107","since":"2017-04-25"} -->
 
 **Diplom**
 § 61. Personen, die die Diplomprüfung gemäß § 58 Abs. 5 mit Erfolg abgelegt haben, ist ein Diplom, in dem der Prüfungserfolg sowie die Berufsbezeichnung „Diplomierte Gesundheits- und Krankenschwester“/“Diplomierter Gesundheits- und Krankenpfleger“ anzuführen sind, auszustellen.
@@ -1175,7 +1175,7 @@ erfolgreich absolviert wurden, sind auf die entsprechenden Prüfungen und Prakti
 (Anm.: Abs. 9 aufgehoben durch BGBl. I Nr. 6/2004)
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR40185037","since":"2017-01-01","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 65a","id":"NOR40193108","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 **Anerkennung – Lehr- und Führungsaufgaben**
 § 65a. (1) Der Bundesminister für Gesundheit hat durch Verordnung
@@ -1192,7 +1192,7 @@ als Ausbildung für Lehraufgaben bzw. für Führungsaufgaben gemäß § 17 anzue
 von der jeweiligen Ausbildungseinrichtung innerhalb von vier Wochen nach deren Inkrafttreten zur Kenntnis zu bringen.
 
 ## § 65c
-<!-- {"label":"§ 65c","id":"NOR40185038","since":"2017-01-01","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 65c","id":"NOR40193109","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 **Gesundheits- und Krankenpflege-Beirat**
 § 65c. (1) Beim Bundesministerium für Gesundheit ist ein Gesundheits- und Krankenpflege-Beirat einzurichten, der insbesondere folgende Aufgaben wahrnimmt:
@@ -1359,7 +1359,7 @@ zu erlassen.
 (2) Hinsichtlich der praktischen Ausbildung gilt § 43 mit der Maßgabe, daß auch Tätigkeiten gemäß § 18 unter Anleitung und Aufsicht der Lehr- und Fachkräfte durchgeführt werden dürfen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12140648","since":"1997-09-01"} -->
+<!-- {"label":"§ 77","id":"NOR40193112","since":"2017-04-25"} -->
 
 § 77. Personen, die die Diplomprüfung mit Erfolg abgelegt haben, ist ein Diplom, in dem die Berufsbezeichnung „Diplomierte Kinderkrankenschwester“/“Diplomierter Kinderkrankenpfleger“ anzuführen ist, auszustellen.
 
@@ -1378,7 +1378,7 @@ zu erlassen.
 (2) Hinsichtlich der praktischen Ausbildung gilt § 43 mit der Maßgabe, daß auch Tätigkeiten gemäß § 19 unter Anleitung und Aufsicht der Lehr- und Fachkräfte durchgeführt werden dürfen.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR12140651","since":"1997-09-01"} -->
+<!-- {"label":"§ 80","id":"NOR40193113","since":"2017-04-25"} -->
 
 § 80. Personen, die die Diplomprüfung mit Erfolg abgelegt haben, ist ein Diplom, in dem die Berufsbezeichnung „Diplomierte psychiatrische Gesundheits- und Krankenschwester“/“Diplomierter psychiatrischer Gesundheits- und Krankenpfleger“ anzuführen ist, auszustellen.
 
@@ -1566,7 +1566,7 @@ gelten die Regelungen über die Ausbildung in der Pflegeassistenz bzw. Pflegefac
 (5) Die Erfüllung der auferlegten Bedingungen ist vom Landeshauptmann im Nostrifikationsbescheid einzutragen. Die Berechtigung zur Ausübung der Pflegeassistenz bzw. Pflegefachassistenz entsteht erst mit Eintragung.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40185049","since":"2016-09-01","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 90","id":"NOR40193114","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 **Berufsausübung**
 § 90. (1) Eine Berufsausübung in der Pflegeassistenz bzw. Pflegefachassistenz kann im Dienstverhältnis
@@ -1655,7 +1655,7 @@ durchzuführen, welche die zur praktischen Unterweisung notwendigen Voraussetzun
 - 4. in begründeten Ausnahmefällen.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40185055","since":"2016-09-01","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 100","id":"NOR40193115","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 **Prüfungen**
 § 100. (1) Während der gesamten Ausbildungszeit haben sich die Lehr- und Fachkräfte laufend vom Ausbildungserfolg der Auszubildenden zu überzeugen.
@@ -1673,7 +1673,7 @@ durchzuführen, welche die zur praktischen Unterweisung notwendigen Voraussetzun
 (2) Personen, die die kommissionelle Abschlussprüfung in der Pflegefachassistenz gemäß § 100 Abs. 3 mit Erfolg abgelegt haben, ist ein Diplom, in dem der Prüfungserfolg sowie die Berufsbezeichnung „Pflegefachassistentin“/„Pflegefachassistent“ anzuführen sind, auszustellen.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR40185057","since":"2016-09-01","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 104","id":"NOR40193110","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 **Ausbildungs- und Prüfungsverordnung**
 § 104. Der Bundesminister für Gesundheit hat nähere Bestimmungen über die Ausbildung in den Pflegeassistenzberufen, insbesondere über
@@ -1721,7 +1721,7 @@ innerhalb von jeweils fünf Jahren Fortbildungen in der Dauer von mindestens 40 
 (2) Über den Besuch einer Fortbildung ist eine Bestätigung auszustellen.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40185061","since":"2016-09-01","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 105","id":"NOR40193116","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 **4. Hauptstück**
 **Strafbestimmungen**
@@ -1757,7 +1757,7 @@ sind zur Ausübung der allgemeinen Gesundheits- und Krankenpflege im Rahmen von 
 festzulegen.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40078473","since":"2006-01-01","amended_by":"BGBl. I Nr. 90/2006"} -->
+<!-- {"label":"§ 108","id":"NOR40193117","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 § 108. (1) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, die auf Grund § 57b Krankenpflegegesetz eine Sonderausbildung für Spezialaufgaben erfolgreich absolviert haben, sind berechtigt, die entsprechenden Spezialaufgaben auszuüben.
 (2) Der Landeshauptmann hat Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege, die in den letzten acht Jahren vor Inkrafttreten dieses Bundesgesetzes mindestens fünf Jahre vollbeschäftigt oder entsprechend länger bei Teilzeitbeschäftigung Spezialaufgaben nach dem Krankenpflegegesetz ausgeübt haben, ohne eine entsprechende Sonderausbildung absolviert zu haben, auf Antrag eine Bestätigung über die absolvierte Berufspraxis auszustellen. Diese Bestätigung berechtigt zur Ausübung der entsprechenden Spezialaufgaben.
@@ -1873,8 +1873,16 @@ unterbrochen haben, sind unter der Voraussetzung der erfolgreichen Absolvierung 
 (2) Die mit Ablauf des 30. Juni 2015 anhängigen Verfahren gemäß § 65b sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
 (3) Für Personen, die vor dem 1. Jänner 2014 die Aussetzung des Verfahrens gemäß § 28a Abs. 7 in der Fassung vor der Novelle BGBl. I Nr. 185/2013 beantragt haben, gilt § 28 Abs. 7 zweiter bis vierter Satz in der Fassung vor der Novelle BGBl. I Nr. 185/2013.
 
+## § 116b
+<!-- {"label":"§ 116b","id":"NOR40193118","since":"2017-04-25","amended_by":"BGBl. I Nr. 87/2016"} -->
+
+§ 116b. (1) Personen, die am 1. Jänner 2018 zur Berufsausübung in einem Gesundheits- und Krankenpflegeberuf nach den Bestimmungen dieses Bundesgesetzes berechtigt sind, haben sich bis 31. Dezember 2018 bei der Registrierungsbehörde gemäß § 4 GBRG registrieren zu lassen.
+(2) Berufsausweise gemäß § 10, die Angehörigen der Gesundheits- und Krankenpflegeberufe vor dem 1. Jänner 2018 ausgestellt wurden, verlieren mit Ausstellung eines Berufsausweises nach dem Gesundheitsberuferegister-Gesetz, spätestens aber mit Ablauf des 31. März 2019, ihre Gültigkeit.
+____________
+(Anm.: Diese Fassung ergibt sich aus dem Fehlen eines Inkrafttretensdatums in § 36 Abs. 21 idF BGBl. I Nr. 54/2017, dürfte jedoch nicht der gesetzgeberischen Absicht entsprechen, vgl. Erläuterungen zu den Parlamentarischen Materialien.)
+
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40185634","since":"2016-09-28","amended_by":"BGBl. I Nr. 87/2016"} -->
+<!-- {"label":"§ 117","id":"NOR40193111","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 **Inkrafttreten**
 § 117. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
