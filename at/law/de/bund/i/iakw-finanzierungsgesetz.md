@@ -76,6 +76,13 @@ Dies gilt auch für Sonderzahlungen.
 (2) Die Übertragung gemäß Abs. 1 hat zur Voraussetzung, daß die Stadt Wien sich gegenüber dem Bund verpflichtet, zu den Kosten der Planung und Errichtung der Ausstellungshalle nach Maßgabe des Baufortschrittes einen Beitrag von 35 vom Hundert zu leisten.
 (3) § 5 Abs. 1 gilt auch für die in Abs. 1 bezeichneten Aufgaben.
 
+## § 6b
+<!-- {"label":"§ 6b","id":"NOR40191807","since":"2017-04-25","amended_by":"BGBl. I Nr. 46/2017"} -->
+
+§ 6b. (1) Der Bund hat Planung, Errichtung, Erhaltung, Verwaltung, Betrieb und Finanzierung eines Außenumbaus im Bereich des Österreichischen Konferenzzentrums mit Herstellungskosten von höchstens 32 Millionen Euro der Aktiengesellschaft gemäß § 1 gegen Kostenersatz, soweit diese Kosten nicht durch eigene Einnahmen abgedeckt werden können, zu übertragen.
+(2) Die Übertragung gemäß Abs. 1 hat zur Voraussetzung, dass die Stadt Wien sich gegenüber dem Bund verpflichtet, zu den Kosten der Planung und Errichtung des Außenumbaus nach Maßgabe des Baufortschrittes einen Beitrag von 35 vom Hundert zu leisten.
+(3) § 5 Abs. 1 gilt auch für die in Abs. 1 bezeichneten Aufgaben.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12007539","since":"1985-07-01","amended_by":"BGBl. Nr. 223/1985"} -->
 
