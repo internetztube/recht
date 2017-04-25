@@ -23,7 +23,7 @@ language_status: "official"
 (3) Die Apothekerkammer ist berechtigt, das Bundeswappen mit der Aufschrift „Österreichische Apothekerkammer“ zu führen. Die Landesgeschäftsstellen haben in der Aufschrift auf ihren Wirkungsbereich hinzuweisen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40179679","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40192334","since":"2017-04-25","amended_by":"BGBl. I Nr. 48/2017"} -->
 
 **Eigener Wirkungsbereich**
 § 2. (1) Die Apothekerkammer ist berufen, die gemeinsamen beruflichen, wirtschaftlichen und sozialen Belange der selbständigen und angestellten Apotheker wahrzunehmen und zu fördern, die Berufsausübung näher zu regeln, das Standesansehen zu wahren und die Berufspflichten zu überwachen.
@@ -44,6 +44,7 @@ language_status: "official"
 - 2. Funktionsgebührenrichtlinie,
 - 3. Dienstordnung,
 - 4. Umlagenordnung,
+- 4a. Haushaltsordnung,
 - 5. nähere Vorschriften über die Berufsausübung (Berufsordnung),
 - 6. nähere Vorschriften über die Wahrung des Standesansehens (Disziplinarordnung)
 - 7. Fortbildungsrichtlinien,
@@ -67,13 +68,18 @@ language_status: "official"
 - 15. gemäß § 85a des Arzneimittelgesetzes, BGBl. Nr. 185/1983, auf Unterlassung zu klagen.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40179685","since":"2016-02-27","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 2a","id":"NOR40192335","since":"2017-04-25","amended_by":"BGBl. I Nr. 48/2017"} -->
 
 **Übertragener Wirkungsbereich**
 § 2a. (1) Im übertragenen Wirkungsbereich hat die Apothekerkammer folgende Aufgaben wahrzunehmen:
-- 1. die praktische Ausbildung der Apotheker, insbesondere das Prüfungsverfahren und die Abhaltung der Prüfung für den Apothekerberuf,
-- 1a. die Genehmigung der praktischen Ausbildung der Apotheker im Halbdienst gemäß § 5 Abs. 2 der Pharmazeutischen Fachkräfteverordnung,
-- 1b. die Genehmigung der Unterbrechung der praktischen Ausbildung der Apotheker gemäß § 5 Abs. 6 der Pharmazeutischen Fachkräfteverordnung,
+- 1. die fachliche Ausbildung der Apotheker, insbesondere das Prüfungsverfahren und die Abhaltung der Prüfung für den Apothekerberuf,
+- 1a. die Bewilligung der Ausbildung eines zweiten Aspiranten, gemäß § 4 Abs. 3a der Pharmazeutischen Fachkräfteverordnung,
+- 1b. die Genehmigung der fachlichen Ausbildung der Apotheker im Halbdienst gemäß § 5 Abs. 2 der Pharmazeutischen Fachkräfteverordnung,
+- 1c. die Genehmigung der Unterbrechung der fachlichen Ausbildung der Apotheker gemäß § 5 Abs. 6 der Pharmazeutischen Fachkräfteverordnung,
+- 1d. die Anrechnung von in einem anderen Mitgliedstaat des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft oder in einem Drittland absolvierter Berufspraktika auf die einjährige fachliche Ausbildung für den Apothekerberuf gemäß § 3a Abs. 1a Apothekengesetz und § 5 Abs. 8 Pharmazeutische Fachkräfteverordnung, BGBl. Nr. 40/1930,
+- 1e. die Untersagung einer erwerbsmäßigen weiteren Beschäftigung während der einjährigen fachlichen Ausbildung gemäß § 6 Abs. 2 Pharmazeutische Fachkräfteverordnung,
+- 1f. die Verweigerung der Bescheinigung des Zeugnisses über die in der Apotheke zugebrachte Ausbildungszeit eines Aspiranten gemäß § 7 Abs. 2 Pharmazeutische Fachkräfteverordnung,
+- 1g. die Abweisung eines Antrages auf Zulassung zur Ablegung der Fachprüfung für den Apothekerberuf gemäß § 9 Abs. 2 Pharmazeutische Fachkräfteverordnung,
 - 2. die Ausstellung der Apothekerausweise gemäß § 3e Abs. 1 Apothekengesetz, RGBl. Nr. 5/1907,
 - 3. die Verleihung des Staatlichen Apothekerdiploms gemäß § 3a Abs. 2 Apothekengesetz,
 - 4. die Erteilung der allgemeinen Berufsberechtigung gemäß § 3b Abs. 4 Apothekengesetz,
@@ -82,6 +88,7 @@ language_status: "official"
 - 6a. Durchführung von Meldeverfahren und Nachprüfung von Berufsqualifikationen bei der vorübergehenden Dienstleistungserbringung in Österreich gemäß § 3g und § 3h Apothekengesetz,
 - 6b. die Erteilung und Entgegennahme von Auskünften gemäß Artikel 56a der Richtlinie 2005/36/EG in der jeweils geltenden Fassung,
 - 6c. die Organisation und Durchführung der Eignungsprüfung gemäß § 3g Abs. 10 Apothekengesetz,
+- 6d. die Aufgaben im Zusammenhang mit dem Nachweis der Berufshaftpflichtversicherung der Apotheken gemäß § 4a Apothekengesetz,
 - 7. die Erteilung der Konzession zum Betrieb einer bestehenden öffentlichen Apotheke gemäß § 51 Abs. 4 Apothekengesetz,
 - 8. die Erteilung der Bewilligung zum Betrieb einer bestehenden Filialapotheke gemäß §§ 24, 53 iVm § 51 Apothekengesetz,
 - 9. die Genehmigung von Gesellschaftsverträgen sowie deren Änderungen gemäß § 12 Abs. 4 Apothekengesetz,
@@ -89,19 +96,18 @@ language_status: "official"
 - 11. die Bewilligung der Verlegung einer öffentlichen Apotheke, Filialapotheke gemäß § 24 Abs. 7 Apothekengesetz oder Anstaltsapotheke gemäß § 38 Apothekengesetz innerhalb des festgesetzten Standortes gemäß § 14 Abs. 1 Apothekengesetz,
 - 12. die Genehmigung von Pachtverträgen sowie deren Änderungen, Genehmigung des Pächters, allfällige Nachprüfung von bestehenden Pachtverträgen und Zurücknahme der Genehmigung gemäß § 17 Abs. 3 und 4 Apothekengesetz,
 - 13. die Genehmigung der Abstandnahme von der Verpachtungspflicht gemäß § 17 Abs. 6 Apothekengesetz,
-- 14. die Genehmigung des Leiters einer öffentlichen Apotheke gemäß § 17a Apothekengesetz,
-- 15. die Genehmigung des Leiters einer Anstaltsapotheke gemäß § 37 Apothekengesetz,
-- 16. die Entgegennahme der Namhaftmachung der Leiterbestellung bei vorübergehender Verhinderung des Konzessionsinhabers, Pächters oder verantwortlichen Leiters gemäß § 17b Apothekengesetz,
-- 17. die Ausstellung von Bestätigungen über erteilte Apothekenbetriebsberechtigungen,
+- 14. die Genehmigung des verantwortlichen Leiters einer öffentlichen Apotheke gemäß § 17a Apothekengesetz oder des stellvertretenden Leiters einer öffentlichen Apotheke gemäß § 17b Apothekengesetz,
+- 15. die Genehmigung des verantwortlichen Leiters einer Anstaltsapotheke gemäß § 37 Apothekengesetz oder des stellvertretenden Leiters einer Anstaltsapotheke gemäß § 38 in Verbindung mit § 17b Abs. 1 und 2 Apothekengesetz,
+- 16. die Entgegennahme der Namhaftmachung der Bestellung eines stellvertretenden Leiters bei vorübergehender Verhinderung des Konzessionsinhabers, Pächters oder verantwortlichen Leiters gemäß § 17b Apothekengesetz und gemäß § 38 in Verbindung mit § 17b Abs. 1 und 2 Apothekengesetz, 17. die Ausstellung von Bestätigungen über erteilte Apothekenbetriebsberechtigungen,
 - 18. die Ausstellung von Bescheinigungen gemäß Artikel 7 Abs. 2 lit. b und Artikel 50 der Richtlinie 2005/36/EG,
 - 18a. Durchführung von Aufgaben in Zusammenhang mit der Ausstellung der Europäischen Berufsausweise gemäß § 3c Abs. 15 bis 18 und § 3h Abs. 2 und 3 Apothekengesetz,
 - 18b. Verwaltungszusammenarbeit und Informationsaustausch mit den zuständigen Behörden der anderen Vertragsparteien des EWR-Abkommens gemäß § 3a Abs. 10a und 18, § 3b Abs. 3b, § 3c Abs. 10a, 13 und 18, § 3d Abs. 5, § 3g Abs. 13, 14 und 16 und § 3h Abs. 3 Apothekengesetz,
 - 19. die Ausstellung von Bestätigungen und Zeugnissen über Art und Dauer der beruflichen Tätigkeit oder fachlichen Verwendung sowie über Arbeitsverhältnisse im Apothekerberuf und von sonstigen Bescheinigungen und
 - 20. die Veröffentlichung der Fachinformationen der Arzneispezialitäten gemäß § 15 Abs. 6 Arzneimittelgesetz.
-(2) Für die in den Angelegenheiten gemäß Abs. 1 Z 1a, 1b, 2 bis 6, 7 bis 15, 17 bis 19 und 21 durchzuführenden Verfahren ist, soweit das Apothekengesetz nicht besondere Bestimmungen enthält, das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, anzuwenden.
+(2) Für die in den Angelegenheiten gemäß Abs. 1 Z 1a bis 1g, 2 bis 6, 6a bis 6d, 7 bis 15 und 17 bis 19 durchzuführenden Verfahren ist, soweit das Apothekengesetz nicht besondere Bestimmungen enthält, das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, anzuwenden.
 (3) Die Apothekerkammer kann nach Maßgabe einer von der Delegiertenversammlung zu erlassenden Bearbeitungsgebührenverordnung für die Verfahren gemäß Abs. 1 eine Bearbeitungsgebühr einheben.
 (4) Weiters obliegt der Apothekerkammer im übertragenen Wirkungsbereich die Erlassung folgender Vorschriften:
-- 1. ergänzende Richtlinien zur praktischen Ausbildung der Apotheker,
+- 1. ergänzende Richtlinien zur fachlichen Ausbildung der Apotheker,
 - 2. Apothekerausweisrichtlinie,
 - 3. Vorschriften über die Einhebung einer Bearbeitungsgebühr, die sich nach dem mit der Durchführung der Verfahren durchschnittlich verbundenen Personal- und Sachaufwand zu richten hat (Bearbeitungsgebührenverordnung),
 - 4. Verordnung über die Organisation und Durchführung der Prüfung ausreichender Deutschkenntnisse gemäß § 3 Abs. 4 und § 3b Abs. 2a Apothekengesetz, einschließlich eines für die Durchführung der Prüfung zu entrichtenden Prüfungsentgelts und
@@ -190,12 +196,13 @@ language_status: "official"
 (2) Für die Geschäftsführung der Apothekerkammer sind nähere Bestimmungen durch eine Geschäftsordnung zu treffen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40179681","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 10","id":"NOR40192336","since":"2017-04-25","amended_by":"BGBl. I Nr. 48/2017"} -->
 
 **Delegiertenversammlung**
 § 10. (1) Die Delegiertenversammlung besteht aus 72 Delegierten, welche je zur Hälfte von den beiden Abteilungen der Kammer zu wählen sind, sowie aus dem Präsidenten, den beiden Vizepräsidenten und den beiden Obmannstellvertretern.
 (2) Der Delegiertenversammlung obliegt
 - 1. die Erlassung einer Geschäftsordnung und deren Änderung,
+- 1a. die Erlassung einer Haushaltsordnung und deren Änderung,
 - 2. die Erlassung einer Umlagenordnung und deren Änderung,
 - 3. die Erlassung einer Datenschutzverordnung und deren Änderung,
 - 3a. die Erlassung von Vorschriften über die Einhebung einer Bearbeitungsgebühr,
@@ -204,13 +211,13 @@ language_status: "official"
 - 4b. die Erlassung der Apothekerausweisrichtlinie,
 - 5. die Erlassung einer Weiterbildungsordnung und deren Änderung,
 - 6. die Erlassung von Leitlinien zur Qualitätssicherung und deren Änderung,
-- 7. die Erlassung ergänzender Richtlinien über die praktische Ausbildung der Apotheker,
+- 7. die Erlassung ergänzender Richtlinien über die fachliche Ausbildung der Apotheker,
 - 8. die Beschlussfassung über Anträge auf Änderung der das Wahlverfahren regelnden Verordnung,
 - 9. die Erlassung einer Geschäftsordnung für die Landesgeschäftsstellen und deren Änderung,
 - 10. die Errichtung und Förderung gemeinsamer wirtschaftlicher Einrichtungen sowie von Wohlfahrts- und Unterstützungseinrichtungen,
 - 11. die Festsetzung der Höhe der Kammerumlage,
 - 12. die Genehmigung des Jahresvoranschlages und des Rechnungsabschlusses,
-- 13. die Erlassung einer Verordnung über die periodische Feststellung der Mandatszahlen der Abteilungsversammlungen,
+- 13. die Erlassung einer Verordnung über die Festlegung der Mandatszahlen gemäß § 38,
 - 14. die Erlassung einer Verordnung über die Organisation und Durchführung der Prüfung ausreichender Deutschkenntnisse gemäß § 2a Abs. 4 Z 4,
 - 15. die Erlassung einer Verordnung über die Organisation und Durchführung der Eignungsprüfung gemäß § 2a Abs. 4 Z 5 und,
 - 16. die Besorgung von sonstigen Angelegenheiten, die durch Gesetz oder Verordnung ausdrücklich der Delegiertenversammlung übertragen wurden.
@@ -228,7 +235,7 @@ language_status: "official"
 (2) Die Abteilungsversammlung ist von ihrem Obmann nach Bedarf, mindestens aber einmal jährlich einzuberufen. Die Geschäftsordnung kann die Anzahl der Abteilungsversammlungen begrenzen. Den Vorsitz führt der Obmann und im Falle seiner Verhinderung der Obmannstellvertreter.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40023331","since":"2001-09-01"} -->
+<!-- {"label":"§ 12","id":"NOR40192337","since":"2017-04-25","amended_by":"BGBl. I Nr. 48/2017"} -->
 
 **Kammervorstand**
 § 12. (1) Der Kammervorstand besteht aus dem Präsidenten, den Vizepräsidenten und jeweils 17 Mitgliedern aus der Abteilung der selbständigen Apotheker und der Abteilung der angestellten Apotheker.
@@ -247,12 +254,12 @@ language_status: "official"
 - 12. die Vergabe von Standesauszeichnungen und
 - 13. die Besorgung von Angelegenheiten, die durch Gesetz oder Verordnung ausdrücklich dem Kammervorstand übertragen wurden.
 (3) Der Kammervorstand wird vom Präsidenten nach Bedarf, mindestens jedoch zweimal jährlich einberufen. Weiters ist der Kammervorstand einzuberufen, wenn mindestens ein Drittel der Mitglieder des Kammervorstandes dies schriftlich unter Angabe des Grundes verlangt. Den Vorsitz führt der Präsident, im Falle seiner Verhinderung ein Vizepräsident.
-(4) Der Kammervorstand ist beschlussfähig, wenn die Mitglieder ordnungsgemäß geladen wurden und der Präsident oder ein Vizepräsident sowie mindestens die Hälfte der Mitglieder der beiden Abteilungsversammlungen anwesend oder vertreten, mindestens jedoch ein Drittel der Stimmberechtigten jeder Abteilung persönlich anwesend sind.
+(4) Der Kammervorstand ist beschlussfähig, wenn die Mitglieder ordnungsgemäß geladen wurden und der Präsident oder ein Vizepräsident sowie mindestens die Hälfte der Mitglieder der beiden Abteilungsausschüsse anwesend oder vertreten, mindestens jedoch ein Drittel der Stimmberechtigten jeder Abteilung persönlich anwesend sind.
 (5) Mitglieder können bei ihrer Verhinderung ein anderes Mitglied aus der Abteilung, der das verhinderte Mitglied als selbständiger oder angestellter Apotheker angehört, zur Vertretung bevollmächtigen. Einem Mitglied darf jeweils nur eine einzige Vollmacht erteilt werden.
 (6) Der Kammervorstand fasst seine Beschlüsse mit einfacher Mehrheit, in den Angelegenheiten gemäß Abs. 2 Z 1 bis 5 jedoch mit Zweidrittelmehrheit. Der Präsident stimmt nicht mit.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40150112","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 13","id":"NOR40192338","since":"2017-04-25","amended_by":"BGBl. I Nr. 48/2017"} -->
 
 **Abteilungsausschüsse**
 § 13. (1) Die Mitglieder des Kammervorstandes einer Abteilung sowie der Obmann bilden den Abteilungsausschuss. Den Abteilungsausschüssen der selbständigen Apotheker und der angestellten Apotheker obliegt
@@ -264,7 +271,7 @@ language_status: "official"
 - 6. die Wahl und Abwahl von Mitgliedern des Kontrollausschusses,
 - 7. die Nominierung von Mitgliedern in ständige Arbeitsgruppen und Fachausschüsse und
 - 8. die Besorgung von Angelegenheiten, die den Abteilungsausschüssen ausdrücklich übertragen wurden.
-(2) Die Abteilungsausschüsse werden vom zuständigen Obmann nach Bedarf, mindestens jedoch zweimal jährlich einberufen. Die Geschäftsordnung kann die Anzahl der Sitzungen der Abteilungsausschüsse begrenzen. Der Abteilungsausschuss ist beschlussfähig, wenn mindestens die Hälfte der Mitglieder persönlich anwesend ist. § 12 Abs. 5 gilt sinngemäß.
+(2) Die Abteilungsausschüsse werden vom zuständigen Obmann nach Bedarf, mindestens jedoch zweimal jährlich einberufen. Die Geschäftsordnung kann die Anzahl der Sitzungen der Abteilungsausschüsse begrenzen. Der Abteilungsausschuss ist beschlussfähig, wenn mindestens die Hälfte der Mitglieder anwesend oder vertreten, mindestens jedoch ein Drittel der Stimmberechtigten persönlich anwesend ist. § 12 Abs. 5 gilt sinngemäß.
 (3) Der Obmann des Abteilungsausschusses leitet die Sitzung, im Falle seiner Verhinderung der Obmannstellvertreter. Beschlüsse werden mit einfacher Mehrheit, hinsichtlich der Abwahl der Obmänner und Obmannstellvertreter sowie der Abwahl von Mitgliedern des Kontrollausschusses mit Zweidrittelmehrheit gefasst.
 
 ## § 14
@@ -374,11 +381,11 @@ Aufwandsentschädigungen in Form von pauschaliertem Auslagenersatz und Funktions
 (3) Der Verlust der Mitgliedschaft zur Apothekerkammer bewirkt gleichzeitig den Verlust aller Funktionen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40120717","since":"2011-01-01","amended_by":"BGBl. I Nr. 78/2010"} -->
+<!-- {"label":"§ 23","id":"NOR40192339","since":"2017-04-25","amended_by":"BGBl. I Nr. 48/2017"} -->
 
 **Vertrauensentzug**
 § 23. (1) Einem gewählten Einzelorgan (Präsident, Vizepräsident, Obmannstellvertreter sowie Präsident und Vizepräsident einer Landesgeschäftsstelle) kann auf Grund schwerwiegender Verfehlungen und Mängel im Zusammenhang mit der Amtsführung das Vertrauen entzogen werden. Damit endet die Funktion des Einzelorgans.
-(2) Beschlüsse über den Vertrauensentzug sind hinsichtlich des Präsidenten mit Zweidrittelmehrheit aller Vorstandsmitglieder und Mitglieder der Delegiertenversammlung und mindestens einfacher Mehrheit jeder Abteilung zu fassen, hinsichtlich der Vizepräsidenten und Obmannstellvertreter mit Zweidrittelmehrheit des Abteilungsausschusses, welchem sie angehören, hinsichtlich eines Präsidenten oder Vizepräsidenten einer Landesgeschäftsstelle mit Zweidrittelmehrheit aller Vorstandsmitglieder der Landesgeschäftsstelle und Mitglieder der Delegiertenversammlung der Landesgeschäftsstelle und mindestens einfacher Mehrheit jeder Abteilung der Landesgeschäftsstelle.
+(2) Beschlüsse über den Vertrauensentzug sind hinsichtlich des Präsidenten mit Zweidrittelmehrheit aller Vorstandsmitglieder und Mitglieder der Delegiertenversammlung und mindestens einfacher Mehrheit jeder Abteilung zu fassen, hinsichtlich der Vizepräsidenten und Obmannstellvertreter mit Zweidrittelmehrheit aller Mitglieder des Abteilungsausschusses, welchem sie angehören, hinsichtlich eines Präsidenten oder Vizepräsidenten einer Landesgeschäftsstelle mit Zweidrittelmehrheit aller Vorstandsmitglieder der Landesgeschäftsstelle und Mitglieder der Delegiertenversammlung der Landesgeschäftsstelle und mindestens einfacher Mehrheit jeder Abteilung der Landesgeschäftsstelle.
 (3) Vor einer Beschlussfassung über den Vertrauensentzug muss der Disziplinarrat der Apothekerkammer binnen sechs Wochen feststellen, ob die behaupteten Verfehlungen und Mängel im Zusammenhang mit der Amtsführung des Einzelorgans stehen. Verneint der Disziplinarrat das Vorliegen eines Zusammenhangs mit der Amtsführung, ist ein Vertrauensentzug nicht zulässig.
 (4) Nähere Bestimmungen über den Vertrauensentzug sowie über die erforderlichen Nachwahlen sind in der Wahlordnung zu regeln.
 
@@ -414,11 +421,11 @@ zu enthalten.
 (2) Die Delegiertenversammlung kann Leitlinien zur Qualitätssicherung im Apothekerberuf beschließen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40023346","since":"2001-09-01"} -->
+<!-- {"label":"§ 27","id":"NOR40192340","since":"2017-04-25","amended_by":"BGBl. I Nr. 48/2017"} -->
 
 **Weiterbildung**
 § 27. (1) Die Delegiertenversammlung kann nähere Bestimmungen über die Einführung, den Inhalt, die Dauer, den erfolgreichen Abschluss der Weiterbildung der Apotheker in öffentlichen Apotheken und Krankenhausapotheken, die Anforderungen an Weiterbildungsstätten und über die Berechtigung zur Führung zusätzlicher Berufsbezeichnungen sowie über die Einrichtung von Prüfungs- und Weiterbildungskommissionen bei der Apothekerkammer erlassen.
-(2) Die Delegiertenversammlung kann weiters Richtlinien über die praktische Ausbildung der Apotheker in den Apotheken erlassen.
+(2) Die Delegiertenversammlung kann weiters Richtlinien über die fachliche Ausbildung der Apotheker in den Apotheken erlassen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40114590","since":"2010-01-01","amended_by":"BGBl. I Nr. 145/2009"} -->
@@ -452,7 +459,7 @@ zu enthalten.
 (3) Jede wahlwerbende Gruppe, deren Wahlvorschlag veröffentlicht wurde, kann einen Vertrauensmann in die Wahlkommission entsenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40192341","since":"2016-12-01","amended_by":"BGBl. I Nr. 48/2017"} -->
+<!-- {"label":"§ 32","id":"NOR40192357","since":"2017-04-25","amended_by":"BGBl. I Nr. 48/2017"} -->
 
 **Wahlverfahren**
 § 32. (1) Das Kammeramt hat für jeden Wahlkreis und Wahlkörper eine Wählerliste anzulegen.
@@ -582,10 +589,10 @@ Ist ein zum Tatbestand gehörender Erfolg erst nach Beendigung des disziplinäre
 (7) Endet die Funktion eines Mitgliedes vor Ablauf der Funktionsperiode, so ist für den Rest der Funktionsperiode ein neues Mitglied zu bestellen (Abs. 3). Bis zur Neubestellung tritt im laufenden Verfahren an die Stelle des bisherigen Mitgliedes sein jeweiliger Stellvertreter.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40150115","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 43","id":"NOR40192342","since":"2017-04-25","amended_by":"BGBl. I Nr. 48/2017"} -->
 
 **Disziplinaranwalt**
-§ 43. (1) Die Anzeige von Disziplinarvergehen sowie die Vertretung der Anzeige beim Disziplinarrat obliegt einem vom Kammervorstand zu bestellenden Disziplinaranwalt. Für den Fall seiner Verhinderung ist ein Stellvertreter zu bestellen. Disziplinaranwalt und Stellvertreter müssen rechtskundig sein.
+§ 43. (1) Die Anzeige von Disziplinarvergehen sowie die Vertretung der Anzeige beim Disziplinarrat obliegt einem vom Kammervorstand zu bestellenden Disziplinaranwalt. Für den Fall seiner Verhinderung ist ein Stellvertreter zu bestellen. Der Disziplinaranwalt und ein Stellvertreter werden vom Kammervorstand für eine Funktionsperiode von fünf Jahren bestellt. Neuerliche Bestellungen sind zulässig. Der Disziplinaranwalt und sein Stellvertreter müssen rechtskundig sein, sie dürfen dem Disziplinarrat nicht angehören.
 (2) Auf Weisung des Bundesministers für Gesundheit ist der Disziplinaranwalt verpflichtet, Disziplinaranzeige zu erstatten und Beschwerde zu erheben.
 
 ## § 44
@@ -692,10 +699,10 @@ Ist ein zum Tatbestand gehörender Erfolg erst nach Beendigung des disziplinäre
 § 55. Zivilrechtliche Ansprüche, die jemand aus dem Disziplinarvergehen des Beschuldigten ableitet, können nicht im Disziplinarverfahren geltend gemacht werden.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40095731","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 56","id":"NOR40192343","since":"2017-04-25","amended_by":"BGBl. I Nr. 48/2017"} -->
 
 **Zustellungen**
-§ 56. Zustellungen an den Beschuldigten sind nach Maßgabe des §§ 81 bis 83 StPO vorzunehmen. Der Einleitungsbeschluss und das Disziplinarerkenntnis sind dem Beschuldigten zu eigenen Handen zuzustellen. Ist ein Verteidiger bestellt, so ist nur an diesen zuzustellen.
+§ 56. Zustellungen an den Beschuldigten sind nach Maßgabe der §§ 81 bis 83 StPO vorzunehmen. Der Einleitungsbeschluss und das Disziplinarerkenntnis sind dem Beschuldigten zu eigenen Handen zuzustellen. Ist ein Verteidiger bestellt, so ist nur an diesen zuzustellen.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40150120","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
@@ -856,7 +863,7 @@ Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstg
 (2) Beschlüsse der Organe der Apothekerkammer, mit Ausnahme der Beschlüsse des Disziplinarrates, die gegen bestehende Vorschriften verstoßen, sind vom Bundesminister für Gesundheit aufzuheben. Die Apothekerkammer hat auf Verlangen der Aufsichtsbehörde die von ihr bezeichneten Beschlüsse vorzulegen. Gegen Bescheide des Bundesministers für Gesundheit steht der Österreichischen Apothekerkammer das Recht der Beschwerde an das Verwaltungsgericht des Landes zu.
 
 ## § 79c
-<!-- {"label":"§ 79c","id":"NOR40150128","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 79c","id":"NOR40192344","since":"2017-04-25","amended_by":"BGBl. I Nr. 48/2017"} -->
 
 **Rechtsakte im eigenen Wirkungsbereich**
 § 79c. (1) Die Apothekerkammer hat
@@ -864,6 +871,7 @@ Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstg
 - 2. die Funktionsgebührenrichtlinie,
 - 3. die Dienstordnung,
 - 4. die Umlagenordnung,
+- 4a. die Haushaltsordnung,
 - 5. die Berufsordnung,
 - 6. die Disziplinarordnung,
 - 7. die Fortbildungsrichtlinien,
@@ -879,10 +887,10 @@ nach Beschlussfassung der Aufsichtsbehörde vorzulegen.
 (7) Die Bestellung des Disziplinaranwaltes und seines Stellvertreters bedarf der Genehmigung des Bundesministers für Gesundheit. Die Genehmigung ist zu erteilen, wenn die Bestellung diesem Bundesgesetz nicht widerspricht.
 
 ## § 79d
-<!-- {"label":"§ 79d","id":"NOR40114600","since":"2010-01-01","amended_by":"BGBl. I Nr. 145/2009"} -->
+<!-- {"label":"§ 79d","id":"NOR40192345","since":"2017-04-25","amended_by":"BGBl. I Nr. 48/2017"} -->
 
 **Amtsenthebung**
-§ 79d. (1) Die Organe der Apothekerkammer sind von der Aufsichtsbehörde ihrer Funktion zu entheben, wenn sie mehrmals
+§ 79d. Die Organe der Apothekerkammer sind von der Aufsichtsbehörde ihrer Funktion zu entheben, wenn sie mehrmals
 - 1. Weisungen (§§ 79f) nicht befolgen,
 - 2. ihre Befugnisse überschreiten,
 - 3. ihre Aufgaben vernachlässigen und ihnen dabei Vorsatz oder grobe Fahrlässigkeit zur Last fällt oder sie
@@ -895,7 +903,7 @@ Im Fall der Z 4 hat der Bundesminister für Gesundheit einen Regierungskommissä
 § 80. Der Schriftwechsel der Apothekerkammer sowie ihrer Organe mit öffentlichen Behörden und Ämtern ist von den Stempel- und Rechtsgebühren befreit.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40179683","since":"2016-02-27","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 81","id":"NOR40192346","since":"2017-04-25","amended_by":"BGBl. I Nr. 48/2017"} -->
 
 **8. Abschnitt**
 **Schluss- und Übergangsbestimmungen**
@@ -908,25 +916,28 @@ Im Fall der Z 4 hat der Bundesminister für Gesundheit einen Regierungskommissä
 - 3. Berufsordnung als Richtlinie gemäß § 10 Abs. 2 Z 4.
 (5) Die Funktionsperiode der nach diesem Bundesgesetz gewählten Organe gemäß § 9 Abs. 1 Z 1 bis 10 beginnt am 1. April 2002.
 (5a) Die laufende Funktionsperiode der nach diesem Bundesgesetz zum Zeitpunkt der Kundmachung der Änderungen dieses Bundesgesetzes durch BGBl. I Nr. 78/2010 gewählten Organe gemäß § 9 Abs. 1 Z 1 bis 10 verlängert sich um drei Monate. Die darauf folgende Funktionsperiode der nach diesem Bundesgesetz gewählten Organe gemäß § 9 Abs. 1 Z 1 bis 10 beginnt mit 1. Juli 2012.
-(6) Die Funktionsperiode der nach dem Apothekerkammergesetz 1947 bestellten Disziplinarrates endet am 7. März 2004, jene des Disziplinarberufungssenates am 5. Juni 2004.
+(6) Die Funktionsperiode des nach dem Apothekerkammergesetz 1947 bestellten Disziplinarrates endet am 7. März 2004, jene des Disziplinarberufungssenates am 5. Juni 2004.
 (7) Auf im Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bereits anhängige Disziplinarverfahren sind die Verfahrensbestimmungen des Apothekerkammergesetzes 1947 in der geltenden Fassung anzuwenden.
 (8) Im Zeitpunkt des In-Kraft-Tretens dieses Gesetzes bestehende Verträge zwischen Apothekerkammer und Arbeitnehmern sowie Verträge mit sonstigen Vertragspartnern bleiben in Geltung.
-(9) Soweit dieses Bundesgesetz auf andere Bundesgesetzes verweist, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden. Soweit dieses Bundesgesetz auf Rechtsakte der Europäischen Union verweist, sind diese in ihrer im Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes geltenden Fassung anzuwenden.
+(9) Soweit dieses Bundesgesetz auf andere Bundesgesetze verweist, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden. Soweit dieses Bundesgesetz auf Rechtsakte der Europäischen Union verweist, sind diese in ihrer im Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes geltenden Fassung anzuwenden.
 (10) Die §§ 40, 45, 46, 47, 56, 60 und 61 in der Fassung des Bundesgesetzes, BGBl. I Nr. 112/2007 treten mit 1. Jänner 2008 in Kraft.
-(11) Die §§ 2 und 2a samt Überschriften, § 10 Abs. 1 (Anm.: richtig: Abs. 2) Z 3a, 4a und 4b, § 28 samt Überschrift, die Änderungen in den §§ 71, 76 und 77, die §§ 79 bis 79d samt Überschriften und 81 Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2009 treten mit 1. Jänner 2010 in Kraft.
+(11) Die §§ 2 und 2a samt Überschriften, § 10 Abs. 2 Z 3a, 4a und 4b, § 28 samt Überschrift, die Änderungen in den §§ 71, 76 und 77, die §§ 79 bis 79d samt Überschriften und 81 Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2009 treten mit 1. Jänner 2010 in Kraft.
 (12) Die §§ 23 Abs. 1 und 2, 37 Abs. 2, 38 Abs. 2, § 81 Abs. 5a und Abs. 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2010 treten mit 1. Jänner 2011 in Kraft.
 (13) § 7 Abs. 7, § 9 Abs. 1, § 13 Abs. 1 Z 1, § 17 Abs. 4, § 32 Abs. 6, § 43 Abs. 2, § 45 Abs. 4, § 47 Abs. 3, § 48 Abs. 2 und 3, § 50, § 57 samt Überschrift, § 66 Abs. 2 und 3, § 68 Abs. 1, 3 und 4, § 69, § 70 Abs. 2 und 3, § 74 Abs. 4, § 79b Abs. 2, § 79c Abs. 7 und § 82 Z 2 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 treten mit 1. Jänner 2014 in Kraft. Die §§ 58 bis 65 samt Überschrift und § 75 samt Überschrift treten mit Ablauf des 31.12.2013 außer Kraft.
 (14) § 73 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 tritt mit 1. Jänner 2015 in Kraft.
 (15) § 2 Abs. 4 Z 12, § 2a Abs. 1 Z 1a und 1b, 6a und 6b, 18, 18a und 18b, § 2a Abs. 2 und 4 Z 2 bis 5, § 7a samt Überschrift, § 10 Abs. 2 Z 13 bis 16 sowie § 40 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2016 treten mit 18. Jänner 2016 in Kraft.
+(16) Die Funktionsperiode des vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 48/2017 gemäß § 43 Abs. 1 bestellten Disziplinaranwaltes und seines Stellvertreters endet mit Ablauf des 30. Juni 2017.
+(17) § 32 Abs. 5 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2017 tritt mit 1. Dezember 2016 in Kraft.
+(18) Die § 2 Abs. 3 Z 4a, § 2a Abs. 1 Z 1, Z 1a bis 1g, Z 6d, Z 14 bis 16, § 2a Abs. 2, § 2a Abs. 4 Z 1, § 10 Abs. 2 Z 1a, Z 7 und Z 13, § 12 Abs. 4, § 13 Abs. 2, § 23 Abs. 2, § 27 Abs. 2, § 43 Abs. 1, § 56, § 79c Abs. 1 Z 4a, § 79d, § 81 Abs. 6, 9, 11 und 16 bis 18 sowie § 82 Abs. 2 lit. a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2017 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40150130","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 82","id":"NOR40192347","since":"2017-04-25","amended_by":"BGBl. I Nr. 48/2017"} -->
 
 **Vollziehung**
 § 82. Mit der Vollziehung dieses Bundesgesetzes sind
 - 1. hinsichtlich des § 80 der Bundesminister für Finanzen,
 - 2. im Übrigen der Bundesminister für soziale Sicherheit und Generationen,
-  - a) hinsichtlich der §§ 3 und 4 im Einvernehmen mit den jeweils zuständigen Bundesminister,
+  - a) hinsichtlich der §§ 3 und 4 im Einvernehmen mit dem jeweils zuständigen Bundesminister,
   - b) hinsichtlich des § 46 und des § 47 Abs. 6 im Einvernehmen mit dem Bundesminister für Justiz
 betraut.
 
