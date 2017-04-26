@@ -72,13 +72,13 @@ dienen.
 (2) Die Mittel gemäß Abs. 1 Z 1 sind nach Maßgabe der tatsächlich benötigten Mittel bereitzustellen. Zugesagte oder durch Auftragserteilungen gebundene Mittel im Jahr 2007 sind dem Fonds für die vorgesehenen Zwecke im Jahr 2008 zu belassen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40088516","since":"2007-07-07"} -->
+<!-- {"label":"§ 5","id":"NOR40192275","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Organe des Fonds**
 § 5. Organe des Fonds sind
 - 1. das Präsidium (§ 6),
-- 2. der Expertenbeirat (§ 8) und
-- 3. die Geschäftsführung (§ 10).
+- 2. die Geschäftsführung (§ 10) und
+- 3. sofern eingerichtet, der Expertenbeirat (§ 8).
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40105303","since":"2009-04-08","amended_by":"BGBl. I Nr. 37/2009"} -->
@@ -91,13 +91,13 @@ dienen.
 (3) Das Präsidium tritt zumindest zweimal jährlich, erstmals spätestens ein Monat nach In-Kraft-Treten dieses Bundesgesetzes, zusammen. Das Präsidium fasst seine Beschlüsse einstimmig bei Anwesenheit aller seiner Mitglieder. Stimmenthaltung ist zulässig. Die Beschlussfassung im schriftlichen Umlauf ist zulässig, wobei der Vorsitzende den wirksam gefassten Beschluss feststellt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40105304","since":"2009-04-08","amended_by":"BGBl. I Nr. 37/2009"} -->
+<!-- {"label":"§ 7","id":"NOR40192276","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Aufgaben des Präsidiums**
 § 7. (1) Das Präsidium ist das oberste Organ des Fonds.
 (2) Das Präsidium genehmigt und veröffentlicht die Geschäftsordnung des Fonds.
 (3) Das Präsidium bestellt die Geschäftsführung und kann diese abberufen. Es beschließt über die Einrichtung der Geschäftsstelle.
-(4) Das Präsidium bestellt die Mitglieder und Ersatzmitglieder des Expertenbeirates und kann diese abberufen.
+(4) Das Präsidium kann einen Expertenbeirat einrichten und dessen Mitglieder und Ersatzmitglieder bestellen und abberufen.
 (5) Das Präsidium beschließt und veröffentlicht das Strategische Planungsdokument, die Richtlinien und das Jahresprogramm. Vor Beschlussfassung der Richtlinien ist die Zustimmung des Bundesministers für Finanzen einzuholen.
 (6) Das Präsidium kontrolliert die ordnungsgemäße Veranlagung und die widmungsgemäße Verwendung des Fondsvermögens. Es genehmigt und veröffentlicht den Jahresbericht, der den Jahresrechnungsabschluss enthält, und entlastet die Geschäftsführung.
 (7) Das Präsidium kann jederzeit Auskünfte und Berichte von der Geschäftsführung und den Abwicklungsstellen anfordern sowie der Geschäftsführung Weisungen erteilen.
@@ -106,13 +106,13 @@ dienen.
 (10) Das Präsidium entscheidet über die Gewährung einer Förderung bzw. über die Erteilung eines Auftrages und über die Gewährung von Finanzierungsmitteln für Maßnahmen gemäß § 3. In der Geschäftsordnung kann festgelegt werden, dass über bestimmte Bereiche von Förderungs- und Auftragsvergaben ein Mitglied des Präsidiums allein entscheidet.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40105305","since":"2009-04-08","amended_by":"BGBl. I Nr. 37/2009"} -->
+<!-- {"label":"§ 8","id":"NOR40192277","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Expertenbeirat**
-§ 8. (1) Der Expertenbeirat besteht aus vier Mitgliedern und vier Ersatzmitgliedern, die vom Präsidium bestellt werden. Die Bestellung erfolgt jeweils auf die Dauer von vier Jahren.
+§ 8. (1) Der Expertenbeirat besteht aus maximal vier Mitgliedern und gleich vielen Ersatzmitgliedern, die vom Präsidium bestellt werden. Die Bestellung erfolgt jeweils auf die Dauer von vier Jahren.
 (2) Der Expertenbeirat wählt aus der Reihe seiner Mitglieder einen Vorsitzenden und einen stellvertretenden Vorsitzenden.
 (3) Scheidet ein Mitglied des Expertenbeirates freiwillig, durch Tod, durch Zeitablauf oder durch Abberufung durch das Präsidium aus, rückt bis zur Bestellung eines neuen Mitgliedes sein Ersatzmitglied an seine Stelle.
-(4) Der Expertenbeirat fasst seine Beschlüsse mit einfacher Stimmenmehrheit bei Anwesenheit von mindestens drei Mitgliedern. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden, ist dieser nicht anwesend, jene des stellvertretenden Vorsitzenden den Ausschlag.
+(4) Der Expertenbeirat fasst seine Beschlüsse mit einfacher Stimmenmehrheit bei Anwesenheit von mindestens der Hälfte seiner Mitglieder. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden, ist dieser nicht anwesend, jene des stellvertretenden Vorsitzenden den Ausschlag.
 (5) Den Mitgliedern des Expertenbeirats, den Ersatzmitgliedern jedoch nur für den Fall und die Dauer der Vertretung eines Mitglieds, gebührt eine angemessene Aufwandsentschädigung, deren Höhe die Geschäftsordnung festlegt.
 
 ## § 9
@@ -124,13 +124,13 @@ dienen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 37/2009)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40105307","since":"2009-04-08","amended_by":"BGBl. I Nr. 37/2009"} -->
+<!-- {"label":"§ 10","id":"NOR40192278","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Geschäftsführung**
 § 10. (1) Die Geschäftsführung besteht aus bis zu zwei Geschäftsführern, die vom Präsidium bestellt werden. Sie bedient sich zur Erledigung der administrativen Geschäftsführung einer Geschäftsstelle.
 (2) Den Geschäftsführern obliegt gemeinsam die Geschäftsführung des Fonds, die Vertretung des Fonds nach außen sowie die rechtsverbindliche Zeichnung für den Fonds.
 (3) Die Geschäftsführung hat für die ordnungsgemäße Erfüllung der Aufgaben des Fonds gemäß § 3 zu sorgen. Sie ist dem Präsidium gegenüber verantwortlich.
-(4) Die Geschäftsführung hat das Präsidium hinsichtlich des Strategischen Planungsdokuments bzw. der Richtlinien zu beraten, bis spätestens drei Monate nach einem diesbezüglichen Auftrag durch das Präsidium das Strategische Planungsdokument bzw. die Richtlinien auszuarbeiten und diese dem Expertenbeirat zur Beratung sowie dem Präsidium zur Beschlussfassung vorzulegen.
+(4) Die Geschäftsführung hat das Präsidium hinsichtlich des Strategischen Planungsdokuments bzw. der Richtlinien zu beraten, bis spätestens drei Monate nach einem diesbezüglichen Auftrag durch das Präsidium das Strategische Planungsdokument bzw. die Richtlinien auszuarbeiten und diese dem Expertenbeirat, sofern einer eingerichtet wurde, zur Beratung sowie dem Präsidium zur Beschlussfassung vorzulegen.
 (5) Die Geschäftsführung hat jährlich bis zum 31. Oktober das Jahresprogramm für das folgende Geschäftsjahr auszuarbeiten und dem Präsidium zur Genehmigung vorzulegen.
 (6) Die Geschäftsführung hat jährlich bis zum 31. März den Jahresbericht, der den Jahresrechnungsabschluss enthält, für das vergangene Geschäftsjahr auszuarbeiten und dem Präsidium zur Genehmigung vorzulegen.
 (7) Die Geschäftsführung hat eine Geschäftsordnung für den Fonds auszuarbeiten und dem Präsidium zur Genehmigung vorzulegen.
@@ -250,3 +250,8 @@ dienen.
 
 **Vollziehung**
 § 24. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der § 4 Abs. 1 Z 1 und § 13 der Bundesminister für Finanzen betraut. Hinsichtlich der übrigen Bestimmungen sind mit der Vollziehung der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und der Bundesminister für Verkehr, Innovation und Technologie betraut.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40192279","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
+
+§ 25. Artikel 17 des Bundesgesetzes BGBl. I Nr. 58/2017 tritt mit Ablauf des Tages der Kundmachung in Kraft.
