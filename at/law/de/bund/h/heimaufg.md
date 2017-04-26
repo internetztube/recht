@@ -202,11 +202,12 @@ language_status: "official"
 § 21. Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40116539","since":"2010-03-18","amended_by":"BGBl. I Nr. 18/2010"} -->
+<!-- {"label":"§ 22","id":"NOR40192840","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **In-Kraft-Treten**
 § 22. (1) Dieses Bundesgesetz tritt mit 1. Juli 2005 in Kraft.
 (2) Die §§ 4, 5, 7, 8, 9, 12, 13, 14, 15, 16, 17, 17a, 19 und 19a in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2010 treten mit 1. Juli 2010 in Kraft. § 5 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2010 ist auf Freiheitsbeschränkungen anzuwenden, die nach dem 30. Juni 2010 vorgenommen werden; die Bestimmung ist nicht auf Freiheitsbeschränkungen anzuwenden, die bereits davor vorgenommen wurden und bereits beendet sind oder weiterhin andauern. Die §§ 17 Abs. 3 und 17a zweiter Fall in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2010 sind anzuwenden, wenn das Gericht den Beschluss, die Freiheitsbeschränkung für unzulässig zu erklären, nach dem 30. Juni 2010 fasst.
+(3) Die §§ 2, 3, 5, 8, 9 und 11 in der Fassung des 2. Erwachsenenschutz-Gesetzes, BGBl. I Nr. 59/2017 (2. ErwSchG), treten mit 1. Juli 2018 in Kraft. Die §§ 2, 3, 5, 8 und 9 in der Fassung des 2. ErwSchG sind auf Freiheitsbeschränkungen anzuwenden, die nach dem 30. Juni 2018 vorgenommen werden oder am 1. Juli 2018 noch andauern; diese Bestimmungen sind nicht auf Freiheitsbeschränkungen anzuwenden, die bereits davor vorgenommen und beendet wurden. § 11 in der Fassung des 2. ErwSchG ist anzuwenden, wenn das Verfahren nach dem 30. Juni 2018 bei Gericht anhängig wird.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40050337","since":"2005-07-01"} -->
@@ -217,11 +218,11 @@ language_status: "official"
 (3) Ein nach Abs. 2 bestellter Bewohnervertreter hat Anspruch auf Ersatz der Reise- und Aufenthaltskosten sowie der notwendigen Barauslagen und auf Abgeltung des Zeitaufwands in der in § 18 Abs. 1 des Gebührenanspruchsgesetzes 1975, BGBl. Nr. 136, angeführten Höhe. Über den Gebührenanspruch entscheidet der Vorsteher des Bezirksgerichts. Die Beträge sind am Ende jedes Kalendervierteljahres auszuzahlen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40050338","since":"2005-07-01"} -->
+<!-- {"label":"§ 24","id":"NOR40192841","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Haftung und Rückersatz**
 § 24. (1) Der Bund haftet nach Maßgabe des Amtshaftungsgesetzes, BGBl. Nr. 20/1949, für den Schaden am Vermögen oder an der Person, den ein Bediensteter oder Beauftragter einer Einrichtung in Vollziehung dieses Bundesgesetzes durch ein rechtswidriges Verhalten wem immer schuldhaft zugefügt hat. Der Bedienstete oder Beauftragte haftet dem Geschädigten nicht.
-(2) Der Träger der Einrichtung haftet dem Bund für die nach Abs. 1 erbrachten Leistungen, sofern der Schaden vorsätzlich oder grob fahrlässig verursacht worden ist.
+(2) Der Träger der Einrichtung haftet dem Bund für die nach Abs. 1 erbrachten Leistungen, sofern der Schaden vorsätzlich oder grob fahrlässig verursacht worden ist. Dies gilt insbesondere auch, wenn der Schaden auf ein Organisationsverschulden zurückzuführen ist.
 (3) Der Träger der Einrichtung kann vom Bediensteten oder Beauftragten für die nach Abs. 2 erbrachten Leistungen Rückersatz begehren, sofern dieser den Schaden vorsätzlich oder grob fahrlässig verursacht hat. Auf diesen Anspruch und seine Geltendmachung sind die Bestimmungen des Amtshaftungsgesetzes über den Rückersatz anzuwenden.
 
 ## § 25
