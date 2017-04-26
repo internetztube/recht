@@ -160,7 +160,7 @@ language_status: "official"
 - 6. Entscheidungen, bei denen ausländisches Recht anzuwenden ist.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40187856","since":"2017-01-02","amended_by":"BGBl. I Nr. 98/2016"} -->
+<!-- {"label":"§ 17","id":"NOR40192662","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Wirkungskreis in Zivilprozeß- und Exekutionssachen**
 § 17. (1) Der Wirkungskreis in Zivilprozeßsachen umfaßt ausschließlich die Geschäfte nach § 16 Abs. 1.
@@ -170,7 +170,7 @@ language_status: "official"
   - b) auf das bewegliche Vermögen nach den §§ 249 bis 345 EO;
 - 2. die Exekution zur Sicherstellung nach den §§ 371, 372 EO sowie auf Grund von Sicherstellungsaufträgen nach den §§ 232, 233 BAO oder diesen vergleichbaren Bestimmungen durch die im § 374 Abs. 1 EO angeführten Exekutionsmittel, ausgenommen die Zwangsverwaltung;
 - 3. die Aufnahme eines Vermögensverzeichnisses;
-- 4. im Zusammenhang mit den in Z 1 und 2 angeführten Geschäften die Entscheidung über Aufschiebungsanträge nach § 42 Abs. 1 Z 2a, 3, 4 und 6, § 45a sowie § 264a EO, nach den §§ 7 Abs. 2 dritter Satz und 9 Abs. 3 GEG 1962 oder über Aufschiebungsanträge anläßlich eines Antrages auf Aufhebung einer gesetzwidrig oder irrtümlich erteilten Bestätigung der Vollstreckbarkeit;
+- 4. im Zusammenhang mit den in Z 1 und 2 angeführten Geschäften die Entscheidung über Aufschiebungsanträge nach § 42 Abs. 1 Z 2a, 3, 4 und 6, § 45a sowie § 264a EO, nach § 11 Abs. 3 GEG oder über Aufschiebungsanträge anläßlich eines Antrages auf Aufhebung einer gesetzwidrig oder irrtümlich erteilten Bestätigung der Vollstreckbarkeit;
 - 5. die Beschlüsse nach § 21 Abs. 2 GGG sowie die Berichtigung solcher Beschlüsse;
 - 6. die Entscheidung über Vollzugsbeschwerden im Zusammenhang mit der Exekution auf bewegliche körperliche Sachen.
 (3) Dem Richter bleiben vorbehalten:
@@ -473,7 +473,7 @@ language_status: "official"
 § 44. (Anm.: Änderung des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896)
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40187861","since":"2016-12-01","amended_by":"BGBl. I Nr. 98/2016"} -->
+<!-- {"label":"§ 45","id":"NOR40192664","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Inkrafttreten**
 § 45. (1) Dieses Bundesgesetz tritt am 1. Jänner 1986 in Kraft.
@@ -488,9 +488,10 @@ language_status: "official"
 (10) § 22 Abs. 2 Z 4 lit. a und b in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
 (10) § 18 in der Fassung des Erbrechts-Änderungsgesetzes 2015 (ErbRÄG 2015), BGBl. I Nr. 87/2015, tritt mit 1. Jänner 2017 in Kraft.
 (12) § 17 Abs. 2 Z 4 und 5 sowie § 17 Abs. 3 treten mit 2. Jänner 2017 in Kraft. § 16 Abs. 1 Z 6, § 17a, § 18 Abs. 2 Z 1 lit. a, § 19 Abs. 2 Z 4, § 22 Abs. 1, Abs. 2 Z 1 lit. b und c, Z 2 lit. a, Z 3 lit. b, Z 4 lit. c und d sowie Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2016 treten mit 1. Jänner 2018 in Kraft. Gleichzeitig tritt § 18 Abs. 2 Z 1 lit. d außer Kraft.
+(13) § 2 Z 2 und § 19 Abs. 1 und Abs. 2 Z 1, 4 bis 9 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2017 treten mit 1. Juli 2018 in Kraft.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40187862","since":"2016-12-01","amended_by":"BGBl. I Nr. 98/2016"} -->
+<!-- {"label":"§ 46","id":"NOR40192665","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Übergangsvorschriften**
 § 46. (1) Der im § 23 vorgesehenen Gerichtskanzleiprüfung ist die Erste Kanzleiprüfung, der Prüfung für den Fachdienst bei Gericht die Grundbuchsführerprüfung gleichzuhalten.
@@ -501,6 +502,7 @@ language_status: "official"
 - 4. für die schriftliche Prüfung ist eine Dauer von vier Stunden festzusetzen.
 (3) Eine vor dem 1. April 2009 erfolgte Bestellung für ein den Wirkungskreis der Pflegschaftssachen umfassendes Arbeitsgebiet gilt als Bestellung für ein den Wirkungskreis „Kindschafts- und Sachwalterschaftsangelegenheiten“ umfassendes Arbeitsgebiet.
 (4) § 16 Abs. 1 Z 6, § 19 Abs. 2 Z 4, § 22 Abs. 1, Abs. 2 Z 1 lit. b und c, Z 2 lit. a, Z 3 lit. b, Z 4 lit. c und d sowie Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2016 sind auf Verfahren anzuwenden, in denen der verfahrenseinleitende Antrag bei Gericht nach dem 31. Dezember 2017 angebracht wird oder, wenn eine Entscheidung von Amts wegen getroffen wird, der Beschluss nach dem 31. Dezember 2017 gefasst wird. § 17 Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2016 ist auf Aufschiebungsanträge anzuwenden, die bei Gericht nach dem 1. Jänner 2017 angebracht werden. § 17 Abs. 3 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2016 ist auf Verfahren anzuwenden, in denen der verfahrenseinleitende Antrag bei Gericht nach dem 1. Jänner 2017 angebracht wird. § 17 Abs. 3 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2016 ist auf Anträge auf Versagung anzuwenden, die bei Gericht nach dem 1. Jänner 2017 angebracht werden. § 17a in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2016 ist auf Insolvenzverfahren, die nach dem 31. Dezember 2017 eröffnet werden sowie auf Eröffnungsverfahren, in denen der Eröffnungsantrag nach dem 31. Dezember 2017 angebracht wird, und auf Stimmrechtsentscheidungen, die nach dem 31. Dezember 2017 getroffen werden, anzuwenden. § 18 Abs. 2 Z 1 lit. a und d in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2016 sind auf Verlassenschaftsverfahren anzuwenden, die nach dem 31. Dezember 2017 bei Gericht oder beim Gerichtskommissär anhängig werden.
+(5) § 19 Abs. 2 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2017 ist auf Verfahren anzuwenden, in denen der verfahrenseinleitende Antrag bei Gericht nach dem 30. Juni 2018 angebracht wird oder, wenn eine Entscheidung von Amts wegen getroffen wird, der Beschluss nach dem 30. Juni 2018 gefasst wird.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12033940","since":"1986-01-01"} -->
