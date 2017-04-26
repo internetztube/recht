@@ -236,12 +236,12 @@ Die Zustellung der in den §§. 18, 21 und 22 bezeichneten Schriftsätze wird vo
 (3) Personen, welche dem Richter als Winkelschreiber bekannt sind, dürfen weder zur Verhandlung, noch zu anderen Processhandlungen als Bevollmächtigte zugelassen werden. Gegen diese Verweigerung der Zulassung ist ein abgesondertes Rechtsmittel nicht statthaft.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12039787","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 30","id":"NOR40192651","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **§. 30.**
 (1) Bevollmächtigte haben bei der ersten von ihnen in einer Streitsache vorgenommenen Prozeßhandlung ihre Bevollmächtigung durch eine Urkunde (Vollmacht) darzutun, welche in Urschrift oder in beglaubigter Abschrift vorzulegen ist und bei Gericht zurückbehalten werden kann. Geschieht dies mit einer Privaturkunde und entstehen gegen deren Echtheit Bedenken, so kann das Gericht auf Antrag oder von Amts wegen eine gerichtliche oder notarielle Beglaubigung der Unterschrift anordnen; diese Anordnung kann durch ein Rechtsmittel nicht angefochten werden.
 (2) Schreitet ein Rechtsanwalt oder Notar ein, so ersetzt die Berufung auf die ihm erteilte Bevollmächtigung deren urkundlichen Nachweis.
-(2a) Schreitet ein Jugendwohlfahrtsträger als Sachwalter (§ 212 Abs. 2 oder 3 ABGB) oder auf Grund eines gerichtlichen Beschlusses ein, so ist der Abs. 2 sinngemäß anzuwenden.
+(2a) Schreitet ein Kinder- und Jugendhilfeträger als gesetzlicher Vertreter des Kindes ein, so ist Abs. 2 sinngemäß anzuwenden.
 (3) Die Erklärung über die ertheilte Bevollmächtigung kann vor Bezirksgerichten, wenn die Partei bei einer in der Streitsache anberaumten Tagsatzung mit dem Bevollmächtigten persönlich vor Gericht erscheint, auch zu gerichtlichem Protokoll aufgenommen werden.
 
 ## § 31

@@ -405,12 +405,12 @@ language_status: "official"
 (2) Der Lauf der Frist ist gehemmt, solange die zum Widerspruch berechtigte Person nicht eigenberechtigt ist oder innerhalb des letzten Jahres der Frist durch ein unvorhergesehenes oder unabwendbares Ereignis am Widerspruch gehindert ist.
 
 ## § 147
-<!-- {"label":"§ 147","id":"NOR40146734","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 147","id":"NOR40192980","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 § 147. (1) Steht zum Zeitpunkt der Anerkennung bereits die Vaterschaft eines anderen Mannes fest, so wird das Anerkenntnis erst rechtswirksam, sobald mit allgemein verbindlicher Wirkung festgestellt ist, dass der andere Mann nicht der Vater des betreffenden Kindes ist.
 (2) Ein zu einem Zeitpunkt, zu dem die Abstammung des Kindes von einem anderen Mann feststand, abgegebenes Vaterschaftsanerkenntnis wird jedoch rechtswirksam, wenn das Kind dem Anerkenntnis in öffentlicher oder öffentlich beglaubigter Urkunde zustimmt. Ist das Kind nicht eigenberechtigt, so wird das Anerkenntnis überdies nur rechtswirksam, wenn die einsichts- und urteilsfähige Mutter selbst den Anerkennenden in der genannten Form als Vater bezeichnet. Das Anerkenntnis wirkt ab dem Zeitpunkt seiner Erklärung, sofern die über diese Erklärung sowie über die Zustimmung zum Anerkenntnis und, falls erforderlich, über die Bezeichnung des Anerkennenden als Vater errichteten Urkunden oder ihre öffentlich-beglaubigten Abschriften dem Standesbeamten zukommen.
 (3) Der Mann, der als Vater feststand, oder die Mutter, sofern sie einsichts- und urteilsfähig sowie am Leben ist und nicht nach Abs. 2 den Anerkennenden als Vater bezeichnet hat, kann gegen das Anerkenntnis bei Gericht Widerspruch erheben. § 146 gilt entsprechend.
-(4) Für die Zustimmung des minderjährigen Kindes ist der Jugendwohlfahrtsträger gesetzlicher Vertreter des Kindes.
+(4) Für die Zustimmung des minderjährigen Kindes ist der Kinder- und Jugendhilfeträger gesetzlicher Vertreter des Kindes.
 
 ## § 148
 <!-- {"label":"§ 148","id":"NOR40146735","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
@@ -422,10 +422,10 @@ language_status: "official"
 (4) Ein Dritter, dessen Samen für eine medizinisch unterstützte Fortpflanzung verwendet wird, kann nicht als Vater des mit seinem Samen gezeugten Kindes festgestellt werden. Dritter ist, wer seinen Samen einer für medizinisch unterstützte Fortpflanzungen zugelassenen Krankenanstalt mit dem Willen überlässt, nicht selbst als Vater eines mit diesem Samen gezeugten Kindes festgestellt zu werden.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR40146736","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 149","id":"NOR40192981","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 § 149. (1) Der gesetzliche Vertreter hat dafür zu sorgen, dass die Vaterschaft festgestellt wird, es sei denn, dass die Feststellung der Vaterschaft für das Wohl des Kindes nachteilig ist oder die Mutter von ihrem Recht, den Namen des Vaters nicht bekanntzugeben, Gebrauch macht.
-(2) Der Jugendwohlfahrtsträger hat die Mutter darauf aufmerksam zu machen, welche Folgen es hat, wenn die Vaterschaft nicht festgestellt wird.
+(2) Der Kinder- und Jugendhilfeträger hat die Mutter darauf aufmerksam zu machen, welche Folgen es hat, wenn die Vaterschaft nicht festgestellt wird.
 
 ## § 150
 <!-- {"label":"§ 150","id":"NOR40146737","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
@@ -642,11 +642,11 @@ Die Phase der vorläufigen elterlichen Verantwortung besteht darin, dass das Ger
 (3) Ist die Obsorge im Sinn des Abs. 2 endgültig geregelt, so kann jeder Elternteil, sofern sich die Verhältnisse maßgeblich geändert haben, bei Gericht eine Neuregelung der Obsorge beantragen. Für die Änderung einer geregelten Obsorge gelten die Abs. 1 und 2 entsprechend.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR40146793","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 181","id":"NOR40192990","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Entziehung oder Einschränkung der Obsorge**
 § 181. (1) Gefährden die Eltern durch ihr Verhalten das Wohl des minderjährigen Kindes, so hat das Gericht, von wem immer es angerufen wird, die zur Sicherung des Wohles des Kindes nötigen Verfügungen zu treffen. Besonders darf das Gericht die Obsorge für das Kind ganz oder teilweise, auch gesetzlich vorgesehene Einwilligungs- und Zustimmungsrechte, entziehen. Im Einzelfall kann das Gericht auch eine gesetzlich erforderliche Einwilligung oder Zustimmung ersetzen, wenn keine gerechtfertigten Gründe für die Weigerung vorliegen.
-(2) Solche Verfügungen können von einem Elternteil, etwa wenn die Eltern in einer wichtigen Angelegenheit des Kindes kein Einvernehmen erzielen, den sonstigen Verwandten in gerader aufsteigender Linie, den Pflegeeltern (einem Pflegeelternteil), dem Jugendwohlfahrtsträger und dem mündigen Minderjährigen, von diesem jedoch nur in Angelegenheiten seiner Pflege und Erziehung, beantragt werden. Andere Personen können solche Verfügungen anregen.
+(2) Solche Verfügungen können von einem Elternteil, etwa wenn die Eltern in einer wichtigen Angelegenheit des Kindes kein Einvernehmen erzielen, den sonstigen Verwandten in gerader aufsteigender Linie, den Pflegeeltern (einem Pflegeelternteil), dem Kinder- und Jugendhilfeträger und dem mündigen Minderjährigen, von diesem jedoch nur in Angelegenheiten seiner Pflege und Erziehung, beantragt werden. Andere Personen können solche Verfügungen anregen.
 (3) Die gänzliche oder teilweise Entziehung der Pflege und Erziehung oder der Verwaltung des Vermögens des Kindes schließt die Entziehung der gesetzlichen Vertretung in dem jeweiligen Bereich mit ein; die gesetzliche Vertretung in diesen Bereichen kann für sich allein entzogen werden, wenn die Eltern oder der betreffende Elternteil ihre übrigen Pflichten erfüllen.
 (4) Fordert das Gesetz die Einwilligung oder Zustimmung der mit Pflege und Erziehung betrauten Personen (Erziehungsberechtigten), so ist die Erklärung der mit der gesetzlichen Vertretung in diesem Bereich betrauten Person notwendig, aber auch hinreichend, sofern nicht Abweichendes bestimmt ist.
 
@@ -669,12 +669,12 @@ Die Phase der vorläufigen elterlichen Verantwortung besteht darin, dass das Ger
 § 184. Pflegeeltern sind Personen, die die Pflege und Erziehung des Kindes ganz oder teilweise besorgen und zu denen eine dem Verhältnis zwischen leiblichen Eltern und Kindern nahe kommende Beziehung besteht oder hergestellt werden soll. Sie haben das Recht, in den die Person des Kindes betreffenden Verfahren Anträge zu stellen.
 
 ## § 185
-<!-- {"label":"§ 185","id":"NOR40146797","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 185","id":"NOR40192991","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 § 185. (1) Das Gericht hat einem Pflegeelternpaar (Pflegeelternteil) auf seinen Antrag die Obsorge für das Kind ganz oder teilweise zu übertragen, wenn das Pflegeverhältnis nicht nur für kurze Zeit beabsichtigt ist und die Übertragung dem Wohl des Kindes entspricht. Die Regelungen über die Obsorge gelten dann für dieses Pflegeelternpaar (diesen Pflegeelternteil).
 (2) Sind die Eltern oder Großeltern mit der Obsorge betraut und stimmen sie der Übertragung nicht zu, so darf diese nur verfügt werden, wenn ohne sie das Wohl des Kindes gefährdet wäre.
 (3) Die Übertragung ist aufzuheben, wenn dies dem Wohl des Kindes entspricht. Gleichzeitig hat das Gericht unter Beachtung des Wohles des Kindes auszusprechen, auf wen die Obsorge übergeht.
-(4) Das Gericht hat vor seiner Entscheidung die Eltern, den gesetzlichen Vertreter, weitere Erziehungsberechtigte, den Jugendwohlfahrtsträger und jedenfalls das bereits zehnjährige Kind zu hören. § 196 Abs. 2 gilt sinngemäß.
+(4) Das Gericht hat vor seiner Entscheidung die Eltern, den gesetzlichen Vertreter, weitere Erziehungsberechtigte, den Kinder- und Jugendhilfeträger und jedenfalls das bereits zehnjährige Kind zu hören. § 196 Abs. 2 gilt sinngemäß.
 
 ## § 186
 <!-- {"label":"§ 186","id":"NOR40146798","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
@@ -691,10 +691,10 @@ Die Phase der vorläufigen elterlichen Verantwortung besteht darin, dass das Ger
 (2) Das Gericht hat nötigenfalls die persönlichen Kontakte einzuschränken oder zu untersagen, insbesondere soweit dies aufgrund der Anwendung von Gewalt gegen das Kind oder eine wichtige Bezugsperson geboten erscheint oder der Elternteil, der mit dem minderjährigen Kind nicht im gemeinsamen Haushalt lebt, seine Verpflichtung aus § 159 nicht erfüllt.
 
 ## § 188
-<!-- {"label":"§ 188","id":"NOR40146800","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 188","id":"NOR40192992","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 § 188. (1) Zwischen Enkeln und ihren Großeltern gilt § 187 entsprechend. Die persönlichen Kontakte der Großeltern sind jedoch auch so weit einzuschränken oder zu untersagen, als sonst das Familienleben der Eltern (eines Elternteils) oder deren Beziehung zu dem Kind gestört würde.
-(2) Wenn persönliche Kontakte des minderjährigen Kindes mit einem hiezu bereiten Dritten dem Wohl des Kindes dienen, hat das Gericht auf Antrag des Kindes, eines Elternteils oder des Dritten, sofern dieser zu dem Kind in einem besonderen persönlichen oder familiären Verhältnis steht oder gestanden ist, die zur Regelung der persönlichen Kontakte nötigen Verfügungen zu treffen. Solche Verfügungen hat es auf Antrag des Jugendwohlfahrtsträgers oder von Amts wegen zu treffen, wenn ansonsten das Kindeswohl gefährdet wäre.
+(2) Wenn persönliche Kontakte des minderjährigen Kindes mit einem hiezu bereiten Dritten dem Wohl des Kindes dienen, hat das Gericht auf Antrag des Kindes, eines Elternteils oder des Dritten, sofern dieser zu dem Kind in einem besonderen persönlichen oder familiären Verhältnis steht oder gestanden ist, die zur Regelung der persönlichen Kontakte nötigen Verfügungen zu treffen. Solche Verfügungen hat es auf Antrag des Kinder- und Jugendhilfeträgers oder von Amts wegen zu treffen, wenn ansonsten das Kindeswohl gefährdet wäre.
 
 ## § 189
 <!-- {"label":"§ 189","id":"NOR40146801","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
@@ -759,13 +759,13 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 (3) Das Gericht hat die verweigerte Zustimmung einer der in Abs. 1 Z 1 bis 3 genannten Personen auf Antrag eines Vertragsteiles zu ersetzen, wenn keine gerechtfertigten Gründe für die Weigerung vorliegen.
 
 ## § 196
-<!-- {"label":"§ 196","id":"NOR40146808","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 196","id":"NOR40192996","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 § 196. (1) Ein Recht auf Anhörung haben:
 - 1. das nicht eigenberechtigte Wahlkind ab dem vollendeten fünften Lebensjahr, außer es hat bereits seit diesem Zeitpunkt beim Annehmenden gelebt;
 - 2. die Eltern des volljährigen Wahlkindes;
 - 3. die Pflegeeltern oder der Leiter des Heimes, in dem sich das Wahlkind befindet;
-- 4. der Jugendwohlfahrtsträger.
+- 4. der Kinder- und Jugendhilfeträger.
 (2) Das Anhörungsrecht eines im Abs. 1 genannten Berechtigten entfällt, wenn er als gesetzlicher Vertreter des Wahlkindes den Annahmevertrag geschlossen hat; ferner, wenn er nicht oder nur mit unverhältnismäßigen Schwierigkeiten gehört werden könnte.
 
 ## § 197
@@ -848,42 +848,42 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 (2) Eine besonders geeignete Person kann die Betrauung mit der Obsorge nur ablehnen, wenn ihr diese unzumutbar wäre.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR40146821","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 207","id":"NOR40193001","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Aufgaben des Jugendwohlfahrtsträgers**
-§ 207. Wird ein minderjähriges Kind im Inland gefunden und sind dessen Eltern unbekannt, so ist kraft Gesetzes der Jugendwohlfahrtsträger mit der Obsorge betraut. Dies gilt für den Bereich der Vermögensverwaltung und der Vertretung auch, wenn ein Kind im Inland geboren wird und in diesem Bereich kein Elternteil mit der Obsorge betraut ist.
+§ 207. Wird ein minderjähriges Kind im Inland gefunden und sind dessen Eltern unbekannt, so ist kraft Gesetzes der Kinder- und Jugendhilfeträger mit der Obsorge betraut. Dies gilt für den Bereich der Vermögensverwaltung und der Vertretung auch, wenn ein Kind im Inland geboren wird und in diesem Bereich kein Elternteil mit der Obsorge betraut ist.
 
 ## § 208
-<!-- {"label":"§ 208","id":"NOR40146822","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 208","id":"NOR40193002","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 208. (1) Der Jugendwohlfahrtsträger hat, soweit es nach den Umständen geboten scheint, den gesetzlichen Vertreter eines im Inland geborenen Kindes innerhalb angemessener Frist nach der Geburt über die elterlichen Rechte und Pflichten, besonders über den Unterhaltsanspruch des Kindes, gegebenenfalls auch über die Feststellung der Vaterschaft, in Kenntnis zu setzen und ihm für die Wahrnehmung der Rechte des Kindes seine Hilfe anzubieten.
-(2) Für die Festsetzung oder Durchsetzung der Unterhaltsansprüche des Kindes sowie gegebenenfalls in Abstammungsangelegenheiten ist der Jugendwohlfahrtsträger Vertreter des Kindes, wenn die schriftliche Zustimmung des sonstigen gesetzlichen Vertreters vorliegt.
-(3) Für andere Angelegenheiten ist der Jugendwohlfahrtsträger Vertreter des Kindes, wenn er sich zur Vertretung bereit erklärt und die schriftliche Zustimmung des sonstigen gesetzlichen Vertreters vorliegt.
-(4) Durch die Vertretungsbefugnis des Jugendwohlfahrtsträgers wird die Vertretungsbefugnis des sonstigen gesetzlichen Vertreters nicht eingeschränkt, jedoch gilt § 169 sinngemäß. Der Jugendwohlfahrtsträger und der sonstige gesetzliche Vertreter haben einander über ihre Vertretungshandlungen in Kenntnis zu setzen.
-(5) Die Vertretungsbefugnis des Jugendwohlfahrtsträgers endet, wenn der sonstige gesetzliche Vertreter seine Zustimmung schriftlich widerruft, der Jugendwohlfahrtsträger seine Erklärung nach Abs. 3 zurücknimmt oder das Gericht den Jugendwohlfahrtsträger auf dessen Antrag als Vertreter enthebt, weil er zur Wahrung der Rechte und zur Durchsetzung der Ansprüche des Kindes nach Lage des Falles nichts mehr beizutragen vermag.
+§ 208. (1) Der Kinder- und Jugendhilfeträger hat, soweit es nach den Umständen geboten scheint, den gesetzlichen Vertreter eines im Inland geborenen Kindes innerhalb angemessener Frist nach der Geburt über die elterlichen Rechte und Pflichten, besonders über den Unterhaltsanspruch des Kindes, gegebenenfalls auch über die Feststellung der Vaterschaft, in Kenntnis zu setzen und ihm für die Wahrnehmung der Rechte des Kindes seine Hilfe anzubieten.
+(2) Für die Festsetzung oder Durchsetzung der Unterhaltsansprüche des Kindes sowie gegebenenfalls in Abstammungsangelegenheiten ist der Kinder- und Jugendhilfeträger Vertreter des Kindes, wenn die schriftliche Zustimmung des sonstigen gesetzlichen Vertreters vorliegt.
+(3) Für andere Angelegenheiten ist der Kinder- und Jugendhilfeträger Vertreter des Kindes, wenn er sich zur Vertretung bereit erklärt und die schriftliche Zustimmung des sonstigen gesetzlichen Vertreters vorliegt.
+(4) Durch die Vertretungsbefugnis des Kinder- und Jugendhilfeträgers wird die Vertretungsbefugnis des sonstigen gesetzlichen Vertreters nicht eingeschränkt, jedoch gilt § 169 sinngemäß. Der Kinder- und Jugendhilfeträger und der sonstige gesetzliche Vertreter haben einander über ihre Vertretungshandlungen in Kenntnis zu setzen.
+(5) Die Vertretungsbefugnis des Kinder- und Jugendhilfeträgers endet, wenn der sonstige gesetzliche Vertreter seine Zustimmung schriftlich widerruft, der Kinder- und Jugendhilfeträger seine Erklärung nach Abs. 3 zurücknimmt oder das Gericht den Kinder- und Jugendhilfeträger auf dessen Antrag als Vertreter enthebt, weil er zur Wahrung der Rechte und zur Durchsetzung der Ansprüche des Kindes nach Lage des Falles nichts mehr beizutragen vermag.
 
 ## § 209
-<!-- {"label":"§ 209","id":"NOR40146823","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 209","id":"NOR40193003","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 209. Ist eine andere Person mit der Obsorge für einen Minderjährigen ganz oder teilweise zu betrauen und lassen sich dafür Verwandte oder andere nahe stehende oder sonst besonders geeignete Personen nicht finden, so hat das Gericht die Obsorge dem Jugendwohlfahrtsträger zu übertragen. Gleiches gilt, wenn einem Minderjährigen ein Kurator zu bestellen ist.
+§ 209. Ist eine andere Person mit der Obsorge für einen Minderjährigen ganz oder teilweise zu betrauen und lassen sich dafür Verwandte oder andere nahe stehende oder sonst besonders geeignete Personen nicht finden, so hat das Gericht die Obsorge dem Kinder- und Jugendhilfeträger zu übertragen. Gleiches gilt, wenn einem Minderjährigen ein Kurator zu bestellen ist.
 
 ## § 210
-<!-- {"label":"§ 210","id":"NOR40146824","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 210","id":"NOR40193004","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 210. (1) Die § 213, 224, 228, 229 und 230 gelten für den Jugendwohlfahrtsträger nicht. Dieser ist vor der Anlegung des Vermögens eines Minderjährigen nur im Fall des § 220 verpflichtet, die Zustimmung des Gerichtes einzuholen.
-(2) Der Jugendwohlfahrtsträger bedarf zum Abschluß von Vereinbarungen über die Höhe gesetzlicher Unterhaltsleistungen nicht der Genehmigung des Gerichtes. Vereinbarungen über die Leistung des Unterhalts eines Minderjährigen, die vor dem Jugendwohlfahrtsträger oder von ihm geschlossen und von ihm beurkundet werden, haben die Wirkung eines gerichtlichen Vergleiches.
-(3) Der Jugendwohlfahrtsträger hat Personen, die ein Kind pflegen und erziehen oder gesetzlich vertreten, über seine Vertretungstätigkeit bezüglich dieses Kindes Auskünfte zu erteilen, soweit das Wohl des Kindes hiedurch nicht gefährdet wird.
+§ 210. (1) Die § 213, 224, 228, 229 und 230 gelten für den Kinder- und Jugendhilfeträger nicht. Dieser ist vor der Anlegung des Vermögens eines Minderjährigen nur im Fall des § 220 verpflichtet, die Zustimmung des Gerichtes einzuholen.
+(2) Der Kinder- und Jugendhilfeträger bedarf zum Abschluß von Vereinbarungen über die Höhe gesetzlicher Unterhaltsleistungen nicht der Genehmigung des Gerichtes. Vereinbarungen über die Leistung des Unterhalts eines Minderjährigen, die vor dem Kinder- und Jugendhilfeträger oder von ihm geschlossen und von ihm beurkundet werden, haben die Wirkung eines gerichtlichen Vergleiches.
+(3) Der Kinder- und Jugendhilfeträger hat Personen, die ein Kind pflegen und erziehen oder gesetzlich vertreten, über seine Vertretungstätigkeit bezüglich dieses Kindes Auskünfte zu erteilen, soweit das Wohl des Kindes hiedurch nicht gefährdet wird.
 
 ## § 211
-<!-- {"label":"§ 211","id":"NOR40146825","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 211","id":"NOR40193005","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 211. (1) Der Jugendwohlfahrtsträger hat die zur Wahrung des Wohles eines Minderjährigen erforderlichen gerichtlichen Verfügungen im Bereich der Obsorge zu beantragen. Bei Gefahr im Verzug kann er die erforderlichen Maßnahmen der Pflege und Erziehung vorläufig mit Wirksamkeit bis zur gerichtlichen Entscheidung selbst treffen; er hat diese Entscheidung unverzüglich, jedenfalls innerhalb von acht Tagen, zu beantragen. Im Umfang der getroffenen Maßnahmen ist der Jugendwohlfahrtsträger vorläufig mit der Obsorge betraut.
-(2) Eine einstweilige Verfügung nach den §§ 382b und 382e EO sowie deren Vollzug kann der Jugendwohlfahrtsträger als Vertreter des Minderjährigen beantragen, wenn der sonstige gesetzliche Vertreter einen erforderlichen Antrag nicht unverzüglich gestellt hat; § 208 Abs. 4 gilt hiefür entsprechend.
+§ 211. (1) Der Kinder- und Jugendhilfeträger hat die zur Wahrung des Wohles eines Minderjährigen erforderlichen gerichtlichen Verfügungen im Bereich der Obsorge zu beantragen. Bei Gefahr im Verzug kann er die erforderlichen Maßnahmen der Pflege und Erziehung vorläufig mit Wirksamkeit bis zur gerichtlichen Entscheidung selbst treffen; er hat diese Entscheidung unverzüglich, jedenfalls innerhalb von acht Tagen, zu beantragen. Im Umfang der getroffenen Maßnahmen ist der Kinder- und Jugendhilfeträger vorläufig mit der Obsorge betraut.
+(2) Eine einstweilige Verfügung nach den §§ 382b und 382e EO sowie deren Vollzug kann der Kinder- und Jugendhilfeträger als Vertreter des Minderjährigen beantragen, wenn der sonstige gesetzliche Vertreter einen erforderlichen Antrag nicht unverzüglich gestellt hat; § 208 Abs. 4 gilt hiefür entsprechend.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40146826","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 212","id":"NOR40193006","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 212. Sofern nicht anderes angeordnet ist, fallen die Aufgaben dem Bundesland als Jugendwohlfahrtsträger zu, in dem das minderjährige Kind seinen gewöhnlichen Aufenthalt, mangels eines solchen im Inland seinen Aufenthalt hat. Fehlt ein Aufenthalt im Inland, so ist, sofern das minderjährige Kind österreichischer Staatsbürger ist, für im Inland zu besorgende Aufgaben das Bundesland als Jugendwohlfahrtsträger zuständig, in dem der Minderjährige seinen letzten Aufenthalt gehabt hat, dann dasjenige, in dem ein Elternteil seinen Aufenthalt hat oder zuletzt gehabt hat. Wechselt das minderjährige Kind seinen Aufenthalt in ein anderes Bundesland, so kann der Jugendwohlfahrtsträger seine Aufgaben dem anderen mit dessen Zustimmung übertragen. Hievon ist das Gericht zu verständigen, wenn es mit den Angelegenheiten des minderjährigen Kindes bereits befasst war.
+§ 212. Sofern nicht anderes angeordnet ist, fallen die Aufgaben dem Bundesland als Kinder- und Jugendhilfeträger zu, in dem das minderjährige Kind seinen gewöhnlichen Aufenthalt, mangels eines solchen im Inland seinen Aufenthalt hat. Fehlt ein Aufenthalt im Inland, so ist, sofern das minderjährige Kind österreichischer Staatsbürger ist, für im Inland zu besorgende Aufgaben das Bundesland als Kinder- und Jugendhilfeträger zuständig, in dem der Minderjährige seinen letzten Aufenthalt gehabt hat, dann dasjenige, in dem ein Elternteil seinen Aufenthalt hat oder zuletzt gehabt hat. Wechselt das minderjährige Kind seinen Aufenthalt in ein anderes Bundesland, so kann der Kinder- und Jugendhilfeträger seine Aufgaben dem anderen mit dessen Zustimmung übertragen. Hievon ist das Gericht zu verständigen, wenn es mit den Angelegenheiten des minderjährigen Kindes bereits befasst war.
 
 ## § 213
 <!-- {"label":"§ 213","id":"NOR40146827","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
@@ -962,10 +962,10 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 § 224. Der gesetzliche Vertreter kann 10 000 Euro übersteigende Zahlungen an das minderjährige Kind nur entgegennehmen und darüber quittieren, wenn er dazu vom Gericht im Einzelfall oder allgemein ermächtigt wurde. Fehlt eine solche Ermächtigung, so wird der Schuldner durch Zahlung an den Vertreter von seiner Schuld nur befreit, wenn das Gezahlte noch im Vermögen des minderjährigen Kindes vorhanden ist oder für seine Zwecke verwendet wurde.
 
 ## § 225
-<!-- {"label":"§ 225","id":"NOR40146839","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 225","id":"NOR40193019","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Änderungen in der Obsorge**
-§ 225. Die Obsorge des Jugendwohlfahrtsträgers (§ 207) endet, sofern der Umstand, der die Eltern von der Ausübung der Obsorge ausgeschlossen hat, weggefallen ist; im ersten Fall des § 207 bedarf es hiezu jedoch der Übertragung der Obsorge an die Eltern durch das Gericht.
+§ 225. Die Obsorge des Kinder- und Jugendhilfeträgers (§ 207) endet, sofern der Umstand, der die Eltern von der Ausübung der Obsorge ausgeschlossen hat, weggefallen ist; im ersten Fall des § 207 bedarf es hiezu jedoch der Übertragung der Obsorge an die Eltern durch das Gericht.
 
 ## § 226
 <!-- {"label":"§ 226","id":"NOR40146840","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
@@ -8062,7 +8062,7 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1502. Der Verjährung kann weder im voraus entsagt, noch kann eine längere Verjährungsfrist, als durch die Gesetze bestimmt ist, bedungen werden.
 
 ## § 1503
-<!-- {"label":"§ 1503","id":"NOR40181495","since":"2016-06-14","amended_by":"BGBl. I Nr. 43/2016"} -->
+<!-- {"label":"§ 1503","id":"NOR40193086","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Fünftes Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Februar 2013**
@@ -8098,6 +8098,27 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 - 8. Die §§ 797 bis 809, 811 bis 817, 819 bis 821, 823, 824 in der Fassung des ErbRÄG 2015 sind anzuwenden, wenn das Verlassenschaftsverfahren nach dem 31. Dezember 2016 anhängig gemacht worden ist.
 - 9. § 1487a in der Fassung des ErbRÄG 2015 ist ab dem 1. Jänner 2017 auf das Recht, eine Erklärung des letzten Willens umzustoßen, den Geldpflichtteil zu fordern, letztwillige Bedingungen oder Belastungen von Zuwendungen anzufechten, nach erfolgter Einantwortung ein besseres oder gleichwertiges Recht geltend zu machen, den Geschenknehmer wegen Verkürzung des Pflichtteils in Anspruch zu nehmen oder sonstige Rechte aus einem Geschäft von Todes wegen zu fordern, anzuwenden, wenn dieses Recht am 1. Jänner 2017 nach dem bis dahin geltenden Recht nicht bereits verjährt ist. Der Lauf der in § 1487a vorgesehenen kenntnisabhängigen Frist beginnt in solchen Fällen mit dem 1. Jänner 2017.
 (8) § 1209 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 tritt mit 1. Juli 2016 in Kraft Abs. 5 ist auch auf dessen nunmehrige Fassung anzuwenden.
+(9) Für das Inkrafttreten des 2. Erwachsenenschutz-Gesetzes, BGBl. I Nr. 59/2017 (2. ErwSchG), gilt Folgendes:
+- 1. Die §§ 21, 24, 141, 146, 147 Abs. 1 bis 3, 153, 154, 156, 158, 164, 172, 173, 176, 191, 192, 194 bis 196 Abs. 1 Z 1 und Abs. 2, 200 bis 202, 205, 207 zweiter Satz, 213 bis 216, 218, 220 bis 224, 228 bis 230, 239 bis 284, 310, 865, 1034, 1421, 1433, 1437, 1454, 1494 und 1495 samt Überschriften und die Überschriften vor §§ 142, 217, 218 und 219 in der Fassung des 2. ErwSchG sowie der Entfall des § 175 und der §§ 284a bis 284h samt Überschriften treten mit 1. Juli 2018 in Kraft.
+- 2. Die §§ 147 Abs. 4, 149, 181, 185, 188, 196 Abs. 1 Z 4, 207 erster Satz bis 212 und 225 in der Fassung des Art. 1 Z 8 treten mit dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
+- 3. Die §§ 705, 752, 758 und 1445 in der Fassung des 2. ErwSchG treten mit 2. 1. 2017 in Kraft; Abs. 7 in der Fassung des Erbrechts-Änderungsgesetzes 2015, BGBl. I Nr. 87/2015, bleibt ansonsten unberührt.
+- 4. Soweit im Folgenden nichts anderes bestimmt ist, sind die nach Z 1 mit 1. Juli 2018 in Kraft tretenden Bestimmungen auf Sachverhalte anzuwenden, die sich nach dem 30. Juni 2018 ereignen oder über diesen Zeitpunkt hinaus andauern.
+- 5. Die §§ 158 und 207 in der Fassung des 2. ErwSchG sind auf die Ausübung und Betrauung mit der Obsorge nach dem 30. Juni 2018 anzuwenden.
+- 6. Die §§ 164, 214 bis 224 sowie 228 und 229 in der Fassung des 2. ErwSchG sind nach dem 30. Juni 2018 auf die Verwaltung von Vermögen anzuwenden.
+- 7. Die Aufhebung des § 175 in der Fassung des 2. ErwSchG ist auch in gerichtlichen Verfahren anzuwenden, die am 1. Juli 2018 noch anhängig sind; Anordnungen der Gerichte nach § 175 in der bis 30. Juni 2018 geltenden Fassung verlieren mit 1. Juli 2018 ihre Gültigkeit.
+- 8. Die §§ 252 bis 256 in der Fassung des 2. ErwSchG sind auf medizinische Behandlungen, Sterilisationen und Forschungen anzuwenden, die nach dem 30. Juni 2018 begonnen oder abgebrochen werden. § 257 in der Fassung des 2. ErwSchG ist anzuwenden, wenn die Wohnortänderung nach dem 30. Juni 2018 erfolgt.
+- 9. Bei der Auswahl des gerichtlichen Erwachsenenvertreters ist auf Sachwalterverfügungen im Sinn des § 279 Abs. 1 in der bis zum 2. ErwSchG geltenden Fassung auch nach dem 30. Juni 2018 Bedacht zu nehmen.
+- 10. Sachwalter, die vor dem 1. Juli 2018 bestellt wurden, sind nach dem 30. Juni 2018 gerichtliche Erwachsenenvertreter. Für sie gelten die Vorschriften des sechsten Hauptstücks des ersten Teils in der Fassung des 2. ErwSchG, soweit in den Z 11 bis 14 nichts anderes bestimmt ist.
+- 11. Die §§ 274 und 275 in der Fassung des 2. ErwSchG sind – außer in einem Erneuerungsverfahren nach Z 14 – auf gerichtliche Erwachsenenvertreter im Sinn der Z 10 nicht anzuwenden.
+- 12. Bis zum 30. Juni 2019 besteht im Fall einer gerichtlichen Erwachsenenvertretung im Sinn der Z 10 auch ohne gerichtliche Anordnung im gesamten Wirkungsbereich des ehemaligen Sachwalters und nunmehrigen gerichtlichen Erwachsenenvertreters ein Genehmigungsvorbehalt im Sinn des § 242 Abs. 2 in der Fassung des 2. ErwSchG. Nach dem 30. Juni 2019 besteht für Personen, für die vor dem 1. Juli 2018 ein Sachwalter bestellt worden ist, nur ein Genehmigungsvorbehalt, wenn und soweit er gerichtlich angeordnet wird.
+- 13. Stellen gerichtliche Erwachsenenvertreter im Sinn der Z 10 nach dem 30. Juni 2018 einen Antrag auf Gewährung von Entgelt, Entschädigung oder Aufwandersatz, so ist dieser Anspruch nach § 276 in der Fassung des 2. ErwSchG zu beurteilen, wenn zumindest die Hälfte des Abrechnungszeitraumes nach dem 30. Juni 2018 liegt. Liegt mehr als die Hälfte des Abrechnungszeitraumes vor dem 30. Juni 2018, so ist § 276 in der Fassung bis zum 30. Juni 2018 anzuwenden.
+- 14. Das Gericht hat nach dem 30. Juni 2018 unter sinngemäßer Anwendung des § 278 Abs. 3 in der bis zum 2. ErwSchG geltenden Fassung für alle gerichtlichen Erwachsenenvertretungen im Sinn der Z 10 von Amts wegen ein Erneuerungsverfahren einzuleiten. Eine gerichtliche Erwachsenenvertretung im Sinn der Z 10 endet jedenfalls mit 1. Jänner 2024, es sei denn, es wurde davor ein Erneuerungsverfahren eingeleitet; diesfalls bleibt die Erwachsenenvertretung bis zur rechtskräftigen Entscheidung über die Erneuerung aufrecht.
+- 15. Vorsorgevollmachten, die vor dem 1. Juli 2018 wirksam errichtet worden sind, behalten ihre Gültigkeit. Der Eintritt des Vorsorgefalls kann für diese nach dem 30. Juni 2018 nur nach Maßgabe des § 263 in der Fassung des 2. ErwSchG im Österreichischen Zentralen Vertretungsverzeichnis eingetragen werden. Auf solche Vorsorgevollmachten sind die Vorschriften des sechsten Hauptstücks des ersten Teils in der Fassung des 2. ErwSchG anzuwenden. Vorsorgevollmachten, deren Wirksamwerden vor dem 1. Juli 2018 im Österreichischen Zentralen Vertretungsverzeichnis registriert wurden, sind so zu behandeln, als wäre die Registrierung nach diesem Zeitpunkt erfolgt.
+- 16. Als gesetzlicher Erwachsenenvertreter kommt eine Person nicht in Betracht, gegen die sich ein vor dem 1. Juli 2018 im Österreichischen Vertretungsverzeichnis eingetragener Widerspruch gegen die Vertretungsbefugnis nächster Angehöriger richtet. Personen, die in vor dem 1. Juli 2018 errichteten Sachwalterverfügungen genannt wurden, gelten nicht als nächste Angehörige im Sinn des § 268 Abs. 2 letzter Fall in der Fassung des 2. ErwSchG.
+- 17. Vertretungsbefugnisse nächster Angehöriger, die vor dem 1. Juli 2018 registriert worden sind, bleiben bestehen und enden spätestens mit Ablauf des 30. Juni 2021. Auf solche Angehörigenvertretungen sind nach dem 30. Juni 2018 weiterhin die §§ 284b bis 284e in der bis zum 2. ErwSchG geltenden Fassung sowie zusätzlich § 246 Abs. 3 in der Fassung des 2. ErwSchG anzuwenden.
+- 18. Die §§ 277 bis 284 in der Fassung des 2. ErwSchG sind anzuwenden, wenn ein Kurator nach dem 30. Juni 2018 bestellt wird.
+- 19. Kuratoren, die vor dem 1. Juli 2018 bestellt worden sind, bleiben wirksam bestellt. Auf ihre Rechte und Pflichten sind nach dem 30. Juni 2018 die §§ 281 bis 284 in der Fassung des 2. ErwSchG anzuwenden. Z 13 gilt sinngemäß.
+- 20. Die §§ 1494 und 1495 in der Fassung des 2. ErwSchG sind anzuwenden, wenn eine Ersitzungs- und Verjährungszeit am 1. Juli 2018 noch nicht geendet hat oder nach dem 30. Juni 2018 zu laufen beginnt.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40065249","since":"2005-06-10"} -->
