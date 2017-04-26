@@ -233,26 +233,26 @@ Dem Antrag ist eine Mindestzahl an pflanzfertigen Veredlungen, die für die Durc
 (4) § 16 sowie die Abs. 1 bis 3 gelten auch bei der Erbringung von Dienstleistungen im Sinne des § 2 Z 5 lit. b.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40033504","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
+<!-- {"label":"§ 18","id":"NOR40192250","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Gebühren**
-§ 18. (1) Für die Tätigkeit der Behörde ist eine Gebühr nach Maßgabe eines Tarifs zu entrichten, den der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen kostendeckend festzusetzen hat. In dieser Verordnung ist jener Gebührenanteil festzulegen, der bei der Behörde verbleibt, welche diese Tätigkeit durchgeführt hat.
+§ 18. (1) Für die Tätigkeit der Behörde ist eine Gebühr nach Maßgabe eines Tarifs zu entrichten, den der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kostendeckend festzusetzen hat. In dieser Verordnung ist jener Gebührenanteil festzulegen, der bei der Behörde verbleibt, welche diese Tätigkeit durchgeführt hat.
 (2) Anläßlich der Überwachung (§ 16) ist – abgesehen von etwaigen Straffolgen – eine Gebühr gemäß Abs. 1 nur dann zu entrichten, wenn Zuwiderhandlungen gegen Bestimmungen dieses Bundesgesetzes festgestellt wurden.
 (3) Wenn Gebühren nicht ohne weiteres entrichtet werden, sind sie mit Bescheid vorzuschreiben.
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR40033505","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
+<!-- {"label":"§ 18a","id":"NOR40192251","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Beitrag zur Förderung der Pflanzengesundheit von Reben**
 § 18a. (1) Zur Sicherung oder Verbesserung des pflanzengesundheitlichen Status von Vermehrungsgut wird ein Beitrag zur Förderung der Pflanzengesundheit von Reben (im Folgenden Beitrag genannt) erhoben.
-(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung die Höhe des Beitrages unter Bedachtnahme auf die Erfordernisse der Pflanzengesundheit sowie die wirtschaftliche Leistungsfähigkeit der Beitragsschuldner sowie sonstige Grundsätze betreffend die Beitragseinhebung und Beitragsverwaltung, insbesondere dem Grundsatz der Kostendeckung, festzulegen.
+(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung die Höhe des Beitrages unter Bedachtnahme auf die Erfordernisse der Pflanzengesundheit sowie die wirtschaftliche Leistungsfähigkeit der Beitragsschuldner sowie sonstige Grundsätze betreffend die Beitragseinhebung und Beitragsverwaltung, insbesondere dem Grundsatz der Kostendeckung, festzulegen.
 (3) Die Verwaltung des Beitrages hat durch den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft (im Folgenden beitragsverwaltende Behörde genannt) zu erfolgen.
 (4) Der Beitrag ist eine Einnahme des Bundes. Die beitragsverwaltende Behörde hat aus dem Beitragsaufkommen die Kosten, die den beitragseinhebenden Behörden durch die Beitragseinhebung sowie ihr selbst durch die Beitragsverwaltung erwachsen, zu bedecken.
 (5) Das restliche Beitragsaufkommen und allfällige Zinsen sind durch die beitragsverwaltende Behörde für die in Abs. 1 genannten Zwecke zu verwenden. Beim Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ist ein Fachbeirat für die Förderung der Pflanzengesundheit von Reben einzurichten, der Empfehlungen betreffend die zweckmäßige Verwendung des Beitragsaufkommens abgeben kann.
 (6) Beitragsschuldner ist der Versorger gemäß § 6 Abs. 5. Die Beitragsschuld entsteht im Zeitpunkt der Bewilligung des Antrages auf Anerkennung, wobei Beitragsgrundlage die Zahl der bewilligten Reben ist.
 (7) Die Einhebung des Beitrages hat durch die für die Einhebung der Gebühren im Sinne des § 18 zuständige Behörde (beitragseinhebende Behörde) zu erfolgen. Die Einhebung hat erstmals für das Anerkennungsjahr [im Sinne der Verordnung (EG) 1493/1999, ABl. Nr. L 179 vom 14. Juli 1999 S 1] 2002 stattzufinden.
 (8) Wenn Beiträge nicht ohne weiteres entrichtet werden, sind sie mit Bescheid vorzuschreiben.
-(9) Gegen Bescheide der beitragseinhebenden Behörde ist eine Berufung an die beitragsverwaltende Behörde zulässig.
+(Anm.: Abs. 9 aufgehoben durch Art. 14 Z 2, BGBl. I Nr. 58/2017)
 (10) Bei wesentlichen Abweichungen der Zahl der tatsächlich zum In-Verkehr-Bringen geeigneten Reben von der Zahl der mit Bescheid bewilligten Reben hat der Versorger dies der Behörde unverzüglich zu melden und entsprechend nachzuweisen. Die Behörde hat den festgestellten Unterschiedsbetrag auf den im Folgejahr zu leistenden Beitrag anzurechnen.
 
 ## § 19
@@ -288,12 +288,13 @@ und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 7 270 €
 § 21. Verweise in diesem Bundesgesetz auf andere Rechtsvorschriften sind als Verweis auf die jeweils geltende Fassung zu verstehen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40151946","since":"2013-08-15","amended_by":"BGBl. I Nr. 189/2013"} -->
+<!-- {"label":"§ 22","id":"NOR40192252","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten von Rechtsvorschriften**
 § 22. (1) Mit dem Inkrafttreten dieses Bundesgesetzes wird das Rebenverkehrsgesetz, BGBl. Nr. 108/1948, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 502/1974, aufgehoben.
 (2) § 19 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2001 tritt mit 1. Jänner 2002 in Kraft.
 (3) § 20 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2013 tritt am 1. Jänner 2014 in Kraft.
+(4) § 18 Abs. 1 und § 18a Abs. 2 in der Fassung des Verwaltungsreformgesetzes BMLFUW, BGBl. I Nr. 58/2017, treten mit Ablauf des Tages der Kundmachung in Kraft. Gleichzeitig tritt § 18a Abs. 9 außer Kraft.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40033507","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
