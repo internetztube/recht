@@ -155,10 +155,11 @@ einzubringen.
 - 3. die Führung der Spanischen Hofreitschule und des Bundesgestütes Piber.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40079651","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 14a","id":"NOR40191882","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **In-Kraft-Treten**
-§ 14a. § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2006 tritt mit 1. Jänner 2007 in Kraft.
+§ 14a. (1) § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2006 tritt mit 1. Jänner 2007 in Kraft.
+(2) § 1, § 2 Abs. 1 Z 3, § 2 Abs. 2 sowie § 3 Abs. 2 letzter Satz in der Fassung des Verwaltungsreformgesetzes BMLFUW, BGBl. I Nr. 58/2017, treten mit 1. Jänner 2017 in Kraft. Gleichzeitig tritt § 2 Abs. 4 außer Kraft.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40012738","since":"2000-11-25"} -->
