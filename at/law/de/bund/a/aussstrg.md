@@ -66,12 +66,12 @@ language_status: "official"
 (4) Sobald das Gericht eine Verfahrenshandlung wegen der Bestellung eines gesetzlichen Vertreters vornimmt, werden der betroffenen Partei gegenüber laufende Notfristen unterbrochen, und zwar unabhängig davon, ob das Verfahren unterbrochen wird. Sie beginnen von neuem mit Rechtskraft der Entscheidung über die Bestellung des gesetzlichen Vertreters. Wird ein gesetzlicher Vertreter bestellt und war die Zustellung eines Schriftstücks fristauslösend, so beginnt die Frist mit Zustellung des Schriftstücks an diesen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40046634","since":"2005-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40192592","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Vertretungspflicht**
 § 6. (1) In Verfahren, in denen einander Anträge zweier oder mehrerer Parteien gegenüberstehen können, ist im Rekursverfahren nur ein Rechtsanwalt vertretungsbefugt; im Revisionsrekursverfahren müssen sich die Parteien in solchen Verfahren durch einen Rechtsanwalt vertreten lassen.
-(2) Sonst, jedenfalls aber in Verfahren über die Annahme an Kindes statt, über die Sachwalterschaft für behinderte Personen einschließlich der Vermögensrechte solcher Pflegebefohlener sowie in Verfahren über die Genehmigung von Rechtshandlungen sonstiger Pflegebefohlener, weiters vorbehaltlich des § 162 in Verlassenschaftsverfahren, in Verfahren zur Todeserklärung und Kraftloserklärung sowie in Grundbuchs-, Firmenbuch- und anderen Registerverfahren, ist im Rekursverfahren nur ein Rechtsanwalt oder Notar vertretungsbefugt; im Revisionsrekursverfahren müssen sich die Parteien durch einen Rechtsanwalt oder Notar vertreten lassen.
-(3) Schreiten die Präsidenten der Oberlandesgerichte, die Jugendwohlfahrtsträger, Staatsanwälte oder die Finanzprokuratur als Partei oder Parteienvertreter ein, so besteht für sie keine Vertretungspflicht. Sie sind den durch einen Rechtsanwalt vertretenen Parteien gleichzuhalten.
+(2) Sonst, jedenfalls aber in Verfahren über die Annahme an Kindes statt, über die Sachwalterschaft für behinderte Personen einschließlich der Vermögensrechte solcher Pflegebefohlener sowie in Verfahren über die Genehmigung von Rechtshandlungen sonstiger Pflegebefohlener, weiters – vorbehaltlich des § 162 – in Verlassenschaftsverfahren, in Verfahren zur Todeserklärung und Kraftloserklärung sowie in Grundbuchs-, Firmenbuch- und anderen Registerverfahren, ist im Rekursverfahren nur ein Rechtsanwalt oder Notar vertretungsbefugt; im Revisionsrekursverfahren müssen sich die Parteien durch einen Rechtsanwalt oder Notar vertreten lassen.
+(3) Schreiten die Präsidenten der Oberlandesgerichte, die Kinder- und Jugendhilfeträger, Staatsanwälte oder die Finanzprokuratur als Partei oder Parteienvertreter ein, so besteht für sie keine Vertretungspflicht. Sie sind den durch einen Rechtsanwalt vertretenen Parteien gleichzuhalten.
 (4) Soweit im Übrigen nichts anderes angeordnet ist, sind die Bestimmungen der Zivilprozessordnung über Bevollmächtigte sinngemäß anzuwenden.
 
 ## § 7
@@ -800,10 +800,10 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (3) Zustimmungserklärungen bleiben wirksam, solange sie nicht widerrufen wurden, und können auch einem weiteren Verfahren zugrundegelegt werden.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40046716","since":"2005-01-01"} -->
+<!-- {"label":"§ 88","id":"NOR40192593","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Inkognitoadoption**
-§ 88. (1) Die Vertragsteile können durch übereinstimmenden Antrag die Bewilligung der Annahme eines Minderjährigen von der Bedingung abhängig machen, dass alle oder einzelne der Zustimmungs- und Anhörungsberechtigten, ausgenommen der Jugendwohlfahrtsträger, auf die Mitteilung des Namens und des Wohnorts des Annehmenden und auf die Zustellung des Bewilligungsbeschlusses verzichten.
+§ 88. (1) Die Vertragsteile können durch übereinstimmenden Antrag die Bewilligung der Annahme eines Minderjährigen von der Bedingung abhängig machen, dass alle oder einzelne der Zustimmungs- und Anhörungsberechtigten, ausgenommen der Kinder- und Jugendhilfeträger, auf die Mitteilung des Namens und des Wohnorts des Annehmenden und auf die Zustellung des Bewilligungsbeschlusses verzichten.
 (2) Auf Verlangen des Verzichtenden sind ihm die persönlichen und wirtschaftlichen Verhältnisse des Annehmenden allgemein zu beschreiben.
 (3) Die Beschlussausfertigung, die den Verzichtenden zugestellt wird, darf keinen Hinweis auf den Namen oder den Wohnort des Annehmenden enthalten.
 (4) Tritt die Bedingung nach Abs. 1 nicht ein, so ist der Antrag abzuweisen.
@@ -821,11 +821,12 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (2) Im Anwendungsbereich des Haager Übereinkommens über den Schutz von Kindern und die Zusammenarbeit auf dem Gebiet der internationalen Adoption, BGBl. III Nr. 145/1999, ist in den Beschluss auch die Bescheinigung aufzunehmen, dass die Adoption gemäß den Bestimmungen dieses Übereinkommens zustande gekommen ist, insbesondere wann und vom wem die Zustimmungen der Zentralen Behörden zur Fortsetzung des Adoptionsverfahrens erteilt worden sind; das Gericht hat zu diesem Zweck eine Äußerung des zuständigen Amts der Landesregierung einzuholen.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40108859","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
+<!-- {"label":"§ 90","id":"NOR40192594","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Besondere Verfahrensbestimmungen**
 § 90. (1) Vor der Bewilligung der Annahme eines minderjährigen Kindes sind zu hören
-1. das minderjährige Kind unter sinngemäßer Anwendung des § 105 und 2. der Jugendwohlfahrtsträger.
+- 1. das minderjährige Kind unter sinngemäßer Anwendung des § 105 und
+- 2. der Kinder- und Jugendhilfeträger.
 (2) Im Verfahren über die Annahme an Kindes statt ist ein Abänderungsantrag nicht zulässig und werden Kosten nicht ersetzt. § 104 ist sinngemäß anzuwenden.
 (3) Das Gericht hat auf geeignete Weise zu ermitteln, ob die Annahme dem Wohl des minderjährigen Wahlkindes entspricht. Zu diesem Zweck hat es auch eine Auskunft aus dem Strafregister über die Wahleltern und gegebenenfalls über Personen in deren engem familiären Umfeld einzuholen.
 
@@ -955,12 +956,12 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (5) In Verfahren über die Bemessung, Durchsetzung und Hereinbringung des gesetzlichen Unterhalts Minderjähriger bleiben bei Entscheidungen über die Verfahrenshilfe die Unterhaltsansprüche des minderjährigen Kindes außer Betracht.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR40046730","since":"2003-12-13"} -->
+<!-- {"label":"§ 102","id":"NOR40192595","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Auskunftspflichten**
 § 102. (1) Personen, deren Einkommen oder Vermögen für die Entscheidung über den gesetzlichen Unterhalt zwischen in gerader Linie verwandten Personen von Belang ist, haben dem Gericht hierüber Auskunft zu geben und die Überprüfung von deren Richtigkeit zu ermöglichen.
 (2) Das Gericht kann auch das Arbeitsmarktservice, die in Betracht kommenden Träger der Sozialversicherung und andere Sozialleistungen gewährende Stellen um Auskunft über Beschäftigungs- oder Versicherungsverhältnisse oder über Einkommen von Personen ersuchen, deren Einkommen für die Entscheidung über den gesetzlichen Unterhalt zwischen in gerader Linie verwandten Personen von Belang ist. Kommt jemand den Pflichten nach Abs. 1 nicht nach, so kann auch dessen Dienstgeber um Auskunft ersucht werden. Steht die Unterhaltspflicht dem Grunde nach fest und kann das Gericht die Höhe des Unterhalts nicht auf andere Weise feststellen, so kann es auch die Finanzämter um Auskunft ersuchen.
-(3) Die Auskunftsersuchen nach Abs. 1 und Abs. 2 erster und zweiter Satz stehen auch dem Jugendwohlfahrtsträger als gesetzlichem Vertreter von Pflegebefohlenen zu.
+(3) Die Auskunftsersuchen nach Abs. 1 und Abs. 2 erster und zweiter Satz stehen auch dem Kinder- und Jugendhilfeträger als gesetzlichem Vertreter von Pflegebefohlenen zu.
 (4) Die Auskunftsersuchen sind so zu gestalten, dass dem Auskunftspflichtigen die rasche, vollständige und nachvollziehbare Beantwortung ermöglicht wird. Die Ersuchten sind zur Auskunftserteilung verpflichtet.
 
 ## § 103
@@ -990,25 +991,25 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (6) Das Bundesministerium für Justiz und die Stelle, die den Kinderbeistand namhaft gemacht hat, können die Namhaftmachung eines Kinderbeistands aus wichtigen Gründen widerrufen. Liegt ein solcher Grund vor, hat ihn das Gericht zu entheben und unter den Voraussetzungen des Abs. 1 einen anderen zu bestellen.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40147053","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 105","id":"NOR40192596","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Befragung Minderjähriger**
-§ 105. (1) Das Gericht hat Minderjährige in Verfahren über Pflege und Erziehung oder die persönlichen Kontakte persönlich zu hören. Der Minderjährige kann auch durch den Jugendwohlfahrtsträger, die Familiengerichtshilfe, durch Einrichtungen der Jugendgerichtshilfe oder in anderer geeigneter Weise, etwa durch Sachverständige, gehört werden, wenn er das zehnte Lebensjahr noch nicht vollendet hat, wenn dies seine Entwicklung oder sein Gesundheitszustand erfordert oder wenn sonst eine Äußerung der ernsthaften und unbeeinflussten Meinung des Minderjährigen nicht zu erwarten ist.
+§ 105. (1) Das Gericht hat Minderjährige in Verfahren über Pflege und Erziehung oder die persönlichen Kontakte persönlich zu hören. Der Minderjährige kann auch durch den Kinder- und Jugendhilfeträger, die Familiengerichtshilfe, durch Einrichtungen der Jugendgerichtshilfe oder in anderer geeigneter Weise, etwa durch Sachverständige, gehört werden, wenn er das zehnte Lebensjahr noch nicht vollendet hat, wenn dies seine Entwicklung oder sein Gesundheitszustand erfordert oder wenn sonst eine Äußerung der ernsthaften und unbeeinflussten Meinung des Minderjährigen nicht zu erwarten ist.
 (2) Die Befragung hat zu unterbleiben, soweit durch sie oder durch einen damit verbundenen Aufschub der Verfügung das Wohl des Minderjährigen gefährdet wäre oder im Hinblick auf die Verständnisfähigkeit des Minderjährigen offenbar eine überlegte Äußerung zum Verfahrensgegenstand nicht zu erwarten ist.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40147054","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 106","id":"NOR40192597","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**Befragung des Jugendwohlfahrtsträgers**
-§ 106. Der Jugendwohlfahrtsträger kann vor Verfügungen über Pflege und Erziehung oder über die persönlichen Kontakte gehört werden.
+**Befragung des Kinder- und Jugendhilfeträgers**
+§ 106. Der Kinder- und Jugendhilfeträger kann vor Verfügungen über Pflege und Erziehung oder über die persönlichen Kontakte gehört werden.
 
 ## § 106a
-<!-- {"label":"§ 106a","id":"NOR40147064","since":"2013-01-12","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 106a","id":"NOR40192598","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Familiengerichtshilfe**
 § 106a. (1) Die Familiengerichtshilfe unterstützt das Gericht auf dessen Auftrag bei der Sammlung der Entscheidungsgrundlagen, der Anbahnung einer gütlichen Einigung und der Information der Parteien in Verfahren über die Obsorge oder die persönlichen Kontakte.
 (2) Die Familiengerichtshilfe ist berechtigt, Personen, die über die Lebensumstände eines minderjährigen Kindes Auskünfte erteilen könnten, zu laden und zu befragen, sowie unmittelbaren Kontakt mit dem Kind herzustellen. Personen, in deren Obhut das Kind steht, sind verpflichtet, einen solchen Kontakt zu dulden. Gegen Personen, die ihre Pflicht zur Mitwirkung an Erhebungen der Familiengerichtshilfe verletzen, kann das Gericht angemessene Zwangsmittel nach § 79 Abs. 2 anordnen. § 20 Abs. 1 erster Satz ist bei Erhebungen der Familiengerichtshilfe nicht anzuwenden.
-(3) Die Sicherheitsbehörden, Staatsanwaltschaften, Gerichte sowie Einrichtungen zur Unterrichtung, Betreuung und Behandlung minderjähriger Personen haben den bei der Familiengerichtshilfe tätigen Personen die erforderlichen Auskünfte zu erteilen und Einsicht in die Akten und Aufzeichnungen zu gewähren; den Jugendwohlfahrtsträger trifft nur die Pflicht zur Auskunftserteilung. Die bei der Familiengerichtshilfe tätigen Personen sind, außer wenn sie eine amtliche Mitteilung zu machen haben, jedermann gegenüber zur Verschwiegenheit über die in Ausübung ihrer Tätigkeit gemachten, im Interesse eines Beteiligten geheim zu haltenden Wahrnehmungen verpflichtet.
+(3) Die Sicherheitsbehörden, Staatsanwaltschaften, Gerichte sowie Einrichtungen zur Unterrichtung, Betreuung und Behandlung minderjähriger Personen haben den bei der Familiengerichtshilfe tätigen Personen die erforderlichen Auskünfte zu erteilen und Einsicht in die Akten und Aufzeichnungen zu gewähren; den Kinder- und Jugendhilfeträger trifft nur die Pflicht zur Auskunftserteilung. Die bei der Familiengerichtshilfe tätigen Personen sind, außer wenn sie eine amtliche Mitteilung zu machen haben, jedermann gegenüber zur Verschwiegenheit über die in Ausübung ihrer Tätigkeit gemachten, im Interesse eines Beteiligten geheim zu haltenden Wahrnehmungen verpflichtet.
 (4) Die bei der Familiengerichtshilfe tätigen Personen erstatten dem Gericht schriftlich oder in der mündlichen Verhandlung Bericht. Für die Ablehnung einer bei der Familiengerichtshilfe tätigen Person gelten die Bestimmungen über die Ablehnung eines Sachverständigen sinngemäß.
 
 ## § 106b
@@ -1043,11 +1044,11 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (5) In Verfahren über die Obsorge und die persönlichen Kontakte findet ein Kostenersatz nicht statt.
 
 ## § 107a
-<!-- {"label":"§ 107a","id":"NOR40147067","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 107a","id":"NOR40192599","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**Besondere Entscheidungen bei vom Jugendwohlfahrtsträger gesetzten Maßnahmen**
-§ 107a. (1) In Verfahren über einen Antrag des Jugendwohlfahrtsträgers nach § 211 Abs. 1 zweiter Satz ABGB hat das Gericht auf Antrag des Kindes oder der Person, in deren Obsorge eingegriffen wurde, unverzüglich, tunlichst binnen vier Wochen, auszusprechen, ob die Maßnahme des Jugendwohlfahrtsträgers unzulässig oder vorläufig zulässig ist. Ein solcher Antrag muss binnen vier Wochen nach Beginn der Maßnahme gestellt werden. Erklärt das Gericht die Maßnahme für unzulässig, so kommt dieser Entscheidung vorläufige Verbindlichkeit und Vollstreckbarkeit zu, sofern das Gericht diese nicht ausschließt; im Übrigen gilt § 44 sinngemäß. Die Frist für den Rekurs, mit dem die Unzulässigerklärung der Maßnahme angefochten wird, beträgt drei Tage. Gegen die vorläufige Zulässigerklärung ist ein Rechtsmittel nicht zulässig.
-(2) Hat der Jugendwohlfahrtsträger die Maßnahme beendet, so hat das Gericht auf Antrag des Kindes oder der Person, in deren Obsorge eingegriffen wurde, auszusprechen, ob die Maßnahme unzulässig war. Ein solcher Antrag muss binnen drei Monaten nach Beendigung der Maßnahme gestellt werden.
+**Besondere Entscheidungen bei vom Kinder- und Jugendhilfeträger gesetzten Maßnahmen**
+§ 107a. (1) In Verfahren über einen Antrag des Kinder- und Jugendhilfeträgers nach § 211 Abs. 1 zweiter Satz ABGB hat das Gericht auf Antrag des Kindes oder der Person, in deren Obsorge eingegriffen wurde, unverzüglich, tunlichst binnen vier Wochen, auszusprechen, ob die Maßnahme des Kinder- und Jugendhilfeträgers unzulässig oder vorläufig zulässig ist. Ein solcher Antrag muss binnen vier Wochen nach Beginn der Maßnahme gestellt werden. Erklärt das Gericht die Maßnahme für unzulässig, so kommt dieser Entscheidung vorläufige Verbindlichkeit und Vollstreckbarkeit zu, sofern das Gericht diese nicht ausschließt; im Übrigen gilt § 44 sinngemäß. Die Frist für den Rekurs, mit dem die Unzulässigerklärung der Maßnahme angefochten wird, beträgt drei Tage. Gegen die vorläufige Zulässigerklärung ist ein Rechtsmittel nicht zulässig.
+(2) Hat der Kinder- und Jugendhilfeträger die Maßnahme beendet, so hat das Gericht auf Antrag des Kindes oder der Person, in deren Obsorge eingegriffen wurde, auszusprechen, ob die Maßnahme unzulässig war. Ein solcher Antrag muss binnen drei Monaten nach Beendigung der Maßnahme gestellt werden.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR40147056","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
@@ -1064,7 +1065,7 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (3) Der Standesbeamte hat das für die Entscheidung über die Obsorge zuständige Gericht unter Anschluss der Erklärungen der Eltern schriftlich über eine Bestimmung der Obsorge (§ 177 Abs. 2 ABGB) zu informieren.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR40147058","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 110","id":"NOR40192600","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Durchsetzung von Regelungen der Obsorge oder des Rechts auf persönliche Kontakte**
 § 110. (1) Die zwangsweise Durchsetzung einer Regelung der Obsorge oder des Rechts auf persönliche Kontakte hat nur dann zu erfolgen, wenn
@@ -1073,7 +1074,7 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 - 3. die Obsorge vor dem Standesbeamten bestimmt worden ist.
 (2) Eine Vollstreckung nach der Exekutionsordnung ist ausgeschlossen. Das Gericht hat auf Antrag oder von Amts wegen angemessene Zwangsmittel nach § 79 Abs. 2 anzuordnen. Regelungen, die die persönlichen Kontakte betreffen, sind auch gegen den Willen des Elternteils durchzusetzen, der mit dem Minderjährigen nicht im gemeinsamen Haushalt lebt. Regelungen, die die Obsorge betreffen, kann das Gericht auch durch Anwendung angemessenen unmittelbaren Zwanges vollziehen.
 (3) Das Gericht kann von der Fortsetzung der Durchsetzung auch von Amts wegen nur absehen, wenn und solange sie das Wohl des Minderjährigen gefährdet.
-(4) Wenn es das Wohl des betroffenen Minderjährigen verlangt, kann das Gericht bei der Durchsetzung der gerichtlichen oder gerichtlich genehmigten Regelung der Obsorge den Jugendwohlfahrtsträger oder die Jugendgerichtshilfe um Unterstützung, insbesondere um die vorübergehende Betreuung des Minderjährigen, ersuchen. Unmittelbarer Zwang zur Durchsetzung der gerichtlichen Regelung darf jedoch ausschließlich durch Gerichtsorgane ausgeübt werden; diese können die Organe des öffentlichen Sicherheitsdiensts beiziehen.
+(4) Wenn es das Wohl des betroffenen Minderjährigen verlangt, kann das Gericht bei der Durchsetzung der gerichtlichen oder gerichtlich genehmigten Regelung der Obsorge den Kinder- und Jugendhilfeträger oder die Jugendgerichtshilfe um Unterstützung, insbesondere um die vorübergehende Betreuung des Minderjährigen, ersuchen. Unmittelbarer Zwang zur Durchsetzung der gerichtlichen Regelung darf jedoch ausschließlich durch Gerichtsorgane ausgeübt werden; diese können die Organe des öffentlichen Sicherheitsdiensts beiziehen.
 
 ## § 111
 <!-- {"label":"§ 111","id":"NOR40147059","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
@@ -1330,12 +1331,12 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (2) Zur Beurteilung der Sicherheit und Wirtschaftlichkeit der Anlegung von Mündelgeld hat das Gericht einen Sachverständigen beizuziehen.
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR40046761","since":"2005-01-01"} -->
+<!-- {"label":"§ 133","id":"NOR40192833","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Aufsicht über die Verwaltung des Vermögens Pflegebefohlener**
 § 133. (1) Bestehen Anhaltspunkte dafür, dass ein Pflegebefohlener ein nennenswertes Vermögen hat, so hat das Gericht dieses von Amts wegen zu erforschen. Hat demnach der Pflegebefohlene nennenswertes Vermögen, so hat das Gericht dessen Verwaltung mit dem Ziel zu überwachen, eine Gefährdung des Wohles des Pflegebefohlenen hintanzuhalten.
 (2) Sind Eltern, Großeltern oder Pflegeeltern mit der Verwaltung des Vermögens im Rahmen der Obsorge betraut, so hat das Gericht die Verwaltung des Vermögens nur zu überwachen, wenn eine unbewegliche Sache zum Vermögen gehört oder der Wert des Vermögens oder der Jahreseinkünfte 10 000 Euro wesentlich übersteigt.
-(3) In jedem Fall hat das Gericht die Verwaltung auch nicht nennenswerten Vermögens zu überwachen, wenn dies zur Abwehr einer unmittelbar drohenden Gefahr für das Wohl des Pflegebefohlenen erforderlich ist. Unter diesen Voraussetzungen hat das Gericht auch die Verwaltungstätigkeit des Jugendwohlfahrtsträgers zu überwachen.
+(3) In jedem Fall hat das Gericht die Verwaltung auch nicht nennenswerten Vermögens zu überwachen, wenn dies zur Abwehr einer unmittelbar drohenden Gefahr für das Wohl des Pflegebefohlenen erforderlich ist. Unter diesen Voraussetzungen hat das Gericht auch die Verwaltungstätigkeit des Kinder- und Jugendhilfeträgers zu überwachen.
 (4) Zur Erforschung des Vermögens und zur Überwachung seiner Verwaltung, einschließlich zu seiner Sicherung, kann das Gericht insbesondere dem gesetzlichen Vertreter Aufträge erteilen, Auskünfte von Kreditunternehmen oder von gemäß § 102 auskunftspflichtigen Personen einholen, eine Schätzung, die Sperre von Guthaben sowie die gerichtliche Verwahrung von Urkunden und Fahrnissen anordnen sowie einstweilige Vorkehrungen treffen.
 
 ## § 134
@@ -1345,9 +1346,9 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 § 134. Im Rahmen der Überwachung der Verwaltung des Vermögens hat der gesetzliche Vertreter gegenüber dem Gericht zum Ablauf des ersten vollen Jahres der Überwachung (Antrittsrechnung), danach in angemessenen Zeitabständen von höchstens drei Jahren (laufende Rechnung) sowie nach Beendigung der Vermögensverwaltung (Schlussrechnung) Rechnung zu legen. Dazu hat das Gericht dem gesetzlichen Vertreter die erforderlichen Aufträge zu erteilen; bei der laufenden Rechnung und der Schlussrechnung hat dies jeweils mit der Entscheidung über die letzte Rechnung zu geschehen.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR40046763","since":"2005-01-01"} -->
+<!-- {"label":"§ 135","id":"NOR40192601","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 135. (1) Eltern, Großeltern und Pflegeeltern im Rahmen der Obsorge sowie der Jugendwohlfahrtsträger sind gegenüber dem Gericht zur Rechnungslegung nur verpflichtet, soweit das Gericht dies aus besonderen Gründen verfügt.
+§ 135. (1) Eltern, Großeltern und Pflegeeltern im Rahmen der Obsorge sowie der Kinder- und Jugendhilfeträger sind gegenüber dem Gericht zur Rechnungslegung nur verpflichtet, soweit das Gericht dies aus besonderen Gründen verfügt.
 (2) Die Verpflichtung anderer gesetzlicher Vertreter zur laufenden Rechnung kann das Gericht einschränken, soweit dadurch kein Nachteil für den Pflegebefohlenen zu besorgen ist.
 (3) Selbst wenn der gesetzliche Vertreter dem Gericht gegenüber von der Rechnungslegung befreit ist, bleibt er verpflichtet, Belege über die Verwaltung nennenswerten Vermögens zu sammeln, sie aufzubewahren und dem Gericht den Erwerb unbeweglicher Sachen oder eine Überschreitung des Wertes von 10 000 Euro mitzuteilen.
 (4) Zur Abwehr einer Gefährdung des Wohles des Pflegebefohlenen hat das Gericht einem gesetzlichen Vertreter einen besonderen Auftrag zur Rechnungslegung zu erteilen.
@@ -1384,12 +1385,12 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (2) Ein Kostenersatz und ein Abänderungsverfahren finden nicht statt.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR40147063","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 140","id":"NOR40192602","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **11. Abschnitt**
 **Sonstige Bestimmungen**
 **Schutz des Privat- und Familienlebens**
-§ 140. (1) Mündliche Verhandlungen sind nicht öffentlich. Das Gericht kann, wenn sich keine Partei dagegen ausspricht, die Öffentlichkeit herstellen, soweit keine Umstände des Privat- und Familienlebens erörtert werden und dies mit dem Wohl des Pflegebefohlenen vereinbar ist. An den nichtöffentlichen Teilen des Beweisverfahrens können neben den im § 19 Abs. 5 genannten Personen auch die gesetzlichen Vertreter des Minderjährigen sowie die Vertreter des Jugendwohlfahrtsträgers, der Familiengerichtshilfe und der Jugendgerichtshilfe teilnehmen.
+§ 140. (1) Mündliche Verhandlungen sind nicht öffentlich. Das Gericht kann, wenn sich keine Partei dagegen ausspricht, die Öffentlichkeit herstellen, soweit keine Umstände des Privat- und Familienlebens erörtert werden und dies mit dem Wohl des Pflegebefohlenen vereinbar ist. An den nichtöffentlichen Teilen des Beweisverfahrens können neben den im § 19 Abs. 5 genannten Personen auch die gesetzlichen Vertreter des Minderjährigen sowie die Vertreter des Kinder- und Jugendhilfeträgers, der Familiengerichtshilfe und der Jugendgerichtshilfe teilnehmen.
 (2) Mitteilungen über Umstände des Privat- und Familienlebens, an deren Geheimhaltung ein begründetes Interesse einer Partei oder eines Dritten besteht, dürfen, soweit deren Kenntnis ausschließlich durch das Verfahren vermittelt wurde, nicht veröffentlicht werden (§ 301 Abs. 1 StGB).
 (3) Soweit es das Wohl eines Minderjährigen verlangt, hat das Gericht überdies Personen zur Geheimhaltung (§ 301 Abs. 2 zweiter Fall StGB) bestimmter Tatsachen, von denen sie ausschließlich durch das Verfahren Kenntnis erlangt haben, zu verpflichten. Dieser Beschluss ist selbständig anfechtbar.
 
@@ -2004,6 +2005,15 @@ Der Beglaubigungsvermerk ist entsprechend dem Antrag entweder auf der Papierurku
 
 **Inkrafttreten des Bundesgesetzes BGBl. I Nr. 50/2016**
 § 207l. § 188 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 tritt mit 1. Juli 2016 in Kraft.
+
+## § 207m
+<!-- {"label":"§ 207m","id":"NOR40192644","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**Inkrafttreten und Übergangsbestimmung zum Bundesgesetz BGBl. I Nr. 59/2017**
+§ 207m. (1) Die §§ 4, 6 Abs. 2, 13, 19, 20, 82, 102 Abs. 3, 116a bis 131c, 131e, 131g, 132, 132a, 133 bis 141, 145a und 154 samt Überschriften sowie die Überschrift des 10. Abschnittes in der Fassung des 2. Erwachsenenschutz-Gesetzes, BGBl. I Nr. 59/2017 (2. ErwSchG), treten, soweit im Folgenden nichts anderes bestimmt ist, mit 1. Juli 2018 in Kraft und sind auf Verfahren anzuwenden, die nach dem 30. Juni 2018 anhängig sind oder anhängig werden.
+(2) Die §§ 6 Abs. 3, 88, 90, 102 Abs. 3, 105, 106, 106a, 107a, 110, 133 Abs. 3, 135 Abs. 1 und 140 in der Fassung des Art. 6 Z 3 2. ErwSchG treten mit dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
+(3) Ein im Zeitpunkt des Inkrafttretens des 2. ErwSchG anhängiges Verfahren über die Bestellung eines Sachwalters ist nach den §§ 116a bis 126 in der Fassung des 2. ErwSchG in erster Instanz fortzusetzen; ein in höherer Instanz anhängiges Verfahren ist – wenn noch Entscheidungsgrundlagen fehlen – dem Erstgericht zu überweisen und von diesem so fortzusetzen, als ob das Rechtsmittelgericht die Entscheidung aufgehoben und das Verfahren an die erste Instanz zurückverwiesen hätte. Es liegt im Ermessen des Gerichts, ob es den Erwachsenenschutzverein (§ 1 ErwSchVG) mit einer Abklärung im Sinn des § 117a beauftragt. Ist ein einstweiliger Sachwalter bestellt, so ist er mit Inkrafttreten des 2. ErwSchG einstweiliger Erwachsenenvertreter.
+(4) Für im Zeitpunkt des Inkrafttretens des 2. ErwSchG anhängige Verfahren auf Änderung, Übertragung oder Beendigung der Sachwalterschaft gilt Abs. 3 sinngemäß.
 
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40046836","since":"2005-01-01"} -->
