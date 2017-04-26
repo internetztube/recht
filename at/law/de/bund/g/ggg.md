@@ -390,11 +390,11 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 (5) In Ansehung von Eintragungsgebühren nach Tarifpost 9 lit. b ist jedoch kein Mehrbetrag nach Abs. 1 zu entrichten, wenn die Abbuchung und Einziehung erst später als drei Monate nach der Eintragung ganz oder teilweise erfolglos geblieben ist.
 
 ## Art. 1 § 31a
-<!-- {"label":"Art. 1 § 31a","id":"NOR40177055","since":"2016-01-01","amended_by":"BGBl. I Nr. 156/2015"} -->
+<!-- {"label":"Art. 1 § 31a","id":"NOR40192713","since":"2017-04-26","amended_by":"BGBl. I Nr. 60/2017"} -->
 
 **Neufestsetzung von Gebühren und Bemessungsgrundlagen**
 § 31a. (1) Die Bundesministerin für Justiz hat durch Verordnung die in diesem Bundesgesetz und dessen Tarif angeführten festen Gebühren sowie die in § 26 Abs. 4 und § 31 Abs. 1, Anmerkung 8 zur Tarifpost 7, Anmerkung 1a und 6 zur Tarifpost 9, Anmerkung 1a zur Tarifpost 10 und Anmerkung 3a zur Tarifpost 12 angeführten Beträge neu festzusetzen, sobald und soweit sich der von der Bundesanstalt Statistik Österreich verlautbarte Verbraucherpreisindex 2000 oder der an seine Stelle tretende Index gegenüber der für März 2001 veröffentlichten und in der Folge gegenüber der der letzten Festsetzung zugrunde gelegten Indexzahl um mehr als 5 vH geändert hat. Die neuen Beträge sind aus den Beträgen dieses Bundesgesetzes und dessen Tarifs im Verhältnis der Veränderung der für März 2001 verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden endgültigen Indexzahl zu berechnen. Die so berechneten Beträge über 15 Euro sind auf volle Eurobeträge kaufmännisch zu runden. Beträge zwischen 5 und 15 Euro sind auf die nächsten vollen 10 Cent, Beträge unter 5 Euro auf den nächsten vollen Cent jeweils kaufmännisch zu runden. Die neuen Beträge gelten ab dem der Veröffentlichung der endgültigen Indexzahl durch die Bundesanstalt Statistik Österreich drittfolgenden Monatsersten.
-(2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sowie in der Tarifpost 4 Z I für die Gebührenstufe über 70 000 Euro sind bei der Neufestsetzung der Gebühren zusätzlich zu den Änderungen nach Abs. 1 jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
+(2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren – zusätzlich zu den Änderungen nach Abs. 1 – jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
 <!-- {"label":"Art. 1 § 32","id":"NOR40187973","since":"2017-01-18","amended_by":"BGBl. I Nr. 100/2016"} -->
@@ -947,6 +947,14 @@ Zu Z IV:
 **(Anm.: aus BGBl. I Nr. 115/2003, zu den §§ 2, 4, 6a, 16, 32 und Art. VI, BGBl. Nr. 501/1984)**
 Mit Rücksicht auf dieses Bundesgesetz dürfen bereits vor seinem In-Kraft-Treten die notwendigen organisatorischen und personellen Maßnahmen getroffen werden.
 
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR40192716","since":"2017-04-26"} -->
+
+**Artikel 4**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 60/2017), zu den §§ 26b, 31a und 32, BGBl. Nr. 501/1984)**
+Mit diesem Bundesgesetz wird die Richtlinie 2012/17/EU zur Änderung der Richtlinie 89/666/EWG sowie der Richtlinien 2005/56/EG und 2009/101/EG in Bezug auf die Verknüpfung von Zentral-, Handels- und Gesellschaftsregistern, ABl. Nr. L 156 vom 16.06.2012 S. 1, umgesetzt.
+
 ## Art. 4 § 2
 <!-- {"label":"Art. 4 § 2","id":"NOR12160264","since":"1991-01-01"} -->
 
@@ -972,7 +980,7 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits vor seinem In-Kraft-Trete
 § 1. Verordnungen zur Vollziehung dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Gleiches gilt für Richtlinien und sonstige organisatorische und technische Maßnahmen zur Vorbereitung der zeitgerechten Umsetzung dieses Bundesgesetzes. Die Verordnungen und Richtlinien dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Wirksamkeit gesetzt werden.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40192196","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"Art. 6","id":"NOR40192926","since":"2017-04-26","amended_by":"BGBl. I Nr. 60/2017"} -->
 
 **ARTIKEL VI**
 **In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen**
@@ -1066,6 +1074,9 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits vor seinem In-Kraft-Trete
 - 62. Die §§ 2, 3, 6, 7, 19, 21, 22, 25, 26b und 31a sowie die Tarifposten 1 bis 10 und 12 bis 13a in der Fassung der Gerichtsgebühren-Novelle 2015, BGBl. I Nr. 156/2015 treten mit 1. Jänner 2016 in Kraft und sind auf Fälle anzuwenden, in denen der Gebühren auslösende Sachverhalt nach dem 31. Dezember 2015 abschließend verwirklicht wird. § 23 tritt mit 31. Dezember 2015 außer Kraft. § 31a ist auf die mit der Gerichtsgebühren-Novelle 2015, BGBl. I Nr. 156/2015, neu geschaffenen oder geänderten Gebührentatbestände mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung jeweils die für Mai 2013 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2000 ist.
 - 63. § 2 Z 1 lit. c sowie die Tarifposten 1 bis 3 in der Fassung der Exekutionsordnungs-Novelle 2016, BGBl. I Nr. 100/2016 treten mit 18. Jänner 2017 in Kraft. § 31a ist auf die mit der Exekutionsordnungs-Novelle 2016, BGBl. I Nr. 100/2016, neu geschaffenen oder geänderten Gebührentatbestände mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung die für Mai 2013 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2000 ist.
 - 64. Die Tarifpost 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2017 tritt mit 1. Juli 2017 in Kraft und ist auf Fälle anzuwenden, in denen der Gebühren auslösende Sachverhalt nach dem 30. Juni 2017 abschließend verwirklicht wird.
+- 65. Die Tarifpost 7 Z I lit. c Z 1 und 2, die Anmerkung 8 zur Tarifpost 7, die Tarifpost 10 Z I lit. c Z 13, Tarifpost 12 lit. j und die Anmerkung 3 lit. g zur Tarifpost 15 in der Fassung des 2. Erwachsenenschutz-Gesetzes, BGBl. I Nr. 59/2017 (2. ErwSchG), treten mit 1. Juli 2018 in Kraft und sind auf Sachverhalte anzuwenden, in denen sich die Gebührenpflicht nach dem 30. Juni 2018 verwirklicht. Tarifpost 11 lit. d tritt mit Ablauf des 30. Juni 2018 außer Kraft, ist aber auf Sachverhalte weiterhin anzuwenden, in denen die Gebührenpflicht vor dem 1. Juli 2018 verwirklicht wurde.
+(Anm.: Z 66 wurde nicht vergeben)
+- 67. § 26b Abs. 2, Tarifposten 9 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2017, treten mit 1. Juni 2017 in Kraft. Sie sind auf Fälle anzuwenden, in denen der Gebühren auslösende Sachverhalt nach dem 31. Mai 2017 verwirklicht wurde; auf Fälle, in denen der Gebühren auslösende Sachverhalt vor dem 1. Juni 2017 verwirklicht wurde, ist die bisherige Rechtlage weiterhin anzuwenden. § 31a ist auf die mit dem Bundesgesetz BGBl. I Nr. 60/2017 neu geschaffenen oder geänderten Gebührentatbestände mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung jeweils die für Mai 2013 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2000 ist.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40137632","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
