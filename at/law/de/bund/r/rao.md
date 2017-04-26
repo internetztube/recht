@@ -898,7 +898,7 @@ In der Umlagenordnung kann ferner vorgesehen werden, dass die Beiträge der Rech
 (3) Die Organe der Schiedsgerichte sind bei der Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40190406","since":"2017-01-14","amended_by":"BGBl. I Nr. 10/2017"} -->
+<!-- {"label":"§ 60","id":"NOR40192917","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **X. Abschnitt**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Jänner 2016**
@@ -909,6 +909,7 @@ In der Umlagenordnung kann ferner vorgesehen werden, dass die Beiträge der Rech
 (5) § 34 Abs. 1 Z 2 in der Fassung des Berufsrechts-Änderungsgesetzes 2016 tritt mit 1. Juli 2018 in Kraft. Soweit in § 34 Abs. 2 Z 1 lit. c auf den Begriff des „gerichtlichen Erwachsenenvertreters“ Bezug genommen wird, ist dies bis zum 30. Juni 2018 als Bezugnahme auf den Begriff des „Sachwalters“ im Sinn des § 268 ABGB in der Fassung des SWRÄG 2006, BGBl. I Nr. 92/2006, zu verstehen.
 (6) §§ 23 Abs. 5, 27 Abs. 1 lit. a, Abs. 4 und 6, 49 Abs. 1 erster und zweiter Satz sowie 49 Abs. 1a, 2 und 3 in der Fassung des Berufsrechts-Änderungsgesetzes 2016 treten mit 1. Jänner 2018 in Kraft. Der Österreichische Rechtsanwaltskammertag hat die nach § 49 Abs. 1 festzusetzende Satzung bis längstens 31. Dezember 2017 zu erlassen und darin ein Inkrafttreten mit 1. Jänner 2018 vorzusehen. Im Fall der fristgerechten Erlassung dieser Satzung treten die von den Rechtsanwaltskammern erlassenen Satzungen der Versorgungseinrichtungen mit Ablauf des 31. Dezember 2017 außer Kraft. Erfolgt keine fristgerechte Erlassung, so bleiben die Satzungen der Versorgungseinrichtungen der Rechtsanwaltskammern bis zur Erlassung einer Verordnung des Bundesministers für Justiz gemäß § 49 Abs. 3 in Kraft.
 (7) Hat die Änderung des § 39 Abs. 1 durch das Berufsrechts-Änderungsgesetzes 2016 eine Verringerung der Zahl der Delegierten der Vertreterversammlung aus dem Kreis der Rechtsanwälte zur Folge, so hat eine entsprechende Neuwahl nach § 24 Abs. 1 Z 4 spätestens in der ersten nach dem 31. Dezember 2016 stattfindenden Plenarversammlung der betreffenden Rechtsanwaltskammer zu erfolgen. Bis zu einer solchen Neuwahl bleiben die Amtsdauer und die Befugnisse der zuvor gewählten Delegierten unberührt.
+(8) §§ 10b und 28 Abs. 1 lit. o in der Fassung des 2. Erwachsenenschutz-Gesetzes, BGBl. I Nr. 59/2017 (2. ErwSchG), treten mit 1. Jänner 2018, § 1 und § 23 Abs. 2a in der Fassung des 2. Erwachsenenschutz-Gesetzes, BGBl. I Nr. 59/2017 (2. ErwSchG), treten mit 1. Juli 2018 in Kraft. Ein Rechtsanwalt kann sich nach dem 31. Dezember 2017 in die Liste nach § 28 Abs. 1 lit. o eintragen lassen. Die Rechtsanwaltskammer hat nach dem 30. Juni 2018 die Prüfung im Sinn des § 23 Abs. 2a in der Fassung des 2. ErwSchG vorzunehmen.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40063244","since":"2005-03-01"} -->
