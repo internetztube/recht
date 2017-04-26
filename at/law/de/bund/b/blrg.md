@@ -118,10 +118,10 @@ zulassen.
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40151692","since":"2013-06-19","amended_by":"BGBl. I Nr. 97/2013"} -->
+<!-- {"label":"§ 10","id":"NOR40191870","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Inkrafttreten; Außerkrafttreten**
-§ 10. (1) Die mit Art. VIII der B-VG-Novelle 1988, BGBl. Nr. 685, in das Bundesrecht übergeleiteten landesrechtlichen Vorschriften über die Luftreinhaltung treten soweit sie noch als partikuläres Bundesrecht in Geltung stehen mit In-Kraft-Treten dieses Bundesgesetzes außer Kraft.
+§ 10. (1) Die mit Art. VIII der B-VG-Novelle 1988, BGBl. Nr. 685, in das Bundesrecht übergeleiteten landesrechtlichen Vorschriften über die Luftreinhaltung treten soweit sie noch als partikuläres Bundesrecht in Geltung stehen – mit In-Kraft-Treten dieses Bundesgesetzes außer Kraft.
 Dazu zählen insbesondere:
 - 1. Kärntner Luftreinhaltegesetz, LGBl. Nr. 42/1979, in der Fassung der Gesetze LGBl. Nr. 30/1988 und 22/1993;
 - 2. Verordnung der Kärntner Landesregierung betreffend Durchführungsbestimmungen zum Luftreinhaltungsgesetz, LGBl. Nr. 26/1981, in der Fassung der Verordnungen LGBl. Nr. 66/1984, 17/1988, 31/1988, 92/1993 und 15/1994: § 1, § 1a, § 4.
@@ -145,3 +145,4 @@ Dazu zählen insbesondere:
 (2) Der Titel, § 1a samt Überschrift, § 2 Abs. 2, die §§ 3 und 7 samt Überschriften, § 8 Abs. 1 Z 2 bis 4, die Überschrift zu § 10 sowie § 10 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2010 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft; gleichzeitig treten § 4 Abs. 2 sowie das Bundesgesetz über das Verbot des Verbrennens biogener Materialien außerhalb von Anlagen, BGBl. Nr. 405/1993, außer Kraft.
 (3) § 6 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 (4) Die §§ 1a Abs. 1 und 3 Abs. 1 und Abs. 4 Z 5 und 6 sowie § 4 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2013 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(5) § 3 Abs. 3 Z 4 bis 6 in der Fassung des Verwaltungsreformgesetzes BMLFUW, BGBl. I Nr. 58/2017, tritt mit 1. Jänner 2017 in Kraft.

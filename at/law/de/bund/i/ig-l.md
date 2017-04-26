@@ -63,14 +63,14 @@ language_status: "official"
 (24) Messstellen für den städtischen Hintergrund im Sinne dieses Bundesgesetzes sind Standorte in städtischen Gebieten des Bundesgebiets, an denen die Messwerte repräsentativ für die Exposition der allgemeinen städtischen Bevölkerung sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40120323","since":"2010-08-19","amended_by":"BGBl. I Nr. 77/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40192299","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **2. Abschnitt**
 **Immissionsüberwachung**
 **Immissionsgrenzwerte und Vorgaben in Bezug auf PM2,5**
 § 3. (1) Im gesamten Bundesgebiet gelten die unter Bedachtnahme auf die einschlägigen wissenschaftlichen Erkenntnisse in den Anlagen 1 und 2 festgelegten Immissionsgrenzwerte zum dauerhaften Schutz der menschlichen Gesundheit.
 (2) Für die Luftschadstoffe Schwefeldioxid und Stickstoffdioxid gelten im gesamten Bundesgebiet die in Anlage 4 festgelegten Alarmwerte.
-(3) Für Stickstoffdioxid und PM2,5 gelten zusätzlich im gesamten Bundesgebiet die in den Anlagen 5a und 5c festgelegten Zielwerte, für Arsen, Kadmium, Nickel und Benzo(a)pyren gelten die in der Anlage 5b festgelegten Zielwerte.
+(3) Für Stickstoffdioxid gilt zusätzlich im gesamten Bundesgebiet der in Anlage 5a festgelegte Zielwert.
 (4) Für PM2,5 gelten zusätzlich die in § 3a festgelegte Verpflichtung in Bezug auf den AEI und das in § 3b festgelegte nationale Ziel für die Reduzierung des AEI.
 (5) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann zur innerstaatlichen Umsetzung von Richtlinien der Europäischen Union sowie unter Bedachtnahme auf die einschlägigen wissenschaftlichen Erkenntnisse mit Verordnung festlegen:
 - 1. Immissionsgrenzwerte (§ 2 Abs. 4 und 5) für solche Luftschadstoffe, die geeignet sind, ein anderes Schutzgut (§ 2 Abs. 6) als das in Abs. 1 genannte zu gefährden oder Menschen unzumutbar zu belästigen;
@@ -117,13 +117,13 @@ language_status: "official"
 - 12. Angaben über die Durchführung der Vorerkundung (§ 5 Abs. 2).
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40120325","since":"2010-08-19","amended_by":"BGBl. I Nr. 77/2010"} -->
+<!-- {"label":"§ 5","id":"NOR40192300","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Meßstellen, Meßzentralen**
 § 5. (1) Die Landeshauptmänner haben die Messstellen einzurichten und zu betreiben. Sie haben sich unter anderem an den Standorten Sonnblick (Salzburg), Zöbelboden (Oberösterreich), Illmitz (Burgenland) und Vorhegg (Kärnten) der Messstellen des Umweltbundesamtes zu bedienen.
-(2) Sofern die begründete Annahme besteht, daß ein Schutzgut (§ 2 Abs. 6) gefährdet ist, kann der Landeshauptmann
+(2) Sofern die begründete Annahme besteht, dass ein Schutzgut (§ 2 Abs. 6) gefährdet ist, kann der Landeshauptmann
 - 1. zur Beschreibung der Immissionssituation und
-- 2. zur Erhebung der Immissionsbelastung durch jene Luftschadstoffe, für die kein Immissionsgrenz- oder –zielwert in den Anlagen 1, 2 und 5b oder in einer Verordnung nach § 3 Abs. 5 festgelegt ist,
+- 2. zur Erhebung der Immissionsbelastung durch jene Luftschadstoffe, für die kein Immissionsgrenz- oder –zielwert in den Anlagen 1 oder 2 oder in einer Verordnung nach § 3 Abs. 5 festgelegt ist,
 Vorerkundungsmessungen durchführen; diese Messungen können auch der Bestimmung der Lage von Meßstellen dienen.
 (3) Die Zusammenfassung der Meßdaten erfolgt in den Meßzentralen. In jedem Bundesland ist für die vom Landeshauptmann betriebenen Meßstellen eine Meßzentrale einzurichten und zu betreiben. Das Umweltbundesamt hat für die von ihm betriebenen Meßstellen eine Meßzentrale einzurichten und zu betreiben.
 (4) Die in einer Meßzentrale kontinuierlich erfaßten Meßdaten sind mittels Datenverbund (§ 6) allen anderen Meßzentralen zur Verfügung zu stellen.
@@ -138,12 +138,12 @@ Vorerkundungsmessungen durchführen; diese Messungen können auch der Bestimmung
 (3) Bei Änderung des Meßkonzepts (§ 4) ist der Datenverbund innerhalb von sechs Monaten anzupassen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40120326","since":"2010-08-19","amended_by":"BGBl. I Nr. 77/2010"} -->
+<!-- {"label":"§ 7","id":"NOR40192301","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **3. Abschnitt**
 **Überschreitung eines Immissionsgrenzwerts**
 **Ausweisung der Überschreitung**
-§ 7. (1) Sofern an einer gemäß § 5 betriebenen Messstelle eine Überschreitung eines in den Anlagen 1, 2, 4 oder 5 oder in einer Verordnung nach § 3 Abs. 5 festgelegten Immissionsgrenz-, Immissionsziel- oder Alarmwerts festgestellt wird, hat der Landeshauptmann diese Überschreitung im Monatsbericht, sofern es sich um einen Halbstundenmittelwert, einen Mittelwert über acht Stunden oder einen Tagesmittelwert handelt, oder im Jahresbericht (§ 4 Abs. 2 Z 8 lit. c), sofern es sich um einen Halbjahresmittelwert, einen Jahresmittelwert oder einen Wert mit jahresbezogenen Überschreitungsmöglichkeiten handelt, auszuweisen und festzustellen, ob die Überschreitung des Immissionsgrenzwerts oder des Immissionszielwerts gemäß Anlage 5b oder 5c auf
+§ 7. (1) Sofern an einer gemäß § 5 betriebenen Messstelle eine Überschreitung eines in den Anlagen 1, 2, 4 oder 5 oder in einer Verordnung nach § 3 Abs. 5 festgelegten Immissionsgrenz-, Immissionsziel- oder Alarmwerts festgestellt wird, hat der Landeshauptmann diese Überschreitung im Monatsbericht, sofern es sich um einen Halbstundenmittelwert, einen Mittelwert über acht Stunden oder einen Tagesmittelwert handelt, oder im Jahresbericht (§ 4 Abs. 2 Z 8 lit. c), sofern es sich um einen Halbjahresmittelwert, einen Jahresmittelwert oder einen Wert mit jahresbezogenen Überschreitungsmöglichkeiten handelt, auszuweisen und festzustellen, ob die Überschreitung eines Immissionsgrenzwerts auf
 - 1. einen Störfall,
 - 2. eine andere in absehbarer Zeit nicht wiederkehrende erhöhte Immission,
 - 3. die Aufwirbelung von Partikeln nach der Ausbringung von Streusand, Streusalz oder Splitt auf Straßen im Winterdienst oder
@@ -153,11 +153,11 @@ zurückzuführen ist.
 (3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat eine Verordnung betreffend die Kriterien für die Beurteilung, ob die Überschreitung auf die Aufwirbelung von Partikeln nach der Ausbringung von Streusand, Streusalz oder Splitt zurückzuführen ist, zu erlassen. Ergibt die Beurteilung, dass die Überschreitungen auf aufgewirbelte Partikel zurückzuführen sind, so hat der Landeshauptmann die Nachweise, auf die sich die Beurteilung stützt, vorzulegen; weiters hat er die Angemessenheit der getroffenen Maßnahmen darzulegen. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat diese Information an die Europäische Kommission weiterzuleiten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40120327","since":"2010-08-19","amended_by":"BGBl. I Nr. 77/2010"} -->
+<!-- {"label":"§ 8","id":"NOR40192302","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Statuserhebung**
-§ 8. (1) Der Landeshauptmann hat innerhalb von neun Monaten ab der Ausweisung der Überschreitung eines Immissionsgrenzwerts oder Immissionszielwerts gemäß Anlage 5b oder 5c eine Statuserhebung gemäß Abs. 2 zu erstellen, wenn
-- 1. die Überschreitung eines in den Anlagen 1 und 2 oder in einer Verordnung nach § 3 Abs. 5 festgelegten Immissionsgrenzwerts oder eines Immissionszielwerts gemäß Anlage 5b oder 5c an einer gemäß § 5 betriebenen Messstelle festgestellt wird und
+§ 8. (1) Der Landeshauptmann hat innerhalb von neun Monaten ab der Ausweisung der Überschreitung eines Immissionsgrenzwerts eine Statuserhebung gemäß Abs. 2 zu erstellen, wenn
+- 1. die Überschreitung eines in den Anlagen 1 oder 2 oder in einer Verordnung nach § 3 Abs. 5 festgelegten Immissionsgrenzwerts an einer gemäß § 5 betriebenen Messstelle festgestellt wird und
 - 2. die Überschreitung nicht auf
   - a) einen Störfall (§ 7 Abs. 1 Z 1),
   - b) eine andere in absehbarer Zeit nicht wiederkehrende erhöhte Immission (§ 7 Abs. 1 Z 2),
@@ -165,13 +165,13 @@ zurückzuführen ist.
   - d) Emissionen aus natürlichen Quellen (§ 7 Abs. 1 Z 4)
 zurückzuführen ist.
 (1a) Der Landeshauptmann eines Bundeslandes, in dem sich eine Messstelle gemäß der Verordnung über das Messkonzept (§ 4) für den AEI befindet, hat innerhalb von neun Monaten nach Ausweisung der Überschreitung der Verpflichtung in Bezug auf den AEI gemäß § 7 Abs. 2 eine Statuserhebung zu erstellen.
-(2) Die Statuserhebung ist für den Beurteilungszeitraum (§ 2 Abs. 9), in dem die Überschreitung des Immissionsgrenzwerts oder Immissionszielwerts gemäß Anlage 5b oder 5c oder des AEI aufgetreten ist, zu erstellen und hat jedenfalls zu enthalten:
+(2) Die Statuserhebung ist für den Beurteilungszeitraum (§ 2 Abs. 9), in dem die Überschreitung des Immissionsgrenzwerts (Anm. 1) oder des AEI aufgetreten ist, zu erstellen und hat jedenfalls zu enthalten:
 - 1. die Darstellung der Immissionssituation für den Beurteilungszeitraum,
 - 2. die Beschreibung der meteorologischen Situation,
 - 3. die Feststellung und Beschreibung der in Betracht kommenden Emittenten oder Emittentengruppen, die einen erheblichen Beitrag zur Immissionsbelastung geleistet haben, und eine Abschätzung ihrer Emissionen,
 - 4. die Feststellung des voraussichtlichen Sanierungsgebiets (§ 2 Abs. 8) und
 - 5. Angaben gemäß Anhang XV Abschnitt A Z 1 bis 6 der Richtlinie 2008/50/EG.
-(3) Der Landeshauptmann hat für jeden in den Anlagen 1 und 2 oder in einer Verordnung gemäß § 3 Abs. 5 festgelegten Luftschadstoff eine eigene Statuserhebung zu erstellen. Überschreitungen eines Immissionsgrenzwerts für denselben Luftschadstoff an zwei oder mehreren Messstellen können in einer Statuserhebung zusammengefasst werden. Überschreitungen eines Immissionsgrenzwerts und Immissionszielwerts gemäß Anlage 5b für denselben Luftschadstoff an zwei oder mehreren Messstellen oder für verschiedene Luftschadstoffe können in einer Statuserhebung zusammengefasst werden, wenn sie sich im gleichen Beurteilungszeitraum ereignet haben. Für Überschreitungen von Immissionszielwerten gemäß Anlage 5b ist die Statuserhebung abweichend von Abs. 1 erstmals am 1. Jänner 2011 vorzulegen, sofern im Jahresbericht für das Jahr 2007 Überschreitungen ausgewiesen wurden. Für die Schadstoffe PM10 und PM2,5 kann eine gemeinsame Statuserhebung erstellt werden.
+(3) Der Landeshauptmann hat für jeden in den Anlagen 1 oder 2 oder in einer Verordnung gemäß § 3 Abs. 5 festgelegten Luftschadstoff eine eigene Statuserhebung zu erstellen. Überschreitungen eines Immissionsgrenzwerts für denselben Luftschadstoff an zwei oder mehreren Messstellen können in einer Statuserhebung zusammengefasst werden. Überschreitungen der Immissionsgrenzwerte für PM10, PM2,5, Arsen, Kadmium, Nickel und Benzo(a)pyren können in einer gemeinsamen Statuserhebung zusammengefasst werden, wenn sie sich im gleichen Beurteilungszeitraum ereignet haben.
 (3a) Ergibt eine Statuserhebung, dass die Immissionen zumindest in einem erheblichen Ausmaß durch Emissionen in einem anderen Bundesland verursacht wurden, hat der Landeshauptmann des Bundeslandes, in dem die Überschreitung stattgefunden hat, den Landeshauptmann des verursachenden Bundeslandes nach Möglichkeit bereits während der Erstellung der Statuserhebung, spätestens aber unverzüglich nach deren Fertigstellung, darüber zu informieren. Dieser hat auf der Grundlage der Statuserhebung des betroffenen Bundeslandes – falls dies nicht ausreichend ist, nach Erstellung einer eigenen Statuserhebung – ein Programm gemäß § 9a zu erstellen und die erforderlichen Maßnahmen zu ergreifen.
 (4) Ist absehbar, dass sich das Sanierungsgebiet über zwei oder mehrere Länder erstreckt, haben die Landeshauptmänner der betroffenen Länder eine gemeinsame Statuserhebung zu erstellen.
 (5) Der Landeshauptmann hat die Statuserhebung unverzüglich den in ihrem Wirkungsbereich berührten Bundesministern und den gesetzlich eingerichteten Interessenvertretungen auf Landesebene zur Kenntnis zu bringen. Innerhalb einer Frist von sechs Wochen können die genannten Behörden und Interessenvertretungen eine schriftliche Stellungnahme an den Landeshauptmann abgeben.
@@ -179,10 +179,12 @@ zurückzuführen ist.
 (7) Die Erstellung einer Statuserhebung kann unterbleiben, wenn für den betreffenden Luftschadstoff
 - 1. bereits eine Statuserhebung erstellt wurde,
 - 2. die Emissionssituation sich nicht wesentlich geändert hat,
-- 3. die Überschreitung des Immissionsgrenzwerts oder Immissionszielwerts gemäß Anlage 5b oder 5c an einer Messstelle innerhalb des ermittelten (Abs. 2 Z 4) oder ausgewiesenen Sanierungsgebiets (§ 9a Abs. 1) auftritt und
+- 3. die Überschreitung des Immissionsgrenzwerts an einer Messstelle innerhalb des ermittelten (Abs. 2 Z 4) oder ausgewiesenen Sanierungsgebiets (§ 9a Abs. 1) auftritt und
 - 4. sich die Immissionssituation in diesem Gebiet nicht wesentlich verschlechtert hat.
 (8) Wenn das Messkonzept gemäß § 4 für einen Luftschadstoff nur ein Untersuchungsgebiet (§ 2 Abs. 7) ausweist, ist die Statuserhebung vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu erstellen.
 (9) Bei Überschreitung der Immissionszielwerte gemäß einer Verordnung gemäß § 3 Abs. 5 kann der Landeshauptmann eine Statuserhebung erstellen.
+________________
+(Anm. 1: Art. 3 Z 10 des BGBl. I Nr. 58/2017 lautet: „In § 8 Abs. 2 entfällt die Wortfolge „oder eines Immissionszielwerts gemäß Anlage 5b oder 5c“.“ Die zu entfallende Wortfolge lautet richtig: „oder Immissionszielwerts gemäß Anlage 5b oder 5c“.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40120328","since":"2010-08-19","amended_by":"BGBl. I Nr. 77/2010"} -->
@@ -198,18 +200,18 @@ zurückzuführen ist.
 (3) Soweit dies zur Erstellung des Emissionskatasters erforderlich ist, hat der Landeshauptmann auf alle bei den Behörden vorhandenen Daten zurückzugreifen. Zusätzlich kann er dazu auf Daten, die bei mit behördlichen Aufgaben beliehenen Unternehmen und Institutionen auf Grund gesetzlich vorgesehener Erhebungen vorhanden sind, zugreifen. Soweit erforderlich, haben Betreiber von Anlagen (§ 2 Abs. 10) dem Landeshauptmann auf Verlangen Auskünfte über vorhandene Meßergebnisse sowie über vorhandene emissionsbezogene Daten, wie Menge, Art und Zusammensetzung der Brennstoffe und Produktionsmittel und emissionsmindernde Vorkehrungen, zu erteilen.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40120329","since":"2010-08-19","amended_by":"BGBl. I Nr. 77/2010"} -->
+<!-- {"label":"§ 9a","id":"NOR40192303","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **3a. Abschnitt**
 **Programme**
 **Erstellung von Programmen**
-§ 9a. (1) Zur Erreichung der Ziele dieses Bundesgesetzes (§ 1) hat der Landeshauptmann unter Bedachtnahme auf nationale Programme gemäß § 6 des Emissionshöchstmengengesetzes-Luft, BGBl. I Nr. 34/2003, Pläne und Programme gemäß § 13 des Ozongesetzes, BGBl. Nr. 210/1992 und die österreichische Klimastrategie gemäß § 1 Abs. 2 des Emissionszertifikategesetzes, BGBl. I Nr. 46/2004, sowie unter Nutzung von Synergieeffekten mit lokalen, regionalen und bundesweiten Energie- und Klimaschutzmaßnahmen
+§ 9a. (1) Zur Erreichung der Ziele dieses Bundesgesetzes (§ 1) hat der Landeshauptmann unter Bedachtnahme auf nationale Programme gemäß § 6 des Emissionshöchstmengengesetzes-Luft, BGBl. I Nr. 34/2003, Pläne und Programme gemäß § 13 des Ozongesetzes, BGBl. Nr. 210/1992 und erarbeiteten Maßnahmen gemäß § 3 des Klimaschutzgesetzes, BGBl. I Nr. 106/2011, sowie unter Nutzung von Synergieeffekten mit lokalen, regionalen und bundesweiten Energie- und Klimaschutzmaßnahmen
 - 1. auf Grundlage der Statuserhebung (§ 8) und eines allenfalls erstellten Emissionskatasters (§ 9),
 - 2. unter Berücksichtigung der Stellungnahmen gemäß § 8 Abs. 5 und 6,
 - 3. unter Berücksichtigung der Grundsätze gemäß § 9b,
 - 4. unter Heranziehung der Zeitpunkte, bis zu denen die Grenz- und Zielwerte gemäß der Richtlinie 2008/50/EG eingehalten werden müssen und
 - 5. auf Grundlage des Programms für die Erreichung des nationalen Ziels für die Reduzierung des AEI gemäß § 19
-ein Programm zu erstellen. Darin sind jene Maßnahmen festzulegen, die ergriffen werden, um die Emissionen, die zur Überschreitung des Immissionsgrenzwerts gemäß Anlage 1 oder 2 oder des Immissionszielwerts gemäß Anlage 5b oder 5c, einer Verordnung nach § 3 Abs. 5 oder des AEI geführt haben, in einem Ausmaß zu reduzieren, dass die Einhaltung folgender Grenzwerte und die soweit wie mögliche Einhaltung der folgenden Zielwerte,
+ein Programm zu erstellen. Darin sind jene Maßnahmen festzulegen, die ergriffen werden, um die Emissionen, die zur Überschreitung des Immissionsgrenzwerts gemäß Anlage 1 oder 2 oder einer Verordnung nach § 3 Abs. 5 oder des AEI geführt haben, in einem Ausmaß zu reduzieren, dass die Einhaltung folgender Grenzwerte,
 - – des Tagesmittelwertes für PM10 gemäß Anlage 1a mit nicht mehr als 35 Überschreitungen pro Jahr,
 - – des um 10 µg/m3 erhöhten Jahresmittelwertes für Stickstoffdioxid gemäß Anlage 1a,
 - – des Jahresmittelwertes für PM10 gemäß Anlage 1a,
@@ -218,9 +220,8 @@ ein Programm zu erstellen. Darin sind jene Maßnahmen festzulegen, die ergriffen
 - – des Halbstundenmittelwertes für Schwefeldioxid gemäß Anlage 1a,
 - – des Tagesmittelwertes für Schwefeldioxid gemäß Anlage 1a,
 - – des Halbstundenmittelwertes für Stickstoffdioxid gemäß Anlage 1a,
-- – des Grenzwertes für Blei in PM10 gemäß Anlage 1a,
-- – eines Grenzwertes gemäß Anlage 5b oder
-- – eines Zielwerts gemäß den Anlagen 5b und 5c
+- – des Grenzwertes für Blei in PM10 gemäß Anlage 1a oder
+- – des Grenzwertes für Arsen, Kadmium, Nickel oder Benzo(a)pyren gemäß Anlage 1a
 gewährleistet wird oder im Fall des § 8 Abs. 1a der Verpflichtung in Bezug auf den AEI nachgekommen wird. Bei Überschreitung des AEI hat der Landeshauptmann Maßnahmen festzulegen, die in dem Programm gemäß § 19 enthalten sind. Im Programm hat der Landeshauptmann das Sanierungsgebiet (§ 2 Abs. 8) festzulegen. Ein Entwurf des Programms ist längstens 18 Monate nach Ablauf des Jahres, in dem die Überschreitung eines Immissionsgrenzwerts stattgefunden hat, auf der Internetseite des Landes zu veröffentlichen. Falls der Entwurf vorsieht, Maßnahmen gemäß dem 4. Abschnitt mit Verordnung gemäß § 10 vorzuschreiben, ist der Entwurf für diese Verordnung zusammen mit dem Entwurf des Programms auf der Internetseite des Landes zu veröffentlichen. Jedermann kann zum Entwurf des Programms binnen sechs Wochen Stellung nehmen. Die in ihrem Wirkungsbereich berührten Bundesminister sowie die gesetzlich eingerichteten Interessenvertretungen sind von der Veröffentlichung des Entwurfs und der Möglichkeit zur Stellungnahme in Kenntnis zu setzen. Die Stellungnahmen sind bei der Erstellung des Programms in angemessener Weise zu berücksichtigen.
 (2) Die Errechnung des Beitrags zur Einhaltung der Verpflichtung in Bezug auf den AEI in den Programmen der Landeshauptmänner, in deren Bundesland sich eine Messstelle zur Messung des AEI befindet, hat gemäß Anlage 8 zu erfolgen.
 (3) Das Programm kann insbesondere folgende Maßnahmen umfassen:
@@ -236,9 +237,9 @@ Im Programm sind für jede Maßnahme das Gebiet, in dem sie gilt, sowie eine Ums
 (5a) Sind Überschreitungen eines Grenzwerts in einem Bundesland maßgeblich auf Emissionen aus einem anderen Bundesland zurückzuführen, ist in Zusammenarbeit sowohl des Landeshauptmanns, in dessen Gebiet der Immissionsgrenzwert überschritten wurde, als auch des Landeshauptmanns, aus dessen Gebiet ein maßgeblicher Teil der Emissionen stammt, ein gemeinsames übergreifendes Programm zu erstellen, das die Einhaltung der Grenzwerte sicherstellt.
 (6) Das Programm ist alle drei Jahre insbesondere in Bezug auf seine Wirksamkeit zur Erreichung der Ziele dieses Bundesgesetzes zu evaluieren und erforderlichenfalls zu überarbeiten.
 (7) Sofern gemäß § 8 Abs. 8 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft die Statuserhebung erstellt, hat dieser auch das Programm zu erstellen.
-(8) Das Programm ist spätestens 24 Monate nach Ablauf des Jahres, in dem die Grenz- oder Zielwertüberschreitung gemessen oder die Überschreitung des AEI durch den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ausgewiesen wurde, auf der Internetseite des Landes und auf der Internetseite des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kundzumachen. Der Landeshauptmann bzw. der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in den Fällen des Abs. 7 hat die Informationen über das Programm gemäß den Bestimmungen der Richtlinie 2008/50/EG zu erstellen. Diese Informationen sind vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft gesammelt gemäß den Bestimmungen der Richtlinie 2008/50/EG an die Europäische Kommission zu übermitteln.
+(8) Das Programm ist spätestens 21 Monate nach Ablauf des Jahres, in dem die Grenz- oder Zielwertüberschreitung gemessen oder die Überschreitung des AEI durch den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ausgewiesen wurde, auf der Internetseite des Landes und auf der Internetseite des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kundzumachen. Der Landeshauptmann bzw. der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in den Fällen des Abs. 7 hat die Informationen über das Programm gemäß den Bestimmungen der Richtlinie 2008/50/EG zu erstellen. Diese Informationen sind vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft gesammelt gemäß den Bestimmungen der Richtlinie 2008/50/EG an die Europäische Kommission zu übermitteln.
 (9) Für Grenzwertüberschreitungen, die vor dem 1. Jänner 2005 gemessen wurden, gelten weiterhin § 8 sowie die §§ 10 bis 16 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2003.
-(10) Überschreitet der Wert eines Luftschadstoffs den Grenz- oder Zielwert gemäß Anlage 1, 2, 5b oder 5c oder einer Verordnung gemäß § 3 Abs. 5 oder den Alarmwert gemäß Anlage 4 infolge der Emissionen in einem anderen Mitgliedstaat der Europäischen Union oder besteht die Gefahr einer solchen Überschreitung, hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Konsultationen mit den zuständigen Behörden des anderen Mitgliedstaates einzuleiten mit dem Ziel, das Problem zu beheben. Wenn die Statuserhebung ergibt, dass die Überschreitung eines Grenz- oder Zielwerts ausschließlich durch Emissionen im Ausland verursacht wurde, entfällt die Erstellung eines Programms gemäß Abs. 1 und 4.
+(10) Überschreitet der Wert eines Luftschadstoffs den Grenzwert gemäß Anlage 1 oder 2 oder einer Verordnung gemäß § 3 Abs. 5 oder den Alarmwert gemäß Anlage 4 infolge der Emissionen in einem anderen Mitgliedstaat der Europäischen Union oder besteht die Gefahr einer solchen Überschreitung, hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Konsultationen mit den zuständigen Behörden des anderen Mitgliedstaates einzuleiten mit dem Ziel, das Problem zu beheben. Wenn die Statuserhebung ergibt, dass die Überschreitung eines Grenz- oder Zielwerts ausschließlich durch Emissionen im Ausland verursacht wurde, entfällt die Erstellung eines Programms gemäß Abs. 1 und 4.
 
 ## § 9b
 <!-- {"label":"§ 9b","id":"NOR40120330","since":"2010-08-19","amended_by":"BGBl. I Nr. 77/2010"} -->
@@ -283,13 +284,13 @@ hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtscha
 (3) Wird im Rahmen der Erstellung eines Plans oder Programms im Bereich der Luftreinhaltung in einem anderen Mitgliedstaat dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft der Umweltbericht oder der Entwurf eines Plans oder Programms übermittelt, so hat er die Landeshauptmänner und die Landesregierung jener Bundesländer, in denen die Durchführung des Plans erhebliche Auswirkungen auf die Umwelt haben könnte, sowie die Öffentlichkeit in diesen Bundesländern einzubeziehen. Die Einbeziehung erfolgt gemäß § 9c Abs. 5. Beim Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft eingelangte Stellungnahmen sind dem anderen Mitgliedstaat zu übermitteln. Erforderlichenfalls hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Konsultationen mit dem anderen Mitgliedstaat zu führen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40120332","since":"2010-08-19","amended_by":"BGBl. I Nr. 77/2010"} -->
+<!-- {"label":"§ 10","id":"NOR40192304","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **4. Abschnitt**
 **Maßnahmen**
 **Anordnung von Maßnahmen**
-§ 10. (1) Maßnahmen gemäß den §§ 13 bis 16 sind auf Grundlage des Programms gemäß § 9a vom Landeshauptmann oder Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, sofern dieser gemäß § 9a Abs. 7 zuständig ist, spätestens 24 Monate nach Ablauf des Jahres, in dem die Grenzwertüberschreitung festgestellt oder die Überschreitung des AEI durch den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ausgewiesen wurde, mit Verordnung anzuordnen. In der Verordnung ist das Sanierungsgebiet, in dem die jeweilige Maßnahme gilt, festzulegen. Weiters ist anzugeben, ob die Maßnahmen direkt wirken oder von der Behörde (§ 17) mit Bescheid anzuordnen sind. Es können auch über das Programm hinausgehende Maßnahmen angeordnet werden, sofern diese nicht dem Inhalt des Programms widersprechen und nicht unverhältnismäßig in bestehende Rechte eingreifen.
-(2) Für Zielwerte gemäß Anlage 5b und 5c gilt Abs. 1 sinngemäß.
+§ 10. (1) Maßnahmen gemäß den §§ 13 bis 16 sind auf Grundlage des Programms gemäß § 9a vom Landeshauptmann oder Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, sofern dieser gemäß § 9a Abs. 7 zuständig ist, spätestens 21 Monate nach Ablauf des Jahres, in dem die Grenzwertüberschreitung festgestellt oder die Überschreitung des AEI durch den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ausgewiesen wurde, mit Verordnung anzuordnen. In der Verordnung ist das Sanierungsgebiet, in dem die jeweilige Maßnahme gilt, festzulegen. Weiters ist anzugeben, ob die Maßnahmen direkt wirken oder von der Behörde (§ 17) mit Bescheid anzuordnen sind. Es können auch über das Programm hinausgehende Maßnahmen angeordnet werden, sofern diese nicht dem Inhalt des Programms widersprechen und nicht unverhältnismäßig in bestehende Rechte eingreifen.
+(Anm.: Abs. 2 aufgehoben durch Art. 3 Z 17, BGBl. I Nr. 58/2017)
 (3) Bei Erlassen der Verordnung sind die Grundsätze gemäß § 9b zu berücksichtigen.
 (4) Führt eine Evaluierung eines Programms gemäß § 9a Abs. 6 zu einer nicht nur unerheblichen Überarbeitung des Programms, sind erforderlichenfalls geänderte Maßnahmen gemäß Abs. 1 mit Verordnung anzuordnen.
 
@@ -318,7 +319,7 @@ hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtscha
 (3) Abs. 1 und 2 gelten nicht für Anlagen, die der Gewerbeordnung 1994, dem Emissionsschutzgesetz für Kesselanlagen, dem Mineralrohstoffgesetz oder dem Abfallwirtschaftsgesetz 2002 unterliegen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40120335","since":"2010-08-19","amended_by":"BGBl. I Nr. 77/2010"} -->
+<!-- {"label":"§ 14","id":"NOR40192305","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Maßnahmen für Kraftfahrzeuge**
 § 14. (1) Für Kraftfahrzeuge im Sinne des § 2 Abs. 1 Z 1 KFG 1967, BGBl. Nr. 267, oder für bestimmte Gruppen von Kraftfahrzeugen können Geschwindigkeitsbeschränkungen und zeitliche und räumliche Beschränkungen des Verkehrs angeordnet werden. Wenn derartige Beschränkungen Autobahnen oder Schnellstraßen betreffen, ist dem Bundesminister für Verkehr, Innovation und Technologie Gelegenheit zur Stellungnahme zu geben. Diese Beschränkungen auf Autobahnen oder Schnellstraßen können für bis zu drei Monate angeordnet werden. Darüber hinaus ist, ausgenommen bei Verordnungen gemäß Abs. 6a, das Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie herzustellen. Als zeitliche und räumliche Beschränkungen gelten insbesondere dauernde oder vorübergehende
@@ -341,7 +342,7 @@ Zur Anordnung von Geschwindigkeitsbeschränkungen für die Dauer erhöhter Neigu
 - 7. Fahrzeuge, die zur Aufrechterhaltung des ordnungsgemäßen Betriebs auf Flugplätzen, für die Betriebspflicht besteht, erforderlich sind,
 - 8. Fahrzeuge, die von Inhabern eines Ausweises gemäß § 29b StVO 1960 selbst gelenkt oder als Mitfahrer benutzt werden.
 Geschwindigkeitsbeschränkungen sind auf Einsatzfahrzeuge gemäß § 2 Abs. 1 Z 25 StVO 1960 und Fahrzeuge des öffentlichen Sicherheitsdienstes bei Fahrten, die für die ordnungsgemäße Ausübung des Dienstes erforderlich sind, nicht anzuwenden.
-(2a) Die Ausnahmen gemäß Abs. 2 Z 6 gelten für Lastkraftwagen der Klasse N und Omnibusse bis 1. August 2011 auch für die Euroklassen 3 und 4, bis 31. Dezember 2015 auch für die Euroklasse 4.
+(Anm.: Abs. 2a aufgehoben durch Art. 3 Z 18, BGBl. I Nr. 58/2017)
 (3) Ob ein überwiegendes öffentliches Interesse im Sinne des Abs. 2 Z 3 oder ob die Kriterien des Abs. 2 Z 4 vorliegen, ist auf Antrag des Zulassungsbesitzers von der Bezirksverwaltungsbehörde zu prüfen. Zuständig ist jene Bezirksverwaltungsbehörde, in deren Sprengel die erstmalige Einfahrt in das Sanierungsgebiet erfolgt. Wird die erstmalige Fahrt innerhalb des Sanierungsgebietes angetreten, so ist jene Bezirksverwaltungsbehörde zuständig, in deren Sprengel die Fahrt angetreten wird oder sich der Hauptwohnsitz oder die Niederlassung des Zulassungsbesitzers befindet. Der Antragsteller gemäß Abs. 2 Z 3 hat glaubhaft zu machen, dass die Fahrt weder durch organisatorische Maßnahmen noch durch die Wahl eines anderen Verkehrsmittels vermieden werden kann. Bei Vorliegen dieser Bedingungen ist das Kraftfahrzeug gegen Ersatz der Gestehungskosten gemäß Abs. 4 zu kennzeichnen. Die Ausnahme ist von der Behörde befristet, für Fahrzeuge gemäß Abs. 2 Z 3 höchstens für 36 Monate ab Erteilung der Ausnahme zu gewähren. Für Fahrzeuge gemäß Abs. 2 Z 4 ist die Ausnahme für Fahrzeuge der Euroklasse 0 bis 36 Monate nach Inkrafttreten dieses Bundesgesetzes und für Fahrzeuge der Euroklasse 1 und höher für jeweils 36 Monate ab Erteilung der Ausnahme zu gewähren. Wenn das Vorliegen eines Interesses nur für einen bestimmten Teil des Sanierungsgebietes nachgewiesen wird, so ist die Ausnahmegenehmigung auf diesen Teil des Sanierungsgebietes zu beschränken. Stellt die Verwaltungsbehörde fest, dass kein solches Interesse besteht oder die Kriterien des Abs. 2 Z 4 nicht erfüllt werden, so ist die Ablehnung des Antrags mit Bescheid auszusprechen.
 (4) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat mit Verordnung nähere Bestimmungen über die Kennzeichnung von Kraftfahrzeugen im Sinne des Abs. 2 Z 3 und 4 festzusetzen, wobei insbesondere die Beschaffenheit und das Aussehen der Kennzeichnung sowie deren Anbringung am Fahrzeug zu regeln sind.
 (5) Die Organe der Straßenaufsicht und der Bundespolizei haben den zur Vollziehung der Maßnahmen nach Abs. 1 zuständigen Behörden und Organen über deren Ersuchen im Rahmen ihres gesetzmäßigen Wirkungsbereichs Hilfe zu leisten und bei der Überwachung der Einhaltung dieser Maßnahmen gemäß § 97 StVO 1960 vorzugehen.
@@ -353,14 +354,14 @@ Geschwindigkeitsbeschränkungen sind auf Einsatzfahrzeuge gemäß § 2 Abs. 1 Z 
 - 3. die Parameter für die In- und Außerkraftsetzung der Geschwindigkeitsbeschränkungen.
 (6c) Die Kundmachung von Verordnungen gemäß Abs. 6a erfolgt mittels eines Verkehrsbeeinflussungssystems (§ 44 Abs. 1a StVO 1960). Der örtliche und zeitliche Umfang der von der Behörde verordneten Geschwindigkeitsbeschränkungen wird dabei durch die Anzeige der betreffenden Straßenverkehrszeichen mit der Wirkung bestimmt, als ob der örtliche und zeitliche Umfang von der Behörde bestimmt worden wäre.
 (6d) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie durch Verordnung die allgemeinen Kriterien festzulegen, auf deren Basis der Landeshauptmann die Parameter gemäß Abs. 6b Z 3 anordnet.
-(7) Die Organe der Straßenaufsicht sind berechtigt, Personen, die gegen zeitliche und räumliche Beschränkungen verstoßen, am Lenken und an der Inbetriebnahme des Fahrzeuges zu hindern. Zu diesem Zweck sind, falls erforderlich, Zwangsmaßnahmen wie die Abnahme der Fahrzeugschlüssel, das Absperren oder die Einstellung des Fahrzeuges, das Anlegen technischer Sperren, die Abnahme des Führerscheines und dergleichen anzuwenden.
+(7) Die Organe der Straßenaufsicht sind berechtigt, Personen, die gegen zeitliche und räumliche Beschränkungen oder gegen Geschwindigkeitsbeschränkungen verstoßen, am Lenken und an der Inbetriebnahme des Fahrzeuges zu hindern. Zu diesem Zweck sind, falls erforderlich, Zwangsmaßnahmen wie die Abnahme der Fahrzeugschlüssel, das Absperren oder die Einstellung des Fahrzeuges, das Anlegen technischer Sperren, die Abnahme des Führerscheines und dergleichen anzuwenden. Die Bestimmungen des § 100 Abs. 3a und Abs. 3b StVO 1960, BGBl. Nr. 159/1960 sind sinngemäß anzuwenden.
 (8) Die in den §§ 98a, 98b, 98e StVO 1960, BGBl. Nr. 159 in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2009 sowie in § 134 Abs. 3b und Abs. 4a KFG 1967, BGBl. Nr. 267 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2009, vorgesehenen Bestimmungen und technischen Einrichtungen zur Verkehrsüberwachung können auch zur Überwachung von Geschwindigkeitsbeschränkungen und von zeitlichen und räumlichen Beschränkungen des Verkehrs nach diesem Bundesgesetz herangezogen werden.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40120356","since":"2010-08-19","amended_by":"BGBl. I Nr. 77/2010"} -->
+<!-- {"label":"§ 14a","id":"NOR40192306","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Kennzeichnung der Kraftfahrzeuge nach Abgasklassen**
-§ 14a. (1) An Kraftfahrzeugen, die aufgrund ihrer Einstufung in eine Abgasklasse von allfälligen Beschränkungen und Fahrverboten gemäß § 14 ausgenommen sind oder ausgenommen werden können, ist eine von außen erkennbare Kennzeichnung anzubringen, aus der ersichtlich ist, in welche Abgasklasse das jeweilige Fahrzeug fällt. Diese Abgasklassen-Kennzeichnung ist in Form eines Aufklebers bei Fahrzeugen mit Windschutzscheibe an der Innenseite der Windschutzscheibe dauerhaft und von außen gut lesbar anzubringen, bei Fahrzeugen ohne Windschutzscheibe in unmittelbarer Nähe der Begutachtungsplakette. Aus der Abgasklassen-Kennzeichnung muss eine Identifizierung des Fahrzeuges möglich sein.
+§ 14a. (1) An Kraftfahrzeugen, die aufgrund ihrer Einstufung in eine Abgasklasse von allfälligen Beschränkungen und Fahrverboten gemäß § 14 oder § 16 ausgenommen sind oder ausgenommen werden können, ist eine von außen erkennbare Kennzeichnung anzubringen, aus der ersichtlich ist, in welche Abgasklasse das jeweilige Fahrzeug fällt. Diese Abgasklassen-Kennzeichnung ist in Form eines Aufklebers bei Fahrzeugen mit Windschutzscheibe an der Innenseite der Windschutzscheibe dauerhaft und von außen gut lesbar anzubringen, bei Fahrzeugen ohne Windschutzscheibe in unmittelbarer Nähe der Begutachtungsplakette. Aus der Abgasklassen-Kennzeichnung muss eine Identifizierung des Fahrzeuges möglich sein.
 (2) Die Abgasklassen-Kennzeichnung ist vom Erzeuger des Fahrzeuges oder seinem inländischen Bevollmächtigten gemäß § 29 Abs. 2 KFG 1967 beim Inverkehrbringen neuer Fahrzeuge anzubringen oder von gemäß § 57a KFG 1967 ermächtigten Stellen anzubringen oder auszufolgen, wenn entsprechende Nachweise erbracht werden, in welche Abgasklasse das Fahrzeug fällt. Kann nicht eindeutig belegt werden, in welche Abgasklasse das Fahrzeug fällt, so ist die Kennzeichnung für die niedrigere Klasse zu vergeben oder, wenn unklar ist, ob das Fahrzeug überhaupt in eine Abgasklasse fällt, die Ausfolgung oder Anbringung der Kennzeichnung zu versagen.
 (3) Zur Herstellung der Abgasklassen-Kennzeichnungen werden die zur Herstellung von Begutachtungsplaketten gemäß § 57a Abs. 7 KFG 1967 berechtigten Hersteller ermächtigt. Die Hersteller der Abgasklassen-Kennzeichnung haben auf Grundlage der ihnen zur Verfügung gestellten Information für die korrekte Einstufung eines Kraftfahrzeuges in die entsprechende Abgasklasse Sorge zu tragen und diese Einstufung den für die Ausfolgung und Anbringung ermächtigten Stellen auf geeignete Weise zur Verfügung zu stellen. Die Abgasklassen-Kennzeichnungen dürfen nur an die zur Ausfolgung und Anbringung ermächtigten Stellen gemäß Abs. 2 geliefert werden.
 (4) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung die näheren Bestimmungen festzulegen, insbesondere über
@@ -403,7 +404,7 @@ dienen. Weitere Ausnahmen sind erforderlichenfalls vom Landeshauptmann festzuleg
 (3) Für die Kundmachung von Maßnahmen gemäß Abs. 1 Z 4 gilt § 14 Abs. 6.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40076061","since":"2006-03-17","amended_by":"BGBl. I Nr. 34/2006"} -->
+<!-- {"label":"§ 17","id":"NOR40192307","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **5. Abschnitt**
 **Vollziehung der Maßnahmen**
@@ -411,7 +412,7 @@ dienen. Weitere Ausnahmen sind erforderlichenfalls vom Landeshauptmann festzuleg
 § 17. (1) Sofern Abs. 2 nicht anderes bestimmt, ist die nach den anzuwendenden bundesrechtlichen Verwaltungsvorschriften für die jeweilige Angelegenheit zuständige Behörde mit der Vollziehung der gemäß § 10 angeordneten Maßnahmen betraut. Ist die Zuständigkeit mehrerer Behörden gegeben, ist die Bezirksverwaltungsbehörde zuständig; sofern auch eine Zuständigkeit des Landeshauptmanns besteht, dieser.
 (2) Erfolgt nach den anzuwendenden Verwaltungsvorschriften die Vollziehung einer Angelegenheit in unmittelbarer Bundesverwaltung, so ist für die Vollziehung der gemäß § 10 angeordneten Maßnahmen die Bezirksverwaltungsbehörde, zuständig.
 (3) Die gemäß Abs. 1 und 2 zuständige Behörde kann im Einzelfall auf Antrag von den Anordnungen gemäß § 10 mit Bescheid abweichende Maßnahmen zulassen, wenn durch diese bei der betreffenden Emissionsquelle eine gleichwertige Emissionsminderung erreicht wird.
-(4) Über Berufungen gegen Bescheide der Bezirksverwaltungsbehörde oder des Landeshauptmannes entscheidet der unabhängige Verwaltungssenat, sofern nicht nach den gemäß Abs. 1 für die Zuständigkeit anzuwendenden Verwaltungsvorschriften eine andere Rechtsmittelbehörde zuständig ist.
+(4) Über Beschwerden gegen Bescheide der Bezirksverwaltungsbehörde oder des Landeshauptmannes entscheidet das zuständige Verwaltungsgericht.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40076062","since":"2006-03-17","amended_by":"BGBl. I Nr. 34/2006"} -->
@@ -430,7 +431,7 @@ dienen. Weitere Ausnahmen sind erforderlichenfalls vom Landeshauptmann festzuleg
 (2) Die Bundesregierung hat bis spätestens 31. Dezember 2017 das Programm gemäß Abs. 1 zu aktualisieren und zu überarbeiten. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft führt die Koordinierung durch.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40120339","since":"2010-08-19","amended_by":"BGBl. I Nr. 77/2010"} -->
+<!-- {"label":"§ 20","id":"NOR40192308","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **6. Abschnitt**
 **Vorsorge, Berichtspflichten, Kontrolle**
@@ -446,7 +447,7 @@ dienen. Weitere Ausnahmen sind erforderlichenfalls vom Landeshauptmann festzuleg
 - – des Tagesmittelwertes für Schwefeldioxid gemäß Anlage 1a,
 - – des Halbstundenmittelwertes für Stickstoffdioxid gemäß Anlage 1a,
 - – des Grenzwertes für Blei in PM10 gemäß Anlage 1a oder
-- – eines Grenzwertes gemäß Anlage 5b
+- – des Grenzwertes für Arsen, Kadmium, Nickel oder Benzo(a)pyren gemäß Anlage 1a
 vorliegt oder durch die Genehmigung zu erwarten ist, ist die Genehmigung nur dann zu erteilen, wenn
 - 1. die Emissionen keinen relevanten Beitrag zur Immissionsbelastung leisten oder
 - 2. der zusätzliche Beitrag durch emissionsbegrenzende Auflagen im technisch möglichen und wirtschaftlich zumutbaren Ausmaß beschränkt wird und die zusätzlichen Emissionen erforderlichenfalls durch Maßnahmen zur Senkung der Immissionsbelastung, insbesondere auf Grund eines Programms gemäß § 9a oder eines Maßnahmenkatalogs gemäß § 10 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2003, ausreichend kompensiert werden, so dass in einem realistischen Szenario langfristig keine weiteren Überschreitungen der in diesem Absatz angeführten Werte anzunehmen sind, sobald diese Maßnahmen wirksam geworden sind.
@@ -465,15 +466,15 @@ vorliegt oder durch die Genehmigung zu erwarten ist, ist die Genehmigung nur dan
 (4) Die Bestimmungen der Abs. 1 bis 3 gelten nicht für Anlagen, die der Gewerbeordnung 1994, dem Emissionsschutzgesetz für Kesselanlagen oder dem Mineralrohstoffgesetz unterliegen.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR40120341","since":"2010-08-19","amended_by":"BGBl. I Nr. 77/2010"} -->
+<!-- {"label":"§ 21a","id":"NOR40192309","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Genehmigung für IPPC-Anlagen**
-§ 21a. (1) Anlagen, die in Anhang I der Richtlinie 2008/1/EG über die integrierte Vermeidung und Verminderung der Umweltverschmutzung (IPPC-Richtlinie), ABl. Nr. L 24 vom 15. Jänner 2008 S. 8, genannt sind und keiner bundesgesetzlichen Genehmigungspflicht hinsichtlich der Luftreinhaltung unterliegen, bedürfen bei Errichtung oder wesentlicher Änderung einer Genehmigung nach diesem Bundesgesetz. Die zuständige Behörde ist die Bezirksverwaltungsbehörde.
-(2) Für IPPC-Anlagen sind die Bestimmungen der §§ 37 Abs. 4 Z 4, 39 Abs. 1 Z 6 und Abs. 3, 43 Abs. 3, 47 Abs. 3 und 51 Abs. 1, 3 und 4, soweit sie das Umweltmedium Luft betreffen, sowie der §§ 39 Abs. 4 und 5, 40 und 43 Abs. 4 AWG 2002, BGBl. I Nr. 102/2002, sinngemäß anzuwenden. Bei Anlagen gemäß Anhang I Nummer 6.6 der IPPC-Richtlinie können die Anforderungen an die Überwachung der Emissionen einer Kosten-Nutzen-Analyse Rechnung tragen.
+§ 21a. (1) Anlagen, die in Anhang I der Richtlinie 2010/75/EU über Industrieemissionen (integrierte Vermeidung und Verminderung von Umweltverschmutzung), ABl. Nr. L 334 vom 17. Dezember 2010 S. 17 (IERichtlinie), genannt sind und keiner bundesgesetzlichen Genehmigungspflicht hinsichtlich der Luftreinhaltung unterliegen, bedürfen bei Errichtung oder wesentlicher Änderung einer Genehmigung nach diesem Bundesgesetz. Die zuständige Behörde ist die Bezirksverwaltungsbehörde.
+(2) Für IPPC-Anlagen sind die Bestimmungen der §§ 37 Abs. 4 Z 4, 39 Abs. 1 Z 6 und Abs. 3 Z 1 bis Z 8 und Z 10 bis Z 11, 43 Abs. 3, 47 Abs. 3, 47a und 51 Abs. 1, 2a Z 2, Abs. 3 und 4, soweit sie das Umweltmedium Luft betreffen, sowie der §§ 39 Abs. 4 und 5, 40, 43 Abs. 4 und 43a AWG 2002, BGBl. I Nr. 102/2002, sinngemäß anzuwenden. Bei Anlagen gemäß Anhang I Nummer 6.6 der IERichtlinie gelten § 43 Abs. 3 und 4, § 47 Abs. 3 und § 47a AWG 2002 unbeschadet der Bestimmungen des Tierschutzgesetzes.
 (3) Die Behörde hat das luftreinhalterechtliche Verfahren zur Genehmigung von in Abs. 1 genannten IPPC-Anlagen mit den anderen zuständigen Behörden zu koordinieren, wenn nach anderen Verwaltungsvorschriften, insbesondere nach einem landesrechtlichen IPPC-Gesetz, eine Genehmigung oder Anzeige hinsichtlich der Umweltauswirkungen der Anlage erforderlich ist.
 (4) Der Inhaber einer IPPC-Anlage gemäß Abs. 1 hat jeweils innerhalb einer Frist von zehn Jahren zu prüfen, ob sich der seine Anlage betreffende Stand der Technik wesentlich geändert hat, und gegebenenfalls unverzüglich die erforderlichen wirtschaftlich verhältnismäßigen Anpassungsmaßnahmen zu treffen. Die Bestimmungen des § 57 AWG 2002 sind sinngemäß anzuwenden.
 (5) Hinsichtlich der Aufzeichnungs- und Meldepflichten ist § 60 AWG 2002 sinngemäß anzuwenden.
-(6) Eine bestehende IPPC-Anlage gemäß Abs. 1 hat den Anforderungen der §§ 43 Abs. 3 und 47 Abs. 3 AWG 2002, soweit sie das Umweltmedium Luft betreffen, spätestens am 31. Oktober 2007 zu entsprechen. § 57 Abs. 1 AWG 2002 gilt sinngemäß.
+(Anm.: Abs. 6 aufgehoben durch Art. 3 Z 25, BGBl. I Nr. 58/2017)
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40120342","since":"2010-08-19","amended_by":"BGBl. I Nr. 77/2010"} -->
@@ -485,11 +486,11 @@ vorliegt oder durch die Genehmigung zu erwarten ist, ist die Genehmigung nur dan
 - 3. Reduktion der Transporterfordernisse durch Maßnahmen, die die Notwendigkeit für Ortswechsel und insbesondere die zur Erfüllung des Wegezwecks zurückgelegten Wegstrecken reduzieren.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40120343","since":"2010-08-19","amended_by":"BGBl. I Nr. 77/2010"} -->
+<!-- {"label":"§ 23","id":"NOR40192310","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Berichtspflichten**
 § 23. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat alle drei Jahre, erstmals 2000, dem Nationalrat einen schriftlichen Bericht über
-- 1. den Zustand, die Entwicklung und die Prognose der Immissionen von Luftschadstoffen, für die in den Anlagen 1, 2 und 5b oder in einer Verordnung nach § 3 Abs. 5 Immissionsgrenz- oder zielwerte festgelegt sind,
+- 1. den Zustand, die Entwicklung und die Prognose der Immissionen von Luftschadstoffen, für die in den Anlagen 1 oder 2 oder in einer Verordnung nach § 3 Abs. 5 Immissionsgrenzwerte festgelegt sind,
 - 2. den Zustand, die Entwicklung und die Prognose der Emissionen, die nach diesem Bundesgesetz erhoben werden, und
 - 3. den Erfolg der nach diesem Bundesgesetz getroffenen Maßnahmen
 vorzulegen.
@@ -503,11 +504,11 @@ vorzulegen.
 § 24. Zur flächendeckenden bundesweiten Erfassung der Emissionsquellen und des Ausmaßes der Emissionen von Luftschadstoffen hat der Bundesminister für Umwelt, Jugend und Familie jedes Kalenderjahr Emissionsbilanzen zu erstellen. Die Emissionsbilanzen sind jedenfalls für alle Luftschadstoffe, für die Immissionsgrenzwerte in den Anlagen 1 und 2 oder in einer Verordnung nach § 3 Abs. 5 festgelegt sind, zu erstellen; § 9 Abs. 3 gilt sinngemäß.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12140722","since":"1998-04-01"} -->
+<!-- {"label":"§ 25","id":"NOR40192311","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Emissionserklärung**
 § 25. (1) Wer auf Grund bundesgesetzlicher Vorschriften oder darauf beruhender behördlicher Anordnungen verpflichtet ist, die Emissionen aus seiner Anlage zu messen, hat die Art und Menge der jährlichen Emissionen bis spätestens 30. April des Folgejahres an jene Behörde, die die Einhaltung dieser Verpflichtung zu überwachen hat, zu melden, wenn die Anlage in einem Sanierungsgebiet gemäß einer Verordnung nach § 10 liegt. Die Behörde hat die gemeldeten Daten auf Verlangen an den Landeshauptmann des Landes, in dem die Anlage betrieben wird, sowie an den Bundesminister für Umwelt, Jugend und Familie zu übermitteln.
-(2) Der Verpflichtung nach Abs. 1 kann durch die Vorlage einer Emissionserklärung gemäß § 10 Abs. 7 Luftreinhaltegesetz für Kesselanlagen nachgekommen werden.
+(2) Der Verpflichtung nach Abs. 1 kann durch die Vorlage einer Emissionserklärung gemäß § 38 Emissionsschutzgesetz für Kesselanlagen 2013, BGBl. I Nr. 127/2013 nachgekommen werden.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40076066","since":"2006-03-17","amended_by":"BGBl. I Nr. 34/2006"} -->
@@ -542,14 +543,6 @@ vorzulegen.
 § 26b. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat innerhalb von sechs Monaten nach In-Kraft-Treten dieses Bundesgesetzes mit Verordnung (Aktionsplan) die Maßnahmen festzulegen, die im Fall der Gefahr einer Überschreitung der Alarmwerte gemäß Anlage 4 kurzfristig zu ergreifen sind, um die Gefahr der Überschreitung zu verringern und deren Dauer zu beschränken. Dieser Plan kann Maßnahmen zur Kontrolle und, soweit erforderlich, zur Beschränkung jener Tätigkeiten vorsehen, die zu einer Überschreitung der Alarmwerte beitragen, einschließlich des Kraftfahrzeugverkehrs.
 (2) Im Falle der Überschreitung eines Alarmwerts gemäß Anlage 4 hat der Landeshauptmann die erforderlichen Maßnahmen durch Verordnung oder Bescheid in Kraft zu setzen.
 
-## § 27
-<!-- {"label":"§ 27","id":"NOR40120345","since":"2010-08-19"} -->
-
-**7. Abschnitt**
-**Heizungsanlagen**
-**Maßnahmen für Heizungsanlagen**
-§ 27. Die Begrenzung der Emissionen aus Heizungsanlagen (§ 2 Abs. 12) zur Erreichung der Ziele dieses Bundesgesetzes (§ 1) erfolgt durch landesrechtlich festzulegende Maßnahmen.
-
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40120346","since":"2010-08-19","amended_by":"BGBl. I Nr. 77/2010"} -->
 
@@ -559,14 +552,8 @@ vorzulegen.
 § 28. (1) Zur Reduktion jener Emissionen im Ausland, die zur Überschreitung eines in den Anlagen 1 und 2 oder in einer Verordnung nach § 3 Abs. 5 festgelegten Immissionsgrenzwerts im Inland beitragen, ist der Abschluß völkerrechtlicher Vereinbarungen anzustreben.
 (2) Beim Abschluß völkerrechtlicher Vereinbarungen, die für den Immissionsschutz von Bedeutung sind, ist auf die Ziele dieses Bundesgesetzes (§ 1) Bedacht zu nehmen.
 
-## § 29
-<!-- {"label":"§ 29","id":"NOR12140726","since":"1998-04-01"} -->
-
-**Reduktionsvorgaben**
-§ 29. Die Bundesregierung kann mit Verordnung in einem zeitlich terminisierten Stufenplan Vorgaben zur Reduktion der Emissionen festlegen, für deren Reduktion eine Verpflichtung aus völkerrechtlichen Vereinbarungen besteht.
-
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40120347","since":"2010-08-19","amended_by":"BGBl. I Nr. 77/2010"} -->
+<!-- {"label":"§ 30","id":"NOR40192312","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **9. Abschnitt**
 **Schluß- und Übergangsbestimmungen**
@@ -581,8 +568,8 @@ vorzulegen.
   - d) die Organe der zuständigen Behörden an der Ausübung der in § 26 vorgesehenen Kontrollbefugnisse hindert,
   - e) einer Aufzeichnungs- oder Meldepflicht gemäß § 21a Abs. 5 nicht nachkommt,
   - f) einer Genehmigungsvoraussetzung gemäß § 21 Abs. 2 zuwiderhandelt;
-- 4. mit Geldstrafe bis zu 2 180 Euro, wer einer gemäß §§ 14 und 16 Abs. 1 Z 4 erlassenen und entsprechend kundgemachten Anordnung gemäß § 10 zuwiderhandelt.
-Bei einer Verwaltungsübertretung im Sinne der Z 4 kann im Fall von Überschreitungen einer Geschwindigkeitsbeschränkung eine Organstrafverfügung (§ 50 VStG) in Höhe von 50 Euro verhängt werden, sofern die Überschreitung nicht mehr als 30 km/h beträgt. Im Fall von Übertretungen von zeitlichen und räumlichen Beschränkungen kann eine Organstrafverfügung in Höhe von 70 Euro verhängt werden.
+- 4. mit Geldstrafe bis zu 2 180 Euro, wer einer gemäß §§ 14 oder 16 Abs. 1 Z 4 erlassenen und entsprechend kundgemachten Anordnung in einer Verordnung gemäß § 10 zuwiderhandelt, wovon insbesondere die fehlende, falsche oder fehlerhafte Kennzeichnung gemäß einer aufgrund von § 14a Abs. 4 erlassenen Verordnung umfasst ist.
+Bei einer Verwaltungsübertretung im Sinne der Z 4 kann im Fall von Überschreitungen einer Geschwindigkeitsbeschränkung eine Organstrafverfügung (§ 50 VStG) in Höhe von 50 Euro verhängt werden, sofern die Überschreitung nicht mehr als 30 km/h beträgt. Bei einer Verwaltungsübertretung im Sinne der Z 4 kann im Fall von Überschreitungen einer Geschwindigkeitsbeschränkung, sofern die Überschreitung nicht mehr als 30 km/h beträgt, sowie im Fall von Übertretungen von zeitlichen und räumlichen Beschränkungen eine Organstrafverfügung (§ 50 VStG) in Höhe von 90 Euro verhängt werden.
 (2) Die auf Grund dieses Bundesgesetzes verhängten Geldstrafen fließen der Gebietskörperschaft zu, die den Aufwand jener Behörde zu tragen hat, die die Geldstrafe verhängte.
 (3) Beim begründeten Verdacht einer Übertretung der Vorschriften dieses Bundesgesetzes oder der aufgrund dieses Bundesgesetzes erlassenen Verordnungen, insbesondere des § 14, kann von Organen des öffentlichen Sicherheitsdienstes und der Straßenaufsicht als vorläufige Sicherheit gemäß § 37a VStG ein Betrag bis zu 1.500 Euro festgesetzt werden.
 
@@ -594,10 +581,10 @@ Bei einer Verwaltungsübertretung im Sinne der Z 4 kann im Fall von Überschreit
 (2) Maßnahmen nach den §§ 13 bis 16 sind auf spezifisch militärisches Gerät, auf spezifisch militärische Bauten und Anlagen sowie auf Vorhaben, die bei Einsätzen des Bundesheeres gemäß § 2 Abs. 1 lit. a bis c Wehrgesetz 2001, BGBl. I Nr. 146, und bei der unmittelbaren Vorbereitung solcher Einsätze zwingend erforderlich sind, nicht anzuwenden.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR40120358","since":"2010-08-19","amended_by":"BGBl. I Nr. 77/2010"} -->
+<!-- {"label":"§ 31a","id":"NOR40192313","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
-**Amtsbeschwerde**
-§ 31a. Der Landeshauptmann ist berechtigt, gegen Bescheide des Unabhängigen Verwaltungssenats in Berufungsverfahren gegen Bescheide gemäß § 30 Beschwerde wegen Rechtswidrigkeit an den Verwaltungsgerichtshof zu erheben.
+**Amtsrevision**
+§ 31a. Der Landeshauptmann ist berechtigt, gegen Beschlüsse und Erkenntnisse eines Verwaltungsgerichts in Beschwerdeverfahren gegen Bescheide gemäß § 30 Revision wegen Rechtswidrigkeit an den Verwaltungsgerichtshof zu erheben.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12140729","since":"1998-04-01"} -->
@@ -606,13 +593,13 @@ Bei einer Verwaltungsübertretung im Sinne der Z 4 kann im Fall von Überschreit
 § 32. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht anderes angegeben ist, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40120348","since":"2010-08-19","amended_by":"BGBl. I Nr. 77/2010"} -->
+<!-- {"label":"§ 33","id":"NOR40192314","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Vollziehung**
 § 33. Mit der Vollziehung dieses Bundesgesetzes ist betraut:
 - 1. hinsichtlich der §§ 19, 22, 28 und 29 die Bundesregierung,
 - 2. hinsichtlich der § 3 Abs. 6, § 13 Abs. 3 und Anlage 1a der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend,
-- 3. hinsichtlich des § 14 Abs. 1 und 6d der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technik, und
+- 3. hinsichtlich des § 14 Abs. 1 und 6d der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie, und
 - 4. im Übrigen der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft.
 
 ## § 34
@@ -628,7 +615,7 @@ Bei einer Verwaltungsübertretung im Sinne der Z 4 kann im Fall von Überschreit
 § 35. Die in diesem Bundesgesetz verwendeten Funktionsbezeichnungen sind geschlechtsneutral zu verstehen.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR40120350","since":"2010-08-19","amended_by":"BGBl. I Nr. 77/2010"} -->
+<!-- {"label":"Art. 7","id":"NOR40192315","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Artikel VII**
 **Inkrafttreten**
@@ -640,30 +627,35 @@ Bei einer Verwaltungsübertretung im Sinne der Z 4 kann im Fall von Überschreit
 (5) Die §§ 13 Abs. 2, 18 Abs. 2, 19 Abs. 3, 20 Abs. 4 und 21 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2002 treten mit 1. Juli 2002, jedoch nicht vor dem vierten der Kundmachung folgenden Monatszweiten in Kraft.
 (6) Anlage 5b tritt mit 1. Jänner 2007 in Kraft.
 (7) Das Inhaltsverzeichnis zu Art. I, Art. I § 1 Abs. 1, § 2, § 3 samt Überschrift, § 3a samt Überschrift, § 3b samt Überschrift, § 4, § 5 Abs. 1 und 2, § 7, § 8, § 9 Abs. 3, § 9a, § 9b Z 4, § 9c Abs. 7, § 10, § 13, § 13a Abs. 1, § 14 samt Überschrift, § 14a samt Überschrift, § 15, § 15a, § 16, 5a. Abschnitt, § 20, § 21 Abs. 2, die Überschrift zu § 21a, § 21a Abs. 1, § 22, § 23, § 24, § 27, § 28 Abs.1, § 30 Abs. 1, § 31a samt Überschrift, § 33 und § 34 sowie die Anlagen 1, 4, 5 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2010 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft; gleichzeitig tritt § 10a samt Überschrift außer Kraft.
+(8) Die Inhaltsübersicht, Art. I § 3 Abs. 3, § 5 Abs. 2, § 7 Abs. 1, § 8 Abs. 1, 1a, 2, 3 und 7 Z 3, § 9a Abs. 1, 1a, 8 und 10, § 10 Abs. 1 und 3a, § 14 Abs. 2a und 7, § 14a Abs. 1, § 17 Abs. 4, § 20 Abs. 3, § 21a Abs. 1 und 2, § 23 Abs. 1 Z 1, § 25 Abs. 2, § 30 Abs. 1 Z 4 und letzter Satz, § 31a samt Überschrift und § 33 Z 3 sowie die Anlagen 1a, 1b und 6 in der Fassung des Verwaltungsreformgesetzes BMLFUW, BGBl. I Nr. 58/2017, treten mit Ablauf des Tages der Kundmachung in Kraft. Gleichzeitig treten Art. I § 10 Abs. 2, § 21a Abs. 6, der 7. Abschnitt, § 29 sowie die Anlagen 5b und 5c außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40120351","since":"2010-08-19","amended_by":"BGBl. I Nr. 77/2010"} -->
+<!-- {"label":"Anl. 1","id":"NOR40192316","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Anlage 1: Konzentration**
 zu § 3 Abs. 1
 **Anlage 1a: Immissionsgrenzwerte**
 Als Immissionsgrenzwert der Konzentration zum dauerhaften Schutz der menschlichen Gesundheit in ganz Österreich gelten die Werte in nachfolgender Tabelle:
-Konzentrationswerte in µg/m3 (ausgenommen CO: angegeben in mg/m3)
+Konzentrationswerte in µg/m3 (ausgenommen CO: angegeben in mg/m3; Arsen, Kadmium, Nickel, Benzo(a)pyren: angegeben in ng/m3)
 | Luftschadstoff | HMW | MW8 | TMW | JMW |
 | Schwefeldioxid | 200 *) | 120 |
 | Kohlenstoffmonoxid | 10 |
 | Stickstoffdioxid | 200 | 30 **) |
-| Schwebestaub | (Anm.: tritt am 31. 12. 2004 außer Kraft) |
 | PM10 | 50 ***) | 40 |
 | Blei in PM10 | 0,5 |
 | Benzol | 5 |
+| Arsen | 6 ****) |
+| Kadmium | 5 ****) |
+| Nickel | 20 ****) |
+| Benzo(a)pyren | 1 ****) |
 ________________
 *) Drei Halbstundenmittelwerte pro Tag, jedoch maximal 48 Halbstundenmittelwerte pro Kalenderjahr bis zu einer Konzentration von 350 µg/m3 gelten nicht als Überschreitung.
 **) Der Immissionsgrenzwert von 30 µg/m3 ist ab 1. Jänner 2012 einzuhalten. Die Toleranzmarge beträgt 30 µg/m3 bei Inkrafttreten dieses Bundesgesetzes und wird am 1. Jänner jedes Jahres bis 1. Jänner 2005 um 5 µg/m3 verringert. Die Toleranzmarge von 10 µg/m3 gilt gleich bleibend ab 1. Jänner 2005 bis 31. Dezember 2009. Die Toleranzmarge von 5 µg/m3 gilt gleich bleibend ab 1. Jänner 2010. Im Jahr 2012 ist eine Evaluierung der Wirkung der Toleranzmarge für die Jahre 2010 und 2011 durchzuführen. Auf Grundlage dieser Evaluierung hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend gegebenenfalls den Entfall der Toleranzmarge mit Verordnung anzuordnen.
-***) Pro Kalenderjahr ist die folgende Zahl von Überschreitungen zulässig: ab In-Kraft-Treten des Gesetzes bis 2004: 35; von 2005 bis 2009: 30; ab 2010: 25.
+***) Pro Kalenderjahr ist die folgende Zahl von Überschreitungen zulässig: ab Inkrafttreten des Gesetzes bis 2004: 35; von 2005 bis 2009: 30; ab 2010: 25.
+****) Gesamtgehalt in der PM10Fraktion als Durchschnitt eines Kalenderjahres.
 **Anlage 1b: Immissionsgrenzwert für PM2,5**
 zu § 3 Abs. 1
-Als Immissionsgrenzwert der Konzentration von PM2,5 gilt der Wert von 25 µg/m3 als Mittelwert während eines Kalenderjahres (Jahresmittelwert). Der Immissionsgrenzwert von 25 µg/m3 ist ab dem 1. Jänner 2015 einzuhalten. Die Toleranzmarge von 20% für diesen Grenzwert wird ausgehend vom 11. Juni 2008 am folgenden 1. Jänner und danach alle 12 Monate um einen jährlich gleichen Prozentsatz bis auf 0% am 1. Jänner 2015 reduziert.
+Als Immissionsgrenzwert der Konzentration von PM2,5 gilt der Wert von 25 µg/m3 als Mittelwert während eines Kalenderjahres (Jahresmittelwert). Der Immissionsgrenzwert von 25 µg/m3 ist ab dem 1. Jänner 2015 einzuhalten.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12140738","since":"1998-04-01"} -->
@@ -688,46 +680,38 @@ Stickstoffdioxid:
 400 µg/m3, als gleitender Dreistundenmittelwert gemessen.
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40120353","since":"2010-08-19","amended_by":"BGBl. I Nr. 77/2010"} -->
+<!-- {"label":"Anl. 5","id":"NOR40192317","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Anlage 5: Zielwerte**
 zu § 3 Abs
 **Anlage 5a: Zielwert für Stickstoffdioxid**
 Als Zielwert der Konzentration von Stickstoffdioxid gilt der Wert von 80 µg/m3 als Tagesmittelwert.
-**Anlage 5b**
-**Zielwerte für Arsen, Kadmium, Nickel und Benzo(a)pyren**
-| Schadstoff | Zielwert (1) |
-| Arsen | 6 ng/m3 |
-| Kadmium | 5 ng/m3 |
-| Nickel | 20 ng/m3 |
-| Benzo(a)pyren | 1 ng/m3 |
-(1) Gesamtgehalt in der PM10-Fraktion als Durchschnitt eines Kalenderjahres
-Die Zielwerte gemäß Anlage 5b dürfen ab dem 31. Dezember 2012 nicht mehr überschritten werden. Ab diesem Zeitpunkt gelten die Zielwerte als Grenzwerte.
-**Anlage 5c: Zielwert für PM2,5**
-Als Zielwert der Konzentration von PM2,5 gilt der Wert von 25 µg/m3 als Mittelwert während eines Kalenderjahres (Jahresmittelwert).
+(Anm.: Anlagen 5b und 5c aufgehoben durch Art. 3 Z 37, BGBl. I Nr. 58/2017)
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40019234","since":"2001-07-07","amended_by":"BGBl. I Nr. 62/2001"} -->
+<!-- {"label":"Anl. 6","id":"NOR40192318","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Anlage 6: Allgemeine Bestimmungen**
 - a) Eine Überschreitung eines Immissionsgrenzwerts eines bestimmten Luftschadstoffes liegt unter Berücksichtigung der festgelegten Überschreitungsmöglichkeiten und Toleranzmargen dann vor, wenn bei einem Immissionsgrenzwert auch nur ein Messwert oder ein errechneter Wert numerisch größer als der Immissionsgrenzwert ist. Ein Messwert ist dann größer als der Immissionsgrenzwert, wenn die letzte Stelle des Immissionsgrenzwerts um die Ziffer „1“ überschritten wird; sind die Messwerte um eine Stelle genauer angegeben, ist der Immissionsgrenzwert überschritten, wenn diese Stelle größer/gleich der Ziffer „5“ ist.
 - b) Die Konzentrationswerte für gasförmige Luftschadstoffe sind auf 20 °C und 1 013 hPa zu beziehen.
 - c) Die Berechnung der zur Beurteilung erforderlichen Mittelwerte hat gemäß folgender Tabelle zu erfolgen:
-Mindestanzahl der gültigen Halbstundenmittelwerte (HMW) zur Berechnung von Kennwerten:
+Mindestanzahl der gültigen Halbstundenmittelwerte (HMW) bzw. Tagesmittelwerte (TMW) zur Berechnung von Kennwerten:
 | Kennwert | Mindestanzahl der HMW |
 | Dreistundenmittelwert (MW3) | 4 |
 | Achtstundenmittelwert (MW8) | 12 |
 | Tagesmittelwert (TMW) | 401) |
 | Wintermittelwert | 75% in jeder Hälfte der Beurteilungsperiode |
-| Jahresmittelwert (JMW) | 75% sowohl im Sommer als auch im Winter |
 | Perzentile oder Summenhäufigkeitswerte | 75% in jeder Hälfte der Beurteilungsperiode |
-  - d) Im Sinne der Anlagen 1 und 2 dieses Gesetzes steht die Bezeichnung
+| Kennwert | Mindestanzahl der TMW |
+| Jahresmittelwert (JMW) | 90%2) während des Jahres |
+- d) Im Sinne der Anlagen 1 und 2 dieses Gesetzes steht die Bezeichnung
 - 1. „HMW“ für Halbstundenmittelwert,
 - 2. „MW8“ für Achtstundenmittelwert (gleitende Auswertung, Schrittfolge eine halbe Stunde),
 - 3. „TMW“ für Tagesmittelwert,
 - 4. „JMW“ für Jahresmittelwert.
 _________________
 1) Um systematische Einflüsse (Tagesgang) zu vermeiden, sind in diesem Fall mehr als 75% der HMW des Tages erforderlich.
+2) Datenverluste aufgrund regelmäßiger Kalibrierung oder üblicher Gerätewartung sind in der Anforderung für die Berechnung des Jahresmittelwerts nicht berücksichtigt.
 
 ## Anl. 7
 <!-- {"label":"Anl. 7","id":"NOR40076073","since":"2006-03-17","amended_by":"BGBl. I Nr. 34/2006"} -->
