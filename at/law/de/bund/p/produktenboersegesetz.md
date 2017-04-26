@@ -76,11 +76,14 @@ language_status: "official"
 - 10. die Bestimmungen über die Kundmachung der zu verlautbarenden Mitteilungen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40152304","since":"2013-07-01"} -->
+<!-- {"label":"§ 6","id":"NOR40192253","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Börsehandel**
-§ 6. (1) Der Handel an der Produktenbörse erfolgt direkt zwischen den Börsebesuchern oder durch Vermittlung von Sensalen oder hiezu von der Börsekammer berechtigten Personen. Soweit Sensale als Vermittler tätig werden, sind die Bestimmungen des Börsesensale-Gesetzes, BGBl. Nr. 3/1949, anzuwenden.
+§ 6. (1) Der Handel an der Produktenbörse erfolgt direkt zwischen den Börsebesuchern oder durch Vermittlung von Börsesensalen oder hiezu von der Börsekammer berechtigten Personen.
 (2) Der Börsehandel hat nach ausgewogenen und nach dem Prinzip der Gleichbehandlung aller Markteilnehmer entsprechenden Regeln abzulaufen. Es dürfen keine Geschäfte geschlossenen werden, die nur dem Schein oder der Benachteiligung Dritter dienen.
+(3) Die Börsesensale vermitteln für Auftraggeber Käufe und Verkäufe über die dem Börsehandel unterliegenden Geschäfte, einschließlich deren Hilfsgeschäfte, wie Versicherungs-, Fracht-, Speditions- und Leihgeschäfte. Für die vermittelten Geschäfte steht den Börsesensalen eine Maklergebühr zu. Sie sind überdies zu branchenüblicher Gutachtertätigkeit berechtigt.
+(4) Ist es zur Abwendung eines Schadens erforderlich, kann der Börsesensal unverzüglich Maßnahmen zur außergerichtlichen Verwertung von Waren setzen. Zu diesem Zweck ist er auch befugt, öffentliche Versteigerungen von Verkehrsgegenständen abzuhalten, die in seine Vermittlungstätigkeit fallen.
+(5) Die Tätigkeit der Börsesensale wird durch den Börsekommissär überwacht. Die näheren Bestimmungen über die Rechte und Pflichten der Börsesensale und die Ausübung ihrer Tätigkeit sind durch Regulativ der Börsekammer zu erlassen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40152305","since":"2013-07-01"} -->
@@ -136,10 +139,11 @@ language_status: "official"
 - 2. hinsichtlich der §§ 9 Abs. 1 und 10 Abs. 1 im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40152311","since":"2013-07-01"} -->
+<!-- {"label":"§ 13","id":"NOR40192254","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Inkrafttreten**
 § 13. (1) Dieses Bundesgesetz tritt mit 1. Juli 2013 in Kraft.
 (2) Mit Inkrafttreten dieses Bundesgesetzes treten außer Kraft:
 - 1. die Verordnung der Bundesministerien für Land- und Forstwirtschaft, für Finanzen und für Handel und Verkehr betreffend die Berufung von Mitgliedern in die Leitung der landwirtschaftlichen Börsen, BGBl. Nr. 362/1924 und
 - 2. das Gesetz vom 4. Jänner 1903, mit welchem einige abändernde und ergänzende Bestimmungen zu dem Gesetze vom 1. April 1875, R.G.Bl. Nr. 67, betreffend die Organisierung der Börsen, erlassen werden, RGBl. Nr. 10/1903, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 555/1989.
+(3) § 6 samt Überschrift in der Fassung des Verwaltungsreformgesetzes BMLFUW, BGBl. I Nr. 58/2017, tritt mit Ablauf des Tages der Kundmachung in Kraft.
