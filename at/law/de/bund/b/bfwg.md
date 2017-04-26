@@ -225,7 +225,7 @@ sind auf Grundlage einer transparenten internen Kostenrechnung unter Zugrundeleg
 § 17. Der Jahresabschluss und der Lagebericht des Forschungszentrums sind unter sinngemäßer Anwendung der §§ 189 bis 243 des Handelsgesetzbuches, dRGBl. S 219/1897, zu erstellen und durch einen Abschlussprüfer unter sinngemäßer Anwendung der §§ 268 bis 276 leg. cit. zu prüfen. Der vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft festgestellte Jahresabschluss ist in den Bundesrechnungsabschluss aufzunehmen (§ 98 Abs. 2 Z 5 BHG) und beim Firmenbuch einzureichen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40053953","since":"2004-07-16"} -->
+<!-- {"label":"§ 18","id":"NOR40192154","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Errichtung des Wirtschaftsrates**
 § 18. (1) Es ist ein Wirtschaftsrat einzurichten, der aus 6 Mitgliedern besteht, von denen
@@ -238,7 +238,7 @@ sind auf Grundlage einer transparenten internen Kostenrechnung unter Zugrundeleg
 (5) Außer im Falle des § 11 Abs. 4 können die Wirtschaftsratsmitglieder nicht zugleich der Leitung des Forschungszentrums angehören oder leitende Angestellte des Forschungszentrums sein.
 (6) Der Leiter des Forschungszentrums hat jede Neubestellung oder -entsendung und Abberufung von Mitgliedern des Wirtschaftsrates unverzüglich zur Eintragung in das Firmenbuch anzumelden.
 (7) Der Wirtschaftsrat gibt sich eine Geschäftsordnung, die vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu genehmigen ist.
-(8) Die Mitglieder des Wirtschaftsrates gemäß Abs. 1 Z 1 und 2 haben Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung, die durch den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen festzulegen ist.
+(8) Die Mitglieder des Wirtschaftsrates gemäß Abs. 1 Z 1 und 2 haben Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung, die durch den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft festzulegen ist.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40053954","since":"2004-07-16"} -->
@@ -281,7 +281,7 @@ sind auf Grundlage einer transparenten internen Kostenrechnung unter Zugrundeleg
 (20) Der Wirtschaftsrat kann aus seiner Mitte einen oder mehrere Ausschüsse bestellen. Die unter sinngemäßer Anwendung des § 10 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, von den nach der Betriebsverfassung vorgesehenen Vertretungskörpern der Dienstnehmer entsandten Mitglieder haben Anspruch darauf, dass in jedem Ausschuss des Wirtschaftsrates mindestens ein von ihnen namhaft gemachtes Mitglied Sitz und Stimme hat; dies gilt nicht für Sitzungen und Abstimmungen, die die Beziehungen zwischen dem Forschungszentrum und dem Leiter betreffen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40053955","since":"2004-07-16"} -->
+<!-- {"label":"§ 20","id":"NOR40192155","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **4. Abschnitt**
 **Staatliche Aufsicht**
@@ -301,7 +301,7 @@ sind auf Grundlage einer transparenten internen Kostenrechnung unter Zugrundeleg
 - 6. die Genehmigung der Finanzpläne (§ 13) sowie der Entgelte und Kostenersätze (§ 8);
 - 7. die Beschlussfassung betreffend die Feststellung des Bilanzgewinnes oder -verlustes;
 - 8. die Beschlussfassung betreffend die Verwendung des Jahresergebnisses.
-(5) Vor der Genehmigung der Geschäftsordnung des Wirtschaftsrates, der Finanzpläne sowie der Entgelte und Kostenersätze hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft das Einvernehmen mit dem Bundesminister für Finanzen herzustellen.
+(Anm.: Abs. 5 aufgehoben durch Art. 13 Z 2, BGBl. I Nr. 58/2017)
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40067140","since":"2005-08-11","amended_by":"BGBl. I Nr. 87/2005"} -->
@@ -375,18 +375,16 @@ sind auf Grundlage einer transparenten internen Kostenrechnung unter Zugrundeleg
 (20) Hat das Forschungszentrum Schadenersatzleistungen an den Bund gemäß Abs. 19 erbracht, ist es berechtigt, nach Maßgabe des § 1, § 2 Abs. 2 und des § 3 des Organhaftpflichtgesetzes Rückersatz von den betroffenen Personen zu verlangen. Der Rückersatzanspruch verjährt in sechs Monaten nach Ablauf des Tages, an dem das Forschungszentrum den Ersatzanspruch gegenüber dem Bund anerkannt hat oder rechtskräftig zum Ersatz verurteilt worden ist. In diesem Verfahren sind die zum Rückersatz herangezogenen Personen von der Verschwiegenheitspflicht (§ 6) befreit.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40053961","since":"2004-07-16"} -->
+<!-- {"label":"§ 26","id":"NOR40192156","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Vollzugsklausel**
-§ 26. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit die Abs. 2 bis 3 nicht anderes bestimmen, der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut, und zwar hinsichtlich
-- 1. des gemäß § 3 Abs. 6 festzusetzenden Tarifes und des gemäß § 13 Abs. 5 zu erstellenden Jahresfinanzplanes,
-- 2. der §§ 8 Abs. 2 und 6, 18 Abs. 8, 20 Abs. 4 Z 3 und Z 6 sowie 20 Abs. 5
-im Einvernehmen mit dem Bundesminister für Finanzen.
+§ 26. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit die Absätze 2 und 3 nicht anderes bestimmen, der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 (2) Mit der Vollziehung des § 18 Abs. 1 Z 2 ist der Bundesminister für Finanzen betraut.
 (3) Mit der Vollziehung der §§ 8 Abs. 3 bis 5, 21 Abs. 2 zweiter Satz und Abs. 3, 22 Abs. 6 sowie 23 ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40151904","since":"2013-08-15","amended_by":"BGBl. I Nr. 189/2013"} -->
+<!-- {"label":"§ 27","id":"NOR40192157","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Inkrafttreten von Novellenvorschriften**
-§ 27. § 3 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2013 tritt am 1. Jänner 2014 in Kraft.
+§ 27. (1) § 3 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2013 tritt am 1. Jänner 2014 in Kraft.
+(2) § 18 Abs. 8 und § 26 Abs. 1 in der Fassung des Verwaltungsreformgesetzes BMLFUW, BGBl. I Nr. 58/2017, treten mit Ablauf des Tages der Kundmachung in Kraft. Gleichzeitig tritt § 20 Abs. 5 außer Kraft.
