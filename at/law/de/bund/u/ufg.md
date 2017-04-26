@@ -212,12 +212,9 @@ herzustellen.
 (6) Die vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, in Angelegenheiten des Energieeffizienzförderungsprogramms (§ 23 Abs. 2) vom Bundesminister für Wissenschaft, Forschung und Wirtschaft, zu erlassenden Richtlinien (Abs. 2 bis 4) sind im „Amtsblatt zur Wiener Zeitung“ zu verlautbaren. Diese Verlautbarung kann durch die Bekanntgabe der Erlassung der Richtlinien unter Angabe des Ortes ihres Aufliegens im „Amtsblatt zur Wiener Zeitung“ ersetzt werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40189270","since":"2017-01-01","amended_by":"BGBl. I Nr. 21/2017"} -->
+<!-- {"label":"§ 14","id":"NOR40191861","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
-§ 14. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, in Angelegenheiten des Energieeffizienzförderungsprogramms der Bundesminister für Wissenschaft, Forschung und Wirtschaft (§ 23 Abs. 2), hat Erfolg und Effizienz der Förderungen und Ankäufe in ökologischer und ökonomischer Hinsicht in regelmäßigen Abständen, spätestens jedoch alle drei Jahre, zu untersuchen und zu bewerten und dem Bundeskanzler und dem Bundesminister für Finanzen sowie dem Nationalrat im Rahmen des Berichts nach Abs. 4 zur Kenntnis zu bringen. Bei dieser Bewertung sind neben den Mitteln, die gemäß den Bestimmungen dieses Bundesgesetzes gewährt werden, auch weitere für die betreffenden Maßnahmen gewährte, öffentliche Mittel zu berücksichtigen, soweit die entsprechenden Informationen zugänglich sind.
-(2) Berichte und Analysen der mit der Durchführung betrauten Abwicklungsstelle sind ebenfalls dem Bundeskanzler und dem Bundesminister für Finanzen umgehend zur Kenntnis zu bringen.
-(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, in Angelegenheiten des Energieeffizienzförderungsprogramms der Bundesminister für Wissenschaft, Forschung und Wirtschaft (§ 23 Abs. 2), bzw. die Abwicklungsstelle haben dem Bundeskanzler und dem Bundesminister für Finanzen über dessen Ersuchen Auskünfte in bezug auf Förderungsprogramme, Einzelförderungen und daraus erwachsende finanzielle Verpflichtungen zu erteilen.
-(4) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, in Angelegenheiten des Energieeffizienzförderungsprogramms der Bundesminister für Wissenschaft, Forschung und Wirtschaft (§ 23 Abs. 2), hat über die Vollziehung dieses Bundesgesetzes sowie über die dem Bund daraus erwachsenden Belastungen dem Nationalrat bis spätestens 1. Juni des Folgejahres zu berichten.
+§ 14. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat die wesentlichen Effekte der Förderungen und Ankäufe in ökologischer und ökonomischer Hinsicht in regelmäßigen Abständen, spätestens jedoch alle drei Jahre, zu untersuchen und zu bewerten sowie dem Nationalrat zur Kenntnis zu bringen. Bei dieser Bewertung sind neben den Mitteln, die gemäß den Bestimmungen dieses Bundesgesetzes gewährt werden, auch weitere für die betreffenden Maßnahmen gewährte öffentliche Mittel zu berücksichtigen, soweit die entsprechenden Informationen zugänglich sind.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12136484","since":"1993-04-01"} -->
@@ -625,13 +622,6 @@ einer Liegenschaft, auf der sich eine Altlast befindet;
 **Registerstelle**
 § 47. Mit der Führung des nationalen Registers ist eine geeignete Stelle (Registerstelle) zu betrauen. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft wird ermächtigt, die Registerstelle und deren Aufgaben per Verordnung festzulegen und einen Vertrag für die inhaltliche Ausgestaltung der Tätigkeit der Registerstelle abzuschließen. Dabei gelten die Bestimmungen gemäß § 11 Abs. 2 bis 6 sinngemäß.
 
-## § 48
-<!-- {"label":"§ 48","id":"NOR40043879","since":"2003-08-21"} -->
-
-**Berichte**
-§ 48. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat alle drei Jahre, erstmals 2005, der Bundesregierung über die laufenden und abgeschlossenen Projekte, insbesondere über die erwartete oder erzielte Treibhausgasemissionsreduktion und die vertraglich zugesagten oder erworbenen Emissionsreduktionseinheiten und deren Kosten sowie über allfällige soziale und Umweltauswirkungen der Projekte zu berichten.
-(2) Die Berichte gemäß Abs. 1 sind der Öffentlichkeit via Internet zugänglich zu machen.
-
 ## § 48a
 <!-- {"label":"§ 48a","id":"NOR40162519","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
 
@@ -709,7 +699,7 @@ zu überweisen, die den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen sind.
 (2) Die in diesem Bundesgesetz verwendeten Funktionsbezeichnungen sind geschlechtsneutral zu verstehen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40189285","since":"2017-01-01","amended_by":"BGBl. I Nr. 21/2017"} -->
+<!-- {"label":"§ 53","id":"NOR40192319","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Inkrafttreten**
 § 53. (1) Dieses Bundesgesetz tritt mit 1. April 1993 in Kraft.
@@ -736,3 +726,4 @@ zu überweisen, die den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen sind.
 - 1. von § 6 Abs. 2c, 2e und 2f Z 1, Abs. 4, § 8 Abs. 1, § 9 Abs. 1 und 3, § 10 Abs. 1, § 11 Abs. 3 Z 2, 3 und 6 bis 8 sowie Abs. 5 und 7 bis 9, § 12 Abs. 4 und 5, § 17 Abs. 1 Z 4 und 5, § 22, § 22a Abs. 1 bis 3, § 28 Z 1 und 2, § 34 Abs. 1 und 2, § 43 Abs. 2, § 45 Z 2 lit. c, § 48c und § 49 Z 1 lit. b, § 50 sowie § 51 Abs. 2 und
 - 2. der Wortfolge „Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft“ in § 13 Abs. 1, § 13 Abs. 5 Z 2 und in § 14 Abs. 1, 3 und 4
 mit Ablauf des 31. Dezember 2021 außer Kraft.
+(18) § 14 in der Fassung des Verwaltungsreformgesetzes BMLFUW, BGBl. I Nr. 58/2017, tritt mit Ablauf des Tages der Kundmachung in Kraft; gleichzeitig tritt § 48 samt Überschrift außer Kraft.
