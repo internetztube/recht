@@ -826,10 +826,12 @@ Dieses Gesetz tritt am 1. August 1938 in Kraft. Die Vorschriften des § 112 Abs.
 (2) Einer Verweisung steht es gleich, wenn die Anwendbarkeit der im Abs. 1 bezeichneten Vorschriften stillschweigend vorausgesetzt wird.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR12024872","since":"1938-08-01"} -->
+<!-- {"label":"§ 131","id":"NOR40192573","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**§ 131**
-Der Reichsminister der Justiz wird ermächtigt, die Vorschriften des Bürgerlichen Gesetzbuchs und anderer Gesetze, soweit erforderlich, zu ändern und zu ergänzen, um sie mit den Bestimmungen dieses Gesetzes in Einklang zu bringen, sowie Vorschriften zur Durchführung und Ergänzung dieses Gesetzes zu erlassen.
+**Inkrafttreten und Übergangsbestimmungen ab 1. Juli 2018**
+§ 131. Für das Inkrafttreten des 2. Erwachsenenschutz-Gesetzes, BGBl. I Nr. 59/2017 (2. ErwSchG), gilt Folgendes:
+- 1. Die §§ 1, 15, 22, 28, 29, 35, 39a, 40, 41, 47, 50, 54, 61, 69 und 69b samt Überschriften, die Überschrift vor § 31 und der Entfall der §§ 2, 3, 51 und 102 samt Überschriften in der Fassung des 2. ErwSchG treten mit 1. Juli 2018 in Kraft.
+- 2. §§ 1 und 22 in der Fassung des 2. ErwSchG sind anzuwenden, wenn die Ehe nach dem 30. Juni 2018 begründet wird. Die §§ 28, 29, 35, 39a, 40, 41, 47, 50, 54, 61, 69 und 69b in dieser Fassung sind auf Verfahren anzuwenden, in denen der verfahrenseinleitende Schriftsatz nach dem 30. Juni 2018 bei Gericht eingebracht wurde.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40140928","since":"1976-01-01"} -->
