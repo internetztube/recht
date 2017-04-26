@@ -1267,7 +1267,7 @@ Selbständige Ambulatorien haben diese Form der Überprüfung unter Vorlage des 
 § 64a. Soweit in diesem Bundesgesetz bei personenbezogenen Bezeichnungen nur die männlichen Formen angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40161735","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 65","id":"NOR40192588","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 § 65. (1) Dieses Bundesgesetz tritt gegenüber den Bundesländern für die Ausführungsgesetzgebung mit dem Tage der Kundmachung, im übrigen in jedem Bundesland gleichzeitig mit dem in dem betreffenden Bundesland erlassenen Ausführungsgesetz in Kraft.
 (2) Die Ausführungsgesetze der Bundesländer zu den im Ersten Teil dieses Bundesgesetzes enthaltenen grundsatzgesetzlichen Bestimmungen sind binnen Jahresfrist, vom Tage der Kundmachung dieses Bundesgesetzes an gerechnet, zu erlassen (Art. 15 Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929).
@@ -1286,6 +1286,7 @@ Selbständige Ambulatorien haben diese Form der Überprüfung unter Vorlage des 
 (4k) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu § 4 Abs. 2, § 5a Abs. 4 und 5, § 10 Abs. 1 Z 4a, § 29 Abs. 1a und Abs. 1b, § 39 Abs. 3 und § 40 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2014 innerhalb von sechs Monaten zu erlassen.
 (5) Mit der Wahrnehmung der Rechte des Bundes gemäß Artikel 15 Abs. 8 B-VG hinsichtlich des Ersten Teiles ist der Bundesminister für Gesundheit und Frauen betraut.
 (6) Die Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG hinsichtlich § 27a in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 steht dem Bundesminister für Gesundheit und Frauen zu.
+(7) § 8 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2017 tritt mit 1. Juli 2018 in Kraft. Die Landesgesetzgebung hat die Ausführungsbestimmung zu § 8 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2017 binnen sechs Monaten zu erlassen.
 
 ## § 65a
 <!-- {"label":"§ 65a","id":"NOR40179640","since":"2016-02-24","amended_by":"BGBl. I Nr. 3/2016"} -->
