@@ -85,7 +85,7 @@ Die Umgebungsbedingungen sind zu spezifizieren. Es ist nachzuweisen und zu dokum
 (5) Abwasser, Abfall und andere Rückstände in und aus den Arbeitsräumen und ihrer unmittelbaren Umgebung sind auf sichere und hygienische Art und Weise zu entsorgen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40099066","since":"2008-06-14"} -->
+<!-- {"label":"§ 7","id":"NOR40190370","since":"2017-04-29","amended_by":"BGBl. II Nr. 18/2017"} -->
 
 **Dokumentation**
 § 7. (1) Gewebebanken müssen ein System eingerichtet haben, das eine umfassende und korrekte Dokumentation für alle Tätigkeiten sicherstellt. Das System muss gewährleisten, dass alle Arbeitsschritte standardisiert sind und dass alle Arbeitsschritte, insbesondere hinsichtlich Entgegennahmen, Verarbeitung, Lagerung, Transport, Verteilung oder Entsorgung, einschließlich der Aspekte der Qualitätskontrolle und Qualitätssicherung nachvollziehbar sind. Die Unterlagen müssen klar, deutlich, fehlerfrei und auf dem aktuellen Stand sein und regelmäßig überprüft werden.
@@ -93,24 +93,7 @@ Die Umgebungsbedingungen sind zu spezifizieren. Es ist nachzuweisen und zu dokum
 (3) Alle Änderungen von Unterlagen sind zu überprüfen, zu datieren, zu genehmigen, zu dokumentieren und unverzüglich durch befugtes Personal zu implementieren. Es ist ein Dokumentenkontrollverfahren für die Chronologie der Dokumentenüberprüfungen und -änderungen einzurichten, welches sicherstellt, dass nur die aktuellen Fassungen der Dokumente verwendet werden.
 (4) Werden Unterlagen nicht schriftlich, sondern mit elektronischen, fotografischen oder anderen Datenverarbeitungssystemen aufgezeichnet, so muss die Gewebebank das System vorher validieren, indem nachgewiesen wird, dass die Daten während des voraussichtlichen Aufbewahrungszeitraums ordnungsgemäß gesichert werden. Diese mit solchen Systemen gespeicherten Daten müssen jederzeit in lesbarer Form verfügbar gemacht werden können und sind dem Bundesamt für Sicherheit im Gesundheitswesen auf Verlangen vorzulegen. Elektronisch gespeicherte Daten müssen durch geeignete Maßnahmen wie Duplizierung oder Back-up und Übertragung in ein anderes Speichersystem gegen Datenverlust oder -beschädigung geschützt werden. Diese Maßnahmen müssen nachvollziehbar sein.
 (5) Unbeschadet Abs. 6 sind alle Aufzeichnungen, einschließlich Rohdaten, die für die Sicherheit und Qualität der Gewebe und Zellen kritisch sind, so zu dokumentieren, dass der Zugang zu diesen Daten mindestens zehn Jahre nach dem Verfalldatum, der klinischen Verwendung oder der Entsorgung sichergestellt ist.
-(6) Jedenfalls folgende Daten, die der Rückverfolgbarkeit dienen, müssen durch mindestens 30 Jahre aufbewahrt werden:
-- 1. Spenderkennung, die zumindest Folgendes umfasst:
-  - a) Kennung der Entnahmeeinrichtung,
-  - b) eindeutiger Identifizierungscode (ISBT 128),
-  - c) Datum der Gewinnung,
-  - d) Ort der Gewinnung, und
-  - e) Art der Spende.
-- 2. Produktkennung, die mindestens Folgendes umfasst:
-  - a) Kennung der Gewebebank,
-  - b) Art von Gewebe und Zellen / Produkt (Basisnomenklatur),
-  - c) (gegebenenfalls) Poolnummer,
-  - d) (gegebenenfalls) Splitnummer,
-  - e) Verfalldatum,
-  - f) Gewebe-/Zellstatus, und
-  - g) Beschreibung und Ursprung der Produkte, erfolgte Verarbeitungsschritte, Material und Zusätze, die mit den Geweben und Zellen in Berührung kommen und sich auf deren Qualität und/oder Sicherheit auswirken.
-- 3. Kennung der zur Verwendung beim Menschen freigegebenen Produkte, die mindestens Folgendes umfasst:
-  - a) Datum der Verteilung/Entsorgung, und
-  - b) Kennung des Anwenders.
+(6) Gewebebanken haben die Daten gemäß der Anlage in einem geeigneten und lesbaren Datenarchiv mindestens 30 Jahre lang zu speichern.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40099067","since":"2008-06-14"} -->
@@ -175,16 +158,16 @@ der GEEVO dokumentieren.
 (5) Es müssen SPOs für den Umgang mit zurückgeschickten Produkten vorhanden sein, einschließlich gegebenenfalls Kriterien für deren Wiederaufnahme in den Bestand.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40099072","since":"2008-06-14"} -->
+<!-- {"label":"§ 13","id":"NOR40190371","since":"2017-04-29","amended_by":"BGBl. II Nr. 18/2017"} -->
 
 **Kennzeichnung für die Verteilung**
 § 13. (1) Die Primärverpackung für Zellen oder Gewebe muss folgende Angaben tragen:
-- 1. Art der Gewebe und Zellen, eindeutiger Identifizierungscode (ISBT 128) und gegebenenfalls Los- oder Chargennummer,
+- 1. Art der Zellen und Gewebe und gegebenenfalls Los- oder Chargennummer,
 - 2. Kennung der Gewebebank,
-- 3. Verfalldatum,
-- 4. bei autologer Spende: „NUR ZUR AUTOLOGEN VERWENDUNG“, und Angabe von Spender/Empfänger,
-- 5. der Hinweis „BIOLOGISCHE GEFÄHRDUNG“, wenn ein Produkt bekanntermaßen ein positives Testergebnis für einen Marker einer relevanten Infektionskrankheit ergeben hat.
-Kann eine der Informationen gemäß Z 1 bis 5 nicht auf der Primärverpackung angegeben werden, so ist sie auf einem gesonderten Blatt anzugeben, das der Primärverpackung untrennbar beizufügen ist.
+- 3. den Einheitlichen Europäischen Code der zur Verwendung beim Menschen verteilten Zellen und Gewebe oder die Spendenkennungssequenz der für den Verkehr freigegebenen Zellen und Gewebe, die nicht zur Verwendung beim Menschen verteilt werden,
+- 4. bei autologer Spende: „NUR ZUR AUTOLOGEN VERWENDUNG“, und Angabe von Spender/Empfänger und
+- 5. den Hinweis „BIOLOGISCHE GEFÄHRDUNG“, wenn ein Produkt bekanntermaßen ein positives Testergebnis für einen Marker einer relevanten Infektionskrankheit ergeben hat.
+Kann eine der Informationen gemäß Z 3 und 4 nicht auf der Primärverpackung angegeben werden, so ist sie auf einem gesonderten Blatt anzugeben, das der Primärverpackung so beizufügen ist, dass die eindeutige Zuordnung erhalten bleibt.
 (2) Folgende Informationen sind entweder auf der Primärverpackung oder in beiliegenden Unterlagen anzugeben:
 - 1. Beschreibung (Definition) und gegebenenfalls Maße des Gewebe- oder Zellprodukts,
 - 2. gegebenenfalls Morphologie und funktionelle Daten,
@@ -193,8 +176,9 @@ Kann eine der Informationen gemäß Z 1 bis 5 nicht auf der Primärverpackung an
 - 5. Lagerungsempfehlungen,
 - 6. Anleitung zum Öffnen des Behälters, der Verpackung und gegebenenfalls erforderliche Handhabung / Rekonstitution,
 - 7. Verfalldaten nach Öffnung / Handhabung,
-- 8. Anleitung zur Meldung schwerwiegender unerwünschter Reaktionen oder Zwischenfälle gemäß der Gewebevigilanzverordnung, BGBl. II Nr. 190/2008, und
-- 9. Vorliegen potenziell schädlicher Rückstände.
+- 8. Anleitung zur Meldung schwerwiegender unerwünschter Reaktionen oder Zwischenfälle gemäß der Gewebevigilanzverordnung, BGBl. II Nr. 190/2008,
+- 9. Vorliegen potenziell schädlicher Rückstände und
+- 10. bei eingeführten Zellen und Geweben aus Drittstaaten das Land, in dem sie gewonnen wurden, sowie das Ausfuhrland (falls abweichend vom Land der Gewinnung).
 (3) Die Primärverpackung ist in einer Außenverpackung zu transportieren, die folgende Angaben tragen muss:
 - 1. die Kennung der Gewebebank, einschließlich Anschrift und Telefonnummer,
 - 2. die Kennung der für die Verwendung beim Menschen verantwortlichen Bestimmungseinrichtung, einschließlich Anschrift und Telefonnummer,
@@ -202,6 +186,16 @@ Kann eine der Informationen gemäß Z 1 bis 5 nicht auf der Primärverpackung an
 - 4. werden lebende Zellen für die Transplantation benötigt, ist die Aufschrift: „NICHT BESTRAHLEN“` hinzuzufügen,
 - 5. empfohlene Transportbedingungen, (zB „KÜHL AUFBEWAHREN“, „AUFRECHT AUFBEWAHREN“), und
 - 6. Sicherheitsinstruktionen/gegebenenfalls Kühlverfahren.
+
+## § 13a
+<!-- {"label":"§ 13a","id":"NOR40190373","since":"2017-04-29","amended_by":"BGBl. II Nr. 18/2017"} -->
+
+**Verwendung des Einheitlichen Europäischen Codes**
+§ 13a. (1) Gewebebanken haben nach der Entgegennahme der Zellen und Geweben gemäß § 12 Abs. 3 GSG, BGBl. I Nr. 49/2008, oder bei deren Einfuhr von einem Drittstaatslieferanten eine Spendenkennungssequenz zuzuteilen.
+(2) Gewebebanken haben bei gepoolten Zellen und Geweben dem endgültigen Produkt eine neue Spendenkennungsnummer zuzuteilen und die Rückverfolgbarkeit zu den einzelnen Spenden zu gewährleisten.
+(3) Die Spendenkennungssequenz darf nicht mehr verändert werden, wenn sie für den Verkehr freigegebenen Zellen und Geweben zugeteilt worden ist. Kodierungsfehler sind zu berichtigen und jede Berichtigung ist vollständig zu dokumentieren.
+(4) Gewebebanken haben spätestens vor der Verteilung zur Verwendung beim Menschen eines der zulässigen Produktkodierungssysteme und die entsprechenden Produktnummern für die Gewebe und Zellen aus dem EU-Kompendium der Zell- und Gewebeprodukte anzuwenden.
+(5) Gewebebanken haben eine geeignete Splitnummer und ein geeignetes Verfallsdatum zu verwenden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40099073","since":"2008-06-14"} -->
@@ -212,12 +206,13 @@ Kann eine der Informationen gemäß Z 1 bis 5 nicht auf der Primärverpackung an
 (3) Innerhalb vorher festgelegter Zeiträume sind Maßnahmen wie die Verfolgung und gegebenenfalls Rückverfolgung aller einschlägigen Gewebe und Zellen zu ergreifen. Durch diese Maßnahmen sind jene Spender zu ermitteln, die zur Verursachung der Reaktion beim Empfänger beigetragen haben könnten, um verfügbare Gewebe und Zellen von diesen Spendern zu identifizieren sowie belieferte Einrichtungen über die etwaige Gefährdung zu informieren.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40099074","since":"2008-06-14"} -->
+<!-- {"label":"§ 15","id":"NOR40190372","since":"2017-04-29","amended_by":"BGBl. II Nr. 18/2017"} -->
 
-**Bezugnahme auf Rechtsakte der Europäischen Gemeinschaft**
+**Bezugnahme auf Rechtsakte der Europäischen Union**
 § 15. Durch diese Verordnung werden
-- 1. die Richtlinie 2006/86/EG der Kommission vom 24. Oktober 2006 zur Umsetzung der Richtlinie 2004/23/EG des Europäischen Parlaments und des Rates hinsichtlich der Anforderungen an die Rückverfolgbarkeit, der Meldung schwerwiegender Zwischenfälle und unerwünschter Reaktionen sowie bestimmter technischer Anforderungen an die Kodierung, Verarbeitung, Konservierung, Lagerung und Verteilung von menschlichen Geweben und Zellen, ABl. Nr. L 294 vom 25. Oktober 2006 S 32, und
-- 2. die Richtlinie 2006/17/EG der Kommission vom 8. Februar 2006 zur Durchführung der Richtlinie 2004/23/EG des Europäischen Parlaments und des Rates hinsichtlich technischer Vorschriften für die Spende, Beschaffung und Testung von menschlichen Geweben und Zellen, ABl. Nr. L 38 vom 9. Februar 2006 S. 40,
+- 1. die Richtlinie 2006/86/EG zur Umsetzung der Richtlinie 2004/23/EG hinsichtlich der Anforderungen an die Rückverfolgbarkeit, der Meldung schwerwiegender Zwischenfälle und unerwünschter Reaktionen sowie bestimmter technischer Anforderungen an die Kodierung, Verarbeitung, Konservierung, Lagerung und Verteilung von menschlichen Geweben und Zellen, ABl. Nr. L 294 vom 25.10.2006 S. 32,
+- 2. die Richtlinie 2006/17/EG zur Durchführung der Richtlinie 2004/23/EG hinsichtlich technischer Vorschriften für die Spende, Beschaffung und Testung von menschlichen Geweben und Zellen, ABl. Nr. L 35 vom 09.02.2006 S. 40 und
+- 3. die Richtlinie (EU) 2015/565 zur Änderung der Richtlinie 2006/86/EG hinsichtlich bestimmter technischer Vorschriften für die Kodierung menschlicher Gewebe und Zellen, ABl. Nr. L 93 vom 09.04.2015 S. 43
 umgesetzt.
 
 ## § 16
@@ -225,3 +220,29 @@ umgesetzt.
 
 **Inkrafttreten**
 § 16. § 7 Abs. 6, § 13 Abs. 1 und Abs. 2 Z 8, 9 und 10, § 13a samt Überschrift, § 15 samt Überschrift und die Anlage in der Fassung der Verordnung BGBl. II Nr. 18/2017 treten mit 29. April 2017 in Kraft.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40190375","since":"2017-04-29","amended_by":"BGBl. II Nr. 18/2017"} -->
+
+**Anlage**
+**Angaben der Gewebebank**
+- 1. Spenderkennung
+- 2. Spendenkennung, die mindestens Folgendes umfasst:
+- – Kennung der Entnahmeeinrichtung (mit Kontaktangaben) oder Gewebebank
+- – Eindeutige Spendennummer
+- – Datum der Beschaffung
+- – Ort der Beschaffung
+- – Art der Spende (z. B. Einfach- vs. Mehrfachgewebespende, autolog vs. allogen; Lebendspende vs. postmortale Spende)
+- 3. Produktkennung, die mindestens Folgendes umfasst:
+- – Kennung der Gewebebank
+- – Art von Geweben und Zellen/Produkt (Basisnomenklatur)
+- – Poolnummer (bei gepooltem Material)
+- – Splitnummer (falls vorhanden)
+- – Verfallsdatum (falls vorhanden)
+- – Gewebe-/Zellstatus (d.h. in Quarantäne, gebrauchsfertig usw.)
+- – Beschreibung und Ursprung der Produkte, erfolgte Bearbeitungsschritte, Material und Zusätze, die mit den Geweben und Zellen in Berührung kommen und sich auf deren Qualität und/oder Sicherheit auswirken
+- – Kennung der Einrichtung, die die endgültige Kennzeichnung vornimmt
+- 4. Einheitlicher Europäischer Code (falls vorhanden)
+- 5. Kennung der Verwendung beim Menschen, die mindestens Folgendes umfasst:
+- – Datum der Verteilung/Entsorgung
+- – Kennung des Anwenders
