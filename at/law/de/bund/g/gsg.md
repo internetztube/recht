@@ -168,7 +168,7 @@ erlassen.
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40188218","since":"2017-04-29","amended_by":"BGBl. I Nr. 105/2016"} -->
 
-**Beziehungen zu Entnahmeeinrichtungen und zu Dritten**
+**Beziehungen von Gewebebanken zu Entnahmeeinrichtungen, Drittstaatslieferanten und zu sonstigen Dritten**
 § 11. (1) Jede Gewebebank hat mit den Entnahmeeinrichtungen, von denen Zellen oder Gewebe entgegengenommen werden, schriftliche Vereinbarungen abzuschließen, die die Verantwortlichkeiten jeder Seite klar festlegen. Dabei sind insbesondere ein Verfahren zur Risikobewertung durch die verantwortliche Person hinsichtlich Spendern, die den Auswahlkriterien einer Verordnung nach § 7 nicht entsprechen, und die Verantwortlichkeiten für die Weitergabe der Zellen oder Gewebe an die Gewebebank zu regeln.
 (2) Die Gewebebank ist verpflichtet, über alle Tätigkeiten, die außerhalb der Gewebebank durch Dritte erfolgen, und die Auswirkungen auf die Qualität und Sicherheit der Zellen und Gewebe haben können, schriftliche Vereinbarungen abzuschließen. Dies insbesondere
 - 1. wenn eine Gewebebank einem Dritten die Verantwortung für eine Phase der Gewebe- oder Zellverarbeitung überträgt,
@@ -180,7 +180,8 @@ erlassen.
 (4) Jede Gewebebank muss eine vollständige Liste ihrer mit Entnahmeeinrichtungen und mit Dritten abgeschlossenen Vereinbarungen gemäß Abs. 1 und 2 führen. Die Vereinbarungen müssen in der Gewebebank im Original oder in Kopie ständig aufliegen.
 (5) In den Vereinbarungen zwischen der Gewebebank und einem Dritten sind die Verantwortlichkeiten, die von Dritten wahrgenommen werden, und die genauen Verfahren festzulegen. Ein Auftragnehmer darf keine ihm vertraglich übertragene Aufgabe ohne schriftliche Genehmigung des Auftraggebers an Dritte weitergeben.
 (6) Auf Verlangen des Bundesamtes für Sicherheit im Gesundheitswesen haben die Gewebebanken diesem Kopien ihrer Vereinbarungen mit Entnahmeeinrichtungen und mit Dritten vorzulegen.
-(Anm.: Abs. 7 und 8 treten mit 29.4.2017 in Kraft)
+(7) Gewebebanken mit einer Bewilligung zur Einfuhr aus Drittstaaten müssen schriftliche Vereinbarungen mit Drittstaatslieferanten abschließen, die entsprechend der Sachlage Abs. 1 oder 2 entsprechen. Dies gilt nicht bei einmaligen Einfuhren und im Zusammenhang mit Einfuhren von hämatopoetischen Stammzellen für die Behandlung lebensbedrohlicher Erkrankungen.
+(8) Gewebebanken mit einer Bewilligung zur Einfuhr aus Drittstaaten haben in einer schriftlichen Vereinbarung die Qualitäts- und Sicherheitsanforderungen festzulegen, die zu erfüllen sind, damit die Gleichwertigkeit der Qualitäts- und Sicherheitsstandards bei den einzuführenden Zellen und Gewebe mit den Standards dieses Bundesgesetzes und der auf seiner Grundlage erlassenen Verordnungen gewährleistet ist. Die schriftliche Vereinbarung umfasst zumindest die in Anhang E genannten Anforderungen. Weiters ist darin das Recht des Bundesamtes für Sicherheit im Gesundheitswesen festzuschreiben, während der Laufzeit der schriftlichen Vereinbarung und für die Dauer von zwei Jahren nach ihrer Beendigung die Aktivitäten und Einrichtungen aller Drittstaatslieferanten zu inspizieren.
 (9) Abweichend von Abs. 7 erster Satz ist eine Einfuhr von einem Drittstaatslieferanten, mit dem keine schriftliche Vereinbarung besteht, zulässig, wenn unvorhergesehen entsprechend dem Stand der medizinischen Wissenschaft eine Einfuhr zur Lebensrettung oder Rettung aus einer schweren Gesundheitsgefahr eines Empfängers dringend erforderlich ist. Die Gewebebank hat dies unter Angabe der Gründe zu dokumentieren und auf die Gleichwertigkeit der Qualitäts- und Sicherheitsstandards bei den einzuführenden Zellen und Gewebe mit den Standards dieses Bundesgesetzes und der auf seiner Grundlage erlassenen Verordnungen zu achten.
 
 ## § 12
@@ -558,7 +559,8 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 <!-- {"label":"§ 37a","id":"NOR40188224","since":"2017-04-29","amended_by":"BGBl. I Nr. 105/2016"} -->
 
 § 37a. (1) § 1 Abs. 3 Z 1, § 2 Z 23 bis 39, die Überschrift vor § 5, § 5 Abs. 2 und 6, die Überschriften vor § 6 und 11, § 11 Abs. 7 und 8, § 12 Abs. 1 und 7 bis 9, § 15 Abs. 4, § 15a samt Überschrift, § 16 Abs. 1, 2, 6 und 7, § 17 Abs. 5 und 6, § 17a, § 22 Abs. 3 und 4, § 23 Abs. 4 bis 6, § 25a, § 26 Abs. 1a und 9 bis 12, § 29 Abs. 3, § 32 Abs. 1 und 1a, die Änderungen in § 35, § 36a und § 37a Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2016 treten mit 29. April 2017 in Kraft.
-(Anm.: Abs. 2 und 3 treten mit 29.4.2017 in Kraft)
+(2) Die Verpflichtung zur Anbringung des Einheitlichen Europäischen Codes gilt nicht für Zellen oder Gewebe, die bereits am 29. Oktober 2016 gelagert wurden, sofern die Gewebe und Zellen spätestens fünf Jahre nach diesem Zeitpunkt für den Verkehr freigegeben werden und ihre Rückverfolgbarkeit anderweitig gewährleistet ist. Bei Zellen und Gewebe, die über diesen Zeitpunkt hinaus weiter gelagert und erst nach Ablauf der Fünfjahresfrist für den Verkehr freigegeben werden und bei denen der Einheitliche Europäische Code nicht angebracht werden kann, insbesondere weil sie tiefgekühlt gelagert werden, gilt § 15a Abs. 5 letzter Satz.
+(3) Gewebebanken, die eine Bewilligung für die Einfuhr aus Drittstaaten vor dem 29. April 2017 erhalten haben, ist bis 29. August 2017 vom Bundesamt für Sicherheit im Gesundheitswesen eine Bescheinigung gemäß Anhang C auszustellen.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40096705","since":"2008-03-20"} -->
