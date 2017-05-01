@@ -76,12 +76,12 @@ language_status: "official"
 (4) Ist auf Grund eines vollständig ausgefüllten Meldezettels die Unterkunft des Betroffenen in einem Haus mit mehreren Wohnungen nicht eindeutig einer bestimmten Wohnung zuordenbar, ist die Behörde ermächtigt, eine solche Zuordnung von sich aus durch Ergänzungen des Meldezettels hinsichtlich Stiege und Türnummer vorzunehmen; der Meldepflichtige hat die dazu erforderlichen Angaben zu machen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40169880","since":"2016-04-01","amended_by":"BGBl. I Nr. 52/2015"} -->
+<!-- {"label":"§ 5","id":"NOR40189417","since":"2017-05-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Unterkunft in Beherbergungsbetrieben**
 § 5. (1) Wer als Gast in einem Beherbergungsbetrieb Unterkunft nimmt, hat sich unverzüglich, jedenfalls aber innerhalb von 24 Stunden nach dem Eintreffen im Beherbergungsbetrieb anzumelden. Die Anmeldung ist erfolgt, sobald dem Beherbergungsbetrieb Namen, Geburtsdatum, Geschlecht, Staatsangehörigkeit, Herkunftsland und Adresse samt Postleitzahl sowie – bei ausländischen Gästen – die Art, die Nummer, das Ausstellungsdatum und die ausstellende Behörde des Reisedokumentes bekannt gegeben wurden und der Meldepflichtige die Richtigkeit der Daten mit seiner Unterschrift bestätigt hat. Sobald die Unterkunft aufgegeben wird, ist der Gast durch einen entsprechenden Eintrag im Gästeverzeichnis abzumelden.
 (2) Ungeachtet des Abs. 1 unterliegt der Meldepflicht gemäß §§ 3 f, wer in einem Beherbergungsbetrieb länger als zwei Monate Unterkunft nimmt, spätestens am dritten Tag nach Ablauf der zwei Monate.
-(3) Sofern zumindest zwei Gäste gleichzeitig Unterkunft nehmen, ist deren Meldepflicht erfüllt, wenn einer dieser Gäste seine Daten gemäß Abs. 1 sowie die Namen, das Geburtsdatum, das Geschlecht, die Staatsangehörigkeit, das Herkunftsland samt der Postleitzahl des Wohnortes und – bei ausländischen Gästen – die Art, die Nummer, das Ausstellungsdatum und die ausstellende Behörde der Reisedokumente seiner Mitreisenden bekannt gibt und die Richtigkeit der Daten mit seiner Unterschrift bestätigt.
+(3) Menschen, die in einem familiären Verbund leben, unterliegen nicht der Meldepflicht gemäß Abs. 1, wenn sich zumindest ein Gast gemäß Abs. 1 anmeldet und zu seinen Mitreisenden Namen und Geburtsdatum angibt. Ebenso sind Menschen einer mindestens acht Gäste umfassenden Reisegruppe mit Ausnahme des Reiseleiters von der Meldepflicht gemäß Abs. 1 ausgenommen, wenn der Reiseleiter dem Unterkunftgeber oder dessen Beauftragten eine Sammelliste, die Namen und Staatsangehörigkeit sowie – bei ausländischen Gästen – die Art, Nummer und Ausstellungsbehörde des Reisedokuments dieser Gäste enthält, bei der Unterkunftnahme vorlegt und mit seiner Unterschrift die Richtigkeit der Angaben bestätigt. Letzteres gilt nur, wenn die Reisegruppe nicht länger als zwei Wochen gemeinsam im selben Beherbergungsbetrieb Unterkunft nimmt.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12063632","since":"1992-03-01"} -->
@@ -351,7 +351,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 360 Euro, im W
 (6) Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40189423","since":"2016-12-31","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 23","id":"NOR40189446","since":"2017-05-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 23. (1) Meldungen nach den Bestimmungen des Meldegesetzes 1972, BGBl. Nr. 30/1973, gelten als Meldungen im Sinne dieses Bundesgesetzes. Gästeblätter, die der Anlage B in der Stammfassung dieses Bundesgesetzes entsprechen, dürfen bis 31. Dezember 1996 weiterverwendet werden. Wohnungen, die bisher als ordentlicher Wohnsitz gemeldet waren, sind nunmehr als Hauptwohnsitz gemeldet, es sei denn, der Betroffene hätte mehrere ordentliche Wohnsitze gemeldet. Wird in solchen Fällen der Betroffene an einem ordentlichen Wohnsitz in der Wählerevidenz geführt, so gilt dieser als sein Hauptwohnsitz, sonst ist dies der zuletzt begründete ordentliche Wohnsitz.
