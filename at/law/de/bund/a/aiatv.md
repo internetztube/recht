@@ -17,44 +17,41 @@ language_status: "official"
 
 **Aufsichtsbezirke der allgemeinen Arbeitsinspektorate**
 § 1. Das Bundesgebiet wird in folgende Aufsichtsbezirke der allgemeinen Arbeitsinspektorate eingeteilt:
-- 1. Aufsichtsbezirk:
-1., 2., 3. und 20. Wiener Gemeindebezirk;
-- 2. Aufsichtsbezirk:
+(Anm.: Z 1 aufgehoben durch BGBl. II Nr. 400/2016)
+- 2. Aufsichtsbezirk (Wien Ost):
 4., 5., 6., 10. und 11. Wiener Gemeindebezirk;
-- 3. Aufsichtsbezirk:
-8., 9., 16., 17., 18. und 19. Wiener Gemeindebezirk;
-- 4. Aufsichtsbezirk:
+- 3. Aufsichtsbezirk (Wien Zentrum):
+1., 2., 3., 8., 9., 16., 17., 18., 19. und 20. Wiener Gemeindebezirk;
+- 4. Aufsichtsbezirk (Wien West):
 7., 12., 13., 14. und 15. Wiener Gemeindebezirk;
-- 5. Aufsichtsbezirk:
+- 5. Aufsichtsbezirk (Wien Süd und Umgebung):
 23. Wiener Gemeindebezirk; die Verwaltungsbezirke Bruck a. d. Leitha, Mödling und Tulln;
-- 6. Aufsichtsbezirk:
+- 6. Aufsichtsbezirk (Wien Nord und NÖ Weinviertel):
 21. und 22. Wiener Gemeindebezirk; die Verwaltungsbezirke Gänserndorf, Hollabrunn, Korneuburg und Mistelbach;
-- 7. Aufsichtsbezirk:
+- 7. Aufsichtsbezirk (NÖ Industrieviertel):
 die Stadt Wiener Neustadt; die Verwaltungsbezirke Baden, Neunkirchen und Wiener Neustadt;
-- 8. Aufsichtsbezirk:
+- 8. Aufsichtsbezirk (NÖ Mostviertel):
 die Städte St. Pölten und Waidhofen a. d. Ybbs; die Verwaltungsbezirke Amtstetten, Lilienfeld, Melk, St. Pölten und Scheibbs;
-- 9. Aufsichtsbezirk:
-die Städte Linz und Steyr; die politischen Bezirke Freistadt, Linz-Land, Perg, Rohrbach, Steyr-Land und Urfahr-Umgebung;
-- 10. Aufsichtsbezirk:
+- 9. Aufsichtsbezirk (Oberösterreich Ost):
+die Städte Linz, Steyr und Wels; die politischen Bezirke Eferding, Freistadt, Grieskirchen, Kirchdorf a. d. Krems, Linz-Land, Perg, Rohrbach, Steyr-Land, Urfahr-Umgebung und Wels-Land;
+- 10. Aufsichtsbezirk (Salzburg):
 das Land Salzburg;
-- 11. Aufsichtsbezirk:
-die Stadt Graz; die politischen Bezirke Deutschlandsberg, Graz-Umgebung, Hartberg-Fürstenfeld, Leibnitz, Südoststeiermark, Voitsberg und Weiz;
-- 12. Aufsichtsbezirk:
-die politischen Bezirke Bruck-Mürzzuschlag, Murtal, Leoben, Liezen und Murau;
-- 13. Aufsichtsbezirk:
+- 11. Aufsichtsbezirk (Steiermark):
+das Land Steiermark;
+(Anm.: Z 12 aufgehoben durch BGBl. II Nr. 400/2016)
+- 13. Aufsichtsbezirk (Kärnten):
 das Land Kärnten;
-- 14. Aufsichtsbezirk:
+- 14. Aufsichtsbezirk (Tirol):
 das Land Tirol;
-- 15. Aufsichtsbezirk:
+- 15. Aufsichtsbezirk (Vorarlberg):
 das Land Vorarlberg;
-- 16. Aufsichtsbezirk:
+- 16. Aufsichtsbezirk (Burgenland):
 das Land Burgenland;
-- 17. Aufsichtsbezirk:
+- 17. Aufsichtsbezirk (NÖ Waldviertel):
 die Stadt Krems a. d. Donau; die Verwaltungsbezirke Gmünd, Horn, Krems a. d. Donau, Waidhofen a. d. Thaya und Zwettl;
-- 18. Aufsichtsbezirk:
-die politischen Bezirke Braunau am Inn, Gmunden, Ried im Innkreis, Schärding und Vöcklabruck;
-- 19. Aufsichtsbezirk:
-die Stadt Wels; die politischen Bezirke Eferding, Grieskirchen, Kirchdorf a. d. Krems und Wels-Land.
+- 18. Aufsichtsbezirk (Oberösterreich West):
+die politischen Bezirke Braunau am Inn, Gmunden, Ried im Innkreis, Schärding und Vöcklabruck.
+(Anm.: Z 19 aufgehoben durch BGBl. II Nr. 400/2016)
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40188826","since":"2017-05-01","amended_by":"BGBl. II Nr. 400/2016"} -->
@@ -82,8 +79,8 @@ für den 18. Aufsichtsbezirk in Vöcklabruck.
 <!-- {"label":"§ 3","id":"NOR40188834","since":"2017-05-01","amended_by":"BGBl. II Nr. 400/2016"} -->
 
 **Arbeitsinspektorat für Bauarbeiten**
-§ 3. (1) Die Wahrnehmung des Arbeitnehmerschutzes bei Bauarbeiten im Gebiet des 1. bis 6. Aufsichtsbezirkes wird dem Arbeitsinspektorat für Bauarbeiten mit Sitz in Wien übertragen. Dies gilt für Bau-, Erd- und Wasserbauarbeiten einschließlich aller mit diesen Arbeiten verbundenen baugewerblichen Arbeiten, Bauneben- und Bauhilfsarbeiten.
-(2) Soweit im folgenden nicht anderes bestimmt ist, stehen die Befugnisse nach dem Arbeitsinspektionsgesetz 1993 dem Arbeitsinspektorat für Bauarbeiten hinsichtlich aller im örtlichen Wirkungsbereich (1. bis 6. Aufsichtsbezirk) gelegenen Arbeitsstellen zu, an denen Bauarbeiten im Sinne des Abs. 1 ausgeführt werden (Baustellen).
+§ 3. (1) Die Wahrnehmung des Arbeitnehmerschutzes bei Bauarbeiten im Sinn des § 2 Abs. 1 der Bauarbeiterschutzverordnung, BGBl. Nr. 340/1994 in der jeweils geltenden Fassung, im Gebiet des 2., 3., 5. und 6. Aufsichtsbezirkes (örtlicher Wirkungsbereich) wird dem Arbeitsinspektorat für Bauarbeiten mit Sitz in Wien übertragen. Bis zum Ablauf des 31. Oktober 2019 umfasst der örtliche Wirkungsbereich des Arbeitsinspektorates für Bauarbeiten auch das Gebiet des 4. Aufsichtsbezirkes.
+(2) Soweit im folgenden nicht anderes bestimmt ist, stehen die Befugnisse nach dem Arbeitsinspektionsgesetz 1993 dem Arbeitsinspektorat für Bauarbeiten hinsichtlich aller im örtlichen Wirkungsbereich (Abs. 1) gelegenen Arbeitsstellen zu, an denen Bauarbeiten im Sinne des Abs. 1 ausgeführt werden (Baustellen).
 (3) Erstreckt sich eine Baustelle über diesen örtlichen Wirkungsbereich hinaus auch auf andere Aufsichtsbezirke, so ist für die Wahrnehmung des Arbeitnehmerschutzes auf der gesamten Baustelle das Arbeitsinspektorat für Bauarbeiten zuständig, wenn sich die Leitung der Baustelle in seinem örtlichen Wirkungsbereich befindet. Befindet sich die Leitung der Baustelle außerhalb des örtlichen Wirkungsbereiches, so ist für die Wahrnehmung des Arbeitnehmerschutzes auf der gesamten Baustelle jenes allgemeine Arbeitsinspektorat zuständig, in dessen Aufsichtsbezirk sich die Leitung befindet.
 (4) Die Befugnisse nach § 8 Abs. 1 und 2 ArbIG (Einsichtnahme in Unterlagen, Anfertigung von Ablichtungen, Abschriften oder Auszügen) stehen dem Arbeitsinspektorat für Bauarbeiten hinsichtlich aller Unterlagen zu, die sich auf den im örtlichen Wirkungsbereich gelegenen Baustellen befinden. Die Befugnisse nach § 8 Abs. 3 ArbIG (Anforderung von Unterlagen) stehen dem Arbeitsinspektorat für Bauarbeiten hinsichtlich aller Unterlagen zu, die mit dem Schutz der auf den im örtlichen Wirkungsbereich gelegenen Baustellen beschäftigten Arbeitnehmer/innen im Zusammenhang stehen, unabhängig davon, ob sich diese Unterlagen im örtlichen Wirkungsbereich befinden.
 (5) Die Befugnisse nach § 9 ArbIG (Feststellung und Anzeige von Übertretungen) stehen hinsichtlich der im örtlichen Wirkungsbereich gelegenen Baustellen sowohl dem Arbeitsinspektorat für Bauarbeiten als auch jenem allgemeinen Arbeitsinspektorat zu, in dessen Aufsichtsbezirk die Betriebsstätte liegt, der diese Baustelle organisatorisch zuzurechnen ist.
