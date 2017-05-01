@@ -174,7 +174,7 @@ language_status: "official"
 (4) Der gemäß § 4 Abs. 2a MeldeG festzulegende Zeitpunkt, ab dem eine Abmeldung unter Verwendung der Funktion Bürgerkarte nach § 4 Abs. 2a MeldeG vorgenommen werden kann, ist der 1. April 2016.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40180028","since":"2016-04-01","amended_by":"BGBl. II Nr. 50/2016"} -->
+<!-- {"label":"§ 19","id":"NOR40191864","since":"2017-05-01","amended_by":"BGBl. II Nr. 88/2017"} -->
 
 **Führung der Gästeverzeichnisse**
 § 19. (1) Der Beherbergungsbetrieb hat Gästeverzeichnisse gemäß § 10 MeldeG mittels automationsunterstützter Datenverarbeitung (elektronisches Gästeverzeichnis) oder von der Meldebehörde signierter Gästeverzeichnisblattsammlung zu führen.
@@ -183,8 +183,8 @@ language_status: "official"
 - 2. elektronisches Erfassen der Meldedaten und Übernahme der elektronisch erfassten Unterschrift oder
 - 3. elektronische Einbringung mit qualifizierter elektronischer Signatur.
 (3) Eintragungen in elektronische Gästeverzeichnisse haben hinsichtlich des Inhalts dem Muster der Anlage A (Gästeverzeichnisblatt) zu entsprechen. Darüber hinaus haben Gästeverzeichnisblätter sowie Eintragungen in elektronische Gästeverzeichnisse nach Abs. 2 eine laufende, nicht veränderbare Nummerierung aufzuweisen; nach Maßgabe des lokalen Bedarfes kann der Text zusätzlich fremdsprachig abgefasst werden.
-(4) Wird ein Gästeverzeichnis automationsunterstützt geführt, hat der Inhaber des Beherbergungsbetriebes sicherzustellen, dass geeignete, dem jeweiligen Stand der Technik entsprechende Vorkehrungen getroffen werden, um einen Zugriff von unberechtigten Menschen oder Systemen auf die automationsunterstützte Datenverarbeitung und eine Einsicht in diese zu verhindern. Automationsunterstützt verarbeitete Daten sind drei Jahre zu speichern und dürfen darüber hinaus solange aufbewahrt werden, als dies zur Erfüllung gesetzlicher Verpflichtungen notwendig ist. Danach sind sie zu löschen. § 14 DSG 2000 gilt.
-(5) Wird ein Gästeverzeichnis als Gästeverzeichnisblattsammlung geführt, hat der Inhaber des Beherbergungsbetriebes Vorsorge zu treffen, dass den Meldepflichtigen kein anderes, für Dritte ausgefülltes Gästeverzeichnisblatt zugänglich gemacht wird. Gästeverzeichnisblattsammlungen sind drei Jahre ab der letzten Eintragung aufzubewahren und dürfen darüber hinaus solange aufbewahrt werden, als dies zur Erfüllung gesetzlicher Verpflichtungen notwendig ist. Gästeverzeichnisblätter haben dem Muster der Anlage A (Gästeverzeichnisblatt) zu entsprechen, wobei für Mitreisende auch eine dem Inhalt der Anlage A entsprechende Liste beigelegt werden kann.
+(4) Wird ein Gästeverzeichnis automationsunterstützt geführt, hat der Inhaber des Beherbergungsbetriebes sicherzustellen, dass geeignete, dem jeweiligen Stand der Technik entsprechende Vorkehrungen getroffen werden, um einen Zugriff von unberechtigten Menschen oder Systemen auf die automationsunterstützte Datenverarbeitung und eine Einsicht in diese zu verhindern. Automationsunterstützt verarbeitete Daten sind sieben Jahre zu speichern und dürfen darüber hinaus solange aufbewahrt werden, als dies zur Erfüllung gesetzlicher Verpflichtungen notwendig ist. Danach sind sie zu löschen. § 14 DSG 2000 gilt.
+(5) Wird ein Gästeverzeichnis als Gästeverzeichnisblattsammlung geführt, hat der Inhaber des Beherbergungsbetriebes Vorsorge zu treffen, dass den Meldepflichtigen kein anderes, für Dritte ausgefülltes Gästeverzeichnisblatt zugänglich gemacht wird. Gästeverzeichnisblattsammlungen sind sieben Jahre ab der letzten Eintragung aufzubewahren und dürfen darüber hinaus solange aufbewahrt werden, als dies zur Erfüllung gesetzlicher Verpflichtungen notwendig ist. Gästeverzeichnisblätter haben hinsichtlich des Inhalts und des Aufbaus dem Muster der Anlage A (Gästeverzeichnisblatt) zu entsprechen. Abweichungen im Aufbau sind zulässig, wenn Gästedaten in einem betrieblichen elektronischen System erfasst und aus diesem die Gästeverzeichnisblätter zwecks Führung einer Gästeverzeichnisblattsammlung ausgedruckt werden. Für Mitreisende im familiären Verbund kann auch eine dem Inhalt der Anlage A entsprechende Liste beigelegt werden.
 (6) Der gemäß § 23 Abs. 12 MeldeG festzulegende Zeitpunkt, ab dem Gästeverzeichnisse nach § 10 MeldeG zu führen sind, ist der 1. April 2016. Zu diesem Zeitpunkt im Beherbergungsbetrieb vorhandene Gästeblätter und elektronische Gästeblattsammlungen die der Anlage B des MeldeG in der Fassung des Bundesgesetzes BGBl I Nr. 50/2012 entsprechen, dürfen bis zum 31. Juli 2017 weiterverwendet werden.
 
 ## § 20
@@ -199,7 +199,7 @@ language_status: "official"
 (6) § 17 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 88/2017 tritt mit 1. April 2017 in Kraft. § 19 Abs. 4 und 5 in der Fassung der Verordnung BGBl. II Nr. 88/2017 sowie die Anlage A in der Fassung der Verordnung BGBl. II Nr. 88/2017 treten mit 1. Mai 2017 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40180029","since":"2016-04-01","amended_by":"BGBl. II Nr. 50/2016"} -->
+<!-- {"label":"Anl. 1","id":"NOR40191866","since":"2017-05-01","amended_by":"BGBl. II Nr. 88/2017"} -->
 
 **Anlage A**
 **Gästeverzeichnisblatt**
