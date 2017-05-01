@@ -31,7 +31,7 @@ language_status: "official"
 (4) Einem Kartell im Sinn des Abs. 1 stehen Empfehlungen zur Einhaltung bestimmter Preise, Preisgrenzen, Kalkulationsrichtlinien, Handelsspannen oder Rabatte gleich, durch die eine Beschränkung des Wettbewerbs bezweckt oder bewirkt wird (Empfehlungskartelle). Ausgenommen sind Empfehlungen, in denen ausdrücklich auf ihre Unverbindlichkeit hingewiesen wird und zu deren Durchsetzung wirtschaftlicher oder gesellschaftlicher Druck weder ausgeübt werden soll noch ausgeübt wird.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40146399","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40192497","since":"2017-05-01","amended_by":"BGBl. I Nr. 56/2017"} -->
 
 **Ausnahmen**
 § 2. (1) Vom Verbot nach § 1 sind Kartelle ausgenommen, die unter angemessener Beteiligung der Verbraucher an dem entstehenden Gewinn zur Verbesserung der Warenerzeugung oder -verteilung oder zur Förderung des technischen oder wirtschaftlichen Fortschritts beitragen, ohne dass den beteiligten Unternehmern
@@ -39,9 +39,9 @@ language_status: "official"
 - b) Möglichkeiten eröffnet werden, für einen wesentlichen Teil der betreffenden Waren den Wettbewerb auszuschalten.
 (2) Jedenfalls vom Verbot nach § 1 ausgenommen sind die folgenden Kartelle:
 - 1. Kartelle, an denen Unternehmer beteiligt sind, die zueinander im Wettbewerb stehen und gemeinsam am relevanten Markt einen Anteil von nicht mehr als 10 % haben, oder Kartelle, an denen Unternehmer beteiligt sind, die nicht miteinander im Wettbewerb stehen und die jeweils am relevanten Markt einen Anteil von nicht mehr als 15 % haben, sofern sie in beiden Fällen weder die Festsetzung der Verkaufspreise, die Einschränkung der Erzeugung oder des Absatzes noch die Aufteilung der Märkte bezwecken (Bagatellkartelle);
-- 2. Vereinbarungen über die Bindung des Letztverkäufers im Handel mit Büchern, Kunstdrucken, Musikalien, Zeitschriften und Zeitungen an den vom Verleger festgesetzten Verkaufspreis;
+- 2. Vereinbarungen über die Bindung des Letztverkäufers im Handel mit Büchern, Kunstdrucken, Musikalien, Zeitschriften und Zeitungen an den vom Verleger festgesetzten Verkaufspreis, sowie Vereinbarungen zwischen Zeitungs- und Zeitschriftenverlagen einerseits und Unternehmen, die Zeitschriften oder Zeitungen mit Remissionsrecht beziehen und mit einem solchen an Letztverkäufer verkaufen (Pressegrossisten), andererseits, soweit diese Vereinbarungen für den flächendeckenden und diskriminierungsfreien Vertrieb von Zeitungs- und Zeitschriftensortimenten im stationären Einzelhandel erforderlich sind;
 - 3. Wettbewerbsbeschränkungen zwischen Genossenschaftsmitgliedern sowie zwischen diesen und der Genossenschaft, soweit diese Wettbewerbsbeschränkungen durch die Erfüllung des Förderungsauftrags von Genossenschaften (§ 1 des Gesetzes über Erwerbs- und Wirtschaftsgenossenschaften, RGBl. Nr. 70/1873) berechtigt sind;
-- 4. (Anm.: aufgehoben durch BGBl. I Nr. 13/2013)
+(Anm.: Z 4 aufgehoben durch BGBl. I Nr. 13/2013)
 - 5. Vereinbarungen, Beschlüsse und Verhaltensweisen von landwirtschaftlichen Erzeugerbetrieben, Vereinigungen von landwirtschaftlichen Erzeugerbetrieben oder Vereinigungen von solchen Erzeugervereinigungen über
   - a) die Erzeugung oder den Absatz landwirtschaftlicher Erzeugnisse oder
   - b) die Benutzung gemeinschaftlicher Einrichtungen für die Lagerung, Be- oder Verarbeitung landwirtschaftlicher Erzeugnisse,
@@ -364,10 +364,10 @@ dann trifft die beteiligten Unternehmer die Beweislast, dass die Voraussetzungen
 § 32. Die Geldbuße fließt dem Bund zu und ist nach den Bestimmungen über die Eintreibung von gerichtlichen Geldstrafen einzubringen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40065818","since":"2006-01-01"} -->
+<!-- {"label":"§ 33","id":"NOR40192501","since":"2017-05-01","amended_by":"BGBl. I Nr. 56/2017"} -->
 
 **Verjährung**
-§ 33. Eine Geldbuße darf nur verhängt werden, wenn der Antrag binnen fünf Jahren ab Beendigung der Rechtsverletzung gestellt wurde.
+§ 33. Eine Geldbuße darf nur verhängt werden, wenn der Antrag binnen fünf Jahren ab Beendigung der Rechtsverletzung gestellt wurde. Diese Frist wird unterbrochen, sobald mindestens einem an der Rechtsverletzung beteiligten Unternehmer oder einer beteiligten Unternehmervereinigung eine auf Ermittlung oder Verfolgung der Rechtsverletzung gerichtete Handlung der Bundeswettbewerbsbehörde bekannt gegeben wird. Mit jeder Unterbrechung beginnt die Frist neu zu laufen; sie endet jedoch jedenfalls zehn Jahre ab Beendigung der Rechtsverletzung. Die Dauer eines Verfahrens vor einem Gericht wird in die Frist nicht eingerechnet.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40065819","since":"2006-01-01"} -->
@@ -380,13 +380,13 @@ dann trifft die beteiligten Unternehmer die Beweislast, dass die Voraussetzungen
 (3) Die Bewilligung und der Vollzug der Exekution ist auf Grund von kartellgerichtlichen Exekutionstiteln bei dem Bezirksgericht, in dessen Sprengel der Verpflichtete seinen allgemeinen Gerichtsstand in Streitsachen hat (§§ 66, 75 JN), oder bei dem in den §§ 18 und 19 EO bezeichneten Exekutionsgericht zu beantragen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40146410","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
+<!-- {"label":"§ 35","id":"NOR40192502","since":"2017-05-01","amended_by":"BGBl. I Nr. 56/2017"} -->
 
 **Zwangsgelder**
 § 35. (1) Das Kartellgericht hat gegen einen Unternehmer oder eine Unternehmervereinigung Zwangsgelder bis zu einem Höchstbetrag von 5% des im vorausgegangenen Geschäftsjahr erzielten durchschnittlichen Tagesumsatzes für jeden Tag des Verzugs von dem in seiner Entscheidung bestimmten Zeitpunkt an festzusetzen, um ihn beziehungsweise sie zu zwingen,
 - a) eine Abstellungsentscheidung nach § 26, einen Auftrag nach § 16 oder eine einstweilige Verfügung nach § 48 zu befolgen;
-- b) eine durch Entscheidung nach § 27 für bindend erklärte Verpflichtungszusage einzuhalten.
-- c) (Anm.: aufgehoben durch BGBl. I Nr. 13/2013)
+- b) eine durch Entscheidung nach § 27 für bindend erklärte Verpflichtungszusage einzuhalten;
+- c) im Rahmen einer Hausdurchsuchung (§ 12 WettbG) den Zugang zu Beweismitteln, die in elektronischer Form in den zu durchsuchenden Räumlichkeiten abgerufen werden können, zu ermöglichen.
 (2) Ist der Unternehmer oder die Unternehmervereinigung der Verpflichtung nachgekommen, zu deren Durchsetzung das Zwangsgeld festgesetzt worden war, so kann das Kartellgericht die endgültige Höhe des Zwangsgelds auf einen Betrag festsetzen, der unter dem Betrag liegt, der sich aus der ursprünglichen Entscheidung ergeben würde.
 
 ## § 36
@@ -407,10 +407,10 @@ dann trifft die beteiligten Unternehmer die Beweislast, dass die Voraussetzungen
 (5) Der Antrag kann bis zur Entscheidung des Kartellgerichts zurückgenommen werden; das Verfahren ist damit jedoch nur dann beendet, wenn keine der Amtsparteien (§ 40) binnen 14 Tagen nach Zustellung der Zurücknahmeerklärung die Fortsetzung des Verfahrens beantragt. Wurde ein zulässiger Rekurs erhoben, so kann der Antrag, soweit er Gegenstand des Rekursverfahrens ist, noch bis zur Entscheidung des Kartellobergerichts, allerdings nur mit Zustimmung des Antragsgegners und der Amtsparteien zurückgenommen werden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40146412","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
+<!-- {"label":"§ 37","id":"NOR40192503","since":"2017-05-01","amended_by":"BGBl. I Nr. 56/2017"} -->
 
 **Entscheidungsveröffentlichung**
-§ 37. (1) Das Kartellgericht hat rechtskräftige Entscheidungen über die Abstellung einer Zuwiderhandlung, die Feststellung einer Zuwiderhandlung, die Verhängung einer Geldbuße oder über Anträge nach den §§ 11 und 16 durch Aufnahme in die Ediktsdatei (§ 89j GOG) zu veröffentlichen. Die Veröffentlichung erfolgt unter Angabe der Beteiligten und des wesentlichen Inhalts der Entscheidung einschließlich der verhängten Sanktionen. Sie muss einem berechtigten Interesse der Unternehmen an der Wahrung ihrer Geschäftsgeheimnisse Rechnung tragen. Wurde die Entscheidung des Kartellgerichts durch eine Entscheidung des Kartellobergerichts abgeändert, so ist die Entscheidung des Kartellobergerichts zu veröffentlichen.
+§ 37. (1) Das Kartellgericht hat sowohl stattgebende als auch ab- oder zurückweisende rechtskräftige Entscheidungen über die Abstellung einer Zuwiderhandlung, die Feststellung einer Zuwiderhandlung, die Verhängung einer Geldbuße, Anträge auf Erlassung einstweiliger Verfügungen oder über Anträge nach den §§ 11 und 16 durch Aufnahme in die Ediktsdatei (§ 89j GOG) zu veröffentlichen. Die Veröffentlichung erfolgt unter Angabe der Beteiligten und des wesentlichen Inhalts der Entscheidung einschließlich der verhängten Sanktionen. Sie muss einem berechtigten Interesse der Unternehmen an der Wahrung ihrer Geschäftsgeheimnisse Rechnung tragen. Wurde die Entscheidung des Kartellgerichts durch eine Entscheidung des Kartellobergerichts abgeändert, so ist die Entscheidung des Kartellobergerichts zu veröffentlichen.
 (2) Das Kartellgericht hat den Parteien Gelegenheit zu geben, die Teile der Entscheidung zu bezeichnen, die sie von der Veröffentlichung ausnehmen wollen. Es hat über die zur Veröffentlichung bestimmte Fassung der Entscheidung mit Beschluss des Vorsitzenden zu entscheiden.
 
 ## § 37a
@@ -581,10 +581,10 @@ Die Hemmung endet im Fall der Z 1 und 2 ein Jahr nach der rechtskräftigen Entsc
 § 40. Die Bundeswettbewerbsbehörde und der Bundeskartellanwalt haben als Amtspartei Parteistellung auch dann, wenn sie nicht Antragsteller sind.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40065826","since":"2006-01-01"} -->
+<!-- {"label":"§ 41","id":"NOR40192506","since":"2017-05-01","amended_by":"BGBl. I Nr. 56/2017"} -->
 
 **Kostenersatz**
-§ 41. In Verfahren wegen der Abstellung von Zuwiderhandlungen (§§ 26 und 27), wegen Feststellungen (§ 28) und wegen der Verhängung von Geldbußen und Zwangsgeldern sind die Bestimmungen der Zivilprozessordnung über den Kostenersatz sinngemäß mit der Maßgabe anzuwenden, dass die Kostenersatzpflicht der unterliegenden Partei nur soweit eintritt, als die Rechtsverfolgung oder Rechtsverteidigung mutwillig war. Auf die Kostenentscheidung ist § 273 ZPO sinngemäß anzuwenden.
+§ 41. In Verfahren wegen der Abstellung von Zuwiderhandlungen (§§ 26 und 27), wegen Feststellungen (§ 28) und wegen der Verhängung von Geldbußen und Zwangsgeldern sind die Bestimmungen der Zivilprozessordnung über den Kostenersatz sinngemäß mit der Maßgabe anzuwenden, dass die Kostenersatzpflicht der unterliegenden Partei nur soweit eintritt, als die Rechtsverfolgung oder Rechtsverteidigung mutwillig war. Hat eine Partei Gebühren der Zeugen, Sachverständigen, Dolmetscher, Übersetzer oder Vergütungen für die fachkundigen Laienrichter getragen, so hat sie gegen eine Gegenpartei, die Gerichtsgebühren zu entrichten hat, Anspruch auf Ersatz mit jenem Teil, der dem Ausmaß ihres Obsiegens entspricht. Auf die Kostenentscheidung ist § 273 ZPO sinngemäß anzuwenden.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40065827","since":"2006-01-01"} -->
@@ -632,14 +632,15 @@ Die Hemmung endet im Fall der Z 1 und 2 ein Jahr nach der rechtskräftigen Entsc
 (2) Der Antragsgegner ist vor der Erlassung einer einstweiligen Verfügung zu hören. Der Rekurs gegen eine solche Entscheidung hat keine aufschiebende Wirkung. Das Kartellgericht hat auf Antrag des Rekurswerbers dem Rekurs aufschiebende Wirkung zuzuerkennen, wenn dies unter Abwägung aller beteiligten Interessen gerechtfertigt ist.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40146415","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
+<!-- {"label":"§ 49","id":"NOR40192507","since":"2017-05-01","amended_by":"BGBl. I Nr. 56/2017"} -->
 
 **Rechtsmittelverfahren**
 § 49. (1) Die Amtsparteien (§ 40) müssen sich auch im Verfahren vor dem Kartellobergericht nicht durch Rechtsanwälte vertreten lassen.
 (2) Die Rekursfrist gegen Endentscheidungen beträgt vier Wochen, die Rekursfrist gegen einstweilige Verfügungen, Entscheidungen nach § 37 Abs. 2 oder Zwischenerledigungen vierzehn Tage. Die anderen Parteien können binnen der jeweils selben Frist nach der Zustellung des Rekurses eine Rekursbeantwortung einbringen.
+(3) Der Rekurs kann sich auch darauf gründen, dass sich aus den Akten erhebliche Bedenken gegen die Richtigkeit der der Entscheidung des Kartellgerichts zugrunde gelegten entscheidenden Tatsachen ergeben.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40146416","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
+<!-- {"label":"§ 50","id":"NOR40192508","since":"2017-05-01","amended_by":"BGBl. I Nr. 56/2017"} -->
 
 **IV. Hauptstück**
 **Gebühren**
@@ -649,7 +650,7 @@ Die Hemmung endet im Fall der Z 1 und 2 ein Jahr nach der rechtskräftigen Entsc
 - 2. für ein Verfahren über die Abstellung einer Zuwiderhandlung (§§ 26, 27 und 28 Abs. 1) eine Rahmengebühr bis 34.000 Euro;
 - 3. für ein Verfahren über Feststellungen (§ 28 Abs. 2) eine Rahmengebühr bis 17.000 Euro;
 - 4. für ein Verfahren über die Verhängung einer Geldbuße, das nicht mit einem Verfahren nach Z 2 verbunden ist, sowie für das Verfahren zur Abschöpfung (§ 111 TKG 2003, § 56 PMG) eine Rahmengebühr bis 34.000 Euro;
-- 5. für ein Verfahren über die Verhängung von Zwangsgeldern (§ 35) und in Verfahren über Hausdurchsuchungen eine Rahmengebühr bis 8.500 Euro;
+- 5. für ein Verfahren über die Verhängung von Zwangsgeldern (§ 35) und in Verfahren über Hausdurchsuchungen, sofern Widerspruch gegen die Einsichtnahme in oder Beschlagnahme von Urkunden (§ 12 Abs. 5 WettbG) erhoben wird, eine Rahmengebühr bis 8.500 Euro;
 - 6. für sonstige Verfahren eine Rahmengebühr bis 34.000 Euro.
 
 ## § 51
@@ -672,10 +673,10 @@ Die Hemmung endet im Fall der Z 1 und 2 ein Jahr nach der rechtskräftigen Entsc
 § 53. Mehrere Personen, die zur Entrichtung desselben Gebührenbetrags verpflichtet sind, haften zur ungeteilten Hand.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40065839","since":"2006-01-01"} -->
+<!-- {"label":"§ 54","id":"NOR40192509","since":"2017-05-01","amended_by":"BGBl. I Nr. 56/2017"} -->
 
 **Festsetzung der Rahmengebühren**
-§ 54. Die Höhe der Rahmengebühr ist vom Vorsitzenden nach Abschluss des Verfahrens nach freiem Ermessen mit Beschluss festzusetzen; hiebei sind insbesondere die wirtschaftspolitische Bedeutung des Verfahrens, der mit der Amtshandlung verbundene Aufwand, die wirtschaftlichen Verhältnisse des Zahlungspflichtigen und die Tatsache zu berücksichtigen, inwieweit der Zahlungspflichtige Anlass für die Amtshandlung gegeben hat.
+§ 54. Die Höhe der Rahmengebühr ist vom Vorsitzenden nach Abschluss des Verfahrens nach freiem Ermessen mit Beschluss festzusetzen; hiebei sind insbesondere die wirtschaftspolitische Bedeutung des Verfahrens, der mit der Amtshandlung verbundene Aufwand, die wirtschaftlichen Verhältnisse des Zahlungspflichtigen und die Tatsache zu berücksichtigen, inwieweit der Zahlungspflichtige Anlass für die Amtshandlung gegeben hat. Ein Verfahren, das unterbrochen ist oder ruht, gilt als abgeschlossen, wenn innerhalb von zwei Jahren ab Unterbrechung oder Ruhen kein Antrag auf Fortsetzung (§ 26 Abs. 3, § 28 Abs. 4 AußStrG) gestellt wird.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40065840","since":"2006-01-01"} -->
@@ -779,10 +780,10 @@ Die Hemmung endet im Fall der Z 1 und 2 ein Jahr nach der rechtskräftigen Entsc
 - 2. Mitglied der Bundesregierung oder einer Landesregierung, des Nationalrats oder des Bundesrats sein.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40065853","since":"2006-01-01"} -->
+<!-- {"label":"§ 68","id":"NOR40192511","since":"2017-05-01","amended_by":"BGBl. I Nr. 56/2017"} -->
 
 **Nominierung**
-§ 68. (1) Je fünf fachkundige Laienrichter des Kartellgerichts sind vom Bundesminister für Justiz auf Grund von Vorschlägen der Wirtschaftskammer Österreich, der Bundeskammer für Arbeiter und Angestellte und der Präsidentenkonferenz der Landwirtschaftskammern Österreichs vorzuschlagen. Je zehn fachkundige Laienrichter des Kartellobergerichts sind vom Bundesminister für Justiz auf Grund von Vorschlägen der Wirtschaftskammer Österreich und der Bundeskammer für Arbeiter und Angestellte vorzuschlagen.
+§ 68. (1) Je fünf fachkundige Laienrichter des Kartellgerichts sind vom Bundesminister für Justiz auf Grund von Vorschlägen der Wirtschaftskammer Österreich, der Bundeskammer für Arbeiter und Angestellte und der Präsidentenkonferenz der Landwirtschaftskammern Österreichs vorzuschlagen. Je fünf fachkundige Laienrichter des Kartellobergerichts sind vom Bundesminister für Justiz auf Grund von Vorschlägen der Wirtschaftskammer Österreich und der Bundeskammer für Arbeiter und Angestellte vorzuschlagen.
 (2) Die vorschlagsberechtigten Stellen sollen in ihren Vorschlag für jeden fachkundigen Laienrichter wenigstens zwei Personen aufnehmen und diese Personen reihen. Die Voraussetzungen für die Ernennung und die Zustimmung der vorgeschlagenen Personen sind nachzuweisen.
 (3) Der Bundesminister für Justiz darf jeweils nur eine der ihm vorgeschlagenen Personen vorschlagen; wird jedoch das Vorschlagsrecht nicht binnen einer angemessenen, vom Bundesminister für Justiz zu bestimmenden Frist ausgeübt, so ist er bei Erstattung seines Vorschlags an Vorschläge der genannten Stellen nicht gebunden.
 
@@ -822,13 +823,10 @@ Die Hemmung endet im Fall der Z 1 und 2 ein Jahr nach der rechtskräftigen Entsc
 § 72. Fachkundige Laienrichter können auch deshalb abgelehnt werden, weil ihnen die Voraussetzungen für die Ernennung fehlen oder Umstände vorliegen, mit denen das Amt eines fachkundigen Laienrichters unvereinbar ist.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40146419","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
+<!-- {"label":"§ 73","id":"NOR40192512","since":"2017-05-01","amended_by":"BGBl. I Nr. 56/2017"} -->
 
 **Sachverständige in Kartellangelegenheiten**
-§ 73. (1) Der Präsident des Oberlandesgerichtes Wien hat zwölf allgemein beeidete gerichtliche Sachverständige in Kartellangelegenheiten in eine besondere Sachverständigenliste einzutragen. § 5 des Sachverständigen- und Dolmetschergesetzes ist anzuwenden.
-(2) Die Sachverständigen sind nach jeweils fünf Jahren neu einzutragen. Scheidet ein Sachverständiger vor Ablauf dieses Zeitraums aus, so ist für die verbleibende Zeit ein Ersatzmann einzutragen.
-(3) Richter des Dienststandes und fachkundige Laienrichter nach diesem Bundesgesetz dürfen nicht als Sachverständige eingetragen werden.
-(4) Das Kartellgericht ist bei der Bestellung von Sachverständigen nicht auf die in der besonderen Sachverständigenliste nach Abs. 1 eingetragenen Sachverständigen beschränkt.
+§ 73. Abweichend von § 3 Sachverständigen- und Dolmetschergesetz, BGBl. Nr. 137/1975, ist die Liste für das Fachgebiet oder die Fachgruppe „Wettbewerbsökonomie“ bundesweit durch den Präsidenten oder die Präsidentin des Handelsgerichts Wien zu führen.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40146420","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
@@ -837,14 +835,14 @@ Die Hemmung endet im Fall der Z 1 und 2 ein Jahr nach der rechtskräftigen Entsc
 § 74. Das Kartellobergericht hat nach Schluss jedes Jahres nach Anhörung des Kartellgerichts einen Bericht über die Tätigkeit des Kartellgerichts und des Kartellobergerichts und die hierbei gesammelten Erfahrungen unter Bedachtnahme auf die Wahrung der Geschäfts- und Betriebsgeheimnisse der betroffenen Unternehmer zu verfassen und dem Bundesminister für Justiz zu übermitteln. In den Bericht können auch Anregungen für die Vorbereitung von Maßnahmen der Gesetzgebung oder die Erlassung von Verordnungen aufgenommen werden.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40065860","since":"2006-01-01"} -->
+<!-- {"label":"§ 75","id":"NOR40192513","since":"2017-05-01","amended_by":"BGBl. I Nr. 56/2017"} -->
 
 **2. Abschnitt**
 **Bundeskartellanwalt**
 **Aufgaben**
 § 75. (1) Der Bundeskartellanwalt ist zur Vertretung der öffentlichen Interessen in Angelegenheiten des Wettbewerbsrechts beim Oberlandesgericht Wien als Kartellgericht berufen. Er ist bei der Erfüllung seiner Aufgaben vom Kartellgericht unabhängig.
 (2) Der Bundeskartellanwalt ist dem Bundesminister für Justiz unmittelbar unterstellt.
-(3) Für den Bundeskartellanwalt ist ein Stellvertreter zu bestellen (Bundeskartellanwalt-Stellvertreter).
+(3) Für den Bundeskartellanwalt sind ein oder mehrere Stellvertreter zu bestellen (Bundeskartellanwalt-Stellvertreter).
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40065861","since":"2006-01-01"} -->
@@ -1008,11 +1006,11 @@ Die Hemmung endet im Fall der Z 1 und 2 ein Jahr nach der rechtskräftigen Entsc
 (2) Die Zahlungspflicht für die Gebühr nach § 80 Z 8 KartG 1988 entfällt, wenn das Verfahren auf Antrag einer Amtspartei eingeleitet wurde; anderenfalls trifft die Zahlungspflicht den Antragsteller.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40065877","since":"2006-01-01"} -->
+<!-- {"label":"§ 92","id":"NOR40192516","since":"2017-05-01","amended_by":"BGBl. I Nr. 56/2017"} -->
 
 **Weitergeltung von Ernennungen und Eintragungen**
 § 92. (1) Die Ernennung der fachkundigen Laienrichter des Kartellgerichts und des Kartellobergerichts nach § 95 KartG 1988 gilt als Ernennung nach § 65 dieses Bundesgesetzes weiter.
-(2) Die Eintragung der Sachverständigen in Kartellangelegenheiten nach § 103 KartG 1988 gilt als Eintragung nach § 73 dieses Bundesgesetzes weiter.
+(Anm.: Abs. 2 aufgehoben durch Artikel 1 Z 22, BGBl. I Nr. 56/2017)
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR40065878","since":"2006-01-01"} -->
