@@ -150,15 +150,16 @@ language_status: "official"
 (2) Das Bundesministerium für Justiz führt darüber hinaus eine Evidenz derartiger Vorfälle für den Bereich aller Gerichte und Staatsanwaltschaften.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40137590","since":"2012-06-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 16","id":"NOR40192184","since":"2017-05-01","amended_by":"BGBl. I Nr. 52/2017"} -->
 
 **Hausordnung**
-§ 16. (1) Die jeweilige Dienststellenleitung hat in Ausübung ihres Hausrechts für die dem Betrieb des Gerichts bzw. der Staatsanwaltschaft gewidmeten Teile des Gebäudes eine Hausordnung zu erlassen.
+§ 16. (1) Die jeweilige Dienststellenleitung hat in Ausübung ihres Hausrechts für die dem Betrieb des Gerichts bzw. der Staatsanwaltschaft gewidmeten Teile des Gebäudes eine Hausordnung zu erlassen. Diese ist durch Auflage zur öffentlichen Einsicht im Amtsgebäude und Bereitstellung im Internet kundzumachen.
 (2) Die Hausordnung hat jedenfalls einen Hinweis auf das Waffenverbot gemäß § 1 und auf die Zulässigkeit von Sicherheitskontrollen nach den Bestimmungen der §§ 3 ff zu enthalten.
-(3) Weiters ist in die Hausordnung aufzunehmen, dass aus besonderem Anlass weitergehende Sicherheitsmaßnahmen angeordnet werden können, wie insbesondere
+(3) Aus besonderem Anlass kann die Dienststellenleitung weitergehende Sicherheitsmaßnahmen anordnen, wie insbesondere
 - 1. Personen- und Sachenkontrollen durch Organe der Sicherheitsbehörden oder durch andere Kontrollorgane (§ 3 Abs. 1) im gesamten Gebäude des Gerichts bzw. der Staatsanwaltschaft, soweit dadurch nicht die der bzw. dem Vorsitzenden einer Verhandlung während und am Ort der Verhandlung zukommende Sitzungspolizei beschränkt wird,
 - 2. Verbote des Zugangs bestimmter Personen in das Gebäude des Gerichts bzw. der Staatsanwaltschaft oder Verfügungen, dass bestimmte Personen dieses zu verlassen haben (Hausverbote), und
 - 3. das Gestatten des Zugangs nur unter der Bedingung der Hinterlegung eines Ausweises oder eines sonstigen Nachweises der Identität oder der Ausstellung eines Besucherausweises.
+Ein entsprechender Hinweis auf die weitergehenden Sicherheitsmaßnahmen ist in die Hausordnung aufzunehmen.
 (4) Ist der Zugang einer Person zum Gebäude des Gerichts bzw. der Staatsanwaltschaft zur Rechtsverfolgung oder Rechtsverteidigung unbedingt erforderlich und besteht ein Hausverbot (Abs. 3 Z 2) gegen diese Person, so ist diese Person während ihres Aufenthalts im Gebäude des Gerichts bzw. der Staatsanwaltschaft von einem oder mehreren Kontrollorganen (§ 3 Abs. 1) oder einem oder mehreren Organen der Sicherheitsbehörden zu begleiten.
 (5) Wer sich weigert, sich den in der Hausordnung vorgesehenen Sicherheitsmaßnahmen zu unterziehen, und deshalb eine zur Rechtsverfolgung oder Rechtsverteidigung erforderliche Verfahrenshandlung nicht vorgenommen hat oder einer Verpflichtung im Gericht nicht nachgekommen ist, ist als unentschuldigt säumig anzusehen.
 
@@ -212,21 +213,22 @@ Die Bestimmungen über die Ernennung der richterlichen und staatsanwaltschaftlic
 (2) Inwieweit die Gerichtsbarkeit bei den Bezirksgerichten auch durch Richter für den Sprengel des Oberlandesgerichtes (Sprengelrichter) und Richter des Gerichtshofes erster Instanz ausgeübt werden kann, bestimmt sich nach § 65 Abs. 2 und § 77 Abs. 3 bis 6 des Richterdienstgesetzes, BGBl. Nr. 305/1961.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12014772","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 25","id":"NOR40192185","since":"2017-05-01","amended_by":"BGBl. I Nr. 52/2017"} -->
 
-§ 25. (1) Der Vorsteher des Bezirksgerichtes leitet das Gericht, übt die Dienstaufsicht über das gesamte Personal aus und führt die anderen Justizverwaltungsgeschäfte für das Gericht.
-(2) Die Vertretung des Vorstehers des Bezirksgerichtes in Justizverwaltungsangelegenheiten obliegt den bei diesem Gericht ernannten Richtern in der Reihenfolge ihres Ernennungszeitpunktes; ist dieser gleich, ist die frühere Ernennung zum Richter maßgebend.
-(3) Der Präsident des Gerichtshofes erster Instanz kann aus dienstlichen Interessen vom Abs. 2 abweichende Vertretungsregelungen treffen. Erforderlichenfalls kann er auch Richter anderer Gerichte desselben Gerichtshofsprengels mit der Vertretung in Justizverwaltungsangelegenheiten betrauen.
+§ 25. (1) Die Vorsteherin oder der Vorsteher des Bezirksgerichts leitet das Gericht, übt die Dienstaufsicht über das gesamte Personal aus und führt die anderen Justizverwaltungsgeschäfte für das Gericht.
+(1a) Die Vorsteherin oder der Vorsteher des Bezirksgerichts wird bei ihren oder seinen Aufgaben nach Maßgabe der von ihr oder ihm zu erlassenden Geschäftseinteilung für Justizverwaltungssachen durch andere Richterinnen und Richter unterstützt und vertreten. Für diese Justizverwaltungsaufgaben sind Planstellen des Bezirksgerichts im Ausmaß von jeweils 5 vH der ersten drei Richterinnen- und Richterplanstellen, zumindest aber 5 vH einer Vollzeitkraft, jeweils 4 vH der weiteren sieben Richterinnen- und Richterplanstellen, jeweils 3 vH der weiteren zehn Richterinnen- und Richterplanstellen sowie jeweils 2 vH aller über 20 hinausgehenden Richterinnen- und Richterplanstellen (ohne Planstellen mit besonderer gesetzlicher Zweckwidmung) gebunden. Sowohl die Vorsteherin oder der Vorsteher des Bezirksgerichts als auch die sonstigen mit Justizverwaltungssachen betrauten Richterinnen und Richter sollen neben ihren Justizverwaltungsaufgaben auch in der Rechtsprechung tätig sein.
+(2) Falls die Vorsteherin oder der Vorsteher des Bezirksgerichts verhindert ist, ihren oder seinen Aufgaben nach Abs. 1 nachzukommen, oder falls die Planstelle der Vorsteherin oder des Vorstehers nicht besetzt ist, obliegen die Aufgaben nach Abs. 1 der oder dem nach der Geschäftseinteilung für Justizverwaltungssachen hierzu berufenen Richterin oder Richter, sofern nicht die Präsidentin oder der Präsident des übergeordneten Gerichtshofs erster Instanz aus dienstlichen Interessen eine andere Anordnung trifft.
+(Anm.: Abs. 3 aufgehoben durch Z 6, BGBl. I Nr. 52/2017)
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40152357","since":"2013-09-01","amended_by":"BGBl. I Nr. 119/2013"} -->
+<!-- {"label":"§ 26","id":"NOR40192186","since":"2017-05-01","amended_by":"BGBl. I Nr. 52/2017"} -->
 
 § 26. (1) Die nach den gesetzlich festgelegten Zuständigkeiten dem Bezirksgericht zufallenden gerichtlichen Geschäfte sind jeweils im vorhinein für die Zeit vom 1. Jänner bis 31. Dezember (Geschäftsverteilungsjahr) so unter die Richter zu verteilen, daß insgesamt eine möglichst gleichmäßige Auslastung der Leiter der einzelnen Gerichtsabteilungen erreicht wird, wobei die Wahrnehmung von Vertretungsaufgaben oder von Aufgaben der Justizverwaltung entsprechend zu berücksichtigen ist, und daß eine die Rechtsschutzinteressen der Bevölkerung wahrende Rechtspflege sichergestellt wird. Rechtssachen, in denen bereits eine Beweisaufnahme stattgefunden hat, sind tunlichst in denjenigen Gerichtsabteilungen zu belassen, in denen sie bisher geführt worden sind.
-(2) Für die systemisierten Richterplanstellen abzüglich der Planstellen mit besonderer gesetzlicher Zweckwidmung sind Gerichtsabteilungen zu eröffnen. Weder für die Sprengelrichter (§ 65a RDG) noch für die Vertretungsrichter (§ 77 Abs. 3 bis 6 und 8 RDG) dürfen eigene Gerichtsabteilungen eröffnet werden.
+(2) Für die aufgrund ihrer Ernennung oder gemäß § 77 Abs. 3 bis 6 und 8 RStDG oder als Sprengelrichterin oder Sprengelrichter tätigen Richterinnen und Richter kann jeweils eine eigene Gerichtsabteilung eröffnet werden.
 (3) Die Rechtssachen nach § 49 Abs. 2 Z 1 bis 2b und Abs. 3 JN sowie die Außerstreitangelegenheiten nach §§ 109 bis 114a JN sind derselben Gerichtsabteilung zuzuweisen. Wenn diese Rechtssachen wegen des Geschäftsumfanges mehreren Gerichtsabteilungen zuzuweisen sind, sind sie so zu verteilen, daß alle dieselbe Personengruppe (Eltern und Kinder, Ehegatten und geschiedene Ehegatten) betreffenden familienrechtlichen Angelegenheiten zu derselben Gerichtsabteilung gehören.
 (3a) Der Gerichtsabteilung nach Abs. 3 sind auch die Angelegenheiten zum Schutz vor Gewalt in der Familie nach § 382b EO zuzuweisen.
-(4) Die Geschäftsverteilung hat auch Regelungen für die Vertretung der einzelnen Gerichtsabteilungen zu enthalten, wobei für jeden Leiter einer Gerichtsabteilung eine ausreichende Zahl von Vertretern und die Reihenfolge, in der die Vertreter einzutreten haben, zu bestimmen sind. Sind bei einem Bezirksgericht nicht so viele Richter ernannt, als Vertreter erforderlich sind, sind vorbehaltlich des § 77 Abs. 2 des Richterdienstgesetzes aus dem Kreise der nach § 77 Abs. 3 des Richterdienstgesetzes heranzuziehenden Richter Vertreter zu bestimmen.
-(5) Bei Bezirksgerichten, bei denen nur eine Richterplanstelle systemisiert ist, sind für kürzere Vertretungen abweichend vom Abs. 4 Richter benachbarter Bezirksgerichte gemäß § 77 Abs. 2 des Richterdienstgesetzes als Vertreter zu bestimmen. Für Bezirksgerichte, bei denen nicht mehr als zwei volle Richterplanstellen systemisiert sind, gilt dies mit der Maßgabe, daß in der Reihenfolge der Vertretung zunächst die Richter desselben Bezirksgerichtes zu bestimmen sind.
+(4) Die Geschäftsverteilung hat auch Regelungen für die Vertretung der einzelnen Gerichtsabteilungen zu enthalten, wobei für jeden Leiter einer Gerichtsabteilung eine ausreichende Zahl von Vertretern und die Reihenfolge, in der die Vertreter einzutreten haben, zu bestimmen sind. Sind bei einem Bezirksgericht nicht so viele Richter ernannt, als Vertreter erforderlich sind, sind – vorbehaltlich des § 77 Abs. 2 des Richterdienstgesetzes – aus dem Kreise der nach § 77 Abs. 3 des Richterdienstgesetzes heranzuziehenden Richter Vertreter zu bestimmen.
+(5) Bei Bezirksgerichten, bei denen nur eine Richterplanstelle systemisiert ist, sind für kürzere Vertretungen – abweichend vom Abs. 4 – Richter benachbarter Bezirksgerichte gemäß § 77 Abs. 2 des Richterdienstgesetzes als Vertreter zu bestimmen. Für Bezirksgerichte, bei denen nicht mehr als zwei volle Richterplanstellen systemisiert sind, gilt dies mit der Maßgabe, daß in der Reihenfolge der Vertretung zunächst die Richter desselben Bezirksgerichtes zu bestimmen sind.
 (6) In Strafsachen sind die Verfahren wegen strafbarer Handlungen gegen die sexuelle Integrität und Selbstbestimmung (§§ 201 ff StGB) derselben Gerichtsabteilung zuzuweisen.
 (7) Die Jugendstrafsachen und die Strafsachen junger Erwachsener (§ 46a Abs. 1 JGG) sind denselben Gerichtsabteilungen zuzuweisen. Eine weitere derartige Gerichtsabteilung darf nur dann eröffnet werden, wenn in den schon bestehenden Gerichtsabteilungen eine Auslastung von zumindest 50 vH in diesen Geschäftssparten verbleibt.
 
@@ -261,10 +263,10 @@ Die Bestimmungen über die Ernennung der richterlichen und staatsanwaltschaftlic
 (5) Gegen Beschlüsse nach Abs. 1 und 4 ist kein Rechtsmittel zulässig.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12014777","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 28","id":"NOR40192187","since":"2017-05-01","amended_by":"BGBl. I Nr. 52/2017"} -->
 
 § 28. (1) Der Leitende Visitator des Oberlandesgerichtes kann beim Personalsenat des Gerichtshofes erster Instanz die Änderung der Geschäftsverteilung beantragen, wenn die Vermutung besteht, daß zwingende Vorschriften über die Geschäftsverteilung verletzt sind, daß keine gleichmäßige Auslastung gegeben ist oder daß für einen Vertretungsfall keine zweckentsprechende Vertretungsregelung vorgesehen ist oder getroffen wird. Kommt der Personalsenat des Gerichtshofes erster Instanz diesem Antrag nicht binnen Monatsfrist nach, so hat der Außensenat des Oberlandesgerichtes auf Antrag des Leitenden Visitators eine Überprüfung der Geschäftsverteilung vorzunehmen. Ergibt sein Ermittlungsverfahren die Notwendigkeit einer Änderung der Geschäftsverteilung, ist diese vom Außensenat des Oberlandesgerichtes für das restliche Geschäftsverteilungsjahr zu beschließen.
-(2) In welcher (welchen) Gerichtsabteilung(en), in welchem Umfang und in welchem Zeitraum ein Sprengelrichter oder ein Vertretungsrichter nach § 77 Abs. 3 bis 6 des Richterdienstgesetzes tätig zu werden hat, ist ausschließlich durch den Außensenat des Oberlandesgerichtes zu bestimmen; mit einem derartigen Beschluß notwendigerweise verbundene Änderungen der Geschäftsverteilung des Bezirksgerichtes sind unter einem zu beschließen.
+(2) Die Entsendung einer Sprengelrichterin oder eines Sprengelrichters oder einer Vertretungsrichterin oder eines Vertretungsrichters nach § 77 Abs. 3 bis 6 und 8 RStDG obliegt ausschließlich dem Außensenat des Oberlandesgerichts, der dabei auszusprechen hat, in welcher (welchen) Gerichtsabteilung(en), in welchem Umfang und in welchem Zeitraum sie oder er tätig zu werden hat; mit einem derartigen Entsendungsbeschluss notwendigerweise verbundene Änderungen der Geschäftsverteilung des Bezirksgerichts sind unter einem zu beschließen. Jede nachfolgende Änderung der Geschäftsverteilung obliegt grundsätzlich dem Personalsenat des Gerichtshofs erster Instanz, wobei der Außensenat dieses Änderungsrecht in einem entsprechend begründeten Beschluss an sich ziehen kann. Der Personalsenat hat den Außensenat von allen Geschäftsverteilungsänderungen zu informieren.
 
 ## § 28a
 <!-- {"label":"§ 28a","id":"NOR12014778","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
@@ -287,10 +289,10 @@ Die Bestimmungen über die Ernennung der richterlichen und staatsanwaltschaftlic
 (3) Falls der Präsident verhindert ist, seinen Aufgaben nach Abs. 1 nachzukommen, oder falls die Planstelle des Präsidenten nicht besetzt ist, obliegen die Aufgaben nach Abs. 1 dem Vizepräsidenten (bei mehreren Vizepräsidenten bestimmt sich die Reihenfolge nach § 36 Abs. 3 des Richterdienstgesetzes), in Ermangelung eines Vizepräsidenten dem nach der Geschäftseinteilung für Justizverwaltungssachen hiezu berufenen Richter, sofern nicht der Präsident des Oberlandesgerichtes aus dienstlichen Interessen eine andere Anordnung trifft.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40152360","since":"2013-09-01","amended_by":"BGBl. I Nr. 119/2013"} -->
+<!-- {"label":"§ 32","id":"NOR40192188","since":"2017-05-01","amended_by":"BGBl. I Nr. 52/2017"} -->
 
 § 32. (1) Die nach den gesetzlich festgelegten Zuständigkeiten dem Gerichtshof zufallenden gerichtlichen Geschäfte sind jeweils für die Zeit vom 1. Jänner bis 31. Dezember (Geschäftsverteilungsjahr) so unter die Richter zu verteilen, daß insgesamt eine möglichst gleichmäßige Auslastung aller Richter des Gerichtshofes erreicht wird, wobei die Wahrnehmung von Vertretungsaufgaben oder von Aufgaben der Justizverwaltung entsprechend (§ 31 Abs. 2) zu berücksichtigen ist, und daß eine die Rechtsschutzinteressen der Bevölkerung wahrende Rechtspflege sichergestellt wird. Rechtssachen, in denen bereits eine Beweisaufnahme stattgefunden hat, sind tunlichst in denjenigen Gerichtsabteilungen zu belassen, in denen sie bisher geführt worden sind. Rechtssachen, in denen bereits eine Rechtsmittelentscheidung ergangen ist, sind im Falle eines neuerlichen Rechtsmittels tunlichst derselben Senatsabteilung zuzuteilen.
-(2) Gerichtsabteilungen dürfen nur nach Maßgabe der systemisierten Richterplanstellen abzüglich der Planstellen mit besonderer gesetzlicher Zweckwidmung eröffnet werden. Weder für die Sprengelrichter noch für die auf Ersatzplanstellen nach dem Allgemeinen Teil des jährlichen Stellenplans ernannten Richter dürfen eigene Gerichtsabteilungen eröffnet werden. Die Leitung einer Gerichtsabteilung schließt nicht aus, daß der Richter in (anderen) Senatsabteilungen als Senatsmitglied eingesetzt wird.
+(2) Für die aufgrund ihrer Ernennung oder gemäß § 77 Abs. 6 und 8 RStDG oder als Sprengelrichterin oder Sprengelrichter tätigen Richterinnen und Richter kann jeweils eine eigene Gerichtsabteilung eröffnet werden. Die Leitung einer Gerichtsabteilung schließt nicht aus, dass die Richterin oder der Richter in (anderen) Senatsabteilungen als Senatsmitglied eingesetzt wird.
 (3) Bei Senatsabteilungen, in denen neben dem Vorsitzenden mehr als zwei weitere Richter tätig sind, hat die Geschäftsverteilung festzulegen, nach welchen generellen Grundsätzen der jeweils zur Entscheidung der Sache im Einzelfall zuständige Senat zu bilden ist. Innerhalb dieses Senats verteilt der Senatsvorsitzende die Geschäfte und bestimmt für die einzelnen Rechtssachen die Berichterstatter. Er hat unter Bedachtnahme auf seine Aufgaben als Vorsitzender zum Auslastungsausgleich innerhalb des Senates auch selbst Urschriften von Urteilen und Beschlüssen abzufassen.
 (4) Bei den Landesgerichten sind die im § 26 Abs. 3 und 3a genannten familienrechtlichen Angelegenheiten demselben Rechtsmittelsenat zuzuweisen; § 26 Abs. 3 (Anm. 1) zweiter Satz ist sinngemäß anzuwenden.
 (5) In Strafsachen sind die Verfahren wegen strafbarer Handlungen gegen die sexuelle Integrität und Selbstbestimmung (§§ 201 ff StGB) derselben Gerichtsabteilung zuzuweisen. Nach Maßgabe des Geschäftsumfanges dieser Strafsachen können sie auch zwei oder mehreren Gerichtsabteilungen zugewiesen werden
@@ -318,9 +320,9 @@ _____________________________
 (2) § 26a, § 27 Abs. 2 bis 6, § 27a, § 28 Abs. 1 und § 28a sind anzuwenden, § 27 Abs. 3 jedoch mit der Maßgabe, daß die Begründung beim Gerichtshof zur Einsicht aufzulegen ist, und § 27a Abs. 3 mit der Maßgabe, daß der Antrag vom Präsidenten des Gerichtshofes zuzustellen ist.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12014785","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 35","id":"NOR40192189","since":"2017-05-01","amended_by":"BGBl. I Nr. 52/2017"} -->
 
-§ 35. In welcher (welchen) Gerichtsabteilung(en), in welchem Umfang und in welchem Zeitraum ein Sprengelrichter tätig zu werden hat, ist ausschließlich durch den Außensenat des Oberlandesgerichtes zu bestimmen; mit einem derartigen Beschluß notwendigerweise verbundene Änderungen der Geschäftsverteilung sind unter einem zu beschließen.
+§ 35. Die Entsendung einer Sprengelrichterin oder eines Sprengelrichters oder einer Vertretungsrichterin oder eines Vertretungsrichters nach § 77 Abs. 6 und 8 RStDG obliegt ausschließlich dem Außensenat des Oberlandesgerichts, der dabei auszusprechen hat, in welcher (welchen) Gerichtsabteilung(en), in welchem Umfang und in welchem Zeitraum sie oder er tätig zu werden hat; mit einem derartigen Entsendungsbeschluss notwendigerweise verbundene Änderungen der Geschäftsverteilung sind unter einem zu beschließen. Jede nachfolgende Änderung der Geschäftsverteilung obliegt grundsätzlich dem Personalsenat des Gerichtshofs erster Instanz, wobei der Außensenat dieses Änderungsrecht in einem entsprechend begründeten Beschluss an sich ziehen kann. Der Personalsenat hat den Außensenat von allen Geschäftsverteilungsänderungen zu informieren.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12014786","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
@@ -407,6 +409,11 @@ Die gerichtliche Beglaubigung ämtlicher Unterschriften zum Zwecke der Legalisir
 
 § 46. (1) Senatsabteilungen dürfen nur nach Maßgabe der systemisierten Senatspräsidentenplanstellen abzüglich der für den Leitenden Visitator gebundenen Senatspräsidentenplanstelle eröffnet werden. Der Präsident, der Vizepräsident und die anderen nach § 43 für Justizverwaltungssachen herangezogenen Senatspräsidenten und Richter des Oberlandesgerichtes dürfen in die Geschäftsverteilung jedoch nur in einem solchen Ausmaß einbezogen werden, das die für die Justizverwaltung gemäß § 43 gebundenen Arbeitskapazitäten nicht schmälert. Für den Präsidenten und den Vizepräsidenten sind mit deren Zustimmung zusätzliche Senatsabteilungen zu eröffnen.
 (2) Bei Senatsabteilungen, in denen neben dem Vorsitzenden mehr als zwei weitere Richter tätig sind, hat die Geschäftsverteilung festzulegen, nach welchen generellen Grundsätzen der jeweils zur Entscheidung der Sache im Einzelfall zuständige Senat zu bilden ist. Innerhalb dieses Senats verteilt der Senatsvorsitzende die Geschäfte und bestimmt für die einzelnen Rechtssachen die Berichterstatter. Er hat unter Bedachtnahme auf seine Aufgaben als Vorsitzender zum Auslastungsausgleich innerhalb des Senates auch selbst Urschriften von Urteilen und Beschlüssen abzufassen. Die Leitung einer Senatsabteilung schließt nicht aus, daß der Senatsvorsitzende in (anderen) Senatsabteilungen als Senatsmitglied eingesetzt wird.
+
+## § 46a
+<!-- {"label":"§ 46a","id":"NOR40192194","since":"2017-05-01","amended_by":"BGBl. I Nr. 52/2017"} -->
+
+§ 46a. Die Entsendung einer Sprengelrichterin oder eines Sprengelrichters obliegt ausschließlich dem Außensenat des Oberlandesgerichts, der dabei auszusprechen hat, in welcher (welchen) Gerichtsabteilung(en), in welchem Umfang und in welchem Zeitraum sie oder er tätig zu werden hat; mit einem derartigen Entsendungsbeschluss notwendigerweise verbundene Änderungen der Geschäftsverteilung sind unter einem zu beschließen. Jede nachfolgende Änderung der Geschäftsverteilung obliegt grundsätzlich dem Personalsenat des Oberlandesgerichts, wobei der Außensenat dieses Änderungsrecht in einem entsprechend begründeten Beschluss an sich ziehen kann. Der Personalsenat hat den Außensenat von allen Geschäftsverteilungsänderungen zu informieren.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40134433","since":"2012-01-01","amended_by":"BGBl. I Nr. 136/2011"} -->
@@ -587,10 +594,10 @@ Die einzelnen Abtheilungen der Gerichtskanzlei haben die dienstlichen Aufträge 
 (3) Die Gerichte und Staatsanwaltschaften sind hinsichtlich der Geschäfte der monokratischen Justizverwaltung dem Bundesminister für Justiz untergeordnet. Diese Geschäfte werden von Richtern und Staatsanwälten geführt und mit der erforderlichen Unterstützung durch die jeweils zugeordneten Beamten und Vertragsbediensteten besorgt. Im Rahmen der Geschäftseinteilung für die Justizverwaltungssachen können bestimmte Aufgaben der Justizverwaltung hiefür besonders ausgebildeten Beamten des gehobenen Dienstes zur eigenverantwortlichen Ausführung übertragen werden.
 
 ## § 73a
-<!-- {"label":"§ 73a","id":"NOR40134437","since":"2012-01-01","amended_by":"BGBl. I Nr. 136/2011"} -->
+<!-- {"label":"§ 73a","id":"NOR40192190","since":"2017-05-01","amended_by":"BGBl. I Nr. 52/2017"} -->
 
 **Vereinigung der österreichischen Richterinnen und Richter**
-§ 73a. (1) Der Bundesminister bzw. die Bundesministerin für Justiz informiert die Vereinigung der österreichischen Richterinnen und Richter zur Wahrung der Interessen der Richterinnen und Richter über wichtige Änderungen des Dienstbetriebs und gibt ihr Gelegenheit, vor grundlegenden Umgestaltungen des richterlichen Arbeitsumfelds angehört zu werden und Beratungen darüber zu verlangen. Darüber hinaus kann die Vereinigung der österreichischen Richterinnen und Richter zum Zwecke der Förderung des Dienstbetriebs in der Justiz Vorschläge an den Bundesminister bzw. die Bundesministerin für Justiz erstatten und Stellungnahmen abgeben.
+§ 73a. (1) Die Bundesministerin oder der Bundesminister für Justiz informiert die Vereinigung der österreichischen Richterinnen und Richter zur Wahrung der Interessen der Richterinnen und Richter über wichtige Änderungen des Dienstbetriebs und gibt ihr Gelegenheit, vor grundlegenden Umgestaltungen des richterlichen Arbeitsumfelds angehört zu werden und Beratungen darüber zu verlangen. Darüber hinaus kann die Vereinigung der österreichischen Richterinnen und Richter zum Zweck der Förderung des Dienstbetriebs in der Justiz Vorschläge an die Bundesministerin oder den Bundesminister für Justiz erstatten und Stellungnahmen abgeben. Überdies beteiligt sich die Vereinigung der österreichischen Richterinnen und Richter am richterlichen Fortbildungsprogramm durch eigene Fortbildungsveranstaltungen und erhält dafür von der Bundesministerin oder dem Bundesminister für Justiz Unterstützung.
 (2) Jedenfalls anzuhören ist die Vereinigung der österreichischen Richterinnen und Richter vor Erlassung der näheren Vorschriften zu den §§ 78a und 78b und bei der inhaltlichen Gestaltung des Auswahlverfahrens sowie des richterlichen Vorbereitungsdienstes. Weiters ist sie in den einzelnen Verfahren zur Aufnahme in den richterlichen Vorbereitungsdienst über deren Ergebnisse zu informieren und ihr Gelegenheit zur Stellungnahme zu geben.
 
 ## § 74
@@ -659,15 +666,14 @@ nach überblicksartiger Durchsicht und unter Verzicht auf eine ins Einzelne gehe
 (5) Die innere Revision bei einem Oberlandesgericht ist durch einen oder mehrere vom Bundesminister für Justiz beauftragte Leitende Visitatoren anderer Oberlandesgerichte durchzuführen.
 
 ## § 78c
-<!-- {"label":"§ 78c","id":"NOR40124621","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 78c","id":"NOR40192191","since":"2017-05-01","amended_by":"BGBl. I Nr. 52/2017"} -->
 
 **Dienstweg in Angelegenheiten der Justizverwaltung**
 § 78c. (1) Hinsichtlich der Justizverwaltungsangelegenheiten des Obersten Gerichtshofes und der Oberlandesgerichte führt der Dienstweg jeweils unmittelbar an das Bundesministerium für Justiz.
 (2) Hinsichtlich der Justizverwaltungsangelegenheiten der Gerichtshöfe erster Instanz führt der Dienstweg an den Präsidenten des jeweiligen Oberlandesgerichtes oder, bei Berichten, die dem Bundesministerium für Justiz vorzulegen sind, über den Präsidenten des jeweiligen Oberlandesgerichtes an das Bundesministerium für Justiz.
-(3) Hinsichtlich der Justizverwaltungsangelegenheiten der Bezirksgerichte führt der Dienstweg, jeweils ohne Zwischenschaltung des Präsidenten des Gerichtshofes erster Instanz,
+(3) Hinsichtlich der Justizverwaltungsangelegenheiten der Bezirksgerichte führt der Dienstweg, jeweils unter Zwischenschaltung des Präsidenten des Gerichtshofes erster Instanz,
 - 1. an den Präsidenten des jeweiligen Oberlandesgerichtes oder
 - 2. bei Berichten, die dem Bundesministerium für Justiz vorzulegen sind, über den Präsidenten des jeweiligen Oberlandesgerichtes an das Bundesministerium für Justiz.
-Der Vorsteher des Bezirksgerichtes hat jedoch, soweit dies für die Wahrnehmung der Dienstaufsicht (§ 31 Abs. 1 zweiter Satz und § 76) unerlässlich ist, gleichzeitig mit der unmittelbaren Vorlage an den Präsidenten des jeweiligen Oberlandesgerichtes, Abschriften der vorgelegten Berichte dem Präsidenten des jeweiligen Gerichtshofes erster Instanz vorzulegen. Dies gilt unabhängig davon, von welcher Organisationsebene der Justizverwaltung die Berichtsaufträge erteilt wurden und sinngemäß auch für die an den Vorsteher des Bezirksgerichtes erteilten Berichtsaufträge.
 (4) Berichtsaufträge und Berichte in Angelegenheiten der Justizverwaltung sind unter Nutzung der Möglichkeiten moderner Kommunikationstechnologie zu erstellen und weiterzuleiten.
 
 ## § 78d
@@ -764,13 +770,14 @@ Der Vorsteher des Bezirksgerichtes hat jedoch, soweit dies für die Wahrnehmung 
 Zustellungen in Angelegenheiten der Gerichtsbarkeit außer Streitsachen sowie im Insolvenzverfahren sind in gleicher Weise wie die Zustellungen in bürgerlichen Rechtsstreitigkeiten, und zwar von amtswegen zu bewirken.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR12012869","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 89","id":"NOR40192192","since":"2017-05-01","amended_by":"BGBl. I Nr. 52/2017"} -->
 
 **Postsendungen, Ablichtungen und telegrafische Eingaben**
 **§. 89.**
 (1) Bei gesetzlichen oder richterlichen Fristen, die in bürgerlichen Rechtssachen einer Partei zur Abgabe von Erklärungen, Anbringung von Anträgen, Überreichung von Schriftsätzen oder zur Vornahme anderer, ein gerichtliches Verfahren betreffenden Handlungen offen stehen, werden die Tage des Postenlaufes in die Frist nicht eingerechnet.
 (2) Anstelle weiterer Ausfertigungen einer Eingabe können Ablichtungen der ersten Ausfertigung angeschlossen werden.
 (3) Schriftliche Eingaben an das Gericht können auch im telegraphischen Wege erfolgen; insbesondere kann die Erhebung der Berufung, Revision oder des Recurses telegraphisch geschehen. Die näheren Vorschriften über die geschäftliche Behandlung solcher Depeschen sind im Verordnungswege zu erlassen.
+(4) Die Richterin oder der Richter kann die Überprüfung auf das Vorliegen des Schriftsatzerfordernisses des § 75 Z 3 ZPO von Eingaben, die nicht elektronisch eingebracht worden sind, durch allgemeine Weisung an die Geschäftsstelle in deren selbständigen Wirkungskreis übertragen. Das Ergebnis der Überprüfung durch die Geschäftsstelle bindet die Richterin oder den Richter nicht. Liegt das Schriftsatzerfordernis des § 75 Abs. 3 ZPO nicht vor oder hat die Geschäftsstelle Zweifel, so ist die Eingabe der Richterin oder dem Richter vorzulegen.
 
 ## § 89a
 <!-- {"label":"§ 89a","id":"NOR40137949","since":"2012-05-01","amended_by":"BGBl. I Nr. 26/2012"} -->
