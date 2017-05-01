@@ -829,6 +829,15 @@ ist.
 - 1. zuständige Dienststellenleiterin oder zuständiger Dienststellenleiter die Bezirkspolizeikommandantin oder der Bezirkspolizeikommandant des Bezirkspolizeikommandos Grieskirchen ist,
 - 2. neu geschaffene Arbeitsplätze, die nicht mit einer oder einem Bediensteten aus dem Zuständigkeitsbereich des Dienststellenausschusses des Bezirkspolizeikommandos Grieskirchen oder des Dienststellenausschusses des ehemaligen Bezirkspolizeikommandos Eferding besetzt werden, als demjenigen Dienststellenteil zugehörig gelten, für den der am jeweiligen Dienstort bisher zuständige Dienststellenausschuss weiterhin zuständig ist.
 
+## § 42q
+<!-- {"label":"§ 42q","id":"NOR40189300","since":"2017-05-01","amended_by":"BGBl. I Nr. 119/2016"} -->
+
+**Weiterführung der Geschäfte anlässlich der Änderung von Aufsichtsbezirken von Arbeitsinspektoraten**
+§ 42q. Für den Rest der laufenden gesetzlichen Tätigkeitsperiode bleiben folgende zum Zeitpunkt der Kundmachung des Bundesgesetzes BGBl. I Nr. 119/2016 beim Bundesministerium für Arbeit, Soziales und Konsumentenschutz eingerichtete Personalvertretungsorgane in ihrem jeweiligen bisherigen Wirkungsbereich aufrecht:
+- 1. der beim Arbeitsinspektorat für den 1. Aufsichtsbezirk eingerichtete Dienststellenausschuss und die beim Arbeitsinspektorat für den 3. Aufsichtsbezirk gewählten Vertrauenspersonen,
+- 2. der beim Arbeitsinspektorat für den 9. Aufsichtsbezirk eingerichtete Dienststellenausschuss und die beim Arbeitsinspektorat für den 19. Aufsichtsbezirk gewählten Vertrauenspersonen und
+- 3. der beim Arbeitsinspektorat für den 11. Aufsichtsbezirk eingerichtete Dienststellenausschuss und die beim Arbeitsinspektorat für den 12. Aufsichtsbezirk gewählten Vertrauenspersonen.
+
 ## § 42r
 <!-- {"label":"§ 42r","id":"NOR40189301","since":"2016-09-01","amended_by":"BGBl. I Nr. 119/2016"} -->
 
