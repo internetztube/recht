@@ -13,7 +13,7 @@ language_status: "official"
 # Verordnung Arbeitsinspektorate
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40188825","since":"2017-01-01","amended_by":"BGBl. II Nr. 400/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40188830","since":"2017-05-01","amended_by":"BGBl. II Nr. 400/2016"} -->
 
 **Aufsichtsbezirke der allgemeinen Arbeitsinspektorate**
 § 1. Das Bundesgebiet wird in folgende Aufsichtsbezirke der allgemeinen Arbeitsinspektorate eingeteilt:
@@ -57,27 +57,29 @@ die politischen Bezirke Braunau am Inn, Gmunden, Ried im Innkreis, Schärding un
 die Stadt Wels; die politischen Bezirke Eferding, Grieskirchen, Kirchdorf a. d. Krems und Wels-Land.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12106861","since":"1993-04-01"} -->
+<!-- {"label":"§ 2","id":"NOR40188826","since":"2017-05-01","amended_by":"BGBl. II Nr. 400/2016"} -->
 
 **Sitz der allgemeinen Arbeitsinspektorate**
-§ 2. Der Sitz der allgemeinen Arbeitsinspektorate befindet sich:
-für den 1. bis 6. Aufsichtsbezirk in Wien;
+§ 2. (1) Der Sitz der allgemeinen Arbeitsinspektorate befindet sich:
+für den 2. bis 6. Aufsichtsbezirk in Wien;
 für den 7. Aufsichtsbezirk in Wiener Neustadt;
 für den 8. Aufsichtsbezirk in St. Pölten;
 für den 9. Aufsichtsbezirk in Linz;
 für den 10. Aufsichtsbezirk in Salzburg;
 für den 11. Aufsichtsbezirk in Graz;
-für den 12. Aufsichtsbezirk in Leoben;
 für den 13. Aufsichtsbezirk in Klagenfurt;
 für den 14. Aufsichtsbezirk in Innsbruck;
 für den 15. Aufsichtsbezirk in Bregenz;
 für den 16. Aufsichtsbezirk in Eisenstadt;
 für den 17. Aufsichtsbezirk in Krems a. d. Donau;
-für den 18. Aufsichtsbezirk in Vöcklabruck;
-für den 19. Aufsichtsbezirk in Wels.
+für den 18. Aufsichtsbezirk in Vöcklabruck.
+- (2) Zum Sitz der allgemeinen Arbeitsinspektorate werden folgende Außenstellen eingerichtet:
+- 1. Außenstelle Wels zum Sitz in Linz
+- 2. Außenstelle Leoben zum Sitz in Graz
+- 3. Außenstelle Lienz zum Sitz in Innsbruck
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40188827","since":"2017-01-01","amended_by":"BGBl. II Nr. 400/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40188834","since":"2017-05-01","amended_by":"BGBl. II Nr. 400/2016"} -->
 
 **Arbeitsinspektorat für Bauarbeiten**
 § 3. (1) Die Wahrnehmung des Arbeitnehmerschutzes bei Bauarbeiten im Gebiet des 1. bis 6. Aufsichtsbezirkes wird dem Arbeitsinspektorat für Bauarbeiten mit Sitz in Wien übertragen. Dies gilt für Bau-, Erd- und Wasserbauarbeiten einschließlich aller mit diesen Arbeiten verbundenen baugewerblichen Arbeiten, Bauneben- und Bauhilfsarbeiten.
