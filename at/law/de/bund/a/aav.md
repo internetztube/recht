@@ -254,6 +254,8 @@ Geschosse eines Gebäudes, die über dem Erdgeschoß liegen,
 ## § 73
 <!-- {"label":"§ 73","id":"NOR40193212","since":"2017-05-10","amended_by":"BGBl. II Nr. 156/2005"} -->
 
+**VI. ABSCHNITT**
+**Schutzausrüstungen, Arbeitskleidung**
 **Arbeitskleidung**
 § 73. (1) Arbeitskleidung, wie Arbeitsanzüge, Arbeitsmäntel oder Wäsche, sowie Arbeitsschuhe müssen für die jeweilige berufliche Tätigkeit geeignet sein und sich in ordnungsgemäßem Zustand befinden. Der Träger darf durch die Beschaffenheit der Kleidung und der Schuhe im Hinblick auf die bestehenden beruflichen Gefahren nicht zusätzlich gefährdet werden; dementsprechend müssen Arbeitskleidung und Arbeitsschuhe ausgewählt sein.
 (2) Sofern die Gefahr besteht, durch bewegte Teile von Betriebseinrichtungen oder Betriebsmitteln sowie durch bewegte Maschinenwerkzeuge oder Werkstücke erfaßt zu werden, müssen die Arbeitnehmer eine enganliegende Arbeitskleidung tragen.
