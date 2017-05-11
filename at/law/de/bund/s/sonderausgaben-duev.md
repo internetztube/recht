@@ -36,11 +36,10 @@ language_status: "official"
 § 4. Der Zuwendende kann der übermittlungspflichtigen Organisation die Datenübermittlung ausdrücklich untersagen. In diesem Fall darf ab der Untersagung bis zu einer neuerlichen Bekanntgabe der Identifikationsdaten keine Datenübermittlung erfolgen. Die Untersagung der Datenübermittlung muss der übermittlungspflichtigen Organisation gegenüber so erteilt werden, dass sie für diese unzweifelhaft als solche erkennbar ist; sie ist von ihr zu dokumentieren.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40187208","since":"2016-10-25"} -->
+<!-- {"label":"§ 5","id":"NOR40193197","since":"2017-05-11","amended_by":"BGBl. II Nr. 122/2017"} -->
 
 § 5. (1) Wird von einer Kirche oder Religionsgesellschaft für Beitragszahlungen mehrerer Beitragsverpflichteter ein gemeinsames Konto geführt, hat für die Übermittlung eine anteilige Zuordnung des gemeinsamen Beitrages entsprechend den Berechnungsanteilen der betroffenen Personen zu erfolgen. Ein davon abweichender Sachverhalt ist vom Zuwendenden gemäß § 18 Abs. 8 Z 3 lit. a EStG 1988 gegenüber der zuständigen Abgabenbehörde offen zu legen.
-(2) Verpflichtend geleistete Beiträge an eine Kirche oder Religionsgesellschaft unterliegen nicht der Übermittlungsverpflichtung, soweit sie den gemäß § 18 Abs. 1 Z 5 EStG 1988 absetzbaren Höchstbetrag im Kalenderjahr überschreiten.
-(3) Sind einer Kirche oder Religionsgesellschaft die Identitätsdaten gemäß § 20 Abs. 7 des Meldegesetzes 1991, BGBl. Nr. 9/1992 in der jeweils geltenden Fassung, oder aufgrund der verpflichtend zu führenden Mitgliederverzeichnisse bekannt, muss sie die betreffende Person spätestens bei der erstmaligen Vorschreibung von Beiträgen darüber verständigen, dass eine Datenübermittlung in Bezug auf Beitragszahlungen des betreffenden Jahres und nachfolgender Jahre bis zu einer allfälligen Untersagung durch den Betroffenen erfolgen wird. Sie muss der betroffenen Person gleichzeitig Gelegenheit geben, innerhalb einer Frist von zumindest vier Wochen die Datenübermittlung zu untersagen. Erfolgt fristgerecht keine Untersagung, hat eine Datenübermittlung zu erfolgen.
+(2) Sind einer Kirche oder Religionsgesellschaft die Identitätsdaten gemäß § 20 Abs. 7 des Meldegesetzes 1991, BGBl. Nr. 9/1992 in der jeweils geltenden Fassung, oder aufgrund der verpflichtend zu führenden Mitgliederverzeichnisse bekannt, muss sie die betreffende Person spätestens bei der erstmaligen Vorschreibung von Beiträgen darüber verständigen, dass eine Datenübermittlung in Bezug auf Beitragszahlungen des betreffenden Jahres und nachfolgender Jahre bis zu einer allfälligen Untersagung durch den Betroffenen erfolgen wird. Sie muss der betroffenen Person gleichzeitig Gelegenheit geben, innerhalb einer Frist von zumindest vier Wochen die Datenübermittlung zu untersagen. Erfolgt fristgerecht keine Untersagung, hat eine Datenübermittlung zu erfolgen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40187209","since":"2016-10-25"} -->
@@ -67,14 +66,14 @@ language_status: "official"
 § 9. Die elektronische Datenübermittlung hat nach der FinanzOnline-Verordnung 2006 – FOnV 2006, BGBl. II Nr. 97/2006 in der jeweils geltenden Fassung, im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40187213","since":"2016-10-25"} -->
+<!-- {"label":"§ 10","id":"NOR40193198","since":"2017-05-11","amended_by":"BGBl. II Nr. 122/2017"} -->
 
 § 10. (1) Für die Teilnahme an der Datenübermittlung betreffend Sonderausgaben in FinanzOnline gilt:
 - 1. Folgende übermittlungspflichtige Organisationen sind ohne bescheidmäßige Zulassung gemäß Z 2 Teilnehmer an der Datenübermittlung:
   - a) eine Organisation, die auf der Homepage des Bundesministeriums für Finanzen als spendenbegünstigt ausgewiesen ist (§ 4a Abs. 8 EStG 1988)
   - b) die Österreichische Akademie der Wissenschaften
   - c) das Österreichische Archäologische Institut
-  - d) das Österreichische Institut für Geschichtsforschung
+  - d) das Institut für Österreichische Geschichtsforschung
   - e) die Österreichische Nationalbibliothek
   - f) das Österreichisches Filminstitut gemäß § 1 des Filmförderungsgesetzes, BGBl. Nr. 557/1980
   - g) das Bundesdenkmalamt
@@ -85,7 +84,7 @@ language_status: "official"
 - 2. Andere als die in Z 1 genannten übermittlungspflichtigen Organisationen haben beim Finanzamt Wien 1/23 unter Verwendung des amtlichen Formulars den Antrag zu stellen, als Teilnehmer an der Datenübermittlung zugelassen zu werden. Das Finanzamt Wien 1/23 hat festzustellen, ob die Voraussetzungen für die Datenübermittlung vorliegen und über den Antrag bescheidmäßig abzusprechen. Jede Änderung der tatsächlichen Verhältnisse, die auf die bescheidmäßige Zulassung von Einfluss ist, ist dem Finanzamt Wien 1/23 innerhalb eines Monats anzuzeigen.
 (2) Teilnehmer an der Datenübermittlung gemäß Z 1 lit. b bis k und Z 2 sind auf der Homepage des Bundesministeriums für Finanzen als spendenbegünstigte Organisation zu veröffentlichen.
 (3) Teilnehmer können sich zur Datenübermittlung eines namhaft zu machenden Dienstleisters (insbesondere eines Rechenzentrums) bedienen. Die Beendigung des Dienstleistungsverhältnisses ist unverzüglich mitzuteilen. Im Einzelfall kann der Dienstleister aus den in § 6 FonV 2006 genannten Gründen ausgeschlossen oder abgelehnt werden.
-(4) Für die Anmeldung übermittlungspflichtiger Organisationen zu FinanzOnline gilt § 3 FOnV 2006 entsprechend. Keine Anmeldung zu FinanzOnline ist für die in Abs. 2 Z 1 genannten Organisationen und solche Einrichtungen erforderlich, die bereits Teilnehmer gemäß § 2 Abs. 1 FOnV 2006 sind.
+(4) Für die Anmeldung übermittlungspflichtiger Organisationen zu FinanzOnline gilt § 3 FOnV 2006 entsprechend. Keine Anmeldung zu FinanzOnline ist für die in Abs. 1 Z 1 genannten Organisationen und solche Einrichtungen erforderlich, die bereits Teilnehmer gemäß § 2 Abs. 1 FOnV 2006 sind.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40187214","since":"2016-10-25"} -->
