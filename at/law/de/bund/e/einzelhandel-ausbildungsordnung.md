@@ -811,11 +811,12 @@ Die angeführten Berufsbildpositionen sind spätestens in dem jeweils angeführt
 Die Verhältniszahl gemäß Abs. 2 darf jedoch nicht überschritten werden.
 (8) Ein/eine Ausbilder/in, der/die mit Ausbildungsaufgaben in mehr als einem Lehrberuf betraut ist, darf – unter Beachtung der für die einzelnen Lehrberufe jeweils festgelegten Verhältniszahlen gemäß § 8 Abs. 3 lit. b BAG – insgesamt höchstens so viele Lehrlinge ausbilden, wie es der höchsten Verhältniszahl gemäß § 8 Abs. 3 lit. b BAG der in Betracht kommenden Lehrberufe entspricht.
 
-## § 12
-<!-- {"label":"§ 12","id":"NOR40170493","since":"2015-06-01"} -->
+## § 13
+<!-- {"label":"§ 13","id":"NOR40193259","since":"2017-05-17","amended_by":"BGBl. II Nr. 130/2017"} -->
 
 **Inkrafttreten und Schlussbestimmungen**
-§ 12. (1) Diese Verordnung tritt mit 1. Juni 2015 in Kraft.
+§ 13. (1) Diese Verordnung tritt mit 1. Juni 2015 in Kraft.
 (2) Die Verordnung über die Berufsausbildung im Lehrberuf Einzelhandel, BGBl. II Nr. 429/2001, in der Fassung der Verordnung BGBl. II Nr. 140/2011, tritt unbeschadet des Abs. 4 mit Ablauf des 31. Mai 2015 außer Kraft.
 (3) Lehrlinge, die am 31. Mai 2015 im Lehrberuf Einzelhandel ausgebildet werden, können gemäß der in Abs. 2 angeführten Verordnung bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung auf Grund der in der Verordnung gemäß Abs. 2 enthaltenen Prüfungsvorschriften antreten.
 (4) Die Lehrzeit, die im Lehrberuf Einzelhandel gemäß der in Abs. 2 angeführten Verordnung zurückgelegt wurde, ist auf die Lehrzeit im Lehrberuf Einzelhandel gemäß dieser Verordnung voll anzurechnen.
+(5) § 1 Abs. 1 Z 16, 2, 2a und 2b, § 3 Abs. 2 Z 16, § 4 Abs. 2 Z 16, § 5 Abs. 5, § 7 Abs. 1 und § 12 in der Fassung der Verordnung BGBl. II Nr. 130/2017 treten mit 1. Juni 2017 in Kraft.
