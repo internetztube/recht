@@ -769,281 +769,115 @@ Die im § 73 Abs. 1 genannte Bescheinigung wird ersetzt durch:
 - 13. eine Bescheinigung des Johanniterordens über die Teilnahme an einem Kurs in Erste Hilfe.
 
 ## § 76
-<!-- {"label":"§ 76","id":"LBG40017658","since":"2016-02-01","amended_by":"LGBl. Nr. 3/2016"} -->
+<!-- {"label":"§ 76","id":"LBG40019076","since":"2017-05-18","amended_by":"LGBl. Nr. 26/2017"} -->
 
 **8. Abschnitt**
 **Schonvorschriften**
 **§ 76**
 **Schonzeiten**
-(1) Folgende jagdbare Tiere dürfen während der nachstehend angeführten Schonzeiten weder verfolgt noch gefangen noch erlegt werden:
-| 1. | Haarwild: |
-| a) | Rotwild: |
-| Hirsche der Klassen I, II, III | vom 1. Jänner bis 31. Juli |
-| Schmaltiere des Rotwildes | vom 1. Jänner bis 31. Mai |
-| Tiere und Nachwuchsstücke | vom 1. Jänner bis 31. Juli |
-| b) | Rehwild: |
-| Rehböcke der Klasse I | vom 1. November bis 30. April |
-| Rehböcke der Klasse II | vom 1. November bis 15. April |
-| Schmalgeißen | vom 1. Jänner bis 15. April |
-| Rehgeißen und Nachwuchsstücke | vom 1. Jänner bis 31. August |
-| c) | Damwild: | vom 1. Jänner bis 31. August |
-| Schmaltiere des Damwildes | vom 1. Jänner bis 31. Mai |
-| d) | Muffelwild | vom 1. Jänner bis 30. April |
-| e) | Sikawild | vom 1. Jänner bis 31. August |
-| f) | Gamswild | vom 1. Jänner bis 31. Juli |
-| g) | Feldhase | vom 1. Jänner bis 30. September |
-| h) | Baum- oder Edelmarder | vom 1. April bis 30. Juni |
-| i) | Dachs | vom 16. März bis 31. Mai |
-| 2. | Federwild: |
-| a) | Rebhuhn | vom 1. Dezember bis 15. September |
-| b) | Fasane: |
-| Fasanhahn | vom 16. Jänner bis 30. September |
-| Fasanhenne | vom 1. Jänner bis 31. Oktober |
-| c) | Wachtel | vom 1. Oktober bis 31. August |
-| d) | Wildtruthuhn: |
-| Wildtruthahn | vom 1. Jänner bis 30. April und vom 1. Juni bis 31. Oktober |
-| Wildtruthenne | vom 1. Jänner bis 31. Oktober |
-| e) | Wildtauben: |
-| Ringel- und Türkentaube | vom 16. April bis 30. Juni |
-| Turteltaube | vom 1. November bis 30. Juni |
-| f) | Schnepfen: |
-| Waldschnepfe | vom 1. Jänner bis 30. September |
-| Bekassine | vom 1. Dezember bis 15. August |
-| g) | Wildgänse: |
-| Saatgans, Graugans, Kanadagans | vom 1. Feber bis 31. Juli |
-| h) | Wildenten: |
-| Stockente, Krickente, Knäkente, Pfeifente, Schnatterente, Spießente, Löffelente, Tafelente, Reiherente und Schellente | vom 1. Jänner bis 15. August |
-| i) | Rallen: |
-| Blässhuhn | vom 1. Jänner bis 15. August |
-(2) Für männliches Haarwild (Abs. 1 Z 1) gilt folgende Klasseneinteilung:
-- 1. Rotwild
-  - a) Altersklasse I: Hirsche ab dem vollendeten 10. Lebensjahr;
-  - b) Altersklasse II: Hirsche im 5., 6., 7., 8., 9. und 10. Lebensjahr. Als Krone gilt jedes Geweih mit mehr als zwei Enden über dem Mittelspross, wobei die Endenanordnung gleichgültig ist. Als Ende zählt jede Stangenabzweigung ab 4 cm Länge, gemessen vom tiefsten Punkt der inneren Seitenlänge des jeweiligen Endes bis zu dessen Spitze;
-  - c) Altersklasse III: Hirsche im 2., 3. und 4. Lebensjahr.
-- 2. Rehwild
-  - d) Altersklasse I: Böcke ab dem vollendeten 2. Lebensjahr;
-  - e) Altersklasse II: Böcke im 2. Lebensjahr.
-- 3. Damwild
-  - f) Altersklasse I: Hirsche ab dem vollendeten 8. Lebensjahr;
-  - g) Altersklasse II: Hirsche im 5., 6., 7. und 8. Lebensjahr;
-  - h) Altersklasse III: Hirsche im 2., 3. und 4. Lebensjahr.
-- 4. Muffelwild
-  - i) Altersklasse I: Widder ab dem vollendeten 4. Lebensjahr;
-  - j) Altersklasse II: Widder im 2., 3. und 4. Lebensjahr.
-(3) Der Anfangs- und Schlusstag der Schonzeit wird in diese eingerechnet.
-(4) Außerhalb der Schonzeit darf die Jagd auf die im Abs. 1 angeführten Tiere im Rahmen der jagdgesetzlichen Vorschriften ausgeübt werden.
-(5) Als fiktiver Setztermin für alle Schalenwildarten mit Ausnahme von Schwarzwild gilt der 31. März. Das laufende Lebensjahr gilt zu diesem Termin als vollendet.
+(Anm.: entfallen mit LGBl. Nr. 26/2017)
 
 ## § 77
-<!-- {"label":"§ 77","id":"LBG40017659","since":"2016-02-01","amended_by":"LGBl. Nr. 3/2016"} -->
+<!-- {"label":"§ 77","id":"LBG40019077","since":"2017-05-18","amended_by":"LGBl. Nr. 26/2017"} -->
 
 **§ 77**
 **Ganzjährig geschontes Wild; Wild, das keine Schonzeit genießt**
-(1) Folgende jagdbare Tiere dürfen während des ganzen Jahres weder verfolgt noch gefangen noch erlegt werden:
-- 1. Haarwild:
-Schalenwild
-  - a) Schwarzwild (säugende Bache; eine Bache gilt solange als säugend, solange sie gestreifte Frischlinge führt)
-  - b) Elchwild
-Raubwild
-  - c) Braunbär
-  - d) Luchs
-  - e) Wolf
-  - f) Fischotter
-  - g) Wildkatze
-Rotwild
-  - h) beidseitige Kronenhirsche der Altersklasse II (§ 76 Abs. 2 Z 1 lit. b)
-  - i) Kronenspießer, Hochgabler, Spießer mit einer Stangenlänge von mehr als 1,5-facher Lauscherhöhe (ab 35 cm) im 2. Lebensjahr (Schmalspießer) sowie alle mehr als 8-endigen Hirsche der Altersklasse III (§ 76 Abs. 2 Z 1 lit. c)
-  - j) Steppeniltis
-- 2. Federwild:
-  - a) Trappen
-  - b) Auerwild
-  - c) Birkwild
-  - d) Haselwild
-  - e) Hohltaube
-  - f) Blässgans
-  - g) Rothalsgans
-  - h) Brachvögel
-  - i) Reiher
-  - j) Schwarzstorch
-  - k) Löffler
-  - l) Rallen (ausgenommen Blässhuhn)
-  - m) Kormoran
-  - n) Tag- und Nachtgreifvögel
-  - o) Kolkrabe
-  - p) Eichelhäher
-  - q) Aaskrähe
-  - r) Elster
-  - s) Doppelschnepfe
-(2) Keine Schonzeit genießen:
-- 1. Schwarzwild (ausgenommen säugende Bache)
-- 2. Wildkaninchen
-- 3. Waschbär
-- 4. Marderhund
-- 5. Fuchs
-- 6. Stein- oder Hausmarder
-- 7. Waldiltis
-- 8. großes Wiesel oder Hermelin
-- 9. kleines Wiesel
+(Anm.: entfallen mit LGBl. Nr. 26/2017)
 
 ## § 78
-<!-- {"label":"§ 78","id":"LBG40005125","since":"2005-02-01"} -->
+<!-- {"label":"§ 78","id":"LBG40019078","since":"2017-05-18","amended_by":"LGBl. Nr. 26/2017"} -->
 
 **§ 78**
 **Ausnahmen**
-Soweit Maßnahmen, die der Wildstandsregulierung in Naturschutzgebieten, Europaschutzgebieten, geschützten Landschaftsteilen und Nationalparken im Sinne des Burgenländischen Naturschutz- und Landschaftspflegegesetzes, LGBl. Nr. 27/1991 in der geltenden Fassung, dienen, betroffen sind, werden diese Maßnahmen durch diese Verordnung nicht berührt.
+(Anm.: entfallen mit LGBl. Nr. 26/2017)
 
 ## § 79
-<!-- {"label":"§ 79","id":"LBG40005126","since":"2005-02-01"} -->
+<!-- {"label":"§ 79","id":"LBG40019079","since":"2017-05-18","amended_by":"LGBl. Nr. 26/2017"} -->
 
 **9. Abschnitt**
 **Kennzeichnung von Greifvögeln; Nachweise beim Verkehr mit Eiern von Federwild**
 **§ 79**
 **Kennzeichnungspflicht**
-(1) Personen, die Greifvögel gemäß § 85 Abs. 1 Bgld. Jagdgesetz 2004 halten, sind verpflichtet, Zahl, Art, Alter, Geschlecht und Herkunft derselben sowie den Zweck des Haltens binnen zwei Wochen nach dem Erwerb der Bezirksverwaltungsbehörde anzuzeigen.
-(2) Greifvögel sind von der Halterin oder dem Halter binnen zwei Wochen nach dem Erwerb mit einem von der Bezirksverwaltungsbehörde auszugebenden Markierungsring zu versehen. Der Ring muss eine außen lesbare Registernummer aufweisen und ist am linken Fang anzubringen.
-(3) Die Registernummer setzt sich zusammen aus
-- 1. dem Buchstaben B;
-- 2. einer Ziffer zwischen 1 und 7 entsprechend der alphabetischen Reihenfolge der Bezirkshauptmannschaften, der Ziffer 8 für den Magistrat der Freistadt Eisenstadt oder der Ziffer 9 für den Magistrat der Freistadt Rust;
-- 3. der fortlaufenden Nummer im Register.
-(4) Die Markierung ist nur vorzunehmen, wenn der Greifvogel nicht bereits mit einem Markierungsring eines anderen Landes oder einem Ring nach dem Washingtoner Artenschutzübereinkommen, BGBl. Nr. 188/1982, zuletzt geändert durch das Gesetz BGBl. Nr. 442/1994, gekennzeichnet ist.
+(Anm.: entfallen mit LGBl. Nr. 26/2017)
 
 ## § 80
-<!-- {"label":"§ 80","id":"LBG40005127","since":"2005-02-01"} -->
+<!-- {"label":"§ 80","id":"LBG40019080","since":"2017-05-18","amended_by":"LGBl. Nr. 26/2017"} -->
 
 **§ 80**
 **Register**
-Die Halterin oder der Halter hat die Greifvögel in einem Register zu verzeichnen, in dem neben der Vogelart und dem Datum der Markierung auch die am Markierungsring angegebene Registernummer einzutragen ist.
+(Anm.: entfallen mit LGBl. Nr. 26/2017)
 
 ## § 81
-<!-- {"label":"§ 81","id":"LBG40005128","since":"2005-02-01"} -->
+<!-- {"label":"§ 81","id":"LBG40019081","since":"2017-05-18","amended_by":"LGBl. Nr. 26/2017"} -->
 
 **§ 81**
 **Ringgrößen**
-Als Richtwerte für die Ringgrößen gelten:
-| Zwergfalken, Amerikanische Buntfalken | 5 mm, |
-| Amerikanische Buntfalken, Kurzfangsperber | 6 mm, |
-| Turmfalken, Merline, Weihen, Rauhfußkauze, Steinkauze | 8 mm, |
-| Turmfalken, Baumfalken, Großfalken-Terzel (Wanderfalk Lanner, Saker etc.), Habicht-Terzel, Schleiereulen, Waldkauze, Waldohreulen | 10 mm, |
-| Großfalken-Weibchen (Wanderfalk etc.), Habichtweibchen | 12 mm, |
-| Bussarde, Milane, Schlangenadler | 16 mm, |
-| Uhu, Bartkauze, Schneeeulen | 25 mm, |
-| Adler und Geier | 30 mm. |
+(Anm.: entfallen mit LGBl. Nr. 26/2017)
 
 ## § 82
-<!-- {"label":"§ 82","id":"LBG40005129","since":"2005-02-01"} -->
+<!-- {"label":"§ 82","id":"LBG40019082","since":"2017-05-18","amended_by":"LGBl. Nr. 26/2017"} -->
 
 **§ 82**
 **Nachschau-, Melde- und Rückgabepflichten**
-(1) Die Bezirksverwaltungsbehörde kann jederzeit nach vorheriger Anmeldung durch eine mit schriftlicher Vollmacht ausgewiesene beauftragte Person die Registrierung und die Anbringung des Markierungsringes überprüfen lassen.
-(2) Der Verlust oder die Beschädigung des Markierungsringes ist der Bezirksverwaltungsbehörde unverzüglich anzuzeigen. Dies gilt auch für den Fall des Verlustes eines Greifvogels durch Verstoßen.
-(3) Die Halterin oder der Halter hat der Bezirksverwaltungsbehörde die Aufgabe der Greifvogelhaltung binnen zwei Wochen anzuzeigen und den Markierungsring zurückzustellen. Innerhalb dieser Frist ist der Markierungsring auch bei Verenden des Greifvogels zurückzustellen.
-(4) Bei Aufgabe der Greifvogelhaltung und Überlassung eines Greifvogels an eine andere berechtigte Person entfällt die Rückgabe des Markierungsringes. Die Überlassung des Greifvogels ist jedoch unter Angabe der Registernummer des Markierungsringes sowie des Namens und der Anschrift der neuen Halterin oder des neuen Halters der Bezirksverwaltungsbehörde anzuzeigen.
+(Anm.: entfallen mit LGBl. Nr. 26/2017)
 
 ## § 83
-<!-- {"label":"§ 83","id":"LBG40005130","since":"2005-02-01"} -->
+<!-- {"label":"§ 83","id":"LBG40019083","since":"2017-05-18","amended_by":"LGBl. Nr. 26/2017"} -->
 
 **§ 83**
 **Kostenersatz**
-Die Bezirksverwaltungsbehörde hat der Halterin oder dem Halter von Greifvögeln den Ersatz der Kosten für die Beistellung der Markierungsringe vorzuschreiben.
+(Anm.: entfallen mit LGBl. Nr. 26/2017)
 
 ## § 84
-<!-- {"label":"§ 84","id":"LBG40005131","since":"2005-02-01"} -->
+<!-- {"label":"§ 84","id":"LBG40019084","since":"2017-05-18","amended_by":"LGBl. Nr. 26/2017"} -->
 
 **§ 84**
 **Nachweis von Herkunft und Aufzuchtzweck bei Eiern von Federwild**
-(1) Der Nachweis der Herkunft und des Aufzuchtzweckes von in Verkehr gesetzten Eiern des Federwildes hat zu enthalten:
-- 1. Name und Wohnort der Eigentümerin oder des Eigentümers des Federwildes,
-- 2. Standort des Betriebes, in dem das Federwild gehalten wird,
-- 3. Art des Federwildes,
-- 4. Tag, an dem die Eier in Verkehr gesetzt wurden,
-- 5. Name und Wohnort der Empfängerin oder des Empfängers,
-- 6. Ort und Zweck der Aufzucht.
-(2) Als Aufzuchtszweck gilt die künstliche Nachzucht von Federwild für Bestandesaufstockung oder für wildbiologische Forschungsvorhaben.
+(Anm.: entfallen mit LGBl. Nr. 26/2017)
 
 ## § 85
-<!-- {"label":"§ 85","id":"LBG40005132","since":"2005-02-01"} -->
+<!-- {"label":"§ 85","id":"LBG40019085","since":"2017-05-18","amended_by":"LGBl. Nr. 26/2017"} -->
 
 **§ 85**
 **Aufzeichnungen**
-(1) Die Eigentümerin oder der Eigentümer des Federwildes hat über die Inverkehrsetzung von Eiern des Federwildes Aufzeichnungen zu führen und hierüber dem Landesjagdverband jährlich Meldung zu erstatten.
-(2) Über Verlangen ist Organen der Bezirksverwaltungsbehörde Einsicht in die Aufzeichnungen zu gewähren.
+(Anm.: entfallen mit LGBl. Nr. 26/2017)
 
 ## § 86
-<!-- {"label":"§ 86","id":"LBG40006003","since":"2006-01-18","amended_by":"LGBl. Nr. 2/2006"} -->
+<!-- {"label":"§ 86","id":"LBG40019086","since":"2017-05-18","amended_by":"LGBl. Nr. 26/2017"} -->
 
 **10. Abschnitt**
 **Abschussplan und Abschussliste; Hegeschau**
 **§ 86**
 **Inhalt des Abschussplanes**
-(1) Der von den Jagdausübungsberechtigten gemäß § 87 Bgld. Jagdgesetz 2004 zu erstellende Abschussplan ist der Bezirksverwaltungsbehörde, in deren Bereich das Jagdgebiet zur Gänze oder zum größten Teil liegt, in fünffacher Ausfertigung bis spätestens 15. März jeden Jahres vorzulegen.
-(2) Der Abschussplan ist hinsichtlich des Schalenwildes wie folgt aufzugliedern:
-- 1. beim Rot- und Damwild in Hirsche, Tiere und Nachwuchsstücke,
-- 2. beim Rehwild in Böcke, Geißen und Nachwuchsstücke,
-- 3. beim Muffelwild in Widder, Schafe und Nachwuchsstücke.
-(3) Das der Abschussplanung unterliegende Wild, ausgenommen Nachwuchsstücke, ist in männliche und weibliche Stücke aufzugliedern. Die Trophäen tragenden Wildstücke sind bei Rot- und Damwild in die Klassen I, II und III, bei Reh- und Muffelwild, ausgenommen Muffelschafe, in die Klassen I und II im Sinn des § 76 Abs. 2 aufzugliedern.
-(4) Die oder der Jagdausübungsberechtigte hat zur Erstellung des Abschussplanes ausschließlich das in der Anlage 25 angeführte Muster zu verwenden und in jeder der fünf Ausfertigungen des Abschussplanes die Richtigkeit der darin enthaltenen Angaben durch eigenhändige Unterschrift zu bescheinigen.
+(Anm.: entfallen mit LGBl. Nr. 26/2017)
 
 ## § 87
-<!-- {"label":"§ 87","id":"LBG40017660","since":"2016-02-01","amended_by":"LGBl. Nr. 3/2016"} -->
+<!-- {"label":"§ 87","id":"LBG40019087","since":"2017-05-18","amended_by":"LGBl. Nr. 26/2017"} -->
 
 **§ 87**
 **Genehmigung des Abschussplanes**
-(1) Die Genehmigung des Abschussplanes ist in Anpassung an den ermittelten Wildstand, an den daraus zu erwartenden Zuwachs und unter Rücksichtnahme auf den für das betreffende Jagdgebiet anzustrebenden Wildstand zu erteilen. Die Ermittlung des Wildstandes kann durch Zählung oder auch auf Grund von Rückschlüssen auf die erfolgten Abschüsse der letzten drei Jahre erfolgen. Bei den der Genehmigung zugrunde zu legenden Erwägungen sind insbesondere auch das im Jagdgebiet bestehende Geschlechterverhältnis sowie die dem Wildstand durch Wildseuchen, Naturkatastrophen oder sonstige Ursachen bereits zugefügten oder drohenden Verluste zu berücksichtigen. Ist auf Grund eines forstlichen, landwirtschaftlichen oder jagdfachlichen Gutachtens eine Anpassung des Wildstandes oder ein Ausgleich des Geschlechterverhältnisses notwendig, ist dafür ein mehrjähriger Zeitraum vorzusehen. Anzustreben ist ein Geschlechterverhältnis 1:1 und ein biologisch günstiger Altersklassenaufbau. Die Ermittlung des Wildstandes kann durch Zählung oder auch auf Grund von Rückschlüssen auf die erfolgten Abschüsse der letzten drei Jahre erfolgen.
-(2) Beim Rotwild gilt als kleinste Planungseinheit der Hegering. Auf einen allenfalls den Hegering überschreitenden Lebensraum des Rotwildes ist Bedacht zu nehmen.
-(3) Bei Vorliegen eines Geschlechterverhältnisses 1:1 und eines biologisch günstigen Altersklassenaufbaus sind bei Rotwild folgende Hundertsätze zu bewilligen:
-30 % Hirsche
-30 % Tiere
-40 % Nachwuchsstücke
-Die Aufteilung der Hirsche in Altersklassen hat folgendermaßen zu erfolgen:
-Altersklasse III: 50 %
-Altersklasse II: 20 %
-Altersklasse I: 30 %
-Rundungen auf ganze Stücke sind vorzunehmen.
-(4) Sind beim Rotwild die Voraussetzungen gemäß Abs. 3 nicht gegeben, so ist zur Herstellung eines ausgeglichenen Geschlechterverhältnisses der Ab- oder Zuschlag für den aus dem jeweiligen Tierbestand errechneten Abschuss zu ermitteln. Um diese Stückzahl ist der Abschuss bei den Hirschen zu vermindern und bei den Tieren zu erhöhen oder nur bei den Tieren zu erhöhen.
-- 1. Bei Zielvorgaben, welche den Bestand vermehren sollen, ist der aus dem Tierbestand errechnete Abschuss dem Geschlechterverhältnis entsprechend zu vermindern.
-- 2. Bei Zielvorgaben, welche den Hirschbestand an den Tierbestand angleichen, ist der jährliche Hirschabschuss in jenem Ausmaß zu verringern, welcher aus der Differenz der beiden Geschlechter geteilt durch den Ausgleichszeitraum resultiert.
-- 3. Bei Zielvorgaben, welche einen Ausgleich des Geschlechterverhältnisses bei gleich bleibendem Bestand anstreben, ist der jährliche Hirschabschuss in jenem Ausmaß zu verringern, welcher aus der halben Differenz der beiden Geschlechter geteilt durch den Ausgleichszeitraum resultiert. Der Tierabschuss ist um dieses Ausmaß zu vermehren.
-- 4. Bei Zielvorgaben, welche eine allgemeine Bestandesreduktion anstreben, ist der aus dem Tierbestand errechnete Abschuss im notwendigen Ausmaß bei den Tieren zu vermehren.
-(5) Zur Herstellung einer Abs. 3 entsprechenden Altersklassenstruktur bei den Hirschen ist der aus dem Tierbestand errechnete Abschuss in jener Altersklasse zu vermindern oder ersatzlos zu streichen, in welcher Defizite im Bestand auftreten.
-(6) Beim Rehwild sind bei ausgeglichenem Geschlechterverhältnis folgende Hundertsätze zu bewilligen:
-33 % Böcke
-33 % Geißen
-34 % Nachwuchsstücke
-Rundungen auf ganze Stücke sind vorzunehmen.
-Die Aufteilung der Rehböcke in Altersklassen hat folgendermaßen zu erfolgen:
-Altersklasse II: mindestens 40 %
-Altersklasse I: höchstens 60 %
-Sind beim Rehwild diese Voraussetzungen nicht gegeben, so ist zur Herstellung eines ausgeglichenen Geschlechterverhältnisses jener Ab- oder Zuschlag für den aus dem jeweiligen Geißenbestand errechneten Abschuss zu ermitteln. Um diese Stückzahl ist der Abschuss beim männlichen Geschlecht zu vermindern und beim weiblichen Geschlecht zu vermehren oder nur beim weiblichen Geschlecht zu vermehren.
-(7) Für Damwild sind die Bestimmungen wie bei Rotwild, bei Muffelwild wie bei Rehwild sinngemäß anzuwenden.
-(8) Die Bezirksverwaltungsbehörde hat je eine mit der Genehmigungsklausel versehene Ausfertigung des Abschussplanes an die Verpächterin oder den Verpächter, die zur Jagdausübung berechtigte Person, den Landesjagdverband und die Hegeringleiterin oder den Hegeringleiter zuzustellen.
-(9) Die oder der Jagdausübungsberechtigte hat die genehmigten Abschusspläne in dem Jagdjahr, für das sie gültig sind, und im darauf folgenden Jagdjahr aufzubewahren und auf Verlangen der Bezirksverwaltungsbehörde zur Einsichtnahme vorzulegen.
+(Anm.: entfallen mit LGBl. Nr. 26/2017)
 
 ## § 88
-<!-- {"label":"§ 88","id":"LBG40017661","since":"2016-02-01","amended_by":"LGBl. Nr. 3/2016"} -->
+<!-- {"label":"§ 88","id":"LBG40019088","since":"2017-05-18","amended_by":"LGBl. Nr. 26/2017"} -->
 
 **§ 88**
 **Erfüllung des Abschussplanes**
-(1) Der Abschussplan ist in Zahl und Gliederung zu erfüllen (§ 90 Abs. 1 Bgld. Jagdgesetz 2004). Jede Unterschreitung des Abschussplanes ist zu begründen und bei der Erstellung der darauf folgenden Abschusspläne zu berücksichtigen.
-(2) Verantwortlich für die Erfüllung des Abschussplanes ist die jagdausübungsberechtigte Person, der es auch obliegt, sowohl ihre Jagdaufseherinnen und Jagdaufseher, als auch ihre Jagdgäste dementsprechend zu unterrichten und anzuweisen.
+(Anm.: entfallen mit LGBl. Nr. 26/2017)
 
 ## § 89
-<!-- {"label":"§ 89","id":"LBG40005136","since":"2005-02-01"} -->
+<!-- {"label":"§ 89","id":"LBG40019089","since":"2017-05-18","amended_by":"LGBl. Nr. 26/2017"} -->
 
 **§ 89**
 **Abschussliste; Abschussbuch**
-(1) Zur Führung der Abschussliste (§ 91 Bgld. Jagdgesetz 2004) ist ausschließlich das in Anlage 26 angeführte Muster zu verwenden. Zugleich mit der Abschussliste hat die jagdausübungsberechtigte Person eine Aufstellung über den bezahlten Wildschaden des letzten Jagdjahres der Bezirksverwaltungsbehörde vorzulegen.
-(2) Das während des Jagdjahres erlegte, verendete oder gefallene Niederwild ist unverzüglich in einem Abschussbuch zu verzeichnen; in die Abschussliste sind die Jahressummen einzutragen.
+(Anm.: entfallen mit LGBl. Nr. 26/2017)
 
 ## § 90
-<!-- {"label":"§ 90","id":"LBG40006004","since":"2006-01-18","amended_by":"LGBl. Nr. 2/2006"} -->
+<!-- {"label":"§ 90","id":"LBG40019090","since":"2017-05-18","amended_by":"LGBl. Nr. 26/2017"} -->
 
 **§ 90**
 **Hegeschau; Bewertungsrichtlinien für Trophäen**
-(1) Die Bezirksverwaltungsbehörde hat zur Besprechung der jagdwirtschaftlichen Situation und zur Überprüfung der getätigten Abschüsse von Amts wegen einmal pro Jahr oder auf Antrag des Landesjagdverbandes durch Verordnung die Durchführung einer öffentlichen Hegeschau anzuordnen. Die Hegeschau ist vom Landesjagdverband zu veranstalten und kann den ganzen Verwaltungsbezirk oder auch nur Teile davon umfassen. Zur Hegeschau sind die Pächterinnen und Pächter in geeigneter Form einzuladen.
-(2) Die Erlegerinnen und Erleger trophäentragender Schalenwildstücke, mit Ausnahme von Schwarzwild, Muffelschafen und Gamskitzen, haben die Trophäen, bei Rot- und Rehwild auch den linken Unterkieferast, zur Hegeschau vorzulegen. Zu diesem Zweck haben sie die Trophäen und den Unterkieferast während des laufenden und des ihm folgenden Jagdjahres aufzubewahren. Hat die Erlegerin oder der Erleger eines Wildstückes, dessen Trophäe vorlagepflichtig ist, keinen Wohnsitz im Inland und besteht die Absicht, eine solche Trophäe ins Ausland zu verbringen, ist sie vorher der Bezirksjägermeisterin oder dem Bezirksjägermeister oder der von ihr oder ihm nominierten Vertretung vorzulegen und zu beurteilen. Ebenso sind Stopfpräparate vorzulegen.
-(3) Bei der Hegeschau ist der Gesamtabschuss nach Geschlechtergruppen und Altersklassen sowohl in den einzelnen Jagdgebieten als auch innerhalb des gesamten Bereiches nach biologischen und jagdwirtschaftlichen Gesichtspunkten durch den Landesjagdverband zu beurteilen und ist insbesondere auch die Wildschadensituation zu besprechen. Die vorgelegten Trophäen sind dauerhaft zu kennzeichnen.
-(4) Für die Beurteilung gemäß Abs. 3 hat der Landesjagdverband Bewertungsrichtlinien für Trophäen zu erlassen.
-(5) Nach Abschluss der Bewertung ist das Bewertungsergebnis der Bezirksverwaltungsbehörde mitzuteilen.
+(Anm.: entfallen mit LGBl. Nr. 26/2017)
 
 ## § 91
 <!-- {"label":"§ 91","id":"LBG40005138","since":"2005-02-01"} -->

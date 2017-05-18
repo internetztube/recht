@@ -1,0 +1,248 @@
+---
+title: "Burgenländische Wildstandregulierungsverordnung"
+short: "WILDSTANDREGULIERUNGSVERORDNUNG"
+type: "landesrecht"
+first_published: "LGBl. Nr. 26/2017"
+source_id: "20001125"
+country: "at"
+level: "burgenland"
+language: "de"
+language_status: "official"
+---
+
+# Burgenländische Wildstandregulierungsverordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"LBG40019061","since":"2017-05-18"} -->
+
+**§ 1**
+**Schusszeiten und Klasseneinteilung**
+(1) Folgende jagdbare Tiere dürfen außerhalb der nachstehend angeführten Schusszeiten weder verfolgt noch gefangen noch erlegt werden:
+| 1. | Haarwild: |
+| a) | Rotwild: |
+| Hirsche der Klassen I, II, III | vom 1. August bis 31. Dezember |
+| Schmaltiere und Schmalspießer des Rotwildes | vom 1. Mai bis 31. Dezember |
+| Tiere und Nachwuchsstücke | vom 1. August bis 31. Dezember |
+| b) | Rehwild: |
+| Rehböcke der Klasse I | vom 1. Mai bis 31. Oktober |
+| Rehböcke der Klasse II | vom 16. April bis 31. Oktober |
+| Schmalgeißen | vom 16. April bis 31. Dezember |
+| Rehgeißen und Nachwuchsstücke | vom 1. September bis 31. Dezember |
+| c) | Damwild: | vom 1. September bis 31. Dezember |
+| Schmaltiere des Damwildes | vom 1. Juni bis 31. Dezember |
+| d) | Muffelwild | vom 1. Mai bis 31. Dezember |
+| e) | Sikawild | vom 1. September bis 31. Dezember |
+| f) | Gamswild | vom 1. August bis 31. Dezember |
+| g) | Feldhase | vom 1. Oktober bis 31. Dezember |
+| h) | Baum- und Edelmarder | vom 1. Juli bis 31. März |
+| i) | Dachs | vom 1. Juni bis 31. Jänner |
+| 2. | Federwild: |
+| a) | Rebhuhn | vom 16. September bis 30. November |
+| b) | Fasane: |
+| Fasanhahn | vom 1. Oktober bis 15. Jänner |
+| Fasanhenne | vom 1. November bis 31. Dezember |
+| c) | Wachtel | vom 1. September bis 30. September |
+| d) | Wildtruthuhn: |
+| Wildtruthahn | vom 1. Mai bis 31. Mai und vom 1. November bis 31. Dezember |
+| Wildtruthenne | vom 1. November bis 31. Dezember |
+| e) | Wildtauben: |
+| Ringel- und Türkentaube | vom 16. August bis 15. April |
+| Turteltaube | vom 16. August bis 31. Oktober |
+| f) | Schnepfen: |
+| Waldschnepfe | vom 1. Oktober bis 31. Dezember |
+| Bekassine | vom 16. August bis 30. November |
+| g) | Wildgänse: |
+| Saatgans, Graugans und Kanadagans | vom 1. August bis 31. Jänner |
+| h) | Wildenten: |
+| Stockente, Krickente, Knäkente, Pfeifente, Schnatterente, Spießente, Löffelente, Tafelente, Reiherente und Schellente | vom 16. August bis 31. Dezember |
+| i) | Rallen: |
+| Blässhuhn | vom 16. August bis 31. Dezember |
+(2) Für männliches Haarwild (Abs. 1 Z 1) gilt folgende Klasseneinteilung:
+- 1. Rotwild
+  - a) Altersklasse I: Hirsche ab dem vollendeten 10. Lebensjahr;
+  - b) Altersklasse II: Hirsche im 5., 6., 7., 8., 9. und 10. Lebensjahr;
+  - c) Altersklasse III: Hirsche im 2. Lebensjahr (Schmalspießer) und Hirsche im 3. und 4. Lebensjahr.
+- 2. Rehwild
+  - a) Altersklasse I: Böcke ab dem vollendeten 2. Lebensjahr;
+  - b) Altersklasse II: Böcke im 2. Lebensjahr.
+- 3. Damwild
+  - a) Altersklasse I: Hirsche ab dem vollendeten 8. Lebensjahr;
+  - b) Altersklasse II: Hirsche im 5., 6., 7. und 8. Lebensjahr;
+  - c) Altersklasse III: Hirsche im 2., 3. und 4. Lebensjahr.
+- 4. Muffelwild
+  - a) Altersklasse I: Widder ab dem vollendeten 4. Lebensjahr;
+  - b) Altersklasse II: Widder im 2., 3. und 4. Lebensjahr.
+(3) Der Anfangs- und Schlusstag der Schusszeit wird in diese eingerechnet.
+(4) In der Schusszeit darf die Jagd auf die in Abs. 1 angeführten Tiere im Rahmen der jagdgesetzlichen Vorschriften ausgeübt werden.
+(5) Nachwuchsstücke des Schalenwildes mit Ausnahme des Schwarzwildes sind Stücke im ersten Lebensjahr, wobei hierfür als fiktiver Setztermin der 31. März anzusehen ist.
+(6) Rehböcke der Klasse II und Schmalgeißen des Rehwildes können zur Verhinderung von Schäden an Weinbaukulturen in diesen bereits ab 1. April erlegt werden. Über die geplanten Abschüsse in den Weinbaukulturen ist in der Zeit von 1. April bis 15. April die Bezirksverwaltungsbehörde vorab vom zuständigen Jagdleiter in Kenntnis zu setzen.
+
+## § 2
+<!-- {"label":"§ 2","id":"LBG40019062","since":"2017-05-18"} -->
+
+**§ 2**
+**Ganzjährig geschontes Wild; ganzjährig jagdbares Wild**
+(1) Folgende jagdbare Tiere dürfen während des ganzen Jahres weder verfolgt noch gefangen noch erlegt werden:
+- 1. Haarwild:
+  - a) Schalenwild
+    - aa) Schwarzwild (säugende Bache; eine Bache gilt solange als säugend, solange sie gestreifte Frischlinge führt)
+    - bb) Elchwild
+  - b) Raubwild
+    - aa) Braunbär
+    - bb) Luchs
+    - cc) Wolf
+    - dd) Fischotter
+    - ee) Wildkatze
+    - ff) Steppeniltis
+    - gg) Goldschakal
+- 2. Federwild:
+  - a) Trappen
+  - b) Auerwild
+  - c) Birkwild
+  - d) Haselwild
+  - e) Hohltaube
+  - f) Blässgans
+  - g) Rothalsgans
+  - h) Reiher
+  - i) Rallen (ausgenommen Blässhuhn)
+  - j) Kormoran
+  - k) Tag- und Nachtgreifvögel
+  - l) Kolkrabe
+  - m) Eichelhäher
+  - n) Aaskrähe
+  - o) Elster
+  - p) Doppelschnepfe
+(2) Folgende Tiere dürfen während des ganzen Jahres bejagt werden:
+- 1. Schwarzwild (ausgenommen säugende Bache)
+- 2. Wildkaninchen
+- 3. Waschbär
+- 4. Marderhund
+- 5. Fuchs
+- 6. Stein- und Hausmarder
+- 7. Waldiltis
+- 8. großes Wiesel oder Hermelin
+- 9. kleines Wiesel
+
+## § 3
+<!-- {"label":"§ 3","id":"LBG40019063","since":"2017-05-18"} -->
+
+**§ 3**
+**Ausnahmen**
+Soweit Maßnahmen, die der Wildstandregulierung in Naturschutzgebieten, Europaschutzgebieten, geschützten Landschaftsteilen und Nationalparken im Sinne des Burgenländischen Naturschutz- und Landschaftspflegegesetzes - NG 1990, LGBl. Nr. 27/1991, in der Fassung des Gesetzes LGBl. Nr. 20/2016, dienen, betroffen sind, werden diese Maßnahmen durch diese Verordnung nicht berührt.
+
+## § 4
+<!-- {"label":"§ 4","id":"LBG40019064","since":"2017-05-18"} -->
+
+**§ 4**
+**Nachweise beim Verkehr mit Eiern von Federwild; Nachweis von Herkunft und Aufzuchtzweck**
+(1) Der Nachweis der Herkunft und des Aufzuchtzweckes von in Verkehr gesetzten Eiern des Federwildes hat zu enthalten:
+- 1. Name und Wohnort der Eigentümerin oder des Eigentümers des Federwildes,
+- 2. Standort des Betriebes, in dem das Federwild gehalten wird,
+- 3. Art des Federwildes,
+- 4. Tag, an dem die Eier in Verkehr gesetzt wurden,
+- 5. Name und Wohnort der Empfängerin oder des Empfängers,
+- 6. Ort und Zweck der Aufzucht.
+(2) Als Aufzuchtzweck gilt die künstliche Nachzucht von Federwild für Bestandsaufstockung oder für wildbiologische Forschungsvorhaben.
+
+## § 5
+<!-- {"label":"§ 5","id":"LBG40019065","since":"2017-05-18"} -->
+
+**§ 5**
+**Aufzeichnungen**
+(1) Die Eigentümerin oder der Eigentümer des Federwildes hat über die Inverkehrsetzung von Eiern des Federwildes Aufzeichnungen zu führen und hierüber dem Burgenländischen Landesjagdverband jährlich Meldung zu erstatten.
+(2) Über Verlangen ist Organen der Bezirksverwaltungsbehörde Einsicht in die Aufzeichnungen zu gewähren.
+
+## § 6
+<!-- {"label":"§ 6","id":"LBG40019066","since":"2017-05-18"} -->
+
+**§ 6**
+**Inhalt des Abschussplanes für Rehwild**
+(1) Der von den Jagdausübungsberechtigten gemäß § 82 Abs. 2 Burgenländisches Jagdgesetz 2017, LGBl. Nr. 24/2017, zu erstellende Abschussplan ist der Bezirksverwaltungsbehörde, in deren Bereich das Jagdgebiet zur Gänze oder zum größten Teil liegt, in fünffacher Ausfertigung bis spätestens 1. Februar des ersten, vierten und siebten Jagdjahres der jeweiligen Jagdperiode vorzulegen.
+(2) Für die Erstellung des Abschussplanes ist ausschließlich das in der Anlage 1 angeführte Muster zu verwenden und in jeder der fünf an die Bezirksverwaltungsbehörde zu übermittelnden Ausfertigungen des Abschussplanes die Richtigkeit der darin enthaltenen Angaben durch eigenhändige Unterschrift zu bescheinigen.
+(3) Die Aufgliederung des Rehwildes in der Abschussplanung ist in Böcke der Klasse I und II, Geißen und Kitze vorzunehmen. Hinsichtlich der zur Kenntnisnahme vorgelegten Abschusspläne oder des von der Behörde verfügten Abschusses sind die Bestimmungen des § 82 Abs. 5 Burgenländisches Jagdgesetz 2017, LGBl. Nr. 24/2017, anzuwenden.
+(4) Sind beim Rehwild die Voraussetzungen des § 82 Abs. 5 Burgenländisches Jagdgesetz 2017, LGBl. Nr. 24/2017, nicht gegeben, so ist zur Herstellung eines ausgeglichenen Geschlechterverhältnisses die erforderliche Verteilung der einzelnen Kategorien für den Abschuss zu verfügen.
+
+## § 7
+<!-- {"label":"§ 7","id":"LBG40019067","since":"2017-05-18"} -->
+
+**§ 7**
+**Wildstandregulierung bei Rot-, Muffel- und Damwild**
+(1) Die Verfügung des Abschussplanes ist in Anpassung an den ermittelten Wildstand, an den daraus zu erwartenden Zuwachs und unter Rücksichtnahme auf den für das betreffende Jagdgebiet anzustrebenden Wildstand zu erteilen. Die Ermittlung des Wildstandes kann durch Erhebungen oder auch auf Grund von Rückschlüssen auf die erfolgten Abschüsse der letzten drei Jahre erfolgen. Bei den der Verfügung zugrunde zu legenden Erwägungen sind insbesondere auch das im Jagdgebiet bestehende Geschlechterverhältnis sowie die dem Wildstand durch Wildseuchen, Naturkatastrophen oder sonstige Ursachen bereits zugefügten oder drohenden Verluste zu berücksichtigen. Ist auf Grund eines forstlichen, landwirtschaftlichen oder jagdfachlichen Gutachtens eine Anpassung des Wildstandes oder ein Ausgleich des Geschlechterverhältnisses notwendig, ist dafür ein mehrjähriger Zeitraum vorzusehen. Anzustreben ist ein Geschlechterverhältnis 1 : 1 und ein biologisch günstiger Altersklassenaufbau.
+(2) Die Trophäen tragenden Wildstücke sind bei Rot- und Damwild in die Altersklassen I, II und III und bei Muffelwild, ausgenommen Muffelschafe, in die Altersklassen I und II im Sinne des § 1 Abs. 2 aufzugliedern.
+(3) Bei Rot-, Muffel- und Damwild gilt als kleinste Planungseinheit der Hegering. Auf einen allenfalls den Hegering überschreitenden Lebensraum des Rotwildes ist Bedacht zu nehmen.
+(4) Bei Vorliegen eines Geschlechterverhältnisses 1 : 1 und eines biologisch günstigen Altersklassenaufbaus sind bei Rotwild folgende Hundertsätze zu verfügen:
+- 1. 30% Hirsche, wobei die Aufteilung der Altersklassen folgendermaßen zu erfolgen hat:
+  - a) Altersklasse I: höchstens 30%;
+  - b) Altersklasse II: höchstens 20%;
+  - c) Altersklasse III: mindestens 50%, wobei der Anteil der Schmalspießer in dieser Klasse mindestens 30% betragen sollte.
+Keinesfalls dürfen in der Klasse II mehr Hirsche als in der Klasse I zum Abschuss verfügt werden.
+- 2. 30% Tiere;
+- 3. 40% Nachwuchsstücke.
+(5) Sind beim Rotwild die Voraussetzungen gemäß Abs. 4 nicht gegeben, so ist zur Herstellung eines ausgeglichenen Geschlechterverhältnisses der Ab- oder Zuschlag für den aus dem jeweiligen Tierbestand errechneten Abschuss zu ermitteln. Um diese Stückzahl ist der Abschuss bei den Hirschen oder Tieren zu vermindern oder erhöhen. Bei Zielvorgaben, welche:
+- 1. den Bestand vermehren sollen, ist der aus dem Tierbestand errechnete Abschuss dem Geschlechterverhältnis entsprechend zu vermindern;
+- 2. den Hirschbestand an den Tierbestand angleichen, ist der jährliche Hirschabschuss in jenem Ausmaß zu verringern oder erhöhen, welcher aus der Differenz der beiden Geschlechter geteilt durch den Ausgleichszeitraum resultiert;
+- 3. einen Ausgleich des Geschlechterverhältnisses bei gleich bleibendem Bestand anstreben, ist der jährliche Hirschabschuss in jenem Ausmaß zu verringern, welcher aus der halben Differenz der beiden Geschlechter geteilt durch den Ausgleichszeitraum resultiert. Der Tierabschuss ist um dieses Ausmaß zu vermehren;
+- 4. eine allgemeine Bestandsreduktion anstreben, ist der aus dem Tierbestand errechnete Abschuss im notwendigen Ausmaß bei den Tieren zu vermehren.
+(6) Zur Herstellung einer Abs. 4 entsprechenden Altersklassenstruktur bei den Hirschen ist der aus dem Tierbestand errechnete Abschuss in jener Altersklasse zu vermindern oder ersatzlos zu streichen, in welcher Defizite im Bestand auftreten.
+(7) Für Damwild sind die Bestimmungen wie bei Rotwild sinngemäß anzuwenden.
+(8) Bei Vorliegen eines Geschlechterverhältnisses 1 : 1 und eines biologisch günstigen Altersklassenaufbaus sind bei Muffelwild folgende Hundertsätze zu verfügen:
+- 1. 30% Widder, wobei die Aufteilung der Widder in den Altersklassen so zu erfolgen hat, dass nicht mehr Widder in der Klasse II als in der Klasse I zum Abschuss verfügt werden;
+- 2. 30% Schafe;
+- 3. 40% Nachwuchsstücke.
+(9) Liegt die angestrebte Wilddichte, Geschlechterverteilung, Altersstruktur und räumliche Wildverteilung in der Planungseinheit bei Rot-, Dam- oder Muffelwild nicht vor, so sind die zu verfügenden Abschüsse für die jeweiligen Kategorien in der Form anzupassen, dass ein qualitativ guter, der Größe und den Äsungsverhältnissen des Jagdgebietes angepasster und den Interessen der Land- und Forstwirtschaft nicht widersprechender Wildstand erreicht wird.
+(10) Die Abschusszahlen für die Planung und Verfügung sind auf kaufmännische Art auf ganze Zahlen zu runden.
+
+## § 8
+<!-- {"label":"§ 8","id":"LBG40019068","since":"2017-05-18"} -->
+
+**§ 8**
+**Erfüllung des Abschussplanes**
+(1) Die genehmigten und verfügten Abschusspläne sind in Zahl und Gliederung zu erfüllen (§ 84 Abs. 1 Burgenländisches Jagdgesetz 2017, LGBl. Nr. 24/2017). Jede Unterschreitung des Abschussplanes bei den vorgegebenen Mindestabschüssen ist zu begründen und bei der Erstellung der darauffolgenden Abschusspläne zu berücksichtigen.
+(2) Die oder der Jagdausübungsberechtigte ist für die Erfüllung der Abschusspläne verantwortlich. Ihr oder ihm obliegt es auch, sowohl die Jagdschutzorgane als auch ihre oder seine Jagdgäste dementsprechend zu unterrichten und anzuweisen.
+(3) Im Rehwild-Abschussplanformular (Anlage 1) hat die oder der Jagdausübungsberechtigte eine Aufstellung über den bezahlten Wildschaden der letzten drei Jahre der Bezirksverwaltungsbehörde vorzulegen.
+(4) Beim Rotwild schließt die Erfüllung der Gesamtabschusszahl an Trophäenträger den Abschuss weiterer Trophäenträger des Rotwildes in den übrigen Jagdgebieten mit gemeinsam verfügtem Abschuss aus, wobei so lange möglich, eine etwaige Übererfüllung (zB Fehlabschüsse, Fallwild) einer Klasse in der nächstälteren Klasse anzurechnen ist.
+(5) Um eine vollständige Abschussplanung bei den Hirschen des Rotwildes in allen Altersklassen zu gewährleisten, hat die Bezirksverwaltungsbehörde in der Verfügung des Abschussplanes auszusprechen, in welcher Form und in welchem Zeitraum während des Jagdjahres die Bewertung der Trophäenträger der Klasse I und II des Rotwildes zu erfolgen hat.
+
+## § 9
+<!-- {"label":"§ 9","id":"LBG40019069","since":"2017-05-18"} -->
+
+**§ 9**
+**Abschussliste; Abschussbuch**
+(1) Zur Führung der Abschussliste (§ 85 Burgenländisches Jagdgesetz 2017, LGBl. Nr. 24/2017) ist ausschließlich das in Anlage 2 angeführte Muster zu verwenden. Zugleich mit der Abschussliste hat der oder die Jagdausübungsberechtigte eine Aufstellung über den bezahlten Wildschaden des letzten Jagdjahres der Bezirksverwaltungsbehörde vorzulegen.
+(2) Das während des Jagdjahres erlegte, verendete oder gefallene Niederwild ist unverzüglich in einem Abschussbuch zu verzeichnen; in die Abschussliste sind die Jahressummen einzutragen.
+
+## § 10
+<!-- {"label":"§ 10","id":"LBG40019070","since":"2017-05-18"} -->
+
+**§ 10**
+**Hegeschau; Bewertungsrichtlinien für Trophäen**
+(1) Die Bezirksverwaltungsbehörde hat zur Besprechung der jagdwirtschaftlichen Situation und zur Überprüfung der getätigten Abschüsse der trophäentragenden Stücke von Amts wegen einmal pro Jahr oder auf Antrag des Burgenländischen Landesjagdverbandes durch Verordnung die Durchführung einer öffentlichen Hegeschau anzuordnen. Die Hegeschau ist vom Burgenländischen Landesjagdverband zu veranstalten und kann den ganzen Verwaltungsbezirk oder auch nur Teile davon umfassen. Zur Hegeschau sind die Jagdausübungsberechtigten in geeigneter Form einzuladen.
+(2) Die Erlegerinnen und Erleger trophäentragender Schalenwildstücke, mit Ausnahme von Schwarzwild haben die Trophäen und den linken Unterkieferast ausgekocht, unverfälscht und nicht montiert, vorzulegen, bei Rot- und Damwild ist die Trophäe mit dem Oberkiefer vorzulegen. Bei den Böcken des Rehwildes der Klasse II ist die Vorlage des linken Unterkieferastes nicht erforderlich. Zu diesem Zweck haben sie die Trophäen und den Unterkieferast während des laufenden und des ihm folgenden Jagdjahres aufzubewahren. Bei Stopfpräparaten hat die Bewertung vor Beginn der Präparation zu erfolgen.
+(3) Bei der Hegeschau ist der Gesamtabschuss nach Geschlechtergruppen und Altersklassen sowohl in den einzelnen Jagdgebieten als auch innerhalb des gesamten Bereiches nach biologischen und jagdwirtschaftlichen Gesichtspunkten zu beurteilen und ist insbesondere auch die Wildschadensituation zu besprechen. Die vorgelegten Trophäen sind dauerhaft zu kennzeichnen.
+(4) Grundlage für die Bewertung sind in erster Linie die Gebissmerkmale (Zahnausbildung und Zahnabnutzung), die Verknöcherungsmerkmale am Schädel und weitere Merkmale an Kopf und Gebiss, die auf das Alter schließen lassen.
+(5) Nach Abschluss der Bewertung sind Abschüsse, die nicht der Verfügung oder dem genehmigten Abschuss entsprechen (Fehlabschüsse), der Bezirksverwaltungsbehörde mit einem Gutachten zur Kenntnis zu bringen.
+
+## § 11
+<!-- {"label":"§ 11","id":"LBG40019071","since":"2017-05-18"} -->
+
+**§ 11**
+**Übergangsbestimmungen**
+Abschusspläne und Abschussverfügungen für das beim Inkrafttreten der Verordnung laufende Jagdjahr behalten ihre Gültigkeit.
+
+## § 12
+<!-- {"label":"§ 12","id":"LBG40019072","since":"2017-05-18"} -->
+
+**§ 12**
+**Inkrafttreten; Außerkrafttreten**
+(1) Diese Verordnung sowie die Anlagen 1 und 2 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(2) Die §§ 76 bis 90 der Bgld. Jagdverordnung, LGBl. Nr. 23/2005, in der Fassung der Verordnung LGBl. Nr. 3/2016, treten mit dem der Kundmachung folgenden Tag außer Kraft.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"LBG40019074","since":"2017-05-18"} -->
+
+**Anlage 1**
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"LBG40019075","since":"2017-05-18"} -->
+
+**Anlage 2**
