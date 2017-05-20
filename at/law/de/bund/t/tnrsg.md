@@ -51,12 +51,13 @@ language_status: "official"
 - 12. „Versandhandel“ (Fernabsatz) Versand und Lieferung von Tabakerzeugnissen und verwandten Erzeugnissen insbesondere durch Herstellerinnen bzw. Hersteller, Importeurinnen bzw. Importeure, Händlerinnen bzw. Händler an Verbraucherinnen bzw. Verbraucher.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40181070","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40181083","since":"2017-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
 
 **Verbot des Inverkehrbringens**
-§ 2. (1) Das Inverkehrbringen von Tabakerzeugnissen,
-- 1. die den §§ 3 bis 7 oder auf ihrer Grundlage erlassenen Verordnungen nicht entsprechen oder
-- 2. die für einen anderen oralen Gebrauch als den im Rauchen oder Kauen bestehenden bestimmt sind,
+§ 2. (1) Das Inverkehrbringen von
+- 1. Tabakerzeugnissen und verwandten Erzeugnissen, die den §§ 4 bis 10e oder nach diesem Bundesgesetz erlassenen Verordnungen nicht entsprechen oder
+- 2. Tabak zum oralen Gebrauch oder
+- 3. Kautabak
 ist verboten.
 (2) Eine Zigarettenpackung muss mindestens 20 Zigaretten enthalten.
 (3) Verbote des In-Verkehr-Bringens von Tabakerzeugnissen auf Grund anderer Rechtsvorschriften bleiben unberührt.
