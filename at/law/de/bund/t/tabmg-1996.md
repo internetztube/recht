@@ -13,14 +13,14 @@ language_status: "official"
 # Tabakmonopolgesetz 1996
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40174270","since":"2015-10-01","amended_by":"BGBl. I Nr. 111/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40190049","since":"2017-05-20","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **1. Allgemeines**
 **Gegenstände des Tabakmonopols**
 § 1. (1) Tabakerzeugnisse im Sinne des Abs. 2 sind im Monopolgebiet nach den Bestimmungen dieses Bundesgesetzes dem Bund als Monopolgegenstände vorbehalten.
 (2) Tabakerzeugnisse im Sinne dieses Bundesgesetzes sind:
 - 1. Tabakwaren im Sinne des § 2 des Tabaksteuergesetzes 1995, BGBl. Nr. 704/1994;
-- 2. Kau- und Schnupftabake, auch wenn sie nur zum Teil aus Tabak bestehen.
+- 2. Schnupftabake, auch wenn sie nur zum Teil aus Tabak bestehen.
 (Anm.: Abs. 2a bis 2c aufgehoben durch VfGH, BGBl. I Nr. 111/2015)
 (3) Monopolgebiet im Sinne dieses Bundesgesetzes ist das Bundesgebiet, ausgenommen das Gebiet der Ortsgemeinden Jungholz (Tirol) und Mittelberg (Vorarlberg).
 (4) Drittstaat im Sinne dieses Bundesgesetzes ist ein Gebiet außerhalb des Gebietes der Europäischen Gemeinschaft.
