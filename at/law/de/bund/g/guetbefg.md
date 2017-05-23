@@ -268,10 +268,10 @@ durch Verordnung verbindliche Tarife, die die durchschnittlichen Gesamtkosten un
 § 16. Die Güterbeförderungsunternehmer haben dem Fachverband für das Güterbeförderungsgewerbe alle Auskünfte zu erteilen, die zur Überprüfung der Einhaltung der Tarife notwendig sind, und ihm nach vorangehender Ankündigung Einsicht in alle erforderlichen Aufzeichnungen des Unternehmens zu gewähren.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40073444","since":"2006-02-17","amended_by":"BGBl. I Nr. 23/2006"} -->
+<!-- {"label":"§ 17","id":"NOR40193098","since":"2017-05-23","amended_by":"BGBl. I Nr. 62/2017"} -->
 
-§ 17. (1) Der Unternehmer hat dafür zu sorgen, dass in jedem zur gewerbsmäßigen Beförderung von Gütern verwendeten Kraftfahrzeug während der gesamten Beförderung ein Begleitpapier oder ein sonstiger Nachweis mitgeführt wird, in dem das beförderte Gut, der Be- und Entladeort und der Auftraggeber angegeben werden.
-(2) Der Lenker hat das Begleitpapier oder den sonstigen Nachweis nach Abs. 1 während der gesamten Beförderung mitzuführen und den Aufsichtsorganen auf Verlangen auszuhändigen.
+§ 17. (1) Der Unternehmer hat dafür zu sorgen, dass in jedem zur gewerbsmäßigen Beförderung von Gütern verwendeten Kraftfahrzeug während der gesamten Beförderung Belege in elektronischer oder Papierform an den Lenker ausgehändigt, während der Beförderung mitgeführt und auf Verlangen den Aufsichtsorganen ausgehändigt werden, aus denen das beförderte Gut, der Be- und Entladeort und der Auftraggeber ersichtlich sind.
+(2) Der Lenker hat die Belege nach Abs. 1 während der gesamten Beförderung mitzuführen und den Aufsichtsorganen auf Verlangen auszuhändigen; Belege in elektronischer Form müssen dabei ohne Zutun des Aufsichtsorgans lesbar sein.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40147545","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
@@ -373,11 +373,11 @@ bereits abgelaufen ist vor einer Wiederaufnahme der Tätigkeit eine Weiterbildun
 (8) Zuständige Behörde für den Informationsaustausch gemäß den in § 22 genannten Bestimmungen ist jene Behörde, die das zugrundeliegende Verfahren geführt hat.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40073446","since":"2006-02-17","amended_by":"BGBl. I Nr. 23/2006"} -->
+<!-- {"label":"§ 21","id":"NOR40193099","since":"2017-05-23","amended_by":"BGBl. I Nr. 62/2017"} -->
 
 § 21. An der Vollziehung dieses Bundesgesetzes, von unmittelbar anwendbaren Vorschriften der Europäischen Union über den Güterverkehr auf der Straße sowie von Abkommen mit Staatengemeinschaften über den grenzüberschreitenden Güterverkehr mit Kraftfahrzeugen durch die Bezirksverwaltungsbehörde, den Landeshauptmann sowie den Bundesminister für Verkehr, Innovation und Technologie haben die Aufsichtsorgane mitzuwirken; es sind dies
 - 1. die Organe der Straßenaufsicht (§ 97 StVO), ausgenommen die Organe der Bundespolizei, sowie
-- 2. in Wahrnehmung der ihnen sonst obliegenden Aufgaben die Organe der Bundespolizei und die Zollorgane.
+- 2. in Wahrnehmung der ihnen sonst obliegenden Aufgaben die Organe der Bundespolizei, die Zollorgane sowie die Organe der Abgabenbehörden.
 Die Aufsichtsorgane unterstehen dabei in fachlicher Hinsicht der jeweils zuständigen Behörde.
 
 ## § 21a
@@ -393,7 +393,7 @@ Die Aufsichtsorgane unterstehen dabei in fachlicher Hinsicht der jeweils zustän
 § 22. Über Art. 24 Verordnung (EG) Nr. 1071/09 und Art. 11 Verordnung (EG) Nr. 1072/09 hinausgehende gegenseitige Amts- und Rechtshilfeabkommen bleiben aufrecht.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40147539","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 23","id":"NOR40193100","since":"2017-05-23","amended_by":"BGBl. I Nr. 62/2017"} -->
 
 **ABSCHNITT VII**
 **Strafbestimmungen**
@@ -405,14 +405,14 @@ Die Aufsichtsorgane unterstehen dabei in fachlicher Hinsicht der jeweils zustän
 - 5. die gemäß § 12 festgelegten Tarife nicht einhält;
 - 6. § 9 Abs. 1 oder 3 zuwiderhandelt;
 - 7. andere als die in Z 1 bis 6 genannten Gebote oder Verbote dieses Bundesgesetzes oder der aufgrund dieses Bundesgesetzes erlassenen Verordnungen nicht einhält;
-- 8. nicht dafür sorgt, dass die gemäß der Verordnung (EG) Nr. 1072/09 erforderlichen Gemeinschaftslizenzen oder Fahrerbescheinigungen mitgeführt werden;
+- 8. nicht dafür sorgt, dass die gemäß der Verordnung (EG) Nr. 1072/09 erforderlichen Gemeinschaftslizenzen oder Fahrerbescheinigungen oder Art. 8 Abs. 3 der Verordnung (EG) Nr. 1072/09 entsprechende Belege an den Lenker ausgehändigt, während der Beförderung mitgeführt und auf Verlangen den Aufsichtsorganen ausgehändigt werden;
 - 9. Bestimmungen gemäß der Verordnung (EG) Nr. 1071/09 und der Verordnung (EG) Nr. 1072/09 verletzt;
 - 10. einen von einer nicht gemäß § 9 Abs. 9 ermächtigten Stelle programmierten Umweltdatenträger benützt.
 (2) Eine Verwaltungsübertretung begeht, die mit einer Geldstrafe bis zu 726 Euro zu ahnden ist, wer als Lenker
 - 1. § 6 Abs. 3 oder 4 zuwiderhandelt;
 - 2. § 9 Abs. 2 zuwiderhandelt;
 - 3. andere als die in Z 1 und 2 genannten Gebote oder Verbote dieses Bundesgesetzes oder der aufgrund dieses Bundesgesetzes erlassenen Verordnungen nicht einhält;
-- 4. eine gemäß der Verordnung (EG) Nr. 1072/09 erforderliche Gemeinschaftslizenz und Fahrerbescheinigung nicht mitführt oder auf Verlangen den Kontrollorganen nicht vorweist;
+- 4. eine gemäß der Verordnung (EG) Nr. 1072/09 erforderliche Gemeinschaftslizenz und Fahrerbescheinigung oder Art. 8 Abs. 3 der Verordnung (EG) Nr. 1072/09 entsprechende Belege nicht mitführt oder auf Verlangen den Aufsichtsorganen nicht aushändigt;
 - 5. sonstige Bestimmungen gemäß der Verordnung (EG) Nr. 1071/09 oder der Verordnung (EG) Nr. 1072/09 oder anderer unmittelbar anwendbarer Vorschriften der Europäischen Union über den Güterverkehr auf der Straße verletzt, sofern dies nicht nach anderen Vorschriften zu bestrafen ist.
 (3) Strafbar nach Abs. 1 Z 3, Z 6 oder Z 8 ist ein Unternehmer auch dann, wenn er die in §§ 7 bis 9 genannten Verpflichtungen oder die in der Verordnung (EG) Nr. 1072/09 normierten Gebote und Verbote im Ausland verletzt. Örtlich zuständig ist diesfalls jene Behörde, in deren Sprengel der Lenker im Zuge einer Straßenkontrolle betreten wird, sonst jene Behörde, in deren Sprengel der Grenzübertritt in das Bundesgebiet erfolgte. Stellt die Übertretung zugleich einen schwersten Verstoß gemäß Anhang IV der Verordnung (EG) Nr. 1071/09 dar, ist die zuständige Behörde des Niederlassungsmitgliedstaates davon zu verständigen.
 (4) Bei Verwaltungsübertretungen gemäß Abs. 1 Z 1 und 2 sowie Z 5 bis 7 hat die Geldstrafe mindestens 363 Euro zu betragen. Bei Verwaltungsübertretungen gemäß Abs. 1 Z 3 und Z 8 bis 10 sowie bei Verwaltungsübertretungen gemäß § 366 Abs. 1 Z 1 der GewO 1994 hat die Geldstrafe mindestens 1 453 Euro zu betragen.
