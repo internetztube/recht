@@ -160,18 +160,19 @@ Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, §
 (4) Für Anhänger, die von mehrspurigen Kraftfahrzeugen gezogen werden, deren höchstes zulässiges Gesamtgewicht nicht mehr als 3,5 Tonnen beträgt, und für Beiwagen einspuriger Kraftfahrzeuge ist keine zeitabhängige Maut zu entrichten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40180767","since":"2016-06-09","amended_by":"BGBl. I Nr. 38/2016"} -->
+<!-- {"label":"§ 11","id":"NOR40193135","since":"2017-05-23","amended_by":"BGBl. I Nr. 65/2017"} -->
 
 **Mautentrichtung**
-§ 11. (1) Die zeitabhängige Maut ist vor der Benützung von Mautstrecken durch Anbringen einer Mautvignette am Fahrzeug zu entrichten.
+§ 11. (1) Die zeitabhängige Maut ist vor der Benützung von Mautstrecken durch Anbringen einer Klebevignette am Fahrzeug oder durch Registrierung des Kennzeichens des Fahrzeugs im Mautsystem der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft (digitale Vignette) zu entrichten.
 (2) Die Jahresvignette hat eine Gültigkeit von einem Kalenderjahr und berechtigt zur Benützung aller Mautstrecken auch im Dezember des Vorjahres und im Jänner des Folgejahres. Die Zweimonatsvignette berechtigt zur Benützung aller Mautstrecken im Zeitraum von zwei Monaten. Die Gültigkeit endet mit Ablauf jenes Tages, der durch sein Tagesdatum dem ersten Gültigkeitstag entspricht. Fehlt dieser Tag im zweiten Monat, so endet die Gültigkeit mit Ablauf des letzten Tages dieses Monats. Die Zehntagesvignette berechtigt zur Benützung aller Mautstrecken während zehn aufeinanderfolgender Kalendertage.
-(3) Das Mitführen der Vignette an Stelle der Anbringung am Fahrzeug ist zulässig:
+(3) Das Mitführen der Klebevignette an Stelle der Anbringung am Fahrzeug ist zulässig:
 - 1. bei mehrspurigen Kraftfahrzeugen, die typengenehmigt ohne Windschutzscheibe ausgestattet sind;
 - 2. für Zweimonatsvignetten bei Kraftfahrzeugen, die Probefahrt- oder Überstellungskennzeichen führen
 (Anm.: Z 3 aufgehoben durch BGBl. I Nr. 38/2016)
-(4) Wenn die Mautvignette zerstört wird, ist vor der nächsten Benützung von Mautstrecken eine Ersatzvignette am Fahrzeug anzubringen.
-(5) Die näheren Bestimmungen über die Beschaffenheit der Mautvignetten, über ihre Anbringung an den Fahrzeugen und über das Mitführen der Mautvignetten an Stelle der Anbringung sind in der Mautordnung zu treffen.
-(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 38/2016
+(4) Wird eine am Fahrzeug angebrachte Klebe-Jahresvignette infolge Scheibenbruchs, Zerstörung des Fahrzeuges oder aus vergleichbaren Gründen unbrauchbar, so ist der Zulassungsbesitzer zum Bezug einer Ersatzklebevignette oder zur Registrierung des Kennzeichens des Fahrzeuges im Mautsystem (digitale Jahresvignette) berechtigt. Die Ersatzklebevignette ist vor der nächsten Benützung von Mautstrecken auf dem Fahrzeug anzubringen. Die Registrierung muss vor der nächsten Benützung von Mautstrecken erfolgt sein.
+(5) Wird eine digitale Jahresvignette infolge Diebstahls des Fahrzeuges, Verlegung des dauernden Standorts in den örtlichen Wirkungsbereich einer anderen Behörde oder aus vergleichbaren Gründen unbrauchbar, so ist der Zulassungsbesitzer berechtigt, die Umregistrierung der digitalen Jahresvignette auf das ihm neu zugewiesene Kennzeichen zu beantragen. Die Umregistrierung muss vor der nächsten Benützung von Mautstrecken erfolgt sein.
+(6) Die näheren Bestimmungen über die Beschaffenheit der Klebevignetten, über ihre Anbringung an den Fahrzeugen, über das Mitführen der Klebevignetten an Stelle der Anbringung, über Ersatzklebevignetten, über die Registrierung des Kennzeichens des Fahrzeugs im Mautsystem und über die Umregistrierung digitaler Jahresvignetten sind in der Mautordnung zu treffen. Die Mautordnung kann vorsehen, dass die Umregistrierung bedingt erfolgt und nach Ablauf einer in der Mautordnung vorgesehenen Frist wieder erlischt, falls der Zulassungsbesitzer die erforderlichen Nachweise für das Vorliegen der Voraussetzungen für die Umregistrierung nicht fristgerecht erbringt.
+(7) Für den Erwerb einer digitalen Vignette im Wege des Fernabsatzes ist die Bekanntgabe des Kennzeichens und des Zulassungsstaates des Fahrzeugs, der für den unbaren Zahlungsverkehr notwendigen Daten sowie einer E-Mail-Adresse erforderlich.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40180768","since":"2016-06-09","amended_by":"BGBl. I Nr. 38/2016"} -->
@@ -184,26 +185,26 @@ Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, §
 Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, § 8c Abs. 8, § 9 Abs. 2, 6 und 13, § 12 Abs. 1 und 3, § 13 Abs. 1, 1b und 10, § 31 Abs. 1 und § 38 Z 1 und 6 wird jeweils die Wortfolge „Der/der Bundesminister für Verkehr, Innovation und Technologie“ durch die Wortfolge „Die/die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie“ ersetzt, ...“. Die Wortfolge „Der/der Bundesminister für Verkehr, Innovation und Technologie“ gibt es im Gesetzestext nicht. Die Anweisung konnte daher nicht durchgeführt werden.)
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40180769","since":"2016-06-09","amended_by":"BGBl. I Nr. 38/2016"} -->
+<!-- {"label":"§ 13","id":"NOR40193136","since":"2017-05-23","amended_by":"BGBl. I Nr. 65/2017"} -->
 
 **Ausnahmen und Erleichterungen**
 § 13. (1) Der Bundesminister für Verkehr, Innovation und Technologie kann im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung Fahrzeuge, deren Verwendung im öffentlichen Interesse gelegen ist, von der Pflicht zur Entrichtung der zeitabhängigen Maut ausnehmen, sofern die Wirtschaftlichkeit und die zuverlässige Abwicklung der Mauteinhebung nicht beeinträchtigt werden.
-(2) Das Bundesamt für Soziales und Behindertenwesen hat auf Antrag behinderten Menschen, die im Inland ihren Wohnsitz oder gewöhnlichen Aufenthalt haben und auf die zumindest ein mehrspuriges Kraftfahrzeug mit einem höchsten zulässigen Gesamtgewicht von nicht mehr als 3,5 Tonnen zugelassen wurde, soweit sie im Besitz eines Behindertenpasses gemäß § 40 Bundesbehindertengesetz, BGBl. Nr. 283/1990, sind, in dem eine dauernde starke Gehbehinderung, die Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauernder Gesundheitsschädigung oder wegen dauerhafter Mobilitätseinschränkung aufgrund einer Behinderung oder die Blindheit eingetragen sind, eine Jahresvignette für ein Kraftfahrzeug der genannten Kategorie kostenlos zur Verfügung zu stellen. Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, zu diesem Zweck einen Behindertenpass auch behinderten Menschen auszustellen, die nicht dem in § 40 Abs. 1 Z 1 bis 5 Bundesbehindertengesetz angeführten Personenkreis angehören. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat dem Bundesamt für Soziales und Behindertenwesen die erforderliche Anzahl an Jahresvignetten für das jeweils folgende Kalenderjahr zu überlassen.
+(2) Das Bundesamt für Soziales und Behindertenwesen (Sozialministeriumservice) hat auf Antrag behinderten Menschen, die im Inland ihren Wohnsitz oder gewöhnlichen Aufenthalt haben und auf die zumindest ein mehrspuriges Kraftfahrzeug mit einem höchsten zulässigen Gesamtgewicht von nicht mehr als 3,5 Tonnen zugelassen wurde, soweit sie im Besitz eines Behindertenpasses gemäß § 40 Bundesbehindertengesetz, BGBl. Nr. 283/1990, sind, in dem eine dauernde starke Gehbehinderung, die Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauernder Gesundheitsschädigung oder wegen dauerhafter Mobilitätseinschränkung aufgrund einer Behinderung oder die Blindheit eingetragen sind (Anspruchsberechtigten), eine Jahresvignette für ein Kraftfahrzeug der genannten Kategorie kostenlos zur Verfügung zu stellen, und zwar entweder durch Übermittlung einer Klebe-Jahresvignette oder für 2019 und die Folgejahre auf Antrag dadurch, dass eine Registrierung des vom Antragsteller angegebenen Kennzeichens eines Kraftfahrzeugs im Mautsystem der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft veranlasst wird (digitale Jahresvignette). Das Bundesamt für Soziales und Behindertenwesen (Sozialministeriumservice) ist ermächtigt, zu diesem Zweck einen Behindertenpass auch behinderten Menschen auszustellen, die nicht dem in § 40 Abs. 1 Z 1 bis 5 Bundesbehindertengesetz angeführten Personenkreis angehören. Das Bundesamt für Soziales und Behindertenwesen (Sozialministeriumservice) hat Anspruchsberechtigten, die die Zurverfügungstellung einer für das Jahr 2018 gültigen digitalen Jahresvignette beantragt haben, einen Registrierungscode zu übermitteln. Wird eine Klebe-Jahresvignette in den Fällen des § 11 Abs. 4 unbrauchbar, so hat die Autobahnen- und Schnellstraßen- Finanzierungs- Aktiengesellschaft Anspruchsberechtigten den von ihnen entrichteten Aufwandersatz für die Abgabe der Ersatzklebevignette zurückzuerstatten. Wird eine im Jahr 2018 gültige digitale Jahresvignette gemäß § 11 Abs. 5 umregistriert, so hat die Autobahnen- und Schnellstraßen- Finanzierungs- Aktiengesellschaft Anspruchsberechtigten den von ihnen entrichteten Aufwandersatz für die Umregistrierung zurückzuerstatten. Wird eine im Jahr 2019 und in den Folgejahren gültige digitale Jahresvignette in den Fällen des § 11 Abs. 5 unbrauchbar, so hat das Bundesamt für Soziales und Behindertenwesen (Sozialministeriumservice) auf Antrag kostenlos die Umregistrierung auf das neu zugewiesene Kennzeichen bei der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft zu veranlassen. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat dem Bundesamt für Soziales und Behindertenwesen (Sozialministeriumservice) die erforderliche Anzahl an Klebe-Jahresvignetten für das jeweils folgende Kalenderjahr und an Registrierungscodes für das Jahr 2018 zu überlassen.
 (3) Der Bundesminister für Verkehr, Innovation und Technologie kann im Einvernehmen mit dem Bundesminister für Finanzen im Rahmen der Mautfestsetzung für Mautstrecken Regelungen treffen, die es den Straßenbenützern mit Personenkraftwagen, deren höchstes zulässiges Gesamtgewicht nicht mehr als 3,5 Tonnen beträgt, ermöglichen,
 - 1. als Arbeitnehmer und Zulassungsbesitzer eines mit einer Jahresvignette ausgestatteten Personenkraftwagens eine auf die Gültigkeitsdauer der Jahresvignette begrenzte Mautkarte für Mautstrecken gemäß § 10 Abs. 2 kostenlos zu erwerben, die zu Fahrten vom Wohnort zum Arbeitsplatz des Arbeitnehmers berechtigt, wobei die näheren Regelungen der Mautordnung vorbehalten sind, und
 - 2. beim Besitz einer Jahresvignette und zusätzlichem Erwerb einer Jahresmautkarte für Mautstrecken gemäß § 10 Abs. 2 innerhalb der Gültigkeitsdauer der Jahresvignette 40 € samt Umsatzsteuer auf den jeweils gültigen Jahresmautkartenpreis angerechnet zu erhalten.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40033309","since":"2003-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40193137","since":"2017-05-23","amended_by":"BGBl. I Nr. 65/2017"} -->
 
 **4. Teil**
-**Mautordnung**
+**Mautordnung und Datenverwendung**
 **Erlassung**
 § 14. (1) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat Bestimmungen über die Benützung der Mautstrecken festzulegen (Mautordnung).
 (2) Die Mautordnung bedarf der Genehmigung des Bundesministers für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen. Die Genehmigung ist zu erteilen, wenn die Mautordnung den gesetzlichen Vorschriften entspricht und wenn sie den Grundsätzen der Wirtschaftlichkeit und Zweckmäßigkeit nicht zuwiderläuft.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40180770","since":"2016-06-09","amended_by":"BGBl. I Nr. 38/2016"} -->
+<!-- {"label":"§ 15","id":"NOR40193138","since":"2017-05-23","amended_by":"BGBl. I Nr. 65/2017"} -->
 
 **Inhalt**
 § 15. (1) Die Mautordnung hat zu enthalten:
@@ -215,21 +216,28 @@ Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, §
 - 6. Bestimmungen über die Pflichten der Kraftfahrzeuglenker (§ 8 Abs. 2);
 - 7. die Festlegung der Mautabschnitte und der Mautabschnittstarife sowie Bestimmungen über die für die Zuordnung von Fahrzeugen zu einer Tarifgruppe erforderlichen Nachweise (§ 9);
 - 8. Informationen über die Mautkilometertarife (§ 9 Abs. 2 und 3), die Mautabschnittstarife gemäß § 9 Abs. 6 und die Vignettenpreise (§ 12);
-- 9. die Festlegung der Beschaffenheit der Vignette, Bestimmungen über ihre Anbringung am Fahrzeug und über das Mitführen an Stelle der Anbringung sowie Informationen über ihre Gültigkeitsdauer (§ 11 Abs. 1 bis 3);
-- 10. Bestimmungen über die kostenlose Abgabe von Ersatzvignetten (§ 11 Abs. 4);
+- 9. die Festlegung der Beschaffenheit der Klebevignette, Bestimmungen über ihre Anbringung am Fahrzeug und über das Mitführen an Stelle der Anbringung, Bestimmungen über die Registrierung des Kennzeichens des Fahrzeugs im Mautsystem sowie Informationen über die Gültigkeitsdauer der Vignetten (§ 11 Abs. 1 bis 3);
+- 10. Bestimmungen über die Abgabe von Ersatzklebevignetten (§ 11 Abs. 4), über die Möglichkeit, das Kennzeichen eines Fahrzeuges im Mautsystem zu registrieren (digitale Jahresvignette), wenn die auf diesem Fahrzeug angebrachte Klebe-Jahresvignette in den Fällen des § 11 Abs. 4 unbrauchbar wird, über die Umregistrierung digitaler Vignetten (§ 11 Abs. 5) und digitaler Streckenmautberechtigungen (§ 32 Abs. 2);
 - 11. Bestimmungen über den kostenlosen Erwerb von Mautkarten (§ 13 Abs. 3);
 - 12. Bestimmungen über die Ausweise von Mautaufsichtsorganen (§ 17 Abs. 4);
 - 13. Bestimmungen über die Höhe der Ersatzmaut (§ 19 Abs. 1);
 - 14. Bestimmungen über den Nachweis des Eigengewichtes von mehrspurigen Fahrzeugen, die noch nie zum Verkehr zugelassen waren und ein Probefahrt- oder Überstellungskennzeichen führen (§§ 6, 10 Abs. 3);
 - 15. die Beschreibung des Erscheinungsbildes und die Kennzeichnung der Fahrzeuge der Mautaufsichtsorgane als Fahrzeuge für den Bereich des öffentlichen Sicherheitsdienstes (§ 20 Abs. 1 lit. d Kraftfahrgesetz 1967);
-- 16. unter Bedachtnahme auf die Verkehrssicherheit die Festlegung der Mautkontrollplätze (§ 18 Abs. 2).
+- 16. unter Bedachtnahme auf die Verkehrssicherheit die Festlegung der Mautkontrollplätze (§ 18 Abs. 2);
+- 17. Bestimmungen über die Vignettenevidenz (§ 16a Abs. 4);
+- 18. Bestimmungen über die Art und Bedingungen der Entrichtung der Maut für die Benützung der in § 10 Abs. 2 genannten Mautabschnitte (Streckenmaut) mit einspurigen Kraftfahrzeugen und mit mehrspurigen Kraftfahrzeugen, deren höchstes zulässiges Gesamtgewicht nicht mehr als 3,5 Tonnen beträgt (§ 32 Abs. 1);
+- 19. Bestimmungen über die Vertriebswege.
 (2) Die Mautordnung kann enthalten:
 - 1. anlassbezogene Ausnahmen von der Mautpflicht für Fahrten im Rahmen humanitärer Hilfstransporte in Notstandsfällen (§ 5 Abs. 2);
 - 2. Bestimmungen über einen angemessenen Kostenersatz für Geräte zur elektronischen Entrichtung der Maut (§ 7 Abs. 2);
 - 3. Bestimmungen über die Mautentrichtung ohne Verwendung von Geräten zur elektronischen Entrichtung der Maut (§ 7 Abs. 2);
 - 4. Bestimmungen über die vorläufige Zuordnung eines Fahrzeuges zu einer Tarifgruppe durch Erklärung der EURO-Emissionsklasse und über das Nachholen des Nachweises der EURO-Emissionsklasse (§ 9 Abs. 11);
-- 5. Bestimmungen über die Zahlung der Ersatzmaut in fremden Währungen und über ihre unbare Begleichung (§ 19 Abs. 7);
-- 6. sonstige anlassbezogene Regelungen, sofern sie keine Belastungen der Mautschuldner zur Folge haben.
+- 5. Bestimmungen über einen kostendeckenden Ersatz des Aufwandes in den Fällen der Abgabe von Ersatzklebevignetten oder der Registrierung des Kennzeichens des Fahrzeuges im Mautsystem (§ 11 Abs. 4) und der Umregistrierung digitaler Vignetten (§ 11 Abs. 5) und digitaler Streckenmautberechtigungen (§ 32 Abs. 2), wobei im Einzelfall der Betrag von 20 € einschließlich Umsatzsteuer nicht überstiegen werden darf und bei Scheibenbruch, Zerstörung des Fahrzeuges, Diebstahl des Kennzeichens oder Diebstahl des Fahrzeuges kein Ersatz des Aufwandes eingehoben wird;
+- 6. Bestimmungen über die bedingte Umregistrierung digitaler Vignetten und digitaler Streckenmautberechtigungen über die Erbringung der erforderlichen Nachweise für das Vorliegen der Voraussetzungen für die Umregistrierung (§§ 11 Abs. 6, 32 Abs. 2);
+- 7. Bestimmungen über die Möglichkeit, bei einer digitalen Vignette oder bei einer digitalen Streckenmautberechtigung vor Beginn ihrer Gültigkeit das Kennzeichen oder den Beginn ihrer Gültigkeit zu ändern;
+- 8. Bestimmungen über den Rücktritt vom Erwerb digitaler Vignetten und digitaler Streckenmautberechtigungen sowie Bestimmungen, dass bei ihrem Erwerb im Fernabsatz der erste Tag ihrer Gültigkeit frühestens der achtzehnte Tag nach dem Tag des Erwerbes ist;
+- 9. Bestimmungen über die Zahlung der Ersatzmaut in fremden Währungen und über ihre unbare Begleichung (§ 19 Abs. 7);
+- 10. sonstige anlassbezogene Regelungen, sofern sie keine Belastungen der Mautschuldner zur Folge haben.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40091922","since":"2007-11-14","amended_by":"BGBl. I Nr. 82/2007"} -->
@@ -237,6 +245,31 @@ Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, §
 **Verlautbarung**
 § 16. (1) Die Mautordnung ist von der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft im Internet unter der Adresse www.asfinag.at zu verlautbaren und muss frei von Sondergebühren jederzeit ohne Identitätsnachweis zugänglich sein.
 (2) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat die Mautordnung auf Verlangen jedermann gegen angemessenen Kostenersatz zuzusenden.
+
+## § 16a
+<!-- {"label":"§ 16a","id":"NOR40193145","since":"2017-05-23","amended_by":"BGBl. I Nr. 65/2017"} -->
+
+**Datenverwendung**
+§ 16a. (1) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ist berechtigt, die zur Mauteinhebung, zur Mautaufsicht und zur Verfolgung von Mautprellerei erforderlichen personenbezogenen Daten automationsunterstützt zu verwenden.
+(2) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft darf im Anwendungsbereich der fahrleistungsabhängigen Maut folgende Daten verwenden:
+- 1. Daten über Geräte zur elektronischen Entrichtung der fahrleistungsabhängigen Maut;
+- 2. Daten über Fahrzeuge, deren Verwendung auf Bundesstraßen der fahrleistungsabhängigen Maut unterliegt;
+- 3. Kontakt-, Kommunikations-, Zahlungs-, Transaktions- und Verrechnungsdaten;
+- 4. Daten im Zusammenhang mit interoperablen Mautsystemen;
+- 5. Daten über Fälle der Mautprellerei.
+(3) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft darf im Anwendungsbereich der zeitabhängigen Maut sowie der Streckenmaut (§ 32 Abs. 1) folgende Daten verwenden:
+- 1. Daten über Fahrzeuge, die über eine digitale Vignette oder über eine digitale Streckenmautberechtigung verfügen;
+- 2. Kontakt-, Kommunikations-, Zahlungs- und Verrechnungsdaten;
+- 3. Transaktionsdaten bei der Streckenmaut;
+- 4. Daten über Fälle der Mautprellerei.
+(4) Das Bundesamt für Soziales und Behindertenwesen (Sozialministeriumservice) ist berechtigt, die in Anträgen gemäß § 13 Abs. 2 angegebenen Kennzeichen von Kraftfahrzeugen automationsunterstützt zu verwenden.
+
+## § 16b
+<!-- {"label":"§ 16b","id":"NOR40193146","since":"2017-05-23","amended_by":"BGBl. I Nr. 65/2017"} -->
+
+**Vignettenevidenz**
+§ 16b. (1) Jedermann kann durch Eingabe eines Kennzeichens in die von der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft zu führende Vignettenevidenz im Internet kostenlos abfragen, ob ein Fahrzeug über eine digitale Vignette oder über eine digitale Streckenmautberechtigung verfügt und für welche Zeiträume sie gelten.
+(2) Andere als die in Abs. 1 genannten Daten dürfen von der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft in der Vignettenevidenz nicht verarbeitet werden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40033312","since":"2003-01-01"} -->
@@ -250,11 +283,11 @@ Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, §
 (4) Als Organe der öffentlichen Aufsicht müssen Mautaufsichtsorgane bei Ausübung ihres Dienstes mit einem Ausweis versehen sein, aus dem ihre amtliche Eigenschaft hervorgeht, und ihn Betroffenen auf Verlangen vorweisen. Der Inhalt des Ausweises ist in der Mautordnung festzulegen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40152049","since":"2013-06-20","amended_by":"BGBl. I Nr. 99/2013"} -->
+<!-- {"label":"§ 18","id":"NOR40193139","since":"2017-05-23","amended_by":"BGBl. I Nr. 65/2017"} -->
 
 **Mitwirkung der Mautaufsichtsorgane**
 § 18. (1) Die Mautaufsichtsorgane wirken an der Vollziehung dieses Gesetzes durch Überwachung der Einhaltung seiner Vorschriften, durch Entgegennahme von Zahlungen gemäß § 19, durch Maßnahmen zur Einleitung des Verwaltungsstrafverfahrens, durch Einhebung vorläufiger Sicherheiten gemäß § 27 und durch Verhinderung der Fortsetzung der Fahrt gemäß § 28 mit.
-(2) Zum Zweck der Kontrolle der ordnungsgemäßen Entrichtung der Maut und der Durchführung von Verkehrserhebungen (wie Verkehrszählungen u. dgl.) sind die Mautaufsichtsorgane berechtigt, Kraftfahrzeuglenker durch deutlich sichtbare oder hörbare Zeichen zum Anhalten aufzufordern, sie anzuhalten, die Identität des Lenkers und des Zulassungsbesitzers festzustellen, Nachweise über das Eigengewicht des Fahrzeuges und Nachweise, die die Zuordnung von Fahrzeugen zu einer Tarifgruppe gemäß § 9 Abs. 5 und 6 ermöglichen, zu überprüfen und das Fahrzeug, insbesondere das Gerät zur elektronischen Entrichtung der Maut, die Anbringung der Vignette, den Fahrtschreiber, den Wegstreckenmesser und das Kontrollgerät gemäß der Verordnung (EWG) Nr. 3821/85, ABl. Nr. L 370 vom 31. Dezember 1985, S. 8, zuletzt geändert durch die Verordnung (EG) Nr. 432/2004, ABl. Nr. L 71 vom 10. März 2004, S. 3, zu überprüfen. Kraftfahrzeuglenker haben der Aufforderung zum Anhalten Folge zu leisten, an der Identitätsfeststellung mitzuwirken und die Überprüfung des Fahrzeuges zu dulden. In Angelegenheiten des Straßenverkehrs besonders geschulte Mautaufsichtsorgane sind zu diesen Zwecken nach jeweiliger vorheriger Abstimmung mit der für die Handhabung der Verkehrspolizei zuständigen Behörde und einsatzbezogener Absprache mit der örtlich zuständigen Dienststelle der Bundespolizei berechtigt, die aus Gründen der Verkehrssicherheit allenfalls notwendigen Verkehrsbeschränkungen (zB Geschwindigkeitstrichter) im Bereich von Mautkontrollplätzen, Grenzübergängen und Anschlussstellen anzuordnen und durch Straßenverkehrszeichen kundzumachen sowie eine allenfalls notwendige Regelung mit Lichtzeichen vorzunehmen. Für die Anwendung dieser Maßnahmen gilt § 44b Abs. 2 bis 4 Straßenverkehrsordnung 1960, BGBl. Nr. 159.
+(2) Zum Zweck der Kontrolle der ordnungsgemäßen Entrichtung der Maut und der Durchführung von Verkehrserhebungen (wie Verkehrszählungen u. dgl.) sind die Mautaufsichtsorgane berechtigt, Kraftfahrzeuglenker durch deutlich sichtbare oder hörbare Zeichen zum Anhalten aufzufordern, sie anzuhalten, die Identität des Lenkers und des Zulassungsbesitzers festzustellen, Nachweise über das Eigengewicht des Fahrzeuges und Nachweise, die die Zuordnung von Fahrzeugen zu einer Tarifgruppe gemäß § 9 Abs. 5 und 6 ermöglichen, zu überprüfen und das Fahrzeug, insbesondere das Gerät zur elektronischen Entrichtung der Maut, die Anbringung der Klebevignette, den Fahrtschreiber, den Wegstreckenmesser und das Kontrollgerät gemäß der Verordnung (EWG) Nr. 3821/85, ABl. Nr. L 370 vom 31. Dezember 1985, S. 8, zuletzt geändert durch die Verordnung (EG) Nr. 432/2004, ABl. Nr. L 71 vom 10. März 2004, S. 3, zu überprüfen. Kraftfahrzeuglenker haben der Aufforderung zum Anhalten Folge zu leisten, an der Identitätsfeststellung mitzuwirken und die Überprüfung des Fahrzeuges zu dulden. In Angelegenheiten des Straßenverkehrs besonders geschulte Mautaufsichtsorgane sind zu diesen Zwecken nach jeweiliger vorheriger Abstimmung mit der für die Handhabung der Verkehrspolizei zuständigen Behörde und einsatzbezogener Absprache mit der örtlich zuständigen Dienststelle der Bundespolizei berechtigt, die aus Gründen der Verkehrssicherheit allenfalls notwendigen Verkehrsbeschränkungen (zB Geschwindigkeitstrichter) im Bereich von Mautkontrollplätzen, Grenzübergängen und Anschlussstellen anzuordnen und durch Straßenverkehrszeichen kundzumachen sowie eine allenfalls notwendige Regelung mit Lichtzeichen vorzunehmen. Art, Zeit und Dauer der angeordneten Verkehrsbeschränkungen sind gemäß § 97 Abs. 5 letzter Satz Straßenverkehrsordnung 1960, BGBl. Nr. 159, in einem Aktenvermerk festzuhalten.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40152053","since":"2013-07-01","amended_by":"BGBl. I Nr. 99/2013"} -->
@@ -267,6 +300,14 @@ Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, §
 (5) Kommt es bei einer Verwaltungsübertretung gemäß § 20 Abs. 2 und 3 zu keiner Betretung, so sind die Mautaufsichtsorgane ermächtigt, anlässlich einer Kontrolle der ordnungsgemäßen Entrichtung der Maut jenes Fahrzeuges, mit dem die Tat begangen wurde, den Zulassungsbesitzer mündlich zur Zahlung einer Ersatzmaut aufzufordern, sofern der Verdacht einer Verwaltungsübertretung gemäß § 20 Abs. 2 und 3 auf automatischer Überwachung oder auf dienstlicher Wahrnehmung eines Organs der öffentlichen Aufsicht beruht und die Tat nicht bereits verjährt ist. Die Aufforderung ist an den Lenker zu richten, der bei der Leistung der Ersatzmaut als Vertreter des Zulassungsbesitzers fungiert. Ihr wird entsprochen, wenn der Lenker unverzüglich die Ersatzmaut zahlt. Hierüber ist eine Bescheinigung auszustellen.
 (6) Subjektive Rechte des Lenkers und des Zulassungsbesitzers auf mündliche oder schriftliche Aufforderungen zur Zahlung einer Ersatzmaut bestehen nicht.
 (7) Soweit in der Mautordnung bestimmt ist, dass die Ersatzmaut auch in bestimmten fremden Währungen gezahlt oder unbar beglichen werden kann, sind von den Mautaufsichtsorganen Zahlungen auch in diesen Formen entgegenzunehmen. Gebühren, Spesen und Abschläge sind vom Mautgläubiger zu tragen.
+
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR40193147","since":"2017-05-23","amended_by":"BGBl. I Nr. 65/2017"} -->
+
+**Automatische Überwachung**
+§ 19a. (1) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft darf zur Feststellung der ordnungsgemäßen Entrichtung der Maut und zur Verfolgung von Mautprellerei technische Einrichtungen einsetzen, die insbesondere die Erfassung von Fahrzeugart, Achsenzahl, Windschutzscheibe des Fahrzeugs, Fahrzeuglenker, Kennzeichen, Klebevignette, Ort und Zeit der Straßenbenützung ermöglichen. Der Einsatz bildgebender technischer Einrichtungen zur Feststellung der ordnungsgemäßen Entrichtung der zeitabhängigen Maut hat an regelmäßig wechselnden Mautabschnitten zu erfolgen, wobei aber an jedem Mautabschnitt mehrfach im Jahr ein solcher Einsatz erfolgen darf.
+(2) Bilddaten und daraus gewonnene Kennzeichen- und Kontrolldaten, die Fälle ordnungsgemäßer Entrichtung der Maut betreffen, sind unverzüglich in nicht rückführbarer Weise zu löschen. Bilddaten, die Fälle der Mautprellerei dokumentieren, dürfen im Mautsystem gespeichert, aber nur für Zwecke der Einbringung der Maut, der Aufforderung zur Zahlung einer Ersatzmaut und der Verfolgung von Mautprellerei verwendet werden.
+(3) Spätestens drei Jahre nach Einbringung der Maut, nach Zahlung der Ersatzmaut oder nach Abschluss des Verwaltungsstrafverfahrens sind im Mautsystem Bilddaten und daraus gewonnene Kennzeichen- und Kontrolldaten, die Fälle der Mautprellerei dokumentieren, in nicht rückführbarer Weise zu löschen. Dies gilt nicht, solange gerichtliche Verfahren über Maut, Ersatzmaut oder Verwaltungsstrafe anhängig sind.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40152054","since":"2013-07-01","amended_by":"BGBl. I Nr. 99/2013"} -->
@@ -288,12 +329,6 @@ Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, §
 - 1. der Bestimmung des § 8 Abs. 4 zuwiderhandelt;
 - 2. entgegen § 8c Abs. 3 erster Satz nicht gehörig am Vermittlungsverfahren mitwirkt;
 - 3. entgegen § 18 Abs. 2 der Aufforderung zum Anhalten nicht Folge leistet.
-
-## § 22
-<!-- {"label":"§ 22","id":"NOR40033317","since":"2003-01-01"} -->
-
-**Subsidiarität**
-§ 22. Eine Verwaltungsübertretung liegt nicht vor, wenn die Tat gemäß § 20 und § 21 den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40033318","since":"2003-01-01"} -->
@@ -350,25 +385,26 @@ Das Verlangen ist an den Lenker zu richten, der bei der Leistung der vorläufige
 (2) Wird die Unterbrechung der Fahrt gemäß Abs. 1 nicht innerhalb von 72 Stunden aufgehoben, so kann die Behörde das Kraftfahrzeug als Sicherheit beschlagnahmen. § 37 Abs. 3 bis 6 VStG ist sinngemäß anzuwenden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40152060","since":"2013-07-01","amended_by":"BGBl. I Nr. 99/2013"} -->
+<!-- {"label":"§ 29","id":"NOR40193140","since":"2017-05-23","amended_by":"BGBl. I Nr. 65/2017"} -->
 
 **Mitwirkung der Organe der Straßenaufsicht**
-§ 29. (1) Die Organe der Straßenaufsicht (§ 97 Abs. 1 Straßenverkehrsordnung 1960, BGBl. Nr. 159) haben an der Vollziehung der Bestimmungen dieses Bundesgesetzes über die zeitabhängige Maut mitzuwirken:
-- 1. durch Überwachung der Einhaltung seiner Vorschriften,
-- 2. durch Maßnahmen, die für die Einleitung und Durchführung von Verwaltungsstrafverfahren erforderlich sind,
-- 3. durch Entgegennahme von Zahlungen gemäß § 19 Abs. 2 aus Anlaß der Betretung bei einer Verwaltungsübertretung gemäß § 20 Abs. 1.
+§ 29. (1) Die Organe der Straßenaufsicht (§ 97 Abs. 1 Straßenverkehrsordnung 1960, BGBl. Nr. 159) haben im Falle, dass Kraftfahrzeuglenker gegen die Bestimmung des § 18 Abs. 2 verstoßen, auf Ersuchen der Mautaufsichtsorgane an der Vollziehung dieses Bundesgesetzes durch Maßnahmen mitzuwirken, die für die Einleitung und Durchführung von Verwaltungsstrafverfahren erforderlich sind.
 (2) Auf Verwaltungsübertretungen gemäß §§ 20 und 21 ist/sind
 - 1. §§ 47 und 49a VStG auch auf strafbares Verhalten anwendbar, das auf Grund automatischer Überwachung festgestellt wird,
 - 2. §§ 47 Abs. 2 und 49a Abs. 1 VStG mit der Maßgabe anwendbar, dass durch Verordnung Geldstrafen bis zum Betrag von 600 € vorgesehen werden dürfen,
 - 3. § 50 VStG nicht anwendbar.
-(3) Zollstellen können auf Rechnung der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft Vignetten verkaufen.
+(3) Zollstellen können auf Rechnung der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft Klebevignetten verkaufen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40091928","since":"2007-11-14","amended_by":"BGBl. I Nr. 82/2007"} -->
+<!-- {"label":"§ 30","id":"NOR40193141","since":"2017-05-23","amended_by":"BGBl. I Nr. 65/2017"} -->
 
 **Auskünfte aus der Zulassungsevidenz**
-§ 30. (1) Der Bundesminister für Inneres hat aus der Evidenz gemäß § 47 Abs. 4 Kraftfahrgesetz 1967 der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft auf Anfrage die kraftfahrzeugbezogenen Daten von Kraftfahrzeugen mitzuteilen, soweit es zur automatischen Überwachung der Einhaltung der Vorschriften über die Entrichtung der fahrleistungsabhängigen und zeitabhängigen Maut erforderlich ist.
-(2) Der Bundesminister für Inneres hat aus der Evidenz gemäß § 47 Abs. 4 Kraftfahrgesetz 1967 der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft auf Anfrage unverzüglich, längstens innerhalb von zwei Werktagen, Name und Anschrift des Zulassungsbesitzers in elektronisch lesbarer Form mitzuteilen, soweit dies für Aufforderungen gemäß § 19 Abs. 4 erforderlich ist.
+§ 30. (1) Der Bundesminister für Inneres hat aus der Evidenz gemäß § 47 Abs. 4 Kraftfahrgesetz 1967 der Autobahnen- und Schnellstraßen- Finanzierungs- Aktiengesellschaft auf Anfrage die kraftfahrzeugbezogenen Daten von Kraftfahrzeugen mitzuteilen, soweit es zur automatischen Überwachung der Einhaltung der Vorschriften über die Entrichtung der fahrleistungsabhängigen und zeitabhängigen Maut sowie der Streckenmaut erforderlich ist.
+(2) Der Bundesminister für Inneres hat aus der Evidenz gemäß § 47 Abs. 4 Kraftfahrgesetz 1967 der Autobahnen- und Schnellstraßen- Finanzierungs- Aktiengesellschaft auf Antrage unverzüglich, längstens innerhalb von zwei Werktagen, Name (Firma) und Anschrift des Zulassungsbesitzers in elektronisch lesbarer Form mitzuteilen, soweit dies
+- 1. für die Umregistrierung digitaler Jahresvignetten (§ 11 Abs. 5) und digitaler Streckenmautberechtigungen (§ 32 Abs. 2) auf ein neu zugewiesenes Kennzeichen und
+- 2. bei Verwaltungsübertretungen gemäß § 20 Abs. 1 bis 3 und § 32 Abs. 1 zweiter Satz für Aufforderungen gemäß § 19 Abs. 4 erforderlich ist.
+(3) Der Bundesminister für Inneres hat aus der Evidenz gemäß § 47 Abs. 4 Kraftfahrgesetz 1967 dem Bundesamt für Soziales und Behindertenwesen (Sozialministeriumservice) auf Anfrage unverzüglich, längstens innerhalb von zwei Tagen, Name und Anschrift des Zulassungsbesitzers in elektronisch lesbarer Form mitzuteilen, soweit dies für die Zurverfügungstellung oder Umregistrierung einer digitalen Jahresvignette gemäß § 13 Abs. 2 erforderlich ist.
+(4) Die Besitzer von Bewilligungen zur Durchführung von Probe- oder Überstellungsfahrten gelten im Anwendungsbereich dieses Gesetzes als Zulassungsbesitzer.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40180772","since":"2016-06-09","amended_by":"BGBl. I Nr. 38/2016"} -->
@@ -382,14 +418,14 @@ Das Verlangen ist an den Lenker zu richten, der bei der Leistung der vorläufige
 Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, § 8c Abs. 8, § 9 Abs. 2, 6 und 13, § 12 Abs. 1 und 3, § 13 Abs. 1, 1b und 10, § 31 Abs. 1 und § 38 Z 1 und 6 wird jeweils die Wortfolge „Der/der Bundesminister für Verkehr, Innovation und Technologie“ durch die Wortfolge „Die/die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie“ ersetzt, ...“. Die Wortfolge „Der/der Bundesminister für Verkehr, Innovation und Technologie“ gibt es im Gesetzestext nicht. Die Anweisung konnte daher nicht durchgeführt werden.)
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40180779","since":"2017-01-01","amended_by":"BGBl. I Nr. 38/2016"} -->
+<!-- {"label":"§ 32","id":"NOR40193142","since":"2017-05-23","amended_by":"BGBl. I Nr. 65/2017"} -->
 
 **Straßensonderfinanzierungsgesetze**
-§ 32. (1) Die Benützung der in § 10 Abs. 2 genannten Mautabschnitte mit einspurigen Kraftfahrzeugen und mit mehrspurigen Kraftfahrzeugen, deren höchstes zulässiges Gesamtgewicht nicht mehr als 3,5 Tonnen beträgt, unterliegt der Bemautung nach den Bestimmungen des Arlberg Schnellstraßen-Finanzierungsgesetzes, BGBl. Nr. 113/1973, des Bundesgesetzes betreffend die Finanzierung der Autobahn Innsbruck-Brenner, BGBl. Nr. 135/1964, des Karawanken-Autobahn-Finanzierungsgesetzes, BGBl. Nr. 442/1978, des Pyhrn-Autobahn-Finanzierungsgesetzes, BGBl. Nr. 479/1971, und des Tauernautobahn-Finanzierungsgesetzes, BGBl. Nr. 115/1969. Kraftfahrzeuglenker, die diese Mautabschnitte benützen, ohne das nach den genannten Gesetzen geschuldete Entgelt ordnungsgemäß zu entrichten, begehen eine Verwaltungsübertretung, die als Mautprellerei im Sinn des § 20 Abs. 1 gilt. Kraftfahrzeuglenker, die durch diese Tat gegen eine auf Grund der Straßenverkehrsordnung 1960, BGBl. Nr. 159, erlassene Fahrverbotsverordnung verstoßen, indem sie die Fahrspur einer Mautstelle benützen, die Kraftfahrzeugen vorbehalten ist, die der fahrleistungsabhängigen Maut unterliegen, sind nur wegen Mautprellerei zu bestrafen.
-(2) Die nach den in Abs. 1 genannten Gesetzen erlassenen Bestimmungen über die ordnungsgemäße Benützung der in § 10 Abs. 2 genannten Mautabschnitte müssen eine Bemautung ohne elektronische Einrichtungen für die Mautabwicklung gewährleisten. Es kann aber für die Mautabwicklung zusätzlich auch ein elektronisches Mautsystem vorgesehen werden, das die Ausstattung von Fahrzeugen mit Geräten zur Mautentrichtung nicht zwingend erforderlich macht.
+§ 32. (1) Die Benützung der in § 10 Abs. 2 genannten Mautabschnitte mit einspurigen Kraftfahrzeugen und mit mehrspurigen Kraftfahrzeugen, deren höchstes zulässiges Gesamtgewicht nicht mehr als 3,5 Tonnen beträgt, unterliegt der Bemautung nach den Bestimmungen des Arlberg Schnellstraßen-Finanzierungsgesetzes, BGBl. Nr. 113/1973, des Bundesgesetzes betreffend die Finanzierung der Autobahn Innsbruck-Brenner, BGBl. Nr. 135/1964, des Karawanken-Autobahn-Finanzierungsgesetzes, BGBl. Nr. 442/1978, des Pyhrn-Autobahn-Finanzierungsgesetzes, BGBl. Nr. 479/1971, und des Tauernautobahn-Finanzierungsgesetzes, BGBl. Nr. 115/1969 Streckenmaut. Kraftfahrzeuglenker, die diese Mautabschnitte benützen, ohne das nach den genannten Gesetzen geschuldete Entgelt ordnungsgemäß zu entrichten, begehen eine Verwaltungsübertretung, die als Mautprellerei im Sinn des § 20 Abs. 1 gilt. Kraftfahrzeuglenker, die durch diese Tat gegen eine auf Grund der Straßenverkehrsordnung 1960, BGBl. Nr. 159, erlassene Fahrverbotsverordnung verstoßen, indem sie die Fahrspur einer Mautstelle benützen, die Kraftfahrzeugen vorbehalten ist, die der fahrleistungsabhängigen Maut unterliegen, sind nur wegen Mautprellerei zu bestrafen.
+(2) Die näheren Bestimmungen über die Art und Bedingungen der Entrichtung der Maut für die Benützung der in § 10 Abs. 2 genannten Mautabschnitte (Streckenmaut) sind in der Mautordnung zu treffen. Sie müssen die Entrichtung der Maut ohne Verwendung elektronischer Einrichtungen gewährleisten. Die Mautabwicklung kann auch durch Registrierung des Kennzeichens des Fahrzeugs im Mautsystem der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft erfolgen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40180774","since":"2016-06-09","amended_by":"BGBl. I Nr. 38/2016"} -->
+<!-- {"label":"§ 33","id":"NOR40193143","since":"2017-05-23","amended_by":"BGBl. I Nr. 65/2017"} -->
 
 **In-Kraft-Treten**
 § 33. (1) Dieses Bundesgesetz tritt am 1. Jänner 2003 in Kraft.
@@ -400,6 +436,7 @@ Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, §
 (6) Die Bestimmungen des § 19 Abs. 1, des § 19 Abs. 4 letzter Satz, des § 20 Abs. 1 und 2 und des § 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2007 sind auf Verwaltungsübertretungen anzuwenden, die nach ihrem In-Kraft-Treten begangen werden.
 (7) § 19 Abs. 2 erster Satz, Abs. 4 und 5, § 20 Abs. 3 bis 5, § 21, § 24, § 25 Abs. 1, § 27, § 28 Abs. 1 und § 29 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2013 treten mit 1. Juli 2013 in Kraft.
 (8) § 7 Abs. 4, § 8c Abs. 8, § 9, § 11 Abs. 2 und 3, § 12 Abs. 2, § 13 Abs. 2, § 15 Abs. 1 Z 8 und Abs. 2 Z 4, § 27 Abs. 2 Z 2 und Abs. 3 Z 2, § 31, § 32 Abs. 2, § 35 Abs. 3, § 37 und § 38 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2016 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig treten § 5 Abs. 3 und § 11 Abs. 6 außer Kraft. § 32 Abs. 1 in der Fassung des genannten Bundesgesetzes tritt mit 1. Jänner 2017 in Kraft.
+(9) §§ 11 Abs.1, 3 bis 7, 13 Abs. 2, 15 Abs. 1 Z 9, 10, 17 bis 19, 15 Abs. 2 Z 5 bis 10, 16a, 16b, 18 Abs. 2, 19a, 29 Abs. 1 und 3, 30, 32, die Inhaltsverzeichnisänderungen und die Überschrift des 4. Teils in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2017 treten mit Ablauf des Tages ihrer Kundmachung in Kraft, zugleich tritt § 22 samt Überschrift außer Kraft. Ab diesem Zeitpunkt sind die für die Einführung der digitalen Vignette und für die Inbetriebnahme der Vignettenevidenz erforderlichen Vorbereitungsmaßnahmen zu treffen. Der Bundesminister für Verkehr, Innovation und Technologie bestimmt durch Verordnung den Tag, an dem die digitale Vignette spätestens verfügbar sein muss, sowie die Tage, an denen sie als Jahres-, Zweimonats- und Zehntagesvignette frühestens gültig sein darf. Mit Verfügbarkeit der digitalen Vignette muss auch die Mautordnung die näheren Bestimmungen über die digitale Vignette und über die Vignettenevidenz enthalten.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40033329","since":"2003-01-01"} -->
@@ -431,13 +468,13 @@ Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, §
 § 37. Mit diesem Bundesgesetz wird die Richtlinie 1999/62/EG über die Erhebung von Gebühren für die Benützung bestimmter Verkehrswege durch schwere Nutzfahrzeuge, ABl. Nr. L 187 vom 20.07.1999 S. 42, in der Fassung der Richtlinie 2013/22/EU, ABl. Nr. L 158 vom 10.06.2013 S. 356, die Richtlinie 2004/52/EG über die Interoperabilität elektronischer Mautsysteme in der Gemeinschaft, ABl. Nr. L 166 vom 30.04.2004 S. 124, in der Fassung der Berichtigungen, ABl. Nr. L 200 vom 07.06.2004 S. 50 und ABl. Nr. L 204 vom 04.08.2007 S. 30, und der Verordnung (EG) Nr. 219/2009, ABl. Nr. L 87 vom 31.03.2009 S. 109, und die Entscheidung 2009/750/EG über die Festlegung der Merkmale des europäischen elektronischen Mautdienstes und seiner technischen Komponenten, ABl. Nr. L 268 vom 13.10.2009 S. 11, umgesetzt.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40180777","since":"2016-06-09","amended_by":"BGBl. I Nr. 38/2016"} -->
+<!-- {"label":"§ 38","id":"NOR40193144","since":"2017-05-23","amended_by":"BGBl. I Nr. 65/2017"} -->
 
 **Vollziehung**
 § 38. Mit der Vollziehung dieses Bundesgesetzes ist betraut:
-- 1. hinsichtlich des § 1 Abs. 2, der §§ 9 bis 11 Abs. 1 bis 5, des § 12, des § 13 Abs. 1 und 3, der §§ 14, 15, 19 und des § 32 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen;
-- 2. hinsichtlich des § 13 Abs. 2 erster und zweiter Satz der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie;
+- 1. hinsichtlich des § 1 Abs. 2, der §§ 9 bis 12, des § 13 Abs. 1 und 3, der §§ 14, 15, 19 und des § 32 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen;
+- 2. hinsichtlich des § 13 Abs. 2 erster bis dritter und sechster Satz der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie;
 - 3. hinsichtlich des § 29 Abs. 1 und 2 der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie;
 - 4. hinsichtlich des § 29 Abs. 3 der Bundesminister für Finanzen;
-- 5. hinsichtlich des § 30 der Bundesminister für Inneres;
+- 5. hinsichtlich des § 30 Abs. 1 bis 3 der Bundesminister für Inneres;
 - 6. im Übrigen der Bundesminister für Verkehr, Innovation und Technologie.
