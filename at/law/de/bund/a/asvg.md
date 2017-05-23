@@ -11128,20 +11128,22 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 (5) Der Hauptverband hat die Aufwendungen, die durch die Änderungen der Bestimmungen über die Selbstversicherung in der Pensionsversicherung für Zeiten der Pflege eines behinderten Kindes (§§ 18a Abs. 1 bis 3, 76b Abs. 5a und 77 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2015) bis zum 31. Dezember 2016 entstanden sind, bis zum 31. März 2017 zu evaluieren. Die dafür erforderlichen Daten sind dem Hauptverband von den zuständigen Behörden zu übermitteln. Der Evaluierungsbericht ist dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz vorzulegen.
 
 ## § 689
-<!-- {"label":"§ 689","id":"NOR40178811","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 689","id":"NOR40193181","since":"2017-05-23","amended_by":"BGBl. I Nr. 66/2017"} -->
 
 **Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 79/2015 (85. Novelle)**
 § 689. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2015 in Kraft:
 - 1. mit 1. Jänner 2017 die §§ 59 Abs. 1 dritter Satz und 67b Abs. 2;
-- 2. mit 1. Jänner 2018 die §§ 33 Abs. 1a, 1b und 3, 34 samt Überschrift, 41 Abs. 1 und 4 Z 3, 44 Abs. 2, 58 Abs. 1, 4 und 8, 59 Abs. 1 erster Satz, 60 Abs. 3, 67a Abs. 6 Z 2 und 3, 67b Abs. 1 und 4 Z 4, 111 Abs. 1 Z 1, 112 Abs. 1, 113 bis 115 samt Überschriften, 125 Abs. 3, 162 Abs. 4, 471f in der Fassung der Z 33 und 471g in der Fassung der Z 34.
+- 2. mit 1. Jänner 2019 die §§ 33 Abs. 1a, 1b und 3, 34 samt Überschrift, 41 Abs. 1 und 4 Z 3, 44 Abs. 2, 58 Abs. 1, 4 und 8, 59 Abs. 1 erster Satz, 60 Abs. 3, 67a Abs. 6 Z 2 und 3, 67b Abs. 1 und 4 Z 4, 111 Abs. 1 Z 1, 112 Abs. 1, 113 bis 115 samt Überschriften, 125 Abs. 3, 162 Abs. 4, 471f in der Fassung der Z 33 und 471g in der Fassung der Z 34.
 (1a) Die §§ 5 Abs. 2 und 3, 7 Z 4, 44 Abs. 1 Z 8a und 14, 76b Abs. 2, 143a Abs. 4, 254 Abs. 6, 471f in der Fassung der Z 2, 471g in der Fassung der Z 2 und 471m in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2015 treten mit 1. Jänner 2017 in Kraft, es sei denn, der Bundesminister für Arbeit, Soziales und Konsumentenschutz setzt durch Verordnung einen früheren Zeitpunkt fest. Der Hauptverband ist verpflichtet, den Bundesminister für Arbeit, Soziales und Konsumentenschutz zu informieren
 - 1. bis längstens 29. Februar 2016 darüber, wann voraussichtlich die technischen Mittel für die Vollziehung der zitierten Bestimmungen zur Verfügung stehen werden, und
 - 2. in schriftlicher Form darüber, wann diese technischen Mittel tatsächlich zur Verfügung stehen.
 Nach Vorliegen der Information nach Z 2 hat der Bundesminister für Arbeit, Soziales und Konsumentenschutz die im ersten Satz genannte Verordnung unverzüglich zu erlassen.
-(2) Die §§ 34a, 44a, 54 Abs. 2, 56, 58a und 125 Abs. 5 sowie die Abschnitte I und Ia des Neunten Teiles treten mit Ablauf des 31. Dezember 2017 außer Kraft.
+(2) Die §§ 34a, 44a, 54 Abs. 2, 56, 58a und 125 Abs. 5 sowie die Abschnitte I und Ia des Neunten Teiles treten mit Ablauf des 31. Dezember 2018 außer Kraft.
 (3) Der Hauptverband hat die Auswirkungen der Aufhebung der Bestimmungen über die tägliche Geringfügigkeitsgrenze – bezogen auf das Kalenderjahr 2017 – bis zum Ablauf des 30. Juni 2019 im übertragenen Wirkungsbereich zu evaluieren. Er ist dabei an die Weisungen des Bundesministers für Arbeit, Soziales und Konsumentenschutz gebunden.
 (4) Personen, die am 31. Dezember 2017 nach den §§ 461 bis 471 pflichtversichert sind, bleiben weiterhin nach diesen Bestimmungen pflichtversichert, und zwar so lange, als die unständige Beschäftigung in der Land- und Forstwirtschaft ausgeübt wird und keine Änderung des maßgeblichen Sachverhaltes eintritt.
 (5) Die auf Grund des § 361 Abs. 3 erlassenen Bestimmungen der Satzung sind gleichzeitig mit Inkrafttreten der monatlichen Beitragsgrundlagenmeldung nach § 34 unter Berücksichtigung der sodann beim Versicherungsträger vorliegenden Datenlage auf das für die Vollziehung unumgänglich notwendige Ausmaß einzuschränken.
+(6) Der Hauptverband und die in Betracht kommenden Versicherungsträger haben die technischen Voraussetzungen für die Meldung der monatlichen Beitragsgrundlagen nach den in Abs. 1 Z 2 genannten Bestimmungen bis zum Ablauf des 31. Dezember 2017 zu schaffen.
+(7) Im Kalenderjahr 2018 ist zur Einführung der monatlichen Beitragsgrundlagenmeldung nach den in Abs. 1 Z 2 genannten Bestimmungen vom Hauptverband und den in Betracht kommenden Versicherungsträgern ein Testbetrieb mit Lohnsoftwarehersteller/inne/n sowie ein organisierter Produktionstestbetrieb mit Dienstgebern durchzuführen.
 
 ## § 690
 <!-- {"label":"§ 690","id":"NOR40178812","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
@@ -11300,6 +11302,13 @@ Nach Vorliegen der Information nach Z 2 hat der Bundesminister für Arbeit, Sozi
 (2) § 351c Abs. 6, 7 Z 2 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2017 sind auf Verfahren anzuwenden, in denen die Antragstellung durch das vertriebsberechtigte Unternehmen oder die Einleitung des Verfahrens durch den Hauptverband nach dem 1. April 2017 erfolgt.
 (3) § 351c Abs. 10 tritt mit 31. Dezember 2021 außer Kraft. § 351c Abs. 10 in der am 30. April 2017 geltenden Fassung tritt mit 1. Jänner 2022 in Kraft. Für Verfahren, in denen die Antragstellung durch das vertriebsberechtigte Unternehmen oder die Einleitung des Verfahrens durch den Hauptverband vor dem 1. Jänner 2022 erfolgt, ist § 351c Abs. 10 in der am 31. Dezember 2021 geltenden Fassung weiterhin anzuwenden.
 (4) Sofern die Preise für die vom § 351c Abs. 11 und 12 erfassten Arzneispezialitäten bis 1. Oktober 2017 beziehungsweise für die vom § 351c Abs. 13 erfassten Arzneispezialitäten bis 1. Oktober 2019 innerhalb des Preisbandes gesenkt werden, sind Streichungen für diese Arzneispezialitäten nach § 351f Abs. 1 aus gesundheitsökonomischen Gründen bis 1. Oktober 2020 ausgeschlossen.
+
+## § 706
+<!-- {"label":"§ 706","id":"NOR40193182","since":"2017-05-23","amended_by":"BGBl. I Nr. 66/2017"} -->
+
+**Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 66/2017**
+§ 706. (1) § 3b Z 11a in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2017 tritt mit 1. Jänner 2019 in Kraft.
+(2) Die §§ 5 Abs. 1 Z 13 und 7 Z 1 lit. f treten mit Ablauf des 31. Dezember 2018 außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
