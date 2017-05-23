@@ -112,8 +112,9 @@ Eine Abgabe von mit „TGD-AB“ gekennzeichneten Veterinär-Arzneispezialitäte
 § 10. Veterinär-Arzneispezialitäten, die nach der Veterinär-Arzneispezialitäten-Anwendungsverordnung, BGBl. II Nr. 266/2006, an den Tierhalter abgegeben wurden, dürfen auch dann, wenn ihre Abgabe nach dieser Verordnung nicht mehr zulässig ist, noch bis zum Ablauf des 30. September 2010, Veterinär-Arzneimittelspezialitäten zur Parasitenbekämpfung bis zum Ablauf der Behandlungsperiode, angewendet werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40121285","since":"2010-09-01"} -->
+<!-- {"label":"§ 11","id":"NOR40193384","since":"2017-05-23","amended_by":"BGBl. II Nr. 137/2017"} -->
 
 **In-Kraft-Treten**
 § 11. (1) Diese Verordnung tritt mit dem 1. September 2010 in Kraft.
 (2) Mit dem Ablauf des 31. August 2010 tritt die Veterinär-Arzneispezialitäten-Anwendungsverordnung, BGBl. II Nr. 266/2006, außer Kraft.
+(3) § 5a in der Fassung des BGBl. II Nr. 137/2017 tritt mit 1.Juli 2017 in Kraft.
