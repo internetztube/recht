@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländisches Gemeindebedienstetengesetz 2014
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40018055","since":"2016-07-22","amended_by":"LGBl. Nr. 52/2016"} -->
+<!-- {"label":"§ 1","id":"LBG40019164","since":"2017-05-25","amended_by":"LGBl. Nr. 32/2017"} -->
 
 **I. HAUPTSTÜCK**
 **Allgemeine Bestimmungen**
@@ -25,7 +25,8 @@ language_status: "official"
 (2) Dieses Gesetz ist, unbeschadet der Bestimmung des Abs. 3, nicht anzuwenden
 - 1. auf Lehrlinge,
 - 2. auf die Magistratsdirektorin oder den Magistratsdirektor der Freistädte Eisenstadt und Rust.
-(3) Die in Abs. 1 angeführten Dienstgeberinnen und Dienstgeber dürfen kein öffentlich-rechtliches Dienstverhältnis begründen. Ein Bescheid, mit dem dennoch ein öffentlich-rechtliches Dienstverhältnis begründet wird, ist unwirksam. Dies gilt nicht für die Begründung eines öffentlich-rechtlichen Dienstverhältnisses mit den in Abs. 2 Z 3 angeführten Personen.
+(3) Die in Abs. 1 angeführten Dienstgeberinnen und Dienstgeber dürfen kein öffentlich-rechtliches Dienstverhältnis begründen. Ein Bescheid, mit dem dennoch ein öffentlich-rechtliches Dienstverhältnis begründet wird, ist unwirksam. Dies gilt nicht für die Begründung eines öffentlich-rechtlichen Dienstverhältnisses mit den in Abs. 2 Z 2 angeführten Personen.
+(4) Folgende Bestimmungen dieses Gesetzes sind auf eingetragene Partnerinnen und Partner von Gemeindebediensteten nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz - EPG, BGBl. I Nr. 135/2009) zwingend anzuwenden: § 44 Abs. 1 Z 3, § 106 Abs. 4 Z 1 lit. c, § 113 Abs. 2 und § 130 Abs. 3 und 4.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40016361","since":"2015-01-01"} -->
@@ -65,14 +66,14 @@ Zuständiges Organ zur Vertretung der Gemeinden in Dienstrechtsangelegenheiten d
 (3) Auch die befristete oder unbefristete Verlängerung des Dienstverhältnisses einer oder eines nicht länger als sechs Monate befristet aufgenommenen Gemeindebediensteten ist ausschreibungspflichtig.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40017456","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 6","id":"LBG40019165","since":"2017-05-25","amended_by":"LGBl. Nr. 32/2017"} -->
 
 **§ 6**
 **Aufnahme in das Dienstverhältnis**
 (1) Als Gemeindebedienstete dürfen nur Personen aufgenommen werden, bei denen nachstehende Voraussetzungen zutreffen:
   - 1. a) bei Verwendungen gemäß Abs. 2 die österreichische Staatsbürgerschaft,
   - b) bei sonstigen Verwendungen die österreichische Staatsbürgerschaft oder unbeschränkter Zugang zum österreichischen Arbeitsmarkt,
-- 2. die volle Handlungsfähigkeit, ausgenommen ihre Beschränkung wegen Minderjährigkeit,
+- 2. die volle Handlungsfähigkeit,
 - 3. die persönliche und fachliche Eignung für die Erfüllung der Aufgaben, die mit der vorgesehenen Verwendung verbunden sind, sowie die Erfüllung der in diesem Gesetz oder in besonderen Vorschriften festgesetzten Bedingungen, und
 - 4. ein Lebensalter von mindestens 15 Jahren.
 (2) Verwendungen, die ein Verhältnis besonderer Verbundenheit zu Österreich voraussetzen, das nur von Personen mit österreichischer Staatsbürgerschaft erwartet werden kann, sind ausschließlich Gemeindebediensteten mit österreichischer Staatsbürgerschaft zuzuweisen. Solche Verwendungen sind insbesondere jene, die
@@ -80,9 +81,9 @@ Zuständiges Organ zur Vertretung der Gemeinden in Dienstrechtsangelegenheiten d
 - 2. die Wahrnehmung allgemeiner Belange des Staates
 beinhalten.
 (3) Die Voraussetzung der fachlichen Eignung gemäß Abs. 1 Z 3 umfasst auch die Beherrschung der deutschen Sprache in Wort und Schrift. Bei Verwendungen, für deren Ausübung die Beherrschung der deutschen Sprache in geringerem Umfang genügt, ist ihre Beherrschung in dem für diese Verwendung erforderlichen Ausmaß nachzuweisen.
-(4) (Anm.: entfallen mit LGBl. Nr. 48/2015)
+(4) Das Erfordernis der vollen Handlungsfähigkeit gemäß Abs. 1 Z 2 kann im Einzelfall entfallen, wenn die für die vorgesehene Verwendung erforderliche Handlungsfähigkeit vorliegt.
 (5) (Anm.: entfallen mit LGBl. Nr. 48/2015)
-(6) Die Gemeinden sind ermächtigt, vor jeder Neuaufnahme eine Strafregisterauskunft gemäß § 9 des Strafregistergesetzes 1968 einzuholen. Soll die Verwendung an einer Einrichtung zur Betreuung, Erziehung oder Unterrichtung von Kindern und Jugendlichen erfolgen, so sind die Gemeinden ermächtigt, zusätzlich eine Auskunft gemäß § 9a des Strafregistergesetzes 1968 einzuholen.
+(6) Die Gemeinden sind ermächtigt, vor jeder Neuaufnahme eine Strafregisterauskunft gemäß § 9 des Strafregistergesetzes 1968 einzuholen. Soll die Verwendung an einer Einrichtung zur Betreuung, Erziehung oder Unterrichtung von Kindern und Jugendlichen erfolgen, so sind die Gemeinden verpflichtet, eine derartige Strafregisterauskunft und zusätzlich eine Auskunft gemäß § 9a des Strafregistergesetzes 1968 einzuholen.
 (7) Strafregisterauskünfte gemäß Abs. 6 sind nach ihrer Überprüfung unverzüglich zu löschen.
 
 ## § 7
@@ -1508,7 +1509,7 @@ betraut zu werden. Bei der Zuweisung eines Arbeitsplatzes einer anderen Dienstst
 (9) Im Fall der notwendigen Pflege ihres erkrankten Kindes (Wahl- oder Pflegekindes) haben auch jene Gemeindebediensteten Anspruch auf Pflegefreistellung nach Abs. 1 Z 1, Abs. 4 und 7, die nicht mit ihrem erkrankten Kind (Wahl- oder Pflegekind) im gemeinsamen Haushalt leben.
 
 ## § 114
-<!-- {"label":"§ 114","id":"LBG40016473","since":"2015-01-01"} -->
+<!-- {"label":"§ 114","id":"LBG40019176","since":"2017-05-25","amended_by":"LGBl. Nr. 32/2017"} -->
 
 **§ 114**
 **Familienhospizfreistellung**
@@ -1520,7 +1521,7 @@ zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwi
 (2) Die Gemeindebediensteten haben sowohl den Grund für die Maßnahme und deren Verlängerung als auch das Angehörigenverhältnis glaubhaft zu machen. Auf Verlangen der Gemeinde ist eine schriftliche Bescheinigung über das Angehörigenverhältnis vorzulegen.
 (3) Über die von den Gemeindebediensteten beantragte Maßnahme ist innerhalb von fünf Arbeitstagen, über die Verlängerung innerhalb von zehn Arbeitstagen ab Einlangen des Ansuchens zu entscheiden.
 (4) Die Abs. 1 bis 3 sind auch bei der Betreuung von im gemeinsamen Haushalt lebenden schwersterkrankten Kindern der Gemeindebediensteten (einschließlich Wahl-, Pflege- oder Stiefkindern oder leiblichen Kindern der Person, mit der die Gemeindebediensteten in Lebensgemeinschaft leben) anzuwenden. Abweichend von Abs. 1 kann die Maßnahme zunächst für einen bestimmten, fünf Monate nicht übersteigenden Zeitraum gewährt werden; bei einer Verlängerung darf die Gesamtdauer der Maßnahme neun Monate nicht überschreiten.
-(5) Die Gemeindebediensteten haben für Kinder ihrer eingetragenen Partnerinnen oder Partner nach Maßgabe der Abs. 1 bis 5 insoweit Anspruch auf Familienhospizfreistellung, als kein Elternteil für die Begleitung oder Betreuung zur Verfügung steht.
+(5) Die Gemeindebediensteten haben den Wegfall des Grundes für eine Maßnahme nach Abs. 1 oder 4 innerhalb von zwei Wochen zu melden. Auf Antrag der Gemeindebediensteten kann die Gemeinde die vorzeitige Beendigung der Dienstplanerleichterung oder der gänzlichen Dienstfreistellung verfügen, wenn keine dienstlichen Interessen entgegenstehen.
 (6) Auf die Zeit der gänzlichen Dienstfreistellung gemäß Abs. 1 Z 3 ist § 109 Abs. 2 anzuwenden.
 
 ## § 115
@@ -1624,7 +1625,7 @@ Auf Gemeindebedienstete, die zum Ausbildungs- oder Präsenzdienst einberufen ode
 Folgende Bestimmungen dieses Gesetzes sind auf eingetragene Partnerinnen und Partner von Gemeindebediensteten nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz - EPG) sinngemäß anzuwenden: § 112 Abs. 4 und 6, § 113 Abs. 2, § 130 Abs. 3 und 4.
 
 ## § 125
-<!-- {"label":"§ 125","id":"LBG40017452","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 125","id":"LBG40019177","since":"2017-05-25","amended_by":"LGBl. Nr. 32/2017"} -->
 
 **IV. HAUPTSTÜCK**
 **Beendigung des Dienstverhältnisses**
@@ -1641,7 +1642,7 @@ Folgende Bestimmungen dieses Gesetzes sind auf eingetragene Partnerinnen und Par
 (2) Ein Dienstverhältnis auf Probe kann von jedem Vertragsteil jederzeit gelöst werden.
 (3) Eine entgegen den Vorschriften des § 127 ausgesprochene Kündigung ist rechtsunwirksam. Eine entgegen den Vorschriften des § 126 ausgesprochene Entlassung gilt als Kündigung, wenn der angeführte Auflösungsgrund einen Kündigungsgrund im Sinne des § 127 Abs. 2 oder 3 darstellt; liegt auch kein Kündigungsgrund vor, so ist die ausgesprochene Entlassung rechtsunwirksam.
 (4) In den Fällen des Abs. 3 ist § 64 Abs. 3 zweiter und dritter Satz sinngemäß anzuwenden.
-(5) Gemeindebedienstete haben der Gemeinde im Fall des Endens des Dienstverhältnisses durch einverständliche Lösung (Abs. 1 Z 2), durch vorzeitige Auflösung (§ 126) oder durch Kündigung (§ 127) die Ausbildungskosten zu ersetzen. Der Ersatz der Ausbildungskosten reduziert sich pro vollendetem Monat des Dienstverhältnisses nach der Beendigung der Ausbildung um ein Sechzigstel. Der Ersatz der Ausbildungskosten entfällt, wenn
+(5) Gemeindebedienstete haben der Gemeinde im Fall des Endens des Dienstverhältnisses durch einverständliche Lösung (Abs. 1 Z 2), durch vorzeitige Auflösung (§ 126) oder durch Kündigung (§ 127) die Ausbildungskosten zu ersetzen. Der Ersatz der Ausbildungskosten reduziert sich pro vollendetem Monat des Dienstverhältnisses nach der Beendigung der Ausbildung um ein Achtundvierzigstel. Der Ersatz der Ausbildungskosten entfällt, wenn
 - 1. das Dienstverhältnis vom Dienstgeber aus den im § 127 Abs. 2 Z 2 und 5 und Abs. 3 angeführten Gründen gekündigt worden ist oder
 - 2. die Gemeindebediensteten aus den im § 126 Abs. 5 angeführten wichtigen Gründen aus dem Dienstverhältnis ausgetreten sind oder
 - 3. die Ausbildungskosten für die betreffende Verwendung das Sechsfache des Referenzbetrags gemäß § 4 Abs. 4 LBBG 2001 zuzüglich allfälliger Teuerungszulagen nicht übersteigen.
@@ -1775,17 +1776,21 @@ haben, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses i
 (12) Im Falle einer Teilzeitbeschäftigung ist bei Vorliegen der Voraussetzungen für den Anspruch auf Altersteilzeitgeld (§ 27 Arbeitslosenversicherungsgesetz) bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsentgelts das vorangegangene Beschäftigungsausmaß zugrunde zu legen.
 
 ## § 131
-<!-- {"label":"§ 131","id":"LBG40016490","since":"2015-01-01"} -->
+<!-- {"label":"§ 131","id":"LBG40019178","since":"2017-05-25","amended_by":"LGBl. Nr. 32/2017"} -->
 
 **§ 131**
 **Ansprüche bei Beendigung des Dienstverhältnisses**
 (1) Den Gemeindebediensteten gebührt für das Kalenderjahr, in dem das Dienstverhältnis endet, zum Zeitpunkt der Beendigung des Dienstverhältnisses eine Ersatzleistung als Abgeltung für den der Dauer der Dienstzeit in diesem Kalenderjahr im Verhältnis zum gesamten Kalenderjahr entsprechenden Erholungsurlaub. Bereits verbrauchter Erholungsurlaub dieses Kalenderjahres ist auf das aliquote Urlaubsausmaß anzurechnen.
-(2) Bemessungsbasis der Ersatzleistung sind das Monatsentgelt und die Kinderzulage, die für den Zeitraum des gesamten Erholungsurlaubs dieses Kalenderjahres gebühren würden. Bei der Ermittlung der Bemessungsbasis ist von der am Ende des Dienstverhältnisses erreichten besoldungsrechtlichen Stellung der Gemeindebediensteten auszugehen. Die Ersatzleistung gebührt in dem Ausmaß der Bemessungsbasis, das dem Verhältnis des aliquoten Urlaubsausmaßes unter Anrechnung bereits verbrauchten Erholungsurlaubs gemäß Abs. 1 zum vollen Urlaubsausmaß entspricht. Die Umrechnung des Urlaubsausmaßes von Arbeitstagen auf Werktage hat in der Weise zu erfolgen, dass elf Arbeitstagen zwölf Werktage entsprechen.
+(2) Die Bemessungsbasis der Ersatzleistung wird anhand der Bezüge und Vergütungen, die für den Zeitraum des gesamten Erholungsurlaubes dieses Kalenderjahres gebühren würden, ermittelt, wobei von der am Ende des Dienstverhältnisses erreichten besoldungsrechtlichen Stellung der oder des Gemeindebediensteten auszugehen ist. In die Bemessungsgrundlage sind einzurechnen:
+- 1. das Monatsentgelt und allfällige Zulagen gemäß § 55 Abs. 1,
+- 2. die aliquoten Sonderzahlungen (ein Sechstel des Betrags nach Z 1) und
+- 3. die pauschalierten Nebengebühren und Vergütungen, die auch während eines Erholungsurlaubs gebührt hätten.
+Die Ersatzleistung gebührt in dem Ausmaß der Bemessungsbasis, das dem Verhältnis des aliquoten Urlaubsausmaßes unter Anrechnung bereits verbrauchten Erholungsurlaubs gemäß Abs. 1 zum vollen Urlaubsausmaß entspricht. Die Umrechnung des Urlaubsausmaßes von Arbeitstagen auf Werktage hat in der Weise zu erfolgen, dass elf Arbeitstagen zwölf Werktage entsprechen.
 (3) Eine Ersatzleistung gebührt nicht, wenn die Gemeindebediensteten ohne wichtigen Grund vorzeitig austreten.
-(4) Bei einem bereits erfolgten Verbrauch des Erholungsurlaubs über das aliquote Ausmaß hinaus ist das zu viel empfangene Monatsentgelt und die Kinderzulage von den Gemeindebediensteten nicht rückzuerstatten, außer bei Beendigung des Dienstverhältnisses durch
+(4) Bei einem bereits erfolgten Verbrauch des Erholungsurlaubs über das aliquote Ausmaß hinaus sind die zu viel empfangenen Leistungen von den Gemeindebediensteten nicht rückzuerstatten, außer bei Beendigung des Dienstverhältnisses durch
 - 1. unberechtigten vorzeitigen Austritt oder
 - 2. verschuldete Entlassung.
-(5) Für nicht verbrauchten Erholungsurlaub aus vorangegangenen Kalenderjahren gebührt eine Ersatzleistung in der Höhe des Monatsentgelts und der Kinderzulage, die den Gemeindebediensteten während des Erholungsurlaubs zugekommen wären, wenn sie diesen in dem Kalenderjahr verbraucht hätten, in dem der Urlaubsanspruch entstanden ist. Für bereits verfallenen Erholungsurlaub gebührt keine Ersatzleistung.
+(5) Für nicht verbrauchten Erholungsurlaub aus vorangegangenen Kalenderjahren gebührt eine Ersatzleistung in der Höhe der Bezüge und Vergütungen gemäß Abs. 2 Z 1 bis 3, die den Gemeindebediensteten während des Erholungsurlaubs zugekommen wären, wenn sie diesen in dem Kalenderjahr verbraucht hätten, in dem der Urlaubsanspruch entstanden ist. Dabei ist von der am Ende des jeweiligen Kalenderjahres erreichten besoldungsrechtlichen Stellung auszugehen. Für bereits verfallenen Erholungsurlaub gebührt keine Ersatzleistung.
 (6) Endet das Dienstverhältnis während einer Teilzeitbeschäftigung nach § 47 oder nach dem Bgld. MVKG durch
 - 1. Entlassung ohne Verschulden der Gemeindebediensteten,
 - 2. begründeten vorzeitigen Austritt der Gemeindebediensteten,
@@ -1793,9 +1798,10 @@ haben, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses i
 - 4. einvernehmliche Auflösung,
 ist der Berechnung der Ersatzleistung im Sinne des Abs. 2 jenes Beschäftigungsausmaß zugrunde zu legen, das in dem Kalenderjahr, in dem der Urlaubsanspruch entstanden ist, für die Gemeindebediensteten überwiegend maßgebend war.
 (7) Die Ersatzleistung nach den Abs. 1, 2, 5 und 6 gebührt den Erben, wenn das Dienstverhältnis durch Tod der Gemeindebediensteten endet.
+(8) Eine vor der Kundmachung des Landesgesetzes LGBl. Nr. 32/2017 bemessene Urlaubsersatzleistung, bei der die Beträge nach Abs. 2 Z 2 und 3 nicht in die Bemessungsbasis eingerechnet wurden, ist nur auf Antrag neu zu bemessen.
 
 ## § 132
-<!-- {"label":"§ 132","id":"LBG40016491","since":"2015-01-01"} -->
+<!-- {"label":"§ 132","id":"LBG40019179","since":"2017-05-25","amended_by":"LGBl. Nr. 32/2017"} -->
 
 **§ 132**
 **Folgebeschäftigungen**
@@ -1805,7 +1811,7 @@ ist der Berechnung der Ersatzleistung im Sinne des Abs. 2 jenes Beschäftigungsa
 tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrauen der Allgemeinheit in die sachliche Wahrnehmung ihrer vormals dienstlichen Aufgaben zu beeinträchtigen. Für den Fall des Zuwiderhandelns haben die Gemeindebediensteten der Gemeinde eine Konventionalstrafe in Höhe des Dreifachen des für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgelts zu leisten. Der Anspruch auf Erfüllung oder auf Ersatz eines weiteren Schadens ist ausgeschlossen.
 (2) Abs. 1 ist nicht anzuwenden, wenn
 - 1. dadurch das Fortkommen der Gemeindebediensteten unbillig erschwert wird, oder
-- 2. das für den letzten Monat des Dienstverhältnisses gebührende Entgelt das Siebzehnfache der täglichen Höchstbeitragsgrundlage nach § 45 ASVG nicht übersteigt, oder
+- 2. das für den letzten Monat des Dienstverhältnisses gebührende Entgelt das Zwanzigfache der täglichen Höchstbeitragsgrundlage nach § 45 ASVG nicht übersteigt, oder
 - 3. die Gemeinde oder eine oder einer ihrer Vertreterinnen oder Vertreter durch schuldhaftes Verhalten den Gemeindebediensteten begründeten Anlass zur vorzeitigen Auflösung oder zur Kündigung des Dienstverhältnisses gegeben haben, oder
 - 4. die Gemeinde das Dienstverhältnis löst, sofern keiner der in § 127 Abs. 2 Z 1, 3, 4 und 6 bis 8 oder § 126 Abs. 2 aufgezählten Gründe vorliegt, oder
 - 5. das Dienstverhältnis gemäß § 125 Abs. 1 Z 5 endet.
@@ -2255,11 +2261,11 @@ Das Monatsentgelt der in § 151l genannten pädagogischen Fachkräfte richtet si
 Dieser Abschnitt ist auf jene pädagogischen Fachkräfte anzuwenden, die ab dem 1. September 2016 ein Dienstverhältnis zu einer burgenländischen Gemeinde als pädagogische Fachkraft oder als Betreuungsperson (§ 141 Abs. 1) begründen oder eine Erklärung nach § 157g abgegeben haben.
 
 ## § 151o
-<!-- {"label":"§ 151o","id":"LBG40018091","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
+<!-- {"label":"§ 151o","id":"LBG40019184","since":"2017-05-25","amended_by":"LGBl. Nr. 32/2017"} -->
 
 **§ 151o**
 **Dienstzeit**
-(1) Mindestens die Hälfte der Vor- und Nachbereitungszeit (§ 151g Abs. 1 und 4) ist in der Kinderbetreuungseinrichtung abzuleisten. Die in der Kinderbetreuungseinrichtung abzuleistende Vor- und Nachbereitungszeit ist unter Berücksichtigung der dienstlichen Erfordernisse durch einen Dienstplan möglichst gleichmäßig bleibend aufzuteilen.
+(1) Mindestens die Hälfte der Vor- und Nachbereitungszeit (§ 151g Abs. 1 und 4) ist in der Kinderbetreuungseinrichtung abzuleisten. Die in der Kinderbetreuungseinrichtung abzuleistende Vor- und Nachbereitungszeit ist unter Berücksichtigung der dienstlichen Erfordernisse und der berechtigten Interessen der pädagogischen Fachkräfte durch einen Dienstplan möglichst gleichmäßig bleibend aufzuteilen.
 (2) Zu den Vor- und Nachbereitungsarbeiten zählt auch die Beaufsichtigung der Kinder vor Beginn und nach Ende der Gruppenarbeitszeit (Randzeit).
 Die pädagogischen Fachkräfte sind - wenn dies angeordnet wird - verpflichtet, von der in der Kinderbetreuungseinrichtung abzuleistenden wöchentlichen Vor- und Nachbereitungszeit höchstens zwei Stunden wöchentlich die Kinder in den Randzeiten (Abs. 1) zu beaufsichtigen.
 (3) Bei teilzeitbeschäftigten pädagogischen Fachkräften verringern sich die Pflichtzeiten nach den Abs. 1 und 2 entsprechend dem Ausmaß der Teilbeschäftigung.
@@ -2474,7 +2480,7 @@ Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach �
 (3) Auf die Erklärung ist § 157g Abs. 1 bis 3 mit der Maßgabe anzuwenden, dass die Erklärung bis spätestens 30. September 2017 abgegeben werden kann und mit Beginn des neuen Dienstverhältnisses wirksam wird.
 
 ## § 158
-<!-- {"label":"§ 158","id":"LBG40018080","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
+<!-- {"label":"§ 158","id":"LBG40019188","since":"2017-05-25","amended_by":"LGBl. Nr. 32/2017"} -->
 
 **X. HAUPTSTÜCK**
 **Schlussbestimmungen**
@@ -2482,36 +2488,36 @@ Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach �
 **Verweise**
 (1) Soweit in diesem Gesetz auf andere Landesgesetze verwiesen wird und nicht ausdrücklich etwas anderes bestimmt wird, sind diese Landesgesetze in der jeweils geltenden Fassung anzuwenden.
 (2) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in der nachstehend angeführten Fassung anzuwenden:
-- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015,
+- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I. Nr. 75/2016 und der Kundmachung BGBl. II Nr. 260/2016,
 - 2. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013,
-- 3. Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015,
+- 3. Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2016,
 - 4. Arbeitsplatz-Sicherungsgesetz 1991, BGBl. Nr. 683/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013,
-- 5. Arbeitsvertragsrechts-Anpassungsgesetz - AVRAG, BGBl. Nr. 459/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2015,
-- 6. Behinderteneinstellungsgesetz (BEinstG), BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015,
-- 7. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2015,
+- 5. Arbeitsvertragsrechts-Anpassungsgesetz - AVRAG, BGBl. Nr. 459/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2016,
+- 6. Behinderteneinstellungsgesetz (BEinstG), BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2016,
+- 7. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2016,
 - 8. Gesetz über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung - BAK-G, BGBl. I Nr. 72/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2015,
 - 9. Bundespflegegeldgesetz, BGBl. Nr. 110/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2015,
 - 10. Eingetragene Partnerschaft-Gesetz - EPG, BGBl. I Nr. 135/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 179/2013 und der Kundmachung BGBl. I Nr. 25/2015,
-- 11. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015,
-- 12. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2015,
-- 13. Gehaltsgesetz 1956 - GehG, BGBl. Nr. 54/1956, in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015,
-- 14. Heeresversorgungsgesetz, BGBl. Nr. 27/1964, in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015,
-- 15. Hochschulgesetz 2005, BGBl. I Nr. 30/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2015,
+- 11. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2016,
+- 12. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2016,
+- 13. Gehaltsgesetz 1956 - GehG, BGBl. Nr. 54/1956, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2016,
+- 14. Heeresversorgungsgesetz, BGBl. Nr. 27/1964, in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015,
+- 15. Hochschulgesetz 2005, BGBl. I Nr. 30/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2016,
 - 16. Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015 und der Kundmachung BGBl. II Nr. 424/2015,
-- 17. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015 und der Kundmachung BGBl. II Nr. 424/2015,
+- 17. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2016,
 - 18. Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015,
-- 19. Opferfürsorgegesetz, BGBl. Nr. 183/1947, in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015,
-- 20. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2015,
-- 21. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2015,
+- 19. Opferfürsorgegesetz, BGBl. Nr. 183/1947, in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015 und der Kundmachung BGBl. II Nr. 424/2015,
+- 20. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2016,
+- 21. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2016,
 - 22. Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 154/2015,
-- 23. Strafprozeßordnung 1975 - StPO, BGBl. Nr. 631/1975, in der Fassung der Kundmachung BGBl. I Nr. 112/2015,
+- 23. Strafprozeßordnung 1975 - StPO, BGBl. Nr. 631/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2016 und der Kundmachung BGBl. I Nr. 92/2016,
 - 24. Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2014,
 - 25. Universitätsgesetz 2002, BGBl. I Nr. 120/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2015,
 - 26. Unvereinbarkeits- und Transparenz-Gesetz (Unv-Transparenz-G), BGBl. Nr. 330/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2013,
-- 27. Vertragsbedienstetengesetz 1948 - VBG, BGBl. Nr. 86/1948, in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015,
-- 28. Volksgruppengesetz, BGBl. Nr. 396/1976, in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2013,
-- 29. Wehrgesetz 2001, BGBl. I Nr. 146/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015,
-- 30. Zivildienstgesetz 1986, BGBl. Nr. 679/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 146/2015,
+- 27. Vertragsbedienstetengesetz 1948 - VBG, BGBl. Nr. 86/1948, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2016,
+- 28. Volksgruppengesetz - VoGrG, BGBl. Nr. 396/1976, in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2013,
+- 29. Wehrgesetz 2001 - WG 2001, BGBl. I Nr. 146/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015,
+- 30. Zivildienstgesetz 1986 - ZDG, BGBl. Nr. 679/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 146/2015,
 - 31. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2013.
 
 ## § 159
@@ -2522,11 +2528,11 @@ Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach �
 Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 Bezug genommen oder verwiesen oder dieses Gesetz für anwendbar erklärt wird, treten an die Stelle der oder zusätzlich zu den bezogenen oder verwiesenen Bestimmungen die Bestimmungen dieses Gesetzes.
 
 ## § 160
-<!-- {"label":"§ 160","id":"LBG40018081","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
+<!-- {"label":"§ 160","id":"LBG40019189","since":"2017-05-25","amended_by":"LGBl. Nr. 32/2017"} -->
 
 **§ 160**
 **Umsetzungshinweise**
-Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
+(1) Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 1. Richtlinie 89/391/EWG über die Durchführung von Maßnahmen zur Verbesserung der Sicherheit und des Gesundheitsschutzes der Arbeitnehmer bei der Arbeit, ABI. Nr. L 183 vom 29.06.1989 S. 1, in der Fassung der Verodnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1,
 - 2. (entfallen mit LGBl. Nr. 48/2015)
 - 3. Richtlinie 97/81/EG zu der von UNICE, CEEP und EGB geschlossenen Rahmenvereinbarung über Teilzeitarbeit, ABl. Nr. L 014 vom 20.01.1998 S. 9,
@@ -2543,6 +2549,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 14. Richtlinie 2011/51/EU zur Änderung der Richtlinie 2003/109/EG zur Erweiterung ihres Anwendungsbereiches auf Personen, die internationalen Schutz genießen, ABl. Nr. L 132 vom 19.05.2011 S. 1,
 - 15. Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Personen mit Anspruch auf internationalen Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 337 vom 20.12.2011 S. 9,
 - 16. Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaats aufzuhalten und zu arbeiten, sowie ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1.
+(2) Durch § 162 Abs. 7 zweiter und dritter Halbsatz und Abs. 7a wird Art. 16 lit. a der Richtlinie 2000/78/EG zur Festlegung eines allgemeinen Rahmens für die Verwirklichung der Gleichbehandlung in Beschäftigung und Beruf, ABl. Nr. L 303 vom 02.12.2000 S. 16, für den Bereich des Dienstrechts des Landesbediensteten im österreichischen Recht umgesetzt.
 
 ## § 161
 <!-- {"label":"§ 161","id":"LBG40016520","since":"2015-01-01"} -->
@@ -2552,7 +2559,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
 
 ## § 162
-<!-- {"label":"§ 162","id":"LBG40018500","since":"2017-01-01","amended_by":"LGBl. Nr. 83/2016"} -->
+<!-- {"label":"§ 162","id":"LBG40019190","since":"2017-05-25","amended_by":"LGBl. Nr. 32/2017"} -->
 
 **§ 162**
 **Inkrafttreten, Außerkrafttreten**
@@ -2568,10 +2575,18 @@ Auf § 57 Abs. 1 in der Fassung LGBl. Nr. 42/2014 beruhenden Rückforderungsansp
 - 1. § 62 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 48/2015 sowie
 - 2. § 57 Abs. 1 in der Fassung der Z 13 dieses Gesetzes, § 58 Abs. 1 in der Fassung der Z 16 dieses Gesetzes und § 144 Abs. 1 in der Fassung der Z 51 dieses Gesetzes
 in Kraft.
-(7) Mit 1. November 2015 treten
-- 1. die die §§ 66, 67, 68, 107, 155, 157a, 157b, 157c, 157d, 157e und 157f betreffenden Einträge im Inhaltsverzeichnis, § 7 Abs. 3, § 60 Abs. 3, §§ 66, 67, 68, 70 Abs. 6, § 74 Abs. 3, § 78 Abs. 5, § 88 Abs. 4, §§ 89, 92 Abs. 1 und 6, §§ 107, 125 Abs. 5, § 139 Abs. 3, § 144 Abs. 2, § 149 Abs. 1 und 1a und §§ 157a, 157b, 157c, 157d, 157e und 157f in der Fassung des Gesetzes LGBl. Nr. 48/2015 sowie
+(7) In der Fassung des Gesetzes LGBl. Nr. 48/2015 treten in Kraft:
+- 1. die die §§ 66, 67, 68, 107, 155, 157a, 157b, 157c, 157d, 157e und 157f betreffenden Einträge im Inhaltsverzeichnis, § 7 Abs. 3, § 60 Abs. 3, §§ 68, 70 Abs. 6, § 74 Abs. 3, § 78 Abs. 5, § 88 Abs. 4, §§ 89, 92 Abs. 1 und 6, §§ 107, 125 Abs. 5, § 139 Abs. 3, § 144 Abs. 2, § 149 Abs. 1 und 1a und §§ 157a, 157b, 157c, 157d, 157e und 157f sowie
 - 2. § 57 in der Fassung der Z 14 und 15 dieses Gesetzes, § 58 in der Fassung der Z 17 und 18 dieses Gesetzes und § 144 Abs. 1 in der Fassung der Z 52 dieses Gesetzes
-in Kraft; gleichzeitig treten § 6 Abs. 4 und 5, § 7 Abs. 3 Z 2, § 55 Abs. 5, § 58 Abs. 2, §§ 155 und 160 Abs. 2 außer Kraft. §§ 66 und 67 sind in allen früheren Fassungen in laufenden und künftigen Verfahren nicht mehr anzuwenden. §§ 155 und 160 Abs. 2 sind in laufenden und künftigen Verfahren nicht mehr anzuwenden.
+mit 1. November 2015; gleichzeitig treten § 6 Abs. 4 und 5, § 7 Abs. 3 Z 2, § 55 Abs. 5, § 58 Abs. 2, §§ 155 und 160 Abs. 2 außer Kraft; §§ 155 und 160 Abs. 2 sind in allen vor 1. November 2015 kundgemachten Fassungen in laufenden und künftigen Verfahren nicht mehr anzuwenden.
+(7a) In der Fassung des Gesetzes LGBl. Nr. 48/2015 treten die §§ 66 und 67 mit 1. Jänner 1972 in Kraft, diese Bestimmungen sowie die bis zum Ablauf des 31. Dezember 2014 auf Gemeindebedienstete anwendbaren Bestimmungen der §§ 41 und 51 des Burgenländischen Landesvertragsbedienstetengesetzes 2013 - Bgld. LVBG 2013, LGBl. Nr. 57/2013 sowie der §§ 19 und 26 des Vertragsbedienstetengesetzes 1948 - VBG, BGBl. Nr. 86/1948, sind in allen vor 1. November 2015 kundgemachten und auf Gemeindebedienstete anwendbaren Fassungen in laufenden und künftigen Verfahren nicht mehr anzuwenden.
+(7b) Verfahren im Sinne von Abs. 7 und 7a sind insbesondere alle Verfahren vor den Verwaltungsbehörden, vor dem Bundesverwaltungsgericht oder einem Landesverwaltungsgericht, dem Verwaltungsgerichtshof oder vor den ordentlichen Gerichten, welche
+- 1. die Feststellung eines Vorrückungsstichtages,
+- 2. die Feststellung einer besoldungsrechtlichen Stellung unter Anwendung der Bestimmungen nach § 67 über die Anrechnung von Vordienstzeiten in einer Fassung, die vor dem 1. November 2015 kundgemacht wurde,
+- 3. Leistungen für einen Zeitraum vor Ablauf des 31. Oktober 2015 auf Grundlage einer behaupteten rechtlichen Stellung, wie sich aus einer Feststellung nach Z 1 oder 2 ergeben würde, oder
+- 4. Leistungen für einen Zeitraum nach Ablauf des 31. Oktober 2015 auf Grundlage einer behaupteten rechtlichen Stellung, wie sie sich aus einer Feststellung nach Z 1 oder 2 ergeben würde,
+zum Gegenstand haben.
+(7c) Mit Abs. 7, 7a sowie 7b wird Art. 16 lit. a der Richtlinie 2000/78/EG zur Festlegung eines allgemeinen Rahmens für die Verwirklichung der Gleichbehandlung in Beschäftigung und Beruf, ABl. Nr. L 303 vom 02.12.2000 S. 16, für den Bereich des Dienstrechts der Gemeindebediensteten im Landesrecht umgesetzt.
 (8) Mit 1. Jänner 2016 treten die die §§ 93, 139a, 144a und das VIIa. Hauptstück betreffenden Einträge im Inhaltsverzeichnis, § 1 Abs. 2, § 15 Abs. 2, 3a und 6, § 18 Abs. 5, die Überschrift zu § 93, § 118 Abs. 1 und 2, §§ 139a, 143 Abs. 4, §§ 144a, 147 Abs. 1, das VIIa. Hauptstück, § 158 Abs. 2 und § 159 in der Fassung des Gesetzes LGBl. Nr. 48/2015 in Kraft.
 (9) Das Bgld. Kindergarten- und Hortedienstrechtsgesetz, LGBl. Nr. 30/1993, in der Fassung des Gesetzes LGBl. Nr. 79/2013, tritt mit 31. Dezember 2015 außer Kraft.
 (10) In der Fassung des Gesetzes LGBl. Nr. 52/2016 treten in Kraft:
@@ -2582,6 +2597,15 @@ in Kraft; gleichzeitig treten § 6 Abs. 4 und 5, § 7 Abs. 3 Z 2, § 55 Abs. 5, 
 - 5. das Inhaltsverzeichnis, §§ 88a und 90 Abs. 3, der 1. Abschnitt des VII. Hauptstückes, § 142, die Überschrift des § 143, §§ 143, 148 Abs. 2 und 4, § 149 Abs. 1, § 150a, der 2. Abschnitt des VII. Hauptstückes, §§ 150b und 150c, der 3. Abschnitt des VII. Hauptstückes, §§ 150d, 150e und 151, der 1. Abschnitt des VIIa. Hauptstückes, § 151a Abs. 1, §§ 151b, 151c Abs. 1, 1a, 3 und 5, § 151g Abs. 1 und 4, §§ 151h, 151i Abs. 1, § 151k, der 2. Abschnitt des VIIa. Hauptstückes, §§ 151l und 151m, der 3. Abschnitt des VIIa. Hauptstückes, §§ 151n, 151o, 151p, 157g, 157h, 157i, 158 Abs. 2 und § 160 Z 10 mit 1. September 2016; gleichzeitig treten § 15 Abs. 6 und § 144 außer Kraft.
 § 90 in der Fassung des Gesetzes LGBl. Nr. 52/2016, ist auf Dienstreisen und Dienstverrichtungen im Dienstort anzuwenden, die nach dem 31. August 2016 geendet haben.
 (11) Die Änderung des Inhaltsverzeichnisses, § 5 Abs. 3, § 18 Abs. 8 und 9, § 20 Abs. 3, § 62 Abs. 11, §§ 134 und 157j in der Fassung des Gesetzes LGBl. Nr. 83/2016 treten mit 1. Jänner 2017 in Kraft.
+(12) In der Fassung des Gesetzes LGBl. Nr. 32/2017 treten in Kraft:
+- 1. § 87 Abs. 1 mit 27. Juli 2011,
+- 2. § 131 Abs. 2, 4 und 5 mit 2. August 2004,
+- 3. § 67 Abs. 2 Z 4 und Abs. 7, § 68 Abs. 3, § 89 Abs. 7, § 92 Abs. 6 und § 157a Abs. 2a, 2b und 2c mit 1. November 2015,
+- 4. § 1 Abs. 3, § 87 Abs. 5 und § 157f Abs. 4 mit 1. Jänner 2016,
+- 5. §§ 150b, 150d, 151l, 151n, 151e Abs. 3 (Z 31), § 157g Abs. 1, 2 und 6, § 157l und der Eintrag im Inhaltsverzeichnis zu § 157l mit 1. September 2016; gleichzeitig tritt § 88a Abs. 2 außer Kraft,
+- 6. §§ 57, 58 Abs. 1, § 62 Abs. 1, § 88 Abs. 2, § 150c Abs. 1, §§ 151, 151c Abs. 1a, § 151e Abs. 1, § 151e Abs. 3 (Z 32), § 151e Abs. 6, § 157k sowie der Eintrag im Inhaltsverzeichnis zu § 157k mit 1. Jänner 2017,
+- 7. § 1 Abs. 4, § 6 Abs. 1 Z 2 und Abs. 4, § 114 Abs. 5, § 125 Abs. 5, § 131 Abs. 8, § 132 Abs. 2 Z 2, § 151o Abs. 1, § 158 Abs. 2 und § 160 mit dem auf die Kundmachung folgenden Tag,
+- 8. § 6 Abs. 6 mit 1. September 2017.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40018083","since":"2015-11-01"} -->
