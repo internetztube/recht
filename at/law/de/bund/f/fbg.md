@@ -157,11 +157,11 @@ bei eingetragenen Personengesellschaften außerdem:
 (2) Den Urkunden in deutscher Sprache können beglaubigte Übersetzungen der Urkunden in eine Amtssprache der Europäischen Gemeinschaft angeschlossen werden. Auf die Übersetzungen ist in der Datenbank des Firmenbuchs in geeigneter Weise hinzuweisen. Im Fall einer Abweichung zwischen den in deutscher Sprache offen gelegten Urkunden und Angaben und diesen Übersetzungen können letztere Dritten nicht entgegengehalten werden; diese können sich jedoch auf diese Übersetzungen berufen, es sei denn, derjenige, der die Urkunden eingereicht hat, weist nach, dass ihnen die deutsche Fassung bekannt war.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12039259","since":"1996-07-01","amended_by":"BGBl. I Nr. 10/1997"} -->
+<!-- {"label":"§ 13","id":"NOR40192666","since":"2017-06-01","amended_by":"BGBl. I Nr. 60/2017"} -->
 
 **Mitteilungspflichten**
 § 13. (1) Die Gerichte und Verwaltungsbehörden, die Staatsanwaltschaften, die zuständigen gesetzlichen Interessenvertretungen, sowie die Notare als Gerichtskommissäre in Verlassenschaftssachen haben die zu ihrer Kenntnis gelangenden Fälle einer unrichtigen, unvollständigen oder unterlassenen Anmeldung oder Eintragung dem Gericht unverzüglich mitzuteilen.
-(2) Die Gewerbebehörde ist verpflichtet, bei den nach § 2 eingetragenen Rechtsträgern den Gewerberechtswortlaut, Gewerbeinhaber, gewerberechtlichen Geschäftsführer oder Pächter, Fortbetriebsberechtigten, Standort und die Zwangsverpachtung oder Zwangsverwaltung sowie alle Änderungen und Löschungen der oben genannten Daten unverzüglich dem Gericht mitzuteilen. Dieser Mitteilungspflicht ist durch Verknüpfung der Daten des Zentralen Gewerberegisters mit der Datenbank des Firmenbuchs nachzukommen.
+(2) Die Gewerbebehörde ist verpflichtet, bei den nach § 2 eingetragenen Rechtsträgern das Erlöschen der einzigen oder letzten Gewerbeberechtigung unverzüglich dem Gericht mitzuteilen. Dieser Mitteilungspflicht ist durch Verknüpfung der Daten des Gewerbeinformationssystems Austria (GISA) mit der Datenbank des Firmenbuchs nachzukommen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40070262","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -226,14 +226,18 @@ bei eingetragenen Personengesellschaften außerdem:
 (5) Sonstige gesetzliche Zustellungsanordnungen bleiben unberührt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40124514","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 22","id":"NOR40192667","since":"2017-06-01","amended_by":"BGBl. I Nr. 60/2017"} -->
 
 **Benachrichtigungen**
 § 22. (1) Von allen Eintragungen ist das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel zu benachrichtigen. Der Bundesminister für Justiz wird ermächtigt, nach Maßgabe der technischen und personellen Möglichkeiten sowie unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit im Einvernehmen mit dem Bundesminister für Finanzen anzuordnen, daß diese Benachrichtigungen auf elektronischem Wege erfolgen; er kann hiebei zur Vereinfachung von Verwaltungsabläufen bestimmen, auf welche Daten die Benachrichtigungspflicht beschränkt wird und an welche Organisationseinheiten diese Daten zu übermitteln sind.
-(2) Die Sozialversicherungsanstalt der gewerblichen Wirtschaft ist zu benachrichtigen
-- a) von der Eintragung eines unbeschränkt haftenden Gesellschafters einer eingetragenen Personengesellschaft sowie des Geschäftsführers einer Gesellschaft mit beschränkter Haftung und von der Löschung solcher Eintragungen, jeweils unter Anführung des Tages, an dem die Anmeldung bei Gericht eingelangt ist;
-- b) von der Eintragung eines Gesellschafters einer Gesellschaft mit beschränkter Haftung und der Löschung solcher Eintragungen;
-- c) von Änderungen der Firma, der Rechtsform und des Sitzes einer eingetragenen Personengesellschaft oder einer Gesellschaft mit beschränkter Haftung.
+(2) Die Sozialversicherungsanstalt der gewerblichen Wirtschaft ist zu benachrichtigen:
+- 1. Bei einer eingetragenen Personengesellschaft, in der zumindest eine natürliche Person unbeschränkt haftender Gesellschafter ist bzw. wird,
+  - a) von der Eintragung oder Löschung einer solchen natürlichen Person als unbeschränkt haftender Gesellschafter, unter Anführung des Tages, an dem die Anmeldung bei Gericht eingelangt ist;
+  - b) von Änderungen der Firma, der Rechtsform, des Sitzes oder der Geschäftsanschrift der Gesellschaft.
+- 2. Bei einer Gesellschaft mit beschränkter Haftung, in der zumindest eine natürliche Person zugleich Geschäftsführer und Gesellschafter ist bzw. wird,
+  - a) von der Eintragung oder Löschung einer solchen natürlichen Person als Geschäftsführer oder Gesellschafter, unter Anführung des Tages, an dem die Anmeldung bei Gericht eingelangt ist;
+  - b) von Eintragungen betreffend die Höhe der von einer solchen natürlichen Person übernommenen Stammeinlage;
+  - c) von Änderungen der Firma, der Rechtsform, des Sitzes oder der Geschäftsanschrift der Gesellschaft.
 (2a) Von allen Eintragungen ist die Oesterreichische Nationalbank, soweit sie diese Daten für ihr gesetzlich oder gemeinschaftsrechtlich zugewiesene Aufgaben benötigt, zu benachrichtigen. Der Bundesminister für Justiz wird ermächtigt, nach Maßgabe der technischen und personellen Möglichkeiten anzuordnen, dass diese Benachrichtigungen gegen Kostenersatz auf elektronischem Weg erfolgen.
 (3) Diese Benachrichtigungen sind nach Maßgabe der technischen Möglichkeiten auf automationsunterstütztem Weg durchzuführen.
 
@@ -306,7 +310,7 @@ bei eingetragenen Personengesellschaften außerdem:
 (2) Nach dem Vollzug dürfen Eingabefehler nur noch im Verfahren nach § 26 berichtigt werden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40078463","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
+<!-- {"label":"§ 33","id":"NOR40192668","since":"2017-06-01","amended_by":"BGBl. I Nr. 60/2017"} -->
 
 **Auszüge und Einsichtnahme bei Gericht**
 § 33. (1) Die Einsicht in das Hauptbuch (§ 9 UGB) ist durch Ausdrucke (Firmenbuchauszüge) zu gewähren.
@@ -314,14 +318,15 @@ bei eingetragenen Personengesellschaften außerdem:
 (2a) Auf Verlangen hat das Gericht kurze Mitteilungen über die in die Urkundensammlung aufgenommenen Urkunden mündlich zu erteilen; statt dessen kann eine dementsprechende Einsicht in die Urkundensammlung mit Hilfe geeigneter technischer Vorrichtungen gewährt werden.
 (3) Auszüge aus dem Firmenbuch sind von jedem in § 120 JN genannten Gerichtshof, nach Maßgabe der technischen Möglichkeiten auch von den Bezirksgerichten zu gewähren.
 (4) Gelöschte Eintragungen werden nur auf besonderen Antrag in den Auszug aufgenommen.
-(5) Auf Verlangen können auch die im § 13 Abs. 2 angeführten Daten aus dem zentralen Gewerberegister sowie die OeNB-Identnummer im Firmenbuchauszug wiedergegeben werden.
+(5) Im Firmenbuchauszug ist auch die OeNB-Identnummer wiederzugeben.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40177117","since":"2016-01-01","amended_by":"BGBl. I Nr. 156/2015"} -->
+<!-- {"label":"§ 34","id":"NOR40192669","since":"2017-06-01","amended_by":"BGBl. I Nr. 60/2017"} -->
 
 **Firmenbuchabfrage**
 § 34. (1) Nach Maßgabe der technischen und personellen Möglichkeiten ist jedermann zur Einzelabfrage aus dem Firmenbuch mittels automationsunterstützter Datenübermittlung befugt.
 (1a) Elektronische Auszüge aus der Datenbank des Firmenbuchs sind zu beglaubigen. Der Beglaubigungsvermerk besteht darin, dass mit der elektronischen Signatur der Justiz (§ 89c Abs. 3 GOG) bestätigt wird, dass die Urkunde mit den in der Firmenbuchdatenbank gespeicherten Daten übereinstimmt.
+(1b) Für die Einzelabfrage ist auch ein Teilauszug (Kurzinformation) anzubieten, der neben der Firmenbuchnummer die Firma, die Rechtsform, den Sitz, den Registerstaat und die Geschäftsanschrift des Rechtsträgers enthält.
 (2) Firmenbuchabfragen, die sich auf den gesamten Datenbestand des Firmenbuchs, auf Veränderungen desselben oder auf beides beziehen, können vom Bundesminister für Justiz nach den Bestimmungen des Informationsweiterverwendungsgesetzes, BGBl. I Nr. 135/2005 in der jeweils geltenden Fassung, lizenziert werden; die Lizenz darf in Ansehung personenbezogener Daten nur eine Verwendung im Zusammenhang mit den Zwecken des Firmenbuchs erlauben.
 
 ## § 35
@@ -350,6 +355,23 @@ bei eingetragenen Personengesellschaften außerdem:
 **Auflagen**
 § 36. Für die Abfrage aus dem Firmenbuch können zur Sicherung des ordnungsgemäßen Betriebs Auflagen erteilt werden.
 
+## § 37
+<!-- {"label":"§ 37","id":"NOR40192674","since":"2017-06-01","amended_by":"BGBl. I Nr. 60/2017"} -->
+
+**Europäisches System der Registervernetzung**
+§ 37. (1) Eintragungen im Hauptbuch und in die Urkundensammlung aufgenommene Urkunden werden nach Maßgabe des Abs. 4 erster Satz auch über das Europäische Justizportal zugänglich gemacht. Zu diesem Zweck wird der Inhalt der Datenbank des Firmenbuchs (§ 29) insoweit an die zentrale Europäische Plattform nach Art. 4a Abs. 1 der Richtlinie 2009/101/EG zur Koordinierung der Schutzbestimmungen, die in den Mitgliedstaaten den Gesellschaften im Sinne des Artikels 48 Absatz 2 des Vertrags im Interesse der Gesellschafter sowie Dritter vorgeschrieben sind, um diese Bestimmungen gleichwertig zu gestalten, ABl. Nr. L 258 vom 01.10.2009 S. 11, zuletzt geändert durch die Richtlinie 2013/24/EU, ABl. Nr. L 158 vom 10.06.2013 S. 365, übermittelt, als dies für die Eröffnung eines Zugangs zu den authentischen Firmenbuchdaten über den Suchdienst des Europäischen Justizportals erforderlich ist.
+(2) Den im Firmenbuch eingetragenen inländischen Rechtsträgern (§ 2) und den inländischen Zweigniederlassungen ausländischer Rechtsträger (§ 12 UGB) wird automationsunterstützt eine einheitliche Europäische Kennung zugeordnet.
+(3) Die Firmenbuchgerichte nehmen in Bezug auf die in Abs. 2 genannten Rechtsträger und Zweigniederlassungen nach Maßgabe des Abs. 4 erster Satz am Informationsaustausch zwischen den Registern über die zentrale Europäische Plattform teil. Zu diesem Zweck übermittelt das für eine Gesellschaft oder einen sonstigen Rechtsträger mit Sitz im Inland zuständige Firmenbuchgericht nach Maßgabe des Abs. 4 an die zentrale Europäische Plattform automationsunterstützt Informationen über
+- 1. die Eintragung der Eröffnung oder Aufhebung eines Insolvenzverfahrens über das Vermögen des Rechtsträgers,
+- 2. die Eintragung der Auflösung der Gesellschaft und die Eintragung über den Schluss der Liquidation oder Abwicklung oder über die Fortsetzung der Gesellschaft,
+- 3. die Löschung des Rechtsträgers sowie
+- 4. das Wirksamwerden einer grenzüberschreitenden Verschmelzung nach § 3 Abs. 2 EU-VerschG in Verbindung mit § 225a Abs. 3 AktG.
+(4) Der Bundesminister für Justiz hat durch Verordnung die Rechtsformen der Rechtsträger und in Bezug auf Zweigniederlassungen ausländischer Rechtsträger auch die Staaten deren Satzungssitzes festzulegen, über die Firmenbuchdaten gemäß Abs. 1 zugänglich gemacht werden und für die ein Informationsaustausch gemäß Abs. 3 stattfindet. Weiters kann der Bundesminister für Justiz durch Verordnung nähere Bestimmungen treffen über
+- 1. die Struktur, die Zuordnung und die Verwendung der Europäischen Kennung,
+- 2. den Umfang der Mitteilungspflicht im Rahmen des Informationsaustauschs zwischen den Registern und die Liste der dabei zu übermittelnden Daten,
+- 3. die Einzelheiten des elektronischen Datenverkehrs nach den Abs. 1 und 3 einschließlich Vorgaben über Datenformate und Zahlungsmodalitäten sowie
+- 4. den Zeitpunkt der erstmaligen Datenübermittlung.
+
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40119955","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
@@ -360,25 +382,28 @@ bei eingetragenen Personengesellschaften außerdem:
 (2) Die Auflösung ist von Amts wegen in das Firmenbuch einzutragen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40070267","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 40","id":"NOR40192670","since":"2017-06-01","amended_by":"BGBl. I Nr. 60/2017"} -->
 
 **Vermögenslosigkeit**
-§ 40. (1) Eine Kapitalgesellschaft, die kein Vermögen besitzt, kann auf Antrag der nach dem Sitz der Gesellschaft zuständigen gesetzlichen Interessenvertretung oder der Steuerbehörde oder von Amts wegen gelöscht werden; mit der Löschung gilt die Gesellschaft als aufgelöst. Eine Abwicklung findet nicht statt. Sofern das Vorhandensein von Vermögen nicht offenkundig ist, gilt eine Kapitalgesellschaft bis zum Beweis des Gegenteils auch dann als vermögenslos, wenn sie trotz Aufforderung durch das Gericht die Jahresabschlüsse und gegebenenfalls die Lageberichte (§§ 277 ff UGB) von zwei aufeinanderfolgenden Geschäftsjahren nicht vollständig vorlegt.
+§ 40. (1) Eine Kapitalgesellschaft, die kein Vermögen besitzt, kann auf Antrag der nach dem Sitz der Gesellschaft zuständigen gesetzlichen Interessenvertretung oder der Steuerbehörde oder von Amts wegen gelöscht werden; mit der Löschung gilt die Gesellschaft als aufgelöst. Eine Abwicklung findet nicht statt. Sofern das Vorhandensein von Vermögen nicht offenkundig ist, gilt eine Kapitalgesellschaft bis zum Beweis des Gegenteils auch dann als vermögenslos, wenn sie die Jahresabschlüsse und gegebenenfalls die Lageberichte (§§ 277 ff UGB) von zwei aufeinanderfolgenden Geschäftsjahren nicht vollzählig zum Firmenbuch eingereicht hat und seit dem Zeitpunkt, zu dem der Jahresabschluss für das zweite Geschäftsjahr einzureichen gewesen wäre, mindestens sechs Monate vergangen sind.
 (2) Vor der Löschung sind die nach dem Sitz der Gesellschaft zuständige gesetzliche Interessenvertretung und die Steuerbehörde zu hören, sofern diese nicht ohnehin selbst Antragsteller waren. Äußern sich diese Stellen binnen vier Wochen nicht, so gilt ihre Zustimmung als gegeben.
 (3) Gerichte und Steuerbehörden haben einander die erbetenen für die Vollziehung dieses Bundesgesetzes erforderlichen Auskünfte zu erteilen.
 (4) Stellt sich nach der Löschung das Vorhandensein von Vermögen heraus, das der Verteilung unterliegt, so findet die Abwicklung statt. Die Abwickler sind auf Antrag eines Beteiligten vom Gericht zu ernennen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40070268","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 41","id":"NOR40192671","since":"2017-06-01","amended_by":"BGBl. I Nr. 60/2017"} -->
 
 **Zustellungen an Gesellschaften ohne gesetzlichen Vertreter**
-§ 41. Hat eine Gesellschaft mit beschränkter Haftung keine gesetzlichen Vertreter, so kann die Aufforderung gemäß § 40 Abs. 1 an die Gesellschafter durch einmonatige Aufnahme in die Ediktsdatei (im Sinn des § 25 Zustellgesetz) zugestellt werden. Diese Aufforderung ist durch die Hinweise zu ergänzen, dass bei Nichtvorlage der fehlenden Jahresabschlüsse innerhalb von vier Monaten nach dem ersten Tag der öffentlichen Bekanntmachung die Vermögenslosigkeit der Gesellschaft vermutet wird und dass alle weiteren Zustellungen im Löschungsverfahren an die zuletzt dem Gericht bekannte Anschrift der Gesellschafter erfolgen werden. Das Gericht hat die Gesellschafter an dieser Anschrift über Form und Inhalt dieser öffentlichen Bekanntmachung zu benachrichtigen. Ein Zustellanstand hinsichtlich dieser Benachrichtigung hindert das weitere Verfahren nicht. Der Löschungsbeschluss ist den Gesellschaftern an dieser Anschrift zuzustellen. Unabhängig von dieser Zustellung an die Gesellschafter gilt die Zustellung des Löschungsbeschlusses an die Gesellschaft und an die Gesellschafter vier Wochen nach Aufnahme in die Ediktsdatei (§ 10 Abs. 1 UGB) als bewirkt.
+§ 41. (1) Hat eine Gesellschaft mit beschränkter Haftung keine gesetzlichen Vertreter, so kann die Verständigung von der beabsichtigten Löschung gemäß § 40 Abs. 1 an die Gesellschafter durch einmonatige Aufnahme in die Ediktsdatei (im Sinn des § 25 Zustellgesetz) zugestellt werden. Diese Verständigung hat den Hinweis zu enthalten, dass alle weiteren Zustellungen im Löschungsverfahren an die zuletzt dem Gericht bekannte Anschrift der Gesellschafter erfolgen werden. Das Gericht hat die Gesellschafter an dieser Anschrift über Form und Inhalt dieser öffentlichen Bekanntmachung zu benachrichtigen. Ein Zustellanstand hinsichtlich dieser Benachrichtigung hindert das weitere Verfahren nicht. Der Löschungsbeschluss ist den Gesellschaftern an dieser Anschrift zuzustellen. Unabhängig von dieser Zustellung an die Gesellschafter gilt die Zustellung des Löschungsbeschlusses an die Gesellschaft und an die Gesellschafter vier Wochen nach Aufnahme in die Ediktsdatei (§ 10 Abs. 1 UGB) als bewirkt.
+(2) Auf Aktiengesellschaften ist Abs. 1 mit der Maßgabe anzuwenden, dass die Benachrichtigungen und Zustellungen statt an die Gesellschafter an die zuletzt im Firmenbuch eingetragen gewesenen oder noch aktuell eingetragenen Mitglieder des Vorstands und des Aufsichtsrats zu erfolgen haben. Hat die Aktiengesellschaft einen im Firmenbuch eingetragenen Alleinaktionär (§ 35 AktG), so ist dieser ebenfalls zu verständigen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12040979","since":"1999-07-01","amended_by":"BGBl. I Nr. 74/1999"} -->
+<!-- {"label":"§ 42","id":"NOR40192672","since":"2017-06-01","amended_by":"BGBl. I Nr. 60/2017"} -->
 
-**Löschung von Genossenschaften**
-§ 42. Die §§ 39 bis 41 finden auf Erwerbs- und Wirtschaftsgenossenschaften mit der Maßgabe Anwendung, daß bei Genossenschaften, die einem Revisionsverband angeschlossen sind, im Fall des § 40 Abs. 1 und 2 der Revisionsverband an die Stelle der gesetzlichen Interessenvertretung tritt.
+**Auflösung und Löschung von Genossenschaften und Privatstiftungen**
+§ 42. (1) Die §§ 39 bis 41 finden auf Erwerbs- und Wirtschaftsgenossenschaften und auf Privatstiftungen nach Maßgabe der Abs. 2 und 3 Anwendung.
+(2) Bei Genossenschaften, die einem Revisionsverband angeschlossen sind, tritt im Fall des § 40 Abs. 1 und 2 der Revisionsverband an die Stelle der gesetzlichen Interessenvertretung. Die Benachrichtigungen und Zustellungen nach § 41 haben statt an die Gesellschafter an die zuletzt im Firmenbuch eingetragen gewesenen oder noch aktuell eingetragenen Mitglieder des Vorstands und gegebenenfalls des Aufsichtsrats zu erfolgen.
+(3) Bei Privatstiftungen haben die Benachrichtigungen und Zustellungen nach § 41 statt an die Gesellschafter an die zuletzt im Firmenbuch eingetragen gewesenen oder noch aktuell eingetragenen Mitglieder des Vorstands und gegebenenfalls des Aufsichtsrats sowie an den derzeitigen oder letzten Stiftungsprüfer zu erfolgen. Soweit Stifter vorhanden sind, sind diese ebenfalls zu verständigen.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40192673","since":"2017-04-25","amended_by":"BGBl. I Nr. 60/2017"} -->
