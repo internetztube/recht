@@ -323,16 +323,14 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 (3) Die Bundesministerin für Justiz hat unter Berücksichtigung der Grundsätze einer einfachen und sparsamen Verwaltung durch Verordnung die näheren Umstände und Modalitäten für die zur Ermittlung des Werts erforderlichen Angaben nach § 26 Abs. 2, für die Inanspruchnahme der Begünstigungen nach § 26a Abs. 1 sowie für die Bescheinigungen nach § 26a Abs. 2 nach Maßgabe der technischen Möglichkeiten zu bestimmen.
 
 ## Art. 1 § 26b
-<!-- {"label":"Art. 1 § 26b","id":"NOR40177054","since":"2016-01-01","amended_by":"BGBl. I Nr. 156/2015"} -->
+<!-- {"label":"Art. 1 § 26b","id":"NOR40192712","since":"2017-06-01","amended_by":"BGBl. I Nr. 60/2017"} -->
 
 **IVa. Pauschalgebühren für Abfragen im Grund- und Firmenbuch**
 **Zahlungspflicht für die Abfragegebühr**
 § 26b. (1) Für die Abfragegebühr nach Tarifpost 9 lit. e sind zahlungspflichtig:
 - 1. die mit dem Zugang zur Grundbuchsdatenbank beauftragten Übermittlungs- und Verrechnungsstellen, die über Auftrag der Endnutzer Abfragen nach Tarifpost 9 lit. e Z 1 bis 16 durchführen;
 - 2. die Bundesrechenzentrum GmbH für im Auftrag der Körperschaften öffentlichen Rechts durchgeführte Abfragen.
-(2) Für die Abfragegebühr nach Tarifpost 10 Z IV sind zahlungspflichtig:
-- 1. die mit dem Zugang zur Firmenbuchdatenbank beauftragten Übermittlungs- und Verrechnungsstellen, die über Auftrag der Endnutzer Abfragen nach Tarifpost 10 Z IV durchführen;
-- 2. die Bundesrechenzentrum GmbH für im Auftrag der öffentlich-rechtlichen Fonds, deren Abgang der Bund zu decken hat, der im jeweiligen Bundesfinanzgesetz bezeichneten Monopol- und Bundesbetriebe, der Sozialhilfeverbände sowie der Körperschaften öffentlichen Rechts durchgeführte Abfragen.
+(2) Für die Abfragegebühr nach Tarifpost 10 Z IV sind die mit dem Zugang zur Firmenbuchdatenbank beauftragten Übermittlungs- und Verrechnungsstellen, die über Auftrag der Endnutzer Abfragen nach Tarifpost 10 Z IV durchführen, zahlungspflichtig.
 (3) Der Anspruch des Bundes auf die Gebühr wird mit der Abfrage begründet.
 
 ## Art. 1 § 27
@@ -397,7 +395,7 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren – zusätzlich zu den Änderungen nach Abs. 1 – jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40187973","since":"2017-01-18","amended_by":"BGBl. I Nr. 100/2016"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40192714","since":"2017-06-01","amended_by":"BGBl. I Nr. 60/2017"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes.
@@ -603,24 +601,23 @@ Minderjährige trifft in allen Instanzen keine Gebührenpflicht.
 | e) Abfragen nach §§ 6 und 7 GUG |
 | 1. Vollabfrage einer Einlagezahl (GBAuszug aktuell) | je abgefragter EZ | 3,36 Euro |
 | 2. Abfrage des A-, B- oder CBlattes einer EZ (GBTeilauszug aktuell) | je abgefragtem Blatt einer EZ | 1,79 Euro |
-| 3. Abfrage der letzten Tagebuchzahl (Plombe) | je abgefragter TZ | 1,68 Euro |
+| 3. Abfrage der letzten Tagebuchzahl (Plombe) | je abgefragter TZ | 42 Cent |
 | 4. Abfrage der Urkundensammlung | je abgefragter Urkunde | 1,05 Euro |
 | 5. Abfrage des Personenverzeichnisses | je abgefragter Person | 1,68 Euro |
 | 6. Abfrage der historischen Einlagezahl (Verzeichnis der gelöschten Eintragungen) | aa) für die letzten fünf Jahre | 1,68 Euro |
 | bb) ohne zeitliche Begrenzung | 3,99 Euro |
-| 7. GBAuszug zu einem bestimmten Stichtag | je abgefragter EZ | 3,99 Euro |
-| 8. GBTeilauszug zu einem bestimmten Stichtag | je abgefragtem Blatt einer EZ | 2,31 Euro |
-| 9. Abfrage der letzten TZ (Plombe) zu einem bestimmten Stichtag | je abgefragter TZ | 2 Euro |
+| 7. Abfrage der KG-Änderungsdaten | je abgefragter KG | 42 Cent |
+| (Anm.: Z 8 und 9 aufgehoben durch Art. 3 Z 5, BGBl. I Nr. 60/2017) |
 | 10. Abfrage der Informationen zu einer Tagebuchzahl (Zusatzinformation) | je abgefragter TZ | 1,68 Euro |
 | 11. Suche nach Kaufverträgen je Katastralgemeinde (KG) | je abgefragter KG | 1,68 Euro |
 | 12. Informationen zu einer Liegenschaftsgruppe im Gruppenverzeichnis | je Liegenschaftsgruppe | 1,68 Euro |
-| 13. Abfrage aus der Digitalen Katastralmappe (DKM-Grafik) je in der Grafik dargestelltem Naturmaß | aa) bis zu 500m bb) bis zu 1 000m cc) bis zu 2 000m | 3,36 Euro 11,60 Euro 44 Euro |
+| 13. Abfrage aus der Digitalen Katastralmappe (Kataster Rastergrafik) je in der Grafik dargestelltem Naturmaß | aa) bis zu 500m bb) bis zu 1 000m cc) bis zu 2 000m | 3,36 Euro 11,60 Euro 44 Euro |
 | 14. Auszug aus dem Grundstücksverzeichnis ohne Grundstücksadresse (GSTAuszug) | aa) für 1 bis 10 Grundstücke | 3,36 Euro |
 | bb) für 11 bis 100 Grundstücke | 11,60 Euro |
 | 15. Auszug aus dem Grundstücksverzeichnis mit Grundstücksadresse | aa) für 1 bis 10 Grundstücke | 3,57 Euro |
 | bb) für 11 bis 100 Grundstücke | 13,70 Euro |
 | 16. Suche nach Grundstücksadressen im Anschriftenverzeichnis (Adresssuche) | aa) bis zu 10 Treffern bb) bis zu 100 Treffern cc) bis zu 1 000 Treffern | 1,05 Euro 3,36 Euro 34 Euro |
-| 17. Abfragen nach Z 1 bis 3 sowie Z 5 bis 12 von Körperschaften öffentlichen Rechts | je abgefragter EZ, TZ, KG, Liegenschaftsgruppe, Person oder je abgefragtem Blatt | 1,58 Euro |
+| 17. Abfragen nach Z 1, 2, 5, 6, 10, 11 und 12 von Körperschaften öffentlichen Rechts | je abgefragter EZ, TZ, KG, Liegenschaftsgruppe, Person oder je abgefragtem Blatt | 1,58 Euro |
 **Anmerkungen**
 Zu a:
 1. Der Eingabengebühr nach Tarifpost 9 lit. a unterliegen alle Eingaben um Eintragung in das Grundbuch (Landtafel, Eisenbahnbuch, Bergbuch). Unter die Gebührenpflicht nach Tarifpost 9 lit. a fallen auch alle Anträge im Sinne des § 4 LiegTeilG auf Einleitung des Aufforderungsverfahrens, der Antrag des Erstehers nach § 237 EO und die Rechtsmittelschriften gegen Beschlüsse des Grundbuchsgerichtes.
@@ -718,9 +715,7 @@ erworben werden.
 | a) Abfragen nach § 34 Abs. 1 Firmenbuchgesetz – FBG (Einzelabfragen) |
 | 1. Aktueller Firmenbuchauszug | 3,36 Euro |
 | 2. Aktueller Firmenbuchauszug mit historischen (gelöschten) Daten | 5,60 Euro |
-| 3. Aktueller Firmenbuchauszug mit Gewerberegister-Daten | 4,20 Euro |
-| 4. Aktueller Firmenbuchauszug mit historischen (gelöschten) Daten und Gewerberegister-Daten | 6 Euro |
-| 5. Kurzinformation (Teilauszug mit Firma, Sitz, Geschäftsanschrift und Rechtsform) | 1,05 Euro |
+| (Anm.: Z 3 bis 5 aufgehoben durch Art. 3 Z 8, BGBl. I Nr. 60/2017) |
 | 6. Teilauszug eingeschränkt auf maximal zwei Personen oder alphabetische Personenliste | 1,05 Euro |
 | 7. European Business Register–Standardauszug | 1,05 Euro |
 | 8. Ergebnis einer Personensuche | 1,05 Euro |
@@ -730,7 +725,7 @@ erworben werden.
 | 15. Suche im Zweig Firmeninformation mit Verknüpfungen pro Personenliste und pro Funktionenübersicht je Person | 1,05 Euro |
 | 16. Suche im Zweig Firmeninfo pro Firmenliste mit Verknüpfungen | 1,05 Euro |
 | 17. Suche im Zweig Firmeninfo pro Firmeninformation mit Verknüpfungen | 1,05 Euro |
-| 18. Abfragen nach Z 1 bis 17 durch die öffentlich-rechtlichen Fonds, deren Abgang der Bund zu decken hat, die im jeweiligen Bundesfinanzgesetz bezeichneten Monopol- und Bundesbetriebe, die Sozialhilfeverbände sowie durch Körperschaften öffentlichen Rechts im Wege der Bundesrechenzentrum GmbH | die Hälfte der nach Z 1 bis 17 ausgewiesenen Gebühr, wobei auf den nächsten vollen Cent aufzurunden ist |
+| (Anm.: Z 18 aufgehoben durch Art. 3 Z 8, BGBl. I Nr. 60/2017) |
 | (Anm.: lit. b aufgehoben durch BGBl. I Nr. 156/2015) |
 **Anmerkungen**
 Zu Z I lit. a:
@@ -762,9 +757,9 @@ Zu Z III:
 19. Ergänzungen, die einem bereits ausgefertigten Schiffsregisterauszug fortsetzungsweise beigesetzt werden, unterliegen der Gebühr nach Tarifpost 10 III; die Gebühr ist auch dann zu entrichten, wenn die Ergänzung ohne Verwendung einer weiteren Seite auf der zur Ausfertigung des ursprünglichen Schiffsregisterauszuges verwendeten Seite niedergeschrieben wird.
 20. Auszüge aus dem Hauptbuch des Firmenbuchs, Jahresabschlüsse und Schiffsregisterauszüge (Ergänzungen, Abschriften) werden erst ausgefolgt, wenn die Gebühr hierfür beigebracht oder die Ermächtigung zum Gebühreneinzug erteilt ist.
 Zu Z IV:
-21. Abfragen des Bundes, der Länder und der Gemeinden zum Amtsgebrauch im Wege der Bundesrechenzentrum GmbH nach Z 1 bis 17 sind von Abfragegebühren befreit.
+21. Abfragen des Bundes, der Länder und der Gemeinden zum Amtsgebrauch sowie sonstiger Körperschaften öffentlichen Rechts zur Erfüllung ihrer Aufgaben im Wege der Bundesrechenzentrum GmbH nach Z 1 bis 17 sind von Abfragegebühren befreit, sofern keine Weitergabe an Dritte erfolgt.
 22. Die Übermittlungs- und Verrechnungsstellen können bei Abfragen nach Tarifpost 10 Z IV einen von der Bundesministerin für Justiz zu genehmigenden für die eigene Tätigkeit angemessenen Zuschlag in Rechnung stellen.
-(Anm.: Z 23 aufgehoben durch BGBl. I Nr. 112/2011)
+23. Für Abfrageprodukte entsteht nur dann eine Gebührenpflicht nach dieser Tarifpost, wenn in Z IV dafür eine Gebühr vorgesehen ist.
 | Tarifpost | Gegenstand | Maßstab für die Gebührenbemessung | Höhe der Gebühren |
 | 11 | E. Beglaubigungen und Beurkundungen |
 | a) | 1. Beglaubigungen von Unterschriften bei einer Bemessungsgrundlage | für jede Unterschrift |
