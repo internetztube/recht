@@ -327,7 +327,7 @@ kann begehren, dass das Gebrauchsmuster dem Gebrauchsmusterinhaber aberkannt und
 (5) Auf die Übertragung des Rechtes aus der Anmeldung eines Gebrauchsmusters sind der Abs. 2 sowie § 43 Abs. 5 und 7 des Patentgesetzes 1970, BGBl. Nr. 259, sinngemäß anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40152651","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+<!-- {"label":"§ 33","id":"NOR40185330","since":"2017-06-01","amended_by":"BGBl. I Nr. 71/2016"} -->
 
 **V. ZUSTÄNDIGKEIT UND VERFAHREN**
 **Allgemeines**
@@ -337,7 +337,7 @@ Im Patentamt sind zuständig:
 - 2. die Rechtsabteilung für das Verfahren in Angelegenheiten, die sich auf die Übertragung des Rechtes aus der Gebrauchsmusteranmeldung, auf andere rechtliche Verfügungen über ein solches Recht, auf registrierte Gebrauchsmuster – mit Ausnahme der Erstellung des Recherchenberichtes und der Kenntnisnahme eines Verzichts auf ein Gebrauchsmuster – oder auf Anträge auf Wiedereinsetzung in den vorigen Stand beziehen, soweit nicht die Nichtigkeitsabteilung zuständig ist;
 - 3. die Nichtigkeitsabteilung für das Verfahren über Anträge auf Nichtigerklärung, Aberkennung, Abhängigerklärung, auf Nennung als Erfinder, auf Anerkennung des Vorbenützerrechtes und über Feststellungsanträge.
 (Anm.: Z 4 aufgehoben durch BGBl. I Nr. 126/2013)
-(2) Die §§ 51 bis 56, 57 Abs. 2, §§ 57b bis 58b, 60 Abs. 1 und 2, §§ 61, 64, 66 bis 69, 76 bis 79, 82 bis 86, 126 bis 137 des Patentgesetzes 1970 sind sinngemäß anzuwenden.
+(2) Die §§ 51 bis 56, 57 Abs. 2, §§ 57b bis 58, 60 Abs. 1 und 2, §§ 61, 64, 66 bis 69, 76 bis 79, 82 bis 86, 126 bis 137 des Patentgesetzes 1970 sind sinngemäß anzuwenden.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12037482","since":"1994-04-01"} -->
