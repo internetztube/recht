@@ -250,12 +250,12 @@ language_status: "official"
 (3) Der Anspruch verjährt gegenüber dem gutgläubigen Musterinhaber innerhalb dreier Jahre vom Tag seiner Eintragung in das Musterregister an. § 49 Abs. 4, 6 und 7 des Patentgesetzes 1970 ist sinngemäß anzuwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40152759","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+<!-- {"label":"§ 26","id":"NOR40185335","since":"2017-06-01","amended_by":"BGBl. I Nr. 71/2016"} -->
 
 **IV. ZUSTÄNDIGKEIT UND VERFAHREN**
 **Allgemeines**
 § 26. (1) Zur Beschlussfassung und zu den sonstigen Erledigungen in Angelegenheiten des Musterschutzes ist, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, das Patentamt zuständig. Im Patentamt ist hiezu das nach der Geschäftsverteilung zuständige Mitglied der mit diesen Angelegenheiten betrauten Rechtsabteilung berufen, soweit sie nicht dem Präsidenten oder der Nichtigkeitsabteilung vorbehalten sind.
-(2) Die §§ 52 bis 56, 57 Abs. 2, §§ 57b, 58, 58a, 58b, 60, 61, 64, 66 bis 69, 76, 79, 82 bis 86 und 126 bis 137 des Patentgesetzes 1970 sind sinngemäß anzuwenden.
+(2) Die §§ 52 bis 56, 57 Abs. 2, §§ 57b, 58, 60, 61, 64, 66 bis 69, 76, 79, 82 bis 86 und 126 bis 137 des Patentgesetzes 1970 sind sinngemäß anzuwenden.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40152760","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
