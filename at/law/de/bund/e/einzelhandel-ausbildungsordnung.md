@@ -13,7 +13,7 @@ language_status: "official"
 # Einzelhandel-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40170482","since":"2015-06-01"} -->
+<!-- {"label":"§ 1","id":"NOR40193254","since":"2017-06-01","amended_by":"BGBl. II Nr. 130/2017"} -->
 
 **Lehrberuf Einzelhandel**
 § 1. (1) Der Lehrberuf Einzelhandel ist mit einer Lehrzeit von drei Jahren und folgenden Schwerpunkten eingerichtet:
@@ -31,8 +31,11 @@ language_status: "official"
 - 12. Sportartikel,
 - 13. Telekommunikation,
 - 14. Textilhandel,
-- 15. Uhren- und Juwelenberatung.
-(2) Aufbauend auf die Inhalte des Schwerpunktes Allgemeiner Einzelhandel ist maximal die Ausbildung in einem der Schwerpunkte gemäß Z 2 bis Z 15 möglich.
+- 15. Uhren- und Juwelenberatung,
+- 16. Digitaler Verkauf.
+(2) Aufbauend auf die Inhalte des Schwerpunktes Allgemeiner Einzelhandel ist unbeschadet Abs. 2a maximal die Ausbildung in einem der Schwerpunkte gemäß Abs. 1 Z 2 bis Z 15 möglich.
+(2a) Nur der Schwerpunkt gemäß Abs. 1 Z 16 kann ergänzend zu den Schwerpunkten gemäß Abs. 1 Z 1 bis Z 15 gewählt werden.
+(2b) Der Schwerpunkt „Digitaler Verkauf“ ist als Ausbildungsversuch eingerichtet. In die Ausbildung in diesem Schwerpunkt kann bis zum Ablauf des 30. Juni 2022 eingetreten werden.
 (3) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Einzelhandelskaufmann oder Einzelhandelskauffrau) zu bezeichnen.
 (4) Die Schwerpunktausbildung ist jedenfalls im Lehrvertrag durch einen entsprechenden Hinweis neben der Bezeichnung des Lehrberufs zu vermerken.
 
@@ -47,7 +50,7 @@ language_status: "official"
 - 4. unterstützen Unternehmensprozesse aus betriebswirtschaftlicher und kundenorientierter Sicht von der Beschaffung bis zum Verkauf.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40170484","since":"2015-06-01"} -->
+<!-- {"label":"§ 3","id":"NOR40193255","since":"2017-06-01","amended_by":"BGBl. II Nr. 130/2017"} -->
 
 **Berufliche Handlungskompetenzen**
 § 3. (1) Mit dem positiven Abschluss der Lehrabschlussprüfung und der Berufsschule unter Berücksichtigung von § 23 und § 27 Berufsausbildungsgesetz (BAG) verfügt der/die Einzelhandelskaufmann/frau über folgende zentrale berufliche Handlungskompetenzen. Diese umfassen jeweils eine fachliche, methodische, personale und soziale Dimension. Sie befähigen den/die Einzelhandelskaufmann/frau in seinem/ihrem Beruf selbstständig und eigenverantwortlich zu handeln.
@@ -175,9 +178,16 @@ Der/die Einzelhandelskaufmann/frau – Schwerpunkt Uhren- und Juwelenberatung
   - c) informiert über die Pflege und Handhabung von Uhren und Uhrbändern,
   - d) reinigt und pflegt Schmuck, Edelsteine und Perlen/Kulturperlen,
   - e) bietet uhren- und schmuckspezifische Serviceleistungen an.
+- 16. Digitaler Verkauf:
+Der/Die Einzelhandelskaufmann/frau mit dem zusätzlichen Schwerpunkt Digitaler Verkauf
+  - a) kann die Einsatzmöglichkeiten von mobilen Endgeräten im Rahmen der Verkaufstätigkeit abschätzen, ist sich aber auch der Risiken der digitalen Welt bewusst,
+  - b) kann mobile Endgeräte bei seinen/ihren Verkaufs- und Beratungsgesprächen kunden- und bedarfsgerecht einsetzen,
+  - c) nutzt mobile Endgeräte beim Anbieten von Ergänzungs- und Ersatzartikeln und anderer betrieblicher Serviceleistungen,
+  - d) weiß mit Retouren aus dem Multi-Channel-Selling (Online kaufen – Offline retournieren) umzugehen,
+  - e) wirkt beim Beantworten von online-Anfragen im Rahmen seines/ihres Tätigkeitsbereiches mit.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40170485","since":"2015-06-01"} -->
+<!-- {"label":"§ 4","id":"NOR40193256","since":"2017-06-01","amended_by":"BGBl. II Nr. 130/2017"} -->
 
 **Berufsbild**
 § 4. (1) Der Erwerb der angeführten beruflichen Handlungskompetenzen ist Ziel der Lehrlingsausbildung. Für die Ausbildung im Lehrberuf Einzelhandel wird das nachstehende Berufsbild, gegliedert in folgende Ausbildungsbereiche, festgelegt:
@@ -724,10 +734,45 @@ Die angeführten Berufsbildpositionen sind spätestens in dem jeweils angeführt
 | 4.5.2 | – | – | Kenntnis der Geldwäschebestimmungen und der daraus abzuleitenden Maßnahmen |
 | 4.5.3 | Kenntnis des richtigen Verhaltens bei Überfällen, Raub, Diebstahl und Betrug |
 | 4.5.4 | – | Kenntnis grundlegender für den Betrieb relevanter Vorschriften und Maßnahmen betreffend den Versicherungsschutz |
+- 16. Digitaler Verkauf
+| Pos. | 1. Lehrjahr | 2. Lehrjahr | 3. Lehrjahr |
+| 1. | Der Ausbildungsbetrieb |
+| 1.1 | Bedeutung und Struktur des Einzelhandels |
+| 1.1.3 | Kenntnis der Möglichkeiten der Verbindung des stationären mit dem digitalen Handel |
+| 1.1.4 | – | Kenntnis des Aufbaus und des Wertes einer aktuellen Kundendatei | Mitarbeiten beim Aufbau und Aktualisieren einer Kundendatei |
+| 1.2 | Der Ausbildungsbetrieb |
+| 1.2.6 | – | Funktionsgerechtes Verwenden und Aktualisieren (Aufladung, Updates usw.) von mobilen Endgeräten (Tablets, Smartphones usw.) sowie Kenntnis über das Zusammenwirken mit weiterer Unternehmenssoftware (zB Zusammenwirken Onlineshop mit Enterprise Resource Planning (ERP) und Customer Relationship Management (CRM)) |
+| 1.5 | Information und Kommunikation |
+| 1.5.4 | – | Einschätzen der möglichen Gefahren der digitalen Welt (wie zB Mobbing, Missbrauch von Daten usw.) |
+| 4. | Beratung und Verkauf |
+| 4.1 | Grundlagen |
+| 4.1.7 | – | Grundkenntnisse der gesetzlichen Grundlagen für Multi-Channel-Sellings | Kenntnis der wesentlichen gesetzlichen Grundlagen für Multi-Channel-Sellings |
+| 4.1.8 | – | Kenntnis des Nutzens eines mobilen Endgerätes (zB Einsatz von Bildern, Videos, Emotionen, Zusatzinformationen usw.) im Verkaufsgespräch sowie des Ablaufs und der Gestaltung eines Verkaufsgespräches unter Verwendung von mobilen Endgeräten |
+| 4.2 | Kunden- und dienstleistungsorientiertes Verhalten |
+| 4.2.5 | – | – | Kenntnis der Bedeutung von Kundenbindungsprogrammen speziell im Bereich des Multi-Channel-Sellings |
+| 4.3 | Beratungs- und Verkaufsgespräche |
+| 4.3.8 | – | Kenntnis des Multi-Channel-Sellings (Shop, online-Shop, usw.) unter Einsatz neuer Medien |
+| 4.3.9 | – | Kenntnis der Recherchemöglichkeiten im Internet (zB über Online-Artikelangebot, Vergleichspreise, Verfügbarkeit, technische Unterlagen usw.) sowie der Möglichkeiten des Erkennens von seriösen und fundierten Internet-Quellen | Recherchieren im Internet (zB über Online-Artikelangebot, Vergleichspreise, Verfügbarkeit, technische Unterlagen usw.) sowie Erkennen von seriösen und fundierten Internet-Quellen |
+| 4.3.10 | – | Führen von Verkaufsgesprächen sowie Beraten von Kunden und Kundinnen unter Verwendung mobiler Endgeräte (zB Einsatz von Bildern, Videos, Emotionen, Zusatzinformationen usw.) |
+| 4.3.11 | – | Anbieten von Ergänzungs- und Ersatzartikeln und anderer betrieblicher Serviceleistungen (wie zB Wartung, Reparatur, Prüfung, Einstellung, Fehlersuche und Fehlerbehebung) unter Verwendung mobiler Endgeräte |
+| 4.4 | Umtausch, Beschwerden und Reklamationen |
+| 4.4.4 | – | Kenntnis der rechtlichen Grundlagen in Bezug auf Rückgabe, Garantie, Gewährleistung, Lieferverzug, AGB, Kostenvoranschlag, Fernabsatz sowie Service- und Reparaturabwicklungen im Online-Bereich |
+| 4.4.5 | – | – | Bearbeiten und Abwickeln von Retouren aus dem Multi-Channel-Selling (Online kaufen – Offline retournieren) |
+| 5. | Servicebereich Kassa |
+| 5.1 | Kassensysteme und Kassieren |
+| 5.1.7 | – | – | Kenntnis der Zahlungsmöglichkeiten und Zahlungsabwicklung bei E-Commerce |
+| 6. | Marketing-Grundlagen |
+| 6.2 | Warenpräsentation |
+| 6.2.5 | – | Kenntnis der Präsentation der Waren im Multi-Channel-Selling (zB Umgang mit digitalen Inhalten wie Bildern, Videos usw. und Usability) |
+| 6.3 | Werbemaßnahmen und Verkaufsförderung |
+| 6.3.4 | – | – | Kenntnis der betriebsspezifischen verkaufsfördernden Maßnahmen im E-Commerce-Bereich (wie zB Newsletter, soziale Medien, Online-Bewertungssysteme, Suchmaschinenmarketing usw.) |
+| 7. | Warenwirtschaft |
+| 7.1 | Grundlagen |
+| – | Kenntnis der Abläufe im Online-Bereich wie Warenbewegungen und Logistik samt der daraus sich ergebenden Digitalbelege und Verwaltungssysteme |
 (3) Bei der Vermittlung sämtlicher Berufsbildpositionen ist den Bestimmungen des Kinder- und Jugendlichen-Beschäftigungsgesetzes 1987 (KJBG), BGBl. Nr. 599/1987, zu entsprechen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40170486","since":"2015-06-01"} -->
+<!-- {"label":"§ 5","id":"NOR40193257","since":"2017-06-01","amended_by":"BGBl. II Nr. 130/2017"} -->
 
 **Lehrabschlussprüfung**
 **Gliederung**
@@ -735,6 +780,7 @@ Die angeführten Berufsbildpositionen sind spätestens in dem jeweils angeführt
 (2) Die theoretische Prüfung umfasst den Gegenstand Geschäftsfall.
 (3) Die theoretische Prüfung entfällt, wenn der/die Prüfungskandidat/in das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Präsentation und Fachgespräch.
+(5) Wurde der/die Prüfungskandidat/in auch im Schwerpunkt Digitaler Verkauf ausgebildet, ist diese Ausbildung bei der praktischen Prüfung zu berücksichtigen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40170487","since":"2015-06-01"} -->
@@ -746,10 +792,10 @@ Die angeführten Berufsbildpositionen sind spätestens in dem jeweils angeführt
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüfungskandidaten/innen anlässlich der Aufgabenstellung getrennt zu erläutern.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40170488","since":"2015-06-01"} -->
+<!-- {"label":"§ 7","id":"NOR40193258","since":"2017-06-01","amended_by":"BGBl. II Nr. 130/2017"} -->
 
 **Geschäftsfall**
-§ 7. (1) Die Prüfung umfasst einen dem Schwerpunkt entsprechenden Geschäftsfall, einschließlich des dazugehörigen Schrift- und Zahlungsverkehrs und hat sich auf sämtliche nachstehende Bereiche zu erstrecken:
+§ 7. (1) Die Prüfung umfasst einen dem Schwerpunkt (ausgenommen der Schwerpunkt Digitaler Verkauf) entsprechenden Geschäftsfall, einschließlich des dazugehörigen Schrift- und Zahlungsverkehrs und hat sich auf sämtliche nachstehende Bereiche zu erstrecken:
 - 1. Leistungsbereich Beschaffung einschließlich Schriftverkehr,
 - 2. Leistungsbereich Absatz.
 (2) Die Prüfungskommission hat unter Bedachtnahme auf den Zweck der Lehrabschlussprüfung und die Anforderungen der Berufspraxis sowie unter Berücksichtigung der Schwerpunktausbildung jedem/jeder Prüfungskandidaten/in eine schriftliche Arbeit zu stellen, die in der Regel in 150 Minuten ausgearbeitet werden kann.
@@ -810,6 +856,12 @@ Die angeführten Berufsbildpositionen sind spätestens in dem jeweils angeführt
 - 2. Auf je fünfzehn Lehrlinge zumindest ein/eine Ausbilder/in, der/die ausschließlich mit Ausbildungsaufgaben betraut ist.
 Die Verhältniszahl gemäß Abs. 2 darf jedoch nicht überschritten werden.
 (8) Ein/eine Ausbilder/in, der/die mit Ausbildungsaufgaben in mehr als einem Lehrberuf betraut ist, darf – unter Beachtung der für die einzelnen Lehrberufe jeweils festgelegten Verhältniszahlen gemäß § 8 Abs. 3 lit. b BAG – insgesamt höchstens so viele Lehrlinge ausbilden, wie es der höchsten Verhältniszahl gemäß § 8 Abs. 3 lit. b BAG der in Betracht kommenden Lehrberufe entspricht.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40193260","since":"2017-06-01","amended_by":"BGBl. II Nr. 130/2017"} -->
+
+**Evaluierung**
+§ 12. Die Zweckmäßigkeit der Ausbildung im Schwerpunkt Digitaler Verkauf ist unter Heranziehung eines Berufsforschungsinstitutes zu evaluieren. Der Bundes-Berufsausbildungsbeirat hat bis zum 30. Juni 2021 ein Gutachten (Befund, Motivenbericht und Schlussfolgerungen) über die Überführung des Schwerpunktes Digitaler Verkauf in die Regelausbildung an den Bundesminister für Wissenschaft, Forschung und Wirtschaft zu erstatten. Sofern bei der Erarbeitung eines Gutachtens keine Stimmeneinhelligkeit zustande kommt, ist gemäß § 31 Abs. 7 des Berufsausbildungsgesetzes vorzugehen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40193259","since":"2017-05-17","amended_by":"BGBl. II Nr. 130/2017"} -->
