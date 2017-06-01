@@ -170,7 +170,7 @@ Die Haftung des Auftraggebers wird zum Zeitpunkt des Zugangs der schriftlichen I
 (2) Die Abgabenbehörden haben die Ergebnisse der Erhebungen in Bezug auf die Lohnkontrolle dem Kompetenzzentrum LSDB zu übermitteln und auf Ersuchen des Kompetenzzentrums LSDB konkret zu bezeichnende weitere Erhebungen zu übermittelten Erhebungsergebnissen oder Erhebungen auf Grund von begründeten Mitteilungen durch Dritte durchzuführen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40181700","since":"2017-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40193121","since":"2017-06-01","amended_by":"BGBl. I Nr. 64/2017"} -->
 
 **Kompetenzzentrum LSDB**
 § 13. (1) Für die Kontrolle des dem nicht dem ASVG unterliegenden Arbeitnehmer mit gewöhnlichem Arbeitsort außerhalb Österreichs nach Gesetz, Verordnung oder Kollektivvertrag in Österreich unter Beachtung der jeweiligen Einstufungskriterien zustehenden Entgelts im Sinne des § 29 Abs. 1 wird das Kompetenzzentrum LSDB eingerichtet.
@@ -180,7 +180,7 @@ Die Haftung des Auftraggebers wird zum Zeitpunkt des Zugangs der schriftlichen I
 - 3. Erstattung der Strafanzeige nach Abs. 4,
 - 4. Führung der Verwaltungs(straf)evidenz und Auskunftserteilung nach § 35,
 - 5. Wahrnehmung der Parteistellung und der damit verbundenen Berechtigungen nach § 32 Abs. 1,
-- 6. Information des Arbeitnehmers über eine sein Arbeitsverhältnis betreffende Anzeige nach Abs. 4 in Verfahren nach § 29 Abs. 1, soweit die Anschrift in der Meldung gemäß § 19 Abs. 3 oder Abs. 4 angeführt ist.
+- 6. Information des Arbeitnehmers über eine sein Arbeitsverhältnis betreffende Anzeige nach Abs. 4 in Verfahren nach § 29 Abs. 1, soweit die Anschrift in der Meldung gemäß § 19 angeführt ist.
 (3) Die Aufwendungen des Kompetenzzentrums LSDB trägt der Bund.
 (4) Stellt das Kompetenzzentrum LSDB fest, dass der Arbeitgeber dem Arbeitnehmer im Sinne des Abs. 1 nicht zumindest das nach Abs. 1 zustehende maßgebliche Entgelt unter Beachtung der jeweiligen Einstufungskriterien leistet, hat es Anzeige an die zuständige Bezirksverwaltungsbehörde zu erstatten. Mit der Anzeige ist ein bestimmtes Strafausmaß zu beantragen. Die Anzeige ist der Abgabenbehörde zum Zwecke der Nachverrechnung von Abgaben elektronisch zur Kenntnis zu übermitteln. Entgeltzahlungen, die das nach Gesetz, Verordnung oder Kollektivvertrag gebührende Entgelt übersteigen, sind auf allfällige Unterentlohnungen im jeweiligen Lohnzahlungszeitraum anzurechnen.
 (5) Das Kompetenzzentrum LSDB kann die Kollektivvertragspartner, die den für den Arbeitnehmer maßgeblichen Kollektivvertrag abgeschlossen haben, zu Entgeltfragen, insbesondere zur Ermittlung des dem Arbeitnehmer unter Beachtung der Einstufungskriterien nach Abs. 1 zustehenden Entgelts, anhören. Erhebt ein Arbeitgeber begründete Einwendungen gegen das vom Kompetenzzentrum LSDB angenommene Entgelt, insbesondere die angenommene Einstufung, hat das Kompetenzzentrum LSDB die Kollektivvertragspartner anzuhören. Eine Stellungnahme der Kollektivvertragspartner hat eine gemeinsame zu sein. Aufwandersätze und Sachbezüge dürfen, soweit der Kollektivvertrag nicht anderes bestimmt, für die Zwecke der Bestimmung des kollektivvertraglichen Entgelts nicht angerechnet werden.
@@ -251,7 +251,7 @@ notwendig sind. Die gegenseitige Amtshilfe und Zusammenarbeit schließt die Zust
 § 18. Arbeitgeber mit Sitz im Inland haben den in § 17 Abs. 1 genannten Behörden und Stellen auf schriftliches Verlangen nach Maßgabe der datenschutzrechtlichen Bestimmungen Informationen zur Verfügung zu stellen, die für Zwecke der gegenseitigen Amtshilfe oder Zusammenarbeit nach § 17 benötigt werden, soweit diese Behörden und Stellen die Auskünfte nicht aufgrund anderweitiger Vorschriften oder aus anderen gleichwertigen Informationsquellen erlangen können.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40181706","since":"2017-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40193122","since":"2017-06-01","amended_by":"BGBl. I Nr. 64/2017"} -->
 
 **4. Abschnitt**
 **Formale Verpflichtungen bei grenzüberschreitendem Arbeitseinsatz**
@@ -285,29 +285,38 @@ notwendig sind. Die gegenseitige Amtshilfe und Zusammenarbeit schließt die Zust
 - 11. sofern die überlassenen Arbeitnehmer oder arbeitnehmerähnlichen Personen im Sitzstaat des Überlassers eine Aufenthaltsgenehmigung benötigen, jeweils die ausstellende Behörde sowie die Geschäftszahl, das Ausstellungsdatum und die Geltungsdauer oder eine Abschrift der Genehmigung.
 (5) Ist in Erfüllung eines Dienstleistungsvertrages, eines Dienstverschaffungsvertrages oder innerhalb eines Konzerns im Sinne des § 15 AktG und des § 115 GmbHG der wiederholte grenzüberschreitende Einsatz von Arbeitnehmern vereinbart, kann abweichend von Abs. 1 und Abs. 2 vor der erstmaligen Arbeitsaufnahme eine Meldung der Entsendungen oder Überlassungen in Bezug auf einen inländischen Auftraggeber oder Beschäftiger jeweils für einen Zeitraum von bis zu drei Monaten erstattet werden.
 (6) Erfasst der grenzüberschreitende Einsatz des Arbeitnehmers die Erfüllung von mit mehreren Auftraggebern geschlossenen gleichartigen Dienstleistungsverträgen, können in der Meldung nach Abs. 1 alle Auftraggeber angeführt werden, sofern die Erfüllung der Dienstleistungsverträge in einem engen örtlichen und zeitlichen Zusammenhang erfolgt.
+(7) Die Meldung der Entsendung nach Abs. 1 von mobilen Arbeitnehmern im Transportbereich hat ausschließlich nach diesem Absatz für jeweils einen Zeitraum von sechs Monaten zu erfolgen und hat folgende Angaben zu enthalten; nachträgliche Änderungen bei den Angaben sind unverzüglich zu melden:
+- 1. Name, Anschrift und Gewerbeberechtigung oder Unternehmensgegenstand des Arbeitgebers im Sinne des Abs. 1, Umsatzsteueridentifikationsnummer,
+- 2. Name und Anschrift der zur Vertretung nach außen Berufenen des Arbeitgebers,
+- 3. sofern nicht der jeweilige Lenker des Kraftfahrzeuges Ansprechperson ist (§ 23 zweiter Satz), Name und Anschrift der Ansprechperson nach § 23 aus dem Kreis der in Österreich niedergelassenen zur berufsmäßigen Parteienvertretung befugten Personen (§ 21 Abs. 2 Z 4), hinsichtlich von Ansprechpersonen bei anderen Transportmitteln gilt Abs. 3 Z 3,
+- 4. die Namen, Anschriften, Geburtsdaten, Sozialversicherungsnummern und zuständigen Sozialversicherungsträger sowie die Staatsangehörigkeit der nach Österreich innerhalb des Meldezeitraums voraussichtlich in Österreich tätigen Arbeitnehmer,
+- 5. behördliche Kennzeichen der von den in der Z 4 genannten Arbeitnehmern gelenkten Kraftfahrzeuge,
+- 6. die Höhe des dem einzelnen Arbeitnehmer nach den österreichischen Rechtsvorschriften gebührenden Entgelts und Beginn des Arbeitsverhältnisses beim Arbeitgeber,
+- 7. die Art der Tätigkeit und Verwendung des Arbeitnehmers unter Berücksichtigung des maßgeblichen österreichischen Kollektivvertrages,
+- 8. sofern für die Beschäftigung der entsandten Arbeitnehmer im Sitzstaat des Arbeitgebers eine behördliche Genehmigung erforderlich ist, jeweils die ausstellende Behörde sowie die Geschäftszahl, das Ausstellungsdatum und die Geltungsdauer oder eine Abschrift der Genehmigung,
+- 9. sofern die entsandten Arbeitnehmer im Sitzstaat des Arbeitgebers eine Aufenthaltsgenehmigung benötigen, jeweils die ausstellende Behörde sowie die Geschäftszahl, das Ausstellungsdatum und die Geltungsdauer oder eine Abschrift der Genehmigung.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40181707","since":"2017-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40193123","since":"2017-06-01","amended_by":"BGBl. I Nr. 64/2017"} -->
 
 **Information der Behörden**
-§ 20. (1). Die Zentrale Koordinationsstelle hat die Meldung einer Entsendung nach § 19 Abs. 3 an den zuständigen Krankenversicherungsträger (§§ 26 und 30 ASVG), und sofern es sich um Bautätigkeiten handelt, der Bauarbeiter-Urlaubs- und Abfertigungskasse elektronisch zu übermitteln.
+§ 20. (1) Die Zentrale Koordinationsstelle hat die Meldung einer Entsendung nach § 19 Abs. 3, 5 und 6 an den zuständigen Krankenversicherungsträger (§§ 26 und 30 ASVG), und sofern es sich um Bautätigkeiten handelt, der Bauarbeiter-Urlaubs- und Abfertigungskasse elektronisch zu übermitteln.
 (2) Die Zentrale Koordinationsstelle hat die Meldung einer Überlassung nach § 19 Abs. 4 an:
-- 1. die zuständige Gewerbebehörde,
-- 2. den zuständigen Krankenversicherungsträger (§§ 26 und 30 ASVG),
-- 3. die Bauarbeiter-Urlaubs- und Abfertigungskasse, und
-- 4. den Bundesminister für Arbeit, Soziales und Konsumentenschutz
+- 1. den zuständigen Krankenversicherungsträger (§§ 26 und 30 ASVG),
+- 2. die Bauarbeiter-Urlaubs- und Abfertigungskasse, und
+- 3. den Bundesminister für Arbeit, Soziales und Konsumentenschutz
 elektronisch zu übermitteln.
 (3) Die Zentrale Koordinationsstelle hat dem Sozial- und Weiterbildungsfonds gemäß § 22a AÜG oder einem von diesem beauftragten Dienstleister für die Einhebung von Beiträgen nach Maßgabe des § 22d Abs. 2 und 4 AÜG und für die Erbringung von Leistungen für aus dem Ausland überlassene Arbeitnehmer die Daten gemäß § 19 Abs. 4 zur Verfügung zu stellen.
 (4) Das Bundesministerium für Arbeit, Soziales und Konsumentenschutz ist im Rahmen der Erfüllung der ihm übertragenen Aufgaben für Zwecke der Arbeitsmarktpolitik berechtigt, auf automationsunterstütztem Weg Einsicht in die von der Zentralen Koordinationsstelle hinsichtlich der Meldungen einer Entsendung nach § 19 Abs. 3 geführte Datenbank zu nehmen, wobei die Befugnis zur Einsichtnahme folgende Daten umfasst: Betriebsdaten (Firmenname und –adresse), Arbeitnehmerdaten der entsandten Person (Name, Geburtsdatum, Sozialversicherungsnummer, Sozialversicherungsträger, Wohnsitz, ausgeübte Tätigkeit, Entgelthöhe, Beschäftigungsdauer, Beschäftigungsort), Daten inländischer Auftraggeber (Firmenname und Adresse des Beschäftigerbetriebs oder des Generalunternehmers in Österreich) sowie genehmigungspflichtige Beschäftigung.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40181708","since":"2017-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40193124","since":"2017-06-01","amended_by":"BGBl. I Nr. 64/2017"} -->
 
 **Bereithaltung von Meldeunterlagen, Sozialversicherungsunterlagen und behördlicher Genehmigung**
 § 21. (1) Arbeitgeber mit Sitz in einem EU-Mitgliedstaat oder EWR-Staat oder der Schweizerischen Eidgenossenschaft haben folgende Unterlagen am Arbeits(Einsatz)ort im Inland während des Entsendezeitraums bereitzuhalten oder diese den Abgabebehörden oder der Bauarbeiter-Urlaubs- und Abfertigungskasse unmittelbar vor Ort und im Zeitpunkt der Erhebung in elektronischer Form zugänglich zu machen:
 - 1. Unterlagen über die Anmeldung des Arbeitnehmers zur Sozialversicherung (Sozialversicherungsdokument E 101 nach der Verordnung (EWG) Nr. 1408/71, oder Sozialversicherungsdokument A 1 nach der Verordnung (EG) Nr. 883/04 zur Koordinierung der Systeme der sozialen Sicherheit), sofern für den entsandten Arbeitnehmer in Österreich keine Sozialversicherungspflicht besteht; kann der Arbeitgeber zum Zeitpunkt der Erhebung durch Nachweise in deutscher Sprache belegen, dass ihm die Erwirkung der Ausstellung dieser Dokumente durch den zuständigen Sozialversicherungsträger vor der Entsendung nicht möglich war, sind gleichwertige Unterlagen in deutscher Sprache (Antrag auf Ausstellung des Sozialversicherungsdokuments E 101 oder A 1, und Bestätigung des zuständigen Sozialversicherungsträgers, dass der Arbeitnehmer für die Dauer der Entsendung der ausländischen Sozialversicherung unterliegt) bereitzuhalten;
-- 2. die Meldung gemäß § 19 Abs. 1 und 3;
-- 3. die behördliche Genehmigung der Beschäftigung der entsandten Arbeitnehmer im Sitzstaat des Arbeitgebers gemäß § 19 Abs. 3 Z 11, sofern eine solche erforderlich ist.
+- 2. die Meldung gemäß § 19;
+- 3. die behördliche Genehmigung der Beschäftigung der entsandten Arbeitnehmer im Sitzstaat des Arbeitgebers gemäß § 19 Abs. 3 Z 11 oder Abs. 7 Z 8, sofern eine solche erforderlich ist.
 Bei innerhalb eines Arbeitstages wechselnden Arbeits(Einsatz)orten sind die erforderlichen Unterlagen am ersten Arbeits(Einsatz)ort bereitzuhalten oder in elektronischer Form zugänglich zu machen. Bei mobilen Arbeitnehmern im Transportbereich sind die vorgenannten Unterlagen bereits ab Einreise in das Bundesgebiet im Fahrzeug bereitzuhalten oder in elektronischer Form zugänglich zu machen. Ein Beschäftiger, der einen Arbeitnehmer zu einer Arbeitsleistung nach Österreich entsendet, gilt in Bezug auf die Verpflichtung nach dieser Bestimmung als Arbeitgeber.
 (2) Abweichend von Abs. 1 sind, ausgenommen im Fall eines mobilen Arbeitnehmers im Transportbereich, die Unterlagen im Inland bei
 - 1. der in der Meldung nach § 19 Abs. 3 Z 3 genannten Ansprechperson, oder
@@ -322,17 +331,18 @@ bereitzuhalten oder unmittelbar an den in den Z 1 bis 4 genannten Orten und im Z
 Abs. 2 findet sinngemäß Anwendung.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40181709","since":"2017-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40193125","since":"2017-06-01","amended_by":"BGBl. I Nr. 64/2017"} -->
 
 **Bereithaltung von Lohnunterlagen**
-§ 22. (1) Arbeitgeber im Sinne der §§ 3 Abs. 2, 8 Abs. 1 oder 19 Abs. 1 haben während der Dauer der Beschäftigung (im Inland) oder des Zeitraums der Entsendung insgesamt (§ 19 Abs. 3 Z 6) den Arbeitsvertrag oder Dienstzettel im Sinne der Richtlinie 91/533 des Rates über die Pflicht des Arbeitgebers zur Unterrichtung des Arbeitnehmers über die für seinen Arbeitsvertrag oder sein Arbeitsverhältnis geltenden Bedingungen, Lohnzettel, Lohnzahlungsnachweise oder Banküberweisungsbelege, Lohnaufzeichnungen, Arbeitszeitaufzeichnungen und Unterlagen betreffend die Lohneinstufung zur Überprüfung des dem entsandten Arbeitnehmer für die Dauer der Beschäftigung nach den österreichischen Rechtsvorschriften gebührenden Entgelts in deutscher Sprache, ausgenommen den Arbeitsvertrag, am Arbeits(Einsatz)ort bereitzuhalten oder diese den Abgabebehörden oder der Bauarbeiter-Urlaubs- und Abfertigungskasse unmittelbar vor Ort und im Zeitpunkt der Erhebung in elektronischer Form zugänglich zu machen, auch wenn die Beschäftigung des einzelnen Arbeitnehmers in Österreich früher geendet hat. Der Arbeitsvertrag ist entweder in deutscher oder in englischer Sprache bereitzuhalten. Bei innerhalb eines Arbeitstages wechselnden Arbeits(Einsatz)orten sind die Lohnunterlagen am ersten Arbeits(Einsatz)ort bereitzuhalten oder in elektronischer Form zugänglich zu machen. Ein Beschäftiger, der einen Arbeitnehmer zu einer Arbeitsleistung nach Österreich entsendet, gilt in Bezug auf die Verpflichtung nach dieser Bestimmung als Arbeitgeber.§ 21 Abs. 2 findet sinngemäß Anwendung. Bei mobilen Arbeitnehmern im Transportbereich sind die vorgenannten Unterlagen bereits ab der Einreise in das Bundesgebiet im Fahrzeug bereitzuhalten oder in elektronischer Form zugänglich zu machen. Im Fall eines mobilen Arbeitnehmers im Transportbereich sind nur die Z 2 und 3 des § 21 Abs. 2 sinngemäß anzuwenden.
+§ 22. (1) Arbeitgeber im Sinne der §§ 3 Abs. 2, 8 Abs. 1 oder 19 Abs. 1 haben während der Dauer der Beschäftigung (im Inland) oder des Zeitraums der Entsendung insgesamt (§ 19 Abs. 3 Z 6) den Arbeitsvertrag oder Dienstzettel im Sinne der Richtlinie 91/533 des Rates über die Pflicht des Arbeitgebers zur Unterrichtung des Arbeitnehmers über die für seinen Arbeitsvertrag oder sein Arbeitsverhältnis geltenden Bedingungen, Lohnzettel, Lohnzahlungsnachweise oder Banküberweisungsbelege, Lohnaufzeichnungen, Arbeitszeitaufzeichnungen und Unterlagen betreffend die Lohneinstufung zur Überprüfung des dem entsandten Arbeitnehmer für die Dauer der Beschäftigung nach den österreichischen Rechtsvorschriften gebührenden Entgelts in deutscher Sprache, ausgenommen den Arbeitsvertrag, am Arbeits(Einsatz)ort bereitzuhalten oder diese den Abgabebehörden oder der Bauarbeiter-Urlaubs- und Abfertigungskasse unmittelbar vor Ort und im Zeitpunkt der Erhebung in elektronischer Form zugänglich zu machen, auch wenn die Beschäftigung des einzelnen Arbeitnehmers in Österreich früher geendet hat. Der Arbeitsvertrag ist entweder in deutscher oder in englischer Sprache bereitzuhalten. Bei innerhalb eines Arbeitstages wechselnden Arbeits(Einsatz)orten sind die Lohnunterlagen am ersten Arbeits(Einsatz)ort bereitzuhalten oder in elektronischer Form zugänglich zu machen. Ein Beschäftiger, der einen Arbeitnehmer zu einer Arbeitsleistung nach Österreich entsendet, gilt in Bezug auf die Verpflichtung nach dieser Bestimmung als Arbeitgeber. § 21 Abs. 2 findet sinngemäß Anwendung.
+(1a) Bei der Entsendung von mobilen Arbeitnehmern im Transportbereich sind abweichend von Abs. 1 der Arbeitsvertrag oder Dienstzettel und Arbeitszeitaufzeichnungen (Aufzeichnungen im Sinne von Art. 36 der Verordnung (EU) Nr. 165/2014 über den Fahrtenschreiber im Straßenverkehr, ABl. Nr. L 60 vom 28.2.2014 S. 1) bereits ab der Einreise in das Bundesgebiet im Fahrzeug bereitzuhalten oder diese den Abgabenbehörden unmittelbar vor Ort und im Zeitpunkt der Erhebung in elektronischer Form zugänglich zu machen. Lohnzettel, Lohnzahlungsnachweise oder Banküberweisungsbelege und Unterlagen betreffend die Lohneinstufung sowie Arbeitszeitaufzeichnungen für den mobilen Arbeitnehmer im Transportbereich sind auf Verlangen der Abgabenbehörden für das Kalendermonat, in dem die Kontrolle stattgefunden hat, und für das diesem Kalendermonat vorangehende Kalendermonat, wenn der Arbeitnehmer im vorangehenden Kalendermonat in Österreich tätig war, innerhalb einer Frist von 14 Kalendertagen nach dem Ende des Kalendermonats, in dem die Kontrolle erfolgt ist, zu übermitteln. Langen die Lohnunterlagen nach dem zweiten Satz innerhalb dieser Frist bei der Abgabebehörde nicht oder nicht vollständig ein, gilt dies als Nichtbereithalten der Lohnunterlagen.
 (2) Bei einer grenzüberschreitenden Arbeitskräfteüberlassung trifft die Verpflichtung zur Bereithaltung der Lohnunterlagen nach Abs. 1 den inländischen Beschäftiger. Der Überlasser hat dem Beschäftiger die Lohnunterlagen nach Abs. 1 nachweislich bereitzustellen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40181710","since":"2017-01-01"} -->
+<!-- {"label":"§ 23","id":"NOR40193126","since":"2017-06-01","amended_by":"BGBl. I Nr. 64/2017"} -->
 
 **Ansprechperson**
-§ 23. Die in der Meldung nach § 19 Abs. 3 Z 3 genannte Ansprechperson hat nach den Bestimmungen dieses Bundesgesetzes Unterlagen bereitzuhalten, Dokumente entgegenzunehmen und Auskünfte zu erteilen. Die Ansprechperson hat dem Kreis der nach Österreich entsandten Arbeitnehmer anzugehören oder eine in Österreich niedergelassene und zur berufsmäßigen Parteienvertretung befugte Person (§ 21 Abs. 2 Z 4) zu sein.
+§ 23. Die in der Meldung nach § 19 Abs. 3 Z 3 genannte Ansprechperson hat nach den Bestimmungen dieses Bundesgesetzes Unterlagen bereitzuhalten, Dokumente entgegenzunehmen und Auskünfte zu erteilen. Die Ansprechperson hat dem Kreis der nach Österreich entsandten Arbeitnehmer anzugehören oder eine in Österreich niedergelassene und zur berufsmäßigen Parteienvertretung befugte Person (§ 21 Abs. 2 Z 4) zu sein. Bei der Entsendung von mobilen Arbeitnehmern im Transportbereich ist der jeweilige Lenker des Kraftfahrzeuges Ansprechperson, es sei denn, der Arbeitgeber meldet eine zur berufsmäßigen Parteienvertretung befugte Person (§ 21 Abs. 2 Z 4) als Ansprechperson.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40181711","since":"2017-01-01"} -->
@@ -373,11 +383,11 @@ begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde f
 (4) Ebenso ist nach Abs. 3 zu bestrafen, wer als Arbeitgeber entgegen § 14 Abs. 2 die Einsichtnahme in die Unterlagen verweigert.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40181715","since":"2017-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR40193127","since":"2017-06-01","amended_by":"BGBl. I Nr. 64/2017"} -->
 
 **Nichtbereithalten der Lohnunterlagen**
 § 28. Wer als
-- 1. Arbeitgeber entgegen § 22 Abs. 1 die Lohnunterlagen nicht bereithält, oder
+- 1. Arbeitgeber entgegen § 22 Abs. 1 oder Abs. 1a die Lohnunterlagen nicht bereithält, oder
 - 2. Überlasser im Falle einer grenzüberschreitenden Arbeitskräfteüberlassung nach Österreich entgegen § 22 Abs. 2 die Lohnunterlagen dem Beschäftiger nicht nachweislich bereitstellt, oder
 - 3. Beschäftiger im Falle einer grenzüberschreitenden Arbeitskräfteüberlassung entgegen § 22 Abs. 2 die Lohnunterlagen nicht bereithält
 begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde für jeden Arbeitnehmer mit einer Geldstrafe von 1 000 Euro bis 10 000 Euro, im Wiederholungsfall von 2 000 Euro bis 20 000 Euro, sind mehr als drei Arbeitnehmer betroffen, für jeden Arbeitnehmer mit einer Geldstrafe von 2 000 Euro bis 20 000 Euro, im Wiederholungsfall von 4 000 Euro bis 50 000 Euro zu bestrafen.
