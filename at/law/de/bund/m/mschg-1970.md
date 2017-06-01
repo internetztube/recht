@@ -168,9 +168,9 @@ gegen eine Bestimmung des Lizenzvertrages verstößt.
 (3) Bestehen Bedenken gegen die Zulässigkeit der Registrierung gemäß § 4 Abs. 1 Z 3, 4 oder 5, so ist auf Antrag des Anmelders vor der Abweisung mit Beschluss festzustellen, dass das angemeldete Zeichen nur unter den Voraussetzungen des § 4 Abs. 2 registrierbar ist; ein solcher Beschluss kann mit Rekurs (§ 37 Abs. 1) angefochten werden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12041070","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 21","id":"NOR40185332","since":"2017-06-01","amended_by":"BGBl. I Nr. 71/2016"} -->
 
-§ 21. (1) Jede angemeldete Marke ist ferner vom Patentamt im Rahmen seiner Teilrechtsfähigkeit (§ 58a Abs. 1 des Patentgesetzes 1970, BGBl. Nr. 259) darauf zu prüfen, ob sie prioritätsälteren Marken, die für Waren oder Dienstleistungen derselben Klasse registriert sind, gleich oder möglicherweise ähnlich ist (Ähnlichkeitsrecherche). Gleiche oder möglicherweise ähnliche Marken sind dem Anmelder mit dem Hinweis mitzuteilen, daß das angemeldete Zeichen im Fall der Zulässigkeit (§ 20 Abs. 2) registriert werden wird, sofern die Anmeldung nicht innerhalb der vom Patentamt gesetzten Frist zurückgenommen wird.
+§ 21. (1) Jede angemeldete Marke ist ferner vom Patentamt darauf zu prüfen, ob sie prioritätsälteren Marken, die für Waren oder Dienstleistungen derselben Klasse registriert sind, gleich oder möglicherweise ähnlich ist (Ähnlichkeitsrecherche). Gleiche oder möglicherweise ähnliche Marken sind dem Anmelder mit dem Hinweis mitzuteilen, dass das angemeldete Zeichen im Fall der Zulässigkeit (§ 20 Abs. 2) registriert werden wird, sofern die Anmeldung nicht innerhalb der vom Patentamt gesetzten Frist zurückgenommen wird.
 (2) Die Mitteilung gemäß Abs. 1 oder ihr Unterbleiben ist für die Beurteilung des Schutzbereiches der betroffenen Zeichen ohne Belang. Sie bedarf weder einer Unterschrift noch einer Beglaubigung der Behörde.
 
 ## § 21a
@@ -179,11 +179,9 @@ gegen eine Bestimmung des Lizenzvertrages verstößt.
 § 21a. International registrierte Marken (§ 2 Abs. 2), für die Schutz in Österreich beansprucht wird, sind, sofern die hiefür erforderlichen technischen und organisatorischen Voraussetzungen gegeben sind, innerhalb der für die Mitteilung der Schutzverweigerung offenstehenden Frist auf Ähnlichkeit zu prüfen. § 21 ist sinngemäß anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40113520","since":"2010-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
+<!-- {"label":"§ 22","id":"NOR40185333","since":"2017-06-01","amended_by":"BGBl. I Nr. 71/2016"} -->
 
-§ 22. (1) Auf Antrag hat das Patentamt im Rahmen seiner Teilrechtsfähigkeit (§ 58a Abs. 1 des Patentgesetzes 1970, BGBl. Nr. 259) jedermann schriftlich Auskunft darüber zu geben, ob ein bestimmtes Zeichen Marken, deren Waren und Dienstleistungen in die im Antrag bezeichneten Klassen fallen, gleich oder möglicherweise ähnlich ist. Für solche Auskünfte gilt § 21 Abs. 2. Wenn das Zeichen eine eingetragene Marke ist, genügt die Angabe der Registernummer. Sofern die hiefür erforderlichen technischen und organisatorischen Voraussetzungen gegeben sind, umfaßt diese Ähnlichkeitsrecherche auch angemeldete Zeichen, Gemeinschaftsmarken und angemeldete Gemeinschaftsmarken.
-(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 126/2009)
-(Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 149/2004)
+§ 22. Auf Antrag hat das Patentamt jedermann schriftlich Auskunft darüber zu geben, ob ein bestimmtes Zeichen Marken, deren Waren und Dienstleistungen in die im Antrag bezeichneten Klassen fallen, gleich oder möglicherweise ähnlich ist. Für solche Auskünfte gilt § 21 Abs. 2. Wenn das Zeichen eine eingetragene Marke ist, genügt die Angabe der Registernummer. Sofern die hierfür erforderlichen technischen und organisatorischen Voraussetzungen gegeben sind, umfasst diese Ähnlichkeitsrecherche auch angemeldete Zeichen, Gemeinschaftsmarken und angemeldete Gemeinschaftsmarken.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12028543","since":"1977-08-01","amended_by":"BGBl. Nr. 350/1977"} -->
