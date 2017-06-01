@@ -191,14 +191,21 @@ vorgenommen werden.
 § 22. Im Vollstreckungsverfahren ergehende Erledigungen können dem Abgabenschuldner wirksam auch dann unmittelbar zugestellt werden, wenn er einen Zustellungsbevollmächtigten namhaft gemacht hat.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12042259","since":"1950-01-01"} -->
+<!-- {"label":"§ 23","id":"NOR40190000","since":"2017-06-01","amended_by":"BGBl. I Nr. 117/2016"} -->
 
-**Bekanntmachung durch Edikt.**
-§ 23. (1) In allen Fällen, in welchen die Verständigung durch Edikt zu geschehen hat, ist dieses an der Amtstafel des Finanzamtes anzuschlagen und durch ein- oder mehrmalige Einschaltung in die zu amtlichen Kundmachungen im Lande bestimmte Zeitung zu veröffentlichen.
-(2) Nach Ermessen des Finanzamtes kann jedoch von Amts wegen oder auf Antrag verfügt werden, daß
-- 1. das Edikt auch noch in anderen inländischen oder in ausländischen Zeitungen veröffentlicht werde,
-- 2. oder, namentlich bei geringerem Werte der Exekutionsobjekte, die Verlautbarung durch die Zeitung ganz unterbleibe und an deren Statt die Verlautbarung durch das Amtsblatt des Bezirkes oder durch Anheftung an die für öffentliche Kundmachungen bestimmte Stelle derjenigen Gemeinde zu erfolgen habe, in deren Gebiete die Gegenstände sich befinden oder die Vollstreckung geführt wird, oder daß die Verlautbarung in dieser Gemeinde in sonst ortsüblicher Weise geschehe.
-(3) Der Abgabenschuldner kann verlangen, daß mit der vom Finanzamt angeordneten Bekanntmachung auf seine Kosten auch andere der in Abs. (1) und (2) angegebenen Verlautbarungsarten verbunden werden.
+**Bekanntmachung durch Edikt**
+§ 23. (1) In allen Fällen, in welchen die Verständigung durch Edikt zu geschehen hat, ist dieses auf der Website des Bundesministeriums für Finanzen zu veröffentlichen.
+(2) Nach Ermessen des Finanzamtes kann jedoch von Amts wegen oder auf Antrag verfügt werden, dass das Edikt auch in Zeitungen veröffentlicht oder sonst bekannt gemacht wird, wenn dadurch offenkundig mehr Kaufinteressenten angesprochen werden. Der Abgabenschuldner kann verlangen, dass mit der vom Finanzamt angeordneten Bekanntmachung auf seine Kosten weitere entgeltliche Bekanntmachungen verbunden werden.
+
+## § 23a
+<!-- {"label":"§ 23a","id":"NOR40190016","since":"2017-06-01","amended_by":"BGBl. I Nr. 117/2016"} -->
+
+**Löschen der Daten aus der Veröffentlichung**
+§ 23a. Die Daten aus der Veröffentlichung des Edikts auf der Website des Bundesministeriums für Finanzen sind zu löschen
+- 1. wenn ein Vollstreckungsverfahren eingestellt wurde;
+- 2. im Falle eines Aufschubs des Verkaufsverfahrens aufgrund der Stattgabe eines Übernahmsantrags;
+- 3. im Falle eines Antrags zur Vornahme eines Freihandverkaufs mit Verkauf dieser Gegenstände; soweit die Gegenstände nicht verkauft werden können und der Abgabenschuldner trotz Aufforderung die Gegenstände nicht abholt, mit Vernichtung der Gegenstände;
+- 4. jedenfalls nach erfolgter Versteigerung.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12042260","since":"1950-01-01"} -->
@@ -355,7 +362,7 @@ Das Mindestmaß dieser Gebühren beträgt 10 Euro.
 § 41a. Verlören die gepfändeten Sachen durch den Aufschub des Verkaufes erheblich an Wert, so können sie mit Zustimmung des Abgabenschuldners ungeachtet einer Einbringungshemmung (§ 230 BAO) und auch vor Eintritt der Vollstreckbarkeit der Abgabenforderung verkauft werden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40190017","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
+<!-- {"label":"§ 42","id":"NOR40190004","since":"2017-06-01","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Versteigerungstermin, Versteigerungsedikt**
 § 42. (1) Den Versteigerungstermin bestimmt, sofern nicht das Finanzamt etwas anderes verfügt, der Vollstrecker oder der zur Durchführung einer Versteigerung bestellte Versteigerer. Die Bekanntmachung der Versteigerung hat mittels Ediktes zu geschehen. Im Edikt sind nebst der Angabe des Ortes und der Zeit der Versteigerung die zu versteigernden Sachen ihrer Gattung nach zu bezeichnen und zu bemerken, ob und wo dieselben vor der Versteigerung besichtigt werden können. Bei einer Versteigerung im Internet sind die Internetadresse, der Tag, an dem die Versteigerung beginnt, die Frist, innerhalb der Gebote zulässig sind und, bei Sachen mit Liebhaberwert, der allfällige Ausschluss eines Sofortkaufs anzugeben. Bei einer Versteigerung in einem Versteigerungshaus kann als Zeitpunkt des Beginns der Versteigerung auch ein solcher festgesetzt werden, ab dem die Versteigerung von Gegenständen mehrerer Verkaufsverfahren stattfinden wird. Der Versteigerer hat den Zeitpunkt des Beginns der Versteigerung dem Finanzamt mitzuteilen.
