@@ -238,17 +238,15 @@ der zu zahlenden Anmeldegebühr;
 (2) Die Erneuerungsgebühr kann frühestens ein Jahr vor dem Ende der Schutzdauer und spätestens sechs Monate nach deren Ende gezahlt werden. Bei jeder Zahlung nach dem Ende der Schutzdauer ist ein Zuschlag von 20 vH zur Erneuerungsgebühr zu zahlen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40125538","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 22","id":"NOR40185337","since":"2017-06-01","amended_by":"BGBl. I Nr. 71/2016"} -->
 
 **9. Abschnitt**
 **Nationale Markenanmeldungen und Marken**
 **Gebühren des Eintragungsverfahrens**
 § 22. (1) Für die Anmeldung sind folgende Gebühren zu zahlen:
 - 1. Anmeldegebühr
-- a) für eine Marke .............................300 Euro,
-- darin enthalten ein Entgelt für die Recherche in Höhe von 40 Euro,
-- b) für eine Verbandsmarke ..1 140 Euro,
-- darin enthalten ein Entgelt für die Recherche in Höhe von 40 Euro,
+- a) für eine Marke........................................................ 313 Euro,
+  - b) für eine Verbandsmarke.. ........................................ 1 190 Euro,
 - 2. Klassengebühr für jede Klasse ab der 4. Klasse 72 Euro
 - 3. Druckkostenbeitrag, dessen Höhe mit Verordnung festzusetzen ist.
 (2) Wenn die Anmeldung nicht zur Registrierung führt, ist von der unter Abs. 1 Z 1 genannten Gebühr folgender Betrag zurückzuzahlen
@@ -369,13 +367,6 @@ der zu zahlenden Anmeldegebühr;
 **Entgelte**
 **Entgelte für Service- und Informationsleistungen des Patentamtes**
 § 33. Das Entgelt für Service- und Informationsleistungen, die das Patentamt anbietet, ist im Patentblatt zu veröffentlichen. Bei Service- und Informationsleistungen, die nicht ständig angeboten werden, ist das Entgelt im Einzelfall zu vereinbaren. Die Höhe des Entgelts hat den jeweiligen Arbeits- und Sachaufwand zu berücksichtigen. In Fällen, in denen die Leistung überwiegend im öffentlichen Interesse liegt, kann ein geringeres Entgelt oder Unentgeltlichkeit vorgesehen werden.
-
-## § 34
-<!-- {"label":"§ 34","id":"NOR40059741","since":"2005-07-01"} -->
-
-**Auskünfte über die Ähnlichkeit von Marken**
-§ 34. (1) Für Anträge auf Auskunft, ob ein bestimmtes Zeichen Marken, deren Waren und Dienstleistungen in die im Antrag bezeichneten Klassen fallen, gleich oder möglicherweise ähnlich ist, die das Patentamt im Rahmen seiner Teilrechtsfähigkeit erteilt, ist ein Entgelt im Sinn des § 33 zu zahlen, dessen Höhe im Patentblatt zu veröffentlichen ist.
-(2) Sofern ein Entgelt gemäß Abs. 1 für die Erteilung laufender Auskünfte gezahlt wurde, ist bei einem Verzicht auf weitere Auskünfte der darauf entfallende Betrag zurückzuzahlen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40113653","since":"2010-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
