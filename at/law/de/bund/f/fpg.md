@@ -1546,7 +1546,7 @@ in der Fassung des Bundesgesetzes BGBl I Nr. 70/2015.
 (29) Auf einen Fremden, dem der Status des Asylberechtigten gemäß § 3 AsylG 2005 in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 24/2016 zuerkannt wurde, sind die §§ 94 Abs. 5 und 94a in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 24/2016 anzuwenden.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40180808","since":"2016-05-21","amended_by":"BGBl. I Nr. 24/2016"} -->
+<!-- {"label":"§ 126","id":"NOR40193316","since":"2017-06-09","amended_by":"BGBl. I Nr. 68/2017"} -->
 
 **In-Kraft-Treten**
 § 126. (1) Dieses Bundesgesetz mit Ausnahme des § 9 Abs. 1 tritt mit 1. Jänner 2006 in Kraft.
@@ -1566,6 +1566,7 @@ in der Fassung des Bundesgesetzes BGBl I Nr. 70/2015.
 (15) Die §§ 1 Abs. 2, 2 Abs. 4 Z 14, 3 Abs. 6, 5 Abs. 3 und 4, 6 Abs. 4, 7 Z 2, 4 und 5, 11 Abs. 8, 13 Abs. 3, 6 und 7, 20 Abs. 3, 21 Abs. 2 Z 8, 24 Abs. 3, 24b samt Überschrift, die Überschrift des § 27 sowie § 27 Abs. 1, 2 und 4, §§ 27a Abs. 2, 34 Abs. 1 Z 2, 36 Abs. 1 Z 1, 41 Abs. 2 Z 2, 46 Abs. 2 und Abs. 2a, 46a, 51 Abs. 1, 52 Abs. 4 Z 1, 1a bis 3, die Überschrift des § 56 sowie §§ 56 Abs. 3 Z 2 und Abs. 4, 61 Abs. 5, 69 Abs. 1, 71 Abs. 3 Z 2 und Abs. 4, 76, 77 Abs. 1 und 6, 78 Abs. 1, 6 und 8, 79 Abs. 1, 80 Abs. 2, 5 und 6, 92 Abs. 1a und 3, 93 Abs. 4, 94 Abs. 5, 94a Abs. 7, 99 Abs. 4, 104 Abs. 3, 120 Abs. 1 und 1a, 121 Abs. 1 und 2, 125 Abs. 25 und 28 sowie 126 Abs. 13 sowie die Einträge zu §§ 24b, 27 und 56 im Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2015 treten mit 20. Juli 2015 in Kraft. §§ 12 Abs. 2 und 78 Abs. 3 treten mit Ablauf des 19. Juli 2015 außer Kraft.
 (16) § 114 Abs. 3 Z 2 in der Fassung BGBl. I Nr. 121/2015 tritt mit 1. Oktober 2015 in Kraft.
 (17) Die §§ 39 Abs. 3 Z 1 bis 3, 5a, 5b, 7 und 8, 45 Abs. 1 Z 1 bis 3, 61 Abs. 5, 82, 94a und 125 Abs. 29 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2016 treten mit 1. Juni 2016 in Kraft.
+(18) § 52 Abs. 4 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2017 tritt mit 1. Oktober 2017 in Kraft.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR40149009","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
