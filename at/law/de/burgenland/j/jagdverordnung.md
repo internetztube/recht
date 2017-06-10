@@ -349,424 +349,292 @@ Bei Durchführung der Wahl des Jagdausschusses sind ausschließlich die im Anhan
 Zur Abfassung der nach Rechtswirksamkeit der Verpachtung einer Genossenschaftsjagd oder nach Zuerkennung eines Vorpachtrechtes auszufertigenden Pachtverträge sind die in der Anlage 10 oder 11 angeführten Vertragsmuster zu verwenden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40005083","since":"2005-02-01"} -->
+<!-- {"label":"§ 36","id":"LBG40019301","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **4. Abschnitt**
 **Jagdhaftpflichtversicherung; Jagdkartenvordrucke**
 **§ 36**
 **Mindestversicherungssumme für die Jagdhaftpflichtversicherung**
-Als Mindestversicherungssumme für die in den §§ 64 und 65 Bgld. Jagdgesetz 2004 vorgeschriebene Jagdhaftpflichtversicherung gilt jeweils 1,4 Millionen Euro für Personenschäden oder für Sachschäden oder für Personen- und Sachschäden.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG40005084","since":"2005-02-01"} -->
+<!-- {"label":"§ 37","id":"LBG40019302","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 37**
 **Form und Inhalt der zu verwendenden Vordrucke für Jagdkarten, Jagdgastkarten und Jagderlaubnisscheine**
-Zur Ausstellung von Jagdkarten, Jagdgastkarten und Jagderlaubnisscheinen sind ausschließlich die vom Amt der Burgenländischen Landesregierung aufgelegten, in der Anlage angeführten Vordrucke zu verwenden, und zwar:
-Anlage 12 in weißer Farbe für die Jagdkarte;
-Anlage 13 in grüner Farbe für die 24-stündige Jagdgastkarte;
-Anlage 14 in gelber Farbe für die einmonatige Jagdgastkarte;
-Anlage 15 in blauer Farbe für den Jagderlaubnisschein für eine Woche;
-Anlage 16 in brauner Farbe für den eine Woche übersteigenden Jagderlaubnisschein.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG40005085","since":"2005-02-01"} -->
+<!-- {"label":"§ 38","id":"LBG40019303","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 38**
 **Bedarfsdeckung**
-Die Bezirksverwaltungsbehörden und der Landesjagdverband haben den erforderlichen Bedarf an diesen Drucksorten ausnahmslos beim Amt der Burgenländischen Landesregierung zu decken.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG40005086","since":"2005-02-01"} -->
+<!-- {"label":"§ 39","id":"LBG40019304","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **5. Abschnitt**
 **Prüfung zum Nachweis der jagdlichen Eignung und zur Ausübung der Jagd mit Greifvögeln (Beizjagd)**
 **§ 39**
 **Prüfung über die jagdliche Eignung; Prüfungskommission**
-Die Prüfung zum Nachweis der jagdlichen Eignung bei erstmaliger Bewerbung um eine Jagdkarte ist vor einer bei der Bezirksverwaltungsbehörde gemäß § 66 Abs. 3 Bgld. Jagdgesetz 2004 einzurichtenden Prüfungskommission abzulegen.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 40
-<!-- {"label":"§ 40","id":"LBG40005087","since":"2005-02-01"} -->
+<!-- {"label":"§ 40","id":"LBG40019305","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 40**
 **Zulassung zur Prüfung**
-(1) Über das Ansuchen um Zulassung zur Jagdprüfung entscheidet die nach dem Hauptwohnsitz der Prüfungswerberin oder des Prüfungswerbers zuständige Bezirksverwaltungsbehörde; wenn der Hauptwohnsitz außerhalb des Bundeslandes Burgenland liegt, die Bezirksverwaltungsbehörde, bei der die Prüfungswerberin oder der Prüfungswerber zur Ablegung der Jagdprüfung angesucht hat. Das Ansuchen ist abzuweisen, wenn Gründe für die Verweigerung der Jagdkarte gemäß § 67 Bgld. Jagdgesetz 2004 vorliegen.
-(2) Zur Prüfung ist die Prüfungskommission zuständig, in deren Bereich die Prüfungswerberin oder der Prüfungswerber den Hauptwohnsitz hat. Hat die Prüfungswerberin oder der Prüfungswerber im Burgenland keinen Hauptwohnsitz, ist die Prüfung bei der Prüfungskommission jener Bezirksverwaltungsbehörde abzulegen, bei der die Prüfungswerberin oder der Prüfungswerber um Zulassung zur Jagdprüfung angesucht hat.
-(3) Die zur Prüfung zugelassenen Personen sind mindestens 4 Wochen vor dem angesetzten Prüfungstermin unter Angabe des Prüfungsortes und der Prüfungszeit zur Prüfung zu laden. Prüfungswerberinnen oder Prüfungswerber, die zur Prüfung nicht antreten, müssen, wenn sie die Prüfung zu einem späteren Termin ablegen wollen, vorher neuerlich um Zulassung zur Prüfung ansuchen.
-(4) Für Ansuchen um Zulassung zur Prüfung kann das Formular nach dem Muster der Anlage 17 verwendet werden.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 41
-<!-- {"label":"§ 41","id":"LBG40017657","since":"2016-02-01","amended_by":"LGBl. Nr. 3/2016"} -->
+<!-- {"label":"§ 41","id":"LBG40019306","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 41**
 **Ansuchen um Zulassung zur Prüfung**
-Dem Ansuchen um Zulassung zur Prüfung sind anzuschließen:
-- 1. Meldezettel;
-- 2. Geburtsurkunde;
-- 3. ärztliche Bescheinigung darüber, dass der Prüfungswerber nicht durch eine körperliche Behinderung unfähig ist, mit einer Jagdwaffe sachgemäß umzugehen, und nicht an einer psychischen Krankheit leidet oder geistig behindert ist;
-- 4. Strafregisterbescheinigung;
-- 5. Bestätigung über den Besuch eines Erste-Hilfe-Kurses oder Nachweis, dass die Person bereits auf Grund einer beruflichen Ausbildung ausreichende Kenntnisse in Erster Hilfe hat.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 42
-<!-- {"label":"§ 42","id":"LBG40005089","since":"2005-02-01"} -->
+<!-- {"label":"§ 42","id":"LBG40019307","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 42**
 **Durchführung der Prüfung**
-(1) Die oder der Vorsitzende der Prüfungskommission leitet die Prüfung. Sie oder er hat dafür zu sorgen, dass die Prüfung ordnungsgemäß durchgeführt wird. Prüfungswerberinnen oder Prüfungswerber, die sich ordnungswidrig verhalten, kann die oder der Vorsitzende nach Ermahnung erforderlichenfalls von der Prüfung ausschließen.
-(2) Tritt eine Prüfungswerberin oder ein Prüfungswerber während der Prüfung zurück oder wird sie oder er von der Prüfung ausgeschlossen, so gilt die Prüfung als nicht bestanden. Die eingezahlte Prüfungsgebühr wird nicht rückerstattet.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 43
-<!-- {"label":"§ 43","id":"LBG40005090","since":"2005-02-01"} -->
+<!-- {"label":"§ 43","id":"LBG40019308","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 43**
 **Prüfungsstoff; Unterbleiben der Prüfung**
-(1) Die Prüfung ist nicht öffentlich; jede Prüfungswerberin oder jeder Prüfungswerber kann jedoch eine Vertrauensperson beiziehen. Die Prüfung besteht aus einem theoretischen und einem praktischen Teil.
-(2) Die Prüfungswerberin oder der Prüfungswerber hat zunächst im mündlichen Teil der Prüfung die zur ordnungsgemäßen Ausübung der Jagd unerlässlichen Kenntnisse in folgenden Prüfungsgegenständen nachzuweisen:
-- 1. die für die Ausübung der Jagd maßgebenden Rechtsvorschriften einschließlich der grundlegenden Bestimmungen des Natur-, Tier- und Umweltschutzrechtes sowie des Forstrechtes und Waffenrechtes;
-- 2. die Wildkunde und die Erkennungsmerkmale des heimischen Wildes;
-- 3. den Jagdbetrieb (Wildhege, Wildkunde), die Wildökologie und Lebensraumgestaltung;
-- 4. die Waffenkunde;
-- 5. die wichtigsten Jagdfachausdrücke und Jagdgebräuche;
-- 6. die Jagdhundehaltung und Jagdhundeführung;
-- 7. das Erkennen von Auffälligkeiten am Wild hinsichtlich Tierkrankheiten;
-- 8. die Behandlung des erlegten Wildes.
-(3) Die Prüfung hat zu unterbleiben, wenn die Prüfungswerberin oder der Prüfungswerber nachweist, dass sie oder er an der Universität für Bodenkultur in Wien die Prüfungen über die Lehrveranstaltungen
-- 1. Forstrecht, Jagdrecht, Fischereirecht;
-- 2. Grundlagen der Ökologie;
-- 3. Wildökologie in der Forst- und Jagdwirtschaft (Wechselbeziehungen);
-- 4. Übungen zu Jagdbetriebslehre;
-- 5. Wildbiologie und Jagdbetrieb;
-- 6. Wildbestimmungsübungen;
-- 7. Jagdbetriebslehre
-erfolgreich abgelegt hat.
-Ebenso hat die Prüfung zu unterbleiben, wenn die Prüfungswerberin oder der Prüfungswerber nachweist, dass sie oder er die Prüfung aus dem Gegenstand „Jagdwesen und Fischerei“ an einer Höheren Lehranstalt für Forstwirtschaft erfolgreich abgelegt hat.
-(4) Der praktische Teil der Prüfung ist auf einer behördlich genehmigten Schießstätte vorzunehmen und umfasst den Nachweis, dass die Prüfungswerberin oder der Prüfungswerber
-- 1. mit dem Umgang mit Waffen und Munition, die üblicherweise bei der Jagd verwendet werden, hinreichend vertraut ist;
-- 2. von zehn geworfenen Tontauben mindestens zwei getroffen hat;
-- 3. von fünf auf eine Entfernung von 100 m abgegebenen Büchsenschüssen mit Patronen von mindestens 40 mm Hülsenlänge (aufgelegt) auf die Rehbockscheibe drei Treffer mindestens im Ring 8 erzielt hat.
-Die praktische Prüfung ist erst nach erfolgreicher Ablegung der mündlichen Prüfung vorzunehmen.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 44
-<!-- {"label":"§ 44","id":"LBG40005091","since":"2005-02-01"} -->
+<!-- {"label":"§ 44","id":"LBG40019309","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 44**
 **Prüfungsergebnis; Zeugnis**
-(1) Das Prüfungsergebnis hat auf „geeignet“ oder „nicht geeignet“ zu lauten. Für den die Eignung der Prüfungswerberin oder des Prüfungswerbers feststellenden Beschluss ist Stimmenmehrheit erforderlich.
-(2) Die oder der Vorsitzende hat der Prüfungswerberin oder dem Prüfungswerber das Prüfungsergebnis mündlich mitzuteilen und bei bestandener Prüfung ein Zeugnis nach dem Muster der Anlage 18 auszustellen.
-(3) Über den Verlauf der Prüfung ist eine Niederschrift aufzunehmen. In der Prüfungsniederschrift sind jedenfalls der Tag der Prüfung, die Zusammensetzung der Prüfungskommission, die Personaldaten der Prüfungswerberinnen und Prüfungswerber und das Ergebnis der Prüfung festzuhalten. Die Niederschrift ist von den Mitgliedern der Prüfungskommission zu unterfertigen.
-(4) Die Prüfung ist vor jener Prüfungskommission zu wiederholen, welche die Nichteignung ausgesprochen hat, auch wenn der Hauptwohnsitz inzwischen verlegt wurde. Die Wiederholungsprüfung hat den gesamten in § 43 Abs. 2 angeführten Prüfungsstoff zu umfassen, wenn die Prüfungswerberin oder der Prüfungswerber im mündlichen Teil der Prüfung nicht entsprochen hat. Hat die Prüfungswerberin oder der Prüfungswerber nur im praktischen Teil der Prüfung nicht entsprochen, hat sich die Wiederholungsprüfung nur auf diesen Teil zu beschränken, wenn die Prüfung innerhalb eines Jahres wiederholt wird; anderenfalls ist die gesamte Prüfung zu wiederholen.
-(5) Die Wiederholung einer Prüfung ist frühestens nach drei Monaten und nur dreimal zulässig.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 45
-<!-- {"label":"§ 45","id":"LBG40005092","since":"2005-02-01"} -->
+<!-- {"label":"§ 45","id":"LBG40019310","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 45**
 **Prüfung der Ausübung der Jagd mit Greifvögeln (Beizjagd); Prüfungskommission und Zulassung zur Prüfung**
-(1) Die Prüfung zum Nachweis der Eignung zur Ausübung der Jagd mit Greifvögeln (Beizjagd) ist bei erstmaliger Bewerbung vor einer beim Amt der Burgenländischen Landesregierung gemäß § 70 Abs. 2 Bgld. Jagdgesetz 2004 einzurichtenden Prüfungskommission abzulegen.
-(2) Über das Ansuchen um Zulassung zur Prüfung entscheidet die Landesregierung. Das Ansuchen ist abzuweisen, wenn die Prüfungswerberin oder der Prüfungswerber nicht im Besitz einer gültigen Jagdkarte für das Burgenland ist.
-(3) Die zur Prüfung zugelassenen Personen sind mindestens vier Wochen vor dem angesetzten Prüfungstermin unter Angabe des Prüfungsortes und der Prüfungszeit zur Prüfung zu laden. Prüfungswerberinnen und Prüfungswerber, die zur Prüfung nicht antreten, müssen, wenn sie die Prüfung zu einem späteren Termin ablegen wollen, vorher neuerlich um Zulassung zur Prüfung ansuchen.
-(4) Für Ansuchen um Zulassung zur Prüfung kann das Formular nach dem Muster der Anlage 19 verwendet werden.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 46
-<!-- {"label":"§ 46","id":"LBG40005093","since":"2005-02-01"} -->
+<!-- {"label":"§ 46","id":"LBG40019311","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 46**
 **Durchführung der Prüfung**
-Für die Durchführung der Prüfung gilt § 42 sinngemäß.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40005094","since":"2005-02-01"} -->
+<!-- {"label":"§ 47","id":"LBG40019312","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 47**
 **Prüfungsstoff**
-(1) Die Prüfung ist nicht öffentlich; jede Prüfungswerberin und jeder Prüfungswerber kann jedoch eine Vertrauensperson beiziehen. Die Prüfung besteht nur aus einem mündlichen Teil.
-(2) Die Prüfungswerberin oder der Prüfungswerber hat die zur ordnungsgemäßen Ausübung der Beizjagd unerlässlichen Kenntnisse in folgenden Prüfungsgegenständen nachzuweisen:
-- 1. Grundzüge der geschichtlichen Entwicklung der Beizjagd;
-- 2. Erkennungsmerkmale und Lebensweise der heimischen Greifvogelarten;
-- 3. Halten, Pflege und Abtragen von Beizvögeln;
-- 4. die wichtigsten Fachausdrücke und Bräuche der Beizjagd;
-- 5. die Behandlung des erbeuteten Wildes;
-- 6. die ökologische Bedeutung der Greifvögel im Naturhaushalt;
-- 7. die Beizvogelbeschaffung.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 48
-<!-- {"label":"§ 48","id":"LBG40005095","since":"2005-02-01"} -->
+<!-- {"label":"§ 48","id":"LBG40019313","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 48**
 **Prüfungsergebnis; Zeugnis**
-(1) Das Prüfungsergebnis hat auf „geeignet“ oder „nicht geeignet“ zu lauten. Für den die Eignung der Prüfungswerberin oder des Prüfungswerbers feststellenden Beschluss ist Stimmenmehrheit erforderlich.
-(2) Die oder der Vorsitzende hat der Prüfungswerberin oder dem Prüfungswerber das Prüfungsergebnis mündlich mitzuteilen und bei bestandener Prüfung ein Zeugnis nach dem Muster der Anlage 20 auszustellen.
-(3) Über den Verlauf der Prüfung ist eine Niederschrift aufzunehmen. In der Prüfungsniederschrift sind jedenfalls der Tag der Prüfung, die Zusammensetzung der Prüfungskommission, die Personaldaten der Prüfungswerberinnen und Prüfungswerber und das Ergebnis der Prüfung festzuhalten. Die Niederschrift ist von den Mitgliedern der Prüfungskommission zu unterfertigen.
-(4) Die Wiederholung der Prüfung ist frühestens nach drei Monaten und nur dreimal zulässig.
-(5) Die Berechtigung zur Beizjagd ist nach bestandener Prüfung in der Jagdkarte zu vermerken.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 49
-<!-- {"label":"§ 49","id":"LBG40007609","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
+<!-- {"label":"§ 49","id":"LBG40019314","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 49**
 **Prüfungsgebühr**
-(1) Für die Abnahme der Prüfung gemäß § 39 hat jeder Prüfungswerber eine Prüfungsgebühr in der Höhe von 15 Euro zu entrichten.
-(2) Für die Abnahme der Prüfung gemäß § 45 hat jede Prüfungswerberin oder jeder Prüfungswerber eine Prüfungsgebühr von 40,50 Euro zu entrichten.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 50
-<!-- {"label":"§ 50","id":"LBG40005097","since":"2005-02-01"} -->
+<!-- {"label":"§ 50","id":"LBG40019315","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 50**
 **Verwendung der Prüfungsgebühr**
-(1) Die Prüfungsgebühr ist für die Aufwandsentschädigung gemäß Abs. 2 zu verwenden.
-(2) Bei Prüfungen gemäß § 39 beträgt die Aufwandsentschädigung für die oder den Vorsitzenden 6 Euro und für jedes weitere Mitglied 4,50 Euro je Prüfungskandidatin oder Prüfungskandidat.
-(3) Bei Prüfungen gemäß § 45 beträgt die Aufwandsentschädigung für die oder den Vorsitzenden 12 Euro und für jedes Mitglied 9,50 Euro je Prüfungskandidatin oder Prüfungskandidat.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 51
-<!-- {"label":"§ 51","id":"LBG40005098","since":"2005-02-01"} -->
+<!-- {"label":"§ 51","id":"LBG40019316","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **6. Abschnitt**
 **Prüfung zur Jagdhüterin oder zum Jagdhüter; Prüfung zur Revierjägerin oder zum Revierjäger;Bestätigung, Angelobung und Kennzeichnung der Jagdaufseherin oder des Jagdaufsehers**
 **§ 51**
 **Prüfung zur Jagdhüterin oder zum Jagdhüter; Prüfungskommission**
-Personen, die die Bestätigung und Angelobung als Jagdhüterin oder Jagdhüter (§ 75 Bgld. Jagdgesetz 2004) anstreben, haben die Prüfung zur Jagdhüterin oder zum Jagdhüter vor der gemäß § 78 Abs. 3 Bgld. Jagdgesetz 2004 einzurichtenden Prüfungskommission abzulegen.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 52
-<!-- {"label":"§ 52","id":"LBG40005099","since":"2005-02-01"} -->
+<!-- {"label":"§ 52","id":"LBG40019317","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 52**
 **Zulassung zur Prüfung**
-(1) Zur Prüfung zur Jagdhüterin oder zum Jagdhüter sind nur solche Prüfungswerberinnen und Prüfungswerber zuzulassen, die die Voraussetzungen gemäß § 78 Abs. 2 Bgld. Jagdgesetz 2004 erfüllen.
-(2) Über das Ansuchen um Zulassung zur Prüfung zur Jagdhüterin oder zum Jagdhüter entscheidet die nach dem Hauptwohnsitz der Prüfungswerberin oder des Prüfungswerbers zuständige Bezirksverwaltungsbehörde, wenn der Hauptwohnsitz außerhalb des Bundeslandes Burgenland liegt, die Bezirksverwaltungsbehörde, bei der die Prüfungswerberin oder der Prüfungswerber zur Ablegung angesucht hat.
-(3) Dem Ansuchen um Zulassung zur Prüfung sind beizulegen:
-- 1. Geburtsurkunde;
-- 2. Meldezettel;
-- 3. Staatsbürgerschaftsnachweis;
-- 4. Strafregisterbescheinigung;
-- 5. das im § 78 Abs. 2 Z 3 Bgld. Jagdgesetz 2004 erwähnte Dienstzeugnis.
-(4) Die zur Prüfung zugelassenen Prüfungswerberinnen und Prüfungswerber sind mindestens vier Wochen vor dem angesetzten Prüfungstermin unter Angabe des Prüfungsortes zur Prüfung zu laden. Prüfungswerberinnen und Prüfungswerber, die zur Prüfung nicht antreten, müssen, wenn sie die Prüfung zu einem späteren Termin ablegen wollen, neuerlich um Zulassung zur Prüfung ansuchen.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 53
-<!-- {"label":"§ 53","id":"LBG40005100","since":"2005-02-01"} -->
+<!-- {"label":"§ 53","id":"LBG40019318","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 53**
 **Prüfungsstoff**
-Die Prüfung erstreckt sich auf die ausreichende Kenntnis
-- 1. der jagdrechtlichen Bestimmungen, insbesondere über die Rechte und Pflichten der Jagdaufseherinnen und Jagdaufseher, der grundlegenden Bestimmungen des Natur- und Tierschutzrechtes, des Waffen- und Forstrechtes sowie des Umweltschutzrechtes;
-- 2. der jagdbaren sowie der naturschutzrechtlich geschützten, für die Ausübung der Jagd in Betracht kommenden Tiere und ihre Lebensweisen, der Lebensraumgestaltung, des Jagdbetriebes (Wildhege, Wildkunde), der weidmännischen Jagd- und Fangarten, der Behandlung des erlegten Wildes, der Jagdhundehaltung und der Jagdhundeführung sowie der im Jagdbetrieb üblichen Fachausdrücke und Jagdgebräuche;
-- 3. der gebräuchlichen Jagdwaffen und Jagdmunition, deren Behandlung, Handhabung und Wirkung.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 54
-<!-- {"label":"§ 54","id":"LBG40005101","since":"2005-02-01"} -->
+<!-- {"label":"§ 54","id":"LBG40019319","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 54**
 **Durchführung der Prüfung**
-(1) Die Prüfung besteht in der mündlichen Beantwortung von Prüfungsfragen, in der praktischen Lösung von Prüfungsaufgaben und einem praktischen Prüfungsteil auf einer behördlich genehmigten Schießstätte. Die Prüfung ist öffentlich, die ersten beiden Prüfungsteile dürfen nicht länger als eine Stunde dauern.
-(2) Der praktische Teil der Prüfung auf einer behördlich genehmigten Schießstätte umfasst den Nachweis, dass die Prüfungswerberin oder der Prüfungswerber
-- 1. mit dem Umgang mit Waffen und Munition, die üblicherweise bei der Jagd verwendet werden, hinreichend vertraut ist;
-- 2. von zehn geworfenen Tontauben mindestens drei getroffen hat;
-- 3. von fünf auf eine Entfernung von 100 m abgegebenen Büchsenschüssen mit Patronen von mindestens 40 mm Hülsenlänge (aufgelegt) auf die Rehbockscheibe drei Treffer mindestens im Ring neun erzielt hat.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 55
-<!-- {"label":"§ 55","id":"LBG40005102","since":"2005-02-01"} -->
+<!-- {"label":"§ 55","id":"LBG40019320","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 55**
 **Prüfungsergebnis**
-(1) Auf Grund des Ergebnisses der Prüfung wird die Prüfungswerberin oder der Prüfungswerber durch Beschluss der Prüfungskommission als „befähigt“ oder „nicht befähigt“ erklärt. Für einen auf „befähigt“ lautenden Beschluss ist Stimmeneinhelligkeit notwendig.
-(2) Das Ergebnis der Prüfung ist der Prüfungswerberin oder dem Prüfungswerber von der oder dem Vorsitzenden bekannt zu geben. Wurde die Prüfung nicht bestanden, so ist dieses Ergebnis der Prüfungswerberin oder dem Prüfungswerber gegenüber mündlich zu begründen.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 56
-<!-- {"label":"§ 56","id":"LBG40007606","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
+<!-- {"label":"§ 56","id":"LBG40019321","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 56**
 **Zeugnis**
-(1) Jene Prüfungswerberinnen und Prüfungswerber, welche die Prüfung bestanden haben, erhalten ein nach dem Muster der Anlage 21 ausgefertigtes, von sämtlichen Mitgliedern der Prüfungskommission unterzeichnetes, mit dem Amtssiegel der Behörde, welcher die oder der Vorsitzende angehört, versehenes Zeugnis.
-(2) Über den Verlauf der Prüfung ist eine Niederschrift aufzunehmen. In der Prüfungsniederschrift sind jedenfalls der Tag der Prüfung, die Zusammensetzung der Prüfungskommission, die Personaldaten der Prüfungswerberinnen und Prüfungswerber und das Ergebnis der Prüfung festzuhalten. Die Niederschrift ist von den Mitgliedern der Prüfungskommission zu unterfertigen.
-(3) Die Prüfung darf jeweils erst nach Ablauf von drei Monaten, insgesamt aber nur zweimal wiederholt werden.
-(4) Die Wiederholungsprüfung hat den gesamten Prüfungsstoff gemäß § 53 zu erfassen, wenn die Prüfungswerberin oder der Prüfungswerber im mündlichen Teil der Prüfung nicht entsprochen hat. Hat die Prüfungswerberin oder der Prüfungswerber nur im praktischen Teil nicht entsprochen, hat sich die Wiederholungsprüfung nur auf diesen Teil zu beschränken, wenn die Prüfung innerhalb eines Jahres wiederholt wird; andernfalls ist die gesamte Prüfung zu wiederholen.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 57
-<!-- {"label":"§ 57","id":"LBG40007610","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
+<!-- {"label":"§ 57","id":"LBG40019322","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 57**
 **Prüfungsgebühr**
-Für die Abnahme der Prüfung hat jeder Prüfungswerber eine Prüfungsgebühr in der Höhe von 18,50 Euro zu entrichten. Die Prüfungsgebühr ist für die den Mitgliedern der Prüfungskommission zustehende Aufwandsentschädigung zu verwenden.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40005105","since":"2005-02-01"} -->
+<!-- {"label":"§ 58","id":"LBG40019323","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 58**
 **Aufwandsentschädigung für die Prüfungskommission**
-Den Mitgliedern der Prüfungskommission gebührt eine Aufwandsentschädigung. Die Höhe der Aufwandsentschädigung beträgt für die Vorsitzende oder den Vorsitzenden 7,50 Euro und für jedes weitere Mitglied der Prüfungskommission 5,50 Euro je Prüfling.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 59
-<!-- {"label":"§ 59","id":"LBG40005106","since":"2005-02-01"} -->
+<!-- {"label":"§ 59","id":"LBG40019324","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 59**
 **Prüfung zur Revierjägerin oder zum Revierjäger**
-Über das Ansuchen um Zulassung zur Revierjägerinnen- oder Revierjägerprüfung entscheidet die Landesregierung.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 60
-<!-- {"label":"§ 60","id":"LBG40005107","since":"2005-02-01"} -->
+<!-- {"label":"§ 60","id":"LBG40019325","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 60**
 **Zulassung zur Prüfung**
-(1) Zur Ablegung dieser Prüfung können nur Personen zugelassen werden, die den Erfordernissen nach § 79 Abs. 2 Bgld. Jagdgesetz 2004 entsprechen.
-(2) Dem Ansuchen sind die in § 52 Abs. 3 Z 1 bis 4 genannten Unterlagen, ein Nachweis gemäß § 72 Abs. 1 und ein Dienstzeugnis über die mindestens zweijährige Verwendung in einem Jagdbetrieb unter Leitung einer Revierjägerin oder eines Revierjägers (§ 79 Abs. 2 Z 3 des Bgld. Jagdgesetzes 2004) oder ein Nachweis über eine mindestens fünfjährige Verwendung als Jagdhüterin oder Jagdhüter beizulegen. § 52 Abs. 4 gilt sinngemäß.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 61
-<!-- {"label":"§ 61","id":"LBG40005108","since":"2005-02-01"} -->
+<!-- {"label":"§ 61","id":"LBG40019326","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 61**
 **Prüfungskommission**
-Die Prüfung ist am Sitz der Landesregierung vor einer Prüfungskommission abzulegen. Die Prüfungskommission besteht aus einer oder einem von der Landesregierung zu bestellenden rechtskundigen Bediensteten dieser Behörde oder deren oder dessen Stellvertretung, die oder der den Vorsitz führt und aus zwei weiteren fachkundigen Mitgliedern oder deren Ersatzmitgliedern. Die zwei weiteren fachkundigen Mitglieder der Prüfungskommission und deren Ersatzmitglieder werden von der Landesregierung nach Anhörung des Landesjagdverbandes auf die Dauer von fünf Jahren berufen. Den Mitgliedern der Prüfungskommission gebührt je Prüfling eine Aufwandsentschädigung, die aus den Prüfungsgebühren zu ersetzen ist.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 62
-<!-- {"label":"§ 62","id":"LBG40005109","since":"2005-02-01"} -->
+<!-- {"label":"§ 62","id":"LBG40019327","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 62**
 **Prüfungsstoff**
-Die Prüfungswerberin und der Prüfungswerber hat bei der Prüfung ausreichende Kenntnisse in folgenden Prüfungsgegenständen nachzuweisen:
-- 1. jagdgeschichtliche Entwicklung;
-- 2. jagdliches Brauchtum einschließlich der Weidmannssprache;
-- 3. Wildkunde über die in Österreich heimischen Wildarten;
-- 4. Jagdbetrieb (Wildhege);
-- 5. Wildökologie und Lebensraumgestaltung;
-- 6. Maßnahmen gegen die häufigsten Wildseuchen;
-- 7. Jagdhundewesen;
-- 8. Waffenkunde;
-- 9. Burgenländisches Jagdrecht;
-- 10. grundlegende Bestimmungen des Natur- und Tierschutzes;
-- 11. Waffenrecht;
-- 12. Forstrecht;
-- 13. grundlegende Vorschriften über den Umweltschutz;
-- 14. Erste Hilfe bei Unglücksfällen.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 63
-<!-- {"label":"§ 63","id":"LBG40005110","since":"2005-02-01"} -->
+<!-- {"label":"§ 63","id":"LBG40019328","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 63**
 **Durchführung der Prüfung**
-(1) Die Prüfung zur Revierjägerin oder zum Revierjäger ist schriftlich und mündlich abzulegen. Die Prüfungswerberin oder der Prüfungswerber hat zunächst eine einfache schriftliche Arbeit mit einem Thema aus der Verwaltung eines Jagdrevieres zu wählen. Das Thema wird auf Vorschlag eines der beiden Mitglieder der Prüfungskommission von der oder dem Vorsitzenden gestellt. Anschließend ist die mündliche Prüfung abzulegen. Diese ist öffentlich.
-(2) Die mündliche Prüfung einer Prüfungswerberin oder eines Prüfungswerbers darf nicht länger als eine Stunde dauern. Für die schriftliche Arbeit bei der Ablegung dieser Prüfung ist ein Zeitraum von zwei Stunden einzuräumen.
-(3) Die Bestimmungen der §§ 55 und 56 gelten sinngemäß. Die Revierjagdprüfung darf jedoch nur einmal nach Ablauf von sechs Monaten wiederholt werden. Bei zweimaligem Nichtbestehen kann die Bewerberin oder der Bewerber nur nach Nachweisung einer neuerlichen zweijährigen Verwendung in einem Jagdbetrieb unter Leitung einer Revierjägerin oder eines Revierjägers oder einer neuerlichen fünfjährigen Verwendung als Jagdhüterin oder Jagdhüter zur Prüfung zugelassen werden.
-(4) Das Zeugnis über die mit Erfolg abgelegte Prüfung zur Revierjägerin oder zum Revierjäger ist nach dem Muster der Anlage 22 auszufertigen.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 64
-<!-- {"label":"§ 64","id":"LBG40007611","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
+<!-- {"label":"§ 64","id":"LBG40019329","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 64**
 **Prüfungsgebühr**
-Für die Abnahme der Prüfung zur Revierjägerin oder zum Revierjäger hat jede Prüfungswerberin und jeder Prüfungswerber eine Prüfungsgebühr in der Höhe von 29,50 Euro zu entrichten. Die Prüfungsgebühr ist für die den Mitgliedern der Prüfungskommission zustehende Aufwandsentschädigung zu verwenden.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 65
-<!-- {"label":"§ 65","id":"LBG40005112","since":"2005-02-01"} -->
+<!-- {"label":"§ 65","id":"LBG40019330","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 65**
 **Aufwandsentschädigung für die Prüfungskommission**
-Den Mitgliedern der Prüfungskommission gebührt eine Aufwandsentschädigung. Die Höhe der Aufwandsentschädigung beträgt für die oder den Vorsitzenden und jenes Mitglied der Prüfungskommission, das die schriftliche Arbeit korrigiert, 11 Euro und für das andere Mitglied der Prüfungskommission 7,50 Euro je Prüfling.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 66
-<!-- {"label":"§ 66","id":"LBG40005113","since":"2005-02-01"} -->
+<!-- {"label":"§ 66","id":"LBG40019331","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 66**
 **Prüfung zur Jagdhüterin oder zum Jagdhüter; Prüfung zur Revierjägerin oder zum Revierjäger; Befreiungen und Erleichterungen**
-(1) Von der Ablegung der Prüfung zur Jagdhüterin oder zum Jagdhüter und der Prüfung zur Revierjägerin oder dem Revierjäger sind Personen befreit, die die Staatsprüfung für den höheren Forstdienst oder für den Försterdienst mit Erfolg abgelegt haben.
-(2) Prüfungswerberinnen und Prüfungswerber, die bereits in einem anderen Bundesland als Jagdaufseherinnen oder Jagdaufseher bestellt (§ 78 Abs. 6 Bgld. Jagdgesetz 2004) oder mindestens zwei Jahre als Revierjägerin oder Revierjäger tätig waren (§ 79 Abs. 5 Bgld. Jagdgesetz 2004), haben lediglich die Kenntnisse des burgenländischen Jagd-, Natur- und Tierschutzrechtes sowie die landesrechtlichen Vorschriften über den Umweltschutz nachzuweisen.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 67
-<!-- {"label":"§ 67","id":"LBG40005114","since":"2005-02-01"} -->
+<!-- {"label":"§ 67","id":"LBG40019332","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 67**
 **Bestätigung und Angelobung der Jagdaufseherinnen und Jagdaufseher**
-Die Angelobung der Jagdaufseherinnen und Jagdaufseher hat nach der in Anlage 23 angeführten Gelöbnisformel zu erfolgen.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 68
-<!-- {"label":"§ 68","id":"LBG40005115","since":"2005-02-01"} -->
+<!-- {"label":"§ 68","id":"LBG40019333","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 68**
 **Dienstausweis**
-(1) Die schriftliche Bestätigung der Angelobung ist in einen der angelobten Jagdaufseherin oder dem angelobten Jagdaufseher auszufolgenden Ausweis einzutragen, in dem die zuständige Bezirksverwaltungsbehörde die jeweils gemäß § 76 Abs. 2 Bgld. Jagdgesetz 2004 erfolgte Bestellung zur Beaufsichtigung und zum Schutze der Jagd in einem bestimmten Jagdgebiet zu bescheinigen hat.
-(2) Zur Ausfertigung des im Abs. 1 erwähnten Ausweises ist ausschließlich der von dem Amt der Landesregierung aufgelegte, in Anlage 24 angeführte Vordruck zu verwenden.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 69
-<!-- {"label":"§ 69","id":"LBG40005116","since":"2005-02-01"} -->
+<!-- {"label":"§ 69","id":"LBG40019334","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 69**
 **Dienstabzeichen**
-(1) Die äußere Kennzeichnung der zur Beaufsichtigung und zum Jagdschutz bestellten, von der Bezirksverwaltungsbehörde bestätigten und angelobten Jagdaufseherinnen und Jagdaufseher erfolgt durch ein Dienstabzeichen.
-(2) Dieses ausschließlich vom Amt der Landesregierung im Wege der Bezirksverwaltungsbehörde zur Ausgabe gelangende Dienstabzeichen besteht aus Tombak, ist von länglicher runder Form, 8 cm hoch und 6 cm breit; in der Mitte befindet sich das burgenländische Landeswappen, darüber die Aufschrift „Burgenland“, unten die Aufschrift „Jagdschutz“ und auf beiden Seiten eine Verzierung aus Eichenlaub.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 70
-<!-- {"label":"§ 70","id":"LBG40005117","since":"2005-02-01"} -->
+<!-- {"label":"§ 70","id":"LBG40019335","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 70**
 **Verbot der Verwendung des Dienstabzeichens**
-Personen, die nicht als bestätigte und angelobte Jagdaufseherinnen und Jagdaufseher im Dienst stehen, dürfen sich des im § 76 Abs. 4 Bgld. Jagdgesetz 2004 vorgeschriebenen Dienstabzeichens nicht bedienen.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 71
-<!-- {"label":"§ 71","id":"LBG40005118","since":"2005-02-01"} -->
+<!-- {"label":"§ 71","id":"LBG40019336","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 71**
 **Ablieferungspflicht von Dienstausweis und Dienstabzeichen**
-Bei Widerruf oder sonstigem Erlöschen der Bestätigung als Jagdaufseherin oder Jagdaufseher sind Dienstausweis und Dienstabzeichen der Bezirksverwaltungsbehörde abzuliefern.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 72
-<!-- {"label":"§ 72","id":"LBG40005119","since":"2005-02-01"} -->
+<!-- {"label":"§ 72","id":"LBG40019337","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **7. Abschnitt**
 **Lebensrettende Sofortmaßnahmen bei jagdlichen Unfällen**
 **§ 72**
 **Nachweis über die Unterweisung in lebensrettenden Sofortmaßnahmen**
-(1) Prüfungswerberinnen und Prüfungswerber, die die Prüfung zur Revierjägerin oder zum Revierjäger ablegen wollen, haben den Nachweis zu erbringen, dass sie in lebensrettenden Sofortmaßnahmen bei jagdlichen Unfällen unterwiesen worden sind.
-(2) Die Unterweisung hat folgende Sachgebiete zu umfassen:
-Verhalten bei:
-- 1. Blutungen;
-- 2. Lagerung Verletzter;
-- 3. Schienung und Transport Verletzter;
-- 4. Schockbekämpfung;
-- 5. Atem- und Herzstillstand;
-- 6. Bewusstlosigkeit.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 73
-<!-- {"label":"§ 73","id":"LBG40005120","since":"2005-02-01"} -->
+<!-- {"label":"§ 73","id":"LBG40019338","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 73**
 **Zugelassene Dienststellen; Inhalt der Bescheinigung**
-(1) Der Nachweis über die Unterweisung in lebensrettenden Sofortmaßnahmen ist durch eine Bescheinigung einer Dienststelle
-- 1. des Österreichischen Roten Kreuzes;
-- 2. des Arbeiter-Samariterbundes Österreichs;
-- 3. des Hospitaldienstes des souveränen Malteser-Ritterordens;
-- 4. einer Ärztekammer;
-bei der die Unterweisung vorgenommen wurde, zu führen.
-(2) Die Bescheinigung (Abs. 1) hat zu enthalten:
-- 1. Vor- und Zuname sowie Geburtsdatum der oder des Unterwiesenen;
-- 2. Name, Anschrift und Unterschrift der Person, die die Unterweisung durchgeführt hat;
-- 3. die Bestätigung der im Abs. 1 genannten Organisation über die ordnungsgemäße Durchführung der Unterweisung;
-- 4. das Datum der Ausstellung.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 74
-<!-- {"label":"§ 74","id":"LBG40005121","since":"2005-02-01"} -->
+<!-- {"label":"§ 74","id":"LBG40019339","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 74**
 **Unterweisung**
-Die Unterweisung ist grundsätzlich durch Ärztinnen oder Ärzte vorzunehmen.
-Die im § 73 Abs. 1 genannten Organisationen haben, wenn ihnen Ärztinnen oder Ärzte für eine Unterweisung nicht in ausreichendem Maße zur Verfügung stehen, wegen der Namhaftmachung von Ärztinnen oder Ärzten mit der örtlich zuständigen Ärztekammer das Einvernehmen zu pflegen. Stehen Ärztinnen oder Ärzte nicht zur Verfügung, so kann die Unterweisung auch durch Personen, die den im § 73 Abs. 1 angeführten Organisationen angehören und nicht Ärztinnen oder Ärzte sind, erfolgen, wenn sie hiezu besonders ausgebildet sind. Die besondere Ausbildung solcher Personen hat nach den Richtlinien dieser Organisationen zu erfolgen.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 75
-<!-- {"label":"§ 75","id":"LBG40005122","since":"2005-02-01"} -->
+<!-- {"label":"§ 75","id":"LBG40019340","since":"2017-06-10","amended_by":"LGBl. Nr. 34/2017"} -->
 
 **§ 75**
 **Ersatz der Bescheinigung**
-Die im § 73 Abs. 1 genannte Bescheinigung wird ersetzt durch:
-- 1. das Doktorat der gesamten Heilkunde;
-- 2. eine Bescheinigung der im § 73 Abs. 1 genannten Organisationen über eine abgeschlossene Ausbildung in Erste Hilfe;
-- 3. eine Bescheinigung eines Sozialversicherungsträgers über die Teilnahme an einem Kurs zur Ausbildung in Erste-Hilfe-Leistung;
-- 4. eine Bescheinigung einer öffentlichen Dienststelle, die gemäß § 120 des Kraftfahrgesetzes 1967, BGBl. Nr. 267, zuletzt geändert durch das Gesetz BGBl. I Nr. 107/2004, zur Ausbildung von Kraftfahrern berechtigt ist, über die Teilnahme an einem Kurs in Erste Hilfe;
-- 5. die Berechtigung zur berufsmäßigen Ausübung des Krankenpflegefachdienstes, des medizinisch-technischen Dienstes oder des Sanitätshilfsdienstes oder durch eine Bescheinigung über die Unterweisung in Erste Hilfe im Rahmen der Ausbildung in diesen Berufen;
-- 6. den Nachweis der abgeschlossenen Sanitätsgrundausbildung im Bundesheer;
-- 7. eine Bescheinigung des österreichischen Zivilschutzverbandes über die Teilnahme an einem Lehrgang für Selbstschutz-Grundunterweisung;
-- 8. den Nachweis der Absolvierung der Vorlesung „Erste Hilfe“ des 1. Studienabschnittes der Studienrichtung Medizin;
-- 9. den Nachweis über die Absolvierung des Lehrganges „Erste Hilfe im Feuerwehrdienst“ eines Landesfeuerwehrverbandes;
-- 10. den Nachweis über die Absolvierung der Vorlesung „Erste Hilfe“ der Studienrichtung Pharmazie;
-- 11. den Nachweis über die Absolvierung des Lehrganges „Erste Hilfe“ an den Bundesanstalten für Leibeserziehung;
-- 12. eine Bescheinigung über die Absolvierung des nach den Richtlinien des Österreichischen Roten Kreuzes geführten Kurses für Erste Hilfe des Österreichischen Bundesheeres;
-- 13. eine Bescheinigung des Johanniterordens über die Teilnahme an einem Kurs in Erste Hilfe.
+(Anm.: entfallen mit LGBl. Nr. 34/2017)
 
 ## § 76
 <!-- {"label":"§ 76","id":"LBG40019076","since":"2017-05-18","amended_by":"LGBl. Nr. 26/2017"} -->
@@ -880,7 +748,7 @@ Die im § 73 Abs. 1 genannte Bescheinigung wird ersetzt durch:
 (Anm.: entfallen mit LGBl. Nr. 26/2017)
 
 ## § 91
-<!-- {"label":"§ 91","id":"LBG40005138","since":"2005-02-01"} -->
+<!-- {"label":"§ 91","id":"LBG40019341","since":"2017-06-10","amended_by":"LGBl. Nr. 36/2017"} -->
 
 **11. Abschnitt**
 **Jagdhunde; Fallen**
@@ -889,7 +757,7 @@ Die im § 73 Abs. 1 genannte Bescheinigung wird ersetzt durch:
 Ein Jagdhund ist brauchbar, wenn er die im § 92 angeführten Voraussetzungen erfüllt und die im § 93 angeführten Eigenschaften bei einer Brauchbarkeitsprüfung nachweist.
 
 ## § 92
-<!-- {"label":"§ 92","id":"LBG40005139","since":"2005-02-01"} -->
+<!-- {"label":"§ 92","id":"LBG40019342","since":"2017-06-10","amended_by":"LGBl. Nr. 36/2017"} -->
 
 **§ 92**
 **Reinrassigkeit und Alter von Jagdhunden; Meldepflichten**
@@ -906,7 +774,7 @@ Ein Jagdhund ist brauchbar, wenn er die im § 92 angeführten Voraussetzungen er
 (2) Die Revierinhaberin oder der Revierinhaber hat den Tod oder den Verlust der Leistungsfähigkeit eines Hundes, zu dessen Halten sie oder er gemäß § 98 Bgld. Jagdgesetz 2004 verpflichtet ist, der Bezirksverwaltungsbehörde unverzüglich zu melden.
 
 ## § 93
-<!-- {"label":"§ 93","id":"LBG40005140","since":"2005-02-01"} -->
+<!-- {"label":"§ 93","id":"LBG40019343","since":"2017-06-10","amended_by":"LGBl. Nr. 36/2017"} -->
 
 **§ 93**
 **Brauchbarkeitsprüfung**
@@ -917,7 +785,7 @@ Ein Jagdhund ist brauchbar, wenn er die im § 92 angeführten Voraussetzungen er
 (5) Der Landesjagdverband hat für die Brauchbarkeitsprüfung eine Prüfungsordnung zu erlassen, die der Genehmigung durch die Landesregierung bedarf.
 
 ## § 94
-<!-- {"label":"§ 94","id":"LBG40005141","since":"2005-02-01"} -->
+<!-- {"label":"§ 94","id":"LBG40019344","since":"2017-06-10","amended_by":"LGBl. Nr. 36/2017"} -->
 
 **§ 94**
 **Kurs für Fallenstellerinnen und Fallensteller; Prüfung**
@@ -934,7 +802,7 @@ Ein Jagdhund ist brauchbar, wenn er die im § 92 angeführten Voraussetzungen er
 (11) Bei Verwendung der Fallen ist die Art des Köders auf die zu fangende Tierart abzustellen.
 
 ## § 95
-<!-- {"label":"§ 95","id":"LBG40005142","since":"2005-02-01"} -->
+<!-- {"label":"§ 95","id":"LBG40019345","since":"2017-06-10","amended_by":"LGBl. Nr. 36/2017"} -->
 
 **12. Abschnitt**
 **Auftreffenergie der Jagdmunition; Verwendung von Narkosewaffen und Narkosemitteln**
@@ -944,7 +812,7 @@ Ein Jagdhund ist brauchbar, wenn er die im § 92 angeführten Voraussetzungen er
 (2) Für die Abgabe von Fangschüssen mit Faustfeuerwaffen hat die Auftreffenergie (EO) mindestens 250 Joule und der Kaliberdurchmesser mindestens 8,5 mm zu betragen.
 
 ## § 96
-<!-- {"label":"§ 96","id":"LBG40005143","since":"2005-02-01"} -->
+<!-- {"label":"§ 96","id":"LBG40019346","since":"2017-06-10","amended_by":"LGBl. Nr. 36/2017"} -->
 
 **§ 96**
 **Verwendung von Narkosewaffen und Narkosemitteln**
@@ -953,7 +821,7 @@ Ein Jagdhund ist brauchbar, wenn er die im § 92 angeführten Voraussetzungen er
 (3) Der Lebendfang von Wildstücken mit Narkosewaffen und/oder Narkosemitteln ist eine Woche vorher der Bezirksverwaltungsbehörde unter Bekanntgabe von Art, Stückzahl, Verwendungszweck und Übernehmerin oder Übernehmer zu melden.
 
 ## § 97
-<!-- {"label":"§ 97","id":"LBG40005144","since":"2005-02-01"} -->
+<!-- {"label":"§ 97","id":"LBG40019347","since":"2017-06-10","amended_by":"LGBl. Nr. 36/2017"} -->
 
 **13. Abschnitt**
 **Wildschutzgebiete**
@@ -964,7 +832,7 @@ Ein Jagdhund ist brauchbar, wenn er die im § 92 angeführten Voraussetzungen er
 (3) Die oder der Jagdausübungsberechtigte ist verpflichtet, auf den Tafeln unauslöschbar und unverwischbar die dem Abs. 2 entsprechenden Eintragungen vorzunehmen. Unvollständig beschriftete Tafeln stellen keinen verbindlichen Hinweis auf ein bestehendes Wildschutzgebiet dar.
 
 ## § 98
-<!-- {"label":"§ 98","id":"LBG40005145","since":"2005-02-01"} -->
+<!-- {"label":"§ 98","id":"LBG40019348","since":"2017-06-10","amended_by":"LGBl. Nr. 36/2017"} -->
 
 **§ 98**
 **Anbringung der Hinweistafeln**
