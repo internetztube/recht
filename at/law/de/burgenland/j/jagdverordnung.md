@@ -754,52 +754,28 @@ Zur Abfassung der nach Rechtswirksamkeit der Verpachtung einer Genossenschaftsja
 **Jagdhunde; Fallen**
 **§ 91**
 **Brauchbarkeit von Jagdhunden**
-Ein Jagdhund ist brauchbar, wenn er die im § 92 angeführten Voraussetzungen erfüllt und die im § 93 angeführten Eigenschaften bei einer Brauchbarkeitsprüfung nachweist.
+(Anm.: entfallen mit LGBl. Nr. 36/2017)
 
 ## § 92
 <!-- {"label":"§ 92","id":"LBG40019342","since":"2017-06-10","amended_by":"LGBl. Nr. 36/2017"} -->
 
 **§ 92**
 **Reinrassigkeit und Alter von Jagdhunden; Meldepflichten**
-(1) Jagdhunde müssen
-- 1. reinrassig sein; die Reinrassigkeit ist durch einen vom Österreichischen Kynologenverband (ÖKV) oder vom Federation Cynologique Internationale (FCI) anerkannten Abstammungsnachweis mit einer Eintragung in das Österreichische Hundezuchtbuch zu belegen;
-- 2. einer der nachstehend angeführten Jagdhundegruppen angehören:
-  - a) Vorstehhunde
-  - b) Schweißhunde
-  - c) Stöberhunde
-  - d) Erdhunde
-  - e) Brackierhunde
-  - f) Apportierhunde;
-- 3. ein Mindestalter von 12 Monaten haben. Das Höchstalter wird durch die erforderliche Leistungsfähigkeit begrenzt.
-(2) Die Revierinhaberin oder der Revierinhaber hat den Tod oder den Verlust der Leistungsfähigkeit eines Hundes, zu dessen Halten sie oder er gemäß § 98 Bgld. Jagdgesetz 2004 verpflichtet ist, der Bezirksverwaltungsbehörde unverzüglich zu melden.
+(Anm.: entfallen mit LGBl. Nr. 36/2017)
 
 ## § 93
 <!-- {"label":"§ 93","id":"LBG40019343","since":"2017-06-10","amended_by":"LGBl. Nr. 36/2017"} -->
 
 **§ 93**
 **Brauchbarkeitsprüfung**
-(1) Jagdhunde müssen jene Eigenschaften besitzen, die erforderlich sind, um einen ordnungsgemäßen Jagdbetrieb, soweit ein solcher nur unter Heranziehung von Jagdhunden gewährleistet ist, sicherzustellen. Sie müssen daher befähigt sein, in Befolgung der Befehle ihrer Führerin oder ihres Führers das Wild sicher aufzuspüren und das kranke, angeschweißte oder erlegte Wild rasch zustande zu bringen. Die für das jeweilige Revier gemeldeten Jagdhunde (§ 98 Bgld. Jagdgesetz 2004) müssen jederzeit verfügbar sein.
-(2) Die Eigenschaften gemäß Abs. 1 sind durch eine einmalige Ablegung einer Brauchbarkeitsprüfung nachzuweisen. Diese Brauchbarkeitsprüfung muss durch fachlich geeignete Prüferinnen oder Prüfer abgenommen werden und sich inhaltlich auf den Nachweis der Eignung erstrecken.
-(3) Erfolgreich abgelegte Brauchbarkeitsprüfungen, die vom Landesjagdverband auf Grund einer von ihm zu erlassenden Prüfungsordnung abgenommen werden, gelten als Nachweis der Eignung. Eine Eignung ist trotz der Prüfung nicht mehr gegeben, wenn der Jagdhund durch Verletzung, Krankheit oder hohes Alter die Leistungsfähigkeit auf Dauer verloren hat.
-(4) Leistungsprüfungen, die vom Österreichischen Jagdgebrauchshundeverband (ÖJGV) oder von einem vom ÖJGV anerkannten Zucht- oder Jagdhundeprüfungsverein abgenommen wurden, sind von der Bezirksverwaltungsbehörde als Nachweis der Eignung anzuerkennen.
-(5) Der Landesjagdverband hat für die Brauchbarkeitsprüfung eine Prüfungsordnung zu erlassen, die der Genehmigung durch die Landesregierung bedarf.
+(Anm.: entfallen mit LGBl. Nr. 36/2017)
 
 ## § 94
 <!-- {"label":"§ 94","id":"LBG40019344","since":"2017-06-10","amended_by":"LGBl. Nr. 36/2017"} -->
 
 **§ 94**
 **Kurs für Fallenstellerinnen und Fallensteller; Prüfung**
-(1) Die Bezirksverwaltungsbehörde darf zum Fangen von Haarraubwild für die Zeit von November bis einschließlich Feber für einen örtlich begrenzten Bereich die Verwendung von sofort tötenden Fallen (Prügelfallen, Scherenfallen und Abzugeisen) höchstens für die Dauer der Jagdperiode bewilligen.
-(2) Die Erteilung einer Bewilligung für Abzugeisen ist nur an solche Personen gestattet, die ihre Befähigung zur Jagd mit Fallen durch eine Bestätigung des Landesjagdverbandes über den erfolgreichen Abschluss eines Kurses für Fallenstellerinnen und Fallensteller nachweisen.
-(3) Der Kurs für Fallenstellerinnen und Fallensteller hat mindestens sechs Stunden zu umfassen und hat aus einem theoretischen und praktischen Teil zu bestehen. Die Teilnahme ist nur für Besitzerinnen oder Besitzer einer gültigen Jagdkarte des Bundeslandes Burgenland möglich.
-(4) Im theoretischen Teil sind Fallenkunde (Ausstattung, Funktion, Verwendungsmöglichkeit etc.) und die rechtlichen Grundlagen für die Verwendung von Abzugeisen zu vermitteln. Der praktische Teil hat die Auswahl der Abzugeisen für die zu fangenden Haarraubwildarten und das richtige Aufstellen von Abzugeisen und Warnzeichen zu enthalten. Über die erfolgreiche abgelegte Prüfung nach Besuch des Kurses für Fallenstellerinnen und Fallensteller ist vom Landesjagdverband eine Bestätigung auszustellen.
-(5) Als Prüferinnen und Prüfer fungieren die Referentin oder der Referent des Landesjagdverbandes für Niederwild oder eine von dieser Person beauftragte fachkundige Person, die eine burgenländische Jagdkarte innehat und die Kursleiterin oder der Kursleiter.
-(6) Für die Durchführung des Kurses für Fallenstellerinnen und Fallensteller und die Abnahme der Prüfung ist eine Gebühr zu entrichten, die vom Vorstand des Landesjagdverbandes festgelegt wird. Die Prüfung kann zweimal wiederholt werden.
-(7) Abzugeisen sind vor dem erstmaligen Aufstellen in der jeweiligen Jagdperiode den vom Landesjagdverband namhaft gemachten Organen zur Überprüfung vorzuweisen. Diese Organe haben nach Feststellung der Eignung an einem der beiden Fangbügel eine Prüfnummer einzustanzen, die aus dem Buchstaben B für Burgenland, der Nummer 1 bis 7 für die Jagdbezirke Neusiedl, Eisenstadt, Mattersburg, Oberpullendorf, Oberwart, Güssing und Jennersdorf, nach einem Trennstrich einer fortlaufenden Nummer als Besitzernummer und nach einem Schrägstrich der Jahreszahl der Überprüfung besteht.
-(8) Nicht mehr funktionsfähige Abzugeisen sind, wenn ihre Weiterverwendung beabsichtigt ist, innerhalb von zwei Monaten wieder in Stand zu setzen und neuerlich zur Überprüfung vorzulegen. Entspricht das Abzugeisen noch immer nicht den Anforderungen, hat der Landesjagdverband die eingestanzte Kennzahl zu entfernen. Hievon ist die zuständige Bezirksverwaltungsbehörde zu verständigen. Die Weiterverwendung derartiger Abzugeisen ist verboten.
-(9) Aufgestellte Abzugeisen sind nach oben zu verblenden (Greifvogelschutz).
-(10) Auf das Vorhandensein von Abzugeisen ist durch Anbringen von Warnzeichen aufmerksam zu machen; diese müssen leicht wahrnehmbar und erkennbar sein und sind mit dem Entfernen der aufgestellten Fangeisen zu beseitigen.
-(11) Bei Verwendung der Fallen ist die Art des Köders auf die zu fangende Tierart abzustellen.
+(Anm.: entfallen mit LGBl. Nr. 36/2017)
 
 ## § 95
 <!-- {"label":"§ 95","id":"LBG40019345","since":"2017-06-10","amended_by":"LGBl. Nr. 36/2017"} -->
@@ -808,17 +784,14 @@ Ein Jagdhund ist brauchbar, wenn er die im § 92 angeführten Voraussetzungen er
 **Auftreffenergie der Jagdmunition; Verwendung von Narkosewaffen und Narkosemitteln**
 **§ 95**
 **Mindestwerte für die Auftreffenergie**
-(1) Für die Munition zur Bejagung des Schalenwildes werden folgende Mindestwerte für die Auftreffenergie auf 100 m (E 100) festgelegt: für Rehwild mindestens 1000 Joule, für Nachwuchsstücke von Rot-, Muffel-, Dam-, Sika- und Schwarzwild mindestens 2000 Joule und für alles übrige Schalenwild mindestens 2500 Joule.
-(2) Für die Abgabe von Fangschüssen mit Faustfeuerwaffen hat die Auftreffenergie (EO) mindestens 250 Joule und der Kaliberdurchmesser mindestens 8,5 mm zu betragen.
+(Anm.: entfallen mit LGBl. Nr. 36/2017)
 
 ## § 96
 <!-- {"label":"§ 96","id":"LBG40019346","since":"2017-06-10","amended_by":"LGBl. Nr. 36/2017"} -->
 
 **§ 96**
 **Verwendung von Narkosewaffen und Narkosemitteln**
-(1) Narkosewaffen und/oder Narkosemittel dürfen in Wildgehegen oder sonst im Interesse der Jagdwirtschaft oder der Wissenschaft, insbesondere auch zur Bekämpfung von Wildkrankheiten, nur für Zwecke des Lebendfanges einzelner Wildstücke verwendet werden. Das Fleisch des auf diese Weise gefangenen Wildes darf nicht dem Verzehr durch Menschen zugeführt werden.
-(2) Zur Anwendung von Narkosemitteln können auch die im Jagdbetrieb üblichen Schusswaffen benützt werden.
-(3) Der Lebendfang von Wildstücken mit Narkosewaffen und/oder Narkosemitteln ist eine Woche vorher der Bezirksverwaltungsbehörde unter Bekanntgabe von Art, Stückzahl, Verwendungszweck und Übernehmerin oder Übernehmer zu melden.
+(Anm.: entfallen mit LGBl. Nr. 36/2017)
 
 ## § 97
 <!-- {"label":"§ 97","id":"LBG40019347","since":"2017-06-10","amended_by":"LGBl. Nr. 36/2017"} -->
@@ -827,17 +800,14 @@ Ein Jagdhund ist brauchbar, wenn er die im § 92 angeführten Voraussetzungen er
 **Wildschutzgebiete**
 **§ 97**
 **Hinweistafeln für die Kennzeichnung**
-(1) Die Hinweistafeln für die Kennzeichnung der Wildschutzgebiete gemäß § 102 Bgld. Jagdgesetz 2004 sind nach dem Muster der Anlage 27 zu gestalten. Sie sind aus witterungsbeständigem Material mit den Ausmaßen von 50 x 25 Zentimeter herzustellen.
-(2) Die Tafeln haben Angaben über die örtlich zuständige Bezirksverwaltungsbehörde, die Geschäftszahl des Bescheides, mit dem das Wildschutzgebiet verfügt wurde, und die zeitliche Begrenzung der verfügten Sperre zu enthalten. Darüber hinaus ist durch die Aufschrift „Wildschutzgebiet“ auf den Zweck dieser Sperre hinzuweisen.
-(3) Die oder der Jagdausübungsberechtigte ist verpflichtet, auf den Tafeln unauslöschbar und unverwischbar die dem Abs. 2 entsprechenden Eintragungen vorzunehmen. Unvollständig beschriftete Tafeln stellen keinen verbindlichen Hinweis auf ein bestehendes Wildschutzgebiet dar.
+(Anm.: entfallen mit LGBl. Nr. 36/2017)
 
 ## § 98
 <!-- {"label":"§ 98","id":"LBG40019348","since":"2017-06-10","amended_by":"LGBl. Nr. 36/2017"} -->
 
 **§ 98**
 **Anbringung der Hinweistafeln**
-(1) Die oder der Jagdausübungsberechtigte hat Wildschutzgebiete ausreichend zu kennzeichnen, wobei die Tafeln jedenfalls an jenen Stellen anzubringen sind, wo öffentliche Straßen und Wege, markierte Wege und Forststraßen, Schiabfahrten und Langlaufloipen in das Wildschutzgebiet führen.
-(2) Die Tafeln sind gut sichtbar, nicht höher als 3 m über dem Boden anzubringen. Es ist vorzusorgen, dass sie durch Gras, Äste und Unterwuchs nicht verdeckt werden.
+(Anm.: entfallen mit LGBl. Nr. 36/2017)
 
 ## § 99
 <!-- {"label":"§ 99","id":"LBG40007612","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
