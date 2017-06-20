@@ -1,0 +1,28 @@
+---
+title: "56. Nachtrag zum Arzneibuch"
+short: "56. Nachtrag zum Arzneibuch"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 157/2017"
+source_id: "20009901"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# 56. Nachtrag zum Arzneibuch
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40193729","since":"2017-06-20"} -->
+
+§ 1. Die deutschsprachige Fassung des fünften Nachtrags zum Europäischen Arzneibuch, achte Ausgabe 2014, Nachtrag 8.5, Amtliche österreichische Ausgabe, wird in Kraft gesetzt.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40193730","since":"2017-06-20"} -->
+
+§ 2. Die Monographien und Texte des vierten Nachtrags zum Europäischen Arzneibuch, achte Ausgabe 2014, Nachtrag 8.4, sowie die Monographien und Texte des Österreichischen Arzneibuches, die jeweils durch Vorschriften des fünften Nachtrags zum Europäischen Arzneibuch, achte Ausgabe 2014, Nachtrag 8.5 ersetzt werden, werden außer Kraft gesetzt.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40193737","since":"2017-06-20"} -->
+
+§ 9. Die §§ 1 und 2 treten mit Ablauf des Tages der Kundmachung, die §§ 3 und 4 mit Ablauf des zweiten Tages nach der Kundmachung, die §§ 5 und 6 mit Ablauf des dritten Tages nach der Kundmachung, die §§ 7 und 8 mit Ablauf des vierten Tages nach der Kundmachung in Kraft.
