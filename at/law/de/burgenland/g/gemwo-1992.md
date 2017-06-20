@@ -56,7 +56,7 @@ language_status: "official"
 (4) Die Verordnung der Landesregierung über die Wahlausschreibung ist in den Gemeinden durch Anschlag an der Amtstafel kundzumachen sowie ortsüblich bekanntzumachen, wenn dies notwendig oder zweckmäßig ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40018467","since":"2017-01-01","amended_by":"LGBl. Nr. 83/2016"} -->
+<!-- {"label":"§ 4","id":"LBG40019352","since":"2017-06-20","amended_by":"LGBl. Nr. 40/2017"} -->
 
 **2. Abschnitt**
 **Wahlbehörden**
@@ -65,7 +65,7 @@ language_status: "official"
 (1) Zur Durchführung und Leitung der Wahlen sind die örtlichen und überörtlichen Wahlbehörden berufen.
 (2) Die Wahlbehörden haben die Geschäfte zu besorgen, die ihnen nach diesem Gesetz zukommen. Sie entscheiden auch in allen Fragen, die sich in ihrem Bereich über das Wahlrecht und dessen Ausübung oder sonst bei der Durchführung der Wahl ergeben. Die Wahlleiter haben neben den ihnen durch dieses Gesetz ausdrücklich übertragenen Aufgaben auch die Sitzungen der Wahlbehörden vorzubereiten und deren Beschlüsse durchzuführen.
 (3) Den Wahlbehörden werden durch den Wahlleiter die notwendigen Hilfskräfte und Hilfsmittel aus dem Stande des Amtes, dem er vorsteht oder von dessen Vorstand er bestellt wird, zugewiesen.
-(4) Die Mitglieder der Wahlbehörden dürfen nur einer Wahlbehörde angehören, ausgenommen davon sind die Mitglieder der Sonderwahlbehörde nach § 8 Abs. 1 Z 2. Diese dürfen am Wahltag auch einer anderen Wahlbehörde angehören.
+(4) Die Mitglieder der Wahlbehörden dürfen nur einer Wahlbehörde angehören, ausgenommen davon sind die Mitglieder der Sonderwahlbehörde nach § 8 Abs. 1 Z 2. Diese dürfen auch einer anderen örtlichen Wahlbehörde angehören.
 
 ## § 5
 <!-- {"label":"§ 5","id":"LBG12005918","since":"1996-01-01","amended_by":"LGBl. Nr. 9/1996"} -->
@@ -628,14 +628,14 @@ Die Gemeindewahlbehörde hat den Wahltag für die Wahl des Gemeinderates und des
 (6) Erscheint ein Wahlkartenwähler vor der nach seiner ursprünglichen Eintragung im Wählerverzeichnis zuständigen Wahlbehörde, um sein Wahlrecht auszuüben, so hat er unter Verwendung der ihm bereits mit der Wahlkarte ausgefolgten Stimmzettel für die Wahl des Gemeinderats und des Bürgermeisters seine Stimme abzugeben, nachdem er die Wahlkarte der Wahlbehörde übergeben hat. Hat ein Wahlkartenwähler einen Stimmzettel nicht mehr zur Verfügung, so ist ihm vom Wahlleiter ein weiterer Stimmzettel auszufolgen. Im Übrigen sind auch in diesem Fall die Bestimmungen dieses Landesgesetzes zu beachten.
 
 ## § 55a
-<!-- {"label":"§ 55a","id":"LBG40016228","since":"2014-07-18","amended_by":"LGBl. Nr. 31/2014"} -->
+<!-- {"label":"§ 55a","id":"LBG40019353","since":"2017-06-20","amended_by":"LGBl. Nr. 40/2017"} -->
 
 **§ 55a**
 **Stimmabgabe im Wege der Briefwahl**
 (1) Das Wahlrecht kann von denjenigen Wahlberechtigten, denen gemäß § 30b eine Wahlkarte ausgestellt wurde, innerhalb der Fristen des Abs. 2 im Weg der Übermittlung der verschlossenen Wahlkarte an die zuständige Gemeinde oder am Wahltag durch persönliche Abgabe der Wahlkarte bei jener Wahlbehörde, in deren Wählerverzeichnis die Person eingetragen ist, ausgeübt werden (Briefwahl).
 (2) Hiezu hat der Wähler den von ihm ausgefüllten amtlichen Stimmzettel für die Wahl des Gemeinderats und des Bürgermeisters in das Wahlkuvert zu legen und dieses unverschlossen in die Wahlkarte zu legen. Sodann hat er auf der Wahlkarte durch eigenhändige Unterschrift eidesstattlich zu erklären, dass er den amtlichen Stimmzettel persönlich, unbeobachtet und unbeeinflusst ausgefüllt hat. Anschließend ist die Wahlkarte zu verschließen und so rechtzeitig an die zuständige Gemeinde zu übermitteln, dass die Wahlkarte dort spätestens am zweiten Tag vor dem Wahltag bis 14 Uhr einlangt. Weiters kann der Wähler die ausgefüllte Wahlkarte am Wahltag während der Öffnungszeiten des Wahllokals bei jener Wahlbehörde, in deren Wählerverzeichnis er eingetragen ist, persönlich abgeben. Diese Wahlkarten sind zu den bereits gemäß Abs. 4 vom Bürgermeister übernommenen Wahlkarten zu legen. In diesem Fall ist das vom Bürgermeister gemäß Abs. 4 übergebene Verzeichnis von der Wahlbehörde entsprechend zu ergänzen, wobei ausdrücklich zu vermerken ist, von wem die Wahlkarte übergeben wurde. Aus der Wahlkarte mit der eidesstattlichen Erklärung hat die Identität des Wählers hervorzugehen. Die Kosten für eine Übermittlung der Wahlkarte mittels des ausgefolgten Überkuverts an die zuständige Gemeinde im Postweg hat das Land zu tragen.
 (3) Die Stimmabgabe im Wege der Briefwahl ist nichtig, wenn
-- 1. die Wahlkarte nicht spätestens am zweiten Tag vor dem Wahltag bis 14 Uhr bei der zuständigen Gemeindewahlbehörde eingelangt ist,
+- 1. die Wahlkarte nicht spätestens am zweiten Tag vor dem Wahltag bis 14 Uhr bei der zuständigen Gemeinde eingelangt ist,
 - 2. die Wahlkarte nicht am Wahltag persönlich während der Öffnungszeiten des Wahllokals bei jener Wahlbehörde abgegeben wurde, in deren Wählerverzeichnis der Wahlberechtigte eingetragen ist,
 - 3. die Prüfung auf Unversehrtheit ergeben hat, dass die Wahlkarte derart beschädigt ist, dass ein vorangegangenes missbräuchliches Entnehmen oder Zurücklegen des inliegenden Wahlkuverts nicht ausgeschlossen werden kann,
 - 4. die Wahlkarte unverschlossen ist,
@@ -1302,7 +1302,7 @@ Die in diesem Gesetz geregelten Angelegenheiten sind, unbeschadet der Zuständig
 Durch dieses Gesetz wird die Richtlinie 2013/19/EU zur Anpassung der Richtlinie 94/80/EG über die Einzelheiten der Ausübung des aktiven und passiven Wahlrechts bei den Kommunalwahlen für Unionsbürger mit Wohnsitz in einem Mitgliedstaat, dessen Staatsangehörigkeit sie nicht besitzen, aufgrund des Beitritts der Republik Kroatien, ABl. Nr. L 158 vom 10.06.2013 S. 231, umgesetzt.
 
 ## § 110
-<!-- {"label":"§ 110","id":"LBG40018489","since":"2017-01-01","amended_by":"LGBl. Nr. 83/2016"} -->
+<!-- {"label":"§ 110","id":"LBG40019354","since":"2017-06-20","amended_by":"LGBl. Nr. 40/2017"} -->
 
 **§ 110**
 **Wirksamkeitsbeginn und außer Kraft tretende Vorschriften**
@@ -1313,6 +1313,7 @@ Durch dieses Gesetz wird die Richtlinie 2013/19/EU zur Anpassung der Richtlinie 
 (5) Die §§ 18, 19, 19a , 21 Abs. 1, § 23 Abs. 1, § 24 Abs. 1, § 25 Abs. 3, § 30b Abs. 1 und 3, §§ 30c, 31 Abs. 4 Z 2 und 3, § 38 Abs. 3 Z 2, § 55a Abs. 2 und 3, § 57 Abs. 3 und 5, § 73 Abs. 1 und 3, § 81 Abs. 1, § 95 Abs. 2 sowie die Änderungen in den Anlagen 1, 2, 5 und 7 in der Fassung des Gesetzes LGBl. Nr. 1/2012 treten mit 1. Jänner 2012 in Kraft.
 (6) § 21 Abs. 3, §§ 25, 27 Abs. 1, § 109 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 84 Abs. 2.
 (7) § 3 Abs. 2, § 8 Abs. 1, 1a und 1b, § 31 Abs. 1 und 2, §§ 34, 35, 36, 37 Abs. 1, 2 und 3, § 38 Abs. 1, § 39 Abs. 1, 2 und 3, § 40 Abs. 1, § 41 Abs. 1, § 42 Abs. 1 und 3, § 44 Abs. 3, § 45 Abs. 1, 2, 2a, 3 und 4, § 49 Abs. 2, 3 und 4, § 50 Abs. 2, §§ 55b, 58 Abs. 1, § 66 Abs. 8 und 10, § 73 Abs. 6 und 8, § 77 Abs. 4, § 79 Abs. 1, § 91 Abs. 5 und § 109a in der Fassung des Gesetzes LGBl. Nr. 83/2016 treten mit 1. Jänner 2017 in Kraft.
+(8) § 4 Abs. 4 und § 55a Abs. 3 Z 1 in der Fassung des Gesetzes LGBl. Nr. 40/2017 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40007964","since":"2002-06-25","amended_by":"LGBl. Nr. 64/2002"} -->
