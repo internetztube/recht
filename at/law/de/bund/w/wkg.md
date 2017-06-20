@@ -105,10 +105,10 @@ Die nach diesem Bundesgesetz errichteten Körperschaften bilden in ihrer Gesamth
 (5) Gegen Bescheide des Bundesministers für Wirtschaft, Familie und Jugend kann binnen vier Wochen ab Zustellung Beschwerde an das Verwaltungsgericht erhoben werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40025846","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 10","id":"NOR40193332","since":"2017-06-20","amended_by":"BGBl. I Nr. 73/2017"} -->
 
 **Begutachtungsrecht**
-§ 10. (1) Gesetzentwürfe sind vor ihrer Einbringung in die gesetzgebende Körperschaft den jeweils zuständigen Kammern unter Einräumung einer angemessenen Frist zur Begutachtung zu übermitteln. Diese Regelung gilt sinngemäß für Verordnungsentwürfe, die Interessen berühren, deren Vertretung den Organisationen der gewerblichen Wirtschaft zukommt, Staatsverträge und für Vereinbarungen gemäß Art. 15a B-VG.
+§ 10. (1) Gesetzentwürfe sind vor ihrer Einbringung in die gesetzgebende Körperschaft den jeweils zuständigen Kammern unter Einräumung einer angemessenen Frist zur Begutachtung zu übermitteln. Dieses Begutachtungsrecht erstreckt sich auch auf Entwürfe für andere generelle Rechtsakte wie insbesondere Verordnungen einschließlich solcher aus dem Bereich der mittelbaren Bundesverwaltung, die Interessen berühren, deren Vertretung den Organisationen der gewerblichen Wirtschaft zukommt, sowie auf Staatsverträge und auf Vereinbarungen gemäß Art. 15a B-VG.
 (2) Die Bundeskammer ist unverzüglich über alle Vorhaben betreffend die Rechtssetzung im Rahmen der Europäischen Union zu unterrichten und ihr insbesondere Gelegenheit zur Stellungnahme zu Entwürfen von Richtlinien, Verordnungen oder Empfehlungen der Europäischen Union binnen angemessener Frist zu geben.
 (3) Insoweit Gesetzes- oder Verordnungsentwürfe gemäß Abs. 1 und 2 nur der Bundeskammer zugehen, hat sie die weitere kammerinterne Begutachtung durch die Landeskammern und Bundessparten zu ermöglichen.
 (4) Die Landeskammern haben ihr Gutachten an die Bundeskammer zu erstatten, wenn gemäß §§ 31 und 32 deren Zuständigkeit zur Begutachtung gegeben ist. Andernfalls ist das Gutachten unmittelbar abzugeben.
@@ -187,7 +187,7 @@ Die nach diesem Bundesgesetz errichteten Körperschaften bilden in ihrer Gesamth
 (3) Vor der Beschlussfassung in gemeinsamen Angelegenheiten hat jede Landeskammer den betroffenen Sparten und Fachgruppen, die Bundeskammer den betroffenen Landeskammern und Bundessparten und Fachverbänden Gelegenheit zur Abgabe einer Äußerung zu geben.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40078074","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
+<!-- {"label":"§ 19","id":"NOR40193333","since":"2017-06-20","amended_by":"BGBl. I Nr. 73/2017"} -->
 
 **2. Abschnitt**
 **Landeskammern**
@@ -201,9 +201,10 @@ Die nach diesem Bundesgesetz errichteten Körperschaften bilden in ihrer Gesamth
 - 6. regionale Beziehungen zu ausländischen Interessenvertretungen, Institutionen sowie internationalen Organisationen nach vorheriger Information der Bundeskammer zu pflegen,
 - 7. die Abwicklung von wirtschaftsfördernden EU-Programmen,
 - 8. an den die Wirtschaft betreffenden statistischen Aufnahmen und Erhebungen mitzuwirken sowie Statistiken dieser Art zu führen,
-- 9. die Führung der Verzeichnisse der Mitglieder,
-- 10. im Rahmen der Möglichkeiten die Beratung und Unterstützung ihrer Mitglieder in rechtlichen und wirtschaftlichen Angelegenheiten einschließlich der Vertretung in arbeits- und sozialrechtlichen Angelegenheiten und
-- 11. in allen die Gründung und Erweiterung von Unternehmen betreffenden Angelegenheiten zu informieren und Einrichtungen zur Gründungsberatung zu betreiben.
+- 9. die Führung der Verzeichnisse der Mitglieder, ehemaliger Mitglieder und potentieller Gründer,
+- 10. im Rahmen der Möglichkeiten die Beratung und Unterstützung ihrer Mitglieder in rechtlichen und wirtschaftlichen Angelegenheiten einschließlich der Vertretung in arbeits- und sozialrechtlichen Angelegenheiten sowie auf die Aufrechterhaltung des fairen Wettbewerbs hinzuwirken, wozu insbesondere das Verhindern unbefugter Gewerbeausübung (Pfuscherbekämpfung) zählt,
+- 11. in allen die Gründung und Erweiterung von Unternehmen betreffenden Angelegenheiten zu informieren, Einrichtungen zur Gründungsberatung zu betreiben und Verzeichnisse über potentielle Gründer hinsichtlich der für die Erbringung und Verbesserung von Leistungen an diese erfassten Daten zu führen, sowie
+- 12. Behörden und Mitglieder sowie ehemalige Mitglieder im Rahmen des Möglichen durch die Erteilung von Auskünften wie insbesondere solchen über Zeiten einer Mitgliedschaft, Funktionärstätigkeit oder Entsendung sowie durch die Ausstellung von Bestätigungen etwa über absolvierte Ausbildungen, Lehrgänge, Prüfungen und die Teilnahme an Wettbewerben zu unterstützen.
 (2) Jeder Landeskammer obliegt weiters insbesondere:
 - 1. die Geschäftsführung der Fachgruppen und die Ausübung der Aufsicht über die Fachgruppen allgemein zu regeln,
 - 2. die Fachgruppen und Arbeitsgemeinschaften, deren Satzung sie zu genehmigen hat, zu beaufsichtigen,
@@ -402,7 +403,7 @@ sowie in jeder Sparte
 (2) Das Präsidium hat in Angelegenheiten von besonderer Bedeutung zu entscheiden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40152443","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2013"} -->
+<!-- {"label":"§ 36","id":"NOR40193334","since":"2017-06-20","amended_by":"BGBl. I Nr. 73/2017"} -->
 
 **Erweitertes Präsidium**
 § 36. (1) Das Erweiterte Präsidium der Bundeskammer besteht aus den
@@ -426,7 +427,7 @@ sowie in jeder Sparte
 - 12. Errichtung eines Schiedsgerichts gemäß § 139 Abs. 2,
 - 13. Beschlussfassung über Kriterien für die Errichtung von Fachverbänden und von Fachgruppen als Körperschaften öffentlichen Rechts gemäß § 15 Abs. 2 und
 - 14. Beschlussfassung über die Höchstgrenzen des Anteils der Landeskammern an den Grundumlagen gemäß § 123 Abs. 4.
-(4) Die Beschlüsse des Erweiterten Präsidiums bedürfen der Mehrheit von zwei Drittel der abgegebenen gültigen Stimmen. In Angelegenheiten der Abs. 2, 3 Z 1 bis 7 und Z 8 hinsichtlich des Anteils der Landeskammern an der Umlage gemäß § 122 Abs. 1 und 2 sowie des Abs. 3 Z 13 und 14 ist zudem die Zustimmung von zwei Drittel der Präsidenten der Landeskammern erforderlich.
+(4) Die Beschlüsse des Erweiterten Präsidiums bedürfen der Mehrheit von zwei Drittel der abgegebenen gültigen Stimmen. In Angelegenheiten der Abs. 2, 3 Z 1 bis 7 und Z 8 hinsichtlich des Anteils der Landeskammern an der Umlage gemäß § 122 Abs. 1 und 3 sowie des Abs. 3 Z 13 und 14 ist zudem die Zustimmung von zwei Drittel der Präsidenten der Landeskammern erforderlich.
 (5) In Ausübung des Aufsichtsrechts der Bundeskammer obliegt dem Erweiterten Präsidium die Aufhebung von rechtswidrigen Beschlüssen von Landeskammern, Bundessparten, Fachverbänden und Arbeitsgemeinschaften. Gegen Bescheide des Erweiterten Präsidiums steht den betroffenen Körperschaften und Arbeitsgemeinschaften innerhalb von vier Wochen ab Zustellung die Beschwerde an das Verwaltungsgericht offen.
 
 ## § 37
@@ -490,7 +491,7 @@ sowie in jeder Sparte
 (5) Der Generalsekretär und seine Stellvertreter sind berechtigt, im Interesse einer raschen und zweckmäßigen Geschäftsführung bestimmte Angelegenheiten ihres Wirkungsbereiches an Mitarbeiter zur Besorgung und Erledigung zu übertragen. Diese Mitarbeiter sind berechtigt, die Kammer in diesen Angelegenheiten zu vertreten.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40078081","since":"2010-01-01","amended_by":"BGBl. I Nr. 78/2006"} -->
+<!-- {"label":"§ 43","id":"NOR40193335","since":"2017-06-20","amended_by":"BGBl. I Nr. 73/2017"} -->
 
 **4. Abschnitt**
 **Fachgruppen**
@@ -499,7 +500,7 @@ sowie in jeder Sparte
 (2) Wenn keine Fachgruppe errichtet wurde, ist die Vertretung der einschlägigen fachlichen Interessen dem gleichartigen Fachverband übertragen. Dieser hat sich in dem betreffenden Bundesland eigener Organe, der Fachvertreter, zu bedienen.
 (3) Die Fachgruppen haben im eigenen Wirkungsbereich die fachlichen Interessen ihrer Mitglieder zu vertreten. Als fachliche Angelegenheiten gelten insbesondere:
 - 1. die Förderung der wirtschaftlichen, sozialen und humanitären Angelegenheiten der Mitglieder, die Stärkung des Gemeinschaftsgeistes und des Ansehens in der Gesellschaft,
-- 2. die Sicherung der Chancengleichheit der Mitglieder im Wettbewerb, insbesondere die Beseitigung oder Verhütung von Gewohnheiten, Gebräuchen und Neuerungen, welche dem lauteren und leistungsgerechten Wettbewerb unter den Mitgliedern im Wege stehen,
+- 2. die Sicherung der Chancengleichheit der Mitglieder im Wettbewerb, insbesondere die Besei- tigung oder Verhütung von Gewohnheiten, Gebräuchen und Neuerungen, welche dem lauteren und leistungsgerechten Wettbewerb unter den Mitgliedern im Wege stehen, wozu insbesondere das Verhindern unbefugter Gewerbeausübung (Pfuscherbekämpfung) zählt,
 - 3. die Förderung von Kooperationen und Gemeinschaftsaktivitäten, insbesondere der Errichtung von Erwerbs- und Wirtschaftsgenossenschaften, sowie die Entwicklung von markt- und zukunftsorientierten Branchenkonzepten,
 - 4. die Förderung des öffentlichen und privaten Unterrichtswesens im Interesse der Mitglieder, die Förderung der Aus- und Weiterbildung der Mitglieder und ihrer Mitarbeiter, die Förderung der Berufsausbildung, insbesondere des Lehrlingswesens, sowie die Unterstützung des einschlägigen Prüfungswesens und die Abhaltung von Befähigungsprüfungen, sofern hiefür nicht andere Stellen zuständig sind,
 - 5. die den Fachgruppen durch Gesetz oder sonstige Vorschriften eingeräumte Mitwirkung an der Gewerbe- und Wirtschaftsverwaltung, insbesondere die Ausübung der Begutachtungsrechte nach der Gewerbeordnung, sowie die Mitwirkung in Berufsausbildungsangelegenheiten,
@@ -699,20 +700,20 @@ Hiezu gehören insbesondere:
 (7) Die Sitzungen der übrigen Kollegialorgane sind nicht öffentlich.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40152449","since":"2013-07-12","amended_by":"BGBl. I Nr. 120/2013"} -->
+<!-- {"label":"§ 61","id":"NOR40193336","since":"2017-06-20","amended_by":"BGBl. I Nr. 73/2017"} -->
 
 **Beschlusserfordernisse**
 § 61. (1) Die in diesem Bundesgesetz angeführten Kollegialorgane sind beschlussfähig, wenn sämtliche Mitglieder ordnungsgemäß geladen und, sofern gesetzlich nichts anderes bestimmt ist, mindestens ein Drittel, bei den Präsidien der Kammern und der Sparten, den Erweiterten Präsidien und dem Kontrollausschuss mindestens die Hälfte, der Mitglieder anwesend sind. In den Fällen der Stimmrechtsübertragungen gemäß § 62 Abs. 2 ist für die Beschlussfähigkeit die Anzahl der Stimmrechte maßgebend. Die Fachgruppentagung ist jedenfalls beschlussfähig, wenn die Einladung samt der Tagesordnung in der Kammerzeitung oder einem anderen allen Mitgliedern zugänglichen Publikationsorgan wie der Fachzeitschrift der Fachgruppe oder dem Internet verlautbart wurde, wobei die Verlautbarung mindestens 14 Tage vor dem Sitzungstermin erfolgen muss.
-(2) Über eine Erhöhung der Grundumlage gemäß § 123 Abs. 3 kann nur ein Beschluss gefasst werden, wenn dieser Tagesordnungspunkt auf der Einladung zur Fachgruppentagung aufscheint und zudem eine Einladung an alle Mitglieder dieser Fachgruppe ausgesendet wurde. Vor der Beschlussfassung über die Erhöhung der Grundumlage ist die Meinung der grundsätzlich betroffenen Mitglieder der jeweiligen Fachgruppe (im Falle des § 123 Abs. 5 des jeweiligen Fachverbandes) auf geeignete Weise zu erkunden, wenn insgesamt eine Erhöhung des Grundumlagenaufkommens innerhalb der jeweiligen betroffenen Fachorganisation bezweckt ist. Die näheren Bestimmungen kann die Geschäftsordnung treffen.
+(2) Sowohl über eine Erhöhung als auch über eine Senkung der Grundumlage gemäß § 123 Abs. 3 kann nur dann ein Beschluss gefasst werden, wenn dieser Tagesordnungspunkt auf der Einladung zur Fachgruppentagung aufscheint. Vor der Beschlussfassung über eine Erhöhung der Grundumlage ist die Meinung der grundsätzlich betroffenen Mitglieder der jeweiligen Fachgruppe (im Falle des § 123 Abs. 5 des jeweiligen Fachverbandes) auf geeignete Weise zu erkunden, wenn insgesamt eine Erhöhung des Grundumlagenaufkommens bezweckt ist. Die näheren Bestimmungen kann die Geschäftsordnung treffen.
 (3) Soweit in diesem Bundesgesetz nichts anderes bestimmt ist, werden die Beschlüsse mit einfacher Mehrheit der abgegebenen gültigen Stimmen gefasst. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden. Jedes Mitglied eines Kollegialorgans hat nur eine Stimme, selbst wenn es in mehrfacher Funktion Mitglied dieses Organs ist. Stimmrechtsübertragungen sind jedoch nach Maßgabe des § 62 zulässig.
 (4) Die Beschlüsse der Kammerpräsidien gemäß § 23 und § 35, der Spartenpräsidien, der Fachgruppen- und Fachverbandsausschüsse sowie der Fachvertreter können auch im Umlaufwege gefasst werden. Umlaufbeschlüsse bedürfen der Einstimmigkeit der abgegebenen Stimmen und sind im Protokoll der nächsten Sitzung des Organs anzuführen.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40025917","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 62","id":"NOR40193337","since":"2017-06-20","amended_by":"BGBl. I Nr. 73/2017"} -->
 
 **Stellvertretung**
 § 62. (1) Einzelorgane haben für den Fall ihrer Verhinderung zu bestimmen, welchem ihrer Stellvertreter die Besorgung ihrer Aufgaben obliegt. Hat das Einzelorgan keine Anordnung getroffen, obliegt diese Aufgabe dem an Jahren älteren, gewählten Stellvertreter.
-(2) Mitglieder von Fachverbands- und Fachgruppenausschüssen, die an der Teilnahme einer Sitzung des jeweiligen Organs verhindert sind, können ihr Stimmrecht schriftlich einem anderen stimmberechtigten Mitglied des betreffenden Kollegialorganes übertragen. Ein Mitglied darf aber nur ein Stimmrecht eines anderen Mitgliedes übernehmen. Eine Stimmrechtsübertragung ist bei einem Misstrauensvotum gemäß § 54 nicht zulässig. Bei den Wahlen gemäß der §§ 99 und 108 ist eine Stimmrechtsübertragung zulässig.
+(2) Mitglieder von Fachverbands- und Fachgruppenausschüssen sowie Fachvertreter, die an der Teilnahme einer Sitzung des jeweiligen Organs verhindert sind, können ihr Stimmrecht schriftlich einem anderen stimmberechtigten Mitglied des betreffenden Kollegialorganes übertragen. Ein Mitglied darf aber nur ein Stimmrecht eines anderen Mitgliedes übernehmen. Eine Stimmrechtsübertragung ist bei einem Misstrauensvotum gemäß § 54 nicht zulässig. Bei den Wahlen gemäß der §§ 99 und 108 ist eine Stimmrechtsübertragung zulässig.
 (3) Für den Fall einer Verhinderung eines Mitgliedes des Erweiterten Präsidiums ist in der Geschäftsordnung eine Vertretungsregelung vorzusehen.
 (4) In den übrigen Kollegialorganen ist eine Vertretung verhinderter Mitglieder nicht zulässig.
 
@@ -780,6 +781,12 @@ Hiezu gehören insbesondere:
 § 68. (Verfassungsbestimmung) (1) Die Behörden des Bundes, der Länder und der Gemeinden, die Arbeiterkammern, die Landwirtschaftskammern und alle sonstigen auf Grund gesetzlicher Bestimmungen zur Vertretung wirtschaftlicher Interessen berufenen oder auf Grund freier Vereinbarung hierzu errichteten Körperschaften sowie die Träger der Sozialversicherung sind, soweit nicht besondere gesetzliche Vorschriften entgegenstehen, verpflichtet, den Organisationen der gewerblichen Wirtschaft auf Verlangen die zur Erfüllung ihrer Obliegenheiten erforderlichen Auskünfte zu erteilen und sie in ihrer Wirksamkeit zu unterstützen. Diese Verpflichtung erstreckt sich insbesondere auch auf die Übermittlung von Daten, die mit der Vorschreibung und Einhebung von Umlagen in Zusammenhang stehen. Zu dem gleichen Verhalten gegenüber den vorgenannten Behörden, Körperschaften und Anstalten sind die Organisationen der gewerblichen Wirtschaft verpflichtet.
 (2) Die Behörden sind verpflichtet, der zuständigen Landeskammer unverzüglich alle Vorgänge bekanntzugeben, die zur Begründung oder Beendigung einer Mitgliedschaft nach § 2 führen.
 
+## § 68a
+<!-- {"label":"§ 68a","id":"NOR40193345","since":"2017-06-20","amended_by":"BGBl. I Nr. 73/2017"} -->
+
+**Datenübermittlung**
+§ 68a. Die Verpflichtung der Behörden und Sozialversicherungsträger zur Übermittlung von Daten zur Erfüllung der gesetzlichen Aufgaben der Organisationen der gewerblichen Wirtschaft erstreckt sich auch auf die laufende Übermittlung von Daten, die insbesondere mit der Vorschreibung und Einhebung von Umlagen in Zusammenhang stehen, unter Einschluss von Daten über die Zahl der Beschäftigten von Unternehmen. Beschäftigtendaten dürfen seitens der Organisationen der gewerblichen Wirtschaft auch zur Wahrnehmung ihrer gesetzlichen Aufgaben wie insbesondere der zielgruppenspezifischen Mitgliederbetreuung verwendet werden.
+
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12090090","since":"1999-01-01"} -->
 
@@ -805,7 +812,7 @@ Hiezu gehören insbesondere:
 (5) Verletzungen der Geheimhaltungspflichten gemäß Abs. 3 und 4 sind gemäß § 17 des Bundesstatistikgesetzes zu bestrafen, sofern die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40078087","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
+<!-- {"label":"§ 72","id":"NOR40193338","since":"2017-06-20","amended_by":"BGBl. I Nr. 73/2017"} -->
 
 **Datenschutz**
 § 72. (1) Die Organisationen der gewerblichen Wirtschaft sind insoweit ermächtigt, Daten im Sinne des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, zu verwenden, als dies der Erfüllung der ihnen gesetzlich übertragenen Aufgaben dient. Dies gilt auch für die Verwendung von Daten durch sonstige Rechtsträger, die zur Erfüllung dieser Aufgaben herangezogen werden.
@@ -813,6 +820,7 @@ Hiezu gehören insbesondere:
 (3) Im Falle von Übermittlungen gemäß Abs. 1 und Abs. 2 entfällt die Pflicht zur Protokollierung gemäß § 14 Abs. 3 Datenschutzgesetz 2000.
 (4) Sendungen im Wege elektronischer Post, die zur Erfüllung der den Organisationen der gewerblichen Wirtschaft übertragenen Aufgaben erfolgen, bedürfen keiner Zustimmung des Empfängers nach § 107 Telekommunikationsgesetz 2003, BGBl. I Nr. 70/2003.
 (5) Die Organisationen der gewerblichen Wirtschaft unterliegen bei Erfüllung der ihnen übertragenen Aufgaben nicht dem 3. Abschnitt des E-Commerce-Gesetzes, BGBl. I Nr. 152/2001.
+(6) Die Organisationen der gewerblichen Wirtschaft sind berechtigt, zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben, insbesondere zu Zwecken des § 19 Abs. 1 Z 10 und des § 43 Abs. 3 Z 2, personenbezogene Daten unter Einschluss solcher gemäß § 8 Abs. 4 DSG 2000 über gerichtliche oder verwaltungsbehördlich strafbare Handlungen oder Unterlassungen, dies auch über den Verdacht der Begehung von Verwaltungsstraftaten insbesondere gemäß den §§ 366, 367, 367a und 368 GewO 1994, BGBl. Nr. 194, zu verarbeiten und an die zuständige Strafbehörde sowie den Schutzverband gegen unlauteren Wettbewerb zu übermitteln und bis zur rechtskräftigen Erledigung des Strafverfahrens und/oder wettbewerbsrechtlichen Verfahrens zu speichern.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR40152450","since":"2013-07-12","amended_by":"BGBl. I Nr. 120/2013"} -->
@@ -1539,17 +1547,17 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 - 6. Gebühren für Sonderleistungen des Fachverbandes für das Güterbeförderungsgewerbe auf Grund des Güterbeförderungsgesetzes, BGBl. Nr. 63/1952, in der jeweils geltenden Fassung und Sonderleistungen für den Fernverkehr (§ 3 Abs. 5 Güterbeförderungsgesetz) im Bereich der Informations- und Öffentlichkeitsarbeit, sowie der Fahrer- und Unternehmensbetreuung im Ausland.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40152457","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2013"} -->
+<!-- {"label":"§ 126","id":"NOR40193341","since":"2017-06-20","amended_by":"BGBl. I Nr. 73/2017"} -->
 
 **Vorschreibung und Einhebung der Kammerumlagen**
-§ 126. (1) Die Höhe der Kammerumlagen ist unverzüglich nach ihrer Festsetzung vom Generalsekretariat der Bundeskammer dem Bundesministerium für Finanzen bekanntzugeben. Die Höhe der Vergütung für die Einhebung dieser Umlagen ist von der Bundeskammer mit dem Bundesministerium für Finanzen zu vereinbaren; sie darf vier Prozent der eingehobenen Beträge nicht übersteigen. Die eingegangenen Kammerumlagen sind bei der Umlage gemäß § 122 Abs. 1 der Bundeskammer und bei den Umlagen gemäß § 122 Abs. 7 und 8 den zuschlagsberechtigten Kammern zu überweisen.
-(2) Kammerumlagen stellen Abgaben im Sinne der Bundesabgabenordnung dar, weshalb die entsprechenden Verfahrensvorschriften insoweit anzuwenden sind, als das Wirtschaftskammergesetz keine abweichenden Bestimmungen enthält. Wird ein Rechtsmittel erhoben, mit dem die Umlagepflicht dem Grunde nach bestritten wird, so ist das Verfahren zu unterbrechen und die Frage dem Präsidenten der zuständigen Landeskammer zur Entscheidung vorzulegen. § 128 Abs. 3 und 5 ist sinngemäß anzuwenden.
+§ 126. (1) Die Höhe der Kammerumlagen ist unverzüglich nach ihrer Festsetzung vom Generalsekretariat der Bundeskammer dem Bundesministerium für Finanzen bekanntzugeben. Die Höhe der Vergütung für die Einhebung dieser Umlagen ist von der Bundeskammer mit dem Bundesministerium für Finanzen zu vereinbaren; sie darf vier Prozent der eingehobenen Beträge nicht übersteigen. Die eingegangenen Kammerumlagen sind bei der Umlage gemäß § 122 Abs. 1 der Bundeskammer und bei den Umlagen gemäß § 122 Abs. 8 und 9 den zuschlagsberechtigten Kammern zu überweisen.
+(2) Kammerumlagen stellen Abgaben im Sinne der Bundesabgabenordnung dar, weshalb die entsprechenden Verfahrensvorschriften insoweit anzuwenden sind, als das Wirtschaftskammergesetz keine abweichenden Bestimmungen enthält. In Verfahren, in denen die Rückzahlung entrichteter Kammerumlagen begehrt wird, hat neben der Bundeskammer die Landeskammer, in deren räumlichem Wirkungsbereich die zuständige Finanzbehörde ihren Sitz hat, Parteistellung. Wird ein Rechtsmittel erhoben, mit dem die Umlagepflicht dem Grunde nach bestritten wird, so ist das Verfahren zu unterbrechen und die Frage dem Präsidenten der zuständigen Landeskammer zur Entscheidung vorzulegen. § 128 Abs. 3 und 5 ist sinngemäß anzuwenden.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40078110","since":"2010-01-01","amended_by":"BGBl. I Nr. 78/2006"} -->
+<!-- {"label":"§ 127","id":"NOR40193342","since":"2017-06-20","amended_by":"BGBl. I Nr. 73/2017"} -->
 
 **Vorschreibung und Einhebung der Grundumlage, der Sondergrundumlage und der Gebühren für Sonderleistungen**
-§ 127. (1) Die Grundumlage und die Sondergrundumlage gemäß § 123 Abs. 6 sind von der Direktion der Landeskammer vorzuschreiben und einzuheben. Für die Einhebung der Grundumlage kann in der Umlagenordnung eine Vergütung für die Landeskammern vorgesehen werden, deren Höhe drei Prozent der eingehobenen Beträge nicht überschreiten darf. Die Grundumlage und die Sondergrundumlage gemäß § 123 Abs. 6 werden einen Monat nach Vorschreibung fällig. Gebühren für Sonderleistungen werden mit der Erbringung der Sonderleistung, bei Vorschreibung zwei Wochen nach dieser fällig.
+§ 127. (1) Die Grundumlage und die Sondergrundumlage gemäß § 123 Abs. 6 sind von der Direktion der Landeskammer für das jeweils laufende gesamte Kalenderjahr vorzuschreiben und einzuheben. Für die Einhebung der Grundumlage kann in der Umlagenordnung eine Vergütung für die Landeskammern vorgesehen werden, deren Höhe 3 vH der eingehobenen Beträge nicht übersteigen darf. Die Grundumlage und die Sondergrundumlage gemäß § 123 Abs. 6 werden einen Monat nach Vorschreibung fällig. Gebühren für Sonderleistungen werden mit der Erbringung der Sonderleistung, bei Vorschreibung zwei Wochen nach dieser fällig.
 (2) Die auf die Fachverbände entfallenden Anteile an Grundumlagen (im Falle des § 14 Abs. 2 die Grundumlage abzüglich der Anteile der Landeskammern an der Grundumlage gemäß § 123 Abs. 4) sind nach Maßgabe der Eingänge unverzüglich an die Bundeskammer zur Weiterleitung an die Fachverbände abzuführen. Die näheren Bestimmungen hat die Umlagenordnung zu treffen.
 (3) Für nicht rechtzeitig entrichtete Umlagen können in der Umlagenordnung angemessene Verzugszinsen vorgesehen werden.
 (4) Das Recht, eine fällige Umlage der in Abs. 1 bezeichneten Art (Grundumlage, Sondergrundumlage gemäß § 123 Abs. 6, Gebühr für Sonderleistung) einzuheben und zwangsweise einzubringen sowie der Anspruch auf Rückforderung zu Unrecht entrichteter Umlagen der in Abs. 1 bezeichneten Art, verjähren in fünf Jahren ab dem Ende des Kalenderjahres, in welchem die Umlage fällig geworden ist.
@@ -1559,9 +1567,8 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 - 1. bei Grundumlagen der Fachgruppenobmann,
 - 2. bei Gebühren für Sonderleistungen das Einzelorgan der jeweiligen Körperschaft,
 - 3. bei Sondergrundumlagen gemäß § 123 Abs. 6 der jeweilige Spartenobmann.
-(8) Gegen eine Entscheidung gemäß Abs. 7 ist kein ordentliches Rechtsmittel zulässig.
-(9) Beschließt der Fachverbandsausschuss gemäß § 123 Abs. 5 über die Grundumlage, gelten die Bestimmungen der Absätze 7 und 8 sinngemäß mit der Maßgabe, dass der jeweilige Landesspartenobmann im Einvernehmen mit dem Fachverbandsobmann über die Nachsicht zu entscheiden hat.
-(10) Die zur Entrichtung der in Abs. 1 angeführten Umlagen Verpflichteten haben auf Verlangen alle für die Errechnung der Umlage erforderlichen Angaben zu machen. Wenn dieser Verpflichtung nicht zeitgerecht und vollständig entsprochen wird, muss die Vorschreibung auf Grund einer Schätzung erfolgen. Diese ist unter Berücksichtigung der bedeutsamen Umstände vorzunehmen.
+(8) Beschließt der Fachverbandsausschuss gemäß § 123 Abs. 5 über die Grundumlage, gilt Abs. 7 sinngemäß mit der Maßgabe, dass der jeweilige Landesspartenobmann im Einvernehmen mit dem Fachverbandsobmann über die Nachsicht zu entscheiden hat.
+(9) Die zur Entrichtung der in Abs. 1 angeführten Umlagen Verpflichteten haben auf Verlangen alle für die Errechnung der Umlage erforderlichen Angaben zu machen. Wenn dieser Verpflichtung nicht zeitgerecht und vollständig entsprochen wird, muss die Vorschreibung auf Grund einer Schätzung erfolgen. Diese ist unter Berücksichtigung der bedeutsamen Umstände vorzunehmen.
 
 ## § 128
 <!-- {"label":"§ 128","id":"NOR40152458","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2013"} -->
@@ -1574,10 +1581,10 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 (5) Auf das Verfahren nach Abs. 1 und 2 sind die Vorschriften des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51/1991, sinngemäß anzuwenden.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR40026004","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 129","id":"NOR40193343","since":"2017-06-20","amended_by":"BGBl. I Nr. 73/2017"} -->
 
 **Umlagenordnung**
-§ 129. (1) Das Erweiterte Präsidium der Bundeskammer hat in Ausführung der Bestimmungen der §§ 121 bis 127 eine Umlagenordnung zu erlassen, um eine möglichst niedrige und unter Bedachtnahme auf die unterschiedliche wirtschaftliche Leistungsfähigkeit der Unternehmungen verhältnismäßige Inanspruchnahme der zahlungspflichtigen Unternehmungen zu gewährleisten. Die Umlagenordnung hat nähere Bestimmungen über den Finanzausgleich gemäß § 122 Abs. 7 zu treffen und kann auch regeln, unter welchen Voraussetzungen Organisationen auf ihnen zustehende Umlageneingänge zugunsten anderer nach diesem Bundesgesetz gebildeter Organisationen verzichten können.
+§ 129. (1) Das Erweiterte Präsidium der Bundeskammer hat in Ausführung der Bestimmungen der §§ 121 bis 127 eine Umlagenordnung zu erlassen, um eine möglichst niedrige und unter Bedachtnahme auf die unterschiedliche wirtschaftliche Leistungsfähigkeit der Unternehmungen verhältnismäßige Inanspruchnahme der zahlungspflichtigen Unternehmungen zu gewährleisten. Die Umlagenordnung hat nähere Bestimmungen über den Finanzausgleich gemäß § 122 Abs. 8 zu treffen und kann auch regeln, unter welchen Voraussetzungen Organisationen auf ihnen zustehende Umlageneingänge zugunsten anderer nach diesem Bundesgesetz gebildeter Organisationen verzichten können.
 (2) In der Umlagenordnung der Bundeskammer wird auch bestimmt, an welche der darin getroffenen Regelungen die Landeskammern bei der Erlassung ihrer Umlagenordnung gebunden sind. Darüber hinaus kann die Umlagenordnung der Bundeskammer Rahmenbestimmungen für die Umlagenordnungen der Landeskammern vorsehen.
 (3) Die Umlagenordnung der Bundeskammer gilt für die Landeskammern, sofern diese keine eigene Umlagenordnung erlassen, sinngemäß.
 (4) Die Umlagenordnungen der Landeskammern sind der Bundeskammer zur Kenntnis zu bringen.
@@ -1652,17 +1659,17 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 (2) Sind in einem aufsichtsbehördlichen Verfahren über die Fachgruppenzugehörigkeit eines Kammermitgliedes mit mehr als 250 Arbeitnehmern Arbeitnehmerinteressen berührt, gilt dies auch für die in Betracht kommenden kollektivvertragsfähigen Körperschaften der Arbeitnehmer.
 
 ## § 139
-<!-- {"label":"§ 139","id":"NOR40078115","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
+<!-- {"label":"§ 139","id":"NOR40193344","since":"2017-06-20","amended_by":"BGBl. I Nr. 73/2017"} -->
 
 **6. Hauptstück**
 **Sonstige und Übergangsbestimmungen**
 **1. Abschnitt**
 **Allgemeines**
 **Schiedsgerichtsbarkeit**
-§ 139. (1) Jede Landeskammer kann durch Beschluss des Erweiterten Präsidiums ein Schiedsgericht für Streitigkeiten errichten, bei denen alle Vertragsparteien, welche die Schiedsvereinbarung geschlossen haben, zum Zeitpunkt des Abschlusses dieser Vereinbarung ihren Sitz oder gewöhnlichen Aufenthalt in Österreich hatten.
-(2) Die Bundeskammer kann durch Beschluss des Erweiterten Präsidiums ein Ständiges Internationales Schiedsgericht für Streitigkeiten errichten, bei denen nicht alle Vertragsparteien, welche die Schiedsvereinbarung geschlossen haben, zum Zeitpunkt des Abschlusses dieser Vereinbarung ihren Sitz oder gewöhnlichen Aufenthalt in Österreich hatten. Die Zuständigkeit dieses Schiedsgerichts kann auch von Parteien mit Sitz in Österreich für die Erledigung von Streitigkeiten internationalen Charakters vereinbart werden.
-(3) Das Erweiterte Präsidium der Bundeskammer hat für die Schiedsgerichte gemäß Abs. 1 und Abs. 2 je eine Schiedsgerichtsordnung zu erlassen.
-(4) Die Organe der Schiedsgerichte gemäß Abs. 1 und 2 sind bei der Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
+§ 139. (1) Jede Landeskammer kann durch Beschluss des Erweiterten Präsidiums eine Schiedsinstitution zur Administration von nationalen Schiedsverfahren errichten, bei denen alle Vertragsparteien, welche deren Zuständigkeit vereinbart haben, zum Zeitpunkt des Abschlusses dieser Vereinbarung ihren Sitz oder gewöhnlichen Aufenthalt in Österreich hatten.
+(2) Die Bundeskammer kann durch Beschluss des Erweiterten Präsidiums eine Ständige Internationale Schiedsinstitution zur Administration von nationalen und internationalen Schiedsverfahren oder anderen Alternativen Streitbeilegungsmethoden errichten, ungeachtet dessen, ob alle Vertragsparteien, welche deren Zuständigkeit vereinbart haben, zum Zeitpunkt des Abschlusses dieser Vereinbarung ihren Sitz oder gewöhnlichen Aufenthalt in Österreich hatten.
+(3) Das Erweiterte Präsidium der Bundeskammer hat für die Schiedsinstitutionen gemäß Abs. 1 und Abs. 2 Verfahrensordnungen zu erlassen.
+(4) Die Organe der Schiedsinstitutionen gemäß Abs. 1 und 2 sind bei der Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
 
 ## § 140
 <!-- {"label":"§ 140","id":"NOR40078116","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
@@ -1947,6 +1954,18 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 **(Anm.: aus BGBl. I Nr. 3/2012, zu § 119, BGBl. I Nr. 103/1998)**
 § 2. (1) § 119 tritt am 1.1.2014 in Kraft.
 (2) Satzungsbestimmungen zur Durchführung des § 119 können bereits ab dem auf die Kundmachung des Gesetzes folgenden Tag erlassen werden; sie treten frühestens mit dem in Abs. 1 bezeichneten Zeitpunkt in Kraft.
+
+## Art. 8 § 2
+<!-- {"label":"Art. 8 § 2","id":"NOR40193346","since":"2017-06-20"} -->
+
+**(Anm.: aus BGBl. I Nr. 73/2017, zu § 122, BGBl. I Nr. 103/1998)**
+§ 2. Hundertsätze gemäß § 122 Abs. 1 und 3 können bereits vor dem Inkrafttreten der beiden Vorschriften mit Wirkung ab 1. Jänner 2019 beschlossen werden.
+
+## Art. 8 § 3
+<!-- {"label":"Art. 8 § 3","id":"NOR40193547","since":"2017-06-20"} -->
+
+**(Anm.: aus BGBl. I Nr. 73/2017, zu § 123, BGBl. I Nr. 103/1998)**
+§ 3. Die Fachorganisationen können allenfalls erforderliche Beschlüsse über die Grundumlage bereits vor dem Inkrafttreten der Abs. 9, Abs. 10 Z 1, 12 und 13 des § 123 mit Wirkung ab 1. Jänner 2019 beschließen.
 
 ## Art. 25
 <!-- {"label":"Art. 25","id":"NOR40182097","since":"2016-07-09"} -->
