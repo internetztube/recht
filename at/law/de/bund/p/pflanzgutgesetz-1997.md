@@ -351,7 +351,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 17. die Durchführungsrichtlinie 2014/98/EU zur Durchführung der Richtlinie 2008/90/EG hinsichtlich der spezifischen Anforderungen an die in deren Anghang I aufgeführten Gattungen und Arten von Obstpflanzen, der spezifischen Anforderungen an die Versorger und ausführlicher Bestimmungen für die amtliche Prüfung (ABL. Nr. L 298 vom 16.10. 2014 S 22).
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40178703","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 20","id":"NOR40193356","since":"2017-06-20","amended_by":"BGBl. I Nr. 71/2017"} -->
 
 **Inkrafttreten und Außerkrafttreten von Rechtsvorschriften**
 § 20. (1) Dieses Bundesgesetz tritt mit 1. Dezember 1997 in Kraft.
@@ -362,6 +362,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (6) Die §§ 1, 2 Abs. 1, 2 Abs. 2, 3, 4 Abs. 3, 6, 8 samt Überschrift, 9 samt Überschrift, 11 Abs. 5, 12 samt Überschrift und 13 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2009 treten mit 30. September 2012 in Kraft. Nach dem Pflanzgutgesetz 1997 in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2002 zugelassene Versorger gelten als registrierte Versorger nach dem Pflanzgutgesetz 1997 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2009.
 (7) § 17 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2013 tritt am 1. Jänner 2014 in Kraft.
 (8) § 14 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015 tritt mit 1. Mai 2016 in Kraft.
+(9) Die §§ 2 Abs. 2 und 3, 4 Abs. 3, 5 Abs. 3 bis 6, 8 Abs. 7, 10 Abs. 1 Z 2 und 6, § 12, 13 Abs. 2 und 3, 17 Abs. 1 sowie § 19 Z 14 bis 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2017 treten mit 1. Jänner 2017 in Kraft.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40009080","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
