@@ -147,7 +147,7 @@ Freispiele, die beim Betrieb solcher Geschicklichkeitsautomaten erzielt werden, 
 - 9. Einzelaufstellung: Aufstellung und der Betrieb von bis zu drei Glücksspielautomaten in derselben Betriebsräumlichkeit.
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"LBG40013053","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+<!-- {"label":"§ 8b","id":"LBG40019355","since":"2017-06-20","amended_by":"LGBl. Nr. 38/2017"} -->
 
 **§ 8b**
 **Ausspielbewilligung**
@@ -172,7 +172,7 @@ Freispiele, die beim Betrieb solcher Geschicklichkeitsautomaten erzielt werden, 
 - 5. die Einhaltung der Maßnahmen zum Spielerschutz, der Geldwäschevorbeugung und der Aufsicht und
 - 6. eine Betriebspflicht im Sinne des Abs. 6.
 (4) Bei der Anzahl der zulässigen Glücksspielautomaten gemäß Abs. 3 Z 4 darf ein höchstzulässiges Verhältnis von einem Glücksspielautomaten pro 1 200 Einwohnerinnen und Einwohner im gesamten Bundesland Burgenland nicht überschritten werden. Die Zahl der Einwohnerinnen und Einwohner des gesamten Bundeslandes Burgenland bestimmt sich nach dem für den jeweiligen Finanzausgleich von der Bundesanstalt Statistik Österreich zuletzt festgestellten und kundgemachten Ergebnis der Statistik des Bevölkerungsstandes oder der Volkszählung zum Stichtag 31. Oktober, wobei das zuletzt kundgemachte Ergebnis zum Zeitpunkt der Erteilung der Bewilligung maßgeblich ist.
-(5) Treten mehrere Bewilligungswerberinnen, welche die Voraussetzungen nach Abs. 2 erfüllen, gleichzeitig auf, so hat die Landesregierung derjenigen Bewilligungswerberin den Vorzug zu geben, welche die Voraussetzungen nach Abs. 2 Z 4, 5, 7, 8 und 9 am besten erfüllt. Hiefür ist von der Landesregierung eine Bewertungskommission einzurichten, wobei alle Mitglieder derselben von der Landesregierung durch kollegiale Beschlußfassung im Sinne des § 2 der Geschäftsordnung der Burgenländischen Landesregierung zu bestellen sind. Die Bewertungskommission besteht aus fünf Mitgliedern, wobei zwei Mitglieder der Abteilung 5 - Anlagenrecht, Umweltschutz und Verkehr, ein Mitglied der Abteilung 3 - Finanzen und Buchhaltung und ein Mitglied der Landesamtsdirektion - Stabstelle Generalsekretariat des Amtes der Burgenländischen Landesregierung angehören müssen. Als weiteres Mitglied ist ein Experte aus dem Bereich des Vergaberechts zu bestellen.
+(5) Treten mehrere Bewilligungswerberinnen, welche die Voraussetzungen nach Abs. 2 erfüllen, gleichzeitig auf, so hat die Landesregierung derjenigen Bewilligungswerberin den Vorzug zu geben, welche die Voraussetzungen nach Abs. 2 Z 4, 5, 7, 8 und 9 am besten erfüllt. Hiefür ist von der Landesregierung eine Bewertungskommission einzurichten, wobei alle Mitglieder derselben von der Landesregierung durch kollegiale Beschlußfassung im Sinne des § 2 der Geschäftsordnung der Burgenländischen Landesregierung zu bestellen sind. Die Bewertungskommission besteht aus fünf Mitgliedern, wobei zwei Mitglieder der nach der Geschäftseinteilung des Amtes der Burgenländischen Landesregierung für Angelegenheiten des Veranstaltungswesens zuständigen Fachabteilung des Amtes, ein Mitglied der für Finanzen zuständigen Fachabteilung des Amtes und ein Mitglied der Landesamtsdirektion angehören müssen. Als weiteres Mitglied ist ein Experte aus dem Bereich des Vergaberechts zu bestellen.
 (5a) Die Bewertungskommission beschließt bei Anwesenheit aller Mitglieder mit einfacher Mehrheit ihre Geschäftsordnung. Änderungen der Geschäftsordnung bedürfen ebenso der Anwesenheit aller Mitglieder und der einfachen Mehrheit der Stimmen.
 (6) Die Bewilligungsinhaberin ist verpflichtet, die bewilligten Ausspielungen gemäß § 2 Abs. 3 GSpG ununterbrochen und unter vollständiger Aufstellung aller bewilligten Glücksspielautomaten durchzuführen. Bei Verzicht auf die erteilte Bewilligung oder Zurücklegung der Bewilligung nach Beginn der Betriebsaufnahme hat die Bewilligungsinhaberin die Ausspielung mit Glückspielautomaten während einer von der Landesregierung mit längstens einem Jahr festzusetzenden Frist weiter zu betreiben. Die Frist ist so zu bestimmen, dass mit ihrem Ablauf eine neue Bewilligungsinhaberin die Ausspielung mit Glückspielautomaten durchführen kann.
 (7) Die Bewilligungsinhaberin hat bei ihren Werbeauftritten einen verantwortungsvollen Maßstab zu wahren. Die Einhaltung dieses verantwortungsvollen Maßstabes ist in Zusammenarbeit der Landesbehörden mit dem Bundesministerium für Finanzen ausschließlich im Aufsichtswege zu überwachen und nicht dem Klagswege nach §§ 1 ff UWG zugänglich. Abs. 1 Satz 1 stellt kein Schutzgesetz im Sinne des § 1311 ABGB dar.
@@ -191,7 +191,7 @@ Freispiele, die beim Betrieb solcher Geschicklichkeitsautomaten erzielt werden, 
 (3) Werden Mängel bei einem Automatensalon oder einer Betriebsräumlichkeit für Glücksspielautomaten bei Einzelaufstellung festgestellt, hat die Behörde mit Bescheid der Eigentümerin oder dem Eigentümer oder der oder dem Verfügungsberechtigten des Automatensalons oder der Betriebsräumlichkeit aufzutragen, diese Mängel zu beheben oder - wenn erforderlich - den Automatensalon oder Aufstellungsraum bis zur Behebung der Mängel zu sperren. Die Besucherinnen oder Besucher haben die getroffenen Anordnungen zu befolgen, insbesondere bei Beendigung oder Untersagung oder bei Sperre den Automatensalon oder die Betriebsräumlichkeit für Glücksspielautomaten bei Einzelaufstellung sofort zu verlassen. Bei Nichtbefolgung sind die Organe des öffentlichen Sicherheitsdienstes befugt, in Ausübung unmittelbaren Zwanges das Verlassen des Automatensalons oder der Betriebsräumlichkeit für Glücksspielautomaten durchzusetzen.
 
 ## § 8d
-<!-- {"label":"§ 8d","id":"LBG40013055","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+<!-- {"label":"§ 8d","id":"LBG40019356","since":"2017-06-20","amended_by":"LGBl. Nr. 38/2017"} -->
 
 **§ 8d**
 **Erlöschen der Ausspielbewilligung**
@@ -201,15 +201,16 @@ Freispiele, die beim Betrieb solcher Geschicklichkeitsautomaten erzielt werden, 
 - 3. durch Beendigung der Rechtsform der Bewilligungsinhaberin oder
 - 4. durch Zurücknahme der Bewilligung durch die Bewilligungsbehörde.
 (2) In den Fällen der Z 3 und 4 hat die Bewilligungsinhaberin die Ausspielung mit Glückspielautomaten während einer von der Landesregierung mit längstens einem Jahr festzusetzenden Frist weiter zu betreiben.
+(3) Einer Beschwerde kommt keine aufschiebende Wirkung zu. Für erteilte Bewilligungen zum Aufstellen und Betrieb von Glücksspielautomaten in Automatensalons und in Einzelaufstellung gilt im Fall der Aufhebung, dass bis zur Rechtskraft der Ersatzbescheide die vormaligen Bewilligungsinhaberinnen die Verpflichtung zum Fortbetrieb haben. Die Fortbetriebsverpflichtung besteht längstens 18 Monate ab der Zustellung der die Genehmigung aufhebenden Entscheidungen, wobei die Frist von der Landesregierung verkürzt werden kann.
 
 ## § 8e
-<!-- {"label":"§ 8e","id":"LBG40013056","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+<!-- {"label":"§ 8e","id":"LBG40019357","since":"2017-06-20","amended_by":"LGBl. Nr. 38/2017"} -->
 
 **§ 8e**
 **Automatensalons**
 (1) Bei Ausspielungen mit Glücksspielautomaten in Automatensalons ist unbeschadet sonstiger Bewilligungen eine Standortbewilligung der Landesregierung nach § 8f für jeden einzelnen Automatensalon erforderlich.
 (2) Automatensalons mit mehr als 15 Glücksspielautomaten müssen zum Standort einer Spielbank im Sinne des Glücksspielgesetzes mindestens 15 Kilometer Luftlinie entfernt sein; zudem dürfen im Umkreis von 300 Metern oder in Gemeinden mit mehr als 10 000 Einwohnerinnen und Einwohner von 150 Metern Luftlinie eines Automatensalons mit mehr als 15 Glücksspielautomaten keine weiteren Automatensalons mit mehr als 15 Glücksspielautomaten eröffnet werden; schließlich muss zwischen Automatensalons derselben Bewilligungsinhaberin jedenfalls ein Mindestabstand von 100 Metern Gehweg eingehalten werden. Die Einwohnerzahl der Gemeinden richtet sich nach dem von der Bundesanstalt Statistik Österreich kundgemachten Ergebnis der letzten Volkszählung.
-(3) Die Entfernung des Standortes eines Automatensalons von Kindergärten, Schulen, Horten, Jugendheimen und Jugendzentren muss mehr als 200 Meter Luftlinie (gemessen von der Mitte der Ein- und Ausgänge) betragen. Die Bewilligungswerberin hat die Einhaltung des erforderlichen Abstands mit einem technischen Gutachten nachzuweisen.
+(3) Die Entfernung des Standortes eines Automatensalons von Kindergärten, Schulen, Horten, Jugendheimen und Jugendzentren muss mehr als 200 Meter Gehweg (gemessen von der Mitte der Ein- und Ausgänge) betragen. Die Bewilligungswerberin hat die Einhaltung des erforderlichen Abstands mit einem technischen Gutachten nachzuweisen.
 (4) Automatensalons dürfen nur in gekennzeichneten Gebäuden oder in einem als Automatensalon gekennzeichneten vom übrigen Gebäude räumlich getrennten Bereich des Gebäudes in der Anzahl von mindestens 10 und höchstens 20 Glücksspielautomaten betrieben werden.
 
 ## § 8f
@@ -241,15 +242,15 @@ Freispiele, die beim Betrieb solcher Geschicklichkeitsautomaten erzielt werden, 
 (9) Die Bestellung einer verantwortlichen Person ist der Landesregierung unverzüglich schriftlich anzuzeigen. Der Anzeige sind die Nachweise über das Vorliegen der Voraussetzungen nach Abs. 8 und über den festgelegten Verantwortungsbereich anzuschließen. Stellt die Landesregierung fest, dass die Voraussetzung für die Bestellung nicht oder nicht mehr vorliegen, ist die Bestellung durch Bescheid zu untersagen.
 
 ## § 8g
-<!-- {"label":"§ 8g","id":"LBG40013058","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+<!-- {"label":"§ 8g","id":"LBG40019362","since":"2017-06-20","amended_by":"LGBl. Nr. 38/2017"} -->
 
 **§ 8g**
 **Einzelaufstellung**
-(1) Die Einzelaufstellung ist nur in Betriebsräumlichkeiten einer Person zulässig, die eine aufrechte Gastgewerbeberechtigung nach § 111 Abs. 1 Gewerbeordnung 1994 hat. Die Aufstellung und der Betrieb von Glücksspielautomaten hat hiebei in einem gesonderten, entsprechend gekennzeichneten Raum zu erfolgen, zu dem Minderjährige keinen Zutritt haben dürfen.
-(2) Die Entfernung der Betriebsräumlichkeiten von Kindergärten, Schulen, Horten, Jugendheimen und Jugendzentren muss mehr als 200 Meter Luftlinie (gemessen von der Mitte der Ein- und Ausgänge) betragen. Die Bewilligungswerberin hat die Einhaltung des erforderlichen Abstands mit einem technischen Gutachten nachzuweisen.
+(1) Die Einzelaufstellung ist nur in gewerblich genehmigten Betriebsräumlichkeiten von Gastgewerbebetrieben, die auch tatsächlich betrieben werden, zulässig. Die Aufstellung und der Betrieb von Glücksspielautomaten hat hiebei in einem gesonderten, entsprechend gekennzeichneten Raum zu erfolgen, zu dem Minderjährige keinen Zutritt haben dürfen.
+(2) Die Entfernung der Betriebsräumlichkeiten von Kindergärten, Schulen, Horten, Jugendheimen und Jugendzentren muss mehr als 200 Meter Gehweg (gemessen von der Mitte der Ein- und Ausgänge) betragen. Die Bewilligungswerberin hat die Einhaltung des erforderlichen Abstands mit einem technischen Gutachten nachzuweisen.
 
 ## § 8h
-<!-- {"label":"§ 8h","id":"LBG40014364","since":"2013-03-26","amended_by":"LGBl. Nr. 24/2013"} -->
+<!-- {"label":"§ 8h","id":"LBG40019358","since":"2017-06-20","amended_by":"LGBl. Nr. 38/2017"} -->
 
 **§ 8h**
 **Bewilligung von Glücksspielautomaten**
@@ -261,7 +262,7 @@ Freispiele, die beim Betrieb solcher Geschicklichkeitsautomaten erzielt werden, 
 - 4. die im Bewilligungsbescheid für den Automatensalon, in dem der Glücksspielapparat betrieben und aufgestellt wird, höchst zulässige Anzahl nicht überschritten wird,
 - 5. bei Einzelaufstellung die höchstzulässige Anzahl von drei Glücksspielautomaten in den Betriebsräumlichkeiten einer Vertragspartnerin oder eines Vertragspartners nicht überschritten wird,
 - 6. sich die Bewilligungswerberin verpflichtet, die technischen Voraussetzungen zur elektronischen Anbindung an das Datenrechenzentrum der Bundesrechenzentrum GmbH gemäß § 2 Abs. 3 GSpG zu erfüllen und
-- 7. die Entfernung des Standortes des Automatensalons oder der Betriebsräumlichkeiten bei Einzelaufstellung von Kindergärten, Schulen, Horten, Jugendheimen und Jugendzentren mehr als 200 Meter Luftlinie (gemessen von der Mitte der Ein- und Ausgänge) beträgt. Die Bewilligungswerberin hat die Einhaltung des erforderlichen Abstands mit einem technischen Gutachten nachzuweisen.
+- 7. die Entfernung des Standortes des Automatensalons oder der Betriebsräumlichkeiten bei Einzelaufstellung von Kindergärten, Schulen, Horten, Jugendheimen und Jugendzentren mehr als 200 Meter Gehweg (gemessen von der Mitte der Ein- und Ausgänge) beträgt. Die Bewilligungswerberin hat die Einhaltung des erforderlichen Abstands mit einem technischen Gutachten nachzuweisen.
 (3) Zur Sicherstellung der für die Bewilligung von Glücksspielautomaten erforderlichen Voraussetzungen kann diese auch mit Bedingungen und Auflagen erteilt werden. Die Bewilligungsdauer darf 10 Jahre nicht übersteigen.
 (4) Eine Abschrift jedes Bewilligungsbescheids ist von der Landesregierung der örtlich zuständigen Bezirksverwaltungsbehörde, im Gebiet der Landeshauptstadt Eisenstadt und der Freistadt Rust der Landespolizeidirektion, sowie gemäß § 5 Abs. 7 Z 5 GSpG der Bundesministerin oder dem Bundesminister für Finanzen zu übermitteln.
 (5) Der Zeitpunkt der Aufstellung und der erstmaligen Inbetriebnahme jedes bewilligten Glücksspielautomaten ist von der Bewilligungsinhaberin der örtlich zuständigen Bezirksverwaltungsbehörde, im Gebiet der Landeshauptstadt Eisenstadt und der Freistadt Rust der Landespolizeidirektion, sowie der Bundesministerin oder dem Bundesminister für Finanzen zeitgerecht vor der Inbetriebnahme zu melden.
@@ -486,7 +487,7 @@ Die Anmeldebehörde hat die Abhaltung der Veranstaltung zu untersagen, wenn
 - 6. der Veranstalter die gemäß § 10 Abs. 2 erforderlichen Daten und Unterlagen der Behörde nicht oder nicht rechtzeitig bekanntgibt bzw. vorlegt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40017775","since":"2016-03-31","amended_by":"LGBl. Nr. 18/2016"} -->
+<!-- {"label":"§ 12","id":"LBG40019359","since":"2017-06-20","amended_by":"LGBl. Nr. 38/2017"} -->
 
 **V. Abschnitt**
 **Veranstaltungsstätten**
@@ -497,11 +498,11 @@ Die Anmeldebehörde hat die Abhaltung der Veranstaltung zu untersagen, wenn
 - 1. genehmigte Räume und Flächen von Gastgewerbebetrieben, wenn die Veranstaltung ihrer Art nach und im Hinblick auf die voraussichtliche Besucherzahl keine über den Rahmen des regelmäßigen Gastgewerbebetriebes hinausgehende bau-, feuer-, sicherheits- oder gesundheitspolizeilichen Vorkehrungen erforderlich macht,
 - 2. nach dem Burgenländischen Lichtspielgesetz 1960, LGBl. Nr. 1/1962, in der jeweils geltenden Fassung, genehmigte Lichtspielanlagen, wenn die Veranstaltung ihrer Art nach keine über den Rahmen der Genehmigung hinausgehende bau-, feuer-, sicherheits- oder gesundheitspolizeilichen Vorkehrungen erforderlich macht,
 - 3. nach dem Burgenländischen Baugesetz 1997, LGBl. Nr. 10/1998, in der jeweils geltenden Fassung, genehmigte Räume, die für eine größere Ansammlung von Menschen bestimmt sind, wenn die Veranstaltung ihrer Art nach keine über den Rahmen der Genehmigung hinausgehende bau-, feuer-, sicherheits- oder gesundheitspolizeilichen Vorkehrungen erforderlich macht,
-- 4. nicht standortgebundene betriebstechnische Einrichtungen für Veranstaltungen, die von der zuständigen Behörde eines anderen Bundeslandes unter gleichen oder ähnlichen Vorausetzungen, wie sie dieses Gesetz bestimmt, genehmigt wurden,
+- 4. nicht standortgebundene betriebstechnische Einrichtungen für Veranstaltungen, die von der zuständigen Behörde unter gleichen oder ähnlichen Voraussetzungen, wie sie dieses Gesetz bestimmt, genehmigt wurden,
 - 5. Veranstaltungsstätten im Freien, wenn keine besonderen der Abhaltung von Veranstaltungen dienenden Anlagen oder betriebstechnische Anlagen vorhanden sind, die geeignet sind, Gefahren für das Leben und die Gesundheit von Menschen oder eine Gefährdung oder Beeinträchtigung der Umgebung, insbesondere durch Lärm, Staub, Abgase, Geruch oder Abwässer, zu verursachen, soferne für entsprechende WC-Anlagen Sorge getragen wird,
 - 6. Veranstaltungsstätten außerhalb von Gebäuden und Bauten für anmeldepflichtige Veranstaltungen im Sinne des § 9, zu denen nicht mehr als 500 gleichzeitig anwesende Personen erwartet werden, wenn der Anmeldung
   - a. eine Bescheinigung über die Zertifizierung der im Rahmen der Veranstaltung eingesetzten betriebstechnischen Einrichtungen und Zelte durch im EWR akkreditierte Organisation zur Zertifizierung von Produkten (zB TÜV, Austrian Standards Institute) oder
-  - b. eine Bestätigung der sicherheitstechnischen Eignung der eingesetzten betriebstechnischen Einrichtungen und Zelte durch einen Fachkundigen
+  - b. eine Bestätigung der sicherheitstechnischen Eignung der eingesetzten betriebstechnischen Einrichtungen und Zelte durch einen Fachkundigen und in beiden Fällen eine Bescheinigung durch einen Fachkundigen, dass keine Gefährdung oder Beeinträchtigung der Umgebung, insbesondere durch Lärm, Staub, Abgase, Geruch oder Abwässer, verursacht wird, und zusätzlich für entsprechende WC-Anlagen Sorge getragen wird,
 beigelegt wird.
 (2a) Die Landesregierung kann durch Verordnung die näheren Erfordernisse gemäß § 12 Abs. 2 Z 6 insbesondere die Anforderungen einer Bescheinigung gemäß Z 6 lit. a sowie einer Bestätigung gemäß Z 6 lit. b bestimmen. Dabei sind hinsichtlich Flucht und Rettung, Fluchtwegkennzeichnung, Notbeleuchtung, Blitzschutz, brandschutz- sowie sicherheitstechnischen Anforderungen erforderliche Mindeststandards festzulegen.
 (3) Veranstaltungsstätten, die nach diesem Gesetz (§ 13) genehmigt wurden oder nach Abs. 2 von der Genehmigungspflicht ausgenommen sind, bedürfen keiner baubehördlichen Bewilligung. Bei Weinkosten und Volksfesten entfällt eine gesonderte baubehördliche Bewilligung nur dann, wenn
@@ -554,13 +555,13 @@ Verboten sind
 (2) Bei Staats- oder Landestrauer kann die Landesregierung durch Verordnung während des durch den Anlaß gebotenen Zeitraumes die Durchführung von bestimmten, mit der öffentlichen Trauer in Widerspruch stehenden Veranstaltungen untersagen. Eine solche Verordnung ist im Rundfunk oder in der im Burgenland auflagenstärksten Tageszeitung zu verlautbaren. Sie wird mit der Verlautbarung rechtswirksam.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40013073","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+<!-- {"label":"§ 17","id":"LBG40019360","since":"2017-06-20","amended_by":"LGBl. Nr. 38/2017"} -->
 
 **VIII. Abschnitt**
 **Überwachung**
 **§ 17**
 **Allgemeines**
-(1) Die Behörde (§ 23) hat die Abhaltung von Veranstaltungen darauf zu überwachen, daß die Bestimmungen dieses Gesetzes, die auf Grund dieses Gesetzes erlassenen Verordnungen und Bescheide sowie die gesundheits-, bau-, feuer- und sicherheitspolizeilichen Erfordernisse beachtet werden.
+(1) Die Behörde (§ 23) ist berechtigt die Veranstaltung darauf zu überwachen, daß die Bestimmungen dieses Gesetzes, die auf Grund dieses Gesetzes erlassenen Verordnungen und Bescheide sowie die gesundheits-, bau-, feuer- und sicherheitspolizeilichen Erfordernisse beachtet werden.
 (2) Den mit der Überwachung betrauten Organen sowie den zugezogenen Sachverständigen ist jederzeit Zutritt zu allen Grundstücken und Räumen, die Veranstaltungsstätten sind, oder in denen sonst Veranstaltungen stattfinden, zu gewähren.
 (3) Die mit der Überwachung betrauten Organe sowie die zugezogenen Sachverständigen sind berechtigt, Spielautomaten jederzeit auf ihre Betriebssicherheit sowie dahingehend zu überprüfen, ob ihre Aufstellung oder ihr Betrieb den Bestimmungen dieses Gesetzes entspricht. Diese Berechtigung schließt die Überprüfung des Spielautomaten oder einzelner Teile desselben außerhalb des Aufstellungsortes mit ein. Ist zur Überprüfung des Gerätes die Durchführung von Spielen erforderlich, so ist dies den behördlichen Organen oder den zugezogenen Sachverständigen unentgeltlich zu ermöglichen.
 (4) Zur Durchsetzung der Zutritts- und Überprüfungsrechte gemäß Abs. 2 und 3 kann unmittelbare behördliche Befehls- und Zwangsgewalt angewendet werden, wenn dies auf andere Weise nicht möglich ist.
@@ -697,7 +698,7 @@ zu bestrafen.
 - 3. Veranstaltungen mit historischem oder traditionellem Charakter.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40017776","since":"2016-03-31","amended_by":"LGBl. Nr. 18/2016"} -->
+<!-- {"label":"§ 26","id":"LBG40019361","since":"2017-06-20","amended_by":"LGBl. Nr. 38/2017"} -->
 
 **XI. Abschnitt**
 **§ 26**
@@ -720,6 +721,8 @@ zu bestrafen.
 (6) Das Gesetz LGBl. Nr. 2/2012 wurde einem Informationsverfahren im Sinne der Richtlinie 98/34/EG des Europäischen Parlaments und des Rates vom 22. Juni 1998 über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, in der Fassung der Richtlinie 98/48/EG des Europäischen Parlaments und des Rates vom 20. Juli 1998, ABl. Nr. L 217 vom 05.08.1998 S. 18, unterzogen (Notifikationsnummer 2011/303/A).
 (7) § 8j Abs. 7 und § 25 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 8q Abs. 2.
 (8) § 1 Abs. 4 Z 10 und 13a, § 10 Abs. 2 Z 5, § 10 Abs. 2a, § 11 Z 3, § 12 Abs. 2 Z 5 und Z 6 und § 12 Abs. 2a in der Fassung des Gesetzes LGBl. Nr. 18/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(9) § 8d Abs. 3 zweiter Satz gilt rückwirkend auch für jene Fälle, in denen der Bescheid vor dem Inkrafttreten des Gesetzes LGBl. Nr. 38/2017 aufgehoben wurde.
+(10) § 8b Abs. 5, § 8d Abs. 3 erster und dritter Satz, § 8e Abs. 3, § 8g Abs. 1 und 2, § 8h Abs. 2 Z 7, § 12 Abs. 2 Z 4 und 6 und § 17 Abs. 1 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 27
 <!-- {"label":"§ 27","id":"LBG40012698","since":"2011-11-10","amended_by":"LGBl. Nr. 59/2011"} -->
