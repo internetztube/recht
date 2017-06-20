@@ -349,7 +349,7 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 (3) Die Einmalzahlung gilt nicht als Einkommen im Sinne der Sozialentschädigungsgesetze. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40190442","since":"2017-01-18","amended_by":"BGBl. I Nr. 18/2017"} -->
+<!-- {"label":"§ 16","id":"NOR40193095","since":"2017-06-20","amended_by":"BGBl. I Nr. 69/2017"} -->
 
 **Inkrafttreten**
 § 16. Dieses Bundesgesetz tritt am 1. September 1972 in Kraft.
@@ -372,6 +372,7 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 (16) Die §§ 5 Abs. 4, 9 Abs. 2 und 5, 9b, 9c Abs. 1 und 3 samt Überschrift, 9d samt Überschrift, 9e, 11 Abs. 2 und 14a Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 und die Aufhebung des bisherigen § 9b Abs. 1 treten mit 1. Jänner 2014 in Kraft.
 (17) Die §§ 2 Z 2a, 4 Abs. 5 zweiter Satz und 4a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015 treten mit 1. Juli 2015 in Kraft. § 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015 ist hinsichtlich der von Psychotherapeuten durchgeführten Krisenintervention auf Handlungen im Sinne des § 1 Abs. 1 anzuwenden, die ab dem Inkrafttreten dieses Bundesgesetzes begangen wurden.
 (18) § 14c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2017 tritt mit 1. Jänner 2017 in Kraft.
+(19) § 15k in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2017 tritt mit 1. Juli 2017 in Kraft.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40149762","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
