@@ -22,6 +22,16 @@ language_status: "official"
 
 § 2. Die Monographien und Texte des vierten Nachtrags zum Europäischen Arzneibuch, achte Ausgabe 2014, Nachtrag 8.4, sowie die Monographien und Texte des Österreichischen Arzneibuches, die jeweils durch Vorschriften des fünften Nachtrags zum Europäischen Arzneibuch, achte Ausgabe 2014, Nachtrag 8.5 ersetzt werden, werden außer Kraft gesetzt.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR40193731","since":"2017-06-21"} -->
+
+§ 3. Die deutschsprachige Fassung des sechsten Nachtrags zum Europäischen Arzneibuch, achte Ausgabe 2014, Nachtrag 8.6, Amtliche österreichische Ausgabe, wird in Kraft gesetzt.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40193732","since":"2017-06-21"} -->
+
+§ 4. Die Monographien und Texte des fünften Nachtrags zum Europäischen Arzneibuch, achte Ausgabe 2014, Nachtrag 8.5, sowie die Monographien und Texte des Österreichischen Arzneibuches, die jeweils durch Vorschriften des sechsten Nachtrags zum Europäischen Arzneibuch, achte Ausgabe 2014, Nachtrag 8.6 ersetzt werden, werden außer Kraft gesetzt.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40193737","since":"2017-06-20"} -->
 
