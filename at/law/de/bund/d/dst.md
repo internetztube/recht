@@ -126,13 +126,13 @@ Die erweiterte Senatsbesetzung gilt diesfalls auch für Beschlussfassungen des D
 (6) Die Entscheidungen des Disziplinarrats (Erkenntnisse, Beschlüsse) werden mit einfacher Stimmenmehrheit gefaßt. Die Disziplinarstrafen der Streichung von der Liste und der Untersagung der Ausübung der Rechtsanwaltschaft darf der Disziplinarrat nur verhängen, die einstweilige Maßnahme der vorläufigen Untersagung der Ausübung der Rechtsanwaltschaft nur beschließen, wenn alle oder wenn im Fall der Entscheidung im erweiterten Senat mindestens vier Senatsmitglieder dafür stimmen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40021400","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 16","id":"NOR40190465","since":"2017-06-26","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 **Dritter Abschnitt**
 **Disziplinarstrafen**
 § 16. (1) Disziplinarstrafen sind:
 - 1. schriftlicher Verweis;
-- 2. Geldbuße bis zum Betrag von 45 000 Euro;
+- 2. Geldbuße bis zum Betrag von 45 000 Euro; handelt es sich um einen schwerwiegenden, wiederholten oder systematischen Verstoß gegen die Bestimmungen der Rechtsanwaltsordnung, die der Verhinderung oder Bekämpfung der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) dienen, Geldbuße bis zum Betrag von 1 000 000 Euro;
 - 3. Untersagung der Ausübung der Rechtsanwaltschaft bis zur Dauer eines Jahres oder bei Rechtsanwaltsanwärtern Verlängerung der Dauer der praktischen Verwendung um höchstens ein Jahr;
 - 4. Streichung von der Liste.
 (2) Die Disziplinarstrafe der Untersagung der Ausübung der Rechtsanwaltschaft kann unter Bestimmung einer Probezeit von mindestens einem und höchstens drei Jahren ganz oder teilweise bedingt nachgesehen werden, soweit anzunehmen ist, daß ihre Androhung genügen werde, um den Beschuldigten von weiteren Disziplinarvergehen abzuhalten.
@@ -495,7 +495,7 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 § 69. Ist eine Entscheidung, mit der die Streichung von der Liste oder die Untersagung der Ausübung der Rechtsanwaltschaft ausgesprochen wurde, zu vollziehen, so hat der Ausschuß für den Rechtsanwalt unverzüglich und tunlichst nach dessen Anhörung einen mittlerweiligen Stellvertreter zu bestellen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40190468","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
+<!-- {"label":"§ 70","id":"NOR40190469","since":"2017-06-26","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 70. (1) In den Fällen des § 69 hat der Ausschuß dem Bundesministerium für Justiz und den Präsidenten des Obersten Gerichtshofs, des Verfassungsgerichtshofs, des Verwaltungsgerichtshofs sowie der Oberlandesgerichte die über den Rechtsanwalt verhängte Disziplinarstrafe sowie die Bestellung des mittlerweiligen Stellvertreters mitzuteilen. Außerdem sind diese Umstände im Internet auf der Website des Österreichischen Rechtsanwaltskammertags (http://www.rechtsanwaelte.at) und im „Österreichischen Anwaltsblatt“ bekanntzumachen.
 (2) In den Fällen der Entziehung des Vertretungsrechts vor bestimmten oder allen Gerichten, Staatsanwaltschaften oder Verwaltungsbehörden und der Entziehung des Rechts, einen Rechtsanwalt vor bestimmten oder allen Gerichten, Staatsanwaltschaften oder Verwaltungsbehörden zu vertreten, sind die betreffenden Gerichte, Staatsanwaltschaften oder Verwaltungsbehörden, soweit dies erforderlich ist, zu verständigen.
