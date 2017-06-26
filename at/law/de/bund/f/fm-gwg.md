@@ -189,7 +189,10 @@ die vor dem 1. August 1996 eröffnet oder eingegangen worden sind, sind nur dann
 (3) Auch in jenen Bereichen, in denen die Verpflichteten vereinfachte Sorgfaltspflichten anwenden, haben sie die Transaktionen und die Geschäftsbeziehungen in ausreichendem Umfang zu überwachen, um die Aufdeckung ungewöhnlicher oder verdächtiger Transaktionen zu ermöglichen.
 (4) Die Verpflichteten haben ausreichende Informationen aufzubewahren, um nachweisen zu können, dass die Voraussetzungen für die Anwendung der vereinfachten Sorgfaltspflichten vorliegen.
 (5) Die FMA kann mit Zustimmung des Bundesministers für Finanzen mit Verordnung festlegen, in welchen Bereichen ein geringes Risiko der Geldwäscherei oder Terrorismusfinanzierung besteht, wenn dies in der nationalen Risikoanalyse (§ 3) festgestellt wurde oder die FMA selbst das Vorliegen eines geringen Risikos unter Berücksichtigung von Abs. 1 zweiter Satz festgestellt hat. In einer Verordnung gemäß diesem Absatz hat die FMA soweit erforderlich den konkreten Umfang der vereinfachten Sorgfaltspflichten gegenüber Kunden festzulegen.
-(Anm.: Abs. 6 tritt mit 26. Juni 2017 in Kraft)
+(6) Die Verordnung (EU) 2015/847 findet keine Anwendung auf Inlandsgeldtransfers auf ein Konto eines Begünstigten, auf das Zahlungen für die Lieferung von Gütern oder Dienstleistungen vorgenommen werden können, wenn
+- 1. der Zahlungsverkehrsdienstleister des Begünstigten den Verpflichtungen der Richtlinie (EU) 2015/849 unterliegt,
+- 2. der Zahlungsverkehrsdienstleister des Begünstigten in der Lage ist, anhand einer kundenbezogenen Referenznummer über den Begünstigten den Geldtransfer bis zu der natürlichen oder juristischen Person zurückzuverfolgen, die mit dem Begünstigten eine Vereinbarung über die Lieferung von Gütern und Dienstleistungen getroffen hat, und
+- 3. der überwiesene Betrag 1 000 Euro oder weniger beträgt.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40189670","since":"2017-01-01"} -->
@@ -496,7 +499,12 @@ gerichtet werden.
 - 10. § 24 (Strategien und Verfahren bei Gruppen)
 verletzt, begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe bis zu 150 000 Euro zu bestrafen.
 (2) Wenn es sich bei den Pflichtverletzungen gemäß Abs. 1 Z 2, 4, 7, 9 und 10 um schwerwiegende, wiederholte oder systematische Verstöße oder eine Kombination davon handelt, beträgt die Geldstrafe bis zu 5 000 000 Euro oder bis zu dem Zweifachen des aus der Pflichtverletzung gezogenen Nutzens, soweit sich dieser beziffern lässt.
-(Anm.: Abs. 3 tritt mit 26. Juni 2017 in Kraft)
+(3) Wer als Verantwortlicher (§ 9 VStG) eines Verpflichteten
+- 1. wiederholt oder systematisch vorgeschriebene Angaben zum Auftraggeber oder zum Begünstigten unter Verstoß gegen Art. 4 bis 6 der Verordnung (EU) 2015/847 nicht übermittelt,
+- 2. die Aufbewahrung von Aufzeichnungen gemäß Art. 16 der Verordnung (EU) 2015/847 nicht sicherstellt und dies ein wiederholtes, systematisches und schweres Versäumnis darstellt,
+- 3. es verabsäumt wirksame risikobasierte Verfahren unter Verstoß gegen Art. 8 oder 12 der Verordnung (EU) 2015/847 einzuführen oder
+- 4. sofern der Verpflichtete ein zwischengeschalteter Zahlungsdienstleister gemäß Art. 3 Z 5 ist, in schwerwiegender Weise gegen Art. 11 oder 12 der Verordnung (EU) 2015/847 verstößt,
+begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe bis zu 5 000 000 Euro oder bis zu dem Zweifachen des aus der Pflichtverletzung gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
 (4) Die FMA kann von der Bestrafung eines Verantwortlichen gemäß § 9 VStG absehen, wenn es sich um keinen schwerwiegenden, wiederholten oder systematischen Verstoß handelt oder wenn für denselben Verstoß bereits eine Verwaltungsstrafe gegen die juristische Person verhängt wurde und keine besonderen Umstände vorliegen, die einem Absehen von der Bestrafung entgegenstehen.
 (5) Wer als Treuhänder seiner Offenlegungsverpflichtung gemäß § 6 Abs. 3 nicht nachkommt, begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen.
 
