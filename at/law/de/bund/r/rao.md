@@ -135,7 +135,7 @@ Ich gelobe bei meinem Gewissen und bei meiner staatsbürgerlichen Ehre, der (Anm
 (5) Wird ein Rechtsanwalt als Mediator tätig oder führt er eine öffentliche Versteigerung nach § 87c NO durch, so hat er auch dabei die ihn als Rechtsanwalt treffenden Berufspflichten einzuhalten. Besondere Regelungen für Mediatoren nach anderen Rechtsvorschriften werden dadurch nicht berührt.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40190382","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
+<!-- {"label":"§ 8a","id":"NOR40190407","since":"2017-06-26","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 8a. (1) Der Rechtsanwalt ist im Hinblick auf die hier besonders hohe Gefahr der Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) verpflichtet, alle Geschäfte besonders sorgfältig zu prüfen, bei denen er im Namen und auf Rechnung seiner Partei Finanz- oder Immobilientransaktionen durchführt oder für seine Partei an deren Planung oder Durchführung mitwirkt und die Folgendes betreffen:
 - 1. den Kauf oder den Verkauf von Immobilien oder Unternehmen,
@@ -144,7 +144,7 @@ Ich gelobe bei meinem Gewissen und bei meiner staatsbürgerlichen Ehre, der (Anm
 (2) Der Rechtsanwalt hat angemessene und geeignete Strategien und Verfahren zur Erfüllung der ihm im Rahmen der Bekämpfung von Geldwäscherei (§ 165 StGB) und Terrorismusfinanzierung (§ 278d StGB) auferlegten Sorgfaltspflichten in Ansehung von Parteien, Verdachtsmeldungen, der Aufbewahrung von Aufzeichnungen, interner Kontrolle, Risikobewertung und Risikomanagement sowie zur Sicherstellung der Einhaltung der einschlägigen Vorschriften und der Kommunikation innerhalb seiner Kanzlei einzuführen und aufrechtzuerhalten, um Transaktionen, die mit Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) zusammenhängen, vorzubeugen und diese zu verhindern.
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR40190383","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
+<!-- {"label":"§ 8b","id":"NOR40190408","since":"2017-06-26","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 8b. (1) Bei Vorliegen eines der in § 8a Abs. 1 angeführten Geschäfte ist der Rechtsanwalt verpflichtet, die Identität seiner Partei und jene des wirtschaftlichen Eigentümers (§ 8d) festzustellen und zu prüfen:
 - 1. bei Anknüpfung eines auf gewisse Dauer angelegten Auftragsverhältnisses (Geschäftsbeziehung) vor Annahme des Auftrags,
@@ -180,53 +180,57 @@ herangezogen werden. Auf Dritte, die in Drittländern mit erhöhtem Risiko (Abs.
 (5) Zur Wahrnehmung der ihm nach Abs. 1 bis 4 sowie § 8b zukommenden Aufgaben ist der Bundesminister für Inneres (Bundeskriminalamt, Geldwäschemeldestelle gemäß § 4 Abs. 2 Bundeskriminalamt-Gesetz) ermächtigt, die erforderlichen Daten von natürlichen und juristischen Personen sowie von sonstigen Einrichtungen mit Rechtspersönlichkeit zu ermitteln und gemeinsam mit Daten, die er in Vollziehung von Bundes- oder Landesgesetzen verarbeitet hat oder verarbeiten darf, in einer Datenanwendung zu verarbeiten, soweit diese den Betroffenenkreisen und Datenarten der Anlage 1, SA037 der Standard- und Muster-Verordnung 2004 – StMV, BGBl. II Nr. 312/2004, entsprechen. Die Daten sind zu löschen, sobald sie für die Erfüllung der Aufgaben nicht mehr benötigt werden, längstens jedoch nach fünf Jahren. Übermittlungen sind nach Maßgabe des § 4 Abs. 2 Z 1 und 2 Bundeskriminalamt-Gesetz zulässig.
 
 ## § 8d
-<!-- {"label":"§ 8d","id":"NOR40094722","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 8d","id":"NOR40190385","since":"2017-06-26","amended_by":"BGBl. I Nr. 10/2017"} -->
 
-§ 8d. Wirtschaftliche Eigentümer sind die natürlichen Personen, in deren Eigentum oder unter deren Kontrolle die Partei letztlich steht oder in deren Auftrag sie handelt. Der Begriff des wirtschaftlichen Eigentümers umfasst insbesondere:
+§ 8d. Wirtschaftliche Eigentümer sind alle natürlichen Personen, in deren Eigentum oder unter deren Kontrolle die Partei letztlich steht oder in deren Auftrag sie handelt. Der Begriff des wirtschaftlichen Eigentümers umfasst zumindest folgenden Personenkreis:
 - 1. bei Gesellschaften:
-  - a) die natürlichen Personen, in deren Eigentum oder unter deren Kontrolle eine Rechtsperson über das direkte oder indirekte Halten oder Kontrollieren eines ausreichenden Anteils von Aktien oder Stimmrechten jener Rechtsperson, einschließlich über Beteiligungen in Form von Inhaberaktien, letztlich steht, bei der es sich nicht um eine auf einem geregelten Markt notierte Gesellschaft handelt, die dem Gemeinschaftsrecht entsprechenden Offenlegungsanforderungen oder gleichwertigen internationalen Standards unterliegt;
-ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriterium erfüllt wird;
-  - b) die natürlichen Personen, die auf andere Weise die Kontrolle über die Geschäftsleitung einer Rechtsperson ausüben;
-- 2. bei Rechtspersonen, wie beispielsweise Stiftungen, und bei Trusts, die Gelder verwalten oder verteilen:
-  - a) sofern die künftigen Begünstigten bereits bestimmt wurden, jene natürlichen Personen, die die Begünstigten von 25% oder mehr der Zuwendungen eines Trusts oder einer Rechtsperson sind;
-  - b) sofern die Einzelpersonen, die Begünstigte des Trusts oder der Rechtsperson sind, noch nicht bestimmt wurden, die Gruppe von Personen, in deren Interesse hauptsächlich der Trust oder die Rechtsperson wirksam ist oder errichtet wurde;
-  - c) die natürlichen Personen, die eine Kontrolle über 25% oder mehr des Vermögens eines Trusts oder einer Rechtsperson ausüben.
+  - a) alle natürlichen Personen, in deren Eigentum oder unter deren Kontrolle eine juristische Person – bei der es sich nicht um eine an einem geregelten Markt notierte Gesellschaft handelt, die dem Unionsrecht entsprechenden Offenlegungspflichten oder gleichwertigen internationalen Standards, die angemessene Transparenz der Informationen über die Eigentumsverhältnisse gewährleisten, unterliegt – über das direkte oder indirekte Halten eines ausreichenden Anteils von Aktien oder Stimmrechten oder eine Beteiligung, einschließlich in Form von Inhaberaktien, oder durch andere Formen der Kontrolle letztlich steht; hält eine natürliche Person einen Aktienanteil von 25 % zuzüglich einer Aktie oder eine Beteiligung von mehr als 25 % an der Partei, so gilt dies als Hinweis auf direktes wirtschaftliches Eigentum; hält eine Gesellschaft, die von einer oder mehreren natürlichen Personen kontrolliert wird, oder halten mehrere Gesellschaften, die von derselben natürlichen Person oder denselben natürlichen Personen kontrolliert werden, einen Aktienanteil von 25 % zuzüglich einer Aktie oder eine Beteiligung von mehr als 25 % an der Partei, so gilt dies als Hinweis auf indirektes wirtschaftliches Eigentum;
+  - b) wenn nach Ausschöpfung aller Möglichkeiten und sofern keine Verdachtsmomente vorliegen, keine Person nach lit. a ermittelt worden ist oder wenn der geringste Zweifel daran besteht, dass es sich bei den ermittelten Personen um die wirtschaftlichen Eigentümer handelt, die natürlichen Personen, die der Führungsebene der juristischen Person angehören; darunter zu verstehen sind Führungskräfte oder Mitarbeiter mit ausreichendem Wissen über die Risiken, die für die juristische Person in Bezug auf Geldwäsche und Terrorismusfinanzierung bestehen, und ausreichendem Dienstalter, um Entscheidungen mit Auswirkungen auf die Risikolage treffen zu können, wobei es sich nicht notwendigerweise um ein Mitglied des Leitungsorgans der juristischen Person handeln muss;
+- 2. bei Trusts,
+  - a) den Settlor;
+  - b) den Trustee oder die Trustees;
+  - c) gegebenenfalls den Protektor;
+  - d) die Begünstigten; sofern die Einzelpersonen, die Begünstigte der Rechtsvereinbarung oder juristischen Person sind, noch bestimmt werden müssen, die Gruppe der Personen, in deren Interesse die Rechtsvereinbarung oder die juristische Person in erster Linie errichtet oder betrieben wird;
+  - e) jede sonstige natürliche Person, die den Trust durch direkte oder indirekte Eigentumsrechte oder auf andere Weise letztlich kontrolliert;
+- 3. bei juristischen Personen wie Stiftungen und bei vergleichbar vereinbarten Strukturen, die Trusts ähneln, die natürlichen Personen, die gleichwertige oder ähnliche wie die unter Z 2 genannten Funktionen innehaben.
 
 ## § 8e
-<!-- {"label":"§ 8e","id":"NOR40094723","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 8e","id":"NOR40190386","since":"2017-06-26","amended_by":"BGBl. I Nr. 10/2017"} -->
 
-§ 8e. (1) Ausgenommen im Fall des § 8b Abs. 1 Z 3 entfallen die in § 8b angeführten Pflichten zur Feststellung und Prüfung der Identität der Partei und jener des wirtschaftlichen Eigentümers, zur Einholung von Informationen über den Zweck und die angestrebte Art der Geschäftsbeziehung, zu deren Überwachung und zur Aktualisierung der Informationen, wenn die Partei
-- 1. ein Kredit- oder Finanzinstitut ist, das in den Anwendungsbereich der Richtlinie 2005/60/EG fällt,
-- 2. ein in einem Drittland ansässiges Kredit- oder Finanzinstitut ist, das dort Anforderungen unterworfen ist, die den in der Richtlinie 2005/60/EG vorgesehenen Anforderungen gleichwertig sind, und einer Aufsicht in Bezug auf deren Einhaltung unterliegt,
-- 3. eine börsennotierte Gesellschaft ist, deren Wertpapiere zum Handel auf einem geregelten Markt gemäß § 2 Z 37 Bankwesengesetz in einem oder mehreren Mitgliedstaaten zugelassen sind, oder eine börsennotierte Gesellschaft aus Drittländern ist, die gemäß einer auf Basis der Verordnungsermächtigung gemäß § 85 Abs. 10 Börsegesetz durch die FMA zu erlassenden Verordnung Offenlegungsanforderungen unterliegt, die dem Gemeinschaftsrecht entsprechen oder mit diesem vergleichbar sind,
-- 4. eine inländische Behörde ist oder
-- 5. eine sonstige Behörde oder öffentliche Einrichtung ist,
+§ 8e. (1) Ausgenommen in den Fällen des § 8b Abs. 1 Z 3 und Abs. 6 zweiter und dritter Satz entfallen die in § 8b angeführten Verpflichtungen des Rechtsanwalts, wenn sich aufgrund der von ihm vorzunehmenden Risikoanalyse einschließlich der dabei zu berücksichtigenden Risikofaktoren (§ 8a Abs. 3) und deren Bewertung insbesondere anhand der in der Anlage II zum FM-GwG dargelegten Faktoren für ein potenziell geringeres Risiko ergibt, dass bezogen auf ein konkretes Geschäft oder eine konkrete Geschäftsbeziehung nur ein geringeres Risiko der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) besteht. Dies kann insbesondere dann der Fall sein, wenn die Partei
+- 1. ein Kredit- oder Finanzinstitut, das in den Anwendungsbereich der Richtlinie (EU) 2015/849 fällt oder in einem Drittland ansässig ist, das dort gleichwertigen wie in der Richtlinie (EU) 2015/849 vorgesehenen Anforderungen und Pflichten unterworfen ist und einer Aufsicht in Bezug auf deren Einhaltung unterliegt,
+- 2. eine inländische Behörde oder
+- 3. eine sonstige Behörde oder öffentliche Einrichtung ist,
   - a) die auf Grundlage des Vertrags über die Europäische Union, der Verträge zur Gründung der Europäischen Gemeinschaften oder des Sekundärrechts der Gemeinschaft mit öffentlichen Aufgaben betraut wurde und
   - b) deren Identität öffentlich nachprüfbar und transparent ist und zweifelsfrei feststeht und
   - c) deren Tätigkeiten und Rechnungslegungspraktiken transparent sind und
-  - d) die gegenüber einem Organ der Gemeinschaft oder den Behörden eines Mitgliedstaats rechenschaftspflichtig ist oder in Ansehung derer anderweitige Kontroll- und Gegenkontrollmechanismen zur Überprüfung ihrer Tätigkeit bestehen, oder
-- 6. eine sonstige juristische Person ist,
-  - a) die in einem Mitgliedstaat ansässig ist, der ihre Tätigkeit den Bestimmungen der Richtlinie 2005/60/EG gemäß deren Art. 4 unterstellt hat, und die gemäß deren Art. 37 Abs. 3 der Aufsicht durch die zuständigen Behörden unterliegt, wobei die Nichteinhaltung der Anforderungen der Richtlinie wirksame, verhältnismäßige und abschreckende Sanktionen nach sich zieht, und
-  - b) deren Identität öffentlich nachprüfbar und transparent ist und zweifelsfrei feststeht und
-  - c) die nach einzelstaatlichem Recht für die Aufnahme des Finanzgeschäfts zwingend einer Genehmigung bedarf, welche bei mangelnder Zuverlässigkeit und fachlicher Eignung der die Geschäfte führenden natürlichen Personen oder der wirtschaftlichen Eigentümer verweigert werden kann und die einer umfassenden Aufsicht (einschließlich von eingehenden Prüfungen vor Ort) durch die zuständigen Behörden unterliegt, oder
-- 7. eine Zweigniederlassung einer unter Z 6 fallenden Person ist, wenn und soweit der Mitgliedstaat auch die Tätigkeit dieser Zweigniederlassung den Bestimmungen der Richtlinie 2005/60/EG unterstellt hat.
-(2) Der Rechtsanwalt hat aber jedenfalls ausreichende Informationen zu sammeln, um verlässlich feststellen zu können, dass die Ausnahmebestimmung auf die Partei Anwendung findet.
+  - d) die gegenüber einem Organ der Gemeinschaft oder den Behörden eines Mitgliedstaats rechenschaftspflichtig ist oder für die anderweitige Kontroll- und Gegenkontrollmechanismen zur Überprüfung ihrer Tätigkeit bestehen.
+(2) Vor der Anwendung vereinfachter Sorgfaltspflichten im Sinn von Abs. 1 hat sich der Rechtsanwalt durch geeignete Maßnahmen in angemessener Weise davon zu überzeugen, dass das konkrete Geschäft oder die konkrete Geschäftsbeziehung tatsächlich mit einem geringeren Risiko der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) verbunden ist. Ist dies nicht oder nicht hinreichend möglich, so dürfen die vereinfachten Sorgfaltspflichten nicht angewendet werden.
+(3) Auch in den Fällen, in denen berechtigterweise vereinfachte Sorgfaltspflichten angewendet wurden, hat der Rechtsanwalt die Transaktion und die Geschäftsbeziehung in ausreichendem Maß zu überwachen, um die Aufdeckung ungewöhnlicher oder verdächtiger Transaktionen zu ermöglichen.
 
 ## § 8f
-<!-- {"label":"§ 8f","id":"NOR40094724","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 8f","id":"NOR40190387","since":"2017-06-26","amended_by":"BGBl. I Nr. 10/2017"} -->
 
-§ 8f. (1) Bei Vorliegen eines der in § 8a Abs. 1 angeführten Geschäfte hat der Rechtsanwalt im Rahmen seiner Identifizierungspflicht zu prüfen, ob die Partei eine in einem anderen Mitgliedstaat oder in einem Drittstaat ansässige politisch exponierte Person im Sinne von Abs. 2 ist. Zu diesem Zweck muss er über angemessene, risikobasierte Verfahren verfügen, an Hand derer dies bestimmt werden kann.
-(2) Politisch exponierte Personen sind
-- 1. natürliche Personen, die folgende öffentliche Ämter auf nationaler Ebene, Gemeinschaftsebene oder internationaler Ebene ausüben oder innerhalb des letzten Jahres ausgeübt haben:
-  - a) Staatschefs, Regierungschefs, Minister, stellvertretende Minister und Staatssekretäre,
-  - b) Parlamentsmitglieder,
-  - c) Mitglieder von obersten Gerichten, Verfassungsgerichten oder sonstigen hochrangigen Institutionen der Justiz, gegen deren Entscheidungen, von außergewöhnlichen Umständen abgesehen, kein Rechtsmittel eingelegt werden kann, es sei denn, sie nehmen nur mittlere oder niedrigere Funktionen wahr,
-  - d) Mitglieder der Rechnungshöfe oder Vorstände von Zentralbanken, es sei denn, sie nehmen nur mittlere oder niedrigere Funktionen wahr,
-  - e) Botschafter, Geschäftsträger und hochrangige Offiziere der Streitkräfte (insbesondere im Rang eines Generals oder Admirals), es sei denn, sie nehmen nur mittlere oder niedrigere Funktionen wahr, oder
-  - f) Mitglieder der Verwaltungs-, Leitungs- oder Aufsichtsorgane staatlicher Unternehmen, es sei denn, sie nehmen nur mittlere oder niedrigere Funktionen wahr,
-- 2. der Ehepartner oder die Ehepartnerin beziehungsweise bei Gleichstellung im einzelstaatlichen Recht der Lebensgefährte oder die Lebensgefährtin, die Kinder und deren Ehepartner oder Ehepartnerinnen beziehungsweise Lebengefährten oder Lebensgefährtinnen sowie die Eltern der in Z 1 genannten Person oder
-- 3. natürliche Personen, die bekanntermaßen mit einer in Z 1 genannten Person gemeinsam wirtschaftlicher Eigentümer (§ 8d) von Rechtspersonen oder Rechtsvereinbarungen sind oder mit dieser Person sonstige enge Geschäftsbeziehungen unterhalten, sowie natürliche Personen, die alleinige wirtschaftliche Eigentümer (§ 8d) von Rechtspersonen oder Rechtsvereinbarungen sind, die bekanntermaßen tatsächlich zum Nutzen einer in Z 1 genannten Person errichtet wurden.
-(3) Ein Auftragsverhältnis mit einer in einem anderen Mitgliedstaat oder in einem Drittstaat ansässigen politisch exponierten Person darf nur nach vorheriger Zustimmung des Rechtsanwalts (eines zur Geschäftsführung befugten Rechtsanwalts der Rechtsanwaltsgesellschaft) eingegangen werden. Ist die Partei oder der wirtschaftliche Eigentümer eine in einem anderen Mitgliedstaat oder in einem Drittstaat ansässige, politisch exponierte Person, so hat der Rechtsanwalt angemessene Maßnahmen zu ergreifen, um die Herkunft der Mittel zu prüfen, die im Rahmen der Geschäftsbeziehung oder der Transaktion eingesetzt werden, und die Geschäftsbeziehung einer verstärkten fortlaufenden Überwachung zu unterziehen.
+§ 8f. (1) Bei Vorliegen eines der in § 8a Abs. 1 angeführten Geschäfte hat der Rechtsanwalt im Rahmen seiner Identifizierungspflicht zu prüfen, ob die Partei eine politisch exponierte Person im Sinne von Abs. 2, ein Familienmitglied einer solchen Person (Abs. 3) oder eine einer solchen Person bekanntermaßen nahestehende Person (Abs. 4) ist. Zu diesem Zweck muss er über angemessene, risikobasierte Verfahren verfügen, an Hand derer dies bestimmt werden kann.
+(2) Politisch exponierte Personen sind natürliche Personen, die wichtige öffentliche Ämter ausüben oder ausgeübt haben; dazu zählen insbesondere:
+- 1. Staatschefs, Regierungschefs, Minister, stellvertretende Minister und Staatssekretäre; im Inland betrifft dies insbesondere den Bundespräsidenten, den Bundeskanzler und die Mitglieder der Bundesregierung und der Landesregierungen;
+- 2. Parlamentsabgeordnete oder Mitglieder vergleichbarer Gesetzgebungsorgane; im Inland betrifft dies insbesondere die Abgeordneten des Nationalrates und des Bundesrates;
+- 3. Mitglieder der Führungsgremien politischer Parteien; im Inland betrifft dies insbesondere Mitglieder der Führungsgremien von im Nationalrat vertretenen politischen Parteien;
+- 4. Mitglieder von obersten Gerichtshöfen, Verfassungsgerichtshöfen oder sonstigen hohen Gerichten, gegen deren Entscheidungen, von außergewöhnlichen Umständen abgesehen, kein Rechtsmittel mehr eingelegt werden kann; im Inland betrifft dies insbesondere Richter des Verfassungsgerichtshofs, des Verwaltungsgerichtshofs und des Obersten Gerichtshofs;
+- 5. Mitglieder von Rechnungshöfen oder der Leitungsorgane von Zentralbanken; im Inland betrifft dies insbesondere den Präsidenten des Rechnungshofs sowie die Direktoren der Landesrechnungshöfe und Mitglieder des Direktoriums der Oesterreichischen Nationalbank;
+- 6. Botschafter, Geschäftsträger und hochrangige Offiziere der Streitkräfte; im Inland sind hochrangige Offiziere der Streitkräfte insbesondere Militärpersonen ab dem Dienstgrad Generalleutnant;
+- 7. Mitglieder der Verwaltungs-, Leitungs- oder Aufsichtsorgane staatseigener Unternehmen; im Inland betrifft dies insbesondere Unternehmen, bei denen der Bund oder ein Bundesland mit mindestens 50 % des Stamm-, Grund- oder Eigenkapitals beteiligt ist oder die der Bund oder ein Bundesland allein betreibt oder die der Bund oder ein Bundesland durch finanzielle oder sonstige wirtschaftliche oder tatsächliche Maßnahmen tatsächlich beherrscht;
+- 8. Direktoren, stellvertretende Direktoren und Mitglieder des Leitungsorgans oder eine vergleichbare Funktion bei einer internationalen Organisation.
+Keine der unter Z 1 bis 8 angeführten öffentlichen Funktionen umfasst Funktionsträger mittleren oder niedrigeren Ranges.
+(3) Familienmitglieder politisch exponierter Personen sind insbesondere:
+- 1. der Ehegatte einer politisch exponierten Person, eine dem Ehegatten einer politisch exponierten Person gleichgestellte Person oder der Lebensgefährte im Sinn von § 72 Abs. 2 StGB;
+- 2. die Kinder (einschließlich Wahl- und Pflegekinder) einer politisch exponierten Person und deren Ehegatten, den Ehegatten gleichgestellte Personen oder Lebensgefährten im Sinn von § 72 Abs. 2 StGB;
+- 3. die Eltern einer politisch exponierten Person.
+(4) Politisch exponierten Personen bekanntermaßen nahestehende Personen sind
+- 1. natürliche Personen, die bekanntermaßen gemeinsam mit einer politisch exponierten Person wirtschaftliche Eigentümer von juristischen Personen oder vergleichbar vereinbarten Strukturen sind oder sonstige enge Geschäftsbeziehungen zu einer politisch exponierten Person unterhalten, oder
+- 2. natürliche Personen, die alleiniger wirtschaftlicher Eigentümer einer juristischen Person oder einer vergleichbar vereinbarten Struktur sind, welche bekanntermaßen de facto zugunsten einer politisch exponierten Person errichtet wurde.
+(5) Ein Auftragsverhältnis mit einer politisch exponierten Person darf nur nach vorheriger Zustimmung des Rechtsanwalts (eines zur Geschäftsführung befugten Rechtsanwalts der Rechtsanwaltsgesellschaft) eingegangen werden. Ist die Partei oder der wirtschaftliche Eigentümer eine politisch exponierte Person, so hat der Rechtsanwalt angemessene Maßnahmen zu ergreifen, um die Herkunft der Mittel zu prüfen, die im Rahmen der Geschäftsbeziehung oder der Transaktion eingesetzt werden, und die Geschäftsbeziehung einer verstärkten fortlaufenden Überwachung zu unterziehen. Eine entsprechende Verpflichtung des Rechtsanwalts besteht auch dann, wenn die Partei oder der wirtschaftliche Eigentümer innerhalb der letzten zwölf Monate vor Anknüpfung der Geschäftsbeziehung eine politisch exponierte Person war.
+(6) Abs. 5 erster und zweiter Satz gilt entsprechend für Familienmitglieder politisch exponierter Personen und für politisch exponierten Personen bekanntermaßen nahestehende Personen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40154306","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
@@ -272,7 +276,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 (3) Diese Verpflichtung entfällt, wenn die Partei dem Rechtsanwalt das Mandat widerruft.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40190389","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
+<!-- {"label":"§ 12","id":"NOR40190409","since":"2017-06-26","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 12. (1) Wenn die Vertretung aufgehört hat, ist der Rechtsanwalt verpflichtet, der Partei über Verlangen die ihr gehörigen Urkunden und Acten im Originale auszuhändigen, ist aber berechtigt, falls seine Vertretungskosten nicht berichtigt wären, die zu deren Feststellung nöthigen Abschriften der auszufolgenden Schriftstücke auf Kosten der Partei anzufertigen und zurückzubehalten.
 (2) Schriftenentwürfe, Briefe der Partei an den Rechtsanwalt und andere Handacten, endlich Nachweise über geleistete und ihm noch nicht rückersetzte Zahlungen der Partei auszufolgen, ist der Rechtsanwalt niemals verpflichtet, wohl aber gehalten, derselben auf ihr Verlangen und ihre Kosten Abschriften hievon auszuhändigen. Diese Verpflichtungen, sowie die Verbindlichkeit zur Aufbewahrung der Acten erlöschen nach fünf Jahren, von dem Zeitpuncte an gerechnet, als die Vertretung aufgehört hat.
@@ -421,7 +425,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 (3) Zum Zweck der elektronischen Unterfertigung bei Führung der Geschäfte der Rechtsanwaltskammer hat sich der Präsident seiner elektronischen Anwaltssignatur unter Beisetzung einer bildlichen Darstellung des Amtssiegels der Rechtsanwaltskammer (§ 19 Abs. 3 E-GovG) und des Vermerks „als Präsident der Rechtsanwaltskammer“ zu bedienen; entsprechendes gilt sinngemäß auch für seine Stellvertreter.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40190392","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
+<!-- {"label":"§ 23","id":"NOR40190410","since":"2017-06-26","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 23. (1) Der Wirkungsbereich der Rechtsanwaltskammer erstreckt sich auf das Bundesland, für das sie errichtet wurde, sowie auf alle Rechtsanwälte und Rechtsanwaltsanwärter, die in die Listen dieser Rechtsanwaltskammer eingetragen sind. Die Rechtsanwaltskammer besorgt ihre Geschäfte teils unmittelbar in Plenarversammlungen teils mittelbar durch ihren Ausschuss.
 (2) Die Rechtsanwaltskammer hat innerhalb ihres Wirkungsbereiches die beruflichen, sozialen und wirtschaftlichen Interessen der der Rechtsanwaltskammer angehörenden Rechtsanwälte und Rechtsanwaltsanwärter wahrzunehmen, zu fördern und zu vertreten. Dabei obliegt der Rechtsanwaltskammer insbesondere auch die Wahrung der Ehre, des Ansehens und der Unabhängigkeit des Rechtsanwaltsstandes sowie die Wahrung der Rechte und die Überwachung der Pflichten ihrer Mitglieder, dies einschließlich jener Bestimmungen, die der Verhinderung oder Bekämpfung der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) dienen. Stößt die Rechtsanwaltskammer bei der Wahrnehmung ihrer Aufgaben auf Tatsachen, die mit Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) zusammenhängen, so gilt insoweit § 8c Abs. 1 sinngemäß.
