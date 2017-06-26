@@ -363,7 +363,7 @@ Diese Wissensgebiete sind in einem zur Sicherstellung der für die Ausübung des
 § 36. Findet der Notar wegen Mangels der nöthigen Vollmacht oder aus anderen Gründen Bedenken gegen die Berechtigung der Partei zu dem in Frage stehenden Geschäfte, so hat er seine Bedenken zu äußern, übrigens aber, wenn die Partei darauf besteht, die Notariatsurkunde aufzunehmen und die von ihm gemachten Vorstellungen darin ausdrücklich anzuführen.
 
 ## § 36a
-<!-- {"label":"§ 36a","id":"NOR40190347","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
+<!-- {"label":"§ 36a","id":"NOR40190365","since":"2017-06-26","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 36a. (1) Der Notar ist im Hinblick auf die hier besonders hohe Gefahr der Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) verpflichtet, alle Geschäfte besonders sorgfältig zu prüfen, bei denen er im Namen und auf Rechnung seiner Partei Finanz- oder Immobilientransaktionen durchführt oder für seine Partei an deren Planung oder Durchführung mitwirkt und die Folgendes betreffen:
 - 1. den Kauf oder den Verkauf von Immobilien oder Unternehmen,
@@ -372,7 +372,7 @@ Diese Wissensgebiete sind in einem zur Sicherstellung der für die Ausübung des
 (2) Der Notar hat angemessene und geeignete Strategien und Verfahren zur Erfüllung der ihm im Rahmen der Bekämpfung von Geldwäscherei (§ 165 StGB) und Terrorismusfinanzierung (§ 278d StGB) auferlegten Sorgfaltspflichten in Ansehung von Parteien, Verdachtsmeldungen, der Aufbewahrung von Aufzeichnungen, interner Kontrolle, Risikobewertung und Risikomanagement sowie zur Sicherstellung der Einhaltung der einschlägigen Vorschriften und der Kommunikation innerhalb seiner Kanzlei einzuführen und aufrechtzuerhalten, um Transaktionen, die mit Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) zusammenhängen, vorzubeugen und diese zu verhindern.
 
 ## § 36b
-<!-- {"label":"§ 36b","id":"NOR40190348","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
+<!-- {"label":"§ 36b","id":"NOR40190366","since":"2017-06-26","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 36b. (1) Bei Vorliegen eines der in § 36a Abs. 1 angeführten Geschäfte ist der Notar verpflichtet, die Identität seiner Partei und jene des wirtschaftlichen Eigentümers (§ 36d) festzustellen und zu prüfen:
 - 1. bei Anknüpfung eines auf gewisse Dauer angelegten Auftragsverhältnisses (Geschäftsbeziehung) vor Annahme des Auftrags,
@@ -408,53 +408,57 @@ herangezogen werden. Auf Dritte, die in Drittländern mit erhöhtem Risiko (Abs.
 (5) Zur Wahrnehmung der ihm nach Abs. 1 bis 4 sowie § 36b zukommenden Aufgaben ist der Bundesminister für Inneres (Bundeskriminalamt, Geldwäschemeldestelle gemäß § 4 Abs. 2 Bundeskriminalamt-Gesetz) ermächtigt, die erforderlichen Daten von natürlichen und juristischen Personen sowie von sonstigen Einrichtungen mit Rechtspersönlichkeit zu ermitteln und gemeinsam mit Daten, die er in Vollziehung von Bundes- oder Landesgesetzen verarbeitet hat oder verarbeiten darf, in einer Datenanwendung zu verarbeiten, soweit diese den Betroffenenkreisen und Datenarten der Anlage 1, SA037 der Standard- und Muster-Verordnung 2004 – StMV, BGBl. II Nr. 312/2004, entsprechen. Die Daten sind zu löschen, sobald sie für die Erfüllung der Aufgaben nicht mehr benötigt werden, längstens jedoch nach fünf Jahren. Übermittlungen sind nach Maßgabe des § 4 Abs. 2 Z 1 und 2 Bundeskriminalamt-Gesetz zulässig.
 
 ## § 36d
-<!-- {"label":"§ 36d","id":"NOR40094850","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 36d","id":"NOR40190350","since":"2017-06-26","amended_by":"BGBl. I Nr. 10/2017"} -->
 
-§ 36d. Wirtschaftliche Eigentümer sind die natürlichen Personen, in deren Eigentum oder unter deren Kontrolle die Partei letztlich steht oder in deren Auftrag sie handelt. Der Begriff des wirtschaftlichen Eigentümers umfasst insbesondere:
+§ 36d. Wirtschaftliche Eigentümer sind alle natürlichen Personen, in deren Eigentum oder unter deren Kontrolle die Partei letztlich steht oder in deren Auftrag sie handelt. Der Begriff des wirtschaftlichen Eigentümers umfasst zumindest folgenden Personenkreis:
 - 1. bei Gesellschaften:
-  - a) die natürlichen Personen, in deren Eigentum oder unter deren Kontrolle eine Rechtsperson über das direkte oder indirekte Halten oder Kontrollieren eines ausreichenden Anteils von Aktien oder Stimmrechten jener Rechtsperson, einschließlich über Beteiligungen in Form von Inhaberaktien, letztlich steht, bei der es sich nicht um eine auf einem geregelten Markt notierte Gesellschaft handelt, die dem Gemeinschaftsrecht entsprechenden Offenlegungsanforderungen oder gleichwertigen internationalen Standards unterliegt;
-ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriterium erfüllt wird;
-  - b) die natürlichen Personen, die auf andere Weise die Kontrolle über die Geschäftsleitung einer Rechtsperson ausüben;
-- 2. bei Rechtspersonen, wie beispielsweise Stiftungen, und bei Trusts, die Gelder verwalten oder verteilen:
-  - a) sofern die künftigen Begünstigten bereits bestimmt wurden, jene natürlichen Personen, die die Begünstigten von 25% oder mehr der Zuwendungen eines Trusts oder einer Rechtsperson sind;
-  - b) sofern die Einzelpersonen, die Begünstigte des Trusts oder der Rechtsperson sind, noch nicht bestimmt wurden, die Gruppe von Personen, in deren Interesse hauptsächlich der Trust oder die Rechtsperson wirksam ist oder errichtet wurde;
-  - c) die natürlichen Personen, die eine Kontrolle über 25% oder mehr des Vermögens eines Trusts oder einer Rechtsperson ausüben.
+  - a) alle natürlichen Personen, in deren Eigentum oder unter deren Kontrolle eine juristische Person – bei der es sich nicht um eine an einem geregelten Markt notierte Gesellschaft handelt, die dem Unionsrecht entsprechenden Offenlegungspflichten oder gleichwertigen internationalen Standards, die angemessene Transparenz der Informationen über die Eigentumsverhältnisse gewährleisten, unterliegt – über das direkte oder indirekte Halten eines ausreichenden Anteils von Aktien oder Stimmrechten oder eine Beteiligung, einschließlich in Form von Inhaberaktien, oder durch andere Formen der Kontrolle letztlich steht; hält eine natürliche Person einen Aktienanteil von 25 % zuzüglich einer Aktie oder eine Beteiligung von mehr als 25 % an der Partei, so gilt dies als Hinweis auf direktes wirtschaftliches Eigentum; hält eine Gesellschaft, die von einer oder mehreren natürlichen Personen kontrolliert wird, oder halten mehrere Gesellschaften, die von derselben natürlichen Person oder denselben natürlichen Personen kontrolliert werden, einen Aktienanteil von 25 % zuzüglich einer Aktie oder eine Beteiligung von mehr als 25 % an der Partei, so gilt dies als Hinweis auf indirektes wirtschaftliches Eigentum;
+  - b) wenn nach Ausschöpfung aller Möglichkeiten und sofern keine Verdachtsmomente vorliegen, keine Person nach lit. a ermittelt worden ist oder wenn der geringste Zweifel daran besteht, dass es sich bei den ermittelten Personen um die wirtschaftlichen Eigentümer handelt, die natürlichen Personen, die der Führungsebene der juristischen Person angehören; darunter zu verstehen sind Führungskräfte oder Mitarbeiter mit ausreichendem Wissen über die Risiken, die für die juristische Person in Bezug auf Geldwäsche und Terrorismusfinanzierung bestehen, und ausreichendem Dienstalter, um Entscheidungen mit Auswirkungen auf die Risikolage treffen zu können, wobei es sich nicht notwendigerweise um ein Mitglied des Leitungsorgans der juristischen Person handeln muss;
+- 2. bei Trusts,
+  - a) den Settlor;
+  - b) den Trustee oder die Trustees;
+  - c) gegebenenfalls den Protektor;
+  - d) die Begünstigten; sofern die Einzelpersonen, die Begünstigte der Rechtsvereinbarung oder juristischen Person sind, noch bestimmt werden müssen, die Gruppe der Personen, in deren Interesse die Rechtsvereinbarung oder die juristische Person in erster Linie errichtet oder betrieben wird;
+  - e) jede sonstige natürliche Person, die den Trust durch direkte oder indirekte Eigentumsrechte oder auf andere Weise letztlich kontrolliert;
+- 3. bei juristischen Personen wie Stiftungen und bei vergleichbar vereinbarten Strukturen, die Trusts ähneln, die natürlichen Personen, die gleichwertige oder ähnliche wie die unter Z 2 genannten Funktionen innehaben.
 
 ## § 36e
-<!-- {"label":"§ 36e","id":"NOR40094851","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 36e","id":"NOR40190351","since":"2017-06-26","amended_by":"BGBl. I Nr. 10/2017"} -->
 
-§ 36e. (1) Ausgenommen im Fall des § 36b Abs. 1 Z 3 entfallen die in § 36b angeführten Pflichten zur Feststellung und Prüfung der Identität der Partei und jener des wirtschaftlichen Eigentümers, zur Einholung von Informationen über den Zweck und die angestrebte Art der Geschäftsbeziehung, zu deren Überwachung und zur Aktualisierung der Informationen, wenn die Partei
-- 1. ein Kredit- oder Finanzinstitut ist, das in den Anwendungsbereich der Richtlinie 2005/60/EG fällt,
-- 2. ein in einem Drittland ansässiges Kredit- oder Finanzinstitut ist, das dort Anforderungen unterworfen ist, die den in der Richtlinie 2005/60/EG vorgesehenen Anforderungen gleichwertig sind, und einer Aufsicht in Bezug auf deren Einhaltung unterliegt,
-- 3. eine börsennotierte Gesellschaft ist, deren Wertpapiere zum Handel auf einem geregelten Markt gemäß § 2 Z 37 Bankwesengesetz in einem oder mehreren Mitgliedstaaten zugelassen sind, oder eine börsennotierte Gesellschaft aus Drittländern ist, die gemäß einer auf Basis der Verordnungsermächtigung gemäß § 85 Abs. 10 Börsegesetz durch die FMA zu erlassenden Verordnung Offenlegungsanforderungen unterliegt, die dem Gemeinschaftsrecht entsprechen oder mit diesem vergleichbar sind,
-- 4. eine inländische Behörde ist oder
-- 5. eine sonstige Behörde oder öffentliche Einrichtung ist,
-  - a) die auf Grundlage des Vertrags über die Europäische Union, die Verträge zur Gründung der Europäischen Gemeinschaften oder des Sekundärrechts mit öffentlichen Aufgaben betraut wurde und
+§ 36e. (1) Ausgenommen in den Fällen des § 36b Abs. 1 Z 3 und Abs. 6 zweiter und dritter Satz entfallen die in § 36b angeführten Verpflichtungen des Notars, wenn sich aufgrund der von ihm vorzunehmenden Risikoanalyse einschließlich der dabei zu berücksichtigenden Risikofaktoren (§ 36a Abs. 3) und deren Bewertung insbesondere anhand der in der Anlage II zum FM-GwG dargelegten Faktoren für ein potenziell geringeres Risiko ergibt, dass bezogen auf ein konkretes Geschäft oder eine konkrete Geschäftsbeziehung nur ein geringeres Risiko der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) besteht. Dies kann insbesondere dann der Fall sein, wenn die Partei
+- 1. ein Kredit- oder Finanzinstitut, das in den Anwendungsbereich der Richtlinie (EU) 2015/849 fällt oder in einem Drittland ansässig ist, das dort gleichwertigen wie in der Richtlinie (EU) 2015/849 vorgesehenen Anforderungen und Pflichten unterworfen ist und einer Aufsicht in Bezug auf deren Einhaltung unterliegt,
+- 2. eine inländische Behörde oder
+- 3. eine sonstige Behörde oder öffentliche Einrichtung ist,
+  - a) die auf Grundlage des Vertrags über die Europäische Union, der Verträge zur Gründung der Europäischen Gemeinschaften oder des Sekundärrechts der Gemeinschaft mit öffentlichen Aufgaben betraut wurde und
   - b) deren Identität öffentlich nachprüfbar und transparent ist und zweifelsfrei feststeht und
   - c) deren Tätigkeiten und Rechnungslegungspraktiken transparent sind und
-  - d) die gegenüber einem Organ der Gemeinschaft oder den Behörden eines Mitgliedstaats rechenschaftspflichtig ist oder in Ansehung derer anderweitige Kontroll- und Gegenkontrollmechanismen zur Überprüfung ihrer Tätigkeit bestehen, oder
-- 6. eine sonstige juristische Person ist,
-  - a) die in einem Mitgliedstaat ansässig ist, der ihre Tätigkeit den Bestimmungen der Richtlinie 2005/60/EG gemäß deren Art. 4 unterstellt hat, und die gemäß deren Art. 37 Abs. 3 der Aufsicht durch die zuständigen Behörden unterliegt, wobei die Nichteinhaltung der Anforderungen der Richtlinie wirksame, verhältnismäßige und abschreckende Sanktionen nach sich zieht, und
-  - b) deren Identität öffentlich nachprüfbar und transparent ist und zweifelsfrei feststeht und
-  - c) die nach einzelstaatlichem Recht für die Aufnahme des Finanzgeschäfts zwingend einer Genehmigung bedarf, welche bei mangelnder Zuverlässigkeit und fachlicher Eignung der die Geschäfte führenden natürlichen Personen oder der wirtschaftlichen Eigentümer verweigert werden kann und die einer umfassenden Aufsicht (einschließlich von eingehenden Prüfungen vor Ort) durch die zuständigen Behörden unterliegt, oder
-- 7. eine Zweigniederlassung einer unter Z 6 fallenden Person ist, wenn und soweit der Mitgliedstaat auch die Tätigkeit dieser Zweigniederlassung den Bestimmungen der Richtlinie 2005/60/EG unterstellt hat.
-(2) Der Notar hat aber jedenfalls ausreichende Informationen zu sammeln, um verlässlich feststellen zu können, dass die Ausnahmebestimmung auf die Partei Anwendung findet.
+  - d) die gegenüber einem Organ der Gemeinschaft oder den Behörden eines Mitgliedstaats rechenschaftspflichtig ist oder für die anderweitige Kontroll- und Gegenkontrollmechanismen zur Überprüfung ihrer Tätigkeit bestehen.
+(2) Vor der Anwendung vereinfachter Sorgfaltspflichten im Sinn von Abs. 1 hat sich der Notar durch geeignete Maßnahmen in angemessener Weise davon zu vergewissern, dass das konkrete Geschäft oder die konkrete Geschäftsbeziehung tatsächlich mit einem geringeren Risiko der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) verbunden ist. Ist dies nicht oder nicht hinreichend möglich, so dürfen die vereinfachten Sorgfaltspflichten nicht angewendet werden.
+(3) Auch in den Fällen, in denen berechtigterweise vereinfachte Sorgfaltspflichten angewendet wurden, hat der Notar die Transaktion und die Geschäftsbeziehung in ausreichendem Maß zu überwachen, um die Aufdeckung ungewöhnlicher oder verdächtiger Transaktionen zu ermöglichen.
 
 ## § 36f
-<!-- {"label":"§ 36f","id":"NOR40094852","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 36f","id":"NOR40190352","since":"2017-06-26","amended_by":"BGBl. I Nr. 10/2017"} -->
 
-§ 36f. (1) Bei Vorliegen eines der in § 36a Abs. 1 angeführten Geschäfte hat der Notar im Rahmen seiner Identifizierungspflicht zu prüfen, ob die Partei eine in einem anderen Mitgliedstaat oder in einem Drittstaat ansässige politisch exponierte Person im Sinne von Abs. 2 ist. Zu diesem Zweck muss er über angemessene, risikobasierte Verfahren verfügen, an Hand derer dies bestimmt werden kann.
-(2) Politisch exponierte Personen sind
-- 1. natürliche Personen, die folgende öffentliche Ämter auf nationaler Ebene, Gemeinschaftsebene oder internationaler Ebene ausüben oder innerhalb des letzten Jahres ausgeübt haben:
-  - a) Staatschefs, Regierungschefs, Minister, stellvertretende Minister und Staatssekretäre,
-  - b) Parlamentsmitglieder,
-  - c) Mitglieder von obersten Gerichten, Verfassungsgerichten oder sonstigen hochrangigen Institutionen der Justiz, gegen deren Entscheidungen, von außergewöhnlichen Umständen abgesehen, kein Rechtsmittel eingelegt werden kann, es sei denn, sie nehmen nur mittlere oder niedrigere Funktionen wahr,
-  - d) Mitglieder der Rechnungshöfe oder Vorstände von Zentralbanken, es sei denn, sie nehmen nur mittlere oder niedrigere Funktionen wahr,
-  - e) Botschafter, Geschäftsträger und hochrangige Offiziere der Streitkräfte (insbesondere im Rang eines Generals oder Admirals), es sei denn, sie nehmen nur mittlere oder niedrigere Funktionen wahr, oder
-  - f) Mitglieder der Verwaltungs-, Leitungs- oder Aufsichtsorgane staatlicher Unternehmen, es sei denn, sie nehmen nur mittlere oder niedrigere Funktionen wahr,
-- 2. der Ehepartner oder die Ehepartnerin beziehungsweise bei Gleichstellung im einzelstaatlichen Recht der Lebensgefährte oder die Lebensgefährtin, die Kinder und deren Ehepartner oder Ehepartnerinnen beziehungsweise Lebengefährten oder Lebensgefährtinnen sowie die Eltern der in Z 1 genannten Person oder
-- 3. natürliche Personen, die bekanntermaßen mit einer in Z 1 genannten Person gemeinsam wirtschaftlicher Eigentümer (§ 36d) von Rechtspersonen oder Rechtsvereinbarungen sind oder mit dieser Person sonstige enge Geschäftsbeziehungen unterhalten, sowie natürliche Personen, die alleinige wirtschaftliche Eigentümer (§ 36d) von Rechtspersonen oder Rechtsvereinbarungen sind, die bekanntermaßen tatsächlich zum Nutzen einer in Z 1 genannten Person errichtet wurde.
-(3) Ein Auftragsverhältnis mit einer in einem anderen Mitgliedstaat oder in einem Drittstaat ansässigen politisch exponierten Person darf nur nach vorheriger Zustimmung eines Notars oder Notariatssubstituten eingegangen werden. Ist die Partei oder der wirtschaftliche Eigentümer eine in einem anderen Mitgliedstaat oder in einem Drittstaat ansässige, politisch exponierte Person, so hat der Notar angemessene Maßnahmen zu ergreifen, um die Herkunft der Mittel zu prüfen, die im Rahmen der Geschäftsbeziehung oder der Transaktion eingesetzt werden, und die Geschäftsbeziehung einer verstärkten fortlaufenden Überwachung zu unterziehen.
+§ 36f. (1) Bei Vorliegen eines der in § 36a Abs. 1 angeführten Geschäfte hat der Notar im Rahmen seiner Identifizierungspflicht zu prüfen, ob die Partei eine politisch exponierte Person im Sinne von Abs. 2, ein Familienmitglied einer solchen Person (Abs. 3) oder eine einer solchen Person bekanntermaßen nahestehende Person (Abs. 4) ist. Zu diesem Zweck muss er über angemessene, risikobasierte Verfahren verfügen, an Hand derer dies bestimmt werden kann.
+(2) Politisch exponierte Personen sind natürliche Personen, die wichtige öffentliche Ämter ausüben oder ausgeübt haben; dazu zählen insbesondere:
+- 1. Staatschefs, Regierungschefs, Minister, stellvertretende Minister und Staatssekretäre; im Inland betrifft dies insbesondere den Bundespräsidenten, den Bundeskanzler und die Mitglieder der Bundesregierung und der Landesregierungen;
+- 2. Parlamentsabgeordnete oder Mitglieder vergleichbarer Gesetzgebungsorgane; im Inland betrifft dies insbesondere die Abgeordneten des Nationalrates und des Bundesrates;
+- 3. Mitglieder der Führungsgremien politischer Parteien; im Inland betrifft dies insbesondere Mitglieder der Führungsgremien von im Nationalrat vertretenen politischen Parteien;
+- 4. Mitglieder von obersten Gerichtshöfen, Verfassungsgerichtshöfen oder sonstigen hohen Gerichten, gegen deren Entscheidungen, von außergewöhnlichen Umständen abgesehen, kein Rechtsmittel mehr eingelegt werden kann; im Inland betrifft dies insbesondere Richter des Verfassungsgerichtshofs, des Verwaltungsgerichtshofs und des Obersten Gerichtshofs;
+- 5. Mitglieder von Rechnungshöfen oder der Leitungsorgane von Zentralbanken; im Inland betrifft dies insbesondere den Präsidenten des Rechnungshofs sowie die Direktoren der Landesrechnungshöfe und Mitglieder des Direktoriums der Oesterreichischen Nationalbank;
+- 6. Botschafter, Geschäftsträger und hochrangige Offiziere der Streitkräfte; im Inland sind hochrangige Offiziere der Streitkräfte insbesondere Militärpersonen ab dem Dienstgrad Generalleutnant;
+- 7. Mitglieder der Verwaltungs-, Leitungs- oder Aufsichtsorgane staatseigener Unternehmen; im Inland betrifft dies insbesondere Unternehmen, bei denen der Bund oder ein Bundesland mit mindestens 50 % des Stamm-, Grund- oder Eigenkapitals beteiligt ist oder die der Bund oder ein Bundesland allein betreibt oder die der Bund oder ein Bundesland durch finanzielle oder sonstige wirtschaftliche oder tatsächliche Maßnahmen tatsächlich beherrscht;
+- 8. Direktoren, stellvertretende Direktoren und Mitglieder des Leitungsorgans oder eine vergleichbare Funktion bei einer internationalen Organisation.
+Keine der unter Z 1 bis 8 angeführten öffentlichen Funktionen umfasst Funktionsträger mittleren oder niedrigeren Ranges.
+(3) Familienmitglieder politisch exponierter Personen sind insbesondere:
+- 1. der Ehegatte einer politisch exponierten Person, eine dem Ehegatten einer politisch exponierten Person gleichgestellte Person oder der Lebensgefährte im Sinn von § 72 Abs. 2 StGB;
+- 2. die Kinder (einschließlich Wahl- und Pflegekinder) einer politisch exponierten Person und deren Ehegatten, den Ehegatten gleichgestellte Personen oder Lebensgefährten im Sinn von § 72 Abs. 2 StGB;
+- 3. die Eltern einer politisch exponierten Person.
+(4) Politisch exponierten Personen bekanntermaßen nahestehende Personen sind
+- 1. natürliche Personen, die bekanntermaßen gemeinsam mit einer politisch exponierten Person wirtschaftliche Eigentümer von juristischen Personen oder vergleichbar vereinbarten Strukturen sind oder sonstige enge Geschäftsbeziehungen zu einer politisch exponierten Person unterhalten, oder
+- 2. natürliche Personen, die alleiniger wirtschaftlicher Eigentümer einer juristischen Person oder einer vergleichbar vereinbarten Struktur sind, welche bekanntermaßen de facto zugunsten einer politisch exponierten Person errichtet wurde.
+(5) Ein Auftragsverhältnis mit einer politisch exponierten Person darf nur nach vorheriger Zustimmung eines Notars oder Notariatssubstituten eingegangen werden. Ist die Partei oder der wirtschaftliche Eigentümer eine politisch exponierte Person, so hat der Notar angemessene Maßnahmen zu ergreifen, um die Herkunft der Mittel zu prüfen, die im Rahmen der Geschäftsbeziehung oder der Transaktion eingesetzt werden, und die Geschäftsbeziehung einer verstärkten fortlaufenden Überwachung zu unterziehen. Eine entsprechende Verpflichtung des Notars besteht auch dann, wenn die Partei oder der wirtschaftliche Eigentümer innerhalb der letzten zwölf Monate vor Anknüpfung der Geschäftsbeziehung eine politisch exponierte Person war.
+(6) Abs. 5 erster und zweiter Satz gilt entsprechend für Familienmitglieder politisch exponierter Personen und für politisch exponierten Personen bekanntermaßen nahestehende Personen.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40118673","since":"2010-07-01","amended_by":"BGBl. I Nr. 38/2010"} -->
@@ -540,7 +544,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 (3) Elektronische Beilagen, deren Inhalt von den Parteien zum Bestandteil ihrer Erklärungen in der elektronisch errichteten Notariatsurkunde gemacht werden sollen, sind von den Beteiligten sowie den etwa zugezogenen Zeugen, sofern diese nach den Bestimmungen dieses Gesetzes zur Unterfertigung berufen sind, und sodann vom Notar mit dieser gemeinsam wie eine Notariatsurkunde elektronisch zu unterzeichnen (§ 47 Abs. 3) oder der bereits errichteten Notariatsurkunde beizufügen, indem sie mit dieser gemeinsam elektronisch unterzeichnet werden. Andere elektronische Beilagen sind gemeinsam mit der Notariatsurkunde aufzubewahren.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40190354","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
+<!-- {"label":"§ 49","id":"NOR40190367","since":"2017-06-26","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 49. (1) In der Regel werden die nicht elektronisch errichteten Notariatsurkunden in Urschrift, und zwar von demjenigen Notare aufbewahrt, der sie aufgenommen hat. Statt der Urschriften erhalten die Parteien Ausfertigungen. Bei elektronisch errichteten Notariatsurkunden sind den Parteien beglaubigte Ausdrucke auszufolgen.
 (2) Die Fälle, in welchen die Herausgabe der Urschrift der nicht elektronisch errichteten Notariatsurkunde stattfindet, sind in diesem Gesetz bestimmt. Außer den in diesem Gesetz angeführten Fällen darf ein Zugriff auf die vom Notar nach § 110 Abs. 3 im Urkundenarchiv des österreichischen Notariats nach § 140e zu speichernden Urkunden nur über gerichtlichen Auftrag dem Gericht oder über Auftrag der Notariatskammer dieser ermöglicht werden.
@@ -1740,9 +1744,9 @@ anzugeben. Der registrierende Notar oder Rechtsanwalt hat den Vollmachtgeber, Ve
 (2) Zur Beaufsichtigung der Notare in ihrem ämtlichen Wirken und standesmäßigem Verhalten sind zunächst die Notariatskammern berufen.
 
 ## § 154
-<!-- {"label":"§ 154","id":"NOR40114736","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+<!-- {"label":"§ 154","id":"NOR40190360","since":"2017-06-26","amended_by":"BGBl. I Nr. 10/2017"} -->
 
-§. 154. (1) Die Notariatskammer ist verpflichtet, in die Akten, Geschäftsregister, Bücher, Verzeichnisse und Sammlungen (§§ 112 Abs. 4, 115 und 116) der Notare ihres Sprengels zur Überprüfung ihrer Geschäftstätigkeit von Zeit zu Zeit Einsicht zu nehmen (Revision). Dabei ist auch zu überwachen, ob die Notare die Bestimmungen einhalten, die der Verhinderung oder der Bekämpfung der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) dienen. Die Revision ist durch Kollegiumsmitglieder durchzuführen, die Notare sind und von der Notariatskammer für drei Jahre bestellt werden; diese können jedoch zu ihrer Unterstützung eine geeignete fachkundige Person beiziehen, die entweder einer beruflichen Verschwiegenheitspflicht unterliegt oder die von der Notariatskammer hiezu bestellt wurde und sich gegenüber der Notariatskammer ausdrücklich zur Einhaltung der notwendigen Verschwiegenheit über die Revisionstätigkeit verpflichtet hat.
+§. 154. (1) Die Notariatskammer ist verpflichtet, in die Akten, Geschäftsregister, Bücher, Verzeichnisse und Sammlungen (§§ 112 Abs. 4, 115 und 116) der Notare ihres Sprengels zur Überprüfung ihrer Geschäftstätigkeit von Zeit zu Zeit Einsicht zu nehmen (Revision). Dabei ist auch zu überwachen, ob die Notare die Bestimmungen einhalten, die der Verhinderung oder der Bekämpfung der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) dienen; die auf Unionsebene, innerstaatlicher Ebene und auf Ebene der Notare ermittelten Risiken von Geldwäscherei (§ 165 StGB) und Terrorismusfinanzierung (§ 278d StGB) sind dabei besonders zu berücksichtigen. Die Revision ist durch Kollegiumsmitglieder durchzuführen, die Notare sind und von der Notariatskammer für drei Jahre bestellt werden; diese können jedoch zu ihrer Unterstützung eine geeignete fachkundige Person beiziehen, die entweder einer beruflichen Verschwiegenheitspflicht unterliegt oder die von der Notariatskammer hiezu bestellt wurde und sich gegenüber der Notariatskammer ausdrücklich zur Einhaltung der notwendigen Verschwiegenheit über die Revisionstätigkeit verpflichtet hat.
 (2) Fällt der Notariatskammer im Rahmen der Revision oder bei anderer Gelegenheit ein Mangel auf, hat sie den Notaren eine angemessene Erinnerung zu erteilen. Ist der Mangel auf eine Standespflichtverletzung zurückzuführen, so ist nach den §§ 155 ff vorzugehen. Stößt die Notariatskammer auf Tatsachen, die mit Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) zusammenhängen, so gilt insoweit auch § 36c Abs. 1.
 (3) Die Österreichische Notariatskammer hat dem Bundesminister für Justiz jährlich bis zum 31. März des Folgejahres eine nach Kammersprengeln geordnete Gesamtübersicht über anhängige und abgeschlossene Verfahren wegen Standespflichtverletzungen zu übermitteln, in denen dem Notar ein Verstoß gegen die Bestimmungen angelastet wird, die der Verhinderung oder Bekämpfung der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) dienen. Bei den bereits abgeschlossenen Verfahren ist auch über deren Ausgang zu berichten.
 (4) Der Präsident des zuständigen Landesgerichts am Sitz der Notariatskammer ist berechtigt, wenn ein gegründetes Bedenken gegen die Ordnungsgemäßheit der Geschäftsführung eines Notars im Sprengel der Kammer entsteht, die Kammer darauf aufmerksam zu machen und, falls die Bedenken nicht innerhalb von vier Wochen beseitigt sind, selbst oder durch einen abgeordneten Richter unter Beiziehung eines von der Notariatskammer namhaft gemachten Notars die Akten des Notars zu untersuchen und je nach dem Ergebnis der Revision die notwendigen Verfügungen zu treffen. Von dem Ergebnis der Untersuchung ist der Notariatskammer Mitteilung zu machen. § 36c Abs. 1 gilt sinngemäß.
@@ -1775,11 +1779,11 @@ begeht eine Standespflichtverletzung.
 (2) Die örtliche Zuständigkeit des Disziplinargerichtes und der Notariatskammer richtet sich nach dem Amtssitz des beschuldigten Notars oder dem Dienstort des beschuldigten Notariatskandidaten zum Zeitpunkt der Einleitung des Verfahrens.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR40114737","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+<!-- {"label":"§ 158","id":"NOR40190361","since":"2017-06-26","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 158. (1) Disziplinarvergehen sind mit einer der folgenden Disziplinarstrafen zu ahnden:
 - 1. schriftlicher Verweis,
-- 2. Geldbuße bis 50 000 Euro,
+- 2. Geldbuße bis 50 000 Euro; handelt es sich um einen schwerwiegenden, wiederholten oder systematischen Verstoß gegen die Bestimmungen der Notariatsordnung, die der Verhinderung oder Bekämpfung der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) dienen, Geldbuße bis 1 000 000 Euro,
 - 3. Suspension vom Amt in der Dauer von höchstens einem Jahr,
 - 4. Entsetzung vom Amt.
 (2) Durch die Suspension wird dem Notar auch die berufsmäßige Besorgung der im § 5 bezeichneten Geschäfte untersagt.
@@ -1791,10 +1795,11 @@ begeht eine Standespflichtverletzung.
 - 3. schriftliche Rüge in Verbindung mit einer Geldbuße bis 10 000 Euro.
 
 ## § 159
-<!-- {"label":"§ 159","id":"NOR40015838","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 159","id":"NOR40190362","since":"2017-06-26","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 159. (1) Die Strafe ist nach der Größe der Pflichtverletzung und der Größe des verursachten oder bevorstehenden Schadens zu bemessen. Namentlich ist auf deren Vorsätzlichkeit, das Maß der Fahrlässigkeit, auf den Einfluß, welchen die Pflichtverletzung auf die Kraft der aufgenommenen Notariatsurkunden und die fernere Vertrauenswürdigkeit des Notars zu üben geeignet ist, und auf den Umstand Rücksicht zu nehmen, ob der Notar bereits mit geringeren Strafen erfolglos belegt worden sei.
 (2) Die Geldbußen fließen dem Notariatskollegium zu, dem der Verurteilte zum Zeitpunkt der Einleitung des Verfahrens angehört hat.
+(3) In den Fällen einer rechtskräftigen Verurteilung wegen eines Verstoßes gegen eine Bestimmung, die der Verhinderung oder Bekämpfung der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) dient, hat die Notariatskammer Art und Wesen des Verstoßes, die Identität des Notars und die über diesen verhängte Disziplinar- oder Ordnungsstrafe unverzüglich und allgemein zugänglich auf der Website der Österreichischen Notariatskammer bekanntzumachen und diese Veröffentlichung für einen Zeitraum von zumindest fünf Jahren bereitzustellen. Die Bekanntmachung der Identität des Notars hat zu unterbleiben, wenn die Notariatskammer nach einer fallbezogenen Prüfung zum Ergebnis gelangt, dass eine solche Veröffentlichung unverhältnismäßig wäre. Diesfalls hat eine Bekanntmachung in anonymisierter Form unter sinngemäßer Anwendung des § 15 Abs. 4 OGH-Gesetz zu erfolgen, soweit sich nicht auch eine solche anonymisierte Veröffentlichung wegen der Geringfügigkeit der verhängten Disziplinarstrafe als unverhältnismäßig erweisen würde.
 
 ## § 160
 <!-- {"label":"§ 160","id":"NOR40154379","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
