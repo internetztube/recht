@@ -395,7 +395,7 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren – zusätzlich zu den Änderungen nach Abs. 1 – jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40192714","since":"2017-06-01","amended_by":"BGBl. I Nr. 60/2017"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40195871","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes.
@@ -519,10 +519,8 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 | III. Pauschalgebühren im Rechtsmittelverfahren dritter Instanz für Revisionsrekurse von Gläubigern gegen Entscheidungen nach Z II | 126 Euro |
 **Anmerkungen**
 1. Protokolle, wenn sie die Stelle einer Eingabe vertreten, unterliegen der Eingabengebühr nach Tarifpost 5 Z I.
-1a. Die Pauschalgebühr nach Z I lit. b ist für jeden Schriftsatz eines Gläubigers zu entrichten, der eine Forderungsanmeldung enthält; dies gilt auch für Schriftsätze, mit denen eine bereits angemeldete Forderung erhöht werden soll. Gläubiger von Unterhaltsforderungen minderjähriger Kinder trifft keine Gebührenpflicht nach Tarifpost 5 Z I lit. b.
-2. Neben den Eingabengebühren nach Tarifpost 5 sind mit Ausnahme der in den Tarifposten 6 und 12a1 angeführten Gebühren keine weiteren Gerichtsgebühren zu entrichten.
-_________________
-1 (Anm.: Art. 1 Z 34a der Novelle BGBl. I Nr. 156/2015 lautet: „In der Tarifpost 5 wird in der Anmerkung 8 die Wendung „in den Tarifposten 6 und 12a“ durch die Wendung „in der Tarifpost 6“ ersetzt.“. Die Anweisung konnte nicht durchgeführt werden.)
+1a. Die Pauschalgebühr nach Z I lit. b ist für jeden Schriftsatz eines Gläubigers zu entrichten, der eine Forderungsanmeldung enthält; dies gilt auch für Schriftsätze, mit denen eine bereits angemeldete Forderung erhöht werden soll. Gläubiger von Unterhaltsforderungen minderjähriger Kinder trifft keine Gebührenpflicht nach Tarifpost 5 Z I lit. b. Für die Anmeldung einer Forderung nach § 220d Abs. 4 IO im Zuge einer Abstimmung über eine Zusicherung gemäß Art. 36 Abs. 5 EuInsVO ist keine Gebühr nach Z I lit. b zu entrichten.
+2. Neben den Eingabengebühren nach Tarifpost 5 sind mit Ausnahme der in der Tarifpost 6 angeführten Gebühren keine weiteren Gerichtsgebühren zu entrichten.
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 6 | I. Pauschalgebühr: |
 | a) für das Insolvenzverfahren im Falle der Beendigung durch Schlussverteilung, der Beendigung durch gerichtliche Bestätigung des Sanierungs- oder Zahlungsplans, der Beendigung durch Einleitung des Abschöpfungsverfahrens oder der Beendigung mit Einverständnis der Gläubiger; | 15 vH der Entlohnung des Insolvenzverwalters nach §§ 82 bis 82c IO, mindestens jedoch 423 Euro |
