@@ -476,12 +476,12 @@ Haben dritte Personen an Sachen, die zurückzustellen sind, unanfechtbare Rechte
 Gegen den Anfechtungsanspruch kann eine Forderung an den Schuldner nicht aufgerechnet werden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40118434","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 43","id":"NOR40193971","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Geltendmachung des Anfechtungsrechtes.**
 **§ 43.**
 (1) Die Anfechtung kann durch Klage oder Einrede geltend gemacht werden.
-(2) Die Anfechtung durch Klage muß bei sonstigem Erlöschen des Anspruches binnen Jahresfrist nach der Eröffnung des Insolvenzverfahrens geltend gemacht werden. Die Frist ist ab Annahme eines Sanierungsplanvorschlags bis zum Eintritt der Rechtskraft des Beschlusses, mit dem die Bestätigung versagt wird, gehemmt.
+(2) Die Anfechtung durch Klage muß bei sonstigem Erlöschen des Anspruches binnen Jahresfrist nach der Eröffnung des Insolvenzverfahrens geltend gemacht werden. Die Frist ist ab Annahme eines Sanierungsplanvorschlags bis zum Eintritt der Rechtskraft des Beschlusses, mit dem die Bestätigung versagt wird, gehemmt. Die Jahresfrist verlängert sich, wenn Insolvenzverwalter und Anfechtungsgegner dies vereinbaren. Die Verlängerung darf nur einmal vereinbart werden und darf drei Monate nicht übersteigen.
 (3) Der Anfechtungsberechtigte kann beim Prozeßgericht um die Anmerkung der Klage bei den bücherlichen Einlagen ansuchen, bei denen die Durchführung des Anfechtungsanspruches Eintragungen erfordert.
 (4) Diese Anmerkung hat zur Folge, daß das Urteil über die Anfechtungsklage auch gegen Personen wirkt, die nach der Anmerkung bücherliche Rechte erworben haben.
 (5) Soweit das Anfechtungsrecht vom Insolvenzverwalter oder von den Insolvenzgläubigern nach § 189 ausgeübt wird, ist das Insolvenzgericht zur Verhandlung und Entscheidung über Anfechtungsklagen ausschließlich zuständig; dies gilt nicht, wenn der Insolvenzverwalter in einen anhängigen Rechtsstreit eintritt (§ 37 Abs. 3).
@@ -639,7 +639,7 @@ Als Insolvenzforderungen können nicht geltend gemacht werden:
 Durch die Bestimmungen der §§ 59 bis 61 werden die rechtlichen Folgen der Aufhebung des Insolvenzverfahrens durch Sanierungsplan nicht berührt.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40117927","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 63","id":"NOR40193972","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Zweiter Teil**
 **Insolvenzverfahren**
@@ -649,9 +649,15 @@ Durch die Bestimmungen der §§ 59 bis 61 werden die rechtlichen Folgen der Aufh
 **Gerichtsbarkeit im Insolvenzverfahren**
 **Zuständigkeit.**
 **§ 63.**
-(1) Für das Insolvenzverfahren ist der Gerichtshof erster Instanz (Insolvenzgericht) zuständig, in dessen Sprengel der Schuldner sein Unternehmen betreibt oder mangels eines solchen seinen gewöhnlichen Aufenthalt hat.
+(1) Für das Insolvenzverfahren ist der Gerichtshof erster Instanz (Insolvenzgericht) zuständig, in dessen Sprengel der Schuldner im Zeitpunkt der Antragstellung sein Unternehmen betreibt oder mangels eines solchen seinen gewöhnlichen Aufenthalt hat.
 (2) Betreibt der Schuldner im Inland kein Unternehmen und hat er im Inland keinen gewöhnlichen Aufenthalt, so ist der Gerichtshof erster Instanz zuständig, in dessen Sprengel sich eine Niederlassung, mangels einer solchen Vermögen des Schuldners befindet.
 (3) Sind mehrere Gerichte zuständig, so entscheidet das Zuvorkommen mit der Eröffnung des Insolvenzverfahrens.
+
+## § 63a
+<!-- {"label":"§ 63a","id":"NOR40193980","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
+
+**Zuständigkeit für insolvenznahe Verfahren**
+§ 63a. Das Insolvenzgericht ist für Klagen, die unmittelbar aus dem Insolvenzverfahren hervorgehen und in engem Zusammenhang damit stehen, sowie für andere zivil- oder unternehmensrechtliche Klagen, die mit jenen im Zusammenhang stehen, ausschließlich zuständig. Dies gilt nicht, wenn der Insolvenzverwalter in einen anhängigen Rechtsstreit eintritt.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40118446","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
@@ -687,9 +693,11 @@ Soll gleichzeitig mit der Eröffnung des Insolvenzverfahrens über das Vermögen
 (3) Bei der Prüfung, ob rechnerische Überschuldung vorliegt, sind Verbindlichkeiten auch solche aus Eigenkapital ersetzenden Leistungen dann nicht zu berücksichtigen, wenn der Gläubiger erklärt, dass er Befriedigung erst nach Beseitigung eines negativen Eigenkapitals (§ 225 Abs. 1 HGB) oder im Fall der Liquidation nach Befriedigung aller Gläubiger begehrt und dass wegen dieser Verbindlichkeiten kein Insolvenzverfahren eröffnet zu werden braucht.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40118449","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 68","id":"NOR40193973","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
 
-§ 68. Nach der Auflösung einer juristischen Person oder einer eingetragenen Personengesellschaft ist die Eröffnung eines Insolvenzverfahrens zulässig, solange das Vermögen nicht verteilt ist.
+**Aufgelöste juristische Person**
+§ 68. (1) Nach der Auflösung einer juristischen Person oder einer eingetragenen Personengesellschaft ist die Eröffnung eines Insolvenzverfahrens zulässig, solange das Vermögen nicht verteilt ist.
+(2) Wird ein Insolvenzverfahren über das Vermögen einer aufgelösten juristischen Person oder eingetragenen Personengesellschaft nicht eröffnet, weil das Vermögen bereits verteilt wurde, so sind dieser Beschluss und der Eintritt der Rechtskraft dieses Beschlusses öffentlich bekanntzumachen.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR40152096","since":"2013-07-01","amended_by":"BGBl. I Nr. 109/2013"} -->
@@ -794,33 +802,35 @@ Soll gleichzeitig mit der Eröffnung des Insolvenzverfahrens über das Vermögen
 § 72d. Neben den organschaftlichen Vertretern ist auch ein Gesellschafter, dessen Anteil an der Gesellschaft mehr als 50 % beträgt, zur Leistung eines Kostenvorschusses verpflichtet. Die §§ 72 bis 72c gelten für diesen Gesellschafter entsprechend.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40118455","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 73","id":"NOR40193974","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Dritter Unterabschnitt**
 **Verfügungen des Gerichts**
 **Einstweilige Vorkehrungen**
 § 73. (1) Wenn das Insolvenzverfahren nicht sofort eröffnet werden kann und der Antrag nicht offenbar unbegründet ist, hat das Insolvenzgericht zur Sicherung der Masse, insbesondere zur Unterbindung anfechtbarer Rechtshandlungen und zur Sicherung der Fortführung eines Unternehmens dienliche einstweilige Vorkehrungen nach Erhebungen anzuordnen.
-(2) Dem Schuldner können insbesondere Rechtshandlungen, die nicht zum gewöhnlichen Unternehmensbetrieb gehören, das Veräußern oder Belasten von Liegenschaften, das Bestellen von Absonderungsrechten, das Eingehen von Bürgschaften und unentgeltliche Verfügungen überhaupt oder doch ohne Zustimmung des Richters oder eines von ihm bestellten einstweiligen Verwalters verboten werden.
+(2) Dem Schuldner können insbesondere Rechtshandlungen, die nicht zum gewöhnlichen Unternehmensbetrieb gehören, das Veräußern oder Belasten von Liegenschaften, das Bestellen von Absonderungsrechten, das Eingehen von Bürgschaften und unentgeltliche Verfügungen überhaupt oder doch ohne Zustimmung des Richters oder eines von ihm bestellten einstweiligen Verwalters verboten werden. Die Bestellung eines einstweiligen Verwalters und seine Befugnisse sind öffentlich bekanntzumachen; § 74 Abs. 2 Z 6 ist anzuwenden. Die Eintragung in der Insolvenzdatei ist nach Eintritt der Rechtskraft des Beschlusses, mit dem der Antrag auf Eröffnung eines Insolvenzverfahrens abgewiesen wird, zu löschen.
 (3) Einstweilige Vorkehrungen sind in den öffentlichen Büchern und Registern anzumerken. Entgegenstehende Rechtshandlungen sind den Gläubigern gegenüber unwirksam, wenn der Dritte das Verbot kannte oder kennen mußte oder wenn er selbst die Eröffnung des Insolvenzverfahrens beantragt hat.
 (4) Einstweilige Vorkehrungen sind aufzuheben, wenn das Insolvenzverfahren nicht eröffnet wird oder wenn sich die Verhältnisse sonst so geändert haben, daß es ihrer nicht mehr bedarf. Sie erlöschen mit der Eröffnung des Insolvenzverfahrens, soweit sie das Gericht nicht als Sicherungsmaßnahmen (§ 78) aufrechterhält.
 (5) Über Rekurse gegen Beschlüsse, mit denen einstweilige Vorkehrungen angeordnet, geändert oder aufgehoben werden, entscheidet das Gericht zweiter Instanz endgültig.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40117934","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 74","id":"NOR40193975","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Bekanntmachung der Eröffnung des Insolvenzverfahrens.**
 **§ 74.**
 (1) Die Eröffnung des Insolvenzverfahrens ist durch ein Edikt öffentlich bekanntzumachen, wobei das Verfahren ausdrücklich entweder als Konkursverfahren oder als Sanierungsverfahren zu bezeichnen ist.
 (2) Das Edikt hat zu enthalten:
-- 1. Bezeichnung des Gerichtes;
-- 2. Namen (Firma) und Wohnort des Schuldners sowie Sitz des Unternehmens (der Niederlassung), gegebenenfalls die Firmenbuchnummer, die ZVR-Zahl und das Geburtsdatum;
-- 3. Namen, Anschrift, Telefon- und Telefaxnummer sowie E-Mail-Adresse des Insolvenzverwalters und, wenn eine juristische Person bestellt wurde, der Person, die sie bei Ausübung der Insolvenzverwaltung vertritt;
-- 3a. ob dem Schuldner die Eigenverwaltung zusteht;
-- 4. Ort, Zeit und Zweck der ersten Gläubigerversammlung mit der Aufforderung an die Gläubiger, die Belege für die Glaubhaftmachung ihrer Forderungen mitzubringen;
-- 5. die Aufforderung an die Insolvenzgläubiger, ihre Forderungen innerhalb einer bestimmten Frist anzumelden;
-- 5a. die Aufforderung an die Aussonderungsberechtigten und Absonderungsgläubiger an einer Forderung auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion, ihre Aussonderungs- oder Absonderungsrechte innerhalb der Anmeldungsfrist geltend zu machen;
-- 6. eine kurze Belehrung über die Folgen einer Versäumung der Anmeldungsfrist;
-- 7. Ort und Zeit der allgemeinen Prüfungstagsatzung.
+- 1. das Datum der Eröffnung des Insolvenzverfahrens,
+- 2. das Gericht, das das Insolvenzverfahren eröffnet hat, und das Aktenzeichen des Verfahrens,
+- 3. die Art des eröffneten Insolvenzverfahrens,
+- 4. bei einer eingetragenen Personengesellschaft oder einer juristischen Person die Firma, gegebenenfalls frühere Firmen, die Firmenbuchnummer oder ZVR-Zahl, den Sitz und, sofern davon abweichend, die Geschäftsanschrift des Schuldners sowie die Anschriften der Niederlassungen,
+- 5. bei einer natürlichen Person den Namen, die Wohn- und Geschäftsanschrift und das Geburtsdatum des Schuldners, gegebenenfalls die Firma und Firmenbuchnummer und frühere Namen sowie, falls die Anschrift geschützt ist, den Geburtsort des Schuldners,
+- 6. den Namen, die Anschrift, die Telefonnummer und die E-Mail-Adresse des Insolvenzverwalters und, wenn eine juristische Person bestellt wurde, der Person, die sie bei Ausübung der Insolvenzverwaltung vertritt, und ob dem Schuldner die Eigenverwaltung zusteht,
+- 7. den Ort, die Zeit und den Zweck der ersten Gläubigerversammlung mit der Aufforderung an die Gläubiger, die Belege für die Glaubhaftmachung ihrer Forderungen mitzubringen,
+- 8. die Frist für die Anmeldung der Forderungen und die Aufforderung an die Insolvenzgläubiger, ihre Forderungen innerhalb dieser Frist anzumelden,
+- 9. die Aufforderung an die Aussonderungsberechtigten und Absonderungsgläubiger an einer Forderung auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion, ihre Aussonderungs- oder Absonderungsrechte innerhalb der Anmeldungsfrist geltend zu machen,
+- 10. eine kurze Belehrung über die Folgen einer Versäumung der Anmeldungsfrist und
+- 11. den Ort und die Zeit der allgemeinen Prüfungstagsatzung.
 (3) Die erste Gläubigerversammlung ist in der Regel nicht über 14 Tage, die allgemeine Prüfungstagsatzung in der Regel auf 60 bis 90 Tage nach der Eröffnung des Insolvenzverfahrens und die Anmeldungsfrist in der Regel auf 14 Tage vor der allgemeinen Prüfungstagsatzung anzuordnen.
 
 ## § 75
@@ -945,10 +955,10 @@ Das Insolvenzgericht hat zu veranlassen, daß die Eröffnung des Insolvenzverfah
 - 2. ob ein Sanierungsplan dem gemeinsamen Interesse der Insolvenzgläubiger entspricht und ob dessen Erfüllung voraussichtlich möglich sein wird.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40117939","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 82","id":"NOR40193976","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Entlohnung des Insolvenzverwalters**
-§ 82. (1) Der Insolvenzverwalter hat Anspruch auf eine Entlohnung zuzüglich Umsatzsteuer sowie auf Ersatz seiner Barauslagen. Die Entlohnung beträgt in der Regel
+§ 82. (1) Der Insolvenzverwalter hat Anspruch auf eine Entlohnung zuzüglich Umsatzsteuer sowie auf Ersatz seiner Barauslagen. Die Entlohnung beträgt in der Regel 3 000 Euro zuzüglich
 - von den ersten 22 000 Euro der Bemessungsgrundlage 20%,
 - von dem Mehrbetrag bis zu 100 000 Euro 15%,
 - von dem Mehrbetrag bis zu 500 000 Euro 10%,
@@ -956,22 +966,20 @@ Das Insolvenzgericht hat zu veranlassen, daß die Eröffnung des Insolvenzverfah
 - von dem Mehrbetrag bis zu 2 000 000 Euro 6%,
 - von dem Mehrbetrag bis zu 3 000 000 Euro 4%,
 - von dem Mehrbetrag bis zu 6 000 000 Euro 2%,
-- und von dem darüber hinausgehenden Betrag 1%,
-mindestens jedoch 2 000 Euro.
+- und von dem darüber hinausgehenden Betrag 1%.
 (2) Bemessungsgrundlage nach Abs. 1 ist der bei der Verwertung erzielte Bruttoerlös, um dessen Einbringlichmachung sich der Insolvenzverwalter verdient gemacht hat, einschließlich der bei Verwertung von Sondermassen der Insolvenzmasse zufließenden Beträge und unter Abzug der Beträge, die aus der Masse an den Insolvenzverwalter oder an Dritte (§ 81 Abs. 4) geleistet wurden.
 (3) Für die Fortführung des Unternehmens gebührt dem Insolvenzverwalter bei Vorlage des Kostenvoranschlags längstens innerhalb eines Monats ab Eröffnung des Insolvenzverfahrens, sonst ab Vorlage eine besondere Entlohnung, die den vom Insolvenzverwalter nach § 125a angesprochenen Betrag nicht um mehr als 15% überschreiten darf.
 (4) Der Insolvenzverwalter kann den Ersatz von Auslagen, die ihm dadurch erwachsen sind, daß er Dritte (§ 81 Abs. 4) heranzieht, nur verlangen, wenn das Gericht zugestimmt hat.
 
 ## § 82a
-<!-- {"label":"§ 82a","id":"NOR40118464","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 82a","id":"NOR40193977","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Entlohnung bei Sanierungsplan**
-§ 82a. (1) Bei Annahme eines Sanierungsplans beträgt die Entlohnung des Insolvenzverwalters in der Regel
+§ 82a. (1) Bei Annahme eines Sanierungsplans beträgt die Entlohnung des Insolvenzverwalters in der Regel 3 000 Euro zuzüglich
 | von den ersten 50 000 Euro des zur Befriedigung der Insolvenzgläubiger erforderlichen Betrags | 4%, |
 | von dem Mehrbetrag bis zu 500 000 Euro | 3%, |
 | von dem Mehrbetrag bis zu 1 500 000 Euro | 2%, |
-| und von dem darüber hinausgehenden Betrag | 1%, |
-mindestens jedoch 2 000 Euro.
+| und von dem darüber hinausgehenden Betrag | 1%. |
 (2) Wurden auch Erlöse im Sinn des § 82 erzielt, so gebührt dem Insolvenzverwalter auch eine Entlohnung nach § 82. Die Mindestentlohnung nach § 82 Abs. 1 steht ihm jedoch nicht zu.
 
 ## § 82b
@@ -985,13 +993,13 @@ mindestens jedoch 2 000 Euro.
 - 4. den für die Insolvenzgläubiger erzielten besonderen Erfolg.
 
 ## § 82c
-<!-- {"label":"§ 82c","id":"NOR40118466","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 82c","id":"NOR40193981","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Verminderung der Entlohnung**
 § 82c. Die Regelentlohnung nach §§ 82 und 82a vermindert sich, soweit dies unter Berücksichtigung außergewöhnlicher Umstände geboten ist, und zwar insbesondere im Hinblick auf
 - 1. die Einfachheit des Verfahrens,
 - 2. die geringe Anzahl der Arbeitnehmer,
-- 3. die Tatsache, daß der Insolvenzverwalter auf bestehende Strukturen des gemeinschuldnerischen Unternehmens zurückgreifen konnte oder
+- 3. die Tatsache, dass der Insolvenzverwalter auf bestehende Strukturen des Unternehmens des Schuldners zurückgreifen konnte oder
 - 4. die Tatsache, daß der erzielte Erfolg nicht auf die Tätigkeit des Insolvenzverwalters zurückzuführen war, sondern auf Leistungen des Schuldners oder Dritter.
 
 ## § 82d
@@ -1053,11 +1061,11 @@ Die Rechte und Pflichten solcher Verwalter richten sich innerhalb ihres Geschäf
 (3) Vor der Entscheidung hat das Gericht die Mitglieder des Gläubigerausschusses, und, wenn tunlich, den Insolvenzverwalter zu vernehmen.
 
 ## § 87a
-<!-- {"label":"§ 87a","id":"NOR40118473","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 87a","id":"NOR40193979","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Belohnung der bevorrechteten Gläubigerschutzverbände**
 § 87a. (1) Die bevorrechteten Gläubigerschutzverbände haben für ihre Tätigkeit zur Unterstützung des Gerichts sowie für die Vorbereitung eines Sanierungsplans bzw. für die Ermittlung und Sicherung des Vermögens zum Vorteil aller Gläubiger einen Anspruch auf Belohnung zuzüglich Umsatzsteuer. Diese beträgt für alle am Verfahren teilnehmenden bevorrechteten Gläubigerschutzverbände gemeinsam in der Regel
-- 1. 10% der dem Insolvenzverwalter nach §§ 82 bis 82c zugesprochenen Nettoentlohnung, wenn es zu einer Verteilung an die Insolvenzgläubiger kommt, und
+- 1. 10% der dem Insolvenzverwalter nach §§ 82 bis 82c zugesprochenen Nettoentlohnung, wenn es zu einer Verteilung an die Insolvenzgläubiger oder zu einer Aufhebung des Insolvenzverfahrens mit Einverständnis der Gläubiger kommt, und
 - 2. 15% der dem Insolvenzverwalter nach §§ 82 bis 82c zugesprochenen Nettoentlohnung bei Annahme eines Sanierungsplans.
 (2) Die Belohnung ist unter den bevorrechteten Gläubigerschutzverbänden in der Regel wie folgt aufzuteilen:
 - 1. 30% der Belohnung sind gleichteilig aufzuteilen;
@@ -1214,13 +1222,17 @@ Der Schuldner ist verpflichtet, dem Insolvenzverwalter alle zur Geschäftsführu
 Die Insolvenzgläubiger haben ihre Forderungen, auch wenn darüber ein Rechtsstreit anhängig ist, nach den folgenden Vorschriften im Insolvenzverfahren geltend zu machen.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40118485","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 103","id":"NOR40193983","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Inhalt der Anmeldung.**
 **§ 103.**
-(1) In der Anmeldung sind der Betrag der Forderung und die Tatsachen, auf die sie sich gründet, sowie die in Anspruch genommene Rangordnung anzugeben und die Beweismittel zu bezeichnen, die zum Nachweise der behaupteten Forderung beigebracht werden können.
+(1) In der Anmeldung sind der Betrag der Forderung und die Tatsachen, auf die sie sich gründet, sowie die in Anspruch genommene Rangordnung anzugeben und die Beweismittel zu bezeichnen, die zum Nachweise der behaupteten Forderung beigebracht werden können. Für die Anmeldung soll das auf der Website der Justiz kundgemachte Formblatt verwendet werden. Meldet ein Gläubiger seine Forderung auf anderem Wege als mithilfe des Formulars an, so muss seine Anmeldung die darin genannten Angaben enthalten.
 (2) Bei Forderungen, über die ein Rechtsstreit anhängig ist, hat die Anmeldung auch die Angabe des Prozeßgerichtes und des Aktenzeichens zu enthalten.
 (3) Absonderungsgläubiger, die ihre Forderungen auch als Insolvenzgläubiger geltend machen, haben den Sachverhalt unter genauer Angabe des Gegenstandes der Absonderung darzulegen und anzugeben, bis zu welchem Betrage ihre Forderungen voraussichtlich durch das Absonderungsrecht gedeckt sind.
+(4) Der Gläubiger hat auch anzugeben,
+- 1. ob für die Forderung ein Eigentumsvorbehalt besteht und welche Vermögenswerte Gegenstand des Eigentumsvorbehalts sind sowie
+- 2. ob eine Aufrechnung beansprucht wird und wenn ja, die Beträge der zum Zeitpunkt der Eröffnung des Insolvenzverfahrens bestehenden gegenseitigen Forderungen.
+(5) Der Gläubiger soll auch seine E-Mail-Adresse und seine Bankverbindung angeben.
 
 ## § 104
 <!-- {"label":"§ 104","id":"NOR40117945","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
@@ -2185,6 +2197,27 @@ Der Vollzug jeder Verteilung ist dem Insolvenzgericht vom Insolvenzverwalter nac
 **Geringfügigkeit des Konkurses**
 § 180a. Wenn das zur Konkursmasse gehörende Vermögen voraussichtlich nicht mehr als 50 000 Euro beträgt (geringfügiger Konkurs), kann bei der allgemeinen Prüfungstagsatzung gleichzeitig über alle der Beschlussfassung der Gläubigerversammlung unterliegenden Fragen und, soweit dies zweckmäßig ist, auch über die Verteilung der Konkursmasse verhandelt werden.
 
+## § 180b
+<!-- {"label":"§ 180b","id":"NOR40193998","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
+
+**Sechster Teil**
+**Konzern**
+**Zusammenarbeit und Koordination**
+§ 180b. Wenn Insolvenzverfahren über das Vermögen von Mitgliedern einer Unternehmensgruppe eröffnet werden, sind die Regelungen über die Zusammenarbeit und Kommunikation nach Art. 56 bis 60 EuInsVO sowie die Koordinierung nach Art. 61 bis 77 EuInsVO anzuwenden.
+
+## § 180c
+<!-- {"label":"§ 180c","id":"NOR40193999","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
+
+**Genehmigungspflichtige Anträge und Handlungen**
+§ 180c. (1) Der Genehmigung des Gläubigerausschusses und des Insolvenzgerichts bedürfen:
+- 1. Vereinbarungen im Sinne des Art. 56 Abs. 2 EuInsVO,
+- 2. der Antrag auf Eröffnung eines Gruppen-Koordinationsverfahrens nach Art. 61 EuInsVO,
+- 3. die Teilnahme oder Nichtteilnahme am Gruppen-Koordinationsverfahren nach Art. 64 Abs. 1 lit. a EuInsVO sowie ein nachträglicher Beitritt nach Art. 69 Abs. 1 EuInsVO und
+- 4. die Abstimmung bei der Wahl des Gerichts für ein Gruppen-Koordinationsverfahren nach Art. 66 EuInsVO.
+(2) Das Insolvenzgericht hat den Koordinator von den Gläubigerversammlungen zu verständigen.
+(3) Der Koordinator hat dem Gericht nach Art. 72 Abs. 1 EuInsVO zu berichten; der Verwalter nach Art. 70 Abs. 2.
+(4) Die anteilige Vergütung des Koordinators ist eine Masseforderung nach § 46.
+
 ## § 181
 <!-- {"label":"§ 181","id":"NOR40118014","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
@@ -2196,10 +2229,11 @@ Der Vollzug jeder Verteilung ist dem Insolvenzgericht vom Insolvenzverwalter nac
 § 181. Ist der Schuldner eine natürliche Person, so gelten die Bestimmungen des ordentlichen Verfahrens mit den in §§ 182 bis 216 festgelegten Besonderheiten.
 
 ## § 182
-<!-- {"label":"§ 182","id":"NOR40118508","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 182","id":"NOR40193997","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Zuständigkeit**
-§ 182. Betreibt der Schuldner kein Unternehmen, so ist Insolvenzgericht das zum Zeitpunkt der Antragstellung örtlich zuständige Bezirksgericht; in Wien das Bezirksgericht, das für Exekutionssachen nach dem Bezirksgerichts-Organisationsgesetz für Wien zuständig ist (Schuldenregulierungsverfahren).
+§ 182. (1) Betreibt der Schuldner kein Unternehmen, so ist Insolvenzgericht das zum Zeitpunkt der Antragstellung örtlich zuständige Bezirksgericht; in Wien das Bezirksgericht, das für Exekutionssachen nach dem Bezirksgerichts-Organisationsgesetz für Wien zuständig ist (Schuldenregulierungsverfahren).
+(2) Ist ein anderes als das angerufene Gericht sachlich zuständig, so hat letzteres seine Unzuständigkeit in jeder Lage des Verfahrens von Amts wegen oder auf Antrag durch Beschluss auszusprechen und die Sache an das sachlich zuständige Gericht zu überweisen.
 
 ## § 183
 <!-- {"label":"§ 183","id":"NOR40131988","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
@@ -2281,10 +2315,10 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 (3) Die nach diesem Gesetz dem Insolvenzverwalter zugewiesenen Obliegenheiten sind, soweit ein Insolvenzverwalter nicht bestellt ist und auch der Schuldner hiezu nicht befugt ist, vom Gericht wahrzunehmen. Insbesondere kann das Insolvenzgericht eine unbewegliche Sache der Insolvenzmasse selbst veräußern oder das hiefür zuständige Exekutionsgericht um die gerichtliche Veräußerung ersuchen. Mit der Errichtung des Inventars kann das Gericht unabhängig von den Voraussetzungen des § 96 Abs. 1 Vollstreckungsorgane beauftragen.
 
 ## § 191
-<!-- {"label":"§ 191","id":"NOR40118515","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 191","id":"NOR40194013","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Entlohnung des Insolvenzverwalters und der bevorrechteten Gläubigerschutzverbände**
-§ 191. (1) Die Entlohnung des Insolvenzverwalters beträgt mindestens 750 Euro.
+§ 191. (1) Die Entlohnung des Insolvenzverwalters beträgt mindestens 1 000 Euro.
 (2) Für die Belohnung der bevorrechteten Gläubigerschutzverbände gilt § 87a Abs. 1 Satz 1.
 
 ## § 192
@@ -2544,50 +2578,115 @@ nicht berührt.
 (4) Die Entscheidung, mit der die Restschuldbefreiung widerrufen wird, ist öffentlich bekanntzumachen.
 
 ## § 217
-<!-- {"label":"§ 217","id":"NOR40118018","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 217","id":"NOR40194023","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
 
-**Siebenter Teil**
+**Achter Teil**
 **Internationales Insolvenzrecht**
 **Erstes Hauptstück**
-**Völkerrecht und Rechtsakte der Europäischen Gemeinschaften**
-**Erster Abschnitt**
-**Allgemeines**
+**Allgemeine Bestimmungen**
 **Grundsatz**
-§ 217. Die Bestimmungen des Vierten Teils der Insolvenzordnung sind nur anzuwenden, soweit nicht nach Völkerrecht oder in Rechtsakten der Europäischen Gemeinschaften, insbesondere nach der Verordnung (EG) Nr. 1346/2000 vom 29. Mai 2000 über Insolvenzverfahren (EU-Insolvenzverordnung), anderes bestimmt ist.
+§ 217. Die Bestimmungen des Achten Teils sind nur anzuwenden, soweit nicht nach Völkerrecht oder in Rechtsakten der Europäischen Union, insbesondere nach der Verordnung (EU) Nr. 848/2015 über Insolvenzverfahren (EuInsVO), anderes bestimmt ist.
 
 ## § 218
-<!-- {"label":"§ 218","id":"NOR40041862","since":"2003-07-01","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 218","id":"NOR40194024","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
 
-**Zweiter Abschnitt**
-**Ergänzende Bestimmungen zur EU-Insolvenzverordnung**
-**EU-Insolvenzverordnung Insolvenzedikt**
-§ 218. (1) Öffentliche Bekanntmachungen nach der Verordnung (EG) Nr. 1346/2000 vom 29. Mai 2000 über Insolvenzverfahren (EU-Insolvenzverordnung) sind an das Handelsgericht Wien zu richten, das die bekannt gegebenen Daten in die Insolvenzdatei aufzunehmen hat.
-(2) Die öffentliche Bekanntmachung der Eröffnung eines Insolvenzverfahrens hat zu enthalten:
-- 1. die Bezeichnung des Gerichts der Verfahrenseröffnung samt Adresse;
-- 2. Namen (Firma) und Wohnort des Schuldners, Sitz des Unternehmens (der Niederlassung) sowie gegebenenfalls die Firmenbuchnummer und das Geburtsdatum;
-- 3. den wesentlichen Inhalt der Entscheidung über die Verfahrenseröffnung unter Angabe, ob sich die Zuständigkeit aus Art. 3 Abs. 1 oder aus Art. 3 Abs. 2 der EU-Insolvenzverordnung ergibt;
-- 4. Namen, Anschrift, Telefon- und Telefaxnummer sowie E-Mail-Adresse des Verwalters und, wenn eine juristische Person bestellt wurde, der Person, die sie bei Ausübung der Verwaltung vertritt;
-- 5. die Aufforderung an die Gläubiger, ihre Forderungen innerhalb einer bestimmten Frist anzumelden.
+**Bekanntmachung ausländischer Insolvenzverfahren**
+§ 218. (1) Anträge, ausländische Insolvenzverfahren öffentlich bekanntzumachen, sind an das Handelsgericht Wien zu richten, das die bekanntgegebenen Daten in die Insolvenzdatei aufzunehmen hat.
+(2) Die öffentliche Bekanntmachung der Eröffnung eines Insolvenzverfahrens soll insbesondere enthalten:
+- 1. das Datum der Eröffnung des Insolvenzverfahrens,
+- 2. das Gericht, das das Insolvenzverfahren eröffnet hat, und das Aktenzeichen des Verfahrens,
+- 3. die Art des eröffneten Insolvenzverfahrens,
+- 4. bei einer Gesellschaft oder einer juristischen Person: die Firma, die Registernummer, den Sitz oder, sofern davon abweichend, die Postanschrift des Schuldners,
+- 5. bei einer natürlichen Person: den Namen, gegebenenfalls die Registernummer sowie die Postanschrift des Schuldners oder, falls die Anschrift geschützt ist, den Geburtsort und das Geburtsdatum des Schuldners,
+- 6. den Namen, die Anschrift, die Telefonnummer und die E-Mail-Adresse des Insolvenzverwalters und, wenn eine juristische Person bestellt wurde, der Person, die sie bei Ausübung der Insolvenzverwaltung vertritt, und ob dem Schuldner die Eigenverwaltung zusteht sowie
+- 7. die Frist für die Anmeldung der Forderungen.
 
 ## § 219
-<!-- {"label":"§ 219","id":"NOR40041863","since":"2003-07-01","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 219","id":"NOR40194025","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
 
-**Verpflichtende Bekanntmachung und Registereintragung**
-§ 219. (1) Wird auf Grund der EU-Insolvenzverordnung ein Hauptinsolvenzverfahren im Ausland eröffnet und hat der Schuldner im Inland eine Niederlassung, so ist die Eröffnung des Hauptinsolvenzverfahrens im Inland öffentlich bekannt zu machen.
-(2) Hat der Schuldner im Inland unbewegliches Vermögen oder eine Niederlassung, so hat der im Rahmen des Hauptinsolvenzverfahrens bestellte Verwalter oder die nach dem Recht des Staates der Verfahrenseröffnung zuständige Stelle die Eröffnung des Verfahrens dem Grundbuchs- bzw. Firmenbuchgericht bekannt zu geben. Das Grundbuchs- bzw. Firmenbuchgericht hat die Eröffnung des Verfahrens einzutragen.
-(3) Der im Rahmen eines ausländischen Hauptinsolvenzverfahrens bestellte Verwalter ist allen Beteiligten für Vermögensnachteile, die ihnen durch Verletzung seiner Pflichten nach Abs. 1 und Abs. 2 entstehen, verantwortlich.
+**Zweites Hauptstück**
+**Ergänzende Bestimmungen zur EuInsVO**
+**Zuständigkeit für Sicherungsmaßnahmen**
+§ 219. (1) Für Sicherungsmaßnahmen nach Art. 52 EuInsVO und die Anordnung von Zwangsmitteln nach Art. 21 Abs. 3 EuInsVO ist das in § 63 bezeichnete Gericht zuständig.
+(2) Betreibt der Schuldner im Inland kein Unternehmen und hat er im Inland weder eine Niederlassung noch einen gewöhnlichen Aufenthalt oder Vermögen, so ist das Handelsgericht Wien zuständig.
 
 ## § 220
-<!-- {"label":"§ 220","id":"NOR40041864","since":"2003-07-01","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 220","id":"NOR40194026","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
 
-**Zuständigkeit für Sicherungsmaßnahmen**
-§ 220. Für Sicherungsmaßnahmen nach Art. 38 der EU-Insolvenzverordnung ist das in § 63 bezeichnete Gericht zuständig.
+**Haupt-, Partikular- oder Sekundärinsolvenzverfahren**
+§ 220. (1) Im Anwendungsbereich der EuInsVO hat das Gericht in der Entscheidung über die Eröffnung des Insolvenzverfahrens auszusprechen, ob es sich um ein Haupt-, Partikular- oder Sekundärinsolvenzverfahren im Sinne der EuInsVO handelt. Dies ist öffentlich bekanntzumachen.
+(2) Stellt sich während des Insolvenzverfahrens heraus, dass Auslandsbezug gegeben ist, so ist auszusprechen, ob es sich um ein Haupt-, Partikular- oder Sekundärinsolvenzverfahren im Sinne der EuInsVO handelt. Dies ist öffentlich bekanntzumachen.
 
 ## § 220a
-<!-- {"label":"§ 220a","id":"NOR40118536","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 220a","id":"NOR40194028","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
 
-**Haupt-, Partikular- oder Sekundärverfahren**
-§ 220a. Im Anwendungsbereich der EU-Insolvenzverordnung hat das Gericht in der Entscheidung über die Eröffnung des Insolvenzverfahrens auszusprechen, ob es sich um ein Haupt-, Partikular- oder Sekundärverfahren im Sinne der EU-Insolvenzverordnung handelt. Dies ist im Insolvenzverfahrensedikt öffentlich bekannt zu machen.
+**Bekanntmachung und Registereintragung**
+§ 220a. (1) Auf Antrag des Verwalters oder des Schuldners in Eigenverwaltung hat das Handelsgericht Wien die Entscheidung über die Eröffnung des Insolvenzverfahrens und die Bestellung des Verwalters öffentlich bekanntzumachen. In der Bekanntmachung ist anzugeben, wer als Verwalter bestellt wurde und ob sich die Zuständigkeit aus Art. 3 Abs. 1 oder Abs. 2 EuInsVO ergibt.
+(2) Auf Antrag des Verwalters oder des Schuldners in Eigenverwaltung ist die Eröffnung des Insolvenzverfahrens nach Abs. 1 durch das zuständige Gericht im Grundbuch, im Firmenbuch oder in einem sonstigen öffentlichen Register einzutragen.
+(3) Der im Rahmen eines ausländischen Hauptinsolvenzverfahrens bestellte Verwalter ist allen Beteiligten für Vermögensnachteile, die ihnen durch die Verletzung seiner Pflichten nach Art. 28 und 29 EuInsVO entstehen, verantwortlich.
+
+## § 220b
+<!-- {"label":"§ 220b","id":"NOR40194029","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
+
+**Zusicherung im inländischen Hauptinsolvenzverfahren zur Vermeidung eines Sekundärinsolvenzverfahrens**
+§ 220b. (1) Das Insolvenzgericht hat die Vorlage und den wesentlichen Inhalt der vom Gläubigerausschuss genehmigten Zusicherung zur Vermeidung eines Sekundärinsolvenzverfahrens (Art. 36 EuInsVO) in einem anderen Mitgliedstaat nach deren Prüfung und allfälliger Berichtigung öffentlich bekanntzumachen und den Schuldner sowie die Gläubiger davon mit dem Beifügen zu verständigen, dass es ihnen freisteht, Einsicht zu nehmen und binnen 14 Tagen ihre Erinnerungen anzubringen. Zugleich ist ihnen und dem Insolvenzverwalter sowie den Mitgliedern des Gläubigerausschusses die Tagsatzung bekanntzugeben, bei der über allfällige Erinnerungen verhandelt werden wird. § 130 Abs. 2 bis 4 ist anzuwenden.
+(2) Die Zusicherung hat auch Angaben darüber zu enthalten, welche Gegenstände der Insolvenzverwalter nach dem Antrag auf Eröffnung des Insolvenzverfahrens in einen anderen Staat verbracht hat.
+
+## § 220c
+<!-- {"label":"§ 220c","id":"NOR40194030","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
+
+**Abstimmung über die in einem anderen Mitgliedstaat abgegebene Zusicherung**
+§ 220c. (1) Auf die in einem anderen Mitgliedstaat abgegebene Zusicherung des Verwalters des Hauptinsolvenzverfahrens in Bezug auf in Österreich gelegenes Vermögen des Schuldners sind die Bestimmungen für den Sanierungsplan anzuwenden.
+(2) Im Rahmen des Verfahrens über eine Zusicherung gilt der Insolvenz-Entgelt-Fonds als lokaler Gläubiger.
+
+## § 220d
+<!-- {"label":"§ 220d","id":"NOR40194031","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
+
+**Gerichtliche Abstimmung**
+§ 220d. (1) Das Gericht hat eine Tagsatzung zur Abstimmung über die Zusicherung anzuordnen.
+(2) Zuständig ist das für die Eröffnung des Sekundärinsolvenzverfahrens zuständige Gericht.
+(3) Der Verwalter hat dem Antrag auf Abschluss einer Zusicherung anzuschließen:
+- 1. die Zusicherung und
+- 2. eine Liste der bekannten lokalen Gläubiger, wobei anzugeben ist, ob die Forderungen angemeldet, geprüft, anerkannt oder bestritten wurden.
+(4) Die lokalen Gläubiger sind aufzufordern, ihre Forderungen innerhalb einer vom Gericht bestimmten Frist, die öffentlich bekanntzumachen und den Gläubigern zugleich mit der Ladung zur Abstimmungstagsatzung mitzuteilen ist, anzumelden. Im Schriftsatz hat der Gläubiger seine Forderung und auch den Bezug zur Niederlassung darzulegen.
+(5) Für die Belohnung der bevorrechteten Gläubigerschutzverbände gilt § 87a Abs. 1 Satz 1.
+
+## § 220e
+<!-- {"label":"§ 220e","id":"NOR40194032","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
+
+**Prüfung des Stimmrechts**
+§ 220e. (1) Das Gericht hat die angemeldeten Forderungen dem Verwalter des Hauptinsolvenzverfahrens zur Kenntnis zu bringen. Der Verwalter des Hauptinsolvenzverfahrens hat hinsichtlich jeder dieser Forderungen innerhalb der ihm vom Gericht gesetzten Frist schriftlich zu erklären, ob die Forderungen im Hauptverfahren angemeldet, geprüft, anerkannt oder bestritten wurden; falls nicht, ob er sie anerkennt oder bestreitet. Gibt der Verwalter des Hauptinsolvenzverfahrens zu einer Forderung keine Erklärung ab, so gilt die Forderung als anerkannt. Der Verwalter hat sich auch dazu zu äußern, ob der Gläubiger ein lokaler ist.
+(2) Das Gericht hat der Abstimmung die vom Verwalter des Hauptinsolvenzverfahrens anerkannten Forderungen der lokalen Gläubiger zugrunde zu legen. Wurde eine Forderung nicht anerkannt oder die Forderung oder die Eigenschaft als lokaler Gläubiger von einem anderen lokalen Gläubiger in der Abstimmungstagsatzung bestritten, so hat das Gericht nach vorläufiger Prüfung und Einvernehmung der Parteien zu entscheiden, ob und inwieweit die Stimme des Gläubigers zu zählen ist.
+
+## § 220f
+<!-- {"label":"§ 220f","id":"NOR40194033","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
+
+**Prüfung durch einen besonderen Verwalter**
+§ 220f. (1) Das Gericht kann zur Prüfung der Forderungen einen besonderen Verwalter bestellen. Es hat in diesem Fall den Verwalter des Hauptinsolvenzverfahrens zum Erlag eines Kostenvorschusses zur Deckung der Entlohnung des besonderen Verwalters aufzufordern. Der besondere Verwalter muss vom Verwalter des Hauptinsolvenzverfahrens unabhängig sein.
+(2) Der besondere Verwalter hat die nach § 220e angemeldeten Forderungen in ein Verzeichnis einzutragen und insbesondere anhand der Geschäftsbücher und Aufzeichnungen des Schuldners zu prüfen.
+(3) Der besondere Verwalter ist berechtigt, in die Geschäftsbücher und Aufzeichnungen des Schuldners Einsicht zu nehmen und von diesem und vom Hauptinsolvenzverwalter alle erforderlichen Auskünfte zu verlangen. Er hat die Anmeldungen dem Verwalter des Hauptinsolvenzverfahrens zur Kenntnis zu bringen. § 220e Abs. 1 zweiter und vierter Satz sind anzuwenden.
+(4) Der besondere Verwalter hat den Bestand oder die Höhe einer Forderung zu bestreiten, wenn sich dagegen insbesondere aus den Geschäftsbüchern und Aufzeichnungen des Schuldners, aus Mitteilungen von Gläubigern oder sonst begründete Bedenken gegen das Bestehen, die Höhe oder die Eigenschaft des Gläubigers als lokaler Gläubiger ergeben, die der Verwalter des Hauptinsolvenzverfahrens nicht zu zerstreuen vermag.
+(5) Der besondere Verwalter hat seine Bestreitung und die des Verwalters des Hauptinsolvenzverfahrens im Verzeichnis anzumerken und die vom Verwalter des Hauptinsolvenzverfahrens abgegebenen Erklärungen dem Verzeichnis beizulegen. Der besondere Verwalter hat das Verzeichnis und die Beilagen spätestens an dem der Tagsatzung vorangehenden Tag dem Gericht vorzulegen.
+(6) Das Gericht hat der Abstimmung die vom besonderen Verwalter anerkannten Forderungen der lokalen Gläubiger zugrunde zu legen. § 220e Abs. 2 zweiter Satz ist anzuwenden.
+
+## § 220g
+<!-- {"label":"§ 220g","id":"NOR40194034","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
+
+**Bestätigung**
+§ 220g. (1) Die Annahme der Zusicherung bedarf der gerichtlichen Bestätigung.
+(2) Wird die Mehrheit der Gläubiger nicht erreicht, so ist der Antrag abzuweisen. Dies ist öffentlich bekanntzumachen.
+
+## § 220h
+<!-- {"label":"§ 220h","id":"NOR40194035","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
+
+**Verteilung im inländischen Hauptinsolvenzverfahren**
+§ 220h. Auf das Verfahren zur Verteilung des Erlöses der von der Zusicherung umfassten Vermögenswerte im inländischen Hauptinsolvenzverfahren sind die §§ 129 bis 137 anzuwenden.
+
+## § 220i
+<!-- {"label":"§ 220i","id":"NOR40194036","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
+
+**Maßnahmen zur Sicherung der Zusicherung**
+§ 220i. Für einstweilige Maßnahmen oder Sicherungsmaßnahmen nach Art. 36 Abs. 9 EuInsVO ist das Gericht zuständig, das für die Eröffnung des Sekundärverfahrens zuständig wäre.
 
 ## § 221
 <!-- {"label":"§ 221","id":"NOR40166908","since":"2014-12-30","amended_by":"BGBl. I Nr. 98/2014"} -->
@@ -2775,11 +2874,14 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 
 (3) Der Insolvenzverwalter hat sich durch eine beglaubigte Abschrift der Entscheidung, durch die er bestellt worden ist, oder durch eine andere von der Behörde oder dem Gericht des Bestellungsstaates ausgestellte Bescheinigung auszuweisen, wobei eine Übersetzung in die deutsche Sprache verlangt werden kann.
 
 ## § 242
-<!-- {"label":"§ 242","id":"NOR40118019","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 242","id":"NOR40194057","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Bekanntmachungen und Registereintragungen**
-§ 242. (1) Auf ausländische Insolvenzverfahren, deren Wirkungen nach § 240 anzuerkennen sind, sind die §§ 218 und 219 entsprechend anzuwenden. Der die Bekanntmachung oder Eintragung begehrende Verwalter hat das Vorliegen der Anerkennungsvoraussetzung nach § 240 Abs. 1 Z 1 durch eine öffentliche Urkunde nachzuweisen. Behauptet der Schuldner, dass die Voraussetzungen für eine Anerkennung nicht gegeben sind, so entscheidet das in § 63 bezeichnete Gericht.
-(2) Auf Antrag des ausländischen Insolvenzverwalters ist vom Handelsgericht Wien die Fortführung des Unternehmens öffentlich bekannt zu machen.
+§ 242. (1) Wird im Ausland ein Insolvenzverfahren eröffnet, dessen Wirkungen nach § 240 anzuerkennen sind, und hat der Schuldner im Inland eine Niederlassung, so hat der im Rahmen des ausländischen Insolvenzverfahrens bestellte Verwalter oder die nach dem Recht des Staates der Verfahrenseröffnung zuständige Stelle die öffentliche Bekanntmachung der Eröffnung des Verfahrens im Inland zu beantragen.
+(2) Hat der Schuldner im Inland unbewegliches Vermögen oder eine Niederlassung, so hat der im Rahmen des ausländischen Insolvenzverfahrens bestellte Verwalter oder die nach dem Recht des Staates der Verfahrenseröffnung zuständige Stelle die Eintragung der Eröffnung des Verfahrens im Grundbuch bzw. Firmenbuch zu beantragen. Das Grundbuchs- bzw. Firmenbuchgericht hat die Eröffnung des Verfahrens einzutragen.
+(3) Der die Bekanntmachung oder Eintragung begehrende Verwalter hat das Vorliegen der Anerkennungsvoraussetzung nach § 240 Abs. 1 Z 1 durch eine öffentliche Urkunde nachzuweisen. Behauptet der Schuldner, dass die Voraussetzungen für eine Anerkennung nicht gegeben sind, so entscheidet das in § 63 bezeichnete Gericht.
+(4) Der im Rahmen eines ausländischen Insolvenzverfahrens bestellte Verwalter ist allen Beteiligten für Vermögensnachteile, die ihnen durch Verletzung seiner Pflichten nach Abs. 1 und 2 entstehen, verantwortlich.
+(5) Auf Antrag des ausländischen Insolvenzverwalters ist vom Handelsgericht Wien die Fortführung des Unternehmens öffentlich bekannt zu machen.
 
 ## § 243
 <!-- {"label":"§ 243","id":"NOR40168778","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
@@ -2840,10 +2942,10 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 
 § 250. Die Entscheidung eines EWR-Staats zur Eröffnung eines Verfahrens zur Liquidation eines Kreditinstituts oder eines Versicherungsunternehmens wird in Österreich ohne Rücksicht auf die Voraussetzungen des § 240 anerkannt. Sie ist in Österreich wirksam, sobald die Entscheidung in dem Staat der Verfahrenseröffnung wirksam wird.
 
 ## § 251
-<!-- {"label":"§ 251","id":"NOR40041895","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 251","id":"NOR40194058","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Bekanntmachungen und Registereintragungen**
-§ 251. Auf Antrag des Verwalters, des Liquidators oder auf Ersuchen jeder Behörde oder jedes Gerichts des Herkunftsmitgliedstaats ist die Eröffnung eines Liquidationsverfahrens in die Insolvenzdatei, das Grundbuch und das Firmenbuch einzutragen. §§ 218 und 219 sind entsprechend anzuwenden.
+§ 251. Auf Antrag des Verwalters, des Liquidators oder auf Ersuchen jeder Behörde oder jedes Gerichts des Herkunftsmitgliedstaats ist die Eröffnung eines Liquidationsverfahrens in die Insolvenzdatei, das Grundbuch und das Firmenbuch einzutragen. § 242 ist entsprechend anzuwenden.
 
 ## § 252
 <!-- {"label":"§ 252","id":"NOR40118044","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
@@ -2885,7 +2987,7 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 
 § 255. Die öffentliche Bekanntmachung von Schriftstücken und Beschlüssen erfolgt durch Aufnahme in die Insolvenzdatei.
 
 ## § 256
-<!-- {"label":"§ 256","id":"NOR40118048","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 256","id":"NOR40194063","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Insolvenzdatei**
 § 256. (1) In die Ediktsdatei sind die Daten aufzunehmen, die nach diesem Bundesgesetz öffentlich bekanntzumachen sind (Insolvenzdatei).
@@ -2896,7 +2998,7 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 
 - 4. Ablauf der im Zahlungsplan vorgesehenen Zahlungsfrist oder
 - 5. der vorzeitigen Einstellung oder Beendigung des Abschöpfungsverfahrens.
 (3) Auf Antrag des Schuldners ist die Einsicht in die Insolvenzdatei bereits dann nicht mehr zu gewähren, wenn der rechtskräftig bestätigte Sanierungsplan oder Zahlungsplan erfüllt worden ist. Der Schuldner hat die Erfüllung urkundlich nachzuweisen. Mit der Prüfung der Erfüllung kann das Gericht einen Sachverständigen beauftragen, dessen Kosten vom Schuldner zu tragen sind. Über die Einsicht entscheidet das Gericht mit unanfechtbarem Beschluss.
-(4) Die Einsicht in die Eintragung der mangels kostendeckenden Vermögens nicht eröffneten Insolvenzverfahren ist nach drei Jahren nach der Eintragung nicht mehr zu gewähren.
+(4) Die Einsicht in die Eintragung der mangels kostendeckenden Vermögens oder wegen Vermögenslosigkeit nach § 68 nicht eröffneten Insolvenzverfahren ist nach drei Jahren nach der Eintragung nicht mehr zu gewähren.
 
 ## § 257
 <!-- {"label":"§ 257","id":"NOR40118049","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
@@ -2913,6 +3015,13 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 
 § 258. (1) Ist die Feststellung einer Abgabestelle nicht möglich, so kann die Zustellung an einen im Firmenbuch eingetragenen Rechtsträger und dessen Organe ohne Bestellung eines Kurators durch Aufnahme in die Ediktsdatei erfolgen (§ 115 ZPO). Auch alle weiteren Zustellungen können durch Aufnahme in die Ediktsdatei erfolgen. Hierauf ist in der Bekanntmachung hinzuweisen.
 (2) Ist der Beschluss in der Insolvenzdatei öffentlich bekannt zu machen (§ 255), so kann die zusätzliche Aufnahme in die Ediktsdatei entfallen. In der Ediktsdatei ist auf die Bekanntmachung in der Insolvenzdatei hinzuweisen.
 (3) Werden Daten eines Verfahrens in die Insolvenzdatei aufgenommen, so sind die nach Abs. 1 in die Ediktsdatei aufgenommenen Daten zu löschen, sobald die Einsicht in die Insolvenzdatei nicht mehr zu gewähren ist; sonst nach einem Jahr nach deren Eintragung.
+
+## § 258a
+<!-- {"label":"§ 258a","id":"NOR40194074","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
+
+**Gesellschaft ohne gesetzlichen Vertreter**
+§ 258a. (1) Hat eine Kapitalgesellschaft keinen organschaftlichen Vertreter, so kann die Zustellung an die Gesellschaft ohne Bestellung eines Kurators durch Aufnahme in die Ediktsdatei erfolgen (§ 115 ZPO). Diese Bekanntmachung ist durch den Hinweis zu ergänzen, dass alle weiteren Zustellungen an die zuletzt dem Gericht bekannte Anschrift der Gesellschafter erfolgen werden. Das Gericht hat die Gesellschafter über Form und Inhalt dieser öffentlichen Bekanntmachung zu benachrichtigen. Ein Zustellanstand hinsichtlich dieser Benachrichtigung hindert das weitere Verfahren nicht. Die Zustellung an die Gesellschaft gilt vier Wochen nach Aufnahme in die Ediktsdatei als bewirkt.
+(2) Bei Aktiengesellschaften haben die Benachrichtigungen und Zustellungen statt an die Gesellschafter an die zuletzt im Firmenbuch eingetragen gewesenen oder noch aktuell eingetragenen Mitglieder des Vorstands und des Aufsichtsrats zu erfolgen. Hat die Aktiengesellschaft einen im Firmenbuch eingetragenen Alleinaktionär (§ 35 AktG), so ist dieser ebenfalls zu verständigen.
 
 ## § 259
 <!-- {"label":"§ 259","id":"NOR40118051","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
