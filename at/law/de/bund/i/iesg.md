@@ -13,7 +13,7 @@ language_status: "official"
 # Insolvenz-Entgeltsicherungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40168775","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40194097","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Voraussetzungen des Anspruches**
 § 1. (1) Anspruch auf Insolvenz-Entgelt haben Arbeitnehmer, freie Dienstnehmer im Sinne des § 4 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, Heimarbeiter und ihre Hinterbliebenen sowie ihre Rechtsnachfolger von Todes wegen (Anspruchsberechtigte) für die nach Abs. 2 gesicherten Ansprüche, wenn sie in einem Arbeitsverhältnis (freien Dienstverhältnis, Auftragsverhältnis) stehen oder gestanden sind und gemäß § 3 Abs. 1 oder Abs. 2 lit. a bis d ASVG als im Inland beschäftigt gelten (galten) und über das Vermögen des Arbeitgebers (Auftraggebers) im Inland ein Verfahren nach der Insolvenzordnung (IO), RGBl. Nr. 337/1914 eröffnet wird. Den Verfahren nach der IO (im folgenden „Insolvenzverfahren“) stehen gleich:
@@ -23,7 +23,13 @@ language_status: "official"
 - 4. die Löschung gemäß § 40 oder § 42 des Firmenbuchgesetzes (FBG), BGBl. Nr. 10/1991, wegen Vermögenslosigkeit,
 - 5. die Zurückweisung des Antrags auf Eröffnung des Insolvenzverfahrens gemäß § 63 IO,
 - 6. der Beschluss gemäß § 153 Abs. 1 oder § 154 Abs. 1 des Außerstreitgesetzes (AußStrG), BGBl. I Nr. 111/2003.
-Hat ein ausländisches Gericht eine Entscheidung getroffen, die nach der Verordnung (EG) Nr. 1346/2000 vom 29. Mai 2000 über Insolvenzverfahren (EU-Insolvenzverordnung), ABl. Nr. L 160 vom 30.06.2000 S. 1, oder gemäß § 240 IO oder nach den §§ 243 bis 251 IO (betreffend Kreditinstitute und Versicherungsunternehmen) im Inland anerkannt wird, besteht nach Maßgabe dieses Bundesgesetzes gleichfalls Anspruch auf Insolvenz-Entgelt, wenn die Voraussetzungen des ersten Satzes mit Ausnahme der Eröffnung des Insolvenzverfahrens im Inland erfüllt sind.
+Hat ein ausländisches Gericht eine Entscheidung getroffen, die
+- – nach der Verordnung (EU) Nr. 848/2015 vom 20. Mai 2015 über Insolvenzverfahren (Neufassung), ABl. Nr. L 141 vom 5.6.2015 S. 19, oder
+- – gemäß § 240 IO oder
+- – nach den §§ 243 bis 251 IO (betreffend Kreditinstitute und Versicherungsunternehmen)
+im Inland anerkannt wird, besteht nach Maßgabe dieses Bundesgesetzes gleichfalls Anspruch auf Insolvenz-Entgelt, wenn die Voraussetzungen
+- – des ersten Satzes mit Ausnahme der Eröffnung des Insolvenzverfahrens im Inland und
+- – des Art. 2 Abs. 1 der Richtlinie 2008/94/EG vom 22. Oktober 2008 über den Schutz der Arbeitnehmer bei Zahlungsunfähigkeit des Arbeitgebers, ABl. Nr. L 283 vom 28.10.2008 S. 36, erfüllt sind.
 (2) Gesichert sind aufrechte, nicht verjährte und nicht ausgeschlossene Ansprüche (Abs. 3) aus dem Arbeitsverhältnis, auch wenn sie gepfändet, verpfändet oder übertragen worden sind, und zwar:
 - 1. Entgeltansprüche, insbesondere auf laufendes Entgelt und aus der Beendigung des Arbeitsverhältnisses,
 - 2. Schadenersatzansprüche,
