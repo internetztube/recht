@@ -50,22 +50,22 @@ sind diese jedoch amtliche Fachassistenten und bei einer Gebietskörperschaft an
 (4) Amtliche Untersucher sind Aufsichtsorgane, die mit der Schlachttier- und Fleischuntersuchung und Hygienekontrollen gemäß § 54 LMSVG betraut sind. Sind gleichzeitig mehrere amtliche Untersucher in Betrieben tätig, so wird zwischen Erstuntersucher, der ein amtlicher Tierarzt sein muss, und weiteren Untersuchern, die auch amtliche Fachassistenten sein können, unterschieden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40115668","since":"2010-02-06","amended_by":"BGBl. II Nr. 46/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40193130","since":"2017-07-01","amended_by":"BGBl. II Nr. 119/2017"} -->
 
 **Zuschläge für die Entnahme und Untersuchung der Proben**
 § 3. (1) Die Höhe der Zuschläge zu der Gebühr nach § 2 für nachfolgend angeführte Tätigkeiten für die Entnahme von Proben und – vorbehaltlich Abs. 2 und 3 – deren Beurteilung beträgt
 - 1. je geschlachtetem Tier bei Rückstandskontrollen gemäß § 56
 LMSVG
-  - a) Rinder und Einhufer: 0,45 €,
-  - b) Schweine: 0,10 €,
+  - a) Rinder und Einhufer: 0,69 €,
+  - b) Schweine: 0,18 €,
   - c) Schafe, Ziegen, Farmwild und Klauenwild aus freier Wildbahn:
 0,25 €
   - d) Geflügel:
-    - – 0,79 €/1000 Stück Hühner und Wildgeflügel,
-    - – 0,79 €/100 Stück Puten,
+    - – 1,59 €/1000 Stück Hühner und Wildgeflügel,
+    - – 1,59 €/100 Stück Puten,
   - e) Kaninchen und Hasenartige: 0,79 €/100 Stück;
 - 2. für die Trichinenuntersuchung per Verdauungsmethode
-  - a) für Sachaufwand je Ansatz 13 €, sofern dieser Sachaufwand nicht direkt vom Betrieb getragen wird und
+  - a) für Sachaufwand je Ansatz 14,10 €, sofern dieser Sachaufwand nicht direkt vom Betrieb getragen wird und
   - b) für Personalaufwand für den ersten Ansatz eines Schlachttages 45 €, für jeden weiteren Ansatz 15 €, sofern nicht auf Basis der tatsächlich aufgewendeten Zeit verrechnet wird; wird jedoch die Untersuchung von amtlichen Fachassistenten, die bei einer Gebietskörperschaft angestellt sind, durchgeführt, so richtet sich die Stundenvergütung nach den tatsächlichen Lohnkosten;
   - c) alternativ den Wert der anfallenden Kosten für Sach- und Personalaufwand, wenn die Untersuchung in einem vom Landeshauptmann hierfür zugelassenen Untersuchungslabor durchgeführt wird.
 - 3. für Sachaufwand gemäß § 55 Abs. 1 Z 2 LMSVG je beprobtem Tier 5,16 €;
@@ -78,12 +78,12 @@ LMSVG
 (4) Die eingehobenen Zuschläge nach Abs. 1 Z 1 sind vom Landeshauptmann abzüglich eines Kostenanteils für die Entnahme der Proben von 13 € der Agentur gemäß § 7 des Gesundheits- und Ernährungssicherheitsgesetzes – GESG, BGBl. I Nr. 63/2002, zu überweisen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40115669","since":"2010-02-06","amended_by":"BGBl. II Nr. 46/2010"} -->
+<!-- {"label":"§ 4","id":"NOR40193131","since":"2017-07-01","amended_by":"BGBl. II Nr. 119/2017"} -->
 
 **Zuschläge für Rückstandskontrollen bei Milch, Eiern und Fischereierzeugnissen**
 § 4. (1) Zuschläge für Rückstandskontrollen gemäß § 56 LMSVG sind bei nachfolgend aufgeführten Erzeugnissen zu entrichten, und zwar je Kalenderjahr
-- 1. vom Erstverarbeitungsbetrieb 0,05 € je verarbeitete Tonne Rohmilch;
-- 2. von Eipackstellen 0,09 € je 1000 Stück erstmalig sortierter Eier;
+- 1. vom Erstverarbeitungsbetrieb 0,09 € je verarbeitete Tonne Rohmilch;
+- 2. von Eipackstellen 0,11 € je 1000 Stück erstmalig sortierter Eier;
 - 3. vom Betrieb für Fischereierzeugnisse 5 € je Tonne Primärerzeugnisse.
 (2) Die Einhebung des Zuschlages gemäß Abs. 1 hat gemeinsam mit der Gebühr für Hygienekontrollen nach § 2 Abs. 1 Z 3 zu erfolgen. Dabei sind im Nachhinein auch die Zuschläge für jene Kalenderjahre einzuheben, in denen keine Kontrollen gemäß § 2 Abs. 1 Z 3 stattgefunden haben.
 (3) § 3 Abs. 4 gilt sinngemäß.
@@ -109,8 +109,9 @@ LMSVG
 (2) Soweit in dieser Verordnung auf Bundesgesetze oder andere Verordnungen der Bundesministerin für Gesundheit, Familie und Jugend oder auf unmittelbar anwendbare Rechtsvorschriften der Europäischen Gemeinschaft verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40115671","since":"2010-02-06","amended_by":"BGBl. II Nr. 46/2010"} -->
+<!-- {"label":"§ 7","id":"NOR40193132","since":"2017-07-01","amended_by":"BGBl. II Nr. 119/2017"} -->
 
 **Inkrafttreten**
 § 7. (1) Diese Verordnung tritt am 1. Jänner 2008 in Kraft.
 (2) § 1 Abs. 1 Z 2 und § 2 Abs. 2 Z 1 jeweils in der Fassung der Verordnung BGBl. II Nr. 46/2010 sowie § 1 Abs. 3 treten am 1. Juli 2010 in Kraft.
+(3) „§ 3 Abs. 1 Z 1 lit. a, b und d, § 3 Abs. 1 Z 2 lit. a, § 4 Abs. 1 Z 1 und 2 und § 7 jeweils in der Fassung der Verordnung BGBl. II Nr. 119/2017 treten mit 1. Juli 2017 in Kraft.
