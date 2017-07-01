@@ -348,6 +348,11 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 (2) Die Einmalzahlung ist im 1. Quartal 2017 auszuzahlen.
 (3) Die Einmalzahlung gilt nicht als Einkommen im Sinne der Sozialentschädigungsgesetze. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten.
 
+## § 15k
+<!-- {"label":"§ 15k","id":"NOR40193096","since":"2017-07-01","amended_by":"BGBl. I Nr. 69/2017"} -->
+
+§ 15k. Ein Ersatz des Verdienstentganges kann von Personen, die im Rahmen einer Unterbringung in Kinder- oder Jugendheimen des Bundes, der Länder und der Kirchen oder in Pflegefamilien bis zum 31. Dezember 1999 Gewalt erlitten haben, nach dem 30. Juni 2017 nicht mehr geltend gemacht werden. Diesbezügliche ab dem 1. Juli 2017 eingebrachte Anträge gelten als Anträge nach dem HOG.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40193095","since":"2017-06-20","amended_by":"BGBl. I Nr. 69/2017"} -->
 
