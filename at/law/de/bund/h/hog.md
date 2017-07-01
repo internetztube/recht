@@ -12,6 +12,39 @@ language_status: "official"
 
 # Heimopferrentengesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR40204772","since":"2017-07-01","amended_by":"BGBl. I Nr. 49/2018"} -->
+
+**Personenkreis**
+§ 1. (1) Personen, die eine pauschalierte Entschädigungsleistung wegen nach dem 9. Mai 1945 bis zum 31. Dezember 1999 erlittener Gewalt im Rahmen einer Unterbringung in Kinder- oder Jugendheimen, als Kinder oder Jugendliche in Kranken-, Psychiatrie- und Heilanstalten beziehungsweise in vergleichbaren Einrichtungen der Gebietskörperschaften oder Gemeindeverbände, in entsprechenden privaten Einrichtungen, sofern diese funktional für einen Jugendwohlfahrtsträger tätig wurden, in entsprechenden Einrichtungen der Kirchen oder in Pflegefamilien von einem Heim-, Jugendwohlfahrts-, Krankenhausträger oder Träger der vergleichbaren Einrichtung beziehungsweise den von diesen mit der Abwicklung der Entschädigung beauftragten Institutionen erhalten haben, haben ab dem Zeitpunkt und für die Dauer der Zuerkennung einer Eigenpension, spätestens aber mit Beginn des Monats, der auf die Erreichung des Regelpensionsalters (§§ 253 und 617 Abs. 11 ASVG) folgt, Anspruch auf eine monatliche Rentenleistung nach diesem Bundesgesetz.
+(2) Personen, die eine Eigenpension beziehen oder das Regelpensionsalter erreicht haben, aber kein Ansuchen auf eine Entschädigung beim Heim- oder Jugendwohlfahrtsträger oder bei den von diesen mit der Abwicklung der Entschädigung beauftragten Institutionen gestellt haben, oder deren Ansuchen nicht entsprochen wurde, erhalten die Rentenleistung unter den sonstigen Voraussetzungen des Abs. 1, wenn sie wahrscheinlich machen, dass sie nach dem 9. Mai 1945 bis zum 31. Dezember 1999 in einem der genannten Heime oder in Pflegefamilien Opfer eines vorsätzlichen Gewaltdeliktes im Sinne des Strafgesetzbuches – StGB, BGBl. Nr. 60/1974, in der geltenden Fassung, wurden.
+(3) Personen, die laufende Geldleistungen nach den Mindestsicherungsgesetzen der Länder beziehen und wegen einer auf Dauer festgestellten Arbeitsunfähigkeit vom Einsatz der Arbeitskraft befreit sind, sind Beziehern einer Eigenpension ebenso gleichgestellt wie Bezieher eines Rehabilitationsgeldes, einer Waisenpension oder eines Waisenversorgungsgenusses wegen Erwerbsunfähigkeit nach sozialversicherungsrechtlichen Regelungen für die Dauer des Leistungsbezuges sowie Personen während der Dauer der in § 123 Abs. 4 Z 2 lit. a ASVG oder nach entsprechenden sozialversicherungsrechtlichen Regelungen normierten Angehörigeneigenschaft.
+(4) Ebenso gleichgestellt sind Personen, die wahrscheinlich machen, dass sie als Kinder oder Jugendliche nach dem 9. Mai 1945 bis zum 31. Dezember 1999 bei Unterbringung in Kranken-, Psychiatrie- und Heilanstalten beziehungsweise in diesen vergleichbaren Einrichtungen der Gebietskörperschaften, Gemeindeverbände, Kirchen oder in privaten Einrichtungen, sofern diese funktional für einen Jugendwohlfahrtsträger tätig wurden, Opfer eines vorsätzlichen Gewaltdeliktes im Sinne des Strafgesetzbuches – StGB, BGBl. Nr. 60/1974, in der geltenden Fassung, wurden.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40204773","since":"2017-07-01","amended_by":"BGBl. I Nr. 49/2018"} -->
+
+**Leistung**
+§ 2. (1) Die monatliche Rentenleistung beträgt 300 €. Auf die Rentenleistung ist ein nach dem Verbrechensopfergesetz (VOG), BGBl. Nr. 288/1972, wegen einer Schädigung in einem Heim, in Pflegefamilien oder in einer Krankenanstalt oder vergleichbaren Einrichtung erbrachter Ersatz des Verdienstentganges samt einer einkommensabhängigen Zusatzleistung anzurechnen und die Rentenleistung bei Änderung der Höhe des Ersatzes des Verdienstentganges und der einkommensabhängigen Zusatzleistung neuzubemessen. Übergenüsse und Nachträge sind von der gebührenden Rentenleistung abzuziehen oder mit ihr auszuzahlen. Die Rentenleistung gilt nicht als Einkommen im Sinne der Sozialversicherungs- und Sozialentschädigungsgesetze sowie der sonstigen bundesgesetzlichen Regelungen und ist unpfändbar. Von der Rentenleistung sind keine Beiträge zur Krankenversicherung zu entrichten.
+(2) Der Leistungsbetrag ist mit Wirkung ab 1. Jänner 2018 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres mit dem für den Bereich des Allgemeinen Sozialversicherungsgesetzes festgesetzten Anpassungsfaktor zu vervielfachen. Der vervielfachte Betrag ist auf einen Betrag von vollen 10 Cent zu runden; hiebei ist ein Betrag von unter 5 Cent zu vernachlässigen und ein Betrag von 5 Cent an auf 10 Cent zu ergänzen. Der gerundete Betrag ist die Basis der Anpassung für das jeweilige Folgejahr.
+(3) (Verfassungsbestimmung) Die Rentenleistung gilt nicht als Einkommen nach den Mindestsicherungsgesetzen der Länder und den sonstigen landesgesetzlichen Regelungen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40204774","since":"2017-07-01","amended_by":"BGBl. I Nr. 49/2018"} -->
+
+**Entscheidungsträger**
+§ 3. (1) Zur Entscheidung in Angelegenheiten nach diesem Bundesgesetz sind zuständig:
+- 1. für Bezieher einer Pension, eines Ruhegenusses oder eines Rehabilitationsgeldes nach dem
+  - a) Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955,
+  - b) Gewerblichen Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978,
+  - c) Freiberuflichen Sozialversicherungsgesetz (FSVG), BGBl. Nr. 624/1978,
+  - d) Bauern-Sozialversicherungsgesetz (BSVG), BGBl. Nr. 559/1978,
+  - e) Pensionsgesetz 1965 (PG 1965), BGBl. Nr. 340,
+der für die Gewährung der Pension, des Ruhegenusses oder die Feststellung des Anspruches auf Rehabilitationsgeld zuständige Sozialversicherungsträger.
+- 2. für alle sonstigen Antragsteller das Bundesamt für Soziales und Behindertenwesen.
+(2) Bezüglich der örtlichen Zuständigkeit gelten die beim jeweiligen Entscheidungsträger in Vollziehung der im Abs. 1 genannten Normen anzuwendenden Bestimmungen.
+(3) Eine während eines anhängigen Eigenpensionsverfahrens beantragte Rentenleistung ist bei Vorliegen der Voraussetzungen auch dann vom Pensionsversicherungsträger zuzuerkennen, wenn das Regelpensionsalter im Zuge dieses Pensionsverfahrens bereits erreicht wurde.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40193693","since":"2017-07-01"} -->
 
@@ -64,6 +97,32 @@ language_status: "official"
 **Auszahlung**
 § 10. Bezüglich der Auszahlung der Leistung gelten die beim jeweiligen Entscheidungsträger anzuwendenden Bestimmungen.
 
+## § 11
+<!-- {"label":"§ 11","id":"NOR40204776","since":"2017-07-01","amended_by":"BGBl. I Nr. 49/2018"} -->
+
+**Mitwirkung und Datenverarbeitung**
+§ 11. (1) Die Entscheidungsträger, die mit der pauschalierten Entschädigungsleistung und der Unterbringung befassten Stellen der Gebietskörperschaften oder Gemeindeverbände, die privaten Heim- und Krankenhausträger oder Träger vergleichbarer Einrichtungen, die Volksanwaltschaft und die Rentenkommission sowie die Kirchen und die von diesen mit der Abwicklung der Entschädigung beauftragten Institutionen bzw. die Clearingstellen, die über für die Vollziehung dieses Bundesgesetzes relevante personenbezogene Daten verfügen, sind verpflichtet, auf Verlangen einander sowie den Gerichten die zur Feststellung der Gebührlichkeit der Leistung erforderlichen personenbezogenen Daten betreffend Generalien der Anspruchsberechtigten oder Anspruchswerber und Zugehörigkeit zum anspruchsberechtigten Personenkreis (§ 1) zu übermitteln.
+(2) Ist in Angelegenheiten nach diesem Bundesgesetz das Bundesamt für Soziales und Behindertenwesen zuständig, so obliegen die Mitwirkung an der Zahlbarstellung der Leistung sowie die Mitwirkung an der Durchführung von Verfahren nach diesem Bundesgesetz der Bundesrechenzentrum GmbH.
+(3) Die Mitwirkungspflicht umfasst auch die Übermittlung von Stammdaten sowie von personenbezogenen Daten betreffend die Unterbringung im Heim, in Pflegefamilien sowie in Krankenanstalten und vergleichbaren Einrichtungen und zuerkannter Entschädigungsleistung, sofern diese personenbezogenen Daten eine wesentliche Voraussetzung für die Gebührlichkeit der Rentenleistung (§ 1) bilden. Eine wesentliche Voraussetzung liegt dann vor, wenn ohne diese Daten ein gesetzeskonformer Vollzug nicht erfolgen kann.
+(4) Die in Frage kommenden Datenarten sind:
+- 1. Stammdaten der antragstellenden Personen:
+  - a) Namen (Vornamen, Nachnamen),
+  - b) Sozialversicherungsnummer und Geburtsdatum,
+  - c) Geschlecht,
+  - d) Adresse des Wohnsitzes oder Aufenthaltsortes,
+  - e) Telefon- und Faxnummer,
+  - f) E-Mail-Adresse,
+  - g) Bankverbindung und Kontonummer,
+- 2. personenbezogene Daten betreffend Opfereigenschaft:
+  - a) Entscheidung des Heim- oder Krankenhausträgers oder Trägers der vergleichbaren Einrichtung bzw. der beauftragten Institution (Entschädigungsleistung bzw. Ablehnung),
+  - b) Bezeichnung, Name, Ort, Zeitraum hinsichtlich der Unterbringung im Heim, bei den Pflegeeltern oder in einer Krankenanstalt oder vergleichbaren Einrichtung,
+soweit es sich um Fälle gemäß § 1 Abs. 2 handelt
+  - c) Bezeichnung, Ort und Zeitraum und Umstände der Gewaltausübung,
+  - d) die näheren Umstände und zugefügten Verletzungen,
+- 3. personenbezogene Daten über Vertretungsverhältnisse,
+- 4. personenbezogene Daten über die Höhe des Ersatzes des Verdienstentganges samt einkommensabhängiger Zusatzleistung nach dem VOG,
+- 5. personenbezogene Daten über Geldleistungen und festgestellte Arbeitsunfähigkeit nach den Mindestsicherungsgesetzen.
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40193701","since":"2017-07-01"} -->
 
@@ -83,6 +142,15 @@ language_status: "official"
 § 14. (1) Der Bund hat den Entscheidungsträgern nach § 3 Abs. 1 Z 1 die Aufwendungen nach diesem Bundesgesetz für die Leistungen gemäß § 2, die Zustellgebühren, den entsprechenden Anteil an den Verwaltungsaufwendungen und die sonstigen Aufwendungen zu ersetzen. Für die anteiligen Verwaltungsaufwendungen und die sonstigen Aufwendungen werden pauschal 5 vH der Aufwendungen für die Leistungen gemäß § 2 ersetzt.
 (2) Der Bund hat den Entscheidungsträgern nach § 3 Abs. 1 Z 1 den nach Abs. 1 gebührenden Kostenersatz im erforderlichen Ausmaß unter Bedachtnahme auf seine Kassenlage zu bevorschussen.
 (3) Die Kosten dieses Bundesgesetzes sind vom Detailbudget 21.03.04 des jeweiligen Bundesfinanzgesetzes zu leisten.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40204777","since":"2017-07-01","amended_by":"BGBl. I Nr. 49/2018"} -->
+
+**Rentenkommission**
+§ 15. (Verfassungsbestimmung) (1) (Verfassungsbestimmung) Die Volksanwaltschaft richtet eine weisungsfreie Rentenkommission ein. Die Rentenkommission ist bei Anträgen, bei denen noch keine pauschalierte Entschädigungsleistung erbracht wurde, zu befassen und hat erforderlichenfalls auf Grundlage eines von ihr zu veranlassenden Clearings nach sorgfältiger Einzelfallprüfung einen Vorschlag für eine nachvollziehbar begründete, schlüssige schriftliche Empfehlung des Kollegiums der Volksanwaltschaft für den Entscheidungsträger zu erstatten. Eine Befassung der Rentenkommission und Volksanwaltschaft kann, sofern es nicht § 5 Abs. 7 erfordert, entfallen, sofern die Voraussetzungen einer Eigenpension, des Regelpensionsalters, eines Leistungsbezuges oder einer Angehörigeneigenschaft gemäß § 1 Abs. 3 noch nicht vorliegen und der Antrag daher aus diesen Gründen abzuweisen ist. Über materielle Entscheidungen der Entscheidungsträger nach § 1 Abs. 1 bis 4 und § 5 Abs. 7 ist die Rentenkommission und die Volksanwaltschaft im Nachhinein schriftlich zu informieren.
+(2) Die Rentenkommission und die Volksanwaltschaft haben sich mit den im Clearing festgestellten Umständen (Gewaltausübung, Verletzungen) der Straftat zu befassen. Die Rentenkommission kann eigene Erhebungen durchführen oder die Clearingstellen mit weiteren Sachverhaltsabklärungen betrauen. Für die von der Volksanwaltschaft, der Rentenkommission und den befassten Clearingstellen zu erhebenden, übermittelnden und verarbeitenden personenbezogenen Daten gelten die Bestimmungen der §§ 11 und 12.
+(3) Der Rentenkommission unter der Leitung der Volksanwaltschaft haben jedenfalls Vertreter von Opferhilfeorganisationen anzugehören. Die Rentenkommission entscheidet aufgrund von Richtlinien. Die Volksanwaltschaft erlässt diese Richtlinien sowie eine Geschäftsordnung und führt die Bürogeschäfte der Rentenkommission.
+(4) Anträge nach diesem Bundesgesetz können auch direkt bei der Kommission eingebracht werden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40193705","since":"2017-07-01"} -->
@@ -110,6 +178,12 @@ language_status: "official"
 **Vollziehung und Finanzierung**
 § 19. (1) Die Vollziehung dieses Bundesgesetzes obliegt dem Bundesminister für Arbeit, Soziales und Konsumentenschutz.
 (2) Zur Bedeckung der für die Rentenkommission, des durch sie beauftragten Clearings und die Projektförderung im Jahr 2017 anfallenden Kosten ist vom Bundesminister für Finanzen ein Betrag von 1 Mio. € aus dem allgemeinen Bundeshaushalt zur Verfügung zu stellen.
+
+## § 19b
+<!-- {"label":"§ 19b","id":"NOR40204779","since":"2017-07-01","amended_by":"BGBl. I Nr. 49/2018"} -->
+
+**Übergangsrecht**
+§ 19b. Bei Anträgen nach der neuen Rechtslage des § 1 Abs. 1, 2, 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2018 beginnt der einjährige Fristenlauf des § 5 Abs. 1 mit 1. Juli 2018. Verfahren, die aufgrund der bisherigen Rechtslage abweisend entschieden wurden, sind, sofern sich aus der nunmehrigen Rechtslage ein Anspruch erkennen lässt, von amtswegen vom ursprünglichen Entscheidungsträger neu zu entscheiden.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40193709","since":"2017-07-01"} -->
