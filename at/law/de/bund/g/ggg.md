@@ -395,7 +395,7 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren – zusätzlich zu den Änderungen nach Abs. 1 – jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40195871","since":"2017-06-26","amended_by":"BGBl. I Nr. 122/2017"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40195872","since":"2017-07-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes.
@@ -746,6 +746,7 @@ Zu Z I lit. b und c:
 14. Die Eintragung der Zweigniederlassung eines Rechtsträgers unterliegt der Gebührenpflicht nach Tarifpost 10 I lit. b.
 15. Im Fall der Löschung eines Rechtsträgers sind alle damit verbundenen Löschungen von den Eintragungsgebühren befreit.
 15a. Einreichungen gemäß §§ 277 bis 281 UGB, die mangels Überschreitens der Umsatzerlösgrenze in Papierform erfolgen dürften (§ 277 Abs. 6 zweiter Satz UGB), die aber dennoch im Weg des elektronischen Rechtsverkehrs spätestens sechs Monate nach dem Bilanzstichtag vorgenommen werden, sind von der Eintragungsgebühr nach Tarifpost 10 I lit. b Z 5a befreit; die Gebührenbefreiung ist unter ziffernmäßiger Angabe der Umsatzerlöse geltend zu machen.
+15b. Die Gebühren für die Eintragungen, die unmittelbar im Zusammenhang mit der Neugründung eines Betriebs anfallen, samt der damit im Zusammenhang stehenden Eingabengebühren, sind auch dann nicht zu erheben, wenn der amtliche Vordruck nach § 4 Abs. 1 und 3 NeuFöG bis spätestens 14 Tage nach dem Antrag auf Eintragung beim zuständigen Gericht einlangt und in diesem Antrag ausdrücklich die Gebührenbefreiung nach dem NeuFöG in Anspruch genommen und erklärt worden ist, dass der amtliche Vordruck innerhalb dieser Frist nachgereicht wird.
 Zu Z II:
 16. Anmerkung 7 zu Tarifpost 9 gilt sinngemäß, wenn Pfandrechte für dieselbe Forderung an mehreren Schiffen erworben werden.
 Zu Z III:
