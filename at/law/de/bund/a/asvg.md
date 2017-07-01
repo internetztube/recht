@@ -4681,10 +4681,7 @@ jedenfalls der knappschaftlichen Pensionsversicherung leistungszugehörig.
 
 **Feststellung von Versicherungs- und Schwerarbeitszeiten**
 § 247. (1) Der leistungszuständige Pensionsversicherungsträger hat die nach den österreichischen Rechtsvorschriften zu berücksichtigenden Versicherungszeiten festzustellen, wenn dies der (die) Versicherte beantragt. Für die Antragstellung und die Feststellung der Leistungszuständigkeit ist § 223 Abs. 2 entsprechend anzuwenden.
-(2) Der leistungszuständige Pensionsversicherungsträger hat die Schwerarbeitszeiten im Sinne des § 607 Abs. 14 dieses Bundesgesetzes und des § 4 Abs. 4 APG festzustellen, wenn die versicherte Person
-- 1. bereits 444 Versicherungsmonate erworben hat und
-- 2. dies frühestens drei Jahre vor Vollendung des Anfallsalters nach § 607 Abs. 12 oder frühestens drei Jahre vor Vollendung des frühestmöglichen Anfallsalters nach § 4 Abs. 3 APG beantragt.
-Abs. 1 zweiter Satz ist anzuwenden.
+(2) Der leistungszuständige Pensionsversicherungsträger hat die Schwerarbeitszeiten im Sinne des § 607 Abs. 14 dieses Bundesgesetzes und des § 4 Abs. 4 APG festzustellen, wenn die versicherte Person dies frühestens zehn Jahre vor Vollendung des Anfallsalters nach § 607 Abs. 12 dieses Bundesgesetzes oder frühestens zehn Jahre vor Vollendung des frühestmöglichen Anfallsalters nach § 4 Abs. 3 APG beantragt und auf Grund der bisher erworbenen Versicherungsmonate anzunehmen ist, dass die Voraussetzungen nach § 607 Abs. 14 dieses Bundesgesetzes oder nach § 4 Abs. 3 APG vor der Erreichung des Regelpensionsalters erfüllt werden. Abs. 1 zweiter Satz ist anzuwenden.
 
 ## § 247a
 <!-- {"label":"§ 247a","id":"NOR40080728","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
@@ -6772,6 +6769,53 @@ Die unter den Z 1 und 2 genannten Feststellungen hat der Versicherungsträger vo
 (4) In den Fällen des Abs. 1 hat der Bundesminister für Arbeit, Soziales und Konsumentenschutz die vorläufige Durchführung und, wenn ein gerichtliches Verfahren nicht anhängig ist, die Erbringung der in Betracht kommenden Leistungen bis zur Rechtskraft der Entscheidung einem Versicherungsträger nach freiem Ermessen zu übertragen. Der mit der vorläufigen Durchführung der Versicherung betraute Versicherungsträger hat darauf Bedacht zu nehmen, dass das Ausmaß der ihm zur Erbringung übertragenen vorläufigen Leistung die voraussichtliche endgültige Leistung nicht übersteigt. Ist ein gerichtliches Verfahren anhängig, so ist, nach der Übertragung der Durchführung der Versicherung an einen Versicherungsträger durch den Bundesminister für Arbeit, Soziales und Konsumentenschutz, auch dieser Versicherungsträger Beklagter und ihm gegenüber § 74 Abs. 2 ASGG sinngemäß anzuwenden. Die vorläufigen Beiträge und Leistungen sind auf die endgültigen Beiträge und Leistungen anzurechnen. Die beteiligten Versicherungsträger haben binnen drei Monaten nach Rechtskraft der Entscheidung über den Zuständigkeits- oder Zugehörigkeitsstreit miteinander abzurechnen.
 (5) Die Abs. 1 bis 4 gelten entsprechend auch im Verhältnis zu den Sonderversicherungen (§ 2 Abs. 2).
 (6) In Fällen des Abs. 1, die Angelegenheiten der Kranken- und Unfallversicherung berühren, hat der Bundesminister für Arbeit, Soziales und Konsumentenschutz vor der Entscheidung das Einvernehmen mit dem Bundesminister für Gesundheit herzustellen.
+
+## § 412a
+<!-- {"label":"§ 412a","id":"NOR40196126","since":"2017-07-01","amended_by":"BGBl. I Nr. 125/2017"} -->
+
+**Verfahren zur Klärung der Versicherungszuordnung**
+§ 412a. Zur Klärung der Versicherungszuordnung ist ein Verfahren mit wechselseitigen Verständigungspflichten des Krankenversicherungsträgers und der Sozialversicherungsanstalt der gewerblichen Wirtschaft bzw. der Sozialversicherungsanstalt der Bauern durchzuführen. Die Einleitung dieses Verfahrens erfolgt
+- 1. auf Grund einer amtswegigen Sachverhaltsfeststellung (§§ 412b und 412c) oder
+- 2. auf Grund der Anmeldung zur Pflichtversicherung (§ 412d)
+  - a) nach § 2 Abs. 1 Z 1 GSVG, soweit es sich um Berechtigte zur Ausübung eines freien Gewerbes handelt, die von den Trägern der Krankenversicherung und der Sozialversicherungsanstalt der gewerblichen Wirtschaft einvernehmlich bestimmt wurden, oder
+  - b) nach § 2 Abs. 1 Z 4 GSVG oder
+  - c) nach § 2 Abs. 1 Z 1 letzter Satz BSVG in Verbindung mit Punkt 6 oder 7 der Anlage 2 zum BSVG oder
+- 3. auf Antrag der versicherten Person oder ihres Auftraggebers/ihrer Auftraggeberin (§ 412e).
+
+## § 412b
+<!-- {"label":"§ 412b","id":"NOR40196127","since":"2017-07-01","amended_by":"BGBl. I Nr. 125/2017"} -->
+
+**Versicherungszuordnung auf Grund einer amtswegigen Sachverhaltsfeststellung (Neuzuordnung)**
+§ 412b. (1) Stellt der Krankenversicherungsträger oder das Finanzamt bei der Prüfung nach § 41a dieses Bundesgesetzes oder nach § 86 EStG 1988 für eine im geprüften Zeitraum nach dem GSVG bzw. nach dem BSVG versicherte Person einen Sachverhalt fest, der zu weiteren Erhebungen über eine rückwirkende Feststellung der Pflichtversicherung nach diesem Bundesgesetz (Neuzuordnung) Anlass gibt, so hat der Krankenversicherungsträger oder das Finanzamt die Sozialversicherungsanstalt der gewerblichen Wirtschaft bzw. die Sozialversicherungsanstalt der Bauern ohne unnötigen Aufschub von dieser Prüfung zu verständigen. Die Verständigung hat den Namen, die Versicherungsnummer sowie den geprüften Zeitraum und die Art der Tätigkeit zu enthalten.
+(2) Erfolgt eine Verständigung nach Abs. 1, so sind die weiteren Ermittlungen vom Krankenversicherungsträger und von der Sozialversicherungsanstalt der gewerblichen Wirtschaft bzw. der Sozialversicherungsanstalt der Bauern im Rahmen ihres jeweiligen Wirkungsbereiches durchzuführen.
+
+## § 412c
+<!-- {"label":"§ 412c","id":"NOR40196128","since":"2017-07-01","amended_by":"BGBl. I Nr. 125/2017"} -->
+
+**Bindungswirkung, Bescheidzustellung**
+§ 412c. (1) Wird nach Abschluss der Prüfungen nach § 412b das Vorliegen einer Pflichtversicherung
+- 1. nach dem ASVG vom Krankenversicherungsträger und dem Dienstgeber oder
+- 2. nach dem ASVG oder nach dem GSVG bzw. BSVG vom Krankenversicherungsträger und der Sozialversicherungsanstalt der gewerblichen Wirtschaft bzw. der Sozialversicherungsanstalt der Bauern
+bejaht, so sind die Krankenversicherungsträger, die Sozialversicherungsanstalt der gewerblichen Wirtschaft bzw. die Sozialversicherungsanstalt der Bauern und das Finanzamt bei einer späteren Prüfung an diese Beurteilung gebunden (Bindungswirkung).
+(2) Wird nach Abschluss der Prüfungen nach § 412b vom Krankenversicherungsträger das Vorliegen einer Pflichtversicherung nach diesem Bundesgesetz bejaht, während die Sozialversicherungsanstalt der gewerblichen Wirtschaft bzw. die Sozialversicherungsanstalt der Bauern vom Vorliegen einer Pflichtversicherung nach dem GSVG bzw. BSVG ausgeht, so hat der Krankenversicherungsträger die Pflichtversicherung nach diesem Bundesgesetz mit Bescheid festzustellen. Die Behörden sind an diese Beurteilung gebunden (Bindungswirkung), wenn der Bescheid des Krankenversicherungsträgers rechtskräftig wurde.
+(3) Im Bescheid hat sich der Krankenversicherungsträger im Rahmen der rechtlichen Beurteilung mit dem abweichenden Vorbringen der Sozialversicherungsanstalt der gewerblichen Wirtschaft bzw. der Sozialversicherungsanstalt der Bauern auseinander zu setzen.
+(4) Bescheide des Krankenversicherungsträgers sind neben der versicherten Person und ihrem Dienstgeber auch der Sozialversicherungsanstalt der gewerblichen Wirtschaft bzw. der Sozialversicherungsanstalt der Bauern sowie dem sachlich und örtlich zuständigen Finanzamt zuzustellen.
+(5) Die Bindungswirkung nach den Abs. 1 und 2 gilt nicht, wenn eine Änderung des für die Beurteilung der Pflichtversicherung maßgeblichen Sachverhaltes eingetreten ist.
+
+## § 412d
+<!-- {"label":"§ 412d","id":"NOR40196129","since":"2017-07-01","amended_by":"BGBl. I Nr. 125/2017"} -->
+
+**Versicherungszuordnung auf Grund der Anmeldung zur Pflichtversicherung (Vorabprüfung)**
+§ 412d. Auf die Versicherungszuordnung auf Grund der Anmeldung zur Pflichtversicherung nach § 2 Abs. 1 Z 1 GSVG (im Umfang nach § 412a Z 2) oder nach § 2 Abs. 1 Z 4 GSVG bzw. nach § 2 Abs. 1 Z 1 letzter Satz BSVG in Verbindung mit Punkt 6 oder 7 der Anlage 2 zum BSVG sind die §§ 412b und 412c so anzuwenden, dass
+- 1. die Sozialversicherungsanstalt der gewerblichen Wirtschaft bzw. die Sozialversicherungsanstalt der Bauern den Krankenversicherungsträger, der bei Vorliegen einer Pflichtversicherung nach diesem Bundesgesetz zuständig wäre, ohne unnötigen Aufschub von der Anmeldung zu verständigen hat;
+- 2. die Sozialversicherungsanstalt der gewerblichen Wirtschaft bzw. die Sozialversicherungsanstalt der Bauern die Ergebnisse in der Frage, ob eine Pflichtversicherung nach dem GSVG bzw. BSVG vorliegt, samt den zugrunde liegenden Unterlagen bei der Anmeldung dem Krankenversicherungsträger nach Z 1 zu übermitteln hat; dem Krankenversicherungsträger nach Z 1 sind sämtliche Erhebungsergebnisse zur Verfügung zu stellen;
+- 3. an die Stelle des Abschlusses der Prüfungen nach § 412c der Abschluss der Prüfungen nach den Z 1 und 2 tritt, wobei für die Bescheiderlassung § 412c Abs. 2 bis 4 gilt.
+
+## § 412e
+<!-- {"label":"§ 412e","id":"NOR40196130","since":"2017-07-01","amended_by":"BGBl. I Nr. 125/2017"} -->
+
+**Versicherungszuordnung auf Antrag**
+§ 412e. Die versicherte Person oder ihr Auftraggeber/ihre Auftraggeberin kann bei Vorliegen einer Pflichtversicherung nach § 2 GSVG bzw. § 2 Abs. 1 Z 1 letzter Satz BSVG beantragen, dass der Krankenversicherungsträger die dieser Versicherungszuordnung zugrunde liegende Erwerbstätigkeit prüft und feststellt, ob eine Pflichtversicherung nach diesem Bundesgesetz (Neuzuordnung) vorliegt. Die §§ 412b und 412c sind sinngemäß anzuwenden.
 
 ## § 413
 <!-- {"label":"§ 413","id":"NOR40151862","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2013"} -->
@@ -10098,7 +10142,7 @@ monatliche Gesamtbeitragsgrundlagen ersetzt wird und der Divisor 560 durch die u
 dabei gilt § 231 Z 1 mit der Maßgabe, dass Zeiten der freiwilligen Versicherung den Ersatzzeiten vorgehen; weiters sind als Beitragsmonate zu berücksichtigen:
 - – bis zu 60 Ersatzmonate für Zeiten der Kindererziehung (§§ 227a oder 228a dieses Bundesgesetzes oder §§ 116a oder 116b GSVG oder §§ 107a oder 107b BSVG), die sich nicht mit Beitragsmonaten decken,
 - – Ersatzmonate wegen eines Anspruches auf Wochengeld (§ 227 Abs. 1 Z 3), die sich nicht mit Ersatzmonaten nach § 227a oder nach § 228a decken,
-- – bis zu 30 Ersatzmonate für Zeiten eines Präsenz- oder Zivildienstes (§ 227 Abs. 1 Z 7 und 8 dieses Bundesgesetzes oder § 116 Abs. 1 Z 3 GSVG oder § 107 Abs. 1 Z 3 BSVG),
+- – Ersatzmonate für Zeiten eines Präsenz- oder Zivildienstes (§ 227 Abs. 1 Z 7 und 8 dieses Bundesgesetzes oder § 116 Abs. 1 Z 3 GSVG oder § 107 Abs. 1 Z 3 BSVG),
 - – Ersatzmonate wegen eines Krankengeldbezuges (§ 227 Abs. 1 Z 6),
 - – Ersatzmonate nach § 116 Abs. 1 Z 1 GSVG und nach § 107 Abs. 1 Z 1 BSVG, wenn für sie ein Beitrag in der Höhe von 22,8% der dreißigfachen Mindestbeitragsgrundlage nach § 76a Abs. 3 je Ersatzmonat unter sinngemäßer Anwendung des § 227 Abs. 4 entrichtet wird.
 § 261 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist – abweichend von Abs. 15 erster Satz – so anzuwenden, dass das Ausmaß von 1,78 Steigerungspunkten bis zum Ablauf des Jahres 2007 durch zwei Steigerungspunkte, im Jahr 2008 durch 1,95 Steigerungspunkte, im Jahr 2009 durch 1,90 Steigerungspunkte und im Jahr 2010 durch 1,85 Steigerungspunkte bzw. in der knappschaftlichen Pensionsversicherung das Ausmaß von 1,955 Steigerungspunkten bis zum Ablauf des Jahres 2007 durch 2,175 Steigerungspunkte, im Jahr 2008 durch 2,125 Steigerungspunkte, im Jahr 2009 durch 2,075 Steigerungspunkte und im Jahr 2010 durch 2,025 Steigerungspunkte ersetzt wird; Abs. 15 zweiter und dritter Satz sind anzuwenden. § 261 Abs. 4 ist nicht anzuwenden, wenn die Anspruchsvoraussetzungen – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 253b Abs. 1 Z 4) – bis zum Ablauf des 31. Dezember 2013 erfüllt sind. Ab 1. Jänner 2014 ist § 261 Abs. 4 so anzuwenden, dass an die Stelle des Regelpensionsalters das jeweils geltende Anfallsalter für die vorzeitige Alterspension bei langer Versicherungsdauer tritt; Abs. 11 ist entsprechend anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
@@ -10415,9 +10459,9 @@ erforderlich sind;
 - 4. als Beitragsmonate lediglich Beitragsmonate auf Grund einer Erwerbstätigkeit sowie die im ersten bis dritten Teilstrich des § 607 Abs. 12 genannten Ersatzmonate zu berücksichtigen sind.
 Als Beitragsmonate auf Grund einer Erwerbstätigkeit gelten auch folgende Versicherungsmonate nach § 3 Abs. 1 Z 2 APG:
 - – Versicherungsmonate nach § 8 Abs. 1 Z 2 lit. a dieses Bundesgesetzes,
-- – bis zu 30 Versicherungsmonate nach § 8 Abs. 1 Z 2 lit. d und e dieses Bundesgesetzes, § 3 Abs. 3 Z 1 und 2 GSVG und § 4a Abs. 1 Z 1 und 2 BSVG,
+- – Versicherungsmonate nach § 8 Abs. 1 Z 2 lit. d und e dieses Bundesgesetzes, § 3 Abs. 3 Z 1 und 2 GSVG und § 4a Abs. 1 Z 1 und 2 BSVG,
 - – bis zu 60 Versicherungsmonate nach § 8 Abs. 1 Z 2 lit. g dieses Bundesgesetzes, § 3 Abs. 3 Z 4 GSVG und § 4a Abs. 1 Z 4 BSVG, die sich nicht mit Zeiten einer Pflichtversicherung in der Pensionsversicherung auf Grund einer Erwerbstätigkeit decken.
-Die Höchstgrenzen von 30 und 60 Versicherungsmonaten dürfen auch bei Vorliegen von entsprechenden Ersatzmonaten nach Z 4 nicht überschritten werden. Für Versicherte nach den Z 1 und 2, die die Leistung nach Vollendung des 62. Lebensjahres beanspruchen, ist anstelle des § 261 Abs. 4 die Bestimmung des § 15 Abs. 4 Z 1 APG anzuwenden. § 261 Abs. 4 bzw. § 15 Abs. 4 Z 1 APG ist für die Zeit nach dem 31. Dezember 2023 so anzuwenden, dass an die Stelle des Regelpensionsalters nach § 253 Abs. 1 die jeweils geltende Altersgrenze nach § 3 des Bundesverfassungsgesetzes über unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialversicherten, BGBl. Nr. 832/1992, tritt.
+Die Höchstgrenze von 60 Versicherungsmonaten darf auch bei Vorliegen von entsprechenden Ersatzmonaten nach Z 4 nicht überschritten werden. Für Versicherte nach den Z 1 und 2, die die Leistung nach Vollendung des 62. Lebensjahres beanspruchen, ist anstelle des § 261 Abs. 4 die Bestimmung des § 15 Abs. 4 Z 1 APG anzuwenden. § 261 Abs. 4 bzw. § 15 Abs. 4 Z 1 APG ist für die Zeit nach dem 31. Dezember 2023 so anzuwenden, dass an die Stelle des Regelpensionsalters nach § 253 Abs. 1 die jeweils geltende Altersgrenze nach § 3 des Bundesverfassungsgesetzes über unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialversicherten, BGBl. Nr. 832/1992, tritt.
 
 ## § 618
 <!-- {"label":"§ 618","id":"NOR40061142","since":"2004-12-31","amended_by":"BGBl. I Nr. 171/2004"} -->
