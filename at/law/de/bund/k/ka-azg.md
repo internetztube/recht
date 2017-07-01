@@ -209,14 +209,6 @@ verrichten.
 - 1. die Voraussetzungen nach Abs. 3 Z 2 und 3 nicht vorliegen oder
 - 2. dies zum Schutz der Sicherheit oder Gesundheit der Dienstnehmer/innen erforderlich ist.
 
-## § 9
-<!-- {"label":"§ 9","id":"NOR40034266","since":"2002-08-01"} -->
-
-**ABSCHNITT 5**
-**Sonstige Vorschriften**
-**Auflagepflicht**
-§ 9. Der/die Dienstgeber/in hat im Betrieb bzw. in der Dienststelle an geeigneter, für den/die Dienstnehmer/in leicht zugänglicher Stelle einen Abdruck dieses Bundesgesetzes aufzulegen oder den Dienstnehmer/innen mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen.
-
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40034267","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
 
