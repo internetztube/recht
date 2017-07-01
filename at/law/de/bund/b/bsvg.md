@@ -849,12 +849,12 @@ Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger insbeson
 (4) Alle für die Entrichtung von Beiträgen geltenden Bestimmungen gelten auch für die Nachentrichtung verjährter Beiträge, soweit in den Abs. 1 und 2 nichts anderes bestimmt ist; Einbringungsmaßnahmen bei Nichtzahlung der verjährten Beiträge sind ausgeschlossen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40120834","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 40","id":"NOR40196068","since":"2017-07-01","amended_by":"BGBl. I Nr. 125/2017"} -->
 
 **Rückforderung ungebührlich entrichteter Beiträge**
 § 40. (1) Zu Ungebühr entrichtete Beiträge können, soweit im folgenden nichts anderes bestimmt wird, zurückgefordert werden. Das Recht auf Rückforderung verjährt nach Ablauf von fünf Jahren nach deren Zahlung. Der Lauf der Verjährung des Rückforderungsrechtes wird durch Einleitung eines Verwaltungsverfahrens zur Herbeiführung einer Entscheidung, aus der sich die Ungebührlichkeit der Beitragsentrichtung ergibt, bis zu einem Anerkenntnis durch den Versicherungsträger bzw. bis zum Eintritt der Rechtskraft der Entscheidung im Verwaltungsverfahren unterbrochen.
 (2) Die Rückforderung von Beiträgen, durch welche eine Formalversicherung begründet wurde, sowie von Beiträgen zu einer Versicherung, aus welcher innerhalb des Zeitraumes, für den Beiträge ungebührlich entrichtet worden sind, eine Leistung erbracht wurde, ist für den gesamten Zeitraum ausgeschlossen. Desgleichen ist die Rückforderung ausgeschlossen, wenn nach dem Zeitraum, für den Beiträge ungebührlich entrichtet worden sind, eine Leistung zuerkannt worden ist und die Beiträge auf den Bestand oder das Ausmaß des Leistungsanspruches von Einfluß waren, es sei denn, der zur Leistungserbringung zuständige Versicherungsträger hatte die Möglichkeit, im Wege einer Wiederaufnahme des Verfahrens (§ 69 des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51) neuerlich über den Leistungsanspruch zu entscheiden und konnte die zu Unrecht geleisteten Beträge mit Erfolg zur Gänze zurückfordern.
-(3) Wenn statt des Versicherungsträgers, an den die Beiträge zu Ungebühr entrichtet worden sind, ein anderer Versicherungsträger zur Leistungserbringung zuständig war und dem ersteren Versicherungsträger gegenüber dem letzteren ein Ersatzanspruch für zu Unrecht erbrachte Leistungen gemäß § 170 zusteht, hat der unzuständige Versicherungsträger die ungebührlich entrichteten Beiträge ohne Rücksicht auf die Verjährungsfrist (Abs. 1) für den gesamten Zeitraum, für den an den zuständigen Versicherungsträger nachträglich Beiträge zu entrichten sind, an den zuständigen Versicherungsträger zu überweisen. Dem unzuständigen Versicherungsträger hat jedoch jener Betrag zu verbleiben, der zur Deckung seiner Aufwendungen unter Berücksichtigung des Ersatzanspruches nach § 170 erforderlich ist. Der überwiesene Betrag ist auf die dem zuständigen Versicherungsträger geschuldeten Beiträge anzurechnen. Der zuständige Versicherungsträger hat einen hiedurch allenfalls entstehenden Überschuß an Beiträgen dem Beitragsschuldner gutzuschreiben bzw., falls dies nicht möglich ist, zu erstatten.
+(3) Wird rückwirkend festgestellt, dass eine bestimmte Nebentätigkeit im Sinne des § 2 Abs. 1 Z 1 letzter Satz die Pflichtversicherung nach dem ASVG begründet, so hat die Sozialversicherungsanstalt der Bauern die auf diese Tätigkeit entfallenden Teile der Beiträge zur Pflichtversicherung in der Kranken-, Pensions- und Unfallversicherung, die zu Ungebühr entrichtet wurden, an den für die Beitragseinhebung zuständigen Krankenversicherungsträger zu überweisen, wenn es sich bei der in Betracht kommenden Person um den Betriebsführer/die Betriebsführerin selbst handelt. Bezieht sich die Beitragsüberweisung hingegen auf eine hauptberuflich beschäftigte angehörige Person, so sind nur die personenbezogenen Teile der Beiträge zur Pflichtversicherung in der Kranken- und Pensionsversicherung davon umfasst. Abs. 1 ist nicht anzuwenden. Der zuständige Versicherungsträger hat die überwiesenen Beitragsteile auf die ihm geschuldeten Beiträge anzurechnen. Übersteigen die anzurechnenden die dem zuständigen Versicherungsträger geschuldeten Beiträge, so ist der Überschuss dem Beitragsschuldner/der Beitragsschuldnerin nach diesem Bundesgesetz durch den zuständigen Versicherungsträger zu erstatten.
 (4) Abs. 2 gilt nicht für Beiträge, die zwar nicht zur Gänze ungebührlich, jedoch von einer zu hohen Beitragsgrundlage oder unter Anwendung eines zu hohen Beitragssatzes entrichtet worden sind, sofern innerhalb des in Betracht kommenden Zeitraumes nur solche Leistungen erbracht wurden, die auch dann, wenn die Beiträge in richtiger Höhe entrichtet worden wären, im gleichen Ausmaß gebührt hätten.
 (5) Die Rückforderung ungebührlich entrichteter Beiträge steht dem Beitragsschuldner (§ 33 Abs. 2), in den Fällen des § 2 Abs. 5 und § 3 Abs. 3 der Verlassenschaft zu.
 
@@ -1831,14 +1831,11 @@ die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten
 und die nicht schon auf Grund anderer Bestimmungen als Versicherungszeiten erworben wurden, gelten, sofern der Versicherte vor der Anhaltung Beitragszeiten oder Ersatzzeiten in der Pensionsversicherung nach diesem Bundesgesetz erworben hat, als Versicherungszeiten. Hiebei gelten die vor dem 1. Jänner 1957 gelegenen Anhaltungszeiten als Ersatzzeiten und die nach diesem Zeitpunkt gelegenen Anhaltungszeiten als Beitragszeiten der Pflichtversicherung. Die auf diese Beitragszeiten entfallenden Beiträge hat der Bund an den Versicherungsträger nach den jeweils in Geltung gestandenen Vorschriften nachzuentrichten; hiebei ist die Beitragsgrundlage unter Zugrundelegung des letzten vor der Anhaltung in Betracht kommenden Versicherungswertes im Sinne des § 23 zu ermitteln. Kann ein Versicherungswert nicht ermittelt werden, weil von den Finanzbehörden für den land(forst)wirtschaftlichen Betrieb ein Einheitswert des land(forst)wirtschaftlichen Vermögens gemäß den §§ 29 bis 50 des Bewertungsgesetzes nicht festgestellt wird, ist die Beitragsgrundlage in entsprechender Anwendung des § 23 Abs. 4 zu ermitteln. Für das Ausmaß der Beiträge gilt der nach der zeitlichen Lagerung der Zeiten jeweils in Betracht kommende Beitragssatz.
 
 ## § 108a
-<!-- {"label":"§ 108a","id":"NOR40080819","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
+<!-- {"label":"§ 108a","id":"NOR40196071","since":"2017-07-01","amended_by":"BGBl. I Nr. 125/2017"} -->
 
 **Feststellung von Versicherungs- und Schwerarbeitszeiten**
 § 108a. (1) Der Versicherungsträger hat die nach den österreichischen Rechtsvorschriften zu berücksichtigenden Versicherungszeiten festzustellen, wenn dies der (die) Versicherte beantragt. Für die Antragstellung ist § 104 Abs. 2 entsprechend anzuwenden.
-(2) Der Versicherungsträger hat die Schwerarbeitszeiten im Sinne des § 287 Abs. 13a dieses Bundesgesetzes und des § 4 Abs. 4 APG festzustellen, wenn die versicherte Person
-- 1. bereits 444 Versicherungsmonate erworben hat und
-- 2. dies frühestens drei Jahre vor Vollendung des Anfallsalters nach § 287 Abs. 12 oder frühestens drei Jahre vor Vollendung des frühestmöglichen Anfallsalters nach § 4 Abs. 3 APG beantragt.
-Abs. 1 zweiter Satz ist anzuwenden.
+(2) Der Versicherungsträger hat die Schwerarbeitszeiten im Sinne des § 287 Abs. 13a dieses Bundesgesetzes und des § 4 Abs. 4 APG festzustellen, wenn die versicherte Person dies frühestens zehn Jahre vor Vollendung des Anfallsalters nach § 287 Abs. 12 dieses Bundesgesetzes oder frühestens zehn Jahre vor Vollendung des frühestmöglichen Anfallsalters nach § 4 Abs. 3 APG beantragt und auf Grund der bisher erworbenen Versicherungsmonate anzunehmen ist, dass die Voraussetzungen nach § 287 Abs. 13a dieses Bundesgesetzes oder nach § 4 Abs. 3 APG vor der Erreichung des Regelpensionsalters erfüllt werden. Abs. 1 zweiter Satz ist anzuwenden.
 
 ## § 108b
 <!-- {"label":"§ 108b","id":"NOR40080820","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
@@ -3494,6 +3491,12 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 - 6. die Erlassung eines Bescheides gemäß § 367 Abs. 2 ASVG dann unterbleiben kann, wenn der Versicherungsträger auf eine auszuzahlende Pension jene Ansprüche auf Kostenbeteiligung des Pensionisten aufrechnet, die in den letzten vier Monaten für ärztliche Hilfe oder für chirurgische oder konservierende Zahnbehandlung fällig geworden sind, und der Versicherte die Erlassung eines Bescheides nicht binnen einem Jahr ab seiner Verständigung von der Aufrechnung beantragt;
 - 7. § 414 Abs. 2 und 3 ASVG nicht anzuwenden ist.
 
+## § 182a
+<!-- {"label":"§ 182a","id":"NOR40196077","since":"2017-07-01","amended_by":"BGBl. I Nr. 125/2017"} -->
+
+**Verfahren zur Klärung der Versicherungszuordnung, Bindungswirkung**
+§ 182a. Der Versicherungsträger hat die §§ 412a bis 412e ASVG sinngemäß anzuwenden. Wird die Pflichtversicherung nach diesem Bundesgesetz vom Krankenversicherungsträger nach dem ASVG und dem Versicherungsträger bejaht (§ 412c Abs. 1 Z 2 ASVG), so hat der Versicherungsträger die Pflichtversicherung nach diesem Bundesgesetz mit Bescheid festzustellen.
+
 ## § 183
 <!-- {"label":"§ 183","id":"NOR40027156","since":"2001-01-01"} -->
 
@@ -4964,7 +4967,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (2) § 26 Abs. 1a in der Fassung der Z 3 tritt rückwirkend mit Ablauf des 31. März 2003 außer Kraft.
 
 ## § 287
-<!-- {"label":"§ 287","id":"NOR40137712","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 287","id":"NOR40196073","since":"2017-07-01","amended_by":"BGBl. I Nr. 125/2017"} -->
 
 **Schlussbestimmungen zu Art. 75 Teil 2 des Budgetbegleitgesetzes 2003, BGBl. I Nr. 71**
 § 287. (1) Es treten in Kraft:
@@ -5003,23 +5006,23 @@ monatliche Gesamtbeitragsgrundlagen ersetzt wird und der Divisor 560 durch die u
 (7) Auf Personen, die die Anspruchsvoraussetzungen für die Alterspension spätestens am 31. Dezember 2003 erfüllen, sind die §§ 113, 114, 121, 130, 134a und 255 Abs. 18 in der am 31. Dezember 2003 in Geltung gestandenen Fassung weiterhin anzuwenden, sofern es für diese Personen günstiger ist. Gleiches gilt für Personen, die trotz Vorliegens der Voraussetzungen nach Abs. 9 erster Satz nicht die vorzeitige Alterspension bei langer Versicherungsdauer, sondern die Alterspension in Anspruch nehmen.
 (8) Auf Personen, die Anspruch auf vorzeitige Alterspension bei Arbeitslosigkeit oder auf vorzeitige Alterspension bei langer Versicherungsdauer oder auf Gleitpension haben, ist weiterhin die am 31. Dezember 2003 geltende Rechtslage anzuwenden, wenn der Stichtag vor dem 1. Jänner 2004 liegt.
 (8a) Auf Personen, die Anspruch auf vorzeitige Alterspension bei langer Versicherungsdauer mit einem Stichtag nach dem 31. Dezember 2003 und vor dem 2. Juni 2004 haben, sind, sofern nicht Abs. 9 anzuwenden ist, die §§ 121 Abs. 3 sowie 122 Abs. 2 und 3 in der am 30. Juni 2004 geltenden Fassung ab 1. Juli 2004 weiterhin anzuwenden. Abs. 11 gilt entsprechend.
-(9) Auf Personen, die die Anspruchsvoraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer (vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer) mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 122 Abs. 1 Z 4) spätestens am 31. Dezember 2003 erfüllen, sind die §§ 113, 114, 122, 130, 134 und 276 Abs. 5 in der am 31. Dezember 2003 in Geltung gestandenen Fassung weiterhin anzuwenden, sofern es für diese Personen günstiger ist. § 276 Abs. 5 in der am 31. Dezember 2003 in Geltung gestandenen Fassung ist jedoch nur dann weiterhin anzuwenden, wenn auch die erforderlichen Beitragsmonate bis zu diesem Zeitpunkt vorliegen.
+(9) Auf Personen, die die Anspruchsvoraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer (vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer) – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 122 Abs. 1 Z 4) – spätestens am 31. Dezember 2003 erfüllen, sind die §§ 113, 114, 122, 130, 134 und 276 Abs. 5 in der am 31. Dezember 2003 in Geltung gestandenen Fassung weiterhin anzuwenden, sofern es für diese Personen günstiger ist. § 276 Abs. 5 in der am 31. Dezember 2003 in Geltung gestandenen Fassung ist jedoch nur dann weiterhin anzuwenden, wenn auch die erforderlichen Beitragsmonate bis zu diesem Zeitpunkt vorliegen.
 (9a) Auf Personen, die am Stichtag (§ 104 Abs. 2) nach Abs. 9, 10, 12, 13 oder 13a die Anspruchsvoraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer erfüllen, ist § 123 Abs. 1 Z 3 in der am 31. Dezember 2003 in Geltung gestandenen Fassung weiterhin anzuwenden.
 (10) Die am 31. Dezember 2003 geltenden Bestimmungen über die vorzeitige Alterspension bei langer Versicherungsdauer sind – mit Ausnahme der §§ 46 Abs. 1, 113, 114, 130 und 134 – auf Versicherungsfälle, in denen der Stichtag nach dem 30. Juni 2004 liegt, weiterhin anzuwenden, jedoch tritt abweichend von § 122 Abs. 1
 - 1. an die Stelle des 738. Lebensmonates, wenn der Versicherte diesen Lebensmonat vollendet
-| –– im Juli oder August oder September 2004 | der 740. Lebensmonat, |
-| –– im Oktober oder November oder Dezember 2004 | der 742. Lebensmonat, |
-| –– im Jänner oder Februar oder März 2005 | der 743. Lebensmonat, |
-| –– im April oder Mai oder Juni 2005 | der 744. Lebensmonat, |
-| –– im Juli oder August oder September 2005 | der 745. Lebensmonat, |
-| –– im Oktober oder November oder Dezember 2005 | der 746. Lebensmonat, |
-| –– im Jänner oder Februar oder März 2006 | der 747. Lebensmonat, |
-| –– im April oder Mai oder Juni 2006 | der 748. Lebensmonat, |
-| –– im Juli oder August oder September 2006 | der 749. Lebensmonat, |
-| –– im Oktober oder November oder Dezember 2006 | der 750. Lebensmonat, |
-| –– im Jänner oder Februar oder März 2007 | der 751. Lebensmonat, |
-| –– im April oder Mai oder Juni 2007 | der 752. Lebensmonat, |
-| –– im Juli oder August oder September 2007 | der 753. Lebensmonat, |
+| – im Juli oder August oder September 2004 | der 740. Lebensmonat, |
+| – im Oktober oder November oder Dezember 2004 | der 742. Lebensmonat, |
+| – im Jänner oder Februar oder März 2005 | der 743. Lebensmonat, |
+| – im April oder Mai oder Juni 2005 | der 744. Lebensmonat, |
+| – im Juli oder August oder September 2005 | der 745. Lebensmonat, |
+| – im Oktober oder November oder Dezember 2005 | der 746. Lebensmonat, |
+| – im Jänner oder Februar oder März 2006 | der 747. Lebensmonat, |
+| – im April oder Mai oder Juni 2006 | der 748. Lebensmonat, |
+| – im Juli oder August oder September 2006 | der 749. Lebensmonat, |
+| – im Oktober oder November oder Dezember 2006 | der 750. Lebensmonat, |
+| – im Jänner oder Februar oder März 2007 | der 751. Lebensmonat, |
+| – im April oder Mai oder Juni 2007 | der 752. Lebensmonat, |
+| – im Juli oder August oder September 2007 | der 753. Lebensmonat, |
 | – im Oktober oder November oder Dezember 2007 | der 754. Lebensmonat, |
 | – im Jänner oder Februar oder März 2008 | der 755. Lebensmonat, |
 | – im April oder Mai oder Juni 2008 | der 756. Lebensmonat, |
@@ -5095,14 +5098,14 @@ monatliche Gesamtbeitragsgrundlagen ersetzt wird und der Divisor 560 durch die u
   - d) Versicherungsfälle, in denen der Stichtag im Kalenderjahr 2016 liegt, der Erwerb von mindestens 474 derartigen Versicherungsmonaten bzw. 444 derartigen Beitragsmonaten,
   - e) Versicherungsfälle, in denen der Stichtag im Kalenderjahr 2017 liegt, der Erwerb von mindestens 480 derartigen Versicherungsmonaten bzw. 450 derartigen Beitragsmonaten.
 (10a) Personen, die die Anspruchsvoraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer nach Abs. 10 – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 122 Abs. 1 Z 4) – unter Annahme einer früheren Antragstellung bereits erfüllt haben, bleibt dieser Pensionsanspruch gewahrt.
-(11) In Fällen des Abs. 10, in denen eine vorzeitige Alterspension nach § 122 Abs. 2 weggefallen ist, ist die Leistung mit Ausnahme eines besonderen Steigerungsbetrages (§ 132) mit dem Monatsersten nach dem Erreichen des Regelpensionsalters von Amts wegen neu festzustellen; dabei ist die Leistung für jeden Monat, in dem die vorzeitige Alterspension weggefallen ist, um 0,55% zu erhöhen. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes. Bei der Ermittlung der Witwen(Witwer)pension nach § 136 Abs. 1 Z 5 ist der erste Satz so anzuwenden, dass die Leistung von Amts wegen zum Zeitpunkt des Todes neu festzustellen ist.
-(12) Auf männliche Versicherte, die vor dem 1. Jänner 1954 geboren sind, und auf weibliche Versicherte, die vor dem 1. Jänner 1959 geboren sind, sind die am 31. Dezember 2003 geltenden Bestimmungen über die vorzeitige Alterspension bei langer Versicherungsdauer mit Ausnahme der §§ 46 Abs. 1, 113, 114, 130 und 134 (die in der jeweils geltenden Fassung anzuwenden sind) so anzuwenden, dass abweichend von § 122 Abs. 1
+(11) In Fällen des Abs. 10, in denen eine vorzeitige Alterspension nach § 122 Abs. 2 weggefallen ist, ist die Leistung – mit Ausnahme eines besonderen Steigerungsbetrages (§ 132) – mit dem Monatsersten nach dem Erreichen des Regelpensionsalters von Amts wegen neu festzustellen; dabei ist die Leistung für jeden Monat, in dem die vorzeitige Alterspension weggefallen ist, um 0,55% zu erhöhen. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes. Bei der Ermittlung der Witwen(Witwer)pension nach § 136 Abs. 1 Z 5 ist der erste Satz so anzuwenden, dass die Leistung von Amts wegen zum Zeitpunkt des Todes neu festzustellen ist.
+(12) Auf männliche Versicherte, die vor dem 1. Jänner 1954 geboren sind, und auf weibliche Versicherte, die vor dem 1. Jänner 1959 geboren sind, sind die am 31. Dezember 2003 geltenden Bestimmungen über die vorzeitige Alterspension bei langer Versicherungsdauer – mit Ausnahme der §§ 46 Abs. 1, 113, 114, 130 und 134 (die in der jeweils geltenden Fassung anzuwenden sind) – so anzuwenden, dass abweichend von § 122 Abs. 1
 - 1. an die Stelle des 738. Lebensmonates das 60. Lebensjahr tritt, wenn und sobald der Versicherte 540 Beitragsmonate erworben hat,
 - 2. an die Stelle des 678. Lebensmonates das 55. Lebensjahr tritt, wenn und sobald die Versicherte 480 Beitragsmonate erworben hat;
 dabei gilt § 110 Z 1 mit der Maßgabe, dass Zeiten der freiwilligen Versicherung den Ersatzzeiten vorgehen; weiters sind als Beitragsmonate zu berücksichtigen:
   - – bis zu 60 Ersatzmonate für Zeiten der Kindererziehung (§§ 107a oder 107b dieses Bundesgesetzes oder §§ 227a oder 228a ASVG oder §§ 116a oder 116b GSVG), die sich nicht mit Beitragsmonaten decken,
   - – Ersatzmonate wegen eines Anspruches auf Wochengeld (§ 227 Abs. 1 Z 3 ASVG), die sich nicht mit Ersatzmonaten nach § 227a ASVG oder nach § 228a ASVG decken,
-  - – bis zu 30 Ersatzmonate für Zeiten eines Präsenz- oder Zivildienstes (§ 107 Abs. 1 Z 3 dieses Bundesgesetzes oder § 227 Abs. 1 Z 7 und 8 ASVG oder § 116 Abs. 1 Z 3 GSVG),
+  - – Ersatzmonate für Zeiten eines Präsenz- oder Zivildienstes (§ 107 Abs. 1 Z 3 dieses Bundesgesetzes oder § 227 Abs. 1 Z 7 und 8 ASVG oder § 116 Abs. 1 Z 3 GSVG),
   - – Ersatzmonate wegen eines Krankengeldbezuges (§ 227 Abs. 1 Z 6 ASVG),
   - – Ersatzmonate nach § 116 Abs. 1 Z 1 GSVG und nach § 107 Abs. 1 Z 1 dieses Bundesgesetzes, wenn für sie ein Beitrag in der Höhe von 22,8% der dreißigfachen Mindestbeitragsgrundlage nach § 76a Abs. 3 ASVG je Ersatzmonat unter sinngemäßer Anwendung des § 107 Abs. 10 entrichtet wird.
 § 130 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist – abweichend von Abs. 14 erster Satz – so anzuwenden, dass das Ausmaß von 1,78 Steigerungspunkten bis zum Ablauf des Jahres 2007 durch zwei Steigerungspunkte, im Jahr 2008 durch 1,95 Steigerungspunkte, im Jahr 2009 durch 1,90 Steigerungspunkte und im Jahr 2010 durch 1,85 Steigerungspunkte ersetzt wird; Abs. 14 zweiter und dritter Satz sind anzuwenden. § 130 Abs. 4 ist nicht anzuwenden, wenn die Anspruchsvoraussetzungen – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 122 Abs. 1 Z 4) – bis zum Ablauf des 31. Dezember 2013 erfüllt sind. Ab 1. Jänner 2014 ist § 130 Abs. 4 so anzuwenden, dass an die Stelle des Regelpensionsalters das jeweils geltende Anfallsalter für die vorzeitige Alterspension bei langer Versicherungsdauer tritt; Abs. 11 ist entsprechend anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
@@ -5116,14 +5119,14 @@ dabei gilt § 110 Z 1 mit der Maßgabe, dass Zeiten der freiwilligen Versicherun
 - 4. 1,84 Steigerungspunkte bei Stichtagen im Kalenderjahr 2007,
 - 5. 1,80 Steigerungspunkte bei Stichtagen im Kalenderjahr 2008.
 Die Leistung, mit Ausnahme eines besonderen Steigerungsbetrages (§ 132), darf in diesen Fällen 80% der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 113 Abs. 1, 114 Abs. 1, 117) nicht übersteigen. Liegen jedoch mehr als 45 Versicherungsjahre vor, so beträgt die Leistung jenes Prozentausmaß der höchsten zur Anwendung kommenden Bemessungsgrundlage, das sich aus § 130 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ergibt.
-(14a) Auf Personen, die die Anspruchsvoraussetzungen für die Alterspension oder für die vorzeitige Alterspension bei langer Versicherungsdauer mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 122 Abs. 1 Z 4) – in einem der in Abs. 14 Z 1 bis 5 genannten Kalenderjahre erfüllen, sind die in der jeweiligen Ziffer des Abs. 14 angeführten Steigerungspunkte abweichend von § 130 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 anzuwenden.
+(14a) Auf Personen, die die Anspruchsvoraussetzungen für die Alterspension oder für die vorzeitige Alterspension bei langer Versicherungsdauer – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 122 Abs. 1 Z 4) – in einem der in Abs. 14 Z 1 bis 5 genannten Kalenderjahre erfüllen, sind die in der jeweiligen Ziffer des Abs. 14 angeführten Steigerungspunkte abweichend von § 130 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 anzuwenden.
 (14b) § 130 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2003 liegt, jedoch tritt an die Stelle des 60. Lebensjahres bei Versicherungsfällen mit Stichtag
 | – im Kalenderjahr 2004 | der 685. Lebensmonat, |
 | – im Kalenderjahr 2005 | der 692. Lebensmonat, |
 | – im Kalenderjahr 2006 | der 699. Lebensmonat, |
 | – im Kalenderjahr 2007 | der 706. Lebensmonat, |
 | – im Kalenderjahr 2008 | der 713. Lebensmonat. |
-(15) § 136 Abs. 1 Z 1 und 2 in der am 31. Dezember 2003 geltenden Fassung ist weiterhin auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2003 liegt, und zwar so, dass an die Stelle des 738. bzw. 678. Lebensmonates die in Abs. 10 Z 1 und 2 angeführten Lebensmonate für das jeweilige Quartal treten.
+(15) § 136 Abs. 1 Z 1 und 2 in der am 31. Dezember 2003 geltenden Fassung ist weiterhin auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2003 liegt, und zwar so, dass an die Stelle des 738. bzw. 678. Lebensmonates die in Abs. 10 Z 1 und 2 angeführten Lebensmonate – für das jeweilige Quartal – treten.
 (16) Abweichend von § 140 Abs. 7 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 gilt für die Ermittlung der Ausgleichszulage als monatliches Einkommen
 - a) im Jahr 2004 ein Betrag von 26%,
 - b) im Jahr 2005 ein Betrag von 25%,
@@ -5219,7 +5222,7 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 (4) Personen, die nach den §§ 262 Abs. 3 und 277 Abs. 5 am 30. September 2004 von der Krankenversicherung ausgenommen sind, bleiben ab 1. Oktober 2004 nur dann weiterhin ausgenommen, sofern die für den Betrieb maßgebliche Beitragsgrundlage den Betrag von 1 015 € nicht übersteigt. Hiebei ist für die Beurteilung der die Pflichtversicherung auslösenden Bewirtschaftungsverhältnisse jener Sachverhalt maßgeblich, der am 30. Mai 2004 bestanden hat.
 
 ## § 295
-<!-- {"label":"§ 295","id":"NOR40125288","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 295","id":"NOR40196074","since":"2017-07-01","amended_by":"BGBl. I Nr. 125/2017"} -->
 
 **Schlussbestimmungen zu Art. 5 des Bundesgesetzes BGBl. I Nr. 142/2004 (28. Novelle)**
 § 295. (1) Es treten in Kraft:
@@ -5258,9 +5261,9 @@ erforderlich sind;
 - 4. als Beitragsmonate lediglich Beitragsmonate auf Grund einer Erwerbstätigkeit sowie die im ersten bis dritten Teilstrich des § 287 Abs. 12 genannten Ersatzmonate zu berücksichtigen sind.
 Als Beitragsmonate auf Grund einer Erwerbstätigkeit gelten auch folgende Versicherungsmonate nach § 3 Abs. 1 Z 2 APG:
 - – Versicherungsmonate nach § 8 Abs. 1 Z 2 lit. a ASVG,
-- – bis zu 30 Versicherungsmonate nach § 8 Abs. 1 Z 2 lit. d und e ASVG, § 3 Abs. 3 Z 1 und 2 GSVG und § 4a Abs. 1 Z 1 und 2 dieses Bundesgesetzes,
+- – Versicherungsmonate nach § 8 Abs. 1 Z 2 lit. d und e ASVG, § 3 Abs. 3 Z 1 und 2 GSVG und § 4a Abs. 1 Z 1 und 2 dieses Bundesgesetzes,
 - – bis zu 60 Versicherungsmonate nach § 8 Abs. 1 Z 2 lit. g ASVG, § 3 Abs. 3 Z 4 GSVG und § 4a Abs. 1 Z 4 dieses Bundesgesetzes, die sich nicht mit Zeiten einer Pflichtversicherung in der Pensionsversicherung auf Grund einer Erwerbstätigkeit decken.
-Die Höchstgrenzen von 30 und 60 Versicherungsmonaten dürfen auch bei Vorliegen von entsprechenden Ersatzmonaten nach Z 4 nicht überschritten werden. Für Versicherte nach den Z 1 und 2, die die Leistung nach Vollendung des 62. Lebensjahres beanspruchen, ist anstelle des § 130 Abs. 4 die Bestimmung des § 15 Abs. 4 Z 1 APG anzuwenden. § 130 Abs. 4 bzw. § 15 Abs. 4 Z 1 APG ist für die Zeit nach dem 31. Dezember 2023 so anzuwenden, dass an die Stelle des Regelpensionsalters nach § 121 Abs. 1 die jeweils geltende Altersgrenze nach § 3 des Bundesverfassungsgesetzes über unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialversicherten, BGBl. Nr. 832/1992, tritt.
+Die Höchstgrenze von 60 Versicherungsmonaten darf auch bei Vorliegen von entsprechenden Ersatzmonaten nach Z 4 nicht überschritten werden. Für Versicherte nach den Z 1 und 2, die die Leistung nach Vollendung des 62. Lebensjahres beanspruchen, ist anstelle des § 130 Abs. 4 die Bestimmung des § 15 Abs. 4 Z 1 APG anzuwenden. § 130 Abs. 4 bzw. § 15 Abs. 4 Z 1 APG ist für die Zeit nach dem 31. Dezember 2023 so anzuwenden, dass an die Stelle des Regelpensionsalters nach § 121 Abs. 1 die jeweils geltende Altersgrenze nach § 3 des Bundesverfassungsgesetzes über unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialversicherten, BGBl. Nr. 832/1992, tritt.
 
 ## § 296
 <!-- {"label":"§ 296","id":"NOR40061351","since":"2004-12-31","amended_by":"BGBl. I Nr. 171/2004"} -->
