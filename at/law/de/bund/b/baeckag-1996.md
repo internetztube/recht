@@ -209,13 +209,13 @@ während der Nacht mindestens drei Stunden arbeiten.
 (4) Zu Arbeiten gemäß Abs. 1 bis 3 darf nur die unbedingt erforderliche Anzahl an Arbeitnehmer/innen herangezogen werden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40034251","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
+<!-- {"label":"§ 18","id":"NOR40192219","since":"2017-07-01","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **ABSCHNITT 5**
 **Allgemeine Vorschriften**
-**Auflage- und Aushangpflicht**
-§ 18. (1) Jede/r Arbeitgeber/in hat an für die Arbeitnehmer/innen leicht zugänglicher und gut einsehbarer Stelle einen Abdruck dieses Bundesgesetzes aufzulegen und einen Aushang über den für den Betrieb geltenden Beginn und das Ende der Tages- und Wochenarbeitszeit, der Ruhepausen und der wöchentlichen Ruhezeit anzubringen.
-(2) Die Auflagepflicht und die Aushangpflicht nach Abs. 1 werden auch dann erfüllt, wenn dieses Bundesgesetz und die Arbeitszeiteinteilung den Arbeitnehmer/innen mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich gemacht werden.
+**Aushangpflicht**
+§ 18. (1) Jede/r Arbeitgeber/in hat an für die Arbeitnehmer/innen leicht zugänglicher und gut einsehbarer Stelle einen Aushang über den für den Betrieb geltenden Beginn und das Ende der Tages- und Wochenarbeitszeit, der Ruhepausen und der wöchentlichen Ruhezeit anzubringen.
+(2) Die Aushangpflicht nach Abs. 1 wird auch dann erfüllt, wenn die Arbeitszeiteinteilung den Arbeitnehmer/innen mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich gemacht wird.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12112087","since":"1996-07-01"} -->
