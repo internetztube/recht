@@ -2144,7 +2144,7 @@ als Erzieher an Internatsschulen oder Schülerheimen des Bundes oder an gleichar
 (2) Der mit Leitungsaufgaben teilbetrauten Lehrperson (§ 213a Abs. 1 oder 2 BDG 1979) gebührt für die Dauer dieser Teilbetrauung eine Vergütung. Diese ist nach den Bestimmungen über die Dienstzulage nach § 57 und dem Ausmaß der Teilbetrauung zu bemessen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40189582","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
+<!-- {"label":"§ 61","id":"NOR40197596","since":"2017-07-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Vergütung für Mehrdienstleistung**
 § 61. (1) Überschreitet der Lehrer durch
@@ -2200,11 +2200,12 @@ Wird die Nachtdienststunde an einer im § 10 Abs. 5 BLVG angeführten Lehranstal
 (15) Die von Erklärungen gemäß Abs. 13 und 14 erfassten Unterrichtsjahre bilden die Ansparphase. Die Summe der während der Ansparphase je Unterrichtsjahr erworbenen Teilgutschriften bildet die Gesamtgutschrift. Die jeweiligen Teilgutschriften und die Gesamtgutschrift sind dem Lehrer auf Verlangen einmal jährlich mitzuteilen.
 (16) Der Verbrauch von gutgeschriebenen Wochen-Werteinheiten ist unter folgenden Voraussetzungen zulässig:
 - 1. Der Lehrer muss zum Zeitpunkt des Beginns des Verbrauchs das 50. Lebensjahr bereits vollendet haben.
-- 2. Die durch den Verbrauch frei werdenden Wochenstunden sind von einer neu aufzunehmenden Lehrkraft zu übernehmen.
+- 2. Die durch den Verbrauch frei werdenden Wochenstunden sind von einer neu aufzunehmenden Lehrkraft zu übernehmen, sofern eine Nachbesetzung aus Kapazitätsgründen erforderlich ist.
 - 3. Der Verbrauch ist auf Antrag zu bewilligen, wenn dem Verbrauch keine wichtigen dienstlichen Interessen entgegenstehen oder der Verbrauch ansonsten während der verbleibenden aktiven Dienstzeit nicht möglich wäre. Der Antrag kann nur bis 1. März des vorangehenden Unterrichtsjahres gestellt werden.
 - 4. Der Verbrauch hat in Form einer Freistellung von der regelmäßigen Lehrverpflichtung für ein ganzes Schuljahr im Ausmaß von 50 bis 100 vH der regelmäßigen Lehrverpflichtung zu erfolgen. Im Schuljahr, in dem der Lehrer in den Ruhestand versetzt wird oder übertritt, ist ein Verbrauch auch für einen Teil des Schuljahres zulässig.
 - 5. Für eine Freistellung im Ausmaß 100 vH der regelmäßigen Lehrverpflichtung sind 720 Wochen-Werteinheiten von der Gesamtgutschrift abzubuchen. Für eine anteilige Freistellung ist der entsprechende Anteil abzubuchen. Im Fall der Z 4 letzter Satz sind für einen Monat 60 Wochen-Werteinheiten und für einen Tag zwei Wochen-Werteinheiten abzubuchen.
 - 6. Während einer gänzlichen Freistellung ruht der Anspruch auf eine Dienstzulage nach den §§ 57 bis 59 oder auf eine Dienstzulage und eine Vergütung nach § 71.
+(16a) Vom Erfordernis der Nachbesetzung gemäß Abs. 16 Z 2 kann abgesehen werden, wenn aufgrund eines Rückgangs von Wochenstunden in einem Fach eine Nachbesetzung personalwirtschaftlich nicht sinnvoll ist.
 (17) Während einer gänzlichen Freistellung darf der Lehrer nicht zur Dienstleistung herangezogen werden. Während einer teilweisen Freistellung ist § 213 Abs. 7 zweiter Satz BDG 1979 sinngemäß anzuwenden.
 (18) Nicht durch Freistellung verbrauchte Wochen-Werteinheiten sind
 - 1. auf Antrag, wobei sich dieser nur auf die Gesamtgutschrift beziehen kann,
@@ -4070,6 +4071,12 @@ nicht anzuwenden.
 § 116d. (1) Die für die Besorgung von zusätzlichen Tätigkeiten im Rahmen der Schulpartnerschaft an Schulen gemäß § 19 GehG (in Verbindung mit § 22 VBG) zuerkannte Belohnung entfällt mit Ablauf des 31. August 2009.
 (2) Die unter der Bezeichnung Bildungszulage gemäß § 20 Abs. 1 GehG (in Verbindung mit § 22 VBG) zuerkannte Aufwandsentschädigung entfällt mit Ablauf des 31. August 2009.
 (3) Auf Antrag des Lehrers umfasst die Bemessungsgrundlage für den Pensionsbeitrag auch die durch die Herabsetzung entfallenen Bezüge und Sonderzahlungen. Die Maßnahme darf – ausgenommen in den Fällen von § 213b dritter und vierter Satz BDG 1979, § 58d Abs. 7 LDG 1984 und § 65d Abs. 7 LLDG 1985 – nur für ein ganzes Schuljahr wirksam werden. Der diesbezügliche Antrag ist bei sonstiger Unwirksamkeit vor dem Wirksamwerden der Maßnahme zu stellen.
+
+## § 116e
+<!-- {"label":"§ 116e","id":"NOR40197600","since":"2017-07-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+
+**Übergangsbestimmung zur Novelle BGBl. I Nr. 138/2017**
+§ 116e. Ein Antrag auf Verbrauch von gutgeschriebenen Wochen-Werteinheiten für das Schuljahr 2017/2018 gemäß § 61 Abs. 16 in Verbindung mit Abs. 16a kann abweichend von § 61 Abs. 16 Z 3 bis 31. August 2017 gestellt werden.
 
 ## § 117
 <!-- {"label":"§ 117","id":"NOR12111228","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
