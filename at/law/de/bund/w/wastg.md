@@ -20,11 +20,12 @@ language_status: "official"
 § 1. Dieses Bundesgesetz regelt Aufgaben und Organisation der Bundes-Wasserstraßenverwaltung auf Wasserstraßen (§ 15 des Schifffahrtsgesetzes, BGBl. I Nr. 62/1997) sowie auf der March oberhalb von Fluss-km 6,0 und der Thaya von der Mündung in die March bis Bernhardsthal einschließlich der Arme, Seitenkanäle und Verzweigungen dieser Gewässer, soweit sie mit dem Hauptgewässer unmittelbar in Verbindung stehen, sowie einschließlich der wasserbautechnischen Anlagen, wie z. B. Uferbauten, Buhnen, Leitwerke, Schwellen und Durchlässe.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40125835","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40194174","since":"2017-07-01","amended_by":"BGBl. I Nr. 103/2017"} -->
 
 **Aufgaben der Bundes-Wasserstraßenverwaltung**
 § 2. (1) Die Bundes-Wasserstraßenverwaltung umfasst hinsichtlich der Gewässer gemäß § 1 insbesondere:
 - 1. Regulierung, Instandhaltung und Ausbau der Gewässer;
+- 1a. Beschaffung, Errichtung, Wartung, Instandhaltung und Entfernung der Schifffahrts- und Fahrwasserzeichen einschließlich Lichter, Zubehör und Anlagenteile;
 - 2. Hochwasserschutz einschließlich Vorbereitung und Durchführung von vorbeugenden und abwehrenden Maßnahmen zur unschädlichen Abfuhr von Hochwasser und Verhütung von Schäden durch Hochwasser, ausgenommen die Errichtung von Hochwasserrückhalteanlagen an der Donau;
 - 3. Beobachtung des Gewässerzustandes und Mitwirkung an Maßnahmen gegen Gewässerverunreinigungen;
 - 4. Ufergestaltung einschließlich der Verbesserung der Lebensbedingungen von Tieren und Pflanzen an den Ufern und in ufernahen Bereichen;
@@ -32,7 +33,7 @@ language_status: "official"
 - 6. Errichtung und Instandhaltung von Bundeshäfen und Bundesländen (§ 33 Abs. 2 des Schifffahrtsgesetzes);
 - 7. Hydrografie und Maßnahmen zur Schaffung günstiger Abflussverhältnisse (Wasserrechtsgesetz 1959 – WRG 1959, BGBl. Nr. 215), insbesondere die Messung, Erhebung, Evidenthaltung und Verarbeitung der hierfür erforderlichen Daten einschließlich deren Weitergabe an die diesbezüglichen Dienststellen der Gebietskörperschaften sowie die Errichtung und Instandhaltung diesbezüglicher Messanlagen;
 - 8. Bundesagenden gemäß dem Bundesgesetz über die Bildung einer Donauhochwasserschutz-Konkurrenz, BGBl. Nr. 372/1927, und dem Bundesgesetz betreffend die Bediensteten der Donauhochwasserschutz-Konkurrenz, BGBl. Nr. 367/1973;
-- 9. die Erfüllung der sich aus bilateralen und internationalen Verträgen ergebenden Verpflichtungen der Republik Österreich, insbesondere zur Regulierung und Instandhaltung der Wasserstraßen; dazu zählen auch die Beseitigung von Engstellen der Wasserstraße Donau unter Berücksichtigung der Leitlinien der Europäischen Union zu den Transeuropäischen Netzen –TEN (flussbauliches Gesamtprojekt) sowie die Mitwirkung bei den hinsichtlich § 1 relevanten Grenzgewässerkommissionen;
+- 9. die Erfüllung der sich aus bilateralen und internationalen Verträgen ergebenden Verpflichtungen der Republik Österreich, insbesondere zur Regulierung und Instandhaltung der Wasserstraßen; dazu zählen auch die Beseitigung von Engstellen der Wasserstraße Donau unter Berücksichtigung der Leitlinien der Europäischen Union zu den Transeuropäischen Netzen –TEN sowie die Mitwirkung bei den hinsichtlich § 1 relevanten Grenzgewässerkommissionen;
 - 10. Verwaltung des öffentlichen Wassergutes und von wasserstraßenrelevanten Grundstücken;
 - 11. Verwaltung der zur Erfüllung der in Z 1 bis 10 genannten Aufgaben erforderlichen beweglichen und unbeweglichen Sachen des Bundes;
 - 12. Aufgaben nach dem Wasserbautenförderungsgesetz, BGBl. Nr. 148/1985.
@@ -113,12 +114,13 @@ Für diese Aufgaben besteht Betriebspflicht, die unter dem Grundsatz der Gleichm
 (5) Die Gesellschaft hat im Zuge der Verschmelzung in die Gesellschaft eingebrachte Unternehmensteile, die für die Erfüllung der Aufgaben gemäß Abs. 1 Z 1 nicht zwingend erforderlich sind, umgehend aufzulösen und zu verwerten; dazu gehören insbesondere jene Unternehmensteile von Gesellschaften, die bereits vor der Verschmelzung gemäß § 4 Abs. 1 zur Veräußerung vorgesehen waren.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40125837","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 11","id":"NOR40194175","since":"2017-07-01","amended_by":"BGBl. I Nr. 103/2017"} -->
 
 **Vermögensübergang**
 § 11. (1) Das Eigentum an dem von der Wasserstraßendirektion (Bundesgesetz BGBl. Nr. 11/1992 sowie Verordnung BGBl. Nr. 810/1992) verwalteten und genutzten beweglichen Vermögen, das zur Wahrnehmung der Aufgaben der Gesellschaft erforderlich ist, geht – einschließlich aller zugehörenden Rechte, Rechtsverhältnisse, Pflichten, Forderungen und Schulden – mit Entstehen der Gesellschaft im Wege der Gesamtrechtsnachfolge auf die Gesellschaft über.
 (2) Die von der Wasserstraßendirektion bisher verwalteten Liegenschaften des Bundes gemäß Anlage 1 gehen mit Entstehen der Gesellschaft in deren Eigentum über. Mit diesem Eigentumsübergang erfolgt eine Gesamtrechtsnachfolge insbesondere hinsichtlich der mit den eingebrachten Liegenschaften zusammenhängenden privatrechtlichen und öffentlichrechtlichen Rechte und Pflichten, einschließlich der wirtschaftlichen und nach marktorientierten Grundsätzen erfolgenden bestmöglichen Verwertung, wobei bei Veräußerungen auf eine Nachbesserungspflicht angemessen Rücksicht zu nehmen ist.
 (3) Das bisher im Eigentum des Bundes stehende, von der Schifffahrtsaufsicht verwaltete und genutzte bewegliche Vermögen im Schleusenbefehlsstand und in den der Schleusenaufsicht zugeordneten Büro- und Aufenthaltsräumen im Schleusengebäude geht mit Entstehen der Gesellschaft in deren Eigentum über.
+(3a) Die bisher im Eigentum des Bundes stehenden Schifffahrts- und Fahrwasserzeichen einschließlich Lichter, Zubehör und Anlagenteile gehen in das Eigentum der Gesellschaft über.
 (4) Die Grundbuchsordnung ist vom Grundbuchsgericht auf Anzeige des Bundesministers für Verkehr, Innovation und Technologie oder der Gesellschaft ohne Vorlage weiterer Urkunden herzustellen.
 
 ## § 11a
@@ -181,13 +183,14 @@ Für diese Aufgaben besteht Betriebspflicht, die unter dem Grundsatz der Gleichm
 (4) Für Leistungen im Auftrag der Donauhochwasserschutz-Konkurrenz gemäß § 2 Abs. 1 Z 8 sind kostendeckende Entgelte zu verrechnen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40125842","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 18","id":"NOR40194176","since":"2017-07-01","amended_by":"BGBl. I Nr. 103/2017"} -->
 
 **Abgeltung durch den Bund**
-§ 18. (1) Der Bund, vertreten durch den Bundesminister für Verkehr, Innovation und Technologie, hat an die Gesellschaft die jährlichen Ausgaben, die für die Durchführung und Aufrechterhaltung im öffentlichen Interesse gelegener Betriebszwecke (Planungs- und Überwachungsaufgaben, Hydrografie, Datenmanagement und Grundlagen des Messwesens, Verwaltungsagenden der Donauhochwasserschutzkonkurrenz, Wehraufsicht, den Betrieb von Binnenschifffahrts-Informationsdiensten (RIS) und ständige Binnenschifffahrts-Entwicklungsaufgaben für das Bundesministerium für Verkehr, Innovation und Technologie) entstehen, ab dem Zeitpunkt ihres Entstehens jährlich einen Jahrespauschalbetrag in der Höhe von 5 500 000 Euro zu leisten.
+§ 18. (1) Der Bund, vertreten durch den Bundesminister für Verkehr, Innovation und Technologie, hat an die Gesellschaft für die jährlichen Ausgaben, die für die Durchführung und Aufrechterhaltung im öffentlichen Interesse gelegener Betriebszwecke (Planungs- und Überwachungsaufgaben, Hydrografie, Kennzeichnung der Wasserstraße, Datenmanagement und Grundlagen des Messwesens, Verwaltungsagenden der Donauhochwasserschutzkonkurrenz, Wehraufsicht, den Betrieb von Binnenschifffahrts-Informationsdiensten (RIS) und ständige Binnenschifffahrts-Entwicklungsaufgaben für das Bundesministerium für Verkehr, Innovation und Technologie) entstehen, ab dem Zeitpunkt ihres Entstehens jährlich einen Jahrespauschalbetrag in der Höhe von 5 500 000 Euro zu leisten.
 (2) Der Bund, vertreten durch den Bundesminister für Verkehr, Innovation und Technologie, hat für Aufwendungen, die der Gesellschaft in Wahrnehmung ihrer Aufgaben gemäß § 10 Abs. 2 Z 1 (Schleusenaufsicht) entstehen, ab dem Zeitpunkt ihres Entstehens jährlich einen Betrag in der Höhe der Einnahmen des Bundes aus der Tragung der Kosten der schifffahrtspolizeilichen Verkehrsregelung durch den Inhaber der schifffahrtsanlagenrechtlichen Bewilligung (§ 39 des Schifffahrtsgesetzes) zu leisten.
 (3) Der Bund, vertreten durch den Bundesminister für Verkehr, Innovation und Technologie, kann der Gesellschaft nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel Abgeltungen für die operative Abwicklung der laufenden Wasserstraßenerhaltung sowie von projektbezogenen Aufgaben zur Verfügung stellen.
 (4) Zusätzlich zu den Abgeltungen kann der Bund, vertreten durch die Bundesministerin bzw. den Bundesminister für Verkehr, Innovation und Technologie, nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel eine Erhöhung der Ausgaben unter der Voraussetzung vergüten, dass dies trotz sparsamer, wirtschaftlicher und zweckmäßiger Gebarung der Gesellschaft und unter Bedachtnahme auf Rationalisierungsmaßnahmen erforderlich ist.
+(5) Eine vorübergehende Verrechnung noch nicht verbrauchter Mittelzuweisungen des Bundes mit vorläufigen Lastständen des Bundes gegenüber der Gesellschaft, die aus unterschiedlichen Abgeltungen nach Abs. 1 bis 3 stammen, ist zulässig.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40061851","since":"2004-12-31"} -->
