@@ -69,9 +69,9 @@ language_status: "official"
 (6) Der Dienstnehmer ist verpflichtet, ohne Verzug die Dienstverhinderung dem Dienstgeber anzuzeigen und auf Verlangen des Dienstgebers, das nach angemessener Zeit wiederholt werden kann, eine Bestätigung der zuständigen Krankenkasse oder eines Amts- oder Gemeindearztes über Ursache und Dauer der Arbeitsunfähigkeit vorzulegen. Kommt der Dienstnehmer diesen Verpflichtungen nicht nach, so verliert er für die Dauer der Säumnis den Anspruch auf das Entgelt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12092512","since":"1975-08-01","amended_by":"BGBl. Nr. 418/1975"} -->
+<!-- {"label":"§ 9","id":"NOR40198611","since":"2017-07-01","amended_by":"BGBl. I Nr. 153/2017"} -->
 
-§ 9. (1) Wird der Dienstnehmer während einer Dienstverhinderung gemäß § 8 Abs. 1 und 2 gekündigt, ohne wichtigen Grund vorzeitig entlassen oder trifft den Dienstgeber ein Verschulden an dem vorzeitigen Austritt des Dienstnehmers, so bleibt der Anspruch auf Fortzahlung des Entgelts für die nach diesem Bundesgesetz vorgesehene Dauer bestehen, wenngleich das Dienstverhältnis früher endet.
+§ 9. (1) Wird der Dienstnehmer während einer Dienstverhinderung gemäß § 8 Abs. 1 bis 2a gekündigt, ohne wichtigen Grund vorzeitig entlassen oder trifft den Dienstgeber ein Verschulden an dem vorzeitigen Austritt des Angestellten, so bleibt der Anspruch auf Fortzahlung des Entgelts für die nach diesem Bundesgesetz vorgesehene Dauer bestehen, wenngleich das Dienstverhältnis früher endet. Der Anspruch auf Entgeltfortzahlung bleibt auch bestehen, wenn das Dienstverhältnis während einer Dienstverhinderung gemäß § 8 Abs. 1 bis 2a oder im Hinblick auf eine Dienstverhinderung gemäß § 8 Abs. 1 bis 2a einvernehmlich beendet wird.
 (2) Die Ansprüche des Dienstnehmers auf Fortbezug des Entgeltes (§ 8) erlöschen mit der Beendigung des Dienstverhältnisses, wenn dieses infolge Ablaufes der Zeit, für die es eingegangen wurde, oder infolge einer früheren Kündigung aufgelöst wird. Das gleiche gilt, wenn der Dienstnehmer aus einem anderen Grunde als wegen der durch Erkrankung oder Unglücksfall verursachten Dienstverhinderung entlassen wird.
 
 ## § 10
