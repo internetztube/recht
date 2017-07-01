@@ -1854,7 +1854,7 @@ Für die Änderung dieser Arbeitsstätten ist eine Bewilligung gemäß § 92 Abs
 (7) Das Arbeitnehmerschutzgesetz, BGBl. Nr. 234/1972, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 650/1989, tritt außer Kraft, soweit sich aus den §§ 112 und 115 bis 117 nicht anderes ergibt.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40170208","since":"2015-06-01","amended_by":"BGBl. I Nr. 60/2015"} -->
+<!-- {"label":"§ 125","id":"NOR40192255","since":"2017-07-01","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Gemeinsame Bestimmungen zu §§ 106 bis 124**
 § 125. (1) Bei Anwendung der Allgemeinen Arbeitnehmerschutzverordnung gelten die Begriffsbestimmungen des § 1 Z 1 bis 6 AAV.
@@ -1863,8 +1863,7 @@ Für die Änderung dieser Arbeitsstätten ist eine Bewilligung gemäß § 92 Abs
 (4) Soweit Bescheide im Sinne des Abs. 3 Maßnahmen zum Schutz der Arbeitnehmer beinhalten, die mit den in diesem Bundesgesetz oder in Verordnungen nach diesem Bundesgesetz vorgeschriebenen Maßnahmen vollinhaltlich übereinstimmen, werden sie gegenstandslos.
 (5) Abs. 3 und 4 gelten sinngemäß für Bescheide, durch die vor Inkrafttreten des Arbeitnehmerschutzgesetzes Maßnahmen zum Schutz der Arbeitnehmer vorgeschrieben wurden.
 (6) Für die Vorschreibung von Maßnahmen zum Schutz der Arbeitnehmer, die über die gemäß §§ 106 bis 114 sowie §§ 119 bis 122 weitergeltenden Bestimmungen hinausgehen, gilt § 94 Abs. 3 bis 7.
-(7) In jeder Arbeitsstätte ist ein Abdruck der gemäß §§ 106 bis 122 weitergeltenden Bestimmungen, soweit diese für die Arbeitsstätte anzuwenden sind, an geeigneter, für die Arbeitnehmer leicht zugänglicher Stelle aufzulegen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen.
-(8) Tritt eine gemäß §§ 106 bis 122 weitergeltende Bestimmung durch Inkrafttreten einer Verordnung nach diesem Bundesgesetz außer Kraft, so ist dies in der betreffenden Verordnung festzustellen.
+(7) Tritt eine gemäß §§ 106 bis 122 weitergeltende Bestimmung durch Inkrafttreten einer Verordnung nach diesem Bundesgesetz außer Kraft, so ist dies in der betreffenden Verordnung festzustellen.
 
 ## § 126
 <!-- {"label":"§ 126","id":"NOR40170209","since":"2015-06-01","amended_by":"BGBl. I Nr. 60/2015"} -->
@@ -1900,12 +1899,6 @@ Für die Änderung dieser Arbeitsstätten ist eine Bewilligung gemäß § 92 Abs
 **Schlußbestimmungen**
 **Verweisungen**
 § 128. Die in diesem Bundesgesetz enthaltenen Verweise auf andere Bundesgesetze gelten als Verweis auf die jeweils geltende Fassung, soweit in den einzelnen Verweisen nicht auf eine bestimmte Fassung verwiesen wird.
-
-## § 129
-<!-- {"label":"§ 129","id":"NOR40026523","since":"2002-01-01"} -->
-
-**Auflagepflicht**
-§ 129. In jeder Arbeitsstätte ist ein Abdruck dieses Bundesgesetzes sowie der auf Grund dieses Bundesgesetzes erlassenen Verordnungen, soweit diese für die Arbeitsstätte anzuwenden sind, an geeigneter, für die Arbeitnehmer leicht zugänglicher Stelle aufzulegen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen. Diese Auflagepflicht gilt sinngemäß für jene Baustellen, die gemäß § 97 zu melden sind.
 
 ## § 130
 <!-- {"label":"§ 130","id":"NOR40149492","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->

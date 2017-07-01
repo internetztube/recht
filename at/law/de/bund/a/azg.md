@@ -488,7 +488,7 @@ nachkommt.
 <!-- {"label":"§ 17c","id":"NOR40192202","since":"2017-07-01","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Informationspflichten**
-§ 17c. (1) Der Dienstzettel gemäß § 2 Abs. 2 Arbeitsvertragsrechts-Anpassungsgesetz (AVRAG), BGBl. Nr. 459/1993, hat neben allen dort genannten Angaben auch einen Hinweis auf die im § 24 genannten Rechtsvorschriften sowie auf die Möglichkeiten zur Einsichtnahme zu enthalten.
+§ 17c. (1) Der Dienstzettel gemäß § 2 Abs. 2 Arbeitsvertragsrechts-Anpassungsgesetz (AVRAG), BGBl. Nr. 459/1993, hat neben allen dort genannten Angaben auch einen Hinweis auf die für die Lenkerin/den Lenker geltenden arbeitszeitrechtlichen Vorschriften sowie auf die Möglichkeiten zur Einsichtnahme zu enthalten.
 (2) Der Arbeitgeber hat dem Arbeitnehmer auf Verlangen eine Kopie der Arbeitszeitaufzeichnungen auszuhändigen.
 
 ## § 18
@@ -814,21 +814,6 @@ Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 
 **Ausnahmen im öffentlichen Interesse**
 § 23. Wenn es das öffentliche Interesse infolge besonders schwerwiegender Umstände erfordert, können durch Verordnung für einzelne Arten oder Gruppen von Betrieben Ausnahmen von den Bestimmungen der §§ 3, 4, 9, 11, 12, 12a Abs. 4 bis 6, 13b bis 15e, 16, 18, 18a, 18b Abs. 1 und 3 bis 6, 18c Abs. 1, 18d, 18e sowie 18g bis 18i zugelassen oder abweichende Regelungen hinsichtlich der Dauer der Ruhepausen getroffen werden.
-
-## § 24
-<!-- {"label":"§ 24","id":"NOR12095943","since":"1995-01-01","amended_by":"BGBl. Nr. 446/1994"} -->
-
-**ABSCHNITT 8**
-**Gemeinsame Vorschriften**
-**Auflagepflicht**
-§ 24. Jeder Arbeitgeber hat in der Betriebsstätte an geeigneter, für die Arbeitnehmer leicht zugänglicher Stelle, soweit diese Vorschriften für die Betriebsstätte in Betracht kommen, einen Abdruck
-- 1. dieses Bundesgesetzes,
-- 2. der auf Grund dieses Bundesgesetzes erlassenen Verordnungen oder Regierungsübereinkommen,
-- 3. der Verordnung (EG) Nr. 561/2006,
-- 4. der Verordnung (EU) Nr. 165/2014,
-- 5. der EU-Teilabschnitte FTL oder Q oder
-- 6. der Anhänge 1 und 2 der AOCV 2008
-aufzulegen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40034231","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->

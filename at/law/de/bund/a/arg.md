@@ -350,10 +350,10 @@ In diesem Fall gelten stattdessen die §§ 22b und 22c.
 - 4. in den Arbeitszeitaufzeichnungen in den übrigen Fällen.
 
 ## § 22d
-<!-- {"label":"§ 22d","id":"NOR40081023","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
+<!-- {"label":"§ 22d","id":"NOR40192204","since":"2017-07-01","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Informationspflichten**
-§ 22d. Der Dienstzettel gemäß § 2 Abs. 2 Arbeitsvertragsrechts-Anpassungsgesetz (AVRAG), BGBl. Nr. 459/1993, hat neben allen dort genannten Angaben auch einen Hinweis auf die im § 23 genannten Rechtsvorschriften sowie auf die Möglichkeiten zur Einsichtnahme zu enthalten.
+§ 22d. Der Dienstzettel gemäß § 2 Abs. 2 Arbeitsvertragsrechts-Anpassungsgesetz (AVRAG), BGBl. Nr. 459/1993, hat neben allen dort genannten Angaben auch einen Hinweis auf die für die Lenkerin/den Lenker geltenden Vorschriften zur wöchentlichen Ruhezeit und Feiertagsruhe sowie auf die Möglichkeiten zur Einsichtnahme zu enthalten.
 
 ## § 22e
 <!-- {"label":"§ 22e","id":"NOR40081024","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
@@ -374,16 +374,8 @@ es sei denn, dass diese Verstöße auf den Eintritt des Schadens oder die Schade
 (3) Der Kollektivvertrag kann Sonderbestimmungen für die Beschäftigung von Arbeitnehmern nach Abs. 1 und 2 festsetzen.
 (4) Abs. 1 und 3 gelten auch für Tätigkeiten gemäß § 9 des Öffnungszeitengesetzes 2003.
 
-## § 23
-<!-- {"label":"§ 23","id":"NOR40042430","since":"2003-08-01"} -->
-
-**6. ABSCHNITT**
-**Allgemeine Vorschriften**
-**Auflage des Gesetzes**
-§ 23. Der Arbeitgeber hat einen Abdruck dieses Bundesgesetzes und der auf Grund dieses Bundesgesetzes erlassenen Verordnungen, soweit sie für den Betrieb in Betracht kommen, sowie eine Abschrift der für den Betrieb allenfalls ergangenen Bescheide an geeigneter, für die Arbeitnehmer leicht zugänglicher Stelle aufzulegen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen.
-
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40042431","since":"2003-08-01","amended_by":"BGBl. I Nr. 48/2003"} -->
+<!-- {"label":"§ 24","id":"NOR40193303","since":"2017-07-01","amended_by":"BGBl. I Nr. 48/2017"} -->
 
 **Aushang der Ruhezeitenregelung**
 § 24. Der Arbeitgeber hat an einer für die Arbeitnehmer des Betriebes leicht zugänglichen Stelle einen Aushang über den Beginn und das Ende der wöchentlichen Ruhezeit gut sichtbar anzubringen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen.
