@@ -19,10 +19,9 @@ language_status: "official"
 | Andelsbuch, Au, Bezau, Bizau, Damüls, Egg, Hittisau, Krumbach, Langenegg, Lingenau, Mellau, Mittelberg, Reuthe, Schnepfau, Schoppernau, Schröcken, Schwarzenberg, Sibratsgfäll, Warth. |
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12007233","since":"1971-02-03"} -->
+<!-- {"label":"§ 2","id":"NOR40188446","since":"2017-07-01","amended_by":"BGBl. II Nr. 383/2016"} -->
 
-§ 2. Der Sprengel des Bezirksgerichtes Bludenz umfaßt folgende Gemeinden:
-| Blons, Bludenz, Bludesch, Brand, Bürs, Bürserberg, Dalaas, Fontanella, Innerbraz, Klösterle, Lech, Ludesch, Nenzing, Nüziders, Raggal, St. Gerold, Sonntag, Thüringen, Thüringerberg. |
+§ 2. Der Sprengel des Bezirksgerichtes Bludenz umfasst folgende Gemeinden: Bartholomäberg, Blons, Bludenz, Bludesch, Brand, Bürs, Bürserberg, Dalaas, Fontanella, Gaschurn, Innerbraz, Klösterle, Lech, Lorüns, Ludesch, Nenzing, Nüziders, Raggal, St. Anton im Montafon, St. Gallenkirch, St. Gerold, Schruns, Silbertal, Sonntag, Stallehr, Thüringen, Thüringerberg, Tschagguns, Vandans.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12007234","since":"1971-02-03"} -->
@@ -43,7 +42,6 @@ language_status: "official"
 | Altach, Düns, Dünserberg, Feldkirch, Frastanz, Fraxern, Göfis, Götzis, Klaus, Koblach, Laterns, Mäder, Meiningen, Rankweil, Röns, Röthis, Satteins, Schlins, Schnifis, Sulz, Übersaxen, Viktorsberg, Weiler, Zwischenwasser. |
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12007237","since":"1971-02-03"} -->
+<!-- {"label":"§ 6","id":"NOR40188447","since":"2017-07-01","amended_by":"BGBl. II Nr. 383/2016"} -->
 
-§ 6. Der Sprengel des Bezirksgerichtes Montafon umfaßt folgende Gemeinden:
-| Bartholomäberg, Gaschurn, Lorüns, St. Anton im Montafon, St. Gallenkirch, Schruns, Silbertal, Stallehr, Tschagguns, Vandans. |
+§ 6. §§ 2 und 6 in der Fassung der Verordnung BGBl. II Nr. 383/2016 treten mit 1. Juli 2017 in Kraft.
