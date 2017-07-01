@@ -436,12 +436,6 @@ ihren vorzeitigen Austritt aus dem Dienstverhältnis erklären.
 **Dienst(Werks)wohnung**
 § 16. Vereinbarungen, durch die der Anspruch der Dienstnehmerin auf eine beigestellte Dienst(Werks)wohnung oder sonstige Unterkunft berührt wird, müssen während der Dauer des Kündigungs- und Entlassungsschutzes gemäß §§ 10, 12, 15 Abs. 4, 15a Abs. 4 und 5, 15c Abs. 4, 15d Abs. 5, 15n Abs. 1, um rechtswirksam zu sein, vor Gericht (§ 92 ASGG) nach Rechtsbelehrung der Dienstnehmerin getroffen werden.
 
-## § 17
-<!-- {"label":"§ 17","id":"NOR40052571","since":"2004-06-23"} -->
-
-**Auflegen des Gesetzes**
-§ 17. Jeder Dienstgeber, der Dienstnehmerinnen beschäftigt, hat einen Abdruck dieses Bundesgesetzes im Betrieb an geeigneter, für die Dienstnehmerinnen leicht zugänglicher Stelle aufzulegen oder den Dienstnehmerinnen mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen.
-
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40052572","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
 
@@ -546,9 +540,9 @@ liegen.
 § 24. Die Abschnitte 2 bis 7 gelten mit den in den §§ 25 und 27 enthaltenen Abweichungen für Dienstnehmerinnen, die unter das Hausgehilfen- und Hausangestelltengesetz, BGBl. Nr. 235/1962, fallen, in privaten Haushalten beschäftigt und in die Hausgemeinschaft des Dienstgebers aufgenommen sind.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40052576","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"§ 25","id":"NOR40192221","since":"2017-07-01","amended_by":"BGBl. I Nr. 40/2017"} -->
 
-§ 25. Die §§ 7 (Verbot der Sonn- und Feiertagsarbeit), 16 (Dienst/Werkswohnung) und 17 (Auflegen des Gesetzes) sind nicht anzuwenden. Die §§ 15 bis 15d, 15m und 15q (Karenz) gelten unter der Voraussetzung, dass für die Dauer der Karenz die Hausgemeinschaft aufgelöst wird.
+§ 25. Die §§ 7 (Verbot der Sonn- und Feiertagsarbeit) und 16 (Dienst/Werkswohnung) sind nicht anzuwenden. Die §§ 15 bis 15d, 15m und § 15q (Karenz) gelten unter der Voraussetzung, dass für die Dauer der Karenz die Hausgemeinschaft aufgelöst wird.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12110941","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
@@ -566,11 +560,6 @@ liegen.
 (3) Die §§ 10 und 12 gelten sinngemäß mit der Maßgabe, daß der Ausschluß von der Ausgabe von Heimarbeit einer Kündigung oder Entlassung gleichzuhalten ist.
 (4) Über den Abs. 3 hinaus dürfen Heimarbeiterinnen während der Schwangerschaft und bis zum Ablauf von vier Monaten nach der Entbindung mit Ausnahme jener Zeiträume, während deren die Ausgabe von Heimarbeit auf Grund der Beschäftigungsverbote nach diesem Bundesgesetz untersagt ist, bei der Ausgabe von Heimarbeit im Vergleich zu den anderen Heimarbeiterinnen des gleichen Auftraggebers nicht benachteiligt werden. § 10 Abs. 7 ist sinngemäß anzuwenden.
 (5) Heimarbeiterinnen, die entgegen Abs. 4 bei der Ausgabe von Heimarbeit benachteiligt worden sind, können auf Leistung des dadurch entgangenen Entgelts klagen. Der Berechnung des entgangenen Entgelts ist das Entgelt zugrunde zu legen, das die Heimarbeiterin in den letzten dreizehn Wochen vor Eintritt der Benachteiligung erzielt hat oder das ihr bei Bestehen eines Heimarbeitsgesamtvertrages oder eines Heimarbeitstarifes gebührt hätte.
-
-## § 32
-<!-- {"label":"§ 32","id":"NOR12099243","since":"1979-06-01"} -->
-
-§ 32. Wer Heimarbeit vergibt, hat in den Ausgabe-, Ablieferungs- oder Auszahlungsräumen einen Abdruck dieses Bundesgesetzes an geeigneter, für die Heimarbeiterin leicht zugänglicher Stelle zur Einsichtnahme aufzulegen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40149477","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
