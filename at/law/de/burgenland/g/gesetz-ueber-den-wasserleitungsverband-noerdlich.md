@@ -24,6 +24,18 @@ language_status: "official"
 (4) Der Verband hat die Aufgabe der öffentlichen Wasserversorgung einschließlich der Erhebung der Wasserabgaben. Der Verband ist berechtigt, auch andere gemeinnützige Aufgaben, insbesondere im Bereich der Wasserwirtschaft und im Interesse der Versorgungssicherheit auch über das Verbandsgebiet hinaus wahrzunehmen. Der Verband und seine wirtschaftlichen Unternehmungen sind nach kaufmännischen Grundsätzen zu führen.
 (5) Weitere Gemeinden können über ihren Antrag in den Verband aufgenommen werden, wenn dies die Verbandsversammlung mit einer Mehrheit von zwei Drittel der Stimmberechtigten beschließt. Dasselbe gilt für das Ausscheiden von Gemeinden.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"LBG40019228","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
+
+**§ 1a**
+**Begriffsbestimmungen**
+Für dieses Gesetz gelten folgende Begriffsbestimmungen:
+- 1. „Abnehmerinnen“ und „Abnehmer“: sind Eigentümerinnen und Eigentümer von aufgrund einer Anschlussverpflichtung oder auf freiwilliger Basis angeschlossenen Grundstücke.
+- 2. „Anschlussobjekte“: sind Grundstücke mit Bauten, Betrieben oder Anlagen, welche anschlusspflichtig sind oder freiwillig an das Versorgungsnetz angeschlossen werden.
+- 3. „Anschlussleitung“: ist die Verbindung zwischen der Versorgungsleitung und der Verbrauchsanlage der Abnehmerin oder des Abnehmers bis einschließlich Wasserzähler samt Rückflussverhinderer.
+- 4. „Versorgungsleitung“: ist die Wasserleitung, welche die Zubringerleitung mit der Anschlussleitung verbindet.
+- 5. „Zubringerleitung (Transportleitung)“: ist die Wasserleitung, welche Wassergewinnungen, Wasseraufbereitungsanlagen, Trinkwasserbehälter und/oder Versorgungsleitungen verbindet.
+
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40007998","since":"2007-12-01"} -->
 
@@ -36,118 +48,119 @@ Die Organe des Verbandes sind:
 - 4. der Kontrollausschuss.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40007999","since":"2007-12-01"} -->
+<!-- {"label":"§ 3","id":"LBG40019198","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
 **§ 3**
 **Verbandsversammlung**
 (1) Die Verbandsversammlung besteht aus Vertreterinnen oder Vertretern der verbandsangehörigen Gemeinden, die vom Gemeinderat jeder Gemeinde gewählt werden. Für jede Vertreterin oder jeden Vertreter ist ein Ersatzmitglied zu wählen. Diese Vertreterinnen und Vertreter sowie die Ersatzmitglieder müssen dem entsendenden Gemeinderat angehören. Hinsichtlich der Entsendung finden die Bestimmungen der Gemeindewahlordnung 1992, LGBl. Nr. 54, in der jeweils geltenden Fassung, über die Wahl der Mitglieder des Gemeindevorstandes sinngemäß Anwendung. Jede Gemeinde kann die von ihr entsendeten Vertreterinnen oder Vertreter und Ersatzmitglieder ersetzen. Ersatzmitglieder treten sowohl im Falle einer bloß vorübergehenden Verhinderung, als auch im Falle eines gänzlichen Ausscheidens von Vertreterinnen oder Vertretern der Verbandsversammlung in der Reihenfolge, in der sie gewählt wurden, an deren Stelle.
-(2) Die Zahl der von jeder Gemeinde in die Verbandsversammlung zu entsendenden Vertreterinnen oder Vertreter wird wie folgt bestimmt: Gemeinden bis zu 1 000 Einwohnern entsenden je eine Vertreterin oder einen Vertreter, Gemeinden mit mehr als 1 000 Einwohnern entsenden für je 1 000 Einwohner je eine Vertreterin oder einen Vertreter. Bruchteile bleiben unberücksichtigt. Für die Einwohnerzahl ist die jeweils letzte Volkszählung maßgebend.
+(2) Die Zahl der von jeder Gemeinde in die Verbandsversammlung zu entsendenden Vertreterinnen und Vertreter wird wie folgt bestimmt: Gemeinden bis zu 1 500 Einwohnerinnen und Einwohnern entsenden je eine Vertreterin oder einen Vertreter, Gemeinden mit mehr als 1 500 Einwohnerinnen und Einwohnern entsenden je volle 1 500 Einwohnerinnen und Einwohner je eine Vertreterin oder einen Vertreter. Bruchteile bleiben unberücksichtigt. Für die Einwohnerzahl ist die jeweils letzte Volkszählung gemäß Registerzählungsgesetz, BGBl. I Nr. 33/2006, in der Fassung des Gesetzes BGBl. I Nr. 125/2009, maßgebend. Die Anzahl der Vertreterinnen und Vertreter gilt für die gesamte Funktionsdauer der Verbandsversammlung.
 (3) Die Funktionsdauer der Verbandsversammlung entspricht der Gemeinderatswahlperiode und dauert jedenfalls so lange, bis die neue Verbandsversammlung zusammentritt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40008000","since":"2007-12-01"} -->
+<!-- {"label":"§ 4","id":"LBG40019199","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
 **§ 4**
 **Aufgaben der Verbandsversammlung**
 (1) Der Verbandsversammlung sind vorbehalten:
-- 1. die Wahl und die Abwahl der Obfrau oder des Obmannes, deren oder dessen Stellvertreterinnen oder Stellvertreter und der übrigen Vorstandsmitglieder sowie die Wahl des Kontrollausschusses und der jeweiligen Ersatzmitglieder;
-- 2. die Beschlussfassung über die Aufwandsentschädigung der Obfrau oder des Obmannes, deren oder dessen Stellvertreterinnen oder Stellvertreter und der übrigen Mitglieder des Vorstandes sowie des Prüfungsausschusses;
-- 3. die Genehmigung des Wirtschaftsplanes und des Rechnungsabschlusses;
+- 1. die Wahl und die Abwahl der Obfrau oder des Obmannes, deren oder dessen Stellvertreterinnen und Stellvertreter und weiterer vier Vorstandsmitglieder sowie die Wahl des Kontrollausschusses und der jeweiligen Ersatzmitglieder;
+- 2. die Beschlussfassung über die Aufwandsentschädigung der Obfrau oder des Obmannes, deren oder dessen Stellvertreterinnen und Stellvertreter und der übrigen vier Mitglieder des Vorstands sowie des Kontrollausschusses;
+- 3. die Genehmigung des Wirtschaftsplanes, des Rechnungsabschlusses und des Jahresbauprogrammes;
 - 4. die Beschlussfassung über die Wasserabgabenordnung;
 - 5. die Beschlussfassung über die Wasserleitungsordnung;
 - 6. die Beschlussfassung über den Dienstpostenplan;
-- 7. die Beschlussfassung über die Dienst- und Besoldungsverhältnisse der Bediensteten des Verbandes;
-- 8. die Beschlussfassung über den Umfang der Bauherstellungen, über deren Finanzierung, von Darlehensaufnahmen und der Übernahme von Haftungen;
-- 9. die Errichtung und der Beitritt zu wirtschaftlichen Unternehmungen;
-- 10. die Zustimmung zur Ausübung von Eigentümerrechten in wirtschaftlichen Unternehmungen zur Gründung von weiteren Unternehmungen;
-- 11. die Aufnahme oder das Ausscheiden von Gemeinden;
-- 12. die Beschlussfassung über die Geschäftsordnung der Verbandsversammlung und des Kontrollausschusses;
-- 13. die Beschlussfassung über jene Angelegenheiten, deren Entscheidung sich die Verbandsversammlung vorbehalten hat oder in welchen der Vorstand die Entscheidung der Verbandsversammlung anruft.
-(2) Beschlüsse gemäß Abs. 1 Z 2, 5, 7 und 11 bedürfen der Genehmigung der Landesregierung. Diese Genehmigung darf nur versagt werden, wenn durch die Beschlussfassung Rechtsvorschriften verletzt, die Aufrechterhaltung oder Wiederherstellung des Haushaltsgleichgewichts verhindert oder die ordnungsgemäße Erfüllung der dem Verband übertragenen Aufgaben oder seiner privatrechtlichen Verpflichtungen gefährdet würden, oder wenn die beabsichtigte Maßnahme für den Verband mit einem finanziellen Nachteil oder Risiko verbunden ist. Über den Antrag auf Genehmigung hat die Aufsichtsbehörde ohne unnötigen Aufschub, spätestens aber drei Monate nach seinem Einlangen zu entscheiden.
-(3) Beschlüsse gemäß Abs. 1 Z 3, 6, 8, 9 und 10 sind der Landesregierung zur Kenntnis zu bringen.
+- 7. die Beschlussfassung von Darlehensaufnahmen und die Übernahme von Haftungen;
+- 8. die Errichtung von und der Beitritt zu wirtschaftlichen Unternehmungen inklusive Tochterunternehmen und -beteiligungen;
+- 9. die Zustimmung zur Ausübung von Eigentümerrechten in wirtschaftlichen Unternehmungen zur Gründung von weiteren Unternehmungen;
+- 10. die Aufnahme oder das Ausscheiden von Gemeinden;
+- 11. die Beschlussfassung über die Geschäftsordnung der Verbandsversammlung und des Kontrollausschusses;
+- 12. die Beschlussfassung über jene Angelegenheiten, deren Entscheidung sich die Verbandsversammlung vorbehalten hat, oder in welchen der Vorstand die Entscheidung der Verbandsversammlung anruft.
+(2) Beschlüsse gemäß Abs. 1 Z 2, 5 und 10 bedürfen der Genehmigung der Landesregierung. Diese Genehmigung darf nur versagt werden, wenn durch die Beschlussfassung Rechtsvorschriften verletzt, die Aufrechterhaltung oder Wiederherstellung des Haushaltsgleichgewichts verhindert oder die ordnungsgemäße Erfüllung der dem Verband übertragenen Aufgaben oder seiner privatrechtlichen Verpflichtungen gefährdet würden, oder wenn die beabsichtigte Maßnahme für den Verband mit einem finanziellen Nachteil oder Risiko verbunden ist. Über den Antrag auf Genehmigung hat die Aufsichtsbehörde ohne unnötigen Aufschub, spätestens aber drei Monate nach seinem Einlangen zu entscheiden.
+(3) Beschlüsse gemäß Abs. 1 Z 3, 4, 6, 7, 8, 9, 11 und 12 sind der Landesregierung zur Kenntnis zu bringen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40008001","since":"2007-12-01"} -->
+<!-- {"label":"§ 5","id":"LBG40019200","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
 **§ 5**
 **Sitzungen der Verbandsversammlung**
 (1) Die Verbandsversammlung hat nach Bedarf, mindestens aber einmal in jedem Jahr zusammenzutreten.
-(2) Die Verbandsversammlung ist innerhalb von vier Wochen zu einer außerordentlichen Sitzung einzuberufen, wenn dies der Vorstand oder wenigstens ein Viertel der Vertreter der Verbandsgemeinden beantragt. Der Antrag ist unter Angabe des Verhandlungsgegenstandes schriftlich einzubringen. Die Frist beginnt mit dem Einlangen des Antrages bei der Obfrau oder beim Obmann zu laufen.
-(3) Zeit und Ort der Sitzung der Verbandsversammlung bestimmt die Obfrau oder der Obmann. Die Einladung zur Sitzung der Verbandsversammlung ist den Mitgliedsgemeinden spätestens zwei Wochen vor der Abhaltung nachweislich zuzustellen. In der Einladung müssen Zeit und Ort der Sitzung und deren Tagesordnung angegeben sein. Ein Gegenstand, der nicht auf der Tagesordnung steht, kann nur behandelt werden, wenn die Verbandsversammlung mit einer Mehrheit von vier Fünftel seine Aufnahme in die Tagesordnung beschließt.
-(4) Die Verbandsversammlung ist beschlussfähig, wenn wenigstens zwei Drittel der Vertreter der Gemeinden anwesend sind. Ist die Verbandsversammlung nicht beschlussfähig oder tritt die Beschlussunfähigkeit im Laufe der Sitzung ein, so kann der Obmann oder die Obfrau hinsichtlich der unerledigten Verhandlungsgegenstände binnen vier Wochen eine neuerliche Sitzung einberufen. Die Verbandsversammlung ist in diesem Fall beschlussfähig, wenn wenigstens die Hälfte der Mitglieder anwesend ist. Auf diesen Umstand ist in der Einladung ausdrücklich hinzuweisen.
-(5) Zu einem gültigen Beschluss ist, sofern in diesem Gesetz nicht anderes bestimmt ist, die Mehrheit der abgegebenen Stimmen erforderlich.
-(6) Jeder Vertreter hat eine Stimme.
+(2) Die Verbandsversammlung ist innerhalb von vier Wochen zu einer außerordentlichen Sitzung einzuberufen, wenn dies der Vorstand oder wenigstens ein Viertel der Vertreter der Verbandsmitglieder beantragt. Der Antrag ist unter Angabe des Verhandlungsgegenstandes schriftlich einzubringen. Die Frist beginnt mit dem Einlangen des Antrages bei der Obfrau oder beim Obmann zu laufen.
+(3) Zeit und Ort der Sitzung der Verbandsversammlung bestimmt die Obfrau oder der Obmann. Die Einladung zur Sitzung der Verbandsversammlung ist den Mitgliedsgemeinden spätestens zwei Wochen vor der Abhaltung nachweislich zuzustellen. In der Einladung müssen Zeit und Ort der Sitzung und deren Tagesordnung angegeben sein. Ein Gegenstand, der nicht auf der Tagesordnung steht, kann nur behandelt werden, wenn die Verbandsversammlung mit einer Mehrheit von zwei Drittel der in der Verbandsversammlung anwesenden Vertreter der Verbandsmitglieder seine Aufnahme in die Tagesordnung beschließt.
+(4) Die Verbandsversammlung ist beschlussfähig, wenn wenigstens die Hälfte der Vertreter der Gemeinden anwesend sind. Ist die Verbandsversammlung nicht beschlussfähig oder tritt die Beschlussunfähigkeit im Laufe der Sitzung ein, so kann der Obmann oder die Obfrau hinsichtlich der unerledigten Verhandlungsgegenstände binnen vier Wochen eine neuerliche Sitzung einberufen. Die Verbandsversammlung ist in diesem Fall beschlussfähig, wenn wenigstens die Hälfte der Mitglieder anwesend ist. Auf die Beschlussunfähigkeit der letzten Verbandsversammlung ist in der Einladung ausdrücklich hinzuweisen.
+(5) Zu einem gültigen Beschluss ist, sofern in diesem Gesetz nicht anderes bestimmt ist, die einfache Mehrheit der abgegebenen Stimmen erforderlich.
+(6) Jede Vertreterin oder jeder Vertreter hat eine Stimme.
 (7) Die Sitzungen der Verbandsversammlung sind nicht öffentlich, soweit diese nicht anderes beschließt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40008002","since":"2007-12-01"} -->
+<!-- {"label":"§ 6","id":"LBG40019201","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
 **§ 6**
 **Vorstand**
 (1) Der Vorstand besteht aus
 - 1. der Obfrau oder dem Obmann,
-- 2. der ersten und zweiten Stellvertreterin oder dem ersten und zweiten Stellvertreter und
-- 3. vier weiteren Mitgliedern.
+- 2. der ersten Stellvertreterin oder dem ersten Stellvertreter und der zweiten Stellvertreterin oder dem zweiten Stellvertreter und
+- 3. vier weiteren aus der Mitte der Verbandsversammlung zu wählenden Mitgliedern.
 (2) Die Obfrau oder der Obmann wird von der Verbandsversammlung aus deren Mitte gewählt. Die Wahl der weiteren Mitglieder des Vorstandes erfolgt unter Einrechnung des Obmannes oder der Obfrau in sinngemäßer Anwendung der Bestimmungen der Gemeindewahlordnung 1992, LGBl. Nr. 54, in der jeweils geltenden Fassung über die Wahl der Mitglieder des Gemeindevorstandes. Die Vorstandsmitglieder und deren Ersatzmitglieder können auch in einem gemeinsamen Wahlgang gewählt werden.
 (3) Die Funktionsdauer des Vorstandes und des Kontrollausschusses entspricht der Gemeinderatswahlperiode, jedoch mit der Maßgabe, dass die Funktion erst mit der Wahl des neuen Vorstandes endet. Die Wahl hat binnen sechs Monaten nach jeder allgemeinen Gemeinderatswahl stattzufinden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40008003","since":"2007-12-01"} -->
+<!-- {"label":"§ 7","id":"LBG40019202","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
 **§ 7**
 **Aufgaben des Vorstandes**
-(1) Der Vorstand ist in den Angelegenheiten des Verbandes das verwaltende und vollziehende Organ, soweit nicht einzelne Angelegenheiten der Verbandsversammlung oder dem Obmann oder der Obfrau vorbehalten sind. Er überwacht die Geschäftsführung in allen Bereichen des Verbandes.
+(1) Der Vorstand ist in den Angelegenheiten des Verbandes das verwaltende und vollziehende Organ, soweit nicht einzelne Angelegenheiten der Verbandsversammlung oder dem Obmann oder der Obfrau vorbehalten sind.
 (2) Dem Vorstand kommen insbesondere folgende Aufgaben zu:
 - 1. die Vorbereitung der Berichte und Anträge an die Verbandsversammlung;
 - 2. die Genehmigung der Bauabrechnungen;
 - 3. der Abschluss von Verträgen und das Eingehen von Verbindlichkeiten;
 - 4. die Aufnahme von Bediensteten sowie die Auflösung von Dienstverhältnissen;
-- 5. die Beschlussfassung über die Geschäftsordnung des Vorstandes.
+- 5. die Beschlussfassung über die Geschäftsordnung des Vorstandes;
+- 6. die Beschlussfassung über den Umfang der Bauherstellungen und über deren Finanzierung.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40008004","since":"2007-12-01"} -->
+<!-- {"label":"§ 8","id":"LBG40019203","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
 **§ 8**
 **Sitzungen des Vorstandes**
 (1) Die Obfrau oder der Obmann hat den Vorstand binnen vier Wochen nach der Wahl der Mitglieder zur ersten Sitzung einzuberufen.
-(2) Der Vorstand fasst seine Beschlüsse in Sitzungen und tritt hiezu nach Bedarf, mindestens aber in jedem Vierteljahr zusammen. Der Vorstand ist innerhalb von acht Tagen einzuberufen, wenn es wenigstens von zwei Vorstandsmitgliedern unter Bekanntgabe wenigstens eines Tagesordnungspunktes verlangt wird. Die Sitzung ist spätestens innerhalb von weiteren acht Tagen abzuhalten.
+(2) Der Vorstand fasst seine Beschlüsse in Sitzungen und tritt hiezu nach Bedarf, mindestens aber in jedem Vierteljahr zusammen. Der Vorstand ist innerhalb von vier Wochen einzuberufen, wenn es wenigstens von zwei Vorstandsmitgliedern unter Bekanntgabe wenigstens eines Tagesordnungspunktes verlangt wird. Die Sitzung ist spätestens innerhalb von weiteren acht Tagen abzuhalten.
+(2a) Dringende Angelegenheiten können auch schriftlich im Umlaufweg der Beschlussfassung zugeführt werden. Beschlüsse im Umlaufweg kommen nur dann gültig zustande, wenn sämtliche Mitglieder auf schriftlichem Weg um ihre Stimmabgabe ersucht werden und kein Mitglied diesem Verfahren widerspricht. Die Mitglieder haben bei schriftlicher Beschlussfassung binnen sieben Tagen ihre Stimme abzugeben. Stimmen, die innerhalb dieser Frist nicht einlangen, gelten als Ablehnung. Ein Beschluss im Umlaufweg ist dann rechtsgültig zustande gekommen, wenn dem Beschlussantrag mehr als die Hälfte aller Vorstandsmitglieder zugestimmt haben. Der Beschlussantrag ist hierbei den Mitgliedern des Vorstands in jeder technisch möglichen Weise zu übermitteln. Das einzelne Mitglied des Vorstands stimmt dem Beschluss durch Anbringen seiner Unterschrift auf dem Beschlussantrag und nachweislicher Rückübersendung zu. Über diese Beschlussfassung ist bei der nächstfolgenden Vorstandssitzung zu berichten und der Beschluss in das Protokoll dieser Sitzung aufzunehmen.
 (3) Zeit und Ort der Sitzung bestimmt die Obfrau oder der Obmann. Die Einladung zur Sitzung ist samt der Tagesordnung wenigstens drei Tage vorher, in Fällen besonderer Dringlichkeit wenigstens 24 Stunden vor Beginn der Sitzung zuzustellen.
-(4) Der Vorstand ist beschlussfähig, wenn wenigstens fünf Mitglieder anwesend sind. Zu einem gültigen Beschluss ist die Mehrheit der in beschlussfähiger Anzahl anwesenden Stimmberechtigten erforderlich. Bei Stimmengleichheit gibt die Stimme des oder der Vorsitzenden den Ausschlag.
-(5) An den Sitzungen des Vorstandes haben auch der oder die leitende Bedienstete und der technische Betriebsleiter oder die technische Betriebsleiterin mit beratender Stimme teilzunehmen. Soweit dies für die Beratungen zweckdienlich erscheint, können auch andere Personen beigezogen werden.
+(4) Der Vorstand ist beschlussfähig, wenn wenigstens vier Mitglieder anwesend sind. Zu einem gültigen Beschluss ist die einfache Mehrheit der in beschlussfähiger Anzahl anwesenden Stimmberechtigten erforderlich. Bei Stimmengleichheit gibt die Stimme des oder der Vorsitzenden den Ausschlag.
+(5) An den Sitzungen des Vorstandes haben auch der oder die leitende Bedienstete und der technische Betriebsleiter oder die technische Betriebsleiterin mit beratender Stimme teilzunehmen. Soweit dies für die Beratungen zweckdienlich erscheint, können auch andere Personen beigezogen werden, welche durch Ablegung eines Gelöbnisses zur Verschwiegenheit zu verpflichten sind.
 (6) Die Sitzungen des Vorstandes sind nicht öffentlich.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40008005","since":"2007-12-01"} -->
+<!-- {"label":"§ 9","id":"LBG40019204","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
 **§ 9**
 **Aufgaben der Obfrau oder des Obmannes**
 (1) Die Obfrau oder der Obmann beruft die Verbandsversammlung und den Vorstand zu den Sitzungen ein, führt jeweils den Vorsitz und hat die Beschlüsse der Verbandsversammlung und des Vorstandes zu vollziehen. Sie oder er führt die laufenden Geschäfte und hat insbesondere dafür zu sorgen, dass der Wirtschaftsplan und der Rechnungsabschluss zeitgerecht erstellt werden. Ihr oder ihm unterstehen die Bediensteten im Rahmen des geltenden Dienstrechtes.
-(2) Die Obfrau oder der Obmann vertreten den Verband nach außen. Ausfertigungen und Erledigungen werden von ihr bzw. ihm oder in ihrem bzw. seinem Namen gezeichnet. Urkunden, durch die für den Verband Rechtsverbindlichkeiten begründet werden, müssen von der Obfrau oder dem Obmann und einem weiteren Mitglied des Vorstandes unterfertigt werden.
+(2) Die Obfrau oder der Obmann vertreten den Verband nach außen. Ausfertigungen und Erledigungen werden von ihr oder ihm oder in ihrem oder seinem Namen gezeichnet. Urkunden, durch die für den Verband Rechtsverbindlichkeiten begründet werden, müssen von der Obfrau oder dem Obmann und einem weiteren Mitglied des Vorstandes unterfertigt werden.
 (3) Die Obfrau oder der Obmann wird im Verhinderungsfall durch die erste Stellvertreterin oder den ersten Stellvertreter, und wenn auch diese oder dieser verhindert ist, durch die zweite Stellvertreterin oder den zweiten Stellvertreter vertreten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40008006","since":"2007-12-01"} -->
+<!-- {"label":"§ 10","id":"LBG40019205","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
 **§ 10**
 **Kontrollausschuss**
 (1) Die Verbandsversammlung hat aus ihrer Mitte einen aus drei Mitgliedern bestehenden Kontrollausschuss entsprechend der Zusammensetzung der Verbandsversammlung zu wählen. Für jedes Mitglied ist ein Ersatzmitglied zu wählen. Diese können auch in einem gemeinsamen Wahlgang gewählt werden.
-(2) Dem Kontrollausschuss obliegt die Überprüfung der Geschäftsführung und der Gebarung des Verbandes.
+(2) Dem Kontrollausschuss obliegt die Überprüfung der Geschäftsführung und der Gebarung des Verbandes und der Beteiligungen, die unter beherrschendem Einfluss des Verbandes stehen.
 (3) Den Beratungen des Kontrollausschusses können Sachverständige beigezogen werden. Über die Geschäftsführung des Kontrollausschusses kann die Verbandsversammlung nähere Bestimmungen erlassen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40008007","since":"2007-12-01"} -->
+<!-- {"label":"§ 11","id":"LBG40019206","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
 **§ 11**
 **Geschäftsführung der Organe**
-Sofern dieses Gesetz nicht anderes bestimmt, ist die Geschäftsführung der Verbandsorgane unter sinngemäßer Anwendung der Bestimmungen der §§ 36 bis 42, 45 Abs. 1 bis 6 und 9, §§ 46 und 49 der Burgenländischen Gemeindeordnung 2003, LGBl. Nr. 55, in der jeweils geltenden Fassung, vorzunehmen; hiebei tritt an die Stelle des Gemeinderates die Verbandsversammlung, an die Stelle des Gemeindevorstandes der Vorstand und an die Stelle des Bürgermeisters die Obfrau oder der Obmann.
+Sofern dieses Gesetz nicht anderes bestimmt, ist die Geschäftsführung der Verbandsorgane unter sinngemäßer Anwendung der Bestimmungen der §§ 36 bis 42, 45 Abs. 1 bis 6 und 9, §§ 46 und 49 der Burgenländischen Gemeindeordnung 2003, LGBl. Nr. 55, in der jeweils geltenden Fassung, vorzunehmen; hiebei tritt an die Stelle des Gemeinderates die Verbandsversammlung, an die Stelle des Gemeindevorstandes der Vorstand und an die Stelle der Bürgermeisterin oder des Bürgermeisters die Obfrau oder der Obmann.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40008008","since":"2007-12-01"} -->
+<!-- {"label":"§ 12","id":"LBG40019207","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
 **§ 12**
 **Entschädigung der Organe**
 (1) Die Mitglieder des Vorstandes und des Kontrollausschusses erhalten für die mit ihrer Tätigkeit verbundenen Auslagen aus den Mitteln des Verbandes eine Entschädigung, deren Höhe die Verbandsversammlung beschließt.
-(2) Die den Mitgliedern der Verbandsversammlung erwachsenden Barauslagen sind diesen von den entsendenden Gemeinden zu vergüten.
+(2) Die Vergütung der den Mitgliedern der Verbandsversammlung erwachsenen Barauslagen obliegt den entsendenden Gemeinden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"LBG40008009","since":"2007-12-01"} -->
@@ -157,22 +170,20 @@ Sofern dieses Gesetz nicht anderes bestimmt, ist die Geschäftsführung der Verb
 Kein Mitglied des Vorstandes oder Kontrollausschusses darf während seiner Funktionsdauer Bau- und Lieferaufträge und sonstige Dienstleistungen für den Verband und seine Unternehmungen erbringen oder deren Dienstnehmerin oder Dienstnehmer sein. Dies gilt auch für juristische Personen, an denen ein Mitglied des Vorstandes oder des Kontrollausschusses maßgeblich beteiligt ist.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40008010","since":"2007-12-01"} -->
+<!-- {"label":"§ 14","id":"LBG40019208","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
 **§ 14**
-**Entwurf des Wirtschaftsplans**
-(1) Der Entwurf des Wirtschaftsplans ist durch zwei Wochen während der Dienstzeit in den Dienststellen des Verbandes zur öffentlichen Einsicht aufzulegen.
-(2) Den Mitgliedern der Verbandsversammlung ist der Entwurf des Wirtschaftsplans im Wege der Gemeinde mindestens zwei Wochen vor der Beschlussfassung in der Verbandsversammlung zuzustellen.
+(Anm.: entfallen mit LGBl. Nr. 33/2017)
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40008011","since":"2007-12-01"} -->
+<!-- {"label":"§ 15","id":"LBG40019209","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
 **§ 15**
 **Wirtschaftsplan und Rechnungsabschluss**
-(1) Die Obfrau oder der Obmann hat den Wirtschaftsplan für das nächste Wirtschaftsjahr bis längstens 30. November und den Rechnungsabschluss für das abgelaufene Wirtschaftsjahr bis längstens 31. März zu verfassen und dem Vorstand vorzulegen. Der Vorstand hat den Wirtschaftsplan und den Rechnungsabschluss an die Verbandsgemeinden unter Bestimmung einer Frist von wenigstens zwei Wochen zur Stellungnahme zu übersenden. Weiters hat er am Sitz des Verbandes zwei Wochen kundzumachen, dass der Wirtschaftsplan und der Rechnungsabschluss während der Dienststunden beim Verband zur öffentlichen Einsicht aufliegen. Der Wirtschaftsplan für das nächste Haushaltsjahr und der Rechnungsabschluss für das abgelaufene Wirtschaftsjahr samt den allenfalls eingelangten Einwendungen sind in der jeweils nächsten Verbandsversammlung zur Beschlussfassung vorzulegen. Der Landesregierung ist je eine Abschrift des genehmigten Wirtschaftsplanes und des genehmigten Rechnungsabschlusses zu übermitteln.
+(1) Die Obfrau oder der Obmann hat den Wirtschaftsplan für das nächste Wirtschaftsjahr (Kalenderjahr) bis längstens 30. November und den Rechnungsabschluss für das abgelaufene Wirtschaftsjahr bis längstens 30. April zu erstellen und dem Vorstand vorzulegen. Der Vorstand hat den Wirtschaftsplan und den Rechnungsabschluss an die Verbandsmitglieder unter Bestimmung einer Frist von wenigstens zwei Wochen zur Stellungnahme zu übersenden, ebenso sind den Vertreterinnen und Vertretern zur Verbandsversammlung der Wirtschaftsplan und der Rechnungsabschluss im Wege der Gemeinde jeweils mindestens zwei Wochen vor der Beschlussfassung durch die Verbandsversammlung zuzustellen. Weiters ist am Sitz des Verbandes zwei Wochen vor Beschlussfassung durch die Verbandsversammlung kundzumachen, dass der Wirtschaftsplan und der Rechnungsabschluss während der Dienststunden am Sitz des Verbandes zur öffentlichen Einsicht aufliegen. Der Wirtschaftsplan für das nächste Haushaltsjahr und der Rechnungsabschluss für das abgelaufene Wirtschaftsjahr samt den allenfalls eingelangten Einwendungen sind der jeweils nächsten Verbandsversammlung zur Beschlussfassung vorzulegen. Nach Beschlussfassung durch die Verbandsversammlung ist der Landesregierung je eine Abschrift des genehmigten Wirtschaftsplanes und des genehmigten Rechnungsabschlusses zu übermitteln.
 (2) Wird der Wirtschaftsplan nicht zeitgerecht beschlossen, gilt als Provisorium bis zur Beschlussfassung desselben der Wirtschaftsplan des vorangegangenen Jahres.
 (3) Der Rechnungsabschluss ist auf Grundlage einer nach kaufmännischen Grundsätzen erstellten Bilanz auszuarbeiten.
-(4) Der Rechnungsabschluss und die Bilanz sind vor Vorlage an die Verbandsversammlung, die jedenfalls vor Ablauf des nächstfolgenden Haushaltsjahres zu erfolgen hat, in den Dienststellen des Verbandes zur öffentlichen Einsicht aufzulegen. § 14 Abs. 2 gilt sinngemäß.
+(4) Der Rechnungsabschluss ist der Verbandsversammlung jedenfalls vor Ablauf des nächstfolgenden Haushaltsjahres vorzulegen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"LBG40008012","since":"2007-12-01"} -->
@@ -189,61 +200,61 @@ In Fällen äußerster Dringlichkeit oder bei Gefahr im Verzug kann die Obfrau o
 Die Finanzgebarung hat nach den Grundsätzen der kaufmännischen Betriebsaufzeichnungen (Doppik) zu erfolgen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40008014","since":"2007-12-01"} -->
+<!-- {"label":"§ 18","id":"LBG40019210","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
 **§ 18**
 **Wirtschaftliche Unternehmungen**
 (1) Der Verband ist berechtigt, im Rahmen seines Aufgabenbereiches wirtschaftliche Unternehmungen zu errichten oder solchen beizutreten.
-(2) Die Vertretung des Verbandes in wirtschaftlichen Unternehmungen obliegt dem Obmann oder der Obfrau. Diese sind für die genaue Befolgung der von der Verbandsversammlung oder dem Vorstand erteilten Richtlinien und Weisungen verantwortlich und haftbar.
+(2) Die Vertretung des Verbandes in wirtschaftlichen Unternehmungen obliegt der Obfrau oder dem Obmann. Sie oder er ist dabei an die Beschlüsse der Verbandsorgane gebunden und haftbar.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40008015","since":"2007-12-01"} -->
+<!-- {"label":"§ 19","id":"LBG40019211","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
 **2. ABSCHNITT**
 **§ 19**
 **Anschlusspflicht**
-(1) Die Eigentümer aller Grundstücke mit Bauten, Betrieben und Anlagen im Gebiet der Verbandsgemeinden, die aus der Wasserleitung des Verbandes mit Wasser versorgt werden können, sind verpflichtet, das für die Benützung dieser Grundstücke mit Bauten, Betrieben oder Anlagen erforderliche Trink- und Nutzwasser aus der Wasserleitung zu beziehen und zu diesem Zwecke den Anschluss ihrer Grundstücke an die Wasserleitung herstellen zu lassen.
+(1) Die Eigentümer aller Grundstücke mit Bauten, Betrieben und Anlagen im Gebiet der Verbandsmitglieder, die aus der Wasserleitung des Verbandes mit Wasser versorgt werden können, sind verpflichtet, das für die Benützung dieser Grundstücke mit Bauten, Betrieben oder Anlagen erforderliche Trink- und Nutzwasser aus der Wasserleitung zu beziehen und zu diesem Zwecke den Anschluss ihrer Grundstücke an die Wasserleitung herstellen zu lassen.
 (2) Als Grundstücke mit Bauten, Betrieben und Anlagen, die aus der Wasserleitung versorgt werden können, sind jene zu betrachten, die an einer Versorgungsleitung liegen und bei denen die kürzeste Verbindung bis zur Grenze der Grundstückes nicht mehr als 50 m beträgt.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40008016","since":"2007-12-01"} -->
+<!-- {"label":"§ 20","id":"LBG40019212","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
 **§ 20**
 **Ausnahmen von der Anschlusspflicht**
 (1) Eine Anschlusspflicht besteht nicht, wenn im Zeitpunkt des beabsichtigten Anschlusses bei Grundstücken mit schon bestehenden Bauten, Betrieben oder Anlagen eine allen gesundheitlichen Anforderungen entsprechende Wasserversorgungsanlage besteht, die außer Nutzwasser auch Trinkwasser in einer zum menschlichen Genuss vollkommen geeigneten Beschaffenheit und in hinreichender Menge zur Verfügung stellt und der Anschluss an die öffentliche Wasserleitung mit unverhältnismäßig höheren wirtschaftlichen Belastungen des Eigentümers verbunden wäre.
-(2) Der Verband kann industrielle, gewerbliche und landwirtschaftliche Betriebe sowie öffentliche Anstalten von der Verpflichtung zum Bezug von Nutzwasser befreien. Von einer solchen Befreiung sind jedoch Betriebe auszunehmen, bei denen aus gesundheitlichen Gründen auch der Bezug von Nutzwasser aus der Wasserleitung erforderlich ist.
+(2) Der Verband kann industrielle, gewerbliche und landwirtschaftliche Betriebe sowie öffentliche Anstalten von der Verpflichtung zum Bezug von Nutzwasser befreien. Von einer solchen Befreiung sind jedoch Betriebe auszunehmen, bei denen aus gesundheitlichen oder hygienischen Gründen auch der Bezug von Nutzwasser aus der Wasserleitung erforderlich ist.
 (3) Der Verband kann Betriebe, die einen unverhältnismäßig großen Verbrauch an Nutzwasser haben (zB größere Industriebetriebe), aus Gründen der Trinkwasserversorgung vom Bezug von Nutzwasser ausschließen, wenn ihnen die Beschaffung von Nutzwasser billigerweise anderweitig zugemutet werden kann.
 (4) Der Bezug von Trinkwasser darf niemandem verweigert werden, sofern er den gesetzlichen Verpflichtungen nachkommt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40008017","since":"2007-12-01"} -->
+<!-- {"label":"§ 21","id":"LBG40019213","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
 **§ 21**
 **Feststellung der Anschlusspflicht**
-(1) Die Anschlusspflicht ist durch Bescheid des Verbandes gegenüber dem Anschlusspflichtigen festzustellen.
-(2) Kommt die oder der Anschlusspflichtige ihrer oder seiner Verpflichtung zum Anschluss oder zur Herstellung der Anschlussleitung innerhalb der Leistungsfrist nicht nach, so kann der Verband die Ersatzvornahme auf Kosten der oder des Anschlusspflichtigen durch die Bezirksverwaltungsbehörde erwirken.
+(1) Die Anschlusspflicht ist durch Bescheid gegenüber dem Anschlusspflichtigen festzustellen.
+(2) Kommt die oder der Anschlusspflichtige ihrer oder seiner Verpflichtung zum Anschluss oder zur Herstellung der Anschlussleitung innerhalb der festgesetzten Leistungsfrist nicht nach, so kann der Verband die Ersatzvornahme auf Kosten der oder des Anschlusspflichtigen durch die Bezirksverwaltungsbehörde erwirken.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40008018","since":"2007-12-01"} -->
+<!-- {"label":"§ 22","id":"LBG40019214","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
 **§ 22**
 **Freiwilliger Anschluss**
-(1) Der Verband kann Eigentümerinnen oder Eigentümern von Grundstücken mit Bauten, Betrieben oder Anlagen, für die ein Anschlusszwang nicht besteht, aufgrund eines schriftlichen Antrages den Anschluss an die Verbandswasserleitung gestatten, sofern dadurch die Leistungsfähigkeit der Verbandswasserleitung unter Berücksichtigung der Versorgungspflicht nicht beeinträchtigt wird. Die Belieferung aus der Verbandswasserleitung kann dabei auf die Entnahme von Trinkwasser beschränkt werden.
+(1) Der Verband kann Eigentümerinnen und Eigentümern von Grundstücken mit Bauten, Betrieben oder Anlagen, für die ein Anschlusszwang nicht besteht, oder die weitere Anschlüsse schriftlich beantragen, den Anschluss an die Verbandswasserleitung mittels Bescheid bewilligen. Die Belieferung aus der Verbandswasserleitung kann dabei auf die Entnahme von Trinkwasser beschränkt werden.
 (2) Die Bestimmungen dieses Gesetzes sind auch auf freiwillige Anschlüsse anzuwenden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40008019","since":"2007-12-01"} -->
+<!-- {"label":"§ 23","id":"LBG40019215","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
 **§ 23**
 **Wasserbezug und Wasserzähler**
 (1) Der Wasserbezug hat grundsätzlich über Wasserzähler zu erfolgen. Die Entnahme von Wasser aus der Verbandswasserleitung ohne Wasserzähler darf nur in Ausnahmefällen bewilligt werden, wenn die Entnahme vorübergehend erfolgt und wegen der besonderen Art und des Zweckes der Entnahme der Einbau eines Wasserzählers technisch oder wirtschaftlich nicht vertretbar ist.
 (2) Der Wasserzähler ist vom Verband einzubauen. Der oder die Anschlusspflichtige hat die hiezu erforderlichen Arbeiten zu dulden und die zum Schutz des Wasserzählers erforderlichen Einrichtungen auf ihre oder seine Kosten zu errichten und instand zu halten.
-(3) Neben der nach anderen gesetzlichen Bestimmungen erforderlichen Prüfung ist die Prüfung des Wasserzählers durch den Verband zu veranlassen, wenn die oder der zur Entrichtung der Wasserbezugsgebühr Verpflichtete die Richtigkeit der vom Wasserzähler angezeigten Wassermenge bestreitet. Ergibt die Prüfung, dass die Messgenauigkeit des Wasserzählers gegeben ist, ist der bzw. dem Abgabenpflichtigen der Ersatz der Kosten der Prüfung des Wasserzählers vorzuschreiben, anderenfalls trägt der Verband die Prüfkosten.
-(4) Bei Neubauten und Sanierungen hat die Herstellung der Anschlussleitung einschließlich der Wasserzähler durch den Verband auf Kosten der oder des Anschlusspflichtigen zu erfolgen. Der oder die Anschlusspflichtige hat die hiezu erforderlichen Arbeiten zu dulden. Die Herstellung der Hausleitung obliegt dem Anschlusswerber.
-(5) Sämtliche Anschlussleitungen bis einschließlich der Wasserzähler sind Eigentum des Verbandes oder gehen nach deren Fertigstellung in das Eigentum des Verbandes über.
+(3) Neben der nach anderen gesetzlichen Bestimmungen erforderlichen Prüfung ist die Prüfung des in Betrieb befindlichen Wasserzählers durch den Verband zu veranlassen, wenn die oder der zur Entrichtung der Wasserbezugsgebühr Verpflichtete die Richtigkeit der vom Wasserzähler angezeigten Wassermenge bestreitet. Ergibt die Prüfung, dass die Messgenauigkeit des Wasserzählers gegeben ist, ist der oder dem Abgabenpflichtigen der Ersatz der Kosten der Prüfung des Wasserzählers vorzuschreiben, anderenfalls trägt diese der Verband.
+(4) Bei Neubauten und Sanierungen hat die Herstellung der Anschlussleitung einschließlich des Wasserzählers und des Schachts durch den Verband auf Kosten der oder des Anschlusspflichtigen zu erfolgen. Die oder der Anschlusspflichtige sowie die Abnehmerin oder der Abnehmer haben die hiezu erforderlichen Arbeiten zu dulden. Die Herstellung ihrer oder seiner Verbrauchsanlagen obliegt der Anschlusswerberin oder dem Anschlusswerber. Bei Vorliegen mehrerer Anschlüsse, insbesondere bei Ferienanlagen, See- und Freizeitsiedlungen und Wohnhausanlagen, trägt die Kosten für die Neubauten und Sanierungen die Grundeigentümerin oder der Grundeigentümer. Betreiberinnen und Betreiber solcher Anlagen haften für diese Kosten.
+(5) Sämtliche Anschlussleitungen bis einschließlich der Wasserzähler sind Eigentum des Verbandes oder gehen nach deren Fertigstellung in das Eigentum des Verbandes über. Der Zutritt zu diesen Anlagen ist den Bediensteten oder Beauftragten des Wasserleitungsverbandes zur Durchführung von Kontroll- oder Instandhaltungsarbeiten zu gewähren.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40008020","since":"2007-12-01"} -->
+<!-- {"label":"§ 24","id":"LBG40019216","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
 **§ 24**
 **Wasserleitungsordnung**
@@ -255,60 +266,63 @@ Die Finanzgebarung hat nach den Grundsätzen der kaufmännischen Betriebsaufzeic
 - 4. die Anschlussleitungen, Hydranten und Feuerlöscheinrichtungen,
 - 5. die Grundinanspruchnahme,
 - 6. die Wasserzählung,
-- 7. die Verbrauchsanlage des Wasserabnehmers,
+- 7. Verbrauchsanlage der Wasserabnehmerin oder des Wasserabnehmers,
 - 8. die Beendigung des Wasserbezuges,
 - 9. die Einschränkung des Wasserbezuges im öffentlichen Interesse und
 - 10. die Pflichten des Wasserabnehmers.
-(3) Die Wasserleitungsordnung tritt mit Kundmachung im Landesamtsblatt für das Burgenland in Kraft.
+(3) Die Wasserleitungsordnung tritt mit dem auf die Kundmachung im Landesamtsblatt für das Burgenland folgenden Tag in Kraft.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40008021","since":"2007-12-01"} -->
+<!-- {"label":"§ 25","id":"LBG40019217","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
 **3. ABSCHNITT**
 **§ 25**
 **Wasserabgaben**
 (1) Der Verband wird ermächtigt, durch Verordnung (Wasserabgabenordnung) folgende Abgaben für die Benützung der Verbandswasserleitung und den Wasserbezug zu erheben:
-- 1. Wasserleitungsabgabe,
+- 1. Wasserleitungsabgaben samt Ergänzungsbeitrag,,
 - 2. Grundgebühr und
 - 3. Wasserbezugsgebühr.
 (2) Die Höhe der Wasserabgaben ist so festzusetzen, dass der mutmaßliche Jahresertrag der Gebühren das doppelte Jahreserfordernis für die Errichtung, Erhaltung und den Betrieb der Einrichtungen und Anlagen sowie für die Verzinsung und Tilgung der Errichtungskosten unter Berücksichtigung einer der Art der Einrichtungen oder Anlagen entsprechenden Lebensdauer nicht übersteigt.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40008022","since":"2007-12-01"} -->
+<!-- {"label":"§ 26","id":"LBG40019218","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
 **§ 26**
 **Wasserleitungsabgabe**
-Die Wasserleitungsabgabe ist nach den Bestimmungen des Gesetzes vom 28. Dezember 1961 über die Einhebung einer Wasserleitungsabgabe durch die Gemeinden, LGBl. Nr. 6/1962 in der jeweils geltenden Fassung, zu erheben.
+(1) Die Wasserleitungsabgabe ist, sofern dieses Gesetz nichts anderes vorsieht, nach den Bestimmungen des Gesetzes vom 28. Dezember 1961 über die Einhebung einer Wasserleitungsabgabe durch die Gemeinden (WLA-G), LGBl. Nr. 6/1962, in der jeweils geltenden Fassung, zu erheben.
+(2) Die Wasserleitungsabgabe ist eine Abgabe, die für jeden Anschluss, welcher für ein Grundstück oder Reihenhaus hergestellt wird, zu entrichten ist.
+(3) Die Wasserleitungsabgabe ist entsprechend dem zur Abdeckung des ermittelten Wasserbedarfs erforderlichen Nenndurchmesser der Anschlussleitung festzulegen.
+(4) Wird an einem Anschluss eine den Bestimmungen der Wasserleitungsordnung entsprechende Änderung der festgesetzten Wassermenge vorgenommen, ändert sich die Anzahl der angeschlossenen Wohneinheiten oder ändert sich die Nutzungsart, so ist die Wasserleitungsabgabe neu zu berechnen und vorzuschreiben (Ergänzungsbeitrag), wobei bereits geleistete Beiträge in Abzug zu bringen sind.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40008023","since":"2007-12-01"} -->
+<!-- {"label":"§ 27","id":"LBG40019219","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
 **§ 27**
 **Grundgebühr und Wasserbezugsgebühr**
-(1) Für die Benützung der Wasserverbandsanlage und für den Wasserbezug sind eine Grundgebühr und eine Wasserbezugsgebühr zu entrichten.
+(1) Für die Benützung der Versorgungsanlagen des Verbandes und für den Wasserbezug sind eine Grundgebühr und eine Wasserbezugsgebühr zu entrichten.
 (2) Die Grundgebühr setzt sich aus der Bereitstellungsgebühr und der Wasserzählergebühr (Wasserzählermiete) zusammen.
-(3) Die Bereitstellungsgebühr ist eine einheitliche monatliche Gebühr pro Wohneinheit oder Einzelanschluss an die Verbandswasserleitung. Die Höhe der Bereitstellungsgebühr ist so festzusetzen, dass ihr Anteil 50 % der Wasserbezugsgebühr des der Festsetzung vorangegangenen Haushaltsjahres nicht übersteigt.
-(4) Die Wasserzählergebühr (Wasserzählermiete) ist eine dimensionsabhängige monatliche Gebühr. Die Wasserzählergebühr (Wasserzählermiete) ist so festzusetzen, dass ihr Anteil 25 % der Wasserbezugsgebühr des der Festsetzung vorangegangenen Haushaltsjahres nicht übersteigt.
+(3) Die Bereitstellungsgebühr ist eine einheitliche monatliche Gebühr pro Wohn- oder Geschäftseinheit, Betriebsstätte oder Einzelanschluss an die Verbandswasserleitung.
+(4) Die Wasserzählergebühr (Wasserzählermiete) ist eine dimensionsabhängige monatliche Gebühr.
 (5) Die Wasserbezugsgebühr besteht aus dem Produkt der bezogenen Wassermenge in Kubikmeter mit dem für einen Kubikmeter Wasser festgesetzten Geldbetrag.
-(6) Für Nutzwasser aus nur für Nutzwasser bestimmten Leitungen kann in der Wasserabgabenordnung ein eigener Tarif festgesetzt werden, der 70 % der Wasserbezugsgebühr für Trinkwasser nicht übersteigen darf.
-(7) Wenn der Wasserbezug ohne Wasserzähler erfolgt, ist die bezogene Wassermenge im Einvernehmen mit dem Bezieher durch den Verband festzulegen. Kommt ein Einvernehmen nicht zustande, ist die bezogene Wassermenge vom Verband zu schätzen und der Berechnung der Wasserbezugsgebühr zugrunde zulegen.
+(6) Für Nutzwasser aus nur für Nutzwasser bestimmten Leitungen kann in der Wasserabgabenordnung ein eigener Tarif festgesetzt werden.
+(7) Wenn der Wasserbezug ausnahmsweise ohne Wasserzähler erfolgt oder der Zähler oder das Übertragungsmodul defekt oder eine Ablesung oder der Zugang zum Wasserzähler nicht möglich ist, ist die bezogene Wassermenge im Einvernehmen mit der Abnehmerin oder dem Abnehmer durch den Verband festzulegen. Kommt ein Einvernehmen nicht zustande, ist die bezogene Wassermenge vom Verband zu schätzen und der Berechnung der Wasserbezugsgebühr zugrunde zu legen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG40008024","since":"2007-12-01"} -->
+<!-- {"label":"§ 28","id":"LBG40019220","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
 **§ 28**
 **Gemeinsame Bestimmungen für die Wasserbezugsgebühr und Grundgebühr**
-(1) Die Wasserbezugsgebühr und die Grundgebühr sind für einen Abrechnungszeitraum festzusetzen. Dieser darf nicht kürzer als zwei Monate und nicht länger als ein Jahr betragen und ist in der Wasserabgabenordnung festzusetzen.
+(1) Die Wasserbezugsgebühr und die Grundgebühr sind für einen Abrechnungszeitraum festzusetzen. Dieser darf nicht kürzer als ein Monat und nicht länger als ein Jahr betragen und ist in der Wasserabgabenordnung festzusetzen.
 (2) Im Falle einer Änderung der Wasserbezugsgebühr und der Grundgebühr während eines Abrechnungszeitraumes hat eine aliquote Vorschreibung entsprechend den jeweils geltenden Gebührensätzen zu erfolgen.
-(3) Der bei der Ablesung ermittelte Wasserzählerstand ist die Grundlage für die Berechnung des Wasserverbrauches. Die Höhe der vierteljährlichen Akontierungen richtet sich nach dem Wasserverbrauch der letzten Ableseperiode und der monatlich anfallenden Grundgebühr.
+(3) Der bei der Ablesung ermittelte Wasserzählerstand ist die Grundlage für die Berechnung des Wasserverbrauches. Musste der Verbrauch geschätzt werden, so ist nach Wegfall der Behinderung der tatsächlich festgestellte Verbrauch der Abrechnung zugrunde zu legen. Die Höhe der vierteljährlichen Akontierungen richtet sich nach dem Wasserverbrauch der letzten Ableseperiode und der monatlich anfallenden Grundgebühr.
 (4) Der oder die Gebührenpflichtige hat keinen Anspruch auf eine Ermäßigung der Grundgebühr und der Wasserbezugsgebühr, wenn der Wasserbezug eingeschränkt wird, bei Druckabfall und bei einer nicht gesundheitsschädlichen Änderung der Wasserbeschaffenheit.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG40008025","since":"2007-12-01"} -->
+<!-- {"label":"§ 29","id":"LBG40019221","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
 **§ 29**
 **Wasserbezug für öffentliche Zwecke**
-Für den Gebrauch von öffentlichem Gut der Verbandsgemeinden durch Einbauten des Verbandes sowie zum Wasserbezug für öffentliche Zwecke werden jeder Verbandsgemeinde 5 % der in dieser Gemeinde für Privathaushalte abgenommenen Wassermenge vergütet. Für eine darüber hinausgehende Wassermenge hat die Gemeinde eine Wasserbezugsgebühr gemäß § 27 zu entrichten.
+Für den Gebrauch von öffentlichem Gut der Verbandsmitglieder durch Einbauten des Verbandes sowie zum Wasserbezug für öffentliche Zwecke werden jedem Verbandsmitglied 5 % der in dieser Gemeinde für Privathaushalte abgenommenen Wassermenge vergütet. Für eine darüber hinausgehende Wassermenge hat die Gemeinde eine Wasserbezugsgebühr gemäß § 27 zu entrichten.
 
 ## § 30
 <!-- {"label":"§ 30","id":"LBG40008026","since":"2007-12-01"} -->
@@ -318,41 +332,39 @@ Für den Gebrauch von öffentlichem Gut der Verbandsgemeinden durch Einbauten de
 Die Wasserabgabenordnung ist nach Beschlussfassung durch die Verbandsversammlung durch öffentlichen Anschlag an der Amtstafel des Verbandes zwei Wochen kundzumachen. Sie tritt am Monatsersten, der dem Anschlag an der Amtstafel folgt, in Kraft.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40008027","since":"2007-12-01"} -->
+<!-- {"label":"§ 31","id":"LBG40019222","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
 **§ 31**
 **Veränderungsanzeige**
-(1) Tritt im Wasserverbrauch an einem angeschlossenen Grundstück mit Bauten, Betrieben oder Anlagen eine den Bestimmungen der Wasserleitungsordnung entsprechende Änderung der angemeldeten Wassermenge ein oder ändert sich die Anzahl der angeschlossenen Wohneinheiten oder ändert sich die Nutzungsart, so hat die Grundeigentümerin bzw. der Grundeigentümer dem Verband diese Veränderung spätestens zwei Wochen nach ihrem Eintritt schriftlich bekannt zu geben (Veränderungsanzeige).
+(1) Tritt im Wasserverbrauch an einem angeschlossenen Grundstück mit Bauten, Betrieben oder Anlagen eine den Bestimmungen der Wasserleitungsordnung entsprechende Änderung der angemeldeten Wassermenge ein oder ändert sich die Anzahl der angeschlossenen Wohneinheiten oder ändert sich die Nutzungsart des Anschlussobjekts, so hat die Grundeigentümerin oder der Grundeigentümer dem Verband diese Veränderung spätestens zwei Wochen nach ihrem Eintritt schriftlich bekannt zu geben (Veränderungsanzeige).
 (2) Die in Abs. 1 festgesetzte Frist kann auf Antrag verlängert werden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40008028","since":"2007-12-01"} -->
+<!-- {"label":"§ 32","id":"LBG40019223","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
 **§ 32**
-**Entstehung des Gebührenanspruches, Gebührenpflicht, Fälligkeit**
-(1) Der Anspruch auf die Wasserbezugsgebühr und die Grundgebühr entsteht mit dem Einbau des Wasserzählers, sofern ein solcher auf Grund der Bestimmungen des § 23 Abs. 1 nicht eingebaut ist, entsteht der Anspruch auf die Wasserbezugsgebühr und die Bereitstellungsgebühr mit dem Zeitpunkt, in dem der Wasserbezug möglich ist.
-(2) Abgabenpflichtig ist grundsätzlich die Eigentümerin bzw. der Eigentümer des angeschlossenen Grundstückes. Sofern ein Grundstück und darauf errichtete Bauten, Betriebe oder Anlagen im Eigentum verschiedener Personen stehen, ist jeweils der Eigentümer der Bauten, Betriebe oder Anlagen Abgabenschuldner. Die Grundeigentümerin bzw. der Grundeigentümer haftet jedoch mit der Eigentümerin bzw. dem Eigentümer der Bauten, Betriebe oder Anlagen zur ungeteilten Hand für die Entrichtung der Abgaben.
+**Entstehung des Gebührenanspruches, Gebührenpflicht, dingliche Wirkung**
+(1) Der Anspruch auf die Wasserbezugsgebühr und die Grundgebühr entsteht mit dem Einbau des Wasserzählers, sofern ein solcher auf Grund der Bestimmungen des § 23 Abs. 1 nicht eingebaut ist, entsteht der Anspruch auf die Wasserbezugsgebühr und die Bereitstellungsgebühr mit dem Zeitpunkt, in dem der Wasserbezug möglich ist. Der Anspruch auf Entrichtung der Grundgebühr besteht auch bei vorübergehender Stilllegung der Anlage, maximal jedoch bis zu einem Jahr.
+(2) Abgabenpflichtig ist grundsätzlich die Eigentümerin oder der Eigentümer des angeschlossenen Grundstückes. Sofern ein Grundstück und darauf errichtete Bauten, Betriebe oder Anlagen im Eigentum verschiedener Personen stehen, ist jeweils der Eigentümer der Bauten, Betriebe oder Anlagen Abgabenschuldnerin oder Abgabenschuldner. Die Grundeigentümerin oder der Grundeigentümer haftet jedoch mit der Eigentümerin oder dem Eigentümer der Bauten, Betriebe oder Anlagen zur ungeteilten Hand für die Entrichtung der Abgaben.
 (3) Im Falle des Wasserbezuges gemäß § 22 ist die Bezieherin oder der Bezieher verpflichtet, die Wasserbezugsgebühr und die Grundgebühr zu entrichten.
-(4) Im Falle der Vermietung, Verpachtung, Einräumung eines Fruchtgenussrechtes oder sonstige Gebrauchsüberlassung des Anschlussobjektes ist die Mieterin oder der Mieter, die Pächterin oder der Pächter, die Fruchtnießerin oder der Fruchtnießer sowie sonstige Inhaberin oder sonstiger Inhaber verpflichtet, die Wasserabgaben zu entrichten. Die Grundeigentümerin bzw. der Grundeigentümer haftet jedoch mit der Mieterin bzw. Mieter, Pächterin bzw. Pächter oder Fruchtnießerin bzw. Fruchtnießer zur ungeteilten Hand für die Entrichtung der Abgaben.
+(4) Im Falle der Vermietung, Verpachtung, Einräumung eines Fruchtgenussrechtes oder sonstige Gebrauchsüberlassung des Anschlussobjektes ist die Mieterin oder der Mieter, die Pächterin oder der Pächter, die Fruchtnießerin oder der Fruchtnießer sowie sonstige Inhaberin oder sonstiger Inhaber verpflichtet, die Wasserabgaben zu entrichten. Die Grundeigentümerin oder der Grundeigentümer haftet jedoch mit der Mieterin oder dem Mieter, der Pächterin oder dem Pächter oder der Fruchtnießerin oder dem Fruchtnießer zur ungeteilten Hand für die Entrichtung der Abgaben.
 (5) Die nach diesem Gesetz erlassenen Bescheide mit Ausnahme jener nach § 34 haben dingliche Wirkung.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40009961","since":"2010-01-01","amended_by":"LGBl. Nr. 10/2010"} -->
+<!-- {"label":"§ 33","id":"LBG40019224","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
 **§ 33**
 **Behörden und Verfahren**
 (1) Der Obfrau oder dem Obmann obliegt die Besorgung behördlicher Aufgaben in erster Instanz.
 (2) Dem Vorstand obliegt die Entscheidung über Berufungen gegen Bescheide erster Instanz.
-(3) Im Verfahren zur Bemessung, Vorschreibung und Einhebung der Abgaben sind die für Landesabgaben geltenden Bestimmungen der Bundesabgabenordnung, BGBl. Nr. 194/1961, zuletzt geändert durch das Gesetz BGBl. I Nr. 52/2009, anzuwenden.
-(4) Verfahren zur Erlassung anderer Bescheide sind nach den Verwaltungsverfahrensgesetzen zu führen.
-(5) Die zum Zeitpunkt des Inkrafttretens dieses Gesetzes bereits anhängigen Verfahren sind nach den bisher geltenden Vorschriften zu Ende zu führen.
+(3) Im Verfahren zur Bemessung, Vorschreibung und Einhebung der Abgaben sind die für Landesabgaben geltenden Bestimmungen der Bundesabgabenordnung, BGBl. Nr. 194/1961, in der Fassung des Gesetzes BGBl. I Nr. 116/2016, anzuwenden
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG40008030","since":"2007-12-01"} -->
+<!-- {"label":"§ 34","id":"LBG40019225","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
 **§ 34**
-**Kosten des Versorgungsnetzes**
-Die für den Bau, für die Sanierung und den laufenden Betrieb des Versorgungsnetzes erforderlichen Kosten sind, soweit sie nicht durch eigene Beiträge oder Beiträge des Bundes, des Landes oder aus anderen Einnahmen gedeckt sind, durch Beiträge der verbandsangehörigen Gemeinden aufzubringen.
+**Kosten der Wasserversorgung**
+Die für den Bau, für die Sanierung und den laufenden Betrieb der Wasserversorgungsanlagen erforderlichen Kosten sind, soweit sie nicht von der Abnehmerin oder dem Abnehmer zu tragen sind, durch eigene Beiträge oder Beiträge des Bundes, des Landes oder aus anderen Einnahmen gedeckt sind, durch Beiträge der Verbandsmitglieder aufzubringen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"LBG40008031","since":"2007-12-01"} -->
@@ -370,18 +382,23 @@ Aufsichtsbehörde ist die Landesregierung. Eine Genehmigung der Landesregierung 
 Wer durch den Bescheid des Vorstandes in seinen Rechten verletzt zu sein behauptet, kann innerhalb von vier Wochen nach Zustellung des Bescheides Beschwerde an das Landesverwaltungsgericht erheben.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG40015872","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 37","id":"LBG40019226","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
 **5. ABSCHNITT**
 **§ 37**
 **Strafbestimmungen**
-Wer
-- 1. aus der Verbandswasserleitung ohne Bewilligung des Verbandes Wasser entnimmt,
-- 2. den Einbau eines Wasserzählers behindert oder einen eingebauten Wasserzähler beschädigt,
-- 3. die in § 31 vorgesehene Veränderungsanzeige nicht oder nicht rechtzeitig erstattet,
-- 4. einen Anschluss trotz Anschlusspflicht im Sinne der Bestimmungen dieses Gesetzes unterlässt, behindert oder vereitelt,
-- 5. durch Handlung, Duldung oder Unterlassung die Güte des Wassers im Leitungsnetz beeinträchtigt oder gefährdet,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis 720 Euro zu bestrafen.
+Eine Verwaltungsübertretung begeht, wer
+- 1. aus der Verbandswasserleitung ohne Bewilligung des Verbandes oder unter Umgehung des Wasserzählers Wasser entnimmt,
+- 2. den Einbau eines Wasserzählers behindert, den Zugang zu einem Wasserzähler oder dessen Austausch erschwert oder verhindert, einen eingebauten Wasserzähler beschädigt, in seiner Funktionsweise beeinträchtigt oder entfernt,
+- 3. den Zugang zur oder die Sanierung der Anschlussleitung erschwert oder verhindert,
+- 4. eigenmächtig Plombierungen entfernt,
+- 5. Wasser auf andere Grundstücke weiterleitet,
+- 6. die in § 31 vorgesehene Veränderungsanzeige nicht oder nicht rechtzeitig erstattet,
+- 7. einen Anschluss trotz Anschlusspflicht im Sinne der Bestimmungen dieses Gesetzes unterlässt, erschwert oder verhindert,
+- 8. die Obsorgepflichten für Anschlussleitungen und Wasserzähler gemäß Wasserleitungsordnung grob fahrlässig vernachlässigt,
+- 9. vom Verband gemäß Wasserleitungsordnung festgestellte Mängel an der Versorgungsanlage trotz Auftrag nicht beheben lässt,
+- 10. durch Handlung, Duldung oder Unterlassung oder dauerhaften Nichtbezug von Wasser die Qualität des Wassers im Leitungsnetz beeinträchtigt oder gefährdet,
+oder diesen rechtswidrigen Zustand aufrecht hält. Diese Übertretungen sind von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis 720 Euro zu bestrafen.
 
 ## § 38
 <!-- {"label":"§ 38","id":"LBG40008034","since":"2007-12-01"} -->
@@ -398,7 +415,7 @@ Die in diesem Gesetz geregelten Aufgaben der Gemeinden und des Verbandes sind so
 Der „Wasserleitungsverband Nördliches Burgenland“ im Sinne dieses Gesetzes ist Gesamtrechtsnachfolger des mit Landesgesetz vom 12. 7. 1956, LGBl. 10/1956, gebildeten Verbandes.
 
 ## § 40
-<!-- {"label":"§ 40","id":"LBG40016646","since":"2014-11-26","amended_by":"LGBl. Nr. 59/2014"} -->
+<!-- {"label":"§ 40","id":"LBG40019227","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
 **§ 40**
 **Inkrafttreten, Außerkrafttreten**
@@ -407,3 +424,4 @@ Der „Wasserleitungsverband Nördliches Burgenland“ im Sinne dieses Gesetzes 
 (3) Die Änderung des § 33 Abs. 3, in der Fassung des Gesetzes LGBl. Nr. 10/2010, tritt mit 1. Jänner 2010 in Kraft.
 (4) §§ 36 und 37 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (5) § 1 Abs. 3 und § 40 in der Fassung des Gesetzes LGBl. Nr. 59/2014 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(6) §§ 1a, 3 Abs. 2, § 4 Abs. 1 bis 3, § 5 Abs. 2, 3 bis 6, § 6 Abs. 1, § 7 Abs. 1 und 2, § 8 Abs. 2, 2a, 4 und 5, § 9 Abs. 2, § 10 Abs. 2, §§ 11, 12 Abs. 2, § 15 Abs. 1 und 4, § 18 Abs. 2, § 19 Abs. 1, § 20 Abs. 2, § 21 Abs. 1 und 2, § 22 Abs. 1, § 23 Abs. 3 bis 5, § 24 Abs. 2 und 3, § 25 Abs. 1, §§ 26, 27 Abs. 1, 3, 4, 6 und 7, § 28 Abs. 1 und 3, §§ 29, 31 Abs. 1, die Überschrift zu § 32, § 32 Abs. 1, 2 und 4, § 33 Abs. 3, §§ 34 und 37 in der Fassung des Gesetzes LGBl. Nr. 33/2017 treten mit 1. Juli 2017 in Kraft; gleichzeitig entfallen die §§ 14 und 33 Abs. 4 und 5.
