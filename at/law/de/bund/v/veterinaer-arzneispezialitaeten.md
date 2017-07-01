@@ -67,6 +67,16 @@ Eine Abgabe von mit „TGD-AB“ gekennzeichneten Veterinär-Arzneispezialitäte
 (4) Injektoren zum Trockenstellen für Kühe dürfen vom Tierarzt an den TGD-Arzneimittelanwender abgegeben werden. Dies gilt auch für Injektoren zum Trockenstellen, die gemäß Fachinformation nur zur einmaligen Anwendung vorgesehen sind. Ebenso dürfen vom Tierarzt homöopathische Arzneispezialitäten dem TGD-Arzneimittelanwender überlassen werden.
 (5) Der Tierarzt hat sich von den Möglichkeiten der ordnungsgemäßen Lagerung der abgegebenen Veterinär-Arzneispezialitäten zu überzeugen.
 
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40193385","since":"2017-07-01","amended_by":"BGBl. II Nr. 137/2017"} -->
+
+**Tierarzneimittel zur immunologischen Kastration**
+§ 5a. (1) Tierarzneimittel zur immunologischen Kastration dürfen im Rahmen eines Tiergesundheitsdienstes nach § 7 Abs. 2 TAKG dem Tierhalter zur Anwendung am Tier unter Einhaltung der folgenden Bedingungen abgegeben werden:
+- 1. sie sind zur Abgabe gemäß § 2 Abs. 1 Z 2 bis 5 und Abs. 2 freigegeben und
+- 2. die Abgabe erfolgt nur an einen Tierhalter mit entsprechendem Sachkundenachweis.
+(2) Die Freigabe wird widerrufen, wenn eine der in § 2 Abs. 1 Z 2 bis 5 angeführten Voraussetzungen nicht oder nicht mehr gegeben ist. Der Widerruf erfolgt durch Kundmachung in den AVN und ist mit dem ersten Tag des Folgemonats wirksam.
+(3) Werden vom Betreuungstierarzt Tierarzneimittel zur immunologischen Kastration abgegeben, darf dies jeweils nur in einer Menge geschehen, die zur einmaligen Behandlung der betreffenden Tiere gemäß Fachinformation erforderlich ist.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40121280","since":"2010-09-01"} -->
 
