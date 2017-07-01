@@ -95,6 +95,12 @@ language_status: "official"
 **Höchstbeträge der Provisionen oder sonstigen Vergütungen im Bereich der Personalkreditvermittlung**
 § 9. Die Provision oder sonstige Vergütung für die Vermittlung von Personalkrediten darf 5 vH der Bruttokreditsumme nicht übersteigen. In dem der Berechnung zugrunde zu legenden Bruttokreditbetrag dürfen keine Zinsen enthalten sein.
 
+## § 10
+<!-- {"label":"§ 10","id":"NOR40180608","since":"2017-07-01"} -->
+
+**Mitteilung von Geschäftsbedingungen an den Verein für Konsumenteninformation**
+§ 10. Kreditvermittler haben die von ihnen verwendeten Geschäftsbedingungen dem Verein für Konsumenteninformation zu übermitteln, es sei denn, sie verwenden nur Geschäftsbedingungen, die von der zuständigen Fachorganisation in der Wirtschaftskammer Österreich zur Verfügung gestellt werden.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40180609","since":"2016-04-22"} -->
 
