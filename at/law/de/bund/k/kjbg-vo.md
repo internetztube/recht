@@ -182,10 +182,10 @@ erlaubt nach 18 Monaten Ausbildung unter Aufsicht ist die Betreuung solcher Tier
 (3) Das Arbeitsinspektorat oder die sonst zuständige Behörde hat vor Bewilligung von Ausnahmen die zuständige Lehrlings- und Jugendschutzstelle der zuständigen Arbeiterkammer und der zuständigen gesetzlichen Interessenvertretung der Arbeitgeber zu hören.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12115120","since":"1999-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40196918","since":"2017-07-01","amended_by":"BGBl. II Nr. 241/2017"} -->
 
-**Auflegen der Verordnung und der Bescheide**
-§ 9. Arbeitgeber, die Jugendliche beschäftigen, haben einen Abdruck dieser Verordnung und eine Ablichtung von Bescheiden nach § 8 an geeigneter, für die Arbeitnehmer leicht zugänglicher Stelle aufzulegen.
+**Auflegen der Bescheide**
+§ 9. Arbeitgeber, die Jugendliche beschäftigen, haben eine Ablichtung von Bescheiden nach § 8 an geeigneter, für die Arbeitnehmer leicht zugänglicher Stelle aufzulegen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40172452","since":"2015-07-01","amended_by":"BGBl. II Nr. 185/2015"} -->
