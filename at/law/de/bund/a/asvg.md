@@ -206,7 +206,7 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
   - e) die ArbeitnehmerInnen der Universitäten nach dem Universitätsgesetz 2002.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40182315","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+<!-- {"label":"§ 8","id":"NOR40190871","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
 
 **Sonstige Teilversicherung.**
 § 8. (1) Nur in den nachstehend angeführten Versicherungen sind überdies auf Grund dieses Bundesgesetzes versichert (teilversichert):
@@ -224,7 +224,7 @@ die unter lit. a, b und d genannten Personen jedoch nur, wenn und solange sie si
 - 2. in der Pensionsversicherung
   - a) Personen, die Wochengeld beziehen oder deren Anspruch auf Wochengeld ruht;
   - b) Personen, die eine Geldleistung nach dem Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609, nach dem Sonderunterstützungsgesetz (SUG), BGBl. Nr. 642/1973, oder nach dem Überbrückungshilfengesetz (ÜHG), BGBl. Nr. 174/1963, oder eine Beihilfe zur Deckung des Lebensunterhaltes nach dem Arbeitsmarktservicegesetz (AMSG), BGBl. Nr. 313/1994, rechtmäßig beziehen, wenn sie nicht nach § 4 Abs. 1 Z 8 pflichtversichert sind, oder Notstandshilfe oder erweiterte Überbrückungshilfe ausschließlich wegen Anrechnung des Einkommens des Partners oder der Partnerin nicht beziehen oder deren Anspruch auf Arbeitslosengeld ausschließlich nach § 16 Abs. 1 lit. l AlVG ruht;
-  - c) die BezieherInnen von Krankengeld und Rehabilitationsgeld;
+  - c) die BezieherInnen von Krankengeld, Rehabilitationsgeld und Wiedereingliederungsgeld;
   - d) Personen, die nach dem Wehrgesetz 2001
     - aa) Präsenz- oder Ausbildungsdienst leisten, ausgenommen die in sublit. bb genannten Personen,
     - bb) Ausbildungsdienst leisten, ab dem 13. Monat des Ausbildungsdienstes,
@@ -279,12 +279,12 @@ sind; ferner die Gesellschafter/Gesellschafterinnen einer offenen Gesellschaft, 
 § 9. Das Bundesministerium für soziale Verwaltung kann nach Anhörung der in Betracht kommenden Interessenvertretungen und des Hauptverbandes (§ 31) Gruppen von Personen, die keinem Erwerbe nachgehen oder als Grenzgänger in einem benachbarten Staat unselbständig erwerbstätig sind und einer gesetzlichen Pflichtversicherung für den Fall der Krankheit nicht unterliegen, aber eines Versicherungsschutzes bedürfen, durch Verordnung in die Krankenversicherung nach diesem Bundesgesetz einbeziehen, wenn der Einbeziehung nicht öffentliche Rücksichten vom Gesichtspunkt der Sozialversicherung entgegenstehen. Die Verordnung bedarf der Zustimmung des Hauptausschusses des Nationalrates.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40182316","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+<!-- {"label":"§ 10","id":"NOR40190872","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
 
 **Beginn der Pflichtversicherung.**
 § 10. (1) Die Pflichtversicherung der Dienstnehmer, der Personen hinsichtlich einer geringfügigen Beschäftigung nach § 5 Abs. 2, der in § 4 Abs. 4 bezeichneten Personen, ferner der gemäß § 4 Abs. 1 Z 9, 10 und 13 Pflichtversicherten, der gemäß § 4 Abs. 1 Z. 3 pflichtversicherten, nicht als Dienstnehmer beschäftigten Personen, der in einem Lehr- oder Ausbildungsverhältnis stehenden Personen, der Personen, denen eine Leistung der beruflichen Ausbildung gewährt wird, sowie der Heimarbeiter und der diesen gleichgestellten Personen beginnt unabhängig von der Erstattung einer Anmeldung mit dem Tag des Beginnes der Beschäftigung bzw. des Lehr- oder Ausbildungsverhältnisses. Für das Ausscheiden aus einem öffentlich-rechtlichen Dienstverhältnis, ohne daß dem Ausgeschiedenen ein Ruhegenuß und seinen Hinterbliebenen ein Versorgungsgenuß aus dem Dienstverhältnis zusteht, gilt hinsichtlich des Beginnes der Pflichtversicherung nach diesem Bundesgesetz die Bestimmung des § 11 Abs. 5 entsprechend.
 (1a) Abweichend von Abs. 1 beginnt die Pflichtversicherung der im § 4 Abs. 4 bezeichneten Personen im Fall der Erlassung eines Bescheides gemäß § 410 Abs. 1 Z 8 mit dem Tag der Erlassung dieses Bescheides.
-(2) Die Pflichtversicherung der selbständig Erwerbstätigen (§ 8 Abs. 1 Z 3 lit. a) beginnt mit dem Tag der Aufnahme der pflichtversicherten Tätigkeit, bei den nach § 2 Abs. 1 Z 4 GSVG oder nach § 3 Abs. 1 Z 2 GSVG pflichtversicherten Personen mit dem Tag, an dem die Pflichtversicherung in der Kranken- bzw. Pensionsversicherung nach dem GSVG beginnt. Die Pflichtversicherung der fachkundigen Laienrichter und der fachmännischen Laienrichter sowie der Schöffen und Geschworenen (§ 8 Abs. 1 Z 3 lit. k), der Teilnehmer an Umschulungs-, Nachschulungs- und sonstigen Ausbildungslehrgängen sowie der Lehrenden bei solchen Lehrgängen und der Volontäre (§ 8 Abs. 1 Z 3 lit. c) sowie der Mitglieder der Organe der gesetzlichen beruflichen Vertretungen und der kollektivvertragsfähigen Berufsvereinigungen der Dienstnehmer und Dienstgeber (§ 8 Abs. 1 Z 3 lit. g) beginnt mit dem Tag der Aufnahme der versicherungspflichtigen Tätigkeit.
+(2) Die Pflichtversicherung der selbständig Erwerbstätigen (§ 8 Abs. 1 Z 3 lit. a) beginnt mit dem Tag der Aufnahme der pflichtversicherten Tätigkeit, bei den nach § 2 Abs. 1 Z 4 GSVG oder nach § 3 Abs. 1 Z 2 GSVG pflichtversicherten Personen mit dem Tag, an dem die Pflichtversicherung in der Kranken- bzw. Pensionsversicherung nach dem GSVG beginnt. Die Pflichtversicherung der fachkundigen Laienrichter und der fachmännischen Laienrichter (Anm. 1) sowie der Schöffen und Geschworenen (§ 8 Abs. 1 Z 3 lit. k), der Teilnehmer an Umschulungs-, Nachschulungs- und sonstigen Ausbildungslehrgängen sowie der Lehrenden bei solchen Lehrgängen und der Volontäre (§ 8 Abs. 1 Z 3 lit. c) sowie der Mitglieder der Organe der gesetzlichen beruflichen Vertretungen und der kollektivvertragsfähigen Berufsvereinigungen der Dienstnehmer und Dienstgeber (§ 8 Abs. 1 Z 3 lit. g) beginnt mit dem Tag der Aufnahme der versicherungspflichtigen Tätigkeit.
 (3) Die Pflichtversicherung der Vorstandsmitglieder (Geschäftsleiter), der Versicherungsvertreter und der Beiratsmitglieder (§ 8 Abs. 1 Z 3 lit. e) sowie der im § 8 Abs. 1 Z 3 lit. j genannten Personen beginnt mit der Erteilung der amtlichen Bewilligung zur Ausübung der versicherungspflichtigen Tätigkeit bzw. der Bestellung zum öffentlichen Verwalter, Vorstandsmitglied (Geschäftsleiter), Versicherungsvertreter, Kommissions- oder Beiratsmitglied.
 (4) Die Pflichtversicherung der Angehörigen der Orden und Kongregationen der Katholischen Kirche sowie der Anstalten der Evangelischen Diakonie (§ 8 Abs. 1 Z. 3 lit. d) beginnt mit dem Tage der Aufnahme der versicherungspflichtigen Tätigkeit.
 (5) Die Pflichtversicherung der in den §§ 4 Abs. 1 Z 11 und 12 und 8 Abs. 1 Z 1 lit. c und e, Z 3 lit. h, i und l sowie Z 4 bezeichneten Personen und der Personen, die in einer Einrichtung untergebracht sind, die der Rehabilitation, Gesundheitsvorsorge oder Beschäftigungstherapie dient (§ 8 Abs. 1 Z 3 lit. c und m), und die Krankenversicherung der nach § 9 einbezogenen Personen beginnt mit dem Eintritt des Tatbestandes, der den Grund der Versicherung bildet. Das Nähere hinsichtlich der Krankenversicherung der nach § 9 einbezogenen Personen wird durch die Verordnung über die Einbeziehung geregelt.
@@ -296,7 +296,7 @@ sind; ferner die Gesellschafter/Gesellschafterinnen einer offenen Gesellschaft, 
 (6b) Die Pensionsversicherung nach § 8 Abs. 1 Z 2 beginnt
 - 1. bei den in lit. a genannten Personen mit dem Tag, ab dem Wochengeld bezogen wird;
 - 2. bei den in lit. b genannten Personen mit dem Tag, ab dem die Geldleistung bezogen wird oder die Notstandshilfe ausschließlich wegen Anrechnung des Einkommens des Partners/der Partnerin nicht bezogen wird;
-- 3. bei den in lit. c genannten Personen mit dem Tag, ab dem Krankengeld oder Rehabilitationsgeld bezogen wird;
+- 3. bei den in lit. c genannten Personen mit dem Tag, ab dem Krankengeld oder Rehabilitationsgeld oder Wiedereingliederungsgeld bezogen wird;
 - 4. bei den in lit. d genannten Personen mit dem Tag, an dem der Präsenz- oder Ausbildungsdienst angetreten wird;
 - 5. bei den in lit. e genannten Personen mit dem Tag, an dem der Zivildienst angetreten wird;
 - 6. bei den in lit. f genannten Personen mit dem Tag, ab dem Übergangsgeld bezogen wird;
@@ -307,6 +307,8 @@ sind; ferner die Gesellschafter/Gesellschafterinnen einer offenen Gesellschaft, 
 - 9. bei den in lit. j genannten Personen mit dem Tag, ab dem das aliquote Pflegekarenzgeld bezogen wird;
 - 10. bei den in lit. k genannten Personen mit dem Tag, ab dem der Familienzeitbonus bezogen wird.
 (7) Wurde ein Antrag auf Zuerkennung einer Pension gestellt, deren Bezug die Krankenversicherung nach § 8 Abs. 1 Z. 1 lit. a, b oder d dieses Bundesgesetzes oder nach § 1 Abs. 1 Z 18 B-KUVG begründet, so hat der in Betracht kommende Pensionsversicherungsträger bzw. Träger der zusätzlichen Pensionsversicherung zu prüfen, ob die Zuerkennung der Pension wahrscheinlich ist. Trifft dies zu, so hat er eine Bescheinigung darüber auszustellen, daß die Krankenversicherung vorläufig mit dem Tage des voraussichtlichen Pensionsanfalles beginnt. Eine solche Bescheinigung ist mit der gleichen Rechtswirkung und unter der gleichen Voraussetzung auch auszustellen, wenn der Pensionswerber ein Verfahren in Sozialrechtssachen anhängig gemacht hat. Die Bescheinigung ist sowohl dem Antragsteller als auch dem zuständigen Träger der Krankenversicherung zuzustellen. Die Ausstellung oder die Ablehnung der Bescheinigung kann durch ein Rechtsmittel nicht angefochten werden.
+(_________________
+Anm. 1: Soweit auf den Begriff „fachmännischer Laienrichter“ in der jeweiligen grammatikalischen Form Bezug genommen wird, tritt mit Wirkung vom 1. Mai 2022 an dessen Stelle der Begriff „fachkundiger Laienrichter“ in der jeweiligen grammatikalisch richtigen Form (vgl. § 123 Abs. 2 Z 3 JN).)
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40182317","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
@@ -1014,7 +1016,7 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 11,95 €)
 (3) Haben Personen, die der Aufforderung zum persönlichen Erscheinen beim Krankenversicherungsträger nach § 43 Abs. 4 rechtzeitig nachgekommen sind, glaubhaft gemacht, (für bestimmte Zeiträume) tatsächlich Arbeitsleistungen im Bereich eines Scheinunternehmens verrichtet zu haben, so hat der Krankenversicherungsträger den Dienstgeber dieser Personen zu ermitteln. Ist dies nicht möglich, so gilt – ab der rechtskräftigen Feststellung des Scheinunternehmens – als Dienstgeber das Auftrag gebende Unternehmen, wenn es wusste oder wissen musste, dass es sich beim Auftrag nehmenden Unternehmen um ein Scheinunternehmen nach § 8 SBBG handelt, und nicht beweist, von diesen Personen keine Arbeitsleistungen erhalten zu haben oder zu erhalten. § 49 ist in solchen Fällen sinngemäß anzuwenden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40182322","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+<!-- {"label":"§ 36","id":"NOR40190874","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
 
 **Sonstige meldepflichtige Personen (Stellen).**
 § 36. (1) Die in den §§ 33 und 34 bezeichneten Pflichten obliegen:
@@ -1032,6 +1034,7 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 11,95 €)
 - 12. für die nach § 8 Abs. 1 Z 2 lit. b pflichtversicherten Personen dem Arbeitsmarktservice;
 - 13. für die nach § 8 Abs. 1 Z 2 lit. c pflichtversicherten BezieherInnen von Krankengeld dem Krankenversicherungsträger;
 - 13a. für die nach § 8 Abs. 1 Z 1 lit. d und Z 2 lit. c pflichtversicherten BezieherInnen von Rehabilitationsgeld dem Pensionsversicherungsträger;
+- 13b. für die nach § 8 Abs. 1 Z 2 lit. c pflichtversicherten BezieherInnen von Wiedereingliederungsgeld dem Krankenversicherungsträger;
 - 14. für die nach § 8 Abs. 1 Z 2 lit. d pflichtversicherten Präsenz- oder Ausbildungsdienst Leistenden dem Bundesministerium für Landesverteidigung;
 - 15. für die nach § 8 Abs. 1 Z 2 lit. e pflichtversicherten Zivildienstleistenden dem Bundesministerium für Inneres;
 - 16. für die nach § 8 Abs. 1 Z 2 lit. f pflichtversicherten BezieherInnen von Übergangsgeld dem Unfall- oder Pensionsversicherungsträger;
@@ -1086,11 +1089,11 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 11,95 €)
 § 39. Die nach den §§ 16 bis 20 freiwillig Versicherten haben alle für die Versicherung bedeutsamen Änderungen dem zuständigen Versicherungsträger binnen einer Woche zu melden. Die gemäß § 19a Selbstversicherten haben die Meldungen dem zuständigen Krankenversicherungsträger zu erstatten. Diese Meldungen wirken auch für den Bereich der Pensionsversicherung.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40167700","since":"2015-01-14","amended_by":"BGBl. I Nr. 2/2015"} -->
+<!-- {"label":"§ 40","id":"NOR40190875","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
 
 **Meldung der Zahlungsempfänger (Leistungswerber)**
 § 40. (1) Die Zahlungsempfänger (§ 106) sind verpflichtet, jede Änderung in den für den Fortbestand der Bezugsberechtigung maßgebenden Verhältnissen sowie jede Änderung ihres Wohnsitzes bzw. des Wohnsitzes des Anspruchsberechtigten, soweit im folgenden nichts anderes bestimmt wird, binnen zwei Wochen dem zuständigen Versicherungsträger anzuzeigen. Personen, die Anspruch haben
-- 1. auf Kranken- oder Wochen- oder Rehabilitationsgeld,
+- 1. auf Kranken- oder Wochen- oder Rehabilitations- oder Wiedereingliederungsgeld,
 - 2. auf Pensionen aus der Pensionsversicherung mit Ausnahme der Ansprüche auf Knappschaftspensionen und Knappschaftssold sowie Waisenpensionen,
 haben während des Leistungsbezuges jede Aufnahme einer Erwerbstätigkeit sowie die Höhe des Erwerbseinkommens und jede Änderung der Höhe des Erwerbseinkommens binnen sieben Tagen zu melden, soweit dies für den Fortbestand und das Ausmaß der Bezugsberechtigung maßgebend ist. Einkommensänderungen, die auf Grund der alljährlichen Rentenanpassung in der Kriegsopfer- und Heeresversorgung bewirkt werden, unterliegen nicht der Anzeigeverpflichtung.
 (2) Abs. 1 gilt auch für Personen,
@@ -1180,7 +1183,7 @@ Der Dienstgeber hat dafür zu sorgen, dass bei seiner Abwesenheit von der Betrie
 § 43a. Der zuständige Krankenversicherungsträger (§ 23 Abs. 1) hat auf Anfrage der Beteiligten im Sinne des § 42 Abs. 1 Z 1 bis 4 schriftlich darüber Auskunft zu geben, ob und inwieweit im einzelnen Fall die Vorschriften über das Melde-, Versicherungs- und Beitragswesen anzuwenden sind. Die Auskunft hat mit Rücksicht auf die Auswirkungen für den Versicherten tunlichst innerhalb der in § 42 Abs. 1 genannten Frist zu erfolgen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40182324","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+<!-- {"label":"§ 44","id":"NOR40190877","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
 
 **ABSCHNITT V.**
 **Mittel der Sozialversicherung.**
@@ -1207,11 +1210,12 @@ Der Dienstgeber hat dafür zu sorgen, dass bei seiner Abwesenheit von der Betrie
   - c) bei Ruhen des Anspruches auf Arbeitslosengeld oder Überbrückungshilfe oder Notstandshilfe oder erweiterte Überbrückungshilfe für Zeiten des Anspruches auf Urlaubsentschädigung nach § 16 Abs. 1 lit. l AlVG, in denen keine Pflichtversicherung in der Sozialversicherung besteht, 70% des durchschnittlichen monatlichen Entgelts (§ 49), ermittelt aus der letzten vor dem Ruhen liegenden Jahresbeitragsgrundlage;
   - d) bei Bezug einer Sonderunterstützung nach dem Sonderunterstützungsgesetz oder eines Bildungsteilzeitgeldes oder einer Beihilfe zur Deckung des Lebensunterhaltes (auch in Form eines Fachkräftestipendiums) diese Geldleistung;
 - 14. bei den nach § 8 Abs. 1 Z 2 lit. c pflichtversicherten Bezieher/inne/n von Krankengeld sowie den nach § 8 Abs. 1 Z 1 lit. d pflichtversicherten Bezieher/inne/n von Rehabilitationsgeld das Dreißigfache der Bemessungsgrundlage nach § 125 oder – soweit es sich um Krankengeldbezug von Personen nach § 8 Abs. 1 Z 2 lit. b handelt – das für die jeweilige Leistung nach Z 13 lit. a bis d Geltende oder – soweit es sich um den Krankengeldbezug von Selbstversicherten handelt, die nach § 19a Abs. 6 als Pflichtversicherte gelten – der Betrag nach § 5 Abs. 2,
-- 15. bei den nach § 8 Abs. 1 Z 2 lit. d sublit. aa pflichtversicherten Präsenz- oder Ausbildungsdienst Leistenden 1 350 (Anm.: gemäß BGBl. II Nr. 391/2016 für das Kalenderjahr 2017: 1 735,06 €);
+- 14a. bei den nach § 8 Abs. 1 Z 2 lit. c pflichtversicherten Bezieher/inne/n von Wiedereingliederungsgeld das Dreißigfache der Bemessungsgrundlage nach § 125 abzüglich des auf Grund der Wiedereingliederungsteilzeit herabgesetzten Entgelts;
+- 15. bei den nach § 8 Abs. 1 Z 2 lit. d sublit. aa pflichtversicherten Präsenz- oder Ausbildungsdienst Leistenden 1 350 € (Anm.: gemäß BGBl. II Nr. 391/2016 für das Kalenderjahr 2017: 1 776,70 € und gemäß BGBl. II Nr. 339/2017 für das Kalenderjahr 2018: 1 828,22 €);
 - 15a. bei den nach § 8 Abs. 1 Z 2 lit. d sublit. bb pflichtversicherten Ausbildungsdienst Leistenden, 133 % des Monatsgeldes, der Dienstgradzulage, der Anerkennungsprämie, der Monatsprämie, der Einsatzvergütung, der Ausbildungsprämie, der Journaldienstvergütung und der Auslandsübungszulage nach dem Heeresgebührengesetz 2001;
-- 16. bei den nach § 8 Abs. 1 Z 2 lit. e pflichtversicherten Zivildienstleistenden 1 350 € (Anm.: für 2017: 1 735,06 €);
+- 16. bei den nach § 8 Abs. 1 Z 2 lit. e pflichtversicherten Zivildienstleistenden 1 350 € (Anm.: für 2017: 1 776,70 € und für 2018: 1 828,22 €);
 - 17. bei den nach § 8 Abs. 1 Z 2 lit. f pflichtversicherten ÜbergangsgeldbezieherInnen das Übergangsgeld;
-- 18. bei den nach § 8 Abs. 1 Z 2 lit. g pflichtversicherten Erziehenden 1 350 € (Anm.: für 2017: 1 735,06 €);
+- 18. bei den nach § 8 Abs. 1 Z 2 lit. g pflichtversicherten Erziehenden 1 350 € (Anm.: für 2017: 1 776,70 € und für 2018: 1 828,22 €);
 - 19. bei den nach § 8 Abs. 1 Z 2 lit. j Pflichtversicherten das aliquote Pflegekarenzgeld sowie die Kinderzuschläge nach § 21c des Bundespflegegeldgesetzes;
 - 19a. bei den nach § 8 Abs. 1 Z 2 lit. k Pflichtversicherten der Familienzeitbonus;
 - 19b. bei den nach § 8 Abs. 1 Z 4a pflichtversicherten Personen der Betrag nach § 5 Abs. 2;
@@ -1222,9 +1226,9 @@ An die Stelle des in den Z 15, 16 und 18 genannten Betrages tritt ab 1. Jänner 
 (4) Zur allgemeinen Beitragsgrundlage gehören bei den in einem Ausbildungsverhältnis stehenden Pflichtversicherten (§ 4 Abs. 1 Z 4 und 5) nicht Bezüge im Sinne des § 49 Abs. 3 und 4.
 (5) Die allgemeine Beitragsgrundlage erhöht sich um den Betrag der auf den Versicherten entfallenden Beiträge zu einer nach diesem Bundesgesetz geregelten Versicherung sowie der auf den Versicherten entfallenden Abgaben, soweit diese vom Dienstgeber zur Zahlung übernommen werden.
 (6) Als täglicher Arbeitsverdienst ist anzunehmen:
-- a) bei Pflichtversicherten nach § 4 Abs. 1 Z. 8 und bei Pflichtversicherten nach § 8 Abs. 1 Z 2, die Umschulungsgeld beziehen, der Betrag von 50,07 € (Anm.: für 2017: 71,97);
-- b) bei Pflichtversicherten nach § 8 Abs. 1 Z 4 der Betrag von 26,16 € (Anm.: für 2017: 37,59 €);
-- c) bei Pflichtversicherten, die kein Entgelt oder keine Bezüge der im Abs. 1 Z. 2 bezeichneten Art erhalten, der Betrag von 18,60 € (Anm.: für 2017: 26,72 €).
+- a) bei Pflichtversicherten nach § 4 Abs. 1 Z. 8 und bei Pflichtversicherten nach § 8 Abs. 1 Z 2, die Umschulungsgeld beziehen, der Betrag von 50,07 € (Anm.: für 2017: 71,97 € und für 2018: 74,06 €);
+- b) bei Pflichtversicherten nach § 8 Abs. 1 Z 4 der Betrag von 26,16 € (Anm.: für 2017: 37,59 € und für 2018: 38,68 €);
+- c) bei Pflichtversicherten, die kein Entgelt oder keine Bezüge der im Abs. 1 Z. 2 bezeichneten Art erhalten, der Betrag von 18,60 € (Anm.: für 2017: 26,72 € und für 2018: 27,49 €).
 An die Stelle dieser Beträge treten ab Beginn eines jeden Beitragsjahres (§ 242 Abs. 10) die unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
 (7) Im Falle einer abweichenden Vereinbarung der Arbeitszeit gilt das Entgelt für jene Zeiträume als erworben, die der Versicherte eingearbeitet hat. Dies gilt auch dann, wenn bei Durchrechnung der Normalarbeitszeit gemäß § 4 Abs. 4 und 6 des Arbeitszeitgesetzes festgelegt ist, daß der Dienstnehmer nach der jeweils tatsächlich geleisteten Arbeitszeit entlohnt wird.
 (8) Gebührt Versicherten gemäß § 4 Abs. 4 der Arbeitsverdienst für längere Zeiträume als einen Kalendermonat, so ist der im Beitragszeitraum gebührende Arbeitsverdienst durch Teilung des gesamten Arbeitsverdienstes durch die Anzahl der Kalendermonate der Pflichtversicherung auf Grund der Tätigkeit (Leistungserbringung) zu ermitteln. Dabei sind Kalendermonate, die nur zum Teil von der vereinbarten Tätigkeit (Leistung) ausgefüllt werden, als volle Kalendermonate zu zählen.
@@ -2382,11 +2386,12 @@ Alle Daten sind vor der Übermittlung an die Bundesgesundheitsagentur, die Lande
 § 98a. Die Exekutionsordnung regelt, inwieweit Leistungsansprüche nach diesem Bundesgesetz pfändbar sind.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40167620","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
+<!-- {"label":"§ 99","id":"NOR40190879","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
 
 **Entziehung von Leistungsansprüchen.**
 § 99. (1) Sind die Voraussetzungen des Anspruches auf eine laufende Leistung nicht mehr vorhanden, so ist die Leistung zu entziehen, sofern nicht der Anspruch gemäß § 100 Abs. 1 ohne weiteres Verfahren erlischt.
 (1a) Das Rehabilitationsgeld ist der anspruchsberechtigten Person zu entziehen, wenn sie sich nach Hinweis auf diese Rechtsfolge weigert, an den ihr zumutbaren medizinischen Maßnahmen der Rehabilitation mitzuwirken.
+(1b) Das Wiedereingliederungsgeld ist der anspruchsberechtigten Person zu entziehen, wenn sie die in der Vereinbarung über die Wiedereingliederungsteilzeit nach § 13a AVRAG festgelegte Arbeitszeit nach Hinweis auf diese Rechtsfolge in einem dem Zweck der Wiedereingliederungsteilzeit widersprechenden Ausmaß überschreitet. Bei der Beurteilung des Ausmaßes der Überschreitung ist der Wiedereingliederungsplan nach § 1 Abs. 2 des Arbeit-und-Gesundheit-Gesetzes – AGG, BGBl. I Nr. 111/2010 zu berücksichtigen.
 (2) Die Leistung kann ferner auf Zeit ganz oder teilweise entzogen werden, wenn sich der Anspruchsberechtigte nach Hinweis auf diese Folge einer Nachuntersuchung oder Beobachtung entzieht.
 (3) Die Entziehung einer Leistung wird wirksam
 - 1. mit dem Ablauf des Kalendermonates, der auf die Zustellung des Bescheides folgt,
@@ -2696,7 +2701,7 @@ sofern die Tat weder den Tatbestand einer in die Zuständigkeit der Gerichte fal
 (7) § 83 und § 112 Abs. 3 gelten entsprechend.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR40150939","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
+<!-- {"label":"§ 116","id":"NOR40190880","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
 
 **ZWEITER TEIL.**
 **Leistungen der Krankenversicherung.**
@@ -2706,6 +2711,7 @@ sofern die Tat weder den Tatbestand einer in die Zuständigkeit der Gerichte fal
 § 116. (1) Die Krankenversicherung trifft Vorsorge
 - 1. für die evidenzbasierte Früherkennung von und Frühintervention bei Krankheiten und die Erhaltung der Volksgesundheit;
 - 2. für die Versicherungsfälle der Krankheit, der Arbeitsunfähigkeit infolge Krankheit und der Mutterschaft;
+- 2a. für den Versicherungsfall der Wiedereingliederung nach langem Krankenstand;
 - 3. für Zahnbehandlung und Zahnersatz sowie für die Hilfe bei körperlichen Gebrechen;
 - 4. für medizinische Maßnahmen der Rehabilitation;
 - 5. für zielgerichtete, wirkungsorientierte Gesundheitsförderung (Salutogenese) und Prävention.
@@ -2718,13 +2724,14 @@ gewährt werden.
 (5) Beim Tod des Versicherten, des sonst nach § 122 Anspruchsberechtigten oder eines Angehörigen (§ 123) kann durch die Satzung nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers ein Zuschuß zu den Bestattungskosten gewährt werden. Dieser Zuschuß kann unter Bedachtnahme auf die wirtschaftlichen Verhältnisse desjenigen, der die Kosten der Bestattung getragen hat, bis zur Höhe von 436,04 € gezahlt werden.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40178762","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 117","id":"NOR40190881","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
 
 **Leistungen**
 § 117. Als Leistungen der Krankenversicherung werden nach Maßgabe der Bestimmungen dieses Bundesgesetzes gewährt:
 - 1. Zur Früherkennung von Krankheiten: Jugendlichenuntersuchungen und Vorsorge(Gesunden)untersuchungen (§§ 132a und 132b);
 - 2. aus dem Versicherungsfall der Krankheit: Krankenbehandlung (§§ 133 bis 137), erforderlichenfalls medizinische Hauskrankenpflege (§ 151) oder Anstaltspflege (§§ 144 bis 150);
 - 3. aus dem Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit oder der geminderten Arbeitsfähigkeit: Krankengeld (§§ 138 bis 143) oder Rehabilitationsgeld (§ 143a);
+- 3a. aus dem Versicherungsfall der Wiedereingliederung nach langem Krankenstand: Wiedereingliederungsgeld (§ 143d);
 - 4. aus dem Versicherungsfall der Mutterschaft:
   - a) ärztlicher Beistand, Hebammenbeistand sowie Beistand durch diplomierte Kinderkranken- und Säuglingsschwestern (§ 159);
   - b) Heilmittel und Heilbehelfe (§ 160);
@@ -2739,12 +2746,13 @@ gewährt werden.
 § 119. Die Leistungen der Krankenversicherung werden auch gewährt, wenn es sich um die Folgen eines Arbeitsunfalles (§§ 175 und 176) oder um eine Berufskrankheit (§ 177) handelt.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40178763","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 120","id":"NOR40190882","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
 
 **Eintritt des Versicherungsfalles.**
 § 120. Der Versicherungsfall gilt als eingetreten:
 - 1. im Versicherungsfall der Krankheit mit dem Beginn der Krankheit, das ist ein regelwidriger Körper- oder Geisteszustand, der die Krankenbehandlung notwendig macht;
 - 2. im Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit mit dem Beginn der durch eine Krankheit im Sinne der Z. 1 herbeigeführten Arbeitsunfähigkeit;
+- 2a. im Versicherungsfall der Wiedereingliederung nach langem Krankenstand mit dem tatsächlichen Beginn der Wiedereingliederungsteilzeit nach § 13a AVRAG;
 - 3. im Versicherungsfall der Mutterschaft mit dem Beginn der achten Woche vor der voraussichtlichen Entbindung; wenn aber die Entbindung vor diesem Zeitpunkt erfolgt, mit der Entbindung; ist der Tag der voraussichtlichen Entbindung nicht festgestellt worden, mit dem Beginn der achten Woche vor der Entbindung. Darüber hinaus gilt der Versicherungsfall der Mutterschaft bei Dienstnehmerinnen und Bezieherinnen einer Leistung nach dem AlVG oder KBGG in jenem Zeitpunkt und für jenen Zeitraum als eingetreten, in dem im Einzelfall bei Dienstnehmerinnen nach § 4 Abs. 2 auf Grund eines arbeitsinspektions- oder amtsärztlichen, bei Dienstnehmerinnen nach § 4 Abs. 4 auf Grund eines amtsärztlichen Zeugnisses nachgewiesen wird, dass das Leben oder die Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung oder Aufnahme einer Beschäftigung gefährdet wäre. Der Versicherungsfall der Mutterschaft gilt auch mit Beginn eines Beschäftigungsverbotes nach § 13a Abs. 5 Tabakgesetz als eingetreten.
 (Anm.: Z 4 aufgehoben durch BGBl. Nr. 609/1987)
 
@@ -2784,7 +2792,7 @@ die Selbstversicherung aufgenommen wird, die in Z. 1 bis 3 bezeichneten Zeiten, 
 Zeiten der in der Z. 1 bis 7 genannten Art, die sich zeitlich decken, sind nur einfach zu zählen.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40188779","since":"2017-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 122","id":"NOR40190883","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
 
 **Anspruchsberechtigung während der Dauer der Versicherung und nach dem Ausscheiden aus der Versicherung.**
 § 122. (1) Der Versicherte hat nach Maßgabe der folgenden Bestimmungen Anspruch auf die Leistungen der Krankenversicherung für sich und seine Angehörigen (§ 123), wenn der Versicherungsfall
@@ -2794,7 +2802,7 @@ eingetreten ist (§ 120). Die Leistungen aus dem Versicherungsfall der Krankheit
 (2) Für Versicherungsfälle, die nach dem Ende der Versicherung oder nach Ablauf des im Abs. 1 lit. b bezeichneten Zeitraumes eintreten, sind Leistungen, und zwar auch für Familienangehörige, nach Maßgabe der folgenden Bestimmungen zu gewähren:
 - 1. an Personen, die Anspruch aus dem Versicherungsfall der Krankheit, der Arbeitsunfähigkeit infolge Krankheit oder der Mutterschaft haben, sofern dieser Anspruch nicht gemäß Abs. 3 entstanden ist, und zwar
   - a) während der ersten drei Tage der Arbeitsunfähigkeit infolge Krankheit, für die gemäß § 138 Abs. 1 ASVG Anspruch auf Krankengeld nicht besteht,
-  - b) während des Anspruches auf Kranken- oder Wochengeld, auch wenn dieser Anspruch ruht,
+  - b) während des Anspruches auf Kranken- oder Wochen- oder Wiedereingliederungsgeld, auch wenn dieser Anspruch ruht,
   - c) während der Gewährung der Anstaltspflege oder der Unterbringung in einem Kurheim oder in einer Sonderkrankenanstalt auf Rechnung eines Versicherungsträgers oder
   - d) während des Anspruches auf Ersatz der Verpflegskosten gemäß § 131 oder auf Pflegekostenzuschuß gemäß § 150 gegenüber einem Versicherungsträger;
 - 2. an Personen, die innerhalb der letzten zwölf Monate vor dem Ausscheiden aus der durch eine Beschäftigung (ein Lehr- oder Ausbildungsverhältnis) begründeten Pflichtversicherung mindestens 26 Wochen oder unmittelbar vorher mindestens sechs Wochen versichert waren und sogleich nach dem Ausscheiden aus der Pflichtversicherung erwerbslos geworden sind, wenn der Versicherungsfall während der Erwerbslosigkeit und binnen sechs Wochen nach dem Ausscheiden aus der Pflichtversicherung eintritt. War der Versicherte im Zeitpunkt des Ausscheidens aus der Pflichtversicherung infolge Krankheit arbeitsunfähig oder bestand zu diesem Zeitpunkt Anspruch auf Wochengeld, so beginnt die Frist von sechs Wochen erst ab dem Erlöschen des Anspruches auf Krankengeld (Anstaltspflege) bzw. Wochengeld zu laufen. Die Frist von sechs Wochen verlängert sich
@@ -2807,7 +2815,16 @@ eingetreten ist (§ 120). Die Leistungen aus dem Versicherungsfall der Krankheit
 (4) Erwerbslosigkeit im Sinne des Abs. 2 Z. 2 liegt auch vor, wenn bei einem mehrfach Versicherten (§ 128) ein versicherungspflichtiges Beschäftigungsverhältnis endet und das Entgelt aus den weiterbestehenden Beschäftigungs(Lehr)verhältnissen den Betrag von 355,01 € (Anm. 1) monatlich nicht übersteigt; das gleiche gilt, wenn der aus der Pflichtversicherung Ausgeschiedene eine selbständige Erwerbstätigkeit ausübt, aus der er ein 355,01 € (Anm. 1) monatlich nicht übersteigendes Einkommen erzielt. An die Stelle des Betrages von 355,01 € (Anm. 1) tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. In sonstigen Fällen werden Leistungen nach Abs. 2 Z. 2 sowie nach Abs. 3 und 3a nicht gewährt, sobald die betreffende Person auf Grund dieses Bundesgesetzes oder auf Grund anderer gesetzlicher Vorschrift in der Krankenversicherung versichert ist oder wenn sie sich ins Ausland begibt. Die Selbstversicherung in der Krankenversicherung (§ 16), die Krankenversicherung wegen Bezuges einer Pension aus der Sozialversicherung oder eines Ruhe- bzw. Versorgungsbezuges aus einem öffentlich-rechtlichen Dienstverhältnis, ferner die Krankenversicherung der Kriegshinterbliebenen nach dem Kriegsopferversorgungsgesetz 1957 und die Krankenversicherung der Hinterbliebenen nach dem Heeresversorgungsgesetz lassen den Anspruch auf Leistungen nach Abs. 2 Z. 2 sowie nach Abs. 3 unberührt.
 (5) Wo im folgenden Versicherte als Anspruchsberechtigte genannt werden, sind hierunter, soweit nichts anderes bestimmt wird, auch die im Abs. 2 bezeichneten aus der Versicherung ausgeschiedenen anspruchsberechtigten Personen zu verstehen.
 (________________
-Anm. 1: gemäß BGBl. II Nr. 391/2016 für 2017: 510,21 €)
+Anm. 1: gemäß BGBl. II Nr. 391/2016 für 2017: 510,21 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 525,01 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 535,51 €
+gemäß BGBl. II Nr. 348/2019 für 2020: 552,11 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 570,33 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 582,31 €
+gemäß BGBl. II Nr. 459/2022 für 2023: 600,36 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 621,37 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 660,52 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 708,74 €)
 
 ## § 123
 <!-- {"label":"§ 123","id":"NOR40178767","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
@@ -2863,7 +2880,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (3) Ist der Rentner (§ 8 Abs. 1 Z. 1) oder ein Angehöriger des Rentners (§ 123) in einer Versorgungsanstalt oder in einer Anstalt der Sozialhilfe, in der er im Rahmen seiner gesamten Betreuung ärztliche Hilfe und Heilmittel erhält, untergebracht, so besteht während der Dauer dieser Unterbringung für seine Person kein Anspruch auf diese Leistungen der Krankenversicherung.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40190885","since":"2017-01-19","amended_by":"BGBl. I Nr. 30/2017"} -->
+<!-- {"label":"§ 125","id":"NOR40190894","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
 
 **Bemessungsgrundlage.**
 § 125. (1) Bemessungsgrundlage für das Krankengeld ist der für die Beitragsermittlung heranzuziehende und auf einen Kalendertag entfallende Arbeitsverdienst, der dem/der Versicherten in jenem Beitragszeitraum (§ 44 Abs. 2) gebührte, der dem Ende des vollen Entgeltanspruches voranging; bei freien Dienstnehmern/Dienstnehmerinnen ist die Bemessungsgrundlage aus dem Durchschnitt der drei letzten Beitragszeiträume zu bilden. Liegen solche Beitragszeiträume nicht vor, so ist der laufende Beitragszeitraum maßgebend. Lohn- und Gehaltserhöhungen auf Grund von Normen kollektiver Rechtsgestaltung sind zu berücksichtigen.
@@ -3060,7 +3077,7 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 6,10 €)
 (9) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Heilbehelfen erwachsen, gilt § 135 Abs. 4 und 5 entsprechend.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR40182326","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+<!-- {"label":"§ 138","id":"NOR40190886","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
 
 **3. UNTERABSCHNITT.**
 **Krankengeld.**
@@ -3075,7 +3092,8 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 6,10 €)
 - f) die nach § 8 Abs. 1 Z 1 lit. d Teilversicherten;
 - g) die nach § 8 Abs. 1 Z 1 lit. f Teilversicherten;
 - h) die nach § 8 Abs. 1 Z 5 Teilversicherten;
-- i) die nach § 8 Abs. 1 Z 1 lit. g Teilversicherten.
+- i) die nach § 8 Abs. 1 Z 1 lit. g Teilversicherten;
+- j) die Bezieher/innen eines Wiedereingliederungsgeldes nach § 143d.
 (3) Nach Abs. 1 Anspruchsberechtigte, die Pflichtmitglieder der Tierärztekammern und die der Österreichischen Zahnärztekammer angehörenden Dentisten/Dentistinnen haben den Beginn der Arbeitsunfähigkeit infolge Krankheit dem Versicherungsträger innerhalb einer Woche zu melden. Die Meldung der Arbeitsunfähigkeit durch den behandelnden Arzt oder durch eine Krankenanstalt ist der Meldung durch den Anspruchsberechtigten gleichzuhalten.
 
 ## § 139
@@ -3163,7 +3181,7 @@ In den Fällen des Abs. 1 Z. 3 hat eine Erhöhung der Geld- und Sachbezüge, die
 in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verhaltens schriftlich hingewiesen worden ist.
 
 ## § 143a
-<!-- {"label":"§ 143a","id":"NOR40206240","since":"2017-01-01","amended_by":"BGBl. I Nr. 59/2018"} -->
+<!-- {"label":"§ 143a","id":"NOR40206241","since":"2017-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **3a. Unterabschnitt**
 **Rehabilitationsgeld**
@@ -3187,6 +3205,20 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 (2) Die für den Kostenersatz gegenüber den Trägern der Krankenversicherung erforderlichen Mittel sind von den Pensionsversicherungsträgern an den Hauptverband zu überweisen. Der Hauptverband hat den überwiesenen Betrag auf die Träger der Krankenversicherung im Verhältnis ihres Kostenaufwandes für diesen Personenkreis aufzuteilen. Zur Ermittlung des Kostenersatzes hat der Krankenversicherungsträger eine eigene Kostenstelle zu führen. Der Aufwandersatz hat quartalsmäßig jeweils bis zum Ende des Folgemonats nach entsprechender Rechnungslegung zu erfolgen.
 (3) Der Kostenersatz gegenüber den Krankenfürsorgeeinrichtungen ist von den Pensionsversicherungsträgern nach entsprechender Rechnungslegung durch die Krankenfürsorgeeinrichtungen quartalsmäßig jeweils bis zum Ende des Folgemonats vorzunehmen.
 (4) Die Pensionsversicherungsträger haben an die Krankenversicherungsträger und die Krankenfürsorgeeinrichtungen einen pauschalen Krankenversicherungsbeitrag in der Höhe von 7,65 % der Aufwendungen für das Rehabilitationsgeld zu entrichten.
+
+## § 143d
+<!-- {"label":"§ 143d","id":"NOR40190895","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
+
+**3b. Unterabschnitt**
+**Wiedereingliederungsgeld**
+**Anspruchsberechtigung und Höhe**
+§ 143d. (1) Personen, die eine Wiedereingliederungsteilzeit nach § 13a AVRAG vereinbart haben, haben für deren Dauer, jedoch höchstens neun Monate, ab dem Tag des tatsächlichen Dienstantritts Anspruch auf Wiedereingliederungsgeld. Voraussetzung hiefür ist, dass dieses durch den chef- und kontrollärztlichen Dienst des zuständigen Krankenversicherungsträgers auf Basis eines im Rahmen der Vereinbarung einer Wiedereingliederungsteilzeit erstellten Wiedereingliederungsplanes für zunächst höchstens sechs Monate bewilligt wurde. Eine Verlängerung bedarf einer neuerlichen Bewilligung. Die ärztliche Bewilligung darf nur erteilt werden, wenn die Wiedereingliederungsteilzeit medizinisch zweckmäßig ist.
+(2) Keinen Anspruch auf Wiedereingliederungsgeld haben Personen, die Rehabilitationsgeld oder eine Eigenpension aus der gesetzlichen Pensionsversicherung beziehen und zwar auch dann, wenn diese Leistung ruht.
+(3) Das Wiedereingliederungsgeld errechnet sich aus dem erhöhten Krankengeld nach § 141 Abs. 2. Bei einer Herabsetzung der wöchentlichen Normalarbeitszeit um die Hälfte gebührt das Wiedereingliederungsgeld in der Höhe von 50% des erhöhten Krankengeldes. Wird die wöchentliche Normalarbeitszeit um weniger als die Hälfte herabgesetzt, so ist das Wiedereingliederungsgeld im entsprechenden Ausmaß aliquot zu kürzen. Wird die Vereinbarung über die wöchentliche Normalarbeitszeit während der Wiedereingliederungsteilzeit abgeändert (§ 13a Abs. 4 AVRAG), so ist die Höhe des Wiedereingliederungsgeldes entsprechend anzupassen. Wird eine Vereinbarung im Sinne des § 13a Abs. 2 dritter Satz AVRAG getroffen, so ist das Wiedereingliederungsgeld gleichmäßig entsprechend dem, bezogen auf die Gesamtdauer der Wiedereingliederungsteilzeit, durchschnittlich vereinbarten Arbeitszeitausmaß zu leisten.
+(4) Tritt während der Wiedereingliederungsteilzeit ein Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit, ein Arbeitsunfall oder eine Berufskrankheit ein, so gebührt das Wiedereingliederungsgeld in unveränderter Höhe weiter, solange Anspruch auf Weiterleistung von mehr als 50% der vollen Geld- und Sachbezüge besteht. Danach gebührt das Wiedereingliederungsgeld in Höhe des erhöhten Krankengeldes; dieser Anspruch ruht in Höhe der weitergeleisteten Geld- und Sachbezüge. Jene Zeiten, in denen die Hälfte oder weniger als die Hälfte der Geld- und Sachbezüge gebührt, sind auf die Höchstdauer des Krankengeldanspruches nach § 139 anzurechnen.
+(5) Ein neuerlicher Anspruch auf Wiedereingliederungsgeld kann erst nach Ablauf von 18 Monaten ab dem Ende der Wiedereingliederungsteilzeit entstehen.
+(6) Der Dienstgeber ist über den Umstand der Bewilligung oder Ablehnung nach Abs. 1 oder die Entziehung des Wiedereingliederungsgeldes nach § 99 unverzüglich zu informieren.
+(7) Die Abs. 1 bis 6 gelten entsprechend für eine Wiedereingliederungsteilzeit, die nach landes- oder bundesgesetzlichen Regelungen vereinbart wurde. Dies gilt auch für die sonstigen Bestimmungen, in denen auf § 13a AVRAG verwiesen wird.
 
 ## § 144
 <!-- {"label":"§ 144","id":"NOR40178774","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
@@ -3424,7 +3456,7 @@ für 2019: 20,31 €)
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 13/1962)
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR40190889","since":"2017-03-01","amended_by":"BGBl. I Nr. 30/2017"} -->
+<!-- {"label":"§ 162","id":"NOR40229974","since":"2017-07-01","amended_by":"BGBl. I Nr. 158/2020"} -->
 
 **Wochengeld.**
 § 162. (1) Weiblichen Versicherten gebührt für die letzten acht Wochen vor der voraussichtlichen Entbindung, für den Tag der Entbindung und für die ersten acht Wochen nach der Entbindung ein tägliches Wochengeld. Weibliche Versicherte nach Frühgeburten, Mehrlingsgeburten oder Kaiserschnittentbindungen erhalten das Wochengeld nach der Entbindung durch zwölf Wochen. Über die vorstehenden Fristen vor und nach der Entbindung hinaus gebührt das Wochengeld ferner für jenen Zeitraum, während dessen Dienstnehmerinnen und Bezieherinnen einer Leistung nach dem AlVG oder KBGG im Einzelfall bei Dienstnehmerinnen nach § 4 Abs. 2 auf Grund eines arbeitsinspektions- oder amtsärztlichen, bei Dienstnehmerinnen nach § 4 Abs. 4 auf Grund eines amtsärztlichen Zeugnisses nachgewiesen wird, dass das Leben oder die Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung oder Aufnahme einer Beschäftigung gefährdet wäre. Dienstnehmerinnen nach § 4 Abs. 2 und 4 haben weiters für den Zeitraum eines Beschäftigungsverbotes für werdende Mütter nach § 13a Abs. 5 Tabakgesetz Anspruch auf Wochengeld.
@@ -3581,10 +3613,11 @@ Zuschüsse zur teilweisen Vergütung des Aufwandes für die Entgeltfortzahlung n
 (3) In der Unfallversicherung der nach § 8 Abs. 1 Z 3 lit. h, i und l Teilversicherten stehen die Schul(Universitäts)ausbildung, der Besuch einer institutionellen Kinderbetreuungseinrichtung im letzten Jahr vor Schulpflicht (§ 175 Abs. 4) und die in § 175 Abs. 5 und § 176 Abs. 1 Z 11 und 12 angeführten Tätigkeiten einer Beschäftigung im Sinne der Abs. 1 und 2 gleich.
 
 ## § 178
-<!-- {"label":"§ 178","id":"NOR40034243","since":"2003-01-01","amended_by":"BGBl. I Nr. 140/2002"} -->
+<!-- {"label":"§ 178","id":"NOR40190891","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
 
 **Bemessungsgrundlage für die Geldleistungen; Allgemeines.**
 § 178. (1) Bei der Ermittlung der Bemessungsgrundlage nach den §§ 179 bis 182 sind alle Dienstverhältnisse, Erwerbstätigkeiten und sonstigen Tätigkeiten, sofern sie in die Unfallversicherung nach diesem Bundesgesetz oder nach dem Bauern-Sozialversicherungsgesetz einbezogen sind, zu berücksichtigen, auch wenn sie nebeneinander ausgeübt werden.
+(1a) Bei der Ermittlung der Bemessungsgrundlage hat eine Wiedereingliederungsteilzeit nach § 13a AVRAG außer Betracht zu bleiben.
 (2) Die Bemessungsgrundlage beträgt jährlich höchstens das 360fache der im letzten Kalenderjahr vor dem Eintritt des Versicherungsfalles geltenden täglichen Höchstbeitragsgrundlage in der Unfallversicherung (§ 45 Abs. 1) zuzüglich allfälliger nach § 179 zu berücksichtigender Sonderzahlungen bis zum 60fachen dieser täglichen Höchstbeitragsgrundlage (§ 54 Abs. 1).
 
 ## § 179
@@ -4644,7 +4677,7 @@ jedenfalls der knappschaftlichen Pensionsversicherung leistungszugehörig.
 § 246. Die Feststellung und Gewährung der Leistung obliegt dem Versicherungsträger des Zweiges der Pensionsversicherung, dem der Versicherte nach § 245 leistungszugehörig ist (leistungszuständiger Versicherungsträger). Bei Leistungszugehörigkeit zur Pensionsversicherung der Arbeiter oder der Angestellten ist, wenn in den letzten 15 Jahren vor dem Stichtag (§ 223 Abs. 2) Versicherungsmonate bei mehreren Trägern dieses Zweiges erworben worden sind, der leistungszuständige Versicherungsträger unter entsprechender Anwendung des § 245 zu bestimmen.
 
 ## § 247
-<!-- {"label":"§ 247","id":"NOR40080727","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
+<!-- {"label":"§ 247","id":"NOR40196110","since":"2017-07-01","amended_by":"BGBl. I Nr. 125/2017"} -->
 
 **Feststellung von Versicherungs- und Schwerarbeitszeiten**
 § 247. (1) Der leistungszuständige Pensionsversicherungsträger hat die nach den österreichischen Rechtsvorschriften zu berücksichtigenden Versicherungszeiten festzustellen, wenn dies der (die) Versicherte beantragt. Für die Antragstellung und die Feststellung der Leistungszuständigkeit ist § 223 Abs. 2 entsprechend anzuwenden.
@@ -9921,7 +9954,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (8) § 135a Abs. 4 in der am 31. März 2003 geltenden Fassung ist für das Kalenderjahr 2003 weiterhin anzuwenden.
 
 ## § 607
-<!-- {"label":"§ 607","id":"NOR40137772","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 607","id":"NOR40196120","since":"2017-07-01","amended_by":"BGBl. I Nr. 125/2017"} -->
 
 **Schlussbestimmungen zu Art. 73 Teil 2 des Budgetbegleitgesetzes 2003, BGBl. I Nr. 71**
 § 607. (1) Es treten in Kraft:
@@ -10341,7 +10374,7 @@ Diese Forderungen der Krankenversicherungsträger unterliegen einer Verzinsung. 
 (11) Die Überweisungen nach den Abs. 4 bis 9 an die Krankenversicherungsträger haben jeweils gleichzeitig und der Höhe nach im Verhältnis der Teilbeträge zueinander zu erfolgen.
 
 ## § 617
-<!-- {"label":"§ 617","id":"NOR40125034","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 617","id":"NOR40196121","since":"2017-07-01","amended_by":"BGBl. I Nr. 125/2017"} -->
 
 **Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 142/2004 (62. Novelle)**
 § 617. (1) Es treten in Kraft:

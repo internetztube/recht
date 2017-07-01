@@ -485,7 +485,7 @@ nachkommt.
 § 17b. Der Arbeitgeber hat Aufzeichnungen über sämtliche geleisteten Arbeitsstunden von Lenkern zu führen und alle Lenkeraufzeichnungen mindestens 24 Monate lang aufzubewahren, wobei diese Frist bei einer Durchrechnung der Arbeitszeit mit dem Ende des Durchrechnungszeitraumes beginnt. Diese Aufzeichnungen sind dem Arbeitsinspektorat lückenlos und geordnet nach Lenker und Datum zur Verfügung zu stellen. Als Lenkeraufzeichnungen gelten neben sämtlichen herunter geladenen, übertragenen und gesicherten Daten im Sinne des § 17a Abs. 2 auch die Ausdrucke vom Kontrollgerät, Schaublätter, Arbeitszeitpläne, Fahrtenbücher sowie alle sonstigen Arbeitszeitaufzeichnungen.
 
 ## § 17c
-<!-- {"label":"§ 17c","id":"NOR40081006","since":"2006-07-01","amended_by":"BGBl. I Nr. 138/2006"} -->
+<!-- {"label":"§ 17c","id":"NOR40192202","since":"2017-07-01","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Informationspflichten**
 § 17c. (1) Der Dienstzettel gemäß § 2 Abs. 2 Arbeitsvertragsrechts-Anpassungsgesetz (AVRAG), BGBl. Nr. 459/1993, hat neben allen dort genannten Angaben auch einen Hinweis auf die im § 24 genannten Rechtsvorschriften sowie auf die Möglichkeiten zur Einsichtnahme zu enthalten.
@@ -711,7 +711,7 @@ zu unterbrechen.
 (3) Von Abs. 2 Z 2 kann abgewichen werden, wenn dies in unvorhersehbaren Fällen zur Verhinderung eines unverhältnismäßigen wirtschaftlichen Nachteils erforderlich ist und andere Maßnahmen nicht zumutbar sind. Durch Normen der kollektiven Rechtsgestaltung können wegen tätigkeitsspezifischer Erfordernisse von Abs. 2 Z 2 abweichende Regelungen getroffen werden.
 
 ## § 19d
-<!-- {"label":"§ 19d","id":"NOR40177202","since":"2016-01-01","amended_by":"BGBl. I Nr. 152/2015"} -->
+<!-- {"label":"§ 19d","id":"NOR40188878","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
 
 **Teilzeitarbeit**
 § 19d. (1) Teilzeitarbeit liegt vor, wenn die vereinbarte Wochenarbeitszeit die gesetzliche Normalarbeitszeit oder eine durch Normen der kollektiven Rechtsgestaltung festgelegte kürzere Normalarbeitszeit im Durchschnitt unterschreitet. Einer Norm der kollektiven Rechtsgestaltung ist gleichzuhalten, wenn eine durch Betriebsvereinbarung festgesetzte kürzere Normalarbeitszeit mit anderen Arbeitnehmern, für die kein Betriebsrat errichtet ist, einzelvertraglich vereinbart wird.
@@ -733,7 +733,7 @@ zu unterbrechen.
 (5) Arbeitnehmern, deren Arbeitszeit bei demselben Arbeitgeber wegen Inanspruchnahme der Gleitpension auf ein im § 253c Abs. 2 ASVG genanntes Ausmaß vermindert wird, gebühren im Kalenderjahr der Umstellung sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 EStG 1988 in dem der Vollzeitbeschäftigung und der Beschäftigung mit verminderter Arbeitszeit entsprechenden Ausmaß im Kalenderjahr.
 (6) Teilzeitbeschäftigte Arbeitnehmer dürfen wegen der Teilzeitarbeit gegenüber vollzeitbeschäftigten Arbeitnehmern nicht benachteiligt werden, es sei denn, sachliche Gründe rechtfertigen eine unterschiedliche Behandlung. Freiwillige Sozialleistungen sind zumindest in jenem Verhältnis zu gewähren, das dem Verhältnis der regelmäßig geleisteten Arbeitszeit zur gesetzlichen oder kollektivvertraglichen Normalarbeitszeit entspricht. Im Streitfall hat der Arbeitgeber zu beweisen, daß eine Benachteiligung nicht wegen der Teilzeitarbeit erfolgt.
 (7) Durch Kollektivvertrag kann festgelegt werden, welcher Zeitraum für die Berechnung der regelmäßig geleisteten Mehrarbeit (Abs. 4) und für die Berechnung der Sozialleistungen (Abs. 6) heranzuziehen ist.
-(8) Die Abs. 2 und 3 gelten nicht für Teilzeitbeschäftigungen gemäß Mutterschutzgesetz 1979, BGBl. Nr. 221, Väter-Karenzgesetz, BGBl. Nr. 651/1989, oder vergleichbarer österreichischer Rechtsvorschriften.
+(8) Die Abs. 2 und 3 gelten nicht für Teilzeitbeschäftigungen gemäß Mutterschutzgesetz 1979, BGBl. Nr. 221, Väter-Karenzgesetz, BGBl. Nr. 651/1989, § 13a AVRAG oder vergleichbarer österreichischer Rechtsvorschriften.
 
 ## § 19e
 <!-- {"label":"§ 19e","id":"NOR12113711","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
@@ -816,7 +816,7 @@ Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 § 23. Wenn es das öffentliche Interesse infolge besonders schwerwiegender Umstände erfordert, können durch Verordnung für einzelne Arten oder Gruppen von Betrieben Ausnahmen von den Bestimmungen der §§ 3, 4, 9, 11, 12, 12a Abs. 4 bis 6, 13b bis 15e, 16, 18, 18a, 18b Abs. 1 und 3 bis 6, 18c Abs. 1, 18d, 18e sowie 18g bis 18i zugelassen oder abweichende Regelungen hinsichtlich der Dauer der Ruhepausen getroffen werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40166350","since":"2016-06-15"} -->
+<!-- {"label":"§ 24","id":"NOR12095943","since":"1995-01-01","amended_by":"BGBl. Nr. 446/1994"} -->
 
 **ABSCHNITT 8**
 **Gemeinsame Vorschriften**
