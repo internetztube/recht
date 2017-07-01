@@ -1202,7 +1202,7 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 § 83a. § 31c ASVG ist mit der Maßgabe anzuwenden, dass in der Satzung vorzusehen ist, von welchen anspruchsberechtigten Personen ein Service-Entgelt einzuheben ist. Die Satzung hat hiebei auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt Bedacht zu nehmen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40182403","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+<!-- {"label":"§ 84","id":"NOR40190431","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
 
 **3. Unterabschnitt**
 **Sonderbestimmungen über das Leistungsrecht der Versicherten nach § 1 Abs. 1 Z 17 bis 23 sowie der Selbstversicherten nach § 7a Abs. 2 Z 1 mit Ausnahme der in § 1 Abs. 1 Z 5 genannten Personen**
@@ -1222,8 +1222,8 @@ Anspruchsberechtigung während der Dauer der Versicherung und nach dem Ausscheid
 Satzungsermächtigung über das Verfahren zur Feststellung des Versicherungsfalles bei Arbeitsunfähigkeit infolge Krankheit gemäß § 131 Abs. 2 erster Satz,
 Jugendlichenuntersuchungen gemäß § 132a,
 Dauer der Krankenbehandlung gemäß § 134,
-Krankengeld gemäß den §§ 138 bis 143 und Rehabilitationsgeld gemäß § 143a
-und Wochengeld gemäß den §§ 162 sowie 165 bis 168.
+Krankengeld gemäß den §§ 138 bis 143, Rehabilitationsgeld gemäß § 143a und Wiedereingliederungsgeld gemäß § 143d und
+Wochengeld gemäß den §§ 162 sowie 165 bis 168.
 (2) Für Selbstversicherte nach § 7a Abs. 2 Z 1 mit Ausnahme der in § 1 Abs. 1 Z 5 genannten Personen ist Abs. 1 mit der Maßgabe anzuwenden, dass der Höhe nach Krankengeld nach § 141 Abs. 5 ASVG und Wochengeld nach § 162 Abs. 3a Z 1 ASVG gebührt.
 (3) Auf Personen nach § 1 Abs. 1 Z 20 sind die Bestimmungen über das Wochengeld nach den §§ 162 bis 168 ASVG anzuwenden.
 
