@@ -1,0 +1,120 @@
+---
+title: "Heimopferrentengesetz"
+short: "HOG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 69/2017"
+source_id: "20009898"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Heimopferrentengesetz
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40193693","since":"2017-07-01"} -->
+
+**Zusammentreffen gleichartiger Ansprüche**
+§ 4. (1) Bei Zusammentreffen mehrerer Ansprüche auf eine Leistung nach diesem Bundesgesetz wird diese nur einmal geleistet.
+(2) Von den Entscheidungsträgern nach § 3 Abs. 1 Z 1 ist der Träger zuständig, gegenüber dem der höchste Leistungsanspruch besteht.
+(3) Eine später erworbene Leistung oder zusätzliche Leistung nach § 3 Abs. 1 sowie Änderungen der Rechtslage berühren die Zuständigkeit hinsichtlich rechtskräftig zuerkannter Leistungsansprüche nicht.
+(4) Bestehen über die Zuständigkeit Zweifel, bestimmt der Bundesminister für Arbeit, Soziales und Konsumentenschutz, welcher Entscheidungsträger zuständig ist.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40193694","since":"2017-07-01"} -->
+
+**Antragstellung, Beginn und Ende der Leistung**
+§ 5. (1) Die Rentenleistung ist beim Entscheidungsträger zu beantragen. Wird sie innerhalb eines Jahres ab dem Inkrafttreten dieses Bundesgesetzes beantragt, gebührt sie bei Zutreffen der Voraussetzungen ab dem Inkrafttreten dieses Bundesgesetzes. Bei späterer Antragstellung ist die Rentenleistung mit dem auf die Antragstellung folgenden Monat zu erbringen. Diese Regelung gilt sinngemäß auch, wenn die in § 1 normierten Anfallszeitpunkte erst nach dem Inkrafttreten eintreten. Die Anspruchsvoraussetzungen sind vom Antragsteller durch Vorlage entsprechender Unterlagen zu belegen. Die Leistung erlischt mit dem Ende des Monates, in dem das Opfer verstirbt.
+(2) Wird der Antrag bei einer anderen Behörde, einem anderen Sozialversicherungsträger, einem Gericht oder einem Gemeindeamt eingebracht, so ist der Antrag unverzüglich an den zuständigen Entscheidungsträger weiterzuleiten und gilt als ursprünglich bei diesem eingebracht.
+(3) Antragsberechtigt gemäß Abs. 1 sind der Anspruchswerber selbst, sein gesetzlicher Vertreter oder sein Sachwalter (Vorsorgebevollmächtigter, Erwachsenenvertreter), wenn er mit der Besorgung dieser Angelegenheit betraut worden ist. Überdies kann ein Antrag auf Zuerkennung der Leistung nach diesem Bundesgesetz auch durch Familienmitglieder oder Haushaltsangehörige ohne Nachweis der Bevollmächtigung gestellt werden, wenn kein Zweifel über Bestand und Umfang der Vertretungsbefugnis besteht.
+(4) Die Leistung kann abgelehnt werden, wenn und solange sich der Anspruchsberechtigte oder Anspruchswerber ohne triftigen Grund weigert, die zur Durchführung des Verfahrens unerlässlichen Angaben zu machen.
+(5) Voraussetzung für eine bescheidmäßige Verfügung nach Abs. 4 ist jedoch, dass der Anspruchsberechtigte oder Anspruchswerber auf die Folgen seines Verhaltens nachweislich aufmerksam gemacht worden ist. Eine Nachzahlung für die Zeit der Ablehnung der Leistung hat zu unterbleiben.
+(6) Der Anspruch auf Rentenleistung ruht für die Dauer der Verbüßung einer Freiheitsstrafe; dies gilt nicht, wenn die Freiheitsstrafe durch Anhaltung im elektronisch überwachten Hausarrest nach dem Fünften Abschnitt des Strafvollzugsgesetzes vollzogen wird. Er ruht ferner für die Dauer der Unterbringung des Anspruchsberechtigten auf Kosten des Bundes in einer Anstalt für geistig abnorme Rechtsbrecher gemäß § 21 des Strafgesetzbuches, für entwöhnungsbedürftige Rechtsbrecher gemäß § 22 StGB oder für gefährliche Rückfallstäter gemäß § 23 StGB.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40193695","since":"2017-07-01"} -->
+
+**Verfahren in Rechtsstreitigkeiten**
+§ 6. Gegen Bescheide nach diesem Bundesgesetz besteht das Recht der Klage beim zuständigen Gerichtshof erster Instanz als Arbeits- und Sozialgericht bzw. beim Arbeits- und Sozialgericht Wien. Für das Verfahren in Rechtsstreitigkeiten, die Ansprüche nach diesem Bundesgesetz zum Inhalt haben, gelten die Bestimmungen des Arbeits- und Sozialgerichtsgesetzes (ASGG), BGBl. Nr. 104/1985, in der jeweils geltenden Fassung, sinngemäß. Qualifizierte Personen nach § 40 Abs. 1 ASGG sind in diesen Verfahren auch die Bediensteten der Entscheidungsträger gemäß § 3.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40193696","since":"2017-07-01"} -->
+
+**Bescheide und Rechtsmittel**
+§ 7. (1) Bescheide nach diesem Bundesgesetz sind schriftlich zu erlassen.
+(2) Bescheide haben auf die Möglichkeit, eine Klage beim zuständigen Gerichtshof erster Instanz als Arbeits- und Sozialgericht bzw. beim Arbeits- und Sozialgericht Wien einzubringen, auf die dabei einzuhaltende Frist, die Form der Einbringung und auf das Erfordernis des hinreichend bestimmten Klagebegehrens gemäß § 82 ASGG hinzuweisen.
+(3) Ergibt sich nachträglich, dass eine Leistung bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zu Unrecht abgelehnt wurde, so ist mit Wirkung vom Tage der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40193697","since":"2017-07-01"} -->
+
+**Anzeigepflicht**
+§ 8. Anspruchsberechtigte, Anspruchswerber, gesetzliche Vertreter und Sachwalter (Vorsorgebevollmächtigte, Erwachsenenvertreter), zu deren Wirkungsbereich die Antragstellung auf Gewährung oder die Empfangnahme der Rentenleistung nach diesem Bundesgesetz gehört, sind verpflichtet, jede für die Rentenleistung maßgebende Änderung, insbesondere eine Zuerkennung eines Ersatzes des Verdienstentganges und einer einkommensabhängigen Zusatzleistung nach dem VOG oder einen Ruhensgrund, binnen vier Wochen dem zuständigen Entscheidungsträger anzuzeigen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40193698","since":"2017-07-01"} -->
+
+**Ersatz zu Unrecht empfangener Leistungen**
+§ 9. Wurden Leistungen zu Unrecht empfangen, so sind sie dem Entscheidungsträger zu ersetzen, wenn der Antragsteller oder sein Vertreter den Bezug durch bewusst unwahre Angaben oder bewusste Verschweigung wesentlicher Tatsachen herbeigeführt hat oder wenn das Opfer oder sein Vertreter erkennen musste, dass die Leistung nicht gebührte. Bezüglich des Ersatzes und der Hereinbringung gelten die beim jeweiligen Entscheidungsträger anzuwendenden Bestimmungen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40193699","since":"2017-07-01"} -->
+
+**Auszahlung**
+§ 10. Bezüglich der Auszahlung der Leistung gelten die beim jeweiligen Entscheidungsträger anzuwendenden Bestimmungen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40193701","since":"2017-07-01"} -->
+
+§ 12. Die Entscheidungsträger sind ermächtigt, die Daten gemäß § 11 Abs. 4 insoweit zu verwenden, als dies zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Die Auftraggeber der Datenanwendungen haben für die Besorgung dieser Aufgaben Datenschutz und Datensicherheit zu gewährleisten. Beim Verwenden sensibler Daten haben sie angemessene Vorkehrungen zur Wahrung der Geheimhaltungsinteressen der Betroffenen zu treffen. Die Datenübermittlung erfolgt unter Einhaltung der Pflicht zur Verschlüsselung auf elektronischem Weg. Bei der Verwendung der Daten sind dem Stand der Technik entsprechende Datensicherungsmaßnahmen gemäß § 14 des Datenschutzgesetzes 2000 zu treffen und Zugriffs- bzw. Zutrittsbeschränkungen festzulegen. Die getroffenen Datensicherheitsmaßnahmen sind zu dokumentieren und zu protokollieren. Die Löschung der Daten erfolgt nach Maßgabe der gesetzlichen Aufbewahrungs- oder sonstigen Skartierungspflichten. Die in § 11 angeführten näheren Kriterien für die Datenübermittlung und Datenarten gelten auch für die Datenverwendung.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40193702","since":"2017-07-01"} -->
+
+**Einkommensteuer- und Gebührenfreiheit**
+§ 13. (1) Die Leistung nach diesem Bundesgesetz unterliegt nicht der Einkommensteuer.
+(2) Die zur Durchführung dieses Bundesgesetzes erforderlichen Amtshandlungen, Eingaben und Vollmachten sind von bundesgesetzlich geregelten Gebühren und Verwaltungsabgaben mit Ausnahme der Gerichts- und Justizverwaltungsgebühren nach dem Gerichtsgebührengesetz, BGBl. Nr. 501/1984, befreit. Im Verfahren vor dem Arbeits- und Sozialgericht gilt § 80 des Arbeits- und Sozialgerichtsgesetzes (ASGG), BGBl. Nr. 104/1985, auch für dieses Bundesgesetz.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40193703","since":"2017-07-01"} -->
+
+**Kosten und Kostenersatz**
+§ 14. (1) Der Bund hat den Entscheidungsträgern nach § 3 Abs. 1 Z 1 die Aufwendungen nach diesem Bundesgesetz für die Leistungen gemäß § 2, die Zustellgebühren, den entsprechenden Anteil an den Verwaltungsaufwendungen und die sonstigen Aufwendungen zu ersetzen. Für die anteiligen Verwaltungsaufwendungen und die sonstigen Aufwendungen werden pauschal 5 vH der Aufwendungen für die Leistungen gemäß § 2 ersetzt.
+(2) Der Bund hat den Entscheidungsträgern nach § 3 Abs. 1 Z 1 den nach Abs. 1 gebührenden Kostenersatz im erforderlichen Ausmaß unter Bedachtnahme auf seine Kassenlage zu bevorschussen.
+(3) Die Kosten dieses Bundesgesetzes sind vom Detailbudget 21.03.04 des jeweiligen Bundesfinanzgesetzes zu leisten.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40193705","since":"2017-07-01"} -->
+
+**Förderung von Projekten für Opfer von Gewalt in Heimen**
+§ 16. (1) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann Projekte, die der Beratung, Betreuung und Unterstützung von Opfern nach diesem Bundesgesetz oder der Prävention dienen, fördern.
+(2) Auf die Gewährung von Förderungen gemäß Abs. 1 besteht kein Rechtsanspruch. Sie erfolgen in Form von Zuschüssen im Rahmen der jeweils im Bundesfinanzgesetz für diesen Zweck verfügbaren Mittel.
+(3) Vor der Gewährung eines Zuschusses hat sich der Förderungswerber dem Bund gegenüber zu verpflichten, über die widmungsgemäße Verwendung Bericht zu erstatten, Rechnung zu legen und zum Zweck der Überprüfung der widmungsgemäßen Verwendung des Zuschusses Organen des Bundes die erforderlichen Auskünfte zu erteilen sowie Einsicht in die Bücher und Belege und Besichtigungen an Ort und Stelle zu gestatten. Ferner hat sich der Förderungswerber zu verpflichten, bei widmungswidriger Verwendung von Zuschüssen oder Nichteinhaltung der erwähnten Verpflichtungen die Zuschüsse an den Bund zurückzuzahlen, wobei der zurückzuzahlende Betrag für die Zeit von der Auszahlung bis zur Rückzahlung mit einem Zinsfuß zu verzinsen ist, der 3 vH über dem Basiszinssatz (Art. I § 1 des 1. Euro-Justiz-Begleitgesetzes, BGBl. I Nr. 125/1998) liegt.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40193706","since":"2017-07-01"} -->
+
+**Übertragener Wirkungsbereich**
+§ 17. Die Sozialversicherungsträger gemäß § 3 Abs. 1 Z 1 haben die Aufgaben nach diesem Bundesgesetz im übertragenen Wirkungsbereich nach den Weisungen des Bundesministers für Arbeit, Soziales und Konsumentenschutz zu vollziehen.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40193707","since":"2017-07-01"} -->
+
+**Verweisungen**
+§ 18. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40193708","since":"2017-07-01"} -->
+
+**Vollziehung und Finanzierung**
+§ 19. (1) Die Vollziehung dieses Bundesgesetzes obliegt dem Bundesminister für Arbeit, Soziales und Konsumentenschutz.
+(2) Zur Bedeckung der für die Rentenkommission, des durch sie beauftragten Clearings und die Projektförderung im Jahr 2017 anfallenden Kosten ist vom Bundesminister für Finanzen ein Betrag von 1 Mio. € aus dem allgemeinen Bundeshaushalt zur Verfügung zu stellen.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40193709","since":"2017-07-01"} -->
+
+**Inkrafttreten**
+§ 20. (1) (Verfassungsbestimmung) § 2 Abs. 3 und § 15 samt Überschrift dieses Bundesgesetzes treten mit 1. Juli 2017 in Kraft.
+(2) Die übrigen Bestimmungen dieses Bundesgesetzes treten mit 1. Juli 2017 in Kraft.
+(3) Organisatorische und personelle Maßnahmen sowie Durchführungsmaßnahmen, die für die Vollziehung erforderlich sind, können bereits mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes getroffen werden.
