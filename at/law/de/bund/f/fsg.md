@@ -137,12 +137,12 @@ Diese Berechtigung gilt nur für den Verkehr in Österreich. Die näheren Bestim
 - 2. den Nachweis darüber.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40129841","since":"2013-01-19","amended_by":"BGBl. I Nr. 61/2011"} -->
+<!-- {"label":"§ 4","id":"NOR40188560","since":"2017-07-01","amended_by":"BGBl. I Nr. 15/2017"} -->
 
 **Lenkberechtigung für Anfänger (Probeführerschein)**
-§ 4. (1) Lenkberechtigungen für alle Klassen mit Ausnahme der Klassen AM und F, die Personen erteilt werden, die vorher keine in- oder ausländische Lenkberechtigung für eine dieser Klassen besessen haben, unterliegen einer Probezeit von zwei Jahren. Diese Probezeit ist in den Führerschein nicht einzutragen.
-(2) Die Bestimmungen über den Probeführerschein gelten auch für Lenkberechtigungen von Personen, die ihren Wohnsitz (§ 5 Abs. 1 Z 1) innerhalb von zwei Jahren nach Erteilung ihrer ausländischen Lenkberechtigung nach Österreich verlegen; die Probezeit gilt für zwei Jahre ab Erteilung der ausländischen Lenkberechtigung.
-(3) Begeht der Besitzer der Lenkberechtigung innerhalb der Probezeit einen schweren Verstoß (Abs. 6) oder verstößt er gegen die Bestimmung des Abs. 7, so ist von der Behörde unverzüglich eine Nachschulung anzuordnen, wobei die Rechtskraft der Bestrafung wegen eines schweren Verstoßes abzuwarten ist. Berufungen gegen die Anordnung der Nachschulung haben keine aufschiebende Wirkung. Mit der Anordnung einer Nachschulung verlängert sich die Probezeit jeweils um ein weiteres Jahr oder es beginnt eine neuerliche Probezeit von einem Jahr, wenn die Probezeit in der Zeit zwischen der Deliktsetzung und der Anordnung der Nachschulung abgelaufen ist; die Verlängerung oder der Neubeginn der Probezeit ist von der Wohnsitzbehörde dem Führerscheinregister zu melden und in den Führerschein einzutragen. Der Besitzer des Probeführerscheines hat diesen bei der Behörde abzuliefern, die Behörde hat die Herstellung eines neuen Führerscheines gemäß § 13 Abs. 6 in die Wege zu leiten.
+§ 4. (1) Lenkberechtigungen für alle Klassen mit Ausnahme der Klassen AM und F, die Personen erteilt werden, die vorher keine in- oder ausländische Lenkberechtigung für eine dieser Klassen besessen haben, unterliegen einer Probezeit von drei Jahren. Diese Probezeit ist in den Führerschein nicht einzutragen.
+(2) Die Bestimmungen über den Probeführerschein gelten auch für Lenkberechtigungen von Personen, die ihren Wohnsitz (§ 5 Abs. 1 Z 1) innerhalb von drei Jahren nach Erteilung ihrer ausländischen Lenkberechtigung nach Österreich verlegen; die Probezeit gilt für drei Jahre ab Erteilung der ausländischen Lenkberechtigung.
+(3) Begeht der Besitzer der Lenkberechtigung innerhalb der Probezeit einen schweren Verstoß (Abs. 6) oder verstößt er gegen die Bestimmung des Abs. 7, so ist von der Behörde unverzüglich eine Nachschulung anzuordnen, wobei die Rechtskraft der Bestrafung wegen eines schweren Verstoßes abzuwarten ist. Im Fall eines schweren Verstoßes gemäß Abs. 6 Z 2a kann auch nach der Ausstellung eines Organmandates eine Nachschulung angeordnet werden. Rechtsmittel gegen die Anordnung der Nachschulung haben keine aufschiebende Wirkung. Mit der Anordnung einer Nachschulung verlängert sich die Probezeit jeweils um ein weiteres Jahr oder es beginnt eine neuerliche Probezeit von einem Jahr, wenn die Probezeit in der Zeit zwischen der Deliktsetzung und der Anordnung der Nachschulung abgelaufen ist; die Verlängerung oder der Neubeginn der Probezeit ist von der Wohnsitzbehörde dem Führerscheinregister zu melden und in den Führerschein einzutragen. Der Besitzer des Probeführerscheines hat diesen bei der Behörde abzuliefern, die Behörde hat die Herstellung eines neuen Führerscheines gemäß § 13 Abs. 6 in die Wege zu leiten.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 81/2002)
 (5) Begeht der Besitzer der Lenkberechtigung innerhalb der dritten Verlängerung der Probezeit einen neuerlichen Verstoß gemäß Abs. 6 oder 7, so hat die Behörde das Vorliegen der gesundheitlichen Eignung mittels eines amtsärztlichen Gutachtens abzuklären und dafür eine verkehrspsychologische Untersuchung anzuordnen und gegebenenfalls die Lenkberechtigung zu entziehen.
 (6) Als schwerer Verstoß gemäß Abs. 3 gelten
@@ -157,6 +157,7 @@ Diese Berechtigung gilt nur für den Verkehr in Österreich. Die näheren Bestim
 - 2. mit technischen Hilfsmitteln festgestellte Überschreitungen einer ziffernmäßig festgesetzten erlaubten Höchstgeschwindigkeit im Ausmaß von
   - a) mehr als 20 km/h im Ortsgebiet oder
   - b) mehr als 40 km/h auf Freilandstraßen;
+- 2a. Übertretungen des § 102 Abs. 3 fünfter Satz KFG 1967.
 - 3. strafbare Handlungen gemäß den §§ 80, 81 oder 88 Strafgesetzbuch – StGB, BGBl. Nr. 60/1974, die beim Lenken eines Kraftfahrzeuges begangen wurden.
 (7) Während der Probezeit darf der Lenker ein Kraftfahrzeug nur in Betrieb nehmen und lenken, wenn der Alkoholgehalt des Blutes nicht mehr als 0,1 g/l (0,1 Promille) oder der Alkoholgehalt der Atemluft nicht mehr als 0,05 mg/l beträgt. Er darf während der Fahrt – einschließlich der Fahrtunterbrechungen – keinen Alkohol zu sich nehmen. Verstöße gegen diese Bestimmungen sind nur mit der Anordnung einer Nachschulung (Abs. 3) zu ahnden, sofern nicht auch ein Verstoß gegen die StVO 1960 oder § 14 Abs. 8 vorliegt.
 (8) Die Kosten der Nachschulung sind vom Nachzuschulenden zu tragen. Kommt der Besitzer der Lenkberechtigung der Anordnung zur Nachschulung nicht innerhalb von vier Monaten nach, so ist gemäß § 24 Abs. 3 siebenter Satz vorzugehen.
@@ -682,7 +683,7 @@ Im Rahmen der in Z 2, 4 und 5 genannten Ausbildung ist auch der Abschnitt „Ris
 (6) Der Bundesminister für Verkehr, Innovation und Technologie hat nach den Erfordernissen der Verkehrssicherheit, dem jeweiligen Stand der Wissenschaft und Technik entsprechend, durch Verordnung die näheren Bestimmungen festzusetzen über den Inhalt, den Umfang, die Art und den Ablauf der Ausbildung und Prüfung gemäß Abs. 1 Z 2 bis 6.
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR40184998","since":"2016-10-01","amended_by":"BGBl. I Nr. 68/2016"} -->
+<!-- {"label":"§ 18a","id":"NOR40188557","since":"2017-07-01","amended_by":"BGBl. I Nr. 15/2017"} -->
 
 **Lenkberechtigung für die Klassen A1, A2 und A**
 § 18a. (1) Eine Lenkberechtigung für die Klasse A2 darf neben der in § 3 Abs. 1 genannten Vorgangsweise auch einer Person erteilt werden, die seit mindestens zwei Jahren im Besitz der Lenkberechtigung für die Klasse A1 ist, die zweite Ausbildungsphase gemäß § 4b Abs. 3 absolviert hat und entweder
@@ -695,12 +696,12 @@ Wird die praktische Ausbildung gemäß Z 2 absolviert, so ist der vorläufige F�
 Wird die praktische Ausbildung gemäß Z 2 absolviert, so ist der vorläufige Führerschein von der Behörde auszustellen. Abweichend von § 13 Abs. 1 erster Satz gilt mit der Ausstellung dieses vorläufigen Führerscheines die Lenkberechtigung für die Klasse A als erteilt. Für den Erwerb einer Lenkberechtigung für die Klasse A nach den Bestimmungen dieses Absatzes ist ein ärztliches Gutachten unbeschadet der Bestimmungen des § 24 Abs. 4 nur dann erforderlich, wenn der Antrag nach Vollendung des 30. Lebensjahres gestellt wird und das letzte ärztliche Gutachten im Zeitpunkt der Entscheidung älter als 18 Monate ist.
 (3) Eine Lenkberechtigung für die Klasse A darf auch ohne vorangegangenem Besitz einer Lenkberechtigung für die Klasse A2 erteilt werden, wenn der Führerscheinwerber das 24. Lebensjahr vollendet hat. Weiters darf eine Lenkberechtigung für die Klasse A einem Führerscheinwerber, der das 24. Lebensjahr vollendet hat, erteilt werden, wenn er seit mindestens vier Jahren im Besitz der Klasse A1 ist, die zweite Ausbildungsphase gemäß § 4b Abs. 3 absolviert hat und eine praktische Fahrprüfung auf einem Motorrad der Klasse A erfolgreich abgelegt hat. Ein ärztliches Gutachten ist in diesem Fall unbeschadet der Bestimmungen des § 24 Abs. 4 nur dann erforderlich, wenn der Antrag nach Vollendung des 30. Lebensjahres gestellt wird und das letzte ärztliche Gutachten im Zeitpunkt der Entscheidung älter als 18 Monate ist.
 (4) Ein Bewerber um eine vorgezogene Lenkberechtigung für die Klasse B darf die theoretische und praktische Ausbildung für die Klasse A2 in einer Fahrschule mit dem vollendeten 16. Lebensjahr beginnen. Die praktische Fahrprüfung für die Klasse A2 darf erst mit Vollendung des 18. Lebensjahres abgelegt werden.
-(5) Beim Erwerb der Klasse A1 gelten die Bestimmungen über den Probeführerschein (§ 4) jedenfalls bis zum 20. Lebensjahr. Die Probezeit gilt im Rahmen des Stufenzuganges nur beim jeweils ersten Erwerb einer der Klassen A1 oder A2.
+(5) Beim Erwerb der Klasse A1 gelten die Bestimmungen über den Probeführerschein (§ 4) jedenfalls bis zum 21. Lebensjahr. Die Probezeit gilt im Rahmen des Stufenzuganges nur beim jeweils ersten Erwerb einer der Klassen A1 oder A2.
 (6) Einem Bewerber um eine Lenkberechtigung der Klasse A1, der seit mindestens zwei Jahren ununterbrochen im Besitz der Berechtigung gemäß § 2 Abs. 1 Z 5 lit. c ist, ist die im Rahmen des Erwerbs der Berechtigung gemäß § 2 Abs. 1 Z 5 lit. c absolvierte praktische Ausbildung anzurechnen.
 (7) Die in Abs. 1 Z 2 und in Abs. 2 Z 2 genannte praktische Ausbildung darf außer von Fahrschulen auch von Vereinen von Kraftfahrzeugbesitzern sofern sie im Kraftfahrbeirat vertreten sind, abgehalten werden. Diese Ausbildungen dürfen von Fahrlehrern für die Klasse A oder von Instruktoren, die zur Durchführung des Fahrsicherheitstrainings befugt sind, durchgeführt werden. Über diese Ausbildungen sind von der durchführenden Stelle entsprechende Aufzeichnungen zu führen und auf Verlangen der Behörde vorzulegen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40188565","since":"2017-01-18","amended_by":"BGBl. I Nr. 15/2017"} -->
+<!-- {"label":"§ 19","id":"NOR40188571","since":"2017-07-01","amended_by":"BGBl. I Nr. 15/2017"} -->
 
 **Vorgezogene Lenkberechtigung für die Klasse B**
 § 19. (1) Beantragt ein Bewerber um eine Lenkberechtigung für die Klasse B die Ausbildungsvariante der vorgezogenen Lenkberechtigung für die Klasse B, so kann er die Fahrschulausbildung mit Ausbildungsfahrten frühestens sechs Monate nach Vollendung des 15. Lebensjahres beginnen.
@@ -1142,7 +1143,7 @@ A auf Grund einer Lenkberechtigung für die Gruppe AL erteilt wurde, ist auf Ant
 (Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 93/2009)
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40188567","since":"2017-01-18","amended_by":"BGBl. I Nr. 15/2017"} -->
+<!-- {"label":"§ 41","id":"NOR40188572","since":"2017-07-01","amended_by":"BGBl. I Nr. 15/2017"} -->
 
 **Übergangsbestimmungen**
 § 41. (1) Die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängigen Verfahren auf Grund der §§ 64 bis 77 KFG 1967 sind nach der bisher geltenden Rechtslage zu Ende zu führen. Ausgenommen hiervon ist die Bestimmung des § 11 Abs. 4.
