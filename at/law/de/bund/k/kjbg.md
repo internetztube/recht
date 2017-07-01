@@ -13,7 +13,7 @@ language_status: "official"
 # Kinder- und Jugendlichen-Beschäftigungsgesetz 1987
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40177214","since":"2016-01-01","amended_by":"BGBl. I Nr. 152/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40192223","since":"2017-07-01","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Abschnitt 1**
 **Geltungsbereich**
@@ -27,7 +27,7 @@ language_status: "official"
 (3) Dieses Bundesgesetz ist nicht anzuwenden auf die Beschäftigung von
 - 1. Kindern und Jugendlichen, für die das Landarbeitsgesetz 1984, BGBl. Nr. 287, gilt;
 - 2. Jugendlichen in privaten Haushalten.
-(4) Auf die Beschäftigung von Jugendlichen, für die das Bäckereiarbeiter/innengesetz 1996 (BäckAG 1996), BGBl. Nr. 410/1996, gilt, sind die §§ 11 Abs. 1 bis 3a, 15, 17 Abs. 2 und 27 Abs. 2 nicht anzuwenden.
+(4) Auf die Beschäftigung von Jugendlichen, für die das Bäckereiarbeiter/innengesetz 1996 (BäckAG 1996), BGBl. Nr. 410/1996, gilt, sind die §§ 11 Abs. 1 bis 3a, 15, 17 Abs. 2 und 27 Abs. 1 nicht anzuwenden.
 (5) Soweit in diesem Bundesgesetz personen- oder funktionsbezogene Bezeichnungen noch nicht geschlechtsneutral formuliert sind, gilt die gewählte Form für beide Geschlechter.
 
 ## § 2
@@ -364,12 +364,11 @@ Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfa
 (BGBl. Nr. 338/1987, Art. I Z 3)
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40044565","since":"2003-07-01","amended_by":"BGBl. I Nr. 79/2003"} -->
+<!-- {"label":"§ 27","id":"NOR40192224","since":"2017-07-01","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Aushänge**
-§ 27. (1) Dienstgeber, die Jugendliche beschäftigen, haben einen Abdruck dieses Bundesgesetzes an geeigneter, für die Dienstnehmer zugänglicher Stelle aufzulegen.
-(2) In Betrieben, in denen keine Betriebsvereinbarungen im Sinne des § 97 Abs. 1 Z 2 des Arbeitsverfassungsgesetzes bestehen, muß vom Dienstgeber an einer für die Arbeitnehmer des Betriebes leicht zugänglichen Stelle ein Aushang über den Beginn und das Ende der Normalarbeitszeit und der Ruhepausen sowie über die Dauer der Wochenruhezeit der Jugendlichen gut sichtbar angebracht werden.
-(3) Die Auflagepflicht und die Aushangpflicht nach den Abs. 1 und 2 werden auch dann erfüllt, wenn dieses Bundesgesetz und die Arbeitszeiteinteilung den Jugendlichen mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich gemacht werden.
+§ 27. (1) In Betrieben, in denen keine Betriebsvereinbarungen im Sinne des § 97 Abs. 1 Z 2 des Arbeitsverfassungsgesetzes bestehen, muß vom Dienstgeber an einer für die Arbeitnehmer des Betriebes leicht zugänglichen Stelle ein Aushang über den Beginn und das Ende der Normalarbeitszeit und der Ruhepausen sowie über die Dauer der Wochenruhezeit der Jugendlichen gut sichtbar angebracht werden.
+(2) Die Aushangpflicht nach Abs. 1 wird auch dann erfüllt, wenn die Arbeitszeiteinteilung den Jugendlichen mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich gemacht wird.
 
 ## § 27a
 <!-- {"label":"§ 27a","id":"NOR40122537","since":"2010-11-30","amended_by":"BGBl. I Nr. 93/2010"} -->
@@ -403,11 +402,11 @@ Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfa
 § 29. Die Aufgaben und Befugnisse, die nach diesem Bundesgesetz den Arbeitsinspektoraten zukommen, haben in Betrieben, die vom Wirkungsbereich der Arbeitsinspektion nach dem Arbeitsinspektionsgesetz 1993, BGBl. Nr. 27, ausgenommen sind, die zur Wahrnehmung des Dienstnehmerschutzes sonst berufenen Behörden auszuüben.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40122538","since":"2010-11-01","amended_by":"BGBl. I Nr. 93/2010"} -->
+<!-- {"label":"§ 30","id":"NOR40192225","since":"2017-07-01","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Strafbestimmungen**
 § 30. (1) Wer den Bestimmungen des Abschnittes 2 dieses Bundesgesetzes zuwiderhandelt, ist, sofern die Tat nicht nach anderen Gesetzen einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 72 Euro bis 1 090 Euro, im Wiederholungsfall von 218 Euro bis 2 180 Euro zu bestrafen.
-(2) Ebenso sind Dienstgeber und deren Bevollmächtigte zu bestrafen, die den Bestimmungen der Abschnitte 3 und 4 dieses Bundesgesetzes mit Ausnahme des § 27 Abs. 1 oder einer auf Grund einer Bestimmung dieser Abschnitte erlassenen Verordnung zuwiderhandeln.
+(2) Ebenso sind Dienstgeber und deren Bevollmächtigte zu bestrafen, die den Bestimmungen der Abschnitte 3 und 4 dieses Bundesgesetzes oder einer auf Grund einer Bestimmung dieser Abschnitte erlassenen Verordnung zuwiderhandeln.
 (3) Wurden Verwaltungsübertretungen nach den Abs. 1 bis 2 nicht im Inland begangen, gelten sie als an jenem Ort begangen, an dem sie festgestellt wurden.
 
 ## § 31
