@@ -377,6 +377,8 @@ es sei denn, dass diese Verstöße auf den Eintritt des Schadens oder die Schade
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40193303","since":"2017-07-01","amended_by":"BGBl. I Nr. 48/2017"} -->
 
+**6. ABSCHNITT**
+**Allgemeine Vorschriften**
 **Aushang der Ruhezeitenregelung**
 § 24. Der Arbeitgeber hat an einer für die Arbeitnehmer des Betriebes leicht zugänglichen Stelle einen Aushang über den Beginn und das Ende der wöchentlichen Ruhezeit gut sichtbar anzubringen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen.
 
