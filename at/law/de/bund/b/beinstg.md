@@ -718,12 +718,6 @@ Die in Frage kommenden Datenarten sind:
 **Gebührenfreiheit**
 § 23. Alle zur Durchführung dieses Bundesgesetzes erforderlichen Amtshandlungen, Eingaben, Vollmachten, Zeugnisse, Urkunden über Rechtsgeschäfte zum Zwecke der Fürsorge oder Förderung gemäß § 10a sowie Vermögensübertragungen sind von bundesgesetzlich geregelten Gebühren, Verkehrsteuern und Verwaltungsabgaben befreit. Die Befreiung gilt auch im Verfahren vor dem Bundesverwaltungsgericht, dem Verwaltungsgerichtshof und dem Verfassungsgerichtshof.
 
-## Art. 2 § 23a
-<!-- {"label":"Art. 2 § 23a","id":"NOR12096126","since":"1989-01-01"} -->
-
-**Auflegen des Gesetzes**
-§ 23a. Jeder Dienstgeber hat einen Abdruck des Behinderteneinstellungsgesetzes – BEinstG an geeigneter, für die Dienstnehmer leicht zugänglicher Stelle aufzulegen.
-
 ## Art. 2 § 24
 <!-- {"label":"Art. 2 § 24","id":"NOR40066797","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
 
