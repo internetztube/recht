@@ -813,12 +813,15 @@ Auf diesen Zuschlag sind alle für die Beiträge zur Pflichtversicherung geltend
 (3) Alle für die Entrichtung von Beiträgen geltenden Bestimmungen gelten auch für die Nachentrichtung verjährter Beiträge, soweit in den Abs. 1 und 2 nichts anderes bestimmt ist; Einbringungsmaßnahmen bei Nichtzahlung der verjährten Beiträge sind jedoch ausgeschlossen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40120886","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 41","id":"NOR40196047","since":"2017-07-01","amended_by":"BGBl. I Nr. 125/2017"} -->
 
 **Rückforderung ungebührlich entrichteter Beiträge**
 § 41. (1) Zu Ungebühr entrichtete Beiträge können, soweit im folgenden nichts anderes bestimmt wird, zurückgefordert werden. Das Recht auf Rückforderung verjährt nach Ablauf von fünf Jahren nach deren Zahlung. Der Lauf der Verjährung des Rückforderungsrechtes wird durch Einleitung eines Verwaltungsverfahrens zur Herbeiführung einer Entscheidung, aus der sich die Ungebührlichkeit der Beitragsentrichtung ergibt, bis zu einem Anerkenntnis durch den Versicherungsträger bzw. bis zum Eintritt der Rechtskraft der Entscheidung im Verwaltungsverfahren unterbrochen.
 (2) Die Rückforderung von Beiträgen, durch welche eine Formalversicherung begründet wurde, sowie von Beiträgen zu einer Versicherung, aus welcher innerhalb des Zeitraumes, für den Beiträge ungebührlich entrichtet worden sind, eine Leistung erbracht wurde, ist für den gesamten Zeitraum ausgeschlossen. Desgleichen ist die Rückforderung ausgeschlossen, wenn nach dem Zeitraum, für den Beiträge ungebührlich entrichtet worden sind, eine Leistung zuerkannt worden ist und die Beiträge auf den Bestand oder das Ausmaß des Leistungsanspruches von Einfluß waren, es sei denn, der zur Leistungserbringung zuständige Versicherungsträger hatte die Möglichkeit, im Wege einer Wiederaufnahme des Verfahrens (§ 69 des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51) neuerlich über den Leistungsanspruch zu entscheiden und konnte die zu Unrecht geleisteten Beträge mit Erfolg zur Gänze zurückfordern.
-(3) Wenn statt des Versicherungsträgers, an den die Beiträge zu Ungebühr entrichtet worden sind, ein anderer Versicherungsträger zur Leistungserbringung zuständig war und dem ersteren Versicherungsträger gegenüber dem letzteren ein Ersatzanspruch für zu Unrecht erbrachte Leistungen gemäß § 182 zusteht, hat der unzuständige Versicherungsträger die ungebührlich entrichteten Beiträge ohne Rücksicht auf die Verjährungsfrist (Abs. 1) für den gesamten Zeitraum, für den an den zuständigen Versicherungsträger nachträglich Beiträge zu entrichten sind, an den zuständigen Versicherungsträger zu überweisen. Dem unzuständigen Versicherungsträger hat jedoch jener Betrag zu verbleiben, der zur Deckung seiner Aufwendungen unter Berücksichtigung des Ersatzanspruches nach § 182 erforderlich ist. Der überwiesene Betrag ist auf die dem zuständigen Versicherungsträger geschuldeten Beiträge anzurechnen. Der zuständige Versicherungsträger hat einen hiedurch allenfalls entstehenden Überschuß an Beiträgen dem Beitragsschuldner gutzuschreiben bzw., falls dies nicht möglich ist, zu erstatten.
+(3) Wenn für eine Person auf Grund einer bestimmten Tätigkeit nachträglich statt der Pflichtversicherung nach diesem Bundesgesetz die Pflichtversicherung nach dem ASVG festgestellt wird, so hat die Sozialversicherungsanstalt der gewerblichen Wirtschaft
+- 1. keine Pflichtversicherung für den entsprechenden Zeitraum festzustellen, wenn in diesem Zeitraum keine selbständige Erwerbstätigkeit ausgeübt wurde, andernfalls
+- 2. die Beitragsgrundlagen nach § 26 um die auf Grund dieser Tätigkeit festgestellten Beitragsgrundlagen nach dem ASVG (allgemeine Beitragsgrundlage und Sonderzahlungen) zu vermindern.
+Soweit aus diesem Grund Beiträge zur Pflichtversicherung in der Kranken-, Pensions- und Unfallversicherung zu Ungebühr entrichtet wurden, sind diese an den für die Beitragseinhebung zuständigen Krankenversicherungsträger zu überweisen. Abs. 1 ist nicht anzuwenden. Der zuständige Versicherungsträger hat die überwiesenen Beiträge auf die ihm geschuldeten Beiträge anzurechnen. Übersteigen die anzurechnenden die dem zuständigen Versicherungsträger geschuldeten Beiträge, so ist der Überschuss der versicherten Person durch den zuständigen Versicherungsträger zu erstatten.
 (4) Abs. 2 gilt nicht für Beiträge, die zwar nicht zur Gänze ungebührlich, jedoch von einer zu hohen Beitragsgrundlage oder unter Anwendung eines zu hohen Beitragssatzes entrichtet worden sind, sofern innerhalb des in Betracht kommenden Zeitraumes nur solche Leistungen erbracht wurden, die auch dann, wenn die Beiträge in richtiger Höhe entrichtet worden wären, im gleichen Ausmaß gebührt hätten.
 (5) Wird die Rückforderung ungebührlich entrichteter Beiträge geltend gemacht, so hat der zur Entscheidung zuständige Versicherungsträger vorerst bei den Versicherungsträgern, denen nach § 411 des Allgemeinen Sozialversicherungsgesetzes Parteistellung im Verfahren vor den Verwaltungsbehörden zukommt, sowie bei der zuständigen Landesgeschäftsstelle des Arbeitsmarktservice anzufragen, ob gemäß Abs. 2 im Hinblick auf erbrachte oder zu erbringende Leistungen aus der Unfall-, Pensions- oder Arbeitslosenversicherung ein Einwand gegen die Rückerstattung der ungebührlich entrichteten Unfall-, Pensions- oder Arbeitslosenversicherungsbeiträge besteht.
 (6) Die Rückforderung ungebührlich entrichteter Beiträge steht dem Versicherten zu.
@@ -1903,14 +1906,11 @@ die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten
 und die nicht schon auf Grund anderer Bestimmungen als Versicherungszeiten erworben wurden, gelten, sofern der Versicherte vor der Anhaltung Beitragszeiten oder Ersatzzeiten in der Pensionsversicherung nach diesem Bundesgesetz erworben hat, als Versicherungszeiten dieser Pensionsversicherung. Hiebei gelten die vor dem Zeitpunkt, ab dem von der betreffenden Versichertengruppe (§ 2 bzw. § 3) erstmals Beiträge zur Gewerblichen Selbständigen-Pensionsversicherung entrichtet werden konnten, gelegenen Anhaltungszeiten als Ersatzzeiten und die nach diesem Zeitpunkt gelegenen Anhaltungszeiten als Beitragszeiten der Pflichtversicherung. Die auf diese Beitragszeiten entfallenden Beiträge hat der Bund an den Versicherungsträger nach den jeweils in Geltung gestandenen Vorschriften nachzuentrichten. Die Beitragsgrundlage ist unter Zugrundelegung der letzten vor der Anhaltungszeit in Betracht kommenden Einkünfte aus der im § 116 Abs. 1 Z. 1 genannten Erwerbstätigkeit zu ermitteln; § 127 Abs. 8 ist entsprechend anzuwenden. Für das Ausmaß der Beiträge gilt der nach der zeitlichen Lagerung der Zeiten jeweils in Betracht kommende Beitragssatz. Als Beitragsgrundlage im Sinne des § 127 gilt bei Beitragszeiten die für die Beitragsbemessung herangezogene Beitragsgrundlage, bei Ersatzzeiten der auf den Versicherungsmonat entfallende Teil der letzten vor der Anhaltungszeit in Betracht kommenden Einkünfte des Versicherten aus der im § 116 Abs. 1 Z. 1 angeführten Erwerbstätigkeit.
 
 ## § 117a
-<!-- {"label":"§ 117a","id":"NOR40080773","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
+<!-- {"label":"§ 117a","id":"NOR40196048","since":"2017-07-01","amended_by":"BGBl. I Nr. 125/2017"} -->
 
 **Feststellung von Versicherungs- und Schwerarbeitszeiten**
 § 117a. (1) Der Versicherungsträger hat die nach den österreichischen Rechtsvorschriften zu berücksichtigenden Versicherungszeiten festzustellen, wenn dies der (die) Versicherte beantragt. Für die Antragstellung ist § 113 Abs. 2 entsprechend anzuwenden.
-(2) Der Versicherungsträger hat die Schwerarbeitszeiten im Sinne des § 298 Abs. 13a dieses Bundesgesetzes und des § 4 Abs. 4 APG festzustellen, wenn die versicherte Person
-- 1. bereits 444 Versicherungsmonate erworben hat und
-- 2. dies frühestens drei Jahre vor Vollendung des Anfallsalters nach § 298 Abs. 12 oder frühestens drei Jahre vor Vollendung des frühestmöglichen Anfallsalters nach § 4 Abs. 3 APG beantragt.
-Abs. 1 zweiter Satz ist anzuwenden.
+(2) Der Versicherungsträger hat die Schwerarbeitszeiten im Sinne des § 298 Abs. 13a dieses Bundesgesetzes und des § 4 Abs. 4 APG festzustellen, wenn die versicherte Person dies frühestens zehn Jahre vor Vollendung des Anfallsalters nach § 298 Abs. 12 dieses Bundesgesetzes oder frühestens zehn Jahre vor Vollendung des frühestmöglichen Anfallsalters nach § 4 Abs. 3 APG beantragt und auf Grund der bisher erworbenen Versicherungsmonate anzunehmen ist, dass die Voraussetzungen nach § 298 Abs. 13a dieses Bundesgesetzes oder nach § 4 Abs. 3 APG vor der Erreichung des Regelpensionsalters erfüllt werden. Abs. 1 zweiter Satz ist anzuwenden.
 
 ## § 117b
 <!-- {"label":"§ 117b","id":"NOR40080774","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
@@ -3069,6 +3069,12 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 
 **Feststellungsbescheid**
 § 194a. Der Versicherungsträger hat in Verwaltungssachen auf Antrag mit Bescheid festzustellen, ob die in § 2 Abs. 1 Z 4 erster Satz genannten Voraussetzungen vorliegen. Dabei darf das Vorliegen der Pflichtversicherung gemäß § 4 Abs. 4 ASVG als Vorfrage nicht beurteilt werden. Der Versicherungsträger hat vielmehr die Einleitung des Verfahrens beim zuständigen Krankenversicherungsträger zu beantragen und das eigene Verfahren bis zur Rechtskraft der Entscheidung im Verwaltungsverfahren auszusetzen (zu unterbrechen). Der zuständige Krankenversicherungsträger hat binnen einem Monat ab Zustellung des Antrages des Versicherungsträgers zu entscheiden, widrigenfalls der Versicherungsträger über die Vorfrage selbst zu entscheiden hat. Die Entscheidung über die Vorfrage ist für den darüber als Hauptfrage zur Entscheidung zuständigen Krankenversicherungträger solange bindend, als er nicht selbst einen Bescheid erläßt (§ 10 Abs. 1a ASVG).
+
+## § 194b
+<!-- {"label":"§ 194b","id":"NOR40196052","since":"2017-07-01","amended_by":"BGBl. I Nr. 125/2017"} -->
+
+**Verfahren zur Klärung der Versicherungszuordnung, Bindungswirkung**
+§ 194b. Der Versicherungsträger hat die §§ 412a bis 412e ASVG sinngemäß anzuwenden. Wird die Pflichtversicherung nach diesem Bundesgesetz vom Krankenversicherungsträger nach dem ASVG und dem Versicherungsträger bejaht (§ 412c Abs. 1 Z 2 ASVG), so hat der Versicherungsträger die Pflichtversicherung nach diesem Bundesgesetz mit Bescheid festzustellen.
 
 ## § 195
 <!-- {"label":"§ 195","id":"NOR40178473","since":"2017-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
@@ -4571,7 +4577,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (4) Abweichend von § 29 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt an die Stelle des ab 1. Jänner 2004 geltenden Prozentsatzes von 203% im Kalenderjahr 2004 der Prozentsatz von 216%.
 
 ## § 298
-<!-- {"label":"§ 298","id":"NOR40137693","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 298","id":"NOR40196050","since":"2017-07-01","amended_by":"BGBl. I Nr. 125/2017"} -->
 
 **Schlussbestimmungen zu Art. 74 Teil 2 des Budgetbegleitgesetzes 2003, BGBl. I Nr. 71**
 § 298. (1) Es treten in Kraft:
@@ -4710,7 +4716,7 @@ monatliche Gesamtbeitragsgrundlagen ersetzt wird und der Divisor 560 durch die u
 dabei gilt § 119 Z 1 mit der Maßgabe, dass Zeiten der freiwilligen Versicherung den Ersatzzeiten vorgehen; weiters sind als Beitragsmonate zu berücksichtigen:
 - – bis zu 60 Ersatzmonate für Zeiten der Kindererziehung (§§ 116a oder 116b dieses Bundesgesetzes oder §§ 227a oder 228a ASVG oder §§ 107a oder 107b BSVG), die sich nicht mit Beitragsmonaten decken,
 - – Ersatzmonate wegen eines Anspruches auf Wochengeld (§ 227 Abs. 1 Z 3 ASVG), die sich nicht mit Ersatzmonaten nach § 227a ASVG oder nach § 228a ASVG decken,
-- – bis zu 30 Ersatzmonate für Zeiten eines Präsenz- oder Zivildienstes (§ 116 Abs. 1 Z 3 dieses Bundesgesetzes oder § 227 Abs. 1 Z 7 und 8 ASVG oder § 107 Abs. 1 Z 3 BSVG),
+- – Ersatzmonate für Zeiten eines Präsenz- oder Zivildienstes (§ 116 Abs. 1 Z 3 dieses Bundesgesetzes oder § 227 Abs. 1 Z 7 und 8 ASVG oder § 107 Abs. 1 Z 3 BSVG),
 - – Ersatzmonate wegen eines Krankengeldbezuges (§ 227 Abs. 1 Z 6 ASVG),
 - – Ersatzmonate nach § 116 Abs. 1 Z 1 dieses Bundesgesetzes und nach § 107 Abs. 1 Z 1 BSVG, wenn für sie ein Beitrag in der Höhe von 22,8 % der dreißigfachen Mindestbeitragsgrundlage nach § 76a Abs. 3 ASVG je Ersatzmonat unter sinngemäßer Anwendung des § 116 Abs. 10 entrichtet wird.
 § 139 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist – abweichend von Abs. 14 erster Satz – so anzuwenden, dass das Ausmaß von 1,78 Steigerungspunkten bis zum Ablauf des Jahres 2007 durch zwei Steigerungspunkte, im Jahr 2008 durch 1,95 Steigerungspunkte, im Jahr 2009 durch 1,90 Steigerungspunkte und im Jahr 2010 durch 1,85 Steigerungspunkte ersetzt wird; Abs. 14 zweiter und dritter Satz sind anzuwenden. § 139 Abs. 4 ist nicht anzuwenden, wenn die Anspruchsvoraussetzungen – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 131 Abs. 1 Z 4) – bis zum Ablauf des 31. Dezember 2013 erfüllt sind. Ab 1. Jänner 2014 ist § 139 Abs. 4 so anzuwenden, dass an die Stelle des Regelpensionsalters das jeweils geltende Anfallsalter für die vorzeitige Alterspension bei langer Versicherungsdauer tritt; Abs. 11 ist entsprechend anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
@@ -4820,7 +4826,7 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 § 305. Die §§ 4 Abs. 1 Z 7 lit. b, 5 Abs. 2, 25 Abs. 6a, 145 Abs. 1 Z 1, 229d sowie 298 Abs. 2 Z 2 und Abs. 9a in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2004 treten mit 1. Juli 2004 in Kraft.
 
 ## § 306
-<!-- {"label":"§ 306","id":"NOR40125253","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 306","id":"NOR40196051","since":"2017-07-01","amended_by":"BGBl. I Nr. 125/2017"} -->
 
 **Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 142/2004 (29. Novelle)**
 § 306. (1) Es treten in Kraft:
@@ -4858,9 +4864,9 @@ erforderlich sind;
 - 4. als Beitragsmonate lediglich Beitragsmonate auf Grund einer Erwerbstätigkeit sowie die im ersten bis dritten Teilstrich des § 298 Abs. 12 genannten Ersatzmonate zu berücksichtigen sind.
 Als Beitragsmonate auf Grund einer Erwerbstätigkeit gelten auch folgende Versicherungsmonate nach § 3 Abs. 1 Z 2 APG:
 - – Versicherungsmonate nach § 8 Abs. 1 Z 2 lit. a ASVG,
-- – bis zu 30 Versicherungsmonate nach § 8 Abs. 1 Z 2 lit. d und e ASVG, § 3 Abs. 3 Z 1 und 2 dieses Bundesgesetzes und § 4a Abs. 1 Z 1 und 2 BSVG,
+- – Versicherungsmonate nach § 8 Abs. 1 Z 2 lit. d und e ASVG, § 3 Abs. 3 Z 1 und 2 dieses Bundesgesetzes und § 4a Abs. 1 Z 1 und 2 BSVG,
 - – bis zu 60 Versicherungsmonate nach § 8 Abs. 1 Z 2 lit. g ASVG, § 3 Abs. 3 Z 4 dieses Bundesgesetzes und § 4a Abs. 1 Z 4 BSVG, die sich nicht mit Zeiten einer Pflichtversicherung in der Pensionsversicherung auf Grund einer Erwerbstätigkeit decken.
-Die Höchstgrenzen von 30 und 60 Versicherungsmonaten dürfen auch bei Vorliegen von entsprechenden Ersatzmonaten nach Z 4 nicht überschritten werden. Für Versicherte nach den Z 1 und 2, die die Leistung nach Vollendung des 62. Lebensjahres beanspruchen, ist anstelle des § 139 Abs. 4 die Bestimmung des § 15 Abs. 4 Z 1 APG anzuwenden. § 139 Abs. 4 bzw. § 15 Abs. 4 Z 1 APG ist für die Zeit nach dem 31. Dezember 2023 so anzuwenden, dass an die Stelle des Regelpensionsalters nach § 130 Abs. 1 die jeweils geltende Altersgrenze nach § 3 des Bundesverfassungsgesetzes über unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialversicherten, BGBl. Nr. 832/1992, tritt.
+Die Höchstgrenze von 60 Versicherungsmonaten darf auch bei Vorliegen von entsprechenden Ersatzmonaten nach Z 4 nicht überschritten werden. Für Versicherte nach den Z 1 und 2, die die Leistung nach Vollendung des 62. Lebensjahres beanspruchen, ist anstelle des § 139 Abs. 4 die Bestimmung des § 15 Abs. 4 Z 1 APG anzuwenden. § 139 Abs. 4 bzw. § 15 Abs. 4 Z 1 APG ist für die Zeit nach dem 31. Dezember 2023 so anzuwenden, dass an die Stelle des Regelpensionsalters nach § 130 Abs. 1 die jeweils geltende Altersgrenze nach § 3 des Bundesverfassungsgesetzes über unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialversicherten, BGBl. Nr. 832/1992, tritt.
 
 ## § 307
 <!-- {"label":"§ 307","id":"NOR40061377","since":"2004-12-31","amended_by":"BGBl. I Nr. 171/2004"} -->
