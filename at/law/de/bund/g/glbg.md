@@ -688,12 +688,6 @@ Für die Regelung der Gleichbehandlung im Arbeitsleben in der Land- und Forstwir
 **Verweisungen**
 § 59. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
-## § 60
-<!-- {"label":"§ 60","id":"NOR40052940","since":"2004-07-01"} -->
-
-**Auflegen des Gesetzes**
-§ 60. Jede/r Arbeitgeber/in hat einen Abdruck dieses Bundesgesetzes im Betrieb an geeigneter, für die Arbeitnehmer/innen leicht zugänglicher Stelle aufzulegen oder den Arbeitnehmer/inne/n mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen.
-
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40052941","since":"2004-07-01"} -->
 
