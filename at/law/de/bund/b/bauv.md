@@ -1657,12 +1657,12 @@ nicht gefährdet werden.
 (3) Werden auf einer Baustelle von einem Arbeitgeber weniger als fünf Arbeitnehmer nicht länger als fünf Tage beschäftigt, finden die §§ 32 bis 41 dieser Verordnung keine Anwendung. Der Arbeitgeber hat jedoch im gebotenem Umfang unter Berücksichtigung der örtlichen Gegebenheiten für notwendige Maßnahmen im Sinn der §§ 32 bis 41 dieser Verordnung zu sorgen.
 
 ## § 159
-<!-- {"label":"§ 159","id":"NOR40161961","since":"2014-05-01","amended_by":"BGBl. II Nr. 77/2014"} -->
+<!-- {"label":"§ 159","id":"NOR40196920","since":"2017-07-01","amended_by":"BGBl. II Nr. 241/2017"} -->
 
 **VI. HAUPTSTÜCK**
 **Schluß- und Übergangsbestimmungen**
 **Auflegen von Vorschriften, Vormerken und Nachweisen**
-§ 159. (1) Der Arbeitgeber hat auf Baustellen einen Abdruck dieser Verordnung sowie eine Abschrift der mit Bescheid vorgeschriebenen Bedingungen und Auflagen sowie der erteilten Aufträge an geeigneter, für die Arbeitnehmer leicht zugänglicher Stelle, wie im Aufenthaltsraum, aufzulegen, sofern er auf dieser Baustelle Arbeitnehmer mehr als fünf Arbeitstage beschäftigt.
+§ 159. (1) Der Arbeitgeber hat auf Baustellen eine Abschrift der mit Bescheid vorgeschriebenen Bedingungen und Auflagen sowie der erteilten Aufträge an geeigneter, für die Arbeitnehmer leicht zugänglicher Stelle, wie im Aufenthaltsraum, aufzulegen, sofern er auf dieser Baustelle Arbeitnehmer mehr als fünf Arbeitstage beschäftigt.
 (2) Die in dieser Verordnung vorgeschriebenen Vormerke über Prüfungen müssen auf der Baustelle zur Einsichtnahme aufliegen.
 (3) Auf der Baustelle müssen weiters zur Einsichtnahme aufliegen:
 - 1. Vormerke über Übungen und Messungen gemäß § 53 Abs. 3,
