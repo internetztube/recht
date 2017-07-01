@@ -1426,7 +1426,7 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 - 2. die Verordnung der Bundesregierung über die gesundheitliche Eignung von Bediensteten für bestimmte Tätigkeiten, BGBl. Nr. 2/1985.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR40179132","since":"2015-12-29","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 104","id":"NOR40206030","since":"2017-07-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Gemeinsame Bestimmungen zu den §§ 93 bis 103**
 § 104. (1) Soweit Bestimmungen der Allgemeinen Arbeitnehmerschutzverordnung (AAV) auf Grund dieses Bundesgesetzes anzuwenden sind, gilt die Maßgabe, daß
@@ -1436,7 +1436,7 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 (2) Der zuständige Leiter der Zentralstelle kann im Einzelfall nach Einholung einer Stellungnahme des örtlich zuständigen Arbeitsinspektorates Ausnahmen von den gemäß den §§ 95, 98, 99 und 101 geltenden Bestimmungen zulassen, wenn
 - 1. diese Ausnahmen aus wichtigen Gründen erforderlich sind und
 - 2. nach den Umständen des Einzelfalls zu erwarten ist, daß die Sicherheit und Gesundheit der Bediensteten durch die Ausnahme nicht beeinträchtigt werden, oder daß durch eine andere vorgesehene Maßnahme zumindest der gleiche Schutz erreicht wird wie bei Einhaltung der betreffenden Bestimmung.
-(3) In jeder Arbeitsstätte ist ein Abdruck der gemäß den §§ 93 bis 102 geltenden Bestimmungen, soweit diese für die Arbeitsstätte anzuwenden sind, an geeigneter, für die Bediensteten leicht zugänglicher Stelle aufzulegen oder den Bediensteten mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen.
+(Anm. Abs. 3 aufgehoben durch Art. 21 Z 16, BGBl. I Nr. 60/2018)
 (4) Tritt eine gemäß den §§ 93 bis 102 geltende Bestimmung durch Inkrafttreten einer Verordnung nach diesem Bundesgesetz außer Kraft, so ist dies in der betreffenden Verordnung festzustellen.
 
 ## § 105
@@ -1446,14 +1446,6 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 **Schlußbestimmungen**
 **Verweisungen**
 § 105. Die in diesem Bundesgesetz enthaltenen Verweisungen auf andere Bundesgesetze gelten als Verweisung auf die jeweils geltende Fassung, soweit in den einzelnen Verweisungen nicht auf eine bestimmte Fassung verwiesen wird.
-
-## § 106
-<!-- {"label":"§ 106","id":"NOR40048821","since":"2004-01-01"} -->
-
-**Auflegen der Vorschriften**
-§ 106. In jeder unter den Geltungsbereich dieses Bundesgesetzes fallenden Dienststelle sind an geeigneter, für die Bediensteten leicht zugänglicher Stelle folgende Vorschriften aufzulegen oder den Bediensteten mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen:
-- 1. das Bundes-Bedienstetenschutzgesetz,
-- 2. die auf Grund des Bundes-Bedienstetenschutzgesetzes erlassenen Verordnungen.
 
 ## § 107
 <!-- {"label":"§ 107","id":"NOR40179133","since":"2015-12-29","amended_by":"BGBl. I Nr. 164/2015"} -->
