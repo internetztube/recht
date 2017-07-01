@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Ziel dieses Gesetzes ist die Finanzierung der Sicherung und Sanierung von Altlasten im Sinne dieses Gesetzes.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40096274","since":"2009-07-01","amended_by":"BGBl. I Nr. 40/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40191902","since":"2017-07-01","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Altlasten sind Altablagerungen und Altstandorte sowie durch diese kontaminierte Böden und Grundwasserkörper, von denen – nach den Ergebnissen einer Gefährdungsabschätzung – erhebliche Gefahren für die Gesundheit des Menschen oder die Umwelt ausgehen. Kontaminationen, die durch Emissionen in die Luft verursacht werden, unterliegen nicht dem Geltungsbereich des Gesetzes.
@@ -36,11 +36,11 @@ language_status: "official"
 (13) Sicherung im Sinne dieses Bundesgesetzes ist das Verhindern von Umweltgefährdungen, insbesondere der Ausbreitung möglicher Emissionen von gesundheits- und umweltgefährdenden Schadstoffen aus Altlasten.
 (14) Sanierung im Sinne dieses Bundesgesetzes ist die Beseitigung der Ursache der Gefährdung sowie die Beseitigung der Kontamination im Umfeld.
 (Anm.: Abs. 15 aufgehoben durch BGBl. I Nr. 40/2008)
-(16) Erdaushub im Sinne dieses Bundesgesetzes ist ein Material mit bodenfremden Bestandteilen, das durch Ausheben oder Abräumen anfällt, sofern der überwiegende Massenanteil Boden oder Erde ist.
-(17) Bodenaushubmaterial im Sinne dieses Bundesgesetzes ist Material, das durch Ausheben oder Abräumen von im Wesentlichen natürlich gewachsenem Boden oder Untergrund – auch nach Umlagerung – anfällt. Der Anteil an bodenfremden Bestandteilen, zB mineralischen Baurestmassen, darf nicht mehr als fünf Volumsprozent betragen und es dürfen auch keine mehr als geringfügigen Verunreinigungen, insbesondere mit organischen Abfällen (Kunststoffe, Holz, Papier usw.), vorliegen; diese bodenfremden Bestandteile müssen bereits vor der Aushub- oder Abräumtätigkeit im Boden oder Untergrund vorhanden sein. Das Bodenaushubmaterial kann von einem oder mehreren Standorten stammen, wenn das Vermischungsverbot eingehalten wird.
+(Anm.: Abs. 16 und 17 aufgehoben durch Art. 7 Z 1, BGBl. I Nr. 58/2017)
+(18) Aushubmaterial im Sinne dieses Bundesgesetzes ist Material, welches durch Ausheben oder Abräumen des Bodens oder des Untergrundes anfällt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40152031","since":"2013-06-21","amended_by":"BGBl. I Nr. 103/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40191903","since":"2017-07-01","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **II. ABSCHNITT**
 **Altlastenbeitrag**
@@ -50,7 +50,7 @@ language_status: "official"
   - a) das Einbringen von Abfällen in einen Deponiekörper, auch wenn damit deponiebautechnische oder andere Zwecke verbunden sind (zB Fahrstraßen, Rand- und Stützwälle, Zwischen- oder Oberflächenabdeckungen einschließlich Methanoxidationsschichten und Rekultivierungsschichten),
   - b) das mehr als einjährige Lagern von Abfällen zur Beseitigung oder das mehr als dreijährige Lagern von Abfällen zur Verwertung,
   - c) das Verfüllen von Geländeunebenheiten (ua. das Verfüllen von Baugruben oder Künetten) oder das Vornehmen von Geländeanpassungen (ua. die Errichtung von Dämmen oder Unterbauten von Straßen, Gleisanlagen oder Fundamenten) oder der Bergversatz mit Abfällen,
-- 2. das Verbrennen von Abfällen in einer Verbrennungs- oder Mitverbrennungsanlage im Sinne der Abfallverbrennungsverordnung, BGBl. II Nr. 389/2002,
+- 2. das Verbrennen von Abfällen in einer Verbrennungs- oder Mitverbrennungsanlage im Sinne der Abfallverbrennungsverordnung, BGBl. II Nr. 389/2002, in der Fassung der Verordnung BGBl. II Nr. 135/2013; nicht als Verbrennung gilt der Einsatz von Ersatzrohstoffen gemäß § 3 Z 20 der Abfallverbrennungsverordnung mit einem Aschegehalt von mindestens 80 Prozent bezogen auf die Trockenmasse,
 - 3. das Verwenden von Abfällen zur Herstellung von Brennstoffprodukten,
 - 3a. das Einbringen von Abfällen, ausgenommen hüttenspezifische Abfälle, in einen Hochofen zur Herstellung von Roheisen oder das Verwenden von Abfällen zur Herstellung von Produkten für das Einbringen in einen Hochofen zur Herstellung von Roheisen, ausgenommen hüttenspezifische Abfälle,
 - 4. das Befördern von Abfällen zu einer Tätigkeit gemäß Z 1 bis 3a außerhalb des Bundesgebietes, auch dann, wenn dieser Tätigkeit ein oder mehrere Behandlungsverfahren vorgeschaltet sind, um die jeweilige beitragspflichtige Tätigkeit zu ermöglichen.
@@ -58,18 +58,23 @@ language_status: "official"
 - 1. Berge (taubes Gestein) und Abraummaterial, die beim Aufsuchen, Gewinnen, Speichern und Aufbereiten mineralischer Rohstoffe anfallen, soweit diese Tätigkeit dem Mineralrohstoffgesetz, BGBl. I Nr. 38/1999, unterliegt; Schlämme und flüssige Rückstände, die bei der Rohstoffgewinnung gemäß Mineralrohstoffgesetz anfallen und wieder in die ursprünglichen Lagerstätten zurückgeführt werden,
 - 2. radioaktive Stoffe gemäß dem Strahlenschutzgesetz, BGBl. Nr. 227/1969,
 - 3. Sprengstoffabfälle aus dem zivilen oder militärischen Bereich,
-- 4. Bodenaushubmaterial, sofern dieses zulässigerweise für eine Tätigkeit gemäß Abs. 1 Z 1 lit. c verwendet wird,
-- 5. Erdaushub, der im Zusammenhang mit einer Baumaßnahme im unbedingt erforderlichen Ausmaß zulässigerweise für eine Tätigkeit gemäß Abs. 1 Z 1 lit. c verwendet wird; weiters Erdaushub, sofern dieser die Grenzwerte für die Annahme von Abfällen auf einer Inertabfalldeponie gemäß Deponieverordnung 2008 (Anhang 1, Tabelle 3 und 4), BGBl. II Nr. 39/2008, oder die Grenzwerte für die Annahme von Abfällen auf einer Baurestmassendeponie gemäß Deponieverordnung 2008 (Anhang 1, Tabelle 5 und 6), BGBl. II Nr. 39/2008, einhält und auf einer dafür genehmigten Deponie abgelagert wird,
-- 6. mineralische Baurestmassen, wie Asphaltgranulat, Betongranulat, Asphalt/Beton-Mischgranulat, Granulat aus natürlichem Gestein, Mischgranulat aus Beton oder Asphalt oder natürlichem Gestein oder gebrochene mineralische Hochbaurestmassen, sofern durch ein Qualitätssicherungssystem gewährleistet wird, dass eine gleichbleibende Qualität gegeben ist, und diese Abfälle im Zusammenhang mit einer Baumaßnahme im unbedingt erforderlichen Ausmaß zulässigerweise für eine Tätigkeit gemäß Abs. 1 Z 1 lit. c verwendet werden,
+- 4. Abfälle, sofern diese im Einklang mit den Vorgaben des Bundes-Abfallwirtschaftsplans gemäß § 8 AWG 2002 für Aushubmaterialien, für eine Tätigkeit gemäß Abs. 1 Z 1 lit. c verwendet werden,
+(Anm.: Z 5 aufgehoben durch Art. 7 Z 5, BGBl. I Nr. 58/2017)
+- 5a. Aushubmaterial, das durch Ausheben oder Abräumen von natürlich gewachsenem Boden oder Untergrund – auch nach Umlagerung oder Behandlung – anfällt und nicht mehr als 30 Volumsprozent an mineralischen bodenfremden Bestandteilen, z. B. mineralischen Baurestmassen, sowie nicht mehr als drei Volumsprozent an organischen bodenfremden Bestandteilen (z. B. Kunststoff, Holz, Papier) enthält, sofern
+  - a) die bodenfremden Bestandteile schon vor der Aushub- oder Abräumtätigkeit im Boden oder Untergrund enthalten waren,
+  - b) das Aushubmaterial entweder die Grenzwerte für die Annahme von Abfällen auf einer Bodenaushubdeponie gemäß Deponieverordnung 2008 (Anhang 1, Tabelle 1 und 2), BGBl. II Nr. 39/2008, in der Fassung der Verordnung BGBl. II Nr. 291/2016 oder die Grenzwerte für die Annahme von Abfällen auf einer Inertabfalldeponie gemäß Deponieverordnung 2008 (Anhang 1, Tabelle 3 und 4), BGBl. II Nr. 39/2008, in der Fassung der Verordnung BGBl. II Nr. 291/2016, oder die Grenzwerte für die Annahme von Abfällen auf einer Baurestmassendeponie gemäß Deponieverordnung 2008 (Anhang 1, Tabelle 5 und 6), BGBl. II Nr. 39/2008, in der Fassung der Verordnung BGBl. II Nr. 291/2016, einhält und
+  - c) dieses auf einer dafür genehmigten Deponie abgelagert wird,
+- 5b. Aushubmaterial von Tunnelbauvorhaben, das nicht mehr als zehn Volumsprozent Spritzbeton und nicht mehr als ein Volumsprozent organische Bestandteile enthält, und Gleisaushubmaterial, das nicht mehr als 20 Volumsprozent Gleisschotter enthält, sofern diese die Grenzwerte für die Annahme von Abfällen auf einer Baurestmassendeponie gemäß Deponieverordnung 2008 (Anhang 1, Tabelle 5 und 6), BGBl. II Nr. 39/2008, in der Fassung der Verordnung BGBl. II Nr. 291/2016, einhalten und auf einer dafür genehmigten Deponie abgelagert werden,
+- 6. Recycling-Baustoffe, die nach den Vorgaben des 3. Abschnitts der Recycling-Baustoffverordnung, BGBl. II Nr. 181/2015, in der Fassung der Verordnung BGBl. II Nr. 290/2016, hergestellt und verwendet werden und im Zusammenhang mit einer Baumaßnahme im unbedingt erforderlichen Ausmaß für eine Tätigkeit gemäß Abs. 1 Z 1 lit. c verwendet werden,
+- 6a. Recycling-Baustoffe, die im Einklang mit den Vorgaben des Bundes-Abfallwirtschaftsplans gemäß § 8 AWG 2002 für Aushubmaterialien hergestellt und verwendet werden und im Zusammenhang mit einer Baumaßnahme im unbedingt erforderlichen Ausmaß für eine Tätigkeit gemäß Abs. 1 Z 1 lit. c verwendet werden,
 - 7. Abfälle mit hohem biogenen Anteil gemäß § 5 Abs. 1 Z 1 des Ökostromgesetzes, BGBl. I Nr. 149/2002, welche für eine Tätigkeit gemäß Abs. 1 Z 2 oder 3 verwendet werden,
-- 8. tierische Nebenprodukte gemäß der Verordnung (EG) Nr. 1774/2002 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte, ABl. Nr. L 273 vom 10.10.2002 S 1, zuletzt geändert durch die Verordnung (EG) Nr. 829/2007, ABl. Nr. L 191 vom 21.07.2007 S 1, welche nach der in Anhang V Kapitel III dieser Verordnung genannten Methode 1 verarbeitet wurden und für eine Tätigkeit gemäß Abs. 1 Z 2 oder 3 verwendet werden,
+- 8. tierische Nebenprodukte gemäß der Verordnung (EG) Nr. 1069/2009 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte und zur Aufhebung der Verordnung (EG) Nr. 1774/2002 (Verordnung über tierische Nebenprodukte), ABl. Nr. L 300 vom 14.11.2009 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 1385/2013, ABl. Nr. L 354 vom 28.12.2013 S. 1, welche nach der in Anhang IV Kapitel III der Verordnung (EU) Nr. 142/2011, ABl. Nr. L 54 vom 25.02.2011 S. 1, genannten Methode 1 verarbeitet wurden und für eine Tätigkeit gemäß Abs. 1 Z 2 oder 3 verwendet werden,
 - 9. nicht gefährliche Schlämme aus Anlagen zur Behandlung von Abwässern, sofern die Schlämme für eine Tätigkeit gemäß Abs. 1 Z 2 oder 3 verwendet werden,
-- 10. Rückstände aus dem Betrieb einer Verbrennungs- oder Mitverbrennungsanlage im Sinne der Abfallverbrennungsverordnung, BGBl. II Nr. 389/2002, sofern diese Rückstände auf einer dafür genehmigten Deponie abgelagert oder zulässigerweise im Bergversatz verwendet werden.
+- 10. Rückstände aus dem Betrieb einer Verbrennungs- oder Mitverbrennungsanlage im Sinne der Abfallverbrennungsverordnung, BGBl. II Nr. 389/2002, in der Fassung der Verordnung BGBl. II Nr. 135/2013, sofern diese Rückstände auf einer dafür genehmigten Deponie abgelagert oder zulässigerweise im Bergversatz verwendet werden.
 - 11. Stahlwerksschlacken (LD-Schlacken, Elektroofenschlacken) und aufbereiteter, qualitätsgesicherter Asphaltaufbruch aus Stahlwerksschlacken, die eine der folgenden Voraussetzungen erfüllen:
-  - a) Stahlwerksschlacken und aufbereiteter Asphaltaufbruch aus Stahlwerksschlacken, die im technisch notwendigen Ausmaß zulässigerweise im Ingenieur- und Straßenbau für die Herstellung einer Tragschicht mit gering durchlässiger Deckschicht verwendet werden, sofern durch ein Qualitätssicherungssystem gewährleistet wird, dass die erforderliche Qualität gegeben ist;
+  - a) Stahlwerksschlacken und aufbereiteter Asphaltaufbruch aus Stahlwerksschlacken, die im technisch notwendigen Ausmaß zulässigerweise im Straßen- oder Ingenieurbau (insbesondere bergbau- und hüttenspezifische Anwendungen, auch unter Verwendung schlackenhaltiger Aushübe) entsprechend qualitätsgesichert verwendet werden;
   - b) Stahlwerksschlacken, die sich für einen Einsatz gemäß lit. a eignen und in ein Monokompartiment oder einen Kompartimentsabschnitt in einer Baurestmassendeponie oder einer Reststoffdeponie eingebracht werden, die im Hinblick auf eine spätere zulässige Verwertung eingerichtet wurden;
   - c) Stahlwerksschlacken, die als qualitätsgesicherte Ersatzrohstoffe für eine andere Verwertung als nach lit. a in ein Monokompartiment oder einen Kompartimentsabschnitt in einer Reststoffdeponie eingebracht werden, die im Hinblick auf eine spätere zulässige Verwertung eingerichtet wurden.
-Wer eine Ausnahme von der Beitragspflicht gemäß diesem Absatz in Anspruch nimmt, hat auf Verlangen dem Zollamt oder im Rahmen eines Feststellungsverfahrens der Behörde (§ 21) nachzuweisen, dass die Voraussetzungen für die Ausnahme vorliegen.
 (2) Von der Beitragspflicht ausgenommen ist
 - 1. das Umlagern von Abfällen innerhalb einer Deponie oder
 - 2. eine beitragspflichtige Tätigkeit, soweit für diese Abfälle bereits ein Altlastenbeitrag entrichtet wurde.
@@ -77,23 +82,26 @@ Wer eine Ausnahme von der Beitragspflicht gemäß diesem Absatz in Anspruch nimm
 (3a) Von der Beitragspflicht ausgenommen ist eine
 - 1. Rekultivierungsschicht oder
 - 2. temporäre Oberflächenabdeckung,
-die den Vorgaben gemäß Anhang 3 der Deponieverordnung 2008, BGBl. II Nr. 39/2008, entspricht. Wer eine Ausnahme von der Beitragspflicht gemäß diesem Absatz in Anspruch nehmen will, hat auf Verlangen dem Zollamt oder im Rahmen eines Feststellungsverfahrens der Behörde (§ 21) nachzuweisen, dass die Voraussetzungen für diese Ausnahme vorliegen.
+die den Vorgaben gemäß Anhang 3 der Deponieverordnung 2008, BGBl. II Nr. 39/2008, in der Fassung der Verordnung BGBl. II Nr. 291/2016, entspricht.
 (3b) Von der Beitragspflicht ausgenommen sind Abfälle aus Abbruchmaßnahmen, die auf einer Inertabfalldeponie abgelagert werden dürfen, wenn
 - 1. die Gemeinde bestätigt, dass
   - a) das abzubrechende Gebäude in den wesentlichen Teilen vor 1955 errichtet wurde,
   - b) der überwiegende Anteil der Abbruchabfälle einer Verwertung zugeführt wurde und
 - 2. die abzulagernde Masse, die von einer Liegenschaft stammt, 200 Tonnen nicht überschreitet und
 - 3. der Abgabenvorteil nachweislich an den Bauherrn weitergegeben wird.
+(3c) Von der Beitragspflicht ausgenommen ist die Verwendung von Recycling-Baustoffen zur Errichtung eines genehmigten Deponiebasisdichtungssystems, eines genehmigten Basisentwässerungssystems oder einer genehmigten Deponieoberflächenabdeckung (oder von Teilen davon), sofern die Recycling-Baustoffe nach den Vorgaben des 3. Abschnitts der Recycling-Baustoffverordnung, BGBl. II Nr. 181/2015, in der Fassung der Verordnung BGBl. II Nr. 290/2016, hergestellt und verwendet werden.
 (4) Von der Beitragspflicht ausgenommen ist das Ablagern gemäß Abs. 1 Z 1, das Verbrennen gemäß Abs. 1 Z 2 und das Befördern gemäß Abs. 1 Z 4 von Abfällen, die nachweislich und unmittelbar durch Katastrophenereignisse, insbesondere durch Hochwasser, Erdrutsche, Vermurungen und Lawinen, angefallen sind. Der Nachweis ist durch eine Bestätigung der Gemeinde, in der das Katastrophenereignis stattgefunden hat, zu erbringen. Aus der Bestätigung muss ersichtlich sein, dass die Abfälle unmittelbar durch Katastrophenereignisse angefallen sind. Sofern der Beitragsschuldner nicht selbst Geschädigter der Katastrophenereignisse ist, gilt die Beitragsfreiheit nur dann, wenn der Abgabenvorteil an den Geschädigten der Katastrophenereignisse weitergegeben wird. Dies ist vom Beitragsschuldner in geeigneter Weise auf Rechnungen, Lieferscheinen oder Wiegezetteln für seine Kunden ersichtlich zu machen. Als Geschädigter im Sinne dieser Bestimmung gilt derjenige, der die Kosten der Behandlung zu tragen hat.
+(5) Wer eine Ausnahme von der Beitragspflicht gemäß den Abs. 1a bis 3c in Anspruch nimmt, hat auf Verlangen dem Zollamt oder im Rahmen eines Feststellungsverfahrens der Behörde (§ 21) nachzuweisen, dass die Voraussetzungen für die Ausnahme vorliegen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40096277","since":"2008-04-01","amended_by":"BGBl. I Nr. 40/2008"} -->
+<!-- {"label":"§ 4","id":"NOR40191904","since":"2017-07-01","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Beitragschuldner**
-§ 4. Beitragsschuldner ist
+§ 4. (1) Beitragsschuldner ist
 - 1. der Inhaber einer im Bundesgebiet gelegenen Anlage, in der eine Tätigkeit gemäß § 3 Abs. 1 Z 1 bis 3a vorgenommen wird,
 - 2. im Fall des Beförderns von gemäß den gemeinschaftsrechtlichen Abfallvorschriften notifizierungspflichtigen Abfällen zu einer Tätigkeit gemäß § 3 Abs. 1 Z 1 bis 3a außerhalb des Bundesgebietes die notifizierungspflichtige Person,
 - 3. in allen übrigen Fällen derjenige, der die beitragspflichtige Tätigkeit veranlasst hat; sofern derjenige, der die beitragspflichtige Tätigkeit veranlasst hat, nicht feststellbar ist, derjenige, der die beitragspflichtige Tätigkeit duldet.
+(2) Abweichend von Abs. 1 ist Beitragsschuldner der Hersteller von Recycling-Baustoffen, wenn feststeht, dass § 3 Abs. 1a Z 6, Z 6a und Abs. 3c nur deshalb nicht zur Anwendung kommen, weil die Recycling-Baustoffe nicht entsprechend den Vorgaben des 3. Abschnitts der Recycling-Baustoffverordnung, BGBl. II Nr. 181/2015, in der Fassung der Verordnung BGBl. II Nr. 290/2016, oder des Bundes-Abfallwirtschaftsplans gemäß § 8 AWG 2002 für Aushubmaterialien hergestellt wurden, sofern dies dem Beitragsschuldner gemäß Abs. 1 nicht bekannt war.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12139558","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -102,35 +110,35 @@ die den Vorgaben gemäß Anhang 3 der Deponieverordnung 2008, BGBl. II Nr. 39/20
 § 5. Die Bemessungsgrundlage ist die Masse des Abfalls entsprechend dem Rohgewicht. Als Rohgewicht gilt das Gewicht des Abfalls mit seinen Verpackungen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40124909","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 6","id":"NOR40191905","since":"2017-07-01","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Höhe des Beitrags**
 § 6. (1) Sofern die folgenden Absätze nicht anderes bestimmen, beträgt der Altlastenbeitrag für beitragspflichtige Tätigkeiten gemäß § 3 Abs. 1 Z 1 bis 4 je angefangene Tonne für
-  - 1. a) Erdaushub oder
-  - b) Baurestmassen oder gleichartige Abfälle aus der Produktion von Baustoffen gemäß Anhang 2 der Deponieverordnung 2008, BGBl. II Nr. 39, in der Fassung der Verordnung BGBl. II Nr. 178/2010, oder
-  - c) sonstige mineralische Abfälle, welche die Grenzwerte für die Annahme von Abfällen auf einer Baurestmassendeponie gemäß Deponieverordnung 2008 (Anhang 1, Tabelle 5 und 6), BGBl. II Nr. 39, in der Fassung der Verordnung BGBl. II Nr. 178/2010, einhalten,
-  - ab 1. Jänner 2008…………………………………………………8,00 Euro
-  - ab 1. Jänner 2012…………………………………………………9,20 Euro,
+  - 1. a) Aushubmaterial oder
+  - b) Baurestmassen oder gleichartige Abfälle aus der Produktion von Baustoffen gemäß Anhang 2 der Deponieverordnung 2008, BGBl. II Nr. 39, in der Fassung der Verordnung BGBl. II Nr. 291/2016, oder
+  - c) sonstige mineralische Abfälle, welche die Grenzwerte für die Annahme von Abfällen auf einer Baurestmassendeponie gemäß Deponieverordnung 2008 (Anhang 1, Tabelle 5 und 6), BGBl. II Nr. 39, in der Fassung der Verordnung BGBl. II Nr. 291/2016, einhalten,
+ab 1. Jänner 2008 8,00 Euro
+ab 1. Jänner 2012 9,20 Euro,
 - 2. alle übrigen Abfälle
-  - ab 1. Jänner 2008…………………………………………………87,00 Euro.
+ab 1. Jänner 2008 87,00 Euro.
 (Anm.: Abs. 2 und 3 aufgehoben durch BGBl. I Nr. 40/2008)
 (4) Werden Abfälle auf einer Deponie abgelagert, beträgt der Altlastenbeitrag je angefangene Tonne für
 - 1. Bodenaushub-, Inertabfall- oder Baurestmassendeponien
-  - ab 1. Jänner 2008…………………………………………………8,00 Euro
-  - ab 1. Jänner 2012…………………………………………………9,20 Euro
+ab 1. Jänner 2008 8,00 Euro
+ab 1. Jänner 2012 9,20 Euro
 - 2. Reststoffdeponien
-  - ab 1. Jänner 2008………………………………………………..18,00 Euro
-  - ab 1. Jänner 2012………………………………………………..20,60 Euro
+ab 1. Jänner 2008 18,00 Euro
+ab 1. Jänner 2012 20,60 Euro
 - 3. Massenabfalldeponien oder Deponien für gefährliche Abfälle
-  - ab 1. Jänner 2008………………………………………………..26,00 Euro
-  - ab 1. Jänner 2012………………………………………………..29,80 Euro.
-Werden Abfälle zur Ablagerung auf einer Deponie außerhalb des Bundesgebietes befördert, sind bei der Beurteilung der Gleichwertigkeit die Kriterien der Deponie(unter)klasse gemäß Deponieverordnung 2008, BGBl. II Nr. 39, in der Fassung der Verordnung BGBl. II Nr. 178/2010, insbesondere die wesentlichen Abfallannahmekriterien und die genehmigten Abfallarten, zu berücksichtigen.
+ab 1. Jänner 2008 26,00 Euro
+ab 1. Jänner 2012 29,80 Euro.
+Werden Abfälle zur Ablagerung auf einer Deponie außerhalb des Bundesgebietes befördert, sind bei der Beurteilung der Gleichwertigkeit die Kriterien der Deponie(unter)klasse gemäß Deponieverordnung 2008, BGBl. II Nr. 39, in der Fassung der Verordnung BGBl. II Nr. 291/2016, insbesondere die wesentlichen Abfallannahmekriterien und die genehmigten Abfallarten, zu berücksichtigen.
 (4a) Der Altlastenbeitrag beträgt für das Verbrennen von Abfällen gemäß § 3 Abs. 1 Z 2, das Herstellen von Brennstoffprodukten aus Abfällen gemäß § 3 Abs. 1 Z 3 oder das Befördern von Abfällen zu einer Tätigkeit gemäß § 3 Abs. 1 Z 2 oder 3 außerhalb des Bundesgebietes je angefangene Tonne
-  - ab 1. Jänner 2006………………………………………………….7,00 Euro
-  - ab 1. Jänner 2012………………………………………………….8,00 Euro.
+ab 1. Jänner 2006 7,00 Euro
+ab 1. Jänner 2012 8,00 Euro.
 (4b) Der Altlastenbeitrag beträgt für eine beitragspflichtige Tätigkeit gemäß § 3 Abs. 1 Z 3a oder für das Befördern von Abfällen zu einer Tätigkeit gemäß § 3 Abs. 1 Z 3a außerhalb des Bundesgebietes je angefangene Tonne
-  - ab 1. Jänner 2008………………………………………………….7,00 Euro
-  - ab 1. Jänner 2012………………………………………………….8,00 Euro.
+ab 1. Jänner 2008 7,00 Euro
+ab 1. Jänner 2012 8,00 Euro.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 142/2000)
 (6) Der Beitragsschuldner hat nachzuweisen, welche Beitragssätze gemäß Abs. 1 und 4 bis 4b zur Anwendung kommen.
 (7) Altlastenbeiträge, die vom Beitragsschuldner seinen Kunden gesondert ausgewiesen weiterverrechnet werden, sind in der Höhe des verrechneten Betrages abzuführen.
@@ -165,18 +173,18 @@ Die Meldung ist im Fall der Z 1 bis spätestens 31. Jänner 2005, im Fall der Z 
 (4) Die Anmeldung hat grundsätzlich elektronisch zu erfolgen. Fehlen die technischen Voraussetzungen zur Übermittlung im elektronischen Weg, hat die Anmeldung papiermäßig zu erfolgen. Sind amtliche Vordrucke oder Muster dafür vorgesehen, so sind diese zu verwenden. Der Bundesminister für Finanzen wird ermächtigt, den Inhalt und das Verfahren der elektronischen Übermittlung der Anmeldung mit Verordnung festzulegen.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40096282","since":"2008-04-01","amended_by":"BGBl. I Nr. 40/2008"} -->
+<!-- {"label":"§ 9a","id":"NOR40191906","since":"2017-07-01","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Datenübermittlung**
 § 9a. (1) Wenn die übrigen mit der Vollziehung dieses Bundesgesetzes betrauten Behörden Verdachtsmomente betreffend die nicht ordnungsgemäße Abgabenführung wahrnehmen, haben sie diese Wahrnehmungen und nach Möglichkeit die entsprechenden Daten betreffend die beitragspflichtigen Mengen, aufgeschlüsselt nach den Beitragssätzen gemäß § 6 Abs. 1 bis 4b, und unter Angabe des Bemessungszeitraumes zum Zweck der Erhebung des Altlastenbeitrages an die zuständigen Zollämter zu übermitteln.
-(2) Die Behörden, die eine Deponie, ein Lager für Abfälle, eine Verbrennungs- oder Mitverbrennungsanlage im Sinne der Abfallverbrennungsverordnung, BGBl. II Nr. 389/2002, eine Anlage zur Herstellung von Brennstoffprodukten aus Abfällen, (Anm. 1) einen Hochofen zur Herstellung von Roheisen, eine Anlage zur Herstellung von Produkten für das Einbringen in einen Hochofen zur Herstellung von Roheisen oder das Verfüllen von Geländeunebenheiten, das Vornehmen von Geländeanpassungen oder den Bergversatz mit Abfällen genehmigen, haben dem zuständigen Zollamt eine Kopie des Bewilligungsbescheides, im Fall der Deponie auch eine Kopie des Überprüfungsbescheides, zu übermitteln.
+(2) Die Behörden, die eine Deponie, ein Lager für Abfälle, eine Verbrennungs- oder Mitverbrennungsanlage im Sinne der Abfallverbrennungsverordnung, BGBl. II Nr. 389/2002, in der Fassung der Verordnung BGBl. II Nr. 135/2013, eine Anlage zur Herstellung von Brennstoffprodukten aus Abfällen, (Anm. 1) einen Hochofen zur Herstellung von Roheisen, eine Anlage zur Herstellung von Produkten für das Einbringen in einen Hochofen zur Herstellung von Roheisen oder das Verfüllen von Geländeunebenheiten, das Vornehmen von Geländeanpassungen oder den Bergversatz mit Abfällen genehmigen, haben dem zuständigen Zollamt eine Kopie des Bewilligungsbescheides, im Fall der Deponie auch eine Kopie des Überprüfungsbescheides, zu übermitteln.
 (3) Das Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat dem Bundesministerium für Finanzen die zum Zweck der Erhebung der Altlastenbeiträge notwendigen Daten
 - 1. der Meldungen gemäß § 21 Abs. 4 AWG 2002 und
 - 2. gemäß dem 7. Abschnitt des AWG 2002 betreffend die Beförderung von Abfällen zu einer Tätigkeit gemäß § 3 Abs. 1 Z 1 bis 3a außerhalb des Bundesgebietes
 zu übermitteln.
 (4) Die Zollbehörden haben den übrigen mit dem Vollzug dieses Bundesgesetzes oder mit dem Vollzug des AWG 2002 betrauten Behörden die für diese Zwecke erforderlichen Daten zu übermitteln, sofern der Verdacht einer Verwaltungsübertretung besteht.
 (_________________
-Z 16a der Novelle BGBl. I Nr. 40/2008 lautet: „Im Art. I § 9a Abs. 2 wird nach der Wortfolge „eine Anlage zur Herstellung von Brennstoffprodukten,“ die Wortfolge „einen Hochofen zur Herstellung von Roheisen, eine Anlage zur Herstellung von Produkten für das Einbringen in einen Hochofen zur Herstellung von Roheisen“ eingefügt ...“. Richtig wäre: „... wird nach der Wortfolge „eine Anlage zur Herstellung von Brennstoffprodukten aus Abfällen,“ ...“.)
+Anm. 1: Z 16a der Novelle BGBl. I Nr. 40/2008 lautet: „Im Art. I § 9a Abs. 2 wird nach der Wortfolge „eine Anlage zur Herstellung von Brennstoffprodukten,“ die Wortfolge „einen Hochofen zur Herstellung von Roheisen, eine Anlage zur Herstellung von Produkten für das Einbringen in einen Hochofen zur Herstellung von Roheisen“ eingefügt ...“. Richtig wäre: „... wird nach der Wortfolge „eine Anlage zur Herstellung von Brennstoffprodukten aus Abfällen,“ ...“.)
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40151777","since":"2014-01-01","amended_by":"BGBl. I Nr. 97/2013"} -->

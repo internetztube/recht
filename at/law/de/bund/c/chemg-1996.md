@@ -638,21 +638,23 @@ Für den Bezug und die Verwendung von Giften im Sinne des § 35 als Weinbehandlu
 § 51. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann unter Bedachtnahme auf den Stand der Wissenschaften und der Technik und auf einschlägige Regelungen der Europäischen Union sowie auf vergleichbare Regelungen anderer Staaten und internationaler Organisationen durch Verordnung solche Anforderungen an die Organisation der Prüfstellen, die Qualifikation des Personals, die Beschaffenheit der Prüfeinrichtungen und die Prüfmethoden festlegen, die die Ermittlung aussagekräftiger und vergleichbarer Daten über die Eigenschaften der zu prüfenden Stoffe, insbesondere im Hinblick auf deren Unbedenklichkeit für die menschliche Gesundheit und die Umwelt, sichern.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40136314","since":"2012-03-01","amended_by":"BGBl. I Nr. 7/2012"} -->
+<!-- {"label":"§ 52","id":"NOR40191832","since":"2017-07-01","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Kontrolle von Prüfstellen**
-§ 52. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat die Prüfstelle im Hinblick darauf zu überprüfen, ob
-- 1. sie den Anforderungen des § 50 und einer gemäß § 51 erlassenen Verordnung entsprechen,
-- 2. sie die in § 50 genannten Prüfungen sachgerecht durchführen und
-- 3. die von ihnen stammenden Prüfnachweise geeignet sind, Aufschluss über die zu prüfenden Gefährlichkeitsmerkmale zu geben.
-(2) Die Kontrolle ist durch Organe des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und die von diesem herangezogenen Sachverständigen durchzuführen. Sie kann insbesondere erfolgen durch
+§ 52. (1) Das Bundesamt für Ernährungssicherheit ist für die behördliche Überwachung der Einhaltung der Grundsätze der Guten Laborpraxis in Prüfstellen, die Prüfungen gemäß § 50 durchführen, zuständig.
+(2) Das Bundesamt für Ernährungssicherheit hat die Prüfstelle im Hinblick darauf zu überprüfen, ob
+- 1. sie den Anforderungen des § 50 und einer gemäß § 51 erlassenen Verordnung entspricht,
+- 2. sie die in § 50 genannten Prüfungen sachgerecht durchführt und
+- 3. die von ihr stammenden Prüfnachweise geeignet sind, Aufschluss über die zu prüfenden Gefährlichkeitsmerkmale zu geben.
+(3) Die Kontrolle ist durch das Bundesamt für Ernährungssicherheit oder der von diesem herangezogenen Sachverständigen durchzuführen. Sie kann insbesondere erfolgen durch
 - 1. Besichtigung der Prüfstelle und ihrer Einrichtungen;
-- 2. Einsichtnahme in nach einer Verordnung gemäß § 51 zu führende Aufzeichnungen;
+- 2. Einsichtnahme in nach einer Verordnung gemäß § 51 zu führenden Aufzeichnungen;
 - 3. Entnahme von Materialien, Stoffen oder Gemischen.
-Die Bestimmungen der §§ 58 Abs. 2 und 4, 61, 62 und 63 sind sinngemäß anzuwenden.
-(3) Hat die Kontrolle ergeben, daß die Prüfstelle den Anforderungen gemäß § 50 und einer gemäß § 51 erlassenen Verordnung entspricht, so hat dies der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft der Prüfstelle über deren Antrag zu bescheinigen.
-(4) Hat eine spätere Kontrolle ergeben, daß die Prüfstelle den Anforderungen gemäß § 50 und einer gemäß § 51 erlassenen Verordnung nicht mehr entspricht, so ist eine nach Abs. 3 ausgestellte Bescheinigung mit Bescheid des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu entziehen.
-(5) Sofern dies im Hinblick auf die wechselseitige Anerkennung von Prüfungen und auf einschlägige Regelungen der EU sowie auf vergleichbare Regelungen anderer Staaten und internationaler Organisationen erforderlich ist, hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit Verordnung nähere Vorschriften über die Qualifikation der Kontrollorgane, die Kontrollprogramme sowie Art und Umfang der Kontrollen zu erlassen.
+Die Bestimmungen der §§ 58 Abs. 2 und 4, 61, 62, 63 und 66 sind sinngemäß anzuwenden.
+(4) Hat die Kontrolle ergeben, dass die Prüfstelle den Anforderungen gemäß § 50 und einer gemäß § 51 erlassenen Verordnung entspricht, so hat dies das Bundesamt für Ernährungssicherheit der Prüfstelle über deren Antrag zu bescheinigen.
+(5) Hat eine spätere Kontrolle ergeben, dass die Prüfstelle den Anforderungen gemäß § 50 und einer gemäß § 51 erlassenen Verordnung nicht mehr entspricht, so ist eine nach Abs. 4 ausgestellte Bescheinigung mit Bescheid des Bundesamtes für Ernährungssicherheit zu entziehen.
+(6) Sofern dies im Hinblick auf die wechselseitige Anerkennung von Prüfungen und auf einschlägige Regelungen der EU sowie auf vergleichbare Regelungen anderer Staaten und internationaler Organisationen erforderlich ist, hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit Verordnung nähere Vorschriften über die Qualifikation der Kontrollorgane, die Kontrollprogramme sowie Art und Umfang der Kontrollen zu erlassen.
+(7) Die vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ausgestellten Bescheinigungen, dass die Prüfstelle den Anforderungen gemäß § 50 und einer gemäß § 51 erlassenen Verordnung entspricht, bleiben solange in Wirksamkeit bis das Bundesamt für Ernährungssicherheit eine entsprechende neue Bescheinigung gemäß Abs. 4 für die Prüfstelle ausgestellt oder diese Bescheinigung gemäß Abs. 5 entzogen hat.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40136315","since":"2012-02-15","amended_by":"BGBl. I Nr. 7/2012"} -->
@@ -788,13 +790,12 @@ Die Bestimmungen der §§ 58 Abs. 2 und 4, 61, 62 und 63 sind sinngemäß anzuwe
 § 65. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft oder der Landeshauptmann können, sofern sie zur Überwachung von Vorschriften dieses Bundesgesetzes und der darauf basierenden Verwaltungsakte oder zur Durchführung von Maßnahmen, die auf Grund dieses Bundesgesetzes oder darauf basierender Verordnungen vorzunehmen sind, in erster Instanz zuständig sind, im Interesse der Zweckmäßigkeit, Raschheit und Einfachheit des Verfahrens generell oder im Einzelfall mit bestimmten Überwachungsaufgaben oder mit der Durchführung bestimmter Maßnahmen nachgeordnete Behörden ganz oder teilweise betrauen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40136324","since":"2012-03-01","amended_by":"BGBl. I Nr. 7/2012"} -->
+<!-- {"label":"§ 66","id":"NOR40191833","since":"2017-07-01","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Gebührentarif**
-§ 66. (1) Gebühren sind vom Rechtsträger einer Prüfstelle für die Ausstellung der Bescheinigung zu entrichten, dass die Prüfstelle den Anforderungen gemäß § 50 und einer gemäß § 51 erlassenen Verordnung entspricht.
-(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat die Höhe der Gebühren entsprechend den erfahrungsgemäß im Durchschnitt erwachsenen Kosten der Kontrolle einer Prüfstelle mit Verordnung in einem Tarif festzusetzen.
-(3) Die Gebühren sind vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit Bescheid vorzuschreiben.
-(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 98/2004)
+§ 66. (1) Gebühren sind vom Rechtsträger einer Prüfstelle für die Ausstellung der Bescheinigung zu entrichten, dass die Prüfstelle den Anforderungen gemäß § 50 und einer gemäß § 51 erlassenen Verordnung entspricht (§ 52 Abs. 4); solche Gebühren sind auch dann zu entrichten, wenn die Kontrolle einer Prüfstelle ergeben hat, dass sie den Anforderungen gemäß § 50 und einer gemäß § 51 erlassenen Verordnung nicht mehr entspricht (§ 52 Abs. 5).
+(2) Das Bundesamt für Ernährungssicherheit hat die Höhe der Gebühren entsprechend den erfahrungsgemäß im Durchschnitt erwachsenen Kosten der Kontrolle einer Prüfstelle mit Verordnung in einem Tarif festzusetzen.
+(3) Die Gebühren sind vom Bundesamt für Ernährungssicherheit mit Bescheid vorzuschreiben.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40173841","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
@@ -988,7 +989,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 § 77a. Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits ab dem auf die Kundmachung der durchzuführenden Gesetzesbestimmung folgenden Tag erlassen werden; sie dürfen jedoch nicht früher als die betreffende Gesetzesbestimmung in Kraft treten.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40173852","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
+<!-- {"label":"§ 78","id":"NOR40191835","since":"2017-07-01","amended_by":"BGBl. I Nr. 58/2017"} -->
 
 **Vollziehungsklausel**
 § 78. (1) Mit der Vollziehung dieses Bundesgesetzes, der REACH-V, der CLP-V und der sonstigen in § 5 Abs. 1 genannten Verordnungen (EG) sowie der zu diesen Verordnungen (EG) ergangenen Durchführungsrechtsakte der Europäischen Union ist, soweit Abs. 4, 5, 7 und 8 nichts anderes bestimmen, der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
@@ -1022,7 +1023,8 @@ das Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentensch
 - 2a. gemäß § 42 Abs. 11 und
 - 3. gemäß § 45 Abs. 4
 das Einvernehmen mit dem Bundesminister für Gesundheit herzustellen.
-(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat bei der Erlassung von Verordnungen gemäß § 60 Abs. 1 und 2 und § 66 Abs. 2 das Einvernehmen mit dem Bundesminister für Finanzen herzustellen.
+(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat bei der Erlassung von Verordnungen gemäß § 60 Abs. 1 und 2 das Einvernehmen mit dem Bundesminister für Finanzen herzustellen.
+(3a) Das Bundesamt für Ernährungssicherheit hat bei Erlassung einer Verordnung gemäß § 66 Abs. 2 das Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und dem Bundesminister für Finanzen herzustellen.
 (4) Mit der Vollziehung des § 20 Abs. 3 und mit der Vollziehung der REACH-V im Zusammenhang mit dem Aufsuchen und Gewinnen von mineralischen Rohstoffen und mit dem Aufbereiten von mineralischen Rohstoffen ohne die Anwendung chemischer Verfahren in Anlagen, die dem Mineralrohstoffgesetz unterliegen, ist der Bundesminister für Wissenschaft, Forschung und Wirtschaft betraut.
 (5) Mit der Vollziehung des § 62 Abs. 2 und des § 67 Abs. 8 ist, soweit es die Mitwirkung von Organen des öffentlichen Sicherheitsdienstes betrifft, der Bundesminister für Inneres betraut.
 (6) Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 des Bundes-Verfassungsgesetzes ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
