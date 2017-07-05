@@ -96,12 +96,12 @@ language_status: "official"
 (4) An Kollegs für wirtschaftliche Berufe, ausgenommen die Fachrichtung „Kommunikations- und Mediendesign“, beginnen die Hauptferien für Studierende des 2. Semesters am 1. Juni.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40061157","since":"2007-09-01","amended_by":"BGBl. II Nr. 519/2004"} -->
+<!-- {"label":"§ 10","id":"NOR40194202","since":"2017-07-05","amended_by":"BGBl. II Nr. 178/2017"} -->
 
 **Sonderbestimmungen für die höheren land- und forstwirtschaftlichen Lehranstalten**
 § 10. (1) Für die höheren land- und forstwirtschaftlichen Lehranstalten gelten hinsichtlich des Schuljahres folgende Sonderbestimmungen:
 - 1. Für die Schüler der II. Jahrgänge endet das Unterrichtsjahr in den Fachrichtungen „Garten- und Landschaftsgestaltung“ und „Gartenbau“ zwei Wochen vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
-- 2. Für die Schüler der II. Jahrgänge der vierjährigen Sonderformen endet das Unterrichtsjahr vier Wochen vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
+(Anm.: Z 2 aufgehoben durch BGBl. II Nr. 178/2017)
 - 3. Für die Schüler der III. Jahrgänge endet das Unterrichtsjahr in den Fachrichtungen
   - a) „Landwirtschaft“, „Landtechnik“ und „Lebensmittel- und Biotechnologie“ vier Wochen,
   - b) „Wein- und Obstbau“ und „Land- und Ernährungswirtschaft“ fünf Wochen sowie
@@ -131,7 +131,7 @@ vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 § 11. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40191924","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
+<!-- {"label":"§ 12","id":"NOR40194203","since":"2017-07-05","amended_by":"BGBl. II Nr. 178/2017"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
@@ -157,3 +157,7 @@ vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 - 6. § 9 Abs. 2 und 3 tritt hinsichtlich der III. Jahrgänge mit 1. September 2018 und hinsichtlich der IV. Jahrgänge mit 1. September 2019 in Kraft;
 - 7. § 9 Abs. 4 tritt mit 1. Februar 2017 in Kraft.
 (9) § 1 Abs. 1 Z 10, die Überschrift des § 6, die Überschrift des § 10a, § 10a Abs. 1, § 11 samt Überschrift sowie die Überschrift des § 12 in der Fassung der Verordnung BGBl. II Nr. 90/2017 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(10) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 178/2017 treten wie folgt in Kraft:
+- 1. § 10 Abs. 1 Z 3 tritt mit 1. September 2018 in Kraft;
+- 2. § 10 Abs. 1 Z 4 tritt mit 1. September 2019 in Kraft.
+§ 10 Abs. 1 Z 2 tritt mit Ablauf des Tages der Kundmachung der genannten Verordnung außer Kraft.
