@@ -2523,7 +2523,7 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 115/2015)
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR40185956","since":"2017-01-13","amended_by":"BGBl. I Nr. 73/2016"} -->
+<!-- {"label":"§ 190","id":"NOR40185957","since":"2017-07-13","amended_by":"BGBl. I Nr. 73/2016"} -->
 
 **Verwaltungsstrafen**
 § 190. (1) Wer
@@ -2549,7 +2549,7 @@ begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldst
 - 12. gegen die von der FMA bewilligten Fondsbestimmungen verstößt;
 - 13. gegen eine gemäß diesem Bundesgesetz von der FMA erlassene Verordnung verstößt;
 - 14. gegen Art. 13 der Verordnung (EU) 2015/2365 über die Transparenz von Wertpapierfinanzierungsgeschäften und der Weiterverwendung sowie zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 337 vom 23.12.2015 S. 1, verstößt;
-(Anm.: Z 15 tritt mit 13.7.2017 in Kraft).
+- 15. gegen Art. 14 der Verordnung (EU) 2015/2365 verstößt,
 begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen.
 (2a) Wer als Verantwortlicher (§ 9 VStG) einer Kapitalanlagegesellschaft oder einer Verwaltungsgesellschaft die Konzessionserteilung nach § 5 Abs. 1 durch unrichtige Angaben oder durch täuschende Handlungen herbeigeführt oder anderweitig erschlichen hat, begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu fünf Millionen Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
 (3) Wer als Verantwortlicher (§ 9 VStG) einer Verwaltungsgesellschaft aus einem anderen Mitgliedstaat gemäß § 36
