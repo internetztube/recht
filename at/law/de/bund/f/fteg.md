@@ -27,14 +27,15 @@ language_status: "official"
 § 2. Die Stiftung dient ausschließlich gemeinnützigen Zwecken. Aufgabe der Stiftung ist die Förderung von Forschung, Technologie und Entwicklung in Österreich, insbesondere langfristig verwertbarer, interdisziplinärer Forschungsmaßnahmen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40173978","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40194654","since":"2017-07-15","amended_by":"BGBl. I Nr. 81/2017"} -->
 
 **Begünstigte**
 § 3. (1) Die Fördermittel der Stiftung sind nach Maßgabe der Beschlüsse des Stiftungsrats gemäß § 11 Abs. 1 Z 1 an vom Bund getragene Fördereinrichtungen auszuschütten.
 (2) Die Fördermittel gemäß § 4 Abs. 6 des Österreich-Fonds nach Abzug der Länder- und Gemeindeanteile sollen für den Zeitraum seines Bestehens 2016-2020 für die Förderung im Bereich der Grundlagenforschung sowie für Förderung der angewandten Forschung und der Technologie- und Innovationsentwicklung verwendet werden.
+(3) Die Fördermittel gemäß § 4 Abs. 7 sollen für einen Zeitraum von drei Jahren gewährt werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40173979","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"§ 4","id":"NOR40194655","since":"2017-07-15","amended_by":"BGBl. I Nr. 81/2017"} -->
 
 **Stiftungsvermögen und Fördermittelaufbringung**
 § 4. (1) Die Stiftung hat ein Stiftungskapital von einer Million Euro, welches ertragbringend anzulegen ist. Als Fördermittel sind die Erträgnisse aus dem Stiftungskapital vorbehaltlich des § 13 Abs. 1 und die Dotierungen gemäß Abs. 2 und 3 an die Begünstigten gemäß § 3 auszuschütten.
@@ -47,8 +48,10 @@ zu dotieren.
 (5) Die Oesterreichische Nationalbank wird ermächtigt,
 - 1. Rücklagen des Allgemeinen Reservefonds sowie der freien Reserve in Höhe von 1,5 Milliarden Euro aufzulösen und direkt einem gesonderten Rechnungskreis des bei der Oesterreichischen Nationalbank eingerichteten Fonds zur Förderung der Forschungs- und Lehraufgaben der Wissenschaft zu widmen sowie
 - 2. 75 Millionen Euro jährlich an die Stiftung auszuschütten.
+- 3. Die Oesterreichische Nationalbank ist über Ziffer 1 und 2 hinaus berechtigt, im eigenen Namen der FTE-Nationalstiftung zu Lasten des gemäß § 69 Abs. 3 NBG dem Bund zustehenden 90 vHAnteiles am Reingewinn einen weiteren Betrag zu überweisen, wobei diese Zahlung unter Einrechnung der Ausschüttung gemäß Ziffer 2 den Betrag von 100 Millionen Euro pro Kalenderjahr nicht übersteigen darf. Der Betrag gemäß § 4 Abs. 7 ist auf den Betrag von 100 Millionen Euro anzurechnen.
 (6) Die Stiftung ist mit dem Betrag der Mehreinzahlungen aus dem erhöhten Steuersatz von 55% gemäß § 33 Abs. 1 des Einkommensteuergesetzes 1988 – EStG 1988, BGBl. Nr. 400/1988, in Verbindung mit § 9 Abs. 2 Z 4 des Finanzausgleichsgesetzes 2008 – FAG 2008, BGBl. I Nr. 103/2007, (Österreich-Fonds nach Abzug der Mittel für die Länder und Gemeinden) zu dotieren. Diese Dotierung ist befristet mit dem Zeitraum und jenen Mitteln, für den der erhöhte Steuersatz gemäß § 33 EStG 1988 eingehoben wird bzw. die Mittel aus dem erhöhten Steuersatz zur Verfügung stehen.
 Eine Änderung des FAG 2008 wird bei der Mittelaufteilung (Bund/Länder/Gemeinden) ab 2016 entsprechend berücksichtigt.
+(7) Die Stiftung ist mit einem Betrag in Höhe von 100 Millionen Euro aus Einzahlungen aus dem Stabilitätsabgabegesetz, BGBl. I Nr. 111/2010 in der Fassung BGBl. I Nr. 117/2016, zu dotieren. Diese Dotierung ist auf drei Jahre und mit einem Betrag von 33,33 Millionen Euro pro Jahr befristet.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40048171","since":"2003-12-31"} -->
@@ -156,11 +159,11 @@ Im Fall der Z 2 und 3 ist vom jeweiligen Bestellungsberechtigten unverzüglich e
 § 14. Die Mitglieder des Stiftungsvorstands und Stiftungsrats sowie alle sonst für die Stiftung tätigen Personen sind über alle ihnen ausschließlich aus ihrer Tätigkeit oder Funktion bekannt gewordenen vertraulichen Tatsachen zur Verschwiegenheit verpflichtet, soweit nicht auf Grund von Auskunftspflichten im Rahmen eines Bundesgesetzes über diese Tatsachen Auskunft zu erteilen ist. Diese Verschwiegenheitspflicht besteht auch nach dem Ausscheiden aus Organfunktionen sowie nach Beendigung der sonstigen Tätigkeit für die Stiftung weiter.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40048181","since":"2003-12-31"} -->
+<!-- {"label":"§ 15","id":"NOR40194656","since":"2017-07-15","amended_by":"BGBl. I Nr. 81/2017"} -->
 
 **Rechnungslegung**
 § 15. (1) Der Stiftungsvorstand hat für das vergangene Geschäftsjahr den Jahresabschluss in Form der Jahresbilanz und der Gewinn- und Verlustrechnung samt Anhang und einen Lagebericht unter Beachtung der Fristen gemäß Abs. 3 aufzustellen. Im Übrigen sind die Bestimmungen des dritten Buches des Handelsgesetzbuches – HGB, DRGBl. 1897 S 219, auf den Jahresabschluss anzuwenden, sofern in diesem Bundesgesetz nichts anderes bestimmt ist. Im Lagebericht ist auch auf die Erfüllung des Stiftungszwecks einzugehen.
-(2) Der Jahresabschluss und der Lagebericht sind von einem Wirtschaftsprüfer oder einer Wirtschaftsprüfungsgesellschaft als Stiftungsprüfer zu prüfen. Der Stiftungsprüfer ist vom Stiftungsrat zu bestellen. § 273 HGB ist anzuwenden.
+(2) Der Jahresabschluss und der Lagebericht sind von einem Wirtschaftsprüfer oder einer Wirtschaftsprüfungsgesellschaft als Stiftungsprüfer zu prüfen. § 273 UGB ist mit Ausnahme von Abs. 3 anzuwenden. Das URG ist nicht anzuwenden.
 (3) Der geprüfte Jahresabschluss samt Lagebericht ist vom Stiftungsvorstand dem Stiftungsrat innerhalb von fünf Monaten nach Ablauf des vorangegangenen Geschäftsjahres zur Genehmigung vorzulegen. Die Beschlussfassung des Stiftungsrats über die Genehmigung des Jahresabschlusses samt Lagebericht hat so rechtzeitig zu erfolgen, dass der Stiftungsvorstand den Jahresabschluss samt Lagebericht dem Bundesminister für Finanzen und dem Bundesminister für Wirtschaft und Arbeit innerhalb von sechs Monaten nach Ablauf des vorangegangenen Geschäftsjahres übermitteln kann.
 (4) Der Stiftungsrat hat die Mitglieder des Stiftungsvorstands zu entlasten, wenn der Jahresabschluss und der Lagebericht genehmigt wurden, die Geschäftsführung im abgelaufenen Geschäftsjahr jeweils ordnungsgemäß erfolgt ist und der Entlastung keine im abgelaufenen Geschäftsjahr gesetzte grobe Pflichtverletzung entgegensteht.
 (5) Das Geschäftsjahr der Stiftung ist das Kalenderjahr. Das erste Geschäftsjahr der Stiftung beginnt mit der Errichtung der Stiftung und endet am 31. Dezember desselben Jahres.
@@ -190,10 +193,12 @@ Im Fall der Z 2 und 3 ist vom jeweiligen Bestellungsberechtigten unverzüglich e
 § 19. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher oder weiblicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40048186","since":"2003-12-31"} -->
+<!-- {"label":"§ 20","id":"NOR40194657","since":"2017-07-15","amended_by":"BGBl. I Nr. 81/2017"} -->
 
 **In-Kraft-Treten**
-§ 20. § 4 Abs. 5 tritt mit 1. Dezember 2003 in Kraft. Die übrigen Bestimmungen dieses Bundesgesetzes treten mit 31. Dezember 2003 in Kraft.
+§ 20. (1) § 4 Abs. 5 tritt mit 1. Dezember 2003 in Kraft. Die übrigen Bestimmungen dieses Bundesgesetzes treten mit 31. Dezember 2003 in Kraft.
+(2) § 4 Abs. 5 Z 3 gilt befristet auf die Dauer von drei Jahren von 2018 bis 2020.
+(3) Überwiesene Beträge gemäß § 4 Abs. 5 Z 3 mindern die gemäß § 72 Abs. 1 des Nationalbankgesetzes 1984 – NBG in der Fassung BGBl I Nr. 159/2015 berechnete Körperschaftsteuerbemessungsgrundlage der Oesterreichische Nationalbank für die Veranlagungszeiträume 2018 bis 2020.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40048187","since":"2003-12-31"} -->
