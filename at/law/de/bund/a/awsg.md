@@ -223,21 +223,23 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 (3) Mit dem In-Kraft-Treten dieses Bundesgesetzes BGBl. I Nr. 36/2007 ist unverzüglich eine Neubestellung des Aufsichtsrates gem. § 3 Abs. 1 Austria Wirtschaftsservice-Gesetz vorzunehmen, wobei die Mitglieder des bestehenden Aufsichtsrates gleichzeitig aus ihrem Amt scheiden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40163090","since":"2014-07-10","amended_by":"BGBl. I Nr. 46/2014"} -->
+<!-- {"label":"§ 13","id":"NOR40194664","since":"2017-07-15","amended_by":"BGBl. I Nr. 83/2017"} -->
 
 **In-Kraft-Treten und Vollziehung**
 § 13. (1) Dieses Bundesgesetz tritt mit dem Tag nach seiner Kundmachung in Kraft.
 (2) § 1 Abs. 11, § 2 Abs. 2 lit. g bis j und § 9 Abs. 2 und Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2008 treten mit 31. Oktober 2008 in Kraft.
 (3) § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 tritt mit 1. Jänner 2015 in Kraft.
+(4) Die §§ 10b bis 10g in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2017 treten mit 1. Juli 2017 in Kraft und mit 31. Dezember 2023 außer Kraft.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40088313","since":"2007-06-30","amended_by":"BGBl. I Nr. 36/2007"} -->
+<!-- {"label":"§ 14","id":"NOR40194665","since":"2017-07-15","amended_by":"BGBl. I Nr. 83/2017"} -->
 
 § 14. Mit der Vollziehung des Bundesgesetzes sind betraut:
 - 1. hinsichtlich der §§ 7 und 8 der Bundesminister für Wirtschaft und Arbeit;
 - 2. hinsichtlich des § 9 der Bundesminister für Finanzen;
 - 3. hinsichtlich des § 2 Abs. 2 lit. a und des § 5 Abs. 1 der Bundesminister für Wirtschaft und Arbeit, der Bundesminister für Verkehr, Innovation und Technologie und der Bundesminister für Finanzen;
 - 4. im Übrigen der Bundesminister für Wirtschaft und Arbeit und der Bundesminister für Verkehr, Innovation und Technologie.
+- 5. Mit der Vollziehung des § 10b ist der Bundesminister für Wissenschaft, Forschung und Wirtschaft, mit der Vollziehung des § 10d sowie § 10e Abs. 3 ist der Bundesminister für Finanzen und mit der Vollziehung des § 10c und § 10e Abs. 1 und 2 ist der Bundesminister für Arbeit, Soziales und Konsumentenschutz, mit der Vollziehung des § 10f und § 10g sind der Bundesminister für Wissenschaft, Forschung und Wirtschaft, der Bundesminister für Finanzen und der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40034385","since":"2002-08-14"} -->
