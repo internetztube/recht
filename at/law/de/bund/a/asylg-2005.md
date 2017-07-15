@@ -847,7 +847,7 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 (Anm.: lit. b aufgehoben durch BGBl. I Nr. 87/2012)
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40193314","since":"2017-06-09","amended_by":"BGBl. I Nr. 68/2017"} -->
+<!-- {"label":"§ 73","id":"NOR40194520","since":"2017-07-15","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Zeitlicher Geltungsbereich**
 § 73. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
@@ -867,6 +867,8 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 (15) Die §§ 2 Abs. 1 Z 15, 3 Abs. 4 bis 4b, 7 Abs. 2a, 17 Abs. 6, 19 Abs. 6, 22 Abs. 1, 33 Abs. 2, 35 Abs. 1 bis 4, die Überschrift des 6. Hauptstückes, § 51a samt Überschrift, § 67 samt Überschrift, §§ 68 Abs. 1, 72 Z 4 und 5, 75 Abs. 24 bis 26 sowie die Einträge im Inhaltsverzeichnis zur Überschrift des 6. Hauptstückes und zu §§ 51a und 67 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2016 treten mit 1. Juni 2016 in Kraft. § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2016 tritt mit Ablauf des 31. Mai 2018 außer Kraft. Der 5. Abschnitt des 4. Hauptstückes samt Überschrift und der Eintrag im Inhaltsverzeichnis zum 5. Abschnitt des 4. Hauptstückes in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2016 treten mit Ablauf des auf die Kundmachung des Bundesgesetzes BGBl. I Nr. 24/2016 folgenden Tages in Kraft.
 (16) Die §§ 55 Abs. 1 Z 2, 56 Abs. 1 Z 3 und 59 Abs. 4 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2017 treten mit 1. Oktober 2017 in Kraft.
 (17) § 68 Abs. 1, 1a und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2017 tritt mit 1. Jänner 2018 in Kraft.
+(18) Die §§ 2 Abs. 1 Z 22, 4a, 7 Abs. 2, 8 Abs. 3a, 9 Abs. 2, 10 Abs. 1, 12a Abs. 1 Z 3 und Abs. 3 Z 2, 15 Abs. 1 Z 3, 15b und 15c samt Überschriften, 34 Abs. 2, 3 und 6 Z 2 und 3, 35 Abs. 3 und 5, 58 Abs. 14, 60 Abs. 3 Z 1, 72 Z 5 und Z 7 lit. a sowie die Einträge im Inhaltsverzeichnis zu §§ 15b und 15c in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2017 treten mit 1. November 2017 in Kraft.
+(19) Die Anordnungen des Bundesgesetzes BGBl. I Nr. 84/2017 sind so zu verstehen, dass sie sich auf jene Fassung der Bestimmungen dieses Bundesgesetzes beziehen, die sie durch das Bundesgesetz, mit dem ein Integrationsgesetz und ein Anti-Gesichtsverhüllungsgesetz erlassen sowie das Niederlassungs- und Aufenthaltsgesetz, das Asylgesetz 2005, das Fremdenpolizeigesetz 2005, das Staatsbürgerschaftsgesetz 1985 und die Straßenverkehrsordnung 1960 geändert werden, BGBl. I Nr. 68/2017, erhalten.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40067776","since":"2006-01-01"} -->
