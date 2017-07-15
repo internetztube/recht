@@ -219,6 +219,11 @@ language_status: "official"
 § 17b. (1) Die Vereinigung Österreichischer Revisionsverbände hat mit Verordnung Berufsgrundsätze aufzustellen, die zumindest die Funktion der Revisoren für das öffentliche Interesse, ihre Integrität und Unparteilichkeit, ihre Weiterbildungsverpflichtung sowie ihre Fachkompetenz und Sorgfalt zum Gegenstand haben.
 (2) Diese Verordnung ist nach Zustimmung des Bundesministers für Wirtschaft und Arbeit in einer bei der Vereinigung Österreichischer Revisionsverbände und bei sämtlichen Revisionsverbänden während der Bürozeiten zur Einsicht aufliegenden Druckschrift und im Internet auf der Website der Vereinigung österreichischer Revisionsverbände kundzumachen. Die im Internet kundgemachten Inhalte müssen jederzeit ohne Identitätsnachweis und gebührenfrei zugänglich sein und in ihrer kundgemachten Form vollständig und auf Dauer ermittelt werden können.
 
+## Art. 1 § 17c
+<!-- {"label":"Art. 1 § 17c","id":"NOR40194653","since":"2017-07-15","amended_by":"BGBl. I Nr. 80/2017"} -->
+
+§ 17c. Die Vereinigung Österreichischer Revisionsverbände hat mit Verordnung Regeln zur internen Organisation des Prüfbetriebs von Revisionsverbänden gemäß internationalen Standards und europarechtlichen Vorgaben zu erlassen. Für diese Verordnung gilt § 17b Abs. 2 entsprechend.
+
 ## Art. 1 § 18
 <!-- {"label":"Art. 1 § 18","id":"NOR40098245","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
 
