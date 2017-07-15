@@ -1088,7 +1088,7 @@ Dem Antrag ist ein Gutachten der Österreichischen Forschungsförderungsgesellsc
 in Kenntnis zu setzen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40193324","since":"2017-06-09","amended_by":"BGBl. I Nr. 68/2017"} -->
+<!-- {"label":"§ 77","id":"NOR40194904","since":"2017-07-15","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **3. TEIL**
 **STRAF-, SCHLUSS- UND ÜBERGANGSBESTIMMUNGEN**
@@ -1096,7 +1096,7 @@ in Kenntnis zu setzen.
 § 77. (1) Wer
 - 1. eine Änderung des Aufenthaltszweckes während der Gültigkeit des Aufenthaltstitels der Behörde nicht ohne unnötigen Aufschub bekannt gibt (§ 26) oder Handlungen setzt, die vom Zweckumfang nicht erfasst sind (§ 8 Abs. 4);
 - 2. ein ungültiges, gegenstandsloses oder erloschenes Dokument nicht bei der Behörde abgibt;
-(Anm.: Z 3 aufgehoben durch Art. 3 Z 10, BGBl. I Nr. 68/2017)
+- 3. zur Erfüllung des Moduls 1 der Integrationsvereinbarung verpflichtet ist und den Nachweis zwei Jahre nach Erteilung des Aufenthaltstitels nach diesem Bundesgesetz aus Gründen, die ausschließlich ihm zuzurechnen sind, nicht erbringt, es sei denn, ihm wurde eine Verlängerung gemäß § 14a Abs. 2 gewährt;
 - 4. eine Anmeldebescheinigung, eine Aufenthaltskarte oder eine Daueraufenthaltskarte nach §§ 53, 54 und 54a nicht rechtzeitig beantragt oder
 - 5. seiner Meldepflicht gemäß §§ 19 Abs. 11, § 27 Abs. 4, 51 Abs. 3 oder 54 Abs. 6 nicht rechtzeitig nachkommt,
 begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 50 Euro bis zu 250 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu einer Woche, zu bestrafen.
@@ -1105,7 +1105,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 50 Euro bis zu 25
 - 2. eine Haftungserklärung (§ 2 Abs. 1 Z 15) abgibt, obwohl er weiß oder wissen müsste, dass seine Leistungsfähigkeit zum Tragen der in Betracht kommenden Kosten nicht ausreicht und er daher seiner Verpflichtung aus der Haftungserklärung nicht nachkommen kann oder nicht nachkommen wird können;
 - 3. während einer aufrechten Haftungserklärung (§ 2 Abs. 1 Z 15) Handlungen setzt, von denen er weiß oder wissen müsste, dass sie zum Verlust seiner Leistungsfähigkeit führen;
 - 4. Sprachdiplome oder Kurszeugnisse gemäß § 21a ausstellt, obwohl er weiß oder wissen müsste, dass der Drittstaatsangehörige nicht über die erforderlichen Kenntnisse verfügt;
-(Anm.: Z 5 aufgehoben durch Art. 3 Z 11, BGBl. I Nr. 68/2017)
+- 5. Nachweise gemäß § 14a Abs. 4 Z 1 oder 2 oder § 14b Abs. 2 Z 1 oder 2 ausstellt, obwohl er weiß oder wissen müsste, dass der Drittstaatsangehörige nicht über die erforderlichen Kenntnisse verfügt oder
 - 6. eine Aufnahmevereinbarung (§ 68) abschließt, ohne im Einzelfall die erforderliche Qualifikation des Forschers ausreichend festgestellt zu haben
 begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu 5 000 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu drei Wochen, zu bestrafen.
 (3) Wer eine Tat nach Abs. 2 begeht, obwohl er wegen einer solchen Tat bereits einmal rechtskräftig bestraft wurde, ist mit Geldstrafe von 5 000 Euro bis zu 15 000 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen.
@@ -1166,7 +1166,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (35) Die Bestellungen der Mitglieder des Integrationsbeirates, die gemäß § 18 Abs. 2 in der Fassung vor dem Budgetbegleitgesetz 2014, BGBl. I Nr. 40/2014, vorgenommen wurden, gelten bis zum Ende ihrer Funktionsdauer weiter, sofern sie nicht vorher anderweitig enden.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40193326","since":"2017-06-09","amended_by":"BGBl. I Nr. 68/2017"} -->
+<!-- {"label":"§ 82","id":"NOR40194501","since":"2017-07-15","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **In-Kraft-Treten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
@@ -1192,6 +1192,9 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (20a) § 16 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2015 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (21) Die §§ 2 Abs. 6, 3 Abs. 2, 3a, 3b samt Überschrift, 4, 10 Abs. 3 Z 4, 11 Abs. 1 Z 1 und 3, Abs. 3 und 5, 12 Abs. 2, 5 und 6, 13 Abs. 2 Z 3 und Abs. 7, 14b Abs. 1, 19 Abs. 1, 7 und 12, 21 Abs. 2 Z 6 bis 10 und Abs. 6, 23 Abs. 2, 33 Abs. 2, 37 Abs. 5, 41a Abs. 6 Z 2, 45 Abs. 4a, 49 Abs. 4, 50 Abs. 1, 55 Abs. 3, 64 Abs. 4, 67 Abs. 1 Z 1 bis 3, 68 Z 3, 77 Abs. 2 Z 2 und 3, 83 Z 1 und 3 sowie der Eintrag zu § 3b im Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2015 treten mit 20. Juli 2015 in Kraft. § 67 Abs. 2 tritt mit Ablauf des 19. Juli 2015 außer Kraft.
 (22) Die §§ 11 Abs. 2 Z 6, 20 Abs. 1a Z 1, 21a Abs. 3, 41a Abs. 9, 45 Abs. 1 Z 2 und Abs. 12 Z 2, 77 Abs. 2 Z 4, 81 Abs. 36 bis 40 und 83 Z 2 und 3 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2017 treten mit 1. Oktober 2017 in Kraft. Die §§ 14 bis 16 samt Überschriften, das 5. Hauptstück des 1. Teiles, § 77 Abs. 1 Z 3 und Abs. 2 Z 5 sowie § 83 Z 3 und 4 treten mit Ablauf des Tages der Kundmachung des Gesetzes außer Kraft.
+(23) Die §§ 1 Abs. 1, 2 Abs. 1 Z 15 und Abs. 3, 3 Abs. 1, 8 Abs. 1 Z 9 bis 12 und Abs. 3, 10 Abs. 3 Z 1, 11 Abs. 2 Z 5 bis 7, Abs. 3, Abs. 4 Z 2, Abs. 5 und 6, 19 Abs. 10, 20 Abs. 1a, 21 Abs. 2 Z 4 bis 6 und 8 bis 10, Abs. 6 und 7, 21a Abs. 1 bis 4 und 6 bis 7, 24 Abs. 5, 28 Abs. 6, 30 Abs. 1, 33 Abs. 2 und 3, 34 Abs. 2, 36 Abs. 1, 2 und 5, 40 Abs. 1, 41 Abs. 2 und 5, 41a Abs. 1, 2, 4 Z 2, Abs. 7, 7a und 10, 43 Abs. 1 Z 2 und Abs. 4, 43a bis 43d samt Überschriften, 44 Abs. 2, 44a, 45 Abs. 1 und 2, 46 Abs. 1 Z 1 und 1a, Z 2 lit. b bis d, Abs. 4 Z 3, 54 Abs. 5, 55 Abs. 3, 58 und 58a samt Überschriften, 59 Z 2, 62 Z 2, 63 Abs. 1 Z 4 bis 6 und Abs. 3, 64 Abs. 4 und 5, 66 Abs. 1 Z 4 bis 6, 69 Abs. 2 und 3, 71 Abs. 1 Z 1, 77 Abs. 1 Z 5, Abs. 2 Z 4 und 6, 80 Abs. 1 und 2, 81 Abs. 41 bis 45 sowie die Einträge im Inhaltsverzeichnis zu §§ 43a bis 43d, 58 und 58a in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2017 treten mit 1. Oktober 2017 in Kraft. §§ 10 Abs. 3 Z 8, 23 Abs. 4, 61 samt Überschrift, 64 Abs. 6, 67 und 68 samt Überschriften und 71 Abs. 1 Z 2 und 3 sowie die Einträge im Inhaltsverzeichnis zu §§ 61, 67 und 68 treten mit Ablauf des 30. September 2017 außer Kraft. § 12 Abs. 7 tritt mit 1. Jänner 2019 in Kraft.
+(24) Die §§ 14 bis 17 samt Überschriften, 83 Z 3 und 4 sowie die Einträge im Inhaltsverzeichnis zu §§ 14 bis 17 in der Fassung vor Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 68/2017, treten rückwirkend mit 9. Juni 2017 in Kraft und mit Ablauf des 30. September 2017 außer Kraft. § 77 Abs. 1 Z 3 und Abs. 2 Z 5 in der Fassung vor Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 68/2017, treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft und mit Ablauf des 30. September 2017 außer Kraft.
+(25) Die Anordnungen des Bundesgesetzes BGBl. I Nr. 84/2017 sind so zu verstehen, dass sie sich auf jene Fassung der Bestimmungen dieses Bundesgesetzes beziehen, die sie durch das Bundesgesetz, mit dem ein Integrationsgesetz und ein Anti-Gesichtsverhüllungsgesetz erlassen sowie das Niederlassungs- und Aufenthaltsgesetz, das Asylgesetz 2005, das Fremdenpolizeigesetz 2005, das Staatsbürgerschaftsgesetz 1985 und die Straßenverkehrsordnung 1960 geändert werden, BGBl. I Nr. 68/2017, erhalten.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40171304","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
