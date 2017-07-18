@@ -2009,7 +2009,7 @@ Auf Verlangen haben sich die Organe welche die Zwangsmaßnahmen durchführen, ü
 § 172b. Soweit sich die in diesem Bundesgesetz verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR40184962","since":"2016-08-12","amended_by":"BGBl. I Nr. 80/2016"} -->
+<!-- {"label":"§ 173","id":"NOR40194780","since":"2017-07-18","amended_by":"BGBl. I Nr. 92/2017"} -->
 
 **In- und Außerkrafttreten**
 § 173. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1958 in Kraft.
@@ -2056,6 +2056,8 @@ Abs. 1, 130 Abs. 2, 131 Abs. 1 und 2, 132 Abs. 1 und 2, 133 Abs. 2, 134 Abs. 1, 
 (40) Verordnungen auf Grund dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2013 dürfen bereits vor dem 1. Oktober 2013 bzw. vor dem 1. Jänner 2014 erlassen werden, sie dürfen jedoch frühestens mit diesem Tag in Kraft gesetzt werden.
 (41) Bewilligungen gemäß § 129, die vor dem 1. Jänner 2014 erteilt worden sind, bleiben bis zur Erteilung einer Bewilligung gemäß § 24c oder § 24f, längstens jedoch bis zum Ablauf der jeweiligen Befristung oder im Falle einer unbefristet erteilten Bewilligung bis zum 31. Dezember 2014 aufrecht. Verordnungen gemäß § 85 Abs. 5 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 108/2013 gelten als Verordnungen gemäß § 85 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2013.
 (42) § 9 Abs. 2a und 5, § 10 Abs. 1 und § 128 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2016 treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
+(43) Die §§ 24a Abs. 1, 24j, 57a, 73 Abs. 2, 74 Abs. 7, 77, 80a Abs. 1, 80c samt Überschrift, 120 Abs. 6, 136, 169 Abs. 1 und 174a Abs. 1, jeweils in der Fassung des BGBl. I Nr. 92/2017, treten mit 1. August 2017 in Kraft.
+(44) § 120d Abs. 4, das Bundesgesetz über lärmbedingte Betriebsbeschränkungen auf Flughäfen, BGBl. I Nr. 40/2005, und die Zivilluftfahrt-Meldeverordnung, BGBl. II Nr. 319/2007 in Fassung der Verordnung BGBl. II Nr. 473/2013, treten mit Ablauf des 31. Juli 2017 außer Kraft.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR40044263","since":"2003-08-22","amended_by":"BGBl. I Nr. 73/2003"} -->
