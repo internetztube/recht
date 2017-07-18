@@ -46,7 +46,7 @@ language_status: "official"
 - 5. die anderen im § 3b ASVG genannten Richtlinien, sofern sie auch auf den Geltungsbereich dieses Bundesgesetzes anwendbar sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40178507","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40200487","since":"2017-07-18","amended_by":"BGBl. I Nr. 7/2018"} -->
 
 **ABSCHNITT II**
 **Umfang der Versicherung**
@@ -59,6 +59,7 @@ language_status: "official"
   - b) den Buschenschank gemäß § 2 Abs. 1 Z 5 GewO 1994,
   - c) Tätigkeiten gemäß § 2 Abs. 1 Z 7 bis 9 GewO 1994, die nach ihrer wirtschaftlichen Zweckbestimmung in einem sachlichen Naheverhältnis zum land(forst)wirtschaftlichen Betrieb erfolgen, und
   - d) Tätigkeiten nach § 5 Abs. 5 lit. g des Landarbeitsgesetzes 1984,
+  - e) das Einstellen von Einstellpferden im Sinne des § 2 Abs. 3 Z. 4 GewO 1994
 soweit diese neben einer die Pflichtversicherung begründenden Betriebsführung ausgeübt werden;
 - 1a. die GesellschafterInnen einer offenen Gesellschaft und die unbeschränkt haftenden GesellschafterInnen einer Kommanditgesellschaft, sofern die Führung eines land(forst)wirtschaftlichen Betriebes im Sinne des Landarbeitsgesetzes 1984 zum Unternehmensgegenstand der Gesellschaft zählt; Z 1 zweiter bis vierter Satz sind entsprechend anzuwenden;
 - 2. die Kinder, Enkel, Wahl- und Stiefkinder sowie die Schwiegerkinder einer in Z. 1 genannten Person, alle diese, wenn sie hauptberuflich in diesem Betrieb beschäftigt sind (Abs. 7);
@@ -6108,12 +6109,13 @@ Nachzahlungsbeträge sind in Eurobeträgen vorzuschreiben und einzubringen. Wert
 | XX | 2 550 | 2 731 | 2 937 | 3 200 | 3 531 | 3 897 | 4 343 | 5 143 |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40110721","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"Anl. 2","id":"NOR40200492","since":"2017-07-18","amended_by":"BGBl. I Nr. 7/2018"} -->
 
 **Anlage 2**
 **Beitragsrechtliche Zuordnung gemäß § 23 von Einkommen aus land- und forstwirtschaftlichen Unternehmertätigkeiten gemäß § 2 Abs. 1 Z 1**
 | Versicherungstatbestand | Beitragsgrundlage |
 | 1. | Land- und forstwirtschaftliche Urproduktion (§ 5 des Landarbeitsgesetzes 1984) | § 23 Abs. 1 Z 1 |
+| 1.1 | das Einstellen von höchstens 25 Einstellpferden, sofern höchstens 2 Einstellpferde pro ha landwirtschaftlich genutzter Fläche gehalten werden und diese Flächen sich in der Region befinden, gemäß § 2 Abs. 3 Z 4 GewO 1994 | § 23 Abs. 1 Z 3 |
 | 2. | Gewerbliche Nutztierhaltung und Pflanzenproduktion: |
 | 2.1 | Gewerbliche Nutztierhaltung einschließlich Lohnmast (§ 21 Abs. 1 Z 2 EStG 1988 in Verbindung mit § 30 Abs. 3 bis 7 des Bewertungsgesetzes 1955) | § 23 Abs. 1 Z 1, wenn ein Einheitswert festgestellt wird, oder § 23 Abs. 1 Z 2, wenn kein Einheitswert festgestellt wird |
 | 2.2 | Gewerbliche Pflanzenproduktion (Obst-Wein-Gemüse-Gartenbau) (§ 21 Abs. 1 Z 1 EStG 1988 in Verbindung mit § 30 Abs. 9 bis 11 des Bewertungsgesetzes 1955) | § 23 Abs. 1 Z 1, wenn ein Einheitswert festgestellt wird, oder § 23 Abs. 1 Z 2, wenn kein Einheitswert festgestellt wird |
