@@ -28,12 +28,12 @@ language_status: "official"
 (3) Die Leistung und die Erwirkung von Rechtshilfe nach dem Auslieferungs- und Rechtshilfegesetz, BGBl. Nr. 529/1979, oder nach zwischenstaatlichen Vereinbarungen bleiben unberührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12066120","since":"1997-10-01"} -->
+<!-- {"label":"§ 2","id":"NOR40194683","since":"2017-07-18","amended_by":"BGBl. I Nr. 91/2017"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Die internationale polizeiliche Amtshilfe (im weiteren: Amtshilfe) ist die wechselseitige Hilfeleistung bei der Aufgabenerfüllung und die Zusammenarbeit zu gemeinsamer Aufgabenerfüllung. Sie erfolgt zwischen Sicherheitsbehörden einerseits und Sicherheitsorganisationen oder ausländischen Sicherheitsbehörden andererseits.
 (2) Sicherheitsorganisationen sind internationale Organisationen, die der polizeilichen Kooperation dienen. Es sind dies
-- 1. das Europäische Polizeiamt (EUROPOL),
+- 1. die Agentur der Europäischen Union für die Zusammenarbeit auf dem Gebiet der Strafverfolgung (Europol),
 - 2. das Generalsekretariat der internationalen kriminalpolizeilichen Organisation (im weiteren: Interpol),
 - 3. andere Organisationen, die der Bundesminister für Inneres mit Verordnung gemäß § 13 zu Sicherheitsorganisationen erklärt hat.
 (3) Ausländische Sicherheitsbehörden sind Dienststellen anderer Staaten, die Aufgaben nach § 1 Abs. 1 wahrnehmen; hiezu zählen Behörden, denen zur Gewährleistung der inneren Sicherheit des Staates Gefahrenerforschung obliegt.
@@ -64,7 +64,7 @@ language_status: "official"
 (2) Jede nachgeordnete Sicherheitsbehörde ist bei Gefahr im Verzug zuständig, ausländischen Sicherheitsbehörden Amtshilfe zu leisten; hievon ist der Bundesminister für Inneres unverzüglich zu unterrichten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40136934","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40194684","since":"2017-07-18","amended_by":"BGBl. I Nr. 91/2017"} -->
 
 **Aufgabenerfüllung**
 § 5. (1) Die Sicherheitsbehörden sind ermächtigt, Amtshilfe zu leisten
@@ -72,7 +72,7 @@ language_status: "official"
 - 2. durch das Verwenden von personenbezogenen Daten nach Maßgabe der folgenden Absätze und des dritten Abschnitts.
 (2) Wenn bindendes Völkerrecht nicht anderes vorsieht, darf zum Zwecke der Leistung von Amtshilfe in Rechte von Menschen (Abs. 1 Z 2) nur eingegriffen werden, soweit dies auch bei einem in die Zuständigkeit einer österreichischen Sicherheitsbehörde fallenden vergleichbaren Sachverhalt zulässig wäre; solche Eingriffe haben den für eine solche innerstaatliche Aufgabenerfüllung geltenden Verfahrensnormen zu entsprechen.
 (3) Ein Ermitteln von Daten zum Zwecke des Leistens von Amtshilfe ist nur zulässig
-- 1. durch Verwenden von Daten, die die Behörde in Vollziehung eines Bundes- oder Landesgesetzes selbst ermittelt hat,
+- 1. durch Verwenden von Daten, die die Behörde in Vollziehung eines Bundes- oder Landesgesetzes selbst oder durch automatisierte Abfragen der Fahndungsevidenzen, des Zentralen Melderegisters (§ 16 Meldegesetz 1991 – MeldeG, BGBl. Nr. 9/1992) und des Zentralen Fremdenregisters (§ 26 BFA-Verfahrensgesetz – BFA-VG, BGBl. I Nr. 87/2012) ermittelt hat,
 - 2. durch Einholen von Auskünften anderer Sicherheitsbehörden,
 - 3. durch Einholen von Auskünften von Dienststellen der Gebietskörperschaften, der anderen Körperschaften des öffentlichen Rechts, der von diesen betriebenen Anstalten und von Betreibern öffentlicher Telekommunikationsdienste nach Maßgabe des § 53 Abs. 3a, 3b und 3c des Sicherheitspolizeigesetzes (SPG), BGBl. Nr. 566/1991, sowie § 90 Abs. 7 des Telekommunikationsgesetzes 2003 (TKG), BGBl. Nr. 70/2003,
 - 4. durch Befragen von Menschen, die in Kenntnis des amtlichen Charakters der Befragung freiwillig Auskunft erteilen (offene Befragung),
@@ -118,6 +118,18 @@ hat eine Übermittlung personenbezogener Daten im Rahmen der Amtshilfe zu unterb
   - c) die Daten nicht mehr zur Erfüllung der für die Übermittlung maßgeblichen behördlichen Aufgabe benötigt werden, es sei denn, daß eine ausdrückliche Ermächtigung besteht, die übermittelten Daten zu anderen Zwecken zu verwenden, und
 - 3. im Falle eines Ersuchens einer Sicherheitsbehörde Auskunft über jegliche Verwendung zu geben; eine nachgeordnete Sicherheitsbehörde hat ein solches Ersuchen im Wege des Bundesministers für Inneres zu übermitteln.
 (4) Soweit die Zulässigkeit der Übermittlung von Daten von der Zustimmung oder Genehmigung eines ordentlichen Gerichtes oder einer Staatsanwaltschaft abhängig ist, hat die Amtshilfe leistende Sicherheitsbehörde vor der Übermittlung der Daten die Zustimmung oder Genehmigung einzuholen.
+
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR40194686","since":"2017-07-18","amended_by":"BGBl. I Nr. 91/2017"} -->
+
+**Teilnahme an internationalen Informationsverbundsystemen**
+§ 8a. (1) Der Bundesminister für Inneres darf im Rahmen der internationalen polizeilichen Kooperation nach Maßgabe der Bestimmungen dieses Hauptstückes für die in Abs. 2 Z 1 und 2 genannten Zwecke der Sicherheits- und Kriminalpolizei an Informationsverbundsystemen mit Sicherheitsorganisationen und ausländischen Sicherheitsbehörden teilnehmen. Als Dienstleister der Informationsverbundsysteme dürfen Sicherheitsorganisationen und ausländische Sicherheitsbehörden herangezogen werden; § 12 Abs. 5 zweiter Satz DSG 2000 und § 50 DSG 2000 sind nicht anzuwenden.
+(2) Der Bundesminister für Inneres darf als Auftraggeber in einem Informationsverbundsystem gemäß Abs. 1 personenbezogene Daten verarbeiten, die zum Zweck der Sicherheits- oder Kriminalpolizei ermittelt wurden, zulässigerweise in inländischen sicherheitspolizeilichen Datenanwendungen verarbeitet werdendürfen und die
+- 1. für die internationale Fahndung sowie die Aufklärung einer strafbaren Handlung gegen die sexuelle Integrität und Selbstbestimmung oder einer mit mindestens einjähriger Freiheitsstrafe bedrohten vorsätzlichen gerichtlich strafbaren Handlung im Rahmen von Interpol oder
+- 2. zur Identifizierung von Personen, bei denen der begründete Verdacht besteht, dass von ihnen eine mit schwerer Gefahr für die öffentliche Sicherheit verbundene Kriminalität ausgehen könnte, oder zu deren Zuordnung zu einem Objekt oder Ereignis, das mit einer solchen Gefahr in Verbindung steht,
+erforderlich sind. Die Verarbeitung sensibler Daten (§ 4 Z 2 DSG 2000) ist nur zulässig, wenn dies zur Erfüllung des Zwecks unbedingt erforderlich ist. § 26 DSG 2000 gilt hinsichtlich der vom Bundesminister für Inneres als Auftraggeber verarbeiteten Daten.
+(3) Die Daten (Abs. 2) sind vor der Verarbeitung im Informationsverbundsystem auf ihre Erheblichkeit und Richtigkeit zu prüfen sowie während der Verwendung zu aktualisieren. Erweisen sich Daten als unrichtig, dann sind diese richtigzustellen oder zu löschen.
+(4) Der Rechtsschutzbeauftragte (§ 91a SPG) ist von der beabsichtigten Teilnahme an einem internationalen Informationsverbundsystem für Zwecke der Sicherheitspolizei (Abs. 2 Z 2) nach Maßgabe des § 91c Abs. 2 SPG zu verständigen. Zur Kontrolle der im Informationsverbundsystem vom Bundesminister für Inneres als Auftraggeber gemäß Abs. 2 Z 2 verarbeiteten Daten kann der Rechtsschutzbeauftragte jederzeit Einblick in den nationalen Datenbestand, einschließlich der Protokolldaten nehmen. Im Übrigen gilt § 91d SPG sinngemäß.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12066127","since":"1997-10-01"} -->
@@ -206,7 +218,7 @@ hat eine Übermittlung personenbezogener Daten im Rahmen der Amtshilfe zu unterb
 § 19. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40154750","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 20","id":"NOR40194685","since":"2017-07-18","amended_by":"BGBl. I Nr. 91/2017"} -->
 
 **Inkrafttreten**
 § 20. (1) Dieses Bundesgesetz tritt mit 1. Oktober 1997 in Kraft. Das Verwenden personenbezogener Daten ist jedoch schon ab dem auf die Kundmachung folgenden Tag zulässig, soweit dies für die Vorbereitung der Inkraftsetzung des Übereinkommens vom 28. April 1995 über den Beitritt der Republik Österreich zum Schengener Durchführungsübereinkommen, BGBl. III Nr. 90/1997, erforderlich ist.
@@ -217,6 +229,7 @@ hat eine Übermittlung personenbezogener Daten im Rahmen der Amtshilfe zu unterb
 (6) § 5 Abs. 3 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2011 tritt mit 1. April 2012 in Kraft.
 (7) § 15 Abs. 1 und §17 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 (8) § 8 Abs. 4 sowie § 17 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit 1. Jänner 2014 in Kraft.
+(9) § 2 Abs. 2 Z 1, § 5 Abs. 3 Z 1 und § 8a samt Überschrift sowie der Eintrag im Inhaltsverzeichnis zu § 8a in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2017 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12066139","since":"1997-10-01"} -->
