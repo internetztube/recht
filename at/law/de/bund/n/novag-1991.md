@@ -170,7 +170,7 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c befreit, darf eine Zulassung nur dann vo
 § 14. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40173914","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"§ 15","id":"NOR40194181","since":"2017-07-18","amended_by":"BGBl. I Nr. 89/2017"} -->
 
 **Inkrafttreten, Übergangsregelungen**
 § 15. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Dezember 1991 anzuwenden.
@@ -189,6 +189,7 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c befreit, darf eine Zulassung nur dann vo
 (14) § 6a Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2012, tritt mit 1. September 2012 in Kraft.
 (15) § 6 und § 8 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 sind auf Vorgänge nach dem 28. Februar 2014 anzuwenden. § 6a und § 8 Abs. 4 treten mit Ablauf des 28. Februar 2014 außer Kraft. Bei Fahrzeugen, für die ein unwiderruflicher schriftlicher Kaufvertrag vor dem 16. Februar 2014 abgeschlossen wurde und deren Lieferung gemäß § 1 Z 1 oder 2 vor dem 1. Oktober 2014 erfolgt, kann die bis zum 28. Februar 2014 geltende Rechtslage angewendet werden.
 (16) § 12a Abs. 1 und 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015, ist auf Vorgänge nach dem 31. Dezember 2015 anzuwenden.
+(17) § 3 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2017, tritt im Zeitpunkt des Inkrafttretens der betreffenden Vorschriften der Europäischen Union über die Einreihung der dort beschriebenen Fahrzeuge in die Kombinierte Nomenklatur in Kraft (Anm.: mit 28.7.2017 in Kraft getreten, vgl. Durchführungsverordnung (EU) 2017/1233, ABl. L 177 vom 8.7.2017, S. 26 ).
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40043818","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
