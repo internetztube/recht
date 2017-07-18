@@ -375,12 +375,13 @@ betragen.
 - 10. die Informationspflichten gemäß § 27 Z 1 oder § 28 nicht oder nicht vollständig erfüllt oder die Anforderungen an die Werbung in § 27 Z 2 oder § 28 missachtet.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40176301","since":"2016-03-21"} -->
+<!-- {"label":"§ 31","id":"NOR40194850","since":"2017-07-18","amended_by":"BGBl. I Nr. 93/2017"} -->
 
 **Inkrafttretens- und Übergangsbestimmung**
 § 31. (1) Dieses Bundesgesetz tritt mit 21. März 2016 in Kraft.
 (2) Es ist nur auf Kreditverträge und Kreditierungen anzuwenden, die nach dem 20. März 2016 geschlossen beziehungsweise gewährt werden. Auf Kreditverträge und Kreditierungen, die vor dem 21. März 2016 geschlossen beziehungsweise gewährt wurden, sind die bisherigen Bestimmungen weiter anzuwenden.
 (3) Bis zum 21. März 2019 kann anstelle des nach diesem Bundesgesetz vorgesehenen ESIS-Merkblatts (Anhang II) das Informationsformular nach Anhang II des Verbraucherkreditgesetzes verwendet werden.
+(4) § 1, § 7 und Anhang II in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2017 treten mit 1. Juli 2018 in Kraft.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40176302","since":"2016-03-21"} -->
