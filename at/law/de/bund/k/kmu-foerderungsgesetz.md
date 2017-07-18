@@ -114,7 +114,7 @@ language_status: "official"
 § 9. Die Verpflichtung zur Schadloshaltung gemäß § 7 Abs. 1 gilt im Rahmen des in § 7 Abs. 2 vorgesehenen Gesamtobligos für Haftungen, die die AWS vor dem Inkrafttreten dieses Bundesgesetzes übernommen hat, kraft Gesetzes als übernommen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40162731","since":"2014-07-01","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 10","id":"NOR40194179","since":"2017-07-18","amended_by":"BGBl. I Nr. 87/2017"} -->
 
 **Schlußbestimmungen**
 § 10. (1) Mit der Vollziehung dieses Bundesgesetzes ist, sofern Abs. 2 nicht anderes bestimmt, der Bundesminister für Wissenschaft, Forschung und Wirtschaft, hinsichtlich der Verträge gemäß § 3 und der Richtlinien gemäß § 4 dieser im Einvernehmen mit dem Bundesminister für Finanzen betraut.
@@ -128,3 +128,4 @@ language_status: "official"
 (8) § 7 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 und § 7 Abs. 3a treten am 1. Juli 2009 in Kraft.
 (9) § 7 Abs. 2, Abs. 3 und Abs. 3a in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 (10) § 2 Abs. 2a und Abs. 3, § 7 Abs. 2, § 7a und § 10 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, treten mit 1. Juli 2014 in Kraft.
+(11) § 7 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2017 tritt mit 15. Juli 2017 in Kraft.
