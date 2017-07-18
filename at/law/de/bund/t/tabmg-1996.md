@@ -631,3 +631,8 @@ Dieser Zuschlag ist jeweils dem Solidaritäts- und Strukturfonds für Tabaktrafi
 
 § 47h. (1) § 1 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2016, tritt mit 20. Mai 2017 in Kraft.
 (2) Soweit in diesem Bundesgesetz die Bezeichnung „Bundesministerium für Arbeit und Soziales“ oder „Bundesminister für Arbeit und Soziales“ in der jeweiligen Endungsform enthalten ist, tritt an deren Stelle die Bezeichnung „Bundesministerium für Arbeit, Soziales und Konsumentenschutz“ bzw. „Bundesminister für Arbeit, Soziales und Konsumentenschutz“ in der jeweils grammatikalisch richtigen Form.
+
+## § 47i
+<!-- {"label":"§ 47i","id":"NOR40194201","since":"2017-07-18","amended_by":"BGBl. I Nr. 90/2017"} -->
+
+§ 47i. § 38 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2017 tritt mit 1. August 2017 in Kraft.
