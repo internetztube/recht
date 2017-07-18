@@ -700,6 +700,12 @@ Diese Verpflichtungen gelten vorbehaltlich des Abs. 7 nicht, wenn die technische
 
 § 44o. § 3a Z 2 bis 8, § 6 Abs. 3 Z 1 und 5, § 17 Abs. 3, § 18 Abs. 3, § 23 Abs. 1 und 3, § 24 Abs. 6, § 25 Abs. 1 und Abs. 2, § 26 einschließlich der Überschrift sowie § 32 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015 treten mit 1. Mai 2016 in Kraft.
 
+## § 44p
+<!-- {"label":"§ 44p","id":"NOR40194199","since":"2017-07-18","amended_by":"BGBl. I Nr. 90/2017"} -->
+
+§ 44p. (1) § 4 Abs. 1 Z 1 und 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2017, treten mit 1. April 2018 in Kraft.
+2) § 4 Abs. 1 Z 1 und 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015, sind weiterhin auf Waren anzuwenden, für welche die Steuerschuld vor dem 1. April 2018 entstanden ist.
+
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12053490","since":"1995-01-01"} -->
 
