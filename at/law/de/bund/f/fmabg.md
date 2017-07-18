@@ -21,19 +21,19 @@ language_status: "official"
 (3) Die Bestimmungen der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, sind auf die FMA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40189920","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40194852","since":"2017-07-18","amended_by":"BGBl. I Nr. 93/2017"} -->
 
 § 2. (1) Zur Bankenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Bankwesengesetz – BWG, BGBl. Nr. 532/1993 Art. I,
-- 2. im Sparkassengesetz - SpG, BGBl. Nr. 64/1979,
-- 3. im Bausparkassengesetz - BSpG, BGBl. Nr. 532/1993 Art. III,
+- 2. im Sparkassengesetz – SpG, BGBl. Nr. 64/1979,
+- 3. im Bausparkassengesetz – BSpG, BGBl. Nr. 532/1993 Art. III,
 - 4. in der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, dRGBl. 1938 I S 1574,
 - 5. im Hypothekenbankgesetz, dRGBL 1899 S 375,
 - 6. im Pfandbriefgesetz, dRGBl. 1927 I S 492,
 - 7. im Bankschuldverschreibungsgesetz, RGBl. Nr. 213/1905,
 - 8. im Depotgesetz, BGBl. Nr. 424/1969,
 - 9. im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004,
-- 10. im Zahlungsdienstegesetz - ZaDiG, BGBl. I Nr. 66/2009,
+- 10. im Zahlungsdienstegesetz – ZaDiG, BGBl. I Nr. 66/2009,
 - 11. im EGeldgesetz 2010, BGBl. I Nr. 107/2010,
 - 12. im Ratingagenturenvollzugsgesetz – RAVG, BGBl. I Nr. 68/2010,
 - 13. im Gesetz zur Schaffung einer Abbaueinheit – GSA, BGBl. I Nr. 51/2014
@@ -69,6 +69,7 @@ geregelt und der FMA zugewiesen sind.
 - 12. im 1. Teil des ZvVG,
 - 13. im SFT-Vollzugsgesetz, BGBl. I Nr. 73/2016,
 - 14. im FM-GwG,
+- 15. im Referenzwerte-Vollzugsgesetz – RW-VG, BGBl. I Nr. 93/2017,
 geregelt und der FMA zugewiesen sind.
 (4) Zur Pensionskassenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Pensionskassengesetz – PKG, BGBl. Nr. 281/1990,
@@ -538,7 +539,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 § 27. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40189924","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 28","id":"NOR40194855","since":"2017-07-18","amended_by":"BGBl. I Nr. 93/2017"} -->
 
 **In-Kraft-Treten und Vollziehung**
 § 28. (1) Die Bestimmungen der § 2, § 12, § 13, § 15 Abs. 1 Z 1 und Abs. 2 bis 9, § 18, § 19, § 20, § 21, § 22 und § 23 dieses Bundesgesetzes samt Überschriften treten mit 1. April 2002 in Kraft.
@@ -573,6 +574,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (31) § 2 Abs. 1 Z 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2016 tritt mit 18. September 2016 in Kraft.
 (32) § 2 Abs. 1 Z 1 bis 16 und 18 und Abs. 2 bis 4, § 18 Abs. 1 und § 19 Abs. 5c in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (33) § 2 Abs. 1 bis 3, § 22 Abs. 1, § 22b Abs. 1 und § 22c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit 1. Jänner 2017 in Kraft.
+(34) § 2 Abs. 3 Z 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2017 tritt mit dem auf die Kundmachung folgenden Tag in Kraft, § 22b Abs. 1 und § 22d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2017 treten mit 1. Jänner 2018 in Kraft.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40020515","since":"2001-08-08"} -->
