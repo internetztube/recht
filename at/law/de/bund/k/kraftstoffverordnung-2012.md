@@ -60,7 +60,7 @@ language_status: "official"
 - 22. „Betriebszustand“ ist ein von den Betrieben im Rahmen der Registrierung eingebrachter definierter Satz an Variablen für einen Produktionsprozess von Biokraftstoffen, der insbesondere auch die Art der Energieversorgung der Produktionsanlage, den eingesetzten Rohstoff sowie anlagen- und prozessspezifische Parameter wie Energieverbrauch und Energie- und Stoffströme umfasst. Ein Betrieb kann im Rahmen der Registrierung mehrere Betriebszustände definieren.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40165066","since":"2014-10-17","amended_by":"BGBl. II Nr. 259/2014"} -->
+<!-- {"label":"§ 3","id":"NOR40195159","since":"2017-07-22","amended_by":"BGBl. II Nr. 196/2017"} -->
 
 **Kraftstoffspezifikationen**
 § 3. (1) Die im Großhandel oder Kleinverkauf feilgebotenen Kraftstoffe haben folgenden Spezifikationen zu entsprechen:
@@ -71,12 +71,13 @@ language_status: "official"
 - 5. Erdgas und Biomethan und Mischprodukte aus Erdgas und Biomethan den Spezifikationen gemäß Anhang V;
 - 6. Fettsäuremethylester den Spezifikationen gemäß Anhang VI sowie ÖNORM EN 14214 „Kraftstoffe für Kraftfahrzeuge – Fettsäure-Methylester (FAME) für Dieselmotoren – Anforderungen und Prüfverfahren“ vom 1. April 2014;
 - 7. Reines Pflanzenöl den Spezifikationen gemäß Anhang VII;
-- 8. Superethanol E 85 Kraftstoff den Spezifikationen gemäß Anhang VIII sowie ÖNORM C 1114 „Kraftstoffe für Kraftfahrzeuge – Ottokraftstoff Superethanol E 85 – Anforderungen und Prüfverfahren“ vom 1. Juli 2007 gilt bis 30. April 2014. Die ONR CEN/TS 15293:2014 „Kraftstoff für Kraftfahrzeuge – Ethanolkraftstoff (E 85) für Kraftfahrzeuge – Anforderungen und Prüfverfahren“ gilt ab 1. Mai 2014.
+- 8. Superethanol E 85 Kraftstoff den Spezifikationen gemäß Anhang VIII sowie ÖNORM C 1114 „Kraftstoffe für Kraftfahrzeuge – Ottokraftstoff Superethanol E 85 – Anforderungen und Prüfverfahren“ vom 1. Juli 2007 gilt bis 30. April 2014. Die ONR CEN/TS 15293:2014 „Kraftstoff für Kraftfahrzeuge – Ethanolkraftstoff (E 85) für Kraftfahrzeuge – Anforderungen und Prüfverfahren“ gilt ab 1. Mai 2014;
+- 9. Die Reinheit des an Wasserstofftankstellen angebotenen Wasserstoffs muss den technischen Spezifikationen der Norm ISO 14687-2, Hydrogen fuel – Product specification – Part 2: Proton exchange membrane (PEM) fuel cell applications for road vehicles (Wasserstoff als Kraftstoff – Produktfestlegung – Teil 2: Protonenaustauschmembran (PEM) Brennstoffzellenanwendungen für Straßenfahrzeuge), ausgegeben am 1. Dezember 2012, entsprechen. Das gilt für alle Wasserstofftankstellen, die ab dem 18. November 2017 errichtet oder erneuert werden. Die Norm ISO 14687-2 ist beim Austrian Standards Institute, Heinestraße 38, A-1021 Wien, Telefon: (01) 213 00-0, www.austrian-standards.at, zu beziehen.
 Ottokraftstoffe und Dieselkraftstoffe mit einem höheren als dem sich aus den Z 2 bzw. 3 ergebenden Anteil von Bioethanol bzw. Fettsäuremethylester dürfen nur feilgeboten werden, wenn die Kraftstoffentnahmestelle mit einer Kennzeichnung und einem Warnhinweis gemäß § 6 Abs. 3 versehen ist.
 (2) An allen Tankstellen, Versorgungsanlagen und Tankautomaten an denen Ottokraftstoffe gemäß Abs. 1 Z 2 in Verkehr gebracht werden, haben die Anbieter jedenfalls bis zum 31. Dezember 2020 sicherzustellen, dass zumindest eine Sorte Ottokraftstoff gemäß Abs. 1 Z 1 mit einem maximalen Sauerstoffgehalt von 2,7% m/m und einem maximalen Bioethanolgehalt von 5% v/v angeboten wird.
 - 1. Für Abgabestellen, an denen im Durchschnitt der zwei jeweils vorangegangenen Kalenderjahre weniger als 500 Kubikmeter Ottokraftstoffe in Verkehr gebracht wurden, endet diese Verpflichtung mit 31. Dezember 2015.
 - 2. Wird die Ausnahmebestimmung gemäß Z 1 in Anspruch genommen, so sind die Voraussetzungen dafür zu dokumentieren und durch geeignete Belege gegenüber der zuständigen Behörde auf Verlangen nachzuweisen.
-(3) Die in dieser Verordnung genannten Normen sind beim Österreichischen Normungsinstitut, Heinestraße 38, Postfach 130, A-1021 Wien, erhältlich.
+(3) Die in dieser Verordnung genannten Normen sind beim Austrian Standards Institute, Heinestraße 38, A-1021 Wien, Telefon: (01) 213 00-0, www.austrian-standards.at, zu beziehen.
 (4) Ottokraftstoff darf für die Verwendung in älteren, besonders beschaffenen Fahrzeugen (Oldtimer) mit einem Additiv, welches die verschleißmindernde Wirkung von Bleiverbindungen ersetzt und weder eine erhöhte Gefährlichkeit des Kraftstoffs noch eine schädliche Luftverunreinigung bei der Verbrennung zur Folge haben darf, feilgeboten werden. Die Beimischung des Additivs kann in Form einer Individualdosierung bei der Betankung (Fläschchenform) erfolgen.
 (5) Der Gehalt an dem metallischen Zusatz Methylcyclopentadienyl-Mangan-Tricarbonyl (MMT) in Kraftstoffen ist ab 1. Jänner 2011 auf 6 mg Mangan pro Liter begrenzt. Ab 1. Jänner 2014 ist dieser Gehalt auf 2 mg Mangan pro Liter begrenzt.
 
@@ -331,20 +332,22 @@ Ottokraftstoffe und Dieselkraftstoffe mit einem höheren als dem sich aus den Z 
 (2) Für die Anrechenbarkeit von Biokraftstoffen auf die Ziele gemäß §§ 5 und 7 sind die Anforderungen gemäß der §§ 8 Abs. 1 und 2, 10, 12 Abs. 3, 13 Abs. 3 und 4, 20 Abs. 2 Z 1 lit. c und d ein Monate nach Inkrafttreten der Verordnung einzuhalten.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40165072","since":"2014-10-17","amended_by":"BGBl. II Nr. 259/2014"} -->
+<!-- {"label":"§ 23","id":"NOR40195160","since":"2017-07-22","amended_by":"BGBl. II Nr. 196/2017"} -->
 
 **Inkrafttreten und Außerkrafttreten**
 § 23. (1) Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft; gleichzeitig tritt die Kraftstoffverordnung 1999, BGBl. II Nr. 418, in der Fassung der Verordnung BGBl. II Nr. 168/2009, außer Kraft. Ausgenommen davon ist § 6a Abs. 5, Z 1 und 2, welcher bis 31. Dezember 2012 in Kraft bleibt.
 (2) § 2 Z9, § 2 Z 17-22, § 3 Abs. 1 Z 1, 2, 3, 6, 8, § 10 Satz 1, § 11 Z 2, § 12 Abs. 1, § 13 Abs. 6 Z 8, § 19 Abs. 1 und Abs. 3, Anhang I (1), (2), (3), (5), Anhang II (1), (2), (3), (5), Anhang III (1), (2) (3), Anhang IV, Anhang VIII, Anhang X und Anhang XI in der Fassung des BGBl. II Nr. 259/2014 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(3) § 3 Abs. 1 Z 8 und 9, sowie § 24 Z 1, 3 und 4 in der Fassung der Verordnung BGBl. II Nr. 196/2017, treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40144000","since":"2012-12-04"} -->
+<!-- {"label":"§ 24","id":"NOR40195161","since":"2017-07-22","amended_by":"BGBl. II Nr. 196/2017"} -->
 
 **Umsetzung von Unionsrecht**
 § 24. Mit dieser Verordnung werden
-- 1. die Richtlinie 2009/28/EG zur Förderung der Nutzung von Energie aus erneuerbaren Quellen und zur Änderung und anschließenden Aufhebung der Richtlinie 2001/77/EG und 2003/30/EG, ABl. Nr. L 140 vom 05.06.2009 S. 16, und
+- 1. die Richtlinie 2009/28/EG zur Förderung der Nutzung von Energie aus erneuerbaren Quellen und zur Änderung und anschließenden Aufhebung der Richtlinie 2001/77/EG und 2003/30/EG, ABl. Nr. L 140 vom 05.06.2009 S. 16,
 - 2. die Richtlinie 98/70/EG über die Qualität von Otto- und Dieselkraftstoffen und zur Änderung der Richtlinie 93/12/EWG des Rates, ABl. Nr. L 350 vom 28.12.1998 S. 58, geändert durch die Richtlinie 2009/30/EG, ABl. Nr. L 140 vom 05.06.2009 S. 88,
-- 3. die Richtlinie 2011/63/EU zur Änderung der Richtlinie 98/70/EG des Europäischen Parlaments und des Rates über die Qualität von Otto- und Dieselkraftstoffen zwecks Anpassung an den technischen Fortschritt, ABl. Nr. L 147 vom 02.06.2011 S. 15
+- 3. die Richtlinie 2011/63/EU zur Änderung der Richtlinie 98/70/EG des Europäischen Parlaments und des Rates über die Qualität von Otto- und Dieselkraftstoffen zwecks Anpassung an den technischen Fortschritt, ABl. Nr. L 147 vom 02.06.2011 S. 15 und
+- 4. Richtlinie 2014/94/EU über den Aufbau der Infrastruktur für alternative Kraftstoffe, ABl. Nr. L 307 vom 28.10.2014 S. 1,
 umgesetzt.
 
 ## Anl. 1
