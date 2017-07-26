@@ -13,10 +13,10 @@ language_status: "official"
 # Eignungsprüfungsverordnung-Binnenschifffahrtsgewerbe
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12155760","since":"1995-07-26"} -->
+<!-- {"label":"§ 1","id":"NOR40195299","since":"2017-07-26","amended_by":"BGBl. II Nr. 199/2017"} -->
 
 **Geltungsbereich**
-§ 1. Die nachfolgenden Bestimmungen gelten für die Erlangung der fachlichen Eignung für die Ausübung des Binnenschiffahrtsgewerbes auf den in § 74 des Schiffahrtsgesetzes 1990 angeführten Gewässern.
+§ 1. Die nachfolgenden Bestimmungen gelten für die Erlangung der fachlichen Eignung für die Ausübung des Binnenschifffahrtsgewerbes auf den in § 74 des Schiffahrtsgesetzes 1990 angeführten Gewässern.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12155761","since":"1995-07-26"} -->
@@ -52,10 +52,10 @@ language_status: "official"
 § 6. Die Prüfung kann im Falle des Nichtbestehens frühestens nach zwei Monaten wiederholt werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40031679","since":"2002-06-15","amended_by":"BGBl. II Nr. 225/2002"} -->
+<!-- {"label":"§ 7","id":"NOR40195300","since":"2017-07-26","amended_by":"BGBl. II Nr. 199/2017"} -->
 
 **Prüfungsgebühr**
-§ 7. (1) Der Prüfungswerber hat als Kostenbeitrag zur Durchführung der Prüfung eine Gebühr von 12 vH des Gehalts eines Bundesbediensteten die Dienstklasse V, Gehaltsstufe 2, einschließlich einer allfälligen Teuerungszulage, aufgerundet auf einen durch fünf teilbaren Eurobetrag, zu entrichten.
+§ 7. (1) Der Prüfungswerber hat als Kostenbeitrag zur Durchführung der Prüfung eine Gebühr in Höhe von 12 vH des zum Zeitpunkt der Prüfung geltenden, im Teil II des Bundesgesetzblatts vom Bundeskanzler kundgemachten besoldungsrechtlichen Referenzbetrags gemäß § 3 Abs. 4 des Gehaltsgesetzes 1956 – GehG, BGBl. Nr. 54/1956, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 119/2016, aufgerundet auf einen durch fünf teilbaren Eurobetrag, zu entrichten.
 (2) Zur Bezahlung der Entschädigung an die Mitglieder der Prüfungskommission hat der Landeshauptmann neun Zehntel der Prüfungsgebühr auf die Mitglieder der Prüfungskommission zu gleichen Teilen aufzuteilen. Das verbleibende Zehntel ist zur Abdeckung des durch die Abhaltung der Prüfung entstandenen sonstigen besonderen Verwaltungsaufwandes zu verwenden.
 
 ## § 8
@@ -108,19 +108,20 @@ ______________
 1) im Europäischen Wirtschaftsraum als „ Fachschule“ bezeichnet
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12155768","since":"1995-07-26"} -->
+<!-- {"label":"§ 9","id":"NOR40195301","since":"2017-07-26","amended_by":"BGBl. II Nr. 199/2017"} -->
 
 **Eignungsnachweis durch Berufspraxis**
-§ 9. Die Prüfungskommission hat auf Antrag des Prüfungswerbers auf Grund des Nachweises einer mindestens dreijährigen, nicht untergeordneten Tätigkeit in einem Schiffahrtsunternehmen mit Sitz in einem EWR-Staat eine Bescheinigung entsprechend dem Muster der Anlage 4 auszustellen.
+§ 9. Die Prüfungskommission hat auf Antrag des Prüfungswerbers auf Grund des Nachweises einer mindestens dreijährigen, nicht untergeordneten Tätigkeit in einem Schifffahrtsunternehmen mit Sitz in einem EWR-Staat eine Bescheinigung entsprechend dem Muster der Anlage 4 auszustellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12155769","since":"1995-07-26"} -->
+<!-- {"label":"§ 10","id":"NOR40195302","since":"2017-07-26","amended_by":"BGBl. II Nr. 199/2017"} -->
 
 **Inkrafttreten**
-§ 10. Diese Verordnung tritt mit dem auf ihre Kundmachung folgenden Tag in Kraft.
+§ 10. (1) Diese Verordnung tritt mit dem auf ihre Kundmachung folgenden Tag in Kraft.
+(2) Diese Verordnung in der Fassung der Verordnung BGBl. II Nr. 199/2017 tritt mit dem auf ihre Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12155770","since":"1995-07-26"} -->
+<!-- {"label":"Anl. 1","id":"NOR40195303","since":"2017-07-26","amended_by":"BGBl. II Nr. 199/2017"} -->
 
 **Anlage 1**
 Sachgebiete der Prüfung
@@ -142,7 +143,7 @@ Für die Ausübung des Gewerbes erforderliche Kenntnisse im Zivil-, Handels-, So
   - e) Ausstellung von Rechnungen,
   - f) Hilfsgewerbetreibende des Verkehrs (82/470/EWG).
 - 3. Zugang zum Markt:
-  - a) gewerberechtliche Vorschriften des Binnenschiffahrtsgewerbes,
+  - a) gewerberechtliche Vorschriften des Binnenschifffahrtsgewerbes,
   - b) Beförderungsdokumente,
   - c) zuständige Behörden.
 - 4. Technische Normen und technischer Betrieb:
@@ -153,7 +154,7 @@ Für die Ausübung des Gewerbes erforderliche Kenntnisse im Zivil-, Handels-, So
   - e) Liegezeit und Überliegezeit; Hafenentgelte.
 - 5. Verkehrssicherheit:
   - a) Rechts- und Verwaltungsvorschriften für den Binnenschiffsverkehr,
-  - b) Pflichten des Zulassungs- bzw. Fahrzeuginhabers nach Zulassungsrecht und Schiffahrtspolizeirecht,
+  - b) Pflichten des Zulassungs- bzw. Fahrzeuginhabers nach Zulassungsrecht und Schifffahrtspolizeirecht,
   - c) Besatzungsvorschriften,
   - d) die besondere Verantwortung des Schiffsführers bei der Beförderung von gefährlichen Gütern,
   - e) Unfallverhütung und bei Unfällen oder anderen Zwischenfällen zu ergreifende Maßnahmen.
@@ -161,7 +162,7 @@ Für die Ausübung des Gewerbes erforderliche Kenntnisse im Zivil-, Handels-, So
   - a) Bestimmungen, die auf Grund einzelstaatlicher Rechtsvorschriften, gemeinschaftlicher Regeln und internationaler Übereinkommen und Abkommen für den Binnenschiffsverkehr zwischen den EWR-Mitgliedsstaaten sowie zwischen dem EWR und Drittländern gelten, insbesondere auf den Gebieten der Befrachtung sowie der Beförderungspreise und -bedingungen,
   - b) allgemeine Grundsätze des Zollrechtes und Zollvorschriften,
   - c) kombinierter Verkehr zwischen Landverkehrsträgern und Schiff mit seinen verschiedenen Techniken sowie Ro/Ro-Verkehr (in Verbindung mit Landverkehrsträgern),
-  - d) wichtigste schiffahrtspolizeiliche Vorschriften in den Mitgliedsstaaten.
+  - d) wichtigste schifffahrtspolizeiliche Vorschriften in den Mitgliedsstaaten.
 B. Personenbeförderung mit Fahrzeugen, die für die Beförderung von mehr als 12 Fahrgästen zugelassen sind
 - 1. Recht:
 Für die Ausübung des Gewerbes erforderliche Kenntnisse im Zivil-, Handels-, Sozial- und Steuerrecht, insbesondere in bezug auf:
@@ -180,12 +181,12 @@ Für die Ausübung des Gewerbes erforderliche Kenntnisse im Zivil-, Handels-, So
   - b) Zulassungsbedingungen; Registerrecht; Schiffseichung.
 - 4. Verkehrssicherheit:
   - a) Rechts- und Verwaltungsvorschriften für den Binnenschiffsverkehr,
-  - b) Pflichten des Zulassungs- bzw. Fahrzeuginhabers nach Zulassungsrecht und Schiffahrtspolizeirecht,
+  - b) Pflichten des Zulassungs- bzw. Fahrzeuginhabers nach Zulassungsrecht und Schifffahrtspolizeirecht,
   - c) Besatzungsvorschriften,
   - d) Unfallverhütung und bei Unfällen oder anderen Zwischenfällen zu ergreifende Maßnahmen.
 - 5. Zusätzliche Sachgebiete für den grenzüberschreitenden Verkehr:
   - a) Bestimmungen, die auf Grund einzelstaatlicher Rechtsvorschriften, gemeinschaftlicher Regeln und internationaler Übereinkommen und Abkommen für den Binnenschiffsverkehr zwischen den EWR-Mitgliedsstaaten sowie zwischen dem EWR und Drittländern gelten, insbesondere auf den Gebieten der Beförderungspreise und -bedingungen,
-  - b) wichtigste schiffahrtspolizeiliche Vorschriften in den Mitgliedsstaaten.
+  - b) wichtigste schifffahrtspolizeiliche Vorschriften in den Mitgliedsstaaten.
 C. Personenbeförderung mit Fahrzeugen, die für die Beförderung von bis zu 12 Fahrgästen zugelassen sind
 - 1. Recht:
 Für die Ausübung des Gewerbes erforderliche Kenntnisse im Schadenersatzrecht und im Steuerrecht.
@@ -196,14 +197,15 @@ Beförderungspreise und -bedingungen.
   - b) Zulassungsbedingungen.
 - 4. Verkehrssicherheit:
   - a) Rechts- und Verwaltungsvorschriften für den Binnenschiffsverkehr,
-  - b) Pflichten des Zulassungs- bzw. Fahrzeuginhabers nach Zulassungsrecht und Schiffahrtspolizeirecht,
+  - b) Pflichten des Zulassungs- bzw. Fahrzeuginhabers nach Zulassungsrecht und Schifffahrtspolizeirecht,
   - c) Unfallverhütung und bei Unfällen oder anderen Zwischenfällen zu ergreifende Maßnahmen.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12155771","since":"1995-07-26"} -->
+<!-- {"label":"Anl. 2","id":"NOR40195304","since":"2017-07-26","amended_by":"BGBl. II Nr. 199/2017"} -->
 
 **Anlage 2**
-(Anm.: Anlage 2 ist als PDF dokumentiert.)
+(Anm.: Anlage 2 ist als PDF dokumentiert.
+Die Novellierungsanweisung der Novelle BGBl. II Nr. 199/2017. konnte nicht eingearbeitet werden und lautet: „Die Worte „Schiffahrt“ und „schiffahrt“, auch in allen Wortverbindungen mit Ausnahme der Wortverbindung „Schiffahrtsgesetzes 1990“, werden durch „Schifffahrt“ und „schifffahrt“ ersetzt.“)
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR12155772","since":"1995-07-26"} -->
@@ -212,7 +214,8 @@ Beförderungspreise und -bedingungen.
 (Anm.: Anlage 3 ist als PDF dokumentiert.)
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR12155773","since":"1995-07-26"} -->
+<!-- {"label":"Anl. 4","id":"NOR40195305","since":"2017-07-26","amended_by":"BGBl. II Nr. 199/2017"} -->
 
 **Anlage 4**
-(Anm.: Anlage 4 ist als PDF dokumentiert.)
+(Anm.: Anlage 4 ist als PDF dokumentiert.
+Die Novellierungsanweisung der Novelle BGBl. II Nr. 199/2017. konnte nicht eingearbeitet werden und lautet: „Die Worte „Schiffahrt“ und „schiffahrt“, auch in allen Wortverbindungen mit Ausnahme der Wortverbindung „Schiffahrtsgesetzes 1990“, werden durch „Schifffahrt“ und „schifffahrt“ ersetzt.“)
