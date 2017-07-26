@@ -24,17 +24,38 @@ language_status: "official"
 (5) Die Unternehmungen für sportliche Veranstaltungen dürfen nur mit Zustimmung des Staatsamtes für Inneres und Unterricht im Einvernehmen mit dem Staatsamte für Finanzen Abzüge von den Wetteinsätzen beim Totalisateur vornehmen oder den Wettenden und den an ihrem Sitze wettenabschließenden Buchmachern sonstige Leistungen auferlegen; die Höhe dieser Abzüge oder Leistungen wird vom Staatsamte für Inneres und Unterricht im Einvernehmen mit dem Staatsamte für Finanzen festgesetzt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40005326","since":"1919-09-01"} -->
+<!-- {"label":"§ 2","id":"LBG40019410","since":"2017-07-26","amended_by":"LGBl. Nr. 49/2017"} -->
 
 **§ 2**
-(1) Wer ohne Bewilligung der Landesregierung Wetten aus Anlass sportlicher Veranstaltungen gewerbemäßig abschließt oder vermittelt oder bei diesem Abschlusse (dieser Vermittlung) mitwirkt, ferner wer die ihm erteilte Bewilligung der Landesregierung überschreitet, wird mit Arrest von drei Tagen bis zu sechs Monaten bestraft. Mit der Freiheitsstrafe kann Geldstrafe bis zu 20.000 K verbunden werden.
-(2) Einer Geldstrafe von 500 K bis 20.000 K unterliegt, wer in einem zur Ausübung seiner Erwerbstätigkeit bestimmten allgemein zugänglichen Betriebsraume (Gast und Schankgewerbelokalität, Vergnügungsunternehmung usw.) die gewerbemäßige Vermittlung oder den gewerbemäßigen Abschluss der im ersten Absatze bezeichneten Wetten erlaubt.
+(1) Wer ohne Bewilligung der Landesregierung Wetten aus Anlass sportlicher Veranstaltungen gewerbemäßig abschließt oder vermittelt oder bei diesem Abschlusse (dieser Vermittlung) mitwirkt, ferner wer die ihm erteilte Bewilligung der Landesregierung überschreitet, wird mit Arrest von drei Tagen bis zu sechs Monaten bestraft. Mit der Freiheitsstrafe kann Geldstrafe bis zu 2 180 Euro verbunden werden.
+(2) Einer Geldstrafe bis zu 2 180 Euro unterliegt, wer in einem zur Ausübung seiner Erwerbstätigkeit bestimmten allgemein zugänglichen Betriebsraume (Gast und Schankgewerbelokalität, Vergnügungsunternehmung usw.) die gewerbemäßige Vermittlung oder den gewerbemäßigen Abschluss der im ersten Absatze bezeichneten Wetten erlaubt.
 (3) Derselben Strafe unterliegt:
 - 1. wer bei dem gewerbemäßigen Abschlusse oder der gewerbemäßigen Vermittlung der im vorhergehenden Absatze angeführten Wetten mitwirkt;
 - 2. wer in einem zur Ausübung seiner Erwerbstätigkeit bestimmten, allgemein zugänglichen Betriebsraume (Gast und Schankgewerbelokalität, Vergnügungsunternehmung usw.) die gewerbemäßige Vermittlung oder den gewerbemäßigen Abschluss der im ersten Absatze bezeichneten Wetten duldet.
 (4) Mit der Bestrafung nach dem ersten und zweiten Absatze ist der Verfall der bei Ergreifung auf frischer Tat vorgefundenen, zur strafbaren Handlung verwendeten Betriebsmittel, Wetteinsätze und Gewinste des Übertreters zu verbinden.
 (5) Zur Bestrafung ist die politische Bezirksbehörde un, wo sich eine staatliche Sicherheitsbehörde befindet, diese berufen.
 (6) Wird eine Geldstrafe verhängt, so ist gleichzeitig für den Fall ihrer Unvereinbringlichkeit eine Arreststrafe zu bemessen.
+
+## § 2a
+<!-- {"label":"§ 2a","id":"LBG40019413","since":"2017-07-26","amended_by":"LGBl. Nr. 49/2017"} -->
+
+**§ 2a**
+(1) Buchmacher und Totalisateure haben Vorgänge, die einen Zusammenhang mit Geldwäsche oder Terrorismusfinanzierung besonders nahe legen, insbesondere solche mit Personen aus oder in Staaten, in denen laut glaubwürdiger Quelle ein erhöhtes Risiko der Geldwäsche und der Terrorismusfinanzierung anzunehmen ist, besondere Aufmerksamkeit zu widmen. Dies gilt insbesondere für komplexe oder unüblich große Transaktionen oder Transaktionen von unüblichem Muster. In solchen Fällen haben die Buchmacher und Totalisateure soweit möglich den Hintergrund und Zweck solcher Vorgänge zu prüfen und die Ergebnisse im Wettbuch zu dokumentieren.
+(2) Als glaubwürdige Quelle im Sinne des Abs. 1 in Bezug auf Staaten, in denen ein erhöhtes Risiko der Geldwäsche und der Terrorismusfinanzierung anzunehmen ist, gilt die Delegierte Verordnung (EU) 2016/1675 der Europäischen Kommission vom 14. Juli 2016 in der jeweils geltenden Fassung.
+(3) Ein erhöhtes Risiko der Geldwäsche oder Terrorismusfinanzierung im Sinne des Abs. 1 liegt jedenfalls dann vor, wenn
+- 1. der Wettkunde oder die für ihn vertretungsbefugte Person oder eine Person, zu der der Wettkunde eine wesentliche Geschäftsbeziehung unterhält, seinen Wohnsitz oder Sitz in einem Staat hat, in dem laut glaubwürdiger Quelle (Abs. 2) ein erhöhtes Risiko der Geldwäsche und der Terrorismusfinanzierung anzunehmen ist,
+- 2. der Treugeber oder der wirtschaftliche Eigentümer seinen Wohnsitz oder Sitz in einem Staat hat, in dem laut glaubwürdiger Quelle (Abs. 2) ein erhöhtes Risiko der Geldwäsche und der Terrorismusfinanzierung anzunehmen ist, oder
+- 3. die Transaktion über ein Konto abgewickelt wird, das bei einem Kreditinstitut in einem Staat ein-gerichtet ist, in dem laut glaubwürdiger Quelle (Abs. 2) ein erhöhtes Risiko der Geldwäsche und der Terrorismusfinanzierung anzunehmen ist.
+(4) Ergibt sich der begründete Verdacht, dass ein bereits erfolgter, ein laufender oder ein bevorstehender Wettvorgang der Geldwäsche oder Terrorismusfinanzierung dient, so haben Buchmacher und Totalisateure die Geldwäschemeldestelle des Bundes unverzüglich in Kenntnis zu setzen und bis zur Entscheidung der Geldwäschemeldestelle jede weitere Abwicklung des Wettvorgangs (Annahme der Wette, Ausbezahlung des Gewinns etc.) zu unterlassen. Dies gilt nicht, wenn die Gefahr besteht, dass die Verzögerung des Wettvorgangs die Ermittlung des Sachverhalts erschwert oder verhindert.
+(5) Ergibt sich der Verdacht oder der berechtigte Grund zur Annahme, dass der Wettkunde nicht auf eigene Rechnung handelt, so haben Buchmacher und Totalisateure den Wettkunden aufzufordern, die Identität des Treugebers mit einem amtlichen Lichtbildausweis nachzuweisen. Wird dieser Aufforderung nicht nachgekommen oder ist der Identitätsnachweis ungenügend, dürfen mit dem Wettkunden keine Wetten abgeschlossen oder Gewinne ausbezahlt werden und ist die Geldwäschemeldestelle des Bundes in Kenntnis zu setzen.
+(6) Buchmacher und Totalisateure haben sicherzustellen, dass ihnen Verdachtsmomente im Sinne der Abs. 1 bis 5 von ihren Arbeitnehmern oder vom Personal in den Wettannahmestellen weitergeleitet werden.
+(7) Übersteigt im Fall einer gewonnenen Wette der auszuzahlende Gewinn je Wettabschluss den Betrag von 2 000 Euro, haben der Buchmacher und Totalisateur, unbeschadet der sonstigen zu ergreifenden Maßnahmen gegen Geldwäsche und Terrorismusfinanzierung, die Identität des Kunden mit einem amtlichen Lichtbildausweis festzustellen und diesen Vorgang sowie die Daten des amtlichen Lichtbildausweises im Wettbuch, das zumindest fünf Jahre zur Einsicht der Behörde aufzubewahren ist, zu dokumentieren.
+
+## § 2b
+<!-- {"label":"§ 2b","id":"LBG40019414","since":"2017-07-26","amended_by":"LGBl. Nr. 49/2017"} -->
+
+**§ 2b**
+Für die Erteilung der Bewilligung für Buchmacher ist je Standort der Nachweis der wirtschaftlichen Leistungsfähigkeit durch eine Bankgarantie eines in der Europäischen Union oder eines in einem nach dem Recht der Europäischen Union gleichgestellten Staat gelegenen Geldinstituts mit einer Gültigkeitsdauer von mindestens einem Jahr in angemessener Höhe zu erbringen. Unabhängig von der Anzahl der Standorte wird die Höhe der Bankgarantie je Buchmacher mit maximal 1 000 000 Euro begrenzt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40010419","since":"1920-05-04","amended_by":"RGBl.Nr. 193/1920"} -->
@@ -52,7 +73,7 @@ language_status: "official"
 Der Gewinst, der bei einer Wette erzielt wird, welche aus Anlass einer sportlichen Veranstaltung vom Totalisateur vermittelt oder beim Buchmacher abgeschlossen wurde, unterliegt einer Gebühr (Gewinstgebühr) nach Maßgabe des diesem Gesetze angeschlossenen Tarifes.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40010420","since":"1920-05-04","amended_by":"RGBl.Nr. 193/1920"} -->
+<!-- {"label":"§ 5","id":"LBG40019411","since":"2017-07-26","amended_by":"LGBl. Nr. 49/2017"} -->
 
 **§ 5**
 (1) Der Buchmacher hat an Stelle der Gebühren von den ihm aus den einzelnen Wetten zufließenden Gewinnen eine jährliche Pauschalgebühr von 20 Prozent des sich für ihn in dem betreffenden Kalenderjahre ergebenden Gesamtgewinnes zu entrichten.
@@ -60,7 +81,6 @@ Der Gewinst, der bei einer Wette erzielt wird, welche aus Anlass einer sportlich
 Zunächst ist die Gesamtsumme der in dem betreffenden Kalenderjahre auf Grund von Wetten der im § 3, Absatz 2 bezeichneten Art tatsächlich geleisteten oder dem Buchmacher durch Gutschrift zugeflossenen Wetteinsätze festzustellen; von dieser Gesamtsumme sind sodann die in demselben Kalenderjahre vom Buchmacher den anderen Wettkontrahenten tatsächlich ausbezahlten oder gutgeschreibenen Wettgewinste, ferner die vom Buchmacher dem Unternehmer der sportlichen Veranstaltung für die Gestattung des Wettbetriebes im Sportraum vertragsmäßig geleistete, auf das betreffende Kalenderjahr entfallende Vergütung (Standgeld) in Anzug zu bringen. Die Wetteinsätze und Wettgewinste sind jeweils in die Berechnung der Pauschalgebühr für dasjenige Kalenderjahr einzubeziehen, in dem sie bezahlt oder gutgeschrieben wurden, ohne Rücksicht darauf, in welchem Kalenderjahr die Wette, auf der diese Einsätze und Gewinste beruhen, abgeschlossen wurde.
 (3) Wird eine Wette vor Abhaltung der sportlichen Veranstaltung rückgängig gemacht, so ist der diese Wette betreffende Wetteinsatz aus der Berechnungsgrundlage der Pauschalgebühr auszuscheiden.
 (4)Abzugsfähig im Sinne des dritten Absatzes sind nur diejenigen Wettgewinste, welche nach den Bestimmungen des § 4 der Gebühreneinrichtung erwiesenermaßen unterzogen wurden.
-(5) Wenn ein Buchmacher das Recht, seine gewerbemäßige Tätigkeit in Deutschösterreich auszuüben, vor Schluss des Kalenderjahres verliert (§ 1 Absatz 4) oder wenn er vor Schluss des Kalanderjahres seine Tätigkeit in Deutschösterreich einstellt, so ist die Pauschalgebühr für denjenigen Teil des Kalenderjahres zu berechnen und zu entrichten, welcher bis zum Verluste des Rechtes zur Ausübung der gewerblichen Tätigkeit oder bis zur Einstellung der letzteren abgelaufen ist.
 
 ## § 6
 <!-- {"label":"§ 6","id":"LBG40005330","since":"1919-09-01"} -->
@@ -107,10 +127,10 @@ Zunächst ist die Gesamtsumme der in dem betreffenden Kalenderjahre auf Grund vo
 (3) Für die von der Totalisateurunternehmung einzuhebenden Gebührenerhöhungen haften auch die Veranstalter jener sportlichen Unternehmung, an welche der Totalisateur angeschlossen ist, zur ungeteilten Hand mit dem Totalisateur.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40005335","since":"1919-09-01"} -->
+<!-- {"label":"§ 11","id":"LBG40019412","since":"2017-07-26","amended_by":"LGBl. Nr. 49/2017"} -->
 
 **§ 11**
-Jede Übertretung der in den §§ 3 bis 9 enthaltenen Vorschriften oder der zur Durchführung dieser Vorschriften erlassenen Anordnungen und behördlichen Aufträge kann von der Finanzbehörde mit Ordnungsstrafen bis 5000 K geahndet werden. Für jeden Wiederholungsfall und bei fortgesetzter Außerachtlassung, für jede fruchtlose Mahnung kann eine weitere Ordnungsstrafe bis zum genannten Höchstbetrage verhängt werden.
+Jede Übertretung der in den §§ 3 bis 9 enthaltenen Vorschriften oder der zur Durchführung dieser Vorschriften erlassenen Anordnungen und behördlichen Aufträge kann von der Finanzbehörde mit Ordnungsstrafen bis 2 180 Euro geahndet werden. Für jeden Wiederholungsfall und bei fortgesetzter Außerachtlassung, für jede fruchtlose Mahnung kann eine weitere Ordnungsstrafe bis zum genannten Höchstbetrage verhängt werden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG40013178","since":"1994-01-01","amended_by":"LGBl. Nr. 13/1993"} -->
@@ -156,6 +176,20 @@ Die denselben Gegenstand wie dieses Gesetz betreffenden älteren Vorschriften tr
 
 **§ 17**
 Mit dem Vollzuge dieses Gesetzes, welches am zehnten Tage nach seiner Kundmachung in Wirksamkeit tritt, und mit der Erlassung von Übergangsbestimmungen sind die Staatsämter für Finanzen und für Inneres und Unterricht betraut.
+
+## § 18
+<!-- {"label":"§ 18","id":"LBG40019415","since":"2017-07-26","amended_by":"LGBl. Nr. 49/2017"} -->
+
+**IV. Schlussbestimmungen**
+**§ 18**
+**Umsetzungshinweis**
+Durch die §§ 2a und 2b dieses Gesetzes werden die Richtlinie (EU) 2015/849 des Europäischen Parlaments und des Rates vom 20. Mai 2015 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission, ABl. L 141 vom 05.06.2015 S. 73, umgesetzt.
+
+## § 19
+<!-- {"label":"§ 19","id":"LBG40019416","since":"2017-07-26","amended_by":"LGBl. Nr. 49/2017"} -->
+
+**§ 19**
+§§ 2, 2a, 2b, 5 Abs. 5, 11 und 18 in der Fassung des Gesetzes LGBl. Nr. 49/2017 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40005343","since":"1920-05-04","amended_by":"RGBl.Nr. 193/1920"} -->
