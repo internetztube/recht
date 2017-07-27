@@ -3173,7 +3173,7 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 
 § 271. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 272
-<!-- {"label":"§ 272","id":"NOR40168781","since":"2015-02-21","amended_by":"BGBl. I Nr. 34/2015"} -->
+<!-- {"label":"§ 272","id":"NOR40194652","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Inkrafttreten**
 § 272. (1) Die §§ 72 Abs. 3, 75 Abs. 3 Z 6 und 7, 76 und 104 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft.
@@ -3187,6 +3187,7 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 
 (9) § 70 Abs. 2 erster Satz und § 254 Abs. 1 Z 4 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Mai 2011 in Kraft. § 70 Abs. 2 erster Satz ist in dieser Fassung anzuwenden, wenn das zuzustellende Schriftstück nach dem 30. April 2011 abgefertigt wird.
 (10) § 243 Abs. 1, § 244 Abs. 1 und § 246 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 treten mit 1. Jänner 2016 in Kraft.
 (11) §§ 226, 230, 232 bis 234 und 243 in der Fassung des Bundesgesetzes über die Sanierung und Abwicklung von Banken, BGBl. I Nr. 98/2014, treten mit 1. Jänner 2015 in Kraft.
+(12) § 20 Abs. 4 Z 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 tritt mit 3. Jänner 2018 in Kraft.
 
 ## § 273
 <!-- {"label":"§ 273","id":"NOR40118062","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
@@ -3253,12 +3254,18 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 
 § 277. § 20 Abs. 4 in der Fassung der Exekutionsordnungs-Novelle 2014, BGBl. I Nr. 69/2014, tritt mit 1. Jänner 2014 in Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40168782","since":"2015-02-21"} -->
+<!-- {"label":"Art. 1","id":"NOR40194650","since":"2017-07-27"} -->
 
 **Artikel 1**
-**Umsetzung von Richtlinien der Europäischen Union**
-**(Anm.: aus BGBl. I Nr. 34/2015, zu den §§ 243, 244 und 246, BGBl. Nr. 337/1914)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (Neufassung), (ABl. Nr. L 335 vom 17.12.2009 S. 1), zuletzt geändert durch die Richtlinie 2014/51/EU ABl. Nr. L 153 vom 22.05.2014 S. 1.
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 107/2017, zu § 20, BGBl. Nr. 337/1914)**
+Mit diesem Bundesgesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
+- 1. die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116 und
+- 2. die delegierte Richtlinie (EU) 2017/593 zur Ergänzung der Richtlinie 2014/65/EU im Hinblick auf den Schutz der Finanzinstrumente und Gelder von Kunden, Produktüberwachungspflichten und Vorschriften für die Entrichtung beziehungsweise Gewährung oder Entgegennahme von Gebühren, Provisionen oder anderen monetären oder nicht-monetären Vorteilen, ABl. Nr. L 87 S. 500.
+Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der Europäischen Union:
+- 1. der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1,
+- 2. der delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1, und
+- 3. der delegierten Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160380","since":"1999-05-01"} -->
