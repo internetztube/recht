@@ -775,7 +775,7 @@ Darüber hinaus hat der AIFM, der den betreffenden AIF verwaltet, den Vorstand d
 (11) Die FMA kann bei Umbrella-Konstruktionen auch den Vertrieb von Anteilen eines AIF, die im Geltungsbereich dieses Bundesgesetzes vertrieben werden dürfen, unter Beachtung des Abs. 9 untersagen, wenn weitere Anteile von Teilfonds derselben Umbrella-Konstruktion im Geltungsbereich dieses Bundesgesetzes vertrieben werden, die das Anzeigeverfahren nach Abs. 3 nicht ordnungsgemäß durchlaufen haben.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40163817","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
+<!-- {"label":"§ 48","id":"NOR40195391","since":"2017-07-27","amended_by":"BGBl. I Nr. 106/2017"} -->
 
 **8.Teil**
 **Vertrieb an Privatkunden**
@@ -853,7 +853,7 @@ Darüber hinaus hat der AIFM, der den betreffenden AIF verwaltet, den Vorstand d
 - 4. Beteiligungen an Unternehmen und Geldmarktinstrumente gemäß § 70 InvFG 2011, die einem Währungsrisiko unterliegen, 30 vH des Fondsvermögens nicht übersteigen;
 - 5. für den AIF in Unternehmensbeteiligungen keine Hebelfinanzierung eingesetzt wird, keine Leerverkäufe stattfinden und eine Kreditaufnahme nicht zulässig ist;
 - 6. Derivate nur zur Absicherung von im AIF in Unternehmensbeteiligungen gehaltenen Vermögensgegenständen gehalten werden dürfen;
-- 7. der gemäß § 17 ermittelte Nettoinventarwert des AIF in Unternehmensbeteiligungen jedes Mal dann veröffentlicht wird, wenn eine Ausgabe oder eine Rücknahme der Anteile des AIF in Unternehmensbeteiligungen stattfindet, mindestens aber einmal im Monat;
+- 7. der gemäß § 17 ermittelte Nettoinventarwert des AIF in Unternehmensbeteiligungen jedes Mal dann veröffentlicht wird, wenn eine Ausgabe oder eine Rücknahme der Anteile des AIF in Unternehmensbeteiligungen stattfindet, mindestens aber einmal im Quartal;
 - 8. sämtliche Vertriebsunterlagen an drucktechnisch hervorgehobener Stelle einen Hinweis auf das besondere mit dieser Veranlagung verbundene Risiko (Risikohinweis) und die eingeschränkte Liquidität enthalten;
 - 9. ein Halbjahresbericht spätestens zwei Monate nach Ablauf des Halbjahres erstellt wird;
 - 10. ein Kundeninformationsdokument in deutscher Sprache, das die wesentlichen Anlegerinformationen enthält und dem KID gemäß § 134 InvFG 2011 sowie der dazu erlassenen Verordnung gleichwertig ist, vorliegt;
@@ -1201,7 +1201,7 @@ Die FMA als zuständige Behörde hat die ersuchenden zuständigen Behörden übe
 § 73. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Finanzen betraut.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40189798","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 74","id":"NOR40195155","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Inkrafttreten**
 § 74. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 35 bis 37, §§ 39 bis 46, § 56 Abs. 5 und 6 und § 60 mit 22. Juli 2013 in Kraft. § 60 tritt mit dem der Kundmachung folgenden Tag in Kraft. §§ 35 bis 37 und §§ 39 bis 46 gelten gemäß dem von der Europäischen Kommission nach Artikel 67 Abs. 6 der Richtlinie 2011/61/EU erlassenen delegierten Rechtsakte und erst ab dem darin bestimmten Zeitpunkt.
@@ -1213,7 +1213,7 @@ Die FMA als zuständige Behörde hat die ersuchenden zuständigen Behörden übe
 (7) § 19 Abs. 6 Z 3, § 35 Abs. 3 Z 2, § 36 Abs. 3 Z 2, § 38 Abs. 1 Z 3, § 39 Abs. 5 Z 4, § 42 Abs. 2 Z 2 und § 47 Abs. 5 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit 1. Jänner 2017 in Kraft. § 10 Abs. 3 und § 60 Abs. 3 und 4 treten mit Ablauf des 31. Dezember 2016 außer Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40189802","since":"2016-12-31"} -->
+<!-- {"label":"Art. 1","id":"NOR40195157","since":"2017-07-27"} -->
 
 **Artikel 1**
 **Umsetzung von Richtlinien der Europäischen Union**
