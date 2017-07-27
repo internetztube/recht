@@ -2834,7 +2834,7 @@ zu erfolgen hat.
 § 263. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR40191764","since":"2017-03-30","amended_by":"BGBl. I Nr. 37/2017"} -->
+<!-- {"label":"§ 264","id":"NOR40194131","since":"2017-07-27","amended_by":"BGBl. I Nr. 104/2017"} -->
 
 **IX. Teil**
 **Wirksamkeitsbeginn und Vollziehung**
@@ -2882,6 +2882,7 @@ zu erfolgen hat.
 (29) §§ 144 Abs. 2a, 146 Abs. 2 und 158 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 treten mit 1. Jänner 2014 in Kraft.
 (30) Die §§ 61 Abs. 1 erster Satz und Abs. 2a, 75 Abs. 2, 82 Abs. 1 erster Satz, 88 Abs. 2, 88b Abs. 5 erster Satz, 118 Abs. 1, 196 Abs. 1 erster Satz, 201 Abs. 1, 237 Abs. 1 erster Satz und 243 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2017 treten mit 1. Jänner 2017 in Kraft und gelten für Organe der Arbeitnehmerschaft, deren Konstituierung nach dem 31. Dezember 2016 erfolgt.
 (31) § 105 Abs. 3b letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2017 gilt für Arbeitnehmer, die nach dem 30. Juni 2017 eingestellt werden.
+(32) §§ 110 Abs. 1, 2a bis 2d, 6 und 6b sowie § 247 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2017 treten mit 1. Jänner 2018 in Kraft und gelten für die Entsendungen von Arbeitnehmervertretern durch Organe der Arbeitnehmerschaft, deren Wahl nach dem 31. Dezember 2017 erfolgt.
 _________________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen
 
