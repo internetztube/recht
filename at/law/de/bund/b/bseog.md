@@ -195,12 +195,6 @@ language_status: "official"
 **Vorbereitende Maßnahmen**
 § 19. Von dem der Kundmachung dieses Bundesgesetzes folgenden Tag sind, soweit nicht bereits erfolgt, alle Maßnahmen zu setzen, die für eine unverzügliche Aufnahme der Tätigkeit der Gesellschaft erforderlich sind.
 
-## § 20
-<!-- {"label":"§ 20","id":"NOR12127994","since":"1998-08-21"} -->
-
-**Außerkrafttreten von Bestimmungen**
-§ 20. § 2 Abs. 4 Z 2, § 4 und §§ 6 bis 8 treten außer Kraft, wenn kein Geschäftsanteil an der Gesellschaft mehr im Eigentum des Bundes steht.
-
 ## § 20a
 <!-- {"label":"§ 20a","id":"NOR40087622","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
 
