@@ -88,20 +88,24 @@ nicht nachkommt, begeht eine Verwaltungsübertretung und ist von der FMA mit ein
 § 10. Auf Verfahren zur Registrierung von Ratingagenturen, bei denen der Registrierungsantrag bis zum 7. September 2010 bei den zuständigen Behörden des Herkunftsmitgliedstaats oder dem betreffenden Kollegium eingegangen ist und die nicht nach Art. 40a Abs. 1 der EG-Verordnung an ESMA abzugeben sind, findet dieses Gesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2010 Anwendung.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40166946","since":"2014-12-30","amended_by":"BGBl. I Nr. 98/2014"} -->
+<!-- {"label":"§ 11","id":"NOR40195308","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Inkrafttreten**
 § 11. (1) § 5 Abs. 1 und 2 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Mai 2012 in Kraft.
 (2) § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013 tritt mit 1. Jänner 2014 in Kraft.
 (3) § 1 Abs. 1, § 2 dritter Satz, § 3 Abs. 1 dritter Satz und § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2014 treten am 1. Jänner 2015 in Kraft.
+(4) § 6 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 tritt mit Ablauf des 2. Jänner 2018 außer Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40166941","since":"2014-12-30"} -->
+<!-- {"label":"Art. 1","id":"NOR40195306","since":"2017-07-27"} -->
 
 **Artikel 1**
-**Umsetzungshinwei**
-**(Anm.: aus BGBl. I Nr. 98/2014, zu den §§ 1, 2, 3 und 5, BGBl. I Nr. 68/2010)**
-Mit diesem Bundesgesetz werden
-- 1. die Richtlinie 2014/59/EU zur Festlegung eines Rahmens für die Sanierung und Abwicklung von Kreditinstituten und Wertpapierfirmen und zur Änderung der Richtlinie 82/891/EWG, der Richtlinien 2001/24/EG, 2002/47/EG, 2004/25/EG, 2005/56/EG, 2007/36/EG, 2011/35/EU, 2012/30/EU und 2013/36/EU sowie der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.6.2014 S. 190, und
-- 2. Artikel 92 der Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.6.2014 S. 349,
-umgesetzt.
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 107/2017, zu § 6, BGBl. I Nr. 68/2010)**
+Mit diesem Bundesgesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
+- 1. die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116 und
+- 2. die delegierte Richtlinie (EU) 2017/593 zur Ergänzung der Richtlinie 2014/65/EU im Hinblick auf den Schutz der Finanzinstrumente und Gelder von Kunden, Produktüberwachungspflichten und Vorschriften für die Entrichtung beziehungsweise Gewährung oder Entgegennahme von Gebühren, Provisionen oder anderen monetären oder nicht-monetären Vorteilen, ABl. Nr. L 87 S. 500.
+Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der Europäischen Union:
+- 1. der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1,
+- 2. der delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1, und
+- 3. der delegierten Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90.
