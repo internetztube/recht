@@ -145,12 +145,13 @@ Die FMA kann sich bei der Durchführung ihrer Aufgaben geeigneter dritter Person
 § 16. Die Bestimmungen dieses Gesetzes finden erstmals auf Abschlüsse und sonstige vorgeschriebene Informationen jenes Geschäftsjahres Anwendung, das nach dem 30. Dezember 2013 endet. Maßnahmen zur organisatorischen Einrichtung und Finanzierung der Prüfstelle können ab Kundmachung des Bundesgesetzes BGBl. I Nr. 21/2013 getroffen werden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40190051","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 17","id":"NOR40195313","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **In-Kraft-Treten**
 § 17. (1) Dieses Bundesgesetz tritt mit 1. Juli 2013 in Kraft.
 (2) § 1 Abs. 1 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2015 tritt mit 26. November 2015 in Kraft.
 (3) § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 tritt mit 1. Jänner 2017 in Kraft.
+(4) § 1 Abs. 1, § 2 Abs. 1 und § 8 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40146540","since":"2013-01-01"} -->
@@ -167,11 +168,15 @@ Die FMA kann sich bei der Durchführung ihrer Aufgaben geeigneter dritter Person
 § 19. Der Bundesminister für Finanzen hat das Rechnungslegungs-Kontrollgesetz spätestens bis zum 31. Dezember 2015 zu evaluieren.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40190052","since":"2016-12-31"} -->
+<!-- {"label":"Art. 1","id":"NOR40195309","since":"2017-07-27"} -->
 
 **Artikel 1**
-**Umsetzung von Richtlinien der Europäischen Union**
-**(Anm.: aus BGBl. I Nr. 118/2016, zu § 6, BGBl. I Nr. 21/2013)**
-Durch dieses Bundesgesetz werden
-- 1. die Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 05.06.2015 S. 73, umgesetzt und
-- 2. die erforderlichen Maßnahmen zur Durchsetzung der Verordnung (EU) 2015/847 über die Übermittlung von Angaben bei Geldtransfers und zur Aufhebung der Verordnung (EU) Nr. 1781/2006, ABl. Nr. L 141 vom 05.06.2015 S. 1, geschaffen.
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 107/2017, zu den §§ 1, 2 und 8, BGBl. I Nr. 21/2013)**
+Mit diesem Bundesgesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
+- 1. die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116 und
+- 2. die delegierte Richtlinie (EU) 2017/593 zur Ergänzung der Richtlinie 2014/65/EU im Hinblick auf den Schutz der Finanzinstrumente und Gelder von Kunden, Produktüberwachungspflichten und Vorschriften für die Entrichtung beziehungsweise Gewährung oder Entgegennahme von Gebühren, Provisionen oder anderen monetären oder nicht-monetären Vorteilen, ABl. Nr. L 87 S. 500.
+Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der Europäischen Union:
+- 1. der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1,
+- 2. der delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1, und
+- 3. der delegierten Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90.
