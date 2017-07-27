@@ -20,25 +20,9 @@ language_status: "official"
 **Verfassungsbestimmung**
 § 1. (Verfassungsbestimmung) Die Erlassung, Änderung, Aufhebung und Vollziehung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich derer das BVG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können in unmittelbarer Bundesverwaltung besorgt werden.
 
-## § 6
-<!-- {"label":"§ 6","id":"NOR40164349","since":"2014-08-12"} -->
-
-**2. Teil**
-**KWK-Branchenorganisation und Branchenregeln**
-**KWK-Branchenorganisation**
-§ 6. (Anm.: Abs. 1 tritt zu einem späteren Zeitpunkt in Kraft)
-(2) (Verfassungsbestimmung) Der Verband „Österreichs E-Wirtschaft (Österreichs Energie)“ ist bis zu einer anderen bescheidmäßigen Anerkennung die KWK-Branchenorganisation im Sinne dieses Bundesgesetzes.
-
-## § 7
-<!-- {"label":"§ 7","id":"NOR40164350","since":"2014-08-12"} -->
-
-**Schaffung und Verbindlichkeit von Branchenregeln für ein KWK-Modell**
-§ 7. (Verfassungsbestimmung) (1) Die KWK-Branchenorganisation hat in Zusammenarbeit mit den Betreibern Branchenregeln für ein KWK-Modell zu erarbeiten und zu beschließen. Die Branchenregeln haben mit den Vorschriften des ElWOG 2010, der Ausführungsgesetze und der Verordnungen der Behörde im Einklang zu stehen.
-(2) Die Bundesregierung hat auf Antrag der KWK-Branchenorganisation binnen zwei Monaten die von dieser beschlossenen Branchenregeln für ein KWK-Modell durch Verordnung für allgemein rechtsverbindlich zu erklären, wenn diese Branchenregeln den Rahmenbedingungen dieses Bundesgesetzes und den sonstigen Marktregeln im Elektrizitätsmarkt entsprechen. Die verbindlich erklärten Branchenregeln sind als Anhang zur Verordnung aufzunehmen.
-
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40164363","since":"2014-08-12"} -->
+<!-- {"label":"§ 20","id":"NOR40195129","since":"2017-07-27","amended_by":"BGBl. I Nr. 108/2017"} -->
 
 **Vollziehung**
-§ 20. (1) (Anm.: Tritt zu einem späteren Zeitpunkt in Kraft.)
-(2) (Verfassungsbestimmung) Mit der Vollziehung von § 1, § 6 Abs. 2, § 7 und § 20 Abs. 2 ist die Bundesregierung betraut.
+§ 20. (Anm.: Abs. 1 tritt zu einem späteren Zeitpunkt in Kraft)
+(2) (Verfassungsbestimmung) Mit der Vollziehung von § 1 ist die Bundesregierung betraut.
