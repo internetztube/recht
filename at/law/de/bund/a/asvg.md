@@ -3023,7 +3023,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (3) Für Versicherungsfälle, die nach dem Ende der Versicherung eintreten, sind die Leistungen der Krankenbehandlung sowie der chirurgischen und konservierenden Zahnbehandlung an die im § 122 Abs. 2 Z 2 bis 4 und Abs. 3a bezeichneten Personen, auch für deren Familienangehörige, längstens durch 26 Wochen zu gewähren.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR40178769","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 135","id":"NOR40195864","since":"2017-07-27","amended_by":"BGBl. I Nr. 110/2017"} -->
 
 **Ärztliche Hilfe.**
 § 135. (1) Die ärztliche Hilfe wird durch Vertragsärzte und Vertrags-Gruppenpraxen, durch Wahlärzte und Wahl-Gruppenpraxen (§ 131 Abs. 1) sowie durch Ärzte in eigenen Einrichtungen (oder Vertragseinrichtungen) der Versicherungsträger gewährt. Im Rahmen der Krankenbehandlung (§ 133 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
@@ -11386,6 +11386,13 @@ Nach Vorliegen der Information nach Z 2 hat der Bundesminister für Arbeit, Sozi
 **Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 66/2017**
 § 706. (1) § 3b Z 11a in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2017 tritt mit 1. Jänner 2019 in Kraft.
 (2) Die §§ 5 Abs. 1 Z 13 und 7 Z 1 lit. f treten mit Ablauf des 31. Dezember 2018 außer Kraft.
+
+## § 710
+<!-- {"label":"§ 710","id":"NOR40195862","since":"2017-07-27","amended_by":"BGBl. I Nr. 105/2017"} -->
+
+**Schlussbestimmung zu Art. 5 des Bundesgesetzes BGBl. I Nr. 105/2017**
+§ 710. (1) § 49 Abs. 3 Z 18 lit. d und e in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2017 tritt mit 1. Jänner 2018 in Kraft.
+(2) § 49 Abs. 3 Z 18 lit. d in der am 31. Dezember 2017 geltenden Fassung ist so lange weiterhin auf nicht übertragbare Optionen auf Beteiligungen am Unternehmen des Dienstgebers anzuwenden, als der Vorteil aus der Ausübung dieser Optionen einkommensteuerbefreit ist.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->

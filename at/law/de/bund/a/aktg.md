@@ -2452,7 +2452,7 @@ Die Prüfung der Angemessenheit der Barabfindung ist nicht erforderlich, wenn si
 § 260. Für Aktiengesellschaften, die auf Grund der hiefür geltenden gesetzlichen Bestimmungen als gemeinnützige Bauvereinigungen anerkannt sind, gelten die §§ 201 bis 211, 260, 274 und 275 UGB sinngemäß, die §§ 268 bis 273 und 276 UGB gelten nicht.
 
 ## § 262
-<!-- {"label":"§ 262","id":"NOR40189220","since":"2017-01-18","amended_by":"BGBl. I Nr. 20/2017"} -->
+<!-- {"label":"§ 262","id":"NOR40194649","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **FÜNFZEHNTER TEIL**
 **Übergangs- und Schlußbestimmungen**
@@ -2523,7 +2523,7 @@ Die Prüfung der Angemessenheit der Barabfindung ist nicht erforderlich, wenn si
 § 273. Mit der Vollziehung dieses Bundesgesetzes ist, soweit in ihm nichts anderes bestimmt ist, das Bundesminsterium für Justiz betraut.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40171423","since":"2015-06-19"} -->
+<!-- {"label":"Art. 1","id":"NOR40194641","since":"2017-07-27"} -->
 
 **Artikel 1**
 **Umsetzungshinweis**
@@ -2538,6 +2538,13 @@ Dieses Bundesgesetz dient dem Wirksamwerden der Verordnung (EU) Nr. 909/2014 zur
 **(Anm.: aus BGBl. I Nr. 187/1999, zu § 65, BGBl. Nr. 98/1965)**
 (1) Die Gesellschaft darf eigene Aktien auch auf Grund eines Hauptversammlungsbeschlusses im Sinne des § 65 Abs. 1 Z 9 AktG erwerben, der vor Inkrafttreten dieses Bundesgesetzes gefaßt wurde, sofern der Beschluß veröffentlicht worden ist.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich der Art. I und II der Bundesminister für Justiz, hinsichtlich des Art. III der Bundesminister für Finanzen und hinsichtlich des Art. V der Bundesminister für Justiz und der Bundesminister für Finanzen betraut.
+
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR40195367","since":"2017-07-27"} -->
+
+**Artikel 6**
+**(Anm.: aus BGBl. I Nr. 105/2017, zu § 66a, BGBl. Nr. 98/1965)**
+Die verbindliche Vorgabe der planmäßigen Abgabe von Aktien einer Arbeitgebergesellschaft im Sinne des § 4d Abs. 5 Z 1 EStG 1988 an die Begünstigten einer Mitarbeiterbeteiligungsstiftung im Sinne des § 4d Abs. 4 EStG durch die Arbeitgebergesellschaften (Mitarbeiterbeteiligungsprogramm) begründet keinen beherrschenden Einfluss auf die Mitarbeiterbeteiligungsstiftung im Sinne des § 244 Abs. 2 Z 3 UGB.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR40034187","since":"2002-08-10"} -->
