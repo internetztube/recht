@@ -661,6 +661,11 @@ Früher errichtete Vereine, welche eine Concession zu den im §. 93 bezeichneten
 
 § 94h. § 22 Abs. 7 und § 24c Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 treten mit 17. Juni 2016 in Kraft. § 22 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 tritt mit 20. Juli 2015 in Kraft; die Anwendbarkeit richtet sich nach § 94f. § 24c Abs. 6 Z 2 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 ist erstmals auf die Abschlussprüfung von Geschäftsjahren anzuwenden, die nach dem 16. Juni 2016 beginnen.
 
+## § 94i
+<!-- {"label":"§ 94i","id":"NOR40194120","since":"2017-07-27","amended_by":"BGBl. I Nr. 104/2017"} -->
+
+§ 94i. § 24 Abs. 1 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2017 tritt mit 1. Jänner 2018 in Kraft und ist auf Wahlen und Entsendungen in den Aufsichtsrat anzuwenden, die nach dem 31. Dezember 2017 erfolgen. Bestehende Aufsichtsratsmandate bleiben davon unberührt; das Mindestanteilsgebot ist bei einem Nachrücken von vor dem 1. Jänner 2018 gewählten oder entsandten Ersatzmitgliedern zu beachten.
+
 ## § 95
 <!-- {"label":"§ 95","id":"NOR12019958","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
