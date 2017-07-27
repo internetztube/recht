@@ -36,7 +36,7 @@ language_status: "official"
 § 3. Der Direktor hat festzulegen, wem die Genehmigung von Entscheidungen im Rahmen der Geschäftseinteilung zukommt, in welchen Angelegenheiten ihm die Genehmigung vorbehalten ist und wem die Genehmigung im Fall von Verhinderungen obliegt (Geschäftsordnung).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40169895","since":"2015-04-23","amended_by":"BGBl. I Nr. 52/2015"} -->
+<!-- {"label":"§ 4","id":"NOR40194010","since":"2017-07-27","amended_by":"BGBl. I Nr. 101/2017"} -->
 
 **Aufgaben**
 § 4. (1) Das Bundesamt ist bundesweit für sicherheits- und kriminalpolizeiliche Angelegenheiten wegen folgender strafbarer Handlungen zuständig:
@@ -50,16 +50,16 @@ language_status: "official"
 - 8. Verbotene Intervention (§ 308 StGB),
 - 8a. Verletzung des Amtsgeheimnisses (§ 310 StGB),
 - 8b. Verstöße gegen § 18 Informationsordnungsgesetz, BGBl. I Nr. 102/2014,
-- 9. Untreue unter Ausnützung einer Amtsstellung oder unter Beteiligung eines Amtsträgers (§§ 153 Abs. 2 zweiter Fall, 313 oder in Verbindung mit § 74 Abs. 1 Z 4a StGB),
+- 9. Untreue unter Ausnützung einer Amtsstellung oder unter Beteiligung eines Amtsträgers (§§ 153 Abs. 3, 313 oder in Verbindung mit § 74 Abs. 1 Z 4a StGB),
 - 10. Geschenkannahme durch Machthaber (§ 153a StGB),
 - 11. Wettbewerbsbeschränkende Absprachen bei Vergabeverfahren (§ 168b StGB) und Schwerer Betrug (§ 147 StGB) sowie Gewerbsmäßiger Betrug (§ 148 StGB) auf Grund einer solchen Absprache,
-- 12. Geschenksannahme und Bestechung von Bediensteten oder Beauftragten (§ 309 StGB),
+- 12. Geschenkannahme und Bestechung von Bediensteten oder Beauftragten (§ 309 StGB),
 - 13. Geldwäscherei (§ 165 StGB), soweit die Vermögensbestandteile aus einem in Z 1 bis Z 8, Z 9, Z 11 zweiter und dritter Fall und Z 12 genannten Vergehen oder Verbrechen herrühren, Kriminelle Vereinigung oder Kriminelle Organisation (§§ 278 und 278a StGB), soweit die Vereinigung oder Organisation auf die Begehung der in Z 1 bis Z 9 und Z 11 zweiter und dritter Fall genannten Vergehen oder Verbrechen ausgerichtet ist,
 - 14. strafbare Handlungen nach dem StGB sowie nach den strafrechtlichen Nebengesetzen, soweit diese mit Z 1 bis 13 in Zusammenhang stehen und soweit diese über schriftlichen Auftrag eines Gerichtes oder einer Staatsanwaltschaft vom Bundesamt zu verfolgen sind,
 - 15. strafbare Handlungen nach dem StGB sowie nach den strafrechtlichen Nebengesetzen von öffentlich Bediensteten aus dem Ressortbereich des Bundesministeriums für Inneres, soweit diese über schriftlichen Auftrag eines Gerichtes oder einer Staatsanwaltschaft vom Bundesamt zu verfolgen sind.
 In den Fällen der Z 11 bis 13 kommt eine Zuständigkeit des Bundesamtes nur dann in Betracht, wenn die genannten Straftaten gemäß § 28 Abs. 1 2. Satz StGB für die Bestimmung der Strafhöhe maßgeblich sind.
-(2) Das Bundesamt ist für Ermittlungen im Rahmen der internationalen polizeilichen Kooperation und Amtshilfe oder zur Zusammenarbeit mit den zuständigen Einrichtungen der Europäischen Union sowie mit den Ermittlungsbehörden der Mitgliedstaaten der Europäischen Union in den im Abs. 1 genannten Fällen zuständig. Das Bundesamt ist in Angelegenheiten des Abs. 1 Z 1 bis 13 im Hinblick auf die internationale polizeiliche Kooperation der zentrale nationale Ansprechpartner gegenüber OLAF, Interpol, Europol sowie anderen vergleichbaren internationalen Einrichtungen. § 4 Abs. 1 Bundeskriminalamt-Gesetz, BGBl. I Nr. 22/2002, bleibt unberührt.
-(3) Das Bundesamt hat im Rahmen der Analyse von Korruptionsphänomenen Erkenntnisse über deren Vorbeugung, Verhinderung und Bekämpfung zu erstellen und diese in geeignete Präventionsmaßnahmen umzusetzen.
+(2) Das Bundesamt ist für die Zusammenarbeit bei Ermittlungen im Rahmen der internationalen polizeilichen Kooperation und Amtshilfe in den im Abs. 1 genannten Fällen zuständig. Darüber hinaus ist das Bundesamt für die Zusammenarbeit mit ausländischen Behörden und internationalen Einrichtungen auf dem Gebiet der Korruptionsprävention und Korruptionsbekämpfung im Allgemeinen, insbesondere den Austausch von Erfahrungen auf diesem Gebiet, zuständig. § 4 Abs. 1 Bundeskriminalamt-Gesetz, BGBl. I Nr. 22/2002, bleibt unberührt.
+(3) Das Bundesamt hat im Rahmen der Erforschung und Analyse von Korruptionsphänomenen Erkenntnisse über deren Vorbeugung, Verhinderung und Bekämpfung zu gewinnen und diese in geeignete Präventionsmaßnahmen umzusetzen. Dem Bundesamt obliegt dabei die Förderung der Bereitschaft und Fähigkeiten des Einzelnen, insbesondere von Gebietskörperschaften, sich über Maßnahmen zur Korruptionsprävention und Integritätsförderung Kenntnis zu verschaffen und ein entsprechendes Bewusstsein zu bilden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40108470","since":"2010-01-01"} -->
@@ -82,15 +82,15 @@ In den Fällen der Z 11 bis 13 kommt eine Zuständigkeit des Bundesamtes nur dan
 § 7. Weisungen an das Bundesamt zur Sachbehandlung in einem bestimmten Verfahren sind schriftlich zu erteilen und zu begründen. Eine aus besonderen Gründen, insbesondere wegen Gefahr im Verzug, vorerst erteilte mündliche Weisung ist unverzüglich schriftlich nachzureichen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40108473","since":"2010-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40194011","since":"2017-07-27","amended_by":"BGBl. I Nr. 101/2017"} -->
 
 **Rechtsschutzkommission**
 § 8. (1) Zur Wahrnehmung des besonderen Rechtsschutzes im Hinblick auf Sachverhalte im Zusammenhang mit der Tätigkeit des Bundesamtes wird beim Bundesminister für Inneres eine Rechtsschutzkommission bestehend aus dem Rechtsschutzbeauftragten nach § 91a SPG und zwei weiteren Mitgliedern eingerichtet.
 (2) Die weiteren Mitglieder nach Abs. 1 werden vom Bundespräsidenten auf Vorschlag der Bundesregierung nach Anhörung der Präsidenten des Verfassungsgerichtshofes, des Verwaltungsgerichtshofes und des Obersten Gerichtshofes für die Dauer von fünf Jahren bestellt. Wiederbestellungen sind zulässig.
 (3) Zum weiteren Mitglied nach Abs. 1 darf nicht bestellt werden, wer in den letzten zwölf Jahren Direktor oder Stellvertreter des Bundesamtes war. Darüber hinaus gelten die in § 91b Abs. 1 SPG vorgesehenen Unvereinbarkeiten auch bei ihrer Bestellung.
-(4) Die Bestellung zum weiteren Mitglied erlischt bei Verzicht, im Todesfall oder mit Wirksamkeit der Neu- oder Wiederbestellung.
+(4) Die Bestellung zum weiteren Mitglied erlischt bei Verzicht, im Todesfall oder mit Wirksamkeit der Neu- oder Wiederbestellung. Wenn ein Grund besteht, die volle Unbefangenheit eines weiteren Mitglieds in Zweifel zu ziehen, hat sich dieses des Einschreitens in der Sache zu enthalten.
 (5) Zur Bewältigung der administrativen Tätigkeiten der Rechtsschutzkommission hat der Bundesminister für Inneres die notwendige Sach- und Personalausstattung bereitzustellen.
-(6) Die Mitglieder der Rechtsschutzkommission haben Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung, deren Pauschalsätze sich nach der Rechtsschutzbeauftragten-Entschädigungsverordnung, BGBl. II Nr. 427/2000, bemessen.
+(6) Die Mitglieder der Rechtsschutzkommission haben Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung, deren Pauschalsätze sich nach der Rechtsschutzbeauftragten-Entschädigungsverordnung, BGBl. II Nr. 116/2016, bemessen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40108474","since":"2010-01-01"} -->
@@ -122,13 +122,14 @@ In den Fällen der Z 11 bis 13 kommt eine Zuständigkeit des Bundesamtes nur dan
 § 12. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnungen auf bestimmte natürliche Personen ist die geschlechtsspezifische Form zu verwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40169896","since":"2015-04-23","amended_by":"BGBl. I Nr. 52/2015"} -->
+<!-- {"label":"§ 13","id":"NOR40194012","since":"2017-07-27","amended_by":"BGBl. I Nr. 101/2017"} -->
 
 **Inkrafttreten**
 § 13. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2010 in Kraft.
 (2) Die §§ 1, 4 und 6 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2012 treten mit 1. April 2012 in Kraft.
 (3) Der Titel, Kurztitel und die Abkürzung sowie § 4 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2013 treten mit Ablauf des Tages ihrer Kundmachung in Kraft.
 (4) § 4 Abs. 1 Z 8b tritt mit Ablauf des Tages seiner Kundmachung in Kraft.
+(5) § 4 sowie § 8 Abs. 4 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2017 treten mit Ablauf des Tages ihrer Kundmachung in Kraft.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40108479","since":"2010-01-01"} -->
