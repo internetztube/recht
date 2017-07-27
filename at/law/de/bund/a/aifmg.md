@@ -1211,16 +1211,22 @@ Die FMA als zuständige Behörde hat die ersuchenden zuständigen Behörden übe
 (5) § 2 Abs. 1, § 22 Abs. 6 und § 71 Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 treten mit 20. Juli 2015 in Kraft. Bei Unterlagen der Rechnungslegung für Geschäftsjahre, die vor dem 1. Jänner 2016 begonnen haben, ist § 22 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 mit der Maßgabe anzuwenden, dass die Bestimmungen des BWG gemäß den Vorgaben des § 107 Abs. 87 BWG anzuwenden sind.
 (6) § 60 Abs. 2 Z 20 und 20a in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2016 tritt mit 13. Jänner 2017 in Kraft. § 60 Abs. 2 Z 20b in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2016 tritt mit 13. Juli 2017 in Kraft.
 (7) § 19 Abs. 6 Z 3, § 35 Abs. 3 Z 2, § 36 Abs. 3 Z 2, § 38 Abs. 1 Z 3, § 39 Abs. 5 Z 4, § 42 Abs. 2 Z 2 und § 47 Abs. 5 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit 1. Jänner 2017 in Kraft. § 10 Abs. 3 und § 60 Abs. 3 und 4 treten mit Ablauf des 31. Dezember 2016 außer Kraft.
+(8) § 2 Abs. 1 Z 36, § 2 Abs. 1 Z 42 lit. a und e, § 4 Abs. 6 und 8, § 7 Abs. 5 und § 10 Abs. 2, § 48 Abs. 8a Z 8 und Abs. 8c Z 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft. § 60 Abs. 8 tritt mit Ablauf des 2. Jänner 2018 außer Kraft.
+(9) § 1 Abs. 5, § 2 Abs. 1 Z 42, § 48 Abs. 1 Z 6 und 7, Abs. 1a, Abs. 5 Z 7 bis 9, Abs. 7 Z 11 bis 13, Abs. 8a Z 1, 2, 7 bis 10, Abs. 8c Z 11 bis 14, Abs. 8e, Abs. 8f und 12, § 49 Abs. 1 Z 3 lit. d, § 58 und § 67 Abs. 9 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2017 treten am ersten Tag des zweitfolgenden Monats nach der Nichtuntersagung durch die Europäische Kommission in Kraft. Der Bundesminister für Finanzen hat diesen Zeitpunkt im Bundesgesetzblatt kundzumachen.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195157","since":"2017-07-27"} -->
 
 **Artikel 1**
-**Umsetzung von Richtlinien der Europäischen Union**
-**(Anm.: aus BGBl. I Nr. 118/2016, zu den §§ 10, 19, 35, 36, 38, 39, 42, 47 und 60, BGBl. I Nr. 135/2013)**
-Durch dieses Bundesgesetz werden
-- 1. die Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 05.06.2015 S. 73, umgesetzt und
-- 2. die erforderlichen Maßnahmen zur Durchsetzung der Verordnung (EU) 2015/847 über die Übermittlung von Angaben bei Geldtransfers und zur Aufhebung der Verordnung (EU) Nr. 1781/2006, ABl. Nr. L 141 vom 05.06.2015 S. 1, geschaffen.
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 107/2017 zu den §§ 2, 4, 7, 10, 48 und 60, BGBl. I Nr. 135/2013)**
+Mit diesem Bundesgesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
+- 1. die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116 und
+- 2. die delegierte Richtlinie (EU) 2017/593 zur Ergänzung der Richtlinie 2014/65/EU im Hinblick auf den Schutz der Finanzinstrumente und Gelder von Kunden, Produktüberwachungspflichten und Vorschriften für die Entrichtung beziehungsweise Gewährung oder Entgegennahme von Gebühren, Provisionen oder anderen monetären oder nicht-monetären Vorteilen, ABl. Nr. L 87 S. 500.
+Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der Europäischen Union:
+- 1. der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1,
+- 2. der delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1, und
+- 3. der delegierten Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40153920","since":"2013-07-22"} -->
