@@ -891,7 +891,7 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 - 8. des 4. und 5. Teiles der Bundesminister für Wirtschaft und Arbeit und der Bundesminister für Finanzen im Rahmen ihres Wirkungsbereiches betraut.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40191762","since":"2017-03-30","amended_by":"BGBl. I Nr. 36/2017"} -->
+<!-- {"label":"§ 73","id":"NOR40195792","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Inkrafttreten**
 § 73. (1) § 30 Abs. 2 Z 6, § 30 Abs. 3 Z 9, § 31 Abs. 1 Z 5 und die Anlagen 1 und 2 zu § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 treten mit 1. September 2003 in Kraft.
@@ -919,22 +919,27 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 (23) Die §§ 6 Abs. 4, 7 Abs. 6, 52 Abs. 1a, 52 Abs. 2 dritter Satz und 55 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013 treten mit 1. Jänner 2014 in Kraft. Diese Bestimmungen finden auf Freistellungen gegen Entfall des Entgelts oder Herabsetzungen der Normalarbeitszeit nach den §§ 14a oder 14b AVRAG Anwendung, soweit diese nach dem 31. Dezember 2013 beginnen. Auf zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes laufende Freistellungen gegen Entfall des Entgelts oder Herabsetzungen der Normalarbeitszeit nach den §§ 14a oder 14b AVRAG kommt § 7 Abs. 6 in der Fassung vor dem In-Kraft-Treten dieses Bundesgesetzes zur Anwendung. Personen, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes eine Eigenpension aus der gesetzlichen Pensionsversicherung beziehen und der Selbständigenvorsorge nach dem 4. Teil unterliegen, können bis zum 31. Dezember 2014 schriftlich gegenüber der Sozialversicherungsanstalt der Gewerblichen Wirtschaft erklären, keine Beiträge nach dem 4. Teil mehr zu leisten. Die Beitragspflicht endet mit Ende des Kalendermonats, in dem diese Erklärung bei der Sozialversicherungsanstalt der Gewerblichen Wirtschaft einlangt. Der Verfügungsanspruch entsteht mit dem auf das Ende der Beitragspflicht folgenden Monatsersten.
 (24) § 41 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2014 ist auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2013 beginnen.
 (25) § 17 Abs. 1 Z 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
-(26) Die §§ 6 Abs. 1b und 2a, 14 Abs. 8 und 9, 16 Abs. 1, 25 Abs. 2, 3, 5 und 7, 27 Abs. 5 und 8, 60 Abs. 2 Z 2 und 69 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2015 treten mit 1. Jänner 2018 in Kraft und gelten für Beitragszeiträume nach 31. Dezember 2017.
+(26) Die §§ 6 Abs. 1b und 2a, 14 Abs. 8 und 9, 16 Abs. 1, 25 Abs. 2, 3, 5 und 7, 27 Abs. 5 und 8, 60 Abs. 2 Z 2 und 69 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2015 treten mit 1. Jänner 2019 in Kraft und gelten für Beitragszeiträume nach 31. Dezember 2018.
 (27) Das Inhaltsverzeichnis hinsichtlich der §§ 42a bis 45 und § 42a in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (28) § 6 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2016 tritt mit 1. Jänner 2017 in Kraft.
 (29) § 27 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 tritt mit 1. Jänner 2017 in Kraft. § 27a Abs. 7 tritt mit Ablauf des 31. Dezember 2016 außer Kraft.
 (30) § 6 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2017 tritt mit 1. Juli 2017 in Kraft.
 (31) § 7 Abs. 1 erster Satz, Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2017 tritt mit 1. März 2017 in Kraft. § 7 Abs. 5 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 36/2017 gilt weiter für Beiträge aufgrund von Kinderbetreuungsgeldbezug für Geburten vor dem 1. März 2017. § 7 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2017 gilt für Beiträge aufgrund von Kinderbetreuungsgeldbezug für Geburten nach dem 28. Februar 2017.
+(32) § 44 Abs. 1 und § 45 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft. § 25 Abs. 2 Z 2 und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 tritt mit 1. Jänner 2019 in Kraft und gilt für Beitragszeiträume nach 31. Dezember 2018. § 44 Abs. 2 und § 45 Abs. 3 treten mit Ablauf des 2. Jänner 2018 außer Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40189863","since":"2016-12-31"} -->
+<!-- {"label":"Art. 1","id":"NOR40195793","since":"2017-07-27"} -->
 
 **Artikel 1**
-**Umsetzung von Richtlinien der Europäischen Union**
-**(Anm.: aus BGBl. I Nr. 118/2016, zu den §§ 27 und 27a, BGBl. I Nr. 100/2002)**
-Durch dieses Bundesgesetz werden
-- 1. die Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 05.06.2015 S. 73, umgesetzt und
-- 2. die erforderlichen Maßnahmen zur Durchsetzung der Verordnung (EU) 2015/847 über die Übermittlung von Angaben bei Geldtransfers und zur Aufhebung der Verordnung (EU) Nr. 1781/2006, ABl. Nr. L 141 vom 05.06.2015 S. 1, geschaffen.
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 107/2017, zu den §§ 25, 44 und 45, BGBl. I Nr. 100/2002)**
+Mit diesem Bundesgesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
+- 1. die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116 und
+- 2. die delegierte Richtlinie (EU) 2017/593 zur Ergänzung der Richtlinie 2014/65/EU im Hinblick auf den Schutz der Finanzinstrumente und Gelder von Kunden, Produktüberwachungspflichten und Vorschriften für die Entrichtung beziehungsweise Gewährung oder Entgegennahme von Gebühren, Provisionen oder anderen monetären oder nicht-monetären Vorteilen, ABl. Nr. L 87 S. 500.
+Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der Europäischen Union:
+- 1. der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1,
+- 2. der delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1, und
+- 3. der delegierten Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90.
 
 ## Art. 8 § 1
 <!-- {"label":"Art. 8 § 1","id":"NOR40061645","since":"2004-12-31"} -->
