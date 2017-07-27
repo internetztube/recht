@@ -310,6 +310,12 @@ Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 - 7. die Kompatibilität auf regionaler Ebene, aller für Marktprozesse relevanten Datenaustauschverfahren, in Zusammenarbeit mit den Marktteilnehmern, sicherzustellen,
 - 8. jährlich Empfehlungen zur Übereinstimmung der Energiepreise mit Art. 3 der Richtlinien 2009/72/EG und 2009/73/EG abzugeben.
 
+## § 22a
+<!-- {"label":"§ 22a","id":"NOR40195081","since":"2017-07-27"} -->
+
+**Ladepunkteregister**
+§ 22a. Die Betreiber öffentlich zugänglicher Ladepunkte melden diese der Regulierungsbehörde. Die Regulierungsbehörde hat ein öffentliches Ladepunkteregister zu führen, das soweit verfügbar die Ortsangaben für öffentlich zugängliche Ladepunkte enthält und allen Nutzern in offener und nichtdiskriminierender Weise zugänglich zu machen ist.
+
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40124054","since":"2011-03-03"} -->
 
