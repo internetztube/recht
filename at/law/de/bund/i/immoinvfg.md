@@ -473,7 +473,7 @@ Bei AIF in Immobilien im Sinne des AIFMG gilt das Vermögen stets als nach den G
 § 43a. Kapitalanlagegesellschaften für Immobilien, die vor dem 22. Juli 2013 Tätigkeiten nach diesem Bundesgesetz ausüben, haben alle erforderlichen Maßnahmen zu setzen, um den aufgrund des AIFM-Gesetzes erlassenen Vorschriften nachzukommen und haben binnen eines Jahres nach Ablauf dieses Datums einen Antrag auf Konzession als AIFM zu stellen. Ansonsten entfällt die Berechtigung zur Verwaltung der Immobilienfonds.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40173504","since":"2015-08-15","amended_by":"BGBl. I Nr. 115/2015"} -->
+<!-- {"label":"§ 44","id":"NOR40195253","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **In-Kraft-Treten**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. September 2003 in Kraft.
@@ -492,14 +492,21 @@ Bei AIF in Immobilien im Sinne des AIFMG gilt das Vermögen stets als nach den G
 (13) § 33 Abs. 1 und § 35 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft.
 (14) § 40 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2015 gilt für Geschäftsjahre von den §§ 186 oder 188 InvFG 2011 unterliegenden Gebilden, die nach dem 30. September 2015 enden. Abweichend davon gilt § 40 Abs. 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2015 erstmals für Geschäftsjahre von Immobilienfonds, die nach dem 21. Juli 2013 beginnen.
 (15) § 41 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2015 ist erstmals auf Erwerbsvorgänge nach dem 31. Dezember 2015 anzuwenden.
+(16) § 7 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 tritt mit 1. Jänner 2018 in Kraft. § 2 Abs. 12 und § 38 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft. § 38 Abs. 3 tritt mit Ablauf des 2. Jänner 2018 außer Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40173505","since":"2015-08-15"} -->
+<!-- {"label":"Art. 1","id":"NOR40195249","since":"2017-07-27"} -->
 
 **Artikel 1**
 **Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 115/2015, zu den §§ 19, 34, 40 und 41, BGBl. I Nr. 80/2003)**
-Mit diesem Bundesgesetz wird die Richtlinie 2014/91/EU zur Änderung der Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) im Hinblick auf die Aufgaben der Verwahrstelle, die Vergütungspolitik und Sanktionen, ABl. Nr. L 257 vom 28.08.2014 S. 186, umgesetzt.
+**(Anm.: aus BGBl. I Nr. 107/2017, zu den §§ 2, 7 und 38, BGBl I Nr. 80/2003)**
+Mit diesem Bundesgesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
+- 1. die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116 und
+- 2. die delegierte Richtlinie (EU) 2017/593 zur Ergänzung der Richtlinie 2014/65/EU im Hinblick auf den Schutz der Finanzinstrumente und Gelder von Kunden, Produktüberwachungspflichten und Vorschriften für die Entrichtung beziehungsweise Gewährung oder Entgegennahme von Gebühren, Provisionen oder anderen monetären oder nicht-monetären Vorteilen, ABl. Nr. L 87 S. 500.
+Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der Europäischen Union:
+- 1. der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1,
+- 2. der delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1, und
+- 3. der delegierten Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40043720","since":"2003-09-01"} -->
