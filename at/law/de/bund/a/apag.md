@@ -1144,10 +1144,11 @@ ausnehmen.
 (16) Der Arbeitsausschuss für externe Qualitätsprüfungen ist mit Ablauf des 30. September 2016 aufgelöst.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40186164","since":"2016-08-12"} -->
+<!-- {"label":"§ 85","id":"NOR40195144","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Inkrafttreten**
-§ 85. § 23 bis § 78 treten mit 1. Oktober 2016 in Kraft.
+§ 85. (1) § 23 bis § 78 treten mit 1. Oktober 2016 in Kraft.
+(2) § 73 Abs. 4, § 75 Abs. 1 und 2, § 76 Abs. 1 und 2 und § 79 Abs. 1 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR40186165","since":"2016-08-12"} -->
@@ -1160,3 +1161,17 @@ ausnehmen.
 
 **Vollziehung**
 § 87. Mit der Vollziehung des § 6 Abs. 2 ist die Bundesregierung betraut. Mit der Vollziehung des § 9 Abs. 3 und 5 und des § 84 Abs. 4 sind der Bundeskanzler, der Bundesminister für Finanzen und der Bundesminister für Wissenschaft, Forschung und Wirtschaft betraut. Mit der Vollziehung der übrigen Bestimmungen dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40195145","since":"2017-07-27"} -->
+
+**Artikel 1**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 107/2017 zu den §§ 73, 75, 76 und 79, BGBl. I Nr. 83/2016)**
+Mit diesem Bundesgesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
+- 1. die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116 und
+- 2. die delegierte Richtlinie (EU) 2017/593 zur Ergänzung der Richtlinie 2014/65/EU im Hinblick auf den Schutz der Finanzinstrumente und Gelder von Kunden, Produktüberwachungspflichten und Vorschriften für die Entrichtung beziehungsweise Gewährung oder Entgegennahme von Gebühren, Provisionen oder anderen monetären oder nicht-monetären Vorteilen, ABl. Nr. L 87 S. 500.
+Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der Europäischen Union:
+- 1. der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1,
+- 2. der delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1, und
+- 3. der delegierten Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90.
