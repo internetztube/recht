@@ -220,7 +220,7 @@ Werden die dazu erforderlichen Stimmen nicht in der Gesellschafterversammlung ab
 - 7. befinden sich alle Anteile der übertragenden Gesellschaft direkt oder indirekt in der Hand der übernehmenden Gesellschaft(en), so bedarf die Spaltung nicht der Beschlussfassung durch die Anteilsinhaber der übertragenden Gesellschaft. Findet auch in der übernehmenden Gesellschaft keine Beschlussfassung über die Spaltung zur Aufnahme statt, so darf die Eintragung der Spaltung gemäß § 14 erst erfolgen, wenn bei Aktiengesellschaften seit der Veröffentlichung oder Bereitstellung nach § 7 Abs. 1, 1a und 2 ein Monat, bei Gesellschaften mit beschränkter Haftung seit Übersendung der Unterlagen nach § 7 Abs. 4 14 Tage vergangen sind.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40173826","since":"2015-08-14","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 19","id":"NOR40195760","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **5. Teil:**
 **In-Kraft-Treten**
@@ -230,6 +230,21 @@ Werden die dazu erforderlichen Stimmen nicht in der Gesellschafterversammlung ab
 (4) § 15 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 tritt mit 1. August 2010 in Kraft.
 (5) § 3 Abs. 4, § 4 Abs. 1, § 6 Abs. 2, § 7 Abs. 1a, 3a und 6, § 11, § 13, § 15 Abs. 2 und 3, § 16a und § 17 in der Fassung des Gesellschaftsrechts-Änderungsgesetzes 2011, BGBl. I Nr. 53/2011, treten mit 1. August 2011 in Kraft. Auf Spaltungen, bei denen vor diesem Zeitpunkt die Bereitstellung oder Übersendung der Unterlagen (§ 7 Abs. 2 und 4) erfolgte, sind die bis dahin geltenden Bestimmungen weiter anzuwenden.
 (6) § 18 tritt mit Ablauf des 31. Dezember 2015 außer Kraft.
+(7) § 7 Abs. 3a und § 12 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40195761","since":"2017-07-27"} -->
+
+**Artikel 1**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 107/2017, zu den §§ 7 und 12, BGBl. Nr. 304/1996)**
+Mit diesem Bundesgesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
+- 1. die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116 und
+- 2. die delegierte Richtlinie (EU) 2017/593 zur Ergänzung der Richtlinie 2014/65/EU im Hinblick auf den Schutz der Finanzinstrumente und Gelder von Kunden, Produktüberwachungspflichten und Vorschriften für die Entrichtung beziehungsweise Gewährung oder Entgegennahme von Gebühren, Provisionen oder anderen monetären oder nicht-monetären Vorteilen, ABl. Nr. L 87 S. 500.
+Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der Europäischen Union:
+- 1. der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1,
+- 2. der delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1, und
+- 3. der delegierten Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR40130176","since":"2011-07-28"} -->
