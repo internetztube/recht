@@ -15,12 +15,14 @@ language_status: "official"
 ## § 1
 <!-- {"label":"§ 1","id":"NOR40195072","since":"2017-07-27","amended_by":"BGBl. I Nr. 108/2017"} -->
 
-**Verfassungsbestimmung**
-§ 1. (1) (Verfassungsbestimmung) Die Erlassung, Aufhebung sowie die Vollziehung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich derer das B-VG etwas anderes bestimmt. Die in diesem Bundesgesetz geregelten Angelegenheiten können unmittelbar von den in diesen Vorschriften vorgesehenen Einrichtungen besorgt werden.
+**Kompetenzgrundlage und Vollziehung; Umsetzung von Unionsrecht**
+§ 1. (1) (Verfassungsbestimmung) Die Erlassung, Aufhebung sowie die Vollziehung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich derer das BVG etwas anderes bestimmt. Die in diesem Bundesgesetz geregelten Angelegenheiten können unmittelbar von den in diesen Vorschriften vorgesehenen Einrichtungen besorgt werden.
 (2) Durch dieses Bundesgesetz werden umgesetzt:
-- 1. die Richtlinie 2009/72/EG über gemeinsame Vorschriften für den Elektrizitätsbinnenmarkt und zur Aufhebung der Richtlinie 2003/54/EG, ABl. Nr. L 211 vom 14.08.2009 S. 55,
-- 2. die Richtlinie 2009/73/EG über gemeinsame Vorschriften für den Erdgasbinnenmarkt und zur Aufhebung der Richtlinie 2003/55/EG, ABl. Nr. L 211 vom 14.08.2009 S. 94.
-- 3. die Verordnung (EU) Nr. 1227/2011 über die Integrität und Transparenz des Energiegroßhandelsmarkts ABl. Nr. L 326 vom 08.12.2011, S. 1.
+- 1. die Richtlinie 2009/72/EG über gemeinsame Vorschriften für den Elektrizitätsbinnenmarkt und zur Aufhebung der Richtlinie 2003/54/EG, ABl. Nr. L 211 vom 14.08.2009 S. 55;
+- 2. die Richtlinie 2009/73/EG über gemeinsame Vorschriften für den Erdgasbinnenmarkt und zur Aufhebung der Richtlinie 2003/55/EG, ABl. Nr. L 211 vom 14.08.2009 S. 94;
+- 3. die Verordnung (EU) Nr. 1227/2011 über die Integrität und Transparenz des Energiegroßhandelsmarkts ABl. Nr. L 326 vom 08.12.2011, S. 1;
+- 4. die Verordnung (EU) Nr. 347/2013 des Europäischen Parlaments und des Rates zu Leitlinien für die transeuropäische Energieinfrastruktur und zur Aufhebung der Entscheidung Nr. 1364/2006/EG und zur Änderung der Verordnungen (EG) Nr. 713/2009, (EG) Nr. 714/2009 und (EG) Nr. 715/2009, ABl. Nr. L 115 vom 25.4.2013, S. 39 (TEN-E-VO);
+- 5. die Richtlinie 2014/94/EU über den Aufbau der Infrastruktur für alternative Kraftstoffe, ABl. Nr. L 307 vom 28.10.2014, S. 1.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40124033","since":"2011-03-03"} -->
@@ -35,12 +37,15 @@ language_status: "official"
 **Begriffsbestimmungen**
 § 3. Im Sinne dieses Bundesgesetzes bezeichnet der Ausdruck
 - 1. „Agentur“ die durch die Verordnung (EG) Nr. 713/2009 des Europäischen Parlaments und des Rates zur Gründung einer Agentur für die Zusammenarbeit der Energieregulierungsbehörden, ABl. Nr. L 211 vom 14.08.2009 S. 1, errichtete Agentur für die Zusammenarbeit der Energieregulierungsbehörden;
-- 2, „Verordnung (EG) Nr. 713/2009“ die Verordnung (EG) Nr. 713/2009 des Europäischen Parlaments und des Rates zur Gründung einer Agentur für die Zusammenarbeit der Energieregulierungsbehörden, ABl. Nr. L 211 vom 14.08.2009 S. 1;
+- 1a. „öffentlich zugänglicher Ladepunkt“ ein Ladepunkt, an dem elektrische Energie als Kraftstoff angeboten wird und zu dem alle Nutzer aus der Union nichtdiskriminierend Zugang haben. Der nichtdiskriminierende Zugang kann verschiedene Arten der Authentifizierung, Nutzung und Bezahlung umfassen. Ein Ladepunkt ist eine Schnittstelle, mit der zur selben Zeit entweder nur ein Elektrofahrzeug aufgeladen oder nur eine Batterie eines Elektrofahrzeuges ausgetauscht werden kann;
+- 2. „Verordnung (EG) Nr. 713/2009“ die Verordnung (EG) Nr. 713/2009 des Europäischen Parlaments und des Rates zur Gründung einer Agentur für die Zusammenarbeit der Energieregulierungsbehörden, ABl. Nr. L 211 vom 14.08.2009 S. 1;
 - 3. „Verordnung (EG) Nr. 714/2009“ die Verordnung (EG) Nr. 714/2009 des Europäischen Parlaments und des Rates über die Netzzugangsbedingungen für den grenzüberschreitenden Stromhandel und zur Aufhebung der Verordnung (EG) Nr. 1228/2003, ABl. Nr. L 211 vom 14.08.2009 S. 15;
 - 4. „Verordnung (EG) Nr. 715/2009“ die Verordnung (EG) Nr. 715/2009 des Europäischen Parlaments und des Rates über die Bedingungen für den Zugang zu den Erdgasfernleitungsnetzen und zur Aufhebung der Verordnung (EG) Nr. 1775/2005, ABl. Nr. L 211/36 vom 14.08.2009 S. 36;
 - 5. „Richtlinie 2009/72/EG“ die Richtlinie 2009/72/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 über gemeinsame Vorschriften für den Elektrizitätsbinnenmarkt und zur Aufhebung der Richtlinie 2003/54/EG, ABl. Nr. L 211 vom 14.08.2009 S. 55;
-- 6. „Richtlinie 2009/73/EG“ die Richtlinie 2009/73/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 über gemeinsame Vorschriften für den Erdgasbinnenmarkt und zur Aufhebung der Richtlinie 2003/55/EG, ABl. Nr. L 211 vom 14.08.2009 S. 94.
-- 7. „Verordnung (EU) Nr. 1227/2011“ die Verordnung (EU) Nr. 1227/2011 über die Integrität und Transparenz des Energiegroßhandelsmarkts, ABl. L 326 vom 08.12.2011 S. 1.
+- 6. „Richtlinie 2009/73/EG“ die Richtlinie 2009/73/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 über gemeinsame Vorschriften für den Erdgasbinnenmarkt und zur Aufhebung der Richtlinie 2003/55/EG, ABl. Nr. L 211 vom 14.08.2009 S. 94;
+- 7. „Verordnung (EU) Nr. 1227/2011“ die Verordnung (EU) Nr. 1227/2011 über die Integrität und Transparenz des Energiegroßhandelsmarkts, ABl. L 326 vom 08.12.2011 S. 1;
+- 8. „Verordnung (EU) Nr. 347/2013“ die Verordnung (EU) Nr. 347/2013 des Europäischen Parlaments und des Rates zu Leitlinien für die transeuropäische Energieinfrastruktur und zur Aufhebung der Entscheidung Nr. 1364/2006/EG und zur Änderung der Verordnungen (EG) Nr. 713/2009, (EG) Nr. 714/2009 und (EG) Nr. 715/2009, ABl. Nr. L 115 vom 25.4.2013, S. 39;
+- 9. „Richtlinie 2014/94/EU“ die Richtlinie 2014/94/EU über den Aufbau der Infrastruktur für alternative Kraftstoffe, ABl. Nr. L 307 vom 28.10.2014, S. 1.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40155176","since":"2013-09-01","amended_by":"BGBl. I Nr. 174/2013"} -->
@@ -66,8 +71,8 @@ language_status: "official"
 - 2. die Regulierungskommission,
 - 3. der Aufsichtsrat.
 (2) Die Organe der E-Control und ihre Mitglieder sind mit Ausnahme der Angelegenheiten des Abs. 4 in Ausübung ihres Amtes an keine Weisungen gebunden und handeln unabhängig von Marktinteressen. Insbesondere dürfen sie keine Funktionen ausüben, die ihre Unabhängigkeit gefährden. Den Organen der E-Control dürfen Mitglieder der Bundesregierung, einer Landesregierung, eines allgemeinen Vertretungskörpers oder des Europäischen Parlaments nicht angehören.
-(3) Der Bundesminister für Wirtschaft, Familie und Jugend hat das Recht, sich jederzeit über alle Gegenstände der Geschäftsführung und Aufgabenerfüllung zu unterrichten. Alle Organe der E-Control haben dem Bundesminister für Wirtschaft, Familie und Jugend unverzüglich und auf Verlangen schriftlich alle diesbezüglichen Anfragen zu beantworten.
-(4) Die im ÖSG, mit Ausnahme des § 6 und § 9, im ÖSG 2012, mit Ausnahme des § 6, § 10 Abs. 1 und § 11, im Preistransparenzgesetz, im Energielenkungsgesetz 2012, mit Ausnahme des § 15 Abs. 2 und § 27 Abs. 2, im KWK-Gesetz, in § 69 ElWOG, BGBl. I Nr. 143/1998, in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2008, in § 92 ElWOG 2010 und in § 147 GWG 2011 der E-Control übertragenen Aufgaben werden von der E-Control unter der Leitung und nach den Weisungen des Bundesministers für Wirtschaft, Familie und Jugend besorgt.
+(3) Der Bundesminister für Wirtschaft, Familie und Jugend hat das Recht, sich jederzeit über alle Gegenstände der Geschäftsführung und Aufgabenerfüllung zu unterrichten. Alle Organe der E-Control haben dem Bundesminister für Wirtschaft, Familie und Jugend unverzüglich und auf Verlangen schriftlich alle diesbezüglichen Anfragen zu beantworten, soweit dies nicht der Unabhängigkeit der Regulierungsbehörde im Sinne von Art. 35 Abs. 4 Richtlinie 2009/72/EG und Art. 39 Abs. 4 Richtlinie 2009/73 widerspricht.
+(4) Die im ÖSG, mit Ausnahme des § 6 und § 9, im ÖSG 2012, mit Ausnahme des § 6, § 10 Abs. 1 und § 11, im Preistransparenzgesetz, im BundesEnergieeffizienzgesetz, im Energielenkungsgesetz 2012, mit Ausnahme des § 15 Abs. 2 und § 27 Abs. 2, im KWK-Gesetz, in § 69 ElWOG, BGBl. I Nr. 143/1998, in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2008, in § 92 ElWOG 2010, in § 147 GWG 2011 sowie in § 22a dieses Bundesgesetzes der EControl übertragenen Aufgaben werden von der EControl unter der Leitung und nach den Weisungen des Bundesministers für Wissenschaft, Forschung und Wirtschaft besorgt.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40124037","since":"2011-03-03"} -->
@@ -204,7 +209,7 @@ Im Fall der Z 2 und 3 ist unverzüglich für die Dauer der restlichen Funktionsp
 - 7. der Abschluss von Dienstverträgen mit leitenden Angestellten sowie die Beendigung des Dienstverhältnisses und die Festlegung von Grundsätzen über die Gewährung von Bonifikationen und Pensionszusagen an leitende Angestellte;
 - 8. die Aufnahme von Anleihen, Darlehen und Krediten, die einen bestimmten vom Aufsichtsrat festzusetzenden Betrag im einzelnen und insgesamt in einem Geschäftsjahr übersteigen;
 - 9. der Jahresplan für die Öffentlichkeitsarbeit.
-(3) Der Aufsichtsrat bestellt den Abschlussprüfer und entlastet die Mitglieder des Vorstandes im Zusammenhang mit der Genehmigung des Jahresabschlusses (§ 32).
+(3) Der Aufsichtsrat bestellt den Abschlussprüfer und entlastet die Mitglieder des Vorstandes im Zusammenhang mit der Genehmigung des Jahresabschlusses (§ 31).
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40124047","since":"2011-03-03"} -->
@@ -256,7 +261,7 @@ Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 (3) Dem Beirat haben neben dem Vorsitzenden anzugehören:
 - 1. je zwei Vertreter der Bundesministerien für Wirtschaft, Familie und Jugend sowie für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft;
 - 2. je ein Vertreter der Bundesministerien für Finanzen und für Arbeit, Soziales und Konsumentenschutz;
-- 3. ein Vertreter jedes Bundeslandes und je ein Vertreter des Österreichischen Städtebundes, des Österreichischen Gemeindebundes und der Industriellenvereinigung sowie
+- 3. ein Vertreter jedes Bundeslandes und je ein Vertreter des Österreichischen Städtebundes, des Österreichischen Gemeindebundes, des Vereins Erneuerbare Energie Österreich, des Vereins „ÖKOBÜRO – Allianz der Umweltbewegung“ und der Industriellenvereinigung sowie
 - 4. je ein Vertreter der Wirtschaftskammer Österreich, der Landwirtschaftskammer Österreich, der Bundesarbeitskammer und des Österreichischen Gewerkschaftsbundes.
 Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 (4) Der Vorsitzende wird vom Bundesminister für Wirtschaft, Familie und Jugend, die Vertreter der in Abs. 3 Z 1 und 2 angeführten Bundesministerien werden von den zuständigen Bundesministern und alle übrigen Mitglieder werden auf Vorschlag der entsendenden Stellen vom Bundesminister für Wirtschaft, Familie und Jugend ernannt. Im Verhinderungsfall wird der Vorsitzende durch ein Beiratsmitglied des Bundesministeriums für Wirtschaft, Familie und Jugend vertreten.
@@ -277,16 +282,19 @@ Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 - 5. Bundesgesetz, mit dem Neuregelungen auf dem Gebiet der Elektrizitätserzeugung aus erneuerbaren Energieträgern und auf dem Gebiet der Kraft-Wärme-Kopplung erlassen werden (Ökostromgesetz – ÖSG), BGBl. I Nr. 149/2002;
 - 6. Bundesgesetz, mit dem Bestimmungen auf dem Gebiet der Kraft-Wärme-Kopplung neu erlassen werden (KWK-Gesetz), BGBl. I Nr. 111/2008;
 - 7. Verordnung (EG) Nr. 713/2009 und die auf Basis dieser Verordnung erlassenen Leitlinien;
-- 8. Verordnung (EG) Nr. 714/2009 und die auf Basis dieser Verordnung erlassenen Leitlinien;
-- 9. Verordnung (EG) Nr. 715/2009 und die auf Basis dieser Verordnung erlassenen Leitlinien;
+- 8. Verordnung (EG) Nr. 714/2009 und die auf Basis dieser Verordnung erlassenen Leitlinien und Netzkodizes;
+- 9. Verordnung (EG) Nr. 715/2009 und die auf Basis dieser Verordnung erlassenen Leitlinien und Netzkodizes;
 - 10. Leitlinien auf Basis der Richtlinie 2009/72/EG;
-- 11. Leitlinien auf Basis der Richtlinie 2009/73/EG.
-- 12. Verordnung (EU) Nr. 1227/2011 und die auf Basis dieser Verordnung erlassenen Leitlinien, delegierten Rechtsakte und Durchführungsrechtsakte.
+- 11. Leitlinien auf Basis der Richtlinie 2009/73/EG;
+- 12. Verordnung (EU) Nr. 1227/2011 und die auf Basis dieser Verordnung erlassenen Leitlinien, delegierten Rechtsakte und Durchführungsrechtsakte;
+- 13. Verordnung (EU) Nr. 347/2013 und die auf Basis dieser Verordnung erlassenen Leitlinien und delegierten Rechtsakte.
+(1a) Soweit die Verordnung (EU) Nr. 2016/631 zur Festlegung eines Netzkodex mit Netzanschlussbestimmungen für Stromerzeuger, ABl. L 112 vom 27.4.2016, S. 1, und die Verordnung (EU) Nr. 2016/1388 zur Festlegung eines Netzkodex für den Lastanschluss, ABl. L 223 vom 18.8.2016, S. 10, bestimmen, dass anstatt der Regulierungsbehörde auch andere innerstaatliche Behörden oder Stellen zu ihrer Durchführung ermächtigt werden können, gilt die Regulierungsbehörde als zuständige Behörde. Vor einer Entscheidung gemäß den in diesem Absatz genannten Verordnungen ist der Bundesminister für Wissenschaft, Forschung und Wirtschaft zu befassen.
 (2) Die E-Control macht Untersuchungen und erstattet Gutachten und Stellungnahmen über die Markt- und Wettbewerbsverhältnisse im Elektrizitäts- und Erdgasbereich.
 (3) Die E-Control nimmt die den Regulatoren durch das Bundesgesetz gegen Kartelle und andere Wettbewerbsbeschränkungen (Kartellgesetz 2005 – KartG 2005), BGBl. I Nr. 61/2005, eingeräumten Antrags- und Stellungnahmerechte wahr.
 (4) Im Rahmen der Sachgebiete, die von den in Abs. 1 genannten Gesetzen abgedeckt werden, können sowohl die E-Control als auch Angehörige ihres Personalstandes als unabhängige Sachverständige in Gerichts- und Verwaltungsverfahren beigezogen werden. Für diese Tätigkeit ist der E-Control ein angemessenes Entgelt zu erstatten.
 (5) In Verfahren zur Gewährung von Ausnahmen für neue Infrastrukturen (§ 42 GWG 2011 oder Art. 17 der Verordnung (EG) Nr. 714/2009), sofern die Agentur nicht zuständig ist, sowie in Verfahren gemäß § 34 bis § 35 ElWOG 2010 oder § 119 bis § 120 GWG 2011 hat die E-Control der Europäischen Kommission einen begründeten Entscheidungsentwurf mit allen bedeutsamen Informationen zu übermitteln.
 (6) Die E-Control kommt allen einschlägigen rechtsverbindlichen Entscheidungen der Agentur und der Europäischen Kommission nach und führt sie durch.
+(7) Die Regulierungsbehörde entscheidet mit Bescheid über Investitionsanträge gemäß Art. 12 der TENEVO. Investitionsanträge sind unter Auflagen, Bedingungen oder Befristungen zu genehmigen, soweit diese zur Erfüllung der Zielsetzungen dieses Gesetzes oder der TENEVO erforderlich sind. Der Bescheid beruht auf dem gemäß Art. 12 Abs. 4 der TENEVO hergestellten Einvernehmen mit den übrigen betroffenen Regulierungsbehörden und ergeht an die betroffenen österreichischen Übertragungsnetz- oder Fernleitungsnetzbetreiber. Entscheidungen über die grenzüberschreitende Kostenaufteilung sind bei der Feststellung der Kostenbasis gemäß § 48 ElWOG 2010 bzw. § 82 GWG 2011 zu berücksichtigen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40124053","since":"2011-03-03"} -->
@@ -377,7 +385,7 @@ Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 <!-- {"label":"§ 26","id":"NOR40195078","since":"2017-07-27","amended_by":"BGBl. I Nr. 108/2017"} -->
 
 **Schlichtung von Streitigkeiten**
-§ 26. (1) Unbeschadet der Zuständigkeit der Regulierungskommission gemäß § 11 sowie der ordentlichen Gerichte kann jeder Betroffene, einschließlich Netzbenutzern, Lieferanten, Netzbetreibern, sonstigen Elektrizitäts- und Erdgasunternehmen oder Interessenvertretungen Streit- oder Beschwerdefälle, insbesondere betreffend Schlichtung von Streitigkeiten zwischen Elektrizitäts- bzw. Erdgasunternehmen und Marktteilnehmern, von Streitigkeiten aus der Abrechnung von Elektrizitäts- und Erdgaslieferungen sowie von Systemnutzungsentgelten, der E-Control vorlegen. Die E-Control hat sich zu bemühen, innerhalb von sechs Wochen eine einvernehmliche Lösung herbeizuführen. In Streitschlichtungsfällen, die Verbraucher im Sinn des Konsumentenschutzgesetzes, BGBl. Nr. 140/1979, betrifft, ist verpflichtend die Bundesarbeitskammer einzubinden. Die Elektrizitäts- bzw. Erdgasunternehmen sind verpflichtet, an der Streitschlichtung mitzuwirken, alle zur Beurteilung der Sachlage erforderlichen Auskünfte zu erteilen und gegebenenfalls einen Lösungsvorschlag zu unterbreiten.
+§ 26. (1) Unbeschadet der Zuständigkeit der Regulierungskommission gemäß § 12 sowie der ordentlichen Gerichte kann jeder Betroffene, einschließlich Netzbenutzern, Lieferanten, Netzbetreibern, sonstigen Elektrizitäts- und Erdgasunternehmen oder Interessenvertretungen Streit- oder Beschwerdefälle, insbesondere betreffend Schlichtung von Streitigkeiten zwischen Elektrizitäts- bzw. Erdgasunternehmen und Marktteilnehmern, von Streitigkeiten aus der Abrechnung von Elektrizitäts- und Erdgaslieferungen sowie von Systemnutzungsentgelten, der E-Control vorlegen. Die E-Control hat sich zu bemühen, innerhalb von sechs Wochen eine einvernehmliche Lösung herbeizuführen. In Streitschlichtungsfällen, die Verbraucher im Sinn des Konsumentenschutzgesetzes, BGBl. Nr. 140/1979, betrifft, ist verpflichtend die Bundesarbeitskammer einzubinden. Die Elektrizitäts- bzw. Erdgasunternehmen sind verpflichtet, an der Streitschlichtung mitzuwirken, alle zur Beurteilung der Sachlage erforderlichen Auskünfte zu erteilen und gegebenenfalls einen Lösungsvorschlag zu unterbreiten.
 (2) Die E-Control kann bei Schlichtung von Streitigkeiten Sachverständige beiziehen. Sie kann diese ihrem Personalstand entnehmen.
 (3) Wird die E-Control als Schlichtungsstelle angerufen, so wird ab diesem Zeitpunkt die Fälligkeit des in Rechnung gestellten Betrages bis zur Streitbeilegung aufgeschoben. Unabhängig davon kann aber ein Betrag, der dem Durchschnitt der letzten drei Rechnungsbeträge entspricht, auch sofort fällig gestellt werden. Zuviel eingehobene Beträge sind samt den gesetzlichen Zinsen ab Inkassotag zu erstatten.
 (4) Die E-Control hat über die anhängig gemachten Schlichtungsfälle dem Bundesministerium für Wirtschaft, Familie und Jugend, dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz sowie dem Regulierungsbeirat jährlich einen Bericht vorzulegen.
@@ -507,9 +515,11 @@ Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 <!-- {"label":"§ 42","id":"NOR40195079","since":"2017-07-27","amended_by":"BGBl. I Nr. 108/2017"} -->
 
 **Inkrafttreten**
-§ 42. (1) (Verfassungsbestimmung) Die Bestimmungen der § 1, § 6 Abs. 6, § 12 Abs. 1, 2 und 4 sowie § 21 Abs. 1 dieses Bundesgesetzes treten mit 3. März 2011 in Kraft. Gleichzeitig tritt das Energie-Regulierungsbehördengesetz, BGBl. I Nr. 121/2000, außer Kraft.
+§ 42. (1) (Verfassungsbestimmung) Die Bestimmungen der § 1, § 6 Abs. 6, § 12 Abs. 1, 2 und 4 sowie § 21 Abs. 1 dieses Bundesgesetzes treten mit 3. März 2011 in Kraft. Gleichzeitig tritt das Energie-Regulierungsbehördengesetz, BGBl. I Nr. 121/2000, außer Kraft. § 1 samt Überschrift, § 21 Abs. 1 Z 8, 9 und 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2017 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (2) Die übrigen Bestimmungen dieses Bundesgesetzes treten mit 3. März 2011 in Kraft.
 (3) § 2, § 3 Z 7, § 4 Z 9, § 21 Abs. 1 Z 12, § 24 Abs. 1 Z 4, § 25a und § 25b in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2013 treten mit dem, der Kundmachung folgenden Monatsersten in Kraft. § 9 und § 12 Abs. 4, in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2013, treten mit 1. Jänner 2014 in Kraft.
+(4) § 25a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 tritt mit 3. Jänner 2018 in Kraft.
+(4) § 1 Abs. 2, § 3 Z 1a, 8 und 9, § 5 Abs. 3 und 4, § 15 Abs. 3, § 21 Abs. 1a und 7, § 22a samt Überschrift, § 26 Abs. 1 erster Satz und § 44 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2017 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40124074","since":"2011-03-03"} -->
@@ -525,7 +535,7 @@ Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 
 **Übergangsbestimmungen**
 § 44. (1) Die Zuständigkeit zur Weiterführung der mit Ablauf des 2. März 2011 bei der Energie-Control GmbH und der Energie-Control Kommission anhängigen Verfahren geht auf die Energie-Control Austria für die Regulierung der Elektrizitäts- und Erdgaswirtschaft über.
-(2) Bis zum Inkrafttreten von Systemnutzungsentgelten gemäß § 72 GWG 2011 ist hinsichtlich der Finanzierung der den Erdgasmarkt betreffenden Tätigkeit der E-Control § 6 E-RBG, BGBl. I Nr. 121/2000, in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2006, anzuwenden. Das Finanzierungsentgelt für das Geschäftsjahr 2011 kann von der E-Control ab dem 3. März 2011 in Rechnung gestellt werden.
+(2) Bei der dem Inkrafttreten der Novelle BGBl. I Nr. 108/2017 folgenden Bestellung der Mitglieder der Regulierungskommission beträgt die Funktionsperiode einmalig sechs Jahre.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40124076","since":"2011-03-03"} -->

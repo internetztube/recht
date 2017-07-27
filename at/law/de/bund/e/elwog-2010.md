@@ -13,12 +13,12 @@ language_status: "official"
 # Elektrizitätswirtschafts- und -organisationsgesetz 2010
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40154969","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40194925","since":"2017-07-27","amended_by":"BGBl. I Nr. 108/2017"} -->
 
 **1. Teil**
 **Grundsätze**
-**Verfassungsbestimmung**
-§ 1. (Verfassungsbestimmung) Die Erlassung, Aufhebung und Vollziehung von Vorschriften, wie sie in § 2, § 3, § 8, § 9, § 10a, § 11, § 16 Abs. 2, § 19, § 22 Abs. 1, § 24 bis § 36, § 37 Abs. 7, § 38, § 39, § 48 bis § 65, § 69, § 72, § 73 Abs. 2 und Abs. 3, § 76, § 77a bis § 79a, § 81 bis § 84a, § 88 Abs. 3 bis 8, § 89, § 92 bis § 94, § 99 bis § 103, § 109 Abs. 2, § 110 bis § 112, § 113 Abs. 1 und § 114 Abs. 1 und 3 enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich derer das B-VG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können in unmittelbarer Bundesverwaltung besorgt werden.
+**Kompetenzgrundlage und Vollziehung**
+§ 1. (Verfassungsbestimmung) Die Erlassung, Aufhebung und Vollziehung von Vorschriften, wie sie in § 2, § 3, § 8, § 9, § 10a, § 11, § 16 Abs. 2, § 16a, § 18a, § 19, § 22 Abs. 1, § 24 bis § 36, § 37 Abs. 7, § 38, § 39, § 48 bis § 65, § 69, § 72, § 73 Abs. 2 und Abs. 3, § 76, § 77a bis § 79a, § 81 bis § 84a, § 88 Abs. 2 bis 8, § 89, § 92 bis § 94, § 99 bis § 103, § 109 Abs. 2, § 110 bis § 112, § 113 Abs. 1 und § 114 Abs. 1 und 3 enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich derer das BVG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können in unmittelbarer Bundesverwaltung besorgt werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40154970","since":"2013-09-01"} -->
@@ -75,7 +75,7 @@ der Durchführung durch die Mitgliedstaaten vorbehaltenen Bestimmungen durchgef�
 § 6. (Grundsatzbestimmung) Die Ausführungsgesetze haben vorzusehen, dass Elektrizitätsunternehmen als kunden- und wettbewerbsorientierte Anbieter von Energiedienstleistungen nach den Grundsätzen einer sicheren, kostengünstigen, umweltverträglichen und effizienten Bereitstellung der nachgefragten Dienstleistungen sowie eines wettbewerbsorientierten und wettbewerbsfähigen Elektrizitätsmarktes agieren. Diese Grundsätze sind als Unternehmensziele zu verankern.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40154971","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
+<!-- {"label":"§ 7","id":"NOR40194926","since":"2017-07-27","amended_by":"BGBl. I Nr. 108/2017"} -->
 
 **Begriffsbestimmungen**
 § 7. (Grundsatzbestimmung) (1) Im Sinne dieses Bundesgesetzes bezeichnet der Ausdruck
@@ -103,7 +103,9 @@ der Durchführung durch die Mitgliedstaaten vorbehaltenen Bestimmungen durchgef�
 - 21. „Fahrplan“ jene Unterlage, die angibt, in welchem Umfang elektrische Leistung als prognostizierter Leistungsmittelwert in einem konstanten Zeitraster (Messperioden) an bestimmten Netzpunkten eingespeist und entnommen oder zwischen Bilanzgruppen ausgetauscht wird;
 - 22. „funktional verbundenes Netz“ ein Netz, welches direkt oder indirekt über ein anderes Netz oder mehrere Netze in den Netzebenen 3 bis 7 transformatorisch oder galvanisch an ein Höchstspannungsnetz angeschlossen ist. Ist ein Netz indirekt über mehrere Netze an das Höchstspannungsnetz angeschlossen, so gilt es als mit jenem funktional verbunden, zu dem eine direkte transformatorische oder galvanische Verbindung besteht. Treffen diese Merkmale auf mehrere Netze zu, so gilt ein Netz mit jenem als funktional verbunden, welches eine größere jährliche Energiemenge an Endverbraucher abgibt.
 - 23. „galvanisch verbundene Netzbereiche“ Netzbereiche, die elektrisch leitend verbunden sind;
+- 23a. „gemeinschaftliche Erzeugungsanlagen“ Erzeugungsanlagen, die elektrische Energie zur Deckung des Verbrauchs der teilnehmenden Berechtigten erzeugen;
 - 24. „Gesamtwirkungsgrad“ die Summe der jährlichen Erzeugung von Strom, mechanischer Energie und Nutzwärme im Verhältnis zum Brennstoff, der für die in KWK erzeugte Wärme und die Bruttoerzeugung von Strom und mechanischer Energie eingesetzt wurde;
+- 24a. „Hauptleitung“ die Verbindungsleitung zwischen Hausanschlusskasten und den Zugangsklemmen der Vorzählersicherungen;
 - 25. „Haushaltskunden“ Kunden, die Elektrizität für den Eigenverbrauch im Haushalt kaufen; dies schließt gewerbliche und berufliche Tätigkeiten nicht mit ein;
 - 26. „Hilfsdienste“ alle Dienstleistungen, die zum Betrieb eines Übertragungs- oder Verteilernetzes erforderlich sind;
 - 27. „hocheffiziente Kraft-Wärme-Kopplung“ die KWK, die den in Anlage IV festgelegten Kriterien entspricht;
@@ -115,6 +117,7 @@ der Durchführung durch die Mitgliedstaaten vorbehaltenen Bestimmungen durchgef�
   - a) Werbemittel für den Produktenverkauf für Einzelkunden, wie etwa Produktenbroschüren;
   - b) sonstige standardisierte Produkt-Printmedien, welche für den Verkauf ausgerichtet sind;
   - c) online bezogene Produktwerbung;
+- 32a. „Kleinsterzeugungsanlagen“ eine oder mehrere Erzeugungsanlagen, deren Engpassleistung in Summe weniger als 0,8 kW pro Anlage eines Netzbenutzers beträgt;
 - 33. „Kleinunternehmen“ Unternehmen im Sinne des § 1 Abs. 1 Z 1 KSchG, die weniger als 50 Personen beschäftigen, weniger als 100 000 kWh/Jahr an Elektrizität verbrauchen und einen Jahresumsatz oder eine Jahresbilanzsumme von höchstens 10 Millionen Euro haben;
 - 34. „Kontrolle“ Rechte, Verträge oder andere Mittel, die einzeln oder zusammen unter Berücksichtigung aller tatsächlichen oder rechtlichen Umstände die Möglichkeit gewähren, einen bestimmenden Einfluss auf die Tätigkeit eines Unternehmens auszuüben, insbesondere durch;
   - a) Eigentums- oder Nutzungsrechte an der Gesamtheit oder an Teilen des Vermögens des Unternehmens;
@@ -145,7 +148,7 @@ der Durchführung durch die Mitgliedstaaten vorbehaltenen Bestimmungen durchgef�
 - 55. „Netzzugangsvertrag“ die individuelle Vereinbarung zwischen dem Netzzugangsberechtigten und einem Netzbetreiber, der den Netzanschluss und die Inanspruchnahme des Netzes regelt;
 - 56. „Netzzutritt“ die erstmalige Herstellung eines Netzanschlusses oder die Erhöhung der Anschlussleistung eines bestehenden Netzanschlusses;
 - 57. „Nutzwärme“ die in einem KWK-Prozess zur Befriedigung eines wirtschaftlich vertretbaren Wärme- oder Kühlbedarfs erzeugte Wärme;
-- 58. „Primärregelung“ eine automatisch wirksam werdende Wiederherstellung des Gleichgewichtes zwischen Erzeugung und Verbrauch mit Hilfe der Turbinendrehzahlregler gemäß eingestellter Statikkennlinie von Maschinen im Zeitbereich bis höchstens 30 Sekunden nach Störungseintritt;
+- 58. „Primärregelung“ eine automatisch wirksam werdende Wiederherstellung des Gleichgewichtes zwischen Erzeugung und Verbrauch mit Hilfe eines definierten frequenzabhängigen Verhaltens von Erzeugungs- und/oder Verbrauchseinheiten, welche im Zeitbereich bis höchstens 30 Sekunden nach Störungseintritt vollständig aktivierbar sein muss;
 - 59. „Regelzone“ die kleinste Einheit des Verbundsystems, die mit einer Leistungs-Frequenz-Regelung ausgerüstet und betrieben wird;
 - 60. „Regelzonenführer“ denjenigen, der für die Leistungs-Frequenz-Regelung in einer Regelzone verantwortlich ist, wobei diese Funktion auch seitens eines dritten Unternehmens, das seinen Sitz in einem anderen Mitgliedstaat der Europäischen Union hat, erfüllt werden kann;
 - 61. „Reservestrom“ den Strom, der über das Elektrizitätsnetz in den Fällen geliefert wird, in denen der KWK-Prozess unter anderem durch Wartungsarbeiten unterbrochen oder abgebrochen ist;
@@ -154,6 +157,7 @@ der Durchführung durch die Mitgliedstaaten vorbehaltenen Bestimmungen durchgef�
 - 64. „standardisiertes Lastprofil“ ein durch ein geeignetes Verfahren für eine bestimmte Einspeiser- oder Entnehmergruppe charakteristisches Lastprofil;
 - 65. „Stromhändler“ eine natürliche oder juristische Person oder eingetragene Personengesellschaft, die Elektrizität in Gewinnabsicht verkauft;
 - 66. „Systembetreiber“ einen Netzbetreiber, der über die technisch-organisatorischen Einrichtungen verfügt, um alle zur Aufrechterhaltung des Netzbetriebes notwendigen Maßnahmen setzen zu können;
+- 66a. „teilnehmender Berechtigter“ eine juristische oder natürliche Person oder eingetragene Personengesellschaft, die mit ihrer Verbrauchsanlage einer gemeinschaftlichen Erzeugungsanlage zugeordnet ist;
 - 67. „Tertiärregelung“ das längerfristig wirksam werdende, manuell oder automatisch ausgelöste Abrufen von elektrischer Leistung, die zur Unterstützung bzw. Ergänzung der Sekundärregelung bzw. zur längerfristigen Ablösung von bereits aktivierter Sekundärregelleistung dient (Minutenreserve);
 - 68. „Übertragung“ den Transport von Elektrizität über ein Höchstspannungs- und Hochspannungsverbundnetz zum Zwecke der Belieferung von Endkunden oder Verteilern, jedoch mit Ausnahme der Versorgung;
 - 69. „Übertragungsnetz“ ein Hochspannungsverbundnetz mit einer Spannungshöhe von 110 kV und darüber, das dem überregionalen Transport von elektrischer Energie dient;
@@ -173,7 +177,8 @@ der Durchführung durch die Mitgliedstaaten vorbehaltenen Bestimmungen durchgef�
 - 80. „Wirkungsgrad-Referenzwerte für die getrennte Erzeugung“ die Wirkungsgrade einer alternativen getrennten Erzeugung von Wärme und Strom, die durch KWK ersetzt werden soll;
 - 81. „wirtschaftlich vertretbarer Bedarf“ den Bedarf, der die benötigte Wärme- oder Kühlungsleistung nicht überschreitet und der sonst durch andere Energieproduktionsprozesse als KWK zu Marktbedingungen gedeckt würde;
 - 82. „wirtschaftlicher Vorrang“ die Rangfolge der Elektrizitätsquellen nach wirtschaftlichen Gesichtspunkten;
-- 83. „Zählpunkt“ die Einspeise- bzw. Entnahmestelle, an der eine Strommenge messtechnisch erfasst und registriert wird. Eine Zusammenfassung mehrerer Zählpunkte ist nicht zulässig;
+- 83. „Zählpunkt“ die Einspeise- bzw. Entnahmestelle, an der eine Strommenge messtechnisch erfasst und registriert wird. Dabei sind in einem Netzbereich liegende Zählpunkte eines Netzbenutzers zusammenzufassen, wenn sie der Anspeisung von kundenseitig galvanisch oder transformatorisch verbundenen Anlagen, die der Straßenbahnverordnung 1999, BGBl. II Nr. 76/2000, in der Fassung der Kundmachung BGBl. II Nr. 310/2002, unterliegen, dienen; im Übrigen ist eine Zusammenfassung mehrerer Zählpunkte nicht zulässig;
+- 83a. „Zeitreihe“ der zeitliche Verlauf der entnommenen oder eingespeisten Energie in Viertelstundenwerten über eine zeitliche Periode;
 - 84. „Zusatzstrom“ den Strom, der über das Elektrizitätsnetz in den Fällen geliefert wird, in denen die Stromnachfrage die elektrische Erzeugung des KWK-Prozesses übersteigt.
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze oder auf unmittelbar anwendbares Unionsrecht verwiesen wird, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
 (3) Personenbezogene Begriffe haben keine geschlechtsspezifische Bedeutung. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form anzuwenden.
@@ -261,6 +266,36 @@ sind unzulässig.
 § 16. (1) (Grundsatzbestimmung) Die Ausführungsgesetze haben einen Rechtsanspruch der Berechtigten gemäß § 15 vorzusehen, auf Grundlage der genehmigten Allgemeinen Bedingungen und den von der Regulierungsbehörde bestimmten Systemnutzungsentgelten die Benutzung des Netzes zu verlangen (geregeltes Netzzugangssystem).
 (2) Jeder Zählpunkt ist durch den Netzbetreiber einer Netzbenutzerkategorie zuzuordnen. Die Regulierungsbehörde hat mit Verordnung Netzbenutzerkategorien, jeweils getrennt nach Einspeisern und Entnehmern, und den Zeitrahmen für diese Zuordnung festzulegen.
 
+## § 16a
+<!-- {"label":"§ 16a","id":"NOR40194940","since":"2017-07-27"} -->
+
+**Gemeinschaftliche Erzeugungsanlagen**
+§ 16a. (1) Netzzugangsberechtigte haben einen Rechtsanspruch gegenüber Netzbetreibern, gemeinschaftliche Erzeugungsanlagen unter den Voraussetzungen von Abs. 2 bis 7 zu betreiben. Die freie Lieferantenwahl der Endverbraucher darf dadurch nicht eingeschränkt werden.
+(2) Der Anschluss von gemeinschaftlichen Erzeugungsanlagen zur privaten oder gewerblichen Nutzung ist nur an gemeinschaftliche Leitungsanlagen, über die auch die teilnehmenden Berechtigten angeschlossen sind (Hauptleitungen), im Nahebereich der Anlagen der teilnehmenden Berechtigten (Verbrauchsanlage) zulässig. Der direkte Anschluss der gemeinschaftlichen Erzeugungsanlage an Anlagen im Eigentum des Netzbetreibers oder die Durchleitung von eigenerzeugter Energie durch Anlagen des Netzbetreibers an teilnehmende Berechtigte ist unzulässig.
+(3) Die teilnehmenden Berechtigten können einen Betreiber der gemeinschaftlichen Erzeugungsanlage bestimmen, der sich vertraglich zum Betrieb der gemeinschaftlichen Erzeugungsanlage für die teilnehmenden Berechtigten verpflichtet und dem Netzbetreiber angezeigt wird.
+(4) Die teilnehmenden Berechtigten und, sofern die gemeinschaftliche Erzeugungsanlage nicht von den teilnehmenden Berechtigten selbst betrieben wird, der Betreiber der gemeinschaftlichen Erzeugungsanlage, schließen einen Errichtungs- und Betriebsvertrag, der zumindest die folgenden Regelungen enthalten muss:
+- 1. Allgemein verständliche Beschreibung der Funktionsweise der gemeinschaftlichen Erzeugungsanlage;
+- 2. Anlagen der teilnehmenden Berechtigten und Zählpunktnummern;
+- 3. jeweiliger ideeller Anteil der Anlagen der teilnehmenden Berechtigten (Verbrauchsanlage) an der gemeinschaftlichen Erzeugungsanlage;
+- 4. Anlagenverantwortlicher für die gemeinschaftliche Erzeugungsanlage;
+- 5. Betrieb, Erhaltung und Wartung der Anlage sowie die Kostentragung;
+- 6. Haftung;
+- 7. Datenverwaltung und Datenbearbeitung der Energiedaten der gemeinschaftlichen Erzeugungsanlage und der Anlagen der teilnehmenden Berechtigten durch den Netzbetreiber;
+- 8. Aufteilung der erzeugten Energie;
+- 9. Aufnahme und Ausscheiden teilnehmender Berechtigter samt Kostenregelungen im Fall des Ausscheidens (insbesondere Rückerstattung etwaiger Investitionskostenanteile, Aufteilung laufender Kosten und Erträge auf die verbleibenden teilnehmenden Berechtigten);
+- 10. Beendigung des Vertragsverhältnisses sowie die Demontage der gemeinschaftlichen Erzeugungsanlage;
+- 11. allfällige Versicherungen.
+(5) Der Netzbetreiber hat
+- 1. die Einspeisung in die Hauptleitung und den Bezug der gemeinschaftlichen Erzeugungsanlage mit einem Lastprofilzähler oder unterhalb der Grenzen des § 17 Abs. 2 mit einem intelligenten Messgerät gemäß § 7 Abs. 1 Z 31 zu messen. Sind die Verbrauchsanlagen nicht mit intelligenten Messgeräten ausgestattet, hat der Netzbetreiber diese binnen sechs Monaten zu installieren oder, falls er nicht alle Verbrauchsanlagen mit intelligenten Messgeräten ausstatten kann, abweichend von den übrigen Bestimmungen dieses Absatzes sowie der Absätze 6 und 7 die Energiewerte der gemeinschaftlichen Erzeugungsanlage nach einem zwischen den teilnehmenden Berechtigten vereinbarten Aufteilungsschlüssel zumindest jährlich mit den jeweiligen Verbrauchswerten zu saldieren;
+- 2. den Bezug der Kundenanlagen der teilnehmenden Berechtigten mit einem Lastprofilzähler oder unterhalb der Grenzen des § 17 Abs. 2 mit einem intelligenten Messgerät gemäß § 7 Abs. 1 Z 31 zu messen;
+- 3. die gemessenen Viertelstundenwerte der gemeinschaftlichen Erzeugungsanlage und der Anlagen der teilnehmenden Berechtigten seiner Rechnungslegung an die teilnehmenden Berechtigten zugrunde zu legen sowie nach Maßgabe der Marktregeln den Lieferanten sowie dem Betreiber der gemeinschaftlichen Erzeugungsanlage, sofern ein solcher gemäß Abs. 3 bestimmt wurde, zur Verfügung zu stellen.
+Die verbleibende Energieeinspeisung pro Viertelstunde, welche nicht den teilnehmenden Berechtigten zugeordnet ist, gilt als in das öffentliche Netz eingespeist und ist der Bilanzgruppe des Stromhändlers, mit dem der Abnahmevertrag abgeschlossen wurde, zuzuordnen.
+(6) Bei Verwendung von intelligenten Messgeräten müssen die Energiewerte pro Viertelstunde gemessen und ausgelesen werden.
+(7) Der Netzbetreiber hat den zwischen den teilnehmenden Berechtigten vertraglich vereinbarten statischen oder dynamischen Anteil an der erzeugten Energie den jeweiligen Anlagen der teilnehmenden Berechtigten zuzuordnen. Bei Verwendung dynamischer Anteile können diese zwischen den teilnehmenden Berechtigten viertelstündlich neu zugeordnet werden. Die Ermittlung der Werte erfolgt nach Maßgabe folgender Regelungen:
+- 1. die Zuordnung hat pro Viertelstunde zu erfolgen und ist mit dem Energieverbrauch der jeweiligen Anlage des teilnehmenden Berechtigten in der jeweiligen Viertelstunde begrenzt;
+- 2. der Messwert des Energieverbrauchs pro Viertelstunde am Zählpunkt der Anlage des teilnehmenden Berechtigten ist um die zugeordnete erzeugte Energie zu reduzieren;
+- 3. der Messwert der Energieeinspeisung in die Hauptleitung pro Viertelstunde am Zählpunkt der gemeinschaftlichen Erzeugungsanlage ist um die Summe der zugeordneten Energie zu vermindern.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40123925","since":"2011-03-03"} -->
 
@@ -294,8 +329,16 @@ In den Allgemeinen Verteilernetzbedingungen können auch Normen und Regelwerke d
 **Änderung von Netzbedingungen**
 § 18. (Grundsatzbestimmung) Werden neue Allgemeine Netzbedingungen genehmigt, hat der Netzbetreiber dies binnen vier Wochen nach der Genehmigung den Netzbenutzern in einem persönlich an sie gerichteten Schreiben bekannt zu geben und ihnen diese auf deren Wunsch zuzusenden. In diesem Schreiben oder auf der Rechnung sind die Änderungen der Allgemeinen Bedingungen und die Kriterien, die bei der Änderung nach diesem Bundesgesetz einzuhalten sind, nachvollziehbar wiederzugeben. Die Änderungen gelten ab dem nach Ablauf von drei Monaten folgenden Monatsersten als vereinbart.
 
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR40194941","since":"2017-07-27"} -->
+
+**Allgemeine technische Anforderungen**
+§ 18a. (1) Die Netzbetreiber legen der Regulierungsbehörde einen gemeinsamen Vorschlag für allgemeine technische Anforderungen oder für die Methode zur Berechnung und Festlegung der allgemeinen technischen Anforderungen, die nach den auf Basis der Verordnung (EG) Nr. 714/2009 erlassenen Leitlinien und Netzkodizes nicht abschließend festgelegt und auszuarbeiten sind, vor.
+(2) Die Ausarbeitung des Vorschlages erfolgt gemeinsam durch die Netzbetreiber nach Anhörung und Berücksichtigung der Stellungnahmen betroffener Marktteilnehmer.
+(3) Die Regulierungsbehörde ist verpflichtet, durch Verordnung die allgemeinen technischen Anforderungen oder die Methode zur Berechnung und Festlegung der allgemein technischen Anforderungen auf Grundlage des nach Abs. 1 und 2 erstellten Vorschlags zu bestimmen. Die Verordnung ist für die Dauer von höchstens fünf Jahren zu erlassen. Für eine Neuerlassung oder Änderungen der Verordnung gelten Abs. 1 und 2.
+
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40123927","since":"2011-03-03"} -->
+<!-- {"label":"§ 19","id":"NOR40194927","since":"2017-07-27"} -->
 
 **Qualitätsstandards für die Netzdienstleistung**
 § 19. (1) Die Regulierungsbehörde hat über die in diesem Gesetz festgelegten Aufgaben und Pflichten der Netzbetreiber hinaus Standards für Netzbetreiber bezüglich der Sicherheit, Zuverlässigkeit und Qualität der gegenüber den Netzbenutzern und anderen Marktteilnehmern erbrachten Dienstleistungen und Kennzahlen zur Überwachung der Einhaltung der Standards mit Verordnung festzulegen. Es sind etwaige Entschädigungs- und Erstattungsregelungen bei Nichteinhaltung der Standards für Netzbetreiber in der Verordnung festzulegen, wenn die Einhaltung der festgelegten Standards ansonsten nicht vollständig gewährleistet ist. Der Verordnungserlassung hat ein allgemeines Begutachtungsverfahren voranzugehen, bei dem insbesondere den betroffenen Netzbetreiber Gelegenheit zur Stellungnahme einzuräumen ist.
@@ -305,7 +348,7 @@ In den Allgemeinen Verteilernetzbedingungen können auch Normen und Regelwerke d
 - 3. Fristen zur Beantwortung von Anfragen zur Erbringung der Netzdienstleistung;
 - 4. Beschwerdemanagement;
 - 5. die einzuhaltende Kennzahlen betreffend die Spannungsqualität.
-(3) Die in der Verordnung festzulegenden Standards für Netzbetreiber sind in deren Allgemeine Bedingungen aufzunehmen, insoweit sie die Rechte und Pflichten des Netzbetreibers gegenüber den Netzzugangsberechtigten betreffen.
+(3) Auf die in der Verordnung festzulegenden Standards für Netzbetreiber ist in deren Allgemeinen Bedingungen zu verweisen, insoweit sie die Rechte und Pflichten des Netzbetreibers gegenüber den Netzzugangsberechtigten betreffen.
 (4) Die Netzbetreiber haben die in der Verordnung festgelegten Kennzahlen jährlich der Regulierungsbehörde zu übermitteln und zu veröffentlichen.
 
 ## § 20
@@ -341,7 +384,7 @@ entscheiden die Gerichte. Eine Klage eines Netzzugangsberechtigten gemäß Z 1 s
 (3) Unbeschadet der Bestimmung des Abs. 2 kann eine Klage wegen Ansprüchen, die sich auf eine Verweigerung des Netzzuganges gründen, erst nach Rechtskraft der Entscheidung der Regulierungsbehörde über die Rechtmäßigkeit der Verweigerung des Netzzuganges eingebracht werden; bildet eine solche Entscheidung eine Vorfrage für das gerichtliche Verfahren, so ist dieses bis zur Rechtskraft der Entscheidung der Regulierungsbehörde zu unterbrechen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40155004","since":"2014-01-01","amended_by":"BGBl. I Nr. 174/2013"} -->
+<!-- {"label":"§ 23","id":"NOR40194928","since":"2017-07-27","amended_by":"BGBl. I Nr. 108/2017"} -->
 
 **2. Hauptstück**
 **Regelzonen**
@@ -352,7 +395,7 @@ entscheiden die Gerichte. Eine Klage eines Netzzugangsberechtigten gemäß Z 1 s
 - 2. die Fahrplanabwicklung mit anderen Regelzonen;
 - 3. die Organisation und den Einsatz der Regelenergie entsprechend der Bieterkurve;
 - 4. Messungen von elektrischen Größen an Schnittstellen seines Elektrizitätsnetzes und Übermittlung der Daten an den Bilanzgruppenkoordinator und andere Netzbetreiber;
-- 5. die Ermittlung von Engpässen in Übertragungsnetzen sowie die Durchführung von Maßnahmen zur Vermeidung, Beseitigung und Überwindung von Engpässen in Übertragungsnetzen, weiters die Aufrechterhaltung der Versorgungssicherheit. Sofern für die Netzengpassbeseitigung erforderlich, schließen die Regelzonenführer in Abstimmung mit den betroffenen Betreibern von Verteilernetzen mit den Erzeugern Verträge, wonach diese zu Leistungen (Erhöhung oder Einschränkung der Erzeugung, Veränderung der Verfügbarkeit von Erzeugungsanlagen) gegen Ersatz der wirtschaftlichen Nachteile und Kosten, die durch diese Leistungen verursacht werden, verpflichtet sind; dabei ist Erzeugungsanlagen, in denen erneuerbare Energiequellen eingesetzt werden, der Vorrang zu geben und sicherzustellen, dass bei Anweisungen gegenüber Betreibern von KWK-Anlagen die Sicherheit der Fernwärmeversorgung nicht gefährdet wird. Bei der Bestimmung der Systemnutzungsentgelte sind den Regelzonenführern die Aufwendungen, die ihnen aus der Erfüllung dieser Verpflichtungen entstehen, anzuerkennen;
+- 5. die Ermittlung von Engpässen in Übertragungsnetzen sowie die Durchführung von Maßnahmen zur Vermeidung, Beseitigung und Überwindung von Engpässen in Übertragungsnetzen, weiters die Aufrechterhaltung der Versorgungssicherheit. Sofern für die Vermeidung oder Beseitigung eines Netzengpasses erforderlich, schließen die Regelzonenführer in Abstimmung mit den betroffenen Betreibern von Verteilernetzen im erforderlichen Ausmaß und für den erforderlichen Zeitraum mit den Erzeugern Verträge, wonach diese zu gesicherten Leistungen (Erhöhung oder Einschränkung der Erzeugung, Veränderung der Verfügbarkeit von Erzeugungsanlagen, Vorhaltung von Leistung mit geeigneter Vorlaufzeit) gegen Ersatz der wirtschaftlichen Nachteile und Kosten, die durch diese Leistungen verursacht werden, verpflichtet sind; dabei ist Erzeugungsanlagen, in denen erneuerbare Energiequellen eingesetzt werden, der Vorrang zu geben und sicherzustellen, dass bei Anweisungen gegenüber Betreibern von KWK-Anlagen die Sicherheit der Fernwärmeversorgung nicht gefährdet wird. In diesen Verträgen können Erzeuger auch zu gesicherten Leistungen, um zur Vermeidung und Beseitigung von Netzengpässen in anderen Übertragungsnetzen beizutragen, verpflichtet werden. Bei der Bestimmung der Systemnutzungsentgelte sind den Regelzonenführern die Aufwendungen, die ihnen aus der Erfüllung dieser Verpflichtungen entstehen, anzuerkennen;
 - 6. den Abruf der Erzeugungsanlagen zur Aufbringung von Regelenergie;
 - 7. die Durchführung einer Abgrenzung von Regelenergie zu Ausgleichsenergie nach transparenten und objektiven Kriterien;
 - 8. den physikalischen Ausgleich zwischen Aufbringung und Bedarf in dem von ihnen abzudeckenden System sicherzustellen;
@@ -475,10 +518,10 @@ hat die Behörde von Amts wegen eine geeignete Person unter Berücksichtigung de
 - 3. der Übertragungsnetzeigentümer stellt ein Gleichbehandlungsprogramm auf, aus dem hervorgeht, welche Maßnahmen zum Ausschluss diskriminierenden Verhaltens getroffen werden, und gewährleistet die ausreichende Beobachtung der Einhaltung dieses Programms. In dem Gleichbehandlungsprogramm ist festgelegt, welche besonderen Pflichten die Mitarbeiter im Hinblick auf die Erreichung dieser Ziele haben. Die für die Beobachtung des Gleichbehandlungsprogramms zuständige Person oder Stelle (der Gleichbehandlungsbeauftragte) legt der Regulierungsbehörde jährlich einen Bericht über die getroffenen Maßnahmen vor, der veröffentlicht wird. Im Hinblick auf den Kündigungs- und Entlassungsschutz ist der Gleichbehandlungsbeauftragte für die Dauer seiner Bestellung, wenn er Beschäftigter des Übertragungsnetzbetreibers ist, einer Sicherheitsfachkraft (§ 73 Abs. 1 des ArbeitnehmerInnenschutzgesetzes) gleichgestellt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40123936","since":"2011-03-03"} -->
+<!-- {"label":"§ 28","id":"NOR40194929","since":"2017-07-27"} -->
 
 **3. Abschnitt**
-**Unabhängiger Übertragungsnetzbetreiber (Independent Transmission Operator ITO)**
+**Unabhängiger Übertragungsnetzbetreiber (Independent Transmission Operator – ITO)**
 **Vermögenswerte, Unabhängigkeit, Dienstleistungen, Verwechslungsgefahr**
 § 28. (1) In den Fällen, in denen das Übertragungsnetz am 3. September 2009 im Eigentum eines vertikal integrierten Elektrizitätsunternehmens gestanden hat, besteht die Möglichkeit, die eigentumsrechtliche Entflechtung nach § 24 nicht anzuwenden und stattdessen einen unabhängigen Übertragungsnetzbetreiber zu benennen.
 (2) Der unabhängige Übertragungsnetzbetreiber muss über alle personellen, technischen, materiellen und finanziellen Ressourcen verfügen, die zur Erfüllung seiner Pflichten und für die Geschäftstätigkeit des Übertragungsnetzes erforderlich sind. Unbeschadet der Entscheidungen des Aufsichtsorgans sind dem unabhängigen Übertragungsnetzbetreiber angemessene finanzielle Ressourcen für künftige Investitionsprojekte und für den Ersatz vorhandener Vermögenswerte nach entsprechender Anforderung durch den unabhängigen Übertragungsnetzbetreiber rechtzeitig vom vertikal integrierten Elektrizitätsunternehmen bereitzustellen. Für den Geschäftsbetrieb des Übertragungsnetzes ist insbesondere Folgendes erforderlich:
@@ -486,7 +529,7 @@ hat die Behörde von Amts wegen eine geeignete Person unter Berücksichtigung de
 - 2. Das Personal muss beim unabhängigen Übertragungsnetzbetreiber angestellt sein. Der unabhängige Übertragungsnetzbetreiber muss insbesondere über eine eigene Rechtsabteilung, Buchhaltung und über eigene IT-Dienste verfügen.
 - 3. Die Erbringung von Dienstleistungen, einschließlich Personalleasing, durch das vertikal integrierte Elektrizitätsunternehmen für den unabhängigen Übertragungsnetzbetreiber ist untersagt. Ein unabhängiger Übertragungsnetzbetreiber darf für das vertikal integrierte Elektrizitätsunternehmen Dienstleistungen, einschließlich Personalleasing, erbringen, sofern dabei nicht zwischen Nutzern diskriminiert wird, die Dienstleistungen allen Nutzern unter den gleichen Vertragsbedingungen zugänglich sind und der Wettbewerb bei der Erzeugung und Versorgung nicht eingeschränkt, verzerrt oder unterbunden wird.
 (3) Tochterunternehmen des vertikal integrierten Elektrizitätsunternehmens, die die Funktionen Erzeugung oder Versorgung wahrnehmen, dürfen weder direkt noch indirekt Anteile am Unternehmen des unabhängigen Übertragungsnetzbetreibers halten. Der unabhängige Übertragungsnetzbetreiber darf weder direkt noch indirekt Anteile an Tochterunternehmen des vertikal integrierten Elektrizitätsunternehmens, die die Funktionen Erzeugung oder Versorgung wahrnehmen, halten und darf keine Dividenden oder andere finanzielle Zuwendungen von diesen Tochterunternehmen erhalten. Die gesamte Verwaltungsstruktur und die Unternehmenssatzung des unabhängigen Übertragungsnetzbetreibers gewährleisten seine tatsächliche Unabhängigkeit. Das vertikal integrierte Elektrizitätsunternehmen darf das Wettbewerbsverhalten des unabhängigen Übertragungsnetzbetreibers in Bezug auf dessen laufende Geschäfte und die Netzverwaltung oder in Bezug auf die notwendigen Tätigkeiten zur Aufstellung des Netzentwicklungsplans gemäß § 37 weder direkt noch indirekt beeinflussen.
-(4) Der unabhängige Übertragungsnetzbetreiber muss in seinem gesamten Außenauftritt und seinen Kommunikationsaktivitäten sowie in seiner Markenpolitik dafür Sorge tragen, dass eine Verwechslung mit der eigenen Identität des vertikal integrierten Elektrizitätsunternehmens oder irgendeines Teils davon ausgeschlossen ist. Der unabhängige Übertragungsnetzbetreiber darf daher nur Zeichen, Abbildungen, Namen, Buchstaben, Zahlen, Formen und Aufmachungen verwenden, die geeignet sind, die Tätigkeit oder Dienstleistung des Übertragungsnetzbetreibers von denjenigen des vertikal integrierten Elektrizitätsunternehmens zu unterscheiden.
+(4) Der unabhängige Übertragungsnetzbetreiber muss in seinem gesamten Außenauftritt und seinen Kommunikationsaktivitäten sowie in seiner Markenpolitik dafür Sorge tragen, dass eine Verwechslung mit der eigenen Identität des vertikal integrierten Elektrizitätsunternehmens oder irgendeines Teils davon ausgeschlossen ist. Der unabhängige Übertragungsnetzbetreiber darf daher nur Zeichen, Abbildungen, Namen, Buchstaben, Zahlen, Formen und Aufmachungen verwenden, die geeignet sind, die Tätigkeit oder Dienstleistung des Übertragungsnetzbetreibers von denjenigen des vertikal integrierten Elektrizitätsunternehmens zu unterscheiden, und die keine Verweise auf die Zugehörigkeit zum vertikal integrierten Elektrizitätsunternehmen enthalten.
 (5) Der unabhängige Übertragungsnetzbetreiber unterlässt die gemeinsame Nutzung von IT-Systemen oder ausrüstung, Büroräumlichkeiten und Zugangskontrollsystemen mit jeglichem Unternehmensteil des vertikal integrierten Elektrizitätsunternehmens.
 (6) Der unabhängige Übertragungsnetzbetreiber gewährleistet, dass er in Bezug auf IT-Systeme oder ausrüstung und Zugangskontrollsysteme nicht mit denselben Beratern und externen Auftragnehmern wie das vertikal integrierte Elektrizitätsunternehmen zusammenarbeitet.
 (7) Die Rechnungslegung von unabhängigen Übertragungsnetzbetreibern ist von anderen Wirtschaftsprüfern als denen, die die Rechnungsprüfung beim vertikal integrierten Elektrizitätsunternehmen oder bei dessen Unternehmensteilen vornehmen, zu prüfen. Soweit zur Erteilung des Konzernbestätigungsvermerks im Rahmen der Vollkonsolidierung des vertikal integrierten Elektrizitätsunternehmens oder sonstigen wichtigen Gründen erforderlich, kann der Wirtschaftsprüfer des vertikal integrierten Elektrizitätsunternehmens Einsicht in Teile der Bücher des unabhängigen Übertragungsnetzbetreibers nehmen, sofern die Regulierungsbehörde keine Einwände aus Gründen der Wahrung der Unabhängigkeit mit Bescheid dagegen erhebt. Die wichtigen Gründe sind vorab schriftlich der Regulierungsbehörde mitzuteilen. Der Wirtschaftsprüfer hat diesbezüglich die Verpflichtung, wirtschaftlich sensible Informationen vertraulich zu behandeln und insbesondere nicht dem vertikal integriertes Elektrizitätsunternehmen mitzuteilen.
@@ -511,12 +554,12 @@ hat die Behörde von Amts wegen eine geeignete Person unter Berücksichtigung de
 (5) Das vertikal integrierte Elektrizitätsunternehmen unterlässt jede Handlung, die die Erfüllung der Verpflichtungen des unabhängigen Übertragungsnetzbetreibers behindern oder gefährden würde, und verlangt vom unabhängigen Übertragungsnetzbetreiber nicht, bei der Erfüllung dieser Verpflichtungen die Zustimmung des vertikal integrierten Elektrizitätsunternehmens einzuholen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40123938","since":"2011-03-03"} -->
+<!-- {"label":"§ 30","id":"NOR40194930","since":"2017-07-27"} -->
 
 **Unabhängigkeit der Unternehmensleitung und der Beschäftigten**
 § 30. (1) Personen der Unternehmensleitung müssen beruflich unabhängig sein. Es gilt dabei insbesondere Folgendes:
 - 1. Sie dürfen bei anderen Unternehmensteilen des vertikal integrierten Elektrizitätsunternehmens oder bei dessen Mehrheitsanteilseignern weder direkt noch indirekt berufliche Positionen bekleiden oder berufliche Aufgaben wahrnehmen oder Interessens- oder Geschäftsbeziehungen zu ihnen unterhalten.
-- 2. Sie dürfen in den letzten drei Jahren vor einer Bestellung beim vertikal integrierten Elektrizitätsunternehmen, einem seiner Unternehmensteile oder bei anderen Mehrheitsanteilseignern als dem unabhängigen Übertragungsnetzbetreiber weder direkt noch indirekt berufliche Positionen bekleidet oder berufliche Aufgaben wahrgenommen haben noch Interessens- oder Geschäftsbeziehungen zu ihnen unterhalten. Diese Frist kommt für Bestellungen zur Anwendung, die nach dem 3. März 2012 erfolgen.
+- 2. Sie dürfen in den letzten drei Jahren vor einer Bestellung beim vertikal integrierten Elektrizitätsunternehmen, einem seiner Unternehmensteile oder bei anderen Mehrheitsanteilseignern als dem unabhängigen Übertragungsnetzbetreiber weder direkt noch indirekt berufliche Positionen bekleidet oder berufliche Aufgaben wahrgenommen haben noch Interessens- oder Geschäftsbeziehungen zu ihnen unterhalten.
 - 3. Sie dürfen nach Beendigung des Vertragsverhältnisses zum unabhängigen Übertragungsnetzbetreiber für mindestens vier Jahre bei anderen Unternehmensteilen des vertikal integrierten Elektrizitätsunternehmens als dem unabhängigen Übertragungsnetzbetreiber oder bei dessen Mehrheitsanteilseignern keine beruflichen Positionen bekleiden oder berufliche Aufgaben wahrnehmen oder Interessens- oder Geschäftsbeziehungen zu ihnen unterhalten.
 - 4. Sie dürfen weder direkt noch indirekt Beteiligungen an Unternehmensteilen des vertikal integrierten Elektrizitätsunternehmens halten noch finanzielle Zuwendungen von diesem erhalten. Ihre Vergütung darf nicht an die Tätigkeiten oder Betriebsergebnisse des vertikal integrierten Elektrizitätsunternehmens, soweit sie nicht den unabhängigen Übertragungsnetzbetreiber betreffen, gebunden sein.
 (2) Der unabhängige Übertragungsnetzbetreiber hat unverzüglich alle Namen und die Bedingungen in Bezug auf Funktion, Vertragslaufzeit und beendigung sowie die Gründe für die Bestellung oder für die Vertragsbeendigung von Personen der Unternehmensleitung der Regulierungsbehörde mitzuteilen.
@@ -528,11 +571,11 @@ hat die Behörde von Amts wegen eine geeignete Person unter Berücksichtigung de
 (6) Abs. 1 Z 1, 3, 4 sowie Abs. 3 Z 2 finden auf die der Unternehmensleitung direkt unterstellten Personen in den Bereichen Betrieb, Wartung und Entwicklung des Netzes gleichermaßen Anwendung.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40123939","since":"2011-03-03"} -->
+<!-- {"label":"§ 31","id":"NOR40194931","since":"2017-07-27"} -->
 
 **Unabhängigkeit des Aufsichtsorgans**
 § 31. (1) Aufgabe des Aufsichtsorgans des unabhängigen Übertragungsnetzbetreibers ist es, Entscheidungen zu treffen, die von erheblichem Einfluss auf den Wert der Vermögenswerte der Anteilseigner beim unabhängigen Übertragungsnetzbetreiber sind, insbesondere Entscheidungen im Zusammenhang mit der Genehmigung der jährlichen und der langfristigen Finanzpläne, der Höhe der Verschuldung des unabhängigen Übertragungsnetzbetreibers und der Höhe der an die Anteilseigner auszuzahlenden Dividenden. Entscheidungen, die Bestellung, Wiederbestellung, Beschäftigungsbedingungen einschließlich Vergütung und Vertragsbeendigung der Personen der Unternehmensleitung des unabhängigen Übertragungsnetzbetreibers betreffen, werden vom Aufsichtsorgan des Übertragungsnetzbetreibers getroffen, sofern nicht andere gesetzliche Bestimmungen anderes bestimmen. Das Aufsichtsorgan hat keine Entscheidungsbefugnis in Bezug auf die laufenden Geschäfte des unabhängigen Übertragungsnetzbetreibers und die Netzverwaltung und in Bezug auf die notwendigen Tätigkeiten zur Aufstellung des Netzentwicklungsplans gemäß § 37.
-(2) § 30 Abs. 1 bis 3 finden auf die Hälfte der Mitglieder des Aufsichtsorgans abzüglich eines Mitgliedes gleichermaßen Anwendung. Arbeitnehmervertreter im Sinne des Arbeitsverfassungsgesetzes im Aufsichtsorgan der Muttergesellschaft des Übertragungsnetzbetreibers zählen zu jenen Mitgliedern des Aufsichtsorgans des Übertragungsnetzbetreibers, welche die Voraussetzungen des § 30 Abs. 1 bis 3 für die Hälfte der Mitglieder des Aufsichtsorgans abzüglich eines Mitgliedes erfüllen.
+(2) § 30 Abs. 1 bis 3 finden auf die Hälfte der Mitglieder des Aufsichtsorgans abzüglich eines Mitgliedes gleichermaßen Anwendung.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40123940","since":"2011-03-03"} -->
@@ -961,7 +1004,7 @@ Die in den Z 1, 2, 4, 5, 6 und 7 angeführten Entgelte sind durch Verordnung der
 - 7. Netzebene 7: Niederspannung (1 kV und darunter).
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40123972","since":"2011-03-03"} -->
+<!-- {"label":"§ 64","id":"NOR40194932","since":"2017-07-27"} -->
 
 **Netzbereiche**
 § 64. Als Netzbereiche werden bestimmt:
@@ -972,7 +1015,7 @@ Die in den Z 1, 2, 4, 5, 6 und 7 angeführten Entgelte sind durch Verordnung der
 - 2. für die anderen Netzebenen, soweit Z 3 und 4 nicht anderes vorsehen, die jeweiligen, durch die Netze in den Netzebenen 3 bis 7 der in der Anlage I angeführten Unternehmen sowie von sämtlichen über diese Netze indirekt an das Höchstspannungsnetz angeschlossenen funktional verbundenen Netzen anderer Unternehmen abgedeckten Gebiete mit Ausnahme der in Z 3 und 4 umschriebenen Netzbereiche, wobei die der WIEN ENERGIE Stromnetz GmbH und der EVN Netz GmbH eigenen Höchstspannungsanlagen sowie die Umspannung von Höchst- zu Hochspannung der Netzebene 3 (Hochspannung) diesen Netzbereichen (Netzbereich der WIEN ENERGIE Stromnetz GmbH bzw. der EVN Netz GmbH) kostenmäßig zuzuordnen sind;
 - 3. für das Bundesland Oberösterreich für die Netzebene 3 das durch die Netze der Energie AG Oberösterreich Netz GmbH, der LINZ STROM Netz GmbH und der Verbund-Austrian Power Grid AG gemeinsam abgedeckte Gebiet; für die Netzebenen 4 bis 7 die durch die Netze der Energie AG Oberösterreich Netz GmbH und der LINZ STROM Netz GmbH sowie von sämtlichen über diese Netze indirekt an das Höchstspannungsnetz angeschlossenen funktional verbundenen Netzen anderer Unternehmen abgedeckten Gebiete;
 - 4. für die Netzebene 4 die durch die Netze der Innsbrucker Kommunalbetriebe Aktiengesellschaft und der Energie Klagenfurt GmbH abgedeckten Gebiete; für die Netzebenen 5 bis 7 die durch die Netze der Stromnetz Graz GmbH, der Innsbrucker Kommunalbetriebe Aktiengesellschaft, der Energie Klagenfurt GmbH und der Energieversorgung Kleinwalsertal GesmbH abgedeckten Gebiete, sofern dies aus geographischen, wirtschaftlichen oder netztechnischen Gegebenheiten erforderlich ist.
-Leitungsanlagen, deren Kostenabgeltung im Rahmen von Verträgen gemäß § 70 Abs. 2 geregelt ist, sind in keinen der Netzbereiche aufzunehmen. Für die Inanspruchnahme von Leitungsanlagen im Rahmen von Verträgen gemäß § 70 Abs. 2 bestimmt sich das Entgelt für die Netzbenutzung aus der in diesen Verträgen geregelten Kostenabgeltung. Sofern darüber hinaus solche Leitungsanlagen nicht im Rahmen von Verträgen gemäß § 70 Abs. 2 genutzt werden, kommen die jeweiligen Systemnutzungsentgelte des österreichischen Bereiches (Netzebene 1 und 2) bzw. des Bereiches Vorarlberg (ab Netzebene 3) zur Anwendung. Durch die Zuordnung zu einem Netzbereich wird nicht in das Versorgungsgebiet, in Eigentumsrechte, in Investitionsentscheidungen, in die Betriebsführung, in die Netzplanung oder in die Netzhoheit anderer Netzbetreiber eingegriffen.
+Leitungsanlagen, deren Kostenabgeltung im Rahmen von Verträgen gemäß § 113 Abs. 2 geregelt ist, sind in keinen der Netzbereiche aufzunehmen. Für die Inanspruchnahme von Leitungsanlagen im Rahmen von Verträgen gemäß § 113 Abs. 2 bestimmt sich das Entgelt für die Netzbenutzung aus der in diesen Verträgen geregelten Kostenabgeltung. Sofern darüber hinaus solche Leitungsanlagen nicht im Rahmen von Verträgen gemäß § 113 Abs. 2 genutzt werden, kommen die jeweiligen Systemnutzungsentgelte des österreichischen Bereiches (Netzebene 1 und 2) bzw. des Bereiches Vorarlberg (ab Netzebene 3) zur Anwendung. Durch die Zuordnung zu einem Netzbereich wird nicht in das Versorgungsgebiet, in Eigentumsrechte, in Investitionsentscheidungen, in die Betriebsführung, in die Netzplanung oder in die Netzhoheit anderer Netzbetreiber eingegriffen.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40123973","since":"2011-03-03"} -->
@@ -984,7 +1027,7 @@ Leitungsanlagen, deren Kostenabgeltung im Rahmen von Verträgen gemäß § 70 Ab
 (2) Stromhändler und sonstige Lieferanten, die Endverbraucher beliefern, sind verpflichtet, sämtliche preisrelevanten Daten für mit Standardprodukten versorgte Endverbraucher unverzüglich nach ihrer Verfügbarkeit der Regulierungsbehörde in einer von dieser vorgegebenen elektronischen Form für die Eingabe in den Tarifkalkulator zu übermitteln. Im Tarifkalkulator der Regulierungsbehörde sind alle Wettbewerber gleich zu behandeln und alle der Regulierungsbehörde zur Verfügung gestellten Konditionen transparent und nichtdiskriminierend zu veröffentlichen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40123974","since":"2011-03-03"} -->
+<!-- {"label":"§ 66","id":"NOR40194933","since":"2017-07-27","amended_by":"BGBl. I Nr. 108/2017"} -->
 
 **7. Teil**
 **Erzeuger**
@@ -1003,8 +1046,16 @@ Leitungsanlagen, deren Kostenabgeltung im Rahmen von Verträgen gemäß § 70 Ab
 - 2. soweit diese zur Erbringung der Primärregelleistung imstande sind, diese auf Anordnung des Regelzonenführers zu erbringen, für den Fall, dass die Ausschreibung gemäß § 67 erfolglos blieb;
 - 3. Nachweise über die Erbringung der Primärregelleistung dem Regelzonenführer in geeigneter und transparenter Weise zu erbringen;
 - 4. zur Befolgung der im Zusammenhang mit der Erbringung der Primärregelleistung stehenden Anweisungen des Regelzonenführers insbesondere die Art und den Umfang der zu übermittelnden Daten betreffend.
+(2a) Die Ausführungsgesetze haben vorzusehen, dass Betreiber von Erzeugungsanlagen mit einer Engpassleistung von mehr als 20 MW verpflichtet sind, vorläufige und endgültige Stilllegungen ihrer Erzeugungsanlage oder von Teilkapazitäten ihrer Erzeugungsanlage dem Regelzonenführer und der Regulierungsbehörde möglichst frühzeitig, mindestens aber 12 Monate vorher anzuzeigen.
 (3) Die Ausführungsgesetze haben vorzusehen, dass Betreiber von Erzeugungsanlagen, die an die Netzebenen gemäß § 63 Z 1 bis 3 angeschlossen sind oder über eine Engpassleistung von mehr als 50 MW verfügen, verpflichtet sind, dem jeweiligen Regelzonenführer zur Überwachung der Netzsicherheit zeitgleich Daten über die jeweils aktuelle Einspeiseleistung dieser Erzeugungsanlagen in elektronischer Form zu übermitteln.
 (4) Die Ausführungsgesetze haben vorzusehen, dass Betreiber von Erzeugungsanlagen mit einer Engpassleistung von mehr als 20 MW verpflichtet sind, der Landesregierung zur Überwachung der Versorgungssicherheit regelmäßig Daten über die zeitliche Verfügbarkeit der Erzeugungsanlagen zu übermitteln.
+
+## § 66a
+<!-- {"label":"§ 66a","id":"NOR40194942","since":"2017-07-27"} -->
+
+**Kleinsterzeugungsanlagen**
+§ 66a. (Grundsatzbestimmung) (1) Die Ausführungsgesetze haben vorzusehen, dass für Kleinsterzeugungsanlagen kein eigener Zählpunkt vergeben wird.
+(2) Die Ausführungsgesetze haben vorzusehen, dass Netzbenutzer, die in ihrer Anlage eine Kleinsterzeugungsanlage betreiben und für die gemäß Abs. 1 kein Zählpunkt eingerichtet wurde, hinsichtlich der Kleinsterzeugungsanlage von den Verpflichtungen gemäß § 66 Abs. 1 und § 85 ausgenommen sind.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40123975","since":"2011-03-03"} -->
@@ -1330,7 +1381,7 @@ Leitungsanlagen, deren Kostenabgeltung im Rahmen von Verträgen gemäß § 70 Ab
 (4) (Verfassungsbestimmung) Der Bilanzgruppenverantwortliche hat der Regulierungsbehörde die Allgemeinen Bedingungen zu Genehmigung vorzulegen und über Aufforderung dieser abzuändern, sofern dies zur Erreichung eines wettbewerbsorientierten Marktes oder zur Übernahme des den Stromhändlern zugewiesenen Ökostroms erforderlich ist. Die Regulierungsbehörde kann dabei insbesondere auch die zur Minimierung der Aufwendungen der Ökostromabwicklungsstelle für Ausgleichsenergie erforderliche Änderung der zeitlichen Rahmenbedingungen für die Fahrplanzuweisung veranlassen.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40123996","since":"2011-03-03"} -->
+<!-- {"label":"§ 88","id":"NOR40194934","since":"2017-07-27"} -->
 
 **11. Teil**
 **Überwachungsaufgaben**
@@ -1343,25 +1394,26 @@ Leitungsanlagen, deren Kostenabgeltung im Rahmen von Verträgen gemäß § 70 Ab
 - 5. die Dauer und Qualität der von Übertragungs- und Verteilernetzbetreibern vorgenommenen Neuanschluss-, Wartungs- und sonstiger Reparaturdienste,
 - 6. die Investitionen in die Erzeugungskapazitäten mit Blick auf die Versorgungssicherheit,
 laufend zu beobachten.
-(2) (Grundsatzbestimmung) Die Ausführungsgesetze haben, zur Wahrnehmung der in Abs. 1 genannten Aufgaben Erhebungsmasse, einheiten und –merkmale, Merkmalsausprägung, Datenformat, Häufigkeit, Zeitabstände und Verfahren der laufenden Datenerhebung sowie Bestimmung des auskunftspflichtigen Personenkreises näher zu regeln. Hierbei ist jedenfalls die Erhebung folgender Daten zu bestimmen:
+(2) Die Regulierungsbehörde ist ermächtigt, zur Wahrnehmung der in Abs. 1 genannten Aufgaben durch die Landesregierungen und zur Erfüllung der Aufgaben der Regulierungsbehörde, Erhebungsmasse, -einheiten, und -merkmale, Merkmalsausprägung, Datenformat, Häufigkeit, Zeitabstände und Verfahren der laufenden Datenerhebung sowie Bestimmung des auskunftspflichtigen Personenkreises durch Verordnung näher zu regeln. Die Verordnung hat hierbei jedenfalls die Erhebung folgender Daten zu bestimmen:
 - 1. von Netzbetreibern: Zahl der Neuanschlüsse inklusive jeweils hierfür benötigter Zeit; durchgeführte Wartungs- und Reparaturdienste inklusive jeweils hierfür eingehobener Gebühren und benötigter Zeit; Anzahl der geplanten und ungeplanten Versorgungsunterbrechungen inklusive Anzahl der davon betroffenen Endverbraucher, Leistung, Dauer der Versorgungsunterbrechungen, Ursache und betroffene Spannungsebenen; Merkmale der Spannung in öffentlichen Elektrizitätsversorgungsnetzen; Anzahl der Netzzutritts- und Netzzugangsanträge sowie deren durchschnittliche Bearbeitungsdauer;
-- 2. von Verteilernetzbetreibern: Anzahl der Versorgerwechsel sowie gewechselte Mengen (kWh), jeweils getrennt nach Netzebenen und Lieferanten; Abschaltraten, unter gesonderter Ausweisung von Abschaltungen bei Aussetzung bzw. Vertragsauflösung wegen Verletzung vertraglicher Pflichten; Zahl der Neuan- und Abmeldungen; Anzahl der eingesetzten Vorauszahlungszähler; durchgeführte Anzahl der eingeleiteten Wechsel, die dem Netzbetreiber bekannt gemacht wurden, inklusive Anzahl der nicht erfolgreich abgeschlossenen Wechsel; Anzahl der Wiederaufnahmen der Belieferung nach Unterbrechung aufgrund von Zahlungsverzug; Zahl der Endabrechnungen und Anteil der Rechnungen, die später als sechs Wochen nach Beendigung des Vertrages ausgesandt wurden; Anzahl der Kundenbeschwerden und –anfragen samt Gegenstand (zB Rechnung und Rechnungshöhe oder Zähler, Ablesung und Verbrauchsermittlung) sowie die durchschnittliche Bearbeitungsdauer der Beschwerden;
+- 2. von Verteilernetzbetreibern: Anzahl der Versorgerwechsel sowie gewechselte Mengen (kWh), jeweils getrennt nach Netzebenen und Lieferanten; Abschaltraten, unter gesonderter Ausweisung von Abschaltungen bei Aussetzung bzw. Vertragsauflösung wegen Verletzung vertraglicher Pflichten; Zahl der Neuan- und Abmeldungen; Anzahl der eingesetzten Vorauszahlungszähler; durchgeführte Anzahl der eingeleiteten Wechsel, die dem Netzbetreiber bekannt gemacht wurden, inklusive Anzahl der nicht erfolgreich abgeschlossenen Wechsel; Anzahl der Wiederaufnahmen der Belieferung nach Unterbrechung aufgrund von Zahlungsverzug; Zahl der Endabrechnungen und Anteil der Rechnungen, die später als sechs Wochen nach Beendigung des Vertrages ausgesandt wurden; Anzahl der Kundenbeschwerden und -anfragen samt Gegenstand (zB Rechnung und Rechnungshöhe oder Zähler, Ablesung und Verbrauchsermittlung) sowie die durchschnittliche Bearbeitungsdauer der Beschwerden;
 - 3. von Versorgern: Verrechnete Energiepreise in Eurocent/kWh je definierter Kundengruppe; Anzahl der Versorgerwechsel sowie gewechselte Mengen (kWh), jeweils getrennt nach Kundengruppen; Anzahl der eingegangenen Beschwerden samt Beschwerdegründen; Anzahl der versorgten Endverbraucher samt Abgabemenge je definierter Kundengruppe.
+(Anm.: Aufgrund der Novellierungsanweisung Art. 2 Z 24, BGBl. I Nr. 108/2017 würden die Z 1 bis 3 des bisherigen 2. Satzes entfallen. Aber Vergleiche dazu Textgegenüberstellung Seite 38 in den Parlamentarischen Materialien.)
 (3) Im Rahmen ihrer den Elektrizitätsmarkt betreffenden Überwachungsfunktion hat die Regulierungsbehörde die Aufgabe,
 - 1. die Einhaltung der Vorschriften betreffend die Aufgaben und Verantwortlichkeiten der Übertragungsnetzbetreiber, Verteilernetzbetreiber, Versorgungsunternehmen und Kunden sowie anderer Marktteilnehmer gemäß der Verordnung 2009/714/EG,
 - 2. die Durchführung von Lenkungsmaßnahmen im Sinne des § 10 des Energielenkungsgesetzes,
 - 3. die Investitionspläne der Übertragungsnetzbetreiber,
 - 4. das Engpassmanagement im Sinne des § 23 Abs. 2 Z 5 und die Verwendung der Engpasserlöse
-- 5. die technische Zusammenarbeit zwischen Übertragungsnetzbetreibern mit Sitz im Inland und Übertragungsnetzbetreibern mit Sitz in der Europäischen Union bzw. in Drittstaaten,
-laufend zu beobachten und
+- 5. die technische Zusammenarbeit zwischen Übertragungsnetzbetreibern mit Sitz im Inland und Übertragungsnetzbetreibern mit Sitz in der Europäischen Union bzw. in Drittstaaten, laufend zu beobachten und
 - 6. von Regelzonenführern aggregierte Informationen aus sämtlichen Beschaffungen von Regelenergieprodukten (dh. Primär-, Sekundär- und Tertiärregelung, ungewollten Austausch), wie periodische Kosten, beschaffte Mengen, Anzahl der Bieter, sowie Informationen über die Ausgleichsenergiesituation in der Regelzone wie Preise der Bilanzgruppen für in Anspruch genommene Ausgleichsenergie, Leistungsabweichung der gesamten Regelzone und Einsatz der Regelenergieprodukte, Abweichungen der Bilanzgruppen zu erheben.
 (4) Stromhändler sind verpflichtet, durch die Regulierungsbehörde mit Verordnung näher zu regelnde Transaktionsdaten über Transaktionen mit anderen Stromhändlern und Übertragungsnetzbetreibern für eine Dauer von fünf Jahren aufzubewahren und der Regulierungsbehörde, der Bundeswettbewerbsbehörde sowie der Europäischen Kommission zur Erfüllung ihrer Aufgaben bei Bedarf jederzeit in einer von der Regulierungsbehörde vorgegebenen Form zur Verfügung zu stellen. Die Verordnung hat hierbei jedenfalls die Aufbewahrung und Übermittlung folgender Daten zu bestimmen: Merkmale und Produktspezifikationen für jede finanzielle und physische Transaktion, insbesondere Zeitpunkt des Abschlusses der Transaktion, Vertragsdauer, Strombörse oder anderer Handelsplatz an dem die Transaktion getätigt wurde, erstmaliger Lieferzeitpunkt, Identität von Käufer und Verkäufer, Transaktionsmenge und –preis bzw. Preisanpassungsklauseln.
 (5) Weigert sich ein Meldepflichtiger, Daten gemäß Abs. 2, 3 und 4 zu melden, kann die Regulierungsbehörde die Meldung der Daten mit Bescheid anordnen.
 (6) Die Regulierungsbehörde kann zur Evaluierung der Angaben der Netzbetreiber zur Dienstleistungs- und Versorgungsqualität unabhängige Erhebungen der Kundenzufriedenheit durchführen oder veranlassen. Die Netzbetreiber sind zur Kooperation und zur Unterstützung dieser Erhebungen verpflichtet.
 (7) Die Regulierungsbehörde ist ermächtigt, Datenaustauschabkommen mit Regulierungsbehörden anderer Mitgliedstaaten abzuschließen und hierdurch gewonnene Daten zu Zwecken der in Abs. 1 genannten Aufgaben zu verwenden. Die Regulierungsbehörde ist betreffend die übermittelten Daten an den gleichen Grad der Vertraulichkeit gebunden wie die Auskunft erteilende Behörde.
-(8) Die in Abs. 2 bezeichneten Meldepflichtigen haben die Daten gemäß Abs. 2 der Regulierungsbehörde und der jeweiligen Landesregierung bis spätestens 31. März des jeweiligen Folgejahres in einem von der Regulierungsbehörde definierten Format elektronisch zu übermitteln. Weiters sind unter sinngemäßer Anwendung des vorigen Satzes folgende Daten an die Regulierungsbehörde zu übermitteln:
+(8) Die in der Verordnung der Regulierungsbehörde gemäß Abs. 2 genannten Meldepflichtigen haben die Daten gemäß dieser Verordnung bis spätestens 31. März des jeweiligen Folgejahres an die Regulierungsbehörde zu übermitteln. Die Regulierungsbehörde hat aus diesen Daten jährlich einen zusammenfassenden Bericht je Land an die jeweilige Landesregierung zu übermitteln. Bei Bedarf erhalten die Landesregierungen Zugang zu den jeweiligen landesspezifischen Daten gemäß Abs. 2. Weiters sind unter sinngemäßer Anwendung des ersten Satzes folgende Daten an die Regulierungsbehörde zu übermitteln:
 - 1. von Regelzonenführern: Daten zu Ausschreibungen grenzüberschreitender Kapazitäten, so insbesondere angebotene und vergebene sowie von Marktteilnehmern als Fahrplan angemeldete Kapazitäten für Jahres-, Monats- und Tagesvergaben, tatsächliche physische Leitungsflüsse, Sicherheitsmargen bei Kapazitätsberechnungen, Informationen über Reduktionen bereits vergebener Kapazitäten;
 - 2. von den jeweils die Ausschreibung im Zusammenhang mit dem Bezug von Ausgleichsenergie (dh. Primär-, Sekundär- und Tertiärregelung, ungewollten Austausch) vornehmenden Personen: Je Gebot angegebener Leistungspreis (Euro/MW), Arbeitspreis (Euro/MWh), angebotene Leistung (MW), Erteilung des Zuschlags und Regelzonenanbindung.
+(Anm.: Aufgrund der Novellierungsanweisung Art. 2 Z 25, BGBl. I Nr. 108/2017 würden die Z 1 und 2 des bisherigen 2. Satzes entfallen. Aber vergleiche dazu Textgegenüberstellung Seite 38 in den Parlamentarischen Materialien.)
 
 ## § 89
 <!-- {"label":"§ 89","id":"NOR40154991","since":"2014-01-01"} -->
@@ -1453,7 +1505,7 @@ laufend zu beobachten und
 - 3. von allen übrigen Unternehmen gegen die Bestimmung des § 21 Abs. 1, § 23 Abs. 2 oder 5, § 37 Abs. 1, § 40, § 42 Abs. 1, 3, 5, 6 oder 7, § 45, § 66 Abs. 2, § 67 Abs. 2 § 77, § 80 Abs. 1, 3 oder 4, § 87 Abs. 1, 2 oder 3 oder § 88 Abs. 2 eine wirksame, verhältnismäßige und abschreckende Sanktion festzulegen ist.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40155011","since":"2013-09-01","amended_by":"BGBl. I Nr. 174/2013"} -->
+<!-- {"label":"§ 99","id":"NOR40194936","since":"2017-07-27","amended_by":"BGBl. I Nr. 108/2017"} -->
 
 **2. Hauptstück**
 **Verwaltungsübertretungen**
@@ -1478,36 +1530,25 @@ laufend zu beobachten und
 (2) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung oder einen Geldbußentatbestand bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 75 000 Euro zu bestrafen, wer
 - 1. den in § 8 Abs. 1, 2 oder 3 oder § 9 festgelegten Verpflichtungen nicht nachkommt;
 - 2. seiner Verpflichtung zur Auskunft und Gewährung der Einsichtnahme gemäß § 10 nicht nachkommt;
-- 3. seiner Anzeigepflicht gemäß § 14 oder § 80 Abs. 2 nicht nachkommt;
-- 4. den aufgrund einer Verordnung der Regulierungsbehörde gemäß § 19 festgelegten Verpflichtungen nicht entspricht;
-- 5. seinen Verpflichtungen zur Datenübermittlung gemäß § 19 Abs. 4 oder § 76 Abs. 4 nicht nachkommt;
-- 6. seiner Verpflichtung als Erzeuger gemäß § 23 Abs. 9 nicht nachkommt;
-- 7. seinen Verpflichtungen gemäß § 37 Abs. 7, § 38 Abs. 1 oder § 39 Abs. 1, 2, 3 oder 4 nicht nachkommt;
-- 8. seinen Verpflichtungen gemäß § 69 nicht nachkommt;
-- 9. seinen Verpflichtungen als Lieferant oder Stromhändler gemäß § 65 oder § 78 Abs. 1 oder 2 nicht nachkommt.
-- 10. seiner Verpflichtung gemäß § 79 nicht entspricht;
-- 11. seinen Verpflichtungen gemäß § 81 bis § 81b nicht nachkommt;
-- 12. den aufgrund einer Verordnung gemäß § 81a, § 81b, § 83, § 84 oder § 84a festgelegten Verpflichtungen nicht entspricht;
-- 13. seinen Verpflichtungen gemäß § 82 oder § 83 nicht nachkommt;
-- 14. seinen Verpflichtungen gemäß § 84 nicht entspricht;
-- 15. seinen Verpflichtungen gemäß § 84a nicht entspricht;
-- 16. seiner Verpflichtung gemäß § 87 Abs. 4 nicht nachkommt;
-- 17. seiner Verpflichtung gemäß § 88 Abs. 4, 5, 6 oder 8 nicht nachkommt;
-- 18. den auf Grund einer Verordnung gemäß § 92 Abs. 2 angeordneten statistischen Erhebungen nicht nachkommt;
-- 19. den auf Grund der § 24 Abs. 2 des E-ControlG für den Geltungsbereich dieses Bundesgesetzes erlassenen Bescheiden oder den darin enthaltenen Bedingungen, Befristungen und Auflagen nicht entspricht;
-- 20. den auf Grund dieses Bundesgesetzes erlassenen Bescheiden oder den darin enthaltenen Bedingungen, Befristungen und Auflagen nicht entspricht;
-- 21. Bestimmungen der Verordnung 2009/714/EG oder der Verordnung 2009/713/EG oder der auf Grund dieser Verordnungen erlassenen Leitlinien nicht entspricht;
-- 22. Entscheidungen, die auf Bestimmungen der Verordnung 2009/714/EG oder der Verordnung 2009/713/EG oder der darauf basierenden Leitlinien beruhen, nicht nachkommt;
-- 23. Bestimmungen der auf Grund der Richtlinien 2009/72/EG oder 2009/73/EG erlassenen Leitlinien nicht entspricht;
-- 24. Entscheidungen, die auf Leitlinien, die Grund der Richtlinien 2009/72/EG oder 2009/73/EG erlassenen wurden, beruhen, nicht entspricht.
-(3) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung oder einen Geldbußentatbestand bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 100 000 Euro zu bestrafen, wer
-- 1. entgegen § 11, § 48 Abs. 2, § 76 oder § 84 Daten widerrechtlich offenbart;
-- 2. den für eigentumsrechtlich entflochtene Übertragungsnetzbetreiber in § 24 festgelegten Verpflichtungen nicht nachkommt;
-- 3. den für unabhängige Netzbetreiber und Übertragungsnetzeigentümer in § 25, § 26 oder § 27 festgelegten Verpflichtungen, mit Ausnahme von § 27 Abs. 2 Z 3, nicht nachkommt;
-- 4. den für unabhängige Übertragungsnetzbetreiber in § 28, § 29, § 30, § 31 oder § 32 festgelegten Verpflichtungen, mit Ausnahme von § 30 Abs. 1 Z 3 und § 32 Abs. 1, nicht nachkommt;
-- 5. den in § 30 Abs. 1 Z 3 und § 33 festgelegten Verpflichtungen nicht nachkommt;
-- 6. den im Feststellungsbescheid nach § 34 Abs. 1 oder § 35 Abs. 1 festgelegten Auflagen nicht nachkommt;
-- 7. den in § 34 Abs. 3 Z 2 oder § 34 Abs. 7 festgelegten Anzeigepflichten nicht nachkommt.
+- 3. entgegen § 11, § 48 Abs. 2, § 76 oder § 84 Daten widerrechtlich offenbart;
+- 4. seiner Anzeigepflicht gemäß § 14 oder § 80 Abs. 2 nicht nachkommt;
+- 5. den aufgrund einer Verordnung der Regulierungsbehörde gemäß § 19 festgelegten Verpflichtungen nicht entspricht;
+- 6. seinen Verpflichtungen zur Datenübermittlung gemäß § 19 Abs. 4 oder § 76 Abs. 4 nicht nachkommt;
+- 7. seiner Verpflichtung als Erzeuger gemäß § 23 Abs. 9 nicht nachkommt;
+- 8. seiner Verpflichtung gemäß § 37 Abs. 7 nicht nachkommt;
+- 9. seinen Verpflichtungen gemäß § 69 nicht nachkommt;
+- 10. seinen Verpflichtungen als Lieferant oder Stromhändler gemäß § 65 oder § 78 Abs. 1 oder 2 nicht nachkommt;
+- 11. seiner Verpflichtung gemäß § 79 nicht entspricht;
+- 12. seinen Verpflichtungen gemäß § 81 bis § 81b nicht nachkommt;
+- 13. den aufgrund einer Verordnung gemäß § 81a, § 81b, § 83, § 84 oder § 84a festgelegten Verpflichtungen nicht entspricht;
+- 14. seinen Verpflichtungen gemäß § 82 oder § 83 nicht nachkommt;
+- 15. seinen Verpflichtungen gemäß § 84 nicht entspricht;
+- 16. seinen Verpflichtungen gemäß § 84a nicht entspricht;
+- 17. seiner Verpflichtung gemäß § 87 Abs. 4 nicht nachkommt;
+- 18. seiner Verpflichtung gemäß § 88 Abs. 4, 5, 6 oder 8 nicht nachkommt;
+- 19. den auf Grund einer Verordnung gemäß § 92 Abs. 2 angeordneten statistischen Erhebungen nicht nachkommt;
+- 20. den auf Grund der § 24 Abs. 2 des EControlG für den Geltungsbereich dieses Bundesgesetzes erlassenen Bescheiden oder den darin enthaltenen Bedingungen, Befristungen und Auflagen nicht entspricht.
+(Anm.: Abs. 3 aufgehoben durch Art. 2 Z 28, BGBl. I Nr. 108/2017)
 (4) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung oder einen Geldbußentatbestand bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 150 000 Euro zu bestrafen, wer
 - 1. entgegen Art. 5 in Verbindung mit Art. 2 Z 2 und 3 der Verordnung (EU) Nr. 1227/2011 eine Marktmanipulation oder den Versuch einer Marktmanipulation vornimmt;
 - 2. auf die in Art. 3 Abs. 1 der Verordnung (EU) Nr. 1227/2011 bezeichnete Weise mit dem Vorsatz, sich oder einem Dritten einen Vermögensvorteil zu verschaffen, Insider-Informationen verwendet und damit dem Verbot des Insider-Handels zuwiderhandelt, sofern er gemäß Art. 3 Abs. 2 lit. e der Verordnung (EU) Nr. 1227/2011 wissen oder wissen müsste, dass es sich um Insider-Informationen im Sinne des Art. 2 Z 1 der Verordnung (EU) Nr. 1227/2011 handelt.
@@ -1543,12 +1584,26 @@ laufend zu beobachten und
 (2) Der Versuch ist strafbar. Ein erzielter Vermögensvorteil ist als verfallen zu erklären.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR40124012","since":"2011-03-03"} -->
+<!-- {"label":"§ 104","id":"NOR40194937","since":"2017-07-27"} -->
 
 **3. Hauptstück**
 **Geldbußen**
 **Diskriminierung und weitere Geldbußentatbestände**
-§ 104. (1) Über Antrag der Regulierungsbehörde hat das Kartellgericht mit Beschluss im Verfahren außer Streitsachen Geldbußen bis zu einem Höchstbetrag von 10% des im vorausgegangen (Anm.: richtig: vorausgegangenen) Geschäftsjahr erzielten Jahresumsatz über Netzbetreiber zu verhängen, wenn der Netzbetreiber vorsätzlich oder grob fahrlässig gemäß § 9 diskriminiert.
+§ 104. (1) Über Antrag der Regulierungsbehörde hat das Kartellgericht mit Beschluss im Verfahren außer Streitsachen Geldbußen bis zu einem Höchstbetrag von 10% des im vorausgegangen (Anm.: richtig: vorausgegangenen) Geschäftsjahr erzielten Jahresumsatzes über einen Übertragungsnetzbetreiber oder ein Unternehmen, das Teil eines vertikal integrierten Elektrizitätsunternehmens ist, zu verhängen, der bzw. das vorsätzlich oder grob fahrlässig
+- 1. den in § 8 Abs. 1, 2 oder 3 oder § 9 festgelegten Verpflichtungen nicht nachkommt;
+- 2. entgegen § 11, § 48 Abs. 2, § 76 oder § 84 Daten widerrechtlich offenbart;
+- 3. seinen Verpflichtungen gemäß § 39 Abs. 1, 2, 3 oder 4 nicht nachkommt;
+- 4. Bestimmungen der Verordnung 2009/714/EG oder der Verordnung 2009/713/EG oder der auf Grund dieser Verordnungen erlassenen Leitlinien nicht entspricht;
+- 5. Entscheidungen, die auf Bestimmungen der Verordnung 2009/714/EG oder der Verordnung 2009/713/EG oder der darauf basierenden Leitlinien beruhen, nicht nachkommt;
+- 6. Bestimmungen der auf Grund der Richtlinien 2009/72/EG oder 2009/73/EG erlassenen Leitlinien oder Netzkodizes nicht entspricht;
+- 7. Entscheidungen, die auf Leitlinien oder Netzkodizes, die auf Grund der Richtlinien 2009/72/EG oder 2009/73/EG erlassenen (Anm.: richtig: erlassen) wurden, beruhen, nicht entspricht.
+- 8. den für eigentumsrechtlich entflochtene Übertragungsnetzbetreiber in § 24, § 25, § 26 oder § 27 festgelegten Verpflichtungen, mit Ausnahme von § 27 Abs. 2 Z 3, nicht nachkommt;
+- 9. den für unabhängige Übertragungsnetzbetreiber in § 28, § 29, § 30, § 31 oder § 32 festgelegten Verpflichtungen, mit Ausnahme von § 30 Abs. 1 Z 3 und § 32 Abs. 1, nicht nachkommt;
+- 10. den in § 30 Abs. 1 Z 3 und § 33 festgelegten Verpflichtungen nicht nachkommt;
+- 11. den im Feststellungsbescheid nach § 34 Abs. 1 oder § 35 Abs. 1 festgelegten Auflagen nicht nachkommt;
+- 12. den in § 34 Abs. 3 Z 2 oder § 34 Abs. 7 festgelegten Anzeigepflichten nicht nachkommt;
+- 13. den in § 26 Abs. 2 festgelegten Verpflichtungen nicht nachkommt;
+- 14. den in § 28 Abs. 3 festgelegten Verpflichtungen nicht nachkommt.
 (2) Über Antrag der Regulierungsbehörde hat das Kartellgericht mit Beschluss im Verfahren außer Streitsachen Geldbußen bis zu einem Höchstbetrag von 5% des im vorausgegangen (Anm.: richtig: vorausgegangenen) Geschäftsjahr erzielten Jahresumsatz über Netzbetreiber zu verhängen, wenn er
 - 1. den Gleichbehandlungsbeauftragten an der Erfüllung seiner Aufgaben behindert;
 - 2. den Anschluss unter Berufung auf mögliche künftige Einschränkung der verfügbaren Netzkapazitäten ablehnt und diese Ablehnung nicht den tatsächlichen Gegebenheiten entspricht;
@@ -1577,18 +1632,11 @@ laufend zu beobachten und
 **Verjährung**
 § 107. Eine Geldbuße darf nur verhängt werden, wenn der Antrag binnen fünf Jahren ab Beendigung der Rechtsverletzung gestellt wurde.
 
-## § 108
-<!-- {"label":"§ 108","id":"NOR40154997","since":"2013-08-07"} -->
+## § 108a
+<!-- {"label":"§ 108a","id":"NOR40195087","since":"2017-07-27"} -->
 
 **4. Hauptstück**
 **Gerichtlich strafbare Handlungen**
-**Widerrechtliche Offenbarung oder Verwertung von Daten**
-§ 108. (1) Wer entgegen § 11, § 48 Abs. 2, § 76 Abs. 4 oder § 84 Daten widerrechtlich offenbart oder verwertet und deren Offenbarung oder Verwertung geeignet ist, ein berechtigtes Interesse des Betroffenen zu verletzen, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
-(2) Die Öffentlichkeit in der Hauptverhandlung ist von Amts wegen oder auf Antrag auszuschließen, wenn das im Interesse der Verfahrensbeteiligten oder von am Verfahren nicht beteiligter Personen geboten ist.
-
-## § 108a
-<!-- {"label":"§ 108a","id":"NOR40155012","since":"2013-09-01","amended_by":"BGBl. I Nr. 174/2013"} -->
-
 **Missbrauch einer Insider-Information**
 § 108a. (1) Personen im Sinne des Art. 3 Abs. 2 lit. a bis lit. d der Verordnung (EU) Nr. 1227/2011, das sind
 - 1. Mitglieder der Verwaltungs-, Geschäftsführungs- und Aufsichtsorgane eines Unternehmens,
@@ -1607,23 +1655,27 @@ sind vom Gericht mit einer Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (4) Die Zuständigkeit zur Durchführung des Hauptverfahrens wegen Missbrauchs einer Insider- Information obliegt dem Landesgericht für Strafsachen Wien. Dies gilt auch für das Verfahren wegen einer Tat, die zugleich den Tatbestand des Missbrauchs einer Insider-Information und den einer gerichtlich strafbaren Handlung anderer Art erfüllt.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40154998","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
+<!-- {"label":"§ 109","id":"NOR40194938","since":"2017-07-27","amended_by":"BGBl. I Nr. 108/2017"} -->
 
 **15. Teil**
 **Übergangs- und Schlussbestimmungen**
 **Inkrafttreten und Aufhebung von Rechtsvorschriften des Bundes**
-§ 109. (1) (Verfassungsbestimmung) § 1, § 21 Abs. 2, § 23 Abs. 9, § 41, § 47, § 86 Abs. 5, § 87 Abs. 4, § 88 Abs. 8, § 97, § 109 Abs. 1, § 113 Abs. 2 und § 114 Abs. 2 treten mit 3. März 2011 in Kraft; gleichzeitig treten § 12 Abs. 3, § 20 Abs. 2, § 22 Abs. 2 Z 5a, § 22a Abs. 5, § 24, § 31, § 46 Abs. 5, § 47 Abs. 4, § 61, § 66b, § 70 Abs. 2 und § 71 Abs. 3 sowie 9 bis 11 des Elektrizitätswirtschafts- und organisationsgesetzes, BGBl. I Nr. 143/1999 (Anm.: richtig: BGBl. I Nr. 143/1998), in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2008, außer Kraft.
+§ 109. (1) (Verfassungsbestimmung) § 1, § 21 Abs. 2, § 23 Abs. 9, § 41, § 47, § 86 Abs. 5, § 87 Abs. 4, § 88 Abs. 8, § 97, § 109 Abs. 1, § 113 Abs. 2 und § 114 Abs. 2 treten mit 3. März 2011 in Kraft; gleichzeitig treten § 12 Abs. 3, § 20 Abs. 2, § 22 Abs. 2 Z 5a, § 22a Abs. 5, § 24, § 31, § 46 Abs. 5, § 47 Abs. 4, § 61, § 66b, § 70 Abs. 2 und § 71 Abs. 3 sowie 9 bis 11 des Elektrizitätswirtschafts- und organisationsgesetzes, BGBl. I Nr. 143/1999 (Anm.: richtig: BGBl. I Nr. 143/1998), in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2008, außer Kraft. § 1 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2017 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Die Bestimmungen unmittelbar anwendbaren Bundesrechts dieses Bundesgesetzes treten, soweit Abs. 3 nichts anderes bestimmt, mit 3. März 2011 in Kraft; gleichzeitig treten die Bestimmungen unmittelbar anwendbaren Bundesrechts des Elektrizitätswirtschafts- und organisationsgesetzes, BGBl. I Nr. 143/1999 (Anm.: richtig: BGBl. I Nr. 143/1998), in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2008, mit Ausnahme von § 68a Abs. 6 und § 69, außer Kraft.
-(3) § 112 Abs. 1 tritt mit dem der Kundmachung folgenden Tag in Kraft. § 35 tritt mit 3. März 2013 in Kraft. (3) § 59 Abs. 6 Z 6 tritt mit 1. Jänner 2013 in Kraft.
+(3) § 112 Abs. 1 tritt mit dem der Kundmachung folgenden Tag in Kraft. § 35 tritt mit 3. März 2013 in Kraft. § 59 Abs. 6 Z 6 tritt mit 1. Jänner 2013 in Kraft.
 (4) § 2 Z 5 und 6 samt Schlussteil, § 10a, § 99 Abs. 1 Z 7 bis Z 16, § 99 Abs. 4 und 5 und § 108a in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2013, treten mit dem, der Kundmachung folgenden Monatsersten in Kraft. § 48 Abs. 2, § 50 Abs. 4 und § 89 Abs. 2, in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2013, treten am 1. Jänner 2014 in Kraft
+(5) Das Inhaltsverzeichnis, § 16a, § 18a Abs. 1 und 2 samt Überschrift, § 19 Abs. 3, § 28 Abs. 4, § 64, § 88 Abs. 2 und Abs. 8, § 99 Abs. 2 und § 104 Abs. 1 treten mit Ablauf des Tages der Kundmachung in Kraft; zugleich treten § 30 Abs. 1 Z 2 letzter Satz, § 31 Abs. 2 zweiter Satz, § 99 Abs. 3, § 108 samt Überschrift und § 109 Abs. 3 außer Kraft.
+(6) § 92 Abs. 1 tritt am 1. Jänner 2018 in Kraft.
+(7) § 16a ist bis zum 31. Dezember 2024 im Sinne des § 18 BHG 2013 zu evaluieren und tritt mit Ablauf des 31. Dezember 2025 außer Kraft.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR40154999","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
+<!-- {"label":"§ 110","id":"NOR40194939","since":"2017-07-27","amended_by":"BGBl. I Nr. 108/2017"} -->
 
 **Inkrafttreten von Grundsatzbestimmungen und Ausführungsgesetzen**
 § 110. (1) Die als Grundsatzbestimmungen bezeichneten Bestimmungen dieses Bundesgesetzes treten mit 3. März 2011 in Kraft; gleichzeitig treten die als Grundsatzbestimmungen bezeichneten Bestimmungen des Elektrizitätswirtschaftsgesetzes, BGBl. I Nr. 143/1999 (Anm.: richtig: BGBl. I Nr. 143/1998), in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2008, mit Ausnahme von § 68a Abs. 1 bis 3, außer Kraft.
 (2) Die Ausführungsgesetze der Länder sind binnen sechs Monaten nach dem der Kundmachung folgenden Tag zu erlassen.
 (3) § 23 Abs. 7 und § 90, in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2013, treten am 1. Jänner 2014 in Kraft.
+(4) Die als Grundsatzbestimmungen bezeichneten Bestimmungen des Bundesgesetzes BGBl. I Nr. 108/2017 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 111
 <!-- {"label":"§ 111","id":"NOR40155000","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
