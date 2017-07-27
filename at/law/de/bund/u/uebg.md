@@ -535,7 +535,7 @@ Für diese Verfahren gelten die Bestimmungen der Abs. 2 bis 7.
 § 36. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40171507","since":"2015-06-19","amended_by":"BGBl. I Nr. 68/2015"} -->
+<!-- {"label":"§ 37","id":"NOR40195766","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **6. Teil**
 **In-Kraft-Treten, Schluss- und Übergangsbestimmungen**
@@ -545,6 +545,7 @@ Für diese Verfahren gelten die Bestimmungen der Abs. 2 bis 7.
 (3) § 24 Abs. 2, § 26a Abs. 3 und § 27a Abs. 5 in der Fassung des Aktienrechts-Änderungsgesetzes 2009, BGBl. I Nr. 71/2009, treten mit 1. August 2009 in Kraft. § 27a Abs. 5 ist auf Hauptversammlungen anzuwenden, die nach dem 31. Juli 2009 einberufen werden.
 (4) § 30 Abs. 1 und 2, § 30a und § 35 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 190/2013, treten mit 1. Jänner 2014 in Kraft. § 30a in der Fassung dieses Bundesgesetzes ist auf Bescheide der Übernahmekommission anzuwenden, die nach dem 31. Dezember 2013 erlassen wurden. Auf bis zu diesem Zeitpunkt erlassene Bescheide sind die bis dahin in Geltung stehenden Vorschriften weiter anzuwenden.
 (5) § 1 Z 4 und § 16 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 treten mit 20. Juli 2015 in Kraft.
+(6) § 1 Z 8, § 7 Z 2 und 10, § 16 Abs. 4 Z 1 lit. b, § 19 Abs. 1, § 27b Abs. 2, § 27c Abs. 1 Z 3 und Abs. 2, §§ 27e bis 27g, die Umnummerierung des 5. zum 6. Teil und des 6. zum 7. Teil sowie § 33 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40078296","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
@@ -559,15 +560,18 @@ Für diese Verfahren gelten die Bestimmungen der Abs. 2 bis 7.
 § 39. Ist am 20. Mai 2006 eine Aktiengesellschaft an einer österreichischen Börse zum amtlichen Handel oder zum geregelten Freiverkehr sowie in einem oder mehreren anderen Mitgliedstaaten der Europäischen Gemeinschaft oder in einem Vertragsstaat des EWR zum Handel auf einem geregelten Markt zugelassen, erfolgten diese Zulassungen gleichzeitig und ist keiner dieser Staaten der Sitzstaat der Gesellschaft, so hat die Übernahmekommission gemeinsam mit den Aufsichtsstellen der anderen betroffenen Mitgliedstaaten binnen vier Wochen festzulegen, welche Aufsichtsstelle für die Beaufsichtigung von öffentlichen Angeboten für diese Zielgesellschaft zuständig ist. Wird innerhalb dieser Frist keine Aufsichtsstelle benannt, so hat die Aktiengesellschaft am ersten Handelstag nach Ablauf dieser Frist mitzuteilen, welche der Aufsichtsstellen zuständig sein soll. Die Festlegung oder Mitteilung ist durch Bekanntmachung im Amtsblatt zur Wiener Zeitung zu veröffentlichen.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40166920","since":"2014-12-30"} -->
+<!-- {"label":"Art. 1","id":"NOR40195737","since":"2017-07-27"} -->
 
 **Artikel 1**
 **Umsetzungshinweis**
-(Anm.: aus BGBl. I Nr. 98/2014, zu § 25, BGBl. I Nr. 127/1998)
-Mit diesem Bundesgesetz werden
-- 1. die Richtlinie 2014/59/EU zur Festlegung eines Rahmens für die Sanierung und Abwicklung von Kreditinstituten und Wertpapierfirmen und zur Änderung der Richtlinie 82/891/EWG, der Richtlinien 2001/24/EG, 2002/47/EG, 2004/25/EG, 2005/56/EG, 2007/36/EG, 2011/35/EU, 2012/30/EU und 2013/36/EU sowie der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.6.2014 S. 190, und
-- 2. Artikel 92 der Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.6.2014 S. 349,
-umgesetzt.
+**(Anm.: aus BGBl. I Nr. 107/2017, zu den §§ 1, 7, 16, 19, 27b, 27c, 27e bis 27g, 28 und 33, BGBl. I Nr. 127/1998)**
+Mit diesem Bundesgesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
+- 1. die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116 und
+- 2. die delegierte Richtlinie (EU) 2017/593 zur Ergänzung der Richtlinie 2014/65/EU im Hinblick auf den Schutz der Finanzinstrumente und Gelder von Kunden, Produktüberwachungspflichten und Vorschriften für die Entrichtung beziehungsweise Gewährung oder Entgegennahme von Gebühren, Provisionen oder anderen monetären oder nicht-monetären Vorteilen, ABl. Nr. L 87 S. 500.
+Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der Europäischen Union:
+- 1. der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1,
+- 2. der delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1, und
+- 3. der delegierten Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90.
 
 ## Art. 4 § 1
 <!-- {"label":"Art. 4 § 1","id":"NOR40022155","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
