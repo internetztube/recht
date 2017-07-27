@@ -317,12 +317,13 @@ Für diese Aufgaben besteht Betriebspflicht, die unter dem Grundsatz der Gleichm
 - 3. die Verordnung betreffend Einrichtung und Wirkungsbereich der Bereichsleitungen der Wasserstraßendirektion, BGBl. Nr. 810/1992.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40138023","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 34","id":"NOR40194177","since":"2017-07-27","amended_by":"BGBl. I Nr. 103/2017"} -->
 
 **In-Kraft-Treten**
 § 34. (1) § 22 Abs. 3 in der Fassung dieses Bundesgesetzes tritt rückwirkend mit 1. Jänner 2005 in Kraft.
 (2) § 2 Abs. 1, § 10 Abs. 1 Z 2 und Abs. 2 Z 1, § 11 Abs. 2 und 3, die §§ 11a bis 11c samt Überschriften, § 16 Abs. 4 erster und zweiter Satz, § 18 Abs. 4, § 32 Abs. 2, § 34 Abs. 1 sowie die Anlagen 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010 treten mit Ablauf des Tages der Kundmachung in Kraft. Gleichzeitig treten § 10 Abs. 2 Z 2 sowie die §§ 12 und 15 samt Überschriften außer Kraft.
 (3) § 30 samt Überschrift in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Juli 2012 in Kraft.
+(4) Der Titel, § 2 Abs. 1 Z 1a und 9, § 11 Abs. 3a sowie § 18 Abs. 1 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2017 treten mit 1. Juli 2017 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40125846","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
