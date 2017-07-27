@@ -519,7 +519,7 @@ begeht, eine Verwaltungsübertretung und ist von der FMA in den Fällen nach Z 1
 - 3. hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40189896","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 41","id":"NOR40195170","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Inkrafttreten**
 § 41. (1) Dieses Bundesgesetz tritt mit 30. April 2011 in Kraft. § 36 tritt jedoch mit dem der Kundmachung folgenden Tag in Kraft.
@@ -529,13 +529,18 @@ begeht, eine Verwaltungsübertretung und ist von der FMA in den Fällen nach Z 1
 (5) § 1 Abs. 1 Z 1, § 1 Abs. 2 Z 2, § 2 Abs. 2 Z 1, § 8 Abs. 1, § 9 Abs. 1, § 11 Abs. 1 und 2, § 14 Abs. 1, § 22 Abs. 2, § 37 Abs. 2 Z 2 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft.
 (6) § 14 Abs. 1 und 3 und § 27 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 treten mit 20. Juli 2015 in Kraft. Bei Unterlagen der Rechnungslegung für Geschäftsjahre, die vor dem 1. Jänner 2016 begonnen haben, ist § 14 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 mit der Maßgabe anzuwenden, dass die Bestimmungen des BWG gemäß den Vorgaben des § 107 Abs. 87 BWG anzuwenden sind. § 14 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 ist erstmals bei Jahresabschlussprüfungen für das Geschäftsjahr 2015 anzuwenden; bei Jahresabschlussprüfungen für das Geschäftsjahr 2014 ist § 14 Abs. 3 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 68/2015 anzuwenden.
 (7) § 2 Abs. 2 Z 2, Abs. 4, § 9 Abs. 2, § 13 Abs. 1, § 14 Abs. 3, § 22 Abs. 1, § 32 Abs. 2, § 35 Abs. 1, § 36 und § 37 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit 1. Jänner 2017 in Kraft. § 13 Abs. 1 letzter Satz, § 26 Abs. 11, § 29 Abs. 3, Abs. 4 Z 3 und Abs. 11 treten mit Ablauf des 31. Dezember 2016 außer Kraft.
+(8) § 29 Abs. 13 und § 30 Abs. 2 treten mit Ablauf des 2. Jänner 2018 außer Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40189897","since":"2016-12-31"} -->
+<!-- {"label":"Art. 1","id":"NOR40195171","since":"2017-07-27"} -->
 
 **Artikel 1**
-**Umsetzung von Richtlinien der Europäischen Union**
-**(Anm.: aus BGBl. I Nr. 118/2016, zu den §§ 2, 9, 13, 14, 22, 26, 29, 32, 35, 36 und 37, BGBl. I Nr. 107/2010)**
-Durch dieses Bundesgesetz werden
-- 1. die Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 05.06.2015 S. 73, umgesetzt und
-- 2. die erforderlichen Maßnahmen zur Durchsetzung der Verordnung (EU) 2015/847 über die Übermittlung von Angaben bei Geldtransfers und zur Aufhebung der Verordnung (EU) Nr. 1781/2006, ABl. Nr. L 141 vom 05.06.2015 S. 1, geschaffen.
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 107/2017, zu den §§ 29 und 30, BGBl. I Nr. 45/2002)**
+Mit diesem Bundesgesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
+- 1. die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116 und
+- 2. die delegierte Richtlinie (EU) 2017/593 zur Ergänzung der Richtlinie 2014/65/EU im Hinblick auf den Schutz der Finanzinstrumente und Gelder von Kunden, Produktüberwachungspflichten und Vorschriften für die Entrichtung beziehungsweise Gewährung oder Entgegennahme von Gebühren, Provisionen oder anderen monetären oder nicht-monetären Vorteilen, ABl. Nr. L 87 S. 500.
+Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der Europäischen Union:
+- 1. der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1,
+- 2. der delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1, und
+- 3. der delegierten Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90.
