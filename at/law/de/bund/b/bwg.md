@@ -206,7 +206,7 @@ und für die nicht auf deren Antrag mit Bescheid der FMA festgestellt wurde, das
 (10) Für Kreditinstitute, die keine CRR-Kreditinstitute sind, sind hinsichtlich der Entgegennahme von Geldern aus notariellen Treuhandschaften gemäß § 109a Notariatsordnung, RGBl. Nr. 75/1871, der Durchführung des in diesem Zusammenhang stehenden Girogeschäfts sowie der Veranlagung dieser Gelder Teil 3, 4, 6 und 7 der Verordnung (EU) Nr. 575/2013 sowie die §§ 22a bis 24a nicht anzuwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40174430","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
+<!-- {"label":"§ 4","id":"NOR40195797","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **II. Konzession**
 **Konzessionserteilung**
@@ -232,7 +232,7 @@ für die ersten drei Jahre zu enthalten;
 - 5. eine schriftliche Erklärung der Aufsichtsbehörde der Hauptniederlassung des Unternehmens, wonach seitens dieser gegen die Eröffnung einer Zweigstelle des Unternehmens in Österreich keine Bedenken bestehen.
 (5) Vor Erteilung einer Konzession an ein Kreditinstitut hat die FMA die zuständige Behörde des Herkunftmitgliedstaats über den Antrag zu informieren, wenn
 - 1. ein Tochterunternehmen eines in einem anderen Mitgliedstaat zugelassenen Kreditinstitutes gemäß Art. 4 Abs. 1 Nummer 1 der Verordnung (EU) Nr. 575/2013, einer Vermögensverwaltungsgesellschaft gemäß Art. 2 Abs. 1 lit. b der Richtlinie 2009/65/EG („OGAW-Verwaltungsgesellschaft“), einer Wertpapierfirma, eines E-Geld-Institutes, eines Zahlungsinstitutes oder eines Versicherungsunternehmens den Antrag nach Abs. 3 gestellt hat;
-- 2. ein Tochterunternehmen eines Tochterunternehmens eines in einem anderen Mitgliedstaat zugelassenen Kreditinstituts gemäß Art. 4 Abs. 1 Nummer 1 der Verordnung (EU) Nr. 575/2013, einer OGAW-Verwaltungsgesellschaft, einer Wertpapierfirma, eines E-Geld-Institutes, eines Zahlungsinstitutes oder eines Versicherungsunternehmens den Antrag nach Abs. 3 gestellt hat;
+- 2. ein Tochterunternehmen des Mutterunternehmens eines in einem anderen Mitgliedstaat zugelassenen Kreditinstituts gemäß Art. 4 Abs. 1 Nummer 1 der Verordnung (EU) Nr. 575/2013, einer OGAW-Verwaltungsgesellschaft, einer Wertpapierfirma, eines E-Geld-Institutes, eines Zahlungsinstitutes oder eines Versicherungsunternehmens den Antrag nach Abs. 3 gestellt hat;
 - 3. ein Kreditinstitut, das durch die selbe natürliche oder juristische Person wie ein in einem anderen Mitgliedstaat zugelassenes Kreditinstitut gemäß Art. 4 Abs. 1 Nummer 1 der Verordnung (EU) Nr. 575/2013, eine OGAW-Verwaltungsgesellschaft, eine Wertpapierfirma, ein E-Geld-Institut, ein Zahlungsinstitut oder ein Versicherungsunternehmen kontrolliert wird, den Antrag nach Abs. 3 gestellt hat.
 Die FMA hat gegebenenfalls die Stellungnahme der zuvor genannten Behörde einzuholen, wenn sie die Eignung der Personen, die eine qualifizierte Beteiligung halten, gemäß § 5 Abs. 1 Z 3 und den Leumund und die Erfahrung der Geschäftsleiter gemäß § 5 Abs. 1 Z 6 bis 9 eines anderen Unternehmens derselben Gruppe überprüft.
 (6) Vor Erteilung der Konzession an ein Kreditinstitut hat die FMA unter gleichzeitiger Verständigung des Bundesministers für Finanzen die Oesterreichische Nationalbank anzuhören; die Verständigung des Bundesministers für Finanzen umfasst auch die Vorlage des Konzessionsantrags, der Beilagen und späterer ergänzender Unterlagen. Umfasst der Konzessionsantrag die Berechtigung zur Entgegennahme erstattungsfähiger Einlagen (§ 7 Abs. 1 Z 4 ESAEG) oder zur Durchführung sicherungspflichtiger Wertpapierdienstleistungen (§ 45 Abs. 4 ESAEG), so hat die FMA vor Erteilung der Konzession auch die Sicherungseinrichtungen anzuhören; die FMA ist berechtigt, hierbei den Sicherungseinrichtungen auch die Angaben gemäß § 4 Abs. 3 Z 3 zu übermitteln.
@@ -324,7 +324,7 @@ als nur eine Tätigkeit. Tätigkeiten in geschäftsführender Funktion oder als 
 Zulassungen von Zweigstellen, die Kreditinstituten mit Sitz in einem Drittland erteilt werden, hat die FMA der Europäischen Kommission, der EBA und dem Europäischen Bankenausschuss (EBC) unverzüglich mitzuteilen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40189810","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 9","id":"NOR40195798","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **III. Niederlassungs- und Dienstleistungsfreiheit**
 **Kreditinstitute aus Mitgliedstaaten in Österreich**
@@ -338,7 +338,7 @@ Zulassungen von Zweigstellen, die Kreditinstituten mit Sitz in einem Drittland e
 (6) Das erstmalige Tätigwerden in Österreich im Wege des freien Dienstleistungsverkehrs erfordert eine Mitteilung der zuständigen Behörde des Herkunftsmitgliedstaates an die FMA, welche der Tätigkeiten nach Anhang I der Richtlinie 2013/36/EU ausgeübt werden sollen.
 (7) Kreditinstitute gemäß Abs. 1, die Tätigkeiten in Österreich über eine Zweigstelle ausüben, haben die §§ 31 bis 41, 44 Abs. 3 bis 6, 60 bis 63, 65 Abs. 3a, 66 bis 68, 74 bis 75, 93 Abs. 1, 94, 95 Abs. 3 und 4 sowie je nach ihrem Geschäftsgegenstand die §§ 36, 38 bis 59, 61 bis 66 und 69 bis 71 WAG 2007, die §§ 4 und 26 bis 48 ZaDiG und die übrigen in § 69 genannten Bundesgesetze und EU-Verordnungen und die auf Grund der vorgenannten Vorschriften erlassenen Verordnungen und Bescheide einzuhalten.
 (7a) Die FMA kann verlangen, dass jedes Kreditinstitut gemäß Abs. 1 mit einer Zweigstelle in Österreich gemäß Art. 4 Abs. 1 Nummer 17 der Verordnung (EU) Nr. 575/2013 in regelmäßigen Abständen Bericht über seine Tätigkeiten in Österreich erstattet. Diese Berichte dürfen nur für statistische Zwecke oder für Informations- oder Aufsichtszwecke angefordert werden. Die FMA kann von den Kreditinstituten insbesondere jene Informationen verlangen, um beurteilen zu können, ob es sich bei der Zweigstelle um eine bedeutende Zweigstelle gemäß § 18 handelt.
-(8) Kreditinstitute gemäß Abs. 1, die Tätigkeiten in Österreich im Wege des freien Dienstleistungsverkehrs erbringen, haben die §§ 31 bis 41, 66 bis 68, 93 Abs. 1, 94, 95 Abs. 3 und 4 BWG sowie je nach ihrem Geschäftsgegenstand die §§ 4 und 26 bis 48 ZaDiG, die übrigen in § 69 genannten Bundesgesetze und EU-Verordnungen und die auf Grund der vorgenannten Vorschriften erlassenen Verordnungen und Bescheide einzuhalten.
+(8) Kreditinstitute gemäß Abs. 1, die Tätigkeiten in Österreich im Wege des freien Dienstleistungsverkehrs erbringen, haben die §§ 31 bis 39a, 39e, 66 bis 68, 93 Abs. 1, 94, 95 Abs. 3 und 4 BWG sowie je nach ihrem Geschäftsgegenstand die §§ 4 und 26 bis 48 ZaDiG, die übrigen in § 69 genannten Bundesgesetze und EU-Verordnungen und die auf Grund der vorgenannten Vorschriften erlassenen Verordnungen und Bescheide einzuhalten.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40163704","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
@@ -367,7 +367,7 @@ Die FMA hat den zuständigen Behörden des Aufnahmemitgliedstaates ferner mitzut
 (8) Die FMA hat der Europäischen Kommission und der EBA Anzahl und Art jener Fälle mitzuteilen, in denen sie die Übermittlung von Angaben gemäß Abs. 3 an die zuständige Behörde des Aufnahmemitgliedstaates verweigert hat.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40189811","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 11","id":"NOR40195799","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Finanzinstitute aus Mitgliedstaaten in Österreich**
 § 11. (1) Die in den Nummern 2 bis 15 des Anhangs I zur Richtlinie 2013/36/EU angeführten Tätigkeiten dürfen in Österreich von einem CRR-Finanzinstitut mit Sitz in einem Mitgliedstaat über eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs erbracht werden, soweit es auf Grund der Vorschriften des Sitzstaates dazu berechtigt ist und folgende Voraussetzungen erfüllt werden:
@@ -389,17 +389,17 @@ Die FMA hat den zuständigen Behörden des Aufnahmemitgliedstaates ferner mitzut
 Das Finanzinstitut hat der FMA jede Änderung der Angaben nach Z 4 bis 6 schriftlich anzuzeigen, wobei die Verfahrensbestimmungen gemäß § 9 Abs. 5 gelten.
 (4) Das erstmalige Tätigwerden in Österreich im Wege des freien Dienstleistungsverkehrs erfordert eine Mitteilung der zuständigen Behörde des Herkunftmitgliedstaates an die FMA, welche der Tätigkeiten nach den Nummern 2 bis 15 des Anhangs I zur Richtlinie 2013/36/EU ausgeübt werden sollen.
 (5) Finanzinstitute gemäß Abs. 1 oder Abs. 2, die in Österreich über eine Zweigstelle
-- 1. Tätigkeiten nach § 1 Abs. 1 Z 2 bis 8, 11 oder 15 bis 17 erbringen, haben die §§ 34 bis 41, 44 Abs. 3 bis 6, 60 bis 63, 74 bis 75 und 94 einzuhalten;
+- 1. Tätigkeiten nach § 1 Abs. 1 Z 2 bis 8, 11 oder 15 bis 17 erbringen, haben die §§ 34 bis 39a, 39e, 41, 44 Abs. 3 bis 6, 60 bis 63, 74 bis 75 und 94 einzuhalten;
 - 2. Tätigkeiten nach § 1 Abs. 2 erbringen, haben § 39 Abs. 3 und § 41 einzuhalten;
 - 3. Tätigkeiten nach § 1 Abs. 2 Z 1 erbringen, haben unbeschadet der Z 2 auch § 75 einzuhalten.
 In gleicher Weise sind je nach der ausgeübten Geschäftstätigkeit die übrigen in § 69 genannten Bundesgesetze und die auf Grund der vorgenannten Bestimmungen erlassenen Verordnungen und Bescheide einzuhalten.
 (6) Finanzinstitute gemäß Abs. 1, die in Österreich im Wege des freien Dienstleistungsverkehrs
-- 1. Tätigkeiten nach § 1 Abs. 1 Z 2 bis 8, 11 oder 15 bis 17 erbringen, haben die §§ 34 bis 41 und 94 einzuhalten;
-- 2. Tätigkeiten nach § 1 Abs. 2 erbringen, haben die §§ 39 Abs. 3, 40 und 41 einzuhalten.
+- 1. Tätigkeiten nach § 1 Abs. 1 Z 2 bis 8, 11 oder 15 bis 17 erbringen, haben die §§ 34 bis 39a, 39e und 94 einzuhalten;
+- 2. Tätigkeiten nach § 1 Abs. 2 erbringen, haben § 39 Abs. 3 einzuhalten.
 In gleicher Weise sind je nach der ausgeübten Geschäftstätigkeit die Bestimmungen der Verordnung (EU) Nr. 575/2013, die übrigen in § 69 genannten Bundesgesetze und die auf Grund der vorgenannten Bestimmungen erlassenen Verordnungen und Bescheide einzuhalten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40189812","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 13","id":"NOR40195800","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Tochterunternehmen von Finanzinstituten aus Mitgliedstaaten in Österreich**
 § 13. (1) Die in den Nummern 2 bis 15 des Anhangs I zur Richtlinie 2013/36/EU angeführten Tätigkeiten dürfen in Österreich über eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs durch ein CRR-Finanzinstitut erbracht werden, das ein Tochterunternehmen von solchen Finanzinstituten ist, die die in § 11 Abs. 1 Z 1 bis 5 oder § 11 Abs. 2 genannten Voraussetzungen erfüllen. Das in Österreich tätig werdende Finanzinstitut (Enkelunternehmen) muss auf Grund der Vorschriften seines Sitzstaates zur Ausübung dieser Tätigkeiten im Sitzstaat berechtigt sein.
@@ -411,20 +411,20 @@ In gleicher Weise sind je nach der ausgeübten Geschäftstätigkeit die Bestimmu
 - 5. das Enkelunternehmen ist in die dem übergeordneten Kreditinstitut auferlegte Beaufsichtigung auf konsolidierter Basis, nach den Regeln der Richtlinie 2013/36/EU und der Verordnung (EU) Nr. 575/2013 einbezogen, und zwar insbesondere hinsichtlich des Solvabilitätskoeffizienten, der Kontrolle der Großkredite und der Begrenzung der Beteiligungen.
 (3) Die zuständige Behörde des Herkunftmitgliedstaates hat der FMA die in § 11 Abs. 3 und 4 genannten Angaben zu übermitteln. Das Finanzinstitut hat der FMA jede Änderung der Angaben nach § 11 Abs. 3 Z 4 bis 6 schriftlich anzuzeigen, wobei die Verfahrensbestimmungen gemäß § 9 Abs. 5 gelten.
 (4) Finanzinstitute gemäß Abs. 1, die in Österreich über eine Zweigstelle
-- 1. Tätigkeiten nach § 1 Abs. 1 Z 2 bis 8, 11 oder 15 bis 17 erbringen, haben die §§ 34 bis 41, 44 Abs. 3 bis 6, 60 bis 63, 74 bis 75 und 94 einzuhalten;
+- 1. Tätigkeiten nach § 1 Abs. 1 Z 2 bis 8, 11 oder 15 bis 17 erbringen, haben die §§ 34 bis 39a, 39e, 41, 44 Abs. 3 bis 6, 60 bis 63, 74 bis 75 und 94 einzuhalten;
 - 2. Tätigkeiten nach § 1 Abs. 2 erbringen, haben § 39 Abs. 3 und § 41 einzuhalten;
 - 3. Tätigkeiten nach § 1 Abs. 2 Z 1 erbringen, haben unbeschadet der Z 2 auch § 75 einzuhalten.
 In gleicher Weise sind je nach der ausgeübten Geschäftstätigkeit die übrigen in § 69 genannten Bundesgesetze und Verordnungen und die auf Grund der vorgenannten Vorschriften erlassenen Verordnungen und Bescheide einzuhalten.
 (5) Finanzinstitute gemäß Abs. 1, die in Österreich im Wege des freien Dienstleistungsverkehrs
-- 1. Tätigkeiten nach § 1 Abs. 1 Z 2 bis 8, 11 oder 15 bis 17 erbringen, haben die §§ 34 bis 41 und 94 einzuhalten;
-- 2. Tätigkeiten nach § 1 Abs. 2 erbringen, haben § 39 Abs. 3 und § 41 einzuhalten.
+- 1. Tätigkeiten nach § 1 Abs. 1 Z 2 bis 8, 11 oder 15 bis 17 erbringen, haben die §§ 34 bis 39a, 39e und 94 einzuhalten;
+- 2. Tätigkeiten nach § 1 Abs. 2 erbringen, haben § 39 Abs. 3 einzuhalten.
 In gleicher Weise sind je nach der ausgeübten Geschäftstätigkeit die übrigen in § 69 genannten Bundesgesetze und Verordnungen und die auf Grund der vorgenannten Bestimmungen erlassenen Verordnungen und Bescheide einzuhalten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40189852","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 15","id":"NOR40195801","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Aufsicht im Rahmen der Niederlassungs- und Dienstleistungsfreiheit**
-§ 15. (1) Verletzt ein Kreditinstitut, das seine Tätigkeiten in Österreich durch eine Zweigstelle gemäß Art. 4 Abs. 1 Nummer 17 der Verordnung (EU) Nr. 575/2013 oder im Wege des freien Dienstleistungsverkehrs erbringt, Bestimmungen der Verordnung (EU) Nr. 575/2013, der §§ 31 bis 41, 44 Abs. 3 bis 6, 60 bis 63, 65 Abs. 3a, 66 bis 68, 74 bis 75, 93 Abs. 1, 94 und 95 Abs. 3 und 4 oder der übrigen in § 69 genannten Bundesgesetze und Verordnungen oder auf Grund der vorgenannten Vorschriften erlassene Verordnungen und Bescheide, oder besteht ein erhebliches Risiko einer solchen Verletzung, so hat die FMA, unbeschadet der Anwendung der §§ 96 bis 98 und 99 Abs. 1 Z 7, die zuständigen Behörden des Herkunftsmitgliedstaates unverzüglich davon in Kenntnis zu setzen und dazu aufzufordern, unverzüglich geeignete Maßnahmen zu setzen, damit das betroffene Kreditinstitut den rechtswidrigen Zustand beendet oder Maßnahmen ergreift, um dem Risiko einer Rechtsverletzung entgegen zu wirken.
+§ 15. (1) Verletzt ein Kreditinstitut, das seine Tätigkeiten in Österreich durch eine Zweigstelle gemäß Art. 4 Abs. 1 Nummer 17 der Verordnung (EU) Nr. 575/2013 oder im Wege des freien Dienstleistungsverkehrs erbringt, Bestimmungen der Verordnung (EU) Nr. 575/2013, der §§ 31 bis 39a, 39e, 41, 44 Abs. 3 bis 6, 60 bis 63, 65 Abs. 3a, 66 bis 68, 74 bis 75, 93 Abs. 1, 94 und 95 Abs. 3 und 4 oder der übrigen in § 69 genannten Bundesgesetze und Verordnungen oder auf Grund der vorgenannten Vorschriften erlassene Verordnungen und Bescheide, oder besteht ein erhebliches Risiko einer solchen Verletzung, so hat die FMA, unbeschadet der Anwendung der §§ 96 bis 98 und 99 Abs. 1 Z 7, die zuständigen Behörden des Herkunftsmitgliedstaates unverzüglich davon in Kenntnis zu setzen und dazu aufzufordern, unverzüglich geeignete Maßnahmen zu setzen, damit das betroffene Kreditinstitut den rechtswidrigen Zustand beendet oder Maßnahmen ergreift, um dem Risiko einer Rechtsverletzung entgegen zu wirken.
 (1a) Ist die FMA der Auffassung, dass die zuständige Behörde des Herkunftsmitgliedstaates ihren Verpflichtungen gemäß Abs. 1 nicht nachgekommen ist oder nicht nachkommen wird, so kann sie die EBA gemäß Art. 19 der Verordnung (EU) Nr. 1093/2010 mit der Angelegenheit befassen.
 (2) Verletzt das Kreditinstitut gemäß Abs. 1 trotz der vom Herkunftmitgliedstaat gesetzten oder zu setzenden Maßnahmen weiter die im Abs. 1 genannten Bestimmungen, so hat die FMA unter gleichzeitiger Verständigung der zuständigen Behörden des Herkunftmitgliedstaates, der Europäischen Kommission und der EBA
 - 1. den verantwortlichen Leitern der Zweigstelle des Kreditinstitutes unter Androhung einer Zwangstrafe aufzutragen, den rechtmäßigen Zustand auf Ebene der Zweigstelle binnen jener Frist herzustellen, die im Hinblick auf die Umstände des Falles angemessen sind; dabei kann die FMA von den verantwortlichen Leitern der Zweigstelle auch die Vorlage eines Planes für die Herstellung des rechtmäßigen Zustandes auf Ebene der Zweigstelle verlangen und eine Frist für die Durchführung dieses Plans setzen, sowie gegebenenfalls Nachbesserungen hinsichtlich seines Geltungsbereichs und Zeitrahmens verlangen;
@@ -452,9 +452,9 @@ Die FMA hat die Sicherungsmaßnahmen zu beenden, wenn diese ihrer Ansicht nach h
 (2) Wird einem österreichischen Kreditinstitut die Konzession entzogen, so hat die FMA dies den zuständigen Behörden der Mitgliedstaaten, in denen es seine Tätigkeiten ausübt, unverzüglich schriftlich zur Kenntnis zu bringen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40189853","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 17","id":"NOR40195802","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
 
-§ 17. (1) Verletzt ein Finanzinstitut, das seine Tätigkeiten in Österreich durch eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs erbringt, Bestimmungen der Verordnung (EU) Nr. 575/2013, §§ 34 bis 41, 44 Abs. 3 bis 6, 60 bis 63, 74 bis 75 und 94 oder der übrigen in § 69 genannten Bundesgesetze und Verordnungen oder auf Grund der vorgenannten Vorschriften erlassene Verordnungen und Bescheide, oder besteht ein erhebliches Risiko einer solchen Verletzung, so hat die FMA, unbeschadet der Anwendung der §§ 96 und 99 die zuständigen Behörden des Herkunftsmitgliedstaates unverzüglich davon in Kenntnis zu setzen und die zuständigen Behörden des Herkunftsmitgliedstaates dazu aufzufordern, unverzüglich geeignete Maßnahmen zu setzen, damit das betroffene Kreditinstitut den rechtswidrigen Zustand beendet oder dem Risiko einer Rechtsverletzung entgegen gewirkt wird.
+§ 17. (1) Verletzt ein Finanzinstitut, das seine Tätigkeiten in Österreich durch eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs erbringt, Bestimmungen der Verordnung (EU) Nr. 575/2013, §§ 34 bis 39a, 39e, 41, 44 Abs. 3 bis 6, 60 bis 63, 74 bis 75 und 94 oder der übrigen in § 69 genannten Bundesgesetze und Verordnungen oder auf Grund der vorgenannten Vorschriften erlassene Verordnungen und Bescheide, oder besteht ein erhebliches Risiko einer solchen Verletzung, so hat die FMA, unbeschadet der Anwendung der §§ 96 und 99 die zuständigen Behörden des Herkunftsmitgliedstaates unverzüglich davon in Kenntnis zu setzen und die zuständigen Behörden des Herkunftsmitgliedstaates dazu aufzufordern, unverzüglich geeignete Maßnahmen zu setzen, damit das betroffene Kreditinstitut den rechtswidrigen Zustand beendet oder dem Risiko einer Rechtsverletzung entgegen gewirkt wird.
 (1a) Ist die FMA der Auffassung, dass die zuständige Behörde des Herkunftsmitgliedstaates ihren Verpflichtungen gemäß Abs. 1 nicht nachgekommen ist oder nicht nachkommen wird, so kann sie gemäß Art. 19 der Verordnung (EU) Nr. 1093/2010 die EBA mit der Angelegenheit befassen.
 (2) Verletzt das Finanzinstitut gemäß Abs. 1 trotz der vom Herkunftmitgliedstaat gesetzten oder zu setzenden Maßnahmen weiter die im Abs. 1 genannten Bestimmungen, so hat die FMA unter gleichzeitiger Verständigung der zuständigen Behörden des Herkunftmitgliedstaates, der Europäischen Kommission und der EBA
 - 1. den verantwortlichen Leitern der Zweigstelle des Finanzinstitutes unter Androhung einer Zwangstrafe aufzutragen, den rechtmäßigen Zustand auf Ebene der Zweigstelle binnen jener Frist herzustellen, die im Hinblick auf die Umstände des Falles angemessen sind; dabei kann die FMA von den verantwortlichen Leitern der Zweigstelle auch die Vorlage eines Planes für die Herstellung des rechtmäßigen Zustandes auf Ebene der Zweigstelle verlangen und eine Frist für die Durchführung dieses Plans setzen, sowie gegebenenfalls Nachbesserungen hinsichtlich seines Geltungsbereichs und Zeitrahmens verlangen;
@@ -836,7 +836,7 @@ Rechtsgeschäfte direkt oder indirekt nur auf Grund eines einstimmigen Beschluss
 (5) Werden entgegen Abs. 1, 3 und 4 Organgeschäfte geschlossen, so sind gewährte Kredite und Vorschüsse ohne Rücksicht auf entgegenstehende Vereinbarungen unverzüglich zurückzuzahlen, wenn nicht der einstimmige Beschluß der Geschäftsleiter und die Zustimmung des Aufsichtsrates oder sonst nach Gesetz oder Satzung zuständigen Aufsichtsorganes nachträglich erfolgt. Die Geschäftsleiter und die Mitglieder des Aufsichtsrates oder des sonst nach Gesetz oder Satzung zuständigen Aufsichtsorganes haften persönlich als Gesamtschuldner für die Rückzahlung der Kredite oder Vorschüsse, wenn diese entgegen den Vorschriften der Abs. 1, 3 und 4 mit ihrem Wissen und ohne ihren Widerspruch gewährt werden. Bei einer Schädigung des Kreditinstitutes aus anderen entgegen den Vorschriften der Abs. 1, 3 und 4 mit ihrem Wissen und ohne ihren Widerspruch abgeschlossenen Rechtsgeschäften haften die genannten Personen ebenfalls zur gesamten Hand, wenn nicht der einstimmige Beschluß der Geschäftsleiter und die Zustimmung des Aufsichtsrates oder sonst nach Gesetz oder Satzung zuständigen Aufsichtsorganes nachträglich erfolgt.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40171366","since":"2015-07-20","amended_by":"BGBl. I Nr. 68/2015"} -->
+<!-- {"label":"§ 28a","id":"NOR40195804","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Besondere Vorschriften für Organe von Kreditinstituten**
 § 28a. (1) Geschäftsleiter (§ 2 Z 1) dürfen frühestens nach Ablauf einer Periode von zwei Jahren nach Beendigung ihrer Funktion als Geschäftsleiter eine Tätigkeit als Vorsitzender des Aufsichtsrates innerhalb desselben Unternehmens aufnehmen, in dem sie zuvor als Geschäftsleiter tätig waren.
@@ -863,6 +863,7 @@ Rechtsgeschäfte direkt oder indirekt nur auf Grund eines einstimmigen Beschluss
   - c) bei Unternehmen, an denen das Kreditinstitut eine qualifizierte Beteiligung gemäß Art. 4 Abs. 1 Nummer 36 der Verordnung (EU) Nr. 575/2013 hält
 als nur eine Tätigkeit. Tätigkeiten in geschäftsführender Funktion oder als Mitglied eines Aufsichtsrates bei Organisationen, die nicht überwiegend gewerbliche Ziele verfolgen, oder Tätigkeiten als Mitglied eines Aufsichtsrates bei einem Kreditinstitut als Vertreter der Republik Österreich sind bei der Berechnung nicht miteinzubeziehen. Die FMA kann auf Antrag eine Überschreitung dieser Begrenzung um eine Tätigkeit als Mitglied eines Aufsichtsrates genehmigen. Die FMA hat die EBA über derartige Genehmigungen regelmäßig zu informieren.
 (6) Das Kreditinstitut hat über angemessene personelle und finanzielle Ressourcen zu verfügen, um die Einschulung der Geschäftsleiter und Mitglieder des Aufsichtsrates oder des sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgans in ihr Amt zu erleichtern und deren laufende Schulung sicherzustellen.
+(7) Die FMA hat die Angaben, die gemäß Art. 435 Abs. 2 lit. c der Verordnung (EU) Nr. 575/2013 veröffentlicht werden, zu erheben und diese zu nutzen, um die Methoden zur Förderung der Diversität zu vergleichen. Die FMA hat diese Informationen der EBA zur Verfügung zu stellen.
 
 ## § 28b
 <!-- {"label":"§ 28b","id":"NOR40174434","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
@@ -948,7 +949,7 @@ Erfüllen mehrere nachgeordnete Institute die Voraussetzungen der Z 1 oder 2 und
 - 15. Leverage (Teil 7 der Verordnung (EU) Nr. 575/2013).
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40189854","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 30a","id":"NOR40195806","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Kreditinstitute-Verbund**
 § 30a. (1) Kreditinstitute mit Sitz im Inland, die einem Kreditinstitut mit Sitz im Inland als Zentralorganisation ständig zugeordnet sind, können gemeinsam mit der Zentralorganisation einen Kreditinstitute-Verbund bilden, wenn
@@ -962,7 +963,7 @@ Der Kreditinstitute-Verbund entsteht durch Abschluss eines Vertrags zwischen der
 (5a) Der Austritt eines Mitglieds des Kreditinstitute-Verbundes aus dem Kreditinstitute-Verbund darf nur unter Einhaltung der ordentlichen Kündigungsfristen gemäß den vertraglichen Vereinbarungen zwischen der Zentralorganisation und den zugeordneten Kreditinstituten erfolgen und bedarf der Bewilligung der FMA; antragsberechtigt ist das austretende zugeordnete Kreditinstitut innerhalb eines Jahres vor dem Zeitpunkt des geplanten Austritts. Die Bewilligung ist zu erteilen, wenn die Einhaltung der Aufsichtsanforderungen gemäß Abs. 7 durch den Kreditinstitute-Verbund auch nach dem Zeitpunkt des Austritts des zugeordneten Kreditinstitutes sichergestellt ist. Die FMA kann die Zentralorganisation auffordern, binnen angemessener Frist alle Unterlagen vorzulegen, die sie im Rahmen des Bewilligungsverfahrens als Grundlage für ihre Entscheidung benötigt. Wird der Zentralorganisation durch ein zugeordnetes Kreditinstitut unter Einhaltung der ordentlichen Kündigungsfristen gemäß den vertraglichen Vereinbarungen zwischen der Zentralorganisation und den zugeordneten Kreditinstituten die Absicht eines Austritts angezeigt, so hat die Zentralorganisation im Rahmen der ihr nach diesem Bundesgesetz und der Verordnung (EU) Nr. 575/2013 zugewiesenen Aufgaben alle geeigneten Maßnahmen zu setzen, damit die Einhaltung der Aufsichtsanforderungen gemäß Abs. 7 durch den Kreditinstitute-Verbund zum Zeitpunkt des geplanten Austritts auch ohne das austretende zugeordnete Kreditinstitut sichergestellt ist.
 (6) Auf die zugeordneten Kreditinstitute finden die Bestimmungen der §§ 4 Abs. 3 Z 3 und 4, 5 Abs. 1 Z 5, 10, 16, 23 bis 24a, 39 Abs. 2, 39a, 69 Abs. 3 und § 70 Abs. 4a bis 4d und die Teile 2 bis 4, sowie die Teile 5 bis 8 der Verordnung (EU) Nr. 575/2013 keine Anwendung. Die zugeordneten Kreditinstitute haben im verbleibenden Anwendungsbereich dieses Bundesgesetzes und der Verordnung (EU) Nr. 575/2013 vorrangig die Interessen des Kreditinstitute-Verbundes zu wahren. Für die Zwecke des Art. 405 Abs. 2 der Verordnung (EU) Nr. 575/2013 gelten die Zentralorganisation als EWR-Mutterkreditinstitut und die zugeordneten Kreditinstitute als nachgeordnete Institute. Die zugeordneten Kreditinstitute sind von jenen Anzeige- und Meldepflichten (§§ 73 bis 75) befreit, die ausschließlich der Überwachung dieser Bestimmungen dienen. Abweichend von den sonstigen Bestimmungen dieses Absatzes sind § 69 Abs. 3 und die zur Überwachung dieser Bestimmung erforderlichen Meldebestimmungen gemäß § 74 auf zugeordnete Kreditinstitute, die Bausparkassen gemäß § 1 Abs. 1 BSpG sind, anzuwenden.
 (7) Der Kreditinstitute-Verbund hat die Bestimmungen von § 39a und die Teile 2 bis 4, sowie die Teile 5 bis 8 der Verordnung (EU) Nr. 575/2013 auf Grundlage der konsolidierten Finanzlage zu erfüllen. Die Zentralorganisation hat hierzu einen Konzernabschluss (§ 59, § 59a) aufzustellen. Die für übergeordnete Kreditinstitute und Kreditinstitutsgruppen geltenden Anzeige- und Meldepflichten (§§ 73 bis 75) sowie die Meldungen gemäß § 4a BaSAG hat die Zentralorganisation für den Kreditinstitute-Verbund zu erfüllen. Für Zwecke der §§ 38, 39, 42, 69 Abs. 3 und 93a dieses Bundesgesetzes sowie § 2 Abs. 3 Eigenkapitalersatz-Gesetz – EKEG, BGBl. I Nr. 92/2003, und für die Verwendung von Daten (§ 4 Z 8 DSG 2000) gilt der Kreditinstitute-Verbund als ein Kreditinstitut.
-(8) Für die Zwecke der Vollkonsolidierung ist die Zentralorganisation als übergeordnetes Institut und jedes zugeordnete Kreditinstitut sowie jeder einbringende Rechtsträger gemäß § 92 Abs. 9 dieses Bundesgesetzes oder § 8a Abs. 10 KWG, der gemäß § 92 Abs. 9 dieses Bundesgesetzes oder § 8a Abs. 10 KWG mit seinem gesamten Vermögen für ein zugeordnetes Kreditinstitut haftet, einer einheitlichen Leitung mit dem zugeordneten Kreditinstitut unterliegt und dessen Tätigkeit auf die Anteilsverwaltung beschränkt ist, als nachgeordnetes Institut zu behandeln. Hierbei sind Anteilsrechte an zugeordneten Kreditinstituten und einbringenden Rechtsträgern, die nicht von der Zentralorganisation oder einem zugeordneten Kreditinstitut gehalten werden, weder als Fremdanteile noch als Anteile anderer Gesellschafter gemäß § 259 Abs. 1 UGB zu behandeln, sofern die zugeordneten Kreditinstitute direkt oder indirekt über die Mehrheit der stimmberechtigten Anteile an der Zentralorganisation verfügen. Bei der Berechnung der Mehrheit der stimmberechtigten Anteile haben Maßnahmen gemäß § 1 Finanzmarktstabilitätsgesetz unberücksichtigt zu bleiben. Die in den konsolidierten Abschluss einzubeziehenden Posten „Fonds für allgemeine Bankrisiken“, „Gezeichnetes Kapital“, „Kapitalrücklagen“, „Gewinnrücklagen“, „Haftrücklage“ und „Bilanzgewinn/Bilanzverlust“ sind unbeschadet des § 254 UGB die addierten Beträge der jeweiligen Posten sämtlicher im ersten Satz dieses Absatzes bezeichneter Unternehmen.
+(8) Für die Zwecke der Vollkonsolidierung ist die Zentralorganisation als übergeordnetes Institut und jedes zugeordnete Kreditinstitut sowie jeder einbringende Rechtsträger gemäß § 92 Abs. 9 dieses Bundesgesetzes oder § 8a Abs. 10 KWG, der gemäß § 92 Abs. 9 dieses Bundesgesetzes oder § 8a Abs. 10 KWG mit seinem gesamten Vermögen für ein zugeordnetes Kreditinstitut haftet, einer einheitlichen Leitung mit dem zugeordneten Kreditinstitut unterliegt und dessen Tätigkeit auf die Anteilsverwaltung beschränkt ist, als nachgeordnetes Institut zu behandeln. Hierbei sind Anteilsrechte an zugeordneten Kreditinstituten und einbringenden Rechtsträgern, die nicht von der Zentralorganisation oder einem zugeordneten Kreditinstitut gehalten werden, weder als Fremdanteile noch als Anteile anderer Gesellschafter gemäß § 259 Abs. 1 UGB zu behandeln. Die in den konsolidierten Abschluss einzubeziehenden Posten „Fonds für allgemeine Bankrisiken“, „Gezeichnetes Kapital“, „Kapitalrücklagen“, „Gewinnrücklagen“, „Haftrücklage“ und „Bilanzgewinn/Bilanzverlust“ sind unbeschadet des § 254 UGB die addierten Beträge der jeweiligen Posten sämtlicher im ersten Satz dieses Absatzes bezeichneter Unternehmen.
 (9) Für Zwecke der Bemessung der Kosten der Finanzmarktaufsicht gilt der Kreditinstitute-Verbund als ein Kreditinstitut, kostenpflichtig ist die Zentralorganisation. Die Zentralorganisation hat die Kosten der Bankenaufsicht nach dem Berechnungsschlüssel des § 69a Abs. 2 auf die zugeordneten Kreditinstitute aufzuteilen und zu verrechnen.
 (10) Die Zentralorganisation ist für die Einhaltung der Bestimmungen dieses Bundesgesetzes und der Verordnung (EU) Nr. 575/2013, die für den Kreditinstitute-Verbund gelten, verantwortlich und hat im Rahmen dieser Verpflichtung insbesondere die Solvenz und Liquidität des Kreditinstitute-Verbundes sicherzustellen und auf der Grundlage konsolidierter Abschlüsse der Zentralorganisation sowie der zugeordneten Kreditinstitute zu überwachen. Die Zentralorganisation hat sicherzustellen, dass die Geschäftsleiter der zugeordneten Kreditinstitute die Anforderungen gemäß § 4 Abs. 3 Z 6 erfüllen und die Erfordernisse gemäß § 5 Abs. 1 Z 6 bis 13 vorliegen sowie, dass der Kreditinstitute-Verbund über Verwaltungs-, Rechnungs- und Kontrollverfahren für die Erfassung, Beurteilung, Steuerung und Überwachung der bankgeschäftlichen und bankbetrieblichen Risiken und der Vergütungspolitik und praktiken (§ 39 Abs. 2) verfügt. Die dafür erforderlichen Weisungsrechte gemäß Art. 10 Abs. 1 lit. c der Verordnung (EU) Nr. 575/2013 der Zentralorganisation sind durch Vertrag und Satzung zu begründen. Die zugeordneten Kreditinstitute gelten aufgrund dieser Weisungsrechte im Verhältnis zur Zentralorganisation nicht als Tochterunternehmen für Zwecke der §§ 51 Abs. 2, 65 Abs. 5 letzter Satz und 66 AktG. Die Zentralorganisation gilt aufgrund dieser Weisungsrechte nicht als Mutterunternehmen der zugeordneten Kreditinstitute für Zwecke des § 66a AktG. Dem Weisungsrecht der Zentralorganisation kann jedoch § 70 Abs. 1 oder § 84 Abs. 1 AktG nicht entgegenhalten werden. Die Geschäftsleiter der zugeordneten Kreditinstitute sind verpflichtet, den von der Zentralorganisation zur Erfüllung der ihr nach diesem Bundesgesetz und der Verordnung (EU) Nr. 575/2013 zugewiesenen Aufgaben erteilten Weisungen unverzüglich Folge zu leisten. Die Geschäftsleiter der Zentralorganisation sind bei der Erfüllung der ihnen nach diesem Bundesgesetz und der Verordnung (EU) Nr. 575/2013 zugewiesenen Aufgaben an keine Weisungen gebunden.
 (11) Der Kreditinstitute-Verbund ist berechtigt, seine Tätigkeiten in den Mitgliedstaaten über eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs durch die Zentralorganisation oder durch einzelne zugeordnete Kreditinstitute auszuüben, soweit die Tätigkeiten von den Konzessionen der Zentralorganisation oder der betreffenden zugeordneten Institute gedeckt sind. Die Anzeigen gemäß § 10 Abs. 2, 5 und 6 obliegen der Zentralorganisation, welche auch anzugeben hat, durch welche Kreditinstitute des Kreditinstitute-Verbundes die Tätigkeiten ausgeübt werden. § 16 ist auf den Kreditinstitute-Verbund anzuwenden.
@@ -1116,7 +1117,7 @@ Der Betrag ist unverzüglich nach Einlangen beim Empfängerinstitut am Verbrauch
 zu informieren, es sei denn, die FMA stimmt aus Gründen des Geschäftsgeheimnisses oder der Stabilität des Finanzsystems einer kürzeren Frist zu. Die Einleger erhalten die Möglichkeit, innerhalb einer Frist von drei Monaten nach Mitteilung der Verschmelzung oder der Umwandlung oder des ähnlichen Vorgangs ihre erstattungsfähigen Einlagen einschließlich aller aufgelaufenen Zinsen und Vorteile, soweit sie über die Deckungssumme gemäß § 7 Abs. 1 Z 5 ESAEG hinausgehen, höchstens jedoch den Betrag zum Zeitpunkt des Vorgangs, abzuheben oder auf ein anderes Kreditinstitut zu übertragen. Das CRR-Kreditinstitut darf für diese Abhebung oder Übertragung kein Entgelt einheben.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40174424","since":"2016-01-01","amended_by":"BGBl. I Nr. 116/2015"} -->
+<!-- {"label":"§ 38","id":"NOR40195807","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **IX. Bankgeheimnis**
 § 38. (1) Kreditinstitute, ihre Gesellschafter, Organmitglieder, Beschäftigte sowie sonst für Kreditinstitute tätige Personen dürfen Geheimnisse, die ihnen ausschließlich auf Grund der Geschäftsverbindungen mit Kunden oder auf Grund des § 75 Abs. 3 anvertraut oder zugänglich gemacht worden sind, nicht offenbaren oder verwerten (Bankgeheimnis). Werden Organen von Behörden sowie der Oesterreichischen Nationalbank bei ihrer dienstlichen Tätigkeit Tatsachen bekannt, die dem Bankgeheimnis unterliegen, so haben sie das Bankgeheimnis als Amtsgeheimnis zu wahren, von dem sie nur in den Fällen des Abs. 2 entbunden werden dürfen. Die Geheimhaltungsverpflichtung gilt zeitlich unbegrenzt.
@@ -1137,6 +1138,7 @@ zu informieren, es sei denn, die FMA stimmt aus Gründen des Geschäftsgeheimnis
 (3) Ein Kreditinstitut kann sich auf das Bankgeheimnis insoweit nicht berufen, als die Offenbarung des Geheimnisses zur Feststellung seiner eigenen Abgabepflicht erforderlich ist.
 (4) Die Bestimmungen der Abs. 1 bis 3 gelten auch für Finanzinstitute und Unternehmen der Vertragsversicherung bezüglich § 75 Abs. 3 und für Sicherungseinrichtungen, ausgenommen die gemäß den §§ 93 bis 93b erforderliche Zusammenarbeit mit anderen Sicherungssystemen sowie Einlagensicherungseinrichtungen und Anlegerentschädigungssystemen.
 (5) (Verfassungsbestimmung) Die Abs. 1 bis 4 können vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Abgeordneten und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen abgeändert werden.
+(6) Ist für die Erbringung von Bankgeschäften mit dem Kunden die Verwendung von Fernkommunikationsmitteln vereinbart, so kann das Schriftlichkeitserfordernis für die Entbindung vom Bankgeheimnis durch den Kunden gemäß Abs. 2 Z 5 abweichend von § 886 ABGB durch die starke Kundenauthentifizierung gemäß § 3 Z 28 ZaDiG erfüllt werden.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40189825","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
@@ -1508,7 +1510,7 @@ An der Spitze der Risikomanagementabteilung steht eine Führungskraft, die eigen
 je geprüftem Kreditinstitut. Bei Vorsatz ist die Ersatzpflicht unbegrenzt. Im Übrigen ist für die Ersatzpflicht von Bankprüfern § 275 Abs. 2 UGB anzuwenden.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40189829","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 63","id":"NOR40195811","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 § 63. (1) Die Bestellung von Bankprüfern mit Ausnahme von solchen, die Prüfungsorgane gesetzlich zuständiger Prüfungseinrichtungen sind, hat vor Beginn des zu prüfenden Geschäftsjahres zu erfolgen und ist der FMA unverzüglich schriftlich anzuzeigen; wenn eine Wirtschaftsprüfungsgesellschaft zum Bankprüfer bestellt ist, so sind in der Anzeige auch die nach § 88 Abs. 7 WTBG für den Prüfungsauftrag namhaft gemachten natürlichen Personen anzugeben. Jede Änderung dieser Personen ist der FMA unverzüglich anzuzeigen. Die FMA kann gegen die Bestellung eines Bankprüfers oder gegen eine bestimmte nach § 88 Abs. 7 WTBG namhaft gemachte natürliche Person Widerspruch im Sinne des § 270 Abs. 3 UGB erheben, wenn der begründete Verdacht des Vorliegens eines Ausschließungsgrundes gemäß § 61 Abs. 2 oder einer sonstigen Befangenheit besteht; soweit die Bestellung anzeigepflichtig war, hat der Widerspruch innerhalb eines Monats zu erfolgen. Über den Widerspruch hat das Gericht unter Berücksichtigung der Ausschließungsgründe zu entscheiden; bis zur rechtskräftigen gerichtlichen Entscheidung darf der Bankprüfer oder die nach § 88 Abs. 7 WTBG namhaft gemachte natürliche Person weder Prüfungshandlungen vornehmen noch dürfen diesen dem Bankgeheimnis unterliegende Auskünfte durch das Kreditinstitut erteilt werden.
 (Anm.: Abs. 1a und 1b aufgehoben durch BGBl. I Nr. 33/2005)
@@ -1549,7 +1551,7 @@ erkennen lassen, hat er begründete Zweifel an der Richtigkeit von Unterlagen od
 (5) Das Ergebnis der Prüfung gemäß Abs. 4 und Abs. 4a ist in einer Anlage zum Prüfungsbericht über den Jahresabschluss (bankaufsichtlicher Prüfungsbericht) darzustellen, wobei das Ergebnis der Prüfung gemäß Abs. 4a auch in einer gesonderten Anlage zum Prüfungsbericht dargestellt werden kann. Die Prüfung gemäß Abs. 4 Z 1 bis 12 umfasst die Organisationsstruktur und die Verwaltungs-, Rechnungs- und Kontrollverfahren (§ 39 Abs. 2), die die Geschäftsleiter im Hinblick auf die in Abs. 4 Z 1 bis 12 angeführten Bestimmungen eingerichtet haben. Das Ergebnis der Prüfung gemäß Abs. 4 Z 1 und 2 sowie Abs. 4a ist mit einer positiven Zusicherung, das Ergebnis der Prüfung gemäß Abs. 4 Z 3 bis 12 zumindest mit einer negativen Zusicherung zu verbinden. Abweichend davon ist das Ergebnis der Prüfung gemäß Abs. 4 Z 1 und 2 bei Kreditinstituten,
 - 1. die Mitglied eines Kreditinstitute-Verbundes gemäß § 30a dieses Bundesgesetzes oder eines institutsbezogenen Sicherungssystems gemäß Art. 113 Abs. 7 der Verordnung (EU) Nr. 575/2013 sind, und
 - 2. deren Bilanzsumme eine Milliarde Euro nicht übersteigt und
-- 3. die keine übertragbaren Wertpapiere ausgegeben haben, die zum Handel an einem geregelten Markt gemäß § 1 Abs. 2 Börsegesetz zugelassen sind,
+- 3. die keine übertragbaren Wertpapiere ausgegeben haben, die zum Handel an einem geregelten Markt gemäß § 1 Z 2 BörseG 2018 zugelassen sind,
 zumindest mit einer negativen Zusicherung zu verbinden. Zu Abs. 4 Z 13 und 14 hat der Bankprüfer wesentliche Wahrnehmungen zu berichten, die er im Rahmen seiner Tätigkeit festgestellt hat, auch wenn diese zu keiner Berichtspflicht nach Abs. 3 führen. Diese Anlage ist mit dem Prüfungsbericht über den Jahresabschluss den Geschäftsleitern und den nach Gesetz oder Satzung bestehenden Aufsichtsorganen der Kreditinstitute so zeitgerecht zu übermitteln, dass die Vorlagefrist des § 44 Abs. 1 eingehalten werden kann. Die FMA hat Form und Gliederung dieser Anlage sowie der in Abs. 7 genannten Anlage durch Verordnung festzusetzen.
 (6) Die Angaben gemäß § 44 Abs. 4 sind auch von Zweigstellen von Kreditinstituten gemäß § 9 Abs. 1 und Finanzinstituten gemäß § 11 Abs. 1 und § 13 Abs. 1, die Tätigkeiten gemäß § 1 Abs. 1 Z 2 bis 8, 11 und 15 bis 17 in Österreich erbringen, prüfen zu lassen. Die Prüfung hat zu umfassen:
 - 1. Die Richtigkeit und Übereinstimmung mit dem Jahresabschluss (§ 44 Abs. 3);
@@ -1726,7 +1728,7 @@ zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktio
 - 2. und dass im Kostenbescheid lediglich über die Festsetzung des Pauschalbetrags gemäß diesem Absatz abzusprechen ist, sofern nicht positive oder negative Differenzbeträge auf Grund von Zahlungsverzug oder Überzahlung des Kostenpflichtigen zu berücksichtigen sind.
 
 ## § 69b
-<!-- {"label":"§ 69b","id":"NOR40163731","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
+<!-- {"label":"§ 69b","id":"NOR40195813","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Veröffentlichungspflichten der FMA**
 § 69b. (1) Die FMA hat im Internet folgende allgemeine Informationen zu veröffentlichen und laufend zu aktualisieren:
@@ -1738,7 +1740,7 @@ zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktio
 - 6. allgemeine Kriterien und Methoden zur Überprüfung der Einhaltung der Anforderungen bei Verbriefungen gemäß Art. 405 bis 409 der Verordnung (EU) Nr. 575/2013;
 - 7. unter Wahrung der Amtsverschwiegenheit eine zusammenfassende Beschreibung der Ergebnisse der aufsichtlichen Überprüfung und eine Beschreibung der bei Verstößen gegen Art. 405 bis 409 der Verordnung (EU) Nr. 575/2013 verhängten Maßnahmen in Form eines jährlichen Berichts bis spätestens 31. März des Folgejahres; eine laufende unterjährige Aktualisierung hat nicht zu erfolgen;
 - 8. eine Liste der Globalen Systemrelevanten Institute und sonstigen Systemrelevanten Institute mit Sitz im Inland unter Berücksichtigung der jeweils zugeordneten Unterkategorie.
-(2) Wird die Bewilligung für eine Freistellung gemäß Art. 6 Abs. 3 oder Art. 8 Abs. 1 der Verordnung (EU) Nr. 575/2013 erteilt, hat die FMA im Internet folgende allgemeine Informationen zu veröffentlichen und laufend zu aktualisieren:
+(2) Wird die Bewilligung für eine Freistellung gemäß Art. 7 Abs. 3 oder Art. 9 Abs. 1 der Verordnung (EU) Nr. 575/2013 erteilt, hat die FMA im Internet folgende allgemeine Informationen zu veröffentlichen und laufend zu aktualisieren:
 - 1. die Kriterien, nach denen festgestellt wird, dass ein substanzielles praktisches oder rechtliches Hindernis für die unverzügliche Übertragung von Eigenmitteln oder Begleichung von Verbindlichkeiten weder vorhanden noch abzusehen ist;
 - 2. die Anzahl der Mutterinstitute, zu deren Gunsten das Ermessen gemäß Art. 6 Abs. 3 oder Art. 8 Abs. 1 der Verordnung (EU) Nr. 575/2013 ausgeübt wird, sowie die Anzahl der Institute, die über Tochterunternehmen in einem Drittland verfügen;
 - 3. die aggregierten Daten:
@@ -3036,6 +3038,12 @@ Haben die zuständigen Behörden eines Mitgliedstaats eine mit diesem Absatz ver
 § 103t. (1) Die Kreditinstitute und ihre jeweils für den Abschluss von Verträgen und Betriebsvereinbarungen zuständigen Organe haben darauf hinzuwirken, dass bis zum Inkrafttreten des BGBl. I Nr. 117/2015 abgeschlossene vertragliche Vereinbarungen, die den Anforderungen der Z 11 lit. b der Anlage zu § 39b nicht entsprechen, soweit rechtlich zulässig, auf Grundlage einer objektiv nachvollziehbaren rechtskundigen Begutachtung der Rechtslage und unter Berücksichtigung der konkreten Erfolgsaussichten angepasst werden.
 (2) § 37a in der Fassung des BGBl. I Nr. 117/2015 ist von den Mitgliedsinstituten gemäß § 7 Abs. 1 Z 21 ESAEG ehestmöglich, jedoch spätestens ab dem 1. Jänner 2016 anzuwenden.
 
+## § 103u
+<!-- {"label":"§ 103u","id":"NOR40195824","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+
+§ 103u. Nach Kundmachung des Bundesgesetzes BGBl. I Nr. 107/2017 gelten folgende Übergangsbestimmungen:
+Zu § 1 Abs. 1 Z 7a: Soweit – ohne Konzessionspflicht gemäß § 4 – der Handel auf eigene oder fremde Rechnung mit Finanzinstrumenten gemäß § 1 Abs. 1 Z 6 lit. e bis g und j Wertpapieraufsichtsgesetz 2007 – WAG 2007, BGBl. I Nr. 60/2007, vor dem Zeitpunkt des Inkrafttretens dieses nunmehrigen Bundesgesetzes durch Personen gemäß § 2 Abs. 1 Z 11 und 13 WAG 2007 durchgeführt wurde, gilt für solche Personen die Konzession zum Handel auf eigene oder fremde Rechnung mit Finanzinstrumenten gemäß § 1 Z 7 lit. e bis g und j WAG 2018, als zu diesem Zeitpunkt vorläufig erteilt, wenn sie bis zum 2.7.2018 einen vollständigen, bewilligungsfähigen Antrag auf Konzession zur Durchführung der von ihnen durchgeführten Geschäfte gestellt haben und die Konzession danach auch erteilt wird. Anträge gemäß § 4 sind ab Kundmachung des Bundesgesetzes BGBl. I Nr. 107/2017 zulässig.
+
 ## § 104
 <!-- {"label":"§ 104","id":"NOR12052478","since":"1994-01-01"} -->
 
@@ -3064,7 +3072,7 @@ Haben die zuständigen Behörden eines Mitgliedstaats eine mit diesem Absatz ver
 (14) Soweit in diesem Bundesgesetz auf die Verordnung (EU) Nr. 468/2014 verwiesen wird, so ist, sofern nichts Anderes angeordnet ist, die Verordnung (EU) Nr. 468/2014 zur Errichtung eines Rahmenwerks für die Zusammenarbeit zwischen der Europäischen Zentralbank und den nationalen zuständigen Behörden und den nationalen benannten Behörden innerhalb des einheitlichen Aufsichtsmechanismus (SSM-Rahmenverordnung), ABl. Nr. L 141 vom 14.5.2014 S. 1, anzuwenden.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40095330","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 106","id":"NOR40195819","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Außerkrafttreten**
 § 106. (1) Mit dem Inkrafttreten dieses Bundesgesetzes treten außer Kraft:
@@ -3091,9 +3099,10 @@ Haben die zuständigen Behörden eines Mitgliedstaats eine mit diesem Absatz ver
 - 21. die Sammelwertberichtigungsverordnung, BGBl. Nr. 565/1986;
 - 22. die Mündelsicherheitsverordnung, BGBl. Nr. 685/1977.
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
+(3) § 99b, § 99d Abs. 5 und § 103 Z 9a in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit Ablauf des 2. Jänner 2018 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40189838","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 107","id":"NOR40195820","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3202,30 +3211,36 @@ Haben die zuständigen Behörden eines Mitgliedstaats eine mit diesem Absatz ver
 (92) § 43 Abs. 1, § 60a, § 61 Abs. 3, § 62 Z 6a, § 63 Abs. 8 sowie § 63b Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 treten mit 17. Juni 2016 in Kraft und sind erstmals auf die Abschlussprüfung von Geschäftsjahren anzuwenden, die nach dem 16. Juni 2016 beginnen. § 57 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 tritt mit 15. August 2015 in Kraft. § 63a Abs. 4 und § 103u in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 treten mit 17. Juni 2016 in Kraft.
 (93) § 40b Abs. 1 Z 1 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 tritt mit 1. Juli 2016 in Kraft.
 (94) Das Inhaltsverzeichnis hinsichtlich des X. Abschnitts samt Überschrift, § 3 Abs. 1 Z 3 und Abs. 9, § 11 Abs. 5 Z 2, § 13 Abs. 4 Z 2 und Abs. 5 Z 2, § 15 Abs. 1 und 5, § 17 Abs. 4, § 20b Abs. 1 Z 5, § 30a Abs. 7, § 31 Abs. 1, 3 und 5, § 32 Abs. 4, die Überschrift des X. Abschnitts, § 41, § 42 Abs. 4 Z 3, § 63 Abs. 4 Z 3, § 79 Abs. 3 Z 4 bis 6 und Abs. 4a, § 95 Abs. 1 und 1a, § 105 Abs. 7 und § 108 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit 1. Jänner 2017 in Kraft. § 98 Abs. 5b und 5c und § 99 Abs. 1 Z 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, frühestens jedoch mit 1. Jänner 2017 in Kraft. Das Inhaltsverzeichnis hinsichtlich des § 39e, sowie § 3 Abs. 7 lit. c, § 39e samt Überschrift und § 74 Abs. 6 Z 3 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit 31. Dezember 2016 in Kraft. Das Inhaltsverzeichnis hinsichtlich der §§ 40 bis 40d, § 2 Z 72 bis 75, § 40 bis § 40d samt Überschriften, § 78 Abs. 8 und 9, § 98 Abs. 5a Z 3, § 99 Abs. 1 Z 9 und 19 und Abs. 2 sowie § 108 Z 3 und 3a treten mit Ablauf des 31. Dezember 2016 außer Kraft.
+(Anm.: Abs. 95 wurde nicht vergeben)
+(96) § 1 Abs. 1 Z 7a, § 1 Abs. 3, § 2 Z 29, § 3 Abs. 1 Z 5, § 3 Abs. 3 Z 6, § 3 Abs. 4a Z 2 und Abs. 7 lit. d, § 9 Abs. 7, § 20 Abs. 3, § 20 Abs. 7, § 29, § 39 Abs. 5, § 39c Abs. 1, § 39d Abs. 1, § 63 Abs. 4 Z 9, § 63 Abs. 6 Z 2, § 63a Abs. 4, § 96, § 98 Abs. 1, 1a, 2, 3, 4, 5, 5a Z 2, 5b, 5c, § 99 Abs. 1, § 99d Abs. 1 und 2, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40189839","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 108","id":"NOR40195821","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 § 108. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. Hinsichtlich des § 78 Abs. 1 bis 3 die Bundesregierung;
 - 2. hinsichtlich des § 82 Abs. 1 und 4, § 83 bis § 91 sowie § 100 und § 101 der Bundesminister für Justiz;
 (Anm.: Z 3 und 3a aufgehoben durch Art. 4 Z 59, BGBl. I Nr. 118/2016)
-- 4. hinsichtlich des § 2 Z 1 bis 4 sowie Z 11 und 12, § 5 Abs. 2, § 6 Abs. 4 und 5, § 7 Abs. 2, § 20 Abs. 4 Z 3, § 21 Abs. 2 und 3, § 23 Abs. 10a, § 38 Abs. 1 und 2, § 43, § 44 Abs. 1, § 63 Abs. 2 letzter Satz und Abs. 3, § 66 bis § 68, § 92 Abs. 4 und 9, § 94, § 102 sowie § 103 Z 20 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz;
+- 4. hinsichtlich des § 2 Z 1 bis 4 sowie Z 11 und 12, § 5 Abs. 2, § 6 Abs. 4 und 5, § 7 Abs. 2, § 20 Abs. 5 Z 3, § 21 Abs. 2 und 3, § 23 Abs. 10a, § 38 Abs. 1 und 2, § 43, § 44 Abs. 1, § 63 Abs. 2 letzter Satz und Abs. 3, § 66 bis § 68, § 92 Abs. 4 und 9, § 94, § 102 sowie § 103 Z 20 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz;
 - 5. hinsichtlich § 1 Abs. 4 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit;
 - 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40189855","since":"2016-12-31"} -->
+<!-- {"label":"Art. 1","id":"NOR40195757","since":"2017-07-27"} -->
 
 **Artikel 1**
-**Umsetzung von Richtlinien der Europäischen Union**
-**(Anm.: aus BGBl. I Nr. 118/2016, zu den §§ 1, 2, 3, 9, 11, 13, 15, 16, 17, 20b, 22a, 23b, 23c, 23d, 27a, 30a, 31, 32, 39, 39a, 41, 42, 61, 63, 69a, 74, 78, 79, 95, 98, 99, 105, 108 und Anlage 5, BGBl. Nr. 532/1993)**
-Durch dieses Bundesgesetz werden
-- 1. die Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 05.06.2015 S. 73, umgesetzt und
-- 2. die erforderlichen Maßnahmen zur Durchsetzung der Verordnung (EU) 2015/847 über die Übermittlung von Angaben bei Geldtransfers und zur Aufhebung der Verordnung (EU) Nr. 1781/2006, ABl. Nr. L 141 vom 05.06.2015 S. 1, geschaffen.
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 107/2017, zu den §§ 1, 2, 3, 4, 9, 11, 13, 15, 17, 20, 28a, 29, 30a, 38, 39, 39c, 39d, 63, 63a, 69b, 96, 98, 99, 99d, 103 und 108, BGBl. Nr. 532/1993)**
+Mit diesem Bundesgesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
+- 1. die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116 und
+- 2. die delegierte Richtlinie (EU) 2017/593 zur Ergänzung der Richtlinie 2014/65/EU im Hinblick auf den Schutz der Finanzinstrumente und Gelder von Kunden, Produktüberwachungspflichten und Vorschriften für die Entrichtung beziehungsweise Gewährung oder Entgegennahme von Gebühren, Provisionen oder anderen monetären oder nicht-monetären Vorteilen, ABl. Nr. L 87 S. 500.
+Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der Europäischen Union:
+- 1. der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1,
+- 2. der delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1, und
+- 3. der delegierten Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90.
 
 ## Art. 6 § 1
 <!-- {"label":"Art. 6 § 1","id":"NOR12160752","since":"1999-03-27"} -->
