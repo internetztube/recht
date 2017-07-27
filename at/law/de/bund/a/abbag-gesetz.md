@@ -21,7 +21,7 @@ language_status: "official"
 (3) Soweit es für den Betrieb und eine angemessene Kapitalausstattung der Gesellschaft erforderlich ist, wird der Bundesminister für Finanzen ermächtigt, als Sacheinlage die Anteile, die der Bund an Abbaugesellschaften und Rechtsträgern gemäß § 1 Finanzmarktstabilitätsgesetz – FinStaG, BGBl. I Nr. 136/2008, hält oder die damit zusammenhängenden bestehenden Forderungen und Verbindlichkeiten oder eine Bareinlage in die Gesellschaft einzubringen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40185884","since":"2016-08-02","amended_by":"BGBl. I Nr. 69/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40195137","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Unternehmensgegenstand**
 § 2. (1) Der Unternehmensgegenstand der Gesellschaft besteht in
@@ -31,7 +31,7 @@ language_status: "official"
 - 1. der Erwerb und die Übernahme von Anteilen und Vermögensrechten an Abbaugesellschaften und Rechtsträgern gemäß § 1 FinStaG,
 - 2. das Ausüben von Eigentumsrechten sowie das Halten, die Verwaltung und Verwertung von Anteilen und Vermögensrechten an Abbaugesellschaften und Rechtsträgern gemäß § 1 FinStaG,
 - 3. die Veräußerung und Abgabe von Anteilen und Vermögensrechten an Abbaugesellschaften und Rechtsträgern gemäß § 1 FinStaG,
-- 4. die Erbringung von Dienstleistungen, die für eine bestmögliche Verwertung des Vermögens und die Liquidation einer Abbaugesellschaft erforderlich oder zur Wahrung der in § 1 FinStaG genannten öffentlichen Interessen geboten sind und
+- 4. die Erbringung von Dienstleistungen und das Ergreifen von Maßnahmen, die jeweils für eine bestmögliche Verwertung des Vermögens und die Liquidation einer Abbaugesellschaft erforderlich oder zur Wahrung der in § 1 FinStaG genannten öffentlichen Interessen geboten sind und
 - 5. das Ergreifen von Maßnahmen, durch die die Abwicklung einer Abbaugesellschaft oder eines Rechtsträgers nach § 1 FinStaG sichergestellt wird. Die Maßnahmen müssen erforderlich sein, um eine beträchtliche Störung im Wirtschaftsleben Österreichs zu beheben, das gesamtwirtschaftliche Gleichgewicht sicherzustellen oder die österreichische Volkswirtschaft zu schützen, und geeignet sein, wesentlich zur Herstellung nachhaltig geordneter Haushalte im Sinne der Vereinbarung zwischen dem Bund, den Ländern und den Gemeinden über einen Österreichischen Stabilitätspakt 2012 – ÖStP 2012, BGBl. I Nr. 30/2013, beizutragen.
 - 6. die Erbringung von Dienstleistungen und das Ergreifen von Maßnahmen, die zur Wahrung der in § 1 FinStaG genannten öffentlichen Interessen geboten sind.
 (3) Die genannten Aufgaben sind in die Satzung der Gesellschaft aufzunehmen. Die Gesellschaft hat diese Aufgaben unter Beachtung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit auszuüben.
@@ -40,6 +40,7 @@ language_status: "official"
 - 2. Abbaueinheiten gemäß § 83 des Sanierungs- und Abwicklungsgesetzes (BaSAG), BGBl. I Nr. 98/2014 und
 - 3. Abbaugesellschaften gemäß § 162 BaSAG.
 (5) Der Bund hat die Finanzierung des Verwaltungsaufwandes der Gesellschaft im Verhältnis seiner Anteile an der Gesellschaft sicherzustellen. Die Finanzierung von Maßnahmen gemäß Abs. 2 hat nach Maßgabe der gesetzlichen Ermächtigung oder Beauftragung durch den Bundesminister für Finanzen zu erfolgen.
+(6) Das Bankwesengesetz – BWG, BGBl. Nr. 532/1993, das Wertpapieraufsichtsgesetz 2018 – WAG 2018, BGBl. I Nr. 107/2017, und die Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, sind für die Erbringung von Dienstleistungen und das Ergreifen von Maßnahmen gemäß Abs. 2 sowie für den Abschluss damit im Zusammenhang stehender Hilfsgeschäfte der ABBAG nicht anzuwenden. Die ABBAG hat § 38 BWG mit der Maßgabe einzuhalten, dass § 38 Abs. 1 2. Satz BWG auch für Geheimnisse gilt, die aufgrund von Auskunftspflichten gemäß diesem Bundesgesetz und gemäß FinStaG dem Bund bekannt zu geben sind. Das Finanzmarkt-Geldwäschegesetz – FM-GwG, BGBl. I Nr. 118/2016 ist anzuwenden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40175656","since":"2015-07-01","amended_by":"BGBl. I Nr. 127/2015"} -->
@@ -61,6 +62,12 @@ language_status: "official"
 § 5. (1) Die zur Durchführung dieses Bundesgesetzes erforderlichen Rechtsgeschäfte, Schriften und Amtshandlungen sind von den bundesgesetzlich geregelten Abgaben, den Bundesverwaltungsabgaben sowie den im Gerichtsgebührengesetz – GGG, BGBl. Nr. 501/1984, geregelten Gerichts- und Justizverwaltungsgebühren befreit.
 (2) Der Bund und die Gesellschaft sind überdies von der Entrichtung der im GGG geregelten Gebühren in Verfahren vor den ordentlichen Gerichten befreit, die Angelegenheiten des Vollzugs dieses Bundesgesetzes zum Gegenstand haben.
 
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40195138","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+
+**Übergangsbestimmung**
+§ 5a. Bis zum Inkrafttreten Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017, ist das Wertpapieraufsichtsgesetzes 2007 – WAG 2007, BGBl. I Nr. 60/2007, für die Erbringung von Dienstleistungen und das Ergreifen von Maßnahmen gemäß Abs. 2 sowie für den Abschluss damit im Zusammenhang stehender Hilfsgeschäfte der ABBAG nicht anzuwenden.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40164137","since":"2014-08-01"} -->
 
@@ -72,3 +79,17 @@ language_status: "official"
 
 **Inkrafttreten**
 § 7. §§ 1, 2, 3 und 5 treten mit 1. Juli 2015 in Kraft.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40195139","since":"2017-07-27"} -->
+
+**Artikel 1**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 107/2017 zu den §§ 2 und 5a, BGBl. I Nr. 51/2014)**
+Mit diesem Bundesgesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
+- 1. die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116 und
+- 2. die delegierte Richtlinie (EU) 2017/593 zur Ergänzung der Richtlinie 2014/65/EU im Hinblick auf den Schutz der Finanzinstrumente und Gelder von Kunden, Produktüberwachungspflichten und Vorschriften für die Entrichtung beziehungsweise Gewährung oder Entgegennahme von Gebühren, Provisionen oder anderen monetären oder nicht-monetären Vorteilen, ABl. Nr. L 87 S. 500.
+Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der Europäischen Union:
+- 1. der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1,
+- 2. der delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1, und
+- 3. der delegierten Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90.
