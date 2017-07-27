@@ -2494,6 +2494,9 @@ Die Prüfung der Angemessenheit der Barabfindung ist nicht erforderlich, wenn si
 (35) § 84 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2015 tritt mit 1. Jänner 2016 in Kraft; § 255 tritt mit Ablauf des 31. Dezember 2015 außer Kraft.
 (36) § 92 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 tritt mit 17. Juni 2016 in Kraft; der zusätzliche Bericht (Z 2 erster Satz) ist erstmals über die Prüfung von Geschäftsjahren zu erstellen, die nach dem 16. Juni 2016 beginnen.
 (37) § 96 Abs. 1 bis 3 und § 104 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2017 treten mit 6. Dezember 2016 in Kraft und sind erstmalig auf Unterlagen für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2016 beginnen.
+(38) § 86 Abs. 7 bis 9, § 108 Abs. 1 und 2 sowie § 110 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2017 treten mit 1. Jänner 2018 in Kraft. § 86 Abs. 7 bis 9 ist auf Wahlen und Entsendungen in den Aufsichtsrat anzuwenden, die nach dem 31. Dezember 2017 erfolgen. Bestehende Aufsichtsratsmandate bleiben davon unberührt; das Mindestanteilsgebot ist bei einem Nachrücken von vor dem 1. Jänner 2018 gewählten oder entsandten Ersatzmitgliedern zu beachten.
+(38) § 66a in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2017 tritt mit 1. Jänner 2018 in Kraft.
+(39) § 3, § 95 Abs. 5, § 107 Abs. 3, § 148 Abs. 2a, § 221a Abs. 4, § 225 Abs. 2a und § 240 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft.
 
 ## § 266
 <!-- {"label":"§ 266","id":"NOR40109421","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
@@ -2527,8 +2530,14 @@ Die Prüfung der Angemessenheit der Barabfindung ist nicht erforderlich, wenn si
 
 **Artikel 1**
 **Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 69/2015, zu den §§ 3 und 10, BGBl. Nr. 98/1965)**
-Dieses Bundesgesetz dient dem Wirksamwerden der Verordnung (EU) Nr. 909/2014 zur Verbesserung der Wertpapierlieferungen und abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012, ABl. Nr. L 257 vom 28.08.2014 S. 1.
+**(Anm.: aus BGBl. I Nr. 107/2017, zu den §§ 3, 95, 107, 148, 221a, 225 und 240, BGBl. Nr. 98/1965)**
+Mit diesem Bundesgesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
+- 1. die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116 und
+- 2. die delegierte Richtlinie (EU) 2017/593 zur Ergänzung der Richtlinie 2014/65/EU im Hinblick auf den Schutz der Finanzinstrumente und Gelder von Kunden, Produktüberwachungspflichten und Vorschriften für die Entrichtung beziehungsweise Gewährung oder Entgegennahme von Gebühren, Provisionen oder anderen monetären oder nicht-monetären Vorteilen, ABl. Nr. L 87 S. 500.
+Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der Europäischen Union:
+- 1. der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1,
+- 2. der delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1, und
+- 3. der delegierten Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12160374","since":"1999-08-20"} -->

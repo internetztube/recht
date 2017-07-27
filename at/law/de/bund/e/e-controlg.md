@@ -13,7 +13,7 @@ language_status: "official"
 # Energie-Control-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40155174","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40195072","since":"2017-07-27","amended_by":"BGBl. I Nr. 108/2017"} -->
 
 **Verfassungsbestimmung**
 § 1. (1) (Verfassungsbestimmung) Die Erlassung, Aufhebung sowie die Vollziehung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich derer das B-VG etwas anderes bestimmt. Die in diesem Bundesgesetz geregelten Angelegenheiten können unmittelbar von den in diesen Vorschriften vorgesehenen Einrichtungen besorgt werden.
@@ -30,7 +30,7 @@ language_status: "official"
 (2) Sitz dieser Anstalt ist Wien. Ihr Wirkungsbereich erstreckt sich auf das gesamte Bundesgebiet. Sie ist berechtigt, das Bundeswappen zu führen. Sie ist ein Unternehmen im Sinn des Unternehmensgesetzbuches – UGB, dRGBl. S 219/1897, und ist im Firmenbuch beim Handelsgericht Wien zu protokollieren.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40155175","since":"2013-09-01","amended_by":"BGBl. I Nr. 174/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40195073","since":"2017-07-27","amended_by":"BGBl. I Nr. 108/2017"} -->
 
 **Begriffsbestimmungen**
 § 3. Im Sinne dieses Bundesgesetzes bezeichnet der Ausdruck
@@ -58,7 +58,7 @@ language_status: "official"
 - 9. Sicherstellung der Integrität und Transparenz des Energiegroßhandelsmarktes.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40155177","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40195074","since":"2017-07-27","amended_by":"BGBl. I Nr. 108/2017"} -->
 
 **Organe**
 § 5. (1) Organe der E-Control sind:
@@ -190,7 +190,7 @@ Im Fall der Z 2 und 3 ist unverzüglich für die Dauer der restlichen Funktionsp
 (7) Den Mitgliedern des Aufsichtsrates gebührt eine angemessene Vergütung aus Mitteln der E-Control, deren Höhe vom Bundesminister für Wirtschaft, Familie und Jugend festzusetzen ist.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40124046","since":"2011-03-03"} -->
+<!-- {"label":"§ 15","id":"NOR40195075","since":"2017-07-27","amended_by":"BGBl. I Nr. 108/2017"} -->
 
 **Aufgaben des Aufsichtsrates**
 § 15. (1) Der Aufsichtsrat überwacht die Geschäftsführung der E-Control.
@@ -246,7 +246,7 @@ Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 (7) Mitglieder der Regulierungskommission, des Vorstandes sowie unmittelbar mit zu beratenden Sachthemen befasste Bedienstete der Regulierungsbehörde sind berechtigt, an den Sitzungen des Regulierungsbeirates ohne Stimmrecht teilzunehmen. Sonstige Experten dürfen nach mehrheitlicher Zustimmung der Beiratsmitglieder beigezogen werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40133030","since":"2011-11-22","amended_by":"BGBl. I Nr. 107/2011"} -->
+<!-- {"label":"§ 20","id":"NOR40195076","since":"2017-07-27","amended_by":"BGBl. I Nr. 108/2017"} -->
 
 **Energiebeirat**
 § 20. (1) Zur Beratung des Bundesministers für Wirtschaft, Familie und Jugend und der E-Control in allgemeinen und grundsätzlichen Angelegenheiten der Energiepolitik sowie in Angelegenheiten der Förderpolitik und des Ökostroms ein Energiebeirat eingerichtet.
@@ -266,7 +266,7 @@ Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 (8) Bei den Beratungen über die Gewährung von Förderungen mittels Investitionszuschüssen gemäß ÖSG, Wärme- und Kälteleitungsausbaugesetz und KWK-Gesetz gemäß Abs. 2 Z 1 hat weiters je ein Vertreter der im Hauptausschuss des Nationalrates vertretenen parlamentarischen Klubs dem Beirat anzugehören. Auf diese Vertreter finden Abs. 3 bis 5 sinngemäß Anwendung.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40155184","since":"2013-09-01","amended_by":"BGBl. I Nr. 174/2013"} -->
+<!-- {"label":"§ 21","id":"NOR40195077","since":"2017-07-27","amended_by":"BGBl. I Nr. 108/2017"} -->
 
 **Aufgaben der Regulierungsbehörde**
 § 21. (1) (Verfassungsbestimmung) Die E-Control ist für die Besorgung der Aufgaben, die ihr durch dieses Bundesgesetz sowie insbesondere durch folgende Gesetze, die darauf basierenden Verordnungen sowie das EU-Recht übertragen sind, zuständig:
@@ -374,7 +374,7 @@ Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 § 25b. Im Ermittlungsverfahren zur Aufklärung des Verdachts des Missbrauchs einer Insider-Information (§ 108a ElWOG 2010 und § 168a GWG 2011) ist die E-Control verpflichtet, mit den Strafverfolgungsbehörden zusammenzuarbeiten und ihre bisher im Rahmen der in § 25a Abs. 1 vorgesehenen Befugnisse gewonnenen Erkenntnisse und Beweismittel den Strafverfolgungsbehörden zur Verfügung zu stellen. Im Rahmen dieser Zusammenarbeit hat die E-Control auf Ersuchen der Staatsanwaltschaft Analysen und Auswertungen sichergestellter Unterlagen und auf Datenträger gespeicherter Informationen vorzunehmen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40124057","since":"2011-03-03"} -->
+<!-- {"label":"§ 26","id":"NOR40195078","since":"2017-07-27","amended_by":"BGBl. I Nr. 108/2017"} -->
 
 **Schlichtung von Streitigkeiten**
 § 26. (1) Unbeschadet der Zuständigkeit der Regulierungskommission gemäß § 11 sowie der ordentlichen Gerichte kann jeder Betroffene, einschließlich Netzbenutzern, Lieferanten, Netzbetreibern, sonstigen Elektrizitäts- und Erdgasunternehmen oder Interessenvertretungen Streit- oder Beschwerdefälle, insbesondere betreffend Schlichtung von Streitigkeiten zwischen Elektrizitäts- bzw. Erdgasunternehmen und Marktteilnehmern, von Streitigkeiten aus der Abrechnung von Elektrizitäts- und Erdgaslieferungen sowie von Systemnutzungsentgelten, der E-Control vorlegen. Die E-Control hat sich zu bemühen, innerhalb von sechs Wochen eine einvernehmliche Lösung herbeizuführen. In Streitschlichtungsfällen, die Verbraucher im Sinn des Konsumentenschutzgesetzes, BGBl. Nr. 140/1979, betrifft, ist verpflichtend die Bundesarbeitskammer einzubinden. Die Elektrizitäts- bzw. Erdgasunternehmen sind verpflichtet, an der Streitschlichtung mitzuwirken, alle zur Beurteilung der Sachlage erforderlichen Auskünfte zu erteilen und gegebenenfalls einen Lösungsvorschlag zu unterbreiten.
@@ -504,7 +504,7 @@ Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 § 41. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40155183","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
+<!-- {"label":"§ 42","id":"NOR40195079","since":"2017-07-27","amended_by":"BGBl. I Nr. 108/2017"} -->
 
 **Inkrafttreten**
 § 42. (1) (Verfassungsbestimmung) Die Bestimmungen der § 1, § 6 Abs. 6, § 12 Abs. 1, 2 und 4 sowie § 21 Abs. 1 dieses Bundesgesetzes treten mit 3. März 2011 in Kraft. Gleichzeitig tritt das Energie-Regulierungsbehördengesetz, BGBl. I Nr. 121/2000, außer Kraft.
@@ -521,7 +521,7 @@ Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 (4) Die Geschäftsanteile an der Energie-Control Österreichische Gesellschaft für die Regulierung in der Elektrizitäts- und Erdgaswirtschaft mit beschränkter Haftung, FN 206078 g, gehen mit 31. Dezember 2011 unter.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40133037","since":"2011-11-22","amended_by":"BGBl. I Nr. 107/2011"} -->
+<!-- {"label":"§ 44","id":"NOR40195080","since":"2017-07-27","amended_by":"BGBl. I Nr. 108/2017"} -->
 
 **Übergangsbestimmungen**
 § 44. (1) Die Zuständigkeit zur Weiterführung der mit Ablauf des 2. März 2011 bei der Energie-Control GmbH und der Energie-Control Kommission anhängigen Verfahren geht auf die Energie-Control Austria für die Regulierung der Elektrizitäts- und Erdgaswirtschaft über.
@@ -536,3 +536,17 @@ Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 - 2. hinsichtlich § 10 Abs. 9 sowie § 43 Abs. 3 der Bundesminister für Finanzen;
 - 3. hinsichtlich § 10 Abs. 1 zweiter Satz der Bundesminister für Justiz;
 - 4. hinsichtlich der übrigen Bestimmungen der Bundesminister für Wirtschaft, Familie und Jugend.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40195194","since":"2017-07-27"} -->
+
+**Artikel 1**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 107/2017, zu § 25a, BGBl. I Nr. 110/2010)**
+Mit diesem Bundesgesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
+- 1. die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116 und
+- 2. die delegierte Richtlinie (EU) 2017/593 zur Ergänzung der Richtlinie 2014/65/EU im Hinblick auf den Schutz der Finanzinstrumente und Gelder von Kunden, Produktüberwachungspflichten und Vorschriften für die Entrichtung beziehungsweise Gewährung oder Entgegennahme von Gebühren, Provisionen oder anderen monetären oder nicht-monetären Vorteilen, ABl. Nr. L 87 S. 500.
+Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der Europäischen Union:
+- 1. der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1,
+- 2. der delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1, und
+- 3. der delegierten Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90.

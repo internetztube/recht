@@ -5702,7 +5702,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (2) Die Verjährung beginnt mit dem Ablaufe des Jahres, in welchem die versicherte Reise beendigt ist, und bei der Versicherung auf Zeit mit dem Ablaufe des Tages, an welchem die Versicherungszeit endet. Sie beginnt, wenn das Schiff verschollen ist, mit dem Ablaufe des Tages, an welchem die Verschollenheitsfrist endet.
 
 ## § 906
-<!-- {"label":"§ 906","id":"NOR40189007","since":"2017-01-18","amended_by":"BGBl. I Nr. 20/2017"} -->
+<!-- {"label":"§ 906","id":"NOR40195735","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Inkrafttreten**
 § 906. (1) § 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.
@@ -5750,6 +5750,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (43) § 269 Abs. 1a, Abs. 2 und Abs. 5, § 270 Abs. 1, Abs. 1a, Abs. 3 und Abs. 7, § 270a, § 271 Abs. 1 und Abs. 2 mit Ausnahme der Z 3, § 271a Abs.1 erster Satz und Abs. 5 bis 7, § 271c, § 272 Abs. 4, § 273 Abs. 1 und § 275 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 treten mit 17. Juni 2016 in Kraft. § 271 Abs. 2 Z 3 und Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 treten mit 1. Oktober 2016 in Kraft. §§ 269 Abs. 2, 271c und 275 Abs. 1 sind erstmals auf die Abschlussprüfung von Geschäftsjahren anzuwenden, die nach dem 16. Juni 2016 beginnen. § 271a Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I 43/2016 ist erstmals auf die Abschlussprüfung von Geschäftsjahren anzuwenden, die nach dem 16. Juni 2016 beginnen; wurde vor dessen Anwendbarkeit die Prüfungstätigkeit für zumindest zwei Geschäftsjahre unterbrochen, so ist diese Unterbrechung einer dreijährigen gleichzuhalten.
 (44) § 242 Abs. 4, § 243 Abs. 5, § 243b, § 243c, § 243d, § 244, § 267a, § 267b, § 267c, § 269 Abs. 3, § 273 Abs. 1, § 277 Abs. 1 und Abs. 4, § 280 Abs. 1 und § 282 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2017 treten mit 6. Dezember 2016 in Kraft. Sie sind erstmalig auf Unterlagen der Rechnungslegung für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2016 beginnen.
 (45) Durch § 243b, § 243c, § 267a, § 267b, § 269 Abs. 3, § 273 Abs. 1, § 277 Abs. 1 und 4, § 280 Abs. 1 und § 282 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2017 wird die Richtlinie 2014/95/EU zur Änderung der Richtlinie 2013/34/EU im Hinblick auf die Angabe nichtfinanzieller und die Diversität betreffender Informationen durch bestimmte große Unternehmen und Gruppen, ABl. Nr. L 330 vom 22.10.2014, S. 1, umgesetzt.
+(46) § 243a Abs. 1, § 243c Abs. 1, § 267 Abs. 3a und § 267b in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft.
 
 ## § 907
 <!-- {"label":"§ 907","id":"NOR40098026","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
@@ -5788,6 +5789,20 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 
 **Vollziehungsklausel**
 § 909. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40195736","since":"2017-07-27"} -->
+
+**Artikel 1**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 107/2017, zu den §§ 243a, 243c, 267 und 267b, dRGBl. S 219/1897)**
+Mit diesem Bundesgesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
+- 1. die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116 und
+- 2. die delegierte Richtlinie (EU) 2017/593 zur Ergänzung der Richtlinie 2014/65/EU im Hinblick auf den Schutz der Finanzinstrumente und Gelder von Kunden, Produktüberwachungspflichten und Vorschriften für die Entrichtung beziehungsweise Gewährung oder Entgegennahme von Gebühren, Provisionen oder anderen monetären oder nicht-monetären Vorteilen, ABl. Nr. L 87 S. 500.
+Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der Europäischen Union:
+- 1. der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1,
+- 2. der delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1, und
+- 3. der delegierten Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40114069","since":"2009-12-31"} -->
