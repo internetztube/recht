@@ -1237,7 +1237,7 @@ Für zum 1. Jänner 2013 beauftragte Depotbanken ist die Erklärung des Kreditin
 - 4. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40171503","since":"2015-06-19","amended_by":"BGBl. I Nr. 68/2015"} -->
+<!-- {"label":"§ 51","id":"NOR40195294","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Inkrafttreten; Außerkrafttreten**
 § 51. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft, die §§ 2 Abs. 2, 24 Abs. 1, 3, 4, 6 und 7 sowie 48 in der Fassung des Bundesgesetzes BGBl. Nr. 20/1992 treten mit 1. Jänner 1991 in Kraft.
@@ -1281,14 +1281,21 @@ Für zum 1. Jänner 2013 beauftragte Depotbanken ist die Erklärung des Kreditin
 (39) § 23 Abs. 1 Z 3a, § 25 Abs. 3 Z 2 und Abs. 11 und § 46a Abs. 1 Z 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2014 treten mit 21. Dezember 2014 in Kraft.
 (40) § 16 Abs. 4, § 17 Abs. 1 und 3 und § 19b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 treten mit 1. Jänner 2016 in Kraft.
 (41) § 23 Abs. 1 Z 3a, § 25 Abs. 9, § 30 Abs. 2, § 30a Abs. 3 Z 2, § 31 Abs. 1, 2 und 3 und § 31a in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 treten mit 20. Juli 2015 in Kraft.
+(42) § 6a Abs. 8, § 19 Abs. 7, § 19b Abs. 1 und § 46 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft. § 45 und § 47a treten mit Ablauf des 2. Jänner 2018 außer Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40168805","since":"2015-02-21"} -->
+<!-- {"label":"Art. 1","id":"NOR40195289","since":"2017-07-27"} -->
 
 **Artikel 1**
-**Umsetzung von Richtlinien der Europäischen Union**
-**(Anm.: aus BGBl. I Nr. 34/2015, zu den §§ 16, 17 und 19b, BGBl. Nr. 281/1990)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (Neufassung), (ABl. Nr. L 335 vom 17.12.2009 S. 1), zuletzt geändert durch die Richtlinie 2014/51/EU ABl. Nr. L 153 vom 22.05.2014 S. 1.
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 107/2017, zu den §§ 6a, 19, 19b, 45, 46 und 47a, BGBl. Nr. 281/1990)**
+Mit diesem Bundesgesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
+- 1. die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116 und
+- 2. die delegierte Richtlinie (EU) 2017/593 zur Ergänzung der Richtlinie 2014/65/EU im Hinblick auf den Schutz der Finanzinstrumente und Gelder von Kunden, Produktüberwachungspflichten und Vorschriften für die Entrichtung beziehungsweise Gewährung oder Entgegennahme von Gebühren, Provisionen oder anderen monetären oder nicht-monetären Vorteilen, ABl. Nr. L 87 S. 500.
+Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der Europäischen Union:
+- 1. der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1,
+- 2. der delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1, und
+- 3. der delegierten Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90.
 
 ## Art. 8 § 1
 <!-- {"label":"Art. 8 § 1","id":"NOR40061643","since":"2004-12-31"} -->
