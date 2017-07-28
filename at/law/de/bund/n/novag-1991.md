@@ -33,12 +33,13 @@ Inland ist das Bundesgebiet, ausgenommen das Gebiet der Gemeinden Mittelberg und
 - 2. Personenkraftwagen und andere hauptsächlich zur Personenbeförderung gebaute Kraftfahrzeuge (ausgenommen solche der Position 8702), einschließlich Kombinationskraftwagen und Rennwagen (Position 8703 der Kombinierten Nomenklatur).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40105893","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 3","id":"NOR40194180","since":"2017-07-28","amended_by":"BGBl. I Nr. 89/2017"} -->
 
 **Steuerbefreiungen**
 § 3. Von der Normverbrauchsabgabe sind befreit:
 - 1. Ausfuhrlieferungen. § 6 Abs. 1 Z 1 und § 7 UStG 1994 sind mit der Maßgabe anzuwenden, daß als Ausfuhrlieferungen auch Lieferungen in das übrige Gemeinschaftsgebiet (§ 1 Abs. 1 UStG 1994) gelten. Voraussetzung für die Befreiung ist die Bekanntgabe der Fahrgestellnummer (der Fahrzeugidentifizierungsnummer) und die Sperre des Fahrzeuges in der Genehmigungsdatenbank nach § 30a KFG 1967.
-- 2. Vorgänge in Bezug auf mehrspurige Kleinkrafträder der Klasse L 2 und in Bezug auf Personenkraftwagen und andere hauptsächlich zur Personenbeförderung gebaute Kraftfahrzeuge (ausgenommen solche der Position 8702) einschließlich Kombinationskraftwagen und Rennwagen, wenn sie nur elektrisch oder elektrohydraulisch angetrieben werden (aus Unterposition 8703 10 90 und 8703 90 der Kombinierten Nomenklatur).
+  - 2. a) Vorgänge in Bezug auf mehrspurige Kleinkrafträder der Klasse L 2 und in Bezug auf Personenkraftwagen und andere hauptsächlich zur Personenbeförderung gebaute Kraftfahrzeuge (ausgenommen solche der Position 8702) einschließlich Kombinationskraftwagen und Rennwagen, wenn sie nur elektrisch oder elektrohydraulisch angetrieben werden (aus Unterposition 8703 10 90 und 8703 90 der Kombinierten Nomenklatur).
+  - b) Kastenwagen (sog. Vans), die infolge des Erlasses einer Durchführungsverordnung der Kommission zur Einreihung bestimmter Waren in die Kombinierte Nomenklatur der Position 8703 der Kombinierten Nomenklatur unterliegen, soweit sie zwei Sitzreihen haben und sich hinter der zweiten Sitzreihe eine klimadichte Trennwand befindet, in dem dahinter befindlichen Laderaum ein Würfel mit einer Seitenlänge von mindestens einem Meter Platz findet und die Seitenfenster im Laderaum verblecht sind.
 - 3. Vorgänge in Bezug auf
   - – Vorführkraftfahrzeuge,
   - – Fahrschulkraftfahrzeuge,
