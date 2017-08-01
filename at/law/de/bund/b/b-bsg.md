@@ -243,14 +243,13 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 (8) Die Pflichten der Bediensteten in Fragen der Sicherheit und des Gesundheitsschutzes berühren nicht die Verantwortlichkeit des Dienstgebers für die Einhaltung der Bestimmungen dieses Bundesgesetzes und der dazu erlassenen Verordnungen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12117050","since":"1999-06-01"} -->
+<!-- {"label":"§ 16","id":"NOR40206017","since":"2017-08-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Aufzeichnungen und Berichte über Dienst- und Arbeitsunfälle**
 § 16. (1) Der Dienstgeber hat Aufzeichnungen zu führen
 - 1. über alle tödlichen Dienst- und Arbeitsunfälle,
-- 2. über alle Dienst- und Arbeitsunfälle, die eine Verletzung eines Bediensteten mit einem Arbeitsausfall von mehr als drei Kalendertagen zur Folge haben, und
-- 3. über alle Ereignisse, die beinahe zu einem tödlichen oder schweren Dienst- und Arbeitsunfall geführt hätten und die gemäß § 15 Abs. 5 gemeldet wurden.
-(2) Die Aufzeichnungen gemäß Abs. 1 sind mindestens fünf Jahre aufzubewahren.
+- 2. über alle Dienst- und Arbeitsunfälle, die eine Verletzung eines Bediensteten mit einem Arbeitsausfall von mehr als drei Kalendertagen zur Folge haben;
+(Anm. Z 3 aufgehoben durch Art. 21 Z 6, BGBl. I Nr. 60/2018)(2) Die Aufzeichnungen gemäß Abs. 1 sind mindestens fünf Jahre aufzubewahren.
 (3) Der Dienstgeber hat auf Verlangen des Arbeitsinspektorates Berichte über bestimmte Dienst- und Arbeitsunfälle zu erstellen und dem Arbeitsinspektorat zu übermitteln.
 
 ## § 17
@@ -774,6 +773,12 @@ gekennzeichnet oder deklariert ist, kann der Dienstgeber davon ausgehen, dass di
 - 6. Der Befund ist dem Bediensteten auf Verlangen zu übermitteln und zu erläutern.
 - 7. Dem Dienststellenleiter und dem betroffenen Bediensteten ist schriftlich mitzuteilen, ob die Beurteilung auf „geeignet“ oder „nicht geeignet“ lautet. Darüber hinaus sind dem Dienststellenleiter die sich aus dem Befund ergebenden Einschränkungen für bestimmte dienstliche Tätigkeiten mitzuteilen.
 
+## § 52a
+<!-- {"label":"§ 52a","id":"NOR40206033","since":"2017-08-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+
+**Elektronische Übermittlung von Befund samt Beurteilung**
+§ 52a. Die Übermittlung nach § 52 Z 5 kann auch elektronisch erfolgen. Dies dient dem Zweck der Erfassung und der erleichterten Prüfung von Befund und Beurteilung im Sinn des § 53. Die Vertraulichkeit der Übermittlung von Befund und Beurteilung ist durch den Stand der Technik entsprechende verschlüsselte Übermittlungsverfahren zu gewährleisten. Die Arbeitsinspektion hat den elektronischen Befund samt Beurteilung 10 Jahre lang ab dem Zeitpunkt der Übermittlung aufzubewahren und mit Ablauf des jeweiligen Kalenderjahres zu löschen. In Einzelfällen kann die Aufbewahrungsfrist auf Grund einer arbeitsmedizinischen Begründung verlängert werden. Die Bundesregierung ist ermächtigt, durch Verordnung die näheren Bestimmungen betreffend die Verfahren zur Einbringung der Daten sowie Datensicherheitsmaßnahmen festzulegen.
+
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12117087","since":"1999-06-01"} -->
 
@@ -799,11 +804,10 @@ gekennzeichnet oder deklariert ist, kann der Dienstgeber davon ausgehen, dass di
 (6) Der Leiter der vorgesetzten Dienststelle (Zentralstelle) entscheidet auf der Grundlage der erstellten Befunde und Beurteilungen möglichst nach Anhörung des Arztes, der die Untersuchung durchgeführt hat, und des zuständigen Arbeitsinspektorates; diese, sowie der betroffene Bedienstete, sind von den Entscheidungen des Leiters der vorgesetzten Dienststelle (Zentralstelle) zu verständigen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40160234","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 56","id":"NOR40206018","since":"2017-08-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
-**Ermächtigung der Ärzte**
-§ 56. (1) Eignungs- und Folgeuntersuchungen sowie wiederkehrende Untersuchungen der Hörfähigkeit und sonstige besondere Untersuchungen, für die die Voraussetzungen des § 56 Abs. 6 ASchG zutreffen, sind von hiezu vom Bundesminister für Arbeit, Soziales und Konsumentenschutz gemäß § 56 ASchG ermächtigten Ärzten durchzuführen und zu beurteilen.
-(2) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat eine Liste der ermächtigten Ärzte im Internet zu veröffentlichen. Die Liste hat zu enthalten: Namen, Anschrift und Telefonnummer der Ärzte sowie die Art der Untersuchung, für die eine Ermächtigung vorliegt.
+**Ermächtigte Ärztinnen und Ärzte**
+§ 56. (1) Eignungs- und Folgeuntersuchungen sind von gemäß § 56 ASchG ermächtigten Ärztinnen und Ärzten, die in der Liste nach § 56 Abs. 6 ASchG eingetragen sind, durchzuführen und zu beurteilen.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40160235","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
@@ -868,7 +872,7 @@ gekennzeichnet oder deklariert ist, kann der Dienstgeber davon ausgehen, dass di
 (7) Im Freien und in nicht allseits umschlossenen Räumen dürfen ständige Arbeitsplätze nur eingerichtet werden, wenn dies wegen der Art der Tätigkeiten oder aus sonstigen wichtigen dienststellenspezifischen Gründen erforderlich ist. Bei Arbeitsplätzen in nicht allseits umschlossenen Räumen sowie bei ortsgebundenen Arbeitsplätzen im Freien ist dafür zu sorgen, daß die Bediensteten durch geeignete Einrichtungen gegen Witterungseinflüsse soweit als möglich geschützt sind. Bei Arbeitsplätzen im Freien ist dafür zu sorgen, daß die Bediensteten nicht ausgleiten oder abstürzen können.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40160237","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 62","id":"NOR40206019","since":"2017-08-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Fachkenntnisse und besondere Aufsicht**
 § 62. (1) Zu Arbeiten, die mit einer besonderen Gefahr für die damit beschäftigten oder für andere Bedienstete verbunden sind, dürfen nur Bedienstete herangezogen werden, die
@@ -880,7 +884,7 @@ gekennzeichnet oder deklariert ist, kann der Dienstgeber davon ausgehen, dass di
 (4) Wenn es für eine sichere Durchführung der Arbeiten erforderlich ist, hat die Organisation und Vorbereitung durch Personen zu erfolgen, die hiefür geeignet sind und die erforderlichen Fachkenntnisse nachweisen. Dies gilt für Vorbereitungs- und Organisationsarbeiten betreffend besonders gefährliche Arbeiten unter Spannung, bühnentechnische und beleuchtungstechnische Arbeiten sowie sonstige Arbeiten, für die hinsichtlich der Vorbereitung und Organisation vergleichbare Anforderungen bestehen.
 (5) Wenn es mit Rücksicht auf die mit der Arbeit verbundenen Gefahren oder die spezifischen Arbeitsbedingungen erforderlich ist, dürfen Arbeiten nur unter Aufsicht einer geeigneten Person durchgeführt werden. Taucherarbeiten, sowie sonstige Arbeiten, die hinsichtlich der Gefahren oder der Arbeitsbedingungen vergleichbar sind, dürfen nur unter Aufsicht von Personen durchgeführt werden, die hiefür geeignet sind und über fachliche Kenntnisse verfügen.
 (6) Abs. 2 bis 5 gelten auch für Vertreter des Bundes (§ 2 Abs. 2), soweit dies zur Vermeidung einer Gefahr für die Sicherheit oder die Gesundheit der Bediensteten erforderlich ist.
-(7) Der Dienstgeber hat ein Verzeichnis jener Bediensteten zu führen, die Tätigkeiten im Sinne der Abs. 2 bis 5, ausgenommen das Führen von Kranen und Staplern, durchführen. Dieses Verzeichnis muß auch Angaben über den Nachweis der Fachkenntnisse enthalten. Das Verzeichnis ist stets auf dem aktuellen Stand zu halten.
+(Anm. Abs. 7 aufgehoben durch Art. 21 Z 9, BGBl. I Nr. 60/2018)
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40138017","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
@@ -1054,7 +1058,7 @@ zu erbringen.
 - 3. das zuständige Personalvertretungsorgan auf Verlangen beraten.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40048800","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
+<!-- {"label":"§ 75","id":"NOR40206022","since":"2017-08-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Tätigkeiten der Sicherheitsfachkräfte**
 § 75. (1) Sicherheitsfachkräfte sind mindestens im Ausmaß von 75 vH der für sie gemäß Abs. 2 und 3 ermittelten jährlichen Präventionszeit zu beschäftigen. Zumindest im Ausmaß der restlichen 25 vH der jährlichen Präventionszeit hat der Dienstgeber je nach der in der Dienststelle gegebenen Gefährdungs- und Belastungssituation gemäß § 74 Abs. 3 oder § 77 Abs. 3 beizuziehende sonstige geeignete Fachleute, wie Chemiker, Toxikologen, Ergonomen, insbesondere jedoch Arbeitspsychologen, oder die Präventivfachkräfte zu beschäftigen.
@@ -1069,7 +1073,7 @@ Stunden.
 - 2. die Beratung der Bediensteten, der Sicherheitsvertrauenspersonen und des zuständigen Personalvertretungsorganes in Angelegenheiten der Arbeitssicherheit und der menschengerechten Arbeitsgestaltung,
 - 3. die Besichtigung der Arbeitsstätten und auswärtigen Arbeitsstellen sowie die Teilnahme an Besichtigungen durch das Arbeitsinspektorat,
 - 4. die Ermittlung und Untersuchung der Ursachen von Dienst- und Arbeitsunfällen und arbeitsbedingten Erkrankungen sowie die Auswertung dieser Ermittlungen und Untersuchungen,
-- 5. die Überprüfung und Anpassung der nach den Bedienstetenschutzvorschriften erforderlichen Ermittlung und Beurteilung der Gefahren und der festgelegten Maßnahmen samt Anpassung der Sicherheits- und Gesundheitsschutzdokumente,
+- 5. die nach den Bedienstetenschutzvorschriften erforderliche Ermittlung und Beurteilung der Gefahren und Festlegung von Maßnahmen samt Dokumentation im Sicherheits- und Gesundheitsschutzdokument sowie deren Überprüfung und Anpassung,
 - 6. bei eigenen Sicherheitsfachkräften (§ 73 Abs. 1 Z 1) die Weiterbildung bis zum Höchstausmaß von 15 vH der für sie festgelegten jährlichen Präventionszeit,
 - 7. die Tätigkeit im Rahmen des Arbeitsschutzausschusses und des zentralen Arbeitsschutzausschusses,
 - 8. die Dokumentation der Tätigkeit und der Ergebnisse von Untersuchungen sowie die Erstellung von Berichten und Programmen auf dem Gebiet der Arbeitssicherheit und der Arbeitsgestaltung und
@@ -1116,7 +1120,7 @@ Stunden.
 (5) Der Dienstgeber hat dafür zu sorgen, daß alle Bediensteten sich auf Wunsch einer regelmäßigen geeigneten Überwachung der Gesundheit je nach den Gefahren für ihre Sicherheit und Gesundheit am Arbeitsplatz durch die Arbeitsmediziner unterziehen können. Die Regelungen über besondere Eignungs- und Folgeuntersuchungen bleiben unberührt.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40089111","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 78","id":"NOR40206024","since":"2017-08-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Tätigkeiten der Arbeitsmediziner**
 § 78. (1) Die Arbeitsmediziner sind mindestens im Ausmaß von 75 vH der für sie gemäß Abs. 2 und 3 ermittelten jährlichen Präventionszeit zu beschäftigen. Zumindest im Ausmaß der restlichen 25 vH der jährlichen Präventionszeit hat der Dienstgeber je nach der in der Dienststelle gegebenen Gefährdungs- und Belastungssituation gemäß § 74 Abs. 3 oder § 77 Abs. 3 beizuziehende sonstige geeignete Fachleute, wie Chemiker, Toxikologen, Ergonomen, insbesondere jedoch Arbeitspsychologen, oder die Präventivfachkräfte zu beschäftigen.
@@ -1131,7 +1135,7 @@ Stunden.
 - 2. die Beratung der Bediensteten, der Sicherheitsvertrauenspersonen und des zuständigen Personalvertretungsorganes in Angelegenheiten des Gesundheitsschutzes, der auf die Arbeitsbedingungen bezogenen Gesundheitsförderung und der menschengerechten Arbeitsgestaltung,
 - 3. die Besichtigung der Arbeitsstätten und auswärtigen Arbeitsstellen sowie die Teilnahme an Besichtigungen durch das Arbeitsinspektorat,
 - 4. die Ermittlung und Untersuchung der Ursachen von Dienst- und Arbeitsunfällen und arbeitsbedingten Erkrankungen und Gesundheitsgefahren sowie die Auswertung dieser Ermittlungen und Untersuchungen,
-- 5. die Überprüfung und Anpassung der nach den Bedienstetenschutzvorschriften erforderlichen Ermittlung und Beurteilung der Gefahren und der festgelegten Maßnahmen samt Anpassung der Sicherheits- und Gesundheitsschutzdokumente,
+- 5. die nach den Bedienstetenschutzvorschriften erforderliche Ermittlung und Beurteilung der Gefahren und Festlegung von Maßnahmen samt Dokumentation im Sicherheits- und Gesundheitsschutzdokument sowie deren Überprüfung und Anpassung,
 - 6. die arbeitsmedizinische Untersuchung von Bediensteten bis zum Höchstausmaß von 20 vH der für sie festgelegten jährlichen Präventionszeit,
 - 7. die Durchführung von Schutzimpfungen, die mit der Tätigkeit der Bediensteten im Zusammenhang stehen,
 - 8. die Tätigkeit im Rahmen des Arbeitsschutzausschusses und des zentralen Arbeitsschutzausschusses,
