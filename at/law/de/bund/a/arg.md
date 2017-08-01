@@ -126,12 +126,12 @@ language_status: "official"
 (5) Der Arbeitnehmer, der während der Feiertagsruhe beschäftigt wird, hat außer dem Entgelt nach Abs. 1 Anspruch auf das für die geleistete Arbeit gebührende Entgelt, es sei denn, es wird Zeitausgleich im Sinne des § 7 Abs. 6 vereinbart.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12099998","since":"1984-07-01"} -->
+<!-- {"label":"§ 10","id":"NOR40196093","since":"2017-08-01","amended_by":"BGBl. I Nr. 126/2017"} -->
 
 **3. ABSCHNITT**
 **Ausnahmen von der Wochenend- und Feiertagsruhe**
 **Ausnahmen für bestimmte Tätigkeiten**
-§ 10. (1) Während der Wochenend- und Feiertagsruhe dürfen Arbeitnehmer nur beschäftigt werden mit:
+§ 10. Während der Wochenend- und Feiertagsruhe dürfen Arbeitnehmer nur beschäftigt werden mit:
 - 1. der Reinigung, Instandhaltung oder Instandsetzung, soweit sich solche Arbeiten während des regelmäßigen Arbeitsablaufes nicht ohne Unterbrechung oder erhebliche Störung ausführen lassen und infolge ihres Umfanges nicht bis spätestens Samstag 15 Uhr abgeschlossen werden können;
 - 2. der Bewachung oder Wartung von Betriebsanlagen einschließlich Bergbauanlagen oder Wartung von Tieren;
 - 3. Arbeiten, die dem Brandschutz dienen;
@@ -140,7 +140,6 @@ language_status: "official"
 - 6. der Be- und Entlüftung, Beheizung oder Kühlung der Arbeitsräume;
 - 7. Umbauarbeiten an Betriebsanlagen einschließlich Bergbauanlagen, wenn diese aus technischen Gründen nur während des Betriebsstillstandes durchgeführt werden können und ein Betriebsstillstand außerhalb der Ruhezeiten mit einem erheblichen Schaden verbunden wäre;
 - 8. der Betreuung, Beaufsichtigung und Versorgung mit Speisen und Getränken in Internaten und Heimen, wenn diese Internate und Heime auch während der Wochenend- oder Feiertagsruhe betrieben werden.
-(2) Der Arbeitgeber hat die nach Abs. 1 zulässigen Arbeiten dem Arbeitsinspektorat binnen vier Tagen nach ihrem erstmaligen Beginn schriftlich anzuzeigen. Die Anzeige hat die Gründe für die Arbeiten, die Anzahl der zur Arbeitsleistung benötigten Arbeitnehmer und den Zeitraum ihrer Durchführung zu enthalten. Entfallen die Gründe für diese Arbeiten, so hat dies der Arbeitgeber binnen vier Tagen schriftlich dem Arbeitsinspektorat anzuzeigen.
 
 ## § 10a
 <!-- {"label":"§ 10a","id":"NOR12113678","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
@@ -149,18 +148,18 @@ language_status: "official"
 § 10a. Verläßt der Arbeitnehmer über Auftrag des Arbeitgebers vorübergehend seinen Dienstort (Arbeitsstätte), um an anderen Orten seine Arbeitsleistung zu erbringen, ist eine Reisebewegung während der Wochenend- und Feiertagsruhe zulässig, wenn diese zur Erreichung des Reiseziels notwendig oder im Interesse des Arbeitnehmers gelegen ist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12099999","since":"1984-07-01"} -->
+<!-- {"label":"§ 11","id":"NOR40196094","since":"2017-08-01","amended_by":"BGBl. I Nr. 126/2017"} -->
 
 **Ausnahmen in außergewöhnlichen Fällen**
 § 11. (1) Während der Wochenend- und Feiertagsruhe dürfen Arbeitnehmer in außergewöhnlichen Fällen mit vorübergehenden und unaufschiebbaren Arbeiten beschäftigt werden, soweit diese
 - 1. zur Abwendung einer unmittelbaren Gefahr für die Sicherheit des Lebens oder die Gesundheit von Menschen oder bei Notstand sofort vorzunehmen sind oder
 - 2. zur Behebung einer Betriebsstörung oder zur Verhütung des Verderbens von Gütern oder eines sonstigen unverhältnismäßigen wirtschaftlichen Schadens erforderlich sind, wenn unvorhergesehene und nicht zu verhindernde Gründe vorliegen und andere zumutbare Maßnahmen zu diesem Zweck nicht möglich sind.
-(2) Der Arbeitgeber hat die in Abs. 1 angeführten Arbeiten dem Arbeitsinspektorat binnen vier Tagen nach Beginn der Arbeiten schriftlich anzuzeigen. Die Anzeige hat die Gründe für die Arbeiten sowie die Anzahl der zur Arbeitsleistung benötigten Arbeitnehmer zu enthalten.
+(2) Der Arbeitgeber hat die in Abs. 1 angeführten Arbeiten dem Arbeitsinspektorat binnen zehn Tagen nach Beginn der Arbeiten schriftlich anzuzeigen. Die Anzeige hat die Gründe für die Arbeiten sowie die Anzahl der zur Arbeitsleistung benötigten Arbeitnehmer zu enthalten.
 (3) Zur Sicherstellung der nach Abs. 1 notwendigen Arbeiten können Bereitschaftsdienste oder Rufbereitschaften eingerichtet werden.
-(4) Der Arbeitgeber hat die Einrichtung von Bereitschaftsdiensten im Sinne des Abs. 3 unter Angabe von Gründen und der erforderlichen Anzahl der Arbeitnehmer dem Arbeitsinspektorat vorher schriftlich anzuzeigen. Entfallen die Gründe, die für die Einrichtung maßgebend waren, so hat er dies binnen vier Tagen dem Arbeitsinspektorat schriftlich anzuzeigen.
+(4) Der Arbeitgeber hat die Einrichtung von Bereitschaftsdiensten im Sinne des Abs. 3 unter Angabe von Gründen und der erforderlichen Anzahl der Arbeitnehmer dem Arbeitsinspektorat vorher schriftlich anzuzeigen. Entfallen die Gründe, die für die Einrichtung maßgebend waren, so hat er dies binnen zehn Tagen dem Arbeitsinspektorat schriftlich anzuzeigen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12100000","since":"1984-07-01"} -->
+<!-- {"label":"§ 12","id":"NOR40196095","since":"2017-08-01","amended_by":"BGBl. I Nr. 126/2017"} -->
 
 **Ausnahmen durch Verordnung für bestimmte Tätigkeiten**
 § 12. (1) Durch Verordnung sind für Arbeitnehmer in bestimmten Betrieben Ausnahmen von der Wochenend- und Feiertagsruhe für Arbeiten zuzulassen, wenn diese
@@ -172,7 +171,7 @@ language_status: "official"
 - 6. wegen der Gefahr des Mißlingens von Arbeitserzeugnissen nicht aufgeschoben werden können, soweit diese Gefahr nicht durch andere Maßnahmen abgewendet werden kann oder
 - 7. wegen der Gefahr des raschen Verderbens von Rohstoffen nicht aufgeschoben werden können und nach der Art des Betriebes auf einen bestimmten Zeitraum beschränkt sind.
 (2) Soweit dies nach der Art der Tätigkeit zweckmäßig ist, hat die Verordnung die nach Abs. 1 zulässigen Arbeiten einzeln anzuführen und das für die Durchführung notwendige Zeitausmaß festzulegen. Arbeiten, die im unmittelbaren Zusammenhang mit den nach Abs. 1 zulässigen Arbeiten stehen oder ohne die diese nicht durchführbar wären, sind zuzulassen, soweit sie nicht vor oder nach der Wochenend- oder Feiertagsruhe vorgenommen werden können.
-(3) Werden auf Grund einer Verordnung im Sinne der Abs. 1 und 2 Bauarbeiten im öffentlichen Interesse während der Wochenend- und Feiertagsruhe durchgeführt, so hat das bauausführende Unternehmen diese dem Arbeitsinspektorat unter Bekanntgabe der sachlichen Gründe und der erforderlichen Anzahl der Arbeitnehmer anzuzeigen. Eine Abschrift der Anzeige ist den zuständigen kollektivvertragsfähigen Interessenvertretungen der Arbeitgeber und Arbeitnehmer zu übermitteln. Die Anzeige hat innerhalb von 21 Tagen nach Bekanntwerden der Umstände zu erfolgen, welche die Arbeiten während der Wochenend- oder Feiertagsruhe erfordern.
+(Anm.: Abs. 3 aufgehoben durch Art. 4 Z 3, BGBl. I Nr. 126/2017)
 
 ## § 12a
 <!-- {"label":"§ 12a","id":"NOR12113679","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
@@ -228,7 +227,7 @@ erforderlich ist.
 § 16. Finden Märkte oder marktähnliche Veranstaltungen [§§ 286 bis 294 der Gewerbeordnung 1994 (GewO 1994), BGBl. Nr. 194] auf Grund gewerberechtlicher Bewilligung während der Wochenend- oder Feiertagsruhe statt, so ist die Beschäftigung von Arbeitnehmern nur im örtlich und zeitlich bewilligten Rahmen dieser Veranstaltung und im unbedingt notwendigen Ausmaß zulässig.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12100005","since":"1991-03-31","amended_by":"BGBl. Nr. 158/1991"} -->
+<!-- {"label":"§ 17","id":"NOR40196096","since":"2017-08-01","amended_by":"BGBl. I Nr. 126/2017"} -->
 
 **Messen und messeähnliche Veranstaltungen**
 § 17. (1) Werden Messen oder messeähnliche Veranstaltungen durchgeführt, dürfen Arbeitnehmer auch während der Wochenend- und Feiertagsruhe mit Arbeiten beschäftigt werden, die
@@ -244,7 +243,7 @@ notwendig sind. In den Fällen der Z 1, 4 und 5 ist die Beschäftigung von Arbei
 (4) Als Messe im Sinne des Abs. 1 ist auch eine im allgemeinen regelmäßig wiederkehrende, jedoch höchstens zweimal im Jahr stattfindende Veranstaltung in der Dauer von mindestens drei und höchstens zehn aufeinanderfolgenden Tagen anzusehen, in deren Rahmen eine Vielzahl von Ausstellern ein umfassendes Angebot eines oder mehrerer Wirtschaftszweige ausstellt und sowohl an gewerbliche Wiederverkäufer, gewerbliche Verbraucher oder Großabnehmer als auch an Letztverbraucher vertreibt (Publikumsmesse).
 (5) Als messeähnliche Veranstaltungen im Sinne des Abs. 1 gelten auch Veranstaltungen, die nur einmal oder jedenfalls ohne Regelmäßigkeit durchgeführt werden oder die die wirtschaftliche Leistungsfähigkeit von bestimmten Gewerbezweigen oder Regionen darstellen sollen (Handwerksausstellungen, Leistungsschauen und dergleichen), bei welchen der Informationszweck gegenüber der Absicht des Warenvertriebes überwiegt.
 (6) Als Messen oder messeähnliche Veranstaltungen gelten Veranstaltungen jedoch nur dann, wenn infolge der großen Zahl der Aussteller und Besucher die Organisation der Durchführung von den Ausstellern nicht selbst bewältigt werden kann und die Veranstaltungen außerhalb jener Betriebsstätten durchgeführt werden, in denen der normale Geschäftsbetrieb der Aussteller stattfindet.
-(7) Der auf einer Messe oder messeähnlichen Veranstaltung ausstellende Arbeitgeber hat die Anzahl der bei der Messe oder messeähnlichen Veranstaltung während der Wochenend- und Feiertagsruhe beschäftigten Arbeitnehmer dem Arbeitsinspektorat, in dessen Aufsichtsbezirk der Betrieb seinen Standort hat, vor Beginn der Messe oder messeähnlichen Veranstaltung schriftlich bekanntzugeben.
+(Anm.: Abs. 7 aufgehoben durch Art. 4 Z 4, BGBl. I Nr. 126/2017)
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40081020","since":"2006-08-04","amended_by":"BGBl. I Nr. 138/2006"} -->
@@ -383,10 +382,10 @@ es sei denn, dass diese Verstöße auf den Eintritt des Schadens oder die Schade
 § 24. Der Arbeitgeber hat an einer für die Arbeitnehmer des Betriebes leicht zugänglichen Stelle einen Aushang über den Beginn und das Ende der wöchentlichen Ruhezeit gut sichtbar anzubringen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40166251","since":"2015-01-01","amended_by":"BGBl. I Nr. 91/2014"} -->
+<!-- {"label":"§ 25","id":"NOR40196097","since":"2017-08-01","amended_by":"BGBl. I Nr. 126/2017"} -->
 
 **Aufzeichnungen und Auskunftspflicht**
-§ 25. (1) Der Arbeitgeber hat zur Überwachung der Einhaltung der Ruhezeiten Aufzeichnungen über Ort, Dauer und Art der Beschäftigung aller während der Wochenend-, Wochen-, Ersatz- oder Feiertagsruhe beschäftigten Arbeitnehmer und deren Entlohnung sowie über die gemäß § 6 gewährte Ersatzruhe zu führen. Bei schriftlich festgehaltener fixer Arbeitszeiteinteilung ist § 26 Abs. 5a des Arbeitszeitgesetzes anzuwenden.
+§ 25. (1) Der Arbeitgeber hat zur Überwachung der Einhaltung der Ruhezeiten Aufzeichnungen über Ort, Dauer und Art der Beschäftigung aller während der Wochenend-, Wochen-, Ersatz- oder Feiertagsruhe beschäftigten Arbeitnehmer sowie über die gemäß § 6 gewährte Ersatzruhe zu führen. Bei schriftlich festgehaltener fixer Arbeitszeiteinteilung ist § 26 Abs. 5a des Arbeitszeitgesetzes anzuwenden.
 (2) Der Arbeitgeber hat der Arbeitsinspektion und ihren Organen die erforderlichen Auskünfte zu erteilen und auf Verlangen die gemäß Abs. 1 zu führenden Aufzeichnungen zur Einsicht vorzulegen.
 
 ## § 25a
@@ -397,12 +396,12 @@ es sei denn, dass diese Verstöße auf den Eintritt des Schadens oder die Schade
 (2) An Bord von Schiffen, die unter das Seeschifffahrtsgesetz fallen, sind die Unterlagen gemäß Abs. 1 überdies in den Arbeitssprachen und in Englisch anzubringen bzw. zu führen und haben den Standardmustern der Anhänge I und II der Richtlinie 1999/95/EG zu entsprechen. Eine schriftlich vom Arbeitgeber und vom Arbeitnehmer bestätigte Kopie der Arbeitszeitaufzeichnung ist dem Arbeitnehmer auszuhändigen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40149437","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
+<!-- {"label":"§ 26","id":"NOR40196098","since":"2017-08-01","amended_by":"BGBl. I Nr. 126/2017"} -->
 
 **Behördenzuständigkeit und Verfahrensvorschriften**
 § 26. (1) Die nach diesem Bundesgesetz den Arbeitsinspektoraten zustehenden Aufgaben und Befugnisse sind in den vom Wirkungsbereich der Arbeitsinspektion ausgenommenen Betrieben von den zur Wahrung des Arbeitnehmerschutzes sonst berufenen Behörden wahrzunehmen.
 (2) Die den Arbeitsinspektoraten nach diesem Bundesgesetz zustehenden Aufgaben und Befugnisse, die sich über den Wirkungsbereich eines Arbeitsinspektorates hinaus erstrecken, sind vom Bundesminister für Arbeit, Soziales und Konsumentenschutz wahrzunehmen.
-(3) Anzeigen gemäß § 10 Abs. 2, § 11 Abs. 2 und 4 und § 12 Abs. 3 sind von Stempel- und Rechtsgebühren des Bundes befreit.
+(3) Anzeigen gemäß § 11 Abs. 2 und 4 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40177212","since":"2016-02-18","amended_by":"BGBl. I Nr. 152/2015"} -->

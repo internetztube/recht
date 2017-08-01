@@ -249,13 +249,13 @@ language_status: "official"
 (8) Die Pflichten der Arbeitnehmer in Fragen der Sicherheit und des Gesundheitsschutzes berühren nicht die Verantwortlichkeit des Arbeitgebers für die Einhaltung der Arbeitnehmerschutzvorschriften.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12108913","since":"1995-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40196055","since":"2017-08-01","amended_by":"BGBl. I Nr. 126/2017"} -->
 
 **Aufzeichnungen und Berichte über Arbeitsunfälle**
 § 16. (1) Arbeitgeber haben Aufzeichnungen zu führen
 - 1. über alle tödlichen Arbeitsunfälle,
-- 2. über alle Arbeitsunfälle, die eine Verletzung eines Arbeitnehmers mit einem Arbeitsausfall von mehr als drei Kalendertagen zur Folge haben, und
-- 3. über alle Ereignisse, die beinahe zu einem tödlichen oder schweren Arbeitsunfall geführt hätten und die gemäß § 15 Abs. 5 gemeldet wurden.
+- 2. über alle Arbeitsunfälle, die eine Verletzung eines Arbeitnehmers mit einem Arbeitsausfall von mehr als drei Kalendertagen zur Folge haben.
+(Anm.: Z 3 aufgehoben durch Art. 1 Z 2, BGBl. I Nr. 126/2017)
 (2) Die Aufzeichnungen gemäß Abs. 1 sind mindestens fünf Jahre aufzubewahren.
 (3) Arbeitgeber sind verpflichtet, auf Verlangen des Arbeitsinspektorates Berichte über bestimmte Arbeitsunfälle zu erstellen und dem Arbeitsinspektorat zu übermitteln.
 
@@ -804,6 +804,12 @@ gekennzeichnet oder deklariert ist, können Arbeitgeber/innen, die über keine a
 - 6. Der Befund ist dem Arbeitnehmer auf Verlangen zu übermitteln und zu erläutern.
 - 7. Wenn die Beurteilung auf „geeignet“ lautet, ist diese Beurteilung dem Arbeitgeber sowie dem Arbeitnehmer schriftlich mitzuteilen.
 
+## § 52a
+<!-- {"label":"§ 52a","id":"NOR40196067","since":"2017-08-01","amended_by":"BGBl. I Nr. 126/2017"} -->
+
+**Elektronische Übermittlung von Befund samt Beurteilung**
+§ 52a. Die Übermittlung nach § 52 Z 5 ASchG kann auch elektronisch erfolgen. Dies dient dem Zweck der Erfassung und der erleichterten Prüfung von Befund und Beurteilung im Sinn des § 53. Die Vertraulichkeit der Übermittlung von Befund und Beurteilung ist durch dem Stand der Technik entsprechende verschlüsselte Übermittlungsverfahren zu gewährleisten. Die Arbeitsinspektion hat den elektronischen Befund samt Beurteilung 10 Jahre lang ab dem Zeitpunkt der Übermittlung aufzubewahren und mit Ablauf des jeweiligen Kalenderjahres zu löschen. In Einzelfällen kann die Aufbewahrungsfrist auf Grund einer arbeitsmedizinischen Begründung verlängert werden. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz ist ermächtigt, durch Verordnung die näheren Bestimmungen betreffend die Verfahren zur Einbringung der Daten sowie Datensicherheitsmaßnahmen festzulegen.
+
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40149486","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
@@ -844,22 +850,26 @@ gekennzeichnet oder deklariert ist, können Arbeitgeber/innen, die über keine a
 (2) Die Ärzte der Arbeitsinspektion sind verpflichtet, dem Arbeitnehmer auf Verlangen den Befund zu erläutern.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40145554","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
+<!-- {"label":"§ 56","id":"NOR40196057","since":"2017-08-01","amended_by":"BGBl. I Nr. 126/2017"} -->
 
-**Ermächtigung der Ärzte**
-§ 56. (1) Eignungs- und Folgeuntersuchungen sind von hiezu ermächtigten Ärzten durchzuführen und zu beurteilen.
-(2) Die Ermächtigung ist vom Bundesminister für Arbeit, Soziales und Konsumentenschutz zu erteilen, wenn der Arzt die Bestätigung erbringt, daß er eine der jeweiligen Untersuchung entsprechende Ausbildung absolviert hat und nachweist, daß er
-- 1. zur selbständigen Ausübung des ärztlichen Berufes im Sinne des Ärztegesetzes 1998, BGBl. I Nr. 169/1998, berechtigt ist und eine vom Bundesminister für Gesundheit anerkannte arbeitsmedizinische Ausbildung gemäß § 38 des Ärztegesetzes 1998 absolviert hat,
-- 2. die persönliche Qualifikation sowie die sachlichen Voraussetzungen für die Durchführung der jeweiligen Untersuchung zur Gänze selbst erfüllt oder
-- 3. zu Teilbereichen der jeweiligen Untersuchung andere Ärzte oder geeignete Labors heranzieht, die diese Voraussetzungen erfüllen.
-(3) Die Ermächtigung kann unter der Auflage erteilt werden, daß der Arzt die Untersuchungen einer regelmäßigen Qualitätssicherung unterziehen läßt, sofern dies zur Gewährleistung ordnungsgemäßer Untersuchungen und Beurteilungen erforderlich ist.
-(4) Vor Erteilung einer Ermächtigung zur Durchführung von Untersuchungen, die zur Feststellung der gesundheitlichen Eignung für die Ausübung von Tätigkeiten dienen, die eine Berufskrankheit verursachen können, ist die Allgemeine Unfallversicherungsanstalt zu hören.
-(5) Die Ermächtigung ist vom Bundesminister für Arbeit, Soziales und Konsumentenschutz zu widerrufen, wenn
-- 1. die Untersuchung oder die Auswertung der Ergebnisse mangelhaft vorgenommen wurde, insbesondere gegen die Bestimmungen dieses Bundesgesetzes über die Durchführung von Eignungs- und Folgeuntersuchungen verstoßen wurde, oder
-- 2. die Voraussetzungen für die Erteilung der Ermächtigung nicht mehr vorliegen oder Auflagen, unter denen die Ermächtigung erteilt wurde, nicht eingehalten werden.
-(5a) Die Ermächtigung erlischt, wenn der/die Ermächtigte innerhalb der letzten fünf Jahre keine entsprechenden Untersuchungen vorgenommen hat.
-(6) Abs. 1 bis 5 gilt auch für wiederkehrende Untersuchungen der Hörfähigkeit und für sonstige besondere Untersuchungen, sofern nach der Art der Untersuchung für deren Durchführung eine besondere persönliche Qualifikation oder besondere sachliche Voraussetzungen erforderlich sind.
-(7) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat jährlich eine Liste der ermächtigten Ärzte zu erstellen und im Internet zu veröffentlichen. Diese Liste hat zu enthalten: Namen, Anschrift und Telefonnummer der Ärzte sowie die Art der Untersuchung, für die eine Ermächtigung vorliegt.
+**Ermächtigte Ärzte und Ärztinnen**
+§ 56. (1) Eignungs- und Folgeuntersuchungen sind von ermächtigten Ärzten und Ärztinnen durchzuführen und zu beurteilen. Ein Arzt/Eine Ärztin gilt als ermächtigt, wenn folgende Voraussetzungen vorliegen und eine Eintragung in die Liste nach Abs. 6 erfolgt ist:
+- 1. Berechtigung zur selbständigen Ausübung des ärztlichen Berufes im Sinne des Ärztegesetzes 1998 – ÄrzteG 1998, BGBl. I Nr. 169/1998,
+- 2. Abschluss einer von dem/der Bundesminister/in für Gesundheit und Frauen anerkannten arbeitsmedizinischen Ausbildung gemäß § 38 ÄrzteG 1998,
+- 3. apparative Ausstattung um die Untersuchungen durchführen zu können, wobei zu Teilbereichen der jeweiligen Untersuchung auch andere Ärzte/Ärztinnen oder geeignete Labors mit apparativer Ausstattung für die Durchführung der Untersuchungen herangezogen werden können.
+(2) Der Arzt/Die Ärztin hat dem Bundesminister für Arbeit, Soziales und Konsumentenschutz zu melden:
+- 1. vor der erstmaligen Durchführung der jeweiligen Untersuchung: Genaue Angabe der Arbeitsstoffe oder Einwirkungen, für die die Untersuchung durchgeführt werden soll, Name, Anschrift, Telefonnummer, E-Mail-Adresse samt schriftlicher Nachweise über das Vorliegen der Voraussetzungen nach Abs. 1,
+- 2. allfällige Änderungen der Angaben nach Z 1 sowie Voraussetzungen nach Abs. 1,
+- 3. die Einstellung der jeweiligen Untersuchung oder der Tätigkeit.
+(3) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat auf Grund der Meldung nach Abs. 2 Z 1 zu überprüfen, ob die Voraussetzungen nach Abs. 1 vorliegen. Der Allgemeinen Unfallversicherungsanstalt ist Gelegenheit zu geben, im Rahmen der Überprüfung Stellung zu nehmen, wenn es sich um Untersuchungen handelt, die zur Feststellung der gesundheitlichen Eignung für die Ausübung von Tätigkeiten dienen, die eine Berufskrankheit verursachen können.
+(4) Ermächtigte Ärzte/Ärztinnen müssen die Untersuchungen einer regelmäßigen Qualitätssicherung, die den neuesten Erkenntnissen auf dem Gebiet der Arbeitsmedizin entspricht, unterziehen. Sie müssen den Ärzten und Ärztinnen der Arbeitsinspektion auf Verlangen Einsicht in die Unterlagen zur Qualitätssicherung und zur für die Untersuchungen einschlägigen Fortbildung nach § 49 ÄrzteG 1998 gewähren oder Kopien dieser Unterlagen übermitteln sowie Auskünfte dazu erteilen.
+(5) Abs. 4 gilt auch für andere Ärzte/Ärztinnen und Labors nach Abs. 1 Z 3.
+(6) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat eine Liste der ermächtigten Ärzte und Ärztinnen zu erstellen und regelmäßig zu aktualisieren sowie im Internet zu veröffentlichen. Diese Liste hat zu enthalten: Namen, Anschrift, Telefonnummer, E-Mail-Adresse der Ärzte/Ärztinnen sowie die Art der Untersuchung, auf die sich die Eintragung in die Liste bezieht. In diese Liste sind alle Ärzte und Ärztinnen aufzunehmen, bei denen die Überprüfung gemäß Abs. 3 ergeben hat, dass sie die Voraussetzungen nach Abs. 1 erfüllen. Ergibt die Überprüfung, dass die Voraussetzungen nach Abs. 1 nicht erfüllt sind, ist der Arzt/die Ärztin zur Behebung der Mängel schriftlich aufzufordern. Werden die Voraussetzungen nach Abs. 1 weiterhin nicht erfüllt, hat keine Aufnahme in die Liste zu erfolgen. Auf Antrag des Arztes/der Ärztin ist dies mit Bescheid festzustellen.
+(7) Ein Arzt/Eine Ärztin ist von der Liste nach Abs. 6 zu streichen, wenn
+- 1. die Voraussetzungen nach Abs. 1 nicht mehr vorliegen oder
+- 2. gegen die für ermächtigte Ärzte/Ärztinnen geltenden Bestimmungen dieses Bundesgesetzes oder der Verordnung über die Gesundheitsüberwachung verstoßen wurde oder
+- 3. innerhalb der letzten fünf Jahre keine entsprechende Untersuchung vorgenommen wurde.
+Vor der Streichung ist dem Arzt/der Ärztin Gelegenheit zu geben, Stellung zu nehmen. Auf Antrag des Arztes/der Ärztin ist mit Bescheid festzustellen, dass die Voraussetzungen für eine Streichung vorliegen.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40144427","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
@@ -929,7 +939,7 @@ gekennzeichnet oder deklariert ist, können Arbeitgeber/innen, die über keine a
 - 2. An Verkaufsständen im Freien, die organisatorisch und räumlich im Zusammenhang mit Verkaufsläden oder sonstigen Betriebsgebäuden stehen, dürfen Arbeitnehmer außerdem nur beschäftigt werden, wenn die Außentemperatur am Verkaufsstand mehr als + 16 ºC beträgt.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40145562","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
+<!-- {"label":"§ 62","id":"NOR40196058","since":"2017-08-01","amended_by":"BGBl. I Nr. 126/2017"} -->
 
 **Fachkenntnisse und besondere Aufsicht**
 § 62. (1) Zu Arbeiten, die mit einer besonderen Gefahr für die damit beschäftigten oder für andere Arbeitnehmer verbunden sind, dürfen nur Arbeitnehmer herangezogen werden, die
@@ -941,7 +951,7 @@ gekennzeichnet oder deklariert ist, können Arbeitgeber/innen, die über keine a
 (4) Wenn es für eine sichere Durchführung der Arbeiten erforderlich ist, hat die Organisation und Vorbereitung durch Personen zu erfolgen, die hiefür geeignet sind und die erforderlichen Fachkenntnisse nachweisen. Dies gilt für Vorbereitungs- und Organisationsarbeiten betreffend besonders gefährliche Arbeiten unter Spannung, bühnentechnische und beleuchtungstechnische Arbeiten sowie sonstige Arbeiten, für die hinsichtlich der Vorbereitung und Organisation vergleichbare Anforderungen bestehen.
 (5) Wenn es mit Rücksicht auf die mit der Arbeit verbundenen Gefahren oder die spezifischen Arbeitsbedingungen erforderlich ist, dürfen Arbeiten nur unter Aufsicht einer geeigneten Person durchgeführt werden. Taucherarbeiten, bestimmte Bauarbeiten sowie sonstige Arbeiten, die hinsichtlich der Gefahren oder der Arbeitsbedingungen vergleichbar sind, dürfen nur unter Aufsicht von Personen durchgeführt werden, die hiefür geeignet sind und über fachliche Kenntnisse verfügen.
 (6) Abs. 2 bis 5 gelten auch für den Arbeitgeber soweit dies zur Vermeidung einer Gefahr für die, Sicherheit oder die Gesundheit der Arbeitnehmer erforderlich ist.
-(7) Arbeitgeber haben ein Verzeichnis jener Arbeitnehmer zu führen, die Tätigkeiten im Sinne des Abs. 2 bis 5, ausgenommen das Führen von Kranen und Staplern, durchführen. Dieses Verzeichnis muß auch Angaben über den Nachweis der Fachkenntnisse enthalten. Das Verzeichnis ist stets auf dem aktuellen Stand zu halten.
+(Anm.: Abs 7 aufgehoben durch Art. 1 Z 6, BGBl. I Nr. 126/2017)
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40139199","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
@@ -1145,7 +1155,7 @@ Zu diesen Maßnahmen zählen insbesondere:
 - 3. die Belegschaftsorgane auf Verlangen beraten.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40026467","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 77","id":"NOR40196059","since":"2017-08-01","amended_by":"BGBl. I Nr. 126/2017"} -->
 
 **Tätigkeiten der Sicherheitsfachkräfte**
 § 77. In die Präventionszeit der Sicherheitsfachkräfte darf nur die für folgende Tätigkeiten aufgewendete Zeit eingerechnet werden:
@@ -1153,19 +1163,19 @@ Zu diesen Maßnahmen zählen insbesondere:
 - 2. die Beratung der Arbeitnehmer, der Sicherheitsvertrauenspersonen und der Belegschaftsorgane in Angelegenheiten der Arbeitssicherheit und der menschengerechten Arbeitsgestaltung,
 - 3. die Besichtigung der Arbeitsstätten, Baustellen und auswärtigen Arbeitsstellen sowie die Teilnahme an Besichtigungen durch das Arbeitsinspektorat,
 - 4. die Ermittlung und Untersuchung der Ursachen von Arbeitsunfällen und arbeitsbedingten Erkrankungen sowie die Auswertung dieser Ermittlungen und Untersuchungen,
-- 4a. die Überprüfung und Anpassung der nach den Arbeitnehmerschutzvorschriften erforderlichen Ermittlung und Beurteilung der Gefahren und der festgelegten Maßnahmen samt Anpassung der Sicherheits- und Gesundheitsschutzdokumente,
-- 5. die Weiterbildung bis zum Höchstausmaß von 15% der für sie festgelegten jährlichen Präventionszeit,
+- 4a. die nach den Arbeitnehmerschutzvorschriften erforderliche Ermittlung und Beurteilung der Gefahren und Festlegung von Maßnahmen samt Dokumentation im Sicherheits- und Gesundheitsschutzdokument sowie deren Überprüfung und Anpassung, 5. die Weiterbildung bis zum Höchstausmaß von 15% der für sie festgelegten jährlichen Präventionszeit,
 - 6. die Tätigkeit im Rahmen des Arbeitsschutzausschusses und des zentralen Arbeitsschutzausschusses,
 - 7. die Dokumentation der Tätigkeit und der Ergebnisse von Untersuchungen sowie die Erstellung von Berichten und Programmen auf dem Gebiet der Arbeitssicherheit und der Arbeitsgestaltung und
 - 8. die Koordination der Tätigkeit mehrerer Sicherheitsfachkräfte.
 
 ## § 77a
-<!-- {"label":"§ 77a","id":"NOR40026468","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 77a","id":"NOR40196060","since":"2017-08-01","amended_by":"BGBl. I Nr. 126/2017"} -->
 
 **Begehungen in Arbeitsstätten mit bis zu 50 Arbeitnehmern**
 § 77a. (1) In Arbeitsstätten mit bis zu 50 Arbeitnehmern hat die sicherheitstechnische und arbeitsmedizinische Betreuung in Form von Begehungen durch eine Sicherheitsfachkraft und durch einen Arbeitsmediziner zu erfolgen.
-(2) Regelmäßige Begehungen haben mindestens in den in Z 1 und 2 genannten Zeitabständen sowohl durch eine Sicherheitsfachkraft als auch durch einen Arbeitsmediziner, nach Möglichkeit gemeinsam, zu erfolgen. Diese Begehungen haben sich auf die Aufgaben der Präventivfachkräfte gemäß § 76 Abs. 1 und 3 und § 81 Abs. 1 und 3 in der Arbeitsstätte, einschließlich aller dazugehörigen Baustellen und auswärtigen Arbeitsstellen, zu beziehen:
+(2) Regelmäßige Begehungen haben mindestens in den in Z 1, 1a und 2 genannten Zeitabständen sowohl durch eine Sicherheitsfachkraft als auch durch einen Arbeitsmediziner, nach Möglichkeit gemeinsam, zu erfolgen. Diese Begehungen haben sich auf die Aufgaben der Präventivfachkräfte gemäß § 76 Abs. 1 und 3 und § 81 Abs. 1 und 3 in der Arbeitsstätte, einschließlich aller dazugehörigen Baustellen und auswärtigen Arbeitsstellen, zu beziehen:
 - 1. in Arbeitsstätten mit 1 bis 10 Arbeitnehmern: mindestens einmal in zwei Kalenderjahren,
+- 1a. in Arbeitsstätten mit 1 bis 10 Arbeitnehmern, in denen nur Büroarbeitsplätze sowie Arbeitsplätze mit Büroarbeitsplätzen vergleichbaren Gefährdungen und Belastungen eingerichtet sind: mindestens einmal in drei Kalenderjahren,
 - 2. in Arbeitsstätten mit 11 bis 50 Arbeitnehmern: mindestens einmal im Kalenderjahr.
 (3) Darüber hinaus sind weitere Begehungen je nach Erfordernis zu veranlassen. Bezieht sich eine aus Anlaß der in §§ 76 Abs. 3 und 81 Abs. 3 genannten Fälle veranlaßte Begehung auf alle Aspekte von Sicherheit und Gesundheitsschutz, gilt diese als Begehung nach Abs. 2.
 (4) Arbeitgeber haben bei Begehungen nach Abs. 2 und 3 dafür zu sorgen, daß nach Möglichkeit alle Arbeitnehmer anwesend sind, soweit sie nicht durch Urlaub, Krankenstand oder sonstige wichtige persönliche Gründe oder zwingende betriebliche Gründe verhindert sind.
@@ -1189,11 +1199,11 @@ Zu diesen Maßnahmen zählen insbesondere:
 (4) Die Arbeitgeber haben die Sicherheitsvertrauenspersonen und die Belegschaftsorgane, sind weder Sicherheitsvertrauenspersonen bestellt noch Belegschaftsorgane errichtet, alle Arbeitnehmer, von ihrer Absicht, für eine Arbeitsstätte ein Präventionszentrum in Anspruch zu nehmen oder die sicherheitstechnische Betreuung selbst durchzuführen, zu informieren und mit ihnen darüber zu beraten.
 
 ## § 78a
-<!-- {"label":"§ 78a","id":"NOR40144431","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
+<!-- {"label":"§ 78a","id":"NOR40196061","since":"2017-08-01","amended_by":"BGBl. I Nr. 126/2017"} -->
 
 **Präventionszentren der Unfallversicherungsträger**
-§ 78a. (1) Für die sicherheitstechnische und arbeitsmedizinische Betreuung der Arbeitnehmer in Arbeitsstätten mit bis zu 50 Arbeitnehmern hat der zuständige Träger der Unfallversicherung Präventionszentren einzurichten. Diesen Präventionszentren müssen Sicherheitsfachkräfte mit den Fachkenntnissen nach § 74 und Arbeitsmediziner mit der Ausbildung nach § 79 Abs. 2, das erforderliche Fach- und Hilfspersonal und die zur arbeitsmedizinischen und sicherheitstechnischen Betreuung erforderlichen Einrichtungen, Geräte und Mittel zur Verfügung stehen. Der zuständige Träger der Unfallversicherung hat sich dabei vorrangig externer Präventivfachkräfte und sicherheitstechnischer und arbeitsmedizinischer Zentren zu bedienen, die die Betreuungsleistungen in seinem Auftrag zu erbringen haben.
-(2) Die Präventionszentren haben Verlangen der Arbeitgeber auf Begehung und Betreuung unter Berücksichtigung der Dringlichkeit so bald als möglich, bei Gefahr im Verzug unverzüglich, nachzukommen und darüber hinaus nach pflichtgemäßem Ermessen den Arbeitgebern von sich aus die sicherheitstechnische und arbeitsmedizinische Betreuung für Arbeitsstätten mit bis zu 50 Arbeitnehmern anzubieten. Die Präventionszentren können die Betreuung ablehnen, wenn ihnen der Arbeitgeber die erforderlichen Informationen und Unterlagen gemäß § 76 Abs. 2 oder § 81 Abs. 2 nicht zur Verfügung stellt. Das Präventionszentrum hat das zuständige Arbeitsinspektorat spätestens binnen zwei Wochen von jeder erfolgten Ablehnung der Betreuung einer Arbeitsstätte unter Bekanntgabe von Namen oder sonstiger Bezeichnung des Arbeitgebers sowie Anschrift der Arbeitsstätte zu verständigen.
+§ 78a. (1) Für die sicherheitstechnische und arbeitsmedizinische Betreuung der Arbeitnehmer in Arbeitsstätten mit bis zu 50 Arbeitnehmern hat der zuständige Träger der Unfallversicherung Präventionszentren einzurichten. Diesen Präventionszentren müssen Sicherheitsfachkräfte mit den Fachkenntnissen nach § 74 und Arbeitsmediziner mit der Ausbildung nach § 79 Abs. 2, das erforderliche Fach- und Hilfspersonal und die zur arbeitsmedizinischen und sicherheitstechnischen Betreuung erforderlichen Einrichtungen, Geräte und Mittel zur Verfügung stehen. Der zuständige Träger der Unfallversicherung kann sich dabei externer Präventivfachkräfte und sicherheitstechnischer und arbeitsmedizinischer Zentren bedienen, die die Betreuungsleistungen in seinem Auftrag zu erbringen haben.
+(2) Die Präventionszentren haben auf Verlangen der Arbeitgeber nach Begehung und Betreuung unter Berücksichtigung der Dringlichkeit so bald als möglich, bei Gefahr im Verzug unverzüglich, nachzukommen und darüber hinaus nach pflichtgemäßem Ermessen den Arbeitgebern von sich aus die sicherheitstechnische und arbeitsmedizinische Betreuung für Arbeitsstätten mit bis zu 50 Arbeitnehmern anzubieten. Die Präventionszentren können die Betreuung ablehnen, wenn ihnen der Arbeitgeber die erforderlichen Informationen und Unterlagen gemäß § 76 Abs. 2 oder § 81 Abs. 2 nicht zur Verfügung stellt. Das Präventionszentrum hat das zuständige Arbeitsinspektorat spätestens binnen zwei Wochen von jeder erfolgten Ablehnung der Betreuung einer Arbeitsstätte unter Bekanntgabe von Namen oder sonstiger Bezeichnung des Arbeitgebers sowie Anschrift der Arbeitsstätte zu verständigen.
 (3) Nimmt der Arbeitgeber ein Präventionszentrum in Anspruch, sind die Sicherheitsvertrauenspersonen und die Belegschaftsorgane, sind weder Sicherheitsvertrauenspersonen bestellt noch Belegschaftsorgane errichtet, alle Arbeitnehmer, berechtigt, direkt beim zuständigen Unfallversicherungsträger Auskunftserteilung, Beratung und Zusammenarbeit und erforderlichenfalls Begehungen durch ein Präventionszentrum zu verlangen. Die Präventionszentren haben die Quelle solcher Verlangen als vertraulich zu behandeln. Abs. 2 erster Halbsatz gilt sinngemäß.
 (4) Die §§ 76 Abs. 1 bis 3, 81 Abs. 1 bis 3, 84 Abs. 1 und 4, 85 Abs. 1 und § 86 gelten sinngemäß. Weiters gilt § 85 Abs. 3 sinngemäß mit der Maßgabe, daß die Sicherheitsvertrauenspersonen und Belegschaftsorgane auch beizuziehen sind, wenn die Begehungen nicht gemeinsam erfolgen.
 (5) Das Präventionszentrum hat nach jeder Begehung dem Arbeitgeber die Begehungsergebnisse und allfällige Vorschläge zur Verbesserung der Arbeitsbedingungen in bezug auf Sicherheit und Gesundheitsschutz, allenfalls unter Bekanntgabe einer Dringlichkeitsreihung, schriftlich bekanntzugeben. Der Arbeitgeber hat diese Verbesserungsvorschläge sowie sonstige vom Präventionszentrum übermittelte Informationen und Unterlagen den Belegschaftsorganen und den Sicherheitsvertrauenspersonen zu übermitteln. Wenn keine Sicherheitsvertrauenspersonen bestellt sind, sind die Verbesserungsvorschläge des Präventionszentrums sowie allfällige sonstige Informationen und Unterlagen an geeigneter Stelle zur Einsichtnahme durch die Arbeitnehmer aufzulegen. Der Arbeitgeber hat die Verbesserungsvorschläge bei der Festlegung von Maßnahmen nach § 4 Abs. 3 und Abs. 4 zu berücksichtigen.
@@ -1283,7 +1293,7 @@ Zu diesen Maßnahmen zählen insbesondere:
 (5) Arbeitgeber haben dafür zu sorgen, daß alle Arbeitnehmer sich auf Wunsch einer regelmäßigen geeigneten Überwachung der Gesundheit je nach den Gefahren für ihre Sicherheit und Gesundheit am Arbeitsplatz durch die Arbeitsmediziner unterziehen können. Die Regelungen über besondere Eignungs- und Folgeuntersuchungen bleiben unberührt.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40026473","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 82","id":"NOR40196062","since":"2017-08-01","amended_by":"BGBl. I Nr. 126/2017"} -->
 
 **Tätigkeiten der Arbeitsmediziner**
 § 82. In die Präventionszeit der Arbeitsmediziner darf nur die für folgende Tätigkeiten aufgewendete Zeit eingerechnet werden:
@@ -1291,7 +1301,7 @@ Zu diesen Maßnahmen zählen insbesondere:
 - 2. die Beratung der Arbeitnehmer, der Sicherheitsvertrauenspersonen und der Belegschaftsorgane in Angelegenheiten des Gesundheitsschutzes, der auf die Arbeitsbedingungen bezogenen Gesundheitsförderung und der menschengerechten Arbeitsgestaltung,
 - 3. die Besichtigung der Arbeitsstätten, Baustellen und auswärtigen Arbeitsstellen sowie die Teilnahme an Besichtigungen durch das Arbeitsinspektorat,
 - 4. die Ermittlung und Untersuchung der Ursachen von arbeitsbedingten Erkrankungen und Gesundheitsgefahren sowie die Auswertung dieser Ermittlungen und Untersuchungen,
-- 4a. die Überprüfung und Anpassung der nach den Arbeitnehmerschutzvorschriften erforderlichen Ermittlung und Beurteilung der Gefahren und der festgelegten Maßnahmen samt Anpassung der Sicherheits- und Gesundheitsschutzdokumente,
+- 4a. die nach den Arbeitnehmerschutzvorschriften erforderliche Ermittlung und Beurteilung der Gefahren und Festlegung von Maßnahmen samt Dokumentation im Sicherheits- und Gesundheitsschutzdokument sowie deren Überprüfung und Anpassung,
 - 5. die arbeitsmedizinische Untersuchung von Arbeitnehmern bis zum Höchstausmaß von 20% der für sie festgelegten jährlichen Präventionszeit,
 - 6. die Durchführung von Schutzimpfungen, die mit der Tätigkeit der Arbeitnehmer im Zusammenhang stehen,
 - 7. die Weiterbildung bis zum Höchstausmaß von 15% der für sie festgelegten jährlichen Präventionszeit,
@@ -1577,12 +1587,12 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter von Österreichs Ener
 (3) Arbeitgeber sind verpflichtet, dem zuständigen Arbeitsinspektorat Arbeiten, die mit einer besonderen Gefahr für die damit beschäftigten Arbeitnehmer verbunden sind, zu melden, sofern dies in einer Verordnung nach diesem Bundesgesetz festgelegt ist.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40149489","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
+<!-- {"label":"§ 99","id":"NOR40196063","since":"2017-08-01","amended_by":"BGBl. I Nr. 126/2017"} -->
 
 **Behördenzuständigkeit**
 § 99. Soweit in diesem Bundesgesetz auf die „zuständige Behörde“ verwiesen wird, ist darunter zu verstehen:
 - 1. bei nach der Gewerbeordnung 1994 genehmigungspflichtigen Betriebsanlagen die nach der Gewerbeordnung 1994 in erster Instanz zuständige Genehmigungsbehörde, bei sonstigen der Gewerbeordnung 1994 unterliegenden Tätigkeiten die Bezirksverwaltungsbehörde,
-- 2. bei den in § 93 Abs. 1 Z 2 bis 9 angeführten Arbeitsstätten die nach den angeführten Bestimmungen in erster Instanz zuständige Genehmigungsbehörde,
+- 2. bei den in § 93 Abs. 1 Z 2 bis 10 angeführten Arbeitsstätten die nach den angeführten Bestimmungen in erster Instanz zuständige Genehmigungsbehörde,
 - 3. bei Krankenanstalten, deren Errichtung und Betrieb nach den in Ausführung des Bundesgesetzes über Krankenanstalten und Kuranstalten (KAKuG), BGBl. Nr. 1/1957, ergangenen landesgesetzlichen Bestimmungen einer Genehmigung durch die Landesregierung bedarf, der Landeshauptmann,
 (Anm.: Z 3a aufgehoben durch BGBl. I Nr. 118/2012)
 - 4. bei Theater- oder Kinobetrieben sowie sonstigen Veranstaltungsstätten, deren Errichtung und Betrieb nach landesgesetzlichen Bestimmungen einer Genehmigung durch die Landesregierung bedarf, der Landeshauptmann,
@@ -1696,12 +1706,14 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter von Österreichs Ener
 § 111. Bescheidmäßige Vorschreibungen und Ausnahmegenehmigungen gemäß § 1 Abs. 2 und 3 der Verordnung BGBl. Nr. 183/1923, gemäß § 2 der Verordnung BGBl. Nr. 184/1923, gemäß § 1 Abs. 2 der Verordnung BGBl. Nr. 185/1923 und gemäß § 1 Abs. 2 der Verordnung BGBl. Nr. 186/1923 bleiben unberührt.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40170204","since":"2015-06-01","amended_by":"BGBl. I Nr. 60/2015"} -->
+<!-- {"label":"§ 112","id":"NOR40196064","since":"2017-08-01","amended_by":"BGBl. I Nr. 126/2017"} -->
 
 **Gesundheitsüberwachung**
 § 112. (1) §§ 49, 50, 52 bis 54, 57 und 58 treten mit 1. Juli 1995 in Kraft.
 (Anm.: Abs. 1a und 2 aufgehoben durch BGBl. I Nr. 159/2001)
-(3) Die gemäß § 8 Abs. 4 des Arbeitnehmerschutzgesetzes erteilten Ermächtigungen bleiben nach Maßgabe der folgenden Bestimmungen aufrecht: Für diese Ermächtigungen gilt § 56 Abs. 3, 5 und 5a. Die ermächtigten Ärzte haben dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz auf Verlangen Auskunft darüber zu erteilen, ob und welche besonderen ärztlichen Untersuchungen im Sinne der Verordnung BGBl. Nr. 39/1974 sie in den letzten fünf Jahren vor Inkrafttreten dieses Bundesgesetzes durchgeführt haben. Wird diese Auskunft nicht erteilt oder wurden in den letzten fünf Jahren keine Untersuchungen durchgeführt, so erlischt die Ermächtigung.
+(3) Für ermächtigte Ärztinnen und Ärzte gilt Folgendes:
+- 1. Ärztinnen und Ärzte, die am 1. August 2017 über eine aufrechte Ermächtigung gemäß § 56 in der Fassung vor der Novelle BGBl. I Nr. 126/2017 oder gemäß § 8 Abs. 4 des Arbeitnehmerschutzgesetzes verfügen, sind in die Liste nach § 56 aufzunehmen, sofern nicht Z 2 anzuwenden ist.
+- 2. Beim Bundesminister für Arbeit, Soziales und Konsumentenschutz am 1. August 2017 anhängige Verwaltungsverfahren nach § 56 in der Fassung vor der Novelle BGBl. I Nr. 126/2017 sind einzustellen. Die vorgelegten Nachweise sind nach § 56 zu behandeln.
 (4) Bescheide, die gemäß § 8 des Arbeitnehmerschutzgesetzes in Verbindung mit § 2 Abs. 4, § 3 Abs. 7 und § 4 Abs. 4 letzter Satz der Verordnung BGBl. Nr. 39/1974 erlassen wurden, bleiben unberührt. Diese Bescheide sind auf Antrag des Arbeitgebers oder von Amts wegen aufzuheben, wenn die Voraussetzungen nicht mehr vorliegen. Bescheide gemäß § 3 Abs. 6 letzter Halbsatz, § 3 Abs. 8, § 4 Abs. 2 letzter Satz und § 4 Abs. 3 der Verordnung BGBl. Nr. 39/1974 werden mit Inkrafttreten einer Verordnung gemäß § 59 dieses Bundesgesetzes gegenstandslos.
 (5) Für die Gesundheitsüberwachung bei Druckluft- und Taucherarbeiten gilt § 119.
 
@@ -1901,7 +1913,7 @@ Für die Änderung dieser Arbeitsstätten ist eine Bewilligung gemäß § 92 Abs
 § 128. Die in diesem Bundesgesetz enthaltenen Verweise auf andere Bundesgesetze gelten als Verweis auf die jeweils geltende Fassung, soweit in den einzelnen Verweisen nicht auf eine bestimmte Fassung verwiesen wird.
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR40149492","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
+<!-- {"label":"§ 130","id":"NOR40196065","since":"2017-08-01","amended_by":"BGBl. I Nr. 126/2017"} -->
 
 **Strafbestimmungen**
 § 130. (1) Eine Verwaltungsübertretung, die mit Geldstrafe von 166 bis 8 324 €, im Wiederholungsfall mit Geldstrafe von 333 bis 16 659 € zu bestrafen ist, begeht, wer als Arbeitgeber entgegen diesem Bundesgesetz oder den dazu erlassenen Verordnungen
@@ -1917,15 +1929,15 @@ Für die Änderung dieser Arbeitsstätten ist eine Bewilligung gemäß § 92 Abs
 - 10. die Koordinationspflichten verletzt,
 - 11. die Informations-, Beteiligungs- oder Anhörungspflichten gegenüber den Arbeitnehmern oder die Unterweisungspflicht verletzt,
 - 12. die Verpflichtung zur Bestellung von Sicherheitsvertrauenspersonen in Betrieben gemäß § 10 Abs. 2 und 3, in denen regelmäßig mehr als 50 Arbeitnehmer beschäftigt werden, oder in Arbeitsstätten gemäß § 10 Abs. 4, in denen regelmäßig mehr als 50 Arbeitnehmer beschäftigt werden, oder die Pflichten gegenüber den Sicherheitsvertrauenspersonen verletzt,
-- 13. die Verpflichtung zur Erstellung, Aufbewahrung und Übermittlung von Aufzeichnungen und Berichten über Arbeitsunfälle verletzt, ausgenommen die Aufzeichnungspflicht nach § 16 Abs. 1 Z 3,
+- 13. die Verpflichtung zur Erstellung, Aufbewahrung und Übermittlung von Aufzeichnungen und Berichten über Arbeitsunfälle verletzt,
 - 14. die Instandhaltungs-, Reinigungs- oder Prüfpflichten verletzt,
 - 15. die Verpflichtungen betreffend die Einrichtung und den Betrieb von Arbeitsstätten oder Baustellen einschließlich der Sozial- und Sanitäreinrichtungen verletzt,
 - 16. die Verpflichtungen betreffend die Beschaffenheit, die Aufstellung, die Benutzung, die Prüfung oder die Wartung von Arbeitsmitteln verletzt,
 - 17. die Verpflichtungen betreffend Arbeitsstoffe verletzt,
 - 18. die Verpflichtungen betreffend Eignungs- und Folgeuntersuchungen, wiederkehrende Untersuchungen der Hörfähigkeit sowie sonstige besondere Untersuchungen verletzt,
 - 19. die Verpflichtungen betreffend die Vorbereitung, Gestaltung und Durchführung von Arbeitsvorgängen oder die Einrichtung, Beschaffenheit und Erhaltung von Arbeitsplätzen verletzt,
-- 20. Arbeitnehmer mit Arbeiten gemäß § 62 Abs. 1 bis 3 beschäftigt, obwohl sie die zu deren Durchführung erforderlichen Voraussetzungen nicht erfüllen, oder selbst entgegen § 62 Abs. 7 solche Arbeiten durchführt,
-- 21. nicht dafür sorgt, daß die Organisation und Vorbereitung von Arbeiten gemäß § 62 Abs. 4 durch Personen erfolgt, die hiefür geeignet sind und die erforderlichen Fachkenntnisse nachweisen, oder selbst die Organisation und Vorbereitung entgegen § 62 Abs. 7 durchführt,
+- 20. Arbeitnehmer mit Arbeiten gemäß § 62 Abs. 1 bis 3 beschäftigt, obwohl sie die zu deren Durchführung erforderlichen Voraussetzungen nicht erfüllen, oder selbst entgegen § 62 Abs. 6 solche Arbeiten durchführt,
+- 21. nicht dafür sorgt, daß die Organisation und Vorbereitung von Arbeiten gemäß § 62 Abs. 4 durch Personen erfolgt, die hiefür geeignet sind und die erforderlichen Fachkenntnisse nachweisen, oder selbst die Organisation und Vorbereitung entgegen § 62 Abs. 6 durchführt,
 - 22. Arbeitnehmer beschäftigt, ohne daß die gemäß § 62 Abs. 5 erforderliche Aufsicht gewährleistet ist,
 - 23. die Verpflichtungen im Zusammenhang mit der Handhabung von Lasten verletzt,
 - 24. die Verpflichtungen betreffend Lärm oder sonstigen Einwirkungen und Belastungen verletzt,

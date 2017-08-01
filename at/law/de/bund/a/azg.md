@@ -204,7 +204,7 @@ im Durchschnitt 40 Stunden bzw. die durch Kollektivvertrag festgelegte Normalarb
 (3) Der Berechnung des Zuschlages ist der auf die einzelne Arbeitsstunde entfallende Normallohn zugrunde zu legen. Bei Akkord-, Stück- und Gedinglöhnen ist dieser nach dem Durchschnitt der letzten 13 Wochen zu bemessen. Durch Kollektivvertrag kann auch eine andere Berechnungsart vereinbart werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40166321","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
+<!-- {"label":"§ 11","id":"NOR40196082","since":"2017-08-01","amended_by":"BGBl. I Nr. 126/2017"} -->
 
 **ABSCHNITT 3**
 **Ruhepausen und Ruhezeiten**
@@ -214,8 +214,8 @@ im Durchschnitt 40 Stunden bzw. die durch Kollektivvertrag festgelegte Normalarb
 (3) Bei Arbeiten, die werktags und sonntags einen ununterbrochenen Fortgang erfordern, sind den in Wechselschichten beschäftigten Arbeitnehmern anstelle der Pausen im Sinne des Abs. 1 Kurzpausen von angemessener Dauer zu gewähren. Eine derartige Pausenregelung kann auch bei sonstiger durchlaufender mehrschichtiger Arbeitsweise getroffen werden.
 (4) Arbeitnehmern, die Nachtschwerarbeit im Sinne des Art. VII Abs. 2 oder 4, einer Verordnung nach Art. VII Abs. 3 oder eines Kollektivvertrages gemäß Art. VII Abs. 6 des Nachtschwerarbeitsgesetzes (NSchG), BGBl. Nr. 354/1981, leisten, ist während jeder Nacht, in der diese Arbeit geleistet wird, jedenfalls eine Kurzpause von mindestens 10 Minuten zu gewähren. Mit dem Arbeitsablauf üblicherweise verbundene Unterbrechungen in der Mindestdauer von zehn Minuten, die zur Erholung verwendet werden können, können auf die Kurzpausen angerechnet werden.
 (5) Die Betriebsvereinbarung, in Betrieben, in denen kein Betriebsrat errichtet ist, das Arbeitsinspektorat, kann eine Verkürzung der Ruhepause auf mindestens 15 Minuten zulassen, wenn es im Interesse der Arbeitnehmer gelegen oder aus betrieblichen Gründen notwendig ist. Wird die Ruhepause gemäß Abs. 1 geteilt, muß ein Teil mindestens 15 Minuten betragen.
-(6) Das Arbeitsinspektorat kann ferner für Betriebe, Betriebsabteilungen oder für bestimmte Arbeiten (zum Beispiel Fließbandarbeiten) über die Bestimmungen des Abs. 1 hinausgehende Ruhepausen anordnen, wenn die Schwere der Arbeit oder der sonstige Einfluß der Arbeit auf die Gesundheit der Arbeitnehmer dies erfordert.
-(7) Kurzpausen im Sinne der Abs. 3 und 4 sowie Ruhepausen im Sinne des Abs. 6 gelten als Arbeitszeit.
+(6) Kurzpausen im Sinne der Abs. 3 und 4 gelten als Arbeitszeit.
+(Anm.: Abs. 7 aufgehoben durch Art. 3 Z 1, BGBl. I Nr. 126/2017)
 (Anm.: Abs. 8 bis 10 aufgehoben durch BGBl. I Nr. 94/2014)
 
 ## § 12
@@ -763,7 +763,7 @@ Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 § 19g. Die dem Arbeitnehmer auf Grund dieses Abschnittes zustehenden Rechte können durch Arbeitsvertrag weder aufgehoben noch beschränkt werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40188873","since":"2017-01-01","amended_by":"BGBl. I Nr. 114/2016"} -->
+<!-- {"label":"§ 20","id":"NOR40196083","since":"2017-08-01","amended_by":"BGBl. I Nr. 126/2017"} -->
 
 **ABSCHNITT 7**
 **Ausnahmen**
@@ -771,7 +771,7 @@ Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 § 20. (1) In außergewöhnlichen Fällen finden die Bestimmungen der §§ 3 bis 5a, 7 bis 9, 11, 12, 12a Abs. 4 bis 6, 13b bis 15b, 15e, 16, 18, 18a, 18b Abs. 1 und 3 bis 6, 18c Abs. 1, 18d, 18e, 18g bis 18i, 19d Abs. 3 Z 1 und 2, 20a und 20b Abs. 3 bis 6 keine Anwendung auf vorübergehende und unaufschiebbare Arbeiten, die
 - a) zur Abwendung einer unmittelbaren Gefahr für die Sicherheit des Lebens oder für die Gesundheit von Menschen oder bei Notstand sofort vorgenommen werden müssen, oder
 - b) zur Behebung einer Betriebsstörung oder zur Verhütung des Verderbens von Gütern oder eines sonstigen unverhältnismäßigen wirtschaftlichen Sachschadens erforderlich sind, wenn unvorhergesehene und nicht zu verhindernde Gründe vorliegen und andere zumutbare Maßnahmen zur Erreichung dieses Zweckes nicht getroffen werden können.
-(2) Der Arbeitgeber hat die Vornahme von Arbeiten auf Grund des Abs. 1 ehestens, längstens jedoch binnen vier Tagen nach Beginn der Arbeiten dem Arbeitsinspektorat schriftlich anzuzeigen. Die Anzeige hat die Gründe der Arbeitszeitverlängerung sowie die Anzahl der zur Mehrarbeit herangezogenen Arbeitnehmer zu enthalten. Die Aufgabe der Mitteilung bei der Post gilt als Erstattung der Anzeige.
+(2) Der Arbeitgeber hat die Vornahme von Arbeiten auf Grund des Abs. 1 ehestens, längstens jedoch binnen zehn Tagen nach Beginn der Arbeiten dem Arbeitsinspektorat schriftlich anzuzeigen. Die Anzeige hat die Gründe der Arbeitszeitverlängerung sowie die Anzahl der zur Mehrarbeit herangezogenen Arbeitnehmer zu enthalten. Die Aufgabe der Mitteilung bei der Post gilt als Erstattung der Anzeige.
 
 ## § 20a
 <!-- {"label":"§ 20a","id":"NOR12113715","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
@@ -856,7 +856,7 @@ Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 (3) Meldungen nach § 7 Abs. 4 und § 20 Abs. 2 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40188875","since":"2017-01-01","amended_by":"BGBl. I Nr. 114/2016"} -->
+<!-- {"label":"§ 28","id":"NOR40196084","since":"2017-08-01","amended_by":"BGBl. I Nr. 126/2017"} -->
 
 **Strafbestimmungen**
 § 28. (1) Arbeitgeber, die
@@ -877,7 +877,7 @@ sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unt
 nicht gewähren;
 - 4. Arbeitnehmer über die Höchstgrenzen der Fahrzeit gemäß § 18i hinaus einsetzen;
 - 5. Verordnungen gemäß § 12 Abs. 4, § 21 oder § 23 übertreten;
-- 6. Bescheide gemäß § 11 Abs. 1, 5 und 6 nicht einhalten, oder
+- 6. Bescheide gemäß § 11 Abs. 1 und 5 nicht einhalten, oder
 - 7. keine Aufzeichnungen gemäß § 18b Abs. 7, § 18c Abs. 2 sowie § 26 Abs. 1 bis 5 führen,
 sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 72 Euro bis 1 815 Euro, im Wiederholungsfall von 145 Euro bis 1 815 Euro zu bestrafen.
 (3) Arbeitgeber, die
@@ -1004,7 +1004,7 @@ S. 415/1944.
 § 32b. Kollektivverträge, die sich auf die Regelungen einzelner Arbeitsbedingungen beschränken und deren Wirkungsbereich sich fachlich auf die überwiegende Anzahl der Wirtschaftszweige und räumlich auf das ganze Bundesgebiet erstreckt, gelten nicht als Kollektivverträge im Sinne des § 5 Abs. 2 und 3, § 13b Abs. 2 und 3, § 13c Abs. 3, § 14 Abs. 4, § 14a Abs. 1 und 2, § 15a Abs. 5, § 16 Abs. 3 und 4 sowie § 18 Abs. 5.
 
 ## § 32c
-<!-- {"label":"§ 32c","id":"NOR40196138","since":"2016-06-15","amended_by":"BGBl. I Nr. 94/2014"} -->
+<!-- {"label":"§ 32c","id":"NOR40196085","since":"2017-08-01","amended_by":"BGBl. I Nr. 126/2017"} -->
 
 **Übergangsbestimmungen**
 § 32c. (1) Auf Lenker von Kraftfahrzeugen, die auf Grund der Ausnahmebestimmung des Art. II Abs. 1 der 15. Kraftfahrgesetz-Novelle, BGBl. Nr. 456/1993, noch nicht mit einem Kontrollgerät im Sinne der Verordnung (EWG) Nr. 3821/85 ausgerüstet sind, ist § 28 Abs. 1b Z 2 bis zum 31. Dezember 1994 nicht anzuwenden.
@@ -1019,7 +1019,8 @@ S. 415/1944.
 - 2. Ruhepausen gemäß § 13c oder Ruhezeitverlängerungen gemäß § 14 Abs. 3 nicht gewähren.
 (6) Als kollektivvertragliche Regelungen im Sinne des § 18j gelten auch solche, die vor dem Inkrafttreten dieser Bestimmung abgeschlossen wurden, soweit sie den Vorgaben des § 18j entsprechen.
 (7) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung der jeweiligen Verordnungsermächtigung folgenden Tag an erlassen werden. Sie dürfen jedoch frühestens mit dem Inkrafttreten der jeweiligen Verordnungsermächtigung in Kraft treten.
-(Anm.: Abs. 8 wurde nicht vergeben und Abs. 9 ist mit Ablauf des 14.6.2016 außer Kraft getreten)
+(Anm.: Abs. 8 wurde nicht vergeben)
+(9) Mit Inkrafttreten der Änderungen durch das Bundesgesetz BGBl. I Nr. 126/2017 treten Bescheide nach § 11 Abs. 6 außer Kraft. Anhängige Verwaltungsverfahren sind einzustellen.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40166523","since":"2016-06-15","amended_by":"BGBl. I Nr. 94/2014"} -->
