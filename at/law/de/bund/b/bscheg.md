@@ -34,7 +34,7 @@ Brunnenmeisterbetriebe.
 (5) Arbeitskräfteüberlassungsbetriebe fallen bezüglich jener Arbeitnehmer, die gemäß § 2 Abs. 1 lit. h des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes (BUAG) in den Sachbereich der Urlaubsregelung einbezogen sind, in den Geltungsbereich dieses Bundesgesetzes.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40185939","since":"2017-01-01","amended_by":"BGBl. I Nr. 72/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40194426","since":"2017-08-01","amended_by":"BGBl. I Nr. 114/2017"} -->
 
 § 2. Die Bestimmungen dieses Bundesgesetzes finden keine Anwendung auf Personen,
 - a) die vorwiegend Angestelltentätigkeit im Sinne des Angestelltengesetzes, BGBl. Nr. 292/1921, verrichten;
@@ -43,8 +43,8 @@ Brunnenmeisterbetriebe.
 - d) die bis zur Höchstdauer von drei Monaten zu Ausbildungszwecken beschäftigt werden;
 - e) die in einem öffentlich-rechtlichen Dienstverhältnis stehen;
 - f) die Arbeitnehmer öffentlicher Eisenbahnen einschließlich der Straßenbahnen sind;
-- g) die bei Eigenregiearbeiten öffentlich-rechtlicher Körperschaften (§ 1 Abs. 3) beschäftigt werden, wenn für sie auf Grund einer anderen gesetzlichen Vorschrift, einer dienstrechtlichen Regelung (Dienstordnung und dergleichen) oder eines Kollektivvertrages eine Schlechtwetterregelung besteht, die nicht ungünstiger ist als die in diesem Bundesgesetz vorgesehene Regelung.
-(Anm.: lit. h aufgehoben durch BGBl. I Nr. 72/2016)
+- g) die bei Eigenregiearbeiten öffentlich-rechtlicher Körperschaften (§ 1 Abs. 3) beschäftigt werden, wenn für sie auf Grund einer anderen gesetzlichen Vorschrift, einer dienstrechtlichen Regelung (Dienstordnung und dergleichen) oder eines Kollektivvertrages eine Schlechtwetterregelung besteht, die nicht ungünstiger ist als die in diesem Bundesgesetz vorgesehene Regelung;
+- h) die gleichzeitig in zwei Lehrberufen ausgebildet und nicht nur in einem Betrieb nach § 1 beschäftigt werden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40185940","since":"2017-01-01","amended_by":"BGBl. I Nr. 72/2016"} -->
@@ -175,7 +175,7 @@ Brunnenmeisterbetriebe.
 (8) Die §§ 1 Abs. 4, 4 Abs. 5 und 7, 8 Abs. 2, 12 Abs. 5, 6 und 8 sowie 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2004 treten mit 1. August 2004 in Kraft.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40190579","since":"2017-01-19","amended_by":"BGBl. I Nr. 32/2017"} -->
+<!-- {"label":"§ 19","id":"NOR40194427","since":"2017-08-01","amended_by":"BGBl. I Nr. 114/2017"} -->
 
 **Inkrafttreten**
 § 19. (1) § 12 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/1998 tritt mit 1. Juli 1998 in Kraft. Für das Kalenderjahr 1998 ist der Pauschalbetrag gemäß § 12 Abs. 5 letzter Satz gesondert unter Berücksichtigung bereits einbehaltener Einhebungsvergütungen festzusetzen.
@@ -190,6 +190,7 @@ Brunnenmeisterbetriebe.
 (10) § 4, § 5 Abs. 3, § 6 Abs. 1, § 10 Abs. 1 und § 12 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2014 treten mit 1. November 2014 in Kraft.
 (11) §§ 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2016 treten mit 1. Jänner 2017 in Kraft.
 (12) § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2017 tritt mit 1. Jänner 2017 in Kraft.
+(13) § 2 lit. h in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2017 tritt mit 1. August 2017 in Kraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40190580","since":"2017-01-01","amended_by":"BGBl. I Nr. 32/2017"} -->
