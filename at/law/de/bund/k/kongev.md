@@ -96,17 +96,6 @@ language_status: "official"
 - 4. Kontrollkarte 70 Euro.
 (2) Wird in den Fällen des § 4 eine neue Fahrerkarte beantragt (Ersatzkarte), so ist für die Ausstellung der Ersatz-Fahrerkarte ein Kostenersatz von 9 Euro pro angefangenem Jahr der verbleibenden Gültigkeitsdauer zu entrichten.
 
-## § 7
-<!-- {"label":"§ 7","id":"NOR40062291","since":"2005-02-26"} -->
-
-**Übertragung**
-§ 7. Im Sinne des § 102d Abs. 8 KFG 1967 werden folgende Aufgaben auf die Bundesanstalt für Verkehr übertragen:
-- 1. Entgegennahme der Anträge für Werkstattkarten und Kontrollkarten,
-- 2. Prüfung und Erfassung der Daten sowie Übermittlung an das Zentrale Register für Kontrollgerätekarten,
-- 3. Rücknahme abgegebener Karten und Eintragung im Register,
-- 4. Auskunftserteilungen,
-- 5. Aufteilung der eingehobenen Kostenersätze.
-
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40169401","since":"2015-02-27","amended_by":"BGBl. II Nr. 37/2015"} -->
 
