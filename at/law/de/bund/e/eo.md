@@ -404,10 +404,10 @@ so hat er seine bezüglichen Einwendungen, falls sie nicht mittels Recurs gegen 
 (4) Mit dem Antrag auf Aufhebung der Bestätigung der Vollstreckbarkeit kann der Antrag auf Einstellung der Exekution nach Abs. 1 Z 9 verbunden werden. Dieser Antrag ist, wenn er nicht bei dem Gericht eingebracht wird, das die Bestätigung der Vollstreckbarkeit erteilt hat, an dieses zur Erledigung zu leiten.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12020962","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+<!-- {"label":"§ 40","id":"NOR40194079","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **§. 40.**
-(1) Wenn der betreibende Gläubiger nach Entstehung des Executionstitels oder bei gerichtlichen Entscheidungen nach dem im §. 35 Absatz 1, angegebenen Zeitpunkte befriedigt wurde, Stundung bewilligt oder auf die Einleitung der Execution überhaupt oder für eine einstweilen noch nicht abgelaufene Frist verzichtet hat, so kann der Verpflichtete, ohne vorläufig gemäß §§. 35 oder 36 Klage zu erheben, die Einstellung der Execution in Antrag bringen. Der Entscheidung über den Antrag hat eine Einvernehmung des betreibenden Gläubigers voranzugehen. Wird die Befriedigung oder Erklärung des betreibenden Gläubigers durch unbedenkliche Urkunden dargetan, so kann von seiner Einvernehmung abgesehen werden.
+(1) Wenn der betreibende Gläubiger nach Entstehung des Executionstitels oder bei gerichtlichen Entscheidungen nach dem im §. 35 Absatz 1, angegebenen Zeitpunkte befriedigt wurde, Stundung bewilligt oder auf die Einleitung der Execution überhaupt oder für eine einstweilen noch nicht abgelaufene Frist verzichtet hat, so kann der Verpflichtete, ohne vorläufig gemäß §§. 35 oder 36 Klage zu erheben, die Einstellung der Execution in Antrag bringen. Der Entscheidung über den Antrag hat eine Einvernehmung des betreibenden Gläubigers voranzugehen. Wird die Befriedigung oder Erklärung des betreibenden Gläubigers durch unbedenkliche Urkunden dargetan, so kann von seiner Einvernehmung abgesehen werden. Für eine Stundungsentscheidung einer Behörde gilt § 45a Abs. 2.
 (2) Erscheint die Entscheidung nach den Ergebnissen dieser Einvernehmung von der Ermittlung und Feststellung streitiger Thatumstände abhängig, so ist der Verpflichtete mit seinen Einwendungen auf den Rechtsweg zu verweisen.
 
 ## § 41
@@ -466,10 +466,11 @@ so hat er seine bezüglichen Einwendungen, falls sie nicht mittels Recurs gegen 
 (3) Sofern nicht für einzelne Fälle etwas anderes angeordnet ist oder schon eine rechtskräftige Entscheidung über die Einstellung, Einschränkung oder Aufschiebung des Exekutionsverfahrens vorliegt oder der Antrag offenkundig unberechtigt ist, sind die Parteien vor der Entscheidung über Anträge auf Einstellung, Einschränkung oder Aufschiebung des Exekutionsverfahrens, die nicht vom betreibenden Gläubiger selbst gestellt werden, einzuvernehmen (§ 55 Abs. 1).
 
 ## § 45a
-<!-- {"label":"§ 45a","id":"NOR40041559","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+<!-- {"label":"§ 45a","id":"NOR40194080","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Zahlungsvereinbarung**
-§ 45a. Die Exekution ist auf Antrag des betreibenden Gläubigers oder mit dessen Zustimmung durch Beschluss ohne Auferlegung einer Sicherheitsleistung aufzuschieben, wenn zwischen den Parteien eine Zahlungsvereinbarung getroffen wurde. Sie kann erst nach Ablauf von drei Monaten ab Einlangen des Aufschiebungsantrags bei Gericht fortgesetzt werden. Wird die Fortsetzung nicht innerhalb von zwei Jahren beantragt, so ist die Exekution einzustellen.
+§ 45a. (1) Die Exekution ist auf Antrag des betreibenden Gläubigers oder mit dessen Zustimmung durch Beschluss ohne Auferlegung einer Sicherheitsleistung aufzuschieben, wenn zwischen den Parteien eine Zahlungsvereinbarung getroffen wurde. Sie kann erst nach Ablauf von drei Monaten ab Einlangen des Aufschiebungsantrags bei Gericht fortgesetzt werden. Wird die Fortsetzung nicht innerhalb von zwei Jahren beantragt, so ist die Exekution einzustellen.
+(2) Die Entscheidung einer Behörde, die Zahlungsfrist für eine den Gebietskörperschaften zustehende Forderung zu verlängern oder die Entrichtung in Teilbeträgen zu gestatten, hat die Wirkung einer Zahlungsvereinbarung nach Abs. 1. Das Exekutionsverfahren kann nach Ablauf der Zahlungsfrist oder nach Eintritt eines Terminverlustes fortgesetzt werden. Wird die Fortsetzung nicht innerhalb von einem Jahr nach Ablauf der Zahlungsfrist beantragt, so ist die Exekution einzustellen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40041560","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
@@ -4536,8 +4537,10 @@ Hat die geschützte Person ihren allgemeinen Gerichtsstand in Streitsachen nicht
 § 431. Wer gegen § 73a verstößt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 1 500 Euro zu bestrafen. Neben der Verhängung einer Geldstrafe kann auch über den Entzug der Abfrageberechtigung erkannt werden, wenn dies erforderlich erscheint, um den Betroffenen von weiteren gleichartigen Verwaltungsübertretungen abzuhalten.
 
 ## § 432
-<!-- {"label":"§ 432","id":"NOR40187917","since":"2016-12-01","amended_by":"BGBl. I Nr. 100/2016"} -->
+<!-- {"label":"§ 432","id":"NOR40194095","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
+**Zweiter Abschnitt**
+**Sonstige Begleitregelungen**
 **Geschäftsverteilung bei exekutionsrechtlichen Klagen und Anträgen**
 § 432. (1) Klagen und Anträge nach den §§ 35 und 36 zwischen Ehegatten aus dem Eheverhältnis sowohl während als auch nach Auflösung der Ehe, zwischen eingetragenen Partnern aus dem Partnerschaftsverhältnis sowohl während als auch nach Auflösung der Partnerschaft sowie zwischen Eltern und Kindern aus dem Eltern-Kind-Verhältnis gehören in die für die Familienrechtssache zuständige Abteilung.
 (2) Alle sonstigen Klagen nach den §§ 17, 35, 36 und 37 sind von der mit Exekutionssachen befassten Abteilung zu bearbeiten.
@@ -4690,6 +4693,13 @@ Hat die geschützte Person ihren allgemeinen Gerichtsstand in Streitsachen nicht
 (8) § 292 Abs. 3a in der Fassung der EO-Nov. 2016, BGBl. I Nr. 100/2016, ist anzuwenden, wenn der Antrag auf Zusammenrechnung nach dem 1. Jänner 2017 bei Gericht eingebracht wird.
 (9) § 302 Abs. 1 in der Fassung der EO-Nov. 2016, BGBl. I Nr 100/2016, ist anzuwenden, wenn die Drittschuldnererklärung nach dem 1. Jänner 2017 bei Gericht einlangt.
 (10) § 411 in der Fassung der EO-Nov. 2016, BGBl. I Nr. 100/2016, ist anzuwenden, wenn der ausländische Exekutionstitel nach dem 1. Jänner 2017 für vollstreckbar erklärt wird.
+
+## § 448
+<!-- {"label":"§ 448","id":"NOR40194096","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
+
+**Inkrafttreten und Übergangsbestimmungen zum IRÄG 2017**
+§ 448. (1) § 40 Abs. 1 und § 45a Abs. 2 in der Fassung des Insolvenzrechtsänderungsgesetzes 2017, BGBl. I Nr. 122/2017, treten mit 1. August 2017 in Kraft. Sie sind auf behördliche Stundungsentscheidungen anzuwenden, die nach dem 31. Juli 2017 ergangen sind.
+(2) §§ 427 bis 431 in der Fassung des IRÄG 2017, BGBl. I Nr. 122/2017, treten mit 1. Jänner 2019 in Kraft; § 431 ist auf Abfragen anzuwenden, die nach dem 31. Dezember 2018 durchgeführt werden.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40009628","since":"2000-10-01"} -->
