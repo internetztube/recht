@@ -79,7 +79,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt;
 (2) Auf Kreditinstitute, die keine CRR-Kreditinstitute sind, sind unbeschadet des § 3 die Vorgaben der Verordnung (EU) Nr. 575/2013 und der auf deren Grundlage erlassenen Rechtsakte anzuwenden, so als ob diese Kreditinstitute CRR-Kreditinstitute wären. Werden auf Kreditinstitute, die keine CRR-Kreditinstitute sind, die Vorgaben der Verordnung (EU) Nr. 575/2013 angewandt, sind diese von anderen Kreditinstituten und innerhalb der eigenen Kreditinstitutsgruppe als CRR-Kreditinstitute zu behandeln.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40189850","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40196831","since":"2017-08-01","amended_by":"BGBl. I Nr. 136/2017"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes sind:
@@ -130,7 +130,8 @@ sofern der Handel nicht für das Privatvermögen erfolgt;
 - 44a. Kapitalpuffer-Anforderung für den antizyklischen Kapitalpuffer: Kapitalpuffer-Anforderung, die gemäß § 23a Abs. 1 bestimmt wird;
 - 44b. Kapitalpuffer-Anforderung für den Systemrisikopuffer: Kapitalpuffer-Anforderung, die gemäß § 23d Abs. 1 bestimmt wird;
 - 45. kombinierte Kapitalpuffer-Anforderung: Summe der Kapitalpuffer-Anforderung für die Einhaltung des Kapitalerhaltungspuffers und gegebenenfalls der Kapitalpuffer-Anforderung für die Einhaltung des antizyklischen Kapitalpuffers, des Systemrisikopuffers und der Kapitalpuffer-anforderung für Systemrelevante Institute oder Globale Systemrelevante Institute unter Berücksichtigung von § 23b Abs. 7 bis 9 und § 23c Abs. 8;
-(Anm.: Z 46 und 47 aufgehoben durch BGBl. I Nr. 141/2006)
+- 46. Fremdkapitalfinanzierung von Immobilien: Darlehen und sonstige Fremdkapitalfinanzierungsvereinbarungen, die für den Bau oder Erwerb von Wohn- oder Gewerbeimmobilien bestimmt sind;
+(Anm.: Z 47 aufgehoben durch BGBl. I Nr. 141/2006)
 (Anm.: Z 48 aufgehoben durch BGBl. I Nr. 184/2013)
 - 49. Delta-Faktor: jener Faktor, der die voraussichtliche Änderung des Optionspreises im Verhältnis zu einer geringen Preisschwankung des zugrundeliegenden Instruments, jeweils bezogen auf Geldeinheiten, angibt;
 (Anm.: Z 50 bis 52 aufgehoben durch BGBl. I Nr. 141/2006)
@@ -1922,7 +1923,7 @@ Repräsentanzen von Kreditinstituten aus Drittländern haben darüber hinaus der
 § 73a. Die FMA kann nach Anhörung der Oesterreichischen Nationalbank durch Verordnung vorschreiben, dass die Anzeigen, Übermittlungen, Unterrichtungen, das Zur-Kenntnis-Bringen und das Vorlegen gemäß § 9 Abs. 5, § 10 Abs. 2, 5 und 6, § 11 Abs. 3 letzter Satz, § 13 Abs. 3, § 20 Abs. 3, § 28a Abs. 4, § 63 Abs. 1, § 70a Abs. 5, § 73 Abs. 1 Z 1 bis 18, Abs. 1a, Abs. 2, Abs. 3, Abs. 4, Abs. 4a und Abs. 5 dieses Bundesgesetzes, gemäß § 12 Abs. 1 und § 21 Abs. 1 des Bundesgesetzes über die Sanierung und Abwicklung von Banken – BaSAG, BGBl. I Nr. 98/2014, gemäß § 2 Abs. 2 der Mündelsicherheitsverordnung, BGBl. Nr. 650/1993 in der Fassung der Verordnung BGBl. II Nr. 219/2003 sowie gemäß Art. 143 Abs. 4, Art. 312 Abs. 1 und 3, Art. 363 Abs. 3, Art. 366 Abs. 5 und Art. 396 Abs. 1 der Verordnung (EU) Nr. 575/2013, ausschließlich in elektronischer Form zu erfolgen sowie bestimmten Gliederungen, technischen Mindestanforderungen und Übermittlungsmodalitäten zu entsprechen haben. Die FMA hat sich dabei an den Grundsätzen der Wirtschaftlichkeit und Zweckmäßigkeit zu orientieren und dafür zu sorgen, dass die jederzeitige elektronische Verfügbarkeit der Daten für die FMA und die OeNB gewährleistet bleibt und Aufsichtsinteressen nicht beeinträchtigt werden. Weiters kann die FMA in dieser Verordnung Bankprüfern für Bescheinigungen und Berichte gemäß § 63 Abs. 1c und § 63 Abs. 3 eine fakultative Teilnahme an dem elektronischen System der Übermittlung gemäß dem ersten Satz ermöglichen. Die FMA hat geeignete Vorkehrungen dafür zu treffen, dass sich die Meldepflichtigen oder gegebenenfalls ihre Einbringungsverantwortlichen während eines angemessenen Zeitraums im System über die Richtigkeit und Vollständigkeit der von ihnen oder ihren Einbringungsverantwortlichen erstatteten Meldedaten vergewissern können.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40189831","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 74","id":"NOR40196833","since":"2017-08-01","amended_by":"BGBl. I Nr. 136/2017"} -->
 
 **Meldungen**
 § 74. (1) Unbeschadet der Meldeverpflichtungen gemäß Art. 99, 100, 101, 394, 415 und 430 der Verordnung (EU) Nr. 575/2013 haben Kreditinstitute und übergeordnete Kreditinstitute unverzüglich nach Ablauf eines jeden Kalendervierteljahres Meldungen entsprechend der Verordnung gemäß Abs. 6 zu übermitteln. Übergeordnete Kreditinstitute haben die Meldungen gemäß diesem Absatz zusätzlich auch für die im geprüften Konzernabschluss gemäß § 59 und § 59a vollkonsolidierten ausländischen Kreditinstitute zu erstellen.
@@ -1940,7 +1941,7 @@ Repräsentanzen von Kreditinstituten aus Drittländern haben darüber hinaus der
   - a) ein von Abs. 1 abweichendes Intervall für die Meldung einzelner Positionen;
   - b) die Übermittlung der Meldungen gemäß Abs. 1 und 2 ausschließlich an die Oesterreichische Nationalbank, soweit sie dadurch in der Wahrnehmung ihrer Aufgaben nach diesem oder anderen Bundesgesetzen nicht beeinträchtigt wird;
 - 3. kann dabei vorsehen, dass Kreditinstitute in den Meldungen gemäß Abs. 1 auch auszuweisen haben:
-(Anm.: lit. a gemäß § 107 Abs. 80 Z 7 außer Kraft getreten)
+  - a) Informationen gemäß § 22b Abs. 2 Z 1 bis 4 über neu vereinbarte Fremdkapitalfinanzierungen von Immobilien, in anonymisierter Form;
   - b) Informationen zur Bilanz, zu Posten unter der Bilanz, zur Gewinn- und Verlustrechnung und zu Pflichtangaben des Anhangs und
   - c) Informationen, die eine Beurteilung und Überwachung der Einhaltung der risikospezifischen Sorgfaltspflichten gemäß den §§ 39, 39a und 39e ermöglichen.
 
