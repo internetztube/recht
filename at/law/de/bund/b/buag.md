@@ -83,6 +83,17 @@ Parkettlegerbetriebe;
 **Unabdingbarkeit**
 § 3b. Die dem Arbeitnehmer nach diesem Bundesgesetz zustehenden Ansprüche können durch Arbeitsvertrag, Arbeits(Dienst)ordnung, Betriebsvereinbarung und – soweit dieses Bundesgesetz nichts anderes bestimmt – durch Kollektivvertrag weder aufgehoben noch beschränkt werden.
 
+## § 3c
+<!-- {"label":"§ 3c","id":"NOR40194425","since":"2017-08-01","amended_by":"BGBl. I Nr. 114/2017"} -->
+
+**Todesfall**
+§ 3c. Im Todesfall des Arbeitnehmers gebühren
+- 1. die Abfindung im Ausmaß der Anwartschaften, wobei die Voraussetzungen des § 10 Abs. 1 lit a) bis c) nicht erfüllt sein müssen,
+- 2. die Abfertigung bei Erfüllung der Voraussetzungen der §§ 13b und 13c,
+- 3. der ersatzweise Anspruch auf Abgeltung der Winterfeiertage bei Erfüllung der Voraussetzungen des § 13j Abs. 1 und Abs. 2 zweiter Satz, sofern der Todesfall nach Erwerb des Anspruchs und vor der Auszahlung eingetreten ist, sowie
+- 4. die Überbrückungsabgeltung im Ausmaß des § 13m Abs. 1 erster Satz, wobei § 13n Abs. 4 sinngemäß gilt,
+dem Ehegatten oder dem eingetragenen Partner sowie den Kindern (Wahl-, Pflege- und Stiefkinder) des Arbeitnehmers zu gleichen Teilen. Die anspruchsberechtigten Personen haben den Auszahlungsanspruch innerhalb von drei Monaten ab dem Zeitpunkt des Todes des Arbeitnehmers gegenüber der Urlaubs- und Abfertigungskasse schriftlich geltend zu machen. Wird innerhalb dieser Frist kein entsprechender Antrag gestellt, fallen die Ansprüche in die Verlassenschaft im Sinne des § 531 des Allgemeinen Bürgerlichen Gesetzbuches, JGS Nr. 946/1811. § 29a gilt sinngemäß.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40144370","since":"2013-01-01","amended_by":"BGBl. I Nr. 117/2012"} -->
 
@@ -179,12 +190,12 @@ tätig sind, gebührt für je acht Wochen Schichtarbeit innerhalb der Anwartscha
 (8) Die Urlaubs- und Abfertigungskasse kann das Urlaubsentgelt dem Arbeitnehmer direkt auszahlen, wenn der Arbeitgeber die in Abs. 5 und 7 vorgesehenen Bestimmungen nicht erfüllt hat, mit der Entrichtung fälliger Zuschläge für mehr als zwei Zuschlagszeiträume im Rückstand ist oder kein besonderes Konto für Urlaubsentgelte (Abs. 3 und 4) eingerichtet hat. Dabei hat die Urlaubs- und Abfertigungskasse dem Arbeitnehmer das Netto-Urlaubsentgelt auszuzahlen und die auf das Urlaubsentgelt entfallende Lohnsteuer an das für die Urlaubs- und Abfertigungskasse zuständige Finanzamt sowie die Dienstnehmerbeiträge und die Dienstgeberbeiträge zur gesetzlichen Sozialversicherung und sonstige für andere Rechtsträger vom Krankenversicherungsträger einzuhebende Beiträge an die für das Beschäftigungsverhältnis zuständige Gebietskrankenkasse und sonstige lohnabhängige gesetzliche Abgaben abzuführen. Soweit es sich um Dienstgeberbeiträge zur gesetzlichen Sozialversicherung und vom Arbeitgeber zu leistende sonstige lohnabhängige gesetzliche Abgaben und Beiträge handelt, erfolgt die Abfuhr in dem Ausmaß, als damit der durch Verordnung nach § 26 festgesetzte Gesamtbetrag an Nebenleistungen nicht überschritten wird.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40163621","since":"2014-07-01","amended_by":"BGBl. I Nr. 68/2014"} -->
+<!-- {"label":"§ 9","id":"NOR40194413","since":"2017-08-01","amended_by":"BGBl. I Nr. 114/2017"} -->
 
 **Urlaubsersatzleistung**
 § 9. (1) Hat der Arbeitnehmer am Ende des Arbeitsverhältnisses noch einen offenen Urlaubsanspruch, so gebührt dem Arbeitnehmer auf Antrag eine Urlaubsersatzleistung als Abgeltung für die nicht verbrauchten Urlaubstage. Die Urlaubsersatzleistung gebührt in Höhe des Urlaubsentgeltes (§ 8), das der Dauer des abgegoltenen Urlaubs entspricht.
 (2) Der Antrag auf Urlaubsersatzleistung ist vom Arbeitnehmer unverzüglich nach Beendigung des Arbeitsverhältnisses bei der Urlaubs- und Abfertigungskasse einzubringen; im Antrag hat der Arbeitnehmer anzugeben, wie viele der nicht verbrauchten Urlaubstage abgegolten werden sollen.
-(3) Urlaubsansprüche, die binnen fünf Monaten nach Beendigung des Arbeitsverhältnisses verfallen würden, sind bei Beendigung unabhängig von einer Antragstellung durch Urlaubsersatzleistung abzugelten.
+(3) Urlaubsansprüche, die binnen sechs Monaten nach Beendigung des Arbeitsverhältnisses verfallen würden, sind bei Beendigung unabhängig von einer Antragstellung durch Urlaubsersatzleistung abzugelten.
 (4) Der Anspruch auf Urlaubsersatzleistung gebührt nur insoweit, als der Arbeitnehmer in dem Zeitraum, für den die Urlaubsersatzleistung gebührt, kein Arbeitsverhältnis eingeht, das diesem Bundesgesetz unterliegt.
 (5) Die Urlaubs- und Abfertigungskasse hat dem Arbeitnehmer den Nettobetrag der Urlaubsersatzleistung für die jeweils in einem Kalendermonat abgegoltenen Urlaubstage am 10. des Folgemonats auszuzahlen.
 (6) Die Urlaubs- und Abfertigungskasse hat die auf die Urlaubsersatzleistung entfallenden lohnabhängigen gesetzlichen Abgaben zu entrichten, wobei die Lohnsteuer an das für die Urlaubs- und Abfertigungskasse zuständige Finanzamt abzuführen ist.
@@ -196,15 +207,15 @@ tätig sind, gebührt für je acht Wochen Schichtarbeit innerhalb der Anwartscha
 § 9a. Vereinbarungen zwischen Arbeitgeber und Arbeitnehmer, die für den Nichtverbrauch des Urlaubes Geld oder sonstige vermögenswerte Leistungen des Arbeitgebers vorsehen, sind rechtsunwirksam.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40153930","since":"2015-01-01","amended_by":"BGBl. I Nr. 137/2013"} -->
+<!-- {"label":"§ 10","id":"NOR40194414","since":"2017-08-01","amended_by":"BGBl. I Nr. 114/2017"} -->
 
 **Abfindung**
 § 10. (1) Der Arbeitnehmer hat Anspruch auf Abfindung im Ausmaß der Anwartschaften, wenn
 - a) er seit mindestens sechs Monaten in keinem Arbeitsverhältnis mehr steht, auf das dieses Bundesgesetz Anwendung findet;
-- b) er eine Pension nach den Bestimmungen des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung, zuerkannt erhalten hat.
+- b) er eine Pension nach den Bestimmungen des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung, zuerkannt erhalten hat;
+- c) er Überbrückungsgeld nach § 13l zuerkannt erhalten hat.
 (1a) Die Abfindung gemäß Abs. 1 lit. a kann auch für Teile der Anwartschaften geltend gemacht werden.
-(2) Im Todesfall geht der Anspruch auf die Erben über.
-(3) Der Anspruch auf Abfindung richtet sich gegen die Urlaubs- und Abfertigungskasse.
+(2) Der Anspruch auf Abfindung richtet sich gegen die Urlaubs- und Abfertigungskasse.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40153931","since":"2015-01-01","amended_by":"BGBl. I Nr. 137/2013"} -->
@@ -221,7 +232,7 @@ tätig sind, gebührt für je acht Wochen Schichtarbeit innerhalb der Anwartscha
 (2) Die in Abs. 1 genannten Urlaubsentgelte bilden im Insolvenzverfahren eine Sondermasse. Aus dieser Sondermasse ist der Rückzahlungsanspruch der Urlaubs- und Abfertigungskasse auf diese Urlaubsentgelte zu berichtigen.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40185919","since":"2016-08-02","amended_by":"BGBl. I Nr. 72/2016"} -->
+<!-- {"label":"§ 13a","id":"NOR40194415","since":"2017-08-01","amended_by":"BGBl. I Nr. 114/2017"} -->
 
 **ABSCHNITT III**
 **ABFERTIGUNGSBESTIMMUNGEN**
@@ -244,8 +255,7 @@ tätig sind, gebührt für je acht Wochen Schichtarbeit innerhalb der Anwartscha
 ihren vorzeitigen Austritt aus dem Arbeitsverhältnis erklären. Bei Inanspruchnahme einer Karenz nach dem MSchG ist der Austritt spätestens drei Monate vor Ende der Karenz zu erklären.
 (3) Abs. 2 gilt auch für männliche Arbeitnehmer, sofern sie eine Karenz nach dem Väter-Karenzgesetz (VKG), BGBl. Nr. 651/1989, in der jeweils geltenden Fassung oder gleichartigen österreichischen Rechtsvorschriften in Anspruch nehmen und ihren vorzeitigen Austritt aus dem Arbeitsverhältnis spätestens drei Monate vor Ende der Karenz erklären.
 (4) Ein Abfertigungsanspruch gebührt nicht, wenn der männliche Arbeitnehmer seinen Austritt im Sinne des Abs. 3 erklärt, nachdem der gemeinsame Haushalt mit dem Kind aufgehoben oder die überwiegende Betreuung des Kindes beendet wurde.
-(4a) Ein Abfertigungsanspruch gemäß Abs. 2 oder 3 gebührt auch, wenn das Arbeitsverhältnis während einer Teilzeitbeschäftigung gemäß MSchG oder VKG durch Kündigung seitens des Arbeitnehmers beendet wird.
-(5) Bei Auflösung des Arbeitsverhältnisses durch den Tod des Arbeitnehmers und Vorliegen der Voraussetzungen gemäß §§ 13b und 13c gebührt die zustehende Abfertigung dem Ehegatten oder dem eingetragenen Partner sowie den Kindern (Wahl-, Pflege- und Stiefkinder) zu gleichen Teilen.
+(5) Ein Abfertigungsanspruch gemäß Abs. 2 oder 3 gebührt auch, wenn das Arbeitsverhältnis während einer Teilzeitbeschäftigung gemäß MSchG oder VKG durch Kündigung seitens des Arbeitnehmers beendet wird.
 
 ## § 13b
 <!-- {"label":"§ 13b","id":"NOR40040270","since":"1992-01-01","amended_by":"BGBl. Nr. 682/1991"} -->
@@ -309,9 +319,9 @@ Die Summe der Zahl der Monatsentgelte aus zwei- oder mehrmaliger Geltendmachung 
 (3) Hat der Arbeitnehmer bei Auflösung des Arbeitsverhältnisses bei Insolvenz des Arbeitgebers noch keinen Abfertigungsanspruch erworben, so sind die in diesem Arbeitsverhältnis verbrachten Beschäftigungszeiten sowohl für die Bemessung eines neuen Abfertigungsanspruches als auch für die Erfüllung der Voraussetzungen des § 13b zu berücksichtigen.
 
 ## § 13f
-<!-- {"label":"§ 13f","id":"NOR40088245","since":"2007-10-01","amended_by":"BGBl. I Nr. 35/2007"} -->
+<!-- {"label":"§ 13f","id":"NOR40194416","since":"2017-08-01","amended_by":"BGBl. I Nr. 114/2017"} -->
 
-§ 13f. Der Anspruch auf Abfertigung richtet sich gegen die Urlaubs- und Abfertigungskasse. Der Antrag auf Auszahlung der Abfertigung ist vom Arbeitnehmer oder den Erben an diese zu richten. Eine über drei Monatsentgelte hinausgehende Abfertigungsleistung kann in monatlich im voraus zahlbaren Teilbeträgen in der Höhe von mindestens einem Monatsentgelt abgestattet werden.
+§ 13f. Der Anspruch auf Abfertigung richtet sich gegen die Urlaubs- und Abfertigungskasse. Der Antrag auf Auszahlung der Abfertigung ist an diese zu richten. Eine über drei Monatsentgelte hinausgehende Abfertigungsleistung kann in monatlich im voraus zahlbaren Teilbeträgen in der Höhe von mindestens einem Monatsentgelt abgestattet werden.
 
 ## § 13g
 <!-- {"label":"§ 13g","id":"NOR40040275","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
@@ -376,10 +386,10 @@ Dies gilt auch für Arbeitnehmer im Sinne des § 33d Abs. 2.
 (9) Bezieher von Überbrückungsgeld, die Einkommen aus einer Erwerbstätigkeit beziehen und wissen oder wissen mussten, dass keine Anmeldung zur Sozialversicherung erfolgt ist, verlieren ihren Anspruch auf Überbrückungsgeld. Bereits geleistetes Überbrückungsgeld kann von der Urlaubs- und Abfertigungskasse zurückgefordert werden.
 
 ## § 13m
-<!-- {"label":"§ 13m","id":"NOR40185920","since":"2016-08-02","amended_by":"BGBl. I Nr. 72/2016"} -->
+<!-- {"label":"§ 13m","id":"NOR40194417","since":"2017-08-01","amended_by":"BGBl. I Nr. 114/2017"} -->
 
 **Überbrückungsabgeltung bei Nichtinanspruchnahme von Überbrückungsgeld**
-§ 13m. (1) Einem Arbeitnehmer, der in einem Arbeitsverhältnis steht, das diesem Bundesgesetz unterliegt und trotz Erfüllung der sonstigen Voraussetzungen des § 13l Abs. 1 Überbrückungsgeld nicht in Anspruch nimmt, gebührt für Zeiten, in denen er das Überbrückungsgeld nicht beansprucht, eine einmalige Überbrückungsabgeltung in der Höhe von 35% des sonst zustehenden Überbrückungsgeldes. Die Überbrückungsabgeltung gebührt dem Arbeitnehmer bei Antritt der Alterspension. Im Todesfall geht der Anspruch des Arbeitnehmers auf Überbrückungsabgeltung auf die Erben über. § 13n Abs. 4 gilt sinngemäß.
+§ 13m. (1) Einem Arbeitnehmer, der in einem Arbeitsverhältnis steht, das diesem Bundesgesetz unterliegt und trotz Erfüllung der sonstigen Voraussetzungen des § 13l Abs. 1 Überbrückungsgeld nicht in Anspruch nimmt, gebührt für Zeiten, in denen er das Überbrückungsgeld nicht beansprucht, eine einmalige Überbrückungsabgeltung in der Höhe von 35% des sonst zustehenden Überbrückungsgeldes. Die Überbrückungsabgeltung gebührt dem Arbeitnehmer bei Antritt der Alterspension.
 (2) Einem Arbeitgeber, der einen Arbeitnehmer gemäß Abs. 1 beschäftigt, gebührt hinsichtlich dieses Arbeitsverhältnisses eine einmalige Überbrückungsabgeltung in der Höhe von 20% des sonst dem Arbeitnehmer zustehenden Überbrückungsgeldes. Die Überbrückungsabgeltung kann mit offenen Zuschlagsforderungen verrechnet werden. Die Überbrückungsabgeltung steht nicht zu, wenn der Arbeitgeber innerhalb der letzten fünf Jahre vor Antragstellung wiederholt wegen Verstoßes gegen sozialversicherungsrechtliche Meldepflichten gemäß § 33 Allgemeines Sozialversicherungsgesetz bestraft wurde. Die Bezirksverwaltungsbehörde hat der Urlaubs- und Abfertigungskasse auf Anfrage mitzuteilen, ob gegen den Arbeitgeber eine solche Verwaltungsstrafe verhängt worden ist.
 (3) Abweichend von Abs. 1 und 2 kann auf gemeinsamen Antrag der zuständigen kollektivvertragsfähigen Körperschaften durch Verordnung des Bundesministers für Arbeit, Soziales und Konsumentenschutz die Höhe der Überbrückungsabgeltung festgesetzt werden, sofern die finanzielle Deckung gewährleistet ist.
 
@@ -697,14 +707,14 @@ erhöhte kollektivvertragliche Stundenlohn zu Grunde zu legen, der sich für den
 (2) Barauslagen, die der ersuchten Stelle aus der Hilfeleistung erwachsen, mit Ausnahme von Portokosten, sind von der ersuchenden Stelle zu erstatten.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40185931","since":"2016-08-02","amended_by":"BGBl. I Nr. 72/2016"} -->
+<!-- {"label":"§ 31","id":"NOR40194423","since":"2017-08-01","amended_by":"BGBl. I Nr. 114/2017"} -->
 
 **Zusammenarbeit**
 § 31. (1) Die zuständigen Krankenversicherungsträger sind verpflichtet, der Urlaubs- und Abfertigungskasse zum Zweck der Erbringung von Leistungen, der Feststellung der Zuschlagspflicht und der Einbringung von Zuschlägen folgende Daten im Wege des Hauptverbandes der österreichischen Sozialversicherungsträger (§ 31 Abs. 4 Z 3 lit. b ASVG) zu übermitteln: Namen des Beschäftigten, Geburtsdatum, Sozialversicherungsnummer, Art der Beschäftigung (Beschäftigung als Arbeiter oder Angestellter bzw. Lehrling oder geringfügig beschäftigt als Arbeiter oder Angestellter oder Beschäftigung als freier Dienstnehmer), bei den Krankenversicherungsträgern gemeldete Versicherungszeiten, Bezeichnung des Dienstgebers und dessen Wirtschaftsklassenzuordnung sowie Zeitpunkt der Anmeldung und der Abmeldung des Beschäftigten. Die Urlaubs- und Abfertigungskasse ist in diesem Zusammenhang berechtigt, die Übermittlung dieser Daten nicht nur bezogen auf einen oder mehrere bestimmte Arbeitnehmer zu verlangen, sondern auch bezogen auf einen Dienstgeber dahingehend, dass sämtliche von diesem Dienstgeber gemeldeten Beschäftigten und deren Daten im Sinne des ersten Satzes abgefragt werden können.
 (1a) Die zuständigen Träger der Pensionsversicherung sind verpflichtet, der Urlaubs- und Abfertigungskasse zum Zweck der Prüfung der Voraussetzungen für die Gewährung von Überbrückungsgeld gemäß § 13l oder Überbrückungsabgeltung gemäß § 13m sowie der Sicherstellung der finanziellen Deckung für eine Ausdehnung der Ansprüche gemäß § 13l Abs. 2 bis 4 durch Verordnung gemäß § 13l Abs. 6 hinsichtlich Arbeitnehmern, die in den Geltungsbereich dieses Gesetzes fallen und die das 50. Lebensjahr erreicht haben, im Wege des Hauptverbandes der österreichischen Sozialversicherungsträger (§ 31 Abs. 4 Z 3 lit. b ASVG) alle Versicherungszeiten, die für die Prüfung des Vorliegens der Anspruchsvoraussetzungen für eine Alterspension heranzuziehen sind, mitzuteilen.
 (2) Die Bauarbeiter-Urlaubs- und Abfertigungskasse ist berechtigt, auf automationsunterstütztem Weg Einsicht in das automationsunterstützt geführte Firmenbuch, in das automationsunterstützt geführte Grundbuch und in das Gewerbeinformationssystem Austria – GISA zu nehmen, soweit dies zur Erfüllung der ihr übertragenen Aufgaben, insbesondere zur Erbringung von Leistungen, der Feststellung der Zuschlagspflicht und zur Einbringung von Zuschlägen, erforderlich ist. Die Berechtigung zur Einsichtnahme in das Grundbuch umfasst auch die Einsichtnahme in das Personenverzeichnis. Die Berechtigung zur Einsichtnahme in das Firmenbuch umfasst auch die bundesweite Suche nach in Zusammenhang mit den Rechtsträgern gespeicherten Personen.
 (3) Die Bauarbeiter-Urlaubs- und Abfertigungskasse ist im Rahmen der Erfüllung der ihr übertragenen Aufgaben zum Zweck der Erbringung von Leistungen, der Feststellung der Zuschlagspflicht und zur Einbringung von Zuschlägen berechtigt, auf automationsunterstütztem Weg Einsicht zu nehmen in das von der IEF-Service GmbH geführte IESG-Abfrage-Programm, wobei die Befugnis zur Einsichtnahme folgende Daten umfasst: Firmenname, Firmenbuchnummer, Geschäftszahl, gerichtliches Beschlussdatum und Insolvenzart des insolventen Betriebs, Name und Sozialversicherungsnummer von Antrag stellenden Personen, Beschäftigungszeitraum, Austrittsgrund, Datum des Zuerkennungsbescheids, Forderungsart, Zeitraum, Gesamtforderungsbetrag sowie betragsmäßige Aufschlüsselung auf Forderungsteile, Qualifikation der Forderung und bewilligter Forderungsbetrag.
-(4) Die Finanzstraf- und Abgabenbehörden sind für Zwecke der Erhebungen nach § 6 SBBG sowie nach § 7b AVRAG berechtigt, in die Arbeitnehmer- und Betriebsauskunft der Bauarbeiter-Urlaubs- und Abfertigungskasse Einsicht zu nehmen und dabei folgende Daten abzufragen: Betriebsdaten (Firmenname und –adresse, Firmenbuchnummer) sowie die Daten der bei einem Betrieb beschäftigten Arbeitnehmer über Beschäftigungsverhältnisse (Name, Geburtsdatum, Sozialversicherungsnummer, ausgeübte Tätigkeit, Entgelthöhe, Beschäftigungsdauer, Beschäftigungsort), Entrichtung der Zuschläge nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz. Diese Einsichts- und Abfrageberechtigung kommt auch der IEF-Service GmbH zum Zwecke der Beurteilung des Vorliegens eines gesicherten Anspruchs im Sinne des Insolvenz-Entgeltsicherungsgesetzes (IESG), BGBl. Nr. 324/1977 zu. Diese Einsichts- und Abfrageberechtigung kommt auch den zuständigen Krankenversicherungsträgern zum Zwecke der Beitragsprüfung sowie dem Arbeitsmarktservice zum Zwecke der Beurteilung des Vorliegens von Ansprüchen nach dem Arbeitslosenversicherungsgesetz 1977 – AlVG, BGBl Nr. 609/1977 zu.
+(4) Die Finanzstraf- und Abgabenbehörden sind für Zwecke der Erhebungen nach § 6 SBBG sowie nach § 7b AVRAG berechtigt, in die Arbeitnehmer- und Betriebsauskunft der Bauarbeiter-Urlaubs- und Abfertigungskasse Einsicht zu nehmen und dabei folgende Daten abzufragen: Betriebsdaten (Firmenname und –adresse, Firmenbuchnummer) sowie die Daten der bei einem Betrieb beschäftigten Arbeitnehmer über Beschäftigungsverhältnisse (Name, Geburtsdatum, Sozialversicherungsnummer, ausgeübte Tätigkeit, Entgelthöhe, Beschäftigungsdauer, Beschäftigungsort, Urlaubsansprüche und geleistetes Urlaubsentgelt), Entrichtung der Zuschläge nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz. Diese Einsichts- und Abfrageberechtigung kommt auch der IEF-Service GmbH zum Zwecke der Beurteilung des Vorliegens eines gesicherten Anspruchs im Sinne des Insolvenz-Entgeltsicherungsgesetzes (IESG), BGBl. Nr. 324/1977 zu. Diese Einsichts- und Abfrageberechtigung kommt auch den zuständigen Krankenversicherungsträgern zum Zwecke der Beitragsprüfung sowie dem Arbeitsmarktservice zum Zwecke der Beurteilung des Vorliegens von Ansprüchen nach dem Arbeitslosenversicherungsgesetz 1977 – AlVG, BGBl Nr. 609/1977 zu.
 
 ## § 31a
 <!-- {"label":"§ 31a","id":"NOR40185932","since":"2017-04-01","amended_by":"BGBl. I Nr. 72/2016"} -->
@@ -906,7 +916,7 @@ zu übermitteln.
 - 2. Die Durchführungsverordnung zum Bauarbeiter-Urlaubsgesetz vom 26. Mai 1946, BGBl. Nr. 114, in der Fassung der Verordnungen BGBl. Nr. 192/1946, 260/1956 und 445/1971.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40190573","since":"2017-01-19","amended_by":"BGBl. I Nr. 32/2017"} -->
+<!-- {"label":"§ 40","id":"NOR40194424","since":"2017-08-01","amended_by":"BGBl. I Nr. 114/2017"} -->
 
 **Wirksamkeitsbeginn**
 § 40. (1) Dieses Bundesgesetz tritt am 1. Jänner 1973 in Kraft. §§ 13a Abs. 1 Z 5 und 5a, 13e Abs. 1 erster Satz und Abs. 3, 13f Abs. 2, 25a Abs. 7 und 29 Abs. 1 lit. a in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -957,6 +967,7 @@ zu übermitteln.
 (31) §§ 13a Abs. 1 Z 10 bis 12 und 13c Abs. 5 in der Fassung des Bundesgsetzes BGBl. I Nr. 152/2015 treten mit mit 1. Jänner 2016 in Kraft.
 (32) § 1 Abs. 1, § 2 Abs. 1a lit. a, § 13a Abs. 1, § 13m Abs. 1, § 13n Abs. 2 bis 4, § 13q, § 15 Abs. 6, § 16 Abs. 1, § 22 Abs. 5, § 25a Abs. 1, § 29, § 29a, § 31 Abs. 2 und 4 sowie § 33h Abs. 2a und 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2016 treten mit dem der Kundmachung folgenden Tag in Kraft. § 13n Abs. 2 und 3 sowie § 13q in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2016 sind auf Antragstellungen nach dem Ablauf des 31. Dezember 2016 anzuwenden. Die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes laufende Amtsdauer der Verwaltungsorgane endet mit der Beschlussfassung über die Rechnungsabschlüsse für das Geschäftsjahr 2016. § 24 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2016 tritt mit 1. Jänner 2018 in Kraft. § 21a Abs. 3, § 27 und § 32 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2016 treten mit 1. Jänner 2017 in Kraft. § 31a tritt mit 1. April 2017 in Kraft. § 33h Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2016 ist auf Gerichtsverfahren anzuwenden, die nach dem Inkrafttreten dieses Bundesgesetzes eingeleitet werden.
 (33) § 17a in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2017 tritt mit 1. Jänner 2017 in Kraft.
+(34) § 3c, § 9 Abs. 3, § 10, § 13a, § 13f, § 13m Abs. 1 und § 31 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2017 treten mit 1. August 2017 in Kraft. § 8 Abs. 6, § 13o Abs. 1, § 19 Abs. 7 bis 9, § 21a Abs. 4 und 4a, § 22 Abs. 2a, 2b und 5a und § 25 Abs. 2 treten mit 1. Jänner 2018 in Kraft. § 22 Abs. 1a tritt mit 31. Dezember 2017 außer Kraft. § 3c ist auf Todesfälle anzuwenden, die nach dem 31. Juli 2017 eintreten. § 22 Abs. 5a gilt für Meldeverstöße, die sich auf Zuschlagszeiträume nach dem 31. Dezember 2017 beziehen.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40040313","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
