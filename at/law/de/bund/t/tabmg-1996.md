@@ -487,7 +487,7 @@ den Großhandel mit Tabakerzeugnissen ausübt;
 (5) Die Monopolverwaltung GmbH kann im Einvernehmen mit dem Landesgremium der Tabaktrafikanten Abweichungen von den Absätzen 1 bis 4 zulassen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40143744","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 38","id":"NOR40194200","since":"2017-08-01","amended_by":"BGBl. I Nr. 90/2017"} -->
 
 **Handelsspanne**
 § 38. (1) Den Tabaktrafikanten steht eine Handelsspanne zu, deren Höhe sich nach Abs. 2 bis 5 bestimmt.
@@ -508,7 +508,7 @@ des Nettopreises.
 des Nettopreises.
 (5) Die Handelsspanne bei Zigaretten darf nicht niedriger sein als 95% jener Spanne, die sich bei dem gewichteten Durchschnittspreis nach § 4 Abs. 4 des Tabaksteuergesetzes 1995 ergibt. Die Handelsspanne bei Feinschnitt darf nicht niedriger sein als 95% jener Spanne, die sich bei dem gewichteten Durchschnittspreis nach § 4 Abs. 5 des Tabaksteuergesetzes 1995 ergibt.
 (6) Folgt aus der erstmaligen Ermittlung oder einer Änderung des gewichteten Durchschnittspreises nach § 4 Abs. 6 des Tabaksteuergesetzes 1995 eine Änderung der Mindesthandelsspanne, so gilt die neue Mindesthandelsspanne jeweils ab dem 1. April des laufenden Kalenderjahres.
-(7) Abweichend von Abs. 5 darf für Zigaretten die Handelsspanne je Stück ab dem 1. Juli 2010 nicht niedriger sein als 0,0224 € für Inhaber von Tabakfachgeschäften und 0,0122 € für Inhaber von Tabakverkaufsstellen. Für Feinschnitt darf die Handelsspanne je Gramm ab dem 1. Juli 2010 nicht niedriger sein als 0,01665 € für Inhaber von Tabakfachgeschäften und 0,01 € für Inhaber von Tabakverkaufsstellen.
+(7) Abweichend von Abs. 5 darf für Zigaretten die Handelsspanne je Stück ab dem 1. August 2017 nicht niedriger sein als 0,026 € für Inhaber von Tabakfachgeschäften und 0,014 € für Inhaber von Tabakverkaufsstellen. Für Feinschnitt darf die Handelsspanne je Gramm ab dem 1. August 2017 nicht niedriger sein als 0,01998 € für Inhaber von Tabakfachgeschäften und 0,012 € für Inhaber von Tabakverkaufsstellen.
 
 ## § 38a
 <!-- {"label":"§ 38a","id":"NOR40166815","since":"2015-01-01"} -->
