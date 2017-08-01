@@ -3580,13 +3580,12 @@ C. Die durch lit. A dieses Artikels geänderten Strafbestimmungen sind in Strafs
 (2) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40166583","since":"2014-12-30"} -->
+<!-- {"label":"Art. 3","id":"NOR40194056","since":"2017-08-01"} -->
 
 **Artikel 3**
-**Inkrafttreten und Übergangsbestimmung**
-**(Anm.: aus BGBl. I Nr. 106/2014, zu den §§ 57, 59, 64, 181f, 312b und 321a bis 321j, BGBl. Nr. 60/1974)**
-(1) Art. 1 dieses Bundesgesetzes tritt mit 1. Jänner 2015 in Kraft.
-(2) Vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 106/2014 begangene Taten, deren Strafbarkeit zu diesem Zeitpunkt noch nicht erloschen ist und bei denen die Verjährung nicht schon aus einem anderen Grund ausgeschlossen ist, verjähren nicht, soweit sie den Tatbestand einer nach dem fünfundzwanzigsten Abschnitt des Strafgesetzbuches in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2014 strafbaren Handlung erfüllen würden.
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 117/2017, zu den §§ 165 und 278c, BGBl. Nr. 60/1974)**
+§ 165 Abs. 1 und § 278c Abs. 1 Z 2 StGB in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2017 dienen der Umsetzung der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 05.06.2015 S. 73.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR40110135","since":"2009-08-19"} -->
