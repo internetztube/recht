@@ -228,10 +228,10 @@ Einverleibungen und Vormerkungen in den öffentlichen Büchern über unbeweglich
 (2) Die Aufrechnung wird dadurch nicht ausgeschlossen, daß die Forderung des Gläubigers oder des Schuldners zur Zeit der Eröffnung des Insolvenzverfahrens noch bedingt oder betagt, oder daß die Forderung des Gläubigers nicht auf eine Geldleistung gerichtet war. Die Forderung des Gläubigers ist zum Zwecke der Aufrechnung nach §§ 14 und 15 zu berechnen. Ist die Forderung des Gläubigers bedingt, so kann das Gericht die Zulässigkeit der Aufrechnung von einer Sicherheitsleistung abhängig machen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40163906","since":"2014-01-01","amended_by":"BGBl. I Nr. 69/2014"} -->
+<!-- {"label":"§ 20","id":"NOR40195869","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **§ 20.**
-(1) Die Aufrechnung ist unzulässig, wenn ein Insolvenzgläubiger erst nach der Eröffnung des Insolvenzverfahrens Schuldner der Insolvenzmasse geworden oder wenn die Forderung gegen den Schuldner erst nach der Eröffnung des Insolvenzverfahrens erworben worden ist. Das Gleiche gilt, wenn der Schuldner die Gegenforderung zwar vor der Eröffnung des Insolvenzverfahrens erworben hat, jedoch zur Zeit des Erwerbes von der Zahlungsunfähigkeit des Schuldners Kenntnis hatte oder Kenntnis haben mußte.
+(1) Die Aufrechnung ist unzulässig, wenn ein Insolvenzgläubiger erst nach der Eröffnung des Insolvenzverfahrens Schuldner der Insolvenzmasse geworden oder wenn die Forderung gegen den Schuldner, über dessen Vermögen das Insolvenzverfahren eröffnet wurde, erst nach der Eröffnung des Insolvenzverfahrens erworben worden ist. Das Gleiche gilt, wenn der Schuldner der Insolvenzmasse die Gegenforderung zwar vor der Eröffnung des Insolvenzverfahrens erworben hat, jedoch zur Zeit des Erwerbes von der Zahlungsunfähigkeit des Schuldners, über dessen Vermögen in der Folge das Insolvenzverfahren eröffnet wurde, Kenntnis hatte oder Kenntnis haben musste.
 (2) Die Aufrechnung ist jedoch zulässig, wenn der Schuldner die Gegenforderung früher als sechs Monate vor der Eröffnung des Insolvenzverfahrens erworben hat oder wenn er zur Forderungsübernahme verpflichtet war und bei Eingehung dieser Verpflichtung von der Zahlungsunfähigkeit des Schuldners weder Kenntnis hatte noch Kenntnis haben mußte.
 (3) Ferner können auch die Ansprüche aufgerechnet werden, die nach der Eröffnung des Insolvenzverfahrens auf Grund der §§ 21 bis 25 entstehen oder nach § 41, Absatz 2, wieder aufleben.
 (4) Aufrechenbar sind auch Forderungen aus Verträgen, die auf Grund der Eröffnung des Insolvenzverfahrens aufgelöst worden sind, über
@@ -522,13 +522,13 @@ Der Verkäufer oder Einkaufskommissionär kann Waren, die von einem anderen Ort 
 - 8. die Belohnung der bevorrechteten Gläubigerschutzverbände.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40117922","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 47","id":"NOR40193970","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **§ 47.**
 (1) Aus der Insolvenzmasse sind vor allem die Masseforderungen, und zwar aus der Masse, auf die sie sich beziehen, zu berichtigen.
 (2) Können die Masseforderungen nicht vollständig befriedigt werden, so sind sie nacheinander wie folgt zu zahlen:
-- 1. die unter § 46 Abs. 1 Z 1 fallenden, vom Insolvenzverwalter vorschußweise bestrittenen Barauslagen,
-- 2. die übrigen Kosten des Verfahrens nach § 46 Abs. 1 Z 1,
+- 1. die unter § 46 Z 1 fallenden, vom Insolvenzverwalter vorschußweise bestrittenen Barauslagen,
+- 2. die übrigen Kosten des Verfahrens nach § 46 Z 1,
 - 3. der von Dritten erlegte Kostenvorschuß, soweit er zur Deckung der Kosten des Insolvenzverfahrens benötigt wurde,
 - 4. die Forderungen der Arbeitnehmer (arbeitnehmerähnlichen Personen) auf laufendes Entgelt, soweit sie nicht nach dem Insolvenz-Entgeltsicherungsgesetz gesichert sind,
 - 5. Beendigungsansprüche der Arbeitnehmer (arbeitnehmerähnlichen Personen), soweit sie nicht nach dem Insolvenz Entgeltsicherungsgesetz gesichert sind, und
@@ -1169,12 +1169,12 @@ Solange ein Gläubigerausschuß nicht bestellt ist, hat das Insolvenzgericht die
 (4) Das Insolvenzgericht kann die zur Durchführung dieser Maßnahmen erforderlichen Anordnungen treffen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40118482","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 98","id":"NOR40193982","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **b) bei Erbschaften.**
 **§ 98.**
 (1) Ist dem Schuldner noch vor der Eröffnung des Insolvenzverfahrens eine Erbschaft angefallen und bis zum Tage der Eröffnung des Insolvenzverfahrens noch nicht eingeantwortet worden, so ist in das Inventar über die Insolvenzmasse nur dasjenige aufzunehmen, was dem Schuldner nach dem Ergebnisse der Verlassenschaftsabhandlung zukommt.
-(2) Wird auch über die Erbschaft das Insolvenzverfahren eröffnet, so ist dieser als abgesondertes Insolvenzverfahren zu verhandeln.
+(2) Wird auch über die Erbschaft das Insolvenzverfahren eröffnet, so ist dieses als abgesondertes Insolvenzverfahren zu verhandeln.
 (3) Die vorstehenden Bestimmungen sind auch auf Erbschaften anzuwenden, die dem Schuldner erst während des Insolvenzverfahrens anfallen.
 
 ## § 99
@@ -1235,11 +1235,11 @@ Die Insolvenzgläubiger haben ihre Forderungen, auch wenn darüber ein Rechtsstr
 (5) Der Gläubiger soll auch seine E-Mail-Adresse und seine Bankverbindung angeben.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR40117945","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 104","id":"NOR40193992","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Einbringung und Behandlung der Anmeldungen.**
 **§ 104.**
-(1) Die Forderungen sind beim Insolvenzgericht schriftlich oder mündlich zu Protokoll anzumelden. Der schriftlichen Anmeldung kann der Antrag auf Insolvenz-Entgelt beigelegt werden. Diesen hat das Gericht ohne weitere Prüfung unverzüglich der zur Entscheidung zuständigen Geschäftsstelle der Insolvenz-Entgelt-Fonds-Service GmbH zu übersenden; das zur Vorlage bei der Geschäftsstelle bestimmte, Stück der Forderungsanmeldung ist anzuschließen.
+(1) Die Forderungen sind beim Insolvenzgericht schriftlich oder mündlich zu Protokoll anzumelden. Der schriftlichen Anmeldung kann der Antrag auf Insolvenz-Entgelt beigelegt werden. Diesen hat das Gericht ohne weitere Prüfung unverzüglich der zur Entscheidung zuständigen Geschäftsstelle der Insolvenz-Entgelt-Fonds-Service GmbH zu übersenden; das zur Vorlage bei der Geschäftsstelle bestimmte Stück der Forderungsanmeldung ist anzuschließen.
 (2) Mit der Anmeldung im Insolvenzverfahren einer eingetragenen Personengesellschaft kann die Anmeldung derselben Forderung im Insolvenzverfahren der Gesellschafter vereinigt werden.
 (3) Schriftliche, nicht elektronisch eingebrachte Anmeldungen sind in doppelter Ausfertigung zu überreichen. Von den in Urschrift vorgelegten Beilagen ist eine Abschrift anzuschließen.
 (4) Die zweite Ausfertigung der schriftlichen Anmeldungen und amtliche Abschriften der zu Protokoll gegebenen oder der im elektronischen Rechtsverkehr eingebrachten Anmeldungen sowie Abschriften der Beilagen sind dem Insolvenzverwalter zuzustellen.
@@ -1420,12 +1420,12 @@ Die Bestimmungen der §§ 110 und 112 gelten auch für die Fortsetzung und Entsc
 (5) Der Gläubigerausschuß kann mit Genehmigung des Insolvenzgerichts beschließen, daß von der Veräußerung von Forderungen, deren Eintreibung keinen ausreichenden Erfolg verspricht, und von der Veräußerung von Sachen unbedeutenden Wertes abzusehen sei und daß diese Forderungen und Sachen dem Schuldner zur freien Verfügung überlassen werden.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40118495","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 120","id":"NOR40193993","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Veräußerung von Sachen, an denen ein Absonderungsrecht besteht.**
 **§ 120.**
 (1) Sind Sachen des Schuldners mit Pfandrecht belastet, so kann der Insolvenzverwalter sie jederzeit durch Bezahlung der Pfandschuld einlösen und bei unbeweglichen Sachen durch Bezahlung der Pfandschuld in das Pfandrecht eintreten. Diese Bestimmung findet sinngemäß auf andere Absonderungsrechte Anwendung.
-(2) Sachen, an denen ein Absonderungsrecht besteht, können anders als durch gerichtliche Veräußerung nur verwertet werden, wenn der Insolvenzverwalter den Absonderungsberechtigten von der beabsichtigten Veräußerung verständigt hat, und der Berechtigte nicht innerhalb vierzehn Tagen wirksam Widerspruch erhoben hat. Der Widerspruch ist wirksam, wenn der Absonderungsberechtigte glaubhaft macht, daß die gerichtliche Veräußerung für ihn erheblich vorteilhafter wäre. Über den Widerspruch entscheidet das Insolvenzgericht. Bei der Anwendung dieser Bestimmungen steht die Veräußerung einer Sache, die einen Markt- oder Börsenpreis hat, der gerichtlichen Veräußerung gleich, wenn die Veräußerung zum laufenden Preis erfolgt. Der Insolvenzverwalter kann die Sache in dringenden Fällen, insbesondere wenn ihre Entwertung zu besorgen ist, mit Genehmigung des Insolvenzgerichts anders als durch gerichtliche Veräußerung verwerten. Gegen die nach diesen Bestimmungen ergehenden Beschlüsse ist kein Rechtsmittel zulässig.
+(2) Sachen, an denen ein Absonderungsrecht besteht, können anders als durch gerichtliche Veräußerung nur verwertet werden, wenn der Insolvenzverwalter den Absonderungsgläubiger von der beabsichtigten Veräußerung verständigt hat, und der Absonderungsgläubiger nicht innerhalb vierzehn Tagen wirksam Widerspruch erhoben hat. Der Widerspruch ist wirksam, wenn der Absonderungsgläubiger glaubhaft macht, daß die gerichtliche Veräußerung für ihn erheblich vorteilhafter wäre. Über den Widerspruch entscheidet das Insolvenzgericht. Bei der Anwendung dieser Bestimmungen steht die Veräußerung einer Sache, die einen Markt- oder Börsenpreis hat, der gerichtlichen Veräußerung gleich, wenn die Veräußerung zum laufenden Preis erfolgt. Der Insolvenzverwalter kann die Sache in dringenden Fällen, insbesondere wenn ihre Entwertung zu besorgen ist, mit Genehmigung des Insolvenzgerichts anders als durch gerichtliche Veräußerung verwerten. Gegen die nach diesen Bestimmungen ergehenden Beschlüsse ist kein Rechtsmittel zulässig.
 (3) Befinden sich solche Sachen in der Gewahrsame von Absonderungsgläubigern, deren Forderungen fällig sind, so kann das Insolvenzgericht auf Antrag des Insolvenzverwalters nach Einvernehmung der Absonderungsgläubiger eine angemessene Frist bestimmen, innerhalb deren sie die Sache verwerten müssen. Wird die Sache innerhalb dieser Frist nicht verwertet, so kann das Insolvenzgericht deren Herausgabe zur Verwertung anordnen. Ein Rechtsmittel gegen diesen Beschluß ist unzulässig.
 (4) Die Vorschriften des Absatzes 3 finden auch auf Gläubiger Anwendung, die befugt sind, sich aus dem Pfande ohne gerichtliche Dazwischenkunft zu befriedigen; Anstalten, denen diese Befugnis auf Grund ihrer gesetzlich festgestellten oder staatlich genehmigten Satzungen zusteht, sind jedoch nur zur Erteilung der vom Insolvenzverwalter geforderten Auskünfte verpflichtet.
 
@@ -1672,11 +1672,11 @@ Der Vollzug jeder Verteilung ist dem Insolvenzgericht vom Insolvenzverwalter nac
 - 3. wenn ein Sanierungsplan von den Gläubigern abgelehnt oder vom Schuldner nach der öffentlichen Bekanntmachung der Sanierungsplantagsatzung zurückgezogen oder wenn der Sanierungsplan vom Gericht nicht bestätigt worden ist.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40117965","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 143","id":"NOR40193995","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Berechtigung zur Stimmführung.**
 **§ 143.**
-(1) Gläubigern, deren Rechte durch den Inhalt des Ausgleiches keinen Abbruch erleiden, gebührt kein Stimmrecht.
+(1) Gläubigern, deren Rechte durch den Inhalt des Sanierungsplans keinen Abbruch erleiden, gebührt kein Stimmrecht.
 (2) Im übrigen gelten die Vorschriften des § 93 über das Stimmrecht.
 
 ## § 144
@@ -2219,9 +2219,9 @@ Der Vollzug jeder Verteilung ist dem Insolvenzgericht vom Insolvenzverwalter nac
 (4) Die anteilige Vergütung des Koordinators ist eine Masseforderung nach § 46.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR40118014","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 181","id":"NOR40193996","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
-**Sechster Teil**
+**Siebenter Teil**
 **Sonderbestimmungen für natürliche Personen**
 **Erstes Hauptstück**
 **Insolvenz- und Schuldenregulierungsverfahren**
@@ -2301,9 +2301,9 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 (2) Eine Forderung gilt im Insolvenzverfahren als festgestellt, wenn sie vom Schuldner anerkannt und von keinem hiezu berechtigten Insolvenzgläubiger bestritten worden ist.
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR40118513","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 189","id":"NOR40194009","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
-**Konkursanfechtung**
+**Anfechtung**
 § 189. Zur Anfechtung von Rechtshandlungen nach den §§ 27 bis 43 ist jeder Insolvenzgläubiger berechtigt. Aus dem Erlangten sind dem Insolvenzgläubiger die ihm entstandenen Kosten vorweg zu erstatten. Hat die Gläubigerversammlung den Insolvenzgläubiger mit der Anfechtung beauftragt, so sind diesem die entstandenen Kosten, soweit sie nicht aus dem Erlangten gedeckt werden können, aus der Insolvenzmasse zu ersetzen.
 
 ## § 190
@@ -2491,15 +2491,16 @@ mindestens jedoch 10 Euro monatlich, jeweils zuzüglich Umsatzsteuer. Der Treuh�
 (2) Nach dem Erlöschen des Aus- oder Absonderungsrechts hat der Treuhänder die Forderung des Insolvenzgläubigers so lange nicht zu berücksichtigen, bis er eine Aufstellung über den Ausfall erhält. Der Drittschuldner hat das vorzeitige Erlöschen des Aus- oder Absonderungsrechts nach § 12a dem Insolvenzgläubiger und dem Treuhänder mitzuteilen.
 
 ## § 210
-<!-- {"label":"§ 210","id":"NOR40118530","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 210","id":"NOR40194019","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Obliegenheiten des Schuldners**
 § 210. (1) Dem Schuldner obliegt es, während der Rechtswirksamkeit der Abtretungserklärung
 - 1. eine angemessene Erwerbstätigkeit auszuüben oder, wenn er ohne Beschäftigung ist, sich um eine solche zu bemühen und keine zumutbare Tätigkeit abzulehnen;
-- 2. Vermögen, das er von Todes wegen oder mit Rücksicht auf ein künftiges Erbrecht oder durch unentgeltliche Zuwendung erwirbt, herauszugeben;
+- 2. Vermögen, das er von Todes wegen oder mit Rücksicht auf ein künftiges Erbrecht oder durch unentgeltliche Zuwendung oder als Gewinn in einem Glücksspiel erwirbt, herauszugeben;
 - 3. jeden Wechsel des Wohnsitzes oder des Drittschuldners unverzüglich dem Gericht und dem Treuhänder anzuzeigen;
 - 4. keine von der Abtretungserklärung erfaßten Bezüge und kein von Z 2 erfaßtes Vermögen zu verheimlichen oder dessen Erwerb zu unterlassen;
 - 5. dem Gericht und dem Treuhänder auf Verlangen Auskunft über seine Erwerbstätigkeit bzw. seine Bemühungen um eine solche sowie über seine Bezüge und sein Vermögen zu erteilen;
+- 5a. dem Gericht und dem Treuhänder zu den vom Gericht festgelegten Zeitpunkten, mindestens einmal im Jahr, Auskunft über seine Bemühungen um eine Erwerbstätigkeit zu erteilen, wenn er keinen, einen unpfändbaren oder keinen den unpfändbaren Freibetrag übersteigenden Bezug hat; unterbleibt die Auskunft, so hat das Gericht dem Schuldner eine Nachfrist von zwei Wochen einzuräumen, um die Auskunft zu erteilen;
 - 6. Zahlungen zur Befriedigung der Gläubiger nur an den Treuhänder zu leisten;
 - 7. keinem Insolvenzgläubiger besondere Vorteile (§ 206 Abs. 2) einzuräumen und
 - 8. keine neuen Schulden einzugehen, die er bei Fälligkeit nicht bezahlen kann.
@@ -2689,10 +2690,10 @@ nicht berührt.
 § 220i. Für einstweilige Maßnahmen oder Sicherungsmaßnahmen nach Art. 36 Abs. 9 EuInsVO ist das Gericht zuständig, das für die Eröffnung des Sekundärverfahrens zuständig wäre.
 
 ## § 221
-<!-- {"label":"§ 221","id":"NOR40166908","since":"2014-12-30","amended_by":"BGBl. I Nr. 98/2014"} -->
+<!-- {"label":"§ 221","id":"NOR40194580","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
-**Zweites Hauptstück**
-**Allgemeine Vorschriften**
+**Drittes Hauptstück**
+**Nicht von der EuInsVO erfasste Verfahren**
 **Erster Abschnitt**
 **Anzuwendendes Recht**
 **Grundsatz**
@@ -2774,13 +2775,13 @@ ist § 221 Abs. 2 Z 13 nicht anzuwenden.
 (2) Hingegen stehen § 222 Abs. 1, §§ 223 und 224 der Geltendmachung der Nichtigkeit, Anfechtbarkeit oder relativen Unwirksamkeit einer Rechtshandlung nach § 221 Abs. 2 Z 13 nicht entgegen.
 
 ## § 230
-<!-- {"label":"§ 230","id":"NOR40166910","since":"2015-01-01","amended_by":"BGBl. I Nr. 98/2014"} -->
+<!-- {"label":"§ 230","id":"NOR40194037","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Schutz des Dritterwerbers**
 § 230. Verfügt der Schuldner durch eine nach Eröffnung des Insolvenzverfahrens vorgenommene Rechtshandlung gegen Entgelt über
 - 1. eine unbewegliche Sache oder
 - 2. ein Schiff oder ein Luftfahrzeug, das der Eintragung in ein öffentliches Register unterliegt, oder
-- 3. Wertpapiere oder andere Finanzinstrumente im Sinne des Art. 4 Abs. 1 Nr. 50 lit. b der Verordnung (EU) Nr. 575/2013 genannte Instrumente, deren Existenz oder Übertragung die Eintragung in ein gesetzlich vorgeschriebenes Register oder Konto oder bei einer zentralen Verwahrstelle voraussetzt,
+- 3. Wertpapiere oder andere Finanzinstrumente im Sinne des Art. 4 Abs. 1 Nr. 50 lit. b der Verordnung (EU) Nr. 575/2013, deren Existenz oder Übertragung die Eintragung in ein gesetzlich vorgeschriebenes Register oder Konto oder bei einer zentralen Verwahrstelle voraussetzt,
 so richtet sich die Wirksamkeit dieser Rechtshandlung nach dem Recht des Staates, in dem diese unbewegliche Sache gelegen ist oder unter dessen Aufsicht das Register, das Konto oder die Verwahrstelle steht.
 
 ## § 231
@@ -2823,14 +2824,14 @@ so richtet sich die Wirksamkeit dieser Rechtshandlung nach dem Recht des Staates
 § 236. Jeder Gläubiger hat das Recht, seine Forderungen im Insolvenzverfahren geltend zu machen (§ 102).
 
 ## § 237
-<!-- {"label":"§ 237","id":"NOR40118538","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 237","id":"NOR40194038","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Auslandsvermögen**
 § 237. (1) Die Wirkungen eines in Österreich eröffneten Insolvenzverfahrens erstrecken sich auch auf im Ausland gelegenes Vermögen, es sei denn,
 - 1. der Mittelpunkt der hauptsächlichen Interessen des Schuldners liegt in einem anderen Staat,
 - 2. in diesem Staat wurde ein Insolvenzverfahren eröffnet und
 - 3. in dieses Insolvenzverfahren ist das Auslandsvermögen einbezogen.
-(2) Der Schuldner ist verpflichtet, in Abstimmung mit dem Insolvenzverwalter an der Verwertung ausländischen Vermögens, auf das sich die Konkurswirkungen erstrecken, mitzuwirken.
+(2) Der Schuldner ist verpflichtet, in Abstimmung mit dem Insolvenzverwalter an der Verwertung ausländischen Vermögens, auf das sich die Wirkungen des Insolvenzverfahrens erstrecken, mitzuwirken. § 101 ist anzuwenden.
 (3) Erlangt ein Gläubiger nach Eröffnung des Insolvenzverfahrens durch Verwertung von im Ausland gelegenem Vermögen Befriedigung, so hat er vorbehaltlich der §§ 222 und 224 das Erlangte abzüglich seiner zur zweckentsprechenden Rechtsverfolgung notwendigen Aufwändungen an die Insolvenzmasse herauszugeben.
 
 ## § 238
@@ -2847,7 +2848,7 @@ so richtet sich die Wirksamkeit dieser Rechtshandlung nach dem Recht des Staates
 (2) Das Insolvenzgericht oder der Insolvenzverwalter hat dem ausländischen Insolvenzverwalter Gelegenheit zu geben, Vorschläge für die Verwertung oder sonstige Verwendung des inländischen Vermögens zu unterbreiten. Ein Sanierungsplan ist dem ausländischen Insolvenzverwalter zur Stellungnahme zuzuleiten.
 
 ## § 240
-<!-- {"label":"§ 240","id":"NOR40118541","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 240","id":"NOR40194039","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Dritter Abschnitt**
 **Anerkennung ausländischer Verfahren**
@@ -2856,14 +2857,14 @@ so richtet sich die Wirksamkeit dieser Rechtshandlung nach dem Recht des Staates
 - 1. der Mittelpunkt der hauptsächlichen Interessen des Schuldners im anderen Staat liegt und
 - 2. das Insolvenzverfahren in den Grundzügen einem österreichischen vergleichbar ist, insbesondere österreichische Gläubiger wie Gläubiger aus dem Staat der Verfahrenseröffnung behandelt werden.
 (2) Die Anerkennung unterbleibt, soweit
-- 1. in Österreich ein Insolvenz- oder Ausgleichsverfahren eröffnet wurde oder einstweilige Vorkehrungen angeordnet wurden oder
+- 1. in Österreich ein Insolvenzverfahren eröffnet wurde oder einstweilige Vorkehrungen angeordnet wurden oder
 - 2. die Anerkennung zu einem Ergebnis führt, das den Grundwertungen der österreichischen Rechtsordnung offensichtlich widerspricht.
-(3) Ein ausländisches Insolvenzverfahren steht der Eröffnung und Durchführung eines österreichischen Insolvenz- oder Ausgleichsverfahrens nicht entgegen.
+(3) Ein ausländisches Insolvenzverfahren steht der Eröffnung und Durchführung eines österreichischen Insolvenzverfahrens nicht entgegen.
 (4) Die Bewilligung der Exekution auf Grund von Akten und Urkunden, die
 - 1. zur Durchführung des Insolvenzverfahrens erforderlich,
 - 2. im anderen Staat vollstreckbar und
 - 3. nach Abs. 1 und 2 in Österreich anzuerkennen sind,
-setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 86 EO für vollstreckbar erklärt wurden. Für andere Akte und Urkunden richtet sich die Bewilligung der Exekution nach den §§ 79 ff EO.
+setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 409 bis 416 EO für vollstreckbar erklärt wurden. Für andere Akte und Urkunden richtet sich die Bewilligung der Exekution nach den §§ 406 ff EO.
 
 ## § 241
 <!-- {"label":"§ 241","id":"NOR40041885","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
@@ -2884,9 +2885,9 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 
 (5) Auf Antrag des ausländischen Insolvenzverwalters ist vom Handelsgericht Wien die Fortführung des Unternehmens öffentlich bekannt zu machen.
 
 ## § 243
-<!-- {"label":"§ 243","id":"NOR40168778","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
+<!-- {"label":"§ 243","id":"NOR40194582","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
-**Drittes Hauptstück**
+**Viertes Hauptstück**
 **Sonderbestimmungen für Kreditinstitute und Versicherungsunternehmen**
 **Erster Abschnitt**
 **Grenzüberschreitende österreichische Insolvenzverfahren**
@@ -2948,9 +2949,9 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 
 § 251. Auf Antrag des Verwalters, des Liquidators oder auf Ersuchen jeder Behörde oder jedes Gerichts des Herkunftsmitgliedstaats ist die Eröffnung eines Liquidationsverfahrens in die Insolvenzdatei, das Grundbuch und das Firmenbuch einzutragen. § 242 ist entsprechend anzuwenden.
 
 ## § 252
-<!-- {"label":"§ 252","id":"NOR40118044","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 252","id":"NOR40194583","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
-**Achter Teil**
+**Neunter Teil**
 **Allgemeine Verfahrensbestimmungen**
 **Anwendung der Prozessgesetze**
 § 252. Soweit in diesem Bundesgesetz nichts anderes angeordnet ist, sind auf das Verfahren die Jurisdiktionsnorm, die Zivilprozessordnung und ihre Einführungsgesetze sinngemäß anzuwenden.
@@ -3033,7 +3034,7 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 
 (4) Eine Wiedereinsetzung in den vorigen Stand findet weder gegen die Versäumung einer Tagsatzung noch gegen die Versäumung einer Frist statt.
 
 ## § 260
-<!-- {"label":"§ 260","id":"NOR40118052","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 260","id":"NOR40194070","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Rekurs**
 § 260. (1) Die Rekursfrist beträgt 14 Tage.
@@ -3041,14 +3042,14 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 
 (3) Das Gericht kann einem Rekurs außer in den in § 522 ZPO bezeichneten Fällen selbst stattgeben, wenn die Verfügung oder Entscheidung ohne Nachteil eines Beteiligten geändert werden kann.
 (4) § 521a ZPO ist – soweit in diesem Bundesgesetz nichts anderes angeordnet ist – nicht anzuwenden.
 (5) Die Rekursentscheidung ist öffentlich bekannt zu machen, wenn die Entscheidung des Insolvenzgerichts öffentlich bekannt zu machen war und nicht zur Gänze bestätigt worden ist.
-(6) Ist das Rekursverfahren mehrseitig, so ist die Rekursschrift oder eine Abschrift des sie ersetzenden Protokolls dem Schuldner und dem Insolvenzverwalter durch das Insolvenzgericht zuzustellen. Das Einlangen des Rekurses ist in der Insolvenzdatei öffentlich bekanntzumachen. Die Rekursgegner können binnen 14 Tagen ab der Bekanntmachung beim Insolvenzgericht eine Rekursbeantwortung einbringen.
+(6) Ist das Rekursverfahren mehrseitig, so ist die Rekursschrift dem Schuldner und dem Insolvenzverwalter durch das Insolvenzgericht zuzustellen. Das Einlangen des Rekurses ist in der Insolvenzdatei öffentlich bekanntzumachen. Die Rekursgegner können binnen 14 Tagen ab der Bekanntmachung beim Insolvenzgericht eine Rekursbeantwortung einbringen.
 
 ## § 261
-<!-- {"label":"§ 261","id":"NOR40118053","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 261","id":"NOR40194071","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Strafanzeige**
 § 261. Das Insolvenzgericht hat der Staatsanwaltschaft Anzeige zu erstatten, wenn
-- 1. der Schuldner, die organschaftlichen Vertreter einer juristischen Person oder die Gesellschafter nach § 72d die Vorlage des Vermögensverzeichnisses (§§ 71 und 100) oder dessen Unterfertigung vor dem Insolvenzgericht verweigern oder
+- 1. der Schuldner, die organschaftlichen Vertreter einer juristischen Person oder die Gesellschafter nach § 72d die Vorlage des Vermögensverzeichnisses (§§ 71, 71b, 72b, 72d und 100) oder dessen Unterfertigung vor dem Insolvenzgericht verweigern oder
 - 2. der Schuldner flüchtig ist oder
 - 3. sonst der Verdacht einer vom Schuldner begangenen strafbaren Handlung vorliegt.
 
@@ -3072,9 +3073,9 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 
 - 3. die §§ 252 bis 261 sind nicht anzuwenden.
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR40118056","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 264","id":"NOR40194584","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
-**Neunter Teil**
+**Zehnter Teil**
 **Begleitregelungen**
 **Vorabentscheidungsersuchen**
 § 264. Einem Vorabentscheidungsersuchen kommt keine aufschiebende Wirkung zu.
@@ -3132,7 +3133,7 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 
 (3) Wer ein Schuldenberatungszeichen führt, ohne dazu berechtigt zu sein (Abs. 2), begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3000 Euro zu bestrafen. Eine Verwaltungsübertretung liegt nicht vor, wenn die Tat den Tatbestand einer gerichtlich strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
 
 ## § 269
-<!-- {"label":"§ 269","id":"NOR40118061","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 269","id":"NOR40194072","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Insolvenzverwalterliste**
 § 269. (1) Die Insolvenzverwalterliste hat Textfelder für folgende Angaben zu enthalten:
@@ -3156,12 +3157,12 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 
   - b) Gesellschafter und wirtschaftlich Beteiligte.
 (2) Die Insolvenzverwalterliste ist als allgemein zugängliche Datenbank vom Oberlandesgericht Linz für ganz Österreich zu führen.
 (3) Die an der Insolvenzverwaltung interessierten Personen haben sich selbst in die Insolvenzverwalterliste einzutragen. Sie können die Angaben auch jederzeit selbst ändern.
-(4) § 89j Abs. 5 GOG ist anzuwenden.
+(4) § 89e GOG ist anzuwenden.
 
 ## § 270
-<!-- {"label":"§ 270","id":"NOR40118021","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 270","id":"NOR40194585","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
-**Zehnter Teil**
+**Elfter Teil**
 **Schluß- und Übergangsbestimmungen**
 **Vollziehung**
 § 270. Mit der Vollziehung dieses Gesetzes ist der Bundesminister für Justiz betraut.
@@ -3252,6 +3253,41 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 
 
 **Inkrafttretensbestimmung zur Exekutionsordnungs-Novelle 2014**
 § 277. § 20 Abs. 4 in der Fassung der Exekutionsordnungs-Novelle 2014, BGBl. I Nr. 69/2014, tritt mit 1. Jänner 2014 in Kraft.
+
+## § 278
+<!-- {"label":"§ 278","id":"NOR40194075","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
+
+**Inkrafttretens- und Übergangsbestimmungen zum IRÄG 2017**
+§ 278. (1) § 43 Abs. 2, § 63 Abs. 1, §§ 63a, 68, 73 Abs. 2, § 74 Abs. 2, § 82 Abs. 1, § 82a Abs. 1, § 82c Z 3, § 87a Abs. 1 Z 1, §§ 103, 180b, 180c, 182, 191 Abs. 1, §§ 217 bis 220i, 242, 251, 256 Abs. 4 und § 258a in der Fassung des Insolvenzrechtsänderungsgesetzes 2017, BGBl. I Nr. 122/2017, treten mit 26. Juni 2017 in Kraft. Sie sind – soweit die folgenden Absätze nichts anderes bestimmen – auf Insolvenzverfahren (Konkursverfahren, Sanierungsverfahren) anzuwenden, die nach dem 25. Juni 2017 eröffnet oder wieder aufgenommen (§ 158 Abs. 2) werden. Auf Insolvenzverfahren (Konkursverfahren, Sanierungsverfahren), die vor dem 26. Juni 2017 eröffnet oder wieder aufgenommen (§ 158 Abs. 2) wurden, sind die bisher geltenden Bestimmungen weiterhin anzuwenden.
+(2) § 63 Abs. 1, § 182 und § 258a sind anzuwenden, wenn der Antrag auf Eröffnung des Insolvenzverfahrens nach dem 15. Juli 2017 bei Gericht einlangt.
+(3) § 63a ist anzuwenden, wenn die Klage nach dem 25. Juni 2017 bei Gericht eingebracht wird.
+(4) §§ 68 und 256 Abs. 4 sind anzuwenden, wenn der Beschluss über die Nichteröffnung des Insolvenzverfahrens nach dem 15. Juli 2017 ergeht.
+(5) § 73 Abs. 2 ist anzuwenden, wenn der einstweilige Verwalter nach dem 25. Juni 2017 bestellt wird.
+(6) § 82 Abs. 1, § 82a Abs. 1, § 82c Z 3 und § 191 Abs. 1 sind anzuwenden, wenn der Entlohnungsantrag des Insolvenzverwalters nach dem 15. Juli 2017 gestellt wird.
+(7) § 87a Abs. 1 Z 1 ist anzuwenden, wenn das Insolvenzverfahren nach dem 15. Juli 2017 aufgehoben wird.
+(8) §§ 180b und 180c sind anzuwenden, wenn das Insolvenzverfahren über das Vermögen eines Unternehmens der Gruppe nach dem 25. Juni 2017 eröffnet wird.
+(9) §§ 242 und 251 sind anzuwenden, wenn das ausländische Insolvenzverfahren nach dem 25. Juni 2017 eröffnet wird.
+
+## § 279
+<!-- {"label":"§ 279","id":"NOR40194076","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
+
+**Weitere Inkrafttretens- und Übergangsbestimmungen**
+§ 279. (1) §§ 183, 184 Abs. 1, §§ 193, 194 Abs. 1, § 199 Abs. 2, § 201 Abs. 1, § 203 Abs. 1, §§ 213 und 257 Abs. 3 in der Fassung des Insolvenzrechtsänderungsgesetzes 2017, BGBl. I Nr. 122/2017, die Aufhebung des § 195a und der Entfall der Z 2 des § 198 Abs. 1 treten mit 1. November 2017 in Kraft. Die Bestimmungen sind, soweit die folgenden Absätze nichts anderes bestimmen, auf Insolvenzverfahren anzuwenden, die nach dem 31. Oktober 2017 eröffnet werden.
+(2) §§ 193 und 194 sowie die Aufhebung des § 195a sind anzuwenden, wenn der Antrag auf Abschluss eines Zahlungsplans nach dem 31. Oktober 2017 bei Gericht einlangt. § 194 Abs. 2 Z 4 ist nur anzuwenden, wenn dem Schuldner eine Restschuldbefreiung erteilt oder ein Abschöpfungsverfahren vorzeitig eingestellt wurde.
+(3) §§ 199, 201, 203 und 213 sind anzuwenden, wenn der Antrag auf Durchführung des Abschöpfungsverfahrens nach dem 31. Oktober 2017 bei Gericht einlangt. § 201 Abs. 1 Z 6 ist nur anzuwenden, wenn dem Schuldner eine Restschuldbefreiung erteilt oder ein Abschöpfungsverfahren vorzeitig eingestellt wurde.
+(4) § 183 ist anzuwenden, wenn der Antrag auf Eröffnung des Insolvenzverfahrens nach dem 31. Oktober 2017 bei Gericht einlangt.
+
+## § 280
+<!-- {"label":"§ 280","id":"NOR40194077","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
+
+**Anhängige Abschöpfungsverfahren**
+§ 280. Nach Einleitung des Abschöpfungsverfahrens bis zur Entscheidung über die Restschuldbefreiung ist auf Antrag des Schuldners das Abschöpfungsverfahren zu beenden, wenn die Abtretungserklärung abgelaufen ist oder seit dem 1. November 2017 fünf Jahre der Abtretungserklärung abgelaufen sind. § 213 Abs. 1 zweiter bis vierter Satz in der vor dem Insolvenzrechtsänderungsgesetz 2017 vorgesehenen Fassung sind anzuwenden.
+
+## § 281
+<!-- {"label":"§ 281","id":"NOR40194078","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
+
+**Zahlungsplan**
+§ 281. Während der am 1. November 2017 noch nicht abgelaufenen Laufzeit des Zahlungsplans kann der Schuldner neuerlich die Abstimmung über einen Zahlungsplan und die Einleitung eines Abschöpfungsverfahrens beantragen. Auf den Zahlungsplan und die Einleitung des Abschöpfungsverfahrens sind die Bestimmungen in der Fassung des Insolvenzrechtsänderungsgesetzes 2017 anzuwenden.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40194650","since":"2017-07-27"} -->
