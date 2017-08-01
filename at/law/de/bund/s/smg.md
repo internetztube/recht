@@ -96,14 +96,26 @@ language_status: "official"
 § 8. Suchtmittelhaltige Arzneimittel dürfen nur nach den Erkenntnissen und Erfahrungen der medizinischen, zahnmedizinischen oder veterinärmedizinischen Wissenschaft, insbesondere auch für Schmerz- sowie für Entzugs- und Substitutionsbehandlungen, verschrieben, abgegeben oder im Rahmen einer ärztlichen, zahnärztlichen oder tierärztlichen Behandlung am oder im menschlichen oder tierischen Körper unmittelbar zur Anwendung gebracht werden.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40103118","since":"2008-12-20","amended_by":"BGBl. I Nr. 143/2008"} -->
+<!-- {"label":"§ 8a","id":"NOR40193984","since":"2017-08-01","amended_by":"BGBl. I Nr. 116/2017"} -->
 
-**Meldungen und Mitteilungen im Rahmen der Substitutionsbehandlung**
-§ 8a. (1) Ärzte haben den Beginn und, sofern es ihnen bekannt ist, das Ende einer Substitutionsbehandlung (§ 11 Abs. 2 Z 2) unter Bekanntgabe der Daten gemäß § 24b Abs. 1 Z 1 und 2 unverzüglich der Bezirksverwaltungsbehörde als Gesundheitsbehörde zu melden. Soweit nach Maßgabe der zu diesem Bundesgesetz erlassenen Durchführungsbestimmungen die Verschreibung oder Abgabe des Substitutionsmittels nicht unter Verwendung einer Substitutions-Dauerverschreibung erfolgt, ist bei Meldung des Behandlungsbeginns das Substitutionsmittel bekannt zu geben.
+**Opioid-Substitutionsbehandlung**
+§ 8a. (1) Ärzte haben den Beginn und, sofern es ihnen bekannt ist, das Ende einer Substitutionsbehandlung (§ 11 Abs. 2 Z 2) unter Bekanntgabe der Daten gemäß § 24b Abs. 1 Z 1 und 2 unverzüglich der Bezirksverwaltungsbehörde als Gesundheitsbehörde zu melden. Soweit nach Maßgabe der zu diesem Bundesgesetz erlassenen Durchführungsbestimmungen die Verschreibung oder Abgabe des Substitutionsmittels nicht unter Verwendung einer Substitutions-Dauerverschreibung erfolgt, ist bei Meldung des Behandlungsbeginns das Substitutionsmittel bekannt zu geben. Ferner hat die/der behandelnde Ärztin/Arzt den ihr/ihm zur Kenntnis gelangten Verlust einer für die Patientin/den Patienten ausgestellten Substitutionsverschreibung oder eines an die Patientin/den Patienten abgegebenen Substitutionsmedikamentes der Bezirksverwaltungsbehörde als Gesundheitsbehörde zur Kenntnis zu bringen.
+(1a) Für Personen, die wegen ihrer Abhängigkeitserkrankung vom Morphintyp im Rahmen einer Opioid-Substitutionsbehandlung opioidhaltige Arzneimittel fortlaufend benötigen, sind, außer in begründeten Einzelfällen, Dauerverschreibungen mit einer maximalen Geltungsdauer auszustellen, die vor Übergabe an die Apotheke dem amtsärztlichen Dienst der zuständigen Gesundheitsbehörde zur Überprüfung und Fertigung (Vidierung) vorzulegen sind. Die Prüfung und Vidierung der Dauerverschreibungen hat nach Maßgabe der mit Verordnung gemäß § 10 Abs. 1 Z 5 getroffenen Vorschriften über die Qualität und Sicherheit der Behandlung zu erfolgen. Der amtsärztliche Dienst darf zu diesem Zweck Daten verwenden, die sich auf jene Person beziehen, für die die Dauerverschreibung ausgestellt worden ist, und die der Bezirksverwaltungsbehörde als nach dem Allgemeinen Verwaltungsverfahrensgesetz 1991 zuständiger Gesundheitsbehörde aufgrund des Suchtmittelgesetzes übermittelt worden sind. Die für die Gültigkeit der Dauerverschreibung erforderliche Vidierung durch den amtsärztlichen Dienst der zuständigen Bezirksverwaltungsbehörde als Gesundheitsbehörde ersetzt die chef- und kontrollärztliche Bewilligung.
+(1b) Daten gemäß Abs. 1a dritter Satz sind
+- 1. Meldungen gemäß Abs. 1,
+- 2. Meldungen an das bundesweite Substitutionsregister gemäß §§ 24b und § 26 Abs. 4 letzter Satz,
+- 3. Mitteilungen aus Apotheken gemäß Abs. 4,
+- 4. Mitteilungen gemäß §§ 13, 14 Abs. 2.
 (2) Die an der Beratung, Behandlung oder Betreuung eines Patienten, der sich einer Substitutionsbehandlung unterzieht, beteiligten Ärzte, Amtsärzte, Apotheker, Bewährungshelfer, klinischen Psychologen, Psychotherapeuten oder Personen, die in einer Einrichtung gemäß § 15 gesundheitsbezogene Maßnahmen (§ 11 Abs. 2) bei diesem Patienten durchführen, dürfen Wahrnehmungen aus dieser Tätigkeit gegenseitig nur insoweit mitteilen, als
 - 1. der Patient der Mitteilung ausdrücklich zugestimmt hat, oder
 - 2. die Mitteilung zum Schutz der Gesundheit des Patienten dringend erforderlich ist und seine ausdrückliche Zustimmung nicht rechtzeitig eingeholt werden kann.
 (3) Der Arzt, Amtsarzt, Apotheker, Bewährungshelfer, klinische Psychologe, Psychotherapeut oder die Person, die in einer Einrichtung gemäß § 15 gesundheitsbezogene Maßnahmen bei dem Patienten durchführt, hat im Fall des Abs. 2 Z 1 die ausdrückliche Zustimmung des Patienten, im Fall des Abs. 2 Z 2 die Gründe, weshalb die ausdrückliche Zustimmung nicht rechtzeitig eingeholt werden konnte, zu dokumentieren.
+(4) Abweichend von Abs. 2 haben die in öffentlichen Apotheken beschäftigten Apothekerinnen/Apotheker, wenn im Rahmen des Apothekenbetriebes
+- 1. die Vorlage von Suchtmittelverschreibungen verschiedener Ärztinnen/Ärzte durch eine Patientin/einen Patienten wahrgenommen wird,
+- 2. die ärztlich angeordnete kontrollierte Einnahme von Substitutionsmedikamenten nicht gewährleistet werden kann, oder
+- 3. sonstige außergewöhnliche Umstände wahrgenommen werden,
+und diese Wahrnehmung oder Wahrnehmungen eine erhebliche Gefährdung der Patientin/des Patienten selbst nahe legen oder, bei einer Weitergabe der Suchtmittel, eine Gefährdung Dritter, unverzüglich jene Ärztinnen/Ärzte davon in Kenntnis zu setzen, die die suchtmittelhaltigen Arzneimittel für die Patientin/den Patienten verschrieben haben. Sofern der Apotheke bekannt ist, dass sich die Patientin/der Patient einer Opioid-Substitutionsbehandlung unterzieht, ist auch die/der substituierende Ärztin/Arzt sowie die Bezirksverwaltungsbehörde als Gesundheitsbehörde unverzüglich in Kenntnis zu setzen. Eine Verständigung in elektronischer Form darf nur unter Wahrung der Vertraulichkeit und Datensicherheit (§§ 6 und 8 Gesundheitstelematikgesetz 2012 in der geltenden Fassung) erfolgen.
+(5) Die Bezirksverwaltungsbehörde als Gesundheitsbehörde darf personenbezogene Patientendaten, die ihr aufgrund einer Verständigung gemäß Abs. 4 oder einer Mitteilung gemäß den §§ 13 oder 14 Abs. 2 zur Kenntnis gelangt sind, insoweit verwenden, als diese für die Vollziehung der ihr nach diesem Bundesgesetz oder einer gemäß § 10 erlassenen Verordnung übertragenen Aufgaben eine wesentliche Voraussetzung bilden.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40176818","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
@@ -163,11 +175,11 @@ Grund zur Annahme eines Suchtgiftmißbrauchs, so hat die Stellungskommisssion od
 (3) Die Bezirksverwaltungsbehörde als Gesundheitsbehörde hat in den vorstehend bezeichneten Fällen nach § 12 vorzugehen, soweit es sich nicht bloß um einen in § 35 Abs. 4 genannten Fall handelt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40176821","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 14","id":"NOR40193985","since":"2017-08-01","amended_by":"BGBl. I Nr. 116/2017"} -->
 
 § 14. (1) Steht eine Person, die Suchtgift missbraucht, im Verdacht, eine Straftat nach § 27 Abs. 1 oder 2 begangen zu haben, so hat die Bezirksverwaltungsbehörde nur dann Strafanzeige zu erstatten, wenn sich die Person den notwendigen, zweckmäßigen, ihr nach den Umständen möglichen und zumutbaren und nicht offenbar aussichtslosen gesundheitsbezogenen Maßnahmen gemäß § 11 Abs. 2 nicht unterzieht. Eine Strafanzeige ist von der Bezirksverwaltungsbehörde auch dann zu erstatten, wenn sich die betreffende Person der notwendigen Untersuchung gemäß § 12 Abs. 1 nicht unterzieht. Ist der Staatsanwaltschaft der Verdacht bereits bekannt (Abtretungsbericht, § 13 Abs. 2b), so sind ihr derartige Weigerungen lediglich mitzuteilen. Besteht Grund zur Annahme, dass die Voraussetzungen des § 35 vorliegen, so hat die Bezirksverwaltungsbehörde statt einer Strafanzeige oder Mitteilung sogleich eine Stellungnahme nach § 35 Abs. 3 Z 2 zu erstatten.
 (2) Die Kriminalpolizei hat der Bezirksverwaltungsbehörde als Gesundheitsbehörde die von ihnen wegen des Verdachts einer Straftat nach den §§ 27, 28 oder 28a an die Staatsanwaltschaft erstatteten Berichte auf dem in § 24a Abs. 1 vorgegebenen Weg unverzüglich mitzuteilen.
-(3) Eine Anzeige oder Stellungnahme gemäß § 14 Abs. 1 ist nicht zu erstatten, wenn der Verdacht sich ausschließlich auf eine Meldung gemäß § 8a Abs. 1 gründet.
+(3) Eine Anzeige oder Stellungnahme gemäß § 14 Abs. 1 ist nicht zu erstatten, wenn der Verdacht sich ausschließlich auf eine Meldung gemäß § 8a Abs. 1 oder Abs. 4 gründet.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40176822","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
@@ -328,7 +340,7 @@ für statistische und wissenschaftliche Analysen und Untersuchungen über die Su
 (3) Als Beginn der Behandlung im Sinne des Abs. 1 Z 3 gilt das Datum jenes Tages, an dem der Arzt für einen Patienten, erstmals, oder, im Falle einer Behandlungsunterbrechung bei diesem Arzt, erstmals nach der Unterbrechung ein Rezept für ein Substitutionsmittel ausstellt oder ein Substitutionsmittel an den Patienten abgibt oder beim Patienten anwendet. Für den Fall, dass der Patient ohne Abmachung nicht mehr bei dem Arzt erscheint, gilt ein Nichterscheinen von drei Monaten als Behandlungsunterbrechung. Als Ende der Behandlung im Sinne des Abs. 1 Z 4 gilt das Datum jenes Tages, an dem der Arzt für diesen Patienten letztmals, oder, im Falle einer Behandlungsunterbrechung bei diesem Arzt, letztmals vor der Unterbrechung ein Rezept für ein Substitutionsmittel ausgestellt oder ein Substitutionsmittel an den Patienten abgegeben oder beim Patienten angewendet hat. Für den Fall, dass der Patient ohne Abmachung beim Arzt nicht mehr erscheint, gilt ein Nichterscheinen von drei Monaten als Behandlungsunterbrechung. In diesem Fall gilt das Datum des letzten Rezepts vor der Behandlungsunterbrechung als Behandlungsende.
 
 ## § 24c
-<!-- {"label":"§ 24c","id":"NOR40176828","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 24c","id":"NOR40193986","since":"2017-08-01","amended_by":"BGBl. I Nr. 116/2017"} -->
 
 **Meldungen und Übermittlungen betreffend suchtgiftbezogene Todesfälle**
 § 24c. (1) Dem Bundesministerium für Gesundheit sind unverzüglich zu melden oder übermitteln
@@ -351,12 +363,14 @@ für statistische und wissenschaftliche Analysen und Untersuchungen über die Su
 - 11. das Datum der Meldung,
 - 12. die meldende Behörde.
 (3) Die Meldungen und Übermittlungen gemäß Abs. 1 und 2 haben auf elektronischem Weg zu erfolgen und können auch online erfolgen.
+(4) Die Leiterinnen/Leiter und Sachverständigen gemäß Abs. 1 Z 2 und die Statistik Österreich haben dem Bundesministerium für Gesundheit und Frauen auf Anforderung Unterlagen im Sinne des Abs. 1 Z 2 und 3 auch in Fällen zu übermitteln, in denen das Ergebnis der Leichenöffnung oder Obduktion oder der Totenbeschau zwar keinen Hinweis auf einen Zusammenhang zwischen dem Tod und dem Konsum von Suchtmitteln erbracht hat, das Bundesministerium für Gesundheit und Frauen aber der Unterlagen zur Klärung der Sachlage bedarf weil Hinweise vorliegen, dass der Konsum von Suchtmitteln oder neuen psychoaktiven Substanzen todesursächlich gewesen sein soll.
 
 ## § 24d
-<!-- {"label":"§ 24d","id":"NOR40176829","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 24d","id":"NOR40193987","since":"2017-08-01","amended_by":"BGBl. I Nr. 116/2017"} -->
 
 **Datenverwendung für statistische und wissenschaftliche Untersuchungen**
-§ 24d. Das Bundesministerium für Gesundheit darf die ihm gemäß den §§ 24a, 24b oder 24c gemeldeten Daten zum Zweck der Gewinnung von Erkenntnissen über den missbräuchlichen Umgang mit Suchtmitteln, die Durchführung gesundheitsbezogener Maßnahmen bei Suchtgiftmissbrauch einschließlich der Substitutionsbehandlung und die mit dem Konsum von Suchtgift im Zusammenhang stehenden Todesfälle für statistische und wissenschaftliche Analysen und Untersuchungen, die keine personenbezogenen Ergebnisse zum Ziel haben, verwenden. § 46 Abs. 5 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, ist anzuwenden.
+§ 24d. (1) Das Bundesministerium für Gesundheit darf die ihm gemäß den §§ 24a, 24b oder 24c gemeldeten Daten zum Zweck der Gewinnung von Erkenntnissen über den missbräuchlichen Umgang mit Suchtmitteln, die Durchführung gesundheitsbezogener Maßnahmen bei Suchtgiftmissbrauch einschließlich der Substitutionsbehandlung und die mit dem Konsum von Suchtgift im Zusammenhang stehenden Todesfälle für statistische und wissenschaftliche Analysen und Untersuchungen, die keine personenbezogenen Ergebnisse zum Ziel haben, verwenden. § 46 Abs. 5 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, ist anzuwenden.
+(2) Das Bundesministerium für Gesundheit und Frauen ist berechtigt, bei der Bundesanstalt Statistik Österreich für den Zweck der Berechnung von Mortalitätsraten im Zusammenhang mit Todesfällen, die ihre Ursachen in den gesundheitlichen Langzeitfolgen von risikoreichem Drogenkonsum haben (suchtmittelkonsumbezogene Mortalitätskohortenanalysen), Informationen zum Todeszeitpunkt und zur Todesursache von Verstorbenen anzufordern, hinsichtlich derer sich aus dem gemäß § 25 Abs. 14 in das Statistik-Register übernommenen Eintrag ergibt, dass sie sich vor ihrem Tod einer Substitutionsbehandlung unterzogen haben.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40176830","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
@@ -405,7 +419,7 @@ die diesen Behandelten betreffenden Daten aus dem bundesweiten Substitutionsregi
 (14) Die Verpflichtung zur Löschung gemäß Abs. 11 bis 13 besteht nicht, soweit die Daten für die Auswertung gemäß § 24d erforderlich sind und ausschließlich in pseudonymisierter Form verarbeitet werden. Zu diesem Zweck ist ein eigenes Statistik-Register mit ausschließlich pseudonymisierten Daten zu führen, in das die Daten der Register gemäß §§ 24a und 24b nach der Ersetzung der Identifikationsdaten durch das nicht-rückführbar verschlüsselte bereichsspezifische Personenkennzeichen des Eingetragenen zu übernehmen sind. Nicht der Pseudonymisierung unterliegen das Geschlecht, Geburtsjahr, der Geburtsstaat, die Staatsbürgerschaft und der Bezirk, in dem der Eingetragene gemeldet ist. Das Bundesministerium für Gesundheit hat für alle Auswertungen aus dem Statistik-Register eigens einen Dienstleister heranzuziehen, dem unter keinen Umständen Zugriff auf die Register gemäß §§ 24a oder 24b eingeräumt werden darf. Der Dienstleister stellt dem Bundesministerium für Gesundheit ausschließlich die anonymisierten Auswertungsergebnisse zur Verfügung.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40176842","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 26","id":"NOR40193988","since":"2017-08-01","amended_by":"BGBl. I Nr. 116/2017"} -->
 
 **Datenübermittlung**
 § 26. (1) Das Bundesministerium für Gesundheit darf die nach § 24a an das Suchtmittelregister gemeldeten Daten einschließlich personenbezogener Daten nur an die Bezirksverwaltungsbehörden übermitteln, soweit für diese die Daten im Einzelfall zur Wahrnehmung der ihnen nach diesem Bundesgesetz übertragenen Aufgaben eine wesentliche Voraussetzung bilden.
@@ -414,7 +428,7 @@ die diesen Behandelten betreffenden Daten aus dem bundesweiten Substitutionsregi
 - 2. im Falle der Bezirksverwaltungsbehörden als Verwaltungsstrafbehörden die gemäß § 24a Abs. 2a gemeldeten Daten.
 (Anm.: Z 3 und 4 aufgehoben durch BGBl. I Nr. 144/2015)
 (3) Nicht der Übermittlung unterliegen die Daten gemäß § 24a Abs. 3 Z 5 und 6.
-(4) Das Bundesministerium für Gesundheit darf die gemäß § 24b Abs. 1 an das bundesweite Substitutionsregister gemeldeten Daten einschließlich personenbezogener Daten nur übermitteln an die Bezirksverwaltungsbehörden als Gesundheitsbehörden, soweit für diese die Daten im Einzelfall zur Vollziehung der ihnen im Rahmen dieses Bundesgesetzes oder einer gemäß § 10 erlassenen Verordnung eine wesentliche Voraussetzung bilden. Nicht der Übermittlung unterliegen die für statistische und wissenschaftliche Untersuchungen erforderlichen Daten gemäß § 24b Abs. 2. Die Bezirksverwaltungsbehörde als Gesundheitsbehörde darf, nach Maßgabe der Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 über die örtliche Zuständigkeit, die nach Z 1 erhaltenen Daten nur an andere Bezirksverwaltungsbehörden als Gesundheitsbehörden sowie an Ärzte oder Apotheker übermitteln, soweit dies im Einzelfall zur Hintanhaltung der Mehrfachbehandlung eines Suchtkranken erforderlich ist.
+(4) Das Bundesministerium für Gesundheit darf die gemäß § 24b Abs. 1 an das bundesweite Substitutionsregister gemeldeten Daten einschließlich personenbezogener Daten nur übermitteln an die Bezirksverwaltungsbehörden als Gesundheitsbehörden, soweit für diese die Daten im Einzelfall zur Vollziehung der ihnen im Rahmen dieses Bundesgesetzes oder einer gemäß § 10 erlassenen Verordnung eine wesentliche Voraussetzung bilden. Nicht der Übermittlung unterliegen die für statistische und wissenschaftliche Untersuchungen erforderlichen Daten gemäß § 24b Abs. 2. Die Bezirksverwaltungsbehörde als Gesundheitsbehörde darf, nach Maßgabe der Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 über die örtliche Zuständigkeit, die erhaltenen Daten nur an andere Bezirksverwaltungsbehörden als Gesundheitsbehörden sowie an Ärzte oder Apotheker übermitteln, soweit dies im Einzelfall zur Hintanhaltung der Mehrfachbehandlung eines Suchtkranken erforderlich ist.
 (5) Eine Übermittlung der aus dem Suchtmittelregister oder aus dem bundesweiten Substitutionsregister erhaltenen Daten durch die im Abs. 1 oder 4 genannten Stellen an Dritte ist unzulässig, soweit sich aus diesem Bundesgesetz nichts anderes ergibt.
 
 ## § 26a
@@ -640,12 +654,12 @@ und der Vollzug der Freiheitsstrafe geboten erscheint, um den Verurteilten von d
 (5) Wenn sich im Rahmen der Verpflichtungen der Zollorgane, an der Vollziehung von Verboten und Beschränkungen des Besitzes, der Verbringung oder der Verwendung von Waren im Verkehr über die Grenzen des Anwendungsgebietes (§ 3 des Zollrechts-Durchführungsgesetzes, BGBl. Nr. 659/1994) mitzuwirken, der Verdacht einer Straftat nach diesem Bundesgesetz ergibt, sind diese Organe ermächtigt, für Sicherheitsbehörden Personen festzunehmen (§§ 170 bis 172 StPO) und eine körperliche Untersuchung mit bildgebenden Verfahren zu veranlassen (Abs. 2 und 3) sowie Suchtmittel vorläufig sicherzustellen, sofern diese Maßnahmen keinen Aufschub dulden. Die Zollorgane haben dabei die Befugnisse und Verpflichtungen von Organen des öffentlichen Sicherheitsdienstes. Sie haben die zuständige Sicherheitsbehörde unverzüglich von den getroffenen Maßnahmen in Kenntnis zu setzen; festgenommene Personen sowie sichergestellte Sachen sind ohne Verzug der Sicherheitsbehörde oder dem Gericht zu übergeben.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40176838","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 44","id":"NOR40193989","since":"2017-08-01","amended_by":"BGBl. I Nr. 116/2017"} -->
 
 **6. Abschnitt**
 **Verwaltungsstrafbestimmungen**
 § 44. (1) Wer
-- 1. den §§ 5 bis 8 oder 9 Abs. 1 oder einer nach § 10 erlassenen Verordnung, oder
+- 1. den §§ 5 bis 7 oder 9 Abs. 1 oder einer nach § 10 erlassenen Verordnung, oder
 - 2. den §§ 15 Abs. 5 erster Satz oder 16 Abs. 5 hinsichtlich der Verschwiegenheitspflicht, oder
 - 3. den §§ 18 oder 20 oder 25 Abs. 8 oder 26 Abs. 5 zuwiderhandelt,
 begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung.
@@ -691,7 +705,12 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 - 3. als Ausführer von Drogenausgangsstoffen, für die eine Ausfuhrgenehmigung erforderlich ist, seiner Verpflichtung zur Aufbewahrung der Ausfuhrgenehmigung gemäß Art. 11 Abs. 2 oder seiner Verpflichtung zur Rückübermittlung der Ausfuhrgenehmigung gemäß Art. 11 Abs. 10 nicht nachkommt,
 - 4. als Einführer von Drogenausgangsstoffen, für die eine Einfuhrgenehmigung erforderlich ist, seiner Verpflichtung zur Rückübermittlung oder zur Aufbewahrung der Einfuhrgenehmigung gemäß Art. 11 Abs. 3 nicht nachkommt,
 begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung.
-(5) Wer eine Verwaltungsübertretung gemäß Abs. 1 bis 4a begeht, ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 36 300 Euro, im Nichteinbringungsfall mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Im Straferkenntnis gemäß Abs. 1 Z 1 kann auf den Verfall der den Gegenstand der strafbaren Handlung bildenden Sachen erkannt werden. In berücksichtigungswürdigen Fällen ist der Erlös der für verfallen erklärten Sachen dem Eigentümer auszufolgen.
+(5) Wer eine Verwaltungsübertretung gemäß Abs. 1 bis 4a begeht, ist von der Bezirksverwaltungsbehörde, ausgenommen in den Fällen des § 44a, mit Geldstrafe bis zu 36 300 Euro, im Nichteinbringungsfall mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Im Straferkenntnis gemäß Abs. 1 Z 1 kann auf den Verfall der den Gegenstand der strafbaren Handlung bildenden Sachen erkannt werden. In berücksichtigungswürdigen Fällen ist der Erlös der für verfallen erklärten Sachen dem Eigentümer auszufolgen.
+
+## § 44a
+<!-- {"label":"§ 44a","id":"NOR40193991","since":"2017-08-01","amended_by":"BGBl. I Nr. 116/2017"} -->
+
+§ 44a. Wer in Ausübung des ärztlichen Berufes gegen eine nach § 10 erlassene Verordnung verstößt, indem er einer im Rahmen der Opioid-Substitutionsbehandlung bestehenden Dokumentationspflicht oder Auskunftspflicht gegenüber dem amtsärztlichen Dienst der Gesundheitsbehörde nicht nachkommt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3600 Euro zu bestrafen.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40176839","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
@@ -706,7 +725,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 § 46. Wird in anderen Bundesgesetzen auf eine Bestimmung des Suchtgiftgesetzes 1951 verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes eine neue Bestimmung wirksam wird, so ist dieser Verweis auf die entsprechende neue Bestimmung zu beziehen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40180745","since":"2016-05-21","amended_by":"BGBl. I Nr. 23/2016"} -->
+<!-- {"label":"§ 47","id":"NOR40193990","since":"2017-08-01","amended_by":"BGBl. I Nr. 116/2017"} -->
 
 § 47. (1) Dieses Bundesgesetz tritt, sofern Abs. 2 nicht anderes bestimmt, mit 1. Jänner 1998 in Kraft.
 (2) § 10 Abs. 2 tritt mit 1. Jänner 1998 oder, sofern Artikel 75 des Schengener Durchführungsübereinkommens von 1990 am 1. Jänner 1998 noch nicht in Kraft gesetzt ist, gleichzeitig mit dessen Inkraftsetzung in Kraft.
@@ -724,6 +743,8 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (14) § 12 Abs. 3, § 13 Abs. 2, 2a, 2b und 3, § 14 Abs. 1, § 24a Abs. 1 Z 1 sowie § 38 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2015 treten mit 1. Jänner 2016 in Kraft.
 (15) § 2 Abs. 1 bis 3, § 3 Abs. 1 und 2, § 4, § 6 Abs. 1 Z 1 und Abs. 5, § 9 Abs. 3, § 10 Abs. 1 und 2, § 13 Abs. 2b, § 14 Abs. 1 und 2, § 15 Abs. 1, 3, 4 und 6, § 19 Abs. 1 Z 2 und Abs. 4, § 23 Abs. 1 bis 7, § 24 Einleitungssatz, Z 1 und Z 1a, § 24a Abs. 1 bis 3, § 24b Abs. 1, § 24c Abs. 1 und 2, § 24d, § 25 Abs. 1 bis 5, 7, 9 bis 11, 13 und 14, § 26 Abs. 1 sowie Abs. 2 Z 1 und 4, § 26a, § 28 Abs. 1 zweiter Satz, § 28b, § 31b, § 35 Abs. 1 sowie Abs. 3 Z 1 und 8, § 41 Abs. 3, § 44 Abs. 2 bis 5, § 45 sowie § 50 Abs. 2 Z 5a in der Fassung des Budgetbegleitgesetzes 2016, BGBl. I Nr. 144/2015, treten mit 1. Jänner 2016 in Kraft; zugleich treten § 25 Abs. 12 sowie § 26 Abs. 2 Z 3 und 4 außer Kraft. Das Bundesministerium für Gesundheit hat alle sich auf Meldungen der Staatsanwaltschaften und Gerichte an das Suchtmittelregister (§§ 24 bis 26) beziehenden, im Suchtmittelregister gespeicherten Daten mit Ablauf des 31. Dezember 2015 zu löschen.
 (16) § 27 Abs. 2a und 3 sowie § 35 Abs. 9 in der Fassung des Bundesgesetzes BGBI I Nr. 23/2016, treten mit 1. Juni 2016 in Kraft.
+(17) Das Inhaltsverzeichnis, die Überschrift vor § 8a, § 8a Abs. 1, 1a, 1b sowie 4 und 5, § 14 Abs. 3, § 24c Abs. 4, § 24d, § 44 Abs. 1 Z 1 und Abs. 5, § 44a sowie § 47 Abs. 18 in der Fassung des Bundesgesetzes BGBl I Nr. 116/2017 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(18) § 24d Abs. 2 in der Fassung des Bundesgesetzes BGBl I Nr. 116/2017 darf auf Personen angewendet werden, die im Jahr 2002 oder später verstorben sind.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12141057","since":"1998-01-01"} -->
