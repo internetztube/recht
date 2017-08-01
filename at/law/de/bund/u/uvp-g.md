@@ -619,7 +619,7 @@ Die Behörde hat dabei notwendige Ergänzungen des Ermittlungsverfahrens zu vorz
 (3) Die Behörde hat der Energie-Infrastrukturbehörde die notwendigen Informationen zur Erfüllung der in der TEN-E-VO vorgesehenen Berichtspflichten zu übermitteln.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40191850","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
+<!-- {"label":"§ 39","id":"NOR40193958","since":"2017-08-01","amended_by":"BGBl. I Nr. 111/2017"} -->
 
 **7. ABSCHNITT**
 **GEMEINSAME BESTIMMUNG**
@@ -627,16 +627,17 @@ Die Behörde hat dabei notwendige Ergänzungen des Ermittlungsverfahrens zu vorz
 § 39. (1) Für die Verfahren nach dem ersten und zweiten Abschnitt ist die Landesregierung zuständig. Die Zuständigkeit der Landesregierung erstreckt sich auf alle Ermittlungen, Entscheidungen und Überwachungen nach den gemäß § 5 Abs. 1 betroffenen Verwaltungsvorschriften und auf Änderungen gemäß 18b. Sie erfasst auch die Vollziehung der Strafbestimmungen. Die Landesregierung kann die Zuständigkeit zur Durchführung des Verfahrens, einschließlich der Verfahren gemäß § 45, und zur Entscheidung ganz oder teilweise der Bezirksverwaltungsbehörde übertragen. Gesetzliche Mitwirkungs- und Anhörungsrechte werden dadurch nicht berührt.
 (2) In Verfahren nach dem zweiten Abschnitt beginnt die Zuständigkeit der Landesregierung mit der Rechtskraft einer Entscheidung gemäß § 3 Abs. 7, dass für ein Vorhaben eine Umweltverträglichkeitsprüfung nach diesem Bundesgesetz durchzuführen ist, oder sonst mit dem Antrag auf ein Vorverfahren gemäß § 4 oder, wurde kein solcher Antrag gestellt, mit Antragstellung gemäß § 5. Ab diesem Zeitpunkt ist in den Angelegenheiten gemäß Abs. 1 die Zuständigkeit der nach den Verwaltungsvorschriften sonst zuständigen Behörden auf die Mitwirkung an der Vollziehung dieses Bundesgesetzes eingeschränkt. Die Zuständigkeit der Landesregierung endet, außer in den im § 21 Abs. 4 zweiter Satz genannten Fällen, zu dem in § 21 bezeichneten Zeitpunkt.
 (3) Bescheide, die entgegen § 3 Abs. 6 erlassen wurden, sind von der sachlich in Betracht kommenden Oberbehörde oder, wenn eine solche nicht vorgesehen ist, von der Behörde, die den Bescheid erlassen hat, als nichtig zu erklären.
+(4) Für die Verfahren nach dem ersten, zweiten und dritten Abschnitt richtet sich die örtliche Zuständigkeit nach der Lage des Vorhabens.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40191851","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
+<!-- {"label":"§ 40","id":"NOR40193959","since":"2017-08-01","amended_by":"BGBl. I Nr. 111/2017"} -->
 
 **Rechtsmittelverfahren**
 § 40. (1) Über Beschwerden in Angelegenheiten nach diesem Bundesgesetz entscheidet das Bundesverwaltungsgericht. Dies gilt nicht in Verfahren nach § 45. Werden in einer Beschwerde Einwendungen oder Gründe erstmals vorgebracht, so sind diese nur zulässig, wenn in der Beschwerde begründet wird, warum sie nicht bereits während der Einwendungsfrist im Verwaltungsverfahren geltend gemacht werden konnten und der Beschwerdeführer oder die Beschwerdeführerin glaubhaft macht, dass ihn oder sie am Unterbleiben der Geltendmachung während der Einwendungsfrist kein Verschulden oder nur ein minderer Grad des Versehens trifft. Wenn dies bei sämtlichen Beschwerdegründen nicht glaubhaft gemacht werden kann, ist die Beschwerde als unzulässig zurückzuweisen, wenn jedoch nur teilweise Gründe betroffen sind, ist die Beschwerde in diesen Punkten nicht zu behandeln.
 (2) Das Bundesverwaltungsgericht entscheidet durch Senate.
 (3) In Verfahren über Beschwerden nach den §§ 3 Abs. 7a und 24 Abs. 5a sind die §§ 7, 8 und 16 des Verwaltungsgerichtsverfahrensgesetzes (VwGVG) nicht anzuwenden; solche Beschwerden sind binnen vier Wochen ab dem Tag der Veröffentlichung des Bescheides im Internet schriftlich bei der Behörde einzubringen. Partei ist auch der Projektwerber/die Projektwerberin. Auch bei Übermittlung von Akten in elektronischer Form hat die Behörde ein Aktenverzeichnis anzuschließen.
 (4) Die Entscheidung über Beschwerden gegen Feststellungsbescheide nach dem 1. Abschnitt ist innerhalb von sechs Wochen, gegen Feststellungsbescheide nach dem 3. Abschnitt innerhalb von acht Wochen zu treffen. Die Entscheidungsfrist für eine Beschwerdevorentscheidung nach § 14 Abs. 1 des Verwaltungsgerichtsverfahrensgesetzes (VwGVG) beträgt 6 Wochen.
-(5) Im Verfahren über Beschwerden gegen Bescheide nach den §§ 17 bis 18b sowie 24f und 24g hat das Bundesverwaltungsgericht jedenfalls die §§ 5 Abs. 6, 10 Abs. 4 sowie 12 Abs. 2 und 3 anzuwenden. § 16 Abs. 3 ist mit der Maßgabe anzuwenden, dass das Ermittlungsverfahren bei Entscheidungsreife mit Wirkung frühestens vier Wochen nach Zustellung der Erklärung für geschlossen erklärt werden kann.
+(5) Im Verfahren über Beschwerden gegen Bescheide nach den §§ 17 bis 18b sowie 24f und 24g hat das Bundesverwaltungsgericht jedenfalls die §§ 3b, 5 Abs. 6 und 10 Abs. 4 anzuwenden. § 16 Abs. 3 ist mit der Maßgabe anzuwenden, dass das Ermittlungsverfahren bei Entscheidungsreife mit Wirkung frühestens vier Wochen nach Zustellung der Erklärung für geschlossen erklärt werden kann.
 (6) Dem Bundesverwaltungsgericht stehen die im Bereich der Vollziehung des Bundes und jenes Landes, dessen Bescheid überprüft wird, tätigen Amtssachverständigen zur Verfügung.
 (7) Erkenntnisse des Bundesverwaltungsgerichts sind über § 29 VwGVG hinaus noch zusätzlich mindestens acht Wochen auf der Internetseite des Bundesverwaltungsgerichts zu veröffentlichen und bei der Standortgemeinde während der Amtsstunden für jedermann zur öffentlichen Einsicht aufzulegen. Auf diese Möglichkeit ist durch Anschlag in der Standortgemeinde während der Auflagefrist hinzuweisen.
 
