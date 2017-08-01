@@ -710,7 +710,7 @@ nicht betraut werden.
 (2) Bei der Auswahl von Bewerbern um eine ausgeschriebene Stelle sowie bei der Beförderung von Dienstnehmern ist in erster Linie die fachliche Eignung zu berücksichtigen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40161860","since":"2014-04-15","amended_by":"BGBl. I Nr. 23/2014"} -->
+<!-- {"label":"§ 28","id":"NOR40195883","since":"2017-08-01","amended_by":"BGBl. I Nr. 115/2017"} -->
 
 **Publikumsrat**
 § 28. (1) Zur Wahrung der Interessen der Hörer und Seher ist am Sitz des Österreichischen Rundfunks ein Publikumsrat einzurichten.
@@ -732,8 +732,15 @@ nicht betraut werden.
 - 5. die Rechtsträger der staatsbürgerlichen Bildungsarbeit im Bereich der politischen Parteien (BGBl. Nr. 369/1984) bestellen je ein Mitglied;
 - 6. die Akademie der Wissenschaften bestellt ein Mitglied.
 (4) Der Bundeskanzler hat für die weiteren Mitglieder Vorschläge von Einrichtungen bzw. Organisationen, die für die nachstehenden Bereiche bzw. Gruppen repräsentativ sind, einzuholen: die Hochschulen, die Bildung, die Kunst, der Sport, die Jugend, die Schüler, die älteren Menschen, die behinderten Menschen, die Eltern bzw. Familien, die Volksgruppen, die Touristik, die Kraftfahrer, die Konsumenten und der Umweltschutz.
-(5) Der Bundeskanzler hat die in Frage kommenden Einrichtungen und Organisationen gemäß Abs. 4 durch Verlautbarung im „Amtsblatt zur Wiener Zeitung“ zur Erstattung von Dreier-Vorschlägen einzuladen und die eingelangten Vorschläge öffentlich bekannt zu machen.
-(6) Der Bundeskanzler hat siebzehn weitere Mitglieder aus den eingelangten Vorschlägen zu den in Abs. 4 genannten Bereichen bzw. Gruppen zu bestellen, wobei für jeden Bereich ein Mitglied zu bestellen ist.
+(5) Der Bundeskanzler hat die in Frage kommenden Einrichtungen und Organisationen gemäß Abs. 4 durch Verlautbarung im „Amtsblatt zur Wiener Zeitung“ zur Erstattung von Dreier-Vorschlägen einzuladen und die eingelangten Vorschläge öffentlich bekannt zu machen. (Anm. 1)
+(6) Der Bundeskanzler hat siebzehn weitere Mitglieder aus den eingelangten Vorschlägen zu den in Abs. 4 genannten Bereichen bzw. Gruppen zu bestellen, wobei für jeden Bereich ein Mitglied zu bestellen ist. Im Sinne von Art. 29 und 30 des Übereinkommens über die Rechte von Menschen mit Behinderungen, BGBl. III Nr. 155/2008, müssen im Publikumsrat die Interessen von Menschen mit Behinderungen durch eine selbst behinderte Person vertreten werden.
+(______________________
+Kat. Anm. 1:
+Der Verfassungsgerichtshof hat mit Erkenntnis vom 5. Oktober 2023, G 215/202226, dem Bundeskanzler zugestellt am 10. Oktober 2023, zu Recht erkannt:
+- „I. …, § 28 Abs. 4 und Abs. 5 ORF-G, jeweils BGBl. Nr. 379/1984, idF BGBl. I Nr. 83/2001, … werden als verfassungswidrig aufgehoben.
+- II. Die Aufhebung tritt mit Ablauf des 31. März 2025 in Kraft.
+- III. Frühere gesetzliche Bestimmungen treten nicht wieder in Kraft.“,
+vgl. BGBl. I Nr. 116/2023)
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40161861","since":"2014-04-15","amended_by":"BGBl. I Nr. 23/2014"} -->
@@ -1243,7 +1250,7 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 (6) Soweit in diesem Bundesgesetz nicht Anderes bestimmt ist, bleiben das Mediengesetz, BGBl. Nr. 314/1981, und das E-Commerce-Gesetz, BGBl. I Nr. 152/2001, sowie die Werbebestimmungen des Arzneimittelgesetzes, BGBl. Nr. 185/1983, des Medizinproduktegesetzes, BGBl. Nr. 657/1996, und die in den Rechtsvorschriften für die Ausübung von Gesundheitsberufen bestehenden Werbebeschränkungen unberührt.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40173824","since":"2015-08-14","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 49","id":"NOR40195884","since":"2017-08-01","amended_by":"BGBl. I Nr. 115/2017"} -->
 
 **In-Kraft-Treten**
 § 49. (1) Der Titel und die Bestimmungen des § 20a, § 21 Abs. 1 Z 2, 3 und 5, § 22 Abs. 1 erster Satz und Abs. 2, § 23 Abs. 2 Z 2, 3 und 10, § 24, § 26, § 28, § 29b, § 30 Abs. 1 Z 2, § 44 und § 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2001 treten mit 1. August 2001 in Kraft.
@@ -1263,6 +1270,7 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 (15) § 31 Abs. 17a, § 36 Abs. 1 Z 3 lit. b und § 39c in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2014 treten mit 1. August 2014 in Kraft und sind erstmals auf das Kalenderjahr 2014 anzuwenden.
 (16) § 17 Abs. 1 und 5 und § 40 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2015 treten mit 1. August 2015 in Kraft. § 2 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2015 tritt mit 1. Jänner 2016 in Kraft.
 (16) § 43 tritt mit Ablauf des 31. Dezember 2015 außer Kraft.
+(17) § 28 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2017 tritt am 1. August 2017 in Kraft und findet erstmals auf die diesem Inkrafttreten folgende neue Funktionsperiode des Publikumsrates Anwendung.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40163064","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
