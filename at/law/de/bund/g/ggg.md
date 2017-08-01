@@ -404,20 +404,20 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 **I. Zivilprozesse**
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 1 | I. Pauschalgebühren in zivilgerichtlichen Verfahren erster Instanz bei einem Wert des Streitgegenstandes |
-| bis | 150 Euro | 22 Euro |
-| über | 150 Euro bis | 300 Euro | 43 Euro |
-| über | 300 Euro bis | 700 Euro | 61 Euro |
-| über | 700 Euro bis | 2 000 Euro | 102 Euro |
-| über | 2 000 Euro bis | 3 500 Euro | 163 Euro |
-| über | 3 500 Euro bis | 7 000 Euro | 299 Euro |
-| über | 7 000 Euro bis | 35 000 Euro | 707 Euro |
-| über | 35 000 Euro bis | 70 000 Euro | 1 389 Euro |
-| über | 70 000 Euro bis | 140 000 Euro | 2 779 Euro |
-| über | 140 000 Euro bis | 210 000 Euro | 4 170 Euro |
-| über | 210 000 Euro bis | 280 000 Euro | 5 560 Euro |
-| über | 280 000 Euro bis | 350 000 Euro | 6 949 Euro |
-| über | 350 000 Euro | 1,2% vom jeweiligen Streitwert zuzüglich 2 987 Euro |
-| II. Pauschalgebühren im sozialgerichtlichen Verfahren für die Beiziehung eines vom Bundesministerium für Justiz (Justizbetreuungsagentur) zur Verfügung gestellten Dolmetschers | 175 Euro je Sprache |
+| bis | 150 Euro | 23 Euro, |
+| über | 150 Euro bis | 300 Euro | 45 Euro |
+| über | 300 Euro bis | 700 Euro | 64 Euro |
+| über | 700 Euro bis | 2 000 Euro | 107 Euro |
+| über | 2 000 Euro bis | 3 500 Euro | 171 Euro |
+| über | 3 500 Euro bis | 7 000 Euro | 314 Euro |
+| über | 7 000 Euro bis | 35 000 Euro | 743 Euro |
+| über | 35 000 Euro bis | 70 000 Euro | 1 459 Euro |
+| über | 70 000 Euro bis | 140 000 Euro | 2 919 Euro |
+| über | 140 000 Euro bis | 210 000 Euro | 4 380 Euro |
+| über | 210 000 Euro bis | 280 000 Euro | 5 840 Euro |
+| über | 280 000 Euro bis | 350 000 Euro | 7 299 Euro |
+| über | 350 000 Euro | 1,2% vom jeweiligen Streitwert zuzüglich 3 488 Euro |
+| II. Pauschalgebühren im sozialgerichtlichen Verfahren für die Beiziehung eines vom Bundesministerium für Justiz (Justizbetreuungsagentur) zur Verfügung gestellten Dolmetschers | 184 Euro je Sprache |
 **Anmerkungen**
 1. Der Pauschalgebühr nach Tarifpost 1 unterliegen alle mittels Klage einzuleitenden gerichtlichen Verfahren in bürgerlichen Rechtssachen, Verfahren über Nichtigkeitsbeschwerden gegen Erkenntnisse der Börsenschiedsgerichte, Bestandverfahren, Verfahren über Anträge auf Erlass eines Europäischen Zahlungsbefehls und Verfahren über Beweissicherungsanträge.
 2. Die Pauschalgebühr nach Tarifpost 1 ist auch für prätorische Vergleiche (§ 433 ZPO) sowie für Verfahren zur Erlassung einstweiliger Verfügungen und Europäischer Beschlüsse zur vorläufigen Kontenpfändung außerhalb eines Zivilprozesses zu entrichten; in diesen Fällen ermäßigt sich die Pauschalgebühr nach Tarifpost 1 auf die Hälfte. Für Verfahren zur Erlassung einstweiliger Verfügungen nach den §§ 382b, 382e und 382g EO fallen keine Gebühren nach Tarifpost 1 an.
@@ -426,84 +426,84 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 (Anm.: Z 4 bis 6 aufgehoben durch BGBl. I Nr. 156/2015)
 7. In einem Verfahren über eine Nichtigkeits- oder Wiederaufnahmsklage ist die Pauschalgebühr nach Tarifpost 1 nur einmal zu entrichten; für das infolge der Nichtigerklärung oder der Bewilligung der Wiederaufnahme durchgeführte weitere Verfahren ist keine zusätzliche Gebühr zu entrichten.
 8. Gebührenfrei sind arbeitsrechtliche Streitigkeiten (einschließlich Mahnklagen und gerichtliche Aufkündigungen) bei einem Wert des Streitgegenstandes bis 2 500 Euro.
-9. Für Verfahren erster Instanz, die sich auf die in § 49 Abs. 2 Z 2a und 2b JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 297 Euro. Die Anmerkungen 1 bis 7 gelten auch für diese Verfahren.
+9. Für Verfahren erster Instanz, die sich auf die in § 49 Abs. 2 Z 2a und 2b JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 312 Euro. Die Anmerkungen 1 bis 7 gelten auch für diese Verfahren.
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 2 | Pauschalgebühren für das Rechtsmittelverfahren zweiter Instanz bei einem Berufungsinteresse |
-| bis | 150 Euro | 18 Euro |
-| über | 150 Euro bis | 300 Euro | 39 Euro |
-| über | 300 Euro bis | 700 Euro | 67 Euro |
-| über | 700 Euro bis | 2 000 Euro | 137 Euro |
-| über | 2 000 Euro bis | 3 500 Euro | 271 Euro |
-| über | 3 500 Euro bis | 7 000 Euro | 544 Euro |
-| über | 7 000 Euro bis | 35 000 Euro | 1 088 Euro |
-| über | 35 000 Euro bis | 70 000 Euro | 2 043 Euro |
-| über | 70 000 Euro bis | 140 000 Euro | 4 088 Euro |
-| über | 140 000 Euro bis | 210 000 Euro | 6 131 Euro |
-| über | 210 000 Euro bis | 280 000 Euro | 8 175 Euro |
-| über | 280 000 Euro bis | 350 000 Euro | 10 220 Euro |
-| über | 350 000 Euro | 1,8% vom jeweiligen Berufungsinteresse zuzüglich 4 295 Euro |
+| bis | 150 Euro | 19 Euro |
+| über | 150 Euro bis | 300 Euro | 41 Euro |
+| über | 300 Euro bis | 700 Euro | 70 Euro |
+| über | 700 Euro bis | 2 000 Euro | 144 Euro |
+| über | 2 000 Euro bis | 3 500 Euro | 285 Euro |
+| über | 3 500 Euro bis | 7 000 Euro | 571 Euro |
+| über | 7 000 Euro bis | 35 000 Euro | 1 143 Euro |
+| über | 35 000 Euro bis | 70 000 Euro | 2 146 Euro |
+| über | 70 000 Euro bis | 140 000 Euro | 4 294 Euro |
+| über | 140 000 Euro bis | 210 000 Euro | 6 440 Euro |
+| über | 210 000 Euro bis | 280 000 Euro | 8 587 Euro |
+| über | 280 000 Euro bis | 350 000 Euro | 10 735 Euro |
+| über | 350 000 Euro | 1,8% vom jeweiligen Berufungsinteresse zuzüglich 5 027 Euro |
 **Anmerkungen**
 1. Der Pauschalgebühr nach Tarifpost 2 unterliegen folgende Rechtsmittelverfahren: Berufungsverfahren, Verfahren über Rekurse gegen Endbeschlüsse in Besitzstörungsverfahren (§ 459 ZPO), über Rekurse in Beweissicherungsverfahren und über Rekurse gegen Beschlüsse, mit denen über Nichtigkeitsbeschwerden gegen Erkenntnisse der Börsenschiedsgerichte (Artikel XXIII EGZPO) entschieden wird.
 1a. Die Pauschalgebühr nach Tarifpost 2 ist auch für Verfahren zweiter Instanz über die Erlassung einstweiliger Verfügungen und Europäischer Beschlüsse zur vorläufigen Kontenpfändung in einem und außerhalb eines Zivilprozesses zu entrichten; in diesen Fällen ermäßigt sich die Pauschalgebühr nach Tarifpost 2 auf die Hälfte. Für Verfahren zur Erlassung einstweiliger Verfügungen nach den §§ 382b, 382e und 382g EO fallen keine Gebühren nach Tarifpost 2 an.
 (Anm.: Z 2 bis 4 aufgehoben durch BGBl. I Nr. 156/2015)
 5. Gebührenfrei sind arbeitsrechtliche Rechtsmittelverfahren zweiter Instanz bei einem Berufungsinteresse bis 2 500 Euro.
-6. Für Verfahren zweiter Instanz, die sich auf die in § 49 Abs. 2 Z 2a und 2b JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 326 Euro. Die Anmerkungen 1 bis 4 gelten auch für diese Verfahren.
+6. Für Verfahren zweiter Instanz, die sich auf die in § 49 Abs. 2 Z 2a und 2b JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 342 Euro. Die Anmerkungen 1 bis 4 gelten auch für diese Verfahren.
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 3 | Pauschalgebühren a) für das Rechtsmittelverfahren dritter Instanz bei einem Revisionsinteresse |
-| bis | 2 000 Euro | 204 Euro |
-| über | 2 000 Euro bis | 3 500 Euro | 340 Euro |
-| über | 3 500 Euro bis | 7 000 Euro | 681 Euro |
-| über | 7 000 Euro bis | 35 000 Euro | 1 362 Euro |
-| über | 35 000 Euro bis | 70 000 Euro | 2 724 Euro |
-| über | 70 000 Euro bis | 140 000 Euro | 5 450 Euro |
-| über | 140 000 Euro bis | 210 000 Euro | 8 175 Euro |
-| über | 210 000 Euro bis | 280 000 Euro | 10 902 Euro |
-| über | 280 000 Euro bis | 350 000 Euro | 13 627 Euro |
-| über | 350 000 Euro | 2,4% vom jeweiligen Revisionsinteresse zuzüglich 5 727 Euro |
-| b) für Klagen, die gemäß § 615 ZPO in die Zuständigkeit des Obersten Gerichtshofs fallen | 5% vom jeweiligen Streitwert, mindestens jedoch 5 253 Euro |
+| bis | 2 000 Euro | 214 Euro |
+| über | 2 000 Euro bis | 3 500 Euro | 357 Euro |
+| über | 3 500 Euro bis | 7 000 Euro | 715 Euro |
+| über | 7 000 Euro bis | 35 000 Euro | 1 431 Euro |
+| über | 35 000 Euro bis | 70 000 Euro | 2 861 Euro |
+| über | 70 000 Euro bis | 140 000 Euro | 5 725 Euro |
+| über | 140 000 Euro bis | 210 000 Euro | 8 587 Euro |
+| über | 210 000 Euro bis | 280 000 Euro | 11 452 Euro |
+| über | 280 000 Euro bis | 350 000 Euro | 14 314 Euro |
+| über | 350 000 Euro | 2,4% vom jeweiligen Revisionsinteresse zuzüglich 6 703 Euro |
+| b) für Klagen, die gemäß § 615 ZPO in die Zuständigkeit des Obersten Gerichtshofs fallen | 5% vom jeweiligen Streitwert, mindestens jedoch 5 518 Euro |
 **Anmerkungen**
 1. Der Pauschalgebühr nach Tarifpost 3 lit. a unterliegen Revisionsverfahren und Verfahren über Rekurse nach § 519 Abs. 1 Z 2 ZPO.
 1a. Die Pauschalgebühr nach Tarifpost 3 lit. a ist auch für Verfahren dritter Instanz über die Erlassung einstweiliger Verfügungen und Europäischer Beschlüsse zur vorläufigen Kontenpfändung in einem und außerhalb eines Zivilprozesses zu entrichten; in diesen Fällen ermäßigt sich die Pauschalgebühr nach Tarifpost 3 lit. a auf die Hälfte. Für Verfahren zur Erlassung einstweiliger Verfügungen nach den §§ 382b, 382e und 382g EO fallen keine Gebühren nach Tarifpost 3 lit. a an.
 (Anm.: Z 2 bis 4 aufgehoben durch BGBl. I Nr. 156/2015)
 5. Gebührenfrei sind arbeitsrechtliche Rechtsmittelverfahren dritter Instanz bei einem Revisionsinteresse bis 2 500 Euro.
-6. Für Verfahren dritter Instanz, die sich auf die in § 49 Abs. 2 Z 2a und 2b JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 486 Euro. Die Anmerkungen 1 bis 4 gelten auch für diese Verfahren.
+6. Für Verfahren dritter Instanz, die sich auf die in § 49 Abs. 2 Z 2a und 2b JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 511 Euro. Die Anmerkungen 1 bis 4 gelten auch für diese Verfahren.
 7. Wird die Klage nach Tarifpost 3 lit. b vor Zustellung an den Verfahrensgegner zurückgezogen, so ermäßigen sich die Pauschalgebühren auf ein Viertel. Das gleiche gilt auch, wenn die Klage von vornherein zurückgewiesen wird. Bereits entrichtete Mehrbeträge sind zurückzuzahlen.
 8. In einem Verfahren über eine Nichtigkeits- oder Wiederaufnahmsklage ist die Pauschalgebühr nach Tarifpost 3 lit. b nur einmal zu entrichten; für das infolge der Nichtigerklärung oder der Bewilligung der Wiederaufnahme durchgeführte weitere Verfahren ist keine zusätzliche Gebühr zu entrichten.
 **II. Exekutionsverfahren**
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 4 | I. Pauschalgebühren |
 | a) in Exekutionsverfahren mit Ausnahme der in lit. b angeführten Verfahren bei einem Wert des Streitgegenstandes |
-| bis | 150 Euro | 17 Euro |
-| über | 150 Euro bis | 300 Euro | 38 Euro |
-| über | 300 Euro bis | 700 Euro | 43 Euro |
-| über | 700 Euro bis | 2 000 Euro | 60 Euro |
-| über | 2 000 Euro bis | 3 500 Euro | 80 Euro |
-| über | 3 500 Euro bis | 7 000 Euro | 102 Euro |
-| über | 7 000 Euro bis | 35 000 Euro | 147 Euro |
-| über | 35 000 Euro bis | 70 000 Euro | 178 Euro |
-| über | 70 000 Euro | 178 Euro zuzüglich 2,5 Promille vom über 70 000 Euro liegenden Teil des Streitgegenstands |
+| bis | 150 Euro | 18 Euro |
+| über | 150 Euro bis | 300 Euro | 40 Euro |
+| über | 300 Euro bis | 700 Euro | 45 Euro |
+| über | 700 Euro bis | 2 000 Euro | 63 Euro |
+| über | 2 000 Euro bis | 3 500 Euro | 84 Euro |
+| über | 3 500 Euro bis | 7 000 Euro | 107 Euro |
+| über | 7 000 Euro bis | 35 000 Euro | 154 Euro |
+| über | 35 000 Euro bis | 70 000 Euro | 187 Euro |
+| über | 70 000 Euro | 187 Euro zuzüglich 2,5 Promille vom über 70 000 Euro liegenden Teil des Streitgegenstands |
 | b) in Exekutionsverfahren auf das unbewegliche Vermögen bei einem Wert des Streitgegenstandes |
-| bis | 150 Euro | 35 Euro |
-| über | 150 Euro bis | 300 Euro | 43 Euro |
-| über | 300 Euro bis | 700 Euro | 57 Euro |
-| über | 700 Euro bis | 2 000 Euro | 80 Euro |
-| über | 2 000 Euro bis | 3 500 Euro | 110 Euro |
-| über | 3 500 Euro bis | 7 000 Euro | 169 Euro |
-| über | 7 000 Euro bis | 35 000 Euro | 244 Euro |
-| über | 35 000 Euro bis | 70 000 Euro | 392 Euro |
-| über | 70 000 Euro | 392 Euro zuzüglich 2,8 Promille vom über 70 000 Euro liegenden Teil des Streitgegenstands |
-| c) für Anträge auf Bestätigung als Europäischer Vollstreckungstitel (§ 7a EO) | 13,70 Euro |
+| bis | 150 Euro | 37 Euro |
+| über | 150 Euro bis | 300 Euro | 45 Euro |
+| über | 300 Euro bis | 700 Euro | 60 Euro |
+| über | 700 Euro bis | 2 000 Euro | 84 Euro |
+| über | 2 000 Euro bis | 3 500 Euro | 116 Euro |
+| über | 3 500 Euro bis | 7 000 Euro | 178 Euro |
+| über | 7 000 Euro bis | 35 000 Euro | 256 Euro |
+| über | 35 000 Euro bis | 70 000 Euro | 412 Euro |
+| über | 70 000 Euro | 412 Euro zuzüglich 2,8 Promille vom über 70 000 Euro liegenden Teil des Streitgegenstands |
+| c) für Anträge auf Bestätigung als Europäischer Vollstreckungstitel (§ 7a EO) | 14,40 Euro |
 | II. Pauschalgebühren im Rechtsmittelverfahren zweiter Instanz für Rekurse gegen die Exekution bewilligende oder das Exekutionsverfahren beendende Entscheidungen |
 | a) in Exekutionsverfahren mit Ausnahme der in Z I lit. b angeführten bei einem Rekursinteresse nach den in Z I lit. a angeführten Gebührenstufen | 150% der in Z I lit. a angeführten Gebühren |
 | b) in Exekutionsverfahren auf das unbewegliche Vermögen bei einem Rekursinteresse nach den in Z I lit. b angeführten Gebührenstufen | 150% der in Z I lit. b angeführten Gebühren |
-| c) gegen Entscheidungen nach Z I lit. c | 27,40 Euro |
+| c) gegen Entscheidungen nach Z I lit. c | 29 Euro |
 | III. Pauschalgebühren im Rechtsmittelverfahren dritter Instanz für Revisionsrekurse |
 | a) gegen Entscheidungen nach Z II lit. a bei einem Revisionsrekursinteresse nach den in Z I lit. a angeführten Gebührenstufen | 200% der in Z I lit. a angeführten Gebühren |
 | b) gegen Entscheidungen nach Z II lit. b bei einem Revisionsrekursinteresse nach den in Z I lit. b angeführten Gebührenstufen | 200% der in Z I lit. b angeführten Gebühren |
-| c) gegen Entscheidungen nach Z I lit. c | 41,10 Euro |
+| c) gegen Entscheidungen nach Z I lit. c | 43 Euro |
 **Anmerkungen**
 1. Der Pauschalgebühr nach Tarifpost 4 Z I lit. a unterliegen alle Anträge auf Exekutionsbewilligung mit Ausnahme der in Tarifpost 4 Z I lit. b angeführten Anträge. Unter die Gebührenpflicht nach Tarifpost 4 Z I lit. b fallen alle Anträge auf Bewilligung der zwangsweisen Pfandrechtsbegründung, der Zwangsverwaltung und Zwangsversteigerung, der Exekution auf bücherlich sichergestellte Forderungen und zur Sicherstellung durch Pfandrechtsvormerkung. Für Exekutionsanträge, die den Beitritt zu einem bereits anhängigen Exekutionsverfahren zum Gegenstand haben, ist gleichfalls die Pauschalgebühr nach Tarifpost 4 Z I zu entrichten.
-1a. Die in der Tarifpost 4 Z I angeführten Gebühren erhöhen sich um jeweils 7 Euro, wenn – allein oder gemeinsam mit anderen Exekutionsmitteln – Exekution auf bewegliche körperliche Sachen beantragt wird.
+1a. Die in der Tarifpost 4 Z I angeführten Gebühren erhöhen sich um jeweils 7,40 Euro, wenn – allein oder gemeinsam mit anderen Exekutionsmitteln – Exekution auf bewegliche körperliche Sachen beantragt wird.
 2. Wird vor Bewilligung des Exekutionsantrages der Antrag zurückgezogen, so ermäßigt sich die Pauschalgebühr nach Tarifpost 4 Z I auf die Hälfte. Das gleiche gilt auch, wenn der Antrag von vornherein zurückgewiesen wird. Bereits entrichtete Mehrbeträge sind zurückzuzahlen.
 3. In einem Exekutionsverfahren, in dem ein Antrag auf bücherliche Eintragung (gerichtliche Hinterlegung einer Urkunde, pfandweise Beschreibung, Einreihung) gestellt wird, ist außer der Pauschalgebühr nach Tarifpost 4 auch die Eintragungsgebühr nach Tarifpost 9 lit. b zu entrichten.
 4. Der Pauschalgebühr nach Tarifpost 4 Z II und III unterliegen insbesondere Rekurse und Revisionsrekurse gegen Entscheidungen über Anträge auf Bewilligung der Exekution, gegen Entscheidungen über den Einspruch gegen die Exekutionsbewilligung im vereinfachten Bewilligungsverfahren nach § 54c EO, gegen die Entscheidung über den Beitritt eines weiteren betreibenden Gläubigers zu einer Exekution, gegen Entscheidungen über die Einstellung der Exekution, selbst wenn sie nur einen beigetretenen Gläubiger oder eine von mehreren jeweils der Tarifpost 4 unterliegenden Exekutionen betrifft, gegen Verteilungsbeschlüsse bei Exekutionen wegen Geldforderungen, gegen Entscheidungen über die Teilung des gemeinsamen Vermögens bei Teilungsexekutionen nach § 351 EO und gegen Strafbeschlüsse zur Erwirkung unvertretbarer Handlungen, Duldungen und Unterlassungen. Der Pauschalgebühr nach Tarifpost 4 Z II und III unterliegen keine Rechtsmittel gegen Zwischenentscheidungen und Entscheidungen in Zwischenverfahren.
@@ -514,20 +514,20 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 **III. Pauschalgebühren für Insolvenz- und Reorganisationsverfahren**
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 5 | I. Eingabengebühren: |
-| a) Anträge eines Gläubigers auf Eröffnung des Konkurses; | 42 Euro |
-| b) Forderungsanmeldungen | 22 Euro |
-| II. Pauschalgebühren im Rechtsmittelverfahren zweiter Instanz für Rekurse von Gläubigern gegen Entscheidungen über Anträge nach Z I lit. a | 84 Euro |
-| III. Pauschalgebühren im Rechtsmittelverfahren dritter Instanz für Revisionsrekurse von Gläubigern gegen Entscheidungen nach Z II | 126 Euro |
+| a) Anträge eines Gläubigers auf Eröffnung des Konkurses; | 44 Euro |
+| b) Forderungsanmeldungen | 23 Euro |
+| II. Pauschalgebühren im Rechtsmittelverfahren zweiter Instanz für Rekurse von Gläubigern gegen Entscheidungen über Anträge nach Z I lit. a | 88 Euro |
+| III. Pauschalgebühren im Rechtsmittelverfahren dritter Instanz für Revisionsrekurse von Gläubigern gegen Entscheidungen nach Z II | 132 Euro |
 **Anmerkungen**
 1. Protokolle, wenn sie die Stelle einer Eingabe vertreten, unterliegen der Eingabengebühr nach Tarifpost 5 Z I.
 1a. Die Pauschalgebühr nach Z I lit. b ist für jeden Schriftsatz eines Gläubigers zu entrichten, der eine Forderungsanmeldung enthält; dies gilt auch für Schriftsätze, mit denen eine bereits angemeldete Forderung erhöht werden soll. Gläubiger von Unterhaltsforderungen minderjähriger Kinder trifft keine Gebührenpflicht nach Tarifpost 5 Z I lit. b. Für die Anmeldung einer Forderung nach § 220d Abs. 4 IO im Zuge einer Abstimmung über eine Zusicherung gemäß Art. 36 Abs. 5 EuInsVO ist keine Gebühr nach Z I lit. b zu entrichten.
 2. Neben den Eingabengebühren nach Tarifpost 5 sind mit Ausnahme der in der Tarifpost 6 angeführten Gebühren keine weiteren Gerichtsgebühren zu entrichten.
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 6 | I. Pauschalgebühr: |
-| a) für das Insolvenzverfahren im Falle der Beendigung durch Schlussverteilung, der Beendigung durch gerichtliche Bestätigung des Sanierungs- oder Zahlungsplans, der Beendigung durch Einleitung des Abschöpfungsverfahrens oder der Beendigung mit Einverständnis der Gläubiger; | 15 vH der Entlohnung des Insolvenzverwalters nach §§ 82 bis 82c IO, mindestens jedoch 423 Euro |
-| b) für ein Reorganisationsverfahren im Falle seiner Aufhebung oder Einstellung (§§ 12 und 13 URG); | 7,5 vH der Entlohnung des Reorganisationsprüfers, mindestens jedoch 423 Euro |
-| II. Pauschalgebühren für Rekurse gegen Entscheidungen über die Beendigung des Insolvenzverfahrens durch Schlussverteilung, durch gerichtliche Bestätigung des Sanierungs- oder Zahlungsplans, durch Einleitung des Abschöpfungsverfahrens oder mit Einverständnis der Gläubiger oder die Aufhebung oder Einstellung des Reorganisationsverfahrens (§§ 12 und 13 URG) | 846 Euro |
-| III. Pauschalgebühren für Revisionsrekurse gegen Entscheidungen in Rekursverfahren nach Z II | 1 269 Euro |
+| a) für das Insolvenzverfahren im Falle der Beendigung durch Schlussverteilung, der Beendigung durch gerichtliche Bestätigung des Sanierungs- oder Zahlungsplans, der Beendigung durch Einleitung des Abschöpfungsverfahrens oder der Beendigung mit Einverständnis der Gläubiger; | 15 vH der Entlohnung des Insolvenzverwalters nach §§ 82 bis 82c IO, mindestens jedoch 444 Euro |
+| b) für ein Reorganisationsverfahren im Falle seiner Aufhebung oder Einstellung (§§ 12 und 13 URG); | 7,5 vH der Entlohnung des Reorganisationsprüfers, mindestens jedoch 444 Euro |
+| II. Pauschalgebühren für Rekurse gegen Entscheidungen über die Beendigung des Insolvenzverfahrens durch Schlussverteilung, durch gerichtliche Bestätigung des Sanierungs- oder Zahlungsplans, durch Einleitung des Abschöpfungsverfahrens oder mit Einverständnis der Gläubiger oder die Aufhebung oder Einstellung des Reorganisationsverfahrens (§§ 12 und 13 URG) | 889 Euro |
+| III. Pauschalgebühren für Revisionsrekurse gegen Entscheidungen in Rekursverfahren nach Z II | 1 333 Euro |
 **Anmerkungen**
 1. Die Aufhebung des Konkurses ist davon abhängig, dass die Pauschalgebühr bezahlt wird; im Fall des Sanierungsplans ist dessen Bestätigung davon abhängig, dass die Pauschalgebühr bezahlt oder sichergestellt wird.
 2. Die Pauschalgebühr für das Insolvenzverfahren ist wie eine Masseforderung zu behandeln.
@@ -540,25 +540,25 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 7 | I. Pflegschafts- und Unterhaltssachen erster Instanz |
 | a) für Verfahren über den Anspruch auf Unterhalt | 5 Promille vom Wert des durch Entscheidung oder Vergleich rechtskräftig bzw. rechtswirksam Zuerkannten |
-| b) für Verfahren über zumindest teilweise erfolglose Anträge auf Herabsetzung des Unterhalts | 13,70 Euro |
+| b) für Verfahren über zumindest teilweise erfolglose Anträge auf Herabsetzung des Unterhalts | 14,40 Euro |
 | c) für Verfahren |
-| 1. über die Genehmigung von Rechtshandlungen volljähriger Pflegebefohlener (§ 167 Abs. 3 in Verbindung mit § 214 Abs. 2 und § 275 Abs. 3 ABGB) | 128 Euro |
-| 2. über die Bestätigung der Pflegschaftsrechnung volljähriger Pflegebefohlener (§ 137 AußStrG) | ein Viertel der Entschädigung, die der Person zuerkannt wird, der die Vermögensverwaltung obliegt, mindestens jedoch 82 Euro |
-| d) für Verfahren über Einwendungen nach den §§ 35 Abs. 2 und 36 Abs. 2 EO gegen Exekutionstitel in Unterhaltssachen und Unterhaltsvorschusssachen | 102 Euro |
+| 1. über die Genehmigung von Rechtshandlungen volljähriger Pflegebefohlener (§ 167 Abs. 3 in Verbindung mit § 214 Abs. 2 und § 275 Abs. 3 ABGB) | 134 Euro |
+| 2. über die Bestätigung der Pflegschaftsrechnung volljähriger Pflegebefohlener (§ 137 AußStrG) | ein Viertel der Entschädigung, die der Person zuerkannt wird, der die Vermögens-verwaltung obliegt, mindestens jedoch 86 Euro |
+| d) für Verfahren über Einwendungen nach den §§ 35 Abs. 2 und 36 Abs. 2 EO gegen Exekutionstitel in Unterhaltssachen und Unterhaltsvorschusssachen | 107 Euro |
 | II. Pflegschafts- und Unterhaltssachen zweiter Instanz |
 | Für Rekursverfahren gegen eine Entscheidung in einem Verfahren |
-| a) nach Z I lit. a | 27,40 Euro |
-| b) nach Z I lit. b | 27,40 Euro |
-| c) nach Z I lit. c Z 1 | 256 Euro |
-| d) nach Z I lit. c Z 2 | 27,40 Euro |
-| e) nach Z I lit. d | 137 Euro |
+| a) nach Z I lit. a | 29 Euro |
+| b) nach Z I lit. b | 29 Euro |
+| c) nach Z I lit. c Z 1 | 269 Euro |
+| d) nach Z I lit. c Z 2 | 29 Euro |
+| e) nach Z I lit. d | 144 Euro |
 | III. Pflegschafts- und Unterhaltssachen dritter Instanz |
 | Für Revisionsrekursverfahren gegen eine Entscheidung in einem Verfahren |
-| a) nach Z II lit. a | 41,10 Euro |
-| b) nach Z II lit. b | 41,10 Euro |
-| c) nach Z II lit. c | 384 Euro |
-| d) nach Z II lit. d | 41,10 Euro |
-| e) nach Z II lit. e | 204 Euro |
+| a) nach Z II lit. a | 43 Euro |
+| b) nach Z II lit. b | 43 Euro |
+| c) nach Z II lit. c | 403 Euro |
+| d) nach Z II lit. d | 43 Euro |
+| e) nach Z II lit. e | 214 Euro |
 **Anmerkungen**
 1. Bemessungsgrundlage für den für die Vergangenheit zuerkannten Unterhaltsanspruch ist der zugesprochene Betrag. Für die Zuerkennung künftigen Unterhalts ist das Einfache der Jahresleistung als Bemessungsgrundlage anzunehmen; wird der Anspruch aber auf eine kürzere Zeit als ein Jahr zuerkannt, so dient der Gesamtbetrag der zugesprochenen Leistungen als Bemessungsgrundlage. Bei gemeinsamer Zuerkennung von künftigem und bereits fällig gewordenem Unterhalt sind der sich nach dem vorstehenden Satz ergebende Betrag für den künftigen Unterhalt und der für die Vergangenheit zugesprochene Betrag zusammenzurechnen.
 2. Wird auf Grund eines neuen Antrages ein bereits rechtskräftig zuerkannter (verglichener) Unterhaltsbetrag erhöht, so ist von dem Unterschied zwischen dem zuerkannten und dem bisher zu leistenden Betrag auszugehen.
@@ -572,55 +572,55 @@ Minderjährige trifft in allen Instanzen keine Gebührenpflicht.
 (Anm.: Z 5 aufgehoben durch BGBl. I Nr. 156/2015
 6. Wird ein rechtskräftig zuerkannter (verglichener) Unterhaltsbetrag später herabgesetzt oder aberkannt, so findet eine Rückzahlung der Gebühren für die Entscheidungen, mit denen der Unterhalt früher festgesetzt wurde, nicht statt.
 (Anm.: Z 7 und 7a aufgehoben durch BGBl. I Nr. 156/2015
-8. Verfahren über die Bestätigung der Pflegschaftsrechnung sind auf Antrag der Partei gebührenfrei, wenn aus der Pflegschaftsrechnung als einziges Vermögen Sparguthaben bis zu 20 000 Euro ersichtlich sind und die ausgewiesenen jährlichen Einkünfte (§§ 229, 276 ABGB) 13 244 Euro nicht übersteigen.
+8. Verfahren über die Bestätigung der Pflegschaftsrechnung sind auf Antrag der Partei gebührenfrei, wenn aus der Pflegschaftsrechnung als einziges Vermögen Sparguthaben bis zu 21 008 Euro ersichtlich sind und die ausgewiesenen jährlichen Einkünfte (§§ 229, 276 ABGB) 13 912 Euro nicht übersteigen.
 9. Die Gebühreneinnahmen aus Pflegschaftsverfahren nach Tarifpost 7 sind zur Förderung der Vereine im Sinne des § 1 VSPBG zu verwenden.
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 8 | B. Verfahren vor dem Verlassenschaftsgericht |
-| Pauschalgebühren für Verfahren vor dem Verlassenschaftsgericht | 5 vT des reinen Verlassenschaftsvermögens, mindestens jedoch 69 Euro |
+| Pauschalgebühren für Verfahren vor dem Verlassenschaftsgericht | 5 vT des reinen Verlassenschaftsvermögens, mindestens jedoch 72 Euro |
 **Anmerkungen**
 1. Der Wert des Verlassenschaftsvermögens ergibt sich aus § 24.
 2. Für die Ermittlung der Pauschalgebühr ist der Wert nachträglich hervorgekommenen Verlassenschaftsvermögens zum Wert des früher maßgeblichen Vermögens hinzuzurechnen.
-2a. Ergeht im Verfahren vor dem Verlassenschaftsgericht auf Grund widersprechender Erbantrittserklärungen eine Entscheidung des Gerichtes über das Erbrecht im Sinne der §§ 161 ff AußStrG, so erhöht sich die Pauschalgebühr nach Tarifpost 8 auf 6 vT des reinen Verlassenschaftsvermögens, mindestens jedoch 104 Euro.
+2a. Ergeht im Verfahren vor dem Verlassenschaftsgericht auf Grund widersprechender Erbantrittserklärungen eine Entscheidung des Gerichtes über das Erbrecht im Sinne der §§ 161 ff AußStrG, so erhöht sich die Pauschalgebühr nach Tarifpost 8 auf 6 vT des reinen Verlassenschaftsvermögens, mindestens jedoch 109 Euro.
 3. Neben der Pauschalgebühr nach Tarifpost 8 sind keine weiteren Gerichtsgebühren zu entrichten; dies gilt auch dann, wenn ein Rechtsmittel erhoben wird.
 4. Die Pauschalgebühr umfasst nicht die Gebühren nach Tarifpost 9.
-- 5. Die Pauschalgebühr ist auch für das Ausfolgungsverfahren nach § 150 AußStrG zu entrichten.
+5. Die Pauschalgebühr ist auch für das Ausfolgungsverfahren nach § 150 AußStrG zu entrichten.
 6. Unterbleibt die Abhandlung (§ 153 AußStrG) oder werden die Aktiven einer überschuldeten Verlassenschaft an Zahlungs statt überlassen (§§ 154, 155 AußStrG), so ist keine Pauschalgebühr zu entrichten.
 | Tarifpost | Gegenstand | Maßstab für die Gebührenbemessung | Höhe der Gebühren |
 | 9 | C. Grundbuchsachen |
-| a) Eingaben (Protokollaranträge) um Eintragung in das Grundbuch (Landtafel, Eisenbahnbuch, Bergbuch); | 42 Euro |
+| a) Eingaben (Protokollaranträge) um Eintragung in das Grundbuch (Landtafel, Eisenbahnbuch, Bergbuch); | 44 Euro |
 | b) Eintragungen in das Grundbuch (Landtafel, Eisenbahnbuch, Bergbuch), und zwar: |
 | 1. Eintragungen (Einverleibungen) zum Erwerb des Eigentums und des Baurechtes, | vom Wert des Rechtes | 1,1 vH |
-| 2. Vormerkungen zum Erwerb des Eigentums und des Baurechtes, | 70 Euro |
+| 2. Vormerkungen zum Erwerb des Eigentums und des Baurechtes, | 74 Euro |
 | 3. Anmerkungen der Rechtfertigung der Vormerkung zum Erwerb des Eigentums und des Baurechtes, | vom Wert des Rechtes | 1,1 vH |
 | 4. Eintragungen zum Erwerb des Pfandrechtes (Ausnahme Z 6), | vom Wert des Rechtes | 1,2 vH |
 | 5. Anmerkungen der Rangordnung der beabsichtigten Verpfändung, | vom Wert des Rechtes | 6 vT |
 | 6. nachträgliche Eintragung des Pfandrechtes in der angemerkten Rangordnung der beabsichtigten Verpfändung; | vom Wert des Rechtes | 6 vT |
 | (Anm.: lit. c aufgehoben durch BGBl. I Nr. 131/2001) |
-| d) Auszüge aus dem Hauptbuch des Grundbuchs und aus dessen Hilfsverzeichnissen | 13,70 Euro |
+| d) Auszüge aus dem Hauptbuch des Grundbuchs und aus dessen Hilfsverzeichnissen | 14,40 Euro |
 | e) Abfragen nach §§ 6 und 7 GUG |
-| 1. Vollabfrage einer Einlagezahl (GBAuszug aktuell) | je abgefragter EZ | 3,36 Euro |
-| 2. Abfrage des A-, B- oder CBlattes einer EZ (GBTeilauszug aktuell) | je abgefragtem Blatt einer EZ | 1,79 Euro |
-| 3. Abfrage der letzten Tagebuchzahl (Plombe) | je abgefragter TZ | 42 Cent |
-| 4. Abfrage der Urkundensammlung | je abgefragter Urkunde | 1,05 Euro |
-| 5. Abfrage des Personenverzeichnisses | je abgefragter Person | 1,68 Euro |
-| 6. Abfrage der historischen Einlagezahl (Verzeichnis der gelöschten Eintragungen) | aa) für die letzten fünf Jahre | 1,68 Euro |
-| bb) ohne zeitliche Begrenzung | 3,99 Euro |
-| 7. Abfrage der KG-Änderungsdaten | je abgefragter KG | 42 Cent |
+| 1. Vollabfrage einer Einlagezahl (GBAuszug aktuell) | je abgefragter EZ | 3,53 Euro |
+| 2. Abfrage des A-, B- oder CBlattes einer EZ (GBTeilauszug aktuell) | je abgefragtem Blatt einer EZ | 1,88 Euro |
+| 3. Abfrage der letzten Tagebuchzahl (Plombe) | je abgefragter TZ | 0,44 Euro |
+| 4. Abfrage der Urkundensammlung | je abgefragter Urkunde | 1,10 Euro |
+| 5. Abfrage des Personenverzeichnisses | je abgefragter Person | 1,76 Euro |
+| 6. Abfrage der historischen Einlagezahl (Verzeichnis der gelöschten Eintragungen) | aa) für die letzten fünf Jahre | 1,76 Euro |
+| bb) ohne zeitliche Begrenzung | 4,19 Euro |
+| 7. Abfrage der KG-Änderungsdaten | je abgefragter KG | 0,44 Euro |
 | (Anm.: Z 8 und 9 aufgehoben durch Art. 3 Z 5, BGBl. I Nr. 60/2017) |
-| 10. Abfrage der Informationen zu einer Tagebuchzahl (Zusatzinformation) | je abgefragter TZ | 1,68 Euro |
-| 11. Suche nach Kaufverträgen je Katastralgemeinde (KG) | je abgefragter KG | 1,68 Euro |
-| 12. Informationen zu einer Liegenschaftsgruppe im Gruppenverzeichnis | je Liegenschaftsgruppe | 1,68 Euro |
-| 13. Abfrage aus der Digitalen Katastralmappe (Kataster Rastergrafik) je in der Grafik dargestelltem Naturmaß | aa) bis zu 500m bb) bis zu 1 000m cc) bis zu 2 000m | 3,36 Euro 11,60 Euro 44 Euro |
-| 14. Auszug aus dem Grundstücksverzeichnis ohne Grundstücksadresse (GSTAuszug) | aa) für 1 bis 10 Grundstücke | 3,36 Euro |
-| bb) für 11 bis 100 Grundstücke | 11,60 Euro |
-| 15. Auszug aus dem Grundstücksverzeichnis mit Grundstücksadresse | aa) für 1 bis 10 Grundstücke | 3,57 Euro |
-| bb) für 11 bis 100 Grundstücke | 13,70 Euro |
-| 16. Suche nach Grundstücksadressen im Anschriftenverzeichnis (Adresssuche) | aa) bis zu 10 Treffern bb) bis zu 100 Treffern cc) bis zu 1 000 Treffern | 1,05 Euro 3,36 Euro 34 Euro |
-| 17. Abfragen nach Z 1, 2, 5, 6, 10, 11 und 12 von Körperschaften öffentlichen Rechts | je abgefragter EZ, TZ, KG, Liegenschaftsgruppe, Person oder je abgefragtem Blatt | 1,58 Euro |
+| 10. Abfrage der Informationen zu einer Tagebuchzahl (Zusatzinformation) | je abgefragter TZ | 1,76 Euro |
+| 11. Suche nach Kaufverträgen je Katastralgemeinde (KG) | je abgefragter KG | 1,76 Euro |
+| 12. Informationen zu einer Liegenschaftsgruppe im Gruppenverzeichnis | je Liegenschaftsgruppe | 1,76 Euro |
+| 13. Abfrage aus der Digitalen Katastralmappe (Kataster Rastergrafik) je in der Grafik dargestelltem Naturmaß | aa) bis zu 500m bb) bis zu 1 000m cc) bis zu 2 000m | 3,53 Euro 12,20 Euro 46 Euro |
+| 14. Auszug aus dem Grundstücksverzeichnis ohne Grundstücksadresse (GSTAuszug) | aa) für 1 bis 10 Grundstücke | 3,53 Euro |
+| bb) für 11 bis 100 Grundstücke | 12,20 Euro |
+| 15. Auszug aus dem Grundstücksverzeichnis mit Grundstücksadresse | aa) für 1 bis 10 Grundstücke | 3,75 Euro |
+| bb) für 11 bis 100 Grundstücke | 14,40 Euro |
+| 16. Suche nach Grundstücksadressen im Anschriftenverzeichnis (Adresssuche) | aa) bis zu 10 Treffern bb) bis zu 100 Treffern cc) bis zu 1 000 Treffern | 1,10 Euro 3,53 Euro 36 Euro |
+| 17. Abfragen nach Z 1, 2, 5, 6, 10, 11 und 12 von Körperschaften öffentlichen Rechts | je abgefragter EZ, TZ, KG, Liegenschaftsgruppe, Person oder je abgefragtem Blatt | 1,66 Euro |
 **Anmerkungen**
 Zu a:
 1. Der Eingabengebühr nach Tarifpost 9 lit. a unterliegen alle Eingaben um Eintragung in das Grundbuch (Landtafel, Eisenbahnbuch, Bergbuch). Unter die Gebührenpflicht nach Tarifpost 9 lit. a fallen auch alle Anträge im Sinne des § 4 LiegTeilG auf Einleitung des Aufforderungsverfahrens, der Antrag des Erstehers nach § 237 EO und die Rechtsmittelschriften gegen Beschlüsse des Grundbuchsgerichtes.
-1a. Wenn nicht die Eingabe und sämtliche Urkunden im elektronischen Rechtsverkehr übermittelt werden, erhöht sich die Eingabengebühr um 17 Euro.
+1a. Wenn nicht die Eingabe und sämtliche Urkunden im elektronischen Rechtsverkehr übermittelt werden, erhöht sich die Eingabengebühr um 18 Euro.
 2. Wird in einer Eingabe um die Eintragung in den Büchern verschiedener Grundbuchsgerichte angesucht, so ist die Eingabengebühr nur einmal zu entrichten.
 3. Wird ein Antrag auf gerichtliche Hinterlegung einer Urkunde zum Zwecke des Erwerbes des Eigentumsrechtes oder eines anderen dinglichen Rechtes an einer nicht verbücherten Liegenschaft oder an einem Bauwerk gestellt, so ist die gleiche Eingabengebühr zu entrichten wie für einen Antrag um Eintragung in das Grundbuch.
 (Anm.: Z 3a aufgehoben durch BGBl. I Nr. 111/2010)
@@ -629,7 +629,7 @@ a) Gesuche um Löschung von Anmerkungen, falls die Löschung von Amts wegen zu b
 b) Anträge auf Berichtigung des Grundbuches nach § 21 GUG.
 Zu b:
 5. Die Gebühren für bücherliche Eintragungen sind auch dann zu entrichten, wenn die Eintragungen im Wege der Grundbuchsberichtigung auf Ansuchen vorgenommen werden.
-6. Wird die Eintragungsgebühr nach der Tarifpost 9 lit. b Z 1 oder 3 durch Abbuchung und Einziehung entrichtet, so ermäßigt sich diese Gebühr um 21 Euro.
+6. Wird die Eintragungsgebühr nach der Tarifpost 9 lit. b Z 1 oder 3 durch Abbuchung und Einziehung entrichtet, so ermäßigt sich diese Gebühr um 22 Euro.
 7. Für die Einverleibung (Vormerkung) einer Simultanhypothek ist die Eintragungsgebühr nur einmal zu bezahlen, sofern die Eintragung entweder in einem einzigen Gesuch oder für alle Hypothekarobjekte gleichzeitig begehrt wird.
 8. Anmerkung 7 gilt entsprechend, wenn Pfandrechte für dieselbe Forderung
 - a) an mehreren nicht verbücherten Liegenschaften oder Bauwerken (Anmerkung 11) oder
@@ -654,82 +654,82 @@ erworben werden.
 | 10 | D. Firmenbuch- und Schiffsregistersachen |
 | I. Firmenbuch |
 | a) Eingabengebühren für Eingaben folgender Rechtsträger: |
-| 1. bei Einzelunternehmern | 17 Euro |
-| 2. bei offenen Gesellschaften | 32 Euro |
-| 3. bei Kommanditgesellschaften | 32 Euro |
+| 1. bei Einzelunternehmern | 18 Euro |
+| 2. bei offenen Gesellschaften | 34 Euro |
+| 3. bei Kommanditgesellschaften | 34 Euro |
 | (Anm.: Z 4 und 5 aufgehoben durch BGBl. I Nr. 120/2005) |
-| 6. bei Aktiengesellschaften und Europäischen Gesellschaften (SE) | 145 Euro |
-| 7. bei Gesellschaften mit beschränkter Haftung | 32 Euro |
-| 8. bei Erwerbs- und Wirtschaftsgenossenschaften sowie Europäischen Genossenschaften (SCE) | 21 Euro |
-| 9. bei Versicherungsvereinen auf Gegenseitigkeit | 53 Euro |
-| 10. bei Sparkassen | 94 Euro |
-| 11. bei Privatstiftungen | 196 Euro |
-| 12. bei Europäischen wirtschaftlichen Interessenvereinigungen (EWIV) | 196 Euro |
-| 13. bei sonstigen Rechtsträgern gemäß § 2 Z 13 FBG | 72 Euro |
+| 6. bei Aktiengesellschaften und Europäischen Gesellschaften (SE) | 152 Euro |
+| 7. bei Gesellschaften mit beschränkter Haftung | 34 Euro |
+| 8. bei Erwerbs- und Wirtschaftsgenossenschaften sowie Europäischen Genossenschaften (SCE) | 22 Euro |
+| 9. bei Versicherungsvereinen auf Gegenseitigkeit | 56 Euro |
+| 10. bei Sparkassen | 99 Euro |
+| 11. bei Privatstiftungen | 206 Euro |
+| 12. bei Europäischen wirtschaftlichen Interessenvereinigungen (EWIV) | 206 Euro |
+| 13. bei sonstigen Rechtsträgern gemäß § 2 Z 13 FBG | 76 Euro |
 | b) Eintragungsgebühren für Neueintragungen und Änderungen betreffend: |
-| 1. Firma | 8,40 Euro |
-| 2. Sitz; bei Zweigniederlassungen Ort der Niederlassung | 8,40 Euro |
-| 3. Geschäftsanschrift | 8,40 Euro |
-| 3a. Adresse der Internetseite eines Rechtsträgers | 8,40 Euro |
-| 3b. Umstand der Börsenotierung | 8,40 Euro |
-| 4. Kapital (auch Kapitalerhöhung und herabsetzung) | 152 Euro |
-| 5. Durchführung der Revision | 8,40 Euro |
-| 5a. Einreichung des Jahresabschlusses und des Konzernabschlusses | 20 Euro |
-| 6. Einbringung | 90 Euro |
-| 7. Vermögensübertragung | 90 Euro |
-| 8. Übernahme oder Übertragung von Betrieben/Teilbetrieben | 90 Euro |
-| 9. Umwandlung einer Kapitalgesellschaft gemäß UmwG | 357 Euro |
-| 10. Umwandlung einer Kapitalgesellschaft gemäß AktG 1965 und SEG sowie einer Genossenschaft nach dem SCEG | 204 Euro |
-| 11. Spaltung | 328 Euro |
-| 12. Realteilung einer Personengesellschaft | 183 Euro |
-| 13. Verschmelzung | 328 Euro |
-| 13a. Ausschluss von Minderheitsgesellschaftern | 328 Euro |
+| 1. Firma | 8,80 Euro |
+| 2. Sitz; bei Zweigniederlassungen Ort der Niederlassung | 8,80 Euro |
+| 3. Geschäftsanschrift | 8,80 Euro |
+| 3a. Adresse der Internetseite eines Rechtsträgers | 8,80 Euro |
+| 3b. Umstand der Börsenotierung | 8,80 Euro |
+| 4. Kapital (auch Kapitalerhöhung und herabsetzung) | 160 Euro |
+| 5. Durchführung der Revision | 8,80 Euro |
+| 5a. Einreichung des Jahresabschlusses und des Konzernabschlusses | 21 Euro |
+| 6. Einbringung | 95 Euro |
+| 7. Vermögensübertragung | 95 Euro |
+| 8. Übernahme oder Übertragung von Betrieben/Teilbetrieben | 95 Euro |
+| 9. Umwandlung einer Kapitalgesellschaft gemäß UmwG | 375 Euro |
+| 10. Umwandlung einer Kapitalgesellschaft gemäß AktG 1965 und SEG sowie einer Genossenschaft nach dem SCEG | 214 Euro |
+| 11. Spaltung | 345 Euro |
+| 12. Realteilung einer Personengesellschaft | 192 Euro |
+| 13. Verschmelzung | 345 Euro |
+| 13a. Ausschluss von Minderheitsgesellschaftern | 345 Euro |
 | 14. Gesellschaftsvertrag (Erklärung über die Errichtung einer Gesellschaft mit beschränkter Haftung), Genossenschaftsvertrag und Gründungsvertrag einer Europäischen wirtschaftlichen Interessenvereinigung (EWIV) |
-| aa) bei Vorlage und Aufnahme des Gesellschaftsvertrags in die Urkundensammlung | 102 Euro, |
-| bb) ohne Vorlage des Gesellschaftsvertrags (nur bei Personengesellschaften); | 20 Euro |
-| 15. Satzung, Stiftungs(zusatz)urkunde, Verlegungsplan, die beabsichtigte Verlegung des Sitzes einer Europäischen Gesellschaft (SE) oder einer Europäischen Genossenschaft (SCE) in einen anderen Mitgliedstaat, die beabsichtigte Verschmelzung durch Übertragung des Vermögens einer Gesellschaft auf eine Kapitalgesellschaft oder eine Europäische Gesellschaft (SE) mit Sitz im Ausland, die beabsichtigte Verschmelzung durch Übertragung des Vermögens einer Genossenschaft auf eine Europäische Genossenschaft (SCE) mit Sitz im Ausland und die Erfüllung der Gründungsbedingungen für die beabsichtigte Gründung einer Holding-SE | 152 Euro |
-| 16. Änderung der zu Z 14 und 15 genannten Urkunden | 49 Euro |
+| aa) bei Vorlage und Aufnahme des Gesellschaftsvertrags in die Urkundensammlung | 107 Euro |
+| bb) ohne Vorlage des Gesellschaftsvertrags (nur bei Personengesellschaften); | 21 Euro |
+| 15. Satzung, Stiftungs(zusatz)urkunde, Verlegungsplan, die beabsichtigte Verlegung des Sitzes einer Europäischen Gesellschaft (SE) oder einer Europäischen Genossenschaft (SCE) in einen anderen Mitgliedstaat, die beabsichtigte Verschmelzung durch Übertragung des Vermögens einer Gesellschaft auf eine Kapitalgesellschaft oder eine Europäische Gesellschaft (SE) mit Sitz im Ausland, die beabsichtigte Verschmelzung durch Übertragung des Vermögens einer Genossenschaft auf eine Europäische Genossenschaft (SCE) mit Sitz im Ausland und die Erfüllung der Gründungsbedingungen für die beabsichtigte Gründung einer Holding-SE | 160 Euro |
+| 16. Änderung der zu Z 14 und 15 genannten Urkunden | 51 Euro |
 | c) Eintragungsgebühren für Neueintragungen, Änderungen oder Löschungen folgender vertretungsberechtigter Personen und Funktionen: |
-| 1. Inhaber, Pächter | 28 Euro |
-| 2. persönlich haftender Gesellschafter | 40 Euro |
-| 3. Geschäftsführer | 28 Euro |
-| 4. Vorstand, ständiger Vertreter, Hauptbevollmächtigter, Verwaltungsrat und geschäftsführender Direktor einer Europäischen Gesellschaft (SE) oder einer Europäischen Genossenschaft (SCE) | 61 Euro |
-| 5. vertretungsbefugtes Organ | 61 Euro |
-| 6. Prokurist | 24 Euro |
-| 7. Geschäftsleiter | 8,40 Euro |
-| 8. Gesellschafter bei Gesellschaft mit beschränkter Haftung oder Aktionär einer Aktiengesellschaft | 20 Euro |
-| 9. Kommanditist, Mitglied bei Europäischer wirtschaftlicher Interessenvereinigung (EWIV) | 28 Euro |
-| 10. Aufsichtsratsmitglied | 49 Euro |
-| 11. Abwickler (Liquidator) | 61 Euro |
-| 12. Zugehörigkeit einer Genossenschaft zu einem Revisionsverband oder zu einer sonstigen Revisionseinrichtung oder Befreiung einer Genossenschaft von der Verbandspflicht; | 20 Euro |
-| 13. Sachwalter nach ABGB, gesetzlicher Vertreter, Vertreter der Verlassenschaft. | 8,40 Euro |
+| 1. Inhaber, Pächter | 29 Euro |
+| 2. persönlich haftender Gesellschafter | 42 Euro |
+| 3. Geschäftsführer | 29 Euro |
+| 4. Vorstand, ständiger Vertreter, Hauptbevollmächtigter, Verwaltungsrat und geschäftsführender Direktor einer Europäischen Gesellschaft (SE) oder einer Europäischen Genossenschaft (SCE) | 64 Euro |
+| 5. vertretungsbefugtes Organ | 64 Euro |
+| 6. Prokurist | 25 Euro |
+| 7. Geschäftsleiter | 8,80 Euro |
+| 8. Gesellschafter bei Gesellschaft mit beschränkter Haftung oder Aktionär einer Aktiengesellschaft | 21 Euro |
+| 9. Kommanditist, Mitglied bei Europäischer wirtschaftlicher Interessenvereinigung (EWIV) | 29 Euro |
+| 10. Aufsichtsratsmitglied | 51 Euro |
+| 11. Abwickler (Liquidator) | 64 Euro |
+| 12. Zugehörigkeit einer Genossenschaft zu einem Revisionsverband oder zu einer sonstigen Revisionseinrichtung oder Befreiung einer Genossenschaft von der Verbandspflicht; | 21 Euro |
+| 13. Sachwalter nach ABGB, gesetzlicher Vertreter, Vertreter der Verlassenschaft. | 8,80 Euro |
 | II. Schiffsregister |
 | a) Pauschalgebühren für Eintragungen zum Erwerb einer Schiffshypothek | 1,2 vH vom Wert des Rechtes |
-| b) Pauschalgebühren für sonstige Eintragungen | 61 Euro |
+| b) Pauschalgebühren für sonstige Eintragungen | 64 Euro |
 | III. Firmenbuch- und Schiffsregisterauszüge, die einer Partei auf ihr Verlangen erteilt werden |
-| a) Auszüge aus dem Hauptbuch des Firmenbuchs | 13,70 Euro |
-| b) Jahresabschlüsse | 13,70 Euro |
-| c) Schiffsregisterauszüge (Ergänzungen; Abschriften) | für jede angefangene Seite 3,15 Euro |
+| a) Auszüge aus dem Hauptbuch des Firmenbuchs | 14,40 Euro |
+| b) Jahresabschlüsse | 14,40 Euro |
+| c) Schiffsregisterauszüge (Ergänzungen; Abschriften) | für jede angefangene Seite 3,31 Euro |
 | IV. Firmenbuchabfragen |
 | a) Abfragen nach § 34 Abs. 1 Firmenbuchgesetz – FBG (Einzelabfragen) |
-| 1. Aktueller Firmenbuchauszug | 3,36 Euro |
-| 2. Aktueller Firmenbuchauszug mit historischen (gelöschten) Daten | 5,60 Euro |
+| 1. Aktueller Firmenbuchauszug | 3,53 Euro |
+| 2. Aktueller Firmenbuchauszug mit historischen (gelöschten) Daten | 5,90 Euro |
 | (Anm.: Z 3 bis 5 aufgehoben durch Art. 3 Z 8, BGBl. I Nr. 60/2017) |
-| 6. Teilauszug eingeschränkt auf maximal zwei Personen oder alphabetische Personenliste | 1,05 Euro |
-| 7. European Business Register–Standardauszug | 1,05 Euro |
-| 8. Ergebnis einer Personensuche | 1,05 Euro |
+| 6. Teilauszug eingeschränkt auf maximal zwei Personen oder alphabetische Personenliste | 1,10 Euro |
+| 7. European Business Register–Standardauszug | 1,10 Euro |
+| 8. Ergebnis einer Personensuche | 1,10 Euro |
 | (Anm.: Z 9 bis 11 aufgehoben durch BGBl. I Nr. 156/2015) |
-| 12. Urkunden in der Urkundensammlung | je Urkunde 1,05 Euro |
+| 12. Urkunden in der Urkundensammlung | je Urkunde 1,10 Euro |
 | (Anm.: Z 13 und 14 aufgehoben durch BGBl. I Nr. 156/2015) |
-| 15. Suche im Zweig Firmeninformation mit Verknüpfungen pro Personenliste und pro Funktionenübersicht je Person | 1,05 Euro |
-| 16. Suche im Zweig Firmeninfo pro Firmenliste mit Verknüpfungen | 1,05 Euro |
-| 17. Suche im Zweig Firmeninfo pro Firmeninformation mit Verknüpfungen | 1,05 Euro |
+| 15. Suche im Zweig Firmeninformation mit Verknüpfungen pro Personenliste und pro Funktionenübersicht je Person | 1,10 Euro |
+| 16. Suche im Zweig Firmeninfo pro Firmenliste mit Verknüpfungen | 1,10 Euro |
+| 17. Suche im Zweig Firmeninfo pro Firmeninformation mit Verknüpfungen | 1,10 Euro |
 | (Anm.: Z 18 aufgehoben durch Art. 3 Z 8, BGBl. I Nr. 60/2017) |
 | (Anm.: lit. b aufgehoben durch BGBl. I Nr. 156/2015) |
 **Anmerkungen**
 Zu Z I lit. a:
 1. Der Eingabengebühr nach Tarifpost 10 I lit. a unterliegen Anträge auf Eintragung in das Firmenbuch, sonstige verfahrenseinleitende Anträge auf Vornahme einer Amtshandlung des Firmenbuchgerichts, Einreichungen gemäß §§ 277 bis 281 UGB sowie Rechtsmittel in Firmenbuchsachen.
-1a. Wenn nicht die Eingabe und sämtliche Urkunden im elektronischen Rechtsverkehr übermittelt werden, erhöht sich die Eingabengebühr um 17 Euro.
+1a. Wenn nicht die Eingabe und sämtliche Urkunden im elektronischen Rechtsverkehr übermittelt werden, erhöht sich die Eingabengebühr um 18 Euro.
 2. Die Eingabengebühr ist nur einmal zu entrichten; dies gilt auch dann, wenn die Eingabe mehrere Anträge enthält.
 3. Die Eingabengebühr bestimmt sich nach der bei Einbringung der Eingabe bestehenden Rechtsform des Rechtsträgers.
 (Anm.: Z 3a aufgehoben durch BGBl. I Nr. 111/2010)
@@ -763,21 +763,21 @@ Zu Z IV:
 | Tarifpost | Gegenstand | Maßstab für die Gebührenbemessung | Höhe der Gebühren |
 | 11 | E. Beglaubigungen und Beurkundungen |
 | a) | 1. Beglaubigungen von Unterschriften bei einer Bemessungsgrundlage | für jede Unterschrift |
-| bis | 360 Euro | 3,15 Euro |
-| über | 360 Euro bis | 730 Euro | 6,30 Euro |
-| über | 730 Euro bis | 3 630 Euro | 13,70 Euro |
-| über | 3 630 Euro bis | 7 270 Euro | 26 Euro |
-| über | 7 270 Euro bis | 36 340 Euro | 40 Euro |
-| über | 36 340 Euro bis | 72 670 Euro | 54 Euro |
+| bis | 360 Euro | 3,31 Euro |
+| über | 360 Euro bis | 730 Euro | 6,60 Euro |
+| über | 730 Euro bis | 3 630 Euro | 14,40 Euro |
+| über | 3 630 Euro bis | 7 270 Euro | 27 Euro |
+| über | 7 270 Euro bis | 36 340 Euro | 42 Euro |
+| über | 36 340 Euro bis | 72 670 Euro | 57 Euro |
 | über | 72 670 Euro |
-| für jede weitere angefangene 72 670 Euro | je 26 Euro mehr |
-| 2. wenn der Wert nicht bestimmbar ist | 13,70 Euro |
-| b) Beglaubigungen von Abschriften, die von den Parteien überreicht werden; | für jede angefangene Seite der Abschrift | 2,10 Euro |
+| für jede weitere angefangene 72 670 Euro | je 27 Euro mehr |
+| 2. wenn der Wert nicht bestimmbar ist | 14,40 Euro |
+| b) Beglaubigungen von Abschriften, die von den Parteien überreicht werden; | für jede angefangene Seite der Abschrift | 2,21 Euro |
 | c) | 1. Aufnahme von Urkunden über Rechtsgeschäfte, die einer gerichtlichen Beurkundung bedürfen, | die im Notariatstarifgesetz für die gleichen Amtshandlungen vorgesehenen Gebühren |
 | 2. Aufnahme von Testamenten, | die im Notariatstarifgesetz für die gleichen Amtshandlungen vorgesehenen Gebühren |
 | 3. Aufnahme von Wechsel- und Scheckprotesten, | die im Notariatstarifgesetz für die gleichen Amtshandlungen vorgesehenen Gebühren |
 | 4. Erteilung von Ausfertigungen, Auszügen, Abschriften oder Zeugnissen aus den im Notariatsarchiv befindlichen Akten; | die im Notariatstarifgesetz für die gleichen Amtshandlungen vorgesehenen Gebühren |
-| d) Aufnahme von Vorsorgevollmachten (§ 284f ABGB). | 88 Euro |
+| d) Aufnahme von Vorsorgevollmachten (§ 284f ABGB). | 92 Euro |
 **Anmerkungen**
 1. Die Gebühr für die Beglaubigung einer Unterschrift auf einer Urkunde wird nach dem Wert des Gegenstandes ohne Abzug von Schulden, Barauslagen und Gebühren bemessen. Nebengebühren sind aber bei Bestimmung des Wertes des Gegenstandes nicht zu berücksichtigen.
 2. Bei der Beglaubigung von Unterschriften auf einer Schuld- und Pfandbestellungsurkunde ist der Berechung der Beglaubigungsgebühr nach Tarifpost 11 lit. a Z 1 der Nennbetrag (Höchstbetrag) zugrunde zu legen; die Nebengebührensicherstellung bleibt hiebei unberücksichtigt.
@@ -786,55 +786,55 @@ Zu Z IV:
 (Anm.: Z 5 aufgehoben durch BGBl. I Nr. 131/2001)
 6. Kann eine Unterschrift nur von mehreren Personen gemeinsam gegeben werden (Kollektivzeichnung), so ist nur die einfache Beglaubigungsgebühr nach Tarifpost 11 lit. a Z 1 zu entrichten.
 7. Für die Beglaubigung einer Unterschrift auf einer Urkunde, aus der sich der Wert des Gegenstandes nicht unmittelbar ergibt, ist die Gebühr nach Tarifpost 11 lit. a Z 2 zu bemessen.
-7a. Für die Beglaubigung einer Unterschrift ist zusätzlich zu der Gebühr nach Tarifpost 11 lit. a eine wertunabhängige weitere Gebühr von 17 Euro zu entrichten. Die Zusatzgebühr fällt auch dann bloß einmal an, wenn gleichzeitig die Unterschriften mehrerer Personen auf einer Urkunde beglaubigt werden.
+7a. Für die Beglaubigung einer Unterschrift ist zusätzlich zu der Gebühr nach Tarifpost 11 lit. a eine wertunabhängige weitere Gebühr von 18 Euro zu entrichten. Die Zusatzgebühr fällt auch dann bloß einmal an, wenn gleichzeitig die Unterschriften mehrerer Personen auf einer Urkunde beglaubigt werden.
 8. Bei Bemessung der Gebühr nach Tarifpost 11 lit. b wird eine angefangene Seite als voll gerechnet.
 9. Für die Beglaubigung von Ziffernausweisen ist die doppelte Gebühr zu Tarifpost 11 lit. b zu entrichten.
 10. Beglaubigungen von Unterschriften und Abschriften werden erst vorgenommen, wenn die Gebühr hierfür beigebracht oder die Ermächtigung zum Gebühreneinzug erteilt ist.
 | Tarifpost | Gegenstand | Maßstab für die Gebührenbemessung | Höhe der Gebühren |
 | 12 | F. Sonstige Geschäfte des außerstreitigen Verfahrens |
 | Pauschalgebühren für folgende Verfahren: |
-| a) | 1. Verfahren über die Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse (§§ 81 bis 98 Ehegesetz), | 320 Euro |
-| 2. Verfahren über die Scheidung einer Ehe nach § 55a Ehegesetz, | 279 Euro |
-| 3. Verfahren zur Anerkennung oder Nichtanerkennung ausländischer Entscheidungen über den Bestand einer Ehe (§§ 97 ff AußStrG), Verfahren zur Anerkennung, Vollstreckbarerklärung oder Nichtanerkennung ausländischer Entscheidungen zum Schutz des Vermögens Erwachsener (§§ 131a ff AußStrG) sowie Verfahren zur Anerkennung ausländischer Entscheidungen über die Annahme volljähriger Wahlkinder an Kindes statt (§§ 91a ff AußStrG); | 128 Euro |
-| b) | 1. Feststellung von Ansprüchen auf Ausstattung, | 256 Euro |
+| a) | 1. Verfahren über die Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse (§§ 81 bis 98 Ehegesetz), | 336 Euro |
+| 2. Verfahren über die Scheidung einer Ehe nach § 55a Ehegesetz, | 293 Euro |
+| 3. Verfahren zur Anerkennung oder Nichtanerkennung ausländischer Entscheidungen über den Bestand einer Ehe (§§ 97 ff AußStrG), Verfahren zur Anerkennung, Vollstreckbarerklärung oder Nichtanerkennung ausländischer Entscheidungen zum Schutz des Vermögens Erwachsener (§§ 131a ff AußStrG) sowie Verfahren zur Anerkennung ausländischer Entscheidungen über die Annahme volljähriger Wahlkinder an Kindes statt (§§ 91a ff AußStrG); | 134 Euro |
+| b) | 1. Feststellung von Ansprüchen auf Ausstattung, | 269 Euro |
 | (Anm.: Z 2 aufgehoben durch BGBl. I Nr. 19/2015) |
-| 3. Verfahren zur Erneuerung oder Berichtigung der Grenzen (§§ 850 ff ABGB), | 256 Euro |
-| 4. Verfahren nach dem Landpachtgesetz, | 78 Euro |
-| 5. Regelung der Rechte der Teilhaber einer gemeinschaftlichen Sache nach §§ 835, 836 ABGB, | 256 Euro |
-| 6. Verfahren über die Abgeltung der Mitwirkung eines Ehegatten im Erwerb des anderen (§ 98 ABGB), | 256 Euro |
-| 7. Anträge auf Feststellung der Rechtmäßigkeit gesonderter Wohnungnahme (§ 92 ABGB), | 78 Euro |
-| 8. Verfahren über die Annahme eines volljährigen Wahlkindes an Kindesstatt (§§ 191 ff ABGB); | 78 Euro |
+| 3. Verfahren zur Erneuerung oder Berichtigung der Grenzen (§§ 850 ff ABGB), | 269 Euro |
+| 4. Verfahren nach dem Landpachtgesetz, | 82 Euro |
+| 5. Regelung der Rechte der Teilhaber einer gemeinschaftlichen Sache nach §§ 835, 836 ABGB, | 269 Euro |
+| 6. Verfahren über die Abgeltung der Mitwirkung eines Ehegatten im Erwerb des anderen (§ 98 ABGB), | 269 Euro |
+| 7. Anträge auf Feststellung der Rechtmäßigkeit gesonderter Wohnungnahme (§ 92 ABGB), | 82 Euro |
+| 8. Verfahren über die Annahme eines volljährigen Wahlkindes an Kindesstatt (§§ 191 ff ABGB); | 82 Euro |
 | c) | (Anm.: Z 1 aufgehoben durch BGBl. I Nr. 19/2015) |
-| 2. Todeserklärung und Beweisführung des Todes, | 78 Euro |
-| 3. Kraftloserklärung von Urkunden, | 78 Euro |
-| 4. Verfahren vor dem Bezirksgericht nach § 37 MRG, | 78 Euro |
-| 5. Einspruch des Gläubigers gegen die Vornahme eines Tausches von Grundstücken (§ 11 LiegTeilG), | 78 Euro |
-| 6. Einräumung eines Notwegs, | 78 Euro |
-| 7. Gesuche zwecks Erlags bei der Verwahrungsabteilung; | 78 Euro |
+| 2. Todeserklärung und Beweisführung des Todes, | 82 Euro |
+| 3. Kraftloserklärung von Urkunden, | 82 Euro |
+| 4. Verfahren vor dem Bezirksgericht nach § 37 MRG, | 82 Euro |
+| 5. Einspruch des Gläubigers gegen die Vornahme eines Tausches von Grundstücken (§ 11 LiegTeilG), | 82 Euro |
+| 6. Einräumung eines Notwegs, | 82 Euro |
+| 7. Gesuche zwecks Erlags bei der Verwahrungsabteilung; | 82 Euro |
 | d) | (Anm.: Z 1 aufgehoben durch BGBl. I Nr. 68/2008) |
 | 2. Ermittlung der Entschädigung in Enteignungs- und enteignungsähnlichen Fällen, | vom rechtskräftig ermittelten oder verglichenen Entschädigungsbetrag | 1,5 vH |
 | 3. Verfahren über den Kostenersatz nach § 31 Abs. 3 und 4 oder § 138 Abs. 3 und 4 WRG 1959 (§ 117 Abs. 4 bis 6 WRG 1959), | vom rechtskräftig ermittelten oder verglichenen Ersatzbetrag | 1,5 vH |
 | 4. Verfahren vor dem Handelsgericht Wien gemäß § 20 des Wertpapierbereinigungsgesetzes; | vom Nennbetrag des Wertpapiers | 1,5 vH |
-| e) Verfahren nach dem Privatstiftungsgesetz; | 422 Euro |
-| f) Verfahren zur gerichtlichen Bestellung eines Schiedsrichters (§ 587 oder 591 ZPO), über die Ablehnung eines Schiedsrichters (§ 589 Abs. 3 ZPO) und über die Beendigung des Amtes eines Schiedsrichters (§ 590 ZPO) 1. vor dem Gerichtshof erster Instanz 2. vor dem Obersten Gerichtshof | 422 Euro 2 112 Euro |
+| e) Verfahren nach dem Privatstiftungsgesetz; | 443 Euro |
+| f) Verfahren zur gerichtlichen Bestellung eines Schiedsrichters (§ 587 oder 591 ZPO), über die Ablehnung eines Schiedsrichters (§ 589 Abs. 3 ZPO) und über die Beendigung des Amtes eines Schiedsrichters (§ 590 ZPO) 1. vor dem Gerichtshof erster Instanz 2. vor dem Obersten Gerichtshof | 443 Euro 2 218 Euro |
 | (Anm.: lit. g aufgehoben durch BGBl. I Nr. 19/2015) |
 | h) in Verfahren nach dem § 104a AußStrG nach Ablauf von sechs Monaten ab Bestellung eines oder mehrerer Kinderbeistände: |
 | (Anm.: Z 1 aufgehoben durch BGBl. I Nr. 19/2015) |
-| 2. für jede weiteren begonnenen zwölf Monate Verfahrensdauer | 276 Euro je Partei |
+| 2. für jede weiteren begonnenen zwölf Monate Verfahrensdauer | 290 Euro je Partei |
 | i) in Verfahren nach dem § 106b AußStrG nach Ablauf der ersten fünf Monate ab Beauftragung der Familiengerichtshilfe als Besuchsmittler: |
 | (Anm.: Z 1 aufgehoben durch BGBl. I Nr. 19/2015) |
-| 2. für jede weiteren begonnenen drei Monate Verfahrensdauer bis zum Abschluss der Tätigkeit des Besuchsmittlers den Parteien gegenüber | 210 Euro je Partei |
-| j) sonstige Anträge in außerstreitigen Verfahren, ausgenommen Verfahren nach dem UbG, nach dem Tuberkulosegesetz, nach dem HeimAufG sowie Verfahren über die Sachwalterschaft, Verfahren über die Obsorge, die persönlichen Kontakte und über Anträge nach § 189 ABGB, Verfahren über die Abstammung oder Nichtabstammung nach §§ 82 ff AußStrG, Verfahren über die Annahme minderjähriger Wahlkinder an Kindesstatt und zur Anerkennung solcher ausländischen Entscheidungen sowie Verfahren über die Erklärung der Ehemündigkeit nach § 1 Abs. 2 EheG. | 256 Euro |
+| 2. für jede weiteren begonnenen drei Monate Verfahrensdauer bis zum Abschluss der Tätigkeit des Besuchsmittlers den Parteien gegenüber | 221 Euro je Partei |
+| j) sonstige Anträge in außerstreitigen Verfahren, ausgenommen Verfahren nach dem UbG, nach dem Tuberkulosegesetz, nach dem HeimAufG sowie Verfahren über die Sachwalterschaft, Verfahren über die Obsorge, die persönlichen Kontakte und über Anträge nach § 189 ABGB, Verfahren über die Abstammung oder Nichtabstammung nach §§ 82 ff AußStrG, Verfahren über die Annahme minderjähriger Wahlkinder an Kindesstatt und zur Anerkennung solcher ausländischen Entscheidungen sowie Verfahren über die Erklärung der Ehemündigkeit nach § 1 Abs. 2 EheG. | 269 Euro |
 **Anmerkungen**
 1. Neben den Pauschalgebühren nach den Tarifposten 12 und 12a sind – mit Ausnahme der in der Anmerkung 3 erwähnten Gebühr für die Vereinbarung nach § 55a Abs. 2 EheG sowie der in der Anmerkung 3b festgelegten Vergleichsgebühr und der in Anmerkung 2a zur Tarifpost 1 vorgesehenen Vergleichsgebühr – keine weiteren Gerichtsgebühren zu entrichten.
 2. Die Pauschalgebühr nach Tarifpost 12 lit. a Z 1 ist für einen Antrag nach § 98 EheG nicht zu entrichten, wenn dieser in einem Verfahren über die Scheidung einer Ehe nach § 55a EheG gestellt wird.
 2a. Wird der Antrag auf Scheidung der Ehe im Einvernehmen nach § 55a EheG während eines zwischen den Ehegatten anhängigen Rechtsstreits wegen Ehescheidung gestellt, so entfällt die Zahlungspflicht nach Tarifpost 12 lit. a Z 2, sofern zwischen der Einbringung der Scheidungsklage und jener des Scheidungsantrags nicht mehr als drei Jahre verstrichen sind.
-3. Für die Vereinbarung nach § 55a Abs. 2 EheG ist – unabhängig davon, ob sie dem Gericht unterbreitet oder vor Gericht geschlossen wurde – neben der Gebühr nach Tarifpost 12 lit. a Z 2 eine weitere Pauschalgebühr von 279 Euro zu entrichten. Ist Gegenstand der Vereinbarung die Übertragung des Eigentums an einer unbeweglichen Sache oder die Begründung sonstiger bücherlicher Rechte, so beträgt die Pauschalgebühr 418 Euro.
-3a. Verfahren über die Scheidung einer Ehe nach § 55a EheG und Vereinbarungen nach § 55a Abs. 2 EheG sind auf Antrag für diejenige Partei gebührenfrei, deren Vermögen den Wert von 4 414 Euro und deren jährliche Einkünfte 13 244 Euro nicht übersteigen.
+3. Für die Vereinbarung nach § 55a Abs. 2 EheG ist – unabhängig davon, ob sie dem Gericht unterbreitet oder vor Gericht geschlossen wurde – neben der Gebühr nach Tarifpost 12 lit. a Z 2 eine weitere Pauschalgebühr von 293 Euro zu entrichten. Ist Gegenstand der Vereinbarung die Übertragung des Eigentums an einer unbeweglichen Sache oder die Begründung sonstiger bücherlicher Rechte, so beträgt die Pauschalgebühr 439 Euro.
+3a. Verfahren über die Scheidung einer Ehe nach § 55a EheG und Vereinbarungen nach § 55a Abs. 2 EheG sind auf Antrag für diejenige Partei gebührenfrei, deren Vermögen den Wert von 4 637 Euro und deren jährliche Einkünfte 13 912 Euro nicht übersteigen.
 3b. Für sonstige Vereinbarungen in einem außerstreitigen Verfahren, deren Gegenstand bei selbständiger Geltendmachung einem anderen außerstreitigen Verfahren zuzuordnen wäre, ist zusätzlich die für das andere außerstreitige Verfahren vorgesehene Pauschal- oder gegebenenfalls Vergleichsgebühr zu entrichten; die für das Außerstreitverfahren, in dem die Vereinbarung geschlossen wurde, entrichtete oder zu entrichtende Pauschalgebühr ist dabei nicht einzurechnen. Dies gilt sinngemäß auch, wenn die Vereinbarung in einem streitigen Verfahren oder als prätorischer Vergleich geschlossen wird.
-4. Wird eine der in Tarifpost 12 lit. d angeführten Amtshandlungen nicht bis zum Ende durchgeführt, so ist eine Gebühr von 128 Euro zu entrichten.
+4. Wird eine der in Tarifpost 12 lit. d angeführten Amtshandlungen nicht bis zum Ende durchgeführt, so ist eine Gebühr von 134 Euro zu entrichten.
 5. Mit der Pauschalgebühr nach Tarifpost 12 lit. e sind Eintragungsgebühren nach Tarifpost 10 nicht abgegolten.
-6. Wird in den in der Tarifpost 12 lit. d Z 2 bis 4 genannten Verfahren ein Rekurs gegen die Entscheidung über den Gegenstand des Verfahrens erhoben, so erhöht sich die Gebühr um einen Promillepunkt auf 1,6 vH; wird gegen die Rekursentscheidung ein Revisionsrekurs erhoben, erhöht sich die Gebühr um zwei Promillepunkte auf 1,7 vH. Wird kein Entschädigungs- oder Ersatzbetrag rechtkräftig ermittelt oder verglichen, so ist die Gebühr nach Anmerkung 4 zu entrichten; diese erhöht sich nach Rekurserhebung auf 140 Euro und nach Revisionsrekurserhebung auf 170 Euro.
+6. Wird in den in der Tarifpost 12 lit. d Z 2 bis 4 genannten Verfahren ein Rekurs gegen die Entscheidung über den Gegenstand des Verfahrens erhoben, so erhöht sich die Gebühr um einen Promillepunkt auf 1,6 vH; wird gegen die Rekursentscheidung ein Revisionsrekurs erhoben, erhöht sich die Gebühr um zwei Promillepunkte auf 1,7 vH. Wird kein Entschädigungs- oder Ersatzbetrag rechtkräftig ermittelt oder verglichen, so ist die Gebühr nach Anmerkung 4 zu entrichten; diese erhöht sich nach Rekurserhebung auf 147 Euro und nach Revisionsrekurserhebung auf 179 Euro.
 (Anm.: Z 7 aufgehoben durch BGBl. I Nr. 19/2015)
 8. Die Pflicht zur Entrichtung der Pauschalgebühr nach Tarifpost 12 lit. h wird dadurch nicht berührt, dass die Entscheidung über die Bestellung des Kinderbeistands mit einem Rechtsmittel angefochten ist. Wird die Bestellung eines Kinderbeistands aufgrund eines Rechtsmittels aufgehoben oder stellt sich heraus, dass die Tätigkeit der Familiengerichtshilfe als Besuchsmittler früher geendet hat, so ist die zuviel entrichtete Gebühr rückzuerstatten.
 (Anm.: Z 9 aufgehoben durch BGBl. I Nr. 19/2015)
@@ -850,11 +850,11 @@ Zu Z IV:
 **V. Strafverfahren auf Grund von Privatanklagen**
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 13 | Eingabengebühren und Fortsetzungsgebühren: |
-| a) | Anträge des Privatanklägers auf Einleitung oder Fortsetzung des Strafverfahrens | 256 Euro |
-| b) | 1. Berufungen gegen Urteile der Gerichtshöfe, soweit sie nicht mit einer Nichtigkeitsbeschwerde verbunden sind, und Berufungen gegen Urteile der Bezirksgerichte | 514 Euro |
-| 2. Nichtigkeitsbeschwerden; | 769 Euro |
-| c) | sonstige Anträge nach dem Mediengesetz | 78 Euro |
-| d) | für das Rechtsmittelverfahren gegen Entscheidungen nach lit. c | 156 Euro |
+| a) | Anträge des Privatanklägers auf Einleitung oder Fortsetzung des Strafverfahrens | 269 Euro |
+| b) | 1. Berufungen gegen Urteile der Gerichtshöfe, soweit sie nicht mit einer Nichtigkeitsbeschwerde verbunden sind, und Berufungen gegen Urteile der Bezirksgerichte | 540 Euro |
+| 2. Nichtigkeitsbeschwerden; | 808 Euro |
+| c) | sonstige Anträge nach dem Mediengesetz | 82 Euro |
+| d) | für das Rechtsmittelverfahren gegen Entscheidungen nach lit. c | 164 Euro |
 **Anmerkungen**
 (Anm.: Z 1 bis 3 aufgehoben durch BGBl. I Nr. 156/2015)
 4. Die Eingabengebühr nach Tarifpost 13 lit. b Z 1 ist in gleicher Höhe auch für Berufungsanmeldungen zu entrichten; in diesen Fällen entfällt eine Gebührenpflicht für die Einbringung der Berufungsausführung.
@@ -862,15 +862,15 @@ Zu Z IV:
 **Va. Rechtsmittel gegen Entscheidungen von Verwaltungsbehörden**
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 13a | a. Pauschalgebühren für folgende Rechtsmittelverfahren gegen Entscheidungen des Patentamts: |
-| 1. Rekursverfahren gegen Beschlüsse der Technischen Abteilung und der Rechtsabteilung des Patentamts i. im einseitigen Verfahren ii. in mehrseitigen Verfahren | 355 Euro 505 Euro |
-| 2. Revisionsrekursverfahren gegen Entscheidungen des Oberlandesgerichts Wien in den Verfahren nach Z 1 | 680 Euro |
-| 3. Berufungsverfahren gegen Entscheidungen der Nichtigkeitsabteilung des Patentamts | 680 Euro |
-| 4. Revisionsverfahren und Rekursverfahren im Sinne des § 519 Z 2 ZPO gegen Entscheidungen des Oberlandesgerichts in den Verfahren nach Z 3 | 1.000 Euro |
-| 5. Rekursverfahren gegen Beschlüsse der Nichtigkeitsabteilung des Patentamts | 380 Euro |
-| 6. Revisionsrekursverfahren gegen Entscheidungen des Oberlandesgerichts Wien in den Verfahren nach Z 5 | 510 Euro |
-| b. Pauschalgebühren für Berufungen gegen Entscheidungen des Ausschusses der Rechtsanwaltskammer gemäß § 5a, § 30 Abs. 4 und § 34 Abs. 3 RAO | 500 Euro |
-| c. Pauschalgebühren für Berufungen gegen Entscheidungen der Notariatskammer gemäß § 117a Abs. 4 und § 118a Abs. 3 NO | 350 Euro |
-| d. Pauschalgebühren für Rekurse gegen Bescheide der Übernahmekommission gemäß § 30a ÜbG | 16 000 Euro |
+| 1. Rekursverfahren gegen Beschlüsse der Technischen Abteilung und der Rechtsabteilung des Patentamts i. im einseitigen Verfahren ii. in mehrseitigen Verfahren | 392 Euro 557 Euro |
+| 2. Revisionsrekursverfahren gegen Entscheidungen des Oberlandesgerichts Wien in den Verfahren nach Z 1 | 750 Euro |
+| 3. Berufungsverfahren gegen Entscheidungen der Nichtigkeitsabteilung des Patentamts | 750 Euro |
+| 4. Revisionsverfahren und Rekursverfahren im Sinne des § 519 Z 2 ZPO gegen Entscheidungen des Oberlandesgerichts in den Verfahren nach Z 3 | 1 104 Euro |
+| 5. Rekursverfahren gegen Beschlüsse der Nichtigkeitsabteilung des Patentamts | 419 Euro |
+| 6. Revisionsrekursverfahren gegen Entscheidungen des Oberlandesgerichts Wien in den Verfahren nach Z 5 | 563 Euro |
+| b. Pauschalgebühren für Berufungen gegen Entscheidungen des Ausschusses der Rechtsanwaltskammer gemäß § 5a, § 30 Abs. 4 und § 34 Abs. 3 RAO | 552 Euro |
+| c. Pauschalgebühren für Berufungen gegen Entscheidungen der Notariatskammer gemäß § 117a Abs. 4 und § 118a Abs. 3 NO | 386 Euro |
+| d. Pauschalgebühren für Rekurse gegen Bescheide der Übernahmekommission gemäß § 30a ÜbG | 17 657 Euro |
 **Anmerkungen**
 1. Der Gebührenpflicht nach der Tarifpost 13a lit. d unterliegen nur Rechtsmittel gegen Entscheidungen über den Gegenstand des Verfahrens, nicht gegen Zwischenentscheidungen und Entscheidungen in Zwischenverfahren.
 (Anm.: Z 2 und 3 aufgehoben durch BGBl. I Nr. 156/2015)
@@ -878,33 +878,33 @@ Zu Z IV:
 **VI. Justizverwaltung**
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 14 | Pauschalgebühren: |
-| 1. für das Zeugnis über das in Österreich geltende Recht (§ 186 Abs. 2 AußStrG), | 56 Euro |
-| 2. für Zwischenbeglaubigungen von Urkunden für den Auslandsverkehr, | 13,70 Euro |
-| 3. für Anträge um Eintragung in die Gerichtssachverständigen- und Gerichtsdolmetscherliste oder um Rezertifizierung (§§ 4, 6 SDG) ... | 56 Euro |
-| 3a. für die Zusatzeintragung in die Gerichtssachverständigen- und Gerichtsdolmetscherliste gemäß § 3a Abs. 5 SDG im ersten Kalenderjahr | 192 Euro |
-| in jedem weiteren Kalenderjahr | 39 Euro |
+| 1. für das Zeugnis über das in Österreich geltende Recht (§ 186 Abs. 2 AußStrG), | 59 Euro |
+| 2. für Zwischenbeglaubigungen von Urkunden für den Auslandsverkehr, | 14,40 Euro |
+| 3. für Anträge um Eintragung in die Gerichtssachverständigen- und Gerichtsdolmetscherliste oder um Rezertifizierung (§§ 4, 6 SDG) ... | 59 Euro |
+| 3a. für die Zusatzeintragung in die Gerichtssachverständigen- und Gerichtsdolmetscherliste gemäß § 3a Abs. 5 SDG im ersten Kalenderjahr | 202 Euro |
+| in jedem weiteren Kalenderjahr | 41 Euro |
 | (Anm.: Z 4 aufgehoben durch BGBl. I Nr. 1/2013) |
 | (Anm.: Z 5 aufgehoben durch BGBl. I Nr. 59/2005) |
-| 6. für die Bekanntmachung der freiwilligen Feilbietung einer Liegenschaft, eines Superädifikats oder Baurechts (§§ 87a, 87b und 87e NO) in der Ediktsdatei | 117 Euro |
+| 6. für die Bekanntmachung der freiwilligen Feilbietung einer Liegenschaft, eines Superädifikats oder Baurechts (§§ 87a, 87b und 87e NO) in der Ediktsdatei | 123 Euro |
 | 7. für Veröffentlichungen in der Insolvenzverwalterliste (§ 269 Abs. 2 IO) oder Zwangsverwalterliste (§ 107a EO) |
-| a) für die Eintragung während des ersten Kalenderjahres ……… | 192 Euro |
-| b) für jede Verlängerung der Eintragung um ein Kalenderjahr … | 39 Euro |
-| 8. für Anträge auf Eintragung in die Liste der Mediatoren (§§ 8 und 11 Abs. 1 des Zivilrechts-Mediations-Gesetzes), sowie für Anträge auf Aufrechterhaltung dieser Eintragung (§ 13 Abs. 2 des Zivilrechts-Mediations-Gesetzes) | 308 Euro |
+| a) für die Eintragung während des ersten Kalenderjahres ……… | 202 Euro |
+| b) für jede Verlängerung der Eintragung um ein Kalenderjahr … | 41 Euro |
+| 8. für Anträge auf Eintragung in die Liste der Mediatoren (§§ 8 und 11 Abs. 1 des Zivilrechts-Mediations-Gesetzes), sowie für Anträge auf Aufrechterhaltung dieser Eintragung (§ 13 Abs. 2 des Zivilrechts-Mediations-Gesetzes) | 324 Euro |
 | 9. für Anträge auf Eintragung in die Liste der Ausbildungseinrichtungen und Lehrgänge für Mediation in Zivilrechtssachen (§ 24 Abs. 1 des Zivilrechts-Mediations-Gesetzes) |
-| a) von Ausbildungseinrichtungen | 1 231 Euro |
-| b) von Lehrgängen | 616 Euro |
-| 10. für Anträge auf Aufrechterhaltung der Eintragung in die Liste der Ausbildungseinrichtungen und Lehrgänge für Mediation in Zivilrechtssachen (§ 25 Abs. 1 des Zivilrechts-Mediations-Gesetzes) | 1 231 Euro |
-| 11. für Anträge auf Erteilung einer Registerauskunft für einen Verband (§ 2 Abs. 1 Verbandsverantwortlichkeitsgesetz) über strafgerichtliche Verurteilungen und Strafverfahren (§ 89m Abs. 1 Z 1 und 2 GOG) | je angefragtem Rechtsträger 56 Euro |
+| a) von Ausbildungseinrichtungen | 1 293 Euro |
+| b) von Lehrgängen | 647 Euro |
+| 10. für Anträge auf Aufrechterhaltung der Eintragung in die Liste der Ausbildungseinrichtungen und Lehrgänge für Mediation in Zivilrechtssachen (§ 25 Abs. 1 des Zivilrechts-Mediations-Gesetzes) | 1 293 Euro |
+| 11. für Anträge auf Erteilung einer Registerauskunft für einen Verband (§ 2 Abs. 1 Verbandsverantwortlichkeitsgesetz) über strafgerichtliche Verurteilungen und Strafverfahren (§ 89m Abs. 1 Z 1 und 2 GOG) | je angefragtem Rechtsträger 59 Euro |
 | 12. für gesellschafts- und firmenbuchrechtliche Veröffentlichungen, die ein Rechtsträger aufgrund gesetzlicher Ermächtigung in der Ediktsdatei selbst vornimmt | 117 Euro pro Kalenderjahr |
-| 13. für Eingaben zur Ersteintragung von Lobbying-Unternehmen in das Lobbying-und Interessenvertretungs-Register Abteilung A1 | 630 Euro |
-| 14. für Eingaben zur Ersteintragung von Unternehmen in das Lobbying- und Interessenvertretungs-Register Abteilung B | 210 Euro |
-| 15. für Eingaben zur Ersteintragung in das Lobbying- und Interessenvertretungs-Register Abteilung C und D | 105 Euro |
-| 16. für die elektronische Einsicht in die Geschäftsregister der Verfahrensautomation Justiz je abgefragtem Geschäftsfall | 21 Cent |
+| 13. für Eingaben zur Ersteintragung von Lobbying-Unternehmen in das Lobbying-und Interessenvertretungs-Register Abteilung A1 | 662 Euro |
+| 14. für Eingaben zur Ersteintragung von Unternehmen in das Lobbying- und Interessenvertretungs-Register Abteilung B | 221 Euro |
+| 15. für Eingaben zur Ersteintragung in das Lobbying- und Interessenvertretungs-Register Abteilung C und D | 110 Euro |
+| 16. für die elektronische Einsicht in die Geschäftsregister der Verfahrensautomation Justiz je abgefragtem Geschäftsfall | 22 Cent |
 **Anmerkungen**
 1. Die in der Tarifpost 14 Z 2 und 11 angeführten Amtshandlungen werden erst vorgenommen, wenn die Gebühr hierfür beigebracht oder die Ermächtigung zum Gebühreneinzug erteilt ist.
 2. Die Gebühr nach Tarifpost 14 Z 2 ist nur einmal zu entrichten, auch wenn eine weitere Beglaubigung durch eine vorgesetzte Behörde erforderlich ist.
 2a. Die Gebühr nach Tarifpost 14 Z 6 ist für jede Bekanntmachung der Feilbietung einer Liegenschaft oder eines Teiles hiervon (bestimmt mit der Einlagezahl eines Grundbuchs oder der Nummer eines Grundstücks oder Wohnungseigentumsobjekts unter Angabe der Einlagezahl eines Grundbuchs), eines Superädifikats oder Baurechts auf einer Liegenschaft gesondert zu entrichten; sie ist für jede Feilbietung nur einmal zu entrichten, auch wenn der Inhalt der Veröffentlichung in der Folge ergänzt oder geändert wird.
-3. Wird mehr als eine Ausfertigung der Registerauskunft nach Tarifpost 14 Z 11 begehrt, so ist vom Antragsteller für jede weitere Ausfertigung eine Pauschalgebühr in Höhe von 2,21 Euro zu entrichten.
+3. Wird mehr als eine Ausfertigung der Registerauskunft nach Tarifpost 14 Z 11 begehrt, so ist vom Antragsteller für jede weitere Ausfertigung eine Pauschalgebühr in Höhe von 2,32 Euro zu entrichten.
 4. Für Rechtsmittel gegen Entscheidungen in Justizverwaltungsangelegenheiten ist keine Gebühr zu entrichten.
 5. Neben den Gebühren nach Tarifpost 14 sind keine weiteren Justizverwaltungsgebühren zu entrichten.
 6. Die Gebühr nach Tarifpost 14 Z 12 ist für die erste Veröffentlichung eines Rechtsträgers im Kalenderjahr zu entrichten. Bei jeder weiteren Veröffentlichung hat der Rechtsträger darauf hinzuweisen, dass in diesem Kalenderjahr bereits eine Veröffentlichung vorgenommen und dafür die Gebühr entrichtet wurde, und dabei die für die Zuordnung dieser Zahlung maßgeblichen Angaben anzuführen.
@@ -913,8 +913,8 @@ Zu Z IV:
 **VII. Gemeinsame Bestimmungen zu I bis VI**
 | Tarifpost | Gegenstand | Maßstab für die Gebührenbemessung | Höhe der Gebühren |
 | 15 | Pauschalgebühren |
-| a) für Abschriften (Kopien, Ablichtungen, Ausdrucke) aus der Urkundensammlung des Grund- oder Firmenbuchs, die einer Partei ausgestellt werden, | für jede angefangene Seite der Abschrift | 1,16 Euro |
-| b) für sonstige Amtsbestätigungen (Zeugnisse), die einer Partei ausgestellt werden. | für jede angefangene Seite | 3,57 Euro |
+| a) für Abschriften (Kopien, Ablichtungen, Ausdrucke) aus der Urkundensammlung des Grund- oder Firmenbuchs, die einer Partei ausgestellt werden, | für jede angefangene Seite der Abschrift | 1,22 Euro |
+| b) für sonstige Amtsbestätigungen (Zeugnisse), die einer Partei ausgestellt werden. | für jede angefangene Seite | 3,75 Euro |
 **Anmerkungen**
 1. Beglaubigungen nach § 190 AußStrG sind als Amtsbestätigungen anzusehen.
 2. Abschriften aus dem Hauptbuch und den Hilfsverzeichnissen des Grundbuchs sowie Auszüge aus dem Hinterlegungsmassebuch unterliegen der Gebühr nach Tarifpost 9 lit. d. Abschriften aus dem Hauptbuch des Firmenbuchs sowie Abschriften aus dem Schiffsregister unterliegen der Gebühr nach Tarifpost 10 Z III.
@@ -928,9 +928,9 @@ Zu Z IV:
 - g) Amtsbestätigungen, die in Pflegschafts- und Sachwalterschaftssachen sowie in Verlassenschaftssachen, in denen von Amts wegen keine Verlassenschaftsabhandlung stattfindet, ausgestellt werden.
 4. Für gerichtlich beglaubigte oder nicht beglaubigte Abschriften, die für einen bestimmten Zweck gebührenfrei erteilt werden, sind die Gebühren nachträglich zu entrichten, wenn die Abschrift zu einem anderen Zweck verwendet wird. Die Befreiung und ihr Grund sind auf der Abschrift zu vermerken. Dies gilt sinngemäß für Auszüge aus den öffentlichen Büchern und Registern.
 5. Wenn in Grundbuchsachen eine Urkundenabschrift für die Urkundensammlung herzustellen ist, ohne daß die Partei die Gebühr beigebracht hat, ist im Falle einer von Amts wegen stattfindenden Eintragung sowie in den Fällen, in denen eine Eintragung bei mehreren Grundbuchsgerichten erbeten wird (§ 90 letzter Satz GBG 1955) das Doppelte, wenn aber die Abschrift nur aus Anlaß des Einbindens der Urkundensammlung hergestellt werden muß, das Einfache der Gebühr nach Tarifpost 15 zu entrichten.
-6. Für unbeglaubigte Aktenabschriften oder ablichtungen und sonstige Kopien sowie Ausdrucke ist eine Gebühr in Höhe von 63 Cent für jede Seite zu entrichten, werden sie von der Partei unter Inanspruchnahme gerichtlicher Infrastruktur zur Herstellung solcher Abschriften, Ablichtungen, Kopien oder Ausdrucke selbst angefertigt, eine Gebühr in Höhe von 32 Cent für jede Seite. Dies gilt für die einer Partei ausgestellte Kopie einer elektronischen Datei – unter der Voraussetzung, dass die Datei nicht auf Betreiben der Partei erstellt wurde – mit der Maßgabe, dass die Datei einer Seite gleichzuhalten ist.
-6a. Für Ausdrucke aus der Ediktsdatei, die im Weg der automationsunterstützten Datenverarbeitung bei Gericht hergestellt werden, betragen die Gerichtsgebühren 11,60 Euro.
-6b. Für die Ausstellung einer Apostille nach dem Bundesgesetz BGBl. Nr. 28/1968 ist eine Gebühr von 13,70 Euro zu entrichten.
+6. Für unbeglaubigte Aktenabschriften oder ablichtungen und sonstige Kopien sowie Ausdrucke ist eine Gebühr in Höhe von 66 Cent für jede Seite zu entrichten, werden sie von der Partei unter Inanspruchnahme gerichtlicher Infrastruktur zur Herstellung solcher Abschriften, Ablichtungen, Kopien oder Ausdrucke selbst angefertigt, eine Gebühr in Höhe von 34 Cent für jede Seite. Dies gilt für die einer Partei ausgestellte Kopie einer elektronischen Datei – unter der Voraussetzung, dass die Datei nicht auf Betreiben der Partei erstellt wurde – mit der Maßgabe, dass die Datei einer Seite gleichzuhalten ist.
+6a. Für Ausdrucke aus der Ediktsdatei, die im Weg der automationsunterstützten Datenverarbeitung bei Gericht hergestellt werden, betragen die Gerichtsgebühren 12,20 Euro.
+6b. Für die Ausstellung einer Apostille nach dem Bundesgesetz BGBl. Nr. 28/1968 ist eine Gebühr von 14,40 Euro zu entrichten.
 7. Sämtliche gebührenpflichtige Abschriften, Ausdrucke, Dateien und Vervielfältigungen sowie Amtsbestätigungen, Zeugnisse und Apostillen nach der Tarifpost 15 (einschließlich deren Anmerkungen) werden der Partei erst überlassen, wenn die Gebühr hierfür beigebracht oder die Ermächtigung zum Gebühreneinzug erteilt ist.
 (Anm.: Z 8 aufgehoben durch BGBl. I Nr. 112/2011)
 
