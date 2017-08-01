@@ -23,7 +23,7 @@ language_status: "official"
 (2) Die Gebühren sind entweder feste Gebühren oder Hundert(Tausend)satzgebühren. Als feste Gebühren gelten auch die mit einem bestimmten Betrag festgesetzten Pauschalgebühren. Die Gebühren für Abfragen aus öffentlichen Büchern, Urkundensammlungen sowie einsichtsfähigen Registern und anderen IT-Anwendungen aus dem Tarif sind so zu bemessen, dass sie wenigstens die laufenden Kosten sowie einen angemessenen Zuschlag zu den Wartungs-, Sicherungs- und Weiterentwicklungskosten decken.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40187972","since":"2017-01-18","amended_by":"BGBl. I Nr. 100/2016"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40195887","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Entstehung der Gebührenpflicht**
 § 2. Der Anspruch des Bundes auf die Gebühr wird, soweit im folgenden nichts anderes bestimmt wird, begründet:
@@ -55,10 +55,11 @@ language_status: "official"
 - 7b. hinsichtlich der in Tarifpost 14 Z 3a angeführten Pauschalgebühr für die Zusatzeintragung in die Gerichtssachverständigen- und Gerichtsdolmetscherliste gemäß § 3a Abs. 5 SDG mit der erstmaligen Inanspruchnahme der Eintragungsmöglichkeit und sodann mit dem Beginn des jeweils folgenden Kalenderjahres;
 - 7c. hinsichtlich der in den Tarifposten 14 Z 6 und 12 angeführten Pauschalgebühren für die Bekanntmachungen in der Ediktsdatei mit der Bekanntmachung;
 - 8. bei Abschriften (Kopien, Ablichtungen, Auszüge und Ausdrucke), Amtsbestätigungen (Zeugnissen) sowie bei Jahresabschlüssen und Schiffsregisterauszügen mit deren Bestellung, Veranlassung beziehungsweise Herstellung durch die Partei;
+- 8a. bei elektronischen Abfragen mit der Vornahme der Abfrage;
 - 9. bei allen sonstigen Amtshandlungen und Verfahren mit deren Beginn.
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR40177048","since":"2016-01-01","amended_by":"BGBl. I Nr. 156/2015"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR40195888","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Pauschalgebühren**
 § 3. (1) In zivilgerichtlichen Verfahren und Exekutionsverfahren ist die Pauschalgebühr nur einmal zu entrichten, gleichgültig, ob die Klage (der Exekutionsantrag) mehrere Anträge enthält oder ob sich die Eingabe auf mehrere Personen bezieht. Das gleiche gilt für alle anderen Eingaben und Schriften, sofern in der Folge nicht etwas anderes bestimmt ist.
@@ -66,7 +67,7 @@ language_status: "official"
 (3) Soweit im Folgenden nicht Anderes angeordnet ist, sind Pauschalgebühren
 - 1. in zivilgerichtlichen Verfahren (Tarifposten 1 bis 3),
 - 2. in Exekutionsverfahren (Tarifpost 4),
-- 3. in Verfahren über Einwendungen gegen Exekutionstitel in Unterhalts- und Unterhaltsvorschusssachen sowie in Rechtsmittelverfahren bei Pflegschafts- und Unterhaltssachen (Tarifpost 7 Z I lit. d, Z II und Z III),
+- 3. in Verfahren über Einwendungen gegen Exekutionstitel in Unterhalts- und Unterhaltsvorschusssachen sowie in Rechtsmittelverfahren bei Insolvenz-, Pflegschafts- und Unterhaltssachen (Tarifposten 5 Z II und III, 6 Z II und III sowie 7 Z I lit. d, Z II und Z III),
 - 4. in sonstigen Geschäften des außerstreitigen Verfahrens sowie in solchen Rechtsmittelverfahren (Tarifposten 12 und 12a),
 - 5. in Strafverfahren auf Grund von Privatanklagen (Tarifpost 13) und
 - 6. in Rechtsmittelverfahren gegen Entscheidungen von Verwaltungsbehörden (Tarifpost 13a)
@@ -248,7 +249,7 @@ bei prätorischen Vergleichen (§ 433 ZPO) und Vereinbarungen nach § 55a Abs. 2
 § 20. In den Fällen des § 70 ZPO sowie bei persönlicher Gebührenfreiheit aus anderen Gründen (§ 10) ist der Gegner zur Zahlung der Gerichtsgebühren, die die gebührenbefreite Partei zu entrichten gehabt hätte, verpflichtet, soweit ihm die Kosten des Rechtsstreites auferlegt sind oder soweit er die Kosten durch Vergleich übernommen hat. Im Zweifel ist die Hälfte der Gebühr einzuheben.
 
 ## Art. 1 § 21
-<!-- {"label":"Art. 1 § 21","id":"NOR40177052","since":"2016-01-01","amended_by":"BGBl. I Nr. 156/2015"} -->
+<!-- {"label":"Art. 1 § 21","id":"NOR40193548","since":"2017-08-01","amended_by":"BGBl. II Nr. 152/2017"} -->
 
 **b) Im Exekutionsverfahren**
 § 21. (1) Im Exekutionsverfahren ist der Verpflichtete zur Zahlung der Gerichtsgebühren, die die gebührenbefreite Partei zu entrichten gehabt hätte, auf jeden Fall verpflichtet, soweit nicht der Antrag des betreibenden Gläubigers abgewiesen wird oder soweit nicht nach § 75 EO die Gebühren dem Gläubiger zur Last fallen.
@@ -294,7 +295,7 @@ die Zahlenden sind berechtigt, von Erben, Vermächtnisnehmern und Pflichtteilsbe
 (6) Schreitet im Fall des § 57a Abs. 4 GBG 1955 ein Treuhänder ein, so ist für die Eintragungsgebühr auf Grund seines Antrags nur der von ihm vertretene Antragsteller zahlungspflichtig.
 
 ## Art. 1 § 26
-<!-- {"label":"Art. 1 § 26","id":"NOR40167908","since":"2015-01-01","amended_by":"BGBl. I Nr. 19/2015"} -->
+<!-- {"label":"Art. 1 § 26","id":"NOR40193549","since":"2017-08-01","amended_by":"BGBl. II Nr. 152/2017"} -->
 
 **Wertberechnung für die Eintragungsgebühr**
 § 26. (1) Die Eintragungsgebühr ist bei der Eintragung des Eigentumsrechts und des Baurechts – ausgenommen in den Fällen der Vormerkung – sowie bei der Anmerkung der Rechtfertigung der Vormerkung zum Erwerb des Eigentums und des Baurechts vom Wert des jeweils einzutragenden Rechts zu berechnen. Der Wert wird durch den Preis bestimmt, der im gewöhnlichen Geschäftsverkehr bei einer Veräußerung üblicherweise zu erzielen wäre.
@@ -378,7 +379,7 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 (Anm.: Abs. 3, 3a und Abs. 4 aufgehoben durch BGBl. I Nr. 19/2015)
 
 ## Art. 1 § 31
-<!-- {"label":"Art. 1 § 31","id":"NOR40163898","since":"2014-08-12","amended_by":"BGBl. I Nr. 69/2014"} -->
+<!-- {"label":"Art. 1 § 31","id":"NOR40193550","since":"2017-08-01","amended_by":"BGBl. II Nr. 152/2017"} -->
 
 **E. FEHLBETRÄGE UND HAFTUNG**
 § 31. (1) Wird der Anspruch des Bundes auf eine Gebühr mit der Überreichung der Eingabe (§ 2 Z 1 lit. a bis c, e, h, j, Z 2 und 7) begründet und ist die Gebühr nicht oder nicht vollständig beigebracht worden oder ist eine Einziehung von Gerichts- oder Justizverwaltungsgebühren (§ 4 Abs. 3 bis 5) erfolglos geblieben, so ist von den zur Zahlung verpflichteten Personen neben der fehlenden Gebühr ein Mehrbetrag von 21 Euro zu erheben.
@@ -395,7 +396,7 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren – zusätzlich zu den Änderungen nach Abs. 1 – jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40195872","since":"2017-07-01","amended_by":"BGBl. I Nr. 122/2017"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40195873","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes.
@@ -974,7 +975,7 @@ Mit diesem Bundesgesetz wird die Richtlinie 2012/17/EU zur Änderung der Richtli
 § 1. Verordnungen zur Vollziehung dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Gleiches gilt für Richtlinien und sonstige organisatorische und technische Maßnahmen zur Vorbereitung der zeitgerechten Umsetzung dieses Bundesgesetzes. Die Verordnungen und Richtlinien dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Wirksamkeit gesetzt werden.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40195863","since":"2017-07-27","amended_by":"BGBl. I Nr. 109/2017"} -->
+<!-- {"label":"Art. 6","id":"NOR40195889","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **ARTIKEL VI**
 **In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen**
@@ -1069,7 +1070,9 @@ Mit diesem Bundesgesetz wird die Richtlinie 2012/17/EU zur Änderung der Richtli
 - 63. § 2 Z 1 lit. c sowie die Tarifposten 1 bis 3 in der Fassung der Exekutionsordnungs-Novelle 2016, BGBl. I Nr. 100/2016 treten mit 18. Jänner 2017 in Kraft. § 31a ist auf die mit der Exekutionsordnungs-Novelle 2016, BGBl. I Nr. 100/2016, neu geschaffenen oder geänderten Gebührentatbestände mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung die für Mai 2013 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2000 ist.
 - 64. Die Tarifpost 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2017 tritt mit 1. Juli 2017 in Kraft und ist auf Fälle anzuwenden, in denen der Gebühren auslösende Sachverhalt nach dem 30. Juni 2017 abschließend verwirklicht wird.
 - 65. Die Tarifpost 7 Z I lit. c Z 1 und 2, die Anmerkung 8 zur Tarifpost 7, die Tarifpost 10 Z I lit. c Z 13, Tarifpost 12 lit. j und die Anmerkung 3 lit. g zur Tarifpost 15 in der Fassung des 2. Erwachsenenschutz-Gesetzes, BGBl. I Nr. 59/2017 (2. ErwSchG), treten mit 1. Juli 2018 in Kraft und sind auf Sachverhalte anzuwenden, in denen sich die Gebührenpflicht nach dem 30. Juni 2018 verwirklicht. Tarifpost 11 lit. d tritt mit Ablauf des 30. Juni 2018 außer Kraft, ist aber auf Sachverhalte weiterhin anzuwenden, in denen die Gebührenpflicht vor dem 1. Juli 2018 verwirklicht wurde.
-(Anm.: Z 66 wurde nicht vergeben)
+- 66. In der Fassung des Insolvenzrechtsänderungsgesetzes 2017, BGBl. I Nr. 122/2017, treten in Kraft:
+  - a) Tarifpost 5 mit 26. Juni 2017;
+  - b) Tarifpost 14 mit 1. Jänner 2018. § 31a ist auf Tarifpost 14 Z 17 mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung dieses Gebührenbetrags die für März 2017 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex ist.
 - 67. § 26b Abs. 2, Tarifposten 9 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2017, treten mit 1. Juni 2017 in Kraft. Sie sind auf Fälle anzuwenden, in denen der Gebühren auslösende Sachverhalt nach dem 31. Mai 2017 verwirklicht wurde; auf Fälle, in denen der Gebühren auslösende Sachverhalt vor dem 1. Juni 2017 verwirklicht wurde, ist die bisherige Rechtlage weiterhin anzuwenden. § 31a ist auf die mit dem Bundesgesetz BGBl. I Nr. 60/2017 neu geschaffenen oder geänderten Gebührentatbestände mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung jeweils die für Mai 2013 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2000 ist.
 
 ## Art. 7
