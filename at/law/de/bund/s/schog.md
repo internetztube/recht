@@ -1205,7 +1205,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (3) Die Anzahl der Klassen an öffentlichen Hauptschulen und an privaten Hauptschulen mit Öffentlichkeitsrecht, die als Neue Mittelschule geführt werden, darf ab den Schuljahren 2012/13 660 zusätzliche erste Klassen, 2013/2014 496 zusätzliche erste Klassen und 2014/15 314 zusätzliche erste Klassen im Bundesgebiet nicht überschreiten. Im Schuljahr 2015/16 ist die Neue Mittelschule an den restlichen ersten Klassen der Hauptschule zu führen, sodass mit Beginn des Schuljahres 2018/19 die Hauptschule durch die Neue Mittelschule ersetzt wird.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40182191","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 131","id":"NOR40196267","since":"2017-08-02","amended_by":"BGBl. I Nr. 129/2017"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 131. (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1345,6 +1345,7 @@ Verordnungen auf Grund der in Z 1, 2, 3, 5 und 6 genannten Bestimmungen können 
 - 4. § 10 Abs. 2 lit. a, § 16 Abs. 1 Z 1 und § 39 Abs. 1 treten mit 1. September 2021 in Kraft;
 - 5. (Grundsatzbestimmung) § 8e Abs. 5 und 6, § 11 Abs. 5, § 12 Abs. 2 und 3 sowie § 13 Abs. 2a treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und hinsichtlich der §§ 8e Abs. 5 und 6 sowie 13 Abs. 2a mit 1. September 2016 und hinsichtlich der §§ 11 Abs. 5 sowie 12 Abs. 2 und 3 mit 1. September 2017 in Kraft zu setzen.
 Teil C des II. Hauptstückes (§§ 94 bis 109) tritt mit Ablauf des 31. August 2016 außer Kraft.
+(35) § 41 Abs. 2, § 69 Abs. 2 und § 133 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2017 treten mit 1. Oktober 2017 in Kraft.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR40136134","since":"2013-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
