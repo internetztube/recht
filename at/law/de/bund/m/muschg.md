@@ -197,11 +197,11 @@ language_status: "official"
 § 19. Mit dem Tag der ordnungsgemäßen Anmeldung eines Musters erlangt der Anmelder das Prioritätsrecht.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40070570","since":"2006-01-01","amended_by":"BGBl. I Nr. 131/2005"} -->
+<!-- {"label":"§ 20","id":"NOR40194894","since":"2017-08-02","amended_by":"BGBl. I Nr. 124/2017"} -->
 
 § 20. (1) Die auf Grund von zwischenstaatlichen Vereinbarungen oder des § 20a eingeräumten Prioritätsrechte sind ausdrücklich in Anspruch zu nehmen. Dabei sind der Tag der Anmeldung, deren Priorität in Anspruch genommen wird, und das Land, in dem diese Anmeldung bewirkt worden ist, anzugeben (Prioritätserklärung). Ferner ist das Aktenzeichen der Anmeldung anzuführen.
 (2) Die Prioritätserklärung ist innerhalb von zwei Monaten nach dem Einlangen der Anmeldung beim Patentamt abzugeben. Innerhalb dieser Frist kann die beanspruchte Priorität berichtigt werden.
-(3) Hängt die Aufrechterhaltung des Musterrechtes davon ab, ob die Priorität zu Recht beansprucht wurde, so ist das Prioritätsrecht nachzuweisen. Mit Verordnung des Präsidenten des Patentamtes ist zu bestimmen, welche Belege im Verfahren vor dem Patentamt und vor dem Obersten Patent- und Markensenat für diesen Nachweis (Prioritätsbelege) erforderlich und wann diese Belege vorzulegen sind.
+(3) Hängt die Aufrechterhaltung des Musterrechtes davon ab, ob die Priorität zu Recht beansprucht wurde, so ist das Prioritätsrecht nachzuweisen. Mit Verordnung des Präsidenten des Patentamtes ist zu bestimmen, welche Belege im Verfahren vor dem Patentamt und im Rechtsmittelverfahren für diesen Nachweis (Prioritätsbelege) erforderlich und wann diese Belege vorzulegen sind.
 (4) Wird die Prioritätserklärung nicht rechtzeitig abgegeben, werden die Prioritätsbelege nicht rechtzeitig vorgelegt oder wird das Aktenzeichen der Anmeldung, deren Priorität in Anspruch genommen wird, auf amtliche Aufforderung nicht fristgerecht bekanntgegeben, so bestimmt sich die Priorität nach dem Tag der Anmeldung im Inland.
 
 ## § 20a
@@ -216,13 +216,14 @@ language_status: "official"
 § 21. In das Musterregister sind außer den im § 18 Abs. 1 erwähnten Angaben das Ende des Musterschutzes, die Nichtigerklärung, die Übertragung von Musterrechten, Pfandrechte und sonstige dingliche Rechte an Musterrechten, Lizenzrechte, Vorbenützerrechte, Wiedereinsetzungen in den vorigen Stand, Feststellungsentscheidungen und Streitanmerkungen sowie Hinweise auf gemäß § 36 übermittelte Urteile einzutragen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12035468","since":"1991-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40194895","since":"2017-08-02","amended_by":"BGBl. I Nr. 124/2017"} -->
 
 § 22. (1) Dingliche Rechte an Musterrechten sowie das Musterrecht selbst im Fall seiner Übertragung (§ 10) werden mit der Eintragung in das Musterregister erworben.
-(2) Mit dem Antrag auf Eintragung ist die Urkunde, auf Grund der die Eintragung geschehen soll, in Urschrift oder in ordnungsgemäß beglaubigter Abschrift vorzulegen. Wenn die Urkunde keine öffentliche ist, muß sie mit der ordnungsgemäß beglaubigten Unterschrift des über sein Recht Verfügenden versehen sein.
-(3) Rechtsstreitigkeiten, die Musterrechte betreffen, sind auf Antrag im Musterregister einzutragen (Streitanmerkung).
-(4) Im übrigen sind § 43 Abs. 2, 3, 4, 5 und 7 (Eintragung in das Patentregister), § 44 (Belastungen) und § 45 Abs. 2 (Streitanmerkungen) des Patentgesetzes 1970, BGBl. Nr. 259, sinngemäß anzuwenden.
-(5) Auf die Übertragung des Rechtes aus der Anmeldung eines Musters sind der Abs. 2 sowie § 43 Abs. 5 und 7 des Patentgesetzes 1970 sinngemäß anzuwenden.
+(2) Mit dem Antrag auf Eintragung ist die Urkunde, auf Grund der die Eintragung geschehen soll, in Kopie vorzulegen. Wenn das Original der Urkunde keine öffentliche Urkunde ist, muss sie mit der beglaubigten Unterschrift des über sein Recht Verfügenden versehen sein. Im Fall der Übertragung des Musterrechts kann an Stelle der Urkunde auch eine übereinstimmende Erklärung der Parteien oder ihrer Vertreter zur Übertragung vorgelegt werden.
+(3) Der Antrag, die Urkunde und die Erklärungen unterliegen nach Form und Inhalt der Prüfung des Patentamts. Das Patentamt kann, wenn sich begründete Zweifel ergeben, Originale oder beglaubigte Kopien oder weitere Unterlagen verlangen.
+(4) Rechtsstreitigkeiten, die Musterrechte betreffen, sind auf Antrag im Musterregister einzutragen (Streitanmerkung).
+(5) Im Übrigen sind § 43 Abs. 2 bis 5 (Eintragung in das Patentregister), § 44 (Belastungen) und § 45 Abs. 2 (Streitanmerkungen) des Patentgesetzes 1970, BGBl. Nr. 259, sinngemäß anzuwenden.
+(6) Auf die Übertragung des Rechtes aus der Anmeldung eines Musters sind die Abs. 2 und 3 sowie § 43 Abs. 5 des Patentgesetzes 1970 sinngemäß anzuwenden.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40044461","since":"2003-08-27","amended_by":"BGBl. I Nr. 81/2003"} -->
@@ -476,7 +477,7 @@ language_status: "official"
 § 45a. Bei allen in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40152764","since":"2013-07-12","amended_by":"BGBl. I Nr. 126/2013"} -->
+<!-- {"label":"§ 46","id":"NOR40194896","since":"2017-08-02","amended_by":"BGBl. I Nr. 124/2017"} -->
 
 § 46. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1991 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
@@ -491,6 +492,7 @@ language_status: "official"
 (8) § 20 Abs. 2, § 25 Abs. 3, § 26 Abs. 2, die Überschrift des § 27, §§ 27, 28 Abs. 1 bis 7, § 30 Abs. 2, 4 und 5, § 32 Abs. 2, §§ 34, 35, die Überschrift des VIII. Abschnittes, die Überschrift des § 44c, §§ 44c, 44d, die Überschrift des § 45, §§ 45a und 47 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2004 treten mit Beginn des siebenten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft. Zugleich treten § 28 Abs. 5, der VI. Abschnitt und § 47 Z 3 in der bisher geltenden Fassung außer Kraft.
 (9) § 35 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 151/2005 tritt mit 1. Jänner 2006 in Kraft.
 (10) §§ 26, 27 Abs. 2, die Überschrift des § 29, § 29 Abs. 2, § 32 Abs. 1, 4 und 5, die Überschrift des VI. Hauptstücks, §§ 40 bis 43e samt Überschriften, § 44d Abs. 5 und § 47 Z 2 in der Fassung der Patent- und Markenrechts-Novelle 2014, BGBl. I Nr. 126/2013, treten mit 1. Jänner 2014 in Kraft. Zugleich treten § 28 samt Überschrift und § 30 in der bisher geltenden Fassung außer Kraft.
+(11) § 20 Abs. 3 und § 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2017 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 
 ## § 46a
 <!-- {"label":"§ 46a","id":"NOR40070572","since":"2005-11-19","amended_by":"BGBl. I Nr. 131/2005"} -->
