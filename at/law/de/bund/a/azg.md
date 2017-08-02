@@ -1036,7 +1036,7 @@ S. 415/1944.
 (4) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz ist auch mit der Vollziehung der Verordnung (EG) Nr. 561/2006 und der Verordnung (EU) Nr. 165/2014 betraut.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40192203","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 34","id":"NOR40196090","since":"2017-08-02","amended_by":"BGBl. I Nr. 127/2017"} -->
 
 **Inkrafttreten von Novellen**
 § 34. (1) § 11 in der Fassung des Bundesgesetzes BGBl. Nr. 473/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -1073,3 +1073,5 @@ S. 415/1944.
 (32) § 9 Abs. 2, § 13c Abs. 5 und 6, § 18 Abs. 1 Z 4, § 18a Abs. 2, § 18b, § 20 Abs. 1, § 23, § 28 Abs. 1 Z 3, Abs. 2 Z 1, 3 und 7, Abs. 6 und Abs. 8 sowie § 32 Z 8 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2016 treten mit 1. Jänner 2017 in Kraft.
 (33) § 19d Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2017 tritt mit 1. Juli 2017 in Kraft.
 (34) § 17c Abs. 1 in der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 40/2017, tritt mit 1. Juli 2017 in Kraft. § 24 samt Überschrift tritt mit Ablauf des 30. Juni 2017 außer Kraft.
+(35) § 11 Abs. 6, § 20 Abs. 2, § 28 Abs. 2 Z 6 sowie § 32c Abs. 8 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2017 treten mit 1. August 2017 in Kraft. Mit diesem Zeitpunkt tritt § 11 Abs. 7 außer Kraft.
+(36) § 9 Abs. 5 Z 4, die Überschrift zu § 19a, § 19a Abs. 1 bis 2d, Abs. 4 erster Satz, Abs. 5 erster Satz sowie Abs. 6 bis 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 127/2017 treten mit 1. Jänner 2018 in Kraft.
