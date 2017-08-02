@@ -11408,6 +11408,12 @@ Nach Vorliegen der Information nach Z 2 hat der Bundesminister für Arbeit, Sozi
 § 707a. (1) Die §§ 330b samt Überschrift und 669 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2017 treten mit 1. Jänner 2018 in Kraft.
 (2) (Verfassungsbestimmung) § 330a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2017 tritt mit 1. Jänner 2018 in Kraft. Ab diesem Zeitpunkt dürfen Ersatzansprüche nicht mehr geltend gemacht werden, laufende Verfahren sind einzustellen. Insoweit Landesgesetze dem entgegenstehen, treten die betreffenden Bestimmungen zu diesem Zeitpunkt außer Kraft. Nähere Bestimmungen über den Übergang zur neuen Rechtslage können bundesgesetzlich getroffen werden. Die Durchführungsverordnungen zu einem auf Grund dieser Bestimmung ergehenden Bundesgesetz sind vom Bund zu erlassen.
 
+## § 708
+<!-- {"label":"§ 708","id":"NOR40196133","since":"2017-08-02","amended_by":"BGBl. I Nr. 126/2017"} -->
+
+**Schlussbestimmung zu Art. 6 des Bundesgesetzes BGBl. I Nr. 126/2017**
+§ 708. Die §§ 120 Z 3 und 162 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2017 treten mit 1. Jänner 2018 in Kraft.
+
 ## § 710
 <!-- {"label":"§ 710","id":"NOR40195862","since":"2017-07-27","amended_by":"BGBl. I Nr. 105/2017"} -->
 
