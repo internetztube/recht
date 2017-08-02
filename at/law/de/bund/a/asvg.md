@@ -129,7 +129,7 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 39/1997)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40185113","since":"2017-01-01","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 5","id":"NOR40196103","since":"2017-08-02","amended_by":"BGBl. I Nr. 125/2017"} -->
 
 **Ausnahmen von der Vollversicherung.**
 § 5. (1) Von der Vollversicherung nach § 4 sind – unbeschadet einer nach § 7 oder nach § 8 eintretenden Teilversicherung – ausgenommen:
@@ -162,7 +162,7 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
   - a) sie nach § 8 Abs. 1 Z 2 lit. b in der Pensionsversicherung teilversichert sind,
   - b) ihre Ausbildung im Rahmen eines der Vollversicherung unterliegenden Dienstverhältnisses nach § 25 MABG durchgeführt wird oder
   - c) sie ihre Ausbildung zu einem Pflegeassistenzberuf (§ 82 GuKG) an einer Schule im Sinne des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, oder an einer Privatschule im Sinne des Privatschulgesetzes, BGBl. Nr. 244/1962, absolvieren.
-(2) Ein Beschäftigungsverhältnis gilt als geringfügig, wenn daraus im Kalendermonat kein höheres Entgelt als 405,98 € (Anm.: gemäß BGBl. II Nr. 391/2016 für das Kalenderjahr 2017: 425,70 €), vervielfacht mit den Aufwertungszahlen für die Jahre 2016 und 2017, gebührt. An die Stelle dieses Betrages tritt ab Beginn jedes Beitragsjahres (§ 242 Abs. 10) der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
+(2) Ein Beschäftigungsverhältnis gilt als geringfügig, wenn daraus im Kalendermonat kein höheres Entgelt als 425,70 € (Anm.: gemäß BGBl. II Nr. 339/2017 für 2018: 438,05 €) gebührt. An die Stelle dieses Betrages tritt ab Beginn jedes Beitragsjahres (§ 242 Abs. 10) der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
 (3) Kein geringfügiges Beschäftigungsverhältnis liegt vor, wenn
 - 1. das im Kalendermonat gebührende Entgelt den in Abs. 2 genannten Betrag nur deshalb nicht übersteigt, weil infolge Arbeitsmangels im Betrieb die sonst übliche Zahl von Arbeitsstunden nicht erreicht wird (Kurzarbeit) oder die für mindestens einen Monat oder auf unbestimmte Zeit vereinbarte Beschäftigung im Lauf des betreffenden Kalendermonates begonnen oder geendet hat oder unterbrochen wurde;
 - 2. es sich um eine Beschäftigung als HausbesorgerIn nach dem Hausbesorgergesetz, BGBl. Nr. 16/1970, handelt, außer während der Zeit eines Beschäftigungsverbotes nach den §§ 3 und 5 des Mutterschutzgesetzes 1979 (MSchG), BGBl. Nr. 221/1979, oder einer Karenz nach dem MSchG oder dem Väter-Karenzgesetz (VKG), BGBl. Nr. 651/1989, oder bei Anspruch auf Wochengeld.
@@ -840,7 +840,7 @@ Der Hauptverband hat die nach Z 1 betroffenen Dienstgeber mit der Information im
 (16) Die Aufgaben nach den Abs. 14 und 15 Z 1 und 2 hat der Hauptverband im übertragenen Wirkungsbereich nach den Weisungen des Bundesministers für Arbeit, Soziales und Konsumentenschutz zu vollziehen. Die Beratungen nach Abs. 15 letzter Satz erfolgen im eigenen Wirkungsbereich der jeweils in Betracht kommenden Interessenvertretung der Dienstgeber. Diese hat über ihre Beratungstätigkeit je Kalenderjahr bis zum 31. März des jeweiligen Folgejahres dem Bundesminister für Arbeit, Soziales und Konsumentenschutz zu berichten. Dieser Bericht hat auch eine Analyse der Ursachen zu enthalten und ist im Internet zu veröffentlichen.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR40190953","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 31a","id":"NOR40196104","since":"2017-08-02","amended_by":"BGBl. I Nr. 125/2017"} -->
 
 **4. Unterabschnitt**
 **Elektronisches Verwaltungssystem und Elektronische Gesundheitsakte**
@@ -865,6 +865,7 @@ Der durch die Verwendung von Bestandteilen des ELSY für diese Zwecke entstehend
 (5) Für Zwecke der medizinischen Versorgung des Karteninhabers (der Karteninhaberin) können auf ausdrückliches Verlangen des (der) Betroffenen jene medizinischen Daten auf den innerhalb des ELSY zu verwendenden Chipkarten gespeichert werden, die für den (die) Betroffene(n) im medizinischen Notfall von entscheidender Bedeutung sind (Notfallsdaten). Zur Eintragung, Änderung und Löschung von Notfallsdaten auf den Chipkarten sind nur entsprechend geschulte Personen auf der Grundlage gesicherter medizinischer Daten berechtigt; das Auslesen der auf den Chipkarten gespeicherten Notfallsdaten ist nur unter denselben Sicherheitsbedingungen möglich, die für ELSY-Anwendungen vorgesehen sind. Das Nähere ist durch Verordnung des Bundesministers für soziale Sicherheit und Generationen zu regeln.
 (6) Das Erheben, Verlangen, Annehmen oder sonstige Verwerten von den auf den Chipkarten gespeicherten Notfallsdaten für andere Zwecke als jene der medizinischen Versorgung des Karteninhabers (der Karteninhaberin) ist verboten. Wer gegen dieses Verbot verstößt, begeht – sofern die Tat weder den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet noch nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist – eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 18 890 € zu bestrafen.
 (7) Der Hauptverband hat nach Maßgabe der technischen Möglichkeiten den Krankenanstalten für deren Leistungserbringung und –verrechnung auf automationsunterstütztem Weg über das elektronische Verwaltungssystem (§ 31a) durch Verwendung der ecard Auskünfte zur Feststellung von Ansprüchen der Versicherten aus der Krankenversicherung zu erteilen. Die Krankenversicherungsträger haben die für diese Auskunftserteilung notwendigen Daten (Sozialversicherungsnummer, Vorname, Familienname, Titel, Geburtsdatum, Geschlecht, leistungszuständiger Sozialversicherungsträger, Versicherungsart, Geld- oder Sachleistungsberechtigung, Versichertenkategorie, Gebührenbefreiung) bereit zu stellen. Für Fälle, in denen in der Krankenanstalt keine ecard vorgelegt wird, ist ebenfalls eine gesicherte online-Prüfungsmöglichkeit von Versicherungsansprüchen mittels der Sozialversicherungsnummer, der Europäischen Krankenversicherungskarte oder eines gleichwertigen Anspruchsnachweises vorzusehen.
+(8) Ab 1. Jänner 2019 ist auf allen ab diesem Zeitpunkt an Personen, die das 14. Lebensjahr vollendet haben, neu ausgegebenen oder ausgetauschten ecards ein Lichtbild dauerhaft anzubringen, das den Karteninhaber/die Karteninhaberin erkennbar zeigt. Bis 31. Dezember 2023 sind alle ecards, auf denen noch kein Lichtbild angebracht ist, auszutauschen. Das Lichtbild ist vom Karteninhaber/von der Karteninhaberin beizubringen, soweit es nicht aus Beständen von Bundes- oder Landesbehörden entnommen wird. Die Übermittlung aus diesen Beständen an den Hauptverband ist zulässig und vorzunehmen, soweit dies automationsunterstützt möglich ist. Näheres wird durch Verordnung der Bundesregierung bestimmt. Die für die Umsetzung dieser Maßnahmen erforderlichen Mittel sind dem Hauptverband vom Bundesminister für Finanzen aus dem allgemeinen Bundeshaushalt zusätzlich zur Verfügung zu stellen.
 
 ## § 31b
 <!-- {"label":"§ 31b","id":"NOR40110518","since":"2009-01-01","amended_by":"BGBl. I Nr. 83/2009"} -->
@@ -3800,6 +3801,12 @@ für 2026: 26 850,14 €)
 
 **Vorbeugende Maßnahmen gegen Berufskrankheiten**
 § 188a. Zur Abwendung der Gefahr des Entstehens oder Wiederentstehens einer Berufskrankheit bei einem Versicherten kann der Versicherungsträger Leistungen der im § 189 Abs. 2 angeführten Art gewähren.
+
+## § 188b
+<!-- {"label":"§ 188b","id":"NOR40196123","since":"2017-08-02","amended_by":"BGBl. I Nr. 125/2017"} -->
+
+**Sonstige vorbeugende Maßnahmen**
+§ 188b. Den Mitgliedern von freiwilligen Feuerwehren (Feuerwehrverbänden), die vom Österreichischen Bundesfeuerwehrverband der Allgemeinen Unfallversicherungsanstalt als Personen benannt werden und die einem besonderen Infektionsrisiko ausgesetzt sind, ist als vorbeugende Maßnahme die Impfung gegen Hepatitis A und B zu gewähren.
 
 ## § 189
 <!-- {"label":"§ 189","id":"NOR40061177","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
@@ -11386,6 +11393,20 @@ Nach Vorliegen der Information nach Z 2 hat der Bundesminister für Arbeit, Sozi
 **Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 66/2017**
 § 706. (1) § 3b Z 11a in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2017 tritt mit 1. Jänner 2019 in Kraft.
 (2) Die §§ 5 Abs. 1 Z 13 und 7 Z 1 lit. f treten mit Ablauf des 31. Dezember 2018 außer Kraft.
+
+## § 707
+<!-- {"label":"§ 707","id":"NOR40196131","since":"2017-08-02","amended_by":"BGBl. I Nr. 125/2017"} -->
+
+**Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 125/2017**
+§ 707. (1) Die §§ 247 Abs. 2, 412a bis 412e samt Überschriften, 607 Abs. 12 und 617 Abs. 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2017 treten mit 1. Juli 2017 in Kraft.
+(2) Die Bundesministerin für Gesundheit und Frauen hat bis 31. Dezember 2017 unter Berücksichtigung der Patienten- und Versorgungssicherheit einen Gesetzentwurf zum Medikamentenmanagement für stationäre Pflegeeinrichtungen auszuarbeiten, der insbesondere einen begünstigten Bezug von Arzneimitteln sowie deren Bevorratung durch Wohn- und stationäre Pflegeeinrichtungen vorsieht.
+
+## § 707a
+<!-- {"label":"§ 707a","id":"NOR40196132","since":"2017-08-02","amended_by":"BGBl. I Nr. 125/2017"} -->
+
+**Weitere Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 125/2017**
+§ 707a. (1) Die §§ 330b samt Überschrift und 669 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2017 treten mit 1. Jänner 2018 in Kraft.
+(2) (Verfassungsbestimmung) § 330a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2017 tritt mit 1. Jänner 2018 in Kraft. Ab diesem Zeitpunkt dürfen Ersatzansprüche nicht mehr geltend gemacht werden, laufende Verfahren sind einzustellen. Insoweit Landesgesetze dem entgegenstehen, treten die betreffenden Bestimmungen zu diesem Zeitpunkt außer Kraft. Nähere Bestimmungen über den Übergang zur neuen Rechtslage können bundesgesetzlich getroffen werden. Die Durchführungsverordnungen zu einem auf Grund dieser Bestimmung ergehenden Bundesgesetz sind vom Bund zu erlassen.
 
 ## § 710
 <!-- {"label":"§ 710","id":"NOR40195862","since":"2017-07-27","amended_by":"BGBl. I Nr. 105/2017"} -->
