@@ -523,13 +523,14 @@ language_status: "official"
 (6) Bildungseinrichtungen, die am 1. Juli 2014 Studien im Sinne des § 27 Abs. 5 anbieten, haben bis längstens 31. Dezember 2015 die Bestätigung gemäß § 27 Abs. 5 beizubringen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40163011","since":"2014-07-10","amended_by":"BGBl. I Nr. 45/2014"} -->
+<!-- {"label":"§ 37","id":"NOR40196402","since":"2017-08-02","amended_by":"BGBl. I Nr. 129/2017"} -->
 
 **Inkrafttreten**
 § 37. (1) Die §§ 4 bis 13 und § 36 Abs. 1 dieses Bundesgesetzes treten mit Ablauf des Tages der Freigabe zur Abfrage im Rechtsinformationssystem des Bundes in Kraft.
 (2) Alle anderen Bestimmungen dieses Bundesgesetzes treten mit 1. März 2012 in Kraft.
 (3) § 25 und § 30 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (4) § 11 Abs. 1 in der Fassung des Bundesgesetzes BGBl I Nr. 45/2014 tritt mit 1. Juli 2015 in Kraft.
+(5) § 23 Abs. 4a und § 24 Abs. 5a und die Anlage zu § 30a Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2017 treten mit 1. Oktober 2017 in Kraft. Die Anlage zu § 30 Abs. 1 Z 4 tritt mit Ablauf des 30. Septembers 2017 außer Kraft.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40153060","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
