@@ -154,9 +154,9 @@ in der ursprünglich eingereichten Fassung, deren Inhalt erst am Prioritätstag 
 (4) Die im Abs. 1 Z 4 bis 7 genannten Teile der Anmeldung sind in zwei Ausfertigungen vorzulegen. Sie können auch in englischer oder in französischer Sprache abgefasst sein. Werden Teile der Anmeldung in englischer oder französischer Sprache abgefasst, so ist der Anmelder im Rahmen der Gesetzmäßigkeitsprüfung aufzufordern, innerhalb der im § 18 Abs. 2 vorgesehenen Frist eine Übersetzung ins Deutsche vorzulegen. Diese Übersetzung ist dem Anmeldeverfahren zugrunde zu legen; ihre Richtigkeit wird im Anmeldeverfahren nicht geprüft.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40070510","since":"2006-01-01","amended_by":"BGBl. I Nr. 130/2005"} -->
+<!-- {"label":"§ 15","id":"NOR40194887","since":"2017-08-02","amended_by":"BGBl. I Nr. 124/2017"} -->
 
-§ 15. Durch Verordnung des Präsidenten des Patentamtes sind Form und Inhalt der Anmeldung näher zu regeln. Dabei ist auf möglichste Zweckmäßigkeit und Einfachheit sowie auf die Erfordernisse der Ausgabe der Gebrauchsmusterschrift Bedacht zu nehmen.
+§ 15. Durch Verordnung des Präsidenten des Patentamtes sind Form und Inhalt der Anmeldung näher zu regeln, sowie in welcher Form die Gebrauchsmusterschrift veröffentlicht wird. Dabei ist auf möglichste Zweckmäßigkeit und Einfachheit sowie auf die Erfordernisse der Veröffentlichung der Gebrauchsmusterschrift Bedacht zu nehmen.
 
 ## § 15a
 <!-- {"label":"§ 15a","id":"NOR40059624","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
@@ -191,11 +191,11 @@ eine Gebrauchsmusteranmeldung einreichen und als Anmeldetag der Gebrauchsmustera
 § 16b. Dem Anmelder steht innerhalb einer Frist von zwölf Monaten nach dem Anmeldetag einer früheren Patent- oder Gebrauchsmusteranmeldung, die bei einer Anmeldestelle eingereicht wurde, die nicht vom Geltungsbereich einer zwischenstaatlichen Vereinbarung über die Anerkennung der Priorität erfaßt ist, für eine dieselbe Erfindung betreffende spätere Gebrauchsmusteranmeldung im Inland das Recht der Priorität der früheren Patent- oder Gebrauchsmusteranmeldung zu, wenn eine entsprechende Gegenseitigkeit mit dieser Anmeldestelle durch eine vom Bundesminister für wirtschaftliche Angelegenheiten im Bundesgesetzblatt zu verlautbarende Kundmachung festgestellt ist. Die Voraussetzungen und die Wirkungen dieses Prioritätsrechtes entsprechen denen des Artikels 4 der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums, BGBl. Nr. 399/1973.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40070511","since":"2006-01-01","amended_by":"BGBl. I Nr. 130/2005"} -->
+<!-- {"label":"§ 17","id":"NOR40194888","since":"2017-08-02","amended_by":"BGBl. I Nr. 124/2017"} -->
 
 § 17. (1) Die auf Grund der §§ 16a oder 16b oder von zwischenstaatlichen Vereinbarungen eingeräumten Prioritätsrechte sind ausdrücklich in Anspruch zu nehmen. Dabei sind der Tag der Anmeldung, deren Priorität in Anspruch genommen wird, und das Land, in dem diese Anmeldung bewirkt worden ist, anzugeben (Prioritätserklärung). Ferner ist das Aktenzeichen dieser Anmeldung anzuführen.
 (2) Die Prioritätserklärung ist innerhalb von zwei Monaten nach dem Einlangen der Anmeldung beim Patentamt abzugeben. Innerhalb dieser Frist kann die beanspruchte Priorität berichtigt werden.
-(3) Hängt die Aufrechterhaltung des Gebrauchsmusters davon ab, ob die Priorität zu Recht beansprucht wurde, so ist das Prioritätsrecht nachzuweisen. Mit Verordnung des Präsidenten des Patentamtes ist zu bestimmen, welche Belege im Verfahren vor dem Patentamt und vor dem Obersten Patent- und Markensenat für diesen Nachweis (Prioritätsbelege) erforderlich und wann diese Belege vorzulegen sind.
+(3) Hängt die Aufrechterhaltung des Gebrauchsmusters davon ab, ob die Priorität zu Recht beansprucht wurde, so ist das Prioritätsrecht nachzuweisen. Mit Verordnung des Präsidenten des Patentamtes ist zu bestimmen, welche Belege im Verfahren vor dem Patentamt und im Rechtsmittelverfahren für diesen Nachweis (Prioritätsbelege) erforderlich und wann diese Belege vorzulegen sind.
 (4) Wird die Prioritätserklärung nicht rechtzeitig abgegeben, werden die Prioritätsbelege nicht rechtzeitig vorgelegt oder wird das Aktenzeichen der Anmeldung, deren Priorität in Anspruch genommen wird, auf amtliche Aufforderung nicht fristgerecht bekanntgegeben, so bestimmt sich die Priorität nach dem Tag der Anmeldung im Inland.
 
 ## § 18
@@ -233,10 +233,10 @@ eine Gebrauchsmusteranmeldung einreichen und als Anmeldetag der Gebrauchsmustera
 § 21. Der Anmelder kann bis zum Ablauf der im § 19 Abs. 3 vorgesehenen Frist die Umwandlung der Anmeldung in eine Patentanmeldung im Sinne des Patentgesetzes 1970 beantragen. Dieser Patentanmeldung kommt als Anmeldetag der Tag zu, an dem die Gebrauchsmusteranmeldung beim Patentamt eingereicht worden ist. Die Umwandlung einer Gebrauchsmusteranmeldung ist nicht zulässig, wenn es sich um eine gemäß § 92b des Patentgesetzes umgewandelte Patentanmeldung handelt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12037470","since":"1994-04-01"} -->
+<!-- {"label":"§ 22","id":"NOR40194889","since":"2017-08-02","amended_by":"BGBl. I Nr. 124/2017"} -->
 
 **Veröffentlichung und Registrierung**
-§ 22. Entspricht die Anmeldung den Anforderungen der §§ 18 und 19, sind die Veröffentlichung des Gebrauchsmusters im Gebrauchsmusterblatt (§ 23) und seine Registrierung im Gebrauchsmusterregister (§ 24) zu verfügen.
+§ 22. Entspricht die Anmeldung den Anforderungen der §§ 18 und 19, hat die Technische Abteilung die Veröffentlichung des Gebrauchsmusters im Gebrauchsmusterblatt (§ 23) und seine Registrierung im Gebrauchsmusterregister (§ 24) zu beschließen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12037471","since":"1994-04-01"} -->
@@ -318,10 +318,10 @@ kann begehren, dass das Gebrauchsmuster dem Gebrauchsmusterinhaber aberkannt und
 (2) Das Gebrauchsmusterregister steht jedermann zur Einsicht offen. Auf Verlangen ist ein beglaubigter Registerauszug auszustellen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12037480","since":"1994-04-01"} -->
+<!-- {"label":"§ 32","id":"NOR40194890","since":"2017-08-02","amended_by":"BGBl. I Nr. 124/2017"} -->
 
 § 32. (1) Dingliche Rechte an Gebrauchsmustern sowie das Gebrauchsmuster selbst im Fall seiner Übertragung (§ 10) werden mit der Eintragung in das Gebrauchsmusterregister erworben.
-(2) Mit dem Antrag auf Eintragung ist die Urkunde, auf Grund der die Eintragung geschehen soll, in Urschrift oder in ordnungsgemäß beglaubigter Abschrift vorzulegen. Wenn die Urkunde keine öffentliche ist, muß sie mit der ordnungsgemäß beglaubigten Unterschrift des über sein Recht Verfügenden versehen sein.
+(2) Mit dem Antrag auf Eintragung ist die Urkunde, auf Grund der die Eintragung geschehen soll, in Kopie vorzulegen. Wenn das Original der Urkunde keine öffentliche Urkunde ist, muss sie mit der beglaubigten Unterschrift des über sein Recht Verfügenden versehen sein. Im Fall der Übertragung des Gebrauchsmusters kann an Stelle der Urkunde auch eine übereinstimmende Erklärung der Parteien oder ihrer Vertreter zur Übertragung vorgelegt werden.
 (3) Rechtsstreitigkeiten, die Gebrauchsmuster betreffen, sind auf Antrag im Gebrauchsmusterregister einzutragen (Streitanmerkung).
 (4) Im übrigen sind § 43 Abs. 2, 3, 4, 5 und 7 (Eintragungen in das Patentregister), § 44 (Belastungen) und § 45 Abs. 2 (Streitanmerkungen) des Patentgesetzes 1970, BGBl. Nr. 259, sinngemäß anzuwenden.
 (5) Auf die Übertragung des Rechtes aus der Anmeldung eines Gebrauchsmusters sind der Abs. 2 sowie § 43 Abs. 5 und 7 des Patentgesetzes 1970, BGBl. Nr. 259, sinngemäß anzuwenden.
@@ -571,7 +571,7 @@ für die das Gebrauchsmuster betreffenden Angelegenheiten als Wohnsitz oder Nied
 (8) § 42 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 151/2005 tritt mit 1. Jänner 2006 in Kraft.
 
 ## § 53a
-<!-- {"label":"§ 53a","id":"NOR40152656","since":"2013-07-12","amended_by":"BGBl. I Nr. 126/2013"} -->
+<!-- {"label":"§ 53a","id":"NOR40194891","since":"2017-08-02","amended_by":"BGBl. I Nr. 124/2017"} -->
 
 § 53a. (1) § 4 Abs. 1 und § 33 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2005 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 (2) Die §§ 15 und 17 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2005 treten mit 1. Jänner 2006 in Kraft.
@@ -579,6 +579,7 @@ für die das Gebrauchsmuster betreffenden Angelegenheiten als Wohnsitz oder Nied
 (4) § 39 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2007 tritt mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 (5) § 3 Abs. 2 letzter Satz und Abs. 4 sowie § 19 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2009 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 (6) § 33 Abs. 1 Z 2 und 3, § 36 Abs. 2, § 39 Abs. 1, 4 und 6, § 44 Abs. 1, die Überschrift des VII. Hauptstücks, §§ 46 bis 50d samt Überschriften, §§ 51b und 54 Z 4 in der Fassung der Patent- und Markenrechts-Novelle 2014, BGBl. I Nr. 126/2013, treten mit 1. Jänner 2014 in Kraft. Zugleich treten § 33 Abs. 1 Z 4, §§ 35, 37 und 37a samt Überschriften in der bisher geltenden Fassung außer Kraft.
+(7) §§ 15, 17 Abs. 3, §§ 22 und 32 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2017 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 
 ## § 53b
 <!-- {"label":"§ 53b","id":"NOR40185331","since":"2016-08-02","amended_by":"BGBl. I Nr. 71/2016"} -->
