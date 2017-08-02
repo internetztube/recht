@@ -5864,6 +5864,12 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 **Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 38/2017**
 § 359. Die §§ 337 Abs. 1, 1a und 2, 338 Abs. 2 und 354 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2017 treten rückwirkend mit 1. Jänner 2017 in Kraft.
 
+## § 360
+<!-- {"label":"§ 360","id":"NOR40196075","since":"2017-08-02","amended_by":"BGBl. I Nr. 125/2017"} -->
+
+**Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 125/2017**
+§ 360. Die §§ 40 Abs. 3, 108a Abs. 2, 182a samt Überschrift, 287 Abs. 12 und 295 Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2017 treten mit 1. Juli 2017 in Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
