@@ -318,7 +318,7 @@ unberechtigt verleiht, vermittelt oder führt, begeht, wenn die Tat nicht den Ta
 (2) Die in diesem Bundesgesetz enthaltenen Verweisungen auf andere Bundesgesetze sind Verweisungen auf die jeweils geltende Fassung.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40187176","since":"2016-11-16","amended_by":"BGBl. I Nr. 97/2016"} -->
+<!-- {"label":"§ 26","id":"NOR40196354","since":"2017-08-02","amended_by":"BGBl. I Nr. 129/2017"} -->
 
 **Inkrafttreten**
 § 26. (1) Dieses Bundesgesetz tritt, soweit in Abs. 2 nichts anderes bestimmt ist, mit 1. Oktober 1993 in Kraft.
@@ -329,9 +329,10 @@ unberechtigt verleiht, vermittelt oder führt, begeht, wenn die Tat nicht den Ta
 (6) § 27 Abs. 9 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2011 treten mit Ablauf des Tages der Freigabe zur Abfrage im Rechtsinformationssystem des Bundes in Kraft. Alle anderen Bestimmungen der §§ 1 bis 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2011 treten mit 1. März 2012 in Kraft.
 (7) § 10 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2013 tritt mit 1. Jänner 2014 in Kraft.
 (8) § 10 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2016 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(9) Die Änderungen des Inhaltsverzeichnisses, § 2 Abs. 2, § 3 Abs. 2 Z 6, 10 und 11, § 3a, § 3b, § 4 Abs. 5 Z 2, § 4 Abs. 5a, § 5 und § 25 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2017 treten mit 1. Oktober 2017 in Kraft.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40187177","since":"2016-11-16","amended_by":"BGBl. I Nr. 97/2016"} -->
+<!-- {"label":"§ 27","id":"NOR40196355","since":"2017-08-02","amended_by":"BGBl. I Nr. 129/2017"} -->
 
 **Übergangsbestimmungen**
 § 27. (1) Die vor dem 1. Mai 2002 gemäß § 13 anerkannten Fachhochschul-Studiengänge sind Fachhochschul-Diplomstudiengänge gemäß § 3 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2002.
@@ -348,3 +349,4 @@ unberechtigt verleiht, vermittelt oder führt, begeht, wenn die Tat nicht den Ta
 (12) § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2011 ist auf jene Studierenden anwendbar, die nach dem 1. März 2012 ein Studium beginnen.
 (13) Die Wahlen der Jahrgangs- und Studiengangsvertretungen sind gemäß den Bestimmungen des § 5 bis spätestens 31. Dezember 2014 letztmalig durchzuführen, wobei die Funktionsperiode der Fachhochschul-Studienvertretungen, der Studiengangsvertretungen und der Jahrgangsvertretungen mit 30. Juni 2015 endet.
 (14) Die gemäß § 10 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2014 gewählten Vertreterinnen und Vertreter der Studierenden der Fachhochschul-Studiengänge üben ihre Funktion im Kollegium weiterhin bis 30. Juni 2017 aus. Wurde bis zu diesem Zeitpunkt keine Entsendung gemäß § 32 HSG 2014 vorgenommen, üben die gemäß § 10 Abs. 2, in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2014, gewählten Vertreterinnen und Vertreter der Studierenden der Fachhochschul-Studiengänge ihre Funktion im Kollegium bis zur Vornahme einer Entsendung gemäß § 32 HSG 2014 weiterhin aus.
+(15) Die Einrichtung eines gemeinsam eingerichteten Studiums gemäß § 3b mit einer Universität und bzw. oder Pädagogischen Hochschule setzt ein einheitliches Matrikelnummernsystem und die Möglichkeit des Austausches der für die Durchführung eines gemeinsam eingerichteten Studiums erforderlichen Daten voraus.
