@@ -2015,6 +2015,12 @@ Der Beglaubigungsvermerk ist entsprechend dem Antrag entweder auf der Papierurku
 (3) Ein im Zeitpunkt des Inkrafttretens des 2. ErwSchG anhängiges Verfahren über die Bestellung eines Sachwalters ist nach den §§ 116a bis 126 in der Fassung des 2. ErwSchG in erster Instanz fortzusetzen; ein in höherer Instanz anhängiges Verfahren ist – wenn noch Entscheidungsgrundlagen fehlen – dem Erstgericht zu überweisen und von diesem so fortzusetzen, als ob das Rechtsmittelgericht die Entscheidung aufgehoben und das Verfahren an die erste Instanz zurückverwiesen hätte. Es liegt im Ermessen des Gerichts, ob es den Erwachsenenschutzverein (§ 1 ErwSchVG) mit einer Abklärung im Sinn des § 117a beauftragt. Ist ein einstweiliger Sachwalter bestellt, so ist er mit Inkrafttreten des 2. ErwSchG einstweiliger Erwachsenenvertreter.
 (4) Für im Zeitpunkt des Inkrafttretens des 2. ErwSchG anhängige Verfahren auf Änderung, Übertragung oder Beendigung der Sachwalterschaft gilt Abs. 3 sinngemäß.
 
+## § 207n
+<!-- {"label":"§ 207n","id":"NOR40194087","since":"2017-08-02","amended_by":"BGBl. I Nr. 130/2017"} -->
+
+**Inkrafttreten und Übergangsbestimmung zum Bundesgesetz BGBl. I Nr. 130/2017**
+§ 207n. Der 7a. Abschnitt in der Fassung des KindRückG 2017, BGBl. I Nr. 130/2017, tritt mit 1. September 2017 in Kraft.
+
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40046836","since":"2005-01-01"} -->
 
