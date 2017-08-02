@@ -223,14 +223,16 @@ gegen eine Bestimmung des Lizenzvertrages verstößt.
 (5) Wird die Prioritätserklärung nicht rechtzeitig abgegeben oder werden die Prioritätsbelege nach amtlicher Aufforderung nicht fristgerecht vorgelegt, so bestimmt sich die Priorität nach dem Tag der Anmeldung.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40059557","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 28","id":"NOR40194828","since":"2017-08-02","amended_by":"BGBl. I Nr. 124/2017"} -->
 
 **2. Änderungen des Registerstandes**
-§ 28. (1) Die Umschreibung der Marke, die Eintragung und Löschung von Lizenz- und Pfandrechten erfolgen auf schriftlichen Antrag eines Beteiligten und Vorlage einer Urkunde. Wenn die Urkunde keine öffentliche ist, muß sie mit der ordnungsgemäß beglaubigten Unterschrift des über sein Recht Verfügenden versehen sein. Die Eintragung und Löschung von Pfandrechten erfolgt auch auf gerichtliches Ersuchen.
-(2) Rechtsstreitigkeiten über Rechte an Marken sowie die Verfahren auf Löschung (§§ 30 bis 34 und § 66), auf Übertragung (§ 30a) sowie auf nachträgliche Feststellung der Ungültigkeit einer Marke (§ 69a) sind auf Antrag im Markenregister anzumerken (Streitanmerkung).
-(3) Im übrigen gelten § 43 Abs. 3, 4 und 7 und § 45 Abs. 2 des Patentgesetzes 1970, BGBl. Nr. 259, sinngemäß.
-(4) Die im Abs. 1 erwähnten Eintragungen sind auf Antrag in der amtlichen Bestätigung über die Registereintragung (§ 17 Abs. 4) zu vermerken.
-(5) Die Umschreibung der Marke ist zu veröffentlichen.
+§ 28. (1) Die Umschreibung der Marke, die Eintragung und Löschung von Lizenz- und Pfandrechten erfolgen auf schriftlichen Antrag eines Beteiligten. Die Eintragung und Löschung von Pfandrechten erfolgt auch auf gerichtliches Ersuchen.
+(2) Mit dem Antrag ist die Urkunde, auf Grund der die Eintragung geschehen soll, in Kopie vorzulegen. Wenn das Original der Urkunde keine öffentliche Urkunde ist, muss sie mit der beglaubigten Unterschrift des über sein Recht Verfügenden versehen sein. Im Fall der Umschreibung der Marke kann an Stelle der Urkunde auch eine übereinstimmende Erklärung der Parteien oder ihrer Vertreter zur Umschreibung vorgelegt werden.
+(3) Der Antrag, die Urkunde und die Erklärungen unterliegen nach Form und Inhalt der Prüfung des Patentamts. Das Patentamt kann, wenn sich begründete Zweifel ergeben, Originale oder beglaubigte Kopien oder weitere Unterlagen verlangen.
+(4) Rechtsstreitigkeiten über Rechte an Marken sowie die Verfahren auf Löschung (§§ 30 bis 34 und §§ 66 bis 66a), auf Übertragung (§ 30a) sowie auf nachträgliche Feststellung der Ungültigkeit einer Marke (§ 69a) sind auf Antrag im Markenregister anzumerken (Streitanmerkung).
+(5) Im Übrigen gelten § 43 Abs. 3 und 4 sowie § 45 Abs. 2 des Patentgesetzes 1970, BGBl. Nr. 259, sinngemäß.
+(6) Die im Abs. 1 erwähnten Eintragungen sind auf Antrag in der amtlichen Bestätigung über die Registereintragung (§ 17 Abs. 4) zu vermerken.
+(7) Die Umschreibung der Marke ist zu veröffentlichen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40113521","since":"2010-07-01","amended_by":"BGBl. I Nr. 126/2009"} -->
@@ -832,9 +834,14 @@ macht sich der Winkelschreiberei schuldig und ist von der Bezirksverwaltungsbeh�
 (7) §§ 68d und 68c in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2015 treten mit 1. Jänner 2016 in Kraft.
 
 ## § 81b
-<!-- {"label":"§ 81b","id":"NOR40185334","since":"2016-08-02","amended_by":"BGBl. I Nr. 71/2016"} -->
+<!-- {"label":"§ 81b","id":"NOR40194873","since":"2017-08-02","amended_by":"BGBl. I Nr. 124/2017"} -->
 
-§ 81b. § 21 Abs. 1 und § 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2016 treten mit Beginn des zehnten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft.
+§ 81b. (1) § 21 Abs. 1 und § 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2016 treten mit Beginn des zehnten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft.
+(2) § 28 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2017 tritt mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
+(3) § 17 Abs. 2a und 4, §§ 21, 23, 23a, die Überschrift des VI. Abschnitts, §§ 63 bis 67, 77e, 79a und 83 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2017 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft. Gleichzeitig treten §§ 21a und 69 in der bisher geltenden Fassung außer Kraft.
+(4) §§ 19 und 77d in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2017 treten mit Beginn des dreizehnten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft.
+(5) § 19a in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2017 tritt mit Beginn des siebten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft.
+(6) Die Überschrift des IX. Abschnitts sowie § 70a in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2017 treten mit 1. Februar 2019 in Kraft.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40024998","since":"2001-12-19","amended_by":"BGBl. I Nr. 143/2001"} -->
