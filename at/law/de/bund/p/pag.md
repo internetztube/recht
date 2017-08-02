@@ -433,9 +433,12 @@ der zu zahlenden Anmeldegebühr;
 (14) § 13 Abs. 8, §§ 28 und 37 in der Fassung der Patent- und Markenrechts-Novelle 2014, BGBl. I Nr. 126/2013, treten mit 1. Jänner 2014 in Kraft.
 
 ## § 40a
-<!-- {"label":"§ 40a","id":"NOR40185338","since":"2016-08-02","amended_by":"BGBl. I Nr. 71/2016"} -->
+<!-- {"label":"§ 40a","id":"NOR40194918","since":"2017-08-02","amended_by":"BGBl. I Nr. 124/2017"} -->
 
-§ 40a. § 22 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2016 tritt mit Beginn des zehnten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft. Gleichzeitig tritt § 34 samt Überschrift außer Kraft.
+§ 40a. (1) § 22 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2016 tritt mit Beginn des zehnten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft. Gleichzeitig tritt § 34 samt Überschrift außer Kraft.
+(2) § 4 letzter Satz, §§ 8a, 13 Abs. 1, § 20 Z 4, §§ 22, 24 Abs. 1 Z 3, § 28 Abs. 1 Z 5 und § 36b in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2017 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft. Gleichzeitig tritt § 20 Z 5 außer Kraft. § 8a in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2017 tritt mit dem Inkrafttreten des Übereinkommens über die Anwendung des Artikels 65 des Übereinkommens über die Erteilung europäischer Patente außer Kraft. Solange keine Verordnung des Präsidenten oder der Präsidentin des Patentamts aufgrund des § 13 Abs. 1 in der genannten Fassung in Kraft tritt, ist § 13 Abs. 1 in der bisher geltenden Fassung anzuwenden.
+(3) § 24 Abs. 1 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2017 tritt mit Beginn des dreizehnten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft. Gleichzeitig tritt § 24 Abs. 1a und 1b außer Kraft.
+(4) Die Überschrift des 10. Abschnitts des 2. Hauptstücks im Inhaltsverzeichnis, die Überschrift des 10. Abschnitts des 2. Hauptstücks und § 25a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2017, treten mit 1. Februar 2019 in Kraft.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40113656","since":"2011-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
