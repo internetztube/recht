@@ -2917,6 +2917,12 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 **Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 30/2017**
 § 249. § 84 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2017 tritt mit 1. Juli 2017 in Kraft.
 
+## § 250
+<!-- {"label":"§ 250","id":"NOR40196080","since":"2017-08-02","amended_by":"BGBl. I Nr. 126/2017"} -->
+
+**Schlussbestimmung zu Art. 7 des Bundesgesetzes BGBl. I Nr. 126/2017**
+§ 250. § 53 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2017 tritt mit 1. Jänner 2018 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
