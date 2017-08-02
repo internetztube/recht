@@ -975,7 +975,7 @@ Mit diesem Bundesgesetz wird die Richtlinie 2012/17/EU zur Änderung der Richtli
 § 1. Verordnungen zur Vollziehung dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Gleiches gilt für Richtlinien und sonstige organisatorische und technische Maßnahmen zur Vorbereitung der zeitgerechten Umsetzung dieses Bundesgesetzes. Die Verordnungen und Richtlinien dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Wirksamkeit gesetzt werden.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40195889","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
+<!-- {"label":"Art. 6","id":"NOR40195991","since":"2017-08-02","amended_by":"BGBl. I Nr. 130/2017"} -->
 
 **ARTIKEL VI**
 **In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen**
@@ -1074,6 +1074,9 @@ Mit diesem Bundesgesetz wird die Richtlinie 2012/17/EU zur Änderung der Richtli
   - a) Tarifpost 5 mit 26. Juni 2017;
   - b) Tarifpost 14 mit 1. Jänner 2018. § 31a ist auf Tarifpost 14 Z 17 mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung dieses Gebührenbetrags die für März 2017 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex ist.
 - 67. § 26b Abs. 2, Tarifposten 9 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2017, treten mit 1. Juni 2017 in Kraft. Sie sind auf Fälle anzuwenden, in denen der Gebühren auslösende Sachverhalt nach dem 31. Mai 2017 verwirklicht wurde; auf Fälle, in denen der Gebühren auslösende Sachverhalt vor dem 1. Juni 2017 verwirklicht wurde, ist die bisherige Rechtlage weiterhin anzuwenden. § 31a ist auf die mit dem Bundesgesetz BGBl. I Nr. 60/2017 neu geschaffenen oder geänderten Gebührentatbestände mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung jeweils die für Mai 2013 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2000 ist.
+- 68. In der Fassung des KindRückG 2017, BGBl. Nr. 130/2017 treten in Kraft:
+  - a) Tarifpost 12 lit. j und die Anmerkung 11 zu Tarifpost 12 in der Fassung der Z 1 und 2 mit 1. September 2017;
+  - b) die Anmerkung 11 lit. g zu Tarifpost 12 in der Fassung der Z 3 mit 1. Juli 2018.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40137632","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
