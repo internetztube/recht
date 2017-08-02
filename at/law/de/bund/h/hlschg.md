@@ -180,10 +180,10 @@ geltend gemacht werden. Den juristischen Personen nach Z 2 sind Gesellschaften g
 (3) Die Geheimhaltung nach Abs. 2 steht der Akteneinsicht durch denjenigen nicht entgegen, dem gegenüber sich der Schutzrechtsinhaber auf sein Schutzrecht berufen hat.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12034566","since":"1988-10-01"} -->
+<!-- {"label":"§ 19","id":"NOR40194892","since":"2017-08-02","amended_by":"BGBl. I Nr. 124/2017"} -->
 
 **Vertreter**
-§ 19. Für die Vertretung im Verfahren vor dem Patentamt und vor dem Obersten Patent- und Markensenat finden die Bestimmungen des § 21 des Patentgesetzes 1970 Anwendung.
+§ 19. Für die Vertretung im Verfahren vor dem Patentamt und im Rechtsmittelverfahren finden die Bestimmungen des § 21 des Patentgesetzes 1970 Anwendung.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12034567","since":"1988-10-01"} -->
@@ -243,7 +243,7 @@ geltend gemacht werden. Den juristischen Personen nach Z 2 sind Gesellschaften g
 (5) § 176b des Patentgesetzes 1970 ist anzuwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40152706","since":"2013-07-12","amended_by":"BGBl. I Nr. 126/2013"} -->
+<!-- {"label":"§ 27","id":"NOR40194893","since":"2017-08-02","amended_by":"BGBl. I Nr. 124/2017"} -->
 
 **Inkrafttreten**
 § 27. (1) Dieses Bundesgesetz tritt mit dem Beginn des dritten auf seine Kundmachung folgenden Monates in Kraft.
@@ -254,6 +254,7 @@ geltend gemacht werden. Den juristischen Personen nach Z 2 sind Gesellschaften g
 (6) § 22 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 151/2005 tritt mit 1. Jänner 2006 in Kraft.
 (7) §§ 21 und 29 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2006 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 (8) § 16 Abs. 3, 6 und 7, §§ 17, 23 Abs. 1 und § 26b Abs. 5 in der Fassung der Patent- und Markenrechts-Novelle 2014, BGBl. I Nr. 126/2013, treten mit 1. Jänner 2014 in Kraft.
+(9) § 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2017 tritt mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40059603","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
