@@ -314,7 +314,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 § 34. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40182220","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 35","id":"NOR40196270","since":"2017-08-02","amended_by":"BGBl. I Nr. 129/2017"} -->
 
 **Inkrafttreten**
 § 35. (1) Die folgenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 647/1994 treten in Kraft:
@@ -363,6 +363,7 @@ Verordnungen auf Grund der in Z 2, 3 und 4 genannten Bestimmungen können bereit
 - 3. § 11 Abs. 1 Z 8 und 8a treten hinsichtlich der I. Jahrgänge mit 1. September 2016 und hinsichtlich der weiteren Jahrgänge jeweils mit 1. September der Folgejahre jahrgangsweise aufsteigend in Kraft;
 - 4. § 11 Abs. 1 Z 9 tritt hinsichtlich der I. Jahrgänge mit 1. September 2017 und hinsichtlich der weiteren Jahrgänge jeweils mit 1. September der Folgejahre jahrgangsweise aufsteigend in Kraft;
 - 5. § 19 Abs. 1 Z 3 bis 5 tritt mit 1. September 2016 in Kraft.
+(9) § 13 Abs. 2 und § 36 in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2017 treten mit 1. Oktober 2017 in Kraft.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40162991","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
