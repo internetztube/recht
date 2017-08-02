@@ -5442,6 +5442,12 @@ gemäß BGBl. II Nr. 576/2020 idF BGBl. II Nr. 36/2021für 2021: gleichbleibend 
 § 366. (1) Die §§ 31 Abs. 2, 106 Abs. 6 und 210 Abs. 1 Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2017 treten mit 1. Jänner 2017 in Kraft.
 (2) Für Krankengeldbezüge nach § 106, die vor dem 1. Jänner 2017 begonnen haben und nach dem 1. Jänner 2017 enden, sind in der Satzung Übergangsregelungen vorzusehen.
 
+## § 367
+<!-- {"label":"§ 367","id":"NOR40196053","since":"2017-08-02","amended_by":"BGBl. I Nr. 125/2017"} -->
+
+**Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 125/2017**
+§ 367. Die §§ 41 Abs. 3, 117a Abs. 2, 194b samt Überschrift, 298 Abs. 12 und 306 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2017 treten mit 1. Juli 2017 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
