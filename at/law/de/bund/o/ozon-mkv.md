@@ -21,26 +21,26 @@ language_status: "official"
 § 1. Die Ozonmessung durch das Umweltbundesamt erfolgt neben den in § 3 Abs. 1 des Ozongesetzes genannten Messstellen an den Standorten Pillersdorf (Niederösterreich) und Enzenkirchen (Oberösterreich).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40138368","since":"2012-04-13","amended_by":"BGBl. II Nr. 128/2012"} -->
+<!-- {"label":"§ 2","id":"NOR40196238","since":"2017-08-03","amended_by":"BGBl. II Nr. 209/2017"} -->
 
 § 2. Sofern die Messungen nicht mittels Ozonmessstellen des Umweltbundesamtes durchgeführt werden, haben die Landeshauptleute gemäß § 3 des Ozongesetzes in den Ozon-Überwachungsgebieten an folgenden vorgegebenen Standorten Ozonmessstellen einzurichten und zu betreiben:
-- 1. im Ozon-Überwachungsgebiet „Nordostösterreich” im Gebietsanteil
+- 1. im Ozon-Überwachungsgebiet „Nordostösterreich“ im Gebietsanteil
   - a) Wien am Hermannskogel, auf der Hohen Warte, in der Lobau und am Stephansplatz,
   - b) Niederösterreich in Annaberg, Dunkelsteinerwald, Forsthof, Hainburg, Heidenreichstein, Himberg, Klosterneuburg, Kollmitzberg, Mödling, Mistelbach, St. Pölten Eybnerstraße, Stixneusiedl, Tulln, Wiener Neustadt und Wiesmath,
   - c) Burgenland in Eisenstadt;
-- 2. im Ozon-Überwachungsgebiet „Süd- und Oststeiermark und südliches Burgenland” im Gebietsanteil Steiermark in Arnfels-Remschnigg, Graz Nord, Graz Lustbühel, Klöch bei Bad Radkersburg, Leoben, am Masenberg und am Rennfeld;
-- 3. im Ozon-Überwachungsgebiet „Oberösterreich und Nördliches Salzburg” im Gebietsanteil
+- 2. im Ozon-Überwachungsgebiet „Süd- und Oststeiermark und südliches Burgenland“ im Gebietsanteil Steiermark in Arnfels-Remschnigg, Graz Nord, Graz Lustbühel, Klöch bei Bad Radkersburg, Leoben, am Masenberg und am Rennfeld;
+- 3. im Ozon-Überwachungsgebiet „Oberösterreich und Nördliches Salzburg“ im Gebietsanteil
   - a) Oberösterreich in Bad Ischl, Braunau, Grünbach bei Freistadt, Lenzing und Traun,
-  - b) Salzburg am Haunsberg, in Salzburg-Stadt Lehen und St. Koloman;
-- 4. im Ozon-Überwachungsgebiet „Pinzgau, Pongau und Steiermark nördlich der Niederen Tauern” im Gebietsanteil
+  - b) Salzburg am Haunsberg, Salzburg Lehener Park und St. Koloman;
+- 4. im Ozon-Überwachungsgebiet „Pinzgau, Pongau und Steiermark nördlich der Niederen Tauern“ im Gebietsanteil
   - a) Salzburg in St. Johann im Pongau und Zell am See,
   - b) Steiermark in Grundlsee Tressensattel, auf der Hochwurzen und in Liezen;
-- 5. im Ozon-Überwachungsgebiet „Nordtirol” in Höfen Lärchbichl, im Gebiet Innsbruck Nordkette, in Innsbruck Sadrach und Kufstein Festung;
-- 6. im Ozon-Überwachungsgebiet „Vorarlberg” in Bludenz, Lustenau Wiesenrain und Sulzberg;
-- 7. im Ozon-Überwachungsgebiet „Kärnten und Osttirol” im Gebietsanteil
+- 5. im Ozon-Überwachungsgebiet „Nordtirol“ in Höfen Lärchbichl, im Gebiet Innsbruck Nordkette, in Innsbruck Sadrach und Kufstein Festung;
+- 6. im Ozon-Überwachungsgebiet „Vorarlberg“ in Bludenz, Lustenau Wiesenrain und Sulzberg;
+- 7. im Ozon-Überwachungsgebiet „Kärnten und Osttirol“ im Gebietsanteil
   - a) Kärnten in Arnoldstein, in der Region Gerlitzen, in Klagenfurt Kreuzbergl, Obervellach und St. Georgen Herzogberg,
   - b) Tirol im Raum Lienz;
-- 8. im Ozon-Überwachungsgebiet „Lungau und oberes Murtal” im Gebietsanteil
+- 8. im Ozon-Überwachungsgebiet „Lungau und oberes Murtal“ im Gebietsanteil
   - a) Salzburg in Tamsweg,
   - b) Steiermark auf der Grebenzen.
 
@@ -73,16 +73,20 @@ language_status: "official"
 Ozonmessstellen einzurichten und zu betreiben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40050161","since":"2004-02-28"} -->
+<!-- {"label":"§ 5","id":"NOR40196239","since":"2017-08-03","amended_by":"BGBl. II Nr. 209/2017"} -->
 
-§ 5. Die Landeshauptmänner haben die gemäß § 3 festgelegten Standorte der Ozonmessstellen bis 1. Februar des jeweiligen Kalenderjahres unter Anschluss einer Standortbeschreibung gemäß Entscheidung des Rates vom 27. Jänner 1997 zur Schaffung eines Austausches von Informationen und Daten aus den Netzen und Einzelstationen zur Messung der Luftverschmutzung in den Mitgliedstaaten (1997/101/EG i.d.F. 2001/752/EG) dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu melden.
+§ 5. (1) Der Landeshauptmann hat bis spätestens 1. Dezember eine Liste der Messstellen, die im folgenden Kalenderjahr voraussichtlich ständig gemäß § 3 betrieben werden, unter Anschluss der Metainformationen gemäß Anhang II Teil D des Durchführungsbeschlusses 2011/850/EU mit Bestimmungen zu den Richtlinien 2004/107/EG und 2008/50/EG im Hinblick auf den Austausch von Informationen und die Berichterstattung über die Luftqualität, ABl. Nr. L 335 vom 17.12.2011 S. 86, dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu melden. Liegen diese Informationen dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bereits vor, so sind die Metainformationen gegenüber der Meldung aus dem Vorjahr zu aktualisieren.
+(2) Das Umweltbundesamt hat die Metainformationen gemäß Anhang II Teil B und Teil C des Durchführungsbeschlusses 2011/850/EU bereitzuhalten.
+(3) Die Messnetzbetreiber haben den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft innerhalb eines Monats über die Neuerrichtung, Verlegung oder Auflassung von Messstellen sowie über Änderungen bei einzelnen gemessenen Schadstoffen an bestehenden Messstellen zu informieren. Bei neu errichteten Messstellen sind zumindest die geographischen Koordinaten und Seehöhe als Metainformationen zu übermitteln.
+(4) Die Messnetzbetreiber haben die Verfahren für die Ortswahl, die Grundlageninformation für die Netzplanung und die Wahl der Messstellenstandorte zu dokumentieren und diese dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu übermitteln. Abweichungen von den lokalen Standortkriterien gemäß den §§ 9 und 10 sind zu dokumentieren und zu begründen. Die Dokumentation hat auch Fotografien der Umgebung in den Haupthimmelsrichtungen und detaillierte Karten zu umfassen. Die Dokumentation ist bei Neuerrichtung, Verlegung oder Auflassung von Messstellen innerhalb eines Monats zu aktualisieren und spätestens alle fünf Jahre zu überprüfen. Das Umweltbundesamt hat eine österreichweite Dokumentation der Messnetzplanung und der Ortswahl der Messstellen zu publizieren und diese gemäß Anhang II Teil 2 lit. b der Richtlinie (EU) 2015/1480 zur Änderung bestimmter Anhänge der Richtlinien 2004/107/EG und 2008/50/EG betreffend Referenzmethoden, Datenvalidierung und Standorte für Probenahmestellen zur Bestimmung der Luftqualität, ABl. Nr. L 226 vom 29.08.2015 S. 4, an die Europäische Kommission zu übermitteln.
+(5) Für die Meldung der Metainformationen gemäß Abs. 1 und 3 sowie die Übermittlung der für die Dokumentation der Messstellen gemäß Abs. 4 erforderlichen Daten ist von den Messnetzbetreibern das vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft festzulegende digitale Format zu verwenden. Die zu verwendenden digitalisierten Formblätter werden auf der Internetseite des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Verfügung gestellt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40050162","since":"2004-02-28"} -->
+<!-- {"label":"§ 6","id":"NOR40196240","since":"2017-08-03","amended_by":"BGBl. II Nr. 209/2017"} -->
 
 **Weitere Ozonmessstellen**
-§ 6. (1) Betreibt der Landeshauptmann - zusätzlich zu den in den §§ 2 und 4 geforderten Ozonmessstellen - weitere Ozonmessstellen, ist er verpflichtet, zur Beurteilung der Ozonbelastung in den einzelnen Ozon-Überwachungsgebieten auch diese weiteren Ozonmessstellen heranzuziehen, sofern sie den Anforderungen des zweiten, dritten und vierten Abschnittes dieser Verordnung entsprechen.
-(2) Die Ozonmessstellen (Abs. 1) sind dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu melden und die Messergebnisse in die Berichte gemäß § 4 des Ozongesetzes aufzunehmen.
+§ 6. (1) Betreibt der Landeshauptmann – zusätzlich zu den in den §§ 2 und 4 geforderten Ozonmessstellen – weitere Ozonmessstellen, ist er verpflichtet, zur Beurteilung der Ozonbelastung in den einzelnen Ozon-Überwachungsgebieten auch diese weiteren Ozonmessstellen heranzuziehen, sofern sie den Anforderungen des zweiten, dritten und vierten Abschnittes dieser Verordnung entsprechen.
+(2) Die Ozonmessstellen (Abs. 1) sind dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft entsprechend den Anforderungen des § 5 zu melden und die Messergebnisse in die Berichte gemäß § 4 des Ozongesetzes aufzunehmen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40138370","since":"2012-04-13","amended_by":"BGBl. II Nr. 128/2012"} -->
@@ -111,15 +115,15 @@ Ozonmessstellen einzurichten und zu betreiben.
 § 8. Messungen von Ozonvorläufersubstanzen gemäß Artikel 10 (6) und Anhang X der Richtlinie 2008/50/EG über Luftqualität und saubere Luft für Europa, ABl. Nr. L 152 vom 11.06.2008 S. 1 sind an mindestens einer Messstelle im Bundesgebiet vom Umweltbundesamt durchzuführen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40138372","since":"2012-04-13","amended_by":"BGBl. II Nr. 128/2012"} -->
+<!-- {"label":"§ 9","id":"NOR40196241","since":"2017-08-03","amended_by":"BGBl. II Nr. 209/2017"} -->
 
 **2. Abschnitt**
 **Anforderungen an die Lage der Messstellen und an die Messgeräte**
 **Standort**
 § 9. (1) Die Landeshauptmänner haben bei der örtlichen Verteilung der Ozonmessstellen (§ 3) die Standorte so festzulegen, dass eine möglichst flächendeckende Überwachung der Ozonkonzentration gewährleistet ist.
-(2) Die Ozonmessstellen sind an den Standorten einzurichten, wo die höchsten Ozonimmissionen - bezogen auf Überschreitungen der Informationsschwelle gemäß Anlage 1 und der Zielwerte gemäß Anlage 2 des Ozongesetzes - zu erwarten sind.
+(2) Die Ozonmessstellen sind an den Standorten einzurichten, wo die höchsten Ozonimmissionen – bezogen auf Überschreitungen der Informationsschwelle gemäß Anlage 1 und der Zielwerte gemäß Anlage 2 des Ozongesetzes – zu erwarten sind.
 (3) In den Ballungsgebieten sind Ozonmessstellen an einer ausreichenden Anzahl von Standorten vorzusehen, damit eine für die Gesamtbevölkerung repräsentative Bewertung der Ozonimmission sichergestellt ist. Verkehrsnahe Standorte für Ozonmessstellen sind zu vermeiden.
-(4) Bei der Auswahl von Messstellen sind die Anforderungen gemäß Anhang VIII Abschnitt A und, sofern nicht bereits durch die in § 2 festgelegten Messstellen erfüllt, die Anforderungen gemäß Anhang IX Abschnitt A Fußnote (1) der Richtlinie 2008/50/EG zu berücksichtigen.
+(4) Bei der Auswahl von Messstellen sind die Anforderungen gemäß Anhang VIII Abschnitt A der Richtlinie 2008/50/EG über Luftqualität und saubere Luft für Europa, ABl. Nr. L 152 vom 11.06.2008 S. 1, zuletzt geändert durch die Richtlinie (EU) 2015/1480, ABl. Nr. L 226 vom 29.08.2015 S. 4, zu berücksichtigen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40138373","since":"2012-04-13","amended_by":"BGBl. II Nr. 128/2012"} -->
@@ -128,19 +132,21 @@ Ozonmessstellen einzurichten und zu betreiben.
 § 10. Bei der kleinräumigen Standortbestimmung sind die Anforderungen gemäß Anhang VIII Abschnitte B und C der Richtlinie 2008/50/EG zu berücksichtigen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40138374","since":"2012-04-13","amended_by":"BGBl. II Nr. 128/2012"} -->
+<!-- {"label":"§ 11","id":"NOR40196242","since":"2017-08-03","amended_by":"BGBl. II Nr. 209/2017"} -->
 
-**Referenzmethode für die Ozonmessung**
-§ 11. Die Referenzmethoden für die Messung von Ozon sowie von NO2 und NOx sind in Anhang VI Abschnitt A der Richtlinie 2008/50/EG festgelegt.
+**Referenzmethode für die Ozonmessung und die Messung von Stickstoffdioxid und Stickstoffoxiden**
+§ 11. (1) Referenzmethode für die Messung der Ozonkonzentration ist die in EN 14625:2012 „Außenluft – Messverfahren zur Bestimmung der Konzentration von Ozon mit Ultraviolett-Photometrie“ beschriebene Methode. Referenzmethode für die Messung von Stickstoffdioxid und Stickstoffoxiden ist die in EN 14211:2012 „Außenluft – Messverfahren zur Bestimmung der Konzentration von Stickstoffdioxid und Stickstoffmonoxid mit Chemilumineszenz“ beschriebene Methode.
+(2) Für die Bestimmung der Konzentration von Ozon sowie von Stickstoffdioxid und Stickstoffoxiden sind die in Abs. 1 genannten Referenzmethoden oder äquivalente Verfahren anzuwenden. Für den Nachweis der Äquivalenz ist der Leitfaden der Europäischen Kommission (Guide to the demonstration of equivalence of ambient air monitoring methods) heranzuziehen. Die Bestimmungen der Anlage 1 Abschnitt II der IG-L-Messkonzeptverordnung, BGBl. II Nr. 127/2012 in der geltenden Fassung, über den Nachweis der Äquivalenz von Messmethoden gelten sinngemäß.
+(3) Unter Einhaltung der Qualitätssicherungs- und Qualitätskontrollmaßnahmen für den Feldbetrieb der EN 14211:2012 und der EN 14625:2012 ist es zulässig, Messgeräte, die nach EN 14211:2005 oder EN 14625:2005 eignungsgeprüft wurden, weiter zu betreiben.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40138375","since":"2012-04-13","amended_by":"BGBl. II Nr. 128/2012"} -->
+<!-- {"label":"§ 12","id":"NOR40196243","since":"2017-08-03","amended_by":"BGBl. II Nr. 209/2017"} -->
 
 **3. Abschnitt**
 **Betrieb der Messstellen, Auswertung und Austausch der Messdaten**
 **Betrieb der Messstellen**
 § 12. (1) Die Ozonmessungen sind mittels der Referenzmethode oder einer äquivalenten Messmethode durchzuführen. Die Messstellen nach §§ 1, 2 und 3 sind während des ganzen Jahres zu betreiben.
-(2) Jeder Messnetzbetreiber hat die Rückführbarkeit der Messdaten und die Qualitätssicherung und Qualitätskontrolle entsprechend den Bestimmungen in Anhang I Abschnitt C der Richtlinie 2008/50/EG sicherzustellen.
+(2) Jeder Messnetzbetreiber hat die Rückführbarkeit der Messdaten und die Qualitätssicherung und Qualitätskontrolle entsprechend den Bestimmungen in Anhang II Teil 1 der Richtlinie (EU) 2015/1480 sicherzustellen.
 (3) Die Sicherstellung der Vergleichbarkeit und Rückführbarkeit der Messergebnisse erfolgt zumindest einmal jährlich durch die Anbindung an die Primär- und Referenzstandards eines Referenzlabors gemäß Artikel 3 der Richtlinie 2008/50/EG und durch die regelmäßige Teilnahme an Ringversuchen.
 
 ## § 13
@@ -272,11 +278,18 @@ Ist anzunehmen, dass aus dem Namen der Messstelle deren Lage für die Bevölkeru
 **Berichtspflicht gemäß Richtlinien der Europäischen Gemeinschaft**
 § 26. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bedient sich des Umweltbundesamtes zur Erfüllung der Berichtspflichten gemäß der Richtlinie 2008/50/EG.
 
+## § 26a
+<!-- {"label":"§ 26a","id":"NOR40196245","since":"2017-08-03","amended_by":"BGBl. II Nr. 209/2017"} -->
+
+**Geschlechtsneutrale Bezeichnungen**
+§ 26a. Die in dieser Verordnung verwendeten Funktions- und Personenbezeichnungen sind geschlechtsneutral zu verstehen.
+
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40050183","since":"2004-02-28"} -->
+<!-- {"label":"§ 27","id":"NOR40196244","since":"2017-08-03","amended_by":"BGBl. II Nr. 209/2017"} -->
 
 **In-Kraft-Treten**
-§ 27. Diese Verordnung tritt am Tag nach ihrer Kundmachung in Kraft, die Verordnung über das Ozon-Messnetzkonzept, BGBl. Nr. 677/1992, die Verordnung über den täglichen Bericht der Landeshauptmänner über die Belastung der Luft mit bodennahem Ozon, BGBl. Nr. 678/1992, die Verordnung über die Empfehlungen zu freiwilligen Verhaltensweisen der Bevölkerung im Falle der Auslösung von Ozonwarnstufen, BGBl. Nr. 2/1993, und die OzonG-Kennzeichnungsverordnung, BGBl. Nr. 342/1994, in den jeweils geltenden Fassungen treten zu diesem Zeitpunkt außer Kraft.
+§ 27. (1) Diese Verordnung tritt am Tag nach ihrer Kundmachung in Kraft, die Verordnung über das Ozon-Messnetzkonzept, BGBl. Nr. 677/1992, die Verordnung über den täglichen Bericht der Landeshauptmänner über die Belastung der Luft mit bodennahem Ozon, BGBl. Nr. 678/1992, die Verordnung über die Empfehlungen zu freiwilligen Verhaltensweisen der Bevölkerung im Falle der Auslösung von Ozonwarnstufen, BGBl. Nr. 2/1993, und die OzonG-Kennzeichnungsverordnung, BGBl. Nr. 342/1994, in den jeweils geltenden Fassungen treten zu diesem Zeitpunkt außer Kraft.
+(2) § 2 Z 3 lit. b und Z 7 lit. a, § 5, § 6 Abs. 2, § 9 Abs. 4, § 11 samt Überschrift, § 12 Abs. 2 und § 26a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 209/2017 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40050184","since":"2004-02-28"} -->
