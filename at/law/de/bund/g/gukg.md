@@ -1552,7 +1552,7 @@ gelten die Regelungen über die Ausbildung in der Pflegeassistenz bzw. Pflegefac
 (5) Die Erfüllung der auferlegten Bedingungen ist vom Landeshauptmann im Nostrifikationsbescheid einzutragen. Die Berechtigung zur Ausübung der Pflegeassistenz bzw. Pflegefachassistenz entsteht erst mit Eintragung.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40193114","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
+<!-- {"label":"§ 90","id":"NOR40196020","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
 
 **Berufsausübung**
 § 90. (1) Eine Berufsausübung in der Pflegeassistenz bzw. Pflegefachassistenz kann im Dienstverhältnis
@@ -1560,6 +1560,7 @@ gelten die Regelungen über die Ausbildung in der Pflegeassistenz bzw. Pflegefac
 - 2. zum Träger sonstiger unter ärztlicher oder pflegerischer Leitung oder Aufsicht stehender Einrichtungen, die der Vorbeugung, Feststellung oder Heilung von Krankheiten oder der Nachsorge, der Behindertenbetreuung, der Betreuung pflegebedürftiger Menschen oder der Gewinnung von Blut oder Blutbestandteilen dienen oder die andere Gesundheitsdienste und soziale Dienste anbieten,
 - 3. zu freiberuflich tätigen Ärzten,
 - 3a. zu Gruppenpraxen gemäß § 52a ÄrzteG 1998,
+- 3b. zu Primärversorgungseinheiten gemäß Primärversorgungsgesetz, BGBl. I Nr. 131/2017,
 - 4. zu freiberuflich tätigen Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege,
 - 5. zu Einrichtungen oder Gebietskörperschaften, die Hauskrankenpflege anbieten, und
 - 6. zur Justizbetreuungsagentur gemäß Justizbetreuungsagenturgesetz, BGBl. I Nr. 101/2008
@@ -1869,7 +1870,7 @@ ____________
 (Anm.: Diese Fassung ergibt sich aus dem Fehlen eines Inkrafttretensdatums in § 36 Abs. 21 idF BGBl. I Nr. 54/2017, dürfte jedoch nicht der gesetzgeberischen Absicht entsprechen, vgl. Erläuterungen zu den Parlamentarischen Materialien.)
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40193111","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
+<!-- {"label":"§ 117","id":"NOR40196021","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
 
 **Inkrafttreten**
 § 117. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
@@ -1938,6 +1939,7 @@ Die zum Ablauf des 31. Dezember 2019 anhängigen Verfahren gemäß § 32 sind na
 (28) Mit 1. Juli 2018 treten
 - 1. der Eintrag zu § 116b im Inhaltsverzeichnis sowie § 27 Abs. 1, § 28a Abs. 5 und 8, § 28b Abs. 2, § 33 Abs. 3, § 39 Abs. 9, § 39a Abs. 2, § 40 Abs. 2 und 3, § 85 Abs. 1, § 87 Abs. 7, § 89 Abs. 5, § 91 Abs. 2 und 3 sowie die Überschrift zu § 116b in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2016 in Kraft sowie § 116b in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2017 und
 - 2. der Eintrag zu § 10 im Inhaltsverzeichnis, § 10 samt Überschrift, § 36 Abs. 1 bis 3a, § 37 Abs. 3, § 40 Abs. 4 und § 91 Abs. 4 außer Kraft.
+(29) § 90 Abs. 1 Z 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2017 tritt mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12140689","since":"1997-09-01"} -->
