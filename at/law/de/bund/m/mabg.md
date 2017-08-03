@@ -303,13 +303,13 @@ gelegen ist, zu beantragen.
 (10) Die Erfüllung der auferlegten Bedingungen gemäß Abs. 8 ist vom/von der Landeshauptmann/Landeshauptfrau im Nostrifikationsbescheid einzutragen. Die Berechtigung zur Ausübung des entsprechenden medizinischen Assistenzberufs entsteht erst mit Eintragung.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40142491","since":"2013-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40196026","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
 
 **Berufsausübung**
 § 18. (1) Die Ausübung der medizinischen Assistenzberufe darf nur im Dienstverhältnis zu
 - 1. dem Rechtsträger einer Krankenanstalt oder
 - 2. dem Rechtsträger einer sonstigen unter ärztlicher oder pflegerischer Leitung oder Aufsicht stehenden Einrichtung, die der Vorbeugung, Feststellung oder Heilung von Krankheiten oder der Nachsorge, der Betreuung pflegebedürftiger Menschen oder der Gewinnung von Blut- oder Blutbestandteilen dient, oder
-- 3. einem/einer freiberuflich tätigen Arzt/Ärztin oder einer ärztlichen Gruppenpraxis oder
+- 3. einem/einer freiberuflich tätigen Arzt/Ärztin, einer ärztlichen Gruppenpraxis, einer Primärversorgungseinheit oder
 - 4. einem/einer freiberuflichen tätigen Biomedizinischen Analytiker/in oder Radiologietechnologen/-in oder
 - 5. einer Sanitätsbehörde oder
 - 6. einer Einrichtung der Forschung, Wissenschaft, Industrie und Veterinärmedizin
@@ -385,10 +385,10 @@ im Gesamtausmaß von mindestens 2500 Stunden.
 (2) In begründeten Einzelfällen sowie bei Absolvierung einer Ausbildung gemäß § 25 kann eine Person, die noch keine berufliche Erstausbildung absolviert hat, in eine Ausbildung auch nur in einem medizinischen Assistenzberuf aufgenommen werden. In diesem Fall kann die Ausbildung auch in einem Lehrgang gemäß § 23 erfolgen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40142498","since":"2013-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR40196027","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
 
 **Ausbildung in der Ordinationsassistenz im Dienstverhältnis**
-§ 25. (1) Die Ausbildung in der Ordinationsassistenz kann auch im Rahmen eines Dienstverhältnisses zu einem/einer niedergelassenen Arzt/Ärztin, einer ärztlichen Gruppenpraxis, einem selbständigen Ambulatorium oder einer Sanitätsbehörde erfolgen, sofern dieser/diese/dieses alle in der Ausbildung vorgesehenen Kenntnisse und Fertigkeiten vermittelt.
+§ 25. (1) Die Ausbildung in der Ordinationsassistenz kann auch im Rahmen eines Dienstverhältnisses zu einem/einer niedergelassenen Arzt/Ärztin, einer ärztlichen Gruppenpraxis, einer Primärversorgungseinheit, einem selbständigen Ambulatorium oder einer Sanitätsbehörde erfolgen, sofern dieser/diese/dieses alle in der Ausbildung vorgesehenen Kenntnisse und Fertigkeiten vermittelt.
 (2) Die theoretische Ausbildung ist an einer Schule für medizinische Assistenzberufe gemäß § 22 oder einem Lehrgang für Ordinationsassistenz gemäß § 23 zu absolvieren. Bei Ausbildungen im Dienstverhältnis besteht die Möglichkeit einer auf die Abhaltung der theoretischen Ausbildung eingeschränkten Bewilligung des/der Landeshauptmanns/Landeshauptfrau.
 (3) Im Rahmen der praktischen Ausbildung ist der bestmögliche Theorie-Praxis-Transfer zu gewährleisten.
 (4) Tätigkeiten der Ordinationsassistenz dürfen im Rahmen der Ausbildung gemäß Abs. 1 berufsmäßig unter Anleitung und Aufsicht bereits vor Abschluss der Ausbildung ausgeübt werden (Ordinationsassistenz in Ausbildung), sofern die Ordinationsassistenz in Ausbildung über die entsprechenden Kenntnisse und Fertigkeiten verfügt. Die erfolgreiche Absolvierung der Ausbildung ist innerhalb von drei Jahren ab Aufnahme der Tätigkeit als Ordinationsassistenz in Ausbildung nachzuweisen. Kann nach Ablauf der dreijährigen Frist die erfolgreiche Absolvierung der Ausbildung nicht nachgewiesen werden, erlischt die Berechtigung zur weiteren berufsmäßigen Ausübung der Tätigkeit in der Ordinationsassistenz. Die Unterbrechung der Ausbildung in Folge
@@ -446,13 +446,13 @@ sind berechtigt, die Trainingstherapie gemäß § 27 auszuüben und die Berufsbe
 ist die Berechtigung zur Ausübung der Trainingstherapie auf Antrag der Person, der die Berechtigung gemäß Abs. 2 entzogen wurde, durch den/die Bundesminister/in für Gesundheit wieder zu erteilen und der/die Betreffende in die Liste der zur Ausübung der Trainingstherapie berechtigten Sportwissenschafter/innen einzutragen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40142502","since":"2012-09-26"} -->
+<!-- {"label":"§ 29","id":"NOR40196028","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
 
 **Ausübung der Trainingstherapie**
 § 29. (1) Die Ausübung der Trainingstherapie darf nur im Dienstverhältnis zu
 - 1. dem Rechtsträger einer Krankenanstalt oder
 - 2. dem Rechtsträger einer sonstigen unter ärztlicher Leitung oder Aufsicht stehenden Einrichtung, die der Vorbeugung, Feststellung oder Heilung von Krankheiten dient, oder
-- 3. einem/einer freiberuflich tätigen Arzt/Ärztin oder einer ärztlichen Gruppenpraxis oder
+- 3. einem/einer freiberuflich tätigen Arzt/Ärztin, einer ärztlichen Gruppenpraxis, einer Primärversorgungseinheit oder
 - 4. einem/einer freiberuflich tätigen Physiotherapeuten/-in
 erfolgen.
 (2) Personen, die die Trainingstherapie ausüben, unterliegen den Berufspflichten gemäß § 13.
@@ -684,7 +684,7 @@ zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zustän
 (3) Auch der Versuch gemäß Abs. 1 und 2 ist strafbar.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40179767","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 42","id":"NOR40196029","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
 
 **Inkrafttreten**
 § 42. (1) Dieses Bundesgesetz mit Ausnahme der §§ 27 bis 34 sowie 40 tritt mit 1. Jänner 2013 in Kraft.
@@ -693,6 +693,7 @@ zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zustän
 - 1. § 16 Abs. 3 Z 3, § 19 Abs. 5 und § 23 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 in Kraft sowie
 - 2. § 19 Abs. 4, § 22 Abs. 5, § 36 Abs. 4 und § 38 Abs. 2 letzter Satz, Abs. 4 letzter Satz und Abs. 5 letzter Satz außer Kraft.
 (4) Mit 18. Jänner 2016 treten § 3, § 16 Abs. 1, Abs. 4 Z 4 und 4a, Abs. 5, 11 und 12 und § 19 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2016 in Kraft.
+(5) § 18 Abs. 1 Z 3, § 25 Abs. 1 und § 29 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2017 treten mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40142516","since":"2013-01-01"} -->
