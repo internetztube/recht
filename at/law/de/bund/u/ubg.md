@@ -62,10 +62,10 @@ language_status: "official"
 § 7. Die Unterbringung auf Verlangen darf nur sechs Wochen, auf erneutes Verlangen aber insgesamt längstens zehn Wochen dauern; für das erneute Verlangen gelten die §§ 3 bis 6 sinngemäß. Eine Verlängerung der Unterbringung über diese Fristen hinaus ist nicht zulässig.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40116630","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
+<!-- {"label":"§ 8","id":"NOR40195992","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
 
 **Unterbringung ohne Verlangen**
-§ 8. Eine Person darf gegen oder ohne ihren Willen nur dann in eine psychiatrische Abteilung gebracht werden, wenn ein im öffentlichen Sanitätsdienst stehender Arzt oder ein Polizeiarzt sie untersucht und bescheinigt, daß die Voraussetzungen der Unterbringung vorliegen. In der Bescheinigung sind im einzelnen die Gründe anzuführen, aus denen der Arzt die Voraussetzungen der Unterbringung für gegeben erachtet.
+§ 8. Eine Person darf gegen oder ohne ihren Willen nur dann in eine psychiatrische Abteilung gebracht werden, wenn sie ein/eine im öffentlichen Sanitätsdienst stehende/r Arzt/Ärztin, ein Polizeiarzt/-ärztin oder ein Arzt/eine Ärztin einer Primärversorgungseinheit, die hierfür gemäß § 8 Abs. 7 des Primärversorgungsgesetzes, BGBl. I Nr. 131/2017 verpflichtet wurde, untersucht und bescheinigt, dass die Voraussetzungen der Unterbringung vorliegen. In der Bescheinigung sind im Einzelnen die Gründe anzuführen, aus denen der Arzt die Voraussetzungen der Unterbringung für gegeben erachtet.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40116631","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
