@@ -3036,18 +3036,19 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 § 192. Für die Verjährung der Ersatzansprüche nach diesem Bundesgesetz gelten die Bestimmungen des § 1489 des Allgemeinen Bürgerlichen Gesetzbuches.
 
 ## § 193
-<!-- {"label":"§ 193","id":"NOR40153349","since":"2014-01-01","amended_by":"BGBl. I Nr. 130/2013"} -->
+<!-- {"label":"§ 193","id":"NOR40196049","since":"2017-08-03"} -->
 
 **ABSCHNITT IV**
 **Beziehungen zu den Vertragspartnern**
-§ 193. Hinsichtlich der Beziehungen des Versicherungsträgers zu den Ärzten/Ärztinnen, Zahnärzten/Zahnärztinnen, Dentisten/Dentistinnen, Hebammen, Apothekern/Apothekerinnen, freiberuflich tätigen klinischen Psychologen/Psychologinnen bzw. freiberuflich tätigen Psychotherapeuten/Psychotherapeutinnen, freiberuflich tätigen Heilmasseuren/Heilmasseurinnen, Gruppenpraxen, Krankenanstalten und anderen Vertragspartnern/Vertragspartnerinnen gelten die Bestimmungen des Sechsten Teiles des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß
+§ 193. Hinsichtlich der Beziehungen des Versicherungsträgers zu den Ärzten/Ärztinnen, Zahnärzten/Zahnärztinnen, Dentisten/Dentistinnen, Hebammen, Apothekern/Apothekerinnen, freiberuflich tätigen klinischen Psychologen/Psychologinnen bzw. freiberuflich tätigen Psychotherapeuten/Psychotherapeutinnen, freiberuflich tätigen Heilmasseuren/Heilmasseurinnen, Primärversorgungseinheiten, Gruppenpraxen, Krankenanstalten und anderen Vertragspartnern/Vertragspartnerinnen gelten die Bestimmungen des Sechsten Teiles des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß
 - 1. der gemäß § 340 des Allgemeinen Sozialversicherungsgesetzes eingerichtete Bundesärzteausschuß auch grundsätzliche Fragen, welche die Beziehungen zwischen dem Versicherungsträger und den freiberuflich tätigen Ärzten und Gruppenpraxen betreffen, insbesondere die jeweils abzuschließenden Gesamtverträge, zu beraten hat;
 - 2. die Beziehungen des Versicherungsträgers zu den freiberuflich tätigen Ärzten und Gruppenpraxen durch einen Gesamtvertrag geregelt werden, der für den Versicherungsträger durch den Hauptverband der österreichischen Sozialversicherungsträger mit der Österreichischen Ärztekammer abzuschließen ist und der Zustimmung des Versicherungsträgers bedarf;
 - 2a. die Beziehungen des Versicherungsträgers zu den freiberuflich tätigen Zahnärzten/Zahnärztinnen und Gruppenpraxen durch einen Gesamtvertrag geregelt werden, der für den Versicherungsträger durch den Hauptverband der österreichischen Sozialversicherungsträger mit der Österreichischen Zahnärztekammer abzuschließen ist und der Zustimmung des Versicherungsträgers bedarf;
 - 3. die gemäß § 342 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes zu treffenden Vereinbarungen über die Vergütung der ärztlichen Tätigkeit nach Einzelleistungen nach einem bundeseinheitlichen Tarif zu erfolgen haben;
 - 4. die Bestimmungen des § 343a des Allgemeinen Sozialversicherungsgesetzes entsprechend auch auf die Durchführung der Untersuchungen bzw. Maßnahmen gemäß den §§ 88, 89 und 89a anzuwenden sind;
 - 5. die für jedes Land gemäß den §§ 344 und 345 des Allgemeinen Sozialversicherungsgesetzes errichteten Kommissionen bzw. die gemäß § 346 des Allgemeinen Sozialversicherungsgesetzes errichtete Bundesschiedskommission auch zuständig ist, wenn am Verfahren der Versicherungsträger beteiligt ist;
-- 6. die Bestimmungen des § 350 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes auch auf Verschreibungen von Heilmitteln in den Fällen des § 85 Abs. 2 lit. b anzuwenden sind.
+- 6. die Bestimmungen des § 350 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes auch auf Verschreibungen von Heilmitteln in den Fällen des § 85 Abs. 2 lit. b anzuwenden sind;
+- 7. der Primärversorgungsvertrag mit einer Primärversorgungseinheit von der Sozialversicherungsanstalt der gewerblichen Wirtschaft abgeschlossen wird.
 
 ## § 194
 <!-- {"label":"§ 194","id":"NOR40167796","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
@@ -5447,6 +5448,12 @@ gemäß BGBl. II Nr. 576/2020 idF BGBl. II Nr. 36/2021für 2021: gleichbleibend 
 
 **Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 125/2017**
 § 367. Die §§ 41 Abs. 3, 117a Abs. 2, 194b samt Überschrift, 298 Abs. 12 und 306 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2017 treten mit 1. Juli 2017 in Kraft.
+
+## § 368
+<!-- {"label":"§ 368","id":"NOR40196054","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
+
+**Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 131/2017**
+§ 368. § 193 erster Satz sowie die Z 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2017 tritt mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
