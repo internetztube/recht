@@ -314,7 +314,7 @@ additiv zugeschlagen und bei den Ausgabenobergrenzen über die Laufzeit und bei 
 (4) In der Bundes-Zielsteuerungskommission ist sicherzustellen, dass der Österreichischen Ärztekammer und den betroffenen gesetzlichen Interessensvertretungen frühzeitig und strukturiert, mindestens aber vier Wochen vor Beschlussfassung des ÖSG in der Bundes-Zielsteuerungskommission die Möglichkeit zur Stellungnahme eingeräumt wird. Dazu sind die für die Beschlussfassung vorgesehenen Planungsunterlagen zu übermitteln.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40190709","since":"2017-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40195986","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
 
 **Inhalte des RSG**
 § 21. (1) Die Sozialversicherungsträger haben sicherzustellen, dass die RSG gemeinsam mit den Ländern entsprechend den Vorgaben des ÖSG bezüglich Inhalten, Planungshorizonten und Planungsrichtwerten kontinuierlich weiterentwickelt und regelmäßig revidiert werden.
@@ -322,7 +322,7 @@ additiv zugeschlagen und bei den Ausgabenobergrenzen über die Laufzeit und bei 
 (3) Die Sozialversicherungsträger haben sicherzustellen, dass der RSG jedenfalls Folgendes beinhaltet:
 - 1. Festlegung der Kapazitätsplanungen standortbezogen für den akutstationären Bereich mit Angabe der Kapazitäten, Organisationsformen, Versorgungsstufen, Referenz-, Spezial- und Expertisezentren je Fachbereich (im Sinne des ÖSG);
 - 2. Festlegung der Kapazitätsplanungen für die ambulante Versorgung für die Leistungserbringer im Sinne des § 18 Abs. 1 Z1 – soweit noch nicht vorliegend – gesamthaft mit Angabe der Kapazitäten und Betriebsformen von Spitalsambulanzen sowie Versorgungstypen im ambulanten Bereich sowie Versorgungsaufträgen nach Fachbereichen auf Ebene der Versorgungsregionen (im Sinne des ÖSG);
-- 3. Stärkung der Primärversorgung durch Ausbau von wohnortnahen multiprofessionellen und/oder interdisziplinären Versorgungsangeboten entsprechend Art. 6 der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens sowie § 18 Abs. 7 Z 2 und Bereinigung von Parallelstrukturen;
+- 3. Stärkung der Primärversorgung durch Ausbau von wohnortnahen, multiprofessionellen und/oder interdisziplinären Versorgungsangeboten entsprechend Art. 6 der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens sowie § 18 Abs. 7 Z 2 und Bereinigung von Parallelstrukturen; beim Ausbau der Primärversorgung nach dem Primärversorgungsgesetz, BGBl. I Nr. 131/2017 (PrimVG) ist, um den unterschiedlichen Versorgungsbedürfnissen der Bevölkerung nachkommen zu können, im Hinblick auf das im Art. 31 Abs. 1 letzter Satz der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens genannte Planungsziel im jeweiligen Bundesland ein ausgewogenes Verhältnis zwischen den Versorgungsangeboten als Netzwerk oder Zentrum sicherzustellen;
 - 4. Abbildung der überregionalen Versorgungsplanung gemäß § 20 Abs. 1 Z 9 inklusive Definition von Versorgungsgebieten je Standort;
 - 5. Transparente Berücksichtigung der Versorgung inländischer und ausländischer Gastpatientinnen und -patienten.
 Dabei ist auf die Bestimmungen in Abs. 3 und 5 des Art. 6 der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens sowie in § 3 Abs. 2, 2b und 2c und § 3a Abs. 2 und 3 KAKuG Bedacht zu nehmen.
@@ -330,7 +330,9 @@ Dabei ist auf die Bestimmungen in Abs. 3 und 5 des Art. 6 der Vereinbarung gemä
 (5) Die Sozialversicherungsträger haben darauf zu achten, dass im Umsetzung des Art. 6 der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens die Kapazitätsplanung für den gesamten ambulanten Bereich in den RSG insbesondere auf die Stärkung der ambulanten Versorgung durch Ausbau von wohnortnahen multiprofessionellen und/oder interdisziplinären Versorgungsangeboten und die Bereinigung von Parallelstrukturen abzielt.
 (6) (Grundsatzbestimmung) Die Landesgesetzgebung hat in Angelegenheiten des Art. 12 Abs. 1 Z 1 B-VG sicherzustellen, dass bei der Kapazitätsplanung für den gesamten ambulanten Bereich die Vorgaben des Abs. 5 eingehalten werden.
 (7) Die RSG sind gemäß der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens auf Landesebene zwischen dem jeweiligen Land und der Sozialversicherung festzulegen. Der Bund ist bereits im Entwurfsstadium eines RSG entsprechend zu informieren und es ist mit dem Bund vor Einbringung zur Beschlussfassung insbesondere das Vorliegen der Rechts- und ÖSG-Konformität abzustimmen.
-(8) Die Vertreterinnen und Vertreter des Bundes und der Sozialversicherung haben in der jeweiligen Landes-Zielsteuerungskommission sicherzustellen, dass der jeweiligen Landesärztekammer und den betroffenen gesetzlichen Interessensvertretungen frühzeitig und strukturiert mindestens aber vier Wochen vor Beschlussfassung des RSG in der jeweiligen Landes-Zielsteuerungskommission die Möglichkeit zur Stellungnahme eingeräumt wird, der Ärztekammer insbesondere hinsichtlich der Umsetzbarkeit im Stellenplan (§ 342 Abs. 1 Z 1 ASVG). Dazu sind die für die Beschlussfassung vorgesehenen Planungsunterlagen zu übermitteln.
+(8) Eine Primärversorgungseinheit im Sinne des § 2 Abs. 4 des Primärversorgungsgesetzes gilt auch dann als im RSG abgebildet, wenn der Bedarf nach § 20 Abs. 1 Z 8 für die Errichtung einer solchen durch Beschluss der Landes-Zielsteuerungskommission festgestellt wurde.
+(9) Ergänzend zu Abs. 3 und 4 obliegt es bei Bedarf auch den gesetzlichen Berufsvertretungen der Gesundheitsdiensteanbieterinnen und -anbieter einen Vorschlag an das Land oder die Sozialversicherung auf Planung der Primärversorgung in einem bestimmten Einzugsgebiet und auf Beschlussfassung in der Landes-Zielsteuerungskommission zu richten. Sofern nicht das jeweilige Land die jeweilige Landes-Zielsteuerungskommission zeitnah mit einem solchen Vorschlag befasst, hat dies durch die jeweilige Gebietskrankenkasse zu erfolgen.
+(10) Die Vertreterinnen und Vertreter des Bundes und der Sozialversicherung haben in der jeweiligen Landes-Zielsteuerungskommission sicherzustellen, dass der jeweiligen Landesärztekammer und den betroffenen gesetzlichen Interessenvertretungen frühzeitig und strukturiert – mindestens aber vier Wochen vor Beschlussfassung einer den RSG betreffenden Angelegenheit in der jeweiligen Landes-Zielsteuerungskommission – die Möglichkeit zur Stellungnahme eingeräumt wird, der Ärztekammer insbesondere hinsichtlich der Umsetzbarkeit im Stellenplan (§ 342 Abs. 1 Z 1 ASVG). Dazu sind die für die Beschlussfassung vorgesehenen Planungsunterlagen zu übermitteln.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40190710","since":"2017-01-01"} -->
@@ -586,11 +588,13 @@ zur Kenntnis zu bringen.
 § 40. Mit der Vollziehung dieses Bundesgesetzes ist, soweit darin nichts anderes angeordnet ist, die/der für das Gesundheitswesen zuständige Bundesministerin/Bundesminister betraut.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40190729","since":"2017-01-01"} -->
+<!-- {"label":"§ 41","id":"NOR40195987","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
 
 **Inkrafttreten und Außerkrafttreten**
 § 41. (1) Dieses Gesetz tritt mit 1. Jänner 2017 in Kraft.
 (2) Das Bundesgesetz zur partnerschaftlichen Zielsteuerung-Gesundheit, BGBl. I Nr. 81/2013, tritt mit Ablauf des 31. Dezember 2016 außer Kraft.
+(3) § 21 Abs. 3 Z 3 sowie Abs. 8 bis 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2017 treten mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
+(4) Werden bis zum 31. Dezember 2021 mehr als 75 Primärversorgungseinheiten errichtet, so bedarf dies eines Einvernehmens zwischen der Landeszielsteuerungs-Kommission und der jeweiligen Landesärztekammer. Für den Zeitraum von 1. Jänner 2022 bis 31. Dezember 2025 ist nach Maßgabe einer abzuschließenden Vereinbarung nach Art. 15a B-VG und den darin enthaltenen Planungsvorgaben ein neuer Zielwert sowie die Möglichkeit bei Einvernehmen zwischen der Landeszielsteuerungs-Kommission und der jeweiligen Landesärztekammer diesen Zielwert zu überschreiten, gesetzlich vorzusehen.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40190730","since":"2017-01-01"} -->
