@@ -273,16 +273,10 @@ nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dien
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40120586","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 18","id":"NOR40196018","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
 
 **Berufsausübung**
-§ 18. Eine Berufsausübung kann
-- 1. freiberuflich und/oder
-- 2. im Dienstverhältnis zu einer Krankenanstalt und/oder
-- 3. im Dienstverhältnis zu Einrichtungen der Geburtsvorbereitung und -nachbetreuung und/oder
-- 4. im Dienstverhältnis zu freiberuflich tätigen Ärztinnen/Ärzten und/oder
-- 5. im Dienstverhältnis zu Gruppenpraxen gemäß § 52a ÄrzteG 1998
-erfolgen.
+§ 18. Die Ausübung des Hebammenberufs kann freiberuflich und/oder im Dienstverhältnis erfolgen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40097181","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -750,7 +744,7 @@ in österreichisches Recht umgesetzt.
 (6) § 54a Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2002 tritt mit 1. Jänner 2003 in Kraft.
 
 ## § 62a
-<!-- {"label":"§ 62a","id":"NOR40179718","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 62a","id":"NOR40196019","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
 
 § 62a. (1) Mit 1. Juni 2002 treten
 - 1. § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2002 sowie
@@ -772,6 +766,7 @@ in Kraft.
 - 1. § 12 Abs. 2 Z 3 und § 42b in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 in Kraft sowie
 - 2. § 12 Abs. 7, § 17 Abs. 4, § 21 Abs. 6 letzter Satz, § 38 Abs. 3 und § 42b Abs. 2 außer Kraft.
 (9) Mit 18. Jänner 2016 treten § 12 Abs. 1 Z 3, Abs. 5 Z 4 und 4a, Abs. 6 und 7, § 21 Abs. 2 Z 2 bis 4, § 22 Abs. 4, § 22a Abs. 7, § 41 Abs. 6 und § 61b Z 1, 2, 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2016 in Kraft.
+(10) § 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2017 tritt mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40097202","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
