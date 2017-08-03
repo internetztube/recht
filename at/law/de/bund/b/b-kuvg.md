@@ -1695,13 +1695,14 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 § 127. Für die Verjährung der Ersatzansprüche nach diesem Bundesgesetz gelten die Bestimmungen des § 1489 des Allgemeinen Bürgerlichen Gesetzbuches.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR40153353","since":"2014-01-01","amended_by":"BGBl. I Nr. 130/2013"} -->
+<!-- {"label":"§ 128","id":"NOR40196079","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
 
 **ABSCHNITT III**
 **Beziehungen zu den Vertragspartnern**
-§ 128. Hinsichtlich der Beziehungen der Versicherungsanstalt zu den Ärzten/Ärztinnen, Zahnärzten/Zahnärztinnen, Dentisten/Dentistinnen, Hebammen, Apothekern/Apothekerinnen, freiberuflich tätigen klinischen Psychologen/Psychologinnen, freiberuflich tätigen Psychotherapeuten/Psychotherapeutinnen, freiberuflich tätigen Heilmasseuren/Heilmasseurinnen, Pflegepersonen, die medizinische Hauskrankenpflege nach § 71 erbringen, Gruppenpraxen, Krankenanstalten und anderen Vertragspartnern/Vertragspartnerinnen gelten die Bestimmungen des Sechsten Teiles des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß
+§ 128. Hinsichtlich der Beziehungen der Versicherungsanstalt zu den Ärzten/Ärztinnen, Zahnärzten/Zahnärztinnen, Dentisten/Dentistinnen, Hebammen, Apothekern/Apothekerinnen, freiberuflich tätigen klinischen Psychologen/Psychologinnen, freiberuflich tätigen Psychotherapeuten/Psychotherapeutinnen, freiberuflich tätigen Heilmasseuren/Heilmasseurinnen, Primärversorgungseinheiten, Pflegepersonen, die medizinische Hauskrankenpflege nach § 71 erbringen, Gruppenpraxen, Krankenanstalten und anderen Vertragspartnern/Vertragspartnerinnen gelten die Bestimmungen des Sechsten Teiles des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß
 - 1. der gemäß § 340 des Allgemeinen Sozialversicherungsgesetzes eingerichtete Bundesärzteausschuß auch grundsätzliche Fragen, welche die Beziehungen zwischen der Versicherungsanstalt und den freiberuflich tätigen Ärzten und Gruppenpraxen betreffen, insbesondere die jeweils abzuschließenden Gesamtverträge, zu beraten hat;
-- 2. die für jedes Land gemäß den §§ 344 und 345 des Allgemeinen Sozialversicherungsgesetzes errichteten Kommissionen und die gemäß § 346 des Allgemeinen Sozialversicherungsgesetzes errichtete Bundesschiedskommission auch zuständig ist, wenn am Verfahren die Versicherungsanstalt öffentlich Bediensteter beteiligt ist.
+- 2. die für jedes Land gemäß den §§ 344 und 345 des Allgemeinen Sozialversicherungsgesetzes errichteten Kommissionen und die gemäß § 346 des Allgemeinen Sozialversicherungsgesetzes errichtete Bundesschiedskommission auch zuständig ist, wenn am Verfahren die Versicherungsanstalt öffentlich Bediensteter beteiligt ist;
+- 3. der Primärversorgungsvertrag mit einer Primärversorgungseinheit von der Versicherungsanstalt öffentlich Bediensteter abgeschlossen wird.
 
 ## § 129
 <!-- {"label":"§ 129","id":"NOR40154147","since":"2014-01-01","amended_by":"BGBl. I Nr. 139/2013"} -->
@@ -2922,6 +2923,12 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 
 **Schlussbestimmung zu Art. 7 des Bundesgesetzes BGBl. I Nr. 126/2017**
 § 250. § 53 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2017 tritt mit 1. Jänner 2018 in Kraft.
+
+## § 251
+<!-- {"label":"§ 251","id":"NOR40196081","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
+
+**Schlussbestimmung zu Art. 6 des Bundesgesetzes BGBl. I Nr. 131/2017**
+§ 251. § 128 erster Satz sowie die Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2017 tritt mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
