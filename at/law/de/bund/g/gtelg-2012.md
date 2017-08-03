@@ -157,7 +157,7 @@ vorsehen, oder
 (3) Die Dokumentation gemäß Abs. 1 ist auf Verlangen des Bundesministers für Gesundheit diesem zu übermitteln.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40144683","since":"2013-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40195996","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
 
 **3. Abschnitt**
 **Informationsmanagement**
@@ -167,7 +167,7 @@ vorsehen, oder
 - 2. Verbesserung der Information über gesundheitsbezogene Dienste sowie
 - 3. Unterstützung von Planungsaktivitäten und für die Berichterstattung (§ 11)
 einen eHealth-Verzeichnisdienst (eHVD) zu betreiben.
-(2) Gesundheitsdiensteanbieter sind von den Registrierungsstellen in den eHVD einzutragen.
+(2) Gesundheitsdiensteanbieter sind von den Registrierungsstellen in den eHVD einzutragen. Sind Gesundheitsdiensteanbieter in eine Primärversorgungseinheit gemäß Primärversorgungsgesetz (PrimVG), BGBl. I Nr. 131/2017, eingebunden, ist auch diese als „Gesundheitsdiensteanbieter“ von den Registrierungsstellen in den eHVD einzutragen.
 (3) Die Eintragung der in § 10 Abs. 1 genannten Daten in den eHVD und deren Austragung aus dem eHVD erfolgt:
 - 1. durch laufende elektronische Übermittlung aus:
   - a) der Ärzteliste gemäß § 27 ÄrzteG 1998,
@@ -516,10 +516,37 @@ zur Ermittlung der durch ELGA verfügbar gemachten ELGA-Gesundheitsdaten gemäß
 - 4. des Protokollierungssystems (§ 22) sowie
 - 5. des Zugangsportals (§ 23).
 
-## § 25
-<!-- {"label":"§ 25","id":"NOR40144700","since":"2013-01-01"} -->
+## § 24a
+<!-- {"label":"§ 24a","id":"NOR40196000","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
 
 **5. Abschnitt**
+**eHealth-Anwendungen**
+**Primärversorgung**
+§ 24a. (1) Gesundheitsdiensteanbieter, die in eine Primärversorgungseinheit gemäß PrimVG, eingebunden sind, sind berechtigt:
+- 1. zum Zweck der eindeutigen Identifikation die Daten des Zentralen Patientenindex (§ 18) zu verwenden,
+- 2. sämtliche Daten, die sie rechtlich zulässigerweise verwenden dürfen, allen Gesundheitsdiensteanbietern derselben Primärversorgungseinheit, zur Verfügung zu stellen,
+- 3. sämtliche Daten, die von anderen Gesundheitsdiensteanbietern derselben Primärversorgungseinheit im Rahmen der Primärversorgungseinheit zur Verfügung gestellt wurden, zu verwenden, wobei eine personenbezogene Verwendung ausschließlich zu Gesundheitszwecken gemäß § 9 Z 12 DSG 2000, ausgenommen für die Verwaltung von Gesundheitsdiensten, durch
+  - a) die in der Primärversorgungseinheit gemäß PrimVG eingebundenen Gesundheitsdiensteanbieter selbst sowie
+  - b) Personen, die die in lit. a genannten Gesundheitsdiensteanbieter bei der Ausübung ihrer Tätigkeit unterstützen und im konkreten Fall von diesen dazu angewiesen wurden,
+erfolgen darf, sowie
+- 4. die Identifikation
+  - a) sinngemäß in jeder Form des § 18 Abs. 4 sowie
+  - b) durch Abfrage des Zentralen Patientenindexes
+vorzunehmen.
+(2) Gesundheitsdiensteanbieter, die in eine Primärversorgungseinheit gemäß § 2 Abs. 5 Z 2 PrimVG eingebunden sind,
+- 1. tragen individuell jedenfalls die Verantwortung für die Einhaltung
+  - a) ihrer Berufspflichten,
+  - b) ihrer datenschutzrechtlichen Pflichten sowie
+  - c) der technisch-organisatorischen Spezifikationen gemäß § 28 Abs. 2a und
+- 2. haben Daten nach Abs. 1 Z 2 mindestens zehn Jahre lang zu speichern.
+(3) Für Zwecke des PrimVG dürfen die ELGA-Komponenten gemäß § 24 Abs. 1 mit folgenden Maßgaben verwendet werden:
+- 1. mit dem Austritt von Gesundheitsdiensteanbietern aus Primärversorgungseinheiten ist sicherzustellen, dass die Berechtigungen gemäß Abs. 1 nicht mehr ausgeübt werden können;
+- 2. Gesundheitsdiensteanbieter, die keine ELGA-Gesundheitsdiensteanbieter sind, dürfen nicht auf ELGA zugreifen.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40195997","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
+
+**6. Abschnitt**
 **Schlussbestimmungen**
 **Verwaltungsstrafbestimmungen**
 § 25. (1) Wer
@@ -538,13 +565,14 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (3) In den Fällen des Abs. 1 Z 8 und des Abs. 2 ist auch der Versuch strafbar.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40192283","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 26","id":"NOR40195998","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
 
 **Inkrafttreten**
 § 26. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2013 in Kraft.
 (2) Das Gesundheitstelematikgesetz, BGBl. I Nr. 179/2004, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 36/2010, tritt mit Ablauf des 31. Dezember 2012 außer Kraft.
 (3) § 7 Abs. 1 und § 28 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 treten mit 1. Juli 2016 in Kraft.
 (4) § 14 Abs. 5 und 6, § 24 Abs. 3 sowie § 28 Abs. 2 Z 5 in der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 40/2017, treten mit dem der Kundmachung folgenden Tag in Kraft.
+(5) § 9 Abs. 2, § 24a samt Überschriften, die Überschrift des 6. Abschnitts sowie § 28 Abs. 2a und 3 in der Fassung des Bundesgesetzes, BGBl. I Nr. 131/2017, treten mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40144702","since":"2013-01-01"} -->
@@ -604,7 +632,7 @@ zu dokumentieren. Die Angaben zur Erreichbarkeit sind laufend aktuell zu halten.
 (15) Bis zum 30. Juni 2016 ist § 6 nicht auf die Weitergabe von Gesundheitsdaten per Funk zum Zwecke der Einsatzorganisation bei Rettungsdiensten anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40192284","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 28","id":"NOR40195999","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
 
 **Verordnungsermächtigungen und Weisungsrechte**
 § 28. (1) Der Bundesminister für Gesundheit hat auf Grundlage dieses Gesetzes mit Verordnung festzulegen:
@@ -640,7 +668,10 @@ in ELGA zu verwenden sind, wobei nach Abschluss eines einheitlichen Standardisie
 - 10. den Zeitpunkt, ab dem eine einheitliche Nomenklatur für ELGA-Gesundheitsdaten (§ 2 Z 9) verwendet werden muss,
 - 11. den Betreiber des Berechtigungssystems gemäß § 21 bzw. den Betreiber des Protokollierungssystems gemäß § 22 sowie
 - 12. den Beginn und das Ende von Testphasen für ELGA in Verbindung mit Z 1, 3 und 4 samt einer allfälligen, unabhängigen Evaluierung.
-(3) Vor Erlassung einer Verordnung gemäß Abs. 2 hat jedenfalls eine Anhörung der Rechtsträger von Krankenanstalten gemäß § 3 Abs. 2b KAKuG, die über Landesgesundheitsfonds abgerechnet werden, der Allgemeinen Unfallversicherungsanstalt, soweit sie gemäß § 24 Abs. 2 ASVG Krankenanstalten betreibt, der Österreichischen Ärztekammer, der Österreichischen Apothekerkammer, der Österreichischen Zahnärztekammer, der Wirtschaftskammer Österreich, des Hauptverbandes, der Arbeitsgemeinschaft der Patientenanwälte sowie der Länder zu erfolgen.
+(2a) Die Bundesministerin für Gesundheit und Frauen hat auf Grundlage des 5. Abschnittes mit Verordnung Folgendes festzulegen:
+- 1. die Struktur, das Format sowie die Standards gemäß § 27 Abs. 7, 8 und 9, die im Rahmen der eHealth-Anwendung „Primärversorgung“ (§ 24a) zu verwenden sind, wobei international anerkannte Standards, die wirtschaftliche Vertretbarkeit sowie der Stand der technischen Möglichkeiten hinsichtlich des Detaillierungsgrades der Strukturen bei den betroffenen Gesundheitsdiensteanbietern zu berücksichtigen sind sowie
+- 2. den jeweiligen Zeitpunkt, ab dem die technisch-organisatorischen Spezifikationen gemäß Z 1 jedenfalls anzuwenden sind.
+(3) Vor Erlassung einer Verordnung gemäß Abs. 2 und Abs. 2a hat jedenfalls eine Anhörung der Rechtsträger von Krankenanstalten gemäß § 3 Abs. 2b KAKuG, die über Landesgesundheitsfonds abgerechnet werden, der Allgemeinen Unfallversicherungsanstalt, soweit sie gemäß § 24 Abs. 2 ASVG Krankenanstalten betreibt, der Österreichischen Ärztekammer, der Österreichischen Apothekerkammer, der Österreichischen Zahnärztekammer, der Wirtschaftskammer Österreich, des Hauptverbandes, der Arbeitsgemeinschaft der Patientenanwälte sowie der Länder zu erfolgen.
 (4) Der Bundesminister für Gesundheit hat nach Anhörung der jeweiligen betroffenen gesetzlichen Interessenvertretungen, unter Berücksichtigung des § 27 Abs. 13, mit Verordnung für bestimmte Gesundheitsdiensteanbieter jeweils den Zeitpunkt festzulegen, ab dem die Weitergabe von Gesundheitsdaten unter den erleichterten Bedingungen des § 27 Abs. 10 und 12 jedenfalls nicht mehr zulässig ist.
 (5) Bei der Vollziehung der §§ 16a und 18 ist der Hauptverband an die Weisungen des Bundesministers für Gesundheit gebunden.
 
