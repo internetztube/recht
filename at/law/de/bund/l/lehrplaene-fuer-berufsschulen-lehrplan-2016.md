@@ -223,11 +223,15 @@ festzulegen. Darüber hinaus können zur Erlangung der festgelegten Ausbildungsz
 § 5. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40186265","since":"2016-09-01"} -->
+<!-- {"label":"§ 6","id":"NOR40196319","since":"2017-08-04","amended_by":"BGBl. II Nr. 212/2017"} -->
 
 **Inkrafttreten; Außerkraftreten**
 § 6. (1) Die Landesschulräte werden gemäß § 6 Abs. 1 des Schulorganisationsgesetzes ermächtigt, die in den nachstehenden Absätzen vorgesehenen Inkrafttretenstermine um bis zu einem Jahr zu verschieben, soweit dies aus organisatorischen Gründen (zB aus Gründen der Lehrerinnen- und Lehrerversorgung oder aus räumlichen Gründen) erforderlich ist. Gleichzeitig ist ein in diesem Zusammenhang allenfalls erforderliches Verschieben des Außerkrafttretens von Anlagen gemäß den nachstehenden Absätzen vorzunehmen.
-(2) Diese Verordnung sowie die in den Anlagen enthaltenen Rahmenlehrpläne (mit Ausnahme der Lehrpläne für den Religionsunterricht) treten hinsichtlich der 1. Klasse mit 1. September 2016, hinsichtlich der 2. Klasse mit 1. September 2017, hinsichtlich der 3. Klasse mit 1. September 2018 und hinsichtlich der 4. Klasse mit 1. September 2019 in Kraft. Die Verordnungen der Landesschulräte können bereits mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt erlassen werden; sie dürfen jedoch nicht vor dem Inkrafttreten der betreffenden Anlage in Kraft gesetzt werden.
+(2) Diese Verordnung sowie die in den Anlagen enthaltenen Rahmenlehrpläne (mit Ausnahme der Lehrpläne für den Religionsunterricht) in der Fassung der Verordnung BGBl. II Nr. 211/2016 treten hinsichtlich der 1. Klasse mit 1. September 2016, hinsichtlich der 2. Klasse mit 1. September 2017, hinsichtlich der 3. Klasse mit 1. September 2018 und hinsichtlich der 4. Klasse mit 1. September 2019 in Kraft.
+(3) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 212/2017 treten wie folgt in Kraft:
+- 1. § 1, die Anlagen 65, 129, 158 und 166 bis 196 (mit Ausnahme der Lehrpläne für den Religionsunterricht) treten hinsichtlich der 1. Klasse mit 1. September 2017, hinsichtlich der 2. Klasse mit 1. September 2018, hinsichtlich der 3. Klasse mit 1. September 2019 und hinsichtlich der 4. Klasse mit 1. September 2020 klassenweise aufsteigend in Kraft.
+- 2. § 5a tritt mit 1. September 2017 in Kraft.
+- 3. § 3 Abs. 1a und die Anlagen 1, 8, 22, 59, 120, 148 und 160 treten hinsichtlich der 1. und 2. Klasse mit 1. September 2017, hinsichtlich der 3. Klasse mit 1. September 2018 und hinsichtlich der 4. Klasse klassenweise aufsteigend mit 1. September 2019 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40186266","since":"2016-09-01"} -->
