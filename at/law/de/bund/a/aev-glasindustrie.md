@@ -13,27 +13,25 @@ language_status: "official"
 # Begrenzung von Abwasseremissionen aus der Herstellung und Verarbeitung von Glas und künstlichen Mineralfasern
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40164421","since":"2014-08-19","amended_by":"BGBl. II Nr. 203/2014"} -->
+<!-- {"label":"§ 1","id":"NOR40164432","since":"2017-08-19","amended_by":"BGBl. II Nr. 203/2014"} -->
 
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben bzw. Anlagen mit den Tätigkeiten
 - 1. Satzbereiten, Schmelzen und Formgeben von Glas, Glasfasern und künstlichen Mineralfasern oder
 - 2. Reinigen der Abluft aus Tätigkeiten gemäß Z 1 unter Einsatz von wässrigen Medien
-in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage A festgelegten Emissionsbegrenzungen vorzuschreiben.
-(2) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben bzw. Anlagen mit der Tätigkeit
-mechanisches Bearbeiten (Pressen, Trennen, Biegen, Wölben, Vorspannen, Schleifen, Polieren, Fräsen) von Flachglas, Spezialglas, optischem Glas oder Bleiglas
-in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage B festgelegten Emissionsbegrenzungen vorzuschreiben. Nicht eingeleitet werden dürfen Schleifschlämme der mechanischen Bearbeitung.
+in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage A festgelegten Emissionsbegrenzungen vorzuschreiben. Halogenorganische Verbindungen aus dem Einsatz in Roh-, Arbeits- und Hilfsstoffen dürfen nicht eingeleitet werden; die Anforderung gilt als eingehalten, wenn die eingesetzten Roh-, Arbeits- und Hilfsstoffe halogenorganische Verbindungen nicht enthalten.
+(2) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben bzw. Anlagen mit der Tätigkeit mechanisches Bearbeiten (Pressen, Trennen, Biegen, Wölben, Vorspannen, Schleifen, Polieren, Fräsen) von Flachglas, Spezialglas, optischem Glas oder Bleiglas in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage B festgelegten Emissionsbegrenzungen vorzuschreiben. Nicht eingeleitet werden dürfen halogenorganische Verbindungen aus dem Einsatz in Roh-, Arbeits- und Hilfsstoffen sowie Schleifschlämme der mechanischen Bearbeitung. Das Einbringungsverbot für halogenorganische Verbindungen gilt als eingehalten, wenn die eingesetzten Roh-, Arbeits- und Hilfsstoffe diese Stoffe nicht enthalten.
 (3) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben bzw. Anlagen mit den Tätigkeiten
 - 1. chemisches Bearbeiten (Säurepolieren, Ätzen, Mattieren) von Spezialglas, optischem Glas oder Bleiglas oder
 - 2. Reinigen der Abluft aus Tätigkeiten gemäß Z 1 mit wässrigen Medien
-in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage C festgelegten Emissionsbegrenzungen vorzuschreiben. Nicht eingeleitet werden dürfen Ätzschlamm aus der chemischen Bearbeitung sowie Abwasser aus der Reinigung von Abluft der chemischen Behandlung von Oberflächen aus Bleiglas, optischem Glas und Spezialglas.
+in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage C festgelegten Emissionsbegrenzungen vorzuschreiben. Nicht eingeleitet werden dürfen halogenorganische Verbindungen aus dem Einsatz in Roh-, Arbeits- und Hilfsstoffen, Ätzschlamm aus der chemischen Bearbeitung sowie Abwasser aus der Reinigung von Abluft der chemischen Behandlung von Oberflächen aus Bleiglas, optischem Glas und Spezialglas. Das Einbringungsverbot für halogenorganische Verbindungen gilt als eingehalten, wenn die eingesetzten Roh-, Arbeits- und Hilfsstoffe diese Stoffe nicht enthalten.
 (4) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben bzw. Anlagen mit den Tätigkeiten
 - 1. Versilbern und Verkupfern von Flachglas (Spiegelherstellen),
 - 2. Versilbern von kleinstückigen Glaskörpern
-in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage D festgelegten Emissionsbegrenzungen vorzuschreiben. Nicht eingeleitet werden dürfen kupfer- oder silberhaltige Schlämme.
+in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage D festgelegten Emissionsbegrenzungen vorzuschreiben. Nicht eingeleitet werden dürfen halogenorganische Verbindungen aus dem Einsatz in Roh-, Arbeits- und Hilfsstoffen sowie kupfer- oder silberhaltige Schlämme. Das Einbringungsverbot für halogenorganische Verbindungen gilt als eingehalten, wenn die eingesetzten Roh-, Arbeits- und Hilfsstoffe diese Stoffe nicht enthalten.
 (5) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben bzw. Anlagen mit den Tätigkeiten
 - 1. Weiterverarbeiten von Glasfasern oder künstlichen Mineralfasern zu Textilglaserzeugnissen oder Dämmstoffen,
 - 2. Reinigen der Abluft aus Tätigkeiten gemäß Z 1 unter Einsatz von wässrigen Medien
-in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage E festgelegten Emissionsbegrenzungen vorzuschreiben.
+in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage E festgelegten Emissionsbegrenzungen vorzuschreiben. Halogenorganische Verbindungen aus dem Einsatz in Roh-, Arbeits- und Hilfsstoffen dürfen nicht eingeleitet werden; die Anforderung gilt als eingehalten, wenn die eingesetzten Roh-, Arbeits- und Hilfsstoffe halogenorganische Verbindungen nicht enthalten.
 (6) Die Abs. 1 bis 5 gelten nicht für die Einleitung von
 - 1. Abwasser aus Kühlsystemen und Dampferzeugern (§ 4 Abs. 2 Z 4.1 der Allgemeinen Abwasseremissionsverordnung (AAEV), BGBl. Nr. 186/1996),
 - 2. Abwasser aus der Wasseraufbereitung (§ 4 Abs. 2 Z 4.4 AAEV),
@@ -72,9 +70,9 @@ in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage
   - c) Einsatz physikalischer-chemischer, bei Direkteinleitern auch biologischer Abwasserreinigungsverfahren wie z. B. Belebtschlamm(verfahren) und Biofiltration; vom Abwasser gesonderte Entsorgung der Produktionsrückstände sowie der Rückstände aus der Abwasserreinigung als Abfall.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40164422","since":"2014-08-19","amended_by":"BGBl. II Nr. 203/2014"} -->
+<!-- {"label":"§ 2","id":"NOR40164433","since":"2017-08-19","amended_by":"BGBl. II Nr. 203/2014"} -->
 
-§ 2. Durch nachstehend genannte Parameter der Anlagen A bis E werden gefährliche Abwasserinhaltsstoffe gemäß § 33b Abs. 2 und 11 des Wasserrechtsgesetzes 1959 (WRG), BGBl. Nr. 215/1959, in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2013, erfasst: Antimon, Arsen, Barium, Blei, Cadmium, Chrom-Gesamt, Kupfer, Nickel, Silber, Zink, Zinn, Ammonium, AOX, Kohlenwasserstoff-Index und Phenolindex.
+§ 2. Durch nachstehend genannte Parameter der Anlagen A bis E werden gefährliche Abwasserinhaltsstoffe gemäß § 33b Abs. 2 und 11 des Wasserrechtsgesetzes 1959 (WRG), BGBl. Nr. 215/1959, in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2013, erfasst: Antimon, Arsen, Barium, Blei, Cadmium, Chrom-Gesamt, Kupfer, Nickel, Silber, Zink, Zinn, Ammonium, Kohlenwasserstoff-Index und Phenolindex.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40164423","since":"2014-08-19","amended_by":"BGBl. II Nr. 203/2014"} -->
@@ -164,7 +162,7 @@ in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage
 - i) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für die Parameter Biochemischer Sauerstoffbedarf. Für die Überwachung der Abwasserbeschaffenheit kann entweder der Parameter TOC oder der Parameter CSB eingesetzt werden.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40164437","since":"2014-08-19","amended_by":"BGBl. II Nr. 203/2014"} -->
+<!-- {"label":"Anl. 2","id":"NOR40164442","since":"2017-08-19","amended_by":"BGBl. II Nr. 203/2014"} -->
 
 **Anlage B**
 **Emissionsbegrenzungen gemäß § 1 Abs. 2**
@@ -190,7 +188,6 @@ Mechanisches Bearbeiten (Pressen, Trennen, Biegen, Wölben, Vorspannen, Schleife
 | B.3 Organische Parameter |
 | Gesamter org. geb. Kohlenstoff (TOC) l) | 45 mg/l | – |
 | Chem. Sauerstoffbedarf (CSB) ber. als O2 l) | 130 mg/l | – |
-| Adsorb. org. geb. Halogene (AOX) ber. als Cl m) | 0,5 mg/l | 0,5 mg/l |
 | Kohlenwasserstoff-Index | 10 mg/l | 20 mg/l |
 - a) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - b) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, wenn sichergestellt ist, dass es zu keinen Ablagerungen infolge einer Einleitung gemäß § 1 Abs. 2 kommt, die den Betrieb der öffentlichen Kanalisation oder der öffentlichen Abwasserreinigungsanlage stören.
@@ -204,10 +201,9 @@ Mechanisches Bearbeiten (Pressen, Trennen, Biegen, Wölben, Vorspannen, Schleife
 - j) Für Betriebe und Anlagen, die eine in Anhang I der IE-Richtlinie genannte industrielle Tätigkeit durchführen, ist für den Parameter Sulfat eine Emissionsbegrenzung von 1 000 mg/l festzulegen.
 - k) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich festzulegen (ÖNORM B 2503: 2012 08 01).
 - l) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für die Parameter Biochemischer Sauerstoffbedarf. Für die Überwachung der Abwasserbeschaffenheit kann entweder der Parameter TOC oder der Parameter CSB eingesetzt werden.
-- m) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX. Die Emissionsbegrenzung für den Parameter AOX gilt im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung auch als eingehalten, wenn der Wasserrechtsbehörde nachgewiesen wird, dass die eingesetzten Hilfs- oder Zusatzstoffe (zB Kühlschmiermittel) keine halogenierten Kohlenwasserstoffe enthalten.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40164438","since":"2014-08-19","amended_by":"BGBl. II Nr. 203/2014"} -->
+<!-- {"label":"Anl. 3","id":"NOR40164443","since":"2017-08-19","amended_by":"BGBl. II Nr. 203/2014"} -->
 
 **Anlage C**
 **Emissionsbegrenzungen gemäß § 1 Abs. 3**
@@ -236,7 +232,6 @@ Mechanisches Bearbeiten (Pressen, Trennen, Biegen, Wölben, Vorspannen, Schleife
 | C.3 Organische Parameter |
 | Gesamter org. geb. Kohlenstoff (TOC) m) | 45 mg/l | – |
 | Chem. Sauerstoffbedarf (CSB) ber. als O2 m) | 130 mg/l | – |
-| Adsorb. org. geb. Halogene (AOX) ber. als Cl n) | 0,5 mg/l | 0,5 mg/l |
 - a) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - b) Der Konzentrationsanteil an Arsen (ber. als As) in der Summe darf 0,3 mg/l nicht überschreiten.
 - c) Die Emissionsbegrenzung für die spezifische Fracht ist zusätzlich zur Emissionsbegrenzung für die Konzentration vorzuschreiben; sie bezieht sich auf die Tonne installierte Einsatzkapazität für Fluorwasserstoffsäure (berechnet als HF).
@@ -250,7 +245,6 @@ Mechanisches Bearbeiten (Pressen, Trennen, Biegen, Wölben, Vorspannen, Schleife
 - k) Für Betriebe und Anlagen, die eine in Anhang I der IE-Richtlinie genannte industrielle Tätigkeit durchführen, ist für den Parameter Sulfat eine Emissionsbegrenzung von 1 000 mg/l festzulegen.
 - l) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich festzulegen (ÖNORM B 2503: 2012 08 01).
 - m) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für die Parameter Biochemischer Sauerstoffbedarf. Für die Überwachung der Abwasserbeschaffenheit kann entweder der Parameter TOC oder der Parameter CSB eingesetzt werden.
-- n) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX. Die Emissionsbegrenzung für den Parameter AOX gilt im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung auch als eingehalten, wenn der Wasserrechtsbehörde nachgewiesen wird, dass die eingesetzten Hilfs- oder Zusatzstoffe (zB Kühlschmiermittel) keine halogenierten Kohlenwasserstoffe enthalten.
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40164439","since":"2014-08-19","amended_by":"BGBl. II Nr. 203/2014"} -->
