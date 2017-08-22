@@ -97,8 +97,9 @@ language_status: "official"
 (2) Wird in den Fällen des § 4 eine neue Fahrerkarte beantragt (Ersatzkarte), so ist für die Ausstellung der Ersatz-Fahrerkarte ein Kostenersatz von 9 Euro pro angefangenem Jahr der verbleibenden Gültigkeitsdauer zu entrichten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40169401","since":"2015-02-27","amended_by":"BGBl. II Nr. 37/2015"} -->
+<!-- {"label":"§ 8","id":"NOR40196540","since":"2017-08-22","amended_by":"BGBl. II Nr. 220/2017"} -->
 
 **Inkrafttreten**
 § 8. (1) § 6 in der Fassung der Verordnung BGBl. II Nr. 28/2009 tritt mit 1. Feber 2009 in Kraft.
 (2) § 6 Abs. 1 Z 2 und Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 37/2015 tritt mit 1. März 2015 in Kraft.
+(3) § 7 samt Überschrift tritt mit 1. August 2017 außer Kraft.
