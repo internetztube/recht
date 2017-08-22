@@ -13,7 +13,7 @@ language_status: "official"
 # Verordnung über die Dienstgrade
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40050883","since":"2004-04-01"} -->
+<!-- {"label":"§ 1","id":"NOR40196644","since":"2017-08-22","amended_by":"BGBl. II Nr. 222/2017"} -->
 
 § 1. Für Personen, die Wehrdienst leisten oder geleistet haben, sind folgende Dienstgrade vorgesehen:
 | Dienstgradgruppe | Dienstgrad |
@@ -35,13 +35,13 @@ language_status: "official"
 | Oberstleutnant |
 | Oberst |
 | Brigadier |
-| sowie je nach Verwendung bei den Dienstgraden |
-| Oberleutnant bis Oberst die Zusätze |
-| „...arzt”, „...apotheker”, „...veterinär”, |
-| „des Generalstabsdienstes”, |
-| „des Intendanzdienstes”, |
-| „des höheren militärfachlichen Dienstes”, |
-| „des höheren militärtechnischen Dienstes” sowie |
+| Generalmajor |
+| Generalleutnant |
+| sowie je nach Verwendung bei den Dienstgraden Oberleutnant bis Oberst die Zusätze „…arzt“, „…apotheker“, „…veterinär“, „…experte“, |
+| „des Generalstabsdienstes“, |
+| „des Intendanzdienstes“, |
+| „des höheren militärfachlichen Dienstes“, |
+| „des höheren militärtechnischen Dienstes“ sowie |
 | für Militärseelsorger die dienstrechtlich vorgesehenen Verwendungsbezeichnungen |
 
 ## § 2
@@ -55,7 +55,8 @@ language_status: "official"
 (4) Ehemalige Militärpersonen, die zum Zeitpunkt der Beendigung dieses Dienstverhältnisses die Verwendungsbezeichnung „Fähnrich“ geführt haben, führen abweichend von Abs. 1 jenen Dienstgrad, den sie unmittelbar vor dieser Verwendungsbezeichnung geführt haben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40050885","since":"2004-04-01"} -->
+<!-- {"label":"§ 3","id":"NOR40196645","since":"2017-08-22","amended_by":"BGBl. II Nr. 222/2017"} -->
 
 § 3. (1) Diese Verordnung tritt mit 1. April 2004 in Kraft.
+(1a) Der Titel, die Promulgationsklausel und § 1 Z 4, jeweils in der Fassung der Verordnung BGBl. II Nr. 222/2017, treten am Tag nach der Kundmachung dieser Verordnung in Kraft.
 (2) Mit Ablauf des 31. März 2004 tritt die Verordnung BGBl. II Nr. 415/2002 außer Kraft.
