@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Aufenthaltstitel (§ 8 Abs. 1 NAG) werden als Karte entsprechend der Verordnung (EG) Nr. 1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatsangehörige, ABl. Nr. L 157 vom 15.06.2002 S. 1 in der Fassung der Änderung durch die Verordnung (EG) Nr. 380/2008, ABl. Nr. L 115 vom 29.4.2008 S. 1, erteilt und sind nach dem Muster der Anlage A auszustellen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40160269","since":"2014-01-01","amended_by":"BGBl. II Nr. 481/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40196793","since":"2017-08-30","amended_by":"BGBl. II Nr. 231/2017"} -->
 
 **Aufenthaltstitel**
 § 2. (1) Ein Aufenthaltstitel zur Niederlassung kann erteilt werden als:
@@ -32,8 +32,8 @@ language_status: "official"
 - 5. „Niederlassungsbewilligung – ausgenommen Erwerbstätigkeit“ (§ 8 Abs. 1 Z 5 NAG);
 - 6. „Niederlassungsbewilligung – Angehöriger“ (§ 8 Abs. 1 Z 6 NAG);
 - 7. „Daueraufenthalt – EU“ (§ 8 Abs. 1 Z 7 NAG);
-- 8. „Familienangehöriger“ (§ 8 Abs. 1 Z 8 NAG).
-- 9. (Anm.: aufgehoben durch BGBl. II Nr. 481/2013)
+- 8. „Familienangehöriger“ (§ 8 Abs. 1 Z 8 NAG);
+(Anm.: Z 9 aufgehoben durch BGBl. II Nr. 481/2013)
 (2) Eine Aufenthaltsbewilligung kann nur für folgende Aufenthaltszwecke erteilt werden:
 - 1. „Rotationsarbeitskraft“ (§ 58 NAG);
 - 2. „Betriebsentsandter“ (§ 59 NAG);
@@ -392,7 +392,7 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 (5) Vor dem 1. Jänner 2014 ausgestellte Aufenthaltsbewilligungen gemäß § 69a Abs. 1 Z 4 NAG gelten innerhalb ihrer Gültigkeitsdauer und ihres Berechtigungsumfanges weiter.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40160274","since":"2013-12-21","amended_by":"BGBl. II Nr. 481/2013"} -->
+<!-- {"label":"§ 13","id":"NOR40196735","since":"2017-08-30","amended_by":"BGBl. II Nr. 231/2017"} -->
 
 **Inkrafttreten**
 § 13. (1) Diese Verordnung tritt am 1. Jänner 2006 in Kraft.
@@ -403,6 +403,7 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 (6) Die Überschriften des 1. Abschnittes und der §§ 1 und 2, die §§ 2 Abs. 1 und 3, 2a und 2b samt Überschriften, 7 Abs. 1 Z 3 und Abs. 3, 8 Z 7, 9 und 9a samt Überschriften, die Überschrift des 3a. Abschnittes, § 9b samt Überschrift, die Überschrift des 4a. Abschnittes, § 10a samt Überschrift, die Überschrift des 4b. Abschnittes, § 10b samt Überschrift, die Überschrift des 4c. Abschnittes, § 10c samt Überschrift sowie die Anlagen A bis F, I und J in der Fassung der Verordnung der Bundesministerin für Inneres, BGBl. II Nr. 201/2011, treten mit 1. Juli 2011 in Kraft.
 (7) Auf Verfahren, die bereits vor dem 1. Juli 2011 anhängig waren, und in denen der Aufenthaltstitel bis längstens 31. Dezember 2011 ausgefolgt wird, ist § 2b in der Fassung der Verordnung der Bundesministerin für Inneres, BGBl. II Nr. 201/2011, mit der Maßgabe anzuwenden, dass von der Abnahme der Papillarlinienabdrücke Abstand genommen werden kann, wenn dies einen unverhältnismäßigen Verwaltungsaufwand darstellen würde.
 (8) Die §§ 2 Abs. 1 Z 7 und 8 und Abs. 2 Z 10 sowie Abs. 5, §§ 7 Abs. 1 Z 7 und Abs. 4, 8 Z 4 und 9, die Überschrift des § 9, §§ 9 Abs. 1 bis 3 und 6, die Überschrift des 6. Abschnittes, § 12 samt Überschrift und die Überschrift des § 13 sowie die Anlagen A, G und K in der Fassung der Verordnung der Bundesministerin für Inneres, BGBl. II Nr. 481/2013, treten mit 1. Jänner 2014 in Kraft. Der § 2 Abs. 1 Z 9 und Abs. 2 Z 11 sowie § 8 Z 10 tritt mit Ablauf des 31. Dezember 2013 außer Kraft. Die Anlage K tritt mit Ablauf des 31. Dezember 2014 außer Kraft.
+(9) Die Promulgationsklausel, die §§ 2 Abs. 1 Z 9 bis 11, Abs. 2 und Abs. 4, 2a Abs. 2, 7 Abs. 2 und 3, 8, 9, 9a, 9b Abs. 2 und 3 sowie die Anlagen B, C und I in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 231/2017, treten mit 1. Oktober 2017 in Kraft. § 2 Abs. 5, Abschnitt 4c. und die Anlage J treten mit Ablauf des 30. September 2017 außer Kraft.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40115162","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
