@@ -145,10 +145,10 @@ language_status: "official"
 (2) Im Rahmen von Abschiebungen gemäß § 46 FPG, die auf dem Luftweg durchgeführt werden, ist der Entscheidung des Rates 2004/573/EG betreffend die Organisation von Sammelflügen zur Rückführung von Drittstaatsangehörigen, die individuellen Rückführungsmaßnahmen aus dem Hoheitsgebiet von zwei oder mehr Mitgliedstaaten, ABl. Nr. L 261 vom 6.08.2004 S. 28, Rechnung zu tragen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40172701","since":"2015-07-20","amended_by":"BGBl. II Nr. 201/2015"} -->
+<!-- {"label":"§ 10","id":"NOR40196717","since":"2017-08-30","amended_by":"BGBl. II Nr. 229/2017"} -->
 
 **Aufgaben des Menschenrechtsbeobachters bei Abschiebungen**
-§ 10. (1) Bei Abschiebungen, die das Bundesministerium für Inneres organisiert oder mitorganisiert hat oder bei Joint Return Operations gemäß Art. 9 der Verordnung (EG) Nr. 2007/2004 zur Errichtung einer Europäischen Agentur für die operative Zusammenarbeit an den Außengrenzen der Mitgliedstaaten der Europäischen Union, ABl. L 349 vom 25.11.2004 S. 1, in der geltenden Fassung, hat ein Menschenrechtsbeobachter ab dem Kontaktgespräch teilzunehmen. Dieser hat die Beobachtung der Abschiebung bis zur Ankunft des Fremden im Herkunftsstaat wahrzunehmen, sofern es sich nicht um einen Linienflug handelt.
+§ 10. (1) Bei Abschiebungen, die das Bundesministerium für Inneres organisiert oder mitorganisiert hat, oder bei Rückkehraktionen gemäß Art. 28 der Verordnung (EU) Nr. 1624/2016 über die Europäische Grenz- und Küstenwache, ABl. L 251 vom 16.9.2016 S. 1, in der geltenden Fassung, hat ein Menschenrechtsbeobachter ab dem Kontaktgespräch teilzunehmen. Dieser hat die Beobachtung der Abschiebung bis zur Ankunft des Fremden im Herkunftsstaat wahrzunehmen, sofern es sich nicht um einen Linienflug handelt.
 (2) Der Menschenrechtsbeobachter hat binnen einer Woche über den Ablauf der durchgeführten Abschiebung einen Bericht zu verfassen und der Bundesministerin für Inneres vorzulegen. Die Bundesministerin für Inneres übermittelt den Bericht binnen drei Wochen nach Erhalt in anonymisierter Form an die Volksanwaltschaft.
 (3) Der Bundesministerin für Inneres obliegt die Auswahl der Menschenrechtsbeobachter. Es können auch juristische Personen mit den Aufgaben gemäß Abs. 1 und Abs. 2 betraut werden.
 
@@ -232,7 +232,7 @@ language_status: "official"
 § 20. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40172704","since":"2015-07-17","amended_by":"BGBl. II Nr. 201/2015"} -->
+<!-- {"label":"§ 21","id":"NOR40196718","since":"2017-08-30","amended_by":"BGBl. II Nr. 229/2017"} -->
 
 **Schlussbestimmung**
 § 21. (1) Diese Verordnung tritt mit 1. Jänner 2006 in Kraft.
@@ -249,6 +249,7 @@ außer Kraft.
 (8) Die §§ 3, 6 Abs. 2 und 3, 7a samt Überschrift, 8, 9 Abs. 1, 9a samt Überschrift, 10 Abs. 2, 12 Abs. 1, 14, 16 und 19 Abs. 1 in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 497/2013, tritt mit 1. Jänner 2014 in Kraft.
 (9) § 9a Abs. 4 in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 143/2015, tritt mit Ablauf des Tages der Kundmachung in Kraft. § 9a Abs. 4 tritt mit Ablauf des 19. Juli 2015 außer Kraft.
 (10) §§ 9 Abs. 1, 9a Abs. 1 bis 3, 10 Abs. 1, 14 und 19 Abs. 2 in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 201/2015, treten mit 20. Juli 2015 in Kraft.
+(11) Die Promulgationsklausel und § 10 Abs. 1 in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 229/2017, treten mit Ablauf des Tages der Kundmachung in Kraft. §§ 1 und 9 Abs. 5 in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 229/2017, treten mit 1. Oktober 2017 in Kraft. § 9 Abs. 5 in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 229/2017, tritt mit Ablauf des 31. März 2018 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40129669","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
