@@ -412,9 +412,15 @@ sowie § 22 Abs. 2 bis 4 des Land- und forstwirtschaftlichen Landeslehrer-Dienst
 (2) Die Bestimmungen des § 6 Abs. 1 Z 1 des Lehrerdienstrechts-Kompetenzgesetzes werden hiedurch nicht berührt.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40159376","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 29","id":"NOR40205851","since":"2017-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
-§ 29. Landesvertragslehrpersonen ist für die Ausbildung zum Bachelor of Education unter Berücksichtigung der für die Agrar- und Umweltpädagogik erforderlichen Kenntnisse auf ihr Ansuchen ein Urlaub für die Dauer der gemäß Hochschulgesetz 2005, BGBl. I Nr. 30/2006, in Verbindung mit der in der Hochschul-Curriculaverordnung, BGBl. II Nr. 495/2006, vorgesehenen Studiengänge, jedoch höchstens bis zu einem Jahr zu gewähren, wenn die Voraussetzung für eine solche Ausbildung gegeben ist und wichtige dienstliche Gründe (Aufrechterhaltung eines geordneten Unterrichtsbetriebes, Vertretungsverpflichtungen u. dgl.) nicht entgegenstehen.
+§ 29. (1) Berufsschullehrpersonen und Fachschullehrpersonen kann für ihre berufsbegleitend zu absolvierende Ausbildung zur Berufsschullehrperson oder Fachschullehrperson für den Besuch von Lehrveranstaltungen an der Pädagogischen Hochschule eine Freistellung von der Unterrichtsverpflichtung im Gesamtausmaß von bis zu 22 Wochen oder höchstens 110 Tagen, soweit dies für die Präsenz an der Pädagogischen Hochschule erforderlich ist, unter Beibehaltung des Entgeltes gewährt werden.
+(2) Die Zeit der Freistellungen ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
+
+## § 29a
+<!-- {"label":"§ 29a","id":"NOR40205854","since":"2017-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+
+§ 29a. Auf Landesvertragslehrpersonen, welche im Studienjahr 2017/18 die Ausbildung für den Bachelor of Education im Rahmen des 180 ECTS-Lehramtsstudiums für Berufsschulen oder Fachschulen absolvieren, ist § 29 in der bis 31. August 2017 geltenden Fassung weiterhin anzuwenden.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40159377","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
