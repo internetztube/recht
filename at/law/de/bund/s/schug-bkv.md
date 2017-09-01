@@ -73,11 +73,11 @@ Die Feststellung über den Entfall von Einstufungsprüfungen trifft der das betr
 (4) Abs. 2 zweiter Satz und Abs. 3 gelten nicht für Privatschulen, für deren Personalaufwand der Bund keinen Beitrag leistet.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40173230","since":"2015-08-04","amended_by":"BGBl. I Nr. 97/2015"} -->
+<!-- {"label":"§ 7","id":"NOR40196894","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Aufnahmsverfahren**
 § 7. (1) Für die Aufnahme hat der Schulleiter eine Frist zur Anmeldung festzulegen und für jedes Halbjahr in geeigneter Weise bekanntzumachen. Eine Aufnahme von nach der Frist angemeldeten Studierenden ist zulässig, wenn dadurch keine zusätzlichen Raum-, Ausstattungs- oder Personalaufwendungen verursacht werden.
-(2) Über die Aufnahme der angemeldeten Aufnahmsbewerber hat der Schulleiter zu entscheiden. Die Aufnahme ist durch Anschlag an der Amtstafel der Schule oder in anderer geeigneter Weise bekanntzumachen. Der Schulgemeinschaftsausschuß hat für den Fall, daß nicht alle Aufnahmsbewerber aufgenommen werden können, für alle Studierende in gleicher Weise geltende Aufnahmekriterien festzulegen. Die Ablehnung der Aufnahme darf nur nach diesen Kriterien erfolgen und ist dem Aufnahmsbewerber schriftlich unter Angabe der Gründe mitzuteilen.
+(2) Über die Aufnahme der angemeldeten Aufnahmsbewerber hat der Schulleiter zu entscheiden. Die Aufnahme ist durch Anschlag an der Amtstafel der Schule oder in anderer geeigneter Weise bekanntzumachen. Der Schulleiter hat für den Fall, daß nicht alle Aufnahmsbewerber aufgenommen werden können, für alle Studierende in gleicher Weise geltende Aufnahmekriterien festzulegen. Die Ablehnung der Aufnahme darf nur nach diesen Kriterien erfolgen und ist dem Aufnahmsbewerber schriftlich unter Angabe der Gründe mitzuteilen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 97/2015)
 (4) Die vorstehenden Absätze gelten nicht für Privatschulen. Die Aufnahme in eine Privatschule erfolgt durch einen Vertrag des bürgerlichen Rechts zwischen dem Studierenden und dem Privatschulerhalter. Wird jedoch ein Aufnahmsbewerber trotz Nichterfüllung der schulrechtlichen Aufnahmsvoraussetzungen aufgenommen, so ist der Aufnahmevertrag rechtsunwirksam.
 
@@ -345,7 +345,7 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 (4) Auf Privatschulen finden die vorstehenden Absätze mit der Maßgabe Anwendung, daß der Privatschulerhalter darüber hinausgehende Gründe für die Beendigung des Schulbesuches anläßlich der Aufnahme vereinbaren kann, soweit dadurch nicht § 4 Abs. 3 des Schulorganisationsgesetzes berührt wird.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40173237","since":"2015-09-01","amended_by":"BGBl. I Nr. 97/2015"} -->
+<!-- {"label":"§ 33","id":"NOR40196895","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **8. Abschnitt**
 **Abschließende Prüfungen; Externistenprüfungen**
@@ -358,7 +358,7 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 - 1. einer abschließenden Arbeit (einschließlich deren Präsentation und Diskussion), die selbständig und außerhalb der Unterrichtszeit zu erstellen ist (in höheren Schulen auf vorwissenschaftlichem Niveau; mit Abschluss- oder Diplomcharakter),
 - 2. einer Klausurprüfung, die schriftliche, grafische und/oder praktische Klausurarbeiten und allfällige mündliche Kompensationsprüfungen umfasst, und
 - 3. einer mündlichen Prüfung, die mündliche Teilprüfungen umfasst.
-(4) Das zuständige Regierungsmitglied hat für die betreffenden Schularten (Schulformen, Fachrichtungen) nach deren Aufgaben und Lehrplänen sowie unter Bedachtnahme auf die Gleichwertigkeit der Prüfung durch Verordnung nähere Festlegungen über die Prüfungsform zu treffen.
+(4) Das zuständige Regierungsmitglied hat für die betreffenden Schularten (Schulformen, Fachrichtungen) nach deren Aufgaben und Lehrplänen sowie unter Bedachtnahme auf die Gleichwertigkeit der Prüfung durch Verordnung nähere Festlegungen über die Prüfungsform zu treffen. Im Fall von Übergangslehrplänen oder -lehrplanabweichungen gemäß § 6 Abs. 1a des Schulorganisationsgesetzes sind entsprechend abgeänderte Prüfungsordnungen zu erlassen und gemäß § 66 an den betroffenen Schulen kundzumachen.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40173238","since":"2015-09-01","amended_by":"BGBl. I Nr. 97/2015"} -->
@@ -476,7 +476,7 @@ Die Bestimmungen des § 35 Abs. 2 Z 1 und 2 sowie Abs. 3 bleiben unberührt.
 (3) Die §§ 34 bis 40 finden auf die Zusatzprüfungen zur Reifeprüfung sinngemäß Anwendung.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40136196","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
+<!-- {"label":"§ 42","id":"NOR40196898","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Externistenprüfungen**
 § 42. (1) Externistenprüfungen können abgelegt werden
@@ -492,7 +492,7 @@ An Schulen und an Sonderformen für Berufstätige können Externistenprüfungen 
 (6) Externistenprüfungen gemäß
 - 1. Abs. 1 Z 1 sind vor einem vom Schulleiter zu bestimmenden Lehrer als Prüfer,
 - 2. Abs. 1 Z 2 und 3 sind vor einer Prüfungskommission unter Vorsitz des Schulleiters oder eines von ihm bestimmten Lehrers als Vorsitzenden, der als Prüfer je ein für jedes Prüfungsgebiet vom Schulleiter zu bestellender Lehrer angehört,
-- 3. Abs. 1 Z 4 sind vor einer Prüfungskommission, für deren Zusammensetzung § 34 gilt,
+- 3. Abs. 1 Z 4 sind vor einer Prüfungskommission, für deren Zusammensetzung § 34 mit der Maßgabe anzuwenden ist, dass § 34 Abs. 2 Z 3 und 5 nicht gelten und dass der Vorsitzende mit Stimmrecht ausgestattet ist,
 abzulegen.
 (7) Voraussetzung für die Zulassung zu Externistenprüfungen sind die für die jeweilige Ausbildung schulorganisationsrechtlich vorgesehenen Aufnahmsvoraussetzungen.
 (8) Bei Externistenprüfungen nach Lehrplänen, die eine praktische Unterweisung in Fertigkeiten zum Inhalt haben, ist die Zulassung zur Externistenprüfung vom Nachweis der Erlernung der Fertigkeiten in jenem Ausmaß abhängig zu machen, das für die Erfassung des Prüfungsstoffes wesentlich ist.
@@ -704,7 +704,7 @@ abzulegen.
 (4) Mit einer Ersatzbestätigung sind die gleichen Berechtigungen wie mit dem abhanden gekommenen Zeugnis verbunden.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40182209","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 65","id":"NOR40196903","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Klassenbücher**
 § 65. (1) An jeder Schule ist für jede Klasse ein Klassenbuch zu führen. Das Klassenbuch dient dazu, zur Sicherstellung und zum Nachweis der Ordnungsgemäßheit des Unterrichts Vorgänge zu dokumentieren, die im Zusammenhang mit der Organisation und der Durchführung von Unterricht stehen.
@@ -717,7 +717,7 @@ abzulegen.
 - 6. Anmerkungen zu den einzelnen Unterrichtsstunden: Beginn und Ende der Unterrichtsstunde, behandelter Lehrstoff, durchgeführte Prüfungen, besondere Vorkommnisse wie zB Abweichungen vom Stundenplan (Stundentausch, Supplierung, Entfall, Schulveranstaltungen ua.),
 - 7. Anmerkungen zu den einzelnen Studierenden: Fernbleiben, Aufgaben und Funktionen, besondere Vorkommnisse ua.
 Besonders schutzwürdige Daten dürfen nur dann im Klassenbuch vermerkt werden, wenn deren Dokumentation ein wichtiges öffentliches Interesse darstellt.
-(3) Klassenbücher sind gesichert und vor dem Zugriff anderer Personen als dem an der Schule tätigen Lehr- und Verwaltungspersonal geschützt zu verwahren. Sie können statt in Schriftform auch elektronisch geführt werden, wobei das Einräumen von Abfrageberechtigungen und das Schaffen von Einsichts- oder Zugriffsmöglichkeiten auf andere Personen als dem an der Schule tätigen Lehr- und Verwaltungspersonal nicht zulässig sind. Es sind Datensicherheitsmaßnahmen gemäß § 14 DSG 2000 zu treffen und es sind die Bestimmungen des § 15 DSG 2000 über das Datengeheimnis anzuwenden.
+(3) Klassenbücher sind gesichert und vor dem Zugriff anderer Personen als dem an der Schule tätigen Lehr- und Verwaltungspersonal geschützt zu verwahren. Sie können statt in Schriftform auch elektronisch geführt werden, wobei das Einräumen von Abfrageberechtigungen und das Schaffen von Einsichts- oder Zugriffsmöglichkeiten für andere Personen als dem an der Schule tätigen Lehr- und Verwaltungspersonal sowie Studierende nicht zulässig sind. Für Studierende darf ein Personenbezug nur hinsichtlich der eigenen Person hergestellt werden. Es sind Datensicherheitsmaßnahmen gemäß § 14 DSG 2000 zu treffen und es sind die Bestimmungen des § 15 DSG 2000 über das Datengeheimnis anzuwenden.
 (4) Klassenbücher sind unter Beachtung der Zugriffsbeschränkungen und Datensicherheitsmaßnahmen drei Jahre ab dem Ende des letzten Schuljahres der betreffenden Klasse oder des betreffenden Jahrganges an der Schule aufzubewahren.
 (5) Klassenbücher von öffentlichen Schulen, die aufgelassen werden, sind von der zuständigen Schulbehörde zur Aufbewahrung zu übernehmen.
 (6) Nach Ablauf der Aufbewahrungsfrist gemäß Abs. 4 sind physische Aufzeichnungen zu vernichten und elektronisch gespeicherte Aufzeichnungen zu löschen.
