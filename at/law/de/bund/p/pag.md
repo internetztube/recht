@@ -47,9 +47,9 @@ language_status: "official"
 (2) Enthält eine Patentanmeldung mehr als zehn Patentansprüche, ist zusätzlich zur Recherchen- und Prüfungsgebühr für jeweils zehn weitere Patentansprüche eine Anspruchsgebühr von 100 Euro zu zahlen. Ist die Anzahl der Patentansprüche bei Abschluss der Gesetzmäßigkeitsprüfung höher als im Zeitpunkt der Anmeldung, ist die Anspruchsgebühr neu zu berechnen. Die sich aus dieser Neuberechnung ergebenden Unterschiedsbeträge sind nachzuzahlen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40059711","since":"2005-07-01"} -->
+<!-- {"label":"§ 4","id":"NOR40194907","since":"2017-09-01","amended_by":"BGBl. I Nr. 124/2017"} -->
 
-§ 4. Für die Veröffentlichung der Patentschrift ist eine Veröffentlichungsgebühr zu zahlen. Die Gebühr beträgt 200 Euro sowie zusätzlich, je nach Zahl der für die Veröffentlichung bestimmten Seiten, ab der 16. Seite für jeweils 15 Seiten 130 Euro.
+§ 4. Für die Veröffentlichung der Patentschrift ist eine Veröffentlichungsgebühr zu zahlen. Die Gebühr beträgt 200 Euro sowie zusätzlich, je nach Zahl der für die Veröffentlichung bestimmten Seiten, ab der 16. Seite für jeweils 15 Seiten 130 Euro. Sequenzprotokolle, die einen gesonderten Teil der Beschreibung darstellen, sind mit nicht mehr als 400 Seiten zu berechnen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40059712","since":"2005-07-01"} -->
@@ -96,6 +96,11 @@ language_status: "official"
 **Veröffentlichungsgebühren**
 § 8. Für jede der im Patentverträge-Einführungsgesetz vorgesehene Veröffentlichung einer Übersetzung der Ansprüche einer europäischen Patentanmeldung oder einer Übersetzung einer europäischen Patentschrift oder ihrer Berichtigung ist eine Veröffentlichungsgebühr zu zahlen. Die Veröffentlichungsgebühr beträgt 150 Euro sowie zusätzlich, je nach Zahl der Seiten der eingereichten Übersetzung oder ihrer Berichtigung, ab der 16. Seite für jeweils 15 Seiten 130 Euro.
 
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR40194911","since":"2017-09-01","amended_by":"BGBl. I Nr. 124/2017"} -->
+
+§ 8a. Sequenzprotokolle, die einen gesonderten Teil der Beschreibung der Übersetzung darstellen, sind mit nicht mehr als 400 Seiten zu berechnen.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40113641","since":"2010-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
 
@@ -132,10 +137,10 @@ language_status: "official"
 - 2. für Registrierung eines Gebrauchsmusters 50 Euro.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40152775","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+<!-- {"label":"§ 13","id":"NOR40194908","since":"2017-09-01","amended_by":"BGBl. I Nr. 124/2017"} -->
 
 **Gebühren für die internationale Recherche und die internationale vorläufige Prüfung**
-§ 13. (1) Die Gebühr für die Durchführung der Internationalen Recherche und aller anderen Aufgaben, die Internationalen Recherchenbehörden durch den PCT und seine Ausführungsordnung übertragen werden („Recherchengebühr“), beträgt 1785 Euro.
+§ 13. (1) Die Gebühr für die Durchführung der Internationalen Recherche und aller anderen Aufgaben, die Internationalen Recherchenbehörden durch den PCT und seine Ausführungsordnung übertragen werden („Recherchengebühr“), ist durch Verordnung des Präsidenten oder der Präsidentin des Patentamts festzusetzen. Die Gebühr darf die vom Verwaltungsrat der Europäischen Patentorganisation festgesetzte Gebühr für eine internationale Recherche nicht übersteigen.
 (2) Ist die internationale Anmeldung nicht einheitlich (Art. 3 Abs. 4 lit. iii PCT), so ist der internationale Recherchenbericht für die Teile der internationalen Anmeldung zu erstellen, die sich auf die in den Ansprüchen zuerst erwähnte Erfindung beziehen. Für jede weitere Erfindung oder Gruppe von Erfindungen, die so zusammenhängen, dass sie eine einzige allgemeine erfinderische Idee verwirklichen, ist eine zusätzliche Recherchengebühr zu bezahlen.
 (3) Die Recherchengebühr ermäßigt sich um 75 %, wenn die internationale Anmeldung von einem Anmelder eingereicht wurde, der eine natürliche Person und Staatsangehöriger eines Entwicklungslandes ist, sofern er dort seinen Wohnsitz hat. Bei mehreren Anmeldern müssen alle Anmelder diese Voraussetzung erfüllen.
 (4) Sofern sich die Recherchengebühr nicht gemäß Abs. 3 ermäßigt, wird sie, wenn der Anmelder beantragt, dass die Ergebnisse einer früheren Recherche des Patentamts, einer anderen Internationalen Recherchenbehörde oder von einem sonstigen Patentamt Berücksichtigung finden sollen, und wenn der internationale Recherchenbericht ganz oder teilweise auf die Ergebnisse der genannten Recherche gestützt werden kann, teilweise zurückerstattet. Mit Verordnung des Präsidenten des Patentamtes ist das Ausmaß der Rückerstattung festzulegen, wobei das Ausmaß 75 % der Recherchengebühr nicht überschreiten darf. In der Verordnung ist insbesondere zu bestimmen, in welchem Ausmaß eine Rückerstattung erfolgt, wobei darauf Bedacht zu nehmen ist, inwieweit die Ergebnisse der früheren Recherche bei der Erstellung des Internationalen Recherchenberichts verwertet werden können.
@@ -212,21 +217,21 @@ language_status: "official"
 § 19. Für die Anmeldung eines Halbleiterschutzrechtes ist eine Gebühr von 250 Euro zu zahlen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40125536","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 20","id":"NOR40194909","since":"2017-09-01","amended_by":"BGBl. I Nr. 124/2017"} -->
 
 **8. Abschnitt**
 **Musteranmeldungen und Muster**
 **Für die Anmeldung zu zahlende Gebühren**
 § 20. Für die Anmeldung sind folgende Gebühren zu zahlen:
 - 1. Anmeldegebühr
-- a) für eine Einzelanmeldung 65 Euro,
-- b) für eine Sammelanmeldung 122 Euro,
+  - a) für eine Einzelanmeldung 65 Euro,
+  - b) für eine Sammelanmeldung 122 Euro,
 zuzüglich 18 Euro für das 11. und für jedes weitere der darin zusammengefassten Muster;
 - 2. Zuschlag für eine Geheimmusteranmeldung 50 vH
 der zu zahlenden Anmeldegebühr;
 - 3. Klassengebühr für eine Einzelanmeldung pro Klasse 15 Euro,
-- 4. Lagergebühr für dreidimensionale Muster pro Musterexemplar 80 Euro,
-- 5. Druckkostenbeitrag, dessen Höhe mit Verordnung festzusetzen ist.
+- 4. Lagergebühr für dreidimensionale Muster pro Musterexemplar 80 Euro.
+(Anm.: Z 5 aufgehoben durch Art. 6 Z 5, BGBl. I Nr. 124/2017)
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40125537","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -238,23 +243,24 @@ der zu zahlenden Anmeldegebühr;
 (2) Die Erneuerungsgebühr kann frühestens ein Jahr vor dem Ende der Schutzdauer und spätestens sechs Monate nach deren Ende gezahlt werden. Bei jeder Zahlung nach dem Ende der Schutzdauer ist ein Zuschlag von 20 vH zur Erneuerungsgebühr zu zahlen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40185337","since":"2017-06-01","amended_by":"BGBl. I Nr. 71/2016"} -->
+<!-- {"label":"§ 22","id":"NOR40194910","since":"2017-09-01","amended_by":"BGBl. I Nr. 124/2017"} -->
 
 **9. Abschnitt**
 **Nationale Markenanmeldungen und Marken**
 **Gebühren des Eintragungsverfahrens**
 § 22. (1) Für die Anmeldung sind folgende Gebühren zu zahlen:
 - 1. Anmeldegebühr
-- a) für eine Marke........................................................ 313 Euro,
-  - b) für eine Verbandsmarke.. ........................................ 1 190 Euro,
-- 2. Klassengebühr für jede Klasse ab der 4. Klasse 72 Euro
-- 3. Druckkostenbeitrag, dessen Höhe mit Verordnung festzusetzen ist.
-(2) Wenn die Anmeldung nicht zur Registrierung führt, ist von der unter Abs. 1 Z 1 genannten Gebühr folgender Betrag zurückzuzahlen
-- a) für eine Marke 100 Euro,
-- b) für eine Verbandsmarke 400 Euro.
-(3) Wird die Anmeldung vor Zustellung einer nicht die Einzahlung der Gebühren betreffenden schriftlichen Aufforderung zur Mängelbehebung und vor Erstellung der Ähnlichkeitsrecherche zurückgezogen, so ist jeweils das Doppelte der in Abs. 2 genannten Beträge zurückzuzahlen.
-(4) Wird die Klassengebühr nur unvollständig bezahlt, so hat der Anmelder über amtliche Aufforderung nach seiner Wahl entweder die fehlenden Gebühren zu entrichten oder die Anmeldung auf jene Klassen zu beschränken, für die die Klassengebühr entrichtet worden ist. Andernfalls ist die Anmeldung zur Gänze zurückzuweisen.
-(5) Die Gebühren des Eintragungsverfahrens für einen Antrag auf Erweiterung des Waren- und Dienstleistungsverzeichnisses einer im Zeitpunkt der Antragstellung noch nicht eingetragenen Marke ergeben sich aus dem Gebührenansatz gemäß Abs. 1 Z 1 und Z 2 reduziert um den Betrag gemäß Abs. 2. Wird der Antrag auf Erweiterung vor Zustellung einer nicht die Einzahlung der Gebühren betreffenden schriftlichen Aufforderung zur Mängelbehebung des Antrags auf Erweiterung und vor Erstellung der Ähnlichkeitsrecherche zum Antrag auf Erweiterung zurückgezogen, so sind die in Abs. 2 genannten Beträge zurückzuzahlen.
+  - a) für eine Marke........................... ............................. 270 Euro,
+  - b) für eine Verbands- oder Gewährleistungsmarke.. ........................................ 450 Euro,
+- 2. Klassengebühr für jede Klasse ab der 4. Klasse 75 Euro,
+- 3. Recherchengebühr (§ 21 Markenschutzgesetz 1970) 40 Euro.
+(2) Bei elektronischer Anmeldung reduziert sich die Anmeldegebühr (Abs. 1 Z 1) um 20 Euro.
+(3) Wenn die Anmeldung nicht zur Registrierung führt, ist folgender Betrag zurückzuzahlen:
+- 1. für eine Marke 70 Euro,
+- 2. für eine Verbands- oder Gewährleistungsmarke 100 Euro.
+(4) Wird die Anmeldung vor Zustellung einer nicht die Einzahlung von Gebühren betreffenden schriftlichen Aufforderung zur Mängelbehebung zurückgezogen, ist das Eineinhalbfache des unter Abs. 3 genannten Betrages zurückzuzahlen.
+(5) Wird die Klassengebühr nur unvollständig bezahlt, so hat der Anmelder über amtliche Aufforderung nach seiner Wahl entweder die fehlenden Gebühren zu entrichten oder die Anmeldung auf jene Klassen zu beschränken, für die die Klassengebühr entrichtet worden ist. Andernfalls ist die Anmeldung zur Gänze zurückzuweisen.
+(6) Die Teilungsgebühr beträgt 200 Euro.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40113650","since":"2010-07-01","amended_by":"BGBl. I Nr. 126/2009"} -->
@@ -263,12 +269,13 @@ der zu zahlenden Anmeldegebühr;
 § 23. Für den Widerspruch gegen die Markenregistrierung ist eine Gebühr von 150 Euro zu zahlen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40125544","since":"2012-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 24","id":"NOR40194993","since":"2017-09-01","amended_by":"BGBl. I Nr. 124/2017"} -->
 
 **Erneuerungsgebühren**
 § 24. (1) Die Erneuerungsgebühr beträgt vorbehaltlich der Abs. 1a und 1b
 - 1. für eine Marke 650 Euro,
 - 2. für eine Verbandsmarke 2 600 Euro.
+- 3. für eine Gewährleistungsmarke 1 300 Euro.
 (1a) Die zweite Erneuerungsgebühr beträgt
 - 1. für eine Marke 750 Euro,
 - 2. für eine Verbandsmarke 3 000 Euro.
@@ -312,7 +319,7 @@ der zu zahlenden Anmeldegebühr;
 (4) Alle gezahlten, noch nicht fällig gewordenen Jahresgebühren für Patente, Gebrauchsmuster und Schutzzertifikate, Pauschalgebühren für Gebrauchsmuster und Erneuerungsgebühren für Muster und Marken sind zurückzuzahlen, wenn das Schutzrecht vor Fälligkeit in Wegfall kommt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40152776","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+<!-- {"label":"§ 28","id":"NOR40194915","since":"2017-09-01","amended_by":"BGBl. I Nr. 124/2017"} -->
 
 **Verfahrensgebühren**
 § 28. (1) Die Gebühren betragen für:
@@ -326,7 +333,7 @@ der zu zahlenden Anmeldegebühr;
 - eines Pfandrechtes oder eines sonstigen, insbesondere dinglichen
 - Rechtes 85 Euro,
 - 5. den Antrag auf Änderung des Anmelders oder Rechtsinhabers einer
-- Verbandsmarke 340 Euro,
+- Verbands- oder Gewährleistungsmarke 355 Euro,
 - 6. den Antrag auf Eintragung einer Streitanmerkung 40 Euro,
 - 7. den Antrag auf Weiterbehandlung 150 Euro,
 - 8. den Antrag auf Wiedereinsetzung in den vorigen Stand 220 Euro.
@@ -397,6 +404,13 @@ der zu zahlenden Anmeldegebühr;
 (2) Für Jahres- und Erneuerungsgebühren für Schutzzertifikate, Marken und Muster, deren Fälligkeitstag vor dem Inkrafttreten des Budgetbegleitgesetzes 2011 liegt, sind § 18 Abs. 1, § 21 Abs. 1 und § 24 Abs. 1 in der vor dem Inkrafttreten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
 (3) Für Jahres- und Erneuerungsgebühren für Schutzzertifikate, Marken und Muster, deren Fälligkeitstag nach dem Inkrafttreten des Budgetbegleitgesetzes 2011 liegt und deren Zahlung vor Inkrafttreten dieses Bundesgesetzes rechtswirksam bewirkt wurde, sind § 18 Abs. 1, § 21 Abs. 1 und § 24 Abs. 1 bis 1b in der vor dem Inkrafttreten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
 (4) Für Anträge, die vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 36/2011 eingereicht werden, ist § 28 Abs. 1 Z 2 bis 11 in der vor dem 1. Jänner 2011 geltenden Fassung weiter anzuwenden.
+
+## § 36b
+<!-- {"label":"§ 36b","id":"NOR40194917","since":"2017-09-01","amended_by":"BGBl. I Nr. 124/2017"} -->
+
+§ 36b. (1) Für Anmeldungen und Anträge, die vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 124/2017 eingereicht werden, ist § 22 in der vor dem Inkrafttreten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
+(2) Für Erneuerungsgebühren, deren Fälligkeitstag vor dem Inkrafttreten des Bundesgesetzes BGBl. I. Nr. 124/2017 liegt, ist § 24 Abs. 1 bis 1b in der vor dem Inkrafttreten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
+(3) Für Erneuerungsgebühren, deren Fälligkeitstag zwar nach dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 124/2017 liegt, die jedoch vor diesem Inkrafttretensdatum rechtswirksam bewirkt werden, sind die Gebührensätze des § 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2017 anzuwenden.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40152778","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
