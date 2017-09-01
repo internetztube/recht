@@ -29,10 +29,10 @@ language_status: "official"
 § 2. Bedroht das Gesetz die Herbeiführung eines Erfolges mit Strafe, so ist auch strafbar, wer es unterläßt, ihn abzuwenden, obwohl er zufolge einer ihn im besonderen treffenden Verpflichtung durch die Rechtsordnung dazu verhalten ist und die Unterlassung der Erfolgsabwendung einer Verwirklichung des gesetzlichen Tatbildes durch ein Tun gleichzuhalten ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12029544","since":"1975-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40194040","since":"2017-09-01","amended_by":"BGBl. I Nr. 117/2017"} -->
 
 **Notwehr**
-§ 3. (1) Nicht rechtswidrig handelt, wer sich nur der Verteidigung bedient, die notwendig ist, um einen gegenwärtigen oder unmittelbar drohenden rechtswidrigen Angriff auf Leben, Gesundheit, körperliche Unversehrtheit, Freiheit oder Vermögen von sich oder einem anderen abzuwehren. Die Handlung ist jedoch nicht gerechtfertigt, wenn es offensichtlich ist, daß dem Angegriffenen bloß ein geringer Nachteil droht und die Verteidigung, insbesondere wegen der Schwere der zur Abwehr nötigen Beeinträchtigung des Angreifers, unangemessen ist.
+§ 3. (1) Nicht rechtswidrig handelt, wer sich nur der Verteidigung bedient, die notwendig ist, um einen gegenwärtigen oder unmittelbar drohenden rechtswidrigen Angriff auf Leben, Gesundheit, körperliche Unversehrtheit, sexuelle Integrität und Selbstbestimmung, Freiheit oder Vermögen von sich oder einem anderen abzuwehren. Die Handlung ist jedoch nicht gerechtfertigt, wenn es offensichtlich ist, daß dem Angegriffenen bloß ein geringer Nachteil droht und die Verteidigung, insbesondere wegen der Schwere der zur Abwehr nötigen Beeinträchtigung des Angreifers, unangemessen ist.
 (2) Wer das gerechtfertigte Maß der Verteidigung überschreitet oder sich einer offensichtlich unangemessenen Verteidigung (Abs. 1) bedient, ist, wenn dies lediglich aus Bestürzung, Furcht oder Schrecken geschieht, nur strafbar, wenn die Überschreitung auf Fahrlässigkeit beruht und die fahrlässige Handlung mit Strafe bedroht ist.
 
 ## § 4
@@ -602,7 +602,7 @@ wenn die Handlung mit nicht mehr als sechsmonatiger Freiheitsstrafe oder nur mit
 (4) Mit dem Eintritt der Verjährung werden auch der Verfall und vorbeugende Maßnahmen unzulässig.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40173607","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 58","id":"NOR40194041","since":"2017-09-01","amended_by":"BGBl. I Nr. 117/2017"} -->
 
 **Verlängerung der Verjährungsfrist**
 § 58. (1) Tritt ein zum Tatbild gehörender Erfolg erst ein, nachdem die mit Strafe bedrohte Tätigkeit abgeschlossen worden ist oder das mit Strafe bedrohte Verhalten aufgehört hat, so endet die Verjährungsfrist nicht, bevor sie entweder auch vom Eintritt des Erfolges ab verstrichen ist oder seit dem im § 57 Abs. 2 bezeichneten Zeitpunkt ihr Eineinhalbfaches, mindestens aber drei Jahre abgelaufen sind.
@@ -613,7 +613,7 @@ wenn die Handlung mit nicht mehr als sechsmonatiger Freiheitsstrafe oder nur mit
 - 3. die Zeit bis zur Vollendung des 28. Lebensjahres des Opfers einer strafbaren Handlung gegen Leib und Leben, gegen die Freiheit oder gegen die sexuelle Integrität und Selbstbestimmung, wenn das Opfer zur Zeit der Tatbegehung minderjährig war;
 - 4. die Probezeit nach § 203 Abs. 1 StPO, die Fristen zur Zahlung eines Geldbetrages samt allfälliger Schadensgutmachung und zur Erbringung gemeinnütziger Leistungen samt allfälligem Tatfolgenausgleich (§§ 200 Abs. 2 und 3, 201 Abs. 1 und 3 StPO), sowie die Zeit von der Stellung eines Ersuchens der Staatsanwaltschaft gemäß § 204 Abs. 3 StPO bis zur Mitteilung des Konfliktreglers über die Ausgleichsvereinbarungen und ihre Erfüllung (§ 204 Abs. 4 StPO).
 (3a) Eine nach den vorstehenden Absätzen eingetretene Hemmung der Verjährung bleibt wirksam, auch wenn durch eine spätere Änderung des Gesetzes die Tat im Zeitpunkt der Hemmung nach dem neuen Recht bereits verjährt gewesen wäre.
-(4) Wird die Tat nur auf Verlangen oder mit Ermächtigung eines dazu Berechtigten verfolgt, so wird der Lauf der Verjährung nicht dadurch gehemmt, daß die Verfolgung nicht verlangt oder beantragt oder die Ermächtigung nicht erteilt wird.
+(4) Wird die Tat nur auf Verlangen oder mit Ermächtigung eines dazu Berechtigten verfolgt, so wird der Lauf der Verjährung nicht dadurch gehemmt, daß die Verfolgung nicht verlangt oder die Ermächtigung nicht erteilt wird.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40166557","since":"2015-01-01","amended_by":"BGBl. I Nr. 106/2014"} -->
@@ -868,11 +868,12 @@ in allen übrigen Fällen.
 (3) Hat die Tat den Tod des Gefährdeten zur Folge, so ist der Täter mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40177254","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
+<!-- {"label":"§ 83","id":"NOR40194042","since":"2017-09-01","amended_by":"BGBl. I Nr. 117/2017"} -->
 
 **Körperverletzung**
 § 83. (1) Wer einen anderen am Körper verletzt oder an der Gesundheit schädigt, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagessätzen zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer einen anderen am Körper mißhandelt und dadurch fahrlässig verletzt oder an der Gesundheit schädigt.
+(3) Wer eine Körperverletzung nach Abs. 1 oder 2 an einer Person, die mit der Kontrolle der Einhaltung der Beförderungsbedingungen oder der Lenkung eines Beförderungsmittels einer dem öffentlichen Verkehr dienenden Anstalt betraut ist, während oder wegen der Ausübung ihrer Tätigkeit begeht, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR40177255","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
@@ -888,7 +889,7 @@ in allen übrigen Fällen.
 - 3. unter Zufügung besonderer Qualen.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40177256","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
+<!-- {"label":"§ 85","id":"NOR40194043","since":"2017-09-01","amended_by":"BGBl. I Nr. 117/2017"} -->
 
 **Körperverletzung mit schweren Dauerfolgen**
 § 85. (1) Wer einen anderen am Körper misshandelt und dadurch fahrlässig für immer oder für lange Zeit
@@ -896,7 +897,7 @@ in allen übrigen Fällen.
 - 2. eine erhebliche Verstümmelung oder eine auffallende Verunstaltung oder
 - 3. ein schweres Leiden, Siechtum oder Berufsunfähigkeit des Geschädigten,
 herbeiführt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
-(2) Mit Freiheitsstrafe von einem bis zu zehn Jahren ist zu bestrafen, wer einen anderen am Körper verletzt oder an der Gesundheit schädigt und dadurch fahrlässig eine schwere Dauerfolge (Abs. 1) beim Verletzten herbeiführt.
+(2) Mit Freiheitsstrafe von einem bis zu zehn Jahren ist zu bestrafen, wer einen anderen am Körper verletzt oder an der Gesundheit schädigt und dadurch, wenn auch nur fahrlässig, eine schwere Dauerfolge (Abs. 1) beim Verletzten herbeiführt.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR40173617","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
@@ -947,6 +948,13 @@ so ist der Täter nach Abs. 1 nicht zu bestrafen.
 (2) Wer an einem Angriff mehrerer tätlich teilnimmt, ist schon wegen dieser Teilnahme mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen, wenn der Angriff eine Körperverletzung eines anderen verursacht, wenn er aber eine schwere Körperverletzung eines anderen verursacht, mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagessätzen, wenn er den Tod eines anderen verursacht, mit Freiheitsstrafe bis zu zwei Jahren.
 (2a) Wer an einer Schlägerei oder einem Angriff mehrerer in einem Sicherheitsbereich bei einer Sportgroßveranstaltung (§ 49a SPG) tätlich teilnimmt, ist schon wegen dieser Teilnahme mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagessätzen zu bestrafen.
 (3) Der Täter, dem aus der Teilnahme kein Vorwurf gemacht werden kann, ist nicht zu bestrafen.
+
+## § 91a
+<!-- {"label":"§ 91a","id":"NOR40194054","since":"2017-09-01","amended_by":"BGBl. I Nr. 117/2017"} -->
+
+**Tätlicher Angriff auf mit bestimmten Aufgaben betraute Bedienstete einer dem öffentlichen Verkehr dienenden Anstalt**
+§ 91a. (1) Wer eine Person, die mit der Kontrolle der Einhaltung der Beförderungsbedingungen oder der Lenkung eines Beförderungsmittels einer dem öffentlichen Verkehr dienenden Anstalt betraut ist, während der Ausübung ihrer Tätigkeit tätlich angreift, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Der Täter ist nach Abs. 1 nicht zu bestrafen, wenn die Person zu der Kontroll- oder Lenkungstätigkeit ihrer Art nach nicht berechtigt ist oder diese gegen strafgesetzliche Vorschriften verstößt.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR40105137","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
@@ -1190,12 +1198,12 @@ ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagess�
 (2) Wer durch besondere Umstände genötigt ist, eine dem § 111 oder dem § 113 entsprechende Behauptung in der Form und auf die Weise vorzubringen, wie es geschieht, ist nicht zu bestrafen, es sei denn, daß die Behauptung unrichtig ist und der Täter sich dessen bei Aufwendung der nötigen Sorgfalt (§ 6) hätte bewußt sein können.
 
 ## § 115
-<!-- {"label":"§ 115","id":"NOR12029658","since":"1975-01-01"} -->
+<!-- {"label":"§ 115","id":"NOR40194044","since":"2017-09-01","amended_by":"BGBl. I Nr. 117/2017"} -->
 
 **Beleidigung**
 § 115. (1) Wer öffentlich oder vor mehreren Leuten einen anderen beschimpft, verspottet, am Körper mißhandelt oder mit einer körperlichen Mißhandlung bedroht, ist, wenn er deswegen nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen zu bestrafen.
 (2) Eine Handlung wird vor mehreren Leuten begangen, wenn sie in Gegenwart von mehr als zwei vom Täter und vom Angegriffenen verschiedenen Personen begangen wird und diese sie wahrnehmen können.
-(3) Wer sich nur durch Entrüstung über das Verhalten eines anderen dazu hinreißen läßt, ihn in einer den Umständen nach entschuldbaren Weise zu beschimpfen, zu mißhandeln oder mit Mißhandlungen zu bedrohen, ist entschuldigt, wenn seine Entrüstung, insbesondere auch im Hinblick auf die seit ihrem Anlaß verstrichene Zeit, allgemein begreiflich ist.
+(3) Wer sich nur durch Entrüstung über das Verhalten eines anderen dazu hinreißen läßt, ihn in einer den Umständen nach entschuldbaren Weise zu beschimpfen, zu verspotten, zu mißhandeln oder mit Mißhandlungen zu bedrohen, ist entschuldigt, wenn seine Entrüstung, insbesondere auch im Hinblick auf die seit ihrem Anlaß verstrichene Zeit, allgemein begreiflich ist.
 
 ## § 116
 <!-- {"label":"§ 116","id":"NOR12029659","since":"1975-01-01"} -->
@@ -1204,13 +1212,13 @@ ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagess�
 § 116. Handlungen nach dem § 111 oder dem § 115 sind auch strafbar, wenn sie gegen den Nationalrat, den Bundesrat, die Bundesversammlung oder einen Landtag, gegen das Bundesheer, eine selbständige Abteilung des Bundesheeres oder gegen eine Behörde gerichtet sind und öffentlich begangen werden. Die Bestimmungen der §§ 111 Abs. 3, 112 und 114 gelten auch für solche strafbare Handlungen.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40173634","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 117","id":"NOR40194045","since":"2017-09-01","amended_by":"BGBl. I Nr. 117/2017"} -->
 
 **Berechtigung zur Anklage**
 § 117. (1) Die strafbaren Handlungen gegen die Ehre sind nur auf Verlangen des in seiner Ehre Verletzten zu verfolgen. Sie sind jedoch von Amts wegen zu verfolgen, wenn sie gegen den Bundespräsidenten, gegen den Nationalrat, den Bundesrat, die Bundesversammlung oder einen Landtag, gegen das Bundesheer, eine selbständige Abteilung des Bundesheeres oder gegen eine Behörde gerichtet sind. Zur Verfolgung ist die Ermächtigung der beleidigten Person, des beleidigten Vertretungskörpers oder der beleidigten Behörde, zur Verfolgung wegen einer Beleidigung des Bundesheeres oder einer selbständigen Abteilung des Bundesheeres die Ermächtigung des Bundesministers für Landesverteidigung einzuholen.
-(2) Wird eine strafbare Handlung gegen die Ehre wider einen Beamten oder wider einen Seelsorger einer im Inland bestehenden Kirche oder Religionsgesellschaft während der Ausübung seines Amtes oder Dienstes begangen, so hat die Staatsanwaltschaft den Täter mit Ermächtigung des Verletzten und der diesem vorgesetzten Stelle innerhalb der sonst dem Verletzten für das Verlangen nach Verfolgung offenstehenden Frist zu verfolgen. Das gleiche gilt, wenn eine solche Handlung gegen eine der genannten Personen in Beziehung auf eine ihrer Berufshandlungen in einem Druckwerk, im Rundfunk oder sonst auf eine Weise begangen wird, daß sie einer breiten Öffentlichkeit zugänglich wird.
+(2) Wird eine strafbare Handlung gegen die Ehre wider einen Beamten oder wider einen Seelsorger einer im Inland bestehenden Kirche oder Religionsgesellschaft während der Ausübung seines Amtes oder Dienstes begangen, so hat die Staatsanwaltschaft den Täter mit Ermächtigung des Verletzten und der diesem vorgesetzten Stelle zu verfolgen. Das gleiche gilt, wenn eine solche Handlung gegen eine der genannten Personen in Beziehung auf eine ihrer Berufshandlungen in einem Druckwerk, im Rundfunk oder sonst auf eine Weise begangen wird, daß sie einer breiten Öffentlichkeit zugänglich wird.
 (3) Der Täter ist wegen einer im § 115 mit Strafe bedrohten Handlung mit Ermächtigung des Verletzten von der Staatsanwaltschaft zu verfolgen, wenn sich die Tat gegen den Verletzten wegen seiner Zugehörigkeit zu einer der im § 283 Abs. 1 bezeichneten Gruppen richtet und entweder in einer Mißhandlung oder Bedrohung mit einer Mißhandlung oder in einer Beschimpfung oder Verspottung besteht, die geeignet ist, den Verletzten in der öffentlichen Meinung verächtlich zu machen oder herabzusetzen.
-(4) In den Fällen der Abs. 2 und 3 ist der Verletzte jederzeit berechtigt, sich der Anklage anzuschließen. Verfolgt die Staatsanwaltschaft eine solche strafbare Handlung nicht oder tritt er von der Verfolgung zurück, so ist der Verletzte selbst zur Anklage berechtigt.
+(4) In den Fällen der Abs. 2 und 3 ist der Verletzte jederzeit berechtigt, sich der Anklage anzuschließen. Verfolgt die Staatsanwaltschaft eine solche strafbare Handlung nicht oder tritt sie von der Verfolgung zurück, so ist der Verletzte selbst zur Anklage berechtigt.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 98/2009)
 
 ## § 118
@@ -1786,10 +1794,10 @@ in unvertretbarer Weise wesentliche Informationen (§ 163a Abs. 1) falsch oder u
 (7) Wer eine Tat nach Abs. 5 begeht, ist nicht zu bestrafen, wenn die Vortat zum Nachteil seines Ehegatten, seines eingetragenen Partners, eines Verwandten in gerader Linie, seines Bruders oder seiner Schwester oder zum Nachteil eines anderen Angehörigen, sofern er mit diesem in Hausgemeinschaft lebt, begangen wurde.
 
 ## § 165
-<!-- {"label":"§ 165","id":"NOR40152320","since":"2013-08-01","amended_by":"BGBl. I Nr. 116/2013"} -->
+<!-- {"label":"§ 165","id":"NOR40194046","since":"2017-09-01","amended_by":"BGBl. I Nr. 117/2017"} -->
 
 **Geldwäscherei**
-§ 165. (1) Wer Vermögensbestandteile, die aus einem Verbrechen, einer mit Strafe bedrohten Handlung gegen fremdes Vermögen, die mit mehr als einjähriger Freiheitsstrafe bedroht ist, einem Vergehen nach den §§ 223, 224, 225, 229, 230, 269, 278, 288, 289, 293, 295 oder 304 bis 309, einem gewerbsmäßig begangenen Vergehen gegen Vorschriften des Immaterialgüterrechts oder einem in die Zuständigkeit der Gerichte fallenden Finanzvergehen des Schmuggels oder der Hinterziehung von Eingangs- oder Ausgangsabgaben herrühren, verbirgt oder ihre Herkunft verschleiert, insbesondere, indem er im Rechtsverkehr über den Ursprung oder die wahre Beschaffenheit dieser Vermögensbestandteile, das Eigentum oder sonstige Rechte an ihnen, die Verfügungsbefugnis über sie, ihre Übertragung oder darüber, wo sie sich befinden, falsche Angaben macht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+§ 165. (1) Wer Vermögensbestandteile, die aus einer mit mehr als einjährigen Freiheitsstrafe bedrohten Handlung oder einem Vergehen nach den §§ 223, 229, 289, 293, 295 oder nach den §§ 27 oder 30 Suchtmittelgesetz herrühren, verbirgt oder ihre Herkunft verschleiert, insbesondere, indem er im Rechtsverkehr über den Ursprung oder die wahre Beschaffenheit dieser Vermögensbestandteile, das Eigentum oder sonstige Rechte an ihnen, die Verfügungsbefugnis über sie, ihre Übertragung oder darüber, wo sie sich befinden, falsche Angaben macht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer wissentlich Vermögensbestandteile an sich bringt, verwahrt, anlegt, verwaltet, umwandelt, verwertet oder einem Dritten überträgt, die aus einer in Abs. 1 genannten mit Strafe bedrohten Handlung eines anderen stammen.
 (3) Ebenso ist zu bestrafen, wer wissentlich der Verfügungsmacht einer kriminellen Organisation (§ 278a) oder einer terroristischen Vereinigung (§ 278b) unterliegende Vermögensbestandteile in deren Auftrag oder Interesse an sich bringt, verwahrt, anlegt, verwaltet, umwandelt, verwertet oder einem Dritten überträgt.
 (4) Wer die Tat in Bezug auf einen 50 000 Euro übersteigenden Wert oder als Mitglied einer kriminellen Vereinigung begeht, die sich zur fortgesetzten Geldwäscherei verbunden hat, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
@@ -2200,11 +2208,11 @@ ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (5) Eine Person unter sechzehn Jahren, die einen anderen dazu verleitet, sie dem Erziehungsberechtigten zu entziehen oder ihr Hilfe zu leisten, sich selbst dem Erziehungsberechtigten zu entziehen, ist nicht zu bestrafen.
 
 ## § 196
-<!-- {"label":"§ 196","id":"NOR40093006","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 196","id":"NOR40194047","since":"2017-09-01","amended_by":"BGBl. I Nr. 117/2017"} -->
 
-**Vereitelung behördlich angeordneter Erziehungsmaßnahmen**
-§ 196. (1) Wer eine minderjährige Person einer behördlich angeordneten Erziehungsmaßnahme entzieht, sie verleitet, sich einer solchen Maßnahme zu entziehen, oder ihr dazu Hilfe leistet, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(2) Der Täter ist nur mit Ermächtigung der Behörde zu verfolgen, die über die Fortsetzung der Erziehungsmaßnahme zu entscheiden hat.
+**Vereitelung behördlich angeordneter Erziehungshilfen**
+§ 196. (1) Wer eine minderjährige Person einer behördlich angeordneten Erziehungshilfe entzieht, sie verleitet, sich einer solchen zu entziehen, oder ihr dazu Hilfe leistet, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Der Täter ist nur mit Ermächtigung der Behörde zu verfolgen, die über die Fortsetzung der Erziehungshilfe zu entscheiden hat.
 (3) § 195 Abs. 5 gilt entsprechend.
 
 ## § 198
@@ -2277,7 +2285,7 @@ ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (4) Übersteigt das Alter des Täters das Alter der unmündigen Person nicht um mehr als vier Jahre, wird die unmündige Person durch die Tat weder längere Zeit hindurch in einen qualvollen Zustand versetzt noch in besonderer Weise erniedrigt und ist keine der Folgen des Abs. 3 eingetreten, so ist der Täter nach Abs. 1 und 2 nicht zu bestrafen, es sei denn, die unmündige Person hätte das zwölfte Lebensjahr noch nicht vollendet.
 
 ## § 207a
-<!-- {"label":"§ 207a","id":"NOR40177268","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
+<!-- {"label":"§ 207a","id":"NOR40194048","since":"2017-09-01","amended_by":"BGBl. I Nr. 117/2017"} -->
 
 **Pornographische Darstellungen Minderjähriger**
 § 207a. (1) Wer eine pornographische Darstellung einer minderjährigen Person (Abs. 4)
@@ -2294,11 +2302,14 @@ ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
   - a) einer geschlechtlichen Handlung im Sinne der Z 1 oder eines Geschehens im Sinne der Z 2, jedoch mit mündigen Minderjährigen, oder
   - b) der Genitalien oder der Schamgegend Minderjähriger,
 soweit es sich um reißerisch verzerrte, auf sich selbst reduzierte und von anderen Lebensäußerungen losgelöste Abbildungen handelt, die der sexuellen Erregung des Betrachters dienen;
-- 4. bildliche Darstellungen, deren Betrachtung zufolge Veränderung einer Abbildung oder ohne Verwendung einer solchen nach den Umständen den Eindruck vermittelt, es handle sich um eine Abbildung nach den Z 1 bis 3.
+- 4. bildliche Darstellungen, deren Betrachtung – zufolge Veränderung einer Abbildung oder ohne Verwendung einer solchen – nach den Umständen den Eindruck vermittelt, es handle sich um eine Abbildung nach den Z 1 bis 3.
 (5) Nach Abs. 1 und Abs. 3 ist nicht zu bestrafen, wer
-- 1. eine pornographische Darstellung einer mündigen minderjährigen Person mit deren Einwilligung und zu deren oder seinem eigenen Gebrauch herstellt oder besitzt,
-- 1a. eine pornographische Darstellung einer mündigen minderjährigen Person von sich selbst herstellt, besitzt, oder einem anderen zu dessen eigenen Gebrauch anbietet, verschafft, überlässt, vorführt oder sonst zugänglich macht oder
+- 1. eine pornographische Darstellung einer mündigen minderjährigen Person mit deren Einwilligung und zu deren oder seinem eigenen Gebrauch herstellt oder besitzt oder
+(Anm.: Z 1a aufgehoben durch Art. , BGBl. I Nr. 117/2017)
 - 2. eine pornographische Darstellung einer mündigen minderjährigen Person nach Abs. 4 Z 4 zu seinem eigenen Gebrauch herstellt oder besitzt, sofern mit der Tat keine Gefahr der Verbreitung der Darstellung verbunden ist.
+(6) Nicht zu bestrafen ist ferner, wer
+- 1. in den Fällen des Abs. 1, Abs. 2 erster Fall und Abs. 3 eine pornographische Darstellung einer mündigen minderjährigen Person von sich selbst herstellt, besitzt, oder anderen zu deren eigenem Gebrauch anbietet, verschafft, überlässt, vorführt oder sonst zugänglich macht oder
+- 2. eine pornographische Darstellung einer unmündigen minderjährigen Person von sich selbst besitzt.
 
 ## § 207b
 <!-- {"label":"§ 207b","id":"NOR40173698","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
@@ -2338,7 +2349,7 @@ ein persönliches Treffen vorschlägt oder ein solches mit ihr vereinbart und ei
 (4) Wer zur Zeit der Tat das neunzehnte Lebensjahr noch nicht vollendet hat, ist wegen Blutschande nicht zu bestrafen, wenn er zur Tat verführt worden ist.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40077311","since":"2006-07-01","amended_by":"BGBl. I Nr. 56/2006"} -->
+<!-- {"label":"§ 212","id":"NOR40194049","since":"2017-09-01","amended_by":"BGBl. I Nr. 117/2017"} -->
 
 **Mißbrauch eines Autoritätsverhältnisses**
 § 212. (1) Wer
@@ -2346,10 +2357,11 @@ ein persönliches Treffen vorschlägt oder ein solches mit ihr vereinbart und ei
 - 2. mit einer minderjährigen Person, die seiner Erziehung, Ausbildung oder Aufsicht untersteht, unter Ausnützung seiner Stellung gegenüber dieser Person
 eine geschlechtliche Handlung vornimmt oder von einer solchen Person an sich vornehmen lässt oder, um sich oder einen Dritten geschlechtlich zu erregen oder zu befriedigen, dazu verleitet, eine geschlechtliche Handlung an sich selbst vorzunehmen, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer
-- 1. als Arzt, klinischer Psychologe, Gesundheitspsychologe, Psychotherapeut, Angehöriger eines Gesundheits- und Krankenpflegeberufes oder Seelsorger mit einer berufsmäßig betreuten Person,
+- 1. als Angehöriger eines gesetzlich geregelten Gesundheitsberufes oder Seelsorger mit einer berufsmäßig betreuten Person,
 - 2. als Angestellter einer Erziehungsanstalt oder sonst als in einer Erziehungsanstalt Beschäftigter mit einer in der Anstalt betreuten Person oder
 - 3. als Beamter mit einer Person, die seiner amtlichen Obhut anvertraut ist,
 unter Ausnützung seiner Stellung dieser Person gegenüber eine geschlechtliche Handlung vornimmt oder von einer solchen Person an sich vornehmen lässt oder, um sich oder einen Dritten geschlechtlich zu erregen oder zu befriedigen, dazu verleitet, eine geschlechtliche Handlung an sich selbst vorzunehmen.
+(3) Wer eine sexuelle Belästigung nach § 218 Abs. 1a unter den Umständen des Abs. 1 oder 2 begeht, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagessätzen zu bestrafen.
 
 ## § 213
 <!-- {"label":"§ 213","id":"NOR40050392","since":"2004-05-01","amended_by":"BGBl. I Nr. 15/2004"} -->
@@ -2397,7 +2409,7 @@ unter Ausnützung seiner Stellung dieser Person gegenüber eine geschlechtliche 
 (2) Wer eine Person (Abs. 1) mit dem Vorsatz, daß sie in einem anderen Staat als in dem, dessen Staatsangehörigkeit sie besitzt oder in dem sie ihren gewöhnlichen Aufenthalt hat, der Prostitution nachgehe, durch Täuschung über dieses Vorhaben verleitet oder mit Gewalt oder durch gefährliche Drohung nötigt, sich in einen anderen Staat zu begeben, oder sie mit Gewalt oder unter Ausnützung ihres Irrtums über dieses Vorhaben in einen anderen Staat befördert, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 
 ## § 218
-<!-- {"label":"§ 218","id":"NOR40173703","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 218","id":"NOR40194050","since":"2017-09-01","amended_by":"BGBl. I Nr. 117/2017"} -->
 
 **Sexuelle Belästigung und öffentliche geschlechtliche Handlungen**
 § 218. (1) Wer eine Person durch eine geschlechtliche Handlung
@@ -2406,6 +2418,8 @@ unter Ausnützung seiner Stellung dieser Person gegenüber eine geschlechtliche 
 belästigt, ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (1a) Nach Abs. 1 ist auch zu bestrafen, wer eine andere Person durch eine intensive Berührung einer der Geschlechtssphäre zuzuordnenden Körperstelle in ihrer Würde verletzt.
 (2) Ebenso ist zu bestrafen, wer öffentlich und unter Umständen, unter denen sein Verhalten geeignet ist, durch unmittelbare Wahrnehmung berechtigtes Ärgernis zu erregen, eine geschlechtliche Handlung vornimmt.
+(2a) Wer wissentlich an einer Zusammenkunft mehrerer Menschen teilnimmt, die darauf abzielt, dass eine sexuelle Belästigung nach Abs. 1 Z 1 oder Abs. 1a begangen werde, ist, wenn es zu einer solchen Tat gekommen ist, mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagessätzen zu bestrafen.
+(2b) Wer eine sexuelle Belästigung nach Abs. 1 Z 1 oder Abs. 1a mit mindestens einer weiteren Person in verabredeter Verbindung begeht, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (3) Im Falle der Abs. 1 und 1a ist der Täter nur mit Ermächtigung der verletzten Person zu verfolgen.
 
 ## § 219
@@ -2703,6 +2717,16 @@ ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagess�
 **Tätige Reue**
 § 247. Nach § 246 ist nicht zu bestrafen, wer freiwillig, bevor die Behörde (§ 151 Abs. 3) von seinem Verschulden erfahren hat, alles, was ihm von der Verbindung und ihren Plänen bekannt ist, zu einer Zeit, da es noch geheim ist, einer solchen Behörde aufdeckt.
 
+## § 247a
+<!-- {"label":"§ 247a","id":"NOR40194055","since":"2017-09-01","amended_by":"BGBl. I Nr. 117/2017"} -->
+
+**Staatsfeindliche Bewegung**
+§ 247a. (1) Wer eine staatsfeindliche Bewegung gründet oder sich in einer solchen führend betätigt, ist, wenn er oder ein anderer Teilnehmer eine ernstzunehmende Handlung ausgeführt oder zu ihr beigetragen hat, in der sich die staatsfeindliche Ausrichtung eindeutig manifestiert, mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Wer an einer solchen Bewegung mit dem Vorsatz teilnimmt, dadurch die Begehung von staatsfeindlichen Handlungen zu fördern, oder sie mit erheblichen Geldmitteln oder sonst in erheblicher Weise unterstützt, ist unter der Bedingung des Abs. 1 mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagessätzen zu bestrafen.
+(3) Eine staatsfeindliche Bewegung ist eine Gruppe vieler Menschen, die darauf ausgerichtet ist, die Hoheitsrechte der Republik Österreich (Bund, Länder, Gemeinden oder sonstige Selbstverwaltung) rundweg abzulehnen oder sich fortgesetzt die Ausübung solcher oder behaupteter Hoheitsrechte selbst anzumaßen, und deren Zweck es ist, fortgesetzt auf eine Weise, durch die sich die staatsfeindliche Ausrichtung eindeutig manifestiert, gesetzwidrig die Vollziehung von Gesetzen, Verordnungen oder sonstigen hoheitlichen Entscheidungen der Behörden zu verhindern oder die angemaßten oder behaupteten Hoheitsrechte durchzusetzen.
+(4) Der Täter ist nach Abs. 1 und 2 nicht zu bestrafen, wenn die Tat nach einer anderen Bestimmung mit strengerer Strafe bedroht ist.
+(5) Nach Abs. 1 und 2 ist nicht zu bestrafen, wer sich freiwillig und bevor die Behörde von seinem Verschulden erfahren hat, aus der Bewegung in einer Weise zurückzieht, die eindeutig zu erkennen gibt, dass die staatsfeindliche Ausrichtung nicht mehr unterstützt wird.
+
 ## § 248
 <!-- {"label":"§ 248","id":"NOR40173721","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
 
@@ -2865,10 +2889,10 @@ ein falsches Beweismittel herstellt oder ein echtes verfälscht, vernichtet, bes
 (4) Der Täter ist nach Abs. 1 nicht zu bestrafen, wenn die Behörde oder der Beamte zu der Amtshandlung ihrer Art nach nicht berechtigt ist oder die Amtshandlung gegen strafgesetzliche Vorschriften verstößt.
 
 ## § 270
-<!-- {"label":"§ 270","id":"NOR12029819","since":"1975-01-01"} -->
+<!-- {"label":"§ 270","id":"NOR40194051","since":"2017-09-01","amended_by":"BGBl. I Nr. 117/2017"} -->
 
 **Tätlicher Angriff auf einen Beamten**
-§ 270. (1) Wer einen Beamten während einer Amtshandlung (§ 269 Abs. 3) tätlich angreift, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+§ 270. (1) Wer einen Beamten während einer Amtshandlung (§ 269 Abs. 3) tätlich angreift, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (2) § 269 Abs. 4 gilt entsprechend.
 
 ## § 271
@@ -2925,11 +2949,11 @@ so ist der Täter mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu b
 (2) Nach Abs. 1 ist nicht zu bestrafen, wer freiwillig durch eine Mitteilung an die Behörde (§ 151 Abs. 3) oder an den Bedrohten oder auf andere Art die beabsichtigte strafbare Handlung verhindert. Unterbleibt die strafbare Handlung ohne Zutun des Täters, so ist er nicht zu bestrafen, wenn er sich in Unkenntnis dessen freiwillig und ernstlich bemüht, die strafbare Handlung zu verhindern.
 
 ## § 278
-<!-- {"label":"§ 278","id":"NOR40173725","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 278","id":"NOR40194052","since":"2017-09-01","amended_by":"BGBl. I Nr. 117/2017"} -->
 
 **Kriminelle Vereinigung**
 § 278. (1) Wer eine kriminelle Vereinigung gründet oder sich an einer solchen als Mitglied beteiligt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(2) Eine kriminelle Vereinigung ist ein auf längere Zeit angelegter Zusammenschluss von mehr als zwei Personen, der darauf ausgerichtet ist, dass von einem oder mehreren Mitgliedern der Vereinigung ein oder mehrere Verbrechen, andere erhebliche Gewalttaten gegen Leib und Leben, nicht nur geringfügige Sachbeschädigungen, Diebstähle oder Betrügereien, Vergehen nach den §§ 104a, 165, 177b, 233 bis 239, 241a bis 241c, 241e, 241f, 283, 304 oder 307, in § 278d Abs. 1 genannte andere Vergehen oder Vergehen nach den §§ 114 Abs. 1 oder 116 des Fremdenpolizeigesetzes ausgeführt werden.
+(2) Eine kriminelle Vereinigung ist ein auf längere Zeit angelegter Zusammenschluss von mehr als zwei Personen, der darauf ausgerichtet ist, dass von einem oder mehreren Mitgliedern der Vereinigung ein oder mehrere Verbrechen, andere erhebliche Gewalttaten gegen Leib und Leben, nicht nur geringfügige Sachbeschädigungen, Diebstähle oder Betrügereien, Vergehen nach den §§ 165, 177b, 233 bis 239, 241a bis 241c, 241e, 241f, 283, 304 oder 307, in § 278d Abs. 1 genannte andere Vergehen oder Vergehen nach den §§ 114 Abs. 1 oder 116 des Fremdenpolizeigesetzes ausgeführt werden.
 (3) Als Mitglied beteiligt sich an einer kriminellen Vereinigung, wer im Rahmen ihrer kriminellen Ausrichtung eine strafbare Handlung begeht oder sich an ihren Aktivitäten durch die Bereitstellung von Informationen oder Vermögenswerten oder auf andere Weise in dem Wissen beteiligt, dass er dadurch die Vereinigung oder deren strafbare Handlungen fördert.
 (4) Hat die Vereinigung zu keiner strafbaren Handlung der geplanten Art geführt, so ist kein Mitglied zu bestrafen, wenn sich die Vereinigung freiwillig auflöst oder sich sonst aus ihrem Verhalten ergibt, dass sie ihr Vorhaben freiwillig aufgegeben hat. Ferner ist wegen krimineller Vereinigung nicht zu bestrafen, wer freiwillig von der Vereinigung zurücktritt, bevor eine Tat der geplanten Art ausgeführt oder versucht worden ist; wer an der Vereinigung führend teilgenommen hat, jedoch nur dann, wenn er freiwillig durch Mitteilung an die Behörde (§ 151 Abs. 3) oder auf andere Art bewirkt, dass die aus der Vereinigung entstandene Gefahr beseitigt wird.
 
@@ -2952,12 +2976,12 @@ ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. § 2
 (3) Eine terroristische Vereinigung ist ein auf längere Zeit angelegter Zusammenschluss von mehr als zwei Personen, der darauf ausgerichtet ist, dass von einem oder mehreren Mitgliedern dieser Vereinigung eine oder mehrere terroristische Straftaten (§ 278c) ausgeführt werden oder Terrorismusfinanzierung (§ 278d) betrieben wird.
 
 ## § 278c
-<!-- {"label":"§ 278c","id":"NOR40132526","since":"2012-01-01","amended_by":"BGBl. I Nr. 103/2011"} -->
+<!-- {"label":"§ 278c","id":"NOR40194053","since":"2017-09-01","amended_by":"BGBl. I Nr. 117/2017"} -->
 
 **Terroristische Straftaten**
 § 278c. (1) Terroristische Straftaten sind
 - 1. Mord (§ 75),
-- 2. Körperverletzungen nach den §§ 84 bis 87,
+- 2. Körperverletzungen nach den §§ 83 bis 87,
 - 3. erpresserische Entführung (§ 102),
 - 4. schwere Nötigung (§ 106),
 - 5. gefährliche Drohung nach § 107 Abs. 2,

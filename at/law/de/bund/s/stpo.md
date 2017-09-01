@@ -287,7 +287,7 @@ aufzuheben.
 (2) Soweit sich die Zuständigkeit der Gerichte nach der Höhe der angedrohten Freiheitsstrafe richtet, sind die Beschränkung der Strafbemessung durch § 287 Abs. 1 letzter Satz StGB und die Möglichkeit einer Überschreitung des Höchstmaßes der Strafe nach § 313 StGB bei der Bestimmung der sachlichen Zuständigkeit zu berücksichtigen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40173760","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 30","id":"NOR40194066","since":"2017-09-01","amended_by":"BGBl. I Nr. 117/2017"} -->
 
 **Bezirksgericht**
 § 30. (1) Dem Bezirksgericht obliegt das Hauptverfahren wegen Straftaten, die nur mit einer Geldstrafe oder mit einer Geldstrafe und einer ein Jahr nicht übersteigenden Freiheitsstrafe oder nur mit einer solchen Freiheitsstrafe bedroht sind, mit Ausnahme
@@ -308,12 +308,13 @@ aufzuheben.
 - 8a. des Vergehens der grob fahrlässigen Schädigung des Tier- oder Pflanzenbestandes (§ 181g StGB),
 - 8b. des Vergehens der grob fahrlässigen Schädigung von Lebensräumen in geschützten Gebieten (§ 181i StGB)
 - 9. des Vergehens der pornographischen Darstellung Minderjähriger (§ 207a Abs. 3 1. Fall und 3a StGB),
-- 9a. des Vergehens der Verhetzung (§ 283 Abs. 4 StGB) und
+- 9a. des Vergehens der staatsfeindlichen Bewegung (§ 247a Abs. 2 StGB),
+- 9b. des Vergehens der Verhetzung (§ 283 Abs. 4) und
 - 10. der Vergehen, für die auf Grund besonderer Bestimmungen das Landesgericht zuständig ist.
 (2) Das Bezirksgericht entscheidet durch Einzelrichter.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40189430","since":"2017-01-01","amended_by":"BGBl. I Nr. 121/2016"} -->
+<!-- {"label":"§ 31","id":"NOR40194068","since":"2017-09-01","amended_by":"BGBl. I Nr. 117/2017"} -->
 
 **Landesgericht**
 § 31. (1) Dem Einzelrichter des Landesgerichts obliegt im Ermittlungsverfahren
@@ -347,7 +348,7 @@ aufzuheben.
 - 7. strafbarer Handlungen, für die es auf Grund besonderer Bestimmungen zuständig ist.
 (4) Dem Einzelrichter des Landesgerichts obliegt, soweit nicht das Landesgericht als Geschworenen- oder Schöffengericht zuständig ist, das Hauptverfahren wegen
 - 1. Straftaten, die mit einer ein Jahr übersteigenden Freiheitsstrafe bedroht sind,
-- 2. der im § 30 Abs. 1 Z 1 bis 9a angeführten Vergehen,
+- 2. der im § 30 Abs. 1 Z 1 bis 9b angeführten Vergehen,
 - 3. Straftaten, für die der Einzelrichter des Landesgerichts auf Grund besonderer Bestimmungen zuständig ist.
 (5) Dem Einzelrichter des Landesgerichts obliegt das Verfahren über Beschwerden gegen Entscheidungen
 - 1. über die Kosten des Strafverfahrens nach dem 18. Hauptstück und
