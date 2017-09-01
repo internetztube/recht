@@ -13,13 +13,13 @@ language_status: "official"
 # Lehrpläne – Bildungsanstalt für Sozialpädagogik
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40186224","since":"2016-09-01","amended_by":"BGBl. II Nr. 204/2016"} -->
+<!-- {"label":"Art. 1","id":"NOR40197001","since":"2017-09-01","amended_by":"BGBl. II Nr. 239/2017"} -->
 
-ARTIKEL I
+**ARTIKEL I**
 Auf Grund des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 271/1985, insbesondere dessen §§ 6 und 104, wird verordnet:
 Für die Bildungsanstalt für Sozialpädagogik und ihre Sonderformen werden die in den jeweils angeführten Anlagen enthaltenen Lehrpläne (mit Ausnahme der Lehrpläne für den Religionsunterricht) erlassen:
 (Anm.: Z 1 aufgehoben durch BGBl. II Nr. 204/2016)
-- 2. Lehrplan des Kollegs an Bildungsanstalten für Sozialpädagogik – einschließlich Kollegs für Berufstätige (Anlage II) und
+(Anm.: Z 2 aufgehoben durch Art. 3 Z 1, BGBl. II Nr. 239/2017)
 - 3. Lehrplan des Lehrganges für Inklusive Sozialpädagogik – einschließlich Lehrgänge für Berufstätige (Anlage III).
 
 ## Art. 2
