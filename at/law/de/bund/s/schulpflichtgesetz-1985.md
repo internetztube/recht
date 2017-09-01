@@ -23,10 +23,11 @@ language_status: "official"
 (2) Unter Kindern im Sinne dieses Bundesgesetzes sind Minderjährige zu verstehen, die nach Maßgabe dieses Abschnittes schulpflichtig oder zum Besuch einer allgemeinbildenden Pflichtschule berechtigt sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12121400","since":"1985-02-22"} -->
+<!-- {"label":"§ 2","id":"NOR40197105","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Beginn der allgemeinen Schulpflicht**
-§ 2. Die allgemeine Schulpflicht beginnt mit dem auf die Vollendung des sechsten Lebensjahres folgenden 1. September.
+§ 2. (1) Die allgemeine Schulpflicht beginnt mit dem auf die Vollendung des sechsten Lebensjahres folgenden 1. September.
+(2) Wenn die Geburt des Kindes vor dem gemäß dem Mutter-Kind-Pass als Tag der Geburt festgestellten Tag erfolgte, dann tritt für die Bestimmung des Beginns der allgemeinen Schulpflicht auf Wunsch der Erziehungsberechtigten dieser Tag an die Stelle des Tages der Geburt. Ein derartiger Wunsch ist im Zuge der Schülereinschreibung (§ 6 Abs. 1) unter gleichzeitiger Vorlage des Mutter-Kind-Passes vorzubringen. Der Schulleiter oder die Schulleiterin hat den sich daraus ergebenden Beginn der allgemeinen Schulpflicht den Erziehungsberechtigten schriftlich zu bestätigen und die zuständige Bildungsdirektion hievon zu verständigen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12121401","since":"1985-02-22"} -->
@@ -116,14 +117,6 @@ language_status: "official"
 (4) Die Verwendung von Schülern zu häuslichen, landwirtschaftlichen, gewerblichen oder sonstigen Arbeiten sowie die Mitnahme von Schülern auf die Wanderschaft durch Personen, die eine Wanderbeschäftigung ausüben, ist nicht als Rechtfertigungsgrund für eine Verhinderung anzusehen.
 (5) Die Eltern oder sonstigen Erziehungsberechtigten des Kindes haben den Klassenlehrer (Klassenvorstand) oder den Schulleiter von jeder Verhinderung des Schülers ohne Aufschub mündlich oder schriftlich unter Angabe des Grundes zu benachrichtigen. Auf Verlangen des Schulleiters hat die Benachrichtigung jedenfalls schriftlich und bei einer länger als eine Woche dauernden Erkrankung oder Erholungsbedürftigkeit allenfalls unter Vorlage eines ärztlichen Zeugnisses zu erfolgen.
 (6) Im übrigen kann die Erlaubnis zum Fernbleiben aus begründetem Anlaß für einzelne Stunden bis zu einem Tag der Klassenlehrer (Klassenvorstand) und für mehrere Tage bis zu einer Woche der Schulleiter erteilen. Die Entscheidung des Klassenlehrers (Klassenvorstandes) bzw. des Schulleiters ist durch Widerspruch nicht anfechtbar. Für die Erlaubnis zu längerem Fernbleiben ist die zuständige Schulbehörde, für die allgemeinbildenden Praxisschulen gemäß § 33a Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der jeweils geltenden Fassung, jedoch der Landesschulrat zuständig.
-
-## § 10
-<!-- {"label":"§ 10","id":"NOR40163129","since":"2014-08-01"} -->
-
-**Beurlaubung vom Schulbesuch aus dem Grunde der Mithilfe in der Landwirtschaft**
-§ 10. (1) Im letzten (neunten) Schuljahr ihrer allgemeinen Schulpflicht können Schüler der Volksschule oder der Polytechnischen Schule auf Ansuchen der Eltern oder sonstigen Erziehungsberechtigten für einen Zeitraum, der sechs Wochen des Schuljahres nicht übersteigen darf, vom Schulbesuch ganz oder teilweise beurlaubt werden, wenn und soweit ihre Mitarbeit als mithelfende Familienangehörige zur Aufrechterhaltung des landwirtschaftlichen Betriebes unumgänglich notwendig ist.
-(2) Das Ansuchen ist beim Schulleiter schriftlich einzubringen, der es dem Landesschulrat mit seiner Stellungnahme zur Entscheidung vorzulegen hat. Wird über das Ansuchen nicht innerhalb von zwei Wochen, nachdem es beim Schulleiter eingebracht worden ist, entschieden, so gilt es als bewilligt.
-(3) Der Landesschulrat hat die Beurlaubung zu widerrufen, wenn die Voraussetzungen hiefür nicht mehr gegeben sind.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40163130","since":"2014-08-01","amended_by":"BGBl. I Nr. 48/2014"} -->
@@ -264,10 +257,16 @@ besteht nach Maßgabe der Festlegungen des § 8b Abs. 8 und des § 8c Abs. 8 in 
 § 27. Soweit zur Durchführung von Verfahren andere Organe (zB Schulleiter) als die Schulbehörden des Bundes berufen sind, finden die allgemeinen Verfahrensbestimmungen des AVG keine Anwendung.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12126182","since":"1997-09-01","amended_by":"BGBl. Nr. 768/1996"} -->
+<!-- {"label":"§ 28","id":"NOR40197117","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Übergangsbestimmungen**
-§ 28. Zwischenstaatliche Vereinbarungen sowie Verordnungen gemäß § 12 Abs. 1 dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. Nr. 768/1996 behalten ihre Gültigkeit.
+§ 28. Zwischenstaatliche Vereinbarungen gemäß § 12 Abs. 1 dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. Nr. 768/1996 behalten ihre Gültigkeit. Verordnungen gemäß der genannten Bestimmung verlieren mit Ablauf des Schuljahres 2017/18 ihre Gültigkeit.
+
+## § 28a
+<!-- {"label":"§ 28a","id":"NOR40197120","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+
+**Übergangsrecht betreffend das Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017**
+§ 28a. Sofern in Bestimmungen gemäß dem Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017, auf die Schulbehörde Bildungsdirektion abgestellt wird, tritt bis zum Ablauf des 31. Dezember 2018 der Landesschulrat bzw. der Stadtschulrat für Wien an die Stelle der Bildungsdirektion.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12121431","since":"1985-02-22"} -->
