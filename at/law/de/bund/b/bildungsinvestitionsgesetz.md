@@ -27,6 +27,58 @@ zur Verbesserung der schulischen Infrastrukturen und zu Personalkosten im Freize
 - 2. die Chancengerechtigkeit der Schülerinnen und Schüler hinsichtlich der Bildungslaufbahnen fördern und
 - 3. ein ganzjähriges bedarfsorientiertes Angebot für die Erziehungsberechtigten darstellen und somit zu einer besseren Vereinbarkeit von Familie und Beruf beitragen.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR40202070","since":"2017-09-01","amended_by":"BGBl. I Nr. 26/2018"} -->
+
+**2. Abschnitt**
+**Arten von Zweckzuschüssen und Förderungen des Bundes**
+**Zweckzuschüsse und Förderungen für ganztägige Schulformen**
+§ 2. (1) Der Bund stellt für den Freizeitbereich im Rahmen der schulischen Tagesbetreuung, die an allen Schultagen mit Ausnahme des Samstags jedenfalls bis 16:00 Uhr und bei Bedarf bis 18:00 Uhr bzw. von 7:00 bis Unterrichtsbeginn als Frühbetreuung angeboten wird, sowie für außerschulische Betreuungsangebote an ganztägigen Schulformen auch in den Ferienzeiten in den Schuljahren 2018/19 bis 2031/32 den Betrag von insgesamt 750 Millionen Euro zur Verfügung. Dieser Betrag setzt sich aus einem fixen Anteil von 500 Millionen Euro und einem flexiblen Anteil von 250 Millionen Euro zusammen. Die den gesetzlichen Schulerhaltern als Zweckzuschuss gemäß den §§ 12 und 13 des Finanz-Verfassungsgesetzes 1948 (F-VG 1948), BGBl. Nr. 45/1948, und den Schulerhaltern von mit dem Öffentlichkeitsrecht ausgestatteten allgemein bildenden Pflichtschulen im Rahmen der Privatwirtschaftsverwaltung als Förderung zur Verfügung stehenden Beträge verteilen sich wie folgt:
+| 2019 und 2020 | 2021 und 2022 | 2023 bis 2032 |
+| je 32 500 000 | je 30 000 000 | 303 000 000 |
+(2) Die Beträge gemäß Abs. 1 werden je Bundesland wie folgt aufgeteilt:
+| 2019 | 2020 | 2021 | 2022 | 2023 bis 2032 gesamt |
+| Gesamtsumme in Euro (höchstens) | Gesamtsumme in Euro (höchstens) | Gesamtsumme in Euro (höchstens) | Gesamtsumme in Euro (höchstens) | Gesamtsumme in Euro (höchstens) |
+| Burgenland | 1 103 118,25 | 1 103 118,25 | 1 018 263,00 | 1 018 263,00 | 10 284 456,30 |
+| Kärnten | 2 173 912,98 | 2 173 912,98 | 2 006 688,90 | 2 006 688,90 | 20 267 557,88 |
+| Niederösterreich | 6 248 313,18 | 6 248 313,18 | 5 767 673,70 | 5 767 673,70 | 58 253 504,36 |
+| Oberösterreich | 5 482 909,90 | 5 482 909,90 | 5 061 147,60 | 5 061 147,60 | 51 117 590,76 |
+| Salzburg | 2 055 989,33 | 2 055 989,33 | 1 897 836,30 | 1 897 836,30 | 19 168 146,62 |
+| Steiermark | 4 693 066,30 | 4 693 066,30 | 4 332 061,20 | 4 332 061,20 | 43 753 818,12 |
+| Tirol | 2 739 935,25 | 2 739 935,25 | 2 529 171,00 | 2 529 171,00 | 25 544 627,10 |
+| Vorarlberg | 1 430 684,45 | 1 430 684,45 | 1 320 631,80 | 1 320 631,80 | 13 338 381,18 |
+| Wien | 6 572 070,36 | 6 572 070,36 | 6 066 526,50 | 6 066 526,50 | 61 271 917,68 |
+| Österreich | 32 500 000,00 | 32 500 000,00 | 30 000 000,00 | 30 000 000,00 | 303 000 000,00 |
+(2a) Die Verteilung des gemäß Abs. 1 und 2 für die Jahre 2023 bis 2032 zur Verfügung stehenden Betrages auf die einzelnen Jahre wird durch gesondertes Bundesgesetz geregelt.
+(3) Werden die Beträge des Bundes gemäß Abs. 2 im jeweiligen Bundesland nicht zur Gänze ausgeschöpft, können diese bis in das Jahr 2032 jeweils in das nächste und übernächste Jahr übertragen werden.
+(4) Die Gesamtsummen pro Bundesland stehen
+- 1. zumindest zu 63,084% (fixer Anteil) für den Ausbau ganztägiger Schulformen an öffentlichen allgemein bildendenden Pflichtschulen durch Einrichtung zusätzlicher Klassen mit verschränkter oder, ab dem Schuljahr 2019/20, Gruppen mit getrennter Abfolge des Unterrichts- und Betreuungsteiles,
+- 2. bis zu 36,916% (flexibler Anteil) auch für
+  - a) Umwandlungen von Gruppen mit getrennter in Klassen mit verschränkter Abfolge des Unterrichts- und Betreuungsteiles,
+  - b) die Auflassung bestehender außerschulischer Betreuungseinrichtungen zugunsten ganztägiger Schulformen in getrennter und verschränkter Form,
+  - c) außerschulische Betreuungsangebote an ganztägigen Schulformen in den Ferienzeiten,
+  - d) die Entlastung der Erziehungsberechtigten in Hinblick auf die Betreuungsbeiträge an ganztägigen Schulformen in getrennter und verschränkter Form insbesondere durch eine soziale Staffelung und
+  - e) den Ausbau ganztägiger Schulformen an mit dem Öffentlichkeitsrecht ausgestatteten allgemein bildenden Pflichtschulen durch Einrichtung zusätzlicher Klassen mit verschränkter oder, ab dem Schuljahr 2019/20, Gruppen mit getrennter Abfolge des Unterrichts- und Betreuungsteiles
+nach Maßgabe der folgenden Bestimmungen zur Verfügung.
+(5) Eine Verwendung der Mittel gemäß Abs. 4 Z 2 lit. c und d ist nur in jenem Ausmaß zulässig, als damit der sich aus der Zahl der zusätzlichen Schülerinnen und Schüler je Bundesland und dem Kostensatz gemäß § 3 Abs. 2 ergebende Betrag nicht überschritten wird. Die zweckgemäße Verwendung ist nachzuweisen.
+(6) Im Schuljahr 2018/19 werden ausschließlich Projekte gefördert, die keine Fördermittel aus der Vereinbarung gemäß Artikel 15a B-VG über den weiteren Ausbau ganztägiger Schulformen, BGBl. I Nr. 192/2013, in der Fassung der Vereinbarung BGBl. I Nr. 84/2014, erhalten.
+(7) Der maßgebliche Indikator für die Verteilung der Zweckzuschüsse und Förderungen auf die einzelnen Projekte ist die Zahl der zusätzlichen Schülerinnen und Schüler. Darunter ist jene Zahl an Schülerinnen und Schülern zu verstehen, um die die Zahl der Schülerinnen und Schüler in ganztägigen Schulformen durch ein Projekt erhöht wird. Im Fall der Schaffung von zusätzlichem Raum ist darunter hinsichtlich der Zweckzuschüsse bzw. Förderungen für die Infrastruktur jedoch jene Zahl an Schülerinnen und Schülern zu verstehen, die der Kapazität des zusätzlich geschaffenen Raums entspricht.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40202071","since":"2017-09-01","amended_by":"BGBl. I Nr. 26/2018"} -->
+
+**Zweckzuschüsse und Förderungen zur Verbesserung der schulischen Infrastrukturen für ganztägige Schulformen**
+§ 3. (1) Für die Verbesserung der schulischen Infrastrukturen ganztägiger Schulformen stellt der Bund den Schulerhaltern in den Jahren 2019 bis 2032 für infrastrukturelle Maßnahmen einen Zweckzuschuss bzw. eine Förderung zur Verfügung.
+(2) Die Höhe des Zweckzuschusses bzw. der Förderung beträgt je zusätzlicher Schülerin oder zusätzlichem Schüler einmalig 3 700 Euro, höchstens jedoch je Projekt die nachzuweisenden, tatsächlich angefallenen Investitionskosten abzüglich allfällig gewährter Förderungen der Länder oder Zuwendungen Dritter zur Verbesserung der schulischen Infrastrukturen der ganztägigen Schulform.
+(3) Diese Zweckzuschüsse bzw. Förderungen werden insbesondere für
+- 1. die Schaffung oder Adaptierung von Speisesälen und Küchen,
+- 2. die Schaffung oder Adaptierung von Räumen für eine adäquate Betreuung,
+- 3. die Schaffung oder Adaptierung von Spielplätzen und ähnlichen Außenanlagen,
+- 4. die Anschaffung von Einrichtung(sgegenständen) für oben genannte Adaptierungen,
+- 5. die Anschaffung von beweglichem Anlagevermögen oder
+- 6. die Schaffung und Ausstattung von Lehrerinnen- und Lehrerarbeitsplätzen
+den Schulerhaltern bereitgestellt.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40190312","since":"2017-09-01"} -->
 
