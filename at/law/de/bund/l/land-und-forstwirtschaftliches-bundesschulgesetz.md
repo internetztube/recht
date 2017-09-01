@@ -122,6 +122,7 @@ Soweit es schulautonome Lehrplanbestimmungen erfordern, sind Kernanliegen in den
 - 4. unter welchen Voraussetzungen bestimmte Unterrichtsgegenstände in Schülergruppen zu teilen sind.
 Sofern die Zahl der Schüler die für die Führung von Unterrichtsveranstaltungen erforderliche Mindestzahl an Schülern in einer Klasse nicht erreicht, können Schüler mehrerer Klassen einer oder mehrerer Schulen zur Erreichung der Mindestzahl zusammengefasst werden.
 (2) Wenn den einzelnen Schulen ein Rahmen für die einsetzbaren Lehrerwochenstunden zur Verfügung gestellt wurde, obliegt die Regelung im Sinne des Abs. 1 dem Schulgemeinschaftsausschuß, soweit keine verordnungsmäßige Regelung durch den Bundesminister für Bildung und Frauen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft erfolgt ist (schulautonome Festlegung von Eröffnungs- und Teilungszahlen).
+(2a) Der Schulleiter hat unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit sowie die personellen und räumlichen Möglichkeiten ab der 10. Schulstufe jene Abweichungen von den verordnungsmäßigen Festlegungen zu treffen, welche das Überspringen einzelner Unterrichtsgegenstände (§ 26b des Schulunterrichtsgesetzes) oder die zeitweise Teilnahme am Unterricht einzelner Unterrichtsgegenstände in einem höheren Semester (§ 26c des Schulunterrichtsgesetzes) oder eine bessere individuelle Förderung im Rahmen des Förderunterrichtes ermöglichen.
 (3) Für Privatschulen steht die Festlegung der Mindestzahlen nach Abs. 1 dem Schulerhalter zu. Wenn der Bund verpflichtet ist, den Lehrer-Personalaufwand in einem Ausmaß von mindestens der Hälfte zu tragen, und durch Maßnahmen des Schulerhalters ein höherer Lehrer-Personalaufwand entsteht, verkürzt sich diese Verpflichtung im Verhältnis zu dem an vergleichbaren öffentlichen Schulen erforderlichen Lehrer-Personalaufwand.
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 113/2006)
 
@@ -173,6 +174,7 @@ Sofern die Zahl der Schüler die für die Führung von Unterrichtsveranstaltunge
 - 7. Höhere Lehranstalten für Forstwirtschaft (Försterschulen),
 - 8. Höhere Lehranstalt für Landwirtschaft und Ernährung,
 - 8a. Höhere Lehranstalt für Umwelt- und Ressourcenmanagement,
+- 9. Sonderformen der unter Z 1 bis 8a genannten Arten.
 Neben den in Z 1 bis 9 genannten Arten können entsprechend dem Bedarf der Land- und Forstwirtschaft auch fachbereichsübergreifende und zusätzliche Fachrichtungen geführt werden.
 (2) Höhere land- und forstwirtschaftliche Lehranstalten für mehrere Fachrichtungen sind in Fachabteilungen zu gliedern. Soweit erforderlich, sind für die einzelnen Fachabteilungen Abteilungsvorstände zu bestellen, die der gemeinsamen Schulleitung unterstellt sind.
 
@@ -207,7 +209,8 @@ Aufnahmsbewerber mit dem erfolgreichen Abschluß der 4. Klasse der Hauptschule, 
 <!-- {"label":"§ 15","id":"NOR40162965","since":"2017-09-01","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **§ 15. Klassenschülerzahl**
-Die Klassenschülerzahl an höheren land- und forstwirtschaftlichen Lehranstalten darf 30 nicht übersteigen und soll 20 nicht unterschreiten. Um Abweisungen zu vermeiden, kann die Klassenschülerhöchstzahl bis zu 20 vH überschritten werden; darüber hat der Bundesminister für Bildung und Frauen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu entscheiden.
+(1) Die Klassenschülerzahl an höheren land- und forstwirtschaftlichen Lehranstalten darf 30 nicht übersteigen und soll 20 nicht unterschreiten. Um Abweisungen zu vermeiden, kann die Klassenschülerhöchstzahl bis zu 20 vH überschritten werden; darüber hat der Bundesminister für Bildung und Frauen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu entscheiden.
+(2) Abs. 1 gilt in den Fällen der Teilnahme am Unterricht einzelner Unterrichtsgegenstände in einem anderen Semester gemäß den §§ 26b und 26c des Schulunterrichtsgesetzes mit der Maßgabe, dass sich die auf Klassen bezogenen Schülerzahlen auf die einzelnen Unterrichtsgegenstände einer Klasse beziehen und dass eine Überschreitung der Höchstzahl von 30 Schülern in einzelnen Unterrichtsgegenständen einer Klasse durch den Schulleiter festzulegen ist.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12118767","since":"1967-09-01"} -->
