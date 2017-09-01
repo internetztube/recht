@@ -1540,7 +1540,7 @@ Z 5 gilt nicht für Staatsangehörige der EFTAStaaten.
 
 **B. Forstfachschule**
 **Errichtung einer Forstfachschule**
-§ 117. (1) Zum Zweck der Ausbildung von weiterem Forstpersonal hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft namens des Bundes im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Bildung und Frauen eine Forstfachschule (kurz Fachschule) zu errichten und zu erhalten.
+§ 117. (1) Zum Zweck der Ausbildung von weiterem Forstpersonal hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft namens des Bundes im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Bildung und Frauen eine Forstfachschule (kurz Fachschule) zu errichten und zu erhalten. Die Fachschule ist eine berufsbildende mittlere Schule mit zwei Schulstufen.
 (2) Den Sitz der Fachschule hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung zu bestimmen.
 (3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat
 - 1. die Möglichkeit einer internatsmäßigen Unterbringung der Schüler in einem Schülerheim und
