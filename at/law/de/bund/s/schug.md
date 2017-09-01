@@ -466,6 +466,27 @@ hiebei darf die Gesamtanzahl der Beurteilungen mit „Nicht genügend“ gemäß
 (5) Die Prüfungen nach Abs. 1 bis 4 haben sich auf den Lehrstoff des betreffenden Unterrichtsgegenstandes auf der ganzen Schulstufe zu beziehen. Der zuständige Bundesminister hat durch Verordnung nach der Art des Unterrichtsgegenstandes festzusetzen, ob die Wiederholungsprüfung schriftlich und mündlich, nur schriftlich, nur mündlich oder auch praktisch abzulegen ist.
 (6) Die Beurteilung der Leistungen des Schülers bei der Wiederholungsprüfung hat durch den Lehrer des betreffenden Unterrichtsgegenstandes in der betreffenden Klasse (Prüfer) gemeinsam mit einem zweiten vom Schulleiter zu bestimmenden Lehrer (Beisitzer) zu erfolgen. Im Fall der Verhinderung des als Prüfer in Betracht kommenden Lehrers sowie im Falle des Abs. 3 sind sowohl der Prüfer als auch der Beisitzer vom Schulleiter zu bestellen. Prüfer und Beisitzer sollen den betreffenden Unterrichtsgegenstand unterrichten oder für ihn lehrbefähigt sein. Über den Verlauf der Prüfung ist eine schriftliche Aufzeichnung zu führen. Wenn eine Einigung über die Beurteilung nicht zustande kommt, hat der Schulleiter zu entscheiden.
 
+## § 23b
+<!-- {"label":"§ 23b","id":"NOR40169447","since":"2017-09-01","amended_by":"BGBl. I Nr. 38/2015"} -->
+
+**Begabungsförderung – Semesterprüfung über noch nicht besuchte Unterrichtsgegenstände**
+§ 23b. (1) Schüler ab der 10. Schulstufe von zumindest dreijährigen mittleren und höheren Schulen sind auf Antrag berechtigt, über einzelne Pflichtgegenstände (ausgenommen der Pflichtgegenstand „Bewegung und Sport“) der beiden folgenden Semester Semesterprüfungen zu absolvieren.
+(2) Prüfer ist ein vom Schulleiter (bei Abteilungsgliederung an berufsbildenden Schulen vom Abteilungsvorstand) zu bestellender fachkundiger Lehrer.
+(3) Die Prüfungstermine sind auf Antrag des Schülers vom Prüfer anzuberaumen.
+(4) Die Semesterprüfung über noch nicht besuchte Unterrichtsgegenstände hat sämtliche Bildungs- und Lehraufgaben sowie Lehrstoffe des betreffenden Unterrichtsgegenstandes zu umfassen.
+(5) Die Beurteilung der Leistungen des Schülers bei der Semesterprüfung erfolgt durch den Prüfer. Sie gilt als Semesterbeurteilung des betreffenden Pflichtgegenstandes.
+(6) Dem Schüler ist ein Zeugnis über die Semesterprüfung auszustellen, welches insbesondere zu enthalten hat:
+- 1. Die Bezeichnung der Schule,
+- 2. die Personalien des Schülers,
+- 3. den Namen des Prüfers,
+- 4. Zeit und Ort der Prüfung,
+- 5. die Bezeichnung des Lehrplanes,
+- 6. die Bezeichnung des Pflichtgegenstandes sowie des Semesters,
+- 7. die Beurteilung der Leistungen bei der Prüfung sowie
+- 8. Ort und Datum der Ausstellung, Unterschrift des Prüfers und des Schulleiters oder (bei Abteilungsgliederung) des Abteilungsvorstandes sowie Rundsiegel der Schule.
+(7) Wegen vorgetäuschter Leistungen nicht oder mit „Nicht genügend“ beurteilte Semesterprüfungen über noch nicht besuchte Unterrichtsgegenstände dürfen nicht wiederholt werden. Bei gerechtfertigter Verhinderung ist ein neuer Prüfungstermin möglichst zeitnah zum versäumten Termin anzuberaumen. Ungerechtfertigte Verhinderung führt zum Verlust des Rechts auf Ablegung der Semesterprüfung.
+(8) § 18 Abs. 2 bis 8, Abs. 10 sowie Abs. 12 mit der Maßgabe, dass an die Stelle des Jahreszeugnisses das Semesterzeugnis tritt, sowie § 23a Abs. 4 und 8 findet Anwendung.
+
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40196948","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
