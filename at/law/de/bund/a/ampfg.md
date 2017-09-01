@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitsmarktpolitik-Finanzierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40185380","since":"2016-08-01","amended_by":"BGBl. I Nr. 62/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40193307","since":"2017-09-01","amended_by":"BGBl. I Nr. 75/2017"} -->
 
 **Gebarung Arbeitsmarktpolitik**
 § 1. (1) Durch die Einnahmen aus
@@ -40,8 +40,9 @@ language_status: "official"
 - 13. für Beiträge nach § 7 Abs. 6a des Betrieblichen Mitarbeiter- und Selbständigen-Vorsorgegesetzes (BMSVG), BGBl. I Nr. 100/2002, und nach § 39k des Landarbeitsgesetzes 1984, BGBl. Nr. 287, für Bezieher von Weiterbildungsgeld,
 - 14. für Aufwendungen nach dem Arbeit-und-Gesundheit-Gesetz (AGG), BGBl. I Nr. 111/2010,
 - 15. für Beiträge zur Ausbildung von Zivildienstleistenden gemäß § 38a des Zivildienstgesetzes 1986 (ZDG), BGBl. Nr. 679/1986,
-- 16. für Aufwendungen des Bundesministers für Arbeit, Soziales und Konsumentenschutz zur Förderung der Freiwilligendienste nach den Abschnitten 2 und 4 des Freiwilligengesetzes, BGBl. I Nr. 17/2012, und
-- 17. für sonstige in diesem Bundesgesetz vorgesehene Überweisungen.
+- 16. für Aufwendungen des Bundesministers für Arbeit, Soziales und Konsumentenschutz zur Förderung der Freiwilligendienste nach den Abschnitten 2 und 4 des Freiwilligengesetzes, BGBl. I Nr. 17/2012,
+- 17. für Ausgaben nach dem Integrationsjahrgesetz (IJG), BGBl. I Nr. 75/2017, und
+- 18. für sonstige in diesem Bundesgesetz vorgesehene Überweisungen.
 (3) Beihilfen bei Kurzarbeit gemäß § 37b AMSG und Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG sowie sonstige Beihilfen nach dem AMSG wie insbesondere Aktivierungsbeihilfen und Fachkräftestipendien gemäß § 34b AMSG können aus dem für Leistungen nach dem AlVG vorgesehenen Aufwand bedeckt werden. Insbesondere sind Beihilfen und Maßnahmen für Personen, die das 50. Lebensjahr vollendet haben und länger als 180 Tage beim Arbeitsmarktservice vorgemerkt sind, aus dem für Leistungen nach dem AlVG vorgesehenen Aufwand zu bedecken.
 (4) Abgänge in der Gebarung Arbeitsmarktpolitik sind vom Bund zu tragen.
 (5) Die Mittel der Gebarung Arbeitsmarktpolitik sind insbesondere auch zur Förderung der Beschäftigung älterer Personen mit dem Ziel, eine dem Anteil älterer Personen an der Bevölkerung im erwerbsfähigen Alter entsprechende Beschäftigungsquote älterer Personen zu erreichen, einzusetzen.
@@ -272,7 +273,7 @@ für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
 (3) § 1 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 gilt hinsichtlich der nach dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 82/2008 anfallenden Verpflichtungen auf Grund von Vereinbarungen nach dem Jugendausbildungs-Sicherungsgesetz (JASG), BGBl. I Nr. 91/1998, weiter.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40194264","since":"2017-07-01","amended_by":"BGBl. I Nr. 128/2017"} -->
+<!-- {"label":"§ 13","id":"NOR40194263","since":"2017-09-01","amended_by":"BGBl. I Nr. 128/2017"} -->
 
 **Finanzielle Bedeckung bestimmter Beihilfen nach dem AMSG**
 § 13. (1) Beihilfen bei Kurzarbeit gemäß § 37b AMSG und Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG sind wie Ausgaben nach dem AlVG zu behandeln, wobei im Jahr 2015 eine Obergrenze von 30 Mio. € und ab dem Jahr 2016 jeweils eine Obergrenze von 20 Mio. € jährlich gilt.
