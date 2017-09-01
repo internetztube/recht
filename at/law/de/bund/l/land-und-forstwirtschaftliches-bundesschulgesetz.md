@@ -53,33 +53,35 @@ language_status: "official"
 (4) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann den Schülerheimbeitrag bei Bedürftigkeit im Einzelfalle ermäßigen oder nachlassen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40162957","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 5","id":"NOR40197244","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Lehrpläne für höhere land- und forstwirtschaftliche Lehranstalten**
-§ 5. (1) Der zuständige Bundesminister hat für die in diesem Bundesgesetz geregelten höheren land- und forstwirtschaftlichen Lehranstalten (§ 1 Z 1) Lehrpläne durch Verordnung festzusetzen. Er hat die einzelnen Schulen zu ermächtigen, in einem vorzugebenden Rahmen Lehrplanbestimmungen nach den örtlichen Erfordernissen sowie im Rahmen von Schulkooperationen auf Grund dieses Bundesgesetzes zu erlassen (schulautonome Lehrplanbestimmungen), soweit dies unter Bedachtnahme auf die Bildungsaufgabe der jeweiligen höheren land- und forstwirtschaftlichen Lehranstalt, auf deren Berechtigungen sowie auf die Erhaltung der Übertrittsmöglichkeiten im Rahmen des Schulwesens vertretbar ist. Sofern Schulen schulautonome Lehrplanbestimmungen erlassen haben, bei denen über die einzelne Schule hinausgehende Interessen der Schüler und Erziehungsberechtigten nicht in ausreichendem Maße berücksichtigt worden sind, hat der zuständige Bundesminister die schulautonomen Lehrplanbestimmungen in erforderlichem Ausmaß aufzuheben und erforderlichenfalls entsprechende zusätzliche Lehrplanbestimmungen zu erlassen; derartige zusätzliche Lehrplanbestimmungen des Bundesministers sind durch Anschlag an der Schule kundzumachen.
+§ 5. (1) Der zuständige Bundesminister oder die zuständige Bundesministerin hat für die in diesem Bundesgesetz geregelten höheren land- und forstwirtschaftlichen Lehranstalten Lehrpläne durch Verordnung festzusetzen.
+(1a) Für einzelne Schulstandorte können zur Entwicklung neuer Lehrplaninhalte, insbesondere im Hinblick auf den aktuellen Stand der Wissenschaft und die Zeitgemäßheit der Ausbildung sowie zur Verbesserung didaktischer und methodischer Arbeitsformen von den verordneten Lehrplänen abweichende Übergangslehrpläne erlassen werden. Solche Übergangslehrpläne oder lehrplanabweichungen sind im Hinblick auf eine möglichst zeitnahe generelle Umsetzung zeitlich zu befristen. Übergangslehrpläne und -lehrplanabweichungen sind gemäß § 33 an den betroffenen Schulen kundzumachen.
+(1b) Die Lehrplanverordnungen haben die einzelnen Schulen zu ermächtigen, in einem vorzugebenden Rahmen Lehrplanbestimmungen nach den örtlichen Erfordernissen sowie im Rahmen von Schulkooperationen auf Grund dieses Bundesgesetzes zu erlassen (schulautonome Lehrplanbestimmungen), soweit dies unter Bedachtnahme auf die Bildungsaufgabe der jeweiligen höheren land- und forstwirtschaftlichen Lehranstalt, auf die mit deren erfolgreichen Abschluss verbundenen Berechtigungen sowie auf die Erhaltung der Übertrittsmöglichkeiten im Rahmen des Schulwesens vertretbar ist.
 (2) Die Lehrpläne haben zu enthalten:
 - 1. die allgemeinen Bildungsziele,
 - 2. die Bildungs- und Lehraufgaben der einzelnen Unterrichtsgegenstände und didaktische Grundsätze,
 - 3. den Lehrstoff,
 - 4. die Aufteilung des Lehrstoffes auf die einzelnen Schulstufen, soweit dies im Hinblick auf die Bildungsaufgabe der betreffenden Fachrichtung sowie die Übertrittsmöglichkeiten erforderlich ist und
 - 5. die Gesamtstundenzahl und das Stundenausmaß der einzelnen Unterrichtsgegenstände (Stundentafel).
-Soweit es schulautonome Lehrplanbestimmungen erfordern, sind Kernanliegen in den Bildungs- und Lehraufgaben oder den didaktischen Grundsätzen oder im Lehrstoff zu umschreiben.
-(3) Die Erlassung schulautonomer Lehrplanbestimmungen obliegt dem Schulgemeinschaftsausschuss (§ 64 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986). Die schulautonomen Lehrplanbestimmungen sind durch Anschlag an der betreffenden Schule auf die Dauer eines Monats kundzumachen; nach Ablauf des Monats sind sie bei der Schulleitung zu hinterlegen. Auf Verlangen ist Schülern und Erziehungsberechtigten Einsicht zu gewähren. Schulautonome Lehrplanbestimmungen sind dem zuständigen Bundesminister zur Kenntnis zu bringen. Dieser hat die schulautonomen Lehrplanbestimmungen aufzuheben, wenn sie nicht der Ermächtigung (Abs. 1) entsprechen. Der zuständige Bundesminister hat in den Lehrplänen gemäß Abs. 1 Lehrplanbestimmungen für die Fälle der Aufhebung von schulautonomen Lehrplanbestimmungen und den Fall der Nichterlassung schulautonomer Lehrplanbestimmungen vorzusehen.
+Soweit es schulautonome Lehrplanbestimmungen erfordern, sind Kernanliegen in den Bildungs- und Lehraufgaben oder den didaktischen Grundsätzen oder im Lehrstoff zu umschreiben. Die Lehrpläne der 10. bis einschließlich der vorletzten Schulstufe haben die Bildungs- und Lehraufgaben sowie den Lehrstoff der einzelnen Unterrichtsgegenstände, erforderlichenfalls auch die didaktischen Grundsätze, als Kompetenzmodule festzulegen und deren Aufteilung auf die jeweiligen Semester der betreffenden Schulstufe zu enthalten. Die letzte Schulstufe bildet ein Kompetenzmodul.
+(3) Die Erlassung schulautonomer Lehrplanbestimmungen obliegt dem Schulgemeinschaftsausschuss (§ 64 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986). Die schulautonomen Lehrplanbestimmungen sind durch Anschlag an der betreffenden Schule auf die Dauer eines Monats kundzumachen; nach Ablauf des Monats sind sie bei der Schulleitung zu hinterlegen. Auf Verlangen ist Schülern und Erziehungsberechtigten Einsicht zu gewähren. Schulautonome Lehrplanbestimmungen sind dem zuständigen Bundesminister zur Kenntnis zu bringen. Dieser hat die schulautonomen Lehrplanbestimmungen im erforderlichen Ausmaß aufzuheben, wenn sie nicht der Ermächtigung (Abs. 1b) entsprechen oder über die einzelne Schule hinausgehende Interessen der Schüler und Erziehungsberechtigten nicht in ausreichendem Maße berücksichtigt worden sind. Schulautonome Lehrplanbestimmungen, die gegenüber dem verordneten Lehrplan zusätzliche personelle oder ausstattungsmäßige Ressourcen erfordern, bedürfen der Genehmigung des zuständigen Bundesministers. Der zuständige Bundesminister hat in den Lehrplänen gemäß Abs. 1 Lehrplanbestimmungen für die Fälle der Aufhebung von schulautonomen Lehrplanbestimmungen und den Fall der Nichterlassung schulautonomer Lehrplanbestimmungen vorzusehen.
 (4) Welche Unterrichtsgegenstände (Pflichtgegenstände, alternative Pflichtgegenstände, verbindliche Übungen, Freigegenstände, unverbindliche Übungen) jedenfalls in den Lehrplänen vorzusehen sind, wird im II. Hauptstück festgesetzt. Im Lehrplan kann bestimmt werden, dass zwei oder mehrere der im II. Hauptstück angeführten Pflichtgegenstände als alternative oder als zusammengefasste Pflichtgegenstände zu führen sind. Überdies können bei Unterrichtsgegenständen, die eine zusammengesetzte Bezeichnung haben, die Teile gesondert oder in Verbindung mit anderen solchen Teilen geführt werden. Darüber hinaus können in den Lehrplänen auch weitere Unterrichtsgegenstände als Pflichtgegenstände, verbindliche Übungen, Freigegenstände (auch Freigegenstände für besonders begabte und interessierte Schüler mit entsprechenden Anforderungen) und unverbindliche Übungen sowie ein Förderunterricht vorgesehen werden.
 (5) Bei der Erlassung der Lehrpläne für den Religionsunterricht ist auf das Religionsunterrichtsgesetz, BGBl. Nr. 190/1949, Bedacht zu nehmen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40162959","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 6","id":"NOR40197245","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Schulversuche**
-§ 6. (1) Der zuständige Bundesminister kann zur Erprobung besonderer pädagogischer oder schulorganisatorischer Maßnahmen abweichend von den Bestimmungen des II. Hauptstückes Schulversuche an öffentlichen Schulen durchführen. Hiezu zählen auch Schulversuche zur Entwicklung neuer Lehrplaninhalte sowie zur Verbesserung didaktischer und methodischer Arbeitsformen (insbesondere sozialer Arbeitsformen) an einzelnen Schularten.
-(2) Als Grundlage für Schulversuche sind Schulversuchspläne aufzustellen, die das Ziel der einzelnen Schulversuche, die Einzelheiten ihrer Durchführung und ihre Dauer festlegen. Die Schulversuchspläne sind in den Schulen, an denen sie durchgeführt werden, durch Anschlag während eines Monats kundzumachen und anschließend bei den betreffenden Schulleitungen zu hinterlegen; auf Verlangen ist Schülern und Erziehungsberechtigten Einsicht zu gewähren.
-(3) Soweit die Durchführung von Schulversuchen an öffentlichen Schulen Angelegenheiten der Schulerhaltung sowie Dienstrechtsangelegenheiten der Lehrer betrifft, ist vor der Durchführung der Schulversuche das Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft herzustellen.
-(4) An Privatschulen mit Öffentlichkeitsrecht bedarf ein vom Schulerhalter beabsichtigter Schulversuch der Bewilligung des zuständigen Bundesministers. Die Bewilligung ist zu erteilen, wenn die Bestimmungen des Abs. 1 erfüllt werden, ein Schulversuchsplan gemäß Abs. 2 vorliegt und der im Abs. 6 angeführte Hundertsatz nicht überschritten wird. Die Bewilligung umfaßt auch die Genehmigung des Schulversuchsplanes.
-(4a) Vor der Einführung eines Schulversuches an einer höheren Lehranstalt ist der Schulgemeinschaftsausschuss zu hören.
-(5) Die Schulversuche sind vom Bundesministerium für Unterricht, Kunst und Kultur zu betreuen, zu kontrollieren und auszuwerten, wobei das Bundesinstitut für Bildungsfoschung, Innovation und Entwicklung des Bildungswesens gemäß § 20b Abs. 1 Z 3 des Bundes-Schulaufsichtsgesetzes, BGBl. Nr. 240/1962, oder die Hochschule für Agrar- und Umweltpädagogik Wien herangezogen werden können.
-(6) Die Anzahl der Klassen, an denen Schulversuche durchgeführt werden, darf 5 vH, bei Schulversuchen betreffend Lehrpläne 10 vH der Anzahl der Klassen im Bundesgebiet nicht übersteigen.
-(7) und (8) (Anm.: aufgehoben durch BGBl. I Nr. 113/2006)
+§ 6. (1) Die zuständige Bundesministerin oder der zuständige Bundesminister kann zur Erprobung besonderer pädagogischer oder schulorganisatorischer Maßnahmen an bestimmten öffentlichen Schulen Schulversuche durchführen. In Angelegenheiten, die in den schulautonomen Entscheidungsbereich fallen, dürfen keine Schulversuche durchgeführt werden.
+(2) An Privatschulen mit Öffentlichkeitsrecht bedarf die Durchführung eines Schulversuches des Einvernehmens mit dem Schulerhalter, der die Genehmigung eines Schulversuches bei der zuständigen Bundesministerin oder dem zuständigen Bundesminister auch beantragen kann.
+(3) Jedem Schulversuch hat ein Schulversuchsplan zu Grunde zu liegen, der das Ziel des Schulversuches, die Einzelheiten der Durchführung und seine Dauer festlegt. Die Dauer eines Schulversuches darf die Zahl der Schulstufen der Schule, an dem der Schulversuch durchgeführt wird, zuzüglich zwei Schuljahre nicht übersteigen. Eine einmalige Verlängerung um zwei weitere Schuljahre ist zulässig.
+(4) Nach Ablauf der im Schulversuchsplan festgelegten Dauer ist der Schulversuch nach Maßgabe der Zielerreichung in das Regelschulwesen überzuführen. Im Fall der Überführung in das Regelschulwesen mittels Gesetzesvorlage durch die Bundesregierung ist die Abschlussevaluierung (Abs. 8) der Regierungsvorlage beizulegen.
+(5) Soweit die Durchführung von Schulversuchen an öffentlichen Schulen Angelegenheiten der Schulerhaltung sowie Dienstrechtsangelegenheiten der Lehrerinnen und Lehrer betrifft, ist vor der Durchführung der Schulversuche das Einvernehmen mit der Bundesministerin oder dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft herzustellen.
+(6) Vor der Einführung eines Schulversuches an einer höheren Lehranstalt ist der Schulgemeinschaftsausschuss zu hören.
+(7) Die Anzahl der Klassen, an denen Schulversuche durchgeführt werden, darf 5 vH der Anzahl der Klassen im Bundesgebiet nicht übersteigen.
+(8) Jeder Schulversuch ist vom Bundesministerium für Bildung zu betreuen, zu beaufsichtigen und zu evaluieren, wobei die Hochschule für Agrar- und Umweltpädagogik Wien herangezogen werden kann. Zum Zeitpunkt der Beendigung eines Schulversuches hat eine Abschlussevaluierung auch im Hinblick auf eine allfällige Überführung des Schulversuches in das Regelschulwesen zu erfolgen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40182213","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
@@ -110,7 +112,7 @@ Soweit es schulautonome Lehrplanbestimmungen erfordern, sind Kernanliegen in den
 (6) Den im § 1 genannten öffentlichen Schulen sind bei Bedarf vom gesetzlichen Schulerhalter Schülerheime anzuschließen; diese gelten hinsichtlich der Errichtung und Erhaltung als Bestandteil der Schule. Mit der Aufnahme in die Schule ist in der Regel die internatsmäßige Unterbringung im Schülerheim verbunden.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40162960","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 8a","id":"NOR40162961","since":"2017-09-01","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **Führung von alternativen Pflichtgegenständen, Freigegenständen, unverbindlichen Übungen und eines Förderunterrichtes sowie Teilung des Unterrichtes bei einzelnen Unterrichtsgegenständen in Schülergruppen**
 § 8a. (1) Der Bundesminister für Bildung und Frauen hat im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft für die öffentlichen höheren land- und forstwirtschaftlichen Lehranstalten unter Bedachtnahme auf die Erfordernisse der Sicherheit und der Pädagogik sowie auf die personellen und räumlichen Möglichkeiten durch Verordnung zu bestimmen,
@@ -157,7 +159,7 @@ Sofern die Zahl der Schüler die für die Führung von Unterrichtsveranstaltunge
 (3) Die Bestimmung des Abs. 1 gilt nicht für die Sonderformen (§ 18) der höheren land- und forstwirtschaftlichen Lehranstalten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40182214","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 11","id":"NOR40182223","since":"2017-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Organisationsformen**
 § 11. (1) Die höheren land- und forstwirtschaftlichen Lehranstalten sind berufsbildende höhere Lehranstalten. Sie gliedern sich in
@@ -202,7 +204,7 @@ Aufnahmsbewerber mit dem erfolgreichen Abschluß der 4. Klasse der Hauptschule, 
 (3) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, nicht berührt. Darüber hinaus können bei Bedarf auf bestimmte Zeit Lehrbeauftragte bestellt werden. Als Lehrbeauftragte kommen Fachleute in Betracht, die nicht als Lehrer bestellt sind. Ein Dienstverhältnis wird durch einen Lehrauftrag nicht begründet, allenfalls bestehende Dienstverhältnisse bleiben durch den Lehrauftrag unberührt.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40162963","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 15","id":"NOR40162965","since":"2017-09-01","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **§ 15. Klassenschülerzahl**
 Die Klassenschülerzahl an höheren land- und forstwirtschaftlichen Lehranstalten darf 30 nicht übersteigen und soll 20 nicht unterschreiten. Um Abweisungen zu vermeiden, kann die Klassenschülerhöchstzahl bis zu 20 vH überschritten werden; darüber hat der Bundesminister für Bildung und Frauen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu entscheiden.
@@ -366,16 +368,17 @@ Verordnungen auf Grund der in Z 2, 3 und 4 genannten Bestimmungen können bereit
 (9) § 13 Abs. 2 und § 36 in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2017 treten mit 1. Oktober 2017 in Kraft.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40162991","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 36","id":"NOR40197263","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Vollziehung**
 § 36. Mit der Vollziehung dieses Bundesgesetzes ist betraut:
-- 1. hinsichtlich § 4 Abs. 1, 2 und 4, § 7 Z 8 und 9, § 8, § 11 Abs. 2 letzter Satz, § 14, § 16 Abs. 2, § 31b und § 32 Abs. 2 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft;
+- 1. hinsichtlich § 4 Abs. 1, 2 und 4, § 5 Abs. 3 vorletzter Satz, § 7 Z 8 und 9, § 8, § 11 Abs. 2 letzter Satz, § 14, § 16 Abs. 2, § 31b und § 32 Abs. 2 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft;
 - 1a. hinsichtlich § 31a und § 31c Abs. 5, 8 und 11 der gemäß § 32 jeweils sachlich zuständige Bundesminister;
-- 2. hinsichtlich § 6 Abs. 3 und 7, § 8a, § 8b Abs. 2, § 15 zweiter Satz und § 31c Abs. 4 der Bundesminister für Bildung und Frauen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft;
-- 3. (Anm.: aufgehoben durch BGBl. I Nr. 79/2001)
+- 2. hinsichtlich § 6 Abs. 5, § 8a, § 8b Abs. 2 und 3, § 8c, § 15 und § 31c Abs. 4 der Bundesminister für Bildung im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft;
+(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 79/2001)
 - 4. hinsichtlich § 4 Abs. 3, § 19 Abs. 1 und 2 sowie § 20 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen;
 - 5. hinsichtlich § 19 Abs. 3 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Bildung und Frauen und dem Bundesminister für Finanzen;
+- 5a. hinsichtlich § 6 Abs. 4 die Bundesregierung;
 - 6. hinsichtlich der übrigen Bestimmungen der Bundesminister für Bildung und Frauen.
 
 ## § 38
@@ -389,3 +392,9 @@ Verordnungen auf Grund der in Z 2, 3 und 4 genannten Bestimmungen können bereit
 
 **Übergangsrecht betreffend die neue Oberstufe**
 § 39. Durch Verordnung der Schulleiterin oder des Schulleiters kann nach Anhörung des Schulgemeinschaftsausschusses einmalig festgelegt werden, dass abweichend von § 35 Abs. 3h Z 4 die die neue Oberstufe betreffenden Bestimmungen hinsichtlich der 10. Schulstufe erst mit 1. September 2018 oder 2019 und hinsichtlich der weiteren Schulstufen jeweils mit 1. September der Folgejahre schulstufenweise aufsteigend in Kraft treten, wenn dies im Hinblick auf die erforderlichen pädagogischen und organisatorischen Maßnahmen zur Vorbereitung der Umsetzung der neuen Oberstufe an der betreffenden Schule dringend geboten erscheint. Die Verordnung ist von der Schulleiterin oder vom Schulleiter bis spätestens 1. Dezember 2016 zu erlassen, gemäß § 33 kundzumachen und unverzüglich der zuständigen Schulbehörde zur Kenntnis zu bringen.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR40197255","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+
+**Übergangsbestimmung betreffend Schulversuche**
+§ 40. Schulversuche auf der Grundlage des § 6 in der Fassung vor dem Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017, enden zu dem in der Bewilligung des Schulversuches vorgesehenen Zeitpunkt, spätestens jedoch mit Ablauf des 31. August 2025. § 6 Abs. 4 ist anzuwenden.
