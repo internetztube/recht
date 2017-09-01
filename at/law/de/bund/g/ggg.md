@@ -396,7 +396,7 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren – zusätzlich zu den Änderungen nach Abs. 1 – jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40195873","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40195967","since":"2017-09-01","amended_by":"BGBl. I Nr. 130/2017"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes.
@@ -824,7 +824,7 @@ Zu Z IV:
 | i) in Verfahren nach dem § 106b AußStrG nach Ablauf der ersten fünf Monate ab Beauftragung der Familiengerichtshilfe als Besuchsmittler: |
 | (Anm.: Z 1 aufgehoben durch BGBl. I Nr. 19/2015) |
 | 2. für jede weiteren begonnenen drei Monate Verfahrensdauer bis zum Abschluss der Tätigkeit des Besuchsmittlers den Parteien gegenüber | 221 Euro je Partei |
-| j) sonstige Anträge in außerstreitigen Verfahren, ausgenommen Verfahren nach dem UbG, nach dem Tuberkulosegesetz, nach dem HeimAufG sowie Verfahren über die Sachwalterschaft, Verfahren über die Obsorge, die persönlichen Kontakte und über Anträge nach § 189 ABGB, Verfahren über die Abstammung oder Nichtabstammung nach §§ 82 ff AußStrG, Verfahren über die Annahme minderjähriger Wahlkinder an Kindesstatt und zur Anerkennung solcher ausländischen Entscheidungen sowie Verfahren über die Erklärung der Ehemündigkeit nach § 1 Abs. 2 EheG. | 269 Euro |
+| j) sonstige Anträge in außerstreitigen Verfahren, ausgenommen die in der Anmerkung 11 genannten Verfahren | 256 Euro |
 **Anmerkungen**
 1. Neben den Pauschalgebühren nach den Tarifposten 12 und 12a sind – mit Ausnahme der in der Anmerkung 3 erwähnten Gebühr für die Vereinbarung nach § 55a Abs. 2 EheG sowie der in der Anmerkung 3b festgelegten Vergleichsgebühr und der in Anmerkung 2a zur Tarifpost 1 vorgesehenen Vergleichsgebühr – keine weiteren Gerichtsgebühren zu entrichten.
 2. Die Pauschalgebühr nach Tarifpost 12 lit. a Z 1 ist für einen Antrag nach § 98 EheG nicht zu entrichten, wenn dieser in einem Verfahren über die Scheidung einer Ehe nach § 55a EheG gestellt wird.
@@ -839,6 +839,15 @@ Zu Z IV:
 8. Die Pflicht zur Entrichtung der Pauschalgebühr nach Tarifpost 12 lit. h wird dadurch nicht berührt, dass die Entscheidung über die Bestellung des Kinderbeistands mit einem Rechtsmittel angefochten ist. Wird die Bestellung eines Kinderbeistands aufgrund eines Rechtsmittels aufgehoben oder stellt sich heraus, dass die Tätigkeit der Familiengerichtshilfe als Besuchsmittler früher geendet hat, so ist die zuviel entrichtete Gebühr rückzuerstatten.
 (Anm.: Z 9 aufgehoben durch BGBl. I Nr. 19/2015)
 10. Die Pauschalgebühr nach Tarifpost 12 lit. h und i ist jeweils nur einmal zu entrichten, wenn ein Kinderbeistand oder Besuchsmittler für mehrere Kinder eingesetzt wird oder wenn in einem Verfahren mehrere Kinderbeistände oder Besuchsmittler eingesetzt werden.
+- 11. Gebührenfrei sind, soweit nicht ausdrücklich anders angeordnet:
+  - a) Verfahren nach dem UbG und dem HeimAufG,
+  - b) Verfahren nach dem Tuberkulosegesetz und dem Epidemiegesetz,
+  - c) Verfahren über die Abstammung (§§ 81 ff AußStrG),
+  - d) Verfahren über die Annahme minderjähriger Wahlkinder an Kindesstatt und zur Anerkennung solcher ausländischen Entscheidungen,
+  - e) Verfahren über die Regelung der Obsorge und der persönlichen Kontakte (§§ 104 ff AußStrG),
+  - f) Verfahren nach dem Haager Kindesentführungsübereinkommen (§§ 111a ff AußStrG),
+  - g) Verfahren über die Sachwalterschaft,
+  - k) Verfahren über die Erklärung der Ehemündigkeit nach § 1 Abs. 2 EheG.
 **IVa. Rechtsmittel betreffend sonstige Geschäfte des außerstreitigen Verfahrens**
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 12a | Pauschalgebühren für Rechtsmittelverfahren in sonstigen Geschäften des außerstreitigen Verfahrens mit Ausnahme der Verfahren nach Tarifpost 12 lit. d |
