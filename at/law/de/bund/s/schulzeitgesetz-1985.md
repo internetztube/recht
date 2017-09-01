@@ -63,10 +63,10 @@ language_status: "official"
 (4) In der Vorschulstufe, in der Grundschule sowie in Sonderschulen, die nicht nach dem Lehrplan der Hauptschule, der Neuen Mittelschule oder der Polytechnischen Schule geführt werden, dürfen Unterrichtseinheiten in Abweichung von Abs. 1 festgesetzt werden, wobei die Gesamtdauer der Unterrichtseinheiten für die einzelnen Unterrichtsgegenstände in einer Woche dem im Lehrplan jeweils vorgesehenen Wochenstundenausmaß zu entsprechen hat.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40173381","since":"2015-09-01","amended_by":"BGBl. I Nr. 104/2015"} -->
+<!-- {"label":"§ 5","id":"NOR40196929","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Sonderbestimmungen für einzelne Schularten**
-§ 5. (1) Für das Werkschulheim, für Schulen, deren Lehrplan Praktika (ausgenommen Ferialpraktika) vorsieht, für die mittleren und höheren Schulen für Berufstätige sowie für die Bundes-Berufsschule für Uhrmacher in Karlstein in Niederösterreich sind die den §§ 2 bis 4 entsprechenden Regelungen durch Verordnung des zuständigen Bundesministers zu treffen, wobei vom Inhalt der genannten Bestimmungen nur insofern abgewichen werden darf, als es im Hinblick auf die besonderen Erfordernisse der betreffenden Schulart zweckmäßig und unter Berücksichtigung des Alters der Schüler vertretbar ist.
+§ 5. (1) Für das Werkschulheim, für Schulen, deren Lehrplan Praktika (einschließlich praktischer Unterricht, ausgenommen Ferialpraktika) vorsieht, für die mittleren und höheren Schulen für Berufstätige sowie für die Bundes-Berufsschule für Uhrmacher in Karlstein in Niederösterreich sind die den §§ 2 bis 4 entsprechenden Regelungen durch Verordnung des zuständigen Bundesministers zu treffen, wobei vom Inhalt der genannten Bestimmungen nur insofern abgewichen werden darf, als es im Hinblick auf die besonderen Erfordernisse der betreffenden Schulart zweckmäßig und unter Berücksichtigung des Alters der Schüler vertretbar ist.
 (2) Für Schulen, deren Bildungsgang lehrplanmäßig eine Ferialpraxis einschließt und die nicht unter Abs. 1 fallen, ist durch Verordnung des zuständigen Bundesministers eine vom § 2 abweichende Regelung zu treffen, soweit dies wegen der Dauer der Ferialpraxis erforderlich ist; dabei sind mindestens vier nach Möglichkeit zusammenhängende Wochen der Hauptferien von Ferialpraxis freizuhalten.
 (3) Für Schulen für Tourismus ist durch Verordnung des zuständigen Bundesministers eine vom § 3 Abs. 2 abweichende Regelung insoweit zu treffen, als es den Erfordernissen dieser Schularten entspricht.
 (3a) Durch Verordnung kann im Rahmen der Ermächtigungen gemäß Abs. 1 bis 3 im Sinne der Subsidiarität auch die Zuständigkeit der Schulleiterin oder des Schulleiters, des Schulgemeinschaftsausschusses oder des Landesschulrates festgelegt werden, wenn und soweit als dies im Hinblick auf die regionalen und infrastrukturellen Gegebenheiten sowie die branchenspezifische Arbeitsmarktsituation zweckmäßig erscheint.
@@ -75,10 +75,10 @@ language_status: "official"
 (6) An ganztägigen Schulformen ist der Betreuungsteil an allen Schultagen mit Ausnahme des Samstags bis mindestens 16.00 Uhr und längstens 18.00 Uhr anzubieten; während der Unterrichtsstunden (einschließlich der dazugehörigen Pausen) für die zum Betreuungsteil angemeldeten Schüler entfällt die Betreuung. Eine Stunde des Betreuungsteiles umfaßt 50 Minuten und die Dauer einer allenfalls vorangehenden Pause.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40163032","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 6","id":"NOR40196932","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Schulversuche**
-§ 6. Der zuständige Bundesminister oder mit dessen Zustimmung der Landesschulrat (Kollegium) können, wenn dies zur Erprobung besonderer pädagogischer oder schulorganisatorischer Maßnahmen erforderlich ist, an Schulen der im § 1 genannten Arten Schulversuche durchführen, bei denen vom Abschnitt I abgewichen wird. Die Anzahl der Klassen, an denen solche Schulversuche durchgeführt werden, darf 5 vH der Anzahl der Klassen an gleichartigen Schulen im Bundesgebiet nicht übersteigen.
+§ 6. Der zuständige Bundesminister oder die zuständige Bundesministerin oder mit dessen bzw. mit deren Zustimmung die Bildungsdirektion kann, wenn dies zur Erprobung besonderer pädagogischer oder schulorganisatorischer Maßnahmen erforderlich ist, an Schulen der im § 1 genannten Arten Schulversuche durchführen, bei denen vom Abschnitt I abgewichen wird. § 7 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, und hinsichtlich der in den Zuständigkeitsbereich des Bundes fallenden land- und forstwirtschaftlichen Schulen § 6 des Land- und forstwirtschaftlichen Bundesschulgesetzes, BGBl. Nr. 175/1966, sind anzuwenden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12121563","since":"1989-01-01","amended_by":"BGBl. Nr. 144/1988"} -->
@@ -172,6 +172,12 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 § 15. (1) Soweit gesetzliche Vorschriften über die Unterrichtszeit gemäß § 13 Abs. 2 lit. c des Privatschulgesetzes, BGBl. Nr. 244/1962, bzw. gemäß dieser Bestimmung in Verbindung mit § 1 des Land- und forstwirtschaftlichen Privatschulgesetzes, BGBl. Nr. 318/1975, auf Privatschulen mit Öffentlichkeitsrecht anzuwenden sind, gilt die Einschränkung, daß bei gleichem Ausmaß der tatsächlich gehaltenen Unterrichtsstunden geringfügige Abweichungen von den für öffentliche Schulen gleicher Art geltenden Bestimmungen zulässig sind.
 (2) An Privatschulen mit Öffentlichkeitsrecht bedarf ein vom Schulerhalter beabsichtigter Schulversuch bezüglich der Schulzeit der Bewilligung des zuständigen Bundesministers, um die im Wege des Landesschulrates anzusuchen ist. Die Bewilligung ist zu erteilen, wenn der Zweck des Schulversuches die Erprobung besonderer pädagogischer oder schulorganisatorischer Maßnahmen ist und die Anzahl der Klassen an privaten Schulen mit Öffentlichkeitsrecht, an denen Schulversuche durchgeführt werden, 5 vH der Anzahl der Klassen an gleichartigen privaten Schulen mit Öffentlichkeitsrecht im Bundesgebiet, wenn es sich aber um Pflichtschulen handelt, im jeweiligen Bundesland, nicht übersteigt.
 (3) An Privatschulen mit Öffentlichkeitsrecht dürfen Entscheidungen über die Schulfreierklärung einzelner Unterrichtstage und die Schulfreierklärung des Samstages oder eines anderen Tages je Unterrichtswoche nur im Einvernehmen mit dem Schulerhalter getroffen werden.
+
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR40197097","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+
+**Übergangsbestimmung betreffend Schulversuche**
+§ 15a. Schulversuche auf der Grundlage des § 6 in der Fassung vor dem Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017, enden zu dem in der Bewilligung des Schulversuches vorgesehenen Zeitpunkt, spätestens jedoch mit Ablauf des 31. August 2025. § 7 Abs. 4 des Schulorganisationsgesetzes ist anzuwenden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40074674","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
