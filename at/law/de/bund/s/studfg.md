@@ -13,7 +13,7 @@ language_status: "official"
 # Studienförderungsgesetz 1992
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40013579","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 1","id":"NOR40181973","since":"2017-09-01","amended_by":"BGBl. I Nr. 54/2016"} -->
 
 **I. HAUPTSTÜCK**
 **GELTUNGSBEREICH**
@@ -21,16 +21,18 @@ language_status: "official"
 § 1. (1) Dieses Bundesgesetz regelt die Ansprüche von Studierenden, die ein Vollzeitstudium betreiben, auf
 - 1. Studienbeihilfen,
 - 2. Versicherungskostenbeiträge,
-- 3. Studienzuschüsse und
-- 4. Beihilfen für Auslandsstudien.
+- 3. Studienzuschüsse,
+- 4. Beihilfen für Auslandsstudien und
+- 5. Studienabschluss-Stipendien.
 (2) Weiters können auf Grund dieses Bundesgesetzes
 - 1. Fahrtkostenzuschüsse,
-- 2. Studienabschluss-Stipendien,
-- 3. Reisekostenzuschüsse,
-- 4. Sprachstipendien,
-- 5. Leistungsstipendien,
-- 6. Förderungsstipendien und
-- 7. Studienunterstützungen
+- 2. Mobilitätsstipendien,
+- 3. Kostenzuschüsse zur Kinderbetreuung,
+- 4. Reisekostenzuschüsse,
+- 5. Sprachstipendien,
+- 6. Leistungsstipendien,
+- 7. Förderungsstipendien und
+- 8. Studienunterstützungen
 zuerkannt werden.
 (3) Die Gewährung einer Studienförderung berührt einen Anspruch auf Unterhalt weder dem Grunde noch der Höhe nach.
 (4) Zur Beurteilung von Ansprüchen ist der Zeitpunkt der Antragstellung maßgeblich, soweit im folgenden nichts anderes festgelegt ist.
@@ -64,7 +66,7 @@ zuerkannt werden.
 (5) Voraussetzung für den Anspruch auf Studienbeihilfe für die in Abs. 1 genannten Studierenden ist die Inskription, soweit eine solche in den Studien- und Ausbildungsvorschriften vorgesehen ist. Semester, für die eine Inskription oder grundsätzlich im vollen Umfang die Zulassung zum Studien- und Prüfungsbetrieb besteht, sind für die Anspruchsdauer (§ 18) des Studiums zu berücksichtigen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40169883","since":"2015-04-23","amended_by":"BGBl. I Nr. 47/2015"} -->
+<!-- {"label":"§ 4","id":"NOR40193589","since":"2017-09-01","amended_by":"BGBl. I Nr. 77/2017"} -->
 
 **Gleichgestellte Ausländer und Staatenlose**
 § 4. (1) Staatsbürger von Vertragsparteien des Übereinkommens zur Schaffung des Europäischen Wirtschaftsraumes (EWR) und von Vertragsparteien des Vertrages zur Gründung der Europäischen Gemeinschaft sowie Drittstaatsangehörige sind österreichischen Staatsbürgern gleichgestellt, soweit es sich aus diesen Übereinkommen ergibt.
@@ -319,7 +321,7 @@ wenn das überwiegende Ausmaß der Studienzeitüberschreitung auf die genannten 
 (2) Ein günstiger Studienerfolg liegt auch nicht vor, wenn ein Studierender ein Ausbildungsjahr wiederholt oder wegen Nichterreichung des Ausbildungszieles gemäß § 31 Abs. 1 HebG vom weiteren Besuch der Einrichtung ausgeschlossen wurde.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40162467","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 26","id":"NOR40193590","since":"2017-09-01","amended_by":"BGBl. I Nr. 77/2017"} -->
 
 **5. Abschnitt**
 **Höchststudienbeihilfen**
@@ -334,7 +336,7 @@ wenn das überwiegende Ausmaß der Studienzeitüberschreitung auf die genannten 
 (4) Die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft hat im Einvernehmen mit dem Bundesminister für soziale Sicherheit und Generationen durch Verordnung jene Gemeinden zu bezeichnen, die wegen ihrer verkehrsgünstigen Lage zum Studienort diesem gleichgesetzt werden können.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40181984","since":"2016-09-01","amended_by":"BGBl. I Nr. 54/2016"} -->
+<!-- {"label":"§ 27","id":"NOR40193591","since":"2017-09-01","amended_by":"BGBl. I Nr. 77/2017"} -->
 
 **Höchststudienbeihilfe für Selbsterhalter**
 § 27. (1) Die Höchststudienbeihilfe beträgt – unbeschadet eines Erhöhungszuschlages gemäß § 30 Abs. 5 – monatlich 606 Euro (jährlich 7 272 Euro) für Studierende, die sich vor der ersten Zuerkennung von Studienbeihilfe durch Einkünfte im Sinne dieses Bundesgesetzes mindestens vier Jahre zur Gänze selbst erhalten haben.
@@ -354,7 +356,7 @@ wenn das überwiegende Ausmaß der Studienzeitüberschreitung auf die genannten 
 § 29. Die Höchststudienbeihilfe für behinderte Studierende im Sinne des § 19 Abs. 3 Z 3 erhöht sich um einen Betrag, der durch Verordnung der Bundesministerin oder des Bundesministers für Wissenschaft, Forschung und Wirtschaft festzulegen ist. Dabei ist vom erforderlichen Ausgleich der Beeinträchtigung des Studiums nach Art und Ausmaß der jeweiligen Behinderung auszugehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40181985","since":"2016-09-01","amended_by":"BGBl. I Nr. 54/2016"} -->
+<!-- {"label":"§ 30","id":"NOR40193592","since":"2017-09-01","amended_by":"BGBl. I Nr. 77/2017"} -->
 
 **6. Abschnitt**
 **Berechnung der Studienbeihilfe**
@@ -374,7 +376,7 @@ wenn das überwiegende Ausmaß der Studienzeitüberschreitung auf die genannten 
 (6) Wenn die so errechnete monatliche Studienbeihilfe fünf Euro unterschreitet, besteht kein Anspruch auf Studienbeihilfe.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40162495","since":"2015-01-01","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 31","id":"NOR40193593","since":"2017-09-01","amended_by":"BGBl. I Nr. 77/2017"} -->
 
 **Zumutbare Unterhalts- und Eigenleistungen**
 § 31. (1) Die zumutbare Unterhaltsleistung der Eltern beträgt
@@ -389,7 +391,7 @@ der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 d
 (4) Die zumutbare Eigenleistung für Studierende umfasst den 10 000 Euro übersteigenden Betrag ihrer Bemessungsgrundlage; diese Grenze verringert sich aliquot, wenn nicht während des gesamten Jahres Studienbeihilfe bezogen wird. Bei der Berechnung der Studienbeihilfe ist hinsichtlich der zumutbaren Eigenleistung vorerst von den Angaben des Studierenden gemäß § 12 Abs. 3 auszugehen. Nach Vorliegen sämtlicher Nachweise über das Jahreseinkommen ist eine abschließende Berechnung durchzuführen. Die Differenz der ausbezahlten Studienbeihilfe zu einer sich dabei ergebenden höheren Studienbeihilfe ist von der Studienbeihilfenbehörde an den Studierenden auszubezahlen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40181986","since":"2016-09-01","amended_by":"BGBl. I Nr. 54/2016"} -->
+<!-- {"label":"§ 32","id":"NOR40193594","since":"2017-09-01","amended_by":"BGBl. I Nr. 77/2017"} -->
 
 **Bemessungsgrundlage**
 § 32. (1) Die Bemessungsgrundlage des Studierenden, seiner Eltern sowie seines Ehegatten oder seines eingetragenen Partners umfasst das Einkommen gemäß den §§ 8 bis 10 abzüglich der Freibeträge gemäß Abs. 4 und der nachstehenden Absetzbeträge für die Personen, für die entweder der Studierende, einer seiner Elternteile oder sein Ehegatte oder eingetragener Partner kraft Gesetzes Unterhalt leistet:
@@ -425,19 +427,21 @@ der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 d
 (2) Bei entsprechendem Bedarf kann der Bundesminister für Bildung, Wissenschaft und Kultur aus Gründen der Verwaltungsvereinfachung durch Verordnung auch weitere Stipendienstellen unter gleichzeitiger Festlegung ihres Zuständigkeitsbereiches errichten.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40013584","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 35","id":"NOR40181988","since":"2017-09-01","amended_by":"BGBl. I Nr. 54/2016"} -->
 
 **Zuständigkeit der Studienbeihilfenbehörde**
-§ 35. (1) Die Studienbeihilfenbehörde ist in erster Instanz zuständig für die Erledigung von Anträgen auf
+§ 35. (1) Die Studienbeihilfenbehörde ist zuständig für die Erledigung von Anträgen auf
 - 1. Studienbeihilfen,
-- 2. Studienzuschüsse und
-- 3. Beihilfen für Auslandsstudien.
+- 2. Studienzuschüsse,
+- 3. Beihilfen für Auslandsstudien und
+- 4. Studienabschluss-Stipendien.
 (2) Die Studienbeihilfenbehörde ist zuständig für die Zuerkennung des Versicherungskostenbeitrages sowie nach Richtlinien des zuständigen Bundesministers
-- 1. für die Gewährung von Studienabschluss-Stipendien,
-- 2. für die Ermittlung und Anweisung des Fahrtkostenzuschusses,
-- 3. für die Ermittlung und Anweisung des Reisekostenzuschusses,
-- 4. für die Ermittlung und Anweisung der Sprachstipendien und
-- 5. für die Ermittlung und Anweisung von Studienunterstützungen.
+- 1. für die Gewährung von Mobilitätsstipendien,
+- 2. für die Ermittlung und Anweisung des Kostenzuschusses zur Kinderbetreuung,
+- 3. für die Ermittlung und Anweisung des Fahrtkostenzuschusses,
+- 4. für die Ermittlung und Anweisung des Reisekostenzuschusses,
+- 5. für die Ermittlung und Anweisung der Sprachstipendien und
+- 6. für die Ermittlung und Anweisung von Studienunterstützungen.
 (3) Die Studienbeihilfenbehörde ist weiters zur Beratung und Information der Studierenden in Fragen der Studienfinanzierung zuständig.
 
 ## § 36
@@ -652,22 +656,23 @@ der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 d
 (3) Für das Erlöschen und für die Rückzahlung des Versicherungskostenbeitrages sind die §§ 50 und 51 anzuwenden.
 
 ## § 52b
-<!-- {"label":"§ 52b","id":"NOR40162479","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 52b","id":"NOR40181996","since":"2017-09-01","amended_by":"BGBl. I Nr. 54/2016"} -->
 
 **Studienabschluss-Stipendien**
-§ 52b. (1) Studienabschluss-Stipendien dienen der Förderung von Studierenden, die sich in der Abschlussphase ihres Studiums befinden. Die Höhe der Studienabschluss-Stipendien beträgt zwischen 500 und 1 090 € monatlich. Die Auszahlung des Studienabschluss-Stipendiums erfolgt durch höchstens achtzehn Monate.
-(2) Studienabschluss-Stipendien werden von der Studienbeihilfenbehörde nach Richtlinien der zuständigen Bundesminister im Wege der Privatwirtschaftsverwaltung zuerkannt. Auf die Zuerkennung besteht kein Rechtsanspruch.
+§ 52b. (1) Zur Förderung der Studienabschlussphase haben ordentliche Studierende an den in § 3 genannten Bildungseinrichtungen Anspruch auf ein Studienabschluss-Stipendium. Die Höhe des Studienabschluss-Stipendiums beträgt unter Berücksichtigung des zurvor bezogenen Einkommens mindestens 700 Euro und höchstens 1.200 Euro monatlich. Die Anspruchsdauer beträgt mindestens sechs und höchstens achtzehn Monate und richtet sich nach den noch zu erbringenden Studienleistungen.
+(2) Die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft hat durch Verordnung nähere Bestimmungen über die Voraussetzungen, die Anspruchsdauer, die Berechnung der Höhe, die Zuerkennung und die Rückforderung von Studienabschluss-Stipendien festzulegen.
 (3) Voraussetzung für die Gewährung ist, dass der Studierende jedenfalls
 - 1. voraussichtlich das Studium längstens innerhalb von achtzehn Monaten ab Zuerkennung des Studienabschluss-Stipendiums abschließen wird,
 - 2. noch kein Studium und auch keine andere gleichwertige Ausbildung mit Ausnahme eines Bachelorstudiums abgeschlossen hat,
 - 3. zum Zeitpunkt der Zuerkennung des Studienabschluss-Stipendiums das 41. Lebensjahr noch nicht überschritten hat,
-- 4. in den letzten vier Jahren vor Gewährung des Studienabschluss-Stipendiums mindestens drei volle Jahre zumindest halbbeschäftigt war oder ein diesem Beschäftigungsausmaß entsprechendes Einkommen erzielt hat, wobei Schutzfristen gemäß den §§ 3 und 5 des Mutterschutzgesetzes 1979 (MSchG), BGBl. Nr. 221/1979, oder gleichartigen österreichischen Rechtsvorschriften sowie Kindererziehungszeiten während eines Karenzurlaubes gemäß den §§ 15 ff. MSchG, §§ 2 ff. des Eltern-Karenzurlaubsgesetzes (EKUG), BGBl. Nr. 651/1989, oder gleichartigen österreichischen Rechtsvorschriften im vollen Ausmaß zu berücksichtigen sind,
-- 5. in den letzten vier Jahren vor Gewährung des Studienabschluss-Stipendiums keine Studienbeihilfe bezogen hat,
-- 6. ab Gewährung des Studienabschluss-Stipendiums jede Berufstätigkeit aufgibt,
+- 4. in den letzten vier Jahren vor Zuerkennung des Studienabschluss-Stipendiums mindestens drei volle Jahre zumindest halbbeschäftigt war oder ein diesem Beschäftigungsausmaß entsprechendes Einkommen erzielt hat, wobei Schutzfristen gemäß den §§ 3 und 5 des Mutterschutzgesetzes 1979 (MSchG), BGBl. Nr. 221/1979, oder gleichartigen österreichischen Rechtsvorschriften, Kindererziehungszeiten während eines Karenzurlaubes gemäß den §§ 15 ff. MSchG, §§ 2 ff. des Väter-Karenzgesetzes (VKG), BGBl. Nr. 651/1989, oder gleichartigen österreichischen Rechtsvorschriften sowie Zeiten des Präsenz-, Ausbildungs- oder Zivildienstes oder einer Tätigkeit nach § 1 Abs. 2 Z 2 des Freiwilligengesetzes, BGBl I Nr. 17/2012, im vollen Ausmaß zu berücksichtigen sind,
+- 5. in den letzten vier Jahren vor Zuerkennung des Studienabschluss-Stipendiums keine Studienbeihilfe bezogen hat,
+- 6. ab Zuerkennung des Studienabschluss-Stipendiums jede Berufstätigkeit aufgibt,
 - 7. bisher noch kein Studienabschluss-Stipendium erhalten hat.
-(4) Weist der Studierende nicht innerhalb von sechs Monaten nach der letzten Auszahlung eines Studienabschluss-Stipendiums den Abschluss des geförderten Studiums nach, hat die Studienbeihilfenbehörde den ausbezahlten Betrag mit Bescheid zurückzufordern. Die Nachweisfrist verlängert sich bei Vorliegen eines wichtigen Grundes im Sinne des § 19 Abs. 2. § 51 Abs. 3 Z 2 ist sinngemäß anzuwenden. Erzielt ein Studierender neben dem Bezug eines Studienabschluss-Stipendiums Einkommen aus Berufstätigkeit, hat die Studienbeihilfenbehörde für den jeweiligen Monat das Studienabschluss-Stipendium mit Bescheid zurückzufordern.
-(5) Gegen einen Bescheid, mit dem die Rückforderung ausgesprochen wurde, ist eine Vorstellung gemäß § 42 zulässig.
-(6) Für Studienabschluss-Stipendien ist im Bereich des Bundesministeriums für Wissenschaft, Forschung und Wirtschaft jährlich ein Betrag von 2% der im letzten Kalenderjahr jeweils für die Studienförderung aufgewendeten Mittel zur Verfügung zu stellen.
+(4) Weist der Studierende nicht innerhalb von zwölf Monaten nach der letzten Auszahlung eines Studienabschluss-Stipendiums den Abschluss des geförderten Studiums nach, hat die Studienbeihilfenbehörde den ausbezahlten Betrag mit Bescheid zurückzufordern. Die Nachweisfrist verlängert sich bei Vorliegen eines wichtigen Grundes im Sinne des § 19 Abs. 2.
+(5) Erzielt ein Studierender neben dem Bezug eines Studienabschluss-Stipendiums Einkommen aus Berufstätigkeit, hat die Studienbeihilfenbehörde für den jeweiligen Monat das Studienabschluss-Stipendium mit Bescheid zurückzufordern. Leistungen anderer Einrichtungen zur Bestreitung des Lebensunterhalts, auf die ein Rechtsanspruch besteht und die bei der Berechnung nicht berücksichtigt wurden, sind nachträglich in Abzug zu bringen und mit Bescheid zurückzufordern.
+(6) Für das Erlöschen und die Rückzahlung des Studienabschluss-Stipendiums sind § 50 Abs. 1 und § 51 anzuwenden.
+(7) Studierende einer in § 3 Abs. 1 genannten Einrichtung, die ein Studienabschluss-Stipendium beziehen, erhalten den entrichteten Studienbeitrag rückerstattet. Die Höhe des Rückerstattungsbetrages ist mit jener des Studienbeitrags gemäß § 91 Abs. 1 UG pro Semester begrenzt.
 
 ## § 52c
 <!-- {"label":"§ 52c","id":"NOR40102148","since":"2009-01-01","amended_by":"BGBl. I Nr. 134/2008"} -->
@@ -682,11 +687,10 @@ der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 d
 (7) Für das Ruhen, das Erlöschen und für die Rückzahlung des Studienzuschusses sind die §§ 49, 50 und 51 anzuwenden.
 
 ## § 52d
-<!-- {"label":"§ 52d","id":"NOR40162480","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 52d","id":"NOR40181997","since":"2017-09-01","amended_by":"BGBl. I Nr. 54/2016"} -->
 
-**Refundierung der Studienbeiträge**
-§ 52d. (1) Der zuständige Bundesminister kann im Rahmen der Privatwirtschaftsverwaltung die Refundierung von Studienbeiträgen anhand von Richtlinien an Studierende vorsehen, die gemeinnützige Tätigkeiten zur pädagogischen Unterstützung im Bildungsbereich (Mentoring) im Ausmaß von 60 Stunden pro Semester geleistet haben. Die Richtlinien sind vom Bundesminister oder der Bundesministerin für Wissenschaft, Forschung und Wirtschaft, hinsichtlich Studierender an Pädagogischen Hochschulen jedoch vom Bundesminister oder der Bundesministerin für Bildung und Frauen zu erlassen. Die Refundierung erfolgt nur unter der Voraussetzung, dass die Studierenden nicht in anderer Form von der Tragung der Studienbeiträge entlastet werden.
-(2) Die Refundierung der Studienbeiträge ist nicht als Entgelt im Sinne des Arbeitsvertragsrechts und des Sozialversicherungsrechts und nicht als Einnahme im Sinne des Einkommensteuergesetzes 1998 zu qualifizieren. Die auf Grund dieses Vertrages ausgeübte Tätigkeit (Mentoring) unterliegt nicht dem Ausländerbeschäftigungsgesetz, BGBl. Nr. 218/1975 (AuslBG) und dem Arbeitsverfassungsgesetz, BGBl. Nr. 422/1974 (ArbVG). Die Tätigkeit zur Vermittlung von Studierenden an Einrichtungen, an denen die soziale Aktivität geleistet wird, gilt nicht als Arbeitsvermittlung im Sinne des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1963 (AMFG). In der Unfallversicherung gemäß § 175 Abs. 4 und 5 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 76/2007, gelten als Arbeitsunfälle auch Unfälle, die sich bei der ausgeübten Tätigkeit (Mentoring) sowie bei den Wegen von und zur Einrichtung, bei der diese Tätigkeit verrichtet wird, ereignen.
+**Kostenzuschuss zur Kinderbetreuung**
+§ 52d. Zur Förderung ordentlicher Studierender an den in § 3 genannten Bildungseinrichtungen, die sich in der Abschlussphase ihres Studiums befinden und für im gemeinsamen Haushalt lebende Kinder zu sorgen haben, können bei sozialer Förderungswürdigkeit Kostenzuschüsse zur Kinderbetreuung vergeben werden. Kostenzuschüsse zur Kinderbetreuung werden von der Studienbeihilfenbehörde nach Richtlinien der Bundesministerin bzw. des Bundesministers für Wissenschaft, Forschung und Wirtschaft im Wege der Privatwirtschaftsverwaltung vergeben.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40088700","since":"2007-09-01","amended_by":"BGBl. I Nr. 46/2007"} -->
@@ -945,7 +949,7 @@ Studienunterstützungen (Kostenzuschüsse, Sachzuwendungen) gewähren. Für zwei
 (7) Für Schüler, die Ausbildungen in den gehobenen medizinisch-technischen Diensten nach dem Krankenpflegegesetz, BGBl. Nr. 102/1961, absolvieren, gelten hinsichtlich der Zuerkennung von Studienförderungsmaßnahmen die Bestimmungen für Studierende an medizinisch-technischen Akademien.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40182008","since":"2016-09-01","amended_by":"BGBl. I Nr. 54/2016"} -->
+<!-- {"label":"§ 75","id":"NOR40197835","since":"2017-09-01","amended_by":"BGBl. I Nr. 142/2017"} -->
 
 **Übergangsbestimmungen**
 § 75. (1) Für die Beurteilung der sozialen Bedürftigkeit auf Grund von Einkommen in den Kalenderjahren vor 1994 gelten die §§ 9, 10 und 11 Abs. 1 in der bis zum 31. August 1994 geltenden Fassung weiterhin.
