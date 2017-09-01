@@ -40,7 +40,7 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 (6) Zusatzprüfungen zur Reifeprüfung, die in der Form einer Externistenprüfung abgelegt werden, sind als Externistenprüfungen über den Lehrstoff eines Unterrichtsgegenstandes (Abs. 1 Z 1) abzulegen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40186469","since":"2017-04-01","amended_by":"BGBl. II Nr. 230/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40186470","since":"2017-09-01","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Ansuchen um Zulassung zur Externistenprüfung**
 § 2. (1) Der Prüfungskandidat hat das Ansuchen um Zulassung zu einer Externistenprüfung schriftlich bei der Schule, an der die Prüfungskommission ihren Sitz hat, einzubringen. An der Schule müssen die für die gewählte Externistenprüfung erforderlichen Fachprüfer zur Verfügung stehen. Das Ansuchen hat zu enthalten:
@@ -63,7 +63,7 @@ Die Studienberechtigungsprüfung (§ 1 Abs. 5a) ist an der Schule abzulegen, die
 - 1. Personaldokumente zum Nachweis des Namens und des Geburtsdatums,
 - 2. ein allfälliges Ansuchen um gänzliche bzw. teilweise Befreiung von einem Prüfungsgebiet der Externistenprüfung gemäß § 4 und § 19 Abs. 4,
 - 3. einen Vorschlag für einen Termin der Externistenprüfung, bei Externistenprüfungen gemäß § 1 Abs. 1 Z 4 zumindest der ersten Zulassungsprüfung,
-- 4. gegebenenfalls das der Externistenprüfung vorausgehende letzte Jahreszeugnis (ausgenommen Berufsschulzeugnis) bzw. das Zeugnis über die Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung oder Abschlußprüfung, sofern jedoch eine Externistenprüfung über eine höhere als die erste Stufe der Berufsschule angestrebt wird, das Zeugnis über die vorangehende Stufe der Berufsschule,
+- 4. gegebenenfalls das der Externistenprüfung vorausgehende letzte Jahreszeugnis (ausgenommen Berufsschulzeugnis) bzw. Semesterzeugnis oder das Zeugnis über die Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung oder Abschlußprüfung, sofern jedoch eine Externistenprüfung über eine höhere als die erste Stufe der Berufsschule angestrebt wird, das Zeugnis über die vorangehende Stufe der Berufsschule,
 - 5. im Falle des § 3 Abs. 5 den Nachweis über den erfolgreichen Abschluß der achten Schulstufe (§ 28 Abs. 3 bis 5 des Schulunterrichtsgesetzes) oder einer höheren Schulstufe, sofern dieser Nachweis nicht bereits durch Z 4 erbracht wird,
 - 6. im Falle des § 3 Abs. 3 den Nachweis der Erfüllung der besonderen Zulassungsvoraussetzungen, sofern dieser Nachweis nicht bereits durch Z 4 erbracht wird und
 - 7. im Falle des § 1 Abs. 5a (Studienberechtigungsprüfung) den Nachweis der besonderen Zulassungsvoraussetzungen gemäß § 8c des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, welche spätestens zum Zeitpunkt des erstmaligen Antrittes zur Prüfung vorliegen müssen, sofern dieser Nachweis nicht bereits durch Z 4 erbracht wird.
@@ -294,7 +294,7 @@ festzusetzen. Der oder die Vorsitzende der Prüfungskommission hat weiters die k
 (4) Prüfungskandidaten, die bei einem Schulbesuch wegen eines körperlichen Gebrechens oder einer gesundheitlichen Gefährdung gemäß der Verordnung über die Befreiung von der Teilnahme an einzelnen Pflichtgegenständen, BGBl. Nr. 368/1974, von der Teilnahme am Unterricht in einem oder mehreren Pflichtgegenständen ohne Verlust der Eigenschaft eines ordentlichen Schülers auf Dauer ohne Ablegung einer Prüfung zu befreien wären, sind auf Ansuchen vom Vorsitzenden der Prüfungskommission unter sinngemäßer Anwendung dieser Bestimmungen von den entsprechenden Prüfungsgebieten der Externistenprüfung zu befreien.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40186491","since":"2017-04-01","amended_by":"BGBl. II Nr. 230/2016"} -->
+<!-- {"label":"§ 20","id":"NOR40186492","since":"2017-09-01","amended_by":"BGBl. II Nr. 230/2016"} -->
 
 **Externistenprüfungszeugnis**
 § 20. (1) Auf das Externistenprüfungszeugnis von Externistenprüfungen gemäß § 1 Abs. 1 Z 4 sind die Bestimmungen des § 39 des Schulunterrichtsgesetzes mit der Maßgabe anzuwenden, dass die Bestimmungen hinsichtlich der vorgezogenen Teilprüfung nicht gelten und dass Bezugnahmen auf den Unterricht in Abs. 2 Z 3 und auf den Schulbesuch in Abs. 2 Z 8 auf die Externistenprüfung zu übertragen sind. Das Externistenprüfungszeugnis der übrigen Externistenprüfungen hat zu enthalten:
@@ -311,8 +311,8 @@ festzusetzen. Der oder die Vorsitzende der Prüfungskommission hat weiters die k
 (4) Die Beurteilung der Leistungen ist in Worten zu schreiben.
 (5) Folgende Gesamtbeurteilungen sind aufzunehmen:
 - 1. Bei Externistenprüfungszeugnissen über einzelne Schulstufen einer Schulart (Form, Fachrichtung) (§ 1 Abs. 1 Z 2) und über eine Schulart (Form, Fachrichtung) (§ 1 Abs. 1 Z 3):
-  - a) „mit ausgezeichnetem Erfolg bestanden” (§ 22 Abs. 2 lit. g des Schulunterrichtsgesetzes ist anzuwenden);
-  - b) „mit gutem Erfolg bestanden” (§ 22 Abs. 2 lit. h des Schulunterrichtsgesetzes ist anzuwenden);
+  - a) „mit ausgezeichnetem Erfolg bestanden” (§ 22 Abs. 2 lit. g bzw. § 22a Abs. 2 Z 8 des Schulunterrichtsgesetzes sind anzuwenden);
+  - b) „mit gutem Erfolg bestanden” (§ 22 Abs. 2 lit. h bzw. § 22a Abs. 2 Z 9 des Schulunterrichtsgesetzes sind anzuwenden);
   - c) „bestanden”, wenn keine Beurteilung über den Lehrstoff von Pflichtgegenständen mit „Nicht genügend” erfolgt und die Voraussetzungen nach lit. a nicht gegeben sind;
   - d) „nicht bestanden”, wenn Beurteilungen über den Lehrstoff von einem oder mehreren Pflichtgegenständen mit „Nicht genügend” erfolgen;
 - 2. bei Externistenprüfungen gemäß § 1 Abs. 1 Z 4 die Gesamtbeurteilung
