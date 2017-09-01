@@ -36,7 +36,7 @@ language_status: "official"
 - 4. Vorauszahlungspflichtige: Jene natürlichen oder juristischen Personen, die die Voraussetzungen des § 9 Abs. 1 erfüllen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40176932","since":"2016-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40196657","since":"2017-09-01","amended_by":"BGBl. II Nr. 223/2017"} -->
 
 **2. Abschnitt**
 **Ist-Kostenverrechnung**
@@ -57,8 +57,8 @@ language_status: "official"
     - b) aa) gemäß § 160 Abs. 1 Z 1 BaSAG, die Institute gemäß § 2 Z 23 in Verbindung mit § 2 Z 2 oder 3 BaSAG sind und aufgrund § 4 BWG Bankgeschäfte betreiben,
     - bb) gemäß § 160 Abs. 1 Z 2 BaSAG, die Finanzholdinggesellschaften gemäß § 2 Z 9 BaSAG oder gemischte Finanzholdinggesellschaften gemäß § 2 Z 10 BaSAG sind, sofern sie Teil einer Kreditinstitutsgruppe gemäß § 30 BWG sind;
   - c) gemäß § 56 ESAEG, die
-    - – Mitgliedsinstitute gemäß § 7 Abs. 1 Z 21 ESAEG sind oder
-    - – Mitgliedsinstitute gemäß § 44 Z 7 ESAEG sind;
+    - – eine gemäß § 1 Abs. 2 ESAEG eingerichtete einheitliche Sicherungseinrichtung sind oder
+    - – eine gemäß § 3 Abs. 1 Z 2 ESAEG betriebene Sicherungseinrichtung eines institutsbezogenen Sicherungssystems sind;
 - 2. Kostenpflichtige gemäß § 271 Abs. 1 VAG 2016, die
   - a) über eine Konzession
     - aa) gemäß § 6 Abs. 1 VAG 2016 als Versicherungsunternehmen oder Rückversicherungsunternehmen mit Sitz im Inland gemäß § 1 Abs. 1 Z 1 VAG 2016,
@@ -97,12 +97,12 @@ verfügen; ferner die
 § 5. Die vorzuschreibenden Kostenbeträge sind auf einen vollen Eurobetrag ab- oder aufzurunden. Hierbei werden Beträge bis einschließlich 49 Cent abgerundet und Beträge ab 50 Cent aufgerundet.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40176935","since":"2016-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40196658","since":"2017-09-01","amended_by":"BGBl. II Nr. 223/2017"} -->
 
 **Datenmeldungen**
 § 6. (1) Grundlage der Kostenberechnung sind die an die FMA nach den anzuwendenden Aufsichtsgesetzen zu erstattenden Datenmeldungen; das sind:
 - 1. für den Rechnungskreis 1:
-  - a) § 69a Abs. 2 BWG in Verbindung mit Art. 99 CRR,
+  - a) § 69a Abs. 2 BWG in Verbindung mit Art. 99 CRR sowie § 44 BWG,
   - b) § 60 Abs. 2 ZaDiG in Verbindung mit § 20 Abs. 2 ZaDiG,
   - c) § 22 Abs. 2 E-Geldgesetz 2010 in Verbindung mit § 60 Abs. 2 ZaDiG,
   - d) § 160 Abs. 1 BaSAG in Verbindung mit § 69a Abs. 2 BWG und Art. 99 CRR,
@@ -116,12 +116,12 @@ verfügen; ferner die
   - c) § 56 Abs. 6 AIFMG, § 45a Abs. 2 BMSVG, § 144 Abs. 2 InvFG 2011 und § 2 Abs. 13 ImmoInvFG jeweils in Verbindung mit § 20 Abs. 2,
   - d) § 11 Abs. 3 ZvVG in Verbindung mit § 21 Abs. 3 sowie
 - 4. für den Rechnungskreis 4: § 35 Abs. 1 in Verbindung mit § 30a Abs. 1 PKG.
-(2) Die von den Kostenpflichtigen gemäß § 3 Abs. 1 Z 1 bis 4 zu erstattenden Datenmeldungen gemäß Abs. 1 oder den entsprechenden Vorgängerbestimmungen für das vorangegangene Geschäftsjahr zur Berechnung der Kosten gemäß § 4 und der Vorauszahlungsbeträge gemäß § 9 sind der FMA spätestens bis zum 30. Juni des Folgejahres zu übermitteln.
+(2) Die von den Kostenpflichtigen gemäß § 3 Abs. 1 Z 1 bis 4 zu erstattenden Datenmeldungen gemäß Abs. 1 oder den entsprechenden Vorgängerbestimmungen für das vorangegangene Geschäftsjahr zur Berechnung der Kosten gemäß § 4 und der Vorauszahlungsbeträge gemäß § 9 sind der FMA spätestens bis zum 30. Juni des Folgejahres zu übermitteln. Im Übrigen gelten die Fristen für die in Abs. 1 aufgeführten Meldungen.
 (3) Weicht das Geschäftsjahr des Kostenpflichtigen vom Kalenderjahr ab, so ist jenes Geschäftsjahr des Kostenpflichtigen das vorangegangene Geschäftsjahr, das bis zum 31. Dezember jenes FMA-Geschäftsjahres, für das die Ist-Kostenverrechnung durchgeführt wird, endet; enden mehrere Geschäftsjahre des Kostenpflichtigen bis zum 31. Dezember jenes FMA-Geschäftsjahres, für das die Ist-Kostenverrechnung durchgeführt wird, so gelten diese als vorangegangenes Geschäftsjahr im Sinne des Abs. 2.
 (4) Korrekturmeldungen von meldepflichtigen Instituten betreffend Daten des vorangegangenen Geschäftsjahres hat die FMA zu berücksichtigen, sofern sie bis längstens 10. Juni des Folgejahres bei der FMA einlangen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40176936","since":"2016-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40196659","since":"2017-09-01","amended_by":"BGBl. II Nr. 223/2017"} -->
 
 **Behördliche Festsetzung der Datenbasis**
 § 7. (1) Die FMA hat die Basis der Berechnung der Kosten festzusetzen, wenn die für die Kostenbemessung erforderlichen Datenmeldungen gemäß § 6
@@ -131,7 +131,7 @@ verfügen; ferner die
 - 1. eine Berechnung des Kostenanteils auf Basis der letztvorliegenden Datenmeldung gemäß § 6 oder den entsprechenden Vorgängerbestimmungen zuzüglich eines Zuschlages vorzunehmen oder
 - 2. hilfsweise den Kostenanteil in Höhe der Beträge gemäß Abs. 4 oder § 14 Abs. 3 Z 3 festzusetzen.
 (3) Der Zuschlag gemäß Abs. 2 Z 1 berechnet sich wie folgt:
-/Dokumente/Bundesnormen/NOR40176936/image001.png
+/Dokumente/Bundesnormen/NOR40196659/image001.png
 wobei Folgendes gilt:
 - 1. n ist die Anzahl der lückenlos aufeinander folgenden Jahre, für die die FMA die Basis der Berechnung der Kosten auf Basis der letztvorliegenden Datenmeldung festzusetzen hat;
 - 2. b ist die für die letzte Vorperiode für den jeweiligen Kostenpflichtigen errechenbare Bemessungsgrundlage.
@@ -149,6 +149,7 @@ wobei Folgendes gilt:
 - 11. eines Zentralverwahrers mit der Mindestpauschale gemäß § 14 Abs. 3 Z 8
 festzusetzen.
 (5) Im Falle des Abs. 4 ist die FMA berechtigt, den Kostenanteil eines Kostenpflichtigen, dem eine Konzession zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 WAG 2007 erteilt wurde, auf Grundlage der im Rahmen der Konzessionierung gemäß § 3 Abs. 8 WAG 2007 in Verbindung mit § 4 Abs. 3 Z 3 BWG vorzulegenden Budgetrechnung festzusetzen. § 17 bleibt hierbei unberührt.
+(6) Liegen für ein Mitgliedinstitut einer Sicherungseinrichtung (§ 3 Abs. 1 Z 1 lit. c) keine Datenmeldungen vor, so wird dieses Mitgliedinstitut bei der gemäß § 56 Abs. 2 ESAEG vorgesehenen Bildung der Summe der nach § 69a Abs. 2 BWG festgestellten Kostenzahlen der dieser Sicherungseinrichtung zugehörigen Mitgliedsinstitute unter Anwendung der Bestimmungen über die behördliche Kostenfestsetzung gemäß Abs. 1 bis 3 berücksichtigt.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40176937","since":"2016-01-01"} -->
@@ -168,7 +169,7 @@ festzusetzen.
 (3) § 7 gilt bei der Vorschreibung von Vorauszahlungsbeträgen, sofern für die Berechnung des Vorauszahlungsbetrages für einen jeweiligen Kostenpflichtigen keine Ist-Kostenbeträge für das vorangegangene FMA-Geschäftsjahr verrechnet wurden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40176939","since":"2016-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40196661","since":"2017-09-01","amended_by":"BGBl. II Nr. 223/2017"} -->
 
 **2. Hauptstück**
 **Besonderer Teil**
@@ -178,7 +179,7 @@ festzusetzen.
 § 10. Der Rechnungskreis 1 (Bankenaufsicht) besteht aus folgenden Kostenpflichtigen, die jeweils einen eigenen Subrechnungskreis bilden:
 - 1. Subrechnungskreis 1, dem die Rechtsträger gemäß § 3 Abs. 1 Z 1 lit. a zugeordnet sind;
 - 2. Subrechnungskreis 2, dem die Rechtsträger gemäß § 3 Abs. 1 Z 1 lit. b zugeordnet sind;
-- 3. Subrechnungskreis 3, dem die Mitgliedsinstitute gemäß § 3 Abs. 1 Z 1 lit. c zugeordnet sind.
+- 3. Subrechnungskreis 3, dem die Sicherungseinrichtungen gemäß § 3 Abs. 1 Z 1 lit. c zugeordnet sind.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40176940","since":"2016-01-01"} -->
@@ -187,13 +188,14 @@ festzusetzen.
 § 11. Ist einem Zentralverwahrer eine Konzession zur Erbringung bankartiger Nebendienstleistungen gemäß § 12 ZvVG erteilt worden, ist er als Konzessionsträger im Sinne von § 4 BWG an der Verteilung der Kosten im Rechnungskreis 1 gemäß § 69a BWG zu beteiligen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40176941","since":"2016-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40196662","since":"2017-09-01","amended_by":"BGBl. II Nr. 223/2017"} -->
 
 **2. Abschnitt**
 **Rechnungskreis 2**
 **Betragliche Mindestkosten und Pauschalen**
-§ 12. (1) Die von jedem Kostenpflichtigen gemäß § 3 Abs. 1 Z 2 lit. a oder b zumindest zu tragenden betraglichen Mindestkosten gemäß § 271 Abs. 3 VAG 2016 werden mit 250 Euro festgesetzt.
+§ 12. (1) Die von jedem Kostenpflichtigen gemäß § 3 Abs. 1 Z 2 lit. a zumindest zu tragenden betraglichen Mindestkosten gemäß § 271 Abs. 3 VAG 2016 werden mit 250 Euro festgesetzt.
 (2) Die Pauschale gemäß § 271 Abs. 2 VAG 2016 beträgt für Kostenpflichtige gemäß § 3 Abs. 1 Z 2 lit. c bis f 1 000 Euro. Die Pauschale ist sowohl im Fall der Vorauszahlung als auch im Fall der Ist-Kostenverrechnung nur einmal pro Geschäftsjahr vorzuschreiben, auch wenn der Kostenpflichtige unter mehrere Fälle gemäß § 3 Abs. 1 Z 2 lit. c bis f fällt.
+(3) Die Pauschale gemäß § 271 Abs. 4 in Verbindung mit Abs. 2 VAG 2016 beträgt für Kostenpflichtige gemäß § 3 Abs. 1 Z 2 lit. b 250 Euro.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40176942","since":"2016-01-01"} -->
