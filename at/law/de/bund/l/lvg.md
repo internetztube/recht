@@ -265,7 +265,7 @@ an Dienstleistung entfallen.
 (5) Während der Dauer einer Ausbildungsphase gemäß § 7 Abs. 2 Z 2 lit. c gebührt das Monatsentgelt im Ausmaß von 85% der Beträge gemäß Abs. 1.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40189251","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
+<!-- {"label":"§ 19","id":"NOR40189252","since":"2017-09-01","amended_by":"BGBl. I Nr. 119/2016"} -->
 
 **Dienstzulagen für bestimmte Funktionen**
 § 19. (1) Einer Landesvertragslehrperson, die nach Absolvierung der einschlägigen Ausbildung mit der Wahrnehmung einer der folgenden Spezialfunktionen betraut ist, gebührt eine Dienstzulage:
@@ -426,14 +426,15 @@ gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnism
 (2) Die Bestimmungen des Art. IV Abs. 3 des Bundesverfassungsgesetzes vom 18. Juli 1962, BGBl. Nr. 215, werden hiedurch nicht berührt.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40159362","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 30","id":"NOR40189259","since":"2017-09-01","amended_by":"BGBl. I Nr. 119/2016"} -->
 
-§ 30. Landesvertragslehrpersonen an Berufsschulen ist für die Ausbildung zum Zwecke der Ablegung der Lehramtsprüfung für Berufsschulen auf ihr Ansuchen ein Sonderurlaub bis zu einem Jahr zu gewähren, wenn die Voraussetzungen für eine solche Ausbildung gegeben sind und wichtige dienstliche Gründe nicht entgegenstehen.
+§ 30. (1) Berufsschullehrpersonen kann für ihre berufsbegleitend zu absolvierende Ausbildung zur Berufsschullehrperson für den Besuch von Lehrveranstaltungen an der Pädagogischen Hochschule eine Freistellung von der Unterrichtsverpflichtung im Gesamtausmaß von bis zu 22 Wochen oder höchstens 110 Tagen, soweit dies für die Präsenz an der Pädagogischen Hochschule erforderlich ist, unter Beibehaltung des Entgeltes gewährt werden.
+(2) Die Zeit der Freistellungen ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40159363","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 31","id":"NOR40189260","since":"2017-09-01","amended_by":"BGBl. I Nr. 119/2016"} -->
 
-§ 31. Mit dem Inkrafttreten dieses Bundesgesetzes ist auf die nach § 1 Abs. 1 unter dieses Bundesgesetz fallenden Personen das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, nicht mehr anzuwenden.
+§ 31. Auf Berufsschullehrpersonen, welche im Studienjahr 2017/18 die Ausbildung für das Bachelor-Studium „Lehramt an Berufsschulen“ im Rahmen des 180 ECTS-Lehramtsstudiums absolvieren, ist § 30 in der bis 31. August 2017 geltenden Fassung weiterhin anzuwenden.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40189261","since":"2016-12-31","amended_by":"BGBl. I Nr. 119/2016"} -->
