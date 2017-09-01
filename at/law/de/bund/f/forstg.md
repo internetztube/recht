@@ -1536,7 +1536,7 @@ Z 5 gilt nicht für Staatsangehörige der EFTAStaaten.
 (2) Der Waldeigentümer hat die Beendigung der Tätigkeit seiner Forstorgane (§ 104) oder Forstschutzorgane (§ 110) innerhalb eines Monates der Behörde mitzuteilen.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40182264","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 117","id":"NOR40182271","since":"2017-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **B. Forstfachschule**
 **Errichtung einer Forstfachschule**
@@ -1557,15 +1557,17 @@ sicherzustellen.
 § 118. Die Fachschule hat die Aufgabe, den Schülern die erforderlichen fachlichen Kenntnisse zu vermitteln, die sie befähigen, bei der Durchführung des forst- und jagdlichen Betriebsdienstes mitzuwirken sowie den Forstschutz- und forstlichen Beratungsdienst zu versehen. Im übrigen hat sie die im § 2 Abs. 1 des Land- und Forstwirtschaftlichen Bundesschulgesetzes, BGBl. Nr. 175/1966, umschriebenen Aufgaben.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40089498","since":"2007-08-01","amended_by":"BGBl. I Nr. 55/2007"} -->
+<!-- {"label":"§ 119","id":"NOR40182265","since":"2017-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Unterricht und Lehrplan**
-§ 119. (1) Der theoretische Unterricht ist durch Übungen und durch praktischen Unterricht zu ergänzen. Das Ausmaß des theoretischen und praktischen Unterrichtes sowie der Übungen hat in den Pflichtgegenständen mindestens 1 200 Stunden zu umfassen.
-(2) Den Lehrplan hat der Bundesminister für Unterricht, Kunst und Kultur im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft durch Verordnung festzusetzen, wobei als Pflichtgegenstände vorzusehen sind:
-- a) allgemeinbildende Gegenstände (einschließlich Religion),
-- b) forstliche Fachgegenstände, und zwar: Waldbau, Forstnutzung, Forsttechnik und Baukunde, Meßkunde und Holzverwertung, Forstschutz, Wildkunde und Jagdbetrieb,
-- c) Gesetzeskunde,
-- d) praktischer Unterricht in den Fachgegenständen Waldbau, Forsttechnik und Baukunde, Arbeitstechnik, Meßkunde und Holzverwertung, Forstschutz, Wildkunde und Jagdbetrieb.
+§ 119. (1) Der theoretische Unterricht ist durch Übungen und durch praktischen Unterricht zu ergänzen. Das Ausmaß des theoretischen und praktischen Unterrichtes sowie der Übungen hat in den Pflichtgegenständen mindestens 2 800 Stunden zu umfassen.
+(2) Den Lehrplan hat der Bundesminister für Bildung und Frauen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft durch Verordnung festzusetzen, wobei als Pflichtgegenstände vorzusehen sind:
+- 1. allgemeinbildende Gegenstände (Religion, Deutsch, Lebende Fremdsprache, Geschichte, Geografie, Politische Bildung, Recht sowie Bewegung und Sport),
+- 2. die im Hinblick auf die künftige Berufstätigkeit erforderlichen mathematischen, naturwissenschaftlichen, forstfachlichen, jagdlichen, wirtschaftlichen und sonstigen Unterrichtsgegenstände,
+- 3. praktischer Unterricht in den für die künftige Berufstätigkeit erforderlichen forstlichen, jagdlichen und wirtschaftlichen Unterrichtsgegenständen.
+Die relevanten Bestimmungen der §§ 5, 7 und 8a des Land- und Forstwirtschaftlichen Bundesschulgesetzes, BGBl. Nr. 175/1966, sind sinngemäß anzuwenden.
+(3) Zur Ergänzung des praktischen Unterrichts ist im Lehrplan zwischen den beiden Schulstufen eine Pflichtpraxis von einem Monat vorzusehen.
+(4) Die Schulbehörde kann zur Erprobung besonderer pädagogischer und schulorganisatorischer Maßnahmen Schulversuche durchführen. § 6 des Land- und Forstwirtschaftlichen Bundesschulgesetzes, BGBl. Nr. 175/1966, ist sinngemäß anzuwenden.
 
 ## § 120
 <!-- {"label":"§ 120","id":"NOR40182266","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
