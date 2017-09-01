@@ -34,6 +34,12 @@ language_status: "official"
 - 16. Lehrplan des Gymnasiums, des Realgymnasiums und des Wirtschaftskundlichen Realgymnasiums für Berufstätige (Anlage D)
 - 17. (Anm.: aufgehoben durch BGBl. II Nr. 190/2014)
 
+## Art. 1 § 2
+<!-- {"label":"Art. 1 § 2","id":"NOR40186525","since":"2017-09-01","amended_by":"BGBl. II Nr. 219/2016"} -->
+
+§ 2. (1) Wird in den Anlagen hinsichtlich eines einzelnen Unterrichtsgegenstands auf einen Unterrichtsgegenstand einer anderen Anlage verwiesen und weisen diese beiden Unterrichtsgegenstände unterschiedliche (höhere oder niedrigere) Stundensummen auf oder weicht die Aufteilung der Wochenstunden dieser Unterrichtsgegenstände auf die Schulstufen voneinander ab, sind die Bildungs- und Lehraufgaben sowie der Lehrstoff, erforderlichenfalls auch die didaktischen Grundsätze, des ersten Unterrichtsgegenstandes schulautonom auf die einzelnen Schulstufen aufzuteilen sowie ab der 10. Schulstufe als Kompetenzmodule festzulegen und ist deren Aufteilung auf die jeweiligen Semester der betreffenden Schulstufe gemäß § 6 Abs. 2 des Schulorganisationsgesetzes (SchOG), BGBl. Nr. 242/1962, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 56/2016, sicherzustellen.
+(2) Soweit an der Schule die erforderlichen schulautonomen Lehrplanbestimmungen nicht getroffen werden, sind diese von der zuständigen Schulbehörde zu erlassen.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40070505","since":"2000-09-01","amended_by":"BGBl. II Nr. 133/2000"} -->
 
@@ -118,7 +124,7 @@ Schularbeiten treten mit Ablauf des 31. August 2004 außer Kraft;
 Die in den Anlagen jeweils im fünften Teil wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 256/1993, bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40192764","since":"2017-04-19","amended_by":"BGBl. II Nr. 111/2017"} -->
+<!-- {"label":"Anl. 1","id":"NOR40192783","since":"2017-09-01","amended_by":"BGBl. II Nr. 111/2017"} -->
 
 **Anlage A**
 **LEHRPLAN DER ALLGEMEINBILDENDEN HÖHEREN SCHULE**
@@ -5193,7 +5199,7 @@ Ziel des Förderunterrichtes ist die Wiederholung und Einübung des vorauszusetz
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes im betreffenden Pflichtgegenstand verwendet werden.
 
 ## Anl. 1/lF
-<!-- {"label":"Anl. 1/lF","id":"NOR40143600","since":"2012-10-25","amended_by":"BGBl. II Nr. 352/2012"} -->
+<!-- {"label":"Anl. 1/lF","id":"NOR40186535","since":"2017-09-01","amended_by":"BGBl. II Nr. 219/2016"} -->
 
 **Anlage A/lF**
 **LEHRPLAN DES GYMNASIUMS MIT DRITTER LEBENDER FREMDSPRACHE AM ÖFFENTLICHEN GYMNASIUM DER STIFTUNG THERESIANISCHE AKADEMIE IN WIEN**
@@ -5215,11 +5221,11 @@ Wie Lehrplan des Gymnasiums.
 | aa) Pflichtgegenstände | Klassen und Wochenstunden 1) | Summe Oberstufe | Lehrverpflich-tungsgruppe |
 | 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. |
 | Religion | 2 | 2 | 2 | 2 | 8 | (III) |
-| Deutsch | 3 | 3 | 3 | 3 | 12 | (I) |
+| Deutsch | 3 | 2 | 3 | 3 | 12 | (I) |
 | Erste lebende Fremdsprache | 3 | 3 | 2 | 3 | 11 | (I) |
 | Latein | 3 | 3 | 3 | 3 | 12 | (I) |
 | Zweite lebende Fremdsprache *) | 3 | 3 | 3 | 3 | 12 | (I) |
-| Dritte lebende Fremdsprache *) | - | 3 | 3 | 3 | 9 | (I) |
+| Dritte lebende Fremdsprache *) | - | 4 | 3 | 3 | 9 | (I) |
 | Geschichte und Sozialkunde/ Politische Bildung | 1 | 2 | 2 | 2 | 7 | III |
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
 | Mathematik | 3 | 3 | 2 | 3 | 11 | (II) |
@@ -5228,11 +5234,11 @@ Wie Lehrplan des Gymnasiums.
 | Physik | - | 2 | 2 | 2 | 6 | (III) |
 | Psychologie und Philosophie | - | - | 2 | 2 | 4 | III |
 | Informatik | 2 | - | - | - | 2 | II |
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40143600/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40143600/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40186535/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40186535/image001.png +4 | (IVa) |
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 | Summe der Pflichtgegenstände | 31 | 31 | 32 | 36 | 130 |
-| /Dokumente/Bundesnormen/NOR40143600/image002.png |
+| /Dokumente/Bundesnormen/NOR40186535/image002.png |
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 | Gesamtwochenstundenzahl aa) + bb) | 136 |
 _________________
@@ -5255,29 +5261,121 @@ A. Pflichtgegenstände:
 Wie Lehrplan des Gymnasiums, Anlage A, mit folgender Ergänzung bzw. Änderung:
 **LEBENDE FREMDSPRACHE (Dritte)**
 **(Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch, Slowakisch, Polnisch)**
-**Bildungs- und Lehraufgabe, didaktische Grundsätze:**
+**Bildungs- und Lehraufgabe, didaktische Grundsätze (5. bis 8. Klasse):**
 Wie Lehrplan des Pflichtgegenstandes Lebende Fremdsprache (Erste, Zweite).
 Die im Umgang mit der ersten, gegebenenfalls auch mit einer zweiten lebenden Fremdsprache gewonnenen Erfahrungen und erworbenen Lernstrategien sind für die dritte Fremdsprache zu nutzen (Tertiärspracheneffekt).
-Für jene Klassen, an welchen die teilzentrale standardisierte Reifeprüfung (gemäß § 78b, § 82c bzw. § 82 Abs. 5p Z 2 lit. a und b SchUG in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2012) durchgeführt werden wird, findet für den Zeitrahmen von Schularbeiten der Abschnitt „Leistungsfeststellung“ des dritten Teiles mit der Maßgabe Anwendung, dass bei mehrstündigen Schularbeiten bis zur vorletzten Schulstufe die Vorlage und Bearbeitung der Aufgabenbereiche (rezeptive Kompetenzen „Lese- und Hörverstehen“ sowie produktive Kompetenzen „Sprachverwendung im Kontext und Schreiben“) in der genannten Reihenfolge und in zeitlicher Abfolge voneinander getrennt erfolgen können, in der vorletzten und letzten Schulstufe zu erfolgen haben. In den standardisierten Fremdsprachen ist die Verwendung von Hilfsmitteln nicht zulässig. In nicht standardisierten Fremdsprachen ist die Verwendung eines (elektronischen) Wörterbuches zulässig, der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
-**Lehrstoff:**
+Für den Zeitrahmen von Schularbeiten findet der Abschnitt „Leistungsfeststellung“ des dritten Teiles der Anlage A mit der Maßgabe Anwendung, dass bei mehrstündigen Schularbeiten bis zur vorletzten Schulstufe die Vorlage und Bearbeitung der Aufgabenbereiche (rezeptive Kompetenzen „Lese- und Hörverstehen“ sowie produktive Kompetenzen „Sprachverwendung im Kontext und Schreiben“) in der genannten Reihenfolge und in zeitlicher Abfolge voneinander getrennt erfolgen können, in der vorletzten und letzten Schulstufe zu erfolgen haben. In den Fremdsprachen mit standardisierter Reifeprüfung ist die Verwendung von Hilfsmitteln nicht zulässig. In Fremdsprachen ohne standardisierter Reifeprüfung ist die Verwendung eines Wörterbuches zulässig, der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
+**Bildungs- und Lehraufgabe, Lehrstoff:**
 Wie Lehrplan des Pflichtgegenstandes Lebende Fremdsprache.
-Kompetenzniveaus und Lernjahre
-Die kommunikativen Teilkompetenzen, die Schülerinnen und Schüler in der dritten lebenden Fremdsprache erwerben sollen, folgen ebenfalls den international standardisierten Kompetenzniveaus des Gemeinsamen Europäischen Referenzrahmens für Sprachen (ERS) des Europarates.
-Die folgende Zuordnung von Kompetenzniveaus und Lernjahren gibt die Grundanforderungen an, die für alle Schülerinnen und Schüler einer bestimmten Lernstufe gelten; vorangehende Niveaus sind dabei stets vorauszusetzen.
-Wird verschiedenen Lernjahren das gleiche Kompetenzniveau zugeordnet, so sind die Fertigkeiten dieses Niveaus im höheren Lernjahr durch eine Ausweitung der kommunikativen Situationen, der Themenbereiche und Textsorten entsprechend zu vertiefen und zu festigen.
-Nach dem 1. Lernjahr (6. Klasse) der dritten lebenden Fremdsprache
-Hören, an Gesprächen teilnehmen, zusammenhängendes Sprechen: A1
-Lesen, Schreiben: A2
-Nach dem 2. und 3. Lernjahr (8. Klasse) der dritten lebenden Fremdsprache
-Hören, an Gesprächen teilnehmen, zusammenhängendes Sprechen, Schreiben: A2
-Lesen: B1
+Teilkompetenzen und Lernsemester
+Die kommunikativen Teilkompetenzen, die Schülerinnen und Schüler in der dritten lebenden Fremdsprache erwerben sollen, folgen ebenfalls den international standardisierten Kompetenzniveaus des Gemeinsamen Europäischen Referenzrahmens für Sprachen (GER) des Europarates und orientieren sich an den Kann-Beschreibungen der zu den einzelnen Fertigkeitsbereichen Hören, Lesen, an Gesprächen teilnehmen, zusammenhängendes Sprechen und Schreiben gehörigen Skalen sowie den Kann-Beschreibungen zu den linguistischen, pragmatischen und soziolinguistischen Kompetenzen.
+Die Zuordnung von Teilkompetenzen und Lernsemestern gibt die Grundanforderungen an, die für alle Schülerinnen und Schüler einer bestimmten Lernstufe gelten; vorangehende Teilkompetenzen sind dabei stets vorauszusetzen.
+Werden verschiedenen Lernsemestern die gleichen Teilkompetenzen zugeordnet, so sind diese im höheren Lernsemester durch eine Ausweitung der kommunikativen Situationen, der Themenbereiche und Textsorten sowie der sprachlichen und sprachbezogenen kommunikativen Kompetenzen entsprechend zu vertiefen und zu festigen.
+Bei mit * gekennzeichneten Teilkompetenzen ist die Bandbreite an im Unterricht behandelten Themen, kommunikativen Situationen und Sprachstrukturen größer und umfangreicher als im vorhergehenden Kompetenzmodul.
+Zielniveau in der dritten lebenden Fremdsprache
+Die Schülerinnen und Schüler erreichen am Ende der zwölften Schulstufe:
+- in der dritten lebenden Fremdsprachen dreijährig in allen Fertigkeitsbereichen das Niveau B1
+Linguistische Kompetenzen
+Wie Lehrplan des Pflichtgegenstandes Lebende Fremdsprache
+6. Klasse
+3. Semester – Kompetenzmodul 3
+Hören
+- – vertraute Wörter und kurze regelmäßig benutzte Redewendungen (zB Namen alltäglicher Gegenstände) verstehen können, vorausgesetzt, es wird sehr langsam und deutlich gesprochen
+Lesen
+- – einzelne vertraute Namen, Wörter und ganz elementare Wendungen in kurzen und einfachen Mitteilungen im Zusammenhang mit den üblichsten Alltagssituationen verstehen können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – einfache Fragen an und zu Personen stellen und beantworten können, sofern es sich um unmittelbar notwendige Dinge und um sehr vertraute Themen handelt
+- – in kurzen, eingeübten Sätzen sich selbst, seine Familie und Freunde beschreiben und sagen können, wo sie/er wohnt
+Schreiben
+- – einfache, isolierte Wendungen und Sätze schreiben können
+- – kurze, einfache Mitteilungen schreiben können (zB Feriengrüße)
+4. Semester – Kompetenzmodul 4
+Hören
+- – vertraute Wörter und ganz einfache Sätze, die sich auf die eigene Person, die Familie oder auf konkrete Dinge beziehen, verstehen können, vorausgesetzt, es wird langsam und deutlich gesprochen
+- – kurze, ganz einfache Anweisungen und Erklärungen (zB Wegbeschreibungen) verstehen und ihnen folgen können
+Lesen
+- – sehr kurze, einfache Texte mit einem sehr frequenten Wortschatz und einem gewissen Anteil international bekannter Wörter lesen und verstehen können
+- – Sätze und häufig gebrauchte Ausdrücke, die mit Bereichen von ganz unmittelbarer Bedeutung zusammenhängen, verstehen können (zB Informationen zur Person und zur Familie, Einkaufen, Arbeit, nähere Umgebung)
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – sich auf einfache Art verständigen können, wenn die Gesprächspartner bereit sind, etwas langsamer zu wiederholen oder anders zu sagen, und wenn sie gegebenenfalls beim Formulieren helfen
+- – einfache Vorschläge machen und darauf reagieren können
+- – über den (Schul-)Alltag in einfacher Form Auskunft geben können
+Schreiben
+- – einfache Wendungen und Sätze über sich selbst und andere (auch fiktive) Menschen schreiben können
+- – eine Reihe einfacher memorierter Wendungen und Sätze über alltägliche Aspekte (zB über die eigene Familie, die Lebensumstände) schreiben können
+7. Klasse
+5. Semester – Kompetenzmodul 5
+Hören
+- – die wesentliche Information sowie zentrale Wendungen und Wörter verstehen können, wenn es um Dinge von ganz unmittelbarer Bedeutung geht (zB grundlegende Informationen zu Person, Familie, Einkaufen, Arbeit, nähere Umgebung), sofern deutlich und langsam gesprochen wird
+Lesen
+- – kurze, einfache Texte zu vertrauten, konkreten Themen verstehen können, in denen gängige Alltagssprache verwendet wird
+- – aus einfacheren schriftlichen Materialien, in denen Ereignisse beschrieben werden, spezifische Informationen herausfinden können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – sich in einfachen, routinemäßigen Situationen verständigen können, in denen es um einen unkomplizierten und direkten Austausch von Informationen über vertraute Themen im Zusammenhang mit Fragen des Alltags, Schule und Freizeit geht
+- – einfache Beschreibungen von Menschen, Alltagsroutinen, Vorlieben oder Abneigungen usw. geben können, und zwar in kurzen, einfachen auch memorierten Wendungen und Sätzen
+- – über gewohnheitsmäßige und geplante Aktivitäten erzählen können
+- – gegenwärtige und vergangene Aktivitäten beschreiben können
+Schreiben
+- – eine Reihe einfacher memorierter Wendungen und Sätze über alltägliche Aspekte (zB über die eigene Familie, die Lebensumstände) schreiben und mit Konnektoren wie und, aber oder weil verbinden können
+- – ganz einfache persönliche Briefe und elektronische Mitteilungen (zB E-Mails, Blogs), die sich auf unmittelbare Bedürfnisse beziehen, schreiben können; sich darin für etwas bedanken oder entschuldigen sowie auch über gegenwärtige und vergangene Aktivitäten schreiben können
+6. Semester – Kompetenzmodul 6
+Hören
+- – genug verstehen können, um Bedürfnisse konkreter Art befriedigen zu können, sofern deutlich und langsam gesprochen wird
+- – bei Gesprächen zwischen Muttersprachlern im Allgemeinen das Thema erkennen können, wenn langsam und deutlich gesprochen wird
+Lesen
+- – kurze, einfache Texte zu vertrauten, konkreten Themen verstehen können, in denen gängige Alltagssprache verwendet wird*
+- – aus einfacheren schriftlichen Materialien, in denen Ereignisse beschrieben werden, spezifische Informationen herausfinden können*
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – kurz und einfach über ein Ereignis, gegenwärtige oder vergangene Aktivitäten oder Tätigkeiten berichten und sich darüber austauschen können
+- – Pläne und Vereinbarungen sowie Gewohnheiten und Alltagsbeschäftigungen beschreiben und sich darüber austauschen können
+- – Vorschläge unterschiedlicher Art machen und entsprechend darauf reagieren können
+- – zu einem vertrauten Thema kurz Gründe und Erläuterungen zu Meinungen, Plänen und Handlungen geben können
+Schreiben
+- – kurze unkomplizierte zusammenhängende Texte über alltägliche Aspekte des eigenen Umfelds schreiben können
+- – eine kurze, einfache Beschreibung von Ereignissen, vergangenen Handlungen und persönlichen Erfahrungen verfassen können
+8. Klasse – Kompetenzmodul 7
+7. Semester
+Hören
+- – Hauptpunkte und wesentliche Informationen verstehen können, wenn relativ langsam und in deutlich artikulierter Standardsprache über vertraute Themen gesprochen wird, denen man normalerweise in der Ausbildung oder der Freizeit begegnet
+Lesen
+- – konkrete, unkomplizierte, klar gegliederte Texte, auch Zeitungsartikel und einfache literarische Texte über vertraute Themen mit befriedigendem Verständnis lesen, die wesentlichen Punkte erfassen und wichtige Informationen auffinden können
+- – Beschreibungen von Ereignissen, Gefühlen und Wünschen verstehen können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – kurz und einfach über ein Ereignis, gegenwärtige oder vergangene Aktivitäten oder Tätigkeiten berichten und sich darüber austauschen können*
+- – Pläne und Vereinbarungen sowie Gewohnheiten und Alltagsbeschäftigungen beschreiben und sich darüber austauschen können*
+- – Vorschläge unterschiedlicher Art machen und entsprechend darauf reagieren können*
+- – zu einem vertrauten Thema kurz Gründe und Erläuterungen zu Meinungen, Plänen und Handlungen geben können*
+Schreiben
+- – kurze unkomplizierte, zusammenhängende Texte zu vertrauten Themen verfassen können
+- – eine kurze, einfache Beschreibung von Ereignissen, vergangenen Handlungen und persönlichen Erfahrungen verfassen können*
+8. Semester
+Hören
+- – Hauptpunkte und wesentliche Informationen verstehen können, wenn relativ langsam und in deutlich artikulierter Standardsprache über vertraute Themen gesprochen wird, denen man normalerweise in der Ausbildung oder der Freizeit begegnet*
+- – kurze Erzählungen verstehen können
+Lesen
+- – konkrete, unkomplizierte, klar gegliederte Texte, auch Zeitungsartikel und einfache literarische Texte über vertraute Themen mit befriedigendem Verständnis lesen, die wesentlichen Punkte erfassen und wichtige Informationen auffinden können*
+- – in klar geschriebenen argumentativen Texten die wesentlichen Schlussfolgerungen erkennen können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – ohne Vorbereitung an Gesprächen über vertraute Themen teilnehmen und Informationen austauschen können
+- – die eigene Meinung und Gefühle sowie Träume, Hoffnungen und Ziele ausdrücken und darauf reagieren können
+- – relativ flüssig eine unkomplizierte zusammenhängende Beschreibung zu vertrauten Themen geben können, wobei einzelne Punkte linear aneinandergereiht werden
+- – Vergleiche anstellen können
+Schreiben
+- – unkomplizierte, zusammenhängende Texte zu vertrauten Themen verfassen können, wobei einzelne kürzere Teile in linearer Abfolge verbunden werden; Sachinformationen weitergeben sowie Gründe für Handlungen angeben können
+- – detailliert über Erfahrungen, Gefühle und Ereignisse berichten können
 **MATHEMATIK**
 Wie Anlage A mit folgender Ergänzung in den Didaktischen Grundsätzen: Die Stundensumme in der Oberstufe ist niedriger als in Anlage A, was bei der Planung des Unterrichtes und durch die jeweilige zeitliche Gewichtung und konkrete Umsetzung der Vorgaben zu berücksichtigen ist.
 **PHYSIK**
 Wie Anlage A mit folgender Ergänzung in den Didaktischen Grundsätzen: Die Stundensumme in der Oberstufe ist niedriger als in Anlage A, was bei der Planung des Unterrichtes und durch die jeweilige zeitliche Gewichtung und konkrete Umsetzung der Vorgaben zu berücksichtigen ist.
 
 ## Anl. 1/m1
-<!-- {"label":"Anl. 1/m1","id":"NOR40172459","since":"2015-09-01","amended_by":"BGBl. II Nr. 175/2015"} -->
+<!-- {"label":"Anl. 1/m1","id":"NOR40186536","since":"2017-09-01","amended_by":"BGBl. II Nr. 219/2016"} -->
 
 **Anlage A/m 1**
 **LEHRPLAN DES GYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG**
@@ -5307,8 +5405,8 @@ Wie Anlage A.
 | Biologie und Umweltkunde | 7-12 | III |
 | Chemie | 2-4 | (III) |
 | Physik | 5-9 | (III) |
-| Musikerziehung Bildnerische Erziehung | /Dokumente/Bundesnormen/NOR40172459/image001.png | /Dokumente/Bundesnormen/NOR40172459/image002.png | /Dokumente/Bundesnormen/NOR40172459/image002.png | /Dokumente/Bundesnormen/NOR40172459/image002.png | /Dokumente/Bundesnormen/NOR40172459/image003.png | (IVa) (IVa) |
-| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40172459/image004.png | 7-12 | IV |
+| Musikerziehung Bildnerische Erziehung | /Dokumente/Bundesnormen/NOR40186536/image001.png | /Dokumente/Bundesnormen/NOR40186536/image002.png | /Dokumente/Bundesnormen/NOR40186536/image002.png | /Dokumente/Bundesnormen/NOR40186536/image002.png | /Dokumente/Bundesnormen/NOR40186536/image003.png | (IVa) (IVa) |
+| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40186536/image004.png | 7-12 | IV |
 | Bewegung und Sport | 12-16 | (IVa) |
 | Verbindliche Übungen |
 | Berufsorientierung | – | 0-1 | 0-1 | 1-2 | 1-45) | III6) |
@@ -5337,8 +5435,8 @@ Wie Anlage A.
 | Biologie und Umweltkunde | 2 | 2 | 1 | 2 | 7 | III |
 | Chemie | 2 | 2 | (III) |
 | Physik | 1 | 2 | 2 | 5 | (III) |
-| Musikerziehung Bildnerische Erziehung | /Dokumente/Bundesnormen/NOR40172459/image005.png | /Dokumente/Bundesnormen/NOR40172459/image006.png | /Dokumente/Bundesnormen/NOR40172459/image006.png | /Dokumente/Bundesnormen/NOR40172459/image006.png | /Dokumente/Bundesnormen/NOR40172459/image007.png | (IVa) (IVa) |
-| Technisches Werken 3) Textiles Werken 3) | /Dokumente/Bundesnormen/NOR40172459/image004.png | 2 | 2 | 2 | 2 | 8 | IV |
+| Musikerziehung Bildnerische Erziehung | /Dokumente/Bundesnormen/NOR40186536/image005.png | /Dokumente/Bundesnormen/NOR40186536/image006.png | /Dokumente/Bundesnormen/NOR40186536/image006.png | /Dokumente/Bundesnormen/NOR40186536/image006.png | /Dokumente/Bundesnormen/NOR40186536/image007.png | (IVa) (IVa) |
+| Technisches Werken 3) Textiles Werken 3) | /Dokumente/Bundesnormen/NOR40186536/image004.png | 2 | 2 | 2 | 2 | 8 | IV |
 | Bewegung und Sport | 3 | 3 | 3 | 3 | 12 | (IVa) |
 | Verbindliche Übung |
 | Berufsorientierung | x 4) | x 4) | III 5) |
@@ -5374,7 +5472,7 @@ Wie Anlage A für das Gymnasium.
 | Technisches Werken/Textiles Werken *) | 2 | 2 | – | – | 4 | IV |
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 | Summe der Pflichtgegenstände | 32 | 31 | 32 | 33 | 128 |
-| /Dokumente/Bundesnormen/NOR40172459/image008.png |
+| /Dokumente/Bundesnormen/NOR40186536/image008.png |
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 | Gesamtwochenstundenzahl aa) + bb) | 134 |
 ________________________
@@ -5502,113 +5600,255 @@ Polyphone Techniken; Sonatenhauptsatzform; Sonate und Symphonie; Kompositionstec
 **Erweiterungsbereich:**
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt “Kern- und Erweiterungsbereich” im Dritten Teil)
 **Oberstufe**
-**Bildungs- und Lehraufgabe:**
-Wie im Pflichtgegenstand Musikerziehung (Anlage A). Spezielle Zusätze für das Gymnasium unter besonderer Berücksichtigung der musischen Ausbildung:
-Die Förderung personaler und sozialer Kompetenzen ist ein besonderes Anliegen des vokalen und instrumentalen Ensemblemusizierens; verschiedenartige Auftrittsmöglichkeiten unterstützen dieses Ziel.
-Ziel muss der Transfer vom Tun zum Wissen in musikpraktischer, musiktheoretischer, multimedialer und fächerübergreifender Form sein. Das erworbene Wissen soll umgekehrt zum kreativen Umgang mit Musik anregen.
-Der emotionale und intellektuelle Umgang mit Kunst- und Kultur soll zur individuellen und erfüllten Lebensgestaltung der Schülerinnen und Schüler wesentlich beitragen und mögliche Berufsperspektiven eröffnen. Die umfassende musikalische Ausbildung bildet Grundlagen für weiterführende Studien im musikalischen Bereich.
-**Beiträge zu den Bildungsbereichen:**
-Wie im Pflichtgegenstand Musikerziehung (Anlage A).
-**Didaktische Grundsätze:**
-Wie im Pflichtgegenstand Musikerziehung (Anlage A); die Stundensumme in der Oberstufe ist höher als in Anlage A, was bei der Planung des Unterrichtes und durch die jeweilige zeitliche Gewichtung und konkrete Umsetzung der Vorgaben zu berücksichtigen ist. Spezielle Zusätze für das Gymnasium unter besonderer Berücksichtigung der musischen Ausbildung:
-Musikpraxis: Regelmäßiges musikalisches Training ist Voraussetzung für die Heranbildung einer musikalisch geschulten Persönlichkeit. Dabei ist auf Genauigkeit, Sicherheit und künstlerischen Ausdruck besonderer Wert zu legen.
-Musikkunde: Die Zugänge zu musikkundlichem Wissen sollen von Klangerlebnissen, Kompositionen und Interpretationen sowie von Lebensbildern von Komponisten und Komponistinnen und Interpreten und Interpretinnen ausgehen. Darüber hinaus ist die Musikkunde in die allgemeinen historischen, kulturellen und philosophischen Entwicklungen der jeweiligen Zeit einzubinden.
-Musikrezeption: Bewusstes Hören bildet die Grundlage für ein ganzheitliches Erfassen von Musik. Dies gilt sowohl für das eigene Musizierrepertoire als auch für das Hörrepertoire. Dabei ist das unmittelbare Erlebnis von Musikaufführungen wesentlich. Die Begegnung mit Künstlern und Künstlerinnen im schulischen und regionalen Umfeld ist daher anzustreben. Damit ist den Schülerinnen und Schülern sowohl das sinnliche Erleben als auch das intellektuelle Erfassen von Musik zu ermöglichen. Basierend auf einem weit gefassten Musizier- und Hörrepertoire in Verbindung mit einem fundierten musikkundlichem Wissen ist die Fähigkeit zu intellektuell-argumentativer Auseinandersetzung mit Musik zu fördern.
-Spezifisch musikalische Aspekte sind mit dem gesamten künstlerischen Bereich (Querverbindungen zu und Gemeinsamkeiten mit Bildnerischem Gestalten, Literatur, Bewegungskunst, Theater, Film, Gebrauchsmusik usw.) zu vernetzen.
-Für die Sicherung des Unterrichtsertrages sind Hausübungen vorzusehen. In der 7. Klasse sind vier Schularbeiten (je zwei pro Semester, davon zwei zweistündige), in der 8. Klasse drei Schularbeiten (zwei zweistündige im ersten Semester, eine dreistündige im zweiten Semester) durchzuführen.
-**Lehrstoff:**
-**Musikpraxis**
-Singen und vokales Gestalten, instrumentales Musizieren, Improvisation, rhythmisches Gestalten, Bewegung und Körperausdruck, aktives Hören, Erwerb eines vielfältigen Musikrepertoires
-**5. und 6. Klasse:**
-- – rhythmische, melodische und harmonische Übungen mit Stimme, Körper und Instrument
-- – Stimmbildungsübungen im Hinblick auf Tonumfang, Registerausgleich, Klangentwicklung und -differenzierung
-- – Gehörtraining als Basis für das Erfassen formaler, melodischer, harmonischer und rhythmischer Klangabläufe
-- – Verknüpfen von Sprache, Rhythmus, Klang und Bewegung
-- – Gestalten freier und programmatischer Improvisationen, Umsetzen von Musik in Tanz und Bewegungsgestaltungen, Klangexperimente
-- – Erkennen, Nachvollziehen und Gestalten musikalischer Elemente und Formen
-- – Singen und Musizieren in unterschiedlichen Tonsystemen nach Gehör und Notation
-- – Singen in mehrstimmigen Sätzen – Repertoireerwerb österreichischer, europäischer und außereuropäischer Lieder sowie verschiedener Stile und Epochen in variablen Besetzungen
-- – Aktionen zur Vernetzung von Musik mit anderen künstlerischen Ausdrucksformen
-- – differenziertes und individuelles Einsetzen von Instrumenten und musikspezifischer Software
-- – Präsentieren des erarbeiteten Repertoires
-**7. und 8. Klasse:**
-- – Weiterführung der Musikpraxis mit gesteigerten Anforderungen
-- – Erweiterung des Repertoires unter Berücksichtigung stilistischer Gesichtspunkte
-**Musikkunde**
-Theorie und Geschichte der Musik, akustische und instrumentenkundliche Grundlagen, Formenlehre und Werkkunde
-**5. und 6. Klasse:**
-- – anhand des instrumentalen und vokalen Repertoires zusammenfassende Wiederholung der allgemeinen Musiklehre
-- – Notation als Schlüssel zum Musikverständnis, Kennenlernen historischer und aktueller Notationsformen, notieren und realisieren von Musik in bzw. nach verschiedenen Notationsformen
-- – Grundlagen des vierstimmigen Satzes ausgehend sowohl von der Bass- als auch von der Melodiestimme
-- – Grundtechniken der motivisch – thematischen Arbeit
-- – zweistimmige polyphone Satztechniken
-- – Tonsysteme
-- – Stimmphysiologie
-- – akustische Grundlagen, Instrumentenkunde
-- – Klang und Funktion von Instrumenten und Ensembles in verschiedenen Epochen und Kulturkreisen
-- – Systematik der vokalen und instrumentalen Formen und Gattungen aller Stilepochen unter Berücksichtigung der praktischen vokalen und instrumentalen Kenntnisse; ausgewählte Literatur im entsprechenden musikhistorischen und biographischen Kontext
-**7. und 8. Klasse:**
-- – Erweiterung homophoner und polyphoner Satztechniken
-- – Anregung zu eigenen Arrangements und Kompositionsversuchen auch unter Einbeziehung musikspezifischer Software
-- – Entwicklungslinien der abendländischen Musikgeschichte in Verbindung mit Werkkunde
-- – Erkennen und Vergleichen zeitbedingter musikalischer Gestaltungsprinzipien sowie typischer stilistischer Merkmale verschiedener Epochen und Kulturen
-**Musikrezeption:**
-Interpretation, Werkverständnis im kulturhistorischen Kontext, kritische Auseinandersetzung mit den vielfältigen Erscheinungsformen von Musik, Erwerb eines vielfältigen Hörrepertoires, Begegnung mit außerschulischen Kulturtragenden, Musikvermittlerinnen – und vermittlern sowie Künstlerinnen und Künstlern
-**5. und 6. Klasse:**
-- – Erfassen motivisch-thematischer Strukturen in kleineren musikalischen Einheiten und in größeren Zusammenhängen
-- – Hören und Erkennen grundlegender musikalischer Formstrukturen und ihrer Entwicklung auch mit Hilfe von Klavierauszügen, Partituren und interaktiven Medien
-- – Erwerb eines grundlegenden Hörrepertoires aus allen Epochen und Musikrichtungen
-- – kritische Auseinandersetzung mit Musikangebot und Musikkonsum
-**7. und 8. Klasse:**
-- – Hören und Erfassen komplexer motivisch-thematischer Strukturen sowie musikalischer Formen mit Hilfe von Klavierauszügen, Partituren und interaktiven Medien
-- – Verstehen von Informations- und Aussagegehalt von Musik und ihren Wirkungen auf die Hörerin bzw. den Hörer
-- – Unterscheiden von Möglichkeiten der Beeinflussung menschlichen Befindens durch Musik
-- – Erkennen der Zusammenhänge zwischen Komposition und soziokulturellem, politischem, religiösem und philosophischem Umfeld
-- – Vergleichen von Interpretationen
-- – Bewusstmachen und Interpretieren musikhistorischer Entwicklungen aus der Sicht der Gegenwart
-- – Entwickeln eines ästhetischen Bewusstseins in der Vernetzung von musikpraktischen und kognitiven Inhalten
-**CHOR**
-**Bildungs- und Lehraufgabe:**
-Ziele des Unterrichts sind die Erschließung der eigenen Stimme und deren Gebrauch als Mittel gemeinsamer, musikalischer Äußerung; das Kennenlernen von Chorliteratur als Weg zum besseren Musikverständnis und die Förderung von musikalischen Gemeinschaftserlebnissen. Dabei sollen den Schülerinnen und Schülern vielfältige Möglichkeiten praktischen Musizierens im Chor- und Ensemblemusizieren eröffnet werden, die sie zur aktiven Teilnahme am Musikleben befähigen und zu ihrer Persönlichkeitsbildung beitragen.
-Im Besonderen sind zu fördern:
-- – richtige Atmung in Verbindung mit Körpergefühl und Körperbewusstsein
-- – ökonomischer Gebrauch der Stimme
-- – reine Intonation
-- – klangvolles Singen und Sprechen
-- – die stimmliche Entwicklung (Registerausgleich, Tonumfang)
-- – stimmliche und sprachliche Ausdrucksfähigkeit
-- – Entwicklung der inneren Tonvorstellung
-- – die Wahrnehmungsfähigkeit zum Erfassen formaler Verläufe, harmonischer Bezüge und stilistischer Merkmale
-**Didaktische Grundsätze:**
-Bei der Auswahl der Chorliteratur ist aus Gründen der Motivation auf Stilvielfalt zu achten und der Interessensbereich der Schülerinnen und Schüler mit einzubeziehen. Dabei ist besonderes Augenmerk auf den verantwortungsvollen Umgang mit der Kinder- und Jugendstimme zu legen. Unter diesem Gesichtspunkt ist auch die Schonung während der Mutationsphase bzw. bei Erkältung oder während der Regeltage zu verstehen.
-Textverständnis ist als Grundlage für die musikalische Interpretation zu sehen. Chorsätze sind nach den jeweiligen schulischen Gegebenheiten auszuwählen und einzurichten. Besonders interessierten und begabten Schülerinnen und Schülern sind solistische Aufgaben nach ihren jeweiligen technischen Fähigkeiten zu ermöglichen.
-Vielfältige Auftritte des Chores zB bei Gottesdiensten, Festen, Feiern und Wettbewerben sind vorzusehen sowie gegebenenfalls die Einbindung des Chores in musikdramatische Produktionen.
-Alle Möglichkeiten der Zusammenarbeit mit Lehrerinnen und Lehrern anderer Unterrichtsgegenstände sind zu nützen.
-**Lehrstoff:**
-**1. bis 4. Klasse:**
-- – spielerische Übungen zu Zwerchfellatmung und Atemreflex, zu weichem Einsatz und Registerausgleich, auch in Verbindung mit Körperlockerungs- und Körperhaltungsübungen
-- – Vokalbildungs- und Artikulationsübungen
-- – Vokalausgleichsübungen
-- – textierte Übungen
-- – Resonanzübungen
-- – geistliche und weltliche Chor- und Ensembleliteratur aus allen Epochen und Stilrichtungen auch unter Einbeziehung von Instrumenten
-- – Gestaltungsaufgaben im Zusammenhang mit Texten, Bewegung und Instrumentalspiel
-**ORCHESTER**
-**Bildungs- und Lehraufgabe:**
-Unter Berücksichtigung des Lehrplans aus Musikerziehung soll das Musizieren im Ensemble zu einem fundierten Musikverständnis führen und darüber hinaus Freude am gemeinsamen Tun vermitteln. Ziel ist die Entwicklung differenzierten Hörens in Bezug auf das eigene Spiel und den Zusammenklang des Ensembles.
-Vielfältige Musiziermöglichkeiten sollen das Auftreten der Schülerinnen und Schüler schulen und so zu ihrer Persönlichkeitsbildung beitragen.
-**Didaktische Grundsätze:**
-Bei der Auswahl der Literatur ist auf Stilvielfalt unter Einbeziehung der Interessensbereiche und der Berücksichtigung des Entwicklungsstandes der Schülerinnen und Schüler zu achten. Dabei ist die ständige Verbindung zu den Lehrplaninhalten aus Musikerziehung und gegebenenfalls Chor herzustellen.
-Besonders begabten Schülerinnen und Schülern sind im Rahmen des Orchesters auch solistische Auftritte zu ermöglichen.
-Präsentationen sowohl in als auch außerhalb der Schule sind regelmäßig vorzusehen. Dabei soll auch die Kooperation mit örtlichen oder regionalen Kulturinstitutionen oder Partnerschulen bereichernd wirken und das Repertoire erweitern helfen.
-**Lehrstoff:**
-**1. bis 4. Klasse:**
-- – dem technischen Können angepasste Ensembleliteratur aus verschiedenen Epochen und möglichst vielen Stilrichtungen unter Berücksichtigung der zeitgenössischen Musik
-- – Erwerb musikkundlichen Wissens anhand des Repertoires
-- – Tonbildung, Atmung, Haltung, Phrasierung, Artikulation, Dynamik und Agogik
-- – Entwicklung von Stilbewusstsein und Klangempfindung
-- – Schulung der musikalischen Vorstellungskraft
-- – Üben von Auftrittssituationen
+**Bildungs- und Lehraufgabe (5. bis 8. Klasse):**
+Es gelten die Zielsetzungen des Pflichtgegenstandes Musikerziehung (Anlage A).
+Spezielle Zusätze für das Gymnasium unter besonderer Berücksichtigung der musischen Ausbildung:
+Der emotionale und intellektuelle Umgang mit Kunst und Kultur soll zur individuellen und erfüllten Lebensgestaltung der Schülerinnen und Schüler beitragen und mögliche Berufsperspektiven eröffnen. Die umfassende praktische und theoretische musikalische Ausbildung bildet Grundlagen für weiterführende Studien im musikalischen Bereich.
+Die Förderung dynamischer Kompetenzen (personale, soziale, kommunikative sowie Methodenkompetenz) ist ein besonderes Anliegen des vokalen und instrumentalen Ensemblemusizierens; verschiedenartige Auftrittsmöglichkeiten unterstützen dieses Ziel.
+Der Erwerb und die Festigung von Kompetenzen in den Bereichen Musikpraxis und Musikrezeption geschehen anhand der von der Lehrkraft ausgewählten und festgelegten Inhalte des thematischen Bezugsrahmens des jeweiligen Semesters/der jeweiligen Klasse.
+**Beiträge zu den Aufgabenbereichen der Schule**
+Die bereits im Lehrplan der Unterstufe definierten Beiträge sind altersadäquat weiterzuentwickeln und zu vertiefen.
+**Beiträge zu den Bildungsbereichen**
+Es gelten die im Lehrplan des Pflichtgegenstandes Musikerziehung (Anlage A) definierten Beiträge zu den Bildungsbereichen.
+Spezielle Zusätze für das Gymnasium unter besonderer Berücksichtigung der musischen Ausbildung:
+Mensch und Gesellschaft: Der Musikunterricht soll einen vertieften Einblick in das Berufsfeld Musik geben und Unterstützung bei einer eventuellen Wahl eines musikbezogenen Berufes geben.
+**Didaktische Grundsätze (5. bis 8. Klasse):**
+Es gelten die didaktischen Grundsätze des Pflichtgegenstandes Musikerziehung (Anlage A); die Stundensumme ist gegebenenfalls bereits in der Unterstufe höher als in Anlage A, was bei der Planung des Unterrichts und durch die jeweilige zeitliche Gewichtung und konkrete Umsetzung der Vorgaben zu berücksichtigen ist. Dies betrifft insbesondere die Auswahl der zu Erwerb und Festigung der jeweiligen Kompetenzen herangezogenen spezifischen Inhalte im Hinblick auf die Anforderungen der schriftlichen Reifeprüfung.
+Spezielle Zusätze für das Gymnasium unter besonderer Berücksichtigung der musischen Ausbildung:
+- – Basierend auf einem breiten Musizier- und Hörrepertoire in Verbindung mit einem auf musikalischer Praxis aufbauenden fundierten musikkundlichen Wissen in den Bereichen Tonsatz, Formenlehre und Musikgeschichte ist die Fähigkeit zu emotionaler und intellektuell-argumentativer Auseinandersetzung mit Musik und zu kreativ-schöpferischer Gestaltung zu fördern
+- – Die anlassbezogene Vernetzung mit anderen Unterrichtsgegenständen stellt einen wichtigen didaktischen Grundsatz dar
+- – Das unmittelbare Erlebnis von Musikaufführungen und die Begegnung mit Künstlerinnen und Künstlern im schulischen und regionalen Umfeld sind anzustreben
+- – Hausübungen dienen der Festigung der im Unterricht erworbenen Kompetenzen
+- – Die Anzahl und der Zeitrahmen für Schularbeiten sind dem Abschnitt „Leistungsfeststellung“ des dritten Teiles der Anlage A zu entnehmen.
+**Kompetenzmodell**
+Das zentrale Handlungsfeld des Musikunterrichts ist „Musikalisches Handeln und Wissen im Kontext“. Es umfasst die Bereiche Musikpraxis und Musikrezeption. Musiktheoretisches Wissen wird in direkter Verbindung mit Musikpraxis und Musikrezeption vermittelt.
+Der musikalische Kompetenzerwerb beinhaltet die Förderung dynamischer Kompetenzen, die in ständiger Wechselwirkung mit Musikpraxis und Musikrezeption stehen.
+Musikpraxis umfasst die Kompetenzbereiche „Vokales und instrumentales Gestalten“ und „Hören, erfassen, lesen und notieren“. Musikrezeption umfasst den Kompetenzbereich „Hören, erfassen, beschreiben, analysieren, Kontexte herstellen“.
+Vokales und instrumentales Gestalten
+Regelmäßiges und aufbauendes musikalisches Training ist Voraussetzung für musikalische Bildung. Auf Genauigkeit, Sicherheit und künstlerischen Ausdruck ist besonderer Wert zu legen.
+Hören, erfassen, lesen und notieren
+Eine inhaltlich breit angelegte Gehörbildung bildet die Grundlage für ein ganzheitliches Erfassen von Musik sowohl im Bereich des vokalen und instrumentalen Gestaltens als auch des Hörens.
+Hören, erfassen, beschreiben, analysieren, Kontexte herstellen
+Die durch Musikpraxis, Gehörbildung und das sich daraus ergebende musikkundliche Wissen erworbenen Kompetenzen sollen die Schülerinnen und Schüler dazu befähigen, Musik aus verschiedenen Bereichen zu beschreiben und zu analysieren. Dadurch wird die Fähigkeit zu emotionaler und intellektuell-argumentativer Auseinandersetzung mit Musik vertieft.
+**Fachspezifische dynamische Kompetenzen**
+Der Musikunterricht unterstützt die Entwicklung folgender dynamischer Kompetenzen:
+- a) Soziale Kompetenzen:
+- – einander zuhören
+- – den Musikgeschmack anderer Akzeptanz und Respekt entgegenbringen
+- – unbekannter und ungewohnter Musik offen begegnen
+- – gemeinsam Regeln entwickeln und sich an Vereinbarungen halten
+- – Arbeitsprozesse in der Gruppe miteinander planen und durchführen
+- – sich je nach Anforderung in unterschiedlichen Gruppen einordnen oder eine Führungsrolle übernehmen und verantwortungsvoll gestalten
+- – mit Konflikten in der Gruppe konstruktiv umgehen
+- – konstruktive Kritik äußern und mit Kritik konstruktiv umgehen
+- – sich in unterschiedlichen Situationen einfühlend und verantwortungsvoll verhalten
+- b) Personale Kompetenzen:
+- – eigene Stärken/Erfolge einschätzen und daraus Selbstvertrauen schöpfen
+- – Misserfolge analysieren, eigene Schwächen erkennen und an deren Verbesserung arbeiten
+- – Eigeninitiative entwickeln
+- – sich ausdauernd und konzentriert mit Musik beschäftigen
+- – selbstständig und eigenverantwortlich üben
+- – sich selbstbewusst und in angemessener Form präsentieren
+- – die eigene künstlerische Leistung ein- und wertschätzen
+- – künstlerische Verantwortung übernehmen und Projekte mittragen
+- – Musik als emotionales Ausdrucksmittel erleben und sich dazu äußern
+- – Musik als positiven Beitrag zur Lebensgestaltung erkennen
+- c) Kommunikative Kompetenzen:
+- – Musik als nonverbales Verständigungsmittel erkennen und einsetzen
+- – gemeinsames Musizieren als kommunikativen Prozess erkennen
+- – Körpersprache wahrnehmen und bewusst einsetzen
+- – Stimme und Instrument differenziert einsetzen
+- – sich deutlich und inhaltlich verständlich äußern
+- – eigene Ideen entwickeln und auf Ideen anderer eingehen
+- d) Methodenkompetenzen:
+- – Lern-, Arbeits- und Übetechniken anwenden
+- – Informationen einholen, bewerten und in unterschiedliche Arbeitsprozesse einbringen
+- – aktuelle Technologien und Medien nutzen
+**Bildungs- und Lehraufgabe, Lehrstoff:**
+Die Kompetenzen sind mit dem thematischen Schwerpunkt des jeweiligen Semesters/der jeweiligen Schulstufe zu verbinden. In unterschiedlichen Semestern gleichlautende Kompetenzen sind nach Komplexität und Anspruchsniveau zu differenzieren. Aus dieser Differenzierung ergibt sich eine Progression innerhalb dieser Kompetenzen.
+**5. Klasse (1. und 2. Semester)**
+Thematischer Bezugsrahmen
+Das Populäre in der Musik im Wandel der Zeit, Funktion von Musik
+Musikpraxis aus dem Bereich „Das Populäre in der Musik im Wandel der Zeit, Funktion von Musik“
+- a) Vokales und instrumentales Gestalten:
+- – die Sing- und Sprechstimme unter Anwendung stimmtechnischer Grundlagen bewusst und gestalterisch einsetzen
+- – ein einfaches Repertoire einstimmig und mehrstimmig ohne und mit Instrumentalbegleitung melodisch und rhythmisch richtig sowie textsicher singen
+- – Melodieverlauf, Rhythmus und Dynamik erfassen und umsetzen
+- – mit Stimme und/oder Instrument auf elementarer Ebene improvisieren
+- b) Hören, erfassen, lesen und notieren:
+- – einfache melodische und harmonische Strukturen erkennen und anwenden
+- – einfache melodische und rhythmische Motive erfinden und bearbeiten
+- – Musik durch Bewegung erfassen und Bewegungsabläufe zur Musik gestalten
+- – traditionelle Notenschrift lesen und anwenden
+Musikrezeption aus dem Bereich „Das Populäre in der Musik im Wandel der Zeit, Funktion von Musik“
+Hören, erfassen, beschreiben, analysieren, Kontexte herstellen
+- – Stimmtypen erkennen und beschreiben
+- – Instrumente erkennen und beschreiben
+- – Werke aus einem ausgewählten Hörrepertoire erkennen
+- – die Funktionen von Musik erfassen und erklären
+- – einfache musikalische Strukturen erkennen und beschreiben
+Exemplarische Inhalte
+- – Merkmale populärer Musik anhand ausgewählter Beispiele aus verschiedenen Epochen und Stilen
+- – Stars und Virtuosen
+- – Gebrauchsmusik
+- – Filmmusik
+- – Bausteine der Musik
+- – Musik und Technik
+- – Songwriting
+- – Urheberrecht
+**6. Klasse**
+**3. Semester – Kompetenzmodul 3**
+Thematischer Bezugsrahmen
+Unterschiedliche Erscheinungsformen von Vokalmusik
+Musikpraxis aus dem Bereich „Unterschiedliche Erscheinungsformen von Vokalmusik“
+- a) Vokales und instrumentales Gestalten
+- – die Sing- und Sprechstimme unter Anwendung stimmtechnischer Grundlagen bewusst und gestalterisch einsetzen
+- – ein anspruchsvolleres Repertoire melodisch und rhythmisch richtig sowie textsicher singen
+- – Melodieverlauf, Rhythmus und Dynamik erfassen und umsetzen
+- – mit Stimme und/oder Instrument mit erweiterten musikalischen Mitteln improvisieren
+- b) Hören, erfassen, lesen und notieren
+- – melodische und harmonische Strukturen erkennen und anwenden
+- – melodische und rhythmische Motive erfinden und bearbeiten
+- – Musik durch Bewegung erfassen und Bewegungsabläufe zur Musik gestalten
+- – verschiedene Notationsformen lesen und anwenden
+Musikrezeption aus dem Bereich „Unterschiedliche Erscheinungsformen von Vokalmusik“
+Hören, erfassen, beschreiben, analysieren, Kontexte herstellen
+- – Werke aus einem ausgewählten Hörrepertoire erkennen
+- – musikalische Strukturen erkennen und beschreiben
+Exemplarische Inhalte
+- – Formen des Musiktheaters
+- – weltliche und geistliche Vokalformen
+- – Textvertonungen
+- – Wort-Ton-Verhältnis
+- – polyphone Gestaltungsprinzipien
+- – formale Zusammenhänge
+**4. Semester – Kompetenzmodul 4**
+Thematischer Bezugsrahmen
+Unterschiedliche Erscheinungsformen von Instrumentalmusik
+Musikpraxis aus dem Bereich „Unterschiedliche Erscheinungsformen von Instrumentalmusik“
+- a) Vokales und instrumentales Gestalten
+- – die Sing- und Sprechstimme unter Anwendung stimmtechnischer Grundlagen bewusst und gestalterisch einsetzen
+- – ein anspruchsvolleres Repertoire melodisch und rhythmisch richtig sowie textsicher singen
+- – Melodieverlauf, Rhythmus und Dynamik erfassen und umsetzen
+- – mit Stimme und/oder Instrument mit erweiterten musikalischen Mitteln improvisieren
+- b) Hören, erfassen, lesen und notieren
+- – melodische und harmonische Strukturen erkennen und anwenden
+- – melodische und rhythmische Motive erfinden und bearbeiten
+- – Musik durch Bewegung erfassen und Bewegungsabläufe zur Musik gestalten
+- – verschiedene Notationsformen lesen und anwenden
+Musikrezeption aus dem Bereich „Unterschiedliche Erscheinungsformen von Instrumentalmusik“
+Hören, erfassen, beschreiben, analysieren, Kontexte herstellen
+- – Ensembles unterscheiden, beschreiben und an ihrem Klang erkennen
+- – Werke aus einem ausgewählten Hörrepertoire erkennen
+- – musikalische Strukturen erkennen und beschreiben
+Exemplarische Inhalte
+- – Kompositionstechniken
+- – Klangkörper im Wandel der Zeit
+- – formale Zusammenhänge
+- – Instrumentation und Arrangement
+- – zyklische Formen
+- – Instrumentalgattungen
+- – polyphone Gestaltungsprinzipien
+**7. Klasse**
+**5. Semester –Kompetenzmodul 5**
+Thematischer Bezugsrahmen
+Regionale, nationale und internationale Ausprägungen der Musik
+Musikpraxis aus dem Bereich „Regionale, nationale und internationale Ausprägungen der Musik“
+- a) Vokales und instrumentales Gestalten
+- – ein anspruchsvolleres Repertoire melodisch und rhythmisch richtig sowie textsicher singen
+- – Melodieverlauf, Rhythmus und Dynamik erfassen und umsetzen
+- – mit Stimme und/oder Instrument improvisieren
+- – Klassenensembles leiten
+- b) Hören, erfassen, lesen und notieren
+- – melodische und harmonische Strukturen erkennen und anwenden
+- – gängige Musiksoftware einsetzen
+Musikrezeption aus dem Bereich „Regionale, nationale und internationale Ausprägungen der Musik“
+Hören, erfassen, beschreiben, analysieren, Kontexte herstellen
+- – Werke aus einem ausgewählten Hörrepertoire erkennen und in einen musikgeschichtlichen und biografischen Kontext stellen
+- – musikalische Strukturen analysieren und in Fachsprache beschreiben
+- – sich über die Rolle von Musik als Wirtschaftsfaktor äußern
+Exemplarische Inhalte
+- – Interpretinnen und Interpreten
+- – Volksmusik
+- – Spezifische regionale/nationale Ausprägungen von Musik in unterschiedlichen Erscheinungsformen
+- – außereuropäische Musikkulturen
+- – World-Music
+- – Festivals
+- – Entwicklung des Jazz
+- – formale und harmonische Strukturen des Jazz
+- – Musik und Business
+- – Musiksoftware
+**6. Semester – Kompetenzmodul 6**
+Thematischer Bezugsrahmen
+Wirkung und Effekt
+Musikpraxis aus dem Bereich „Wirkung und Effekt“
+- a) Vokales und instrumentales Gestalten:
+- – ein Repertoire mit gesteigerten Anforderungen melodisch und rhythmisch richtig sowie textsicher singen
+- – Melodieverlauf, Rhythmus und Dynamik erfassen und umsetzen
+- – mit Stimme und/oder Instrument improvisieren
+- – Klassenensembles leiten
+- b) Hören, erfassen, lesen und notieren:
+- – melodische und harmonische Strukturen erkennen und anwenden
+- – gängige Musiksoftware einsetzen
+Musikrezeption aus dem Bereich „Wirkung und Effekt“
+Hören, erfassen, beschreiben, analysieren, Kontexte herstellen:
+- – Werke aus einem ausgewählten Hörrepertoire erkennen und in einen musikgeschichtlichen und biografischen Kontext stellen
+- – musikalische Strukturen analysieren und in Fachsprache beschreiben
+- – Wirkung von Musik erfassen und erklären
+Exemplarische Inhalte
+- – absolute Musik
+- – Programmmusik
+- – Musikpsychologie
+- – Medien und Publikum
+- – Musiksoftware
+- – synästhetische Phänomene
+- – Wirkung von Akkordverbindungen
+- – Spannung und Lösung
+- – Affektenlehre
+**8. Klasse – Kompetenzmodul 7**
+**7. Semester**
+Thematischer Bezugsrahmen
+Musik und Gesellschaft
+Musikpraxis aus dem Bereich „Musik und Gesellschaft“
+- a) Vokales und instrumentales Gestalten:
+- – ein stilistisch vielfältiges Repertoire melodisch und rhythmisch richtig sowie textsicher und stilgerecht singen
+- – Melodieverlauf, Rhythmus und Dynamik erfassen und umsetzen
+- – Klassenensembles leiten
+- b) Hören, erfassen, lesen und notieren:
+- – komplexe melodische und harmonische Strukturen erkennen und anwenden
+- – Unterschiede zwischen Interpretationen erkennen und verbalisieren
+Musikrezeption aus dem Bereich „Musik und Gesellschaft“
+Hören, erfassen, beschreiben, analysieren, Kontexte herstellen:
+- – Werke aus einem ausgewählten Hörrepertoire erkennen und in einen musikgeschichtlichen, kulturellen und biografischen Kontext stellen
+- – musikalische Strukturen analysieren und in Fachsprache beschreiben
+- – stilistische Merkmale erkennen, beschreiben und zuordnen
+- – sich über das vielfältige Musikangebot sowie über Ausbildungsmöglichkeiten und Berufsfelder informieren, sich kritisch damit auseinandersetzen und diese Informationen für sich nutzen
+Exemplarische Inhalte
+- – Musik und andere Kunstformen
+- – Musik und Politik
+- – Musik und Religion
+- – Musik in ihrer Zeit
+- – musikbezogene Berufe
+- – Original und Bearbeitung
+- – Interpretationen
+**8. Semester**
+Thematischer Bezugsrahmen
+Erweiterung, Vertiefung, persönliche Schwerpunkte
+Musikpraxis aus dem Bereich „Erweiterung, Vertiefung, persönliche Schwerpunkte“
+- a) Vokales und instrumentales Gestalten:
+- – ein stilistisch vielfältiges Repertoire melodisch und rhythmisch richtig sowie textsicher und stilgerecht singen
+- – Melodieverlauf, Rhythmus und Dynamik erfassen und umsetzen
+- b) Hören, erfassen, lesen und notieren:
+- – komplexe melodische und harmonische Strukturen erkennen und anwenden
+Musikrezeption aus dem Bereich „Erweiterung, Vertiefung, persönliche Schwerpunkte“
+Hören, erfassen, beschreiben, analysieren, Kontexte herstellen:
+- – Werke aus einem ausgewählten Hörrepertoire erkennen und in einen musikgeschichtlichen, kulturellen und biografischen Kontext stellen
+- – musikalische Strukturen analysieren und in Fachsprache beschreiben
+- – stilistische Merkmale erkennen, beschreiben und zuordnen
+Exemplarische Inhalte
+- – Musikalische Eigenproduktion
+- – Persönliche Schwerpunktsetzungen aus den Inhalten der Oberstufe
+- – Themenzentrierte Querschnitte
 **BILDNERISCHE ERZIEHUNG**
 **Unterstufe**
 **Bildungs- und Lehraufgabe:**
@@ -5643,218 +5883,534 @@ Die Schülerinnen und Schüler sollen
 **Erweiterungsbereich:**
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt “Kern- und Erweiterungsbereich” im Dritten Teil).
 **Oberstufe**
-**Bildungs- und Lehraufgabe:**
-Wie im Pflichtgegenstand Bildnerische Erziehung (Anlage A). Spezielle Zusätze für das Gymnasium unter besonderer Berücksichtigung der musischen Ausbildung:
-Im Hinblick auf die besonderen Begabungen der Schülerinnen und Schüler, die sich aufgrund der Eignungsprüfung für das Gymnasium unter besonderer Berücksichtigung der musischen Ausbildung qualifiziert haben, und auf Basis der höheren Wochenstundenanzahl ist eine entsprechend stärkere Intensität in der Auseinandersetzung mit den Inhalten des Lehrstoffs und eine höhere Leistungsanforderung das Ziel.
-Der Unterricht in Bildnerischer Erziehung soll
-- – über die intensive, aufbauend strukturierte Aneignung technischer Fertigkeiten eine dem Zeitausmaß und der individuellen Leistungsfähigkeit entsprechende Sicherheit in der bildnerischen Praxis
-- – eine gesteigerte und differenzierte Fähigkeit zum Erfassen und Umsetzen von Gestaltqualitäten ästhetischer Produkte
-- – die Auseinandersetzung mit der Qualität der eigenen Arbeit ua. auch in Form öffentlichkeitsorientierter Präsentationen
-- – persönliche bildnerische Schwerpunkte
-- – die Fähigkeit zur selbstständigen Durchführung komplexer, zeitintensiver Projekte
-- – eine lebendige Beziehung zu allen Bereichen der bildenden und angewandten Kunst sowie die interdisziplinäre Vernetzung mit anderen Kunstarten wie Literatur, darstellender Kunst und Musik
-- – die Auseinandersetzung mit kunstwissenschaftlichen Aussagen und Theorien
-- – eigenverantwortliches und selbstständiges Nutzen von Medien und Einrichtungen der Kunstvermittlung
-- – die schöpferischen Kräfte und Verständnis für künstlerische Leistungen
-- – Freude an der eigenen Arbeit und Leistung
-entwickeln und fördern sowie einen wesentlichen Beitrag
-- – zur Profilierung der persönlichen Ausdrucksfähigkeit
-- – zur Identitätsfindung und Persönlichkeitsentwicklung
-- – zur kritischen Auseinandersetzung mit Klischees und Rollenbildern
-- – für den Erwerb von Schlüsselqualifikationen und dynamischen Fähigkeiten
-- – zu sachkompetenter Mitwirkung bei der Gestaltung der Lebensumwelt
-- – zur sinnerfüllten Lebensgestaltung sowie Studierfähigkeit und Berufsorientierung
-- – zur Entwicklung von Grundlagen im Vorfeld professioneller bildnerisch-gestaltender Tätigkeit in facheinschlägigen Studien und Berufen
-leisten.
-**Beitrag zu den Aufgabenbereichen der Schule, Beiträge zu den Bildungsbereichen:**
-Wie im Pflichtgegenstand Bildnerische Erziehung (Anlage A).
-**Didaktische Grundsätze:**
-Wie im Pflichtgegenstand Bildnerische Erziehung (Anlage A). Spezielle Zusätze für das Gymnasium unter besonderer
-Berücksichtigung der musischen Ausbildung:
-Neben dem Erreichen der elementaren fachspezifischen Lernziele sind die individuellen Begabungen der einzelnen Schülerinnen und Schüler gezielt zu entwickeln und intensiv zu fördern. Gehobene Anforderungen im Rahmen anspruchsvoller Aufgaben, die den Einsatz aller gewonnenen Einsichten und Erfahrungen der Schülerinnen und Schüler herausfordern, sind zu stellen.
-Die Vielfalt der bildnerischen Problemstellungen ist nach Art, Umfang und curricularer Bedeutung ihrer Inhalte zu strukturieren und dem individuellen Leistungsvermögen der Schülerinnen und Schüler anzupassen.
-Themen und Inhalte “aktueller Anlässe” sind verstärkt zur Erreichung bildnerischer Lernziele zu nutzen.
-Interdisziplinäre Erfahrungen und Kenntnisse sind über fächerübergreifendes Arbeiten in der Schule und Einbeziehen von außerschulischen Expertinnen und Experten zugänglich zu machen. Einblicke in Strukturen fachverwandter Einrichtungen und Berufe sind zu ermöglichen.
-Die Auseinandersetzung mit Originalwerken ist ein unverzichtbarer Bestandteil des Unterrichts.
-Die Unterrichtsarbeit ergänzende Schulveranstaltungen richten sich nach örtlichen Gegebenheiten und aktuellen Anlässen.
-Durch regelmäßiges Arbeiten mit Fachliteratur und geeigneten Medien ist die individuelle Zusammenstellung von geeignetem Bildmaterial und das Sammeln und Verfassen von Fachtexten durch die Schülerinnen und Schüler zu fördern.
-Hausübungen sind im erforderlichen Ausmaß zu geben und dienen der Verfestigung von praktischen und theoretischen Fähigkeiten und Kenntnissen, aber auch der Vorbereitung bzw. Durchführung von Teilen größerer Projektarbeiten.
-In der 7. und 8. Klasse sind Schularbeiten (7. Klasse zwei zweistündige je Semester, 8. Klasse eine zweistündige und eine dreistündige Schularbeit im 1. Semester sowie eine vierstündige im 2. Semester) durchzuführen. Bei jeder Schularbeit ist ein Bezug zur praktischen Tätigkeit der Schülerinnen und Schüler herzustellen.
-**Lehrstoff:**
-Wie im Pflichtgegenstand Bildnerische Erziehung (Anlage A). Spezielle Zusätze für das Gymnasium unter besonderer Berücksichtigung der musischen Ausbildung:
-**Bildnerisches Gestalten**
-**5. bis 8. Klasse:**
-Die Schülerinnen und Schüler sollen
-- – Gestaltungsaufgaben in angewandten Zusammenhängen aus allen bildnerischen Bereichen, die eine zielorientierte Auseinandersetzung mit den bildnerischen Mitteln ermöglichen und Arbeitsfelder in den Bereichen Grafik, Malerei, Plastik, Architektur, Design, gestaltete Umwelt, Fotografie, Film, Typografie, Layout, digitale Medien erschließen, bearbeiten
-- – zur Entfaltung der schöpferischen Kräfte und zur Entwicklung der persönlichen Bildsprache freies Arbeiten praktizieren
-- – thematisch gebundene Gestaltungsaufgaben, die eine bildnerische Umsetzung vorgegebener Inhalte zum Ziel haben (zB literarische Inhalte, Tagesthemen, Werbebotschaften, Signet) sowie zweckgebundene Gestaltungsaufgaben mit technischen Vorgaben (zB Denkmal, Werbespot, Architekturmodelle, Produktdesign) bearbeiten
-- – Arbeitsaufträge und individuelle Studien, die Material- und Gestaltungserfahrungen aufbauen und zu einer Perfektionierung im Einsatz der bildnerischen Mittel führen, realisieren
-- – gezieltes Naturstudium, das die intensive Auseinandersetzung mit bildnerischen Teilaspekten ermöglicht (zB auch Anatomiestudien unter besonderen Voraussetzungen) und gegebenenfalls im Zusammenhang mit einer größeren Arbeit steht (zB Themenzyklen), durchführen
-- – Sachzeichnungen und Werkzeichnungen im Dienste komplexer Projekte sowie Studien bzw. Skizzen zu bestimmten Gestaltungsaufgaben (Naturstudien, Personendarstellungen, Architekturstudien, Planzeichnungen, Darstellungsformen räumlicher Sachverhalte usw.) herstellen
-- – sich mit Typografie, Schriftgestaltung, Layout in angewandten Zusammenhängen auseinandersetzen
-- – digitale Medien im Dienste fachspezifischer Aufgaben einsetzen und als Werkzeug der Produktion, Präsentation und Kommunikation kennen lernen
-- – die aktive Planung und Durchführung von öffentlichkeitswirksamen bildnerischen Projekten sowie die Teilnahme an Wettbewerben und Ausstellungen erproben
-**Dokumentation und Präsentation**
-**5. bis 8. Klasse:**
-Die Schülerinnen und Schüler sollen
-- – sowohl Ergebnisse ihrer praktischen Arbeit als auch theoretisch-reflektorische Auseinandersetzungen in repräsentativer und exemplarischer Form zusammenstellen, um persönliche Leistungen und Entwicklungen adäquat dokumentieren zu lernen
-- – unterschiedliche Formen der Präsentation ihrer Arbeit für sich und in der Gruppe durchführen können
-- – ästhetische Phänomene analysieren, strukturieren und interpretieren sowie anschaulich und sprachlich kompetent darbieten können
+**Bildungs- und Lehraufgabe (5. bis 8. Klasse):**
+Im Hinblick auf die Gestaltungsfähigkeit der Schülerinnen und Schüler, die sich aufgrund der Eignungsprüfung für das Gymnasium/Realgymnasium unter besonderer Berücksichtigung der musischen Ausbildung qualifiziert haben, und auf Basis der höheren Wochenstundenanzahl ist eine entsprechend stärkere Intensität in der Auseinandersetzung mit den Inhalten des Lehrstoffs und eine höhere Leistungsanforderung das Ziel.
+Der Unterrichtsgegenstand Bildnerische Erziehung erschließt Zugänge zu allen ästhetisch begründeten Phänomenen unserer visuellen und haptischen Lebenswelt.
+Die Inhalte beziehen sich auf die Sachbereiche bildende und angewandte Kunst, visuelle Medien und Umweltgestaltung (Grafik, Malerei, Plastik, Architektur, Design, Fotografie, Film und Video, digitale Medien, Computerkunst, Informationsdesign) sowie alltagsästhetische Objekte und Phänomene.
+Die für die Unterstufe formulierte Bildungsaufgabe dient als Grundlage für die Arbeit an der Oberstufe. Darüber hinaus soll der Unterricht in Bildnerischer Erziehung
+- – die an der Unterstufe erworbenen Sach- und Methodenkenntnisse, Fertigkeiten, Einsichten und Haltungen sowie die sinnliche Erlebnisfähigkeit, die schöpferischen Kräfte und das Ausdrucksvermögen erweitern, differenzieren und vertiefen
+- – die Fähigkeit und das Interesse fördern, sowohl über Werke der bildenden und angewandten Kunst, der visuellen Medien und der Umweltgestaltung als auch über die eigene bildnerische Arbeit zu reflektieren und zu kommunizieren
+- – in der vertiefenden und reflektierenden Auseinandersetzung mit Werken der bildenden Kunst und in der produktiven, gestalterischen Tätigkeit Wahrnehmungsbezogenes mit Begrifflich-Logischem verbinden und anschauliches Denken entwickeln
+- – vielfältige Methoden und Strategien für Problemlösungen erschließen und dazu befähigen, innovativ zu denken und zu handeln
+- – durch die strukturierte Beschäftigung mit der eigenen Persönlichkeit einen wesentlichen Beitrag zur Identitätsfindung leisten und durch die Entwicklung und Pflege der individuellen schöpferischen Ressourcen – in Form eines kontinuierlichen, lebensbegleitenden Prozesses – kreative und emotionale Intelligenz ausbilden
+- – das kritische Bewusstsein in Bezug auf Klischees und Rollenbilder schärfen
+- – in verschiedenen Lebensbereichen den Gestaltungswillen und die Freude an bewusster Gestaltung fördern sowie das geistige und emotionale Potential von Kunst erschließen
+- – über die strukturierte Dokumentation der eigenen Arbeit einen vertieften Bezug zur persönlichen Leistung ermöglichen und die Bereitschaft zur Reflexion entwickeln
+- – in der Nutzung des fachtypisch interdisziplinären Potentials allgemeine Transferleistungen ermöglichen, wissenschaftliches Denken und Arbeiten vorbereiten und damit einen wesentlichen Beitrag für die Studierfähigkeit sowie zur Berufsvorbereitung leisten
+- – Kunst als Nahtstelle von unterschiedlichen Lebens- und Erfahrungswelten, wie die der Wahrnehmung, der Phantasie, der Kultur, Religion sowie die der Politik, der Wirtschaft und der Technik erschließen und Grundlagen für Werthaltungen und Wertschätzung schaffen
+- – differenzierte Kenntnisse und Fertigkeiten in Kommunikationsfähigkeit und Medienkompetenz entwickeln
+- – das jeweilige kulturelle Umfeld in größere gesellschaftliche Zusammenhänge stellen und dazu befähigen, am zeitgenössischen Kulturgeschehen bewusst teilzunehmen
+Der Unterricht in Bildnerischer Erziehung am Gymnasium/Realgymnasium unter besonderer Berücksichtigung der musischen Ausbildung soll darüber hinaus:
+- – über die intensive, aufbauend strukturierte Aneignung technischer Fertigkeiten eine dem Zeitausmaß und der individuellen Leistungsfähigkeit entsprechende Sicherheit in der bildnerischen Praxis entwickeln
+- – die Fähigkeit zum Erfassen und Umsetzen von Gestaltqualitäten ästhetischer Produkte steigern und differenzieren
+- – die Qualität der eigenen Arbeit in Form öffentlichkeitsorientierter Präsentationen sichtbar machen
+- – individuelle bildnerische Schwerpunkte setzen und vertiefen
+- – die selbstständige Durchführung komplexer, zeitintensiver Projekte ermöglichen
+- – eine lebendige Beziehung zu allen Bereichen der bildenden und angewandten Kunst sowie die interdisziplinäre Vernetzung mit anderen Kunstsparten wie Literatur, darstellender Kunst und Musik herstellen
+- – zur vertieften Auseinandersetzung mit kunstwissenschaftlichen Aussagen und Theorien führen
+- – die eigenverantwortliche und selbstständige Nutzung von Einrichtungen und Medien der Kunstvermittlung ermöglichen
+- – die persönliche Ausdrucksfähigkeit durch Identitätsfindung und Persönlichkeitsentwicklung steigern
+- – zu sachkompetenter Mitwirkung bei der Gestaltung der Lebensumwelt beitragen
+- – auf fachspezifische Studien vorbereiten
+- – Grundlagen im Vorfeld professioneller bildnerisch-gestaltender Tätigkeit in facheinschlägigen Berufen entwickeln
+**Beitrag zu den Aufgabenbereichen der Schule**
+Die bereits im Lehrplan der Unterstufe definierten Beiträge sind altersadäquat weiter zu entwickeln und zu vertiefen.
+**Beiträge zu den Bildungsbereichen**
+Sprache und Kommunikation
+Analysieren und Beurteilen der ästhetischen Strukturen von Schrift- und Bildsprache; Erweitern des Fachvokabulars; Entwickeln und Anwenden rhetorischer und textgestaltender Fähigkeiten im Rahmen fachspezifischer Aufgaben im Vorfeld wissenschaftlichen Arbeitens
+Mensch und Gesellschaft
+Erkennen von Funktion und Bedeutung der Kunst und der visuellen Medien im gesellschaftspolitischen Kontext; Wechselbeziehungen zwischen ästhetischen Erscheinungsformen und gesellschaftlichen Entwicklungen innerhalb und außerhalb Europas kennen; Aufspüren gesellschaftlicher Normen und Klischees in visuellen Darstellungen; Auseinandersetzen mit der Thematisierung geschlechtsspezifischer Rollenbilder in Alltag, Kunst und Medien; Entwickeln von Verantwortungsbewusstsein bei der Mitgestaltung der Umwelt
+Natur und Technik
+Erforschen der sichtbaren Umwelt durch gestaltendes Abbilden; Erkennen des Einflusses von Technik und Technologien auf die Entstehung und Entwicklung ästhetischer Phänomene; Erkennen von Wechselbeziehungen zwischen künstlerischen Gestaltungsstrukturen und mathematisch-naturwissenschaftlichen Gesetzmäßigkeiten; Entwickeln von Kompetenzen im Umgang mit apparativen Medien im Dienste von Kommunikation, Produktion, Dokumentation und Präsentation
+Kreativität und Gestaltung
+Transferieren von kreativer Kompetenz aus dem Lernfeld Kunst in alle Bildungsbereiche; Bildnerisches Denken und Gestalten als verfügbare Methode zu kreativem Handeln gebrauchen können; Entwickeln von Problemlösungsstrategien, experimentellen Vorgangsweisen, paradoxen Zugängen, divergierendem Denken, Versuch-Irrtum-Lernen, Modellkonstruktionen; konstruktives und kreatives Umgehen mit „Fehlern“; Entwickeln von praktischen Fertigkeiten und Fähigkeiten im Umgang mit Geräten, Werkzeugen und Materialien
+Gesundheit und Bewegung
+Ausbilden der sinnlichen Fähigkeiten zur qualitätsvollen Kommunikation mit der Umwelt; Entwickeln der emotionalen Bildung durch bewussten Umgang mit Gefühlen und persönlichen Stärken und Schwächen; Auseinandersetzen mit unterschiedlichen Ausdrucksformen des menschlichen Körpers in Kunst und Kultur; Erkennen ergonomischer Aspekte in Architektur und Design; Steigern der Lebensqualität durch schöpferische Tätigkeit und durch Kunstverständnis
+**Didaktische Grundsätze (5. bis 8. Klasse):**
+- – Die für die Unterstufe formulierten Grundsätze behalten auch für die Oberstufe ihre Gültigkeit. Der Unterricht muss auf den in der Unterstufe erworbenen Fähigkeiten und Kenntnissen aufbauen
+- – Durch eine Vielfalt an Inhalten, Methoden, Materialien und Techniken ist den unterschiedlichen Fähigkeiten und Interessen der Schülerinnen und Schüler Rechnung zu tragen
+- – Die Unterrichtsgestaltung hat zwischen Strukturierung und Offenheit einen Rahmen für komplexe Lernsituationen zu schaffen und vielfältige Lernchancen zu ermöglichen. Dazu gehört auch das Nutzen des Bildungspotentials, das in der konstruktiven Wechselbeziehung zwischen praktischer Arbeit und Reflexion wirksam wird
+- – Die Möglichkeit, die bildnerische Arbeit in einen größeren Sinn- und Produktionszusammenhang zu stellen, ist im Rahmen von Projekten zu wechselnden Themenkreisen zu nutzen
+- – Formen des fächerverbindenden Unterrichts sind in allen Schulstufen anzustreben, um über fachspezifische Zugänge Einsichten in gemeinsame Problemfelder zu gewinnen
+- – Die Lerninhalte sind im Hinblick auf persönliche Interessens- und Lebensbereiche in zunehmendem Maße von den Schülerinnen und Schülern mitzubestimmen und eigenverantwortlich zu bearbeiten. Bei der Auswahl haben die Lehrerinnen und Lehrer Entscheidungshilfen anzubieten und bei der Umsetzung der Aufgabenstellung thematisch, technisch, gestalterisch und arbeitsorganisatorisch zu beraten
+- – Erscheinungsformen und Entwicklungslinien der bildenden und angewandten Kunst, der Architektur und der visuellen Medien sind exemplarisch in thematisch-funktionellen Zusammenhängen unter Beachtung der chronologischen Zuordnung und der zeitbedingten Besonderheiten zu erschließen. Diese Methode baut ein vernetztes Wissen auf, entwickelt Verständnis und fördert Fähigkeiten, die für Transferleistungen und die Bewältigung komplexer Inhalte notwendig sind
+- – Durch geeignete Rahmenbedingungen ist im Bereich der Reflexion das selbstorganisierte Erarbeiten von Lerninhalten durch die Schülerinnen und Schüler zunehmend zu fördern
+- – Sowohl die qualitative Erarbeitung der praktischen Lernziele und deren notwendige reflektorische Einbettung als auch der Anspruch auf lebensbegleitende Pflege der persönlichen kreativen Ressourcen stellen besondere Anforderungen an den Organisationsrahmen der Lernprozesse. Die Doppelstunde als minimale Zeiteinheit des Unterrichtsgeschehens ist eine Voraussetzung dafür
+- – Da in der Erarbeitung der Fachinhalte der Bildnerischen Erziehung eine sinnlich-anschauliche Form der Auseinandersetzung von besonderer Bedeutung ist, sind Einsatz und Ergiebigkeit der Lehrmittel von besonderer Wichtigkeit. Bei der Wahl der Bildmedien ist auf Effizienz und optimale Qualität zu achten
+Am Gymnasium/Realgymnasium unter besonderer Berücksichtigung der musischen Ausbildung gilt weiters:
+- – Neben dem Erreichen der elementaren fachspezifischen Lernziele sind die individuellen Begabungen der einzelnen Schülerinnen und Schüler gezielt zu entwickeln und intensiv zu fördern
+- – Komplexe Aufgaben, die die Vernetzung der gewonnenen Einsichten und Erfahrungen der Schülerinnen und Schüler herausfordern, sind zu stellen
+- – Die bildnerischen Problemstellungen sind nach Art, Umfang und Bedeutung ihrer Inhalte so zu strukturieren, dass sie dem individuellen Leistungsvermögen der Schülerinnen und Schüler gerecht werden
+- – Aktuelle Anlässe, Wettbewerbe und öffentliche Ausstellungen von Arbeiten der Schülerinnen und Schüler sind verstärkt zur Erreichung bildnerischer Lernziele zu nutzen
+- – Interdisziplinäre Erfahrungen und Kenntnisse sind über fächerverbindendes Arbeiten in der Schule und Einbeziehen von außerschulischen Expertinnen und Experten zugänglich zu machen. Einblicke in Strukturen fachverwandter Einrichtungen und Berufe sind zu ermöglichen
+- – Die Auseinandersetzung mit Originalwerken ist ein unverzichtbarer Bestandteil des Unterrichts
+- – Die Unterrichtsarbeit ergänzende Schulveranstaltungen richten sich nach örtlichen Gegebenheiten und aktuellen Anlässen
+- – Durch regelmäßiges Arbeiten mit Fachliteratur und geeigneten Medien ist die individuelle Zusammenstellung von geeignetem Bildmaterial und das Sammeln und Verfassen von Fachtexten durch die Schülerinnen und Schüler zu fördern
+- – Hausübungen sind im erforderlichen Ausmaß zu geben und dienen der Verfestigung von praktischen und theoretischen Fähigkeiten und Kenntnissen, aber auch der Vorbereitung bzw. Durchführung von Teilen größerer Projektarbeiten
+- – In der 7. und 8. Klasse sind Schularbeiten (7. Klasse zwei zweistündige je Semester, 8. Klasse eine zweistündige und eine dreistündige Schularbeit im 1. Semester sowie eine vierstündige im 2. Semester) durchzuführen. Bei jeder Schularbeit ist ein Bezug zur praktischen Tätigkeit der Schülerinnen und Schüler herzustellen
+**Bildungs- und Lehraufgabe, Lehrstoff:**
+**Kompetenzmodell**
+Die drei für den Unterrichtsgegenstand Bildnerische Erziehung relevanten Kompetenzbereiche setzen sich zusammen aus Bildnerische Praxis, Reflexion sowie Dokumentation und Präsentation. Die Kompetenzen und Teilkompetenzen der fünften Klasse benennen die Basiskompetenzen, welche in den aufsteigenden Klassen kontinuierlich vertieft und verdichtet werden. Die angeführten exemplarischen Inhalte dienen als Beispiele zur Erarbeitung der fachlichen Teilkompetenzen.
+**5. Klasse (1. und 2. Semester)**
+**Bildnerische Praxis**
+- – die an der Unterstufe erworbenen Sach- und Methodenkenntnisse, Fertigkeiten und das Ausdrucksvermögen erweitern, differenzieren und vertiefen
+- – Gestaltungsaufgaben aus unterschiedlichen bildnerischen Bereichen bearbeiten
+- – über Material- und Gestaltungserfahrungen zum zielgerichteten Einsatz der bildnerischen Mittel gelangen
+- – Sachzeichnungen, Raumdarstellungen, Studien und Skizzen zu konkreten Gestaltungsaufgaben herstellen
+- – das Repertoire eigener Bildvorstellungen und Darstellungsmöglichkeiten erweitern
+- – digitale Medien im Dienste fachspezifischer Aufgaben einsetzen
 **Reflexion**
-**5. bis 8. Klasse:**
-Die Schülerinnen und Schüler sollen
-- – Kenntnisse über die Ausdrucksformen in der Kunst und Überblick über die Kunstgeschichte (zB bedeutende Künstlerinnen und Künstler und Werke, thematische und stilistische Besonderheiten, personenbezogene und zeitbedingte Schwerpunkte, chronologische Einordnung in den gesellschaftspolitischen Kontext) gewinnen
+- – die eigenen Gestaltungsabsichten und Arbeitsergebnisse reflektieren und bewerten
+- – mit Phänomenen der visuellen Massenmedien bewusst und verantwortungsvoll umgehen
+- – Einsichten gewinnen in Strukturen der sinnlich erfahrbaren Welt als Voraussetzung für Bildverstehen, Bildgebrauch und Kommunikation
+- – Bewusstsein für gesellschaftliche Funktionen bildlicher Darstellungen entwickeln
+- – Entwicklungslinien der bildenden und angewandten Kunst kennen
 - – Kenntnisse über Werkstoffe und Arbeitsmittel erwerben
-- – Einblicke in das komplexe Zusammenwirken von geistigen, materiellen und ästhetischen Faktoren in der Kunst (zB Gestaltungsanlass, persönliche und zeitbedingte Formvorstellungen, Werkstoffe und Arbeitsverfahren, Einsatz der bildnerischen Mittel im Hinblick auf Inhalt und Form) erhalten
-- – Funktion und Bedeutung der Kunst und der Bildmedien im gesellschaftlichen Kontext (zB hedonistische, therapeutische, kritische, kommunikative oder wirtschaftliche Funktion) erfahren
-- – Kenntnisse über kunstwissenschaftliche Aussagen und Theorien gewinnen
-- – praktische Erfahrungen im Vorfeld wissenschaftlichen Arbeitens erwerben
-- – Interpretationsversuche von Kunstwerken anstellen
-- – Einsichten in den Kunst- und Kulturbetrieb bekommen
+- – Kunstwerke analysieren und Interpretationen anbahnen
+**Dokumentation und Präsentation**
+- – eigene Gestaltungsabsichten und Arbeitsergebnisse kommunizieren
+- – Ergebnisse der praktischen Arbeit und der theoretisch-reflektorischen Auseinandersetzungen in exemplarischer Form zusammenstellen, um persönliche Leistungen und Entwicklungen zu dokumentieren
+- – unterschiedliche Präsentationsformen einsetzen, Inhalte anschaulich und sprachlich kompetent darbieten
+**Exemplarische Inhalte**
+Grafik, Malerei, Plastik, Architektur, Design, gestaltete Umwelt, Fotografie, Film, Studien vor dem Objekt, Raumdarstellung, Bildnerische Mittel, Komposition, Gestaltungsprozesse (Skizze, Studie, Entwurf)
+Fachvokabular des Gestaltens und Reflektierens, Bereiche der Bildenden Kunst, Vergleichende Werkbetrachtungen, Bildgattungen, Epochenraster, Original und Reproduktion, massenmediale Bildproduktion (Fernsehen, Film, Internet)
+Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse (analog/digital): Mappe, Werktagebuch, Ausstellung
+**6. Klasse**
+**3. Semester – Kompetenzmodul 3**
+**Bildnerische Praxis**
+- – gestalterische Strategien zu Identitätskonstruktionen erwerben
+- – durch vielfältige Darstellungs- und Gestaltungsweisen die Wahrnehmungs- und Erlebnisfähigkeit im Visuellen und Haptischen erweitern
+- – das Vorstellungsvermögen steigern und eine persönliche, differenzierte Bildsprache entwickeln
+- – thematisch gebundene Gestaltungsaufgaben, die eine bildnerische Umsetzung vorgegebener Inhalte zum Ziel haben, lösen
+- – gezieltes Naturstudium zur Auseinandersetzung mit bildnerischen Teilaspekten durchführen, die gegebenenfalls in Zusammenhang zu einem Themenzyklus stehen
+- – digitale Medien im Dienste fachspezifischer Aufgaben einsetzen
+- – öffentlichkeitswirksame bildnerische Projekte planen und durchführen
+**Reflexion**
+- – Reflexivität und Diskursfähigkeit im Umgang mit Bildmedien zeigen
+- – die eigenen Gestaltungsabsichten und Arbeitsergebnisse reflektieren und bewerten
+- – exemplarisch Aufgabenfelder und Erscheinungsformen der bildenden und angewandten Kunst kennen
+- – zeitbedingte Besonderheiten und Entwicklungslinien der bildenden und angewandten Kunst einordnen
+- – Faktoren erkennen, die in ihrem Zusammenwirken bestimmend für Gestaltung sind
+- – Kenntnisse über Ausdrucksformen in der bildenden Kunst gewinnen
+- – Interpretationsversuche zu Kunstwerken anstellen
+**Dokumentation und Präsentation**
+- – Präsentation und Dokumentation als Möglichkeiten der Kommunikation nutzen
+- – Ergebnisse der praktischen Arbeit und der theoretisch-reflektorischen Auseinandersetzung in exemplarischer Form zusammenstellen
+- – unterschiedliche Formen der Präsentation verwenden
+- – Analyse und Interpretation ästhetischer Phänomene anschaulich und sprachlich kompetent darbieten
+**Exemplarische Inhalte**
+Grafik, Malerei, Plastik, visuelle Medien und performative Techniken (inszenierte Fotografie, Tableau vivant, Videoclip, literarische Inhalte, Illustration, Tagesthemen, Werbung, Signet, Denkmal, Themenzyklen, Personendarstellungen), Wettbewerbe und Ausstellungen
+Fachvokabular des Gestaltens und Reflektierens, vergleichende Werkbetrachtungen, Original und Reproduktion, massenmediale Bildproduktionen (Fernsehen, Film, Internet), Manipulation, Analyse von Kunstwerken (gesellschaftlicher Hintergrund, Anlass, Auftraggeberin bzw. Auftraggeber, Material und Technik, Künstlerinnen- und Künstlerpersönlichkeit), Kunstgeschichte im Überblick
+Weiterführende Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse (analog/digital): Mappe, Bildersammlung, Werktagebuch, Portfolio, Blog, Webdesign
+**4. Semester – Kompetenzmodul 4**
+**Bildnerische Praxis**
+- – Informationen zielgruppengerecht, medien-, methoden- und themenadäquat visualisieren
+- – Denk- und Gestaltungsprozesse visualisieren
+- – Gestaltungsmittel zielgruppengerecht einsetzen und Medienauftritte planen
+- – zweckgebundene Gestaltungsaufgaben bearbeiten und bildnerische Mittel gezielt einsetzen
+- – digitale Medien im Dienste fachspezifischer Aufgaben einsetzen und als Werkzeug der Produktion, Präsentation und Kommunikation verwenden
+- – öffentlichkeitswirksame bildnerische Projekte planen und durchführen
+**Reflexion**
+- – Visuelle Botschaften dechiffrieren, differenzieren und bewerten
+- – bildnerische Mittel in ihrer Wirkung erkennen, als Träger von Inhalt und Aussage interpretieren und dabei die lokalen und zeitbedingten Besonderheiten berücksichtigen
+- – die Wirkung der bildnerischen Mittel im Hinblick auf den Realitätsgehalt medial vermittelter Botschaften erkennen und analysieren
+- – Ausdrucksformen in der Kunst kennen und kunsthistorische Zusammenhänge im Überblick herstellen
+- – Funktionen und Bedeutung von Kunst und Bildmedien in einen gesellschaftlichen Kontext setzen
+**Dokumentation und Präsentation**
+- – Bilder und Medien zur Kommunikation auswählen, ordnen und verwenden
+- – persönliche Leistungen und Entwicklungen adäquat dokumentieren
+- – Ergebnisse der praktischen Arbeit und der theoretisch-reflektorischen Auseinandersetzung in exemplarischer Form zusammenstellen
+- – Medien der Informations- und Kommunikationstechnologie fachadäquat und zielorientiert anwenden
+- – ästhetische Phänomene analysieren, strukturieren und interpretieren sowie anschaulich und sprachlich kompetent darbieten können
+**Exemplarische Inhalte**
+Schrift, Layout und Informationsdesign, Scribble, Werktagebuch, Mindmap, Produktdesign, literarische Inhalte, Werbebotschaften, Signet, Plakat, Flyer, Wettbewerbe, Ausstellungen
+Bildnerische Mittel, Grafikdesign, Typografie, Zeichen und Geste, Mode/Design, Text/Bild Relation, Filmische Codes, Corporate Design, Urheberrecht, Massenmedien, Werbung, Manipulation, hedonistische, kritische, kommunikative oder wirtschaftliche Funktion von Kunst
+Weiterführende Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse (analog/digital): Mappe, Bildersammlung, Werktagebuch, Portfolio, Blog, Webdesign, Ausstellungsgestaltung, Präsentationstechniken
+**7. Klasse**
+**5. Semester – Kompetenzmodul 5**
+**Bildnerische Praxis**
+- – die bildnerische Gestaltungsfähigkeit durch experimentelle und künstlerische Zugangsweisen erweitern
+- – in der Auseinandersetzung mit der Natur und mit Objekten aus der Lebensumwelt Sachverhalte beobachten und daraus Anregungen für die eigene Gestaltung gewinnen
+- – künstlerische Strategien für die eigene bildnerische Praxis entwickeln
+- – einen selbst gewählten bildnerischen Schwerpunkt mit reflektierendem Anteil setzen
+- – eine persönliche Bildsprache zu komplexen Gestaltungsaufgaben entwickeln
+- – digitale Medien als Werkzeug der Produktion, Präsentation und Kommunikation verwenden
+- – öffentlichkeitswirksame bildnerische Projekte planen und durchführen
+**Reflexion**
+- – Kunst als Teil der Entwicklung kultureller Identität wahrnehmen und verstehen
+- – die gegenwärtige Kunstentwicklungen kennen lernen und mit der eigenen bildnerischen Erfahrung in Beziehung setzen
+- – Kenntnisse über spezielle Werkstoffe und Arbeitsmittel erwerben
+- – sich eigenständig mit bildender und angewandter Kunst sowie visuellen Medien auseinandersetzen
+- – ästhetische Phänomene analysieren, strukturieren und interpretieren sowie anschaulich und sprachlich kompetent in schriftlicher und mündlicher Form darbieten können
+- – verschiedene Einrichtungen und Medien der Kunstvermittlung nützen und damit Einsichten in den Kunst- und Kulturbetrieb erhalten
+- – Beispiele für kunsttheoretische Ansätze kennen
+- – Methoden und praktische Erfahrungen im Vorfeld wissenschaftlichen Arbeitens erwerben
+**Dokumentation und Präsentation**
+- – Bildersammlungen erweitern und strukturieren
+- – künstlerische Prozesse dokumentieren
+- – Ergebnisse der praktischen Arbeit mit der theoretisch-reflektorischen Auseinandersetzung zusammenführen
+**Exemplarische Inhalte**
+Experimentelle Verfahren, künstlerische Strategien, Fotografie, Film, digitale Medien, Studien vor dem Objekt, Skizze, Grafik, Malerei, Plastik, Natur- und Architekturstudien, Ausstellungen und Wettbewerbe
+Bildentwicklungen in Längsschnitten, Methoden der Bildanalyse (zB vergleichende Bildbetrachtung, Strukturanalyse), Bildgespräch, Recherchemethoden, Museums- und Ausstellungsbesuche, Ateliers, Medien, Fachliteratur, künstlerische Forschung
+Weiterführende Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse (analog/digital): Mappe, Bildersammlung, Werktagebuch, Portfolio, Blog, Webdesign, Ausstellungsgestaltung, Präsentationstechniken, visuelles Material für vorwissenschaftliches Arbeiten aufbereiten
+**6. Semester – Kompetenzmodul 6**
+**Bildnerische Praxis**
+- – Raum und Räumlichkeit in die Bildnerische Gestaltung einbeziehen
+- – Räume als Orte künstlerischer Gestaltung und Intervention nutzen
+- – sich mit dem eigenen Lebensraum im Bereich Architektur und Design konstruktiv gestaltend auseinandersetzen
+- – Abbildungs- und Darstellungsverfahren als Möglichkeiten zur Vermittlung von sachlichen Gegebenheiten nutzen
+- – technische, bauliche und räumliche Gegebenheiten von Architektur und Designobjekten erschließen und darstellen
+- – Raum- und Designaspekte durch Naturstudium, Interventionen, Modelle, Simulationen intensiv erforschen
+- – Interventionen im (öffentlichen) Raum erproben
+**Reflexion**
+- – ästhetische Phänomene im Kontext von Raum und Räumlichkeit erforschen
+- – Strukturen von gebauter Umwelt, Design und künstlerischen Interventionen analysieren
+- – Einsichten in alltagsästhetische Phänomene insbesondere im Bereich Architektur und Design gewinnen und in einen gesellschaftlichen Kontext setzen
+- – Kenntnisse über die Ausdrucksformen in der Kunst und Überblick über die Kunstgeschichte mit dem Schwerpunkt Architektur und Design erwerben
+- – ästhetische Phänomene analysieren, strukturieren und interpretieren sowie anschaulich und sprachlich kompetent in schriftlicher und mündlicher Form darbieten können
+- – Einblicke in das komplexe Zusammenwirken von geistigen, materiellen und ästhetischen Faktoren in Kunst, Design und Architektur erhalten
+- – Einsichten in Aufbau und Gestaltung von Kunst- und Kultureinrichtungen gewinnen
+- – Methoden vorwissenschaftlichen Forschens erweitern
+**Dokumentation und Präsentation**
+- – Einzel- oder Gruppenarbeit mediengerecht organisieren, dokumentieren und vermitteln
+- – Architektur und Designobjekte visualisieren
+- – Analysen und Interpretationen anschaulich und sprachlich kompetent darbieten
+- – Ergebnisse der praktischen Arbeit, persönliche Leistungen und Entwicklungen adäquat dokumentieren
+- – öffentlichkeitswirksame bildnerische Projekte planen und durchführen sowie an Wettbewerben teilnehmen
+- – Raum als Präsentationsort nutzen
+**Exemplarische Inhalte**
+Abbildungs- und Darstellungsverfahren, Architektur- oder Designobjekte/-modelle, Objekte, exemplarische Realisierungsprojekte: Stadtraum, Freiraum, Naturraum, öffentlicher Raum, Produktdesign, Webdesign (Homepage, Animationen, Video), Gattungen und Techniken der bildenden Kunst
+Raumdesign, Raumwahrnehmung, Raumnutzungskonzepte, Bildraum, Kunst im öffentlichen Raum, Methoden vorwissenschaftlicher Forschung
+Architektonischer Raum als Präsentationsort, weiterführende Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse (analog/digital): Mappe, Bildersammlung, Werktagebuch, Portfolio, Blog, Webdesign, Ausstellungsgestaltung
+**8. Klasse – Kompetenzmodul 7**
+**7. Semester**
+**Bildnerische Praxis**
+- – Gestaltungsprozesse selbst organisieren und umsetzen
+- – einen selbst gewählten bildnerischen Schwerpunkt mit reflektierendem Anteil setzen
+- – Arbeitsprozesse planen und durchführen
+- – Gestaltungsmittel und künstlerische Verfahren individuell auswählen und anwenden
+- – durch die freie bildnerische Praxis den persönlichen Ausdruck weiter entwickeln
+**Reflexion**
+- – Aspekte des künstlerischen Denkens und Handelns an Beispielen traditioneller und gegenwärtiger Kunst nachvollziehen
+- – künstlerische Positionen reflektieren und mit der eigenen Arbeit in Verbindung bringen
+- – zeit- und gesellschaftsbezogene formale und inhaltliche Besonderheiten sowie innovative Faktoren künstlerischer Entwicklung erkennen
+- – Funktion und Bedeutung von Kunst und Bildmedien im gesellschaftlichen Kontext aufzeigen
+- – verschiedene Einrichtungen und Medien der Kunstvermittlung wie Museen, Sammlungen, Ausstellungen, Kunstmessen, Ateliers, Medien, Fachliteratur für die eigene Arbeit erschließen
+- – eigene bildnerische Arbeiten und Dokumentationen in Hinblick auf die Themenbereiche der Oberstufe sortieren und zuordnen
+- – Querverbindungen zwischen Gestaltung, Reflexion, Dokumentation und Präsentation bildnerischer Praxis und Theorie in schriftlicher und mündlicher Form herstellen
+**Dokumentation und Präsentation**
+- – Ergebnisse der praktischen Arbeit und der theoretisch-reflektorischen Auseinandersetzung in exemplarischer Form zusammenstellen
+- – persönliche Leistungen und Entwicklungen adäquat dokumentieren
+- – ästhetische Phänomene analysieren, strukturieren und interpretieren sowie anschaulich und sprachlich kompetent darbieten
+**Exemplarische Inhalte**
+Konzeptionelle Kunst- und Gestaltungsprojekte, Gattungen und Techniken der bildenden Kunst, Design und Alltagsästhetik, Medien
+Methoden künstlerischer Forschung, Kunst im Zusammenhang mit Wirtschaft, Politik und Öffentlichkeit (Propaganda, Kunstpolitik, Werbung, Kunstmarkt, erweiterter Kunstbegriff)
+Weiterführende Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse (analog/digital): Mappe, Bildersammlung, Werktagebuch, Portfolio, Blog, Webdesign, Ausstellungsgestaltung, Präsentationstechniken
+**8. Semester**
+**Bildnerische Praxis**
+- – Gestaltungsprozesse selbstorganisiert abschließen
+- – einen selbst gewählten bildnerischen Schwerpunkt setzen
+- – Mappe, Portfolio, Projektdokumentationen der praktischen Arbeiten der Oberstufe gestaltend abschließen
+**Reflexion**
+- – eigene bildnerische Arbeiten und Dokumentationen in Hinblick auf die Themenbereiche der Oberstufe sortieren und zuordnen
+- – Querverbindungen zwischen Gestaltung, Reflexion, Dokumentation und Präsentation bildnerischer Praxis und Theorie in schriftlicher und mündlicher Form herstellen
+- – das erworbene Wissen über Kunst, Medien und gestaltete Umwelt strukturieren und in größere Zusammenhänge stellen
+**Dokumentation und Präsentation**
+- – Ergebnisse der eigenen praktischen und theoretischen Auseinandersetzung anschaulich darstellen
+**Exemplarische Inhalte**
+Gestaltung von Dokumentationen und Präsentationen
+Eigene bildnerische Arbeit, Bildersammlungen, Themenbereiche
+Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse (analog/digital): Mappe, Werktagebuch, Präsentationstechniken
 **TECHNISCHES WERKEN**
 **Unterstufe**
 Wie Anlage A für das Realgymnasium.
 **Oberstufe**
-**Bildungs- und Lehraufgabe:**
+**Bildungs- und Lehraufgabe (5. bis 6. Klasse):**
 Wie im Pflichtgegenstand Technisches Werken der Unterstufe (Anlage A). Darüber hinaus gilt für den Unterricht in der Oberstufe:
 Der Unterricht soll technisches Grundwissen und Technikverständnis sowie manuelle Fertigkeiten und technische Fähigkeiten weiter ausbilden und altersadäquate Zugänge zur technisch orientierten Lebenswelt erschließen.
 Die praktische und theoretische Auseinandersetzung mit technischen Produkten und Bildungsinhalten soll:
-- – Einsichten in funktionale und formale Strukturen und Aspekte technischer Produkte und Systeme
-- – Erfahrungen im Umgang mit Werkzeug, Maschinen, Werkstoffen und Technologien und in der Umsetzung von technischen Verfahren, Methoden und Arbeitsorganisationen
-- – Sach- und Methodenkompetenz für Problemlösungsprozesse
-- – Erfahrungen mit rational-analytischen und emotional-intuitiven Denkweisen
-- – sowohl kreatives und intuitives als auch systembezogenes und planmäßig organisiertes Handeln
-- – den bewussten Umgang und die kritische Auseinandersetzung mit den Gegenständen der alltäglichen Umwelt im Hinblick auf ihren Funktions-, Gebrauchs- und Symbolwert sowie Einsichten in ökonomische und ökologische Aspekte
-- – die Auseinandersetzung mit den eigenen Wünschen, Interessen, Fähigkeiten, Vorstellungen und Erwartungen
-- – die Einschätzung für Machbares im Hinblick auf die zur Verfügung stehenden Ressourcen (materielle, instrumentelle, räumliche, finanzielle, persönliche bzw. personelle Ressourcen, Zeitbudget usw.)
-- – Einsichten in technische Entstehungs- und Verwendungszusammenhänge im sozio-kulturellen Kontext
-- – Qualitätsbewusstein, Urteilsfähigkeit und Werthaltungen
-- – Gestaltungswillen und Freude an der eigenen Arbeit und Leistung
-entwickeln und fördern sowie einen wesentlichen Beitrag
-- – zur Orientierung in der technischen Umwelt
-- – zur Entwicklung und Pflege der persönlichen schöpferischen und handwerklichen Ressourcen in Form eines kontinuierlichen, lebensbegleitenden Prozesses
-- – zur Identitätsfindung und Persönlichkeitsbildung
-- – für den Erwerb von Schlüsselqualifikationen und dynamischen Fähigkeiten
-- – zur kritischen Auseinandersetzung mit Klischees und Rollenbildern
-- – zur kompetenten Mitgestaltung des Lebensraums
-- – zum verantwortungsvollen Umgang mit den zur Verfügung stehenden Ressourcen (menschliche, natürliche, materielle usw.)
-- – zur Entwicklung von Gesundheits- und Sicherheitsbewusstsein
-- – zur Aneignung von elementaren technischen Kompetenzen, auch im Vorfeld facheinschlägiger Studien und Berufe
-- – zur sinnerfüllten Lebensgestaltung sowie Studierfähigkeit und Berufsorientierung
-leisten.
-**Beitrag zu den Aufgabenbereichen der Schule:**
+- – Einsichten in funktionale und formale Strukturen und Aspekte technischer Produkte und Systeme eröffnen
+- – Erfahrungen im Umgang mit Werkzeug, Maschinen, Werkstoffen und Technologien und in der Umsetzung von technischen Verfahren, Methoden und Arbeitsorganisationen ermöglichen
+- – zu Sach- und Methodenkompetenz für Problemlösungsprozesse führen
+- – Erfahrungen mit rational-analytischen und emotional-intuitiven Denkweisen bringen
+- – sowohl kreatives und intuitives als auch systembezogenes und planmäßig organisiertes Handeln entwickeln
+- – den bewussten Umgang und die kritische Auseinandersetzung mit den Gegenständen der alltäglichen Umwelt im Hinblick auf ihren Funktions-, Gebrauchs- und Symbolwert sowie Einsichten in ökonomische und ökologische Aspekte fördern
+- – die Auseinandersetzung mit den eigenen Wünschen, Interessen, Fähigkeiten, Vorstellungen und Erwartungen anregen
+- – die Einschätzung für Machbares im Hinblick auf die zur Verfügung stehenden Ressourcen (materielle, instrumentelle, räumliche, finanzielle, persönliche bzw. personelle Ressourcen, Zeitbudget usw.) ermöglichen
+- – Einsichten in technische Entstehungs- und Verwendungszusammenhänge im sozio-kulturellen Kontext vermitteln
+- – zu Qualitätsbewusstsein, Urteilsfähigkeit und Werthaltungen hinführen
+- – den Gestaltungswillen und die Freude an der eigenen Arbeit und Leistung sowie einen wesentlichen Beitrag zur Orientierung in der technischen Umwelt entwickeln und fördern
+- – die persönlichen schöpferischen und handwerklichen Ressourcen in Form eines kontinuierlichen, lebensbegleitenden Prozesses entwickeln und pflegen
+- – zur Identitätsfindung und Persönlichkeitsbildung beitragen
+- – zum Erwerb von Schlüsselqualifikationen und dynamischen Fähigkeiten führen
+- – die kritische Auseinandersetzung mit Klischées und Rollenbildern fördern
+- – zur kompetenten Mitgestaltung des Lebensraums ermutigen
+- – zum verantwortungsvollen Umgang mit den zur Verfügung stehenden Ressourcen hinführen
+- – Gesundheits- und Sicherheitsbewusstsein entwickeln
+- – die Aneignung von elementaren technischen Kompetenzen, auch im Vorfeld facheinschlägiger Studien und Berufe befördern
+- – zur sinnerfüllten Lebensgestaltung sowie Studierfähigkeit und Berufsorientierung beitragen.
+**Beitrag zu den Aufgabenbereichen der Schule**
 Die im Lehrplan der Unterstufe definierten Beiträge sind altersadäquat weiter zu entwickeln und zu vertiefen.
-**Beiträge zu den Bildungsbereichen:**
-Sprache und Kommunikation:
-Erweitern des Fachvokabulars und Professionalisieren der Kommunikationsfähigkeit über bildhafte Darstellungsformen (zB Planzeichnungen); Entwickeln und Anwenden sprachlicher Fähigkeiten im Rahmen fachspezifischer Aufgaben wie zB Produktanalysen
-Mensch und Gesellschaft:
+**Beiträge zu den Bildungsbereichen**
+Sprache und Kommunikation
+Erweitern des Fachvokabulars und Professionalisieren der Kommunikationsfähigkeit über bildhafte Darstellungsformen (Planzeichnungen), Entwickeln und Anwenden sprachlicher Fähigkeiten im Rahmen fachspezifischer Aufgaben wie Produktanalysen
+Mensch und Gesellschaft
 Bewusst machen von technischen Entstehungs-, Verwendungs- und Wirkungszusammenhängen im Rahmen gesellschaftlich geprägten menschlichen Handelns; Entwickeln von Kompetenz und Verantwortung für die Gestaltung des Lebensraums; Erwerb von Teamfähigkeit im Rahmen komplexer Aufgabenbewältigung; Beiträge zur sinnerfüllten Lebensgestaltung sowie Studierfähigkeit und Berufsorientierung
-Natur und Technik:
-Einsichten in das Wesen technischer Strukturen; Verständnis für funktionelle und formale Zusammenhänge technischer Produkte und Systeme; Erfahrungen im Umgang mit Werkstoffen, Arbeitsmitteln, Werkzeugen und Maschinen; Umsetzen von Verfahren und Methoden sowie Organisation von Arbeitsabläufen; Erkenntnisse über Strukturen und Funktionen der Natur im Hinblick auf ihre technische Verwertbarkeit (“Bionik”); Anwenden von Kenntnissen und Erfahrungen aus dem mathematisch-naturwissenschaftlichen Bereich; bewusster Umgang und kritische Auseinandersetzung mit technischen Einrichtungen und Gegenständen der alltäglichen Umwelt auch im Hinblick auf Effizienz und ökologische Vertretbarkeit; Entwickeln von Grundlagen zur sachkompetenten Mitgestaltung der Umwelt
-Kreativität und Gestaltung:
+Natur und Technik
+Einsichten in das Wesen technischer Strukturen; Verständnis für funktionelle und formale Zusammenhänge technischer Produkte und Systeme; Erfahrungen im Umgang mit Werkstoffen, Arbeitsmitteln, Werkzeugen und Maschinen; Umsetzen von Verfahren und Methoden sowie Organisation von Arbeitsabläufen; Erkenntnisse über Strukturen und Funktionen der Natur im Hinblick auf ihre technische Verwertbarkeit („Bionik“); Anwenden von Kenntnissen und Erfahrungen aus dem mathematisch-naturwissenschaftlichen Bereich; bewusster Umgang und kritische Auseinandersetzung mit technischen Einrichtungen und Gegenständen der alltäglichen Umwelt auch im Hinblick auf Effizienz und ökologische Vertretbarkeit; Entwickeln von Grundlagen zur sachkompetenten Mitgestaltung der Umwelt
+Kreativität und Gestaltung
 Entwickeln von Problemlösungsstrategien, experimentellen Verfahren, rational-analytischen und emotional-intuitiven Vorgangsweisen, Versuch-Irrtum-Lernen, Modellkonstruktionen
-Gesundheit und Bewegung:
+Gesundheit und Bewegung
 Erkennen ergonomischer Aspekte bei Gebrauchsgegenständen und ihre Bedeutung in Architektur und Design; Steigern der Lebensqualität durch kompetenten Umgang mit technischen Einrichtungen; Entwickeln von elementaren technischen Kompetenzen und von Gesundheits- und Sicherheitsbewusstsein
-**Didaktische Grundsätze:**
-Die im Lehrplan der Unterstufe definierten Grundsätze sind altersadäquat anzuwenden. Die Vorgaben im Abschnitt “Lehrstoff” sind auf die Sachbereiche “Gebaute Umwelt”, “Technik”
-und “Produktgestaltung bzw. Design” (vgl. Lehrplan der Unterstufe) zu beziehen.
-Gehobene Anforderungen im Rahmen anspruchsvoller Aufgaben, die den Einsatz aller gewonnenen Einsichten und Erfahrungen der Schülerinnen und Schüler herausfordern, sind zu stellen.
-Problemorientierte und praxisbezogene Aufgabenstellungen aus den drei Sachbereichen sind in einem sinnvoll aufgebauten Arbeitsprogramm nach Art, Schwierigkeitsgrad und curricularer Bedeutung zu strukturieren. Bei der Auswahl und Vermittlung der Inhalte ist auf das Motivationspotential und auch auf den Interessens- und Lebensbereich der Schülerinnen und Schüler bedacht zu nehmen.
-Bei der Umsetzung der Gestaltungsideen und im Problemlösungsprozess ist kognitives, interaktives und affektives ganzheitliches Lernen (“Lernen mit allen Sinnen”) im Rahmen größtmöglicher Eigenständigkeit zu ermöglichen.
-Querverbindungen zu anderen Unterrichtsgegenständen und Zusammenarbeit mit geeigneten Institutionen sowie Expertinnen und Experten sind im Hinblick auf inhaltliche Bereicherung und angewandte Einbettung der Lernziele zu nutzen. Die Auseinandersetzung mit Fachliteratur, Lehrausgänge (Ausstellungen, Atelierbesuche, Museen usw.) und das Einbeziehen aktueller Anlässe sind wichtige Bestandteile des Unterrichts.
-Schwerpunktsetzungen aufgrund lokaler Gegebenheiten und infolge der Interessen und Fähigkeiten der Schülerinnen und Schüler sowie der Lehrerinnen und Lehrer sind möglich.
-**Lehrstoff:**
-**5. und 6. Klasse:**
-Die Schülerinnen und Schüler sollen
-- – sich praktisch mit Werk- und Arbeitsaufgaben, die einen vorgegebenen Zweck erfüllen und den Einsatz vielfältiger Einsichten und Erfahrungen herausfordern, auseinander setzen
-- – Erfahrungen im Einsatz von Werkstoffen und Sicherheit in der Handhabung von Werkzeugen aufbauen und ihre handwerklichen (manuellen) Fähigkeiten perfektionieren
-- – Einsichten in Konstruktions- und Funktionsstrukturen von zweckgebundenen Gegenständen und Objekten (wie zB einfache Gebrauchsgegenstände, Architektur, Gebrauchskeramik, einfache Musikinstrumente, Spielzeug) gewinnen
-- – funktionelle, räumliche, statische und kinetische Zusammenhänge von technischen Systemen erkennen und gestalten (dreidimensionale Funktionsmodelle, Verständigungsmodelle, Modellbaukasten usw.)
-- – funktionelle, räumliche und statische Zusammenhänge zeichnerisch darstellen (Ideenskizzen, Werkzeichnungen, Planzeichnungen, räumlich- perspektivische Darstellungsformen usw.)
-- – zweidimensionale Werkstoffe in dreidimensionale raumplastische Gebilde überführen
-- – Erfahrungen in der Verarbeitung und Verbindung unterschiedlicher Werkstoffe machen
-- – funktionelle Zusammenhänge von technischen Systemen erfahren
-- – klassische Handwerkstechniken und Konstruktionsprinzipien kennen lernen
-- – Einsichten in das Wesen technischer Strukturen, wie Funktion und Form, Konstruktion und Statik, sowie in kinetische Vorgänge gewinnen
-- – Einsichten in einfache serielle und automatisierte Fertigungsabläufe erlangen
-- – den bewussten Vollzug der Realisierung eines Objekts von der Idee bis zur Verwirklichung erleben
-Die Schülerinnen und Schüler sollen
-- – sich reflektorisch mit technischen Objekten und Bildungsinhalten auseinander setzen
-- – Einsichten in Funktionstüchtigkeit, Zweck und Nutzen, ästhetische und symbolische Qualität, Produktionsaufwand sowie Wirtschaftlichkeit und Umweltverträglichkeit von Gebrauchsgegenständen, zB über Produktanalysen, gewinnen
-- – klassische und zeitgenössische Designvorstellungen sowie innovative Produkte und Designlösungen in ihrer sozio-kulturellen Einbettung kennen lernen
-- – Kenntnisse über Werkstoffe, Werkzeug und Maschinen erwerben
-- – Einblicke in Gegebenheiten und Entwicklungen in der technisch geprägten Umwelt sowie moderne Werkstoffe und Technologien erhalten
-- – Einsichten in den Zusammenhang von Auftrag, Entwurf, Planung und Ausführung (Designprozess) gewinnen
-- – die Bedeutung des Designs für die Produktentwicklung erkennen
-- – Kenntnisse über die Verflechtung von Technik, Wirtschaft, Gesellschaft, Politik und Kultur erwerben
-- – manuelle und industrielle Produktionsformen und Bedingungen der Berufs- und Arbeitswelt kennen lernen
-Die Schülerinnen und Schüler sollen
-- – sich mit den eigenen Arbeiten praktisch und reflektorisch in Form einer repräsentativen Werkdokumentation zur anschaulichen und informativen Darstellung der Werkstücke auseinandersetzen
-- – mittels Werkpräsentationen ihre Leistungen darstellen lernen und Feedback und Reflexion erfahren können
+**Didaktische Grundsätze (5. bis 6. Klasse):**
+- – Die im Lehrplan der Unterstufe definierten Grundsätze sind altersadäquat anzuwenden. Die Vorgaben im Abschnitt „Lehrstoff“ sind auf die Sachbereiche „Gebaute Umwelt“, „Technik“ und „Produktgestaltung“ bzw. „Design“ (vgl. Lehrplan der Unterstufe) zu beziehen
+- – Gehobene Anforderungen im Rahmen anspruchsvoller Aufgaben, die den Einsatz aller gewonnenen Einsichten und Erfahrungen der Schülerinnen und Schüler herausfordern, sind zu stellen
+- – Problemorientierte und praxisbezogene Aufgabenstellungen aus den drei Sachbereichen sind in einem sinnvoll aufgebauten Arbeitsprogramm nach Art, Schwierigkeitsgrad und curricularer Bedeutung zu strukturieren. Bei der Auswahl und Vermittlung der Inhalte ist auf das Motivationspotential und auch auf den Interessens- und Lebensbereich der Schülerinnen und Schüler Bedacht zu nehmen
+- – Bei der Umsetzung der Gestaltungsideen und im Problemlösungsprozess ist kognitives, interaktives und affektives ganzheitliches Lernen („Lernen mit allen Sinnen“) im Rahmen größtmöglicher Eigenständigkeit zu ermöglichen
+- – Querverbindungen zu anderen Unterrichtsgegenständen und Zusammenarbeit mit geeigneten Institutionen sowie Expertinnen und Experten sind im Hinblick auf inhaltliche Bereicherung und angewandte Einbettung der Lernziele zu nutzen. Die Auseinandersetzung mit Fachliteratur, Lehrausgänge (Ausstellungen, Werkstättenbesuche, Museen usw.) und das Einbeziehen aktueller Anlässe sind wichtige Bestandteile des Unterrichts
+- – Schwerpunktsetzungen aufgrund lokaler Gegebenheiten und infolge der Interessen und Fähigkeiten der Schülerinnen und Schüler sowie der Lehrerinnen und Lehrer sind möglich
+**Bildungs- und Lehraufgabe, Lehrstoff:**
+**Kompetenzmodell**
+Die drei für den Unterrichtsgegenstand Technisches Werken relevanten Kompetenzbereiche setzen sich zusammen aus Werkpraxis, Reflexion sowie Dokumentation und Präsentation. Die Kompetenzen und Teilkompetenzen der fünften Klasse benennen die Basiskompetenzen, welche in den aufsteigenden Klassen vertieft und verdichtet werden. Die angeführten exemplarischen Inhalte dienen als Beispiele zur Erarbeitung der fachlichen Teilkompetenzen. Die Kompetenzen werden zwischen Werkpraxis und Reflexion verschränkt entwickelt.
+Aufbauend auf die Unterstufe sind die drei Inhaltsbereiche „Gebaute Umwelt“, „Produktgestaltung/Design“ und „Technik“ im gleichen Ausmaß auch an der Oberstufe umzusetzen. In der 6. Klasse steht der Prozess des Problemlösens im Vordergrund.
+**5. Klasse (1. und 2. Semester)**
+**Werkpraxis**
+- – Problemstellungen erkennen, formulieren und lösen
+- – Werkstücke/Arbeitsaufträge praktisch umsetzen
+- – manuelle, serielle oder automatisierte Fertigungsabläufe planen und durchführen
+- – Werkstoffe/Werkzeuge/Technologien kennen und fachgerecht einsetzen
+- – klassische Handwerkstechniken und Konstruktionsprinzipien verstehen und anwenden, mit neuen Technologien und Anwendungsbereichen verknüpfen
+- – die motorischen/manuellen/handwerklichen Fähigkeiten perfektionieren und gezielt einsetzen
+- – Werkzeuge und Maschinen in der praktischen Arbeit sicher handhaben
+- – Aufgaben nach dem Prinzip „Experimentieren, Forschen, Erfinden“ lösen
+- – Raum nach funktionalen, ästhetischen Aspekten und individuellen Bedürfnissen gestalten
+- – den Aufbau technischer Strukturen und Systeme kennen
+- – kinetische Vorgänge experimentell und konstruktiv umsetzen
+- – Zusammenhänge von Form/Funktion und von Konstruktion/Statik wahrnehmen und anwenden
+- – Sicherheit im Umgang mit Maschinen, Materialien und Werkzeugen erwerben
+**Reflexion**
+- – Inhalte von anderen Fachbereichen (zB naturwissenschaftlichen Fächern) zielführend in Planungs-, Konstruktions- oder Fertigungsprozesse einbinden
+- – Probleme durch Anwenden von Lösungsstrategien aus anderem Kontext bewältigen, zB durch das Finden von Analogien
+- – Transfer zwischen Modell und realer Welt herstellen
+- – Verflechtungen von Kultur, Konsumwelt, Technik, Wirtschaft, Ökologie und Gesellschaft erkennen und reflektieren
+- – Fachvokabular im Zusammenhang mit Werkstoffen, Werkzeugen, Technologien und Prozessen verwenden
+- – in Konstruktions-, Planungs- und Entwicklungsvorgängen den Zusammenhang von Auftrag, Entwurf, Planung und Ausführung wahrnehmen und umsetzen
+- – serielle und automatisierte Fertigungsabläufe verstehen und planen
+- – verschiedene Arbeitsformen organisieren
+- – Wohnen und stadtplanerische Aspekte der gebauten Umwelt reflektieren
+- – Gegebenheiten und Entwicklungen der technisch geprägten Umwelt analysieren und bewerten
+**Dokumentation und Präsentation**
+- – Ergebnis und Entwicklung der praktischen Arbeit und der theoretisch-reflektorischen Auseinandersetzung in adäquater Form zusammenstellen und präsentieren
+**Exemplarische Inhalte**
+Gebaute Umwelt
+- – Ideenskizzen, Werk- und Planzeichnungen, räumlich-perspektivische Darstellungsformen, dreidimensionale Funktions- und Verständigungsmodelle, Objekte in verschiedenen Maßstäben
+- – funktionale und ästhetische Aspekte von Raum (Wohnformen und Architektur verschiedener Epochen und Kulturen)
+- – Stadt-, Regionalplanung, Infrastruktur
+Design und Produktentwicklung
+- – Möbel, Leuchtobjekte, Brillen, Geräte
+- – Produktanalyse
+- – praktische, ästhetische und symbolische Funktion
+- – Produktionsaufwand, Wirtschaftlichkeit, Umweltverträglichkeit von Gebrauchsgegenständen
+- – klassisches und zeitgenössisches Design
+- – innovative Produkte und Designlösungen in ihrer soziokulturellen Einbettung
+Technik
+- – funktionelle, räumliche, statische und kinetische Zusammenhänge von technischen Systemen, Bau von Maschinen, Robotern, Elektronik, Elektrotechnik
+- – Unfallverhütung
+Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse (analog/digital: Werkzeichnungen, Messreihen, Versuchsdokumentation), Präsentation von Objekten im Funktionszusammenhang, Werktagebuch, Portfolio, Blog, Video
+**6. Klasse**
+**3. Semester – Kompetenzmodul 3**
+**Werkpraxis**
+- – individuelle Lösungen für vorgegebene Probleme aus den drei Fachbereichen „Gebaute Umwelt“, „Produktgestaltung/Design“ und „Technik“ entwickeln
+- – Probleme wahrnehmen, Ursachen eines Problems erkennen und Lösungswege finden, bewerten und auswählen
+- – Arbeitsabläufe strukturieren
+- – Arbeitsprozesse organisieren (Kommunikation, Auslagerung, Teambildung, Kooperationen)
+- – praktische Hilfsmitte wie Werkzeuge, Materialien und Technologien sinnvoll auswählen
+- – technisch-, technologische bzw. gestalterische Prozesse nachvollziehen und realisieren
+- – Werkstoffe/Werkzeuge/Technologien kennen und fachgerecht einsetzen
+- – klassische Handwerkstechniken und Konstruktionsprinzipien verstehen und anwenden, mit neuen Technologien und Anwendungsbereichen verknüpfen
+- – die motorischen/manuellen/handwerklichen Fähigkeiten perfektionieren und gezielt einsetzen
+- – Sicherheit im Umgang mit Maschinen, Materialien und Werkzeugen erwerben
+**Reflexion**
+- – Inhalte von anderen Fachbereichen (zB naturwissenschaftlichen Fächern) zielführend in Planungs-, Konstruktions- oder Fertigungsprozesse einbinden
+- – vernetzt denken
+- – Ziele formulieren, Ideen entwickeln, Methoden auswählen
+- – Bewertungskriterien kennen und Ergebnisse evaluieren
+- – die eigene und die Arbeiten anderer kritisch reflektieren und bewerten
+- – Kritik annehmen und reflektieren
+- – Probleme analysieren
+- – Teilprobleme gliedern und ordnen
+- – die eigene Arbeit optimieren
+**Dokumentation und Präsentation**
+- – Ergebnis und Entwicklung der praktischen Arbeit und der theoretisch-reflektorischen Auseinandersetzung in adäquater Form zusammenstellen und präsentieren
+**Exemplarische Inhalte**
+Gebaute Umwelt
+- – stadtplanerische Aspekte gebauter Umwelt (Stadt-Regionalplanung, Infrastruktur, stadtplanerische Einrichtungen, Straßenbau, öffentlicher Verkehr, Kultur und Kunst, Sport, Bildung, Jugend)
+- – Skizzen, Modelle, Fotomontagen, Raummodelle, Architekturmodelle
+- – funktionale und ästhetische Aspekte von Räumen
+Produktgestaltung/Design
+- – Geräte, Gebrauchsgegenstände, Möbel, Werkzeuge (Aufbewahrungsmöbel, Sitzmöbel, Lampen, Leuchtobjekte)
+- – serielle und automatisierte Fertigungsabläufe
+- – klassische Handwerkstechniken
+Technik
+- – funktionelle, räumliche, statische und kinetische Zusammenhänge (mechanische Spielzeuge, einfache Maschinen, elektronische Spielzeuge, Gebrauchsgegenstände)
+- – mechanische Übertragungssysteme (Licht-, Geräusch,- Klangmaschinen)
+- – Bionik
+Forschungs- und Experimentiermethoden, Unfallverhütung, Designgeschichte, Konstruktionslehre, Ideenfindungsprozesse (Brainstorming, Delphimethode, Analogienbildung, divergierendes Denken), Lehrausgänge in technische Betriebe, Produktanalysen, Museums- und Ausstellungsbesuche
+Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse (analog/digital: Werkzeichnungen, Messreihen, Versuchsdokumentation), Präsentation von Objekten im Funktionszusammenhang Werktagebuch, Portfolio, Blog, Video
+**4. Semester – Kompetenzmodul 4**
+**Werkpraxis**
+- – Werkstoffe/Werkzeuge/Technologien kennen und fachgerecht einsetzen
+- – klassische Handwerkstechniken und Konstruktionsprinzipien verstehen und anwenden, mit neuen Technologien und Anwendungsbereichen verknüpfen
+- – die motorischen/manuellen/handwerklichen Fähigkeiten perfektionieren und gezielt einsetzen
+- – Ursachen eines Problems wahrnehmen
+- – individuelle Lösungen zu selbst gefundenen Problemen aus den drei Fachbereichen entwickeln
+- – die eigene Arbeit optimieren
+- – Sicherheit im Umgang mit Maschinen, Materialien und Werkzeugen erwerben
+**Reflexion**
+- – Problemstellungen analysieren
+- – gliedern und ordnen der Teilprobleme
+- – die eigene und die Arbeiten anderer kritisch reflektieren und bewerten
+- – Kritikpunkte in die Produktoptimierung aufnehmen
+**Dokumentation und Präsentation**
+- – Ergebnisse und Entwicklungen der praktischen Arbeit und der theoretisch-reflektorischen Auseinandersetzung in adäquater Form zusammenstellen, reflektieren und präsentieren
+**Exemplarische Inhalte**
+Persönliche Schwerpunkte der Schülerinnen und Schüler aus den Bereichen Gebaute Umwelt, Produktgestaltung/Design, Technik
+Forschungs- und Experimentiermethoden, Bewertungsmethoden, Konsumverhalten, Produktanalysen, Lehrausgänge in technische Betriebe, Museums und Ausstellungsbesuche
+Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse (analog/digital: Werkzeichnungen, Messreihen, Versuchsdokumentation), Präsentation von Objekten im Funktionszusammenhang, Werktagebuch, Portfolio, Blog, Video
 **TEXTILES WERKEN**
 **Unterstufe**
 Wie Anlage A für das Realgymnasium.
 **Oberstufe**
-**Bildungs- und Lehraufgabe:**
+**Bildungs- und Lehraufgabe (5. bis 6. Klasse):**
 Durch die Auseinandersetzung mit textilen Produkten und textiler Kultur verbindet der Unterricht aus Textilem Werken handlungsorientiertes mit kognitivem Lernen und vermittelt Kompetenzen und Qualifikationen, die auch in anderen Bildungsbereichen genutzt werden können.
 Durch selbsttätiges, erforschendes und problemlösendes Arbeiten der Schülerinnen und Schüler, durch Erweiterung und Differenzierung der individuellen Wahrnehmungsfähigkeit, durch Einbeziehung der emotionalen Dimension in Lernprozesse trägt Textiles Werken zur Steigerung der Innovationsbereitschaft sowie zur Lern- und Studierfähigkeit bei.
-Damit leistet der Unterrichtsgegenstand Textiles Werken einen wesentlichen Beitrag zur Allgemeinbildung, zur Persönlichkeitsfindung und Berufsvorbereitung sowie lebensbegleitend auch zu sinnvoller Freizeitgestaltung.
-Die Schülerinnen und Schüler sollen
-- – an Hand von Werken aus Vergangenheit und Gegenwart erkennen, dass Textiles ein wesentlicher Teil der Gesamtkultur ist (interkulturelle Bildung)
-- – durch praktische und theoretische Auseinandersetzung textile Werke ästhetisch erleben können
-- – Einblicke in das vielfältige Zusammenwirken von textilen Materialien gewinnen, insbesondere durch Kombination von Techniken, Verfahren und Gestaltungsweisen
-- – spezifische Eigenschaften wie Farbe und Textur an ausgewählten Materialien im Zusammenhang mit ihrer Anwendung und Verarbeitung, auch im Hinblick auf Funktion und Formgebung, einsetzen können
-- – Einblicke in die Probleme und Möglichkeiten der Herstellung textiler Produkte gewinnen (Einzel-, Serien -und Massenproduktion), zu verantwortungsbewusstem Konsumverhalten, kritischer Auseinandersetzung mit der Alltagskultur sowie der Gestaltung ihrer persönlichen und auch beruflichen Umwelt fähig werden
-- – Probleme der Produktgestaltung erkennen und in Entwurfs-, Planungs- und Arbeitsprozessen Wege zu ihrer Lösung finden
-- – das räumliche Vorstellungsvermögen durch Werkzeichnungen, Schnitt und Entwurf trainieren
-- – Arbeitsmittel wie Werkzeuge und Gerät, Materialien und Arbeitsverfahren fachgerecht und ökonomisch einsetzen können und so die zur Herstellung textiler Produkte nötigen Kenntnisse und Fertigkeiten festigen
-**Beitrag zu den Aufgabenbereichen der Schule, Beiträge zu den Bildungsbereichen:**
+Damit leistet der Unterrichtsgegenstand Textiles Werken einen wesentlichen Beitrag zur Allgemeinbildung, Persönlichkeitsfindung und Berufsvorbereitung.
+Die praktische und theoretische Auseinandersetzung mit textilen Produkten und Bildungsinhalten soll:
+- – an Hand von Werken aus Vergangenheit und Gegenwart vermitteln, dass Textiles ein wesentlicher Teil der Gesamtkultur ist (interkulturelle Bildung)
+- – durch praktische und theoretische Auseinandersetzung textile Werke ästhetisch erlebbar machen
+- – Einblicke in das vielfältige Zusammenwirken von textilen Materialien geben, insbesondere durch Kombination von Techniken, Verfahren und Gestaltungsweisen
+- – spezifische Eigenschaften wie Farbe und Textur an ausgewählten Materialien im Zusammenhang mit ihrer Anwendung und Verarbeitung, auch im Hinblick auf Funktion und Formgebung benennen
+- – Einblicke in die Probleme und Möglichkeiten der Herstellung textiler Produkte ermöglichen (Einzel-, Serien- und Massenproduktion)
+- – zu verantwortungsbewusstem Konsumverhalten, kritischer Auseinandersetzung mit der Alltagskultur sowie der Gestaltung ihrer persönlichen und auch beruflichen Umwelt befähigen
+- – Probleme der Produktgestaltung vermitteln und in Entwurfs-, Planungs- und Arbeitsprozessen Wege zu ihrer Lösung aufzeigen
+- – das räumliche Vorstellungsvermögen durch Werkzeichnungen, Schnitt und Entwurf entwickeln
+- – lehren, Arbeitsmittel wie Werkzeuge und Gerät, Materialien und Arbeitsverfahren fachgerecht und ökonomisch einzusetzen und so die zur Herstellung textiler Produkte nötigen Kenntnisse und Fertigkeiten festigen
+**Beitrag zu den Aufgabenbereichen der Schule, Beiträge zu den Bildungsbereichen**
 Die im Lehrplan der Unterstufe definierten Beiträge sind altersadäquat weiter zu entwickeln und zu vertiefen.
-**Didaktische Grundsätze:**
-Die Intentionen des Lehrplanes der Unterstufe sind als Grundlage für die Unterrichtstätigkeit an der Oberstufe heran zu ziehen. Bei der Vertiefung und Festigung der Lehrstoffinhalte ist der exemplarischen Konfrontation gegenüber einer überblicksmäßigen Gewichtung der Vorzug zu geben.
-Den individuellen Eingangsvoraussetzungen der Schülerinnen und Schüler ist durch weitgehende Flexibilität in der Unterrichtsführung Rechnung zu tragen. Weiters ist durch flexible und projektorientierte sowie fächerübergreifende Unterrichtsgestaltung die Selbstkompetenz und die Teamfähigkeit der Schülerinnen und Schüler zu fördern. Im Sinne einer Erweiterung der Sprachkompetenz sind die rhetorischen Fähigkeiten unter Berücksichtigung der Fachterminologie im Unterricht zu schulen.
-Die besonderen Anforderungen an den Organisationsrahmen der Lernprozesse legt die Doppelstunde als minimale Zeiteinheit des Unterrichtsgeschehens nahe.
-Themen, die aktuelle Anlässe aufgreifen, sind wegen ihres hohen Motivationscharakters in den Unterricht einzubeziehen.
-Die theoretische Auseinandersetzung mit ästhetischen, technischen, ökonomischen, ökologischen und kulturhistorischen Aspekten textiler Kultur und Produkten hat die praktische Tätigkeit zu begleiten bzw. von dieser auszugehen.
-Durch die Beschäftigung mit textiler Kultur als wesentlichem Teil der Gesamtkultur ist die interkulturelle Bildung zu fördern.
-Die Begegnung mit Originalen ist jeder Darbietung von Reproduktionen vorzuziehen.
-Die Unterrichtsarbeit ergänzende Schulveranstaltungen, speziell der Besuch handwerklicher und industrieller Produktionsstätten, richten sich nach örtlichen Gegebenheiten und aktuellen Anlässen.
-Interdisziplinäre Erfahrungen und Kenntnisse sind über das Einbeziehen von außerschulischen Expertinnen und Experten sowie Institutionen zugänglich zu machen.
-Die Schülerinnen und Schüler sind anzuleiten, sich mit einschlägiger Fachliteratur und dem Angebot von Museen, Ausstellungen usw. selbstständig auseinander zu setzen. Apparative Medien, Arbeitshilfen und neue Technologien sind sinnvoll einzusetzen.
-Zur Sicherung des Unterrichtsertrages sind die Ergebnisse der praktischen Arbeiten als auch deren theoretisch-reflektorische Aufarbeitung in Form einer repräsentativen Werkdokumentation zur anschaulichen und informativen Darstellung der Werkstücke vorzusehen. Die öffentliche Präsentation textiler Produkte ist zu unterstützen.
-**Lehrstoff:**
-**5. und 6. Klasse:**
-Die Aufgaben- und Themenstellungen aus dem Lehrplan der Unterstufe sind altersadäquat weiter zu entwickeln und zu vertiefen. Dafür stehen folgende Bereiche zur Verfügung:
-- – Faser-Faden-Textile Flächen bzw. Textiltechnologie
-- – Design bzw. Gestaltungstechniken
-- – Kultur bzw. Textilgeschichte
-- – Kleidung, Mode und Bekleidungsphysiologie
-- – Wohnen, Wohnerziehung, Wohnobjekte, Raumgestaltungen und Raumobjekte
+**Didaktische Grundsätze (5. bis 6. Klasse):**
+- – Die Intentionen des Lehrplanes der Unterstufe sind als Grundlage für die Unterrichtstätigkeit an der Oberstufe heran zu ziehen. Bei der Vertiefung und Festigung der Lehrstoffinhalte ist der exemplarischen Konfrontation gegenüber einer überblicksmäßigen Gewichtung der Vorzug zu geben.
+- – Den individuellen Eingangsvoraussetzungen der Schülerinnen und Schüler ist durch weitgehende Flexibilität in der Unterrichtsführung Rechnung zu tragen. Durch flexible und projektorientierte sowie fächerübergreifende Unterrichtsgestaltung sind die Selbstkompetenz und die Teamfähigkeit der Schülerinnen und Schüler zu fördern. Im Sinne einer Erweiterung der Sprachkompetenz sind die rhetorischen Fähigkeiten unter Berücksichtigung der Fachterminologie im Unterricht zu schulen.
+- – Die besonderen Anforderungen an den Organisationsrahmen der Lernprozesse legt die Doppelstunde als minimale Zeiteinheit des Unterrichtsgeschehens nahe.
+- – Themen, die aktuelle Anlässe aufgreifen, sind wegen ihres hohen Motivationscharakters in den Unterricht einzubeziehen.
+- – Die theoretische Auseinandersetzung mit ästhetischen, technischen, ökonomischen, ökologischen und kulturhistorischen Aspekten textiler Kultur und Produkten hat die praktische Tätigkeit zu begleiten bzw. von dieser auszugehen.
+- – Durch die Beschäftigung mit textiler Kultur als wesentlichem Teil der Gesamtkultur ist die interkulturelle Bildung zu fördern.
+- – Die Begegnung mit Originalen ist der Arbeit mit Reproduktionen vorzuziehen.
+- – Die Unterrichtsarbeit ergänzende Schulveranstaltungen, speziell der Besuch handwerklicher und industrieller Produktionsstätten, richten sich nach örtlichen Gegebenheiten und aktuellen Anlässen.
+- – Interdisziplinäre Erfahrungen und Kenntnisse sind über das Einbeziehen von außerschulischen Expertinnen und Experten sowie Institutionen zugänglich zu machen.
+- – Die Schülerinnen und Schüler sind anzuleiten, sich mit einschlägiger Fachliteratur und dem Angebot von Museen, Ausstellungen usw. selbstständig auseinander zu setzen. Apparative Medien, Arbeitshilfen und neue Technologien sind sinnvoll einzusetzen.
+- – Zur Sicherung des Unterrichtsertrages sind die Ergebnisse der praktischen Arbeiten als auch deren theoretisch-reflektorische Aufarbeitung in Form einer repräsentativen Werkdokumentation zur anschaulichen und informativen Darstellung der Werkstücke vorzusehen. Die öffentliche Präsentation textiler Produkte ist zu unterstützen.
+**Bildungs- und Lehraufgabe, Lehrstoff:**
+**Kompetenzmodell**
+Die drei für den Unterrichtsgegenstand Textiles Werken relevanten Kompetenzbereiche setzen sich zusammen aus Werkpraxis, Reflexion sowie Dokumentation und Präsentation. Die Kompetenzen und Teilkompetenzen der fünften Klasse benennen die Basiskompetenzen, welche in der aufsteigenden Klasse vertieft und verdichtet werden. Die angeführten exemplarischen Inhalte dienen als Beispiele zur Erarbeitung der fachlichen Teilkompetenzen.
+Aufbauend auf die Unterstufe sind vom Inhalt her die Fachbereiche „Kleidung/Mode/Bekleidungspsychologie“, „Wohnen/Raumgestaltung“, „Kultur/Textilgeschichte“ und „Produktgestaltung/Design“ in der Oberstufe umzusetzen, wobei in vorgegebenen Problemfeldern individuelle Fragestellungen gefunden und diese in eigenständigen Gestaltungsprozessen selbstorganisiert umgesetzt werden.
+In der 6. Klasse stehen der Prozess des Lösens von individuellen Fragestellungen und die selbstständige Umsetzung eigener Gestaltungsprozesse im Mittelpunkt.
+**5. Klasse (1. und 2. Semester)**
+**Werkpraxis**
+- – Kenntnisse und Fertigkeiten flächengestaltender und flächenbildender Textiltechniken erweitern und festigen
+- – körper- und raumbildende textile Verfahren und Techniken zur Herstellung von dreidimensionalen Produkten anwenden
+- – durch vielfältige Darstellungs- und Gestaltungsweisen die Wahrnehmungs- und Erlebnisfähigkeit im visuellen und haptischen Bereich erproben
+- – das Vorstellungsvermögen steigern und eine entsprechende persönlich differenzierte Ausdrucksweise entwickeln
+- – Arbeitsmittel und Arbeitsverfahren fachgerecht, ökologisch und ökonomisch einsetzen
+**Reflexion**
+- – die Bedeutung des Textilen als einen wesentlichen Teil der Gesamtkultur erkennen
+- – Erscheinungsformen und Wirkung von Kleidung, Mode und Wohnumfeld im gesellschaftlichen und historischen Kontext erkennen und reflektieren
+- – politische, ökonomische und ökologische Aspekte der Textilwirtschaft verstehen und bewerten
+- – spezifische Eigenschaften von textilen Materialien erkennen und sie in Zusammenhang mit ihrer Anwendung und Verarbeitung hinsichtlich Funktion und Formgebung setzen
+**Dokumentation und Präsentation**
+- – textiles Arbeiten und Gestalten als Grundlage für Präsentation und Dokumentation verwenden
+- – Präsentation und Dokumentation als Möglichkeiten der Kommunikation nutzen
+- – persönliche Leistungen und Entwicklungen adäquat dokumentieren
+**Exemplarische Inhalte**
+Kleidung, Mode, Wohnen, Raum- und Produktgestaltung, textile Verfahren und Techniken, auch mit nichttextilen Materialien, Entwurf und Schnitttechnik, Massen- und Serienproduktion, Redesign und Upcycling
+Kultur- bzw. Textilgeschichte, Kleidung, Mode und Bekleidungsphysiologie, Konsumverhalten, Museums- und Ausstellungsbesuche
+Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse (analog/digital: Werktagebuch, Portfolio, Blog), Gestaltung von Ausstellungen, Präsentation von Objekten im Funktionszusammenhang (Mode, Schmuck, Raum)
+**6. Klasse**
+**3. Semester – Kompetenzmodul 3**
+**Werkpraxis**
+- – Frage- und Problemstellungen eigenständig beantworten und lösen
+- – Aufgaben zur Produktgestaltung analysieren und selbstständig in Entwurfs-, Planungs- und Arbeitsprozessen umsetzen
+- – die Kombinationsmöglichkeiten verschiedener Materialien, Techniken und Verfahren zur Gestaltung nützen
+- – individuelle Arbeitsprozesse und Gestaltungsaufgaben eigenständig lösen
+- – Arbeitsmittel und Arbeitsverfahren fachgerecht, ökologisch und ökonomisch einsetzen
+- – Kenntnisse und Fertigkeiten körperbildender Textiltechniken erweitern
+- – körper- und raumbildende textile Verfahren und Techniken zur Herstellung von dreidimensionalen Produkten oder Objekten individuell anwenden
+**Reflexion**
+- – Bedeutung des Textilen als einen wesentlichen Teil der Gesamtkultur erkennen
+- – Probleme der Produktgestaltung aus den drei Fachbereichen „Kleidung/Mode/Bekleidungspsychologie“, „Wohnen/Raumgestaltung“ und „Produktgestaltung/Design“ erkennen und deren kunsthistorische und kulturpolitische Zusammenhänge kennen und bewerten
+- – ökonomische und ökologische Aspekte von Materialien und Prozessen analysieren und in andere Bildungsbereiche transferieren
+**Dokumentation und Präsentation**
+- – individuelle Ergebnisse und Entwicklungen der praktischen Arbeit und theoretisch-reflektorischen Auseinandersetzung in adäquater Form gestalten und präsentieren
+**Exemplarische Inhalte**
+Körperbildende Verfahren und dreidimensionale Formen, Schmuck- und Objektdesign, Rauminstallation, flächenbildende und flächengestaltende Textiltechniken
+Kleidung und Mode, Architektur und Raum, Konsumverhalten und Verbraucherinnen- und Verbraucherbildung, Museums- und Ausstellungsbesuche, Analyse von Zeitschriften und Werbung, Recherche, Kultur- bzw. Textilgeschichte
+Weiterführende Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse (analog/digital: Werktagebuch, Portfolio), Blog, Webdesign, Video, Gestaltung von Ausstellungskonzepten und Ausstellungen, Präsentation von Objekten im Funktionszusammenhang
+**4. Semester – Kompetenzmodul 4**
+**Werkpraxis**
+- – in vorgegebenen Problemfeldern individuelle Fragestellungen finden und diese in eigenständigen Gestaltungsprozessen selbstorganisiert umsetzen
+- – erreichte Kompetenzen, die selbstständiges Problemlösen ermöglichen, weiter entwickeln und anwenden
+- – Material, Verfahren, experimentelle Vorgangsweisen und Gestaltungsmittel einsetzen
+- – umfangreiche individuelle Arbeitsprozesse eigenständig planen und durchführen
+- – in der Auseinandersetzung mit Objekten und Kunstwerken Anregungen für die eigene gestalterische Arbeit finden
+- – das Vorstellungsvermögen steigern und eine entsprechende persönlich differenzierte Ausdrucksweise entwickeln
+- – Arbeitsmittel und Arbeitsverfahren fachgerecht, ökologisch und ökonomisch einsetzen
+**Reflexion**
+- – Bedeutung und Ausdruck des Textilen als einen wesentlichen Teil von Kunst und Kultur erkennen
+- – sich mit der eigenen Arbeit kritisch auseinandersetzen und diese mit dem erworbenen Wissen aus unterschiedlichen Bereichen vernetzen und in größere Zusammenhänge stellen
+**Dokumentation und Präsentation**
+- – persönliche Leistungen und Entwicklungen fachgerecht dokumentieren
+- – Medien der Informations- und Kommunikationstechnologie fachadäquat und zielorientiert anwenden
+- – Denk- und Gestaltungsprozesse adäquat visualisieren und dokumentieren
+**Exemplarische Inhalte**
+Praktische Aufgabenstellungen aus dem Bereich Textilkunst, Architektur und Raum, Produktgestaltung und Design, fächerübergreifende Projekte
+Kultur- bzw. Textilgeschichte, Architektur und Raum, Kleidung und Kostüm, Museums- und Ausstellungsbesuche, Alltagskultur
+Weiterführende Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse (analog/digital): Werktagebuch, Portfolio, Blog, Webdesign, Video, Gestaltung von Ausstellungskonzepten und Ausstellungen, Präsentation von Objekten im Funktionszusammenhang, Installation, Performance
 **BEWEGUNG UND SPORT**
 Wie Anlage A, mit folgenden Änderungen:
 Im Abschnitt „Bildungs- und Lehraufgabe“ ist mit Wirksamkeit für die Unterstufe anzufügen: „Die rhythmische und gymnastische Erziehung ist besonders zu berücksichtigen.“
 Die Stundensumme in der Unterstufe ist niedriger als in Anlage A. Die Lehrerinnen und Lehrer haben dies bei der Planung des Unterrichtes durch die jeweilige zeitliche Gewichtung und konkrete Umsetzung der Vorgaben zu berücksichtigen.
 **b. Wahlpflichtgegenstände**
 **BILDNERISCHES GESTALTEN UND WERKERZIEHUNG**
-**Bildungs- und Lehraufgabe:**
+**Bildungs- und Lehraufgabe (für alle Klassen):**
 Das Ziel des Wahlpflicht-Unterrichts ist, den Schülerinnen und Schülern gemäß ihrer Interessen eine Erweiterung bzw. Vertiefung ihres Bildungshorizontes zu bieten.
-**Didaktische Grundsätze:**
-Didaktische Hinweise sind dem Abschnitt „Stärken von Selbsttätigkeit und Eigenverantwortung“ des zweiten Teiles zu entnehmen.
-Die im Pflichtgegenstand vorgesehenen didaktischen Grundsätze sind im besonderen Maße anzuwenden, vor allem die Ausführungen zum handlungsorientierten Unterricht.
-Der Unterricht im Wahlpflichtgegenstand hat darüber hinaus den besonders interessierten und begabten Schülerinnen und Schülern Lern- und Arbeitsfelder zu erschließen, die zusätzliche Fachinhalte bieten und künstlerische Kompetenzen entwickeln. Weiters sind die Schülerinnen und Schüler anzuregen, eigene Schwerpunkte und Fragestellungen in den Unterricht einzubringen und sich damit auseinander zu setzen.
-**Lehrstoff:**
-Wie Lehrplan des Pflichtgegenstandes Bildnerisches Gestalten und Werkerziehung. Darüber hinaus:
-- – praktische Arbeiten aus den drei Fachbereichen des Pflichtgegenstandes (Anlage B)
+**Didaktische Grundsätze (für alle Klassen):**
+Die im Pflichtgegenstand vorgesehenen didaktischen Grundsätze sind in besonderem Maße anzuwenden, vor allem die Ausführungen zum handlungsorientierten Unterricht.
+Der Unterricht im Wahlpflichtgegenstand hat darüber hinaus den besonders interessierten und begabten Schülerinnen und Schülern Lern- und Arbeitsfelder zu erschließen, die zusätzliche Fachinhalte bieten und künstlerische Kompetenzen entwickeln. Darüber hinaus sind die Schülerinnen und Schüler anzuregen, eigene Schwerpunkte und Fragestellungen in den Unterricht einzubringen und sich damit auseinander zu setzen.
+**Bildungs- und Lehraufgabe, Lehrstoff:**
+Wie im Lehrplan des Pflichtgegenstandes des betreffenden Semesters der besuchten Schulstufe
+Darüber hinaus sind folgende Schwerpunktsetzungen aus den drei relevanten Kompetenzbereichen vorzunehmen:
+Bildnerische/Textile/Technische Praxis
+- – die Auseinandersetzung mit selbst gewählten Themen und Techniken aus unterschiedlichsten Fachbereichen erweitern und vertiefen
+- – individuelle Interessen, Fähigkeiten und Fertigkeiten weiterentwickeln,
 - – Reflexion unter besonderer Berücksichtigung österreichischer Kunstwerke und Künstlerpersönlichkeiten
+Reflexion
+- – fachliche Inhalte exemplarisch selbstständig erschließen
+- – theoretische Inhalte in den Zusammenhang mit der individuellen bildnerisch-gestaltenden Praxis setzen
+Dokumentation und Präsentation
+- – Ergebnisse der praktischen Arbeit und der theoretisch-reflektorischen Auseinandersetzung in exemplarischer Form zusammenstellen
+- – Persönliche Leistungen und Entwicklungen adäquat dokumentieren
+**Exemplarische Inhalte**
+Projektarbeiten zu bildnerischen, technischen oder textilen Themenbereichen, experimentelles Arbeiten mit unterschiedlichen Materialien, freies künstlerisches Schaffen, Performanceformen
+Einrichtungen und Medien der Kunstvermittlung, Museen, Sammlungen, Ausstellungen, Kunstmessen, Ateliers, Medien, Fachliteratur
+Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse: Mappe, Bildersammlung, Werktagebuch, Portfolio, Blog, Webdesign, Ausstellungen in der Schule oder in öffentlichen Bereichen
 **B. VERBINDLICHE ÜBUNGEN**
-Siehe Anlage A.
+Wie Anlage A.
 **C. FREIGEGENSTÄNDE**
 Wie Anlage A.
 **D. UNVERBINDLICHE ÜBUNGEN**
 Wie Anlage A ohne Darstellendes Spiel.
 
 ## Anl. 1/m2
-<!-- {"label":"Anl. 1/m2","id":"NOR40172523","since":"2015-09-01","amended_by":"BGBl. II Nr. 175/2015"} -->
+<!-- {"label":"Anl. 1/m2","id":"NOR40186537","since":"2017-09-01","amended_by":"BGBl. II Nr. 219/2016"} -->
 
 **Anlage A/m2**
 **LEHRPLAN DES REALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG**
@@ -5883,8 +6439,8 @@ Wie Anlage A.
 | Biologie und Umweltkunde | 7-12 | III |
 | Chemie | 2-4 | (III) |
 | Physik | 5-9 | (III) |
-| Musikerziehung Instrumentalunterricht Bildnerische Erziehung | 3/2 2/– 2/5 | 3/2 2/– 2/5 | 4/2 2/– 2/6 | 4/2 2/– 2/6 | /Dokumente/Bundesnormen/NOR40172523/image001.png | 30 3) | (IVa) IV (IVa) |
-| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40172523/image002.png | 7-12 | IV |
+| Musikerziehung Instrumentalunterricht Bildnerische Erziehung | 3/2 2/– 2/5 | 3/2 2/– 2/5 | 4/2 2/– 2/6 | 4/2 2/– 2/6 | /Dokumente/Bundesnormen/NOR40186537/image001.png | 30 3) | (IVa) IV (IVa) |
+| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40186537/image002.png | 7-12 | IV |
 | Bewegung und Sport | 12-16 | (IVa) |
 | Verbindliche Übungen | Klassen und Wochenstunden | Summe 1) | Lehrverpflich-tungsgruppe 1a) |
 | 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. | Unterstufe |
@@ -5914,8 +6470,8 @@ Wie Anlage A.
 | Biologie und Umweltkunde | 2 | 2 | 1 | 2 | 7 | III |
 | Chemie | – | – | – | 2 | 2 | (III) |
 | Physik | – | 1 | 2 | 2 | 5 | (III) |
-| Musikerziehung Instrumentalunterricht Bildnerische Erziehung | 3/2 2/– 2/5 | 3/2 2/– 2/5 | 4/2 2/– 2/6 | 4/2 2/– 2/6 | /Dokumente/Bundesnormen/NOR40172523/image001.png | 30 2) | (IVa) IV (IVa) |
-| Technisches Werken 3) Textiles Werken 3) | /Dokumente/Bundesnormen/NOR40172523/image003.png | 2 | 2 | 2 | 2 | 8 | IV |
+| Musikerziehung Instrumentalunterricht Bildnerische Erziehung | 3/2 2/– 2/5 | 3/2 2/– 2/5 | 4/2 2/– 2/6 | 4/2 2/– 2/6 | /Dokumente/Bundesnormen/NOR40186537/image001.png | 30 2) | (IVa) IV (IVa) |
+| Technisches Werken 3) Textiles Werken 3) | /Dokumente/Bundesnormen/NOR40186537/image003.png | 2 | 2 | 2 | 2 | 8 | IV |
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 | Verbindliche Übung |
 | Berufsorientierung | x 4) | x 4) | III 5) |
@@ -5945,11 +6501,11 @@ Wie Anlage A.
 | Psychologie und Philosophie | – | – | 2 | 2 | 4 | III |
 | Informatik | 2 | – | – | – | 2 | II |
 | Musikerziehung *) | 4/2 | 4/2 | 5/5/2/- | 4/4/2/– | (IVa) 2) |
-| Instrumentalunterricht | 2/- | 2/- | 2/-/-/- | 2/-/-/- | 29 1) | IV |
+| Instrumentalmusik und Gesang | 2/- | 2/- | 2/-/-/- | 2/-/-/- | 29 1) | IV |
 | Bildnerische Erziehung | 2/6 | 2/6 | -/2/5/7 | -/2/4/6 | (IVa) 2) |
 | Bewegung und Sport | 2 | 2 | 2 | 2 | 8 | (IVa) |
 | Summe der Pflichtgegenstände | 31 | 31 | 33 | 34 | 129 |
-| /Dokumente/Bundesnormen/NOR40172523/image004.png |
+| /Dokumente/Bundesnormen/NOR40186537/image004.png |
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 | Gesamtwochenstundenzahl aa) + bb) | 135 |
 ___________________
@@ -5958,7 +6514,7 @@ ___________________
 2) In der Schwerpunktform 7. und 8. Klasse jedoch (IV b).
 **bb) Wahlpflichtgegenstände**
 Nach dem Wahlpflichtgegenstand gemäß sublit. bb) „Musikerziehung” ist folgende Zeile einzufügen:
-| „Instrumentalunterricht 7) | – | (2) | (2) | 2 | 4/2 | IV“ |
+| „Instrumentalmusik und Gesang 7) | – | (2) | (2) | 2 | 4/2 | IV“ |
 Nach Fußnote 6) ist folgende Fußnote 7) anzufügen:
 7) Sofern vom Schüler als Pflichtgegenstand besucht.
 **b) FREIGEGENSTÄNDE**
@@ -5983,31 +6539,57 @@ Wie Lehrplan des Gymnasiums, Anlage A.
 Wie Lehrplan des Gymnasiums, Anlage A.
 **MUSIKERZIEHUNG**
 Wie Lehrplan des Gymnasiums unter besonderer Berücksichtigung der musischen Ausbildung, Anlage A/m1.
-**INSTRUMENTALUNTERRICHT**
-**(Instrumente: Klavier, ergänzend: Keyboard, Orgel, Akkordeon, Gitarre; E-Gitarre, E-Bass, Blockflöte, Querflöte, Oboe, Klarinette, Saxophon, Fagott, Horn, Trompete, Flügelhorn, Posaune, Euphonium, Tuba, Schlagzeug, Violine, Viola, Violoncello, Kontrabass, Harfe, Volksharfe, Akkordeon, diatonische Harmonika, Zither, Hackbrett, Tamburizza, Vokalunterricht)**
-**Unter- und Oberstufe**
-**Bildungs- und Lehraufgabe:**
-Das Angebot im Instrumentalunterricht richtet sich nach den Schwerpunktsetzungen der jeweiligen Schule.
-Der Instrumentalunterricht bzw. Vokalunterricht soll sowohl unter fachspezifischen als auch unter fächerübergreifenden Aspekten zu musikalischer Erlebnisfähigkeit führen und Fertigkeiten, Fähigkeiten und Kenntnisse vermitteln. Instrumentales und vokales Musizieren soll als Faktor individueller Lebensgestaltung sowie als Möglichkeit für die Berufswahl erkannt werden.
-Innerhalb dieser Aufgaben sind folgende Lehrziele zu berücksichtigen:
-- – Prozess- und zielorientierter Erwerb instrumentaltechnischer Fertigkeiten in Verbindung mit musikalischer Ausdrucksfähigkeit auf Grundlage der individuellen Voraussetzungen der Schülerinnen und Schüler
-- – Aneignung und Anwendung musikkundlicher Kenntnisse in ständiger Verbindung mit Musikerziehung
-- – bewusster und reflektierender Umgang mit Musik
-- – kreativer und improvisatorischer Einsatz des Instruments bzw. der Stimme
-- – Einblick in die vielfältigen Möglichkeiten des praktischen Musizierens in verschiedenen Stilen und Besetzungen
-- – Fähigkeit zu musikspezifischer Teamarbeit
-- – über die Schule hinausgehende aktive Teilnahme am regionalen Musikleben
-**Beiträge zu den Bildungsbereichen:**
-Wie im Pflichtgegenstand Musikerziehung (Anlage A).
-**Didaktische Grundsätze:**
-Die technisch -musikalischen Anforderungen für die einzelnen Instrumente sind den Voraussetzungen der Schülerinnen und Schüler entsprechend in einzelnen Leistungsstufen und Literatur-Schwierigkeitsgraden zu definieren.
-Im Instrumentalunterricht bzw. Vokalunterricht ist die individuelle Förderung der Schülerinnen und Schüler besonders zu beachten. Die Schülerinnen und Schüler einer Leistungsstufe sind nach Möglichkeit in einer Gruppe zusammenzufassen; dies ist auch schulstufenübergreifend möglich.
-Auf den Lehrstoff des Pflichtgegenstandes Musikerziehung ist praktisch Bezug zu nehmen.
-Spielerische und kreative Elemente sind einzubringen. Bewegung, rhythmische Übungen und Singen (im Vokalunterricht ein Instrument) sind als Lernhilfen einzusetzen. Neue Medien sind in ihren vielfältigen Möglichkeiten zu nutzen.
-Übetechniken zum eigenständigen Erarbeiten von Literatur sind zu vermitteln. Gemeinsames Musizieren, auch in gemischten Besetzungen, ist im Unterricht umzusetzen. Die Literatur ist so zu wählen, dass sie fordert, aber nicht überfordert. Auf musikalische Genauigkeit in Verbindung mit künstlerischem Ausdruck und stilistischem Verständnis ist besonderer Wert zu legen.
-Interne und öffentliche Auftrittsmöglichkeiten fördern das Selbstbewusstein und die Präsentationskompetenz. Begegnungen mit Kunstschaffenden und die Zusammenarbeit mit Kulturinstitutionen sind wahrzunehmen. Schulveranstaltungen wie insbesondere Konzertbesuche, Exkursionen und Musik-Projektwochen oder -tage ergänzen die Unterrichtsarbeit.
-**Lehrstoff:**
-**1. bis 8. Klasse:**
+**INSTRUMENTALMUSIK UND GESANG**
+**(Klavier, Keyboard, Orgel, Akkordeon, Gitarre, E-Gitarre, E-Bass, Blockflöte, Querflöte, Oboe, Klarinette, Saxophon, Fagott, Horn, Trompete, Flügelhorn, Posaune, Euphonium, Tuba, Schlagzeug, Violine, Viola, Violoncello, Kontrabass, Harfe, Volksharfe, diatonische Harmonika, Zither, Hackbrett, Tamburizza, Gesang)**
+**Bildungs- und Lehraufgabe (1. bis 8. Klasse):**
+Musizieren ist Teil individueller Lebensgestaltung und ermöglicht vielfältige soziale sowie persönliche musikalische Erfahrungen. Die Vermittlung von Freude und Begeisterung für das Musizieren, die künstlerische Auseinandersetzung mit Musik und gegenseitige Wertschätzung sind essentiell für den Instrumental-/Gesangsunterricht.
+Der Gegenstand Instrumentalmusik und Gesang ist geprägt durch die Situation, dass Schülerinnen und Schüler mit unterschiedlichen Niveaus beginnen. Die Bandbreite kann von der Anfängerin/vom Anfänger bis zur fortgeschrittenen Instrumental- oder Gesangsschülerin/zum fortgeschrittenen Instrumental- oder Gesangsschüler reichen.
+Wesentliche Ziele des Instrumental-/Gesangsunterrichts sind Erwerb und Festigung von Kompetenzen in den Bereichen Hören und Erfassen, Erwerben instrumentaler/sängerischer Fertigkeiten, Interpretieren und Gestalten, Wissen und Reflektieren. Diese werden anhand der von der Lehrkraft ausgewählten und festgelegten Inhalte des thematischen Schwerpunkts des jeweiligen Semesters bzw. der 5. Klasse erreicht. Mögliche Inhalte sind in den thematischen Schwerpunkten exemplarisch angeführt.
+**Beiträge zu den Bildungsbereichen**
+Mensch und Gesellschaft
+Der Instrumental-/Gesangsunterricht soll das Erkennen der vielfältigen Aspekte von Musik in den unterschiedlichsten Lebensbereichen ermöglichen. Er soll Einblick in die Bereiche öffentliches Kulturleben, Musik als Wirtschaftsfaktor, Berufswelt Musik, Jugendkultur, Freizeit, Konsum und Unterhaltung sowie neue Medien vermitteln. Dadurch soll ein wesentlicher Beitrag zur Entwicklung eines Kulturverständnisses geleistet werden, das von Toleranz und Kritikfähigkeit geprägt ist.
+Natur und Technik
+Im Instrumental-/Gesangsunterricht soll das Verständnis für akustische Phänomene, Klang und Funktionsweise von Instrumenten/Stimme sowie neue Medien gefördert werden.
+Gesundheit und Bewegung
+Die Schülerinnen und Schüler sollen Musik als persönliche Bereicherung erfahren. Die Beschäftigung mit Musik trägt zu einer Steigerung kognitiver Fähigkeiten bei und fördert die psychische Gesundheit. Die Anwendung stimmtechnischer Grundlagen im Gesangsunterricht sowie bewusstes Hörverhalten tragen zu einer gesunden Lebensführung bei.
+Kreativität und Gestaltung
+Das Musizieren soll die Entwicklung von Fantasie und Kreativität sowie die Entwicklung eines Bewusstseins für künstlerisches Gestalten fördern. Die dabei gewonnenen Erfahrungen aus individueller Leistung und musikalischen Gruppenprozessen sollen den Prozess musikalischer Bildung und Identitätsfindung unterstützen.
+**Didaktische Grundsätze (5. bis 8. Klasse):**
+Ziel eines umfassenden Instrumental-/Gesangsunterrichts ist einerseits der Erwerb instrumentaler/sängerischer Fähigkeiten und Fertigkeiten sowie musikkundlichen Wissens und andererseits die Entwicklung differenzierter musikalischer Ausdrucksfähigkeit in Verbindung mit Reflexionsvermögen, Selbstständigkeit und Kreativität. Das Erlernen eines Instruments/des Singens fördert zudem die Persönlichkeitsentwicklung und stärkt Selbstwert und Identität.
+Selbstdisziplin und Konzentration sind Voraussetzungen für kontinuierliche, erfolgreiche Übetätigkeit und lassen positive Auswirkungen auf Motivation und zielstrebiges Handeln erwarten.
+Interne und öffentliche Auftrittsmöglichkeiten, die Mitwirkung am regionalen Musikleben, Begegnungen mit Kunstschaffenden, die Zusammenarbeit mit Kulturinstitutionen, Konzertbesuche, Exkursionen und Musik-Projektwochen oder -tage bereichern und ergänzen die Unterrichtsarbeit.
+Im Zentrum des Instrumental-/Gesangsunterrichts steht das Musizieren. Wesentlich ist die methodisch-didaktische Ausrichtung des Unterrichts auf die Gruppe. Die kontinuierliche Verknüpfung des Musizierens mit musiktheoretischem Wissen bildet dabei die Grundlage instrumental-/gesangspädagogischer Arbeit. Die individuellen Voraussetzungen der Schülerinnen und Schüler sowie die verschiedenen instrumenten- und gesangsspezifischen Aspekte sind zu berücksichtigen. Neue Medien sind in ihren vielfältigen Möglichkeiten zu nutzen.
+In jedem Semester sind Auftritte, beispielsweise im Rahmen von klasseninternen Vorspielen, Elternabenden, Schulfeiern und Schulkonzerten vorzusehen. Für Beurteilung, Reflexion und Sicherung des Unterrichtsertrages ist eine kontinuierliche schriftliche Dokumentation des Unterrichts, beispielsweise in Form eines Portfolios, eines Lerntagebuchs oder einer Repertoiremappe notwendig.
+**Kompetenzmodell**
+Musizieren als zentrales Handlungsfeld des Instrumental-/Gesangsunterrichts umfasst die vier Kompetenzbereiche:
+- – Hören und Erfassen
+- – Erwerben instrumentaler/sängerischer Fertigkeiten
+- – Interpretieren und Gestalten
+- – Wissen und Reflektieren.
+Die für den Instrumental-/Gesangsunterricht relevanten Kompetenzen werden in Verbindung mit der musizierten Literatur in den Semestern bzw. in der 5. Klasse erarbeitet und ständig weiterentwickelt. Die Semester beinhalten folgende thematische Schwerpunkte:
+- – Instrument/Stimme
+- – Üben
+- – Analyse
+- – Musikgeschichte/Stilkunde
+- – Improvisation/Interpretation
+- – instrumentprägende Komponistinnen und Komponisten und Interpretinnen und Interpreten
+Je einer der thematischen Schwerpunkte wird in jedem Semester bzw. in der 5. Klasse in den Vordergrund gestellt. Neben diesem fließen auch die übrigen Schwerpunkte ständig in die praktische Arbeit mit ein. Das 8. Semester wird zur Erweiterung, Vertiefung und persönlichen Schwerpunktsetzung genutzt.
+**Fachspezifische dynamische Kompetenzen**
+Der Unterricht in Instrumentalmusik und Gesang unterstützt die Entwicklung folgender dynamischer Kompetenzen:
+- – in der Gruppe musizieren
+- – selbstständig, eigenverantwortlich und kontinuierlich üben
+- – Arbeits- und Übeprozesse in der Gruppe mitgestalten
+- – Leitungsfunktionen im Ensemble übernehmen
+- – Präsentationen vorbereiten und moderieren
+- – eigene Stärken einschätzen und konstruktiv in die Gruppe einbringen
+- – Feedback geben und annehmen
+- – Strategien für das eigene Zeitmanagement erstellen
+- – die Gefahr von Hörschäden im Zusammenhang mit Musikausübung und -konsum abschätzen
+- – aktuelle Technologien und Medien nutzen und einsetzen
+- – Emotionen/Gefühle durch das eigene Musizieren vermitteln
+- – sich auf Präsentationen mental und körperlich vorbereiten
+- – sich in Aufführungssituationen adäquat verhalten
+**Lehrstoff (1. bis 4. Klasse):**
 **Allgemeiner Teil**
 - – Erwerb und Erweiterung technischer Fertigkeiten unter Einbeziehung des musikalischen Grundwissens als Grundlage für Solo- und Ensembleliteratur
 - – Tonbildung, Atmung, Haltung, stilgerechte Phrasierung, Artikulation, Dynamik und Agogik; Stilkunde und Aufführungspraxis anhand der musizierten Literatur
@@ -6059,22 +6641,164 @@ Tamburizza (auch: Bisernica/Brac, Celovic, Bugarija, Celo, Berde)
 Lagenspiel und Lagenwechsel, Begleiten von Liedern und Tänzen auch nach Gehör, Erlernen schwieriger Schlagtechniken, Kennenlernen der Tamburizzafamilie, Anleitung zur Führung eines Tamburizza-Ensembles
 Vokalunterricht
 Übungen zu Zwerchfellatmung und Atemreflex, weichem Einsatz, Register- und Vokalausgleich, Vokalbildungsübungen unter besonderer Berücksichtigung der individuellen Stimmentwicklung, textierte Übungen, Sprach-, Wort- und Klangspiele, selbstständiges Finden von Zusatzstimmen, Mikrofonsingen, Vocal-Percussion
+**Bildungs- und Lehraufgabe, Lehrstoff (5. bis 8. Klasse):**
+**Semesterübergreifende Kompetenzen**
+Die hier angeführten, für alle Semester gleichlautenden Kompetenzen, sind mit dem thematischen Schwerpunkt des jeweiligen Semesters bzw. der 5. Klasse zu verknüpfen. Sie sind nach Komplexität und Anspruchsniveau zu differenzieren. Aus dieser Differenzierung ergibt sich eine individuelle, beurteilungsrelevante Progression innerhalb der semesterübergreifenden Kompetenzen.
+- a) Hören und Erfassen
+- – beim Musizieren und Singen aufeinander hören
+- – intonieren
+- – Klänge differenziert wahrnehmen
+- – musikalische Parameter und Gestaltungsmittel erkennen und unterscheiden
+- – formale Abläufe mitverfolgen
+- – Musik in ihrer Komplexität wahrnehmen und beschreiben
+- b) Erwerben instrumentaler/sängerischer Fertigkeiten
+- – grundlegende instrumenten-/gesangsspezifische Fertigkeiten vorweisen
+- – musikalische Gestaltungsmöglichkeiten anwenden
+- – den Körper bewusst wahrnehmen und einsetzen
+- – differenzierte Spielweisen auf dem Instrument einsetzen
+- – verschiedene Übetechniken anwenden
+- – vom Blatt spielen/singen
+- – Literatur auswendig spielen/singen
+- – das gewählte Instrument stimmen (gilt für Zupfinstrumente, Streichinstrumente, Blasinstrumente, gestimmte Schlaginstrumente, Hackbrett)
+- c) Interpretieren und Gestalten
+- – eigene Ideen entwickeln und musikalisch darstellen
+- – Klänge instrumenten-/gesangsspezifisch gestalten
+- – Notentext verstehen, deuten und umsetzen
+- – entsprechende stilistische Kenntnisse in vielfältiger Literatur anwenden
+- – improvisieren
+- – sich künstlerisch präsentieren
+- d) Wissen und Reflektieren
+- – musiktheoretisches und musikgeschichtliches Wissen anwenden
+- – Wissen über Bauweise, Funktion und Pflege des Instruments/der Stimme anwenden
+- – instrumenten-/gesangsspezifische Literaturkenntnisse vorweisen
+- – musikalisches Fachvokabular verstehen und anwenden
+- – Komponistinnen und Komponisten und Interpretinnen und Interpreten in einen instrumenten- /gesangsspezifischen Kontext stellen
+- – musikalische Qualitäten erkennen und darüber reflektieren
+- – Unterrichtsinhalte dokumentieren
+**5. Klasse (1. und 2. Semester)**
+Hören und Erfassen, Erwerben instrumentaler/sängerischer Fertigkeiten, Interpretieren und Gestalten, Wissen und Reflektieren
+- – siehe semesterübergreifende Kompetenzen
+Thematischer Schwerpunkt
+- – Instrument/Stimme
+Exemplarische Inhalte
+- – instrumenten- und gesangsspezifisches Wissen
+- – musikalische Gestaltungsmöglichkeiten
+- – Körperbewusstsein – Atmung – Haltung
+- – Klanggestaltung und Tonbildung
+- – Pflege des Instruments bzw. der Stimme
+- – Bau und Entwicklung der jeweiligen Instrumente
+- – physiologische Grundlagen der Stimme
+- – Stimmungen der Instrumente
+- – allgemeine Musiklehre in Verbindung mit dem Musizieren
+- – elementare Musikkunde in Verbindung mit dem Musizieren
+- – musikalische Fachausdrücke
+- – Notationsformen
+- – Rhythmen
+- – harmonische Strukturen
+**6. Klasse**
+**3. Semester – Kompetenzmodul 3**
+Hören und Erfassen, Erwerben instrumentaler/sängerischer Fertigkeiten, Interpretieren und Gestalten, Wissen und Reflektieren
+- – siehe semesterübergreifende Kompetenzen
+Thematischer Schwerpunkt
+- – Üben
+Exemplarische Inhalte
+- – verschiedene Übetechniken
+- – Strategien des Übens
+- – spiel- und gesangstechnische Fertigkeiten
+- – zielgerichtete Übeprozesse – individuell und in der Gruppe
+- – Reflexion individuellen Übeverhaltens
+- – Mentales Üben
+- – Übeplan/Übetagebuch
+- – Haltungs-, Lockerungs- und Entspannungsübungen
+- – Planung und Durchführung von Auftritten und Präsentationen
+**4. Semester – Kompetenzmodul 4**
+Hören und Erfassen, Erwerben instrumentaler/sängerischer Fertigkeiten, Interpretieren und Gestalten, Wissen und Reflektieren:
+- – siehe semesterübergreifende Kompetenzen
+Thematischer Schwerpunkt
+- – Analyse
+Exemplarische Inhalte
+- – Erfassen und Beschreiben von musikalischen Abläufen
+- – formaler Aufbau von Musikstücken
+- – rhythmische und melodische Strukturen
+- – motivisch – thematische Aspekte
+- – harmonische Zusammenhänge
+**7. Klasse**
+**5. Semester – Kompetenzmodul 5**
+Hören und Erfassen, Erwerben instrumentaler/sängerischer Fertigkeiten, Interpretieren und Gestalten, Wissen und Reflektieren:
+- – siehe semesterübergreifende Kompetenzen
+Thematischer Schwerpunkt
+- – Musikgeschichte/Stilkunde
+Exemplarische Inhalte
+- – Verbindung musikhistorischer Zusammenhänge mit der musizierten Solo- und Ensembleliteratur
+- – Stilkunde und Aufführungspraxis anhand der musizierten Literatur
+- – historische Aufführungspraxen
+- – Spieltechniken in Pop und Jazz
+- – zeitgenössische Klangsprachen
+- – Phrasierungen
+- – Verzierungen
+- – stilistisch adäquate Tongebung
+**6. Semester – Kompetenzmodul 6**
+Hören und Erfassen, Erwerben instrumentaler/sängerischer Fertigkeiten, Interpretieren und Gestalten, Wissen und Reflektieren
+- – siehe semesterübergreifende Kompetenzen
+Thematischer Schwerpunkt
+- – Improvisation/Interpretation
+Exemplarische Inhalte
+- – Improvisation nach rhythmischen und melodischen Mustern
+- – Improvisation über harmonische Muster
+- – eigenständige Interpretationen
+- – verschiedene Notationen (zB Akkordsymbole, Tabulaturen, graphische Notation)
+- – Interpretationsvergleiche
+- – Coverversionen
+- – Standards
+- – Solokadenzen
+- – Arrangements
+**8. Klasse – Kompetenzmodul 7**
+**7. Semester**
+Hören und Erfassen, Erwerben instrumentaler/sängerischer Fertigkeiten, Interpretieren und Gestalten, Wissen und Reflektieren
+- – siehe semesterübergreifende Kompetenzen
+Thematischer Schwerpunkt
+- – Instrumentprägende Komponistinnen und Komponisten und Interpretinnen und Interpreten
+Exemplarische Inhalte
+- – Biographien relevanter Komponistinnen und Komponisten und Interpretinnen und Interpreten
+- – Entstehungsgeschichte von bahnbrechenden Werken
+- – herausragende Interpretinnen und Interpreten
+- – Werkverzeichnisse
+- – Diskographien
+**8. Semester**
+Hören und Erfassen, Erwerben instrumentaler/sängerischer Fertigkeiten, Interpretieren und Gestalten, Wissen und Reflektieren
+- – siehe semesterübergreifende Kompetenzen
+Thematischer Schwerpunkt
+- – Erweiterung, Vertiefung, persönliche Schwerpunkte
+Exemplarische Inhalte
+- – Persönliche Schwerpunktsetzungen aus den Inhalten der Oberstufe
+- – Themenzentrierte Querschnitte
+- – Eigenkompositionen
 **BILDNERISCHE ERZIEHUNG**
 Wie Lehrplan des Gymnasiums unter besonderer Berücksichtigung der musischen Ausbildung, Anlage A/m1.
-**INSTRUMENTALUNTERRICHT**
-**Bildungs- und Lehraufgabe:**
+**INSTRUMENTALMUSIK UND GESANG**
+**(Wahlpflichtgegenstand)**
+**Bildungs- und Lehraufgabe (für alle Klassen):**
 Das Ziel des Wahlpflicht-Unterrichts ist, den Schülerinnen und Schülern gemäß ihrer Interessen eine Erweiterung bzw. Vertiefung ihres Bildungshorizontes zu bieten.
-**Didaktische Grundsätze:**
-Didaktische Hinweise sind dem Abschnitt “Stärken von Selbsttätigkeit und Eigenverantwortung” des zweiten Teiles zu entnehmen.
-Die im Pflichtgegenstand vorgesehenen didaktischen Grundsätze sind im besonderen Maße anzuwenden, vor allem die Ausführungen zum handlungsorientierten Unterricht.
-Die individuellen musikpraktischen Fertigkeiten und künstlerischen Fähigkeiten der Schülerinnen und Schüler sowie die musikalischen Schwerpunkte der Lehrerinnen und Lehrer sind in Themenwahl und Unterricht zu berücksichtigen.
-Besonderes Augenmerk ist auf die Qualität und die Vielfalt des musikalischen Geschehens zu legen. Musizieren in gemischten Besetzungen (vokal bzw. instrumental) sowie die Verknüpfung mit anderen künstlerischen Disziplinen soll ist umzusetzen. Die Zusammenarbeit mit regionalen Kulturinstitutionen, mit Kunstschaffenden und Fachleuten ist verstärkt wahrzunehmen.
-Schulinterne und öffentliche Auftrittsmöglichkeiten fördern das Selbstbewusstein und die Präsentationskompetenz.
-**Lehrstoff:**
-Wie Lehrplan des Pflichtgegenstandes Instrumentalunterricht.
+**Didaktische Grundsätze (für alle Klassen):**
+Es gelten die allgemeinen didaktischen Grundsätze, Abschnitt „Stärken von Selbsttätigkeit und Eigenverantwortung“ des Zweiten Teiles sowie die im Pflichtgegenstand vorgesehenen didaktischen Grundsätze.
+Zusätzlich gilt: Der Fokus liegt auf dem Musizieren in Ensembles und/oder auf der individuellen Vertiefung und Erweiterung der instrumentalen/sängerischen Fähigkeiten und Fertigkeiten. Ensembles können sich aus unterschiedlichen oder gleichen Instrumenten/Gesang zusammensetzen. Der Bogen spannt sich dabei von kleineren oder größeren Ensembles, Kammermusikformationen über Vokalensembles bis hin zu Bands. Die Möglichkeit, das Instrument/die Stimme im Ensemble in unterschiedlichen musikalischen Funktionen einzusetzen sowie neue Instrumente kennenzulernen, kann eine wertvolle und bereichernde Erfahrung für die Entwicklung junger Instrumentalistinnen und Instrumentalisten bzw. Sängerinnen und Sänger sein.
+Im Sinne der Erstellung der Themenbereiche für die Reifeprüfung sowie für die Leistungsbeurteilung ist eine ausführliche Unterrichtsplanung und Unterrichtsdokumentation unerlässlich.
+Es gilt das Kompetenzmodell des Pflichtgegenstandes Instrumentalmusik und Gesang.
+**Bildungs- und Lehraufgabe, Lehrstoff:**
+Wie im Lehrplan des Pflichtgegenstandes Instrumentalmusik und Gesang im betreffenden Semester der besuchten Schulstufe. Die Schwerpunktsetzung ergibt sich aus der gewählten Literatur des jeweiligen Semesters.
+Darüber hinaus:
+Semesterübergreifender thematischer Schwerpunkt
+- – Erweiterung, Vertiefung, Musizieren im Ensemble
+Exemplarische Inhalte
+- – Themenzentrierte Querschnitte
+- – Eigenkompositionen
+- – Ensembleliteratur
+- – Sololiteratur
+- – Kammermusik
+- – Coverversionen und Arrangements
 
 ## Anl. 1/m3
-<!-- {"label":"Anl. 1/m3","id":"NOR40101287","since":"2008-09-01","amended_by":"BGBl. II Nr. 290/2008"} -->
+<!-- {"label":"Anl. 1/m3","id":"NOR40186563","since":"2017-09-01","amended_by":"BGBl. II Nr. 219/2016"} -->
 
 **Anlage A/m3**
 **LEHRPLAN DES REALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG FÜR STUDIERENDE DER MUSIK**
@@ -6107,7 +6831,7 @@ Wie Anlage A.
 | Physik | 5-9 | (III) |
 | Musikkunde | 4 | 4 | 4 | 3 | 15 | III |
 | Bildnerische Erziehung | 7-12 | (IVa) |
-| Technisches Werken 3) | /Dokumente/Bundesnormen/NOR40101287/image001.png | 7-12 | (IVa) |
+| Technisches Werken 3) | /Dokumente/Bundesnormen/NOR40186563/image001.png | 7-12 | (IVa) |
 | Textiles Werken 3) |
 | Bewegung und Sport | 13-19 | (IVa) |
 | Verbindliche Übungen |
@@ -6138,7 +6862,7 @@ Wie Anlage A für das Realgymnasium.
 | Physik | – | 1 | 2 | 2 | 5 | (III) |
 | Musikkunde | 4 | 4 | 4 | 3 | 15 | III |
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
-| Technisches Werken 2 3) Textiles Werken 2 3) | /Dokumente/Bundesnormen/NOR40101287/image002.png | 2 | 2 | 2 | 2 | 8 | IV |
+| Technisches Werken 2 3) Textiles Werken 2 3) | /Dokumente/Bundesnormen/NOR40186563/image002.png | 2 | 2 | 2 | 2 | 8 | IV |
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 | Verbindliche Übung |
 | Berufsorientierung4) | – | – | x 3) | x 3) | III |
@@ -6191,23 +6915,12 @@ Wie Anlage A mit der Maßgabe, dass die allgemeine Schularbeitenregelung der 5. 
 **Didaktische Grundsätze:**
 Wie Anlage A mit folgendem Zusatz:
 Gemäß der Aufgabe dieser Sonderform sind die Bereiche der Musik und der Bedeutung der Sprache für die Musik besonders zu berücksichtigen.
-**LEBENDE FREMDSPRACHE (Erste)**
+**LEBENDE FREMDSPRACHE (Erste, Zweite)**
 **(Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch, Slowakisch, Polnisch)**
-**Lehrstoff:**
-Wie Anlage A mit der Maßgabe, dass die allgemeine Schularbeitenregelung der 5. bis 7. Klasse hier für die 5. bis 8. Klasse und die der 8. Klasse hier für die 9. Klasse gilt.
-**Didaktische Grundsätze:**
-Wie Anlage A mit folgendem Zusatz:
-Gemäß der Aufgabe dieser Sonderform sind die Bereiche der Musik und der Bedeutung der Fremdsprache sowie der betreffenden Länder für die Musik besonders zu berücksichtigen.
+Wie Anlage B/m2.
 **LATEIN**
 **Lehrstoff:**
 Wie Anlage A für das Realgymnasium mit der Maßgabe, dass die allgemeine Schularbeitenregelung der 5. bis 7. Klasse hier für die 5. bis 8. Klasse und die der 8. Klasse hier für die 9. Klasse gilt.
-**LEBENDE FREMDSPRACHE (Zweite)**
-**(Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch, Slowakisch, Polnisch)**
-**Lehrstoff:**
-Wie Anlage A mit der Maßgabe, dass die allgemeine Schularbeitenregelung der 5. bis 7. Klasse hier für die 5. bis 8. Klasse und die der 8. Klasse hier für die 9. Klasse gilt.
-**Didaktische Grundsätze:**
-Wie Anlage A mit folgendem Zusatz:
-Gemäß der Aufgabe dieser Sonderform sind die Bereiche der Musik und der Bedeutung der Fremdsprache sowie der betreffenden Länder für die Musik besonders zu berücksichtigen.
 **GESCHICHTE UND SOZIALKUNDE/POLITISCHE BILDUNG**
 Wie Anlage A für die 5. bis 8. Klasse.
 **GEOGRAPHIE UND WIRTSCHAFTSKUNDE**
@@ -6277,54 +6990,265 @@ Alt- und Tenorschlüssel, modale Tonarten; alle Dreiklangsarten mit ihren Umkehr
 **Erweiterungsbereich:**
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt “Kern- und Erweiterungsbereich” im Dritten Teil)
 **Oberstufe**
-**Bildungs- und Lehraufgabe:**
-Wie im Pflichtgegenstand Musikerziehung am Gymnasium unter besonderer Berücksichtigung der musischen Ausbildung (Anlage A/m1). Spezielle Zusätze für das Realgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik:
-Der lustvolle, spielerische und intellektuelle Zugang zu Kunst- und Kulturgut sowie der praxisorientierte Umgang damit sollen zur individuellen und erfüllten Lebensgestaltung der Studierenden wesentlich beitragen und mögliche Berufsperspektiven eröffnen. Die im Unterricht erworbenen musikalischen Fähigkeiten und Fertigkeiten sollen die Schülerinnen und Schüler zu Selbstständigkeit, Kritikfähigkeit, Teamfähigkeit und Professionalität hinführen. Grundlagen wissenschaftlichen Arbeitens sollen vermittelt und die Schülerinnen und Schüler zu deren eigenständigen Anwendung angeregt werden.
-Besondere Bedachtnahme ist auf die Situation der Schülerinnen und Schüler dieser Schulform hinsichtlich der Belastungen der Schul- und Instrumentalausbildung zu legen. Die Vokal- und Instrumentalausbildung findet an einem Musikinstitut mit Öffentlichkeitsrecht statt; die an diesem Institut obligaten musiktheoretischen und -praktischen Ergänzungsfächer werden jedoch an der Schule durch den Unterrichtsgegenstand Musikkunde abgedeckt.
-**Didaktische Grundsätze:**
-Wie im Pflichtgegenstand Musikerziehung am Gymnasium unter besonderer Berücksichtigung der musischen Ausbildung (Anlage A/m1). Spezielle Zusätze für das Realgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik:
-Im Unterricht hat der Zugang zur und die Vermittlung von Musik nach ganzheitlichen Prinzipien zu erfolgen – von analytisch-intellektuell bis emotional-kreativ. Dabei sind spezifisch musikalische Aspekte mit dem gesamten musischen bzw. künstlerischen Bereich (Querverbindungen zu und Gemeinsamkeiten mit Bildnerischem Gestalten, Literatur, Bewegungskunst, Theater, Film, Gebrauchskunst usw.) zu vernetzen.
-Der Aspekt von interkulturellen und globalen Zusammenhängen soll zu einer kritischen Auseinandersetzung mit den einzelnen Lehrstoffbereichen führen. Besondere Aufmerksamkeit ist auf einen weiten Horizont musikalischer Phänomene – historisch von den Anfängen bis zur aktuellen Gegenwart, geographisch unter Einbeziehung aller ethnischen Kulturkreise und stilistisch über das gesamte Spektrum der Funktionalität von Musik unter besonderer Beachtung der Volks-, Popular- und Kommerzmusik zu legen.
-Die Schülerinnen und Schüler sind beständig zur praxisorientierten Anwendung ihrer im Musikkundeunterricht erworbenen Kenntnisse und Fähigkeiten anzuregen, um so den Instrumentalunterricht zu unterstützen.
-Stimmbildung unter Einbeziehung der Sprechpflege als wesentliches Element der Persönlichkeitsbildung sowie Gehörbildung und Wahrnehmungsschulung sind in alle Lehrstoffbereiche zu integrieren.
-Musikalische Veranstaltungen und die Durchführung von Hausübungen und Projektarbeiten sind darauf auszurichten, dass die Schülerinnen und Schüler auch lernen, sich öffentlich zu präsentieren und Arbeitsprozesse zu dokumentieren und zu reflektieren.
-Weiters können Schulveranstaltungen wie der Besuch von Proben und Konzerten professioneller Ensembles Einblick in Tätigkeitsbereiche von Berufsmusikern und -innen vermitteln und so Entscheidungshilfen hinsichtlich einer möglichen Berufswahl bieten.
-In der 5. bis 8. Klasse sind vier Schularbeiten (5. und 6. Klasse alle einstündig, 7. Klasse mindestens eine zweistündige und 8. Klasse alle zweistündig) und in der 9. Klasse drei Schularbeiten (zwei zweistündige und eine dreistündige) durchzuführen.
-Die Gliederung des Lehrstoffes erfolgt nach Themenbereichen. Der Bereich “Ensemble” ist pro Schulstufe mit je zwei Wochenstunden zu führen. Die übrigen Bereiche sind unter Berücksichtigung der in der Stundentafel festgelegten Wochenstundenzahl und unter Einbeziehung der standortbedingten Bedürfnisse der Instrumentalausbildungsinstitutionen aufzuteilen.
-**Lehrstoff:**
-**5. bis 9. Klasse:**
-**Allgemeine Musiklehre**
-- – allgemeine musikalische Grundbegriffe
-**Akustik und Instrumentenkunde**
-- – physikalische Grundlagen
-- – die Instrumente in Hinblick auf Bau, Geschichte und Verwendung in unterschiedlichen Kulturen auch unter Berücksichtigung von Grundbegriffen der Akustik
-- – die menschliche Stimme
-**Gehörbildung**
-- – Sensibilisierung der auditiven Wahrnehmungsfähigkeit
-- – Training des Erfassens, Notierens und Wiedergebens von melodischen, harmonischen, rhythmischen und formalen Abläufen
-**Tonsatz**
-- – Harmonielehre
-- – kontrapunktische Satztechniken
-- – ausgewählte Satztechniken der Gegenwart
-**Formenlehre**
-- – Formen- und Bauprinzipien unterschiedlicher Stilepochen und Kulturen in Verbindung mit Analysen unter Einbindung der im praktischen Musizieren erarbeiteten Werke
-- – Gattungen der Vokal- und Instrumentalmusik
-- – ausgewählte Werke der Moderne und Beispiele aus der Ethno-, Jazz- und Popularmusik
-**Musik und Computer**
-- – Erwerb grundlegender Fähigkeiten im Umgang mit musikspezifischer Hard- und Software (Sequenzing, Sampling, Notendruck, Edition)
-- – informationstechnisch gestützte Umsetzung und Aufbereitung musiktheoretischer Übungen (zB Tonsatzübungen, Instrumentation, historische und zeitgenössische Kompositionstechniken, Werkkunde, Formenlehre)
-- – Produktion eigener Kompositionen und Arrangements
-- – Einsatz im Bereich des Hörtrainings
-**Musikgeschichte bzw. Werkkunde**
-- – die Entwicklung der Musik von den Anfängen bis zur Gegenwart, auch unter Berücksichtigung musikethnologischer Aspekte
-- – Herstellung von vertiefenden Zusammenhängen an Hand von Werken und Arbeitstechniken, die in der Musizierpraxis, in Musiktheorie und Musikinformatik erarbeitet wurden, sowie unter Berücksichtigung der Musiksoziologie, Musikästhetik und Stilkunde
-- – Herstellung von Querverbindungen zu parallel verlaufenden gesellschaftlichen, politischen und kulturhistorischen Entwicklungen
-**Ensemble bzw. Stimmbildung**
-- – praktisches Musizieren in unterschiedlichen vokalen und instrumentalen Besetzungen nicht nur als Vertiefung und Ergänzung des in den einzelnen Bereichen vorgesehenen Lehrstoffs, sondern auch zum Zweck einer sachbezogenen Probenarbeit für öffentliche Aufführungen
-- – regelmäßiges Einstudieren und öffentliches Präsentieren repräsentativer Konzertprogramme als Vorbereitung auf eine mögliche berufliche Laufbahn
-- – Mitwirkung bei öffentlichen Aufführungen der Schule (gilt für alle Studierenden)
-- – Werkauswahl nach den jeweiligen Gegebenheiten, unter Berücksichtigung der zeitgenössischen Musik und Einschluss von Klangexperimenten, freien Gestaltungsübungen und Improvisationen
-- – Stimmbildungs-Unterricht für den bewussten Umgang mit dem Instrument “Stimme” und aus persönlichkeitsbildenden Gründen
+**Bildungs- und Lehraufgabe (5. bis 9. Klasse):**
+Es gelten die Zielsetzungen der Pflichtgegenstände Musikerziehung (Anlage A) und Musikerziehung am Gymnasium unter besonderer Berücksichtigung der musischen Ausbildung (Anlage A/m1).
+Spezielle Zusätze für das Realgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik:
+Der praxisorientierte und intellektuelle Zugang zur Musik soll zur künstlerisch-individuellen Entwicklung der Studierenden wesentlich beitragen und mögliche Berufsperspektiven eröffnen. Die im Unterricht erworbenen musikalischen Kompetenzen sollen die Schülerinnen und Schüler zu Selbstständigkeit, Kritikfähigkeit, Teamfähigkeit und Professionalität hinführen.
+Auf die spezielle Situation der Schülerinnen und Schüler dieser Schulform hinsichtlich der Belastungen der Schul- und Instrumentalausbildung ist besonders Bedacht zu nehmen. Die Vokal- und Instrumentalausbildung findet an Musikinstituten mit Öffentlichkeitsrecht statt; die an diesen Instituten obligaten musiktheoretischen und –praktischen Ergänzungsfächer werden an der Schule durch den Unterrichtsgegenstand Musikkunde abgedeckt.
+Der Erwerb und die Festigung von Kompetenzen in den Bereichen Musikpraxis und Musikrezeption geschehen anhand des Lehrstoffs des jeweiligen Semesters/der jeweiligen Klasse.
+**Beiträge zu den Aufgabenbereichen der Schule**
+Die bereits im Lehrplan der Unterstufe definierten Beiträge sind altersadäquat weiterzuentwickeln und zu vertiefen.
+**Beiträge zu den Bildungsbereichen**
+Es gelten die im Lehrplan des Pflichtgegenstandes Musikerziehung definierten Beiträge zu den Bildungsbereichen.
+Spezielle Zusätze für das Realgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik:
+Mensch und Gesellschaft: Der Musikunterricht soll einen vertieften Einblick in das Berufsfeld Musik geben sowie Voraussetzungen für weiterführende musikalische Studien und die Wahl eines musikbezogenen Berufes schaffen.
+**Didaktische Grundsätze (5. bis 9. Klasse)**
+Es gelten die didaktischen Grundsätze der Pflichtgegenstände Musikerziehung (Anlage A) sowie Musikerziehung am Gymnasium unter besonderer Berücksichtigung der musischen Ausbildung (Anlage A/m1).
+Spezielle Zusätze für das Realgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik:
+Im Unterricht soll der Zugang zur und die Vermittlung von Musik nach ganzheitlichen Prinzipien – von analytisch-intellektuell bis emotional-kreativ – erfolgen. Dabei werden spezifisch musikalische Aspekte mit anderen künstlerischen Bereichen (Bildnerisches Gestalten, Literatur, Bewegungskunst, Theater, Film usw.) vernetzt.
+Die Darstellung von interkulturellen und globalen Zusammenhängen soll in den Unterricht eingebracht werden. Besondere Aufmerksamkeit ist auf einen weiten Horizont musikalischer Phänomene zu legen: historisch von den Anfängen bis zur Gegenwart, geographisch unter Einbeziehung ausgewählter Kulturkreise und stilistisch über das gesamte Spektrum der Musik.
+Die im Musikkundeunterricht erworbenen Kompetenzen unterstützen die künstlerische Entwicklung in der instrumentalen/vokalen Ausbildung.
+Durch die Mitwirkung an von der Schule organisierten musikalischen Veranstaltungen sollen Schülerinnen und Schüler lernen, sich öffentlich zu präsentieren sowie Arbeitsprozesse zu dokumentieren und zu reflektieren.
+Der Besuch von Proben und Aufführungen professioneller Ensembles soll vertiefte musikalische Erlebnisse vermitteln. Er vermag Einblick in Tätigkeitsbereiche von Berufsmusikern und -innen und damit Entscheidungshilfen hinsichtlich einer möglichen Berufswahl zu bieten.
+Hausübungen dienen der Festigung der im Unterricht erworbenen Kompetenzen.
+Die Anzahl und der Zeitrahmen für Schularbeiten sind dem Abschnitt „Leistungsfeststellung“ des dritten Teiles der Anlage A zu entnehmen. Stimmbildung/Chor/Ensemble/Orchester im Kompetenzbereich Musikpraxis sind pro Schulstufe mit je zwei Wochenstunden zu führen.
+**Kompetenzmodell**
+Das zentrale Handlungsfeld des Musikunterrichts ist „Musikalisches Handeln und Wissen im Kontext“. Es umfasst die Bereiche Musikpraxis und Musikrezeption. Musiktheoretisches Wissen wird in direkter Verbindung mit Musikpraxis und Musikrezeption vermittelt.
+Der musikalische Kompetenzerwerb beinhaltet die Förderung dynamischer Kompetenzen, die in ständiger Wechselwirkung mit Musikpraxis und Musikrezeption stehen.
+Musikpraxis umfasst die Kompetenzbereiche „Vokales und instrumentales Gestalten“, „Improvisieren, Interpretieren und Gehörbildung“ sowie „Hören, Erfassen, Lesen und Notieren“. Musikrezeption umfasst den Kompetenzbereich „Hören, Erfassen, Beschreiben, Analysieren und Kontexte herstellen“.
+Vokales und instrumentales Gestalten
+Regelmäßiges und aufbauendes musikalisches Training ist Voraussetzung für musikalische Bildung. Auf Genauigkeit, Sicherheit und künstlerischen Ausdruck ist besonderer Wert zu legen.
+Improvisieren, Interpretieren und Gehörbildung
+Regelmäßige und stilistisch vielfältige Improvisationsübungen fördern Kreativität und musikalische Phantasie. Bei der Interpretation des erarbeiteten Repertoires ist auf Präzision und musikalischen Ausdruck besonderer Wert zu legen. Eine inhaltlich breit angelegte Gehörbildung bildet die Grundlage für ein ganzheitliches Erfassen von Musik sowohl im Bereich des vokalen und instrumentalen Gestaltens als auch des Hörens.
+Hören, Erfassen, Lesen und Notieren
+Auf die Förderung von Kreativität und eigenständigen Gestaltungsversuchen ist besonderer Wert zu legen.
+Hören, Erfassen, Beschreiben, Analysieren und Kontexte herstellen
+Das sich durch die Auseinandersetzung mit Formenlehre, Werkanalyse und Musikgeschichte ergebende musikkundliche Wissen und die damit im Zusammenhang stehenden Kompetenzen sollen die Schülerinnen und Schüler dazu befähigen, Musik aus verschiedenen Bereichen zu beschreiben und zu analysieren. Dadurch wird die Fähigkeit zu emotionaler und intellektuell-argumentativer Auseinandersetzung mit Musik vertieft.
+**Fachspezifische dynamische Kompetenzen**
+Der Musikkundeunterricht unterstützt die Entwicklung folgender dynamischer Kompetenzen:
+- a) Soziale Kompetenzen:
+  - – einander zuhören
+  - – dem Musikgeschmack anderer Akzeptanz und Respekt entgegenbringen
+  - – unbekannter und ungewohnter Musik offen begegnen
+  - – gemeinsam Regeln entwickeln und sich an Vereinbarungen halten
+  - – Arbeitsprozesse in der Gruppe miteinander planen und durchführen
+  - – sich je nach Anforderung in unterschiedlichen Gruppen einordnen oder eine Führungsrolle übernehmen und verantwortungsvoll gestalten
+  - – mit Konflikten in der Gruppe konstruktiv umgehen
+  - – konstruktive Kritik äußern und mit Kritik konstruktiv umgehen
+  - – sich in unterschiedlichen Situationen einfühlend und verantwortungsvoll verhalten
+- b) Personale Kompetenzen:
+  - – eigene Stärken/Erfolge einschätzen und daraus Selbstvertrauen schöpfen
+  - – Misserfolge analysieren, eigene Schwächen erkennen und an deren Verbesserung arbeiten
+  - – Eigeninitiative entwickeln
+  - – sich ausdauernd und konzentriert mit Musik beschäftigen
+  - – selbstständig und eigenverantwortlich üben
+  - – sich selbstbewusst und in angemessener Form präsentieren
+  - – die eigene künstlerische Leistung ein- und wertschätzen
+  - – künstlerische Verantwortung übernehmen und Projekte mittragen
+  - – Musik als emotionales Ausdrucksmittel erleben und sich dazu äußern
+  - – Musik als positiven Beitrag zur Lebensgestaltung erkennen
+- c) Kommunikative Kompetenzen:
+  - – Musik als nonverbales Verständigungsmittel erkennen und einsetzen
+  - – gemeinsames Musizieren als kommunikativen Prozess erkennen
+  - – Körpersprache wahrnehmen und bewusst einsetzen
+  - – Stimme und Instrument differenziert einsetzen
+  - – sich deutlich und inhaltlich verständlich äußern
+  - – eigene Ideen entwickeln und auf Ideen anderer eingehen
+- d) Methodenkompetenzen:
+  - – Lern-, Arbeits- und Übetechniken anwenden
+  - – Informationen einholen, bewerten und in unterschiedliche Arbeitsprozesse einbringen
+  - – aktuelle Technologien und Medien nutzen
+**Bildungs- und Lehraufgabe, Lehrstoff:**
+**Semesterübergreifende Kompetenzen**
+Die hier angeführten, für die gesamte Oberstufe gleichlautend formulierten Kompetenzen des Kompetenzbereichs Musikpraxis „Vokales und instrumentales Gestalten, Improvisieren, Interpretieren, Gehörbildung“ sind im Unterricht mit dem Lehrstoff des/der jeweiligen Semesters/Schulstufe zu verknüpfen. Sie sind nach Komplexität und Anspruchsniveau zu differenzieren. Aus dieser Differenzierung ergibt sich eine Progression innerhalb der Kompetenzen. Musikpraxis ist eine wesentliche Grundlage des gesamten Musikkundeunterrichts und erfährt in den für Stimmbildung/Chor/Ensemble/Orchester vorgesehenen Unterrichtsstunden verstärkte Berücksichtigung. In den Kompetenzbereichen Musikpraxis „Hören, erfassen, lesen, notieren“ und Musikrezeption sind die Kompetenzen für jeden Jahrgang und jedes Semester formuliert.
+Musikpraxis – Vokales und instrumentales Gestalten, Improvisieren, Interpretieren und Gehörbildung
+  - – die Sing- und Sprechstimme unter Anwendung stimmtechnischer Grundlagen bewusst und gestalterisch einsetzen
+  - – einstimmig und mehrstimmig ohne und mit Instrumentalbegleitung singen
+  - – das eigene Instrument/die Stimme im Ensemble/Orchester bewusst und gestalterisch einsetzen
+  - – ein Vokal- und Instrumentalrepertoire unterschiedlicher Stile und Kulturkreise stilgerecht, präzise und ausdrucksvoll interpretieren
+  - – beim Singen und Musizieren in Bezug auf Klang, Dynamik, Phrasierung, und Artikulation aufeinander hören und reagieren
+  - – mit Stimme und Instrument improvisieren sowie Zusammenhänge zwischen Musik und Bewegung erfassen und kreativ gestalten
+  - – grundlegende Techniken der Ensembleleitung anwenden
+**5. Klasse (1. und 2. Semester)**
+Musikpraxis
+- a) Vokales und instrumentales Gestalten, Improvisieren, Interpretieren, Gehörbildung: siehe semesterübergreifende Kompetenzen
+- b) Hören, erfassen, lesen und notieren
+  - – Tonsysteme, Intervalle und Akkorde erkennen und umsetzen (z. B. singen, spielen, mit der Stimmgabel angeben etc.)
+  - – Melodieverlauf, Rhythmus und harmonische Strukturen erfassen und umsetzen
+  - – gängige Computer-Musikprogramme für Musikpraxis und Musikrezeption nutzbar machen
+Inhalte:
+  - – Tonsysteme – Intervalle – Akkordlehre
+  - – Musik und Computer – Musikinformatik
+Musikrezeption:
+Hören, Erfassen, Beschreiben, Analysieren und Kontexte herstellen:
+  - – grundlegende musikalische Fachbegriffe erklären und anwenden
+  - – verschiedene Notationsformen erkennen, unterscheiden und anwenden
+  - – Stimmtypen, Instrumente und Ensembles verschiedener Epochen und Kulturen erkennen, beschreiben und in einen instrumentenkundlichen, stilistischen und musikhistorischen Kontext stellen
+  - – Zusammenhänge zwischen akustischem Grundwissen und musikalischer Praxis herstellen
+Inhalte:
+  - – Musikalische Grundbegriffe aus der allgemeinen Musiklehre
+  - – Notationskunde
+  - – Instrumentenkunde/stimmphysiologische Grundlagen
+  - – Grundlagen der musikalischen Akustik
+**6. Klasse**
+**3. Semester – Kompetenzmodul 3**
+Musikpraxis
+- a) Vokales und instrumentales Gestalten, Improvisieren, Interpretieren, Gehörbildung siehe semesterübergreifende Kompetenzen
+- b) Hören, erfassen, lesen und notieren
+  - – Akkorde, Funktionen/Stufen und harmonische Strukturen erkennen und anwenden
+  - – melodische und rhythmische Motive erfinden, notieren und bearbeiten
+Inhalte:
+  - – Tonsatz: Haupt-/Nebendreiklänge, Funktions- und Stufentheorie, Akkordverbindungen, Schlüsse, Kadenz, Harmonisierung von Melodien
+Musikrezeption
+Hören, erfassen, beschreiben, analysieren, Kontexte herstellen:
+  - – Werke aus einem ausgewählten Hörrepertoire erkennen, vergleichen und musikgeschichtlich zuordnen
+  - – formale und melodisch-harmonische Abläufe – auch in Verbindung mit dem Notentext – analytisch hören und in der Fachsprache verbalisieren
+Inhalte:
+  - – Musik-/Kompositionsgeschichte, Werkkunde: Schwerpunkt auf musikhistorischen Überblick
+  - – Formenlehre: Gestaltungsprinzipien, Grundbegriffe (Motiv, Phrase, Thema etc.)
+**4. Semester – Kompetenzmodul 4**
+Musikpraxis
+- a) Vokales und instrumentales Gestalten, Improvisieren, Interpretieren, Gehörbildung
+    - siehe semesterübergreifende Kompetenzen
+- b) Hören, erfassen, lesen und notieren
+  - – Akkorde, Funktionen/Stufen und harmonische Strukturen erkennen und anwenden
+Inhalte:
+  - – Tonsatz: Sextakkord, Quartsextakkord, Septakkorde, Formen der Subdominante (Sixte ajoutée), Harmonisierung von Melodien
+Musikrezeption
+  - – Hören, erfassen, beschreiben, analysieren, Kontexte herstellen:
+  - – Werke aus einem ausgewählten Hörrepertoire erkennen, vergleichen, musikgeschichtlich zuordnen und in einen kultur- und sozialhistorischen Kontext stellen
+  - – Stilistische Merkmale erkennen, beschreiben und zuordnen
+  - – Personalstile von Komponistinnen und Komponisten in deren biographischen und soziokulturellen Kontext beschreiben und anhand von typischen Werken erläutern
+  - – Funktion und Wirkung von Musik intellektuell und emotional erfassen und sich differenziert darüber äußern
+  - – formale und melodisch-harmonische Abläufe – auch in Verbindung mit dem Notentext – analytisch hören und in der Fachsprache verbalisieren
+Inhalte:
+  - – Musik-/Kompositionsgeschichte, Werkkunde:
+    - – Schwerpunkt auf Alte Musik bis Renaissance
+  - – Formenlehre und Werkanalyse:
+    - – Überblick über Formen und Gattungen; Schwerpunkt auf Liedformen, Rondo
+**7. Klasse**
+**5. Semester – Kompetenzmodul 5**
+Musikpraxis
+- a) Vokales und instrumentales Gestalten, Improvisieren, Interpretieren, Gehörbildung: siehe semesterübergreifende Kompetenzen
+- b) Hören, erfassen, lesen und notieren:
+  - – Akkorde, Funktionen/Stufen und harmonische Strukturen erkennen und anwenden
+  - – elementare kontrapunktische Satztechniken erfassen und anwenden
+Inhalte:
+  - – Tonsatz: Generalbass, Harmonisierung von Melodien, kontrapunktische Satztechniken
+Musikrezeption
+  - Hören, erfassen, beschreiben, analysieren, Kontexte herstellen
+  - – Werke aus einem ausgewählten Hörrepertoire erkennen, vergleichen, musikgeschichtlich zuordnen und in einen kultur- und sozialhistorischen Kontext stellen
+  - – Stilistische Merkmale erkennen, beschreiben und zuordnen
+  - – Personalstile von Komponistinnen und Komponisten in deren biographischen und soziokulturellen Kontext beschreiben und anhand von typischen Werken erläutern
+  - – Funktion und Wirkung von Musik intellektuell und emotional erfassen und sich differenziert darüber äußern
+  - – formale und melodisch-harmonische Abläufe – auch in Verbindung mit dem Notentext – analytisch hören und in der Fachsprache verbalisieren
+Inhalte:
+  - – Musik-/Kompositionsgeschichte, Werkkunde:
+  - – Schwerpunkt auf Barock
+  - – Formenlehre und Werkanalyse:
+  - – Schwerpunkt auf vokalen und instrumentalen Formen und Gattungen der Barockmusik
+**6. Semester – Kompetenzmodul 6**
+Musikpraxis
+- a) Vokales und instrumentales Gestalten, Improvisieren, Interpretieren, Gehörbildung: siehe semesterübergreifende Kompetenzen
+- b) Hören, erfassen, lesen und notieren:
+  - – Akkorde, Funktionen/Stufen und harmonische Strukturen erkennen und anwenden
+  - – kontrapunktische Satztechniken erfassen und anwenden
+Inhalte:
+  - – Tonsatz: Doppeldominante, Zwischendominanten, Alteration (Neapolitanischer Sextakkord, alterierte Akkorde), Möglichkeiten der Modulation, Harmonisierung von Melodien, kontrapunktische Satztechniken
+Musikrezeption
+Hören, erfassen, beschreiben, analysieren, Kontexte herstellen
+  - – Werke aus einem ausgewählten Hörrepertoire erkennen, vergleichen, musikgeschichtlich zuordnen und in einen kultur- und sozialhistorischen Kontext stellen
+  - – Stilistische Merkmale erkennen, beschreiben und zuordnen
+  - – Personalstile von Komponistinnen und Komponisten in deren biographischen und soziokulturellen Kontext beschreiben und anhand von typischen Werken erläutern
+  - – Funktion und Wirkung von Musik intellektuell und emotional erfassen und sich differenziert darüber äußern
+  - – formale und melodisch-harmonische Abläufe – auch in Verbindung mit dem Notentext – analytisch hören und in der Fachsprache verbalisieren
+Inhalte:
+  - – Musik-/Kompositionsgeschichte, Werkkunde:
+  - – Schwerpunkt auf Wiener Klassik
+  - – Formenlehre und Werkanalyse:
+  - – Schwerpunkt auf Variationsform, Sonatenhauptsatzform, Sonate
+**8. Klasse**
+**7. Semester – Kompetenzmodul 7**
+Musikpraxis
+- a) Vokales und instrumentales Gestalten, Improvisieren, Interpretieren, Gehörbildung: siehe semesterübergreifende Kompetenzen
+- b) Hören, erfassen, lesen und notieren:
+  - – Harmonische Strukturen und kontrapunktische Satztechniken erfassen und anwenden
+Inhalte:
+  - – Tonsatz: Weitere Kapitel der Harmonielehre sowie harmonische Analyse und Weiterführung der kontrapunktischen Satztechniken
+Musikrezeption
+Hören, erfassen, beschreiben, analysieren, Kontexte herstellen
+  - – Werke aus einem ausgewählten Hörrepertoire erkennen, vergleichen, musikgeschichtlich zuordnen und in einen kultur- und sozialhistorischen Kontext stellen
+  - – Stilistische Merkmale erkennen, beschreiben und zuordnen
+  - – Personalstile von Komponistinnen und Komponisten in deren biographischen und soziokulturellen Kontext beschreiben und anhand von typischen Werken erläutern
+  - – Funktion und Wirkung von Musik intellektuell und emotional erfassen und sich differenziert darüber äußern
+  - – formale und melodisch-harmonische Abläufe – auch in Verbindung mit dem Notentext – analytisch hören und in der Fachsprache verbalisieren
+Inhalte:
+  - – Musik-/Kompositionsgeschichte, Werkkunde:
+  - – Schwerpunkt auf Musik des 19. Jahrhunderts (Virtuosentum, Entwicklung des Konzertwesens etc.)
+  - – Formenlehre und Werkanalyse:
+  - – Schwerpunkt auf symphonischer Literatur und romantischem Kunstlied
+**8. Klasse**
+**8. Semester – Kompetenzmodul 8**
+Musikpraxis
+- a) Vokales und instrumentales Gestalten, Improvisieren, Interpretieren, Gehörbildung siehe semesterübergreifende Kompetenzen
+- b) Hören, erfassen, lesen und notieren
+  - – Harmonische Strukturen sowie kontrapunktische und zeitgenössische Satztechniken erfassen und anwenden
+Inhalte:
+  - – Tonsatz: Weitere Kapitel der Harmonielehre sowie harmonische Analyse und Weiterführung der kontrapunktischen Satztechniken unter besonderer Berücksichtigung zeitgenössischer Techniken
+Musikrezeption
+Hören, erfassen, beschreiben, analysieren, Kontexte herstellen:
+  - – Werke aus einem ausgewählten Hörrepertoire erkennen, vergleichen, musikgeschichtlich zuordnen und in einen kultur- und sozialhistorischen Kontext stellen
+  - – Stilistische Merkmale erkennen, beschreiben und zuordnen
+  - – Personalstile von Komponistinnen und Komponisten in deren biographischen und soziokulturellen Kontext beschreiben und anhand von typischen Werken erläutern
+  - – Funktion und Wirkung von Musik intellektuell und emotional erfassen und sich differenziert darüber äußern
+  - – Querverbindungen zu anderen Fachgebieten herstellen und Musik mit weiteren künstlerischen Ausdrucksformen vernetzen
+  - – formale und melodisch-harmonische Abläufe – auch in Verbindung mit dem Notentext – analytisch hören und in der Fachsprache verbalisieren
+Inhalte:
+  - – Musik-/Kompositionsgeschichte, Werkkunde:
+  - – Schwerpunkt auf Musik um 1900
+  - – Formenlehre und Werkanalyse:
+  - – Werkanalysen, Querschnitte
+**9. Klasse – Kompetenzmodul 9**
+**9. Semester**
+Musikpraxis
+- a) Vokales und instrumentales Gestalten, Improvisieren, Interpretieren, Gehörbildung siehe semesterübergreifende Kompetenzen
+- b) Hören, erfassen, lesen und notieren
+- Harmonische Strukturen sowie kontrapunktische und zeitgenössische Satztechniken erfassen und anwenden
+Inhalte:
+  - – Tonsatz: Weitere Kapitel der Harmonielehre sowie harmonische Analyse und Weiterführung der kontrapunktischen Satztechniken unter besonderer Berücksichtigung zeitgenössischer Techniken
+Musikrezeption
+Hören, erfassen, beschreiben, analysieren, Kontexte herstellen
+  - – Werke aus einem ausgewählten Hörrepertoire erkennen, vergleichen, musikgeschichtlich zuordnen und in einen kultur- und sozialhistorischen Kontext stellen
+  - – Stilistische Merkmale erkennen, beschreiben und zuordnen
+  - – Personalstile von Komponistinnen und Komponisten in deren biographischen und soziokulturellen Kontext beschreiben und anhand von typischen Werken erläutern
+  - – Funktion und Wirkung von Musik intellektuell und emotional erfassen und sich differenziert darüber äußern
+  - – Querverbindungen zu anderen Fachgebieten herstellen und Musik mit weiteren künstlerischen Ausdrucksformen vernetzen
+  - – formale und melodisch-harmonische Abläufe – auch in Verbindung mit dem Notentext – analytisch hören und in der Fachsprache verbalisieren
+Inhalte:
+  - – Musik-/Kompositionsgeschichte, Werkkunde:
+  - – Schwerpunkt auf Musik des 20. und 21. Jahrhunderts
+  - – Formenlehre und Werkanalyse:
+  - – Werkanalysen, Querschnitte
+**10. Semester**
+Musikpraxis
+- a) Vokales und instrumentales Gestalten, Improvisieren, Interpretieren, Gehörbildung siehe semesterübergreifende Kompetenzen
+- b) Hören, erfassen, lesen und notieren
+  - – Harmonische Strukturen sowie kontrapunktische und zeitgenössische Satztechniken erfassen und anwenden
+Inhalte:
+  - – Tonsatz: Vertiefungen und persönliche Schwerpunktsetzungen in den Bereichen Harmonielehre, Kontrapunkt und zeitgenössische Satztechniken
+Musikrezeption
+Hören, erfassen, beschreiben, analysieren, Kontexte herstellen:
+  - – Werke aus einem ausgewählten Hörrepertoire erkennen, vergleichen, musikgeschichtlich zuordnen und in einen kultur- und sozialhistorischen Kontext stellen
+  - – Stilistische Merkmale erkennen, beschreiben und zuordnen
+  - – Personalstile von Komponistinnen und Komponisten in deren biographischen und soziokulturellen Kontext beschreiben und anhand von typischen Werken erläutern
+  - – Funktion und Wirkung von Musik intellektuell und emotional erfassen und sich differenziert darüber äußern
+  - – Querverbindungen zu anderen Fachgebieten herstellen und Musik mit weiteren künstlerischen Ausdrucksformen vernetzen
+  - – formale und melodisch-harmonische Abläufe – auch in Verbindung mit dem Notentext – analytisch hören und in der Fachsprache verbalisieren
+Inhalte:
+  - – Musik-/Kompositionsgeschichte, Werkkunde:
+  - – Vertiefungen und persönliche Schwerpunktsetzungen
+  - – Formenlehre und Werkanalyse:
+  - – Werkanalysen, Querschnitte
 **BEWEGUNG UND SPORT**
 Siehe die Verordnung BGBl. Nr. 277/2004 in der jeweils geltenden Fassung mit folgender Ergänzung der didaktischen Grundsätze:
 „Der Lehrstoff ist nach den besonderen Verhältnissen der Schule auszuwählen, immer aber muss der Gesamterfolg einer vielseitigen Ausbildung gewährleistet sein. Der Übungsbedarf und im Besonderen die individuelle Leistungsfähigkeit der Schülerinnen und Schüler sind zu berücksichtigen. Da es sich um Studierende der Musik handelt, müssen alle Übungen und Anforderungen vermieden werden, die die Ausübung ihres Musikstudiums gefährden könnten.“
@@ -6336,7 +7260,7 @@ Wie Anlage A unter sinngemäßer Aufteilung des Lehrstoffes gemäß der Stundent
 Wie Anlage A unter sinngemäßer Aufteilung des Lehrstoffes gemäß der Stundentafel.
 
 ## Anl. 1/sl
-<!-- {"label":"Anl. 1/sl","id":"NOR40101289","since":"2008-09-01","amended_by":"BGBl. II Nr. 290/2008"} -->
+<!-- {"label":"Anl. 1/sl","id":"NOR40186564","since":"2017-09-01","amended_by":"BGBl. II Nr. 219/2016"} -->
 
 **Anlage A/sl**
 **LEHRPLAN DES BUNDESGYMNASIUMS FÜR SLOWENEN**
@@ -6371,7 +7295,7 @@ Wie Anlage A.
 | Physik | 5-9 | (III) |
 | Musikerziehung | 6-11 | (IVa) |
 | Bildnerische Erziehung | 7-12 | (IVa) |
-| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40101289/image001.png | – | – | 3-6 | IV |
+| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40186564/image001.png | – | – | 3-6 | IV |
 | Bewegung und Sport | 13-19 | (IVa) |
 | Verbindliche Übungen |
 | Berufsorientierung | – | 0-1 | 0-1 | 1-2 | 1-4 5) | III 6) |
@@ -6404,7 +7328,7 @@ ________________________
 | Physik | 1 | 2 | 2 | 5 | (III) |
 | Musikerziehung | 2 | 2 | 2 | 1 | 7 | (IVa) |
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
-| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40101289/image001.png | 2 | 2 | – | – | 4 | IV |
+| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40186564/image001.png | 2 | 2 | – | – | 4 | IV |
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 | Verbindliche Übung |
 | Berufsorientierung | x 3) | x 3) | x 3) | III 4) |
@@ -6467,11 +7391,11 @@ ___________________________
 | Physik | – | 3 | 2 | 2 | 7 | (III) |
 | Psychologie und Philosophie | – | – | 2 | 2 | 4 | III |
 | Informatik | 2 | – | – | – | 2 | II |
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40101289/image002.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40101289/image002.png | +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40186564/image002.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40186564/image002.png | +4 | (IVa) |
 | Bildnerische Erziehung | 2 | 1 | 3 |
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 | Summe der Pflichtgegenstände | 31 | 29 | 31 | 33 | 124 |
-| /Dokumente/Bundesnormen/NOR40101289/image003.png |
+| /Dokumente/Bundesnormen/NOR40186564/image003.png |
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 | Gesamtwochenstundenzahl aa) + bb) | 130 |
 **2. Realgymnasium**
@@ -6491,11 +7415,11 @@ ___________________________
 | Darstellende Geometrie | – | – | –/2 | –/2 | -4 | (II) |
 | Psychologie und Philosophie | – | – | 2 | 2 | 4 | III |
 | Informatik | 2 | – | – | – | 2 | II |
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40101289/image002.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40101289/image002.png | +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40186564/image002.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40186564/image002.png | +4 | (IVa) |
 | Bildnerische Erziehung | 2 | 1 | 3 |
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 | Summe der Pflichtgegenstände | 30 | 28 | 32 | 32 | 122 |
-| /Dokumente/Bundesnormen/NOR40101289/image003.png |
+| /Dokumente/Bundesnormen/NOR40186564/image003.png |
 | bb) Wahlpflichtgegenstände | 8 | 8 |
 | Gesamtwochenstundenzahl aa) + bb) | 130 |
 ________________________
@@ -6654,245 +7578,233 @@ Individuelle Rechtschreibschwächen herausfinden und durch regelmäßige Übunge
 **Erweiterungsbereich:**
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt “Kern- und Erweiterungsbereich” im dritten Teil der Anlage A).
 **Oberstufe**
-**Bildungs- und Lehraufgabe:**
-Der Slowenischunterricht hat die Aufgabe, die Kommunikations-, Handlungs- und Reflexionsfähigkeit sowie die ästhetische Kompetenz der Schülerinnen und Schüler durch Lernen mit und über Sprache in einer zwei- und mehrsprachigen Gesellschaft zu fördern. Im Besonderen sollen die Schülerinnen und Schüler
-- – befähigt werden, mit Sprache Erfahrungen und Gedanken auszutauschen, Beziehungen zu gestalten und Interessen wahrzunehmen
-- – befähigt werden, sich zwischen sprachlichen Normen und Abweichungen zu orientieren und sich der Sprache als Erkenntnismittel zu bedienen
-- – Einblicke in Struktur, Funktion und Geschichte der slowenischen Sprache gewinnen sowie Sprachreflexion, Sprachkritik und ein Bewusstsein von der Vielfalt der Sprachen entwickeln
-- – befähigt werden, Informationen alleine oder in Teamarbeit zu finden, aufzunehmen, zu verarbeiten und zu vermitteln
-- – befähigt werden, Ausdrucksformen von Texten, Medien, Medientexten und deren Wirkung zu verstehen sowie sprachliche Gestaltungsmittel kreativ einzusetzen
-- – befähigt werden, schriftlich und mündlich sowie in Form medialer Präsentation Texte zu produzieren, die den sprachlichen Standards und den situativen Anforderungen entsprechen
-- – einen Überblick über die slowenischsprachige Literatur im Kontext der Weltliteratur (unter besonderer Berücksichtigung der Literaturen Ost- und Südosteuropas) und der regionalen Literatur erhalten
-- – befähigt werden, literarisch-ästhetische Botschaften kognitiv zu verstehen und emotional zu genießen
+**Bildungs- und Lehraufgabe (5. bis 8. Klasse):**
+Der Slowenischunterricht hat die Aufgabe, die Kommunikations-, Handlungs- und Reflexionsfähigkeit sowie die ästhetische Kompetenz der Schülerinnen und Schüler durch Lernen mit und über Sprache in einer mehrsprachigen Gesellschaft zu fördern.
+Im Besonderen sollen die Schülerinnen und Schüler
+  - – befähigt werden, mit Sprache Erfahrungen und Gedanken auszutauschen, Beziehungen zu gestalten und Interessen wahrzunehmen
+  - – befähigt werden, sich zwischen sprachlichen Normen und Abweichungen zu orientieren und sich der Sprache als Erkenntnismittel zu bedienen sowie sprachliche Gestaltungsmittel kreativ einzusetzen
+  - – Einblicke in Struktur, Funktion und Geschichte der slowenischen Sprache gewinnen sowie Sprachreflexion, Sprachkritik und ein Bewusstsein von der Vielfalt der Sprachen entwickeln
+  - – befähigt werden, Informationen alleine oder in Teamarbeit zu finden, aufzunehmen, zu verarbeiten und zu vermitteln
+  - – befähigt werden, Ausdrucksformen von Texten, Medien, Medientexten und deren Wirkung zu verstehen
+  - – befähigt werden, schriftlich und mündlich sowie in Form medialer Präsentation Texte zu produzieren, die den sprachlichen Standards und den situativen Anforderungen entsprechen
+  - – einen Überblick über die slowenischsprachige Literatur im Kontext der Weltliteratur (unter besonderer Berücksichtigung der Literaturen Ost- und Südosteuropas) und der regionalen Literatur gewinnen
+  - – befähigt werden, literarisch-ästhetische Botschaften kognitiv zu verstehen und emotional aufzunehmen
 Der Slowenischunterricht ist mit den anderen Unterrichtsgegenständen verknüpft zu sehen. Er soll die sprachlichen Mittel sichern und erweitern, damit die Schülerinnen und Schüler sich über Sachthemen, über Beziehungen und über Sprache angemessen verständigen können. Er hat Methoden und Kompetenzen wissenschaftlichen Arbeitens zu vermitteln.
-**Beitrag zu den Aufgabenbereichen der Schule:**
-Textkompetenz und Medienkompetenz fördern die selbstständige aktive und kritische Aneignung des Wissens. Mündliche Kompetenz fördert die Sicherung einer differenzierten Dialog-, Kooperationsfähigkeit und Sozialkompetenz. Mittels ästhetischer Texte werden Orientierungswissen und Rezeptionsfähigkeiten ausgebildet, die zur Selbstfindung beitragen. Literatur ist ein wesentliches Medium des kollektiven Gedächtnisses, in dem elementare gesellschaftskonstituierende Ideen wie die der Humanität verankert sind.
-**Beiträge zu den Bildungsbereichen:**
-Sprache und Kommunikation:
+**Beitrag zu den Aufgabenbereichen der Schule**
+Textkompetenz und Medienkompetenz fördern die selbstständige aktive und kritische Aneignung des Wissens. Mündliche Kompetenz fördert die Sicherung einer differenzierten Dialog- und Kooperationsfähigkeit sowie Sozialkompetenz. Mittels ästhetischer Texte werden Orientierungswissen und Rezeptionsfähigkeiten ausgebildet, die zur Selbstfindung beitragen. Literatur ist ein wesentliches Medium des kollektiven Gedächtnisses, in dem elementare gesellschaftskonstituierende Ideen wie die der Humanität verankert sind.
+**Beiträge zu den Bildungsbereichen**
+Sprache und Kommunikation
 Der Slowenischunterricht trägt im Umgang mit Sprache als Medium, als Untersuchungsgegenstand und als ästhetisches Gestaltungsmittel zur Erreichung aller Ziele dieses Bildungsbereiches bei.
-Mensch und Gesellschaft:
-Der Slowenischunterricht trägt mittels Ausbildung von Kommunikationskompetenz zur Friedenserziehung und zu den Grundwerten einer pluralistischen und den Menschenrechten verpflichteten demokratischen Gesellschaft bei. Der Umgang mit ästhetischen Texten schafft Annäherungsmöglichkeiten an das Fremde in der eigenen Gesellschaft und an andere Kulturen. Er bietet Wege, sich mit Sinnfragen der eigenen Existenz auseinander zu setzen. Die Identifizierung des eigenen Sprechens und damit die Reflexion der eigenen Rolle und Identität schaffen auch Platz für die Akzeptanz und das Verstehen anderen Sprechens und sind tragende Elemente für den Umgang mit Sprachvarietäten und Zwei- und Mehrsprachigkeit. Durch Vermittlung fachlicher Inhalte und Methoden sowie durch den Bezug zur Lebenswelt leistet der Slowenischunterricht einen wesentlichen Beitrag zum Erwerb von Grundfertigkeiten für Studium und Beruf.
-Natur und Technik:
-Sprache und Literatur können selbst als Techniken zur Beherrschung der Natur und Regelung gesellschaftlicher Beziehungen verstanden werden. Zugleich sind sie Medien der Reflexion über die Rolle des Individuums und der Gesellschaft zwischen Naturzustand und technischer Zivilisation. Medienkompetenz fördert die Auseinandersetzung mit gesellschaftlichen Auswirkungen technischer Kommunikationsmittel.
-Kreativität und Gestaltung:
+Mensch und Gesellschaft
+Der Slowenischunterricht trägt mittels Ausbildung von Kommunikationskompetenz zur Friedenserziehung und zu den Grundwerten einer pluralistischen und den Menschenrechten verpflichteten demokratischen Gesellschaft bei. Der Umgang mit ästhetischen Texten schafft Annäherungsmöglichkeiten an das Fremde in der eigenen Gesellschaft und an andere Kulturen. Er bietet Wege, sich mit Sinnfragen der eigenen Existenz im Kontext der zwei- und mehrsprachigen Gesellschaft auseinanderzusetzen. Die Identifizierung des eigenen Sprechens und damit die Reflexion der eigenen Rolle und Identität schaffen auch Platz für die Akzeptanz und das Verstehen anderen Sprechens und sind tragende Elemente für den Umgang mit Sprachvarietäten und Zwei- und Mehrsprachigkeit. Durch Vermittlung fachlicher Inhalte und Methoden sowie durch den Bezug zur Lebenswelt leistet der Slowenischunterricht einen wesentlichen Beitrag zum Erwerb von Grundfertigkeiten für Studium und Beruf.
+Natur und Technik
+Sprache und Literatur können selbst als Techniken zur Beherrschung der Natur und Regelung gesellschaftlicher Beziehungen verstanden werden. Zugleich dienen sie der Reflexion der Rolle des Individuums in der Gesellschaft. Medienkompetenz fördert die Auseinandersetzung mit gesellschaftlichen Auswirkungen technischer Kommunikationsmittel.
+Kreativität und Gestaltung
 Durch kreativen Umgang mit Sprache, kreative und produktive Schreibaufgaben, szenische Gestaltung und Eigenproduktion ästhetischer Texte trägt der Slowenischunterricht zur Erreichung aller Ziele dieses Bildungsbereiches bei.
-Gesundheit und Bewegung:
+Gesundheit und Bewegung
 Sprachliche und mediale Bildung eröffnen eine bewusstere Wahrnehmung der Diskurse um die gesundheitlichen Auswirkungen von Freizeitgesellschaft, Gesundheitsindustrie, Spitzen- und Breitensport sowie die bewusstere Wahrnehmung von gesundheitlichen Interessen im privaten und beruflichen Leben.
-**Didaktische Grundsätze:**
+**Didaktische Grundsätze (5. bis 8. Klasse):**
 Die vielfältigen Aufgaben von Sprache legen für den Slowenischunterricht sinnvolle Handlungszusammenhänge nahe. Damit fordern sie zum fächerverbindenden und fächerübergreifenden Arbeiten und zum Lernen an Themen heraus, die für die Einzelnen sowie für die Gesellschaft bedeutsam sind und Bedürfnisse der Schülerinnen und Schüler einbeziehen. Die folgenden sechs Bereiche sind in vielfältiger Weise miteinander zu verflechten.
-Mündliche Kompetenz ist eine grundlegende Voraussetzung und ein Ziel jeder Bildung. Gesprächserziehung fördert die Entwicklung der Persönlichkeit und die Sprachhandlungskompetenz im privaten und im öffentlichen Bereich. In diesem Zusammenhang ist es notwendig, in die unterschiedlichen Bedingungen und Prozesse mündlicher Kommunikation Einblick zu gewinnen und situations-, personen- und sachgerecht zu agieren sowie die Möglichkeiten verschiedener Gesprächs- und Redeformen auszuloten. Dabei sind neben der Mündlichkeit in der persönlichen Kommunikation auch deren mediale Vermittlungsformen zu berücksichtigen.
-Schriftliche Kompetenz ist ein wesentlicher Faktor für die Persönlichkeitsbildung und Voraussetzung für wissenschaftliches Arbeiten, berufliche Tätigkeit und die Teilnahme am gesellschaftlichen Leben. Sie umfasst die Beschäftigung mit Schreiben für sich, Schreiben als Instrument des Lernens und mit Schreiben für andere. Die Lehrerinnen und Lehrer haben die Schreibprozesse der Schülerinnen und Schüler zu begleiten. Schreibmotivation und Freude am Schreiben sind zu fördern. Schülerinnen und Schüler sollen Verantwortung für ihren eigenen Schreibprozess in allen seinen Phasen übernehmen – vom Schreibvorhaben bis zum endredigierten Text. Die Auswahl der Textsorten hat sich weitgehend an der außerschulischen Wirklichkeit, darunter auch an literarischen Vorbildern zu orientieren. Vor allem hat der Schreibunterricht textsortenübergreifend Schreibhaltungen auszubilden. Rechtschreibsicherheit ist anzustreben. Individuelle Rechtschreibschwächen sind durch regelmäßige Übungen abzubauen. Einblicke in den Wandel der Schreibnormen sind zu geben. Wörterbücher und andere Hilfsmittel – auch in elektronischer Form – sind in allen Schreibsituationen zu verwenden, auch bei Schularbeiten und anderen Formen der Leistungsfeststellung.
-An Textkompetenz werden unter den Bedingungen multimedialer Kommunikation höhere und differenziertere Anforderungen gestellt. Texte sind heute selbst zunehmend multimediale Produkte, die eine synästhetische Rezeption erfordern. Textrezeption bzw. Lesen wird verstanden als Interaktion zwischen den Sinnangeboten des Textes und dem Weltwissen und Textwissen der Leserinnen und Leser. Dabei ist eine aktive Auseinandersetzung mit Texten – sowohl emotional als auch argumentativ – zu ermöglichen. Der kognitiv-analysierende Zugang zu Texten soll die Einsicht in die textkonstituierenden Mittel und in die Entstehungsbedingungen von Texten ermöglichen und so die Funktion der Sprache und anderer semiotischer Systeme als Vermittlerin von Wirklichkeiten offen legen. Auf dieser Basis soll die Vielfalt der Deutungsmöglichkeiten von Texten erkannt und genützt werden. Die Ausbildung dieser Fähigkeiten ist für alle Arten von Texten anzustreben, wobei künstlerisch-literarischen Texten eine besondere Bedeutung zukommt.
-Literarische Bildung hat den Schülerinnen und Schülern möglichst vielfältige rezeptive, analytische, produktive und kreative Zugänge zu ästhetischen Texten aller Medienformate und unterschiedlicher Kulturen zu bieten. Die Schülerinnen und Schüler sollen Freude am Lesen finden und dabei lernen, mit Texten emotional, kognitiv und produktiv-handelnd umzugehen, eine eigenständige Interpretation und ästhetisches und kritisches Urteilsvermögen zu entwickeln und unterschiedliche Rezeptionshaltungen zu reflektieren. Die Analyse von Besonderheiten ästhetischer Texte und ihrer Entstehungsbedingungen sowie die Einordnung in den kulturellen und historischen Kontext sind anzustreben. Auszuwählen sind Texte, die repräsentativ für ihre Epoche sind, Bezüge zur Gegenwart aufweisen und das Interesse der Schülerinnen und Schüler erwecken. Die Komplexität der Texte und die Intensität ihrer Auslotung sind der pädagogischen Situation anzupassen. Der Schwerpunkt ist auf Begegnung mit slowenischsprachiger unter besonderer Berücksichtigung der Literatur der Kärntner Sloweninnen und Slowenen zu legen.
-Mediale Bildung im Slowenischunterricht umfasst die Beschäftigung mit allen Arten von Medien, vor allem unter dem Gesichtspunkt der sprachlichen Bildung. Dabei ist sowohl die zentrale Bedeutung der audiovisuellen Medien für die Unterhaltung, Information und die Identitätsfindung von Jugendlichen wie auch die zunehmende Bedeutung der Neuen Medien für alle gesellschaftlichen Bereiche zu berücksichtigen und auch die neue Rolle der Printmedien im medialen Gesamtkontext zu beleuchten. Der Slowenischunterricht hat Mediennutzungskompetenz zu vermitteln, dh die Fähigkeit, sich der Medien zielgerichtet und funktional zu bedienen, wie auch Medienkulturkompetenz, also die Fähigkeit, sich in einer von Medientechnologie stark geprägten Kultur zu orientieren.
-Sprachreflexion ist das Nachdenken über den Bau, die Funktionsweise und die Verwendungsbedingungen von Sprache in synchroner und diachroner Hinsicht. Sie ist einerseits als ein integrales Prinzip aller Bereiche des Slowenischunterrichts zu behandeln, andererseits als ein eigenes Arbeitsfeld. Grammatikwissen (Phonologie, Morphologie, Syntax, Semantik, Textgrammatik, Pragmatik usw.) ist eigenes Bildungsziel, soll den schriftlichen und mündlichen Texterstellungsprozess und die Textkompetenz sowie die Orientierung in den Systemen anderer Sprachen fördern und zur kritischen Analyse von sprachlichen Erscheinungen befähigen. Auszugehen ist von Themen aus der Realität der Schülerinnen und Schüler. Situationen der Sprachaufmerksamkeit sind zu nützen, um mit Wissen über Sprache eigene und andere sprachliche Handlungen besser verstehen und einordnen zu können und mit Sprachvarietäten und Mehrsprachigkeit umgehen zu können. Dazu gehört auch die Auseinandersetzung mit der Rolle und Bedeutung der Sprachen im lokalen, regionalen und internationalen Kontext. In weiterer Folge sind öffentliche Diskussionen (feministische Sprachkritik, politisch korrekte Sprache, Normenkritik, Sprachwandel, politische Kritik in Form der Sprachkritik) in die Unterrichtsarbeit aufzunehmen. Sprachreflexion ist aber auch als Basis für Textinterpretation zu verstehen und als solche Bestandteil literarischer Bildung.
-Zur Sicherung des Unterrichtsertrages bieten sich Einzel-, Team- und Gruppenarbeiten, Projektarbeiten und regelmäßige Hausübungen an. Schularbeiten können, wenn es die räumliche und technische Ausstattung erlaubt und die Schülerinnen und Schüler damit vertraut sind, auch elektronisch verfasst werden. Der Zeitrahmen für Schularbeiten ist dem Abschnitt “Leistungsfeststellung” des Dritten Teiles zu entnehmen.
-**Lehrstoff:**
+Mündliche Kompetenz ist eine grundlegende Voraussetzung und ein Ziel jeder Bildung. Über Gesprächserziehung sind die Entwicklung der Persönlichkeit und die Sprachhandlungskompetenz im privaten und im öffentlichen Bereich zu fördern. In diesem Zusammenhang ist es notwendig, Schülerinnen und Schüler in die unterschiedlichen Bedingungen und Prozesse mündlicher Kommunikation Einblick gewinnen und situations-, personen- und sachgerecht agieren sowie die Möglichkeiten verschiedener Gesprächs- und Redeformen ausloten zu lassen. Dabei sind neben der Mündlichkeit in der persönlichen Kommunikation auch deren mediale Vermittlungsformen zu berücksichtigen.
+Schriftliche Kompetenz ist ein wesentlicher Faktor für die Persönlichkeitsbildung und Voraussetzung für wissenschaftliches Arbeiten, berufliche Tätigkeit und die Teilnahme am gesellschaftlichen Leben. Sie umfasst die Beschäftigung mit Schreiben für sich, Schreiben als Instrument des Lernens und mit Schreiben für andere. Die Lehrerinnen und Lehrer haben die Schreibprozesse der Schülerinnen und Schüler zu begleiten. Schreibmotivation und Freude am Schreiben sind zu fördern. Schülerinnen und Schüler sollen lernen, Verantwortung für ihren eigenen Schreibprozess in allen seinen Phasen zu übernehmen – vom Schreibvorhaben bis zum endredigierten Text. Die Auswahl der Textsorten hat sich weitgehend an der außerschulischen Wirklichkeit, darunter auch an literarischen Vorbildern zu orientieren. Vor allem hat der Schreibunterricht textsortenübergreifend Schreibhaltungen auszubilden. Rechtschreibsicherheit ist anzustreben. Individuelle Rechtschreibschwächen sind durch regelmäßige Übungen abzubauen. Einblicke in den Wandel der Schreibnormen sind zu geben. Wörterbücher und andere Hilfsmittel – auch in elektronischer Form – sind in allen Schreibsituationen zu verwenden, auch bei Schularbeiten und anderen Formen der schriftlichen Leistungsfeststellung. Ihr Einsatz bei Diktaten ist nach Maßgabe der Aufgabenstellung abzuwägen.
+An Textkompetenz werden unter den Bedingungen multimedialer Kommunikation höhere und differenziertere Anforderungen gestellt. Texte sind heute selbst zunehmend multimediale Produkte, die eine synästhetische Rezeption erfordern. Textrezeption bzw. Lesen wird verstanden als Interaktion zwischen den Sinnangeboten des Textes und dem Weltwissen und Textwissen der Leserinnen und Leser. Dabei ist eine aktive Auseinandersetzung mit Texten – sowohl emotional als auch argumentativ – zu ermöglichen. Der analytische Zugang zu Texten soll die Einsicht in die textkonstituierenden Mittel und in die Entstehungsbedingungen von Texten ermöglichen und so die Funktion der Sprache und anderer semiotischer Systeme als Vermittlerin von Wirklichkeiten offen legen. Auf dieser Basis soll die Vielfalt der Deutungsmöglichkeiten von Texten erkannt und genützt werden. Die Ausbildung dieser Fähigkeiten ist für alle Arten von Texten anzustreben, wobei künstlerisch-literarischen Texten eine besondere Bedeutung zukommt.
+Literarische Bildung hat den Schülerinnen und Schülern möglichst vielfältige rezeptive, analytische, produktive und kreative Zugänge zu ästhetischen Texten aller Medienformate und unterschiedlicher Kulturen zu bieten. Die Schülerinnen und Schüler sollen zur Freude am Lesen geführt werden und dabei lernen, mit Texten emotional, kognitiv und produktiv-handelnd umzugehen, eine eigenständige Interpretation und ästhetisches und kritisches Urteilsvermögen zu entwickeln und unterschiedliche Rezeptionshaltungen zu reflektieren. Die Analyse von Besonderheiten ästhetischer Texte und ihrer Entstehungsbedingungen sowie die Einordnung von Texten in den kulturellen und historischen Kontext sind anzustreben. Auszuwählen sind Texte, die repräsentativ für ihre Epoche sind, Bezüge zur Gegenwart aufweisen und das Interesse der Schülerinnen und Schüler erwecken. Die Komplexität der Texte und die Intensität ihrer Auslotung sind der pädagogischen Situation anzupassen. Der Schwerpunkt ist auf die Begegnung mit slowenischsprachiger Literatur unter besonderer Berücksichtigung der slowenischen Literatur in Kärnten zu legen.
+Mediale Bildung im Slowenischunterricht umfasst die Beschäftigung mit allen Arten von Medien, vor allem unter dem Gesichtspunkt der sprachlichen Bildung. Dabei ist sowohl die zentrale Bedeutung der audiovisuellen Medien für die Unterhaltung, Information und die Identitätsfindung von Jugendlichen zu berücksichtigen wie auch die zunehmende Bedeutung der neuen Medien für alle gesellschaftlichen Bereiche und auch die neue Rolle der Printmedien im medialen Gesamtkontext zu beleuchten. Der Slowenischunterricht hat Mediennutzungskompetenz zu vermitteln, dh. die Fähigkeit, sich der Medien zielgerichtet und funktional zu bedienen, wie auch Medienkulturkompetenz, also die Fähigkeit, sich in einer von Medientechnologie stark geprägten Kultur zu orientieren.
+Sprachreflexion ist das Nachdenken über den Bau, die Funktionsweise und die Verwendungsbedingungen von Sprache in synchroner und diachroner Hinsicht. Sie ist einerseits als ein integrales Prinzip aller Bereiche des Slowenischunterrichts zu behandeln, andererseits als ein eigenes Arbeitsfeld. Grammatikwissen (Phonologie, Morphologie, Syntax, Semantik, Textgrammatik, Pragmatik usw.) ist ein eigenes Bildungsziel, soll den schriftlichen und mündlichen Texterstellungsprozess und die Textkompetenz sowie die Orientierung in den Systemen anderer Sprachen fördern und zur kritischen Analyse von sprachlichen Erscheinungen befähigen. Auszugehen ist von Themen aus der Realität der Schülerinnen und Schüler. Situationen der Sprachaufmerksamkeit sind zu nützen, um mit Wissen über Sprache eigene und andere sprachliche Handlungen besser verstehen und einordnen zu können und mit Sprachvarietäten und Mehrsprachigkeit umgehen zu können. Dazu gehört auch die Auseinandersetzung mit der Rolle und Bedeutung der Sprachen im lokalen, regionalen und internationalen Kontext. In weiterer Folge sind öffentliche Diskussionen (feministische Sprachkritik, politisch korrekte Sprache, Normenkritik, Sprachwandel, politische Kritik in Form der Sprachkritik) in die Unterrichtsarbeit aufzunehmen. Sprachreflexion ist aber auch als Basis für Textinterpretation zu verstehen und als solche Bestandteil literarischer Bildung. Sprachreflexion ist ein wichtiger Kompetenzbereich, er soll allerdings im Allgemeinen nicht isoliert, sondern in die übrigen Kompetenzbereiche integriert unterrichtet werden. Im Sinne dieser Integration wurden sprachreflektorische Kompetenzen in dieser Lehrplandarstellung in die übrigen Kompetenzbereiche aufgenommen und mit dem Vermerk (SR) versehen.
+Zur Sicherung des Unterrichtsertrages bieten sich Einzel-, Team- und Gruppenarbeiten, Projektarbeiten und regelmäßige Hausübungen an. Schularbeiten können, wenn es die räumliche und technische Ausstattung erlaubt und die Schülerinnen und Schüler damit vertraut sind, auch elektronisch verfasst werden. Der Zeitrahmen für Schularbeiten ist dem Abschnitt „Leistungsfeststellung“ des Dritten Teiles der Anlage A zu entnehmen.
+**Bildungs- und Lehraufgabe, Lehrstoff:**
+**5. Klasse (1. und 2. Semester)**
+Mündliche Kompetenz
+Hörverständnis: monologischen und dialogischen Redebeiträgen folgen können, dabei Inhalts- und Beziehungsebene unterscheiden
+Sprechsituationen und Sprechanlässe: an verschiedenen Kommunikationssituationen teilnehmen; auf die Angemessenheit des sprachlichen Ausdrucks achten; Mittel der Gedächtnisunterstützung anwenden; Präsentationsformen kennenlernen und anwenden
+Kommunikatives Verhalten: Faktoren kommunikativer Prozesse verstehen und aktiv mitgestalten; Rollen innerhalb verschiedener Kommunikationsprozesse erkennen und anwenden; Anlass und Intention beachten
+Schriftliche Kompetenz
+Schreibhaltungen und Textsorten: unterschiedliche Schreibhaltungen entwickeln; Textsorten aus dem privaten, öffentlichen, journalistischen Leben verfassen, insbesondere Zusammenfassung, Leserbrief, Erörterung
+Schreiben für sich: durch spielerisch-schöpferisches, kreatives Schreiben die eigene Identität entwickeln; Schreiben als Instrument der Wissensaneignung einsetzen; lernprozessunterstützende Textsorten verfassen, auch über Wege der digitalen Medien
+Schreiben für andere: unterschiedliche situative Kontexte beachten: Voraussetzungen und Erwartungen von Leserinnen und Lesern berücksichtigen, um verständlich zu schreiben, um zu überzeugen und zu unterhalten
+Schreibprozess
+- – Planen: verschiedene Techniken der Ideensammlung kennen und gezielt anwenden; Textaufbau erarbeiten; Zeit einteilen
+- – Formulieren: ein der Kommunikationssituation entsprechendes Format wählen und angemessene Sprach- und Schreibnormen einhalten
+- – Überarbeiten: eigene Texte optimieren und dabei Schreibhaltung, Textsorte, Lesererwartungen, Verständlichkeit, Sprachrichtigkeit und Schreibrichtigkeit berücksichtigen
+Rechtschreiben: eigene Rechtschreibschwächen erkennen und abbauen
+Textkompetenz
+Informationen entnehmen/Textinhalt erfassen: lineare und nichtlineare Texte in unterschiedlichen Medien zu verschiedenen Themen auffinden und sie allgemeinen Problembereichen zuordnen; verschiedene Techniken der Texterfassung beherrschen, Merkmale von Textsorten erkennen; Techniken der raschen und zielgerichteten Informationsentnahme anwenden
+Texte interpretieren/Textsinn verstehen: äußere und innere Gliederung eines Textes erkennen und den gedanklichen Aufbau erfassen; Informationen themenorientiert entnehmen und verknüpfen
+Texte reflektieren und bewerten: den Text mit dem eigenen Wissens- und Erfahrungssystem verknüpfen; wichtige und unwichtige Informationen unterscheiden
+Literarische Bildung
+Texte und Kontexte: persönliche Zugänge zu ästhetischen Texten finden und eigene Leseinteressen artikulieren; ästhetische Texte, insbesondere aus der Weltliteratur (Antike) und der mündlich überlieferten Sprachkunst (Volksliteratur), im historischen und kulturellen Kontext erfassen, Bezüge zur Gegenwart herstellen
+Werkpoetik: Kennzeichen ästhetischer Texte kennenlernen; Merkmale von Textarten und Genres feststellen und als Mittel der Textintention verstehen; Ort, Figuren, Geschehen, Zeit als literarische Grundelemente benennen; Erzählerin bzw. Erzähler und lyrisches Ich in ihrer Funktion erfassen; grundlegende filmsprachliche Mittel erfassen
+Rezeption und Interpretation: den Leseprozess auf dem Hintergrund subjektiven Erlebens reflektieren; Inhalte ästhetischer Texte wiedergeben
+Mediale Bildung
+Mediennutzungskompetenz: Wissen aus Medien erfassen; relevante Informationen aus verschiedenen Medienformaten entnehmen; Fertigkeiten des Informationslesens in den digitalen Medien anwenden können: Querlesen, Parallellesen, Hypertextlesen
+Medienkulturkompetenz: unterschiedliche Medienproduktionsformen (Buch und andere Printmedien, Film, Fernsehen, Video, Rundfunk, digitale Medien) kennen und in ihrer Funktion und Wirkung unterscheiden
+**6. Klasse**
+**3. Semester – Kompetenzmodul 3**
+Mündliche Kompetenz
+Hörverständnis: Gesprächen folgen; öffentlichen Sprachgebrauch analysieren und kritisch kommentieren (SR)
+Sprechsituationen und Sprechanlässe: in verschiedenen Kommunikationssituationen vorbereitet sprechen; auf die Angemessenheit des sprachlichen Ausdrucks achten; verantwortungsbewussten Umgang mit eigenen sprachlichen Äußerungen erlernen (SR); Einfachheit, Gliederung, Prägnanz und anregende Zusätze beachten; Rollen innerhalb des Kommunikationsprozesses erkennen und beschreiben; sprachliche Strategien in der Kommunikation reflektieren (SR)
+Kommunikatives Verhalten: Faktoren kommunikativer Prozesse verstehen und aktiv mitgestalten: Redeumgebung erkennen; die sprachliche Herkunft von Gesprächsteilnehmern und Gesprächsteilnehmerinnen und deren unterschiedliche kulturelle Kontexte beachten
+Schriftliche Kompetenz
+Schreibhaltungen und Textsorten: verschiedene Schreibhaltungen beherrschen; Textsorten aus dem öffentlichen und journalistischen Leben verfassen, insbesondere Zusammenfassung, Erörterung, Kommentar
+Schreiben für sich: Schreiben als Instrument der Wissensaneignung einsetzen; lernprozessunterstützende Texte verfassen, auch über Wege der digitalen Medien
+Schreiben für andere: unterschiedliche situative Kontexte beachten: Voraussetzungen und Erwartungen von Leserinnen und Lesern berücksichtigen, um verständlich zu schreiben, um zu überzeugen und zu unterhalten; Texte auf die eigene Schreibabsicht hin ausrichten; rhetorische Mittel verwenden
+Schreibprozess
+- – Planen: verschiedene Techniken der Ideensammlung kennen und gezielt anwenden; Textaufbau erarbeiten
+- – Formulieren: ein dem Text entsprechendes, der Schreibabsicht angemessenes Format wählen und Sprach- und Schreibnormen einhalten
+- – Überarbeiten: eigene Texte optimieren und dabei Schreibhaltung; Textsorte, Lesererwartungen, Verständlichkeit, Sprachrichtigkeit und Schreibrichtigkeit berücksichtigen
+Rechtschreiben: eigene Rechtschreibschwächen erkennen und abbauen
+Textkompetenz
+Informationen entnehmen/Textinhalt erfassen: verschiedene Standpunkte zu einem Thema erkennen; Bezüge zwischen Texten, auch medienübergreifend, herstellen
+Texte interpretieren/Textsinn verstehen: Mittel und Wirkungen schriftlicher Texte und verschiedener Text-Bild-Kombinationen vergleichen
+Texte reflektieren und bewerten: die Beziehung von Sprache und außersprachlicher Wirklichkeit als Problem erkennen (SR); Auswirkungen grammatisch-stilistischer Erscheinungen und semantischer Beziehungen nachvollziehen (SR)
+Literarische Bildung
+Texte und Kontexte: ästhetische Texte, insbesondere aus dem Mittelalter, der Reformation, Gegenreformation und des Barock, im historischen und kulturellen Kontext erfassen, Bezüge zur Gegenwart herstellen; historische Sprachentwicklung kennen (SR); Sprachwandel im Zusammenhang mit gesellschaftlichem Wandel verstehen (SR)
+Werkpoetik: Themen, Stoffe, Motive, Symbole, Mythen erkennen; sprachliche Verfahren in ästhetischen Texten aufzeigen; sprachliche Strategien in der Kommunikation reflektieren (SR); Formen und Wandel literarischer Sprache erkennen und beschreiben (SR)
+Rezeption und Interpretation: Textbeschreibung und Kontexte als Basis für Interpretationsversuche nutzen; Besonderheiten literarischer Sprache und ihre Verbindung zur Alltagssprache der jeweiligen Zeit erkennen (SR); sprachliche Besonderheiten ästhetischer Texte im Unterschied zu nicht-literarischen Texten analysieren können (SR)
+Mediale Bildung
+Mediennutzungskompetenz: neue Medienformate rezeptiv und produktiv nützen; Informationen aus komplexen Datenmengen sichten, beurteilen und auswählen
+Medienkulturkompetenz: Grundkenntnisse über die Entwicklung der Medien erwerben; sprachliche und mediale Kommunikationsmittel verantwortungsbewusst einsetzen
+**4. Semester – Kompetenzmodul 4**
+Mündliche Kompetenz
+Hörverständnis: Gesprächen folgen und in sie situationsangepasst eingreifen
+Sprechsituationen und Sprechanlässe: in verschiedenen Kommunikationssituationen unvorbereitet sprechen; auf die Angemessenheit des sprachlichen Ausdrucks achten; Einfachheit, Gliederung, Prägnanz und anregende Zusätze beachten; Rollen innerhalb des Kommunikationsprozesses bewusst einnehmen; sprachliche Strategien in der persönlichen Kommunikation reflektieren (SR); verantwortungsbewussten Umgang mit eigenen sprachlichen Äußerungen erlernen (SR)
+Kommunikatives Verhalten: sich mit innerer und äußerer Mehrsprachigkeit auseinandersetzen (SR); Faktoren kommunikativer Prozesse verstehen und aktiv mitgestalten: Thema und Inhalt eines Gespräches festlegen und erfassen, symmetrische und asymmetrische Gesprächssituationen erfassen
+Schriftliche Kompetenz
+Schreibhaltungen und Textsorten: verschiedene Schreibhaltungen beherrschen; Textsorten aus dem privaten, öffentlichen Leben verfassen, insbesondere offener Brief, Empfehlung
+Schreiben für sich: durch spielerisch-schöpferisches, kreatives Schreiben die eigene Identität entwickeln; Schreiben als Instrument der Wissensaneignung einsetzen; lernprozessunterstützende Texte verfassen, auch über Interaktionswege der digitalen Medien
+Schreiben für andere: unterschiedliche situative Kontexte beachten: Voraussetzungen und Erwartungen von Leserinnen und Lesern berücksichtigen, um verständlich zu schreiben, um zu überzeugen und zu unterhalten; Texte auf die eigene Schreibabsicht hin ausrichten; rhetorische Mittel verwenden
+Schreibprozess
+- – Planen: verschiedene Techniken der Ideensammlung kennen und gezielt anwenden; Textaufbau erarbeiten
+- – Formulieren: ein dem Text entsprechendes, der Schreibabsicht angemessenes Format wählen und Sprach- und Schreibnormen einhalten
+- – Überarbeiten: eigene Texte optimieren und dabei Schreibhaltung, Textsorte, Lesererwartungen, Verständlichkeit, Sprachrichtigkeit und Schreibrichtigkeit berücksichtigen
+Rechtschreiben: eigene Rechtschreibschwächen erkennen und abbauen
+Textkompetenz
+Texte interpretieren/Textsinn verstehen: sprachliche Besonderheiten nicht-literarischer Texte im Unterschied zu ästhetischen Texten erfassen und nachvollziehbar beschreiben können (SR); Intention sowie sach- und medienspezifische, sprachliche, visuelle und auditive Mittel und deren Wirkung erkennen; die syntaktische, semantische und pragmatische Dimension von sprachlichen Zeichen erfassen (SR)
+Texte reflektieren und bewerten: sprachliche Strategien in der Kommunikation reflektieren (SR); subjektive Bedingungen der Textrezeption reflektieren; fremde Weltsichten und Denkmodelle erfassen und empathisch aufnehmen und einer kritischen Betrachtung unterziehen; eigenes Leseinteresse artikulieren und begründen
+Literarische Bildung
+Texte und Kontexte: ästhetische Texte, insbesondere der Aufklärung und der Romantik, im historischen und kulturellen Kontext erfassen, Bezüge zur Gegenwart herstellen; historische Sprachentwicklung: Sprachwandel im Zusammenhang mit gesellschaftlichem Wandel erkennen (SR); Kennzeichen ästhetischer Texte erarbeiten können; Merkmale ästhetischer Sprache erkennen (SR)
+Werkpoetik: Themen, Stoffe, Motive, Symbole, Mythen erkennen
+Rezeption und Interpretation: Textbeschreibung und Textanalyse in kultureller und sprachlicher Hinsicht als Basis für Interpretationen nutzen können; Formen und Wandel literarischer Sprache erkennen und beschreiben (SR)
+Mediale Bildung
+Mediennutzungskompetenz: Informationen aus komplexen Datenmengen strukturieren; Informationsquellen überprüfen und kritisch würdigen
+Medienkulturkompetenz: Grundkenntnisse über die Entwicklung der Medien erwerben
+**7. Klasse**
+**5. Semester – Kompetenzmodul 5**
+Mündliche Kompetenz
+Hörverständnis: medial vermittelter mündlicher Kommunikation folgen: das Wesentliche erfassen, aktiv zuhören
+Sprechsituationen und Sprechanlässe: in freien und formalisierten Situationen vorbereitet und spontan sprechen; nichtsprachliche Mittel und Techniken des Sprechens erkennen und nützen; Mittel der Rhetorik erkennen und einsetzen
+Schriftliche Kompetenz
+Schreibhaltungen und Textsorten: Schreibhaltungen weiterentwickeln; Textsorten aus dem beruflichen und wissenschaftlichen Leben verfassen, insbesondere Meinungsrede, Textanalyse
+Schreiben für sich: poetisches Schreiben in engem Zusammenhang mit Lesen von und Umgang mit literarischen Texten erproben; Schreiben als Instrument der Erkenntnisgewinnung einsetzen; eigene und fremde Lernprozesse dokumentieren; Verantwortung für den eigenen Lernprozess mit Hilfe geeigneter Schreibformen (zB Mitschrift, Portfolio, Internetdossier) übernehmen
+Schreiben für andere: Texte entsprechend der jeweiligen Kommunikationssituation, Absicht und Textsorte gestalten und stilistische Mittel gezielt einsetzen; zu sprachkritischen Diskursen (zB feministische Sprachkritik, politisch korrekte Sprache) Stellung nehmen (SR)
+Schreibprozess
+- – Planen: Gedanken strukturieren
+- – Formulieren: Sprachebene und Ausdruck an der Situation, an den Adressatinnen und Adressaten, am Thema, an Schreibhaltung und Textsorte und an Sprach- und Schreibnormen orientieren
+- – Überarbeiten: eigene und fremde Texte optimieren und dabei Schreibhaltung, Textsorte, Stil, Lesererwartungen, Verständlichkeit, Sprachrichtigkeit und Schreibrichtigkeit berücksichtigen
+Rechtschreiben: bei orthografischen Problemen zielführende Lösungen finden; Einblicke in den Wandel der Schreibnormen gewinnen
+Textkompetenz
+Texte interpretieren/Textsinn verstehen: den Einfluss von Entstehungsbedingungen auf die Gestaltung von Texten erkennen; Texte in sprachlicher Hinsicht analysieren, sprachliche Erscheinungen in Texten beschreiben und ihre Funktion erkennen; phonologische, lexikalische, semantische, syntaktische, rhetorische, stilistische Analysen durchführen
+Literarische Bildung
+Texte und Kontexte: ästhetische Texte im historischen, kulturellen und biographischen Kontext erfassen; slowenischsprachige Literatur, insbesondere der zweiten Hälfte des 19. Jahrhunderts (von der Romantik zum Realismus), anhand ausgewählter Beispiele kennen und sie im Kontext der Weltliteratur sehen
+Werkpoetik: Themen, Stoffe, Motive, Symbole, Mythen erkennen; das Spannungsfeld von Leserinnen und Lesern, Schriftstellerinnen und Schriftstellern, Markt, Gesellschaft und Politik erschließen; Beziehungen zwischen ästhetischer Welt und Realität problematisieren; Bezüge zwischen Form und Inhalt herstellen
+Rezeption und Interpretation: unterschiedliche Ansätze der Textanalyse erproben; Formen und Wandel literarischer Sprache erkennen und beschreiben (SR)
+Mediale Bildung
+Mediennutzungskompetenz: Informationen aus komplexen Datenmengen erfassen
+Medienkulturkompetenz: Organisationsstrukturen und wechselseitige Durchdringung unterschiedlicher Medienproduktionsformen erfassen; Interessen und Absichten hinter (multi-) medialen Texten und Produkten analysieren und bewerten sowie manipulative Zielsetzungen erkennen
+**6. Semester – Kompetenzmodul 6**
+Mündliche Kompetenz
+Sprechsituationen und Sprechanlässe: Präsentationstechniken – allein und im Team zielorientiert einsetzen; frei vortragen
+Kommunikatives Verhalten: Redeumgebung nützen; Kontextbezogenheit erkennen; Auswirkungen grammatisch-stilistischer Erscheinungen und semantischer Beziehungen nachvollziehen (SR); Fragen stellen und Feedback geben und annehmen können
+Schriftliche Kompetenz
+Schreibhaltungen und Textsorten: Schreibhaltungen weiterentwickeln; Textsorten aus dem literarisch-kulturellen Leben verfassen, insbesondere Textinterpretation
+Schreiben für sich: poetisches Schreiben in engem Zusammenhang mit Lesen von und Umgang mit literarischen Texten erproben; Schreiben als Instrument der Erkenntnisgewinnung einsetzen; eigene und fremde Lernprozesse dokumentieren; Verantwortung für den eigenen Lernprozess mit Hilfe geeigneter Schreibformen (z. B. Mitschrift, Portfolio, Internetdossier) übernehmen
+Schreiben für andere: Texte entsprechend der jeweiligen Kommunikationssituation, Absicht und Textsorte gestalten und stilistische Mittel gezielt einsetzen
+Schreibprozess
+- – Planen: Gedanken strukturieren
+- – Formulieren: Sprachebene und Ausdruck an der Situation, an den Adressatinnen und Adressaten, am Thema, an Schreibhaltung und Textsorte und an Sprach- und Schreibnormen orientieren
+- – Überarbeiten: eigene und fremde Texte optimieren und dabei Schreibhaltung, Textsorte, Stil, Lesererwartungen, Verständlichkeit, Sprachrichtigkeit und Schreibrichtigkeit berücksichtigen
+Rechtschreiben: bei orthografischen Problemen zielführende Lösungen finden; Einblicke in den Wandel der Schreibnormen gewinnen
+Textkompetenz
+Texte interpretieren/Textsinn verstehen: Wechselwirkung von Form und Inhalt aufzeigen; die syntaktische, semantische und pragmatische Dimension von sprachlichen Zeichen erfassen (SR)
+Texte reflektieren und bewerten: den Einfluss persönlicher Wertvorstellungen auf das Urteil erfassen; nichtlineare und lineare Darstellung von Informationen unterscheiden und bewerten
+Literarische Bildung
+Texte und Kontexte: ästhetische Texte im historischen, kulturellen, biographischen und psychologischen Kontext erfassen; slowenischsprachige Literatur, insbesondere der slowenischen Moderne, des Expressionismus und des sozialen Realismus, kennen und sie im Kontext der Weltliteratur sehen; interkulturelle Bezüge (Vielvölkerstaat) kennenlernen; Beispiele künstlerischer Filme kennen (auch Literaturverfilmungen); Merkmale ästhetischer Sprache erkennen (SR)
+Werkpoetik: Themen, Stoffe, Motive, Symbole, Mythen in ihrer Aktualität erkennen; Literatur als Abbild der gesellschaftlichen Entwicklung erkennen; Bezüge zwischen Form und Inhalt herstellen; neue Formen der Epik, Lyrik und Dramatik als neue Formen des Weltverständnisses verstehen; Beziehungen zwischen ästhetischer Welt und Realität problematisieren; Sprachwandel im Zusammenhang mit gesellschaftlichem Wandel erkennen (SR); Sprache, Sprachreflexion und Erzählen als Thema der Literatur verstehen; den Zusammenhang zwischen Sprache und Denken reflektieren (SR)
+Rezeption und Interpretation: unterschiedliche Ansätze der Textanalyse anwenden; Interpretationen auf Basis von Textbeschreibung, Kontexten und Sekundärliteratur vornehmen; Formen und Wandel literarischer Sprache erkennen und beschreiben (SR); sprachliche Varietäten erkennen (SR)
+Mediale Bildung
+Mediennutzungskompetenz: Medien zur Kommunikation nützen und als Basis transkultureller Kontakte fördern
+Medienkulturkompetenz: gesellschaftliche Auswirkungen der Medien erkennen und ihre lebensgestaltenden Funktionen reflektieren
+**8. Klasse – Kompetenzmodul 7**
+**7. Semester**
+Mündliche Kompetenz
+Sprechsituationen und Sprechanlässe: verschiedene sprachliche Register einschließlich der – österreichischen – Standardsprache beherrschen
+Kommunikatives Verhalten: Metakommunikation über geglücktes bzw. missglücktes Kommunikationsverhalten führen
+Schriftliche Kompetenz
+Schreibhaltungen und Textsorten: Textsorten aus dem beruflichen, wissenschaftlichen und literarisch-kulturellen Leben verfassen
+Schreiben für sich: Schreiben als Instrument der Erkenntnisgewinnung einsetzen; eigene und fremde Lernprozesse dokumentieren
+Schreiben für andere: Texte entsprechend der jeweiligen Kommunikationssituation, Absicht und Textsorte gestalten und stilistische Mittel gezielt einsetzen; die syntaktische, semantische und pragmatische Dimension von sprachlichen Zeichen erfassen (SR); Auswirkungen grammatisch-stilistischer Erscheinungen und semantischer Beziehungen beachten (SR)
+Schreibprozess
+- – Planen: Gedanken strukturieren
+- – Formulieren: Sprachverwendung und Ausdruck an der Situation, an den Adressatinnen und Adressaten, am Thema, an Schreibhaltung und Textsorte und an Sprach- und Schreibnormen orientieren; Qualität eigener und fremder Texte beurteilen
+- – Überarbeiten: eigene und fremde Texte optimieren und dabei Schreibhaltung, Textsorte, Stil, Lesererwartungen, Verständlichkeit, Sprachrichtigkeit und Schreibrichtigkeit berücksichtigen
+Rechtschreiben: bei orthografischen Problemen zielführende Lösungen finden; Einblicke in den Wandel der Schreibnormen gewinnen
+Textkompetenz
+Texte interpretieren/Textsinn verstehen: Interpretationen entwickeln (besonders in nichtlinearen Texten Adressat, Intention und Situation analysieren und interpretieren)
+Texte reflektieren und bewerten: durch das Erkennen von Strategien der Beeinflussung politische Mündigkeit erlangen; die Fähigkeit der Perspektivenübernahme und der kritischen Betrachtung von Perspektiven fördern
+Literarische Bildung
+Texte und Kontexte: ästhetische Texte, insbesondere der Literatur im 2. Weltkrieg, im historischen und kulturellen Kontext erfassen; slowenischsprachige Literatur vom 2. Weltkrieg bis zur Gegenwart anhand ausgewählter Beispiele kennen und sie im Kontext der Weltliteratur (unter besonderer Berücksichtigung der Literatur Ost- und Südosteuropas) und der regionalen Literatur sehen; Kennzeichen ästhetischer Texte erarbeiten können; Merkmale ästhetischer Sprache erkennen (SR)
+Werkpoetik: Themen, Stoffe, Motive, Symbole, Mythen in ihrer Aktualität erkennen; Wechselwirkungen literarischer und filmischer Erzählweisen deuten; unterschiedliche Wirkungen verbaler, visueller, akustischer Ausdrucksmöglichkeiten erfassen; neue Formen der Epik, Lyrik und Dramatik als neue Formen des Weltverständnisses verstehen; Sprachwandel im Zusammenhang mit gesellschaftlichem Wandel erkennen (SR); literarische Sprache, ihre Formen, ihren Wandel, ihre Besonderheiten und Verbindungen zur Alltagssprache beachten
+Rezeption und Interpretation: verstehen, auf welche Weise Texten Bedeutung zugeschrieben wird: über unterschiedliche Ansätze der Textinterpretation verfügen; grammatisch-stilistische Erscheinungen und semantische Beziehungen beschreiben können (SR)
+Mediale Bildung
+Mediennutzungskompetenz: über Entscheidungskompetenz verfügen; Informationsquellen überprüfen und kritisch würdigen
+Medienkulturkompetenz: Mediensprachen als semiotische Systeme verstehen
+**8. Semester**
 **Mündliche Kompetenz**
-**5. und 6. Klasse:**
-Hörverständnis
-- – Gesprächen folgen und in sie situationsangepasst eingreifen
-- – Inhalts- und Beziehungsebene unterscheiden
-Sprechsituationen und Sprechanlässe
-- – in verschiedenen Kommunikationssituationen vorbereitet und unvorbereitet sprechen
-- – auf die Angemessenheit des sprachlichen Ausdrucks achten
-- – Einfachheit, Gliederung, Prägnanz und anregende Zusätze beachten
-- – Mittel der Gedächtnisunterstützung anwenden
-- – Präsentationsformen anwenden
-- – Rollen innerhalb des Kommunikationsprozesse wahrnehmen
-Kommunikatives Verhalten
-Faktoren kommunikativer Prozesse verstehen und aktiv mitgestalten:
-- – Anlass und Intention bewusst machen; Redeumgebung erkennen
-- – Thema und Inhalt eines Gespräches festlegen und erfassen
-- – symmetrische und asymmetrische Gesprächssituationen erfassen
-- – die sprachliche Herkunft von Gesprächsteilnehmern und Gesprächsteilnehmerinnen und deren unterschiedliche kulturelle Kontexte beachten
-**7. und 8. Klasse:**
-Hörverständnis
-- – medial vermittelter mündlicher Kommunikation folgen, das Wesentliche erfassen, aktiv zuhören, Fragen stellen und Feedback
-geben und annehmen können
-Sprechsituationen und Sprechanlässe
-- – in freien und formalisierten Situationen vorbereitet und spontan sprechen
-- – verschiedene sprachliche Register einschließlich der Standardsprache beherrschen
-- – nichtsprachliche Mittel und Techniken des Sprechens erkennen und nützen
-- – Mittel der Rhetorik nutzen
-- – frei vortragen
-- – Präsentationstechniken allein und im Team zielorientiert einsetzen
-- – Kommunikationsorganisation wahrnehmen
-Kommunikatives Verhalten
-Bedingungen reflektieren, um sie kreativ mitgestalten zu können:
-- – Kontextbezogenheit erkennen
-- – Redeumgebung nützen
-- – mediengerechtes Verhalten einnehmen
-Metakommunikation über geglücktes bzw. missglücktes Kommunikationsverhalten führen
-**Schriftliche Kompetenz**
-**5. und 6. Klasse:**
-Schreibhaltungen und Textsorten
-- – Textsorten aus dem privaten, öffentlichen, journalistischen Leben verfassen
-- – verschiedene Schreibhaltungen entwickeln
-- – Schreiben für sich
-- – durch spielerisch-schöpferisches, kreatives Schreiben die eigene Identität entwickeln;
-- – Schreiben als Instrument der Wissensaneignung einsetzen;
-- – lernprozessunterstützende Textsorten verfassen, auch über Interaktionswege der Neuen Medien
-- – Schreiben für andere
-- – Voraussetzungen und Erwartungen von Leserinnen und Lesern berücksichtigen, um verständlich zu schreiben, um zu überzeugen und zu unterhalten;
-- – Texte auf die eigene Schreibabsicht hin ausrichten; rhetorische Mittel verwenden
-Schreibprozess
-- – Planen
-- – verschiedene Techniken der Ideensammlung kennen und gezielt anwenden, Textaufbau erarbeiten
-- – Zeit einteilen
-- – Formulieren
-- – ein dem Text entsprechendes, der Schreibabsicht angemessenes Format wählen und Sprach- und Schreibnormen einhalten
-- – Überarbeiten
-- – eigene Texte optimieren und dabei Schreibhaltung, Textsorte, Lesererwartungen, Verständlichkeit, Sprachrichtigkeit und Schreibrichtigkeit berücksichtigen
-- – Rechtschreiben
-- – eigene Rechtschreibschwächen erkennen und abbauen
-**7. und 8. Klasse:**
-Schreibhaltungen und Textsorten
-- – Textsorten aus dem beruflichen, wissenschaftlichen und literarisch-kulturellen Leben verfassen; Schreibhaltungen weiterentwickeln
-- – Schreiben für sich
-  - – poetisches Schreiben in engem Zusammenhang mit Lesen von und Umgang mit literarischen Texten
-  - – Schreiben als Instrument der Erkenntnisgewinnung
-  - – eigene und fremde Lernprozesse dokumentieren
-  - – Verantwortung für den eigenen Lernprozess übernehmen
-- – Schreiben für andere
-  - – Texte entsprechend der jeweiligen Kommunikationssituation, Absicht und Textsorte gestalten und stilistische Mittel gezielt einsetzen
-Schreibprozess
-- – Planen
-  - – Gedanken strukturieren
-- – Formulieren
-  - – Sprachverwendung und Ausdruck an der Situation, an den Adressatinnen und Adressaten, am Thema, an Schreibhaltung und Textsorte und an Sprach- und Schreibnormen orientieren
-- – Überarbeiten
-  - – eigene und fremde Texte optimieren und dabei Schreibhaltung, Textsorte, Stil, Lesererwartungen, Verständlichkeit, Sprachrichtigkeit und Schreibrichtigkeit berücksichtigen
-  - – Qualität eigener und fremder Texte einschätzen und beurteilen
-- – Rechtschreiben
-  - – bei orthografischen Problemen zielführende Lösungen finden
-  - – Einblicke in den Wandel der Schreibnormen gewinnen
-**Textkompetenz**
-**5. und 6. Klasse:**
-- – eigenes Leseinteresse artikulieren und begründen
-- – Texte in unterschiedlichen Medien zu verschiedenen Themen auffinden und sie allgemeinen Problembereichen zuordnen
-- – Textinhalt erfassen, Textsinn verstehen, den Text reflektieren und bewerten
-- – verschiedene Techniken der Texterfassung beherrschen, Merkmale von Textsorten erkennen
-- – äußere und innere Gliederung eines Textes erkennen und den gedanklichen Aufbau erfassen
-- – Techniken der raschen und zielgerichteten Informationsentnahme anwenden
-- – wichtige und unwichtige Informationen unterscheiden, Informationen themenorientiert entnehmen und verknüpfen
-- – den Text mit dem eigenen Wissens- und Erfahrungssystem verknüpfen
-- – verschiedene Standpunkte zu einem Thema erkennen (zB Textvergleich)
-- – Bezüge zwischen Texten, auch medienübergreifend, herstellen
-- – Mittel und Wirkungen schriftlicher Texte und verschiedener Text-Bild-Kombinationen vergleichen
-- – Intention sowie sach- und medienspezifische, sprachliche, visuelle und auditive Mittel und deren Wirkung erkennen
-- – subjektive Bedingungen der Textrezeption reflektieren; fremde Weltsichten und Denkmodelle erfassen und empathisch aufnehmen und einer kritischen Betrachtung unterziehen
-**7. und 8. Klasse:**
-- – den Einfluss von Entstehungsbedingungen auf die Gestaltung von Texten erkennen
-- – Texte in sprachlicher Hinsicht analysieren, sprachliche Erscheinungen in Texten beschreiben und ihre Funktion erkennen; Phonologische, lexikalische, semantische, syntaktische, rhetorische, stilistische Analysen durchführen
-- – Wechselwirkung von Form und Inhalt aufzeigen
-- – Interpretationen entwickeln
-- – durch das Erkennen von Strategien der Beeinflussung politische Mündigkeit erlangen
-- – den Einfluss persönlicher Wertvorstellungen auf das Urteil erfassen
-- – die Fähigkeit der Perspektivenübernahme und der kritischen Betrachtung von Perspektiven fördern; moralische, ethische Fragen differenziert erfassen
-**Literarische Bildung**
-**5. und 6. Klasse:**
-Texte und Kontexte
-- – persönliche Zugänge zu ästhetischen Texten finden und eigene Leseinteressen artikulieren und begründen
-- – ästhetische Texte im historischen und kulturellen Kontext erfassen:
-- – literarische Zeugnisse unterschiedlicher Kulturen aus der Antike und dem Mittelalter kennen und Bezüge zur Gegenwart herstellen; Beispiele slowenischsprachiger Literatur von Beginn der Neuzeit bis zum Ende der Aufklärung kennen und sie in den Kontext europäischer Literatur stellen
-Werkpoetik
-- – Kennzeichen ästhetischer Texte kennen
-- – Merkmale von Textarten und Genres feststellen und als Mittel der Textintention verstehen
-- – Ort, Figuren, Geschehen, Zeit als literarische Grundelemente benennen, Erzählerin bzw. Erzähler und lyrisches Ich in ihrer Funktion erfassen
-- – Themen, Stoffe, Motive, Symbole, Mythen erkennen
-- – sprachliche Verfahren in ästhetischen Texten aufzeigen, filmsprachliche Mittel erfassen
-Rezeption und Interpretation
-- – den Leseprozess auf dem Hintergrund subjektiven Erlebens reflektieren
-- – Inhalte ästhetischer Texte wiedergeben
-- – Interpretationsversuche auf Basis von Textbeschreibung und Kontexten anstellen
-- – unterschiedliche Ansätze der Textanalyse erproben
-**7. und 8. Klasse:**
-Texte und Kontexte
-- – ästhetische Texte im historischen, kulturellen, biografischen, psychologischen und philosophischen Kontext erfassen
-- – slowenischsprachige Literatur vom 19. Jahrhundert bis zur Gegenwart anhand ausgewählter Beispiele kennen und sie im Kontext der Weltliteratur (unter besonderer Berücksichtigung der Literaturen Ost- und Südosteuropas) und der regionalen Literatur sehen
-- – multikulturelle Bezüge (Vielvölkerstaat, ethnische Minderheiten, Migration usw.) kennen lernen
-- – Beispiele künstlerischer Filme kennen
-- – das Spannungsfeld von Leserinnen und Lesern, Schriftstellerinnen und Schriftstellern, Markt, Gesellschaft und Politik erschließen
-Werkpoetik
-- – unterschiedliche Wirkungen verbaler, visueller, akustischer Ausdrucksmöglichkeiten erfassen
-- – Bezüge zwischen Form und Inhalt herstellen; neue Formen der Epik, Lyrik und Dramatik als neue Formen des Weltverständnisses verstehen
-- – Themen, Stoffe, Motiven, Symbole, Mythen in ihrer Aktualität erkennen
-- – Beziehungen zwischen ästhetischer Welt und Realität problematisieren
-- – Sprache, Sprachreflexion und Erzählen als Thema der Literatur verstehen
-- – Wechselwirkungen literarischer und filmischer Erzählweisen aufzeigen, Filmsemiotik wahrnehmen
-Rezeption und Interpretation
-- – sich im aktuellen und historischen Textuniversum zurechtfinden
-- – Rezeptionsverhalten als Identifikation, Projektion und Distanzierung erkennen
-- – unterschiedliche Ansätze der Textanalyse erproben
-- – Interpretationen auf Basis von Textbeschreibung, Kontexten und Sekundärliteratur vornehmen
-- – verstehen, auf welche Weise Texten Bedeutung zugeschrieben wird
-- – zu einem eigenen begründeten Urteil kommen
-**Mediale Bildung**
-**5. bis 8. Klasse:**
-Mediennutzungskompetenz entwickeln
-- – Wissen aus Medien erfassen: Informationen aus verschiedenen Medienformaten entnehmen
-- – Daten aus komplexen konventionell oder elektronisch gespeicherten Datenmengen selektieren, analysieren, strukturieren, interpretieren und online oder offline präsentieren
-- – Fertigkeiten des Informationslesens in den Neuen Medien anwenden: Querlesen, Parallellesen, Wahrscheinlichkeitslesen, Hypertextlesen, multimediales Lesen usw.
-- – über Orientierungskompetenz, Strategiekompetenz und Entscheidungskompetenz verfügen
-- – die Neuen Medienformate rezeptiv und produktiv nützen
-- – Medien zur Kommunikation nützen und als Basis multikultureller Kontakte fördern
-Medienkulturkompetenzen entwickeln
-- – unterschiedliche Medienproduktionsformen (Buch und andere Printmedien, Film, Fernsehen, Video, Rundfunk, Neue Medien) kennen sowie ihre Organisationsstrukturen und wechselseitige Durchdringung erfassen
-- – historische Grundkenntnisse über die Entwicklung der Medien erwerben
-- – gesellschaftliche Auswirkungen der Medien erkennen und ihre lebensgestaltenden Funktionen reflektieren
-- – Interessen und Absichten hinter (multi-)medialen Texten und Produkten analysieren und bewerten sowie manipulative Zielsetzungen erkennen
-- – Mediensprachen als semiotische Systeme verstehen
-- – sprachliche und mediale Kommunikationsmittel verantwortungsbewusst einsetzen
-- – künstlerische Ausdrucksformen in allen Medien (Buch und andere Printmedien, Theater; Film, Fernsehen, Video, Rundfunk, Neue Medien) rezipieren, vergleichen und zueinander in Beziehung setzen
-**Sprachreflexion**
-**5. bis 8. Klasse:**
-Sprachliche und grammatische Phänomene
-- – grammatische Phänomene in ihrem Kontext reflektieren
-- – die syntaktische, semantische und pragmatische Dimension von sprachlichen Zeichen erfassen
-- – Auswirkungen grammatisch-stilistischer Erscheinungen und semantischer Beziehungen nachvollziehen
-- – mit Sprachwandel in verschiedenen Formen als gesellschaftlichen Wandel vertraut werden:
-- – historische Sprachentwicklung, gegenseitige Beeinflussung von Sprachen und Varietäten, Normenwandel als Auseinandersetzung mit dem Phänomen sprachlicher Normen
-- – die Beziehung von Sprache und außersprachlicher Wirklichkeit als Problem erkennen
-- – den Zusammenhang zwischen Sprache und Denken überlegen
-Sprach- und Kommunikationsverhalten
-- – sprachliche Strategien in der persönlichen Kommunikation reflektieren
-- – verantwortungsbewussten Umgang mit eigenen sprachlichen Äußerungen erlernen
-- – öffentlichen Sprachgebrauch analysieren und kritisieren
-- – zu sprachkritischen Diskursen (feministische Sprachkritik, political correctness) beitragen
-Beziehungen zwischen Sprachvarianten und Sprachen
-- – sich mit innerer und äußerer Mehrsprachigkeit auseinandersetzen
-Literarische Sprache
-- – literarische Sprache, ihre Formen, ihren Wandel, ihre Besonderheiten und Verbindungen zur Alltagssprache beachten
-**Geschichte und Sozialkunde/Politische Bildung**
+Sprechsituationen und Sprechanlässe: Kommunikationsorganisation wahrnehmen – mit besonderer Berücksichtigung von Präsentationsformen
+Kommunikatives Verhalten: Bedingungen reflektieren, um sie kreativ mitgestalten zu können: Mediengerechtes Verhalten einschätzen und einnehmen
+Schriftliche Kompetenz
+Schreibhaltungen und Textsorten: Schreibhaltungen in Hinblick auf Textsorten optimieren
+Schreiben für andere: Texte entsprechend der jeweiligen Kommunikationssituation, Absicht und Textsorte gestalten und stilistische Mittel gezielt einsetzen
+Schreibprozess: Qualität eigener und fremder Texte beurteilen
+Rechtschreiben: bei orthografischen Problemen zielführende Lösungen finden
+Textkompetenz
+Texte reflektieren und bewerten: moralische, ethische Fragen differenziert erfassen
+Literarische Bildung
+Texte und Kontexte: interkulturelle Bezüge (ethnische Minderheiten, Migration) kennenlernen; Merkmale ästhetischer Sprache erkennen (SR)
+Werkpoetik: Beziehungen zwischen ästhetischer Welt und Realität problematisieren
+Rezeption und Interpretation: Phänomene des Sprachwandels in der Gegenwartssprache reflektieren (SR)
+Mediale Bildung
+Medienkulturkompetenz: künstlerische Ausdrucksformen in allen Medien rezipieren, vergleichen und zueinander in Beziehung setzen
+**GESCHICHTE UND SOZIALKUNDE/POLITISCHE BILDUNG**
 Wie im Lehrplan des Gymnasiums, Anlage A, jedoch mit folgendem Zusatz:
-Im Abschnitt „Bildungs- und Lehraufgabe” ist anzufügen:
-„Als integrierender Bestandteil des Lehrplans ist auf allen Schulstufen auch die Geschichte der Slowenen zu behandeln.”
-**MATHEMATIK**
+Im Abschnitt „Bildungs- und Lehraufgabe“ ist anzufügen:
+„Als integrierender Bestandteil des Lehrplans ist auf allen Schulstufen auch die Geschichte der Slowenen zu behandeln.“
+MATHEMATIK
 Wie im Lehrplan des Realgymnasiums, Anlage A.
-**BIOLOGIE UND UMWELTKUNDE**
+BIOLOGIE UND UMWELTKUNDE
 Wie im Lehrplan des Realgymnasiums, Anlage A.
-**CHEMIE**
+CHEMIE
 Wie im Lehrplan des Realgymnasiums, Anlage A.
-**PHYSIK**
+PHYSIK
 Wie im Lehrplan des Realgymnasiums, Anlage A.
-**DARSTELLENDE GEOMETRIE**
+DARSTELLENDE GEOMETRIE
 Wie im Lehrplan des Realgymnasiums, Anlage A.
 **SLOWENISCH**
-**(als Wahlpflichtgegenstand)**
-**Bildungs- und Lehraufgabe:**
+**(Wahlpflichtgegenstand)**
+**Bildungs- und Lehraufgabe (für alle Klassen):**
 Das Ziel des Wahlpflicht-Unterrichts ist, den Schülerinnen und Schülern gemäß ihrer Interessen eine Erweiterung bzw. Vertiefung ihres Bildungshorizontes zu bieten.
-**Didaktische Grundsätze:**
-Didaktische Hinweise sind dem Abschnitt “Stärken von Selbsttätigkeit und Eigenverantwortung” des Zweiten Teiles zu entnehmen.
-Die im Pflichtgegenstand vorgesehenen didaktischen Grundsätze sind im besonderen Maße anzuwenden, vor allem die Ausführungen zum fächerübergreifenden und handlungsorientierten Unterricht.
-**Lehrstoff:**
-Wie Lehrplan des Pflichtgegenstandes Slowenisch. Darüber hinaus:
+**Didaktische Grundsätze (für alle Klassen):**
+Didaktische Hinweise sind dem Abschnitt „Stärken von Selbsttätigkeit und Eigenverantwortung“ des Zweiten Teiles zu entnehmen.
+Die im Pflichtgegenstand vorgesehenen didaktischen Grundsätze sind im besonderen Maße anzu wenden, vor allem die Ausführungen zum fächerübergreifenden und handlungsorientierten Unterricht.
+**Bildungs- und Lehraufgabe, Lehrstoff:**
+Wie Lehrplan des Pflichtgegenstandes Slowenisch im betreffenden Semester der besuchten Schulstufe.
+Darüber hinaus:
 - – Entwicklung spezieller Interessen auch in Hinblick auf die weitere Ausbildung und spätere Berufsziele
-- – Entwicklung eines vertieften Verständnisses für wissenschaftliche Fragestellungen und Arbeitsweisen der Literatur-, Sprach- und Translationswissenschaft,
+- – Entwicklung eines vertieften Verständnisses für wissenschaftliche Fragestellungen und Arbeitsweisen der Slowenistik
 - – kreative Bearbeitung verschiedener Bereiche des Slowenischunterrichts
 
 ## Anl. 1/sp
-<!-- {"label":"Anl. 1/sp","id":"NOR40101288","since":"2008-09-01","amended_by":"BGBl. II Nr. 290/2008"} -->
+<!-- {"label":"Anl. 1/sp","id":"NOR40186565","since":"2017-09-01","amended_by":"BGBl. II Nr. 219/2016"} -->
 
 **Anlage A/sp**
 **LEHRPLAN DES REALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER SPORTLICHEN AUSBILDUNG**
@@ -6924,7 +7836,7 @@ Wie Anlage A.
 | Physik | 5-9 | (III) |
 | Musikerziehung | 6-11 | (IVa) |
 | Bildnerische Erziehung | 7-12 | (IVa) |
-| Technisches Werken 3) Textiles Werken 3) | /Dokumente/Bundesnormen/NOR40101288/image001.png | 3-6 | IV |
+| Technisches Werken 3) Textiles Werken 3) | /Dokumente/Bundesnormen/NOR40186565/image001.png | 3-6 | IV |
 | Bewegung und Sport | 7 | 7 | 7 | 8 | 29 | (IVa) |
 | Verbindliche Übungen |
 | Berufsorientierung | – | 0-1 | 0-1 | 0-1 | 0-4 4) | III5) |
@@ -6956,7 +7868,7 @@ Wie Anlage A für das Realgymnasium. Die Durchführung von Förderstunden ist in
 | Physik | – | 1 | 2 | 2 | 5 | (III) |
 | Musikerziehung | 2 | 2 | 2 | 1 | 7 | (IVa) |
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
-| Technisches Werken 2) 3) Textiles Werken 2) 3) | /Dokumente/Bundesnormen/NOR40101288/image001.png | 2 | 2 | 4 | IV |
+| Technisches Werken 2) 3) Textiles Werken 2) 3) | /Dokumente/Bundesnormen/NOR40186565/image001.png | 2 | 2 | 4 | IV |
 | Bewegung und Sport | 7 | 7 | 7 | 8 | 29 | (IVa) |
 | Verbindliche Übung |
 | Berufsorientierung | x 3) | x 3) | III4) |
@@ -6986,12 +7898,12 @@ Wie Anlage A für das Realgymnasium. Die Durchführung von Förderstunden ist in
 | Physik | – | 2 | 2 | 2 | 6 | (III) |
 | Psychologie und Philosophie | – | – | 2 | 2 | 4 | III |
 | Informatik | 2 | – | – | – | 2 | II |
-| Musikerziehung | 2 | /Dokumente/Bundesnormen/NOR40101288/image002.png | 1 1) | – | – | 2 | /Dokumente/Bundesnormen/NOR40101288/image002.png | +1 | (IVa) |
+| Musikerziehung | 2 | /Dokumente/Bundesnormen/NOR40186565/image002.png | 1 1) | – | – | 2 | /Dokumente/Bundesnormen/NOR40186565/image002.png | +1 | (IVa) |
 | Bildnerische Erziehung | 2 | 2 |
 | Bewegung und Sport *) | 7 | 7 | 7 | 5 | 26 | (IVa) |
 | Sportkunde *) | 1 | 1 | 2 | 2 | 6 | III 1a) |
 | Summe der Pflichtgegenstände | 33 | 30 | 33 | 33 | 129 |
-| /Dokumente/Bundesnormen/NOR40101288/image003.png |
+| /Dokumente/Bundesnormen/NOR40186565/image003.png |
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 | Gesamtwochenstundenzahl aa) + bb) | 135 |
 _________________________
@@ -7103,85 +8015,227 @@ Der Zeitrahmen für die Durchführung von Schularbeiten beträgt:
 **Oberstufe**
 Siehe die Verordnung BGBl. Nr. 37/1989 in der jeweils geltenden Fassung.
 **SPORTKUNDE**
+**Bildungs- und Lehraufgabe (5. bis 8. Klasse):**
+Der Unterrichtsgegenstand Sportkunde hat die Aufgabe, den Schülerinnen und Schülern bewegungs- und sportbezogene Kompetenzen zu vermitteln. Darüber hinaus sollen sie zu einem kritisch-konstruktiven und verantwortungsbewussten Verständnis von Bewegung, Spiel und Sport befähigt werden.
+Die Schülerinnen und Schüler erwerben daher in der Auseinandersetzung mit unterschiedlichen Themen der Bewegungs- und Sportkultur ein handlungsleitendes Wissen in grundlegender und exemplarisch vertiefter Form und lernen komplexe Zusammenhänge verstehen. Des Weiteren sollen die Schülerinnen und Schüler in der Lage sein, sporttheoretische Kenntnisse auf neue Situationen zu übertragen sowie diese in sportpraktischen Handlungsfeldern anzuwenden. Schließlich geht es darum, Erscheinungsformen, Vorgänge sowie positive und negative Auswirkungen sportlichen Handelns bezogen sowohl auf das Individuum als auch auf die Gesellschaft zu erkennen, einzuordnen und bewerten zu können.
+Die kompetenz- und themenorientierten Lernprozesse sind so zu gestalten, dass die Schülerinnen und Schüler ihre Kenntnisse (Wissen), Fähigkeiten und Fertigkeiten (Können) sowie Einstellungen (Wollen) einbringen können und diese wiederum durch das unterrichtliche Handeln selbst entsprechend entwickelt werden.
+Der themenorientierte Lehrplan für den Unterrichtsgegenstand Sportkunde ist in Form eines mehrstufigen Schemas gegliedert, dessen erste Ebene von vier Kompetenzbereichen gebildet wird:
+- – Bewegung und sportliche Techniken
+- – Optimierung sportlicher Leistung
+- – Themen und Wertfragen des Sports
+- – Gesellschaftliche Dimensionen des Sports
+Die Kompetenzbereiche werden durch Kompetenzen präzisiert, denen jeweils exemplarische Lehrstoffhinweise zugeordnet sind. Aus diesen sollen daher Lerninhalte im Sinne eines handlungs- und themenorientieren Unterrichts ausgewählt werden.
+Die formulierten Kompetenzen beschreiben in unterschiedlichen Anforderungsniveaus die verbindlich zu erbringenden Lernleistungen der Schülerinnen und Schüler. Diese Kompetenzbeschreibungen bilden daher einerseits eine Grundlage für die konkrete Unterrichtsplanung, auf der anderen Seite liefern sie eine Orientierung für die Erarbeitung von Aufgabenstellungen, mit deren Hilfe die Kompetenzentwicklung (Lernerfolg) der Schülerinnen und Schüler evaluiert und somit sichtbar werden kann.
+**Beitrag zu den Bildungsbereichen der Schule (5. bis 8. Klasse):**
+Der Unterrichtsgegenstand Sportkunde trägt mit seiner Ausrichtung auf kompetenzorientiertes Lernen sowie aufgrund der thematisch-inhaltlichen Vielfalt (Lehrstoff) wesentlich zu übergeordneten Bildungsbereichen bei.
+- – Sprache und Kommunikation:
+Beobachtung, Beschreibung und Bewertung von Bewegung; Besonderheiten der Sportsprache (schriftlich, mündlich) als Mittel der Verständigung in Bewegung, Spiel und Sport; verbale und nonverbale Kommunikation; Medienkompetenz; Meinungsbildung; Argumentation und Diskussion ua.
+- – Mensch und Gesellschaft:
+Kooperation; Rollen und Funktionen; Fairness und Fairplay; Wagnis und Risiko; Instrumentalisierung und Manipulation; Inklusion und Exklusion; Gleichstellung; soziale Netzwerke; interkulturelles Verständnis; politische, ökonomische und soziale Aspekte; Kommerzialisierung; Sport und Sportwissenschaft als Systeme ua.
+- – Natur und Technik:
+Ökologische Aspekte von Bewegung und Sport; neue Medien und Technologien; Forschung, Innovation und Entwicklung; sportbezogene Tests und Messverfahren einschließlich statistischer Methoden; Kontrollsysteme; Sicherheit ua.
+- – Gesundheit und Bewegung:
+Grundlagen und Funktionen des Bewegungsapparates; Belastung und Anpassung; Gesetzmäßigkeiten, Prinzipien und Methoden der Prävention und des Trainings; psycho-physische und soziale Anforderungen; Kognition, Emotion und Motivation; Bewegung und Ernährung; Risikoverhalten; Zusammenhang von Bewegung und Lebensqualität ua.
+- – Kreativität und Gestaltung:
+Sport, Kunst und Kultur; Bewegung als Mittel der Darstellung und Gestaltung; Funktionalität und Design; Sportveranstaltungen und Medien ua.
+**Didaktische Grundsätze (5. bis 8. Klasse):**
+Der Lehrplan für Sportkunde legt die zentralen fachlichen Kompetenzen des Gegenstandes vor allem im Hinblick auf deren Überprüfbarkeit fest. Darüber hinaus gegebene Freiräume sind aber zur Vertiefung und Erweiterung auch in fächerübergreifender Form und zu einer schulbezogenen Schwerpunktsetzung zu nutzen. Den einzelnen Kompetenzen ist jeweils ein Lehrstoff zugeordnet, aus dem exemplarisch und im Sinne eines themenorientierten Unterrichts auszuwählen ist. Bei der Planung ist in jedem Fall aber so viel an Unterrichtszeit vorzusehen, dass die angepeilten Kompetenzen tatsächlich entwickelt werden.
+Der kompetenzorientierte Lehrplan folgt ab der 9. Schulstufe einer aufbauenden Systematik und ist ab der 10. Schulstufe nach Semestern gegliedert. Die angeführten Kompetenzen sind in den jeweiligen Schulstufen verbindlich zu erarbeiten.
+Lehren und Lernen bilden wechselseitig aufeinander bezogene Prozesse, für deren Gelingen didaktische Grundsätze und geeignete unterrichtsmethodische Maßnahmen die Voraussetzung bilden:
+- – Handlungs- und problemorientiertes Lernen:
+Lernen ist grundsätzlich als Prozess der Auseinandersetzung eines Menschen mit seiner Lebenswirklichkeit zu verstehen. Deshalb wird im Unterricht versucht, vornehmlich an konkreten Lebenssituationen anzuknüpfen und diese in den Unterricht einzubeziehen. Das Erschließen und Reflektieren solcher Situationen soll die Schülerinnen und Schüler in die Lage versetzen, die eigenen Erlebnisse und Erfahrungen zu prüfen, zu relativieren und neu zu ordnen. Dazu gehören ein selbsttätiges und zumindest phasenweise auch ein mit- und selbstbestimmtes Handeln im Unterricht.
+Dieser Grundsatz korrespondiert eng mit der Forderung nach problem- und aufgabenorientiertem Lernen. Es geht dabei um die Fähigkeit, eine Problem- oder Aufgabenstellung zu generieren, klar zu formulieren und zu analysieren. In der nächsten Phase müssen Ideen für eine Lösung überlegt und ausgearbeitet sowie geeignete Wege erprobt werden. Den Abschluss bilden deren Präsentation und nach Möglichkeit ein Transfer auf andere Themenfelder.
+- – Wissenschaftsorientierung:
+Das Prinzip der Wissenschaftsorientierung und Wissenschaftspropädeutik gilt für Sportkunde in gleicher Weise wie für alle anderen Fächer. Das bedeutet auf inhaltlicher Ebene, dass der Lehrstoff weitgehend dem aktuellen Stand wissenschaftlicher Erkenntnis zu entsprechen hat. Weiter gehört dazu die Fähigkeit, einfache (vor-) wissenschaftliche Methoden zu kennen und anwenden zu können. Um einer unkritischen Wissenschaftsgläubigkeit entgegenzuwirken, sind (sport-)wissenschaftliche Erkenntnisse und Verfahren schließlich so zu vermitteln, dass auch die Überholbarkeit und Widersprüchlichkeit von Theorien und die Grenzen einzelwissenschaftlicher Untersuchungen deutlich gemacht werden.
+- – Fachlicher und fächerübergreifender Unterricht:
+Im Hinblick auf den Grundsatz des exemplarischen Lernens geht es gleichrangig sowohl um eine vertiefende Erarbeitung besonders bedeutsamer Lerninhalte als auch um die Vermittlung von orientierendem Wissen. Darüber hinaus kommen gemäß den didaktischen Prinzipien der Themenorientierung und des Spiralcurriculums Kompetenzen auch in aufbauender und erweiternder Form vor.
+Neben der Vernetzung zwischen den Kompetenzen innerhalb des Unterrichtsgegenstandes Sportkunde sollen Formen des fächerverbindenden und -übergreifenden Lernens nach Möglichkeit angewendet werden.
+- – Theorie-Praxis-Verbindung:
+Bei Themenfeldern, wo inhaltlich eine Verknüpfung zwischen sportpraktischem und sporttheoretischem Lernen möglich ist, ist dies unbedingt anzustreben. Dabei werden Fragen aus erlebter Praxis in Sportkunde aufgegriffen und behandelt, wie umgekehrt erarbeitetes Theoriewissen in der Sportpraxis der Schülerinnen und Schüler zur Anwendung kommt.
+**Unterrichtsmethodische Hinweise (5. bis 8. Klasse):**
+Die Wahl der Unterrichtsmethoden hat jeweils mit den didaktischen Anforderungen und den Lernvoraussetzungen der Schülerinnen und Schüler (Individualisierung und Differenzierung) im Einklang zu stehen.
+Schülerorientierte und offene Sozialformen sollen nach Möglichkeit eingesetzt werden, um dem individuellen und gemeinsamen Lernen Platz zu geben.
+Grundvoraussetzungen für das systematische Arbeiten werden durch die Formulierung eindeutiger Fragestellungen, das Ordnen von Informationen, die zielgerichtete Auswahl und Planung von Arbeitsaufgaben sowie die sinnvolle Gliederung von Arbeitsprozessen gelegt.
+Der Einsatz von geeigneten Medien und Unterrichtsmaterialien trägt zur Veranschaulichung und zum besseren Verstehen der Lerninhalte bei.
+Gespräche mit Expertinnen und Experten (Sportlerinnen/Sportler, Trainerinnen/Trainern, Sportärzten, Vereinsfunktionären etc.) dienen dazu, die im Unterricht erworbenen Kompetenzen zu vertiefen.
+Durch den Besuch von Institutionen des Sports (zB sportmedizinischen Untersuchungszentren, Leistungszentren, sportwissenschaftlichen Instituten, Zeitungsredaktionen, Sportveranstaltungen, Sportanlagen) im Zuge von schulischen Veranstaltungen werden sportkundliche Inhalte in einem größeren Zusammenhang erfasst.
+Sportwissenschaftliche Erkenntnisse und Verfahren sind stets so zu vermitteln, dass einer unkritischen Wissenschaftsgläubigkeit entgegen gewirkt wird. Dabei soll auch die mögliche Widersprüchlichkeit sportwissenschaftlicher Theorien die Grenzen einzelwissenschaftlicher Untersuchungen deutlich machen.
+**Kompetenzmodell (5. bis 8. Klasse):**
+Individuelle Kompetenzen umfassen demnach sowohl das Wissen und entsprechende Fähigkeiten als auch das Verstehen der jeweiligen Zusammenhänge. Dazu kommen das spezifische Können und der Wille, bewegungs-, spiel- und sportbezogene Handlungen situationsgemäß auszuführen. Das wiederum führt dazu, die gemachten Erfahrungen zu verarbeiten und in zukünftigen Problemsituationen lösungsorientiert verwerten zu können.
+Der Unterricht in Sportkunde ist daher so zu planen und zu gestalten, dass den Schülerinnen und Schülern umfassende Kompetenzen vermittelt werden. Diese werden in drei Anforderungsniveaus unterteilt. Das Anforderungsniveau (A1, A2, A3) wird jeweils neben der zu erwerbenden Kompetenz angeführt:
+- 1. Im ersten Anforderungsbereich geht es vorrangig um das WIEDERGEBEN UND VERSTEHEN von Wissen (A1). Die entsprechenden Fähigkeiten reichen vom bloßen Wiedergeben von Informationen über deren Zuordnung zu vorgegebenen Kategorien und das korrekte Anführen passender Beispiele bis zum Herstellen von Bezügen, in denen beispielsweise Gemeinsamkeiten und Unterschiede erkannt werden.
+- 2. Das ÜBERTRAGEN UND ANWENDEN von Wissen (A2) als zweiter Anforderungsbereich besteht aus den Kompetenzen, Fragen zu stellen und aufzubereiten, Lösungswege zu finden und geeignete Verfahren anzuwenden, Ergebnisse zu präsentieren und Resultate zu begründen.
+- 3. Zum BEGRÜNDEN UND BEWERTEN (A3) als drittem Bereich gehören das Differenzieren von Inhalten, das Systematisieren von Fakten, das Reflektieren von Normen und das Argumentieren eigener Urteile.
+Die drei Kategorien sind nicht trennscharf, geben jedoch den Lehrpersonen sowie den Schülerinnen und Schülern eine Orientierung, welche Ergebnisqualität am Ende des Lernprozesses in einem Kompetenzbereich jeweils erwartet wird. Das Anforderungsniveau A2 beinhaltet das Anforderungsniveau A1 und das Niveau A3 enthält die Anforderungsniveaus A1 und A2.
 **Bildungs- und Lehraufgabe:**
-Das Ziel des Unterrichts im Gegenstand Sportkunde ist das vertiefte und kritische Verständnis der kulturellen Phänomene Bewegung, Spiel und Sport in ihren positiven und negativen Auswirkungen auf Individuum und Gesellschaft. Im Mittelpunkt steht weiters der Sinngehalt des aktiven Bewegens und Sporttreibens, die Entwicklung eines eigenverantwortlichen Körper- und Gesundheitsbewusstseins sowie die Entfaltung einer persönlichen Bewegungskultur als wesentlicher Teil der menschlichen Bildung.
-Die Schülerinnen und Schüler sollen
-- – sportwissenschaftliche Kenntnisse in grundlegender und exemplarisch vertiefter Form erwerben und an der eigenen Bewegungshandlung sowie im eigenen sportpraktischen Handeln anwenden
-- – für die aktive und passive Teilnahme an Bewegung, Spiel und Sport sowie für Planung und Durchführung für sich und andere spezielle Kenntnisse erwerben
-- – die zeitgemäße und zugleich zeitgebundene Bedeutung von Bewegung und Sport und deren vielfältige gesellschaftliche Funktionen und Abhängigkeiten erkennen
-- – Grundlagen zum Berufsfeld Bewegung – Sport – Gesundheit – Freizeit erwerben und Möglichkeiten von Berufskarrieren kennen lernen
-- – verantwortungsbewusste, problembewusste und vielseitige Handlungsfähigkeit in Bewegung und Sport erwerben
-**Beitrag zu den Aufgabenbereichen der Schule:**
-Die bereits im Lehrplan der Unterstufe definierten Beiträge im Gegenstand Bewegung und Sport sind altersadäquat weiter zu entwickeln und zu vertiefen.
-**Beiträge zu den Bildungsbereichen:**
-Sprache und Kommunikation:
-Besonderheiten der “Sportsprache” (schriftlich, mündlich) als Mittel der Verständigung in Bewegung, Spiel und Sport verdeutlichen
-Mensch und Gesellschaft:
-Problemlösungsverhalten und Konfliktlösungsstrategien, vor allem im Zusammenhang mit gesellschaftlichen Problemen wie Zusammenleben, Alkohol, Drogen etc. vermitteln
-Natur und Technik:
-Bewegung und Sport in der Natur können Zusammenhänge zwischen Ökologie und Sport aufzeigen; neue Medien und neue Technologien können bei der Darstellung von Bewegungsabläufen eingesetzt werden
-Gesundheit und Bewegung:
-Psycho-physisches Wohlbefinden, aber auch der Leistungsverbesserung kann als Ergebnis eines Zusammenwirkens von Bewegung und Ernährung aufgezeigt werden
-Kreativität und Gestaltung:
-Traditionelle und aktuelle Formen der Bewegung und deren phantasievolle Gestaltung können die gesamthafte Entwicklung von Kreativität und Ausdrucksfähigkeit fördern und sind durch Grundlagenkenntnisse aus Psychologie, Pädagogik und Bewegungslehre zu untermauern
-**Didaktische Grundsätze:**
-Die Lehrinhalte sind exemplarisch auszuwählen; dabei ist unter Mitwirkung der Schülerinnen und Schüler themenorientiert vorzugehen und eine allfällige Schwerpunktsetzung der Schule sowie geographische und organisatorische Voraussetzungen zu berücksichtigen.
-Die Lehrinhalte sind themen- und problemorientiert darzubieten und haben an das praktische Geschehen aber auch an aktuelle Ereignisse anzuknüpfen (zB Analyse der Medien wie Fernsehen, Zeitung, Werbung, Film in Bezug auf Sportberichterstattung).
-Die Reflexion der persönlichen Lebensweise zB im Zusammenhang mit Ernährung, Lebensform bzw. mit Wert- und Sinnfragen ist an verschiedenen Unterrichtsbeispielen anzuregen.
-Die Planung und Gestaltung des Unterrichtes sind darüber hinaus an der Sportpraxis der Schülerinnen und Schüler zu orientieren und Bezüge zum Sportgeschehen in der Schule sind herzustellen.
-Die Unterrichtsthemen der Sportkunde sind auf Grund ihrer Eignung vermehrt für fachübergreifenden Projektunterricht heran zu ziehen. Bei der Gestaltung des Projektunterrichtes ist jenen Formen der Vorzug zu geben, die den Schülerinnen und Schülern in der Planung und Durchführung einen größeren Entscheidungsspielraum geben.
-Eine Jahresplanung je Schulstufe ist auszuarbeiten, welche die Konkretisierung des Lehrstoffes und die zeitliche Verteilung im Schuljahr festlegt. Dabei ist darauf zu achten, dass die Schülerinnen und Schüler im Unterricht die verschiedenen Sinnperspektiven sportlichen Handelns – der Bewegungshandlungen – erfahren können.
-Die im Lehrstoff angeführten Querverbindungen (in Klammer und kursiv) erfordern bei der Jahresplanung eine Abstimmung mit den Lehrerinnen und Lehrern der anderen Unterrichtsgegenstände. Die Möglichkeit einer Kooperation wäre auch bei der Erstellung des Stundenplanes zu berücksichtigen.
-Die Schülerinnen und Schüler sind durch möglichst eigenständige Arbeit zu kritischen Stellungnahmen zu führen (Diskussionen, Interviews, Statements, Kleingruppenprojekte, Reportagen über Sportereignisse etc.). In die Planung, Gestaltung und Reflexion des Unterrichts sind auch die Schülerinnen und Schüler einzubeziehen.
-Eine vielfältige Unterrichtsgestaltung und der erwünschte Unterrichtsertrag sind über adäquate unterrichtliche Verfahren sicher zu stellen:
-- – Darstellung von Sachverhalten unter Verwendung von didaktischem Begleitmaterial (Film, Bild, schriftliche Unterlagen usw.), aber auch durch fragend-entwickelnden Unterricht
-- – seminaristisches Lehren und Lernen mit Schülerreferaten, Kleingruppenarbeit, Arbeitsaufträgen, Diskussion etc.
-- – Gespräche mit Expertinnen und Experten, mit Sportlerinnen und Sportlern, Trainerinnen und Trainern, Sportärztinnen und Sportärzten, Vereinsfunktionärinnen und Vereinsfunktionären etc.
-- – Ergänzung des Unterrichts durch Schulveranstaltungen und schulbezogenen Veranstaltungen wie zB Besuch von sportmedizinischen Untersuchungszentren, Leistungszentren, sportwissenschaftlichen Instituten, Zeitungsredaktionen, Sportveranstaltungen und Besichtigung von Sportanlagen
-Eine gemeinsame Interpretation der Ergebnisse von (sport-)ärztlichen Untersuchungen mit der Schulärztin oder dem Schularzt bzw. der sportärztlichen Untersuchungsstelle ist anzustreben.
-Sportwissenschaftliche Erkenntnisse und Verfahren sind so zu vermitteln dass einer unkritischen Wissenschaftsgläubigkeit entgegen gewirkt wird; dabei soll die mögliche Widersprüchlichkeit sportwissenschaftlicher Theorien die Grenzen einzelwissenschaftlicher Untersuchungen deutlich machen.
+**5. Klasse (1. und 2. Semester)**
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+**Bereich Bewegung und sportliche Techniken**
+- – einfache Bewegungen und sportliche Techniken nach qualitativen und quantitativen Merkmalen bestimmen und einordnen; (A2)
+- – taktische Fähigkeiten beschreiben und Grundlagen des Taktiktrainings in verschiedenen Sportdisziplinen erklären; (A1)
+- – sportliche Taktiken und Strategien entwickeln und situationsgemäß anpassen. (A2)
+**Bereich Themen und Wertfragen des Sports**
+- – Berufsfelder im System Sport nennen und Qualifikationen für sportbezogene Berufe beschreiben; (A1)
+- – Kennzeichen des Systems Sport (Strukturen, Funktionen, Trends) beschreiben und miteinander vergleichen; (A1)
+- – Erscheinungsformen von Diversität im Sport erkennen und Lösungsansätze zur Gleichstellung bewerten. (A3)
+**Bereich Gesellschaftliche Dimensionen des Sports**
+- – Bezüge zwischen Merkmalen des Sports und sozialhistorischen Epochen herstellen. (A2)
 **Lehrstoff:**
-**5. bis 8. Klasse:**
-**Bewegung und Bewegungslernen**
-- – Bewegungsbeschreibung, Bewegungsphase
-- – Erklärung von Bewegungsabläufen (Biologie und Umweltkunde/Physik/Informatik/Bewegung und Sport)
-- – Motorisches Lernen, Üben und Trainieren (Psychologie und Philosophie/Bewegung und Sport)
-- – Handlungs- und Sinnstruktur der Bewegung
-**Training**
-- – Grundkenntnisse über Leistungsoptimierung, Tests (Bewegung und Sport)
-- – Grundformen des Trainings, der Trainingsplanung und -auswertung (Bewegung und Sport)
-- – erweiterte Kenntnisse über Leistungsoptimierung und Trainingsformen, Sportverletzungen und -schäden (Biologie und Umweltkunde/Bewegung und Sport)
-- – Training koordinativer und taktischer Fähigkeiten, leistungsdiagnostische Verfahren, erweiterte Kenntnisse über Trainingsplanung (Bewegung und Sport)
-- – physische und psychische Leistungsfaktoren, Training und Leistung (Bewegung und Sport)
-**Organisation des Sports**
-- – Erscheinungsformen des Sporttreibens (Lebende Fremdsprache/Geschichte und Sozialkunde/Politische Bildung)
-- – Entwicklung und Funktion nationaler und internationaler Sportgremien, Sportrecht (Geschichte und Sozialkunde/Politische Bildung)
-**Wirtschaft, Umwelt, Politik**
-- – Sport als Wirtschaftsfaktor, Bezüge zwischen Medien und Sport (Geographie und Wirtschaftskunde/Deutsch/Bildnerische Erziehung)
-- – volkswirtschaftliche Aspekte des Gesundheitssports, Ökologie und Sport, Sport- und Freizeitmanagement (Geographie und Wirtschaftskunde)
-- – Berufsfeld “Sport-Gesundheit-Freizeit”, Sport und Politik, gesellschaftliche Funktionen des Sports, Sozialisation in und durch den Sport (Deutsch/Lebende Fremdsprache/Geschichte und Sozialkunde/Politische Bildung/Geographie und Wirtschaftskunde)
-- – Präsentations- und Kommunikationstechniken (Deutsch/Lebende Fremdsprache)
-**Phänomene der Bewegungskultur**
-- – Erscheinungen der Bewegungskultur, Auswirkung des Bewegungshandelns wie Gewalt, Angst, Fairness usw., Sport und Wissenschaft (Geschichte und Sozialkunde/Politische Bildung/Psychologie und Philosophie)
-- – Sinngehalte des Bewegungshandelns, Sportmotivation, Werte im Sport, Bewegungskultur und Gesamtkultur (Bewegung und Bewegungslernen)
+Bereich Bewegung und sportliche Techniken:
+Qualitative (bewertbar) und quantitative (messbar) Merkmale von Bewegungen und sportlichen Techniken; Phasenstruktur zyklischer und azyklischer Bewegungen; Ist – Sollwertvergleich; Entwicklung sportlicher Techniken; einfache Messverfahren und Darstellungsmethoden für Bewegungen und sportliche Techniken (zB Bildreihen, Diagramme).
+Mit- und Gegeneinander im Sport; einzel- und gruppentaktische Fähigkeiten; taktisches Denken und Verhalten; Analyse von Stärken und Schwächen (Partner, Gegner); Teambildung; taktische Wettkampfvorbereitung.
+Kommunikation und Kooperation (zB Wahrnehmung und Reaktion, Orientierung); Erfolgs- und Risikoabschätzung; sportartspezifische Taktiken; Prinzipien und Methoden des Taktiktrainings.
+Bereich Themen und Wertfragen des Sports:
+Funktionen im Sport (zB Trainer, Coaches, Betreuer, Funktionäre); Berufe und Berufsfelder (zB Aus- und Fortbildungen, Professionalisierung, Öffentlichkeitsarbeit, Karriereentwicklung und Karriereende).
+Institutionen und Strukturen des organisierten Sports (Sportvereine und -verbände, Vereinsrecht, Mitgliedschaft, Finanzierung, Ehrenamt, Gemeinnützigkeit); informelle Sportgruppen (Motive, Trends); Wettkampfsysteme und -formen; Sportförderung; Entwicklung von freien Sportgruppen zu institutionellen Formen.
+Körperliche und geistige Beeinträchtigung; soziale Ungleichheit; Gender, Ethnizität und Migration; Integration und Inklusion versus Exklusion; Sprache und Performanz.
+Bereich Gesellschaftliche Dimensionen des Sports:
+Sport in verschiedenen Epochen und Kulturen (zB Antike, Mittelalter, Neuzeit); historische Einflüsse auf den Sport in modernen Gesellschaften (lokal, regional, international); sportliche Großereignisse (zB Olympische Spiele, Commonwealth Games); Instrumentalisierung sportlichen Handelns in politischen Systemen.
+**6. Klasse**
+**3. Semester – Kompetenzmodul 3**
+Bildungs- und Lehraufgabe:
+Die Schülerinnen und Schüler können im
+**Bereich Optimierung sportlicher Leistung**
+- – grundlegende Funktionen des Bewegungsapparates und der Organsysteme wiedergeben; (A1)
+- – den Zusammenhang von sportlicher Belastung und Anpassung des Organismus begründen. (A2)
+**Bereich Gesellschaftliche Dimensionen des Sports**
+- – Formen der Darstellung des Sports in den Medien kritisch vergleichen. (A3)
+Lehrstoff:
+Bereich Optimierung sportlicher Leistung:
+Passiver Bewegungsapparat (Binde- und Stützgewebe, Knochen und Knorpel, Gelenke); aktiver Bewegungsapparat (Muskulatur und Sehnen, Kontraktionsmechanismus, Fasertypen); Herz-Kreislaufsystem.
+Zusammenhang von Training und Leistung (zB Trainierbarkeit); Anpassung des Bewegungsapparats (zB Knochenstruktur, Muskelhypertrophie und intramuskuläre Koordination); Adaptionen im Herz-Kreislaufsystem (zB Herzminutenvolumen, Kapillarisierung).
+Bereich Gesellschaftliche Dimensionen des Sports:
+Analyse des Sports in den Medien (zB Auswirkungen des Mediensports auf Rezipienten; Veränderung des Sports durch Mediatisierung); Trendsportarten; Sport in neuen Medien (zB YouTube) und in sozialen Netzwerken (zB Facebook, Twitter).
+**6. Klasse**
+**4. Semester – Kompetenzmodul 4**
+Bildungs- und Lehraufgabe:
+Die Schülerinnen und Schüler können im
+**Bereich Bewegung und sportliche Techniken**
+- – Innovationspotenziale in der Entwicklung des Sports erläutern und beurteilen. (A3)
+**Bereich Optimierung sportlicher Leistung**
+- – allgemeine Gesetzmäßigkeiten der Trainings- und Belastungssteuerung charakterisieren sowie Trainingsprinzipien begründen; (A2)
+- – Besonderheiten des Nachwuchs- und Hochleistungstrainings darstellen. (A1)
+**Bereich Gesellschaftliche Dimensionen des Sports**
+- – Ideen für Sportveranstaltungen finden, medial aufbereiten und umsetzen. (A2)
+Lehrstoff:
+Bereich Bewegung und sportliche Techniken:
+Wechselwirkung von Bewegungstechnik und Sporttechnologie; Materialkunde, Geräteentwicklung und Sportstättenbau; Zusammenhänge von Technik, Technologie und Sport; High-Tech-Sportgeräte (zB Sportgeräte für Menschen mit besonderen Bedürfnissen).
+Bereich Optimierung sportlicher Leistung:
+Grundlagen der Trainings (zB Homöostase und Superkompensation, Energiebereitstellung); Belastungsnormative (zB Umfang und Intensität, Häufigkeit); Trainingsprinzipen (zB Belastung und Erholung, progressive Steigerung).
+Grundlagen- und Anschlusstraining (zB Entwicklungsstand und -verläufe, sensitive Phasen, Talentdiagnose und -förderung); Hochleistungstraining.
+Bereich Gesellschaftliche Dimensionen des Sports:
+Formen und Typen von Sportveranstaltungen; Planung, Vorbereitung und Durchführung von sportbezogenen Events; Medien (zB Flyer, Werbeplakat, Homepage);
+**7. Klasse**
+**5. Semester – Kompetenzmodul 5**
+Bildungs- und Lehraufgabe:
+Die Schülerinnen und Schüler können im
+**Bereich Bewegung und sportliche Techniken**
+- – komplexe Bewegungen und sportliche Techniken nach qualitativen und quantitativen Merkmalen analysieren und vergleichen. (A2)
+**Bereich Optimierung sportlicher Leistung**
+- – Methoden des Kraft-, Schnelligkeits- und Ausdauertrainings erläutern und nutzen; (A2)
+- – Methoden des Beweglichkeits- und Koordinationstrainings erklären und anwenden. (A2)
+**Bereich Themen und Wertfragen des Sports**
+- – Wirkungen und Gefahren von Doping im Sport begründen. (A1)
+**Bereich Gesellschaftliche Dimensionen des Sports**
+- – wirtschaftliche Faktoren des Sports und deren Entwicklung erläutern; (A1)
+- – die Kommerzialisierung des Sports und deren Folgen kritisch diskutieren. (A3)
+**Lehrstoff:**
+Bereich Bewegung und sportliche Techniken:
+Kinematik: Bewegungen – räumlich und zeitlich (zB Translationen und Rotationen); Dynamik: Masse, Trägheit, Kräfte (zB Reibung, Auftrieb, Fliehkraft), Impuls (zB Drehimpuls, Koordination von Teilimpulsen); Gleichgewicht; Arbeit, Leistung und Energie (zB kinetische und potentielle Energie).
+Bereich Optimierung sportlicher Leistung:
+Erscheinungsformen von Kraft (zB Maximalkraft, Kraftausdauer); Schnelligkeit (zB Reaktionsschnelligkeit, Aktionsschnelligkeit) und Ausdauer (zB aerob, anaerob); Methoden und Mittel des Krafttrainings (zB Hypertrophie und Intramuskuläres Koordinationstraining, Sicherheitsaspekte); Schnelligkeitstraining; Ausdauertraining (zB Dauermethode, Intervallmethode).
+Erscheinungsformen der Beweglichkeit (zB allgemeine und spezielle, aktive und passive); Methoden des Beweglichkeitstrainings (zB statisches und dynamisches Dehnen); Komponenten der Koordination (zB Orientierungs-, Differenzierungs-, Kopplungs-, Gleichgewichts-, Rhythmisierungs-, Reaktions- und Umstellungsfähigkeit); Methoden des Koordinationstrainings (zB Modell der Informationsanforderungen und Druckbedingungen).
+Bereich Themen und Wertfragen des Sports:
+Einzelne Substanzen und Wirkstoffgruppen; Phänomen Enhancement; Dopingmethoden; Doping aus historischer Perspektive; Aufgaben und Arbeitsweisen von Antidopingorganisationen (zB NADA, WADA); Doping und Sportrecht sowie Strafrecht.
+Bereich Gesellschaftliche Dimensionen des Sports:
+Sportökonomische Grundbegriffe; Marketing und Werbung (Analysen, Strategien); Trends im Sport; Sport als Tourismusfaktor.
+Profi-, Amateur-, Freizeitsport; Synergien zwischen Wirtschaft und Sport (zB Sportförderung, Mäzenatentum, Sponsoring); Dienstleistungen (zB Gesundheitszentren, Fitnesseinrichtungen und Wellnessangebote, Personal Coaching); Kaufentscheidungen und Konsumentenrechte.
+**Schularbeiten**
+Im 5. und 6. Semester zwei bis drei Schularbeiten, mindestens eine davon pro Semester und mindestens eine davon zweistündig.
+**7. Klasse**
+**6. Semester – Kompetenzmodul 6**
+Bildungs- und Lehraufgabe:
+Die Schülerinnen und Schüler können im
+**Bereich Bewegung und sportliche Techniken**
+- – die Mechanismen der Bewegungssteuerung erklären und Fehlerkorrekturen vornehmen; (A2)
+- – Theorien und Modelle des motorischen Lernens unterscheiden und erklären. (A1)
+**Bereich Optimierung sportlicher Leistung**
+- – Trainingseinheiten zu vorgegebenen Schwerpunkten planen und durchführen; (A2)
+- – kurz-, mittel- und langfristige Trainingsprozesse planen, dokumentieren und auswerten. (A2)
+**Bereich Themen und Wertfragen des Sports**
+- – sportpraktische und -theoretische Fragestellungen formulieren, Lösungen präsentieren und argumentieren. (A3)
+**Bereich Gesellschaftliche Dimensionen des Sports**
+- – aktuelle sportliche Ereignisse und Entwicklungen auf sozialhistorischer und politischer Grundlage interpretieren. (A3)
+**Lehrstoff:**
+Bereich Bewegung und sportliche Techniken:
+Neurobiologische Grundlagen der Bewegungssteuerung (sensorische Funktionen und motorische Systeme); Differenzierung motorischer Fähigkeiten und Fertigkeiten; Koordination (koordinative Fähigkeiten, Antizipation); Feedbackformen (sensorisch, motorisch).
+Motorische Ontogenese (zB Entwicklungsphasen, Bewegungsmuster); Motorische Lerntheorien (zB Regelkreismodelle, motorische Programme); Lernen und Umlernen (zB methodische Übungs- und Spielreihen, Differenzielles Lernen); Lernmodelle und Bewegungsmerkmale; Fehlerkorrektur und Bewegungsoptimierung.
+Bereich Optimierung sportlicher Leistung:
+Ist-Stand-Analyse zur Belastungsdifferenzierung; Ziele und Inhalte der Trainingseinheit (zB Grundlagenausdauer Schwimmen); Mittel und Methoden (zB extensive Intervallmethode); Dokumentation (zB Trainingsprotokoll) und Evaluierung (zB Teilzeiten, Paarwettkampf mit Zeitnehmung).
+Grundlagen der Zyklisierung (zB Wettkampfkalender; Leistungsdiagnostik; Mikro-, Meso- und Makrozyklen); Modelle der Periodisierung (zB einfache und doppelte Periodisierung); Trainingspläne; Trainingsdokumentation (zB Trainingsprotokoll).
+Bereich Themen und Wertfragen des Sports:
+Sportwissenschaftliche Fachbegriffe (zB Bewegung, Spiel, Sport, Üben, Training); sportwissenschaftliche Themen und Fragestellungen (Hypothese, Theorie, Modell); angewandte Forschung (Wechselwirkungen von Theorie und Praxis).
+Bereich Gesellschaftliche Dimensionen des Sports:
+Sport in verschiedenen Gesellschaftssystemen (zB Demokratie, Diktatur); Entwicklung von Bewegungskulturen und Sportarten (zB New Games); Macht und Partizipation; politische Systeme (zB Partei- und Regierungsprogramme); sportliche Ereignisse als Inhalte des Politischen (zB Verständigung, Gewalt, Rassismus); Ideale, Idole und Ideologie.
+**Schularbeiten**
+Im 5. und 6. Semester zwei bis drei Schularbeiten, mindestens eine davon pro Semester und mindestens eine davon zweistündig.
+**8.Klasse – Kompetenzmodul 7**
+**7. Semester**
+Bildungs- und Lehraufgabe:
+Die Schülerinnen und Schüler können im
+**Bereich Bewegung und sportliche Techniken**
+- – psychische und soziale Anforderungen sportlichen Handelns (Sportarten) beschreiben; (A1)
+- – psychologische Verfahren zur Optimierung sportlichen Handelns erklären und anwenden. (A2)
+**Bereich Optimierung sportlicher Leistung**
+- – Planungs- und Durchführungsschritte sportspezifischer Tests beschreiben und systematisch ordnen; (A1)
+- – Ergebnisse sportspezifischer Tests bei der Trainingsplanung nutzen. (A2)
+**Bereich Themen und Wertfragen des Sports**
+- – Wagnis und Gefahrensituationen im sportlichen Kontext sicher gestalten; (A2)
+- – kulturelle Aspekte von Bewegung und Sport analysieren und bewerten. (A3)
+**Bereich Gesellschaftliche Dimensionen des Sports**
+- – Ursachen und Auswirkungen der Umweltbelastung (zB Energie, Müll) durch sportliches Handeln reflektieren; (A3)
+- – Maßnahmen zur Förderung von Gesundheit und Lebensqualität zielgruppenorientiert anwenden. (A2)
+**Lehrstoff:**
+Bereich Bewegung und sportliche Techniken:
+Kognition, Emotion, Motivation, Kommunikation im Sport; Beziehung und Gruppe; Führen und Führung im Sport.
+Psychologische Methoden zur Leistungsoptimierung (zB Wettkampftaktik); Kognitions-, Emotions- und Motivationstraining im Sport (zB Visualisierung, Attributionstraining, Entspannung); psychosomatische Aspekte.
+Bereich Optimierung sportlicher Leistung:
+Systematik von Tests und Testbatterien; sportmotorische, -medizinische und -psychologische Tests (Methoden, Auswertung); Messen und Bewerten sportlicher Handlungen und Leistungen; alltagsdiagnostische und wissenschaftliche Messverfahren.
+Interpretation von Testkennwerten; Haupt- und Nebengütekriterien; spezifische sportmotorische Tests (motorische Fähigkeiten und Fertigkeiten, sportliche Techniken).
+Bereich Themen und Wertfragen des Sports:
+Managementsysteme für Hilfe und Sicherheit im Sport; Methoden des Helfens und Sicherns; Anleitung zur Selbstreflexion in Wagnissituationen; Steuerungsmöglichkeiten zur Aufrechterhaltung der Handlungsfähigkeit (zB Angstreduktion).
+Darstellung und Gestaltung der Bewegungs- und Sportkultur (zB Literatur, Grafik, Musik, Film und Videokunst); Architektur (zB Sportanlagen und Sportstätten); Mode, Ausrüstung, Geräte (zB Funktionalität und Design).
+Bereich Gesellschaftliche Dimensionen des Sports:
+Sportveranstaltungen (zB Freizeit-, Gesundheits- und Leistungssport); Energie- und Ökobilanz (zB Reisebewegungen, Ressourcenschonung, Müll und Umweltverschmutzung).
+Alltagsbewegungen (zB Heben von Lasten, richtiges Gehen); Ernährungs- und Bewegungsverhalten (zB körperliche Aktivität,ua.); chronische Erkrankungen und Sport; Funktionseinschränkungen (Sportverletzungen, Sporttherapie); Entspannungsmethoden; Suchtverhalten.
+**Schularbeiten**
+Im 7. und 8. Semester zwei bis drei Schularbeiten, mindestens eine davon pro Semester und mindestens eine davon dreistündig.
+**8. Semester**
+Bildungs- und Lehraufgabe:
+Die Schülerinnen und Schüler können im
+**Bereich Themen und Wertfragen des Sports**
+- – eigene Positionen zu Normen und Werten im Sport beziehen und hinterfragen. (A3)
+**Bereich Gesellschaftliche Dimensionen des Sports**
+- – Auswirkungen von Bewegung und Sport auf die Gesundheit abwägen und entsprechende Maßnahmen beurteilen. (A3)
+**Lehrstoff:**
+Bereich Themen und Wertfragen des Sports:
+Fairness und Fairplay; Ethos des Leistens; Instrumentalisierung (zB Kinderhochleistungssport); Manipulation und Korruption im Sport; empirische Werteforschung; Symbol und Symbole im Sport.
+Bereich Gesellschaftliche Dimensionen des Sports:
+Modelle zur Beschreibung von Gesundheit (zB Salutogenetisches Modell); Studien zu Bewegungsmangel und Zivilisationskrankheiten; Gesundheit und Leistungssport; gesundheits- und sportbezogene Angebote im Dienstleistungsbereich.
+**Schularbeiten**
+Im 7. und 8. Semester zwei bis drei Schularbeiten, mindestens eine davon pro Semester und mindestens eine davon dreistündig.
 **SPORTKUNDE**
-**(als Wahlpflichtgegenstand)**
-**Bildungs- und Lehraufgabe:**
-Das Ziel des Wahlpflicht-Unterrichts ist, den Schülerinnen und Schülern gemäß ihrer Interessen eine Erweiterung bzw. Vertiefung ihres Bildungshorizontes zu bieten.
-**Didaktische Grundsätze:**
-Didaktische Hinweise sind dem Abschnitt “Stärken von Selbsttätigkeit und Eigenverantwortung” des Zweiten Teiles zu entnehmen.
+**(Wahlpflichtgegenstand)**
+**Bildungs- und Lehraufgabe (für alle Klassen):**
+Das Ziel des Wahlpflicht-Unterrichts ist, den Schülerinnen und Schülern gemäß ihrer Interessen eine Erweiterung oder Vertiefung ihres Bildungshorizontes zu bieten.
+**Didaktische Grundsätze (für alle Klassen):**
 Die im Pflichtgegenstand vorgesehenen didaktischen Grundsätze sind im besonderen Maße anzuwenden, vor allem die Ausführungen zum handlungsorientierten Unterricht.
-Der Unterricht im Wahlpflichtgegenstand hat darüber hinaus im Sinne der Erweiterung sowohl auf die Themenvielfalt als auch auf Umfang und Schwierigkeitsgrad der berücksichtigten Bereiche zu achten. Wissenschaftliche Arbeitsweisen sind verstärkt an zu wenden.
-Es sind vorzugsweise solche Themen gemeinsam mit den Schülerinnen und Schülern fest zu legen, die im Pflichtgegenstand nur in geringem Umfang oder nicht behandelt wurden.
-Die Organisationsform des Pflichtgegenstandes Sportkunde ist fortzuführen.
-Der Zeitrahmen für die Durchführung von Schularbeiten beträgt:
-- – In der 7. Klasse insgesamt drei bis vier Unterrichtseinheiten und die Anzahl der Schularbeiten zwei bis drei, davon mindestens eine je Semester und mindestens eine zweistündige Schularbeit.
-- – In der 8. Klasse insgesamt fünf bis sieben Unterrichtseinheiten und die Anzahl der Schularbeiten zwei bis drei, davon mindestens eine je Semester und mindestens eine dreistündige Schularbeit.
-**Lehrstoff:**
-Wie Lehrplan des Pflichtgegenstandes Sportkunde (Anlage A/sp).
+Lehrstoff:
+Es sind vorzugsweise solche Themen gemeinsam mit den Schülerinnen und Schülern festzulegen, die im Pflichtgegenstand nur in geringem Umfang oder nicht behandelt wurden. Der Unterricht im Wahlpflichtgegenstand hat darüber hinaus im Sinne der Erweiterung sowohl auf die Themenvielfalt als auch auf Umfang und Schwierigkeitsgrad der berücksichtigten Bereiche zu achten. Wissenschaftliche Arbeitsweisen sind verstärkt anzuwenden.
 
 ## Anl. 1/w
-<!-- {"label":"Anl. 1/w","id":"NOR40145155","since":"2012-10-25","amended_by":"BGBl. II Nr. 352/2012"} -->
+<!-- {"label":"Anl. 1/w","id":"NOR40186534","since":"2017-09-01","amended_by":"BGBl. II Nr. 219/2016"} -->
 
 **Anlage A/w**
 **LEHRPLAN DES WERKSCHULHEIMS**
@@ -7213,7 +8267,7 @@ Wie Anlage A.
 | Physik | 5-9 | (III) |
 | Musikerziehung | 6-11 | (IVa) |
 | Bildnerische Erziehung | 7-12 | (IVa) |
-| Technisches Werken | /Dokumente/Bundesnormen/NOR40145155/image001.png | - | - | 10+102a) | IV |
+| Technisches Werken | /Dokumente/Bundesnormen/NOR40186534/image001.png | - | - | 10+102a) | IV |
 | Textiles Werken | IV |
 | Bewegung und Sport | 13-19 | (IVa) |
 | Verbindliche Übungen |
@@ -7245,7 +8299,7 @@ Wie Anlage A.
 | Physik | - | 1 | 2 | 2 | 5 | (III) |
 | Musikerziehung | 2 | 2 | 2 | 1 | 7 | (IVa) |
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
-| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40145155/image001.png | 5 | 5 | 4 | 6 | 10+10 | IV |
+| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40186534/image001.png | 5 | 5 | 4 | 6 | 10+10 | IV |
 | Textiles Werken 2) | - | - |
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 13 | (IVa) |
 | Verbindliche Übung |
@@ -7274,11 +8328,11 @@ Wie Anlage A.
 | Darstellende Geometrie | - | - | - | 1 | 3 | 4 | (II) |
 | Psychologie und Philosophie | - | - | - | 2 | 2 | 4 | III |
 | Informatik | 2 | - | - | - | - | 2 | II |
-| Musikerziehung | /Dokumente/Bundesnormen/NOR40145155/image001.png | - | 2 *) | 2 *) | 2 *) | 2 *) | 8 | (IVa) |
+| Musikerziehung | /Dokumente/Bundesnormen/NOR40186534/image001.png | - | 2 *) | 2 *) | 2 *) | 2 *) | 8 | (IVa) |
 | Bildnerische Erziehung |
 | Bewegung und Sport | 2 | 2 | 2 | 2 | 2 | 10 | (IVa) |
 | Summe der Pflichtgegenstände | 24 | 27 | 25 | 18 | 28 | 122 |
-| /Dokumente/Bundesnormen/NOR40145155/image002.png |
+| /Dokumente/Bundesnormen/NOR40186534/image002.png |
 | b) Wahlpflichtgegenstände | 8 | 8 |
 **Gesamtwochenstundenzahl a) + b) 130**
 _______________________
@@ -7306,17 +8360,17 @@ ___________
 | c) Pflichtgegenstände für die Handwerksausbildung | Klassen- und Wochenstunden | Summe | LVG |
 | 5. Klasse | 6. Klasse | 7. Klasse | 8. Klasse |
 | aa) Maschinenbautechnik |
-| Werkstätte und Produktionstechnik | 10 | 10 | 13 | 12 | 45 | VI |
+| Werkstätte und Produktionstechnik | 10 | 10 | 13 | 12 | 45 | V |
 | Fachkunde | 4 | 5 | 3 | 2 | 14 | I |
 | Konstruktionslehre | 2 | 2 | 2 | 1 | 7 | I |
 | Betriebswirtschaftslehre | - | - | - | 3 | 3 | III |
 | bb) Mechatronik |
-| Werkstätte und Produktionstechnik | 10 | 7 | 10 | 9 | 36 | VI |
+| Werkstätte und Produktionstechnik | 10 | 7 | 10 | 9 | 36 | V |
 | Fachkunde | 7 | 5 | 3 | 3 | 18 | I |
 | Werkstättenlabor | - | 4 | 4 | 4 | 12 | III |
 | Betriebswirtschaftslehre | - | - | - | 3 | 3 | III |
 | cc) Tischlereitechnik |
-| Werkstätte und Produktionstechnik | 11 | 11 | 14 | 14 | 50 | VI |
+| Werkstätte und Produktionstechnik | 11 | 11 | 14 | 14 | 50 | V |
 | Fachkunde (Werkzeug-, Material- und Stilkunde) | 2 | 3 | 1 | 1 | 7 | I |
 | Fachzeichnen und Konstruktionslehre | 3 | 2 | 3 | 1 | 9 | I |
 | Betriebswirtschaftslehre | - | - | - | 3 | 3 | III |
@@ -7379,16 +8433,159 @@ Im Hinblick auf die weiterführende Handwerksausbildung auf der Oberstufe soll d
 **BEWEGUNG UND SPORT**
 **Didaktische Grundsätze:**
 Die Abweichungen in der Stundensumme sind unter Beachtung der allgemeinen Zielstellungen des Gegenstandes in der Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die übrigen didaktischen Grundsätze zu berücksichtigen.
-**2. OBERSTUFE**
+**2. Oberstufe**
 **a) Pflichtgegenstände**
-Wie Anlage A für das Gymnasium, mit folgenden Abweichungen:
-Besonders zu berücksichtigen ist die zusätzliche 9. Klasse in der Oberstufe. Dies trifft vor allem auf die Gegenstände zu, die Abweichungen in der Stundensumme aufweisen: Deutsch, Lebende Fremdsprache: Englisch, Latein sowie Musikerziehung/Bildnerische Erziehung sowie Bewegung und Sport. Die Lehrstoffe sind in diesen Gegenständen auf fünf (vier bzw. drei) Schuljahre zu verteilen, unter Berücksichtigung der allgemeinen Zielstellungen des jeweiligen Gegenstandes in der jeweiligen Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die didaktischen Grundsätze. In den Gegenständen Geschichte und Sozialkunde/Politische Bildung sowie Geographie und Wirtschaftskunde sind die Lehrstoffe so zu verteilen, dass sie in drei Schuljahren behandelt werden können.
+Wie Anlage A für das Gymnasium mit folgenden Abweichungen:
+Besonders zu berücksichtigen ist die zusätzliche 9. Klasse in der Oberstufe. Dies trifft vor allem auf die Gegenstände zu, die Abweichungen in der Stundensumme aufweisen: Deutsch, Lebende Fremdsprache: Englisch, Latein sowie Musikerziehung/Bildnerische Erziehung sowie Bewegung und Sport. Die Lehrstoffe sind in diesen Gegenständen auf fünf (vier bzw. drei) Schuljahre (ab der 10. Schulstufe auch mit entsprechender Semestrierung) zu verteilen, unter Berücksichtigung der allgemeinen Zielstellungen des jeweiligen Gegenstandes in der jeweiligen Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die didaktischen Grundsätze. In den Gegenständen Geschichte und Sozialkunde/Politische Bildung sowie Geographie und Wirtschaftskunde sind die Lehrstoffe so zu verteilen, dass sie in drei Schuljahren behandelt werden können.
 **DEUTSCH**
 **Didaktische Grundsätze:**
 Die allgemeine Schularbeitenregelung 5. bis 7. Klasse gilt hier für die 5. bis 8. Klasse, die der 8. Klasse für die 9. Klasse.
 **LEBENDE FREMDSPRACHE (Englisch)**
-**Didaktische Grundsätze:**
-Die allgemeine Schularbeitenregelung 5. bis 7. Klasse gilt hier für die 5. bis 8. Klasse, die der 8. Klasse für die 9. Klasse.
+**Didaktische Grundsätze (5. bis 9. Klasse):**
+Wie Anlage A mit der Maßgabe, dass die allgemeine Schularbeitenregelung der 5. bis 7. Klasse hier für die 5. bis 8. Klasse und die der 8. Klasse hier für die 9. Klasse gilt.
+**Bildungs- und Lehraufgabe, Lehrstoff:**
+Wie Anlage A mit der Maßgabe, dass für die einzelnen Semester die unten angeführten Teilkompetenzen gelten.
+Zielniveau
+Die Schülerinnen und Schüler erreichen am Ende der 13. Schulstufe in der lebenden Fremdsprache Englisch in allen Fertigkeitsbereichen das Niveau B2
+**Lebende Fremdsprache (Englisch)**
+Bei mit * gekennzeichneten Teilkompetenzen ist die Bandbreite an im Unterricht behandelten Themen, kommunikativen Situationen und Sprachstrukturen größer und umfangreicher als im vorhergehenden Kompetenzmodul.
+5. Klasse (1. und 2. Semester)
+Hören
+- – Hauptpunkte und wesentliche Informationen verstehen können, wenn in deutlich artikulierter Standardsprache über vertraute Dinge gesprochen wird, denen man normalerweise in der Ausbildung oder der Freizeit begegnet
+- – kurze Erzählungen verstehen können
+Lesen
+- – konkrete, unkomplizierte Texte, auch Zeitungsartikel und einfache literarische Texte über vertraute Themen mit befriedigendem Verständnis lesen können, die wesentlichen Punkte erfassen und wichtige Informationen auffinden können
+- – einfache Beschreibungen von Ereignissen, Gefühlen und Wünschen verstehen können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – ohne Vorbereitung an Gesprächen über vertraute Themen (zB Alltag, aktuelle Ereignisse, Reisen) teilnehmen und Informationen austauschen können
+- – die eigene Meinung, Gefühle (zB Überraschung, Freude, Interesse), Träume, Hoffnungen und Ziele ausdrücken und darauf reagieren können
+- – eine unkomplizierte zusammenhängende Beschreibung zu vertrauten Themen geben können, wobei einzelne Punkte linear aneinandergereiht werden
+- – Vergleiche anstellen können
+Schreiben
+- – unkomplizierte, zusammenhängende Texte, auch in Form von persönlichen Briefen und elektronischen Mitteilungen (zB E-Mails, Blogs), zu vertrauten Themen verfassen können, wobei einzelne kürzere Teile in linearer Abfolge verbunden werden; Sachinformationen weitergeben sowie Gründe für Handlungen angeben können
+- – eine Beschreibung eines Ereignisses oder einer kürzlich unternommenen Reise verfassen können
+- – über Erfahrungen, Gefühle und Ereignisse berichten können
+6. Klasse
+3. Semester – Kompetenzmodul 3
+Hören
+- – unkomplizierte Sachinformationen über gewöhnliche alltags-, berufs- oder ausbildungsbezogene Themen verstehen und dabei die Hauptaussagen und Einzelinformationen erkennen können, sofern in deutlich artikulierter Standardsprache und mit vertrautem Akzent gesprochen wird
+Lesen
+- – unkomplizierte, auch literarische Texte über vertraute Themen mit befriedigendem Verständnis lesen und wichtige Informationen auffinden können
+- – Beschreibungen von Ereignissen, Gefühlen und Wünschen verstehen können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – ohne Vorbereitung an Gesprächen über vertraute Themen (zB Alltag, aktuelle Ereignisse, Reisen) teilnehmen und Informationen austauschen können*
+- – die eigene Meinung, Gefühle (zB Überraschung, Freude, Interesse), Träume, Hoffnungen und Ziele ausdrücken und darauf reagieren können*
+- – relativ flüssig eine unkomplizierte, aber zusammenhängende Beschreibung, auch in Form einer Präsentation, zu vertrauten Themen geben können, wobei einzelne Punkte linear aneinander gereiht werden
+- – Vergleiche anstellen können*
+- – für Ansichten, Pläne oder Handlungen Begründungen oder Erklärungen geben können
+Schreiben
+- – unkomplizierte, zusammenhängende Texte, auch in Form von persönlichen Briefen und elektronischen Mitteilungen (zB E-Mails, Blogs), zu vertrauten Themen verfassen können, wobei einzelne kürzere Teile in linearer Abfolge verbunden werden; Sachinformationen weitergeben sowie Gründe für Handlungen angeben können*
+- – eine Beschreibung eines Ereignisses oder einer kürzlich unternommenen Reise verfassen können*
+- – über Erfahrungen, Gefühle und Ereignisse berichten können*
+4. Semester – Kompetenzmodul 4
+Hören
+- – unkomplizierte Sachinformationen über gewöhnliche alltags-, berufs- oder ausbildungsbezogene Themen verstehen und dabei die Hauptaussagen und Einzelinformationen erkennen können, sofern klar artikuliert und mit vertrautem Akzent gesprochen wird*
+- – in Filmen und Radiosendungen zu Themen von persönlichem Interesse einen großen Teil verstehen, wenn relativ langsam und deutlich gesprochen wird
+Lesen
+- – längere, auch literarische Texte über vertraute Themen nach gewünschten Informationen durchsuchen und Informationen aus verschiedenen Texten zusammentragen können
+- – in klar geschriebenen argumentativen Texten die wesentlichen Schlussfolgerungen erkennen können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – ohne Vorbereitung an Gesprächen über vertraute Themen (zB Alltag, aktuelle Ereignisse, Reisen) teilnehmen und Informationen austauschen können*
+- – die eigene Meinung, Gefühle (zB Überraschung, Freude, Interesse), Träume, Hoffnungen und Ziele ausdrücken und darauf reagieren können*
+- – relativ flüssig eine unkomplizierte, aber zusammenhängende Beschreibung, auch in Form einer Präsentation, zu vertrauten Themen (auch Filme und literarische Texte) geben können, wobei einzelne Punkte linear aneinander gereiht werden
+- – Vergleiche anstellen können*
+- – für Ansichten, Pläne oder Handlungen kurze Begründungen oder Erklärungen geben können*
+Schreiben
+- – unkomplizierte, detaillierte Beschreibungen zu einer Reihe verschiedener vertrauter Themen verfassen können
+- – in persönlichen Briefen und elektronischen Mitteilungen (zB E-Mails, Blogs) Neuigkeiten übermitteln, die eigene Meinung dazu vertreten und Gedanken auch zu kulturellen Themen (zB Musik, Filme, literarische Texte) ausdrücken können
+7. Klasse
+5. Semester – Kompetenzmodul 5
+Hören
+- – unkomplizierte Sachinformationen über gewöhnliche alltags-, berufs- oder ausbildungsbezogene Themen verstehen und dabei die Hauptaussagen und Einzelinformationen erkennen können, sofern klar artikuliert und mit vertrautem Akzent gesprochen wird*
+- – in Filmen und Radiosendungen zu Themen von persönlichem Interesse einen großen Teil verstehen, wenn relativ langsam und deutlich gesprochen wird*
+Lesen
+- – längere, auch literarische Texte über vertraute Themen nach gewünschten Informationen durchsuchen und Informationen aus verschiedenen Texten zusammentragen können*
+- – in klar geschriebenen argumentativen Texten die wesentlichen Schlussfolgerungen erkennen können*
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – ohne Vorbereitung mit einiger Sicherheit an Gesprächen über vertraute Themen teilnehmen können
+- – Gedanken zu eher abstrakten, auch kulturellen Themen ausdrücken und sich darüber austauschen können (zB zu Filmen, literarischen Texten, Musik)
+- – über eigene Erfahrungen berichten und dabei die eigenen Gefühle und Reaktionen beschreiben und sich darüber austauschen können
+Schreiben
+- – Erfahrungsberichte verfassen können, in denen Gefühle und Reaktionen in einem einfachen zusammenhängenden Text beschrieben werden
+- – Informationen und Gedanken zu konkreten wie abstrakten Themen, auch kulturellen (zB Musik, Filme, literarische Texte), mitteilen und einigermaßen präzise ein Problem erklären können
+6. Semester – Kompetenzmodul 6
+Hören
+- – längeren Redebeiträgen und komplexer Argumentation folgen können, sofern die Thematik einigermaßen vertraut und der Rede- oder Gesprächsverlauf durch explizite Signale gekennzeichnet ist
+- – die meisten Filme und Fernsehreportagen verstehen können, sofern Standardsprache gesprochen wird
+Lesen
+- – längere Texte, auch Berichte und Artikel zu aktuellen Fragen sowie literarische Texte selbstständig lesen und verstehen können
+- – lange und komplexe Texte rasch durchsuchen und wichtige Einzelinformationen auffinden können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – ein Gespräch oder eine Diskussion aufrechterhalten und dabei kurz zu den Standpunkten anderer Stellung nehmen, Vergleiche anstellen und verschiedene Möglichkeiten angeben können
+- – eine Argumentation, auch in Form einer Präsentation, gut genug ausführen können, um die meiste Zeit ohne Schwierigkeiten verstanden zu werden
+Schreiben
+- – mit einer gewissen Sicherheit größere Mengen von Sachinformationen über vertraute Routineangelegenheiten und über weniger routinemäßige Dinge zusammenfassen, darüber berichten und dazu Stellung nehmen können
+- – Informationen und Gedanken zu konkreten wie abstrakten Themen, auch kulturellen (zB Musik, Filme, literarische Texte), mitteilen und einigermaßen präzise ein Problem erklären können
+8. Klasse
+7. Semester – Kompetenzmodul 7
+Hören
+- – Hauptaussagen und spezifische Informationen von inhaltlich und sprachlich komplexen Redebeiträgen zu konkreten und abstrakten Themen verstehen können, wenn Standardsprache gesprochen wird
+Lesen
+- – die Hauptaussagen von inhaltlich und sprachlich komplexen Texten, auch literarischen, zu konkreten und abstrakten Themen verstehen können
+- – Texte zu aktuellen Fragen verstehen können, in denen die Schreibenden eine bestimmte Haltung oder einen bestimmten Standpunkt vertreten
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – ein Gespräch oder eine Diskussion aufrechterhalten und dabei kurz zu den Standpunkten anderer Stellung nehmen, Vergleiche anstellen und verschiedene Möglichkeiten angeben können*
+- – eine Argumentation, auch in Form einer Präsentation, gut genug ausführen können, um die meiste Zeit ohne Schwierigkeiten verstanden zu werden*
+Schreiben
+- – klare, detaillierte Beschreibungen zu verschiedenen vertrauten Themen verfassen können
+- – unterschiedliche Texte schreiben können, in denen Argumente für oder gegen einen bestimmten Standpunkt angegeben und die Vor- und Nachteile verschiedener Optionen erläutert werden
+8. Semester – Kompetenzmodul 8
+Hören
+- – Hauptaussagen und spezifische Informationen von inhaltlich und sprachlich komplexen Redebeiträgen zu konkreten und abstrakten Themen verstehen können, wenn Standardsprache gesprochen wird*
+- – die meisten Radiosendungen und Tonaufnahmen, in denen Standardsprache verwendet wird, verstehen und dabei die Stimmung und den Ton der Sprechenden richtig erfassen
+Lesen
+- – die Hauptaussagen von inhaltlich und sprachlich komplexen Texten, auch literarischen, zu konkreten und abstrakten Themen verstehen können*
+- – Texte zu aktuellen Fragen verstehen können, in denen die Schreibenden eine bestimmte Haltung oder einen bestimmten Standpunkt vertreten*
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – sich in vertrauten Situationen aktiv an informellen Diskussionen beteiligen können, indem man Stellung nimmt, einen Standpunkt darlegt, verschiedene Vorschläge beurteilt, Hypothesen aufstellt und auf Hypothesen reagiert
+- – zu einer großen Bandbreite von unterrichtsbezogenen Themen klare und detaillierte Beschreibungen und Darstellungen geben, Ideen ausführen und durch untergeordnete Punkte und relevante Beispiele abstützen können
+Schreiben
+- – klare, detaillierte Beschreibungen zu verschiedenen vertrauten Themen verfassen können*
+- – unterschiedliche Texte schreiben können, in denen Argumente für oder gegen einen bestimmten Standpunkt angegeben und die Vor- und Nachteile verschiedener Optionen erläutert werden*
+- – in Texten verschieden starke Gefühle zum Ausdruck bringen und die persönliche Bedeutung von Ereignissen und Erfahrungen hervorheben sowie Mitteilungen oder Ansichten der Korrespondenzpartner kommentieren können
+9. Klasse – Kompetenzmodul 9
+9. Semester
+Hören
+- – im direkten Kontakt und in den Medien gesprochene Standardsprache verstehen können, wenn es um vertraute oder auch um weniger vertraute Themen geht, wie man ihnen normalerweise im privaten, gesellschaftlichen, beruflichen Leben oder in der Ausbildung begegnet; nur extreme Hintergrundgeräusche, unangemessene Diskursstrukturen oder starke Idiomatik können das Verständnis beeinträchtigen
+Lesen
+- – ein breites Spektrum an Texten (auch literarischen) auch zu weniger vertrauten Themen verstehen und die Hauptaussagen sowie spezifische Informationen und implizite Bedeutungen erfassen können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – sich in vertrauten Situationen aktiv an informellen Diskussionen beteiligen können, indem man Stellung nimmt, einen Standpunkt darlegt, verschiedene Vorschläge beurteilt, Hypothesen aufstellt und auf Hypothesen reagiert*
+- – zu einer großen Bandbreite von unterrichtsbezogenen Themen klare und detaillierte Beschreibungen und Darstellungen geben, Ideen ausführen und durch untergeordnete Punkte und relevante Beispiele abstützen können*
+- – Gedanken und Meinungen präzise ausdrücken, überzeugend argumentieren und auf komplexe Argumentationen anderer reagieren können
+Schreiben
+- – unterschiedliche Texte schreiben können, in denen etwas systematisch erörtert wird, wobei entscheidende Punkte angemessen hervorgehoben und stützende Details angeführt werden; verschiedene Standpunkte gegeneinander abwägen können
+- – klare detaillierte Texte zu einem breiten Spektrum an Themen verfassen, darin den Zusammenhang zwischen verschiedenen Ideen deutlich machen und die für das betreffende Genre geltenden Konventionen beachten können
+10. Semester
+Hören
+- – im direkten Kontakt und in den Medien gesprochene Standardsprache verstehen können, wenn es um vertraute oder auch um weniger vertraute Themen geht, wie man ihnen normalerweise im privaten, gesellschaftlichen, beruflichen Leben oder in der Ausbildung begegnet; nur extreme Hintergrundgeräusche, unangemessene Diskursstrukturen oder starke Idiomatik können das Verständnis beeinträchtigen*
+Lesen
+- – ein breites Spektrum an Texten auch zu weniger vertrauten Themen verstehen und die Hauptaussagen sowie spezifische Informationen und implizite Bedeutungen erfassen können*
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – flüssig, korrekt und wirkungsvoll über ein breites Spektrum allgemeiner Themen sprechen und dabei Zusammenhänge zwischen Ideen deutlich machen können
+- – ein breites Themenspektrum systematisch darlegen und dabei entscheidende Punkte in angemessener Weise hervorheben und stützende Einzelheiten anführen können*
+Schreiben
+- – unterschiedliche Texte schreiben können, in denen etwas systematisch erörtert wird, wobei entscheidende Punkte angemessen hervorgehoben und stützende Details angeführt werden; verschiedene Standpunkte gegeneinander abwägen können*
+- – klare detaillierte Texte zu einem breiten Spektrum an Themen verfassen, darin den Zusammenhang zwischen verschiedenen Ideen deutlich machen und die für das betreffende Genre geltenden Konventionen beachten können*
 **GEOGRAPHIE UND WIRTSCHAFSKUNDE**
 **Didaktische Grundsätze:**
 Auf die Querverbindungen zur Betriebswirtschaftslehre ist besonderes Augenmerk zu richten.
@@ -7409,689 +8606,903 @@ Die allgemeine Schularbeitenregelung 7. und 8. Klasse gilt hier sinngemäß für
 **aa) zusätzlich als alternative Pflichtgegenstände in der Oberstufe**
 Wie Anlage A mit folgenden Abweichungen:
 **LEBENDE FREMDSPRACHE**
-**(Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch)**
-**Lehrstoff:**
-Nach dem 2. Lernjahr (9. Klasse):
-Hören, an Gesprächen teilnehmen, zusammenhängendes Sprechen, Schreiben, Lesen: A2
+**(Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch, Slowakisch, Polnisch)**
+Das Ziel des Wahlpflicht-Unterrichts ist, den Schülerinnen und Schülern gemäß ihrer Interessen eine Erweiterung bzw. Vertiefung ihres Bildungshorizontes zu bieten.
+**Didaktische Grundsätze:**
+Didaktische Hinweise sind dem Abschnitt „Stärken von Selbsttätigkeit und Eigenverantwortung“ des Zweiten Teiles zu entnehmen. Bei den im Pflichtgegenstand vorgesehenen didaktischen Grundsätzen kommt den folgenden Bereichen eine besondere Bedeutung zu:
+**Kommunikative Sprachkompetenz als übergeordnetes Lernziel**
+Dem handlungsorientierten Ansatz gemäß stellt die kommunikative Sprachkompetenz das übergeordnete Lehr- und Lernziel des Fremdsprachenunterrichts dar. Das heißt, fremdsprachliche Teilkompetenzen sind in dem Maße zu vermitteln, wie sie für erfolgreiche mündliche und schriftliche Kommunikation auf dem jeweiligen Kompetenzniveau nötig sind.
+**Gewichtung der Fertigkeitsbereiche**
+In den beiden Lernjahren sind die Fertigkeitsbereiche Hören, Lesen, Sprechen (an Gesprächen teilnehmen und zusammenhängendes Sprechen) und Schreiben gemäß der in der Bildungs- und Lehraufgabe, Lehrstoff definierten Teilkompetenzen regelmäßig und möglichst integrativ zu üben.
+Sprachbezogene kommunikative Kompetenzen
+Die linguistischen, pragmatischen und soziolinguistischen Kompetenzen sind in dem Maße zu schulen, wie sie für das vorgesehene Kompetenzniveau notwendig sind. Die dem jeweiligen Kompetenzniveau und Sprechanlass entsprechenden Sprachfunktionen (zB Wunsch, Vergleich, Zustimmung, Ablehnung, Gesprächsbeginn bzw. Gesprächsende signalisieren) kommt dabei eine besondere Bedeutung zu.
+**Themenbereiche und Kommunikationssituationen**
+Die Themenbereiche und Kommunikationssituationen beziehen sich auf konkrete Bereiche des alltäglichen Lebens, den persönlichen Erfahrungsbereich der Schülerinnen und Schüler sowie Gewohnheiten und Aktivitäten.
+**Bildungs- und Lehraufgabe, Lehrstoff:**
+**Kompetenzniveaus A1 – A2 des Europäischen Referenzrahmens (GER)**
+Die kommunikativen Teilkompetenzen, die die Schülerinnen und Schüler erwerben sollen, folgen den international standardisierten Kompetenzniveaus A1 und A2 des Gemeinsamen Europäischen Referenzrahmens für Sprachen entsprechend der Empfehlung des Ministerkomitees des Europarates an die Mitgliedstaaten Nr.R (98) 6 vom 17. März 1998 zum Gemeinsamen Europäischen Referenzrahmens für Sprachen – GER und orientieren sich an den Kann-Beschreibungen der zu den einzelnen Fertigkeitsbereichen Hören, Lesen, an Gesprächen teilnehmen, zusammenhängendes Sprechen und Schreiben gehörigen Subskalen sowie den Deskriptoren zu den linguistischen, pragmatischen und soziolinguistischen Kompetenzen. Sie wurden geringfügig adaptiert, um sie an die Voraussetzungen der Schulrealität anzupassen.
+**Zielniveau**
+Die Schülerinnen und Schüler erreichen am Ende der 13. Schulstufe in allen Fertigkeitsbereichen das Niveau A2.
+8. Klasse
+7. Semester – Kompetenzmodul 7
+Hören
+- – vertraute Wörter und kurze regelmäßig benutzte Redewendungen, zB Anweisungen, Namen alltäglicher Gegenstände verstehen können, vorausgesetzt es wird sehr langsam und deutlich gesprochen
+- – kurze, einfache Fragen (zB nach Namen, Wohnort) verstehen können
+Lesen
+- – einzelne vertraute Namen, Wörter und ganz elementare Wendungen in einfachen Mitteilungen im Zusammenhang mit den üblichsten Alltagssituationen verstehen können (zB auf Schildern, Plakaten oder in Katalogen)
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – einfache Fragen zu Personen stellen und beantworten können, sofern es sich um unmittelbar notwendige Dinge und um sehr vertraute Themen handelt
+- – in kurzen, eingeübten Sätzen sich selbst, seine Familie und Freunde beschreiben uns sagen können, wo man wohnt
+- – einfache Vorschläge machen und darauf reagieren können
+Schreiben
+- – einfache, isolierte Wendungen und Sätze schreiben können
+- – eine kurze, einfache Postkarte schreiben können, zB Feriengrüße
+8. Semester – Kompetenzmodul 8
+Hören
+- – vertraute Wörter und einfache Sätze verstehen können, die sich auf die eigene Person, die Familie oder auf konkrete Dinge beziehen, vorausgesetzt, es wird langsam und deutlich gesprochen
+- – kurze, einfache Anweisungen und Erklärungen (zB Wegbeschreibungen) verstehen und ihnen folgen können
+Lesen
+- – kurze, einfache Texte Satz für Satz lesen und verstehen können, indem man bekannte Namen, Wörter und einfachste Wendungen heraussucht und, wenn nötig, den Text mehrmals liest
+- – kurze und einfache Mitteilungen verstehen können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängende Sprechen
+- – sich auf einfache Art verständigen können, wenn die Gesprächspartner bereit sind, etwas langsamer zu wiederholen oder anders zu sagen, und dabei helfen zu formulieren, was zu sagen versucht wird
+- – einfache Vorschläge machen und darauf reagieren können
+- – in listenhaften Abfolgen aus einfachen Wendungen und Sätzen über gewohnheitsmäßige und geplante Aktivitäten berichten können
+Schreiben
+- – auf Formularen, zB in Hotels, Namen, Adresse, Nationalität usw. eintragen können
+- – einfache Wendungen und Sätze über sich selbst und andere (auch fiktive) Menschen schreiben können
+9. Klasse – Kompetenzmodul 9
+9. Semester
+Hören
+- – die wesentliche Information sowie zentrale Wendungen und Wörter verstehen können, wenn es um Dinge von ganz unmittelbarer Bedeutung geht (zB ganz grundlegende Informationen zu Person, Familie, Einkaufen, Arbeit, nähere Umgebung), sofern deutlich und langsam gesprochen wird
+- – Anweisungen, Fragen und Auskünfte in Alltagssituationen im Wesentlichen verstehen können
+Lesen
+- – kurze, einfache Texte mit einem sehr frequenten Wortschatz und einem gewissen Anteil international bekannter Wörter lesen und verstehen können
+- – Sätze und häufig gebrauchte Ausdrücke, die mit Bereichen von ganz unmittelbarer Bedeutung zusammenhängen, verstehen können (zB Informationen zur Person und zur Familie, Einkaufen, Arbeit, nähere Umgebung)
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – sich in einfachen, routinemäßigen Situationen verständigen können, in denen es um einen unkomplizierten und direkten Austausch von Informationen über vertraute Themen in Zusammenhang mit Fragen des Alltags, der Schule und der Freizeit geht
+- – einfache Beschreibungen von Menschen, Alltagsroutinen, Vorlieben oder Abneigungen usw. geben können, und zwar in kurzen, einfachen, auch memorierten Wendungen und Sätzen
+- – über gegenwärtige und vergangene Aktivitäten erzählen können
+Schreiben
+- – eine Reihe einfacher memorierter Wendungen und Sätze über alltägliche Aspekte (zB über die eigene Familie, die Lebensumstände) schreiben und mit Konnektoren wie und, aber oder weil verbinden können
+- – kurze, einfache Notizen und elektronische Mitteilungen (zB SMS), die sich auf unmittelbare Bedürfnisse beziehen, schreiben können
+- – ganz einfache persönliche Briefe und elektronische Mitteilungen (zB E-Mails, Blogs) schreiben und sich darin für etwas bedanken oder entschuldigen können
+10. Semester
+Hören
+- – genug verstehen können, um Bedürfnisse konkreter Art befriedigen zu können, sofern deutlich und langsam gesprochen wird
+- – bei Gesprächen zwischen Muttersprachlern im Allgemeinen das Thema erkennen können, wenn langsam und deutlich gesprochen wird
+Lesen
+- – kurze, einfache Texte zu vertrauten, konkreten Themen verstehen können, in denen gängige Alltagssprache verwendet wird
+- – aus einfacheren schriftlichen Materialien, in denen Ereignisse beschrieben werden, spezifische Informationen herausfinden können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – kurz und einfach über ein Ereignis, gegenwärtige und vergangene Aktivitäten oder Tätigkeiten berichten und sich darüber austauschen können
+- – Vorschläge unterschiedlicher Art machen und entsprechend darauf reagieren können
+- – zu einem vertrauten Thema kurz Gründe und Erklärungen zu Meinungen, Plänen und Handlungen geben
+- – mit einfachen Mitteln ein kurzes, begrenztes Gespräch beginnen, in Gang halten und beenden können
+Schreiben
+- – kurze unkomplizierte zusammenhängende Texte über alltägliche Aspekte des eigenen Umfeld schreiben können
+- – eine sehr kurze, elementare Beschreibung von Ereignissen, vergangenen Handlungen und persönlichen Erfahrungen verfassen können
 **bb) zur Vertiefung und Erweiterung des Bildungsinhaltes von Pflichtgegenständen**
-Wie Anlage A mit dem Zusatz, dass die Wahl der Gegenstände Latein, Geographie und Wirtschaftskunde sowie Biologie und Umweltkunde ist nur für die 8. und 9. Klasse zulässig ist.
+Wie Anlage A mit dem Zusatz, dass die Wahl der Gegenstände Latein, Geographie und Wirtschaftskunde sowie Biologie und Umweltkunde nur für die 8. und 9. Klasse zulässig ist.
 **c) Pflichtgegenstände für die Handwerksausbildung**
 **aa) Maschinenbautechnik**
 **WERKSTÄTTE UND PRODUKTIONSTECHNIK**
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler sollen folgende Kompetenzen im Werkstättenunterricht erwerben und diese auch fächerübergreifend anwenden können:
-- - technische Unterlagen lesen, beschreiben und anwenden.
-- - Arbeitsabläufe planen und steuern, die dafür notwendigen Arbeitsschritte, Arbeitsmittel und Arbeitsmethoden festlegen, Arbeitsergebnisse beurteilen und Qualitätsmanagementsysteme anwenden.
-- - die Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen, Sicherheits- und Umweltstandards ausführen.
-- - die erforderlichen Materialien auswählen und überprüfen.
-- - elektronische Bauelemente, Bauteile und Baugruppen für Geräte, Maschinen und Anlagen herstellen, prüfen und instand setzen.
-- - elektrische und berufstypische nichtelektrische Größen messen, beurteilen und prüfen. Sie sollen Fehler, Mängel und Störungen an elektrischen und elektronischen Geräten aufsuchen, eingrenzen und beseitigen.
-- - Schutzmaßnahmen zur Verhütung von Personenschäden und Sachschäden prüfen und dokumentieren sowie Störungen und Beeinträchtigungen (Elektrostatik, Elektromagnetik) erkennen und beseitigen.
-**Didaktische Grundsätze:**
-Hauptkriterien für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis. Die Schülerinnen und Schüler sollen ein Qualitätsbewusstsein entwickeln und dabei stets die notwendigen Sicherheitsvorschriften, Normen und Umweltstandards beachten. Auf Nachhaltigkeit bei der Entwicklung von neuen Produkten soll besonderes Augenmerk gelegt werden.
+**Bildungs- und Lehraufgabe (5. bis 8. Klasse):**
+Folgende Kompetenzen im Werkstättenunterricht erwerben und diese auch fächerübergreifend anwenden können:
+- – technische Unterlagen lesen, beschreiben und anwenden
+- – Arbeitsabläufe planen und steuern, die dafür notwendigen Arbeitsschritte, Arbeitsmittel und Arbeitsmethoden festlegen, Arbeitsergebnisse beurteilen und Qualitätsmanagementsysteme anwenden
+- – die Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen, Sicherheits- und Umweltstandards ausführen
+- – die erforderlichen Materialien auswählen und überprüfen
+- – elektronische Bauelemente, Bauteile und Baugruppen für Geräte, Maschinen und Anlagen herstellen, prüfen und instand setzen
+- – elektrische und berufstypische nichtelektrische Größen messen, beurteilen und prüfen. Fehler, Mängel und Störungen an elektrischen und elektronischen Geräten aufsuchen, eingrenzen und beseitigen
+- – Schutzmaßnahmen zur Verhütung von Personenschäden und Sachschäden prüfen und dokumentieren sowie Störungen und Beeinträchtigungen (Elektrostatik, Elektromagnetik) erkennen und beseitigen
+**Didaktische Grundsätze (5. bis 8. Klasse):**
+Hauptkriterien für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis. Ein Qualitätsbewusstsein soll entwickelt und dabei stets die notwendigen Sicherheitsvorschriften, Normen und Umweltstandards beachten werden. Auf Nachhaltigkeit bei der Entwicklung von neuen Produkten soll besonderes Augenmerk gelegt werden.
 Bei der Ausbildung ist neben den fachlichen Kenntnissen und Fertigkeiten auch auf die Persönlichkeitsbildung der Schülerinnen und Schüler zu achten. Um ihnen die für eine Fachkraft erforderlichen Schlüsselqualifikationen zu vermitteln, ist der Erwerb folgender Kompetenzen wichtig:
-- - Soziale Kompetenz (wie Offenheit, Empathie, Teamfähigkeit und Konfliktfähigkeit)
-- - Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit und Belastbarkeit)
-- - Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik, technische Verständigungsfähigkeit auch in englischer Sprache)
-- - Lernkompetenz (wie Selbstgesteuertes Lernen, Kenntnis der Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien)
-- - Recherchenkompetenz (mit Hilfe der ITK neue Bauteile und Technologien kennen lernen)
-**Lehrstoff:**
-5. Klasse:
-Mechanischer Teil
-- - Werkstättenordnung, Unfallverhütung, Sicherheitsvorschriften, Ordnung am Arbeitsplatz
-- - Messen, Feilen, Anreißen, Zentrieren, Bohren, Reiben, Gewindeschneiden
-- - Biegen, Richten, Treiben, Falzen, Strecken
-- - Einfache Dreh- und Fräsarbeiten, einfache Schleifarbeiten mit der Flächenschleifmaschine, einfaches Härten, Härteprüfung
-Elektrotechnischer Teil
-- - Das Zurichten, Anschließen, Verlegen von Leitungen und Herstellen von elektrischen Verbindungen, Handhaben von Mess- und Prüfgeräten.
-- - Einsatz der Messgeräte in der Gleichstrom- und Wechselstromtechnik sowie Anschließen und Inbetriebnahme von elektrischen Geräten.
-- - Einfache Reparaturen von elektrischen und elektronischen Geräten und Kenntnisse von facheinschlägigen englischen Fachausdrücken.
-- - Grundkenntnisse des Qualitätsmanagements und Kenntnisse der einschlägigen Sicherheitsvorschriften von Normen und Umweltstandards.
-6. Klasse:
-Mechanischer Teil
-- - Weichlöten, Hartlöten, Kunststoffbearbeitung, Wärmebehandlung von Stahl.
-Elektroschweißen:
-- - Bedienung und Wartung der SG-Schweißgeräte, Elektrodenschweißen Sicherheitsvorschriften
-- - Vermeiden von Schweißspannungen, Schweißnahtvorbereitung
-- - Üben verschiedener Nahtarten, Schweißen von Stahl, Gusseisen und NE-Metallen
-Autogenschweißen:
-- - Sicherheitsvorschriften, Bedienung und Wartung der Schweißanlage, Schweißnahtvorbereitung
-- - Üben verschiedener Nahtarten
-Brennschneiden:
-- - Handgeführter Schneidbrenner, Einstellen der Schneidflamme, Brennschneiden mit dem Brennschneidgerät
-Plasmaschneiden:
-- - Bedienung und Wartung des Schneidgerätes
-Winkelschleifer:
-- - Fachgerechte Handhabung, Unfallverhütung
-Kleben von Metallen:
-- - Klebstoffe, Reinigungsmittel, Schadensverhütung
-Drehen mit konventionellen Drehmaschinen:
-- - Einstechen, Abstechen, Rändeln, Schneiden eingängiger metrischer Innen- und Außengewinde, Kegel und Formdrehen, zwischen Spitzen drehen, Schleifen von HSS-Drehmeißeln
-Flächenschleifen:
-- - Wartung und Bedienung der Flächenschleifmaschine
-Rundschleifen:
-- - Wartung und Bedienung der Flächenschleifmaschine
-Stahlbau:
-- - Schneiden und Abkanten von Blechen, Bau-, Konstruktions- und Kunstschlosserarbeiten, Schmieden
-7. Klasse
-Mechanischer Teil
-Drehen:
-- - Arbeiten mit Stirnseitenmitnehmer, Lünette, Kegellineal, Plan- und Aufspannscheibe
-- - Toleranzen drehen, Stoßen von Passfedernuten
-- - Außermittigdrehen, ein- und mehrgängige metrische und zöllige Gewinde drehen
-Fräsen:
-- - Teilarbeiten, Stoßarbeiten
-- - Arbeiten mit dem Zentrikator und Ausdrehapparat
-- - Fräsarbeiten mit Scheibenfräser, Kreissägeblatt und langem Fräsdorn
-- - Verzahnungen fräsen
-CNC-Technik:
-- - Bedienung und Wartung von CNC-Maschinen
-- - Vermessen von Werkzeug und Werkstück
-- - Programmierung verschiedener Betriebsarten und Fertigung einfacher Drehwerkstücke, und 2DFräswerkstücke
-CAD/CAM:
-- - Erstellen eines Werkstück-Programmes mittels eines CAM-Systems
-Werkzeugbau:
-- - Herstellen einfacher Schnittwerkzeuge
-Installationstechnik:
-- - Grundkenntnisse und Grundfertigkeiten im Aufbau einer einfachen Wasserleitungsinstallation
-Arbeitsvorbereitung:
-- - PC-gestützte Auftragsbearbeitung
-- - Vor- und Nachkalkulation, Lagerverwaltung, Grundlagen des Beschaffungswesens
-Stahlbau:
-- - Stahlbauarbeiten mit erhöhtem Schwierigkeitsgrad
-Automatisierungstechnik:
-- - Steuer- und Regeltechnik, Aufbau und Funktion von pneumatischen, elektropneumatischen und elektrohydraulischen Steuerungen
-- - Grundlegendes zum Schaltplanlesen und Schaltplanentwerfen
-- - Aufbau und Funktion von elektropneumatischen Steuerungen
-8. Klasse
-Mechanischer Teil
-- - Perfektion der Arbeitstechniken an konventionellen und CNC-gesteuerten Werkzeugmaschinen
-CNC-Technik:
-- - Herstellen komplexer mehrachsiger Werkstücke, Wartung und Instandhaltung von Werkzeugmaschinen
-- - Montage und Inbetriebnahme einfacher selbstgefertigter Maschinen, Geräte und Werkzeugen
-- - Zweiwöchige praktische Klausur als Teil des Technikerprojektes: Fertigung der zuvor eigenständig geplanten praktischen Hausarbeit im Konstruktionslehre-Unterricht im Umfang von 60 bis 80 Arbeitsstunden
+- – Soziale Kompetenz (wie Offenheit, Empathie, Teamfähigkeit und Konfliktfähigkeit)
+- – Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit und Belastbarkeit)
+- – Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik, technische Verständigungsfähigkeit auch in englischer Sprache)
+- – Lernkompetenz (wie Selbstgesteuertes Lernen, Kenntnis der Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien)
+- – Recherchenkompetenz (mit Hilfe der ITK neue Bauteile und Technologien kennen lernen)
+**Bildungs- und Lehraufgabe, Lehrstoff:**
+**5. Klasse (1. und 2. Semester)**
+Mechanische Kompetenz
+- – Werkstättenordnung, Unfallverhütung, Sicherheitsvorschriften, Ordnung am Arbeitsplatz anwenden können
+- – Messen, Feilen, Anreißen, Zentrieren, Bohren, Reiben, Gewindeschneiden anwenden
+- – Biegen, Richten, Treiben, Falzen, Strecken anwenden
+- – Einfache Dreh- und Fräsarbeiten, einfache Schleifarbeiten mit der Flächenschleifmaschine, einfaches Härten, Härteprüfung anwenden können
+Elektrotechnische Kompetenz
+- – Das Zurichten, Anschließen, Verlegen von Leitungen und Herstellen von elektrischen Verbindungen, Handhaben von Mess- und Prüfgeräten anwenden können
+- – Einsatz der Messgeräte in der Gleichstrom- und Wechselstromtechnik sowie Anschließen und Inbetriebnahme von elektrischen Geräten anwenden
+- – Einfache Reparaturen von elektrischen und elektronischen Geräten und Kenntnisse von facheinschlägigen englischen Fachausdrücken anwenden können
+- – Grundkenntnisse des Qualitätsmanagements und Kenntnisse der einschlägigen Sicherheitsvorschriften von Normen und Umweltstandards anwenden
+**6. Klasse**
+**3. Semester – Kompetenzmodul 3**
+Mechanische Kompetenz
+- – Weichlöten, Hartlöten, Kunststoffbearbeitung, Wärmebehandlung von Stahl anwenden können
+Elektroschweißen
+- – Bedienung und Wartung der SG-Schweißgeräte, Elektrodenschweißen Sicherheitsvorschriften anwenden können
+- – Schweißspannungen, Schweißnahtvorbereitung vermeiden können
+- – Verschiedene Nahtarten, Schweißen von Stahl, Gusseisen und NE-Metallen üben
+Autogenschweißen
+- – Sicherheitsvorschriften, Bedienung und Wartung der Schweißanlage, Schweißnahtvorbereitung anwenden können
+- – Verschiedene Nahtarten üben
+Brennschneiden
+- – Handgeführter Schneidbrenner, Einstellen der Schneidflamme, Brennschneiden mit dem Brennschneidgerät anwenden können
+**4. Semester – Kompetenzmodul 4**
+Mechanische Kompetenz
+Plasmaschneiden
+- – Bedienung und Wartung des Schneidgerätes anwenden
+Winkelschleifer
+- – Fachgerechte Handhabung, Unfallverhütung umsetzen können
+Kleben von Metallen
+- – Klebstoffe, Reinigungsmittel, Schadensverhütung anwenden
+Drehen mit konventionellen Drehmaschinen
+- – Einstechen, Abstechen, Rändeln, Schneiden eingängiger metrischer Innen- und Außengewinde, Kegel und Formdrehen, zwischen Spitzen drehen, Schleifen von HSS-Drehmeißeln anwenden können
+Flächenschleifen
+- – Wartung und Bedienung der Flächenschleifmaschine anwenden
+Rundschleifen
+- – Wartung und Bedienung der Flächenschleifmaschine anwenden können
+Stahlbau
+- – Schneiden und Abkanten von Blechen, Bau-, Konstruktions- und Kunstschlosserarbeiten, Schmieden anwenden
+**7. Klasse**
+**5. Semester – Kompetenzmodul 5**
+Mechanische Kompetenz
+Drehen
+- – Mit Stirnseitenmitnehmer, Lünette, Kegellineal, Plan- und Aufspannscheibe arbeiten
+- – Toleranzen drehen, Stoßen von Passfedernuten anwenden können
+- – Außermittigdrehen; ein- und mehrgängige metrische und zöllige Gewinde drehen
+Fräsen
+- – Teilarbeiten, Stoßarbeiten durchführen
+- – Mit dem Zentrikator und Ausdrehapparat arbeiten können
+- – Mit Scheibenfräser, Kreissägeblatt und langem Fräsdorn arbeiten können
+- – Verzahnungen fräsen können
+CNC-Technik
+- – Bedienung und Wartung von CNC-Maschinen anwenden können
+- – Werkzeug und Werkstück vermessen
+- – Verschiedener Betriebsarten und Fertigung einfacher Drehwerkstücke, und 2DFräswerkstücke programmieren können
+CAD/CAM
+- – Ein Werkstück-Programmes mittels eines CAM-Systems erstellen können
+**6.Semester – Kompetenzmodul 6**
+Mechanische Kompetenz
+Werkzeugbau
+- – Einfache Schnittwerkzeuge herstellen
+Installationstechnik
+- – Grundkenntnisse und Grundfertigkeiten im Aufbau einer einfachen Wasserleitungsinstallation anwenden
+Arbeitsvorbereitung
+- – PC-gestützte Auftragsbearbeitung anwenden können
+- – Vor- und Nachkalkulation, Lagerverwaltung, Grundlagen des Beschaffungswesens anwenden
+Stahlbau
+- – Stahlbauarbeiten mit erhöhtem Schwierigkeitsgrad anwenden können
+Automatisierungstechnik
+- – Steuer- und Regeltechnik, Aufbau und Funktion von pneumatischen, elektropneumatischen und elektrohydraulischen Steuerungen anwenden
+- – Grundlegendes zum Schaltplanlesen und Schaltplanentwerfen anwenden können
+- – Aufbau und Funktion von elektropneumatischen Steuerungen anwenden
+**8. Klasse**
+**7. Semester – Kompetenzmodul 7**
+Mechanische Kompetenz
+- – Arbeitstechniken an konventionellen und CNC-gesteuerten Werkzeugmaschinen perfektionieren
+**8. Semester – Kompetenzmodul 8**
+Mechanische Kompetenz
+CNC-Technik
+- – Komplexe mehrachsige Werkstücke herstellen
+- – Werkzeugmaschinen warten und instand halten
+- – Einfache selbstgefertigte Maschinen, Geräte und Werkzeugen montieren und in Betrieb nehmen
+Zweiwöchige praktische Klausur als Teil des Technikerprojektes: Fertigung der zuvor eigenständig geplanten praktischen Hausarbeit im Konstruktionslehre-Unterricht im Umfang von 60 bis 80 Arbeitsstunden.
 **FACHKUNDE**
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler sollen folgende Kompetenzen im Fachkundeunterricht erwerben und diese auch fächerübergreifend anwenden können:
-- - sichere Kenntnisse über die im Beruf verwendeten Werkstoffe, Hilfsstoffe und Elektromaterialien erwerben und die zur Werkstoffbearbeitung verwendeten Werkzeuge, Maschinen und Geräte sowie die gängigen Arbeitsverfahren und Arbeitstechniken kennen.
-- - sich das für den Beruf der Maschinenbautechnikerin oder des Maschinenbautechnikers notwendige Wissen über Maschinen, Maschinenelemente und Bauteile sowie über die Installation und Ausrüstung von Anlagen und Maschinen aneignen.
-- - Wissen über Qualitätsmanagement sowie über die berufseinschlägigen Sicherheitsvorschriften, insbesondere über die Schutzmaßnahmen und den Unfallschutz bei Maschinen und Geräten erwerben.
-- - aufbauendes Grundlagenwissen in den einzelnen Teilbereichen an Aufgaben der Fachpraxis unter Einbindung wirtschaftlicher, ökologischer und sicherheitstechnischer Aspekte anwenden.
-- - Grundlagen der Elektrotechnik beherrschen, diese anwenden und facheinschlägige Aufgaben lösen.
-- - Recherchen anstellen, diese Bauelemente beschreiben und die notwendigen Datenblätter auch in englischer Sprache lesen.
-- - die notwendigen einschlägigen Berechnungen durchführen.
-- - einfache Problemlösungen strukturieren und mit Hilfe der Informatik umsetzen.
-**Didaktische Grundsätze:**
+**Bildungs- und Lehraufgabe (5. bis 8. Klasse):**
+Folgende Kompetenzen im Fachkundeunterricht erwerben und diese auch fächerübergreifend anwenden können:
+- – sichere Kenntnisse über die im Beruf verwendeten Werkstoffe, Hilfsstoffe und Elektromaterialien erwerben und die zur Werkstoffbearbeitung verwendeten Werkzeuge, Maschinen und Geräte sowie die gängigen Arbeitsverfahren und Arbeitstechniken kennen
+- – sich das für den Beruf der Maschinenbautechnikerin oder des Maschinenbautechnikers notwendige Wissen über Maschinen, Maschinenelemente und Bauteile sowie über die Installation und Ausrüstung von Anlagen und Maschinen aneignen
+- – Wissen über Qualitätsmanagement sowie über die berufseinschlägigen Sicherheitsvorschriften, insbesondere über die Schutzmaßnahmen und den Unfallschutz bei Maschinen und Geräten erwerben
+- – aufbauendes Grundlagenwissen in den einzelnen Teilbereichen an Aufgaben der Fachpraxis unter Einbindung wirtschaftlicher, ökologischer und sicherheitstechnischer Aspekte anwenden
+- – Grundlagen der Elektrotechnik beherrschen, diese anwenden und facheinschlägige Aufgaben lösen
+- – Recherchen anstellen, diese Bauelemente beschreiben und die notwendigen Datenblätter auch in englischer Sprache lesen
+- – die notwendigen einschlägigen Berechnungen durchführen
+- – einfache Problemlösungen strukturieren und mit Hilfe der Informatik umsetzen
+**Didaktische Grundsätze (5. bis 8. Klasse):**
 Die Praxisbezogenheit und die Anwendbarkeit des Fachwissens im Werkstättenunterricht sind die wichtigsten Kriterien für die Unterrichtsgestaltung im Fachkundeunterricht.
 Bei der Umsetzung der Lernziele soll auf alle Lerntypen Rücksicht genommen werden.
-Eigenständige Lern- und Arbeitstechniken wie e-Learning sollen gefördert werden.
+Eigenständige Lern- und Arbeitstechniken wie E-Learning sollen gefördert werden.
 Globales Denken, selbstständiges Arbeiten und praxisnahes Anwenden sollen durch Projektarbeiten gefördert werden. Die fachbezogene Abstimmung der einzelnen Teilbereiche innerhalb der Fachgegenstände, die Anschaulichkeit und Praxisnähe sind anzustreben.
-Von der 5. bis 7. Klasse ist pro Semester je eine einstündige Schularbeit und in der 8.Klasse eine einstündige Schularbeit pro Schuljahr durchzuführen.
-**Lehrstoff:**
-5. Klasse:
-Mechanischer Teil
-Messtechnik:
-- - Grundlagen der Längen und Winkelmessung
-- - Toleranzsysteme
-- - Oberflächenprüfung
-Fertigungstechnik:
-- - Spanende Formgebung von Hand: Feilen, Reiben, Gewindeschneiden, Körnen, Anreißen, Sägen
-- - Spanende Formgebung mit Maschinen: Bohren, Drehen, Fräsen, Stoßen
-- - Schneidwerkstoffe
-- - Grundlagen der spanlosen Bearbeitung: Schmieden, Biegen
-Maschinen- und Gerätetechnik, Maschinenelemente:
-- - Gewinden, Schrauben, Muttern, Sicherungselementen, Stiften, Bolzen, Nieten
-Werkstoffkunde:
-- - Verarbeitung und Normung von Stahl
-- - Eigenschaften und Normung von Gusswerkstoffen
-- - Herstellung und Verwendung von Sinterwerkstoffen
-- - Eigenschaften, Verwendung, Verarbeitung und Normung von NE-Metallen
-- - Fertigungstechnische Eigenschaften der Eisenwerkstoffe
-Wärmebehandlung von Stählen:
-- - Gefügearten, Glühen, Härten, Anlassen, Vergüten
-Elektrotechnischer Teil
-- - Grundlagen der Gleichstromtechnik
-- - Grundlagen der Wechselstromtechnik
-- - Sicherheitsmaßnahmen gegen elektrische Unfälle
-- - Schaltung von Widerständen
-- - Fehler an elektrischen Anlagen und Schutzmaßnahmen
-- - Grundlagen der Messtechnik
-6. Klasse:
-Mechanischer Teil
-Messtechnik:
-- - mechanische, pneumatische und elektronische Feinmessgeräte
-- - Qualitätsmanagement
-Thermisches Fügen:
-- - Schweißverfahren: MIG, MAG, WIG und Elektrodenschweißen
-- - Plasmaschneiden, autogenes Brennschneiden
-- - Kleben
-- - Grundregeln für Schweißkonstruktionen
-- - Prüfen von Schweißverbindungen
-- - Weichlöten, Hartlöten, Hochtemperaturlöten
-Maschine und Gerätekunde Maschinenelemente:
-- - Arten, Berechnung und Herstellung von Schraubenfedern
-- - Fügen, Fügeverfahren, Press- und Schnappverbindungen
-- - Fördertechnik
-- - Führungen
-Werkstoffkunde:
-- - Korrosionsschutz
-Mechanik und Festigkeitslehre:
-- - Grundlagen der Mechanik
-- - Grundlagen der Festigkeitslehre
-- - Grundlagen der Statik, Kinematik und Dynamik
-Umformen:
-- - Umformverfahren, Biegeumformen, Zugdruckumformen, Druckumformen
-Kunststoffe:
-- - Arten, Herstellung
-- - Eigenschaften und Verwendung Verbundwerkstoffe
-- - Umweltproblematik der Werk- und Hilfsstoffe, Recyclingfähigkeit
-Elektrotechnischer Teil
-- - Antriebseinheiten
-- - Elektromotoren, Drehstrommotoren, Gleichstrommotoren und Universalmotoren
-- - Elektrische Antriebe von Werkzeugmaschinen
-- - Automatisierungstechnik
-- - Steuerungen und Regelungen
-- - Grundlagen für die Lösung von Steuerungsaufgaben
-- - Funktionspläne
-- - Sensoren und Aktoren
-7. Klasse:
-Mechanischer Teil
-Maschinen- und Gerätetechnik:
-- - Innerer Aufbau von Maschinen
-- - Funktionseinheiten einer CNC-Maschine
-- - Ketten, Kettenräder, Kettentriebe
-- - Riemen, Riemenscheiben und Riementriebe
-- - Zahnräder und Zahnradgetriebe
-- - Gleit- und Wälzlager
-- - Gleit- und Wälzlagerdichtungen
-- - Wellen- und Nabenverbindungen
-Fertigungstechnik:
-- - Schleifen, Feinstbearbeitung
-Festigkeitslehre:
-- - Knickung
-- - Zusammengesetzte Beanspruchung (Torsion und Biegung)
-Maschinenelemente:
-- - Arten von Kupplungen und deren Berechnungsgrundlagen
-- - Wälzführungen, Wälzgewindetriebe
-- - Fertigungseinrichtungen, Handhabungseinrichtungen
+Von der 5. bis 7. Klasse ist pro Semester je eine einstündige Schularbeit und in der 8. Klasse eine einstündige Schularbeit pro Schuljahr durchzuführen.
+**Bildungs- und Lehraufgabe, Lehrstoff:**
+**5. Klasse (1. und 2. Semester)**
+Mechanische Kompetenz
+Messtechnik
+- – Grundlagen der Längen und Winkelmessung anwenden
+- – Toleranzsysteme anwenden können
+- – Oberflächenprüfung anwenden
+Fertigungstechnik
+- – Spanende Formgebung von Hand: Feilen, Reiben, Gewindeschneiden, Körnen, Anreißen, Sägen anwenden können
+- – Spanende Formgebung mit Maschinen: Bohren, Drehen, Fräsen, Stoßen anwenden können
+- – Schneidwerkstoffe anwenden
+- – Grundlagen der spanlosen Bearbeitung: Schmieden, Biegen anwenden können
+Maschinen- und Gerätetechnik, Maschinenelemente
+- – Gewinden, Schrauben, Muttern, Sicherungselementen, Stiften, Bolzen, Nieten anwenden können
+Werkstoffkunde
+- – Verarbeitung und Normung von Stahl kennen und einteilen
+- – Eigenschaften und Normung von Gusswerkstoffen kennen und einsetzen können
+- – Herstellung und Verwendung von Sinterwerkstoffen kennen und einsetzen können
+- – Eigenschaften, Verwendung, Verarbeitung und Normung von NE-Metallen kennen und anwenden können
+- – Fertigungstechnische Eigenschaften der Eisenwerkstoffe kennen und anwenden
+Wärmebehandlung von Stählen
+- – Gefügearten, Glühen, Härten, Anlassen, Vergüten kennen und anwenden können
+Elektrotechnische Kompetenz
+- – Grundlagen der Gleichstromtechnik anwenden können
+- – Grundlagen der Wechselstromtechnik anwenden
+- – Sicherheitsmaßnahmen gegen elektrische Unfälle kennen und umsetzen
+- – Schaltung von Widerständen anwenden können
+- – Fehler an elektrischen Anlagen und Schutzmaßnahmen kennen und anwenden können
+- – Grundlagen der Messtechnik anwenden
+**6. Klasse**
+**3. Semester – Kompetenzmodul 3**
+Mechanische Kompetenz
+Messtechnik
+- – mechanische, pneumatische und elektronische Feinmessgeräte anwenden können
+- – Qualitätsmanagement anwenden
+Thermisches Fügen
+- – Schweißverfahren: MIG, MAG, WIG und Elektrodenschweißen anwenden
+- – Plasmaschneiden, autogenes Brennschneiden anwenden können
+- – Kleben anwenden können
+- – Grundregeln für Schweißkonstruktionen anwenden
+- – Schweißverbindungen prüfen können
+- – Weichlöten, Hartlöten, Hochtemperaturlöten anwenden
+Maschine und Gerätekunde Maschinenelemente
+- – Arten, Berechnung und Herstellung von Schraubenfedern anwenden
+- – Fügen, Fügeverfahren, Press- und Schnappverbindungen anwenden
+- – Fördertechnik anwenden können
+- – Führungen anwenden können
+Elektrotechnische Kompetenz
+- – Antriebseinheiten erklären können
+- – Elektromotoren, Drehstrommotoren, Gleichstrommotoren und Universalmotoren erklären und einsetzen können
+- – Elektrische Antriebe von Werkzeugmaschinen erklären und anwenden können
+- – Automatisierungstechnik anwenden können
+**4. Semester – Kompetenzmodul 4**
+Mechanische Kompetenz
+Werkstoffkunde
+- – Korrosionsschutz anwenden
+Mechanik und Festigkeitslehre
+- – Grundlagen der Mechanik anwenden
+- – Grundlagen der Festigkeitslehre anwenden können
+- – Grundlagen der Statik, Kinematik und Dynamik anwenden können
+Umformen
+- – Umformverfahren, Biegeumformen, Zugdruckumformen, Druckumformen anwenden
+Kunststoffe
+- – Arten, Herstellung erklären können
+- – Eigenschaften und Verwendung Verbundwerkstoffe erklären können
+- – Umweltproblematik der Werk- und Hilfsstoffe, Recyclingfähigkeit anwenden können
+Elektrotechnische Kompetenzen
+- – Steuerungen und Regelungen erklären und einsetzen können
+- – Grundlagen für die Lösung von Steuerungsaufgaben kennen und anwenden
+- – Funktionspläne erklären und anwenden können
+- – Sensoren und Aktoren erklären und anwenden können
+**7. Klasse**
+**5. Semester – Kompetenzmodul 5**
+Mechanische Kompetenz
+Maschinen- und Gerätetechnik
+- – Innerer Aufbau von Maschinen erklären können
+- – Funktionseinheiten einer CNC-Maschine kennen und anwenden
+- – Ketten, Kettenräder, Kettentriebe erklären und anwenden können
+- – Riemen, Riemenscheiben und Riementriebe erklären können
+- – Zahnräder und Zahnradgetriebe erklären können
+- – Gleit- und Wälzlager erklären und die anwenden können
+- – Gleit- und Wälzlagerdichtungen erklären und anwenden können
+- – Wellen- und Nabenverbindungen erklären und anwenden können
+Fertigungstechnik
+- – Schleifen, Feinstbearbeitung erklären und anwenden können
+Elektrotechnische Kompetenz
+- – PC-Grundlagen: Hardware, Schnittstellenüberblick, BUS-Systeme, Netzwerke kennen und anwenden
+- – Steuerungs- und Regelungstechnik erklären und anwenden können
+**6. Semester – Kompetenzmodul 6**
+Mechanische Kompetenz
+Festigkeitslehre
+- – Knickung erklären und anwenden können
+- – Zusammengesetzte Beanspruchung (Torsion und Biegung) erklären und anwenden können
+Maschinenelemente
+- – Arten von Kupplungen und deren Berechnungsgrundlagen erklären und anwenden können
+- – Wälzführungen, Wälzgewindetriebe erklären und anwenden können
+- – Fertigungseinrichtungen, Handhabungseinrichtungen erklären und anwenden können
 CE-Kennzeichnung und Maschinensicherheitsverordnung:
-- - Maschinen und Geräte sicher gestalten beziehungsweise planen
-Elektrotechnischer Teil
-- - PC-Grundlagen: Hardware, Schnittstellenüberblick, BUS-Systeme, Netzwerke
-- - Steuerungs- und Regelungstechnik
-- - elektrische Steuerungen
-- - Robotik
-8. Klasse:
-Mechanischer Teil
-Maschinen- und Gerätetechnik:
-- - Wiederholung und Verknüpfung konkreter Anwendungen des gesamten Fachkundestoffes im Zuge der Entwicklung des Technikerprojektes
-- - Vorbereitung auf den theoretischen Teil der fachlichen Abschlussprüfung
-Elektrotechnischer Teil
-- - Automatisierungstechnik
+- – Maschinen und Geräte sicher gestalten beziehungsweise planen erklären und anwenden können
+Elektrotechnische Kompetenz
+- – Elektrische Steuerungen erklären und anwenden können
+- – Robotik erklären und anwenden können
+- – Automatisierungstechnik kennen und anwenden können
+**8. Klasse**
+**7. Semester – Kompetenzmodul 7**
+Mechanische Kompetenz
+Maschinen- und Gerätetechnik
+- – Wiederholung und Verknüpfung konkreter Anwendungen des gesamten Fachkundestoffes im Zuge der Entwicklung des Technikerprojektes anwenden können
+**8. Semester – Kompetenzmodul 8**
+Mechanische Kompetenz
+- – Vorbereitung auf den theoretischen Teil der fachlichen Abschlussprüfung
 **KONSTRUKTIONSLEHRE**
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler sollen folgende Kompetenzen der Konstruktionslehre erwerben und diese auch fächerübergreifend anwenden können:
-- - die Fähigkeit und Kenntnis zur Erstellung von technischen Skizzen und normgerechten Konstruktions- und Werkzeichnungen erlangen.
-- - unter Heranziehung gültiger Darstellungs- und Bemaßungsnormen und unter Verwendung von CAD-Systemen, aber auch von Hand ab der 5. Klasse Zeichnungen erstellen.
-- - an Hand von Plänen und Zeichnungen berufsspezifische Arbeiten durchführen.
-- - die verschiedensten mechanischen Verbindungen und Oberflächenbehandlungen konstruktiv anwenden.
-**Didaktische Grundsätze:**
+**Bildungs- und Lehraufgabe (5. bis 8. Klasse):**
+Folgende Kompetenzen der Konstruktionslehre erwerben und diese auch fächerübergreifend anwenden können:
+- – die Fähigkeit und Kenntnis zur Erstellung von technischen Skizzen und normgerechten Konstruktions- und Werkzeichnungen erlangen.
+- – unter Heranziehung gültiger Darstellungs- und Bemaßungsnormen und unter Verwendung von CAD-Systemen, aber auch von Hand ab der 5. Klasse Zeichnungen erstellen.
+- – an Hand von Plänen und Zeichnungen berufsspezifische Arbeiten durchführen.
+- – die verschiedensten mechanischen Verbindungen und Oberflächenbehandlungen konstruktiv anwenden.
+**Didaktische Grundsätze (5. bis 8. Klasse):**
 Die Vielseitigkeit der Methoden, die Häufigkeit der Anwendung in der Praxis sowie die verwendeten Werkstoffe und CAD-Programme sind die wichtigsten Kriterien für die Unterrichtsgestaltung.
 Die Vielseitigkeit der Methoden soll durch projektartige Aufgabenstellungen mit bereichs- und fächerübergreifenden Themenstellungen gewährleistet werden.
 Von der 5. bis 7. Klasse ist pro Semester je eine zweistündige Schularbeit und in der 8. Klasse ist pro Schuljahr eine zweistündige Schularbeit durchzuführen.
 In der 8. Klasse ist im Rahmen des Technikprojektes eine grafische Hausarbeit zu erstellen.
-**Lehrstoff:**
-5. Klasse:
-- - Normschrift, Linienarten, Zeichnungsformate, Schriftkopf, Stückliste, Maßstäbe
-- - Darstellung in 3D-Ansichten und axonometrische Darstellungsarten
-- - Schnittdarstellungen
-- - Vereinfachte beziehungsweise sinnbildliche Darstellung und Bemaßung von Bohrungen und Schraubenverbindungen
-- - Grundlagen der Bemaßung von prismatischen und zylindrischen Werkstücken
-- - Toleranzsysteme und ihre Anwendung
-- - Oberflächenangaben
-- - Konstruktion und Darstellung von Durchdringungen und Verschneidungen
-- - Zeichnen von gebogenen beziehungsweise abgewinkelten Blechteilen
-- - Einführung in das CAD-System und Handhabung von Ausgabegeräten
-6. Klasse
-- - Angaben zur Wärme und Oberflächenbehandlung
-- - Textangaben in Zeichnungen
-- - Angaben von Form- und Lagetoleranzen
-- - Tolerierung von Werkstücken
-- - Auslegung, Gestaltung, Darstellung und Bemaßung von Schweißkonstruktionen, 3DZeichentechniken
-- - Blechwerkstücke
-7. Klasse
-- - Darstellung und Bemaßung von CNC-Dreh- und Fräswerkstücken
-- - Konstruktion einfacher Schnitt- und Biegewerkzeuge
-- - Schweiß- und Spannvorrichtungen
-- - Zahnräder und Getriebe, Ketten, Kettenräder und Kettentriebe, Riemen, Riemenscheiben und Riementriebe, Wälzlager, Gleitlager, Seilrollen, Dichtungen
-- - Kupplungen
-- - Isometrische Darstellung von Rohrleitungsinstallationen
-- - CAD-Technik
-- - Komplexe Konstruktionsaufgaben
-- - Festigen der 3D-Zeichentechniken
-- - Planen und Steuern von Arbeitsabläufen mit Hilfe des Projektmanagement-Systems
-8. Klasse
-- - Grundlagen der Projektorganisation
-- - Systematik und Teamarbeit in der Konstruktionstechnik
-- - Erarbeiten und Konstruieren des Technikerprojektes
-- - Erstellen der Zusammenstellungszeichnung mit Stückliste
-- - Erstellen der Detailzeichnungen
+**Bildungs- und Lehraufgabe, Lehrstoff:**
+**5. Klasse (1. und 2. Semester)**
+- – Normschrift, Linienarten, Zeichnungsformate, Schriftkopf, Stückliste, Maßstäbe anwenden können
+- – Darstellung in 3D-Ansichten und axonometrische Darstellungsarten anwenden
+- – Schnittdarstellungen anwenden können
+- – Vereinfachte beziehungsweise sinnbildliche Darstellung und Bemaßung von Bohrungen und Schraubenverbindungen anwenden können
+- – Grundlagen der Bemaßung von prismatischen und zylindrischen Werkstücken anwenden können
+- – Toleranzsysteme und ihre Anwendung anwenden können
+- – Oberflächenangaben anwenden können
+- – Konstruktion und Darstellung von Durchdringungen und Verschneidungen anwenden können
+- – Zeichnen von gebogenen, beziehungsweise abgewinkelten Blechteilen anwenden können
+- – Einführung in das CAD-System und Handhabung von Ausgabegeräten anwenden können
+**6. Klasse**
+**3. Semester – Kompetenzmodul 3**
+- – Angaben zur Wärme und Oberflächenbehandlung anwenden können
+- – Textangaben in Zeichnungen anwenden
+- – Angaben von Form- und Lagetoleranzen anwenden können
+**4. Semester – Kompetenzmodul 4**
+- – Tolerierung von Werkstücken anwenden können
+- – Auslegung, Gestaltung, Darstellung und Bemaßung von Schweißkonstruktionen, 3DZeichentechniken anwenden können
+- – Blechwerkstücke konstruieren können
+**7. Klasse**
+**5. Semester – Kompetenzmodul 5**
+- – Darstellung und Bemaßung von CNC-Dreh- und Fräswerkstücken anwenden können
+- – Konstruktion einfacher Schnitt- und Biegewerkzeuge konstruieren können
+- – Schweiß- und Spannvorrichtungen konstruieren können
+- – Zahnräder und Getriebe, Ketten, Kettenräder und Kettentriebe, Riemen, Riemenscheiben und Riementriebe, Wälzlager, Gleitlager, Seilrollen, Dichtungen konstruieren können
+- – Kupplungen konstruieren können
+**6. Semester – Kompetenzmodul 6**
+- – Isometrische Darstellung von Rohrleitungsinstallationen konstruieren können
+- – CAD-Technik anwenden können
+- – Komplexe Konstruktionsaufgaben lösen können
+- – 3D-Zeichentechniken festigen
+- – Planen und Steuern von Arbeitsabläufen mit Hilfe des Projektmanagement-Systems anwenden
+**8. Klasse**
+**7. Semester – Kompetenzmodul 7**
+- – Grundlagen der Projektorganisation anwenden können
+- – Systematik und Teamarbeit in der Konstruktionstechnik anwenden können
+**8. Semester – Kompetenzmodul 8**
+- – Erarbeiten und Konstruieren des Technikerprojektes umsetzen können
+- – Erstellen der Zusammenstellungszeichnung mit Stückliste anwenden können
+- – Erstellen der Detailzeichnungen anwenden können
 **BETRIEBSWIRTSCHAFTSLEHRE**
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler sollen
-- - wirtschaftliche Zusammenhänge erkennen
-- - Einsicht in betriebliche Abläufe gewinnen
-- - geschult werden, zu betriebswirtschaftlichen Problemen kritisch Stellung zu nehmen.
 **Didaktische Grundsätze:**
-Praxisnahe Vermittlung und Diskussion des Lehrstoffs.
-**Lehrstoff:**
-8. Klasse:
-Aufgaben der Wirtschaft; Grundlagen:
-- - Querverbindungen zur Volkswirtschaftslehre
-- - Arbeitsteilung – Interessenvertretungen
-- - Der Markt
-- - Produktionsfaktoren, insbesondere Personalpolitik und Menschenführung
-- - Unternehmensziele
-- - Betriebsarten
-- - Betriebliche Organisation
-- - Unternehmensrechtsformen
-Betriebliches Rechnungswesen:
-- - Finanzbuchhaltung: Grundbegriffe, Einnahmen-Ausgaben-Rechnung, Doppelte Buchhaltung mit Verbuchung laufender Geschäftsfälle und Abschluss
-- - Kostenrechnung: Kostenarten-, Kostenstellen- und Kostenträgerrechnung in Handels- und Produktionsbetrieben
-- - Statistik (Kennzahlen)
-- - Planungsrechnung
-- - Bilanz- und Erfolgsanalyse
-Beschaffung, Einkauf:
-- - Kaufvertrag, Schriftverkehr, Lagerkennzahlen, ABC-Analyse
-- - Zahlungsverkehr
-- - Wechsel
-Finanzen:
-- - Arten der Finanzierung
-- - Finanzplanung, Liquidität, Finanzkennzahlen
-- - Investition, Investitionsrechnung
-Absatz und Marketing:
-- - Marktforschung
-- - Marketing-Mix
-Kostenlehre und Preispolitik:
-- - Kosten- und Ertragskurven, kritische Punkte, fixe und variable Kosten
-- - Deckungsbeitragsrechnung
-Steuerlehre:
-- - Steuerkarten, Steuerermittlung, Steuerentrichtung, Steuertermine
-Rechtskunde:
-- - Grundzüge, Querverbindungen
-Geldanlage und Wertpapiere
+Praxisnahe Vermittlung und Diskussion des Lehrstoffs
+**Bildungs- und Lehraufgabe, Lehrstoff:**
+Folgende Kompetenzen in Betriebswirtschaftslehre erwerben und anwenden können:
+- – wirtschaftliche Zusammenhänge erkennen
+- – Einsicht in betriebliche Abläufe gewinnen
+- – geschult werden, zu betriebswirtschaftlichen Problemen kritisch Stellung zu nehmen
+**8. Klasse**
+**7. Semester – Kompetenzmodul 7**
+Kompetenzen im Bereich Rechnungswesen
+- – das Schema der Dopik verstehen, die Struktur des Jahresabschlusses beschreiben, die Verbuchung laufender Geschäftsfälle und die Abschlussarbeiten durchführen, eine einfache Einnahmen-Ausgabenrechnung durchführen und die Ergebniswirksamkeit von einfachen Geschäftsfällen auf den Jahresabschluss beurteilen
+- – aus betriebswirtschaftlichen Kennzahlen Schlussfolgerungen ziehen
+- – die Wichtigkeit der Liquidität und Produktivität für den Bestand des Unternehmens erkennen
+- – die Möglichkeiten, die Controlling für die Unternehmenssteuerung bietet, darstellen
+Inhalte
+- – doppelte Buchhaltung: Bilanz, Gewinn- und Verlustrechnung, Abschreibung, Inventur, Aufwand, Umsatzerlöse, Jahresabschlusskennzahlen; Einnahmen-Ausgabenrechnung
+- – Statistik/Kennzahlen: Lagerkennzahlen, Absatzkennzahlen, Bilanzkennzahlen, Finanzkenn-zahlen, ABC-Analyse
+Kompetenzen im Bereich Steuern und Abgaben
+- – die verschiedenen Erscheinungsformen der Ertragssteuern erläutern, das System der Umsatzsteuer erklären und eine vorsteuergerechte Rechnung erstellen
+- – die Grundzüge der Personalverrechnung erläutern
+Inhalte
+- – Einkommensteuer (veranlagte Einkommensteuer, Lohnsteuer und Arbeitnehmerveranlagung, Kapitalertragssteuer), Körperschaftsteuer, Umsatzsteuer
+- – Rechnungslegung
+- – Personalverrechnung: Bruttobezug, Personalnebenkosten, Sozialversicherungsbeiträge, Sonderzahlungen
+Kompetenzen im Bereich Recht
+- – die Vorteile und Nachteile verschiedener Unternehmensrechtsformen bei Kapitalaufbringung und Haftung darstellen
+- – die Bedeutung der Daten aus dem Firmenbuch und Grundbuch vermitteln
+- – die gewerberechtlichen Vorgaben beschreiben
+Inhalte
+- – Rechtsformen von Unternehmen, Unternehmereigenschaft, Stellvertretung, Firma, Firmenbuch, Grundbuch
+- – Gewerberecht: Arten von Gewerben, Voraussetzungen für den Gewerbeantritt
+**8. Semester – Kompetenzmodul 8**
+Kompetenzen im Bereich Rechnungswesen
+- – das Risikoprofil unterschiedlicher Finanzierungsarten einschätzen
+- – die unterschiedlichen Absicherungsmöglichkeiten darstellen
+- – die Beziehung zwischen Fristigkeit der Mittelverwendung und Kreditdauer erkennen
+- – mit vorgegebenen Daten Kalkulationen durchführen, Deckungsbeiträge ermitteln und deren Bedeutung für unternehmerische Entscheidungen beurteilen sowie die wichtigsten Kostenbegriffe erläutern
+- – die Preisfestsetzung am Markt und die innerbetriebliche Kalkulation in Einklang bringen und erklären
+- – die Kosten von Investitionen optimieren
+Inhalte
+- – Finanzierung: Eigenfinanzierung, Fremdfinanzierung (Lieferantenkredit, Bankdarlehen, Kontokorrentkredit, Leasing), Umschichtungsfinanzierung; Kreditrisiken, Kreditsicherstellungen, Kreditdauer
+- – Kostenrechnung: Vollkostenrechnung, Kostenartenrechnung, Kostenstellenrechnung, Kostenträgerrechnung; Deckungsbeitragsrechnung, Break-Even-Analyse, Investitions-rechnung; Planungsrechnung; Unternehmenswert, Firmenwert
+Kompetenzen im Bereich Entrepreneurship
+- – den Prozess einer Unternehmensgründung erläutern und die Funktionsweise der Marketing-Instrumente erklären sowie deren Zusammenhänge beurteilen
+- – die wesentlichen Unternehmensbereiche und Abläufe im Unternehmen charakterisieren sowie die Stärken und Schwächen der einzelnen Organisationsformen beschreiben
+- – die unterschiedlichen Motivationstheorien erklären, verschiedene Führungsstile vergleichen und diese situationsbezogen einsetzen
+Inhalte
+- – Businessplan-Marketing: Schritte zur Unternehmensgründung, Ideenfindung, Ziele und Inhalte des Businessplans, Kundennutzen, Markt- und Umfeldanalyse, Marketing-Mix (Produkt, Preis, Kommunikation, Distribution)
+- – Unternehmensführung und betriebliche Organisation: Elemente und Formen der Aufbauorganisation, Unternehmensbereiche, Funktionen und Darstellung der Ablauforganisation
+- – Mitarbeiterinnen- und Mitarbeiterführung: Motivationstheorien, Möglichkeiten der Motivation, Führungsstile, Mitarbeiterinnen- und Mitarbeitergespräch
+Kompetenzen im Bereich Kapitalmarkt und Veranlagung
+- – Vorteile und Nachteile der verschiedenen Anlageformen erkennen
+- – Risikoeinschätzung vornehmen
+- – Einflussfaktoren auf die Kursentwicklung verstehen
+Inhalte
+- – Aktien, Anleihen, Fonds; Ablauf des Börsenhandels, Börsenindizes
+Kompetenzen im Bereich Unternehmen und Gesamtwirtschaft
+- – das Unternehmen im gesamtwirtschaftlichen Umfeld einordnen
+- – den Zusammenhang zwischen Wirtschaft, gesellschaftlichem Wohlstand und sozialer Absicherung erkennen
+- – die Bedeutung von Wirtschaft vermitteln
+- – die Bedeutung von Wettbewerb und Effizienz in der Leistungserstellung für eine prosperierende Wirtschaft erläutern
+Inhalte
+- – Inflation, Bruttonationalprodukt
+- – Einflussmöglichkeiten des Staates (Wirtschaftspolitik, Steuern, Wirtschaftsförderungen)
+- – Arbeitsteilung, der Markt und seine Formen
+- – Produktionsfaktoren, Betriebsarten, unternehmerische Ziele
+- – das ökonomische Prinzip und die Umsetzung im Unternehmen
 **bb) Mechatronik**
 **WERKSTÄTTE UND PRODUKTIONSTECHNIK**
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler sollen folgende Kompetenzen im Werkstättenunterricht erwerben und diese auch fächerübergreifend anwenden können:
-- - technische Unterlagen lesen und anwenden.
-- - Arbeitsabläufe planen und steuern, die dafür notwendigen Arbeitsschritte, Arbeitsmittel und Arbeitsmethoden festlegen, Arbeitsergebnisse beurteilen und Qualitätsmanagementsysteme anwenden.
-- - die Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen, Sicherheits- und Umweltstandards ausführen.
-- - die erforderlichen Materialien nach technischen und wirtschaftlichen Kriterien auswählen und überprüfen.
-- - elektronische Bauelemente, Bauteile und Baugruppen für Geräte, Maschinen und Anlagen herstellen, prüfen und instand setzen.
-- - elektrische und berufstypische nichtelektrische Größen messen, beurteilen und prüfen können. Sie sollen Fehler, Mängel und Störungen an elektrischen und elektronischen Geräten aufsuchen, eingrenzen und beseitigen.
-- - Schutzmaßnahmen zur Verhütung von Personenschäden und Sachschäden prüfen und dokumentieren sowie Störungen und Beeinträchtigungen (Elektrostatik, Elektromagnetik) erkennen und beseitigen.
-- - die Arbeitsgänge und Arbeitsergebnisse in exakter Fachsprache auch in Englisch analysieren und präsentieren.
-**Didaktische Grundsätze:**
-Hauptkriterien für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis. Die Schülerinnen und Schüler sollen ein Qualitätsbewusstsein entwickeln und dabei die notwendigen Sicherheitsvorschriften, Normen und Umweltstandards beachten. Auf Nachhaltigkeit bei der Entwicklung von neuen Produkten soll besonderes Augenmerk gelegt werden.
+**Bildungs- und Lehraufgabe (5. bis 8. Klasse):**
+Folgende Kompetenzen im Werkstättenunterricht erwerben und diese auch fächerübergreifend anwenden können:
+- – technische Unterlagen lesen und anwenden
+- – Arbeitsabläufe planen und steuern, die dafür notwendigen Arbeitsschritte, Arbeitsmittel und Arbeitsmethoden festlegen, Arbeitsergebnisse beurteilen und Qualitätsmanagementsysteme anwenden
+- – die Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen, Sicherheits- und Umweltstandards ausführen
+- – die erforderlichen Materialien nach technischen und wirtschaftlichen Kriterien auswählen und überprüfen
+- – elektronische Bauelemente, Bauteile und Baugruppen für Geräte, Maschinen und Anlagen herstellen, prüfen und instand setzen
+- – elektrische und berufstypische nichtelektrische Größen messen, beurteilen und prüfen können. Fehler, Mängel und Störungen an elektrischen und elektronischen Geräten aufsuchen, eingrenzen und beseitigen
+- – Schutzmaßnahmen zur Verhütung von Personenschäden und Sachschäden prüfen und dokumentieren, sowie Störungen und Beeinträchtigungen (Elektrostatik, Elektromagnetik) erkennen und beseitigen
+- – Arbeitsgänge und Arbeitsergebnisse in exakter Fachsprache auch in Englisch analysieren und präsentieren
+**Didaktische Grundsätze (5. bis 8. Klasse):**
+Hauptkriterien für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis. Ein Qualitätsbewusstsein ist zu entwickeln und dabei die notwendigen Sicherheitsvorschriften, Normen und Umweltstandards zu beachten. Auf Nachhaltigkeit bei der Entwicklung von neuen Produkten ist besonderes Augenmerk zu legen.
 Ab der 6. Klasse werden Kenntnisse und Arbeitsabläufe an Projekten erprobt.
 Bei der Ausbildung ist neben den fachlichen Kenntnissen und Fertigkeiten auch auf die Persönlichkeitsbildung der Schülerinnen und Schüler zu achten. Um ihnen die für eine Fachkraft erforderlichen Schlüsselqualifikationen zu vermitteln, ist der Erwerb folgender Kompetenzen wichtig:
-- - Soziale Kompetenz (wie Offenheit, Empathie, Teamfähigkeit und Konfliktfähigkeit)
-- - Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit und Belastbarkeit)
-- - Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik, technische Verständigungsfähigkeit auch in englischer Sprache)
-- - Lernkompetenz (wie selbst gesteuertes Lernen, Kenntnis der Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien)
-- - Recherchekompetenz (mit Hilfe der ITK neue Bauteile und Technologien kennen lernen)
+- – Soziale Kompetenz (wie Offenheit, Empathie, Teamfähigkeit und Konfliktfähigkeit)
+- – Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit und Belastbarkeit)
+- – Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik, technische Verständigungsfähigkeit auch in englischer Sprache)
+- – Lernkompetenz (wie selbst gesteuertes Lernen, Kenntnis der Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien)
+- – Recherchekompetenz (mit Hilfe der ITK neue Bauteile und Technologien kennen lernen)
 Um den Lernerfolg zu sichern, ist für jeden Werkstättenunterricht ein Lerntagebuch in Form eines Lernjournals oder eines Werkstättenwochenbuches zu führen.
-**Lehrstoff:**
-5. Klasse:
-Mechanik
-- - Werkstättenordnung, Unfallverhütung, Sicherheitsvorschriften, Ordnung am Arbeitsplatz
-- - Messen, Feilen, Anreißen, Zentrieren, Bohren, Reiben, Gewindeschneiden Biegen
-- - Einfache Dreh- und Fräsarbeiten, einfache Schleifarbeiten mit der Flächenschleifmaschine
-- - Kenntnisse CNC-Bearbeitungsmaschinen
-- - Kenntnisse der Oberflächenbearbeitung
-Elektrotechnik
-- - Kenntnisse der einschlägigen Sicherheitsvorschriften, von Normen und Umweltstandards
-- - Das Zurichten, Anschließen, Verlegen von Leitungen und Herstellen von elektrischen Verbindungen
-- - Anschließen und Inbetriebnahme von elektrischen Geräten
-Elektronik
-- - Kenntnisse der elektronischen Bauelemente der Digital- und Analogtechnik
-- - Kenntnisse von facheinschlägigen englischen Fachausdrücken
-- - Umgang mit technischen PC-Programmen
-- - Grundlagen der Programmierung von SPS
-Mess-, Steuerungs- und Regeltechnik
-- - Handhaben von Mess- und Prüfgeräten
-- - Messen von elektrischen Größen
-6. Klasse:
-Mechanik
-- - Kenntnisse von einfachen mechatronischen Geräten
-- - Einstellen und Überprüfen von mechanischen Parametern
-- - Reparieren, Zerlegen und Zusammenbauen von mechatronischen Geräten
-- - Zurichten, Verlegen und Reparieren von Druckmittel führenden Leitungen
-Elektrotechnik
-- - Arbeiten mit elektrischen Bauelementen
-Elektronik
-- - Fertigung, Bestückung und Prüfung von Leiterplatten
-- - Aufbau von Verstärkerschaltungen
-- - Anfertigung von Schaltplänen mit CAD
-Mess-, Steuerungs- und Regeltechnik
-- - Messen von elektrischen Parametern
-- - Erstellen von einfachen SPS-Programmen
-7. Klasse
-Mechanik
-- - Reparieren, Zerlegen und Zusammenbauen von mechatronischen Anlagen
-Elektrotechnik
-- - Funktionskontrollen mit Dokumentation von mechatronischen Anlagen
-- - Störungsbehebung von mechatronischen Anlagen
-Elektronik
-- - Bau von mechatronischen Geräten auf Grund von Schaltplänen
-Mess-, Steuerungs- und Regeltechnik
-- - Erstellen von Programmen für SPS und Mikrokontroller
-8. Klasse
-Mechanik
-- - Systematische mechanische Fehlersuche an komplexen mechatronischen Anlagen
-- - Inbetriebnahme und Einstellen von komplexen mechatronischen Fertigungsanlagen
-Elektrotechnik
-- - Systematische elektrische Fehlerbehebung an Sensoren, Aktoren und Verkabelung von komplexen mechatronischen Anlagen
-- - Systematische Fehlerbehebung an Programmen von komplexen mechatronischen Anlagen
-Elektronik
-- - Reparieren von elektronischen Platinen
-Mess-, Steuerungs- und Regeltechnik
-- - Strukturierte anwenderspezifische Programmierung von SPS
-- - Arbeiten mit Regelstrecken und Regelkreisgliedern
+**Bildungs- und Lehraufgabe, Lehrstoff:**
+**5. Klasse (1. und 2. Semester)**
+Mechanische und maschinenbauliche Kompetenz
+- – Werkstättenordnung, Unfallverhütung, Sicherheitsvorschriften, Ordnung am Arbeitsplatz anwenden können
+- – Messen, Feilen, Anreißen, Zentrieren, Bohren, Reiben, Gewindeschneiden Biegen anwenden können
+- – Einfache Dreh- und Fräsarbeiten, einfache Schleifarbeiten mit der Flächenschleifmaschine durchführen können
+- – Kenntnisse der Oberflächenbearbeitung anwenden können
+Elektrische Kompetenz
+- – Kenntnisse der einschlägigen Sicherheitsvorschriften von Normen und Umweltstandards anwenden können
+- – Das Zurichten, Anschließen, Verlegen von Leitungen und Herstellen von elektrischen Verbindungen anwenden können
+- – Anschließen und Inbetriebnahme von elektrischen Geräten durchführen
+Elektronische Kompetenz
+- – Kenntnisse der elektronischen Bauelemente der Digital- und Analogtechnik umsetzen können
+- – Kenntnisse von facheinschlägigen englischen Fachausdrücken anwenden können
+- – Technische PC-Programme anwenden können
+- – Grundlagen der Programmierung von SPS umsetzen können
+Mess-, Steuerungs- und Regeltechnik-Kompetenz
+- – Mess- und Prüfgeräten handhaben können
+- – Elektrischen Größen messen
+**6. Klasse**
+**3. Semester – Kompetenzmodul 3**
+Mechanische und maschinenbauliche Kompetenz
+- – Einfache mechatronische Geräte aufbauen und testen
+- – Mechanische Parameter einstellen und überprüfen
+Elektrotechnische und elektronische Kompetenz
+- – Mit elektrischen Bauelementen arbeiten
+- – Leiterplatten fertigen, bestücken und prüfen
+Kompetenz in Informatik und Informationstechnologie
+- – Elektrischen Parametern messen und bewerten
+**4. Semester – Kompetenzmodul 4**
+Mechanische und maschinenbauliche Kompetenz
+- – Mechatronische Geräte reparieren, zerlegen und zusammenbauen
+- – Druckmittel führende Leitungen zurichten, verlegen und reparieren
+Elektrotechnische und elektronische Kompetenz
+- – Mechatronische Schaltungen aufbauen, testen und bewerten
+- – Schaltplänen mit CAD anfertigen
+Kompetenz in Informatik und Informationstechnologie
+- – Einfache SPS-Programme erstellen und testen
+**7. Klasse**
+**5. Semester – Kompetenzmodul 5**
+Mechanische und maschinenbauliche Kompetenz
+- – Einstellen und Wartung von mechatronischen Systemen durchführen können
+- – Normgerechte Zusammenstellungszeichnungen erstellen können
+Elektrotechnische und elektronische Kompetenzen
+- – Verkabelung von Controllerperipherie verstehen und durchführen können
+- – Störungsbehebung an mechatronischen Anlagen durchführen können
+Kompetenz in Informatik und Informationstechnologie
+- – Übungsprogramme zum Auslesen verschiedenster Sensorik auf einem Mikrocontroller erstellen können
+- – Ansteuern von Aktoren wie Gleichstrommotoren oder Schrittmotoren durchführen können
+**6. Semester – Kompetenzmodul 6**
+Mechanische und maschinenbauliche Kompetenz
+- – Normgerechte CAD Zeichnungen für ein Projekt erstellen können
+Elektrotechnische und elektronische Kompetenz
+- – Komplexe elektronische Systeme entwerfen, herstellen und prüfen können
+- – Messungen an komplexen elektronischen Vorgängen durchführen können
+- – Bau von mechatronischen Geräten auf Grund von Schaltplänen planen und durchführen
+Kompetenz in Informatik und Informationstechnologie
+- – Programme für ein Projekt planen und umsetzen können
+- – Softwaremodule beschreiben und dokumentieren können
+**8. Klasse**
+**7. Semester – Kompetenzmodul 7**
+Projektkompetenz
+- – Projekt-Managementaktivitäten, wie die Erstellung von Zieldefinitionen, die Spezifikation von Arbeitspaketen, die Terminplanung sowie die Kosten- und Ressourcenplanung durchführen können
+- – Schaltpläne und Leiterplatten-Layouts mit CAD-Systemen erstellen können
+- – Zusammenstellungs- und Konstruktionszeichnungen für mechanische Baugruppen mit CAD-Systemen anfertigen können
+- – Umfassende technische Dokumentation für mechatronischen Systeme, wie Blockdiagramme, Verdrahtungspläne, Systembeschreibungen, Bedienungsanleitungen, sowie Fertigungs- und Produktionsunterlagen erstellen können
+- – Mechatronischen Bauelemente und Baugruppen nach technischen und wirtschaftlichen Aspekten auswählen können
+**8. Semester – Kompetenzmodul 8**
+Projektkompetenz
+- – Geplante mechatronische Teil-Projekte praktisch umsetzen können
+- – Erstellte technische Projekt-Dokumentation angleichen und aktualisieren können
+- – Ausgewählte mechatronische Bauteile und Baugruppen in Bezug auf Qualität und Funktionalität evaluieren können
+- – Einschlägige Sicherheitsvorschriften und Normen praktisch anwenden und prüfen können
+- – Umfassende Tests und Erstellen von Test-Dokumentation durchführen können
+- – Fehlersuche und Fehlerbehebung durchführen können
+- – Die eigenständig geplante praktische Hausarbeit im Umfang von 60 bis 80 Arbeitsstunden in den Bereichen Mechanik, Elektrotechnik/Elektronik und Informatik im Zuge einer zweiwöchigen praktischen Klausur als Teil des Techniker-Projektes durchführen können
 **FACHKUNDE**
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler sollen im Fachkundeunterricht folgende Kompetenzen erwerben und diese auch fächerübergreifend anwenden können:
-- - sichere Kenntnisse über die im Beruf verwendeten Werkstoffe, Hilfsstoffe, elektronischen und elektrischen Bauteile erwerben und die zur Bauteil- oder Werkstoffbearbeitung verwendeten Werkzeuge, Maschinen und Geräte sowie die gängigen Arbeitsverfahren und Arbeitstechniken kennen.
-- - Wissen über Qualitätsmanagement sowie über die berufseinschlägigen Sicherheitsvorschriften, insbesondere über die Schutzmaßnahmen und den Unfallschutz bei Arbeiten mit elektrischer Energie erwerben.
-- - aufbauendes Grundlagenwissen in den einzelnen Teilbereichen an Aufgaben der Fachpraxis unter Einbindung wirtschaftlicher, ökologischer und sicherheitstechnischer Aspekte anwenden.
-- - Grundlagen der Elektrotechnik beherrschen, diese anwenden und facheinschlägige Aufgaben lösen.
-- - die elektrotechnischen Gesetze, Vorschriften und Normen kennen und anwenden können. Insbesondere sollen sie die Vorschriften bezüglich Sicherheitsmaßnahmen gegen elektrische Unfälle kennen und anwenden.
-- - elektrische, elektronische und mechatronische Bauelemente auswählen und diese fachgerecht einsetzen.
-- - über ITK Recherchen anstellen, diese Bauelemente beschreiben und die notwendigen Datenblätter auch in englischer Sprache lesen.
-- - die notwendigen einschlägigen Berechnungen durchführen können.
-- - Grundlagen der Elektro-Magnetischen-Verträglichkeit (EMV) und der Elektrostatischen Entladung (ESD) verstehen und die dazu notwendigen Gesetze, Normen und Vorschriften kennen.
-- - Gesetze der Digitaltechnik, der Mikrokontrollertechnik und des PC kennen, ihre Anwendung beherrschen und einschlägige Aufgaben lösen.
-- - einfache Problemlösungen strukturieren und mit Hilfe der Informatik umsetzen.
-- - mit Steuerungen und Regelungen und den dazu nötigen Sensoren und Aktoren umgehen.
-- - mechatronische Lösungen und Probleme auf Deutsch und Englisch präsentieren.
-**Didaktische Grundsätze:**
+**Bildungs- und Lehraufgabe (5. bis 8. Klasse):**
+Im Fachkundeunterricht folgende Kompetenzen erwerben und diese auch fächerübergreifend anwenden können:
+- – sichere Kenntnisse über die im Beruf verwendeten Werkstoffe, Hilfsstoffe, elektronischen und elektrischen Bauteile erwerben und die zur Bauteil- oder Werkstoffbearbeitung verwendeten Werkzeuge, Maschinen und Geräte, sowie die gängigen Arbeitsverfahren und Arbeitstechniken kennen
+- – Wissen über Qualitätsmanagement, berufseinschlägigen Sicherheitsvorschriften, insbesondere über die Schutzmaßnahmen und den Unfallschutz bei Arbeiten mit elektrischer Energie erwerben
+- – aufbauendes Grundlagenwissen in den einzelnen Teilbereichen an Aufgaben der Fachpraxis unter Einbindung wirtschaftlicher, ökologischer und sicherheitstechnischer Aspekte anwenden.
+- – Grundlagen der Elektrotechnik beherrschen, diese anwenden und facheinschlägige Aufgaben lösen
+- – die elektrotechnischen Gesetze, Vorschriften und Normen kennen und anwenden können. Die Vorschriften der Sicherheitsmaßnahmen zur Vermeidung elektrischer Unfälle kennen und anwenden
+- – elektrische, elektronische und mechatronische Bauelemente auswählen und diese fachgerecht einsetzen
+- – über ITK Recherchen anstellen, diese Bauelemente beschreiben und die notwendigen Datenblätter auch in englischer Sprache lesen
+- – die notwendigen einschlägigen Berechnungen durchführen können
+- – Grundlagen der Elektro-magnetischen-Verträglichkeit (EMV) und der elektrostatischen Entladung (ESD) verstehen und die dazu notwendigen Gesetze, Normen und Vorschriften kennen
+- – Gesetze der Digitaltechnik, der Mikrokontrollertechnik und des PC kennen, ihre Anwendung beherrschen und einschlägige Aufgaben lösen
+- – einfache Problemlösungen strukturieren und mit Hilfe der Informatik umsetzen
+- – mit Steuerungen und Regelungen und den dazu nötigen Sensoren und Aktoren umgehen
+- – mechatronische Lösungen und Probleme auf Deutsch und Englisch präsentieren
+**Didaktische Grundsätze (5. bis 8. Klasse):**
 Die Praxisbezogenheit und die Anwendbarkeit des Fachwissens im Werkstättenunterricht sind die wichtigsten Kriterien für die Unterrichtsgestaltung im Fachkundeunterricht. Besonderes Interesse ist auf den Stand der Technik in der Mechatronik zu legen.
 Bei der Umsetzung der Lernziele soll auf alle Lerntypen Rücksicht genommen werden.
-Eigenständige Lern- und Arbeitstechniken wie zB e-Learning sollen gefördert werden.
-Globales Denken, selbstständiges Arbeiten und praxisnahes Anwenden sollen durch Projektarbeiten gefördert werden. Die fachbezogene Abstimmung der einzelnen Teilbereiche innerhalb der Fachgegenstände und die Anschaulichkeit und Praxisnähe ist anzustreben.
+Eigenständige Lern- und Arbeitstechniken wie zB E-Learning sollen gefördert werden.
+Globales Denken, selbstständiges Arbeiten und praxisnahes Anwenden werden durch Projektarbeiten gefördert. Die fachbezogene Abstimmung der einzelnen Teilbereiche innerhalb der Fachgegenstände und die Anschaulichkeit und Praxisnähe ist anzustreben.
 Von der 5. bis 7. Klasse ist pro Semester je eine einstündige Schularbeit und in der 8. Klasse eine einstündige Schularbeit pro Schuljahr durchzuführen.
-**Lehrstoff:**
-5. Klasse:
-Konstruktionstechnik
-- - Kenntnisse von CAD-Systemen
-- - Werkzeichnungen von Bauteilen und einfachen Baugruppen
-- - Lesen von technischen Zeichnungen
-Messtechnik Mechanik
-- - Kenntnisse der Längen und Winkelmessung
-- - Toleranzsysteme
-Werkzeugtechnik
-- - Werkzeuge in der Mechatronik
-- - Maschinen in der Mechatronik
-Werkstoffkunde
-- - Eigenschaften und Normung von Stahl
-- - Herstellung und Verwendung von Sinterwerkstoffen
-- - Eigenschaften, Verwendung, Verarbeitung und Normung von NE-Metallen
-- - Eigenschaften und Verwendung von Kunststoffen
-- - Umweltproblematik der Werk- und Hilfsstoffe, Recyclingfähigkeit
-Elektrotechnik
-- - Kenntnisse der Gleichstromtechnik
-- - Sicherheitsmaßnahmen gegen elektrische Unfälle
-- - Grundlagen der elektromagnetischen Verträglichkeit und elektrostatischen Entladung
-- - Grundlagen der Messtechnik
-Elektronik
-- - Grundlagen der Digitaltechnik
-- - Passive Bauelemente in der Elektronik
-6. Klasse:
-Konstruktionstechnik
-- - Konstruktionen von Baugruppen und einfachen Geräten
-- - Technische Beschreibung und Dokumentation
-Mechanik
-- - Kraft, Drehmoment Gewindetriebe
-- - Freimachen von Bauteilen
-- - Zerlegung von Kräften in Komponenten
-- - Bestimmung von Lagerkräften. Schwerpunkt
-- - Beanspruchungsarten, Spannungsarten, Belastungsfälle und Festigkeitswerte
-- - Haft- und Gleitreibung, Seilreibung, Rollwiderstand
-- - Achsen und Wellen, Gleitlager, Wälzlager, Führungen
-Elektrotechnik
-- - Grundlagen der Schaltungsanalyse
-Elektronik
-- - Kenntnisse der Wechselstromtechnik
-- - Schaltvorgänge an RL- und RC-Gliedern
-- - Grundlagen der Halbleitertechnik und Funktion und Anwendung der Halbleiterbauelemente
-- - Transistor als Schalter
-- - Operationsverstärker
-Mess-, Steuerungs- und Regeltechnik
-- - Messtechnik in Schaltungen
-- - Typen und Anwendungen von Sensoren
-- - Typen und Anwendungen von Aktoren
-- - Merkmale und Grundstrukturen von Steuerungen (SPS) und deren Anwendung
-Arbeitsvorbereitung
-- - Einführung in einfaches Projektmanagement
-7. Klasse:
-Elektrotechnik
-- - Grundlagen von Prozessmesstechnik
-Elektronik
-- - Analog-Digitalwandler
-- - Mikrokontroller
-Mess-, Steuerungs- und Regeltechnik
-- - Schnittstellen und deren Normung
-- - Grundlagen und Anwendung von Netzwerken und BUS-Systemen
-- - Begriffe, Regelkreisglieder
-8. Klasse:
-Elektrotechnik
-- - Aufbau und Funktion von PCs
-- - Wiederholen und festigen grundlegender Kenntnisse bezüglich Gleichstrom, Wechselstrom
-Elektronik
-- - Wiederholen und festigen grundlegender Kenntnisse bezüglich elektronischer Komponenten
-Mess-, Steuerungs- und Regeltechnik
-- - Netzwerk und BUS-Technik
-- - Sicherheitssysteme
-- - Protokolle und Betriebssysteme (Überblick)
-- - Sicherung der Grundkenntnisse Steuerung, Regelung, Sensoren, Aktoren
-- - Sicherung der Grundkenntnisse Netzwerk BUS-Systeme, Schnittstellen
+**Bildungs- und Lehraufgabe, Lehrstoff:**
+**5. Klasse (1. und 2. Semester)**
+Mechanische Kompetenz
+- – Grundkenntnisse der CAD-Systeme erwerben und anwenden können
+- – Bauteile und einfache Baugruppen in CAD zeichnen und verstehen
+- – Technische Zeichnungen lesen und verstehen können
+- – Längen- und Winkelmessung verstehen und anwenden können
+- – Werkzeuge in der Mechatronik kennenlernen und einordnen können
+- – Maschinen in der Mechatronik kennenlernen und einordnen können
+- – Eigenschaften und Normung von Stahl verstehen und einordnen können
+- – Herstellung und Verwendung von Sinterwerkstoffen verstehen und einordnen können
+- – NE-Metalle, deren Eigenschaften und Anwendungen verstehen können
+- – Eigenschaften und Anwendungen von Kunststoffen verstehen können
+- – Umweltproblematik der Werk- und Hilfsstoffe und Recyclingfähigkeit verstehen und anwenden können
+Elektrotechnische und elektronische Kompetenz
+- – Grundlagen der Gleichstromtechnik verstehen und anwenden können
+- – Sicherheitsmaßnahmen gegen elektrische Unfälle erkennen und danach handeln
+- – Grundlagen der elektromagnetischen Verträglichkeit und der elektrostatischen Entladung verstehen und anwenden können
+- – Grundlagen der Messtechnik anwenden können
+- – Grundlagen der Digitaltechnik anwenden können
+- – Passive Bauelemente in der Elektronik anwenden
+**6. Klasse**
+**3. Semester – Kompetenzmodul 3**
+Mechanische Kompetenz
+- – Baugruppen und einfachen Geräte konstruieren
+- – Technische Beschreibungen und Dokumentationen erstellen
+Elektrotechnische und elektronische Kompetenz
+- – Grundlagen der Schaltungsanalyse kennen und anwenden
+- – Grundlagen der Wechselstromtechnik kennen und anwenden
+Mess-, Steuerungs- und Regeltechnik-Kompetenz
+- – Schaltungen messen und die Ergebnisse interpretieren können
+**4. Semester – Kompetenzmodul 4**
+Mechanische Kompetenz
+- – Kraft und Drehmoment kennen; Gewindetriebe verstehen und anwenden können
+- – Bauteilen freistellen können
+Elektrotechnische und elektronische Kompetenz:
+- – Elektronische Bauteile und deren Eigenschaften kennen und technische Unterlagen interpretieren können
+Mess-, Steuerungs- und Regeltechnik-Kompetenz:
+- – Sensoren und deren Eigenschaften kennen und anwenden können
+- – Aktoren und deren Eigenschaften kennen und anwenden können
+- – Grundstrukturen von Steuerungen (SPS) und deren Anwendung kennen und anwenden können
+Projektkompetenz:
+- – Einfaches Projektmanagement kennen und in Projektarbeiten anwenden können
+**7. Klasse**
+**5. Semester – Kompetenzmodul 5**
+Mechanische und maschinenbauliche Kompetenz
+- – Grundlagen der Maschinendynamik verstehen
+- – Eigenschaften und Anwendungen von Linearachsen kennen
+Elektrotechnische und elektronische Kompetenz
+- – Verschiedene Methoden zur Weg-, Winkel- und Abstandsmessungen kennen
+- – Eigenschaften und Anwendungen verschiedenster Kleinmotoren kennen
+- – Den Aufbau von Dreiphasen- und Einphasenmaschinen kennen
+- – Pneumatischen und hydraulischen Systeme aufbauen, einsetzen und ansteuern können
+- – Grundbegriffe der Automatisierungstechnik kennen und erklären können
+- – Eigenschaften und Unterschiede gängiger Ein,- und Ausgabegeräte kennen
+- – Grundlagen von sicherheitstechnischen Aspekten kennen
+- – Aufbau, Funktion und Eigenschaften unterschiedlicher Regelsysteme kennen und einsetzen
+**6. Semester – Kompetenzmodul 6**
+Kompetenz in Informatik und Informationstechnologie
+- – Aufbau von Mikrocontrollern und SPS kennen
+- – Eigenschaften, und Anwendungsbereiche gängiger Programmiersprachen zur Controller und SPS Programmierung kennen
+- – Aufbau von Kommunikationsmodellen kennen und erklären können
+- – Eigenschaften von gängigen Schnittstellen im und am PC kennen
+- – Unterschiedliche Bussysteme und deren Anwendungsbereiche kennen
+- – Grundlagen zur Datenübertragung kennen und verschiedene Leitertechnologien kennen
+- – Eigenschaften und Leistungsmerkmale unterschiedlicher Speichermedien kennen
+- – Zusammenwirken und Leistungsmerkmale von Komponenten und Peripheriegeräten kennen
+- – Verschiedene Betriebssysteme und deren Unterschiede kennen
+**8. Klasse**
+**7. Semester – Kompetenzmodul 7**
+Projektkompetenz
+- – Grundlegendes Projekt-Management durchführen können
+- – Arbeitsabläufe vorbereiten und planen können
+- – Technische Dokumentation lesen und anfertigen können
+Sicherheits- und Qualitäts-Kompetenzen
+- – Grundlagen der Maschinensicherheit und Schutzmaßnahmen von mechatronischen Systemen erklären können
+- – Grundlagen der EMV erklären können
+- – Aspekte zu Recycling und Umweltschutz diskutieren können
+- – Grundbegriffe der Qualitätssicherung und des Qualitätsmanagements benennen und erklären können
+Mechanische und maschinenbauliche Kompetenz
+- – Eigenschaften, Verarbeitungsmöglichkeiten und Einsatzbereiche von Werkstoffen erklären können
+- – Grundlagen der Werkstoffbearbeitung erklären können
+- – Grundlagen von Statik und Reibung erklären können
+- – Grundbegriffe der Festigkeitslehre benennen und erklären können
+- – Grundlegende Berechnungen durchführen können
+- – Grundbegriffe der Dynamik benennen und erklären können
+- – Grundlagen der Antriebsmechanik erklären können
+- – Grundlegende Berechnungen durchführen können
+- – Grundlagen der Verbindungstechnik erklären können
+- – Vor- und Nachteile der unterschiedlichen Verbindungen diskutieren können
+- – Grundlagen und Einsatzbereiche von hydraulischen und pneumatischen Systemen erklären können
+- – Grundlagen der Prüftechnik und der verwendeten Prüfmittel erklären können
+**8. Semester – Kompetenzmodul 8**
+Elektrotechnische und elektronische Kompetenz
+- – Kenngrößen der Gleichstromtechnik benennen und erklären können
+- – Grundlegende Berechnungen durchführen können
+- – Grundprinzipien des Elektromagnetismus erklären können
+- – Kenngrößen der Wechsel- und Drehstromtechnik benennen und erklären können
+- – Grundlegende Berechnungen durchführen können
+- – Eigenschaften und Einsatzgebiete von Halbleiterbauelementen erklären können
+- – Grundschaltungen mit Halbleiterbauelementen dimensionieren können
+- – Eigenschaften und Einsatzgebiete von unterschiedlichen Antrieben erklären können
+- – Eigenschaften und Einsatzgebiete von unterschiedlichen Sensoren erklären können
+- – Grundlagen der Digitaltechnik erklären können
+- – Funktionsweise und Einsatzgebiete von DA- und AD-Wandlern erklären können
+- – Grundbegriffe der Automatisierungstechnik benennen und erklären können
+- – Messtechnische Grundprinzipien erklären können
+- – Grundlagen der Regelungstechnik erklären können
+- – Grundlagen der Leistungselektronik erklären können
+Kompetenz in Informatik und Informationstechnologie
+- – Programmiergrundlagen erklären können
+- – Entwurfsunterlagen und Dokumentation erstellen können
+- – Grundbegriffe der Steuerungstechnik erklären können
+- – Eigenschaften und Einsatzgebiete, sowie Vor- und Nachteile unterschiedlicher Steuerungs-Systeme erklären können
+- – Arten von Benutzerschnittstellen und deren Einsatzgebiete sowie Vor- und Nachteile benennen und erklären können
+- – Grundbegriffe der Übertragungstechnik benennen und erklären können
+- – Eigenschaften und Einsatzgebiete, sowie Vor- und Nachteile unterschiedlicher Netzwerke und Bus-Systeme erklären können
+- – Computerhardware benennen und erklären können
+- – Betriebssysteme und Anwenderprogramme benennen und erklären können
 **WERKSTÄTTENLABOR**
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler sollen folgende Kompetenzen im Werkstättenlabor erwerben und diese auch fächerübergreifend anwenden können:
-- - anfallende Mess- und Prüfaufgaben sowie Sonderprobleme der Fertigung die über die Werkstättenausbildung hinausgehen lösen und dokumentieren.
-- - praxisnahe Projekte mit den Instrumenten der Planung, des Projektmanagements und der Fertigungs- und Qualitätssicherung abwickeln.
-**Didaktische Grundsätze:**
+**Bildungs- und Lehraufgabe (6. bis 8. Klasse):**
+Folgende Kompetenzen im Werkstättenlabor erwerben und diese auch fächerübergreifend anwenden können:
+- – anfallende Mess- und Prüfaufgaben lösen und dokumentieren.
+- – praxisnahe Projekte mit den Instrumenten der Planung, des Projektmanagements und der Fertigungs- und Qualitätssicherung abwickeln.
+**Didaktische Grundsätze (6. bis 8. Klasse):**
 Das Werkstättenlabor ist eine Vertiefung des Werkstättenunterrichts. Es soll mit Hilfe von technischen Hilfsmitteln den Lehrstoff aus der Praxis veranschaulichen. Auf die Dokumentation der einzelnen Arbeitsprozesse soll besonderer Wert gelegt werden.
 Bei den Arbeiten in der Arbeitsvorbereitung ist neben den fachlichen Kenntnissen und Fertigkeiten auch auf die Persönlichkeitsbildung der Schülerinnen und Schüler zu achten.
-**Lehrstoff:**
-6. Klasse:
-Mechanik
-- - Arbeiten mit pneumatischen Systemen und deren Dokumentation
-Elektronik
-- - Kenntnisse von CAD-Programmen in der Elektronik zur Erstellung von Leiterplatten
-- - Kenntnisse von Simulationsprogrammen für elektronische Schaltungen
-Mess-, Steuerungs- und Regeltechnik
-- - Messen von elektrischen Größen in elektronischen Schaltungen und deren Analyse
-- - Entwerfen und Dokumentieren von SPS-Programmen in diversen Programmiersprachen
-Arbeitsvorbereitung
-- - Rechnerunterstützte Arbeitsplanung
-- - Erstellen von Wartungs- und Messplänen
-- - Erstellen von Produktionslisten und Beschaffung der Teile
-7. Klasse
-Mechanik
-- - Einstellen und Wartung von mechatronischen Systemen und deren Dokumentation
-Elektronik
-- - Entwerfen, Herstellen und Prüfen komplexer elektronischer Systeme
-- - Messen von komplexen elektronischen Vorgängen (Prozessmesstechnik)
-- - Programmierung von Mikrokontrollern in mechatronischen Systemen
-Mess-, Steuerungs- und Regeltechnik
-- - Aufbau, Inbetriebnahme und Reparatur einfacher Steuerungen und Regelkreise
-- - Erstellen von SPS-Programmen in strukturierten Programmiersprachen
-- - Erstellen von Steuerungen auf BUS-Systemen
-8. Klasse
-Mechanik
-- - Analyse und Behebung von Fehlern in mechatronischen Systemen
-Elektronik
-- - Simulation von Mikrokontrollerprogrammen
-Mess-, Steuerungs- und Regeltechnik
-- - Analyse von SPS-Programmen und deren Dokumentation
-- - Erstellen von Arbeitsabläufen von Roboterprogrammen
-- - Anwendung von Prozessmesstechnik und Simulationen in Anlagen
+**Bildungs- und Lehraufgabe, Lehrstoff:**
+**6. Klasse**
+**3. Semester – Kompetenzmodul 3**
+Mechanische Kompetenz
+- – Mit pneumatischen Systemen arbeiten und deren Dokumentation erstellen
+Elektrotechnische und elektronische Kompetenz
+- – Kenntnisse von CAD-Programmen in der Elektronik zur Erstellung von Leiterplatten
+- – Kenntnisse von Simulationsprogrammen für elektronische Schaltungen
+**4. Semester – Kompetenzmodul 4**
+Mess-, Steuerungs- und Regeltechnik-Kompetenz:
+- – Messen von elektrischen Größen in elektronischen Schaltungen und deren Analyse
+- – Entwerfen und Dokumentieren von SPS-Programmen in diversen Programmiersprachen
+Projektkompetenz:
+- – Rechnerunterstützte Arbeitsplanung durchführen können
+- – Wartungs- und Messplänen erstellen
+- – Produktionslisten und Beschaffung der Teile erstellen
+**7. Klasse**
+**5. Semester – Kompetenzmodul 5**
+Mechanische und maschinenbauliche Kompetenz
+- – Normen für Konstruktionszeichnungen kennen und anwenden können
+Kompetenz in Informatik und Informationstechnologie
+- – Programmentwürfe anhand praktischer Übungen ausarbeiten und analysieren können
+- – Aufbau, Inbetriebnahme und Reparatur von Steuerungen und einfacher Regelkreise durchführen können
+**6. Semester – Kompetenzmodul 6**
+Mechanische und maschinenbauliche Kompetenz
+- – Mechatronische Geräte zerlegen, reparieren und zusammenbauen können
+Kompetenz in Informatik und Informationstechnologie
+- – SPS-Programme in den genormten Programmiersprachen planen, erstellen und ausführen können
+- – Programme auf einem Robotiksystem erstellen und testen können
+**8. Klasse**
+**7. Semester – Kompetenzmodul 7**
+- – Lösungsvarianten für individuelle mechatronische Projekte konzipieren und ausarbeiten können
+- – Ausgearbeitete Konzepte nach technischen und wirtschaftlichen Aspekten evaluieren und bewerten können
+- – Software-Designunterlagen für die im Zuge des Projekts anfallenden Software-Module erstellen können
+**8. Semester – Kompetenzmodul 8**
+- – Geplante Software-Module implementieren, simulieren und testen können
+- – Implementierte Software-Module integrieren und testen können
 **BETRIEBSWIRTSCHAFTSLEHRE**
-Siehe aa) Maschinenbautechnik, Betriebswirtschaftslehre.
+Siehe aa) Maschinenbautechnik
 **cc) Tischlereitechnik**
 **WERKSTÄTTE UND PRODUKTIONSTECHNIK**
-**Bildungs- und Lehraufgaben:**
-Die Schülerinnen und Schüler sollen folgende Kompetenzen im Werkstättenunterricht erwerben und diese auch fächerübergreifend anwenden können:
-- - die Werk- und Hilfsstoffe beurteilen, fachgerecht auswählen, bearbeiten, sachgemäß lagern und gegebenenfalls umweltgerecht entsorgen.
-- - in der Lage sein, Werkzeuge, Maschinen, Geräte und Vorrichtungen unter Bedachtnahme der Unfallverhütung zu rüsten, zu bedienen und zu warten.
-- - im Bereich Arbeitsvorbereitung sowohl auf CAD als auch in Form eines Brettaufrisses das Werkstück planen und eine Materialliste erstellen.
-- - nach handwerklichen Regeln das Werkstück selbstständig herstellen und in exakter Fachsprache analysieren und präsentieren.
-- - durch wiederholte Gefahrenunterweisung mit der Unfallverhütung und den notwendigen Schutzmaßnahmen vertraut sein.
-**Didaktische Grundsätze:**
-Der fachtheoretische und fachpraktische Unterricht ist übergreifend aufeinander abgestimmt und eng miteinander verbunden, damit die Schülerinnen und Schüler logische Schlussfolgerungen ziehen und Theorie und Praxis zusammen führen können.
+**Bildungs- und Lehraufgabe (5. bis 8. Klasse):**
+Folgende Kompetenzen im Werkstättenunterricht erwerben und diese auch fächerübergreifend anwenden können:
+- – Werk- und Hilfsstoffe beurteilen, fachgerecht auswählen, bearbeiten, sachgemäß lagern und gegebenenfalls umweltgerecht entsorgen können
+- – Werkzeuge, Maschinen, Geräte und Vorrichtungen unter Bedachtnahme der Unfallverhütung zu rüsten, bedienen und zu warten
+- – Im Bereich Arbeitsvorbereitung, sowohl auf CAD als auch in Form eines Brettaufrisses, das Werkstück planen und eine Materialliste erstellen
+- – Nach handwerklichen Regeln das Werkstück selbstständig herstellen und in exakter Fachsprache analysieren und präsentieren
+- – Mit der Unfallverhütung vertraut machen und die notwendigen Schutzmaßnahmen anwenden können
+**Didaktische Grundsätze (5. bis 8. Klasse):**
+Der fachtheoretische und fachpraktische Unterricht ist übergreifend aufeinander abgestimmt und eng miteinander verbunden, damit die Schülerinnen und Schüler logische Schlussfolgerungen ziehen und Theorie und Praxis zusammenführen können.
 Das Hauptkriterium für die Auswahl und Schwerpunktsetzung des Lehrstoffes ist auf die Anwendbarkeit der beruflichen Praxis abzustimmen.
-Zu Beginn der Ausbildung in der 5. Klasse fertigen die Schülerinnen und Schüler das gleiche Stück. Sie sollen die Grundbegriffe der Möbelkonstruktion Schritt für Schritt nach Anleitung der Lehrkraft kennen lernen. Das vorzugsweise aus Massivholz hergestellte Möbel (zB Zirbentruhe) dürfen die Schülerinnen und Schüler nach der Fertigung für sich behalten. Dies soll zusätzlich die Motivation erhöhen.
-Auch in der 6. Klasse sollten die Schülerinnen und Schüler das gleiche Möbel (zB Schreibtisch) fertigen. Da in dieser Klasse die Schülerinnen und Schüler das erstmals an Maschinen arbeiten, muss die Lehrkraft nach dem eigenen Vorzeigen die Schülerinnen und Schüler einzeln bezüglich richtiger Handhabung einweisen, gewissenhaft kontrollieren und wenn nötig korrigieren. Die richtige Körperhaltung bei der Bedienung der Maschine hat elementare Bedeutung. Es erweist sich als sinnvoll, dass jede Schülerin und jeder Schüler ein kleines Werkstück (zB Blumentischchen), an dem möglichst alle Standardmaschinengänge vorkommen, fertigen.
-Bei jeder Gelegenheit ist auf die geltenden Vorschriften zum Schutze des Lebens und der Umwelt hinzuweisen. Um Unfälle zu verhindern, sollte die Lehrkraft einen guten Überblick über die Fähigkeiten der Schülerinnen und Schüler haben.
+Zu Beginn der Ausbildung in der 5. Klasse fertigen die Schülerinnen und Schüler das gleiche Stück. Sie sollen die Grundbegriffe der Möbelkonstruktion Schritt für Schritt nach Anleitung der Lehrkraft kennen lernen. Das vorzugsweise aus Massivholz hergestellte Möbel (zB Zirbentruhe) dürfen die Schülerinnen und Schüler nach der Fertigung für sich behalten. Dies sollzusätzlich die Motivation erhöhen.
+Auch in der 6. Klasse sollten die Schülerinnen und Schüler das gleiche Möbel (zB Schreibtisch) fertigen. Da in dieser Klasse die Schülerinnen und Schüler das erste Mal an den Maschinen arbeiten, muss die Lehrkraft nach dem eigenen Vorzeigen die Schülerinnen und Schüler einzeln bezüglich richtiger Handhabung einweisen, gewissenhaft kontrollieren und – wenn nötig – korrigieren. Die richtige Körperhaltung und die Bedienung der Maschinen hat elementare Bedeutung. Es erweist sich als sinnvoll, dass jede Schülerin und jeder Schüler ein kleines Werkstück (zB Blumentischchen), an dem möglichst alle Standardmaschinengänge vorkommen, fertigen.
+Bei jeder sich bietenden Gelegenheit ist auf die geltenden Vorschriften zum Schutze des Lebens und der Umwelt hinzuweisen. Um Unfälle zu verhindern, sollte die Lehrkraft einen guten Überblick über die Fähigkeiten der Schülerinnen und Schüler haben.
 In der 7. Klasse werden praxisorientierte Auftragsarbeiten übernommen. Die Lehrkraft entscheidet, ob die herangetragenen Aufträge in das Ausbildungsbild passen. Die Schülerinnen und Schüler sollen in diesem Ausbildungsstadium bereits eigenverantwortlich arbeiten. Die Lehrkraft wirkt beratend mit, weist auf Probleme hin und greift nur bei schwierigen Situationen manuell ein.
 Prinzipiell sollten im Handwerksunterricht Fehler und Mängel an Arbeiten mit den Schülerinnen und Schülern sachlich besprochen werden, wobei auf gut durchgeführte Arbeitsgänge mit Lob hinzuweisen ist.
-Jede Werkstätteneinheit ist zu beurteilen. Beurteilungskriterien sind fachgerechtes, präzises Arbeiten, der sorgsame Umgang mit Materialien, Werkzeugen und Maschinen.
-Zur besseren Absicherung des erlernten, ist ein Werkstättenwochenbuch zu führen.
-In der 8. Klasse wird das Lehrabschlussstück („Gesellenstück“) im Rahmen des Technikerprojektes vorbereitet. Entwurf und Planung stammen von der jeweiligen Schülerin oder vom jeweiligen Schüler. Die Handwerkslehrkraft sollte nur mehr beratend beistehen, die Fertigungszeit (maximal 80 Stunden) ist von dieser festzulegen. Auf Fehler und voraussichtliche Probleme muss hingewiesen werden, jedoch sollte die Lehrkraft nicht mehr in den Arbeitsprozess manuell eingreifen. Nach der Abgabe des Stückes darf nicht mehr daran gearbeitet werden.
-**Lehrstoff:**
-5. Klasse:
-- - Unfallverhütung, Schutzmaßnahmen und Gefahrenunterweisung an Werkzeugen und Geräten
-- - Handhabung und Instandhaltung der Handwerkzeuge, Handmaschinen und Geräte
-- - Herstellen eines Kleinmöbels von Hand, an dem folgende Lehrinhalte vermittelt werden: Auswahl des Holzes, Messen und Reißen sowie Schneiden, Stemmen, Bohren, Schleifen und Verleimen von Hölzern
-- - Schlitz und Zapfen (einfacher Rahmen, Falzrahmen, Nutrahmen), Zinkenverbindung, Gratverbindung, Lamello- und Dübelverbindung
-- - Einfache Furnierarbeiten sowie Oberflächenbehandlungen (Wachsen, Lackieren)
-6. Klasse:
-- - Unfallverhütung, Schutzmaßnahmen und Gefahrenunterweisung an Maschinen und Geräten
-- - Einführung an den Standardmaschinen und Grundkenntnisse der CNC-Technik
-- - Vertiefte Kenntnisse in Wartung der Maschinen sowie Pflege und Schärfen von Werkzeugen
-- - Herstellen von einfachen Möbelstücken, Planung mit CAD Unterstützung oder in Form eines Bretteraufrisses
-- - Herstellen von Eck-, Korpus und Holzverbindungen, Holzauswahl, Furniertechniken
-- - Oberflächenbehandlung: mechanisch, chemisch
-- - Anschlagen von Möbeltüren mit Standardbeschlägen
-7. Klasse:
-- - Unfallverhütung, Schutzmaßnahmen und Gefahrenzuweisung an Maschinen und Geräten
-- - Vertiefung der Ausbildung an Standard- und CNC gesteuerten Maschinen
-- - Säge-, Hobel- und Fräsarbeiten mit erhöhtem Schwierigkeitsgrad, Bohren, Schleifen und Furnieren, Herstellen und Verleimen von Holzverbindungen, Anschlagen von diversen Möbelbeschlägen
-- - Naturmaße nehmen und übertragen in eine CAD-Werkzeichnung sowie Erarbeiten einer Materialliste
-- - Erstellen eines Arbeits- und Einsatzplanes anhand eines Auftragprojektes (zB Schulinternat), Fertigung dieses Projektes in Form einer Teamarbeit
-- - Herstellen von einzelnen Werkstücken mit höherem Schwierigkeitsgrad im Bereich Möbel, Innenausbau bzw. Bauarbeiten
-- - Programmieren von elementaren CNC-Arbeitsabläufen und dazugehörigen Datentransfer mit fachspezifischer Software
-- - Behandeln von Oberflächen (mechanische, physikalische und chemische Oberflächenbehandlung)
-8. Kasse:
-- - Unfallverhütung, Schutzmaßnahmen und Gefahrenzuweisung an den Maschinen und Geräten
-- - Eigenständige Herstellung eins selbst entworfenen und konzipierten Werkstückes/Möbelstücks mit gehobenem Schwierigkeitsgrad
-- - Organisation des Arbeitsablaufes: Auswahl und Beschaffung der Materialien, sowie Kommunikation mit Geschäftspartnern
-- - CNC-Technologie vertiefen, Optimieren der Programme
-- - Durchführung der Funktionsprüfung, Qualitätskontrolle und Qualitätssicherung
-- - Präsentation und Analyse des selbst entworfenen und gefertigten Werkstückes in exakter Fachsprache, vorzugsweise anhand des Gesellenstückes
-**FACHKUNDE (Werkzeug-, Material- und Stilkunde)**
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler sollen folgende Kompetenzen im Werkstättenunterricht erwerben und diese auch fächerübergreifend anwenden können:
-- - Kenntnisse über den Rohstoff Holz und Holzwerkstoffe haben.
-- - Kenntnisse über die in der Tischlerei üblichen Werk- und Hilfsstoffe sowie über die Halbfabrikate und Oberflächenmittel aneignen.
-- - die berufsspezifischen Werkzeuge, Vorrichtung und Geräte nach dem Stand der Technik kennen, ihre Anwendung verstehen und über die Gefahren Bescheid wissen.
-- - mit der Ausstattung und Ergonomie des Arbeitsplatzes vertraut sein.
-- - die zeitgemäßen Arbeitsverfahren und -techniken kennen, und mit den Themenbereichen Möbel-, Türen- und Fensterbau, sowie wie Innenaus- und Stiegenbau vertraut sein.
-- - über die Bauphysik sowie über die Grundlagen der Mess- und Prüftechniken Bescheid wissen.
-- - Kenntnisse über Automatisierungs- und Steuerungstechnik haben und vertieft zu einzelnen Lehrstoffinhalten fächerübergreifend komplexe Aufgaben lösen.
-- - sich Kenntnisse über Wesenszüge der Stilepochen insbesondere im Möbelbau aneignen, über deren Konstruktion Bescheid wissen und Stilmöbel analysieren.
-- - im Rahmen der Gefahrenunterweisung mit den Sicherheits-, Bau-, Umwelt- und Brandschutzvorschriften vertraut sein.
-**Didaktische Grundsätze:**
-Der fachtheoretische Unterricht wird mit dem Handwerksunterricht abgestimmt, die Inhalte werden analog vermittelt, damit das Verstehen des Sachverhaltes den Schülerinnen und Schülern erleichtert wird.
-Moderne Unterrichtsmittel wie Computer, Beamer und fachspezifische Software erhöhen den Anschauungsfaktor und sollten im angemessen Ausmaß eingesetzt werden.
-Querverbindungen sollten bei der Holzoberflächenbehandlung (Säuren, Laugen, Bleichmittel, Lacke) zum Fach Chemie, im Bautechnischen Bereich mit dem Fach Physik und im Stilkundeunterricht mit dem Fach Geschichte hergestellt werden.
+Jede Werkstätteneinheit ist zu beurteilen. Beurteilungskriterien sind fachgerechtes, präzises Arbeiten, Fleiß und der sorgsame Umgang mit Materialien, Werkzeugen und Maschinen.
+Zur besseren Absicherung des Erlernten, ist ein Werkstattwochenbuch zu führen.
+**Bildungs- und Lehraufgabe, Lehrstoff:**
+**5. Klasse, (1. und 2. Semester)**
+- – Unfallverhütung und Schutzmaßnahmen an Werkzeugen und Geräten anwenden können
+- – Handwerkzeuge, Handmaschinen und Geräte handhaben und instand halten
+- – Ein Kleinmöbel von Hand, an dem die Lehrinhalte vermittelt werden, herstellen
+- – Kenntnisse über Auswahl des Holzes, Messen und Reißen sowie Schneiden, Stemmen, Bohren, Schleifen und Verleimen von Hölzern erwerben
+- – Schlitz- und Zapfen-, Zinken-, Grat-, Lamello- und Dübelverbindungen herstellen können
+- – Einfache Furnierarbeiten sowie Oberflächenbehandlungen durchführen
+**6. Klasse**
+**3. Semester – Kompetenzmodul 3**
+- – Unfallverhütung und Schutzmaßnahmen an Maschinen und Geräten anwenden können
+- – Standardmaschinen bedienen und einfache Arbeiten an CNC-Maschinen durchführen können
+- – Kenntnisse in Wartung und Pflege der Maschinen erwerben
+**4. Semester – Kompetenzmodul 4**
+- – Einfache Möbelstücke herstellen, deren Planung mit CAD-Unterstützung oder in Form eines Bretteraufrisses erfolgt
+- – Eck-, Korpus und Holzverbindungen herstellen
+- – Holzauswahl und Furniertechniken beherrschen
+- – Mechanische und chemische Oberflächenbehandlungen anwenden
+- – Möbeltüren mit Standardbeschlägen anschlagen können
+**7. Klasse**
+**5. Semester – Kompetenzmodul 5**
+- – Unfallverhütung und Schutzmaßnahmen an Maschinen und Geräten anwenden können
+- – Komplexere Arbeiten an Standard- und CNC-gesteuerten Maschinen durchführen
+- – Säge-, Hobel-, Fräs-, und Bohrarbeiten mit erhöhtem Schwierigkeitsgrad durchführen
+- – Schleif und Furnierarbeiten ausführen
+- – Holzverbindungen herstellen und Verleimungen durchführen
+- – Diverse Sonderbeschläge händisch anschlagen und einstellen können
+- – Naturmaße nehmen, in eine CAD-Werkzeichnung übertragen und eine daraus eine Materialliste erarbeiten
+**6. Semester – Kompetenzmodul 6**
+- – Einen Arbeits- und Einsatzplan anhand eines Auftragsprojektes erstellen und in Form einer Teamarbeit fertigen
+- – Einzelne Werkstücke mit höherem Schwierigkeitsgrad im Bereich Möbel-, Innenausbau und Bautischlerei herstellen
+- – CNC-Arbeitsabläufe programmieren und dazugehörigen Datentransfer mit fachspezifischer Software durchführen
+- – Mechanische, physikalische und chemische Oberflächenbehandlungen anwenden
+- – Projektmanagement an einem gewählten Werkstück umsetzen
+**8. Klasse**
+**7. Semester – Kompetenzmodul 7**
+- – Unfallverhütung und Schutzmaßnahmen an Maschinen und Geräten anwenden können
+- – Ein selbst entworfenes und konzipiertes Werkstück mit gehobenem Schwierigkeitsgrad eigenständig herstellen und die dafür notwendigen Materialien selbst auswählen und beschaffen
+**8. Semester – Kompetenzmodul 8**
+- – CNC–Technologie vertiefen und die dazugehörigen Programme optimieren
+- – Funktionsprüfung, Qualitätskontrolle und Qualitätssicherung durchführen
+- – Das selbst entworfene und gefertigte Werkstück in exakter Fachsprache präsentieren und analysieren
+- – Zweiwöchige praktische Klausur als Teil des Technikerprojektes: Fertigung der zuvor eigenständig geplanten praktischen Hausarbeit im Konstruktionslehre-Unterricht im Umfang von 60 bis 80 Arbeitsstunden
+**FACHKUNDE (WERKZEUG-, MATERIAL- UND STILKUNDE)**
+**Bildungs- und Lehraufgabe (5. bis 8. Klasse):**
+Folgende Kompetenzen im Unterrichtsgegenstand Konstruktionslehre erwerben und diese auch fächerübergreifend anwenden können:
+- – Kenntnisse über den Rohstoff Holz und Holzwerkstoffe erwerben
+- – Kenntnisse über die in der Tischlerei üblichen Werk- und Hilfsstoffe, sowie über die Halbfabrikate und Oberflächenmittel aneignen
+- – Die berufsspezifischen Werkzeuge, Vorrichtungen und Geräte nach dem Stand der Technik kennen, ihre Anwendung verstehen und über die Gefahren Bescheid wissen
+- – Sich mit der Ausstattung und Ergonomie seines Arbeitsplatzes vertraut machen
+- – Die zeitgemäßen Arbeitsverfahren und -techniken kennen
+- – Mit den Themenbereichen Möbel-, Türen- und Fensterbau, sowie Innenaus- und Stiegenbau vertraut sein
+- – Sich mit der Bauphysik und mit den Grundlagen der Mess- und Prüftechnik auseinandersetzen
+- – Kenntnisse über Automatisierungs- und Steuerungstechnik haben und vertieft zu einzelnen Lehrstoffinhalten fächerübergreifend komplexe Aufgaben lösen können
+- – Kenntnisse über Wesenszüge der Stilepochen insbesondere im Möbelbau aneignen, über deren Konstruktion Bescheid wissen und Stilmöbel analysieren können
+- – Im Rahmen der Gefahrenunterweisung mit den Sicherheits-, Bau-, Umwelt- und Brandschutzvorschriften vertraut sein
+**Didaktische Grundsätze (5. bis 8. Klasse):**
+Der fachtheoretische Unterricht wird mit dem Handwerksunterricht abgestimmt. Die Inhalte werden analog vermittelt, damit das Verstehen des Sachverhaltes den Schülerinnen und Schülern erleichtert wird.
+Querverbindungen sollten bei der Holzoberflächenbehandlung (Säuren, Laugen, Bleichmittel, Lacke) zum Fach Chemie, im bautechnischen Bereich zum Fach Physik und im Stilkundeunterricht zum Fach Geschichte hergestellt werden.
 In Maschinen- und Oberflächenkunde ist zum Schutze der Gesundheit und zur Achtung auf die Umwelt auf diverse Vorschriften und Gefahren hinzuweisen und vorzugsweise mit exemplarischen Beispielen zu hinterlegen.
-Von der 5. bis 7. Klasse ist pro Semester je eine einstündige Schularbeit und in der 8. Klasse eine einstündige Schularbeit pro Schuljahr durchzuführen.
-**Lehrstoff:**
-5. Klasse:
-Berufsbild, Tischlerwerkstätte, Arbeitsablauf, Arbeitsplatz:
-- - Sicherheitsvorschriften, Unfallgefahren, Ergonomie und Ausstattung in der Tischlerei
-- - Handwerkzeuge und Arbeitsgeräte
-- - Rohstoff Holz, Bedeutung und Wirkungen des Waldes
-- - Holzentstehung, Aufbau und Bestandteile des Holzes
-- - Arbeiten des Holzes und konstruktive Maßnahmen
-- - Technische und ästhetische Eigenschaften, Holzfehler und Holzkrankheiten
-- - Holzerkennen
-- - Leime in natürlicher und synthetischer Form
-- - Grundkonstruktionsarten im Möbelbau
-6. Klasse:
-Werkstoffkunde (1 Wochenstunde)
-- - Furniere und ihre Herstellung
-- - Plattenwerkstoffe
-- - Mechanische und chemische Oberflächenbehandlung
-- - Befestigungstechnik bei der Montage
-- - Hilfsstoffe in der Tischlerei
-Maschinenkunde (2 Wochenstunden)
-- - Technologische Grundbegriffe: Strom, Elektromotore, elektrische Schutzmaßnahmen, Wartung und Pflege von Holzbearbeitungsmaschinen
-- - Der Aufbau, Einsatzbereich, Handhabung und Unfallverhütung von Elektrohandmaschinen, Standardmaschinen und Spezialmaschinen
-- - CNC-Maschinen
-- - Maschinen für die spanlose Bearbeitung
-- - Maschinen, Geräte und Anlagen zur Oberflächenbehandlung
-- - Holztrocknungsanlagen, Druckluftanlagen, Maschinen und Geräte zur Abfallbeseitigung
-7. Klasse:
-Allgemeine Bauarbeiten des Tischlers: Bauvorschriften, Normen, Bauphysik
-Fenster und Fenstertüren:
-- - Konstruktionen, Gütemerkmale und Beanspruchungsklassen, Beschlag, Verglasung, konstruktiver Holzschutz
-Fensterladenkonstruktion:
-- - Bretter-, Rahmen-, Jalousie-, Rollläden
-Innen- und Außentüren
-Innenausbau:
-- - Wand- und Deckenverkleidung, Trennwände und Holzfußböden
-Treppenbau:
-- - Maße und Vorschriften, diverse Konstruktionsarten
-Vertiefung:
-- - Komplexe Aufgaben in der Bauphysik (zB U-Wert Berechnung von mehrschaligen Baukörpern mit Lambdagröße und Wärmeleitzahl)
-8. Klasse:
-- - Die Stilepochen von der Antike bis zur Gegenwart. Zierformen, Stilelemente, Oberflächen und Techniken des Möbelbaus sind schwerpunktmäßig von der Gotik bis zur Moderne zu behandeln
-- - Wiederholen und Festigen des gesamten Lehrstoffes in Hinblick auf die Lehrabschlussprüfung
+Von der 5. bis 7. Klasse ist pro Semester je eine einstündige Schularbeit und in der 8.Klasse eine einstündige Schularbeit pro Schuljahr durchzuführen.
+**Bildungs- und Lehraufgabe, Lehrstoff:**
+**5. Klasse (1. und 2. Semester)**
+- – Das Berufsbild des Tischlereitechnikers kennen
+- – Die Tischlerwerkstätte und deren strukturierten Arbeitsablauf erklären können
+- – Die Sicherheitsvorschriften, Unfallgefahren, Ergonomie und Ausstattung in der Tischlerei kennen
+- – Alle Handwerkzeuge und Arbeitsgeräte anwenden können
+- – Die Bedeutung und Wirkungen des Ökosystems Wald erkennen
+- – Die Entstehung, die Anatomie und die Eigenschaften des Holzes kennen
+- – Das Arbeiten des Holzes verstehen und dazu die konstruktiven Maßnahmen erkennen
+- – Die technischen und ästhetischen Eigenschaften verstehen und Holzfehler und Holzkrankheiten erkennen
+- – Die wichtigsten einheimischen und tropischen Hölzer nennen und erkennen
+- – Die Leime in natürlicher und synthetischer Form nennen
+- – Grundkonstruktionsarten im Möbelbau unterscheiden können
+**6. Klasse**
+**3. Semester – Kompetenzmodul 3**
+Werkstoffkunde
+- – Die wichtigsten einheimischen und tropischen Furniere erkennen und ihre Herstellung kennen
+- – Die Plattenwerkstoffe und Kunststoffe, die in der Tischlerei verwendet werden, kennen
+Maschinenkunde
+- – Die technologischen Grundbegriffe an Maschinen anführen
+- – Die Wartung und Pflege von Holzbearbeitungsmaschinen verstehen
+- – Den Aufbau, Einsatzbereich, Handhabung und Unfallverhütung von Elektrohandmaschinen, Standardmaschinen und Spezialmaschinen begreifen
+**4. Semester – Kompetenzmodul 4**
+Werkstoffkunde
+- – Die mechanischen und chemischen Oberflächenbehandlungsarten nennen
+- – Die Befestigungstechniken bei der Montage anführen
+- – Hilfsstoffe in der Tischlerei nennen
+Maschinenkunde
+- – Verwendung, Aufbau und Arten von CNC-Maschinen nennen
+- – Maschinen für die spanlose Bearbeitungen, Geräte und Anlagen zur Oberflächenbehandlung erklären können.
+- – Holztrocknungsanlagen, Druckluftanlagen, Maschinen und Geräte zur Abfallbeseitigung aufzählen und erklären
+**7. Klasse**
+**5. Semester – Kompetenzmodul 5**
+- – Die allgemeinen Bauarbeiten des Tischlers wie Bauvorschriften, Normen und Bauphysik verstehen und nennen können
+- – Bei Fenster und Fenstertüren über die Konstruktionen, die Gütemerkmale und die Beanspruchungsklassen, sowie über Beschlag, Verglasung und konstruktiven Holzschutz Bescheid wissen
+- – Die Fensterladenkonstruktionen aufzählen und erklären
+**6. Semester – Kompetenzmodul 6**
+- – Den Aufbau von Innen- und Außentüren kennen und beschreiben
+- – Wand- und Deckenverkleidungen, Trennwände und Holzfußböden unterscheiden und erklären.
+- – Die Maße und Vorschriften beim Treppenbau nennen, sowie diverse Konstruktionsarten verstehen
+- – Komplexe Aufgaben in der Bauphysik, wie U-Wert-Berechnung von mehrschaligen Baukörpern mit Lambdagröße und Wärmeleitzahl, lösen
+**8. Klasse – Kompetenzmodul 7**
+**7. Semester**
+- – Die Stilepochen von der Antike bis zur Gegenwart kennen und beschreiben
+**8. Semester – Kompetenzmodul 8**
+- – Die Zierformen, Stilelemente, Oberflächen und Techniken des Möbelbaus von der Gotik bis zur Moderne aufzählen und verstehen
+- – Wiederholung und Festigung des gesamten Lehrstoffes in Hinblick auf die Lehrabschlussprüfung
 **FACHZEICHNEN UND KONSTRUKTIONSLEHRE**
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler sollen folgende Kompetenzen im Werkstättenunterricht erwerben und diese auch fächerübergreifend anwenden können:
-- - die Grundlagen von holztechnischen Zeichnungen verstehen und in der Lage sein, normgetreue Zeichnungen zu erstellen.
-- - das selbstständige Entwerfen beherrschen, Freihandskizzen anfertigen und bis zur Detailplanung ein ausführungsreifes Werkstück mit praxisnahen CAD-Softwaresystemen zeichnen können.
-- - um die räumliche Vorstellung zu erhöhen, den Entwurf in dreidimensionaler und perspektivischer Ansicht darstellen.
-**Didaktische Grundsätze:**
-Die Schülerinnen und Schüler sind mit der CAD-Software und deren Bedienung vertraut zu machen.
-Die holzspezifische Zeichennorm, vor allem im Bereich der Rissanordnung, Liniendarstellung, Bemaßung, Schraffur und Beschriftung ist Basiswissen. Sie ist als Voreinstellung im Zeichenprogramm zu definieren.
-Die Entwicklung des Formgefühls, Design und der Proportion ist durch Freihandübungen zu fördern. Weiters ist in diesem Zusammenhang eine Zusammenarbeit mit dem Unterrichtsfach Bildnerische Erziehung bzw. Design anzustreben.
-In der 8. Klasse ist im Rahmen des Technikprojektes eine grafische Hausarbeit zu erstellen. Das Projekt umfasst: die Übersichtszeichnung, Schnitt- und Detailzeichnungen sowie eine perspektivische Darstellung. Die technische Beschreibung und ein Ablaufplan sind zu verfassen. Für das Technikerprojekt sind maximal 80 Stunden vorgesehen.
-Von der 5. bis 7. Klasse ist pro Semester je eine zweistündige Schularbeit und in der 8 Klasse ist pro Schuljahr eine zweistündige Schularbeit durchzuführen.
-**Lehrstoff:**
-5. Klasse:
-- - Vertraut machen mit den Bedienungselementen des fachspezifischen CAD-Programms
-- - Grundlagen des Zeichnens: Zeichnungshilfen, Zeichennormen
-- - Technisches Zeichnen: Darstellung von Werkstücken
-- - Konstruktionslehre: Rahmenverbindungen, Korpusverbindungen, Breitenverbindungen, Längsverbindungen, Gratverbindungen
-- - Möbeldetails: Sockel- Rückwand-, Laden-, Möbeltürkonstruktionen sowie Türanschläge
-- - Darstellung des Lehrstückes welches in der Werkstätte gefertigt wird. Übersichtszeichnung, Schnittzeichnung, Details
-6. Klasse:
-Möbelbaugrundkonstruktionen:
-- - Bretterbau, Rahmenbau, Stollenbau, Plattenbau
-- - Konstruktive Erarbeitung von vorgegebenen Entwürfen: Freihandskizze, Entwurf und Übersichtszeichnungen, Schnitt- und Detailzeichnungen
-- - Einfache Fensterarten, Türen
-- - Grundlagen des Projektmanagements
-7. Klasse:
-- - Möblierungsplan anhand eines selbst entworfenen Wohnungsgrundrisses, Symbole (Küche, Wohnzimmer, Bad, Vorraum, Stiege)
-- - Grundrisse von Küchen und aus ihnen resultierenden Ansichten
-- - Isolierglasfenster (Ansicht, Grundrissschnitt, Kreuzrissschnitt)
-- - Innen- und Außentüren
-- - Stiegen: Grundkonstruktionen, Steigungsverhältnis, gewendelte Treppe
-- - Dreidimensionale und perspektivische Darstellung von Möbel
-- - Selbstentwurf eines Möbels als Vorübung auf das Gesellenstück. Selbstständiges Durchkonstruieren von der Übersichtszeichnung bis hin zur perspektivischen Darstellung
-8. Klasse:
-- - Planung des Gesellenstückes
+**Bildungs- und Lehraufgabe (5. bis 8. Klasse):**
+Folgende Kompetenzen im Unterrichtsgegenstand Fachzeichnen und Konstruktionslehre erwerben und diese auch fächerübergreifend anwenden können:
+Die Grundlagen von holztechnischen Zeichnungen verstehen und in der Lage sein, normgetreue Zeichnungen zu erstellen
+Selbstständiges Entwerfen beherrschen, Freihandskizzen anfertigen und bis zur Detailplanung ein ausführungsreifes Werkstück mit praxisnahen CAD-Softwaresystemen zeichnen können
+Um die räumliche Vorstellung zu erhöhen, den Entwurf in dreidimensionaler und perspektivischer Ansicht darstellen können
+**Didaktische Grundsätze (5. bis 8. Klasse):**
+Die Schüler sind mit der CAD-Software und deren Bedienung vertraut zu machen
+Die holzspezifische Zeichennorm im Zeichenprogramm definieren
+Die Entwicklung des Formgefühls, Design und der Proportion ist durch Freihandübungen zu fördern. Weiter ist in diesem Zusammenhang eine Zusammenarbeit mit dem Unterrichtsfach Bildnerische Erziehung bzw. Design anzustreben
+Von der 5. bis 7. Klasse ist pro Semester je eine zweistündige Schularbeit und in der 8. Klasse ist pro Semester eine zweistündige Schularbeit durchzuführen
+**Bildungs- und Lehraufgabe, Lehrstoff:**
+**5. Klasse (1. und 2. Semester)**
+- – Die Bedienungselemente des fachspezifischen CAD-Programmes anwenden
+- – Die Zeichennormen und Zeichnungshilfen verstehen
+- – Isometrische Darstellungen von Werkstücken verstehen
+- – Die Rahmen-, Korpus-, Breiten-, Längs- und Gratverbindungen begreifen
+- – Sockel-, Rückwand-, Laden-, und Möbeltürkonstruktionen, sowie Türanschläge erkennen
+- – Aus einem Lehrstück, welches in der Werkstätte gefertigt wird, eine Übersichtszeichnung, eine Schnittzeichnung und die Details erstellen
+**6. Klasse**
+**3. Semester – Kompetenzmodul 3**
+Die Möbelbaugrundkonstruktionen wie Bretterbau, Rahmenbau, Stollenbau, Plattenbau unterscheiden können
+**4. Semester – Kompetenzmodul 4**
+- – Von vorgegebenen Entwürfen eine Freihandskizze, Entwurf und Übersichtszeichnung, sowie Schnitt- und Detailzeichnung konstruktiv erstellen können
+- – Kenntnisse einfacher Fensterarten und Türen erwerben
+- – Anhand eines gewählten Werkstückes ein Projektmanagement erstellen
+**7. Klasse**
+**5. Semester – Kompetenzmodul 5**
+- – Möblierungsplan anhand eines selbst entworfenen Wohnungsgrundrisses, Symbole (Küche, Wohnzimmer, Bad, Vorraum, Stiege)erstellen
+- – Grundrisse von Küchen und aus ihnen resultierenden Ansichten darstellen
+- – Isolierglasfenster in der Ansicht, sowie im Grundriss- und Kreuzrissschnitt erarbeiten
+**6. Semester – Kompetenzmodul 6**
+- – Innen- und Außentüren konstruieren
+- – Kenntnisse über Stiegenkonstruktionen, Steigungsverhältnissen und gewendelten Treppen erwerben
+- – Dreidimensionale und perspektivische Darstellung von Möbeln erarbeiten
+- – Selbstentwurf eines Möbels als Vorübung auf das Gesellenstück planen
+- – Eine Übersichtszeichnung bis hin zur perspektivischen Darstellung selbstständig durchkonstruieren
+**8. Klasse – Kompetenzmodul 7**
+**7. Semester**
+- – Abschlussstück, bzw. Gesellenstück mit Projektmanagement erarbeiten
+**8. Semester – Kompetenzmodul 8**
+- – Abschlussstück, bzw. Gesellenstück mit Projektmanagement abschließen
 **BETRIEBSWIRTSCHAFTSLEHRE**
-Siehe aa) Maschinenbautechnik, Betriebswirtschaftslehre.
+Siehe aa) Maschinenbautechnik
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40082221","since":"2006-09-01","amended_by":"BGBl. II Nr. 321/2006"} -->
+<!-- {"label":"Anl. 2","id":"NOR40197916","since":"2017-09-30","amended_by":"BGBl. II Nr. 264/2017"} -->
 
 **Anlage B**
 **LEHRPLAN DES OBERSTUFENREALGYMNASIUMS**
@@ -8696,7 +10107,7 @@ Wie Anlage A.
 Wie Anlage A.
 
 ## Anl. 2/m1
-<!-- {"label":"Anl. 2/m1","id":"NOR40082227","since":"2006-09-01","amended_by":"BGBl. II Nr. 321/2006"} -->
+<!-- {"label":"Anl. 2/m1","id":"NOR40186568","since":"2017-09-01","amended_by":"BGBl. II Nr. 219/2016"} -->
 
 **Anlage B/m1**
 **LEHRPLAN DES OBERSTUFENREALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG**
@@ -8725,14 +10136,14 @@ Wie Anlage A.
 | Physik | – | 2 | 2 | 2 | 6 | (III) |
 | Psychologie und Philosophie | – | – | 2 | 2 | 4 | III |
 | 1) | 1) | 1) | 1) | I |
-| Musikerziehung *) | 4/4/2/– | 5/5/2/– | 4/4/2/– | 3/3/2/– | /Dokumente/Bundesnormen/NOR40082227/image001.png | (IVa) 3) |
-| Instrumentalunterricht *) | 2/–/–/– | 2/–/–/– | 2/–/–/– | 2/–/–/– | 24 2) | IV |
+| Musikerziehung *) | 4/4/2/– | 5/5/2/– | 4/4/2/– | 3/3/2/– | /Dokumente/Bundesnormen/NOR40186568/image001.png | (IVa) 3) |
+| Instrumentalmusik und Gesang *) | 2/–/–/– | 2/–/–/– | 2/–/–/– | 2/–/–/– | 24 2) | IV |
 | Bildnerische Erziehung *) | –/2/4/6 | –/2/5/7 | –/2/4/6 | –/2/3/5 | (IVa) 3) |
 | Werkerziehung *) | 2 | – | – | – | 2 | (IV) |
 | Informatik | 2 | – | – | – | 2 | II |
 | Bewegung und Sport *) | 3 | 2 | 2 | 2 | 9 | (IVa) |
 | Summe der Pflichtgegenstände | 35 | 30 | 32 | 33 | 130 |
-| /Dokumente/Bundesnormen/NOR40082227/image002.png |
+| /Dokumente/Bundesnormen/NOR40186568/image002.png |
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 | Gesamtwochenstundenzahl aa) + bb) | 136 |
 _________________________
@@ -8753,75 +10164,69 @@ Wie Lehrplan des Realgymnasiums unter besonderer Berücksichtigung der musischen
 **Lehrstoff:**
 **5. bis 8. Klasse:**
 Bei 2 Wochenstunden pro Klasse wie Anlage A, bei mehr als 2 Wochenstunden pro Klasse wie Anlage A/m1.
-**INSTRUMENTALUNTERRICHT**
+**INSTRUMENTALMUSIK UND GESANG**
 Wie Anlage A/m2.
 **BILDNERISCHE ERZIEHUNG**
 Bei 2 Wochenstunden pro Klasse wie Anlage A, bei mehr als 2 Wochenstunden pro Klasse wie Anlage A/m1.
 **WERKERZIEHUNG**
-**Bildungs- und Lehraufgabe:**
-Wie im Pflichtgegenstand Technisches Werken der Unterstufe (Anlage A). Darüber hinaus gilt für den Unterricht in der Oberstufe:
+**Bildungs- und Lehraufgabe (5. Klasse):**
+Wie die Bildungs- und Lehraufgabe im Pflichtgegenstand Technisches Werken der Unterstufe (Anlage A). Darüber hinaus gilt für den Unterricht in der Oberstufe:
 Der Unterricht soll technisches Grundwissen und Technikverständnis sowie manuelle Fertigkeiten und technische Fähigkeiten weiter ausbilden und altersadäquate Zugänge zur technisch orientierten Lebenswelt erschließen.
 Die praktische und theoretische Auseinandersetzung mit technischen Produkten und Bildungsinhalten soll:
-- – Einsichten in funktionale und formale Strukturen und Aspekte technischer Produkte und Systeme
-- – Erfahrungen im Umgang mit Werkzeug, Maschinen, Werkstoffen und Technologien und in der Umsetzung von technischen Verfahren, Methoden und Arbeitsorganisationen
-- – Sach- und Methodenkompetenz für Problemlösungsprozesse
-- – Erfahrungen mit rational-analytischen und emotional-intuitiven Denkweisen
-- – sowohl kreatives und intuitives als auch systembezogenes und planmäßig organisiertes Handeln
-- – den bewussten Umgang und die kritische Auseinandersetzung mit den Gegenständen der alltäglichen Umwelt im Hinblick auf ihren Funktions-, Gebrauchs- und Symbolwert sowie Einsichten in ökonomische und ökologische Aspekte
-- – die Auseinandersetzung mit den eigenen Wünschen, Interessen, Fähigkeiten, Vorstellungen und Erwartungen
-- – die Einschätzung für Machbares im Hinblick auf die zur Verfügung stehenden Ressourcen (materielle, instrumentelle, räumliche, finanzielle, persönliche bzw. personelle Ressourcen, Zeitbudget usw.)
-- – Einsichten in technische Entstehungs- und Verwendungszusammenhänge im sozio-kulturellen Kontext
-- – Qualitätsbewusstein, Urteilsfähigkeit und Werthaltungen
-- – Gestaltungswillen und Freude an der eigenen Arbeit und Leistung
-entwickeln und fördern sowie einen wesentlichen Beitrag
-- – zur Orientierung in der technischen Umwelt
-- – zur Entwicklung und Pflege der persönlichen schöpferischen und handwerklichen Ressourcen in Form eines kontinuierlichen, lebensbegleitenden Prozesses
-- – zur Identitätsfindung und Persönlichkeitsbildung
-- – für den Erwerb von Schlüsselqualifikationen und dynamischen Fähigkeiten
-- – zur kritischen Auseinandersetzung mit Klischees und Rollenbildern
-- – zur kompetenten Mitgestaltung des Lebensraums
-- – zum verantwortungsvollen Umgang mit den zur Verfügung stehenden Ressourcen (menschliche, natürliche, materielle usw.)
-- – zur Entwicklung von Gesundheits- und Sicherheitsbewusstsein
-- – zur Aneignung von elementaren technischen Kompetenzen, auch im Vorfeld facheinschlägiger Studien und Berufe
-- – zur sinnerfüllten Lebensgestaltung sowie Studierfähigkeit und Berufsorientierung
-leisten.
-**Beitrag zu den Aufgabenbereichen der Schule:**
-Die im Lehrplan der Unterstufe definierten Beiträge sind altersadäquat weiter zu entwickeln und zu vertiefen.
-**Beiträge zu den Bildungsbereichen:**
-Sprache und Kommunikation:
+- – Einsichten in funktionale und formale Strukturen und Aspekte technischer Produkte und Systeme geben
+- – Erfahrungen im Umgang mit Werkzeug, Maschinen, Werkstoffen und Technologien und in der Umsetzung von technischen Verfahren, Methoden und Arbeitsorganisationen erwerben
+- – Sach- und Methodenkompetenz für Problemlösungsprozesse gewinnen
+- – Erfahrungen mit rational-analytischen und emotional-intuitiven Denkweisen anregen
+- – sowohl kreatives und intuitives als auch systembezogenes und planmäßig organisiertes Handeln ermöglichen
+- – den bewussten Umgang und die kritische Auseinandersetzung mit den Gegenständen der alltäglichen Umwelt im Hinblick auf ihren Funktions-, Gebrauchs- und Symbolwert sowie Einsichten in ökonomische und ökologische Aspekte vermitteln
+- – die Auseinandersetzung mit den eigenen Wünschen, Interessen, Fähigkeiten, Vorstellungen und Erwartungen anregen
+- – die Einschätzung für Machbares im Hinblick auf die zur Verfügung stehenden Ressourcen (materielle, instrumentelle, räumliche, finanzielle, persönliche bzw. personelle Ressourcen, Zeitbudget usw.) ermöglichen
+- – Einsichten in technische Entstehungs- und Verwendungszusammenhänge im sozio-kulturellen Kontext geben
+- – Qualitätsbewusstsein, Urteilsfähigkeit und Werthaltungen entwickeln helfen
+- – Gestaltungswillen und Freude an der eigenen Arbeit und Leistung entwickeln und fördern sowie einen wesentlichen Beitrag dazu leisten
+- – zur Orientierung in der technischen Umwelt beitragen
+- – zur Entwicklung und Pflege der persönlichen schöpferischen und handwerklichen Ressourcen in Form eines kontinuierlichen, lebensbegleitenden Prozesses beitragen
+- – einen Beitrag zur Identitätsfindung und Persönlichkeitsbildung leisten
+- – für den Erwerb von Schlüsselqualifikationen und dynamischen Fähigkeiten sorgen
+- – zur kritischen Auseinandersetzung mit Klischees und Rollenbildern führen
+- – zur kompetenten Mitgestaltung des Lebensraums anregen
+- – zum verantwortungsvollen Umgang mit den zur Verfügung stehenden Ressourcen (menschliche, natürliche, materielle usw.) beitragen
+- – zur Entwicklung von Gesundheits- und Sicherheitsbewusstsein anregen
+- – zur Aneignung von elementaren technischen Kompetenzen, auch im Vorfeld facheinschlägiger Studien und Berufe dienen
+- – einen Beitrag zur sinnerfüllten Lebensgestaltung sowie Studierfähigkeit und Berufsorientierung leisten
+**Beitrag zu den Aufgabenbereichen der Schule**
+Die bereits im Lehrplan der Unterstufe definierten Beiträge sind altersadäquat weiter zu entwickeln und zu vertiefen.
+**Beiträge zu den Bildungsbereichen**
+Sprache und Kommunikation
 Erweitern des Fachvokabulars und Professionalisieren der Kommunikationsfähigkeit über bildhafte Darstellungsformen (zB Planzeichnungen); Entwickeln und Anwenden sprachlicher Fähigkeiten im Rahmen fachspezifischer Aufgaben wie zB Produktanalysen
-Mensch und Gesellschaft:
+Mensch und Gesellschaft
 Bewusst machen von technischen Entstehungs-, Verwendungs- und Wirkungszusammenhängen im Rahmen gesellschaftlich geprägten menschlichen Handelns; Entwickeln von Kompetenz und Verantwortung für die Gestaltung des Lebensraums; Erwerb von Teamfähigkeit im Rahmen komplexer Aufgabenbewältigung; Beiträge zur sinnerfüllten Lebensgestaltung sowie Studierfähigkeit und Berufsorientierung
-Natur und Technik:
-Einsichten in das Wesen technischer Strukturen; Verständnis für funktionelle und formale Zusammenhänge technischer Produkte und Systeme; Erfahrungen im Umgang mit Werkstoffen, Arbeitsmitteln, Werkzeugen und Maschinen; Umsetzen von Verfahren und Methoden sowie Organisation von Arbeitsabläufen; Erkenntnisse über Strukturen und Funktionen der Natur im Hinblick auf ihre technische Verwertbarkeit (“Bionik”); Anwenden von Kenntnissen und Erfahrungen aus dem mathematisch-naturwissenschaftlichen Bereich; bewusster Umgang und kritische Auseinandersetzung mit technischen Einrichtungen und Gegenständen der alltäglichen Umwelt auch im Hinblick auf Effizienz und ökologische Vertretbarkeit; Entwickeln von Grundlagen zur sachkompetenten Mitgestaltung der Umwelt
-Kreativität und Gestaltung:
+Natur und Technik
+Einsichten in das Wesen technischer Strukturen; Verständnis für funktionelle und formale Zusammenhänge technischer Produkte und Systeme; Erfahrungen im Umgang mit Werkstoffen, Arbeitsmitteln, Werkzeugen und Maschinen; Umsetzen von Verfahren und Methoden sowie Organisation von Arbeitsabläufen; Erkenntnisse über Strukturen und Funktionen der Natur im Hinblick auf ihre technische Verwertbarkeit („Bionik“); Anwenden von Kenntnissen und Erfahrungen aus dem mathematisch-naturwissenschaftlichen Bereich; bewusster Umgang und kritische Auseinandersetzung mit technischen Einrichtungen und Gegenständen der alltäglichen Umwelt auch im Hinblick auf Effizienz und ökologische Vertretbarkeit; Entwickeln von Grundlagen zur sachkompetenten Mitgestaltung der Umwelt
+Kreativität und Gestaltung
 Entwickeln von Problemlösungsstrategien, experimentellen Verfahren, rational-analytischen und emotional-intuitiven Vorgangsweisen, Versuch-Irrtum-Lernen, Modellkonstruktionen
-Gesundheit und Bewegung:
+Gesundheit und Bewegung
 Erkennen ergonomischer Aspekte bei Gebrauchsgegenständen und ihre Bedeutung in Architektur und Design; Steigern der Lebensqualität durch kompetenten Umgang mit technischen Einrichtungen; Entwickeln von elementaren technischen Kompetenzen und von Gesundheits- und Sicherheitsbewusstsein
-**Didaktische Grundsätze:**
-Die im Lehrplan der Unterstufe definierten Grundsätze sind altersadäquat anzuwenden. Die Vorgaben im Abschnitt “Lehrstoff” sind auf die Sachbereiche “Gebaute Umwelt”, “Technik”
-und “Produktgestaltung bzw. Design” (vgl. Lehrplan der Unterstufe) zu beziehen.
+**Didaktische Grundsätze (5. Klasse):**
+Die im Lehrplan der Unterstufe definierten Grundsätze sind altersadäquat anzuwenden. Die Vorgaben im Abschnitt „Lehrstoff“ sind auf die Sachbereiche „Gebaute Umwelt“, „Technik“ und „Produktgestaltung bzw. Design“ (vgl. Lehrplan der Unterstufe) zu beziehen.
 Gehobene Anforderungen im Rahmen anspruchsvoller Aufgaben, die den Einsatz aller gewonnenen Einsichten und Erfahrungen der Schülerinnen und Schüler herausfordern, sind zu stellen.
-Problemorientierte und praxisbezogene Aufgabenstellungen aus den drei Sachbereichen sind in einem sinnvoll aufgebauten Arbeitsprogramm nach Art, Schwierigkeitsgrad und curricularer Bedeutung zu strukturieren. Bei der Auswahl und Vermittlung der Inhalte ist auf das Motivationspotential und auch auf den Interessens- und Lebensbereich der Schülerinnen und Schüler bedacht zu nehmen.
-Bei der Umsetzung der Gestaltungsideen und im Problemlösungsprozess ist kognitives, interaktives und affektives ganzheitliches Lernen (“Lernen mit allen Sinnen”) im Rahmen größtmöglicher Eigenständigkeit zu ermöglichen.
+Problemorientierte und praxisbezogene Aufgabenstellungen aus den drei Sachbereichen sind in einem sinnvoll aufgebauten Arbeitsprogramm nach Art, Schwierigkeitsgrad und curricularer Bedeutung zu strukturieren. Bei der Auswahl und Vermittlung der Inhalte ist auf das Motivationspotenzial und auch auf den Interessens- und Lebensbereich der Schülerinnen und Schüler Bedacht zu nehmen.
+Bei der Umsetzung der Gestaltungsideen und im Problemlösungsprozess ist kognitives, interaktives und affektives ganzheitliches Lernen („Lernen mit allen Sinnen“ im Rahmen größtmöglicher Eigenständigkeit zu ermöglichen.
 Querverbindungen zu anderen Unterrichtsgegenständen und Zusammenarbeit mit geeigneten Institutionen sowie Expertinnen und Experten sind im Hinblick auf inhaltliche Bereicherung und angewandte Einbettung der Lernziele zu nutzen. Die Auseinandersetzung mit Fachliteratur, Lehrausgänge (Ausstellungen, Atelierbesuche, Museen usw.) und das Einbeziehen aktueller Anlässe sind wichtige Bestandteile des Unterrichts.
 Schwerpunktsetzungen aufgrund lokaler Gegebenheiten und infolge der Interessen und Fähigkeiten der Schülerinnen und Schüler sowie der Lehrerinnen und Lehrer sind möglich.
-**Lehrstoff:**
-**5. Klasse:**
-Die Schülerinnen und Schüler sollen
-- – sich praktisch mit Werk- und Arbeitsaufgaben, die einen vorgegebenen Zweck erfüllen und den Einsatz vielfältiger Einsichten und Erfahrungen herausfordern, auseinander setzen
+**Bildungs- und Lehraufgabe, Lehrstoff:**
+**5. Klasse (1. und 2. Semester)**
+**Werkpraxis**
+- – sich mit Werk- und Arbeitsaufgaben, die einen vorgegebenen Zweck erfüllen und den Einsatz vielfältiger Einsichten und Erfahrungen herausfordern, auseinander setzen
 - – Erfahrungen im Einsatz von Werkstoffen und Sicherheit in der Handhabung von Werkzeugen aufbauen und ihre handwerklichen (manuellen) Fähigkeiten perfektionieren
 - – Einsichten in Konstruktions- und Funktionsstrukturen von zweckgebundenen Gegenständen und Objekten (wie zB einfache Gebrauchsgegenstände, Architektur, Gebrauchskeramik, einfache Musikinstrumente, Spielzeug) gewinnen
 - – funktionelle, räumliche, statische und kinetische Zusammenhänge von technischen Systemen erkennen und gestalten (dreidimensionale Funktionsmodelle, Verständigungsmodelle, Modellbaukasten usw.)
 - – funktionelle, räumliche und statische Zusammenhänge zeichnerisch darstellen (Ideenskizzen, Werkzeichnungen, Planzeichnungen, räumlich-perspektivische Darstellungsformen usw.)
 - – zweidimensionale Werkstoffe in dreidimensionale raumplastische Gebilde überführen
-- – Erfahrungen in der Verarbeitung und Verbindung unterschiedlicher Werkstoffe machen
 - – funktionelle Zusammenhänge von technischen Systemen erfahren
-- – klassische Handwerkstechniken und Konstruktionsprinzipien kennen lernen
 - – Einsichten in das Wesen technischer Strukturen, wie Funktion und Form, Konstruktion und Statik, sowie in kinetische Vorgänge gewinnen
 - – Einsichten in einfache serielle und automatisierte Fertigungsabläufe erlangen
-- – den bewussten Vollzug der Realisierung eines Objekts von der Idee bis zur Verwirklichung erleben
-Die Schülerinnen und Schüler sollen
+**Reflexion**
 - – sich reflektorisch mit technischen Objekten und Bildungsinhalten auseinander setzen
 - – Einsichten in Funktionstüchtigkeit, Zweck und Nutzen, ästhetische und symbolische Qualität, Produktionsaufwand sowie Wirtschaftlichkeit und Umweltverträglichkeit von Gebrauchsgegenständen, zB über Produktanalysen, gewinnen
 - – klassische und zeitgenössische Designvorstellungen sowie innovative Produkte und Designlösungen in ihrer sozio-kulturellen Einbettung kennen lernen
@@ -8831,12 +10236,12 @@ Die Schülerinnen und Schüler sollen
 - – die Bedeutung des Designs für die Produktentwicklung erkennen
 - – Kenntnisse über die Verflechtung von Technik, Wirtschaft, Gesellschaft, Politik und Kultur erwerben
 - – manuelle und industrielle Produktionsformen und Bedingungen der Berufs- und Arbeitswelt kennen lernen
-Die Schülerinnen und Schüler sollen
+**Dokumentation und Präsentation**
 - – sich mit den eigenen Arbeiten praktisch und reflektorisch in Form einer repräsentativen Werkdokumentation zur anschaulichen und informativen Darstellung der Werkstücke auseinandersetzen
 - – mittels Werkpräsentationen ihre Leistungen darstellen lernen und Feedback und Reflexion erfahren können
 
 ## Anl. 2/m2
-<!-- {"label":"Anl. 2/m2","id":"NOR40082240","since":"2006-09-01","amended_by":"BGBl. II Nr. 321/2006"} -->
+<!-- {"label":"Anl. 2/m2","id":"NOR40186569","since":"2017-09-01","amended_by":"BGBl. II Nr. 219/2016"} -->
 
 **Anlage B/m2**
 **LEHRPLAN DES OBERSTUFENREALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG FÜR STUDIERENDE DER MUSIK**
@@ -8887,10 +10292,305 @@ Wie Anlage A/m3 für das Realgymnasium unter besonderer Berücksichtigung der mu
 **DEUTSCH**
 **Didaktische Grundsätze:**
 Mit demselben Zusatz wie Anlage B für das Oberstufenrealgymnasium.
-**LEBENDE FREMDSPRACHE (ERSTE)**
+**LEBENDE FREMDSPRACHE (Erste, Zweite)**
 **(Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch, Slowakisch, Polnisch)**
-**Didaktische Grundsätze:**
-Wie Anlage B für das Oberstufenrealgymnasium.
+Wie Anlage A mit der Maßgabe, dass die allgemeine Schularbeitenregelung der 5. bis 7. Klasse hier für die 5. bis 8. Klasse und die der 8. Klasse hier für die 9. Klasse gilt.
+**Didaktische Grundsätze (5. bis 9. Klasse):**
+Wie Anlage A mit folgendem Zusatz:
+Gemäß der Aufgabe dieser Sonderform sind die Bereiche der Musik und der Bedeutung der Fremdsprache sowie der betreffenden Länder für die Musik besonders zu berücksichtigen.
+**Bildungs- und Lehraufgabe, Lehrstoff:**
+Wie Anlage A mit der Maßgabe, dass für die einzelnen Semester und die erste bzw. zweite lebende Fremdsprache die untenstehenden Teilkompetenzen gelten.
+Zielniveaus in den einzelnen Sprachen
+Die Schülerinnen und Schüler erreichen am Ende der dreizehnten Schulstufe:
+– in der ersten lebenden Fremdsprache in allen Fertgikeitsbereichen das Niveau B2
+– in der zweiten lebenden Fremdsprache in allen Fertigkeitsbereichen das Niveau B1
+**Erste lebende Fremdsprache**
+Bei mit * gekennzeichneten Teilkompetenzen ist die Bandbreite an im Unterricht behandelten Themen, kommunikativen Situationen und Sprachstrukturen größer und umfangreicher als im vorhergehenden Kompetenzmodul.
+5. Klasse (1. und 2. Semester)
+Hören
+- – Hauptpunkte und wesentliche Informationen verstehen können, wenn in deutlich artikulierter Standardsprache über vertraute Dinge gesprochen wird, denen man normalerweise in der Ausbildung oder der Freizeit begegnet
+- – kurze Erzählungen verstehen können
+Lesen
+- – konkrete, unkomplizierte Texte, auch Zeitungsartikel und einfache literarische Texte über vertraute Themen mit befriedigendem Verständnis lesen können, die wesentlichen Punkte erfassen und wichtige Informationen auffinden können
+- – einfache Beschreibungen von Ereignissen, Gefühlen und Wünschen verstehen können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – ohne Vorbereitung an Gesprächen über vertraute Themen (zB Alltag, aktuelle Ereignisse, Reisen) teilnehmen und Informationen austauschen können
+- – die eigene Meinung, Gefühle (zB Überraschung, Freude, Interesse), Träume, Hoffnungen und Ziele ausdrücken und darauf reagieren können
+- – eine unkomplizierte zusammenhängende Beschreibung zu vertrauten Themen geben können, wobei einzelne Punkte linear aneinandergereiht werden
+- – Vergleiche anstellen können
+Schreiben
+- – unkomplizierte, zusammenhängende Texte, auch in Form von persönlichen Briefen und elektronischen Mitteilungen (zB E-Mails, Blogs), zu vertrauten Themen verfassen können, wobei einzelne kürzere Teile in linearer Abfolge verbunden werden; Sachinformationen weitergeben sowie Gründe für Handlungen angeben können
+- – eine Beschreibung eines Ereignisses oder einer kürzlich unternommenen Reise verfassen können
+- – über Erfahrungen, Gefühle und Ereignisse berichten können
+6. Klasse
+3. Semester – Kompetenzmodul 3
+Hören
+- – unkomplizierte Sachinformationen über gewöhnliche alltags-, berufs- oder ausbildungsbezogene Themen verstehen und dabei die Hauptaussagen und Einzelinformationen erkennen können, sofern in deutlich artikulierter Standardsprache und mit vertrautem Akzent gesprochen wird
+Lesen
+- – unkomplizierte, auch literarische Texte über vertraute Themen mit befriedigendem Verständnis lesen und wichtige Informationen auffinden können
+- – Beschreibungen von Ereignissen, Gefühlen und Wünschen verstehen können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – ohne Vorbereitung an Gesprächen über vertraute Themen (zB Alltag, aktuelle Ereignisse, Reisen) teilnehmen und Informationen austauschen können*
+- – die eigene Meinung, Gefühle (zB Überraschung, Freude, Interesse), Träume, Hoffnungen und Ziele ausdrücken und darauf reagieren können*
+- – relativ flüssig eine unkomplizierte, aber zusammenhängende Beschreibung, auch in Form einer Präsentation, zu vertrauten Themen geben können, wobei einzelne Punkte linear aneinander gereiht werden
+- – Vergleiche anstellen können*
+- – für Ansichten, Pläne oder Handlungen Begründungen oder Erklärungen geben können
+Schreiben
+- – unkomplizierte, zusammenhängende Texte, auch in Form von persönlichen Briefen und elektronischen Mitteilungen (zB E-Mails, Blogs), zu vertrauten Themen verfassen können, wobei einzelne kürzere Teile in linearer Abfolge verbunden werden; Sachinformationen weitergeben sowie Gründe für Handlungen angeben können*
+- – eine Beschreibung eines Ereignisses oder einer kürzlich unternommenen Reise verfassen können*
+- – über Erfahrungen, Gefühle und Ereignisse berichten können*
+4. Semester – Kompetenzmodul 4
+Hören
+- – unkomplizierte Sachinformationen über gewöhnliche alltags-, berufs- oder ausbildungsbezogene Themen verstehen und dabei die Hauptaussagen und Einzelinformationen erkennen können, sofern klar artikuliert und mit vertrautem Akzent gesprochen wird*
+- – in Filmen und Radiosendungen zu Themen von persönlichem Interesse einen großen Teil verstehen, wenn relativ langsam und deutlich gesprochen wird
+Lesen
+- – längere, auch literarische Texte über vertraute Themen nach gewünschten Informationen durchsuchen und Informationen aus verschiedenen Texten zusammentragen können
+- – in klar geschriebenen argumentativen Texten die wesentlichen Schlussfolgerungen erkennen können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – ohne Vorbereitung an Gesprächen über vertraute Themen (zB Alltag, aktuelle Ereignisse, Reisen) teilnehmen und Informationen austauschen können*
+- – die eigene Meinung, Gefühle (zB Überraschung, Freude, Interesse), Träume, Hoffnungen und Ziele ausdrücken und darauf reagieren können*
+- – relativ flüssig eine unkomplizierte, aber zusammenhängende Beschreibung, auch in Form einer Präsentation, zu vertrauten Themen (auch Filme und literarische Texte) geben können, wobei einzelne Punkte linear aneinander gereiht werden
+- – Vergleiche anstellen können*
+- – für Ansichten, Pläne oder Handlungen kurze Begründungen oder Erklärungen geben können*
+Schreiben
+- – unkomplizierte, detaillierte Beschreibungen zu einer Reihe verschiedener vertrauter Themen verfassen können
+- – in persönlichen Briefen und elektronischen Mitteilungen (zB E-Mails, Blogs) Neuigkeiten übermitteln, die eigene Meinung dazu vertreten und Gedanken auch zu kulturellen Themen (zB Musik, Filme, literarische Texte) ausdrücken können
+7. Klasse
+5. Semester – Kompetenzmodul 5
+Hören
+- – unkomplizierte Sachinformationen über gewöhnliche alltags-, berufs- oder ausbildungsbezogene Themen verstehen und dabei die Hauptaussagen und Einzelinformationen erkennen können, sofern klar artikuliert und mit vertrautem Akzent gesprochen wird*
+- – in Filmen und Radiosendungen zu Themen von persönlichem Interesse einen großen Teil verstehen, wenn relativ langsam und deutlich gesprochen wird*
+Lesen
+- – längere, auch literarische Texte über vertraute Themen nach gewünschten Informationen durchsuchen und Informationen aus verschiedenen Texten zusammentragen können*
+- – in klar geschriebenen argumentativen Texten die wesentlichen Schlussfolgerungen erkennen können*
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – ohne Vorbereitung mit einiger Sicherheit an Gesprächen über vertraute Themen teilnehmen können
+- – Gedanken zu eher abstrakten, auch kulturellen Themen ausdrücken und sich darüber austauschen können (zB zu Filmen, literarischen Texten, Musik)
+- – über eigene Erfahrungen berichten und dabei die eigenen Gefühle und Reaktionen beschreiben und sich darüber austauschen können
+Schreiben
+- – Erfahrungsberichte verfassen können, in denen Gefühle und Reaktionen in einem einfachen zusammenhängenden Text beschrieben werden
+- – Informationen und Gedanken zu konkreten wie abstrakten Themen, auch kulturellen (zB Musik, Filme, literarische Texte), mitteilen und einigermaßen präzise ein Problem erklären können
+6. Semester – Kompetenzmodul 6
+Hören
+- – längeren Redebeiträgen und komplexer Argumentation folgen können, sofern die Thematik einigermaßen vertraut und der Rede- oder Gesprächsverlauf durch explizite Signale gekennzeichnet ist
+- – die meisten Filme und Fernsehreportagen verstehen können, sofern Standardsprache gesprochen wird
+Lesen
+- – längere Texte, auch Berichte und Artikel zu aktuellen Fragen sowie literarische Texte selbstständig lesen und verstehen können
+- – lange und komplexe Texte rasch durchsuchen und wichtige Einzelinformationen auffinden können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – ein Gespräch oder eine Diskussion aufrechterhalten und dabei kurz zu den Standpunkten anderer Stellung nehmen, Vergleiche anstellen und verschiedene Möglichkeiten angeben können
+- – eine Argumentation, auch in Form einer Präsentation, gut genug ausführen können, um die meiste Zeit ohne Schwierigkeiten verstanden zu werden
+Schreiben
+- – mit einer gewissen Sicherheit größere Mengen von Sachinformationen über vertraute Routineangelegenheiten und über weniger routinemäßige Dinge zusammenfassen, darüber berichten und dazu Stellung nehmen können
+- – Informationen und Gedanken zu konkreten wie abstrakten Themen, auch kulturellen (zB Musik, Filme, literarische Texte), mitteilen und einigermaßen präzise ein Problem erklären können
+8. Klasse
+7. Semester – Kompetenzmodul 7
+Hören
+- – Hauptaussagen und spezifische Informationen von inhaltlich und sprachlich komplexen Redebeiträgen zu konkreten und abstrakten Themen verstehen können, wenn Standardsprache gesprochen wird
+Lesen
+- – die Hauptaussagen von inhaltlich und sprachlich komplexen Texten, auch literarischen, zu konkreten und abstrakten Themen verstehen können
+- – Texte zu aktuellen Fragen verstehen können, in denen die Schreibenden eine bestimmte Haltung oder einen bestimmten Standpunkt vertreten
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – ein Gespräch oder eine Diskussion aufrechterhalten und dabei kurz zu den Standpunkten anderer Stellung nehmen, Vergleiche anstellen und verschiedene Möglichkeiten angeben können*
+- – eine Argumentation, auch in Form einer Präsentation, gut genug ausführen können, um die meiste Zeit ohne Schwierigkeiten verstanden zu werden*
+Schreiben
+- – klare, detaillierte Beschreibungen zu verschiedenen vertrauten Themen verfassen können
+- – unterschiedliche Texte schreiben können, in denen Argumente für oder gegen einen bestimmten Standpunkt angegeben und die Vor- und Nachteile verschiedener Optionen erläutert werden
+8. Semester – Kompetenzmodul 8
+Hören
+- – Hauptaussagen und spezifische Informationen von inhaltlich und sprachlich komplexen Redebeiträgen zu konkreten und abstrakten Themen verstehen können, wenn Standardsprache gesprochen wird*
+- – die meisten Radiosendungen und Tonaufnahmen, in denen Standardsprache verwendet wird, verstehen und dabei die Stimmung und den Ton der Sprechenden richtig erfassen
+Lesen
+- – die Hauptaussagen von inhaltlich und sprachlich komplexen Texten, auch literarischen, zu konkreten und abstrakten Themen verstehen können*
+- – Texte zu aktuellen Fragen verstehen können, in denen die Schreibenden eine bestimmte Haltung oder einen bestimmten Standpunkt vertreten*
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – sich in vertrauten Situationen aktiv an informellen Diskussionen beteiligen können, indem man Stellung nimmt, einen Standpunkt darlegt, verschiedene Vorschläge beurteilt, Hypothesen aufstellt und auf Hypothesen reagiert
+- – zu einer großen Bandbreite von unterrichtsbezogenen Themen klare und detaillierte Beschreibungen und Darstellungen geben, Ideen ausführen und durch untergeordnete Punkte und relevante Beispiele abstützen können
+Schreiben
+- – klare, detaillierte Beschreibungen zu verschiedenen vertrauten Themen verfassen können*
+- – unterschiedliche Texte schreiben können, in denen Argumente für oder gegen einen bestimmten Standpunkt angegeben und die Vor- und Nachteile verschiedener Optionen erläutert werden*
+- – in Texten verschieden starke Gefühle zum Ausdruck bringen und die persönliche Bedeutung von Ereignissen und Erfahrungen hervorheben sowie Mitteilungen oder Ansichten der Korrespondenzpartner kommentieren können
+9. Klasse – Kompetenzmodul 9
+9. Semester
+Hören
+- – im direkten Kontakt und in den Medien gesprochene Standardsprache verstehen können, wenn es um vertraute oder auch um weniger vertraute Themen geht, wie man ihnen normalerweise im privaten, gesellschaftlichen, beruflichen Leben oder in der Ausbildung begegnet; nur extreme Hintergrundgeräusche, unangemessene Diskursstrukturen oder starke Idiomatik können das Verständnis beeinträchtigen
+Lesen
+- – ein breites Spektrum an Texten (auch literarischen) auch zu weniger vertrauten Themen verstehen und die Hauptaussagen sowie spezifische Informationen und implizite Bedeutungen erfassen können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – sich in vertrauten Situationen aktiv an informellen Diskussionen beteiligen können, indem man Stellung nimmt, einen Standpunkt darlegt, verschiedene Vorschläge beurteilt, Hypothesen aufstellt und auf Hypothesen reagiert*
+- – zu einer großen Bandbreite von unterrichtsbezogenen Themen klare und detaillierte Beschreibungen und Darstellungen geben, Ideen ausführen und durch untergeordnete Punkte und relevante Beispiele abstützen können*
+- – Gedanken und Meinungen präzise ausdrücken, überzeugend argumentieren und auf komplexe Argumentationen anderer reagieren können
+Schreiben
+- – unterschiedliche Texte schreiben können, in denen etwas systematisch erörtert wird, wobei entscheidende Punkte angemessen hervorgehoben und stützende Details angeführt werden; verschiedene Standpunkte gegeneinander abwägen können
+- – klare detaillierte Texte zu einem breiten Spektrum an Themen verfassen, darin den Zusammenhang zwischen verschiedenen Ideen deutlich machen und die für das betreffende Genre geltenden Konventionen beachten können
+10. Semester
+Hören
+- – im direkten Kontakt und in den Medien gesprochene Standardsprache verstehen können, wenn es um vertraute oder auch um weniger vertraute Themen geht, wie man ihnen normalerweise im privaten, gesellschaftlichen, beruflichen Leben oder in der Ausbildung begegnet; nur extreme Hintergrundgeräusche, unangemessene Diskursstrukturen oder starke Idiomatik können das Verständnis beeinträchtigen*
+Lesen
+- – ein breites Spektrum an Texten auch zu weniger vertrauten Themen verstehen und die Hauptaussagen sowie spezifische Informationen und implizite Bedeutungen erfassen können*
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – flüssig, korrekt und wirkungsvoll über ein breites Spektrum allgemeiner Themen sprechen und dabei Zusammenhänge zwischen Ideen deutlich machen können
+- – ein breites Themenspektrum systematisch darlegen und dabei entscheidende Punkte in angemessener Weise hervorheben und stützende Einzelheiten anführen können*
+Schreiben
+- – unterschiedliche Texte schreiben können, in denen etwas systematisch erörtert wird, wobei entscheidende Punkte angemessen hervorgehoben und stützende Details angeführt werden; verschiedene Standpunkte gegeneinander abwägen können*
+- – klare detaillierte Texte zu einem breiten Spektrum an Themen verfassen, darin den Zusammenhang zwischen verschiedenen Ideen deutlich machen und die für das betreffende Genre geltenden Konventionen beachten können*
+**Zweite lebende Fremdsprache**
+Bei mit * gekennzeichneten Teilkompetenzen ist die Bandbreite an im Unterricht behandelten Themen, kommunikativen Situationen und Sprachstrukturen größer und umfangreicher als im vorhergehenden Kompetenzmodul.
+5. Klasse (1. und 2. Semester)
+Hören
+- – vertraute Wörter und ganz einfache Sätze, die sich auf die eigene Person, die Familie oder auf konkrete Dinge beziehen, verstehen können, vorausgesetzt, es wird langsam und deutlich gesprochen
+Lesen
+- – kurze einfache Texte Satz für Satz lesen und verstehen können, indem man bekannte Namen, Wörter und einfachste Wendungen heraussucht und – wenn nötig – den Text mehrmals liest
+- – kurze, einfache Anweisungen und Erklärungen (zB Wegbeschreibungen) verstehen und ihnen folgen können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – sich auf einfache Art verständigen können, wenn die Gesprächspartner bereit sind, etwas langsamer zu wiederholen oder anders zu sagen, und wenn sie gegebenenfalls beim Formulieren helfen
+- – einfache Fragen stellen und beantworten können, sofern es sich um unmittelbar notwendige Dinge und um sehr vertraute Themen handelt
+- – einfache Wendungen und Sätze gebrauchen können, um Leute, die man kennt, zu beschreiben und um zu beschreiben, wo man wohnt
+Schreiben
+- – einfache Wendungen und Sätze über sich selbst und andere (auch fiktive) Menschen schreiben können
+- – eine Reihe einfacher memorierter Wendungen und Sätze über alltägliche Aspekte (zB über die eigene Familie, die Lebensumstände) schreiben können
+6. Klasse
+3. Semester – Kompetenzmodul 3
+Hören
+- – die wesentliche Information sowie zentrale Wendungen und Wörter verstehen können, wenn es um Dinge von ganz unmittelbarer Bedeutung geht (zB grundlegende Informationen zu Person, Familie, Einkaufen, Arbeit, nähere Umgebung), sofern deutlich und langsam gesprochen wird
+Lesen
+- – kurze, einfache Texte mit einem frequenten Wortschatz und einem gewissen Anteil international bekannter Wörter lesen und verstehen können
+- – Sätze und häufig gebrauchte Ausdrücke, die mit Bereichen von ganz unmittelbarer Bedeutung zusammenhängen, verstehen können (zB Informationen zur Person und zur Familie, Einkaufen, Arbeit, nähere Umgebung)
+- – in einfachen kurzen Texten konkrete, vorhersehbare Informationen auffinden können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – sich auf einfache Art verständigen können, wenn die Gesprächspartner bereit sind, etwas langsamer zu wiederholen oder anders zu sagen, und wenn sie gegebenenfalls beim Formulieren helfen*
+- – einfache Fragen stellen und beantworten können, sofern es sich um unmittelbar notwendige Dinge und um sehr vertraute Themen handelt*
+- – einfache Wendungen und Sätze gebrauchen können, um Leute, die man kennt, zu beschreiben und um zu beschreiben, wo man wohnt*
+Schreiben
+- – einfache Wendungen und Sätze über sich selbst und andere (auch fiktive) Menschen schreiben können*
+- – eine Reihe einfacher memorierter Wendungen und Sätze über alltägliche Aspekte (zB über die eigene Familie, die Lebensumstände) schreiben können*
+4. Semester – Kompetenzmodul 4
+Hören
+- – die wesentliche Information sowie zentrale Wendungen und Wörter verstehen können, wenn es um Dinge von ganz unmittelbarer Bedeutung geht (zB grundlegende Informationen zu Person, Familie, Einkaufen, Arbeit, nähere Umgebung), sofern deutlich und langsam gesprochen wird*
+Lesen
+- – kurze, einfache Texte mit einem frequenten Wortschatz und einem gewissen Anteil international bekannter Wörter lesen und verstehen können*
+- – Sätze und häufig gebrauchte Ausdrücke, die mit Bereichen von ganz unmittelbarer Bedeutung zusammenhängen, verstehen können (zB Informationen zur Person und zur Familie, Einkaufen, Arbeit, nähere Umgebung)*
+- – in einfachen kurzen Texten konkrete, vorhersehbare Informationen auffinden können*
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – sich in einfachen, routinemäßigen Situationen verständigen können, in denen es um einen unkomplizierten und direkten Austausch von Informationen über vertraute Themen im Zusammenhang mit Fragen des Alltags, Schule und Freizeit geht
+- – einfache Beschreibungen von Menschen, Alltagsroutinen, Vorlieben oder Abneigungen usw. geben können, und zwar in kurzen, einfachen auch memorierten Wendungen und Sätzen
+- – über gegenwärtige und vergangene Aktivitäten erzählen können
+Schreiben
+- – eine Reihe einfacher memorierter Wendungen und Sätze über alltägliche Aspekte (zB über die eigene Familie, die Lebensumstände) schreiben und mit Konnektoren wie und, aber oder weil verbinden können*
+- – ganz einfache persönliche Briefe und elektronische Mitteilungen (zB E-Mails, Blogs), die sich auf unmittelbare Bedürfnisse beziehen, schreiben können; sich darin für etwas bedanken oder sich entschuldigen
+- – über gegenwärtige und vergangene Aktivitäten erzählen können
+7. Klasse
+5. Semester – Kompetenzmodul 5
+Hören
+- – genug verstehen können, um Bedürfnisse konkreter Art befriedigen zu können, sofern deutlich und langsam gesprochen wird
+- – bei Gesprächen zwischen Muttersprachlern im Allgemeinen das Thema erkennen können, wenn langsam und deutlich gesprochen wird
+Lesen
+- – kurze, einfache Texte zu vertrauten, konkreten Themen verstehen können, in denen gängige Alltagssprache verwendet wird
+- – aus einfacheren schriftlichen Materialien, in denen Ereignisse beschrieben werden, spezifische Informationen herausfinden können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – sich in einfachen, routinemäßigen Situationen verständigen können, in denen es um einen unkomplizierten und direkten Austausch von Informationen über vertraute Themen im Zusammenhang mit Fragen des Alltags, Schule und Freizeit geht*
+- – einfache Beschreibungen von Menschen, Alltagsroutinen, Vorlieben oder Abneigungen usw. geben können, und zwar in kurzen, einfachen auch memorierten Wendungen und Sätzen*
+- – gegenwärtige und vergangene Aktivitäten beschreiben können*
+Schreiben
+- – eine Reihe einfacher memorierter Wendungen und Sätze über alltägliche Aspekte (zB über die eigene Familie, die Lebensumstände) schreiben und mit Konnektoren wie und, aber oder weil verbinden können*
+- – ganz einfache persönliche Briefe und elektronische Mitteilungen (zB E-Mails, Blogs), die sich auf unmittelbare Bedürfnisse beziehen, schreiben können; sich darin für etwas bedanken oder entschuldigen sowie auch über gegenwärtige und vergangene Aktivitäten schreiben können
+6. Semester – Kompetenzmodul 6
+Hören
+- – genug verstehen können, um Bedürfnisse konkreter Art befriedigen zu können, sofern deutlich und langsam gesprochen wird*
+- – bei Gesprächen zwischen Muttersprachlern im Allgemeinen das Thema erkennen können, wenn langsam und deutlich gesprochen wird*
+- – das Wesentliche von kurzen, klaren und einfachen Durchsagen und Mitteilungen verstehen können
+Lesen
+- – kurze, einfache Texte zu vertrauten, konkreten Themen verstehen können, in denen gängige Alltagssprache verwendet wird*
+- – aus einfacheren schriftlichen Materialien, in denen Ereignisse beschrieben werden, spezifische Informationen herausfinden können*
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – kurz und einfach über ein Ereignis, gegenwärtige oder vergangene Aktivitäten oder Tätigkeiten berichten und sich darüber austauschen können
+- – Pläne und Vereinbarungen sowie Gewohnheiten und Alltagsbeschäftigungen beschreiben und sich darüber austauschen können
+- – Vorschläge unterschiedlicher Art machen und entsprechend darauf reagieren können
+- – zu einem vertrauten Thema kurz Gründe und Erläuterungen geben können
+Schreiben
+- – eine Reihe einfacher memorierter Wendungen und Sätze über alltägliche Aspekte (zB über die eigene Familie, die Lebensumstände) schreiben und mit Konnektoren wie und, aber oder weil verbinden können*
+- – einfache persönliche Briefe und elektronische Mitteilungen (zB E-Mails, Blogs), die sich auf unmittelbare Bedürfnisse beziehen, schreiben können; sich darin für etwas bedanken oder entschuldigen sowie auch über gegenwärtige und vergangene Aktivitäten berichten können
+8. Klasse
+7. Semester – Kompetenzmodul 7
+Hören
+- – genug verstehen können, um Bedürfnisse konkreter Art befriedigen zu können, sofern deutlich und langsam gesprochen wird*
+- – bei Gesprächen zwischen Muttersprachlern im Allgemeinen das Thema erkennen können, wenn langsam und deutlich gesprochen wird*
+- – das Wesentliche von kurzen, klaren und einfachen Durchsagen und Mitteilungen verstehen können*
+Lesen
+- – konkrete, unkomplizierte, klar gegliederte Texte, auch Zeitungsartikel und einfache literarische Texte über vertraute Themen mit befriedigendem Verständnis lesen, die wesentlichen Punkte erfassen und wichtige Informationen auffinden können
+- – Beschreibungen von Ereignissen, Gefühlen und Wünschen verstehen können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – kurz und einfach über ein Ereignis, gegenwärtige oder vergangene Aktivitäten oder Tätigkeiten berichten und sich darüber austauschen können*
+- – Pläne und Vereinbarungen sowie Gewohnheiten und Alltagsbeschäftigungen beschreiben und sich darüber austauschen können*
+- – Vorschläge unterschiedlicher Art machen und entsprechend darauf reagieren können*
+- – zu einem vertrauten Thema kurz Gründe und Erläuterungen zu Meinungen, Plänen und Handlungen geben können
+Schreiben
+- – kurze unkomplizierte, zusammenhängende Texte über alltägliche Aspekte des eigenen Umfelds schreiben können
+- – eine kurze, einfache Beschreibung von Ereignissen, vergangenen Handlungen und persönlichen Erfahrungen verfassen können
+8. Semester – Kompetenzmodul 8
+Hören
+- – Hauptpunkte und wesentliche Informationen verstehen können, wenn relativ langsam und in deutlich artikulierter Standardsprache über vertraute Themen gesprochen wird, denen man normalerweise in der Ausbildung oder der Freizeit begegnet
+- – kurze Erzählungen verstehen können
+Lesen
+- – konkrete, unkomplizierte, klar gegliederte Texte, auch Zeitungsartikel und einfache literarische Texte über vertraute Themen mit befriedigendem Verständnis lesen, die wesentlichen Punkte erfassen und wichtige Informationen auffinden können*
+- – Beschreibungen von Ereignissen, Gefühlen und Wünschen verstehen können*
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – ohne Vorbereitung an Gesprächen über vertraute Themen (zB Alltag, aktuelle Ereignisse, Reisen) teilnehmen und Informationen austauschen können
+- – die eigene Meinung und Gefühle (zB Überraschung, Freude, Interesse) sowie Träume, Hoffnungen und Ziele ausdrücken und darauf reagieren können
+- – relativ flüssig eine unkomplizierte zusammenhängende Beschreibung zu vertrauten Themen geben können, wobei einzelne Punkte linear aneinandergereiht werden
+- – Vergleiche anstellen können
+Schreiben
+- – kurze unkomplizierte, zusammenhängende Texte über alltägliche Aspekte des eigenen Umfelds schreiben können*
+- – eine kurze, einfache Beschreibung von Ereignissen, vergangenen Handlungen und persönlichen Erfahrungen verfassen können*
+9. Klasse – Kompetenzmodul 9
+9. Semester
+Hören
+- – Hauptpunkte und wesentliche Informationen verstehen können, auch in Radiosendungen und Filmen, wenn relativ langsam und in deutlich artikulierter Standardsprache über vertraute Themen gesprochen wird
+- – kurze Erzählungen verstehen können*
+Lesen
+- – konkrete, unkomplizierte Texte, auch Zeitungsartikel und einfache literarische Texte über vertraute Themen mit befriedigendem Verständnis lesen, die wesentlichen Punkte erfassen und wichtige Informationen auffinden können
+- – in klar geschriebenen argumentativen Texten die wesentlichen Schlussfolgerungen erkennen können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – ohne Vorbereitung an Gesprächen über vertraute Themen (zB Alltag, aktuelle Ereignisse, Reisen) teilnehmen und Informationen austauschen können*
+- – die eigene Meinung und Gefühle (zB Überraschung, Freude, Interesse) sowie Träume, Hoffnungen und Ziele ausdrücken und darauf reagieren können*
+- – relativ flüssig eine unkomplizierte zusammenhängende Beschreibung zu vertrauten Themen (auch Filme, literarische Texte) geben können, wobei einzelne Punkte linear aneinandergereiht werden
+- – Vergleiche anstellen können*
+Schreiben
+- – unkomplizierte, zusammenhängende Texte zu vertrauten Themen verfassen können, wobei einzelne kürzere Teile in linearer Abfolge verbunden werden; Sachinformationen weitergeben sowie Gründe für Handlungen angeben können
+- – detailliert über Erfahrungen, Gefühle und Ereignisse berichten können
+10. Semester
+Hören
+- – Hauptpunkte und wesentliche Informationen verstehen können, wenn relativ langsam und in deutlich artikulierter Standardsprache über vertraute Themen gesprochen wird*
+- – kurze Erzählungen verstehen können*
+Lesen
+- – konkrete, unkomplizierte Texte, auch Zeitungsartikel und einfache literarische Texte über vertraute Themen mit befriedigendem Verständnis lesen, die wesentlichen Punkte erfassen und wichtige Informationen auffinden können*
+- – in klar geschriebenen argumentativen Texten die wesentlichen Schlussfolgerungen erkennen können*
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – ohne Vorbereitung an Gesprächen über vertraute Themen teilnehmen und Informationen austauschen können*
+- – die eigene Meinung und Gefühle sowie Träume, Hoffnungen und Ziele ausdrücken und darauf reagieren können*
+- – relativ flüssig eine unkomplizierte zusammenhängende Beschreibung zu vertrauten Themen geben können, wobei einzelne Punkte linear aneinandergereiht werden*
+- – Vergleiche anstellen können*
+Schreiben
+- – unkomplizierte, zusammenhängende Texte zu vertrauten Themen verfassen können, wobei einzelne kürzere Teile in linearer Abfolge verbunden werden; Sachinformationen weitergeben sowie Gründe für Handlungen angeben können*
+- – detailliert über Erfahrungen, Gefühle und Ereignisse berichten können*
 
 ## Anl. 2/sp
 <!-- {"label":"Anl. 2/sp","id":"NOR40082249","since":"2006-08-26","amended_by":"BGBl. II Nr. 321/2006"} -->
@@ -8958,7 +10658,7 @@ Wie Anlage A/sp.
 Wie Anlage A/sp.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40082259","since":"2006-09-01","amended_by":"BGBl. II Nr. 321/2006"} -->
+<!-- {"label":"Anl. 3","id":"NOR40186570","since":"2017-09-01","amended_by":"BGBl. II Nr. 219/2016"} -->
 
 **Anlage C**
 **LEHRPLAN DES AUFBAUGYMNASIUMS UND DES AUFBAUREALGYMNASIUMS**
@@ -9062,12 +10762,12 @@ zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen u
 | Physik | – | – | 2 | 2 | 2 | 6 | (III) |
 | Psychologie und Philosophie | – | – | 2 | 2 | 4 | III |
 | Informatik | 2 | – | – | – | 2 | II |
-| Musikerziehung | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40082259/image001.png | 3 | /Dokumente/Bundesnormen/NOR40082259/image001.png | (+2) | (IVa) |
+| Musikerziehung | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40186570/image001.png | 3 | /Dokumente/Bundesnormen/NOR40186570/image001.png | (+2) | (IVa) |
 | 2 3) | 2 3) | +4 |
 | Bildnerische Erziehung | (2) | 2 | 1 | 3 | (+2) | (IVa) |
 | Bewegung und Sport | (2) | 3 | 2 | 2 | 2 | 9 (+2) | (IVa) |
 | Summe der Pflichtgegenstände | (31) | 30 | 30 | 32 | 33 | 125 (+31) |
-| /Dokumente/Bundesnormen/NOR40082259/image002.png |
+| /Dokumente/Bundesnormen/NOR40186570/image002.png |
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 | Gesamtwochenstundenzahl aa) + bb) | 131 (+31) |
 **Aufbaurealgymnasium**
@@ -9086,12 +10786,12 @@ zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen u
 | Darstellende Geometrie **) | – | – | – | 2/– | 2/– | 4/– | (II) |
 | Psychologie und Philosophie | – | – | – | 2 | 2 | 4 | III |
 | Informatik | 2 | – | – | – | 2 | II |
-| Musikerziehung | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40082259/image001.png | 3 | /Dokumente/Bundesnormen/NOR40082259/image001.png | (+2) | (IVa) |
+| Musikerziehung | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40186570/image001.png | 3 | /Dokumente/Bundesnormen/NOR40186570/image001.png | (+2) | (IVa) |
 | 2 3) | 2 3) | +4 |
 | Bildnerische Erziehung | (2) | 2 | 1 | 3 | (+2) | (IVa) |
 | Bewegung und Sport | (2) | 3 | 2 | 2 | 2 | 9 (+2) | (IVa) |
 | Summe der Pflichtgegenstände | (31) | 32 | 28 | 31 | 32 | 123 (+31) |
-| /Dokumente/Bundesnormen/NOR40082259/image002.png |
+| /Dokumente/Bundesnormen/NOR40186570/image002.png |
 | bb) Wahlpflichtgegenstände | 8 | 8 |
 | Gesamtwochenstundenzahl aa) + bb) | 131 (+31) |
 ______________________
@@ -9122,10 +10822,207 @@ Der Unterricht aus Englisch bringt für manche (ältere) Schüler die erste Bege
 Je 2 Wochenstunden sind planmäßigen Übungen zu widmen.
 **5. bis 8. Klasse**
 **GRIECHISCH**
-Wie Anlage A für das Gymnasium mit folgender Ergänzung: Die Stundensumme in der Oberstufe ist gleich wie in Anlage A, der Unterricht beginnt jedoch erst in der 6. Klasse. Der Lehrstoff ist daher unter Berücksichtigung der allgemeinen Zielstellungen des Gegenstandes in der Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die didaktischen Grundsätze auf drei Schuljahre zu verteilen. Die Lehrerinnen und Lehrer haben dies bei der Planung des Unterrichtes durch die jeweilige zeitliche Gewichtung und konkrete Umsetzung der Vorgaben zu berücksichtigen.
-**LEBENDE FREMDSPRACHE (ZWEITE)**
+**Bildungs- und Lehraufgabe (6. bis 8. Klasse):**
+Der Griechischunterricht
+- – eröffnet durch intensive, exemplarische und diachrone Auseinandersetzung mit sprachlichen Phänomenen und Textinhalten vielfältige Zugangsmöglichkeiten zu zentralen Bereichen von Wissenschaft, Politik und Kultur
+- – verhilft den Schülerinnen und Schülern zu denkerischer Tiefe und Orientierung in einer immer komplexeren und schnelllebigen Welt und sensibilisiert und befähigt zur Teilnahme am intellektuellen Dialog
+- – ermöglicht authentische Begegnungen mit Texten, die Europas Kultur geprägt haben und sie bis heute bestimmen
+- – bietet einen Einblick in die Grundlagen und Entwicklung der europäischen Literatur- und Kunstgeschichte
+- – befähigt die Schülerinnen und Schüler, archetypische Mythen und Paradigmen kennen zu lernen, sie zu rezipieren und in kritischer Auseinandersetzung mit ihnen Eigenständigkeit zu gewinnen
+- – vermittelt Einsicht in wissenschaftliche Fachsprachen, in die Bildungsprinzipien wissenschaftlicher Fachterminologien sowie in den europäischen Kulturwortschatz
+- – macht eine kontinuierliche Sprachentwicklung von fast drei Jahrtausenden nachvollziehbar und öffnet den Zugang zur byzantinischen Geisteswelt, die den osteuropäischen und vorderasiatischen Raum nachhaltig beeinflusst hat.
+**Beitrag zu den Aufgabenbereichen der Schule**
+Griechisch führt durch die Auseinandersetzung mit modellhaften Textsequenzen zur Fähigkeit, in lebenslangen Lernprozessen Wertbegriffe und gesellschaftlich-politische Konventionen zu analysieren.
+Durch die intensive Beschäftigung mit Sprache, Literatur und Kunst wird Sach-, Selbst- und Sozialkompetenz im Sinne einer umfassenden Bildung gefördert.
+**Beiträge zu den Bildungsbereichen**
+Sprache und Kommunikation
+Erfassen von komplexen Sprachstrukturen und Ausdrucksmöglichkeiten; kritische Auseinandersetzung mit Textinhalten; das dialogische Prinzip als Mittel der Kommunikation
+Mensch und Gesellschaft
+Einsicht in die Genese von gesellschaftlichen und politischen Ordnungssystemen und deren Bedeutung für das Individuum; Befähigung zur kritischen Auseinandersetzung mit Werten und Normen der Gesellschaft in ihrer Zeitgebundenheit
+Natur und Technik
+Förderung des analytischen und systemhaften Denkens; Schaffung eines Fundus der Fachterminologie; Sensibilisierung für naturwissenschaftliche Problemstellungen
+Kreativität und Gestaltung
+Erweiterung der sprachlichen Kreativität des Einzelnen; Anregung zum kreativ-produktiven Umgang mit verschiedenen künstlerischen Ausdrucksformen
+Gesundheit und Bewegung
+Bewusstmachen der politisch-gesellschaftlich-religiösen Bedeutung von Sport und des agonalen Gedankens in der Antike und ihrer Wirkung bis in die Gegenwart
+Die grundlegenden Kompetenzen des Fachs Latein manifestieren sich im Übersetzen von lateinischen Originaltexten und im Lösen von Arbeitsaufgaben.
+**Didaktische Grundsätze (6. bis 8. Klasse):**
+Die grundlegenden Kompetenzen des Unterrichtsgegenstandes Griechisch manifestieren sich im Übersetzen von griechischen Originaltexten und im Lösen von Arbeitsaufgaben.
+Unterrichten in Modulen
+Der Lektüreunterricht setzt sich aus thematisch orientierten Einheiten (Modulen) zusammen. Diese sind Unterrichtssequenzen unterschiedlicher Länge, die auf der Lektüre von Originaltexten unterschiedlicher Gattung und unterschiedlicher Autoren basieren. Bei der Auswahl der Texte ist eine breite Streuung von der Antike bis in die Neuzeit anzustreben. Im Interesse der Geschlossenheit des Moduls sind Texte auch kursorisch oder in Übersetzung zu bearbeiten. Ergänzend zur Übersetzungsarbeit sind Sekundärliteratur, nichtliterarische Quellen, Beispiele aus der Rezeptions- und Wirkungsgeschichte etc. anzuwenden. Für jedes Modul sind ein dem Bedarf entsprechendes Vokabular zu erarbeiten und für die Lektüre relevante grammatikalische Phänomene zu festigen.
+Alle Module sind zu behandeln. Ihre Reihenfolge ist innerhalb eines Semesters frei wählbar. Eine abschließende Zusammenfassung der für das Modul (die Einheit) relevanten erarbeiteten Inhalte ist erforderlich. Vernetzungen mit anderen Unterrichtsfächern über sprachliche und inhaltliche Phänomene sind anzustreben.
+Leitlinien zur Unterrichtsgestaltung
+Zur Steigerung der Motivation sind unterschiedliche Lehr- und Lernformen anzuwenden. Als Propädeutik für wissenschaftliches Arbeiten, Studium und lebensbegleitendes Lernen sollen die Schülerinnen und Schüler dazu befähigt werden, sich selbstständig Informationen zu beschaffen und eigenständig und projektorientiert zu arbeiten.
+Die Auswahl und der Schwierigkeitsgrad der Texte haben sich an Alter und Wissensstand der Schülerinnen und Schüler zu orientieren.
+Auf Grund des breiten Themenspektrums der klassischen Texte bieten sich vielfältige Anknüpfungspunkte zu fächerverbindendem und fächerübergreifendem Arbeiten. Einen Schwerpunkt hat dabei die kontrastive und komparatistische Sprachbetrachtung zu bilden.
+Die Schülerinnen und Schüler sind möglichst früh zu einer effizienten Benutzung des Wörterbuchs anzuleiten.
+Schülerinnen und Schüler sind dazu anzuhalten, bei der Präsentation modulimmanenter Inhalte auf eine entsprechende rhetorische Ausgestaltung und die Anwendung adäquater Techniken zu achten.
+Die Ergänzung des Unterrichts durch Exkursionen, Lehrausgänge und Studienreisen ist anzustreben.
+Schriftliche Leistungsfeststellungen
+Der Zeitrahmen für Schularbeiten ist dem Abschnitt „Leistungsfeststellung“ des Dritten Teiles der Anlage A zu entnehmen. Die Verwendung von Wörterbüchern ist bei Schularbeiten ab der Lektürephase zu gestatten.
+Um festzustellen, ob die Schülerinnen und Schüler über die erforderlichen Kompetenzen verfügen, müssen Schwierigkeitsgrad und Umfang der zu übersetzenden bzw. zu bearbeitenden Texte in Korrelation zu der zur Verfügung stehenden Arbeitszeit gesetzt werden.
+**Bildungs- und Lehraufgabe, Lehrstoff:**
+**Kompetenzmodell**
+Die beiden für den Unterrichtsgegenstand Griechisch relevanten Kompetenzbereiche setzen sich zusammen aus Übersetzungskompetenzen und Interpretationskompetenzen.
+Es ist darauf zu achten, dass die Schülerinnen und Schüler diese Kompetenzen entwickeln und parallel zur zunehmenden Komplexität der Texte ausbauen.
+Übersetzungskompetenzen
+- – den Grundwortschatz themenspezifisch erweitern und vertiefen
+- – zunehmende Sicherheit bei der effizienten Benutzung des Wörterbuchs gewinnen
+- – Kenntnisse der Morphologie und Syntax festigen
+- – den Ausgangstext semantisch richtig in die Zielsprache übertragen
+- – bei der Formulierung der Übersetzung die Normen der Zielsprache, vor allem in den Bereichen Wortstellung, Textkohärenz und Idiomatik einhalten
+Interpretationskompetenzen
+- – Wortebene: Sammeln und Auflisten
+- – Satzebene: Gliedern und Strukturieren
+- – mit zunehmender Kompetenz auf der Textebene: Zusammenfassen und Paraphrasieren, Gegenüberstellen und Vergleichen, Belegen und Nachweisen, Kommentieren und Stellung nehmen, Kreatives Auseinandersetzen und Gestalten
+**6. Klasse**
+**3. Semester – Kompetenzmodul 3**
+- – Vertrautheit gewinnen mit der griechischen Schrift und den Grundzügen der attischen Morphologie, Kasuslehre und Syntax
+- – einen Basiswortschatz aufbauen unter Berücksichtigung von Lehn- und Fremdwörtern durch unterschiedliche Lerntechniken und Sprachvergleich
+- – die Kenntnisse der attischen Morphologie (Verb: Verba auf –ω, verba contracta, unregelmäßige Stammformen häufiger Verba, alle Formen außer Plusquamperfekt, Futur II und Dual; Nomen: Deklination der Substantiva und Adjektiva und häufiger Pronomina; Adverbia, Steigerung), Kasuslehre und Syntax (einfache Satzgefüge und satzwertige Konstruktionen, Verwendung des Konjunktivs und Optativs in Haupt- und einfachen Gliedsätzen) sowie des Basiswortschatzes unter Berücksichtigung von Lehn- und Fremdwörtern erwerben
+- – Einblick gewinnen in Aspekte der Wortbildungslehre (Präfixe, Suffixe etc.)
+**4. Semester – Kompetenzmodul 4**
+- – Kenntnisse der griechischen Morphologie (wichtige unregelmäßige Verba, Verba auf –μι) und Syntax (komplexere Satzstrukturen) erweitern und vertiefen
+- – den Basiswortschatz ausbauen und festigen und den Umgang mit dem Wörterbuch erlernen
+- – sich auseinandersetzen mit der antiken Kultur und ihrem Fortwirken bis in die Gegenwart
+- – Einblick gewinnen in die antike griechische Kultur und ihr Fortwirken bis in die Gegenwart
+- – ab dem Beginn der Lektürephase die Kenntnisse der Morphologie und Syntax nach den Erfordernissen der Textsorte vertiefen und erweitern
+- – die effiziente Benutzung des Wörterbuchs trainieren
+Das Neue Testament als Basistext Europas
+- – einen Überblick über den Aufbau und die verschiedenen Textsorten der biblischen Schriften gewinnen und dabei das Bibelgriechische in Grundzügen als einen entscheidenden Schritt hin zum Neugriechischen kennen lernen
+**7. Klasse**
+**5. Semester – Kompetenzmodul 5**
+Sokrates als Typ und Archetyp des Philosophierens
+- – die Gestalt des Sokrates und seine konsequente philosophische Haltung kennen lernen
+- – sich mit Methoden und Inhalten seines Denkens auseinandersetzen und einen ersten Einblick in die prägende Wirkung seiner Denkstrategien gewinnen
+Spott und Satire als Phänomene einer kritischen Gesellschaft
+- – Verständnis dafür entwickeln, wie und warum traditionelle Götter- und Wertvorstellungen unter dem Einfluss philosophischer und gesellschaftlicher Entwicklungen kritisch hinterfragt und ins Lächerliche gezogen worden sind
+**6. Semester – Kompetenzmodul 6**
+Das griechische Denken als Fundament der Wissenschaften
+- – das Denken der jonischen Naturphilosophen und ihre Modelle der Welterklärung als Ausgangspunkt westlicher Philosophie und Naturwissenschaft kennen lernen
+- – sich exemplarisch mit grundsätzlichen philosophischen Fragen auseinandersetzen
+- – fachsprachliche Termini aus Bereichen wie Medizin, Mathematik, Naturwissenschaften mit Hilfe des bisher erworbenen Wortschatzes und der Wortbildungslehre erschließen
+- – anhand der Lektüre von Sachtexten wichtige wissenschaftliche Erkenntnisse der griechischen Antike nachvollziehen und Griechisch als eine prägende Sprache der Naturwissenschaften kennen lernen
+Das griechische Epos als Prototyp europäischer Literatur
+- – anhand der Lektüre vertraut werden mit den spezifischen Merkmalen der homerischen Kunstsprache, der Metrik, dem historischen Hintergrund der kretisch-mykenischen Kultur und der Tradition des epischen Gesangs
+- – einen Überblick über den Aufbau der homerischen Epen gewinnen und Verständnis für die enorme Bedeutung des Mythos im Hinblick auf die Ausbildung der griechischen Identität sowie seine Wirkung auf Literatur und Geistesgeschichte entwickeln
+**8. Klasse – Kompetenzmodul 7**
+**7. Semester**
+Das griechische Drama als Ursprung des europäischen Theaters
+- – Bewusstsein für die religiösen Wurzeln der griechischen Komödie und Tragödie entwickeln
+- – Kenntnisse über Form und Aufbau des griechischen Dramas, die gesellschaftlichen und organisatorischen Rahmenbedingungen von Theateraufführungen und über griechische Theaterbauten aneignen
+- – durch die Lektüre und durch die Begegnung mit den Werken der großen Dramatiker Zugang zu bestimmenden Motiven und Stoffen der Weltliteratur finden
+Die griechische Historiographie als Grundlage europäischen Geschichtsdenkens
+- – die Vorstufen und Voraussetzungen der Geschichtsschreibung und deren bedeutendste Vertreter kennen lernen
+- – sich anhand ausgewählter Passagen mit unterschiedlichen Geschichtsauffassungen und mit der Problematik objektiver Darstellung auseinander setzen
+**8. Semester**
+Die griechische Lyrik als Impuls für die Darstellung subjektiven Empfindens
+- – zu verschiedenen Formen griechischer Lyrik Zugang finden, deren Wirkung auf spätere Literaturen kennen lernen und sich mit einzelnen Gedichten kreativ auseinander setzen
+**LEBENDE FREMDSPRACHE (Zweite)**
 **(Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch, Slowakisch, Polnisch)**
-Wie Anlage A für das Gymnasium mit folgender Ergänzung: Die Stundensumme in der Oberstufe ist gleich wie in Anlage A, der Unterricht beginnt jedoch erst in der 6. Klasse. Der Lehrstoff ist daher unter Berücksichtigung der allgemeinen Zielstellungen des Gegenstandes in der Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die didaktischen Grundsätze auf drei Schuljahre zu verteilen. Die Lehrerinnen und Lehrer haben dies bei der Planung des Unterrichtes durch die jeweilige zeitliche Gewichtung und konkrete Umsetzung der Vorgaben zu berücksichtigen.
+**Didaktische Grundsätze (6. bis 8. Klasse):**
+Wie Lehrplan des Pflichtgegenstandes Lebende Fremdsprache (Erste, Zweite).
+**Bildungs- und Lehraufgabe, Lehrstoff:**
+Wie Lehrplan des Pflichtgegenstandes mit der Maßgabe, dass für die einzelnen Lernsemester die untenstehenden Teilkompetenzen gelten.
+**Zweite lebende Fremdsprache**
+Bei mit * gekennzeichneten Teilkompetenzen ist die Bandbreite an im Unterricht behandelten Themen, kommunikativen Situationen und Sprachstrukturen größer und umfangreicher als im vorhergehenden Kompetenzmodul.
+6. Klasse
+3. Semester – Kompetenzmodul 3
+Hören
+- – vertraute Wörter und ganz einfache Sätze, die sich auf die eigene Person, die Familie oder auf konkrete Dinge beziehen, verstehen können, vorausgesetzt, es wird sehr langsam und deutlich gesprochen
+Lesen
+- – kurze, einfache Texte mit einem sehr frequenten Wortschatz und einem gewissen Anteil international bekannter Wörter lesen und verstehen können
+- – Sätze und häufig gebrauchte Ausdrücke, die mit Bereichen von ganz unmittelbarer Bedeutung zusammenhängen, verstehen können (zB Informationen zur Person und zur Familie, Einkaufen, Arbeit, nähere Umgebung)
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – einfache Fragen an und zu Personen stellen und beantworten können, sofern es sich um unmittelbar notwendige Dinge und um sehr vertraute Themen handelt
+- – in kurzen, eingeübten Sätzen sich selbst, seine Familie und Freunde beschreiben und sagen können, wo er/sie wohnt
+Schreiben
+- – kurze, einfache Mitteilungen schreiben können (zB Feriengrüße)
+- – einfache, isolierte Wendungen und Sätze schreiben können
+4. Semester – Kompetenzmodul 4
+Hören
+- – vertraute Wörter und ganz einfache Sätze, die sich auf die eigene Person, die Familie oder auf konkrete Dinge beziehen, verstehen können, vorausgesetzt, es wird langsam und deutlich gesprochen
+- – kurze, ganz einfache Anweisungen und Erklärungen (zB Wegbeschreibungen) verstehen und ihnen folgen können
+Lesen
+- – kurze, einfache Texte mit einem frequenten Wortschatz und einem gewissen Anteil international bekannter Wörter lesen und verstehen können
+- – Sätze und häufig gebrauchte Ausdrücke, die mit Bereichen von ganz unmittelbarer Bedeutung zusammenhängen, verstehen können (zB Informationen zur Person und zur Familie, Einkaufen, Arbeit, nähere Umgebung)*
+- – in einfachen kurzen Texten konkrete, vorhersehbare Informationen auffinden können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – sich auf einfache Art verständigen können, wenn die Gesprächspartner bereit sind, etwas langsamer zu wiederholen oder anders zu sagen, und wenn sie gegebenenfalls beim Formulieren helfen
+- – einfache Fragen stellen und beantworten können, sofern es sich um unmittelbar notwendige Dinge und um sehr vertraute Themen handelt
+- – einfache Wendungen und Sätze gebrauchen können, um Leute, die man kennt, zu beschreiben und um zu beschreiben, wo man wohnt
+Schreiben
+- – einfache Wendungen und Sätze über sich selbst und andere (auch fiktive) Menschen schreiben können
+- – eine Reihe einfacher memorierter Wendungen und Sätze über alltägliche Aspekte (zB über die eigene Familie, die Lebensumstände) schreiben können
+7. Klasse
+5. Semester – Kompetenzmodul 5
+Hören
+- – die wesentliche Information sowie zentrale Wendungen und Wörter verstehen können, wenn es um Dinge von ganz unmittelbarer Bedeutung geht (zB grundlegende Informationen zu Person, Familie, Einkaufen, Arbeit, nähere Umgebung), sofern deutlich und langsam gesprochen wird
+Lesen
+- – kurze, einfache Texte zu vertrauten, konkreten Themen verstehen können, in denen gängige Alltagssprache verwendet wird
+- – aus einfacheren schriftlichen Materialien, in denen Ereignisse beschrieben werden, spezifische Informationen herausfinden können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – sich in einfachen, routinemäßigen Situationen verständigen können, in denen es um einen unkomplizierten und direkten Austausch von Informationen über vertraute Themen im Zusammenhang mit Fragen des Alltags, Schule und Freizeit geht
+- – einfache Beschreibungen von Menschen, Alltagsroutinen, Vorlieben oder Abneigungen usw. geben können, und zwar in kurzen, einfachen auch memorierten Wendungen und Sätzen
+- – gegenwärtige und vergangene Aktivitäten beschreiben können
+Schreiben
+- – eine Reihe einfacher memorierter Wendungen und Sätze über alltägliche Aspekte (zB über die eigene Familie, die Lebensumstände) schreiben und mit Konnektoren wie und, aber oder weil verbinden können
+- – ganz einfache persönliche Briefe und elektronische Mitteilungen (zB E-Mails, Blogs), die sich auf unmittelbare Bedürfnisse beziehen, schreiben können; sich darin für etwas bedanken oder sich entschuldigen sowie auch über gegenwärtige und vergangene Aktivitäten schreiben können
+6. Semester – Kompetenzmodul 6
+Hören
+- – genug verstehen können, um Bedürfnisse konkreter Art befriedigen zu können, sofern deutlich und langsam gesprochen wird
+- – bei Gesprächen zwischen Muttersprachlern im Allgemeinen das Thema erkennen können, wenn langsam und deutlich gesprochen wird
+- – das Wesentliche von kurzen, klaren und einfachen Durchsagen und Mitteilungen verstehen können
+Lesen
+- – kurze, einfache Texte zu vertrauten, konkreten Themen verstehen können, in denen gängige Alltagssprache verwendet wird*
+- – aus einfacheren schriftlichen Materialien, in denen Ereignisse beschrieben werden, spezifische Informationen herausfinden können*
+- – Beschreibungen von Ereignissen, Gefühlen und Wünschen verstehen können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – kurz und einfach über ein Ereignis, gegenwärtige oder vergangene Aktivitäten oder Tätigkeiten berichten und sich darüber austauschen können
+- – Pläne und Vereinbarungen sowie Gewohnheiten und Alltagsbeschäftigungen beschreiben und sich darüber austauschen können
+- – Vorschläge unterschiedlicher Art machen und entsprechend darauf reagieren können
+- – zu einem vertrauten Thema kurz Gründe und Erläuterungen zu Meinungen, Plänen und Handlungen geben können
+Schreiben
+- – kurze unkomplizierte, zusammenhängende Texte über alltägliche Aspekte des eigenen Umfelds schreiben können
+- – eine kurze, einfache Beschreibung von Ereignissen, vergangenen Handlungen und persönlichen Erfahrungen verfassen können
+8. Klasse – Kompetenzmodul 7
+7. Semester
+Hören
+- – Hauptpunkte und wesentliche Informationen verstehen können, auch in Radiosendungen und Filmen, wenn relativ langsam und in deutlich artikulierter Standardsprache über vertraute Themen gesprochen wird, denen man normalerweise in der Ausbildung oder der Freizeit begegnet
+- – kurze Erzählungen verstehen können
+Lesen
+- – konkrete, unkomplizierte Texte, auch Zeitungsartikel und einfache literarische Texte über vertraute Themen mit befriedigendem Verständnis lesen, die wesentlichen Punkte erfassen und wichtige Informationen auffinden können
+- – in klar geschriebenen argumentativen Texten die wesentlichen Schlussfolgerungen erkennen können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – kurz und einfach über ein Ereignis, gegenwärtige oder vergangene Aktivitäten oder Tätigkeiten berichten und sich darüber austauschen können*
+- – Pläne und Vereinbarungen sowie Gewohnheiten und Alltagsbeschäftigungen beschreiben und sich darüber austauschen können*
+- – Vorschläge unterschiedlicher Art machen und entsprechend darauf reagieren können*
+- – zu einem vertrauten Thema kurz Gründe und Erläuterungen zu Meinungen, Plänen und Handlungen geben können*
+- – Vergleiche anstellen können
+Schreiben
+- – unkomplizierte, zusammenhängende Texte zu vertrauten Themen verfassen können, wobei einzelne kürzere Teile in linearer Abfolge verbunden werden; Sachinformationen weitergeben sowie Gründe für Handlungen angeben können
+- – über Erfahrungen, Gefühle und Ereignisse berichten können
+8. Semester
+Hören
+- – Hauptpunkte und wesentliche Informationen verstehen können, wenn relativ langsam und in deutlich artikulierter Standardsprache über vertraute Themen gesprochen wird, denen man normalerweise in der Ausbildung oder der Freizeit begegnet*
+- – kurze Erzählungen verstehen können*
+Lesen
+- – konkrete, unkomplizierte Texte, auch Zeitungsartikel und einfache literarische Texte über vertraute Themen mit befriedigendem Verständnis lesen, die wesentlichen Punkte erfassen und wichtige Informationen auffinden können*
+- – in klar geschriebenen argumentativen Texten die wesentlichen Schlussfolgerungen erkennen können*
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – ohne Vorbereitung an Gesprächen über vertraute Themen teilnehmen und Informationen austauschen können
+- – die eigene Meinung und Gefühle sowie Träume, Hoffnungen und Ziele ausdrücken und darauf reagieren können
+- – relativ flüssig eine unkomplizierte zusammenhängende Beschreibung zu vertrauten Themen geben können, wobei einzelne Punkte linear aneinandergereiht werden
+- – Vergleiche anstellen können*
+Schreiben
+- – unkomplizierte, zusammenhängende Texte zu vertrauten Themen verfassen können, wobei einzelne kürzere Teile in linearer Abfolge verbunden werden; Sachinformationen weitergeben sowie Gründe für Handlungen angeben können*
+- – über Erfahrungen, Gefühle und Ereignisse berichten können*
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40110418","since":"2009-09-01","amended_by":"BGBl. II Nr. 273/2009"} -->
