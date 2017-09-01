@@ -85,7 +85,7 @@ handelt.
 (7) Dieses Bundesgesetz ist auf schulpflichtige außerordentliche Schüler sinngemäß, auf die übrigen außerordentlichen Schüler nur insoweit anzuwenden, als dies darin ausdrücklich bestimmt ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40074686","since":"2006-01-01","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 5","id":"NOR40196936","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Aufnahmsverfahren**
 § 5. (1) Für die Aufnahme in die 1. Stufe der einzelnen Schularten (ausgenommen der Volks- und Sonderschule sowie der Berufsschule) hat der zuständige Bundesminister durch Verordnung die näheren Bestimmungen über das Aufnahmsverfahren festzulegen. Für die Aufnahme in Schulen, für die kein Schulsprengel besteht, sind in der Verordnung für alle Aufnahmsbewerber in gleicher Weise geltende Reihungskriterien festzulegen, wobei jedenfalls auf die bisherigen Leistungen, auf die Wohnortnähe sowie auf einen allfälligen Besuch der Schule durch Geschwister Bedacht zu nehmen ist. In der Verordnung ist weiters an Schulen, für die kein Schulsprengel besteht, der Schulgemeinschaftsausschuss zu ermächtigen, im Hinblick auf die Aufgabe der betreffenden Schulart (Form, Fachrichtung) nähere Bestimmungen über die Reihung festzulegen, wobei hinsichtlich der Eignung der Aufnahmsbewerber auch auf eine allfällige schulautonome Profilbildung und auf allenfalls bestehende Schulkooperationen Bedacht zu nehmen ist (schulautonome Reihungskriterien). Die Fristen für die Anmeldung sind so festzulegen, dass das Aufnahmsverfahren, sofern nicht zwingende Gründe (zB die Ablegung von Prüfungen) entgegenstehen, zu Beginn der Hauptferien beendet ist.
@@ -125,7 +125,7 @@ handelt.
 (5) Unbeschadet des Abs. 4 ist der Aufnahmsbewerber zur nochmaligen Ablegung der Aufnahms- oder Eignungsprüfung in den beiden Schuljahren berechtigt, die jenem, für das die Prüfung abgelegt wurde, folgen; macht der Aufnahmsbewerber von diesem Recht Gebrauch, so ist dem Aufnahmsverfahren jeweils das bessere Prüfungsergebnis zugrunde zu legen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40185120","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 9","id":"NOR40196939","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **4. ABSCHNITT**
 **UNTERRICHTSORDNUNG**
@@ -138,14 +138,14 @@ handelt.
 (5) Bei Bildung von Schülergruppen und an ganztägigen Schulformen bei der Bildung von Gruppen im Betreuungsteil hat der Schulleiter die in Betracht kommenden Schüler in die einzelnen Gruppen einzuteilen (Gruppenbildung). Ferner hat der Schulleiter den einzelnen Schülergruppen unter sinngemäßer Anwendung der Abs. 2 und 3 die erforderlichen Lehrer, den einzelnen Gruppen im Betreuungsteil ganztägiger Schulformen die für die Lernzeiten und die Freizeit gemäß § 8 lit. j des Schulorganisationsgesetzes vorgesehenen Personen zuzuweisen. Die Zuweisung der Lehrer, Erzieher und Freizeitpädagogen an die einzelnen Gruppen ist der zuständigen Schulbehörde schriftlich zur Kenntnis zu bringen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40150774","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 10","id":"NOR40196940","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Stundenplan**
 § 10. (1) Der Schulleiter hat für jede Klasse innerhalb der ersten beiden Tage des Schuljahres, an Berufsschulen innerhalb der ersten beiden Schultage einer Klasse, einen Plan über die für die Unterrichtsarbeit zweckmäßige Aufteilung der lehrplanmäßig vorgesehenen Unterrichtsgegenstände auf die einzelnen Unterrichtsstunden (Stundenplan) in geeigneter Weise kundzumachen. Der Stundenplan und jede nicht nur vorübergehende Änderung desselben sind der zuständigen Schulbehörde schriftlich zur Kenntnis zu bringen.
 (2) Der Schulleiter hat, wenn dies aus didaktischen oder anderen wichtigen Gründen (zB bei Verhinderung eines Lehrers) erforderlich ist, vorübergehende Änderungen des Stundenplanes anzuordnen (Stundentausch, Fachsupplierung, Supplierung, Entfall von Unterrichtsstunden). Die Schüler sind von jeder Änderung des Stundenplanes rechtzeitig in Kenntnis zu setzen. Wenn der Entfall von Unterrichtsstunden vom Schulleiter angeordnet werden muß, hat er für die Beaufsichtigung der Schüler bis zum stundenplanmäßig vorgesehenen Unterrichtsende zu sorgen, soweit eine Gefährdung der Schüler durch ein vorzeitiges Unterrichtsende zu befürchten ist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40111512","since":"2009-09-01","amended_by":"BGBl. I Nr. 112/2009"} -->
+<!-- {"label":"§ 11","id":"NOR40136223","since":"2017-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **Pflichtgegenstände und verbindliche Übungen**
 § 11. (1) Soweit alternative Pflichtgegenstände vorgesehen sind, haben die Schüler zwischen diesen zu wählen. Die Wahl hat anlässlich der Aufnahme in die Schule oder innerhalb einer vom Schulleiter zu Beginn des 2. Semesters der vorangehenden Schulstufe vorzusehenden Frist von mindestens drei Tagen und längstens einer Woche zu erfolgen. Erfolgt innerhalb dieser Fristen keine Wahl, so hat der Schulleiter dem Schüler nach dessen Anhörung einen der alternativen Pflichtgegenstände zuzuweisen. Die Wahl bzw. die Zuweisung gilt für alle Schulstufen, in welchen der Pflichtgegenstand lehrplanmäßig geführt wird. An der Polytechnischen Schule ist die Frist für die Wahl alternativer Pflichtgegenstände innerhalb der ersten zehn Wochen des Unterrichtsjahres festzulegen und kann der Wahl eine Orientierungsphase von längstens acht Wochen vorgelagert werden.
@@ -156,6 +156,10 @@ handelt.
 (5) Wenn ein Schüler von einer Schule in eine andere Schule übertritt, an der jedoch der bisher besuchte alternative Pflichtgegenstand (Abs. 1 und 2) bzw. die bisher besuchte Fremdsprache (Abs. 4) nicht geführt wird, kann er den alternativen Pflichtgegenstand bzw. die Fremdsprache in der Form weiterführen, daß er gegebenenfalls den entsprechenden Freigegenstand besucht oder Externistenprüfungen (§ 42) über die folgenden Schulstufen ablegt. Andernfalls hat der Schüler den bisher besuchten alternativen Pflichtgegenstand bzw. die bisher besuchte Fremdsprache zu wechseln. Im Falle des Wechsels des Pflichgegenstandes (Anm.: richtig: Pflichtgegenstandes) bzw. der Fremdsprache hat der Schüler die dem Lehrplan entsprechenden Leistungen der versäumten Schulstufen innerhalb einer angemessenen Frist nachzuweisen, die der Schulleiter mit höchstens einem halben Unterrichtsjahr je versäumter Schulstufe zu bemessen hat.
 (6) Auf Ansuchen des Schülers oder von Amts wegen hat der Schulleiter einen Schüler von der Teilnahme an einzelnen Pflichtgegenständen und verbindlichen Übungen zu befreien, wenn dieser aus gesundheitlichen Gründen daran nicht teilnehmen kann. Der Schulleiter kann im Zweifelsfall hiefür die Vorlage eines ärztlichen Zeugnisses verlangen. Der zuständige Bundesminister hat durch Verordnung nach den Aufgaben der einzelnen Schularten festzulegen, in welchen Pflichtgegenständen eine solche Befreiung ohne oder mit Auflage von Prüfungen und für welche Höchstdauer ohne Verlust der Eigenschaft eines ordentlichen Schülers zulässig ist.
 (6a) Auf Antrag des Schülers hat der Schulleiter einen Schüler von der Teilnahme an einzelnen Pflichtgegenständen und verbindlichen Übungen zu befreien, wenn der Schüler durch Vorlage eines Zeugnisses einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schule oder einer postsekundären Bildungseinrichtung oder eines Externistenprüfungszeugnisses nachweist, dass er das Bildungsziel der betreffenden Unterrichtsveranstaltung bereits höherwertig erlangt hat.
+(6b) Ab der 10. Schulstufe von zumindest dreijährigen mittleren und höheren Schulen hat der Schulleiter einen Schüler auf sein Ansuchen von der Teilnahme an einzelnen Pflichtgegenständen für ein Semester zu befreien, wenn
+- 1. der Schüler in diesem Pflichtgegenstand des betreffenden Semesters eine Semesterprüfung gemäß § 23b erfolgreich abgelegt hat oder
+- 2. diesen Pflichtgegenstand des betreffenden Semesters gemäß § 26b erfolgreich absolviert hat oder
+- 3. er im Fall des Wiederholens der Schulstufe (§ 27) diesen Pflichtgegenstand des betreffenden Semesters vor dem Wiederholen der Schulstufe bereits erfolgreich absolviert hat und die dadurch frei werdende Zeit für andere schulische Angebote genutzt werden kann.
 (7) Beim Übertritt in eine andere Schulart (Schulform, Fachrichtung) hat der Schulleiter einen Schüler auf sein Ansuchen von der Teilnahme an einzelnen Pflichtgegenständen zu befreien, wenn dieser durch Vorlage eines Zeugnisses über den erfolgreichen Abschluß einer Schulstufe nachweist, daß er einen lehrplanmäßig gleichen Pflichtgegenstand bereits mit Erfolg besucht hat. Durch Verordnung des Landesschulrates können für einzelne Schulen oder für den Bereich des betreffenden Bundeslandes auf Grund der Lehrplanvergleiche nähere Bestimmungen für die Entscheidung des Schulleiters erlassen werden. Ferner hat der Schulleiter einen Schüler einer berufsbildenden mittleren oder höheren Schule, der eine Lehrabschlußprüfung erfolgreich abgelegt hat, auf dessen Antrag im praktischen Unterricht vom Unterricht in jenen Werkstätten zu befreien, deren Lehrstoff durch die Ausbildung im Lehrberuf nachgewiesen wird.
 (8) Für Berufsschulen gilt statt Abs. 6 der § 23 des Schulpflichtgesetzes 1985.
 (9) Soweit Lehrpläne Pflichtpraktika oder Praktika außerhalb des schulischen Unterrichtes vorsehen, ist der Schüler verpflichtet, diese in der vorgeschriebenen Zeit zurückzulegen. Ist dem Schüler die Zurücklegung des Pflichtpraktikums oder Praktikums in der vorgeschriebenen Zeit ohne sein Verschulden nicht möglich, so hat er dieses während der schulfreien Zeit des folgenden Schuljahres zurückzulegen. Ein Pflichtpraktikum oder Praktikum ist jedenfalls vor Abschluß der lehrplanmäßig letzten Schulstufe zurückzulegen.
@@ -307,7 +311,7 @@ Bei der Entscheidung gemäß lit. a und b ist anzustreben, daß der Schüler die
 (13) Pflichtpraktika und Praktika außerhalb des schulischen Unterrichtes, verbindliche und unverbindliche Übungen sowie therapeutische und funktionelle Übungen sowie Kurse im Zusammenhang mit der Feststellung des sonderpädagogischen Förderbedarfes (§ 8 Abs. 2 und 3 des Schulpflichtgesetzes 1985) sind nicht zu beurteilen.
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR40185165","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 18a","id":"NOR40196945","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Leistungsbeurteilung bzw. -information bis einschließlich der 3. Schulstufe**
 § 18a. (1) An Volks- und Sonderschulen hat das Schulforum hinsichtlich einzelner oder aller Klassen oder Klassenzüge bis einschließlich der 3. Schulstufe festzulegen, ob an Stelle der Beurteilung der Leistungen gemäß den Bestimmungen der §§ 18, 19 und 20 eine Information der Erziehungsberechtigten über die Lern- und Entwicklungssituation der Schülerinnen und Schüler nach Maßgabe der nachstehenden Absätze zu erfolgen hat. Diese Festlegung ist innerhalb der ersten neun Wochen des Schuljahres zu treffen. Falls eine Entscheidung des Schulforums nicht herbeigeführt werden kann, geht die Zuständigkeit auf den Schulleiter oder die Schulleiterin über. Sofern nicht eine Information über die Lern- und Entwicklungssituation der Schülerinnen und Schüler an die Stelle der Beurteilung der Leistungen tritt, sind die für die 4. und für die folgenden Schulstufen geltenden Bestimmungen über die Beurteilung, die Schulnachricht, das Jahreszeugnis und die Schulbesuchsbestätigung anzuwenden.
@@ -319,7 +323,7 @@ Bei der Entscheidung gemäß lit. a und b ist anzustreben, daß der Schüler die
 (7) Das zuständige Regierungsmitglied hat durch Verordnung die näheren Bestimmungen über Form, Inhalt und Durchführung der Bewertungsgespräche sowie über die Gestaltung der Semester- und Jahresinformationen zu erlassen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40185173","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 19","id":"NOR40196946","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Information der Erziehungsberechtigten von Schülerinnen und Schülern ab der 4. Schulstufe sowie der Lehrberechtigten**
 § 19. (1) Die Erziehungsberechtigten von Schülern ab der 4. Schulstufe sind von der Beurteilung der Leistungen des Schülers durch Schulnachrichten im Sinne der folgenden Bestimmungen in Kenntnis zu setzen. Darüber hinaus ist den Erziehungsberechtigten dieser Schüler an allgemeinbildenden Pflichtschulen durch zwei Sprechtage im Unterrichtsjahr, an allen anderen Schularten – ausgenommen an Berufsschulen – durch die wöchentliche Sprechstunde des einzelnen Lehrers sowie bei Bedarf durch Sprechtage Gelegenheit zu Einzelaussprachen zu geben. An allgemeinbildenden Pflichtschulen haben die Lehrer den Erziehungsberechtigten, an Berufsschulen den Erziehungsberechtigten und den Lehrberechtigten auf deren Verlangen zu Einzelaussprachen zur Verfügung zu stehen.
@@ -337,8 +341,16 @@ Bei der Entscheidung gemäß lit. a und b ist anzustreben, daß der Schüler die
 (8) In der 4. Schulstufe (ausgenommen an Sonderschulen mit eigenem Lehrplan) und in der 8. Schulstufe, in der Neuen Mittelschule auch bereits in der 7. Schulstufe, sind die Erziehungsberechtigten gegen Ende des ersten Semesters oder am Beginn des zweiten Semesters des Unterrichtsjahres über den nach den Interessen und Leistungen des Schülers empfehlenswerten weiteren Bildungsweg mündlich zu informieren. Die Erziehungsberechtigten sind von der Informationsmöglichkeit nachweislich in Kenntnis zu setzen. Sofern eine mündliche Information nicht möglich ist und eine Information dennoch geboten erscheint, kann diese schriftlich erfolgen. Die Information hat an Schulen mit Klassenlehrersystem auf Grund einer Beratung der Schulkonferenz und an den übrigen Schulen auf Grund einer Beratung der Klassenkonferenz zu erfolgen.
 (9) Ist ein Fernbleiben des Schülers vom Unterricht in besonderer Weise gegeben, ist mit den Erziehungsberechtigten Verbindung aufzunehmen.
 
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR40136250","since":"2017-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
+
+**Individuelle Lernbegleitung**
+§ 19a. (1) Ab der 10. Schulstufe von zumindest dreijährigen mittleren und höheren Schulen können Schüler, hinsichtlich derer im Rahmen des Frühwarnsystems (§ 19 Abs. 3a) oder zu einem späteren Zeitpunkt eine individuelle Lernbegleitung von einem unterrichtenden Lehrer und vom Schüler als zur Verbesserung der gesamten Lernsituation zweckmäßig erachtet wird, insbesondere während der Umsetzung vereinbarter Fördermaßnahmen in ihrem Lernprozess begleitet werden.
+(2) Die Entscheidung über die individuelle Lernbegleitung (Einrichtung, Dauer, vorzeitige Beendigung) hat der Schulleiter, an Schulen mit Abteilungsgliederung der Abteilungsvorstand, nach Beratung mit dem Klassen- oder Jahrgangsvorstand zu treffen. Die vorzeitige Beendigung der individuellen Lernbegleitung kann vom Lernbegleiter oder vom Schüler wegen bereits erreichten Zieles oder zu erwartender Erfolglosigkeit der individuellen Lernbegleitung verlangt werden.
+(3) Im Rahmen der individuellen Lernbegleitung sind methodisch-didaktische Anleitungen und Beratungen zu geben sowie Unterstützung zur Bewältigung der Lehrplananforderungen bereitzustellen. Bei der Planung von Lernsequenzen und der Sicherstellung einer geeigneten individuellen Lernorganisation ist im Besonderen auch auf die Festlegung von lernökonomisch sinnvoll abgestimmten Prüfungsterminen (insbesondere von Semesterprüfungen) zu achten. Der Lernprozess des Schülers ist laufend zu beobachten und durch didaktische Hinweise zu unterstützen. In periodischen Abständen sind Beratungsgespräche in der erforderlichen Zahl, allenfalls unter Hinzuziehung anderer Lehrer, der Erziehungsberechtigten oder sonstiger Personen zu führen und Lernüberprüfungen durchzuführen.
+
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40185129","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 20","id":"NOR40185128","since":"2017-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Leistungsbeurteilung für eine Schulstufe**
 § 20. (1) Der Beurteilung der Leistungen eines Schülers in einem Unterrichtsgegenstand auf einer ganzen Schulstufe hat der Lehrer alle in dem betreffenden Unterrichtsjahr erbrachten Leistungen (§ 18) zugrunde zu legen, wobei dem zuletzt erreichten Leistungsstand das größere Gewicht zuzumessen ist. Dabei sind die fachliche Eigenart des Unterrichtsgegenstandes und der Aufbau des Lehrstoffes zu berücksichtigen.
@@ -362,7 +374,7 @@ Bei der Entscheidung gemäß lit. a und b ist anzustreben, daß der Schüler die
 (4) Die Beurteilung ist durch die Klassenkonferenz auf Antrag des Klassenvorstandes zu beschließen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40185177","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 22","id":"NOR40185178","since":"2017-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Jahreszeugnis, Abschlußzeugnis, Schulbesuchsbestätigung**
 § 22. (1) Am Ende des Unterrichtsjahres, bei lehrgangs- und saisonmäßigen Berufsschulen am Ende des Lehrganges, ist für jede Schülerin und jeden Schüler ein Jahreszeugnis über die betreffende Schulstufe auszustellen. Dies gilt nicht, wenn gemäß § 18a eine Information über die Lern- und Entwicklungssituation zu erfolgen hat und eine schriftliche Jahresinformation auszustellen ist.
@@ -405,8 +417,38 @@ an Berufsschulen ist ein „Befriedigend“ in einem Pflichtgegenstand mit erwei
 - 2. wenn gemäß § 18a eine Information über die Lern- und Entwicklungssituation zu erfolgen hat, eine auf den Zeitpunkt des Ausscheidens bezogene schriftliche Information
 zu enthalten hat. Z 1 gilt nicht in den Fällen des § 4 Abs. 2 lit. a, wenn und insoweit die Schülerin oder der Schüler wegen mangelnder Kenntnis der Unterrichtssprache im Sinne des § 3 Abs. 1 lit. b die erforderlichen Leistungen nicht erbringt.
 
+## § 22a
+<!-- {"label":"§ 22a","id":"NOR40136251","since":"2017-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
+
+**Semesterzeugnis**
+§ 22a. (1) Ab der 10. Schulstufe von zumindest dreijährigen mittleren und höheren Schulen ist für jeden Schüler am Ende jedes Semesters ein Semesterzeugnis auszustellen.
+(2) Das Semesterzeugnis hat insbesondere zu enthalten:
+- 1. Das Schuljahr und das Semester (Wintersemester, Sommersemester),
+- 2. die Bezeichnung, Form bzw. Fachrichtung der Schulart und den Standort der Schule,
+- 3. die Personalien des Schülers,
+- 4. die besuchte Schulstufe und die Bezeichnung der Klasse (des Jahrganges),
+- 5. die Unterrichtsgegenstände des betreffenden Semesters und
+  - a) die Beurteilung der darin erbrachten Leistungen (§ 20) oder
+  - b) auf Verlangen die Beurteilung der im Rahmen eines allfälligen Unterrichtsbesuches gemäß § 26b oder einer allfälligen Semesterprüfung gemäß § 23b erbrachten Leistungen oder
+  - c) im Fall der Wiederholung der Schulstufe die jeweils bessere Beurteilung der im Pflichtgegenstand erbrachten Leistungen und ein entsprechender Vermerk oder
+  - d) im Fall der Befreiung von der Teilnahme am Unterricht ein entsprechender Vermerk und im Fall der §§ 23b und 26b die Beurteilung der bei der Semesterprüfung bzw. im Rahmen des Unterrichtsbesuches erbrachten Leistungen,
+- 6. die Beurteilung des Verhaltens des Schülers in der Schule (§ 21 Abs. 1),
+- 7. allfällige Beurkundungen über
+  - a) die Berechtigung oder Nichtberechtigung zum Aufsteigen (§ 25) oder den nicht erfolgreichen Abschluss der letzten Stufe der besuchten Schulart (§ 20 Abs. 6),
+  - b) die Zulässigkeit der Ablegung einer Semesterprüfung (§ 23a) oder der Wiederholung der Schulstufe (§ 27),
+  - c) die Beendigung des Schulbesuches wegen Überschreitens der zulässigen Höchstdauer (§ 33 Abs. 2 lit. d),
+- 8. die Feststellung, dass der Schüler das Semester mit ausgezeichnetem Erfolg abgeschlossen hat, wenn alle vorangegangenen Semesterzeugnisse in allen Pflichtgegenständen positive Beurteilungen aufweisen und der Schüler in mindestens der Hälfte der Pflichtgegenstände des betreffenden Semesters mit „Sehr gut“ und in den übrigen Pflichtgegenständen mit „Gut“ beurteilt wurde, wobei Beurteilungen mit „Befriedigend“ diese Feststellung nicht hindern, wenn dafür gleich viele Beurteilungen mit „Sehr gut“ über die Hälfte der Pflichtgegenstände hinaus vorliegen,
+- 9. die Feststellung, dass der Schüler das Semester mit gutem Erfolg abgeschlossen hat, wenn alle vorangegangenen Semesterzeugnisse in allen Pflichtgegenständen positive Beurteilungen aufweisen und der Schüler in keinem Pflichtgegenstand schlechter als mit „Befriedigend“ beurteilt worden ist und mindestens gleich viele Beurteilungen mit „Sehr gut“ aufweist wie mit „Befriedigend“,
+- 10. im Falle der Beendigung der allgemeinen Schulpflicht eine diesbezügliche Feststellung,
+- 11. Ort und Datum der Ausstellung, Unterschrift des Schulleiters und des Klassen- bzw. des Jahrgangsvorstandes, Rundsiegel der Schule.
+(3) Für verbindliche und unverbindliche Übungen sind anstelle der Beurteilung Teilnahmevermerke in das Semesterzeugnis aufzunehmen. Desgleichen ist im Semesterzeugnis zu vermerken, wenn ein Schüler von der Teilnahme an einem Pflichtgegenstand befreit war (§ 11 Abs. 6, 6a, 6b oder 7).
+(4) Wenn einem Schüler gemäß § 20 Abs. 3 eine Prüfung gestundet worden ist, ist ihm auf sein Verlangen ein vorläufiges Semesterzeugnis auszustellen, welches anstelle der Beurteilung in dem betreffenden Unterrichtsgegenstand (den betreffenden Unterrichtsgegenständen) den Vermerk über die Stundung der Prüfung zu enthalten hat. Nach Ablegung der Prüfung ist das vorläufige Semesterzeugnis einzuziehen und ein Semesterzeugnis im Sinne des Abs. 2 auszustellen.
+(5) Auf einem Beiblatt zum Semesterzeugnis sind dann, wenn ein oder mehrere Unterrichtsgegenstände nicht oder mit „Nicht genügend“ beurteilt wurden, diejenigen Bildungs- und Lehraufgaben sowie Lehrstoffe des betreffenden Unterrichtsgegenstandes und Semesters zu benennen, die für die Nichtbeurteilung oder die Beurteilung mit „Nicht genügend“ maßgeblich waren. Weiters können in einem Beiblatt zum Semesterzeugnis des letzten Semesters von berufsbildenden Schulen die mit dem Abschluss der Schule verbundenen gewerblichen Berechtigungen angeführt werden.
+(6) Die Gestaltung des Zeugnisformulars für das Semesterzeugnis ist durch Verordnung des zuständigen Bundesministers nach den Erfordernissen der einzelnen Schularten zu bestimmen.
+(7) Wenn ein Schüler aus einer Schule zu einem Zeitpunkt ausscheidet, in dem über das Ergebnis des Schulbesuches ein Semesterzeugnis noch nicht ausgestellt werden kann, ist auf sein Verlangen eine Schulbesuchsbestätigung auszustellen, wobei sich die Beurteilung auf die bis zu diesem Zeitpunkt vom Schüler erbrachten Leistungen zu beziehen hat.
+
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40169667","since":"2015-09-01","amended_by":"BGBl. I Nr. 38/2015"} -->
+<!-- {"label":"§ 23","id":"NOR40169668","since":"2017-09-01","amended_by":"BGBl. I Nr. 38/2015"} -->
 
 **Wiederholungsprüfung**
 § 23. (1) Ein Schüler darf ausgenommen in der Grundschule sowie in Sonderschulen mit Klassenlehrersystem in einem Pflichtgegenstand oder in zwei Pflichtgegenständen eine Wiederholungsprüfung ablegen, wenn im Jahreszeugnis
@@ -425,14 +467,14 @@ hiebei darf die Gesamtanzahl der Beurteilungen mit „Nicht genügend“ gemäß
 (6) Die Beurteilung der Leistungen des Schülers bei der Wiederholungsprüfung hat durch den Lehrer des betreffenden Unterrichtsgegenstandes in der betreffenden Klasse (Prüfer) gemeinsam mit einem zweiten vom Schulleiter zu bestimmenden Lehrer (Beisitzer) zu erfolgen. Im Fall der Verhinderung des als Prüfer in Betracht kommenden Lehrers sowie im Falle des Abs. 3 sind sowohl der Prüfer als auch der Beisitzer vom Schulleiter zu bestellen. Prüfer und Beisitzer sollen den betreffenden Unterrichtsgegenstand unterrichten oder für ihn lehrbefähigt sein. Über den Verlauf der Prüfung ist eine schriftliche Aufzeichnung zu führen. Wenn eine Einigung über die Beurteilung nicht zustande kommt, hat der Schulleiter zu entscheiden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40185132","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 24","id":"NOR40196948","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Anwendung auf nicht schulpflichtige außerordentliche Schüler**
 § 24. (1) Nicht schulpflichtigen außerordentlichen Schülern ist auf ihr Verlangen im Zeitpunkt ihres Ausscheidens bzw. am Ende eines jeden Unterrichtsjahres eine Schulbesuchsbestätigung über die Dauer ihres Schulbesuches bzw. über das Unterrichtsjahr und die besuchten Unterrichtsgegenstände auszustellen.
 (2) Wenn nicht schulpflichtige außerordentliche Schülerinnen oder Schüler innerhalb der ersten beiden Monate beantragen, dass ihre Leistungen in den von ihnen besuchten Unterrichtsgegenständen beurteilt werden oder dass, falls eine entsprechende Festlegung gemäß § 18a Abs. 1 erster Satz getroffen wurde, eine Information über die Lern- und Entwicklungssituation zu erfolgen hat, sind die §§ 17 bis 21 und § 23 anzuwenden. In diesem Fall hat die Schulbesuchsbestätigung auch die Beurteilung der Leistungen in den Unterrichtsgegenständen bzw. die Information über die Lern- und Entwicklungssituation zu enthalten.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40185134","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 25","id":"NOR40185133","since":"2017-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **6. ABSCHNITT**
 **AUFSTEIGEN, WIEDERHOLEN VON SCHULSTUFEN**
@@ -478,8 +520,32 @@ Im Zweifel ist der Schüler einer Einstufungsprüfung und allenfalls auch einer 
 Im Zweifel ist der Schüler einer Einstufungsprüfung und allenfalls auch einer schulpsychologischen und/oder schulärztlichen Untersuchung zu unterziehen.
 (3) Entscheidungen über Ansuchen auf Grund der Abs. 1 und 2 sind den Schülern unverzüglich unter Angabe der Gründe und, sofern dem Ansuchen nicht vollinhaltlich stattgegeben wurde, der Belehrung über die Widerspruchsmöglichkeit bekannt zu geben.
 
+## § 26b
+<!-- {"label":"§ 26b","id":"NOR40136255","since":"2017-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
+
+**Begabungsförderung – Überspringen einzelner Unterrichtsgegenstände**
+§ 26b. (1) Schüler der 10. oder einer höheren Schulstufe an zumindest dreijährigen mittleren oder höheren Schulen, die über einen oder mehrere Unterrichtsgegenstände Semesterprüfungen gemäß § 23b erfolgreich abgelegt haben, sind nach Maßgabe der organisatorischen Möglichkeiten auf Ansuchen berechtigt, im folgenden Semester den oder die betreffenden Unterrichtsgegenstände im entsprechend höheren Semester zu besuchen.
+(2) Das Ansuchen gemäß Abs. 1 ist bis zu einem vom Schulleiter festzulegenden Zeitpunkt zu stellen. Die Zuweisung zu einer bestimmten Klasse oder die Abweisung des Ansuchens hat durch den Schulleiter zu erfolgen.
+(3) Die im Rahmen des Unterrichtsbesuches erbrachten Leistungen sind vom unterrichtenden Lehrer zu beurteilen. Die Beurteilung gilt als Beurteilung für das betreffende Semester.
+(4) Dem Schüler ist ein Zeugnis über den Besuch des Unterrichtsgegenstandes oder der Unterrichtsgegenstände im betreffenden (höheren) Semester auszustellen, welches insbesondere zu enthalten hat:
+- 1. Die Bezeichnung der Schule,
+- 2. die Personalien des Schülers,
+- 3. den Namen des unterrichtenden Lehrers,
+- 4. die Bezeichnung des Lehrplanes,
+- 5. die Bezeichnung des Unterrichtsgegenstandes sowie des Semesters,
+- 7. die Beurteilung der Leistungen sowie
+- 8. Ort und Datum der Ausstellung, Unterschrift des Lehrers und des Schulleiters oder (bei Abteilungsgliederung) des Abteilungsvorstandes sowie Rundsiegel der Schule.
+
+## § 26c
+<!-- {"label":"§ 26c","id":"NOR40136256","since":"2017-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
+
+**Begabungsförderung – Zeitweise Teilnahme am Unterricht einzelner Unterrichtsgegenstände in einem höheren Semester**
+§ 26c. (1) Nach Maßgabe der organisatorischen Möglichkeiten kann für Schüler der 10. oder einer höheren Schulstufe von zumindest dreijährigen mittleren oder höheren Schulen die zeitweise Teilnahme am Unterricht einzelner Unterrichtsgegenstände in einem höheren Semester auf Ansuchen ermöglicht werden.
+(2) Das Ansuchen gemäß Abs. 1 ist bis zu einem vom Schulleiter festzulegenden Zeitpunkt zu stellen. Die Zuweisung zu einer bestimmten Klasse oder die Abweisung des Ansuchens hat durch den Schulleiter zu erfolgen.
+(3) Die zeitweise Teilnahme am Unterricht in einem höheren Semester dient der Vorbereitung auf die gemäß § 23b abzulegende Semesterprüfung. Die im Rahmen dieses Unterrichtsbesuches erbrachten Leistungen sind nicht zu beurteilen.
+
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40185138","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 27","id":"NOR40185137","since":"2017-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Wiederholen von Schulstufen**
 § 27. (1) Wenn ein Schüler zum Aufsteigen in die nächsthöhere Schulstufe (§ 25) nicht berechtigt ist oder gemäß § 25 Abs. 9 zum Aufsteigen berechtigt ist, darf er die betreffende Schulstufe wiederholen, soweit in den nachstehenden Absätzen nicht anderes bestimmt ist. Das gleiche gilt, wenn der Schüler die lehrplanmäßig letzte Schulstufe einer Schulart nicht erfolgreich abgeschlossen hat.
@@ -502,7 +568,7 @@ Ferner ist der erfolgreiche Abschluß der 8. Schulstufe bzw. die Erfüllung der 
 (6) Für die Aufnahme in die erste Stufe einer Hauptschule, einer Neuen Mittelschule, einer mittleren oder einer höheren Schule findet § 25 Abs. 1 letzter Satz Anwendung.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40185142","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 29","id":"NOR40185141","since":"2017-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Übertritt in eine andere Schulart oder eine andere Form oder Fachrichtung einer Schulart**
 § 29. (1) Für den Übertritt in eine höhere, gleiche oder niedrigere Schulstufe einer anderen Schulart oder eine andere Form, Fachrichtung oder einen anderen Schwerpunktbereich einer Schulart gelten, soweit es sich nicht um die ersten vier Schulstufen der Volks- und der Sonderschule, um die Polytechnische Schule oder um die 1. Stufe einer Neuen Mittelschule, einer mittleren oder einer höheren Schule oder um den Übertritt von Hauptschülerinnen und -schülern in allgemein bildende höhere Schulen im Sinne des § 30 oder um den Übertritt von Schülerinnen und Schülern der Neuen Mittelschule in allgemein bildende höhere Schulen im Sinne des § 30b handelt, die folgenden Absätze.
@@ -596,7 +662,7 @@ Ferner ist der erfolgreiche Abschluß der 8. Schulstufe bzw. die Erfüllung der 
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 9/2012)
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40185145","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 33","id":"NOR40185144","since":"2017-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Beendigung des Schulbesuches**
 § 33. (1) Ein Schüler hört auf, Schüler einer Schule zu sein, wenn er die lehrplanmäßig letzte Schulstufe abgeschlossen hat. Wenn ein Schüler zur Wiederholung der lehrplanmäßig letzten Schulstufe berechtigt ist (§ 27) und von diesem Recht Gebrauch macht, bleibt er bis zum Abschluß der Wiederholung weiterhin Schüler.
@@ -616,7 +682,7 @@ Ferner ist der erfolgreiche Abschluß der 8. Schulstufe bzw. die Erfüllung der 
 (8) Für Privatschulen gelten die vorstehenden Bestimmungen mit der Maßgabe, daß der Privatschulerhalter darüber hinausgehende Gründe für die Beendigung des Schulbesuches anläßlich der Aufnahme vereinbaren kann, soweit dadurch nicht § 4 Abs. 3 des Schulorganisationsgesetzes berührt wird.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40169432","since":"2015-03-26","amended_by":"BGBl. I Nr. 38/2015"} -->
+<!-- {"label":"§ 34","id":"NOR40196952","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **8. Abschnitt**
 **Abschließende Prüfungen, Externistenprüfungen**
@@ -763,7 +829,7 @@ Die zuständige Schulbehörde hat bei der Festlegung von Prüfungsterminen gemä
 (4) Die Bundes-Reifeprüfungskommission ist beschlussfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist. Die näheren Bestimmungen über die Geschäftsführung sind in einer Geschäftsordnung der Bundes-Reifeprüfungskommission festzulegen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40185151","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 42","id":"NOR40196955","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Externistenprüfungen**
 § 42. (1) Die mit dem Zeugnis über den erfolgreichen Besuch einer Schulstufe oder einer Schulart (Form bzw. Fachrichtung einer Schulart) sowie die mit der erfolgreichen Ablegung einer Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung oder Abschlußprüfung verbundenen Berechtigungen können auch ohne vorhergegangenen Schulbesuch durch die erfolgreiche Ablegung einer entsprechenden Externistenprüfung erworben werden.
@@ -784,7 +850,7 @@ Die zuständige Schulbehörde hat bei der Festlegung von Prüfungsterminen gemä
 (15) Die näheren Vorschriften über die Externistenprüfungen hat der zuständige Bundesminister auf Grund der vorstehenden Absätze durch Verordnung zu erlassen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40136238","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
+<!-- {"label":"§ 43","id":"NOR40136261","since":"2017-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **9. ABSCHNITT**
 **SCHULORDNUNG**
@@ -800,7 +866,7 @@ Die zuständige Schulbehörde hat bei der Festlegung von Prüfungsterminen gemä
 (2) Der Vertrag über die Aufnahme in die Privatschule (§ 5 Abs. 6) kann über das Verhalten der Schüler in der Schule und bei Schulveranstaltungen, über Maßnahmen zur Sicherheit der Schüler in der Schule und bei Schulveranstaltungen sowie zur Ermöglichung eines ordnungsgemäßen Schulbetriebes Vorschriften enthalten, die von der gemäß Abs. 1 zu erlassenden Verordnung des zuständigen Bundesministers abweichen oder sie ergänzen. Solche Ergänzungen oder Abweichungen sind der zuständigen Schulbehörde zur Kenntnis zu bringen.
 
 ## § 44a
-<!-- {"label":"§ 44a","id":"NOR40169438","since":"2015-03-26","amended_by":"BGBl. I Nr. 38/2015"} -->
+<!-- {"label":"§ 44a","id":"NOR40196956","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Beaufsichtigung von Schülern durch Nichtlehrer (-erzieher, freizeitpädagogen)**
 § 44a. (1) Die Beaufsichtigung von Schülern in der Schule, bei Schulveranstaltungen (§ 13), schulbezogenen Veranstaltungen (§ 13a) oder im Rahmen der individuellen Berufs(bildungs)orientierung (§ 13b) kann auch durch andere geeignete Personen als durch Lehrer, Erzieher oder Freizeitpädagogen erfolgen, wenn dies
@@ -809,7 +875,7 @@ Die zuständige Schulbehörde hat bei der Festlegung von Prüfungsterminen gemä
 (2) Personen gemäß Abs. 1 (zB Erziehungsberechtigte, qualifizierte Personen aus den Bereichen Sport, Musik ua.) werden funktionell als Bundesorgane tätig. § 56 Abs. 2 findet Anwendung.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40019420","since":"2001-07-13","amended_by":"BGBl. I Nr. 78/2001"} -->
+<!-- {"label":"§ 45","id":"NOR40196957","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Fernbleiben von der Schule**
 § 45. (1) Das Fernbleiben vom Unterricht ist nur zulässig:
@@ -1003,7 +1069,7 @@ Die in Z 1 lit. d und Z 2 genannten Rechte stehen erst ab der 9. Schulstufe zu.
 (5) Die Schulleiter haben die Tätigkeit der Schülervertreter zu unterstützen und zu fördern.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40173374","since":"2015-09-01","amended_by":"BGBl. I Nr. 104/2015"} -->
+<!-- {"label":"§ 59","id":"NOR40196961","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Schülervertreter; Versammlung der Schülervertreter**
 § 59. (1) Zur Interessenvertretung (§ 58 Abs. 2) und zur Mitgestaltung des Schullebens (§ 58 Abs. 3) sind an allen Schulen, ausgenommen die Grundschule der Volksschule sowie die Grundstufen der Sonderschule, Schülervertreter zu bestellen. Werden an einer Schule mehrere Schularten geführt, so ist nur eine Schülervertretung zu bestellen, deren Tätigkeitsbereich sich auf die gesamte Schule erstreckt.
@@ -1066,10 +1132,10 @@ Angelegenheiten, die nur einzelne Klassen (oder Abteilungen) betreffen, dürfen 
 (2) Steht das Erziehungsrecht hinsichtlich eines Schülers mehr als einer Person zu, so ist jeder von ihnen mit Wirkung auch für den anderen handlungsbefugt.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12126608","since":"1997-02-01","amended_by":"BGBl. Nr. 767/1996"} -->
+<!-- {"label":"§ 61","id":"NOR40136240","since":"2017-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **Rechte und Pflichten der Erziehungsberechtigten**
-§ 61. (1) Die Erziehungsberechtigten haben das Recht und die Pflicht, die Unterrichts- und Erziehungsarbeit der Schule zu unterstützen. Sie haben das Recht auf Anhörung sowie auf Abgabe von Vorschlägen und Stellungnahmen. Sie sind verpflichtet, die Schüler mit den erforderlichen Unterrichtsmitteln auszustatten und auf die gewissenhafte Erfüllung der sich aus dem Schulbesuch ergebenden Pflichten des Schülers hinzuwirken sowie zur Förderung der Schulgemeinschaft (§ 2) beizutragen.
+§ 61. (1) Die Erziehungsberechtigten haben das Recht und die Pflicht, die Unterrichts- und Erziehungsarbeit der Schule zu unterstützen. Sie haben das Recht auf Anhörung sowie auf Abgabe von Vorschlägen und Stellungnahmen. Sie sind verpflichtet, die Schüler mit den erforderlichen Unterrichtsmitteln auszustatten und auf die gewissenhafte Erfüllung der sich aus dem Schulbesuch ergebenden Pflichten des Schülers hinzuwirken sowie zur Förderung der Schulgemeinschaft (§ 2) beizutragen. Weiters haben sie die Schüler bei der Befolgung von Anordnungen und Aufträgen im Rahmen der individuellen Lernbegleitung bestmöglich zu unterstützen und sie selbst betreffende Vereinbarungen, die gemäß § 19 Abs. 3a im Rahmen des Frühwarnsystems mit ihnen getroffen wurden, zu erfüllen.
 (2) Unbeschadet des Vertretungsrechtes der Erziehungsberechtigten gemäß § 67 sowie der Tätigkeit eines Elternvereines im Sinne des § 63 haben die Erziehungsberechtigten das Recht auf Interessenvertretung gegenüber den Lehrern, dem Schulleiter (Abteilungsvorstand) und den Schulbehörden durch die Klassenelternvertreter (§ 63a Abs. 5) bzw. durch ihre Vertreter im Schulgemeinschaftsausschuß (§ 64 Abs. 6). Diese haben folgende Rechte:
 - 1. Mitwirkungsrechte:
   - a) das Recht auf Anhörung,
@@ -1149,7 +1215,7 @@ Angelegenheiten, die nur einzelne Klassen (oder Abteilungen) betreffen, dürfen 
 (18) In den Angelegenheiten der Klassenforen, des Schulforums sowie des Ausschusses obliegt die Vertretung des Klassenlehrers oder Klassenvorstandes bei dessen Verhinderung einem für ihn vom Schulleiter zu bestellenden Lehrer und die Vertretung des Schulleiters bei dessen Verhinderung einem von ihm namhaft gemachten Lehrer. Bei Verhinderung eines Klassenelternvertreters ist dieser von seinem Stellvertreter zu vertreten. Ein Mitglied, das im Sinne des § 7 AVG befangen ist, gilt als verhindert. Ein Klassenlehrer (Klassenvorstand), der gleichzeitig Klassenelternvertreter ist, gilt in seiner Funktion als Klassenelternvertreter bei Sitzungen des Schulforums als verhindert. Erziehungsberechtigte, die für mehr als eine Klasse Klassenelternvertreter sind, dürfen in den Sitzungen des Schulforums diese Funktion nur bezüglich einer Klasse ausüben. Hinsichtlich der anderen zu vertretenden Klasse(n) gilt der Klassenelternvertreter als verhindert.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40185160","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 64","id":"NOR40185159","since":"2017-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
 
 **Schulgemeinschaftsausschuß**
 § 64. (1) In den Polytechnischen Schulen, in den Sonderschulen, die nach dem Lehrplan der Polytechnischen Schule geführt werden, in den Berufsschulen und in den mittleren und höheren Schulen ist zur Förderung und Festigung der Schulgemeinschaft (§ 2) ein Schulgemeinschaftsausschuß zu bilden.
@@ -1267,7 +1333,7 @@ Angelegenheiten, die nur einzelne Klassen (oder Abteilungen) betreffen, dürfen 
 § 69. Macht der nichteigenberechtigte Schüler von der ihm eingeräumten Befugnis zum selbständigen Handeln in den im § 68 angeführten Angelegenheiten keinen Gebrauch, so sind die Erziehungsberechtigten zum Handeln befugt. In den Fällen des § 68, in denen Handlungen des nichteigenberechtigten Schülers an Fristen gebunden sind, erlischt die Befugnis der Erziehungsberechtigten zum Handeln nach Ablauf von drei Werktagen, gerechnet vom Zeitpunkt des Fristablaufes. Im Falle eines Tätigwerdens der Erziehungsberechtigten gemäß der ihnen im ersten Satz eingeräumten Befugnis sind deren Handlungen ausschlaggebend; dies gilt nicht für die Anmeldung zur Teilnahme am Freigegenstand Religion an Berufsschulen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40150924","since":"2014-09-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 70","id":"NOR40151046","since":"2017-09-01","amended_by":"BGBl. I Nr. 75/2013"} -->
 
 **Verfahren**
 § 70. (1) Soweit zur Durchführung von Verfahren andere Organe als die Schulbehörden des Bundes berufen sind, finden die allgemeinen Verfahrensbestimmungen des AVG keine Anwendung und sind in den nachstehend angeführten Angelegenheiten die Absätze 2 bis 4 anzuwenden:
@@ -1294,7 +1360,7 @@ Angelegenheiten, die nur einzelne Klassen (oder Abteilungen) betreffen, dürfen 
 - f) die Belehrung über die Widerspruchsmöglichkeit, wenn dem Ansuchen nicht vollinhaltlich stattgegeben wird.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40163299","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 71","id":"NOR40165202","since":"2017-09-01","amended_by":"BGBl. I Nr. 48/2014"} -->
 
 **Provisorialverfahren (Widerspruch)**
 § 71. (1) Gegen Entscheidungen in den Angelegenheiten des § 70 Abs. 1 ist Widerspruch an die zuständige Schulbehörde zulässig. Der Widerspruch ist schriftlich (in jeder technisch möglichen Form, nicht jedoch mit E-Mail) innerhalb von fünf Tagen bei der Schule, im Falle der Externistenprüfungen bei der Prüfungskommission, einzubringen.
@@ -1353,7 +1419,7 @@ Wenn eine Einigung über die Beurteilung des Ergebnisses dieser Prüfung nicht z
 (6) Durch dieses Bundesgesetz oder die auf Grund dieses Bundesgesetzes erlassenen Verordnungen festgesetzte Fristen können, wenn nicht ausdrücklich anderes bestimmt ist, nicht geändert werden.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40019435","since":"2001-07-13","amended_by":"BGBl. I Nr. 78/2001"} -->
+<!-- {"label":"§ 75","id":"NOR40196967","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Nostrifikation ausländischer Zeugnisse**
 § 75. (1) Zeugnisse über einen im Ausland zurückgelegten Schulbesuch oder über im Ausland abgelegte Prüfungen von Personen mit Hauptwohnsitz im Inland oder von österreichischen
@@ -1383,7 +1449,7 @@ Staatsbürgern mit Hauptwohnsitz im Ausland sind auf deren Ansuchen vom zuständ
 (5) Eine Ersatzbestätigung für ein ausländisches Zeugnis kann bei Vorliegen der im § 75 Abs. 1 genannten Voraussetzungen auch einer Nostrifikation gemäß § 75 unterzogen werden, wobei die beiden Verfahren verbunden werden können.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40185162","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 77","id":"NOR40196969","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Klassenbücher**
 § 77. (1) An jeder Schule ist für jede Klasse ein Klassenbuch zu führen. Das Klassenbuch dient dazu, zur Sicherstellung und zum Nachweis der Ordnungsgemäßheit des Unterrichts Vorgänge zu dokumentieren, die im Zusammenhang mit der Organisation und der Durchführung von Unterricht stehen.
@@ -1433,7 +1499,7 @@ Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen u
 (4) § 77 Abs. 3, 5 und 6 ist auf Prüfungsprotokolle gemäß Abs. 2 sowie auf Besprechungsprotokolle und Aufzeichnungen gemäß Abs. 3 anzuwenden.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12124165","since":"1992-09-01","amended_by":"BGBl. Nr. 455/1992"} -->
+<!-- {"label":"§ 78","id":"NOR40196970","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **17. ABSCHNITT**
 **SCHLUSSBESTIMMUNGEN**
