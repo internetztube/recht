@@ -299,14 +299,14 @@ besteht. § 5 Abs. 3 StPO bleibt unberührt.
 (3) Die Sicherheitsbehörde hat Menschen, denen durch den Aufschub des Einschreitens ein Schaden entstanden ist, über diesen sowie über die ihnen gemäß § 92 Z 1 offenstehende Möglichkeit zu informieren.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40154239","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 24","id":"NOR40194059","since":"2017-09-01","amended_by":"BGBl. I Nr. 130/2017"} -->
 
 **Fahndung**
 § 24. (1) Den Sicherheitsbehörden obliegt die Ermittlung des Aufenhaltsortes eines Menschen, nach dem gesucht wird (Personenfahndung), weil
 - 1. eine Anordnung zur Festnahme nach Art. 4 Abs. 1, 2 oder 4 des Bundesverfassungsgesetzes über den Schutz der persönlichen Freiheit, BGBl. Nr. 684/1988, besteht;
 - 2. befürchtet wird, ein Abgängiger werde Selbstmord begehen oder sei Opfer einer Gewalttat oder eines Unfalles geworden;
 - 3. der Mensch auf Grund einer psychischen Behinderung hilflos ist oder Leben oder Gesundheit anderer ernstlich und erheblich gefährdet;
-- 4. ein Ersuchen gemäß § 162 Abs. 1 ABGB vorliegt, an der Ermittlung des Aufenthaltes eines Minderjährigen mitzuwirken.
+- 4. ein Ersuchen gemäß § 162 Abs. 1 ABGB oder § 111c Außerstreitgesetz – AußStrG, BGBl. I Nr. 111/2013, vorliegt, an der Ermittlung des Aufenthaltes eines Minderjährigen mitzuwirken.
 (2) Den Sicherheitsbehörden obliegt das Aufsuchen von Gegenständen, die einem Menschen durch einen gefährlichen Angriff gegen das Vermögen entzogen worden sind oder die für die Klärung eines gefährlichen Angriffes (§ 22 Abs. 3) benötigt werden (Sachenfahndung).
 
 ## § 25
@@ -421,7 +421,7 @@ besteht. § 5 Abs. 3 StPO bleibt unberührt.
 § 34. Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, von Menschen Auskunft zu verlangen, von denen anzunehmen ist, sie könnten in Fällen der ersten allgemeinen Hilfeleistungspflicht sachdienliche Hinweise über das Vorliegen einer Gefährdung und über die Gefahrenquelle geben. Die Ausübung von Zwangsgewalt zur Durchsetzung dieser Befugnis ist unzulässig.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40154241","since":"2013-09-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 35","id":"NOR40194060","since":"2017-09-01","amended_by":"BGBl. I Nr. 130/2017"} -->
 
 **Identitätsfeststellung**
 § 35. (1) Die Organe des öffentlichen Sicherheitsdienstes sind zur Feststellung der Identität eines Menschen ermächtigt,
@@ -432,7 +432,7 @@ besteht. § 5 Abs. 3 StPO bleibt unberührt.
 - 3. wenn er sich anscheinend im Zustand der Hilflosigkeit befindet und die Feststellung der Identität für die Hilfeleistung erforderlich scheint;
 - 4. wenn der dringende Verdacht besteht, daß sich an seinem Aufenthaltsort Fremde befinden, die nicht zum Aufenthalt im Bundesgebiet berechtigt sind;
 - 5. wenn auf Grund bestimmter Tatsachen anzunehmen ist, es handle sich
-  - a) um einen abgängigen Minderjährigen (§ 162 Abs. 1 ABGB) oder
+  - a) um einen abgängigen Minderjährigen (§ 162 Abs. 1 ABGB oder § 111c AußStrG) oder
   - b) um einen Menschen, der auf Grund einer psychischen Krankheit das Leben oder die Gesundheit anderer ernstlich und erheblich gefährdet oder
   - c) um einen Untersuchungshäftling oder Strafgefangenen, der sich der Haft entzogen hat.
 - 6. wenn nach den Umständen anzunehmen ist, der Betroffene habe im Zuge einer noch andauernden Reisebewegung die Binnengrenze überschritten oder werde sie überschreiten;
@@ -922,7 +922,7 @@ Die §§ 8 und 9 DSG 2000 sind nicht anzuwenden. Für die Übermittlung personen
 Vor Abschluss des Vertrages durch den Bundesminister für Inneres ist der Datenschutzrat zu hören. Von der Behörde gemäß Abs. 1 Z 3a übermittelte Daten sowie vom Vertragspartner gemäß Z 4 angefertigte Protokolle sind vom Österreichischen Fußballbund und der Österreichischen Fußball-Bundesliga mit Ablauf eines gemäß Abs. 1 Z 3a verhängten Sportstättenbetretungsverbotes, spätestens aber nach Ablauf von zwei Jahren ab dem Zeitpunkt der Übermittlung zu löschen. Hat der jeweilige Vertragspartner innerhalb von sechs Monaten ab dem Zeitpunkt der Übermittlung kein Sportstättenbetretungsverbot gegen den Betroffenen verhängt, sind die Daten und Protokolle mit Ablauf dieser Frist zu löschen. Der Betroffene ist von der Sicherheitsbehörde von Datenübermittlungen nach Abs. 1 Z 3a schriftlich zu verständigen. Sicherheitsbehörden sind ermächtigt zu überprüfen, ob die Vertragspartner ihren Pflichten nach Z 1 bis 4 nachkommen. Kommt ein Vertragspartner einer Pflicht nach Z 1 bis 5 nicht nach, ist eine erneute Datenübermittlung an diesen erst nach Ablauf von drei Jahren ab Feststellung der Vertragsverletzung zulässig.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40185362","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
+<!-- {"label":"§ 57","id":"NOR40194061","since":"2017-09-01","amended_by":"BGBl. I Nr. 130/2017"} -->
 
 **Zentrale Informationssammlung; Zulässigkeit der Ermittlung, Verarbeitung und Übermittlung**
 § 57. (1) Soweit dies jeweils für die Erreichung des Zweckes der Datenanwendung erforderlich ist, dürfen die Sicherheitsbehörden Namen, Geschlecht, frühere Namen, Staatsangehörigkeit, Geburtsdatum, Geburtsort und Wohnanschrift, Namen der Eltern und Aliasdaten sowie ein Lichtbild eines Menschen ermitteln und im Rahmen einer Zentralen Informationssammlung samt dem für die Speicherung maßgeblichen Grund, einer allenfalls vorhandenen Beschreibung des Aussehens eines Menschen und seiner Kleidung sowie einem Hinweis auf bereits vorhandene, gemäß § 75 Abs. 1 verarbeitete erkennungsdienstliche Daten und einem allenfalls erforderlichen Hinweis auf das gebotene Einschreiten für Auskünfte auch an andere Behörden verarbeiten, wenn
@@ -934,7 +934,7 @@ Vor Abschluss des Vertrages durch den Bundesminister für Inneres ist der Datens
 - 6. gegen den Betroffenen Ermittlungen im Dienste der Strafrechtspflege eingeleitet worden sind;
 - 7. auf Grund bestimmter Tatsachen zu befürchten ist, der Betroffene, dessen Aufenthalt unbekannt ist, habe Selbstmord begangen oder sei Opfer einer Gewalttat oder eines Unfalles geworden;
 - 8. der Betroffene unbekannten Aufenthaltes und auf Grund einer psychischen Behinderung hilflos ist;
-- 9. der Betroffene minderjährig und unbekannten Aufenthaltes ist, sofern ein Ersuchen gemäß § 162 Abs. 1 ABGB vorliegt;
+- 9. der Betroffene minderjährig und unbekannten Aufenthaltes ist, sofern ein Ersuchen gemäß § 162 Abs. 1 ABGB oder § 111c AußStrG vorliegt;
 - 10. der Betroffene Opfer einer gerichtlich strafbaren Handlung wurde und die Speicherung der Klärung der Tat oder der Verhinderung anderer Taten dient;
 - 10a. der Betroffene Opfer eines Missbrauchs seiner Identität durch einen nach Z 1 bis 4 ausgeschriebenen oder nach Z 5, 6, 11 und 11a von den dort aufgeführten Ermittlungsmaßnahmen betroffenen Menschen wurde und der Betroffene der Verarbeitung nach Maßgabe des § 68 Abs. 1 zugestimmt hat;
 - 11. der Betroffene einen gefährlichen Angriff begangen hat und zu befürchten ist, er werde im Falle einer gegen ihn geführten Amtshandlung einen gefährlichen Angriff gegen Leben, Gesundheit oder Freiheit begehen;

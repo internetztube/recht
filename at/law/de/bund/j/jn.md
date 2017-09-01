@@ -937,9 +937,14 @@ Die Vereinbarung muß urkundlich nachgewiesen werden; eine sonstige Voraussetzun
 (2) Fehlt ein Aufenthalt im Inland, so ist das Gericht zuständig, in dessen Sprengel der gesetzliche Vertreter seinen gewöhnlichen Aufenthalt hat; mangels eines solchen im Inland, sofern es sich um einen Minderjährigen handelt, das Gericht, in dessen Sprengel ein Elternteil den gewöhnlichen Aufenthalt hat, sofern es sich um einen sonstigen Pflegebefohlenen handelt, das Gericht seines letzten gewöhnlichen Aufenthalts im Inland; sonst das Bezirksgericht Innere Stadt Wien.
 
 ## § 109a
-<!-- {"label":"§ 109a","id":"NOR40154195","since":"2013-11-01","amended_by":"BGBl. I Nr. 158/2013"} -->
+<!-- {"label":"§ 109a","id":"NOR40194101","since":"2017-09-01","amended_by":"BGBl. I Nr. 130/2017"} -->
 
-§ 109a. Für die Anerkennung und Vollstreckbarerklärung ausländischer Entscheidungen über die Obsorge und die persönlichen Kontakte, die Sachwalterschaft für behinderte Personen (§ 131a Abs. 2 AußStrG) und ausländischer Maßnahmen zum Schutz eines Erwachsenen (§ 131a Abs. 3 AußStrG) ist das in § 109 bezeichnete Bezirksgericht zuständig, soweit nicht nach Völkerrecht oder in Rechtsakten der Europäischen Union anderes bestimmt ist.
+§ 109a. Zur Behandlung eines aus dem Ausland einlangenden Antrags auf Rückführung eines Kindes im Sinn des Übereinkommens vom 25. Oktober 1980, BGBl. Nr. 512/1988, über die zivilrechtlichen Aspekte internationaler Kindesentführung (im Folgenden: HKÜ) ist das Bezirksgericht am Sitz des Gerichtshofs erster Instanz, in dessen Sprengel sich das Kind aufhält, zuständig; für den Sprengel des Landesgerichts für Zivilrechtssachen Wien das Bezirksgericht Innere Stadt Wien, für den Sprengel des Landesgerichts für Zivilrechtssachen Graz das Bezirksgericht Graz-Ost. Zur Entscheidung über Anträge auf persönlichen Verkehr mit dem Kind (Art. 21 HKÜ) ist das in § 109 genannte Bezirksgericht zuständig.
+
+## § 109b
+<!-- {"label":"§ 109b","id":"NOR40194100","since":"2017-09-01","amended_by":"BGBl. I Nr. 130/2017"} -->
+
+§ 109b. Für die Anerkennung und Vollstreckbarerklärung ausländischer Entscheidungen über die Obsorge und die persönlichen Kontakte, die Sachwalterschaft für behinderte Personen (§ 131a Abs. 2 AußStrG) und ausländischer Maßnahmen zum Schutz eines Erwachsenen (§ 131a Abs. 3 AußStrG) ist das in § 109 bezeichnete Bezirksgericht zuständig, soweit nicht nach Völkerrecht oder in Rechtsakten der Europäischen Union anderes bestimmt ist.
 
 ## § 110
 <!-- {"label":"§ 110","id":"NOR12020902","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
