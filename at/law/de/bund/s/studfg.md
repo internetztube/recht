@@ -71,7 +71,7 @@ zuerkannt werden.
 **Gleichgestellte Ausländer und Staatenlose**
 § 4. (1) Staatsbürger von Vertragsparteien des Übereinkommens zur Schaffung des Europäischen Wirtschaftsraumes (EWR) und von Vertragsparteien des Vertrages zur Gründung der Europäischen Gemeinschaft sowie Drittstaatsangehörige sind österreichischen Staatsbürgern gleichgestellt, soweit es sich aus diesen Übereinkommen ergibt.
 (1a) EWR-Bürger erfüllen die Gleichstellungsvoraussetzungen, wenn sie
-- 1. Wanderarbeitnehmer im Sinne des Artikel 45 des Vertrags über die Arbeitsweise der EU (AEUV) oder Kinder von Wanderarbeitnehmern sind oder
+- 1. Wanderarbeitnehmer im Sinne des Artikel 45 des Vertrags über die Arbeitsweise der EU (AEUV) oder Familienangehörige von Wanderarbeitnehmern sind oder
 - 2. das Recht auf Daueraufenthalt in Österreich im Sinne des Artikels 16 der Richtlinie 2004/38/EG des Europäischen Parlaments und des Rates vom 29. April 2004 über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, haben oder
 - 3. in das österreichische Bildungs- oder Gesellschaftssystem integriert sind.
 (2) Staatenlose sind österreichischen Staatsbürgern gleichgestellt, wenn sie vor der Aufnahme an einer im § 3 genannten Einrichtung
@@ -326,20 +326,23 @@ wenn das überwiegende Ausmaß der Studienzeitüberschreitung auf die genannten 
 **5. Abschnitt**
 **Höchststudienbeihilfen**
 **Allgemeine Höchststudienbeihilfe**
-§ 26. (1) Die Höchststudienbeihilfe beträgt – unbeschadet eines Erhöhungszuschlages gemäß § 30 Abs. 5 – monatlich 424 Euro (jährlich 5 088 Euro), soweit im Folgenden nichts Anderes festgelegt ist.
-(2) Die Höchststudienbeihilfe beträgt – unbeschadet eines Erhöhungszuschlages gemäß § 30 Abs. 5 – monatlich 606 Euro (jährlich 7 272 Euro) für
+§ 26. (1) Die Höchststudienbeihilfe beträgt – unbeschadet eines Erhöhungszuschlages gemäß § 30 Abs. 5 – monatlich 500 Euro (jährlich 6 000 Euro), soweit im Folgenden nichts Anderes festgelegt ist.
+(2) Die Höchststudienbeihilfe beträgt – unbeschadet eines Erhöhungszuschlages gemäß § 30 Abs. 5 – monatlich 715 Euro (jährlich 8 580 Euro) für
 - 1. Vollwaisen,
 - 2. verheiratete Studierende und Studierende in eingetragener Partnerschaft,
 - 3. Studierende, die zur Pflege und Erziehung mindestens eines Kindes gesetzlich verpflichtet sind, und
-- 4. für Studierende, die aus Studiengründen einen Wohnsitz im Gemeindegebiet des Studienortes haben, weil der Wohnsitz der Eltern vom Studienort so weit entfernt ist, dass die tägliche Hin- und Rückfahrt zeitlich nicht zumutbar ist; leben die Eltern nicht im gemeinsamen Haushalt, so ist der Wohnsitz jenes Elternteiles maßgebend, mit dem der Studierende zuletzt im gemeinsamen Haushalt gelebt hat. Dies gilt nicht für Studierende von Fernstudien.
-(3) Von welchen Gemeinden diese tägliche Hin- und Rückfahrt zeitlich noch zumutbar ist, hat die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft durch Verordnung festzulegen. Eine Fahrzeit von mehr als je einer Stunde zum und vom Studienort unter Benützung der günstigsten öffentlichen Verkehrsmittel ist keinesfalls mehr zumutbar.
-(4) Die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft hat im Einvernehmen mit dem Bundesminister für soziale Sicherheit und Generationen durch Verordnung jene Gemeinden zu bezeichnen, die wegen ihrer verkehrsgünstigen Lage zum Studienort diesem gleichgesetzt werden können.
+- 4. Studierende, die gemäß Abs. 3 als auswärtige Studierende gelten,
+- 5. Studierende, die das 24. Lebensjahr vollendet haben.
+(3) Als auswärtig gelten Studierende, wenn
+- 1. der Wohnsitz der Eltern bzw. des Elternteils, mit dem der Studierende zuletzt in gemeinsamen Haushalt gelebt hat, so weit vom Studienort entfernt ist, dass die tägliche Hin- und Rückfahrt zeitlich nicht zumutbar ist, und
+- 2. sie aus Studiengründen einen Wohnsitz in einer Entfernung zum Studienort haben, von dem aus die tägliche Hin- und Rückfahrt zumutbar ist.
+(4) Eine Wegzeit von mehr als je einer Stunde zum und vom Studienort unter Benützung der günstigsten öffentlichen Verkehrsmittel ist keinesfalls mehr zumutbar. Bei der Berechnung der Wegzeit ist auch der Weg zwischen dem Wohnsitz der Eltern und dem zu benutzenden öffentlichen Verkehrsmittel zu berücksichtigen. Die Ermittlung der Wegzeit erfolgt automationsunterstützt durch die Studienbeihilfenbehörde nach Maßgabe einer von der Bundesministerin oder vom Bundesminister für Wissenschaft, Forschung und Wirtschaft zu erlassenden Verordnung, in welcher nähere Bestimmungen zu den Kriterien und der Verfahrensweise für die Feststellung der Entfernung und der Zumutbarkeit der täglichen Hin- und Rückfahrt zu treffen sind.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40193591","since":"2017-09-01","amended_by":"BGBl. I Nr. 77/2017"} -->
 
 **Höchststudienbeihilfe für Selbsterhalter**
-§ 27. (1) Die Höchststudienbeihilfe beträgt – unbeschadet eines Erhöhungszuschlages gemäß § 30 Abs. 5 – monatlich 606 Euro (jährlich 7 272 Euro) für Studierende, die sich vor der ersten Zuerkennung von Studienbeihilfe durch Einkünfte im Sinne dieses Bundesgesetzes mindestens vier Jahre zur Gänze selbst erhalten haben.
+§ 27. (1) Die Höchststudienbeihilfe beträgt – unbeschadet eines Erhöhungszuschlages gemäß § 30 Abs. 5 – monatlich 715 Euro (jährlich 8 580 Euro) für Studierende, die sich vor der ersten Zuerkennung von Studienbeihilfe durch Einkünfte im Sinne dieses Bundesgesetzes mindestens vier Jahre zur Gänze selbst erhalten haben.
 (2) Ein Selbsterhalt liegt nur dann vor, wenn das jährliche Einkommen im Sinne dieses Bundesgesetzes während dieser Zeit wenigstens die Höhe der jährlichen Höchststudienbeihilfe gemäß Abs. 1 erreicht hat.
 (3) Zeiten des Präsenz-, Ausbildungs- oder Zivildienstes sowie Zeiten, in denen eine Tätigkeit im Rahmen einer Maßnahme gemäß § 1 Abs. 2 Z 2 des Freiwilligengesetzes, BGBl I Nr. 17/2012, ausgeübt wird, sind für die Dauer des Selbsterhaltes jedenfalls zu berücksichtigen.
 
@@ -372,7 +375,7 @@ wenn das überwiegende Ausmaß der Studienzeitüberschreitung auf die genannten 
 (3) Für Selbsterhalter ist die Höchststudienbeihilfe nicht um die zumutbare Unterhaltsleistung der Eltern zu vermindern.
 (4) Auf die Studienbeihilfe sind Beihilfen auf Grund des Schülerbeihilfengesetzes 1983, BGBl. Nr. 455, und Unterhaltsleistungen des geschiedenen Ehegatten des Studierenden oder des früheren eingetragenen Partners des Studierenden nach Auflösung der eingetragenen Partnerschaft anzurechnen. Gebühren diese Leistungen nicht für denselben Zeitraum, so ist nur der auf diesen Zeitraum entfallende Teil anzurechnen; von einer Schul- und Heimbeihilfe ist für jeden Monat der zehnte Teil der zuerkannten Beihilfe anzurechnen.
 (5) Der so errechnete Jahresbetrag ist um 12% zu erhöhen, durch zwölf zu teilen und dann auf ganze Euro zu runden.
-(5a) Die nach Abs. 1 bis 5 berechnete Studienbeihilfe erhöht sich für Studierende ab Vollendung des 27. Lebensjahres um 30 Euro monatlich.
+(5a) Die nach Abs. 1 bis 5 berechnete Studienbeihilfe erhöht sich für Studierende ab Vollendung des 24. Lebensjahres um 20 Euro monatlich, ab Vollendung des 27.Lebensjahres um 40 Euro monatlich.
 (6) Wenn die so errechnete monatliche Studienbeihilfe fünf Euro unterschreitet, besteht kein Anspruch auf Studienbeihilfe.
 
 ## § 31
@@ -380,11 +383,11 @@ wenn das überwiegende Ausmaß der Studienzeitüberschreitung auf die genannten 
 
 **Zumutbare Unterhalts- und Eigenleistungen**
 § 31. (1) Die zumutbare Unterhaltsleistung der Eltern beträgt
-bis zu 4 725 Euro...........................................................................0%
-für die nächsten 4 725 Euro (bis 9 450 Euro)..............................10%
-für die nächsten 6 195 Euro (bis 15 645 Euro)............................15%
-für die nächsten 15 315 Euro (bis 30 960 Euro)..........................20%
-über 30 960 Euro…………….....................................................25%
+- bis zu 11 273 Euro 0%
+- für die nächsten 5 575 Euro (bis 16 848 Euro) 10%
+- für die nächsten 7 309 Euro (bis 24 157 Euro) 15%
+- für die nächsten 18 069 Euro (bis 42 226 Euro) 20%
+- über 42 226 Euro 25%
 der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 des einen Elternteiles vermindert das Einkommen des anderen Elternteiles nicht. Leben die Eltern nicht im gemeinsamen Haushalt, so beträgt die zumutbare Unterhaltsleistung die Summe der zunächst von jedem Elternteil getrennt zu berechnenden Unterhaltsleistungen.
 (2) Von einer geringeren zumutbaren Unterhaltsleistung ist auszugehen, wenn der Studierende nachweist, daß der ihm von einem Elternteil geleistete Unterhalt nicht die sich aus Abs. 1 ergebende Höhe erreicht, obwohl auf Grund der Eignung des Studierenden für das gewählte Studium grundsätzlich ein Unterhaltsanspruch besteht. Der Nachweis ist nur erbracht, wenn das zuständige Gericht dem Studierenden trotz ausdrücklichem Antrag einen niedrigeren Unterhalt als nach den obigen Sätzen zugesprochen hat oder der Studierende den Unterhalt trotz einer zur Hereinbringung der laufenden Unterhaltsbeträge geführten Exekution auf wiederkehrende Leistungen, die künftig fällig werden (§ 291c der Exekutionsordnung, RGBl. Nr. 79/1896), gegebenenfalls einer Exekution zur Sicherstellung (§ 372 der Exekutionsordnung), nicht erhalten hat.
 (3) Die zumutbare Unterhaltsleistung des Ehegatten oder des eingetragenen Partners beträgt 30% des 8 400 Euro übersteigenden Betrages seiner Bemessungsgrundlage.
@@ -394,19 +397,20 @@ der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 d
 <!-- {"label":"§ 32","id":"NOR40193594","since":"2017-09-01","amended_by":"BGBl. I Nr. 77/2017"} -->
 
 **Bemessungsgrundlage**
-§ 32. (1) Die Bemessungsgrundlage des Studierenden, seiner Eltern sowie seines Ehegatten oder seines eingetragenen Partners umfasst das Einkommen gemäß den §§ 8 bis 10 abzüglich der Freibeträge gemäß Abs. 4 und der nachstehenden Absetzbeträge für die Personen, für die entweder der Studierende, einer seiner Elternteile oder sein Ehegatte oder eingetragener Partner kraft Gesetzes Unterhalt leistet:
-- 1. für jede Person bis zur Vollendung des 6. Lebensjahres 2 988 Euro;
-- 2. für jede Person nach Vollendung des 6. Lebensjahres bis zur Vollendung des 14. Lebensjahres 4 392 Euro;
-- 3. für jede Person nach Vollendung des 14. Lebensjahres bis zur Vollendung des 18. Lebensjahres 5 172 Euro;
+§ 32. (1) Die Bemessungsgrundlage des Studierenden, seiner Eltern sowie seines Ehegatten oder seines eingetragenen Partners umfasst das Einkommen gemäß den §§ 8 bis 10 abzüglich der Freibeträge gemäß Abs. 4 und der nachstehenden Absetzbeträge für die Personen für die entweder der Studierende, einer seiner Elternteile oder sein Ehegatte oder eingetragener Partner kraft Gesetzes zum Unterhalt verpflichtet ist:
+- 1. für jede Person bis zur Vollendung des 6. Lebensjahres 3 000 Euro;
+- 2. für jede Person nach Vollendung des 6. Lebensjahres bis zur Vollendung des 14. Lebensjahres 4 400 Euro;
+- 3. für jede Person nach Vollendung des 14. Lebensjahres bis zur Vollendung des 18. Lebensjahres 5 200 Euro;
 - 4. für jede Person nach Vollendung des 18. Lebensjahres, die gemäß § 123 Abs. 4 ASVG als Angehörige gilt oder begünstigt in der Krankenversicherung selbst versichert ist oder die Studienbeihilfe bezieht, ein Betrag in der Höhe der Höchststudienbeihilfe gemäß § 26 Abs. 1; sofern es sich jedoch um auswärtige Studierende im Sinne des § 26 Abs. 2 handelt, ein Betrag in der Höhe der Höchststudienbeihilfe gemäß § 26 Abs. 2, jeweils unter Berücksichtigung des Erhöhungszuschlages gemäß § 30 Abs. 5;
-- 5. für jedes erheblich behinderte Kind im Sinne des § 8 Abs. 5 des Familienlastenausgleichsgesetzes 1967 weitere 2 120 Euro.
-(2) Für den Studierenden selbst steht kein Absetzbetrag zu. Für den zweiten Elternteil und den Ehegatten oder den eingetragenen Partner eines Elternteiles, soweit es sich dabei um einen Angehörigen im Sinne des § 123 ASVG handelt, ist jedenfalls ein Absetzbetrag in der Höhe gemäß Abs. 1 Z 4 erster Fall zu berücksichtigen. Dieser Absetzbetrag ist auch für frühere Ehegatten des Elternteiles bzw. frühere eingetragene Partner zu berücksichtigen, wenn für diese eine Unterhaltsverpflichtung besteht.
-(3) Leben die Eltern nicht im gemeinsamen Haushalt und leisten beide für eine Person kraft Gesetzes Unterhalt, so ist das Einkommen jedes Elternteiles um die Hälfte des für diese Person zu berücksichtigenden Absetzbetrages zu vermindern. Ist jedoch das Einkommen eines Elternteiles geringer als der demnach abzuziehende Betrag, so ist der sein Einkommen übersteigende Teilbetrag vom Einkommen des anderen Elternteiles abzuziehen.
+- 5. für jedes erheblich behinderte Kind im Sinne des § 8 Abs. 5 des Familienlastenausgleichsgesetzes 1967 weitere 2 200 Euro;
+- 6. für jede weitere Person, für die eine gesetzliche Unterhaltsverpflichtung besteht, 5 700 Euro.
+(2) Für den Studierenden selbst und den zweiten Elternteil steht kein Absetzbetrag zu.
+(3) Leben die Eltern nicht im gemeinsamen Haushalt, sind für jeden Elternteil die Bemessungsgrundlagen getrennt zu berechnen. Sind beide Elternteile für dieselbe Person kraft Gesetzes zum Unterhalt verpflichtet, ist das Einkommen jedes Elternteiles um die Hälfte des für diese Person zu berücksichtigenden Absetzbetrages zu vermindern. Ist jedoch das Einkommen eines Elternteiles geringer als der demnach abzuziehende Betrag, so ist der sein Einkommen übersteigende Teilbetrag vom Einkommen des anderen Elternteiles abzuziehen.
 (4) Als Freibeträge sind zu berücksichtigen
 - 1. bei den Eltern sowie dem Ehegatten oder dem eingetragenen Partner des Studierenden,
   - a) wenn Einkünfte aus nichtselbständiger Arbeit im Sinne des § 25 Abs. 1 EStG 1988 zur Berechnung herangezogen werden, jeweils weitere 1 650 Euro;
   - b) wenn nur bei einem Elternteil Einkünfte im Sinne der lit. a herangezogen werden, bei diesem 2 350 Euro;
-- 2. bei den Eltern und dem Ehegatten oder dem eingetragenen Partner des Studierenden jeweils weitere 1 600 Euro, sofern ausschließlich Einkünfte aus nichtselbständiger Arbeit in Sinne des § 25 Abs. 1 EStG 1988 und steuerfreie Bezüge gemäß § 9 Z 1 und Z 3 zur Berechnung herangezogen werden.
+- 2. bei den Eltern und dem Ehegatten oder dem eingetragenen Partner des Studierenden jeweils weitere 1 600 Euro, sofern ausschließlich Einkünfte aus nichtselbständiger Arbeit im Sinne des § 25 Abs. 1 EStG 1988 und steuerfreie Bezüge gemäß § 9 Z 1 und Z 3 zur Berechnung herangezogen werden.
 (5) Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen aus nichtselbständiger Arbeit im Sinne des § 25 Abs. 1 EStG 1988 nicht überschreiten.
 
 ## § 33
