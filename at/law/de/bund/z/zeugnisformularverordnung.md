@@ -22,7 +22,7 @@ language_status: "official"
 (2) Durch die Verordnung werden auf Grund besonderer Vorschriften in das Zeugnis aufzunehmende Vermerke (zB Überbeglaubigungen) nicht berührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40170001","since":"2015-04-14","amended_by":"BGBl. II Nr. 77/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40170024","since":"2017-09-01","amended_by":"BGBl. II Nr. 77/2015"} -->
 
 § 2. (1) Die Formulare für Jahreszeugnisse, Lehrgangszeugnisse, Abschlusszeugnisse, Reifeprüfungszeugnisse, Reife- und Diplomprüfungszeugnisse, Diplomprüfungszeugnisse, Zeugnisse über Vorprüfungen, Zeugnisse über Zusatzprüfungen zur Reifeprüfung und Abschlussprüfungszeugnisse sowie für Schulbesuchsbestätigungen sind entsprechend den folgenden Bestimmungen und den einen Bestandteil dieser Verordnung bildenden Anlagen 2 bis 4, 8 bis 12 sowie 15 und 16 zu gestalten. Abweichend davon sind Zeugnisse über abschließende Prüfungen (einschließlich der Vorprüfungen und der Zusatzprüfungen), die gemäß § 82b des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2010, nach den vor dem genannten Bundesgesetz geltenden Bestimmungen abgelegt wurden, gemäß den Anlagen 5, 5a, 6, 7, 8, 10, 11 und 12 in der Fassung vor der Verordnung BGBl. II Nr. 77/2015 zu gestalten.
 (2) Insoweit Zeugnisse für bestimmte Schularten, Schulformen oder Fachrichtungen hergestellt werden, können jene Textstellen der Anlagen 2 bis 14 entfallen, die für die betreffende Schulart, Schulform bzw. Fachrichtung nicht in Betracht kommen.
@@ -37,7 +37,7 @@ language_status: "official"
 (11) Anstelle von Zeugnisformularen können dieser Verordnung entsprechende automationsunterstützte Ausfertigungen, unter Verwendung von Papier mit hellgrünem Unterdruck gemäß Anlage 1, hergestellt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40189018","since":"2016-12-23","amended_by":"BGBl. II Nr. 424/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40189017","since":"2017-09-01","amended_by":"BGBl. II Nr. 424/2016"} -->
 
 **2. Abschnitt**
 **Zeugnisse, Schulbesuchsbestätigungen**
@@ -146,15 +146,11 @@ language_status: "official"
 § 4. Für die Lehrgangszeugnisse sind die Bestimmungen über die Jahres- und Semesterzeugnisse sinngemäß anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40140165","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40170026","since":"2017-09-01","amended_by":"BGBl. II Nr. 77/2015"} -->
 
 **Abschlußzeugnis**
 § 5. (1) Das Abschlußzeugnis ist jeweils mit dem Jahreszeugnis über die letzte Schulstufe zu verbinden.
-(2) In das Abschlußzeugnis sind – ausgenommen das Abschlußzeugnis an Berufsschulen – mit der erforderlichen Ergänzung folgende Vermerke aufzunehmen:
-- 1. bei berufsbildenden mittleren und höheren Schulen sowie bei Werkschulheimen und beim Realgymnasium mit zusätzlicher Ausbildung in Metallurgie am Bundesrealgymnasium in Reutte zutreffendenfalls entsprechende Vermerke über durch den Schulbesuch erworbene Berechtigungen auf Grund von Bestimmungen des Gewerbe- und Berufsausbildungsrechtes. Hiebei ist die Verordnung, auf Grund derer diese Berechtigungen bestehen, zu zitieren. Die Berechtigungen können durch den Hinweis auf die betreffende Verordnung allgemein umschrieben oder auch unter Nennung der Berufe und des Ausmaßes der Berechtigung einzeln angeführt werden;
-- 2. bei berufsbildenden mittleren und höheren Schulen sowie bei Werkschulheimen und beim Realgymnasium mit zusätzlicher Ausbildung in Metallurgie am Bundesrealgymnasium in Reutte die Angabe des Regellehrplanes, nach dem unterrichtet worden ist, unter Zitierung der Bundesgesetzblattnummer(n) sowie die Wiedergabe der Stundentafel einschließlich eines Hinweises auf allfällige Änderungen durch schulautonome Lehrplanbestimmungen;
-- 3. bei berufsbildenden mittleren und höheren Schulen zutreffendenfalls ein Vermerk über die Absolvierung und die Gesamtdauer einer im Lehrplan vorgesehenen freiwilligen praktischen Ausbildung,
-- 4. bei Neuen Mittelschulen zutreffendenfalls der Vermerk über die Berechtigung zum Übertritt in eine mittlere und/oder höhere Schule nach der 8. Schulstufe.
+(2) In das Abschlusszeugnis an Neuen Mittelschulen ist zutreffendenfalls der Vermerk über die Berechtigung zum Übertritt in eine mittlere und/oder höhere Schule nach der 8. Schulstufe aufzunehmen.
 (3) In das Abschlußzeugnis an Berufsschulen sind mit der erforderlichen Ergänzung folgende Vermerke aufzunehmen:
 - 1. wenn ein Lehrling die letzte Schulstufe der Berufsschule vor Beendigung des Lehrverhältnisses erfolgreich abgeschlossen hat:
 „Er/Sie hat das Bildungsziel der Berufsschule für den Lehrberuf ……………………… erreicht und damit die Berufsschulpflicht in diesem Lehrberuf erfüllt.“;
@@ -204,12 +200,25 @@ Weiters sind im Anschluss an die Stundentafel die vom Schüler an der betreffend
 - 3. Berufsbildende mittlere Schulen:
 „Das Ausbildungsniveau der mit diesem Zeugnis abgeschlossenen Ausbildung entspricht Artikel 11 Buchstabe b der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, zuletzt geändert durch die Richtlinie 2013/55/EU.“
 
+## § 6b
+<!-- {"label":"§ 6b","id":"NOR40170019","since":"2017-09-01","amended_by":"BGBl. II Nr. 77/2015"} -->
+
+**Zeugnis über die Semesterprüfung über noch nicht besuchte Unterrichtsgegenstände**
+§ 6b. Über die Semesterprüfung über noch nicht besuchte Unterrichtsgegenstände gemäß § 23b des Schulunterrichtsgesetzes ist ein gemäß der Anlage 13 zu gestaltendes Zeugnis auszustellen. Im Fall der Beurteilung der Leistungen mit „Nicht genügend“ ist zu vermerken:
+„Er/Sie ist nicht zum Wiederholen der Semesterprüfung berechtigt.“
+
+## § 6c
+<!-- {"label":"§ 6c","id":"NOR40170020","since":"2017-09-01","amended_by":"BGBl. II Nr. 77/2015"} -->
+
+**Zeugnis über den Besuch eines Unterrichtsgegenstandes oder mehrerer Unterrichtsgegenstände in einem höheren Semester**
+§ 6c. Über den Besuch eines Unterrichtsgegenstandes oder mehrerer Unterrichtsgegenstände in einem höheren Semester gemäß § 26b des Schulunterrichtsgesetzes ist ein gemäß der Anlage 14 zu gestaltendes Zeugnis auszustellen.
+
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12124820","since":"1993-04-01","amended_by":"BGBl. Nr. 272/1993"} -->
+<!-- {"label":"§ 7","id":"NOR40170043","since":"2017-09-01","amended_by":"BGBl. II Nr. 77/2015"} -->
 
 **Schulbesuchsbestätigung**
 § 7. (1) Hinsichtlich der aufzunehmenden Vermerke ist § 3 Abs. 1 für folgende Schulbesuchsbestätigungen anzuwenden:
-- 1. für die gemäß § 22 Abs. 10 des Schulunterrichtsgesetzes an Stelle des Jahreszeugnisses auszustellenden Schulbesuchsbestätigungen sowie für die gemäß § 22 Abs. 11 und § 24 Abs. 2 des Schulunterrichtsgesetzes auszustellenden Schulbesuchsbestätigungen (Anlage 13) und
+- 1. für die gemäß § 22 Abs. 10 und § 22a Abs. 7 des Schulunterrichtsgesetzes an Stelle des Jahreszeugnisses bzw. des Semesterzeugnisses auszustellenden Schulbesuchsbestätigungen sowie für die gemäß § 22 Abs. 11 und § 24 Abs. 2 des Schulunterrichtsgesetzes auszustellenden Schulbesuchsbestätigungen (Anlage 13) und
 - 2. für die gemäß § 24 Abs. 1 des Schulunterrichtsgesetzes auszustellenden Schulbesuchsbestätigungen (Anlage 14).
 (2) Im Falle des § 22 Abs. 11 zweiter Satz des Schulunterrichtsgesetzes ist in die Schulbesuchsbestätigung folgender Vermerk aufzunehmen:
 „Er/Sie wurde im Pflichtgegenstand/in den Pflichtgegenständen .............. gemäß § 22 Abs. 11 des Schulunterrichtsgesetzes nicht beurteilt.“.
@@ -318,6 +327,24 @@ Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür
 (Anm.: Jahreszeugnis und die Änderung, BGBl. Nr. 272/1993, als PDF dokumentiert.
 Z 4 der Novelle BGBl. II Nr. 261/2015 konnte nicht eingearbeitet werden und lautet: „In Anlage 4 wird in der Überschrift die Wendung „der Sonderschule für mehrfach behinderte/schwerstbehinderte Kinder“durch die Wendung „der Sonderschule für mehrfach behinderte Kinder/Kinder mit erhöhtem Förderbedarf“ ersetzt.“)
 
+## Anl. 5
+<!-- {"label":"Anl. 5","id":"NOR40170009","since":"2017-09-01","amended_by":"BGBl. II Nr. 77/2015"} -->
+
+**Anlage 5**
+(Anm.: Das Semesterzeugnis über das Wintersemester/Sommersemester ist als PDF dokumentiert.)
+
+## Anl. 6
+<!-- {"label":"Anl. 6","id":"NOR40170010","since":"2017-09-01","amended_by":"BGBl. II Nr. 77/2015"} -->
+
+**Anlage 6**
+(Anm.: Das Beiblatt zum Semesterzeugnis ist als PDF dokumentiert.)
+
+## Anl. 7
+<!-- {"label":"Anl. 7","id":"NOR40170011","since":"2017-09-01","amended_by":"BGBl. II Nr. 77/2015"} -->
+
+**Anlage 7**
+(Anm.: Das Beiblatt zum Semesterzeugnis ist als PDF dokumentiert.)
+
 ## Anl. 8
 <!-- {"label":"Anl. 8","id":"NOR40170012","since":"2015-04-14","amended_by":"BGBl. II Nr. 77/2015"} -->
 
@@ -349,16 +376,28 @@ Z 4 der Novelle BGBl. II Nr. 261/2015 konnte nicht eingearbeitet werden und laut
 (Anm.: Das Zeugnis über die Ablegung einer Zusatzprüfung zur Reifeprüfung ist als PDF dokumentiert.)
 
 ## Anl. 13
-<!-- {"label":"Anl. 13","id":"NOR12124830","since":"1993-04-01","amended_by":"BGBl. Nr. 272/1993"} -->
+<!-- {"label":"Anl. 13","id":"NOR40170016","since":"2017-09-01","amended_by":"BGBl. II Nr. 77/2015"} -->
 
 **Anlage 13**
-(Anm.: Die Schulbesuchsbestätigung und die Änderung, BGBl. Nr. 272/1993, sind als PDF dokumentiert.)
+(Anm.: Das Zeugnis über die Semesterprüfung über noch nicht besuchte Unterrichtsgegenstände ist als PDF dokumentiert.)
 
 ## Anl. 14
-<!-- {"label":"Anl. 14","id":"NOR12122690","since":"1989-08-19"} -->
+<!-- {"label":"Anl. 14","id":"NOR40170017","since":"2017-09-01","amended_by":"BGBl. II Nr. 77/2015"} -->
 
 **Anlage 14**
-(Anm.: Die Schulbesuchsbestätigung ist als PDF dokumentiert.)
+(Anm.: Das Zeugnis über den Besuch eines Unterrichtsgegenstandes oder mehrerer Unterrichtsgegenstände in einem höheren Semeser ist als PDF dokumentiert.)
+
+## Anl. 15
+<!-- {"label":"Anl. 15","id":"NOR40170041","since":"2017-09-01","amended_by":"BGBl. II Nr. 77/2015"} -->
+
+**Anlage 15**
+(Anm.: Die Schulbesuchsbestätigung und die Änderung, BGBl. Nr. 272/1993, sind als PDF dokumentiert.)
+
+## Anl. 16
+<!-- {"label":"Anl. 16","id":"NOR40170042","since":"2017-09-01","amended_by":"BGBl. II Nr. 77/2015"} -->
+
+**Anlage 16**
+(Anm.: Schulbesuchsbestätigung als PDF dokumentiert)
 
 ## Anl. 17
 <!-- {"label":"Anl. 17","id":"NOR40189024","since":"2016-12-23","amended_by":"BGBl. II Nr. 424/2016"} -->
