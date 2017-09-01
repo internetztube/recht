@@ -26,7 +26,9 @@ language_status: "official"
 | 7. | Höhere Lehranstalt für Landwirtschaft und Ernährung | Anlagen 1 und 1.7 |
 | 8. | Höhere Lehranstalt für Lebensmittel- und Biotechnologie | Anlagen 1 und 1.8 |
 | 9. | Höhere Lehranstalt für Umwelt- und Ressourcenmanagement | Anlagen 1 und 1.9 |
-| (Anm.: Z 10. bis 12. treten ab 1.9.2017 in Kraft) |
+| 10. | Dreijähriger Aufbaulehrgang der Höheren Lehranstalt für Landwirtschaft | Anlagen 2 und 2.1 |
+| 11. | Dreijähriger Aufbaulehrgang der Höheren Lehranstalt für Forstwirtschaft | Anlagen 2 und 2.2 |
+| 12. | Dreijähriger Aufbaulehrgang der Höheren Lehranstalt für Landwirtschaft und Ernährung | Anlagen 2 und 2.3 |
 (2) Soweit an der Schule die erforderlichen schulautonomen Lehrplanbestimmungen nicht getroffen werden, sind diese von der zuständigen Schulbehörde zu erlassen.
 
 ## § 2
