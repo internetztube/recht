@@ -813,7 +813,7 @@ Die Behörde hat unbeschadet der Bestimmungen des Abs. 3a und sofern es sich nic
 (3) Bei einer Entziehung wegen mangelnder Verkehrszuverlässigkeit (§ 7) ist eine Entziehungsdauer von mindestens 3 Monaten festzusetzen. Sind für die Person, der die Lenkberechtigung wegen mangelnder Verkehrszuverlässigkeit zu entziehen ist, zum Zeitpunkt der Entziehung im Vormerksystem (§ 30a) Delikte vorgemerkt, so ist für jede dieser im Zeitpunkt der Entziehung bereits eingetragenen Vormerkungen die Entziehungsdauer um zwei Wochen zu verlängern; davon ausgenommen sind Entziehungen auf Grund des § 7 Abs. 3 Z 14 und 15.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40172251","since":"2015-10-01","amended_by":"BGBl. I Nr. 74/2015"} -->
+<!-- {"label":"§ 26","id":"NOR40188566","since":"2017-09-01","amended_by":"BGBl. I Nr. 15/2017"} -->
 
 **Sonderfälle der Entziehung**
 § 26. (1) Wird beim Lenken oder Inbetriebnehmen eines Kraftfahrzeuges erstmalig eine Übertretung gemäß § 99 Abs. 1b StVO 1960 begangen, so ist, wenn es sich nicht um einen Lenker eines Kraftfahrzeuges der Klasse C oder D handelt und zuvor keine andere der in § 7 Abs. 3 Z 1 und 2 genannten Übertretungen begangen wurde, die Lenkberechtigung für die Dauer von einem Monat zu entziehen. Wenn jedoch
@@ -837,6 +837,14 @@ Wenn jedoch eine der in § 7 Abs. 3 Z 3 genannten Übertretungen vorliegt, so ha
 zu betragen. Bei wiederholter Begehung einer derartigen Übertretung innerhalb von zwei Jahren hat die Entziehungsdauer, sofern in keinem Fall eine Qualifizierung im Sinne der Z 2 oder 3 gegeben ist sechs Wochen, sonst mindestens sechs Monate zu betragen. Eine nach Ablauf von zwei Jahren seit der letzten Übertretung begangene derartige Übertretung gilt als erstmalig begangen.
 (4) Eine Entziehung gemäß Abs. 3 darf erst ausgesprochen werden, wenn das Strafverfahren in erster Instanz durch Strafbescheid abgeschlossen ist. Bei erstmaligen Entziehungen gemäß Abs. 3 darf die Behörde keine begleitenden Maßnahmen anordnen, es sei denn, die Übertretung erfolgte durch einen Probeführerscheinbesitzer.
 (5) Eine Übertretung gemäß Abs. 1 oder 2 gilt als erstmalig, wenn eine vorher begangene Übertretung der gleichen Art zum Zeitpunkt der Begehung bereits länger als fünf Jahre zurückliegt.
+(6) Zum Zwecke der Durchführung von wissenschaftlichen Untersuchungen kann der Bundesminister für Verkehr, Innovation und Technologie durch Verordnung für eine bestimmte Zeit von den Bestimmungen dieses Gesetzes abweichende Regelungen für die Entziehungen der Lenkberechtigung aufgrund von Alkoholdelikten festlegen, wenn eine solche Untersuchung im überwiegenden Interesse der Verkehrssicherheit gelegen ist. In dieser Verordnung sind die näheren Bestimmungen festzusetzen über
+- 1. die Voraussetzungen sowie die Unmöglichkeit für die Teilnahme an dieser Untersuchung,
+- 2. die Inhalte und den Ablauf des Verfahrens,
+- 3. die Beendigung des Verfahrens und den Ausschluss aus dem Verfahren,
+- 4. die vorläufige Teilnahme an dem Verfahren,
+- 5. die durchführende Institution, Personen und Geräte sowie
+- 6. die Meldepflichten.
+Der Zeitraum der Erprobung darf fünf Jahre ab dem Inkrafttreten der Verordnung nicht überschreiten.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40129867","since":"2013-01-19","amended_by":"BGBl. I Nr. 61/2011"} -->
