@@ -584,9 +584,8 @@ Anm. 7: ab 1.4.2011: 105,34 €)
 § 20c. (1) Der Beamtin oder dem Beamten kann aus Anlass der Vollendung eines Besoldungsdienstalters von 25 Jahren sowie von 40 Jahren für treue Dienste eine Jubiläumszuwendung gewährt werden. Zeiten im Dienstverhältnis zu einer Gebietskörperschaft oder zu einem Gemeindeverband nach § 12 Abs. 2 Z 1 oder im Dienstverhältnis zu einer Einrichtung nach § 12 Abs. 2 Z 2 sind in die Frist einzurechnen, wenn diese wegen eines Vorbildungsausgleichs vom Besoldungsdienstalter nicht umfasst sind. Diese Zeiten sowie das Besoldungsdienstalter sind aber für den Fristenlauf insoweit nicht zu berücksichtigen, als durch sie bei einem anderen Dienstgeber eine Zuwendung für ein Jubiläum für einen vergleichbaren Zeitraum bewirkt wurde.
 (2) Die Jubiläumszuwendung beträgt bei einem Besoldungsdienstalter von 25 Jahren das Doppelte, bei 40 Jahren das Vierfache des Monatsbezugs, welcher der besoldungsrechtlichen Stellung im Monat des Dienstjubiläums entspricht.
 (3) Die Jubiläumszuwendung im Ausmaß des vierfachen Monatsbezugs kann bereits ab einem Besoldungsdienstalter von 35 Jahren gewährt werden, wenn die Beamtin oder der Beamte
-- 1. durch Tod aus dem Dienststand ausscheidet,
-- 2. gemäß § 13 BDG 1979 oder gemäß § 99 RStDG in den Ruhestand übertritt oder
-- 3. gemäß § 15 oder § 15a (nicht jedoch in Verbindung mit den §§ 236b oder 236d) BDG 1979 oder gemäß § 87 Abs. 1 (nicht jedoch in Verbindung mit den §§ 166d oder § 166h) RStDG in den Ruhestand versetzt wird.
+- 1. durch Tod aus dem Dienststand ausscheidet oder
+- 2. mit Ablauf des Monats, in dem sie oder er ihr bzw. sein 65. Lebensjahr vollendet, oder später durch Erklärung in den Ruhestand übertritt oder versetzt wird.
 In diesen Fällen ist der Jubiläumszuwendung der Monatsbezug, welcher der vollen besoldungsrechtlichen Stellung im Zeitpunkt des Ausscheidens aus dem Dienststand entspricht, zugrunde zu legen.
 (4) Hat die Beamtin oder der Beamte die Voraussetzung für die Gewährung einer Jubiläumszuwendung erfüllt und ist sie oder er gestorben, ehe die Jubiläumszuwendung ausgezahlt worden ist, so kann die Jubiläumszuwendung ihren oder seinen versorgungsberechtigten Hinterbliebenen zur ungeteilten Hand ausgezahlt werden.
 (5) Die Jubiläumszuwendung ist im Monat Jänner oder Juli auszuzahlen, der dem Monat
