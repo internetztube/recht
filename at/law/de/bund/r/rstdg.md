@@ -1314,14 +1314,6 @@ hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter
 § 86. (1) Die im zeitlichen Ruhestand zugebrachten Zeiten sind abweichend vom § 14 des Gehaltsgesetzes 1956 soweit anzurechnen, als sie der Richter als befristet bestelltes Mitglied eines unabhängigen Verwaltungssenates oder Verwaltungsgerichts verbracht hat und aus dieser Mitgliedschaft keinen Anspruch auf Ruhegenuß hat.
 (2) Wurde der Richter mit Abfertigung in den zeitlichen Ruhestand versetzt und während des der Berechnung der Abfertigung zugrunde gelegten Zeitraumes reaktiviert, so ist der Mehrbezug binnen zwei Jahren im Wege der Aufrechnung hereinzubringen.
 
-## § 87
-<!-- {"label":"§ 87","id":"NOR12094648","since":"1962-05-01"} -->
-
-**Anspruch auf Versetzung in den Ruhestand**
-§ 87. (1) Der Richter ist auf seinen Antrag in den Ruhestand zu versetzen, wenn er seinen 738. Lebensmonat vollendet hat.
-(2) Der Antrag nach Abs. 1 kann schon ein Jahr vor Vollendung des
-738. Lebensmonats abgegeben werden. Der Richter kann ihn bis spätestens einen Monat vor dem Wirksamwerden der Versetzung in den Ruhestand widerrufen. Der Widerruf ist nicht mehr zulässig, wenn die Planstelle des Richters bereits im „Amtsblatt zur Wiener Zeitung“ zur Besetzung ausgeschrieben worden ist.
-
 ## § 87a
 <!-- {"label":"§ 87a","id":"NOR40185741","since":"2017-09-02","amended_by":"BGBl. I Nr. 64/2016"} -->
 
